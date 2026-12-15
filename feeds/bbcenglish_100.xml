@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title><![CDATA[BBC News English（英國廣播公司英文）]]></title>
-  <updated>2026-12-15T10:24:52+00:00</updated>
+  <updated>2026-12-15T11:15:07+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -13,32 +13,32 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[Millions of drivers face possible payment delays after car finance compensation scheme axed]]></title>
-    <updated>2026-12-15T10:07:21+00:00</updated>
+    <updated>2026-12-15T10:48:53+00:00</updated>
     <content type="html"><![CDATA[<p>An estimated 19 million complaints are affected with the average payout to drivers expected to be around £829 per mis-sold agreement.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[An estimated 19 million complaints are affected with the average payout to drivers expected to be around £829 per mis-sold agreement.]]></summary>
-    <published>2026-12-15T10:07:21+00:00</published>
+    <published>2026-12-15T10:48:53+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqe87xknz10wo?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA['Pretty brutal' social care system needs radical reform, says Baroness Casey]]></title>
     <updated>2026-12-15T10:02:22+00:00</updated>
-    <content type="html"><![CDATA[<p>The peer's interim independent report for the government reveals devastating failures in England's care system and calls for radical overhaul.
+    <content type="html"><![CDATA[<p>The government has been urged to implement 'radical reform' within England's social care system in the peer's interim independent report.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cqe87xknz10wo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[The peer's interim independent report for the government reveals devastating failures in England's care system and calls for radical overhaul.]]></summary>
+    <summary><![CDATA[The government has been urged to implement 'radical reform' within England's social care system in the peer's interim independent report.]]></summary>
     <published>2026-12-15T10:02:22+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cky86z8jyp3zo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Chris Mason: Burnham and Johnson in row over UK's position on Ukraine]]></title>
-    <updated>2026-12-15T05:50:23+00:00</updated>
-    <content type="html"><![CDATA[<p>A two-word phrase is at the heart of the back and forth between the UK's current and former prime minister, writes BBC political editor Chris Mason.
+    <id>https://www.bbc.co.uk/news/articles/c6wy4rxn0141o?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[UK stance on Ukraine unchanged, Burnham says after Johnson criticism]]></title>
+    <updated>2026-12-15T11:06:26+00:00</updated>
+    <content type="html"><![CDATA[<p>PM Boris Johnson has criticised Burnham for saying Britain does not seek "the strategic defeat of Russia".
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cky86z8jyp3zo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[A two-word phrase is at the heart of the back and forth between the UK's current and former prime minister, writes BBC political editor Chris Mason.]]></summary>
-    <published>2026-12-15T05:50:23+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c6wy4rxn0141o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[PM Boris Johnson has criticised Burnham for saying Britain does not seek "the strategic defeat of Russia".]]></summary>
+    <published>2026-12-15T11:06:26+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&amp;at_campaign=rss</id>
@@ -52,13 +52,33 @@
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/videos/crjwjed5jn2vo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA['Some of them I do not like', Trump on G20 leaders]]></title>
+    <title><![CDATA['Some of them I do not like': Trump on G20 leaders]]></title>
     <updated>2026-12-15T07:42:28+00:00</updated>
     <content type="html"><![CDATA[<p>Donald Trump hosted a banquet and Mar-a-Lago in Palm Beach, Florida on Monday night, attended by G20 leaders and prominent business leaders.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/videos/crjwjed5jn2vo?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[Donald Trump hosted a banquet and Mar-a-Lago in Palm Beach, Florida on Monday night, attended by G20 leaders and prominent business leaders.]]></summary>
     <published>2026-12-15T07:42:28+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cmewve2p7xydo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Nurses and midwives warned off snooping patient records]]></title>
+    <updated>2026-12-15T11:00:43+00:00</updated>
+    <content type="html"><![CDATA[<p>Accessing patient records inappropriately will be a formal breach of ethical code of conduct, warns UK regulator in major update.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cmewve2p7xydo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[Accessing patient records inappropriately will be a formal breach of ethical code of conduct, warns UK regulator in major update.]]></summary>
+    <published>2026-12-15T11:00:43+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Oklahoma town reels after police force quits following violent traffic stop]]></title>
+    <updated>2026-12-15T11:00:17+00:00</updated>
+    <content type="html"><![CDATA[<p>A police officer used a stun gun on a 70-year-old woman, causing a fallout that has led to events being cancelled.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[A police officer used a stun gun on a 70-year-old woman, causing a fallout that has led to events being cancelled.]]></summary>
+    <published>2026-12-15T11:00:17+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqrkgv6787k1o?at_medium=RSS&amp;at_campaign=rss</id>
@@ -69,16 +89,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cqrkgv6787k1o?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[The two women, brought together in Paris by BBC Newsnight, discuss why they spoke out after being drugged and abused by their husbands without their knowledge.]]></summary>
     <published>2026-12-14T18:03:33+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Town's police force resigns after 70-year-old woman tasered in traffic stop]]></title>
-    <updated>2026-12-15T00:25:06+00:00</updated>
-    <content type="html"><![CDATA[<p>A tiny Oklahoma town is grappling with the fallout after an elderly woman was pepper-sprayed and tasered.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[A tiny Oklahoma town is grappling with the fallout after an elderly woman was pepper-sprayed and tasered.]]></summary>
-    <published>2026-12-15T00:25:06+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/ckn90ww23xg9o?at_medium=RSS&amp;at_campaign=rss</id>
@@ -93,12 +103,12 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[Dangerous AI incident could be weeks away, warns PM]]></title>
-    <updated>2026-12-15T10:02:26+00:00</updated>
+    <updated>2026-12-15T10:49:58+00:00</updated>
     <content type="html"><![CDATA[<p>Andy Burnham made the comments after meeting AI bosses on the sidelines of the G20 summit in Miami.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[Andy Burnham made the comments after meeting AI bosses on the sidelines of the G20 summit in Miami.]]></summary>
-    <published>2026-12-15T10:02:26+00:00</published>
+    <published>2026-12-15T10:49:58+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c65y150d1n3go?at_medium=RSS&amp;at_campaign=rss</id>
@@ -109,16 +119,6 @@
     <link href="https://www.bbc.co.uk/news/articles/c65y150d1n3go?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[Growth in regular earnings slowed to 3.4% in the three months to October and was unchanged once the impact of inflation is taken into account.]]></summary>
     <published>2026-12-15T08:44:20+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Some UK defence capabilities will soon be at lowest point, military chief warns]]></title>
-    <updated>2026-12-14T19:37:42+00:00</updated>
-    <content type="html"><![CDATA[<p>Air Chief Marshall Sir Richard Knighton said there would be "gaps" as old equipment was retired and replacements were not ready to be deployed.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Air Chief Marshall Sir Richard Knighton said there would be "gaps" as old equipment was retired and replacements were not ready to be deployed.]]></summary>
-    <published>2026-12-14T19:37:42+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&amp;at_campaign=rss</id>
@@ -191,14 +191,14 @@
     <published>2026-12-15T00:03:13+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c6pv9egmx3n8o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[The Papers: 'Burnham challenges Putin' and 'New war plan']]></title>
-    <updated>2026-12-15T05:40:31+00:00</updated>
-    <content type="html"><![CDATA[<p>Confrontations at the G20 and UK "prepares new war plans" are Tuesday's top stories.
+    <id>https://www.bbc.co.uk/sport/football/articles/cmkg5wwpe4z8o?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Hull's winning streak is longest in Premier League - and sums up its unpredictability]]></title>
+    <updated>2026-12-14T23:10:23+00:00</updated>
+    <content type="html"><![CDATA[<p>Taking away Premier League leaders Arsenal, England's top flight has rarely been more unpredictable. But why?
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6pv9egmx3n8o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Confrontations at the G20 and UK "prepares new war plans" are Tuesday's top stories.]]></summary>
-    <published>2026-12-15T05:40:31+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cmkg5wwpe4z8o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[Taking away Premier League leaders Arsenal, England's top flight has rarely been more unpredictable. But why?]]></summary>
+    <published>2026-12-14T23:10:23+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cxdd1v8p9844o?at_medium=RSS&amp;at_campaign=rss</id>
@@ -221,24 +221,34 @@
     <published>2026-12-15T02:18:29+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Investment firm AJ Bell latest to be hit by suspected cyber-attack]]></title>
-    <updated>2026-12-14T17:52:09+00:00</updated>
-    <content type="html"><![CDATA[<p>The firm says it has "identified a security incident" and is contacting affected customers.
+    <id>https://www.bbc.co.uk/news/articles/cmy0xz1w4reqo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Equality body says it will not take action against Greens over 'Zionism is racism' motion]]></title>
+    <updated>2026-12-15T09:32:19+00:00</updated>
+    <content type="html"><![CDATA[<p>The Equality and Human Rights Commission say the party has taken steps to prevent discrimination.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[The firm says it has "identified a security incident" and is contacting affected customers.]]></summary>
-    <published>2026-12-14T17:52:09+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cmy0xz1w4reqo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[The Equality and Human Rights Commission say the party has taken steps to prevent discrimination.]]></summary>
+    <published>2026-12-15T09:32:19+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA['Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94]]></title>
-    <updated>2026-12-15T04:14:31+00:00</updated>
-    <content type="html"><![CDATA[<p>The prominent Brazilian Indigenous leader first took his Amazon advocacy to the world when he toured with Sting in the 1980s.
+    <id>https://www.bbc.co.uk/news/articles/c5vg2j7zp4mvo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[US star Dionne Warwick, 86, announces retirement from performing]]></title>
+    <updated>2026-12-15T11:08:09+00:00</updated>
+    <content type="html"><![CDATA[<p>Warwick wrote on social media that, after an almost 66-year career, her feet were getting "a little tired".
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[The prominent Brazilian Indigenous leader first took his Amazon advocacy to the world when he toured with Sting in the 1980s.]]></summary>
-    <published>2026-12-15T04:14:31+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c5vg2j7zp4mvo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[Warwick wrote on social media that, after an almost 66-year career, her feet were getting "a little tired".]]></summary>
+    <published>2026-12-15T11:08:09+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/videos/cq62pyee722ko?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Watch: Massive search operation after mine explosion in West Bengal]]></title>
+    <updated>2026-12-15T11:15:07+00:00</updated>
+    <content type="html"><![CDATA[<p>More than 50 miners became trapped after a blast inside a coal mine in India's West Bengal state on Sunday evening.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/videos/cq62pyee722ko?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[More than 50 miners became trapped after a blast inside a coal mine in India's West Bengal state on Sunday evening.]]></summary>
+    <published>2026-12-15T11:15:07+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm62pywek7lzo?at_medium=RSS&amp;at_campaign=rss</id>
@@ -251,24 +261,14 @@
     <published>2026-12-15T10:17:38+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmy0xz1w4reqo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Equality body says it will not take action against Greens over 'Zionism is racism' motion]]></title>
-    <updated>2026-12-15T09:32:19+00:00</updated>
-    <content type="html"><![CDATA[<p>The Equality and Human Rights Commission say the party has taken steps to prevent discrimination.
+    <id>https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA['Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94]]></title>
+    <updated>2026-12-15T04:14:31+00:00</updated>
+    <content type="html"><![CDATA[<p>The prominent Brazilian Indigenous leader first took his Amazon advocacy to the world when he toured with Sting in the 1980s.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmy0xz1w4reqo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[The Equality and Human Rights Commission say the party has taken steps to prevent discrimination.]]></summary>
-    <published>2026-12-15T09:32:19+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Russia confirms Christmas and New Year ceasefires in Ukraine]]></title>
-    <updated>2026-12-14T16:23:19+00:00</updated>
-    <content type="html"><![CDATA[<p>If the December and January ceasefires are observed, Ukraine will have a total of six days of respite.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[If the December and January ceasefires are observed, Ukraine will have a total of six days of respite.]]></summary>
-    <published>2026-12-14T16:23:19+00:00</published>
+    <link href="https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[The prominent Brazilian Indigenous leader first took his Amazon advocacy to the world when he toured with Sting in the 1980s.]]></summary>
+    <published>2026-12-15T04:14:31+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c32l4j47275eo?at_medium=RSS&amp;at_campaign=rss</id>
@@ -289,16 +289,6 @@
     <link href="https://www.bbc.co.uk/iplayer/episode/m0033h1s?at_mid=Sl7OrcAAEa&amp;at_campaign=Love_Naturally&amp;at_medium=display_ad&amp;at_campaign_type=owned&amp;at_nation=NET&amp;at_audience_id=SS&amp;at_product=iplayer&amp;at_brand=m0033h1s&amp;at_ptr_name=bbc&amp;at_ptr_type=media&amp;at_format=image&amp;at_objective=consumption&amp;at_link_title=Love_Naturally&amp;at_bbc_team=BBC"/>
     <summary><![CDATA[Richard Curtis brings the romcom to the natural world.]]></summary>
     <published>2026-11-27T06:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/cmkg5wwpe4z8o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Why Hull having longest winning streak sums up the Premier League]]></title>
-    <updated>2026-12-14T23:10:23+00:00</updated>
-    <content type="html"><![CDATA[<p>Taking away Premier League leaders Arsenal, England's top flight has rarely been more unpredictable. But why?
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/cmkg5wwpe4z8o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Taking away Premier League leaders Arsenal, England's top flight has rarely been more unpredictable. But why?]]></summary>
-    <published>2026-12-14T23:10:23+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/cvlyjp46gjgzo?at_medium=RSS&amp;at_campaign=rss</id>

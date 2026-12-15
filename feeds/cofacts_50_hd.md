@@ -1,3 +1,29 @@
+### 我爸爸也算是一個小收藏家啦，平時喜歡收藏一些稀奇古怪的東西，而我平時也會收藏一些年份好的威士忌，有機會的話開瓶好酒招待你(Cony hope)給你分享我跟爸爸的…
+
+*2026-12-15 10:45｜Cofacts 真的假的（社群查核資料）*
+
+我爸爸也算是一個小收藏家啦，平時喜歡收藏一些稀奇古怪的東西，而我平時也會收藏一些年份好的威士忌，有機會的話開瓶好酒招待你(Cony hope)給你分享我跟爸爸的一些收藏，你要是有看上的，以後偷出來送給你(laugh)(laugh)(laugh)
+
+
+---
+### 🚨 收到「Apple 異常消費」簡訊？先別慌，那是詐騙！
+
+*2026-12-15 10:37｜Cofacts 真的假的（社群查核資料）*
+
+🚨 收到「Apple 異常消費」簡訊？先別慌，那是詐騙！
+
+使用 iPhone 的朋友請小心！最近許多人收到假冒Apple蘋果公司的簡訊，寄送假的 APPLE STORE 購物通知，並在訊息最後說明若有疑問加「官方客服 LINE」處理，誘騙民眾加入假的 APPLE 官方客服開啟詐騙序曲。
+
+請務必記住：
+
+🍎 Apple 沒有 LINE 官方客服！
+
+❌ 只要看到 Apple 要求加 LINE，通通都是詐騙！
+
+快分享給身邊用 iPhone 的親友，別讓荷包失血了！
+
+
+---
 ### https://www.facebook.com/share/v/1JdpotS3qy/
 
 *2026-12-15 10:28｜Cofacts 真的假的（社群查核資料）*
@@ -879,39 +905,3 @@ https://youtube.com/shorts/hee_ofja7Qw?si=7z6oN30VrU4LqbV9
 若戰時北斗衛星遭電子干擾而失效，這些散布在台灣的地面站台就能直接構成「局部導航備援網」
 
 此裝置連上台灣的網路傳送資料時，會成為駭客入侵並竊取機密的中繼站
-
-
----
-### https://youtube.com/shorts/44NScMzu7QY?si=Y6pf9RXFCtPqQuHf
-
-*2026-12-14 22:28｜Cofacts 真的假的（社群查核資料）*
-
-https://youtube.com/shorts/44NScMzu7QY?si=Y6pf9RXFCtPqQuHf
-
-
----
-### That shit happens! Real life, I’ll stomp you fuck out!
-
-*2026-12-14 21:29｜Cofacts 真的假的（社群查核資料）*
-
-That shit happens! Real life, I’ll stomp you fuck out!
-
-Keep talking, keep talking!
-
-Real life, real life.
-
-Keep talking, I'm telling you, if you don't back the fuck up away from me, I'm telling you, I'm telling you, you're gonna have a problem. I'm telling you back the fuck up away from me.
-
-You see that, I don't give a fuck about none of that. You're gonna back the fuck up away from me, you understand that? You're gonna back the fuck up.
-
-Check. 注意安全。注意安全。我已经录了，我已经录了，我已经录了。
-
-I bet you to fuck you well.
-
-Bitch back the fuck up.
-
-The fuck wrong, motherfucker? That’s why y'all get stomped the fuck up.
-
-Wow, what a great example for your kids. What a great example for your kids, for your little one. What a great example. What a great example. Hey, look at your Open the poster, open the poster. You remember your friend?
-
-Keep talking.

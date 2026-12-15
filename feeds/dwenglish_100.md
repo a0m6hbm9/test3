@@ -1,3 +1,43 @@
+### South Korea introduces free native AI chatbots
+
+*2026-12-15 11:09*
+
+Three of the country's top AI firms have announced South Korea-based chatbots to counter the influence of US models. Roughly half of South Korea's 51 million residents have used generative artificial intelligence.
+
+標籤：News
+
+
+---
+### EU sanctions bar Russia's flag and anthem at sports events
+
+*2026-12-15 10:52*
+
+EU sanctions appear to rule out Russia's participation in the Men’s Ice Hockey Championship in Germany. There are fears of their impact on Munich's Olympic bid.
+
+標籤：Sports
+
+
+---
+### Greener skies: How the aviation industry can reduce its climate impact
+
+*2026-12-15 10:51*
+
+Flying comes with heavy climate costs. Yet airlines already have tools at their disposal to cut emissions and reduce climate damage, from smarter routing to cleaner fuels.
+
+標籤：Environment
+
+
+---
+### Can the US stop Nvidia's AI chips reaching China?
+
+*2026-12-15 10:43*
+
+How do Nvidia's advanced AI chips reach China despite US export controls? DW examines supply chain weaknesses, chip smuggling and Washington's efforts to restrict remote access.
+
+標籤：Business
+
+
+---
 ### Colombia cuts diplomatic ties with Cuba and Nicaragua
 
 *2026-12-15 10:16*
@@ -38,7 +78,7 @@ Walt Disney died 65 years later. An urban legend claims he was cryogenically pre
 
 
 ---
-### Saxony-Anhalt: AfD government sets out governing agenda
+### Saxony-Anhalt: AfD premier to establish 'remigration office'
 
 *2026-12-15 09:11*
 
@@ -128,16 +168,6 @@ Manuela Schwesig is expected to take over as leader of the center-left Social De
 
 
 ---
-### EU sanctions bar Russia's flag and anthem at sports events
-
-*2026-12-14 16:31*
-
-​​​​​​New EU sanctions don't rule out Russia's participation in the Men’s Ice Hockey Championship in Germany. But a Russian team couldn't compete under its flag or other national symbols.
-
-標籤：Sports
-
-
----
 ### Russia confirms three Christmas and New Year ceasefires in Ukraine
 
 *2026-12-14 16:26*
@@ -165,36 +195,6 @@ DW and Star TV have launched a new format to bring together different views whil
 As more young Indians enter the high-risk derivatives market, many are learning the cost of trading the hard way.
 
 標籤：World
-
-
----
-### EU targets Iranian unit over French supermarket hacks
-
-*2026-12-14 14:24*
-
-French supermarkets threw away perishable food after cyberattacks sent fridge and freezer temperatures rising. The EU says an Iranian unit was behind the attacks and has imposed sanctions on it and three officials.
-
-標籤：News
-
-
----
-### Gunmen kill 2 workers conducting polio vaccine campaign in Pakistan
-
-*2026-12-14 12:43*
-
-The attack was the second since the vaccination campaign kicked off. Misinformation around polio is common in rural Pakistan, where Islamist militants falsely claim the vaccine aims to sterilize Muslims.
-
-標籤：News
-
-
----
-### Nigeria records over 15,000 conflict deaths, only Ukraine more
-
-*2026-12-14 12:25*
-
-From Islamist insurgencies to mass kidnappings, Nigeria faces several security crises at once, and has seen over 15,000 deaths from conflict this last year.
-
-標籤：News
 
 
 ---

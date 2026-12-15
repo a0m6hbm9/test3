@@ -1,6 +1,6 @@
 ### Millions of drivers face possible payment delays after car finance compensation scheme axed
 
-*2026-12-15 10:07*
+*2026-12-15 10:48*
 
 An estimated 19 million complaints are affected with the average payout to drivers expected to be around £829 per mis-sold agreement.
 
@@ -10,15 +10,15 @@ An estimated 19 million complaints are affected with the average payout to drive
 
 *2026-12-15 10:02*
 
-The peer's interim independent report for the government reveals devastating failures in England's care system and calls for radical overhaul.
+The government has been urged to implement 'radical reform' within England's social care system in the peer's interim independent report.
 
 
 ---
-### Chris Mason: Burnham and Johnson in row over UK's position on Ukraine
+### UK stance on Ukraine unchanged, Burnham says after Johnson criticism
 
-*2026-12-15 05:50*
+*2026-12-15 11:06*
 
-A two-word phrase is at the heart of the back and forth between the UK's current and former prime minister, writes BBC political editor Chris Mason.
+PM Boris Johnson has criticised Burnham for saying Britain does not seek "the strategic defeat of Russia".
 
 
 ---
@@ -30,11 +30,27 @@ The US president was pushing back against criticism from European leaders of Rus
 
 
 ---
-### 'Some of them I do not like', Trump on G20 leaders
+### 'Some of them I do not like': Trump on G20 leaders
 
 *2026-12-15 07:42*
 
 Donald Trump hosted a banquet and Mar-a-Lago in Palm Beach, Florida on Monday night, attended by G20 leaders and prominent business leaders.
+
+
+---
+### Nurses and midwives warned off snooping patient records
+
+*2026-12-15 11:00*
+
+Accessing patient records inappropriately will be a formal breach of ethical code of conduct, warns UK regulator in major update.
+
+
+---
+### Oklahoma town reels after police force quits following violent traffic stop
+
+*2026-12-15 11:00*
+
+A police officer used a stun gun on a 70-year-old woman, causing a fallout that has led to events being cancelled.
 
 
 ---
@@ -43,14 +59,6 @@ Donald Trump hosted a banquet and Mar-a-Lago in Palm Beach, Florida on Monday ni
 *2026-12-14 18:03*
 
 The two women, brought together in Paris by BBC Newsnight, discuss why they spoke out after being drugged and abused by their husbands without their knowledge.
-
-
----
-### Town's police force resigns after 70-year-old woman tasered in traffic stop
-
-*2026-12-15 00:25*
-
-A tiny Oklahoma town is grappling with the fallout after an elderly woman was pepper-sprayed and tasered.
 
 
 ---
@@ -64,7 +72,7 @@ New petrol or diesel cars are due to be phased out by 2030 and by 2035 all new c
 ---
 ### Dangerous AI incident could be weeks away, warns PM
 
-*2026-12-15 10:02*
+*2026-12-15 10:49*
 
 Andy Burnham made the comments after meeting AI bosses on the sidelines of the G20 summit in Miami.
 
@@ -75,14 +83,6 @@ Andy Burnham made the comments after meeting AI bosses on the sidelines of the G
 *2026-12-15 08:44*
 
 Growth in regular earnings slowed to 3.4% in the three months to October and was unchanged once the impact of inflation is taken into account.
-
-
----
-### Some UK defence capabilities will soon be at lowest point, military chief warns
-
-*2026-12-14 19:37*
-
-Air Chief Marshall Sir Richard Knighton said there would be "gaps" as old equipment was retired and replacements were not ready to be deployed.
 
 
 ---
@@ -142,11 +142,11 @@ With Nvidia's CEO caught in a scandal, can rival chip makers take a bite from it
 
 
 ---
-### The Papers: 'Burnham challenges Putin' and 'New war plan'
+### Hull's winning streak is longest in Premier League - and sums up its unpredictability
 
-*2026-12-15 05:40*
+*2026-12-14 23:10*
 
-Confrontations at the G20 and UK "prepares new war plans" are Tuesday's top stories.
+Taking away Premier League leaders Arsenal, England's top flight has rarely been more unpredictable. But why?
 
 
 ---
@@ -166,19 +166,27 @@ There is still no successor for the Secretary General, who leaves the role at th
 
 
 ---
-### Investment firm AJ Bell latest to be hit by suspected cyber-attack
+### Equality body says it will not take action against Greens over 'Zionism is racism' motion
 
-*2026-12-14 17:52*
+*2026-12-15 09:32*
 
-The firm says it has "identified a security incident" and is contacting affected customers.
+The Equality and Human Rights Commission say the party has taken steps to prevent discrimination.
 
 
 ---
-### 'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94
+### US star Dionne Warwick, 86, announces retirement from performing
 
-*2026-12-15 04:14*
+*2026-12-15 11:08*
 
-The prominent Brazilian Indigenous leader first took his Amazon advocacy to the world when he toured with Sting in the 1980s.
+Warwick wrote on social media that, after an almost 66-year career, her feet were getting "a little tired".
+
+
+---
+### Watch: Massive search operation after mine explosion in West Bengal
+
+*2026-12-15 11:15*
+
+More than 50 miners became trapped after a blast inside a coal mine in India's West Bengal state on Sunday evening.
 
 
 ---
@@ -190,19 +198,11 @@ Tanhar Ahmed, 23, of Poulett Road, East Ham, is charged with the murder of Shahr
 
 
 ---
-### Equality body says it will not take action against Greens over 'Zionism is racism' motion
+### 'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94
 
-*2026-12-15 09:32*
+*2026-12-15 04:14*
 
-The Equality and Human Rights Commission say the party has taken steps to prevent discrimination.
-
-
----
-### Russia confirms Christmas and New Year ceasefires in Ukraine
-
-*2026-12-14 16:23*
-
-If the December and January ceasefires are observed, Ukraine will have a total of six days of respite.
+The prominent Brazilian Indigenous leader first took his Amazon advocacy to the world when he toured with Sting in the 1980s.
 
 
 ---
@@ -219,14 +219,6 @@ Top stories, breaking news, live reporting, and follow news topics that match yo
 *2026-11-27 06:00*
 
 Richard Curtis brings the romcom to the natural world.
-
-
----
-### Why Hull having longest winning streak sums up the Premier League
-
-*2026-12-14 23:10*
-
-Taking away Premier League leaders Arsenal, England's top flight has rarely been more unpredictable. But why?
 
 
 ---

@@ -2,25 +2,29 @@
 
 *2026-12-14*
 
+Powered by Translate
+
+<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/googlelogo/1x/googlelogo_color_42x16dp.png?w=800&ssl=1&quality=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
+
 Link has been copied to clipboard
 
 关注我们
 
 检索
 
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-compact.svg?cb=325" alt="Image 2: site logo"></div><p align="center"><em>Image 2: site logo</em></p>
+<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-compact.svg?cb=325" alt="Image 3: site logo"></div><p align="center"><em>Image 3: site logo</em></p>
 
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo.svg?cb=325" alt="Image 3: site logo"></div><p align="center"><em>Image 3: site logo</em></p>
+<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo.svg?cb=325" alt="Image 4: site logo"></div><p align="center"><em>Image 4: site logo</em></p>
 
 直播
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=800&ssl=1&quality=75" alt="Image 4: site logo"></div><p align="center"><em>Image 4: site logo</em></p>
+<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=800&ssl=1&quality=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=800&ssl=1&quality=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=800&ssl=1&quality=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
 
 VOA快讯
 
-中国时间 14:02 2026年12月15日 星期二
+中国时间 19:24 2026年12月15日 星期二
 
 2026年12月15日 11:09
 
@@ -28,17 +32,15 @@ VOA快讯
 
 Video 2
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01520157-f291-47ac-9a10-08df3efe2be5_tv_w1023_r0.jpg?w=800&ssl=1&quality=75" alt="Image 6: 从芯片到稀土，美中为何都不愿贸易摩擦升级？"></div><p align="center"><em>Image 6: 从芯片到稀土，美中为何都不愿贸易摩擦升级？</em></p>
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01520157-f291-47ac-9a10-08df3efe2be5_tv_w1023_r0.jpg?w=800&ssl=1&quality=75" alt="Image 7: 从芯片到稀土，美中为何都不愿贸易摩擦升级？"></div><p align="center"><em>Image 7: 从芯片到稀土，美中为何都不愿贸易摩擦升级？</em></p>
 
 Video Player is loading.
 
 播放
 
-暂停
-
 Current Time 0:00
 
-Loaded: 13.17%
+Loaded: 0%
 
 0:00
 
@@ -82,17 +84,17 @@ Close Modal Dialog End of dialog window.
 
 * 2026年12月15日#### 特习会与G20特别报道｜孔明尚(Michael Cunningham)专访 * 2026年12月15日#### 迈阿密特习会，AI与芯片角力僵局料难突破 * 2026年12月12日#### 埃森科特正式取代内塔尼亚胡出任以色列总理 * 2026年12月11日#### G20承诺兑现率创新低！专家期待特朗普总统在迈阿密“让G20再次伟大” * 2026年12月11日#### 纽约华裔厨师遇害案引发关注 特朗致电习近平协助家属赴美 * 2026年12月11日#### 2026国会人权展会
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/317fce6c-8ada-433d-f2db-08df3efe22be_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 8: 特习会与G20特别报道｜孔明尚(Michael Cunningham)专访"></div><p align="center"><em>Image 8: 特习会与G20特别报道｜孔明尚(Michael Cunningham)专访</em></p>
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/317fce6c-8ada-433d-f2db-08df3efe22be_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 9: 特习会与G20特别报道｜孔明尚(Michael Cunningham)专访"></div><p align="center"><em>Image 9: 特习会与G20特别报道｜孔明尚(Michael Cunningham)专访</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/aa6527bc-1d63-4b96-f2d1-08df3efe22be_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 10: 迈阿密特习会，AI与芯片角力僵局料难突破"></div><p align="center"><em>Image 10: 迈阿密特习会，AI与芯片角力僵局料难突破</em></p>
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/aa6527bc-1d63-4b96-f2d1-08df3efe22be_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 11: 迈阿密特习会，AI与芯片角力僵局料难突破"></div><p align="center"><em>Image 11: 迈阿密特习会，AI与芯片角力僵局料难突破</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/2b783468-ed1d-4c28-0e1e-08df3efe32e2_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 12: 埃森科特正式取代内塔尼亚胡出任以色列总理"></div><p align="center"><em>Image 12: 埃森科特正式取代内塔尼亚胡出任以色列总理</em></p>
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/2b783468-ed1d-4c28-0e1e-08df3efe32e2_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 13: 埃森科特正式取代内塔尼亚胡出任以色列总理"></div><p align="center"><em>Image 13: 埃森科特正式取代内塔尼亚胡出任以色列总理</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/653fd0db-b5f1-43ba-e673-08df3f2283ee_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 14: G20承诺兑现率创新低！专家期待特朗普总统在迈阿密“让G20再次伟大”"></div><p align="center"><em>Image 14: G20承诺兑现率创新低！专家期待特朗普总统在迈阿密“让G20再次伟大”</em></p>
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/653fd0db-b5f1-43ba-e673-08df3f2283ee_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 15: G20承诺兑现率创新低！专家期待特朗普总统在迈阿密“让G20再次伟大”"></div><p align="center"><em>Image 15: G20承诺兑现率创新低！专家期待特朗普总统在迈阿密“让G20再次伟大”</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/edf5ed00-c2f5-446a-0e02-08df3efe32e2_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 16: 纽约华裔厨师遇害案引发关注 特朗致电习近平协助家属赴美"></div><p align="center"><em>Image 16: 纽约华裔厨师遇害案引发关注 特朗致电习近平协助家属赴美</em></p>
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/edf5ed00-c2f5-446a-0e02-08df3efe32e2_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 17: 纽约华裔厨师遇害案引发关注 特朗致电习近平协助家属赴美"></div><p align="center"><em>Image 17: 纽约华裔厨师遇害案引发关注 特朗致电习近平协助家属赴美</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/e99745d4-44df-4b62-c370-08df3efe370f_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 18: 2026国会人权展会"></div><p align="center"><em>Image 18: 2026国会人权展会</em></p>
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/e99745d4-44df-4b62-c370-08df3efe370f_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 19: 2026国会人权展会"></div><p align="center"><em>Image 19: 2026国会人权展会</em></p>
 
 * 关注我们
 
@@ -114,9 +116,17 @@ MD
 
 LG
 
-<div align="center"><img src="https://i3.wp.com/t.co/i/adsct?w=800&ssl=1&quality=75" alt="Image 19"></div><p align="center"><em>Image 19</em></p>
+<div align="center"><img src="https://i3.wp.com/t.co/i/adsct?w=800&ssl=1&quality=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
 
-<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=800&ssl=1&quality=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
+<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=800&ssl=1&quality=75" alt="Image 21"></div><p align="center"><em>Image 21</em></p>
+
+Original text
+
+Rate this translation
+
+Your feedback will be used to help improve Google Translate
+
+<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=800&ssl=1&quality=75" alt="Image 22"></div><p align="center"><em>Image 22</em></p>
 
 
 ---
@@ -300,7 +310,7 @@ G20迈阿密峰会开幕，多个团体抗议习近平的到访
 
 VOA快讯
 
-中国时间 13:58 2026年12月15日 星期二
+中国时间 19:21 2026年12月15日 星期二
 
 * 美国之音
 
@@ -540,7 +550,7 @@ Link has been copied to clipboard
 
 VOA快讯
 
-中国时间 16:09 2026年12月15日 星期二
+中国时间 19:27 2026年12月15日 星期二
 
 * 美国之音
 
@@ -590,15 +600,15 @@ LG
 
 <div align="center"><img src="https://i3.wp.com/t.co/i/adsct?w=800&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=800&ssl=1&quality=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=800&ssl=1&quality=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=800&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 Original text
 
 Rate this translation
 
 Your feedback will be used to help improve Google Translate
-
-<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=800&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 
 ---
@@ -784,7 +794,7 @@ Link has been copied to clipboard
 
 VOA快讯
 
-中国时间 16:35 2026年12月15日 星期二
+中国时间 19:23 2026年12月15日 星期二
 
 * 美国之音
 
@@ -856,15 +866,15 @@ LG
 
 <div align="center"><img src="https://i3.wp.com/t.co/i/adsct?w=800&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
-<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=800&ssl=1&quality=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=800&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=800&ssl=1&quality=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
 Original text
 
 Rate this translation
 
 Your feedback will be used to help improve Google Translate
+
+<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=800&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 
 ---
@@ -936,13 +946,17 @@ Global Reach组织的莱布森12月8日告诉美国之音，美国政府官员�
 
 *2026-12-14 18:47*
 
+Powered by Translate
+
+<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/googlelogo/1x/googlelogo_color_42x16dp.png?w=800&ssl=1&quality=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
+
 下一页
 
 关闭 上一页 下一页
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/img/player-spinner.png?w=800&ssl=1&quality=75" alt="Image 2: 请稍等"></div><p align="center"><em>Image 2: 请稍等</em></p>
+<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/img/player-spinner.png?w=800&ssl=1&quality=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
 
-<div align="center"><img src="https://www.voachinese.com/a/russia-announces-christmas-truce-in-ukraine-after-trump-call-20261214/8234904.html" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
+<div align="center"><img src="https://www.voachinese.com/a/russia-announces-christmas-truce-in-ukraine-after-trump-call-20261214/8234904.html" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
 
 此图片内容敏感，有些人可能会觉得反感或不安。 点击显示
 
@@ -960,23 +974,15 @@ Link has been copied to clipboard
 
 检索
 
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-compact.svg?cb=325" alt="Image 4: site logo"></div><p align="center"><em>Image 4: site logo</em></p>
+<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-compact.svg?cb=325" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
 
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo.svg?cb=325" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo.svg?cb=325" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
 
 直播
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=800&ssl=1&quality=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=800&ssl=1&quality=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=800&ssl=1&quality=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
-
-VOA快讯
-
-中国时间 14:00 2026年12月15日 星期二
-
-* 美国之音
-
-2026年12月15日 02:47
+<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=800&ssl=1&quality=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
 
 与特朗普通话后，俄罗斯宣布在乌克兰实施圣诞停火
 
@@ -984,7 +990,15 @@ VOA快讯
 
 * 复制链接 * Facebook * Twitter * WhatsApp * WhatsApp * Telegram * Line * Line * Email
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/a270ca88-2f6f-4a99-ba6d-c53dc9815a42_cx0_cy7_cw0_w250_r1_s.jpg?w=800&ssl=1&quality=75" alt="Image 8: 2026年12月14日，人们在基辅积雪覆盖的人行道上遛狗。"></div><p align="center"><em>Image 8: 2026年12月14日，人们在基辅积雪覆盖的人行道上遛狗。</em></p>
+VOA快讯
+
+中国时间 19:28 2026年12月15日 星期二
+
+* 美国之音
+
+2026年12月15日 02:47
+
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/a270ca88-2f6f-4a99-ba6d-c53dc9815a42_cx0_cy7_cw0_w1023_r1_s.jpg?w=800&ssl=1&quality=75" alt="Image 9: 2026年12月14日，人们在基辅积雪覆盖的人行道上遛狗。"></div><p align="center"><em>Image 9: 2026年12月14日，人们在基辅积雪覆盖的人行道上遛狗。</em></p>
 
 2026年12月14日，人们在基辅积雪覆盖的人行道上遛狗。
 
@@ -1045,6 +1059,18 @@ SM
 MD
 
 LG
+
+<div align="center"><img src="https://i3.wp.com/t.co/i/adsct?w=800&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+
+<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=800&ssl=1&quality=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=800&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+
+Original text
+
+Rate this translation
+
+Your feedback will be used to help improve Google Translate
 
 
 ---
@@ -1200,7 +1226,7 @@ Link has been copied to clipboard
 
 VOA快讯
 
-中国时间 16:40 2026年12月15日 星期二
+中国时间 19:26 2026年12月15日 星期二
 
 * 美国之音
 
@@ -1262,15 +1288,15 @@ LG
 
 <div align="center"><img src="https://i3.wp.com/t.co/i/adsct?w=800&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=800&ssl=1&quality=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=800&ssl=1&quality=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=800&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 Original text
 
 Rate this translation
 
 Your feedback will be used to help improve Google Translate
-
-<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=800&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 
 ---
@@ -1658,7 +1684,7 @@ Link has been copied to clipboard
 
 VOA快讯
 
-中国时间 16:40 2026年12月15日 星期二
+中国时间 19:25 2026年12月15日 星期二
 
 * 美国之音
 
@@ -1720,15 +1746,15 @@ LG
 
 <div align="center"><img src="https://i3.wp.com/t.co/i/adsct?w=800&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=800&ssl=1&quality=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=800&ssl=1&quality=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=800&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 Original text
 
 Rate this translation
 
 Your feedback will be used to help improve Google Translate
-
-<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=800&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 
 ---
@@ -2016,9 +2042,7 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 ---
 ### 以色列新总理宣布将对2023年哈马斯袭击时以方安全失误展开调查
 
-*2026-12-13 21:33｜美国之音*
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261214052155im_/https:/gdb.voanews.com/1a7a15dc-854d-46fd-b852-916986a9b69a_w250_r1_s.jpg?w=800&quality=75" alt="在耶路撒冷的总统官邸，以色列总统伊萨克·赫尔佐格(前左)与新当选的总理加迪·艾森科特(前右)在宣誓就职仪式后，与以色列新内阁成员合影留念；两人共同点燃了烛台上的蜡烛。(2026年12月10日)"></div><p align="center"><em>在耶路撒冷的总统官邸，以色列总统伊萨克·赫尔佐格(前左)与新当选的总理加迪·艾森科特(前右)在宣誓就职仪式后，与以色列新内阁成员合影留念；两人共同点燃了烛台上的蜡烛。(2026年12月10日)</em></p>
+*2026-12-13 21:33*
 
 以色列新总理加迪·艾森科特(Gadi Eisenkot)表示，他所领导的新政府将于本周启动一项各方期待已久的调查，以查明2023年10月7日哈马斯对以色列发动突然袭击前以方所存在的安全疏漏。哈马斯那次袭击是以色列历史上伤亡最惨重的一天。
 
@@ -2062,6 +2086,8 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 以色列新任国防部长阿维格多·利伯曼(Avigdor Liberman)宣布，将恢复相关规定，允许拘留被控对巴勒斯坦人实施暴力的以色列定居者。此前，内塔尼亚胡政府曾限制对定居者使用“行政拘留”措施--该措施允许当局在不提出正式指控的情况下拘留嫌疑人。
 
+内塔尼亚胡誓言推翻新政府
+
 艾森科特一上任就与内塔尼亚胡划清界线，并扭转他的前任的许多政策也引起内塔尼亚胡及其支持者的强烈不满与抗议。
 
 艾森科特本人也承认以色列国内存在严重分歧，并提醒支持者，变革可能需要循序渐进。与此同时，内塔尼亚胡则敦促其支持者抗议新政府，并誓言要将新政府推翻。
@@ -2081,8 +2107,6 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 在抗议集会上播放的一段预先录制的视频中，内塔尼亚胡站在三面以色列国旗前，指责艾森科特及其盟友违背了不与阿拉伯政党合作的竞选承诺。
 
 “这个左翼政府及其恐怖主义支持者，不仅危及以色列的安全，还将摧毁以色列的民主，”路透社援引内塔尼亚胡的话说。
-
-標籤：中东、每日要闻
 
 
 ---
@@ -3334,11 +3358,65 @@ Your feedback will be used to help improve Google Translate
 ---
 ### 美国务院太空产业考察团访台寻商机，萧美琴：太空领域攸关台湾安全与韧性通讯
 
-*2026-12-11 21:18｜锺辰芳*
+*2026-12-11 21:18*
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261214030331im_/https:/gdb.voanews.com/1dce92ba-5416-40bd-10e5-08df3f223b28_cx0_cy5_cw0_w250_r1_s.jpg?w=800&quality=75" alt="台湾副总统萧美琴(左7)在台北总统府会晤美国国务院太空产业伙伴机会考察团。左6为美国在台协会处长谷立言。(台湾总统府12月9日发布照片)"></div><p align="center"><em>台湾副总统萧美琴(左7)在台北总统府会晤美国国务院太空产业伙伴机会考察团。左6为美国在台协会处长谷立言。(台湾总统府12月9日发布照片)</em></p>
+Powered by Translate
 
-由美国国务院组织的一个太空产业考察团本星期访问了台湾，与台湾政府和产业界领袖会晤，探讨如何强化美台商业太空领域的合作。台湾副总统萧美琴在会晤代表团时表示，太空领域对台湾安全至关重要，尤其是台湾对外连结的海底电缆经常遭到“蓄意破坏”，太空通讯对台湾强化韧性通讯与备援能力更是关键一环。
+<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/googlelogo/1x/googlelogo_color_42x16dp.png?w=800&ssl=1&quality=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
+
+下一页
+
+关闭 上一页 下一页
+
+<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/img/player-spinner.png?w=800&ssl=1&quality=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
+
+<div align="center"><img src="https://www.voachinese.com/a/us-commercial-space-delegation-visited-taiwan-as-island-viewed-space-as-critical-to-its-national-security-20261211/8234061.html" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
+
+此图片内容敏感，有些人可能会觉得反感或不安。 点击显示
+
+Print Options:
+
+* - [x] 图片 * - [x] Multimedia
+
+* - [x] Embedded Content * - [x] 评论
+
+取消 打印
+
+Link has been copied to clipboard
+
+关注我们
+
+检索
+
+<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-compact.svg?cb=325" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+
+<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo.svg?cb=325" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+
+直播
+
+<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=800&ssl=1&quality=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=800&ssl=1&quality=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
+
+美国务院太空产业考察团访台寻商机，萧美琴：太空领域攸关台湾安全与韧性通讯
+
+分享
+
+* 复制链接 * Facebook * Twitter * WhatsApp * WhatsApp * Telegram * Line * Line * Email
+
+VOA快讯
+
+中国时间 19:28 2026年12月15日 星期二
+
+* 锺辰芳
+
+2026年12月12日 05:18
+
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/1dce92ba-5416-40bd-10e5-08df3f223b28_cx0_cy5_cw0_w1023_r1_s.jpg?w=800&ssl=1&quality=75" alt="Image 9: 台湾副总统萧美琴(左7)在台北总统府会晤美国国务院太空产业伙伴机会考察团。左6为美国在台协会处长谷立言。(台湾总统府12月9日发布照片)"></div><p align="center"><em>Image 9: 台湾副总统萧美琴(左7)在台北总统府会晤美国国务院太空产业伙伴机会考察团。左6为美国在台协会处长谷立言。(台湾总统府12月9日发布照片)</em></p>
+
+台湾副总统萧美琴(左7)在台北总统府会晤美国国务院太空产业伙伴机会考察团。左6为美国在台协会处长谷立言。(台湾总统府12月9日发布照片)
+
+华盛顿 — 由美国国务院组织的一个太空产业考察团本星期访问了台湾，与台湾政府和产业界领袖会晤，探讨如何强化美台商业太空领域的合作。台湾副总统萧美琴在会晤代表团时表示，太空领域对台湾安全至关重要，尤其是台湾对外连结的海底电缆经常遭到“蓄意破坏”，太空通讯对台湾强化韧性通讯与备援能力更是关键一环。
 
 美国在台协会(AIT)星期五(12月11日)在其社交媒体平台脸书(Facebook)上的帐号发文说，美国国务院太空产业“伙伴机会考察团”(Partnership Opportunity Delegation, POD)于12月7日至9日访问了台湾，与当地产业、官方和学界领袖会晤，共同探索如何强化商业太空领域的合作，考察团成员包括美国国务院官员及美国商业太空产业具代表性的专业人士。
 
@@ -3360,59 +3438,45 @@ AIT指出，美台在开创性太空科技领域携手合作，是从1990年代�
 
 阿尔忒弥斯是美国国家航空航天局(NASA)主导，有多国参与的载人月球探索计划，此计划旨在将宇航员再度送上月球，建立可持续驻留机制，并探索更多月球的科学奥秘、经济益处，为未来登陆火星的任务积累更多经验，该计划也支持并鼓励私营公司的参与。
 
-標籤：印太、科技、台湾、每日要闻
+打印
 
+This item is part of
 
----
-### 日本在北海道部署远程导弹，分析人士：这是事关东北亚安全的里程碑事件
+* #### 台湾经济部：正与美国合作调查超级智能服务器转运中国一事 * #### 台湾外长林佳龙感恩节之际强调台美之间的“共生”伙伴关系 * #### 美台海关执法人员举行研讨会，合作打击跨国犯罪 * #### 台外长林佳龙访德州会美政要，推Taiwan Tower打造双向投资一站式平台 * #### 美台签署备忘录启动“台湾学人”项目让联邦雇员在台政府部门工作 * #### VOA专访：台湾出生的NASA宇航员林琪儿的“美国梦”
 
-*2026-12-11 21:02｜吴心欣*
+关闭
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261212101319im_/https:/gdb.voanews.com/4091ff75-a976-4003-c387-08df3efe370f_w250_r1_s.jpg?w=800&quality=75" alt="资料照片：日本自卫队队员在东京防卫省入口处执勤(2026年4月6日)"></div><p align="center"><em>资料照片：日本自卫队队员在东京防卫省入口处执勤(2026年4月6日)</em></p>
+* 关注我们
 
-星期五(12月11日)，日本证实已在北海道部署远程导弹“25式高速滑翔弹”。中国和俄罗斯对此部署提出抗议。不过也有分析人士认为，此项部署是东北亚安全的里程碑事件，预计将对东北亚地区安全带来积极影响。
+* * * * * * * * * *
 
-日本防卫大臣小泉进次郎(Shinjiro Koizumi)星期五在内阁会议后的记者会上宣布，日本当天已在北海道的上富良野驻地部署了远程导弹“25式高速滑翔弹”。
+* 网上服务
 
-该型导弹射程达数百公里，具备高超音速飞行和滑翔变轨能力，且难以被传统防空系统拦截，防卫省此前称其可在紧急情况下作为拥有“反击能力”的装备使用。
+* 卫星信息
 
-上富良野驻地靠近千岛群岛。该群岛南部四个岛屿二战前属于日本，二战末期被苏联占领，此后一直由俄罗斯实际控制。日俄两国几十年来因日本所称的“北方四岛”归属问题长期争议不断。
+* 其他信息
 
-俄罗斯外交部12月8日发布通报称，12月7日已向日本驻俄大使馆提出抗议。俄方称，上富良野距离“俄罗斯领土”库纳希尔岛只有大约200公里，此举对俄罗斯安全构成直接威胁，若日本付诸实施，俄方将不得不采取反制措施。
+中国时间
 
-日本称库纳希尔岛为国后岛，是“北方四岛”之一。
+XS
 
-针对俄罗斯方面提出的抗议，小泉进次郎声称，俄方的担忧没有依据，日本并非出于军事对抗的考虑实施相关部署。
+SM
 
-北京方面也在星期五提出抗议。中国外交部发言人毛宁在当天的例行记者会上回答记者提问时，称日本此次部署超出了“专守防卫”范畴，是以“防卫”为名行“军事扩张”之实，暴露日本“再军事化”的动向。
+MD
 
-日本秋田国际教养大学(Akita International University)全球研究项目学者陈宥桦告诉美国之音(VOA)，自安倍时代起,日本一直在进行这种“防区外拦截并消灭入侵部队”的规划，目的是增强日本的阻绝式吓阻能力，也就是“透过让对手认知到侵略目的无法达成，而自动放弃侵略”。
+LG
 
-陈宥桦表示，日本这一部署是为了“因应战后以来因中国与俄罗斯所造成的严峻安全环境，是个防御性的作为，部署过程与目的都相当透明。”
+<div align="center"><img src="https://i3.wp.com/t.co/i/adsct?w=800&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
-加拿大曼尼托巴大学(University of Manitoba)防务与安全研究中心学者赖小刚也持类似的观点。 赖小刚告诉美国之音说：“它标志着日本以更为积极的态度承担起自己的安全责任，也标志着日本国防工业的新水平。”
+<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=800&ssl=1&quality=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
-居住在日本秋田的陈宥桦告诉美国之音，虽然日本《读卖新闻》与日本国际问题研究所今年的民调显示，74%的日本人赞成强化日本的防卫能力，但居住在导弹部署地附近的居民还是会有“避邻效应”。
+<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=800&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
-陈宥桦表示，目前上富良野驻地附近有部分居民抗议，担心导弹意外爆炸或者上富良野会成为敌国的攻击目标；不过，陈宥桦强调，该部署对整体印太区域而言，代表着日本“对于承担自身、乃至印太地区的防卫责任与稳定，一直都采取实际作为而非只是口号，不会因它国施压而停止”。
+Original text
 
-曾是解放军中校的赖小刚指出，“25式高速滑翔弹” 的部署是事关东北亚安全的里程碑事件。他说：“这会有效增强民主国家海上联盟的军事威慑，也会巩固东北亚以及整个西太平洋的安全与稳定”。
+Rate this translation
 
-11月17日，日本防卫省通报称，两架疑似俄罗斯军机短暂进入了日本西南沿海的领空，日本航空自卫队随即紧急出动战机应对。据日本媒体报道，这是自2013年以来，日方首次确认有飞机沿类似航线进入日本领空。
-
-日本防卫大臣小泉进次郎称此次侵入是对日本主权的严重侵害及安全威胁。内阁官房长官木原稔(Minoru Kihara)也通过外交渠道向俄方提出强烈抗议，并要求采取措施防止此类事件再次发生。
-
-自10月以来，日本《北海道新闻》一位记者在俄罗斯因涉嫌间谍活动被拘留，同时日本烟草公司在俄四家制造实体于11月被俄方“临时管理”，其控制权移交至一家俄罗斯公司，再加上双方长期以来的领土争端，日俄关系持续恶化。
-
-日本防卫省今年3月底在熊本市首次部署了具备“反击能力”的远程导弹“25式陆基反舰导弹”，当时外界普遍认为这是日本防卫政策向“反击能力”转型的重要一步。
-
-根据日本共同社星期五的报道，与“25式陆基反舰导弹”同系列的舰载型预计在2026年末完成研发、2027年度起在护卫舰“照月”号开始运用；机载型则计划2027年度搭载到F-2战机性能提升型。
-
-陈宥桦告诉美国之音，日本在熊本部署不同类型的远程导弹，也暗示了“俄罗斯与中国一直是日本认为的两个潜在对手” 。
-
-美国战争部在回复美国之音请求置评的电邮中，表示对日本部署远程导弹一事“无可置评”。
-
-標籤：印太、军事、每日要闻
+Your feedback will be used to help improve Google Translate
 
 
 ---
@@ -3758,7 +3822,7 @@ Link has been copied to clipboard
 
 VOA快讯
 
-中国时间 11:59 2026年12月15日 星期二
+中国时间 19:28 2026年12月15日 星期二
 
 * 郑裕文
 
@@ -3832,15 +3896,15 @@ LG
 
 <div align="center"><img src="https://i3.wp.com/t.co/i/adsct?w=800&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=800&ssl=1&quality=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
+<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=800&ssl=1&quality=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=800&ssl=1&quality=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
 
 Original text
 
 Rate this translation
 
 Your feedback will be used to help improve Google Translate
-
-<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=800&ssl=1&quality=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
 
 
 ---
@@ -5838,15 +5902,139 @@ Your feedback will be used to help improve Google Translate
 ---
 ### 2026年回顾：遇害记者人数减少，但全球新闻自由状况恶化，中国关押记者最多
 
-*2026-12-09 23:43｜美国之音*
+*2026-12-09 23:43*
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261211060435im_/https:/gdb.voanews.com/f171ae6b-af90-4a3d-a0b6-5e3e71cb8974_cx0_cy5_cw0_w250_r1_s.jpg?w=800&quality=75" alt="资料照片：在墨西哥坎佩切，独立报纸《Tribuna》的前新闻编辑室内散落着一些照片。该报已于两年前停刊。（2026年9月17日）"></div><p align="center"><em>资料照片：在墨西哥坎佩切，独立报纸《Tribuna》的前新闻编辑室内散落着一些照片。该报已于两年前停刊。（2026年9月17日）</em></p>
+Powered by Translate
 
-国际媒体监督组织星期三(12月9日)警告说，尽管2026年被杀害或遭监禁的记者人数有所下降，但全球新闻自由状况出现恶化，其中，中东和拉丁美洲被列为对记者而言最危险的地区。 无国界记者(RSF)组织记录到全球共有35名新闻工作者被杀害，这是20年来最低数字，较前一年下降了49%。国际记者联盟(IFJ)则记录到24起死亡事件。 根据无国界记者的年度报告，13名新闻工作者在冲突区被打死，包括七人在加沙和黎巴嫩遇难。该报告说，有21名记者被杀害的方式通常与那些涉有组织犯罪人员有关。 国际记者联盟说，2025年全世界有128名记者被杀害，而无国界记者的最新报告说，2025年遇害记者人数为67人。两组织使用了不同的统计方法。 无国界记者形容死亡人数下降是“具有欺骗性的进步迹象”，其原因主要是冲突区的杀戮减少，特别是在加沙停火之后。 根据这份报告，35名被打死的记者中有18名在拉美遇害，其中墨西哥记录到九起死亡案例，使该国成为无国界记者统计的被杀记者最多的国家。 “新闻工作者没有遭到杀害，也不意味着新闻业没有走向死亡，”无国界记者组织秘书长柏儒廷(Thibaut Bruttin) 对美联社(The Associated Press)表示，“新闻自由的劫掠者已经改变了手法。” 威胁不断加大
+<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/googlelogo/1x/googlelogo_color_42x16dp.png?w=800&ssl=1&quality=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
 
-无国界记者和国际记者联盟的年度报告都提到针对新闻自由不断加大的威胁，包括逮捕、恐吓、无人机袭击和经济压力。 无国界记者在28个国家记录到至少451起针对报道抗议的记者的暴力或妨碍行为。该组织说，65%的案例涉及执法人员侵犯权利。受影响最大的是法国、塞尔维亚和阿尔巴尼亚。 在无国界记者组织评估的180个国家和地区中，超过半数的新闻自由状况首次被评为“困难”或“非常严重”。 无国界记者的统计显示，全球46个国家共有474名记者被拘押，国际记者联盟的记录则为475人。两组织均指出，中国是全球关押记者人数最多的国家。 两家监督组织警告说，政府和犯罪组织越来越利用逮捕、滥讼、限制准入、经济压力和网上骚扰来威胁或破坏新闻行业。 无国界记者秘书长柏儒廷说：“新闻行业正在达到一个临界点。” 国际记者联盟祖利亚娜·莱内斯(Zuliana Lainez)呼吁加强对新闻工作者的国际保护。 她说：“我们需要国际工具来追究那些针对、恐吓和杀害新闻工作者的人。” 无国界记者的 2026年指数 对180个国家和地区作出评估，该报告将挪威列为新闻最自由的国家，这是挪威连续10年高居榜首。 美国被该报告列在第64位。按照第一名为最佳、第180名为最差的排序，俄罗斯的排名为172，中国、朝鲜、厄立特里亚在该指数中垫底，排名分别是178、179和180。
+下一页
 
-標籤：人权、中国、全球议题、新闻自由、每日要闻
+关闭 上一页 下一页
+
+<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/img/player-spinner.png?w=800&ssl=1&quality=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
+
+<div align="center"><img src="https://www.voachinese.com/a/press-freedom-worsens-globally-in-2026-despite-fewer-journalist-deaths-20261209/8233082.html" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
+
+此图片内容敏感，有些人可能会觉得反感或不安。 点击显示
+
+Print Options:
+
+* - [x] 图片 * - [x] Multimedia
+
+* - [x] Embedded Content * - [x] 评论
+
+取消 打印
+
+Link has been copied to clipboard
+
+关注我们
+
+检索
+
+<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-compact.svg?cb=325" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+
+<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo.svg?cb=325" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+
+直播
+
+<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=800&ssl=1&quality=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=800&ssl=1&quality=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
+
+2026年回顾：遇害记者人数减少，但全球新闻自由状况恶化，中国关押记者最多
+
+分享
+
+* 复制链接 * Facebook * Twitter * WhatsApp * WhatsApp * Telegram * Line * Line * Email
+
+VOA快讯
+
+中国时间 19:28 2026年12月15日 星期二
+
+* 美国之音
+
+2026年12月10日 07:43
+
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/f171ae6b-af90-4a3d-a0b6-5e3e71cb8974_cx0_cy5_cw0_w1023_r1_s.jpg?w=800&ssl=1&quality=75" alt="Image 9: 资料照片：在墨西哥坎佩切，独立报纸《Tribuna》的前新闻编辑室内散落着一些照片。该报已于两年前停刊。（2026年9月17日）"></div><p align="center"><em>Image 9: 资料照片：在墨西哥坎佩切，独立报纸《Tribuna》的前新闻编辑室内散落着一些照片。该报已于两年前停刊。（2026年9月17日）</em></p>
+
+资料照片：在墨西哥坎佩切，独立报纸《Tribuna》的前新闻编辑室内散落着一些照片。该报已于两年前停刊。（2026年9月17日）
+
+华盛顿 — 国际媒体监督组织星期三(12月9日)警告说，尽管2026年被杀害或遭监禁的记者人数有所下降，但全球新闻自由状况出现恶化，其中，中东和拉丁美洲被列为对记者而言最危险的地区。
+
+无国界记者(RSF)组织记录到全球共有35名新闻工作者被杀害，这是20年来最低数字，较前一年下降了49%。国际记者联盟(IFJ)则记录到24起死亡事件。
+
+根据无国界记者的年度报告，13名新闻工作者在冲突区被打死，包括七人在加沙和黎巴嫩遇难。该报告说，有21名记者被杀害的方式通常与那些涉有组织犯罪人员有关。
+
+国际记者联盟说，2025年全世界有128名记者被杀害，而无国界记者的最新报告说，2025年遇害记者人数为67人。两组织使用了不同的统计方法。
+
+无国界记者形容死亡人数下降是“具有欺骗性的进步迹象”，其原因主要是冲突区的杀戮减少，特别是在加沙停火之后。
+
+根据这份报告，35名被打死的记者中有18名在拉美遇害，其中墨西哥记录到九起死亡案例，使该国成为无国界记者统计的被杀记者最多的国家。
+
+“新闻工作者没有遭到杀害，也不意味着新闻业没有走向死亡，”无国界记者组织秘书长柏儒廷(Thibaut Bruttin) 对美联社(The Associated Press)表示，“新闻自由的劫掠者已经改变了手法。”
+
+威胁不断加大
+
+无国界记者和国际记者联盟的年度报告都提到针对新闻自由不断加大的威胁，包括逮捕、恐吓、无人机袭击和经济压力。
+
+无国界记者在28个国家记录到至少451起针对报道抗议的记者的暴力或妨碍行为。该组织说，65%的案例涉及执法人员侵犯权利。受影响最大的是法国、塞尔维亚和阿尔巴尼亚。
+
+在无国界记者组织评估的180个国家和地区中，超过半数的新闻自由状况首次被评为“困难”或“非常严重”。
+
+无国界记者的统计显示，全球46个国家共有474名记者被拘押，国际记者联盟的记录则为475人。两组织均指出，中国是全球关押记者人数最多的国家。
+
+两家监督组织警告说，政府和犯罪组织越来越利用逮捕、滥讼、限制准入、经济压力和网上骚扰来威胁或破坏新闻行业。
+
+无国界记者秘书长柏儒廷说：“新闻行业正在达到一个临界点。”
+
+国际记者联盟祖利亚娜·莱内斯(Zuliana Lainez)呼吁加强对新闻工作者的国际保护。
+
+她说：“我们需要国际工具来追究那些针对、恐吓和杀害新闻工作者的人。”
+
+无国界记者的 2026年指数 对180个国家和地区作出评估，该报告将挪威列为新闻最自由的国家，这是挪威连续10年高居榜首。
+
+美国被该报告列在第64位。按照第一名为最佳、第180名为最差的排序，俄罗斯的排名为172，中国、朝鲜、厄立特里亚在该指数中垫底，排名分别是178、179和180。
+
+打印
+
+This item is part of
+
+* #### 特朗普：中方对黎智英恨意极深 分析人士：在中共看来，如何处置黎智英关系其存亡 * #### 中国官媒CGTN前外籍雇员揭露其“令人羞耻”的新闻审查机制 * #### 美中互相驱逐对方一名记者后，美国誓言反制北京压制美国媒体 * #### 研究揭示：中国官方宣传语料已渗入全球人工智能系统 * #### 2026年世界新闻自由指数显示，中国是全世界最大的记者监狱 * #### “放了他吧”：克里斯·史密斯议员接受VOA专访，盼特朗普总统当面要求习近平释放黎智英
+
+关闭
+
+* 关注我们
+
+* * * * * * * * * *
+
+* 网上服务
+
+* 卫星信息
+
+* 其他信息
+
+中国时间
+
+XS
+
+SM
+
+MD
+
+LG
+
+<div align="center"><img src="https://i3.wp.com/t.co/i/adsct?w=800&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+
+<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=800&ssl=1&quality=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=800&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+
+Original text
+
+Rate this translation
+
+Your feedback will be used to help improve Google Translate
 
 
 ---
@@ -6412,62 +6600,6 @@ Your feedback will be used to help improve Google Translate
 
 *2026-11-10 16:47*
 
-Powered by Translate
-
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/googlelogo/1x/googlelogo_color_42x16dp.png?w=800&ssl=1&quality=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
-
-下一页
-
-关闭 上一页 下一页
-
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/img/player-spinner.png?w=800&ssl=1&quality=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
-
-<div align="center"><img src="https://www.voachinese.com/a/ukraine-russia-and-us-open-first-three-way-talks-since-february-in-abu-dhabi-20261110/8220987.html" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
-
-此图片内容敏感，有些人可能会觉得反感或不安。 点击显示
-
-Print Options:
-
-* - [x] 图片 * - [x] Multimedia
-
-* - [x] Embedded Content * - [x] 评论
-
-取消 打印
-
-Link has been copied to clipboard
-
-关注我们
-
-检索
-
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-compact.svg?cb=325" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
-
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo.svg?cb=325" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
-
-直播
-
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=800&ssl=1&quality=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=800&ssl=1&quality=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
-
-美国、乌克兰、俄罗斯在阿布扎比开启今年2月以来的首次三方会谈
-
-分享
-
-* 复制链接 * Facebook * Twitter * WhatsApp * WhatsApp * Telegram * Line * Line * Email
-
-VOA快讯
-
-中国时间 12:00 2026年12月15日 星期二
-
-* 美国之音
-
-2026年11月11日 00:47
-
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/0cfac005-8c75-4e85-0ab6-08df3efe32e2_cx0_cy10_cw0_w1023_r1_s.jpg?w=800&ssl=1&quality=75" alt="Image 9: 由美国主导的乌克兰与俄罗斯谈判星期二(2026年11月10日)在阿布扎比展开。"></div><p align="center"><em>Image 9: 由美国主导的乌克兰与俄罗斯谈判星期二(2026年11月10日)在阿布扎比展开。</em></p>
-
-由美国主导的乌克兰与俄罗斯谈判星期二(2026年11月10日)在阿布扎比展开。
-
 来自俄罗斯、乌克兰和美国的代表团星期二(11月10日)在阿布扎比举行了自从今年2月以来的首次三方和平谈判。美国一名特使表示，过去几个星期与双方的接触已“缩小了分歧”。
 
 美国特使、唐纳德·特朗普(Donald Trump)总统的女婿贾里德·库什纳(Jared Kush)在宣布会议开始时表示，美方对弥合剩下的分歧有“一些好主意”。
@@ -6479,6 +6611,8 @@ VOA快讯
 美国阐述其做法
 
 库什纳星期一在X平台上写道：“这个过程的重要部分是鼓励各方开始认真思考战争结束后的情况。”他说，俄罗斯和欧洲方面最终需要就影响他们的安全安排进行直接对话。
+
+> Statement on Meeting Between the United States, Ukraine, and European Partners: Ahead of the upcoming trilateral discussions with Russia, representatives of the United States, Ukraine, and European partners met to continue their close coordination on efforts to end the war in Ukraine and establish the conditions for a durable peace, including support for robust security guarantees as part of any settlement. Discussions took place collaboratively between the United States, Ukraine, and European partners, reflecting their shared objectives, ongoing consultations, and commitment to Euro-Atlantic security. Participants emphasized that any future arrangements must respect sovereignty, territorial integrity, independent decision-making, and provide credible security guarantees for Ukraine. The shared objective is to develop a practical and mutually reinforcing security framework that strengthens Ukraine’s long-term security and builds the confidence necessary to reach a negotiated settlement. Alongside a central focus on a lasting peace, the discussion covered how to build upon existing European security institutions and agreements following the conclusion of the war in Ukraine. Participants further recognized that addressing post-war security concerns and reducing the risk of conflict are essential. They discussed how to ensure strong mechanisms for managing risk and avoiding dangerous escalation. The participants reaffirmed their shared commitment to a strong post-war European security architecture and arrangements, and were clear that a strong NATO will remain central to Euro-Atlantic collective defense. The United States, Ukraine, and European partners will continue working in close partnership throughout the negotiating process, with the shared objective of moving toward broader multilateral discussions involving European partners and achieving a comprehensive and lasting peace. > > — Jared Kushner (@jaredkushner) November 10, 2026
 
 星期一在与记者的电话会议上，一名美国高级官员表示，华盛顿已要求莫斯科接受一项以北约共同防御承诺为模型的美国对乌克兰的安全保障。这位官员说，双方私下里对领土问题都有“一点灵活性”，但在了解战后安全状况之前，双方不太可能就边界问题达成共识。
 
@@ -6512,45 +6646,7 @@ VOA快讯
 
 另一方面，莫斯科表示其防空系统拦截了155架乌克兰无人机。
 
-打印
-
 This item is part of
-
-* #### 美乌俄三方会谈在阿布扎比举行，卢比奥称美方是唯一能促成俄乌谈判的国家 * #### 在阿布扎比会谈前，美国寻求为乌克兰提供北约式的安全保障 * #### 七国集团外长聚首巴黎，首要议题包括伊朗与乌克兰 * #### 美国特使:阿布扎比会谈目标是促使俄罗斯和乌克兰讨论战后安全 * #### 俄罗斯在乌克兰南部向救援人员发动袭击，泽连斯基称其是“彻头彻尾的冷酷与残暴” * #### 俄罗斯袭击乌克兰援助点造成的死亡人数升至53人
-
-关闭
-
-* 关注我们
-
-* * * * * * * * * *
-
-* 网上服务
-
-* 卫星信息
-
-* 其他信息
-
-中国时间
-
-XS
-
-SM
-
-MD
-
-LG
-
-<div align="center"><img src="https://i3.wp.com/t.co/i/adsct?w=800&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
-
-<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=800&ssl=1&quality=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=800&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
-
-Original text
-
-Rate this translation
-
-Your feedback will be used to help improve Google Translate
 
 
 ---
@@ -10262,21 +10358,21 @@ Link has been copied to clipboard
 
 <div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=800&ssl=1&quality=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
 
+VOA快讯
+
+中国时间 19:29 2026年12月15日 星期二
+
+* 美国之音
+
+2026年12月3日 04:59
+
 因与伊朗交易有关联，美国财政部制裁巴基斯坦某银行阿联酋分行
 
 分享
 
 * 复制链接 * Facebook * Twitter * WhatsApp * WhatsApp * Telegram * Line * Line * Email
 
-VOA快讯
-
-中国时间 14:02 2026年12月15日 星期二
-
-* 美国之音
-
-2026年12月3日 04:59
-
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/78718a7e-3395-4b82-80dc-4aab0ed0977c_w1023_r1_s.jpg?w=800&ssl=1&quality=75" alt="Image 8: 资料照片：美国财政部长斯科特·贝森特(Scott Bessent)抵达白宫，出席一年一度的感恩节火鸡赦免仪式。(2026年11月24日)"></div><p align="center"><em>Image 8: 资料照片：美国财政部长斯科特·贝森特(Scott Bessent)抵达白宫，出席一年一度的感恩节火鸡赦免仪式。(2026年11月24日)</em></p>
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/78718a7e-3395-4b82-80dc-4aab0ed0977c_w250_r1_s.jpg?w=800&ssl=1&quality=75" alt="Image 8: 资料照片：美国财政部长斯科特·贝森特(Scott Bessent)抵达白宫，出席一年一度的感恩节火鸡赦免仪式。(2026年11月24日)"></div><p align="center"><em>Image 8: 资料照片：美国财政部长斯科特·贝森特(Scott Bessent)抵达白宫，出席一年一度的感恩节火鸡赦免仪式。(2026年11月24日)</em></p>
 
 资料照片：美国财政部长斯科特·贝森特(Scott Bessent)抵达白宫，出席一年一度的感恩节火鸡赦免仪式。(2026年11月24日)
 
@@ -10325,10 +10421,6 @@ SM
 MD
 
 LG
-
-<div align="center"><img src="https://i3.wp.com/t.co/i/adsct?w=800&ssl=1&quality=75" alt="Image 9"></div><p align="center"><em>Image 9</em></p>
-
-<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=800&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
 
 ---

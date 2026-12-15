@@ -1,3 +1,13 @@
+### Australians hospitalised after IV 'wellness' infusions, prompting investigation
+
+*2026-12-15 11:22｜Stephanie Dalzell*
+
+At least six Australians have been hospitalised after receiving compounded IV "wellness" infusions, prompting health authorities to warn that the products can cause serious harm.
+
+標籤：Health、Doctors and Medical Professionals、Medical Procedures、Social Media
+
+
+---
 ### Gisèle Pelicot 'counting on' Joanne Young to continue fight for justice
 
 *2026-12-15 09:52*
@@ -235,13 +245,3 @@ The opposition has called the timing of the figures, which the government has be
 The South Australian transport minister has slammed unsafe behaviour around railway crossings after a mother and child were nearly hit by an oncoming train.
 
 標籤：Road Accidents and Incidents、Public Transport、Trains
-
-
----
-### Family waits for answers 14 years after Victorian teen vanishes in bush
-
-*2026-12-15 04:40｜Laura Mayers*
-
-A Coroners Court hearing has heard about the night when Donny Govan, 16, ran into bushland near Echuca, in Victoria's north, and was never seen again.
-
-標籤：Missing Person、Courts

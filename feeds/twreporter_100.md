@@ -116,7 +116,7 @@
 
 這個分析方法存在兩項限制，第一項在於衛星影像解析度僅10公尺，且每一格的面積比大多數的樹冠還大，所以較容易偵測大面積的減少，而零星移除或樹冠修剪情形，較不容易偵測，這導致低估樹冠減少值；第二項限制是模型可判斷天數不足3天的區域，會被排除不列入計算，以及衛星影像還存在雲層干擾與高樓陰影等情形，這導致可分析的面積減少。因此最終分析結果的樹冠減少數值為低估值，但2024到2026年的數值變化仍顯示城市樹冠減少。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261214095223-a99389d00fc43bd35adca04899844b01-w400.jpg&q=75" alt="砍樹爭議頻傳，行道樹移除前如何好好說再見？"></div><p align="center"><em>砍樹爭議頻傳，行道樹移除前如何好好說再見？</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261214095223-a99389d00fc43bd35adca04899844b01-w400.jpg?w=800&ssl=1&quality=75" alt="砍樹爭議頻傳，行道樹移除前如何好好說再見？"></div><p align="center"><em>砍樹爭議頻傳，行道樹移除前如何好好說再見？</em></p>
 
 「如果一棵樹在森林裡倒下，沒有人聽見的話，那它有發出聲音嗎？」近來北市砍樹風波不斷，護樹人士批評市府僅張貼一紙施工公告，缺乏資訊說明與公民參與。樹木倒伏將對人車造成威脅，但在移除之前，如何跟樹好好說再見？
 
@@ -460,7 +460,7 @@
 
 一棵樹死亡、倒下，是結果而不是原因。當政府提出「都市綠蔭倍增計畫」，專家提醒，若管理制度、專業人才、預算沒有跟上，種錯樹種、欠缺養護，都可能讓看似正常的都市樹木，在多年後成為安全風險。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261214202446-f65306a2139f01b1cae44d29fef1f745-w400.png&q=75" alt="都市樹蔭"></div><p align="center"><em>都市樹蔭</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261214202446-f65306a2139f01b1cae44d29fef1f745-w400.png?w=800&ssl=1&quality=75" alt="都市樹蔭"></div><p align="center"><em>都市樹蔭</em></p>
 
 《報導者》分析衛星雲圖資料，粗略計算台北市、台中市區、高雄市區的都市綠蔭狀況，發現台北市的樹冠覆蓋率達到27.5%最高，而高雄市區僅有11.8%、台中市區更只有10.5%，且三大都會區的樹冠覆蓋率近年都有衰退情況。
 
@@ -612,7 +612,7 @@
 
 *2026-12-12 16:00*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-header-white.release.svg&q=75" alt="The Reporter Logo"></div><p align="center"><em>The Reporter Logo</em></p>
+<div align="center"><img src="https://www.twreporter.org/images/logo/logo-header-white.release.svg" alt="The Reporter Logo"></div><p align="center"><em>The Reporter Logo</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261207010617-bc1bfa88e3f692ac3d1fa70ab1ea6236-mobile.jpg&q=75" alt="單人自由移動式VR作品《雲在兩千米》於北師美術館展出。（攝影／謝佩穎）"></div><p align="center"><em>單人自由移動式VR作品《雲在兩千米》於北師美術館展出。（攝影／謝佩穎）</em></p>
 
@@ -1648,7 +1648,7 @@ MOMO也來了，他掛心這些散落在海外的青年夥伴，因此若有機�
 
 台灣以最密集、最嚴苛的海上賽鴿競翔聞名，卻沒有主管機關與法律規範。動保團體的抗議與賽鴿團體的沉默，多年來如平行線。禁止海上賽鴿公投2024年底被中選會駁回後，此事能有更多對話空間嗎？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-header-white.release.svg&q=75" alt="The Reporter Logo"></div><p align="center"><em>The Reporter Logo</em></p>
+<div align="center"><img src="https://www.twreporter.org/images/logo/logo-header-white.release.svg" alt="The Reporter Logo"></div><p align="center"><em>The Reporter Logo</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20241231160921-a89c80eaec2f5373e9afaf65fac156b9-mobile.jpg&q=75"></div>
 
@@ -1876,7 +1876,7 @@ PETA議題活動專員林婷憶指出，從台灣的《動保法》角度思考�
 
 「每一案都有故事，『無人來拜』還是會『毋甘』。我是佛教徒，平常就順便幫往生者唸經；如果剛好有法會，我會去寫個牌位，多給往生者一道祝福。既然要做，就要做好一點，視為家中長輩過世，幫他入土為安。畢竟有緣碰到了嘛。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-header-white.release.svg&q=75" alt="The Reporter Logo"></div><p align="center"><em>The Reporter Logo</em></p>
+<div align="center"><img src="https://www.twreporter.org/images/logo/logo-header-white.release.svg" alt="The Reporter Logo"></div><p align="center"><em>The Reporter Logo</em></p>
 
 5年來，「有名無主」案從2020年74件攀升至2025年730件。這些往生者可能經過3天、1個月才被發現，人生最後一哩路，即便有親屬，但卻無人認領遺體。
 
@@ -2332,7 +2332,7 @@ PETA議題活動專員林婷憶指出，從台灣的《動保法》角度思考�
 
 《報導者》使用3D取景技術，重建小學通學區場景，希望讀者能透過小學生POV，體驗到全台各地通學路上潛藏哪些各種道路工程不足造成的車禍風險？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-header-white.release.svg&q=75" alt="The Reporter Logo"></div><p align="center"><em>The Reporter Logo</em></p>
+<div align="center"><img src="https://www.twreporter.org/images/logo/logo-header-white.release.svg" alt="The Reporter Logo"></div><p align="center"><em>The Reporter Logo</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261006155957-dab79c983f8438f3d0789642bcb57e75-mobile.jpg&q=75"></div>
 
@@ -3380,7 +3380,7 @@ EP11、EP12｜ 最熱門的蝸居、最奇葩的裝潢：台灣租屋市場的�
 
 拆開相機，破壞感光元件，把底片放進食物裡燉煮與發酵，讓葉片承接人的面容，也讓河流與微生物在影像中留下痕跡。這些不僅是為了證明影像能多奇異，更是提醒觀者：影像不只是被取得的結果，也可以是一段仍在發生的過程。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-header-white.release.svg&q=75" alt="The Reporter Logo"></div><p align="center"><em>The Reporter Logo</em></p>
+<div align="center"><img src="https://www.twreporter.org/images/logo/logo-header-white.release.svg" alt="The Reporter Logo"></div><p align="center"><em>The Reporter Logo</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261111111937-2a92eda24aa1b1e5c44b636ceac47ad4-mobile.jpg&q=75" alt="阿根廷藝術家Kümei Kirschmann的《Family Glitch》系列作品局部。透過在掃描家庭老照片時刻意移動影像，產生錯位、扭曲與色彩分離的效果，探索家庭記憶在保存與重新觀看過程中的變化。（攝影／鄭宇辰）"></div><p align="center"><em>阿根廷藝術家Kümei Kirschmann的《Family Glitch》系列作品局部。透過在掃描家庭老照片時刻意移動影像，產生錯位、扭曲與色彩分離的效果，探索家庭記憶在保存與重新觀看過程中的變化。（攝影／鄭宇辰）</em></p>
 
@@ -3592,7 +3592,7 @@ Isabelle長期探索生命與檔案之間的交會點，培養皿一直是她創
 
 資深演員、導演張艾嘉所帶領的評審團，選出一份分布平均的得獎名單。不過，無論星光大道、頒獎舞台，融匯華語、粵語、英語、韓語、日語，還有來自馬來西亞、新加坡的聲音，金馬獎匯集各方能量。來自多元背景的電影工作者，將「華語」電影拓展成海納百川的一方江湖。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-header-white.release.svg&q=75" alt="The Reporter Logo"></div><p align="center"><em>The Reporter Logo</em></p>
+<div align="center"><img src="https://www.twreporter.org/images/logo/logo-header-white.release.svg" alt="The Reporter Logo"></div><p align="center"><em>The Reporter Logo</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261123011031-ccde8fa367d4c0ef190404c53d287ba3-mobile.jpg&q=75"></div>
 

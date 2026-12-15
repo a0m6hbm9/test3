@@ -1,8 +1,78 @@
+### 安益有意会晤砂盟 阿邦佐持开放态度
+
+*2026-12-15 11:12｜Jeeridyne*
+
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-15-at-1.26.46-PM.jpeg?w=800&ssl=1&quality=75"></div>
+
+（古晋15日讯）在本届砂选举中以独立候选人身份赢得牛麻议席的安益查纳，日前表达有意与砂盟会面的意愿，砂盟主席拿督巴丁宜丹斯里阿邦佐哈里表示，他对此持开放态度，也愿意听取对方想法。
+
+“我并不清楚。他想见面，那就见吧！我的大门始终敞开。至于他想说些什么，我也必须先了解。”
+
+阿邦佐哈里今日为国家人口及家庭发展局（LPPKN）家庭中心主持开幕仪式后，在记者会上这么表示。
+
+据了解，安益查纳原本是砂盟旗下砂人民党的牛麻区原任议员，但在本届砂选举中未获党内提名，随后宣布退出砂人民党，并以独立候选人身份上阵。
+
+他最终获得4796张选票，以610张多数票击败砂盟候选人亚历山大唐纳，以及砂达雅党候选人特德温，成功守住牛麻议席，也成为本届砂选举唯一胜出的独立候选人。
+
+安益查纳胜选后重申亲砂盟政治立场，并表达希望与砂盟最高领导层会面的意愿，以商讨未来政治方向及合作关系。
+
+
+---
+### 砂盟赢77席肩负更大责任 阿邦佐放眼2030后发展
+
+*2026-12-15 11:06｜Jeeridyne*
+
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-15-at-1.26.50-PM.jpeg?w=800&ssl=1&quality=75"></div>
+
+（古晋15日讯）刚落幕的第13届砂选举，砂盟赢得82个议席中的77席，较上届增加一席，继续以绝对多数掌握砂议会主导权。
+
+砂总理兼砂盟主席拿督巴丁宜丹斯里阿邦佐哈里指出，人民给予砂盟强大执政委托，也意味着砂盟肩负更重大责任，必须着眼长远，为2030年及之后发展做好规划。
+
+阿邦佐哈里感谢砂人民对砂盟信任与支持，让砂盟再次获得人民委托，继续领导砂政府。
+
+他说，面对新一届执政任期，砂盟除了关注2030年发展目标，也必须提前规划更长远发展方向，同时兼顾年轻一代潜力，以及年长一代所累积的经验。
+
+阿邦佐哈里今日为国家人口及家庭发展局（LPPKN）家庭中心主持开幕仪式后，在记者会上这么表示。
+
+“感谢人民对砂盟信任，让我们赢得77个议席，比上届76席多了一席。因此，我们肩负的责任也更大。这就是为何我并不急于作出决定（组内阁），因为我们必须考虑2030年之后的发展方向。“
+
+“到了2030年，我们当然要看看年轻一代和年长一代各自能发挥什么作用，以及他们所具备的经验。只要有经验，就没有问题。”
+
+
+---
+### 《本草纲目》传世数百年 古方记载仍须科学审视
+
+*2026-12-15 10:52｜Jeeridyne*
+
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-15-at-5.40.35-PM.jpeg?w=800&ssl=1&quality=75"></div>
+
+（古晋15日讯）明代医药学家李时珍耗时27年编纂的《本草纲目》，不仅是中国传统本草学的重要典籍，也在2011年被列入联合国教科文组织《世界记忆名录》，成为具有国际影响力的医学文献。
+
+不过，随着现代医学及科学研究不断发展，书中部分沿袭古代观念的药方，也引发研究者对其科学性及实际应用的讨论。
+
+砂中医研究者陈中兴与来自台湾的中华古传手法研究会会长张定国，日前在古晋交流时指出，研究《本草纲目》除了肯定其历史贡献，也应以现代科学角度审视部分古代药方，区分传统文献记载与经过科学验证的医学知识。
+
+两人指出，《本草纲目》原版所收录的药用物质，不仅包括植物，也涵盖动物、矿物及其他物品。其中，部分附方涉及以日常物件或动物组织入药，在现代科学认知下，相关用药方式已引起不少讨论。
+
+他们举例说，书中部分古代药方曾记载，将吊死者使用过的绳索烧成灰后让病人服用，以作为治疗癫狂方法；另外，也有以寡妇床前土治疗疮症，以及使用屋漏水、古冢中水、车辙中水和三家洗碗水等作为治病用水的记载。
+
+两人认为，这些内容反映了古代社会对疾病、药物及自然现象的认知，也夹杂当时传统观念与民间信仰。因此，阅读和研究这些记载时，有必要结合时代背景，并以现代科学标准加以辨析。
+
+他们指出，随着医学知识不断进步，部分传统药方在清代、民国时期及新中国成立后，陆续受到学界质疑。如何从古籍中保留有价值的医药知识，同时审视缺乏科学依据的内容，是现代中医药研究值得关注的课题。
+
+尽管如此，两人强调，《本草纲目》仍是李时珍毕生心血结晶，也是中国传统医药文化的重要传世著作。
+
+全书收录约1892种药用物质，涵盖植物、动物及矿物等，系统整理当时的药物知识与相关记载，对后世中医药研究及自然科学发展具有重要文献价值。
+
+他们认为，在传承传统中医药文化的同时，也应秉持科学与严谨态度，进一步整理和研究古籍，让传统医药知识在现代社会中获得更准确认识与发展。
+
+
+---
 ### 砂放眼500万人口 释放经济增长潜力
 
 *2026-12-15 10:42｜Jeeridyne*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-15T142737.436.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-15T142737.436.png?w=800&ssl=1&quality=75"></div>
 
 （古晋15日讯）砂放眼将人口增加至500万人，以充分发挥砂经济增长潜力，同时加强人才培育及提升家庭福祉。
 
@@ -34,7 +104,7 @@
 
 *2026-12-15 10:33｜Jeeridyne*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-15-at-1.26.47-PM.jpeg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-15-at-1.26.47-PM.jpeg?w=800&ssl=1&quality=75"></div>
 
 （古晋15日讯）砂计划在未来五年推动经济发展模式转型，将市场重心进一步拓展至国际市场，减少对国内经济活动的依赖，积极迈向“外向型”经济发展。
 
@@ -53,6 +123,150 @@
 他进一步指出，推动经济转型也包括扩大砂企业在国际市场的业务版图，让更多本地企业走向海外，同时为砂子民创造更多国际就业及发展机会。
 
 他以砂手工艺产业为例，指相关产品已成功打入美国市场，不仅有助于提升本地产品的国际知名度，也为砂子民参与海外产品推广及营销活动创造更多机会。
+
+
+---
+### Dua individu ditahan disyaki curi buah sawit
+
+*2026-12-14 14:09｜TVS*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-30.png&q=75"></div>
+
+SARATOK, 14 Dis: Polis menahan dua individu, masing-masing lelaki dan wanita bagi membantu siasatan kes kecurian buah kelapa sawit di sebuah kebun hari ini.
+
+Kedua-dua suspek tempatan berusia 50 dan 35 tahun itu ditahan sepasukan pegawai dan anggota Bahagian Siasatan Jenayah Daerah (BSJD) Saratok di Kampung Nyabor, Kabong, kira-kira jam 12.30 tengah hari.
+
+Ketua Polis Daerah Saratok, DSP Mathew Manggie berkata, tangkapan dilakukan hasil maklumat dan siasatan berhubung laporan kecurian buah sawit di kebun berkenaan.
+
+Menurutnya, pengadu yang merupakan pesara polis berusia 70 tahun menyedari kira-kira 20 tandan buah sawit di kebunnya dipercayai dicuri oleh individu tidak dikenali pada 12 Disember lalu.
+
+“Pengadu mendapati tandan buah sawit pada kira-kira 40 pokok telah dipotong sebelum mengumpulkan 20 tandan yang masih terdapat di pokok untuk dijual kepada sebuah syarikat pemprosesan buah sawit di Kabong.
+
+“Bagaimanapun, pengadu mengesyaki kira-kira 20 tandan lagi telah diambil selepas dimaklumkan anak saudaranya mengenai sebuah kereta Perodua Viva berwarna hitam yang membawa buah sawit di dalam kenderaan itu pada awal pagi kejadian,” katanya dalam kenyataan hari ini.
+
+Beliau berkata, anak saudara pengadu yang melakukan rondaan turut menyoal pemandu lelaki kenderaan berkenaan sebelum kereta itu memecut meninggalkan lokasi.
+
+“Hasil siasatan mendapati kedua-dua suspek dipercayai mengambil 10 tandan buah sawit yang ditinggalkan seorang lelaki di tepi jalan selepas individu berkenaan melarikan diri menggunakan motosikal.
+
+“Suspek kemudian menyimpan buah sawit itu di dalam bonet kereta sebelum kenderaan mereka ditahan oleh anak saudara pengadu ketika dalam perjalanan keluar dari kawasan kebun,” ujarnya.
+
+Polis turut merampas sebuah kereta Perodua Viva yang dipercayai digunakan dalam kejadian itu.
+
+Mathew berkata, kedua-dua suspek didapati negatif dalam ujian saringan air kencing, manakala suspek lelaki mempunyai dua rekod lampau, masing-masing berkaitan Seksyen 324 Kanun Keseksaan dan Seksyen 15(1)(a) Akta Dadah Berbahaya 1952.
+
+Kes disiasat mengikut Seksyen 379 Kanun Keseksaan kerana mencuri.-TVS
+
+
+---
+### Warisan Borneo sumber inspirasi industri seni kreatif
+
+*2026-12-14 13:53｜TVS*
+
+KOTA SAMARAHAN, 14 Dis: Kekayaan seni, budaya dan warisan masyarakat di Borneo berpotensi menjadi sumber inspirasi penting dalam memperkukuh pembangunan industri seni dan kreatif khususnya dalam kalangan generasi muda. Dekan Fakulti Seni Gunaan dan Kreatif (FSGK), Universiti Malaysia Sarawak (UNIMAS), Dr Louis Ringah Kanyan berkata, kepelbagaian ekspresi seni visual serta warisan komuniti di kepulauan Borneo mempunyai nilai tersendiri yang boleh diteroka dan dikembangkan menerusi pendekatan kreatif serta profesional.
+
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/IMG_20261214_202643.jpg.jpeg?w=800&ssl=1&quality=60"></div>
+
+Dekan Fakulti Seni Gunaan dan Kreatif (FSGK), Universiti Malaysia Sarawak (UNIMAS), Dr Louis Ringah Kanyan berkata, kepelbagaian ekspresi seni visual serta warisan komuniti di kepulauan Borneo mempunyai nilai tersendiri yang boleh diteroka dan dikembangkan menerusi pendekatan kreatif serta profesional.
+
+Menurutnya, penganjuran program Ruai FACA 2026 bukan sahaja memberi peluang kepada pelajar mengenali kepelbagaian seni dan budaya tempatan, malah meningkatkan kesedaran mereka terhadap potensi warisan berkenaan sebagai sumber penghasilan karya kreatif.
+
+“Borneo mempunyai hasil seni budaya, ekspresi visual dan warisan komuniti yang sangat kaya. Ini merupakan sumber inspirasi penting kepada pembangunan kreativiti dan industri seni,” katanya.
+
+Beliau berkata demikian ketika menyampaikan ucapan pada majlis perasmian dan penutupan program berkenaan yang berlangsung di halaman FSGK, malam ini.
+
+Louis menjelaskan, kekayaan budaya di Borneo tidak seharusnya dilihat sekadar sebagai warisan yang perlu dipelihara, sebaliknya perlu diteroka dan dikembangkan bagi membuka lebih banyak peluang dalam industri kreatif.
+
+Dalam pada itu, beliau menyifatkan pemilihan tema Rhythm of Borneo bagi penganjuran acara tahunan program Pengurusan Seni itu sebagai pendekatan tepat untuk mengetengahkan identiti serta kepelbagaian budaya rantau berkenaan, termasuk masyarakat di Sabah, Sarawak dan Kalimantan.
+
+Katanya, pendedahan kepada kepelbagaian budaya serantau mampu membantu pelajar memahami kepentingan warisan komuniti sebagai sumber inspirasi dalam menghasilkan karya seni yang mempunyai nilai serta identiti tersendiri.-TVS
+
+
+---
+### Pili bomba jauh, kebakaran sukar dipadam
+
+*2026-12-14 12:51｜TVS*
+
+BINTULU, 14 Dis: Kedudukan pili bomba kira-kira tiga kilometer dari lokasi kejadian menyukarkan operasi memadam kebakaran di tapak pembuangan tandan sawit di Ladang Suburmas, hari ini. Keadaan itu menyebabkan operasi pemadaman tidak dapat dilakukan secara berterusan, dengan hanya kira-kira 30 peratus kawasan kebakaran berjaya dipadamkan dan dikawal.
+
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-10-4.png?w=800&ssl=1&quality=75"></div>
+
+Keadaan itu menyebabkan operasi pemadaman tidak dapat dilakukan secara berterusan, dengan hanya kira-kira 30 peratus kawasan kebakaran berjaya dipadamkan dan dikawal.
+
+Menurut kenyataan Pusat Gerakan Operasi (PGO) Jabatan Bomba dan Penyelamat Malaysia (JBPM) Sarawak, pihaknya menerima panggilan kecemasan berhubung kejadian itu pada jam 12.06 tengah hari.
+
+“Pasukan dari Balai Bomba dan Penyelamat (BBP) Samalaju tiba di lokasi tujuh minit kemudian, iaitu pada jam 12.13 tengah hari, selepas menempuh perjalanan kira-kira enam kilometer.
+
+“Kebakaran melibatkan tapak pembuangan tandan sawit di kawasan ladang seluas kira-kira 0.4 hektar,” menurut kenyataan itu.
+
+Operasi pemadaman dijalankan menggunakan satu aliran hos sepanjang 300 kaki dengan dua pancutan nozel melalui pam jentera, selain bantuan sebuah pam terapung yang menggunakan sumber air terbuka.
+
+Bagaimanapun, keadaan tapak pembuangan tandan sawit serta jarak pili bomba yang jauh menyebabkan bekalan air tidak dapat disalurkan secara berterusan bagi menyokong operasi pemadaman.
+
+Bagi menghalang api daripada terus merebak, pihak bomba turut mengarahkan pihak pengurusan Suburmas membina parit penghadang api ( firebreak ) menggunakan jengkaut.
+
+Operasi pemadaman ditangguhkan pada jam 5.30 petang atas faktor keselamatan anggota bomba dan jentera selepas mengambil kira keadaan di lokasi kejadian.
+
+Seramai lima anggota BBP Samalaju bersama sebuah jentera Fire Rescue Tender (FRT) terlibat dalam operasi berkenaan.-TVS
+
+
+---
+### Polis Indonesia tumpaskan dua sindiket dadah, rampas aset RM1.02 bilion
+
+*2026-12-14 12:54｜TVS*
+
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/IMG_4254.jpg?w=800&ssl=1&quality=75"></div>
+
+JAKARTA, 14 Dis: Polis Indonesia berjaya menumpaskan dua sindiket pengedaran dadah utama yang mencatatkan transaksi kewangan keseluruhan berjumlah Rp4.52 trilion (kira-kira RM1.02 bilion), selain menahan 30 individu dan merampas pelbagai aset yang dipercayai berkaitan kegiatan pengubahan wang haram.
+
+Ketua Polis Indonesia, Jeneral Suyudi Ario Seto berkata, kedua-dua sindiket yang beroperasi di wilayah Jawa Timur dan Kalimantan Timur itu dipercayai membangunkan rangkaian pengedaran dadah serta pengurusan kewangan secara sistematik sejak beberapa tahun lalu.
+
+“Ini merupakan ciri-ciri ketua sindiket dadah berskala besar, berbeza dengan kurier yang ditangkap ketika membawa dadah,” katanya pada sidang media di Ibu Pejabat Polis Indonesia di sini, hari ini.
+
+Beliau berkata, sebahagian besar dadah dipercayai telah diedarkan, manakala hasil kegiatan haram berkenaan ditukar kepada pelbagai bentuk aset bagi menyembunyikan sumber kewangan sindiket.
+
+Menurut Suyudi, hasil siasatan turut mengesan kemungkinan hubungan kedua-dua sindiket dengan pembekal dadah dari Malaysia.
+
+Beliau mengesahkan seorang warga Malaysia yang dikenal pasti menggunakan inisial G dipercayai bertindak sebagai pembekal dadah jenis syabu kepada sindiket yang beroperasi di Jawa Timur.
+
+Selain itu, siasatan turut menunjukkan kemungkinan wujud penglibatan anggota polis dalam kegiatan pengedaran dadah berkenaan.
+
+Dalam sidang media itu, polis turut mempamerkan suspek yang ditahan termasuk individu yang didakwa sebagai ketua sindiket dadah di Kalimantan Timur bersama pelbagai aset yang dirampas.
+
+Suspek daripada kedua-dua sindiket berdepan hukuman berat termasuk hukuman mati atau penjara seumur hidup mengikut undang-undang narkotik Indonesia, selain pertuduhan berkaitan pengubahan wang haram.-TVS
+
+
+---
+### Bunuh kanak-kanak perempuan, Mahkamah Rayuan perintah pasangan bela diri
+
+*2026-12-14 12:05｜Bernama*
+
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2023/10/gavel-on-court-desk-2021-12-09-09-42-59-utc-scaled-e1697452202128.jpg?w=800&ssl=1&quality=75"></div>
+
+PUTRAJAYA, 14 Dis: Mahkamah Rayuan di sini hari ini memerintahkan sepasang suami isteri membela diri terhadap pertuduhan asal membunuh seorang kanak-kanak perempuan berusia tiga tahun.
+
+Panel tiga hakim yang terdiri daripada Datuk Noorin Badaruddin, Datuk Hayatul Akmal Abdul Aziz dan K. Muniandy membenarkan rayuan pihak pendakwaan untuk mengetepikan keputusan Mahkamah Tinggi Muar yang meminda pertuduhan kepada kesalahan mematikan orang dengan salah yang tidak terjumlah kepada kesalahan membunuh, mengikut Seksyen 304(a) Kanun Keseksaan.
+
+Timbalan Pendakwa Raya Allan Suman Pillai mengesahkan perkara itu ketika dihubungi Bernama.
+
+Beliau berkata Hakim Noorin, yang menyampaikan penghakiman sebulat suara itu, memutuskan bahawa Mahkamah Tinggi terkhilaf kerana gagal mematuhi keputusan Mahkamah Rayuan pada 2025 dalam kes PP lwn Ragunathan Selvamani.
+
+Mahkamah mengembalikan kes itu ke Mahkamah Tinggi Muar bagi membolehkan Go Boon Sheng, 48, dan Liew Jin Feng, 40, membela diri terhadap pertuduhan membunuh.
+
+Pasangan itu pada asalnya didakwa bersama-sama membunuh Jorene Lim Zi, yang berusia tiga tahun sembilan bulan, di sebuah rumah di Taman Nagaria, Batu Pahat, Johor, antara 27 dan 29 Mac 2020.
+
+Pada 5 Mac tahun ini, selepas pihak pendakwaan menutup kes, Mahkamah Tinggi meminda pertuduhan itu dan memerintahkan pasangan berkenaan membela diri.
+
+Mereka kemudiannya mengaku tidak bersalah dan minta dibicarakan terhadap pertuduhan yang dipinda itu, namun prosiding ditangguhkan sementara menunggu rayuan pihak pendakwaan di Mahkamah Rayuan.
+
+Mengikut fakta kes, kanak-kanak perempuan yang berada di bawah jagaan pasangan itu dibawa ke Hospital Sultanah Nora Ismail dalam keadaan tidak sedarkan diri pada 29 Mac 2020 sebelum disahkan meninggal dunia pada 6.24 pagi.
+
+Bedah siasat mendapati terdapat 63 kecederaan luaran pada tubuh mangsa yang dipercayai berlaku dalam tempoh 48 jam sebelum kanak-kanak itu disahkan meninggal dunia.
+
+Punca kematian ialah kecederaan akibat hentakan objek tumpul pada tisu lembut pada tubuh mangsa.
+
+Polis turut merampas dua batang rotan dari rumah pasangan itu dan DNA mangsa ditemukan pada satu daripada rotan berkenaan.
+
+Pada prosiding di Mahkamah Rayuan, pasangan itu diwakili peguam Tan Cheng Yee. -TVS
 
 
 ---
@@ -134,143 +348,11 @@
 
 
 ---
-### 济兴善社施医赠药 弘扬药圣济世精神
-
-*2026-12-14 10:51｜Jeeridyne*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-14-at-4.18.35-PM.jpeg&q=75"></div>
-
-（古晋14日讯）古晋德教会济兴善社配合药圣李时珍仙师神诞，举办中医义诊及施医赠药活动，秉持济世为怀的精神，不分种族为有需要民众提供医疗服务，将关爱传递至社区。
-
-济兴善社社长陈瑞兴昨日在活动推介仪式上致词时指出，药圣李时珍毕生钻研医术，亲尝百草，著成传世医学巨著《本草纲目》，为中医学发展作出卓越贡献，其济世救人精神更值得后人传承与弘扬。
-
-他表示，该社将于本周日（20日）上午9时至中午12时，在社址再度举办中医义诊及施医赠药活动，让更多有需要民众受惠。
-
-他也感谢本地中医师陈中兴及陈铭志提供针灸服务，以及中发药业集团（TH Group）赞助“脱苦宝消炎镇痛风湿膏”（NEOBUN）药贴，免费派发予有需要民众。
-
-陈瑞兴指出，济兴善社自成立以来，积极弘扬德教精神，将施医赠药及赈灾济困融入慈善公益事业。创社近两年来，该社已举办多场义诊活动，并深入古晋周边甘榜，为当地居民提供医疗服务。
-
-他表示，该社始终以实际行动践行济世为怀的创社初心，并将于明年初迎来创社两周年庆典。届时，该社将举办大型中医义诊及施医赠药活动，作为系列庆典活动之一，继续守护社区民众健康。
-
-有意参与义诊或欲了解详情的民众，可致电019-8173106或011-36964389询问。
-
-
----
-### Dua individu ditahan disyaki curi buah sawit
-
-*2026-12-14 14:09｜TVS*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-30.png&q=75"></div>
-
-SARATOK, 14 Dis: Polis menahan dua individu, masing-masing lelaki dan wanita bagi membantu siasatan kes kecurian buah kelapa sawit di sebuah kebun hari ini.
-
-Kedua-dua suspek tempatan berusia 50 dan 35 tahun itu ditahan sepasukan pegawai dan anggota Bahagian Siasatan Jenayah Daerah (BSJD) Saratok di Kampung Nyabor, Kabong, kira-kira jam 12.30 tengah hari.
-
-Ketua Polis Daerah Saratok, DSP Mathew Manggie berkata, tangkapan dilakukan hasil maklumat dan siasatan berhubung laporan kecurian buah sawit di kebun berkenaan.
-
-Menurutnya, pengadu yang merupakan pesara polis berusia 70 tahun menyedari kira-kira 20 tandan buah sawit di kebunnya dipercayai dicuri oleh individu tidak dikenali pada 12 Disember lalu.
-
-“Pengadu mendapati tandan buah sawit pada kira-kira 40 pokok telah dipotong sebelum mengumpulkan 20 tandan yang masih terdapat di pokok untuk dijual kepada sebuah syarikat pemprosesan buah sawit di Kabong.
-
-“Bagaimanapun, pengadu mengesyaki kira-kira 20 tandan lagi telah diambil selepas dimaklumkan anak saudaranya mengenai sebuah kereta Perodua Viva berwarna hitam yang membawa buah sawit di dalam kenderaan itu pada awal pagi kejadian,” katanya dalam kenyataan hari ini.
-
-Beliau berkata, anak saudara pengadu yang melakukan rondaan turut menyoal pemandu lelaki kenderaan berkenaan sebelum kereta itu memecut meninggalkan lokasi.
-
-“Hasil siasatan mendapati kedua-dua suspek dipercayai mengambil 10 tandan buah sawit yang ditinggalkan seorang lelaki di tepi jalan selepas individu berkenaan melarikan diri menggunakan motosikal.
-
-“Suspek kemudian menyimpan buah sawit itu di dalam bonet kereta sebelum kenderaan mereka ditahan oleh anak saudara pengadu ketika dalam perjalanan keluar dari kawasan kebun,” ujarnya.
-
-Polis turut merampas sebuah kereta Perodua Viva yang dipercayai digunakan dalam kejadian itu.
-
-Mathew berkata, kedua-dua suspek didapati negatif dalam ujian saringan air kencing, manakala suspek lelaki mempunyai dua rekod lampau, masing-masing berkaitan Seksyen 324 Kanun Keseksaan dan Seksyen 15(1)(a) Akta Dadah Berbahaya 1952.
-
-Kes disiasat mengikut Seksyen 379 Kanun Keseksaan kerana mencuri.-TVS
-
-
----
-### Warisan Borneo sumber inspirasi industri seni kreatif
-
-*2026-12-14 13:53｜TVS*
-
-KOTA SAMARAHAN, 14 Dis: Kekayaan seni, budaya dan warisan masyarakat di Borneo berpotensi menjadi sumber inspirasi penting dalam memperkukuh pembangunan industri seni dan kreatif khususnya dalam kalangan generasi muda. Dekan Fakulti Seni Gunaan dan Kreatif (FSGK), Universiti Malaysia Sarawak (UNIMAS), Dr Louis Ringah Kanyan berkata, kepelbagaian ekspresi seni visual serta warisan komuniti di kepulauan Borneo mempunyai nilai tersendiri yang boleh diteroka dan dikembangkan menerusi pendekatan kreatif serta profesional.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FIMG_20261214_202643.jpg.jpeg&q=75"></div>
-
-Dekan Fakulti Seni Gunaan dan Kreatif (FSGK), Universiti Malaysia Sarawak (UNIMAS), Dr Louis Ringah Kanyan berkata, kepelbagaian ekspresi seni visual serta warisan komuniti di kepulauan Borneo mempunyai nilai tersendiri yang boleh diteroka dan dikembangkan menerusi pendekatan kreatif serta profesional.
-
-Menurutnya, penganjuran program Ruai FACA 2026 bukan sahaja memberi peluang kepada pelajar mengenali kepelbagaian seni dan budaya tempatan, malah meningkatkan kesedaran mereka terhadap potensi warisan berkenaan sebagai sumber penghasilan karya kreatif.
-
-“Borneo mempunyai hasil seni budaya, ekspresi visual dan warisan komuniti yang sangat kaya. Ini merupakan sumber inspirasi penting kepada pembangunan kreativiti dan industri seni,” katanya.
-
-Beliau berkata demikian ketika menyampaikan ucapan pada majlis perasmian dan penutupan program berkenaan yang berlangsung di halaman FSGK, malam ini.
-
-Louis menjelaskan, kekayaan budaya di Borneo tidak seharusnya dilihat sekadar sebagai warisan yang perlu dipelihara, sebaliknya perlu diteroka dan dikembangkan bagi membuka lebih banyak peluang dalam industri kreatif.
-
-Dalam pada itu, beliau menyifatkan pemilihan tema Rhythm of Borneo bagi penganjuran acara tahunan program Pengurusan Seni itu sebagai pendekatan tepat untuk mengetengahkan identiti serta kepelbagaian budaya rantau berkenaan, termasuk masyarakat di Sabah, Sarawak dan Kalimantan.
-
-Katanya, pendedahan kepada kepelbagaian budaya serantau mampu membantu pelajar memahami kepentingan warisan komuniti sebagai sumber inspirasi dalam menghasilkan karya seni yang mempunyai nilai serta identiti tersendiri.-TVS
-
-
----
-### Pili bomba jauh, kebakaran sukar dipadam
-
-*2026-12-14 12:51｜TVS*
-
-BINTULU, 14 Dis: Kedudukan pili bomba kira-kira tiga kilometer dari lokasi kejadian menyukarkan operasi memadam kebakaran di tapak pembuangan tandan sawit di Ladang Suburmas, hari ini. Keadaan itu menyebabkan operasi pemadaman tidak dapat dilakukan secara berterusan, dengan hanya kira-kira 30 peratus kawasan kebakaran berjaya dipadamkan dan dikawal.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-10-4.png&q=75"></div>
-
-Keadaan itu menyebabkan operasi pemadaman tidak dapat dilakukan secara berterusan, dengan hanya kira-kira 30 peratus kawasan kebakaran berjaya dipadamkan dan dikawal.
-
-Menurut kenyataan Pusat Gerakan Operasi (PGO) Jabatan Bomba dan Penyelamat Malaysia (JBPM) Sarawak, pihaknya menerima panggilan kecemasan berhubung kejadian itu pada jam 12.06 tengah hari.
-
-“Pasukan dari Balai Bomba dan Penyelamat (BBP) Samalaju tiba di lokasi tujuh minit kemudian, iaitu pada jam 12.13 tengah hari, selepas menempuh perjalanan kira-kira enam kilometer.
-
-“Kebakaran melibatkan tapak pembuangan tandan sawit di kawasan ladang seluas kira-kira 0.4 hektar,” menurut kenyataan itu.
-
-Operasi pemadaman dijalankan menggunakan satu aliran hos sepanjang 300 kaki dengan dua pancutan nozel melalui pam jentera, selain bantuan sebuah pam terapung yang menggunakan sumber air terbuka.
-
-Bagaimanapun, keadaan tapak pembuangan tandan sawit serta jarak pili bomba yang jauh menyebabkan bekalan air tidak dapat disalurkan secara berterusan bagi menyokong operasi pemadaman.
-
-Bagi menghalang api daripada terus merebak, pihak bomba turut mengarahkan pihak pengurusan Suburmas membina parit penghadang api ( firebreak ) menggunakan jengkaut.
-
-Operasi pemadaman ditangguhkan pada jam 5.30 petang atas faktor keselamatan anggota bomba dan jentera selepas mengambil kira keadaan di lokasi kejadian.
-
-Seramai lima anggota BBP Samalaju bersama sebuah jentera Fire Rescue Tender (FRT) terlibat dalam operasi berkenaan.-TVS
-
-
----
-### Polis Indonesia tumpaskan dua sindiket dadah, rampas aset RM1.02 bilion
-
-*2026-12-14 12:54｜TVS*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FIMG_4254.jpg&q=75"></div>
-
-JAKARTA, 14 Dis: Polis Indonesia berjaya menumpaskan dua sindiket pengedaran dadah utama yang mencatatkan transaksi kewangan keseluruhan berjumlah Rp4.52 trilion (kira-kira RM1.02 bilion), selain menahan 30 individu dan merampas pelbagai aset yang dipercayai berkaitan kegiatan pengubahan wang haram.
-
-Ketua Polis Indonesia, Jeneral Suyudi Ario Seto berkata, kedua-dua sindiket yang beroperasi di wilayah Jawa Timur dan Kalimantan Timur itu dipercayai membangunkan rangkaian pengedaran dadah serta pengurusan kewangan secara sistematik sejak beberapa tahun lalu.
-
-“Ini merupakan ciri-ciri ketua sindiket dadah berskala besar, berbeza dengan kurier yang ditangkap ketika membawa dadah,” katanya pada sidang media di Ibu Pejabat Polis Indonesia di sini, hari ini.
-
-Beliau berkata, sebahagian besar dadah dipercayai telah diedarkan, manakala hasil kegiatan haram berkenaan ditukar kepada pelbagai bentuk aset bagi menyembunyikan sumber kewangan sindiket.
-
-Menurut Suyudi, hasil siasatan turut mengesan kemungkinan hubungan kedua-dua sindiket dengan pembekal dadah dari Malaysia.
-
-Beliau mengesahkan seorang warga Malaysia yang dikenal pasti menggunakan inisial G dipercayai bertindak sebagai pembekal dadah jenis syabu kepada sindiket yang beroperasi di Jawa Timur.
-
-Selain itu, siasatan turut menunjukkan kemungkinan wujud penglibatan anggota polis dalam kegiatan pengedaran dadah berkenaan.
-
-Dalam sidang media itu, polis turut mempamerkan suspek yang ditahan termasuk individu yang didakwa sebagai ketua sindiket dadah di Kalimantan Timur bersama pelbagai aset yang dirampas.
-
-Suspek daripada kedua-dua sindiket berdepan hukuman berat termasuk hukuman mati atau penjara seumur hidup mengikut undang-undang narkotik Indonesia, selain pertuduhan berkaitan pengubahan wang haram.-TVS
-
-
----
 ### 砂跨年庆典10分钟烟花耀夜空
 
 *2026-12-15 09:07｜Siaw Yan*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-12-4.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-12-4.png?w=800&ssl=1&quality=75"></div>
 
 （古晋15日讯）2027年砂跨年庆典将于本月31日在古晋河滨公园盛大举行，届时将在午夜12时呈献长达10分钟的烟花秀及无人机表演，陪伴民众迎接新年的到来。
 
@@ -304,7 +386,7 @@ Suspek daripada kedua-dua sindiket berdepan hukuman berat termasuk hukuman mati 
 
 *2026-12-15 08:28｜Siaw Yan*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-11-4.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-11-4.png?w=800&ssl=1&quality=75"></div>
 
 （古晋15日讯）随着砂总理目前正着手遴选新内阁成员，砂新内阁阵容预计将在本月31日前揭晓。
 
@@ -328,7 +410,7 @@ Suspek daripada kedua-dua sindiket berdepan hukuman berat termasuk hukuman mati 
 
 *2026-12-15 08:17｜Siaw Yan*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-14-2.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-14-2.png?w=800&ssl=1&quality=75"></div>
 
 （古晋15日讯）受中东冲突及旅游成本上涨影响，砂拉越今年截至年底的游客入境人次预计介于470万至480万，略低于去年。
 
@@ -358,7 +440,7 @@ Suspek daripada kedua-dua sindiket berdepan hukuman berat termasuk hukuman mati 
 
 *2026-12-15 04:21｜Siaw Yan*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-14-at-20.21.50.jpeg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-14-at-20.21.50.jpeg?w=800&ssl=1&quality=75"></div>
 
 （八打灵再也15日讯）首相拿督斯里安华呼吁人民秉持相互理解及尊重的精神，尊重不同种族与宗教之间的差异，共同维护社会和谐。
 
@@ -386,7 +468,7 @@ Suspek daripada kedua-dua sindiket berdepan hukuman berat termasuk hukuman mati 
 
 *2026-12-15 04:11｜Jeeridyne*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FAFP__20261210__E26W3NQ__v1__MidRes__UkraineRussiaConflictWarChristmas.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/AFP__20261210__E26W3NQ__v1__MidRes__UkraineRussiaConflictWarChristmas.jpg?w=800&ssl=1&quality=75"></div>
 
 （莫斯科15日讯）俄罗斯国防部周一宣布，俄军将在圣诞节、新年及东正教圣诞节期间，分三个阶段实施停火，每阶段为期48小时。
 
@@ -416,7 +498,7 @@ Suspek daripada kedua-dua sindiket berdepan hukuman berat termasuk hukuman mati 
 
 *2026-12-15 04:04｜Siaw Yan*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2024%2F07%2FPIXX-20240718-ENVATO-PEMANDU.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2024/07/PIXX-20240718-ENVATO-PEMANDU.jpg?w=800&ssl=1&quality=75"></div>
 
 （古晋15日讯）政府促请大马零工经济理事会（MyGig）在2027年4月前，敲定电召车及外送服务领域最低收费标准的落实方案，获得北马电召车司机协会（NeHDA）的欢迎。
 
@@ -442,7 +524,7 @@ Suspek daripada kedua-dua sindiket berdepan hukuman berat termasuk hukuman mati 
 
 *2026-12-15 03:55｜Siaw Yan*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-6-2.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-6-2.jpg?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡15日讯）大马零工经济理事会（MyGig）受指示在2027年4月前，审视零工经济从业者的福利诉求，包括电召车司机和外送员，并提出后续行动方案。
 
@@ -459,51 +541,3 @@ Suspek daripada kedua-dua sindiket berdepan hukuman berat termasuk hukuman mati 
 他说，这项津贴旨在保障零工经济从业者在参与培训或技能提升课程期间的日常收入，减轻他们的经济负担。
 
 阿末扎希强调，提升技能不仅有助于零工经济从业者掌握技术技能，也能为他们拓展更多职业发展机会，让未来的就业更有保障。
-
-
----
-### 国内能源稳供至明年 保障微中小企营运
-
-*2026-12-15 03:51｜Siaw Yan*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-10T112728.183.png&q=75"></div>
-
-（吉隆坡15日讯）政府保证，国内能源供应将持续稳定至2027年，以确保国内经济活动，尤其是微型及中小型企业的营运，不受地缘政治局势不明朗及全球关税压力的影响。
-
-经济部长阿克玛表示，政府也通过落实汽油及柴油针对性补贴措施，缓解能源价格，尤其是油价突然上涨所带来的冲击，从而避免企业营运成本进一步攀升。
-
-“地缘政治、关税等方面的压力仍未消除。在能源供应方面，我们保证迈向2027年期间，能源供应将持续保持稳定，以确保经济活动不受干扰。”
-
-他指出，政府采取的上述措施，也有助于我国的通胀率维持在相对较低的水平，低于部分其他国家。
-
-与此同时，阿克玛表示，面对全球经济挑战，微型及中小型企业必须善用科技及推动营运数码化，以提升自身竞争力和生产力，并进一步拓展市场。
-
-他强调，政府将继续从国家层面应对经济挑战，避免国内市场受到冲击，同时为微型及中小型企业持续营运和拓展业务创造有利条件。
-
-
----
-### 麦哥穆查续任上议员 坚定维护砂民权益
-
-*2026-12-15 03:47｜Siaw Yan*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-14-at-11.59.08-AM-e1797224651522.jpeg&q=75"></div>
-
-（吉隆坡15日讯）代表砂拉越的国会上议员麦哥穆查承诺，将继续在联邦层面捍卫砂人民的权益，并致力推动人民诉求获得落实。
-
-他是在获续任上议员后作出上述承诺。其第二届任期为期三年，从2026年12月11日起至2029年12月10日届满。
-
-麦哥穆查表示，将秉持诚信原则履行这项重任，确保人民的心声，尤其是乡区及内陆地区民众的诉求，在联邦政策制定过程中持续受到重视。
-
-“迈入新任期，我的承诺非常明确，即继续以高效、积极主动及坚守原则的态度履行上议员职责，在上议院捍卫砂人民的权益。”
-
-“我将充分利用每一次辩论、审议法案及参与委员会工作的机会，确保人民的心声，包括乡区及内陆地区民众的诉求，在联邦政策制定过程中得到倾听和考量。”
-
-他于星期一在首都国会大厦召开记者会时，如是表示。
-
-麦哥穆查指出，将充分运用首届上议员任期内所累积的经验，以及担任砂总理政治秘书期间的工作经验，进一步巩固联邦政府与砂政府之间的关系。
-
-他也强调，基础设施建设、民生福祉、经济发展、教育及人才培育，都是推动砂拉越持续发展的重要领域。
-
-麦哥穆查首届上议员任期为2023年12月11日至2026年12月10日。他随后在上议院主席拿督斯里阿旺比米面前宣誓就职，正式开启第二届任期。
-
-麦哥穆查毕业于沙巴亚庇玛拉工艺大学（UiTM），持有公共行政文凭，并自2016年起担任砂总理拿督巴丁宜丹斯里阿邦佐哈里的政治秘书。

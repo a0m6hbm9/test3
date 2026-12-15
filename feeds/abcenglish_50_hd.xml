@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title><![CDATA[ABC News English（澳洲廣播公司英文）]]></title>
-  <updated>2026-12-15T09:52:34+00:00</updated>
+  <updated>2026-12-15T11:22:03+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,23 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-15/australians-in-hospital-after-iv-wellness-infusions/107504118</id>
+    <title><![CDATA[Australians hospitalised after IV 'wellness' infusions, prompting investigation]]></title>
+    <updated>2026-12-15T11:22:03+00:00</updated>
+    <author>
+      <name>Stephanie Dalzell</name>
+    </author>
+    <content type="html"><![CDATA[<p>At least six Australians have been hospitalised after receiving compounded IV "wellness" infusions, prompting health authorities to warn that the products can cause serious harm.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-15/australians-in-hospital-after-iv-wellness-infusions/107504118"/>
+    <summary><![CDATA[At least six Australians have been hospitalised after receiving compounded IV "wellness" infusions, prompting health authorities to warn that the products can cause serious harm.]]></summary>
+    <category term="Health"/>
+    <category term="Doctors and Medical Professionals"/>
+    <category term="Medical Procedures"/>
+    <category term="Social Media"/>
+    <published>2026-12-15T11:22:03+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-15/gis%C3%A8le-pelicot-joanne-young-meet-bbc-interview/107503876</id>
     <title><![CDATA[Gisèle Pelicot 'counting on' Joanne Young to continue fight for justice]]></title>
@@ -366,20 +383,5 @@
     <category term="Public Transport"/>
     <category term="Trains"/>
     <published>2026-12-15T04:46:01+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-15/coroners-court-16-year-old-boy-donny-govan-vanish-victorian-bush/107500564</id>
-    <title><![CDATA[Family waits for answers 14 years after Victorian teen vanishes in bush]]></title>
-    <updated>2026-12-15T04:40:33+00:00</updated>
-    <author>
-      <name>Laura Mayers</name>
-    </author>
-    <content type="html"><![CDATA[<p>A Coroners Court hearing has heard about the night when Donny Govan, 16, ran into bushland near Echuca, in Victoria's north, and was never seen again.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-15/coroners-court-16-year-old-boy-donny-govan-vanish-victorian-bush/107500564"/>
-    <summary><![CDATA[A Coroners Court hearing has heard about the night when Donny Govan, 16, ran into bushland near Echuca, in Victoria's north, and was never seen again.]]></summary>
-    <category term="Missing Person"/>
-    <category term="Courts"/>
-    <published>2026-12-15T04:40:33+00:00</published>
   </entry>
 </feed>

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title><![CDATA[Deutsche Welle English（德國之聲英文）]]></title>
-  <updated>2026-12-15T10:16:00+00:00</updated>
+  <updated>2026-12-15T11:09:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,50 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/south-korea-introduces-free-native-ai-chatbots/a-80227535?maca=en-rss-en-all-1573-rdf</id>
+    <title><![CDATA[South Korea introduces free native AI chatbots]]></title>
+    <updated>2026-12-15T11:09:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Three of the country's top AI firms have announced South Korea-based chatbots to counter the influence of US models. Roughly half of South Korea's 51 million residents have used generative artificial intelligence.
+</p>]]></content>
+    <link href="https://www.dw.com/en/south-korea-introduces-free-native-ai-chatbots/a-80227535?maca=en-rss-en-all-1573-rdf"/>
+    <summary><![CDATA[Three of the country's top AI firms have announced South Korea-based chatbots to counter the influence of US models. Roughly half of South Korea's 51 million residents have used generative artificial intelligence.]]></summary>
+    <category term="News"/>
+    <published>2026-12-15T11:09:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.dw.com/en/eu-sanctions-bar-russia-s-flag-and-anthem-at-sports-events/a-80220089?maca=en-rss-en-all-1573-rdf</id>
+    <title><![CDATA[EU sanctions bar Russia's flag and anthem at sports events]]></title>
+    <updated>2026-12-15T10:52:00+00:00</updated>
+    <content type="html"><![CDATA[<p>EU sanctions appear to rule out Russia's participation in the Men’s Ice Hockey Championship in Germany. There are fears of their impact on Munich's Olympic bid.
+</p>]]></content>
+    <link href="https://www.dw.com/en/eu-sanctions-bar-russia-s-flag-and-anthem-at-sports-events/a-80220089?maca=en-rss-en-all-1573-rdf"/>
+    <summary><![CDATA[EU sanctions appear to rule out Russia's participation in the Men’s Ice Hockey Championship in Germany. There are fears of their impact on Munich's Olympic bid.]]></summary>
+    <category term="Sports"/>
+    <published>2026-12-15T10:52:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.dw.com/en/greener-skies-how-the-aviation-industry-can-reduce-its-climate-impact/a-79876959?maca=en-rss-en-all-1573-rdf</id>
+    <title><![CDATA[Greener skies: How the aviation industry can reduce its climate impact]]></title>
+    <updated>2026-12-15T10:51:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Flying comes with heavy climate costs. Yet airlines already have tools at their disposal to cut emissions and reduce climate damage, from smarter routing to cleaner fuels.
+</p>]]></content>
+    <link href="https://www.dw.com/en/greener-skies-how-the-aviation-industry-can-reduce-its-climate-impact/a-79876959?maca=en-rss-en-all-1573-rdf"/>
+    <summary><![CDATA[Flying comes with heavy climate costs. Yet airlines already have tools at their disposal to cut emissions and reduce climate damage, from smarter routing to cleaner fuels.]]></summary>
+    <category term="Environment"/>
+    <published>2026-12-15T10:51:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.dw.com/en/can-the-us-stop-nvidia-s-ai-chips-reaching-china/a-80187471?maca=en-rss-en-all-1573-rdf</id>
+    <title><![CDATA[Can the US stop Nvidia's AI chips reaching China?]]></title>
+    <updated>2026-12-15T10:43:00+00:00</updated>
+    <content type="html"><![CDATA[<p>How do Nvidia's advanced AI chips reach China despite US export controls? DW examines supply chain weaknesses, chip smuggling and Washington's efforts to restrict remote access.
+</p>]]></content>
+    <link href="https://www.dw.com/en/can-the-us-stop-nvidia-s-ai-chips-reaching-china/a-80187471?maca=en-rss-en-all-1573-rdf"/>
+    <summary><![CDATA[How do Nvidia's advanced AI chips reach China despite US export controls? DW examines supply chain weaknesses, chip smuggling and Washington's efforts to restrict remote access.]]></summary>
+    <category term="Business"/>
+    <published>2026-12-15T10:43:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/colombia-cuts-diplomatic-ties-with-cuba-and-nicaragua/a-80226434?maca=en-rss-en-all-1573-rdf</id>
     <title><![CDATA[Colombia cuts diplomatic ties with Cuba and Nicaragua]]></title>
@@ -55,12 +99,12 @@
     <published>2026-12-15T09:27:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.dw.com/en/saxony-anhalt-afd-government-sets-out-governing-agenda/live-80226710?maca=en-rss-en-all-1573-rdf</id>
-    <title><![CDATA[Saxony-Anhalt: AfD government sets out governing agenda]]></title>
+    <id>https://www.dw.com/en/saxony-anhalt-afd-premier-to-establish-remigration-office/live-80226710?maca=en-rss-en-all-1573-rdf</id>
+    <title><![CDATA[Saxony-Anhalt: AfD premier to establish 'remigration office']]></title>
     <updated>2026-12-15T09:11:00+00:00</updated>
     <content type="html"><![CDATA[<p>Ulrich Siegmund, the first state premier from the far-right AfD, has presented his government's agenda in Saxony-Anhalt. DW is following events in Magdeburg as they unfold.
 </p>]]></content>
-    <link href="https://www.dw.com/en/saxony-anhalt-afd-government-sets-out-governing-agenda/live-80226710?maca=en-rss-en-all-1573-rdf"/>
+    <link href="https://www.dw.com/en/saxony-anhalt-afd-premier-to-establish-remigration-office/live-80226710?maca=en-rss-en-all-1573-rdf"/>
     <summary><![CDATA[Ulrich Siegmund, the first state premier from the far-right AfD, has presented his government's agenda in Saxony-Anhalt. DW is following events in Magdeburg as they unfold.]]></summary>
     <category term="News"/>
     <published>2026-12-15T09:11:00+00:00</published>
@@ -154,17 +198,6 @@
     <published>2026-12-14T17:35:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.dw.com/en/eu-sanctions-bar-russia-s-flag-and-anthem-at-sports-events/a-80220089?maca=en-rss-en-all-1573-rdf</id>
-    <title><![CDATA[EU sanctions bar Russia's flag and anthem at sports events]]></title>
-    <updated>2026-12-14T16:31:00+00:00</updated>
-    <content type="html"><![CDATA[<p>​​​​​​New EU sanctions don't rule out Russia's participation in the Men’s Ice Hockey Championship in Germany. But a Russian team couldn't compete under its flag or other national symbols.
-</p>]]></content>
-    <link href="https://www.dw.com/en/eu-sanctions-bar-russia-s-flag-and-anthem-at-sports-events/a-80220089?maca=en-rss-en-all-1573-rdf"/>
-    <summary><![CDATA[​​​​​​New EU sanctions don't rule out Russia's participation in the Men’s Ice Hockey Championship in Germany. But a Russian team couldn't compete under its flag or other national symbols.]]></summary>
-    <category term="Sports"/>
-    <published>2026-12-14T16:31:00+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.dw.com/en/russia-confirms-three-christmas-and-new-year-ceasefires-in-ukraine/a-80222328?maca=en-rss-en-all-1573-rdf</id>
     <title><![CDATA[Russia confirms three Christmas and New Year ceasefires in Ukraine]]></title>
     <updated>2026-12-14T16:26:00+00:00</updated>
@@ -196,39 +229,6 @@
     <summary><![CDATA[As more young Indians enter the high-risk derivatives market, many are learning the cost of trading the hard way.]]></summary>
     <category term="World"/>
     <published>2026-12-14T14:30:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/eu-targets-iranian-unit-over-french-supermarket-hacks/a-80220810?maca=en-rss-en-all-1573-rdf</id>
-    <title><![CDATA[EU targets Iranian unit over French supermarket hacks]]></title>
-    <updated>2026-12-14T14:24:00+00:00</updated>
-    <content type="html"><![CDATA[<p>French supermarkets threw away perishable food after cyberattacks sent fridge and freezer temperatures rising. The EU says an Iranian unit was behind the attacks and has imposed sanctions on it and three officials.
-</p>]]></content>
-    <link href="https://www.dw.com/en/eu-targets-iranian-unit-over-french-supermarket-hacks/a-80220810?maca=en-rss-en-all-1573-rdf"/>
-    <summary><![CDATA[French supermarkets threw away perishable food after cyberattacks sent fridge and freezer temperatures rising. The EU says an Iranian unit was behind the attacks and has imposed sanctions on it and three officials.]]></summary>
-    <category term="News"/>
-    <published>2026-12-14T14:24:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/gunmen-kill-2-workers-conducting-polio-vaccine-campaign-in-pakistan/a-80219409?maca=en-rss-en-all-1573-rdf</id>
-    <title><![CDATA[Gunmen kill 2 workers conducting polio vaccine campaign in Pakistan]]></title>
-    <updated>2026-12-14T12:43:00+00:00</updated>
-    <content type="html"><![CDATA[<p>The attack was the second since the vaccination campaign kicked off. Misinformation around polio is common in rural Pakistan, where Islamist militants falsely claim the vaccine aims to sterilize Muslims.
-</p>]]></content>
-    <link href="https://www.dw.com/en/gunmen-kill-2-workers-conducting-polio-vaccine-campaign-in-pakistan/a-80219409?maca=en-rss-en-all-1573-rdf"/>
-    <summary><![CDATA[The attack was the second since the vaccination campaign kicked off. Misinformation around polio is common in rural Pakistan, where Islamist militants falsely claim the vaccine aims to sterilize Muslims.]]></summary>
-    <category term="News"/>
-    <published>2026-12-14T12:43:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/nigeria-records-over-15-000-conflict-deaths-only-ukraine-more/a-80218668?maca=en-rss-en-all-1573-rdf</id>
-    <title><![CDATA[Nigeria records over 15,000 conflict deaths, only Ukraine more]]></title>
-    <updated>2026-12-14T12:25:00+00:00</updated>
-    <content type="html"><![CDATA[<p>From Islamist insurgencies to mass kidnappings, Nigeria faces several security crises at once, and has seen over 15,000 deaths from conflict this last year.
-</p>]]></content>
-    <link href="https://www.dw.com/en/nigeria-records-over-15-000-conflict-deaths-only-ukraine-more/a-80218668?maca=en-rss-en-all-1573-rdf"/>
-    <summary><![CDATA[From Islamist insurgencies to mass kidnappings, Nigeria faces several security crises at once, and has seen over 15,000 deaths from conflict this last year.]]></summary>
-    <category term="News"/>
-    <published>2026-12-14T12:25:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/why-earthlings-want-new-rules-to-keep-companies-from-cluttering-space/a-80195154?maca=en-rss-en-all-1573-rdf</id>

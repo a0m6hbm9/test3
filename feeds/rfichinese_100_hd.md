@@ -1734,6 +1734,48 @@ Les drapeaux chinois et japonais côte à côte lors de la cérémonie de clôtu
 
 
 ---
+### 科技时空 - 身份认同丧失、团队凝聚力减弱 人工智能在企业中产生的副作用
+
+*2026-12-15 11:32｜罗拉*
+
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/ea0ba1e6-12d8-11ea-b111-005056a99247/w:480/p:1x1/science-2.jpg?w=1200&ssl=1&quality=75"></div>
+
+发表时间： 15/12/2026 - 12:32
+
+法国国家信息与自动化研究院 (Inria)）和初创公司 Datacraft 最新发出的研究显示人工智能在企业中除了让生产力提升和收益增加之外，还会在企业中留下企业难以预测的副作用。
+
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/5bb29d52-d6a1-11f1-aa47-695cb59fade5/w:1024/p:16x9/AP26289259936992.jpg?w=1200&ssl=1&quality=75" alt="身份认同丧失、团队凝聚力减弱 人工智能在企业中产生的副作用"></div><p align="center"><em>身份认同丧失、团队凝聚力减弱 人工智能在企业中产生的副作用</em></p>
+
+身份认同丧失、团队凝聚力减弱 人工智能在企业中产生的副作用 © Ahn Young-joon / AP Photo
+
+人工智能的浪潮正席卷企业和员工, 每个企业都在竭力追求速度、效率以及节约成本，大家正面临着人工智能巨头们向我们的承诺“一场巨大的革命，彻底颠覆世界和我们的工作方式”。
+
+参加研究的科学总监扬·弗格森 (Yann Ferguson )指出 : “ 人工智能和大语言模型在提升生产力作用日益显著，不过一些企业在预测也产生隐性副作用，如同冰山一角。 ”
+
+隶属于法国国家信息与自动化研究院 和初创公司的科学总监扬·弗格森 (Yann Ferguson )指出，人工智能系统给企业造成的负面成本最初是看不见，但随着的使用而不断累积会越来越明显，这项研究在 12 月初发表，并将人工智能给企业带来的威胁与 20 世纪 90 年代的技术发展引发问题相比，就是当时由于仓促部署软件，IT 部门发现自己面临着繁重的维护问题等。
+
+人工智能的更加普遍使用给企业带来了需要应对的问题，麻省理工学院曾经在2025年的研究揭示了应用人工智能造成的认知债务或学习债务，这也是目前讨论最多的问题。
+
+学者扬·弗格森指出 :“使用人工智能的人能更快地取得好结果，但对结果的控制力更弱，也更难解释或捍卫这些结果。”
+
+分析认为随着人工智能从生成式转向智能体，这个问题会变得更加尖锐，在智能体人工智能中，人类不再只是提出问题，而是将行动能力委托给人工智能。“在生成式人工智能中，我们学习得更少，但仍然存在某种程度的‘行动’。而在智能体人工智能中，人们自己的‘行动’完全消失了，只剩下监督。”
+
+12月初在巴黎举行的LaborIA项目成果展示会上，法国国家空间研究中心员工、数字技术专家莫里斯·庞塞特（Maurice Poncet）强调了人工智能对该公共机构新员工的影响，他表示 :“传统上如果你要想成为资深专家，就必须先经历初级阶段：面对理论与实践的碰撞，犯错，然后改正。由于懒惰是人类的普遍特征，如果人工智能能比我做得更好，有些人就懒得学习了。”
+
+科学家扬·弗格森认为，这种认知或学习债务会因组织债务而加剧，他观察到，随着人工智能在企业中的广泛应用，集体智力激励正在消失。“人工智能取代了向同事请教的本能反应。人工智能总是随叫随到，总是友好回应，总是有求必应而且让人感满意。“
+
+不过人工智能最大的问题是它消除不同意见，损害了我们构建集体经验的方式，其问题隐藏得更深，例如身份债务：人工智能带来的标准化抹杀了与员工或机构个人风格相关的所有缺陷 ; 还有质量债务：人工智能模型提供的正确答案会抑制人们追求更加出色的动力。
+
+学者扬·弗格森指出 :“我们研究的目标并非否定人工智能的益处，一旦我们识别出这些人工智能潜在的弊端，就已经取得了进展：我们可以正视它们并实施解决方案。”
+
+随着人工智能这项技术在全球范围内加速部署，识别这些弊端同样迫在眉睫。
+
+分析指出问题不在于人工智能是否正在改变工作，因为它已经改变，而在于我们想要什么样的改变。这个问题必须由员工、工会、管理层和公共机构共同探讨。人工智能是一种社会选择，而非技术发展的必然结果。
+
+標籤：科技、中国、欧洲、科技时空
+
+
+---
 ### 梁杰财遇袭身亡震撼全美　家属抵美出席丧礼
 
 *2026-12-13 20:17｜华盛顿特约记者 陈米亚*
@@ -1836,7 +1878,7 @@ Les drapeaux chinois et japonais côte à côte lors de la cérémonie de clôtu
 
 发表时间： 12/12/2026 - 21:44 更改时间： 12/12/2026 - 22:03
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F3b0c7798-f65a-11f1-a52d-79671445f994%2Fw%3A1024%2Fp%3A16x9%2F2026-12-12T171507Z-799514455-RC2H6PAP6E6R-RTRMADP-3-USA-CRIME-NEW-YORK.jpg&q=75" alt="2026年12月12日，在美国纽约市曼哈顿，人们参加了一场纪念42岁厨师梁杰财的抗议活动。"></div><p align="center"><em>2026年12月12日，在美国纽约市曼哈顿，人们参加了一场纪念42岁厨师梁杰财的抗议活动。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/3b0c7798-f65a-11f1-a52d-79671445f994/w:1024/p:16x9/2026-12-12T171507Z-799514455-RC2H6PAP6E6R-RTRMADP-3-USA-CRIME-NEW-YORK.jpg?w=1200&ssl=1&quality=75" alt="2026年12月12日，在美国纽约市曼哈顿，人们参加了一场纪念42岁厨师梁杰财的抗议活动。"></div><p align="center"><em>2026年12月12日，在美国纽约市曼哈顿，人们参加了一场纪念42岁厨师梁杰财的抗议活动。</em></p>
 
 2026年12月12日，在美国纽约市曼哈顿，人们参加了一场纪念42岁厨师梁杰财的抗议活动。 REUTERS - Eduardo Munoz
 
@@ -1892,7 +1934,7 @@ Les drapeaux chinois et japonais côte à côte lors de la cérémonie de clôtu
 
 发表时间： 12/12/2026 - 15:38 更改时间： 12/12/2026 - 16:34
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F612b2386-f63a-11f1-9302-250d84a13695%2Fw%3A1024%2Fp%3A16x9%2FAP26267589733521.jpg&q=75" alt="2026年9月24日，中国国家主席习近平的夫人彭丽媛陪同美国第一夫人梅拉尼娅·特朗普参观史密森尼国家亚洲艺术博物馆时，观看儿童表演并做出反应。"></div><p align="center"><em>2026年9月24日，中国国家主席习近平的夫人彭丽媛陪同美国第一夫人梅拉尼娅·特朗普参观史密森尼国家亚洲艺术博物馆时，观看儿童表演并做出反应。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/612b2386-f63a-11f1-9302-250d84a13695/w:1024/p:16x9/AP26267589733521.jpg?w=1200&ssl=1&quality=75" alt="2026年9月24日，中国国家主席习近平的夫人彭丽媛陪同美国第一夫人梅拉尼娅·特朗普参观史密森尼国家亚洲艺术博物馆时，观看儿童表演并做出反应。"></div><p align="center"><em>2026年9月24日，中国国家主席习近平的夫人彭丽媛陪同美国第一夫人梅拉尼娅·特朗普参观史密森尼国家亚洲艺术博物馆时，观看儿童表演并做出反应。</em></p>
 
 2026年9月24日，中国国家主席习近平的夫人彭丽媛陪同美国第一夫人梅拉尼娅·特朗普参观史密森尼国家亚洲艺术博物馆时，观看儿童表演并做出反应。 © 美联社图片
 
@@ -1952,7 +1994,7 @@ Les drapeaux chinois et japonais côte à côte lors de la cérémonie de clôtu
 
 发表时间： 10/12/2026 - 23:32
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F8cc7c1a4-f4e9-11f1-b109-f11af202405b%2Fw%3A1024%2Fp%3A16x9%2F2026-12-10T134247Z-856758035-RC205PAAQXK4-RTRMADP-3-RUSSIA-PUTIN.jpg&q=75" alt="2026年12月10日，俄罗斯总统弗拉基米尔·普京在莫斯科出席年度记者会及电话问答活动。"></div><p align="center"><em>2026年12月10日，俄罗斯总统弗拉基米尔·普京在莫斯科出席年度记者会及电话问答活动。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/8cc7c1a4-f4e9-11f1-b109-f11af202405b/w:1024/p:16x9/2026-12-10T134247Z-856758035-RC205PAAQXK4-RTRMADP-3-RUSSIA-PUTIN.jpg?w=1200&ssl=1&quality=75" alt="2026年12月10日，俄罗斯总统弗拉基米尔·普京在莫斯科出席年度记者会及电话问答活动。"></div><p align="center"><em>2026年12月10日，俄罗斯总统弗拉基米尔·普京在莫斯科出席年度记者会及电话问答活动。</em></p>
 
 2026年12月10日，俄罗斯总统弗拉基米尔·普京在莫斯科出席年度记者会及电话问答活动。 REUTERS - Ramil Sitdikov
 
@@ -2038,7 +2080,7 @@ Les drapeaux chinois et japonais côte à côte lors de la cérémonie de clôtu
 
 发表时间： 10/12/2026 - 22:52
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Faca42d40-e824-11f1-8905-95e072ff0a91%2Fw%3A1024%2Fp%3A16x9%2FAP26322455619306.jpg&q=75" alt="中国国家主席习近平在深圳会晤美国总统特朗普。照片摄于2026年11月18日。"></div><p align="center"><em>中国国家主席习近平在深圳会晤美国总统特朗普。照片摄于2026年11月18日。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/aca42d40-e824-11f1-8905-95e072ff0a91/w:1024/p:16x9/AP26322455619306.jpg?w=1200&ssl=1&quality=75" alt="中国国家主席习近平在深圳会晤美国总统特朗普。照片摄于2026年11月18日。"></div><p align="center"><em>中国国家主席习近平在深圳会晤美国总统特朗普。照片摄于2026年11月18日。</em></p>
 
 中国国家主席习近平在深圳会晤美国总统特朗普。照片摄于2026年11月18日。 Maxim Shemetov/Pool Reuters via - Maxim Shemetov
 
@@ -2072,7 +2114,7 @@ Les drapeaux chinois et japonais côte à côte lors de la cérémonie de clôtu
 
 发表时间： 10/12/2026 - 22:32 更改时间： 10/12/2026 - 23:23
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F2390b7fc-f4e1-11f1-8958-f7e012e49acf%2Fw%3A1024%2Fp%3A16x9%2F2026-12-10T211306Z-1461624467-RC285PA2P0MR-RTRMADP-3-ISRAEL-POLITICS.jpg&q=75" alt="Eisenkot wins parliament confidence vote, becomes Israel's prime minister"></div><p align="center"><em>Eisenkot wins parliament confidence vote, becomes Israel&#x27;s prime minister</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/2390b7fc-f4e1-11f1-8958-f7e012e49acf/w:1024/p:16x9/2026-12-10T211306Z-1461624467-RC285PA2P0MR-RTRMADP-3-ISRAEL-POLITICS.jpg?w=1200&ssl=1&quality=75" alt="Eisenkot wins parliament confidence vote, becomes Israel's prime minister"></div><p align="center"><em>Eisenkot wins parliament confidence vote, becomes Israel&#x27;s prime minister</em></p>
 
 Eisenkot wins parliament confidence vote, becomes Israel's prime minister REUTERS - Amir Cohen
 
@@ -2130,7 +2172,7 @@ Eisenkot wins parliament confidence vote, becomes Israel's prime minister REUTER
 
 One of your browser extensions seems to be blocking the video player from loading. To watch this content, you may need to disable it on this site.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F5f73e568-59fe-11ee-ad09-005056bfb2b6%2Fw%3A1024%2Fp%3A9x16%2F2023_09_23%2520Federal%2520Sports%2520Minister%2520Anika%2520Wells.jpg&q=75" alt="澳大利亚通信部长安妮卡·威尔斯"></div><p align="center"><em>澳大利亚通信部长安妮卡·威尔斯</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/5f73e568-59fe-11ee-ad09-005056bfb2b6/w:1024/p:9x16/2023_09_23%20Federal%20Sports%20Minister%20Anika%20Wells.jpg?w=1200&ssl=1&quality=75" alt="澳大利亚通信部长安妮卡·威尔斯"></div><p align="center"><em>澳大利亚通信部长安妮卡·威尔斯</em></p>
 
 封面图： 澳大利亚通信部长安妮卡·威尔斯 © RFI
 
@@ -2160,7 +2202,7 @@ One of your browser extensions seems to be blocking the video player from loadin
 
 发表时间： 10/12/2026 - 15:41 更改时间： 10/12/2026 - 15:43
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa4697296-c986-11f1-9cea-d1d2c32ebb87%2Fw%3A1024%2Fp%3A16x9%2Frodan-can-6cqJPeTIuls-unsplash.jpg&q=75" alt="资料图片"></div><p align="center"><em>资料图片</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/a4697296-c986-11f1-9cea-d1d2c32ebb87/w:1024/p:16x9/rodan-can-6cqJPeTIuls-unsplash.jpg?w=1200&ssl=1&quality=75" alt="资料图片"></div><p align="center"><em>资料图片</em></p>
 
 资料图片 © Rodan Can / Unsplash
 
@@ -2184,7 +2226,7 @@ One of your browser extensions seems to be blocking the video player from loadin
 
 发表时间： 10/12/2026 - 00:59 更改时间： 11/12/2026 - 00:40
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F63f86402-f423-11f1-8834-f11af202405b%2Fw%3A1024%2Fp%3A16x9%2Ffbd0e967-c970-4d9a-abfa-9044f2f67da0.jpg&q=75" alt="2022年1月23日，胡雪杨抵达巴黎与严歌苓汇合。"></div><p align="center"><em>2022年1月23日，胡雪杨抵达巴黎与严歌苓汇合。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/63f86402-f423-11f1-8834-f11af202405b/w:1024/p:16x9/fbd0e967-c970-4d9a-abfa-9044f2f67da0.jpg?w=1200&ssl=1&quality=75" alt="2022年1月23日，胡雪杨抵达巴黎与严歌苓汇合。"></div><p align="center"><em>2022年1月23日，胡雪杨抵达巴黎与严歌苓汇合。</em></p>
 
 2022年1月23日，胡雪杨抵达巴黎与严歌苓汇合。 © 胡雪杨提供
 
@@ -2194,7 +2236,7 @@ One of your browser extensions seems to be blocking the video player from loadin
 
 胡雪杨用了整整十八年时间拍摄了『童年往事』、『牵牛花』和『上海一九七六』文革三部曲。第一部《童年往事》获1990年奥斯卡大学生电影节最佳故事片，但从未公映，最后一部纪念文革爆发四十周年、文革结束三十周年而作，送审至今20年，到今年2026年，文革爆发五十周年、文革结束六十周年……继续被封杀 !
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F97fb71f4-f428-11f1-b53e-af8654021c81%2Fw%3A1024%2F34e8495f-31fa-460a-9b7d-a062a0159f0e.jpg&q=75" alt="影片『上海1976』女主角之一。图中场景为中学教学楼过道。"></div><p align="center"><em>影片『上海1976』女主角之一。图中场景为中学教学楼过道。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/97fb71f4-f428-11f1-b53e-af8654021c81/w:1024/34e8495f-31fa-460a-9b7d-a062a0159f0e.jpg?w=1200&ssl=1&quality=75" alt="影片『上海1976』女主角之一。图中场景为中学教学楼过道。"></div><p align="center"><em>影片『上海1976』女主角之一。图中场景为中学教学楼过道。</em></p>
 
 影片『上海1976』女主角之一。图中场景为中学教学楼过道。 © 胡雪杨提供
 
@@ -2204,7 +2246,7 @@ One of your browser extensions seems to be blocking the video player from loadin
 
 而同时推出的重头大戏，就是他与严歌苓合作的四十二集系列电影『武汉2020—天边』，这是一部近六小时，每集8—10分钟的非纪录片、非故事片的全新电影! 先在流媒体上线，最终将剪辑合成一部两小时或上下集的三小时电影。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Ffb2edd06-f428-11f1-8758-af8654021c81%2Fw%3A1024%2F5cc81833-901b-4e43-b075-f9de45dcc744.jpg&q=75" alt="影片『武汉2000——天边』一景：大白跟老红卫兵交错而过。"></div><p align="center"><em>影片『武汉2000——天边』一景：大白跟老红卫兵交错而过。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/fb2edd06-f428-11f1-8758-af8654021c81/w:1024/5cc81833-901b-4e43-b075-f9de45dcc744.jpg?w=1200&ssl=1&quality=75" alt="影片『武汉2000——天边』一景：大白跟老红卫兵交错而过。"></div><p align="center"><em>影片『武汉2000——天边』一景：大白跟老红卫兵交错而过。</em></p>
 
 影片『武汉2000——天边』一景：大白跟老红卫兵交错而过。 © 胡雪杨提供
 
@@ -2218,7 +2260,7 @@ One of your browser extensions seems to be blocking the video player from loadin
 
 他在欧洲拍摄的首部法语故事片『交错』，先后在今年的塞浦路斯国际电影节、希腊伯罗奔尼撒国际电影节获得评委会特别奖、最佳长片编剧奖、最佳导演奖特别表彰。影片即将在所有希腊语地区率先公映。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F701db7e0-f424-11f1-bb82-efe0e62d6892%2Fw%3A1024%2F501943d2-1266-4c0a-a542-e71031dfdc85.jpg&q=75" alt="胡雪杨在欧洲拍摄的首部法语故事片『交错』，先后在今年的塞浦路斯国际电影节、希腊伯罗奔尼撒国际电影节获得多项国际大奖。"></div><p align="center"><em>胡雪杨在欧洲拍摄的首部法语故事片『交错』，先后在今年的塞浦路斯国际电影节、希腊伯罗奔尼撒国际电影节获得多项国际大奖。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/701db7e0-f424-11f1-bb82-efe0e62d6892/w:1024/501943d2-1266-4c0a-a542-e71031dfdc85.jpg?w=1200&ssl=1&quality=75" alt="胡雪杨在欧洲拍摄的首部法语故事片『交错』，先后在今年的塞浦路斯国际电影节、希腊伯罗奔尼撒国际电影节获得多项国际大奖。"></div><p align="center"><em>胡雪杨在欧洲拍摄的首部法语故事片『交错』，先后在今年的塞浦路斯国际电影节、希腊伯罗奔尼撒国际电影节获得多项国际大奖。</em></p>
 
 胡雪杨在欧洲拍摄的首部法语故事片『交错』，先后在今年的塞浦路斯国际电影节、希腊伯罗奔尼撒国际电影节获得多项国际大奖。 © 胡雪杨提供
 
@@ -2244,7 +2286,7 @@ One of your browser extensions seems to be blocking the video player from loadin
 
 当时他还在想：“既然我回到中国，我不如在中国悄悄地拍，反而拍得更好。但是我是一个多么天真和愚蠢的人，既然不让我在国外拍，怎么会让我在中国拍？”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6f1fb9e4-f42c-11f1-8d85-efe0e62d6892%2Fw%3A1024%2Fdf16427c-7cdb-4829-9a17-b2ccf58ed07e.jpg&q=75" alt="『武汉2020——天边』剧照。"></div><p align="center"><em>『武汉2020——天边』剧照。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/6f1fb9e4-f42c-11f1-8d85-efe0e62d6892/w:1024/df16427c-7cdb-4829-9a17-b2ccf58ed07e.jpg?w=1200&ssl=1&quality=75" alt="『武汉2020——天边』剧照。"></div><p align="center"><em>『武汉2020——天边』剧照。</em></p>
 
 『武汉2020——天边』剧照。 © 胡雪杨提供
 
@@ -2266,7 +2308,7 @@ One of your browser extensions seems to be blocking the video player from loadin
 
 影片中有一插曲：一男一女两个小偷，武汉封城后东躲西藏像幽灵一般在城中游荡，潜入一座高楼，推开房门，映入眼帘的是封城隔离中染疫而亡死去多日的爷爷奶奶和孙子……
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fb5abc872-f42b-11f1-bb17-f11af202405b%2Fw%3A1024%2Ff6b2881e-0d5a-4308-bb36-f9acd7622f70.jpg&q=75" alt="『武汉2020——天边』剧照。"></div>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/b5abc872-f42b-11f1-bb17-f11af202405b/w:1024/f6b2881e-0d5a-4308-bb36-f9acd7622f70.jpg?w=1200&ssl=1&quality=75" alt="『武汉2020——天边』剧照。"></div>
 
 『武汉2020——天边』剧照。 © 胡雪杨提供
 
@@ -2284,7 +2326,7 @@ One of your browser extensions seems to be blocking the video player from loadin
 
 胡雪扬、严歌苓的个人命运也因这场始于武汉的新冠疫情发生巨大变异。胡雪杨，一个第六代导演的宣言者，以执导多部大片闻名，也因手笔不凡的『上海1976』遭至冷遇，原准备在海外拍摄『武汉2020—手机日记』，记录这场悲剧，却被骗回去“管理起来”。而常年与国内知名导演合作的著名作家严歌苓，痛心于吹哨人李文亮医生之死，愤笔写下『瞒瞒瞒』：“坏事瞒着瞒着就化了的，大事瞒着瞒着就变小的，再瞒一瞒吧。可这病毒只有三微米，什么样的遮天手掌能捂得住？”……严歌苓自此不能自由进出她的故乡。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F129e4a14-f42c-11f1-a414-af8654021c81%2Fw%3A1024%2Ffa8240a7-2806-4118-a846-8c257b18115d.jpg&q=75" alt="胡雪杨导演工作照。"></div><p align="center"><em>胡雪杨导演工作照。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/129e4a14-f42c-11f1-a414-af8654021c81/w:1024/fa8240a7-2806-4118-a846-8c257b18115d.jpg?w=1200&ssl=1&quality=75" alt="胡雪杨导演工作照。"></div><p align="center"><em>胡雪杨导演工作照。</em></p>
 
 胡雪杨导演工作照。 © 胡雪杨提供
 
@@ -2314,7 +2356,7 @@ One of your browser extensions seems to be blocking the video player from loadin
 
 各位好，我是安东尼，欢迎收听法国世界报摘要。欧盟对华贸易逆差在2026年第三季度单季就达到了1140亿欧元，而2025全年的贸易逆差总额已达3600亿欧元。在这个背景下，12月9日（周三），负责工业战略的欧盟委员会执行副主席斯特凡纳·塞茹尔内（Stéphane Séjourné）提出了一系列立法建议，法国世界报今天说，如果这些措施得以实施，欧盟委员会将有权在无需成员国投票的情况下采取行动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fb0f09814-0ec6-11ea-bdff-005056a9aa4d%2Fw%3A1024%2Fp%3A16x9%2Ffa_guo_shi_jie_bao_wb161923-rfi-cn-20150123_cartouche.jpg&q=75" alt="法国世界报"></div><p align="center"><em>法国世界报</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/b0f09814-0ec6-11ea-bdff-005056a9aa4d/w:1024/p:16x9/fa_guo_shi_jie_bao_wb161923-rfi-cn-20150123_cartouche.jpg?w=1200&ssl=1&quality=75" alt="法国世界报"></div><p align="center"><em>法国世界报</em></p>
 
 法国世界报 RFI
 
@@ -2360,7 +2402,7 @@ One of your browser extensions seems to be blocking the video player from loadin
 
 发表时间： 10/12/2026 - 00:14
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fdd5ba56a-f28f-11f1-82de-bb901a9e300d%2Fw%3A1024%2Fp%3A16x9%2F2026-12-07T110435Z-647017976-RC276DAH4ZV6-RTRMADP-3-CHINA-POLITICS-SHANGHAI.jpg&q=75" alt="2025年3月4日，中国国务院副总理张国清和上海市委书记陈吉宁在北京人民大会堂出席中国人民政治协商会议开幕式上交谈。2026年12月7日，张国清接替刚刚落马的陈吉宁兼任上海市委书记。"></div><p align="center"><em>2025年3月4日，中国国务院副总理张国清和上海市委书记陈吉宁在北京人民大会堂出席中国人民政治协商会议开幕式上交谈。2026年12月7日，张国清接替刚刚落马的陈吉宁兼任上海市委书记。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/dd5ba56a-f28f-11f1-82de-bb901a9e300d/w:1024/p:16x9/2026-12-07T110435Z-647017976-RC276DAH4ZV6-RTRMADP-3-CHINA-POLITICS-SHANGHAI.jpg?w=1200&ssl=1&quality=75" alt="2025年3月4日，中国国务院副总理张国清和上海市委书记陈吉宁在北京人民大会堂出席中国人民政治协商会议开幕式上交谈。2026年12月7日，张国清接替刚刚落马的陈吉宁兼任上海市委书记。"></div><p align="center"><em>2025年3月4日，中国国务院副总理张国清和上海市委书记陈吉宁在北京人民大会堂出席中国人民政治协商会议开幕式上交谈。2026年12月7日，张国清接替刚刚落马的陈吉宁兼任上海市委书记。</em></p>
 
 2025年3月4日，中国国务院副总理张国清和上海市委书记陈吉宁在北京人民大会堂出席中国人民政治协商会议开幕式上交谈。2026年12月7日，张国清接替刚刚落马的陈吉宁兼任上海市委书记。 REUTERS - Florence Lo
 
@@ -2396,7 +2438,7 @@ One of your browser extensions seems to be blocking the video player from loadin
 
 发表时间： 09/12/2026 - 22:55
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fed03b5ca-f41a-11f1-9626-efe0e62d6892%2Fw%3A1024%2Fp%3A16x9%2F2026-12-04T141058Z-711340789-RC211PAYCUC0-RTRMADP-3-USA-TRUMP.jpg&q=75" alt="美国总统特朗普。"></div><p align="center"><em>美国总统特朗普。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/ed03b5ca-f41a-11f1-9626-efe0e62d6892/w:1024/p:16x9/2026-12-04T141058Z-711340789-RC211PAYCUC0-RTRMADP-3-USA-TRUMP.jpg?w=1200&ssl=1&quality=75" alt="美国总统特朗普。"></div><p align="center"><em>美国总统特朗普。</em></p>
 
 美国总统特朗普。 REUTERS - Kylie Cooper
 
@@ -2442,7 +2484,7 @@ One of your browser extensions seems to be blocking the video player from loadin
 
 发表时间： 09/12/2026 - 22:21
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F819dcc7a-f416-11f1-92c4-79671445f994%2Fw%3A1024%2Fp%3A16x9%2F2026-11-10T080200Z-814261518-RC2WKOAMS4NW-RTRMADP-3-G7-FOREIGN.jpg&q=75" alt="G7 foreign ministers summit at the Quai d'Orsay in Paris"></div><p align="center"><em>G7 foreign ministers summit at the Quai d&#x27;Orsay in Paris</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/819dcc7a-f416-11f1-92c4-79671445f994/w:1024/p:16x9/2026-11-10T080200Z-814261518-RC2WKOAMS4NW-RTRMADP-3-G7-FOREIGN.jpg?w=1200&ssl=1&quality=75" alt="G7 foreign ministers summit at the Quai d'Orsay in Paris"></div><p align="center"><em>G7 foreign ministers summit at the Quai d&#x27;Orsay in Paris</em></p>
 
 G7 foreign ministers summit at the Quai d'Orsay in Paris via REUTERS - KENZO TRIBOUILLARD
 
@@ -2476,7 +2518,7 @@ G7 foreign ministers summit at the Quai d'Orsay in Paris via REUTERS - KENZO TRI
 
 发表时间： 09/12/2026 - 09:18 更改时间： 09/12/2026 - 09:20
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F078f293c-f3a9-11f1-9ab4-dbc46eed09f8%2Fw%3A1024%2Fp%3A16x9%2F1000056093.jpg&q=75" alt="部分宏福苑业主不满港府委任的管理公司处理投票不公，愤而携票离场。"></div><p align="center"><em>部分宏福苑业主不满港府委任的管理公司处理投票不公，愤而携票离场。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/078f293c-f3a9-11f1-9ab4-dbc46eed09f8/w:1024/p:16x9/1000056093.jpg?w=1200&ssl=1&quality=75" alt="部分宏福苑业主不满港府委任的管理公司处理投票不公，愤而携票离场。"></div><p align="center"><em>部分宏福苑业主不满港府委任的管理公司处理投票不公，愤而携票离场。</em></p>
 
 部分宏福苑业主不满港府委任的管理公司处理投票不公，愤而携票离场。 © 麦燕庭提供
 
@@ -2514,7 +2556,7 @@ G7 foreign ministers summit at the Quai d'Orsay in Paris via REUTERS - KENZO TRI
 
 最终，胜负仅取决于区区三票之差，然而在德国现代史上划出一道鸿沟。12月8日是一个不平常的日子，自1949年德意志联邦共和国成立以来首次，一位极右翼人士当选州长，执掌德国16个联邦州中的一个。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F9fca41ca-f357-11f1-8f09-bb901a9e300d%2Fw%3A1024%2Fp%3A16x9%2F2026-12-08T184908Z-1694585596-RC2S3PAGH971-RTRMADP-3-GERMANY-POLITICS-SAXONY-ANHALT-PROTESTS-CANDLES.jpg&q=75" alt="2026年12月8日，德国马格德堡，在“点亮灯光，驱散仇恨”抗议活动期间，抗议者将反纳粹符号投射在州政府办公大楼（State Chancellery）的外墙上。此前，德国选择党（AfD）成员齐格蒙德（Ulrich Siegmund）当选为萨克森-安哈尔特州州长。"></div><p align="center"><em>2026年12月8日，德国马格德堡，在“点亮灯光，驱散仇恨”抗议活动期间，抗议者将反纳粹符号投射在州政府办公大楼（State Chancellery）的外墙上。此前，德国选择党（AfD）成员齐格蒙德（Ulrich Siegmund）当选为萨克森-安哈尔特州州长。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/9fca41ca-f357-11f1-8f09-bb901a9e300d/w:1024/p:16x9/2026-12-08T184908Z-1694585596-RC2S3PAGH971-RTRMADP-3-GERMANY-POLITICS-SAXONY-ANHALT-PROTESTS-CANDLES.jpg?w=1200&ssl=1&quality=75" alt="2026年12月8日，德国马格德堡，在“点亮灯光，驱散仇恨”抗议活动期间，抗议者将反纳粹符号投射在州政府办公大楼（State Chancellery）的外墙上。此前，德国选择党（AfD）成员齐格蒙德（Ulrich Siegmund）当选为萨克森-安哈尔特州州长。"></div><p align="center"><em>2026年12月8日，德国马格德堡，在“点亮灯光，驱散仇恨”抗议活动期间，抗议者将反纳粹符号投射在州政府办公大楼（State Chancellery）的外墙上。此前，德国选择党（AfD）成员齐格蒙德（Ulrich Siegmund）当选为萨克森-安哈尔特州州长。</em></p>
 
 2026年12月8日，德国马格德堡，在“点亮灯光，驱散仇恨”抗议活动期间，抗议者将反纳粹符号投射在州政府办公大楼（State Chancellery）的外墙上。此前，德国选择党（AfD）成员齐格蒙德（Ulrich Siegmund）当选为萨克森-安哈尔特州州长。 REUTERS - Christian Mang
 
@@ -2546,7 +2588,7 @@ G7 foreign ministers summit at the Quai d'Orsay in Paris via REUTERS - KENZO TRI
 
 发表时间： 08/12/2026 - 22:48 更改时间： 08/12/2026 - 22:48
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F01fe2a98-f351-11f1-bcfb-39135063a4e7%2Fw%3A1024%2Fp%3A16x9%2F2026-12-02T045940Z-2110855456-RC2GZOAYGZLL-RTRMADP-3-CHINA-ECONOMY.jpg&q=75" alt="&quot;1+10&quot; Dialogue meeting in Xiamen"></div><p align="center"><em>&quot;1+10&quot; Dialogue meeting in Xiamen</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/01fe2a98-f351-11f1-bcfb-39135063a4e7/w:1024/p:16x9/2026-12-02T045940Z-2110855456-RC2GZOAYGZLL-RTRMADP-3-CHINA-ECONOMY.jpg?w=1200&ssl=1&quality=75" alt="&quot;1+10&quot; Dialogue meeting in Xiamen"></div><p align="center"><em>&quot;1+10&quot; Dialogue meeting in Xiamen</em></p>
 
 "1+10" Dialogue meeting in Xiamen via REUTERS - ADEK BERRY
 
@@ -2576,7 +2618,7 @@ G7 foreign ministers summit at the Quai d'Orsay in Paris via REUTERS - KENZO TRI
 
 发表时间： 08/12/2026 - 22:47
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F5c1551f8-8c47-11f1-9b0a-005056bfb2b6%2Fw%3A1024%2Fp%3A16x9%2FAfisul-filmului.jpeg&q=75" alt="Afisul filmului La bataille de Gaulle: l’Age de Fer / Bătălia de Gaulle: Vârsta de fier."></div><p align="center"><em>Afisul filmului La bataille de Gaulle: l’Age de Fer / Bătălia de Gaulle: Vârsta de fier.</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/5c1551f8-8c47-11f1-9b0a-005056bfb2b6/w:1024/p:16x9/Afisul-filmului.jpeg?w=1200&ssl=1&quality=75" alt="Afisul filmului La bataille de Gaulle: l’Age de Fer / Bătălia de Gaulle: Vârsta de fier."></div><p align="center"><em>Afisul filmului La bataille de Gaulle: l’Age de Fer / Bătălia de Gaulle: Vârsta de fier.</em></p>
 
 Afisul filmului La bataille de Gaulle: l’Age de Fer / Bătălia de Gaulle: Vârsta de fier. © Matei Visniec
 
@@ -2608,7 +2650,7 @@ Afisul filmului La bataille de Gaulle: l’Age de Fer / Bătălia de Gaulle: Vâ
 
 发表时间： 08/12/2026 - 22:41 更改时间： 08/12/2026 - 22:49
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fc8108020-f34f-11f1-82df-bb901a9e300d%2Fw%3A1024%2Fp%3A16x9%2F2026-12-08T101652Z-962211033-RC2M3PAY74X2-RTRMADP-3-CHINA-POLAND.jpg&q=75" alt="Poland's PM Tusk visits China"></div><p align="center"><em>Poland&#x27;s PM Tusk visits China</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/c8108020-f34f-11f1-82df-bb901a9e300d/w:1024/p:16x9/2026-12-08T101652Z-962211033-RC2M3PAY74X2-RTRMADP-3-CHINA-POLAND.jpg?w=1200&ssl=1&quality=75" alt="Poland's PM Tusk visits China"></div><p align="center"><em>Poland&#x27;s PM Tusk visits China</em></p>
 
 Poland's PM Tusk visits China via REUTERS - ADEK BERRY
 
@@ -2682,13 +2724,13 @@ Poland's PM Tusk visits China via REUTERS - ADEK BERRY
 
 *2026-12-08 15:30｜更新：2026-12-08 15:43｜娜塔莎*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6abca866-6fe8-11ed-aaee-005056bf30b7%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E5%2585%25AC%25E6%25B0%2591%25E8%25AE%25BA%25E5%259D%259B-forumcitoyen.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/6abca866-6fe8-11ed-aaee-005056bf30b7/w:480/p:1x1/carre-3000-%E5%85%AC%E6%B0%91%E8%AE%BA%E5%9D%9B-forumcitoyen.jpg?w=1200&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 08/12/2026 - 16:30
 
 上海市委书记换人。12月7日，中国官方宣布，国务院副总理张国清接替正在接受调查的陈吉宁，出任上海市委书记。 陈吉宁约两周前的骤然落马，不仅震动中国政坛，也让外界重新审视习近平时代的高层人事布局。张国清的上任，不禁令人追问：这是否只是一次人事调整，还是反映了中国高层政治格局正在发生变化？法广采访了美國智庫詹姆斯敦基金會的研究員克里斯托弗·奈(Christopher Nye)来为我们分析事件的来龙去脉与背后的意义。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fbe54c980-f31b-11f1-921c-bb901a9e300d%2Fw%3A1024%2Fp%3A16x9%2F2026-12-07T102338Z-1966341752-RC2JXJAX4G3Z-RTRMADP-3-CHINA-POLITICS-SHANGHAI.jpg&q=75" alt="摄于2026年3月4日。2026年3月4日，在中国北京人民大会堂举行的中国人民政治协商会议（CPPCC）开幕式上，前上海市委书记陈吉宁与国务院副总理张国清并肩而坐。"></div><p align="center"><em>摄于2026年3月4日。2026年3月4日，在中国北京人民大会堂举行的中国人民政治协商会议（CPPCC）开幕式上，前上海市委书记陈吉宁与国务院副总理张国清并肩而坐。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/be54c980-f31b-11f1-921c-bb901a9e300d/w:1024/p:16x9/2026-12-07T102338Z-1966341752-RC2JXJAX4G3Z-RTRMADP-3-CHINA-POLITICS-SHANGHAI.jpg?w=1200&ssl=1&quality=75" alt="摄于2026年3月4日。2026年3月4日，在中国北京人民大会堂举行的中国人民政治协商会议（CPPCC）开幕式上，前上海市委书记陈吉宁与国务院副总理张国清并肩而坐。"></div><p align="center"><em>摄于2026年3月4日。2026年3月4日，在中国北京人民大会堂举行的中国人民政治协商会议（CPPCC）开幕式上，前上海市委书记陈吉宁与国务院副总理张国清并肩而坐。</em></p>
 
 摄于2026年3月4日。2026年3月4日，在中国北京人民大会堂举行的中国人民政治协商会议（CPPCC）开幕式上，前上海市委书记陈吉宁与国务院副总理张国清并肩而坐。 © Maxim Shemetov, Reuters
 
@@ -2731,30 +2773,6 @@ Poland's PM Tusk visits China via REUTERS - ADEK BERRY
 看看二十大以来的变化：落马和靠边站的，多是根基不深、靠某个中间人提拔上来的人，比如陈希的清华帮和一批军工系统的高管。稳稳站住的，是习近平当年的秘书和老部下。我预计二十一大的人事会延续这个逻辑， 谁最让习近平放心，谁就能上 。
 
 標籤：中国、政治、公民论坛
-
-
----
-### 中国芯片走私者避开东南亚，改经英国和欧洲转手采购英伟达芯片
-
-*2026-12-08 15:12｜左依*
-
-据《金融时报》报道，在美国加强打击措施、使曾占主导地位的东南亚转运渠道受到严重限制后，中国走私网络如今开始通过英国、法国、德国和丹麦的买家获取英伟达先进人工智能芯片。
-
-发表时间： 08/12/2026 - 16:12
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F4ee24a46-f00f-11f1-9080-7347ce762d59%2Fw%3A1024%2Fp%3A16x9%2F2026-12-04T130746Z-1546080039-RC201PA5TECB-RTRMADP-3-BUSINESS-AI.jpg&q=75" alt="2026年12月4日，在法国巴黎大皇宫举行的“Adopt AI国际峰会”上，可见英伟达的标志。"></div><p align="center"><em>2026年12月4日，在法国巴黎大皇宫举行的“Adopt AI国际峰会”上，可见英伟达的标志。</em></p>
-
-2026年12月4日，在法国巴黎大皇宫举行的“Adopt AI国际峰会”上，可见英伟达的标志。 © Benoit Tessier, REUTERS
-
-比起东南亚国家，欧洲的买家限制明显更少。该报称，这些芯片先以欧洲为目的地订购，或者从美国现有客户手中购买二手芯片，随后再转售至香港。在香港，芯片会暂时存放于仓库，待中国内地买家付款后，再由相关人员携带越过边境进入中国内地。
-
-事实上，先进芯片对中国客户来说属于“刚需”，并且利润丰厚，这导致无论美国如何封堵，都仍然可以让走私者找到被规避的通道。今年8月，台湾检方起诉了9人，其中包括一名英伟达台湾员工以及多名超微电脑（Supermicro）台湾员工。检方指出，通过台湾一家分销商获得的130台人工智能服务器中，有74台被走私至中国大陆。其中66台经由印度尼西亚等地转运，另外8台则通过日本和香港进入中国，从中获利约2120万美元。这再次说明利润的诱惑之大。
-
-不过，该报称，目前经欧洲流转的规模相对较小。这种渠道转变本身，也反映出中国人工智能实验室面临的芯片短缺已相当严重，部分机构在人工智能模型训练方面正逐渐落后。
-
-此外，现在的问题是，这种贸易行为违反了美国出口管制规定。根据相关规定，受管制芯片不得先出口至第三国后再转运至中国。与此同时，这类交易也可能在英国及欧盟国家引发海关欺诈以及违反出口管制法规等法律问题。
-
-標籤：芯片、中国
 
 
 ---

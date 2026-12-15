@@ -1,3 +1,41 @@
+### Tsz Wan Shan gas leak prompts evacuation
+
+*2026-12-15 18:46*
+
+added by RTHK
+
+Tsz Wan Shan gas leak prompts evacuation
+
+2026-12-15 HKT 18:46
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881639_1_20261215182446.jpg?w=800&ssl=1&quality=70" alt="Police say preliminary findings show there was no actual explosion, only a gas leak. File photo: RTHK"></div>
+
+Police say preliminary findings show there was no actual explosion, only a gas leak. File photo: RTHK
+
+About 50 people were evacuated from a resdiential building on Tuesday afternoon after a gas leak occurred at a public housing unit in Tsz Wan Shan. Police said emergency services responded to the incident at a flat in Ching Yuen House, Tsz Ching Estate, at around 4.30pm, after a maintenance worker reportedly mistook a water pipe for a gas pipe in the kitchen and cut it. Preliminary findings from firefighters indicate there was no explosion, only a gas leak that stopped once the valve was shut off. Police said no one was injured and added that they are investigating the cause of the incident.
+
+
+---
+### Regional media reps to get inside story on HK
+
+*2026-12-15 18:25*
+
+added by RTHK
+
+Regional media reps to get inside story on HK
+
+2026-12-15 HKT 18:25
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881634_1_20261215180123.jpg?w=800&ssl=1&quality=75" alt="John Tse, front centre, meets with the regional media representatives. Photo courtesy of Information Services Dept"></div>
+
+John Tse, front centre, meets with the regional media representatives. Photo courtesy of Information Services Dept
+
+Representatives from member organisations of the Asia-Pacific Broadcasting Union (ABU) are in Hong Kong for a six-day visit at the invitation of the Information Services Department. The 27-strong group comprises media workers from 14 countries across central, south and southeast Asia as well as the Pacific. Director of Information Services John Tse met with the representatives on Tuesday, the second day of their trip, to brief them on the department's role in telling good stories about Hong Kong. "Through this visit, we hope to provide media organisations across the Asia-Pacific region with a platform for direct dialogue and exchanges, strengthen regional industry cooperation, and enable them to gain first-hand insights into Hong Kong's latest developments in areas such as the economy, trade, innovation and technology, and culture," he said. "This will allow them to share Hong Kong's true and good stories with a global audience." The trip is the first major activity since the department and the union signed a memorandum of understanding on cooperation in August. A series of activities was also arranged to deepen the representative’s understanding of the SAR and promote its strengths, opportunities and latest developments. During their stay, delegates will attend briefings by government departments and public bodies on Hong Kong's commercial and trade development, its first five-year plan, the Belt and Road Initiative, and local broadcasting and telecommunications services. Their itinerary also includes visits to major infrastructure and landmarks such as Kai Tak Sports Park, West Kowloon Cultural District and the Hong Kong-Shenzhen Innovation and Technology Park in the Northern Metropolis. They will also visit local union member organisations, including RTHK, TVB and Phoenix Satellite Television, to foster industry exchanges. The department will support the union in hosting the 2027 Asiavision Coordinators' Meeting and the 33rd ABU Intellectual Property and Legal Committee meeting in January. The department said it would leverage the union's international network to share updates on Hong Kong's achievements and celebratory events with global audiences.
+
+Edited by Edmond Fong
+
+
+---
 ### HK, mainland slip amid soft domestic demand, AI fears
 
 *2026-12-15 17:07*
@@ -8,7 +46,7 @@ HK, mainland slip amid soft domestic demand, AI fears
 
 2026-12-15 HKT 17:07
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881623_1_20261215164944.jpg&q=75" alt="The Hang Seng Index ended 206 points, or 0.9 percent, lower at 22,126 in Hong Kong on Tuesday. File photo: RTHK"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881623_1_20261215164944.jpg?w=800&ssl=1&quality=75" alt="The Hang Seng Index ended 206 points, or 0.9 percent, lower at 22,126 in Hong Kong on Tuesday. File photo: RTHK"></div>
 
 The Hang Seng Index ended 206 points, or 0.9 percent, lower at 22,126 in Hong Kong on Tuesday. File photo: RTHK
 
@@ -28,7 +66,7 @@ added by RTHK
 
 2026-12-15 HKT 16:58
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881618_1_20261215165846.jpg&q=75" alt="Employers have been urged to pay their workers more to match rising costs. Photo: RTHK"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881618_1_20261215165846.jpg?w=800&ssl=1&quality=75" alt="Employers have been urged to pay their workers more to match rising costs. Photo: RTHK"></div>
 
 Employers have been urged to pay their workers more to match rising costs. Photo: RTHK
 
@@ -48,7 +86,7 @@ Kwong Kau appeals against murder conviction
 
 2026-12-15 HKT 16:45
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881617_1_20261215162400.jpg&q=75" alt="The High Court sentenced the trio to life imprisonment earlier this month for the murder of Abby Choi. File photo: RTHK"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881617_1_20261215162400.jpg?w=800&ssl=1&quality=75" alt="The High Court sentenced the trio to life imprisonment earlier this month for the murder of Abby Choi. File photo: RTHK"></div>
 
 The High Court sentenced the trio to life imprisonment earlier this month for the murder of Abby Choi. File photo: RTHK
 
@@ -70,7 +108,7 @@ International commerce chamber set on HK finance hub
 
 2026-12-15 HKT 16:33
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881616_1_20261215163338.jpg&q=75" alt="Eddie Yue and ICC secretary-general John Denton (right) hold up copies of the agreement. Photo: RTHK"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881616_1_20261215163338.jpg?w=800&ssl=1&quality=75" alt="Eddie Yue and ICC secretary-general John Denton (right) hold up copies of the agreement. Photo: RTHK"></div>
 
 Eddie Yue and ICC secretary-general John Denton (right) hold up copies of the agreement. Photo: RTHK
 
@@ -90,7 +128,7 @@ Warner Cheuk calls for better cybersecurity awareness
 
 2026-12-15 HKT 16:32
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881615_1_20261215161700.jpg&q=75" alt="Warner Cheuk says authorities had received over 650 applications for AI-powered cybersecurity scans. File photo: RTHK"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881615_1_20261215161700.jpg?w=800&ssl=1&quality=75" alt="Warner Cheuk says authorities had received over 650 applications for AI-powered cybersecurity scans. File photo: RTHK"></div>
 
 Warner Cheuk says authorities had received over 650 applications for AI-powered cybersecurity scans. File photo: RTHK
 
@@ -108,10 +146,6 @@ HK to welcome 2027 with largest-ever fireworks display
 
 2026-12-15 HKT 16:11
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881611_1_20261215161143.jpg&q=75" alt="The countdown will be broadcast live on RTHK TV 31 and other channels, and livestreamed on the HKTB’s website, Facebook page and YouTube channel. Photo: RTHK"></div>
-
-The countdown will be broadcast live on RTHK TV 31 and other channels, and livestreamed on the HKTB’s website, Facebook page and YouTube channel. Photo: RTHK
-
 The Hong Kong Tourism Board will usher in 2027 with its largest-ever New Year’s Eve fireworks display over Victoria Harbour. The 15-minute show will feature more than 50,000 fireworks across 1.3 kilometres of the harbour, along with a debut robot dance performance and multi-platform live broadcasts. According to the board, the expanded display will be fired from 23 vessels – including additional firing barges and multiple pontoons – arranged in a front-and-rear, double-layer layout. Large high-altitude shells, mid-altitude patterned fireworks, low-altitude fan-shaped bursts and water-surface fireworks will bloom tier by tier over the harbour, set to a newly arranged soundtrack by music producer Chiu Tsang-hei. The display will also highlight “Only in Hong Kong” elements, including Bauhinia fireworks symbolising prosperity and vitality and a debut “Peacock in Full Glory” effect, in which blue and green fireworks unfold in a fan shape. Butterfly-patterned fireworks representing renewal and hope, jellyfish-patterned fireworks and multicoloured bursts will also light up the sky. In addition to the harbour show, countdown light displays will be held at Statue Square in Central and on the façade of the Hong Kong Cultural Centre, while a giant countdown clock will appear on the façade of the Hong Kong Convention and Exhibition Centre. The countdown will be broadcast live on RTHK TV 31 and other channels, and livestreamed on the HKTB’s website, Facebook page and YouTube channel. Board chairman Peter Lam said the countdown is the end-of-year event that locals and visitors most look forward to. “By combining fireworks, music, lighting and technology, we hope to showcase Hong Kong as a place where East meets West and creativity flourishes,” he said. The board has eight recommended viewing locations on both sides of Victoria Harbour: West Kowloon Cultural District, Hong Kong Cultural Centre piazza, Avenue of Stars, Tsim Sha Tsui promenade, Central Harbourfront, Golden Bauhinia Square, Wan Chai Temporary Promenade and the East Coast Park Precinct.
 
 Edited by Tony Sabine
@@ -128,7 +162,7 @@ Hundreds of flights axed as winter bites in China
 
 2026-12-15 HKT 15:50
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881609_1_20261215153935.jpg&q=75" alt="A boy gets a kick out of snowy conditions in Beijing. File photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881609_1_20261215153935.jpg?w=800&ssl=1&quality=75" alt="A boy gets a kick out of snowy conditions in Beijing. File photo: Reuters"></div>
 
 A boy gets a kick out of snowy conditions in Beijing. File photo: Reuters
 
@@ -148,7 +182,7 @@ added by RTHK
 
 2026-12-15 HKT 15:24
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881599_1_20261215152431.jpg&q=75" alt="John Denholm (third left) says the Strait of Hormuz has become more dangerous than it was during the summer. Photo: RTHK"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881599_1_20261215152431.jpg?w=800&ssl=1&quality=75" alt="John Denholm (third left) says the Strait of Hormuz has become more dangerous than it was during the summer. Photo: RTHK"></div>
 
 John Denholm (third left) says the Strait of Hormuz has become more dangerous than it was during the summer. Photo: RTHK
 
@@ -168,7 +202,7 @@ eClass system goes offline after 'malicious attack'
 
 2026-12-15 HKT 13:47
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881586_1_20261215121544.jpg&q=75" alt="An online photo shows a school laying out in a message to readers the reasons the eClass system is unavailable."></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881586_1_20261215121544.jpg?w=800&ssl=1&quality=75" alt="An online photo shows a school laying out in a message to readers the reasons the eClass system is unavailable."></div>
 
 An online photo shows a school laying out in a message to readers the reasons the eClass system is unavailable.
 
@@ -188,7 +222,7 @@ Xi meets leaders of UK, France on G20 sidelines
 
 2026-12-15 HKT 13:27
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881594_1_20261215132725.jpg&q=75" alt="President Xi Jinping told UK Prime Minister Andy Burnham that China and Britain should enhance strategic communication on major issues concerning world peace and stability. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881594_1_20261215132725.jpg?w=800&ssl=1&quality=75" alt="President Xi Jinping told UK Prime Minister Andy Burnham that China and Britain should enhance strategic communication on major issues concerning world peace and stability. Photo: Reuters"></div>
 
 President Xi Jinping told UK Prime Minister Andy Burnham that China and Britain should enhance strategic communication on major issues concerning world peace and stability. Photo: Reuters
 
@@ -208,7 +242,7 @@ Parents urged to set clear screen-time limits for kids
 
 2026-12-15 HKT 13:20
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881590_1_20261215124708.jpg&q=75" alt="Around 80 percent of secondary students and 40 percent of primary pupils have been found to spend over two hours a day on electronic devices. Photo: RTHK"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881590_1_20261215124708.jpg?w=800&ssl=1&quality=75" alt="Around 80 percent of secondary students and 40 percent of primary pupils have been found to spend over two hours a day on electronic devices. Photo: RTHK"></div>
 
 Around 80 percent of secondary students and 40 percent of primary pupils have been found to spend over two hours a day on electronic devices. Photo: RTHK
 
@@ -228,7 +262,7 @@ Cyberattack hits supply chain for Woolworths
 
 2026-12-15 HKT 13:10
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881591_1_20261215124958.jpg&q=75" alt="Shelves that are usually laden with products are almost barren at a Woolworths supermarket in Melbourne. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881591_1_20261215124958.jpg?w=800&ssl=1&quality=75" alt="Shelves that are usually laden with products are almost barren at a Woolworths supermarket in Melbourne. Photo: Reuters"></div>
 
 Shelves that are usually laden with products are almost barren at a Woolworths supermarket in Melbourne. Photo: Reuters
 
@@ -248,7 +282,7 @@ Trump hosts G20, tech leaders at Mar-a-Lago dinner
 
 2026-12-15 HKT 12:31
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881585_1_20261215121239.jpg&q=75" alt="Donald Trump, Xi Jinping, and other G20 leaders gather for a group photo before dinner at Mar-a-Lago in Florida. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881585_1_20261215121239.jpg?w=800&ssl=1&quality=75" alt="Donald Trump, Xi Jinping, and other G20 leaders gather for a group photo before dinner at Mar-a-Lago in Florida. Photo: Reuters"></div>
 
 Donald Trump, Xi Jinping, and other G20 leaders gather for a group photo before dinner at Mar-a-Lago in Florida. Photo: Reuters
 
@@ -268,10 +302,6 @@ Local appliances donation system hacked: EPD
 
 2026-12-15 HKT 12:25
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881580_1_20261215113020.jpg&q=75" alt="Officials said thousands potentially had their personal data accessed by hackers in the incident. Photo courtesy of WEEE·PARK website"></div>
-
-Officials said thousands potentially had their personal data accessed by hackers in the incident. Photo courtesy of WEEE·PARK website
-
 The Environmental Protection Department on Tuesday reported an information security incident involving hackers illegally accessing an electrical appliances donation application system operated by its recycling facility contractor, with the personal data of about 5,400 applicants and the contact details of around 1,300 social workers or NGO staff potentially affected. The department said the WEEE·PARK contractor reported the incident on Monday. On discovering the breach, the contractor immediately suspended the operation of its systems and disconnected the relevant computer servers from external connections to prevent further intrusion, and reported the matter to the police and the Office of the Privacy Commissioner for Personal Data. The donation application system is primarily used to collect and process donation applications, under which collected old electrical appliances that remain functional are refurbished and donated to people or families in need. The department said the system had been developed and was owned by the contractor at its own cost. It's currently under internal testing and not yet available for use. Preliminary findings suggest the incident involved the personal data of about 5,400 applicants, including names, phone numbers, addresses and partial identity document numbers, as well as the contact details of around 1,300 social workers or staff members of non-governmental organisations who assisted with the applications. The department said it was highly concerned about the incident and promptly required the contractor to conduct a detailed investigation and submit a report within seven days. The contractor was making arrangements to inform the affected persons. The department added it would also consult the Privacy Commissioner for Personal Data in conducting a comprehensive review of the incident with the contractor, aiming to further strengthen protection measures for the contractor's computer system and prevent similar incidents from recurring.
 
 Edited by Tony Sabine
@@ -288,7 +318,7 @@ Psych help 'key to cutting inmates' reoffending rates'
 
 2026-12-15 HKT 12:22
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881575_1_20261215114634.jpg&q=75" alt="Chris Tang says the recidivism rate has dropped from 37 percent for those discharged in 2003 to 22 percent in 2023. Photo: RTHK"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881575_1_20261215114634.jpg?w=800&ssl=1&quality=75" alt="Chris Tang says the recidivism rate has dropped from 37 percent for those discharged in 2003 to 22 percent in 2023. Photo: RTHK"></div>
 
 Chris Tang says the recidivism rate has dropped from 37 percent for those discharged in 2003 to 22 percent in 2023. Photo: RTHK
 
@@ -326,10 +356,6 @@ John Lee hails record number of non-local firms in HK
 
 2026-12-15 HKT 11:24
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881574_1_20261215110056.jpg&q=75" alt="John Lee says Hong Kong serves as a safe haven for global capital. Photo: RTHK"></div>
-
-John Lee says Hong Kong serves as a safe haven for global capital. Photo: RTHK
-
 Chief Executive John Lee on Tuesday announced that the number of companies with parent corporations outside of Hong Kong had reached a record 11,810 this year, up 740, or seven percent, from last year. It marked the third consecutive year of record highs and above the four to five percent annual growth target set in the SAR's first five-year plan. Lee said companies from both advanced and emerging economies increased, with firms from the Middle East up 19 percent, Singapore up more than 14 percent, Australia up nearly 10 percent, Switzerland up nine percent, the United States up six percent and Chinese mainland enterprises up 14 percent. Among the top five sectors, information technology services, plus finance and banking saw the biggest rises, up 23 percent and 13 percent respectively, Lee said. He added this provided strong momentum for Hong Kong's work to consolidate its status as an international financial centre and speed up its development as a global innovation and technology hub. He said the number of Hong Kong start-ups also reached a record of more than 5,654, up 433, or eight percent, year on year. "The government's impressive track record in attracting investment shows global investors are continuing to expand their footprint in Hong Kong, with confidence in the city only growing stronger," he said. He added that Hong Kong, under "One Country, Two Systems," enjoyed the advantages of being closely connected to the mainland while open to the world, and served as a safe haven for global capital. Lee said the government published the SAR's first five-year plan in September this year, aligning proactively with the national 15th Five-Year Plan and setting out a blueprint for the region's economic and social development. Under the plan, he said, the government would encourage small and medium enterprises to upgrade and transform, digitalise and adopt emerging technologies through flexible funding, capability building, training and promotion support, strengthening their capabilities in e-commerce operations and brand development. He added the government was working with the Ministry of Commerce and relevant mainland authorities to promote a comprehensive upgrade of Cepa, deepening co-operation in the services sector so that Hong Kong enterprises and professional services could tap the mainland market with more preferential treatment.
 
 Edited by Tony Sabine
@@ -348,7 +374,7 @@ HK and regional markets see red in Oracle reading
 
 2026-12-15 HKT 11:01
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881568_1_20261215104007.jpg&q=75" alt="The Hang Seng Index opened down 282 points, or 1.26 percent, at 22,050 in Hong Kong on Tuesday. File photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881568_1_20261215104007.jpg?w=800&ssl=1&quality=75" alt="The Hang Seng Index opened down 282 points, or 1.26 percent, at 22,050 in Hong Kong on Tuesday. File photo: Reuters"></div>
 
 The Hang Seng Index opened down 282 points, or 1.26 percent, at 22,050 in Hong Kong on Tuesday. File photo: Reuters
 
@@ -368,7 +394,7 @@ Man dies in head-on crash and fire on Tai Po Road
 
 2026-12-15 HKT 09:06
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881551_2_20261215123418.jpg&q=75" alt="The accident left one person dead, with the driver of the car being investigated for dangerous driving."></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881551_2_20261215123418.jpg?w=800&ssl=1&quality=75" alt="The accident left one person dead, with the driver of the car being investigated for dangerous driving."></div>
 
 The accident left one person dead, with the driver of the car being investigated for dangerous driving.
 
@@ -951,45 +977,3 @@ President Xi Jinping said China is willing to share development opportunities wi
 President Xi Jinping on Sunday said China would always see the European Union as a partner and supported its strategic autonomy, noting that China-EU cooperation outweighs competition, and the two sides share more common ground than differences. Xi made the remarks while meeting with European Council President Antonio Costa and European Commission President Ursula von der Leyen in Miami, ahead of the G20 leaders' summit in Florida. He said that temporary difficulties and contradictions would not hinder the general trend of China-EU relations moving forward. Xi said the two sides should strengthen strategic communication, enhance political mutual trust, expand practical cooperation, properly handle differences and frictions, and work toward developing a more constructive China-EU comprehensive strategic partnership. The president noted that economic and trade cooperation is the ballast and propeller of China-EU relations, and that trade imbalances between the two sides is a problem that has emerged in the course of development, and the right way to address it is through upward balance and further development. He said China and the EU should treat trade and economic frictions in a proper way and seek mutually beneficial solutions through dialogue and consultation, adding Beijing was willing to share development opportunities with Europe and achieve dynamic balance of trade. The trade gap between the two sides grew to around one billion euros a day last year on the back of a strong wave of Chinese imports. Costa and von der Leyen welcomed progress in EU-China trade and investment talks, according to a joint statement. But "they stressed the urgent need to translate this progress into tangible and lasting results, notably on market access, a level playing field and reliable supply chains," it added. The pair also reaffirmed the EU's commitment to a "constructive" relationship with Beijing. Xi also met German Chancellor Friedrich Merz in Florida, where he called for Berlin's support in managing EU-China relations, CCTV reported. "It is hoped that the German side will promote the EU to move in the same direction as China (and) help the economic and trade cooperation between China and the EU to move upward and forward to balance," Xi told Merz. (Xinhua/AFP)
 
 Edited by Cecil Wong
-
-
----
-### Gansu quake death toll rises to 62
-
-*2026-12-14 11:14｜Cecil Wong*
-
-added by RTHK
-
-Gansu quake death toll rises to 62
-
-2026-12-14 HKT 11:14
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881430_1_20261214110857.jpg&q=75" alt="Rescue workers are battling heavy snow to reach victims of the Gansu quake. Photo: Xinhua"></div>
-
-Rescue workers are battling heavy snow to reach victims of the Gansu quake. Photo: Xinhua
-
-The death toll from a 5.8-magnitude earthquake that struck northwest China on Monday morning has risen to 62, local authorities reported, with 60 fatalities in Gansu province and two in the Ningxia Hui Autonomous Region. Rescue workers are racing to extricate people from collapsed buildings. President Xi Jinping, who is in the United States for the G20 summit, has ordered all-out rescue and disaster relief efforts to minimise casualties. He also said authorities should closely monitor seismic activity for signs of aftershocks and keep a close eye on weather conditions. The China Earthquake Networks Centre (CENC) said the 5.8-magnitude quake jolted Huining County of Baiyin City in Gansu at 5.13am. The quake was felt across several cities in Gansu, including Baiyin, Lanzhou and Dingxi. Residents said they witnessed houses collapsing or sustaining damage, as indoor lights swayed visibly. Some 900 firefighters have been deployed to the disaster area, working through heavy snow to reach the victims. Xinhua News Agency reports that several people who were trapped have been rescued. State broadcaster CCTV showed rescuers lifting one person from a pile of rubble in a village in Huining, covered by a blanket. In other footage, snow partly covers the rubble as rescuers walk through one of the areas hit by the quake. Four power lines had failed as an apparent result of the earthquake, but authorities had restored power to three lines within around half an hour, while one remains offline due to snow. The China Earthquake Administration (CEA) has activated a Level III emergency response. It ordered tighter seismic monitoring and analysis, plus timely gathering and sharing of disaster updates. Chief Executive John Lee on Monday expressed sorrow to those who lost their lives in the earthquake that struck Gansu. He also extended his sympathies to their families and wished the injured a quick recovery. Lee said relevant departments are closely monitoring the situation and maintaining communication with mainland authorities. So far, no requests for assistance from Hong Kong residents have been received. (Agencies) _____________________________
-
-Last updated: 2026-12-14 HKT 22:27
-
-Edited by Cecil Wong
-
-
----
-### HK, region up as AI faces new earnings, Lutnick tests
-
-*2026-12-14 11:02*
-
-added by RTHK
-
-HK, region up as AI faces new earnings, Lutnick tests
-
-2026-12-14 HKT 11:02
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881422_1_20261214103936.jpg&q=75" alt="The Shenzhen Component Index opened 69 points, or 0.65 percent, higher at 10,753 on Monday. File photo: Reuters"></div>
-
-The Shenzhen Component Index opened 69 points, or 0.65 percent, higher at 10,753 on Monday. File photo: Reuters
-
-Asian share markets rallied on Monday after a bounce on Wall Street offered hope for a break in the recent cycle of AI-driven selling, while a fistful of central banks meet this week with at least three expected to raise borrowing costs. In Hong Kong, the benchmark Hang Seng Index started trading for the day higher by 160 points, or 0.72 percent, at 22,388. The China enterprises index rose 60 points, or 0.79 percent, to 7,593 while the tech index was up 49 points, 1.37 percent, at 3,609. Up north, the Shanghai Composite Index inched less than one point higher to 3,630. The Shenzhen Component Index opened 69 points, or 0.65 percent, higher at 10,753 while the ChiNext Index opened 16 points, or 0.7 percent, higher at 2,333. The gains came as tech sentiment faces yet more tests in upcoming earnings from Oracle and Micron Technology while the Nvidia imbroglio gets another chapter as US Commerce Secretary Howard Lutnick testifies in Congress on Thursday. The chip giant has almost halved in value since its October peak, shedding US$2.8 trillion in market capitalisation or roughly the annual gross domestic product of Italy. "Worries grow that the AI metropolis only gets half built as the circular financing strictness and scrutiny makes for a much tougher road especially on the neoclouds," said Dan Ives, a senior managing director at Yorkville Ives. "The Lutnick hearing will either help or hurt Jensen Huang and Nvidia and likely determine the path forward for Jensen staying on as CEO or departing in early 2027." There are also likely to be plenty of headlines generated by leaders of the G20 who meet in Miami this week, with President Xi Jinping set to be feted by his US counterpart, Donald Trump, at dinner on Tuesday. Early on Monday, investors seemed to be hoping for the best as the Nikkei rose 554 points, or 0.96 percent, higher at 58,118 in Tokyo after losing almost four percent last week. It sat 1,061 points higher at one stage before noon. A closely watched survey of business by the Bank of Japan showed sentiment at major manufacturers hit its highest since 1991, despite all the angst over AI investment. In Seoul, the Kospi opened 98 points, or 1.95 percent, higher at 5,163 and was 68 points up at one stage before lunch. The European Central Bank, Bank of Japan and Bank of England are expected to raise rates by 25 basis points, though the latter is seen as a closer call than the first two. Central banks in Sweden and Norway are seen on hold. "After six years of well-above-target inflation, there is a growing urgency to finish the job, lest credibility be lost and expectations de-anchor," said Bruce Kasman, chief economist at JPMorgan. "Absent further material market disruptions, central banks look committed to higher rates in the coming months." "Our forecast sees [developed market] policy rates tightening 60 basis points by the end of the first quarter. If our growth and inflation outlook is right, we would see the risks to this as skewed towards even more hikes." (Agencies)
-
-Edited by Tony Sabine
