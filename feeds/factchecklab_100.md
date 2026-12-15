@@ -4462,11 +4462,11 @@ Google搜尋結果中亦見美國事實查核機構LeadStories在2025年6月發�
 
 以上三則帖文共獲得3,323個讚好、294個回應和443次分享。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2F1.png&q=1" alt="圖1-3：Facebook群組「中國傻事」帖文及專頁「160 meme 」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2F1.png&q=75" alt="圖1-3：Facebook群組「中國傻事」帖文及專頁「160 meme 」帖文截圖。"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2F2.png&q=75" alt="圖1-3：Facebook群組「中國傻事」帖文及專頁「160 meme 」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2F3.png&q=1" alt="圖1-3：Facebook群組「中國傻事」帖文及專頁「160 meme 」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2F3.png&q=75" alt="圖1-3：Facebook群組「中國傻事」帖文及專頁「160 meme 」帖文截圖。"></div>
 
 圖1-3：Facebook群組「中國傻事」帖文及專頁「160 meme 」帖文截圖。
 

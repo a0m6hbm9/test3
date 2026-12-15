@@ -1,3 +1,93 @@
+### BOM forced to expand temperature scale for warming forecast
+
+*2026-12-15 18:30｜Monty Jacka*
+
+The Bureau of Meteorology had to extend the upper limit of one of its scales from 4 degrees to 7 degrees Celsius in a bid to capture the full extent of how much the water off Tasmania's east coast is forecast to rise this summer.
+
+標籤：Climate Change、Weather Forecasts、Heatwaves
+
+
+---
+### Quiz: Can you conquer our trip around the world?
+
+*2026-12-15 18:30*
+
+The Statue of Unity, the world’s tallest, is found in which country? How many country names begin with the letter D?
+
+標籤：Travel and Tourism
+
+
+---
+### The 11 books our critics couldn't put down in 2026
+
+*2026-12-15 18:30｜Claire Nichols, Kate Evans, Nicola Heath, Rosie Ofori Ward, Ying-Di Yin, Declan Fry, Daniel Herborn, Rosie Ofori Ward, Katherine Smyrk, and Yasmin Jeffery*
+
+ABC Arts critics share their favourite reads of the year, including the latest releases from Jennette McCurdy, Tayari Jones and Ben Lerner.
+
+標籤：Books、Arts, Culture and Entertainment、Authors、Novels、Fiction、Non Fiction
+
+
+---
+### 'Blurred lines' between baby formula and toddler milk confuse parents
+
+*2026-12-15 18:30｜Lauren Roberts and Ellen Phiddian*
+
+Australian parents struggle to tell the difference between advertising for baby formula and toddler milk, study suggests.
+
+標籤：Infant Health、Diet and Nutrition、Health、Children's Health
+
+
+---
+### Dune: Part Three soars visually but can't stick the landing
+
+*2026-12-15 18:30｜Silvi Vann-Wall*
+
+The conclusion to Denis Villeneuve's Dune trilogy is bombastic, broad and beautiful but it can't compare to its predecessors.
+
+標籤：Movies、Arts, Culture and Entertainment
+
+
+---
+### 'Open for business': Why this state is betting on gas
+
+*2026-12-15 18:00｜Norman Hermant*
+
+Victoria's Labor government was all about electrification, the Coalition is now betting it all on gas.
+
+標籤：Energy Industry、Energy Policy、Renewable Energy、Oil and Gas、Batteries
+
+
+---
+### Inside the failed push to reform national gun laws after Bondi
+
+*2026-12-15 18:00｜Tom Lowrey*
+
+After the Bondi terror attack, the nation's leaders agreed to gun reforms. It quickly fell apart.
+
+標籤：Federal Government、Government and Politics、Federal Parliament
+
+
+---
+### Australians travelled more in 2026 despite airfare hikes
+
+*2026-12-15 18:00｜Zena Chamas*
+
+Australians travelled overseas in 2026 more than last year, despite airfare prices spiking across the board, according to the latest figures from the Australian Bureau of Statistics.
+
+標籤：Travel and Tourism
+
+
+---
+### Severity of Woolworths hack critical to recovery timelines, experts say
+
+*2026-12-15 18:00｜Ange Lavoipierre*
+
+There are several possible reasons why Woolworths is still offline more than a week after being hacked, cybersecurity experts say.
+
+標籤：Cyber Security、Cyber Crime、AI、AI Ethics
+
+
+---
 ### Russia and Ukraine begin biggest prisoner-of-war exchange since Putin's invasion
 
 *2026-12-15 15:40*
@@ -155,93 +245,3 @@ Australians are being reminded not to give their animals alcohol this holiday se
 Economic pressure in Indonesia has forced many to look for work abroad. That has led some to Serbia, where they were caught up in a devastating explosion.
 
 標籤：Industrial Accidents and Incidents
-
-
----
-### Perth mum launches petition to address youth mob violence after son attacked
-
-*2026-12-15 07:00｜Lucy Murray*
-
-A Perth mother launches a petition calling for tougher laws to address youth mob violence after her son was brutally assaulted by a group of teenagers at an out-of-control party.
-
-標籤：Youth Crime、Crime、Police、Young People、Assault
-
-
----
-### Rugby league players jailed for at least four years over rape of woman
-
-*2026-12-15 06:45｜Giselle Wakatama and Carly Cook*
-
-A judge has sentenced two Scone Thoroughbreds rugby league players to at least four years' jail after they were found guilty of raping a woman in 2023.
-
-標籤：Sexual Offences、Courts
-
-
----
-### Government wants billionaires to fund eyewatering Aboriginal Cultural Centre shortfall
-
-*2026-12-15 06:37｜Courtney Withers*
-
-The WA government seeks hundreds of millions in donations from wealthy would-be donors as the cost of its long-promised Aboriginal Cultural Centre balloons to $708 million.
-
-標籤：Infrastructure、State and Territory Government、Indigenous Culture
-
-
----
-### Council calls for truckload-covering crackdown after fatal bus crash
-
-*2026-12-15 06:33｜Margaret Paul*
-
-An outer Melbourne council is calling for a crackdown on truckload laws after a bus driver was struck and killed by a rock in Donnybrook earlier this month.
-
-標籤：Transport Accidents and Incidents、Occupational Health and Safety
-
-
----
-### How to remove ticks safely to reduce your risk of serious allergy
-
-*2026-12-15 06:21｜Daniel Johnson*
-
-Hotspots for tick-induced mammalian meat allergy (MMA) are also some of our most popular Christmas and summer holiday destinations. Here's how to prevent bites and safely remove ticks if you are bitten.
-
-標籤：Diseases and Disorders、Animals、Scientific Research
-
-
----
-### G20 summit opens with leaders split on trade, conflicts and AI risks
-
-*2026-12-15 06:20*
-
-The more than three-hour opening session underscored the competing priorities confronting a disparate group of leaders hosted in Florida by US President Donald Trump.
-
-標籤：World Politics
-
-
----
-### 'Father figure' jailed for 32 years for toddler's murder
-
-*2026-12-15 06:14｜Nakita Jager*
-
-A man who was a "father figure" to his former partner's two-year-old son has been jailed for 32 years for the child's murder.
-
-標籤：Courts、Homicide
-
-
----
-### Big Bash's Indian showcase just the beginning as investors circle
-
-*2026-12-15 06:00｜David Mark*
-
-Cricket Australia is hailing Saturday's Big Bash League match between the Melbourne Renegades and the Perth Scorchers in Chenni a success as it attempts to lure Indian investment via privatisation.
-
-標籤：Cricket、Sport
-
-
----
-### NSW Minerals Council says 'rogue' silver mine decision will deter investment
-
-*2026-12-15 05:34｜Hamish Cole*
-
-The industry group slams the "shock" decision to reject plans for the Bowdens Silver Mine in Central West NSW as the company behind the project considers a possible legal challenge.
-
-標籤：Silver、Mining Environmental Issues、Public Health

@@ -38,7 +38,9 @@
 
 Abby Hughes de CBC News, adaptation en chinois par Donna Chan.
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/russian-president-vladimir-putin-55970.png?w=1200&ssl=1&quality=75" alt="俄羅斯總統普京通過視頻連線發表講話。"></div><p align="center"><em>俄羅斯總統普京通過視頻連線發表講話。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/galen-weston-investissement-sport-canadien-excellence.JPG?w=1200&ssl=1&quality=75" alt="韋斯頓家族的 George Weston Limited 董事長韋斯頓（Galen Weston）。"></div><p align="center"><em>韋斯頓家族的 George Weston Limited 董事長韋斯頓（Galen Weston）。</em></p>
+
+在2026年米蘭-科爾蒂納冬奧會（Milano-Cortina 2026 Games）上，加拿大代表團共收獲21枚獎牌，創下24年來的最低紀錄。
 
 在美國佛羅里達州多拉爾（Doral）高爾夫俱樂部舉行的二十國集團峰會開幕式上，俄羅斯總統普京透過視頻向與會多國領導人表示，俄羅斯對烏克蘭發動的戰爭“并非入侵”。
 
@@ -47,8 +49,6 @@ Abby Hughes de CBC News, adaptation en chinois par Donna Chan.
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
 愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
-
-游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
 
 
 ---
@@ -254,7 +254,9 @@ The Associated Press, adaptation en chinois par Donna Chan.
 
 Radio-Canada et Benjamin Lopez Steven de CBC News, adaptation en chinois par Donna Chan.
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/immobilier-construction-saskatchewan.jpg?w=1200&ssl=1&quality=75" alt="一處建筑工地。"></div><p align="center"><em>一處建筑工地。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/galen-weston-investissement-sport-canadien-excellence.JPG?w=1200&ssl=1&quality=75" alt="韋斯頓家族的 George Weston Limited 董事長韋斯頓（Galen Weston）。"></div><p align="center"><em>韋斯頓家族的 George Weston Limited 董事長韋斯頓（Galen Weston）。</em></p>
+
+在2026年米蘭-科爾蒂納冬奧會（Milano-Cortina 2026 Games）上，加拿大代表團共收獲21枚獎牌，創下24年來的最低紀錄。
 
 部分城市的銷量跌幅更為顯著。與去年同期相比，蒙特利爾的房屋銷量下跌16.6%，卡爾加里下跌12.4%。
 
@@ -263,8 +265,6 @@ Radio-Canada et Benjamin Lopez Steven de CBC News, adaptation en chinois par Don
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
 愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
-
-游行者高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”、“停止亞裔歧視”等口號，從白求恩塑像一直到達唐人街。
 
 
 ---
@@ -662,7 +662,9 @@ Same：我自己是過來人，想對新移民朋友說，在加拿大累積信�
 
 加拿大議員是如何被選舉出來的？誰可以成為候選人？誰有權投票？各政黨的經費從哪里來？瀏覽一下這些問題的答案，將有助于您理解加拿大的政治生活。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/immobilier-construction-saskatchewan.jpg?w=1200&ssl=1&quality=75" alt="一處建筑工地。"></div><p align="center"><em>一處建筑工地。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/galen-weston-investissement-sport-canadien-excellence.JPG?w=1200&ssl=1&quality=75" alt="韋斯頓家族的 George Weston Limited 董事長韋斯頓（Galen Weston）。"></div><p align="center"><em>韋斯頓家族的 George Weston Limited 董事長韋斯頓（Galen Weston）。</em></p>
+
+在2026年米蘭-科爾蒂納冬奧會（Milano-Cortina 2026 Games）上，加拿大代表團共收獲21枚獎牌，創下24年來的最低紀錄。
 
 部分城市的銷量跌幅更為顯著。與去年同期相比，蒙特利爾的房屋銷量下跌16.6%，卡爾加里下跌12.4%。
 
@@ -671,8 +673,6 @@ Same：我自己是過來人，想對新移民朋友說，在加拿大累積信�
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
-
-愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
 
 
 ---
@@ -2786,7 +2786,9 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 這筆資金將被用于建立新的移民途徑，加快申請處理，并在新移民抵達加拿大后提供支持。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/immobilier-construction-saskatchewan.jpg?w=1200&ssl=1&quality=75" alt="一處建筑工地。"></div><p align="center"><em>一處建筑工地。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/galen-weston-investissement-sport-canadien-excellence.JPG?w=1200&ssl=1&quality=75" alt="韋斯頓家族的 George Weston Limited 董事長韋斯頓（Galen Weston）。"></div><p align="center"><em>韋斯頓家族的 George Weston Limited 董事長韋斯頓（Galen Weston）。</em></p>
+
+在2026年米蘭-科爾蒂納冬奧會（Milano-Cortina 2026 Games）上，加拿大代表團共收獲21枚獎牌，創下24年來的最低紀錄。
 
 部分城市的銷量跌幅更為顯著。與去年同期相比，蒙特利爾的房屋銷量下跌16.6%，卡爾加里下跌12.4%。
 
@@ -2795,8 +2797,6 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
-
-愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
 
 
 ---
@@ -3184,7 +3184,9 @@ Le navire Concience (Photo d'archives)
 
 黎巴嫩發生傳呼機同時爆炸，造成12人死，近3000人傷的事件。傳呼機品牌、臺灣金阿波羅公司的負責人指，該型號是由總部位于匈牙利布達佩斯的BAC Consulting公司制造。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/immobilier-construction-saskatchewan.jpg?w=1200&ssl=1&quality=75" alt="一處建筑工地。"></div><p align="center"><em>一處建筑工地。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/galen-weston-investissement-sport-canadien-excellence.JPG?w=1200&ssl=1&quality=75" alt="韋斯頓家族的 George Weston Limited 董事長韋斯頓（Galen Weston）。"></div><p align="center"><em>韋斯頓家族的 George Weston Limited 董事長韋斯頓（Galen Weston）。</em></p>
+
+在2026年米蘭-科爾蒂納冬奧會（Milano-Cortina 2026 Games）上，加拿大代表團共收獲21枚獎牌，創下24年來的最低紀錄。
 
 部分城市的銷量跌幅更為顯著。與去年同期相比，蒙特利爾的房屋銷量下跌16.6%，卡爾加里下跌12.4%。
 
@@ -3193,8 +3195,6 @@ Le navire Concience (Photo d'archives)
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
-
-愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
 
 
 ---
@@ -3372,7 +3372,9 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 
 他希望，未來五年，自己的畫廊可以保持 小而精 的狀態，不盲目擴張，繼續踏實做有意義的展覽。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/immobilier-construction-saskatchewan.jpg?w=1200&ssl=1&quality=75" alt="一處建筑工地。"></div><p align="center"><em>一處建筑工地。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/galen-weston-investissement-sport-canadien-excellence.JPG?w=1200&ssl=1&quality=75" alt="韋斯頓家族的 George Weston Limited 董事長韋斯頓（Galen Weston）。"></div><p align="center"><em>韋斯頓家族的 George Weston Limited 董事長韋斯頓（Galen Weston）。</em></p>
+
+在2026年米蘭-科爾蒂納冬奧會（Milano-Cortina 2026 Games）上，加拿大代表團共收獲21枚獎牌，創下24年來的最低紀錄。
 
 部分城市的銷量跌幅更為顯著。與去年同期相比，蒙特利爾的房屋銷量下跌16.6%，卡爾加里下跌12.4%。
 
@@ -3381,8 +3383,6 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
-
-愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
 
 
 ---
@@ -3506,7 +3506,9 @@ Guillaume Côté是 Ensemble pour les sans-abris 組織的發起人，過去三�
 
 卡加利： 卡城華人社區服務中心 Diversecities （新窗口）
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/immobilier-construction-saskatchewan.jpg?w=1200&ssl=1&quality=75" alt="一處建筑工地。"></div><p align="center"><em>一處建筑工地。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/galen-weston-investissement-sport-canadien-excellence.JPG?w=1200&ssl=1&quality=75" alt="韋斯頓家族的 George Weston Limited 董事長韋斯頓（Galen Weston）。"></div><p align="center"><em>韋斯頓家族的 George Weston Limited 董事長韋斯頓（Galen Weston）。</em></p>
+
+在2026年米蘭-科爾蒂納冬奧會（Milano-Cortina 2026 Games）上，加拿大代表團共收獲21枚獎牌，創下24年來的最低紀錄。
 
 部分城市的銷量跌幅更為顯著。與去年同期相比，蒙特利爾的房屋銷量下跌16.6%，卡爾加里下跌12.4%。
 
@@ -3515,8 +3517,6 @@ Guillaume Côté是 Ensemble pour les sans-abris 組織的發起人，過去三�
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
-
-愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
 
 
 ---
@@ -4448,7 +4448,9 @@ Ariane Fournier de Radio-Canada, adaptation en chinois par Donna Chan.
 
 Tiago Roy de Radio-Canada, adaptation en chinois par Donna Chan.
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/immobilier-construction-saskatchewan.jpg?w=1200&ssl=1&quality=75" alt="一處建筑工地。"></div><p align="center"><em>一處建筑工地。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/galen-weston-investissement-sport-canadien-excellence.JPG?w=1200&ssl=1&quality=75" alt="韋斯頓家族的 George Weston Limited 董事長韋斯頓（Galen Weston）。"></div><p align="center"><em>韋斯頓家族的 George Weston Limited 董事長韋斯頓（Galen Weston）。</em></p>
+
+在2026年米蘭-科爾蒂納冬奧會（Milano-Cortina 2026 Games）上，加拿大代表團共收獲21枚獎牌，創下24年來的最低紀錄。
 
 部分城市的銷量跌幅更為顯著。與去年同期相比，蒙特利爾的房屋銷量下跌16.6%，卡爾加里下跌12.4%。
 
@@ -4457,8 +4459,6 @@ Tiago Roy de Radio-Canada, adaptation en chinois par Donna Chan.
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
-
-愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
 
 
 ---
@@ -4858,7 +4858,9 @@ Radio-Canada, avec des informations de Karen Pauls de CBC News. Adaptation en ch
 
 CBC News, Peter Zimonjic， adaptation en chinois par Yan Liang.
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/immobilier-construction-saskatchewan.jpg?w=1200&ssl=1&quality=75" alt="一處建筑工地。"></div><p align="center"><em>一處建筑工地。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/galen-weston-investissement-sport-canadien-excellence.JPG?w=1200&ssl=1&quality=75" alt="韋斯頓家族的 George Weston Limited 董事長韋斯頓（Galen Weston）。"></div><p align="center"><em>韋斯頓家族的 George Weston Limited 董事長韋斯頓（Galen Weston）。</em></p>
+
+在2026年米蘭-科爾蒂納冬奧會（Milano-Cortina 2026 Games）上，加拿大代表團共收獲21枚獎牌，創下24年來的最低紀錄。
 
 部分城市的銷量跌幅更為顯著。與去年同期相比，蒙特利爾的房屋銷量下跌16.6%，卡爾加里下跌12.4%。
 
@@ -4867,8 +4869,6 @@ CBC News, Peter Zimonjic， adaptation en chinois par Yan Liang.
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
-
-愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
 
 
 ---
@@ -4934,7 +4934,9 @@ Des ambulances ont été dépêchées sur le lieu de l'accident à Tsawwassen Mi
 
 一份聲明指出，警員已抵達現場，正在調查。警方將其定性為 醫療相關事件 的事故，同時呼吁公眾避開該區域。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/immobilier-construction-saskatchewan.jpg?w=1200&ssl=1&quality=75" alt="一處建筑工地。"></div><p align="center"><em>一處建筑工地。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/galen-weston-investissement-sport-canadien-excellence.JPG?w=1200&ssl=1&quality=75" alt="韋斯頓家族的 George Weston Limited 董事長韋斯頓（Galen Weston）。"></div><p align="center"><em>韋斯頓家族的 George Weston Limited 董事長韋斯頓（Galen Weston）。</em></p>
+
+在2026年米蘭-科爾蒂納冬奧會（Milano-Cortina 2026 Games）上，加拿大代表團共收獲21枚獎牌，創下24年來的最低紀錄。
 
 部分城市的銷量跌幅更為顯著。與去年同期相比，蒙特利爾的房屋銷量下跌16.6%，卡爾加里下跌12.4%。
 
@@ -4943,8 +4945,6 @@ Des ambulances ont été dépêchées sur le lieu de l'accident à Tsawwassen Mi
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
-
-愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
 
 
 ---
@@ -5016,7 +5016,9 @@ Megaspeed稱公司是 合法合規經營業務 ，正在進行內部調查。又
 
 The Associated Press, adaptation en chinois par Donna Chan.
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/immobilier-construction-saskatchewan.jpg?w=1200&ssl=1&quality=75" alt="一處建筑工地。"></div><p align="center"><em>一處建筑工地。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/galen-weston-investissement-sport-canadien-excellence.JPG?w=1200&ssl=1&quality=75" alt="韋斯頓家族的 George Weston Limited 董事長韋斯頓（Galen Weston）。"></div><p align="center"><em>韋斯頓家族的 George Weston Limited 董事長韋斯頓（Galen Weston）。</em></p>
+
+在2026年米蘭-科爾蒂納冬奧會（Milano-Cortina 2026 Games）上，加拿大代表團共收獲21枚獎牌，創下24年來的最低紀錄。
 
 部分城市的銷量跌幅更為顯著。與去年同期相比，蒙特利爾的房屋銷量下跌16.6%，卡爾加里下跌12.4%。
 
@@ -5025,8 +5027,6 @@ The Associated Press, adaptation en chinois par Donna Chan.
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
-
-愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
 
 
 ---
@@ -5241,6 +5241,86 @@ You Want It Darker：父子間的最后一次合作
 最后，他表示，我們將竭盡所能，全方位地呈現出這個人。
 
 La Presse canadienne，adaptation en chinois par Yan Liang
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/galen-weston-investissement-sport-canadien-excellence.JPG?w=1200&ssl=1&quality=75" alt="韋斯頓家族的 George Weston Limited 董事長韋斯頓（Galen Weston）。"></div><p align="center"><em>韋斯頓家族的 George Weston Limited 董事長韋斯頓（Galen Weston）。</em></p>
+
+在2026年米蘭-科爾蒂納冬奧會（Milano-Cortina 2026 Games）上，加拿大代表團共收獲21枚獎牌，創下24年來的最低紀錄。
+
+部分城市的銷量跌幅更為顯著。與去年同期相比，蒙特利爾的房屋銷量下跌16.6%，卡爾加里下跌12.4%。
+
+在美國佛羅里達州多拉爾（Doral）高爾夫俱樂部舉行的二十國集團峰會開幕式上，俄羅斯總統普京透過視頻向與會多國領導人表示，俄羅斯對烏克蘭發動的戰爭“并非入侵”。
+
+梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
+
+卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
+
+
+---
+### 零售業巨頭 韋斯頓家族斥資1.2億，助加拿大運動員為國爭光
+
+*2026-12-15 18:42*
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/galen-weston-investissement-sport-canadien-excellence.JPG?w=1200&ssl=1&quality=75" alt="韋斯頓家族的 George Weston Limited 董事長韋斯頓（Galen Weston）。"></div>
+
+韋斯頓家族的 George Weston Limited 董事長韋斯頓（Galen Weston）。 照片：La Presse canadienne / Sammy Kogan
+
+韋斯頓家族的 George Weston Limited 董事長韋斯頓（Galen Weston）。
+
+照片：La Presse canadienne / Sammy Kogan
+
+加拿大零售業巨頭Loblaws 集團的韋斯頓（Weston）家族周二承諾在未來八年，向五個冬季項目國家體育組織、加拿大籃球和欖球協會捐贈共1.227億元，以提升本國運動員在世界體壇的奪牌競爭力。
+
+資金將分為三項獨立投資：通過加拿大奧委會向冬季運動項目撥款8310萬元、向橄欖球項目撥款2200萬元，以及向籃球項目撥款1760萬元。
+
+韋斯頓家族的上司公司 George Weston Limited 的業務包括零售業巨頭 Loblaw Companies Limited及房地產投資信托基金 。公司董事長韋斯頓（Galen Weston）此前已宣布，會以十億元 振興加拿大 ，今次是該承諾的其中一部分。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/jeux-olympiques/16x9/faits-saillants-medailles-canada-olympiqes.jpg?w=1200&ssl=1&quality=75" alt="奧爾德姆（Megan Oldham）奪得個人首枚奧運金牌。"></div><p align="center"><em>奧爾德姆（Megan Oldham）奪得個人首枚奧運金牌。</em></p>
+
+今年二月，奧爾德姆（Megan Oldham）在米蘭-科爾蒂納（Milan-Cortina）冬奧會自由式滑雪大跳臺項目中奪得個人首枚奧運金牌。 照片：Getty Images / Hannah Peters
+
+今年二月，奧爾德姆（Megan Oldham）在米蘭-科爾蒂納（Milan-Cortina）冬奧會自由式滑雪大跳臺項目中奪得個人首枚奧運金牌。
+
+照片：Getty Images / Hannah Peters
+
+Loblaw 旗下的零售店在全國共有逾2400家店舖，包括雜貨店 Loblaws、No Frills、 Real Canadian Superstore、大統華、Maxi；以及藥房Shoppers Drug Mart、Wellwise 及 Specialty Health Network等。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/loblaw-magasin-epicerie-alimentation-supermarche.jpg?w=1200&ssl=1&quality=75" alt="Loblaws雜貨店 。"></div><p align="center"><em>Loblaws雜貨店 。</em></p>
+
+Loblaws及其名下零售店之多，在加拿大為人所知。 照片：Reuters / Chris Wattie
+
+Loblaws及其名下零售店之多，在加拿大為人所知。
+
+照片：Reuters / Chris Wattie
+
+韋斯頓周二發布聲明時表示： 沒有什么比在國際體育賽事中取得成功，更能增強一個國家的自信心了。加拿大已經證明，自己擁有在世界舞臺上制勝的天賦與決心。
+
+這項體育投資將通過改善基礎設施、加強教練團隊、完善醫療保障、推動裝備創新以及增加參賽機會等，以替加拿大贏得更多獎牌。
+
+近年來，加拿大籃球協會及加拿大橄欖球協會不僅在全國會員人數持續增長，還在多項重大賽事中取得了不俗成績。
+
+在2026年米蘭-科爾蒂納冬奧會（Milano-Cortina 2026 Games）上，加拿大代表團共收獲21枚獎牌，創下24年來的最低紀錄。
+
+加拿大奧委會首席執行官舒梅克（David Shoemaker）坦言： 毫無疑問，我們在米蘭-科爾蒂納冬奧會獎牌榜上的整體成績，既不是加拿大人希望看到的，也未達到我們自身的期望。 他表示正反思如何才能在2030年法國阿爾卑斯山冬奧會（French Alps）前重返冬季運動強國之列，以在2034年鹽湖城冬奧會（Salt Lake）上再現光芒。
+
+兩屆奧運會大道速滑冠軍布隆丹（Ivanie Blondin）欣喜地表示： 像這樣的投資對加拿大體育的未來至關重要，有助于確保下一代運動員獲得實現夢想所需的支持和資源。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/jeux-olympiques/16x9/ivanie-blondin-patinage-vitesse-longue-piste.jpg?w=1200&ssl=1&quality=75" alt="加拿大速滑運動員布隆丹（Ivanie Blondin）。"></div>
+
+加拿大速滑運動員布隆丹（Ivanie Blondin）。 照片：Getty Images / AFP/DANIEL MUNOZ
+
+加拿大速滑運動員布隆丹（Ivanie Blondin）。
+
+照片：Getty Images / AFP/DANIEL MUNOZ
+
+三屆殘奧會高山滑雪獎牌得主杜埃克（Josh Dueck）說： 高水平競技體育的相關成本非常高昂，對殘障運動員而言更是如此。當我們自豪地代表加拿大登上國際賽場時，這筆投資將為我們的隊伍帶來巨大改變。
+
+加拿大殘奧委會首席執行官奧尼爾（Karen O’Neill）強調： 這筆投資是加拿大殘奧體育史上最大的一筆捐贈，它將為新一代冬季殘奧運動員提供與世界頂尖選手同場競技所需的資源、專業指導和訓練環境，助力他們脫穎而出。
+
+獲資助的五個冬季國家體育組織，涵蓋自由式滑雪（freestyle）、單板滑雪（snowboard）及殘疾人單板滑雪（para snowboard）、北歐滑雪（nordic）及殘疾人北歐滑雪（Para nordic）、高山滑雪（alpine）及殘疾人高山滑雪（Para alpine）以及速度滑冰（speed skating）。
+
+舒梅克指出，經過數據分析篩選過后，最終鎖定了這批加拿大 最具奪牌機會 的領域。他解釋說，它們要么是久經考驗的 奪牌引擎 項目、要府是距離領獎臺僅一步之遙的項目，或是需要更多投入但極具潛力的項目（如越野滑雪）。
+
+Radio-Canada sport et CBC Sports, adaptation en chinois par Donna Chan.
 
 <div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/immobilier-construction-saskatchewan.jpg?w=1200&ssl=1&quality=75" alt="一處建筑工地。"></div><p align="center"><em>一處建筑工地。</em></p>
 
@@ -5826,7 +5906,9 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 2026年夏季的移民沙龍（SIIQ）活動上，新移民可以在這里找到與法語學習、工作機會、移民程序、社會服務、以及魁省其他地區等不同的信息。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/immobilier-construction-saskatchewan.jpg?w=1200&ssl=1&quality=75" alt="一處建筑工地。"></div><p align="center"><em>一處建筑工地。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/galen-weston-investissement-sport-canadien-excellence.JPG?w=1200&ssl=1&quality=75" alt="韋斯頓家族的 George Weston Limited 董事長韋斯頓（Galen Weston）。"></div><p align="center"><em>韋斯頓家族的 George Weston Limited 董事長韋斯頓（Galen Weston）。</em></p>
+
+在2026年米蘭-科爾蒂納冬奧會（Milano-Cortina 2026 Games）上，加拿大代表團共收獲21枚獎牌，創下24年來的最低紀錄。
 
 部分城市的銷量跌幅更為顯著。與去年同期相比，蒙特利爾的房屋銷量下跌16.6%，卡爾加里下跌12.4%。
 
@@ -5835,8 +5917,6 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
-
-愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
 
 
 ---
@@ -6180,7 +6260,9 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 加廣感謝杰森.肯尼接收采訪，作為與平反華裔人頭稅的整個過程最為密切的政府官員代表，與我們共同回顧那段對華裔來說非常重要的歷史。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/immobilier-construction-saskatchewan.jpg?w=1200&ssl=1&quality=75" alt="一處建筑工地。"></div><p align="center"><em>一處建筑工地。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/galen-weston-investissement-sport-canadien-excellence.JPG?w=1200&ssl=1&quality=75" alt="韋斯頓家族的 George Weston Limited 董事長韋斯頓（Galen Weston）。"></div><p align="center"><em>韋斯頓家族的 George Weston Limited 董事長韋斯頓（Galen Weston）。</em></p>
+
+在2026年米蘭-科爾蒂納冬奧會（Milano-Cortina 2026 Games）上，加拿大代表團共收獲21枚獎牌，創下24年來的最低紀錄。
 
 部分城市的銷量跌幅更為顯著。與去年同期相比，蒙特利爾的房屋銷量下跌16.6%，卡爾加里下跌12.4%。
 
@@ -6189,8 +6271,6 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
-
-愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
 
 
 ---
@@ -6274,7 +6354,9 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 來自溫哥華的華裔-烏克蘭/波蘭混血歌手葉銘恒（Tayler Shaw）。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/immobilier-construction-saskatchewan.jpg?w=1200&ssl=1&quality=75" alt="一處建筑工地。"></div><p align="center"><em>一處建筑工地。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/galen-weston-investissement-sport-canadien-excellence.JPG?w=1200&ssl=1&quality=75" alt="韋斯頓家族的 George Weston Limited 董事長韋斯頓（Galen Weston）。"></div><p align="center"><em>韋斯頓家族的 George Weston Limited 董事長韋斯頓（Galen Weston）。</em></p>
+
+在2026年米蘭-科爾蒂納冬奧會（Milano-Cortina 2026 Games）上，加拿大代表團共收獲21枚獎牌，創下24年來的最低紀錄。
 
 部分城市的銷量跌幅更為顯著。與去年同期相比，蒙特利爾的房屋銷量下跌16.6%，卡爾加里下跌12.4%。
 
@@ -6283,8 +6365,6 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
-
-愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
 
 
 ---
@@ -6616,7 +6696,9 @@ CBC的報道稱，總理卡尼表示，他對憲法改革持開放態度。
 
 照片：Radio-Canada / 本人提供
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/immobilier-construction-saskatchewan.jpg?w=1200&ssl=1&quality=75" alt="一處建筑工地。"></div><p align="center"><em>一處建筑工地。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/galen-weston-investissement-sport-canadien-excellence.JPG?w=1200&ssl=1&quality=75" alt="韋斯頓家族的 George Weston Limited 董事長韋斯頓（Galen Weston）。"></div><p align="center"><em>韋斯頓家族的 George Weston Limited 董事長韋斯頓（Galen Weston）。</em></p>
+
+在2026年米蘭-科爾蒂納冬奧會（Milano-Cortina 2026 Games）上，加拿大代表團共收獲21枚獎牌，創下24年來的最低紀錄。
 
 部分城市的銷量跌幅更為顯著。與去年同期相比，蒙特利爾的房屋銷量下跌16.6%，卡爾加里下跌12.4%。
 
@@ -6625,8 +6707,6 @@ CBC的報道稱，總理卡尼表示，他對憲法改革持開放態度。
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
 卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
-
-愛斯基摩杓鷸僅在西北地區、努納武特地區或育空地區繁殖，春秋兩季，就會遷徙往返阿根廷東部草原途，加拿大幾乎每個省份都曾出現過它的身影。
 
 
 ---

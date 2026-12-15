@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title><![CDATA[BBC News English（英國廣播公司英文）]]></title>
-  <updated>2026-12-15T17:38:11+00:00</updated>
+  <updated>2026-12-15T18:31:57+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -13,12 +13,42 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmwy943w1dryo?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[No 10 launches inquiry after leak of UK ambassador's Trump memo]]></title>
-    <updated>2026-12-15T17:11:29+00:00</updated>
+    <updated>2026-12-15T18:31:57+00:00</updated>
     <content type="html"><![CDATA[<p>The Times has reported details of a memo sent to Prime Minister Andy Burnham by the Washington ambassador.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cmwy943w1dryo?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[The Times has reported details of a memo sent to Prime Minister Andy Burnham by the Washington ambassador.]]></summary>
-    <published>2026-12-15T17:11:29+00:00</published>
+    <published>2026-12-15T18:31:57+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cm9w9zgzqlreo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Mother of Henry Nowak's killer to be deported on 9 January]]></title>
+    <updated>2026-12-15T17:34:50+00:00</updated>
+    <content type="html"><![CDATA[<p>Kiran Kaur, the mother of Vickrum Digwa, has been told she will be deported on 9 January.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cm9w9zgzqlreo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[Kiran Kaur, the mother of Vickrum Digwa, has been told she will be deported on 9 January.]]></summary>
+    <published>2026-12-15T17:34:50+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Trump agrees to answer questions under oath in BBC defamation lawsuit]]></title>
+    <updated>2026-12-15T18:22:58+00:00</updated>
+    <content type="html"><![CDATA[<p>The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday.]]></summary>
+    <published>2026-12-15T18:22:58+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Watch: Crowds cross border in major Ukraine-Russia prisoner swap]]></title>
+    <updated>2026-12-15T17:42:03+00:00</updated>
+    <content type="html"><![CDATA[<p>Around 1,000 prisoners were exchanged on Tuesday, with more expected in coming days.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[Around 1,000 prisoners were exchanged on Tuesday, with more expected in coming days.]]></summary>
+    <published>2026-12-15T17:42:03+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&amp;at_campaign=rss</id>
@@ -31,34 +61,14 @@
     <published>2026-12-15T16:46:39+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Trump agrees to answer questions under oath in BBC defamation lawsuit]]></title>
-    <updated>2026-12-15T17:31:51+00:00</updated>
-    <content type="html"><![CDATA[<p>The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday.
+    <id>https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Point at which humans can no longer keep pace with AI has begun, Anthropic says]]></title>
+    <updated>2026-12-15T18:02:43+00:00</updated>
+    <content type="html"><![CDATA[<p>Co-founder Jack Clark says the so-called "singularity" - which has long been predicted by leading figures in AI - is under way.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday.]]></summary>
-    <published>2026-12-15T17:31:51+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Russia and Ukraine begin largest prisoner exchange of the war]]></title>
-    <updated>2026-12-15T17:38:11+00:00</updated>
-    <content type="html"><![CDATA[<p>The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.]]></summary>
-    <published>2026-12-15T17:38:11+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cqvg20m52zm1o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Three people injured after planes clip tails at JFK airport in New York]]></title>
-    <updated>2026-12-15T12:51:18+00:00</updated>
-    <content type="html"><![CDATA[<p>Authorities say three people received minor injuries and that the airport is running as normal.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cqvg20m52zm1o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Authorities say three people received minor injuries and that the airport is running as normal.]]></summary>
-    <published>2026-12-15T12:51:18+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[Co-founder Jack Clark says the so-called "singularity" - which has long been predicted by leading figures in AI - is under way.]]></summary>
+    <published>2026-12-15T18:02:43+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c6wy94d84533o?at_medium=RSS&amp;at_campaign=rss</id>
@@ -81,26 +91,6 @@
     <published>2026-12-15T13:04:13+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cqe87xknz10wo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA['Pretty brutal' social care system needs radical reform, says Baroness Casey]]></title>
-    <updated>2026-12-15T10:02:22+00:00</updated>
-    <content type="html"><![CDATA[<p>The government has been urged to implement 'radical reform' within England's social care system in the peer's interim independent report.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cqe87xknz10wo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[The government has been urged to implement 'radical reform' within England's social care system in the peer's interim independent report.]]></summary>
-    <published>2026-12-15T10:02:22+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c6wy4rxn0141o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Burnham insists UK stance on Russia over Ukraine unchanged after 'strategic defeat' row]]></title>
-    <updated>2026-12-15T17:00:53+00:00</updated>
-    <content type="html"><![CDATA[<p>Former PM Boris Johnson has criticised Burnham for saying Britain does not seek "the strategic defeat of Russia".
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6wy4rxn0141o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Former PM Boris Johnson has criticised Burnham for saying Britain does not seek "the strategic defeat of Russia".]]></summary>
-    <published>2026-12-15T17:00:53+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/cm0rkl178540o?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[Grooming gang victim 'prosecuted rather than protected', inquiry hears]]></title>
     <updated>2026-12-15T17:24:07+00:00</updated>
@@ -119,6 +109,16 @@
     <link href="https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[Ulrich Siegmund announces a string of policies including the highly contentious migrant plan in first speech as Saxony-Anhalt leader.]]></summary>
     <published>2026-12-15T17:02:38+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Europe votes to develop independent astronaut programme]]></title>
+    <updated>2026-12-15T16:49:01+00:00</updated>
+    <content type="html"><![CDATA[<p>European ministers have voted to develop plans for a regional space programme without the help of Nasa and SpaceX.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[European ministers have voted to develop plans for a regional space programme without the help of Nasa and SpaceX.]]></summary>
+    <published>2026-12-15T16:49:01+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/athletics/articles/c9j3kgd5yk7zo?at_medium=RSS&amp;at_campaign=rss</id>
@@ -141,34 +141,14 @@
     <published>2026-12-15T14:30:22+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/videos/cwm25r0z41nyo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[A hug, tears and a message of hope - watch Joanne Young and Gisèle Pelicot's emotional encounter]]></title>
-    <updated>2026-12-14T18:00:56+00:00</updated>
-    <content type="html"><![CDATA[<p>BBC Newsnight organised for the two survivors of abuse to meet and talk in Paris.
+    <id>https://www.bbc.co.uk/news/articles/cm8942yj1lgno?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Murdered woman was trying to help friend who killed her, sister says]]></title>
+    <updated>2026-12-15T11:36:15+00:00</updated>
+    <content type="html"><![CDATA[<p>Delia McInerney knew George Gordon for two decades before he murdered her and stored her in a freezer.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/cwm25r0z41nyo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[BBC Newsnight organised for the two survivors of abuse to meet and talk in Paris.]]></summary>
-    <published>2026-12-14T18:00:56+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c64gnyv3kd87o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Glastonbury headliners already announced but 'some huge surprises' still to come]]></title>
-    <updated>2026-12-15T00:44:10+00:00</updated>
-    <content type="html"><![CDATA[<p>Organiser Emily Eavis teases line-up additions and improvements to the site after a fallow year.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c64gnyv3kd87o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Organiser Emily Eavis teases line-up additions and improvements to the site after a fallow year.]]></summary>
-    <published>2026-12-15T00:44:10+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cje396zeqydeo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Beijing to Balmoral: Is UK entering a new era with China?]]></title>
-    <updated>2026-12-15T06:10:48+00:00</updated>
-    <content type="html"><![CDATA[<p>Burnham's first meeting with Xi seemed to signal that Britain is ready for a more predictable relationship with Beijing, writes the BBC's Laura Bicker.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cje396zeqydeo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Burnham's first meeting with Xi seemed to signal that Britain is ready for a more predictable relationship with Beijing, writes the BBC's Laura Bicker.]]></summary>
-    <published>2026-12-15T06:10:48+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cm8942yj1lgno?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[Delia McInerney knew George Gordon for two decades before he murdered her and stored her in a freezer.]]></summary>
+    <published>2026-12-15T11:36:15+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm174zrx7dweo?at_medium=RSS&amp;at_campaign=rss</id>
@@ -181,34 +161,54 @@
     <published>2026-12-15T15:14:24+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c3qj5p9kq9wwo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[The women helping each other to beat addiction]]></title>
-    <updated>2026-12-15T06:04:33+00:00</updated>
-    <content type="html"><![CDATA[<p>Women recovering from addiction tell the BBC female-only housing and support can help prevent relapse.
+    <id>https://www.bbc.co.uk/news/articles/cje396zeqydeo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Beijing to Balmoral: Is UK entering a new era with China?]]></title>
+    <updated>2026-12-15T06:10:48+00:00</updated>
+    <content type="html"><![CDATA[<p>Burnham's first meeting with Xi seemed to signal that Britain is ready for a more predictable relationship with Beijing, writes the BBC's Laura Bicker.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c3qj5p9kq9wwo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Women recovering from addiction tell the BBC female-only housing and support can help prevent relapse.]]></summary>
-    <published>2026-12-15T06:04:33+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cje396zeqydeo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[Burnham's first meeting with Xi seemed to signal that Britain is ready for a more predictable relationship with Beijing, writes the BBC's Laura Bicker.]]></summary>
+    <published>2026-12-15T06:10:48+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Europe votes to develop independent astronaut programme]]></title>
-    <updated>2026-12-15T16:49:01+00:00</updated>
-    <content type="html"><![CDATA[<p>European ministers have voted to develop plans for a regional space programme without the help of Nasa and SpaceX.
+    <id>https://www.bbc.co.uk/news/articles/c6wy4rxn0141o?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Burnham insists UK stance on Russia over Ukraine unchanged after 'strategic defeat' row]]></title>
+    <updated>2026-12-15T17:00:53+00:00</updated>
+    <content type="html"><![CDATA[<p>Former PM Boris Johnson has criticised Burnham for saying Britain does not seek "the strategic defeat of Russia".
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[European ministers have voted to develop plans for a regional space programme without the help of Nasa and SpaceX.]]></summary>
-    <published>2026-12-15T16:49:01+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c6wy4rxn0141o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[Former PM Boris Johnson has criticised Burnham for saying Britain does not seek "the strategic defeat of Russia".]]></summary>
+    <published>2026-12-15T17:00:53+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cqvg20m52zm1o?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Three people injured after planes clip tails at JFK airport in New York]]></title>
+    <updated>2026-12-15T12:51:18+00:00</updated>
+    <content type="html"><![CDATA[<p>Authorities say three people received minor injuries and that the airport is running as normal.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cqvg20m52zm1o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[Authorities say three people received minor injuries and that the airport is running as normal.]]></summary>
+    <published>2026-12-15T12:51:18+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cqe87xknz10wo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA['Pretty brutal' social care system needs radical reform, says Baroness Casey]]></title>
+    <updated>2026-12-15T10:02:22+00:00</updated>
+    <content type="html"><![CDATA[<p>The government has been urged to implement 'radical reform' within England's social care system in the peer's interim independent report.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cqe87xknz10wo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[The government has been urged to implement 'radical reform' within England's social care system in the peer's interim independent report.]]></summary>
+    <published>2026-12-15T10:02:22+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/ck5y1n42zv37o?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[Mother and children's arson deaths probably preventable, says coroner]]></title>
-    <updated>2026-12-15T17:27:34+00:00</updated>
+    <updated>2026-12-15T18:24:00+00:00</updated>
     <content type="html"><![CDATA[<p>Michelle Pearson, 37, and her four youngest children died following a fire at their home in Salford.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/ck5y1n42zv37o?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[Michelle Pearson, 37, and her four youngest children died following a fire at their home in Salford.]]></summary>
-    <published>2026-12-15T17:27:34+00:00</published>
+    <published>2026-12-15T18:24:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm792p1x25qdo?at_medium=RSS&amp;at_campaign=rss</id>
@@ -221,26 +221,6 @@
     <published>2026-12-15T15:10:15+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Oklahoma town reels after police force quits following violent traffic stop]]></title>
-    <updated>2026-12-15T11:00:17+00:00</updated>
-    <content type="html"><![CDATA[<p>A police officer used a stun gun on a 70-year-old woman, causing a fallout that has led to events being cancelled.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[A police officer used a stun gun on a 70-year-old woman, causing a fallout that has led to events being cancelled.]]></summary>
-    <published>2026-12-15T11:00:17+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmewve2p7xydo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Nurses and midwives warned against snooping on patient records]]></title>
-    <updated>2026-12-15T11:00:43+00:00</updated>
-    <content type="html"><![CDATA[<p>Accessing patient records inappropriately will be a formal breach of ethical code of conduct, warns UK regulator in major update.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmewve2p7xydo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Accessing patient records inappropriately will be a formal breach of ethical code of conduct, warns UK regulator in major update.]]></summary>
-    <published>2026-12-15T11:00:43+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/c5742ykn02vro?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[Man found guilty of murdering friend whose body was found in freezer]]></title>
     <updated>2026-12-15T13:13:52+00:00</updated>
@@ -251,14 +231,14 @@
     <published>2026-12-15T13:13:52+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/ck3rg5w51ljjo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Line of Duty's upcoming seventh series will be its last]]></title>
-    <updated>2026-12-15T15:47:07+00:00</updated>
-    <content type="html"><![CDATA[<p>The final series will see the squad assigned to their most sensitive case so far, the BBC says.
+    <id>https://www.bbc.co.uk/news/articles/cmewve2p7xydo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Nurses and midwives warned against snooping on patient records]]></title>
+    <updated>2026-12-15T11:00:43+00:00</updated>
+    <content type="html"><![CDATA[<p>Accessing patient records inappropriately will be a formal breach of ethical code of conduct, warns UK regulator in major update.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/ck3rg5w51ljjo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[The final series will see the squad assigned to their most sensitive case so far, the BBC says.]]></summary>
-    <published>2026-12-15T15:47:07+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cmewve2p7xydo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[Accessing patient records inappropriately will be a formal breach of ethical code of conduct, warns UK regulator in major update.]]></summary>
+    <published>2026-12-15T11:00:43+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c32l4j47275eo?at_medium=RSS&amp;at_campaign=rss</id>
@@ -309,6 +289,16 @@
     <link href="https://www.bbc.co.uk/sport/cricket/articles/cmy863p65j97o?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[England Test coach Stephen Fleming says "the foundations have been rocked" by big-money offers to players from the Pakistan Super League (PSL) – including to Harry Brook.]]></summary>
     <published>2026-12-15T12:06:46+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/cricket/articles/cmd71qg7yj8vo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Root 'grateful' for grandfather's influence]]></title>
+    <updated>2026-12-15T17:43:09+00:00</updated>
+    <content type="html"><![CDATA[<p>England captain Joe Root says he is “incredibly grateful” for the influence his grandfather Don had on his career, following his death earlier this week.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/cricket/articles/cmd71qg7yj8vo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[England captain Joe Root says he is “incredibly grateful” for the influence his grandfather Don had on his career, following his death earlier this week.]]></summary>
+    <published>2026-12-15T17:43:09+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/darts/articles/c65y1n08nz57o?at_medium=RSS&amp;at_campaign=rss</id>

@@ -618,11 +618,11 @@ G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
 <div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjsR9efl2MFeGGLYO51dgM6ONMa_S53GcISCznvV1NQmg/quang-ngai-iuu.jpg.webp?w=800&ssl=1&quality=75"></div>
 
-2026年12月16日星期三 00:20
+2026年12月13日星期日 18:01
 
-政府总理黎明兴看望岘港市优抚家庭和困难群众
+河内市启动科学技术与创新发展基金 推出两个新数字平台
 
-在岘港市工作期间，越南政府总理黎明兴12月15日前往宋黄乡走访优抚家庭、革命有功人员、高威望人士和贫困户，并向群众赠送慰问品。
+12月12日晚，在河内创新倡议计划框架下，为响应2026年越南国家创新创业节（TECHFEST Vietnam 2026）、迎接2027 APEC越南年，河内市正式启动河内市科学技术与创新发展基金（HANSTIF），同时推出超级应用iHanoi（SuperApp iHanoi）和科学技术、创新与数字化转型政策支持门户HanoiNext两大数字平台。
 
 標籤：广义省、IUU、黄牌、eCDT应用程序、'广义省、eCDT应用程序'
 
@@ -636,9 +636,9 @@ G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
 <div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAHSvO_L60TO1pjZOhXSDT3GMS_j-2Xks6SYirqQK0nSxfLWAYeOzhVx1UAYSnuaCFy1glJu3Cz4vGCg1oKOvzdEac0y2GzEfWRcERKZBcDGfVJsTfiotbdk4RdMbL4ymIb2bw0RC25o3IbdCzjsWHna/vnanet-khanh-hoa-phat-trien-kinh-te-tu-nhan-dong-luc-moi-cua-kinh-te-dia-phuong-8166967jpg.jpg.webp?w=800&ssl=1&quality=75"></div>
 
-2026年12月15日星期二 10:52
+2026年12月01日星期二 10:39
 
-预计2026年全年，胡志明市吸引外商直接投资（FDI）注册资本总额将达220亿美元，是年初制定目标的两倍，继续保持全国FDI吸引规模领先地位。外资主要流向港口基础设施、半导体、数据中心和国际金融等领域。
+越南评估报告股份公司（Vietnam Report）11月30日正式公布了2026年物流企业十强和五强榜单。排名结果显示，随着国际贸易不断扩大，物流行业领先企业的营业收入规模保持良好增长势头，同时也反映出燃料成本波动带来的压力，以及多式联运基础设施互联互通亟待重构的要求。
 
 標籤：第68号决议、经济增长、空间、私营经济、'第68号决议、私营经济'
 
@@ -652,11 +652,11 @@ G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
 <div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjU2S_t6OMOdMqnlofMmLvmZRkWG6mec37sRJ5zoWVM14cBW8wBE-_UIMHQNksFfZlMTcYhkWofmdHgLzN9TZtTl5ULFA0ElJwEL1KX0VZ6-Qu1ZChLCByNXtlotzlvZgyV950VHVGk03SzfQsixzcIWap_TVbv-66LFiFj0N90BCf6gkNFrwMQ2nFOuM-Bz7o/viet-nam-len-tieng-ve-hoat-dong-cua-tau-de-ruyter-tai-khu-vuc-quan-dao-hoang-sa-20260604162750-17805675523391846284714.jpg.webp?w=800&ssl=1&quality=75"></div>
 
-2026年12月16日星期三 00:21
+2026年12月01日星期二 20:56
 
-2027 APEC“越南年”：推广国家形象 提升越南国际地位的良机
+中国专家：越南有望在2027年APEC会议上推动包容性增长与创新合作
 
-2027 APEC“越南年”不仅是促进经济合作的契机，也是越南向各成员经济体和国际友人推介文化特色和友好、好客国家形象的宝贵平台。从党和国家的政策、各地方的积极筹备到每一位民众的参与，服务于这一重大盛会的文化外交工作正得到同步推进。
+中国人民大学经济学院教授王孝松认为，越南在经济增长、吸引外资、自贸协定（FTA）网络、人力资源和地理位置等方面拥有诸多优势，能够为推动区域经济一体化进程作出积极贡献。
 
 標籤：越南、东海、航空、航海、自由、越南外交部发言人、'越南、越南外交部发言人'
 
@@ -670,11 +670,11 @@ G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
 <div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhHLx67_oaYaJHxTg5e1zB2HkO3i02eaoDnB-9VyY4dbg/laichau.jpg.webp?w=800&ssl=1&quality=75"></div>
 
-2026年12月08日星期二 14:17
+2026年12月15日星期二 11:17
 
-国际合作在顺化遗产保护工作中发挥重要作用
+嘉莱省向2027年APEC非正式高官会与会代表推介地方历史文化价值
 
-历经战争、自然灾害和岁月变迁，顺化古都的遗产体系一度面临严重损毁和消失的风险。从1981年国际社会发出拯救遗产的呼吁，到1993年顺化古都遗迹群被联合国教科文组织列入《世界遗产名录》，遗产重生之路始终离不开国际社会的重要支持。三十多年来，遗产保护取得的成果也对进一步发挥联合国教科文组织的作用，提升管理能力以及推动遗产保护与可持续发展相结合提出了新的要求。
+日前，作为2027年亚太经合组织（APEC）非正式高官会（ISOM）系列配套活动之一，2027年APEC国家委员会与嘉莱省人民委员会联合为与会代表团组织参观活动，深入了解当地的历史文化价值。
 
 標籤：莱州省、贫困、特困乡、'莱州省、特困乡'
 
@@ -780,11 +780,11 @@ G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
 <div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtaoUNIPx5TnSG1C5-m9ok4_-MHfEMfeTWunV1t9K85N-e/1080.jpg.avif?w=800&ssl=1&quality=75"></div>
 
-2026年06月18日星期四 09:36
+2026年12月14日星期一 20:04
 
-越南政府总理黎明兴在东盟—俄罗斯商业论坛开幕式上讲话【视频】
+2026年越南国际防务展接待观众近70万人次【视频】
 
-在俄罗斯联邦喀山出席东盟—俄罗斯关系35周年纪念峰会期间，越南政府总理黎明兴日前率领越南高级代表团出席东盟—俄罗斯商业论坛开幕式并发表讲话。
+12月13日下午，为期4天的2026年越南国际防务展在河内嘉林机场圆满落幕。本届展会于12月10日开幕，期间举办了多项精彩活动，吸引了广大民众和国际友人的关注。
 
 標籤：基建、越南、联合国工业发展组织、可持续发展、'基建、可持续发展'
 
@@ -816,11 +816,11 @@ G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
 <div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfF7MTR806Z5YnNKJMcfu161cJLrLgK8Q2RTTF7NtPgmk/1080.jpg.avif?w=800&ssl=1&quality=75"></div>
 
-2026年12月14日星期一 20:04
+2026年06月18日星期四 09:36
 
-2026年越南国际防务展接待观众近70万人次【视频】
+越南政府总理黎明兴在东盟—俄罗斯商业论坛开幕式上讲话【视频】
 
-12月13日下午，为期4天的2026年越南国际防务展在河内嘉林机场圆满落幕。本届展会于12月10日开幕，期间举办了多项精彩活动，吸引了广大民众和国际友人的关注。
+在俄罗斯联邦喀山出席东盟—俄罗斯关系35周年纪念峰会期间，越南政府总理黎明兴日前率领越南高级代表团出席东盟—俄罗斯商业论坛开幕式并发表讲话。
 
 標籤：胡志明主席陵、胡志明主席遗容、游客、'胡志明主席陵、游客'
 

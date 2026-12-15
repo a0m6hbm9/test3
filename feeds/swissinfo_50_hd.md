@@ -250,6 +250,8 @@
 
 此内容发布于 2025年01月17日 自动驾驶车辆由软件而非人类司机控制。2024年，由百度运营的500辆自动驾驶出租车穿行在武汉街头。从2025年3月起，瑞士也正式批准此类车辆在公路上行驶。此项新策将给瑞士带来怎样的影响呢？
 
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
+
 在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
 
 <div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/chi/wp-content/themes/swissinfo-theme/assets/jti-certification.png?w=1200&ssl=1&quality=75" alt="符合JTI标准"></div><p align="center"><em>符合JTI标准</em></p>
@@ -848,8 +850,6 @@ G20领袖14日晚间在川普的海湖庄园（Mar-a-Lago）出席晚宴，与�
 
 法新社报导，艾森科特（Gadi Eisenkot）于10日晚间就任以色列总理，取代前总理尼坦雅胡（Benjamin Netanyahu）。
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
-
 艾森科特在内阁会议上表示：「我们曾承诺在一年半内消灭哈玛斯或使其解除武装，现在我们有责任履行这项承诺。」
 
 在 Google 上优先显示 Swissinfo
@@ -986,8 +986,6 @@ G20领袖14日晚间在川普的海湖庄园（Mar-a-Lago）出席晚宴，与�
 
 法新社报导，圣婴现象会使热带太平洋海水温度升高，导致部分地区严重干旱，另一些地区则遭遇严重洪灾。根据联合国世界气象组织（WMO），今年的圣婴现象是自1950年有现代气象纪录以来最强的一次。
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
-
 厄瓜多国家风险管理秘书处（National Risk Management Secretariat）表示，自8月以来，当地已有63人因圣婴现象相关灾害丧生。
 
 基础建设暨科技部长卢克（Roberto Luque）在电视转播谈话中表示，「今天我们宣布全国进入紧急状态。」
@@ -1050,8 +1048,6 @@ BBC总裁布里廷（Matt Brittin）本月稍早曾表示，即使串流服务�
 
 日本媒体报导，这名男子是任职于日本安斯泰来制药（Astellas Pharma）的商务人士。
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
-
 日本外务省向法新社发布声明表示：「我们已确认，这名2023年3月在北京遭中国当局拘留、2025年7月遭判处3年6个月徒刑的日本公民，已于今年12月14日服刑期满，并于同日返回日本。」
 
 日本放送协会（NHK）报导，日本驻中国大使金杉宪治（Kenji Kanasugi）转述这名男子的话说，能够平安返回日本，他「打从心底松了一口气」。
@@ -1095,8 +1091,6 @@ BBC总裁布里廷（Matt Brittin）本月稍早曾表示，即使串流服务�
 （法新社首尔14日电） 南韩大法院（最高法院）今天维持前行政安全部长官（内政部长）李祥敏的9年有期徒刑判决。李祥敏因参与前总统尹锡悦2024年12月实施的紧急戒严行动，被控涉及内乱。
 
 综合法新社及韩联社报导，尹锡悦（Yoon Suk Yeol）当时宣布戒严，短暂中止文人政府运作，使国家陷入混乱，但反对党议员迅速进行表决，推翻仅持续约6小时的戒严令。
-
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 今年5月，上诉法院认定原判刑度过轻，将李祥敏（Lee Sang-min）的刑期从7年提高至9年。大法院今天维持原判，表示上诉法院的判决「在事实认定方面，并无违反逻辑及经验法则的错误」。
 
@@ -1207,8 +1201,6 @@ BBC总裁布里廷（Matt Brittin）本月稍早曾表示，即使串流服务�
 （法新社雪梨14日电） 澳洲代理总理今天表示，澳洲必须「根除」反犹太主义。去年光明节庆祝活动发生枪击案，成为澳洲数十年来最严重的大规模枪击事件。 现场降半旗致哀，救援人员齐聚知名景点邦代海滩（Bondi Beach），在黎明时分向这起攻击事件罹难者致意。这是自2023年10月7日巴勒斯坦伊斯兰主义组织哈玛斯（Hamas）在以色列发动攻击、造成多人丧生以来，全球犹太人遭遇的最严重攻击事件之一。
 
 当时一对父子据称在这场热闹的社区聚会开枪扫射，造成15人丧生、数十人受伤，死者包括一名10岁女童及多名年迈的犹太人大屠杀幸存者。
-
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 上个月，一名年长妇人因伤势引发的并发症不治，成为这起事件第16名罹难者。
 
@@ -1351,8 +1343,6 @@ Realmeter还表示，李在明提名国会议员韩俊镐（Han Jun-ho）出任�
 （法新社渥太华13日电） 加拿大政府今天宣布，前总理马丁（Paul Martin）辞世，享寿88岁。马丁曾任总理约2年，期间受到前任政府留下的政治酬庸丑闻拖累，并于2006年大选失利后卸任。
 
 加拿大总理卡尼（Mark Carney）发布声明表示，「今天，我与加拿大民众一同哀悼加拿大第21任总理马丁逝世」，但声明并未说明马丁的逝世时间及死因。
-
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 出生于1938年8月28日的马丁长年担任财政部长，也是1999年推动成立二十国集团（G20）的关键人物之一。当时各新兴市场接连发生债务违约问题，各国希望透过这个机制共同因应。
 

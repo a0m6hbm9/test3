@@ -340,6 +340,46 @@
 
 
 ---
+### AI建設與利率不確定性籠罩市場　歐股收跌
+
+*2026-12-16 01:35｜張曉雯*
+
+AI建設與利率不確定性籠罩市場 歐股收跌
+
+（中央社倫敦15日綜合外電報導）由於人工智慧（AI）基礎設施擴張與利率走向的不確定性，持續壓抑市場投資信心，華爾街股市今天早盤的反彈漲勢大致消退。歐洲方面，倫敦、巴黎與法蘭克福股市也收低。
+
+法新社報導，投資人也正靜待歐洲中央銀行（European Central Bank）與英格蘭銀行（Bank of England）預計本週將宣布的升息決定。
+
+倫敦FTSE 100指數下滑152.85點或1.42%，收報10604.86點。
+
+法蘭克福DAX指數下跌216.55點或0.85%，收在25141.77點。
+
+巴黎CAC 40指數下挫92.06點或1.12%，收8124.02點。（編譯：）1151216
+
+OpenAI傳擬向華府提案 成立人工智慧聯邦專責機構
+
+Omdia：記憶體供應吃緊後將過剩 2028年價格轉跌
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=1200&ssl=1&quality=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：人工智慧、歐洲中央銀行、華爾街、法蘭克福、倫敦、英格蘭銀行、巴黎
+
+
+---
 ### 土耳其移除俄防空系統　川普：很快將獲得F-35戰機
 
 *2026-12-16 00:54｜張曉雯*
@@ -559,58 +599,6 @@ AI也帶來學習的新動能，TWNIC說明，市話樣本中具生成式AI使�
 <div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：主動中信台灣收益、證交所
-
-
----
-### 德國小島迎千隻海豹寶寶「慢電視」　5天直播育幼奇景
-
-*2026-12-15 22:25｜林尚縈*
-
-（中央社記者 林尚縈 柏林15日專電）德國北海一座面積不到1平方公里的小島，每逢冬季便迎來上千隻灰海豹寶寶。德國北德廣播公司昨天起連續5天、每天24小時直播海豹育幼實況，讓觀眾在不打擾野生動物的情況下，以「慢電視」方式，近距離觀察這場德國冬季自然奇景。
-
-北德廣播公司（NDR）14日至18日推出全天候網路直播，由兩名曾獲獎的生物學家兼生態攝影師掌鏡，捕捉幼崽在冬季暴風中首次嘗試爬行、母海豹哺乳，以及雄海豹爭奪地盤等畫面。
-
-●不到1平方公里 藏著德國最大灰海豹育幼場
-
-這場直播的舞台位於距離德國北部本土海岸約50公里的黑爾戈蘭島（Helgoland）。這座以紅色砂岩峭壁聞名的北海外島，旁邊還有一座面積僅約0.7平方公里的沙丘島（Düne），從主島搭渡輪約5分鐘即可抵達。
-
-每年11月至隔年1月，沙丘島的海灘搖身一變，成為德國規模最大的灰海豹育幼場。據北德廣播公司報導，今年11月以來，已有超過1000隻灰海豹在島上出生。
-
-灰海豹（Kegelrobbe）是德國體型最大的野生食肉動物。每逢繁殖季，平時在海中覓食的灰海豹便會上岸產子，剛出生的幼崽全身覆蓋白色絨毛，與成年海豹灰褐色的外觀截然不同。
-
-黑爾戈蘭島官方網站介紹，沙丘島之所以受到灰海豹青睞，原因之一是即使海水上漲，整座島也不會完全遭淹沒。剛出生的灰海豹雖然具備游泳能力，但受身上絨毛影響，無法長時間浮在水面上，需要乾燥的陸地棲身。
-
-海豹媽媽照顧幼崽的時間也相當短暫，僅約2至3週，之後小海豹就得靠自己生存。
-
-成年灰海豹的活動範圍則遠超過這座小島，德國漢諾威獸醫學院（TiHo）獸醫師兼研究人員葛洛斯（Stephanie Groß）今天在直播節目中介紹，研究團隊透過追蹤器掌握灰海豹在北海的游動路線，發現牠們甚至會一路游到英國。
-
-根據德國環境與自然保護聯盟（BUND），灰海豹因人類過度獵捕，16世紀時在瓦登海（Wadden Sea）的繁殖族群已消失，部分族群則在英國人跡罕至的岩石海岸倖存。
-
-隨著英國推動保育、灰海豹數量回升，牠們於20世紀下半葉陸續橫渡北海，重返德國沿岸。黑爾戈蘭島1996年冬季首次記錄到灰海豹出生，30年後，當地每年已有上千隻幼崽誕生，成為德英兩國野生動物保育的成功案例。
-
-北德廣播公司表示，這次直播希望讓觀眾在不干擾海豹群的情況下，近距離認識牠們的生活與棲地。主持人也邀請專家解答母海豹為何有時會留下幼崽獨自離開、人類活動造成的壓力對海豹有何影響等問題。
-
-為避免影響海豹育幼，攝影團隊僅能在島上巡護員指定的區域內拍攝，固定式攝影機的架設位置也經過特別安排。冬季造訪沙丘島的遊客則可沿著沙丘上的景觀步道，從高處觀察海豹群。
-
-這場結合自然教育、生態保育與地方觀光的直播，也展現「慢電視」（Slow TV）的魅力。慢電視透過長時間、少剪輯的實況畫面，讓觀眾跟著事件發生的自然節奏觀看。適逢聖誕節前夕，北德廣播公司在社群媒體介紹這場直播時，引用學術研究指出，以慢電視方式觀看自然環境影像有助於短期紓壓、調節情緒及恢復精神。（編輯：陳承功）1151215
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：德國
 
 
 ---
@@ -921,6 +909,58 @@ AI也帶來學習的新動能，TWNIC說明，市話樣本中具生成式AI使�
 <div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：網攻、個資外洩、英國、駭客
+
+
+---
+### 德國小島迎千隻海豹寶寶「慢電視」　5天直播育幼奇景
+
+*2026-12-15 22:25｜林尚縈*
+
+（中央社記者 林尚縈 柏林15日專電）德國北海一座面積不到1平方公里的小島，每逢冬季便迎來上千隻灰海豹寶寶。德國北德廣播公司昨天起連續5天、每天24小時直播海豹育幼實況，讓觀眾在不打擾野生動物的情況下，以「慢電視」方式，近距離觀察這場德國冬季自然奇景。
+
+北德廣播公司（NDR）14日至18日推出全天候網路直播，由兩名曾獲獎的生物學家兼生態攝影師掌鏡，捕捉幼崽在冬季暴風中首次嘗試爬行、母海豹哺乳，以及雄海豹爭奪地盤等畫面。
+
+●不到1平方公里 藏著德國最大灰海豹育幼場
+
+這場直播的舞台位於距離德國北部本土海岸約50公里的黑爾戈蘭島（Helgoland）。這座以紅色砂岩峭壁聞名的北海外島，旁邊還有一座面積僅約0.7平方公里的沙丘島（Düne），從主島搭渡輪約5分鐘即可抵達。
+
+每年11月至隔年1月，沙丘島的海灘搖身一變，成為德國規模最大的灰海豹育幼場。據北德廣播公司報導，今年11月以來，已有超過1000隻灰海豹在島上出生。
+
+灰海豹（Kegelrobbe）是德國體型最大的野生食肉動物。每逢繁殖季，平時在海中覓食的灰海豹便會上岸產子，剛出生的幼崽全身覆蓋白色絨毛，與成年海豹灰褐色的外觀截然不同。
+
+黑爾戈蘭島官方網站介紹，沙丘島之所以受到灰海豹青睞，原因之一是即使海水上漲，整座島也不會完全遭淹沒。剛出生的灰海豹雖然具備游泳能力，但受身上絨毛影響，無法長時間浮在水面上，需要乾燥的陸地棲身。
+
+海豹媽媽照顧幼崽的時間也相當短暫，僅約2至3週，之後小海豹就得靠自己生存。
+
+成年灰海豹的活動範圍則遠超過這座小島，德國漢諾威獸醫學院（TiHo）獸醫師兼研究人員葛洛斯（Stephanie Groß）今天在直播節目中介紹，研究團隊透過追蹤器掌握灰海豹在北海的游動路線，發現牠們甚至會一路游到英國。
+
+根據德國環境與自然保護聯盟（BUND），灰海豹因人類過度獵捕，16世紀時在瓦登海（Wadden Sea）的繁殖族群已消失，部分族群則在英國人跡罕至的岩石海岸倖存。
+
+隨著英國推動保育、灰海豹數量回升，牠們於20世紀下半葉陸續橫渡北海，重返德國沿岸。黑爾戈蘭島1996年冬季首次記錄到灰海豹出生，30年後，當地每年已有上千隻幼崽誕生，成為德英兩國野生動物保育的成功案例。
+
+北德廣播公司表示，這次直播希望讓觀眾在不干擾海豹群的情況下，近距離認識牠們的生活與棲地。主持人也邀請專家解答母海豹為何有時會留下幼崽獨自離開、人類活動造成的壓力對海豹有何影響等問題。
+
+為避免影響海豹育幼，攝影團隊僅能在島上巡護員指定的區域內拍攝，固定式攝影機的架設位置也經過特別安排。冬季造訪沙丘島的遊客則可沿著沙丘上的景觀步道，從高處觀察海豹群。
+
+這場結合自然教育、生態保育與地方觀光的直播，也展現「慢電視」（Slow TV）的魅力。慢電視透過長時間、少剪輯的實況畫面，讓觀眾跟著事件發生的自然節奏觀看。適逢聖誕節前夕，北德廣播公司在社群媒體介紹這場直播時，引用學術研究指出，以慢電視方式觀看自然環境影像有助於短期紓壓、調節情緒及恢復精神。（編輯：陳承功）1151215
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：德國
 
 
 ---
@@ -2051,50 +2091,6 @@ AI題材投資重要指標首爾和台北股市今天收盤皆挫低逾2%，東�
 <div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：陳子昂、台積電、台股、輝達、黃仁勳、AI
-
-
----
-### 台股回檔　投信看好高股息與平衡型ETF重獲青睞
-
-*2026-12-15 15:52｜更新：2026-12-15 22:06｜曾仁凱*
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261215/2000x1306_wmky_87743052868219_202612070006000000.jpg?w=1200&ssl=1&quality=75" alt="圖為台灣證券交易所大盤走勢。（中央社檔案照片）"></div><p align="center"><em>圖為台灣證券交易所大盤走勢。（中央社檔案照片）</em></p>
-
-（中央社記者 曾仁凱 台北15日電）台股近期回檔，投信業者認為繼前兩年市值型與主動式ETF當道，接下來包括高股息、以及股債平衡型ETF等保守型商品，有望重獲投資人青睞。
-
-復華投信新金融商品部副總經理廖崇文今天回顧，金管會2024年底同時開放被動式多重資產ETF和主動式ETF，這段時間以來隨著台股大漲，主動式ETF市場高速成長，光是龍頭主動統一台股增長（00981A）1檔基金規模就高達新台幣約2427億元；反觀股債平衡型ETF到目前累積僅3檔，合計資產規模約41億元。
-
-不過廖崇文認為，隨著近期股市回檔，投資人從追逐市值型、主動式ETF等攻擊型產品，接下來高股息、股債平衡型等保守型產品有機會重獲投資人青睞。
-
-復華投信今天宣布推出復華台美策略精準高息股債平衡ETF（00983T），為台灣第4檔股債平衡型ETF，發行價格每股10元，將採取季配息方式，預計2027年1月6日開募。
-
-廖崇文稱00983T為第3代高股息ETF。他分析，第1代高股息ETF如元大高股息（0056），主要以現金殖利率排序挑選成分股，第2代高股息ETF則加入基本面的篩選，如復華台灣科技優息（00929）。
-
-但高股息ETF有一大盲點，因多數台灣上市櫃公司主要集中在每年6月至9月之間除息，等於有半年以上的時間沒有股息收入，投資人卻要承擔股價波動風險，廖崇文表示，此次00983T就是希望透過台美股債搭配的方式，提供投資人新的高股息收益策略。
-
-復華投信基金經理人曹君龍介紹00983T是透過台灣高股息股票、美國中短天期公司債布局搭配，以及股債比例切換方式，同步掌握台美股債兩大市場機會。
-
-曹君龍進一步說明，00983T追蹤指數每年6、12月進行股債比例轉換，於6月至11月台股除息旺季期間，配置80%股票、20%債券，掌握高股息股票收益機會；12月至隔年5月除息淡季，則將債券部位拉升至80%，股票降至20%，額外增加債息收入。（編輯：楊凱翔）1151215
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261215/1200x900_wmky_0_C20261215000129.jpg?w=1200&ssl=1&quality=75" alt="復華投信新金融商品部副總經理廖崇文（左）分析，近幾年隨台股大漲，投資人追逐市值型、主動式ETF等攻擊型產品，惟近期股市回檔，接下來高股息、股債平衡型等保守型產品有機會重獲投資人青睞。中央社記者曾仁凱攝 115年12月15日"></div><p align="center"><em>復華投信新金融商品部副總經理廖崇文（左）分析，近幾年隨台股大漲，投資人追逐市值型、主動式ETF等攻擊型產品，惟近期股市回檔，接下來高股息、股債平衡型等保守型產品有機會重獲投資人青睞。中央社記者曾仁凱攝 115年12月15日</em></p>
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：廖崇文、復華台灣科技優息、復華投信、元大高股息
 
 
 ---

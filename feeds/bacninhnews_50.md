@@ -1294,7 +1294,7 @@ BCI的优势之一在于其与70多家外商投资企业建立的合作关系网
 
 (北宁报网）联合国教科文组织刚将越南芒族“芒巫仪式”（Mo Mường）列入《急需保护的非物质文化遗产名录》。这是越南第18项被联合国教科文组织列入非物质文化遗产名录的遗产。
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/06/kt3.jpg?w=800&ssl=1&quality=25"></div>
+<div align="center"><img src="https://img.baobacninhtv.vn/Medias/469/2026/12/06/kt3.jpg"></div>
 
 项被入选联合国教科文组织非物质文化遗产名录的越南遗产-postid459707.bbg
 

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title><![CDATA[Deutsche Welle English（德國之聲英文）]]></title>
-  <updated>2026-12-15T17:16:00+00:00</updated>
+  <updated>2026-12-15T17:59:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/police-partially-clear-berlin-anarchist-squat-rigaer-strasse-94/a-80229621?maca=en-rss-en-all-1573-rdf</id>
+    <title><![CDATA[Police partially clear Berlin anarchist squat, Rigaer Strasse 94]]></title>
+    <updated>2026-12-15T17:59:00+00:00</updated>
+    <content type="html"><![CDATA[<p>The partial clearance is the upshot of a legal battle lasting years. Authorities deem the Rigaer Strasse 94 squat as a hub for the city's extreme left anarchist scene. More than 50 people were detained in the operation.
+</p>]]></content>
+    <link href="https://www.dw.com/en/police-partially-clear-berlin-anarchist-squat-rigaer-strasse-94/a-80229621?maca=en-rss-en-all-1573-rdf"/>
+    <summary><![CDATA[The partial clearance is the upshot of a legal battle lasting years. Authorities deem the Rigaer Strasse 94 squat as a hub for the city's extreme left anarchist scene. More than 50 people were detained in the operation.]]></summary>
+    <category term="News"/>
+    <published>2026-12-15T17:59:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/g20-germany-s-merz-says-eu-is-raising-pressure-on-moscow/live-80214236?maca=en-rss-en-all-1573-rdf</id>
     <title><![CDATA[G20: Germany's Merz says EU is raising pressure on Moscow]]></title>
@@ -218,17 +229,6 @@
     <summary><![CDATA[Venezuela's interim president, Delcy Rodriguez, pardoned more than 1,000 people prosecuted for or convicted of acts of political unrest.]]></summary>
     <category term="News"/>
     <published>2026-12-15T04:16:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/brazil-indigenous-amazonian-leader-raoni-metuktire-dies/a-80224308?maca=en-rss-en-all-1573-rdf</id>
-    <title><![CDATA[Brazil: Indigenous Amazonian leader Raoni Metuktire dies]]></title>
-    <updated>2026-12-14T21:34:00+00:00</updated>
-    <content type="html"><![CDATA[<p>The Amazonian leader resisted deforestation and encroachment on Indigenous lands, violently at times. Environmentalists, filmmakers and pop stars like Sting were drawn to his cause. He was thought to be 94 years old.
-</p>]]></content>
-    <link href="https://www.dw.com/en/brazil-indigenous-amazonian-leader-raoni-metuktire-dies/a-80224308?maca=en-rss-en-all-1573-rdf"/>
-    <summary><![CDATA[The Amazonian leader resisted deforestation and encroachment on Indigenous lands, violently at times. Environmentalists, filmmakers and pop stars like Sting were drawn to his cause. He was thought to be 94 years old.]]></summary>
-    <category term="News"/>
-    <published>2026-12-14T21:34:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/manuela-schwesig-can-she-rebuild-germany-s-battered-spd/a-80222005?maca=en-rss-en-all-1573-rdf</id>

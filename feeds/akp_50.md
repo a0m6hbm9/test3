@@ -164,19 +164,9 @@ Share to ៖​
 
 * * *
 
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/15/OyjF5ex32hBqCOxjPo1JtvTbkjtq3qXlaBSpyfCO.jpg?w=800&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
-
 柬埔寨将于2027年1月主办第50届东盟-日本青年交流计划（SSEAYP）
 
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/15/Vd36leSTZI61B4tukn0TXPgbiPXqOzRHXYpBU2tq.jpg?w=800&ssl=1&quality=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
-
 柬埔寨现代艺术博物馆 Sar Museum 在暹粒省正式开馆
-
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/15/KIWgn9MnIL5AHXrlS9nfu29eO1ppas0GjSq8NN0J.jpg?w=800&ssl=1&quality=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
-
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/14/N0QC1DwimTcI9vEI8EBsspYjGfRWeC9vLpCyULZB.jpg?w=800&ssl=1&quality=75" alt="Image 15"></div><p align="center"><em>Image 15</em></p>
-
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/14/PGcnMKyWhSlXMzesbtOWLvUOegJFfRLh0fxERL1q.jpg?w=800&ssl=1&quality=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
 
 <div align="center"><img src="https://akp.gov.kh/fronts/img/core-img/akp-english.png" alt="Image 17"></div><p align="center"><em>Image 17</em></p>
 
@@ -442,19 +432,9 @@ Share to ៖​
 
 * * *
 
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/15/OyjF5ex32hBqCOxjPo1JtvTbkjtq3qXlaBSpyfCO.jpg?w=800&ssl=1&quality=75" alt="Image 9"></div><p align="center"><em>Image 9</em></p>
-
 柬埔寨将于2027年1月主办第50届东盟-日本青年交流计划（SSEAYP）
 
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/15/Vd36leSTZI61B4tukn0TXPgbiPXqOzRHXYpBU2tq.jpg?w=800&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
-
 柬埔寨现代艺术博物馆 Sar Museum 在暹粒省正式开馆
-
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/15/KIWgn9MnIL5AHXrlS9nfu29eO1ppas0GjSq8NN0J.jpg?w=800&ssl=1&quality=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
-
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/14/N0QC1DwimTcI9vEI8EBsspYjGfRWeC9vLpCyULZB.jpg?w=800&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
-
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/14/PGcnMKyWhSlXMzesbtOWLvUOegJFfRLh0fxERL1q.jpg?w=800&ssl=1&quality=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
 
 <div align="center"><img src="https://i3.wp.com/s04.flagcounter.com/count/gMTw/bg_FFFCF7/txt_000000/border_3DBECC/columns_8/maxflags_12/viewers_0/labels_0/pageviews_1/flags_0/percent_0?w=800&ssl=1&quality=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
 
@@ -540,7 +520,7 @@ Share to ៖​
 
 <div align="center"><img src="https://i3.wp.com/cloud.vdootech.com/cn/2026/March/2/M_7.jpg?w=800&ssl=1&quality=75" alt="Image 17"></div><p align="center"><em>Image 17</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cloud.vdootech.com/cn/2026/March/2/M_8.jpg?w=800&ssl=1&quality=75" alt="Image 18"></div><p align="center"><em>Image 18</em></p>
+<div align="center"><img src="https://i3.wp.com/cloud.vdootech.com/cn/2026/March/2/M_8.jpg?w=800&ssl=1&quality=70" alt="Image 18"></div><p align="center"><em>Image 18</em></p>
 
 <div align="center"><img src="https://i3.wp.com/cloud.vdootech.com/cn/2026/March/2/M_9.jpg?w=800&ssl=1&quality=75" alt="Image 19"></div><p align="center"><em>Image 19</em></p>
 
@@ -552,19 +532,9 @@ Share to ៖​
 
 * * *
 
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/15/OyjF5ex32hBqCOxjPo1JtvTbkjtq3qXlaBSpyfCO.jpg?w=800&ssl=1&quality=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
-
 柬埔寨将于2027年1月主办第50届东盟-日本青年交流计划（SSEAYP）
 
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/15/Vd36leSTZI61B4tukn0TXPgbiPXqOzRHXYpBU2tq.jpg?w=800&ssl=1&quality=75" alt="Image 21"></div><p align="center"><em>Image 21</em></p>
-
 柬埔寨现代艺术博物馆 Sar Museum 在暹粒省正式开馆
-
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/15/KIWgn9MnIL5AHXrlS9nfu29eO1ppas0GjSq8NN0J.jpg?w=800&ssl=1&quality=75" alt="Image 22"></div><p align="center"><em>Image 22</em></p>
-
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/14/N0QC1DwimTcI9vEI8EBsspYjGfRWeC9vLpCyULZB.jpg?w=800&ssl=1&quality=75" alt="Image 23"></div><p align="center"><em>Image 23</em></p>
-
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/14/PGcnMKyWhSlXMzesbtOWLvUOegJFfRLh0fxERL1q.jpg?w=800&ssl=1&quality=75" alt="Image 24"></div><p align="center"><em>Image 24</em></p>
 
 <div align="center"><img src="https://akp.gov.kh/fronts/img/core-img/akp-english.png" alt="Image 25"></div><p align="center"><em>Image 25</em></p>
 
@@ -572,35 +542,39 @@ Share to ៖​
 ---
 ### 洪玛奈首相会见新任联合国驻柬协调员
 
-*2026-03-02｜Agence Kampuchea Presse - AKP*
+*2026-03-02*
 
-Single Featured Post
+<div align="center"><img src="https://i3.wp.com/akp.gov.kh/fronts/img/akp-english.png?w=800&ssl=1&quality=75" alt="Image 7"></div><p align="center"><em>Image 7</em></p>
 
-<div align="center"><img src="http://web.archive.org/web/20260716132416im_/https://cloud.vdootech.com/cn/2026/March/2/M_12.jpg"></div>
+Share to ៖​
+
+柬新社金边，2026年3月2日——
+
+<div align="center"><img src="https://i3.wp.com/cloud.vdootech.com/cn/2026/March/2/M_10.jpg?w=800&ssl=1&quality=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
+
+<div align="center"><img src="https://i3.wp.com/cloud.vdootech.com/cn/2026/March/2/M_11.jpg?w=800&ssl=1&quality=75" alt="Image 15"></div><p align="center"><em>Image 15</em></p>
+
+<div align="center"><img src="https://i3.wp.com/cloud.vdootech.com/cn/2026/March/2/M_12.jpg?w=800&ssl=1&quality=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
+
+<div align="center"><img src="https://i3.wp.com/cloud.vdootech.com/cn/2026/March/2/M_13.jpg?w=800&ssl=1&quality=75" alt="Image 17"></div><p align="center"><em>Image 17</em></p>
+
+<div align="center"><img src="https://i3.wp.com/cloud.vdootech.com/cn/2026/March/2/M_14.jpg?w=800&ssl=1&quality=75" alt="Image 18"></div><p align="center"><em>Image 18</em></p>
+
+<div align="center"><img src="https://i3.wp.com/cloud.vdootech.com/cn/2026/March/2/M_15.jpg?w=800&ssl=1&quality=75" alt="Image 19"></div><p align="center"><em>Image 19</em></p>
 
 今日上午，柬埔寨首相洪玛奈在金边和平大厦会见新任联合国驻柬埔寨协调员瓦当卡·安瓦尔（Vladanka Andreeva）女士，双方进行了礼节性拜会并就相关工作交换意见。
 
-<div align="center"><img src="http://web.archive.org/web/20260716132416im_/https://cn.akp.gov.kh/uploads/posts/2026/07/16/2CgEgMRD5gAsTCEIX4KZxbEXIfNWPF5SEsY4lHMd.jpg"></div>
+图片：Kul Renny
 
-柬中正式签署协议，为柬埔寨鲜菠萝蜜出口中国市场开辟新通道
+最新消息
 
-柬埔寨首相洪玛奈抵达北京 开启柬中合作新机遇
+* * *
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260716132416im_/https:/cn.akp.gov.kh/uploads/posts/2026/07/14/RHZmL4hISJF5R4Jz6kwGXyBdIqQs4FeEJKCKvRsO.jpg?w=800&quality=75"></div>
+柬埔寨将于2027年1月主办第50届东盟-日本青年交流计划（SSEAYP）
 
-中国新能源汽车为何成为柬埔寨消费者的新选择？
+柬埔寨现代艺术博物馆 Sar Museum 在暹粒省正式开馆
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260716132416im_/https:/cn.akp.gov.kh/uploads/posts/2026/07/10/szf16tP1tVRgbniVhRm0wB3G1SYyniwayxQhbMlM.jpg?w=800&quality=75"></div>
-
-塔玛达流离失所居民谴责泰军侵占柬埔寨领土 盼早日返回家园
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260716132416im_/https:/cn.akp.gov.kh/uploads/posts/2026/07/09/E4rU66LcHkxiSUbgBujdztN2tHCmuU56rlAKcVSu.jpg?w=800&quality=75"></div>
-
-柬埔寨强烈反对泰军企图在柬主权领土制造“既成事实”
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260716132416im_/https:/s04.flagcounter.com/count/gMTw/bg_FFFCF7/txt_000000/border_3DBECC/columns_8/maxflags_12/viewers_0/labels_0/pageviews_1/flags_0/percent_0?w=800&quality=75"></div>
-
-標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
+<div align="center"><img src="https://akp.gov.kh/fronts/img/core-img/akp-english.png" alt="Image 25"></div><p align="center"><em>Image 25</em></p>
 
 
 ---
@@ -636,19 +610,9 @@ Share to ៖​
 
 * * *
 
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/15/OyjF5ex32hBqCOxjPo1JtvTbkjtq3qXlaBSpyfCO.jpg?w=800&ssl=1&quality=75" alt="Image 9"></div><p align="center"><em>Image 9</em></p>
-
 柬埔寨将于2027年1月主办第50届东盟-日本青年交流计划（SSEAYP）
 
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/15/Vd36leSTZI61B4tukn0TXPgbiPXqOzRHXYpBU2tq.jpg?w=800&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
-
 柬埔寨现代艺术博物馆 Sar Museum 在暹粒省正式开馆
-
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/15/KIWgn9MnIL5AHXrlS9nfu29eO1ppas0GjSq8NN0J.jpg?w=800&ssl=1&quality=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
-
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/14/N0QC1DwimTcI9vEI8EBsspYjGfRWeC9vLpCyULZB.jpg?w=800&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
-
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/14/PGcnMKyWhSlXMzesbtOWLvUOegJFfRLh0fxERL1q.jpg?w=800&ssl=1&quality=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
 
 <div align="center"><img src="https://i3.wp.com/s04.flagcounter.com/count/gMTw/bg_FFFCF7/txt_000000/border_3DBECC/columns_8/maxflags_12/viewers_0/labels_0/pageviews_1/flags_0/percent_0?w=800&ssl=1&quality=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
 

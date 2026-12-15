@@ -1,3 +1,13 @@
+### Police partially clear Berlin anarchist squat, Rigaer Strasse 94
+
+*2026-12-15 17:59*
+
+The partial clearance is the upshot of a legal battle lasting years. Authorities deem the Rigaer Strasse 94 squat as a hub for the city's extreme left anarchist scene. More than 50 people were detained in the operation.
+
+標籤：News
+
+
+---
 ### G20: Germany's Merz says EU is raising pressure on Moscow
 
 *2026-12-15 17:16*
@@ -183,16 +193,6 @@ Israel's new prime minister, Gadi Eisenkot, has fulfilled a key campaign promise
 *2026-12-15 04:16*
 
 Venezuela's interim president, Delcy Rodriguez, pardoned more than 1,000 people prosecuted for or convicted of acts of political unrest.
-
-標籤：News
-
-
----
-### Brazil: Indigenous Amazonian leader Raoni Metuktire dies
-
-*2026-12-14 21:34*
-
-The Amazonian leader resisted deforestation and encroachment on Indigenous lands, violently at times. Environmentalists, filmmakers and pop stars like Sting were drawn to his cause. He was thought to be 94 years old.
 
 標籤：News
 

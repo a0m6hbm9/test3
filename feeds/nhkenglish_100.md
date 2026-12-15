@@ -286,34 +286,6 @@ Media outlets have also reported that Netanyahu received advance warnings from n
 
 
 ---
-### Man jailed in China for 3 1/2 years returns to Japan
-
-*2026-12-14 17:39*
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261214de91237_E0000272189_L.jpg?w=800&ssl=1&quality=75"></div>
-
-A Japanese company employee who was detained in China has returned to Japan after serving a prison sentence of three and a half years.
-
-The Japanese Embassy in Beijing said the employee of major drugmaker Astellas Pharma, who is in his 60s, returned home on Monday.
-
-The man had been working in China for many years. Chinese security authorities detained him in March 2023, shortly before his company was going to transfer him to Japan.
-
-In 2025, a Beijing court found him guilty of espionage and gave him a prison sentence.
-
-The Japanese government had been calling for his early release. But he served his full sentence.
-
-Japan's Ambassador to China Kanasugi Kenji told reporters he feels remorse for the fact that the man had to serve his full term.
-
-The ambassador also said he had spoken with the man online just after he arrived in Japan and he appears to be in good health.
-
-China has been stepping up monitoring of foreign nationals since it introduced an anti-espionage law in 2014.
-
-Seventeen Japanese nationals have been detained since then. Four of them are still in prison in China.
-
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
-
-
----
 ### Japan to launch inspection into deadly 'private training'
 
 *2026-12-15 11:33*
@@ -339,6 +311,34 @@ A special defense inspection is launched when a scandal occurs involving the min
 The ministry's Inspector General's Office of legal compliance conducts the inspection independently.
 
 The last time one was carried out was in 2024 over a money scandal involving Kawasaki Heavy Industries and a SDF submarine.
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
+
+---
+### Man jailed in China for 3 1/2 years returns to Japan
+
+*2026-12-14 17:39*
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261214de91237_E0000272189_L.jpg?w=800&ssl=1&quality=75"></div>
+
+A Japanese company employee who was detained in China has returned to Japan after serving a prison sentence of three and a half years.
+
+The Japanese Embassy in Beijing said the employee of major drugmaker Astellas Pharma, who is in his 60s, returned home on Monday.
+
+The man had been working in China for many years. Chinese security authorities detained him in March 2023, shortly before his company was going to transfer him to Japan.
+
+In 2025, a Beijing court found him guilty of espionage and gave him a prison sentence.
+
+The Japanese government had been calling for his early release. But he served his full sentence.
+
+Japan's Ambassador to China Kanasugi Kenji told reporters he feels remorse for the fact that the man had to serve his full term.
+
+The ambassador also said he had spoken with the man online just after he arrived in Japan and he appears to be in good health.
+
+China has been stepping up monitoring of foreign nationals since it introduced an anti-espionage law in 2014.
+
+Seventeen Japanese nationals have been detained since then. Four of them are still in prison in China.
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
@@ -770,7 +770,7 @@ Migita Chiyo NHK World Executive Producer
 
 *2026-12-01 19:33｜NHK (Japan Broadcasting Corporation)*
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261130de83980_E0000228726_L.jpg?w=800&ssl=1&quality=65"></div>
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261130de83980_E0000228726_L.jpg?w=800&ssl=1&quality=70"></div>
 
 The students at a school in Singapore have gone big and bold to celebrate 60 years of diplomatic ties with Japan. They've transformed a campus wall into a dazzling mural with the help of globe-trotting artist Miyazaki Kensuke.
 
