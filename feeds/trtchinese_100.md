@@ -26,6 +26,8 @@
 
 特朗普表示，会议议程将主要聚焦经济问题和人工智能，而非乌克兰冲突。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F09%2F6a4fb6131ab706f758ff8642%2Foriginal%2Ff20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg&q=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div><p align="center"><em>部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;</em></p>
+
 
 ---
 ### 伊朗：霍尔木兹海峡3艘油轮发生爆炸
@@ -61,6 +63,8 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 中国已解除对土耳其禽肉及禽制品出口的限制
 
 普京：阿库尤项目正在落实埃尔多安设定的目标
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F09%2F6a4fb6131ab706f758ff8642%2Foriginal%2Ff20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg&q=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div>
 
 部长拜拉克塔尔："土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔"
 
@@ -172,6 +176,8 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 桑达尔补充道：“我拒绝这种观点，相反，我呼吁政策制定者采取更强有力的措施，将这个‘恶魔’重新装回瓶中。”
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F09%2F6a4fb6131ab706f758ff8642%2Foriginal%2Ff20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg&q=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div><p align="center"><em>部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;</em></p>
+
 
 ---
 ### 太空中的无声威胁：54,000个物体，零规则
@@ -280,6 +286,8 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 那么，我们面临的问题是：人类能否在为时已晚之前，找到一个共同利用太空的解决方案？
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F09%2F6a4fb6131ab706f758ff8642%2Foriginal%2Ff20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg&q=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div><p align="center"><em>部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;</em></p>
+
 
 ---
 ### 特朗普敦促尊重普京 英国誓言在G20峰会上"公开点名"俄罗斯
@@ -305,6 +313,8 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 “所以我会这么做。我认为，这比无效的抗议行为更有力，直接指出来更好。”
 
 伯纳姆还表示，英国明年在北部城市曼彻斯特主办G20峰会时，不会邀请普京出席。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F09%2F6a4fb6131ab706f758ff8642%2Foriginal%2Ff20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg&q=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div><p align="center"><em>部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;</em></p>
 
 
 ---
@@ -395,6 +405,8 @@ netanyahu trump / TRT World
 加沙废墟下被困的生命，失去父母的孩子，在洪水中挣扎求生的家庭，利比亚空无一人的村庄，以及叙利亚迫切深化的政治分裂……这一切的一切都是内塔尼亚胡时代给中东留下的沉重遗产。
 
 现在，所有人的目光都集中在即将组建的以色列新政府上。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F09%2F6a4fb6131ab706f758ff8642%2Foriginal%2Ff20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg&q=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div><p align="center"><em>部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;</em></p>
 
 
 ---
@@ -500,6 +512,8 @@ Tuesday’s vote endorses a memorandum of understanding signed in November 2019 
 
 在缺乏针对相互竞争的海洋主权主张的谈判的情况下，该争端有陷入外交抗议僵局的风险，而土耳其和利比亚则继续在东地中海巩固其地位。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F09%2F6a4fb6131ab706f758ff8642%2Foriginal%2Ff20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg&q=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div><p align="center"><em>部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;</em></p>
+
 
 ---
 ### 从柏林到安塔利亚：全球气候外交31年的历程
@@ -586,6 +600,8 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 峰会期间，亚马逊雨林的保护以及作为受气候危机影响最严重的群体之一的土著人民所面临的问题成为焦点。在此背景下，土著人民在包括获得融资在内的多个领域所面临的困难屡屡被提及。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F09%2F6a4fb6131ab706f758ff8642%2Foriginal%2Ff20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg&q=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div><p align="center"><em>部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;</em></p>
+
 
 ---
 ### 土耳其与利比亚的海上管辖权协议为何重要？
@@ -655,6 +671,8 @@ Turkish FM Hakan Fidan met Mohamed Miftah Takala, Chairman of the High Council o
 这一最新决定，在自2019年起生效的谅解备忘录框架下，进一步加强了在利比亚的机构支持。这一进展对于两国在海洋管辖区及经济合作方面采取协同行动具有重要意义。
 
 塔什奇表示，土耳其在开展外交接触的同时保持实地存在，这对发展与利比亚各派系的关系起到了积极作用。预计未来双方的合作将围绕维护利比亚的统一、保护其资源以及捍卫其在东地中海的权益而推进。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F09%2F6a4fb6131ab706f758ff8642%2Foriginal%2Ff20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg&q=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div><p align="center"><em>部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;</em></p>
 
 
 ---
@@ -734,6 +752,8 @@ Turkish FM Hakan Fidan met Mohamed Miftah Takala, Chairman of the High Council o
 
 问题在于，这种介导会拓宽还是狭窄病人被倾听的空间。一个无法相信面前这个人的卫生体系，就不再是一个真正的卫生体系。医学以信任为运行基础，无论多么准确的模型，都无法替代病人的声音。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F09%2F6a4fb6131ab706f758ff8642%2Foriginal%2Ff20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg&q=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div><p align="center"><em>部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;</em></p>
+
 
 ---
 ### 埃森科特就任三天 以色列对加沙的致命袭击仍在持续
@@ -768,6 +788,8 @@ Turkish FM Hakan Fidan met Mohamed Miftah Takala, Chairman of the High Council o
 
 根据巴勒斯坦方面的数据，自2023年10月以来，随着以军和非法定居者加紧发动袭击，约旦河西岸已有超过1221名巴勒斯坦人遇难，超过26000人被捕。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F09%2F6a4fb6131ab706f758ff8642%2Foriginal%2Ff20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg&q=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div><p align="center"><em>部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;</em></p>
+
 
 ---
 ### 中国甘肃省发生5.8级地震 61人遇难
@@ -799,6 +821,8 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 日本在紧张局势升级之际于俄附近部署远程导弹
 
 普京：阿库尤项目正在落实埃尔多安设定的目标
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F09%2F6a4fb6131ab706f758ff8642%2Foriginal%2Ff20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg&q=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div>
 
 部长拜拉克塔尔："土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔"
 
@@ -898,6 +922,8 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 普京：阿库尤项目正在落实埃尔多安设定的目标
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F09%2F6a4fb6131ab706f758ff8642%2Foriginal%2Ff20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg&q=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div>
+
 部长拜拉克塔尔："土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔"
 
 土耳其表示美国对F-35和F-16的诉求给出了"积极回应"
@@ -944,6 +970,8 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 普京：阿库尤项目正在落实埃尔多安设定的目标
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F09%2F6a4fb6131ab706f758ff8642%2Foriginal%2Ff20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg&q=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div>
+
 部长拜拉克塔尔："土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔"
 
 土耳其表示美国对F-35和F-16的诉求给出了"积极回应"
@@ -989,6 +1017,8 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 菲丹表示，在总统雷杰普·塔伊普·埃尔多安的坚定领导下，土耳其正努力防止冲突再度爆发。他说：“为此，我们与各方保持接触，奉行平衡的政策，并在必要时毫不犹豫地主动采取行动，以结束乌克兰战争，其中包括恢复黑海航行安全。我们高兴地看到，其他地区和全球行为体也与我国达成共识，认为应为通过外交途径持久解决冲突创造空间。不过，这来得有些晚了。”
 
 菲丹部长谈及对国家利益至关重要、塑造欧洲新安全架构的北约安卡拉峰会时表示：“通过提出具体政策建议并作出贡献，我们表明自己是这一进程中最重要的参与者之一。这里不仅涉及接待和礼宾工作，更重要的是把握这些会议的战略内容。值得庆幸的是，我们也出色地完成了这项工作。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F09%2F6a4fb6131ab706f758ff8642%2Foriginal%2Ff20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg&q=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div><p align="center"><em>部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;</em></p>
 
 
 ---
@@ -1982,8 +2012,6 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 两国领导人呼吁俄罗斯认真参与谈判，强调有必要举行和平谈判，加快以公正、持久的方式结束流血冲突。
 
-伊朗外长表示伊拉克安全对整个地区安全具有重要意义
-
 双方一致认为，乌克兰实现的任何和平都必须有具体、明确的安全保障作为支撑。
 
 英国首相伯纳姆表示，为促使俄罗斯总统弗拉基米尔·普京走上谈判桌，乌克兰的伙伴继续加大对俄罗斯的财政压力至关重要。
@@ -2140,35 +2168,11 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 
 ---
-### 美国国会给以色列一记重击
+### zh.svg
 
-*2026-12-09 07:33*
+*2025-09-12 09:09*
 
-由“杀人犯”内塔尼亚胡支持的、旨在推进美以防务合作的计划已被从美国2027财年国防预算法案中删除。特朗普政府原本希望将这一旨在整合美以防务产业并加强情报共享的计划纳入国防法案。众所周知，内塔尼亚胡曾对此法案坚持不懈地施压。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F11%2F04%2F6aeb75ebd5d418d86d0c2b27%2Foriginal%2Ff738a64d-747c-434f-bfac-3e941eac37fd-1793816043577.jpg&q=75" alt="美国国会给以色列一记重击"></div><p align="center"><em>美国国会给以色列一记重击</em></p>
-
-经国会讨论后，由于民主党人及部分共和党人的阻挠，该条款已从法案文本中删除。 / Anadolu Agency (Wire)
-
-由“杀人犯”以色列的种族灭绝总理本雅明·内塔尼亚胡支持的、旨在推进美以防务合作的计划，已被从美国2027财年国防预算法案中剔除。
-
-美国总统唐纳德·特朗普政府原本希望将这一旨在整合美以国防工业并加强情报共享的计划纳入国防法案。
-
-据悉，内塔尼亚胡曾坚持要求通过该条款，并为此向特朗普政府进行了密集游说。
-
-这项获得大多数共和党人支持的提案，在国会讨论后，因遭到民主党人和部分共和党人的阻挠，最终被从法案文本中剔除。
-
-该法案是众议院与参议院经过数周谈判后拟定的，预计将在本月结束前提交表决，随后将送交白宫以待最终批准。
-
-长达4000页的国防预算草案中的主要内容
-
-该草案规定，将冻结用于执行特朗普剥夺五角大楼文职人员工会权利的行政令的相关资金，同时要求在三星和四星将军被免职后的5天内，必须向国会提交书面说明。
-
-该草案删除了扩大美以国防技术合作的计划，同时规定不得将驻欧美军人数降至7.6万以下，驻韩美军人数降至2.85万以下。
-
-该法案在批准特朗普为军舰项目申请的10亿美元预算的同时，也对向中国出口先进人工智能芯片施加了新的限制。
-
-虽然文本中未包含任何关于伊朗战争的限制条款，但五角大楼必须在2027年4月1日之前向公众披露该战争的成本。
+A 61x12 small image, likely a logo, icon or avatar
 
 
 ---
@@ -2441,32 +2445,6 @@ TDT在匈牙利首都布达佩斯开设了代表处，此举旨在不仅加强�
 这种反穆斯林的印象正在激起大多数人口的不容忍，从几起在线诱骗事件中可以看出， 社会歧视 。
 
 人们只是一厢情愿，但认为尽管两极分化如此之大，电影制片人可能会自力更生地从阿玛尔·阿克巴尔·安东尼手中夺回迷人的阿克巴，打乱伊斯兰恐惧症的剧本，尽管目前这种可能性很小。
-
-
----
-### TRT合拍电影在金球奖中获得六项提名
-
-*2026-12-08 14:30*
-
-TRT合拍的《All of a Sudden》和《Minotaur》两部电影在第84届金球奖中，共获得六项提名。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F05%2F19%2F6a0c6e69de488d07036c4c51%2Foriginal%2Fc5afd8c1-3793-4dff-a2b7-0a41c1cadf7a-1779199593894.jpg&q=75" alt="TRT合拍电影在金球奖中获得六项提名"></div><p align="center"><em>TRT合拍电影在金球奖中获得六项提名</em></p>
-
-俄罗斯导演安德烈·萨金塞夫与《米诺陶洛斯》剧组在戛纳。 / AFP (Wire)
-
-据土耳其广播电视公司（TRT）发布的消息，这两部作品还将在第99届奥斯卡金像奖最佳国际影片类别中分别代表日本和法国参选。
-
-日本导演滨口龙介执导的《All of a Sudden》获得金球奖五项提名。滨口龙介曾凭借《驾驶我的车》获得2022年奥斯卡最佳国际影片奖。金球奖旨在表彰电影和电视领域的优秀作品。
-
-这部由法国、日本、土耳其、德国和比利时合拍的影片将角逐剧情类最佳影片、最佳非英语片、最佳剧本、剧情类最佳女主角（维尔日妮·埃菲拉）和最佳女配角（冈本多绪）五个奖项。
-
-影片在第79届戛纳电影节举行全球首映，主演埃菲拉和冈本多绪在电影节上获得最佳女演员奖。这是滨口龙介首次在法国拍摄的电影，也成为日本选送角逐奥斯卡最佳国际影片的作品。
-
-曾两次获得奥斯卡提名的俄罗斯导演安德烈·兹维亚金采夫执导的《Minotaur》，则获得金球奖最佳非英语片提名。
-
-这部由法国、德国、土耳其和拉脱维亚合拍的影片曾在2025年12 Punto活动中获得TRT国际联合制作奖。影片在第79届戛纳电影节举行全球首映，并获得评审团大奖（Grand Prix），此后在多个国际电影节与观众见面。该片将在第99届奥斯卡金像奖最佳国际影片类别中代表法国参选。
-
-第84届金球奖颁奖典礼将于2027年1月10日举行，届时将揭晓各奖项归属。金球奖是电影界颇具声望的奖项之一。
 
 
 ---

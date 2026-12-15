@@ -32,6 +32,12 @@
 
 習近平隨後表示，「保護主義保護不出新產業、新就業」，強調處理貿易失衡不是要限制貿易，而是擴大合作。他又指各國應避免經濟問題政治化和泛安全化，奉行互利共贏開放戰略的中國「將長期成為各國可靠合作夥伴」。
 
+特朗普還在致詞中表示，美國正尋求與中國達成協議，將原油運往中國煉油廠提煉。
+
+特朗普在致辭時還表示，美國正尋求與中國達成一項能源協議，由美國向中國出口原油，再交由中國煉油廠加工。這顯示能源合作可能成為美中經貿談判的一個切入點。
+
+中國是全球最大的原油進口國，而美國則是全球主要石油生產國之一，若雙方達成協議，將有助擴大美國能源出口，同時為兩國在貿易關係緊張之際創造新的合作空間。
+
 最迫切的挑戰是將於1月10日到期的貿易休戰協議。
 
 這項協議是在雙方經歷一場代價高昂的關稅戰後達成的，讓兩國得以稍作喘息。但協議並未終結雙邊關係核心的激烈競爭，而如今這場角力主要圍繞先進科技展開。
@@ -121,6 +127,8 @@
 事件引發公眾強烈反響，檢方已就裁決提出上訴。她希望這能「為我女兒討回公道」。
 
 然而，黃麗萍決定更進一步。她已對18名被告提出民事訴訟，包括涉案男生、他的父母，以及馬來西亞政府。
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4673/live/45254780-f788-11f1-8d5a-a56af8f29de8.jpg.webp?w=1200&ssl=1&quality=75" alt="G20峰會前席，一群華人民眾站在路邊迎接習近平。"></div><p align="center"><em>G20峰會前席，一群華人民眾站在路邊迎接習近平。</em></p>
 
 黃麗萍想要答案：誰應該為芯嫙的死負責？事情何以發展至如此地步？
 
@@ -1070,6 +1078,10 @@
 
 被視為代表全球法輪功組織發言的團體「法輪大法信息中心」（FDIC）於週五就事件 發出新聞稿 ，表示據現場多名目擊者說法，聯邦探員「突襲」校園及數處私人住所蒐集文件，稱而這類目的可以透過傳票輕易達成。
 
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4673/live/45254780-f788-11f1-8d5a-a56af8f29de8.jpg.webp?w=1200&ssl=1&quality=75" alt="G20峰會前席，一群華人民眾站在路邊迎接習近平。"></div><p align="center"><em>G20峰會前席，一群華人民眾站在路邊迎接習近平。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5425/live/63aaf7f0-f633-11f1-a11e-7d1d67700488.jpg.webp?w=1200&ssl=1&quality=75" alt="小張身穿白色上衣站在戶外，肩上揹着一個黑色袋子。"></div><p align="center"><em>小張身穿白色上衣站在戶外，肩上揹着一個黑色袋子。</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc7e9%2Flive%2F2329d3f0-f7ae-11f1-b26d-ad117c60d271.png.webp&q=75" alt="Aapple Wong and Shing Xuen smile while on a boat cruise on a river"></div><p align="center"><em>Aapple Wong and Shing Xuen smile while on a boat cruise on a river</em></p>
 
 新聞稿稱，搜查行動令很多在校園內的學生「感到害怕」。
@@ -1604,6 +1616,10 @@ G20峰會：特朗普如何將邁阿密變成全球政治中心
 
 布魯克林地方檢察官埃里克·岡薩雷斯（Eric Gonzalez）週一（12月7日）表示：「12歲兒童被指控謀殺他人極為罕見。」
 
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4673/live/45254780-f788-11f1-8d5a-a56af8f29de8.jpg.webp?w=1200&ssl=1&quality=75" alt="G20峰會前席，一群華人民眾站在路邊迎接習近平。"></div><p align="center"><em>G20峰會前席，一群華人民眾站在路邊迎接習近平。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5425/live/63aaf7f0-f633-11f1-a11e-7d1d67700488.jpg.webp?w=1200&ssl=1&quality=75" alt="小張身穿白色上衣站在戶外，肩上揹着一個黑色袋子。"></div><p align="center"><em>小張身穿白色上衣站在戶外，肩上揹着一個黑色袋子。</em></p>
+
 談及最高18個月刑期時，他補充說：「但我們需要檢視家庭法院的相關法律，看看這樣的追責機制是否足夠。」
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0ps8brs.jpg.webp&q=75" alt="音頻加註文字， 中國移民廚師梁傑財遇襲身亡案 表弟親述：「他的生活正開始變好」"></div><p align="center"><em>音頻加註文字， 中國移民廚師梁傑財遇襲身亡案 表弟親述：「他的生活正開始變好」</em></p>
@@ -1699,6 +1715,10 @@ G20峰會：特朗普如何將邁阿密變成全球政治中心
 自特朗普於2025年重返白宮以來，主要科技公司的老闆似乎成為美國總統身邊的常客。
 
 在11月的美國期中選舉中，民主黨在眾議院與參議院都取得壓倒性勝利。這場勝利部分源於選民的不滿，包括對數據中心、大型科技公司權力、人工智慧威脅，以及那些在某些選民眼中似乎不受約束地掌控整個科技產業的億萬富翁。
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4673/live/45254780-f788-11f1-8d5a-a56af8f29de8.jpg.webp?w=1200&ssl=1&quality=75" alt="G20峰會前席，一群華人民眾站在路邊迎接習近平。"></div><p align="center"><em>G20峰會前席，一群華人民眾站在路邊迎接習近平。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5425/live/63aaf7f0-f633-11f1-a11e-7d1d67700488.jpg.webp?w=1200&ssl=1&quality=75" alt="小張身穿白色上衣站在戶外，肩上揹着一個黑色袋子。"></div><p align="center"><em>小張身穿白色上衣站在戶外，肩上揹着一個黑色袋子。</em></p>
 
 如今，當民主黨將於明年1月掌控美國政府立法部門時，這些科技公司預計將面臨嚴格審查。
 
@@ -1852,6 +1872,10 @@ G20峰會：特朗普如何將邁阿密變成全球政治中心
 
 不過，巴爾姆說：「一項太空服務中斷，可能會對地面上多個不同領域造成連鎖影響。」
 
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4673/live/45254780-f788-11f1-8d5a-a56af8f29de8.jpg.webp?w=1200&ssl=1&quality=75" alt="G20峰會前席，一群華人民眾站在路邊迎接習近平。"></div><p align="center"><em>G20峰會前席，一群華人民眾站在路邊迎接習近平。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5425/live/63aaf7f0-f633-11f1-a11e-7d1d67700488.jpg.webp?w=1200&ssl=1&quality=75" alt="小張身穿白色上衣站在戶外，肩上揹着一個黑色袋子。"></div><p align="center"><em>小張身穿白色上衣站在戶外，肩上揹着一個黑色袋子。</em></p>
+
 巴爾姆向BBC表示，在1998年，「銀河四號（Galaxy IV）衛星的機載控制系統發生故障，導致美國約80%至90%的傳呼機無法運作，數百萬人受到影響，包括醫生和緊急聯絡人員。」
 
 「事故亦中斷了電台和電視訊號傳輸，並影響依賴電子通訊的企業。」
@@ -1970,6 +1994,10 @@ G20峰會：特朗普如何將邁阿密變成全球政治中心
 
 今年9月，美國首次公開承認曾測試太空武器。美國空軍部長（Secretary of the Air Force）特洛伊·梅因克（Troy Meink）當時表示，這種「軌道武器」（on-orbit weapon）是保護美軍部隊免受敵對行動威脅所必需的。
 
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4673/live/45254780-f788-11f1-8d5a-a56af8f29de8.jpg.webp?w=1200&ssl=1&quality=75" alt="G20峰會前席，一群華人民眾站在路邊迎接習近平。"></div><p align="center"><em>G20峰會前席，一群華人民眾站在路邊迎接習近平。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5425/live/63aaf7f0-f633-11f1-a11e-7d1d67700488.jpg.webp?w=1200&ssl=1&quality=75" alt="小張身穿白色上衣站在戶外，肩上揹着一個黑色袋子。"></div><p align="center"><em>小張身穿白色上衣站在戶外，肩上揹着一個黑色袋子。</em></p>
+
 中國當時回應稱，應警惕在太空展開「軍備競賽」。
 
 特朗普政府表示，太空能力以及攔截飛彈，都是其規劃中的「金穹」（Golden Dome）防禦系統的重要組成部分，旨在保護美國免受空中威脅。
@@ -2011,6 +2039,10 @@ G20峰會：特朗普如何將邁阿密變成全球政治中心
 要限制未來升溫幅度並避免氣候變化最嚴重的後果，減少碳排放至關重要。然而，在減排的同時壓低能源價格，正被證明是一項艱鉅任務，而且不僅是英國面對這個問題。
 
 本週，各國領袖在土耳其安塔利亞（Antalya）出席聯合國氣候峰會COP31之際，全球各地都在面對同樣的矛盾。
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4673/live/45254780-f788-11f1-8d5a-a56af8f29de8.jpg.webp?w=1200&ssl=1&quality=75" alt="G20峰會前席，一群華人民眾站在路邊迎接習近平。"></div><p align="center"><em>G20峰會前席，一群華人民眾站在路邊迎接習近平。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5425/live/63aaf7f0-f633-11f1-a11e-7d1d67700488.jpg.webp?w=1200&ssl=1&quality=75" alt="小張身穿白色上衣站在戶外，肩上揹着一個黑色袋子。"></div><p align="center"><em>小張身穿白色上衣站在戶外，肩上揹着一個黑色袋子。</em></p>
 
 能源和氣候政策已成為兩大能源超級大國競爭的前線，而其他國家則夾在其中。
 
@@ -2189,6 +2221,10 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 然而，他們走進的是一個灰色地帶：有些中介聲稱可以利用人脈關係，幫求職者進入國有企業（國企），並以此收取費用。事實上，如果中介確向國企支付費用以換取職位，這屬於違法行為。但對家長來說，這類服務看起來就像是花錢託人打通門路。小曬也以為自己找到了一條「捷徑」。在中國競爭激烈的就業市場中，求助人脈、花錢打通門路，是不少求職者和家庭會考慮的途徑。
 
 中國就業市場低迷，求職競爭異常激烈。有些招募中介聲稱可以利用人脈關係，並幫求職者打通就業門路。對家長來說，這看起來就像是花錢託人辦事。小曬也以為自己找到了一條「捷徑」。
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4673/live/45254780-f788-11f1-8d5a-a56af8f29de8.jpg.webp?w=1200&ssl=1&quality=75" alt="G20峰會前席，一群華人民眾站在路邊迎接習近平。"></div><p align="center"><em>G20峰會前席，一群華人民眾站在路邊迎接習近平。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5425/live/63aaf7f0-f633-11f1-a11e-7d1d67700488.jpg.webp?w=1200&ssl=1&quality=75" alt="小張身穿白色上衣站在戶外，肩上揹着一個黑色袋子。"></div><p align="center"><em>小張身穿白色上衣站在戶外，肩上揹着一個黑色袋子。</em></p>
 
 經過一年的調查，BBC發現，小曬的經歷並非個別例子。數千名畢業生在類似的招募過程中蒙受了上億元的損失。
 
@@ -2384,6 +2420,10 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 
 穆迪評級副總裁李秀軍、高級副總裁阿努什卡·沙阿（Anushka Shah）向BBC中文表示，北京在2026年水平之上加大財政擴張的意願較為有限，而化解地方政府債務風險、確保融資平台按時退出並優化完善相關金融支持政策的決心依然不變。隨著通過債務置換化解地方政府債務的工作接近完成，更多資源有望投向投資、民營經濟以及社會保障等重點領域。
 
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4673/live/45254780-f788-11f1-8d5a-a56af8f29de8.jpg.webp?w=1200&ssl=1&quality=75" alt="G20峰會前席，一群華人民眾站在路邊迎接習近平。"></div><p align="center"><em>G20峰會前席，一群華人民眾站在路邊迎接習近平。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5425/live/63aaf7f0-f633-11f1-a11e-7d1d67700488.jpg.webp?w=1200&ssl=1&quality=75" alt="小張身穿白色上衣站在戶外，肩上揹着一個黑色袋子。"></div><p align="center"><em>小張身穿白色上衣站在戶外，肩上揹着一個黑色袋子。</em></p>
+
 人工智能正日益成為一個跨領域政策議題，同時牽動產業競爭力、就業和安全治理三條線。AI在今年通稿中三度出現：「人工智能+」行動、AI對就業的影響，以及AI治理和風險防範處置體系。相比之下，2025年通稿出現過兩次，2024年一次。
 
 通稿還提出「做好超強厄爾尼諾（El Niño；聖嬰現象）應對」和「做好農資保供穩價」，顯示北京對氣候和供給風險的關注正在上升。
@@ -2469,6 +2509,10 @@ Muse是一款人工智能代理，根據官網簡介，用戶可為Muse設定目
 Muse今年9月在美國率先推出，隨後10月底在英國推出，歐盟27國在12月7日開放使用。
 
 台灣和香港在12月10日開放使用。而中國大陸、澳門仍未開放使用。
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4673/live/45254780-f788-11f1-8d5a-a56af8f29de8.jpg.webp?w=1200&ssl=1&quality=75" alt="G20峰會前席，一群華人民眾站在路邊迎接習近平。"></div><p align="center"><em>G20峰會前席，一群華人民眾站在路邊迎接習近平。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5425/live/63aaf7f0-f633-11f1-a11e-7d1d67700488.jpg.webp?w=1200&ssl=1&quality=75" alt="小張身穿白色上衣站在戶外，肩上揹着一個黑色袋子。"></div><p align="center"><em>小張身穿白色上衣站在戶外，肩上揹着一個黑色袋子。</em></p>
 
 香港資訊科技商會榮譽會長方保僑向BBC中文表示，人工智能代理可以理解為「一位能夠代辦事情的數碼助手」，它與一般聊天機械人不同，不只回答問題或提供建議，更能在取得用戶同意後理解目標、拆解步驟、調用不同工具，並代為完成任務。
 
@@ -2572,6 +2616,10 @@ Muse並非首款人工智能代理，去年11月俗稱「龍蝦」的人工智�
 
 這條評論快速吸引使用簡體中文用戶的質詢。有人說，「你不是關心他，你只是被罵怕了」。谷愛凌則直接在評論區回覆這一條稱：「希望你也能進步」。
 
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4673/live/45254780-f788-11f1-8d5a-a56af8f29de8.jpg.webp?w=1200&ssl=1&quality=75" alt="G20峰會前席，一群華人民眾站在路邊迎接習近平。"></div><p align="center"><em>G20峰會前席，一群華人民眾站在路邊迎接習近平。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5425/live/63aaf7f0-f633-11f1-a11e-7d1d67700488.jpg.webp?w=1200&ssl=1&quality=75" alt="小張身穿白色上衣站在戶外，肩上揹着一個黑色袋子。"></div><p align="center"><em>小張身穿白色上衣站在戶外，肩上揹着一個黑色袋子。</em></p>
+
 這條來自谷愛凌本人的回應迅速引發新一輪批評，不少網民認為，她將矛頭指向要求發聲的人，而非施暴者。
 
 在小紅書上，從12月9日晚至發稿，不少博主發佈文字、或影片，逐字分析谷愛凌的回應，認為這不妥。其中不少影片和貼文收穫數萬點贊。
@@ -2629,6 +2677,10 @@ Muse並非首款人工智能代理，去年11月俗稱「龍蝦」的人工智�
 「現在距離二十一大還有大約一年，不清楚上海下一任市委書記是否已經選定。」史宗瀚推測，要麼加快遴選，要麼張國清將一直身兼兩職，直到黨代會召開。
 
 前美國中情局（CIA）中國分析師、中國戰略集團（China Strategies Group）創辦人克里斯托弗·約翰遜（Christopher K. Johnson）也注意到張國清的履歷。他在近期一場Sinocism舉辦的線上活動中指出：「張國清去過很多地方『收拾殘局』：薄熙來事件後不久到了重慶，孫政才落馬時他在那裡；後來去天津，據我所知，是在當地主要領導被撤換之後；遼寧也是如此。他在這方面有很長的經歷，這是原因之一。」
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4673/live/45254780-f788-11f1-8d5a-a56af8f29de8.jpg.webp?w=1200&ssl=1&quality=75" alt="G20峰會前席，一群華人民眾站在路邊迎接習近平。"></div><p align="center"><em>G20峰會前席，一群華人民眾站在路邊迎接習近平。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5425/live/63aaf7f0-f633-11f1-a11e-7d1d67700488.jpg.webp?w=1200&ssl=1&quality=75" alt="小張身穿白色上衣站在戶外，肩上揹着一個黑色袋子。"></div><p align="center"><em>小張身穿白色上衣站在戶外，肩上揹着一個黑色袋子。</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe7c4%2Flive%2Fb5b75f10-f39b-11f1-99b6-a35a62fa4264.jpg.webp&q=75" alt="2025年3月中國兩會期間，張國清和陳吉寧在會場交談。1年9個月後，陳吉寧落馬，張國清赴上海「收拾殘局」。"></div><p align="center"><em>2025年3月中國兩會期間，張國清和陳吉寧在會場交談。1年9個月後，陳吉寧落馬，張國清赴上海「收拾殘局」。</em></p>
 
@@ -2713,6 +2765,10 @@ Muse並非首款人工智能代理，去年11月俗稱「龍蝦」的人工智�
 8月中旬，他到寧夏夜市拜票，有支持者自製以「洋流」為名的應援海報，這後來被轉化成競選主軸，支持者則以「小水滴」自稱。
 
 在激烈的台北選戰中，沈伯洋最終以66萬票、45.69%得票率，敗給蔣萬安的78萬票、53.72%得票率。不過，這已是民進黨自1998年陳水扁競逐連任失利以來，在台北市長選舉中的最佳成績。
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4673/live/45254780-f788-11f1-8d5a-a56af8f29de8.jpg.webp?w=1200&ssl=1&quality=75" alt="G20峰會前席，一群華人民眾站在路邊迎接習近平。"></div><p align="center"><em>G20峰會前席，一群華人民眾站在路邊迎接習近平。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5425/live/63aaf7f0-f633-11f1-a11e-7d1d67700488.jpg.webp?w=1200&ssl=1&quality=75" alt="小張身穿白色上衣站在戶外，肩上揹着一個黑色袋子。"></div><p align="center"><em>小張身穿白色上衣站在戶外，肩上揹着一個黑色袋子。</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pqhx4z.jpg.webp&q=75" alt="音頻加註文字， 觀看：台灣「九合一」選後民情與分析：藍綠陣營如何盤點得失？"></div><p align="center"><em>音頻加註文字， 觀看：台灣「九合一」選後民情與分析：藍綠陣營如何盤點得失？</em></p>
 
@@ -2880,6 +2936,10 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 「非洲年輕人正在全球尋找機會，而中國顯然已成為他們優先考慮的目的地之一。」
 
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4673/live/45254780-f788-11f1-8d5a-a56af8f29de8.jpg.webp?w=1200&ssl=1&quality=75" alt="G20峰會前席，一群華人民眾站在路邊迎接習近平。"></div><p align="center"><em>G20峰會前席，一群華人民眾站在路邊迎接習近平。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5425/live/63aaf7f0-f633-11f1-a11e-7d1d67700488.jpg.webp?w=1200&ssl=1&quality=75" alt="小張身穿白色上衣站在戶外，肩上揹着一個黑色袋子。"></div><p align="center"><em>小張身穿白色上衣站在戶外，肩上揹着一個黑色袋子。</em></p>
+
 伊奇科維茨補充說：「對於希望與非洲建立長期關係的國家而言，能否在競爭中贏得這一代人的信任，成為他們實現抱負的地方，至關重要。」
 
 作為加強與非洲關係的一環，北京投入大量資源，推動教育交流和職業培訓，並為非洲學生提供獎學金。
@@ -2973,6 +3033,10 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 微短劇是專為手機觀看而製作、篇幅短小、節奏明快的肥皂劇式作品，近年在中國各地迅速走紅。據估計，中國有超過8.5億人觀看這類內容。
 
 中國政府一直支持微短劇產業的發展，視之為一個具有發展潛力的新興文化產業。但隨著這個產業迅速擴張，影響力日益增大，當局也越來越感到不安。
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4673/live/45254780-f788-11f1-8d5a-a56af8f29de8.jpg.webp?w=1200&ssl=1&quality=75" alt="G20峰會前席，一群華人民眾站在路邊迎接習近平。"></div><p align="center"><em>G20峰會前席，一群華人民眾站在路邊迎接習近平。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5425/live/63aaf7f0-f633-11f1-a11e-7d1d67700488.jpg.webp?w=1200&ssl=1&quality=75" alt="小張身穿白色上衣站在戶外，肩上揹着一個黑色袋子。"></div><p align="center"><em>小張身穿白色上衣站在戶外，肩上揹着一個黑色袋子。</em></p>
 
 就在新規公布前幾個小時，中國官方媒體刊登了中國國家主席習近平有關互聯網治理的文章。
 
@@ -3069,6 +3133,10 @@ BBC在熱門短劇應用程式「紅果短劇」上簡單搜尋後發現，本�
 唐斯表示，這些煉油廠的利潤率微薄，採購策略非常靈活，總是在尋找價格最優惠的石油。
 
 路透社報道，2026年初，伊朗石油的售價一度較作為市場基準的布倫特原油每桶低10至11美元。
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4673/live/45254780-f788-11f1-8d5a-a56af8f29de8.jpg.webp?w=1200&ssl=1&quality=75" alt="G20峰會前席，一群華人民眾站在路邊迎接習近平。"></div><p align="center"><em>G20峰會前席，一群華人民眾站在路邊迎接習近平。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5425/live/63aaf7f0-f633-11f1-a11e-7d1d67700488.jpg.webp?w=1200&ssl=1&quality=75" alt="小張身穿白色上衣站在戶外，肩上揹着一個黑色袋子。"></div><p align="center"><em>小張身穿白色上衣站在戶外，肩上揹着一個黑色袋子。</em></p>
 
 然而，這些貿易活動大多沒有反映在中國官方的海關數據中。根據船舶追蹤數據，伊朗石油經常在馬來西亞附近海域由一艘油輪轉運至另一艘油輪，抵達中國時則申報原產地為馬來西亞或印度尼西亞。
 
@@ -3204,6 +3272,10 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 「很多人這輩子從來沒去過餐廳，」一名2017年逃離朝鮮的女性告訴BBC。
 
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4673/live/45254780-f788-11f1-8d5a-a56af8f29de8.jpg.webp?w=1200&ssl=1&quality=75" alt="G20峰會前席，一群華人民眾站在路邊迎接習近平。"></div><p align="center"><em>G20峰會前席，一群華人民眾站在路邊迎接習近平。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5425/live/63aaf7f0-f633-11f1-a11e-7d1d67700488.jpg.webp?w=1200&ssl=1&quality=75" alt="小張身穿白色上衣站在戶外，肩上揹着一個黑色袋子。"></div><p align="center"><em>小張身穿白色上衣站在戶外，肩上揹着一個黑色袋子。</em></p>
+
 「外出吃一餐的費用，幾乎等於全家一個月的米錢。這是一大筆錢，」這名要求匿名的女性說。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2e34%2Flive%2Fdbd17e40-e4b1-11f1-a1dc-9f4190df3aa7.jpg.webp&q=75" alt="餐廳燈光明亮，磚牆環繞，桌上擺放著烤肉架，食客們圍坐在餐桌旁。幾位大人和小孩坐在一起，有些人手裡拿著小小的朝鮮國旗。身著黑白制服的服務生端著餐盤穿梭在餐桌之間。"></div><p align="center"><em>餐廳燈光明亮，磚牆環繞，桌上擺放著烤肉架，食客們圍坐在餐桌旁。幾位大人和小孩坐在一起，有些人手裡拿著小小的朝鮮國旗。身著黑白制服的服務生端著餐盤穿梭在餐桌之間。</em></p>
@@ -3330,6 +3402,10 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 來自利物浦的內容創作者惠特尼·安斯科（Whitney Ainscough）最近在網上發文，表示過去三年一直向家人收取聖誕大餐費用，每名成人25英鎊、每名兒童15英鎊，引發討論。
 
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4673/live/45254780-f788-11f1-8d5a-a56af8f29de8.jpg.webp?w=1200&ssl=1&quality=75" alt="G20峰會前席，一群華人民眾站在路邊迎接習近平。"></div><p align="center"><em>G20峰會前席，一群華人民眾站在路邊迎接習近平。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5425/live/63aaf7f0-f633-11f1-a11e-7d1d67700488.jpg.webp?w=1200&ssl=1&quality=75" alt="小張身穿白色上衣站在戶外，肩上揹着一個黑色袋子。"></div><p align="center"><em>小張身穿白色上衣站在戶外，肩上揹着一個黑色袋子。</em></p>
+
 這名33歲女子表示，收取的費用不僅涵蓋食物開支，還包括準備餐點所使用的電費。
 
 她向BBC表示：「沒有人投訴。我喜歡招待客人。他們都收到了邀請。如果他們願意付錢，那又有甚麼問題？」
@@ -3389,6 +3465,10 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 圖像加註文字， 作為實驗的一部分，我使用了一種非侵入式的醫療級腦部刺激裝置。
 
 我的一些朋友過度執着於睡眠和運動的數據評分，甚至為了維持良好數據而不去酒吧。
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4673/live/45254780-f788-11f1-8d5a-a56af8f29de8.jpg.webp?w=1200&ssl=1&quality=75" alt="G20峰會前席，一群華人民眾站在路邊迎接習近平。"></div><p align="center"><em>G20峰會前席，一群華人民眾站在路邊迎接習近平。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5425/live/63aaf7f0-f633-11f1-a11e-7d1d67700488.jpg.webp?w=1200&ssl=1&quality=75" alt="小張身穿白色上衣站在戶外，肩上揹着一個黑色袋子。"></div><p align="center"><em>小張身穿白色上衣站在戶外，肩上揹着一個黑色袋子。</em></p>
 
 那麼，真的可以透過「生物駭客」技術讓自己「變年輕」嗎？我為自己訂下目標：在10星期內年輕10歲。
 
@@ -3548,6 +3628,10 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 吃甚麼也很重要。他說，酒精是一種毒素，會在體內引發發炎反應，而高脂肪、高糖分的加工食品同樣如此。
 
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4673/live/45254780-f788-11f1-8d5a-a56af8f29de8.jpg.webp?w=1200&ssl=1&quality=75" alt="G20峰會前席，一群華人民眾站在路邊迎接習近平。"></div><p align="center"><em>G20峰會前席，一群華人民眾站在路邊迎接習近平。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5425/live/63aaf7f0-f633-11f1-a11e-7d1d67700488.jpg.webp?w=1200&ssl=1&quality=75" alt="小張身穿白色上衣站在戶外，肩上揹着一個黑色袋子。"></div><p align="center"><em>小張身穿白色上衣站在戶外，肩上揹着一個黑色袋子。</em></p>
+
 他說：「兩者疊加後會形成雙重打擊，引發更強烈的發炎反應，可能使腦霧、噁心和腸胃不適等症狀變得更嚴重。」
 
 斯科利表示，外出飲酒前較理想的餐點選擇是全麥意大利麵（意粉）。由於其纖維含量高、消化速度較慢，因此能減緩酒精的吸收。
@@ -3623,6 +3707,10 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 已有強力的證據顯示，重新定義人生事件可以有效地影響結果，就像我在我的作品《期望效應》（The Expectation Effect）一書中也探討過這一點。
 
 不妨參考有關探討人類對壓力態度的研究，「如果你將焦慮重新詮釋為興奮，你的表現會更好，你也會感到比較良好，」密西根大學研究員、即將就任耶魯大學心理學助理教授的米凱拉·羅德里格斯（Micaela Rodriguez）表示。
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4673/live/45254780-f788-11f1-8d5a-a56af8f29de8.jpg.webp?w=1200&ssl=1&quality=75" alt="G20峰會前席，一群華人民眾站在路邊迎接習近平。"></div><p align="center"><em>G20峰會前席，一群華人民眾站在路邊迎接習近平。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5425/live/63aaf7f0-f633-11f1-a11e-7d1d67700488.jpg.webp?w=1200&ssl=1&quality=75" alt="小張身穿白色上衣站在戶外，肩上揹着一個黑色袋子。"></div><p align="center"><em>小張身穿白色上衣站在戶外，肩上揹着一個黑色袋子。</em></p>
 
 重新評估壓力甚至能影響我們的生理：如果我們將焦慮視為一種能量的徵兆，在經歷壓力事件後，心臟將會恢復得更快。
 
@@ -3719,6 +3807,10 @@ BBC運用可公開獲取的技術，成功繞過了旨在防止 AI 散佈有害�
 英國政府向BBC表示，英國針對爆裂物設有嚴格法規，並期望所有網路平台採取強力措施，防止其係統遭濫用以進行非法活動。
 
 英國首相貝安德（Andy Burnham）上週警告 ，AI 正處於一個可能造成「重大危害」的「臨界點」。他表示，當英國明年接任二十國集團（G20）輪值主席國時，將推動各國領袖針對新的安全防護措施達成共識。
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4673/live/45254780-f788-11f1-8d5a-a56af8f29de8.jpg.webp?w=1200&ssl=1&quality=75" alt="G20峰會前席，一群華人民眾站在路邊迎接習近平。"></div><p align="center"><em>G20峰會前席，一群華人民眾站在路邊迎接習近平。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5425/live/63aaf7f0-f633-11f1-a11e-7d1d67700488.jpg.webp?w=1200&ssl=1&quality=75" alt="小張身穿白色上衣站在戶外，肩上揹着一個黑色袋子。"></div><p align="center"><em>小張身穿白色上衣站在戶外，肩上揹着一個黑色袋子。</em></p>
 
 首相指出，英國就業與退休金部（Department for Work and Pensions） 近期遭受的網路攻擊 ，極可能是利用 AI 工具所發動。因此，他希望能針對全球性的 AI 指導原則展開「新一輪的對話」。
 

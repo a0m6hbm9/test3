@@ -1,165 +1,3 @@
-### 階梯式育兒增補津貼明年元旦起申請
-
-*2026-12-15 11:00｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F27a76951de144604e97ca9346b8f798f.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1c95e894f5871840891daaed609dd433.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F4a4a5d34f4997f91a205c49dd0f4d89c.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F4d01ce46ab7e6d1e8db56307b8e8e7a4.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff90e5c98c97c31e5c691f1cf64de3f93.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F64555e0b231155428208999dfd3c1666.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F7e42832568ce05541378f4b9597dde00.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F05447443f5042ca7295d9e9ec39cca8d.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff5fdc56fae51285c6b433f4f51d58b4d.jpg&q=75"></div>
-
-(澳門電台消息) 行政會完成討論《階梯式育兒增補津貼計劃》行政法規草案，將於明年(2027年) 1月1日起生效，引入按子女排序發放的增補津貼，鼓勵生育多孩的意願。
-
-受益對象須為育兒津貼受益人且屬在父母子女中排序第 2或之後的幼兒；除 2027年出生外，2024至 2026年出生者符合條件亦可受惠。排序僅計澳門居民子女，亦包括同住或受照顧繼子女，已成年的子女亦計入排序。連同原有津貼，排序第 2的合資格幼兒每年增補 9,000元，即共 2.7萬元，排序第 3或之後的幼兒每年則獲發 1.8萬元增補津貼，合計 3.6萬元。2027年出生的幼兒最多獲發 3年；2026年出生幼兒可獲發2027及2028兩個年度，2024至2025年獲發 2027一個年度。
-
-2027年度申請期為明年1月1日至2028年6月30日，父母任一方可經“一戶通”合併申請並轉帳發放，翌年合資格不需另辦手續。 (李惠珊 雷翠雲)
-
-
----
-### 東民大廈行人天橋開標 將連A2橋通往漁翁街
-
-*2026-12-15 10:24｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa93978b210f4284780646192ff2431a8.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa0b53c9623ab92f1e2225b98d9d259d3.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F5919027be1f30913433f987da6385969.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1cee69dab454db94b76b36fba41ffd06.jpg&q=75"></div>
-
-(澳門電台消息) 新城 A區連接 A3地段至 B1地段綠化區行人天橋建造工程公開開標，共收到 17份標書。最長施工期為 390個工作天，預計明年(2027年) 第 2季動工。
-
-工程主要建造一條行人天橋連接 A3地段(東民大廈)至 B1地段綠化區，並連通往澳門半島漁翁街的 A2行人天橋，同時附設升降機、扶手電梯及無障礙設施，藉此優化區內步行環境，便利市民出行。
-
-公共建設局建築工程處處長許海岐受訪表示，新城 A區北區地段共規劃 4條行人天橋，目前已全部招標或施工。他又稱，為減輕施工對泰安大馬路一帶交通的影響，橋身吊裝工序一般會安排在晚間開展；天橋建成後，市民可直接由澳門半島步行往返新城 A區。 (蔡鎮涵 雷翠雲)
-
-
----
-### 習近平:G20成員發展之際應相互支持
-
-*2026-12-15 07:54｜澳廣視 TDM（澳門廣播電視）*
-
-國家主席習近平出席在美國邁阿密舉行的二十國集團領導人峰會並發表講話，指二十國集團成員都是國際和地區重要力量，應該為世界經濟謀增長，又指成員在各自發展之際，都可以相互支持。
-
-為期兩日的二十國集團領導人第二十一次峰會，美國時間當地周一於邁阿密召開。包括國家主席習近平在內，多位與會領導人乘坐專車抵達會場，期間習近平向傳媒揮手。各領導人其後一同拍大合照，習近平站在東道主美國總統特朗普右邊，土耳其總統埃爾多安則站在特朗普左邊，各領導人之後舉行峰會。峰會第一階段會議討論“增長和去監管”議題，特朗普致辭時首先歡迎多國領袖及觀察員出席會議，並形容坐在自己旁邊的國家主席習近平是他的好朋友，又指會與對方討論人工智能議題，美方也期待與中國在煉油廠方面展開合作。
-
-美國總統特朗普：“關於石油與煉油廠，我們期待能與中國在煉油設施方面合作。他們建了非常棒的煉油廠，我們希望能與習近平主席達成協議，將石油運往中國進行煉製。
-
-特朗普還提到伊朗問題，表示希望能達成協議，結束美伊及俄烏戰事，亦再次重申伊朗不能擁有核武。特朗普又指，希望峰會探討各項議題，包括貿易、戰爭與和平。
-
-其後習近平亦在會上發表重要講話，指出二十國集團應發揮著世界經濟穩定器、國際合作催化器的重要作用，為世界經濟謀增長，並提出三點意見，包括築牢穩健強韌的全球增長基礎，在相互尊重經濟政策主權的基礎上，繼續加強財政、貨幣、監管現代化等政策協調，以及要營造開放包容的全球增長環境，支持多邊貿易體制，加強互聯互通。
-
-國家主席習近平：“保護主義保護不出新產業、新就業，也保護不出競爭力。貿易暢通對全球經濟“肌體”健康至關重要。處理貿易不平衡的正確辦法，不是人為限制貿易往來，而是擴大合作，推動貿易向上平衡。”
-
-習近平又指出，要拓展合作共贏的全球增長路徑，認為二十國集團成員各自發展之際，都可以相互支持和共同成就。
-
-國家主席習近平：“中國致力於實現中華民族偉大復興，特朗普總統致力於“讓美國再次偉大”二十國集團其他成員也有各自的發展藍圖，這些都可以相互對接，並行不悖、共同成就。”
-
-習近平又強調當前中國經濟向新、向優、向好發展，正為世界提供更多投資機遇、市場機遇、合作機遇，相信中國將長期成為各國可靠的合作夥伴，持續為世界發展繁榮作出積極貢獻。
-
-
----
-### 明起多雲有雨 週末天氣寒冷
-
-*2026-12-15 07:45｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F866932954afb429d89e5620718719022.jpg&q=75"></div>
-
-(澳門電台消息) 本澳正受東北季風影響，今日 (15日) 氣溫介乎 15至 21°C。天氣預報顯示，明日起多雲有雨，週末天氣寒冷，最低溫跌至 10°C。
-
-氣象局預測本週中後期雲量增多，間中有雨，早晚清涼。展望冷鋒將於週末抵達，屆時雨勢較為頻密，氣溫顯著下降；下週初受冬季季風影響，天氣寒冷，風勢頗大及天色好轉。 (何嘉敏 梁舒婷)
-
-
----
-### 習近平倡擴大互利合作處理貿易不平衡
-
-*2026-12-15 06:19｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff18c51c196bd4d43a5d549b43b1a6c61.jpg&q=75"></div>
-
-(澳門電台消息) 國家主席習近平在美國邁阿密出席 20國集團 (G20) 領導人峰會，並發表重要講話，指出世界經濟面臨諸多挑戰，G20成員應展現應有擔當，為世界經濟謀增長，為全球治理謀動力，為各國人民謀福祉。
-
-峰會首階段會議涉及“增長和去監管”議題。習近平提出，要築牢穩健強韌的全球增長基礎，繼續加強財政、貨幣、監管現代化等政策協調；營造開放包容的全球增長環境，促進貿易和投資自由化便利化。他稱，處理貿易不平衡的正確辦法不是人為限制貿易往來，而是擴大互利合作，推動貿易向上平衡、向優發展，又提出要拓展合作共贏的全球增長路徑，避免經濟問題政治化和泛安全化。
-
-習近平強調，中國為世界提供愈來愈多投資、市場及合作機遇，將長期成為各國可靠的合作夥伴，持續為世界發展繁榮作出積極貢獻。 (梁舒婷 何嘉敏)
-
-
----
-### 《澳門講場特派員》2026年12月14日
-
-*2026-12-14 14:36｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F95c71bfb93f333d58f144f04458a8556.png&q=75"></div>
-
-係瞓唔好定情緒警號？打破標籤快求助！
-
-(澳門電台消息) 有《澳門講場》聽眾反映受失眠困擾，但又唔敢睇醫生。政府話明年會喺衛生中心設立失眠門診，到底係睇啲咩？咩人先可以預約？等醫生同大家解答下！
-
-請點擊連結收看： https://www.tdm.com.mo/zh-hant/news-detail/3342?isvideo=shortvideo&lang=zh-hant&shortvideo=1&category=27
-
-《澳門講場特派員》是由澳廣視中文電台新聞及資訊節目科製作的網上短視頻或圖文的節目。我們的特派員會跟進了解《澳門講場》聽眾反映的問題，採訪真情實況。歡迎大家透過澳廣視網站電台節目《澳門講場》網上重溫、澳廣視Facebook專頁、TDM 微信公眾號，以及訂閱TDM YouTube頻道收看短視頻節目。
-
-
----
-### 金管局出席ASEL會員大會分享澳門創新經驗
-
-*2026-12-15 10:45｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fbf3e1afd3de80bd7f124e4603c5730aa.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F2d0329647350dc01376a6ce1aeb7cf06.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa9b11518d7d9881cf7d65b5dcffe620c.jpg&q=75"></div>
-
-(澳門電台消息)金融管理局赴聖多美和普林西比出席葡語國家/地區保險監管專員協會(ASEL)第 23屆會員大會及第 30屆年會，與各葡語國家保險監管機構代表深入交流監管實務，進一步深化中葡金融監管合作。
-
-在ASEL第 30屆年會期間，當局介紹了去年(2025年)本澳保險業的最新情況以及完善保險監管制度及推動市場穩健發展方面的最新進程，並在專題討論中分享以“一戶通”應對強制車險挑戰的實踐經驗。當局稱，會上亦公佈了《葡語國家醫療保險研究報告》，剖析各葡語國家及地區醫療保險市場的現況與發展趨勢，並提出具體建議，為與會方提供具價值的政策參考。
-
-當局表示，將繼續發揮澳門作為中國與葡語國家“精準聯繫人”及“中葡金融服務平台”的獨特優勢，持續深化在保險科技、數碼監管、防範欺詐及人才培訓等領域的交流合作，共同推動葡語國家/地區保險市場的高質量與穩健發展。(陳依琳 葉永貞)
-
-
----
-### 教育基金多項獎助學金申請結果名單公布
-
-*2026-12-15 10:32｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F65f8745616ef6f215a5b39063f41087f.jpg&q=75"></div>
-
-(澳門電台消息) 教育基金 2026/2027學年“大專助學金資助計劃” 的獎學金、指定學科助學金、赴葡升學助學金，以及“資助於頂尖學府就讀獎學金計劃”的申請結果名單公布。
-
-獲甄選者須於明年 (2027年) 1月 12日或之前遞交確認領受獎助學金文件，已遞交確認文件且符合條件申請人的獎助學金分批於明年 (2027年) 3月起發放。(譚偉浩 李芬艷)
-
-
----
-### 普京G20發言否認侵烏 願和平解決衝突
-
-*2026-12-15 10:14｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff0e2e715b33fca1f265fa4e6a4c98338.jpg&q=75"></div>
-
-(澳門電台消息) 俄羅斯總統普京以視像方式在 20國集團(G20)峰會發言，表明願與烏克蘭、美國及歐洲合作，推動和平解決俄烏衝突，但烏方須先確認領導層的合法性，才可達成和約。
-
-普京在講話中否認俄軍入侵烏克蘭，強調出兵符合國際法，旨在維護頓巴斯人民自決權。他感謝美國總統特朗普為推動和平作出重大貢獻，並批評西方對俄制裁導致歐洲去工業化及通脹，而俄方從未拒絕向別國供應能源。普京並警告人工智能軍事應用須受嚴格管控。
-
-英國首相貝安德、意大利總理梅洛尼、歐盟委員會主席馮德萊恩等與會歐洲領袖不滿普京的發言，促請俄方立即停火。東道主特朗普受訪時則強調，結束戰事須雙方配合。
-
-另一方面，俄烏同意在平安夜及聖誕節、除夕及元旦，以及東正教聖誕節停火共 3次，每次持續 2天。 (何嘉敏 梁舒婷)
-
-
----
 ### 吳惠嫻：推引導基金運作 為企業青年創機遇
 
 *2026-12-15 10:06｜澳廣視 TDM（澳門廣播電視）*
@@ -200,13 +38,241 @@
 
 
 ---
+### 階梯式育兒增補津貼明年元旦起申請
+
+*2026-12-15 11:00｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/27a76951de144604e97ca9346b8f798f.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/1c95e894f5871840891daaed609dd433.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/4a4a5d34f4997f91a205c49dd0f4d89c.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/4d01ce46ab7e6d1e8db56307b8e8e7a4.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f90e5c98c97c31e5c691f1cf64de3f93.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/64555e0b231155428208999dfd3c1666.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/7e42832568ce05541378f4b9597dde00.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/05447443f5042ca7295d9e9ec39cca8d.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f5fdc56fae51285c6b433f4f51d58b4d.jpg?w=800&ssl=1&quality=75"></div>
+
+(澳門電台消息) 行政會完成討論《階梯式育兒增補津貼計劃》行政法規草案，將於明年(2027年) 1月1日起生效，引入按子女排序發放的增補津貼，鼓勵生育多孩的意願。
+
+受益對象須為育兒津貼受益人且屬在父母子女中排序第 2或之後的幼兒；除 2027年出生外，2024至 2026年出生者符合條件亦可受惠。排序僅計澳門居民子女，亦包括同住或受照顧繼子女，已成年的子女亦計入排序。連同原有津貼，排序第 2的合資格幼兒每年增補 9,000元，即共 2.7萬元，排序第 3或之後的幼兒每年則獲發 1.8萬元增補津貼，合計 3.6萬元。2027年出生的幼兒最多獲發 3年；2026年出生幼兒可獲發2027及2028兩個年度，2024至2025年獲發 2027一個年度。
+
+2027年度申請期為明年1月1日至2028年6月30日，父母任一方可經“一戶通”合併申請並轉帳發放，翌年合資格不需另辦手續。 (李惠珊 雷翠雲)
+
+
+---
+### 沙梨頭南街停車場明日啟用
+
+*2026-12-15 11:24｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/721e0128228a1dcb5306974d6cc4b648.jpg?w=800&ssl=1&quality=75"></div>
+
+(澳門電台消息) 沙梨頭南街公共停車場明日(16日)上午 10時啟用，提供 35個電單車泊位。
+
+沙梨頭南街停車場由現有泊車區重整而成，出入口均設於沙梨頭南街，採用電子收費模式，並實施“首15分鐘免費”及“半小時收費”，每半小時或不足半小時收費為日間 1元、夜間 0.5元。 (梁舒婷 葉永貞)
+
+
+---
+### 習近平:G20成員發展之際應相互支持
+
+*2026-12-15 07:54｜澳廣視 TDM（澳門廣播電視）*
+
+國家主席習近平出席在美國邁阿密舉行的二十國集團領導人峰會並發表講話，指二十國集團成員都是國際和地區重要力量，應該為世界經濟謀增長，又指成員在各自發展之際，都可以相互支持。
+
+為期兩日的二十國集團領導人第二十一次峰會，美國時間當地周一於邁阿密召開。包括國家主席習近平在內，多位與會領導人乘坐專車抵達會場，期間習近平向傳媒揮手。各領導人其後一同拍大合照，習近平站在東道主美國總統特朗普右邊，土耳其總統埃爾多安則站在特朗普左邊，各領導人之後舉行峰會。峰會第一階段會議討論“增長和去監管”議題，特朗普致辭時首先歡迎多國領袖及觀察員出席會議，並形容坐在自己旁邊的國家主席習近平是他的好朋友，又指會與對方討論人工智能議題，美方也期待與中國在煉油廠方面展開合作。
+
+美國總統特朗普：“關於石油與煉油廠，我們期待能與中國在煉油設施方面合作。他們建了非常棒的煉油廠，我們希望能與習近平主席達成協議，將石油運往中國進行煉製。
+
+特朗普還提到伊朗問題，表示希望能達成協議，結束美伊及俄烏戰事，亦再次重申伊朗不能擁有核武。特朗普又指，希望峰會探討各項議題，包括貿易、戰爭與和平。
+
+其後習近平亦在會上發表重要講話，指出二十國集團應發揮著世界經濟穩定器、國際合作催化器的重要作用，為世界經濟謀增長，並提出三點意見，包括築牢穩健強韌的全球增長基礎，在相互尊重經濟政策主權的基礎上，繼續加強財政、貨幣、監管現代化等政策協調，以及要營造開放包容的全球增長環境，支持多邊貿易體制，加強互聯互通。
+
+國家主席習近平：“保護主義保護不出新產業、新就業，也保護不出競爭力。貿易暢通對全球經濟“肌體”健康至關重要。處理貿易不平衡的正確辦法，不是人為限制貿易往來，而是擴大合作，推動貿易向上平衡。”
+
+習近平又指出，要拓展合作共贏的全球增長路徑，認為二十國集團成員各自發展之際，都可以相互支持和共同成就。
+
+國家主席習近平：“中國致力於實現中華民族偉大復興，特朗普總統致力於“讓美國再次偉大”二十國集團其他成員也有各自的發展藍圖，這些都可以相互對接，並行不悖、共同成就。”
+
+習近平又強調當前中國經濟向新、向優、向好發展，正為世界提供更多投資機遇、市場機遇、合作機遇，相信中國將長期成為各國可靠的合作夥伴，持續為世界發展繁榮作出積極貢獻。
+
+
+---
+### 明起多雲有雨 週末天氣寒冷
+
+*2026-12-15 07:45｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/866932954afb429d89e5620718719022.jpg?w=800&ssl=1&quality=75"></div>
+
+(澳門電台消息) 本澳正受東北季風影響，今日 (15日) 氣溫介乎 15至 21°C。天氣預報顯示，明日起多雲有雨，週末天氣寒冷，最低溫跌至 10°C。
+
+氣象局預測本週中後期雲量增多，間中有雨，早晚清涼。展望冷鋒將於週末抵達，屆時雨勢較為頻密，氣溫顯著下降；下週初受冬季季風影響，天氣寒冷，風勢頗大及天色好轉。 (何嘉敏 梁舒婷)
+
+
+---
+### 習近平倡擴大互利合作處理貿易不平衡
+
+*2026-12-15 06:19｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f18c51c196bd4d43a5d549b43b1a6c61.jpg?w=800&ssl=1&quality=75"></div>
+
+(澳門電台消息) 國家主席習近平在美國邁阿密出席 20國集團 (G20) 領導人峰會，並發表重要講話，指出世界經濟面臨諸多挑戰，G20成員應展現應有擔當，為世界經濟謀增長，為全球治理謀動力，為各國人民謀福祉。
+
+峰會首階段會議涉及“增長和去監管”議題。習近平提出，要築牢穩健強韌的全球增長基礎，繼續加強財政、貨幣、監管現代化等政策協調；營造開放包容的全球增長環境，促進貿易和投資自由化便利化。他稱，處理貿易不平衡的正確辦法不是人為限制貿易往來，而是擴大互利合作，推動貿易向上平衡、向優發展，又提出要拓展合作共贏的全球增長路徑，避免經濟問題政治化和泛安全化。
+
+習近平強調，中國為世界提供愈來愈多投資、市場及合作機遇，將長期成為各國可靠的合作夥伴，持續為世界發展繁榮作出積極貢獻。 (梁舒婷 何嘉敏)
+
+
+---
+### 《澳門講場特派員》2026年12月14日
+
+*2026-12-14 14:36｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/95c71bfb93f333d58f144f04458a8556.png?w=800&ssl=1&quality=75"></div>
+
+係瞓唔好定情緒警號？打破標籤快求助！
+
+(澳門電台消息) 有《澳門講場》聽眾反映受失眠困擾，但又唔敢睇醫生。政府話明年會喺衛生中心設立失眠門診，到底係睇啲咩？咩人先可以預約？等醫生同大家解答下！
+
+請點擊連結收看： https://www.tdm.com.mo/zh-hant/news-detail/3342?isvideo=shortvideo&lang=zh-hant&shortvideo=1&category=27
+
+《澳門講場特派員》是由澳廣視中文電台新聞及資訊節目科製作的網上短視頻或圖文的節目。我們的特派員會跟進了解《澳門講場》聽眾反映的問題，採訪真情實況。歡迎大家透過澳廣視網站電台節目《澳門講場》網上重溫、澳廣視Facebook專頁、TDM 微信公眾號，以及訂閱TDM YouTube頻道收看短視頻節目。
+
+
+---
+### 金正恩視察核武基地制定年度目標
+
+*2026-12-15 11:49｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/12d8202c9d3f3c992c25fde58d8d22ef.jpg?w=800&ssl=1&quality=75"></div>
+
+(澳門電台消息) 朝鮮領袖金正恩視察主要核武基地，聽取專家匯報並展開討論。他就核領域工作制定年度目標，指出增強核態勢將為維護朝鮮安全、地區乃至全球穩定作重大貢獻。
+
+朝鮮勞動黨中央第一副部長金正植透過朝中社發聲明稱，金正恩昨日 (14日) 到訪基地，全面檢驗核戰武力各組成系統、緊急戰鬥值班部隊服役情況，以及國家核武力統合管理體系。
+
+金正植表示，美日韓的敵對軍事政策涉及核因素，日益演變為嚴重威脅，迫使朝方重整自衛態勢。他又形容日本在北海道部署遠程導彈，是“主動”登記為朝方重要靶標，朝鮮需修訂核武強化路線的任務；敵方將見證朝鮮核領域的劇變。 (何嘉敏 鄭婉英)
+
+
+---
+### 美國與印越簽署貿易協議
+
+*2026-12-15 11:32｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/4d786490aff4ad96da06b19af3368e90.jpg?w=800&ssl=1&quality=75"></div>
+
+(澳門電台消息) 美國總統特朗普在 20國集團峰會期間，分別與印度及越南政府簽署貿易協議，但兩國商品進口美國的最終關稅稅率仍未確定。
+
+特朗普形容與印度達成的協議規模龐大。印方公布，雙方承諾到2030年將雙邊貿易額擴大至 5,000億美元，包括印度購買波音新型號飛機等商品，而印度 18億美元輸美農產品可享優惠關稅，藥物、汽車零件、機械設備等進入美國市場亦有更大便利。
+
+至於美國與越南的協議，特朗普在簽署儀式上稱，越南同意採購 26億美元美國農產品及數十架波音飛機。白宮指出，越南將取消大多數美國商品關稅，並移除非關稅壁壘，雙方亦同意在越南合作引入美國核反應器技術。 (梁舒婷 鄭婉英)
+
+
+---
+### 金管局出席ASEL會員大會分享澳門創新經驗
+
+*2026-12-15 10:45｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fbf3e1afd3de80bd7f124e4603c5730aa.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F2d0329647350dc01376a6ce1aeb7cf06.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa9b11518d7d9881cf7d65b5dcffe620c.jpg&q=75"></div>
+
+(澳門電台消息)金融管理局赴聖多美和普林西比出席葡語國家/地區保險監管專員協會(ASEL)第 23屆會員大會及第 30屆年會，與各葡語國家保險監管機構代表深入交流監管實務，進一步深化中葡金融監管合作。
+
+在ASEL第 30屆年會期間，當局介紹了去年(2025年)本澳保險業的最新情況以及完善保險監管制度及推動市場穩健發展方面的最新進程，並在專題討論中分享以“一戶通”應對強制車險挑戰的實踐經驗。當局稱，會上亦公佈了《葡語國家醫療保險研究報告》，剖析各葡語國家及地區醫療保險市場的現況與發展趨勢，並提出具體建議，為與會方提供具價值的政策參考。
+
+當局表示，將繼續發揮澳門作為中國與葡語國家“精準聯繫人”及“中葡金融服務平台”的獨特優勢，持續深化在保險科技、數碼監管、防範欺詐及人才培訓等領域的交流合作，共同推動葡語國家/地區保險市場的高質量與穩健發展。(陳依琳 葉永貞)
+
+
+---
+### 女子手球四強:育青 35-11 華友
+
+*2026-12-15 10:35｜澳廣視 TDM（澳門廣播電視）*
+
+全澳手球銀牌賽女子組四強，育青以35比11擊敗華友晉級，將會與青輝爭冠軍。
+
+紫衫的育青，開賽早段已主導形勢，杜佩潔強攻得手，為球隊先拔頭籌，育青在晉級之路上，基本都能以雙位數分差，擊敗對手，今場都不例外，華友零星的得分，不足以動搖育青的領先位置，快攻得手的杜佩潔今場攻入9球，半場育青領先19比8，換邊後華友陷入得分荒，育青捉緊機會將優勢擴大，曾詠琳在側翼的攻勢頻頻得手，亦有9球進帳，協助育青大勝35比11晉級，決賽再與青輝爭冠軍，藍衫的青輝，在另一場四強對傳承，上半場尾段打出一段7比0攻勢，成功確立優勢，歐陽詠霞攻入4球，協助青輝勝21比18，取得決賽席位，男子組最後一個四強席位，由深色衫的勁青奪得，在梁銘源與陳振聰，聯手攻入14球，協助勁青以31比28擊敗福建，四強會對英華。
+
+
+---
+### 教育基金多項獎助學金申請結果名單公布
+
+*2026-12-15 10:32｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/65f8745616ef6f215a5b39063f41087f.jpg?w=800&ssl=1&quality=75"></div>
+
+(澳門電台消息) 教育基金 2026/2027學年“大專助學金資助計劃” 的獎學金、指定學科助學金、赴葡升學助學金，以及“資助於頂尖學府就讀獎學金計劃”的申請結果名單公布。
+
+獲甄選者須於明年 (2027年) 1月 12日或之前遞交確認領受獎助學金文件，已遞交確認文件且符合條件申請人的獎助學金分批於明年 (2027年) 3月起發放。(譚偉浩 李芬艷)
+
+
+---
+### 東民大廈行人天橋開標 將連A2橋通往漁翁街
+
+*2026-12-15 10:24｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa93978b210f4284780646192ff2431a8.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa0b53c9623ab92f1e2225b98d9d259d3.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F5919027be1f30913433f987da6385969.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1cee69dab454db94b76b36fba41ffd06.jpg&q=75"></div>
+
+(澳門電台消息) 新城 A區連接 A3地段至 B1地段綠化區行人天橋建造工程公開開標，共收到 17份標書。最長施工期為 390個工作天，預計明年(2027年) 第 2季動工。
+
+工程主要建造一條行人天橋連接 A3地段(東民大廈)至 B1地段綠化區，並連通往澳門半島漁翁街的 A2行人天橋，同時附設升降機、扶手電梯及無障礙設施，藉此優化區內步行環境，便利市民出行。
+
+公共建設局建築工程處處長許海岐受訪表示，新城 A區北區地段共規劃 4條行人天橋，目前已全部招標或施工。他又稱，為減輕施工對泰安大馬路一帶交通的影響，橋身吊裝工序一般會安排在晚間開展；天橋建成後，市民可直接由澳門半島步行往返新城 A區。 (蔡鎮涵 雷翠雲)
+
+
+---
+### 普京G20發言否認侵烏 願和平解決衝突
+
+*2026-12-15 10:14｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f0e2e715b33fca1f265fa4e6a4c98338.jpg?w=800&ssl=1&quality=75"></div>
+
+(澳門電台消息) 俄羅斯總統普京以視像方式在 20國集團(G20)峰會發言，表明願與烏克蘭、美國及歐洲合作，推動和平解決俄烏衝突，但烏方須先確認領導層的合法性，才可達成和約。
+
+普京在講話中否認俄軍入侵烏克蘭，強調出兵符合國際法，旨在維護頓巴斯人民自決權。他感謝美國總統特朗普為推動和平作出重大貢獻，並批評西方對俄制裁導致歐洲去工業化及通脹，而俄方從未拒絕向別國供應能源。普京並警告人工智能軍事應用須受嚴格管控。
+
+英國首相貝安德、意大利總理梅洛尼、歐盟委員會主席馮德萊恩等與會歐洲領袖不滿普京的發言，促請俄方立即停火。東道主特朗普受訪時則強調，結束戰事須雙方配合。
+
+另一方面，俄烏同意在平安夜及聖誕節、除夕及元旦，以及東正教聖誕節停火共 3次，每次持續 2天。 (何嘉敏 梁舒婷)
+
+
+---
+### 灣區人工智能產業大會深圳舉行
+
+*2026-12-15 10:00｜澳廣視 TDM（澳門廣播電視）*
+
+2026粵港澳大灣區人工智能與機器人產業大會日前在深圳舉行，探討產業發展新趨勢與機遇。
+
+大會以“AI躍遷，具身明智”為主題，聚焦人工智能從數字世界走向物理世界的關鍵趨勢，開設了多場主題會議，並邀請專家作分享。
+
+科技公司董事長蘇昊：“我們的本體要在，大腦能力發展需求的指引下前進，同時，大腦能力離開了本體能力的支撐，也沒有辦法走得很遠，所以最本質要讓物理AI最後的體現，要是一種通用的跟環境的交互能力”
+
+廣東省工商聯主席陳志列：“把所有工業門類都佔全的唯一國家今天就只有中國，那麼我們就知道中國的工業應用場景最多，工業大數據也是物理AI大數據的主要組成部分，從這個角度講，未來物理AI在中國，中國看廣東”
+
+截至今年9月，廣東省人工智能產業營收近3,500億人民幣，人工智能正在加速重塑產業發展格局。
+
+
+---
 ### 習近平晤貝安德及馬克龍
 
 *2026-12-15 09:52｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa6576d6ed9886cd38aa27e5322e2f92d.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/a6576d6ed9886cd38aa27e5322e2f92d.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F55ecb2ec1b83cd15e8c61e11b22c73ec.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/55ecb2ec1b83cd15e8c61e11b22c73ec.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 國家主席習近平在邁阿密出席 20國集團峰會期間會見英國首相貝安德。
 
@@ -250,7 +316,7 @@
 
 *2026-12-15 07:46｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F8c6101f146263c61f9eedd92feba5216.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/8c6101f146263c61f9eedd92feba5216.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 中國公民梁杰財在美國紐約遇襲身亡案，涉嫌謀殺的 17歲少年加迪斯特提堂，他否認控罪，辯方並請求案件移交家事法庭審訊，遭法院駁回。
 
@@ -264,9 +330,9 @@
 
 *2026-12-15 07:23｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F76270fd47f726e78308d74dc5a46a82f.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/76270fd47f726e78308d74dc5a46a82f.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fc626928da7196d83f0fc350dfee2534e.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/c626928da7196d83f0fc350dfee2534e.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 甘肅白銀市會寧縣 5.8級地震至今造成 62人遇難，140多人受傷，其中 12人危重，災區所有道路搶通，震央全面恢復供電。當局稱至今錄得 100次餘震，大部分為 3級以下；經綜合分析，震區近幾日仍可能發生 4至 5級地震。
 
@@ -278,7 +344,7 @@
 
 *2026-12-14 23:58｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6f63f972dbdb15bb98155eef40a4865b.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/6f63f972dbdb15bb98155eef40a4865b.jpg?w=800&ssl=1&quality=70"></div>
 
 (澳門電台消息) 國家主席習近平在美國邁阿密，出席 20國集團 (G20)領導人峰會，並同 20國集團領導人集體合照。
 
@@ -362,7 +428,7 @@
 
 *2026-12-14 23:43｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F8bcec5930986a8740e06282aaaa2fb29.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/8bcec5930986a8740e06282aaaa2fb29.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 歐盟以網絡攻擊為由，制裁伊朗 3名個人和 1個實體。歐盟理事會發布公報稱，受制裁的是伊朗伊斯蘭革命衛隊電子與網絡中心下屬的“烈士卡韋赫”部隊，以及相關網絡中心負責人和部隊的 2名高級軍官。
 
@@ -400,7 +466,7 @@
 
 *2026-12-14 23:08｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F0154e4abb648e030656084c1a74116d3.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/0154e4abb648e030656084c1a74116d3.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 秘魯政府宣布全國 24個省和卡亞俄直轄區，進入為期 90天的衛生緊急狀態，應對 2026年至 2027年超強厄爾尼諾現象帶來的影響。
 
@@ -412,7 +478,7 @@
 
 *2026-12-14 22:23｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fbc804512c01ae27b816ad2370fe92395.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/bc804512c01ae27b816ad2370fe92395.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 甘肅會寧縣發生 5.8級地震，甘肅省舉行新聞發布會說明搜救和安置工作。當局表示，目前消防救援人員已完成第 2輪次排查搜救，搜救任務已基本結束，以及已妥善安置受災群眾 2,180戶、7,525人。
 
@@ -440,15 +506,15 @@
 
 *2026-12-14 21:31｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd0837c7bee2647a39874d04472bc0fd0.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/d0837c7bee2647a39874d04472bc0fd0.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe8987e8968a20f95f3453ba716e0a038.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e8987e8968a20f95f3453ba716e0a038.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe18807221823070a66fe7ab7f8ea53f3.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e18807221823070a66fe7ab7f8ea53f3.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F3e903f373cf59c072f42ab08c08b82b7.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/3e903f373cf59c072f42ab08c08b82b7.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb7cebbb4d151b254f2870d273b5d7d9d.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b7cebbb4d151b254f2870d273b5d7d9d.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 新批發市場下午舉行火警疏散演習，多個部門聯同批發市場管理公司及商戶逾 230人參與。市政署表示，演習過程順利並達預期效果。
 
@@ -462,9 +528,9 @@
 
 *2026-12-14 21:15｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6253aaee90bb0076b6b1c2aa9c77ee3a.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/6253aaee90bb0076b6b1c2aa9c77ee3a.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F963a7cbbb151bde74492f49af73cce25.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/963a7cbbb151bde74492f49af73cce25.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 第 4班“擔任處長官職資格課程”結業，共 37名學員合格完成課程，獲頒結業證書。
 
@@ -478,7 +544,7 @@
 
 *2026-12-14 21:08｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ffcfc41ac228b04aaba58b80d9b2bd908.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/fcfc41ac228b04aaba58b80d9b2bd908.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 中共中央政治局委員、國務院副總理劉國中率國務院工作組趕赴甘肅、寧夏地震災區，指導抗震救災工作。劉國中抵達當地後，前往受災最重的甘肅會寧縣老君坡鎮、寧夏西吉縣震湖鄉，到搶險處置現場、轉移群眾臨時安置點和醫院，代表黨中央、國務院慰問受災群眾、看望受傷人員。
 
@@ -490,17 +556,17 @@
 
 *2026-12-14 20:51｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6aabc428aa1d6187923e0d79f96b96b3.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/6aabc428aa1d6187923e0d79f96b96b3.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ffaf1db89ec0574ec1348171625562d01.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/faf1db89ec0574ec1348171625562d01.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F30593faf6603a447da2b6c049c001b79.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/30593faf6603a447da2b6c049c001b79.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd404de83cd231ea54ae7f786b55cb8ca.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/d404de83cd231ea54ae7f786b55cb8ca.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff34286c365cb63750b42371d53c90f8d.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f34286c365cb63750b42371d53c90f8d.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F7d7686695fda11377ba22311de77dc69.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/7d7686695fda11377ba22311de77dc69.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 澳門美術協會舉辦會員作品展，在休企展出 172位藝術家的作品，希望提供藝術交流平台，展期至明年 (2027年) 1月。
 
@@ -512,17 +578,17 @@
 
 *2026-12-14 20:37｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F824e55cc03a979e73ca633363939f065.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/824e55cc03a979e73ca633363939f065.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F0af29791b95dafa2e575562bb359fb91.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/0af29791b95dafa2e575562bb359fb91.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Feb88a520b6e06af3e75d69779ac1caa8.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/eb88a520b6e06af3e75d69779ac1caa8.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F94fbeeb6d841803500f3733ced725d77.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/94fbeeb6d841803500f3733ced725d77.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F260949df77f43cd7df138827dd04dc5c.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/260949df77f43cd7df138827dd04dc5c.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F5fa710e110ccbad3c83244519eb0b64c.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/5fa710e110ccbad3c83244519eb0b64c.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 澳門寵物犬貓經橫琴口岸進入深合區優化措施明日 (15日) 起實施。在深合區學習、就業、創業或生活的澳門居民，只須憑由市政署出具的新版“往返合作區簽注”，就能在 60天臨床檢查有效期内，多次攜帶犬貓經橫琴口岸進入深合區。
 
@@ -536,7 +602,7 @@
 
 *2026-12-14 20:30｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fbd904778094150f088db3ba8c7f979a8.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/bd904778094150f088db3ba8c7f979a8.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台專稿) 內地 1名女子自稱用廢棄鵝毛自製羽絨服，引起健康風險的討論。醫生提醒若自製羽絨服消毒不當，病原體容易被人體吸入，引發感染。請點撃收聽鄭家賜報導
 
@@ -556,7 +622,7 @@
 
 *2026-12-14 19:50｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F79250ff2b232aa0e3994041ab36272d9.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/79250ff2b232aa0e3994041ab36272d9.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 行政長官岑浩輝致函甘肅省委書記吳曉軍及省長孔紹遜，對甘肅省白銀市會寧縣發生5.8級地震，造成重大人員傷亡表示深切慰問。全文如下:
 
@@ -574,7 +640,7 @@
 
 *2026-12-14 19:46｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff1e30b4436710719650ce460f62afc87.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f1e30b4436710719650ce460f62afc87.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 勞校中學附屬幼稚園共 55名學童集體胃腸炎，衛生局表示，其中 3人需住院治療，現時病情穩定，其餘患者無重症或嚴重併發症。
 
@@ -628,7 +694,7 @@
 
 *2026-12-14 19:31｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6490e303ab7630fc5428200e61b84af3.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/6490e303ab7630fc5428200e61b84af3.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 第 12場社文茶座將於本月 (12月) 28日晚上 8至 10時，在文化中心會議室舉行，主題聚焦“閱讀推廣X大眾運動”。
 
@@ -668,7 +734,7 @@
 
 *2026-12-14 19:27｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F3bbc37bea3f01a4f4663e112fbbe17b4.jpg&q=70"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/3bbc37bea3f01a4f4663e112fbbe17b4.jpg?w=800&ssl=1&quality=70"></div>
 
 (澳門電台消息) 市政署表示，燈飾規劃積極融入“綠色智慧城市”理念，以精細化、可持續的管理思維推動“美麗智慧澳門”建設。項目執行方面，採用公開競投機制，廣泛吸納本地公司參與，保障專業品質，亦有效支持中小企業發展與產業轉型。
 
@@ -715,81 +781,3 @@
 工商聯會執行會長吳華威：“掃一個二維碼可以把周邊的商戶同時介紹到，從而令到他們到商戶光顧，我覺得這些希望未來可以透過更加多的工具慢慢擴展到更多商戶參與。”
 
 他又表示，未來會推動更多“旅遊＋社區經濟”及數字化賦能的項目，推動本澳商戶轉型升級。
-
-
----
-### 校企合作推動量子通訊研究
-
-*2026-12-14 19:11｜澳廣視 TDM（澳門廣播電視）*
-
-量子科技是國家重點發展的戰略性前沿科技，也是推動未來產業發展的重要引擎。科技大學與澳門電訊共建量子通訊聯合研發中心。
-
-科技大學與澳門電訊推進澳門量子通訊的產研合作，共同倡議成立澳門量子網及量子通訊聯合研發中心，為澳門智慧城市構建更高效可信的先進數字基建。科大表示，將充分發揮校企合作優勢，共同推動量子通訊技術研究、應用場景拓展及創新人才培養。
-
-科技大學副校長陳勇：“澳科大的衛星項目、量子傳感技術結合起來，還有跟以後的量子計算技術，我們現在有些老師在做，比如說在想用量子網怎麼樣能夠把量子算力還有超算算力連起來，能夠做一些更大規模的計算，或者更安全的計算。”
-
-澳門電訊表示，項目會先以“試點”形式，使用量子通訊加密技術，與澳科大的建立安全通訊連線，加密科研數據傳輸，期望未來逐步擴大試點。
-
-澳門電訊網絡及服務拓展總監盧杰俊：“擴大我們的試點，落實一些商業的應用場景。其實再下一步，我們希望可以去到一些公共建設基礎設施和教育，可以去增加不同的一些用例。再下一步剛才都有講到，我們希望可以打造琴澳和大灣區的跨域量子通訊的連接，那麼我們跨境資料、跨境金融一些高敏感價值的數據可以得到保障。”
-
-針對鄰近地區近日出現金融客戶資料洩漏，澳門電訊亦表示，會在現有防護技術上疊加量子安全通訊的連線，進一步保障數據安全。
-
-
----
-### 塞國爆炸事故增至14死 中方表示哀悼
-
-*2026-12-14 19:09｜澳廣視 TDM（澳門廣播電視）*
-
-塞爾維亞首都市郊炸藥工廠爆炸事故，現場再發現遇難者遺體，死亡人數增至最少十四人，另有超過一千七百人受傷，包括二十多名附近中國企業的員工。在北京，外交部表示關注事件，對遇難者表示哀悼，並強調中國政府一貫重視維護海外中國公民的安全。
-
-塞爾維亞首都貝爾格萊德西南部巴里奇鎮一間炸藥工廠，12日凌晨發生大規模爆炸，現場仍然冒出白煙。
-
-內政部表示，救援人員在爆炸現場再發現遇難者遺體，死者包括外國公民及消防員；又指當地居民的疏散工作已經完成，目前嚴禁居民返回家園，直至百分之百確定所有人安全為止。
-
-有居住在距離涉事工廠僅數公里的華人，憶述事發經過時仍猶有餘悸。
-
-塞爾維亞華人楊祖英:“我們開門的時候就看見火花很大、挺嚇人的，離我家五百米外的咖啡廳炸得一塌糊塗。我家還好，我還算好的，就是驚嚇了一下，然後都安然無恙，家裡都挺好的。”
-
-在北京，外交部發言人郭嘉昆表示，中方關注塞爾維亞爆炸事件，對事故中的遇難者表示哀悼，亦對遇難者家屬致以誠摯慰問。對於有中國企業的人員在事故中受傷，郭嘉昆指中國政府一貫重視維護海外中國公民的安全，中國駐塞爾維亞使館將同塞方有關部門一道，繼續全力做好受影響中國公民的救治和安置工作。
-
-
----
-### 印度煤礦爆炸至少2死50多人被困
-
-*2026-12-14 19:08｜澳廣視 TDM（澳門廣播電視）*
-
-印度東部西孟加拉邦一座煤礦發生爆炸，至少兩人死亡、五十多人被困。
-
-爆炸發生後，警方在礦坑入口處 設置封鎖線，多個部門組織救援隊派員到井下搜救，由於爆炸現場充斥有毒、易燃氣體，加上通風系統損壞，增加救援難度。多名失蹤礦工的家屬在礦坑外等候親人消息。
-
-初步相信，爆炸可能由井下甲烷積聚引發，事故原因有待調查，印度礦業部長表示，如果調查發現礦場營運方存在疏失，將依法追究責任。
-
-
----
-### 7旬翁流感重症需深切治療
-
-*2026-12-14 18:57｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff423df6e49791f53da249707636fdc41.jpg&q=75"></div>
-
-(澳門電台消息) 78歲有慢性病史的本澳男長者流感重症，衛生局稱，患者需入住深切治療部，現時病情危重。
-
-當局稱，患者上週四 (10日)起出現發熱及咳嗽症狀，翌日(11日)症狀加重並出現氣促，上週六(12日)到協和澳門醫學中心就醫並收入院治療，診斷甲型流感併肺炎；患者未接種本年度季節性流感疫苗，同住家人無不適。
-
-另外，7間學校共 65名學生集體感染流感樣疾病，其中 32人經檢測為甲流。患者自上週四起出現發熱及咳嗽等上呼吸道症狀，部分人已就醫，病情較輕。衛生局稱，分別涉及婦聯學校 P6C班 6名學生、氹仔聖公會中學(澳門) P3D班 7名學生、教業中學 P5G班及 P5H班 15名學生、慈幼中學 F3A班 13名學生、澳坊中學 (小幼部) P1C班 7名學生，以及東南學校中學部高三 A班 6名學生和澳大附屬應用學校 P4E班和 S1A班 11名學生。 (李惠珊 李芬艷)
-
-
----
-### 安老院8旬翁染退伍軍人症 當局將分析源頭
-
-*2026-12-14 18:55｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa5e57cd81da52636fb87efebffbe7efc.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F2e0d2f90fcddbbe4279d3a681e4dc743.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F393c04c12457fdd13f26b22c14b32b88.jpg&q=75"></div>
-
-(澳門電台消息) 80歲本澳男長者感染俗稱退伍軍人症的軍團菌病，現時住院治療，病情穩定。
-
-衛生局表示，患者有慢性病史，常居於仁慈堂安老院，上週五(11日)因胸腹痛送鏡湖醫院治療，無發熱及咳嗽，胸片提示雙下肺炎，今日(14日)嗜肺軍團菌尿抗原檢測顯示陽性，診斷為軍團菌病。當局將派員到患者居住地點及其周邊環境採集環境樣本，進一步分析感染源頭，並按分析結果採取針對性改善措施。 (蔡宛凌 雷翠雲)

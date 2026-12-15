@@ -28,6 +28,42 @@
 
 
 ---
+### 越南队打破两项世界纪录 位居世界脑力锦标赛团体总分第三
+
+*2026-12-15*
+
+越南队打破两项世界纪录 位居世界脑力锦标赛团体总分第三
+
+(北宁报网）第35届世界脑力锦标赛于12月13日晚在越南圆满落幕。本届赛事共打破4项世界纪录，其中越南选手打破两项。越南代表队团体总分位列第三，较2025年排名上升一位。
+
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/15/tt2.jpg?w=800&ssl=1&quality=75"></div>
+
+经过三天激烈角逐，第35届世界脑力锦标赛（World Memory Championships - WMC 2026）于12月13日晚在越南圆满落幕。本届赛事共打破4项世界纪录，其中越南选手打破两项。越南代表队团体总分位列第三，较2025年排名上升一位。
+
+团体总分前五名分别为：蒙古国代表队以23244分位居榜首；澳大利亚代表队以14715分位列第二；越南代表队以11162分排名第三；中国代表队以9108分位居第四；阿尔及利亚代表队以7402分排名第五。
+
+东道主越南共斩获3枚单项金牌，均来自成年组，由选手申氏纪莱（人名头像记忆、随机单词项目）和邓玉芳贞（抽象图形项目）夺得。
+
+在其他年龄组别中，邓黎辉获得少年组历史与未来事件项目亚军；陈氏绒获得老年组人名头像记忆、抽象图形两项亚军；72岁选手武氏太获得老年组抽象图形项目季军；严俊义跻身老年组5个项目前三名，并获得老年组个人总分第三名。
+
+在思维导图赛事中，越南队包揽演讲和文本阅读两个项目的全部6个领奖台席位。阮垂阳成为唯一包揽两项冠军的选手，以137分和147分分别夺得成年组演讲和文本阅读项目第一名。
+
+少年组则迎来新老交替：裴氏清心夺得演讲项目冠军，陈河夏安摘得文本阅读项目桂冠。
+
+在本届锦标赛中，越南队共派出153名选手，参赛次数196人次（其中脑力记忆58人次、快速阅读67人次、思维导图71人次）。
+
+在闭幕式上，组委会举行第36届世界脑力锦标赛（WMC 2027）主办权交接仪式。东道主越南代表将赛事会旗移交给世界脑力运动理事会（WMSC）主席，随后会旗被正式转交给下一届东道主英国代表。（完）
+
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/15/tt1.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F15%2Ftt.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F15%2Fsk.jpg&q=75"></div>
+
+標籤：越南队打破两项世界纪录 位居世界脑力锦标赛团体总分第三
+
+
+---
 ### 宁平迎来数千名体育舞蹈选手参赛
 
 *2026-12-15*
@@ -131,36 +167,6 @@ WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Fxh.jpg&q=75"></div>
 
 標籤：充分利用自贸协定、拓展出口市场
-
-
----
-### 2026年越南国家创新创业节圆满落幕
-
-*2026-12-14*
-
-(北宁报网）经过3天的活动，为创新创业界举办了多项务实活动的2026年越南国家创新创业节（TECHFEST）于12月13日圆满落幕。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Fxh.jpg&q=75"></div>
-
-经过3天的活动，为创新创业界举办了多项务实活动的2026年越南国家创新创业节（TECHFEST）于12月13日圆满落幕。
-
-组委会高度评价河内市人民委员会的密切配合，以及各部委、地方和国内外创新创业界的积极参与。
-
-在闭幕式上，越南科技部国家创新研究院院长范鸿桔表示，本届国家创新创业节以“突破行动创造价值”为主题，标志着该活动迎来第12个年头。历经十余年的形成与发展，越南创新创业生态系统取得了令人瞩目的长足进步。
-
-此前，在开幕式上，越南政府总理黎明兴明确指出，依托科学技术、创新和数字化转型的创业是国家长期战略，也是推动国家实现快速、可持续发展的核心支柱与关键动力。
-
-在评价创业节期间各项活动时，范鸿桔院长认为本届盛会留下了诸多亮眼印记。今年活动共设400个展位，吸引了全国各地的企业、科研院所、高等院校、创新创业支持机构及地方政府参展。展览选址还剑湖步行街空间举行，为科技产品与服务更加贴近市民生活创造了便利条件。特别是全国34个省市的积极参与，为地方实际发展课题与企业技术解决方案搭建了精准对接通道，从而有力推动了创新创业产品的市场培育与拓展。
-
-此外，以“From Tech to Life——将科技融入生活”为主题的全国创新创业人才选拔赛共吸引近200个项目报名参赛。系列投融资对接活动、论坛、会议及专题研讨会重点聚焦科研成果商业化转化、资金筹措、科技型企业培育、创业导师网络拓展以及深化国际合作等议题。众多部委、地方和相关机构也联合举办了围绕创新创业、数字经济、绿色创业及国际对接的专题论坛。（完）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Fct7.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Fsk.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Fkt.jpg&q=75"></div>
-
-標籤：2026年越南国家创新创业节圆满落幕
 
 
 ---
@@ -922,6 +928,36 @@ BCI的优势之一在于其与70多家外商投资企业建立的合作关系网
 
 
 ---
+### 2026年越南国家创新创业节圆满落幕
+
+*2026-12-14*
+
+(北宁报网）经过3天的活动，为创新创业界举办了多项务实活动的2026年越南国家创新创业节（TECHFEST）于12月13日圆满落幕。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Fxh.jpg&q=75"></div>
+
+经过3天的活动，为创新创业界举办了多项务实活动的2026年越南国家创新创业节（TECHFEST）于12月13日圆满落幕。
+
+组委会高度评价河内市人民委员会的密切配合，以及各部委、地方和国内外创新创业界的积极参与。
+
+在闭幕式上，越南科技部国家创新研究院院长范鸿桔表示，本届国家创新创业节以“突破行动创造价值”为主题，标志着该活动迎来第12个年头。历经十余年的形成与发展，越南创新创业生态系统取得了令人瞩目的长足进步。
+
+此前，在开幕式上，越南政府总理黎明兴明确指出，依托科学技术、创新和数字化转型的创业是国家长期战略，也是推动国家实现快速、可持续发展的核心支柱与关键动力。
+
+在评价创业节期间各项活动时，范鸿桔院长认为本届盛会留下了诸多亮眼印记。今年活动共设400个展位，吸引了全国各地的企业、科研院所、高等院校、创新创业支持机构及地方政府参展。展览选址还剑湖步行街空间举行，为科技产品与服务更加贴近市民生活创造了便利条件。特别是全国34个省市的积极参与，为地方实际发展课题与企业技术解决方案搭建了精准对接通道，从而有力推动了创新创业产品的市场培育与拓展。
+
+此外，以“From Tech to Life——将科技融入生活”为主题的全国创新创业人才选拔赛共吸引近200个项目报名参赛。系列投融资对接活动、论坛、会议及专题研讨会重点聚焦科研成果商业化转化、资金筹措、科技型企业培育、创业导师网络拓展以及深化国际合作等议题。众多部委、地方和相关机构也联合举办了围绕创新创业、数字经济、绿色创业及国际对接的专题论坛。（完）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Fct7.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Fsk.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Fkt.jpg&q=75"></div>
+
+標籤：2026年越南国家创新创业节圆满落幕
+
+
+---
 ### 将北宁市打造为医疗检查和治疗数据互联的典型模式
 
 *2026-12-14*
@@ -960,7 +996,7 @@ BCI的优势之一在于其与70多家外商投资企业建立的合作关系网
 
 (北宁报网）从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情。2026年越南河粉日不仅将为胡志明市带来一场美食盛宴，也将成为向世界推介越南特色美食、提升越南河粉国际影响力的重要契机。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F13%2Fvh.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/13/vh.jpg?w=800&ssl=1&quality=75"></div>
 
 从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情。2026年越南河粉日不仅将为胡志明市带来一场美食盛宴，也将成为向世界推介越南特色美食、提升越南河粉国际影响力的重要契机。
 
@@ -994,7 +1030,7 @@ BCI的优势之一在于其与70多家外商投资企业建立的合作关系网
 
 按照计划，12月12日18时30分将举行点火仪式，随后选手将在观众见证下通宵熬制高汤。决赛将于12月13日上午举行，并评选出各奖项优胜者。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F13%2Fct1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/13/ct1.jpg?w=800&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F12%2Fkt1.jpg&q=75"></div>
 
@@ -1126,39 +1162,9 @@ BCI的优势之一在于其与70多家外商投资企业建立的合作关系网
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F13%2Fkt1.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F13%2Fvh.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/13/vh.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F13%2Fct1.jpg&q=75"></div>
-
-
----
-### 第三次官贺之乡足迹北宁遗产马拉松赛将于2027年1月10日开赛
-
-*2026-12-10*
-
-第三次官贺之乡足迹北宁遗产马拉松赛将于2027年1月10日开赛
-
-（北宁报网）届时，第三次官贺之乡足迹北宁遗产马拉松赛吸引55000至6000国内外选手参加。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F10%2Ftt.jpg&q=75"></div>
-
-北宁市文化体育与旅游局副局长阮文影在会上发表总结讲话。
-
-北宁市文化体育与旅游局12月9日举行会议，讨论第三次官贺之乡足迹北宁遗产马拉松赛筹备工作。
-
-按计划，组委会将于1月9日举行展览、游乐、体验等活动和发放参赛物品包。组委会将设置“琴棋书画”民俗展区,参赛者可以参加弹月琴、弹琵琶、写书法、下象棋、传统武术表演、唱官贺民歌等体验活，同时也可以参加拔河、蒙眼砸锅领红包等民间游戏，与此同时可品尝肉馅蒸米糕、糯米球、肝烧河粉、裴村炒米粉拌猪皮丝、计村米纸等当地美食。
-
-本次赛事将于1月10日正式开赛。专业运动员、跑步俱乐部成员、体育爱好者、家庭组、学生和北宁市及周边省份民众参赛。本次赛事共设42公里、21公里、10公里和5公里四个比赛项目，赛段经过京北坊、武强坊的道路。
-
-第三次官贺之乡足迹北宁遗产马拉松赛不仅是一场有益的体育活动，更是为连接社区、推广旅游潜力、传播遗产价值搭建重要平台，同时也向国内外友人展现北宁市充满活力、富有文化特色的形象。（完）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F10%2Fdl1.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F10%2Fkt1.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F10%2Fct-copy-1.jpg&q=75"></div>
-
-標籤：第三次官贺之乡足迹北宁遗产马拉松赛将于2027年1月10日开赛
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/13/ct1.jpg?w=800&ssl=1&quality=75"></div>
 
 
 ---
@@ -1380,7 +1386,7 @@ BCI的优势之一在于其与70多家外商投资企业建立的合作关系网
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F10%2Ffu-nuv-jiang.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F10%2Fchu-kou-erjpg-1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/10/chu-kou-erjpg-1.jpg?w=800&ssl=1&quality=75"></div>
 
 標籤：越共中央总书记、国家主席苏林出席2026年越南国际防务展开幕式
 
@@ -1462,9 +1468,9 @@ AIFC的运营模式对越南国际金融中心建设和运营过程具有重要�
 
 此外，两国领导人高度重视教育培训、文化、旅游、青年和民间交流合作，一致同意加强联系，为两国青年一代提供支持，尤其是通过历史文化传统教育和培训合作等方式开展交流。这是增进两国人民友谊、相互了解和联系的重要基础，有助于推动双边关系长期、可持续发展。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F09%2Fbi-thu-nguyen-hong-thai-tiep-chu-tich-singapo-7-chuan.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/09/bi-thu-nguyen-hong-thai-tiep-chu-tich-singapo-7-chuan.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F09%2Fxh.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/09/xh.jpg?w=800&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F09%2Fkt.jpg&q=75"></div>
 
@@ -1556,9 +1562,9 @@ AIFC的运营模式对越南国际金融中心建设和运营过程具有重要�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F09%2Fxh1.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F09%2Fct1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/09/ct1.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F09%2Fbi-thu-nguyen-hong-thai-tiep-chu-tich-singapo-7-chuan.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/09/bi-thu-nguyen-hong-thai-tiep-chu-tich-singapo-7-chuan.jpg?w=800&ssl=1&quality=75"></div>
 
 標籤：越南电子商务规模将突破370亿美元大关
 
@@ -1612,7 +1618,7 @@ AIFC的运营模式对越南国际金融中心建设和运营过程具有重要�
 
 （北宁报网）据财政局的综合数据，今年前11个月北宁市境内预算收入约达67.34万亿越盾，超出北宁市人民委员会下达的年度预算收入13.9%，同比增长23.3%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F08%2Fkt-copy-1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/08/kt-copy-1.jpg?w=800&ssl=1&quality=75"></div>
 
 位与安风工业区的Samsung Electronics公司的生产线。
 
@@ -1624,7 +1630,7 @@ AIFC的运营模式对越南国际金融中心建设和运营过程具有重要�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F08%2Fguo-hui-zhu-xi.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F08%2Fkt1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/08/kt1.jpg?w=800&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F08%2Fkt.jpg&q=75"></div>
 

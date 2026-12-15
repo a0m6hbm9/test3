@@ -286,49 +286,9 @@ Deputy Director: Cao Dinh Trung
 
 
 ---
-### 嘉莱省诸登亚火山进入金色花季
+### 越南文化日——文化活在当代
 
-*2026-11-07*
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261110154008im_/https:/vovworld.vn/sites/default/files/2026-11/mua_vang_13_0.jpg?w=800&quality=75"></div>
-
-星期六, 22:37, 07/11/2026
-
-[VOVWORLD] - 肿柄菊绽放在诸登亚（Chư Đăng Ya）火山山坡上，嘉莱族少女在花边温柔微笑，为嘉莱绚丽的花季增添色彩。
-
-Audio Player Latest Section Popular Section
-
-標籤：VOV、VOVWORLD、诸登亚、进入、金色、花季、嘉莱、少女、展现、风情
-
-
----
-### 有一段青春化作了祖国
-
-*2026-10-21*
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261110153956im_/https:/vovworld.vn/sites/default/files/2026-10/CLIP%20THANG%20-%20ANH.jpg?w=800&quality=1"></div>
-
-星期三, 10:05, 21/10/2026
-
-[VOVWORLD] - 提起战争，人们便联想到残酷、血与火。但在战火之中，那些富有人情味的故事、那些承载着前线与后方情感的书信，也成为了历史的一部分。那是十八、十九、二十来岁的青年离开校园，搁置青春，奔赴战场的故事；是后方的姑娘们，以一封封信、一条条手帕、一句句约定寄托思念，而有些约定再无可能实现。
-
-[VOVWORLD] - 七月，突如其来的阵雨放慢了日常生活的节奏，让越南人民心中又涌起对为祖国独立自由而倒下的英烈的思念。这份思念寄托在正在全国范围内开展的“加快推进烈士遗骸搜寻、归集与身份确认500昼夜战役”中。
-
-各地隆重举行烈士吊唁、追悼和遗骸安葬仪式
-
-[VOVWORLD] - 10月14日和15日两天，全国各地隆重举行烈士吊唁、追悼和遗骸安葬仪式。
-
-[VOVWORLD] - 出访美国和加拿大期间，越共中央总书记、国家主席苏林会见海外越南人的活动成为合作的新转折点。核心信息再次得到强调，即：最大限度发挥海外越南人的知识、技术资源和爱国精神，携手建设繁荣国家。
-
-Audio Player Latest Section Popular Section
-
-標籤：VOV、VOVWORLD、青春、约定、恋人、入伍、战斗、抗战、解放、斗争
-
-
----
-### 弘扬宗教价值，在新纪元巩固大团结阵线
-
-*2026-11-05*
+*2026-11-26*
 
 Chinese
 
@@ -368,249 +328,87 @@ Thai
 
 * * English * Vietnamese * Chinese * French * German * Indonesian * Japanese * Khmer * Korean * Lao * Russian * Spanish * Thai
 
-<div align="center"><img src="https://vovworld.vn/sites/default/files/2026-03/Frame%20499%20%282%29.png" alt="Image 55"></div><p align="center"><em>Image 55</em></p>
+<div align="center"><img src="https://vovworld.vn/sites/default/files/2026-03/Frame%20499%20%282%29.png" alt="Image 67"></div><p align="center"><em>Image 67</em></p>
 
 Chinese Chinese)
 
-1. 越南新纪元
+1. 图集和视频
 
 Facebook
 
-2026/11/05, Thứ năm, 15:01
+2026/11/26, Thứ năm, 19:02
 
-[VOVWORLD] - 11月5日至7日，越南佛教协会第十次全国代表大会（2026至2031年任期）在胡志明市举行。大会恰逢协会成立45周年，是越南宗教生活中的重要里程碑，也是进一步了解越南尊重和保障宗教信仰自由的一贯政策的契机。
+[VOVWORLD] - 2026年11月24日标志着越南文化日在全国范围内的首次举办。从大城市到各地方、各地区，多种文化、艺术、体育和展览活动纷纷举行，营造热烈气氛，吸引广大民众参加。这不仅是弘扬民族文化价值的契机，也是人们在当今生活中共同守护、创造和传播文化价值的机会。
 
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-11/5.11-tsct_am-anh_1.jpg?w=800&ssl=1&quality=75" alt="Image 71: 释明忍上座"></div><p align="center"><em>Image 71: 释明忍上座</em></p>
+<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-11/bq-ngay_vh_1.jpg?w=800&ssl=1&quality=75" alt="Image 83"></div><p align="center"><em>Image 83</em></p>
 
-释明忍上座
+2026年11月24日，越共中央总书记、国家主席苏林与党和国家现任及前任领导出席第一次全国文化大会召开80周年纪念典礼。摄影：越强。
 
-越南有16种宗教和数千万信众，宗教生活日益丰富多彩。各宗教组织不仅满足人民的精神需求，还积极参与社会、人道、教育等活动，为巩固全民族大团结阵线贡献力量。
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-11/bq-ngay_vh_2.jpg" alt="Image 84"></div><p align="center"><em>Image 84</em></p>
 
-宗教与民族同行，为国家发展作出贡献
+2026年，越南文化日首次在全国范围内举办，各省市当天举办了多场活动。文化日创造了遇见、体验和弘扬各地特色文化价值的空间。
 
-秉持与民族紧密相连的方针，越南各宗教组织不仅满足人民的信仰和精神需求，还日益积极地参与社会、慈善、人道和社区建设活动。这些贡献既体现在大量实实在在的活动中，也体现在神职人员和信众积极参与国家政治社会生活中。
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-11/ngay_vh_3.jpg" alt="Image 85: 在首都河内，响应越南文化日的活动吸引了广大市民和游客。各公共文化空间成为相约之地，公众有机会更近接触各类传统艺术和遗产。图片来源：VTC News，摄影：公明。"></div><p align="center"><em>Image 85: 在首都河内，响应越南文化日的活动吸引了广大市民和游客。各公共文化空间成为相约之地，公众有机会更近接触各类传统艺术和遗产。图片来源：VTC News，摄影：公明。</em></p>
 
-在这一共同潮流中，越南佛教协会第十次全国代表大会（2026至2031年任期）在协会成立45周年之际举行，是回顾发展历程、明确新阶段活动方向的契机。大会以“纪律、革新、效力、实效”为主题，强调要建设团结、和谐、革新、服务众生的教会。治事理事会委员、中央弘法委员会副班长兼秘书长释明忍上座表示：“教会确定的目标是建设团结、和谐、严守纪律、勇于革新的教会，以戒律和道行为基础，以弘法和传学革新为核心任务，以服务众生为行动方针。”
+在首都河内，响应越南文化日的活动吸引了广大市民和游客。各公共文化空间成为相约之地，公众有机会更近接触各类传统艺术和遗产。图片来源：VTC News，摄影：公明。
 
-45年来，越南佛教协会参与了许多社会保障和社区健康照护活动，并就政策制定建言献策。越南佛教协会治事理事会主席、第十次全国佛教代表大会中央指导委员会主任释善仁长老表示：“越南佛教协会全体僧尼参与了重要政治社会问题的咨询和建言，例如，教会对47部法律以及党和国家方针政策类法律文件草案提出了2680条意见和建议。这表明佛教界有能力为完善体制政策贡献智慧，为可持续发展营造良好的法律环境。”
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-11/bq-ngay_vh_4.jpg" alt="Image 86"></div><p align="center"><em>Image 86</em></p>
 
-除佛教外，越南其他合法宗教组织也积极参与社会活动，关心社区生活，与地方政府携手开展经济社会发展各项运动，帮扶困难群众，关心群众精神生活。由此，宗教的人文价值和社区责任精神在国家生活中继续得到弘扬。
+传统艺术节目为越南文化日增添色彩。民歌、民间舞蹈和民族乐器不仅蕴含各地特色，还是代代保存、传承文化价值的方式。摄影：垂翘、光创。
 
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-11/5.11-tsct_am-anh_2.jpg" alt="Image 72: 释善仁长老"></div><p align="center"><em>Image 72: 释善仁长老</em></p>
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-11/bq-ngay_vh_5.jpg" alt="Image 87"></div><p align="center"><em>Image 87</em></p>
 
-释善仁长老
+通过手工艺表演和介绍活动，艺人给公众带来了解世代积累的技术、知识和经验的机会。每件产品背后都是关于灵巧、创意和热爱传统手工业的故事。
 
-保障信仰自由，各宗教平等
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-11/bq-ngay_vh_6.jpg" alt="Image 88"></div><p align="center"><em>Image 88</em></p>
 
-宗教组织的发展，与越南党和国家尊重、保障宗教信仰自由的一贯政策紧密相连。据政府宗教委员会数据，截至2026年初，全国超过95%的人口信仰宗教。16种宗教的43个组织已获承认并颁发活动登记证书，信众近2800万。各宗教各有特点、活动形式和传统，但活动权利均依法得到保障。越南福音教会副会长阮友莫牧师表示：“教会为各活动点和小组办理了宗教活动登记，地方政府为我们创造条件、颁发许可证，使我们能够邀请外国讲员。在宗教场所以外举行的共同活动，办理许可证也很便利。”
+各项展示、展览活动带来对历史、风俗习惯和文化生活的多样视角。通过实物、图片和讲述的故事，遗产更贴近公众，尤其是年轻一代。图为：僧人李雄向年轻人介绍在芹苴市博物馆展示的高棉民族文化实物。图片来源：VOV九龙江平原地区记者站，摄影：红芳。
 
-除在实践中保障宗教信仰自由外，越南还不断完善法律体系，以适应新形势下的发展要求。2026年4月23日，越南第十六届国会通过了《信仰宗教法》修正案，共9章61条，自2027年1月1日起生效。该法简化行政审批手续，为个人和组织开展信仰宗教活动创造条件，同时对个人和组织在网络空间开展信仰宗教活动作出了具体规定。
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-11/bq-ngay_vh_7.jpg" alt="Image 89"></div><p align="center"><em>Image 89</em></p>
 
-完善法律框架，不仅为组织和个人的信仰宗教活动创造更便利的条件，也有助于提高国家管理效果，保障人民的合法权益。其中，宗教平等、尊重差异、保障信仰自由、弘扬宗教人文价值的原则，是巩固全民族大团结阵线，为实现建设和平、繁荣、文明、幸福国家的目标作出贡献的基础。
+不仅欣赏，民众还可以亲自参加文化体验活动。从了解手工艺行业到探索民间艺术，每项体验都有助于让传统文化价值更贴近日常生活。图片来源：VOV九龙江平原地区记者站，摄影：茶荣。
 
-Tag:VOV /VOVWORLD /弘扬 /宗教 /价值 /新纪元 /巩固 /大团结 /阵线
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-11/bq-ngay_vh_8.jpg" alt="Image 90"></div><p align="center"><em>Image 90</em></p>
+
+面向儿童和青少年的活动也以生动、直观形式为其接触民族文化创造机会。他们的好奇、兴奋表明：教育和体验在培育对遗产的热爱中发挥着重要作用。摄影：玺黄、黄贵。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-11/bq-ngay_vh_9.jpg" alt="Image 91"></div><p align="center"><em>Image 91</em></p>
+
+除传统艺术外，许多当代文化创意活动也丰富了越南文化日的面貌。民族文化元素与新艺术语言的结合开辟多种接触方式，符合现代公众喜好。摄影：水仙。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-11/ngay_vh_10.jpg" alt="Image 92: 数字技术也为保存、介绍和推广遗产工作提供新方式。各项互动、放映和多媒体体验活动帮助公众以更直观、更生动方式接触文化价值。图片来源：越通社。"></div><p align="center"><em>Image 92: 数字技术也为保存、介绍和推广遗产工作提供新方式。各项互动、放映和多媒体体验活动帮助公众以更直观、更生动方式接触文化价值。图片来源：越通社。</em></p>
+
+数字技术也为保存、介绍和推广遗产工作提供新方式。各项互动、放映和多媒体体验活动帮助公众以更直观、更生动方式接触文化价值。图片来源：越通社。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-11/ngay%20vh%2011.jpg" alt="Image 93: 庆祝越南文化日的艺术节目是从传统到现代多种表演类型汇聚的契机。通过音乐、舞蹈和舞台语言，民族文化价值以新形式展现，并与当代人建立联系。图片来源：VTC News，摄影：公明。"></div><p align="center"><em>Image 93: 庆祝越南文化日的艺术节目是从传统到现代多种表演类型汇聚的契机。通过音乐、舞蹈和舞台语言，民族文化价值以新形式展现，并与当代人建立联系。图片来源：VTC News，摄影：公明。</em></p>
+
+庆祝越南文化日的艺术节目是从传统到现代多种表演类型汇聚的契机。通过音乐、舞蹈和舞台语言，民族文化价值以新形式展现，并与当代人建立联系。图片来源：VTC News，摄影：公明。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-11/bq-ngay_vh_12.jpg" alt="Image 94"></div><p align="center"><em>Image 94</em></p>
+
+从世代传承的遗产到当代生活中的新创意，越南文化一直生生不息。越南文化日不仅弘扬历史中沉淀的价值，还唤起每个人、每个社区对守护和发扬民族特色的责任。图为：安子文化价值通过每个民众，得到守护和传播。图片来源：VOV东北记者站，摄影：长江。
+
+Tag:VOV /VOVWORLD /越南 /文化日 /文化 /活在当代
 
 This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.
 
 您的评论将在发布前经过审核 提交评论
 
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-10/22.10-tsct_am-anh_3.jpg?w=800&ssl=1&quality=75" alt="Image 74"></div><p align="center"><em>Image 74</em></p>
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_large/public/2026-11/25.11_fm_04.jpg" alt="Image 96"></div><p align="center"><em>Image 96</em></p>
 
-[VOVWORLD] - 土地既是经济发展的重要资源，也与每个公民的资产、生计和生活息息相关。因此，修改补充《土地法》不仅要解决土地管理和使用中的障碍，更要协调好经济发展、国家管理和保障土地使用者合法权益之间的关系。这也是第十六届国会第二次会议讨论《土地法》修正草案时提出的问题。
+[VOVWORLD] - 特别艺术节目“越南万彩：文化照亮道路——山河同频”11月24日晚在河内美亭国家体育场举行，约5万名观众到场观看。节目恰逢越南文化日（11月24日），纪念首次全国文化会议80周年（1946至2026年）。
 
-<div align="center"><img src="https://vovworld.vn/zh-CN/yuenanxinjiyuan/hongyangzongjiaojiazhizaixinjiyuangonggudatuanjiezhenxian-2478095.vov5" alt="Image 75"></div><p align="center"><em>Image 75</em></p>
+<div align="center"><img src="https://vovworld.vn/zh-CN/tujiheshipin/yuenanwenhuari-wenhuahuozaidangdai-2483457.vov5" alt="Image 97"></div><p align="center"><em>Image 97</em></p>
 
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-10/15.10-tsct-am-anh2.jpg?w=800&ssl=1&quality=75" alt="Image 76"></div><p align="center"><em>Image 76</em></p>
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_medium/public/2026-11/24.11-am-12-concert_quoc_gia-anh_2.jpg" alt="Image 98"></div><p align="center"><em>Image 98</em></p>
 
-[VOVWORLD] - 每年的10月17日是为了贫困者日‌。减贫的最终目标不仅是帮助贫困人口克服眼前的困难，更是为他们创造可持续脱贫的基础，并降低返贫风险。这正是越共十四大文件所阐述的精神，强调要构建多层次、现代化、覆盖全民的社会保障体系，确保不让任何人掉队。
+[VOVWORLD] - 11月24日20时，特别艺术节目“越南万彩：文化照亮道路——山河同频”将在河内市美亭国家体育场举行，以庆祝越南文化日，同时纪念首次全国文化会议召开80周年（1946年11月24日至2026年11月24日）。
 
-<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/bg-audio.png" alt="Image 78"></div><p align="center"><em>Image 78</em></p>
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_medium/public/2026-11/24.11-ct_dac_biet-30_phut-anh_2_0.jpg" alt="Image 100"></div><p align="center"><em>Image 100</em></p>
 
-Video Player is loading.
+[VOVWORLD] - 2026年11月24日，是一个特殊的里程碑：首次在全国范围内，人民按照越共中央政治局第80号决议精神庆祝越南文化日。越南文化日有力地肯定了文化在国家发展战略中的中心地位。文化是精神基础，内生力量，也是越南自信步入新纪元的重要资源。
 
-Play Video
-
-Play Skip Backward Skip Forward
-
-Mute
-
-Current Time 0:00
-
-/
-
-Duration-:-:-
-
-Loaded: 0%
-
-0:00:00
-
-Stream Type LIVE
-
-Seek to live, currently behind live LIVE
-
-Remaining Time--:-:-
-
-1x
-
-Playback Rate
-
-Chapters
-
-* Chapters
-
-Descriptions
-
-* descriptions off, selected
-
-Subtitles
-
-* subtitles settings, opens subtitles settings dialog * subtitles off, selected
-
-Audio Track
-
-* default, selected
-
-Picture-in-Picture Fullscreen
-
-This is a modal window.
-
-Beginning of dialog window. Escape will cancel and close the window.
-
-Text Color Opacity Text Background Color Opacity Caption Area Background Color Opacity
-
-Font Size Text Edge Style Font Family
-
-Reset restore all settings to the default values Done
-
-Close Modal Dialog End of dialog window.
-
-最新推荐
-
-● 越南西宁省第11区人民法院通知书
-
-● 2026/12/14
-
-● 越方领导人就甘肃地震灾害向中方致慰问电
-
-● 将越南美术中的胡志明主席形象介绍给国际友人
-
-● 2026年越南国际防务展：签署合同超10亿美元
-
-● 黎明兴要求提高人民保健质量
-
-● 苏林会见美国一些集团、投资基金领导
-
-● 越南参加二十国集团峰会：扩大合作，争取发展资源
-
-● 中国甘肃地震：死亡人数升至61人
-
-● 越南西宁省第11区人民法院通知书
-
-热点新闻
-
-越南之声对外部
-
-Director: Pho Cam Hoa
-
-Deputy Director: Nguyen Thu Hoa
-
-Deputy Director: Bui Manh Hung
-
-Deputy Director: Cao Dinh Trung
-
-(084) 38266707 38266707)
-
-
----
-### 胡志明市为近7000名烈士家属采集DNA样本
-
-*2026-11-12*
-
-Chinese
-
-English
-
-Vietnamese
-
-Chinese
-
-French
-
-German
-
-Indonesian
-
-Japanese
-
-Khmer
-
-Korean
-
-Lao
-
-Russian
-
-Spanish
-
-Thai
-
-关注 VOVworld
-
-(084) 24 38266809 24 38266809)
-
-(084) 38266707 38266707)
-
-[vovworld@vov.vn - vovtq@sina.com](mailto:vovworld@vov.vn - vovtq@sina.com)
-
-* * English * Vietnamese * Chinese * French * German * Indonesian * Japanese * Khmer * Korean * Lao * Russian * Spanish * Thai
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/2026-03/Frame%20499%20%282%29.png" alt="Image 56"></div><p align="center"><em>Image 56</em></p>
-
-Chinese Chinese)
-
-1. 新闻
-
-Facebook
-
-2026/11/12, Thứ năm, 17:46
-
-[VOVWORLD] - 11月12日上午，胡志明市公安局与相关部门协调，启动2026年 DNA 样本采集活动的第二阶段，预计将为该市6920多名烈士的亲属采样。
-
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-11/bq-16-thanh_pho-anh_1.jpeg?w=800&ssl=1&quality=75" alt="Image 72: 烈士亲属在富润坊的样本采集点登记采集 DNA 样本。"></div><p align="center"><em>Image 72: 烈士亲属在富润坊的样本采集点登记采集 DNA 样本。</em></p>
-
-烈士亲属在富润坊的样本采集点登记采集 DNA 样本。
-
-在这一阶段，胡志明市公安局在土龙木坊、巴地坊和富润坊设立了三个 DNA 样本采集点。此外，流动采集队已做好准备，将上门为年老体弱或残疾的烈士家属采集样本。
-
-胡志明市公安局副局长陈鸿明大校在活动上致辞时说：“每一座无名烈士墓都是其家人永难磨灭的伤痛。这也代表着我们对前辈的责任和感恩。我们必须努力奋斗，全身心投入，竭尽全力履行这项责任。”
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-11/bq-16-thanh_pho-anh_2.jpeg" alt="Image 73: 胡志明市公安局副局长陈鸿明大校。"></div><p align="center"><em>Image 73: 胡志明市公安局副局长陈鸿明大校。</em></p>
-
-胡志明市公安局副局长陈鸿明大校。
-
-预计，胡志明市为烈士亲属采集 DNA 样本的高峰期将持续到11月17日。（完）
-
-Tag:VOV /VOVWORLD /胡志明市 /烈士 /家属 /采集 /DNA /样本
-
-This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.
-
-您的评论将在发布前经过审核 提交评论
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_large/public/2026-09/bq-19.9-am%20toi-25-%20quy%20tap.jpg" alt="Image 75"></div><p align="center"><em>Image 75</em></p>
-
-[VOVWORLD] - K90队在干丹省归集了8具烈士遗骸，在磅清扬省归集了2具烈士遗骸。
-
-<div align="center"><img src="https://vovworld.vn/zh-CN/xinwen/huzhimingshiweijin7000minglieshijiashucaijidnayangben-2479934.vov5" alt="Image 76"></div><p align="center"><em>Image 76</em></p>
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_medium/public/2026-08/1008_am_16_0.jpg" alt="Image 77"></div><p align="center"><em>Image 77</em></p>
-
-[VOVWORLD] - 国会副主席阮氏红同中央工作代表团及莱州省领导走访慰问优抚家庭，并向平流乡50户政策家庭、革命有功人员、橙剂受害者和特困家庭赠送慰问品。
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_medium/public/2026-08/15-doi_k93.jpg" alt="Image 79"></div><p align="center"><em>Image 79</em></p>
-
-[VOVWORLD] - 安江省省军事指挥部政治处K93队8月8日在安江省知尊乡苏顺村搜寻并归集了4具烈士遗骸。至此，自8月初至今，K93队已在安江省搜寻和归集了11具烈士遗骸。
-
-<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/bg-audio.png" alt="Image 81"></div><p align="center"><em>Image 81</em></p>
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/bg-audio.png" alt="Image 102"></div><p align="center"><em>Image 102</em></p>
 
 Video Player is loading.
 
@@ -670,6 +468,8 @@ Close Modal Dialog End of dialog window.
 
 最新推荐
 
+● 越美结束ART协定谈判
+
 ● 越南西宁省第11区人民法院通知书
 
 ● 2026/12/14
@@ -688,8 +488,6 @@ Close Modal Dialog End of dialog window.
 
 ● 中国甘肃地震：死亡人数升至61人
 
-● 越南西宁省第11区人民法院通知书
-
 热点新闻
 
 越南之声对外部
@@ -703,6 +501,22 @@ Deputy Director: Bui Manh Hung
 Deputy Director: Cao Dinh Trung
 
 (084) 38266707 38266707)
+
+
+---
+### 嘉莱省诸登亚火山进入金色花季
+
+*2026-11-07*
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261110154008im_/https:/vovworld.vn/sites/default/files/2026-11/mua_vang_13_0.jpg?w=800&quality=75"></div>
+
+星期六, 22:37, 07/11/2026
+
+[VOVWORLD] - 肿柄菊绽放在诸登亚（Chư Đăng Ya）火山山坡上，嘉莱族少女在花边温柔微笑，为嘉莱绚丽的花季增添色彩。
+
+Audio Player Latest Section Popular Section
+
+標籤：VOV、VOVWORLD、诸登亚、进入、金色、花季、嘉莱、少女、展现、风情
 
 
 ---
@@ -790,195 +604,11 @@ Facebook
 
 Tag:VOV /VOVWORLD /遗产 /手工艺村 /创意 /经济 /潮流
 
-<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/bg-audio.png" alt="Image 73"></div><p align="center"><em>Image 73</em></p>
-
-Video Player is loading.
-
-Play Video
-
-Play Skip Backward Skip Forward
-
-Mute
-
-Current Time 0:00
-
-/
-
-Duration-:-:-
-
-Loaded: 0%
-
-0:00:00
-
-Stream Type LIVE
-
-Seek to live, currently behind live LIVE
-
-Remaining Time--:-:-
-
-1x
-
-Playback Rate
-
-Chapters
-
-* Chapters
-
-Descriptions
-
-* descriptions off, selected
-
-Subtitles
-
-* subtitles settings, opens subtitles settings dialog * subtitles off, selected
-
-Audio Track
-
-* default, selected
-
-Picture-in-Picture Fullscreen
-
-This is a modal window.
-
-Beginning of dialog window. Escape will cancel and close the window.
-
-Text Color Opacity Text Background Color Opacity Caption Area Background Color Opacity
-
-Font Size Text Edge Style Font Family
-
-Reset restore all settings to the default values Done
-
-Close Modal Dialog End of dialog window.
-
-最新推荐
-
-● 越南西宁省第11区人民法院通知书
-
-● 2026/12/14
-
-● 越方领导人就甘肃地震灾害向中方致慰问电
-
-● 将越南美术中的胡志明主席形象介绍给国际友人
-
-● 2026年越南国际防务展：签署合同超10亿美元
-
-● 黎明兴要求提高人民保健质量
-
-● 苏林会见美国一些集团、投资基金领导
-
-● 越南参加二十国集团峰会：扩大合作，争取发展资源
-
-● 中国甘肃地震：死亡人数升至61人
-
-● 越南西宁省第11区人民法院通知书
-
-热点新闻
-
-越南之声对外部
-
-Director: Pho Cam Hoa
-
-Deputy Director: Nguyen Thu Hoa
-
-Deputy Director: Bui Manh Hung
-
-Deputy Director: Cao Dinh Trung
-
-(084) 38266707 38266707)
-
-
----
-### 奠边省课堂的数字化转型
-
-*2026-12-03*
-
-Chinese
-
-English
-
-Vietnamese
-
-Chinese
-
-French
-
-German
-
-Indonesian
-
-Japanese
-
-Khmer
-
-Korean
-
-Lao
-
-Russian
-
-Spanish
-
-Thai
-
-关注 VOVworld
-
-(084) 24 38266809 24 38266809)
-
-(084) 38266707 38266707)
-
-[vovworld@vov.vn - vovtq@sina.com](mailto:vovworld@vov.vn - vovtq@sina.com)
-
-* * English * Vietnamese * Chinese * French * German * Indonesian * Japanese * Khmer * Korean * Lao * Russian * Spanish * Thai
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/2026-03/Frame%20499%20%282%29.png" alt="Image 56"></div><p align="center"><em>Image 56</em></p>
-
-Chinese Chinese)
-
-1. 越南数字转型
-
-Facebook
-
-2026/12/03, Thứ năm, 13:55
-
-[VOVWORLD] - 从管理数字化到利用现代数字学习资源创新教学方法，数字化转型正逐步给奠边省教育部门带来显著变化。这一变化不仅提升了教育质量，也为所有领域的学生打开了知识之门。以上是本台常驻西北地区记者武利在奠边省芒青中小学的报道。
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-12/bq-30.11-6.12-vncds-anh_1.jpg" alt="Image 72: 科技已成为强大的“延伸臂”，为教师提供更广阔的创作空间，也为学生提供更多主动探索知识的机会"></div><p align="center"><em>Image 72: 科技已成为强大的“延伸臂”，为教师提供更广阔的创作空间，也为学生提供更多主动探索知识的机会</em></p>
-
-科技已成为强大的“延伸臂”，为教师提供更广阔的创作空间，也为学生提供更多主动探索知识的机会
-
-教室大屏的生动画面、有趣音效和互动游戏，让芒青中小学 1A3 班的越南语课变得更加生动有趣。学生们不再只是被动地听讲和看书，而是可以自由地观看、聆听，并通过点击选项直接参与到课堂中。
-
-阮氏来老师表示：“得益于科技，我们的教师拥有了更多工具来设计视觉效果引人入胜、生动有趣、通俗易懂的课程。老师们不再局限于使用课本上的图片，而是可以主动为每节课和每类学生创建适合的学习材料。对于学生而言，科技让他们能看、能听并参与互动游戏，从而使知识更容易获取、理解和运用。”
-
-在数学课上，学生们观察几何图形并通过视觉练习进行练习；在科学、历史和地理课上，纪录片、视频和数字地图帮助他们轻松地将自然世界或历史事件形象化。通过互动游戏和丰富的在线学习资源，学生们不仅可以被动接受知识，还可以主动探索和体验。
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-12/bq-30.11-6.12-vncds-anh_2.jpg" alt="Image 73: 数字化转型正逐步为奠边省的教育领域带来重大变革"></div><p align="center"><em>Image 73: 数字化转型正逐步为奠边省的教育领域带来重大变革</em></p>
-
-数字化转型正逐步为奠边省的教育领域带来重大变革
-
-芒青中小学校五年级A1班的学生郑英武说：“我最喜欢学习的一点就是能借助图片、视频和科技设备。课本上的知识变得更加生动，也更容易记住。以前有些东西我只能阅读和想象，现在我可以亲眼看到、亲身体验，并自己去发现它们。”
-
-对于中学生，特别是准备参加十年级入学考试的九年级学生来说，利用在线学习资源具有实际的好处。科技可以帮助学生拓展知识面，主动查找复习资料，练习解题，并巩固薄弱环节。通过这种方式，学生不仅可以缓解考试压力，还能培养自主学习能力，学会筛选信息，从而自信地迈入更高阶段的学习。
-
-芒青中小学九年级D4班的学生吴嘉玲说： “信息技术在课堂教学中的应用，有助于我们主动搜索互联网上的视频、讲座和各种学习资料。由此，我们进一步提升了自身的技术技能，也增强了学习过程的吸引力。”
-
-芒青中小学校副校长杜氏寿表示，该校共有44个班级，1660多名学生，目前所有教师都已开始使用电子教案进行教学。此外，学校还在行政管理领域大力应用技术，为各项教学活动带来变革。
-
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/bq-30.11-6.12-vncds-anh_3.jpg?w=800&ssl=1&quality=75" alt="Image 74: 目前，奠边省所有行政人员和教师都已接受过人工智能和技术在教学中应用方面的深入培训。"></div><p align="center"><em>Image 74: 目前，奠边省所有行政人员和教师都已接受过人工智能和技术在教学中应用方面的深入培训。</em></p>
-
-目前，奠边省所有行政人员和教师都已接受过人工智能和技术在教学中应用方面的深入培训。
-
-她说：“在教学方面，教师将越来越多地使用电子讲义、数字化学习材料和辅助软件，并逐步将人工智能应用于每一堂课。在管理方面，学校正在推进档案、数据、文档处理和工作交流的数字化。我们最明显看到的是教与学方式的转变。教师拥有更多工具来设计灵活生动的课程，学生也更加投入学习，积极参与学习过程。”
-
-当技术成为强大的“延伸臂膀”时，教师便拥有了更大的创作空间，学生也拥有了无数积极探索知识的机会。从管理到课堂，这些同步的创新正为奠边的教育部门奠定坚实的基础，提升教育质量，帮助学生更全面地获取知识。（完）
-
-Tag:VOV /VOVWORLD /奠边省 /课堂 /数字化 /转型
-
 This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.
 
 您的评论将在发布前经过审核 提交评论
 
-<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/bg-audio.png" alt="Image 76"></div><p align="center"><em>Image 76</em></p>
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/bg-audio.png" alt="Image 74"></div><p align="center"><em>Image 74</em></p>
 
 Video Player is loading.
 
@@ -1040,6 +670,8 @@ Close Modal Dialog End of dialog window.
 
 最新推荐
 
+● 越美结束ART协定谈判
+
 ● 越南西宁省第11区人民法院通知书
 
 ● 2026/12/14
@@ -1057,8 +689,6 @@ Close Modal Dialog End of dialog window.
 ● 越南参加二十国集团峰会：扩大合作，争取发展资源
 
 ● 中国甘肃地震：死亡人数升至61人
-
-● 越南西宁省第11区人民法院通知书
 
 热点新闻
 

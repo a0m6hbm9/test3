@@ -32,6 +32,12 @@
 
 習近平隨後表示，「保護主義保護不出新產業、新就業」，強調處理貿易失衡不是要限制貿易，而是擴大合作。他又指各國應避免經濟問題政治化和泛安全化，奉行互利共贏開放戰略的中國「將長期成為各國可靠合作夥伴」。
 
+特朗普還在致詞中表示，美國正尋求與中國達成協議，將原油運往中國煉油廠提煉。
+
+特朗普在致辭時還表示，美國正尋求與中國達成一項能源協議，由美國向中國出口原油，再交由中國煉油廠加工。這顯示能源合作可能成為美中經貿談判的一個切入點。
+
+中國是全球最大的原油進口國，而美國則是全球主要石油生產國之一，若雙方達成協議，將有助擴大美國能源出口，同時為兩國在貿易關係緊張之際創造新的合作空間。
+
 最迫切的挑戰是將於1月10日到期的貿易休戰協議。
 
 這項協議是在雙方經歷一場代價高昂的關稅戰後達成的，讓兩國得以稍作喘息。但協議並未終結雙邊關係核心的激烈競爭，而如今這場角力主要圍繞先進科技展開。
@@ -121,6 +127,8 @@
 事件引發公眾強烈反響，檢方已就裁決提出上訴。她希望這能「為我女兒討回公道」。
 
 然而，黃麗萍決定更進一步。她已對18名被告提出民事訴訟，包括涉案男生、他的父母，以及馬來西亞政府。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F094a%2Flive%2F582919a0-f4e6-11f1-b049-71404b6b1b11.jpg.webp&q=75" alt="4顆軟糖在一隻手上。"></div><p align="center"><em>4顆軟糖在一隻手上。</em></p>
 
 黃麗萍想要答案：誰應該為芯嫙的死負責？事情何以發展至如此地步？
 
@@ -322,6 +330,8 @@
 
 他指出，特朗普今年早些時候已曾親自接機，而此次G20屬於多邊峰會，並非正式的雙邊國事訪問，因此適用一般外交禮賓慣例。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F094a%2Flive%2F582919a0-f4e6-11f1-b049-71404b6b1b11.jpg.webp&q=75" alt="4顆軟糖在一隻手上。"></div><p align="center"><em>4顆軟糖在一隻手上。</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc7e9%2Flive%2F2329d3f0-f7ae-11f1-b26d-ad117c60d271.png.webp&q=75" alt="Aapple Wong and Shing Xuen smile while on a boat cruise on a river"></div><p align="center"><em>Aapple Wong and Shing Xuen smile while on a boat cruise on a river</em></p>
 
 「這類安排不一定意味著刻意冷落對方，或降低外交接待規格。」他說。
@@ -403,6 +413,8 @@
 此次上海代表團共100人，由副市長盧山率領。根據上海市政府公開資料，54歲的盧山是上海市七位副市長之一，主管業務包括對台事務。
 
 不過，上海市台辦主任金梅及副主任李驍東此次均未獲准來台。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F094a%2Flive%2F582919a0-f4e6-11f1-b049-71404b6b1b11.jpg.webp&q=75" alt="4顆軟糖在一隻手上。"></div><p align="center"><em>4顆軟糖在一隻手上。</em></p>
 
 台北市副市長林奕華日前表示，上海市台辦是雙城論壇的承辦單位，過去主任及副主任作為工作層級官員，通常獲准來台。她指出，這次應是「首次」台辦正副主任均未獲准入境，對此感到遺憾。
 
@@ -569,6 +581,8 @@
 菲臘·楊在案件開審前認罪，意味他從未在法庭上被要求交代自己的罪行。
 
 另外四名曾性侵喬安妮的男子則接受審訊，並於今年11月全部被裁定罪成。其中兩人被裁定強姦罪成；第五名男子則早前已承認強姦、以插入方式侵犯他人及性侵犯等控罪。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F094a%2Flive%2F582919a0-f4e6-11f1-b049-71404b6b1b11.jpg.webp&q=75" alt="4顆軟糖在一隻手上。"></div><p align="center"><em>4顆軟糖在一隻手上。</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F6d1c%2Flive%2F9114d480-f57b-11f1-a11e-7d1d67700488.jpg.webp&q=75" alt="《新聞之夜》節目訪談截圖：喬安妮身穿紅色上衣、黑色長褲，腳踩紅色高跟鞋；她對面坐著維多利亞·德比希爾，後者身穿黑白格紋洋裝，腳踩黑色高跟鞋。"></div><p align="center"><em>《新聞之夜》節目訪談截圖：喬安妮身穿紅色上衣、黑色長褲，腳踩紅色高跟鞋；她對面坐著維多利亞·德比希爾，後者身穿黑白格紋洋裝，腳踩黑色高跟鞋。</em></p>
 
@@ -774,6 +788,8 @@
 
 美國總統與佛羅里達州的關係可追溯至四十多年前。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F094a%2Flive%2F582919a0-f4e6-11f1-b049-71404b6b1b11.jpg.webp&q=75" alt="4顆軟糖在一隻手上。"></div><p align="center"><em>4顆軟糖在一隻手上。</em></p>
+
 1985年，特朗普買下位於棕櫚灘島的豪華豪宅馬阿拉歌，距離多拉爾約一小時車程。「佛羅里達對特朗普一直很重要。但最初，他的焦點在馬阿拉歌，自第一任期以來，他就把它當作『冬季白宮』。」《邁阿密先驅報》記者克萊爾·赫德爾斯（Claire Heddles）今年3月告訴BBC西語部。
 
 1990年代初，特朗普試圖把廣大莊園分割成較小地塊，但因產權契約限制而未能如願，該契約將其保護為歷史地標。這促使他把物業轉為僅限會員的私人俱樂部。
@@ -903,6 +919,8 @@
 圖像加註文字， 圖為大衛羅蘭出席2018年尤金妮公主的婚禮
 
 電郵也顯示，2019年9月，宮方將指控轉交給當時的盧森堡總理澤維爾·貝特爾（Xavier Bettel），而羅蘭父子的私人銀行哈維蘭銀行（Banque Havilland）總部設於該國。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F094a%2Flive%2F582919a0-f4e6-11f1-b049-71404b6b1b11.jpg.webp&q=75" alt="4顆軟糖在一隻手上。"></div><p align="center"><em>4顆軟糖在一隻手上。</em></p>
 
 貝特爾向BBC確認收到宮方警告。他表示已轉交盧森堡銀行監管機構CSSF，該機構寫信給原始舉報人要求查看證據。
 
@@ -1070,6 +1088,8 @@
 
 被視為代表全球法輪功組織發言的團體「法輪大法信息中心」（FDIC）於週五就事件 發出新聞稿 ，表示據現場多名目擊者說法，聯邦探員「突襲」校園及數處私人住所蒐集文件，稱而這類目的可以透過傳票輕易達成。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F094a%2Flive%2F582919a0-f4e6-11f1-b049-71404b6b1b11.jpg.webp&q=75" alt="4顆軟糖在一隻手上。"></div><p align="center"><em>4顆軟糖在一隻手上。</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc7e9%2Flive%2F2329d3f0-f7ae-11f1-b26d-ad117c60d271.png.webp&q=75" alt="Aapple Wong and Shing Xuen smile while on a boat cruise on a river"></div><p align="center"><em>Aapple Wong and Shing Xuen smile while on a boat cruise on a river</em></p>
 
 新聞稿稱，搜查行動令很多在校園內的學生「感到害怕」。
@@ -1125,6 +1145,8 @@
 她告訴當地媒體，他的親友們很慶幸能聚在一起共同哀悼，並親自向他致敬。
 
 梁傑財的家人表示，他們希望他的死亡能促進不同社群團結，而不是造成分裂。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F094a%2Flive%2F582919a0-f4e6-11f1-b049-71404b6b1b11.jpg.webp&q=75" alt="4顆軟糖在一隻手上。"></div><p align="center"><em>4顆軟糖在一隻手上。</em></p>
 
 吳律師向BBC表示：「他們想傳達團結一致的訊息。」
 
@@ -1203,6 +1225,8 @@ G20峰會的設定從一開始就與危機綁定。2008年國際金融危機爆�
 而今年的峰會格外令人關注。去年約翰內斯堡峰會，美國缺席；今年則輪到特朗普政府做東，議程被收攏為放寬監管促增長、保障能源供應與價格、推動人工智能創新三條主軸。
 
 不過，卡內基國際和平基金會的分析認為，華盛頓在很大程度上把這次峰會當作「習特會」的背景板，特朗普想把成果做成展示他與習近平「良好個人關係」的舞台。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F094a%2Flive%2F582919a0-f4e6-11f1-b049-71404b6b1b11.jpg.webp&q=75" alt="4顆軟糖在一隻手上。"></div><p align="center"><em>4顆軟糖在一隻手上。</em></p>
 
 比宣言更早到來的懸念，是在週日的邁阿密機場。
 

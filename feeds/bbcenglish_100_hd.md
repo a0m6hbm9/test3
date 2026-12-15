@@ -54,19 +54,19 @@ Blake Dowling and Archie Rycroft had been on trial at Leeds Crown Court over Chl
 
 
 ---
-### Investment firm AJ Bell latest to be hit by suspected cyber-attack
-
-*2026-12-14 17:52*
-
-The firm says it has "identified a security incident" and is contacting affected customers.
-
-
----
 ### UK electric vehicle sales target to be cut by government
 
 *2026-12-14 22:02*
 
 New petrol or diesel cars are due to be phased out by 2030 and by 2035 all new cars must be zero emission.
+
+
+---
+### Investment firm AJ Bell latest to be hit by suspected cyber-attack
+
+*2026-12-14 17:52*
+
+The firm says it has "identified a security incident" and is contacting affected customers.
 
 
 ---
@@ -86,11 +86,11 @@ The legendary philanthropist's wife gets $100m and each of his three children wi
 
 
 ---
-### Russia confirms Christmas and New Year ceasefires in Ukraine
+### Town's entire police force resigns after 70-year-old woman tasered in traffic stop
 
-*2026-12-14 16:23*
+*2026-12-15 00:25*
 
-If the December and January ceasefires are observed, Ukraine will have a total of six days of respite.
+A tiny Oklahoma town is grappling with the fallout after an elderly woman was pepper-sprayed and tasered.
 
 
 ---
@@ -150,7 +150,7 @@ Some Europeans dream of not relying on the US to reach the stars - but that come
 
 
 ---
-### First major redesign of Euro banknotes revealed
+### First major redesign of euro banknotes revealed
 
 *2026-12-15 02:21*
 
@@ -163,6 +163,14 @@ Birds and rivers feature on the first overhaul of the pan-European currency that
 *2026-12-15 02:18*
 
 There is still no successor for the Secretary General, who leaves the role at the end of this month.
+
+
+---
+### Russia confirms Christmas and New Year ceasefires in Ukraine
+
+*2026-12-14 16:23*
+
+If the December and January ceasefires are observed, Ukraine will have a total of six days of respite.
 
 
 ---
@@ -179,14 +187,6 @@ Baroness Anne Longfield warns that similar abuse is "still happening now" as the
 *2026-12-14 18:53*
 
 The TV presenter passed away on 10 December at the age of 67, after a career spanning decades
-
-
----
-### BP agrees $3.6bn deal to exit North Sea after 60 years
-
-*2026-12-14 12:31*
-
-The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.
 
 
 ---

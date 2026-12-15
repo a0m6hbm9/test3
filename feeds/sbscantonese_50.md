@@ -1,3 +1,11 @@
+### 全澳氣溫持續飆升 專家警告首府城市遲早現50度高溫
+
+*2026-12-15 14:15*
+
+最新大型氣候報告警告，澳洲未來二三十年，部份首府城市可能出現攝氏 50 度的極端高溫天氣。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### 反對黨促簡化建築規範 專家憂能源及無障礙標準倒退
 
 *2026-12-15 12:51*
@@ -387,11 +395,3 @@ From food relief to trauma-informed support for children — Australia's communi
 *2026-12-09 12:00*
 
 臉上出現黑斑或雀斑，不少人會感到困擾，尤其女士更希望透過護膚產品改善膚色。市面上美白淡斑產品種類繁多，哪些成份真正有效？又是否適合不同膚質使用？ #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 許智峯感謝聯邦警察提供保護 呼籲澳洲堅定抵抗外國干預
-
-*2026-12-09 11:43*
-
-前香港立法會議員、澳洲律師許智峯 (Ted Hui) 證實，警方在公布拘捕一名懷疑中國間諜的消息前，曾與他聯絡。由於案件進入司法程序，他不就證據或相關指控作出評論。 #sbsaudiopodcast #sbscantonese #cantonese

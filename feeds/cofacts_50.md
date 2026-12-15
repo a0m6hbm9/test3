@@ -1,3 +1,83 @@
+### https://today.line.me/tw/v3/article/GgNPaaL
+
+*2026-12-15 03:49｜Cofacts 真的假的（社群查核資料）*
+
+https://today.line.me/tw/v3/article/GgNPaaL
+
+
+---
+### [Apple 扣款提醒]您的 Apple ID出現一筆待處理扣款，請儘速確認
+
+*2026-12-15 03:46｜Cofacts 真的假的（社群查核資料）*
+
+[Apple 扣款提醒]您的 Apple ID出現一筆待處理扣款，請儘速確認
+
+為確保您的權益與帳戶安全，請於期限內核對以下交易資訊。
+
+2026/12/14，一筆 Apple 訂單送出後將自動扣款
+
+總計金額：NT$12, 000
+
+狀態：自動請款
+
+此筆請款被標記的原因有兩點：一是與您過往的消費習慣不符，二是登入裝置出現異常。為保障您的帳戶安全並避免系統鎖定ID，請儘速聯絡Apple 支援中心客服。
+
+期限：2026/12/14
+
+請依您的實際情況處理：
+
+若為本人正常購買，請勿繼續手動嘗試付款，系統將依綁定的「信用卡/金融卡」自動扣款
+
+若您並未授權此筆交易，您的帳號密碼可能已經外洩，
+
+LINE 支援 ID ：@758uhlne
+
+
+---
+### 網友傳來一份國家發展委員會人口推估的網頁資料，細看一下嚇了一大跳，去年2025年出生約10.7萬人，今年2026年預估9.4萬人，明年2027年預估8.5萬，2…
+
+*2026-12-15 03:43｜Cofacts 真的假的（社群查核資料）*
+
+網友傳來一份國家發展委員會人口推估的網頁資料，細看一下嚇了一大跳，去年2025年出生約10.7萬人，今年2026年預估9.4萬人，明年2027年預估8.5萬，2030年預估7.9萬人，2034年6.9萬人，2040年5.9萬人，2056年4.8萬人，2061年3.9萬人，2068年2.9萬人，最後推估2075年全年只有2.6萬人出生，綜合推估當年全台灣人口剩下不到1215萬人，而且人口年齡結構偏向老化，那台灣相對於對岸，還有多大的競爭力呢？
+
+\#政府力推的獎勵生育措施真的沒什麼效用啊
+
+https://pop-proj.ndc.gov.tw/Custom_Fast_Statistics_Search.aspx?d=H08&m=81&n=235&sms=10365&fbclid=IwZnRzaAWNkQVleHRuA2FlbQIxMQBwZG9mBWZkaWQWUUIimwMLF7Ztmb7vS-S6U8_vks-SyXNydGMGYXBwX2lkCjY2Mjg1NjgzNzkAAR9atQQUeuMFXlFi4IhzBFjKbm3Q4aj80dDkBo-NxWp0Zpd2l-C3B3RDzDn4ag_aem_XkFp-8BmEzwoTNk7F5lzqA
+
+
+---
+### https://youtube.com/shorts/-ePw2qLRBa8?is=teMO4Lw0qLif6xLM
+
+*2026-12-15 03:39｜Cofacts 真的假的（社群查核資料）*
+
+https://youtube.com/shorts/-ePw2qLRBa8?is=teMO4Lw0qLif6xLM
+
+
+---
+### 這影片說的是Kensington這城市、在那里?
+
+*2026-12-15 03:39｜Cofacts 真的假的（社群查核資料）*
+
+這影片說的是Kensington這城市、在那里?
+
+
+---
+### https://youtube.com/shorts/oPzkzNfvaY0?si=f-6RBzvlnCxerZqq
+
+*2026-12-15 03:14｜Cofacts 真的假的（社群查核資料）*
+
+https://youtube.com/shorts/oPzkzNfvaY0?si=f-6RBzvlnCxerZqq
+
+
+---
+### https://www.facebook.com/share/v/1BHbbHMV4u/
+
+*2026-12-15 03:13｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/v/1BHbbHMV4u/
+
+
+---
 ### https://youtu.be/fVAmJZJnhi8?si=RHnEZ4K_fW93UiPC
 
 *2026-12-15 03:04｜Cofacts 真的假的（社群查核資料）*
@@ -857,125 +937,3 @@ https://search.app/3rr5JcbRKHT1uosx8
 *2026-12-14 09:30｜Cofacts 真的假的（社群查核資料）*
 
 https://www.threads.com/share/_vdKIDeh0
-
-
----
-### 電話是-0277571494也是詐騙對嗎
-
-*2026-12-14 09:30｜Cofacts 真的假的（社群查核資料）*
-
-電話是-0277571494也是詐騙對嗎
-
-
----
-### 現代紫微斗數」線上體驗課通常是由「科技紫微網」創辦人張盛舒推出的約 1.5 小時線上入門課，主打把傳統紫微斗數簡化為「12 宮＋14 主星」模型，用來認識自己與…
-
-*2026-12-14 09:27｜Cofacts 真的假的（社群查核資料）*
-
-現代紫微斗數」線上體驗課通常是由「科技紫微網」創辦人張盛舒推出的約 1.5 小時線上入門課，主打把傳統紫微斗數簡化為「12 宮＋14 主星」模型，用來認識自己與理解人際互動。
-
-這是詐騙嗎
-
-
----
-### https://www.facebook.com/share/v/1CsSE28XBb/
-
-*2026-12-14 09:18｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/v/1CsSE28XBb/
-
-
----
-### 我帶來的 徒子徒孫
-
-*2026-12-14 09:18｜Cofacts 真的假的（社群查核資料）*
-
-我帶來的 徒子徒孫
-
-個個背叛我
-
-只剩民進黨在反共
-
-PHOTOGRID
-
-
----
-### https://www.tkww.hk/a/202506/05/AP684120ace4b0fbda9a202e95.html
-
-*2026-12-14 09:18｜Cofacts 真的假的（社群查核資料）*
-
-https://www.tkww.hk/a/202506/05/AP684120ace4b0fbda9a202e95.html
-
-
----
-### 親愛的臺灣鄉親
-
-*2026-12-14 09:16｜Cofacts 真的假的（社群查核資料）*
-
-親愛的臺灣鄉親
-
-不知道你家附近
-
-約有沒有看到這種裝置?
-
-15公分
-
-聽說每年收租約15,000元
-
-而且輻射線、電磁波超高
-
-錢都鄰居在賺
-
-在附近會生病!
-
-病都你在生
-
-安餒甘賀?
-
-法務部調查局
-
-看到就打這些電話!
-
-國家通訊傳播委員會
-
-(NCC)
-
-24小時檢舉專線
-
-0800-007-007
-
-線上檢舉信箱
-
-service@mjib.gov.tw
-
-或至調查局官網 www.mjib.gov.tw
-
-「陳情檢舉信箱」填寫
-
-免付費服務與檢舉專線
-
-0800-177-177 (02) 2343-3994
-
-各區監理處專線(直接負責現場查與取締)
-
-北區監理處、北、北、桃、宜、花、馬) (02)3343-8932
-
-中區監理處竹、苗、中、彰、投、雲) (04) 2250-0250
-
-南區監理處(嘉、南、高、屏、東、澎、金) (07)859-9260
-
-線上陳情系統:至NCC官網www.ncc.gov.tw
-
-守護家園,檢舉不容忍!
-
-一起打造
-
-更健康的生活環境
-
-
----
-### https://www.threads.com/share/_1e7nekEg
-
-*2026-12-14 09:16｜Cofacts 真的假的（社群查核資料）*
-
-https://www.threads.com/share/_1e7nekEg

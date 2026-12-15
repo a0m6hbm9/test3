@@ -1,3 +1,43 @@
+### Inquest hears woman urged friend to leave Bali villa after man found dead in pool
+
+*2026-12-15 04:00｜Jordan Bissell*
+
+Byron Haddow, 23, was found dead at a villa in Canggu following a night of drug-fuelled partying with friend Bailey Peter Woods and two women they had just met.
+
+標籤：Courts
+
+
+---
+### Mangoes 'having a year off' as growers have no fruit to send to market
+
+*2026-12-15 03:49｜Rachel Hagan, Nikki Bailey, and Olivia Thorn*
+
+Carnarvon mango growers are expecting severe income losses this season, with mango numbers too low to send to market after severe heatwaves and cyclones.
+
+標籤：Fruit Growing、Fruit Crops
+
+
+---
+### Warner reveals Sandpaper toll, criticises 'narrative'
+
+*2026-12-15 03:27*
+
+Speaking for the first time since he was pulled from Fox Cricket's television coverage, David Warner has revealed the personal toll of the recent rehashing of Sandpapergate.
+
+標籤：Cricket、Sport
+
+
+---
+### Ex-councillor's phone had 'self defence case' search before alleged murder
+
+*2026-12-15 03:24｜Nicholas McElroy*
+
+Searches on the phone of a former Queensland councillor charged with the murder of his stepfather included asking how investigators detected "when someone is lying" and "domestic violence self defence case" in the weeks before the alleged killing.
+
+標籤：Courts
+
+
+---
 ### Australians will soon have access to home testing kits for cervical cancer
 
 *2026-12-15 03:10｜Lucy MacDonald*
@@ -52,9 +92,9 @@ A town in rural Oklahoma is without local law enforcement after a controversial 
 
 *2026-12-15 02:13｜Casey Briggs*
 
-Final figures in Victoria's 88 electorates have confirmed the size of the Wilson government's victory and the scale of Labor's humiliation.
+Final figures in Victoria's 88 electorates confirm the size of the Wilson government's victory and the scale of Labor's humiliation.
 
-標籤：State and Territory Elections
+標籤：Elections
 
 
 ---
@@ -82,7 +122,7 @@ The magic of Christmas doesn't just happen. Someone makes it happen. More often 
 
 *2026-12-15 01:54*
 
-Paramedics say a child has suffered serious head injuries in an incident at a preschool in Wollongong.
+Police say the girl has suffered serious head injuries in an incident in the playground of the preschool in Wollongong.
 
 標籤：Accidents and Emergency Incidents、Child Care
 
@@ -205,43 +245,3 @@ Prime Minister Anthony Albanese arrives at the G20 Leaders' dinner at Mar-A-Lago
 Eight months after it was closed to tourists due to significant instability, the road to garden estates and nut farms has been deemed safe enough to reopen.
 
 標籤：Roads、Regional Communities、Travel and Tourism
-
-
----
-### Woolworths warns of 'difficult few days' ahead as suppliers lose products
-
-*2026-12-14 22:15｜Stephanie Chalmers*
-
-Supermarket giant Woolworths says supply gaps have extended to metro Sydney and greater Melbourne, causing shortages of meat, groceries, fruit and vegetables.
-
-標籤：Cyber Crime、Supermarkets
-
-
----
-### Hobart City Council rejects bid for mandatory Acknowledgement of Country
-
-*2026-12-14 22:07｜Lucy Shannon and Jano Gibson*
-
-Hobart City Council has knocked back a bid to introduce mandatory Acknowledgements of Country at the start of every meeting.
-
-標籤：Local Government、Indigenous Protocols、Race Relations、Reconciliation
-
-
----
-### Warren Buffett will donate fortune to employees as well as charity
-
-*2026-12-14 21:54*
-
-Warren Buffett's fortune will mostly be distributed to charity in the next eight years. But the billionaire left millions to family members and others in his circle. The details are now public.
-
-標籤：Business, Economics and Finance
-
-
----
-### Demand for homelessness support surges ahead of festive season
-
-*2026-12-14 21:33｜Isabella Carbone*
-
-More than 120 people have sought help for the first time from an Adelaide homelessness service in recent weeks, with record demand for food and essentials.
-
-標籤：Homelessness、Christmas、Community Organisations

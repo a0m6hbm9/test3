@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title><![CDATA[ABC News English（澳洲廣播公司英文）]]></title>
-  <updated>2026-12-15T03:10:38+00:00</updated>
+  <updated>2026-12-15T04:00:09+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,61 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-15/byron-haddow-inquest-bali-villa-death/107502040</id>
+    <title><![CDATA[Inquest hears woman urged friend to leave Bali villa after man found dead in pool]]></title>
+    <updated>2026-12-15T04:00:09+00:00</updated>
+    <author>
+      <name>Jordan Bissell</name>
+    </author>
+    <content type="html"><![CDATA[<p>Byron Haddow, 23, was found dead at a villa in Canggu following a night of drug-fuelled partying with friend Bailey Peter Woods and two women they had just met.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-15/byron-haddow-inquest-bali-villa-death/107502040"/>
+    <summary><![CDATA[Byron Haddow, 23, was found dead at a villa in Canggu following a night of drug-fuelled partying with friend Bailey Peter Woods and two women they had just met.]]></summary>
+    <category term="Courts"/>
+    <published>2026-12-15T04:00:09+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-15/mango-growers-fruitless-season-in-gascoyne-wa-heatwaves-cyclones/107471544</id>
+    <title><![CDATA[Mangoes 'having a year off' as growers have no fruit to send to market]]></title>
+    <updated>2026-12-15T03:49:40+00:00</updated>
+    <author>
+      <name>Rachel Hagan, Nikki Bailey, and Olivia Thorn</name>
+    </author>
+    <content type="html"><![CDATA[<p>Carnarvon mango growers are expecting severe income losses this season, with mango numbers too low to send to market after severe heatwaves and cyclones.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-15/mango-growers-fruitless-season-in-gascoyne-wa-heatwaves-cyclones/107471544"/>
+    <summary><![CDATA[Carnarvon mango growers are expecting severe income losses this season, with mango numbers too low to send to market after severe heatwaves and cyclones.]]></summary>
+    <category term="Fruit Growing"/>
+    <category term="Fruit Crops"/>
+    <published>2026-12-15T03:49:40+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-15/dave-warner-pat-cummins-usman-khawaja-sandpaper/107502148</id>
+    <title><![CDATA[Warner reveals Sandpaper toll, criticises 'narrative']]></title>
+    <updated>2026-12-15T03:27:06+00:00</updated>
+    <content type="html"><![CDATA[<p>Speaking for the first time since he was pulled from Fox Cricket's television coverage, David Warner has revealed the personal toll of the recent rehashing of Sandpapergate.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-15/dave-warner-pat-cummins-usman-khawaja-sandpaper/107502148"/>
+    <summary><![CDATA[Speaking for the first time since he was pulled from Fox Cricket's television coverage, David Warner has revealed the personal toll of the recent rehashing of Sandpapergate.]]></summary>
+    <category term="Cricket"/>
+    <category term="Sport"/>
+    <published>2026-12-15T03:27:06+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-15/ryan-bayldon-lumsden-trial-google-searches-detailed/107496274</id>
+    <title><![CDATA[Ex-councillor's phone had 'self defence case' search before alleged murder]]></title>
+    <updated>2026-12-15T03:24:57+00:00</updated>
+    <author>
+      <name>Nicholas McElroy</name>
+    </author>
+    <content type="html"><![CDATA[<p>Searches on the phone of a former Queensland councillor charged with the murder of his stepfather included asking how investigators detected "when someone is lying" and "domestic violence self defence case" in the weeks before the alleged killing.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-15/ryan-bayldon-lumsden-trial-google-searches-detailed/107496274"/>
+    <summary><![CDATA[Searches on the phone of a former Queensland councillor charged with the murder of his stepfather included asking how investigators detected "when someone is lying" and "domestic violence self defence case" in the weeks before the alleged killing.]]></summary>
+    <category term="Courts"/>
+    <published>2026-12-15T03:24:57+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-15/cervical-cancer-home-screening-option/107500974</id>
     <title><![CDATA[Australians will soon have access to home testing kits for cervical cancer]]></title>
@@ -93,11 +148,11 @@
     <author>
       <name>Casey Briggs</name>
     </author>
-    <content type="html"><![CDATA[<p>Final figures in Victoria's 88 electorates have confirmed the size of the Wilson government's victory and the scale of Labor's humiliation.
+    <content type="html"><![CDATA[<p>Final figures in Victoria's 88 electorates confirm the size of the Wilson government's victory and the scale of Labor's humiliation.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-15/victoria-election-final-results-analysis-casey-briggs/107500520"/>
-    <summary><![CDATA[Final figures in Victoria's 88 electorates have confirmed the size of the Wilson government's victory and the scale of Labor's humiliation.]]></summary>
-    <category term="State and Territory Elections"/>
+    <summary><![CDATA[Final figures in Victoria's 88 electorates confirm the size of the Wilson government's victory and the scale of Labor's humiliation.]]></summary>
+    <category term="Elections"/>
     <published>2026-12-15T02:13:23+00:00</published>
   </entry>
   <entry>
@@ -135,10 +190,10 @@
     <id>https://www.abc.net.au/news/2026-12-15/child-seriously-injured-at-wollongong-preschool/107501616</id>
     <title><![CDATA[Child seriously injured at Wollongong preschool]]></title>
     <updated>2026-12-15T01:54:03+00:00</updated>
-    <content type="html"><![CDATA[<p>Paramedics say a child has suffered serious head injuries in an incident at a preschool in Wollongong.
+    <content type="html"><![CDATA[<p>Police say the girl has suffered serious head injuries in an incident in the playground of the preschool in Wollongong.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-15/child-seriously-injured-at-wollongong-preschool/107501616"/>
-    <summary><![CDATA[Paramedics say a child has suffered serious head injuries in an incident at a preschool in Wollongong.]]></summary>
+    <summary><![CDATA[Police say the girl has suffered serious head injuries in an incident in the playground of the preschool in Wollongong.]]></summary>
     <category term="Accidents and Emergency Incidents"/>
     <category term="Child Care"/>
     <published>2026-12-15T01:54:03+00:00</published>
@@ -319,64 +374,5 @@
     <category term="Regional Communities"/>
     <category term="Travel and Tourism"/>
     <published>2026-12-14T22:16:02+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-15/woolworths-supply-gap-grocery-shortages/107500080</id>
-    <title><![CDATA[Woolworths warns of 'difficult few days' ahead as suppliers lose products]]></title>
-    <updated>2026-12-14T22:15:14+00:00</updated>
-    <author>
-      <name>Stephanie Chalmers</name>
-    </author>
-    <content type="html"><![CDATA[<p>Supermarket giant Woolworths says supply gaps have extended to metro Sydney and greater Melbourne, causing shortages of meat, groceries, fruit and vegetables.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-15/woolworths-supply-gap-grocery-shortages/107500080"/>
-    <summary><![CDATA[Supermarket giant Woolworths says supply gaps have extended to metro Sydney and greater Melbourne, causing shortages of meat, groceries, fruit and vegetables.]]></summary>
-    <category term="Cyber Crime"/>
-    <category term="Supermarkets"/>
-    <published>2026-12-14T22:15:14+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-15/hobart-council-acknowledgement-of-country-mandatory/107495796</id>
-    <title><![CDATA[Hobart City Council rejects bid for mandatory Acknowledgement of Country]]></title>
-    <updated>2026-12-14T22:07:37+00:00</updated>
-    <author>
-      <name>Lucy Shannon and Jano Gibson</name>
-    </author>
-    <content type="html"><![CDATA[<p>Hobart City Council has knocked back a bid to introduce mandatory Acknowledgements of Country at the start of every meeting.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-15/hobart-council-acknowledgement-of-country-mandatory/107495796"/>
-    <summary><![CDATA[Hobart City Council has knocked back a bid to introduce mandatory Acknowledgements of Country at the start of every meeting.]]></summary>
-    <category term="Local Government"/>
-    <category term="Indigenous Protocols"/>
-    <category term="Race Relations"/>
-    <category term="Reconciliation"/>
-    <published>2026-12-14T22:07:37+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-15/warren-buffett-leaves-millions-to-longtime-employees/107500006</id>
-    <title><![CDATA[Warren Buffett will donate fortune to employees as well as charity]]></title>
-    <updated>2026-12-14T21:54:04+00:00</updated>
-    <content type="html"><![CDATA[<p>Warren Buffett's fortune will mostly be distributed to charity in the next eight years. But the billionaire left millions to family members and others in his circle. The details are now public.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-15/warren-buffett-leaves-millions-to-longtime-employees/107500006"/>
-    <summary><![CDATA[Warren Buffett's fortune will mostly be distributed to charity in the next eight years. But the billionaire left millions to family members and others in his circle. The details are now public.]]></summary>
-    <category term="Business, Economics and Finance"/>
-    <published>2026-12-14T21:54:04+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-15/sa-hutt-street-homelessness-christmas-demand-surge/107497356</id>
-    <title><![CDATA[Demand for homelessness support surges ahead of festive season]]></title>
-    <updated>2026-12-14T21:33:23+00:00</updated>
-    <author>
-      <name>Isabella Carbone</name>
-    </author>
-    <content type="html"><![CDATA[<p>More than 120 people have sought help for the first time from an Adelaide homelessness service in recent weeks, with record demand for food and essentials.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-15/sa-hutt-street-homelessness-christmas-demand-surge/107497356"/>
-    <summary><![CDATA[More than 120 people have sought help for the first time from an Adelaide homelessness service in recent weeks, with record demand for food and essentials.]]></summary>
-    <category term="Homelessness"/>
-    <category term="Christmas"/>
-    <category term="Community Organisations"/>
-    <published>2026-12-14T21:33:23+00:00</published>
   </entry>
 </feed>

@@ -1,3 +1,45 @@
+### John Lee hails record number of non-local firms in HK
+
+*2026-12-15 11:24*
+
+added by RTHK
+
+John Lee hails record number of non-local firms in HK
+
+2026-12-15 HKT 11:24
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881574_1_20261215110056.jpg?w=1200&ssl=1&quality=75" alt="John Lee says Hong Kong serves as a safe haven for global capital. Photo: RTHK"></div>
+
+John Lee says Hong Kong serves as a safe haven for global capital. Photo: RTHK
+
+Chief Executive John Lee on Tuesday announced that the number of companies with parent corporations outside of Hong Kong had reached a record 11,810 this year, up 740, or seven percent, from last year. It marked the third consecutive year of record highs and above the four to five percent annual growth target set in the SAR's first five-year plan. Lee said companies from both advanced and emerging economies increased, with firms from the Middle East up 19 percent, Singapore up more than 14 percent, Australia up nearly 10 percent, Switzerland up nine percent, the United States up six percent and Chinese mainland enterprises up 14 percent. Among the top five sectors, information technology services, plus finance and banking saw the biggest rises, up 23 percent and 13 percent respectively, Lee said. He added this provided strong momentum for Hong Kong's work to consolidate its status as an international financial centre and speed up its development as a global innovation and technology hub. He said the number of Hong Kong start-ups also reached a record of more than 5,654, up 433, or eight percent, year on year. "The government's impressive track record in attracting investment shows global investors are continuing to expand their footprint in Hong Kong, with confidence in the city only growing stronger," he said. He added that Hong Kong, under "One Country, Two Systems," enjoyed the advantages of being closely connected to the mainland while open to the world, and served as a safe haven for global capital. Lee said the government published the SAR's first five-year plan in September this year, aligning proactively with the national 15th Five-Year Plan and setting out a blueprint for the region's economic and social development. Under the plan, he said, the government would encourage small and medium enterprises to upgrade and transform, digitalise and adopt emerging technologies through flexible funding, capability building, training and promotion support, strengthening their capabilities in e-commerce operations and brand development. He added the government was working with the Ministry of Commerce and relevant mainland authorities to promote a comprehensive upgrade of Cepa, deepening co-operation in the services sector so that Hong Kong enterprises and professional services could tap the mainland market with more preferential treatment.
+
+Edited by Tony Sabine
+
+
+---
+### HK and regional markets see red in Oracle reading
+
+*2026-12-15 11:01*
+
+Asian shares slipped on Tuesday as Oracle's earnings failed to ease concerns about the sustainability of the AI boo...
+
+added by RTHK
+
+HK and regional markets see red in Oracle reading
+
+2026-12-15 HKT 11:01
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881568_1_20261215104007.jpg?w=1200&ssl=1&quality=75" alt="The Hang Seng Index opened down 282 points, or 1.26 percent, at 22,050 in Hong Kong on Tuesday. File photo: Reuters"></div>
+
+The Hang Seng Index opened down 282 points, or 1.26 percent, at 22,050 in Hong Kong on Tuesday. File photo: Reuters
+
+Asian shares slipped on Tuesday as Oracle's earnings failed to ease concerns about the sustainability of the AI boom, which knocked Nvidia and Wall Street overnight, while the dollar and US Treasuries gained as investors sought safety. In Hong Kong, the benchmark Hang Seng Index opened down 282 points, or 1.26 percent, at 22,050. The tech index fell 52 points, or 1.44 percent, to 3,580 while the China enterprises index was 77 points, or 1.02 percent, lower at 7,510. On the mainland, the Shanghai Composite Index opened down 17 points, or 0.47 percent, at 3,615. The Shenzhen Component Index slipped 58 points, or 0.54 percent, to 10,690 while the ChiNext Index fell 14 points, or 0.64 percent, at 2,307. In Tokyo, the Nikkei opened 320 points, or 0.54 percent, at 58,363, with losses widening to 597 points at one stage before lunch as the 225 benchmark was weighed down by losses at chip-testing equipment maker Advantest, chip-making tool manufacturer Tokyo Electron and silicon-wafer maker Shin-Etsu Chemical. In Seoul, the Kospi slipped 26 points, or 0.5 percent, to open at 5,105 and plunged soon after that to be 176 points down at one stage before noon, with market heavyweight SK Hynix down nearly three percent. The slip in regional market openings came as AI jitters returned to Wall Street overnight with Nvidia shares falling 3.1 percent to drag the S&P 500 into the red, as worries over export violations grew ahead of US Commerce Secretary Howard Lutnick's senate testimony on Thursday about China's access to top AI chips. Meanwhile, cloud service provider Oracle reported second-quarter revenue that topped estimates, but said its contracted backlog fell after new US rules on remote access to advanced AI chips. "Oracle results beat but AI-trade bearishness may be hard to shake," said Kyle Rodda, senior financial market analyst at Capital.com. "Market participants remain anxious about the AI trade and the risk the boom could be turning into some sort of a bust that drags down the rest of the economy with it." The safe-haven dollar and US Treasuries continued to draw demand as stocks struggled. Investors will focus on producer price data for November, due to be released later on Tuesday, for more signs of whether price pressures are worsening. The greenback pushed to fresh peaks against major peers on Tuesday, with the yen hovering near its four-month trough of 161.915 per dollar. The two-year US Treasury note yield, which typically moves in step with Fed interest rate expectations, was on track for a fifth session of decline at 4.7274 percent. The yield on benchmark US 10-year notes dipped to 4.8552 percent. On the geopolitical front, President Xi Jinping said at the G20 summit in Florida that protectionism hurts jobs and competitiveness while his US counterpart, Donald Trump, extolled his tariff campaign as driving new investment and growth in the United States. (Agencies)
+
+Edited by Tony Sabine
+
+
+---
 ### Man dies in head-on crash and fire on Tai Po Road
 
 *2026-12-15 09:06*
@@ -8,7 +50,7 @@ Man dies in head-on crash and fire on Tai Po Road
 
 2026-12-15 HKT 09:06
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881551_1_20261215090700.jpg&q=75" alt="The accident happened on Tai Po Road and left one person dead. File photo: RTHK"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881551_1_20261215090700.jpg?w=1200&ssl=1&quality=75" alt="The accident happened on Tai Po Road and left one person dead. File photo: RTHK"></div>
 
 The accident happened on Tai Po Road and left one person dead. File photo: RTHK
 
@@ -28,7 +70,7 @@ Brazil mourns 'giant' Amazon activist Chief Raoni
 
 2026-12-15 HKT 08:13
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881548_1_20261215081325.jpg&q=75" alt="Raoni Metuktire was presented with France’s highest order of merit by French President Emmanuel Macron and Brazil's President Luiz Inacio Lula da Silva in 2024. File photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881548_1_20261215081325.jpg?w=1200&ssl=1&quality=75" alt="Raoni Metuktire was presented with France’s highest order of merit by French President Emmanuel Macron and Brazil's President Luiz Inacio Lula da Silva in 2024. File photo: Reuters"></div>
 
 Raoni Metuktire was presented with France’s highest order of merit by French President Emmanuel Macron and Brazil's President Luiz Inacio Lula da Silva in 2024. File photo: Reuters
 
@@ -48,7 +90,7 @@ Belgian police hunt partner of clothes-swap escapee
 
 2026-12-15 HKT 08:06
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881521_1_20261215011625.jpg&q=75" alt="Convicted murderer Jessica Lancini escaped during an unsupervised family visit, after swapping clothes with her eldest daughter. File photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881521_1_20261215011625.jpg?w=1200&ssl=1&quality=75" alt="Convicted murderer Jessica Lancini escaped during an unsupervised family visit, after swapping clothes with her eldest daughter. File photo: Reuters"></div>
 
 Convicted murderer Jessica Lancini escaped during an unsupervised family visit, after swapping clothes with her eldest daughter. File photo: Reuters
 
@@ -68,7 +110,7 @@ US judge dismisses case against James Comey
 
 2026-12-15 HKT 08:03
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881545_1_20261215080332.jpg&q=75" alt="A US federal judge dismissed the US Justice Department's case accusing former FBI director James Comey of leaking classified information in 2016. File photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881545_1_20261215080332.jpg?w=1200&ssl=1&quality=75" alt="A US federal judge dismissed the US Justice Department's case accusing former FBI director James Comey of leaking classified information in 2016. File photo: Reuters"></div>
 
 A US federal judge dismissed the US Justice Department's case accusing former FBI director James Comey of leaking classified information in 2016. File photo: Reuters
 
@@ -88,7 +130,7 @@ Manchester City lawyer 'confident' in financial appeal
 
 2026-12-15 HKT 07:45
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881541_1_20261215071118.jpg&q=75" alt="City deny wrongdoing and argue the commission's ruling contains material errors. File photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881541_1_20261215071118.jpg?w=1200&ssl=1&quality=75" alt="City deny wrongdoing and argue the commission's ruling contains material errors. File photo: Reuters"></div>
 
 City deny wrongdoing and argue the commission's ruling contains material errors. File photo: Reuters
 
@@ -108,7 +150,7 @@ Kinsky howler condemns Spurs to defeat at Hull
 
 2026-12-15 HKT 07:43
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881537_1_20261215062634.jpg&q=75" alt="An error from Tottenham Hotspur goalkeeper Antonin Kinsky gave Hull an early lead at the MKM Stadium. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881537_1_20261215062634.jpg?w=1200&ssl=1&quality=75" alt="An error from Tottenham Hotspur goalkeeper Antonin Kinsky gave Hull an early lead at the MKM Stadium. Photo: Reuters"></div>
 
 An error from Tottenham Hotspur goalkeeper Antonin Kinsky gave Hull an early lead at the MKM Stadium. Photo: Reuters
 
@@ -130,7 +172,7 @@ French PM survives new no-confidence votes over budget
 
 2026-12-15 HKT 07:41
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881525_2_20261215074115.jpg&q=75" alt="Sebastien Lecornu survived four no-confidence votes over his use of special constitutional powers to ram through the budget without a vote in parliament. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881525_2_20261215074115.jpg?w=1200&ssl=1&quality=75" alt="Sebastien Lecornu survived four no-confidence votes over his use of special constitutional powers to ram through the budget without a vote in parliament. Photo: Reuters"></div>
 
 Sebastien Lecornu survived four no-confidence votes over his use of special constitutional powers to ram through the budget without a vote in parliament. Photo: Reuters
 
@@ -152,7 +194,7 @@ DPRK to revise nuclear buildup plans amid 'threats'
 
 2026-12-15 HKT 07:33
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881544_1_20261215073359.jpg&q=75" alt="Pyongyang said it is resetting its nuclear defence posture in response to growing military threats from the US, South Korea and Japan. File photo: KCNA via Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881544_1_20261215073359.jpg?w=1200&ssl=1&quality=75" alt="Pyongyang said it is resetting its nuclear defence posture in response to growing military threats from the US, South Korea and Japan. File photo: KCNA via Reuters"></div>
 
 Pyongyang said it is resetting its nuclear defence posture in response to growing military threats from the US, South Korea and Japan. File photo: KCNA via Reuters
 
@@ -172,7 +214,7 @@ Teen in Jacky Liang murder to be tried as adult
 
 2026-12-15 HKT 07:19
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881529_1_20261215051003.jpg&q=75" alt="The case of chef Jacky Liang has prompted angry protests across the US. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881529_1_20261215051003.jpg?w=1200&ssl=1&quality=75" alt="The case of chef Jacky Liang has prompted angry protests across the US. Photo: Reuters"></div>
 
 The case of chef Jacky Liang has prompted angry protests across the US. Photo: Reuters
 
@@ -194,7 +236,7 @@ Western leaders slam Putin over Ukraine at G20
 
 2026-12-15 HKT 07:09
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881540_1_20261215070910.jpg&q=75" alt="Putin told the G20 summit via video link that Russia did not invade Ukraine, but was seeking to respect the rights of people to exercise their right of self-determination. Photo: AFP"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881540_1_20261215070910.jpg?w=1200&ssl=1&quality=75" alt="Putin told the G20 summit via video link that Russia did not invade Ukraine, but was seeking to respect the rights of people to exercise their right of self-determination. Photo: AFP"></div>
 
 Putin told the G20 summit via video link that Russia did not invade Ukraine, but was seeking to respect the rights of people to exercise their right of self-determination. Photo: AFP
 
@@ -214,7 +256,7 @@ Xi calls for unfettered trade at G20 summit
 
 2026-12-15 HKT 06:48
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881528_2_20261215064848.jpg&q=75" alt="President Xi Jinping told world leaders at the G20 gathering in Miami that unfettered trade, not protectionism, is the key to a healthy global economy. Photo: Xinhua"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881528_2_20261215064848.jpg?w=1200&ssl=1&quality=75" alt="President Xi Jinping told world leaders at the G20 gathering in Miami that unfettered trade, not protectionism, is the key to a healthy global economy. Photo: Xinhua"></div>
 
 President Xi Jinping told world leaders at the G20 gathering in Miami that unfettered trade, not protectionism, is the key to a healthy global economy. Photo: Xinhua
 
@@ -236,7 +278,7 @@ Wall Street falls as AI worries persist
 
 2026-12-15 HKT 06:31
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881533_1_20261215055502.jpg&q=75" alt="The main indexes on Wall Street started the day well but ended down by more than one percent. File photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881533_1_20261215055502.jpg?w=1200&ssl=1&quality=75" alt="The main indexes on Wall Street started the day well but ended down by more than one percent. File photo: Reuters"></div>
 
 The main indexes on Wall Street started the day well but ended down by more than one percent. File photo: Reuters
 
@@ -256,7 +298,7 @@ Rescuers race to reach 57 trapped in India mine
 
 2026-12-14 HKT 22:42
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881505_1_20261214224235.jpg&q=75" alt="Relatives of trapped coal miners react as they wait for updates. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881505_1_20261214224235.jpg?w=1200&ssl=1&quality=75" alt="Relatives of trapped coal miners react as they wait for updates. Photo: Reuters"></div>
 
 Relatives of trapped coal miners react as they wait for updates. Photo: Reuters
 
@@ -274,7 +316,7 @@ LCSD vows accountability after venue death
 
 2026-12-14 HKT 21:30
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881496_1_20261214204650.jpg&q=75" alt="Leisure and Cultural Services Department Director Manda Chan offered her deepest condolences to the deceased’s family. Photo: RTHK"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881496_1_20261214204650.jpg?w=1200&ssl=1&quality=75" alt="Leisure and Cultural Services Department Director Manda Chan offered her deepest condolences to the deceased’s family. Photo: RTHK"></div>
 
 Leisure and Cultural Services Department Director Manda Chan offered her deepest condolences to the deceased’s family. Photo: RTHK
 
@@ -292,7 +334,7 @@ EU sanctions Iran Guards over fridge hacks
 
 2026-12-14 HKT 20:52
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881497_1_20261214205300.jpg&q=75" alt="Hackers crippled refrigeration systems across Europe in October, with 700 supermarkets in France alone going offline. File photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881497_1_20261214205300.jpg?w=1200&ssl=1&quality=75" alt="Hackers crippled refrigeration systems across Europe in October, with 700 supermarkets in France alone going offline. File photo: Reuters"></div>
 
 Hackers crippled refrigeration systems across Europe in October, with 700 supermarkets in France alone going offline. File photo: Reuters
 
@@ -328,7 +370,7 @@ HK, mainland markets hop up amid wait for summit talks
 
 2026-12-14 HKT 17:12
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881465_1_20261214162351.jpg&q=75" alt="The Hang Seng Index ended 104 points, or 0.5 percent, higher at 22,332 in Hong Kong on Monday. File photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881465_1_20261214162351.jpg?w=1200&ssl=1&quality=75" alt="The Hang Seng Index ended 104 points, or 0.5 percent, higher at 22,332 in Hong Kong on Monday. File photo: Reuters"></div>
 
 The Hang Seng Index ended 104 points, or 0.5 percent, higher at 22,332 in Hong Kong on Monday. File photo: Reuters
 
@@ -348,7 +390,7 @@ November surge helps visitor numbers surge past 2025
 
 2026-12-14 HKT 17:06
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881469_1_20261214162334.jpg&q=75" alt="The Tourism Board said cumulative visitor arrivals for the first 11 months of the year reached nearly 50.5 million. File photo: RTHK"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881469_1_20261214162334.jpg?w=1200&ssl=1&quality=75" alt="The Tourism Board said cumulative visitor arrivals for the first 11 months of the year reached nearly 50.5 million. File photo: RTHK"></div>
 
 The Tourism Board said cumulative visitor arrivals for the first 11 months of the year reached nearly 50.5 million. File photo: RTHK
 
@@ -368,7 +410,7 @@ UK accuses Russia of cyberattack on energy sector
 
 2026-12-14 HKT 16:49
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881472_1_20261214164941.jpg&q=75" alt="British PM Andy Burnham says his government was 'almost certain' Russia's security services launched cyber attacks on the UK energy sector. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881472_1_20261214164941.jpg?w=1200&ssl=1&quality=75" alt="British PM Andy Burnham says his government was 'almost certain' Russia's security services launched cyber attacks on the UK energy sector. Photo: Reuters"></div>
 
 British PM Andy Burnham says his government was 'almost certain' Russia's security services launched cyber attacks on the UK energy sector. Photo: Reuters
 
@@ -388,7 +430,7 @@ Three injured in Tsuen Wan food facility blast
 
 2026-12-14 HKT 16:44
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881470_1_20261214163504.jpg&q=75" alt="Preliminary investigations suggest that someone was cooking on an induction cooker, which triggered the blaze. File photo: RTHK"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881470_1_20261214163504.jpg?w=1200&ssl=1&quality=75" alt="Preliminary investigations suggest that someone was cooking on an induction cooker, which triggered the blaze. File photo: RTHK"></div>
 
 Preliminary investigations suggest that someone was cooking on an induction cooker, which triggered the blaze. File photo: RTHK
 
@@ -410,7 +452,7 @@ National academy vows full support for HK's I&T push
 
 2026-12-14 HKT 16:03
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881449_1_20261214133902.jpg&q=75" alt="Zhang Yuzhuo says seven Chinese Academy of Engineering academicians are already based in Hong Kong. Photo: RTHK"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881449_1_20261214133902.jpg?w=1200&ssl=1&quality=75" alt="Zhang Yuzhuo says seven Chinese Academy of Engineering academicians are already based in Hong Kong. Photo: RTHK"></div>
 
 Zhang Yuzhuo says seven Chinese Academy of Engineering academicians are already based in Hong Kong. Photo: RTHK
 
@@ -430,7 +472,7 @@ Officials urged to think out of box to deliver for HK
 
 2026-12-14 HKT 15:16
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881451_1_20261214151606.jpg&q=75" alt="John Lee says more than 1,000 civil servants attended the two-and-a-half-hour long seminar on Monday. Photo: RTHK"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881451_1_20261214151606.jpg?w=1200&ssl=1&quality=75" alt="John Lee says more than 1,000 civil servants attended the two-and-a-half-hour long seminar on Monday. Photo: RTHK"></div>
 
 John Lee says more than 1,000 civil servants attended the two-and-a-half-hour long seminar on Monday. Photo: RTHK
 
@@ -466,7 +508,7 @@ Two killed, 48 trapped in Indian coal mine blast
 
 2026-12-14 HKT 13:40
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881448_1_20261214133005.jpg&q=75" alt="Relatives await news of their loved ones outside the Chinakuri No. 3 Colliery near Asansol in West Bengal. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881448_1_20261214133005.jpg?w=1200&ssl=1&quality=75" alt="Relatives await news of their loved ones outside the Chinakuri No. 3 Colliery near Asansol in West Bengal. Photo: Reuters"></div>
 
 Relatives await news of their loved ones outside the Chinakuri No. 3 Colliery near Asansol in West Bengal. Photo: Reuters
 
@@ -486,7 +528,7 @@ Muslim-majority nations slam latest deadly Gaza strike
 
 2026-12-14 HKT 13:32
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881446_1_20261214130728.jpg&q=75" alt="A child mourns the killing of a local basketball player in an Israeli airstrike on the Maghazi refugee camp in Gaza Strip. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881446_1_20261214130728.jpg?w=1200&ssl=1&quality=75" alt="A child mourns the killing of a local basketball player in an Israeli airstrike on the Maghazi refugee camp in Gaza Strip. Photo: Reuters"></div>
 
 A child mourns the killing of a local basketball player in an Israeli airstrike on the Maghazi refugee camp in Gaza Strip. Photo: Reuters
 
@@ -506,7 +548,7 @@ Follow party lead on self-improvement, officials urged
 
 2026-12-14 HKT 13:23
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881434_2_20261214112336.jpg&q=75" alt="Liaison office director Zhou Ji says the seminar shows Beijing's support and care for the SAR. Photo: RTHK"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881434_2_20261214112336.jpg?w=1200&ssl=1&quality=75" alt="Liaison office director Zhou Ji says the seminar shows Beijing's support and care for the SAR. Photo: RTHK"></div>
 
 Liaison office director Zhou Ji says the seminar shows Beijing's support and care for the SAR. Photo: RTHK
 
@@ -528,7 +570,7 @@ Fifth Plenary Session of great significance: official
 
 2026-12-14 HKT 12:35
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881438_1_20261214115501.jpg&q=75" alt="Xie Chuntao highlighted the importance and urgency of full and rigorous Party self-governance. Photo: RTHK"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881438_1_20261214115501.jpg?w=1200&ssl=1&quality=75" alt="Xie Chuntao highlighted the importance and urgency of full and rigorous Party self-governance. Photo: RTHK"></div>
 
 Xie Chuntao highlighted the importance and urgency of full and rigorous Party self-governance. Photo: RTHK
 
@@ -564,11 +606,11 @@ Death spurs call for stricter checks at LCSD venues
 
 2026-12-14 HKT 11:55
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881432_1_20261214111649.jpg&q=75" alt="Vincent Cheng says the LCSD could also get venue managers to carry out checks before facilities are closed to the public every day. Photo: RTHK"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881432_1_20261214111649.jpg?w=1200&ssl=1&quality=75" alt="Vincent Cheng says the LCSD could also get venue managers to carry out checks before facilities are closed to the public every day. Photo: RTHK"></div>
 
 Vincent Cheng says the LCSD could also get venue managers to carry out checks before facilities are closed to the public every day. Photo: RTHK
 
-Lawmaker Vincent Cheng called on Monday for a thorough review of how Leisure and Cultural Services Department (LCSD) venues are checked before they are closed to the public every day after a man was found dead in a locked toilet cubicle at Sham Shui Po Sports Ground, apparently only after about three days. He said the handling of the case was "not satisfactory". The LCSD said the cleaner who found the body, and was responsible for taking care of the toilet, may not have reported the case to the venue manager, hence the delay in reporting the case to authorities. However, Cheng said the public might worry that the issue wasn't just about the frontline worker, but also about whether the venue needed better overall management. "Shouldn't there actually be an overall procedure, where the LCSD venue managers also carry out checks, a procedure to make sure that when the venue closes, there's no one left inside," he said. The fact that personal belongings had been found inside the sports ground days before the body was found, Cheng said, should have raised reasonable suspicion that someone might still be on the premises. The whole process should be reviewed, he said, including whether outsourcing contracts clearly state that contractors must check all areas and confirm no one has been left behind, as well as whether staff should double-check before locking up. In a statement issued on Sunday, the LCSD said it would introduce immediate enhancement measures, including requiring venue staff to conduct second checks before they close up for the day and to verify immediately if items such as wallets or phones have been left behind. It has also concurrently commenced a broader review of venue management guidelines, including a thorough examination of the reporting mechanism for ensuring effective communication between the LCSD's venue staff and contract security and cleansing staff. Cheng said these were short-term fixes but should be basic practices, adding that what he wanted to know was whether these steps were being adhered to before. Venue managers who are responsible for the whole site should shoulder some of the responsibility, he added, and that it should not be left to frontline workers alone.
+Lawmaker Vincent Cheng on Monday called for a thorough review of how Leisure and Cultural Services Department (LCSD) venues are checked before they are closed to the public every day after a man was found dead in a locked toilet cubicle at Sham Shui Po Sports Ground, apparently only after about three days. He said the handling of the case was "not satisfactory". The LCSD said the cleaner who found the body, and was responsible for taking care of the toilet, may not have reported the case to the venue manager, hence the delay in reporting the case to authorities. However, Cheng said the public might worry that the issue wasn't just about the frontline worker, but also about whether the venue needed better overall management. "Shouldn't there actually be an overall procedure, where the LCSD venue managers also carry out checks, a procedure to make sure that when the venue closes, there's no one left inside?" he said. The fact that personal belongings had been found inside the sports ground days before the body was found, Cheng said, should have raised reasonable suspicion that someone might still be on the premises. The whole process should be reviewed, he said, including whether outsourcing contracts clearly state that contractors must check all areas and confirm no one has been left behind, as well as whether staff should double-check before locking up. In a statement issued on Sunday, the LCSD said it would introduce immediate enhancement measures, including requiring venue staff to conduct second checks before they close up for the day and to verify immediately if items such as wallets or phones have been left behind. It has also concurrently commenced a broader review of venue management guidelines, including a thorough examination of the reporting mechanism for ensuring effective communication between the LCSD's venue staff and contract security and cleansing staff. Cheng said these were short-term fixes but should be basic practices, adding that what he wanted to know was whether these steps were being adhered to before. Venue managers who are responsible for the whole site should shoulder some of the responsibility, he added, and that it should not be left to frontline workers alone.
 
 Edited by Tony Sabine
 
@@ -584,7 +626,7 @@ Xi calls for dialogue in solving China-EU trade issues
 
 2026-12-14 HKT 11:48
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881435_2_20261214114850.jpg&q=75" alt="President Xi Jinping said China is willing to share development opportunities with the EU and achieve a dynamic balance in trade. Photo: Xinhua"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881435_2_20261214114850.jpg?w=1200&ssl=1&quality=75" alt="President Xi Jinping said China is willing to share development opportunities with the EU and achieve a dynamic balance in trade. Photo: Xinhua"></div>
 
 President Xi Jinping said China is willing to share development opportunities with the EU and achieve a dynamic balance in trade. Photo: Xinhua
 
@@ -604,11 +646,11 @@ Gansu quake death toll rises to 62
 
 2026-12-14 HKT 11:14
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881430_1_20261214110857.jpg&q=75" alt="Rescue workers are battling heavy snow to reach victims of the Gansu quake. Photo: Xinhua"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881430_1_20261214110857.jpg?w=1200&ssl=1&quality=75" alt="Rescue workers are battling heavy snow to reach victims of the Gansu quake. Photo: Xinhua"></div>
 
 Rescue workers are battling heavy snow to reach victims of the Gansu quake. Photo: Xinhua
 
-The death toll from a 5.8-magnitude earthquake that struck northwest China on Monday morning has risen to 62, local authorities reported, with 60 fatalities in Gansu province and two in the Ningxia Hui Autonomous Region. Rescue workers are racing to extricate people from collapsed buildings. President Xi Jinping, who is in the United States for the G20 summit, has ordered all-out rescue and disaster relief efforts to minimise casualties. He also said authorities should closely monitor seismic activity for signs of aftershocks and keep a close eye on weather conditions. The China Earthquake Networks Centre (CENC) said the 5.8-magnitude quake jolted Huining County of Baiyin City in Gansu at 5.13am. The quake was felt across several cities in Gansu, including Baiyin, Lanzhou and Dingxi. Residents said they witnessed houses collapsing or sustaining damage, as indoor lights swayed visibly. Some 900 firefighters have been deployed to the disaster area, working through heavy snow to reach the victims. Xinhua News Agency reports that several people who were trapped have been rescued. State broadcaster CCTV showed rescuers lifting one person from a pile of rubble in a village in Huining, covered by a blanket. In other footage, snow partly covers the rubble as rescuers walk through one of the areas hit by the quake. Four power lines had failed as an apparent result of the earthquake, but authorities had restored power to three lines within around half an hour, while one remains offline due to snow. The China Earthquake Administration (CEA) has activated a Level III emergency response. It ordered tighter seismic monitoring and analysis, plus timely gathering and sharing of disaster updates. Chief Executive John Lee on Monday expressed his condolences to those who lost their lives in the earthquake that struck Gansu. He also extended his sympathies to their families and wished the injured a quick recovery. Lee said relevant departments are closely monitoring the situation and maintaining communication with mainland authorities. So far, no requests for assistance from Hong Kong residents have been received. (Agencies) _____________________________
+The death toll from a 5.8-magnitude earthquake that struck northwest China on Monday morning has risen to 62, local authorities reported, with 60 fatalities in Gansu province and two in the Ningxia Hui Autonomous Region. Rescue workers are racing to extricate people from collapsed buildings. President Xi Jinping, who is in the United States for the G20 summit, has ordered all-out rescue and disaster relief efforts to minimise casualties. He also said authorities should closely monitor seismic activity for signs of aftershocks and keep a close eye on weather conditions. The China Earthquake Networks Centre (CENC) said the 5.8-magnitude quake jolted Huining County of Baiyin City in Gansu at 5.13am. The quake was felt across several cities in Gansu, including Baiyin, Lanzhou and Dingxi. Residents said they witnessed houses collapsing or sustaining damage, as indoor lights swayed visibly. Some 900 firefighters have been deployed to the disaster area, working through heavy snow to reach the victims. Xinhua News Agency reports that several people who were trapped have been rescued. State broadcaster CCTV showed rescuers lifting one person from a pile of rubble in a village in Huining, covered by a blanket. In other footage, snow partly covers the rubble as rescuers walk through one of the areas hit by the quake. Four power lines had failed as an apparent result of the earthquake, but authorities had restored power to three lines within around half an hour, while one remains offline due to snow. The China Earthquake Administration (CEA) has activated a Level III emergency response. It ordered tighter seismic monitoring and analysis, plus timely gathering and sharing of disaster updates. Chief Executive John Lee on Monday expressed sorrow to those who lost their lives in the earthquake that struck Gansu. He also extended his sympathies to their families and wished the injured a quick recovery. Lee said relevant departments are closely monitoring the situation and maintaining communication with mainland authorities. So far, no requests for assistance from Hong Kong residents have been received. (Agencies) _____________________________
 
 Last updated: 2026-12-14 HKT 22:27
 
@@ -626,7 +668,7 @@ HK, region up as AI faces new earnings, Lutnick tests
 
 2026-12-14 HKT 11:02
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881422_1_20261214103936.jpg&q=75" alt="The Shenzhen Component Index opened 69 points, or 0.65 percent, higher at 10,753 on Monday. File photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881422_1_20261214103936.jpg?w=1200&ssl=1&quality=75" alt="The Shenzhen Component Index opened 69 points, or 0.65 percent, higher at 10,753 on Monday. File photo: Reuters"></div>
 
 The Shenzhen Component Index opened 69 points, or 0.65 percent, higher at 10,753 on Monday. File photo: Reuters
 
@@ -646,15 +688,15 @@ added by RTHK
 
 2026-12-14 HKT 10:19
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881423_1_20261214100023.jpg&q=75" alt="The Niners defeated rivals the Los Angeles Rams at home to wrap up the NFC West title, improving to a league-best record of 12-1. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881423_1_20261214100023.jpg?w=1200&ssl=1&quality=75" alt="The Niners defeated rivals the Los Angeles Rams at home to wrap up the NFC West title, improving to a league-best record of 12-1. Photo: Reuters"></div>
 
 The Niners defeated rivals the Los Angeles Rams at home to wrap up the NFC West title, improving to a league-best record of 12-1. Photo: Reuters
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881423_2_20261214100023.jpg&q=75" alt="The Cincinnati Bengals defeated the Kansas City Chiefs 30-20 in a pivotal week 14 showdown. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881423_2_20261214100023.jpg?w=1200&ssl=1&quality=75" alt="The Cincinnati Bengals defeated the Kansas City Chiefs 30-20 in a pivotal week 14 showdown. Photo: Reuters"></div>
 
 The Cincinnati Bengals defeated the Kansas City Chiefs 30-20 in a pivotal week 14 showdown. Photo: Reuters
 
-Brock Purdy threw for 217 yards and two touchdowns on Sunday as the San Francisco 49ers became the first team to clinch an NFL playoff berth by beating the Los Angeles Rams 27-12. The host Niners stretched their win streak to six games, improving to an NFL-best 12-1 to claim the NFC West division title. "We still have a lot of games to go out and play at the standard we want," playoff-bound Purdy said. "We just can't have our heads get too big." The Niners, who beat the Rams 27-7 in Australia in September, dominated in California as they did in Melbourne. Purdy threw touchdown passes of 13 yards to George Kittle and five yards to Kyle Juszczyk for a 17-6 Niners half-time lead and they cruised from there. Cincinnati defenders frustrated Kansas City's Patrick Mahomes as the Bengals beat the Chiefs 30-20 in a duel of division co-leaders. Joe Burrow threw for 217 yards to direct Cincinnati scoring drives while Mahomes threw for 243 yards and two touchdowns but was intercepted twice and lost a fumble in the end zone. "We were able to respond in big spots," Burrow said. "Our defence and special teams really stepped up." The host Bengals improved to 9-4, pulling ahead of Pittsburgh atop the AFC North division, while the Chiefs fell to 9-4, slipping behind Denver in the AFC West. "It's a big win," Burrow said. "Want to get some more momentum heading down the stretch into the playoffs and finish strong." Mahomes hit Travis Kelce with a 21-yard touchdown pass, Cincinnati responded with a 75-yard march that ended with Chase Brown's one-yard touchdown run and Mahomes threw a 38-yard touchdown pass to Cyrus Allen to equalise at 20-20. A 48-yard McPherson field goal put Cincinnati ahead before Bryan Cook intercepted a Mahomes pass in the end zone to kill a late Chiefs drive. "You can't make that throw in that situation," Mahomes said. "We've been in those situations a couple of times this year and I haven't been able to come through. You get down there, you have to win the football game." Cincinnati punted with 11 seconds remaining and on the next play Dexter Lawrence sacked Mahomes, forcing a fumble he recovered in the end zone for a clinching touchdown. Denver's Wil Lutz kicked a 39-yard field goal as time expired to give Denver a 24-22 road victory over the New York Jets. Bo Nix threw for 314 yards and a touchdown for the Broncos (10-3). Chicago's Caleb Williams threw for 222 yards and two touchdowns as the Bears held off Miami 29-23, improving to 11-2 with their eighth consecutive victory as the Dolphins fell to 1-12. Defending champions Seattle, ignited by five touchdown passes from Sam Darnold, defeated the visiting New York Giants 38-10 and improved to 8-5, jumping into an NFC playoff position. NFL reception yardage leader Jaxon Smith-Njigba caught seven passes for 171 yards and three touchdowns for the Seahawks. Tampa Bay's Cade Otton made a diving touchdown catch as time expired to give the Buccaneers a 33-32 victory at Baltimore, where the Ravens' losing streak hit eight games. Baker Mayfield threw for 306 yards and four touchdowns for the Bucs. Jared Goff threw for two touchdowns and ran for another as Detroit (10-3) held off visiting Tennessee 31-24. Bryce Young completed 23-of-30 passes for 312 yards and four touchdowns and Chuba Hubbard ran for 174 yards and three touchdowns for Carolina in a 52-35 victory over visiting New Orleans. Raheim Sanders ran for 107 yards and two touchdowns and Shedeur Sanders completed 30-of-33 passes for 235 yards and a touchdown in Cleveland's 27-13 home victory over Atlanta. Drew Stevens kicked a 35-yard field goal with 2:32 remaining in overtime to lift host Washington over Houston 22-19. Justin Herbert threw for three touchdowns and ran for another to spark the Los Angeles Chargers over host Las Vegas 41-18. Anthony Richardson threw three touchdown passes to lead Indianapolis in a 27-0 victory at Philadelphia. (AFP)
+Brock Purdy threw for 217 yards and two touchdowns on Sunday as the San Francisco 49ers became the first team to clinch an NFL playoff berth by beating the Los Angeles Rams 27-12. The host Niners stretched their win streak to six games, improving to an NFL-best 12-1 to claim the NFC West division title. "We still have a lot of games to go out and play at the standard we want," playoff-bound Purdy said. "We just can't have our heads get too big." The Niners, who beat the Rams 27-7 in Australia in September, dominated in California as they did in Melbourne. Purdy threw touchdown passes of 13 yards to George Kittle and five yards to Kyle Juszczyk for a 17-6 Niners half-time lead and they cruised from there. Cincinnati defenders frustrated Kansas City's Patrick Mahomes as the Bengals beat the Chiefs 30-20 in a duel of division co-leaders. Joe Burrow threw for 217 yards to direct Cincinnati scoring drives while Mahomes threw for 243 yards and two touchdowns but was intercepted twice and lost a fumble in the end zone. "We were able to respond in big spots," Burrow said. "Our defence and special teams really stepped up." The host Bengals improved to 9-4, pulling ahead of Pittsburgh atop the AFC North division, while the Chiefs fell to 9-4, slipping behind Denver in the AFC West. "It's a big win," Burrow said. "Want to get some more momentum heading down the stretch into the playoffs and finish strong." Mahomes hit Travis Kelce with a 21-yard touchdown pass, Cincinnati responded with a 75-yard march that ended with Chase Brown's one-yard touchdown run and Mahomes threw a 38-yard touchdown pass to Cyrus Allen to equalise at 20-20. A 48-yard Evan McPherson field goal put Cincinnati ahead before Bryan Cook intercepted a Mahomes pass in the end zone to kill a late Chiefs drive. "You can't make that throw in that situation," Mahomes said. "We've been in those situations a couple of times this year and I haven't been able to come through. You get down there, you have to win the football game." Cincinnati punted with 11 seconds remaining and on the next play Dexter Lawrence sacked Mahomes, forcing a fumble he recovered in the end zone for a clinching touchdown. Denver's Wil Lutz kicked a 39-yard field goal as time expired to give Denver a 24-22 road victory over the New York Jets. Bo Nix threw for 314 yards and a touchdown for the Broncos (10-3). Chicago's Caleb Williams threw for 222 yards and two touchdowns as the Bears held off Miami 29-23, improving to 11-2 with their eighth consecutive victory as the Dolphins fell to 1-12. Defending champions Seattle, ignited by five touchdown passes from Sam Darnold, defeated the visiting New York Giants 38-10 and improved to 8-5, jumping into an NFC playoff position. NFL reception yardage leader Jaxon Smith-Njigba caught seven passes for 171 yards and three touchdowns for the Seahawks. Tampa Bay's Cade Otton made a diving touchdown catch as time expired to give the Buccaneers a 33-32 victory at Baltimore, where the Ravens' losing streak hit eight games. Baker Mayfield threw for 306 yards and four touchdowns for the Bucs. Jared Goff threw for two touchdowns and ran for another as Detroit (10-3) held off visiting Tennessee 31-24. Bryce Young completed 23-of-30 passes for 312 yards and four touchdowns and Chuba Hubbard ran for 174 yards and three touchdowns for Carolina in a 52-35 victory over visiting New Orleans. Raheim Sanders ran for 107 yards and two touchdowns and Shedeur Sanders completed 30-of-33 passes for 235 yards and a touchdown in Cleveland's 27-13 home victory over Atlanta. Drew Stevens kicked a 35-yard field goal with 2:32 remaining in overtime to lift host Washington over Houston 22-19. Justin Herbert threw for three touchdowns and ran for another to spark the Los Angeles Chargers over host Las Vegas 41-18. Anthony Richardson threw three touchdown passes to lead Indianapolis in a 27-0 victory at Philadelphia. (AFP)
 
 Edited by Tony Sabine
 
@@ -670,11 +712,11 @@ At least 14 dead in Gansu quake
 
 2026-12-14 HKT 09:18
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881409_2_20261214095240.jpg&q=75" alt="Rescue efforts are underway at the quake-hit Huining County of Baiyin City in Gansu province. Screenshot: Xinhua"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881409_2_20261214095240.jpg?w=1200&ssl=1&quality=75" alt="Rescue efforts are underway at the quake-hit Huining County of Baiyin City in Gansu province. Screenshot: Xinhua"></div>
 
 Rescue efforts are underway at the quake-hit Huining County of Baiyin City in Gansu province. Screenshot: Xinhua
 
-At least 14 people were killed and 66 others injured after a magnitude 5.8 earthquake struck the northwestern province of Gansu, leaving some residents trapped in collapsed buildings. President Xi Jinping, who's in Miami to attend the G20 summit, ordered "all-out rescue efforts" to minimise casualties. He also said rescue supplies should be urgently allocated, and that affected residents should be properly resettled to ensure they're protected from the cold winter weather. A Level III national emergency response has been activated, and more than 920 personnel, 200 vehicles, and 26 rescue dogs have been dispatched to the area to assist in rescue operations. According to the China Earthquake Networks Centre (CENC), the quake jolted Huining County in Baiyin City at 5.13am at a depth of 10 kilometres. Multiple witnesses said the quake had caused houses to collapse or sustain damage, leaving some people trapped. A Xinhua News Agency report said two people were killed and another injured in Xiji County in the neighboring Ningxia Hui Autonomous Region, some 37 kilometres away from the quake's epicentre. Premier Li Qiang has ordered a comprehensive and rapid assessment of the situation. He stressed the need to stay on guard against possible aftershocks. (Reporting by Xinhua) _____________________________
+At least 14 people were killed and 66 others injured after a magnitude 5.8 earthquake struck the northwestern province of Gansu, leaving some residents trapped in collapsed buildings. President Xi Jinping, who's in Miami to attend the G20 summit, ordered "all-out rescue efforts" to minimise casualties. He also said rescue supplies should be urgently allocated, and that affected residents should be properly resettled to ensure they're protected from the cold winter weather. A Level III national emergency response has been activated, and more than 920 personnel, 200 vehicles, and 26 rescue dogs have been dispatched to the area to assist in rescue operations. According to the China Earthquake Networks Centre (CENC), the quake jolted Huining County in Baiyin City at 5.13am at a depth of 10 kilometres. Multiple witnesses said the quake had caused houses to collapse or sustain damage, leaving some people trapped. A Xinhua News Agency report said two people were killed and another injured in Xiji County in the neighbouring Ningxia Hui Autonomous Region, some 37 kilometres away from the quake's epicentre. Premier Li Qiang has ordered a comprehensive and rapid assessment of the situation. He stressed the need to stay on guard against possible aftershocks. (Reporting by Xinhua) _____________________________
 
 Last updated: 2026-12-14 HKT 10:21
 
@@ -682,17 +724,17 @@ Edited by Cecil Wong
 
 
 ---
-### Real Madrid rout Osasuna to stay in Liga title fight
+### Real Madrid rout Osasuna to stay in title fight
 
 *2026-12-14 07:41*
 
 added by RTHK
 
-Real Madrid rout Osasuna to stay in Liga title fight
+Real Madrid rout Osasuna to stay in title fight
 
 2026-12-14 HKT 07:41
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881400_1_20261214073744.jpg&q=75" alt="Real Madrid crushed Osasuna 5-0 to remain eight points behind leaders Barcelona. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881400_1_20261214073744.jpg?w=1200&ssl=1&quality=75" alt="Real Madrid crushed Osasuna 5-0 to remain eight points behind leaders Barcelona. Photo: Reuters"></div>
 
 Real Madrid crushed Osasuna 5-0 to remain eight points behind leaders Barcelona. Photo: Reuters
 
@@ -712,7 +754,7 @@ added by RTHK
 
 2026-12-14 HKT 07:39
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881402_1_20261214073938.jpg&q=75" alt="Lee Majors was one of the biggest stars in 1970s US television with the action series &quot;The Six Million Dollar Man&quot;. File photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881402_1_20261214073938.jpg?w=1200&ssl=1&quality=75" alt="Lee Majors was one of the biggest stars in 1970s US television with the action series &quot;The Six Million Dollar Man&quot;. File photo: Reuters"></div>
 
 Lee Majors was one of the biggest stars in 1970s US television with the action series "The Six Million Dollar Man". File photo: Reuters
 
@@ -732,7 +774,7 @@ Australians mark one year since Bondi Beach shooting
 
 2026-12-14 HKT 07:32
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881399_1_20261214073204.jpg&q=75" alt="Australian lifesavers gather on Bondi Beach to mark the first anniversary of a mass shooting that targeted a Hanukkah celebration. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881399_1_20261214073204.jpg?w=1200&ssl=1&quality=75" alt="Australian lifesavers gather on Bondi Beach to mark the first anniversary of a mass shooting that targeted a Hanukkah celebration. Photo: Reuters"></div>
 
 Australian lifesavers gather on Bondi Beach to mark the first anniversary of a mass shooting that targeted a Hanukkah celebration. Photo: Reuters
 
@@ -754,11 +796,11 @@ Man U misery continues as Arsenal end winless run
 
 2026-12-14 HKT 07:25
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881397_1_20261214072005.jpg&q=75" alt="Manchester United plunged deeper into relegation after falling to Crystal Palace in a bottom of the table clash. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881397_1_20261214072005.jpg?w=1200&ssl=1&quality=75" alt="Manchester United plunged deeper into relegation after falling to Crystal Palace in a bottom of the table clash. Photo: Reuters"></div>
 
 Manchester United plunged deeper into relegation after falling to Crystal Palace in a bottom of the table clash. Photo: Reuters
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881397_2_20261214072005.jpg&q=75" alt="Arsenal ended a six-match winless streak across all competitions with a 4-1 home victory over Bournemouth. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881397_2_20261214072005.jpg?w=1200&ssl=1&quality=75" alt="Arsenal ended a six-match winless streak across all competitions with a 4-1 home victory over Bournemouth. Photo: Reuters"></div>
 
 Arsenal ended a six-match winless streak across all competitions with a 4-1 home victory over Bournemouth. Photo: Reuters
 
@@ -778,7 +820,7 @@ Former Canadian PM Paul Martin dies at 88
 
 2026-12-14 HKT 07:17
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881395_1_20261214071756.jpg&q=75" alt="Martin was one of the key figures in the move to create the Group of 20 nations in 1999. File photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881395_1_20261214071756.jpg?w=1200&ssl=1&quality=75" alt="Martin was one of the key figures in the move to create the Group of 20 nations in 1999. File photo: Reuters"></div>
 
 Martin was one of the key figures in the move to create the Group of 20 nations in 1999. File photo: Reuters
 
@@ -798,13 +840,13 @@ New Israel FM acknowledges 'human tragedy' in Gaza
 
 2026-12-14 HKT 07:08
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881394_1_20261214070839.jpg&q=75" alt="Yair Lapid said the suffering of the residents of Gaza is a &quot;human tragedy and contributes nothing to Israel's security&quot;. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881394_1_20261214070839.jpg?w=1200&ssl=1&quality=75" alt="Yair Lapid said the suffering of the residents of Gaza is a &quot;human tragedy and contributes nothing to Israel's security&quot;. Photo: Reuters"></div>
 
 Yair Lapid said the suffering of the residents of Gaza is a "human tragedy and contributes nothing to Israel's security". Photo: Reuters
 
 Jamie Clarke reports
 
-Israeli Foreign Minister Yair Lapid on Sunday ruled out Palestinian statehood "in the coming years" but said there were other ways to improve relations with the Palestinians. In his first major policy speech since taking office, Lapid vowed to engage with states whose ties with Israel deteriorated under former Prime Minister Benjamin Netanyahu, including France, while rejecting accusations of genocide and apartheid. "It is acceptable for friends to ask difficult questions. And it is incumbent on us to provide better answers," he told employees at the Foreign Ministry in Jerusalem. Lapid, who was previously foreign minister from 2021 to 2022 before briefly serving as prime minister, acknowledged many allies would be disappointed with the government's position on Palestinian statehood, which Netanyahu also openly opposed. "A Palestinian state will not be established in the coming years. It is not feasible from a security standpoint, and following October 7, it also lacks majority support within Israel," he said, referring to the October 2023 Hamas attack. Successive Israeli governments have opposed the establishment of a Palestinian state and few foreign governments would have expected a major policy shift following the election. Gadi Eisenkot, Israel's new prime minister, campaigned on the promise that if elected, his government would not allow a Palestinian state. Lapid said that Israel would "not sell the world any illusions" when it came to the question of Palestinian statehood but that relations with the Palestinians were not a "zero-sum game" and could be improved in many ways, though he offered no specifics and made no mention of the Ramallah-based Palestinian Authority. He said Israel would make "a genuine effort to improve the situation regarding the Palestinians" in the occupied West Bank and to implement US President Donald Trump's plan to end the Gaza war. The Gaza plan, which has stalled, in part due to resistance from Netanyahu, offers the possibility of Palestinian statehood. In the West Bank, Eisenkot's government would "put an end" to Israeli militant settler violence against Palestinians, Lapid said, calling perpetrators criminals and terrorists. Violent settler attacks surged under the previous government, led by Netanyahu, which pursued a policy of expanding settlements that most countries consider illegal under international law. The violence has drawn widespread international criticism, including from the United States, Israel's closest ally, while Britain, France and Canada, once staunch supporters of Israel, in September announced sanctions targeting settlements. Lapid acknowledged the dire conditions facing Palestinians in Gaza, describing their suffering as a "human tragedy" that did nothing to improve Israel's security, and said that "children should not have to die in the wars of adults". He also said it was "unfathomable" that Hamas, whose October 7, 2023, attack triggered the war in Gaza, still had weapons and retained control in the territory. "We will have to address this," he said. Alluding to previous statements from Netanyahu's cabinet members, Lapid vowed that under Eisenkot, "if a minister says that it is permissible to starve civilians, he will be dismissed". Hamas nonetheless dismissed Lapid's remarks, describing them as an attempt to "whitewash the image of the occupation and cover up the heinous crimes committed against our Palestinian people". Israel has continued to carry out frequent air strikes in Gaza since an October 2025 ceasefire. At least four Palestinians were killed in an Israeli air strike on central Gaza on Sunday, Palestinian medics said. An Israeli military spokesperson said the military had carried out a strike targeting militants. Lapid also said he would revive and expand regional diplomatic and economic initiatives, including the Abraham Accords, the Negev Forum and I2U2 – which groups India, Israel, the UAE and the US – as well as a proposed trade corridor linking India to Europe through the Middle East. He indicated a reset with countries that have led opposition to Israel's policies in Gaza, saying Israel would return its ambassador to Spain and inform Ireland it wished to reopen its embassy in Dublin. (Agencies)
+Israeli Foreign Minister Yair Lapid on Sunday ruled out Palestinian statehood "in the coming years" but said there were other ways to improve relations with the Palestinians. In his first major policy speech since taking office, Lapid vowed to engage with states whose ties with Israel deteriorated under former prime minister Benjamin Netanyahu, including France, while rejecting accusations of genocide and apartheid. "It is acceptable for friends to ask difficult questions. And it is incumbent on us to provide better answers," he told employees at the Foreign Ministry in Jerusalem. Lapid, who was previously foreign minister from 2021 to 2022 before briefly serving as prime minister, acknowledged many allies would be disappointed with the government's position on Palestinian statehood, which Netanyahu also openly opposed. "A Palestinian state will not be established in the coming years. It is not feasible from a security standpoint, and following October 7, it also lacks majority support within Israel," he said, referring to the October 2023 Hamas attack. Successive Israeli governments have opposed the establishment of a Palestinian state and few foreign governments would have expected a major policy shift following the election. Gadi Eisenkot, Israel's new prime minister, campaigned on the promise that if elected, his government would not allow a Palestinian state. Lapid said that Israel would "not sell the world any illusions" when it came to the question of Palestinian statehood but that relations with the Palestinians were not a "zero-sum game" and could be improved in many ways, though he offered no specifics and made no mention of the Ramallah-based Palestinian Authority. He said Israel would make "a genuine effort to improve the situation regarding the Palestinians" in the occupied West Bank and to implement US President Donald Trump's plan to end the Gaza war. The Gaza plan, which has stalled, in part due to resistance from Netanyahu, offers the possibility of Palestinian statehood. In the West Bank, Eisenkot's government would "put an end" to Israeli militant settler violence against Palestinians, Lapid said, calling perpetrators criminals and terrorists. Violent settler attacks surged under the previous government, led by Netanyahu, which pursued a policy of expanding settlements that most countries consider illegal under international law. The violence has drawn widespread international criticism, including from the United States, Israel's closest ally, while Britain, France and Canada, once staunch supporters of Israel, in September announced sanctions targeting settlements. Lapid acknowledged the dire conditions facing Palestinians in Gaza, describing their suffering as a "human tragedy" that did nothing to improve Israel's security, and said that "children should not have to die in the wars of adults". He also said it was "unfathomable" that Hamas, whose October 7, 2023, attack triggered the war in Gaza, still had weapons and retained control in the territory. "We will have to address this," he said. Alluding to previous statements from Netanyahu's cabinet members, Lapid vowed that under Eisenkot, "if a minister says that it is permissible to starve civilians, he will be dismissed". Hamas nonetheless dismissed Lapid's remarks, describing them as an attempt to "whitewash the image of the occupation and cover up the heinous crimes committed against our Palestinian people". Israel has continued to carry out frequent air strikes in Gaza since an October 2025 ceasefire. At least four Palestinians were killed in an Israeli air strike on central Gaza on Sunday, Palestinian medics said. An Israeli military spokesperson said the military had carried out a strike targeting militants. Lapid also said he would revive and expand regional diplomatic and economic initiatives, including the Abraham Accords, the Negev Forum and I2U2 – which groups India, Israel, the UAE and the US – as well as a proposed trade corridor linking India to Europe through the Middle East. He indicated a reset with countries that have led opposition to Israel's policies in Gaza, saying Israel would return its ambassador to Spain and inform Ireland it wished to reopen its embassy in Dublin. (Agencies)
 
 Edited by Cecil Wong
 
@@ -820,11 +862,11 @@ Serbia tightens security as blast toll rises to 14
 
 2026-12-14 HKT 06:54
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881393_1_20261214065437.jpg&q=75" alt="A satellite photo shows the ruins of the Prva Iskra ammunition factory and neighbouring houses following the explosion on Saturday. Photo: handout via AFP"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881393_1_20261214065437.jpg?w=1200&ssl=1&quality=75" alt="A satellite photo shows the ruins of the Prva Iskra ammunition factory and neighbouring houses following the explosion on Saturday. Photo: handout via AFP"></div>
 
 A satellite photo shows the ruins of the Prva Iskra ammunition factory and neighbouring houses following the explosion on Saturday. Photo: handout via AFP
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881393_2_20261214065437.jpg&q=75" alt="Members of the Serbian Red Cross assist people evacuated from the suburb of Baric following the blasts. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881393_2_20261214065437.jpg?w=1200&ssl=1&quality=75" alt="Members of the Serbian Red Cross assist people evacuated from the suburb of Baric following the blasts. Photo: Reuters"></div>
 
 Members of the Serbian Red Cross assist people evacuated from the suburb of Baric following the blasts. Photo: Reuters
 
@@ -844,7 +886,7 @@ Iran says mines hit five tankers in Strait of Hormuz
 
 2026-12-14 HKT 06:42
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881392_1_20261214064244.jpg&q=75" alt="The US Central Command has rejected Iran's claim that five tankers have hit mines in the Strait of Hormuz. File photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881392_1_20261214064244.jpg?w=1200&ssl=1&quality=75" alt="The US Central Command has rejected Iran's claim that five tankers have hit mines in the Strait of Hormuz. File photo: Reuters"></div>
 
 The US Central Command has rejected Iran's claim that five tankers have hit mines in the Strait of Hormuz. File photo: Reuters
 
@@ -880,7 +922,7 @@ Elusive tiger caught in India after frustrating search
 
 2026-12-13 HKT 20:42
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881369_1_20261213204241.jpg&q=75" alt="Workers put up fencing near a compound where a tiger that escaped from a zoo was spotted earlier. File photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881369_1_20261213204241.jpg?w=1200&ssl=1&quality=75" alt="Workers put up fencing near a compound where a tiger that escaped from a zoo was spotted earlier. File photo: Reuters"></div>
 
 Workers put up fencing near a compound where a tiger that escaped from a zoo was spotted earlier. File photo: Reuters
 
@@ -916,9 +958,9 @@ More space missions for HKers in future: tech chief
 
 2026-12-13 HKT 16:33
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881352_1_20261213163323.jpg&q=75" alt="Sun Dong says Lai Ka-ying is currently undergoing quarantine medical checks and health recovery. File Photo: RTHK"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881352_1_20261213163323.jpg?w=1200&ssl=1&quality=75" alt="Sun Dong says Lai Ka-ying is currently undergoing quarantine medical checks and health recovery. File photo: RTHK"></div>
 
-Sun Dong says Lai Ka-ying is currently undergoing quarantine medical checks and health recovery. File Photo: RTHK
+Sun Dong says Lai Ka-ying is currently undergoing quarantine medical checks and health recovery. File photo: RTHK
 
 Technology minister Sun Dong on Sunday said more astronauts from the two SARs could have the opportunity to join the nation's space missions, as the aerospace industry advances and strengthens international cooperation. Sun's comments came after Hong Kong astronaut Lai Ka-ying completed her mission on the nation's Tiangong space station in late November. Speaking on a television programme, Sun said that Lai is currently undergoing quarantine medical checks and health recovery. He noted that authorities are maintaining close contact with the mainland, and did not rule out the possibility of Lai returning to Hong Kong next year. "I believe that in the future, as our nation's space programme continues to advance – especially as it becomes more open and places greater emphasis on international cooperation – there will definitely be opportunities for the nation to select astronauts from the Hong Kong and Macau regions again," he said. "I also hope that many of our young people in Hong Kong will get ready to join our nation's space industry in the future." Meanwhile, Sun pointed out on his online blog that two pilot production lines had successfully launched at the Hong Kong Microelectronics Research and Development Institute over the past week. He said the institute's pilot lines are expected to handle over 50 project trial production requests annually, covering research and development, small-scale trials, pilot runs, and low-volume production. Sun also said that prior to the launch of the pilot lines, the institute had already secured industry cooperation agreements worth tens of millions of dollars, demonstrating market demand for pilot services. He said that the launch of the pilot lines will enable a new collaborative model that leverages Hong Kong’s alignment with international markets and standards alongside the Greater Bay Area's comprehensive supply chain. The minister said this would allow the two regions to achieve coordinated development in the semiconductor sector.
 
@@ -934,7 +976,7 @@ President Xi Jinping leaves for G20 summit in Miami
 
 2026-12-13 HKT 16:18
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881354_1_20261213161821.jpg&q=75" alt="Xi Jinping will be meeting Donald Trump for a fourth time this year in Miami. File photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881354_1_20261213161821.jpg?w=1200&ssl=1&quality=75" alt="Xi Jinping will be meeting Donald Trump for a fourth time this year in Miami. File photo: Reuters"></div>
 
 Xi Jinping will be meeting Donald Trump for a fourth time this year in Miami. File photo: Reuters
 
@@ -952,44 +994,8 @@ FS vows financial support for blueprint policies
 
 2026-12-13 HKT 15:32
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881349_1_20261213150522.jpg&q=75" alt="Paul Chan says Hong Kong must manage its finances prudently. Photo courtesy of Paul Chan’s blog"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881349_1_20261213150522.jpg?w=1200&ssl=1&quality=75" alt="Paul Chan says Hong Kong must manage its finances prudently. Photo courtesy of Paul Chan’s blog"></div>
 
 Paul Chan says Hong Kong must manage its finances prudently. Photo courtesy of Paul Chan’s blog
 
 Financial Secretary Paul Chan on Sunday said the public consultation for the 2027-28 Budget has started. Writing in his weekly blog, Chan said the government would make sure that policies set out in the city's first five-year plan and the Policy Address are matched with corresponding financial resources. The Budget, to be delivered on February 24, would invest in infrastructure and industries to boost long-term competitiveness, while also addressing livelihood needs such as healthcare, education and social services, he said. Chan said technological change was driving industrial transformation, changing every aspect of life. The government would think about how to use public resources precisely and promote technological innovation to facilitate people’s daily lives and create better job opportunities, he said. The finance chief said the national 15th Five-Year Plan and the city’s five-year blueprint had offered important guidance to the preparation of the Budget. The Central Economic Work Conference held in Beijing earlier had also provided the city with the latest national-level development direction of boosting domestic demand and employment, which is of great significance to the SAR’s high-quality development, he added. Chan noted that Hong Kong’s economy had expanded by 5.1 percent year-on-year in the first three quarters, and growth for the year as a whole is expected to be the fastest in five years. However, he said the pace and extent of growth vary across sectors, with some industries facing rising costs and keener competition. He added that the rapid growth of AI had also brought new opportunities as well as challenges to the job market. Against this backdrop, authorities should consider how to assist various sectors in transforming and seizing business opportunities, enabling more small and medium-sized enterprises to make good use of AI and digital tools, and strengthening support for the working population, Chan said. He went on to say that Hong Kong must manage its finances prudently given a complex and volatile external environment.
-
-
----
-### One dead, one rescued after construction accident
-
-*2026-12-13 14:25*
-
-added by RTHK
-
-One dead, one rescued after construction accident
-
-2026-12-13 HKT 14:25
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881343_1_20261213135736.jpg&q=75" alt="Emergency personnel conduct rescue work at the Cheung Sha Wan construction site. Photo: RTHK"></div>
-
-Emergency personnel conduct rescue work at the Cheung Sha Wan construction site. Photo: RTHK
-
-The Labour Department on Sunday said it was highly concerned about a fatal work accident at a construction site in Sham Shui Po which left one person dead and another injured. In a statement, it said a male worker became unconscious while working inside a water tank, and was certified dead at the scene later. The other worker who was injured at the 280 Cheung Sha Wan Road site was rescued by emergency personnel and was conscious when he was sent to hospital. "We commenced an immediate on-site investigation as soon as we were notified of the accident and issued suspension notices to the contractors concerned, suspending the works inside water tanks at the construction site," the department said. "The contractors cannot resume the work process until the department is satisfied that measures to abate the relevant risks have been taken," it added. The department also expressed its deepest sympathy to the victim's family and the injured worker. Fay Siu, chief executive of the Association for the Rights of Industrial Accident Victims, questioned why construction was taking place on a Sunday. “We need to investigate why construction work was carried out on a Sunday – whether it was a matter of rushing the work or some other issue, it is something that should be addressed,” she said. “Could it be an attempt to avoid inspection or supervision? On Sundays with no supervisory staff, construction work should not be going on. But if such work must proceed, there must be sufficient supervisory staff on site.” Siu called on the authorities and the industry to conduct a thorough review to prevent accidents. The Labour Department has said it will complete the investigation as soon as possible to identify the cause of the accident, ascertain the liability of the duty holders and recommend improvement measures. _____________________________
-
-Last updated: 2026-12-13 HKT 21:59
-
-
----
-### Officials pay tribute to Nanjing Massacre victims
-
-*2026-12-13 12:26*
-
-added by RTHK
-
-Officials pay tribute to Nanjing Massacre victims
-
-2026-12-13 HKT 12:26
-
-Chief Executive John Lee attended a ceremony on Sunday to commemorate the Nanjing Massacre National Memorial Day at the Central Government Offices. The ceremony began at 10am with the playing of the national anthem, followed by two minutes of silence. During the ceremony, Lee laid a wreath, led participants in a bow of respect to the victims, and signed a memorial book. Those in attendance included the director of Beijing's liaison office in Hong Kong, Zhou Ji, former chief executives Donald Tsang and Carrie Lam, senior government officials, Executive Council members and lawmakers. In a social media post, Lee said the SAR government would continue to promote patriotic education so that the younger generation could remember history, carry forward national spirits and cherish the hard-won peace. On the mainland, a national memorial ceremony for the victims of the massacre was held at the Memorial Hall of the Victims in Nanjing Massacre by Japanese Invaders in Nanjing on Sunday morning. During the ceremony, the national flag was lowered to half-mast and wreaths were laid to pay tribute to the victims.
-
-Edited by Tony Sabine

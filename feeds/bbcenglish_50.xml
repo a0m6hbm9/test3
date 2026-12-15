@@ -81,16 +81,6 @@
     <published>2026-12-14T17:36:59+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Investment firm AJ Bell latest to be hit by suspected cyber-attack]]></title>
-    <updated>2026-12-14T17:52:09+00:00</updated>
-    <content type="html"><![CDATA[<p>The firm says it has "identified a security incident" and is contacting affected customers.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[The firm says it has "identified a security incident" and is contacting affected customers.]]></summary>
-    <published>2026-12-14T17:52:09+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/ckn90ww23xg9o?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[UK electric vehicle sales target to be cut by government]]></title>
     <updated>2026-12-14T22:02:39+00:00</updated>
@@ -99,6 +89,16 @@
     <link href="https://www.bbc.co.uk/news/articles/ckn90ww23xg9o?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[New petrol or diesel cars are due to be phased out by 2030 and by 2035 all new cars must be zero emission.]]></summary>
     <published>2026-12-14T22:02:39+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Investment firm AJ Bell latest to be hit by suspected cyber-attack]]></title>
+    <updated>2026-12-14T17:52:09+00:00</updated>
+    <content type="html"><![CDATA[<p>The firm says it has "identified a security incident" and is contacting affected customers.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[The firm says it has "identified a security incident" and is contacting affected customers.]]></summary>
+    <published>2026-12-14T17:52:09+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmy0xz1w4reqo?at_medium=RSS&amp;at_campaign=rss</id>
@@ -121,14 +121,14 @@
     <published>2026-12-14T23:27:58+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Russia confirms Christmas and New Year ceasefires in Ukraine]]></title>
-    <updated>2026-12-14T16:23:19+00:00</updated>
-    <content type="html"><![CDATA[<p>If the December and January ceasefires are observed, Ukraine will have a total of six days of respite.
+    <id>https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Town's entire police force resigns after 70-year-old woman tasered in traffic stop]]></title>
+    <updated>2026-12-15T00:25:06+00:00</updated>
+    <content type="html"><![CDATA[<p>A tiny Oklahoma town is grappling with the fallout after an elderly woman was pepper-sprayed and tasered.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[If the December and January ceasefires are observed, Ukraine will have a total of six days of respite.]]></summary>
-    <published>2026-12-14T16:23:19+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[A tiny Oklahoma town is grappling with the fallout after an elderly woman was pepper-sprayed and tasered.]]></summary>
+    <published>2026-12-15T00:25:06+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c64gnyv3kd87o?at_medium=RSS&amp;at_campaign=rss</id>
@@ -202,7 +202,7 @@
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cxdd1v8p9844o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[First major redesign of Euro banknotes revealed]]></title>
+    <title><![CDATA[First major redesign of euro banknotes revealed]]></title>
     <updated>2026-12-15T02:21:05+00:00</updated>
     <content type="html"><![CDATA[<p>Birds and rivers feature on the first overhaul of the pan-European currency that could be in circulation in the early 2030s.
 </p>]]></content>
@@ -219,6 +219,16 @@
     <link href="https://www.bbc.co.uk/news/articles/c615e85zzq7lo?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[There is still no successor for the Secretary General, who leaves the role at the end of this month.]]></summary>
     <published>2026-12-15T02:18:29+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Russia confirms Christmas and New Year ceasefires in Ukraine]]></title>
+    <updated>2026-12-14T16:23:19+00:00</updated>
+    <content type="html"><![CDATA[<p>If the December and January ceasefires are observed, Ukraine will have a total of six days of respite.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[If the December and January ceasefires are observed, Ukraine will have a total of six days of respite.]]></summary>
+    <published>2026-12-14T16:23:19+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqvg25yvrlyyo?at_medium=RSS&amp;at_campaign=rss</id>
@@ -239,16 +249,6 @@
     <link href="https://www.bbc.co.uk/news/videos/c3qj5kp8754ro?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[The TV presenter passed away on 10 December at the age of 67, after a career spanning decades]]></summary>
     <published>2026-12-14T18:53:26+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[BP agrees $3.6bn deal to exit North Sea after 60 years]]></title>
-    <updated>2026-12-14T12:31:22+00:00</updated>
-    <content type="html"><![CDATA[<p>The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.]]></summary>
-    <published>2026-12-14T12:31:22+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o?at_medium=RSS&amp;at_campaign=rss</id>

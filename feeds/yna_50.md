@@ -140,7 +140,9 @@ KOSDAQ开盘报735.38点，较前一交易日上升1.21点。
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F15%2FMYH20261215001200038_P1.jpg&q=75" alt="李在明批准行安部和文体部长官任命案"></div><p align="center"><em>李在明批准行安部和文体部长官任命案</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F14%2FMYH20261214019700038_P1.jpg&q=75" alt="韩前行安部长李祥敏参与内乱案终审被判9年"></div>
+
+韩前行安部长李祥敏参与内乱案终审被判9年
 
 
 ---
@@ -170,7 +172,9 @@ KOSDAQ开盘报735.38点，较前一交易日上升1.21点。
 
 2026年12月10日韩国主要报纸头条新闻
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F15%2FMYH20261215001200038_P1.jpg&q=75" alt="李在明批准行安部和文体部长官任命案"></div><p align="center"><em>李在明批准行安部和文体部长官任命案</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F14%2FMYH20261214019700038_P1.jpg&q=75" alt="韩前行安部长李祥敏参与内乱案终审被判9年"></div>
+
+韩前行安部长李祥敏参与内乱案终审被判9年
 
 2026年12月15日韩国主要报纸头条新闻
 
@@ -244,7 +248,7 @@ zhanglili456@yna.co.kr
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F15%2FMYH20261215001200038_P1.jpg&q=75" alt="李在明批准行安部和文体部长官任命案"></div><p align="center"><em>李在明批准行安部和文体部长官任命案</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F14%2FMYH20261214019700038_P1.jpg&q=75" alt="韩前行安部长李祥敏参与内乱案终审被判9年"></div><p align="center"><em>韩前行安部长李祥敏参与内乱案终审被判9年</em></p>
 
 
 ---
@@ -296,7 +300,7 @@ zhanglili456@yna.co.kr
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F15%2FMYH20261215001200038_P1.jpg&q=75" alt="李在明批准行安部和文体部长官任命案"></div><p align="center"><em>李在明批准行安部和文体部长官任命案</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F14%2FMYH20261214019700038_P1.jpg&q=75" alt="韩前行安部长李祥敏参与内乱案终审被判9年"></div><p align="center"><em>韩前行安部长李祥敏参与内乱案终审被判9年</em></p>
 
 
 ---
@@ -318,7 +322,9 @@ zhanglili456@yna.co.kr
 
 防弹少年团成为2026年Melon音乐奖六冠王
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F15%2FMYH20261215001200038_P1.jpg&q=75" alt="李在明批准行安部和文体部长官任命案"></div><p align="center"><em>李在明批准行安部和文体部长官任命案</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F14%2FMYH20261214019700038_P1.jpg&q=75" alt="韩前行安部长李祥敏参与内乱案终审被判9年"></div>
+
+韩前行安部长李祥敏参与内乱案终审被判9年
 
 BTS智旻《Set Me Free Pt.2》Spotify播放量破5亿
 
@@ -348,7 +354,7 @@ BTS智旻《Set Me Free Pt.2》Spotify播放量破5亿
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F15%2FMYH20261215001200038_P1.jpg&q=75" alt="李在明批准行安部和文体部长官任命案"></div><p align="center"><em>李在明批准行安部和文体部长官任命案</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F14%2FMYH20261214019700038_P1.jpg&q=75" alt="韩前行安部长李祥敏参与内乱案终审被判9年"></div><p align="center"><em>韩前行安部长李祥敏参与内乱案终审被判9年</em></p>
 
 
 ---
@@ -376,7 +382,7 @@ lizhengyun@yna.co.kr
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F15%2FMYH20261215001200038_P1.jpg&q=75" alt="李在明批准行安部和文体部长官任命案"></div><p align="center"><em>李在明批准行安部和文体部长官任命案</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F14%2FMYH20261214019700038_P1.jpg&q=75" alt="韩前行安部长李祥敏参与内乱案终审被判9年"></div><p align="center"><em>韩前行安部长李祥敏参与内乱案终审被判9年</em></p>
 
 
 ---
@@ -426,7 +432,9 @@ KOSPI收盘报5131.24点，较前一交易日上升66.92点。
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F15%2FMYH20261215001200038_P1.jpg&q=75" alt="李在明批准行安部和文体部长官任命案"></div><p align="center"><em>李在明批准行安部和文体部长官任命案</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F14%2FMYH20261214019700038_P1.jpg&q=75" alt="韩前行安部长李祥敏参与内乱案终审被判9年"></div>
+
+韩前行安部长李祥敏参与内乱案终审被判9年
 
 
 ---
@@ -438,7 +446,9 @@ KOSPI收盘报5131.24点，较前一交易日上升66.92点。
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F15%2FMYH20261215001200038_P1.jpg&q=75" alt="李在明批准行安部和文体部长官任命案"></div><p align="center"><em>李在明批准行安部和文体部长官任命案</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F14%2FMYH20261214019700038_P1.jpg&q=75" alt="韩前行安部长李祥敏参与内乱案终审被判9年"></div>
+
+韩前行安部长李祥敏参与内乱案终审被判9年
 
 15：30外汇汇率：1美元=1322.3韩元
 
@@ -834,7 +844,7 @@ lizhengyun@yna.co.kr
 
 *2026-12-10 17:06｜更新：2026-12-10 17:07｜尹洪京*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2023%2F08%2F24%2F18%2FPCM20230824000118990_P4.jpg&q=75" alt="韩联社快讯"></div><p align="center"><em>韩联社快讯</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/cms/2023/08/24/18/PCM20230824000118990_P4.jpg?w=800&ssl=1&quality=75" alt="韩联社快讯"></div><p align="center"><em>韩联社快讯</em></p>
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
