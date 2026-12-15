@@ -4,7 +4,7 @@
 
 睽違14年，日本武士隊將在2027年3/6-7兩天，再度來臺進行交流賽。這次將與總教練高志綱領軍的TEAM TAIWAN對決。而這場交流賽也被視為臺灣挑戰年底世界十二強賽的重要熱身。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/ZXWubQFmGQs/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FZXWubQFmGQs%2Fhqdefault.jpg&q=75"></div>
 
 由中華職棒各球團應援代表女孩活力揭開序幕，臺日棒球交流賽明年3月6日、7日將在大巨蛋登場 。
 
@@ -32,7 +32,7 @@ TEAM TAIWAN總教練 高志綱：「旅外也會納入考量，日職那邊是�
 
 UBA女籃賽場上，台北市立大學迎戰台北大學，大一新秀高喜恩替補上陣，短短17分鐘就攻下18分，刷新個人UBA單場得分紀錄，幫助球隊一路掌握比賽節奏，終場北市大以38分領先收下勝利。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/An5zLtRHK3g/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FAn5zLtRHK3g%2Fhqdefault.jpg&q=75"></div>
 
 替補上場就來一記三分球，台北市立大學的大一球員高喜恩展現進攻手感，在17分鐘內攻下18分，不僅刷新個人UBA單場得分新高，也成為場上亮點。UBA女籃北市大對上台北大學，第一節就靠著穩定的進攻節奏，逐漸拉開比分，展現強勢氣勢，也奠定勝基。
 
@@ -56,7 +56,7 @@ UBA女籃賽場上，台北市立大學迎戰台北大學，大一新秀高喜�
 
 歲末年終，花蓮卓溪鄉公所舉辦族語聖詩歌傳愛活動，集結全鄉19個教會與團隊，用不同族語接力獻唱聖詩，並結合苦茶油等在地產業市集，傳遞平安祝福。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/qtY28q_I3Fc/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FqtY28q_I3Fc%2Fhqdefault.jpg&q=75"></div>
 
 《部落共好－族語聖詩歌傳愛》活動，邀集卓溪全鄉19個在地教會及展演團隊接力獻唱，透過純淨而充滿力量的歌聲，以不同原住民族語詮釋聖詩，不僅展現族語文化的豐厚底蘊，也將歲末的愛與平安祝福傳遞給每一位參與者 。
 
@@ -80,7 +80,7 @@ UBA女籃賽場上，台北市立大學迎戰台北大學，大一新秀高喜�
 
 全國語文競賽原住民語個人在12/13在基隆熱鬧登場，其中代表新北市出賽的王陳家三兄妹都是太魯閣族，但大哥比的是高中組太魯閣族語朗讀，二妹及小妹分別參加德鹿谷賽德克語的比賽，他們表示因為語言高度互通，在老師推薦下，兩位妹妹就開始嘗試用德鹿谷賽德克語比賽，從語言開始接觸文化，也慢慢開始認識自己。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/Opm3NdDwtY0/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FOpm3NdDwtY0%2Fhqdefault.jpg&q=75"></div>
 
 選手休息室裡，身穿族服的大哥反覆練習朗讀，老師在旁提醒發音；另一頭，小妹也抓緊時間熟悉講稿。兩人是這次代表新北市出賽的選手，明明都是太魯閣族，但大哥參賽的項目是太魯閣族語朗讀，二妹及小妹參加的卻是德鹿谷賽德克語情境式演說以及朗讀，讓外界相當好奇。
 
@@ -380,7 +380,7 @@ Pasang表示，這場論壇也是泰雅語推青年團今年最後一場活動�
 
 這個月初開放查詢明年度教召資訊，之後網路上一片哀嚎。因為教召制度除了改為每年一召，教召天數也延長14天。但這14天不只一般民眾有疑慮，現在也有許多雇主擔心，這麼長的教召時間，薪資照給但還要重新安排相關人力，恐怕成本費用造成負擔。國防部長顧立雄12/14指出，會再研議。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/u9T_G8WkP84/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fu9T_G8WkP84%2Fhqdefault.jpg&q=75"></div>
 
 國軍教召從兩年一召改為一年一召，且集中四年完成，累計四次後就能解除教召編管。只不過教召一次就是14天，引起各界討論。
 

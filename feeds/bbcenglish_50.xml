@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title><![CDATA[BBC News English（英國廣播公司英文）]]></title>
-  <updated>2026-12-15T10:02:26+00:00</updated>
+  <updated>2026-12-15T10:24:52+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -12,13 +12,13 @@
   <subtitle>BBC News English（英國廣播公司英文） 自動轉載 ─ 授權：版權屬英國廣播公司（BBC）及公眾</subtitle>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Car finance compensation delay fears after key scheme is abandoned]]></title>
-    <updated>2026-12-15T09:37:23+00:00</updated>
-    <content type="html"><![CDATA[<p>Drivers will now have to go to individual lenders to get compensation instead of a central scheme.
+    <title><![CDATA[Millions of drivers face possible payment delays after car finance compensation scheme axed]]></title>
+    <updated>2026-12-15T10:07:21+00:00</updated>
+    <content type="html"><![CDATA[<p>An estimated 19 million complaints are affected with the average payout to drivers expected to be around £829 per mis-sold agreement.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Drivers will now have to go to individual lenders to get compensation instead of a central scheme.]]></summary>
-    <published>2026-12-15T09:37:23+00:00</published>
+    <summary><![CDATA[An estimated 19 million complaints are affected with the average payout to drivers expected to be around £829 per mis-sold agreement.]]></summary>
+    <published>2026-12-15T10:07:21+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqe87xknz10wo?at_medium=RSS&amp;at_campaign=rss</id>
@@ -43,12 +43,12 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20]]></title>
-    <updated>2026-12-15T08:08:27+00:00</updated>
+    <updated>2026-12-15T10:24:52+00:00</updated>
     <content type="html"><![CDATA[<p>The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miami.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miami.]]></summary>
-    <published>2026-12-15T08:08:27+00:00</published>
+    <published>2026-12-15T10:24:52+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/videos/crjwjed5jn2vo?at_medium=RSS&amp;at_campaign=rss</id>
@@ -131,6 +131,16 @@
     <published>2026-12-14T23:27:58+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/sport/athletics/articles/c9j3kgd5yk7zo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[The teen sprinter whose unusual running style went viral]]></title>
+    <updated>2026-12-15T06:32:28+00:00</updated>
+    <content type="html"><![CDATA[<p>Teenager Bronson Hearn-Smith's unusual running style has gone viral but it's also winning him medals and catching the eye of some of sport's biggest names.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/athletics/articles/c9j3kgd5yk7zo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[Teenager Bronson Hearn-Smith's unusual running style has gone viral but it's also winning him medals and catching the eye of some of sport's biggest names.]]></summary>
+    <published>2026-12-15T06:32:28+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/videos/cwm25r0z41nyo?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[A hug, tears and a message of hope - watch Joanne Young and Gisèle Pelicot's emotional encounter]]></title>
     <updated>2026-12-14T18:00:56+00:00</updated>
@@ -141,18 +151,8 @@
     <published>2026-12-14T18:00:56+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/athletics/articles/c9j3kgd5yk7zo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[The teen sprinter whose unusual form went viral]]></title>
-    <updated>2026-12-15T06:32:28+00:00</updated>
-    <content type="html"><![CDATA[<p>Teenager Bronson Hearn-Smith's unusual running style has gone viral but it's also winning him medals and catching the eye of some of sport's biggest names.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/athletics/articles/c9j3kgd5yk7zo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Teenager Bronson Hearn-Smith's unusual running style has gone viral but it's also winning him medals and catching the eye of some of sport's biggest names.]]></summary>
-    <published>2026-12-15T06:32:28+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/c64gnyv3kd87o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA['Getting Cher is better than Elvis,' organisers say, as Glastonbury grows and stages move]]></title>
+    <title><![CDATA[Glastonbury headliners already announced but 'some huge surprises' still to come]]></title>
     <updated>2026-12-15T00:44:10+00:00</updated>
     <content type="html"><![CDATA[<p>Organiser Emily Eavis teases line-up additions and improvements to the site after a fallow year.
 </p>]]></content>
@@ -241,14 +241,14 @@
     <published>2026-12-15T04:14:31+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmkgd8pn7wq7o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Two men guilty of killing teenage girl in row over boy]]></title>
-    <updated>2026-12-14T17:36:59+00:00</updated>
-    <content type="html"><![CDATA[<p>Blake Dowling and Archie Rycroft had been on trial at Leeds Crown Court over Chloe's death.
+    <id>https://www.bbc.co.uk/news/articles/cm62pywek7lzo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Man charged with murder over Mile End shooting]]></title>
+    <updated>2026-12-15T10:17:38+00:00</updated>
+    <content type="html"><![CDATA[<p>Tanhar Ahmed, 23, of Poulett Road, East Ham, is charged with the murder of Shahriyar Rahman, 23.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmkgd8pn7wq7o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Blake Dowling and Archie Rycroft had been on trial at Leeds Crown Court over Chloe's death.]]></summary>
-    <published>2026-12-14T17:36:59+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cm62pywek7lzo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[Tanhar Ahmed, 23, of Poulett Road, East Ham, is charged with the murder of Shahriyar Rahman, 23.]]></summary>
+    <published>2026-12-15T10:17:38+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmy0xz1w4reqo?at_medium=RSS&amp;at_campaign=rss</id>
@@ -281,16 +281,6 @@
     <published>2025-04-30T14:04:28+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/iplayer/episode/m0032v2h?at_mid=DJQwCeiYSg&amp;at_campaign=Deadly_Drinks_Who_Killed_Greta_and_Arno_news_rail&amp;at_medium=display_ad&amp;at_campaign_type=owned&amp;at_nation=NET&amp;at_audience_id=SS&amp;at_product=iplayer&amp;at_brand=m0032v2h&amp;at_ptr_name=bbc&amp;at_ptr_type=media&amp;at_format=image&amp;at_objective=consumption&amp;at_link_title=Deadly_Drinks_Who_Killed_Greta_and_Arno_news_rail&amp;at_bbc_team=BBC&amp;at_creation=News</id>
-    <title><![CDATA[Deadly Drinks: Who Killed Greta & Arno?]]></title>
-    <updated>2026-12-05T06:00:00+00:00</updated>
-    <content type="html"><![CDATA[<p>How did poison get into the drinks of a couple killed in Vietnam? Sian Eleri investigates.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/iplayer/episode/m0032v2h?at_mid=DJQwCeiYSg&amp;at_campaign=Deadly_Drinks_Who_Killed_Greta_and_Arno_news_rail&amp;at_medium=display_ad&amp;at_campaign_type=owned&amp;at_nation=NET&amp;at_audience_id=SS&amp;at_product=iplayer&amp;at_brand=m0032v2h&amp;at_ptr_name=bbc&amp;at_ptr_type=media&amp;at_format=image&amp;at_objective=consumption&amp;at_link_title=Deadly_Drinks_Who_Killed_Greta_and_Arno_news_rail&amp;at_bbc_team=BBC&amp;at_creation=News"/>
-    <summary><![CDATA[How did poison get into the drinks of a couple killed in Vietnam? Sian Eleri investigates.]]></summary>
-    <published>2026-12-05T06:00:00+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/iplayer/episode/m0033h1s?at_mid=Sl7OrcAAEa&amp;at_campaign=Love_Naturally&amp;at_medium=display_ad&amp;at_campaign_type=owned&amp;at_nation=NET&amp;at_audience_id=SS&amp;at_product=iplayer&amp;at_brand=m0033h1s&amp;at_ptr_name=bbc&amp;at_ptr_type=media&amp;at_format=image&amp;at_objective=consumption&amp;at_link_title=Love_Naturally&amp;at_bbc_team=BBC</id>
     <title><![CDATA[A Richard Curtis rom-com played out in the animal kingdom]]></title>
     <updated>2026-11-27T06:00:00+00:00</updated>
@@ -302,7 +292,7 @@
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/cmkg5wwpe4z8o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Is unpredictable Premier League low on quality or harder than ever?]]></title>
+    <title><![CDATA[Why Hull having longest winning streak sums up the Premier League]]></title>
     <updated>2026-12-14T23:10:23+00:00</updated>
     <content type="html"><![CDATA[<p>Taking away Premier League leaders Arsenal, England's top flight has rarely been more unpredictable. But why?
 </p>]]></content>
@@ -331,6 +321,16 @@
     <published>2026-12-15T09:35:31+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/sport/football/articles/ckp80gqn592no?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Pressley resigns as Dundee manager]]></title>
+    <updated>2026-12-15T10:14:09+00:00</updated>
+    <content type="html"><![CDATA[<p>Steven Pressley resigns as Dundee head coach with immediate effect, saying a "different voice, fresh energy and a new perspective are required".
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/ckp80gqn592no?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[Steven Pressley resigns as Dundee head coach with immediate effect, saying a "different voice, fresh energy and a new perspective are required".]]></summary>
+    <published>2026-12-15T10:14:09+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/cr20v920218qo?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA['A lot of confusion' - why isn't Earps starting for London City?]]></title>
     <updated>2026-12-15T07:16:16+00:00</updated>
@@ -349,15 +349,5 @@
     <link href="https://www.bbc.co.uk/sport/football/articles/cmlyjld7l890o?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[Tottenham have been linked with signing a striker and calls from fans to bolster the forward line are increasing.]]></summary>
     <published>2026-12-14T23:43:46+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/football/videos/c98r7440xzgyo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Hull punish Spurs' early errors to extend unbeaten run]]></title>
-    <updated>2026-12-14T22:32:57+00:00</updated>
-    <content type="html"><![CDATA[<p>Hull climb to sixth in the Premier League after capitalising on two first-half errors to beat Tottenham 2-0, extending their unbeaten run to five matches. Goalkeeper Antonin Kinsky's 10th-minute own goal was followed by an Oli McBurnie penalty after a Mohammed Kudus handball.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/videos/c98r7440xzgyo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Hull climb to sixth in the Premier League after capitalising on two first-half errors to beat Tottenham 2-0, extending their unbeaten run to five matches. Goalkeeper Antonin Kinsky's 10th-minute own goal was followed by an Oli McBurnie penalty after a Mohammed Kudus handball.]]></summary>
-    <published>2026-12-14T22:32:57+00:00</published>
   </entry>
 </feed>

@@ -1020,7 +1020,7 @@ Nora Zainea（小玉） , 11.12.2026, 17:02
 
 罗马尼亚外交部长丹·内库勒耶斯库表示，罗马尼亚与美国的战略伙伴关系至关重要，“稳固的跨大西洋关系比以往任何时候都更加重要”。
 
-<div align="center"><img src="https://i3.wp.com/www.rri.ro/wp-content/uploads/2026/12/dan-neculaescu-si-marco-rubio-foto-fb-dan-neculaescu_16x9.jpg?w=800&ssl=1&quality=75" alt="(Dan Neculăescu"></div><p align="center"><em>(Dan Neculăescu</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2026%2F12%2Fdan-neculaescu-si-marco-rubio-foto-fb-dan-neculaescu_16x9.jpg&q=75" alt="(Dan Neculăescu"></div><p align="center"><em>(Dan Neculăescu</em></p>
 
 Irina Ivașcu （逸雪） , 09.12.2026, 11:58
 
@@ -1072,7 +1072,7 @@ Serban Toader (谢芦宾) , 04.12.2026, 17:00
 
 星期三的开幕式上，罗马尼亚总理卢卡 · 尼库列斯库和文化部长伊娅娜 · 乔坎出席了活动。这是罗马尼亚历史最悠久的图书博览会，由罗马尼亚广播公司主办。
 
-<div align="center"><img src="https://i3.wp.com/www.rri.ro/wp-content/uploads/2026/12/fjord-afis_16x9.jpg?w=800&ssl=1&quality=75" alt="Filmul „Fjord”, regizat de Cristian Mungiu"></div><p align="center"><em>Filmul „Fjord”, regizat de Cristian Mungiu</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2026%2F12%2Ffjord-afis_16x9.jpg&q=75" alt="Filmul „Fjord”, regizat de Cristian Mungiu"></div><p align="center"><em>Filmul „Fjord”, regizat de Cristian Mungiu</em></p>
 
 由罗马尼亚导演克里斯蒂安·蒙久执导的电影《峡湾》，近日又获得了多个美国电影奖项的提名，包括2027年独立精神奖、阿斯特拉电影奖，以及2026年堪萨斯城影评人协会奖。
 

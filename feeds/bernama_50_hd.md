@@ -2,7 +2,7 @@
 
 *2026-12-15 14:51｜BERNAMA*
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/d2660a5cdc027738bfcb88ad15626b4f6b20e33b20dec?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fd2660a5cdc027738bfcb88ad15626b4f6b20e33b20dec&q=75"></div>
 
 （布城15日马新社讯）政府放眼最迟在2027年第2次国会会议前，完成4项治理改革议程，包括将首相任期限制在10年，以及律政司与检控官职能分离。
 
@@ -28,12 +28,6 @@
 
 其他优先事项包括涉及高教机构的第二阶段反霸凌法令修正案、2027年验尸官法案、煽动法令相关的法律倡议，以及2027年法律改革委员会法案。
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6ffb4ba6b80290e40ec4d92552b0e76669aa58024dd78-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/7b9b23fef36c8638ee49e76fb65d965c66f524f439b87-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c8160cf74c453d954f4f1b98d5ad7d5f6b20fe86c626d-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：政府放眼明年完成4项治理改革·阿莎丽娜：成立特工队推进改革、news malaysia
 
 
@@ -42,7 +36,7 @@
 
 *2026-12-15 17:02｜BERNAMA*
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/a286738aff223e8cd5e18e4efd32dedf6b20c32bd6b7d?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fa286738aff223e8cd5e18e4efd32dedf6b20c32bd6b7d&q=75"></div>
 
 （吉隆坡15日马新社讯）16人包括6名女子今天在位于敦拉萨路的反洗黑钱办公室录供，以协助调查斯里士曼丹（Sri Semantan）黄金投资案。
 
@@ -70,12 +64,6 @@
 
 根据媒体上周四的报道，警方在对有关黄金投资计划展开调查后，已逮捕12人及冻结总额超过318万令吉的34个银行户头。
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6ffb4ba6b80290e40ec4d92552b0e76669aa58024dd78-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/7b9b23fef36c8638ee49e76fb65d965c66f524f439b87-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c8160cf74c453d954f4f1b98d5ad7d5f6b20fe86c626d-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：【黄金投资案】16人到反洗黑钱办公室录供助查、news malaysia
 
 
@@ -86,7 +74,7 @@
 
 PHB亏损逐年收窄至910万·安华：预计明
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/0d404a70ee7ee64e45ffb85e0499a5fc6b20b2d0d2d12?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F0d404a70ee7ee64e45ffb85e0499a5fc6b20b2d0d2d12&q=75"></div>
 
 （吉隆坡15日马新社讯）首相兼财长拿督斯里安华指出，土著投资地产公司（PHB）预计最快明年转亏为盈。
 
@@ -108,12 +96,6 @@ PHB亏损逐年收窄至910万·安华：预计明
 
 “供应商的成就，也体现在公司的成长、创新能力及对新市场的成功开拓上。”
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6ffb4ba6b80290e40ec4d92552b0e76669aa58024dd78-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/7b9b23fef36c8638ee49e76fb65d965c66f524f439b87-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c8160cf74c453d954f4f1b98d5ad7d5f6b20fe86c626d-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：PHB亏损逐年收窄至910万·安华：预计明年恢复盈利、news malaysia
 
 
@@ -122,7 +104,7 @@ PHB亏损逐年收窄至910万·安华：预计明
 
 *2026-12-14 19:08｜BERNAMA*
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/ed655bb7c9ee1073280d810745c669886b1fcde68c6e1?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fed655bb7c9ee1073280d810745c669886b1fcde68c6e1&q=75"></div>
 
 （八打灵再也14日马新社讯）首相拿督斯里安华强调，各族和不同宗教信仰人民团结是马来西亚的最大优势，务必加以维护以确保我国能够成为进步和强盛的国家。
 
@@ -150,12 +132,6 @@ PHB亏损逐年收窄至910万·安华：预计明
 
 安华也说，《自我重塑》汇集他对国家未来的思考和见解，展现他思想演变的历程，而这些思想源于个人经历、广泛阅读，以及对不同文化和文明的接触与了解。
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6ffb4ba6b80290e40ec4d92552b0e76669aa58024dd78-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/7b9b23fef36c8638ee49e76fb65d965c66f524f439b87-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c8160cf74c453d954f4f1b98d5ad7d5f6b20fe86c626d-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：安华：多元团结是国家优势 · 促新生代摒弃狭隘种族主义、news malaysia
 
 
@@ -164,7 +140,7 @@ PHB亏损逐年收窄至910万·安华：预计明
 
 *2026-12-15 17:03｜BERNAMA*
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/7b9b23fef36c8638ee49e76fb65d965c66f524f439b87?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F7b9b23fef36c8638ee49e76fb65d965c66f524f439b87&q=75"></div>
 
 （莎阿南15日马新社讯）雪兰莪苏丹沙拉弗丁殿下御准褫夺雪州王室理事会前秘书哈娜菲莎所获颁的3项勋衔，这项决定自12月3日起生效。
 
@@ -182,9 +158,7 @@ PHB亏损逐年收窄至910万·安华：预计明
 
 她抵触2009年反贪污委员会法令第18条文，并可在相同法令第24（2）条文下被判刑。一旦罪成，可被判监禁不超过20年，以及罚款不少于贿金的5倍，或1万令吉，视何者为高。
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6ffb4ba6b80290e40ec4d92552b0e76669aa58024dd78-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c8160cf74c453d954f4f1b98d5ad7d5f6b20fe86c626d-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc8160cf74c453d954f4f1b98d5ad7d5f6b20fe86c626d-medium&q=75"></div>
 
 標籤：涉嫌呈虚假文件申领婚礼款项·雪州王室前秘书3勋衔被褫夺、news malaysia
 
@@ -194,7 +168,7 @@ PHB亏损逐年收窄至910万·安华：预计明
 
 *2026-12-15 16:48｜BERNAMA*
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c8160cf74c453d954f4f1b98d5ad7d5f6b20fe86c626d?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc8160cf74c453d954f4f1b98d5ad7d5f6b20fe86c626d&q=75"></div>
 
 （乔治市15日马新社讯）槟州行政议员拿督拉希迪将于本月31日辞职，以示尊重党领导层的决定。
 
@@ -212,10 +186,6 @@ PHB亏损逐年收窄至910万·安华：预计明
 
 在2023年槟州选举中，希盟与国阵竞逐40个州议席并赢得29席，随后组成团结政府。
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6ffb4ba6b80290e40ec4d92552b0e76669aa58024dd78-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/7b9b23fef36c8638ee49e76fb65d965c66f524f439b87-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：拉希迪月底辞槟行政议员职、news malaysia
 
 
@@ -224,7 +194,7 @@ PHB亏损逐年收窄至910万·安华：预计明
 
 *2026-12-15 15:36｜BERNAMA*
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/0448a25968c2bb44e28ee3c3a904b3a06b20ed766c16d?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F0448a25968c2bb44e28ee3c3a904b3a06b20ed766c16d&q=75"></div>
 
 （古晋15日马新社讯）砂拉越总理丹斯里阿邦佐哈里指出，新内阁阵容仍在评估中，需要经过审慎考虑后才能作出最终决定。
 
@@ -246,12 +216,6 @@ PHB亏损逐年收窄至910万·安华：预计明
 
 他在2027年跨年倒计时活动新闻发布会上说，阿邦佐哈里在州选举中获得新委托后，目前仍在筹组新内阁。
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6ffb4ba6b80290e40ec4d92552b0e76669aa58024dd78-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/7b9b23fef36c8638ee49e76fb65d965c66f524f439b87-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c8160cf74c453d954f4f1b98d5ad7d5f6b20fe86c626d-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：砂拉越新内阁仍在评估中· 料跨年庆典前两三天宣誓、news malaysia
 
 
@@ -260,7 +224,7 @@ PHB亏损逐年收窄至910万·安华：预计明
 
 *2026-12-15 17:01｜BERNAMA*
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/793a19b2b7afbaff2995420d7a0a47106b20ece8508f7?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F793a19b2b7afbaff2995420d7a0a47106b20ece8508f7&q=75"></div>
 
 （吉隆坡15日马新社讯）警方将传召斯里士曼丹（Sri Semantan）黄金投资公司的最高管理层，包括被指身在国外的人士，以协助调查疑似无牌的投资计划。
 
@@ -286,12 +250,6 @@ PHB亏损逐年收窄至910万·安华：预计明
 
 “至于第三组的11人则被延扣4天，至本月18日。”
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6ffb4ba6b80290e40ec4d92552b0e76669aa58024dd78-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/7b9b23fef36c8638ee49e76fb65d965c66f524f439b87-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c8160cf74c453d954f4f1b98d5ad7d5f6b20fe86c626d-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：【黄金投资案】警方将传召公司最高管理层助查、news malaysia
 
 
@@ -300,7 +258,7 @@ PHB亏损逐年收窄至910万·安华：预计明
 
 *2026-12-15 12:55｜BERNAMA*
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/d2fbe98f4a961540d2e8e132777e667d6b20c7c0bbbc5?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fd2fbe98f4a961540d2e8e132777e667d6b20c7c0bbbc5&q=75"></div>
 
 （吉隆坡15日马新社讯）外交部长拿督斯里莫哈末哈山指出，马来西亚计划明年4月举办一场关于耶路撒冷的国际会议，以确保巴勒斯坦人民的斗争持续受到关注，不被国际社会遗忘。
 
@@ -326,12 +284,6 @@ PHB亏损逐年收窄至910万·安华：预计明
 
 他说，政府此前通过战略合作机制，动用巴勒斯坦人民人道主义信托基金（AKRP）于2023年及2024年期间筹集的款项，已拨出9600万令吉用于相关援助工作，合作伙伴包括国际红十字会与红新月会联合会，以及善行行动（Ops Ihsan）旗下的非政府组织联盟。
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6ffb4ba6b80290e40ec4d92552b0e76669aa58024dd78-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/7b9b23fef36c8638ee49e76fb65d965c66f524f439b87-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c8160cf74c453d954f4f1b98d5ad7d5f6b20fe86c626d-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：大马明年4月办耶路撒冷国际会议·外长：避免巴勒斯坦课题被遗忘、news malaysia
 
 
@@ -340,7 +292,7 @@ PHB亏损逐年收窄至910万·安华：预计明
 
 *2026-12-15 12:45｜BERNAMA*
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c77b074fd313ca8d3f341c5caae8922f5f2670459b269?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc77b074fd313ca8d3f341c5caae8922f5f2670459b269&q=75"></div>
 
 （吉隆坡15日马新社讯）涉嫌利用大马皇家空军设施运毒的不法集团主谋大卫乌丁，预计明天从印尼押返我国。
 
@@ -360,15 +312,11 @@ PHB亏损逐年收窄至910万·安华：预计明
 
 RelatedNews Recommended
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6ffb4ba6b80290e40ec4d92552b0e76669aa58024dd78-medium?w=1200&ssl=1&quality=75"></div>
+税收局：停用纸本CP55表格·明年7月起MyTax委税务代理
 
 KTMB明年放眼110趟专列包车·跨境路线拟延至泰国素叻他尼
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/7b9b23fef36c8638ee49e76fb65d965c66f524f439b87-medium?w=1200&ssl=1&quality=75"></div>
-
 涉嫌呈虚假文件申领婚礼款项·雪州王室前秘书3勋衔被褫夺
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c8160cf74c453d954f4f1b98d5ad7d5f6b20fe86c626d-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：空军基地运毒案：主谋料明天押返大马、news malaysia
 
@@ -382,7 +330,7 @@ KTMB明年放眼110趟专列包车·跨境路线拟延至泰国素叻他尼
 
 尤斯尼受委第20任海军司令 · 任期于明年1月18日生效
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/836bb05cf233cd68dd6424b544b36ad86b20b733f3fc3?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F836bb05cf233cd68dd6424b544b36ad86b20b733f3fc3&q=75"></div>
 
 （吉隆坡15日马新社讯）拿督尤斯尼海军中将获擢升为海军上将，并受委为第20任海军司令，任期于2027年1月18日生效。
 
@@ -394,15 +342,11 @@ KTMB明年放眼110趟专列包车·跨境路线拟延至泰国素叻他尼
 
 RelatedNews Recommended
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6ffb4ba6b80290e40ec4d92552b0e76669aa58024dd78-medium?w=1200&ssl=1&quality=75"></div>
+税收局：停用纸本CP55表格·明年7月起MyTax委税务代理
 
 KTMB明年放眼110趟专列包车·跨境路线拟延至泰国素叻他尼
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/7b9b23fef36c8638ee49e76fb65d965c66f524f439b87-medium?w=1200&ssl=1&quality=75"></div>
-
 涉嫌呈虚假文件申领婚礼款项·雪州王室前秘书3勋衔被褫夺
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c8160cf74c453d954f4f1b98d5ad7d5f6b20fe86c626d-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：尤斯尼受委第20任海军司令 · 任期于明年1月18日生效、news malaysia
 
@@ -414,7 +358,7 @@ KTMB明年放眼110趟专列包车·跨境路线拟延至泰国素叻他尼
 
 陆兆福：争取拨款购置列车 · 冀半年内改善电动火车服务
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/9a17d85e07549976e7060c11f5b8fc4263edeb87b0e02?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F9a17d85e07549976e7060c11f5b8fc4263edeb87b0e02&q=75"></div>
 
 （吉隆坡14日马新社讯）交通部将争取额外拨款解决电动火车服务问题，放眼乘客可在3至6个月内感受到服务获改善。
 
@@ -430,15 +374,11 @@ KTMB明年放眼110趟专列包车·跨境路线拟延至泰国素叻他尼
 
 RelatedNews Recommended
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6ffb4ba6b80290e40ec4d92552b0e76669aa58024dd78-medium?w=1200&ssl=1&quality=75"></div>
+税收局：停用纸本CP55表格·明年7月起MyTax委税务代理
 
 KTMB明年放眼110趟专列包车·跨境路线拟延至泰国素叻他尼
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/7b9b23fef36c8638ee49e76fb65d965c66f524f439b87-medium?w=1200&ssl=1&quality=75"></div>
-
 涉嫌呈虚假文件申领婚礼款项·雪州王室前秘书3勋衔被褫夺
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c8160cf74c453d954f4f1b98d5ad7d5f6b20fe86c626d-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：陆兆福：争取拨款购置列车 · 冀半年内改善电动火车服务、news malaysia
 
@@ -450,7 +390,7 @@ KTMB明年放眼110趟专列包车·跨境路线拟延至泰国素叻他尼
 
 安华：基设老化用水需求增加 · 促联邦各州携手加强水务管理
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/40e7f2b0a2b2c8dfb325af429d800aa16b1fc0cf52f7e?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F40e7f2b0a2b2c8dfb325af429d800aa16b1fc0cf52f7e&q=75"></div>
 
 （吉隆坡14日马新社讯）首相拿督斯里安华敦促联邦政府与州政府同心协力克服水务管理挑战，不受繁文缛节或管辖权限的限制，从而确保尽快解决融资和执行方面的问题。
 
@@ -464,15 +404,11 @@ KTMB明年放眼110趟专列包车·跨境路线拟延至泰国素叻他尼
 
 RelatedNews Recommended
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6ffb4ba6b80290e40ec4d92552b0e76669aa58024dd78-medium?w=1200&ssl=1&quality=75"></div>
+税收局：停用纸本CP55表格·明年7月起MyTax委税务代理
 
 KTMB明年放眼110趟专列包车·跨境路线拟延至泰国素叻他尼
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/7b9b23fef36c8638ee49e76fb65d965c66f524f439b87-medium?w=1200&ssl=1&quality=75"></div>
-
 涉嫌呈虚假文件申领婚礼款项·雪州王室前秘书3勋衔被褫夺
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c8160cf74c453d954f4f1b98d5ad7d5f6b20fe86c626d-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：安华：基设老化用水需求增加 · 促联邦各州携手加强水务管理、news malaysia
 
@@ -522,12 +458,6 @@ KTMB明年放眼110趟专列包车·跨境路线拟延至泰国素叻他尼
 
 苏尤迪说，涉案警员已被安置在特别拘留所等待纪律程序；两个集团的嫌犯则根据印尼毒品法令，面对包括死刑或终身监禁在内的刑罚，另外也可能被控洗黑钱罪名。
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6ffb4ba6b80290e40ec4d92552b0e76669aa58024dd78-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/7b9b23fef36c8638ee49e76fb65d965c66f524f439b87-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c8160cf74c453d954f4f1b98d5ad7d5f6b20fe86c626d-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：印尼警方捣毁两大贩毒集团 · 大马男涉向东爪哇供应冰毒、news malaysia
 
 
@@ -552,15 +482,11 @@ KTMB明年放眼110趟专列包车·跨境路线拟延至泰国素叻他尼
 
 RelatedNews Recommended
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6ffb4ba6b80290e40ec4d92552b0e76669aa58024dd78-medium?w=1200&ssl=1&quality=75"></div>
+税收局：停用纸本CP55表格·明年7月起MyTax委税务代理
 
 KTMB明年放眼110趟专列包车·跨境路线拟延至泰国素叻他尼
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/7b9b23fef36c8638ee49e76fb65d965c66f524f439b87-medium?w=1200&ssl=1&quality=75"></div>
-
 涉嫌呈虚假文件申领婚礼款项·雪州王室前秘书3勋衔被褫夺
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c8160cf74c453d954f4f1b98d5ad7d5f6b20fe86c626d-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：加拿大前总理马丁逝世 · 安华缅怀挚友及其贡献、news malaysia
 
@@ -572,7 +498,7 @@ KTMB明年放眼110趟专列包车·跨境路线拟延至泰国素叻他尼
 
 用户反映Meta旗下平台故障·Whatsapp面子书IG受影响
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4f12369e444e0c33b14c923623e28b315ea143b30066c?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F4f12369e444e0c33b14c923623e28b315ea143b30066c&q=75"></div>
 
 （伊斯坦堡14日马新社讯）社交媒体巨擘Meta疑出现服务中断，部分用户反映难以登入各自的账号。
 
@@ -582,17 +508,47 @@ KTMB明年放眼110趟专列包车·跨境路线拟延至泰国素叻他尼
 
 RelatedNews Recommended
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6ffb4ba6b80290e40ec4d92552b0e76669aa58024dd78-medium?w=1200&ssl=1&quality=75"></div>
+税收局：停用纸本CP55表格·明年7月起MyTax委税务代理
 
 KTMB明年放眼110趟专列包车·跨境路线拟延至泰国素叻他尼
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/7b9b23fef36c8638ee49e76fb65d965c66f524f439b87-medium?w=1200&ssl=1&quality=75"></div>
-
 涉嫌呈虚假文件申领婚礼款项·雪州王室前秘书3勋衔被褫夺
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c8160cf74c453d954f4f1b98d5ad7d5f6b20fe86c626d-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：用户反映Meta旗下平台故障·Whatsapp面子书IG受影响、news malaysia
+
+
+---
+### 税收局：停用纸本CP55表格·明年7月起MyTax委税务代理
+
+*2026-12-15 18:17｜BERNAMA*
+
+税收局：停用纸本CP55表格·明年7月起M
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fe2748acefd84951674bac42796e7fe045e7c3ef749e1b&q=75"></div>
+
+（布城15日马新社讯）从2027年7月1日起，委任税务代理、授予及撤销其权限，必须通过MyTax网站线上办理，同时停止使用纸本CP55表格。
+
+内陆税收局今日发文告说，这项服务已开放使用，纳税人如今可同时委任最多两名来自同一家或不同事务所的税务代理，以处理不同的税务事务。
+
+税收局指出，配合1967年所得税法令、1976年产业盈利税法令、1967年石油（所得税）法令及1990年纳闽商业活动税法令4项法令的修订，新规定将于2027年1月1日生效，但纳税人及税务代理将获6个月过渡期。
+
+“在过渡期间，仍允许使用纸本CP55表格委任税务代理、授予及撤销其权限，直至2027年7月1日才停用。”
+
+它说，这项服务也允许纳税人使用所委任税务代理的事务所地址，作为正式通讯地址，而所授予的权限及许可也适用于该事务所的员工。
+
+“税务代理也可代表纳税人亲临税收局柜台或办事处处理事务，以及与税收局官员讨论及商谈税务事宜。”
+
+另一方面，税收局指出，此前通过纸本表格委任税务代理，并符合既定条件的纳税人，将自动获得委任税务代理的选项。
+
+该局说，这项安排适用于在截至2026年9月30日的12个月内，曾由税务代理代为提交电子表格的纳税人。
+
+“纳税人可在2027年6月30日前决定是否接受这项安排。若在期限内未采取任何行动，将自动视为拒绝。”
+
+它指出，期限届满后仍有意委任税务代理的纳税人，须按照规定的程序，通过MyTax网站重新办理委任。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc8160cf74c453d954f4f1b98d5ad7d5f6b20fe86c626d-medium&q=75"></div>
+
+標籤：税收局：停用纸本CP55表格·明年7月起MyTax委税务代理、news malaysia
 
 
 ---
@@ -602,7 +558,7 @@ KTMB明年放眼110趟专列包车·跨境路线拟延至泰国素叻他尼
 
 KTMB明年放眼110趟专列包车·跨境路线
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6ffb4ba6b80290e40ec4d92552b0e76669aa58024dd78?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F6ffb4ba6b80290e40ec4d92552b0e76669aa58024dd78&q=75"></div>
 
 （吉隆坡15日马新社讯）马来亚铁道公司（KTMB）放眼明年提供110趟特别列车及包车服务，并计划将跨境路线延伸至泰国素叻他尼（Surat Thani）。
 
@@ -626,55 +582,9 @@ KTMB自2022年推出特别列车及包车服务以来，已通过340趟服务载
 
 谈及定时客运列车与货运列车共用轨道运能，他说，KTMB正重新编排路线，并投资运能管理系统，以在不影响日常运作的情况下，平衡供需。
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/7b9b23fef36c8638ee49e76fb65d965c66f524f439b87-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c8160cf74c453d954f4f1b98d5ad7d5f6b20fe86c626d-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc8160cf74c453d954f4f1b98d5ad7d5f6b20fe86c626d-medium&q=75"></div>
 
 標籤：KTMB明年放眼110趟专列包车·跨境路线拟延至泰国素叻他尼、news malaysia
-
-
----
-### 东铁扩大丹州中小企业商机 · 阿克玛：减少依赖当地市场
-
-*2026-12-14 17:38｜BERNAMA*
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/85db4b63218ebbd80b600131d71ea4576b1f86010ed50?w=1200&ssl=1&quality=75"></div>
-
-（哥打峇鲁14日马新社讯）经济部长阿克玛纳斯鲁拉说，东海岸铁路（ECRL）项目具备为吉兰丹中小企业家创造更多开拓州外市场机会的潜力，从而减少他们对当地市场的依赖。
-
-他指出，通过东铁带来更好的交通网络，不仅方便乘客出行，同时能提高货运效率，并让商家拓展业务至更广阔的市场。
-
-他说，中小型工业可善用此设施扩充业务规模，以及扩大客户网络。
-
-他说：“东铁不仅为客运带来便利，也能提高货运效率及直达巴生港口。
-
-“小型业者将不再仅依赖当地市场，当有了更好的交通连接，他们便可利用东铁路线扩充业务。”
-
-他今天为吉兰丹经济发展机构（PKINK）13座中小型工业厂房主持开幕礼后，在记者会上这么说。
-
-阿克玛纳斯鲁拉说，基础设施及科技设备对于协助本地企业家提高生产力，以及满足更庞大的市场需求，也至关重要。
-
-他以成功把产品市场销售至全国的本地企业家凯鲁阿明（Khairul Aming）为例，证明来自丹州的企业也具备走出州内市场的潜力。
-
-他提到，中小型工业设施的发展须与交通网络的提升相辅相成，以便更多本地业者能善用现有的经济机会。
-
-首相拿督斯里安华于上周六在鹅唛综合交通终站，主持东铁商业运营启动仪式，中国全国人大常委会副委员长肖捷也出席该仪式。
-
-东铁是马来西亚与中国政府在“一带一路”倡议框架下合作落实的国家主要基建项目，首阶段运营路线为鹅唛往返哥打峇鲁。
-
-东铁列车时速可达160公里，服务涵盖全长523公里的路线，往返巴生谷与哥打巴鲁的行程缩短至约4小时，服务由ECRL运营有限公司负责。
-
-除了停靠鹅唛站、关丹苏丹阿末沙城（KotaSAS）站、瓜拉登嘉楼站及哥打峇鲁站4个主要车站，东铁沿线16个车站也提供中途服务。
-
-东铁每周一至周四每天提供12个班次，两个方向各有6趟；周五至周日则增加至每天16个班次，两个方向各有8趟，运营时间从早上6时至午夜12时。
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6ffb4ba6b80290e40ec4d92552b0e76669aa58024dd78-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/7b9b23fef36c8638ee49e76fb65d965c66f524f439b87-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c8160cf74c453d954f4f1b98d5ad7d5f6b20fe86c626d-medium?w=1200&ssl=1&quality=75"></div>
-
-標籤：东铁扩大丹州中小企业商机 · 阿克玛：减少依赖当地市场、news malaysia
 
 
 ---
@@ -724,13 +634,427 @@ NetBox Labs 总部位于纽约市，已获得来自 Lead Edge Capital、Notable 
 
 媒体联系方式：Rhiannon Pacheco，NetBox Labs press@netboxlabs.com
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6ffb4ba6b80290e40ec4d92552b0e76669aa58024dd78-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/7b9b23fef36c8638ee49e76fb65d965c66f524f439b87-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c8160cf74c453d954f4f1b98d5ad7d5f6b20fe86c626d-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：NetBox Labs 获得 8、500 万美元 C 轮融资、助力企业应对 Ai 发展带来的网络管理挑战、吸引了 Lead Edge Capital 等多家实力雄厚的战略投资者参与投资、news malaysia
+
+
+---
+### 反贪会延扣董事经理·助查肥料供应延误案
+
+*2026-09-13 16:21｜BERNAMA*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5e7bf29149c9c2784f4582548e6cdcb15e9e6f5b769aa&q=75"></div>
+
+（亚罗士打13日马新社讯）吉打反贪污委员会延扣一名肥料供应公司的董事经理，以协助调查稻米额外复合肥料（Baja 3）供应延误案。
+
+据反贪会消息人士透露，亚罗士打推事庭推事艾丽雅娜今早批准反贪会的申请，延扣这名30岁左右的嫌犯4天，直至9月16日。
+
+这名男子于昨日下午约2时30分，到吉打反贪会办公室录供时被捕。
+
+本案援引2009年反贪会法令第18条文（提交虚假索赔或虚假申报）展开调查。
+
+随着马来西亚稻农兄弟会（PeSAWAH）于8月26日针对肥料供应延误提出投诉，反贪会已立案展开调查。
+
+肥料供应延误被指已影响慕达农业发展机构（MADA）辖下占地10万公顷地区的稻农需求。
+
+RelatedNews Recommended
+
+税收局：停用纸本CP55表格·明年7月起MyTax委税务代理
+
+KTMB明年放眼110趟专列包车·跨境路线拟延至泰国素叻他尼
+
+涉嫌呈虚假文件申领婚礼款项·雪州王室前秘书3勋衔被褫夺
+
+標籤：反贪会延扣董事经理·助查肥料供应延误案、news malaysia
+
+
+---
+### 胥视修宪情况研究选区重划 · 南兰：半岛选区也纳入考量【视频】
+
+*2026-09-14 09:14｜BERNAMA*
+
+胥视修宪情况研究选区重划 · 南兰：半岛选区也纳入考量【视频】
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F42f83dd5464eb6a9a3901c0cad57d0415f1fb0f929b46&q=75"></div>
+
+（布城13日马新社讯）选举委员会主席拿督斯里南兰哈伦说，选委会将胥视修宪情况，研究选区重划事宜。
+
+他今天发文告说，反贪会关注首相拿督斯里安华在上周五，提到修宪增加沙巴和砂拉越国会议席建议的言论。
+
+他指出，日后增加国席的话，也将把大马半岛选区纳入考量，并以沙巴和砂拉越代表比例从目前的情况进一步提高为原则。
+
+“在这3个研究单位选区划分的背景之下，选委会将胥视修宪情况进行选区重划的研究。”
+
+南兰也说，当官方决定出炉及有可对外公布的进展后，选委会将作进一步解释。
+
+安华在上周五说，政府同意提高沙巴和砂拉越国会议员的代表比例，以符合1963年马来西亚协议（MA63）的精神，而这项议决需修宪。
+
+RelatedNews Recommended
+
+税收局：停用纸本CP55表格·明年7月起MyTax委税务代理
+
+KTMB明年放眼110趟专列包车·跨境路线拟延至泰国素叻他尼
+
+涉嫌呈虚假文件申领婚礼款项·雪州王室前秘书3勋衔被褫夺
+
+標籤：胥视修宪情况研究选区重划 · 南兰：半岛选区也纳入考量【视频】、news malaysia
+
+
+---
+### 飞行医生服务暂停启动替代方案·4机构助卫生部提供内陆空中医疗
+
+*2026-09-13 15:21｜BERNAMA*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ff32c74b09156c1db9d6d5ba0b3d2b6506aa64b68249d7&q=75"></div>
+
+（哥打峇鲁13日马新社讯）随着砂拉越内陆地区“飞行医生服务”（FDS）暂停以进行直升机事故调查，卫生部启动替代方案，通过4家执法机构协助展开空中医疗任务，为有医疗需求的居民提供援助。
+
+这4家机构分别是大马皇家警察、大马皇家空军、大马海事执法机构，以及大马消拯局。
+
+卫生部长拿督斯里祖基菲里阿末博士说，在涉及飞行医生服务直升机事故的调查完成之前，将暂时采用上述服务。
+
+“目前启动的替代方案之一，是寻求消拯局通过空中紧急医疗救援服务（EMARS）提供协助。
+
+“我之前已在文告提到，我们已经启动相关措施，并采取其他可行方案或替代方式。”
+
+他今日在彭加兰仄巴的阿尔卡罗马清真寺，陪同护送“飞行医生”直升机事故罹难者之一艾努医生的遗体后，对记者这么说。
+
+他说，卫生部不能让有关服务中断太久，也会进一步加强安全措施。
+
+“卫生部目前正等待有关当局的调查结果，之后才决定下一步行动，以进一步强化安全措施，并恢复飞行医生服务的营运。
+
+“旗下共有7支飞行医生服务团队，为约1万4000至1万5000名一般交通路线难以到达的内陆地区居民提供服务。”
+
+另一方面，卫生总监拿督马哈达说，卫生部将按照卫生部长的指示，评估并重新检讨飞行医生服务所有相关合约。
+
+不过，他拒绝置评涉事直升机被指机龄已高的说法，并表明应交由负责调查事故的民航管理局（CAAM）处理。
+
+他今日为2026年马来西亚创伤大会（MTC）主持开幕式后对记者说，飞行医生服务医护人员目前每趟任务可获得30令吉津贴，也将纳入本次检讨范围。
+
+卫生部在该直升机事故发生后，随即宣布暂缓飞行医生服务，以便全面评估该服务的安全与营运机制。
+
+有关评估将涵盖飞行医生服务的整体服务框架，包括合约、治理、运作安全、服务覆盖需求，以及现有服务模式的成效。
+
+標籤：飞行医生服务暂停启动替代方案·4机构助卫生部提供内陆空中医疗、news malaysia
+
+
+---
+### 房地部拨642万推环境卫生运动 · 艾曼阿蒂拉：提升环境卫生标准
+
+*2026-09-13 13:27｜BERNAMA*
+
+房地部拨642万推环境卫生运动 · 艾曼
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F0a5457c14ddc0ac8671582fab2255af35e706307a1848&q=75"></div>
+
+（甲抛峇底13日马新社讯）自2021年至今年期间，房屋及地方政府部发放642万7000令吉，在635个地方政府管辖地区推行环境卫生运动。
+
+房地部副部长拿督艾曼阿蒂拉说，这笔通过地方政府局发放的拨款用于提升公共设备，以及提高社区环境清洁和卫生标准。
+
+“环境卫生不仅与清洁有关，同时与人民的健康、安全和生活质量具直接关系。
+
+“有鉴于此，在打造清洁、健康和安全的环境方面，需要地方政府持续采取行动和整个社区的合作，令清洁成为共同责任。”
+
+她今天在2026年全国世界环境卫生日庆典开幕礼暨地方政府大会闭幕仪式致词时，这么说。
+
+艾曼阿蒂拉说，房地部通过地方政府局和健康大马国家议程（ANMS）拨款，在今年把推行环境卫生运动的拨款增至106万令吉，去年的拨款为86万令吉。
+
+她指出，增加拨款之举反映政府致力于增强地方政府能力，在基层推行具高影响力的计划。
+
+她也说，今年房地部环境卫生运动从原有的6个次计划扩大至8个，新增“苍蝇滋生管控运动”和“清洁夜市运动”。
+
+另外6个运动分别是预防骨痛热症运动、灭鼠运动、清洁食肆运动、清洁巴刹运动、“BMW”地方政府清洁公厕运动，以及流浪动物管理运动。
+
+標籤：房地部拨642万推环境卫生运动 · 艾曼阿蒂拉：提升环境卫生标准、news malaysia
+
+
+---
+### 医保涨或致政府医院病患增·卫生部持续规划和预测应对
+
+*2026-09-13 17:57｜BERNAMA*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F23c6b1d4c0ebe714966fd0f64a3ef10963450e10568af&q=75"></div>
+
+（乔治市13日马新社讯）随着医疗保险费用上涨，卫生部持续针对医疗服务需求进行规划和预测，以应对政府医院病患人数可能增加的情况。
+
+卫生总监拿督马哈达说，有关规划和预测是公共医疗领域日常和长期规划的一部分，其中也包括评估财政需求，以应对医疗服务需求的变化。
+
+他今日为2026年马来西亚创伤大会（MTC）主持开幕式后对记者说：“在医疗服务方面，尤其是公共医疗领域，无论是日常还是未来规划，我们都会预测可能出现的情况等等。
+
+“这些预测是制定规划，以及政府提供财政支持的依据之一，以确保妥善应付医疗服务需求，政府也会以此为根据，在财政等方面给予相应支持。”
+
+他是回应媒体引述KSI亚太策略研究院主席丹斯里杨元庆指出，医疗保险费用每年上涨高至20%的情况令人担忧，必须受到严正关注，以免进一步加重人民的经济负担。
+
+杨元庆指出，这个涨幅比私人医疗领域逐年调高的收费更为显著，不仅对病患和公众造成压力，也会增加政府在医疗拨款方面的负担。
+
+马哈达说，卫生部也关注到医保费用被指每年涨幅高达两成的问题，因为这可能加重人民负担，并影响公众对公共医疗服务的使用需求。
+
+他说，卫生部目前正与财政部通过跨部门联合委员会合作研究该问题，包括政府通过基本医疗及健康保险与伊斯兰保险计划“Medi-Asas”所采取的措施。
+
+Medi-Asas旨在让大马人民能获得更可负担且具永续性的医疗保障。
+
+“至于保险等事务，主要涉及其他负责监管保费等方面的机构。因此，正如我刚才一开始所说，这类问题涉及其他机构，而我们也已经与相关机构展开合作，以处理相关事项。”
+
+標籤：医保涨或致政府医院病患增·卫生部持续规划和预测应对、news malaysia
+
+
+---
+### 环境局名义信函文件·非官方渠道发出无效
+
+*2026-09-13 18:52｜BERNAMA*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F6a7dcc96f8c2456a0518f54a6c6668266aa6279259121&q=75"></div>
+
+（布城13日马新社讯）环境局强调，任何使用该局官员姓名、职务或资料处理公务，但并非通过规定的官方渠道和程序发出的信函或文件均属无效，也不会被承认为该局的正式文件。
+
+环境局指出，近期社交媒体流传多项相关事件，媒体也报道有人滥用环境局名称、官员姓名和资料进行预订与采购事务，包括据报道发生在吉隆坡的案件，因此阐明此事。
+
+“环境局不允许任何人在未经授权的情况下使用本局官员的姓名、职务或资料，因为这可能误导公众和利益相关方，并有损本局的公信力与廉正。”
+
+环境局今日发文告严正否认该局和官员涉及任何由其他人士冒用该局官员姓名、职务或身份进行的预订、采购、委任供应商或任何采购交易的行为。
+
+文告说，该局严正看待此事，已向警方报案要求展开进一步调查，并将全力配合调查，并确保依法处理此事。
+
+“环境局的一切公务，包括采购和供应商委任事宜，都必须按照规定的方式、程序和官方渠道进行。”
+
+环境局指出，任何人士若对使用环境局名义发出的信函或文件的真实性存有疑问，受促通过官方渠道直接向环境局求证。
+
+標籤：环境局名义信函文件·非官方渠道发出无效、news malaysia
+
+
+---
+### 飞医直升机事故：5罹难者遗体今早移交家属
+
+*2026-09-13 11:03｜BERNAMA*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F0ea8ab8646771d9ffe066d19d885a4016aa61270b03b7&q=75"></div>
+
+（吉隆坡13日马新社讯）卫生部长拿督斯里祖基菲里阿末博士说，弄勒浪飞行医生服务（FDS）直升机事故5名罹难者的遗体通过脱氧核糖核酸（DNA）分析鉴定身份之后，已于今早在美里医院法医部移交予家属。
+
+他今天发文告说，卫生部在警方和大马化学局正式鉴定罹难者身份后，协调把遗体运往各个安葬地点。
+
+他指出，艾努医生遗体将通过大马皇家空军专机从美里运往吉兰丹哥打峇鲁，并安葬在彭加兰芝柏里格德柏穆斯林墓园。
+
+他说，护士黛布拉遗体则将通过飞机从美里运往古晋，于周一（14日）在甘榜瑟玛当下葬；护士洁西巴雅遗体也将于今天从美里医院运回家，葬礼将于周一在蓝卑尔婆罗洲福音墓园。
+
+他也说，助理医疗官亚历克森遗体将于今天从美里医院运回家，并在周二（15日）葬于蓝卑尔圣公会墓园。
+
+“机师再诺遗体将通过马航的航班从美里运往吉隆坡国际机场第一航厦，下葬于森美兰新那旺Forest Height墓园。”
+
+祖基菲里感谢大马武装部队提供大马皇家空军后勤设备，把罹难者遗体运回半岛。
+
+他也向警方、大马化学局、消拯局、砂拉越伊斯兰宗教局（JAIS）、美里医院管理层，以及所有参与搜救行动至处理遗体事务的相关机构致以谢意。
+
+他强调，随着飞行医生服务暂时停止，以展开调查、审查及全面评估，卫生部继续加强与消拯局的战略合作，以支持紧急医疗后送（MEDEVAC）行动顺利进行。
+
+他也感谢人民在这起不幸事件，对医护人员及罹难者家属给予关怀、祈祷与支持。
+
+標籤：飞医直升机事故：5罹难者遗体今早移交家属、news malaysia
+
+
+---
+### 飞医直升机事故：5罹难者遗体移交家属 【视频】
+
+*2026-09-14 09:15｜BERNAMA*
+
+飞医直升机事故：5罹难者遗体移交家属 【视频】
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F863d22264acf35e9761e85605dd3c2c46aa52886b1c01&q=75"></div>
+
+（美里12日马新社讯）弄勒浪飞行医生服务（FDS）直升机事故的5名罹难者遗体，已于今日分别移交予家属。
+
+砂拉越警察总监拿督莫哈末再纳指出，随着移交程序完成，接下来的事宜包括将遗体运返家乡，将由家属通过相关方协助处理。
+
+“……我们已将所有遇难者（遗体）移交给家属，以进行后续安排。”
+
+他今日在美里医院对记者说，将根据各家庭的需求安排航班，部分遗体预计明日运返。
+
+“部分家属可能会选择商业航班，至于其他航班安排，则视实际安排而定。”
+
+他提到，警方也已完成罹难者个人物品的辨认程序，以移交予家属。
+
+莫哈末再纳说，空难调查局（BSKU）目前正持续调查事故真正肈因。
+
+执行飞医服务的直升机周二在弄勒浪坠毁，机上5人全数罹难。
+
+RelatedNews Recommended
+
+税收局：停用纸本CP55表格·明年7月起MyTax委税务代理
+
+KTMB明年放眼110趟专列包车·跨境路线拟延至泰国素叻他尼
+
+涉嫌呈虚假文件申领婚礼款项·雪州王室前秘书3勋衔被褫夺
+
+標籤：飞医直升机事故：5罹难者遗体移交家属 【视频】、news malaysia
+
+
+---
+### 公开面试直接登门方式招募·公服委会填补逾千护士空缺
+
+*2026-09-12 18:21｜BERNAMA*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F00bb1c560b67ab39431c78f381bbac046aa52276c97e6&q=75"></div>
+
+（江沙12日马新社讯）公共服务委员会至今已填补公共领域逾1000个护士职位空缺，并通过公开面试招募，以加快填补空缺。
+
+公服委会主席拿督斯里阿末再拉尼指出，这项措施是该委员会应对关键职位人力需求所采取的即时行动之一，尤其是在医疗领域需求甚高的护士职位。
+
+“截至目前，我们需要大约1400多名护士，已填补逾1000个职位，所以还有数百名护士需要尽快填补。”
+
+他今日为公服委会乌鲁芝宁（Ulu Chenein）原住民村昌明领养村项目主持移交仪式主后说，这项工作会持续进行，因为部分护士也需要接受培训，而培训需要一定时间。
+
+阿末再拉尼说，自今年初，公服委会已通过在全国举办的多场职业嘉年华，推行公开面试及“直接登门”方式，以让更多符合资格的青年有机会加入公共服务。
+
+他提到，持有护理文凭的求职者可直接到场参加面试，而尚未在线上提交申请者，也可在面试中心完成公服委会申请手续后，再参加面试。
+
+“这也是我们加快程序而采取的一项突破性措施。如果采用一般程序，有时可能会出现延误问题。除了护士职位，公服委会也着重填补其他需要紧急招募的关键职位，包括公共卫生助理（PKA）。
+
+“护士职位的需求非常高，尤其是随着医疗保健业在我国变得日益重要。我们的目标通常是将护士（招进）公共领域，因为私人领域提供的待遇可能更好，导致相当一部分护士选择加入私人领域，而不是成为公务员。”
+
+此外，兼任司法及法律服务委员会（SPKP）主席的阿末再拉尼说，政府不会阻止公务员在合约期满后寻找更好的就业机会，而公服委会将通过持续招募新人才，确保落实接替人力计划。
+
+“他们在受委任时，确实是有规定的合约（期限），但合约期满后，他们便享有自由。我们不能阻止任何有意谋取更好就业机会的政府官员。
+
+“我们相信接替人力计划非常重要，因此会寻找培训新人的方式。我相信，如果我们走进玲珑芝宁垦殖区等甘榜，就能找到有意加入这项服务的青年。”
+
+標籤：公开面试直接登门方式招募·公服委会填补逾千护士空缺、news malaysia
+
+
+---
+### 安华：国家不应为还债牺牲民祉
+
+*2026-09-13 18:52｜BERNAMA*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F984eff53a2271d3dc65357540c0619e86aa6805acf0bd&q=75"></div>
+
+（新德里13日马新社讯）首相兼财长拿督斯里安华呼吁建立更公平的全球融资体系，并强调任何国家都不应被迫在偿还债务与履行对人民的责任之间作出取舍。
+
+“许多发展中国家正面对债务困境，或面临严重的债务风险，其中一些国家支付的债务利息甚至高于用于青年教育或照顾病患的开销。
+
+“任何国家都不应被迫在履行还债义务与履行对人民的责任之间作出选择。”
+
+他于今天闭幕的第18届金砖国家（BRICS）领导人峰会上，发表题为“塑造包容性全球增长的未来”的国家声明时这么说。
+
+安华指出，融资机制必须切合实际需求，并强调满足基本需求和提供公共产品的前提是，不应该导致国家陷入不可持续的债务陷阱。
+
+他也强调，在健全和永续的条件下，商业资本能够发挥重要作用，并呼吁推动新开发银行（New Development Bank）、本币结算机制，以及发挥伊斯兰资本市场潜力等倡议取得进展。
+
+安华促请各国采取具体行动，消除不公平贸易做法，并分享发展经验，同时加强技术合作，以及在半导体和人工智能（AI）等新兴领域提供培训。
+
+谈到绿色转型时，他说，各国应根据自身情况和发展阶段，以不同速度和路径推进转型。
+
+“作为我国转型进程的一部分，我们需要投资碳捕集、利用与封存（CCUS）等技术。”
+
+安华也形容金砖国家机制具有“关键的地缘经济优势”，并指出其庞大的综合市场可为贸易多元化创造机会，同时协助成员经济体减少对传统西方市场的过度依赖。
+
+“通过创造协同效应，并加以发掘和充分利用，将成为推动经济增长与共享繁荣的动力。”
+
+至于西亚局势，安华指出，当战争正在推高能源价格，并威胁各国经济所依赖的海上航道之际，就无法真正讨论包容性增长与繁荣。
+
+“马来西亚的立场明确。国家主权必须受到尊重，平民须受到保护，而全球经济的命脉不应沦为战场。
+
+“那些最有能力影响局势发展的国家，尤其肩负防止局势进一步升级的责任。”
+
+安华说，大马希望金砖国家能明确表态“占领、定居殖民主义，甚至更确切地说‘定居者恐怖主义’，都不应成为任何人的宿命；生命的价值不应因身处何地而有所不同。”
+
+他指出，金砖国家机制能为各国提供更多选项，并增强各国塑造周边世界的能力，但他强调，影响力本身并非最终目的。
+
+“对大马而言，战略自主意味着拥有选择自身道路的自由，并在关键时刻有勇气坚持自己的选择。作为金砖国家伙伴国，大马希望本着这个精神做出贡献。”
+
+標籤：安华：国家不应为还债牺牲民祉、news malaysia
+
+
+---
+### 安华赴南印度喀拉拉邦访问·会晤大宗教司及邦政府领袖
+
+*2026-09-13 17:06｜BERNAMA*
+
+安华赴南印度喀拉拉邦访问·会晤大宗教司及邦政府领袖
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F714e8bc9ba76b5867bc099fc4637055d6aa6676fcce1e&q=75"></div>
+
+（新德里13日马新社讯）首相兼财长拿督斯里安华在第18届金砖国家领导人峰会结束后，启程前往印度南部的喀拉拉邦，展开其印度工作访问的第二站。
+
+载送安华的专机于当地时间下午2时15分（大马时间下午4时45分）从新德里巴拉姆空军基地起飞，前往喀拉拉邦的科泽科德。
+
+在这座沿海城镇，安华将与印度大宗教司谢赫阿布巴会晤，就社区发展、教育提升及宗教间和谐交流看法。
+
+此外，首相也计划会见喀拉拉邦首席部长萨迪山及邦长阿勒卡。
+
+RelatedNews Recommended
+
+税收局：停用纸本CP55表格·明年7月起MyTax委税务代理
+
+KTMB明年放眼110趟专列包车·跨境路线拟延至泰国素叻他尼
+
+涉嫌呈虚假文件申领婚礼款项·雪州王室前秘书3勋衔被褫夺
+
+標籤：安华赴南印度喀拉拉邦访问·会晤大宗教司及邦政府领袖、news malaysia
+
+
+---
+### “Virgo Transport 8”客船失联 · 外交部：没信息显示大马人涉及
+
+*2026-09-13 15:56｜BERNAMA*
+
+“Virgo Transport 8”客船失联 · 外交部
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F26b7c351e801802331c3be31eb9cfe3f6899b9eab3039&q=75"></div>
+
+（吉隆坡13日马新社讯）大马外交部没接获任何有关大马人涉及“Virgo Transport 8”号客船在爪哇海域失联事件的信息。
+
+外交部发文告说，该部关注关于这艘客船的报道，并与印尼相关当局保持联系，以获取官方乘客名单及有关事件的进一步核实信息。
+
+“在这初步阶段，外交部没接获任何信息显示有大马公民涉及其中。”
+
+外交部提到，大马驻雅加达大使馆与印尼有关当局保持联系，以核实乘客信息及获取最新进展。
+
+该部也劝请身处印尼，或前往印尼的大马公民遵守当地有关当局发布的任何指示，并鼓励大马公民通过 e-Konsular网站 https://ekonsular.kln.gov.my 登记，并确保联络资料保持最新，以便在必要时得以联系及获领事协助。
+
+若欲提供相关信息或寻求领事协助，可致电大马驻雅加达大使馆，电话号码为+62 21 522 4947；若在非办公时间寻求协助，大马公民可拨打大使馆紧急求助热线+62 813 8081 3036。
+
+另外，大马公民也可通过发送电邮至 mwjakarta@kln.gov.my 联络大使馆。
+
+根据媒体报道，印尼有关当局称载有243名乘客的“Virgo Transport 8”号客船于星期天凌晨在爪哇海域失联，其中103人获救，1人死亡，其余人士仍失联。
+
+標籤：“Virgo Transport 8”客船失联 · 外交部：没信息显示大马人涉及、news malaysia
+
+
+---
+### 东铁扩大丹州中小企业商机 · 阿克玛：减少依赖当地市场
+
+*2026-12-14 17:38｜BERNAMA*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F85db4b63218ebbd80b600131d71ea4576b1f86010ed50&q=75"></div>
+
+（哥打峇鲁14日马新社讯）经济部长阿克玛纳斯鲁拉说，东海岸铁路（ECRL）项目具备为吉兰丹中小企业家创造更多开拓州外市场机会的潜力，从而减少他们对当地市场的依赖。
+
+他指出，通过东铁带来更好的交通网络，不仅方便乘客出行，同时能提高货运效率，并让商家拓展业务至更广阔的市场。
+
+他说，中小型工业可善用此设施扩充业务规模，以及扩大客户网络。
+
+他说：“东铁不仅为客运带来便利，也能提高货运效率及直达巴生港口。
+
+“小型业者将不再仅依赖当地市场，当有了更好的交通连接，他们便可利用东铁路线扩充业务。”
+
+他今天为吉兰丹经济发展机构（PKINK）13座中小型工业厂房主持开幕礼后，在记者会上这么说。
+
+阿克玛纳斯鲁拉说，基础设施及科技设备对于协助本地企业家提高生产力，以及满足更庞大的市场需求，也至关重要。
+
+他以成功把产品市场销售至全国的本地企业家凯鲁阿明（Khairul Aming）为例，证明来自丹州的企业也具备走出州内市场的潜力。
+
+他提到，中小型工业设施的发展须与交通网络的提升相辅相成，以便更多本地业者能善用现有的经济机会。
+
+首相拿督斯里安华于上周六在鹅唛综合交通终站，主持东铁商业运营启动仪式，中国全国人大常委会副委员长肖捷也出席该仪式。
+
+东铁是马来西亚与中国政府在“一带一路”倡议框架下合作落实的国家主要基建项目，首阶段运营路线为鹅唛往返哥打峇鲁。
+
+东铁列车时速可达160公里，服务涵盖全长523公里的路线，往返巴生谷与哥打巴鲁的行程缩短至约4小时，服务由ECRL运营有限公司负责。
+
+除了停靠鹅唛站、关丹苏丹阿末沙城（KotaSAS）站、瓜拉登嘉楼站及哥打峇鲁站4个主要车站，东铁沿线16个车站也提供中途服务。
+
+东铁每周一至周四每天提供12个班次，两个方向各有6趟；周五至周日则增加至每天16个班次，两个方向各有8趟，运营时间从早上6时至午夜12时。
+
+標籤：东铁扩大丹州中小企业商机 · 阿克玛：减少依赖当地市场、news malaysia
 
 
 ---
@@ -738,7 +1062,7 @@ NetBox Labs 总部位于纽约市，已获得来自 Lead Edge Capital、Notable 
 
 *2026-12-14 18:50｜BERNAMA*
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c1ff602820694b91db0b6372e1d457e96b1f73db2a7f7?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc1ff602820694b91db0b6372e1d457e96b1f73db2a7f7&q=75"></div>
 
 （吉隆坡14日马新社讯）政府放眼通过“由马来西亚制造”（Made by Malaysia）议程推动工业转型，助力更多本地企业拥有自主知识产权（IP）、品牌和研发能力，以提升国家经济的附加值和多元化程度。
 
@@ -770,12 +1094,6 @@ NetBox Labs 总部位于纽约市，已获得来自 Lead Edge Capital、Notable 
 
 此外，大马设计理事会（MRM）也肩负协助本地企业，尤其是中小型企业建立自主品牌形象、提升产品品质和竞争力的职责，并推动企业从原始设备制造（OEM）模式，转向自主品牌制造（OBM）模式。
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6ffb4ba6b80290e40ec4d92552b0e76669aa58024dd78-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/7b9b23fef36c8638ee49e76fb65d965c66f524f439b87-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c8160cf74c453d954f4f1b98d5ad7d5f6b20fe86c626d-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：政府推“由大马制造” 议程·冀本地企业拥自主IP品牌、news malaysia
 
 
@@ -784,7 +1102,7 @@ NetBox Labs 总部位于纽约市，已获得来自 Lead Edge Capital、Notable 
 
 *2026-12-11 12:54｜BERNAMA*
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/2337327f5e27e3ecae231eed3d7793ad6b1b7f5df3ee1?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F2337327f5e27e3ecae231eed3d7793ad6b1b7f5df3ee1&q=75"></div>
 
 （布城11日马新社讯）塔吉克斯坦有意在伊斯兰金融、数码经济、互联互通、培训及高等教育交流方面，扩大与马来西亚的合作。
 
@@ -806,12 +1124,6 @@ NetBox Labs 总部位于纽约市，已获得来自 Lead Edge Capital、Notable 
 
 双方互换的照会涵盖外交培训、能源合作、投资保护、避免双重征税及数码转型等重点领域。
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6ffb4ba6b80290e40ec4d92552b0e76669aa58024dd78-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/7b9b23fef36c8638ee49e76fb65d965c66f524f439b87-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c8160cf74c453d954f4f1b98d5ad7d5f6b20fe86c626d-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：安华拉赫蒙敲定合作方向 · 冀明上半年落实议定事项、news malaysia
 
 
@@ -820,7 +1132,7 @@ NetBox Labs 总部位于纽约市，已获得来自 Lead Edge Capital、Notable 
 
 *2026-12-11 10:28｜BERNAMA*
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/63f74ae6740f97943f10fe2be5f9f3d96b1b5fc004477?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F63f74ae6740f97943f10fe2be5f9f3d96b1b5fc004477&q=75"></div>
 
 （布城11日马新社讯）首相拿督斯里安华今日在首相署，与塔吉克斯坦总统拉赫蒙举行四眼会谈。
 
@@ -842,12 +1154,6 @@ NetBox Labs 总部位于纽约市，已获得来自 Lead Edge Capital、Notable 
 
 大马对塔吉克斯坦的出口总额为7190万令吉（1690万美元），进口额则为10万令吉（3万1000美元）。
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6ffb4ba6b80290e40ec4d92552b0e76669aa58024dd78-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/7b9b23fef36c8638ee49e76fb65d965c66f524f439b87-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c8160cf74c453d954f4f1b98d5ad7d5f6b20fe86c626d-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：安华与塔总统拉赫蒙四眼会谈 · 探讨能源矿产及数码领域合作、news malaysia
 
 
@@ -856,7 +1162,7 @@ NetBox Labs 总部位于纽约市，已获得来自 Lead Edge Capital、Notable 
 
 *2026-12-10 15:50｜BERNAMA*
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/f4546bbaf74bc1612c9f3fbbc8854f2c6b1a59c4d0a85?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ff4546bbaf74bc1612c9f3fbbc8854f2c6b1a59c4d0a85&q=75"></div>
 
 （亚罗士打10日马新社讯）鉴于慕达农业发展局（MADA）管辖范围的限制，加上有必要保护国家稻田，政府原则上同意研究开放吉打亚罗士打周边更多土地，供住宅及工业发展用途。
 
@@ -882,12 +1188,6 @@ NetBox Labs 总部位于纽约市，已获得来自 Lead Edge Capital、Notable 
 
 出席者包括青年及体育部长道菲佐哈里医生、政府首席秘书丹斯里三苏阿兹里、公共服务局总监拿督阿都哈林等人。
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6ffb4ba6b80290e40ec4d92552b0e76669aa58024dd78-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/7b9b23fef36c8638ee49e76fb65d965c66f524f439b87-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c8160cf74c453d954f4f1b98d5ad7d5f6b20fe86c626d-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：政府研究开放亚罗士打周边土地 · 安华：外资对居林科技园兴趣浓、news malaysia
 
 
@@ -896,7 +1196,7 @@ NetBox Labs 总部位于纽约市，已获得来自 Lead Edge Capital、Notable 
 
 *2026-12-10 12:38｜BERNAMA*
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/72544f073a030aebbce248f64e5c88c362b7ed5911e52?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F72544f073a030aebbce248f64e5c88c362b7ed5911e52&q=75"></div>
 
 （布城10日马新社讯）经济部长阿克玛指出，马来西亚不能安于半导体业的现有优势，反而必须进一步巩固在产业链中的地位，包括自主研发晶片，以应对国际产业竞争。
 
@@ -932,12 +1232,6 @@ NetBox Labs 总部位于纽约市，已获得来自 Lead Edge Capital、Notable 
 
 他表明，经济部将继续推动经济结构转型，以解决可能导致我国发展落后的制约因素。
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6ffb4ba6b80290e40ec4d92552b0e76669aa58024dd78-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/7b9b23fef36c8638ee49e76fb65d965c66f524f439b87-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c8160cf74c453d954f4f1b98d5ad7d5f6b20fe86c626d-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：阿克玛：不能安于下游优势 · 大马须推动自主研发晶片、news malaysia
 
 
@@ -948,7 +1242,7 @@ NetBox Labs 总部位于纽约市，已获得来自 Lead Edge Capital、Notable 
 
 第二财长：SJKP自2008年批近13万份申请
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/9c98be7104b2e81d2e59ec8fc8c763e7649a65a73fe3f?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F9c98be7104b2e81d2e59ec8fc8c763e7649a65a73fe3f&q=75"></div>
 
 （吉隆坡9日马新社讯）房屋信贷担保计划（SJKP）自2008年开始运作以来，截至今年10月已在全国批准近13万份房屋融资申请，总额达318亿3000万令吉。
 
@@ -978,43 +1272,7 @@ NetBox Labs 总部位于纽约市，已获得来自 Lead Edge Capital、Notable 
 
 “对于LVGT，在12个月内销往大马的低价商品总额超过50万令吉的卖家，必须向大马皇家关税局注册。此义务也涵盖在LVGT条例之下，被视为卖家的平台营运商。”
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6ffb4ba6b80290e40ec4d92552b0e76669aa58024dd78-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/7b9b23fef36c8638ee49e76fb65d965c66f524f439b87-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c8160cf74c453d954f4f1b98d5ad7d5f6b20fe86c626d-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：第二财长：SJKP自2008年批近13万份申请、news malaysia
-
-
----
-### 2022至今年9月制造业创逾33万工作
-
-*2026-12-09 16:04｜BERNAMA*
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/58348c96414a0906b2ccdc9567647b425eda0418e0b40?w=1200&ssl=1&quality=75"></div>
-
-（吉隆坡9日马新社讯）在2022年至今年9月期间，于投资、贸易及工业部和大马投资发展局（MIDA）监管下的制造业项目，一共创造33万9741个就业机会。
-
-投贸部副部长沈志勤说，其中13万6676个就业机会或40.2%涉及管理、专业、工程、监督及熟练技能组别。
-
-他指出，其余13万5013个就业机会或39.7%，属于器械操作员及装配工组别；5万1174个就业机会或15.1%涉及一般工人；另有1万6878个就业机会或5%涵盖销售员、文职人员及其他职业组别。
-
-他说：“在薪金方面，多达1万8487个就业机会提供超过1万令吉的收入，其中大部分员工属于管理、技术及监督组别。
-
-“此外，一共有4万4876个就业机会的薪金介于5000至1万令吉，另有7万4541个就业机会提供3000至5000令吉的薪金。”
-
-他今天在上议院总结2027年供应法案辩论时，这么说。
-
-有鉴于此，沈志勤说，该数据显示我国人民的就业机会增加，尤其是在就业质量及薪金有所提升。
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6ffb4ba6b80290e40ec4d92552b0e76669aa58024dd78-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/7b9b23fef36c8638ee49e76fb65d965c66f524f439b87-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c8160cf74c453d954f4f1b98d5ad7d5f6b20fe86c626d-medium?w=1200&ssl=1&quality=75"></div>
-
-標籤：2022至今年9月制造业创逾33万工作、news malaysia
 
 
 ---
@@ -1022,7 +1280,7 @@ NetBox Labs 总部位于纽约市，已获得来自 Lead Edge Capital、Notable 
 
 *2026-12-12 12:13｜BERNAMA*
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/5f815765956867a5f5c05508e026d7276b1cc9c1e4dc3?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5f815765956867a5f5c05508e026d7276b1cc9c1e4dc3&q=75"></div>
 
 （雪邦12日马新社讯）塔吉克斯坦总统拉赫蒙结束对马来西亚为期3天的正式访问，今日乘专机离马。
 
@@ -1044,12 +1302,6 @@ NetBox Labs 总部位于纽约市，已获得来自 Lead Edge Capital、Notable 
 
 这是拉赫蒙第3次访马，他于2003年来马展开工作访问，并于2014年进行国事访问。
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6ffb4ba6b80290e40ec4d92552b0e76669aa58024dd78-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/7b9b23fef36c8638ee49e76fb65d965c66f524f439b87-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c8160cf74c453d954f4f1b98d5ad7d5f6b20fe86c626d-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：拉赫蒙结束访问离马、news malaysia
 
 
@@ -1058,7 +1310,7 @@ NetBox Labs 总部位于纽约市，已获得来自 Lead Edge Capital、Notable 
 
 *2026-12-11 18:07｜BERNAMA*
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/57860f39b70a24208234dd8ec3af7f746b1b9eaa0d750?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F57860f39b70a24208234dd8ec3af7f746b1b9eaa0d750&q=75"></div>
 
 （布城11日马新社讯）马来西亚同意支持塔吉克斯坦的提议，以参与开发该国自由经济区内的工业园及贸易物流枢纽，并在杜尚别设立贸易商行，从而加强双边经济合作。
 
@@ -1090,12 +1342,6 @@ NetBox Labs 总部位于纽约市，已获得来自 Lead Edge Capital、Notable 
 
 此外，安华赞赏拉赫蒙的领导能力和丰富经验，带领塔吉克迈向和平与经济发展，并促进贸易和投资，并向在场的拉赫蒙保证，大马将继续加强与该国的友好关系与合作。
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6ffb4ba6b80290e40ec4d92552b0e76669aa58024dd78-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/7b9b23fef36c8638ee49e76fb65d965c66f524f439b87-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c8160cf74c453d954f4f1b98d5ad7d5f6b20fe86c626d-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：安华：大马支持塔吉克提议·参与工业园及贸易物流枢纽、news malaysia
 
 
@@ -1104,7 +1350,7 @@ NetBox Labs 总部位于纽约市，已获得来自 Lead Edge Capital、Notable 
 
 *2026-12-12 09:14｜BERNAMA*
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/27f7537133035338c831683bb0f420276b1b805098f92?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F27f7537133035338c831683bb0f420276b1b805098f92&q=75"></div>
 
 （布城11日马新社讯）马来西亚与塔吉克斯坦秉持坚定且有原则的共同立场，谴责以色列每日在加沙和巴勒斯坦的暴行。
 
@@ -1122,12 +1368,6 @@ NetBox Labs 总部位于纽约市，已获得来自 Lead Edge Capital、Notable 
 
 “让我们把握这个难得的机会，拉赫蒙总统在前苏联、中亚地区乃至塔吉克斯坦都拥有卓越的资历和丰富的经验。我们应借此机会分享他的经验，携手为穆斯林世界和国际社会做出贡献。”
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6ffb4ba6b80290e40ec4d92552b0e76669aa58024dd78-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/7b9b23fef36c8638ee49e76fb65d965c66f524f439b87-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c8160cf74c453d954f4f1b98d5ad7d5f6b20fe86c626d-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：马塔加强穆斯林世界合作 · 安华：齐推动阿富汗和平【视频】、news malaysia
 
 
@@ -1136,7 +1376,7 @@ NetBox Labs 总部位于纽约市，已获得来自 Lead Edge Capital、Notable 
 
 *2026-12-11 12:47｜BERNAMA*
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/bc1df181d6000309e7ea15a0cc5878fc6b1b7dd9309c0?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fbc1df181d6000309e7ea15a0cc5878fc6b1b7dd9309c0&q=75"></div>
 
 （布城11日马新社讯）首相拿督斯里安华应塔吉克斯坦总统拉赫蒙邀请，计划于明年初报聘塔吉克斯坦，这将是马来西亚首相首次出访该国。
 
@@ -1164,12 +1404,6 @@ NetBox Labs 总部位于纽约市，已获得来自 Lead Edge Capital、Notable 
 
 出席者包括外交部长拿督斯里莫哈末哈山、投资、贸易及工业部长拿督斯里佐哈里阿都干尼，以及经济部长阿克玛纳斯鲁拉。
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6ffb4ba6b80290e40ec4d92552b0e76669aa58024dd78-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/7b9b23fef36c8638ee49e76fb65d965c66f524f439b87-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c8160cf74c453d954f4f1b98d5ad7d5f6b20fe86c626d-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：安华应拉赫蒙邀请明年出访 · 成大马首位首相官访塔吉克、news malaysia
 
 
@@ -1178,7 +1412,7 @@ NetBox Labs 总部位于纽约市，已获得来自 Lead Edge Capital、Notable 
 
 *2026-12-10 15:20｜BERNAMA*
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/2578b962d7b36fad8538a85ad6adda415e896ac15b01e?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F2578b962d7b36fad8538a85ad6adda415e896ac15b01e&q=75"></div>
 
 （峇株巴辖10日马新社讯）随着周二发生沙巴拿笃丹绒峇都（Tanjung Batu）沿海地区遭7名菲律宾籍持械分子闯入被捕事件，马来西亚武装部队已加强我国海域的巡逻和安全管制。
 
@@ -1198,12 +1432,6 @@ NetBox Labs 总部位于纽约市，已获得来自 Lead Edge Capital、Notable 
 
 沙巴警察总监拿督维克多桑乔斯说，上述7名菲律宾公民被延扣4天至本星期日，警方援引1960年军火法令第8（a）条文，即在没有合法军火执照或准证的情况下，持有、保管、控制、携带或使用军火或弹药罪行，调查此案。
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6ffb4ba6b80290e40ec4d92552b0e76669aa58024dd78-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/7b9b23fef36c8638ee49e76fb65d965c66f524f439b87-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c8160cf74c453d954f4f1b98d5ad7d5f6b20fe86c626d-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：7菲律宾持械分子闯入沙沿海 · 防长：武装部队加强巡逻管制、news malaysia
 
 
@@ -1212,7 +1440,7 @@ NetBox Labs 总部位于纽约市，已获得来自 Lead Edge Capital、Notable 
 
 *2026-12-08 13:20｜BERNAMA*
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/56751c987394c553f3933a313daa55d06b1793aa2b415?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F56751c987394c553f3933a313daa55d06b1793aa2b415&q=75"></div>
 
 （曼谷8日马新社讯）首相拿督斯里安华与泰国首相阿努廷今日重申，双方致力于加强双边合作，重点是将现有关系转化为惠及两国人民的切实利益。
 
@@ -1233,12 +1461,6 @@ NetBox Labs 总部位于纽约市，已获得来自 Lead Edge Capital、Notable 
 2026年首10个月，马泰双边贸易总额较2025年同期的980亿9000万令吉（227亿6000万美元），增长29.8%至1273亿令吉（316亿2000万美元）。
 
 两国已提前超越此前共同设定的2027年双边贸易额达300亿美元的目标。
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6ffb4ba6b80290e40ec4d92552b0e76669aa58024dd78-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/7b9b23fef36c8638ee49e76fb65d965c66f524f439b87-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c8160cf74c453d954f4f1b98d5ad7d5f6b20fe86c626d-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：马泰重申加强合作惠及人民 · 安华访问延续两国友谊互信、news malaysia
 
@@ -1282,15 +1504,11 @@ SOURCE: Dorsett Kai Tak, Hong Kong --BERNAMA
 
 RelatedNews Recommended
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6ffb4ba6b80290e40ec4d92552b0e76669aa58024dd78-medium?w=1200&ssl=1&quality=75"></div>
+税收局：停用纸本CP55表格·明年7月起MyTax委税务代理
 
 KTMB明年放眼110趟专列包车·跨境路线拟延至泰国素叻他尼
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/7b9b23fef36c8638ee49e76fb65d965c66f524f439b87-medium?w=1200&ssl=1&quality=75"></div>
-
 涉嫌呈虚假文件申领婚礼款项·雪州王室前秘书3勋衔被褫夺
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c8160cf74c453d954f4f1b98d5ad7d5f6b20fe86c626d-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：香港启德帝盛酒店荣获2025 香港环境卓越大奖铜奖、news malaysia
 
@@ -1328,15 +1546,11 @@ SOURCE: Space42 PLC --BERNAMA
 
 RelatedNews Recommended
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6ffb4ba6b80290e40ec4d92552b0e76669aa58024dd78-medium?w=1200&ssl=1&quality=75"></div>
+税收局：停用纸本CP55表格·明年7月起MyTax委税务代理
 
 KTMB明年放眼110趟专列包车·跨境路线拟延至泰国素叻他尼
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/7b9b23fef36c8638ee49e76fb65d965c66f524f439b87-medium?w=1200&ssl=1&quality=75"></div>
-
 涉嫌呈虚假文件申领婚礼款项·雪州王室前秘书3勋衔被褫夺
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c8160cf74c453d954f4f1b98d5ad7d5f6b20fe86c626d-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：Space42 与 Viasat 携手成立 Equatys、news malaysia
 
@@ -1357,12 +1571,6 @@ RS Hyper 专为最大限度提高空间受限型仓库环境中的吞吐量而�
 除了出色的吞吐能力，该系统还通过多层防坠保护机制，将最大下降距离限制在仅 50 毫米，从而有助于保障高频作业流程中的运营安全。同时，RS Hyper 采用模块化架构，可简化维护流程、加快部件更换速度，并降低长期运营成本。
 
 RS Hyper 在高并发作业、路径密度、取货效率、运营安全和工业设计等方面实现了多项技术突破：
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6ffb4ba6b80290e40ec4d92552b0e76669aa58024dd78-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/7b9b23fef36c8638ee49e76fb65d965c66f524f439b87-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c8160cf74c453d954f4f1b98d5ad7d5f6b20fe86c626d-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：彰显紧凑空间内的高吞吐能力、news malaysia
 
@@ -1386,15 +1594,11 @@ SOURCE: Denodo Technologies Inc. (“Denodo”)
 
 RelatedNews Recommended
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6ffb4ba6b80290e40ec4d92552b0e76669aa58024dd78-medium?w=1200&ssl=1&quality=75"></div>
+税收局：停用纸本CP55表格·明年7月起MyTax委税务代理
 
 KTMB明年放眼110趟专列包车·跨境路线拟延至泰国素叻他尼
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/7b9b23fef36c8638ee49e76fb65d965c66f524f439b87-medium?w=1200&ssl=1&quality=75"></div>
-
 涉嫌呈虚假文件申领婚礼款项·雪州王室前秘书3勋衔被褫夺
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c8160cf74c453d954f4f1b98d5ad7d5f6b20fe86c626d-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：news malaysia
 
@@ -1444,12 +1648,6 @@ MDP 是 Nearhuman 的第二款产品，此前其第一款产品车载 AI 安全�
 
 SOURCE: Nearhuman Ltd
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6ffb4ba6b80290e40ec4d92552b0e76669aa58024dd78-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/7b9b23fef36c8638ee49e76fb65d965c66f524f439b87-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c8160cf74c453d954f4f1b98d5ad7d5f6b20fe86c626d-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：Nearhuman 推出 MDP、以便于 AI 智能体操控联网硬件、news malaysia
 
 
@@ -1480,88 +1678,4 @@ Hong Ye Group Pte. Ltd. 是一家总部位于新加坡的清洁及设施服务�
 
 SOURCE: YYForce Inc.
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6ffb4ba6b80290e40ec4d92552b0e76669aa58024dd78-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/7b9b23fef36c8638ee49e76fb65d965c66f524f439b87-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c8160cf74c453d954f4f1b98d5ad7d5f6b20fe86c626d-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：news malaysia
-
-
----
-### YYForce 力争 2027 年泰国业务营收突破 1 亿泰铢
-
-*2026-12-09 17:25｜BERNAMA*
-
-YYForce 力争 2027 年泰国业务营收突破 1
-
-现有客户及新服务合同有望推动增长，并预计在 2028 年进一步扩张
-
-新加坡和曼谷, Dec 9 (Bernama) -- YYForce Inc. (NASDAQ：YFOR) (简称“YYForce”或“公司”) 是一家 AI 赋能的一线人力、机器人及设施解决方案提供商，今日宣布其泰国业务目标是 2027 年营收突破 1 亿泰铢。现有合同项下持续开展的工作，以及未来几个月即将启动的新合同，将为该目标提供支撑。
-
-YY Circle Thailand 专注于为本地客户提供可靠的人力服务。随着新合同启动，团队的首要任务是保障排班到位、快速响应不断变化的人力需求，并在各客户站点维持服务质量。YYForce 预计，随着新合同不断落地、本地团队持续拓展业务，泰国业务在 2028 年将实现进一步增长。
-
-YYForce 董事长兼首席执行官 Mike Fu 表示：“我们的泰国团队凭借不懈努力赢得了本地客户的信任。这体现在按需完成排班、兑现服务承诺。这份良好业绩正持续为我们带来新合同，而泰国在 YYForce 的区域业务布局中变得愈发重要。”
-
-YYForce Inc. (NASDAQ：YFOR) 是一家 AI 赋能的劳动力解决方案与综合设施管理服务提供商，业务遍及亚洲及其他地区。公司以“通过 AI、机器人技术及综合劳动力解决方案变革一线工作”为使命，将人员、智能软件与商用机器人整合为一个互联生态。其业务组合涵盖智能劳动力匹配 (YY Circle、Yolara AI)、数字物业管理 (24iFM)，以及服务机器人的部署、租赁与维护，以及人形机器人的研发，服务于酒店、设施管理、零售、物流及其他高度依赖一线人员的行业。秉持“开创人与智能技术共同发展的未来工作模式”的愿景，YYForce 帮助企业提升生产力、改善日常体验，并打造更智能、更可持续的员工队伍。
-
-如需了解更多信息，请访问 https://www.yyforce.ai 。
-
-本新闻稿包含《1933 年证券法》（修订版）第 27A 条及《1934 年证券交易法》（修订版）第 21E 条所定义的前瞻性陈述，包括泰国业务 2027 年营收目标、预期合同启动日期以及 2028 年增长预期。该类陈述基于当前预期，受各类风险与不确定性影响，实际结果可能与表述存在重大差异。各类影响因素包括：合同启动日期、客户需求和人力规模、劳动力供给、服务交付、获取新合同的能力，以及公司向美国证券交易委员会提交的文件中所述的其他风险。该营收目标反映了管理层的当前估计，未经公司独立审计师审查或审计，不应作为实际结果的预测依据。除法律要求外，公司无义务更新前瞻性陈述。
-
-YYForce Inc. 投资者关系部 电子邮箱：ir@yyforce.ai 官网： https://www.yyforce.ai
-
-SOURCE: YYForce Inc.
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6ffb4ba6b80290e40ec4d92552b0e76669aa58024dd78-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/7b9b23fef36c8638ee49e76fb65d965c66f524f439b87-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c8160cf74c453d954f4f1b98d5ad7d5f6b20fe86c626d-medium?w=1200&ssl=1&quality=75"></div>
-
-標籤：YYForce 力争 2027 年泰国业务营收突破 1 亿泰铢、news malaysia
-
-
----
-### SPACE42 与 Amazon Leo 在阿联酋推出低地球轨道宽带服务
-
-*2026-12-08 17:18｜BERNAMA*
-
-SPACE42 与 Amazon Leo 在阿联酋推出低地球
-
-阿拉伯联合酋长国阿布扎比, Dec 8 (Bernama) -- 总部位于阿联酋、具有全球影响力的 AI 驱动航天科技公司 Space42 (ADX: SPACE42) 与 Amazon Leo 今日宣布达成协议，将在阿联酋提供大容量低地球轨道宽带服务。相关服务预计将于 2027 年第四季度上线。
-
-根据协议，Space42 将推出由 Amazon Leo 提供技术支持的 Space42 Connect，这是面向阿联酋公共部门、企业和住宅客户的全新宽带服务。
-
-Space42 将依托自有牌照，负责阿联酋境内的服务交付、客户关系维护以及 Space42 Connect 网络运营。新增低地球轨道连接能力，将进一步完善 Space42 更广泛的太空系统布局。
-
-Space42 太空服务首席执行官 Ali Al Hashmi 表示：“这项协议的优势在于强强联合。Amazon Leo 拥有全球最先进的低地球轨道卫星网络之一，而 Space42 深耕本地区市场，并在 NTN 服务领域怀有明确雄心。正是依靠此类合作，我们才能够将雄心转化为交付到客户手中的先进连接服务。”
-
-Amazon Leo 业务与产品副总裁 Chris Weber 表示：“我们与 Space42 携手，为阿联酋各类客户提供网络连接——无论是公共部门办事机构、偏远地区企业，还是家庭用户。针对多种用例量身定制的天线解决方案，是我们交付快速、可靠服务的关键一步。”
-
-Amazon Leo 的卫星网络在 Ka 频段运行，可提供快速、可靠的卫星宽带连接。Amazon Leo 由初始规模达数千颗卫星的网络连接技术提供支持，接入由地面网关天线和专用光纤组成的全球性安全网络，并包含一系列紧凑型高性能天线——Amazon Leo Nano、Leo Pro 和 Leo Ultra。
-
-该协议推进了 Space42 成为全球非地面网络 (NTN) 服务领导者的雄心，并将其低地球轨道宽带纳入覆盖多轨道的业务组合。结合 Space42 的地球静止轨道卫星机队 (包括 Al Yah 1、Al Yah 2、Thuraya-2 和 Thuraya-4，以及规划中的 Al Yah 4 和 Al Yah 5)，这一合作使 Space42 能够根据每位客户的需求匹配最优系统：低地球轨道提供商业宽带，地球静止轨道卫星实现广域覆盖，从而巩固其作为安全连接领域领导者的地位。
-
-Space42 Connect 将面向企业和公共部门用户提供服务，包括站点位于光纤覆盖范围之外的能源与工业客户，以及来自服务不足地区、有高速宽带需求的住宅用户。Space42 Connect 将向行业合作伙伴提供天线和服务套餐。Space42 与 Amazon Leo 将分别与阿联酋电信和数字政府监管局 (TDRA) 对接，在服务上线前满足各项监管前提条件。
-
-该协议通过强化国家太空基础设施、扩展卫星通信能力以及增强长期数字韧性，推进了 Space42 对阿联酋 2031 年太空战略的支持。这将使阿联酋成为下一代太空赋能服务的区域领导者。
-
-Space42 (ADX: SPACE42) 是一家总部位于阿联酋的 AI 驱动航天科技公司，融合卫星通信与地理空间智能，从太空洞察地球。公司通过两个业务部门开展运营。Space Services 运营着一支对地静止卫星群，其中包括 Thuraya 移动网络，在 120 多个国家/地区为地、海和空应用提供安全连接。Smart Solutions 运营着一支低地球轨道合成孔径雷达卫星群，覆盖全球 90% 的人口，并利用 AI 将这些影像转化为可付诸行动的洞察。Space42 为国防与安全、能源、环境保护以及自主出行等领域的政府部门和企业提供服务。主要股东包括 G42、Mubadala 及 International Holding Company (IHC)。
-
-更多信息请访问： space42.ai LinkedIn： Space42ai Instagram： Space42ai X： Space42ai media@space42.ai
-
-Amazon Leo 是 Amazon 的低地球轨道卫星网络。其使命是为现有网络无法覆盖的地区提供快速、可靠的互联网服务，服务对象涵盖普通家庭、小型企业、大型企业和政府客户，以及介于其间的所有人。Amazon Leo 由初始规模超过 3,000 颗卫星的网络连接技术提供支持，接入由地面网关天线和专用光纤组成的全球性安全网络，并包含一系列可与过境卫星通信的紧凑型高性能天线——Leo Nano、Leo Pro 和 Leo Ultra。整个系统均由 Amazon 内部设计、搭建和运营，旨在连接全球数千万客户。 了解更多关于 Amazon Leo 的信息 。
-
-本公告可能包含基于当前对未来事件的预期和假设而作出的前瞻性陈述。这些陈述可通过诸如“预计”、“将”或类似术语加以识别，受风险和不确定性影响，可能会被证明不准确。这些陈述反映了截至本公告日期可获得的信息，相关公司不承担更新其内容的任何义务。不能保证任何前瞻性陈述必将实现，不应过度依赖此类陈述。本公告不构成任何司法管辖区内的金融推广或证券买卖要约。
-
-本公告所附照片可通过以下链接获取： http://www.globenewswire.com/NewsRoom/AttachmentNg/72d9b084-f23c-483e-a34c-2eb208d754f2
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6ffb4ba6b80290e40ec4d92552b0e76669aa58024dd78-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/7b9b23fef36c8638ee49e76fb65d965c66f524f439b87-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c8160cf74c453d954f4f1b98d5ad7d5f6b20fe86c626d-medium?w=1200&ssl=1&quality=75"></div>
-
-標籤：SPACE42 与 Amazon Leo 在阿联酋推出低地球轨道宽带服务、news malaysia

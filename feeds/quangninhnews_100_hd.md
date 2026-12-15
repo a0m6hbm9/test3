@@ -32,7 +32,7 @@
 
 （本报讯）在越南故事片制片厂剧本创作管理与交易部原主任、编剧郑清雅看来，每一部讲述广宁矿区故事的电影，都像是一座用影像留存矿区记忆的“博物馆”。如今，我们还需要更多新“博物馆”，用新的电影作品记录今天的矿区。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/gA0Dr7RjiMxnYJNfCLwPE03YTZO356BUeKwmScvix8UmBdEK7VR6i2PrB50DTyvic17HsqORIsREKlsqmy3N7A/1d0a0291.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FgA0Dr7RjiMxnYJNfCLwPE03YTZO356BUeKwmScvix8UmBdEK7VR6i2PrB50DTyvic17HsqORIsREKlsqmy3N7A%2F1d0a0291.jpg.webp&q=75"></div>
 
 “广宁—广西：欢聚一堂，共放光彩”文艺演出将于12月18日举行
 
@@ -130,7 +130,7 @@
 
 （本报讯）广宁2027新年倒计时活动（Countdown 2027）将于2026年12月31日21时35分至2027年1月1日零时5分在下龙坊“10·30广场”举行，预计将有约3万人参加。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/gA0Dr7RjiMxnYJNfCLwPE03YTZO356BUeKwmScvix8V_AhYXzBk4pOu3wyUZyK_uW_HKDSmQYYj1gEib-YokFhgTuzeUgA4c0sj44-ZQSwHEqbIExo4bF2-ccmC5X4DYEHee7f2UEatiAEmiWWtnR0zJWkrmyBzAdgvhhyV2Uhx2v5CBviVYdf1DDUHViore/1796632007766-5409386851978239011-5409386851978239011-e71f0d0706c1cc0b09408bde5117969f-11zon.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FgA0Dr7RjiMxnYJNfCLwPE03YTZO356BUeKwmScvix8V_AhYXzBk4pOu3wyUZyK_uW_HKDSmQYYj1gEib-YokFhgTuzeUgA4c0sj44-ZQSwHEqbIExo4bF2-ccmC5X4DYEHee7f2UEatiAEmiWWtnR0zJWkrmyBzAdgvhhyV2Uhx2v5CBviVYdf1DDUHViore%2F1796632007766-5409386851978239011-5409386851978239011-e71f0d0706c1cc0b09408bde5117969f-11zon.jpg.webp&q=75"></div>
 
 “广宁—广西：欢聚一堂，共放光彩”文艺演出将于12月18日举行
 
@@ -298,7 +298,7 @@
 
 近日，在中国台湾举办的第13届高雄国际发明暨设计展上，来自广宁市下龙重点高中的阮俊秀（高二英语1班）、邓原光（高二信息技术班）以及鸿基高中的范登英（12A7班）组成的学生团队，凭借发明项目“青蟹自动化养殖系统”荣获金奖。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/gA0Dr7RjiMxnYJNfCLwPEz3AGQ-0Y0dbsC1L5l-CZZeuynzFwR0Jmxua28B68-c9JKkB_0RUUMM5n6ycbjol3Q8sv5XjjqKTwRPO4-jQLzTFi33YHJHZ1QlJQnUldiHl-NzGBTOHmWditXNEcz7ZFxyd0J9uhV1Ork5FQc0Jzg9MAyR4qoHDTL51Gq1SqUTtrw52AVK3xrhHHVmvzj2ghg/1796282875602-7762517721052666697-7762517721052666697-fcf9617284fbc3c9f6af6e59b56d190d-9388-20261208.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FgA0Dr7RjiMxnYJNfCLwPEz3AGQ-0Y0dbsC1L5l-CZZeuynzFwR0Jmxua28B68-c9JKkB_0RUUMM5n6ycbjol3Q8sv5XjjqKTwRPO4-jQLzTFi33YHJHZ1QlJQnUldiHl-NzGBTOHmWditXNEcz7ZFxyd0J9uhV1Ork5FQc0Jzg9MAyR4qoHDTL51Gq1SqUTtrw52AVK3xrhHHVmvzj2ghg%2F1796282875602-7762517721052666697-7762517721052666697-fcf9617284fbc3c9f6af6e59b56d190d-9388-20261208.jpg.webp&q=75"></div>
 
 “广宁—广西：欢聚一堂，共放光彩”文艺演出将于12月18日举行
 
@@ -312,7 +312,7 @@
 
 （本报讯）12月8日晚，由越南音乐家协会和河内中国文化中心联合主办的2026年中文歌曲演唱大赛总决赛暨颁奖仪式在河内妪姬艺术中心举行。本届大赛以“声入人心，唱响中越情”为主题。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/3onda0qXLujhq17Hgbfd7_8uKLv5Y8k6kFVkxJ_3tMZ1-wNpoTK1WKUXlM7RGFBy2lkMWlDPziE9aIwhDptWNWZWbGZZ2Gkk0OAp5gWcvjTuAMgiv758znyXCGwH7iM8C5SWQ5wLwrugJX3VXbYUDjukr8kH-sO50xnzoac35w4VsuRSWola2fCCU6bkJfAU/1796517904688-2088294943275380667-4393741527670148537-d3d427589c18dd6251ba7fbb569e0f8a-11zon.jpg.avif?w=1200&ssl=1&quality=75" alt="“山巅铜寺迎日出”活动吸引逾1.4万人参与，创下越南纪录"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F3onda0qXLujhq17Hgbfd7_8uKLv5Y8k6kFVkxJ_3tMZ1-wNpoTK1WKUXlM7RGFBy2lkMWlDPziE9aIwhDptWNWZWbGZZ2Gkk0OAp5gWcvjTuAMgiv758znyXCGwH7iM8C5SWQ5wLwrugJX3VXbYUDjukr8kH-sO50xnzoac35w4VsuRSWola2fCCU6bkJfAU%2F1796517904688-2088294943275380667-4393741527670148537-d3d427589c18dd6251ba7fbb569e0f8a-11zon.jpg.avif&q=75" alt="“山巅铜寺迎日出”活动吸引逾1.4万人参与，创下越南纪录"></div>
 
 “山巅铜寺迎日出”活动吸引逾1.4万人参与，创下越南纪录
 
@@ -326,7 +326,7 @@
 
 （本报讯）12月9日（农历丙午年十一月初一）上午，越南佛教协会中央与越南佛教教会广宁市分会在安子山竹林宫联合举行佛皇陈仁宗入涅槃718周年纪念大典。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/3onda0qXLujhq17Hgbfd7_8uKLv5Y8k6kFVkxJ_3tMZ1-wNpoTK1WKUXlM7RGFBy2lkMWlDPziE9aIwhDptWNWZWbGZZ2Gkk0OAp5gWcvjTuAMgiv758znyXCGwH7iM8C5SWQ5wLwrugJX3VXbYUDjukr8kH-sO50xnzoac35w4VsuRSWola2fCCU6bkJfAU/1796517904688-2088294943275380667-4393741527670148537-d3d427589c18dd6251ba7fbb569e0f8a-11zon.jpg.avif?w=1200&ssl=1&quality=75" alt="“山巅铜寺迎日出”活动吸引逾1.4万人参与，创下越南纪录"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F3onda0qXLujhq17Hgbfd7_8uKLv5Y8k6kFVkxJ_3tMZ1-wNpoTK1WKUXlM7RGFBy2lkMWlDPziE9aIwhDptWNWZWbGZZ2Gkk0OAp5gWcvjTuAMgiv758znyXCGwH7iM8C5SWQ5wLwrugJX3VXbYUDjukr8kH-sO50xnzoac35w4VsuRSWola2fCCU6bkJfAU%2F1796517904688-2088294943275380667-4393741527670148537-d3d427589c18dd6251ba7fbb569e0f8a-11zon.jpg.avif&q=75" alt="“山巅铜寺迎日出”活动吸引逾1.4万人参与，创下越南纪录"></div>
 
 “山巅铜寺迎日出”活动吸引逾1.4万人参与，创下越南纪录
 
@@ -340,7 +340,7 @@
 
 （本报讯）近日，越中海关第十二次“两国四方”会谈在中国广西钦州市举行。中国南宁海关与越南第六、第八和第十六区域海关就多项重要议题达成共识，重点推进芒街—东兴、友谊—友谊关两对口岸的智慧口岸建设，并研究将这一模式推广至茶岭—龙邦口岸。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/3onda0qXLujhq17Hgbfd7_8uKLv5Y8k6kFVkxJ_3tMagY8Cz17FDuZJYmvcKH56oOBzWkh4cSWuQW3dozvCsfQ/screenshot-14-12-2026.jpg.avif?w=1200&ssl=1&quality=75" alt="“广宁—广西：欢聚一堂，共放光彩”文艺演出将于12月18日举行"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F3onda0qXLujhq17Hgbfd7_8uKLv5Y8k6kFVkxJ_3tMagY8Cz17FDuZJYmvcKH56oOBzWkh4cSWuQW3dozvCsfQ%2Fscreenshot-14-12-2026.jpg.avif&q=75" alt="“广宁—广西：欢聚一堂，共放光彩”文艺演出将于12月18日举行"></div>
 
 “广宁—广西：欢聚一堂，共放光彩”文艺演出将于12月18日举行
 
@@ -354,7 +354,7 @@
 
 端午节具有多层源流，曾存在于东亚地区的许多国家。在越南，这一节日被吸收并以独特的方式进行了演变，与季节时令、气候、物产及家庭生活紧密相连。正是这一过程，造就了一个极其“越南特色”、质朴却蕴含丰富文化内涵的端午节。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/gA0Dr7RjiMxnYJNfCLwPEz3AGQ-0Y0dbsC1L5l-CZZfgbhARSbnXXRkkcSUDa4b7PUn6PAC3BKpwLGKRgWIllg/img5175.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FgA0Dr7RjiMxnYJNfCLwPEz3AGQ-0Y0dbsC1L5l-CZZfgbhARSbnXXRkkcSUDa4b7PUn6PAC3BKpwLGKRgWIllg%2Fimg5175.jpg.webp&q=75"></div>
 
 “山巅铜寺迎日出”活动吸引逾1.4万人参与，创下越南纪录
 
@@ -368,7 +368,7 @@
 
 11月24日至26日，为期三天的2026年第二次中越海警北部湾分界线附近海域联合巡逻圆满完成。在双方高度负责的精神下，本次联合巡逻取得圆满成功，为建设和平、稳定、法治的北部湾海域作出了积极贡献。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/3onda0qXLujhq17Hgbfd7_8uKLv5Y8k6kFVkxJ_3tMagY8Cz17FDuZJYmvcKH56oOBzWkh4cSWuQW3dozvCsfQ/screenshot-14-12-2026.jpg.avif?w=1200&ssl=1&quality=75" alt="“广宁—广西：欢聚一堂，共放光彩”文艺演出将于12月18日举行"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F3onda0qXLujhq17Hgbfd7_8uKLv5Y8k6kFVkxJ_3tMagY8Cz17FDuZJYmvcKH56oOBzWkh4cSWuQW3dozvCsfQ%2Fscreenshot-14-12-2026.jpg.avif&q=75" alt="“广宁—广西：欢聚一堂，共放光彩”文艺演出将于12月18日举行"></div>
 
 “广宁—广西：欢聚一堂，共放光彩”文艺演出将于12月18日举行
 
@@ -382,7 +382,7 @@
 
 11月25日上午，在横模口岸管理委员会，越南广宁市口岸管理委员会代表团与中国广西防城港市防城区人民政府代表团举行2026年岁末工作会谈，旨在评估双方职能部门间的协同配合成效，梳理2026年4月29日会谈共识的落实情况，并就破解堵点难点问题、促进进出口贸易及推动边境贸易发展达成一系列共识。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/3onda0qXLujhq17Hgbfd7_8uKLv5Y8k6kFVkxJ_3tMagY8Cz17FDuZJYmvcKH56oOBzWkh4cSWuQW3dozvCsfQ/screenshot-14-12-2026.jpg.avif?w=1200&ssl=1&quality=75" alt="“广宁—广西：欢聚一堂，共放光彩”文艺演出将于12月18日举行"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F3onda0qXLujhq17Hgbfd7_8uKLv5Y8k6kFVkxJ_3tMagY8Cz17FDuZJYmvcKH56oOBzWkh4cSWuQW3dozvCsfQ%2Fscreenshot-14-12-2026.jpg.avif&q=75" alt="“广宁—广西：欢聚一堂，共放光彩”文艺演出将于12月18日举行"></div>
 
 “广宁—广西：欢聚一堂，共放光彩”文艺演出将于12月18日举行
 
@@ -788,7 +788,7 @@
 
 （本报讯）12月4日，越南广宁市芒街一坊芒街市场管理委员会举行“4.0市场·数字互联”模式（简称“数字市场”）启动仪式。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/feE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKR8Qg2k_U7_8Da2feQuRHAW/ocop.jpg.avif?w=1200&ssl=1&quality=75" alt="2026广宁秋色“一乡一品” （OCOP）产品暨各地特产展销会将于11月10日至15日举行"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FfeE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKR8Qg2k_U7_8Da2feQuRHAW%2Focop.jpg.avif&q=75" alt="2026广宁秋色“一乡一品” （OCOP）产品暨各地特产展销会将于11月10日至15日举行"></div>
 
 2026广宁秋色“一乡一品” （OCOP）产品暨各地特产展销会将于11月10日至15日举行
 
@@ -886,7 +886,7 @@
 
 （本报讯）11月12日，中国台湾光宝科技集团（LITE-ON Technology Corporation）在越南广宁市协和坊宋薯安美德工业园举行广宁光宝工厂一期项目竣工仪式。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/gA0Dr7RjiMxnYJNfCLwPE03YTZO356BUeKwmScvix8Xt-Jo8ikAE7YQTqqcwtctFc17HsqORIsREKlsqmy3N7A/picture1.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FgA0Dr7RjiMxnYJNfCLwPE03YTZO356BUeKwmScvix8Xt-Jo8ikAE7YQTqqcwtctFc17HsqORIsREKlsqmy3N7A%2Fpicture1.jpg.webp&q=75"></div>
 
 六星级豪华游轮Athena Premium盛大开业：引领越南康养游轮( Wellness Cruise)旅游新风尚
 
@@ -928,7 +928,7 @@
 
 (本报讯）煤炭行业机械制造业的发展，正通过满足国外合作伙伴需求的产品逐步展现出来。在越南煤炭矿产工业集团机械制造股份公司，来自日本的订单以及与挪威合作伙伴开展的合作项目，正助力企业开拓新的市场，逐步彰显其制造能力。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/feE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKR8Qg2k_U7_8Da2feQuRHAW/ocop.jpg.avif?w=1200&ssl=1&quality=75" alt="2026广宁秋色“一乡一品” （OCOP）产品暨各地特产展销会将于11月10日至15日举行"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FfeE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKR8Qg2k_U7_8Da2feQuRHAW%2Focop.jpg.avif&q=75" alt="2026广宁秋色“一乡一品” （OCOP）产品暨各地特产展销会将于11月10日至15日举行"></div>
 
 2026广宁秋色“一乡一品” （OCOP）产品暨各地特产展销会将于11月10日至15日举行
 
@@ -956,7 +956,7 @@
 
 （本报讯）11月6日下午，由广宁市人民委员会副主席黎文映同志率领的广宁市工作代表团在韩国釜山市出席了由越南驻釜山总领事馆举办的投资贸易促进圆桌会议，旨在介绍广宁的发展潜力和优势，同时加强交流对接，拓展投资和经贸合作机会。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/feE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKR8Qg2k_U7_8Da2feQuRHAW/ocop.jpg.avif?w=1200&ssl=1&quality=75" alt="2026广宁秋色“一乡一品” （OCOP）产品暨各地特产展销会将于11月10日至15日举行"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FfeE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKR8Qg2k_U7_8Da2feQuRHAW%2Focop.jpg.avif&q=75" alt="2026广宁秋色“一乡一品” （OCOP）产品暨各地特产展销会将于11月10日至15日举行"></div>
 
 2026广宁秋色“一乡一品” （OCOP）产品暨各地特产展销会将于11月10日至15日举行
 
@@ -984,7 +984,7 @@
 
 （本报讯）姑苏已在居民和游客较为集中的两处区域建成免费无线网络，共安装5台无线接入设备，可同时满足约1000台终端设备的上网需求。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/feE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKR8Qg2k_U7_8Da2feQuRHAW/ocop.jpg.avif?w=1200&ssl=1&quality=75" alt="2026广宁秋色“一乡一品” （OCOP）产品暨各地特产展销会将于11月10日至15日举行"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FfeE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKR8Qg2k_U7_8Da2feQuRHAW%2Focop.jpg.avif&q=75" alt="2026广宁秋色“一乡一品” （OCOP）产品暨各地特产展销会将于11月10日至15日举行"></div>
 
 2026广宁秋色“一乡一品” （OCOP）产品暨各地特产展销会将于11月10日至15日举行
 
@@ -1012,7 +1012,7 @@
 
 （本报讯）2026年10月31日至11月1日，以“Sail into Exceptional”（驶向非凡）为主题的Athena Premium Cruise盛大开业庆典在广宁市下龙国际客运港举行。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/feE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKR8Qg2k_U7_8Da2feQuRHAW/ocop.jpg.avif?w=1200&ssl=1&quality=75" alt="2026广宁秋色“一乡一品” （OCOP）产品暨各地特产展销会将于11月10日至15日举行"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FfeE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKR8Qg2k_U7_8Da2feQuRHAW%2Focop.jpg.avif&q=75" alt="2026广宁秋色“一乡一品” （OCOP）产品暨各地特产展销会将于11月10日至15日举行"></div>
 
 2026广宁秋色“一乡一品” （OCOP）产品暨各地特产展销会将于11月10日至15日举行
 
@@ -1306,7 +1306,7 @@
 
 12月8日至19日，2026年卧云文化遗产周将在卧云庵、卧云寺举行，期间将推出一系列纪念、文化与艺术活动，助力推介和弘扬遗产价值。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/3onda0qXLujhq17Hgbfd7_8uKLv5Y8k6kFVkxJ_3tMZ1-wNpoTK1WKUXlM7RGFBy2lkMWlDPziE9aIwhDptWNWZWbGZZ2Gkk0OAp5gWcvjTuAMgiv758znyXCGwH7iM8C5SWQ5wLwrugJX3VXbYUDjukr8kH-sO50xnzoac35w4VsuRSWola2fCCU6bkJfAU/1796517904688-2088294943275380667-4393741527670148537-d3d427589c18dd6251ba7fbb569e0f8a-11zon.jpg.avif?w=1200&ssl=1&quality=75" alt="“山巅铜寺迎日出”活动吸引逾1.4万人参与，创下越南纪录"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F3onda0qXLujhq17Hgbfd7_8uKLv5Y8k6kFVkxJ_3tMZ1-wNpoTK1WKUXlM7RGFBy2lkMWlDPziE9aIwhDptWNWZWbGZZ2Gkk0OAp5gWcvjTuAMgiv758znyXCGwH7iM8C5SWQ5wLwrugJX3VXbYUDjukr8kH-sO50xnzoac35w4VsuRSWola2fCCU6bkJfAU%2F1796517904688-2088294943275380667-4393741527670148537-d3d427589c18dd6251ba7fbb569e0f8a-11zon.jpg.avif&q=75" alt="“山巅铜寺迎日出”活动吸引逾1.4万人参与，创下越南纪录"></div>
 
 “山巅铜寺迎日出”活动吸引逾1.4万人参与，创下越南纪录
 
@@ -1320,7 +1320,7 @@
 
 （本报讯）如果说广宁是一个缩小版的越南，那么这里的饮食文化也是如此，宛如一幅色彩、风味和体验丰富多样的画卷。从盛产虾、蟹、鱼、鱿鱼的沿海地区，到拥有质朴农家菜的平原地区，再到孕育着独特村寨和清澈溪涧风味的山区；从香气浓郁、滋味醇厚的菜肴，到各式各样供人闲暇时享用的小吃，广宁美食足以令四方食客倾心。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/3onda0qXLujhq17Hgbfd7_8uKLv5Y8k6kFVkxJ_3tMZ1-wNpoTK1WKUXlM7RGFBy2lkMWlDPziE9aIwhDptWNWZWbGZZ2Gkk0OAp5gWcvjTuAMgiv758znyXCGwH7iM8C5SWQ5wLwrugJX3VXbYUDjukr8kH-sO50xnzoac35w4VsuRSWola2fCCU6bkJfAU/1796517904688-2088294943275380667-4393741527670148537-d3d427589c18dd6251ba7fbb569e0f8a-11zon.jpg.avif?w=1200&ssl=1&quality=75" alt="“山巅铜寺迎日出”活动吸引逾1.4万人参与，创下越南纪录"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F3onda0qXLujhq17Hgbfd7_8uKLv5Y8k6kFVkxJ_3tMZ1-wNpoTK1WKUXlM7RGFBy2lkMWlDPziE9aIwhDptWNWZWbGZZ2Gkk0OAp5gWcvjTuAMgiv758znyXCGwH7iM8C5SWQ5wLwrugJX3VXbYUDjukr8kH-sO50xnzoac35w4VsuRSWola2fCCU6bkJfAU%2F1796517904688-2088294943275380667-4393741527670148537-d3d427589c18dd6251ba7fbb569e0f8a-11zon.jpg.avif&q=75" alt="“山巅铜寺迎日出”活动吸引逾1.4万人参与，创下越南纪录"></div>
 
 “山巅铜寺迎日出”活动吸引逾1.4万人参与，创下越南纪录
 
@@ -1334,7 +1334,7 @@
 
 （本报讯）12月4日晚，2026年广宁市美食节在拜寨坊Vui Fest夜市开幕。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/3onda0qXLujhq17Hgbfd7_8uKLv5Y8k6kFVkxJ_3tMZ1-wNpoTK1WKUXlM7RGFBy2lkMWlDPziE9aIwhDptWNWZWbGZZ2Gkk0OAp5gWcvjTuAMgiv758znyXCGwH7iM8C5SWQ5wLwrugJX3VXbYUDjukr8kH-sO50xnzoac35w4VsuRSWola2fCCU6bkJfAU/1796517904688-2088294943275380667-4393741527670148537-d3d427589c18dd6251ba7fbb569e0f8a-11zon.jpg.avif?w=1200&ssl=1&quality=75" alt="“山巅铜寺迎日出”活动吸引逾1.4万人参与，创下越南纪录"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F3onda0qXLujhq17Hgbfd7_8uKLv5Y8k6kFVkxJ_3tMZ1-wNpoTK1WKUXlM7RGFBy2lkMWlDPziE9aIwhDptWNWZWbGZZ2Gkk0OAp5gWcvjTuAMgiv758znyXCGwH7iM8C5SWQ5wLwrugJX3VXbYUDjukr8kH-sO50xnzoac35w4VsuRSWola2fCCU6bkJfAU%2F1796517904688-2088294943275380667-4393741527670148537-d3d427589c18dd6251ba7fbb569e0f8a-11zon.jpg.avif&q=75" alt="“山巅铜寺迎日出”活动吸引逾1.4万人参与，创下越南纪录"></div>
 
 “山巅铜寺迎日出”活动吸引逾1.4万人参与，创下越南纪录
 
@@ -1348,7 +1348,7 @@
 
 （本报讯）在2026年高雄国际发明暨设计展上，越南广宁市3名学生研发的集成人工智能技术的青蟹自动化养殖模式，从来自30多个国家的参展作品中脱颖而出，荣获金奖。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/3onda0qXLujhq17Hgbfd7_8uKLv5Y8k6kFVkxJ_3tMZ1-wNpoTK1WKUXlM7RGFBy2lkMWlDPziE9aIwhDptWNWZWbGZZ2Gkk0OAp5gWcvjTuAMgiv758znyXCGwH7iM8C5SWQ5wLwrugJX3VXbYUDjukr8kH-sO50xnzoac35w4VsuRSWola2fCCU6bkJfAU/1796517904688-2088294943275380667-4393741527670148537-d3d427589c18dd6251ba7fbb569e0f8a-11zon.jpg.avif?w=1200&ssl=1&quality=75" alt="“山巅铜寺迎日出”活动吸引逾1.4万人参与，创下越南纪录"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F3onda0qXLujhq17Hgbfd7_8uKLv5Y8k6kFVkxJ_3tMZ1-wNpoTK1WKUXlM7RGFBy2lkMWlDPziE9aIwhDptWNWZWbGZZ2Gkk0OAp5gWcvjTuAMgiv758znyXCGwH7iM8C5SWQ5wLwrugJX3VXbYUDjukr8kH-sO50xnzoac35w4VsuRSWola2fCCU6bkJfAU%2F1796517904688-2088294943275380667-4393741527670148537-d3d427589c18dd6251ba7fbb569e0f8a-11zon.jpg.avif&q=75" alt="“山巅铜寺迎日出”活动吸引逾1.4万人参与，创下越南纪录"></div>
 
 “山巅铜寺迎日出”活动吸引逾1.4万人参与，创下越南纪录
 
@@ -1362,7 +1362,7 @@
 
 新糯米的清香交织着姜叶的芬芳，敬奉祖先的祭祀供桌与秋收后的团圆家宴，共同勾勒出陆魂乡新米节的独特韵味。代代相传间，这一传统习俗时刻提醒着岱依族人珍惜每一粒稻米、铭记饮水思源之恩，并悉心守护村寨邻里的深厚情谊。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/3onda0qXLujhq17Hgbfd7_8uKLv5Y8k6kFVkxJ_3tMZ1-wNpoTK1WKUXlM7RGFBy2lkMWlDPziE9aIwhDptWNWZWbGZZ2Gkk0OAp5gWcvjTuAMgiv758znyXCGwH7iM8C5SWQ5wLwrugJX3VXbYUDjukr8kH-sO50xnzoac35w4VsuRSWola2fCCU6bkJfAU/1796517904688-2088294943275380667-4393741527670148537-d3d427589c18dd6251ba7fbb569e0f8a-11zon.jpg.avif?w=1200&ssl=1&quality=75" alt="“山巅铜寺迎日出”活动吸引逾1.4万人参与，创下越南纪录"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F3onda0qXLujhq17Hgbfd7_8uKLv5Y8k6kFVkxJ_3tMZ1-wNpoTK1WKUXlM7RGFBy2lkMWlDPziE9aIwhDptWNWZWbGZZ2Gkk0OAp5gWcvjTuAMgiv758znyXCGwH7iM8C5SWQ5wLwrugJX3VXbYUDjukr8kH-sO50xnzoac35w4VsuRSWola2fCCU6bkJfAU%2F1796517904688-2088294943275380667-4393741527670148537-d3d427589c18dd6251ba7fbb569e0f8a-11zon.jpg.avif&q=75" alt="“山巅铜寺迎日出”活动吸引逾1.4万人参与，创下越南纪录"></div>
 
 “山巅铜寺迎日出”活动吸引逾1.4万人参与，创下越南纪录
 
@@ -1390,7 +1390,7 @@
 
 11月29日上午，在广宁市安子坊安子名胜古迹区，2026年安子遗产马拉松赛正式鸣枪开跑。这是该项赛事连续第三年在圣山安子这片文化热土上举办。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/3onda0qXLujhq17Hgbfd7_8uKLv5Y8k6kFVkxJ_3tMZ1-wNpoTK1WKUXlM7RGFBy2lkMWlDPziE9aIwhDptWNWZWbGZZ2Gkk0OAp5gWcvjTuAMgiv758znyXCGwH7iM8C5SWQ5wLwrugJX3VXbYUDjukr8kH-sO50xnzoac35w4VsuRSWola2fCCU6bkJfAU/1796517904688-2088294943275380667-4393741527670148537-d3d427589c18dd6251ba7fbb569e0f8a-11zon.jpg.avif?w=1200&ssl=1&quality=75" alt="“山巅铜寺迎日出”活动吸引逾1.4万人参与，创下越南纪录"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F3onda0qXLujhq17Hgbfd7_8uKLv5Y8k6kFVkxJ_3tMZ1-wNpoTK1WKUXlM7RGFBy2lkMWlDPziE9aIwhDptWNWZWbGZZ2Gkk0OAp5gWcvjTuAMgiv758znyXCGwH7iM8C5SWQ5wLwrugJX3VXbYUDjukr8kH-sO50xnzoac35w4VsuRSWola2fCCU6bkJfAU%2F1796517904688-2088294943275380667-4393741527670148537-d3d427589c18dd6251ba7fbb569e0f8a-11zon.jpg.avif&q=75" alt="“山巅铜寺迎日出”活动吸引逾1.4万人参与，创下越南纪录"></div>
 
 “山巅铜寺迎日出”活动吸引逾1.4万人参与，创下越南纪录
 

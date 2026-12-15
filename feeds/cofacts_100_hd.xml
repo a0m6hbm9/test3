@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title><![CDATA[Cofacts 真的假的]]></title>
-  <updated>2026-12-15T09:23:26.359000+00:00</updated>
+  <updated>2026-12-15T10:28:12.729000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,32 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/cofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/1w2qizbmn2la</id>
+    <title><![CDATA[https://www.facebook.com/share/v/1JdpotS3qy/]]></title>
+    <updated>2026-12-15T10:28:12.729000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>https://www.facebook.com/share/v/1JdpotS3qy/
+</p>]]></content>
+    <link href="https://cofacts.tw/article/1w2qizbmn2la"/>
+    <summary><![CDATA[https://www.facebook.com/share/v/1JdpotS3qy/]]></summary>
+    <published>2026-12-15T10:28:12.729000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://cofacts.tw/article/3b9urvi1hbl74</id>
+    <title><![CDATA[https://www.facebook.com/share/v/1Gc2WBd9D3/]]></title>
+    <updated>2026-12-15T10:13:14.357000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>https://www.facebook.com/share/v/1Gc2WBd9D3/
+</p>]]></content>
+    <link href="https://cofacts.tw/article/3b9urvi1hbl74"/>
+    <summary><![CDATA[https://www.facebook.com/share/v/1Gc2WBd9D3/]]></summary>
+    <published>2026-12-15T10:13:14.357000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/LDkDeaIBEY7yIwhpkLEi</id>
     <title><![CDATA[5:17]]></title>
@@ -2310,33 +2336,5 @@
     <link href="https://cofacts.tw/article/PzmSc6IBEY7yIwhpWaez"/>
     <summary><![CDATA[3:41]]></summary>
     <published>2026-12-14T08:01:40.729000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/2vw0fkglc6wcm</id>
-    <title><![CDATA[https://youtube.com/shorts/dBJ0T3Q0u0o?si=IQHUZADHnfha1Eyf]]></title>
-    <updated>2026-12-14T07:42:04.064000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>https://youtube.com/shorts/dBJ0T3Q0u0o?si=IQHUZADHnfha1Eyf
-</p>]]></content>
-    <link href="https://cofacts.tw/article/2vw0fkglc6wcm"/>
-    <summary><![CDATA[https://youtube.com/shorts/dBJ0T3Q0u0o?si=IQHUZADHnfha1Eyf]]></summary>
-    <published>2026-12-14T07:42:04.064000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/ymzanietmdv8</id>
-    <title><![CDATA[OMG. 是真的還是AI？]]></title>
-    <updated>2026-12-14T07:29:50.434000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>OMG.   是真的還是AI？
-</p>
-<p>https://youtube.com/shorts/TwUYbneuN1k?si=yLJDz6OBWG5RJSRQ
-</p>]]></content>
-    <link href="https://cofacts.tw/article/ymzanietmdv8"/>
-    <summary><![CDATA[OMG.   是真的還是AI？]]></summary>
-    <published>2026-12-14T07:29:50.434000+00:00</published>
   </entry>
 </feed>

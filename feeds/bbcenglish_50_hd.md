@@ -1,8 +1,8 @@
-### Car finance compensation delay fears after key scheme is abandoned
+### Millions of drivers face possible payment delays after car finance compensation scheme axed
 
-*2026-12-15 09:37*
+*2026-12-15 10:07*
 
-Drivers will now have to go to individual lenders to get compensation instead of a central scheme.
+An estimated 19 million complaints are affected with the average payout to drivers expected to be around £829 per mis-sold agreement.
 
 
 ---
@@ -24,7 +24,7 @@ A two-word phrase is at the heart of the back and forth between the UK's current
 ---
 ### Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20
 
-*2026-12-15 08:08*
+*2026-12-15 10:24*
 
 The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miami.
 
@@ -94,6 +94,14 @@ The legendary philanthropist's wife gets $100m and each of his three children wi
 
 
 ---
+### The teen sprinter whose unusual running style went viral
+
+*2026-12-15 06:32*
+
+Teenager Bronson Hearn-Smith's unusual running style has gone viral but it's also winning him medals and catching the eye of some of sport's biggest names.
+
+
+---
 ### A hug, tears and a message of hope - watch Joanne Young and Gisèle Pelicot's emotional encounter
 
 *2026-12-14 18:00*
@@ -102,15 +110,7 @@ BBC Newsnight organised for the two survivors of abuse to meet and talk in Paris
 
 
 ---
-### The teen sprinter whose unusual form went viral
-
-*2026-12-15 06:32*
-
-Teenager Bronson Hearn-Smith's unusual running style has gone viral but it's also winning him medals and catching the eye of some of sport's biggest names.
-
-
----
-### 'Getting Cher is better than Elvis,' organisers say, as Glastonbury grows and stages move
+### Glastonbury headliners already announced but 'some huge surprises' still to come
 
 *2026-12-15 00:44*
 
@@ -182,11 +182,11 @@ The prominent Brazilian Indigenous leader first took his Amazon advocacy to the 
 
 
 ---
-### Two men guilty of killing teenage girl in row over boy
+### Man charged with murder over Mile End shooting
 
-*2026-12-14 17:36*
+*2026-12-15 10:17*
 
-Blake Dowling and Archie Rycroft had been on trial at Leeds Crown Court over Chloe's death.
+Tanhar Ahmed, 23, of Poulett Road, East Ham, is charged with the murder of Shahriyar Rahman, 23.
 
 
 ---
@@ -214,14 +214,6 @@ Top stories, breaking news, live reporting, and follow news topics that match yo
 
 
 ---
-### Deadly Drinks: Who Killed Greta & Arno?
-
-*2026-12-05 06:00*
-
-How did poison get into the drinks of a couple killed in Vietnam? Sian Eleri investigates.
-
-
----
 ### A Richard Curtis rom-com played out in the animal kingdom
 
 *2026-11-27 06:00*
@@ -230,7 +222,7 @@ Richard Curtis brings the romcom to the natural world.
 
 
 ---
-### Is unpredictable Premier League low on quality or harder than ever?
+### Why Hull having longest winning streak sums up the Premier League
 
 *2026-12-14 23:10*
 
@@ -254,6 +246,14 @@ A host of golfers, including Bryson DeChambeau and Dustin Johnson, as well as a 
 
 
 ---
+### Pressley resigns as Dundee manager
+
+*2026-12-15 10:14*
+
+Steven Pressley resigns as Dundee head coach with immediate effect, saying a "different voice, fresh energy and a new perspective are required".
+
+
+---
 ### 'A lot of confusion' - why isn't Earps starting for London City?
 
 *2026-12-15 07:16*
@@ -267,11 +267,3 @@ Mary Earps sat on the bench as London City goalkeeper Elene Lete struggled at th
 *2026-12-14 23:43*
 
 Tottenham have been linked with signing a striker and calls from fans to bolster the forward line are increasing.
-
-
----
-### Hull punish Spurs' early errors to extend unbeaten run
-
-*2026-12-14 22:32*
-
-Hull climb to sixth in the Premier League after capitalising on two first-half errors to beat Tottenham 2-0, extending their unbeaten run to five matches. Goalkeeper Antonin Kinsky's 10th-minute own goal was followed by an Oli McBurnie penalty after a Mohammed Kudus handball.

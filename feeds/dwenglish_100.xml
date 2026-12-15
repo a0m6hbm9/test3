@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title><![CDATA[Deutsche Welle English（德國之聲英文）]]></title>
-  <updated>2026-12-15T09:34:00+00:00</updated>
+  <updated>2026-12-15T10:16:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/colombia-cuts-diplomatic-ties-with-cuba-and-nicaragua/a-80226434?maca=en-rss-en-all-1573-rdf</id>
+    <title><![CDATA[Colombia cuts diplomatic ties with Cuba and Nicaragua]]></title>
+    <updated>2026-12-15T10:16:00+00:00</updated>
+    <content type="html"><![CDATA[<p>President Abelardo de la Espriella had promised to sever ties with Cuba and Nicaragua during his presidential campaign. The Cuban government accused Bogota of "clear subordination" to US President Donald Trump
+</p>]]></content>
+    <link href="https://www.dw.com/en/colombia-cuts-diplomatic-ties-with-cuba-and-nicaragua/a-80226434?maca=en-rss-en-all-1573-rdf"/>
+    <summary><![CDATA[President Abelardo de la Espriella had promised to sever ties with Cuba and Nicaragua during his presidential campaign. The Cuban government accused Bogota of "clear subordination" to US President Donald Trump]]></summary>
+    <category term="News"/>
+    <published>2026-12-15T10:16:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/saxony-anhalt-s-afd-government-moves-to-defund-public-broadcaster/a-80227523?maca=en-rss-en-all-1573-rdf</id>
     <title><![CDATA[Saxony-Anhalt's AfD government moves to defund public broadcaster]]></title>
@@ -25,10 +36,10 @@
     <id>https://www.dw.com/en/russia-and-ukraine-set-for-largest-prisoner-exchange/live-80226795?maca=en-rss-en-all-1573-rdf</id>
     <title><![CDATA[Russia and Ukraine set for largest prisoner exchange]]></title>
     <updated>2026-12-15T09:32:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Russia and Ukraine are preparing for their biggest prisoner swap since Moscow's full-scale invasion. Meanwhile, Donald Trump has singled out Friedrich Merz's unusually direct rebuke of Russia at the G20.
+    <content type="html"><![CDATA[<p>Russia and Ukraine are preparing for their biggest prisoner swap since the full-scale invasion in 2022. Elsewhere, Donald Trump has singled out Friedrich Merz's unusually direct rebuke of Russia at the G20.
 </p>]]></content>
     <link href="https://www.dw.com/en/russia-and-ukraine-set-for-largest-prisoner-exchange/live-80226795?maca=en-rss-en-all-1573-rdf"/>
-    <summary><![CDATA[Russia and Ukraine are preparing for their biggest prisoner swap since Moscow's full-scale invasion. Meanwhile, Donald Trump has singled out Friedrich Merz's unusually direct rebuke of Russia at the G20.]]></summary>
+    <summary><![CDATA[Russia and Ukraine are preparing for their biggest prisoner swap since the full-scale invasion in 2022. Elsewhere, Donald Trump has singled out Friedrich Merz's unusually direct rebuke of Russia at the G20.]]></summary>
     <category term="News"/>
     <published>2026-12-15T09:32:00+00:00</published>
   </entry>
@@ -44,13 +55,13 @@
     <published>2026-12-15T09:27:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.dw.com/en/saxony-anhalt-afd-government-to-set-out-governing-agenda/live-80226710?maca=en-rss-en-all-1573-rdf</id>
-    <title><![CDATA[Saxony-Anhalt: AfD government to set out governing agenda]]></title>
+    <id>https://www.dw.com/en/saxony-anhalt-afd-government-sets-out-governing-agenda/live-80226710?maca=en-rss-en-all-1573-rdf</id>
+    <title><![CDATA[Saxony-Anhalt: AfD government sets out governing agenda]]></title>
     <updated>2026-12-15T09:11:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Ulrich Siegmund, the first state premier from the far-right AfD, will present his government's agenda in Saxony-Anhalt. DW is following events in Magdeburg as they unfold.
+    <content type="html"><![CDATA[<p>Ulrich Siegmund, the first state premier from the far-right AfD, has presented his government's agenda in Saxony-Anhalt. DW is following events in Magdeburg as they unfold.
 </p>]]></content>
-    <link href="https://www.dw.com/en/saxony-anhalt-afd-government-to-set-out-governing-agenda/live-80226710?maca=en-rss-en-all-1573-rdf"/>
-    <summary><![CDATA[Ulrich Siegmund, the first state premier from the far-right AfD, will present his government's agenda in Saxony-Anhalt. DW is following events in Magdeburg as they unfold.]]></summary>
+    <link href="https://www.dw.com/en/saxony-anhalt-afd-government-sets-out-governing-agenda/live-80226710?maca=en-rss-en-all-1573-rdf"/>
+    <summary><![CDATA[Ulrich Siegmund, the first state premier from the far-right AfD, has presented his government's agenda in Saxony-Anhalt. DW is following events in Magdeburg as they unfold.]]></summary>
     <category term="News"/>
     <published>2026-12-15T09:11:00+00:00</published>
   </entry>
@@ -218,17 +229,6 @@
     <summary><![CDATA[From Islamist insurgencies to mass kidnappings, Nigeria faces several security crises at once, and has seen over 15,000 deaths from conflict this last year.]]></summary>
     <category term="News"/>
     <published>2026-12-14T12:25:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/dozens-feared-trapped-after-deadly-coal-mine-explosion-in-india/a-80217375?maca=en-rss-en-all-1573-rdf</id>
-    <title><![CDATA[Dozens feared trapped after deadly coal mine explosion in India]]></title>
-    <updated>2026-12-14T10:06:00+00:00</updated>
-    <content type="html"><![CDATA[<p>A preliminary probe suggests the explosion was due to a methane gas buildup during coal extraction. A 1958 explosion at the same mine left at least 175 people killed.
-</p>]]></content>
-    <link href="https://www.dw.com/en/dozens-feared-trapped-after-deadly-coal-mine-explosion-in-india/a-80217375?maca=en-rss-en-all-1573-rdf"/>
-    <summary><![CDATA[A preliminary probe suggests the explosion was due to a methane gas buildup during coal extraction. A 1958 explosion at the same mine left at least 175 people killed.]]></summary>
-    <category term="News"/>
-    <published>2026-12-14T10:06:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/why-earthlings-want-new-rules-to-keep-companies-from-cluttering-space/a-80195154?maca=en-rss-en-all-1573-rdf</id>

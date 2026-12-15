@@ -4,7 +4,7 @@
 
 這位美國總統在邁阿密舉行的二十國集團（G20）峰會上，反駁了歐洲領導人對俄羅斯總統弗拉基米爾·普京的批評。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0pt9vk2.jpg.webp?w=1200&ssl=1&quality=75" alt="音頻加註文字， 觀看片段：特朗普稱結束烏克蘭戰爭「一個巴掌拍不響」（英語影片）"></div><p align="center"><em>音頻加註文字， 觀看片段：特朗普稱結束烏克蘭戰爭「一個巴掌拍不響」（英語影片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pt9vk2.jpg.webp&q=75" alt="音頻加註文字， 觀看片段：特朗普稱結束烏克蘭戰爭「一個巴掌拍不響」（英語影片）"></div><p align="center"><em>音頻加註文字， 觀看片段：特朗普稱結束烏克蘭戰爭「一個巴掌拍不響」（英語影片）</em></p>
 
 美國總統唐納德·特朗普（Donald Trump；川普）表示，結束烏克蘭戰爭「一個巴掌拍不響」，以此反駁二十國集團（G20）峰會上針對俄羅斯總統弗拉基米爾·普京（Vladimir Putin）的批評。
 
@@ -22,17 +22,15 @@
 
 這位烏克蘭總統曾表達前往邁阿密的意願，但並未獲邀出席峰會。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/36f4/live/0c049e40-f2f3-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75" alt="克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。"></div><p align="center"><em>克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。</em></p>
-
 烏克蘭並非G20成員國，然而此次活動仍有十多個其他非成員國派代表出席。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/23b8/live/6c0139c0-f839-11f1-9b27-a536e19b45b0.jpg.webp?w=1200&ssl=1&quality=75" alt="2026年12月14日，各國領導人及其配偶在佛羅里達州棕櫚灘海湖莊園舉行的二十國集團（G20）領導人晚宴上拍攝「全家福」合影。"></div><p align="center"><em>2026年12月14日，各國領導人及其配偶在佛羅里達州棕櫚灘海湖莊園舉行的二十國集團（G20）領導人晚宴上拍攝「全家福」合影。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F23b8%2Flive%2F6c0139c0-f839-11f1-9b27-a536e19b45b0.jpg.webp&q=75" alt="2026年12月14日，各國領導人及其配偶在佛羅里達州棕櫚灘海湖莊園舉行的二十國集團（G20）領導人晚宴上拍攝「全家福」合影。"></div><p align="center"><em>2026年12月14日，各國領導人及其配偶在佛羅里達州棕櫚灘海湖莊園舉行的二十國集團（G20）領導人晚宴上拍攝「全家福」合影。</em></p>
 
 圖像加註文字， 各國領導人及其配偶在海湖莊園舉行的晚宴上合影留念
 
 圖像來源， AFP via Getty Images
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/acee/live/17368ce0-f827-11f1-bbd8-0b4d8c18bdd2.jpg.webp?w=1200&ssl=1&quality=75" alt="各國領導人在佛羅里達州邁阿密多拉的特朗普國家多拉爾高爾夫球度假村舉行的二十國集團（G20）領導人峰會首場全體會議上，觀看螢幕上遙距發表講話的俄羅斯總統弗拉基米爾·普京。"></div><p align="center"><em>各國領導人在佛羅里達州邁阿密多拉的特朗普國家多拉爾高爾夫球度假村舉行的二十國集團（G20）領導人峰會首場全體會議上，觀看螢幕上遙距發表講話的俄羅斯總統弗拉基米爾·普京。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Facee%2Flive%2F17368ce0-f827-11f1-bbd8-0b4d8c18bdd2.jpg.webp&q=75" alt="各國領導人在佛羅里達州邁阿密多拉的特朗普國家多拉爾高爾夫球度假村舉行的二十國集團（G20）領導人峰會首場全體會議上，觀看螢幕上遙距發表講話的俄羅斯總統弗拉基米爾·普京。"></div><p align="center"><em>各國領導人在佛羅里達州邁阿密多拉的特朗普國家多拉爾高爾夫球度假村舉行的二十國集團（G20）領導人峰會首場全體會議上，觀看螢幕上遙距發表講話的俄羅斯總統弗拉基米爾·普京。</em></p>
 
 圖像加註文字， 當天早些時候，各國領導人出席了一場全體會議，俄羅斯總統弗拉基米爾·普京透過視像連線出席
 
@@ -54,13 +52,13 @@
 
 明顯缺席的是Nvidia（英偉達；輝達）的黃仁勳（Jensen Huang），他在特朗普施壓後重新擔任這家人工智能晶片製造商的行政總裁。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/997a/live/f242c640-f85f-11f1-9530-a1ac7bb3bb16.jpg.webp?w=1200&ssl=1&quality=75" alt="英國首相安迪·貝安德（Andy Burnham）身穿黑色西裝、白色襯衫並佩戴領結，其夫人瑪麗-弗朗斯·范希爾（Marie-France van Heel）身穿白色長禮服，兩人沿著紅地毯走過，身後是亮起燈飾的樹木。"></div><p align="center"><em>英國首相安迪·貝安德（Andy Burnham）身穿黑色西裝、白色襯衫並佩戴領結，其夫人瑪麗-弗朗斯·范希爾（Marie-France van Heel）身穿白色長禮服，兩人沿著紅地毯走過，身後是亮起燈飾的樹木。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F997a%2Flive%2Ff242c640-f85f-11f1-9530-a1ac7bb3bb16.jpg.webp&q=75" alt="英國首相安迪·貝安德（Andy Burnham）身穿黑色西裝、白色襯衫並佩戴領結，其夫人瑪麗-弗朗斯·范希爾（Marie-France van Heel）身穿白色長禮服，兩人沿著紅地毯走過，身後是亮起燈飾的樹木。"></div><p align="center"><em>英國首相安迪·貝安德（Andy Burnham）身穿黑色西裝、白色襯衫並佩戴領結，其夫人瑪麗-弗朗斯·范希爾（Marie-France van Heel）身穿白色長禮服，兩人沿著紅地毯走過，身後是亮起燈飾的樹木。</em></p>
 
 圖像加註文字， 安迪·貝安德（Andy Burnham）及其夫人瑪麗-弗朗斯·范希爾（Marie-France van Heel）亦出席了特朗普在棕櫚灘舉行的晚宴
 
 圖像來源， AFP via Getty Images
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/aa79/live/d0cccba0-f85f-11f1-9530-a1ac7bb3bb16.jpg.webp?w=1200&ssl=1&quality=75" alt="印度總理納倫德拉·莫迪身穿棕色外套與白色長衫，戴著眼鏡，留有白髮與鬍鬚。他沿著兩旁站滿士兵及亮起燈飾的樹木的紅地毯走過。"></div><p align="center"><em>印度總理納倫德拉·莫迪身穿棕色外套與白色長衫，戴著眼鏡，留有白髮與鬍鬚。他沿著兩旁站滿士兵及亮起燈飾的樹木的紅地毯走過。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Faa79%2Flive%2Fd0cccba0-f85f-11f1-9530-a1ac7bb3bb16.jpg.webp&q=75" alt="印度總理納倫德拉·莫迪身穿棕色外套與白色長衫，戴著眼鏡，留有白髮與鬍鬚。他沿著兩旁站滿士兵及亮起燈飾的樹木的紅地毯走過。"></div><p align="center"><em>印度總理納倫德拉·莫迪身穿棕色外套與白色長衫，戴著眼鏡，留有白髮與鬍鬚。他沿著兩旁站滿士兵及亮起燈飾的樹木的紅地毯走過。</em></p>
 
 圖像加註文字， 印度總理納倫德拉·莫迪（Narendra Modi）亦出席了週一在海湖莊園舉行的活動
 
@@ -102,7 +100,7 @@
 
 就在美中領導人進行今年第四次、也是最後一次會晤之際，雙邊關係面臨著幾項阻礙。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/922a/live/2d459570-f7f1-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="2026年9月23日，在馬里蘭州安德魯斯聯合基地舉行的歡迎儀式上，美國總統唐納·特朗普（右）向中國國家主席習近平（左）致意。"></div><p align="center"><em>2026年9月23日，在馬里蘭州安德魯斯聯合基地舉行的歡迎儀式上，美國總統唐納·特朗普（右）向中國國家主席習近平（左）致意。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F922a%2Flive%2F2d459570-f7f1-11f1-a177-cdd300155b36.jpg.webp&q=75" alt="2026年9月23日，在馬里蘭州安德魯斯聯合基地舉行的歡迎儀式上，美國總統唐納·特朗普（右）向中國國家主席習近平（左）致意。"></div><p align="center"><em>2026年9月23日，在馬里蘭州安德魯斯聯合基地舉行的歡迎儀式上，美國總統唐納·特朗普（右）向中國國家主席習近平（左）致意。</em></p>
 
 圖像加註文字， 美國總統特朗普與中國領導人習近平將在G20峰會上會晤。
 
@@ -121,8 +119,6 @@
 此外，在英偉達（Nvidia；輝達）間諜醜聞後，美國國會兩黨要求對北京採取更強硬立場的壓力日益增加。有關先進美國晶片在出口限制下仍被走私至中國的指控，再次引發加強審查的呼聲。當局已宣布新規定。
 
 此外，雙方仍有一連串尚未解決的分歧，涉及關稅、關鍵礦產，以至台灣問題。
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/36f4/live/0c049e40-f2f3-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75" alt="克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。"></div><p align="center"><em>克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。</em></p>
 
 兩名領導人或許已找到融洽相處的方式，但兩國之間的關係卻是另一回事。
 
@@ -150,7 +146,7 @@
 
 觀察人士普遍認為，協議很可能獲得延長，因為一旦協議到期而未能續簽，雙方都將蒙受重大損失。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0750/live/7d674660-f784-11f1-8197-0b357cdfa943.jpg.webp?w=1200&ssl=1&quality=75" alt="2026 年11月18日，美國總統唐納·特朗普抵達中國深圳寶安國際機場，中國國家主席習近平在場迎接。"></div><p align="center"><em>2026 年11月18日，美國總統唐納·特朗普抵達中國深圳寶安國際機場，中國國家主席習近平在場迎接。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0750%2Flive%2F7d674660-f784-11f1-8197-0b357cdfa943.jpg.webp&q=75" alt="2026 年11月18日，美國總統唐納·特朗普抵達中國深圳寶安國際機場，中國國家主席習近平在場迎接。"></div><p align="center"><em>2026 年11月18日，美國總統唐納·特朗普抵達中國深圳寶安國際機場，中國國家主席習近平在場迎接。</em></p>
 
 圖像加註文字， 習近平在深圳迎接抵達出席 APEC 峰會的特朗普；該峰會於 11 月舉行。
 
@@ -180,7 +176,7 @@
 
 特朗普的繼任者可能較不願意直接與習近平接觸，也可能選擇聚焦於特朗普執政期間被擱置的更棘手問題，例如台灣的前途。台灣是一個實行自治、與美國結盟的島嶼，北京長期以來聲稱對其擁主權。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c0fb/live/6596a9c0-f790-11f1-a11e-7d1d67700488.jpg.webp?w=1200&ssl=1&quality=75" alt="2026年12月13日，在佛羅里達州邁阿密，當地華人華僑在路邊揮舞中國與美國國旗，歡迎中國國家主席習近平。"></div><p align="center"><em>2026年12月13日，在佛羅里達州邁阿密，當地華人華僑在路邊揮舞中國與美國國旗，歡迎中國國家主席習近平。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc0fb%2Flive%2F6596a9c0-f790-11f1-a11e-7d1d67700488.jpg.webp&q=75" alt="2026年12月13日，在佛羅里達州邁阿密，當地華人華僑在路邊揮舞中國與美國國旗，歡迎中國國家主席習近平。"></div><p align="center"><em>2026年12月13日，在佛羅里達州邁阿密，當地華人華僑在路邊揮舞中國與美國國旗，歡迎中國國家主席習近平。</em></p>
 
 圖像加註文字， 當地華人揮舞中國與美國國旗，歡迎習近平抵達邁阿密。
 
@@ -208,7 +204,7 @@
 
 英國首相與中國領導人的首次會面似乎表明，英國已準備好與北京建立更加可預測的關係。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/50b5/live/094cf7e0-f84f-11f1-ae46-4134ff9a5fd1.jpg.webp?w=1200&ssl=1&quality=75" alt="貝安德和習近平分坐於桌子兩側，身穿西裝的工作人員和同事們也坐在旁邊。"></div><p align="center"><em>貝安德和習近平分坐於桌子兩側，身穿西裝的工作人員和同事們也坐在旁邊。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F50b5%2Flive%2F094cf7e0-f84f-11f1-ae46-4134ff9a5fd1.jpg.webp&q=75" alt="貝安德和習近平分坐於桌子兩側，身穿西裝的工作人員和同事們也坐在旁邊。"></div><p align="center"><em>貝安德和習近平分坐於桌子兩側，身穿西裝的工作人員和同事們也坐在旁邊。</em></p>
 
 圖像加註文字， 貝安德在邁阿密舉行的G20峰會期間首次會見了習近平主席。
 
@@ -288,7 +284,7 @@
 
 這名傳奇慈善家的妻子將獲得1億美元，而他的三名子女每人將繼承2,000萬美元——這僅佔他估計財產總額的不到 1%。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d1bd/live/c2a01060-f809-11f1-906d-7944bd3fb881.jpg.webp?w=1200&ssl=1&quality=75" alt="2015年10月13日，沃倫·巴菲特於在華盛頓特區文華東方酒店舉行的《財富》最具影響力女性高峰會第二天上台發表講話。"></div><p align="center"><em>2015年10月13日，沃倫·巴菲特於在華盛頓特區文華東方酒店舉行的《財富》最具影響力女性高峰會第二天上台發表講話。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd1bd%2Flive%2Fc2a01060-f809-11f1-906d-7944bd3fb881.jpg.webp&q=75" alt="2015年10月13日，沃倫·巴菲特於在華盛頓特區文華東方酒店舉行的《財富》最具影響力女性高峰會第二天上台發表講話。"></div><p align="center"><em>2015年10月13日，沃倫·巴菲特於在華盛頓特區文華東方酒店舉行的《財富》最具影響力女性高峰會第二天上台發表講話。</em></p>
 
 億萬富翁投資者兼慈善家沃倫·巴菲特（Warren Buffett）在遺囑中向長期服務的員工留下數以百萬美元計的遺產，其中包括留給私人助理的300萬美元（230萬英鎊）。
 
@@ -306,9 +302,7 @@
 
 他的一名鄰居亦被列為受益人，將獲得10萬美元。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/36f4/live/0c049e40-f2f3-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75" alt="克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。"></div><p align="center"><em>克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。</em></p>
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0pqylbd.jpg.webp?w=1200&ssl=1&quality=75" alt="音頻加註文字， 沃倫·巴菲特：非比尋常的億萬富翁（英語影片）"></div><p align="center"><em>音頻加註文字， 沃倫·巴菲特：非比尋常的億萬富翁（英語影片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pqylbd.jpg.webp&q=75" alt="音頻加註文字， 沃倫·巴菲特：非比尋常的億萬富翁（英語影片）"></div><p align="center"><em>音頻加註文字， 沃倫·巴菲特：非比尋常的億萬富翁（英語影片）</em></p>
 
 20年前，巴菲特承諾逐步將絕大部分財富捐作慈善用途。他後來表示，對這項決定「再滿意不過了」。
 
@@ -344,7 +338,7 @@
 
 普京透過視訊連線向與會的世界領袖發言，稱烏克蘭戰爭「並非入侵」；他還抨擊西方對俄羅斯的制裁。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0pt74nw.jpg.webp?w=1200&ssl=1&quality=75" alt="音頻加註文字， 俄羅斯總統普京：烏克蘭戰爭「並非入侵」（英語影片）"></div><p align="center"><em>音頻加註文字， 俄羅斯總統普京：烏克蘭戰爭「並非入侵」（英語影片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pt74nw.jpg.webp&q=75" alt="音頻加註文字， 俄羅斯總統普京：烏克蘭戰爭「並非入侵」（英語影片）"></div><p align="center"><em>音頻加註文字， 俄羅斯總統普京：烏克蘭戰爭「並非入侵」（英語影片）</em></p>
 
 俄羅斯總統普京（Vladimir Putin，普丁）在美國總統特朗普（Donald Trump，川普）於佛羅里達州高爾夫球度假村主辦的二十國集團（G20）峰會上，強硬否認俄羅斯曾入侵烏克蘭。
 
@@ -362,9 +356,7 @@
 
 他質疑烏克蘭政府及其國家機構的合法性，同時堅稱俄羅斯「願意致力解決烏克蘭衝突」。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/36f4/live/0c049e40-f2f3-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75" alt="克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。"></div><p align="center"><em>克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。</em></p>
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0679/live/5e82c740-f7e0-11f1-82c2-513f66e982ef.jpg.webp?w=1200&ssl=1&quality=75" alt="這張影像顯示各國領導人並肩排列成四排，唐納·特朗普（Donald Trump）位於最前排中央。眾人皆身著西裝，站在紅地毯上。他們身後是一棟帶有華麗柱飾的白色石造建築，建築陽台上可見儀隊衛兵。"></div><p align="center"><em>這張影像顯示各國領導人並肩排列成四排，唐納·特朗普（Donald Trump）位於最前排中央。眾人皆身著西裝，站在紅地毯上。他們身後是一棟帶有華麗柱飾的白色石造建築，建築陽台上可見儀隊衛兵。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0679%2Flive%2F5e82c740-f7e0-11f1-82c2-513f66e982ef.jpg.webp&q=75" alt="這張影像顯示各國領導人並肩排列成四排，唐納·特朗普（Donald Trump）位於最前排中央。眾人皆身著西裝，站在紅地毯上。他們身後是一棟帶有華麗柱飾的白色石造建築，建築陽台上可見儀隊衛兵。"></div><p align="center"><em>這張影像顯示各國領導人並肩排列成四排，唐納·特朗普（Donald Trump）位於最前排中央。眾人皆身著西裝，站在紅地毯上。他們身後是一棟帶有華麗柱飾的白色石造建築，建築陽台上可見儀隊衛兵。</em></p>
 
 圖像加註文字， G20 領袖拍攝「全家福」合照
 
@@ -406,7 +398,7 @@
 
 貝安德發表上述言論的前一天曾表示，俄羅斯「幾乎肯定」在今年6月對英國能源基礎設施發動襲擊。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0pt82vq.jpg.webp?w=1200&ssl=1&quality=75" alt="音頻加註文字， 觀看：G20 峰會上，外交與「特朗普品牌」如何相撞（英語影片）"></div><p align="center"><em>音頻加註文字， 觀看：G20 峰會上，外交與「特朗普品牌」如何相撞（英語影片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pt82vq.jpg.webp&q=75" alt="音頻加註文字， 觀看：G20 峰會上，外交與「特朗普品牌」如何相撞（英語影片）"></div><p align="center"><em>音頻加註文字， 觀看：G20 峰會上，外交與「特朗普品牌」如何相撞（英語影片）</em></p>
 
 澤連斯基曾表示，希望前往邁阿密，並在有機會的情況下與普京會面，但這名烏克蘭總統顯然未獲邀出席峰會。
 
@@ -442,7 +434,7 @@
 
 17歲的奈扎亞·加迪斯特（Naizaya Gaddist）將以成年人身份在刑事法庭受審，另外兩名分別13歲和15歲的疑犯則會在家事法庭面對控罪。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/7534/live/c2bdb2b0-f7d6-11f1-81eb-0b0948ae7bf8.jpg.webp?w=1200&ssl=1&quality=75" alt="人們在紐約為梁傑財遊行"></div><p align="center"><em>人們在紐約為梁傑財遊行</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F7534%2Flive%2Fc2bdb2b0-f7d6-11f1-81eb-0b0948ae7bf8.jpg.webp&q=75" alt="人們在紐約為梁傑財遊行"></div><p align="center"><em>人們在紐約為梁傑財遊行</em></p>
 
 圖像加註文字， 在一宗致死事件發生後，許多紐約人為梁傑財舉行遊行。
 
@@ -461,8 +453,6 @@
 42歲的中國移民梁傑財（家人暱稱他為Jacky）於11月25日從一家粵菜餐廳下班回家途中，在布魯克林一列地鐵車廂內，被兩名男孩及一名女孩接近。
 
 據稱，兩名男孩其後追趕梁傑財至地鐵月台，控方指他們在月台上毆打梁傑財。
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/36f4/live/0c049e40-f2f3-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75" alt="克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。"></div><p align="center"><em>克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。</em></p>
 
 控方表示，17歲少年將梁傑財擊倒在地，並拳打其頭部；較年幼的男孩則涉嫌「用全身的力量」跳到他的頸部。
 
@@ -484,7 +474,7 @@
 
 他說，梁傑財「失去了生命，而這一點不能就這樣一筆勾銷」。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0pt7n98.jpg.webp?w=1200&ssl=1&quality=75" alt="音頻加註文字， 影片：17歲少年否認謀殺梁傑財，紐約巿長曼達尼回應事件（英語影片）"></div><p align="center"><em>音頻加註文字， 影片：17歲少年否認謀殺梁傑財，紐約巿長曼達尼回應事件（英語影片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pt7n98.jpg.webp&q=75" alt="音頻加註文字， 影片：17歲少年否認謀殺梁傑財，紐約巿長曼達尼回應事件（英語影片）"></div><p align="center"><em>音頻加註文字， 影片：17歲少年否認謀殺梁傑財，紐約巿長曼達尼回應事件（英語影片）</em></p>
 
 控方表示，醫生曾嘗試切除梁傑財的部分頭骨，以挽救他的生命。他最終於12月4日因腦部受傷不治。
 
@@ -530,7 +520,7 @@
 
 女兒在校園遇害後，黃麗萍如今向涉案男生及其父母、校方人員和馬來西亞政府提出民事訴訟。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0pt3br8.jpg.webp?w=1200&ssl=1&quality=75" alt="音頻加註文字， 為何馬來西亞法院裁定殺害女學生的少年謀殺罪名不成立？（英文影片）"></div><p align="center"><em>音頻加註文字， 為何馬來西亞法院裁定殺害女學生的少年謀殺罪名不成立？（英文影片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pt3br8.jpg.webp&q=75" alt="音頻加註文字， 為何馬來西亞法院裁定殺害女學生的少年謀殺罪名不成立？（英文影片）"></div><p align="center"><em>音頻加註文字， 為何馬來西亞法院裁定殺害女學生的少年謀殺罪名不成立？（英文影片）</em></p>
 
 在馬來西亞首都吉隆坡郊區的新公寓裏，黃麗萍（Aapple Wong）細心地整理著女兒的房間。
 
@@ -548,13 +538,11 @@
 
 然而，黃麗萍決定更進一步。她已對18名被告提出民事訴訟，包括涉案男生、他的父母，以及馬來西亞政府。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/36f4/live/0c049e40-f2f3-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75" alt="克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。"></div><p align="center"><em>克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。</em></p>
-
 黃麗萍想要答案：誰應該為芯嫙的死負責？事情何以發展至如此地步？
 
 在追尋答案的過程中，她提出的訴訟也帶出一系列更棘手的問題，涉及青少年精神健康、校園安全，以及父母未能履行對子女的照顧責任時，應承擔怎樣的法律責任。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c498/live/a4d58340-f795-11f1-b2e6-bd35a84ac6ac.png.webp?w=1200&ssl=1&quality=75" alt="黃麗萍與葉芯嫙乘船遊河時合照。"></div><p align="center"><em>黃麗萍與葉芯嫙乘船遊河時合照。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc498%2Flive%2Fa4d58340-f795-11f1-b2e6-bd35a84ac6ac.png.webp&q=75" alt="黃麗萍與葉芯嫙乘船遊河時合照。"></div><p align="center"><em>黃麗萍與葉芯嫙乘船遊河時合照。</em></p>
 
 圖像加註文字， 黃麗萍（左）與女兒葉芯嫙（右）。黃麗萍形容，涉案男生獲判無罪，令家人再次受到傷害。
 
@@ -574,7 +562,7 @@
 
 最終，在同一所學校就讀的男生哥哥協助制止了他，他隨後被扣押。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/ba7f/live/1cfec610-f796-11f1-b2e6-bd35a84ac6ac.png.webp?w=1200&ssl=1&quality=75" alt="一間臥室，床墊上鋪著粉紅色的Hello Kitty毛毯，擺放著毛絨玩具，書桌上放著芯嫙的照片。"></div><p align="center"><em>一間臥室，床墊上鋪著粉紅色的Hello Kitty毛毯，擺放著毛絨玩具，書桌上放著芯嫙的照片。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fba7f%2Flive%2F1cfec610-f796-11f1-b2e6-bd35a84ac6ac.png.webp&q=75" alt="一間臥室，床墊上鋪著粉紅色的Hello Kitty毛毯，擺放著毛絨玩具，書桌上放著芯嫙的照片。"></div><p align="center"><em>一間臥室，床墊上鋪著粉紅色的Hello Kitty毛毯，擺放著毛絨玩具，書桌上放著芯嫙的照片。</em></p>
 
 圖像加註文字， 芯嫙親自設計了自己的臥室。
 
@@ -606,7 +594,7 @@
 
 她哽咽著說：「然後就是人生沒有那個目標在那邊了。」
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/9e26/live/f14b55b0-f795-11f1-b2e6-bd35a84ac6ac.png.webp?w=1200&ssl=1&quality=75" alt="黃麗萍身穿黑色連衣裙，佩戴玉墜項鏈，望向鏡頭。"></div><p align="center"><em>黃麗萍身穿黑色連衣裙，佩戴玉墜項鏈，望向鏡頭。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F9e26%2Flive%2Ff14b55b0-f795-11f1-b2e6-bd35a84ac6ac.png.webp&q=75" alt="黃麗萍身穿黑色連衣裙，佩戴玉墜項鏈，望向鏡頭。"></div><p align="center"><em>黃麗萍身穿黑色連衣裙，佩戴玉墜項鏈，望向鏡頭。</em></p>
 
 圖像加註文字， 黃麗萍說，她希望能「為我女兒討回公道」。
 
@@ -636,7 +624,7 @@
 
 黃麗萍在訴訟中指控，男生的父母知道兒子接觸到「有害內容」，卻「沒有採取任何措施」處理問題，也沒有監察他的網上活動。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/06e9/live/a712c320-efc0-11f1-a716-1bf9cf1a0445.jpg.webp?w=1200&ssl=1&quality=75" alt="學校外觀，一條停泊著汽車的道路經過數幢三層高的校舍和棕櫚樹。"></div><p align="center"><em>學校外觀，一條停泊著汽車的道路經過數幢三層高的校舍和棕櫚樹。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F06e9%2Flive%2Fa712c320-efc0-11f1-a716-1bf9cf1a0445.jpg.webp&q=75" alt="學校外觀，一條停泊著汽車的道路經過數幢三層高的校舍和棕櫚樹。"></div><p align="center"><em>學校外觀，一條停泊著汽車的道路經過數幢三層高的校舍和棕櫚樹。</em></p>
 
 圖像加註文字， 芯嫙在就讀中學的洗手間內遇害。
 
@@ -658,7 +646,7 @@
 
 校方曾勒令男生停學一星期。他復課數天後，便殺害了芯嫙。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8222/live/6cde1760-f798-11f1-b408-ad166cb0a6eb.png.webp?w=1200&ssl=1&quality=75" alt="芯嫙戴著毛絨髮箍，對著鏡頭微笑。"></div><p align="center"><em>芯嫙戴著毛絨髮箍，對著鏡頭微笑。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8222%2Flive%2F6cde1760-f798-11f1-b408-ad166cb0a6eb.png.webp&q=75" alt="芯嫙戴著毛絨髮箍，對著鏡頭微笑。"></div><p align="center"><em>芯嫙戴著毛絨髮箍，對著鏡頭微笑。</em></p>
 
 圖像加註文字， 母親形容芯嫙是一個「很陽光的女孩」。
 
@@ -684,7 +672,7 @@
 
 被問及這名確診嚴重精神疾病的男生該如何承擔責任時，她只說：「這個是等法院他們去判斷。」
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/3d0c/live/a4268f80-f79e-11f1-b770-bfef53247cca.png.webp?w=1200&ssl=1&quality=75" alt="芯嫙書桌上私人物品的特寫，包括她的照片、潤唇膏、髮梳和一隻小猴子毛絨玩具。"></div><p align="center"><em>芯嫙書桌上私人物品的特寫，包括她的照片、潤唇膏、髮梳和一隻小猴子毛絨玩具。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F3d0c%2Flive%2Fa4268f80-f79e-11f1-b770-bfef53247cca.png.webp&q=75" alt="芯嫙書桌上私人物品的特寫，包括她的照片、潤唇膏、髮梳和一隻小猴子毛絨玩具。"></div><p align="center"><em>芯嫙書桌上私人物品的特寫，包括她的照片、潤唇膏、髮梳和一隻小猴子毛絨玩具。</em></p>
 
 圖像加註文字， 芯嫙的照片、潤唇膏和髮梳等私人物品，整齊地擺放在書桌上。
 
@@ -753,8 +741,6 @@
 此次上海代表團共100人，由副市長盧山率領。根據上海市政府公開資料，54歲的盧山是上海市七位副市長之一，主管業務包括對台事務。
 
 不過，上海市台辦主任金梅及副主任李驍東此次均未獲准來台。
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/36f4/live/0c049e40-f2f3-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75" alt="克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。"></div><p align="center"><em>克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。</em></p>
 
 台北市副市長林奕華日前表示，上海市台辦是雙城論壇的承辦單位，過去主任及副主任作為工作層級官員，通常獲准來台。她指出，這次應是「首次」台辦正副主任均未獲准入境，對此感到遺憾。
 
@@ -886,8 +872,6 @@
 
 正在美國出席二十國集團（G20）領導人峰會的中國國家主席習近平作出指示，要求「全力開展搜救」，「最大限度減少人員傷亡」。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/36f4/live/0c049e40-f2f3-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75" alt="克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。"></div><p align="center"><em>克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。</em></p>
-
 救災隊伍正運送活動板房、帳篷、取暖爐及衣物，協助倖存者抵禦嚴寒氣溫。
 
 白銀市素有「銅城」之稱，是一座在1950年代因大規模銅及金屬開採業而興起的新興城市。如今該市人口約150萬，其中約40萬人居住在受災的會寧縣。
@@ -904,7 +888,7 @@
 
 特朗普（川普）重返白宮後，持續把邁阿密變成世界政治中心：G20將在他的私人度假村舉行，但利益衝突爭議再起。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a54b/live/4c3783d0-f5ad-11f1-a91f-914b36730f79.jpg.webp?w=1200&ssl=1&quality=75" alt="照片中，一位頭髮向後梳成灰色的男子（美國總統唐納德·特朗普），身穿海軍藍西裝，繫著鮮紅色的領帶，張著嘴，手指指向鏡頭。一群人站在他身後，房間光線昏暗，擠滿了人，只有鮮豔的綠色燈光照亮著，頭頂上方懸掛著一個大型麥克風。這張照片拍攝於2026年10月31日，地點是馬阿拉歌莊園，當時正值萬聖節派對。"></div><p align="center"><em>照片中，一位頭髮向後梳成灰色的男子（美國總統唐納德·特朗普），身穿海軍藍西裝，繫著鮮紅色的領帶，張著嘴，手指指向鏡頭。一群人站在他身後，房間光線昏暗，擠滿了人，只有鮮豔的綠色燈光照亮著，頭頂上方懸掛著一個大型麥克風。這張照片拍攝於2026年10月31日，地點是馬阿拉歌莊園，當時正值萬聖節派對。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fa54b%2Flive%2F4c3783d0-f5ad-11f1-a91f-914b36730f79.jpg.webp&q=75" alt="照片中，一位頭髮向後梳成灰色的男子（美國總統唐納德·特朗普），身穿海軍藍西裝，繫著鮮紅色的領帶，張著嘴，手指指向鏡頭。一群人站在他身後，房間光線昏暗，擠滿了人，只有鮮豔的綠色燈光照亮著，頭頂上方懸掛著一個大型麥克風。這張照片拍攝於2026年10月31日，地點是馬阿拉歌莊園，當時正值萬聖節派對。"></div><p align="center"><em>照片中，一位頭髮向後梳成灰色的男子（美國總統唐納德·特朗普），身穿海軍藍西裝，繫著鮮紅色的領帶，張著嘴，手指指向鏡頭。一群人站在他身後，房間光線昏暗，擠滿了人，只有鮮豔的綠色燈光照亮著，頭頂上方懸掛著一個大型麥克風。這張照片拍攝於2026年10月31日，地點是馬阿拉歌莊園，當時正值萬聖節派對。</em></p>
 
 圖像加註文字， 特朗普出席在其私人海湖莊園俱樂部舉行的活動
 
@@ -922,13 +906,11 @@
 
 那麼，特朗普是如何把邁阿密變成全球政治中心？使用特朗普擁有的財產舉辦公共活動是否存在利益衝突呢？
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/bbe4/live/e40a58f0-1772-11f1-a2ea-b30ebfec0f91.jpg.webp?w=1200&ssl=1&quality=75" alt="一座大型的桃色建築，屋頂鋪著赤陶瓦，拱形建築風格別具一格，四周環繞著高聳的棕櫚樹和鬱鬱蔥蔥的熱帶花園。黃白相間的條紋遮陽傘為露台上的戶外座椅遮蔭，露台可俯瞰一片修剪整齊的綠色草坪。"></div><p align="center"><em>一座大型的桃色建築，屋頂鋪著赤陶瓦，拱形建築風格別具一格，四周環繞著高聳的棕櫚樹和鬱鬱蔥蔥的熱帶花園。黃白相間的條紋遮陽傘為露台上的戶外座椅遮蔭，露台可俯瞰一片修剪整齊的綠色草坪。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fbbe4%2Flive%2Fe40a58f0-1772-11f1-a2ea-b30ebfec0f91.jpg.webp&q=75" alt="一座大型的桃色建築，屋頂鋪著赤陶瓦，拱形建築風格別具一格，四周環繞著高聳的棕櫚樹和鬱鬱蔥蔥的熱帶花園。黃白相間的條紋遮陽傘為露台上的戶外座椅遮蔭，露台可俯瞰一片修剪整齊的綠色草坪。"></div><p align="center"><em>一座大型的桃色建築，屋頂鋪著赤陶瓦，拱形建築風格別具一格，四周環繞著高聳的棕櫚樹和鬱鬱蔥蔥的熱帶花園。黃白相間的條紋遮陽傘為露台上的戶外座椅遮蔭，露台可俯瞰一片修剪整齊的綠色草坪。</em></p>
 
 圖像加註文字， 特朗普在1985年買下了位於棕櫚灘的海湖莊園。
 
 美國總統與佛羅里達州的關係可追溯至四十多年前。
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/36f4/live/0c049e40-f2f3-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75" alt="克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。"></div><p align="center"><em>克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。</em></p>
 
 1985年，特朗普買下位於棕櫚灘島的豪華豪宅馬阿拉歌，距離多拉爾約一小時車程。「佛羅里達對特朗普一直很重要。但最初，他的焦點在馬阿拉歌，自第一任期以來，他就把它當作『冬季白宮』。」《邁阿密先驅報》記者克萊爾·赫德爾斯（Claire Heddles）今年3月告訴BBC西語部。
 
@@ -938,7 +920,7 @@
 
 自那時起，尤其是他重返白宮後，這處物業已成為總統與外國領導人及其他國際政治人物會面的主要場所之一。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/dcf9/live/508d2070-f43b-11f1-b748-f79af30c14a9.jpg.webp?w=1200&ssl=1&quality=75" alt="2025年12月29日，美國總統川普與以色列總理內塔尼亞胡一同抵達位於美國佛羅裡達州棕櫚灘的川普海湖莊園俱樂部，準備開會，並向媒體發表了演說。"></div><p align="center"><em>2025年12月29日，美國總統川普與以色列總理內塔尼亞胡一同抵達位於美國佛羅裡達州棕櫚灘的川普海湖莊園俱樂部，準備開會，並向媒體發表了演說。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fdcf9%2Flive%2F508d2070-f43b-11f1-b748-f79af30c14a9.jpg.webp&q=75" alt="2025年12月29日，美國總統川普與以色列總理內塔尼亞胡一同抵達位於美國佛羅裡達州棕櫚灘的川普海湖莊園俱樂部，準備開會，並向媒體發表了演說。"></div><p align="center"><em>2025年12月29日，美國總統川普與以色列總理內塔尼亞胡一同抵達位於美國佛羅裡達州棕櫚灘的川普海湖莊園俱樂部，準備開會，並向媒體發表了演說。</em></p>
 
 圖像加註文字， 海湖莊園是總統會見外國領導人的常規場所。
 
@@ -956,7 +938,7 @@
 
 根據《華爾街日報》，這是他兩次總統任期中在佛羅里達停留最長的一次。週一（14日）在多拉爾正式會議後，預計週二與中國國家主席習近平共進晚餐，最可能在他棕櫚灘的私人俱樂部舉行。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/43ee/live/c46f3b00-f5ac-11f1-a91f-914b36730f79.jpg.webp?w=1200&ssl=1&quality=75" alt="一座金色雕像描繪了川普總統，他梳著背頭，穿著西裝領帶，高舉緊握的拳頭。這座真人大小的雕像矗立在棕櫚樹叢中，背景是深綠色的樹木，雕像背後可以看到一座裝飾華麗的戶外鐘。"></div><p align="center"><em>一座金色雕像描繪了川普總統，他梳著背頭，穿著西裝領帶，高舉緊握的拳頭。這座真人大小的雕像矗立在棕櫚樹叢中，背景是深綠色的樹木，雕像背後可以看到一座裝飾華麗的戶外鐘。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F43ee%2Flive%2Fc46f3b00-f5ac-11f1-a91f-914b36730f79.jpg.webp&q=75" alt="一座金色雕像描繪了川普總統，他梳著背頭，穿著西裝領帶，高舉緊握的拳頭。這座真人大小的雕像矗立在棕櫚樹叢中，背景是深綠色的樹木，雕像背後可以看到一座裝飾華麗的戶外鐘。"></div><p align="center"><em>一座金色雕像描繪了川普總統，他梳著背頭，穿著西裝領帶，高舉緊握的拳頭。這座真人大小的雕像矗立在棕櫚樹叢中，背景是深綠色的樹木，雕像背後可以看到一座裝飾華麗的戶外鐘。</em></p>
 
 圖像加註文字， 在特朗普國家多拉爾度假村，可以看到美國總統的金色雕像和刻有他名字的鐘錶。
 
@@ -972,7 +954,7 @@
 
 認識美國總統的人表示，馬阿拉歌讓他維持從政前作為商人的部分社交生活。「特朗普需要被人群圍繞。」一位經常與總統交談的人告訴BBC西語組。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/7abe/live/79a48af0-f4c4-11f1-9328-4b2948afd13d.jpg.webp?w=1200&ssl=1&quality=75" alt="一位留著向後梳起的金灰色頭髮、身穿黑色西裝的男士（川普）伸手與一位身穿西裝、手持深色文件夾的黑髮人士握手。他們周圍是熙熙攘攘的室內活動賓客，活動現場燈光以明亮的紅藍為主。畫面右側前景處，一位身著閃亮深色禮服、佩戴金色首飾的女士站在那裡。"></div><p align="center"><em>一位留著向後梳起的金灰色頭髮、身穿黑色西裝的男士（川普）伸手與一位身穿西裝、手持深色文件夾的黑髮人士握手。他們周圍是熙熙攘攘的室內活動賓客，活動現場燈光以明亮的紅藍為主。畫面右側前景處，一位身著閃亮深色禮服、佩戴金色首飾的女士站在那裡。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F7abe%2Flive%2F79a48af0-f4c4-11f1-9328-4b2948afd13d.jpg.webp&q=75" alt="一位留著向後梳起的金灰色頭髮、身穿黑色西裝的男士（川普）伸手與一位身穿西裝、手持深色文件夾的黑髮人士握手。他們周圍是熙熙攘攘的室內活動賓客，活動現場燈光以明亮的紅藍為主。畫面右側前景處，一位身著閃亮深色禮服、佩戴金色首飾的女士站在那裡。"></div><p align="center"><em>一位留著向後梳起的金灰色頭髮、身穿黑色西裝的男士（川普）伸手與一位身穿西裝、手持深色文件夾的黑髮人士握手。他們周圍是熙熙攘攘的室內活動賓客，活動現場燈光以明亮的紅藍為主。畫面右側前景處，一位身著閃亮深色禮服、佩戴金色首飾的女士站在那裡。</em></p>
 
 圖像加註文字， 在海湖莊園舉行的盛大晚宴上，特朗普與阿根廷總統哈維爾·米萊握手。
 
@@ -988,7 +970,7 @@
 
 「我認為，接近邁阿密政治權力圈也可能吸引有聯邦政府合約的公司，這並非不合理。」她向BBC補充。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/e9e5/live/c369b430-0c44-11f1-b8ba-135d136c986f.jpg.webp?w=1200&ssl=1&quality=75" alt="從空中俯瞰，一片廣闊的濱水莊園映入眼簾，高大的別墅、陶土屋頂、游泳池和茂密的棕櫚樹環繞著碧綠的海水。一座長長的白色橋樑將這些房產與鄰近的小島連接起來，而廣闊的綠色高爾夫球場則延伸到寬闊的水道和遠處的城市天際線。"></div><p align="center"><em>從空中俯瞰，一片廣闊的濱水莊園映入眼簾，高大的別墅、陶土屋頂、游泳池和茂密的棕櫚樹環繞著碧綠的海水。一座長長的白色橋樑將這些房產與鄰近的小島連接起來，而廣闊的綠色高爾夫球場則延伸到寬闊的水道和遠處的城市天際線。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe9e5%2Flive%2Fc369b430-0c44-11f1-b8ba-135d136c986f.jpg.webp&q=75" alt="從空中俯瞰，一片廣闊的濱水莊園映入眼簾，高大的別墅、陶土屋頂、游泳池和茂密的棕櫚樹環繞著碧綠的海水。一座長長的白色橋樑將這些房產與鄰近的小島連接起來，而廣闊的綠色高爾夫球場則延伸到寬闊的水道和遠處的城市天際線。"></div><p align="center"><em>從空中俯瞰，一片廣闊的濱水莊園映入眼簾，高大的別墅、陶土屋頂、游泳池和茂密的棕櫚樹環繞著碧綠的海水。一座長長的白色橋樑將這些房產與鄰近的小島連接起來，而廣闊的綠色高爾夫球場則延伸到寬闊的水道和遠處的城市天際線。</em></p>
 
 圖像加註文字， 印第安溪島是一個高檔住宅區，已成為億萬富翁們最愛的居住地。
 
@@ -1002,7 +984,7 @@
 
 早在2019年，特朗普第一任期的一名官員宣布，2020年G7峰會將在他的多拉爾度假村舉行。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/7016/live/973c7ab0-0838-11f1-9886-2fe6cc4605e8.jpg.webp?w=1200&ssl=1&quality=75" alt="兩名身穿海軍藍西裝的男子並排坐在高爾夫球車裡，其中一人（唐納德·特朗普）繫著一條鮮紅色的領帶，戴著一頂印有“讓美國再次偉大”字樣和“45-47”字樣的紅色棒球帽。另一位（艾瑞克·川普）留著深色短髮和鬍鬚，握著方向盤，高爾夫球車停在一片綠色的草坪旁。"></div><p align="center"><em>兩名身穿海軍藍西裝的男子並排坐在高爾夫球車裡，其中一人（唐納德·特朗普）繫著一條鮮紅色的領帶，戴著一頂印有“讓美國再次偉大”字樣和“45-47”字樣的紅色棒球帽。另一位（艾瑞克·川普）留著深色短髮和鬍鬚，握著方向盤，高爾夫球車停在一片綠色的草坪旁。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F7016%2Flive%2F973c7ab0-0838-11f1-9886-2fe6cc4605e8.jpg.webp&q=75" alt="兩名身穿海軍藍西裝的男子並排坐在高爾夫球車裡，其中一人（唐納德·特朗普）繫著一條鮮紅色的領帶，戴著一頂印有“讓美國再次偉大”字樣和“45-47”字樣的紅色棒球帽。另一位（艾瑞克·川普）留著深色短髮和鬍鬚，握著方向盤，高爾夫球車停在一片綠色的草坪旁。"></div><p align="center"><em>兩名身穿海軍藍西裝的男子並排坐在高爾夫球車裡，其中一人（唐納德·特朗普）繫著一條鮮紅色的領帶，戴著一頂印有“讓美國再次偉大”字樣和“45-47”字樣的紅色棒球帽。另一位（艾瑞克·川普）留著深色短髮和鬍鬚，握著方向盤，高爾夫球車停在一片綠色的草坪旁。</em></p>
 
 圖像加註文字， 總統及其子埃里克的許多商業事務都在棕櫚灘進行。
 
@@ -1030,7 +1012,7 @@
 
 白金漢宮曾私下警告，安德魯信賴的理財人曾赴平壤討論金氏家族財富，引發王室尷尬疑慮。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/ccd8/live/a0aaed90-f53e-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="2006年皇家阿斯科特賽馬會女士日，大衛羅蘭和安德魯·蒙巴頓—溫莎身著正式晨禮服，頭戴黑色高頂禮帽，繫著淺色領帶，站在賽馬比賽現場的前景中。在他們身後，看台上坐滿了穿著西裝、禮服、戴著大禮帽的觀眾。"></div><p align="center"><em>2006年皇家阿斯科特賽馬會女士日，大衛羅蘭和安德魯·蒙巴頓—溫莎身著正式晨禮服，頭戴黑色高頂禮帽，繫著淺色領帶，站在賽馬比賽現場的前景中。在他們身後，看台上坐滿了穿著西裝、禮服、戴著大禮帽的觀眾。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fccd8%2Flive%2Fa0aaed90-f53e-11f1-a177-cdd300155b36.jpg.webp&q=75" alt="2006年皇家阿斯科特賽馬會女士日，大衛羅蘭和安德魯·蒙巴頓—溫莎身著正式晨禮服，頭戴黑色高頂禮帽，繫著淺色領帶，站在賽馬比賽現場的前景中。在他們身後，看台上坐滿了穿著西裝、禮服、戴著大禮帽的觀眾。"></div><p align="center"><em>2006年皇家阿斯科特賽馬會女士日，大衛羅蘭和安德魯·蒙巴頓—溫莎身著正式晨禮服，頭戴黑色高頂禮帽，繫著淺色領帶，站在賽馬比賽現場的前景中。在他們身後，看台上坐滿了穿著西裝、禮服、戴著大禮帽的觀眾。</em></p>
 
 圖像加註文字， 2006年，大衛·羅蘭（左）和當時的安德魯王子（右）在皇家阿斯科特賽馬會上。
 
@@ -1044,7 +1026,7 @@
 
 對此，白金漢宮告訴BBC無法評論這些指控。羅蘭父子也拒絕置評。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/f990/live/f0dab6d0-f4a6-11f1-a11e-7d1d67700488.jpg.webp?w=1200&ssl=1&quality=75" alt="這張拍攝於2019年的澤維爾·貝特爾（Xavier Bettel）特寫肖像照，展現了他英俊瀟灑的一面。他留著深色短髮，額頭較高，身穿深藍色西裝外套，裡面搭白色襯衫，繫著藏藍色領帶。貝特爾擁有一雙淺色眼睛，濃密的眉毛，面容乾淨清爽，鼻樑挺直，下顎線條分明。他微微側頭，目光看向鏡頭外。外套上別著一枚小小的翻領別針，背景是柔和的、略帶虛化的藍色。"></div><p align="center"><em>這張拍攝於2019年的澤維爾·貝特爾（Xavier Bettel）特寫肖像照，展現了他英俊瀟灑的一面。他留著深色短髮，額頭較高，身穿深藍色西裝外套，裡面搭白色襯衫，繫著藏藍色領帶。貝特爾擁有一雙淺色眼睛，濃密的眉毛，面容乾淨清爽，鼻樑挺直，下顎線條分明。他微微側頭，目光看向鏡頭外。外套上別著一枚小小的翻領別針，背景是柔和的、略帶虛化的藍色。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ff990%2Flive%2Ff0dab6d0-f4a6-11f1-a11e-7d1d67700488.jpg.webp&q=75" alt="這張拍攝於2019年的澤維爾·貝特爾（Xavier Bettel）特寫肖像照，展現了他英俊瀟灑的一面。他留著深色短髮，額頭較高，身穿深藍色西裝外套，裡面搭白色襯衫，繫著藏藍色領帶。貝特爾擁有一雙淺色眼睛，濃密的眉毛，面容乾淨清爽，鼻樑挺直，下顎線條分明。他微微側頭，目光看向鏡頭外。外套上別著一枚小小的翻領別針，背景是柔和的、略帶虛化的藍色。"></div><p align="center"><em>這張拍攝於2019年的澤維爾·貝特爾（Xavier Bettel）特寫肖像照，展現了他英俊瀟灑的一面。他留著深色短髮，額頭較高，身穿深藍色西裝外套，裡面搭白色襯衫，繫著藏藍色領帶。貝特爾擁有一雙淺色眼睛，濃密的眉毛，面容乾淨清爽，鼻樑挺直，下顎線條分明。他微微側頭，目光看向鏡頭外。外套上別著一枚小小的翻領別針，背景是柔和的、略帶虛化的藍色。</em></p>
 
 圖像加註文字， 白金漢宮聯繫了澤維爾·貝特爾，他於2019年擔任盧森堡首相。
 
@@ -1054,13 +1036,11 @@
 
 這些資訊透過宮方律師送達，因為羅蘭父子與當時仍為在職王室成員的前王子安德魯有密切的商業關係。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/7cee/live/30cddb00-f542-11f1-a11e-7d1d67700488.jpg.webp?w=1200&ssl=1&quality=75" alt="身穿黑色燕尾服、灰色馬甲和淺色領帶的戴維羅蘭，手持一張小紙條，邊走邊讀，走過一片草地。前景中站著一位身穿鮮紅色禮服的人，背景中還可以看到其他穿著正式的與會者、就座的賓客和一位穿著制服的官員。"></div><p align="center"><em>身穿黑色燕尾服、灰色馬甲和淺色領帶的戴維羅蘭，手持一張小紙條，邊走邊讀，走過一片草地。前景中站著一位身穿鮮紅色禮服的人，背景中還可以看到其他穿著正式的與會者、就座的賓客和一位穿著制服的官員。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F7cee%2Flive%2F30cddb00-f542-11f1-a11e-7d1d67700488.jpg.webp&q=75" alt="身穿黑色燕尾服、灰色馬甲和淺色領帶的戴維羅蘭，手持一張小紙條，邊走邊讀，走過一片草地。前景中站著一位身穿鮮紅色禮服的人，背景中還可以看到其他穿著正式的與會者、就座的賓客和一位穿著制服的官員。"></div><p align="center"><em>身穿黑色燕尾服、灰色馬甲和淺色領帶的戴維羅蘭，手持一張小紙條，邊走邊讀，走過一片草地。前景中站著一位身穿鮮紅色禮服的人，背景中還可以看到其他穿著正式的與會者、就座的賓客和一位穿著制服的官員。</em></p>
 
 圖像加註文字， 圖為大衛羅蘭出席2018年尤金妮公主的婚禮
 
 電郵也顯示，2019年9月，宮方將指控轉交給當時的盧森堡總理澤維爾·貝特爾（Xavier Bettel），而羅蘭父子的私人銀行哈維蘭銀行（Banque Havilland）總部設於該國。
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/36f4/live/0c049e40-f2f3-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75" alt="克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。"></div><p align="center"><em>克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。</em></p>
 
 貝特爾向BBC確認收到宮方警告。他表示已轉交盧森堡銀行監管機構CSSF，該機構寫信給原始舉報人要求查看證據。
 
@@ -1086,7 +1066,7 @@
 
 韓世灝告訴BBC，他認為「將軍」指的是金正日，1994年至2011年12月去世的北韓領導人。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/271f/live/8c4bc240-f550-11f1-a177-cdd300155b36.png.webp?w=1200&ssl=1&quality=75" alt="摘自朝鮮社會科學家協會的一封信，邀請「大衛·羅蘭先生和喬納森·羅蘭先生（原文如此），分別是哈維蘭銀行的總裁和首席執行官，於2011年7月初訪問我國」。"></div><p align="center"><em>摘自朝鮮社會科學家協會的一封信，邀請「大衛·羅蘭先生和喬納森·羅蘭先生（原文如此），分別是哈維蘭銀行的總裁和首席執行官，於2011年7月初訪問我國」。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F271f%2Flive%2F8c4bc240-f550-11f1-a177-cdd300155b36.png.webp&q=75" alt="摘自朝鮮社會科學家協會的一封信，邀請「大衛·羅蘭先生和喬納森·羅蘭先生（原文如此），分別是哈維蘭銀行的總裁和首席執行官，於2011年7月初訪問我國」。"></div><p align="center"><em>摘自朝鮮社會科學家協會的一封信，邀請「大衛·羅蘭先生和喬納森·羅蘭先生（原文如此），分別是哈維蘭銀行的總裁和首席執行官，於2011年7月初訪問我國」。</em></p>
 
 平壤的會面如期舉行，大衛·羅蘭被向朝鮮領導人介紹為安德魯王子的親密朋友。韓世灝向BBC陳述行程時表示，當時的約克公爵僅出於「外交禮節」被提及，蒙巴頓-溫莎對這次會面一無所知。
 
@@ -1094,7 +1074,7 @@
 
 然而，朝鮮官方通訊社確實在7月1日報導，金永南曾與韓世灝「及其一行」進行「友好談話」，但未指明同行者身分。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/439e/live/f483bd30-f54c-11f1-a11e-7d1d67700488.jpg.webp?w=1200&ssl=1&quality=75" alt="2018年拍攝的金永南特寫肖像照，他戴著眼鏡，身穿深色西裝、白色襯衫和藍色花紋領帶，一隻手舉在臉旁，做出問候或致意的手勢。照片僅聚焦於頭部和上半身，背景虛化，畫面邊緣隱約可見藍色和黃色。暖色調的光線突出了他的面部特徵和舉起的手。"></div><p align="center"><em>2018年拍攝的金永南特寫肖像照，他戴著眼鏡，身穿深色西裝、白色襯衫和藍色花紋領帶，一隻手舉在臉旁，做出問候或致意的手勢。照片僅聚焦於頭部和上半身，背景虛化，畫面邊緣隱約可見藍色和黃色。暖色調的光線突出了他的面部特徵和舉起的手。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F439e%2Flive%2Ff483bd30-f54c-11f1-a11e-7d1d67700488.jpg.webp&q=75" alt="2018年拍攝的金永南特寫肖像照，他戴著眼鏡，身穿深色西裝、白色襯衫和藍色花紋領帶，一隻手舉在臉旁，做出問候或致意的手勢。照片僅聚焦於頭部和上半身，背景虛化，畫面邊緣隱約可見藍色和黃色。暖色調的光線突出了他的面部特徵和舉起的手。"></div><p align="center"><em>2018年拍攝的金永南特寫肖像照，他戴著眼鏡，身穿深色西裝、白色襯衫和藍色花紋領帶，一隻手舉在臉旁，做出問候或致意的手勢。照片僅聚焦於頭部和上半身，背景虛化，畫面邊緣隱約可見藍色和黃色。暖色調的光線突出了他的面部特徵和舉起的手。</em></p>
 
 圖像加註文字， 羅蘭茲夫婦會見了金永南（1928-2025），他曾是朝鮮的名義上的國家元首，直到2019年。
 
@@ -1106,7 +1086,7 @@
 
 人權組織人權觀察將朝鮮形容為全球最「封閉與鎮壓的政府」之一，並指出金正日透過「廣泛可預防的飢餓、駭人的監獄與強迫勞動營，以及公開處決」，對「數十萬、甚至可能數百萬朝鮮人的死亡」負有責任。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0031/live/8caf02d0-f54e-11f1-a11e-7d1d67700488.jpg.webp?w=1200&ssl=1&quality=75" alt="在一座石砌建築前的戶外儀式上，四個人正在交談。畫面中可以看到兩位身穿紅色禮服的人從背後和側面望去，他們正與身穿深色西裝、繫著紅色領帶的韓世灝以及身穿淺藍色荷葉邊袖連衣裙的維姬·洪交談。背景中聚集著一群參加儀式的人，有的坐在草地上，有的則沿著繩索圍起的走道站立。整個場景在明亮的日光下顯得格外醒目，彷彿置身於一座歷史悠久的庭院或城堡之中。"></div><p align="center"><em>在一座石砌建築前的戶外儀式上，四個人正在交談。畫面中可以看到兩位身穿紅色禮服的人從背後和側面望去，他們正與身穿深色西裝、繫著紅色領帶的韓世灝以及身穿淺藍色荷葉邊袖連衣裙的維姬·洪交談。背景中聚集著一群參加儀式的人，有的坐在草地上，有的則沿著繩索圍起的走道站立。整個場景在明亮的日光下顯得格外醒目，彷彿置身於一座歷史悠久的庭院或城堡之中。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0031%2Flive%2F8caf02d0-f54e-11f1-a11e-7d1d67700488.jpg.webp&q=75" alt="在一座石砌建築前的戶外儀式上，四個人正在交談。畫面中可以看到兩位身穿紅色禮服的人從背後和側面望去，他們正與身穿深色西裝、繫著紅色領帶的韓世灝以及身穿淺藍色荷葉邊袖連衣裙的維姬·洪交談。背景中聚集著一群參加儀式的人，有的坐在草地上，有的則沿著繩索圍起的走道站立。整個場景在明亮的日光下顯得格外醒目，彷彿置身於一座歷史悠久的庭院或城堡之中。"></div><p align="center"><em>在一座石砌建築前的戶外儀式上，四個人正在交談。畫面中可以看到兩位身穿紅色禮服的人從背後和側面望去，他們正與身穿深色西裝、繫著紅色領帶的韓世灝以及身穿淺藍色荷葉邊袖連衣裙的維姬·洪交談。背景中聚集著一群參加儀式的人，有的坐在草地上，有的則沿著繩索圍起的走道站立。整個場景在明亮的日光下顯得格外醒目，彷彿置身於一座歷史悠久的庭院或城堡之中。</em></p>
 
 圖像加註文字， 2018年韓世灝和妻子維姬（Vicky）抵達英格蘭溫莎，參加尤金妮公主的婚禮。
 
@@ -1118,7 +1098,7 @@
 
 2017年，她加入他擔任主席的投資公司Gate Ventures董事會。他也曾在照片中與威爾斯王妃（Princess of Wales，當時為Duchess of Cambridge，劍橋公爵夫人）、愛德華王子（Prince Edward）、哈里王子（Prince Harry）、愛丁堡公爵夫人、扎拉·廷達爾（Zara Tindall）與彼得·菲利普斯（Peter Phillips）同框。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4f2b/live/ad4d7b70-f549-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="2017年4月4日，韓世灝和妻子維姬與劍橋公爵夫人凱特並肩坐在倫敦西區德魯里巷劇院的皇家包廂內，包廂上方是一個裝飾著大型皇家徽章的陽台。三人身著正式晚禮服，並排而坐，背景可見雕花木板和鍍金細節。溫暖的室內燈光照亮了包廂及其中的賓客。"></div><p align="center"><em>2017年4月4日，韓世灝和妻子維姬與劍橋公爵夫人凱特並肩坐在倫敦西區德魯里巷劇院的皇家包廂內，包廂上方是一個裝飾著大型皇家徽章的陽台。三人身著正式晚禮服，並排而坐，背景可見雕花木板和鍍金細節。溫暖的室內燈光照亮了包廂及其中的賓客。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4f2b%2Flive%2Fad4d7b70-f549-11f1-a177-cdd300155b36.jpg.webp&q=75" alt="2017年4月4日，韓世灝和妻子維姬與劍橋公爵夫人凱特並肩坐在倫敦西區德魯里巷劇院的皇家包廂內，包廂上方是一個裝飾著大型皇家徽章的陽台。三人身著正式晚禮服，並排而坐，背景可見雕花木板和鍍金細節。溫暖的室內燈光照亮了包廂及其中的賓客。"></div><p align="center"><em>2017年4月4日，韓世灝和妻子維姬與劍橋公爵夫人凱特並肩坐在倫敦西區德魯里巷劇院的皇家包廂內，包廂上方是一個裝飾著大型皇家徽章的陽台。三人身著正式晚禮服，並排而坐，背景可見雕花木板和鍍金細節。溫暖的室內燈光照亮了包廂及其中的賓客。</em></p>
 
 圖像加註文字， 2017年，韓世灝（右二）坐在德魯里巷劇院皇家包廂裡，旁邊是當時的劍橋公爵夫人。
 
@@ -1152,7 +1132,7 @@
 
 英國首相貝安德告訴記者，他不會離場抗議，而是繼續與會，並譴責俄羅斯入侵烏克蘭。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/ffda/live/0fc87bc0-f71f-11f1-8809-836296c609cb.png.webp?w=1200&ssl=1&quality=75" alt="英國首相貝安德"></div><p align="center"><em>英國首相貝安德</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fffda%2Flive%2F0fc87bc0-f71f-11f1-8809-836296c609cb.png.webp&q=75" alt="英國首相貝安德"></div><p align="center"><em>英國首相貝安德</em></p>
 
 圖像來源， AFP via Getty Images
 
@@ -1172,11 +1152,9 @@
 
 當被問及如果有機會與普京對話他會說甚麼時，貝安德表示，他會要求烏克蘭立即停火，並明確提及在衝突中喪生的俄羅斯人數。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/36f4/live/0c049e40-f2f3-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75" alt="克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。"></div><p align="center"><em>克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。</em></p>
-
 他補充道：「我想指出，俄羅斯傷亡人數高達數十萬，這或許是讓世界和俄羅斯民眾了解這一事實的機會。」
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/3a08/live/20717c10-f73d-11f1-8851-fd9b8f0869f1.jpg.webp?w=1200&ssl=1&quality=75" alt="貝安德和妻子瑪麗－法蘭絲·范希爾抵達邁阿密國際機場。"></div><p align="center"><em>貝安德和妻子瑪麗－法蘭絲·范希爾抵達邁阿密國際機場。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F3a08%2Flive%2F20717c10-f73d-11f1-8851-fd9b8f0869f1.jpg.webp&q=75" alt="貝安德和妻子瑪麗－法蘭絲·范希爾抵達邁阿密國際機場。"></div><p align="center"><em>貝安德和妻子瑪麗－法蘭絲·范希爾抵達邁阿密國際機場。</em></p>
 
 圖像加註文字， 貝安德和妻子瑪麗－法蘭絲·范希爾星期日（13日）抵達邁阿密，參加峰會。
 
@@ -1224,13 +1202,11 @@
 
 「習近平主席抵達佛羅里達州，準備出席明天盛大的G20峰會。很榮幸有他到場！」特朗普寫道。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/71c3/live/59fde360-f788-11f1-8d5a-a56af8f29de8.jpg.webp?w=1200&ssl=1&quality=75" alt="G20峰會前席，一群華人民眾站在路邊迎接習近平。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F71c3%2Flive%2F59fde360-f788-11f1-8d5a-a56af8f29de8.jpg.webp&q=75" alt="G20峰會前席，一群華人民眾站在路邊迎接習近平。"></div>
 
 香港大學哲學系助理教授黃裕舜（Brian Wong）向BBC中文表示，不應過度解讀特朗普沒有親自到機場迎接習近平的安排。
 
 他指出，特朗普今年早些時候已曾親自接機，而此次G20屬於多邊峰會，並非正式的雙邊國事訪問，因此適用一般外交禮賓慣例。
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/36f4/live/0c049e40-f2f3-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75" alt="克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。"></div><p align="center"><em>克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。</em></p>
 
 「這類安排不一定意味著刻意冷落對方，或降低外交接待規格。」他說。
 
@@ -1238,7 +1214,7 @@
 
 「接機不接機，雖然有一些象徵意義，但並不能取代實際意義。上兩回親自接機，也沒有重大突破。」他向BBC中文表示。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/e415/live/7dac68e0-f788-11f1-8d5a-a56af8f29de8.jpg.webp?w=1200&ssl=1&quality=75" alt="APEC峰會上月在深圳舉行，習近平在寶安機場迎接特朗普。"></div><p align="center"><em>APEC峰會上月在深圳舉行，習近平在寶安機場迎接特朗普。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe415%2Flive%2F7dac68e0-f788-11f1-8d5a-a56af8f29de8.jpg.webp&q=75" alt="APEC峰會上月在深圳舉行，習近平在寶安機場迎接特朗普。"></div><p align="center"><em>APEC峰會上月在深圳舉行，習近平在寶安機場迎接特朗普。</em></p>
 
 圖像加註文字， APEC峰會上月在深圳舉行，習近平在寶安機場迎接特朗普。
 
@@ -1268,7 +1244,7 @@
 
 黃裕舜指出，中國領導層希望與華盛頓就貿易關稅及出口限制達成更具永久性的安排，為雙邊關係建立穩定基礎，至少維持至預計於2027年第四季度召開的中共二十一大。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0552/live/81caa3b0-f788-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="APEC峰會上月在深圳舉行，習近平在寶安機場迎接特朗普。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0552%2Flive%2F81caa3b0-f788-11f1-a177-cdd300155b36.jpg.webp&q=75" alt="APEC峰會上月在深圳舉行，習近平在寶安機場迎接特朗普。"></div>
 
 儘管外界對此次會晤取得重大突破的期待有限，郝思誠認為，中美元首持續保持接觸，本身仍具有價值。
 
@@ -1416,8 +1392,6 @@ G20峰會：特朗普如何將邁阿密變成全球政治中心
 
 布魯克林地方檢察官埃里克·岡薩雷斯（Eric Gonzalez）週一（12月7日）表示：「12歲兒童被指控謀殺他人極為罕見。」
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/36f4/live/0c049e40-f2f3-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75" alt="克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。"></div><p align="center"><em>克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。</em></p>
-
 談及最高18個月刑期時，他補充說：「但我們需要檢視家庭法院的相關法律，看看這樣的追責機制是否足夠。」
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0ps8brs.jpg.webp&q=75" alt="音頻加註文字， 中國移民廚師梁傑財遇襲身亡案 表弟親述：「他的生活正開始變好」"></div><p align="center"><em>音頻加註文字， 中國移民廚師梁傑財遇襲身亡案 表弟親述：「他的生活正開始變好」</em></p>
@@ -1513,8 +1487,6 @@ G20峰會：特朗普如何將邁阿密變成全球政治中心
 自特朗普於2025年重返白宮以來，主要科技公司的老闆似乎成為美國總統身邊的常客。
 
 在11月的美國期中選舉中，民主黨在眾議院與參議院都取得壓倒性勝利。這場勝利部分源於選民的不滿，包括對數據中心、大型科技公司權力、人工智慧威脅，以及那些在某些選民眼中似乎不受約束地掌控整個科技產業的億萬富翁。
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/36f4/live/0c049e40-f2f3-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75" alt="克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。"></div><p align="center"><em>克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。</em></p>
 
 如今，當民主黨將於明年1月掌控美國政府立法部門時，這些科技公司預計將面臨嚴格審查。
 
@@ -1668,8 +1640,6 @@ G20峰會：特朗普如何將邁阿密變成全球政治中心
 
 不過，巴爾姆說：「一項太空服務中斷，可能會對地面上多個不同領域造成連鎖影響。」
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/36f4/live/0c049e40-f2f3-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75" alt="克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。"></div><p align="center"><em>克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。</em></p>
-
 巴爾姆向BBC表示，在1998年，「銀河四號（Galaxy IV）衛星的機載控制系統發生故障，導致美國約80%至90%的傳呼機無法運作，數百萬人受到影響，包括醫生和緊急聯絡人員。」
 
 「事故亦中斷了電台和電視訊號傳輸，並影響依賴電子通訊的企業。」
@@ -1788,8 +1758,6 @@ G20峰會：特朗普如何將邁阿密變成全球政治中心
 
 今年9月，美國首次公開承認曾測試太空武器。美國空軍部長（Secretary of the Air Force）特洛伊·梅因克（Troy Meink）當時表示，這種「軌道武器」（on-orbit weapon）是保護美軍部隊免受敵對行動威脅所必需的。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/36f4/live/0c049e40-f2f3-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75" alt="克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。"></div><p align="center"><em>克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。</em></p>
-
 中國當時回應稱，應警惕在太空展開「軍備競賽」。
 
 特朗普政府表示，太空能力以及攔截飛彈，都是其規劃中的「金穹」（Golden Dome）防禦系統的重要組成部分，旨在保護美國免受空中威脅。
@@ -1831,8 +1799,6 @@ G20峰會：特朗普如何將邁阿密變成全球政治中心
 要限制未來升溫幅度並避免氣候變化最嚴重的後果，減少碳排放至關重要。然而，在減排的同時壓低能源價格，正被證明是一項艱鉅任務，而且不僅是英國面對這個問題。
 
 本週，各國領袖在土耳其安塔利亞（Antalya）出席聯合國氣候峰會COP31之際，全球各地都在面對同樣的矛盾。
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/36f4/live/0c049e40-f2f3-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75" alt="克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。"></div><p align="center"><em>克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。</em></p>
 
 能源和氣候政策已成為兩大能源超級大國競爭的前線，而其他國家則夾在其中。
 
@@ -1994,7 +1960,7 @@ G20峰會：特朗普如何將邁阿密變成全球政治中心
 
 BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0psgp6d.jpg.webp?w=1200&ssl=1&quality=75" alt="音頻加註文字， 中國「鐵飯碗」背後：BBC調查央國企招聘陷阱的幕後操盤人"></div><p align="center"><em>音頻加註文字， 中國「鐵飯碗」背後：BBC調查央國企招聘陷阱的幕後操盤人</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0psgp6d.jpg.webp&q=75" alt="音頻加註文字， 中國「鐵飯碗」背後：BBC調查央國企招聘陷阱的幕後操盤人"></div><p align="center"><em>音頻加註文字， 中國「鐵飯碗」背後：BBC調查央國企招聘陷阱的幕後操盤人</em></p>
 
 2025年5月一個飄著細雨的早晨，24歲的中國畢業生小曬（化名），蹬著一輛鏽跡斑斑的自行車，穿過天津的大街小巷。他一路經過低矮的老社區、便利商店，空氣中飄著早餐店剛出爐的包子的香氣。街道逐漸變寬，他轉入沿著海河延伸的繁華商業區。
 
@@ -2011,8 +1977,6 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 然而，他們走進的是一個灰色地帶：有些中介聲稱可以利用人脈關係，幫求職者進入國有企業（國企），並以此收取費用。事實上，如果中介確向國企支付費用以換取職位，這屬於違法行為。但對家長來說，這類服務看起來就像是花錢託人打通門路。小曬也以為自己找到了一條「捷徑」。在中國競爭激烈的就業市場中，求助人脈、花錢打通門路，是不少求職者和家庭會考慮的途徑。
 
 中國就業市場低迷，求職競爭異常激烈。有些招募中介聲稱可以利用人脈關係，並幫求職者打通就業門路。對家長來說，這看起來就像是花錢託人辦事。小曬也以為自己找到了一條「捷徑」。
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/36f4/live/0c049e40-f2f3-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75" alt="克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。"></div><p align="center"><em>克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。</em></p>
 
 經過一年的調查，BBC發現，小曬的經歷並非個別例子。數千名畢業生在類似的招募過程中蒙受了上億元的損失。
 
@@ -2208,8 +2172,6 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 
 穆迪評級副總裁李秀軍、高級副總裁阿努什卡·沙阿（Anushka Shah）向BBC中文表示，北京在2026年水平之上加大財政擴張的意願較為有限，而化解地方政府債務風險、確保融資平台按時退出並優化完善相關金融支持政策的決心依然不變。隨著通過債務置換化解地方政府債務的工作接近完成，更多資源有望投向投資、民營經濟以及社會保障等重點領域。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/36f4/live/0c049e40-f2f3-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75" alt="克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。"></div><p align="center"><em>克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。</em></p>
-
 人工智能正日益成為一個跨領域政策議題，同時牽動產業競爭力、就業和安全治理三條線。AI在今年通稿中三度出現：「人工智能+」行動、AI對就業的影響，以及AI治理和風險防範處置體系。相比之下，2025年通稿出現過兩次，2024年一次。
 
 通稿還提出「做好超強厄爾尼諾（El Niño；聖嬰現象）應對」和「做好農資保供穩價」，顯示北京對氣候和供給風險的關注正在上升。
@@ -2295,8 +2257,6 @@ Muse是一款人工智能代理，根據官網簡介，用戶可為Muse設定目
 Muse今年9月在美國率先推出，隨後10月底在英國推出，歐盟27國在12月7日開放使用。
 
 台灣和香港在12月10日開放使用。而中國大陸、澳門仍未開放使用。
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/36f4/live/0c049e40-f2f3-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75" alt="克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。"></div><p align="center"><em>克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。</em></p>
 
 香港資訊科技商會榮譽會長方保僑向BBC中文表示，人工智能代理可以理解為「一位能夠代辦事情的數碼助手」，它與一般聊天機械人不同，不只回答問題或提供建議，更能在取得用戶同意後理解目標、拆解步驟、調用不同工具，並代為完成任務。
 
@@ -2400,8 +2360,6 @@ Muse並非首款人工智能代理，去年11月俗稱「龍蝦」的人工智�
 
 這條評論快速吸引使用簡體中文用戶的質詢。有人說，「你不是關心他，你只是被罵怕了」。谷愛凌則直接在評論區回覆這一條稱：「希望你也能進步」。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/36f4/live/0c049e40-f2f3-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75" alt="克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。"></div><p align="center"><em>克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。</em></p>
-
 這條來自谷愛凌本人的回應迅速引發新一輪批評，不少網民認為，她將矛頭指向要求發聲的人，而非施暴者。
 
 在小紅書上，從12月9日晚至發稿，不少博主發佈文字、或影片，逐字分析谷愛凌的回應，認為這不妥。其中不少影片和貼文收穫數萬點贊。
@@ -2459,8 +2417,6 @@ Muse並非首款人工智能代理，去年11月俗稱「龍蝦」的人工智�
 「現在距離二十一大還有大約一年，不清楚上海下一任市委書記是否已經選定。」史宗瀚推測，要麼加快遴選，要麼張國清將一直身兼兩職，直到黨代會召開。
 
 前美國中情局（CIA）中國分析師、中國戰略集團（China Strategies Group）創辦人克里斯托弗·約翰遜（Christopher K. Johnson）也注意到張國清的履歷。他在近期一場Sinocism舉辦的線上活動中指出：「張國清去過很多地方『收拾殘局』：薄熙來事件後不久到了重慶，孫政才落馬時他在那裡；後來去天津，據我所知，是在當地主要領導被撤換之後；遼寧也是如此。他在這方面有很長的經歷，這是原因之一。」
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/36f4/live/0c049e40-f2f3-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75" alt="克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。"></div><p align="center"><em>克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe7c4%2Flive%2Fb5b75f10-f39b-11f1-99b6-a35a62fa4264.jpg.webp&q=75" alt="2025年3月中國兩會期間，張國清和陳吉寧在會場交談。1年9個月後，陳吉寧落馬，張國清赴上海「收拾殘局」。"></div><p align="center"><em>2025年3月中國兩會期間，張國清和陳吉寧在會場交談。1年9個月後，陳吉寧落馬，張國清赴上海「收拾殘局」。</em></p>
 
@@ -2545,8 +2501,6 @@ Muse並非首款人工智能代理，去年11月俗稱「龍蝦」的人工智�
 8月中旬，他到寧夏夜市拜票，有支持者自製以「洋流」為名的應援海報，這後來被轉化成競選主軸，支持者則以「小水滴」自稱。
 
 在激烈的台北選戰中，沈伯洋最終以66萬票、45.69%得票率，敗給蔣萬安的78萬票、53.72%得票率。不過，這已是民進黨自1998年陳水扁競逐連任失利以來，在台北市長選舉中的最佳成績。
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/36f4/live/0c049e40-f2f3-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75" alt="克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。"></div><p align="center"><em>克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pqhx4z.jpg.webp&q=75" alt="音頻加註文字， 觀看：台灣「九合一」選後民情與分析：藍綠陣營如何盤點得失？"></div><p align="center"><em>音頻加註文字， 觀看：台灣「九合一」選後民情與分析：藍綠陣營如何盤點得失？</em></p>
 
@@ -2714,8 +2668,6 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 「非洲年輕人正在全球尋找機會，而中國顯然已成為他們優先考慮的目的地之一。」
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/36f4/live/0c049e40-f2f3-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75" alt="克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。"></div><p align="center"><em>克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。</em></p>
-
 伊奇科維茨補充說：「對於希望與非洲建立長期關係的國家而言，能否在競爭中贏得這一代人的信任，成為他們實現抱負的地方，至關重要。」
 
 作為加強與非洲關係的一環，北京投入大量資源，推動教育交流和職業培訓，並為非洲學生提供獎學金。
@@ -2809,8 +2761,6 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 微短劇是專為手機觀看而製作、篇幅短小、節奏明快的肥皂劇式作品，近年在中國各地迅速走紅。據估計，中國有超過8.5億人觀看這類內容。
 
 中國政府一直支持微短劇產業的發展，視之為一個具有發展潛力的新興文化產業。但隨著這個產業迅速擴張，影響力日益增大，當局也越來越感到不安。
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/36f4/live/0c049e40-f2f3-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75" alt="克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。"></div><p align="center"><em>克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。</em></p>
 
 就在新規公布前幾個小時，中國官方媒體刊登了中國國家主席習近平有關互聯網治理的文章。
 
@@ -2907,8 +2857,6 @@ BBC在熱門短劇應用程式「紅果短劇」上簡單搜尋後發現，本�
 唐斯表示，這些煉油廠的利潤率微薄，採購策略非常靈活，總是在尋找價格最優惠的石油。
 
 路透社報道，2026年初，伊朗石油的售價一度較作為市場基準的布倫特原油每桶低10至11美元。
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/36f4/live/0c049e40-f2f3-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75" alt="克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。"></div><p align="center"><em>克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。</em></p>
 
 然而，這些貿易活動大多沒有反映在中國官方的海關數據中。根據船舶追蹤數據，伊朗石油經常在馬來西亞附近海域由一艘油輪轉運至另一艘油輪，抵達中國時則申報原產地為馬來西亞或印度尼西亞。
 
@@ -3044,8 +2992,6 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 「很多人這輩子從來沒去過餐廳，」一名2017年逃離朝鮮的女性告訴BBC。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/36f4/live/0c049e40-f2f3-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75" alt="克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。"></div><p align="center"><em>克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。</em></p>
-
 「外出吃一餐的費用，幾乎等於全家一個月的米錢。這是一大筆錢，」這名要求匿名的女性說。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2e34%2Flive%2Fdbd17e40-e4b1-11f1-a1dc-9f4190df3aa7.jpg.webp&q=75" alt="餐廳燈光明亮，磚牆環繞，桌上擺放著烤肉架，食客們圍坐在餐桌旁。幾位大人和小孩坐在一起，有些人手裡拿著小小的朝鮮國旗。身著黑白制服的服務生端著餐盤穿梭在餐桌之間。"></div><p align="center"><em>餐廳燈光明亮，磚牆環繞，桌上擺放著烤肉架，食客們圍坐在餐桌旁。幾位大人和小孩坐在一起，有些人手裡拿著小小的朝鮮國旗。身著黑白制服的服務生端著餐盤穿梭在餐桌之間。</em></p>
@@ -3172,8 +3118,6 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 來自利物浦的內容創作者惠特尼·安斯科（Whitney Ainscough）最近在網上發文，表示過去三年一直向家人收取聖誕大餐費用，每名成人25英鎊、每名兒童15英鎊，引發討論。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/36f4/live/0c049e40-f2f3-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75" alt="克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。"></div><p align="center"><em>克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。</em></p>
-
 這名33歲女子表示，收取的費用不僅涵蓋食物開支，還包括準備餐點所使用的電費。
 
 她向BBC表示：「沒有人投訴。我喜歡招待客人。他們都收到了邀請。如果他們願意付錢，那又有甚麼問題？」
@@ -3209,8 +3153,6 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 *2026-12-15 00:51｜克柔伊·海沃德（Chloe Hayward）*
 
 跟隨BBC健康記者克洛伊·海沃德（Chloe Hayward）十週的生活，看她能否設法應對老化過程。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F36f4%2Flive%2F0c049e40-f2f3-11f1-a094-5fdc692f3e33.jpg.webp&q=75" alt="克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。"></div><p align="center"><em>克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。</em></p>
 
 圖像加註文字， 我接受了數次高壓氧治療，在高壓環境下吸入高濃度氧氣。為了接受治療，我必須坐在一個金屬艙內，戴上氧氣面罩。
 
@@ -3394,8 +3336,6 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 吃甚麼也很重要。他說，酒精是一種毒素，會在體內引發發炎反應，而高脂肪、高糖分的加工食品同樣如此。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/36f4/live/0c049e40-f2f3-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75" alt="克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。"></div><p align="center"><em>克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。</em></p>
-
 他說：「兩者疊加後會形成雙重打擊，引發更強烈的發炎反應，可能使腦霧、噁心和腸胃不適等症狀變得更嚴重。」
 
 斯科利表示，外出飲酒前較理想的餐點選擇是全麥意大利麵（意粉）。由於其纖維含量高、消化速度較慢，因此能減緩酒精的吸收。
@@ -3471,8 +3411,6 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 已有強力的證據顯示，重新定義人生事件可以有效地影響結果，就像我在我的作品《期望效應》（The Expectation Effect）一書中也探討過這一點。
 
 不妨參考有關探討人類對壓力態度的研究，「如果你將焦慮重新詮釋為興奮，你的表現會更好，你也會感到比較良好，」密西根大學研究員、即將就任耶魯大學心理學助理教授的米凱拉·羅德里格斯（Micaela Rodriguez）表示。
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/36f4/live/0c049e40-f2f3-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75" alt="克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。"></div><p align="center"><em>克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。</em></p>
 
 重新評估壓力甚至能影響我們的生理：如果我們將焦慮視為一種能量的徵兆，在經歷壓力事件後，心臟將會恢復得更快。
 
@@ -3569,8 +3507,6 @@ BBC運用可公開獲取的技術，成功繞過了旨在防止 AI 散佈有害�
 英國政府向BBC表示，英國針對爆裂物設有嚴格法規，並期望所有網路平台採取強力措施，防止其係統遭濫用以進行非法活動。
 
 英國首相貝安德（Andy Burnham）上週警告 ，AI 正處於一個可能造成「重大危害」的「臨界點」。他表示，當英國明年接任二十國集團（G20）輪值主席國時，將推動各國領袖針對新的安全防護措施達成共識。
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/36f4/live/0c049e40-f2f3-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75" alt="克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。"></div><p align="center"><em>克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。</em></p>
 
 首相指出，英國就業與退休金部（Department for Work and Pensions） 近期遭受的網路攻擊 ，極可能是利用 AI 工具所發動。因此，他希望能針對全球性的 AI 指導原則展開「新一輪的對話」。
 

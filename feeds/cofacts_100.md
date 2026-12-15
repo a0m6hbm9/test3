@@ -1,3 +1,19 @@
+### https://www.facebook.com/share/v/1JdpotS3qy/
+
+*2026-12-15 10:28｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/v/1JdpotS3qy/
+
+
+---
+### https://www.facebook.com/share/v/1Gc2WBd9D3/
+
+*2026-12-15 10:13｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/v/1Gc2WBd9D3/
+
+
+---
 ### 5:17
 
 *2026-12-15 09:23｜Cofacts 真的假的（社群查核資料）*
@@ -1841,21 +1857,3 @@ iMessage
 我好不你全顔黃早⊗
 
 123
-
-
----
-### https://youtube.com/shorts/dBJ0T3Q0u0o?si=IQHUZADHnfha1Eyf
-
-*2026-12-14 07:42｜Cofacts 真的假的（社群查核資料）*
-
-https://youtube.com/shorts/dBJ0T3Q0u0o?si=IQHUZADHnfha1Eyf
-
-
----
-### OMG. 是真的還是AI？
-
-*2026-12-14 07:29｜Cofacts 真的假的（社群查核資料）*
-
-OMG. 是真的還是AI？
-
-https://youtube.com/shorts/TwUYbneuN1k?si=yLJDz6OBWG5RJSRQ

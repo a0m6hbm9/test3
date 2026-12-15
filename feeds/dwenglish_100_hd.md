@@ -1,3 +1,13 @@
+### Colombia cuts diplomatic ties with Cuba and Nicaragua
+
+*2026-12-15 10:16*
+
+President Abelardo de la Espriella had promised to sever ties with Cuba and Nicaragua during his presidential campaign. The Cuban government accused Bogota of "clear subordination" to US President Donald Trump
+
+標籤：News
+
+
+---
 ### Saxony-Anhalt's AfD government moves to defund public broadcaster
 
 *2026-12-15 09:34*
@@ -12,7 +22,7 @@ Germany's far-right Alternative for Germany (AfD) in Saxony-Anhalt has begun its
 
 *2026-12-15 09:32*
 
-Russia and Ukraine are preparing for their biggest prisoner swap since Moscow's full-scale invasion. Meanwhile, Donald Trump has singled out Friedrich Merz's unusually direct rebuke of Russia at the G20.
+Russia and Ukraine are preparing for their biggest prisoner swap since the full-scale invasion in 2022. Elsewhere, Donald Trump has singled out Friedrich Merz's unusually direct rebuke of Russia at the G20.
 
 標籤：News
 
@@ -28,11 +38,11 @@ Walt Disney died 65 years later. An urban legend claims he was cryogenically pre
 
 
 ---
-### Saxony-Anhalt: AfD government to set out governing agenda
+### Saxony-Anhalt: AfD government sets out governing agenda
 
 *2026-12-15 09:11*
 
-Ulrich Siegmund, the first state premier from the far-right AfD, will present his government's agenda in Saxony-Anhalt. DW is following events in Magdeburg as they unfold.
+Ulrich Siegmund, the first state premier from the far-right AfD, has presented his government's agenda in Saxony-Anhalt. DW is following events in Magdeburg as they unfold.
 
 標籤：News
 
@@ -183,16 +193,6 @@ The attack was the second since the vaccination campaign kicked off. Misinformat
 *2026-12-14 12:25*
 
 From Islamist insurgencies to mass kidnappings, Nigeria faces several security crises at once, and has seen over 15,000 deaths from conflict this last year.
-
-標籤：News
-
-
----
-### Dozens feared trapped after deadly coal mine explosion in India
-
-*2026-12-14 10:06*
-
-A preliminary probe suggests the explosion was due to a methane gas buildup during coal extraction. A 1958 explosion at the same mine left at least 175 people killed.
 
 標籤：News
 

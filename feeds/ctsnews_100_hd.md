@@ -1,3 +1,265 @@
+### 高市G20強硬發言　重申不容武力改變現狀 - 國際
+
+*2026-12-15 18:40｜華視新聞網*
+
+高市G20強硬發言 重申不容武力改變現狀
+
+G20領袖峰會在美國佛羅里達州登場，對台灣來說，除了美國總統川普，另一個焦點就是日本首相高市早苗。她這次在會前短暫與中國國家主席習近平握手，不過隨後在致詞時，表示不容許任何人用武力單方面改變現狀，還批評非市場政策造成產能過剩，被認為是當著習近平的面，以不點名的方式批評中國。
+
+日本首相高市早苗，和中國國家主席習近平，在G20峰會再次面對面。雖然兩人之間隔著英國首相柏南，但高市仍主動找習近平談話，現場轉播畫面顯示，習近平對高市伸出手。
+
+日本首相官邸隨後發布照片，證實高市和習近平再次握手，日本政府說明，高市除了問候習近平，也針對中國甘肅地震災情表示慰問，不過這一切都是先禮後兵。日本首相高市早苗說：「無論在世界何處，企圖以武力或脅迫手段，單方面改變現狀，是絕不能容許的。」
+
+輪到高市發言時，她提到歐洲大西洋，以及印太地區的安全，越來越密不可分，並強硬表態不容許武力改變現狀。儘管沒有點名任何國家，但高市同時朝左手邊看了一眼，說話的對象是誰，似乎不言可喻。
+
+日本首相高市早苗說：「非市場政策及做法，導致的產能過剩，正在加劇全球失衡。」隨後高市又針對非市場政策、限制關鍵礦產等行為批評一番，同樣沒有點名，不過習近平聆聽高市發言時，不是往後靠著椅背，就是面無表情，彷彿也心知肚明，這番話是講給誰聽。
+
+自從高市的「台灣有事」答詢後，日中關係持續緊繃，日本的安全立場也更加強硬，特別是日前在北海道部署「25式高速滑空彈」，同時觸動中俄兩國的敏感神經。
+
+中國外交部發言人毛寧 (2026.12.11)說：「日本在有關地區部署遠程進攻型武器，明顯超出了專守防衛的範疇，是以防衛為名行軍事擴張之實。」
+
+日本政府預計在18日拍板，修訂「安保三文件」，共同社報導，新版三文件草案將中國定調為「前所未有的最大戰略性挑戰」。
+
+不過有知情人士透露，草案並未納入引進核潛艦，還有緊急情況下允許運入核武的方針，另外還明文記載堅持「日中聯合聲明」等4文件的原則與共識，被解讀為在軍事上維持備戰，但在外交方面試圖降溫。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112302.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611203103594.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611203103562.jpg&q=75"></div>
+
+標籤：強硬、發言、高市、G20、峰會
+
+
+---
+### 台中「網紅休旅車」隨意違停.闖紅燈　警開29罰單 - 生活
+
+*2026-12-15 18:40｜華視新聞網*
+
+台中「網紅休旅車」隨意違停.闖紅燈 警開29罰單
+
+台中街頭近期有一輛休旅車，車頭綁著顯眼的紅花，行經豐原、北屯和西屯等地區，到處違停引發討論，民眾封他為「豐原NPC」，13日晚間，有人直擊這輛休旅車，在好幾個路口闖紅燈，警方統計，今年10月到12月15日，已經對他開出29件違規罰單，罰金超過4萬元，甚至可能被吊扣駕照。
+
+路口已經亮起紅燈，前方這輛休旅車直接無視，打了右轉燈就轉彎。換了一個路口，號誌一樣是紅燈，這輛休旅車又闖紅燈，左轉過路口。
+
+事情就發生在13日晚上，台中北屯區這處路口，民眾目擊誇張違規景象，直呼駕駛各式各樣的違規通通來，還有人前一天，在環中路遇到同輛休旅車，說他紅燈沒停方向燈也沒打。
+
+這輛休旅車被民眾封為「豐原NPC」，顯眼的標誌就是車頭前綁著紅花，他不只在這闖紅燈還被民眾發現，在台中市豐原、北屯、西屯等地區違規停車，甚至直接開上醫院違停在急診室前面。
+
+民眾說：「很危險，我會很討厭，然後閃他遠一點，應該是奇葩中的奇葩吧，大部分的人一罰就怕了。」警方調查，豐原NPC的車主是66歲陳姓男子，在台中市各地到處違規，警方統計從10月至15日，已經對他開出26件違停2件超速，以及1件汽車發生故障不能行使未依規移車，總共29件違規。
+
+台中市警局交通警察大隊執法組警務員江柏漢說：「1年內記違規點數每達12點者，吊扣駕照2個月，2年內經吊扣駕照2次，再經記違規點數者，則吊銷駕照。」
+
+29件違規最高罰鍰超過4萬元，但因為現行法規，警方現階段只能依法舉發，即使違規記點達到吊扣駕照門檻，還要等公路主管機規辦理，這段期間這輛休旅車還是能在外面趴趴走，讓民眾擔心影響交通安全。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fimages%2F93%2Fc9%2F0a%2Fee%2F93c90aeeb4318dc75c70b2bd7d0a7c31.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202610%2F202610043086025.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202609%2F202609263083258.jpg&q=75"></div>
+
+標籤：休旅車、台中、豐原、NPC、網紅
+
+
+---
+### 數十隻百萬元陸龜下落不明　中間商遭控捲款上億 - 社會
+
+*2026-12-15 18:35｜華視新聞網*
+
+數十隻百萬元陸龜下落不明 中間商遭控捲款上億
+
+高雄一名陸龜中間商，遭買家、賣家以及投資方控訴，向買家拿了錢，收賣家幾十隻百萬元陸龜、還涉嫌欺騙投資人資金，結果錢拿了，陸龜也收了卻捲款潛逃，受害者約60人，初估受騙金額達上億，這名中間商月初離世，他的妻子也是店家掛名負責人目前聯繫不上，買賣投資三方組成自救會，已經聲請假扣押並提告詐欺。
+
+拿尺丈量陸龜，足足有84公分，平日悉心照顧，因為一隻價值近百萬元，不過現在卻有民眾控訴這些百萬陸龜下落不明。
+
+陸龜投資人說：「欠錢還錢，還我公道。」高舉白布條，來到這間陸龜店抗議，這些人有的是投資方，有的是陸龜賣家，他們控訴陸龜店業者，身為中間商涉嫌捲款潛逃，讓他們龜、財兩空！
+
+陸龜投資者林小姐說：「他(陸龜業者)跟我們說買家確實喜歡這些大龜，那大龜確實價值不菲，收取了我們上千萬，龜也沒有了，資金也沒有了，不知道去向，玩騙全台灣陸龜玩家，已經上億。」
+
+投資者林小姐說陸龜店業者李先生，向投資方表示，買方有意收購大量陸龜，收取上千萬資金，但實際收了錢，卻沒有下訂。
+
+還曾向有意購買的買家收錢，也向賣家要烏龜，但錢、龜都收了沒有出貨，錢也沒有轉到賣家戶頭，受害者約60人，遭騙金額達上億元。
+
+陸龜投資者林小姐說：「他有拍影片給我們看，那他就跟我們講說這邊，有這麼大的烏龜，買家也同意了，那買家也有付一點，現金給他了，農場他卻說他完全沒有去下訂，貿易商確實也有一大批烏龜30隻。」
+
+陸龜玩家林先生說：「陸龜被他帶走20多隻，市價兩千多萬，沒有拿到半毛，我也很希望知道我的烏龜在哪，他就是來我這邊拖一些動物走，拖走之後，告訴我另外有人更高價跟我買，拖走之後人間蒸發、求助無門，他說錢還在等買方下來，等等等，等到他離開了，我們朋友相處3、4年很要好，很信任他，不知道他有不為人知這一面。」
+
+買家賣家和投資方求償無門，因為李先生在月初已經離世，而她的妻子也是掛名負責人一度在訊息承諾會給錢，但現在卻人去樓空。
+
+投資人VS.陸龜店負責人說：「(你的電話已轉接到語音)。」透過店家門縫還隱約看的到裡面好幾隻陸龜，究竟錢去哪裡，現在買、賣投資三方已經聲請假扣押並且提告詐欺要來釐清。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612063109100.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112302.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112299.jpg&q=75"></div>
+
+標籤：高雄、詐欺、陸龜、潛逃、捲款
+
+
+---
+### 精舍再爆囚虐！女信徒失明.跛腳　王薀等7人遭起訴 - 社會
+
+*2026-12-15 18:25｜華視新聞網*
+
+精舍再爆囚虐！女信徒失明.跛腳 王薀等7人遭起訴
+
+台北市精舍命案，再牽出另一起拘禁凌虐案！曾在蔡女命案出庭作證的蔣姓女信徒，自己也控訴遭長期拘禁、毆打，導致左眼失明、行走困難。兩案包括王薀等多名被告重疊，台北地方法院今(15)日開庭，梁姓女護法仍然否認犯行，主張是「專修非拘禁」、是「供養非強盜」，一切都出於蔣女自願。
+
+記者VS.作家王薀說：「(要不要跟受害者道歉)。」戴著口罩走下囚車，精舍領袖王薀，涉及蔡姓女信徒死亡案，一審遭判12年。
+
+記者VS.作家王薀說：「(已經和解了嗎，花多少錢)。」屋內擺放多件佛像法器，王薀行事低調，被信徒尊稱為上師，但隨著精舍命案曝光，團體內的管控方式也一一曝光。
+
+王薀三大女護法，先前因涉及蔡姓女信徒命案，一審遭重判，如今與王薀，再涉蔣姓女信徒拘禁凌虐案。華視新聞記者李思琪說：「蔡女命案事發當下，蔣姓女信徒就住在精舍後方小房間，還曾聽到急救的聲音，更為此出庭作證，但她自己其實就是受害者，長期遭到虐待，不敢求救，最後是在王薀遭到羈押後，才脫離控制。」
+
+起訴書指出，蔣女2004年加入團體，後來因王薀不滿住處漏水發霉，怪罪她沒妥善維護，2022年6月起遭長期拘禁，24小時有人輪班看管，連睡覺如廁都受到限制。
+
+還因為體型纖瘦遭強迫大量進食，簽下千萬本票，逃跑失敗遭多人圍毆，骨折後長達半年只能爬行，左眼也因延誤治療最後失明。
+
+記者VS.女護法梁碧茵說：「(王薀有指使住持打人嗎)。」15日北院開庭，傳喚多名涉案被告，護法之一的梁碧茵堅持無罪答辯，法官問蔣女打電話給家人，為何要有人配合。
+
+梁女表示是宗教內部習慣，自己之前就是這樣，遭法官抨擊妳不是她，律師則表示專修供養，都是宗教內部規範，且出於蔣女自願，傷勢與團體沒有因果關係。
+
+記者VS.幹子昀說：「(是王薀指使住持打人的嗎)。」是王薀指使住持打人的嗎，究竟有無涉及拘禁凌虐，兩起案件多名被告重疊，甚至前案的證人，竟是後案的被害者。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112115.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612023107830.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612123111234.jpg&q=75"></div>
+
+標籤：精舍、台北市、失明、信徒、囚虐
+
+
+---
+### 川普G20盛讚關稅成效　習近平當面反批保護主義 - 國際
+
+*2026-12-15 18:20｜華視新聞網*
+
+G20峰會首日，美國總統川普和中國國家主席習近平，針對關稅與全球貿易問題正面交鋒。川普當著習近平的面，盛讚關稅政策帶動台積電赴美投資，習近平則反批保護主義無法創造新產業和就業機會。儘管雙方經貿立場存在明顯分歧，川普仍在峰會上給予習近平高度禮遇。隨著今年第四度川習會即將登場，美中經貿談判能否取得突破、美國對台政策是否受到影響，都是外界關注焦點。
+
+各國政要科技巨頭齊聚一堂，美國總統川普在海湖莊園，設宴款待各國領袖，而從峰會大合照到圓桌會議，習近平始終是川普身旁焦點。
+
+CNN記者Kaitlan Collins說：「而川普就站在習近平身旁，他們倆人基本上整晚幾乎形影不離。」G20開幕全體會議剛剛結束，川普也不忘拍了拍習近平的手臂，不過看似熱絡的外交互動背後，雙方的經貿立場卻存在明顯分歧。
+
+美國總統川普說：「我們才剛為一座大型工廠動土，我相信那是全球最大的工廠，就是位於亞利桑那州的台積電，我親自到訪並參與剪綵，我還和魏(哲家)博士一起舉行開幕典禮，他是個了不起的人物。」
+
+談到了台積電設廠，鏡頭中的習近平眨了眨眼，表情明顯有些不太自然。川普把台積電赴美投資，歸功於自己的關稅政策，但緊接著發言的習近平，卻對這套經貿思維提出反駁。
+
+中國國家主席習近平說：「保護主義保護不出新產業新就業，也保護不出競爭力，貿易暢通對全球經濟肌體健康至關重要。」
+
+美中現行貿易休戰協議，將在明年1月10日到期，雙方的關稅爭端，還有中國的稀土出口管制措施，都將是川習會的談判焦點。
+
+但即使經貿立場上持續交鋒，川普依舊對習近平展現高度禮遇，不只安排習近平坐在自己右手邊，甚至打破G20峰會的外交慣例，親自邀請習近平率先接續發言。
+
+前美國駐聯合國大使Nicholas Burns說：「中國一直在密切關注，我們美國如何對待盟友，他們看著我們如何拋棄烏克蘭，任由該國遭到俄羅斯轟炸，而中國肯定也在密切關注，甚至是最為關注的一點，就是美國沒有延續過去50年來，透過對台軍售，強化台灣自身嚇阻能力的政策，川普總統也經常以貶低的口吻談論台灣，因此中國認為眼下正是削弱美國地位的機會，而這也正是他們試圖做的事情。」
+
+美國價值140億美元的對台軍售案，自今年5月擱置至今，川普日前雖然承諾將做出決定，卻始終沒有給出明確時間表，從經貿利益到區域安全，兩人鏡頭前的熱絡互動，究竟會在談判桌上換來什麼成果，牽動著全球局勢。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F20261215-3103695.jpg&q=75" alt="川普G20盛讚關稅成效 習近平當面反批保護主義"></div><p align="center"><em>川普G20盛讚關稅成效 習近平當面反批保護主義</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112143.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111729.jpg&q=75"></div>
+
+標籤：關稅、習近平、G20、川普、峰會
+
+
+---
+### 驚！　人行道接貨無防護　肉鬆老店：會改善設備 - 生活
+
+*2026-12-15 18:10｜華視新聞網*
+
+驚！ 人行道接貨無防護 肉鬆老店：會改善設備
+
+這間老字號肉鬆店，開業超過一甲子，吸引不少外國觀光客。店家每週二到週五，早上會將原物料吊掛升上頂樓加工，再把成品送下來，為了安全起見，也會控制重量。但整個過程就在人行道上，沒有防護區隔，難免讓用路人擔心。對此店家承諾，會盡速解決這設備問題。
+
+一片片吐司上放上起司番茄，大把肉鬆畫龍點睛，看似簡單的早餐，這肉鬆可是一點不簡單，炒得金黃酥脆色澤飽滿。
+
+這家肉鬆店是迪化街老字號，開業60年，吸引不少觀光客，但在人來人往的商圈，這段貨物上下吊送的日常，卻藏著公安隱憂。
+
+記者吳秀秀說：「這家肉鬆店就位在大稻埕商圈的一處轉角，周遭人車都特別多，平時店家都會利用頂樓的升降設備來運送貨物，但如果不小心掉下來砸到人，後果恐怕不堪設想。」
+
+肉鬆店整棟建築四層樓高，升降機設置頂樓，操作時會凸出建物約一公尺，店家每週二到五，早上9點多會將10公斤原物料，升往頂樓進行加工，之後再將加工好的產品，大約也是10公斤內，運往樓下店面，只是接.運貨都在人行道。
+
+肉鬆店負責人說：「目前我們在搬運的一些方式，跟一些這個垂吊的作業，我們就是會盡速去解決這一塊相關設備，和安全的一些考量的部分，然後取得更安全的一些作業模式。」
+
+下貨的地點就在人行道，沒有防護也沒有區隔人群，難免讓人有些擔心，店家則承諾會進行改善，不影響行人安全。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fimages%2F15%2F7e%2Fea%2Faf%2F157eeaaf20eb31e15d56b9465497c051.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610053086447.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612123111380.jpg&q=75"></div>
+
+標籤：台北市、肉鬆、老店、爭議、危險
+
+
+---
+### 18歲兒無預警遭解雇父心疼　早上9點店外站崗蒐證 - 生活
+
+*2026-12-15 18:05｜華視新聞網*
+
+18歲兒無預警遭解雇父心疼 早上9點店外站崗蒐證
+
+台北市一名林先生控訴，兒子到台北市一間知名肉鬆店上班，擔心設備跟防護問題，不願從事貨品吊掛工作，希望能找其他方式替代。沒想到12月10日，突然被要求做到中午就好，讓他相當錯愕。林爸爸還特別跑到店外站崗蒐證。對此台北市勞檢處表示，雇主如果有違反勞基法跟職安法，將會移交勞動局裁處。
+
+將一箱又一箱貨物，裝進防護網運到頂樓，灰衣男見機器開始運作，轉身走進店內。過沒多久機器再次運轉，但這次貨物是從頂樓被運到1樓，下面還有路人會經過，林爸爸實在很難放心，因為這是兒子被要求的工作之一。
+
+投訴人林先生說：「也沒有安全的整個裝置設備，疑慮滿大的，我兒子回來就跟我講說，爸爸我不敢，但是師傅滿兇的，當天中午大概有跟師傅爭執了一下，師傅卻跑到樓下跟店長講，讓這個小朋友做到中午就好。」
+
+18歲的兒子，今年11月初，來到台北市這間知名肉鬆店上班，認為設備老舊不安全，不願執行貨品吊掛工作，林先生還為此到場勘查，但沒想到12月10日中午，兒子就突然被解雇，林爸爸連著兩天到場蒐證，希望能替兒子討回公道。
+
+林爸爸連著幾天，早上九點多就開始站崗，還刻意站在對街拍攝，怎麼運上去怎麼送下來，每個細節盡可能拍得清楚。
+
+投訴人林先生說：「他想學一技之長，其實他對很多事物都是滿憧憬的，那天，真的我兒子(被解雇)真的很突兀，他是哭著，好在是我去載他要吃飯，是師傅不願意讓他繼續做。」
+
+律師李育昇說：「本件員工拒絕協助吊掛作業，是否違反勞動契約，還要看當初應徵時，雙方所約定的工作內容是否包含吊掛作業，以及雇主是否提供必要的安全防護，即便員工確實違反勞動契約，也必須要情節重大，雇主才可以直接解僱。」
+
+對此台北市勞檢處回覆，已經收到案件陳情，將會派員前往檢查，雇主如果有違反勞激發職安法，將會移交勞動局裁處。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112299.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112292.jpg&q=75"></div>
+
+標籤：台北市、控訴、解雇、勞基法、肉鬆店
+
+
+---
+### 妻才交待夫「下班買家用品」　母子3人命喪火窟 - 社會
+
+*2026-12-15 18:05｜華視新聞網*
+
+妻才交待夫「下班買家用品」 母子3人命喪火窟
+
+一場火警奪走三條人命，一家四口天人永隔！昨(14)日晚上八點多，桃園新屋一處透天厝發生火警。警消獲報到場灌救並進入搜救，找到受困在屋內的母子三人，緊急送醫，但仍宣告不治。死者丈夫說，下班前才傳訊息給妻子，太太請他順道買家用品，沒想到電話後來無人接聽。返家得知妻兒受困，他一度想衝進火場，但被攔下來。警消研判，疑似是一樓鐵捲門的電線短路走火，但詳細原因還要調查。
+
+男子雙腳踉蹌站都站不穩，走路還需要旁人攙扶，因為一場惡火帶走了他的妻子，和兩個年幼的兒子，明明下班回家前，才和老婆傳訊息，還要他買家用品回來，沒想到短短幾個小時後，一家人竟天人永隔。
+
+死者丈夫說：「沒有任何的異常，我那時候跟她說我下班了，我要回家了，結果我後面連續打了六七通電話就都沒有接。」
+
+死者姐姐說：「(老公)打電話給她說要不要吃東西要買回去，落差不到五分鐘就火災了。」事發在桃園新屋埔頂路一處透天厝，14日晚間八點多突然冒出火舌。
+
+警消邊滅火邊搜救先在一二樓樓梯間，發現七歲的古姓男童但他全身受到，超過百分之五十的燒燙傷傷勢嚴重，再往二樓走後方的房間又找到，二十九歲的媽媽和三歲的小兒子，他們被濃煙嗆暈送醫不治。
+
+死者丈夫說：「火勢太大，然後他(大兒子)來不及，他被抱出來的狀況姿勢是整個完全是呈現僵硬，(老婆)趕快要先衝進去房間裡面保護老二，手機是直接丟在門邊，他們懷疑可能是鐵捲門那邊融掉了，然後導致說跳電還是走火。」
+
+回想事發經過一度哽咽，當時媽媽獨自在家照顧兩名幼童，從事物流業的爸爸才剛下班回家，就看到消防車正在搶救，眼看妻兒受困火場，他一度想衝進屋內救人，但被警消及時攔下。
+
+鄰居VS.記者說：「就是沒有聲音，(只聞到味道沒有人叫救命)，對。」鄰居說：「昨天丟垃圾之前，每次看到我都叫我阿公阿公。」
+
+鄰居回憶起孩子語氣滿是不捨，根據了解這家人一兩年前為了孩子的教育，才舉家從雲林搬到桃園新屋與岳母同住，火警發生當下，岳母因外出工作幸運逃過一劫，沒想到女兒與外孫卻命喪火窟，留給丈夫與家人承受無法團聚的椎心之痛。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112292.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112284.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612153112295.jpg&q=75"></div>
+
+標籤：死亡、意外、火警、桃園、新屋
+
+
+---
 ### 「春仔花」不只妝點新娘　巧手匠轉戰成神明造型師 - 藝文
 
 *2026-12-15 18:00｜華視新聞網*
@@ -18,19 +280,11 @@
 
 學生說：「有些材料的話可以和家人一起學，比較傳統希望它能傳承下去。」憑著這股堅持與巧思，將傳統春仔花加入創新，更透過校園傳承，讓這門指尖上的老工藝，繼續綻放新生命。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/AzRc0jcF01M/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112284.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/j98fWIDPGiM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112283.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/_BH664FXE6o/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/-2nG1GwDBMU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112284.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112283.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612153112274.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612153112274.jpg&q=75"></div>
 
 標籤：彰化、傳承、手藝、傳統工藝、花
 
@@ -60,93 +314,13 @@
 
 秦慧珠認為檢察官已掌握一定證據，為了避免影響選舉才在選後啟動，但檢方也強調案情仍在釐清當中，汪志冰25日是否能順利出席就職典禮，引發關注。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/AzRc0jcF01M/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112299.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/j98fWIDPGiM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112292.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/_BH664FXE6o/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/-2nG1GwDBMU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112284.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112283.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612153112274.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112284.jpg&q=75"></div>
 
 標籤：台北市、國民黨、議員、汪志冰、涉嫌
-
-
----
-### 傳韓國產「魚雷發射管」走私台　調查有無用於「海鯤號」 - 國際
-
-*2026-12-15 17:45｜華視新聞網*
-
-傳韓國產「魚雷發射管」走私台 調查有無用於「海鯤號」
-
-南韓媒體昨(14)日報導，南韓警方正調查一名前海軍中校，涉嫌在2022到2023年間，將國產的魚雷發射管及陸上測試設備，走私到台灣，並追查是否用於「海鯤號」潛艦上。行政院長「卓榮泰」則表示，軍方對於潛艦跟其他相關船舶軍艦的製造，都是委由台船或民間的船公司來製造，因此現在沒有進一步的評論。
-
-水中發射魚雷，精準命終目標，南韓不只自主開發魚雷，「魚雷發射管」也是必不可少的設備，然而南韓媒體最近爆出，國產「魚雷發射管」不僅疑似走私到台灣，還可能跟「海鯤號」有關。
-
-南韓記者說：「慶南警察廳立案調查，海軍中校出身的國防企業代表A，和一名前海軍軍官共兩名人員。」根據《南韓經濟》14日獨家報導，曾是海軍中校的A男，2005年成立一家國防產業公司，是大宇造船潛艦業務的一線合作伙伴。
-
-警方獲得這間公司生產，長達8公尺的魚雷發射管成品照片，不過卻找不到設備的下落，警方已經掌握魚雷發射管和儲存架，在2022年輸往台灣，陸上測試設備則在2023年運往台灣，警方還在調查這些設備，有沒有用在「海鯤號」上。
-
-行政院長卓榮泰說：「我們秉持『國艦國造』的原則，軍方對於潛艦跟其他相關船舶軍艦的製造，都委由台船或民間的船公司來製造，這個過程都是依照機密機敏的(方式)進行，所以我們到現在沒有進一步的評論。」
-
-而這位前海軍中校，先前也因向台灣洩漏潛艦技術，接受調查審判。南韓記者說：「A男與台灣觀光造船公司，簽訂了價值1.1億美元(約36億台幣)的，潛艦設備供貨合約在2019年。」
-
-南韓檢方調查發現，這位前海軍中校拿到合約後，2019到2020年間，在沒有獲得防衛事業廳的許可下，3次向台灣出口，622份包含戰略技術的文件，今年8月在二審中被判處2年有期徒刑。
-
-南韓記者說：「當時法庭考慮改刑理由之一，就是實體設備並未出口。」警方持續深入追查，這起案件也讓，南韓國防合作企業的技術和設備管理，成為關注焦點。
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/AzRc0jcF01M/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/j98fWIDPGiM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/_BH664FXE6o/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/-2nG1GwDBMU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112284.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112283.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612153112274.jpg"></div>
-
-標籤：台灣、韓國、走私、魚雷、發射管
-
-
----
-### 台積電員工免教召？　國防部：國防工業優先緩召 - 生活
-
-*2026-12-15 17:40｜華視新聞網*
-
-台積電員工免教召？ 國防部：國防工業優先緩召
-
-國防部宣布，明年起教召將全面改制，未來不僅依照專長選員，還會固定在同一個單位施訓4年。不過，不少民眾好奇，台積電員工是否享有免教召待遇？國防部說明，戰時須投入軍需工業及國防科技支援的人員，將優先安排緩召或儘後召集，這是基於國家整體動員準備方案的考量。
-
-護國神山台積電，產線24小時不停運轉，但隨著國防部宣布，116年起教召制度將全面改制，不少民眾也好奇，為何台積電工程師，相對較少收到教召令？
-
-國防部全動署副署長吳來益說：「戰時會在軍需工業裡面被動員到的人，或者是跟國防有關的這些人員，我們會優先把他排在緩召或僅次或延後召集的部分。」
-
-根據現行規定，包括軍需工業國防科技水電動力，以及戰時重要生產事業等，都可能符合緩召或儘後召集條件，像是研發飛彈雷達的中科院工研院，製造軍機無人機的漢翔雷虎，以及台船等國防產業這些關鍵人才，都可能依法提出緩召申請。
-
-而即將上路的教召新制，除了調整選員方式，也將依照後備軍人的專長進行編組，透過固定單位連續訓練，強化部隊默契與作戰能力。
-
-國防部全動署副署長吳來益說：「例如說到了269旅，這4年，你就會在同一個單位來進行施訓，連續4年，讓他在一個熟悉的單位培養他作戰的默契，可以連續完成訓練，將有效地縮短他戰力恢復的時間。」
-
-國防部也強調教召並非隨機抽籤，包括階級軍職專長，退伍年限及召訓紀錄，也會優先選用剛退伍的弟兄，另外累計召訓滿4次後，就會解除編管隔年再由新退伍人員遞補，透過明確的緩召機制，以及專長導向的固定編組，在兼顧關鍵產業人力需求的同時，也要強化後備部隊戰力，提升整體防衛韌性。
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/AzRc0jcF01M/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/j98fWIDPGiM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/_BH664FXE6o/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/-2nG1GwDBMU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-標籤：國防部、台積電、改制、教召
 
 
 ---
@@ -170,15 +344,7 @@
 
 高雄市警鳳山分局偵查隊副隊長李沐浤說：「從案發至查獲，不到兩小時，詳細犯案動機，仍待進一步釐清。」而動手砍人的男子因為無法正常對話，還留在警局偵訊，全案將朝殺人未遂移送偵辦。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/AzRc0jcF01M/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/j98fWIDPGiM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/_BH664FXE6o/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/-2nG1GwDBMU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/69/53/eb/cf/6953ebcf4cde28b632d69192152c0b9e.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fimages%2F69%2F53%2Feb%2Fcf%2F6953ebcf4cde28b632d69192152c0b9e.webp&q=75"></div>
 
 標籤：砍人、騎士、隨機、利器
 
@@ -216,23 +382,15 @@
 
 東北季風逐漸減弱 溫度回升 迎風面仍須留意局部大雨
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/AzRc0jcF01M/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/j98fWIDPGiM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/_BH664FXE6o/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/-2nG1GwDBMU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112144.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112144.jpg&q=75"></div>
 
 管委交接糾紛！ 住戶控椅放櫃台遭索70萬清潔費
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112147.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112147.jpg&q=75"></div>
 
 北市府拍畢業照！ 蔣萬安預告新任期小內閣重組
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112143.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112143.jpg&q=75"></div>
 
 G20風會川普大讚台積電 邀習近平率先發言
 
@@ -256,19 +414,11 @@ G20風會川普大讚台積電 邀習近平率先發言
 
 至於曾發文吐露太累了想退休的，民政局長陳永德確定卸任，將轉任國民黨北市黨部主委，民政局長陳永德VS.記者說：「對，可能會接任市黨部主委，(市長沒有慰留您)，沒有沒有，我自己選擇的。」至於北市小內閣是否納入民眾黨人士，蔣萬安重申人才不分黨派沒把話說死，也為北市府藍白合布局留下伏筆。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/AzRc0jcF01M/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612053108747.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/j98fWIDPGiM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112148.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/_BH664FXE6o/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/-2nG1GwDBMU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612053108747.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112148.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112144.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112144.jpg&q=75"></div>
 
 標籤：內閣、總辭、首長、蔣萬安、重組
 
@@ -290,17 +440,9 @@ G20風會川普大讚台積電 邀習近平率先發言
 
 原本想減輕育兒負擔，卻發生異常加熱情況，引發產品安全疑慮，對此當事業者回應，接獲產品異常情形後，已經立即啟動調查，同時安排回收異常機台，進行檢驗、測試及原因分析，依據調查結果採取必要的改善，及處置措施，保障消費者的安全與權益。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/AzRc0jcF01M/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112144.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/j98fWIDPGiM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/_BH664FXE6o/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/-2nG1GwDBMU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112144.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112143.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112143.jpg&q=75"></div>
 
 標籤：安全、用品、異常、母嬰
 
@@ -324,19 +466,11 @@ G20風會川普大讚台積電 邀習近平率先發言
 
 除了養象龜，飼主家中還養了許多鸚鵡，相當喜愛小動物，如今愛龜失蹤飼主已經報警求助，而他的鄰居也幫忙在社群平台PO文，希望號召網友揪出偷龜賊。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/AzRc0jcF01M/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112144.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/j98fWIDPGiM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112147.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/_BH664FXE6o/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/-2nG1GwDBMU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112144.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112147.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112143.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112143.jpg&q=75"></div>
 
 標籤：烏龜、報案、曬太陽、抱走
 
@@ -362,19 +496,11 @@ G20風會川普大讚台積電 邀習近平率先發言
 
 至於收取70萬高額清潔費，被指控的第19屆主委澄清，這項規約並無通過審議，是管委會另一名委員個人作為，都發局也表示，召開區權會須由合法召集人召集，若對方無正當理由拒絕召開，依公寓大廈管理條例最高可罰1萬5千元，至於管委會改選交接爭議仍有待司法釐清。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/AzRc0jcF01M/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612053108866.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/j98fWIDPGiM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611123100397.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/_BH664FXE6o/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/-2nG1GwDBMU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612053108866.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611123100397.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112147.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112147.jpg&q=75"></div>
 
 標籤：清潔費、管委會、交接、糾紛
 
@@ -402,17 +528,9 @@ G20峰會，14日在美國佛羅里達州盛大登場！身為東道主的美國
 
 結束白天的會議行程，川普夫婦晚間轉往海湖莊園，川普預計還會在當地時間15日晚間，另外設宴款待習近平，白天才在會議桌上交鋒的兩人，能否在餐桌上化解貿易分歧，也成了全球關注焦點。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/AzRc0jcF01M/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111729.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/j98fWIDPGiM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/_BH664FXE6o/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/-2nG1GwDBMU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612143111729.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612143111688.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111688.jpg&q=75"></div>
 
 標籤：台積電、習近平、G20、川普
 
@@ -436,19 +554,11 @@ G20峰會，14日在美國佛羅里達州盛大登場！身為東道主的美國
 
 何欣純這趟苗栗行，先到後龍山邊媽祖宮參拜，隨後還要前往通霄白沙屯拱天宮，向兩位媽祖表達感謝，距離25日入住市府剩下10天，何欣純除了感謝媽祖庇佑，更祈求市政推動順利。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/AzRc0jcF01M/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111646.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/j98fWIDPGiM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612063108986.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/_BH664FXE6o/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/-2nG1GwDBMU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612133111646.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612063108986.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612053108696.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612053108696.jpg&q=75"></div>
 
 標籤：媽祖、何欣純、參香、贊境
 
@@ -460,11 +570,11 @@ G20峰會，14日在美國佛羅里達州盛大登場！身為東道主的美國
 
 錄最後一次垃圾車廣播 陳其邁感性告白向市民道謝
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/8e/85/5b/0b/8e855b0bb7d2f57556c953e5d5c43f57.webp" alt="圖片翻攝自 陳其邁 臉書"></div><p align="center"><em>圖片翻攝自 陳其邁 臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F8e%2F85%2F5b%2F0b%2F8e855b0bb7d2f57556c953e5d5c43f57.webp&q=75" alt="圖片翻攝自 陳其邁 臉書"></div><p align="center"><em>圖片翻攝自 陳其邁 臉書</em></p>
 
 高雄市長陳其邁將於12月25日卸任，今（15）日他在社群平台上分享剛錄完最後一次垃圾車廣播，影片曝光後讓不少網友紛紛表示，「會永遠記得這六年有你的高雄」、「聽第一句就掉眼淚」、「看到哭是正常的嗎」、「謝謝邁邁市長」等。 圖片翻攝自 陳其邁 臉書
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/59/f4/7b/47/59f47b473ee28883bf351de5750cbcf0.webp" alt="圖片翻攝自 陳其邁 臉書"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F59%2Ff4%2F7b%2F47%2F59f47b473ee28883bf351de5750cbcf0.webp&q=75" alt="圖片翻攝自 陳其邁 臉書"></div>
 
 陳其邁表示，垃圾車走過大街小巷，熟悉的音樂響起，也常常伴隨著他的碎念。六年來，謝謝每一位市民的支持與配合，讓高雄一步一步向前。
 
@@ -472,19 +582,11 @@ G20峰會，14日在美國佛羅里達州盛大登場！身為東道主的美國
 
 影片曝光後不少網友紛紛留言，「會永遠記得這六年有你的高雄」、「聽第一句就掉眼淚」、「看到哭是正常的嗎」、「謝謝邁邁市長」、「中午而已耶 就要逼人流淚」、「為什麼加了好多洋蔥」、「影片有洋蔥」、「留友邊吃午飯邊哭」等。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/AzRc0jcF01M/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112148.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/j98fWIDPGiM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112144.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/_BH664FXE6o/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/-2nG1GwDBMU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112148.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112144.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112143.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112143.jpg&q=75"></div>
 
 標籤：高雄、陳其邁、市長、垃圾車
 
@@ -496,7 +598,7 @@ G20峰會，14日在美國佛羅里達州盛大登場！身為東道主的美國
 
 父子鬧翻？ 英國YTR「突發聲切割老父」：個人言行無關本人及團隊
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/82/02/a1/42/8202a142b0664d21454f53ea7c56e638.webp" alt="圖／翻攝大豐大哥大臉書"></div><p align="center"><em>圖／翻攝大豐大哥大臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F82%2F02%2Fa1%2F42%2F8202a142b0664d21454f53ea7c56e638.webp&q=75" alt="圖／翻攝大豐大哥大臉書"></div><p align="center"><em>圖／翻攝大豐大哥大臉書</em></p>
 
 YouTuber「大豐大哥大」李大豐來自英國，目前居住在高雄，時常拍片分享台灣生活及文化，之前也曾合體70歲父親拍片，怎料，他昨天(14日)突然透過律師發布聲明切割父親，強調父親個人的言行均無關他和頻道團隊，喊話廠商如有合作邀約，一律透過官方聯絡信箱，引發網友熱議。
 
@@ -506,19 +608,11 @@ YouTuber「大豐大哥大」李大豐來自英國，目前居住在高雄，時
 
 聲明強調，如果有關頻道或李大豐本人的商業合作或活動邀約，請一律透過官方聯絡信箱與團隊聯繫，最後也祝福父親一切順利，感謝外界的關心與理解。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/AzRc0jcF01M/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fcf%2F4d%2Fb2%2F6e%2Fcf4db26eedac51192a1030a2b23f2ab0.webp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/j98fWIDPGiM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F41%2F3c%2F89%2F7f%2F413c897fd0ccee862878b49c6d569ca1.webp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/_BH664FXE6o/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/-2nG1GwDBMU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/cf/4d/b2/6e/cf4db26eedac51192a1030a2b23f2ab0.webp"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/41/3c/89/7f/413c897fd0ccee862878b49c6d569ca1.webp"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/6f/4b/ae/aa/6f4baeaaf20a06d63805323973cb2332.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fimages%2F6f%2F4b%2Fae%2Faa%2F6f4baeaaf20a06d63805323973cb2332.webp&q=75"></div>
 
 標籤：聲明、英國、網紅、YouTuber、李大豐
 
@@ -546,51 +640,11 @@ YouTuber「大豐大哥大」李大豐來自英國，目前居住在高雄，時
 
 近期挺鄭、拱盧兩派人馬隔空交火，從黨主席路線到未來大選布局，歧見始終難解。這場鄭盧會能否化解黨內分歧，穩住基層不安，也成為藍營接下來的觀察焦點。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/AzRc0jcF01M/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612093110036.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/j98fWIDPGiM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/_BH664FXE6o/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/-2nG1GwDBMU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612093110036.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612083109971.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612083109971.jpg&q=75"></div>
 
 標籤：國民黨、盧秀燕、鄭麗文、會面、檢討
-
-
----
-### 蔡依林演唱會開搶爆災情　主辦公布重新釋票時間 - 娛樂
-
-*2026-12-14 17:01｜華視新聞網*
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/ac/86/e8/78/ac86e878d093b4c737c5eb19c2761ff6.webp" alt="蔡依林演唱會開搶爆災情 主辦公布重新釋票時間"></div><p align="center"><em>蔡依林演唱會開搶爆災情 主辦公布重新釋票時間</em></p>
-
-天后Jolin蔡依林日前宣布明年農曆年前，將在台北大巨蛋嗨唱六場，演唱會門票於今（14）日在 Ticket Plus 遠大售票系統全面開賣，而門票一開賣就傳出不少異常災情。對此，遠大售票也在社群平台上發文表示，部分訂單未順利完成付款，付款期限延長至今日18:00。而主辦單位也公布重新釋票時間。
-
-遠大售票系統表示，JOLIN 蔡依林 PLEASURE 世界巡迴演唱會 TAIPEI 2027今日售票時，有部分訂單未順利完成付款。已用簡訊及 Email 個別通知受影響的消費者。付款期限延長至今日 12/14（一）18:00。
-
-遠大售票系統指出，請登入遠大售票「會員專區＞我的訂單」，重新刷卡完成付款。逾時未付款，訂單將自動取消。實際付款結果，請以訂單頁面顯示為主。遠大售票同時也提醒，他們不會以電話或私訊要求提供信用卡資料，請小心詐騙。不過該則貼文曝光後隨即湧入不少網友留言，質疑搶票當下已經刷卡成功，但後續出現被刷退、票被取消、付款失敗等情形。
-
-而主辦單位稍早也在社群平台發文，今日全面啟售門票現已售罄。售票系統將整理未完成結帳及退票票券，於12月18日(五） 19:00 重新釋票。
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/AzRc0jcF01M/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/j98fWIDPGiM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/_BH664FXE6o/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/-2nG1GwDBMU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611203103340.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/84/a4/64/9a/84a4649a2a519814ce58cf030f197623.webp"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/1c/2b/e8/38/1c2be8389fe332f7551458028e5dbd05.webp"></div>
-
-標籤：蔡依林、演唱會、搶票
 
 
 ---
@@ -600,7 +654,7 @@ YouTuber「大豐大哥大」李大豐來自英國，目前居住在高雄，時
 
 高雄街頭驚傳隨機砍人！騎士停紅燈突遭「斧頭+鐮刀」狂砍 警火速逮凶嫌
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/69/53/eb/cf/6953ebcf4cde28b632d69192152c0b9e.webp" alt="(圖/翻攝自 @mm542306 Threads)"></div><p align="center"><em>(圖/翻攝自 @mm542306 Threads)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fimages%2F69%2F53%2Feb%2Fcf%2F6953ebcf4cde28b632d69192152c0b9e.webp&q=75" alt="(圖/翻攝自 @mm542306 Threads)"></div><p align="center"><em>(圖/翻攝自 @mm542306 Threads)</em></p>
 
 高雄鳳山昨(14)日晚間10時許發生街頭隨機砍人案！一名45歲張姓男子騎車於鳳山區中山西路與中泰街口停等紅燈時，突然遭陌生男子持斧頭、鐮刀從後方狂砍後騎車逃逸，造成張男臉部、手臂多處受傷，當場血流如注，所幸送醫沒有生命危險。警方案發後不到2小時在楠梓區逮到47歲張姓凶嫌，依殺人未遂罪偵辦中。
 
@@ -612,19 +666,35 @@ YouTuber「大豐大哥大」李大豐來自英國，目前居住在高雄，時
 
 警方表示，張嫌過去曾有酒駕前科，被逮後不肯供出殺人動機，且語無倫次，詳細犯案動機仍待進一步調查釐清，全案朝向殺人未遂罪嫌偵辦。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/AzRc0jcF01M/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143112041.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/j98fWIDPGiM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/_BH664FXE6o/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/-2nG1GwDBMU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612143112041.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/e4/76/59/07/e47659079bb5776c82b906b2b17a9e7a.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fe4%2F76%2F59%2F07%2Fe47659079bb5776c82b906b2b17a9e7a.webp&q=75"></div>
 
 標籤：高雄、斧頭、砍人、隨機
+
+
+---
+### 蔡依林演唱會開搶爆災情　主辦公布重新釋票時間 - 娛樂
+
+*2026-12-14 17:01｜華視新聞網*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fac%2F86%2Fe8%2F78%2Fac86e878d093b4c737c5eb19c2761ff6.webp&q=75" alt="蔡依林演唱會開搶爆災情 主辦公布重新釋票時間"></div><p align="center"><em>蔡依林演唱會開搶爆災情 主辦公布重新釋票時間</em></p>
+
+天后Jolin蔡依林日前宣布明年農曆年前，將在台北大巨蛋嗨唱六場，演唱會門票於今（14）日在 Ticket Plus 遠大售票系統全面開賣，而門票一開賣就傳出不少異常災情。對此，遠大售票也在社群平台上發文表示，部分訂單未順利完成付款，付款期限延長至今日18:00。而主辦單位也公布重新釋票時間。
+
+遠大售票系統表示，JOLIN 蔡依林 PLEASURE 世界巡迴演唱會 TAIPEI 2027今日售票時，有部分訂單未順利完成付款。已用簡訊及 Email 個別通知受影響的消費者。付款期限延長至今日 12/14（一）18:00。
+
+遠大售票系統指出，請登入遠大售票「會員專區＞我的訂單」，重新刷卡完成付款。逾時未付款，訂單將自動取消。實際付款結果，請以訂單頁面顯示為主。遠大售票同時也提醒，他們不會以電話或私訊要求提供信用卡資料，請小心詐騙。不過該則貼文曝光後隨即湧入不少網友留言，質疑搶票當下已經刷卡成功，但後續出現被刷退、票被取消、付款失敗等情形。
+
+而主辦單位稍早也在社群平台發文，今日全面啟售門票現已售罄。售票系統將整理未完成結帳及退票票券，於12月18日(五） 19:00 重新釋票。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611203103340.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F84%2Fa4%2F64%2F9a%2F84a4649a2a519814ce58cf030f197623.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F1c%2F2b%2Fe8%2F38%2F1c2be8389fe332f7551458028e5dbd05.webp&q=75"></div>
+
+標籤：蔡依林、演唱會、搶票
 
 
 ---
@@ -634,7 +704,7 @@ YouTuber「大豐大哥大」李大豐來自英國，目前居住在高雄，時
 
 台中12/15起「停水46小時」！ 停水時間、影響範圍一次看
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fimages%2F1d%2Fcd%2F7d%2Fbc%2F1dcd7dbc5c39ad201fdf8b1e87164643.webp&q=75" alt="(圖/台中市政府)"></div><p align="center"><em>(圖/台中市政府)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F1d%2Fcd%2F7d%2Fbc%2F1dcd7dbc5c39ad201fdf8b1e87164643.webp&q=75" alt="(圖/台中市政府)"></div><p align="center"><em>(圖/台中市政府)</em></p>
 
 台灣自來水公司辦理「115年台中市第三供水區備援管線改接五合一工程」聯合停水工程，預計自12月15日（週二）0時至16日（週三） 22時停水，共計46小時。停水區域包含台中市北屯區、北區、東區、中區、南區、大里區、太平區、烏日區以及大肚區等9區，停水戶數29萬8,771戶，呼籲市民儘早儲水備用。
 
@@ -656,19 +726,11 @@ YouTuber「大豐大哥大」李大豐來自英國，目前居住在高雄，時
 
 (九)烏日區： 榮泉里、湖日里、九德里、五光里、前竹里、仁德里、光明里、烏日里(部分)、三和里(部分)、東園里(部分)。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/AzRc0jcF01M/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/j98fWIDPGiM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/_BH664FXE6o/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/-2nG1GwDBMU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F1c%2F83%2F13%2F7e%2F1c83137e6a5421eb2a206b4bfe679ebc.webp&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F56%2F63%2Fa8%2F38%2F5663a83842659eeee66363990407ac58.webp&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112302.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612143111829.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112299.jpg&q=75"></div>
 
 標籤：自來水、台中、停水、儲水
 
@@ -692,21 +754,173 @@ YouTuber「大豐大哥大」李大豐來自英國，目前居住在高雄，時
 
 案發當時從事物流業的爸爸，才剛下班回家就看到消防車，停在家門口救火沒想到，一場火警一次奪走太太，跟兩個兒子的寶貴生命，警消初步研判是電線走火，但詳細的起火原因，還要等火調科進一步確認。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/AzRc0jcF01M/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/j98fWIDPGiM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/_BH664FXE6o/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/-2nG1GwDBMU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112114.jpg"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610043086106.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610043086106.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/da/63/49/31/da634931c20a88ba1b1ba8a5cc5a366c.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fda%2F63%2F49%2F31%2Fda634931c20a88ba1b1ba8a5cc5a366c.webp&q=75"></div>
 
 標籤：火警、鐵門、電線、惡火
+
+
+---
+### 未來一週天氣變化大！週末「強冷空氣」報到　氣象署曝最冷時段 - 氣象
+
+*2026-12-15 11:25｜華視新聞網*
+
+未來一週天氣變化大！週末「強冷空氣」報到 氣象署曝最冷時段
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Ff1%2Ffe%2F58%2F8f%2Ff1fe588f24078fc0c37f5c68e317296f.webp&q=75" alt="(圖/氣象署)"></div><p align="center"><em>(圖/氣象署)</em></p>
+
+今(15)日持續受東北季風影響，基隆北海岸、大台北地區、東半部及恆春半島有局部短暫雨，桃園亦有零星降雨機率。中央氣象署提醒，明(16)日東北季風稍減弱後，週四(17日)又再度增強並且水氣增多。到了週六(19日)晚間起鋒面通過及冷空氣南下，強度可能達到大陸冷氣團，要做好保暖工作。
+
+氣象署指出，今受到東北季風影響，北部、東北部及東部天氣偏涼，其他地區早晚亦涼；台灣東北部及大台北地區有局部短暫雨，桃園、東部、東南部地區及恆春半島、馬祖有零星短暫雨，其他地區及澎湖、金門為多雲到晴。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fb5%2F65%2F13%2F7f%2Fb565137f7336c7ed59344f95bb382582.webp&q=75" alt="(圖/氣象署)"></div>
+
+明日東北季風稍減弱，白天氣溫稍回升，各地早晚仍涼；水氣減少，僅東半部地區、恆春半島及大台北山區有局部短暫雨，其他地區為多雲到晴。
+
+而週四東北季風稍增強及水氣增多，各地和外島降雨明顯增加，北部、東半部地區及恆春半島有局部短暫陣雨，其中在基隆北海岸、宜蘭地區有局部較大雨勢發生機會，中南部山區亦有零星短暫陣雨，其他地區為多雲。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fimages%2F68%2Fa3%2Fed%2Ff7%2F68a3edf77f96e43851b97691faa7c71f.webp&q=75" alt="(圖/氣象署)"></div>
+
+較明顯的天氣轉變會在週六開始，白天北方有鋒面接近，北部、東部、東南部地區及恆春半島有局部短暫陣雨。週六晚間起到週日(20日)鋒面逐漸通過台灣上空，以及冷空氣南下，強度可能來到大陸冷氣團，各地氣溫明顯下降，並有局部短暫陣雨。
+
+氣象署提醒，週日晚間到下週一(21日)清晨，會是這波冷空氣最強的時間點，中部以北及宜蘭低溫預估12至15度，南部及花東16至19度，澎湖17度，金門13度，馬祖11度。
+
+另外，若溫度和水氣條件配合，週四及週日3500公尺以上高山有零星固態降水機率。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F30%2Fa3%2F9e%2F6c%2F30a39e6cfc10c7129ec5c8421f3e277f.webp&q=75" alt="(圖/氣象署)"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F8d%2Fb9%2F95%2F6d%2F8db9956dbe53fd6e0cc546504aab5575.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fc3%2F40%2Faa%2Fd6%2Fc340aad670160ca6347c4836278e21fd.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612153112075.jpg&q=75"></div>
+
+標籤：天氣、冷氣團、降雨、降溫、氣象
+
+
+---
+### 傳韓國產「魚雷發射管」走私台　調查有無用於「海鯤號」 - 國際
+
+*2026-12-15 17:45｜華視新聞網*
+
+傳韓國產「魚雷發射管」走私台 調查有無用於「海鯤號」
+
+南韓媒體昨(14)日報導，南韓警方正調查一名前海軍中校，涉嫌在2022到2023年間，將國產的魚雷發射管及陸上測試設備，走私到台灣，並追查是否用於「海鯤號」潛艦上。行政院長「卓榮泰」則表示，軍方對於潛艦跟其他相關船舶軍艦的製造，都是委由台船或民間的船公司來製造，因此現在沒有進一步的評論。
+
+水中發射魚雷，精準命終目標，南韓不只自主開發魚雷，「魚雷發射管」也是必不可少的設備，然而南韓媒體最近爆出，國產「魚雷發射管」不僅疑似走私到台灣，還可能跟「海鯤號」有關。
+
+南韓記者說：「慶南警察廳立案調查，海軍中校出身的國防企業代表A，和一名前海軍軍官共兩名人員。」根據《南韓經濟》14日獨家報導，曾是海軍中校的A男，2005年成立一家國防產業公司，是大宇造船潛艦業務的一線合作伙伴。
+
+警方獲得這間公司生產，長達8公尺的魚雷發射管成品照片，不過卻找不到設備的下落，警方已經掌握魚雷發射管和儲存架，在2022年輸往台灣，陸上測試設備則在2023年運往台灣，警方還在調查這些設備，有沒有用在「海鯤號」上。
+
+行政院長卓榮泰說：「我們秉持『國艦國造』的原則，軍方對於潛艦跟其他相關船舶軍艦的製造，都委由台船或民間的船公司來製造，這個過程都是依照機密機敏的(方式)進行，所以我們到現在沒有進一步的評論。」
+
+而這位前海軍中校，先前也因向台灣洩漏潛艦技術，接受調查審判。南韓記者說：「A男與台灣觀光造船公司，簽訂了價值1.1億美元(約36億台幣)的，潛艦設備供貨合約在2019年。」
+
+南韓檢方調查發現，這位前海軍中校拿到合約後，2019到2020年間，在沒有獲得防衛事業廳的許可下，3次向台灣出口，622份包含戰略技術的文件，今年8月在二審中被判處2年有期徒刑。
+
+南韓記者說：「當時法庭考慮改刑理由之一，就是實體設備並未出口。」警方持續深入追查，這起案件也讓，南韓國防合作企業的技術和設備管理，成為關注焦點。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112284.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112283.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612153112274.jpg&q=75"></div>
+
+標籤：台灣、韓國、走私、魚雷、發射管
+
+
+---
+### 台積電員工免教召？　國防部：國防工業優先緩召 - 生活
+
+*2026-12-15 17:40｜華視新聞網*
+
+台積電員工免教召？ 國防部：國防工業優先緩召
+
+國防部宣布，明年起教召將全面改制，未來不僅依照專長選員，還會固定在同一個單位施訓4年。不過，不少民眾好奇，台積電員工是否享有免教召待遇？國防部說明，戰時須投入軍需工業及國防科技支援的人員，將優先安排緩召或儘後召集，這是基於國家整體動員準備方案的考量。
+
+護國神山台積電，產線24小時不停運轉，但隨著國防部宣布，116年起教召制度將全面改制，不少民眾也好奇，為何台積電工程師，相對較少收到教召令？
+
+國防部全動署副署長吳來益說：「戰時會在軍需工業裡面被動員到的人，或者是跟國防有關的這些人員，我們會優先把他排在緩召或僅次或延後召集的部分。」
+
+根據現行規定，包括軍需工業國防科技水電動力，以及戰時重要生產事業等，都可能符合緩召或儘後召集條件，像是研發飛彈雷達的中科院工研院，製造軍機無人機的漢翔雷虎，以及台船等國防產業這些關鍵人才，都可能依法提出緩召申請。
+
+而即將上路的教召新制，除了調整選員方式，也將依照後備軍人的專長進行編組，透過固定單位連續訓練，強化部隊默契與作戰能力。
+
+國防部全動署副署長吳來益說：「例如說到了269旅，這4年，你就會在同一個單位來進行施訓，連續4年，讓他在一個熟悉的單位培養他作戰的默契，可以連續完成訓練，將有效地縮短他戰力恢復的時間。」
+
+國防部也強調教召並非隨機抽籤，包括階級軍職專長，退伍年限及召訓紀錄，也會優先選用剛退伍的弟兄，另外累計召訓滿4次後，就會解除編管隔年再由新退伍人員遞補，透過明確的緩召機制，以及專長導向的固定編組，在兼顧關鍵產業人力需求的同時，也要強化後備部隊戰力，提升整體防衛韌性。
+
+標籤：國防部、台積電、改制、教召
+
+
+---
+### 耗資3342萬！　「全國首座」廢棄漁網處理場落成 - 綜合
+
+*2026-12-15 13:45｜華視新聞網*
+
+耗資3342萬！ 「全國首座」廢棄漁網處理場落成
+
+廢棄漁網該如何處裡，一直是難以解決的重要環保議題。宜蘭縣蘇澳鎮的南方澳漁港，在中央與宜蘭縣政府合作之下，耗資3342萬元，設置全國第一座廢棄漁網具整備曝曬處理場，能有效將漁網進行分類回收，再透過分類清洗曝曬與撕碎等標準化作業，把漁業垃圾轉變為可合法清除處理，或可再生利用的材料，讓海洋廢棄物轉化為循環經濟的新資源。
+
+工作人員說：「正常是要把它拉開啦，一個小時差不多500公斤。」工作人員合力抓住一大把廢棄漁網，用刀子割開先做簡單地初步處理，因為接下來，要將重責大任交給它。
+
+將廢棄漁網送上，高效能網具破碎機，漁網瞬間變成細微碎屑，再進行分類，蘇澳漁會總幹事陳春生，蘇澳漁會總幹事陳春生說：「可燃的有一些可以作為燃燒棒，燃燒棒就可以去到包括我們的水泥工廠，不可利用的部分，我們要怎樣處理完畢，然後拿到垃圾焚化爐去焚燒完成。」
+
+這裡是全台第一座，位在南方澳的廢棄漁網具整備曝曬處理場，是中央與縣府聯手耗資3342萬元，除了有專屬的整備曝曬場，還引進要價692萬元的高效能網具破碎機，讓原本體積龐大，難以搬運的廢棄網具與繩索，即時被裁切破碎，大幅縮小體積，釋放碼頭周邊空間，使漁事作業保持順暢安全，也大幅降低後端清運與處理成本。
+
+透過標準化作業，一條龍式將廢棄漁網進行分類清洗曝曬撕碎，轉化漁業垃圾，海保署長陸曉筠說：「它可以再利用欸，它可以變成是衣服，剛才理事長也提到，變成衣服，變成袋子，變成各式各樣的東西。」南方澳是國內3大漁港之一，過去廢棄漁網多採掩埋處理，不僅耗費空間，也將廢棄物與海洋汙染風險留給子孫，現在希望透過處理場，達到資源回收再生的循環經濟新模式，翻轉廢棄漁網百年不爛的環保難題。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611233104405.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610173090787.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610143089826.jpg&q=75"></div>
+
+標籤：漁網、廢棄、首座、處理場
+
+
+---
+### 臺灣農產週12月11日登場 在美國加州推廣臺灣漁產 - 產業
+
+*2026-12-15 15:26｜華視新聞網*
+
+臺灣農產週12月11日登場 在美國加州推廣臺灣漁產
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F0e%2Faa%2Fc7%2F5c%2F0eaac75c965437e6fe0b789bef0b959a.webp&q=75" alt="臺灣農產週透過門市展售在美國加州五店推廣臺灣漁產"></div><p align="center"><em>臺灣農產週透過門市展售在美國加州五店推廣臺灣漁產</em></p>
+
+【加州訊】在臺灣農業部補助下，財團法人台灣優良農產品發展協會攜手iTaiwan Foods，將於2026年12月11日至18日在美國加州五家門市舉辦「臺灣農產週」（Taste Taiwan: Farm Produce Week）。協會透過門市展售、中英文商品資訊及週末免費試吃，讓當地消費者認識來自臺灣的特色漁產，也能把喜歡的海味帶回家料理。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fimages%2F40%2F5d%2Fed%2F1c%2F405ded1c8dbd173ba3e9ea7fcc20264c.webp&q=75" alt="本次活動主打虱目魚肚、金目鱸魚及小卷"></div><p align="center"><em>本次活動主打虱目魚肚、金目鱸魚及小卷</em></p>
+
+本次活動主打虱目魚肚、金目鱸魚及小卷，活動期間指定海味商品享75折優惠。12月12日及13日週末，各門市將提供薑絲虱目魚肚湯、藥膳鱸魚湯及海味小卷米粉三道料理供民眾免費試吃。想在家做出同樣臺灣家鄉滋味的民眾，也可在門市索取料理卡。
+
+各門市將提供薑絲虱目魚肚湯、藥膳鱸魚湯及海味小卷米粉三道料理供民眾免費試吃
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fa5%2Fb0%2Fbb%2F97%2Fa5b0bb9740288bfd3f5e21cd1184e670.webp&q=75" alt="各門市將提供薑絲虱目魚肚湯、藥膳鱸魚湯及海味小卷米粉三道料理供民眾免費試吃"></div>
+
+台灣優良農產品發展協會希望藉由與美國在地零售通路合作，讓臺灣漁產走進更多美國家庭。活動期間的銷售情形與試吃回饋，也將作為協會了解當地消費者偏好、規劃後續推廣品項及拓展通路合作的參考。
+
+台灣優良農產品發展協會希望藉由與美國在地零售通路合作，讓臺灣漁產走進更多美國家庭
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F32%2F17%2Fe1%2Fa2%2F3217e1a245f2c3f5501aa1b91d3cb007.webp&q=75" alt="台灣優良農產品發展協會希望藉由與美國在地零售通路合作，讓臺灣漁產走進更多美國家庭"></div>
+
+* 展售日期｜2026年12月11日（五）至12月18日（五）
+
+* 免費試吃｜12月12日（六）、12月13日（日）
+
+* 南加州門市｜Rowland Heights、Temple City、Chino Hills
+
+* 北加州門市｜San Jose、Cupertino
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202609%2F202609203081361.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F49%2Fb6%2Fce%2Fca%2F49b6cecab6b413cec4537bd0b786d990.webp&q=75"></div>
+
+標籤：農產
 
 
 ---
@@ -728,175 +942,11 @@ YouTuber「大豐大哥大」李大豐來自英國，目前居住在高雄，時
 
 賽事主播VS.球評說：「這一棒，王聖穰打在左半邊，也沒打好，找到羅烈的手套，形成這場比賽的最後一個出局。」高一新秀，U12、U15國手王聖穰，沒能為平鎮創造奇蹟，終場由穀保以4比1拿下勝利。收下隊史第5座高中鋁聯冠軍，也是穀保家商校名的最後1冠。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/AzRc0jcF01M/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612153112266.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/j98fWIDPGiM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/_BH664FXE6o/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/-2nG1GwDBMU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612153112266.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612143111818.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612143111818.jpg&q=75"></div>
 
 標籤：棒球、高中、冠軍、平鎮高中、穀保家商
-
-
----
-### 法院勒令受理海外同性婚　日本尼崎市提抗告 - 國際
-
-*2026-12-15 16:11｜華視新聞網*
-
-法院勒令受理海外同性婚 日本尼崎市提抗告
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/6f/52/41/b7/6f5241b7d9b6947809b77c3c74afabbd.webp" alt="神戸地方裁判所 尼崎支部 尼崎簡易裁判所 / 圖片翻攝自 GoogleMaps"></div><p align="center"><em>神戸地方裁判所 尼崎支部 尼崎簡易裁判所 / 圖片翻攝自 GoogleMaps</em></p>
-
-日本法院於12月1日裁定，認同一對同性伴侶在海外婚姻關係在日本也具有法律效力，成為日本司法上首度認定案例。而對於這項裁定，日本兵庫縣尼崎市政府於今（15）日向大阪高等法院提出即時抗告。
-
-一名日本籍女子與法國籍女性伴侶於2018年時在法國結婚，2023年兩人依日本《戶籍法》規定，向日本籍伴侶的本籍所在地兵庫縣尼崎市，提交法國結婚證書等相關文件提出結婚登記，但尼崎市拒絕受理兩人的申請。
-
-兩人隨後向法院聲請審判，神戶家庭法院尼崎分部於1日作出裁定，認為民眾接受同性婚姻的意識日益普及、日本《憲法》第24條「應解釋為容許同性婚姻」，且認為「在國外合法成立的婚姻，在日本國內也應具有法律效力」，最終認定兩人的婚姻關具有法律效力，並命令尼崎市受理兩人的結婚證書。
-
-對此，尼崎市政府今日表示，已向大阪高等法院提出即時抗告。尼崎市長松本真在X平台上發文指出，「針對本案，市政府收到各界意見，當中有贊成也有反對的聲音。本案涉及超越地方自治本旨的《憲法》解釋，以及法律（《民法》、《戶籍法》等）的解釋問題。無論如何，我認為交由上級法院及國家充分討論，是非常重要的。」
-
-松本真指出，日前家庭法院的裁定結果，將對全國統一辦理的戶籍業務造成重大影響。關於這項裁定，市政府已立即向國家報告，並在進行協商後決定提出即時抗告，稍早也已向法院提交即時抗告狀。
-
-松本真表示， 尼崎市尊重性別多元性，致力打造讓每個人都能忠於自我、安心生活的城市，這項立場始終沒有改變。今後，市政府也將持續透過宣誓制度、為性少數族群提供交流與活動空間等措施，貼近當事人的想法，推動打造讓所有人都能安心生活的城市。
-
-松本真提到，由於本案目前仍在審理中，對於聲請人以及法院裁定內容等與本案相關的事項，將不再進一步發表評論。
-
-「全国の事務に影響」…尼崎市が“不服申し立て” 海外で結婚した同性婚カップルの婚姻関係は「国内でも有効」との裁判所の判断に対し(MBSニュース) #Yahooニュース https://t.co/NlsVWyON2L 同性婚に係る神戸家裁・尼崎支部の審判に対し、本市が大阪高裁に即時抗告した記事が出ています。 本件について、私から以下のコメントを公表しています。 本件、賛成・反対様々なご意見を市役所にいただいています。 地方自治の本旨を越える憲法解釈及び法（民法、戸籍法等）解釈の問題であり、いずれにしましても、上級の裁判所及び国において、しっかりと議論されることが大切と考えています。 「過日、申立人らからの同性婚に係る市町村長処分不服申立事件については、神戸家庭裁判所尼崎支部から12/1付けで申立人らの申立てを一部認める判断が示され、広く報道されたことはご承知のとおりでございます。 本日は、本事件への対応についてご報告をするものです。 はじめに婚姻届を含む戸籍事務については、（地方自治法において第１号）法定受託事務に位置づけられており、国が本来果たすべき役割であって、その適正な処理を確保する必要があるものとされております。そのため、３年前、今回の同性による婚姻の届出があった段階から国（法務局）に適宜報告や照会を行い、その助言や指示に基づき、適切に対応してきたものと認識しているところでございます。 先般の家裁の審判結果については、全国統一で行う戸籍事務に多大な影響を与えるものと考えております。同審判結果については、直ちに国に報告し、協議を行う中で、即時抗告することとし、先ほど裁判所に即時抗告状を提出いたしました。 なお、係属中の事件であり、申立人の方々や審判の内容に対するコメント等本事件に関するこれ以上のコメントは差し控えさせていただきます。 なお、尼崎市では令和２年（２０２０年）から性的マイノリティのお二人が、互いに人生のパートナーとして日常生活において協力し合うというお気持ちを市が受け止め、宣誓書受領証を交付することで、生きづらさの解消や理解の促進を図ることを目的とし、パートナーシップ宣誓制度を導入しております。（令和８年１２月９日現在７４件） さらに、令和７年６月からは、婚姻の届け出は可能であるものの、様々な事情により婚姻の届出をしない、あるいはできない方々、さらにパートナーシップを形成しようとするお二人と、その子や親等を含め、互いに家族として尊重し、協力し合うというお気持ちを市が受け止めるパートナーシップ・ファミリーシップ宣誓制度に拡充しております。 本市が性の多様性を尊重し、誰もが自分らしく暮らせるまちを目指す姿勢に変わりはありません。宣誓制度や性的マイノリティの居場所事業など、今後も当事者の皆様の思いに寄り添い、安心して暮らせるまちづくりを進めてまいります。」
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/AzRc0jcF01M/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/j98fWIDPGiM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/_BH664FXE6o/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/-2nG1GwDBMU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/74/f9/79/86/74f97986369aa90790d827e2615dbdbc.webp"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612153112244.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112217.jpg"></div>
-
-標籤：結婚、日本、同性
-
-
----
-### 「馬德」林宸佑改70萬交保　須配戴電子腳鐶 - 社會
-
-*2026-12-15 16:35｜華視新聞網*
-
-「馬德」林宸佑改70萬交保 須配戴電子腳鐶
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/74/f9/79/86/74f97986369aa90790d827e2615dbdbc.webp" alt="(圖/資料照片)"></div><p align="center"><em>(圖/資料照片)</em></p>
-
-前電視台主播兼記者「馬德」林宸佑涉共諜案，被控收受中國資金製播節目操作輿論，還協助行賄台灣現、退役軍人換取軍事機密，遭檢方依《反滲透法》等罪嫌起訴，求刑12年。林宸佑被羈押11月後，本月3日獲裁定50萬交保，檢方14日抗告成功，今(15)日重開羈押庭，稍早結果出爐，法院裁定交保金額提高至70萬元，並增加定期向派出所報到、配戴電子腳鐶。
-
-林宸佑因涉共諜案，今年1月17日遭羈押，橋頭地方法院12月3日裁定50萬元交保，並限制住居、出境、出海；禁止接觸或騷擾本案相關證人及司法人員；禁止對外揭露、評論或發布任何與本案相關之案情。
-
-橋檢不服提起抗告，橋頭地院今上午重開羈押庭。橋頭地方法院指出，經再次訊問被告林宸佑後，認為被告有勾串、滅證及逃亡之虞；但考量林宸佑累計羈押時間將近11個月，已接近羈押期限，因此審酌檢辯雙方意見及全案情節後，裁定交保金額從50萬提高至70萬，並新增定期到派出所報到、配戴電子腳鐶之處分。
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/AzRc0jcF01M/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/j98fWIDPGiM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/_BH664FXE6o/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/-2nG1GwDBMU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/02/07/78/06/02077806babcfa9cf867c62e98dc7514.webp"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112092.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612113111110.jpg"></div>
-
-標籤：交保、共諜、電子腳鐶、林宸佑、馬德
-
-
----
-### 耗資3342萬！　「全國首座」廢棄漁網處理場落成 - 綜合
-
-*2026-12-15 13:45｜華視新聞網*
-
-耗資3342萬！ 「全國首座」廢棄漁網處理場落成
-
-廢棄漁網該如何處裡，一直是難以解決的重要環保議題。宜蘭縣蘇澳鎮的南方澳漁港，在中央與宜蘭縣政府合作之下，耗資3342萬元，設置全國第一座廢棄漁網具整備曝曬處理場，能有效將漁網進行分類回收，再透過分類清洗曝曬與撕碎等標準化作業，把漁業垃圾轉變為可合法清除處理，或可再生利用的材料，讓海洋廢棄物轉化為循環經濟的新資源。
-
-工作人員說：「正常是要把它拉開啦，一個小時差不多500公斤。」工作人員合力抓住一大把廢棄漁網，用刀子割開先做簡單地初步處理，因為接下來，要將重責大任交給它。
-
-將廢棄漁網送上，高效能網具破碎機，漁網瞬間變成細微碎屑，再進行分類，蘇澳漁會總幹事陳春生，蘇澳漁會總幹事陳春生說：「可燃的有一些可以作為燃燒棒，燃燒棒就可以去到包括我們的水泥工廠，不可利用的部分，我們要怎樣處理完畢，然後拿到垃圾焚化爐去焚燒完成。」
-
-這裡是全台第一座，位在南方澳的廢棄漁網具整備曝曬處理場，是中央與縣府聯手耗資3342萬元，除了有專屬的整備曝曬場，還引進要價692萬元的高效能網具破碎機，讓原本體積龐大，難以搬運的廢棄網具與繩索，即時被裁切破碎，大幅縮小體積，釋放碼頭周邊空間，使漁事作業保持順暢安全，也大幅降低後端清運與處理成本。
-
-透過標準化作業，一條龍式將廢棄漁網進行分類清洗曝曬撕碎，轉化漁業垃圾，海保署長陸曉筠說：「它可以再利用欸，它可以變成是衣服，剛才理事長也提到，變成衣服，變成袋子，變成各式各樣的東西。」南方澳是國內3大漁港之一，過去廢棄漁網多採掩埋處理，不僅耗費空間，也將廢棄物與海洋汙染風險留給子孫，現在希望透過處理場，達到資源回收再生的循環經濟新模式，翻轉廢棄漁網百年不爛的環保難題。
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/AzRc0jcF01M/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/j98fWIDPGiM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/_BH664FXE6o/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/-2nG1GwDBMU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611233104405.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610173090787.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610143089826.jpg"></div>
-
-標籤：漁網、廢棄、首座、處理場
-
-
----
-### 臺灣農產週12月11日登場 在美國加州推廣臺灣漁產 - 產業
-
-*2026-12-15 15:26｜華視新聞網*
-
-臺灣農產週12月11日登場 在美國加州推廣臺灣漁產
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/0e/aa/c7/5c/0eaac75c965437e6fe0b789bef0b959a.webp" alt="臺灣農產週透過門市展售在美國加州五店推廣臺灣漁產"></div><p align="center"><em>臺灣農產週透過門市展售在美國加州五店推廣臺灣漁產</em></p>
-
-【加州訊】在臺灣農業部補助下，財團法人台灣優良農產品發展協會攜手iTaiwan Foods，將於2026年12月11日至18日在美國加州五家門市舉辦「臺灣農產週」（Taste Taiwan: Farm Produce Week）。協會透過門市展售、中英文商品資訊及週末免費試吃，讓當地消費者認識來自臺灣的特色漁產，也能把喜歡的海味帶回家料理。
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/40/5d/ed/1c/405ded1c8dbd173ba3e9ea7fcc20264c.webp" alt="本次活動主打虱目魚肚、金目鱸魚及小卷"></div><p align="center"><em>本次活動主打虱目魚肚、金目鱸魚及小卷</em></p>
-
-本次活動主打虱目魚肚、金目鱸魚及小卷，活動期間指定海味商品享75折優惠。12月12日及13日週末，各門市將提供薑絲虱目魚肚湯、藥膳鱸魚湯及海味小卷米粉三道料理供民眾免費試吃。想在家做出同樣臺灣家鄉滋味的民眾，也可在門市索取料理卡。
-
-各門市將提供薑絲虱目魚肚湯、藥膳鱸魚湯及海味小卷米粉三道料理供民眾免費試吃
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/a5/b0/bb/97/a5b0bb9740288bfd3f5e21cd1184e670.webp" alt="各門市將提供薑絲虱目魚肚湯、藥膳鱸魚湯及海味小卷米粉三道料理供民眾免費試吃"></div>
-
-台灣優良農產品發展協會希望藉由與美國在地零售通路合作，讓臺灣漁產走進更多美國家庭。活動期間的銷售情形與試吃回饋，也將作為協會了解當地消費者偏好、規劃後續推廣品項及拓展通路合作的參考。
-
-台灣優良農產品發展協會希望藉由與美國在地零售通路合作，讓臺灣漁產走進更多美國家庭
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/32/17/e1/a2/3217e1a245f2c3f5501aa1b91d3cb007.webp" alt="台灣優良農產品發展協會希望藉由與美國在地零售通路合作，讓臺灣漁產走進更多美國家庭"></div>
-
-* 展售日期｜2026年12月11日（五）至12月18日（五）
-
-* 免費試吃｜12月12日（六）、12月13日（日）
-
-* 南加州門市｜Rowland Heights、Temple City、Chino Hills
-
-* 北加州門市｜San Jose、Cupertino
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/AzRc0jcF01M/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/j98fWIDPGiM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/_BH664FXE6o/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/-2nG1GwDBMU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202609/202609203081361.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/49/b6/ce/ca/49b6cecab6b413cec4537bd0b786d990.webp"></div>
-
-標籤：農產
 
 
 ---
@@ -912,41 +962,33 @@ MLB封館後首次談判 「薪資上限」未達成共識
 
 [[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
 
-中職入札美職第一人！曾峻岳加盟大都會 富邦悍將祝福：早日登上大聯盟舞台
-
-一年內5度遭DFA 鄭宗哲談整年「跌谷底又爬上高峰」
+3屆救援王Clase涉打假球 4罪成立最重可判65年
 
 鈴木誠也披教士新戰袍 學長達比修有親眼見證
 
-Skubal正式降臨紐約 霸氣喊話「在大都會退休」
-
-悍將證實曾峻岳加盟大都會 中職入札旅美第1人
+昔學員今大聯盟球星！ 李灝宇化身青棒教練傳承
 
 封館風波蔓延 老大哥Scherzer嗆資方只想賺錢
 
-陳柏毓花一個球季養好身體 繼續瞄準大聯盟
-
-3屆救援王Clase涉打假球 4罪成立最重可判65年
-
 破冰會談！ MLB.球員工會封館後「首次談判」
 
-昔學員今大聯盟球星！ 李灝宇化身青棒教練傳承
+悍將證實曾峻岳加盟大都會 中職入札旅美第1人
+
+中職入札美職第一人！曾峻岳加盟大都會 富邦悍將祝福：早日登上大聯盟舞台
 
 新勞資協議談不攏 大聯盟宣布12/2下午正式封館
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/AzRc0jcF01M/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+陳柏毓花一個球季養好身體 繼續瞄準大聯盟
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/j98fWIDPGiM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+一年內5度遭DFA 鄭宗哲談整年「跌谷底又爬上高峰」
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/_BH664FXE6o/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+Skubal正式降臨紐約 霸氣喊話「在大都會退休」
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/-2nG1GwDBMU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612093110004.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612093110004.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112302.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/1c/2b/e8/38/1c2be8389fe332f7551458028e5dbd05.webp"></div>
-
-挑戰入冬首波冷氣團！ 週末有感降溫「低溫下探12度」
+川普G20盛讚關稅成效 習近平當面反批保護主義
 
 標籤：薪資、談判、大聯盟、美國職棒、MLB
 
@@ -956,31 +998,23 @@ Skubal正式降臨紐約 霸氣喊話「在大都會退休」
 
 *2026-09-04 16:57｜華視新聞網*
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/b3/74/04/9c/b374049c4ee736dd81b9972ea131efa3.webp" alt="放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法"></div><p align="center"><em>放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fb3%2F74%2F04%2F9c%2Fb374049c4ee736dd81b9972ea131efa3.webp&q=75" alt="放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法"></div><p align="center"><em>放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法</em></p>
 
 電源雙雄台達電和光寶科，近期股價表現兩樣情！台達電漲幅壓抑，光寶科卻逆勢大漲，半年來漲幅將近一倍，讓不少台達電投資人感到無奈。資深分析師蔡明翰分析，不同屬性的投資人，就會做出不一樣的選擇，以目前盤勢來看，光寶科適合短線操作，長線還是選擇台達電。
 
 蔡明翰比對台達電和光寶科優勢並指出，台達電是AI電力基礎建設龍頭，台達電護城河較深且廣，盈餘能見度高；光寶科集中於特定強勢產品，盈餘快速改善但波動較大。他進一步解釋，光寶科因為現在基期低，所以相對比較有成長空間，但波動也會因此變大。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/56/c9/a7/f7/56c9a7f7eb6f129b5b88145d3ae7c7ec.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F56%2Fc9%2Fa7%2Ff7%2F56c9a7f7eb6f129b5b88145d3ae7c7ec.webp&q=75"></div>
 
 從未來預估獲利成長幅度來看，資料顯示，台達電去年EPS成長幅度是70%，2026年再成長77%，甚至到2027年還有58.5%的成長幅度；光寶科2025年EPS成長幅度是27%，2026年成長52%，2027年成長13.5%。以目前的預估來看，長線來看，台達電是較有成長潛力，光寶科則是反映今年營收的成長。
 
 蔡明翰建議，剛進買進台達電的投資人，若是閒錢這筆資金最好抱到年底，相對來說風險會比較低，如果只是1-2週的時間，短線較難獲利。總結而言，短線可考慮光寶科，長線則建議選擇市占率高且技術層次較佳的台達電。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/9c/dd/bd/bd/9cddbdbd22b3b6add211a92a895eb033.webp" alt="放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F9c%2Fdd%2Fbd%2Fbd%2F9cddbdbd22b3b6add211a92a895eb033.webp&q=75" alt="放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/AzRc0jcF01M/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F08%2F43%2Fd8%2Fd7%2F0843d8d77eac5b29a7a20afbc211919d.webp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/j98fWIDPGiM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/_BH664FXE6o/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/-2nG1GwDBMU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/08/43/d8/d7/0843d8d77eac5b29a7a20afbc211919d.webp"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/4a/bc/7d/19/4abc7d19a49365468cb4b9555476a3d6.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F4a%2Fbc%2F7d%2F19%2F4abc7d19a49365468cb4b9555476a3d6.webp&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612143111988.jpg&q=75"></div>
 
@@ -1030,19 +1064,11 @@ Skubal正式降臨紐約 霸氣喊話「在大都會退休」
 
 從曾經的影子歌后，到如今唱出屬於自己的名字，歲月更迭歌聲依舊，林淑容始終懷抱對音樂的熱愛，唱著屬於自己的故事。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/AzRc0jcF01M/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/j98fWIDPGiM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/_BH664FXE6o/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/-2nG1GwDBMU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612143111988.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612143111980.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612143111980.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612143111977.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612143111977.jpg&q=75"></div>
 
 標籤：藝人、歌曲、歌手、華視新聞雜誌、演唱會、歌后、經典
 
@@ -1062,19 +1088,11 @@ Skubal正式降臨紐約 霸氣喊話「在大都會退休」
 
 主辦單位設置了18個永續展區，要寓教於樂，傳達環境永續、愛護自然生態的理念，現場還有親子設施可以讓家長和小朋友一起同樂，希望能讓大小朋友，在探索萬物同時，一起為環境永續盡一份心力。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/AzRc0jcF01M/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/j98fWIDPGiM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/_BH664FXE6o/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/-2nG1GwDBMU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202602/20260228-1266964.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202602%2F20260228-1266964.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612143111988.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612143111980.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612143111980.jpg&q=75"></div>
 
 標籤：宜蘭、環境、博覽會、永續
 
@@ -1116,23 +1134,15 @@ Skubal正式降臨紐約 霸氣喊話「在大都會退休」
 
 傳魏平政空降參選 謝衣鳯等3人籲中央擇1人徵召
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/AzRc0jcF01M/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/j98fWIDPGiM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/_BH664FXE6o/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/-2nG1GwDBMU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202607/202607083053289.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202607%2F202607083053289.jpg&q=75"></div>
 
 藍白推經部主責「無人機」遭綠批 藍委：國防部仍監督機密
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/ac/ec/8c/af/acec8caf5fcbfb87fb794643f8d80fae.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fac%2Fec%2F8c%2Faf%2Facec8caf5fcbfb87fb794643f8d80fae.webp&q=75"></div>
 
 痛批翁曉玲「一稿13用」亂砍13部會預算 吳思瑤：無差別預算恐攻
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202606/202606163044611.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202606%2F202606163044611.jpg&q=75"></div>
 
 會期中！ 立委現身印尼台商晚宴 政院籲速審預算
 
@@ -1154,18 +1164,10 @@ Skubal正式降臨紐約 霸氣喊話「在大都會退休」
 
 只是tripleS有兩名成員，疑似因為護照問題，無法如期抵達，臨時取消今日的登台，粉絲說：「主辦單位跟相關售票單位應該要有一些補償的措施，不然對歌迷來說，真的是還滿傷心的，如果可以退的話，可能會退啦。」，粉絲難免失望，還有人喊退票，不過大部分的還是期待，她們第二場的精彩表演。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/AzRc0jcF01M/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F78%2F1f%2F58%2F5c%2F781f585ce3351b3e886ae8e4ac097362.webp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/j98fWIDPGiM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112156.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/_BH664FXE6o/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/-2nG1GwDBMU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/78/1f/58/5c/781f585ce3351b3e886ae8e4ac097362.webp"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112156.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112155.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112155.jpg&q=75"></div>
 
 標籤：高雄、音樂、亞洲明星盛典AAA

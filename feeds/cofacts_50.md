@@ -1,3 +1,19 @@
+### https://www.facebook.com/share/v/1JdpotS3qy/
+
+*2026-12-15 10:28｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/v/1JdpotS3qy/
+
+
+---
+### https://www.facebook.com/share/v/1Gc2WBd9D3/
+
+*2026-12-15 10:13｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/v/1Gc2WBd9D3/
+
+
+---
 ### 5:17
 
 *2026-12-15 09:23｜Cofacts 真的假的（社群查核資料）*
@@ -899,47 +915,3 @@ The fuck wrong, motherfucker? That’s why y'all get stomped the fuck up.
 Wow, what a great example for your kids. What a great example for your kids, for your little one. What a great example. What a great example. Hey, look at your Open the poster, open the poster. You remember your friend?
 
 Keep talking.
-
-
----
-### 向凌云 ·追蹤
-
-*2026-12-14 21:29｜Cofacts 真的假的（社群查核資料）*
-
-向凌云 ·追蹤
-
-9小時·日
-
-昨晚和平集會後,我們在地鐵紅線(Metro Red
-
-Line)上遭到威脅和嘲笑——兩個年輕孩子面前。
-
-當我們選擇退後並緩和局勢時,攻擊者把我們的
-
-手機打開並反覆嘲笑我們:「這就是你們被踩踏的
-
-原因。」
-
-克制不是軟弱。對致命暴力和威脅和平通勤者的
-
-受害者進行嘲笑,在我們的城市沒有任何地方。
-
-分享這個訊息,鼓勵大家保持警覺,互相保護,
-
-並堅定地對抗仇恨和交通暴力。
-
-\#StopAsianHate #PublicSafety
-
-\#TransitSafety #StandAgainstHate
-
-\#EndViolence #CommunityUnity
-
-☆為此翻譯評分
-
-
----
-### 關於梁傑財事件，這就是某些黑人的水準！😱😱😱
-
-*2026-12-14 21:29｜Cofacts 真的假的（社群查核資料）*
-
-關於梁傑財事件，這就是某些黑人的水準！😱😱😱
