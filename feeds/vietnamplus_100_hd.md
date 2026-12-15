@@ -240,7 +240,7 @@
 
 越南担任2027年亚太经合组织（APEC）领导人会议主办国，不仅是对国家发展成就的认可，也为越南展现自身作用及对未来国际合作的贡献提供了契机。这是以色列-越南友好协会主席埃亚勒·布维尔斯基（Eyal Buvilski）在接受越通社驻以色列记者采访时作出的评价。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FDVL0H1jMo-EV071YBiygbLHAfqkrzMFStbosZP-xTQ_PyizMBJ0hJ7JDdCmwY9P_TJCuUPiuXaReTFPedt8aaRAT_fsKLWX7CwT6i4UIHCyb_CbsfiMcbkzeGuE0KC1EOUeqH7rlLf28Rm4LXZwpo2un4jqyO4EUozFB_DJRxuY%2Fvna-potal-dong-dat-tai-trung-quoc-61-nguoi-thiet-mang-hang-nghin-ngoi-nha-bi-hu-hai-9219385.jpg.avif&q=75" alt="12月14日地震后，救援队在甘肃省白银市会宁县搭建帐篷并运送救援物资。图自新华社/越通社"></div><p align="center"><em>12月14日地震后，救援队在甘肃省白银市会宁县搭建帐篷并运送救援物资。图自新华社/越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/DVL0H1jMo-EV071YBiygbLHAfqkrzMFStbosZP-xTQ_PyizMBJ0hJ7JDdCmwY9P_TJCuUPiuXaReTFPedt8aaRAT_fsKLWX7CwT6i4UIHCyb_CbsfiMcbkzeGuE0KC1EOUeqH7rlLf28Rm4LXZwpo2un4jqyO4EUozFB_DJRxuY/vna-potal-dong-dat-tai-trung-quoc-61-nguoi-thiet-mang-hang-nghin-ngoi-nha-bi-hu-hai-9219385.jpg.avif?w=1200&ssl=1&quality=75" alt="12月14日地震后，救援队在甘肃省白银市会宁县搭建帐篷并运送救援物资。图自新华社/越通社"></div><p align="center"><em>12月14日地震后，救援队在甘肃省白银市会宁县搭建帐篷并运送救援物资。图自新华社/越通社</em></p>
 
 越南党和国家领导人致电中国党和国家领导人就中国发生严重地震表示慰问
 
@@ -272,7 +272,7 @@
 
 2026年，胡志明市信贷增长势头良好，贷款余额逼近6000万亿越盾，资金主要投向生产经营领域。出口贷款大幅增长，既反映出企业融资需求随贸易扩张而持续上升，也体现了银行体系对企业发展和城市经济增长的支撑作用。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/-VOlyX_IDvYSN7Rzb4Lvj7UPDD4rnQgG7Wny6BB-r43_QFNyihDN-lTn63hY5Vek/vnanet-8532014.jpg.avif?w=1200&ssl=1&quality=75" alt="岘港市凭借完善的基础设施和绵延的海岸线等优势如今已成为备受国内外游客青睐的旅游目的地。图自越通社"></div><p align="center"><em>岘港市凭借完善的基础设施和绵延的海岸线等优势如今已成为备受国内外游客青睐的旅游目的地。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F-VOlyX_IDvYSN7Rzb4Lvj7UPDD4rnQgG7Wny6BB-r43_QFNyihDN-lTn63hY5Vek%2Fvnanet-8532014.jpg.avif&q=75" alt="岘港市凭借完善的基础设施和绵延的海岸线等优势如今已成为备受国内外游客青睐的旅游目的地。图自越通社"></div><p align="center"><em>岘港市凭借完善的基础设施和绵延的海岸线等优势如今已成为备受国内外游客青睐的旅游目的地。图自越通社</em></p>
 
 中部西原地区锚定2027年增长目标 聚力攻坚促提升
 
@@ -288,11 +288,11 @@
 
 12月14日晚，越南工贸部在河内举行2026年“越南工业、贸易和服务业奖”表彰暨颁奖典礼，旨在表彰在工业、贸易和服务业三大领域生产经营活动中取得优异成绩的典型企业，同时认可企业界为促进经济增长和提升国家经济竞争力作出的积极贡献。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FC7MMHZ450-pVN3JsF5JXirecRdeThir4QC3m2vIi5CFhu4Ytg4LSqu1zWdJxPRxRy_pyCSANqtN2jz62whoOtP2eM3zW53z_jIHWxpVG-ILALNO_9XSehzRSM6WB28o7rDmR97CRYZbWgwWMysHs2Cb4aysxRyDP5fhan45hBvmBAlvG6rUjWCaDPI_KzR8n5giPAKJUMVL9BVaxJ2Y8lg%2Fvnanet_vna-potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-nguoi-viet-nam-o-nuoc-ngoai-toan-the-gioi-lan-thu-5-9207100.jpg.avif&q=75" alt="越南为海外侨胞知识分子掌握核心技术创造便利条件"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F-VOlyX_IDvYSN7Rzb4Lvj7UPDD4rnQgG7Wny6BB-r43_QFNyihDN-lTn63hY5Vek%2Fvnanet-8532014.jpg.avif&q=75" alt="岘港市凭借完善的基础设施和绵延的海岸线等优势如今已成为备受国内外游客青睐的旅游目的地。图自越通社"></div><p align="center"><em>岘港市凭借完善的基础设施和绵延的海岸线等优势如今已成为备受国内外游客青睐的旅游目的地。图自越通社</em></p>
 
-越南为海外侨胞知识分子掌握核心技术创造便利条件
+中部西原地区锚定2027年增长目标 聚力攻坚促提升
 
-第五届全球海外越南人会议于12月9日下午正式闭幕，结束了12月8日至10日日程框架内的主要活动。众多海外侨胞知识分子建议从单纯联系转向务实科技合作，并与国家具体发展任务相结合；建立灵活的合作机制，加强全球越南裔专家队伍的联动，推动技术转让、技术自主以及高素质人才培养。
+在中部西原地区八个省市中，2026年庆和省地区生产总值（GRDP）增长约11.30%、岘港市增长11.29%、顺化市增长10.02%。其次是广治省增长9.52%、林同省增长9.39%、嘉莱省增长9.30%、广义省增长9.18%、得乐省增长8.61%。
 
 標籤：2026年越南工业、贸易和服务业奖、典型企业、表彰、企业界、Kinh tế tư nhân、NQ 68
 
@@ -304,11 +304,11 @@
 
 在国际贸易持续波动的背景下，实现出口市场多元化、高效利用各项自由贸易协定（FTA）以及扩大合作伙伴网络，正成为胡志明市乃至越南全国企业的迫切要求。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FC7MMHZ450-pVN3JsF5JXirecRdeThir4QC3m2vIi5CFhu4Ytg4LSqu1zWdJxPRxRy_pyCSANqtN2jz62whoOtP2eM3zW53z_jIHWxpVG-ILALNO_9XSehzRSM6WB28o7rDmR97CRYZbWgwWMysHs2Cb4aysxRyDP5fhan45hBvmBAlvG6rUjWCaDPI_KzR8n5giPAKJUMVL9BVaxJ2Y8lg%2Fvnanet_vna-potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-nguoi-viet-nam-o-nuoc-ngoai-toan-the-gioi-lan-thu-5-9207100.jpg.avif&q=75" alt="越南为海外侨胞知识分子掌握核心技术创造便利条件"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FC7MMHZ450-pVN3JsF5JXijHtzsM0D4Bkd-U0rzfs3qszcB65zW_MJEa45GZ8ckxyMT2GGBrqWNOOi9Ni-EjwpfIWIEWEnKUbni26NLmkt0JScIs2opIJCySKJO-_SFYFQ4R8z7b_SOx40r81bdpQ1A%2Fvnanet_potal-le-kich-hoat-ngay-thuong-mai-dien-tu-quoc-gia-1212-9214297.jpg.avif&q=75" alt="“12·12国家电子商务日暨2026年越南电子商务周（Online Friday 2026）”启动仪式。图自越通社"></div><p align="center"><em>“12·12国家电子商务日暨2026年越南电子商务周（Online Friday 2026）”启动仪式。图自越通社</em></p>
 
-越南为海外侨胞知识分子掌握核心技术创造便利条件
+越南启动“国家电子商务日”暨越南电子商务周活动
 
-第五届全球海外越南人会议于12月9日下午正式闭幕，结束了12月8日至10日日程框架内的主要活动。众多海外侨胞知识分子建议从单纯联系转向务实科技合作，并与国家具体发展任务相结合；建立灵活的合作机制，加强全球越南裔专家队伍的联动，推动技术转让、技术自主以及高素质人才培养。
+12月11日上午，越南工贸部电子商务局在河内博物馆联合越南电子商务协会、各大电商平台、商业银行、企业及各地工贸厅，共同举行主题为“零距离电子商务”的“12·12国家电子商务日暨2026年越南电子商务周（Online Friday 2026）”启动仪式。
 
 標籤：越欧自贸协定、绿色可持续出口、欧盟新规与标准、食品深加工转型、原产地规则运用、出口市场多元化、数字化溯源体系、CPTPP、NQ 59、HNNG 33_2
 
@@ -562,7 +562,7 @@
 
 贯彻落实越南共产党第十四次全国代表大会文件精神以及中央政治局2026年1月7日颁布的关于发展越南文化的第80-NQ/TW号决议，广宁将文化产业确定为重要增长动力，着力从单纯开发资源转向建设创意生态体系。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/bKB08O_S664AscxONkJxk5aOhwcc-YxexEJHTLtYroEtnLqMlXOt3nCJxwap00DiW0yjEfWlS154b2-EO71sXCQpBn6zaaGqmxQXQlimiNrSHccrq6vRJ_28eT_fz6UkCwHRMxqqq5erfuIip9vZptD8MBYza-D4PtEr-LFxPY4/vnanet_potal-quang-tri-tour-kham-pha-du-lich-mao-hiem-hang-son-doong-hut-khach-8468898.jpg.avif?w=1200&ssl=1&quality=75" alt="韩松洞内部广阔的空间。图：越通社"></div><p align="center"><em>韩松洞内部广阔的空间。图：越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk5aOhwcc-YxexEJHTLtYroEtnLqMlXOt3nCJxwap00DiW0yjEfWlS154b2-EO71sXCQpBn6zaaGqmxQXQlimiNrSHccrq6vRJ_28eT_fz6UkCwHRMxqqq5erfuIip9vZptD8MBYza-D4PtEr-LFxPY4%2Fvnanet_potal-quang-tri-tour-kham-pha-du-lich-mao-hiem-hang-son-doong-hut-khach-8468898.jpg.avif&q=75" alt="韩松洞内部广阔的空间。图：越通社"></div><p align="center"><em>韩松洞内部广阔的空间。图：越通社</em></p>
 
 12月4日，Oxalis Adventure探险旅游有限责任公司总经理阮洲亚透露，广治省人民委员会已批准该公司试运营“探索韩松洞奇观”旅游线路，行程为洞内2天1夜。新线路拟于2027年1月起全年运营，每年接待游客约1000人次，有望丰富当地旅游产品供给、稳定居民就业，并为2027年国家旅游年增添亮点。
 
@@ -576,7 +576,7 @@
 
 老街省边境旅游不仅有助于增进民间友好交流、巩固对外关系，还能有效挖掘边境地区旅游潜力，推动当地经济社会高质量发展。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/bKB08O_S664AscxONkJxk5aOhwcc-YxexEJHTLtYroEtnLqMlXOt3nCJxwap00DiW0yjEfWlS154b2-EO71sXCQpBn6zaaGqmxQXQlimiNrSHccrq6vRJ_28eT_fz6UkCwHRMxqqq5erfuIip9vZptD8MBYza-D4PtEr-LFxPY4/vnanet_potal-quang-tri-tour-kham-pha-du-lich-mao-hiem-hang-son-doong-hut-khach-8468898.jpg.avif?w=1200&ssl=1&quality=75" alt="韩松洞内部广阔的空间。图：越通社"></div><p align="center"><em>韩松洞内部广阔的空间。图：越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk5aOhwcc-YxexEJHTLtYroEtnLqMlXOt3nCJxwap00DiW0yjEfWlS154b2-EO71sXCQpBn6zaaGqmxQXQlimiNrSHccrq6vRJ_28eT_fz6UkCwHRMxqqq5erfuIip9vZptD8MBYza-D4PtEr-LFxPY4%2Fvnanet_potal-quang-tri-tour-kham-pha-du-lich-mao-hiem-hang-son-doong-hut-khach-8468898.jpg.avif&q=75" alt="韩松洞内部广阔的空间。图：越通社"></div><p align="center"><em>韩松洞内部广阔的空间。图：越通社</em></p>
 
 12月4日，Oxalis Adventure探险旅游有限责任公司总经理阮洲亚透露，广治省人民委员会已批准该公司试运营“探索韩松洞奇观”旅游线路，行程为洞内2天1夜。新线路拟于2027年1月起全年运营，每年接待游客约1000人次，有望丰富当地旅游产品供给、稳定居民就业，并为2027年国家旅游年增添亮点。
 
@@ -696,7 +696,7 @@
 
 12月1日上午，2026年越南文化、体育与旅游十大新闻评选新闻发布会在河内举行。本次评选活动由越南文化体育与旅游部指导，越南《文化报》牵头并与相关机关单位共同举办。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg/vnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif?w=1200&ssl=1&quality=75" alt="在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社"></div><p align="center"><em>在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg%2Fvnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif&q=75" alt="在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社"></div><p align="center"><em>在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社</em></p>
 
 国际合作在顺化遗产保护工作中发挥重要作用
 
@@ -712,7 +712,7 @@
 
 越南政府副总理范氏清茶于2026年12月11日签发关于批准《至2035年、展望2045年文化外交战略》的第2429/QĐ-TTg号决定。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg%2Fvnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif&q=75" alt="在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社"></div><p align="center"><em>在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg/vnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif?w=1200&ssl=1&quality=75" alt="在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社"></div><p align="center"><em>在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社</em></p>
 
 国际合作在顺化遗产保护工作中发挥重要作用
 
@@ -760,7 +760,7 @@
 
 当前，全球马戏艺术正经历显著转型。过去，马戏演出通常围绕单一技巧展示进行节目编排；如今，众多演出团体选择将马戏与戏剧、音乐、科技及其他表演形式相融合，不仅丰富了演员的艺术表现力，拓宽了观众的观赏体验，也为演艺市场开辟了新的发展方向。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg/vnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif?w=1200&ssl=1&quality=75" alt="在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社"></div><p align="center"><em>在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg%2Fvnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif&q=75" alt="在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社"></div><p align="center"><em>在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社</em></p>
 
 国际合作在顺化遗产保护工作中发挥重要作用
 
@@ -824,11 +824,11 @@
 
 12月11日，100多名代表出席了题为“越南—保加利亚：核电与灵活电力系统经验交流及合作机遇”的研讨会。在研讨会框架内，保加利亚国家与世界经济大学（UNWE）同越南大叻大学签署了合作谅解备忘录，为两校开展人才培养、科学研究和学术交流开辟了新机遇。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FC7MMHZ450-pVN3JsF5JXirecRdeThir4QC3m2vIi5CFhu4Ytg4LSqu1zWdJxPRxRy_pyCSANqtN2jz62whoOtP2eM3zW53z_jIHWxpVG-ILALNO_9XSehzRSM6WB28o7rDmR97CRYZbWgwWMysHs2Cb4aysxRyDP5fhan45hBvmBAlvG6rUjWCaDPI_KzR8n5giPAKJUMVL9BVaxJ2Y8lg%2Fvnanet_vna-potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-nguoi-viet-nam-o-nuoc-ngoai-toan-the-gioi-lan-thu-5-9207100.jpg.avif&q=75" alt="越南为海外侨胞知识分子掌握核心技术创造便利条件"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FC7MMHZ450-pVN3JsF5JXijHtzsM0D4Bkd-U0rzfs3qszcB65zW_MJEa45GZ8ckxyMT2GGBrqWNOOi9Ni-EjwpfIWIEWEnKUbni26NLmkt0JScIs2opIJCySKJO-_SFYFQ4R8z7b_SOx40r81bdpQ1A%2Fvnanet_potal-le-kich-hoat-ngay-thuong-mai-dien-tu-quoc-gia-1212-9214297.jpg.avif&q=75" alt="“12·12国家电子商务日暨2026年越南电子商务周（Online Friday 2026）”启动仪式。图自越通社"></div><p align="center"><em>“12·12国家电子商务日暨2026年越南电子商务周（Online Friday 2026）”启动仪式。图自越通社</em></p>
 
-越南为海外侨胞知识分子掌握核心技术创造便利条件
+越南启动“国家电子商务日”暨越南电子商务周活动
 
-第五届全球海外越南人会议于12月9日下午正式闭幕，结束了12月8日至10日日程框架内的主要活动。众多海外侨胞知识分子建议从单纯联系转向务实科技合作，并与国家具体发展任务相结合；建立灵活的合作机制，加强全球越南裔专家队伍的联动，推动技术转让、技术自主以及高素质人才培养。
+12月11日上午，越南工贸部电子商务局在河内博物馆联合越南电子商务协会、各大电商平台、商业银行、企业及各地工贸厅，共同举行主题为“零距离电子商务”的“12·12国家电子商务日暨2026年越南电子商务周（Online Friday 2026）”启动仪式。
 
 標籤：越南、保加利亚、核电、灵活电力、核能、能源安全、电力、第70号决议、An ninh năng lượng、NQ 70
 
@@ -934,7 +934,7 @@
 
 为让越南文化更加贴近年轻一代，兴安省各幼儿园积极将嘲剧、民歌等传统艺术形式融入教育活动。这一做法不仅为孩子们创造了有益的活动空间，而且从幼儿时期开启了文化教育的新途径，为保护和弘扬地方文化特色作出贡献。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg/vnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif?w=1200&ssl=1&quality=75" alt="在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社"></div><p align="center"><em>在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg%2Fvnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif&q=75" alt="在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社"></div><p align="center"><em>在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社</em></p>
 
 国际合作在顺化遗产保护工作中发挥重要作用
 
@@ -1542,7 +1542,7 @@
 
 越南文化、体育与旅游部设定目标：到2027年，文化产业增加值增速达到12%及以上；旅游业接待国际游客2800万至2900万人次，其中国内游客1.55亿人次；旅游总收入突破1230万亿越盾。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/bKB08O_S664AscxONkJxk5aOhwcc-YxexEJHTLtYroEtnLqMlXOt3nCJxwap00DiW0yjEfWlS154b2-EO71sXCQpBn6zaaGqmxQXQlimiNrSHccrq6vRJ_28eT_fz6UkCwHRMxqqq5erfuIip9vZptD8MBYza-D4PtEr-LFxPY4/vnanet_potal-quang-tri-tour-kham-pha-du-lich-mao-hiem-hang-son-doong-hut-khach-8468898.jpg.avif?w=1200&ssl=1&quality=75" alt="韩松洞内部广阔的空间。图：越通社"></div><p align="center"><em>韩松洞内部广阔的空间。图：越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk5aOhwcc-YxexEJHTLtYroEtnLqMlXOt3nCJxwap00DiW0yjEfWlS154b2-EO71sXCQpBn6zaaGqmxQXQlimiNrSHccrq6vRJ_28eT_fz6UkCwHRMxqqq5erfuIip9vZptD8MBYza-D4PtEr-LFxPY4%2Fvnanet_potal-quang-tri-tour-kham-pha-du-lich-mao-hiem-hang-son-doong-hut-khach-8468898.jpg.avif&q=75" alt="韩松洞内部广阔的空间。图：越通社"></div><p align="center"><em>韩松洞内部广阔的空间。图：越通社</em></p>
 
 12月4日，Oxalis Adventure探险旅游有限责任公司总经理阮洲亚透露，广治省人民委员会已批准该公司试运营“探索韩松洞奇观”旅游线路，行程为洞内2天1夜。新线路拟于2027年1月起全年运营，每年接待游客约1000人次，有望丰富当地旅游产品供给、稳定居民就业，并为2027年国家旅游年增添亮点。
 

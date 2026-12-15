@@ -244,11 +244,35 @@ Sans le Russe Sergueï Lavrov, le président américain Donald Trump et d'autres
 
 
 ---
+### 川普：美国对土耳其出售F-35战机之路已开
+
+*2026-12-15 02:31｜RFI - 法国国际广播电台*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+
+川普：美国对土耳其出售F-35战机之路已开
+
+（法新社佛罗里达州多罗14日电） 美国总统川普今天表示，土耳其已达成协议，将处置向俄罗斯购买的S-400防空飞弹系统，为美国可能对土耳其出售外界期待已久的F-35战机铺路。
+
+将 RFI 添加到 Google 收藏夹中
+
+以便在搜索结果中优先显示 RFI 的内容。
+
+土耳其当初采购俄制S-400飞弹防御系统时，曾引发美国不满，进而对土耳其祭出制裁，华府也将安卡拉逐出F-35匿踪战机研发与采购计画。
+
+美国依据「以制裁反制美国敌人法案」（CAATSA）对土耳其实施的制裁，必须由国会采取行动才能解除。
+
+国会将在1月3日复会，届时反川普的民主党将掌控参众两院。
+
+以色列强烈反对土耳其取得F-35。时任以色列总理尼坦雅胡（Benjamin Netanyahu）7月接受美国有线电视新闻网（CNN）访问时表示，安卡拉取得F-35将「破坏中东的权力平衡，因为我认为土耳其怀有侵略野心」。
+
+
+---
 ### G20场边　川普与越南签贸易协议
 
 *2026-12-14 23:01｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/020b8dae-e6c1-11ee-a196-005056bfb2b6/w:1280/p:16x9/img-default-RFI.jpg?w=1200&ssl=1&quality=75"></div>
 
 （法新社佛罗里达州多罗14日电） 美国总统川普今天在20国集团（G20）领袖峰会场边与越南领导人签署贸易协议。
 
@@ -324,7 +348,7 @@ Sans le Russe Sergueï Lavrov, le président américain Donald Trump et d'autres
 
 *2026-12-14 22:03｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/020b8dae-e6c1-11ee-a196-005056bfb2b6/w:1280/p:16x9/img-default-RFI.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
 
 （法新社基辅14日电） 俄罗斯总统普丁（Vladimir Putin）今天透过视讯向20国集团（G20）峰会发表谈话，乌克兰外交部长西比哈（Andriy Sybiga）随后抨击「荒谬连篇谎言」。
 
@@ -337,24 +361,6 @@ Sans le Russe Sergueï Lavrov, le président américain Donald Trump et d'autres
 西比哈随后在社群平台X发文表示：「全世界今天都看到普丁重拾2022年那套谎言，距离和平愈来愈远。」
 
 西比哈说：「我们向所有不得不坐在那里听完这番荒谬连篇谎言的领袖致上慰问。我们也衷心感谢所有挺身捍卫真相、直言事情本质的伙伴。」
-
-
----
-### G20峰会 川普称俄乌希望达成协议
-
-*2026-12-14 20:03｜RFI - 法国国际广播电台*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
-
-（法新社佛罗里达州多罗14日电） 美国总统川普今天表示，他相信俄罗斯和乌克兰都希望达成和平协议。
-
-将 RFI 添加到 Google 收藏夹中
-
-以便在搜索结果中优先显示 RFI 的内容。
-
-川普在美国佛罗里达州主持G20峰会，俄罗斯外交部长拉夫罗夫（Sergei Lavrov）出席，但乌克兰未获邀请。
-
-川普告诉与会领袖：「在短时间内有3次不同的停火，我认为这两个国家都有意达成协议。」他敦促俄罗斯与乌克兰结束这场「荒谬」的战争。
 
 
 ---

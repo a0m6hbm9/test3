@@ -54,6 +54,20 @@
 
 
 ---
+### G20峰会：越南党中央总书记、国家主席苏林会见各国领导人
+
+*2026-12-15 12:00｜更新：2026-12-15 12:00*
+
+据越通社报道，出席在美国迈阿密市举行的G20峰会期间，当地时间12月14日，越南党中央总书记、国家主席苏林会见了印度尼西亚总统、哈萨克斯坦总统、肯尼亚总统、意大利总理和阿联酋王储。
+
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/tmxpcwvo/2026_12_15/1000044246-4565-8213.jpg?w=800&ssl=1&quality=75"></div>
+
+党中央总书记、国家主席苏林在美国会见Jadestone Energy和Carlyle Aviation Partners公司负责人
+
+標籤：越南、印度尼西亚、总统、苏林、党中央总书记、国家主席、意大利、焦尔吉娅·梅洛尼、总理、普拉博沃·苏比安托
+
+
+---
 ### 政府总理黎明兴出席VSAP Lab项目一期工程竣工仪式
 
 *2026-12-15 11:28*
@@ -74,7 +88,7 @@
 
 据越通社报道，当地时间12月14日下午，在赴美国出席二十国集团（G20）峰会并开展双边活动期间，越南党中央总书记、国家主席苏林会见了乌兹别克斯坦总统沙夫卡特·米尔济约耶夫（Shavkat Mirziyoyev）。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_15/vn-g20-ynghia-h84-248-428.jpg?w=800&ssl=1&quality=45" alt="苏林总书记、国家主席出席2026年G20峰会并在美国开展双边工作：此访具有重大意义"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_15%2Fvn-g20-ynghia-h84-248-428.jpg&q=60" alt="苏林总书记、国家主席出席2026年G20峰会并在美国开展双边工作：此访具有重大意义"></div>
 
 苏林总书记、国家主席出席2026年G20峰会并在美国开展双边工作：此访具有重大意义
 
@@ -88,25 +102,11 @@
 
 据越通社报道，当地时间12月14日下午，在美国迈阿密举行的二十国集团（G20）峰会间隙，越南党中央总书记、国家主席苏林会见了法国总统埃马纽埃尔·马克龙（Emmanuel Macron）。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_12/potal-chu-tich-quoc-hoi-tran-thanh-man-hoi-dam-voi-chu-tich-hoi-dong-lien-bang-quoc-hoi-lien-bang-nga-7904-7063.jpg?w=800&ssl=1&quality=75" alt="越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社"></div><p align="center"><em>越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_12%2Fpotal-chu-tich-quoc-hoi-tran-thanh-man-hoi-dam-voi-chu-tich-hoi-dong-lien-bang-quoc-hoi-lien-bang-nga-7904-7063.jpg&q=75" alt="越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社"></div><p align="center"><em>越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社</em></p>
 
 越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈
 
 標籤：越南、苏林、党中央总书记、国家主席、美国、迈阿密、二十国集团（G20）峰会、法国、总统、埃马纽埃尔·马克龙（Emmanuel Macron）
-
-
----
-### 越南党中央总书记、国家主席苏林出席2026年二十国集团领导人峰会
-
-*2026-12-15 02:44*
-
-当地时间2026年12月14日上午（河内时间当晚），第二十一届二十国集团（G20）领导人峰会在美国佛罗里达州迈阿密市开幕。越南党中央总书记、国家主席苏林以受邀嘉宾身份出席峰会。
-
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/yqdxlbjwq/2026_12_15/1000010134-971-2436.jpg?w=800&ssl=1&quality=75"></div>
-
-党中央总书记、国家主席苏林在美国会见Jadestone Energy和Carlyle Aviation Partners公司负责人
-
-標籤：G20
 
 
 ---
@@ -116,11 +116,25 @@
 
 值传统农历新年即将来临，胡志明市黄馆联勇堂国术龙狮团第五十届理事会，于公历十二月十二日晚假莲潭水榭酒楼举行新届理事会就职暨点睛开光礼。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/zlhnwurwq/2026_12_02/screenshot-2026-12-02-143948-9100-7047.png?w=800&ssl=1&quality=75" alt="胡志明市培德精舍(第廿六届) 2026年11月施棺善信芳名录 鸣谢启事"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_02%2Fscreenshot-2026-12-02-143948-9100-7047.png&q=75" alt="胡志明市培德精舍(第廿六届) 2026年11月施棺善信芳名录 鸣谢启事"></div>
 
 胡志明市培德精舍(第廿六届) 2026年11月施棺善信芳名录 鸣谢启事
 
 標籤：黄馆联勇堂、国术龙狮团、龙狮点睛开光、黄馆联勇堂国术龙狮团、联勇堂
+
+
+---
+### 利用自贸协定拓展出口市场
+
+*2026-12-15 12:54*
+
+在国际贸易持续波动的背景下，实现出口市场多元化、高效利用各项自由贸易协定（FTA）以及扩大合作伙伴网络，正成为胡志明市乃至越南全国企业的迫切要求。
+
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/trncmxjwq/2026_12_15/potal-phuc-hoi-va-phat-trien-kinh-te-xa-hoi-tang-truong-tin-dung-quy-i-o-muc-tich-cuc-6041901-7864-1632.jpg?w=800&ssl=1&quality=75" alt="图自越通社"></div><p align="center"><em>图自越通社</em></p>
+
+胡志明市信贷余额逼近6000万亿越盾 出口贷款增长近九成
+
+標籤：国际贸易、出口市场多元化、自由贸易协定、FTA、胡志明市、越南企业、胡志明市贸易与投资促进中心、ITPC、越南欧洲商会、EuroCham Vietnam
 
 
 ---
@@ -144,7 +158,7 @@
 
 12月15日上午，胡志明市公安厅举行治安复杂区域整治暨2027丁未年春节严厉打击、镇压各类罪犯高峰行动出征仪式。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/trncmxjwq/2026_12_15/thoi-tiet-bb-5337-7786.jpeg?w=800&ssl=1&quality=75" alt="预报12月15日河内有小雨，天气寒冷。图：福厚"></div><p align="center"><em>预报12月15日河内有小雨，天气寒冷。图：福厚</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_15%2Fthoi-tiet-bb-5337-7786.jpeg&q=75" alt="预报12月15日河内有小雨，天气寒冷。图：福厚"></div><p align="center"><em>预报12月15日河内有小雨，天气寒冷。图：福厚</em></p>
 
 北部迎来本轮寒潮最冷时段，南部持续晴热，气温达35摄氏度
 
@@ -154,7 +168,7 @@
 ---
 ### 胡志明市信贷余额逼近6000万亿越盾 出口贷款增长近九成
 
-*2026-12-15 10:36*
+*2026-12-15 10:36｜更新：2026-12-15 12:24*
 
 2026年，胡志明市信贷增长势头良好，贷款余额逼近6000万亿越盾，资金主要投向生产经营领域。出口贷款大幅增长，既反映出企业融资需求随贸易扩张而持续上升，也体现了银行体系对企业发展和城市经济增长的支撑作用。
 
@@ -214,25 +228,11 @@
 
 直至12月14日深夜，西盛坊公安与胡志明市公安厅各业务单位配合封锁现场，对发生在黎仲晋街巷内住宅的命案现场进行勘查。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_01%2Faic-5651-9410.jpg&q=75" alt="涉案人员。岘港市公安厅供图"></div><p align="center"><em>涉案人员。岘港市公安厅供图</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_01/aic-5651-9410.jpg?w=800&ssl=1&quality=75" alt="涉案人员。岘港市公安厅供图"></div><p align="center"><em>涉案人员。岘港市公安厅供图</em></p>
 
 AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进行刑事立案
 
 標籤：胡志明市、西盛坊、黎仲晋街、公安厅、命案、女子身亡、男子坠楼、送医急救
-
-
----
-### 巴黎公共交通纸质车票走入历史
-
-*2026-12-15 09:12｜李洋*
-
-据中新社12月15日报道，巴黎公共交通纸质车票于15日走入历史。自当天起，纸质车票正式停用。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_12%2Fpotal-chu-tich-quoc-hoi-tran-thanh-man-hoi-dam-voi-chu-tich-hoi-dong-lien-bang-quoc-hoi-lien-bang-nga-7904-7063.jpg&q=75" alt="越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社"></div><p align="center"><em>越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社</em></p>
-
-越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈
-
-標籤：巴黎公共交通、纸质车票停用、巴黎地铁、巴黎大区交通管理局、公共交通票务数字化、手机电子车票、可充值乘车卡、公共交通环保转型、巴黎地铁票务设备更新、纸质车票电子兑换
 
 
 ---
@@ -270,7 +270,7 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 据国防部12月14日上午更新的信息，越南国际国防展期间共签署23份商业合同，总额逾10亿美元及4490亿元。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_15%2Fvn-g20-ynghia-h84-248-428.jpg&q=60" alt="苏林总书记、国家主席出席2026年G20峰会并在美国开展双边工作：此访具有重大意义"></div>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_15/vn-g20-ynghia-h84-248-428.jpg?w=800&ssl=1&quality=45" alt="苏林总书记、国家主席出席2026年G20峰会并在美国开展双边工作：此访具有重大意义"></div>
 
 苏林总书记、国家主席出席2026年G20峰会并在美国开展双边工作：此访具有重大意义
 
@@ -334,17 +334,17 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 
 ---
-### 2026年越南国际防务展：越南科技闪耀海陆空
+### 巴黎公共交通纸质车票走入历史
 
-*2026-12-13 17:14｜更新：2026-12-13 18:14*
+*2026-12-15 09:12｜李洋*
 
-据越通社报道，2026年第三届越南国际防务展不仅是一次集中展示国内国防工业最新成就的重要契机，还充分彰显了越南在现代武器装备系统研发、设计、制造与系统集成能力上的显著跨越。
+据中新社12月15日报道，巴黎公共交通纸质车票于15日走入历史。自当天起，纸质车票正式停用。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_15%2Fvn-g20-ynghia-h84-248-428.jpg&q=60" alt="苏林总书记、国家主席出席2026年G20峰会并在美国开展双边工作：此访具有重大意义"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_12%2Fpotal-chu-tich-quoc-hoi-tran-thanh-man-hoi-dam-voi-chu-tich-hoi-dong-lien-bang-quoc-hoi-lien-bang-nga-7904-7063.jpg&q=75" alt="越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社"></div><p align="center"><em>越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社</em></p>
 
-苏林总书记、国家主席出席2026年G20峰会并在美国开展双边工作：此访具有重大意义
+越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈
 
-標籤：越南、无人航行器技术、国防部、国防工业总局下、军用船舶设计院、军队电信工业集团（Viettel）、Viettel航空航天总公司、越南飞行传奇公司（Flying Legend Vietnam）、意大利、2026年第三届越南国际防务展
+標籤：巴黎公共交通、纸质车票停用、巴黎地铁、巴黎大区交通管理局、公共交通票务数字化、手机电子车票、可充值乘车卡、公共交通环保转型、巴黎地铁票务设备更新、纸质车票电子兑换
 
 
 ---
@@ -368,7 +368,7 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 据越通社报道，当地时间12月14日下午，值二十国集团（G20）峰会在美国佛罗里达州迈阿密举行之际，越南党中央总书记、国家主席苏林与美国总统唐纳德·特朗普共同签署《越南与美国关于结束公平、对等和平衡贸易协定（ART）谈判的联合声明》。双方将继续推进后续工作，争取尽早正式签署协定。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_12/potal-chu-tich-quoc-hoi-tran-thanh-man-hoi-dam-voi-chu-tich-hoi-dong-lien-bang-quoc-hoi-lien-bang-nga-7904-7063.jpg?w=800&ssl=1&quality=75" alt="越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社"></div><p align="center"><em>越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_12%2Fpotal-chu-tich-quoc-hoi-tran-thanh-man-hoi-dam-voi-chu-tich-hoi-dong-lien-bang-quoc-hoi-lien-bang-nga-7904-7063.jpg&q=75" alt="越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社"></div><p align="center"><em>越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社</em></p>
 
 越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈
 
@@ -410,7 +410,7 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 据越通社报道，举办2027年APEC“越南年”为越南继续为亚太经济合作进程作出贡献创造了机遇，同时也有助于推动对区域未来发展具有切实意义的议题。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_15/vn-g20-ynghia-h84-248-428.jpg?w=800&ssl=1&quality=45" alt="苏林总书记、国家主席出席2026年G20峰会并在美国开展双边工作：此访具有重大意义"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_15%2Fvn-g20-ynghia-h84-248-428.jpg&q=60" alt="苏林总书记、国家主席出席2026年G20峰会并在美国开展双边工作：此访具有重大意义"></div>
 
 苏林总书记、国家主席出席2026年G20峰会并在美国开展双边工作：此访具有重大意义
 
@@ -418,31 +418,17 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 
 ---
-### 《至2035年、展望2045年文化外交战略》获批
+### 越南党中央总书记、国家主席苏林出席2026年二十国集团领导人峰会
 
-*2026-12-15 01:22*
+*2026-12-15 02:44*
 
-越南政府副总理范氏清茶于2026年12月11日签发关于批准《至2035年、展望2045年文化外交战略》的第2429号决定。
+当地时间2026年12月14日上午（河内时间当晚），第二十一届二十国集团（G20）领导人峰会在美国佛罗里达州迈阿密市开幕。越南党中央总书记、国家主席苏林以受邀嘉宾身份出席峰会。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_03/vf-5924-4316.jpg?w=800&ssl=1&quality=75" alt="Vincom当代艺术中心与VinFuture基金会代表向参加《绽放 VI》展览的9位艺术家献花致谢。图自VinFuture基金会"></div><p align="center"><em>Vincom当代艺术中心与VinFuture基金会代表向参加《绽放 VI》展览的9位艺术家献花致谢。图自VinFuture基金会</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/yqdxlbjwq/2026_12_15/1000010134-971-2436.jpg?w=800&ssl=1&quality=75"></div>
 
-《绽放 VI——从实验到现实》展览再现科学知识向现实生活应用转化的历程
+党中央总书记、国家主席苏林在美国会见Jadestone Energy和Carlyle Aviation Partners公司负责人
 
-標籤：文化外交战略、第2429号决定、文化外交、国家形象、文化软实力、多边文化外交、UNESCO国际合作、文化遗产保护、文化产业、国际文化资源对接
-
-
----
-### 宁平迎来数千名体育舞蹈选手参赛
-
-*2026-12-14 22:02*
-
-12月19日至20日，宁平将成为来自35个国家和地区的1000多名体育舞蹈选手同场竞技的舞台，届时这里将举办一系列亚洲和世界级赛事。
-
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/aoboplu/2026_12_11/potal-hon-400-van-dong-vien-tham-du-giai-dua-xe-dap-quoc-te-mot-duong-dua-hai-quoc-gia-9212599-2439-3430.jpg?w=800&ssl=1&quality=75" alt="老街省文体旅游厅关于2026年“两国一赛道”老街（越南）—河口（中国）国际自行车赛的新闻发布会。图自越通社"></div><p align="center"><em>老街省文体旅游厅关于2026年“两国一赛道”老街（越南）—河口（中国）国际自行车赛的新闻发布会。图自越通社</em></p>
-
-数百名运动员报名参加2026年“两国一赛道”老街（越南）—河口（中国）国际自行车赛
-
-標籤：国际体育舞蹈赛事、宁平、世界体育舞蹈联合会（WDSF）、WDSF拉丁秀舞世界锦标赛、拉丁舞与标准舞青年亚洲锦标赛、体育舞蹈选手、潘显、邓秋香、越南体育舞蹈、华闾古都文化推广
+標籤：G20
 
 
 ---
@@ -466,7 +452,7 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 12月10日下午，胡志明市人民法院对伪造8名海外亲属死亡证明以侵占继承房产案的各名被告作出初审判决。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_01%2Faic-5651-9410.jpg&q=75" alt="涉案人员。岘港市公安厅供图"></div><p align="center"><em>涉案人员。岘港市公安厅供图</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_01/aic-5651-9410.jpg?w=800&ssl=1&quality=75" alt="涉案人员。岘港市公安厅供图"></div><p align="center"><em>涉案人员。岘港市公安厅供图</em></p>
 
 AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进行刑事立案
 
@@ -522,7 +508,7 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 值越南人民军建军日（12月22日）到来之际，12月11日至13日，胡志明市左关坊领导率领代表团，与各华人会馆代表及退伍军人前往第四海军区司令部开展探访慰问活动，与海军亲切交流，致以节日问候和诚挚祝福。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/zlhnwurwq/2026_12_02/screenshot-2026-12-02-143948-9100-7047.png?w=800&ssl=1&quality=75" alt="胡志明市培德精舍(第廿六届) 2026年11月施棺善信芳名录 鸣谢启事"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_02%2Fscreenshot-2026-12-02-143948-9100-7047.png&q=75" alt="胡志明市培德精舍(第廿六届) 2026年11月施棺善信芳名录 鸣谢启事"></div>
 
 胡志明市培德精舍(第廿六届) 2026年11月施棺善信芳名录 鸣谢启事
 
@@ -536,7 +522,7 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 12月11日至13日，民族与宗教部联合教育与培训部、越南祖国阵线中央委员会举办2026年优秀少数民族学生、青年聚会及表扬活动。来自全国各地的100多名学生、青年获表扬，其中胡志明市共有8名优秀少数民族学生、青年获此殊荣，肯定他们在学习、竞赛及工作等领域取得的优异成绩。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/zlhnwurwq/2026_12_02/screenshot-2026-12-02-143948-9100-7047.png?w=800&ssl=1&quality=75" alt="胡志明市培德精舍(第廿六届) 2026年11月施棺善信芳名录 鸣谢启事"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_02%2Fscreenshot-2026-12-02-143948-9100-7047.png&q=75" alt="胡志明市培德精舍(第廿六届) 2026年11月施棺善信芳名录 鸣谢启事"></div>
 
 胡志明市培德精舍(第廿六届) 2026年11月施棺善信芳名录 鸣谢启事
 
@@ -583,6 +569,20 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 2026年AIROC国际总决赛在富寿举行 6国200支队伍比拼AI与机器人
 
 標籤：胡志明市、教育与培训厅、Ames英语中心、元康外语中心、西贡Ames培训股份公司、盛美西坊、非公立教育机构管理科、范氏竹芳、西贡解放日报
+
+
+---
+### 宁平迎来数千名体育舞蹈选手参赛
+
+*2026-12-14 22:02*
+
+12月19日至20日，宁平将成为来自35个国家和地区的1000多名体育舞蹈选手同场竞技的舞台，届时这里将举办一系列亚洲和世界级赛事。
+
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/aoboplu/2026_12_11/potal-hon-400-van-dong-vien-tham-du-giai-dua-xe-dap-quoc-te-mot-duong-dua-hai-quoc-gia-9212599-2439-3430.jpg?w=800&ssl=1&quality=75" alt="老街省文体旅游厅关于2026年“两国一赛道”老街（越南）—河口（中国）国际自行车赛的新闻发布会。图自越通社"></div><p align="center"><em>老街省文体旅游厅关于2026年“两国一赛道”老街（越南）—河口（中国）国际自行车赛的新闻发布会。图自越通社</em></p>
+
+数百名运动员报名参加2026年“两国一赛道”老街（越南）—河口（中国）国际自行车赛
+
+標籤：国际体育舞蹈赛事、宁平、世界体育舞蹈联合会（WDSF）、WDSF拉丁秀舞世界锦标赛、拉丁舞与标准舞青年亚洲锦标赛、体育舞蹈选手、潘显、邓秋香、越南体育舞蹈、华闾古都文化推广
 
 
 ---
@@ -712,13 +712,27 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 
 ---
+### 《至2035年、展望2045年文化外交战略》获批
+
+*2026-12-15 01:22*
+
+越南政府副总理范氏清茶于2026年12月11日签发关于批准《至2035年、展望2045年文化外交战略》的第2429号决定。
+
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_03/vf-5924-4316.jpg?w=800&ssl=1&quality=75" alt="Vincom当代艺术中心与VinFuture基金会代表向参加《绽放 VI》展览的9位艺术家献花致谢。图自VinFuture基金会"></div><p align="center"><em>Vincom当代艺术中心与VinFuture基金会代表向参加《绽放 VI》展览的9位艺术家献花致谢。图自VinFuture基金会</em></p>
+
+《绽放 VI——从实验到现实》展览再现科学知识向现实生活应用转化的历程
+
+標籤：文化外交战略、第2429号决定、文化外交、国家形象、文化软实力、多边文化外交、UNESCO国际合作、文化遗产保护、文化产业、国际文化资源对接
+
+
+---
 ### 新马戏成为全球新趋势
 
 *2026-12-13 20:45*
 
 据越通社报道，当前，全球马戏艺术正经历显著转型。过去，马戏演出通常围绕单一技巧展示进行节目编排；如今，众多演出团体选择将马戏与戏剧、音乐、科技及其他表演形式相融合，不仅丰富了演员的艺术表现力，拓宽了观众的观赏体验，也为演艺市场开辟了新的发展方向。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_11_26/potal-khong-co-vung-cam-trong-quan-ly-xay-dung-giu-gin-ban-sac-lo-lo-chai-4931-5026.jpg?w=800&ssl=1&quality=75" alt="国内外游客纷纷前来探访宣光省龙鼓乡倮倮寨的建筑风貌、自然景观与传统文化之美。图自越通社"></div><p align="center"><em>国内外游客纷纷前来探访宣光省龙鼓乡倮倮寨的建筑风貌、自然景观与传统文化之美。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_11_26%2Fpotal-khong-co-vung-cam-trong-quan-ly-xay-dung-giu-gin-ban-sac-lo-lo-chai-4931-5026.jpg&q=75" alt="国内外游客纷纷前来探访宣光省龙鼓乡倮倮寨的建筑风貌、自然景观与传统文化之美。图自越通社"></div><p align="center"><em>国内外游客纷纷前来探访宣光省龙鼓乡倮倮寨的建筑风貌、自然景观与传统文化之美。图自越通社</em></p>
 
 贯彻落实党中央总书记、国家主席苏林重要指示：将文化发展精神融入山区与边境地区实践
 
@@ -758,7 +772,7 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 *2026-12-10 10:44｜更新：2026-12-10 15:03｜海岩*
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/zlhnwurwq/2026_12_02/screenshot-2026-12-02-143948-9100-7047.png?w=800&ssl=1&quality=75" alt="胡志明市培德精舍(第廿六届) 2026年11月施棺善信芳名录 鸣谢启事"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_02%2Fscreenshot-2026-12-02-143948-9100-7047.png&q=75" alt="胡志明市培德精舍(第廿六届) 2026年11月施棺善信芳名录 鸣谢启事"></div>
 
 胡志明市培德精舍(第廿六届) 2026年11月施棺善信芳名录 鸣谢启事
 
@@ -772,7 +786,7 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 丁晋发（证件姓名：Đinh Tấn Phát），42岁，从事机器操作工作，月收入约1200万元。妻子范氏黄莺，38岁，原是一名幼儿园教师，夫妻育有一名12岁的儿子丁晋富康，目前就读六年级。一家居住在胡志明市安富东坊18街区第19组。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/zdjwptrnw/2026_11_10/img-2288-2149-3478.jpeg?w=800&ssl=1&quality=75" alt="阮氏金菊在医院照料患了癌症的幼儿阮宝日明。求助者供图"></div><p align="center"><em>阮氏金菊在医院照料患了癌症的幼儿阮宝日明。求助者供图</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fzdjwptrnw%2F2026_11_10%2Fimg-2288-2149-3478.jpeg&q=75" alt="阮氏金菊在医院照料患了癌症的幼儿阮宝日明。求助者供图"></div><p align="center"><em>阮氏金菊在医院照料患了癌症的幼儿阮宝日明。求助者供图</em></p>
 
 罹患恶瘤两度手术后瘫痪 男童盼社会善心人士伸援手
 
@@ -800,7 +814,7 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 贯彻落实越南共产党第十四次全国代表大会《文件》精神以及党中央政治局2026年1月7日颁布的关于发展越南文化的第8号《决议》，广宁将文化产业确定为重要增长动力，着力从单纯开发资源转向建设创意生态体系。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_06%2Fpotal-quy-nhon-mo-khong-gian-phat-trien-moi-8843645-29-9656.jpg&q=75" alt="2026年国家旅游年: 嘉莱省接待游客同比增长近30%"></div>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/aoboplu/2026_12_06/potal-quy-nhon-mo-khong-gian-phat-trien-moi-8843645-29-9656.jpg?w=800&ssl=1&quality=75" alt="2026年国家旅游年: 嘉莱省接待游客同比增长近30%"></div>
 
 2026年国家旅游年: 嘉莱省接待游客同比增长近30%
 
@@ -844,15 +858,15 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 潘文江大将会见出席2026年越南国际国防展的各国国防部长
 
-<div align="center"><img src="https://i3.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-sggp.png?w=800&ssl=1&quality=75" alt="SGGP Online"></div><p align="center"><em>SGGP Online</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-sggp.png&q=75" alt="SGGP Online"></div><p align="center"><em>SGGP Online</em></p>
 
-<div align="center"><img src="https://i3.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-dttc.png?w=800&ssl=1&quality=75" alt="SGGP Đầu tư Tài chính"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-dttc.png&q=75" alt="SGGP Đầu tư Tài chính"></div>
 
 SGGP Đầu tư Tài chính
 
-<div align="center"><img src="https://i3.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-thethao.png?w=800&ssl=1&quality=75" alt="SGGP Thể Thao"></div><p align="center"><em>SGGP Thể Thao</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-thethao.png&q=75" alt="SGGP Thể Thao"></div><p align="center"><em>SGGP Thể Thao</em></p>
 
-<div align="center"><img src="https://i3.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-sg-news.png?w=800&ssl=1&quality=75" alt="English Edition"></div><p align="center"><em>English Edition</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-sg-news.png&q=75" alt="English Edition"></div><p align="center"><em>English Edition</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-epaper.jpg&q=75" alt="SGGP Epaper"></div><p align="center"><em>SGGP Epaper</em></p>
 
@@ -950,15 +964,15 @@ quangcaohoavan09@gmail.com;
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-sggp.png&q=75" alt="SGGP Online"></div><p align="center"><em>SGGP Online</em></p>
 
-<div align="center"><img src="https://i3.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-dttc.png?w=800&ssl=1&quality=75" alt="SGGP Đầu tư Tài chính"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-dttc.png&q=75" alt="SGGP Đầu tư Tài chính"></div>
 
 SGGP Đầu tư Tài chính
 
-<div align="center"><img src="https://i3.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-thethao.png?w=800&ssl=1&quality=75" alt="SGGP Thể Thao"></div><p align="center"><em>SGGP Thể Thao</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-thethao.png&q=75" alt="SGGP Thể Thao"></div><p align="center"><em>SGGP Thể Thao</em></p>
 
-<div align="center"><img src="https://i3.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-sg-news.png?w=800&ssl=1&quality=75" alt="English Edition"></div><p align="center"><em>English Edition</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-sg-news.png&q=75" alt="English Edition"></div><p align="center"><em>English Edition</em></p>
 
-<div align="center"><img src="https://i3.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-epaper.jpg?w=800&ssl=1&quality=75" alt="SGGP Epaper"></div><p align="center"><em>SGGP Epaper</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-epaper.jpg&q=75" alt="SGGP Epaper"></div><p align="center"><em>SGGP Epaper</em></p>
 
 由越南新闻与传播部所属报刊局于2023年09月06日 签发第26/GP-CBC号许可证
 
@@ -984,7 +998,7 @@ quangcaohoavan09@gmail.com;
 
 12月14日下午，中国官方表示，发生在该国西北部地区的5.8级地震已造成61人死亡，另有120多人受伤，数千栋房屋倒塌或受损。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_12/potal-chu-tich-quoc-hoi-tran-thanh-man-hoi-dam-voi-chu-tich-hoi-dong-lien-bang-quoc-hoi-lien-bang-nga-7904-7063.jpg?w=800&ssl=1&quality=75" alt="越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社"></div><p align="center"><em>越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_12%2Fpotal-chu-tich-quoc-hoi-tran-thanh-man-hoi-dam-voi-chu-tich-hoi-dong-lien-bang-quoc-hoi-lien-bang-nga-7904-7063.jpg&q=75" alt="越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社"></div><p align="center"><em>越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社</em></p>
 
 越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈
 
@@ -998,7 +1012,7 @@ quangcaohoavan09@gmail.com;
 
 12月14日凌晨，中国西北部发生地震，至少14人遇难。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_12/potal-chu-tich-quoc-hoi-tran-thanh-man-hoi-dam-voi-chu-tich-hoi-dong-lien-bang-quoc-hoi-lien-bang-nga-7904-7063.jpg?w=800&ssl=1&quality=75" alt="越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社"></div><p align="center"><em>越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_12%2Fpotal-chu-tich-quoc-hoi-tran-thanh-man-hoi-dam-voi-chu-tich-hoi-dong-lien-bang-quoc-hoi-lien-bang-nga-7904-7063.jpg&q=75" alt="越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社"></div><p align="center"><em>越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社</em></p>
 
 越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈
 
@@ -1012,7 +1026,7 @@ quangcaohoavan09@gmail.com;
 
 据中新网援引菲律宾媒体12月13日报道，一架直升机当天在菲律宾首都地区蒙廷卢帕市起飞后不久坠毁，机上5人受伤并被送医治疗。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_12/potal-chu-tich-quoc-hoi-tran-thanh-man-hoi-dam-voi-chu-tich-hoi-dong-lien-bang-quoc-hoi-lien-bang-nga-7904-7063.jpg?w=800&ssl=1&quality=75" alt="越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社"></div><p align="center"><em>越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_12%2Fpotal-chu-tich-quoc-hoi-tran-thanh-man-hoi-dam-voi-chu-tich-hoi-dong-lien-bang-quoc-hoi-lien-bang-nga-7904-7063.jpg&q=75" alt="越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社"></div><p align="center"><em>越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社</em></p>
 
 越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈
 
@@ -1026,7 +1040,7 @@ quangcaohoavan09@gmail.com;
 
 据中新网报道， 菲律宾火山地震研究所12月13日表示，坎拉翁火山当天清晨连续发生两次中等强度爆发式喷发，前后历时17分钟。西内格罗斯省两地出现火山灰飘落。目前，该火山维持2级警戒。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_12/potal-chu-tich-quoc-hoi-tran-thanh-man-hoi-dam-voi-chu-tich-hoi-dong-lien-bang-quoc-hoi-lien-bang-nga-7904-7063.jpg?w=800&ssl=1&quality=75" alt="越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社"></div><p align="center"><em>越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_12%2Fpotal-chu-tich-quoc-hoi-tran-thanh-man-hoi-dam-voi-chu-tich-hoi-dong-lien-bang-quoc-hoi-lien-bang-nga-7904-7063.jpg&q=75" alt="越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社"></div><p align="center"><em>越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社</em></p>
 
 越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈
 
@@ -1040,7 +1054,7 @@ quangcaohoavan09@gmail.com;
 
 据新华社消息，据菲律宾媒体13日报道，该国甲米地省日前发生一起运钞车劫案，7名武装人员劫持运钞车并抢走大约2亿菲律宾比索（约合312万美元）的现金，目前案件正在调查中。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_12/potal-chu-tich-quoc-hoi-tran-thanh-man-hoi-dam-voi-chu-tich-hoi-dong-lien-bang-quoc-hoi-lien-bang-nga-7904-7063.jpg?w=800&ssl=1&quality=75" alt="越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社"></div><p align="center"><em>越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_12%2Fpotal-chu-tich-quoc-hoi-tran-thanh-man-hoi-dam-voi-chu-tich-hoi-dong-lien-bang-quoc-hoi-lien-bang-nga-7904-7063.jpg&q=75" alt="越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社"></div><p align="center"><em>越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社</em></p>
 
 越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈
 
@@ -1054,7 +1068,7 @@ quangcaohoavan09@gmail.com;
 
 军工厂爆炸致11死1772伤，爆炸时天空腾起巨大蘑菇云，塞尔维亚宣布全国哀悼三天，两地进入紧急状态，最新情况汇总
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_12/potal-chu-tich-quoc-hoi-tran-thanh-man-hoi-dam-voi-chu-tich-hoi-dong-lien-bang-quoc-hoi-lien-bang-nga-7904-7063.jpg?w=800&ssl=1&quality=75" alt="越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社"></div><p align="center"><em>越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_12%2Fpotal-chu-tich-quoc-hoi-tran-thanh-man-hoi-dam-voi-chu-tich-hoi-dong-lien-bang-quoc-hoi-lien-bang-nga-7904-7063.jpg&q=75" alt="越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社"></div><p align="center"><em>越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社</em></p>
 
 越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈
 
@@ -1068,7 +1082,7 @@ quangcaohoavan09@gmail.com;
 
 据新华社报道，塞尔维亚内务部应急管理部门负责人12月12日说，当天凌晨，首都贝尔格莱德郊区一家军工厂发生剧烈爆炸，已造成人员死亡，另有约700人受伤。目前具体死亡人数尚未公布。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_12/potal-chu-tich-quoc-hoi-tran-thanh-man-hoi-dam-voi-chu-tich-hoi-dong-lien-bang-quoc-hoi-lien-bang-nga-7904-7063.jpg?w=800&ssl=1&quality=75" alt="越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社"></div><p align="center"><em>越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_12%2Fpotal-chu-tich-quoc-hoi-tran-thanh-man-hoi-dam-voi-chu-tich-hoi-dong-lien-bang-quoc-hoi-lien-bang-nga-7904-7063.jpg&q=75" alt="越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社"></div><p align="center"><em>越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社</em></p>
 
 越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈
 
@@ -1082,7 +1096,7 @@ quangcaohoavan09@gmail.com;
 
 据新华社报道，乌克兰总统泽连斯基12月11日晚说，他与美国总统特朗普进行了一次“重要通话”，乌方支持特朗普提出的“节日停火”，同时敦促美方持续对乌提供援助，尤其是“爱国者”防空系统。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_12/potal-chu-tich-quoc-hoi-tran-thanh-man-hoi-dam-voi-chu-tich-hoi-dong-lien-bang-quoc-hoi-lien-bang-nga-7904-7063.jpg?w=800&ssl=1&quality=75" alt="越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社"></div><p align="center"><em>越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_12%2Fpotal-chu-tich-quoc-hoi-tran-thanh-man-hoi-dam-voi-chu-tich-hoi-dong-lien-bang-quoc-hoi-lien-bang-nga-7904-7063.jpg&q=75" alt="越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社"></div><p align="center"><em>越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社</em></p>
 
 越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈
 
@@ -1096,7 +1110,7 @@ quangcaohoavan09@gmail.com;
 
 据新华社报道，美国多个州的政府网站近期遭到网络攻击，美国马里兰州州长韦斯·穆尔12月11日宣布该州进入紧急状态。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_12/potal-chu-tich-quoc-hoi-tran-thanh-man-hoi-dam-voi-chu-tich-hoi-dong-lien-bang-quoc-hoi-lien-bang-nga-7904-7063.jpg?w=800&ssl=1&quality=75" alt="越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社"></div><p align="center"><em>越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_12%2Fpotal-chu-tich-quoc-hoi-tran-thanh-man-hoi-dam-voi-chu-tich-hoi-dong-lien-bang-quoc-hoi-lien-bang-nga-7904-7063.jpg&q=75" alt="越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社"></div><p align="center"><em>越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社</em></p>
 
 越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈
 
@@ -1110,7 +1124,7 @@ quangcaohoavan09@gmail.com;
 
 据新华社报道，塞尔维亚媒体报道，当地时间12月12日凌晨，塞首都贝尔格莱德西南郊区巴里奇地区发生多次爆炸，暂不清楚事故原因。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_12/potal-chu-tich-quoc-hoi-tran-thanh-man-hoi-dam-voi-chu-tich-hoi-dong-lien-bang-quoc-hoi-lien-bang-nga-7904-7063.jpg?w=800&ssl=1&quality=75" alt="越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社"></div><p align="center"><em>越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_12%2Fpotal-chu-tich-quoc-hoi-tran-thanh-man-hoi-dam-voi-chu-tich-hoi-dong-lien-bang-quoc-hoi-lien-bang-nga-7904-7063.jpg&q=75" alt="越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社"></div><p align="center"><em>越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社</em></p>
 
 越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈
 
@@ -1124,7 +1138,7 @@ quangcaohoavan09@gmail.com;
 
 据越通社报道，12月11日，在越南国会主席陈青敏对俄罗斯进行正式访问期间，越南国会副主席、越俄友好议员小组主席阮克定在俄罗斯联邦委员会驻地会见了俄罗斯联邦委员会第一副主席、俄越国会合作工作组主席安德烈·亚茨金（A.V. Yatskin）。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_12/potal-chu-tich-quoc-hoi-tran-thanh-man-hoi-dam-voi-chu-tich-hoi-dong-lien-bang-quoc-hoi-lien-bang-nga-7904-7063.jpg?w=800&ssl=1&quality=75" alt="越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社"></div><p align="center"><em>越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_12%2Fpotal-chu-tich-quoc-hoi-tran-thanh-man-hoi-dam-voi-chu-tich-hoi-dong-lien-bang-quoc-hoi-lien-bang-nga-7904-7063.jpg&q=75" alt="越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社"></div><p align="center"><em>越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社</em></p>
 
 越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈
 
@@ -1138,7 +1152,7 @@ quangcaohoavan09@gmail.com;
 
 据新华社12月12日援引日本共同社报道，日本一架载有3人的小型飞机12月11日在爱媛县附近海域坠毁，机上3人下落不明。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_12/potal-chu-tich-quoc-hoi-tran-thanh-man-hoi-dam-voi-chu-tich-hoi-dong-lien-bang-quoc-hoi-lien-bang-nga-7904-7063.jpg?w=800&ssl=1&quality=75" alt="越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社"></div><p align="center"><em>越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_12%2Fpotal-chu-tich-quoc-hoi-tran-thanh-man-hoi-dam-voi-chu-tich-hoi-dong-lien-bang-quoc-hoi-lien-bang-nga-7904-7063.jpg&q=75" alt="越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社"></div><p align="center"><em>越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社</em></p>
 
 越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈
 
@@ -1152,7 +1166,7 @@ quangcaohoavan09@gmail.com;
 
 当地时间12月11日，英国政府宣布正紧急调查本国公民个人数据从6个国家出入境管理系统中泄露的风险。在面临信息泄露风险的数百万名人员中，有多位是知名政要、英国王室成员以及各大科技集团领导。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_12/potal-chu-tich-quoc-hoi-tran-thanh-man-hoi-dam-voi-chu-tich-hoi-dong-lien-bang-quoc-hoi-lien-bang-nga-7904-7063.jpg?w=800&ssl=1&quality=75" alt="越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社"></div><p align="center"><em>越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_12%2Fpotal-chu-tich-quoc-hoi-tran-thanh-man-hoi-dam-voi-chu-tich-hoi-dong-lien-bang-quoc-hoi-lien-bang-nga-7904-7063.jpg&q=75" alt="越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社"></div><p align="center"><em>越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社</em></p>
 
 越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈
 
@@ -1166,7 +1180,7 @@ quangcaohoavan09@gmail.com;
 
 当地时间12月11日，美国总统唐纳德·特朗普表示，他已与俄罗斯总统弗拉基米尔·普京通电话，俄罗斯领导人同意在节日期间于乌克兰境内实施两阶段停火协议，同时双方还敲定了将于下周交换数千名俄乌战俘的相关协议。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_12/potal-chu-tich-quoc-hoi-tran-thanh-man-hoi-dam-voi-chu-tich-hoi-dong-lien-bang-quoc-hoi-lien-bang-nga-7904-7063.jpg?w=800&ssl=1&quality=75" alt="越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社"></div><p align="center"><em>越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_12%2Fpotal-chu-tich-quoc-hoi-tran-thanh-man-hoi-dam-voi-chu-tich-hoi-dong-lien-bang-quoc-hoi-lien-bang-nga-7904-7063.jpg&q=75" alt="越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社"></div><p align="center"><em>越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社</em></p>
 
 越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈
 
@@ -1194,9 +1208,9 @@ quangcaohoavan09@gmail.com;
 
 据越通社报道，当地时间12月11日晚，正在俄罗斯进行正式访问的越南国会主席陈青敏与夫人阮氏清娥率越南高级代表团会见了越南驻俄罗斯大使馆馆员及旅俄越南人代表。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_12/potal-chu-tich-quoc-hoi-tran-thanh-man-hoi-dam-voi-chu-tich-hoi-dong-lien-bang-quoc-hoi-lien-bang-nga-7904-7063.jpg?w=800&ssl=1&quality=75" alt="越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社"></div><p align="center"><em>越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_15/potal-tong-bi-thu-chu-tich-nuoc-to-lam-gap-tong-thong-phap-emmanuel-macron-786-9592.jpg?w=800&ssl=1&quality=75" alt="越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社"></div><p align="center"><em>越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社</em></p>
 
-越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈
+越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙
 
 標籤：越南、陈青敏、旅俄越南人、海外越南人、国会主席、越南驻俄罗斯大使馆、俄罗斯、苏林、越俄全面战略伙伴关系、越南语教育和民族文化
 
@@ -1208,9 +1222,9 @@ quangcaohoavan09@gmail.com;
 
 据越通社报道，当地时间12月11日上午，越南国会主席陈青敏同俄罗斯联邦国家杜马主席维亚切斯拉夫·沃洛金（Vyacheslav Volodin）在莫斯科共同主持越南国会与俄罗斯国家杜马议会合作委员会第五次会议。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_12/potal-chu-tich-quoc-hoi-tran-thanh-man-hoi-dam-voi-chu-tich-hoi-dong-lien-bang-quoc-hoi-lien-bang-nga-7904-7063.jpg?w=800&ssl=1&quality=75" alt="越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社"></div><p align="center"><em>越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_15/potal-tong-bi-thu-chu-tich-nuoc-to-lam-gap-tong-thong-phap-emmanuel-macron-786-9592.jpg?w=800&ssl=1&quality=75" alt="越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社"></div><p align="center"><em>越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社</em></p>
 
-越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈
+越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙
 
 標籤：越南、国会主席、陈青敏、俄罗斯联邦国家杜马、俄罗斯、维亚切斯拉夫·沃洛金（Vyacheslav Volodin）、莫斯科、越南国会与俄罗斯国家杜马议会合作委员会、总统、弗拉基米尔·普京（Vladimir Putin）
 
@@ -1222,9 +1236,9 @@ quangcaohoavan09@gmail.com;
 
 当地时间12月10日，多国领导人和高级官员陆续抵达美国佛罗里达州，出席二十国集团（G20）领导人峰会。与此同时，美国有关部门展开大规模安保行动。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_12/potal-chu-tich-quoc-hoi-tran-thanh-man-hoi-dam-voi-chu-tich-hoi-dong-lien-bang-quoc-hoi-lien-bang-nga-7904-7063.jpg?w=800&ssl=1&quality=75" alt="越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社"></div><p align="center"><em>越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_15/potal-tong-bi-thu-chu-tich-nuoc-to-lam-gap-tong-thong-phap-emmanuel-macron-786-9592.jpg?w=800&ssl=1&quality=75" alt="越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社"></div><p align="center"><em>越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社</em></p>
 
-越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈
+越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙
 
 標籤：二十国集团峰会、2026年G20峰会、美国特勤局、佛罗里达州、迈阿密、迈阿密国际机场、峰会安保、装甲车、国家元首、执法人员
 
@@ -1236,9 +1250,9 @@ quangcaohoavan09@gmail.com;
 
 12月11日上午，继美股华尔街经历一轮抛售潮之后，亚洲主要股市普遍大幅下跌。当前，投资者对人工智能（AI）基础设施项目的融资能力、投资回报率以及美国继续加息的前景日益感到担忧。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_12/potal-chu-tich-quoc-hoi-tran-thanh-man-hoi-dam-voi-chu-tich-hoi-dong-lien-bang-quoc-hoi-lien-bang-nga-7904-7063.jpg?w=800&ssl=1&quality=75" alt="越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社"></div><p align="center"><em>越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_15/potal-tong-bi-thu-chu-tich-nuoc-to-lam-gap-tong-thong-phap-emmanuel-macron-786-9592.jpg?w=800&ssl=1&quality=75" alt="越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社"></div><p align="center"><em>越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社</em></p>
 
-越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈
+越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙
 
 標籤：美联储（FED）、亚洲市场、原油、期货价格、布伦特原油、美国、西得克萨斯中间基原油（WTI）、霍尔木兹海峡、石油运输活动、抛售
 
@@ -1250,25 +1264,11 @@ quangcaohoavan09@gmail.com;
 
 金融服务巨头信安金融集团（Principal Financial Group）持续多日的系统中断，已迫使包括调味品制造商味好美（McCormick）在内的多家企业宣布启动交易临时冻结期（Blackout Period）。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_12/potal-chu-tich-quoc-hoi-tran-thanh-man-hoi-dam-voi-chu-tich-hoi-dong-lien-bang-quoc-hoi-lien-bang-nga-7904-7063.jpg?w=800&ssl=1&quality=75" alt="越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社"></div><p align="center"><em>越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_15/potal-tong-bi-thu-chu-tich-nuoc-to-lam-gap-tong-thong-phap-emmanuel-macron-786-9592.jpg?w=800&ssl=1&quality=75" alt="越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社"></div><p align="center"><em>越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社</em></p>
 
-越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈
+越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙
 
 標籤：新西兰储备银行、澳大利亚国民银行（NAB）、新西兰、澳大利亚、信安金融集团（Principal Financial Group）、味好美（McCormick）、401(k)退休储蓄计划服务商、网络安全事故、临时冻结退休金账户交易、美国运通（American Express）
-
-
----
-### 最新考古学研究称，大象260万年前就上了古人类的餐桌
-
-*2026-12-11 13:20*
-
-中新网北京12月10日电 (记者 孙自法)国际学术期刊《自然》北京时间12月10日凌晨在线发表一篇考古学论文称，一项研究显示，约260万年前，在非洲埃塞俄比亚，人类远古祖先曾与其他食肉动物争夺象肉。这意味着，大象260万年前就上了古人类的餐桌。
-
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_12/potal-chu-tich-quoc-hoi-tran-thanh-man-hoi-dam-voi-chu-tich-hoi-dong-lien-bang-quoc-hoi-lien-bang-nga-7904-7063.jpg?w=800&ssl=1&quality=75" alt="越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社"></div><p align="center"><em>越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社</em></p>
-
-越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈
-
-標籤：考古学研究、大象、260万年前、古人类、餐桌、自然、埃塞俄比亚、阿法尔地区、象类屠宰、石器
 
 
 ---
@@ -1334,9 +1334,9 @@ quangcaohoavan09@gmail.com;
 
 10月28日上午，国际时事出现美国中期选举的最新动态。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_12/potal-chu-tich-quoc-hoi-tran-thanh-man-hoi-dam-voi-chu-tich-hoi-dong-lien-bang-quoc-hoi-lien-bang-nga-7904-7063.jpg?w=800&ssl=1&quality=75" alt="越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社"></div><p align="center"><em>越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_15/potal-tong-bi-thu-chu-tich-nuoc-to-lam-gap-tong-thong-phap-emmanuel-macron-786-9592.jpg?w=800&ssl=1&quality=75" alt="越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社"></div><p align="center"><em>越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社</em></p>
 
-越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈
+越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙
 
 標籤：唐纳德·特朗普、美国中期选举、选举结果、佛罗里达州、西棕榈滩、安德鲁斯联合基地、民主党、选举舞弊、联邦法官、美国司法部
 
@@ -1348,9 +1348,9 @@ quangcaohoavan09@gmail.com;
 
 据俄罗斯国际新闻通讯社（RIA Novosti）当地时间10月20日报道，俄罗斯外长谢尔盖·拉夫罗夫宣布，俄罗斯愿意与美国谈判，但不会作出政治让步。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_12/potal-chu-tich-quoc-hoi-tran-thanh-man-hoi-dam-voi-chu-tich-hoi-dong-lien-bang-quoc-hoi-lien-bang-nga-7904-7063.jpg?w=800&ssl=1&quality=75" alt="越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社"></div><p align="center"><em>越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈。图自越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_15/potal-tong-bi-thu-chu-tich-nuoc-to-lam-gap-tong-thong-phap-emmanuel-macron-786-9592.jpg?w=800&ssl=1&quality=75" alt="越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社"></div><p align="center"><em>越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社</em></p>
 
-越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈
+越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙
 
 標籤：俄罗斯、美国、谈判、政治让步、莫斯科、华盛顿、经济、财政、乌克兰、穿梭外交
 
@@ -1362,7 +1362,7 @@ quangcaohoavan09@gmail.com;
 
 美国白宫刚公布中国国家主席习近平访美日程，包括在军事基地举行迎接仪式、峰会会谈、国宴以及茶叙等一系列外交活动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_11_04%2F1-5091-9629.jpg&q=75" alt="福克斯新闻更新美国众议院计票结果。"></div><p align="center"><em>福克斯新闻更新美国众议院计票结果。</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cqjwqcadl/2026_11_04/1-5091-9629.jpg?w=800&ssl=1&quality=75" alt="福克斯新闻更新美国众议院计票结果。"></div><p align="center"><em>福克斯新闻更新美国众议院计票结果。</em></p>
 
 標籤：特朗普、习近平、美国、中国、白宫、峰会会谈、双边会谈、正式迎接仪式、国宴、茶叙
 
@@ -1374,7 +1374,7 @@ quangcaohoavan09@gmail.com;
 
 当地时间9月8日晚上，俄罗斯总统弗拉基米尔·普京与美国总统唐纳德·特朗普通电话，商讨解决乌克兰冲突的措施和恢复双边关系的前景。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_11_04%2F1-5091-9629.jpg&q=75" alt="福克斯新闻更新美国众议院计票结果。"></div><p align="center"><em>福克斯新闻更新美国众议院计票结果。</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cqjwqcadl/2026_11_04/1-5091-9629.jpg?w=800&ssl=1&quality=75" alt="福克斯新闻更新美国众议院计票结果。"></div><p align="center"><em>福克斯新闻更新美国众议院计票结果。</em></p>
 
 標籤：弗拉基米尔·普京、唐纳德·特朗普、俄美总统、乌克兰冲突、双边关系、外交接触渠道、史蒂夫·维特科夫、贾里德·库什纳、斡旋努力、人道问题
 

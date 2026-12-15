@@ -280,7 +280,7 @@ VR看似取消了景框與距離，看似讓人擺脫取景、丈量、占有世
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210113029-e7bc9be854e755cc66b2051af1c0a316-mobile.jpg&q=75" alt="（攝影／謝佩穎）"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210003908-44fda0deeaf0ad4fba584596dec26650-w400.jpg&q=75" alt="走進賽夏族心靈宇宙──在paSta'ay十年大祭與矮靈的約定"></div><p align="center"><em>走進賽夏族心靈宇宙──在paSta&#x27;ay十年大祭與矮靈的約定</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261210003908-44fda0deeaf0ad4fba584596dec26650-w400.jpg?w=800&ssl=1&quality=75" alt="走進賽夏族心靈宇宙──在paSta'ay十年大祭與矮靈的約定"></div><p align="center"><em>走進賽夏族心靈宇宙──在paSta&#x27;ay十年大祭與矮靈的約定</em></p>
 
 記者隨著《矮人祭之歌》數位修復版放映，走進位於新竹縣五峰鄉原拍攝地的賽夏矮靈祭場。恰逢十年大祭，我們從祭典的準備期、河邊會議、練歌現場、祭場，最後隨著族人抵達溪邊完成河邊送靈儀式，感受到矮人與賽夏人的約定，百年來根深蒂固。
 
@@ -316,7 +316,7 @@ VR看似取消了景框與距離，看似讓人擺脫取景、丈量、占有世
 
 你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75" alt="有你才有報導者"></div><p align="center"><em>有你才有報導者</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/pencil.png?w=800&ssl=1&quality=75" alt="有你才有報導者"></div><p align="center"><em>有你才有報導者</em></p>
 
 這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
 
@@ -328,11 +328,11 @@ VR看似取消了景框與距離，看似讓人擺脫取景、丈量、占有世
 
 衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75" alt="報導者學院"></div><p align="center"><em>報導者學院</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-desktop.png?w=800&ssl=1&quality=75" alt="報導者學院"></div><p align="center"><em>報導者學院</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75" alt="報導者學院"></div>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-mobile.png?w=800&ssl=1&quality=75" alt="報導者學院"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/ciao.png?w=800&ssl=1&quality=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
 
 
 ---
@@ -636,7 +636,7 @@ paSta'ay近乎肅穆低沉的氛圍，始終帶有獨樹一幟的神祕氣息。
 
 你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75" alt="有你才有報導者"></div><p align="center"><em>有你才有報導者</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/pencil.png?w=800&ssl=1&quality=75" alt="有你才有報導者"></div><p align="center"><em>有你才有報導者</em></p>
 
 這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
 
@@ -648,11 +648,11 @@ paSta'ay近乎肅穆低沉的氛圍，始終帶有獨樹一幟的神祕氣息。
 
 衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75" alt="報導者學院"></div><p align="center"><em>報導者學院</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-desktop.png?w=800&ssl=1&quality=75" alt="報導者學院"></div><p align="center"><em>報導者學院</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75" alt="報導者學院"></div>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-mobile.png?w=800&ssl=1&quality=75" alt="報導者學院"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/ciao.png?w=800&ssl=1&quality=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
 
 
 ---
@@ -888,7 +888,7 @@ MOMO也來了，他掛心這些散落在海外的青年夥伴，因此若有機�
 
 你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75" alt="有你才有報導者"></div><p align="center"><em>有你才有報導者</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/pencil.png?w=800&ssl=1&quality=75" alt="有你才有報導者"></div><p align="center"><em>有你才有報導者</em></p>
 
 這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
 
@@ -900,11 +900,11 @@ MOMO也來了，他掛心這些散落在海外的青年夥伴，因此若有機�
 
 衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75" alt="報導者學院"></div><p align="center"><em>報導者學院</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-desktop.png?w=800&ssl=1&quality=75" alt="報導者學院"></div><p align="center"><em>報導者學院</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75" alt="報導者學院"></div>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-mobile.png?w=800&ssl=1&quality=75" alt="報導者學院"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/ciao.png?w=800&ssl=1&quality=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
 
 
 ---
@@ -1172,7 +1172,7 @@ MOMO也來了，他掛心這些散落在海外的青年夥伴，因此若有機�
 
 <div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-mobile.png?w=800&ssl=1&quality=75" alt="報導者學院"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/ciao.png?w=800&ssl=1&quality=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
 
 
 ---
@@ -1916,7 +1916,7 @@ MOMO也來了，他掛心這些散落在海外的青年夥伴，因此若有機�
 
 台灣以最密集、最嚴苛的海上賽鴿競翔聞名，卻沒有主管機關與法律規範。動保團體的抗議與賽鴿團體的沉默，多年來如平行線。禁止海上賽鴿公投2024年底被中選會駁回後，此事能有更多對話空間嗎？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-header-white.release.svg&q=75" alt="The Reporter Logo"></div><p align="center"><em>The Reporter Logo</em></p>
+<div align="center"><img src="https://www.twreporter.org/images/logo/logo-header-white.release.svg" alt="The Reporter Logo"></div><p align="center"><em>The Reporter Logo</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20241231160921-a89c80eaec2f5373e9afaf65fac156b9-mobile.jpg?w=800&ssl=1&quality=75"></div>
 
@@ -3592,7 +3592,7 @@ Isabelle長期探索生命與檔案之間的交會點，培養皿一直是她創
 
 資深演員、導演張艾嘉所帶領的評審團，選出一份分布平均的得獎名單。不過，無論星光大道、頒獎舞台，融匯華語、粵語、英語、韓語、日語，還有來自馬來西亞、新加坡的聲音，金馬獎匯集各方能量。來自多元背景的電影工作者，將「華語」電影拓展成海納百川的一方江湖。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-header-white.release.svg&q=75" alt="The Reporter Logo"></div><p align="center"><em>The Reporter Logo</em></p>
+<div align="center"><img src="https://www.twreporter.org/images/logo/logo-header-white.release.svg" alt="The Reporter Logo"></div><p align="center"><em>The Reporter Logo</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261123011031-ccde8fa367d4c0ef190404c53d287ba3-mobile.jpg?w=800&ssl=1&quality=75"></div>
 

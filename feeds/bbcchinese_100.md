@@ -32,6 +32,12 @@
 
 習近平隨後表示，「保護主義保護不出新產業、新就業」，強調處理貿易失衡不是要限制貿易，而是擴大合作。他又指各國應避免經濟問題政治化和泛安全化，奉行互利共贏開放戰略的中國「將長期成為各國可靠合作夥伴」。
 
+特朗普還在致詞中表示，美國正尋求與中國達成協議，將原油運往中國煉油廠提煉。
+
+特朗普在致辭時還表示，美國正尋求與中國達成一項能源協議，由美國向中國出口原油，再交由中國煉油廠加工。這顯示能源合作可能成為美中經貿談判的一個切入點。
+
+中國是全球最大的原油進口國，而美國則是全球主要石油生產國之一，若雙方達成協議，將有助擴大美國能源出口，同時為兩國在貿易關係緊張之際創造新的合作空間。
+
 最迫切的挑戰是將於1月10日到期的貿易休戰協議。
 
 這項協議是在雙方經歷一場代價高昂的關稅戰後達成的，讓兩國得以稍作喘息。但協議並未終結雙邊關係核心的激烈競爭，而如今這場角力主要圍繞先進科技展開。
@@ -418,7 +424,7 @@
 
 他指出，特朗普今年早些時候已曾親自接機，而此次G20屬於多邊峰會，並非正式的雙邊國事訪問，因此適用一般外交禮賓慣例。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc7e9%2Flive%2F2329d3f0-f7ae-11f1-b26d-ad117c60d271.png.webp&q=75" alt="Aapple Wong and Shing Xuen smile while on a boat cruise on a river"></div><p align="center"><em>Aapple Wong and Shing Xuen smile while on a boat cruise on a river</em></p>
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c7e9/live/2329d3f0-f7ae-11f1-b26d-ad117c60d271.png.webp?w=800&ssl=1&quality=75" alt="Aapple Wong and Shing Xuen smile while on a boat cruise on a river"></div><p align="center"><em>Aapple Wong and Shing Xuen smile while on a boat cruise on a river</em></p>
 
 「這類安排不一定意味著刻意冷落對方，或降低外交接待規格。」他說。
 

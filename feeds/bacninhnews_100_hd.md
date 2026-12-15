@@ -120,7 +120,7 @@ WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Fdl.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Fgd.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/14/gd.jpg?w=1200&ssl=1&quality=75"></div>
 
 標籤：8930万民众接受定期健康体检和筛查
 
@@ -714,7 +714,7 @@ MViSTA是一套连接越南、泰国、马来西亚和新加坡的国际海底�
 
 （北宁报网）北宁市正从传统的农业生产模式向现代化的绿色农业经济转型。这种转型有助于有效开发各地区的优势，为经济、环境和城市空间之间的增长与和谐发展营造空间。
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/10/kt.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F10%2Fkt.jpg&q=75"></div>
 
 北宁市凤山、朱、陆岸等地的许多柚子种植区都采用越南良好农业规范标准。
 
@@ -730,7 +730,7 @@ MViSTA是一套连接越南、泰国、马来西亚和新加坡的国际海底�
 
 这种分区规划为合理分配投资资源、避免分散发展和提高土地利用效率提供了依据。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/11/ct3.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F11%2Fct3.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F11%2Fct.jpg&q=75"></div>
 
@@ -846,7 +846,7 @@ MViSTA是一套连接越南、泰国、马来西亚和新加坡的国际海底�
 
 按计划，2026年北宁水果节将于2026年12月4日至7日举行，届时将展示、推广、介绍和销售各种水果产品。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/05/kt.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F05%2Fkt.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F05%2Fdl1.jpg&q=75"></div>
 
@@ -900,7 +900,7 @@ MViSTA是一套连接越南、泰国、马来西亚和新加坡的国际海底�
 
 （北宁报网）北宁工业高等专科学校近日被欧洲职业培训卓越网络列入欧洲优秀职业培训和实践机构名录.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Fgd.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/14/gd.jpg?w=1200&ssl=1&quality=75"></div>
 
 北宁工业高等专科学校机电一体化专业学生实习课。
 
@@ -1446,7 +1446,7 @@ AIFC的运营模式对越南国际金融中心建设和运营过程具有重要�
 
 （北宁报网）哈萨克斯坦库鲁尔泰（议会）议长艾别克·达杰拜于当地时间12月8日下午在首都阿斯塔纳主持隆重仪式，欢迎对哈萨克斯坦共和国进行正式访问的越南国会主席陈青敏及越南高级代表团。欢迎仪式结束后，双方举行会谈。
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/09/ct1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F09%2Fct1.jpg&q=75"></div>
 
 越南国会主席陈青敏与哈萨克斯坦议会议长艾别克·达杰拜举行会谈。
 
@@ -1468,7 +1468,7 @@ AIFC的运营模式对越南国际金融中心建设和运营过程具有重要�
 
 此外，两国领导人高度重视教育培训、文化、旅游、青年和民间交流合作，一致同意加强联系，为两国青年一代提供支持，尤其是通过历史文化传统教育和培训合作等方式开展交流。这是增进两国人民友谊、相互了解和联系的重要基础，有助于推动双边关系长期、可持续发展。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/09/bi-thu-nguyen-hong-thai-tiep-chu-tich-singapo-7-chuan.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F09%2Fbi-thu-nguyen-hong-thai-tiep-chu-tich-singapo-7-chuan.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F09%2Fxh.jpg&q=75"></div>
 
@@ -1564,7 +1564,7 @@ AIFC的运营模式对越南国际金融中心建设和运营过程具有重要�
 
 <div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/09/ct1.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/09/bi-thu-nguyen-hong-thai-tiep-chu-tich-singapo-7-chuan.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F09%2Fbi-thu-nguyen-hong-thai-tiep-chu-tich-singapo-7-chuan.jpg&q=75"></div>
 
 標籤：越南电子商务规模将突破370亿美元大关
 
@@ -1738,7 +1738,7 @@ AIFC的运营模式对越南国际金融中心建设和运营过程具有重要�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F03%2Fxh1.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F03%2Fkt3.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/03/kt3.jpg?w=1200&ssl=1&quality=75"></div>
 
 標籤：北宁：农业生产总值约达67万亿越盾
 
@@ -1822,7 +1822,7 @@ AIFC的运营模式对越南国际金融中心建设和运营过程具有重要�
 
 (北宁报网）面对竞争压力以及日益明显的气候变化影响，越南稻米产业正从追求产量转向注重质量、附加值和可持续发展。
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/11/30/kt1-copy-1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F11%2F30%2Fkt1-copy-1.jpg&q=75"></div>
 
 面对竞争压力以及日益明显的气候变化影响，越南稻米产业正从追求产量转向注重质量、附加值和可持续发展。
 
@@ -1854,9 +1854,9 @@ AIFC的运营模式对越南国际金融中心建设和运营过程具有重要�
 
 越南稻米行业协会代表强调，在稻米产业合作链条中，农民是直接从事生产的一方，却也是合作链条中最薄弱的环节，发生不利变化时往往最先遭受损失。因此，要确保这一合作链条可持续发展，需要在合作过程中合理平衡各方利益。在支持农民、提升合作社生产能力的同时，国家还应重点提供资金和市场支持，按照规模化方式重新组织生产，集中应用产后储藏技术和数字技术，以减少损失，提高农民及整个行业链条的效益。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/11/30/kt-copy-1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F11%2F30%2Fkt-copy-1.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/11/30/4-w7a6511-bo-truong-bo-cong-thuong-le-manh-hung-lam-viec-voi-thanh-pho-bac-ninh-bac-ninh-cong-thuong-thu-hut-dau-tu-ha-tang-dien.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F11%2F30%2F4-w7a6511-bo-truong-bo-cong-thuong-le-manh-hung-lam-viec-voi-thanh-pho-bac-ninh-bac-ninh-cong-thuong-thu-hut-dau-tu-ha-tang-dien.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F11%2F30%2Fxh-copy-1.jpg&q=75"></div>
 
@@ -2072,11 +2072,11 @@ SLP在北宁市开工建设一座占地12.7万平方米的双层厂房项目
 
 北江越韩技术高等专科学校是越南参加此次竞赛的3所职业高等专科学校之一。该校参加决赛的2支队伍出色地获得了1个一等奖和1个三等奖。其中，学生郑文进勇和指导教师甲文俊获得一等奖；学生潘垂玲获得和指导教师阮茂德孟获得三等奖。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F09%2Fxh1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/09/xh1.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/09/ct1.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/09/bi-thu-nguyen-hong-thai-tiep-chu-tich-singapo-7-chuan.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F09%2Fbi-thu-nguyen-hong-thai-tiep-chu-tich-singapo-7-chuan.jpg&q=75"></div>
 
 標籤：北宁学生在2026年BRICS中荣获2个奖项
 
@@ -2090,7 +2090,7 @@ Viettel启用两座AI专用数据中心，进一步完善数字基础设施
 
 (北宁报网）12月8日，越南军队电信工业集团（Viettel）正式启用河内安庆数据中心和胡志明市黄花探数据中心。两座数据中心均按照人工智能（AI）专用标准建设，旨在为AI数据处理、模型训练和应用部署提供高性能计算基础设施。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F09%2Fxh1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/09/xh1.jpg?w=1200&ssl=1&quality=75"></div>
 
 Viettel集团董事长兼总经理曹德胜在活动中发表讲话 。
 
@@ -2118,7 +2118,7 @@ Viettel集团董事长兼总经理曹德胜在活动中发表讲话 。
 
 <div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/09/ct1.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/09/bi-thu-nguyen-hong-thai-tiep-chu-tich-singapo-7-chuan.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F09%2Fbi-thu-nguyen-hong-thai-tiep-chu-tich-singapo-7-chuan.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F09%2Fxh.jpg&q=75"></div>
 
@@ -2462,7 +2462,7 @@ TTDI是一套用于评估各项因素和政策的指标体系，旨在衡量这�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F09%2Fxh6.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F09%2Fxh1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/09/xh1.jpg?w=1200&ssl=1&quality=75"></div>
 
 標籤：北宁市体育代表团12月8日夺得三枚全运会金牌
 

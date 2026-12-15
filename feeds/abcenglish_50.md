@@ -1,3 +1,73 @@
+### Big Bash's Indian showcase just the beginning as investors circle
+
+*2026-12-15 06:00｜David Mark*
+
+Cricket Australia is hailing Saturday's Big Bash League match between the Melbourne Renegades and the Perth Scorchers in Chenni a success as it attempts to lure Indian investment via privatisation.
+
+標籤：Cricket、Sport
+
+
+---
+### NSW Minerals Council says 'rogue' silver mine decision will deter investment
+
+*2026-12-15 05:34｜Hamish Cole*
+
+The industry group slams the "shock" decision to reject plans for the Bowdens Silver Mine in Central West NSW as the company behind the project considers a possible legal challenge.
+
+標籤：Silver、Mining Environmental Issues、Public Health
+
+
+---
+### Stock, shifts and systems still disrupted a week on from Woolworths hack
+
+*2026-12-15 05:21｜Bronwyn Herbert and Cam Wilson*
+
+Internal messages seen by the ABC show Woolworths staff are tracking stock by hand and losing shifts days before Christmas, while the company says supply is plentiful.
+
+標籤：Cyber Security、Cyber Crime、AI、AI Ethics
+
+
+---
+### Judge dismisses classified leak case against ex-FBI director James Comey
+
+*2026-12-15 05:21*
+
+A federal judge dismisses a criminal case accusing former FBI director James Comey of authorising a leak of classified information to a journalist.
+
+標籤：World Politics
+
+
+---
+### TAFE NSW latest cyber security victim with information accessed
+
+*2026-12-15 05:01｜Nick Dole*
+
+TAFE NSW has become the latest victim of a cyber security incident, after someone gained unauthorised information about staff and students.
+
+標籤：Cyber Security、Cyber Crime
+
+
+---
+### Queensland government spends $49 million on advertising in one year
+
+*2026-12-15 04:57｜Laura Lavelle*
+
+The opposition has called the timing of the figures, which the government has been repeatedly questioned on for months, an "extraordinary manipulation".
+
+標籤：State and Territory Government、LNP
+
+
+---
+### Video of mother and child's near miss with train prompts warning
+
+*2026-12-15 04:46*
+
+The South Australian transport minister has slammed unsafe behaviour around railway crossings after a mother and child were nearly hit by an oncoming train.
+
+標籤：Road Accidents and Incidents、Public Transport、Trains
+
+
+---
 ### Family waits for answers 14 years after Victorian teen vanishes in bush
 
 *2026-12-15 04:40｜Laura Mayers*
@@ -8,7 +78,7 @@ A Coroners Court hearing has heard about the night when Donny Govan, 16, ran int
 
 
 ---
-### Teenager charged with kidnapping 82-year-old in carjacking faces court
+### Teenager charged with kidnapping 82yo in carjacking faces court
 
 *2026-12-15 04:21｜Rosie Barnett*
 
@@ -18,7 +88,7 @@ A rising teenage basketball star charged with kidnapping over an alleged carjack
 
 
 ---
-### Inquest hears woman urged friend to leave Bali villa after man found dead in pool
+### Woman had no intention of helping man found dead in Bali pool, inquest told
 
 *2026-12-15 04:00｜Jordan Bissell*
 
@@ -175,73 +245,3 @@ Super Rugby Women will have an opportunity to reach new fans with a marquee matc
 The state treasurer says Commonwealth tax changes have pushed Queensland's budget further into the red.
 
 標籤：State and Territory Government
-
-
----
-### Sacked 36ers coach defends team relationship amid 'disconnect' claim
-
-*2026-12-15｜Sophie Holder*
-
-Trevor Gleeson has defended the relationship he had with the Adelaide 36ers playing group, after the club said there had been a growing disconnect between the players and coach in recent weeks.
-
-標籤：Basketball、Sports Coaching、NBL
-
-
----
-### Apprentice bakers and butchers face wage subsidy cuts
-
-*2026-12-14 23:50｜Holly Tregenza*
-
-The federal government is removing bakers, butchers and cooks from the list of apprenticeships eligible for wage subsidies.
-
-標籤：Federal Government、Government and Politics、Federal Parliament、Work、Apprenticeships、Business, Economics and Finance、Hospitality Industry
-
-
----
-### Man charged after allegedly biting and spitting at SA Police officers
-
-*2026-12-14 23:47*
-
-Seven police officers and two police security officers required medical treatment after the man allegedly assaulted them at the Adelaide City Watch House.
-
-標籤：Police、Assault
-
-
----
-### Country town trucks in drinking water as restrictions escalate
-
-*2026-12-14 23:39｜Lily Plass*
-
-Coonamble in western NSW carts water for drinking, washing and watering after restrictions quickly escalate during a heatwave.
-
-標籤：Water Supply
-
-
----
-### Horner may want Ferrari's top job but unlikely to get it, says former F1 boss
-
-*2026-12-14 23:20*
-
-Christian Horner might accept the job of Ferrari team boss but is unlikely to be asked, according to former Formula 1 supremo Bernie Ecclestone.
-
-標籤：Formula 1、Motor Racing、Sport
-
-
----
-### Retailers laud new anti-shoplifting unit in nation's 'retail crime capital'
-
-*2026-12-14 22:35*
-
-Police say 60 per cent of retail crime in Victoria is committed by just 10 per cent of offenders, with thefts becoming more organised and targeted.
-
-標籤：Crime
-
-
----
-### Mitch Marsh signs huge T20 contract worth reported $13m in Pakistan
-
-*2026-12-14 22:24*
-
-The deal would make the Australian T20 captain the highest-paid player in PSL history.
-
-標籤：Cricket、Sport

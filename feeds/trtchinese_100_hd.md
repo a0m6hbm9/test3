@@ -26,55 +26,69 @@
 
 特朗普表示，会议议程将主要聚焦经济问题和人工智能，而非乌克兰冲突。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F10%2F6b1a6b185fb7c92fdd7e5b81%2Foriginal%2Fabbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp&q=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F09%2F6a4fb6131ab706f758ff8642%2Foriginal%2Ff20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg&q=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div><p align="center"><em>部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;</em></p>
 
 
 ---
-### 伊朗：霍尔木兹海峡3艘油轮发生爆炸
+### 无人驾驶汽车时代即将到来
 
-*2026-12-13 14:02*
+*2026-12-15 06:06*
 
-伊朗伊斯兰革命卫队宣布，霍尔木兹海峡3艘油轮触雷后发生爆炸。
+我们将探讨随着特斯拉首款无方向盘、无踏板的自动驾驶汽车在真实路况中投入使用而开启的新时代。在探讨从卡尔·本茨1885年制造的第一辆汽车至今这140年间最激进的变革时，我们将探讨这一变革不仅局限于车辆设计本身，更带来了一场从汽车所有权定义到工厂工人的未来，从方向盘制造商到机器人出租车经济等方方面面的巨大变革。我们将深入探讨从“汽车即产品”到“汽车即服务”这一观念转变的深层含义。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F13%2F6b1e89735fb7c92fdd7e76c6%2Foriginal%2F62e63751-921b-497f-9ebc-c4cf6eb3b463-1797163379372.jpg&q=75" alt="伊朗：霍尔木兹海峡3艘油轮发生爆炸"></div><p align="center"><em>伊朗：霍尔木兹海峡3艘油轮发生爆炸</em></p>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/15/6b20d89fa24536f02a708206/original/e4f5a711-678e-4315-8d8b-cbdbef6dca10-1797314719643.jpg?w=1200&ssl=1&quality=75" alt="无人驾驶汽车时代即将到来"></div><p align="center"><em>无人驾驶汽车时代即将到来</em></p>
 
-伊朗：霍尔木兹海峡3艘油轮发生爆炸。（TRT HABER） / TRT Haber
+没有方向盘，也没有踏板。只有你和人工智能。
 
-伊朗伊斯兰革命卫队在书面声明中表示，昨晚，霍尔木兹海峡以东的一艘油轮和阿曼加奈姆岛以北的两艘油轮触碰水雷后发生爆炸并起火。
+特斯拉已在实际交通中对此进行了测试。这不仅仅是一辆新车，更标志着一场百年变革的开端。
 
-声明称，这三艘油轮当时在美军战机的空中掩护和护航下，试图通过霍尔木兹海峡一条“未经许可”的航线。
+世界上第一辆汽车由卡尔·本茨于1885年制造。当时，没有人能完全预见到它将如何从根本上改变人类的生活。
 
-泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争
+在过去的140年里，汽车经历了巨大的变革。特别是从80年代开始，安全技术迅速被融入汽车系统。2000年代，一些汽车品牌曾宣称：“在我们的车内发生人员死亡的情况几乎是不可能的。” 甚至出现了能够完全自主行驶的车型。但在所有这些发展之中，唯有一样东西始终未变：方向盘和油门、刹车踏板。
 
-埃森科特就任三天 以色列对加沙的致命袭击仍在持续
+特斯拉首次在真实路况下测试了其没有方向盘和油门/刹车踏板的新车型。这不仅仅是一则普通的技术新闻，而是一个从根本上动摇了数百年来“人-机-装配线”这一方程式的转折点。今后，以人工智能和自动驾驶为核心的“机器人汽车”将登上舞台中央。
 
-特朗普敦促尊重普京 英国誓言在G20峰会上"公开点名"俄罗斯
+首先，无方向盘、无踏板的汽车本身就是一项重大突破。但真正的大问题指向了一个更广阔的领域。
 
-美国和以色列2月28日对伊朗发动袭击，战争由此爆发。此后，伊朗限制了霍尔木兹海峡的通行。
+我们几个世纪以来习以为常的汽车文化将会如何？生产方向盘、踏板、仪表盘或座椅的公司将何去何从？支撑所有这些机械连接的系统又将何去何从？
 
-6月，德黑兰与华盛顿达成协议后，霍尔木兹海峡重新开放船舶通行。由于协议未能得到落实，美军7月8日开始对伊朗发动袭击后，海峡再次关闭。
+而或许最关键的问题是：参与这一生产线的组装工作的数十万名工人将如何应对这一新时期？
 
-菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”
+问题实在太多。现在要一一作答几乎是不可能的。但要看今天采取的这些措施带来了多么深刻的变革，还需要时间来验证。
 
-Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
+也许在不久的将来，我们将最热议的话题将是：“拥有汽车”究竟意味着什么？
 
-日本在紧张局势升级之际于俄附近部署远程导弹
+迄今为止，我们买一辆车，去想去的地方，需要时再使用它。我们上班时开的车，会在停车场里等待数小时。回到家后，它也会跟着我们一起休息，闲置数小时之久。
 
-中国已解除对土耳其禽肉及禽制品出口的限制
+特斯拉的新款自动驾驶汽车似乎将改变这一延续百年的习惯。该车搭载了先进的人工智能系统，没有方向盘、油门和刹车。我们只需打开车门，上车，然后让它将我们送往目的地即可。
 
-普京：阿库尤项目正在落实埃尔多安设定的目标
+密切关注汽车行业的人士表示，在新时期，汽车所有权将发生根本性变化。当我们忙于工作时，车辆将凭借其自动驾驶能力和先进的人工智能，为有出行需求的人提供服务。而我们也将从中获利。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F09%2F6a4fb6131ab706f758ff8642%2Foriginal%2Ff20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg&q=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div>
+这里经常以“机器人出租车”为例。拥有此类车辆的人，其主要目的并非“送一个人去某地后，车辆空置数小时”，而是拥有“每天能载客20小时的商用机器”。
 
-部长拜拉克塔尔："土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔"
+最终，“汽车即产品”的观念将被“汽车即服务”的理念所取代。
 
-土耳其表示美国对F-35和F-16的诉求给出了"积极回应"
+在一个以自动化为主导的生产世界中，人力因素将何去何从，这或许是新世纪最令人困扰的问题之一。
 
-土耳其、阿塞拜疆与格鲁吉亚之间建立了三方机制
+汽车行业的“人+机器+装配线”模式将被“机器人+软件+人工智能+更少的人力”模式所取代。但这不仅仅是“减少工人”的问题。工人所从事工作的性质正在发生变化。随着生产一线工人数量的减少，人工智能工程师、电池专家、数据科学家、机器人工程师和芯片设计师等职业的重要性正在日益凸显。
 
-埃尔多安呼吁国际社会确保人道援助畅通进入加沙，推动落实两国方案
+各品牌的目标似乎不再是“每年售出50万辆汽车”，而是“让50万辆汽车尽可能多地运行”。“你卖出了多少辆车？”这个问题将被“你的车辆使用率是多少？”所取代。
 
-土耳其大国民议会议长库尔图尔穆什发表“世界人权日”讯息
+特斯拉的新车型又引发了一个至关重要的问题。
+
+如果没有方向盘，方向盘制造商该何去何从？如果没有踏板，踏板制造商又该如何自处？生产变速箱、仪表盘、排气管和后视镜的企业未来将何去何从？
+
+随着电动汽车的普及，一些原本就已经萎缩的行业正面临第二次严峻考验。当前的发展态势似乎将为汽车行业的某些领域带来难以置信的机遇，而对另一些领域而言，则将构成生存威胁。
+
+在这个我们将开始说“哪辆车来接我？”而非“我的车在哪里？”的新时代，人们也正满怀期待地关注着土耳其将采取怎样的路线图。
+
+有一点是确定的：这不仅仅是一辆车的更替，而是一时代的更替。
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F09%2F6a4fb6131ab706f758ff8642%2Foriginal%2Ff20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg&q=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div><p align="center"><em>部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;</em></p>
 
 
 ---
@@ -512,6 +526,8 @@ Tuesday’s vote endorses a memorandum of understanding signed in November 2019 
 
 在缺乏针对相互竞争的海洋主权主张的谈判的情况下，该争端有陷入外交抗议僵局的风险，而土耳其和利比亚则继续在东地中海巩固其地位。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F10%2F6b1a6b185fb7c92fdd7e5b81%2Foriginal%2Fabbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp&q=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F09%2F6a4fb6131ab706f758ff8642%2Foriginal%2Ff20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg&q=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div><p align="center"><em>部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;</em></p>
 
 
@@ -752,6 +768,8 @@ Turkish FM Hakan Fidan met Mohamed Miftah Takala, Chairman of the High Council o
 
 问题在于，这种介导会拓宽还是狭窄病人被倾听的空间。一个无法相信面前这个人的卫生体系，就不再是一个真正的卫生体系。医学以信任为运行基础，无论多么准确的模型，都无法替代病人的声音。
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F09%2F6a4fb6131ab706f758ff8642%2Foriginal%2Ff20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg&q=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div><p align="center"><em>部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;</em></p>
 
 
@@ -886,13 +904,61 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 
 ---
+### 伊朗：霍尔木兹海峡3艘油轮发生爆炸
+
+*2026-12-13 14:02*
+
+伊朗伊斯兰革命卫队宣布，霍尔木兹海峡3艘油轮触雷后发生爆炸。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F13%2F6b1e89735fb7c92fdd7e76c6%2Foriginal%2F62e63751-921b-497f-9ebc-c4cf6eb3b463-1797163379372.jpg&q=75" alt="伊朗：霍尔木兹海峡3艘油轮发生爆炸"></div><p align="center"><em>伊朗：霍尔木兹海峡3艘油轮发生爆炸</em></p>
+
+伊朗：霍尔木兹海峡3艘油轮发生爆炸。（TRT HABER） / TRT Haber
+
+伊朗伊斯兰革命卫队在书面声明中表示，昨晚，霍尔木兹海峡以东的一艘油轮和阿曼加奈姆岛以北的两艘油轮触碰水雷后发生爆炸并起火。
+
+声明称，这三艘油轮当时在美军战机的空中掩护和护航下，试图通过霍尔木兹海峡一条“未经许可”的航线。
+
+泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争
+
+埃森科特就任三天 以色列对加沙的致命袭击仍在持续
+
+特朗普敦促尊重普京 英国誓言在G20峰会上"公开点名"俄罗斯
+
+美国和以色列2月28日对伊朗发动袭击，战争由此爆发。此后，伊朗限制了霍尔木兹海峡的通行。
+
+6月，德黑兰与华盛顿达成协议后，霍尔木兹海峡重新开放船舶通行。由于协议未能得到落实，美军7月8日开始对伊朗发动袭击后，海峡再次关闭。
+
+菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”
+
+Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
+
+日本在紧张局势升级之际于俄附近部署远程导弹
+
+中国已解除对土耳其禽肉及禽制品出口的限制
+
+普京：阿库尤项目正在落实埃尔多安设定的目标
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F09%2F6a4fb6131ab706f758ff8642%2Foriginal%2Ff20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg&q=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div>
+
+部长拜拉克塔尔："土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔"
+
+土耳其表示美国对F-35和F-16的诉求给出了"积极回应"
+
+土耳其、阿塞拜疆与格鲁吉亚之间建立了三方机制
+
+埃尔多安呼吁国际社会确保人道援助畅通进入加沙，推动落实两国方案
+
+土耳其大国民议会议长库尔图尔穆什发表“世界人权日”讯息
+
+
+---
 ### 特朗普：普京将线上出席G20峰会
 
 *2026-12-13 13:01*
 
 美国总统唐纳德·特朗普表示，俄罗斯总统弗拉基米尔·普京将通过Zoom视频会议，线上出席下周在美国佛罗里达州迈阿密举行的二十国集团（G20）峰会。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F10%2F17%2F6ad2d3dbc15951484910e495%2Foriginal%2F1008e9fe-a4e5-4ac2-931a-d0d0e840c848-1792201691269.jpg&q=75" alt="特朗普：普京将线上出席G20峰会"></div><p align="center"><em>特朗普：普京将线上出席G20峰会</em></p>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/10/17/6ad2d3dbc15951484910e495/original/1008e9fe-a4e5-4ac2-931a-d0d0e840c848-1792201691269.jpg?w=1200&ssl=1&quality=75" alt="特朗普：普京将线上出席G20峰会"></div><p align="center"><em>特朗普：普京将线上出席G20峰会</em></p>
 
 美国邀请普京出席12月的G20峰会；可能与特朗普举行会晤。（路透社）（资料图） / Reuters (Wire)
 
@@ -944,7 +1010,7 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 土耳其总统雷杰普·塔伊普·埃尔多安已动身前往美国，出席二十国集团领导人峰会。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F13%2F6b1e52448e7f716d2a6791f2%2Foriginal%2Fd45cab12-d9e0-49eb-802d-a9795ce1a230-1797149252080.jpg&q=75" alt="埃尔多安总统启程前往美国"></div><p align="center"><em>埃尔多安总统启程前往美国</em></p>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/13/6b1e52448e7f716d2a6791f2/original/d45cab12-d9e0-49eb-802d-a9795ce1a230-1797149252080.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统启程前往美国"></div><p align="center"><em>埃尔多安总统启程前往美国</em></p>
 
 埃尔多安总统赴美出席G20领导人峰会。（AA）（资料图） / Anadolu Agency (Wire)
 
@@ -961,6 +1027,8 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 土耳其强烈谴责针对美国伊斯兰中心的袭击事件
 
 预计埃尔多安总统将在峰会上“增长与放松管制”“能源充裕”和“创新”三个议题的会议中发言，并在峰会期间与二十国集团（G20）成员国及其他受邀国家领导人举行双边会谈。
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
 
 菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”
 
@@ -992,7 +1060,7 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 土耳其外长哈坎·菲丹表示：“在一个由争斗和阵营对立所塑造的国际环境中，土耳其不会被迫在人为设定的选项中作出选择。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F13%2F6b1e3d7efc627b401b30dd6d%2Foriginal%2F17eaa22c-74fe-4acb-82b4-fcda84fb0094-1797143934027.jpg&q=75" alt="菲丹：土耳其不是一个会被迫接受人为设定选项的国家"></div><p align="center"><em>菲丹：土耳其不是一个会被迫接受人为设定选项的国家</em></p>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/13/6b1e3d7efc627b401b30dd6d/original/17eaa22c-74fe-4acb-82b4-fcda84fb0094-1797143934027.jpg?w=1200&ssl=1&quality=75" alt="菲丹：土耳其不是一个会被迫接受人为设定选项的国家"></div><p align="center"><em>菲丹：土耳其不是一个会被迫接受人为设定选项的国家</em></p>
 
 土耳其共和国外交部长哈坎·菲丹（AA）（资料图） / aa
 
@@ -1032,7 +1100,7 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 美国总统唐纳德·特朗普将发生在威斯康星州密尔沃基市一座清真寺的枪击事件称为“可怕”，并称赞制服袭击者者的勇气。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F12%2F6b1d961a97c3f49c06dd9519%2Foriginal%2F05971e28-3379-4776-b466-c32b0bdcbcc6-1797101082757.jpg&q=75" alt="特朗普称密尔沃基清真寺遭枪击事件“可怕”"></div>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/12/6b1d961a97c3f49c06dd9519/original/05971e28-3379-4776-b466-c32b0bdcbcc6-1797101082757.jpg?w=1200&ssl=1&quality=75" alt="特朗普称密尔沃基清真寺遭枪击事件“可怕”"></div>
 
 美国密尔沃基市清真寺遭武装袭击。（AA）（资料图） / Anadolu Agency (Wire)
 
@@ -1084,7 +1152,7 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 土耳其总统雷杰普·塔伊普·埃尔多安与沙特阿拉伯王储穆罕默德·本·萨勒曼通了电话。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F08%2F03%2F6a70ed1ce5b6b5c457546ce3%2Foriginal%2Fbe9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp&q=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/03/6a70ed1ce5b6b5c457546ce3/original/be9772e0-6561-4bcd-997b-96a80d68931b-1785785628801.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统与沙特阿拉伯王储萨勒曼通电话"></div>
 
 埃尔多安总统与沙特阿拉伯王储萨勒曼举行会晤。（AA）（资料图） / َAA
 
@@ -1132,7 +1200,7 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 土耳其共和国外交部强烈谴责针对美国密尔沃基市伊斯兰中心发动的袭击事件，该中心同时也作为清真寺开展活动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F12%2F6b1cf6eafc627b401b30d408%2Foriginal%2Fe1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg&q=75" alt="土耳其强烈谴责针对美国伊斯兰中心的袭击事件"></div>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其强烈谴责针对美国伊斯兰中心的袭击事件"></div>
 
 土耳其共和国外交部。（TRT新闻） / TRT Haber
 
@@ -1180,7 +1248,7 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 土耳其总统雷杰普·塔伊普·埃尔多安将于周一启程前往美国，出席第21届二十国集团（G20）领导人峰会。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F06%2F69d3e30f8c273a09abbdc23a%2Foriginal%2F8e122338-2dc7-48c8-99cf-66adb080dca6-1775493903238.jpg&q=75" alt="埃尔多安总统将前往美国"></div><p align="center"><em>埃尔多安总统将前往美国</em></p>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/04/06/69d3e30f8c273a09abbdc23a/original/8e122338-2dc7-48c8-99cf-66adb080dca6-1775493903238.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统将前往美国"></div><p align="center"><em>埃尔多安总统将前往美国</em></p>
 
 总统雷杰普·塔伊普·埃尔多安 / Anadolu Agency (Wire)
 
@@ -1195,6 +1263,8 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 埃尔多安总统与沙特阿拉伯王储萨勒曼通电话
 
 预计埃尔多安还将在峰会期间与G20成员国及其他受邀国家的领导人举行双边会谈。
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
 
 菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”
 
@@ -1226,7 +1296,7 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 塞尔维亚首都贝尔格莱德以西约30公里的巴里奇镇，一家名为“Prva Iskra”的国防工业工厂凌晨发生剧烈爆炸。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F12%2F6b1cf2035fb7c92fdd7e6c20%2Foriginal%2Fbe0ac2fd-ea41-4006-bb92-811a14d09d8d-1797059075600.jpg&q=75" alt="塞尔维亚一家国防工厂发生剧烈爆炸"></div><p align="center"><em>塞尔维亚一家国防工厂发生剧烈爆炸</em></p>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf2035fb7c92fdd7e6c20/original/be0ac2fd-ea41-4006-bb92-811a14d09d8d-1797059075600.jpg?w=1200&ssl=1&quality=75" alt="塞尔维亚一家国防工厂发生剧烈爆炸"></div><p align="center"><em>塞尔维亚一家国防工厂发生剧烈爆炸</em></p>
 
 塞尔维亚发生爆炸。(AFP) / AFP (Wire)
 
@@ -1243,50 +1313,6 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 由于担心可能发生新的爆炸，火势也可能蔓延至工厂其他区域的爆炸物，当局决定疏散整个巴里奇镇。周边房屋的窗户被震碎，建筑物受损，大批应急救援人员被派往现场。应急部门官员卢卡·乔希奇谈及镇上的情况时说：“几乎没有一栋房屋没有受损。”
 
 根据该公司网站上的信息，这座工厂成立于1938年，是世界上少数拥有自主技术生产高破坏力爆炸物的工厂之一。
-
-菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”
-
-Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
-
-日本在紧张局势升级之际于俄附近部署远程导弹
-
-中国已解除对土耳其禽肉及禽制品出口的限制
-
-普京：阿库尤项目正在落实埃尔多安设定的目标
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F09%2F6a4fb6131ab706f758ff8642%2Foriginal%2Ff20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg&q=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div>
-
-部长拜拉克塔尔："土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔"
-
-土耳其表示美国对F-35和F-16的诉求给出了"积极回应"
-
-土耳其、阿塞拜疆与格鲁吉亚之间建立了三方机制
-
-埃尔多安呼吁国际社会确保人道援助畅通进入加沙，推动落实两国方案
-
-土耳其大国民议会议长库尔图尔穆什发表“世界人权日”讯息
-
-
----
-### 土耳其向索马里表示慰问
-
-*2026-12-12 08:21*
-
-土耳其外交部发表声明称：“对于今天索马里国民军一架直升机在瓦尔奇绍地区坠毁并造成人员伤亡，我们深感悲痛。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F12%2F6b1cf6eafc627b401b30d408%2Foriginal%2Fe1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg&q=75" alt="土耳其向索马里表示慰问"></div><p align="center"><em>土耳其向索马里表示慰问</em></p>
-
-土耳其共和国外交部。（TRT新闻） / TRT Haber
-
-索马里军方一架直升机坠毁，造成13人死亡。
-
-埃尔多安总统抵达美国出席G20领导人峰会
-
-菲丹：土耳其不是一个会被迫接受人为设定选项的国家
-
-埃尔多安总统与沙特阿拉伯王储萨勒曼通电话
-
-“我们对索马里国民军一架直升机在瓦尔奇绍地区坠毁造成的人员死亡深感悲痛。愿真主慈悯遇难者，向索马里政府和人民表示慰问。”
 
 菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”
 
@@ -1416,6 +1442,8 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 阿拉格齐表示，伊朗无意干预伊拉克中央政府与伊拉克库尔德地区政府之间现有的问题，但“如果为实现更大的团结而请求帮助，伊朗愿意提供协助”。
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F09%2F6a4fb6131ab706f758ff8642%2Foriginal%2Ff20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg&q=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div><p align="center"><em>部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;</em></p>
 
 
@@ -1446,13 +1474,57 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 
 ---
+### 土耳其向索马里表示慰问
+
+*2026-12-12 08:21*
+
+土耳其外交部发表声明称：“对于今天索马里国民军一架直升机在瓦尔奇绍地区坠毁并造成人员伤亡，我们深感悲痛。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F12%2F6b1cf6eafc627b401b30d408%2Foriginal%2Fe1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg&q=75" alt="土耳其向索马里表示慰问"></div><p align="center"><em>土耳其向索马里表示慰问</em></p>
+
+土耳其共和国外交部。（TRT新闻） / TRT Haber
+
+索马里军方一架直升机坠毁，造成13人死亡。
+
+埃尔多安总统抵达美国出席G20领导人峰会
+
+菲丹：土耳其不是一个会被迫接受人为设定选项的国家
+
+埃尔多安总统与沙特阿拉伯王储萨勒曼通电话
+
+“我们对索马里国民军一架直升机在瓦尔奇绍地区坠毁造成的人员死亡深感悲痛。愿真主慈悯遇难者，向索马里政府和人民表示慰问。”
+
+菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”
+
+Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
+
+日本在紧张局势升级之际于俄附近部署远程导弹
+
+中国已解除对土耳其禽肉及禽制品出口的限制
+
+普京：阿库尤项目正在落实埃尔多安设定的目标
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F09%2F6a4fb6131ab706f758ff8642%2Foriginal%2Ff20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg&q=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div>
+
+部长拜拉克塔尔："土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔"
+
+土耳其表示美国对F-35和F-16的诉求给出了"积极回应"
+
+土耳其、阿塞拜疆与格鲁吉亚之间建立了三方机制
+
+埃尔多安呼吁国际社会确保人道援助畅通进入加沙，推动落实两国方案
+
+土耳其大国民议会议长库尔图尔穆什发表“世界人权日”讯息
+
+
+---
 ### 土耳其推出国产人工智能模型BİLGE
 
 *2026-12-12 07:00*
 
 这款开放权重的土耳其语大语言模型，在支持本土开发者开发人工智能产品的同时，也能确保敏感数据保留在安全的本地系统中。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F10%2F6b1a6b185fb7c92fdd7e5b81%2Foriginal%2Fabbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp&q=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
 
 BILGE 旨在让公共服务等领域的敏感数据在封闭的内部系统中进行处理。 / Anadolu Agency
 
@@ -1556,6 +1628,8 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 菲丹表示，埃尔多安的外交政策理念优先考虑和平而非冲突、共同点而非分歧。他补充说，在中东地区运用这一理念，有助于为地区和全球的持久稳定奠定基础。
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F09%2F6a4fb6131ab706f758ff8642%2Foriginal%2Ff20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg&q=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div><p align="center"><em>部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;</em></p>
 
 
@@ -1657,6 +1731,8 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 尤马克勒部长补充说，恢复对华出口，特别是对中国需求旺盛的鸡爪的出口，将提高生产商的竞争力，并带来可观的外汇收入。
 
 目前，土耳其和中国官员正在通过中国的“进口食品企业注册系统”简化注册和审批流程，以便尽快恢复对土耳其禽肉及相关产品的出口。
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
 
 菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”
 
@@ -1966,63 +2042,7 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 韩国昨天也曾通报，朝鲜向东部海域发射了数枚短程弹道导弹。
 
-菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”
-
-Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
-
-日本在紧张局势升级之际于俄附近部署远程导弹
-
-中国已解除对土耳其禽肉及禽制品出口的限制
-
-普京：阿库尤项目正在落实埃尔多安设定的目标
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F09%2F6a4fb6131ab706f758ff8642%2Foriginal%2Ff20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg&q=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div>
-
-部长拜拉克塔尔："土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔"
-
-土耳其表示美国对F-35和F-16的诉求给出了"积极回应"
-
-土耳其、阿塞拜疆与格鲁吉亚之间建立了三方机制
-
-埃尔多安呼吁国际社会确保人道援助畅通进入加沙，推动落实两国方案
-
-土耳其大国民议会议长库尔图尔穆什发表“世界人权日”讯息
-
-
----
-### 德国约有2.8万人露宿街头
-
-*2026-12-10 08:34*
-
-据报道，截至2026年初，德国约有52万人无家可归，其中约2.8万人露宿街头。
-
-德国约有2.8万人流落街头 / AFP (Wire)
-
-德国政府发布了《第三次无家可归问题报告》。
-
-报告显示，德国无家可归者人数从2024年的531600人降至2026年的520665人。
-
-报告将未通过租赁合同获得住房权利的人定义为无家可归者。
-
-报告数据显示，453000人居住在公共机构或其他组织运营的设施中。
-
-约40000人没有固定住所，借住在亲属或熟人家中。
-
-另有约28000人没有长期住所，生活在街头或临时收容所。
-
-泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争
-
-埃森科特就任三天 以色列对加沙的致命袭击仍在持续
-
-特朗普敦促尊重普京 英国誓言在G20峰会上"公开点名"俄罗斯
-
-《第三次无家可归问题报告》特别关注了女性面临的无家可归问题。
-
-报告显示，在没有自己的住房、暂时借住在他人家中的无家可归者中，女性占69%。
-
-德国政府计划通过国家行动计划，到2030年消除国内的无家可归现象。
-
-为实现这一目标，联邦政府将与各州政府及市政当局合作，建设更多价格可负担的住房，并支持社会住房项目。
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
 
 菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”
 
@@ -2376,6 +2396,8 @@ TDT在匈牙利首都布达佩斯开设了代表处，此举旨在不仅加强�
 
 然而，《柳叶刀》杂志在2022年12月建议，在“理智的文明”中，社会应对以名称污名化疾病负责，并“严肃谴责这些不可接受的做法”。“采用中性名称是发现病毒及其疾病的第一步，但除非我们改变人类的行为，否则这肯定不会是最终的解决方案。”
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F09%2F6a4fb6131ab706f758ff8642%2Foriginal%2Ff20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg&q=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div><p align="center"><em>部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;</em></p>
 
 
@@ -2481,6 +2503,8 @@ TDT在匈牙利首都布达佩斯开设了代表处，此举旨在不仅加强�
 数世纪前加扎利曾说过：“我亲爱的朋友，你的心是一面抛光的镜子。你必须清除上面堆积的灰尘，因为它是为了反射神圣秘密的光芒而创造的。”
 
 当陵墓上的灰尘和蜘蛛网最终被清除后，加扎利的思想将在世界上得到更多的体现。也许世人在生活和工作上将比以往任何时候都更需要加扎利的教诲。
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F09%2F6a4fb6131ab706f758ff8642%2Foriginal%2Ff20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg&q=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div><p align="center"><em>部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;</em></p>
 
@@ -2651,6 +2675,8 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 马姆达尼表示，纽约是美国文化最多元的大都市，在支持城市多样性的同时，也应加强维系社会不同群体的纽带。
 
 马姆达尼指出，纽约有超过1.7万名突厥裔居民。他表示，很高兴纽约能够举办电影节开幕活动，并对组织者为推广突厥社群的文化遗产和传统所作的努力表示祝贺。
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F09%2F6a4fb6131ab706f758ff8642%2Foriginal%2Ff20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg&q=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div><p align="center"><em>部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;</em></p>
 

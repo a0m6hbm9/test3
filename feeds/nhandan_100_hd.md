@@ -366,15 +366,13 @@
 
 *2026-12-14 22:23｜更新：2026-12-14 22:33｜Nhan Dan Online*
 
-第35届世界脑力锦标赛于12月13日晚在越南圆满落幕。本届赛事共打破4项世界纪录，其中越南选手打破两项。越南代表队团体总分位列第三，较2025年排名上升一位。
-
 <div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD0vXOlzXHKyj_c-TIWOjnb0fAOYYpdSUE5mIc-s7IppIVyN_WmkbT59DTExq9DD2jn7aKC_eM2JOsBbdQDUbZ4F4JDt5YdUvQyOEW-idjaheK7xQJwBsXBfs42AA-MI-ZiJiaNaCoCgCxUhAOF3O-cv/1797174986632649206313922075006864920631392207500686b5c0559f8f153a754ea7174020c0025-online.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
-2026年11月12日星期四 20:54
+2026年12月14日星期一 22:23
 
-越南《人民报》在第十七届“致力于全民大团结事业”新闻奖颁奖仪式上喜获四个奖项
+越南队打破两项世界纪录 位居世界脑力锦标赛团体总分第三
 
-11月11日晚，越南祖国阵线中央委员会与越南人民军总政治局、越南新闻工作者协会在河内联合举行2025—2026年第十七届“致力于全民大团结事业”新闻奖颁奖仪式典礼。
+第35届世界脑力锦标赛于12月13日晚在越南圆满落幕。本届赛事共打破4项世界纪录，其中越南选手打破两项。越南代表队团体总分位列第三，较2025年排名上升一位。
 
 標籤：纪录、世界脑力锦标赛、越南队、教育、'纪录、教育'
 
@@ -404,9 +402,11 @@
 
 <div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD1Lzvg8gSV4gt3FMqd33_oJV1xaGMdvQNAI8q_f3qe6Pw/1-1769.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
-2026年12月15日星期二 11:36
+2026年12月08日星期二 20:57
 
-为期四天的2026年越南国际防务展精彩落幕。此次展会不仅展示了新产品，还展现了越南国防工业从传统生产向自主掌握现代技术转变的历程。
+全球海外越南人大会：发挥越南智慧，传播民族文化特色
+
+12月8日下午，题为“海外越南人社群为增强国家综合实力作出贡献”的第五届全球海外越南人大会在河内开幕。
 
 標籤：元旦、丁未年、春节、安全保障工作、'元旦、'
 
@@ -452,13 +452,15 @@
 
 *2026-12-14 19:33｜更新：2026-12-14 20:55｜Nhan Dan Online*
 
+预计应用数字化转型每年可减少约130万个劳动工时，相当于按照标准工作时间定额计算的683.4名工作人员。
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD3kE4N-Hu8r10arof37VIyel0YBRh2Qd0PsJhl2OdLmSQM0AgpCeKOEEL84v_aO5mTUnNhZ3sdyiINPlRL1HUNcMusQEgjrisPgCIzktSgBmPCfhIj7g9pJOP6nmE0u65M%2Fvnanet-potal-phu-tho-hoan-thanh-100-co-so-du-lieu-vi-tri-viec-lam.jpg.webp&q=75"></div>
 
-2026年12月14日星期一 19:33
+2026年12月08日星期二 13:45
 
-数字化转型使13个部委及机关每年减少130万个劳动工时
+APEC 2027：越南提出科技合作倡议的契机
 
-预计应用数字化转型每年可减少约130万个劳动工时，相当于按照标准工作时间定额计算的683.4名工作人员。
+越南可提议建立区域内大学间应用研究项目联合资助机制，并搭建企业对接平台，以促进技术合作与转让。
 
 標籤：数字化转型、劳动工时、行政审批事项、阮成永、编制削减、'数字化转型、编制削减'
 
@@ -598,11 +600,9 @@
 
 <div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAHSvO_L60TO1pjZOhXSDT3GMS_j-2Xks6SYirqQK0nSxfLWAYeOzhVx1UAYSnuaCFy1glJu3Cz4vGCg1oKOvzdEac0y2GzEfWRcERKZBcDGfVJsTfiotbdk4RdMbL4ymIb2bw0RC25o3IbdCzjsWHna/vnanet-khanh-hoa-phat-trien-kinh-te-tu-nhan-dong-luc-moi-cua-kinh-te-dia-phuong-8166967jpg.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
-2026年12月14日星期一 23:15
+2026年11月30日星期一 16:09
 
-推动胡志明市与澳大利亚达尔文市企业加强合作对接
-
-胡志明市承诺继续改善投资环境，为包括达尔文市乃至澳大利亚企业在内的外国企业扩大在胡志明市的长期、有效投资创造最便利条件。胡志明市人民委员会副主席范功荣在澳大利亚驻胡志明市总领事馆与澳大利亚达尔文市政府14日晚在胡志明市举办的企业对接会上作出了上述表述。
+工厂扩大生产规模，生产线不断升级，数千个就业岗位随之增加，这些变化正为宁平省经济社会发展注入新的动力。在保持工业增长的同时，如何提高就业质量、增加产品附加值，确保工业发展与基础设施建设和生态环境保护相协调，正成为当地面临的挑战。
 
 標籤：第68号决议、经济增长、空间、私营经济、'第68号决议、私营经济'
 
@@ -616,11 +616,11 @@
 
 <div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjU2S_t6OMOdMqnlofMmLvmZRkWG6mec37sRJ5zoWVM14cBW8wBE-_UIMHQNksFfZlMTcYhkWofmdHgLzN9TZtTl5ULFA0ElJwEL1KX0VZ6-Qu1ZChLCByNXtlotzlvZgyV950VHVGk03SzfQsixzcIWap_TVbv-66LFiFj0N90BCf6gkNFrwMQ2nFOuM-Bz7o/viet-nam-len-tieng-ve-hoat-dong-cua-tau-de-ruyter-tai-khu-vuc-quan-dao-hoang-sa-20260604162750-17805675523391846284714.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
-2026年12月03日星期四 14:04
+2026年12月13日星期日 16:02
 
-社论：为推动越新关系全面高效发展注入新动力
+巩固政治互信，深化越南与哈萨克斯坦及俄罗斯联邦的传统友谊
 
-应越南社会主义共和国政府总理黎明兴邀请，新加坡共和国总理黄循财于2026年12月3日对越南进行工作访问。
+2026年12月8日至13日，越南国会主席陈青敏和夫人率领越南高级代表团对哈萨克斯坦共和国和俄罗斯联邦进行的正式访问取得了圆满成功。此访结束后，越南外交部副部长黎氏秋姮就此次访问取得的突出成果以及今后需要重点推进落实的工作方向接受了媒体记者采访。
 
 標籤：越南、东海、航空、航海、自由、越南外交部发言人、'越南、越南外交部发言人'
 
@@ -634,11 +634,11 @@
 
 <div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhHLx67_oaYaJHxTg5e1zB2HkO3i02eaoDnB-9VyY4dbg/laichau.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
-2026年12月08日星期二 15:42
+2026年12月15日星期二 11:17
 
-“V2纯净之美”：传递对自然的热爱，弘扬人文价值
+嘉莱省向2027年APEC非正式高官会与会代表推介地方历史文化价值
 
-画家阮氏金德以自然之美为灵感创作的31幅作品在“V2纯净之美”画展上展出，不仅让观众感受和欣赏艺术之美，也传递积极向善的生活理念，弘扬现代生活中的人文价值。
+日前，作为2027年亚太经合组织（APEC）非正式高官会（ISOM）系列配套活动之一，2027年APEC国家委员会与嘉莱省人民委员会联合为与会代表团组织参观活动，深入了解当地的历史文化价值。
 
 標籤：莱州省、贫困、特困乡、'莱州省、特困乡'
 
@@ -684,11 +684,11 @@
 
 <div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtaoUNIPx5TnSG1C5-m9ok4_-MHfEMfeTWunV1t9K85N-e/1080.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
-2026年12月14日星期一 20:04
+2026年05月14日星期四 18:29
 
-2026年越南国际防务展接待观众近70万人次【视频】
+越南祖国阵线——凝聚民心、汇聚人民意志与力量的核心平台【视频】
 
-12月13日下午，为期4天的2026年越南国际防务展在河内嘉林机场圆满落幕。本届展会于12月10日开幕，期间举办了多项精彩活动，吸引了广大民众和国际友人的关注。
+自5月12日至13日在河内成功召开的越南祖国阵线第十一次全国代表大会（2026—2031年任期）是一次重要的政治社会事件，紧接在越共十四大成功召开以及第十六届国会和2026—2031年任期各级人民议会选举之后举行。
 
 標籤：基建、越南、联合国工业发展组织、可持续发展、'基建、可持续发展'
 
@@ -702,9 +702,11 @@
 
 <div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtamqqJqjXmt4dY13MdRlILpMonOYQBaKfZk5ODxk6Fa0s/1080.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
-2026年06月30日星期二 22:53
+2026年12月14日星期一 20:04
 
-越南救援队已抵达委内瑞拉西蒙玻利瓦尔国际机场，为执行援助委内瑞拉开展震后救灾工作的任务做好充分准备。
+2026年越南国际防务展接待观众近70万人次【视频】
+
+12月13日下午，为期4天的2026年越南国际防务展在河内嘉林机场圆满落幕。本届展会于12月10日开幕，期间举办了多项精彩活动，吸引了广大民众和国际友人的关注。
 
 標籤：河内市、地区生产总值、增长、经济、'河内市、经济'
 
@@ -718,11 +720,9 @@
 
 <div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfF7MTR806Z5YnNKJMcfu161cJLrLgK8Q2RTTF7NtPgmk/1080.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
-2026年05月14日星期四 18:29
+2026年06月30日星期二 22:53
 
-越南祖国阵线——凝聚民心、汇聚人民意志与力量的核心平台【视频】
-
-自5月12日至13日在河内成功召开的越南祖国阵线第十一次全国代表大会（2026—2031年任期）是一次重要的政治社会事件，紧接在越共十四大成功召开以及第十六届国会和2026—2031年任期各级人民议会选举之后举行。
+越南救援队已抵达委内瑞拉西蒙玻利瓦尔国际机场，为执行援助委内瑞拉开展震后救灾工作的任务做好充分准备。
 
 標籤：胡志明主席陵、胡志明主席遗容、游客、'胡志明主席陵、游客'
 
@@ -836,11 +836,11 @@
 
 <div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw7f1TWWvF4YSjFjuzx_MzjQAnM5iVnjmktZkS0Ju5JXTw/action-dung-30.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
-2026年10月18日星期日 20:48
+2026年10月21日星期三 22:56
 
-1.1万余名国内外选手角逐河内马拉松赛 在体育竞技中领略首都文化
+越南文化体育与旅游部领导致信祝贺越南残疾人体育代表团赢得首枚金牌
 
-10月18日上午，来自38个国家和地区以及越南全国200多家跑步俱乐部的1.1万余名选手相聚河内，共同参加2026年VPBank河内国际马拉松赛（VPIM 2026）。
+据越南文化、体育与旅游部消息，在游泳运动员杜青海为越南残疾人体育代表团在第五届亚残运会上出色夺得首枚金牌后，越共中央委员、文化体育与旅游部部长林氏芳清向他致信表示祝贺。
 
 標籤：第十届全国运动会、运动员、比赛、'第十届全国运动会、比赛'
 
@@ -870,9 +870,11 @@
 
 <div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo2UakAD-nfHdP0GAdgQV0xfHkO3i02eaoDnB-9VyY4dbg/01-6059.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
-2026年12月11日星期五 12:04
+2026年12月14日星期一 13:56
 
-12月10日，在对阿根廷进行工作访问期间，由越南国会经济与财政委员会副主任阮友全率领的越南国会代表团与阿根廷国会议员举行工作会谈，就立法、监督及经济财政政策决策等方面交流经验，探讨深化议会关系和经贸合作。
+从英国看2027年APEC：越南知识分子的'大使'使命
+
+2027年越南将第三次担任亚太经济合作组织（APEC）会议东道主。对于海外越南人而言，这一里程碑唤起了一个既熟悉又富有意义的形象：日常生活中的“大使”。
 
 標籤：美国、国际友人、越南常驻联合国代表团、杜雄越、'美国、杜雄越'
 
@@ -886,9 +888,9 @@
 
 <div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwULsfP7eqvRN2EGgFhto610LV6x5kih7ovekUyqF8ouvQmYv8WfiV07v7LqtzHAeiYWEs1NaQDvDBsDLfy9cFgyCrMGb6Vn4ld9ZpM9_HABLv1YysKtuxU5ZpeBUyHLFF23DQf6XrocPPfRFAVYE5TsJsD-BcYVvBbaxUjrCqt0MZCKq_mFHLVZN5lCN63annhv4jSNcWTgnS8LzGvvbRUdTpCk1RNfCdzf9gd5gFU7d6Q/vna-potal-trien-lam-quoc-phong-quoc-te-viet-nam-2026-buoc-tien-ve-khoa-hoc-cong-nghe-va-nang-luc-nghien-cuu-san-xuat-trang-thiet-bi-quan-su-cua-viet.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
-2026年12月11日星期五 12:04
+2026年12月11日星期五 12:22
 
-12月10日，在对阿根廷进行工作访问期间，由越南国会经济与财政委员会副主任阮友全率领的越南国会代表团与阿根廷国会议员举行工作会谈，就立法、监督及经济财政政策决策等方面交流经验，探讨深化议会关系和经贸合作。
+近日，多家以英语和阿拉伯语出版的埃及媒体报道了2026年越南国际防务展，重点关注埃及代表团的参展情况、两国官员之间的会晤以及双方在国防工业领域的合作前景。
 
 標籤：越南、国际防务展、科学技术、军事装备研发、'越南、军事装备研发'
 
@@ -898,15 +900,13 @@
 
 *2026-12-13 22:04｜Nhan Dan Online*
 
-本月13日，2026境外媒体玉林行活动走进广西壮族自治区玉林市容县，来自越南、老挝、泰国、马来西亚、意大利、瑞典等国家的媒体代表参加容县侨乡国际传播中心揭牌仪式。
-
 <div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLFsq1eOBCO6Uc2tdKtajnV1rSFiNMV8i8mbiFn06mq2ipCk1RNfCdzf9gd5gFU7d6Q/261213.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
-2026年11月25日星期三 21:05
+2026年12月13日星期日 22:04
 
-越南呼吁发挥科技作用 服务于和平与可持续发展
+中国容县希望成为广西对接东盟 联通世界的窗口
 
-当地时间11月24日，联合国安全理事会在美国纽约联合国总部举行主题为“快速技术变革时代的冲突解决”的公开辩论会。会议由2026年11月安理会轮值主席国拉脱维亚总统埃德加斯·林克维奇斯主持。
+本月13日，2026境外媒体玉林行活动走进广西壮族自治区玉林市容县，来自越南、老挝、泰国、马来西亚、意大利、瑞典等国家的媒体代表参加容县侨乡国际传播中心揭牌仪式。
 
 標籤：中国、广西、容县、'中国、容县'
 
@@ -964,11 +964,9 @@
 
 <div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhMJG7jVUTaMlGUlSXKUdNJJ_qCQ0WvAxDacU64z4HPug/thu-do.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
-2026年06月04日星期四 20:14
+2026年12月08日星期二 09:33
 
-越共中央总书记、国家主席苏林：致力于生态文明、绿色越南与和平、可持续的海洋
-
-值此世界环境日（5月5日）和世界海洋日（6月8日）之际，越共中央总书记、国家主席苏林已发表了题为“致力于生态文明、绿色越南与和平、可持续的海洋”的署名文章。《人民报》社谨向读者介绍文章全文。
+值此捷克共和国总理安德烈·巴比什对越南进行正式访问之际，双方就访问成果发表了联合声明。
 
 標籤：全国抗战、越南、抗战首都、外交宴会、'全国抗战、外交宴会'
 
@@ -982,11 +980,9 @@
 
 <div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwULBCw_V0Otgf60VSmYUNBaD86kl8oG69pZRPYn6QLoLBK5nnvDd5GOIp4Bzfh0_U4lLbEPD7YE2EM3tdPeFIwEw5NtVXEO4ufmC09EjvJZplbEAehhcZ3-7MZfKb8AKi-dYsglQPrULzJtC7nEzmLx5/vnanet-potal-le-don-tong-bi-thu-chu-tich-nuoc-to-lam-va-phu-nhan-tham-chinh-thuc-nhat-ban.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
-2026年06月04日星期四 20:14
+2026年12月08日星期二 09:33
 
-越共中央总书记、国家主席苏林：致力于生态文明、绿色越南与和平、可持续的海洋
-
-值此世界环境日（5月5日）和世界海洋日（6月8日）之际，越共中央总书记、国家主席苏林已发表了题为“致力于生态文明、绿色越南与和平、可持续的海洋”的署名文章。《人民报》社谨向读者介绍文章全文。
+值此捷克共和国总理安德烈·巴比什对越南进行正式访问之际，双方就访问成果发表了联合声明。
 
 標籤：越南与日本、越日、共同愿景声明、'越南与日本、共同愿景声明'
 
@@ -1116,11 +1112,11 @@
 
 <div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTrE1GvdQWrWoR1zo3DTfgRyCoGJTm2n1YHuhsOqa0vhEw/dsc06664.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
-2026年12月09日星期三 20:55
+2026年12月14日星期一 14:03
 
-从国际游客接待量创新高到保持市场发展势头
+2027年APEC会议前夕安江省富国房地产迎增长新机遇
 
-今年前11个月，越南国际游客接待量创下历史新高，彰显了越南旅游业的吸引力和强劲的突破性增长能力。当前面临的课题是如何充分利用年底旅游旺季，实现增长目标，保持市场发展势头，为下一阶段发展注入可持续动力。
+第一太平戴维斯（Savills）胡志明市研究与咨询部副总监高氏清香在接受《人民报》记者采访时认为，随着一系列重点基础设施项目为迎接2027年亚太经合组织（APEC）领导人非正式会议而加快推进，富国（安江）正步入全新的发展阶段。
 
 標籤：韩国、越南旅游、韩国游客、'韩国、韩国游客'
 
@@ -1170,11 +1166,9 @@
 
 <div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLDOdMENfzhbge-vOhB5mXw1Ky_Uk6-iU1HZxNpFHU4t4pCk1RNfCdzf9gd5gFU7d6Q/1.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
-2026年12月15日星期二 11:01
+2026年12月13日星期日 12:06
 
-越共中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙
-
-当地时间12月14日下午，在美国迈阿密举行的二十国集团（G20）峰会间隙，越共中央总书记、国家主席苏林会见了法国总统埃马纽埃尔·马克龙（Emmanuel Macron）。
+12月11日，越共中央委员、国会副主席阮尹英上将同俄罗斯联邦会议国家杜马国防委员会主席弗拉基米尔·卡萨托诺夫（Vladimir Kasatonov）举行工作会谈。
 
 標籤：越共中央总书记、国家主席苏林、2026年全球技术论坛、VinFuture、二十国集团、G20峰会、'越共中央总书记、G20峰会'
 
@@ -1242,11 +1236,9 @@
 
 <div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLDOdMENfzhbge-vOhB5mXw118mXfIz0AIbhV4S-t8EyrYXdSytlDejmpT9FnXyl3tw/1-2696.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
-2026年12月08日星期二 20:57
+2026年12月15日星期二 11:36
 
-全球海外越南人大会：发挥越南智慧，传播民族文化特色
-
-12月8日下午，题为“海外越南人社群为增强国家综合实力作出贡献”的第五届全球海外越南人大会在河内开幕。
+为期四天的2026年越南国际防务展精彩落幕。此次展会不仅展示了新产品，还展现了越南国防工业从传统生产向自主掌握现代技术转变的历程。
 
 標籤：春季博览会、博览会、政府常务副总理范嘉足、'春季博览会、政府常务副总理范嘉足'
 
@@ -1276,9 +1268,11 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD3yuHxi6tH7otFDvKE0ZLKWsle3dHiRJ5wD6dqAdtiu9g%2F1-9790.jpg.webp&q=75"></div>
 
-2026年12月13日星期日 12:06
+2026年12月15日星期二 11:01
 
-12月11日，越共中央委员、国会副主席阮尹英上将同俄罗斯联邦会议国家杜马国防委员会主席弗拉基米尔·卡萨托诺夫（Vladimir Kasatonov）举行工作会谈。
+越共中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙
+
+当地时间12月14日下午，在美国迈阿密举行的二十国集团（G20）峰会间隙，越共中央总书记、国家主席苏林会见了法国总统埃马纽埃尔·马克龙（Emmanuel Macron）。
 
 標籤：苏林总书记、访美、越美全面战略伙伴、人工智能、数据中心、关键矿产、能源合作、越南国际金融中心、特朗普集团、'苏林总书记
 
@@ -1308,9 +1302,11 @@
 
 <div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLDOdMENfzhbge-vOhB5mXw160U-9AHI_zNc1O1-22K0IZKTu0w0Uej8U_RdlX-nx9A/1-2472.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
-2026年12月13日星期日 12:06
+2026年12月15日星期二 11:01
 
-12月11日，越共中央委员、国会副主席阮尹英上将同俄罗斯联邦会议国家杜马国防委员会主席弗拉基米尔·卡萨托诺夫（Vladimir Kasatonov）举行工作会谈。
+越共中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙
+
+当地时间12月14日下午，在美国迈阿密举行的二十国集团（G20）峰会间隙，越共中央总书记、国家主席苏林会见了法国总统埃马纽埃尔·马克龙（Emmanuel Macron）。
 
 標籤：CFM国际公司总裁、首席执行官、越共中央总书记、国家主席苏林、美国迈阿密市、美国莫德纳、波音公司、'CFM国际公司总裁、波音公司'
 
@@ -1426,9 +1422,11 @@
 
 <div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo3y58yYDKbxTSYpJEH9ruVgHkO3i02eaoDnB-9VyY4dbg/01-6243.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
-2026年12月15日星期二 06:52
+2026年12月14日星期一 00:48
 
-12月14日，阮文广礼节性拜会了老挝人民革命党中央总书记、国家主席通伦·西苏里和老挝国会主席宋赛·西潘敦，与老挝最高人民法院院长派维·西布阿利帕举行会谈。
+越共中央总书记、国家主席苏林会见美国企业及跨国集团代表
+
+当地时间12月13日上午，越共中央总书记、国家主席苏林在美国迈阿密市会见了多家美国企业及跨国集团领导。
 
 標籤：国防安全、立法经验、阮尹英上将、俄罗斯联邦会议国家杜马国防委员会主席、弗拉基米尔·卡萨托诺夫、立法机构、'国防安全、立法机构'
 
@@ -1442,9 +1440,11 @@
 
 <div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo3cWcK00u6sGiCz3EgTtys-HkO3i02eaoDnB-9VyY4dbg/03-6999.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
-2026年12月15日星期二 06:52
+2026年12月15日星期二 11:01
 
-12月14日，阮文广礼节性拜会了老挝人民革命党中央总书记、国家主席通伦·西苏里和老挝国会主席宋赛·西潘敦，与老挝最高人民法院院长派维·西布阿利帕举行会谈。
+越共中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙
+
+当地时间12月14日下午，在美国迈阿密举行的二十国集团（G20）峰会间隙，越共中央总书记、国家主席苏林会见了法国总统埃马纽埃尔·马克龙（Emmanuel Macron）。
 
 標籤：国会主席陈青敏、阮氏青娥、俄罗斯联邦、正式访问、越南国会与俄罗斯联邦国家杜马议会合作委员会第五次会议、'国会主席陈青敏、越南国会与俄罗斯联邦国家杜马议会合作委员会第五次会议'
 
@@ -1620,11 +1620,11 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnT-vu1uMzFaE7POIhQIPU51x-dazIJWSrTyBAFfvOT3wg%2Fvanhoa.jpg.webp&q=75"></div>
 
-2026年12月14日星期一 12:14
+2026年12月15日星期二 11:17
 
-《至2035年、展望2045年文化外交战略》获批
+嘉莱省向2027年APEC非正式高官会与会代表推介地方历史文化价值
 
-越南政府副总理范氏清茶于2026年12月11日签发关于批准《至2035年、展望2045年文化外交战略》的第2429/QĐ-TTg号决定。
+日前，作为2027年亚太经合组织（APEC）非正式高官会（ISOM）系列配套活动之一，2027年APEC国家委员会与嘉莱省人民委员会联合为与会代表团组织参观活动，深入了解当地的历史文化价值。
 
 標籤：越南、匈牙利、克罗地亚、文化外交、慈善活动、越南形象、融入国际、'越南、融入国际'
 
@@ -1638,11 +1638,11 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnSfJAofEAZ2Cgqi7DHFCtgAFxwheYQQ3i8vRjKf2_TH1Q%2Fdenlong.jpg.webp&q=75"></div>
 
-2026年12月14日星期一 12:14
+2026年12月08日星期二 14:17
 
-《至2035年、展望2045年文化外交战略》获批
+国际合作在顺化遗产保护工作中发挥重要作用
 
-越南政府副总理范氏清茶于2026年12月11日签发关于批准《至2035年、展望2045年文化外交战略》的第2429/QĐ-TTg号决定。
+历经战争、自然灾害和岁月变迁，顺化古都的遗产体系一度面临严重损毁和消失的风险。从1981年国际社会发出拯救遗产的呼吁，到1993年顺化古都遗迹群被联合国教科文组织列入《世界遗产名录》，遗产重生之路始终离不开国际社会的重要支持。三十多年来，遗产保护取得的成果也对进一步发挥联合国教科文组织的作用，提升管理能力以及推动遗产保护与可持续发展相结合提出了新的要求。
 
 標籤：艺人、黄方红、巨型灯笼、竹根手工雕刻而成的人脸、游客、会安、灯笼、'艺人、灯笼'
 
@@ -1656,11 +1656,11 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnRsrKUMXv9YnleAel0QkkNv0jTKMoDlWnai0X4K9wQymw%2F1-9298.jpg.webp&q=75"></div>
 
-2026年12月08日星期二 14:08
+2026年12月08日星期二 14:17
 
-越南河粉的故事：从一道美食到文化象征的漫长历程
+国际合作在顺化遗产保护工作中发挥重要作用
 
-继2026年河粉节成功举办后，2027年3月底，该活动将继续在兴安省举行，并推出多项创新举措，既保留民族美食的独特风貌、核心风味和传统特色，又融入现代元素，旨在彰显河粉作为国家文化象征和当代“活态遗产”的价值。
+历经战争、自然灾害和岁月变迁，顺化古都的遗产体系一度面临严重损毁和消失的风险。从1981年国际社会发出拯救遗产的呼吁，到1993年顺化古都遗迹群被联合国教科文组织列入《世界遗产名录》，遗产重生之路始终离不开国际社会的重要支持。三十多年来，遗产保护取得的成果也对进一步发挥联合国教科文组织的作用，提升管理能力以及推动遗产保护与可持续发展相结合提出了新的要求。
 
 標籤：越南、越通社、陈锦秀、2026年工作总结、2027年工作部署、数字化转型、战略信息、新闻传播、人工智能、新闻舆论引导
 
@@ -1674,8 +1674,10 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnQEj7zCwDzmhpnEohyEksPUHkO3i02eaoDnB-9VyY4dbg%2Fhat1.jpg.webp&q=75"></div>
 
-2026年12月13日星期日 14:29
+2026年11月18日星期三 15:12
 
-越南驻中国大使馆12月12日在北京同创始成员共同举行“越南留华青年知识分子网络”（Vietnamese Young Scholars in China – VYSC）成立仪式。
+潭水乡（越南）与大新县（中国）同意共同建设界碑广场
+
+为打造特色景观空间、促进跨境旅游合作，越南高平省潭水乡与中国广西壮族自治区大新县将合作在越南板约瀑布—中国德天瀑布景区53号界碑、835号界碑和835/1号界碑区域共同建设一座界碑广场。
 
 標籤：2026年中文歌曲演唱比赛、越南全国总决赛、颁奖典礼、越中文化艺术交流、'2026年中文歌曲演唱比赛、越中文化艺术交流'

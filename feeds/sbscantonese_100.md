@@ -1,8 +1,16 @@
+### 聖誕烘焙背後故事 達爾文港媽尋找生活新方向
+
+*2026-12-15 16:30*
+
+四年多前與家人移居至達爾文，港媽於今年成功領取牌照創自家烘焙，將日式戚風蛋糕帶到不同家庭。 #sbsaudiopodcast #cantonese #sbscantonese
+
+
+---
 ### 全澳氣溫持續飆升 專家警告首府城市遲早現50度高溫
 
 *2026-12-15 14:15*
 
-最新大型氣候報告警告，澳洲未來二三十年，部份首府城市可能出現攝氏 50 度的極端高溫天氣。 #sbsaudiopodcast #sbscantonese #cantonese
+最新大型氣候報告警告，澳洲未來二、三十年，部份首府城市可能出現攝氏 50 度的極端高溫天氣。 #sbsaudiopodcast #sbscantonese #cantonese
 
 
 ---
@@ -787,11 +795,3 @@ Museum of London 適逢五十周年慶祝，改名為 London Museum 外，亦搬
 *2026-12-03 11:04*
 
 2026 年 12 月 3 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 【全國熱浪】部份地區氣溫破40度 醫護籲民眾留家避暑
-
-*2026-12-03 10:07*
-
-澳洲剛踏入夏季，全國多地隨即出現今季首輪熱浪，預計州及領地均有地區最高氣溫突破攝氏 40 度，影響數以百萬計民眾，當局亦對多處發出極端山火警告。 #sbsaudiopodcast #sbscantonese #cantonese

@@ -46,6 +46,8 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAsif-Ali-Zardari-e1783398991364-1024x682-1.jpg&q=75"></div>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FBeijing-Shanghai-high.jpeg&q=75"></div>
+
 
 ---
 ### 总理就飓风灾害向马尔代夫总统表示慰问
@@ -75,6 +77,8 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 国际会议探讨中巴经济走廊2.0框架下青年机遇与数字化转型
 
 技术部长与华为代表团探讨人工智能网络安全和数字基础设施领域的合作
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FBeijing-Shanghai-high.jpeg&q=75"></div>
 
 北京—上海高铁将再次提速，所有列车将采用时速350公里的“复兴号”动车组
 
@@ -107,6 +111,8 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 国际会议探讨中巴经济走廊2.0框架下青年机遇与数字化转型
 
 技术部长与华为代表团探讨人工智能网络安全和数字基础设施领域的合作
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FBeijing-Shanghai-high.jpeg&q=75"></div>
 
 北京—上海高铁将再次提速，所有列车将采用时速350公里的“复兴号”动车组
 
@@ -152,6 +158,8 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAsif-Ali-Zardari-e1783398991364-1024x682-1.jpg&q=75"></div>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FBeijing-Shanghai-high.jpeg&q=75"></div>
+
 
 ---
 ### 中国武术国际大赛在徐州举行 巴基斯坦青年表现出色
@@ -183,6 +191,8 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAsif-Ali-Zardari-e1783398991364-1024x682-1.jpg&q=75"></div>
 
 技术部长与华为代表团探讨人工智能网络安全和数字基础设施领域的合作
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FBeijing-Shanghai-high.jpeg&q=75"></div>
 
 北京—上海高铁将再次提速，所有列车将采用时速350公里的“复兴号”动车组
 
@@ -222,6 +232,8 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAsif-Ali-Zardari-e1783398991364-1024x682-1.jpg&q=75"></div>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FBeijing-Shanghai-high.jpeg&q=75"></div>
+
 
 ---
 ### 技术部长与华为代表团探讨人工智能网络安全和数字基础设施领域的合作
@@ -255,6 +267,8 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAPP26-011026PM-Islamabad-e1791267739179-768x558-1.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAsif-Ali-Zardari-e1783398991364-1024x682-1.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FBeijing-Shanghai-high.jpeg&q=75"></div>
 
 
 ---
@@ -293,6 +307,8 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 中国武术国际大赛在徐州举行 巴基斯坦青年表现出色
 
 国际会议探讨中巴经济走廊2.0框架下青年机遇与数字化转型
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FBeijing-Shanghai-high.jpeg&q=75"></div>
 
 
 ---
@@ -424,17 +440,113 @@ Al-Yami真诚地感谢并赞赏由其秘书长Sheikh Dr. Muhammad bin Abdul Kari
 
 
 ---
-### 巴基斯坦新闻和广播部部长称总理今日将访问Sohbatpur洪灾灾区
+### 总统在国际人权日重申巴基斯坦对人权的承诺
 
-*2022-09-14*
+*2026-12-10*
 
-<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2022/09/image-102.png?w=1200&ssl=1&quality=75" alt="PM to visit flood-affected areas of Sohbatpur today: Marriyum"></div><p align="center"><em>PM to visit flood-affected areas of Sohbatpur today: Marriyum</em></p>
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/11/asif-ali-zardari-1-1.webp?w=1200&ssl=1&quality=75"></div>
 
-巴通社伊斯兰堡9月14日电 新闻和广播部部长周三表示，总理夏巴兹·谢里夫将于今日视察俾路支省Sohbatpur区洪灾灾区。她在推特上写道，首席坏秘书俾路支省将就洪灾造成的破、对灾民的援助以及正在进行的修复受损基础设施的努力进行简报。她说，总理将会见该地区的洪灾灾民。
+巴通社伊斯兰堡12月10日电 值此国际人权日之际，阿西夫·阿里·扎尔达里总统重申巴基斯坦致力于保护基本人权，确保所有公民无论信仰、种姓或信条，享有平等和正义。
 
-巴基斯坦总理今日将访问俾路支省Sohbatpur的洪灾灾区
+总统在致辞中表示，巴基斯坦与国际社会一道，纪念联合国大会通过《世界人权宣言》78周年。
 
-巴基斯坦国际航空公司为学生提供巴基斯坦-中国之间航班22%的折扣
+扎尔达里总统强调今年的主题是“携手共建人类”，并指出尊严、平等和基本自由的原则与伊斯兰教义相符，伊斯兰教义强调正义、慈悲和尊重人类尊严。
+
+他表示，1973年巴基斯坦宪法是在佐勒菲卡尔·阿里·布托烈士的领导下以协商一致方式通过的，该宪法第8至28条保障了基本权利，为维护公民权利提供了宪法框架。
+
+总统指出，这些宪法条款保障了法律面前人人平等，保护了个人尊严和安全，并维护了宗教自由。他表示，这些保障体现了真纳先生的愿景，即建立一个所有公民享有平等权利和机会的巴基斯坦。
+
+扎尔达里总统强调人权的切实落实，指出衡量承诺的真正标准在于确保遭受暴力的妇女得到保护，儿童享有不受歧视的受教育权，残疾人享有公共服务，以及所有信仰的人享有宗教自由。
+
+他强调，任何权利受到侵犯的人都必须获得司法救济和公平对待。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FSherry-Rehman-1.jpeg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAPP26-011026PM-Islamabad-e1791267739179-768x558-1.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAsif-Ali-Zardari-e1783398991364-1024x682-1.jpg&q=75"></div>
+
+
+---
+### 阿赫桑呼吁公众通过热线举报PSDP项目中的疑似腐败行为
+
+*2026-12-09*
+
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-09-141316-768x347-1.png?w=1200&ssl=1&quality=75"></div>
+
+在纪念国际反腐败日举行的题为“公共支出透明度与问责制”的研讨会上，Ahsan Iqbal 表示，每一位巴基斯坦公民都应积极参与发现资金流失问题，并举报发展资金滥用行为，确保公共资源用于预定用途。
+
+他说：“任何巴基斯坦公民，如果发现PSDP任何项目存在资金挪用行为，都可以在充分信任和保密的情况下向我们举报。我们将对此予以关注，并与研究机构共同开展工作。”
+
+部长表示，计划部已指示相关官员审查反腐败机构收到的投诉，以发现现有监督体系中的漏洞，并解决管理机制存在的薄弱环节。
+
+他强调，当前最大的挑战是加强机构建设，确保机构工作的连续性，并改善机构监督机制，从而消除腐败。
+
+他指出，巴基斯坦的发展预算在2018年和2026年均约为1万亿卢比，但由于通货膨胀，其实际价值已大幅下降，按照2018年的价格计算，目前的购买力仅相当于约3000亿卢比。因此，必须对公共支出的每一卢比进行监督。
+
+对于发展项目中长期存在的腐败问题，他估计，在1000亿卢比的发展预算中，至少可能有1000亿卢比通过不同层级的佣金和回扣流失。
+
+他说，这笔资金原本可以用于建设3万至3.5万所学校，或15所世界一流大学。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FSherry-Rehman-1.jpeg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAPP26-011026PM-Islamabad-e1791267739179-768x558-1.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAsif-Ali-Zardari-e1783398991364-1024x682-1.jpg&q=75"></div>
+
+
+---
+### 巴基斯坦总理誓言彻底根除恐怖主义，将Reko Diq袭击事件肇事者绳之以法
+
+*2026-12-08*
+
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/10/APP26-011026PM-Islamabad-e1791267739179-768x558-3.jpg?w=1200&ssl=1&quality=75"></div>
+
+巴通社伊斯兰堡12月8日电 巴基斯坦总理Shehbaz Sharif周二再次重申，巴基斯坦坚定不移地致力于彻底消除恐怖主义，并呼吁国际社会支持巴基斯坦打击这一威胁。他保证，将把Reko Diq恐怖袭击事件的所有实施者、协助者、教唆者及幕后支持者绳之以法。
+
+总理在由他主持的联邦内阁会议开幕讲话中表示，印度全面参与了这一阴谋，恐怖分子利用阿富汗领土实施了此次袭击。
+
+Shehbaz Sharif向内阁成员介绍了他与澳大利亚总理Anthony Albanese和南非总统Cyril Ramaphosa的电话交谈。他表示，已向两国领导人保证，政府绝不会停止追查此次12月4日恐怖袭击事件的实施者及其协助者、教唆者和幕后支持者。
+
+他说，两国领导人均发表声明谴责此次袭击，并赞扬巴基斯坦武装部队迅速采取行动，成功营救人质，同时向遇难者家属表达慰问。
+
+总理还保证，将及时向两国通报调查进展，并为在巴基斯坦的澳大利亚、南非及其他外国公民提供最高级别的安全保障。
+
+会议与会者为袭击遇难者诵读《古兰经》祈祷词，并默哀一分钟。此次袭击造成巴基斯坦公民及外国公民遇难，其中包括两名南非公民和一名澳大利亚公民。
+
+他表示，整个巴基斯坦社会强烈谴责这一事件，并称自己已前往南非和澳大利亚驻巴基斯坦使馆，对遇难者表示哀悼。
+
+总理还指出，俾路支解放军（BLA）企图破坏俾路支省及整个国家的发展，摧毁人民的未来，巴基斯坦绝不会允许这种情况发生。
+
+Shehbaz Sharif重申，巴基斯坦数十年来在打击恐怖主义过程中已牺牲10万人的生命，并遭受了1500亿美元的经济损失，这一事实也得到了其他国家的认可。
+
+他呼吁国际社会支持巴基斯坦消除恐怖主义，并表示沙特阿拉伯、美国、中国、澳大利亚、南非、英国、法国、俄罗斯等多个国家已发表声明，谴责此次恐怖袭击。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FSherry-Rehman-1.jpeg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAPP26-011026PM-Islamabad-e1791267739179-768x558-1.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAsif-Ali-Zardari-e1783398991364-1024x682-1.jpg&q=75"></div>
+
+
+---
+### 巴基斯坦总统对中国福建省福鼎隧道火灾遇难者表示深切哀悼
+
+*2026-12-07*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F11%2Fasif-ali-zardari-1-1.webp&q=75"></div>
+
+巴通社伊斯兰堡12月5日电 巴基斯坦总统周六对中国福建省福鼎市发生的严重隧道火灾表示深切悲痛。此次火灾造成宝贵生命损失。
+
+他向中国国家习主席及中国人民，特别是此次悲剧中失去亲人的遇难者家属，表达最深切的慰问。
+
+总统表示，巴基斯坦人民与中国兄弟姐妹感同身受，共同分担这一悲痛。
+
+他还表达了对伤者早日全面康复的祝愿，并重申巴基斯坦将在这一艰难时刻坚定地与中国站在一起。
+
+巴基斯坦副总理兼外交部长达尔与埃及外长重申加强双边关系的承诺
+
+巴基斯坦孔子学院教学点赞赏中国对巴基斯坦航天事业的支持，中文学习热度持续上升
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FSherry-Rehman-1.jpeg&q=75"></div>
 
@@ -454,17 +566,49 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 
 ---
-### 巴基斯坦总理今日将访问俾路支省Sohbatpur的洪灾灾区
+### 总理与普京总统誓言将双边关系发展为强有力的经济伙伴关系
 
-*2022-09-14*
+*2026-12-04*
 
-<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2022/09/image-101.png?w=1200&ssl=1&quality=75" alt="PM to visit Balochistan’s flood-hit Sohbatpur today"></div><p align="center"><em>PM to visit Balochistan’s flood-hit Sohbatpur today</em></p>
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/APP68-011226PM-Moscow-768x612-1.jpg?w=1200&ssl=1&quality=75"></div>
 
-巴通社伊斯兰堡9月14日电 巴基斯坦总理夏巴兹今日将访问俾路支省Sohbatpur地区的洪灾灾区。首席秘书俾路支省将向总理简要介绍目前为应对洪灾造成的破坏所做的努力。总理将审查救灾安排，并将与洪灾灾民进行互动。
+巴通社莫斯科12月1日电巴基斯坦和俄罗斯联邦周二表示，双方决心进一步扩大在贸易、农业、能源、钢铁、工程和教育等各领域的双边合作，并承诺将双边关系发展为强有力的经济伙伴关系。
 
-习主席即将访问哈萨克斯坦和乌兹别克斯坦，以加强上海合作组织合作
+总理与俄罗斯总统弗拉基米尔·普京在莫斯科举行会晤，双方讨论了双边关系与合作，并承诺扩大在贸易、教育和多边外交领域的合作。
 
-巴基斯坦新闻和广播部部长称总理今日将访问Sohbatpur洪灾灾区
+总理在开幕致辞中感谢俄罗斯总统并向双方代表团成员致以问候，他表示很高兴访问俄罗斯首都，并强调需要将双边关系发展为经济合作，称之为“双赢”。
+
+总理夏巴兹·夏巴兹·谢赫巴兹携副总理兼外交部长穆罕默德·伊沙克·达尔参议员、陆军参谋长兼国防军总司令赛义德·阿西姆·穆尼尔元帅及其他代表团成员访问俄罗斯。
+
+巴基斯坦总理向俄罗斯总统发出邀请，希望他能在方便的时候对巴基斯坦进行双边访问，并出席明年在伊斯兰堡举行的上海合作组织峰会。总理还请求俄罗斯在峰会举办方面提供指导和支持。
+
+普京总统对巴基斯坦总理的来访表示欢迎，感谢他接受俄罗斯的邀请并率领庞大的代表团出访，并表示希望此次访问取得丰硕成果。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FSherry-Rehman-1.jpeg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAPP26-011026PM-Islamabad-e1791267739179-768x558-1.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAsif-Ali-Zardari-e1783398991364-1024x682-1.jpg&q=75"></div>
+
+
+---
+### 巴基斯坦总理将于12月4日访问伊朗，出席在德黑兰举行的第十八届经济合作组织峰会
+
+*2026-12-03*
+
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/APP51-291126PM-Islamabad-768x569-1.jpg?w=1200&ssl=1&quality=75"></div>
+
+巴通社伊斯兰堡12月3日电总理穆罕默德·夏巴兹·谢里夫将于2026年12月4日访问伊朗伊斯兰共和国，出席在德黑兰举行的第十八届经济合作组织（ECO）峰会。
+
+根据巴基斯坦外交部发布的新闻稿，此次峰会将在德黑兰举行，主题为“通过加强团结与一体化，共建繁荣的经济合作组织区域”。
+
+峰会期间，谢里夫总理将分享巴基斯坦对关键区域和全球挑战的看法，重申巴基斯坦对近期通过的《2035年经济合作战略目标》的承诺，并倡导加强区域内贸易、交通互联互通、能源合作以及可持续和气候适应型发展。
+
+总理还将在峰会期间与伊朗总统马苏德·佩泽什基安博士和其他经济合作组织领导人举行双边会晤，讨论共同关心的问题，并探讨在经济合作组织区域内加强合作的机会。
+
+总统：为维护国家安全消灭恐怖分子势在必行
+
+总理强调加强巴基斯坦与俄罗斯企业间联系和投资合作
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FSherry-Rehman-1.jpeg&q=75"></div>
 
@@ -484,30 +628,68 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 
 ---
-### 巴基斯坦国际航空公司为学生提供巴基斯坦-中国之间航班22%的折扣
+### 巴基斯坦与俄罗斯设定2030年双边贸易额达50亿美元的目标
 
-*2022-09-14*
+*2026-12-02*
 
-<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2022/09/image-103.png?w=1200&ssl=1&quality=75" alt="PIA offers 22 percent discount for students on flights between Pakistan-China"></div><p align="center"><em>PIA offers 22 percent discount for students on flights between Pakistan-China</em></p>
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/APP67-011226PM-Moscow-1.jpg?w=1200&ssl=1&quality=75"></div>
 
-巴通社北京9月14日电 巴基斯坦国际航空公司(PIA)将学生折扣从10%提高到15%，并额外增加了7%的附加费折扣，使巴基斯坦和中国之间的航班总共折扣约22%。航空官员周三在接受巴通社的采访时发布，该公司还将学生的行李限额提高到80公斤。值得一提的是，由于西安和北京的机场因新冠肺炎预防措施而关闭国际航班，巴基斯坦航空公司在中断6个月后恢复了巴基斯坦和中国之间的航班。6月20日，巴基斯坦国际航空公司的一架专机首批巴基斯坦学生从伊斯兰堡送到了中国西安。这些学生因为新冠肺炎而回不了中国。大量因新冠肺炎旅行限制而滞留巴基斯坦的巴基斯坦学生已经开始抵达中国复学。
+巴通社莫斯科12月2日电Pakistan和俄罗斯联邦已同意扩大两国经济伙伴关系，计划到2030年将双边贸易额提高至50亿美元，并承诺进一步加强在能源、区域互联互通、农业、工业、科学技术、教育以及人文交流等领域的合作。
 
-巴基斯坦新闻和广播部部长称总理今日将访问Sohbatpur洪灾灾区
+双方在克里姆林宫举行的会谈中达成上述共识。俄罗斯总统Vladimir Putin与正在俄罗斯进行为期四天正式访问的巴基斯坦总理Shehbaz Sharif举行了小范围会谈和代表团级会谈。
 
-三名士兵接受殉难，挫败了Kharlachi的恐怖袭击,巴基斯坦三军公共关系部
+巴基斯坦副总理兼外交部长Senator Mohammed Ishaq Dar、陆军参谋长兼国防军司令Field Marshal Syed Asim Munir以及多位联邦部长陪同总理参加会谈。
+
+俄罗斯总统Vladimir Putin热情欢迎总理及其代表团。Shehbaz Sharif强调，此次访问体现了两国进一步推动双边关系迈向更高水平、实现更加务实合作的共同决心。
+
+两国领导人全面回顾了双边关系的各个方面，并对两国关系持续向好的发展势头表示满意。双方认为，定期开展高层互访是推动双边关系发展的重要动力。
+
+会谈结束后，双方还签署了多个领域的协议和谅解备忘录，以进一步完善双边合作框架。
+
+为推动双边贸易增长，两国领导人对近期巴俄政府间委员会会议达成的《经济合作计划》表示欢迎。
+
+双方还就共同关心的地区和国际问题交换了意见，并强调维护地区和平与稳定的重要性。
+
+总统Vladimir Putin赞赏Pakistan在美国与伊朗之间开展的建设性和真诚调解努力，并对最终促成《伊斯兰堡谅解备忘录》表示肯定。
+
+双方同意继续在联合国和上海合作组织等多边平台保持密切协调与合作。
+
+总理Shehbaz Sharif邀请总统Vladimir Putin于2027年访问巴基斯坦，出席由巴基斯坦主办的上海合作组织成员国元首理事会峰会。总统Vladimir Putin对巴基斯坦担任上海合作组织轮值主席国表示良好祝愿，并承诺俄罗斯将给予全力支持。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FSherry-Rehman-1.jpeg&q=75"></div>
-
-Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAPP26-011026PM-Islamabad-e1791267739179-768x558-1.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAsif-Ali-Zardari-e1783398991364-1024x682-1.jpg&q=75"></div>
 
-中国电动汽车制造商助力东南亚构建本地供应链
 
-中国武术国际大赛在徐州举行 巴基斯坦青年表现出色
+---
+### 塔拉尔： 巴基斯坦与孟加拉国媒体合作对加强双边关系至关重要
 
-国际会议探讨中巴经济走廊2.0框架下青年机遇与数字化转型
+*2026-12-01*
 
-技术部长与华为代表团探讨人工智能网络安全和数字基础设施领域的合作
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-29-at-23.49.24.jpeg?w=1200&ssl=1&quality=75"></div>
+
+巴通社拉合尔11月29日电 巴基斯坦联邦新闻与广播部长阿塔乌拉·塔拉尔周日表示，巴基斯坦与孟加拉国之间的媒体合作对于加强两国友好关系、促进相互了解至关重要。
+
+他是在巴基斯坦报纸编辑委员会（CPNE）为欢迎来访的孟加拉国媒体代表团而举办的晚宴上发表上述讲话的。
+
+部长在欢迎来访记者时说：“我们已经等了你们多年。你们终于回到了自己的家。”
+
+他表示，拉合尔热烈欢迎各位来宾，并补充说，他们的来访令巴基斯坦人民和政府感到非常高兴。
+
+部长表示，促进两国记者之间的交流互动将有助于增进相互了解，加强两国人民之间的联系。
+
+他表示，孟加拉国媒体代表团的来访是促进两国媒体关系发展的积极进展，并补充说，巴基斯坦和孟加拉国媒体机构在合作和专业经验交流方面拥有广阔的机遇。
+
+他指出，两国记者可以在宣传彼此的社会、文化和国家事务方面发挥重要作用。
+
+这位部长表示，巴基斯坦渴望进一步加强与孟加拉国的友好关系，并扩大各领域的合作。
+
+他谈到不断发展的数字媒体格局时表示，提供真实信息和倡导负责任的新闻报道的重要性显著提升。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FSherry-Rehman-1.jpeg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAPP26-011026PM-Islamabad-e1791267739179-768x558-1.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAsif-Ali-Zardari-e1783398991364-1024x682-1.jpg&q=75"></div>

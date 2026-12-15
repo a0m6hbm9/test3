@@ -1,8 +1,16 @@
+### 聖誕烘焙背後故事 達爾文港媽尋找生活新方向
+
+*2026-12-15 16:30*
+
+四年多前與家人移居至達爾文，港媽於今年成功領取牌照創自家烘焙，將日式戚風蛋糕帶到不同家庭。 #sbsaudiopodcast #cantonese #sbscantonese
+
+
+---
 ### 全澳氣溫持續飆升 專家警告首府城市遲早現50度高溫
 
 *2026-12-15 14:15*
 
-最新大型氣候報告警告，澳洲未來二三十年，部份首府城市可能出現攝氏 50 度的極端高溫天氣。 #sbsaudiopodcast #sbscantonese #cantonese
+最新大型氣候報告警告，澳洲未來二、三十年，部份首府城市可能出現攝氏 50 度的極端高溫天氣。 #sbsaudiopodcast #sbscantonese #cantonese
 
 
 ---
@@ -387,11 +395,3 @@ From food relief to trauma-informed support for children — Australia's communi
 *2026-12-09 15:07*
 
 聖誕及新年旅遊旺季即將來臨，市民出外旅遊前，除了檢查護照有效期及辦妥簽證外，還有哪些細節需要留意？ #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 黑斑、雀斑點樣去？拆解美白護膚迷思
-
-*2026-12-09 12:00*
-
-臉上出現黑斑或雀斑，不少人會感到困擾，尤其女士更希望透過護膚產品改善膚色。市面上美白淡斑產品種類繁多，哪些成份真正有效？又是否適合不同膚質使用？ #sbsaudiopodcast #sbscantonese #cantonese

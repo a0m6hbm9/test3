@@ -1,3 +1,103 @@
+### eClass system goes offline after 'malicious attack'
+
+*2026-12-15 13:47*
+
+added by RTHK
+
+eClass system goes offline after 'malicious attack'
+
+2026-12-15 HKT 13:47
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881586_1_20261215121544.jpg?w=800&ssl=1&quality=75" alt="An online photo shows a school laying out in a message to readers the reasons the eClass system is unavailable."></div>
+
+An online photo shows a school laying out in a message to readers the reasons the eClass system is unavailable.
+
+An online electronic learning and school administration platform used by institutions and parents has suffered abnormal connectivity problems, with some campuses issuing notices to say the system is having issues on Tuesday. Some parents who tried to log in on Tuesday morning were unable to do so, getting instead screen messages stating that the server could not be connected and to try again later. One school posted a notice on its website saying the eClass system had a security problem. The notice said a malicious attack was found on Monday and that, after further investigation and a risk assessment, more time was needed for security checks and related work in order to safeguard school systems and data. The school said it would switch to paper-based roll calls instead of using the system. Other schools also told parents that the system was down and would be suspended for the whole of Tuesday.
+
+Edited by Edmond Fong
+
+
+---
+### Xi meets leaders of UK, France on G20 sidelines
+
+*2026-12-15 13:27｜Edmond Fong*
+
+added by RTHK
+
+Xi meets leaders of UK, France on G20 sidelines
+
+2026-12-15 HKT 13:27
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881594_1_20261215132725.jpg?w=800&ssl=1&quality=75" alt="President Xi Jinping told UK Prime Minister Andy Burnham that China and Britain should enhance strategic communication on major issues concerning world peace and stability. Photo: Reuters"></div>
+
+President Xi Jinping told UK Prime Minister Andy Burnham that China and Britain should enhance strategic communication on major issues concerning world peace and stability. Photo: Reuters
+
+President Xi Jinping on Monday held talks with the leaders of Britain and France on the sidelines of the G20 summit in Florida, highlighting stronger cooperation. In his meeting with British Prime Minister Andy Burnham, Xi said China and the UK should deepen trade and investment cooperation in areas including finance, biomedicine, new energy and artificial intelligence. The president said mutual respect is the cornerstone of positive interaction among major countries, and that historical experience shows that advancing mutually beneficial cooperation between the two nations based on mutual respect best serves their common interests, according to Xinhua News Agency. Xi also said the international situation is complex and volatile and global challenges keep emerging, so China and Britain – as permanent members of the UN Security Council – need to shoulder their responsibilities as major countries and enhance strategic communication on major issues concerning world peace and stability. Burnham said London attaches great importance to its relations with Beijing, and his country – which will assume the G20 presidency next year – looks forward to close coordination and cooperation. The two leaders also discussed the Ukraine crisis and other matters of mutual concern. Meanwhile, the UK government announced that Premier Li Qiang will visit Britain in January, the highest-level trip by a Chinese official in over a decade. Separately, Xi told French President Emmanuel Macron that China and France should jointly tackle global challenges such as AI governance, energy security and climate change. Xi also said China welcomes more French enterprises and products into the Chinese market, and supports enterprises of the two countries in tapping emerging cooperation potential in energy transition, green development, AI, quantum technology and the silver economy. He added that cultivating sound relations between China and the European Union benefits both sides and is vital to building an equal and orderly multipolar world and safeguarding world peace and stability. Macron, for his part, said France attaches great importance to its relations with China and will adhere to the one-China policy. (Xinhua and agencies)
+
+Edited by Tony Sabine
+
+
+---
+### Parents urged to set clear screen-time limits for kids
+
+*2026-12-15 13:20*
+
+added by RTHK
+
+Parents urged to set clear screen-time limits for kids
+
+2026-12-15 HKT 13:20
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881590_1_20261215124708.jpg?w=800&ssl=1&quality=75" alt="Around 80 percent of secondary students and 40 percent of primary pupils have been found to spend over two hours a day on electronic devices. Photo: RTHK"></div>
+
+Around 80 percent of secondary students and 40 percent of primary pupils have been found to spend over two hours a day on electronic devices. Photo: RTHK
+
+Health authorities are urging families to set clearer screen-time limits after a Department of Health report warned that prolonged use was associated with addiction, poor sleep and other health risks among schoolchildren. The findings come from the "Report of the Advisory Group on Health Effects of Screen and Social Media Use for Children and Adolescents", whose key results were released on Tuesday. The report found that about 80 percent of secondary students and 40 percent of primary students spend more than two hours a day on screens for entertainment. Separately, 2024 data showed that 10- to 14-year-olds average about 14 hours a week on online social activities, while 15- to 24-year-olds average about 20 hours. Chuang Shuk-kwan, convenor of the advisory group, said students with prolonged screen time have higher rates of obesity, shorter sleep duration and higher risks of smoking, drinking or substance abuse. "I think the trend of excessive use [of screens for] more than two hours [is] not only [a trend] in Hong Kong, [but also] it’s a global trend," she said. "We would like to alert the general public of this phenomenon and would try to help parents understand the situation and help their children." To help families manage device use, Chuang suggested that parents and carers draw up family agreements with adolescents on electronic screen use, increase non-screen parent-child activities, maintain balanced daily routines, provide guidance and support and lead by example. The department’s age-specific guidance says children under two should avoid all screen devices, while those aged two to five should be limited to a maximum of one hour per day. For children aged six to 18, recreational screen time should be limited to less than two hours per day. "I understand [that] many parents in Hong Kong are very busy, but I would like to draw their attention to the potential harm of this indiscriminate use of screen[s] for their children as a pacifier or as a background or [to] use them as a reward," she said. "This would potentially harm their children, so I would hope [for] them to try to use other activities [and] arrange other activities for them instead of using screen[s]." On social media, the department does not recommend that preschool children and primary school students use such platforms, nor does it recommend that parents register accounts for their children. Children should wait until they are mentally mature and possess the relevant knowledge, attitudes and skills before using social media, the department added.
+
+Edited by Tony Sabine
+
+
+---
+### Cyberattack hits supply chain for Woolworths
+
+*2026-12-15 13:10*
+
+added by RTHK
+
+Cyberattack hits supply chain for Woolworths
+
+2026-12-15 HKT 13:10
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881591_1_20261215124958.jpg?w=800&ssl=1&quality=75" alt="Shelves that are usually laden with products are almost barren at a Woolworths supermarket in Melbourne. Photo: Reuters"></div>
+
+Shelves that are usually laden with products are almost barren at a Woolworths supermarket in Melbourne. Photo: Reuters
+
+Australian supermarket giant Woolworths on Tuesday said it was facing disruption to supplies of meat, fruit, vegetables and milk following a major cyberattack affecting millions of customers. Shelves typically packed with fresh produce were bare at some of its branches in Sydney, with a sign blaming "criminal cyberattacks". Woolworths – one of Australia's largest supermarket chains – said last week that hackers had accessed a database containing 14 million customer records, potentially one of the largest breaches in the nation's history. The chain said customers' names, addresses and dates of birth had been accessed, among other data. Its physical stores are open but its online sales platform remained inaccessible as of Tuesday. The firm has said it was forced to shut down a number of its systems to protect customers, leading to the supply delays. "Our stores are currently experiencing gaps in supply of groceries," a spokesperson said. Shops in the state of Queensland and the southern city of Adelaide were most affected, they added. "We are also seeing gaps in the supply of fruit, vegetables and milk in the Sydney metropolitan area and greater Melbourne," they said. "We are working hard to get stock on shelves, but we recognise this is going to be an inconsistent experience for our customers over the next few days." The chain said earlier that meat supplies were also impacted. Woolworths controls 38 percent of grocery sales nationally and along with fellow supermarket giant Coles is one of Australia's largest employers. Other major firms have reported attacks recently, including hardware giant Bunnings, Australia Post and the National Australia Bank. (AFP)
+
+Edited by Tony Sabine
+
+
+---
+### Trump hosts G20, tech leaders at Mar-a-Lago dinner
+
+*2026-12-15 12:31*
+
+added by RTHK
+
+Trump hosts G20, tech leaders at Mar-a-Lago dinner
+
+2026-12-15 HKT 12:31
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881585_1_20261215121239.jpg?w=800&ssl=1&quality=75" alt="Donald Trump, Xi Jinping, and other G20 leaders gather for a group photo before dinner at Mar-a-Lago in Florida. Photo: Reuters"></div>
+
+Donald Trump, Xi Jinping, and other G20 leaders gather for a group photo before dinner at Mar-a-Lago in Florida. Photo: Reuters
+
+US President Donald Trump hosted world leaders and a slew of US tech bosses for the G20 summit's black-tie dinner at his Mar-a-Lago resort in Florida on Monday. "You are the most powerful people in the world and I want to salute you," Trump told guests, including Russian Foreign Minister Sergei Lavrov, who was invited despite Russia's conflict with Ukraine. Trump stood on the doorstep to welcome both Lavrov and President Xi Jinping, with whom he will hold a private dinner on the second night of the G20 on Tuesday. SpaceX's Elon Musk, Anthropic's Dario Amodei, OpenAI's Sam Altman, Apple's Tim Cook and Palantir's Alex Karp were also at the dinner. There was no sign of Jensen Huang, the scandal-hit head of AI chip giant Nvidia, whom Trump helped get reinstated as chief executive after he was ousted over affairs. Trump made his counterparts drive more than an hour up the Florida coast from the summit venue at his Doral golf club in Miami for dinner at his residence in Palm Beach. Florida authorities shut down one of the southern US state's busiest highways to allow the dignitaries to attend the supper at the billionaire leader's seaside mansion. Trump said legendary singer Andrea Bocelli would be performing for the world leaders. The dinner came after a day in which European leaders at the G20 summit lashed out at Russian President Vladimir Putin, who was invited to speak by video-link even as Trump refused to invite Ukraine's leader. Trump pushed back against the critiques of Putin, but made joking references in his speech at the start of the dinner. "Germany was more strong than any other speech...You really went after somebody today, didn't you?" Trump told German Chancellor Friedrich Merz. Merz had earlier lashed out at Lavrov at the G20 summit, asking him "how many more Russian soldiers are you willing to sacrifice for this war?" On the second day of the summit, G20 leaders are set Tuesday to wrestle with the potential dangers of fast-accelerating AI development ahead of Trump's dinner with Xi. (AFP)
+
+Edited by Tony Sabine
+
+
+---
 ### Local appliances donation system hacked: EPD
 
 *2026-12-15 12:25*
@@ -12,7 +112,7 @@ Local appliances donation system hacked: EPD
 
 Officials said thousands potentially had their personal data accessed by hackers in the incident. Photo courtesy of WEEE·PARK website
 
-The Environmental Protection Department on Tuesday reported an information security incident involving hackers illegally accessing an electrical appliances donation application system operated by its recycling facility contractor, with the personal data of about 5,400 applicants and the contact details of around 1,300 social workers or NGO staff potentially affected. The department said the WEEE·PARK contractor reported the incident on Monday. On discovering the breach, the contractor immediately suspended the operation of its systems and disconnected the relevant computer servers from external connections to prevent further intrusion, and reported the matter to the police and the Office of the Privacy Commissioner for Personal Data. The donation application system is primarily used to collect and process donation applications, under which collected old electrical appliances that remain functional are refurbished and donated to people or families in need. The department said the system had been developed and was owned by the contractor at its own cost, which is currently under internal testing and not yet available for use. Preliminary findings suggest the incident involved the personal data of about 5,400 applicants, including names, phone numbers, addresses and partial identity document numbers, as well as the contact details of around 1,300 social workers or staff members of non-governmental organisations who assisted with the applications. The department said it was highly concerned about the incident and promptly required the contractor to conduct a detailed investigation and submit a report within seven days. The contractor was making arrangements to inform the affected persons. The department added it would also consult the Privacy Commissioner for Personal Data in conducting a comprehensive review of the incident with the contractor, aiming to further strengthen protection measures for the contractor's computer system and prevent similar incidents from recurring.
+The Environmental Protection Department on Tuesday reported an information security incident involving hackers illegally accessing an electrical appliances donation application system operated by its recycling facility contractor, with the personal data of about 5,400 applicants and the contact details of around 1,300 social workers or NGO staff potentially affected. The department said the WEEE·PARK contractor reported the incident on Monday. On discovering the breach, the contractor immediately suspended the operation of its systems and disconnected the relevant computer servers from external connections to prevent further intrusion, and reported the matter to the police and the Office of the Privacy Commissioner for Personal Data. The donation application system is primarily used to collect and process donation applications, under which collected old electrical appliances that remain functional are refurbished and donated to people or families in need. The department said the system had been developed and was owned by the contractor at its own cost. It's currently under internal testing and not yet available for use. Preliminary findings suggest the incident involved the personal data of about 5,400 applicants, including names, phone numbers, addresses and partial identity document numbers, as well as the contact details of around 1,300 social workers or staff members of non-governmental organisations who assisted with the applications. The department said it was highly concerned about the incident and promptly required the contractor to conduct a detailed investigation and submit a report within seven days. The contractor was making arrangements to inform the affected persons. The department added it would also consult the Privacy Commissioner for Personal Data in conducting a comprehensive review of the incident with the contractor, aiming to further strengthen protection measures for the contractor's computer system and prevent similar incidents from recurring.
 
 Edited by Tony Sabine
 
@@ -32,7 +132,7 @@ Psych help 'key to cutting inmates' reoffending rates'
 
 Chris Tang says the recidivism rate has dropped from 37 percent for those discharged in 2003 to 22 percent in 2023. Photo: RTHK
 
-Psychological services of the Correctional Services Department have played an "instrumental role" in reducing reoffending, Secretary of Security Chris Tang said on Tuesday. His remarks came at the opening ceremony in Tsuen Wan of the department's 50th anniversary conference of psychological services section, the theme of which was "Science of transforming life, 50 years of correctional psychology". Building a safer and more inclusive society is a shared aspiration in the field of correctional services, Tang said, and the establishment of the psychological services section in the department 50 years ago had proven to be "transformative". Over the years, he added, the department had developed a range of specialised treatment programmes to address the diverse needs of people in custody, including counselling and therapy sessions, with the arts, sports and virtual reality technology also being utilised. The psychological services improved institutional adjustment and general mental health, as well as brought down re-offending rates, he pointed out. "The recidivism rates of local rehabilitated persons have dropped significantly from 37 percent for those discharged in 2003 to 22 percent in 2023," Tang said. The conference brings together over 300 correctional experts, scholars and stakeholders from the mainland, Hong Kong, Macao, the Asia-Pacific region, and Belt and Road countries or regions, to explore pioneering research findings on rehabilitation.
+Psychological services of the Correctional Services Department have played an "instrumental role" in reducing reoffending, Secretary for Security Chris Tang said on Tuesday. His remarks came at the opening ceremony in Tsuen Wan of the department's 50th anniversary conference of psychological services section, the theme of which was "Science of transforming life, 50 years of correctional psychology". Building a safer and more inclusive society is a shared aspiration in the field of correctional services, Tang said, and the establishment of the psychological services section in the department 50 years ago had proven to be "transformative". Over the years, he added, the department had developed a range of specialised treatment programmes to address the diverse needs of people in custody, including counselling and therapy sessions, with the arts, sports and virtual reality technology also being utilised. The psychological services improved institutional adjustment and general mental health, as well as brought down re-offending rates, he pointed out. "The recidivism rates of local rehabilitated persons have dropped significantly from 37 percent for those discharged in 2003 to 22 percent in 2023," Tang said. The conference brings together over 300 correctional experts, scholars and stakeholders from the mainland, Hong Kong, Macao, the Asia-Pacific region, and Belt and Road countries or regions, to explore pioneering research findings on rehabilitation.
 
 Edited by Tony Sabine
 
@@ -1831,91 +1931,3 @@ added by RTHK
 2026-12-11 HKT 12:18
 
 The ICAC has arrested 14 workers from the main contractor of the Tung Chung West station project for allegedly defrauding the MTR Corporation to cover up construction defects. The arrests came after the Buildings Department earlier found dozens of substandard concrete pillars with gaps at the top, failing to reach the ceiling and exposing reinforcement bars. The graft watchdog said the suspects allegedly used false documents to defraud the railway operator and carried out unauthorised repairs that failed to meet specifications in an attempt to conceal the defects. A total of 13 men and one woman, aged between 29 and 57, were arrested on Wednesday and Thursday. Those detained are seven project supervisors and seven frontline site staff. They were arrested on suspicion of conspiracy to offer an advantage to an agent, conspiracy to use documents with intent to deceive a principal, and conspiracy to defraud under the Prevention of Bribery Ordinance. According to the watchdog, 24 out of 32 concrete pillars at the station platform were found to have construction defects, with gaps below the ceiling ranging from 0.5 centimetres to more than 20 centimetres. Instead of reporting the issue to the MTR Corporation in a timely manner, the ICAC said supervisors and frontline workers allegedly stuffed the gaps with polystyrene foam, sand and gravel. The Buildings Department said the substandard pillars pose no immediate threat to structural safety because the station is supported by a temporary shoring system, which will only be removed once the project's registered structural engineering team confirms the works are properly completed. Wong Kong-yeung, a government engineer from the Highways Department, said the department would ensure the 2029 commissioning target remains unchanged. “The Highways Department will closely monitor the MTRC to ensure their remedial proposal would be accepted by the relevant department – the Buildings Department – and also after they get the necessary approval to carry out their remedial action, measure as soon as possible, so as to ensure the target commissioning of 2029 remains unchanged,” he said. Wong Wai-kit, director of investigation at the ICAC, said its probe is ongoing, including looking into how much money and how many people are involved, adding that more arrests could follow. He noted that there was no evidence indicating any MTR staff were involved, nor was there an issue with the quality of the concrete itself. Asked if the ICAC would proactively conduct random checks on other public infrastructure projects, Wong said there was an established work process involving tests at each stage.
-
-
----
-### 'AI to vastly outstrip most capable humans by 2028'
-
-*2026-12-11 11:33*
-
-added by RTHK
-
-'AI to vastly outstrip most capable humans by 2028'
-
-2026-12-11 HKT 11:33
-
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881141_1_20261211111324.jpg?w=800&ssl=1&quality=75" alt="The AI leap may see humans surpassed in fields such as math, biology, medicine, physics, robotics and chemistry. Photo illustration: Reuters"></div>
-
-The AI leap may see humans surpassed in fields such as math, biology, medicine, physics, robotics and chemistry. Photo illustration: Reuters
-
-Further development of advanced artificial intelligence models, increasingly carried out autonomously, could make the technology "vastly" more capable than humans by the end of 2028, according to economists at Anthropic. "Absent further efforts to pace AI progress, there is a better than even chance that by the end of 2028 – roughly two years from now – AI will be vastly more capable than the best humans at most cognitive tasks," the authors of the study, published on Thursday, said. Five Anthropic economists and a Stanford researcher collaborated on the report. They project that AI could surpass humans in fields such as programming, mathematics, biology, medicine, physics, materials science, chip design, robotics, chemistry and economics. The tech sector often uses the term superintelligence to describe a point beyond which AI would surpass humans in all areas, including interpersonal relations and creativity. AI could become superior at creative endeavours, financial management, mental health support and school tutoring by the end of 2028, as well, the researchers said. The two-year trajectory assumes the growing use of a technique known as recursive self-improvement (RSI), which tasks AI models with designing their own successors, a job previously reserved exclusively for human developers. Anthropic is already testing several new models, the report said, one of which has capabilities significantly superior to the most advanced AI the company currently offers commercially, Mythos 5.2, access to which is limited to a handful of clients who are vetted for cybersecurity reasons. "All our numbers are uncertain... Our model could be wrong in various ways. But after studying a wide range of potential scenarios, we find suggestive evidence that humanity could indeed be in the foothills of a dramatic acceleration in AI capabilities," the report said. Anthropic announced in late November that it had deliberately slowed the pace of development of a new model to allow more time to verify safety and compliance with safeguards. California lawmakers are considering a proposal that would limit the amount of computing power allocated to RSI, as a way of forcing major AI companies to slow down. (AFP)
-
-
----
-### Password-protected files 'may no longer be safe'
-
-*2026-12-11 11:22*
-
-added by RTHK
-
-Password-protected files 'may no longer be safe'
-
-2026-12-11 HKT 11:22
-
-A cybersecurity professor said on Friday that people should immediately stop assuming a password-protected file is completely safe, and rethink data privacy. Hong Kong University of Science and Technology Associate Provost Hui Kai-lung was speaking on RTHK as he warned about quantum computing, a new generation of computers that are much more powerful. He said these machines could one day break the encryption that protects everyday messages and stored data. The warning comes after the Hong Kong Monetary Authority said it would announce a dedicated expert group to deal with the issue within days. Hui said many companies and organisations have built up decades of sensitive data, scattered across different systems. That makes it very hard to work out exactly what they hold, and where, he added. He said they should take the issue seriously and start moving, step by step, to post-quantum encryption – a newer kind of protection designed to stand up to quantum computers. For the public, he said people are relatively passive, because they generally use the login and storage systems that institutions provide. What they need to know is whether those institutions protect the data well enough, he added. Hui said that with industry practice and the Monetary Authority’s regulation of banks, people probably do not need to worry too much. But he said everyone should start changing their mindset about data privacy now. “Many people have a habit of using Excel files to store customer data, or other confidential content, and then they put a password on the file,” he said. “That approach may have been acceptable in the past. But with quantum computing, and even as current methods of breaking codes improve, that approach may no longer be safe.”
-
-
----
-### Tech fears see HK and regional market losses scale up
-
-*2026-12-11 11:01*
-
-added by RTHK
-
-Tech fears see HK and regional market losses scale up
-
-2026-12-11 HKT 11:01
-
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881133_1_20261211104715.jpg?w=800&ssl=1&quality=75" alt="The Shanghai Composite Index opened trading down 36 points, or 0.99 percent, at 3,616 on Friday. File photo: RTHK"></div>
-
-The Shanghai Composite Index opened trading down 36 points, or 0.99 percent, at 3,616 on Friday. File photo: RTHK
-
-Asian stocks slumped on Friday as renewed financing concerns hit the AI sector, triggering a rout in technology shares and driving investors to the safety of bonds and the US dollar. In Hong Kong, the benchmark Hang Seng Index opened for trading down 380 points, or 1.7 percent, at 22,044. The China Enterprises Index was 113 points, or 1.51 percent, lower at 7,427 while the tech index fell 82 points, or 2.34 percent, to 3,466. Across the border, the Shanghai Composite Index opened down 36 points, or 0.99 percent, at 3,616. The Shenzhen Component Index fell 223 points, or 2.07 percent, to 10,571 while the ChiNext Index plunged 65 points, or 2.78 percent, to 2,274. In Tokyo, the Nikkei fell 997 points, or 1.67 percent, to open at 58,816 before its losses piled up to 1972 points at one stage before noon. In Seoul, the Kospi plunged 211 points, or 3.95 percent, at 5,139 and was 231 points down at one stage before lunch. The losses in Asia tracked US stocks, where the Nasdaq fell over three percent and the S&P 500 fell 2.9 percent. In Asian hours, Nasdaq futures were 0.6 percent lower while European stock futures fell one percent. "It does feel like there is a real fear in the market today that we could see further downside as the day progresses," said Nick Twidale, chief market analyst at ATFX in Sydney. The selloff erupted after Nvidia-backed Nscale said it was pausing work at its West Virginia data centre while it sought financing, worsening investor fears about the durability and profitability of the AI trade. Those concerns have dented sentiment, stoking bouts of steep selloffs in stock markets as investors fret about the massive debt-fuelled spending on AI infrastructure and when it will pay off. "The AI financing debate is moving beyond the cost of capital and towards the availability of capital itself," said Chris Weston, head of research at Pepperstone. "Demand for compute may remain incredibly strong, but demand alone doesn't finance a data centre. What starts as a financing problem for a neoscaler can quickly become a revenue growth problem for its suppliers." Investors are also weighing the Federal Reserve's quarter-percentage-point interest rate increase on Wednesday and its projection of two rate hikes in 2027. The rate hike wagers and safe-haven flows lifted the dollar against major currencies. (Agencies)
-
-
----
-### Two injured in Mei Foo gas explosion
-
-*2026-12-11 10:54*
-
-added by RTHK
-
-Two injured in Mei Foo gas explosion
-
-2026-12-11 HKT 10:54
-
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881137_1_20261211105402.jpg?w=800&ssl=1&quality=75" alt="Two injured in Mei Foo gas explosion"></div>
-
-Two people were injured in what police say was a suspected liquefied petroleum gas explosion at a flat in Mei Foo Sun Chuen on Friday morning, prompting the evacuation of dozens of residents. The blast happened at around 6am in a unit in phase two of the estate. By the time firefighters arrived, a brief fire that broke out had already dissipated. A female resident suffered extensive burns while a man had burn injuries to his left hand and thigh. Both were taken to Princess Margaret Hospital. About 50 residents were evacuated during the incident.
-
-Edited by Cecil Wong
-
-
----
-### Uzbekistan's Sindarov wins World Chess Championship
-
-*2026-12-11 08:02*
-
-added by RTHK
-
-Uzbekistan's Sindarov wins World Chess Championship
-
-2026-12-11 HKT 08:02
-
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881114_1_20261211074449.jpg?w=800&ssl=1&quality=75" alt="Javokhir Sindarov, 21, is the 19th player to be crowned world champion and the first from Uzbekistan. Photo: Reuters"></div>
-
-Javokhir Sindarov, 21, is the 19th player to be crowned world champion and the first from Uzbekistan. Photo: Reuters
-
-Uzbek challenger Javokhir Sindarov won the World Chess Championship on Thursday, beating Indian defending champion Gukesh Dommaraju by securing a draw in game 13 out of 14. Needing a win to have any hope of retaining his title, Gukesh conceded a draw after more than five hours of play in Thursday's game, with 21-year-old Sindarov winning the title by a score of 7.5 to 5.5. Sindarov went into Thursday's game 7-5 ahead in the best-of-14 match. A win secures a point, while a drawn game is worth half a point each. The first to 7.5 points wins. With Sindarov only needing a draw from the remaining two games to secure the title, Gukesh had to come out fighting, needing to win both just to force a tiebreak. Gukesh, starting second with the black pieces, quickly got himself into a more promising setup and opened up a significant time advantage. However, that evaporated on move 28 when he had the longest think of the entire match, taking 39 minutes to nudge a pawn one square forward. At the 40-move time control, both players still had their queens and six pawns each, with Gukesh retaining a bishop and Sindarov a knight. With the tension ratcheting up, Gukesh went on the attack with his queen, unlocking an epic endgame battle. Sindarov's rock-solid defence gradually turned the tide in his favour, having been on the back foot throughout the game. The match was staged at the Fondation Martin Bodmer museum and library in the plush Geneva suburb of Cologny. The total prize fund is US$2.5 million. The players earn US$200,000 for each game they win, with the remainder split equally. (AFP)
-
-Edited by Cecil Wong

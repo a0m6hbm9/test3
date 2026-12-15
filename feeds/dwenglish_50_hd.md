@@ -2,7 +2,7 @@
 
 *2026-12-15 04:16*
 
-Venezuela's interim President Delcy Rodriguez pardoned more than 1,000 people prosecuted for or convicted of acts of political unrest.
+Venezuela's interim president, Delcy Rodriguez, pardoned more than 1,000 people prosecuted for or convicted of acts of political unrest.
 
 標籤：News
 

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast/sbs-cantonese</id>
   <title><![CDATA[SBS Cantonese（澳洲特別廣播服務粵語頻道）]]></title>
-  <updated>2026-12-15T14:15:00+11:00</updated>
+  <updated>2026-12-15T16:30:00+11:00</updated>
   <author>
     <name>SBS Cantonese（澳洲特別廣播服務粵語頻道）</name>
   </author>
@@ -11,13 +11,23 @@
   <icon>https://external-content.duckduckgo.com/ip3/www.sbs.com.au.ico</icon>
   <subtitle>SBS Cantonese（澳洲特別廣播服務粵語頻道） 自動轉載 ─ 授權：版權屬澳洲特別廣播服務公司（SBS）及公眾</subtitle>
   <entry>
+    <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/abbie-ng-home-bakery-in-darwin/ta209a8b3</id>
+    <title><![CDATA[聖誕烘焙背後故事 達爾文港媽尋找生活新方向]]></title>
+    <updated>2026-12-15T16:30:00+11:00</updated>
+    <content type="html"><![CDATA[<p>四年多前與家人移居至達爾文，港媽於今年成功領取牌照創自家烘焙，將日式戚風蛋糕帶到不同家庭。<br /><br />#sbsaudiopodcast #cantonese #sbscantonese
+</p>]]></content>
+    <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/abbie-ng-home-bakery-in-darwin/ta209a8b3"/>
+    <summary><![CDATA[四年多前與家人移居至達爾文，港媽於今年成功領取牌照創自家烘焙，將日式戚風蛋糕帶到不同家庭。<br /><br />#sbsaudiopodcast #cantonese #sbscantonese]]></summary>
+    <published>2026-12-15T16:30:00+11:00</published>
+  </entry>
+  <entry>
     <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/australia-capital-cities-50c-heat-climate-warning/ntop39jtq</id>
     <title><![CDATA[全澳氣溫持續飆升 專家警告首府城市遲早現50度高溫]]></title>
     <updated>2026-12-15T14:15:00+11:00</updated>
-    <content type="html"><![CDATA[<p>最新大型氣候報告警告，澳洲未來二三十年，部份首府城市可能出現攝氏 50 度的極端高溫天氣。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese
+    <content type="html"><![CDATA[<p>最新大型氣候報告警告，澳洲未來二、三十年，部份首府城市可能出現攝氏 50 度的極端高溫天氣。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese
 </p>]]></content>
     <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/australia-capital-cities-50c-heat-climate-warning/ntop39jtq"/>
-    <summary><![CDATA[最新大型氣候報告警告，澳洲未來二三十年，部份首府城市可能出現攝氏 50 度的極端高溫天氣。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
+    <summary><![CDATA[最新大型氣候報告警告，澳洲未來二、三十年，部份首府城市可能出現攝氏 50 度的極端高溫天氣。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
     <published>2026-12-15T14:15:00+11:00</published>
   </entry>
   <entry>
@@ -499,15 +509,5 @@
     <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/passport-issues-09122026/essdah4yk"/>
     <summary><![CDATA[聖誕及新年旅遊旺季即將來臨，市民出外旅遊前，除了檢查護照有效期及辦妥簽證外，還有哪些細節需要留意？<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
     <published>2026-12-09T15:07:00+11:00</published>
-  </entry>
-  <entry>
-    <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/what-should-we-do-when-dark-spots-appear/g7x5ne1zc</id>
-    <title><![CDATA[黑斑、雀斑點樣去？拆解美白護膚迷思]]></title>
-    <updated>2026-12-09T12:00:00+11:00</updated>
-    <content type="html"><![CDATA[<p>臉上出現黑斑或雀斑，不少人會感到困擾，尤其女士更希望透過護膚產品改善膚色。市面上美白淡斑產品種類繁多，哪些成份真正有效？又是否適合不同膚質使用？<br /><br />#sbsaudiopodcast #sbscantonese #cantonese
-</p>]]></content>
-    <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/what-should-we-do-when-dark-spots-appear/g7x5ne1zc"/>
-    <summary><![CDATA[臉上出現黑斑或雀斑，不少人會感到困擾，尤其女士更希望透過護膚產品改善膚色。市面上美白淡斑產品種類繁多，哪些成份真正有效？又是否適合不同膚質使用？<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
-    <published>2026-12-09T12:00:00+11:00</published>
   </entry>
 </feed>

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title><![CDATA[ABC News English（澳洲廣播公司英文）]]></title>
-  <updated>2026-12-15T04:40:33+00:00</updated>
+  <updated>2026-12-15T06:00:48+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,108 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-15/big-bash-indian-move-a-success-as-privatisation-looms/107502908</id>
+    <title><![CDATA[Big Bash's Indian showcase just the beginning as investors circle]]></title>
+    <updated>2026-12-15T06:00:48+00:00</updated>
+    <author>
+      <name>David Mark</name>
+    </author>
+    <content type="html"><![CDATA[<p>Cricket Australia is hailing Saturday's Big Bash League match between the Melbourne Renegades and the Perth Scorchers in Chenni a success as it attempts to lure Indian investment via privatisation.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-15/big-bash-indian-move-a-success-as-privatisation-looms/107502908"/>
+    <summary><![CDATA[Cricket Australia is hailing Saturday's Big Bash League match between the Melbourne Renegades and the Perth Scorchers in Chenni a success as it attempts to lure Indian investment via privatisation.]]></summary>
+    <category term="Cricket"/>
+    <category term="Sport"/>
+    <published>2026-12-15T06:00:48+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-15/bowdens-ipc-decision-slammed-by-minerals-council/107500732</id>
+    <title><![CDATA[NSW Minerals Council says 'rogue' silver mine decision will deter investment]]></title>
+    <updated>2026-12-15T05:34:14+00:00</updated>
+    <author>
+      <name>Hamish Cole</name>
+    </author>
+    <content type="html"><![CDATA[<p>The industry group slams the "shock" decision to reject plans for the Bowdens Silver Mine in Central West NSW as the company behind the project considers a possible legal challenge.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-15/bowdens-ipc-decision-slammed-by-minerals-council/107500732"/>
+    <summary><![CDATA[The industry group slams the "shock" decision to reject plans for the Bowdens Silver Mine in Central West NSW as the company behind the project considers a possible legal challenge.]]></summary>
+    <category term="Silver"/>
+    <category term="Mining Environmental Issues"/>
+    <category term="Public Health"/>
+    <published>2026-12-15T05:34:14+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-15/woolworths-staff-and-stock-chaos/107500698</id>
+    <title><![CDATA[Stock, shifts and systems still disrupted a week on from Woolworths hack]]></title>
+    <updated>2026-12-15T05:21:54+00:00</updated>
+    <author>
+      <name>Bronwyn Herbert and Cam Wilson</name>
+    </author>
+    <content type="html"><![CDATA[<p>Internal messages seen by the ABC show Woolworths staff are tracking stock by hand and losing shifts days before Christmas, while the company says supply is plentiful.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-15/woolworths-staff-and-stock-chaos/107500698"/>
+    <summary><![CDATA[Internal messages seen by the ABC show Woolworths staff are tracking stock by hand and losing shifts days before Christmas, while the company says supply is plentiful.]]></summary>
+    <category term="Cyber Security"/>
+    <category term="Cyber Crime"/>
+    <category term="AI"/>
+    <category term="AI Ethics"/>
+    <published>2026-12-15T05:21:54+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-15/judge-dismisses-charges-against-former-fbi-director-james-comey/107502546</id>
+    <title><![CDATA[Judge dismisses classified leak case against ex-FBI director James Comey]]></title>
+    <updated>2026-12-15T05:21:39+00:00</updated>
+    <content type="html"><![CDATA[<p>A federal judge dismisses a criminal case accusing former FBI director James Comey of authorising a leak of classified information to a journalist.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-15/judge-dismisses-charges-against-former-fbi-director-james-comey/107502546"/>
+    <summary><![CDATA[A federal judge dismisses a criminal case accusing former FBI director James Comey of authorising a leak of classified information to a journalist.]]></summary>
+    <category term="World Politics"/>
+    <published>2026-12-15T05:21:39+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-15/nsw-tafe-cyber-security-saga-unauthorised-information-accessed/107503112</id>
+    <title><![CDATA[TAFE NSW latest cyber security victim with information accessed]]></title>
+    <updated>2026-12-15T05:01:35+00:00</updated>
+    <author>
+      <name>Nick Dole</name>
+    </author>
+    <content type="html"><![CDATA[<p>TAFE NSW has become the latest victim of a cyber security incident, after someone gained unauthorised information about staff and students.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-15/nsw-tafe-cyber-security-saga-unauthorised-information-accessed/107503112"/>
+    <summary><![CDATA[TAFE NSW has become the latest victim of a cyber security incident, after someone gained unauthorised information about staff and students.]]></summary>
+    <category term="Cyber Security"/>
+    <category term="Cyber Crime"/>
+    <published>2026-12-15T05:01:35+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-15/qld-government-advertising-spend/107502184</id>
+    <title><![CDATA[Queensland government spends $49 million on advertising in one year]]></title>
+    <updated>2026-12-15T04:57:04+00:00</updated>
+    <author>
+      <name>Laura Lavelle</name>
+    </author>
+    <content type="html"><![CDATA[<p>The opposition has called the timing of the figures, which the government has been repeatedly questioned on for months, an "extraordinary manipulation".
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-15/qld-government-advertising-spend/107502184"/>
+    <summary><![CDATA[The opposition has called the timing of the figures, which the government has been repeatedly questioned on for months, an "extraordinary manipulation".]]></summary>
+    <category term="State and Territory Government"/>
+    <category term="LNP"/>
+    <published>2026-12-15T04:57:04+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-15/video-shows-mother-and-child-near-miss-with-train/107502306</id>
+    <title><![CDATA[Video of mother and child's near miss with train prompts warning]]></title>
+    <updated>2026-12-15T04:46:01+00:00</updated>
+    <content type="html"><![CDATA[<p>The South Australian transport minister has slammed unsafe behaviour around railway crossings after a mother and child were nearly hit by an oncoming train.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-15/video-shows-mother-and-child-near-miss-with-train/107502306"/>
+    <summary><![CDATA[The South Australian transport minister has slammed unsafe behaviour around railway crossings after a mother and child were nearly hit by an oncoming train.]]></summary>
+    <category term="Road Accidents and Incidents"/>
+    <category term="Public Transport"/>
+    <category term="Trains"/>
+    <published>2026-12-15T04:46:01+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-15/coroners-court-16-year-old-boy-donny-govan-vanish-victorian-bush/107500564</id>
     <title><![CDATA[Family waits for answers 14 years after Victorian teen vanishes in bush]]></title>
@@ -27,7 +129,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-15/teenage-basketball-prodigy-charged-with-kidnapping-82-year-old/107500390</id>
-    <title><![CDATA[Teenager charged with kidnapping 82-year-old in carjacking faces court]]></title>
+    <title><![CDATA[Teenager charged with kidnapping 82yo in carjacking faces court]]></title>
     <updated>2026-12-15T04:21:31+00:00</updated>
     <author>
       <name>Rosie Barnett</name>
@@ -42,7 +144,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-15/byron-haddow-inquest-bali-villa-death/107502040</id>
-    <title><![CDATA[Inquest hears woman urged friend to leave Bali villa after man found dead in pool]]></title>
+    <title><![CDATA[Woman had no intention of helping man found dead in Bali pool, inquest told]]></title>
     <updated>2026-12-15T04:00:09+00:00</updated>
     <author>
       <name>Jordan Bissell</name>
@@ -274,103 +376,5 @@
     <summary><![CDATA[The state treasurer says Commonwealth tax changes have pushed Queensland's budget further into the red.]]></summary>
     <category term="State and Territory Government"/>
     <published>2026-12-15T00:10:14+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-15/sacked-trevor-gleeson-defends-team-relationship/107500500</id>
-    <title><![CDATA[Sacked 36ers coach defends team relationship amid 'disconnect' claim]]></title>
-    <updated>2026-12-15T00:00:00+00:00</updated>
-    <author>
-      <name>Sophie Holder</name>
-    </author>
-    <content type="html"><![CDATA[<p>Trevor Gleeson has defended the relationship he had with the Adelaide 36ers playing group, after the club said there had been a growing disconnect between the players and coach in recent weeks.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-15/sacked-trevor-gleeson-defends-team-relationship/107500500"/>
-    <summary><![CDATA[Trevor Gleeson has defended the relationship he had with the Adelaide 36ers playing group, after the club said there had been a growing disconnect between the players and coach in recent weeks.]]></summary>
-    <category term="Basketball"/>
-    <category term="Sports Coaching"/>
-    <category term="NBL"/>
-    <published>2026-12-15T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-15/apprentice-bakers-butchers-cooks-age-subsidy-cut-hospitality-/107500488</id>
-    <title><![CDATA[Apprentice bakers and butchers face wage subsidy cuts]]></title>
-    <updated>2026-12-14T23:50:53+00:00</updated>
-    <author>
-      <name>Holly Tregenza</name>
-    </author>
-    <content type="html"><![CDATA[<p>The federal government is removing bakers, butchers and cooks from the list of apprenticeships eligible for wage subsidies.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-15/apprentice-bakers-butchers-cooks-age-subsidy-cut-hospitality-/107500488"/>
-    <summary><![CDATA[The federal government is removing bakers, butchers and cooks from the list of apprenticeships eligible for wage subsidies.]]></summary>
-    <category term="Federal Government"/>
-    <category term="Government and Politics"/>
-    <category term="Federal Parliament"/>
-    <category term="Work"/>
-    <category term="Apprenticeships"/>
-    <category term="Business, Economics and Finance"/>
-    <category term="Hospitality Industry"/>
-    <published>2026-12-14T23:50:53+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-15/man-allegedly-assaulted-officers-adelaide-city-watch-house/107500630</id>
-    <title><![CDATA[Man charged after allegedly biting and spitting at SA Police officers]]></title>
-    <updated>2026-12-14T23:47:26+00:00</updated>
-    <content type="html"><![CDATA[<p>Seven police officers and two police security officers required medical treatment after the man allegedly assaulted them at the Adelaide City Watch House.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-15/man-allegedly-assaulted-officers-adelaide-city-watch-house/107500630"/>
-    <summary><![CDATA[Seven police officers and two police security officers required medical treatment after the man allegedly assaulted them at the Adelaide City Watch House.]]></summary>
-    <category term="Police"/>
-    <category term="Assault"/>
-    <published>2026-12-14T23:47:26+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-15/coonamble-trucks-in-water-from-neighbouring-village-reserves/107495298</id>
-    <title><![CDATA[Country town trucks in drinking water as restrictions escalate]]></title>
-    <updated>2026-12-14T23:39:50+00:00</updated>
-    <author>
-      <name>Lily Plass</name>
-    </author>
-    <content type="html"><![CDATA[<p>Coonamble in western NSW carts water for drinking, washing and watering after restrictions quickly escalate during a heatwave.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-15/coonamble-trucks-in-water-from-neighbouring-village-reserves/107495298"/>
-    <summary><![CDATA[Coonamble in western NSW carts water for drinking, washing and watering after restrictions quickly escalate during a heatwave.]]></summary>
-    <category term="Water Supply"/>
-    <published>2026-12-14T23:39:50+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-15/ferrari-team-principal-christian-horner-bernie-ecclestone/107500002</id>
-    <title><![CDATA[Horner may want Ferrari's top job but unlikely to get it, says former F1 boss]]></title>
-    <updated>2026-12-14T23:20:19+00:00</updated>
-    <content type="html"><![CDATA[<p>Christian Horner might accept the job of Ferrari team boss but is unlikely to be asked, according to former Formula 1 supremo Bernie Ecclestone.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-15/ferrari-team-principal-christian-horner-bernie-ecclestone/107500002"/>
-    <summary><![CDATA[Christian Horner might accept the job of Ferrari team boss but is unlikely to be asked, according to former Formula 1 supremo Bernie Ecclestone.]]></summary>
-    <category term="Formula 1"/>
-    <category term="Motor Racing"/>
-    <category term="Sport"/>
-    <published>2026-12-14T23:20:19+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-15/victoria-police-retail-crime-team-to-target-organised-networks/107500126</id>
-    <title><![CDATA[Retailers laud new anti-shoplifting unit in nation's 'retail crime capital']]></title>
-    <updated>2026-12-14T22:35:24+00:00</updated>
-    <content type="html"><![CDATA[<p>Police say 60 per cent of retail crime in Victoria is committed by just 10 per cent of offenders, with thefts becoming more organised and targeted.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-15/victoria-police-retail-crime-team-to-target-organised-networks/107500126"/>
-    <summary><![CDATA[Police say 60 per cent of retail crime in Victoria is committed by just 10 per cent of offenders, with thefts becoming more organised and targeted.]]></summary>
-    <category term="Crime"/>
-    <published>2026-12-14T22:35:24+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-15/mitch-marsh-signs-huge-t20-contract-worth-reported-13m/107500092</id>
-    <title><![CDATA[Mitch Marsh signs huge T20 contract worth reported $13m in Pakistan]]></title>
-    <updated>2026-12-14T22:24:24+00:00</updated>
-    <content type="html"><![CDATA[<p>The deal would make the Australian T20 captain the highest-paid player in PSL history.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-15/mitch-marsh-signs-huge-t20-contract-worth-reported-13m/107500092"/>
-    <summary><![CDATA[The deal would make the Australian T20 captain the highest-paid player in PSL history.]]></summary>
-    <category term="Cricket"/>
-    <category term="Sport"/>
-    <published>2026-12-14T22:24:24+00:00</published>
   </entry>
 </feed>

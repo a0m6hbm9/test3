@@ -1,3 +1,103 @@
+### eClass system goes offline after 'malicious attack'
+
+*2026-12-15 13:47*
+
+added by RTHK
+
+eClass system goes offline after 'malicious attack'
+
+2026-12-15 HKT 13:47
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881586_1_20261215121544.jpg?w=1200&ssl=1&quality=75" alt="An online photo shows a school laying out in a message to readers the reasons the eClass system is unavailable."></div>
+
+An online photo shows a school laying out in a message to readers the reasons the eClass system is unavailable.
+
+An online electronic learning and school administration platform used by institutions and parents has suffered abnormal connectivity problems, with some campuses issuing notices to say the system is having issues on Tuesday. Some parents who tried to log in on Tuesday morning were unable to do so, getting instead screen messages stating that the server could not be connected and to try again later. One school posted a notice on its website saying the eClass system had a security problem. The notice said a malicious attack was found on Monday and that, after further investigation and a risk assessment, more time was needed for security checks and related work in order to safeguard school systems and data. The school said it would switch to paper-based roll calls instead of using the system. Other schools also told parents that the system was down and would be suspended for the whole of Tuesday.
+
+Edited by Edmond Fong
+
+
+---
+### Xi meets leaders of UK, France on G20 sidelines
+
+*2026-12-15 13:27｜Edmond Fong*
+
+added by RTHK
+
+Xi meets leaders of UK, France on G20 sidelines
+
+2026-12-15 HKT 13:27
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881594_1_20261215132725.jpg?w=1200&ssl=1&quality=75" alt="President Xi Jinping told UK Prime Minister Andy Burnham that China and Britain should enhance strategic communication on major issues concerning world peace and stability. Photo: Reuters"></div>
+
+President Xi Jinping told UK Prime Minister Andy Burnham that China and Britain should enhance strategic communication on major issues concerning world peace and stability. Photo: Reuters
+
+President Xi Jinping on Monday held talks with the leaders of Britain and France on the sidelines of the G20 summit in Florida, highlighting stronger cooperation. In his meeting with British Prime Minister Andy Burnham, Xi said China and the UK should deepen trade and investment cooperation in areas including finance, biomedicine, new energy and artificial intelligence. The president said mutual respect is the cornerstone of positive interaction among major countries, and that historical experience shows that advancing mutually beneficial cooperation between the two nations based on mutual respect best serves their common interests, according to Xinhua News Agency. Xi also said the international situation is complex and volatile and global challenges keep emerging, so China and Britain – as permanent members of the UN Security Council – need to shoulder their responsibilities as major countries and enhance strategic communication on major issues concerning world peace and stability. Burnham said London attaches great importance to its relations with Beijing, and his country – which will assume the G20 presidency next year – looks forward to close coordination and cooperation. The two leaders also discussed the Ukraine crisis and other matters of mutual concern. Meanwhile, the UK government announced that Premier Li Qiang will visit Britain in January, the highest-level trip by a Chinese official in over a decade. Separately, Xi told French President Emmanuel Macron that China and France should jointly tackle global challenges such as AI governance, energy security and climate change. Xi also said China welcomes more French enterprises and products into the Chinese market, and supports enterprises of the two countries in tapping emerging cooperation potential in energy transition, green development, AI, quantum technology and the silver economy. He added that cultivating sound relations between China and the European Union benefits both sides and is vital to building an equal and orderly multipolar world and safeguarding world peace and stability. Macron, for his part, said France attaches great importance to its relations with China and will adhere to the one-China policy. (Xinhua and agencies)
+
+Edited by Tony Sabine
+
+
+---
+### Parents urged to set clear screen-time limits for kids
+
+*2026-12-15 13:20*
+
+added by RTHK
+
+Parents urged to set clear screen-time limits for kids
+
+2026-12-15 HKT 13:20
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881590_1_20261215124708.jpg?w=1200&ssl=1&quality=75" alt="Around 80 percent of secondary students and 40 percent of primary pupils have been found to spend over two hours a day on electronic devices. Photo: RTHK"></div>
+
+Around 80 percent of secondary students and 40 percent of primary pupils have been found to spend over two hours a day on electronic devices. Photo: RTHK
+
+Health authorities are urging families to set clearer screen-time limits after a Department of Health report warned that prolonged use was associated with addiction, poor sleep and other health risks among schoolchildren. The findings come from the "Report of the Advisory Group on Health Effects of Screen and Social Media Use for Children and Adolescents", whose key results were released on Tuesday. The report found that about 80 percent of secondary students and 40 percent of primary students spend more than two hours a day on screens for entertainment. Separately, 2024 data showed that 10- to 14-year-olds average about 14 hours a week on online social activities, while 15- to 24-year-olds average about 20 hours. Chuang Shuk-kwan, convenor of the advisory group, said students with prolonged screen time have higher rates of obesity, shorter sleep duration and higher risks of smoking, drinking or substance abuse. "I think the trend of excessive use [of screens for] more than two hours [is] not only [a trend] in Hong Kong, [but also] it’s a global trend," she said. "We would like to alert the general public of this phenomenon and would try to help parents understand the situation and help their children." To help families manage device use, Chuang suggested that parents and carers draw up family agreements with adolescents on electronic screen use, increase non-screen parent-child activities, maintain balanced daily routines, provide guidance and support and lead by example. The department’s age-specific guidance says children under two should avoid all screen devices, while those aged two to five should be limited to a maximum of one hour per day. For children aged six to 18, recreational screen time should be limited to less than two hours per day. "I understand [that] many parents in Hong Kong are very busy, but I would like to draw their attention to the potential harm of this indiscriminate use of screen[s] for their children as a pacifier or as a background or [to] use them as a reward," she said. "This would potentially harm their children, so I would hope [for] them to try to use other activities [and] arrange other activities for them instead of using screen[s]." On social media, the department does not recommend that preschool children and primary school students use such platforms, nor does it recommend that parents register accounts for their children. Children should wait until they are mentally mature and possess the relevant knowledge, attitudes and skills before using social media, the department added.
+
+Edited by Tony Sabine
+
+
+---
+### Cyberattack hits supply chain for Woolworths
+
+*2026-12-15 13:10*
+
+added by RTHK
+
+Cyberattack hits supply chain for Woolworths
+
+2026-12-15 HKT 13:10
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881591_1_20261215124958.jpg?w=1200&ssl=1&quality=75" alt="Shelves that are usually laden with products are almost barren at a Woolworths supermarket in Melbourne. Photo: Reuters"></div>
+
+Shelves that are usually laden with products are almost barren at a Woolworths supermarket in Melbourne. Photo: Reuters
+
+Australian supermarket giant Woolworths on Tuesday said it was facing disruption to supplies of meat, fruit, vegetables and milk following a major cyberattack affecting millions of customers. Shelves typically packed with fresh produce were bare at some of its branches in Sydney, with a sign blaming "criminal cyberattacks". Woolworths – one of Australia's largest supermarket chains – said last week that hackers had accessed a database containing 14 million customer records, potentially one of the largest breaches in the nation's history. The chain said customers' names, addresses and dates of birth had been accessed, among other data. Its physical stores are open but its online sales platform remained inaccessible as of Tuesday. The firm has said it was forced to shut down a number of its systems to protect customers, leading to the supply delays. "Our stores are currently experiencing gaps in supply of groceries," a spokesperson said. Shops in the state of Queensland and the southern city of Adelaide were most affected, they added. "We are also seeing gaps in the supply of fruit, vegetables and milk in the Sydney metropolitan area and greater Melbourne," they said. "We are working hard to get stock on shelves, but we recognise this is going to be an inconsistent experience for our customers over the next few days." The chain said earlier that meat supplies were also impacted. Woolworths controls 38 percent of grocery sales nationally and along with fellow supermarket giant Coles is one of Australia's largest employers. Other major firms have reported attacks recently, including hardware giant Bunnings, Australia Post and the National Australia Bank. (AFP)
+
+Edited by Tony Sabine
+
+
+---
+### Trump hosts G20, tech leaders at Mar-a-Lago dinner
+
+*2026-12-15 12:31*
+
+added by RTHK
+
+Trump hosts G20, tech leaders at Mar-a-Lago dinner
+
+2026-12-15 HKT 12:31
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881585_1_20261215121239.jpg?w=1200&ssl=1&quality=75" alt="Donald Trump, Xi Jinping, and other G20 leaders gather for a group photo before dinner at Mar-a-Lago in Florida. Photo: Reuters"></div>
+
+Donald Trump, Xi Jinping, and other G20 leaders gather for a group photo before dinner at Mar-a-Lago in Florida. Photo: Reuters
+
+US President Donald Trump hosted world leaders and a slew of US tech bosses for the G20 summit's black-tie dinner at his Mar-a-Lago resort in Florida on Monday. "You are the most powerful people in the world and I want to salute you," Trump told guests, including Russian Foreign Minister Sergei Lavrov, who was invited despite Russia's conflict with Ukraine. Trump stood on the doorstep to welcome both Lavrov and President Xi Jinping, with whom he will hold a private dinner on the second night of the G20 on Tuesday. SpaceX's Elon Musk, Anthropic's Dario Amodei, OpenAI's Sam Altman, Apple's Tim Cook and Palantir's Alex Karp were also at the dinner. There was no sign of Jensen Huang, the scandal-hit head of AI chip giant Nvidia, whom Trump helped get reinstated as chief executive after he was ousted over affairs. Trump made his counterparts drive more than an hour up the Florida coast from the summit venue at his Doral golf club in Miami for dinner at his residence in Palm Beach. Florida authorities shut down one of the southern US state's busiest highways to allow the dignitaries to attend the supper at the billionaire leader's seaside mansion. Trump said legendary singer Andrea Bocelli would be performing for the world leaders. The dinner came after a day in which European leaders at the G20 summit lashed out at Russian President Vladimir Putin, who was invited to speak by video-link even as Trump refused to invite Ukraine's leader. Trump pushed back against the critiques of Putin, but made joking references in his speech at the start of the dinner. "Germany was more strong than any other speech...You really went after somebody today, didn't you?" Trump told German Chancellor Friedrich Merz. Merz had earlier lashed out at Lavrov at the G20 summit, asking him "how many more Russian soldiers are you willing to sacrifice for this war?" On the second day of the summit, G20 leaders are set Tuesday to wrestle with the potential dangers of fast-accelerating AI development ahead of Trump's dinner with Xi. (AFP)
+
+Edited by Tony Sabine
+
+
+---
 ### Local appliances donation system hacked: EPD
 
 *2026-12-15 12:25*
@@ -12,7 +112,7 @@ Local appliances donation system hacked: EPD
 
 Officials said thousands potentially had their personal data accessed by hackers in the incident. Photo courtesy of WEEE·PARK website
 
-The Environmental Protection Department on Tuesday reported an information security incident involving hackers illegally accessing an electrical appliances donation application system operated by its recycling facility contractor, with the personal data of about 5,400 applicants and the contact details of around 1,300 social workers or NGO staff potentially affected. The department said the WEEE·PARK contractor reported the incident on Monday. On discovering the breach, the contractor immediately suspended the operation of its systems and disconnected the relevant computer servers from external connections to prevent further intrusion, and reported the matter to the police and the Office of the Privacy Commissioner for Personal Data. The donation application system is primarily used to collect and process donation applications, under which collected old electrical appliances that remain functional are refurbished and donated to people or families in need. The department said the system had been developed and was owned by the contractor at its own cost, which is currently under internal testing and not yet available for use. Preliminary findings suggest the incident involved the personal data of about 5,400 applicants, including names, phone numbers, addresses and partial identity document numbers, as well as the contact details of around 1,300 social workers or staff members of non-governmental organisations who assisted with the applications. The department said it was highly concerned about the incident and promptly required the contractor to conduct a detailed investigation and submit a report within seven days. The contractor was making arrangements to inform the affected persons. The department added it would also consult the Privacy Commissioner for Personal Data in conducting a comprehensive review of the incident with the contractor, aiming to further strengthen protection measures for the contractor's computer system and prevent similar incidents from recurring.
+The Environmental Protection Department on Tuesday reported an information security incident involving hackers illegally accessing an electrical appliances donation application system operated by its recycling facility contractor, with the personal data of about 5,400 applicants and the contact details of around 1,300 social workers or NGO staff potentially affected. The department said the WEEE·PARK contractor reported the incident on Monday. On discovering the breach, the contractor immediately suspended the operation of its systems and disconnected the relevant computer servers from external connections to prevent further intrusion, and reported the matter to the police and the Office of the Privacy Commissioner for Personal Data. The donation application system is primarily used to collect and process donation applications, under which collected old electrical appliances that remain functional are refurbished and donated to people or families in need. The department said the system had been developed and was owned by the contractor at its own cost. It's currently under internal testing and not yet available for use. Preliminary findings suggest the incident involved the personal data of about 5,400 applicants, including names, phone numbers, addresses and partial identity document numbers, as well as the contact details of around 1,300 social workers or staff members of non-governmental organisations who assisted with the applications. The department said it was highly concerned about the incident and promptly required the contractor to conduct a detailed investigation and submit a report within seven days. The contractor was making arrangements to inform the affected persons. The department added it would also consult the Privacy Commissioner for Personal Data in conducting a comprehensive review of the incident with the contractor, aiming to further strengthen protection measures for the contractor's computer system and prevent similar incidents from recurring.
 
 Edited by Tony Sabine
 
@@ -32,7 +132,7 @@ Psych help 'key to cutting inmates' reoffending rates'
 
 Chris Tang says the recidivism rate has dropped from 37 percent for those discharged in 2003 to 22 percent in 2023. Photo: RTHK
 
-Psychological services of the Correctional Services Department have played an "instrumental role" in reducing reoffending, Secretary of Security Chris Tang said on Tuesday. His remarks came at the opening ceremony in Tsuen Wan of the department's 50th anniversary conference of psychological services section, the theme of which was "Science of transforming life, 50 years of correctional psychology". Building a safer and more inclusive society is a shared aspiration in the field of correctional services, Tang said, and the establishment of the psychological services section in the department 50 years ago had proven to be "transformative". Over the years, he added, the department had developed a range of specialised treatment programmes to address the diverse needs of people in custody, including counselling and therapy sessions, with the arts, sports and virtual reality technology also being utilised. The psychological services improved institutional adjustment and general mental health, as well as brought down re-offending rates, he pointed out. "The recidivism rates of local rehabilitated persons have dropped significantly from 37 percent for those discharged in 2003 to 22 percent in 2023," Tang said. The conference brings together over 300 correctional experts, scholars and stakeholders from the mainland, Hong Kong, Macao, the Asia-Pacific region, and Belt and Road countries or regions, to explore pioneering research findings on rehabilitation.
+Psychological services of the Correctional Services Department have played an "instrumental role" in reducing reoffending, Secretary for Security Chris Tang said on Tuesday. His remarks came at the opening ceremony in Tsuen Wan of the department's 50th anniversary conference of psychological services section, the theme of which was "Science of transforming life, 50 years of correctional psychology". Building a safer and more inclusive society is a shared aspiration in the field of correctional services, Tang said, and the establishment of the psychological services section in the department 50 years ago had proven to be "transformative". Over the years, he added, the department had developed a range of specialised treatment programmes to address the diverse needs of people in custody, including counselling and therapy sessions, with the arts, sports and virtual reality technology also being utilised. The psychological services improved institutional adjustment and general mental health, as well as brought down re-offending rates, he pointed out. "The recidivism rates of local rehabilitated persons have dropped significantly from 37 percent for those discharged in 2003 to 22 percent in 2023," Tang said. The conference brings together over 300 correctional experts, scholars and stakeholders from the mainland, Hong Kong, Macao, the Asia-Pacific region, and Belt and Road countries or regions, to explore pioneering research findings on rehabilitation.
 
 Edited by Tony Sabine
 
@@ -911,99 +1011,3 @@ Jamie Clarke reports
 Israeli Foreign Minister Yair Lapid on Sunday ruled out Palestinian statehood "in the coming years" but said there were other ways to improve relations with the Palestinians. In his first major policy speech since taking office, Lapid vowed to engage with states whose ties with Israel deteriorated under former prime minister Benjamin Netanyahu, including France, while rejecting accusations of genocide and apartheid. "It is acceptable for friends to ask difficult questions. And it is incumbent on us to provide better answers," he told employees at the Foreign Ministry in Jerusalem. Lapid, who was previously foreign minister from 2021 to 2022 before briefly serving as prime minister, acknowledged many allies would be disappointed with the government's position on Palestinian statehood, which Netanyahu also openly opposed. "A Palestinian state will not be established in the coming years. It is not feasible from a security standpoint, and following October 7, it also lacks majority support within Israel," he said, referring to the October 2023 Hamas attack. Successive Israeli governments have opposed the establishment of a Palestinian state and few foreign governments would have expected a major policy shift following the election. Gadi Eisenkot, Israel's new prime minister, campaigned on the promise that if elected, his government would not allow a Palestinian state. Lapid said that Israel would "not sell the world any illusions" when it came to the question of Palestinian statehood but that relations with the Palestinians were not a "zero-sum game" and could be improved in many ways, though he offered no specifics and made no mention of the Ramallah-based Palestinian Authority. He said Israel would make "a genuine effort to improve the situation regarding the Palestinians" in the occupied West Bank and to implement US President Donald Trump's plan to end the Gaza war. The Gaza plan, which has stalled, in part due to resistance from Netanyahu, offers the possibility of Palestinian statehood. In the West Bank, Eisenkot's government would "put an end" to Israeli militant settler violence against Palestinians, Lapid said, calling perpetrators criminals and terrorists. Violent settler attacks surged under the previous government, led by Netanyahu, which pursued a policy of expanding settlements that most countries consider illegal under international law. The violence has drawn widespread international criticism, including from the United States, Israel's closest ally, while Britain, France and Canada, once staunch supporters of Israel, in September announced sanctions targeting settlements. Lapid acknowledged the dire conditions facing Palestinians in Gaza, describing their suffering as a "human tragedy" that did nothing to improve Israel's security, and said that "children should not have to die in the wars of adults". He also said it was "unfathomable" that Hamas, whose October 7, 2023, attack triggered the war in Gaza, still had weapons and retained control in the territory. "We will have to address this," he said. Alluding to previous statements from Netanyahu's cabinet members, Lapid vowed that under Eisenkot, "if a minister says that it is permissible to starve civilians, he will be dismissed". Hamas nonetheless dismissed Lapid's remarks, describing them as an attempt to "whitewash the image of the occupation and cover up the heinous crimes committed against our Palestinian people". Israel has continued to carry out frequent air strikes in Gaza since an October 2025 ceasefire. At least four Palestinians were killed in an Israeli air strike on central Gaza on Sunday, Palestinian medics said. An Israeli military spokesperson said the military had carried out a strike targeting militants. Lapid also said he would revive and expand regional diplomatic and economic initiatives, including the Abraham Accords, the Negev Forum and I2U2 – which groups India, Israel, the UAE and the US – as well as a proposed trade corridor linking India to Europe through the Middle East. He indicated a reset with countries that have led opposition to Israel's policies in Gaza, saying Israel would return its ambassador to Spain and inform Ireland it wished to reopen its embassy in Dublin. (Agencies)
 
 Edited by Cecil Wong
-
-
----
-### Serbia tightens security as blast toll rises to 14
-
-*2026-12-14 06:54*
-
-added by RTHK
-
-Serbia tightens security as blast toll rises to 14
-
-2026-12-14 HKT 06:54
-
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881393_1_20261214065437.jpg?w=1200&ssl=1&quality=75" alt="A satellite photo shows the ruins of the Prva Iskra ammunition factory and neighbouring houses following the explosion on Saturday. Photo: handout via AFP"></div>
-
-A satellite photo shows the ruins of the Prva Iskra ammunition factory and neighbouring houses following the explosion on Saturday. Photo: handout via AFP
-
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881393_2_20261214065437.jpg?w=1200&ssl=1&quality=75" alt="Members of the Serbian Red Cross assist people evacuated from the suburb of Baric following the blasts. Photo: Reuters"></div>
-
-Members of the Serbian Red Cross assist people evacuated from the suburb of Baric following the blasts. Photo: Reuters
-
-Serbian authorities said on Sunday that they had tightened security at key defence facilities after a series of blasts at an explosives factory killed 14 people, injured more than 1,700 and severely damaged hundreds of homes in a Belgrade suburb. The cause of the disaster at a facility run by a state-owned munitions and chemical manufacturing company was unclear, and authorities did not rule out sabotage, turning the investigation over to prosecutors for organised crime. Security agencies have warned in recent months about threats to European defence companies supplying arms and munitions to Ukraine for its war with Russia, though Serbia denies sending weapons directly to Ukraine. "There is concern regarding the safety of other defence industry facilities and the power system," Acting President Aleksandar Cupic said after a meeting of the National Security Council with senior government, army, security and intelligence figures. "I ordered that security levels be raised." The centre of the blast, at the Prva Iskra-Namenska Proizvodnja factory in the suburb of Baric, about 20 km southwest of Belgrade, was a smouldering debris-field on Sunday. For miles around, hundreds of homes were severely damaged by the blast, which was heard across the city in the early hours of Saturday. Emergency workers on Sunday found three more bodies, adding to a previous death toll of 11, as the search of houses and nearby factories continued, the emergencies authority said. A firefighter and a policewoman were among the deceased. Some 240 people remained in hospital, according to Zlatibor Loncar, the outgoing health minister. Buildings and homes stood with windows blown out and roof tiles torn off, streets and yards filled with debris. Some people ignored advice to stay away and checked on their properties, where furniture and appliances had been turned upside down by the ferocity of the blast. Zarko Banda, a 75-year-old retired painter-decorator, recalled as he was fixing his roof how he had initially feared an earthquake. "This room I built for my grandchildren," he said, looking at a floor of shattered glass with tears in his eyes. People again lined up to donate blood on Sunday, after blood banks had stayed open late the day before. The halls of Belgrade's fairgrounds were being prepared for evacuees, according to city officials. More than 300 were staying at elementary schools in the nearby town of Obrenovac. Branislava Pavlovic, a woman in her 50s, said Belgrade was in shock: "It will take some time for us to come to terms with our emotions." Images shared on social media showed a ball of flame and a mushroom cloud swelling high into the night sky. Three days of mourning were declared from Sunday. The Public Prosecutor's Office for Organised Crime (TOK) took over the investigation on the basis of preliminary findings. Legal experts say that TOK prosecutors have the institutional capacity to coordinate directly with military and civilian intelligence agencies and to scrutinise potential oversight failures at the highest levels, including within the Ministry of Defence. Analysts say the Baric blasts knocked out one of Europe's few remaining facilities that produce TNT, often used in weapons, affecting regional supply chains already strained by surging defence demand. The loss of the plant leaves Poland's state-owned Nitro-Chem and Turkey's MKE factory as the continent's major TNT producers outside Russia. It is also a major blow for Serbia's defence industry. Last year, Serbia's seven core state-controlled arms manufacturers generated over €925 million in revenue, more than 90 percent of it from exports. Overall, Serbia's defence sector had sales of €1.5 billion to €1.8 billion. The blasts come at a complicated political juncture for Serbia. A student-backed movement won a vote in October to oust long-standing leader Aleksandar Vucic, but it is still forming a government. (Reuters)
-
-Edited by Cecil Wong
-
-
----
-### Iran says mines hit five tankers in Strait of Hormuz
-
-*2026-12-14 06:42*
-
-added by RTHK
-
-Iran says mines hit five tankers in Strait of Hormuz
-
-2026-12-14 HKT 06:42
-
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881392_1_20261214064244.jpg?w=1200&ssl=1&quality=75" alt="The US Central Command has rejected Iran's claim that five tankers have hit mines in the Strait of Hormuz. File photo: Reuters"></div>
-
-The US Central Command has rejected Iran's claim that five tankers have hit mines in the Strait of Hormuz. File photo: Reuters
-
-Five tankers have struck naval mines and caught fire in the Strait of Hormuz since the early hours of Sunday, Iran's Revolutionary Guards navy said in two separate statements, although the US Central Command said no ships were hit. "NO ships have ever hit sea mines while transiting internationally recognised traffic lanes in the Strait of Hormuz," the command said on X. "All primary transit routes through the strait were cleared of sea mines by US forces earlier this year and remain clear today," it added. The Guards said the incidents occurred despite US military aircraft escorting some of the vessels. In an initial statement, the Guards said one tanker was hit in the eastern part of the strait and two others north of Ghannam Island, off Oman's Musandam Peninsula, while using routes Iran considers unauthorised. A second statement published later on Sunday said: "One of these tankers was in the northern area of Qeshm Island, and the other was in the eastern part of the Strait of Hormuz. Both were engulfed in flames and explosions after colliding with naval mines." The Revolutionary Guards also said the US military had lost an MQ-9 drone overnight and that Iranian forces captured a US MQM-170 drone on Sunday in airspace over Iran's Qeshm Island. The Pentagon and the US Central Command did not immediately reply to a request for comment on the drones. (Reuters)
-
-Edited by Cecil Wong
-
-
----
-### President Xi arrives in Miami for G20 summit
-
-*2026-12-14 06:26｜Cecil Wong*
-
-added by RTHK
-
-President Xi arrives in Miami for G20 summit
-
-2026-12-14 HKT 06:26
-
-President Xi Jinping on Sunday arrived in Florida for the G20 summit hosted by Donald Trump. This marks President Xi's second visit to the United States this year and 12th attendance at the G20 summit since 2013. During Xi's previous visit in September, the two leaders agreed to support each other in hosting the Apec Economic Leaders' Meeting and the G20 Summit. When China held the Apec meeting in November, Trump attended the event. Trade tensions and the intractable Ukraine conflict likely to top the agenda in Florida. Weakened at home by the Democratic rout of his Republican party in the US midterms, President Trump is seeking to show he is still a force to be reckoned with on the world stage. But hopes for a breakthrough on Russia's war in Ukraine have receded since the US leader admitted that Russian President Vladimir Putin would not be coming to the talks at a Trump-owned golf resort in Florida. Instead, the Russian leader "will be going through Zoom," Trump told reporters on the tarmac of his namesake airport in West Palm Beach on Saturday night. Hundreds of supporters lined the streets near the airport with red banners to welcome Xi, whom Trump will host for a separate dinner after the summit closes. Mexican President Claudia Sheinbaum arrived on a commercial flight, and was welcomed by supporters at the airport. Putin has not attended a meeting of the Group of 20 leading economies in person since 2019. Ukrainian President Volodymyr Zelensky has notably not been invited, with Trump telling reporters that he "is not a member of the G20... there's a difference." The US leader said on Friday he had negotiated two holiday truces in the conflict. Zelensky said on Sunday world leaders "must not forget who the aggressor really is," referring to Russia. "It is important that our partners do not forget this obvious truth when deciding whether to support Ukraine." Trump is hosting the G20 at his National Doral club, where visiting leaders will be able to see a supersized golden statue of the 80-year-old that was installed this year. The choice of venue has sparked accusations of a conflict of interest between the presidency and billionaire Trump's family businesses. Several foreign delegations have opted not to stay there. US officials have been playing down Trump's "small bilateral dinner" with Xi at the end of the G20 on Tuesday. "The two leaders will continue to set the tone for a fair and reciprocal economic relationship," said White House Deputy Press Secretary Anna Kelly, adding that "we are not expecting any announcements from this event." Their fourth meeting of the year could pave the way for an extension of a trade truce between the world's two largest economies. But specific issues, including the scandal engulfing AI chip giant Nvidia, are unlikely to be discussed, US officials said. Trump, who has declared a "Golden Age of America" despite voter anger over the cost of living, is keen to use the US-hosted summit to focus on the world economy. However, the turbulent global situation will loom over leaders amid the chandeliers and gold decor at Doral. Trump is expected to discuss the Ukraine war with G20 leaders. "The president's working very hard to help get a conclusion to that war," a senior US official told reporters. Trump will sign a trade deal with Vietnam and there is a "good chance" of a US deal with India, although agreements with Mexico and Canada are not expected. The Iran war will also cast a shadow over the summit. Saudi Arabia's Crown Prince Mohammed bin Salman, whose country is a G20 member, cancelled plans to travel to Miami as his country faces near-daily attacks by Iran-backed Houthis. Trump is set to host the traditional summit dinner on Monday night at his Mar-a-Lago seaside home-and-club in Palm Beach, which is 110 kilometres up the coast from Doral, prompting major road closures. "There's going to be a big, long family-like table where people are going to speak," a US official said. (Xinhua/AFP)
-
-Edited by Cecil Wong
-
-
----
-### Elusive tiger caught in India after frustrating search
-
-*2026-12-13 20:42*
-
-added by RTHK
-
-Elusive tiger caught in India after frustrating search
-
-2026-12-13 HKT 20:42
-
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881369_1_20261213204241.jpg?w=1200&ssl=1&quality=75" alt="Workers put up fencing near a compound where a tiger that escaped from a zoo was spotted earlier. File photo: Reuters"></div>
-
-Workers put up fencing near a compound where a tiger that escaped from a zoo was spotted earlier. File photo: Reuters
-
-A tiger that escaped from a wildlife centre and eluded rescuers for eight days was finally caught on Sunday in the capital of India’s southern Tamil Nadu state. Rescuers tranquilised the ageing and injured tiger with a dart gun and caught it while taking precautions to protect both the animal and nearby residents, the Tamil Nadu Forest Department said in a statement. The 12-year-old male tiger is now under veterinary observation, it said. The tiger, known by its tag as T37, escaped from a wildlife rescue centre at the Arignar Anna Zoological Park in Chennai on December 5. The animal changed direction repeatedly and disappeared into the forest as search teams struggled to track it down. On Friday, officials struck it with a tranquiliser dart, but it again evaded rescuers. “The tiger is in good health,” RV Ranjithkumar, the state’s forest minister, said in a social media post, He said a detailed investigation would examine how the tiger managed to escape, while security at the rescue centre will be strengthened. The tiger was first captured in September with an injured leg and weakened hunting abilities in the Nilgiri Hills in an operation that lasted 29 days, after the animal was blamed for killing two people. The tiger was later transferred to the Chennai rescue centre. Hundreds of rescuers, trackers, police officers and commandos joined the search, with teams deploying thermal-imaging drones and specially trained kumki elephants to help locate it. Kumki elephants are specially trained to help rescuers navigate forests and assist in capturing wild animals. The search operation also became the subject of a legal debate after a court in Tamil Nadu ordered forest officials to capture it alive rather than kill it. Officials said the court intervened after the forest department’s order to hunt the animal was misinterpreted as a kill order. Restaurants, brands and even the state police department had turned to social media to post AI-generated images of the elusive tiger. Although some criticised making light of the search operation, others hoped the sudden burst of interest would lead to broader conversations about wildlife conservation in the country. India, home to more than 70 percent of the world’s wild tigers, protects the animals through strict wildlife laws and 58 dedicated reserves. Some 3,682 tigers were estimated to be in the country, according to India’s tiger census in 2022. Experts say conservation efforts have helped their numbers to recover, but growing encounters with humans pose fresh challenges. (AP)
-
-
----
-### Evening News on TV32 - Dec 13
-
-*2026-12-13 20:28*
-
-Top stories for Sunday, Dec 13, 2026 &l...
-
-added by RTHK
-
-Evening News on TV32 - Dec 13
-
-2026-12-13 HKT 20:28
-
-- President Xi Jinping heads to Miami for the G20 summit. - John Lee joins a ceremony to mark Nanjing Massacre National Memorial Day. - And Serbia begins three days of mourning for the victims of a massive factory blast.
-
-Top stories for Sunday, Dec 13, 2026

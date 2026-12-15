@@ -1,6 +1,378 @@
-### 特朗普总统表示盼望与北京达成由中国炼油厂加工美国原油的协议
+### 从芯片到稀土，美中为何都不愿贸易摩擦升级？
 
-*2026-12-14 18:20*
+*2026-12-14*
+
+Link has been copied to clipboard
+
+关注我们
+
+检索
+
+<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-compact.svg?cb=325" alt="Image 2: site logo"></div><p align="center"><em>Image 2: site logo</em></p>
+
+<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo.svg?cb=325" alt="Image 3: site logo"></div><p align="center"><em>Image 3: site logo</em></p>
+
+直播
+
+<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=800&ssl=1&quality=75" alt="Image 4: site logo"></div><p align="center"><em>Image 4: site logo</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=800&ssl=1&quality=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+
+VOA快讯
+
+中国时间 14:02 2026年12月15日 星期二
+
+2026年12月15日 11:09
+
+* * *
+
+Video 2
+
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01520157-f291-47ac-9a10-08df3efe2be5_tv_w1023_r0.jpg?w=800&ssl=1&quality=75" alt="Image 6: 从芯片到稀土，美中为何都不愿贸易摩擦升级？"></div><p align="center"><em>Image 6: 从芯片到稀土，美中为何都不愿贸易摩擦升级？</em></p>
+
+Video Player is loading.
+
+播放
+
+暂停
+
+Current Time 0:00
+
+Loaded: 13.17%
+
+0:00
+
+Duration 1:15
+
+Stream Type直播
+
+音量
+
+* 更换播放源 * 240p * 360p * 480p * 720p * 1080p * Auto, selected
+
+更换播放源Fullscreen
+
+This is a modal window.
+
+Beginning of dialog window. Escape will cancel and close the window.
+
+Text Color Opacity Text Background Color Opacity Caption Area Background Color Opacity
+
+Font Size Text Edge Style Font Family
+
+Reset Done
+
+Close Modal Dialog End of dialog window.
+
+嵌入
+
+代码已经复制到剪贴板。
+
+宽度 px 高度 px
+
+没有媒体可用资源
+
+下载
+
+美国掌握技术出口管制，中国掌握稀土供应。史汀生中心中国问题专家孔明尚在特习迈阿密会晤前接受美国之音采访时说，美中双方对彼此履行贸易承诺的情况都不太满意，但只要能防止摩擦进一步升级，就可以把这次会晤视为一种胜利。
+
+分享
+
+* 复制链接 * Facebook * Twitter * WhatsApp * WhatsApp * Telegram * Line * Line * Email
+
+* 2026年12月15日#### 特习会与G20特别报道｜孔明尚(Michael Cunningham)专访 * 2026年12月15日#### 迈阿密特习会，AI与芯片角力僵局料难突破 * 2026年12月12日#### 埃森科特正式取代内塔尼亚胡出任以色列总理 * 2026年12月11日#### G20承诺兑现率创新低！专家期待特朗普总统在迈阿密“让G20再次伟大” * 2026年12月11日#### 纽约华裔厨师遇害案引发关注 特朗致电习近平协助家属赴美 * 2026年12月11日#### 2026国会人权展会
+
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/317fce6c-8ada-433d-f2db-08df3efe22be_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 8: 特习会与G20特别报道｜孔明尚(Michael Cunningham)专访"></div><p align="center"><em>Image 8: 特习会与G20特别报道｜孔明尚(Michael Cunningham)专访</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/aa6527bc-1d63-4b96-f2d1-08df3efe22be_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 10: 迈阿密特习会，AI与芯片角力僵局料难突破"></div><p align="center"><em>Image 10: 迈阿密特习会，AI与芯片角力僵局料难突破</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/2b783468-ed1d-4c28-0e1e-08df3efe32e2_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 12: 埃森科特正式取代内塔尼亚胡出任以色列总理"></div><p align="center"><em>Image 12: 埃森科特正式取代内塔尼亚胡出任以色列总理</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/653fd0db-b5f1-43ba-e673-08df3f2283ee_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 14: G20承诺兑现率创新低！专家期待特朗普总统在迈阿密“让G20再次伟大”"></div><p align="center"><em>Image 14: G20承诺兑现率创新低！专家期待特朗普总统在迈阿密“让G20再次伟大”</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/edf5ed00-c2f5-446a-0e02-08df3efe32e2_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 16: 纽约华裔厨师遇害案引发关注 特朗致电习近平协助家属赴美"></div><p align="center"><em>Image 16: 纽约华裔厨师遇害案引发关注 特朗致电习近平协助家属赴美</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/e99745d4-44df-4b62-c370-08df3efe370f_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 18: 2026国会人权展会"></div><p align="center"><em>Image 18: 2026国会人权展会</em></p>
+
+* 关注我们
+
+* * * * * * * * * *
+
+* 网上服务
+
+* 卫星信息
+
+* 其他信息
+
+中国时间
+
+XS
+
+SM
+
+MD
+
+LG
+
+<div align="center"><img src="https://i3.wp.com/t.co/i/adsct?w=800&ssl=1&quality=75" alt="Image 19"></div><p align="center"><em>Image 19</em></p>
+
+<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=800&ssl=1&quality=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
+
+
+---
+### 迈阿密特习会，AI与芯片角力僵局料难突破
+
+*2026-12-14*
+
+Powered by Translate
+
+<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/googlelogo/1x/googlelogo_color_42x16dp.png?w=800&ssl=1&quality=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
+
+Link has been copied to clipboard
+
+关注我们
+
+检索
+
+<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-compact.svg?cb=325" alt="Image 3: site logo"></div><p align="center"><em>Image 3: site logo</em></p>
+
+<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo.svg?cb=325" alt="Image 4: site logo"></div><p align="center"><em>Image 4: site logo</em></p>
+
+直播
+
+<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=800&ssl=1&quality=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=800&ssl=1&quality=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+
+VOA快讯
+
+中国时间 14:00 2026年12月15日 星期二
+
+2026年12月15日 10:00
+
+* * *
+
+Video 2
+
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/aa6527bc-1d63-4b96-f2d1-08df3efe22be_tv_w1023_r0.jpg?w=800&ssl=1&quality=1" alt="Image 7: 迈阿密特习会，AI与芯片角力僵局料难突破"></div><p align="center"><em>Image 7: 迈阿密特习会，AI与芯片角力僵局料难突破</em></p>
+
+Video Player is loading.
+
+播放
+
+暂停
+
+Current Time 0:00
+
+Loaded: 0.00%
+
+00:00
+
+Duration 10:32
+
+Stream Type直播
+
+音量
+
+* 更换播放源 * 240p * 360p * 480p * 720p * 1080p * Auto, selected
+
+更换播放源Fullscreen
+
+This is a modal window.
+
+Beginning of dialog window. Escape will cancel and close the window.
+
+Text Color Opacity Text Background Color Opacity Caption Area Background Color Opacity
+
+Font Size Text Edge Style Font Family
+
+Reset Done
+
+Close Modal Dialog End of dialog window.
+
+嵌入
+
+代码已经复制到剪贴板。
+
+宽度 px 高度 px
+
+没有媒体可用资源
+
+下载
+
+美国总统特朗普与中国国家主席习近平星期二将在迈阿密共进晚餐，人工智能和芯片管制预计将是两人会谈焦点。美国风险咨询公司化险集团副主任丹尼尔·雷克沙芬认为，双方可能在人工智能事件通报机制上取得一些进展，但为人工智能发展设置护栏则几乎没有可能；他还表示，英伟达事件正在改变华盛顿的芯片政治格局，预计北京将对美方的新限制措施采取反制，给当前美中的“战略性休战”带来巨大压力。
+
+分享
+
+* 复制链接 * Facebook * Twitter * WhatsApp * WhatsApp * Telegram * Line * Line * Email
+
+* 2026年12月15日#### 特习会与G20特别报道｜孔明尚(Michael Cunningham)专访 * 2026年12月15日#### 从芯片到稀土，美中为何都不愿贸易摩擦升级？ * 2026年12月12日#### 埃森科特正式取代内塔尼亚胡出任以色列总理 * 2026年12月11日#### G20承诺兑现率创新低！专家期待特朗普总统在迈阿密“让G20再次伟大” * 2026年12月11日#### 纽约华裔厨师遇害案引发关注 特朗致电习近平协助家属赴美 * 2026年12月11日#### 2026国会人权展会
+
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/317fce6c-8ada-433d-f2db-08df3efe22be_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 9: 特习会与G20特别报道｜孔明尚(Michael Cunningham)专访"></div><p align="center"><em>Image 9: 特习会与G20特别报道｜孔明尚(Michael Cunningham)专访</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01520157-f291-47ac-9a10-08df3efe2be5_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 11: 从芯片到稀土，美中为何都不愿贸易摩擦升级？"></div><p align="center"><em>Image 11: 从芯片到稀土，美中为何都不愿贸易摩擦升级？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/2b783468-ed1d-4c28-0e1e-08df3efe32e2_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 13: 埃森科特正式取代内塔尼亚胡出任以色列总理"></div><p align="center"><em>Image 13: 埃森科特正式取代内塔尼亚胡出任以色列总理</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/653fd0db-b5f1-43ba-e673-08df3f2283ee_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 15: G20承诺兑现率创新低！专家期待特朗普总统在迈阿密“让G20再次伟大”"></div><p align="center"><em>Image 15: G20承诺兑现率创新低！专家期待特朗普总统在迈阿密“让G20再次伟大”</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/edf5ed00-c2f5-446a-0e02-08df3efe32e2_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 17: 纽约华裔厨师遇害案引发关注 特朗致电习近平协助家属赴美"></div><p align="center"><em>Image 17: 纽约华裔厨师遇害案引发关注 特朗致电习近平协助家属赴美</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/e99745d4-44df-4b62-c370-08df3efe370f_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 19: 2026国会人权展会"></div><p align="center"><em>Image 19: 2026国会人权展会</em></p>
+
+* 关注我们
+
+* * * * * * * * * *
+
+* 网上服务
+
+* 卫星信息
+
+* 其他信息
+
+中国时间
+
+XS
+
+SM
+
+MD
+
+LG
+
+<div align="center"><img src="https://i3.wp.com/t.co/i/adsct?w=800&ssl=1&quality=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
+
+<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=800&ssl=1&quality=75" alt="Image 21"></div><p align="center"><em>Image 21</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=800&ssl=1&quality=75" alt="Image 22"></div><p align="center"><em>Image 22</em></p>
+
+Original text
+
+Rate this translation
+
+Your feedback will be used to help improve Google Translate
+
+
+---
+### G20迈阿密峰会开幕，多个团体抗议习近平的到访
+
+*2026-12-15 00:50*
+
+下一页
+
+关闭 上一页 下一页
+
+<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/img/player-spinner.png?w=800&ssl=1&quality=75" alt="Image 2: 请稍等"></div><p align="center"><em>Image 2: 请稍等</em></p>
+
+<div align="center"><img src="https://www.voachinese.com/a/protesters-rally-against-xi-jinping-as-miami-area-g20-summit-opens-20261214/8235003.html" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
+
+此图片内容敏感，有些人可能会觉得反感或不安。 点击显示
+
+Print Options:
+
+* - [x] 图片 * - [x] Multimedia
+
+* - [x] Embedded Content * - [x] 评论
+
+取消 打印
+
+Link has been copied to clipboard
+
+关注我们
+
+检索
+
+<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-compact.svg?cb=325" alt="Image 4: site logo"></div><p align="center"><em>Image 4: site logo</em></p>
+
+<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo.svg?cb=325" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+
+直播
+
+<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=800&ssl=1&quality=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=800&ssl=1&quality=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+
+G20迈阿密峰会开幕，多个团体抗议习近平的到访
+
+分享
+
+* 复制链接 * Facebook * Twitter * WhatsApp * WhatsApp * Telegram * Line * Line * Email
+
+VOA快讯
+
+中国时间 13:58 2026年12月15日 星期二
+
+* 美国之音
+
+2026年12月15日 08:50
+
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/9d0aac44-19b3-4d3f-b5e7-cb0fdc1b927c_w1023_r1_s.jpg?w=800&ssl=1&quality=75" alt="Image 8: 在美国佛罗里达州多拉尔的特朗普国家多拉尔迈阿密高尔夫俱乐部举行的二十国集团(G20)领导人峰会首日，民众示威抗议中国国家主席习近平的到访。(2026年12月14日)"></div><p align="center"><em>Image 8: 在美国佛罗里达州多拉尔的特朗普国家多拉尔迈阿密高尔夫俱乐部举行的二十国集团(G20)领导人峰会首日，民众示威抗议中国国家主席习近平的到访。(2026年12月14日)</em></p>
+
+在美国佛罗里达州多拉尔的特朗普国家多拉尔迈阿密高尔夫俱乐部举行的二十国集团(G20)领导人峰会首日，民众示威抗议中国国家主席习近平的到访。(2026年12月14日)
+
+华盛顿 — 二十国集团(G20)领导人峰会星期一(12月14日)在迈阿密都会区开幕。包括藏人、法轮功学员以及中国异议人士在内的多个团体在会场附近集会，抗议中国国家主席习近平到访。他们有的高喊结束中国共产党的统治，有的呼吁与会领导人就西藏人权状况和法轮功学员在中国的处境向北京施压。
+
+美国总统唐纳德·特朗普(Donald Trump)在特朗普国家多拉尔高尔夫俱乐部主持为期两天的峰会。示威者聚集在距离会场近两英里(约3公里)的一处指定示威区。路透社拍摄的画面显示，有人举着批评中国共产党的标语，警方在场监看。
+
+现年59岁、居住在纽约市的藏人耶谢·曲丹(Yeshey Choden)对路透社说，各国领导人应把人权置于贸易议题之上。
+
+服务于南弗罗里达带去的地方新闻台WPLG地方10台(WPLG local 10) 拍摄的画面显示，抗议者们高呼：“西藏人权！”
+
+电视画面上还出现了几个身穿“小熊维尼”服饰的年轻华裔男子，他们也在高喊“自由”。“小熊维尼”在中国社交媒体上曾被用来代指习近平。 他们身边的标语牌上用中英文写着“世界需要一个民主中国”。
+
+WPLG地方10台当天的另一个报道拍到了法轮功学员在多拉尔举行抗议。抗议者举着中英文标语，要求“解体中共，停止迫害”法轮功。示威者Wang YoungWPLG说，法轮功学员在中国遭受迫害已有数十年。示威者说，有学员遭监禁和酷刑。他还指称，有学员被强制摘取器官。
+
+中国于1999年取缔法轮功。美国国际宗教自由委员会在2026年年度报告中说，据报道，数名年长的法轮功学员于2025年在狱中死亡。联合国人权专家2021年曾对有关中国境内被拘押人员遭强制摘取器官的指控表示关切，涉及的人员包括法轮功学员。北京否认这些指控。
+
+星期日，习近平抵达迈阿密国际机场后，藏人和维吾尔活动人士在其车队途经路段举行了另一场抗议。“自由西藏学生运动”(Students for a Free Tibet)12月14日在声明中说，支持中国共产党的人尾随并推搡抗议者，还把旗杆当作武器，警方随后介入。
+
+“自由西藏学生运动”执行主任丹增·明列克(Tenzin Myinlek)在一份声明中说，中国的寄宿学校和《民族团结进步促进法》威胁藏人的文化和身份认同。她说：“今天与习近平握手的世界领导人，如果保持沉默，就是抹去我们文化和身份认同的共谋。”
+
+峰会前，由140个藏人权益和社区团体组成的联盟呼吁G20领导人直接向北京提出这些关切。这些团体在12月8日发表的公开信中敦促各国领导人要求中国终止在西藏实行的寄宿学校制度，并反对北京主张有权决定下一任达赖喇嘛的人选。
+
+联合国一个委员会曾呼吁中国废除该委员会所称的强制藏族儿童就读的寄宿学校制度。北京否认强制同化的指控，称寄宿学校让偏远地区的儿童更容易获得教育，是否寄宿由学生和家长自行决定。
+
+另外，12月13日，X平台的多个华人账号贴出了旅美的中国民主党全国委员会成员在主席王军涛的带领下站在迈阿密街头，抗议习近平的到来。其中王军涛手持一面黑色五星旗，表达反对独裁统治、争取民主自由的诉求。
+
+习近平在星期一的峰会开幕会议上批评贸易保护主义，呼吁加强合作以解决贸易失衡。按照日程，特朗普将于星期二与习近平举行私人晚宴。
+
+打印
+
+This item is part of
+
+* #### 日本首相G20峰会不点名批评中国的贸易和安全政策 * #### 特朗普总统在迈阿密开启G20峰会，呼吁加强伙伴关系 * #### 特朗普总统计划在G20峰会期间向习近平提及美华裔科学家陈友麟被中国秘密审判案 * #### 万斯副总统在G20峰会前表示：“全球化时代已经终结”
+
+关闭
+
+* 关注我们
+
+* * * * * * * * * *
+
+* 网上服务
+
+* 卫星信息
+
+* 其他信息
+
+中国时间
+
+XS
+
+SM
+
+MD
+
+LG
+
+<div align="center"><img src="https://i3.wp.com/t.co/i/adsct?w=800&ssl=1&quality=75" alt="Image 9"></div><p align="center"><em>Image 9</em></p>
+
+<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=800&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+
+
+---
+### 中国2027年攻台“戴维森窗口”迫近，美国会要求情报界设预警策略小组
+
+*2026-12-14 23:03*
 
 Powered by Translate
 
@@ -12,7 +384,7 @@ Powered by Translate
 
 <div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/img/player-spinner.png?w=800&ssl=1&quality=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
 
-<div align="center"><img src="https://www.voachinese.com/a/trump-says-he-is-working-on-oil-refinery-deal-with-china-20261214/8234889.html" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
+<div align="center"><img src="https://www.voachinese.com/a/lawmakers-urge-us-ic-to-setup-strategy-task-force-identifying-indicators-and-warnings-of-chinese-invasion-of-taiwan-20261214/8234990.html" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
 
 此图片内容敏感，有些人可能会觉得反感或不安。 点击显示
 
@@ -40,6 +412,556 @@ Link has been copied to clipboard
 
 <div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=800&ssl=1&quality=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
 
+中国2027年攻台“戴维森窗口”迫近，美国会要求情报界设预警策略小组
+
+分享
+
+* 复制链接 * Facebook * Twitter * WhatsApp * WhatsApp * Telegram * Line * Line * Email
+
+VOA快讯
+
+中国时间 14:00 2026年12月15日 星期二
+
+* 锺辰芳
+
+2026年12月15日 07:03
+
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-0a00-0242-d1d5-08dc22589824_cx0_cy8_cw0_w1023_r1_s.jpg?w=800&ssl=1&quality=75" alt="Image 9: 资料照片: 台湾海军在农历春节前进行军演。（2024年1月30日）"></div><p align="center"><em>Image 9: 资料照片: 台湾海军在农历春节前进行军演。（2024年1月30日）</em></p>
+
+资料照片: 台湾海军在农历春节前进行军演。（2024年1月30日）
+
+华盛顿 — 美国国会参、众两院正在审议规模约1.15万亿美元的2027财年《国防授权法》(NDAA)草案。随着2027年所谓中国可能攻台的“戴维森窗口” (The Davidson Window)即将到来，草案也列入条文，要求美国国家情报总监(Director of National Intelligence)设立“中国-台湾预警策略”工作组，以因应中国对台湾可能发动的军事侵略行动。
+
+2021年，时任美国太平洋美军司令菲利普·戴维森上将(Adm. Philip Davidson)在国会山一场听证会上提出警告称，中国领导人习近平已下令解放军在接下来六年期间建设军力以达到具备攻台能力的目标，此后外界便以2027年中国可能武力侵台的机会之窗称为“戴维森窗口”。
+
+随着这一窗口期的来临，美国国会参、众两院的2027财年《国防授权法》草案也将此一重要时间线列入考量，要求美国国家情报总监制定一个“中国-台湾预警策略”(China-Taiwan Warning Strategy)，收集中国可能武力犯台的征兆与警报数据，并将这些发现融入既有机制以提供决策者与分析人士参考。
+
+参、众两院在12月8日公布的妥协版本草案中，第6605条款规定，国家情报总监应发展一套策略，“以确保情报界在就中国对台湾军事侵略提供的迹象和预警工作上能有适当的资源支持、有效协调与健全分析。”
+
+草案条文规定这个策略必须包括的内容，除了情报界对各种迹象的生成、搜集需求及维护的角色与职责，以及对协调情报分析过程的描述，并将所使用的技术与既有情报搜集与分析机制整合外，还必须包括“对情报界为加强识别与评估对手使用否认、欺骗与掩护手段的描述，包括对手为形塑美国认知或情报评估以掩盖其军事准备或操纵预警时间线所做的行为”，以及关于对改善情报界搜集中国对台武力攻击的征兆与预警技术的建议。
+
+草案规定，情报总监办公室必须在法案生效后180天内，就此一“中国-台湾预警策略”，以及情报界各组成部分负责此一工作组的人员名单提交报告。
+
+2027财年《国防授权法》草案中也涵盖了其他涉台条文，包括授权最高达10亿美元资金用于《台湾安全合作倡议》(Taiwan Security Cooperation Initiave)、鼓励美台情报合作、支持并倡议台湾的国际参与、修改国会2019年通过的《台湾友邦国际保护及加强倡议法》(Taiwan Allies International Protection and Enhancement Initiative Act,简称《台北法》TAIPEI Act)，包括在此法案中增加联合国2758号决议不涉及台湾或台湾与中华人民共和国关系，也不涉及台湾主权的条文。
+
+这份草案经参议院军事委员会及众议院军事委员会先后于6、7月通过后，上星期虽经参、众两院协调出内容一致文本，但两院仍需各自就此文本进行表决，在两院都通过后才能送交总统签署成法。
+
+上星期，众议院在一个表决中未通过对此一法案进行辩论的程序性议案，尽管共和党人希望能在本届国会结束前通过法案，但民主党人对法案涉及对伊朗军事行动的部分仍有分歧，为这部法律是否在年底前完成立法程序增加了不确定性，如果本届国会无法通过，那也将打破国会自1961年来连续65年通过《国防授权法》的记录，即将成为参议院军委会主席的民主党参议员杰克·里德(Jack Reed)已表态，可能在明年1月处理此案。
+
+打印
+
+This item is part of
+
+* #### 美众议院通过9千亿美元《国防授权法案》增加军饷、推动科技并精简武器采购程序 * #### 美参众两院《国防授权法案》草案纳入三大措施打击高端芯片流入中国 * #### 众议院通过2027财年《国防授权法》要求制定计划推动台湾参与环太军演 * #### 美众院通过《保护台湾法》，若中国武力犯台将被逐出国际金融体系 * #### 中国“两会”加大对台文攻武吓 台湾陆委会罕见强势回应
+
+关闭
+
+* 关注我们
+
+* * * * * * * * * *
+
+* 网上服务
+
+* 卫星信息
+
+* 其他信息
+
+中国时间
+
+XS
+
+SM
+
+MD
+
+LG
+
+<div align="center"><img src="https://i3.wp.com/t.co/i/adsct?w=800&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=800&ssl=1&quality=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+
+Original text
+
+Rate this translation
+
+Your feedback will be used to help improve Google Translate
+
+<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=800&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+
+
+---
+### 中国入世25年刚过，美国携手多国呼吁世界贸易组织提高透明度
+
+*2026-12-14 21:47*
+
+下一页
+
+关闭 上一页 下一页
+
+<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/img/player-spinner.png?w=800&ssl=1&quality=75" alt="Image 2: 请稍等"></div><p align="center"><em>Image 2: 请稍等</em></p>
+
+<div align="center"><img src="https://www.voachinese.com/a/ustr-calling-for-greater-transparency-at-wto-20261214/8234969.html" alt="Image 3: 16x9 Image"></div><p align="center"><em>Image 3: 16x9 Image</em></p>
+
+此图片内容敏感，有些人可能会觉得反感或不安。 点击显示
+
+Print Options:
+
+* - [x] 图片 * - [x] Multimedia
+
+* - [x] Embedded Content * - [x] 评论
+
+取消 打印
+
+Link has been copied to clipboard
+
+关注我们
+
+检索
+
+<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-compact.svg?cb=325" alt="Image 4: site logo"></div><p align="center"><em>Image 4: site logo</em></p>
+
+<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo.svg?cb=325" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+
+直播
+
+<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=800&ssl=1&quality=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=800&ssl=1&quality=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+
+中国入世25年刚过，美国携手多国呼吁世界贸易组织提高透明度
+
+分享
+
+* 复制链接 * Facebook * Twitter * WhatsApp * WhatsApp * Telegram * Line * Line * Email
+
+VOA快讯
+
+中国时间 13:58 2026年12月15日 星期二
+
+* 郑裕文
+
+2026年12月15日 05:47
+
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/6f47b877-bd97-404b-a341-b2524f7ef898_cx0_cy3_cw0_w1023_r1_s.jpg?w=800&ssl=1&quality=75" alt="Image 8: 资料照片：在日内瓦的世界贸易组织(WTO)总部标志。(2024年2月5日)"></div><p align="center"><em>Image 8: 资料照片：在日内瓦的世界贸易组织(WTO)总部标志。(2024年2月5日)</em></p>
+
+资料照片：在日内瓦的世界贸易组织(WTO)总部标志。(2024年2月5日)
+
+华盛顿 — 美国贸易代表办公室星期一(12月14日)宣布，美国联合多国向世界贸易组织(WTO)提交了一份综合报告，说明该组织必须解决的具体问题，包括提高透明度以及改进成员间的通报制度。就在几天前，中国刚度过加入世贸届满25年的日子，中国的国家补贴、低价倾销和市场干预做法，再度受到各界关注和批评。
+
+美国贸易代表办公室星期一在 声明 中表示，太多世贸组织成员未能履行其通报和透明度义务，导致美国出口商处于不利地位。
+
+声明援引美国副贸易代表兼驻世贸组织大使约瑟夫·巴伦(Joseph Barloon)的话说：“今天的报告体现了美国贸易代表办公室致力于与贸易伙伴和美国利益相关方合作，推动世贸组织进行有意义的改革，并为美国工人、农民和制造商争取持久利益。”
+
+声明也指出，这份报告广泛征求了私营部门的意见，并点明了必须解决的具体问题，以便出口商和各国政府能够做出更明智的决策。
+
+报告 .pdf)认为，世贸组织成员的通报存在许多缺口，例如低通报率、信息不完整或延迟通报，主要原因包括担心受到审查、政府协调不佳、人员和技术资源不足以及缺乏对遵守通报义务的鼓励等等。报告强调，良好的通报机制是提高世贸组织透明度的工具之一。
+
+报告也指出，透明度关系到贸易规则能否有效落实。及时、完整、正确的贸易信息，有助于政府和企业来判断政策变化、履行合规义务，并减少成本和延误。
+
+报告还提出了在反补贴税(CVD)调查中若发现没有向世贸组织申报补贴时进行处罚，可能出现的两种后果包括：对未申报行为进行处罚，或在计算补贴幅度时赋予该补贴更大的权重，这可能导致更高的反补贴税率。报告并未具体说明如何计算处罚或适用多大的额外权重。
+
+报告指出，在2025年只有42%的成员提交了补贴申报，是自2000年以来的最低比例。
+
+12月11日是中国加入世贸组织届满25年的日子。中国自加入WTO之后，北京当局在经济中的角色显著扩张，尤其产业补贴及其他形式支援上的规模与范围，对其贸易伙伴而言尤为棘手，这也使得世界各国屡屡质疑中国背弃当初“入世”的承诺。
+
+美国驻华大使庞德伟(David Perdue)当天在社群平台X发文表示：“中国加入世贸组织至今25年，创造了经济奇迹，但中国并未遵守规则。其市场限制、强制性技术转让和国家补贴，掏空了美国和全球的企业。”
+
+对于外界的质疑，中国贸易谈判代表李成钢12月10日在新闻发布会上指出，中国“坚持履约践诺，在深化改革开放中实现自身发展”。
+
+曾任世贸组织副总干事的安吉拉·埃拉德(Angela Ellard)12月9日在一场线上研讨会上表示，为因应中国对世贸组织带来的冲击，美国被迫做出改变。
+
+美国总统唐纳德·特朗普(Donald Trump)第一任期内对中国采取强硬的贸易政策，第二任期则进一步扩大关税措施，将其延伸至全球主要贸易伙伴。美国驻华大使庞德伟星期五说，特朗普总统的做法是要确保进行公平对等的贸易。
+
+美国贸易代表办公室星期一表示，这份递交给世贸组织的报告是由阿根廷、澳大利亚、加拿大、哥斯达黎加、欧盟、日本、马来西亚、墨西哥、新西兰、新加坡、英国和美国联合发布。这些成员国还表示，他们计划通过委员会工作和持续的改革讨论，在世贸组织层面切实提高透明度。
+
+打印
+
+VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持人
+
+This item is part of
+
+* #### 日本首相G20峰会不点名批评中国的贸易和安全政策 * #### 特朗普总统在迈阿密开启G20峰会，呼吁加强伙伴关系 * #### 特朗普总统将在迈阿密主持二十国集团峰会，并与习近平会谈，力求缓解美中贸易争端 * #### 入世25年中国变身世贸规则制定者 过剩产能、低价倾销冲击全球 * #### 美议员、业界警告：中国已在多项关键制造业超美，美须重夺领导地位
+
+关闭
+
+* 关注我们
+
+* * * * * * * * * *
+
+* 网上服务
+
+* 卫星信息
+
+* 其他信息
+
+中国时间
+
+XS
+
+SM
+
+MD
+
+LG
+
+<div align="center"><img src="https://i3.wp.com/t.co/i/adsct?w=800&ssl=1&quality=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+
+<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=800&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+
+
+---
+### 特朗普总统在迈阿密开启G20峰会，呼吁加强伙伴关系
+
+*2026-12-14 20:43*
+
+Powered by Translate
+
+<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/googlelogo/1x/googlelogo_color_42x16dp.png?w=800&ssl=1&quality=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
+
+下一页
+
+关闭 上一页 下一页
+
+<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/img/player-spinner.png?w=800&ssl=1&quality=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
+
+<div align="center"><img src="https://www.voachinese.com/a/president-trump-opens-g20-summit-in-miami-calls-for-stronger-partnership-20261214/8234954.html" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
+
+此图片内容敏感，有些人可能会觉得反感或不安。 点击显示
+
+Print Options:
+
+* - [x] 图片 * - [x] Multimedia
+
+* - [x] Embedded Content * - [x] 评论
+
+取消 打印
+
+Link has been copied to clipboard
+
+关注我们
+
+检索
+
+<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-compact.svg?cb=325" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+
+<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo.svg?cb=325" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+
+直播
+
+<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=800&ssl=1&quality=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=800&ssl=1&quality=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
+
+特朗普总统在迈阿密开启G20峰会，呼吁加强伙伴关系
+
+分享
+
+* 复制链接 * Facebook * Twitter * WhatsApp * WhatsApp * Telegram * Line * Line * Email
+
+VOA快讯
+
+中国时间 13:57 2026年12月15日 星期二
+
+* 美国之音
+
+2026年12月15日 04:43
+
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/6231406a-3c9e-4cd0-e6de-08df3f2283ee_w1023_r1_s.jpg?w=800&ssl=1&quality=75" alt="Image 9: 美国总统唐纳德·特朗普出席在佛罗里达州多拉尔特朗普国家多拉尔度假村举行的二十国集团领导人峰会首次全体会议。（2026年12月14日）"></div><p align="center"><em>Image 9: 美国总统唐纳德·特朗普出席在佛罗里达州多拉尔特朗普国家多拉尔度假村举行的二十国集团领导人峰会首次全体会议。（2026年12月14日）</em></p>
+
+美国总统唐纳德·特朗普出席在佛罗里达州多拉尔特朗普国家多拉尔度假村举行的二十国集团领导人峰会首次全体会议。（2026年12月14日）
+
+美国总统唐纳德·特朗普(Donald Trump)星期一(12月14日)在迈阿密为二十国集团(G20)峰会揭幕，并呼吁各国在这个对世界而言“充满非凡机遇与变革”的时代，建立更强大的伙伴关系。
+
+特朗普说，G20领导人及高级官员将在他位于迈阿密附近的多拉尔(Doral)高尔夫俱乐部举行会晤，讨论包括贸易、战争与和平在内的多项议题，--并希望和平能成为讨论的核心。
+
+特朗普在峰会上对G20领导人及其他国家代表说道，“凭借强有力的领导，我们能够取得非凡的成果，释放数以万亿美元计的经济增长，提高生活水平，并为我们所有人创造一个更美好的世界。”
+
+特朗普说，如果各国能支持多元化的能源生产并削减官僚机构，全球繁荣水平将会提升。
+
+特朗普为其经济政策的一项核心内容--关税--进行了辩护，称这正在“奖励”在美国经商。
+
+他说，“在美国进行生产，就没有关税。但如果不在美国生产，就像其他国家多年来的做法那样，就会面临惩罚，有时是相当沉重的惩罚。”
+
+中国国家主席习近平呼吁促进全球经济增长，并警惕保护主义。
+
+“保护主义保护不出新产业、新就业，也保护不出竞争力，”习近平说。“处理贸易不平衡的正确办法不是人为限制贸易往来，而是扩大互利合作，推动贸易向上平衡、向优发展。”
+
+习近平在讲话中虽未点名美国，但其言论似乎意指华盛顿方面的贸易政策。2025年4月，特朗普在推出“对等”关税措施时曾为自己的做法辩护。他说：“关税保护我国抵御那些会给我们造成经济损害的国家。”
+
+英国首相安迪·伯纳姆(Andy Burnham)敦促各国领导人结束乌克兰和中东地区的冲突，表示这些冲突正在推高物价。英国将于星期二接任G20轮值主席国。
+
+“明年我们所能采取的、且掌握在自己手中的最重要举措，就是缓解全球各地的紧张局势，并下定新决心去终结冲突，尤其是在乌克兰和中东。”
+
+伯纳姆说，“众所周知，这正在影响全球各地的物价，也影响着人们的生活水平。我们大家都在经历生活成本和经商成本的上涨。”
+
+伯纳姆谴责俄罗斯对乌克兰的“非法入侵”，并要求俄罗斯总统弗拉基米尔·普京（Vladmir Putin）结束入侵。
+
+“有个人现在就能结束这场杀戮，并实现永久停火，那就是普京总统，”他说，“在这场战争中，没有人是赢家……俄罗斯也不例外。”
+
+通过视频连线参加峰会的普京提出，若要达成和平协议，乌克兰当局“必须确认其合法性”。
+
+“若要达成和平协议，必须先确认乌克兰宪法法院的合法性。若无此前提，既无法举行全民公投，也无法达成和平协议。”
+
+特朗普在G20峰会上宣布，他已促成在圣诞假期期间在乌克兰 实施第三次停火 。他说，新的停火将涵盖12月24日至26日。特朗普星期五曾说，他已与普京达成一致，将在假日期间实施两次临时停火：第一次是从12月31日至1月2日，第二次是1月6日至1月8日。
+
+打印
+
+This item is part of
+
+关闭
+
+* 关注我们
+
+* * * * * * * * * *
+
+* 网上服务
+
+* 卫星信息
+
+* 其他信息
+
+中国时间
+
+XS
+
+SM
+
+MD
+
+LG
+
+<div align="center"><img src="https://i3.wp.com/t.co/i/adsct?w=800&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+
+<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=800&ssl=1&quality=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=800&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+
+Original text
+
+Rate this translation
+
+Your feedback will be used to help improve Google Translate
+
+
+---
+### 美国据报道警告北京可能调高针对中国的旅行警示，以争取遭非法拘押的美国公民获释
+
+*2026-12-14 19:21*
+
+根据《华尔街日报》星期日(12月13日)报道，特朗普政府警告要调高美国对中国的旅行警告级别，以向北京施压，迫使其释放被拘押的美国公民。这一消息见报正值美国主办的20国集团峰会开幕的前一天。美国国务院在回复美国之音(VOA)的置评请求中，继续敦促中国政府释放遭非法拘押的美国公民。
+
+《华尔街日报》的报道称，美国国务院警告将把针对中国的旅行建议从第二级提升至第三级。第二级是“提高警觉”(Level 2-Exercise increased caution)，第三级即“重新考虑旅行”(Reconsider travel)。
+
+美国国务院星期一在回复美国之音的置评请求时，表示不会对国家间私底下的外交讨论发表评论。不过，国务院继续呼吁中国政府放人。
+
+国务院发言人告诉美国之音：“特朗普政府致力于促成所有在海外遭非法拘押的美国公民获释。我们持续在高层向中国当局施压，争取让陈友麟(Youlin Chen)和敏辛(Min Zin)获释。中国应立即释放这两人。”
+
+国务院发言人强调：“保障海外美国公民的安全，是我们最优先的事项之一。”
+
+根据国务院 官网 的赴华旅行警示，目前整体旅行风险仍维持二级。不过，国务院曾于10月19日更新过前往中国的旅行警示，虽整体旅行风险维持不变，但是在其中加入了“D”标识。国务院提醒美国公民进入中国大陆时务必提高警觉，因为“当地法律的执行存在任意性，且可能在缺乏公平、透明法律程序的情况下实施出境禁令”。国务院发言人当天曾对美国之音说，华盛顿认定“美国人在中国面临被非法拘押的严重风险”。
+
+两位在中国遭非法拘押的美国公民
+
+目前有两位被美国政府认定在中国遭非法拘押的美国公民，一位是居住在马萨诸塞州波士顿的华裔地震学家陈友麟，另一位是缅甸裔学者敏辛。
+
+陈友麟曾和中国学者联合进行由美国政府资助、主要探测朝鲜地下核试验地震信号的公开研究项目。
+
+2024年10月，陈友麟前往中国探亲。11月5日，陈友麟在准备飞回美国前，在北京首都国际机场被北京市国家安全局人员逮捕；中国在2025年5月1日正式指控他从事间谍活动。
+
+2026年3月，国务卿马尔科·卢比奥(Marco Rubio)将陈友麟认定为遭中国非法拘押。
+
+美国之音在12月8日获悉，中国已经在10月20日对陈友麟进行了秘密审判。目前尚不清楚该案的判决结果和量刑情况，也不知中国政府何时会公布具体情况。
+
+陈友麟的妻子荣玉仿12月9日在接受美国之音采访时透露：美国政府高层告诉她，陈友麟的案子依然是美国政府的首要关注事项，政府正致力于促成她丈夫的获释。
+
+一直致力于帮助陈友麟获释的美国非营利组织Global Reach(意为“全球触及”)首席战略官埃里克·莱布森(Eric Lebson)12月8日告诉美国之音：“据我所知，政府高层正在讨论是否将中国的旅行风险等级从第二级提升至第三级，并考虑将中国列为‘支持非法拘押的国家’”。
+
+敏辛今年6月应邀赴云南参加学术会议后被中国当局拘押。北京方面指控他涉嫌从事危害中国国家安全的间谍活动。
+
+敏辛在12月初已被移送到美方所说的“刑事羁押设施”。敏辛的弟弟昂茂辛(Aung Maw Zin)12月4日在接受美国之音采访时透露，中方没有具体说敏辛的罪名，确切关押地点也尚不清楚，公开渠道也无法查到云南省国家安全厅刑事羁押设施的具体名称和位置。
+
+美国国务院8月20日认定敏辛遭非法拘押。
+
+敏辛的妻子西尔维娅·辛(Sylvia Zin)星期日在社媒平台X发文，再次呼吁唐纳德·特朗普(Donald Trump)总统在与中国领导人习近平会晤时，提及敏辛的案子并敦促中国释放敏辛。
+
+西尔维娅写道：“我们希望您所秉持的‘公民优先’承诺，能让他早日归来，与我们家人团聚。”
+
+特朗普计划在G20峰会上向习近平提出案子
+
+Global Reach在12月4日向美国之音确认，特朗普总统5月访华时，曾向习近平提及陈友麟的案件；9月，特朗普总统再次向访美的习近平提出了陈友麟和敏辛的案件；11月，在亚太经合组织(APEC)会议期间，白宫国家安全委员会一位负责中国事务的最高级别官员也曾就陈友麟和敏辛的问题，与中方相关人员进行了沟通。
+
+中国领导人习近平星期日抵达迈阿密，出席二十国集团峰会。预计特朗普总统将于星期二与习近平共进晚餐。这将是两位领导人今年第四次面对面会晤。
+
+陈友麟的妻子荣玉仿12月9日告诉美国之音：“我要感谢特朗普总统不断向习近平主席提及友麟的案子，我相信他这次也会再次提出。每当特朗普总统亲自过问这类案件时，我相信美国公民就有望回家。”
+
+荣玉仿也呼吁习近平能与特朗普携手解决此案。荣玉仿说：“如果问题得不到解决，不仅会损害两国关系，还会破坏双方此前承诺的人文交流与合作。”
+
+Global Reach组织的莱布森12月8日告诉美国之音，美国政府官员亲口告诉他们：“特朗普总统在二十国集团峰会期间见到习近平主席时，会再次提出这一问题。特朗普总统已将‘让被扣押在海外的美国公民回国’列为其政府的一项重点工作。我们深信，他会竭尽所能，让陈友麟平安归来。”
+
+在12月9日的 年终记者会 上，卢比奥在回答记者提到的特朗普是否会向习近平提出陈友麟被秘密审判案件问题时表示，美国一直在跟中国交涉陈友麟及其他被中国非法拘押的人士的案子。
+
+2023年6月，美国国务院曾将中国列为第三级旅行风险国家。2024年11月27日，三名在中国被拘押多年的美国公民在华盛顿和北京之间进行的一次换囚中获释，该风险等级被下调至第二级。
+
+美国之音曾于12月9日就非法拘押美国公民问题向中国驻美使馆发出请求置评的电邮。截至今日发稿，中国使馆仍无回复。
+
+北京此前一直否认有关中国政府进行“非法拘押”或“错误羁押”的说法，并表示中国司法机关依法办案。
+
+
+---
+### 与特朗普通话后，俄罗斯宣布在乌克兰实施圣诞停火
+
+*2026-12-14 18:47*
+
+下一页
+
+关闭 上一页 下一页
+
+<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/img/player-spinner.png?w=800&ssl=1&quality=75" alt="Image 2: 请稍等"></div><p align="center"><em>Image 2: 请稍等</em></p>
+
+<div align="center"><img src="https://www.voachinese.com/a/russia-announces-christmas-truce-in-ukraine-after-trump-call-20261214/8234904.html" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
+
+此图片内容敏感，有些人可能会觉得反感或不安。 点击显示
+
+Print Options:
+
+* - [x] 图片 * - [x] Multimedia
+
+* - [x] Embedded Content * - [x] 评论
+
+取消 打印
+
+Link has been copied to clipboard
+
+关注我们
+
+检索
+
+<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-compact.svg?cb=325" alt="Image 4: site logo"></div><p align="center"><em>Image 4: site logo</em></p>
+
+<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo.svg?cb=325" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+
+直播
+
+<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=800&ssl=1&quality=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=800&ssl=1&quality=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+
+VOA快讯
+
+中国时间 14:00 2026年12月15日 星期二
+
+* 美国之音
+
+2026年12月15日 02:47
+
+与特朗普通话后，俄罗斯宣布在乌克兰实施圣诞停火
+
+分享
+
+* 复制链接 * Facebook * Twitter * WhatsApp * WhatsApp * Telegram * Line * Line * Email
+
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/a270ca88-2f6f-4a99-ba6d-c53dc9815a42_cx0_cy7_cw0_w250_r1_s.jpg?w=800&ssl=1&quality=75" alt="Image 8: 2026年12月14日，人们在基辅积雪覆盖的人行道上遛狗。"></div><p align="center"><em>Image 8: 2026年12月14日，人们在基辅积雪覆盖的人行道上遛狗。</em></p>
+
+2026年12月14日，人们在基辅积雪覆盖的人行道上遛狗。
+
+俄罗斯星期一(12月14日)说，将在12月25日圣诞节假日期间暂停对乌克兰的打击行动。此次停火是在美国总统唐纳德·特朗普(Donald Trump)上星期与俄罗斯总统弗拉基米尔·普京(Vladimir Putin)通话后宣布的两项节日停火外的又一个停火。
+
+俄罗斯国防部说，俄军将从莫斯科时间12月24日凌晨0时01分起至12月26日凌晨0时01分停止所有打击行动。另外两个停火分别涵盖12月31日至1月2日新年期间和1月6日至1月8日东正教圣诞节期间，每个停火同样持续48小时。
+
+俄国防部说，在每次临时停火期间，俄军将在乌克兰全境暂停发动无人机和远程精确打击，并停止火炮、导弹及空中打击。莫斯科呼吁基辅在同样的时段内停止乌方行动。国防部说，如果基辅不这样做，俄军将予以回击。
+
+特朗普称通话“富有成效”
+
+美国总统特朗普星期五在真相社交(Truth Social)上发文说，在一次“非常有成效的交谈”中，普京同意在新年和东正教圣诞节期间实行停火。他写道，“双方目前正在考虑”第三次停火，时间涵盖12月24日至26日。
+
+截至本文发布时，基辅方面尚未就星期一的宣布做出回应。
+
+乌克兰总统弗拉基米尔·泽连斯基(Volodymyr Zelenskyy)星期五在X平台上发文，支持此前宣布的两项节日停火。
+
+泽连斯基发文称，暂停战斗“能让人们切实感受到，外交与领导力确实发挥了作用，”“我们非常希望在这次停火之后，不必再重返战火。像这样的时刻，正是结束战争、通过谈判实现持久和平的良机。”
+
+莫斯科宣布实施节日停火之际，俄无人机炸死在线授课的教师，
+
+此前短暂的休战仅得到部分维持，俄罗斯与乌克兰相互指责对方破坏了此前的停火。
+
+另外，乌克兰官员说，俄罗斯星期一发动的袭击在乌克兰第聂伯罗彼得罗夫斯克州造成至少四人死亡、11人受伤。在乌克兰城市第聂伯罗，袭击击中了一列郊区列车；此外，一架无人机击中了一名小学教师的住所，导致她身亡，当时她正在家中进行在线教学。
+
+换囚与安全会谈
+
+特朗普总统在星期五的贴文中还说，双方已敲定此前在阿布扎比会谈中达成的换囚协议，将3404名被囚人员送回各自国家，即两国各遣返1702人。美国特使史蒂夫·威特科夫(Steve Witkoff)当天在X平台上表示，预计这个星期进行的交换将是战争期间规模最大的一次。
+
+另一位美国特使、特朗普女婿的贾里德·库什纳(Jared Kushner)星期五在X上说，美国、乌克兰、欧洲及北约官员已在布鲁塞尔举行技术性会谈，讨论了乌克兰战后军队的规模、结构和能力问题。
+
+“尚未做出最终承诺，”库什纳写道，“前方的道路不会平坦”。
+
+打印
+
+This item is part of
+
+* #### 特朗普总统: 普京同意在节日期间实现停火，并交换逾3400名俄乌被囚人员 * #### 英国首相誓言在G20峰会上就乌克兰问题与普京正面交锋 * #### 泽连斯基接受特朗普提议的俄乌假日停火，但警告盟友不要轻易欢迎俄罗斯重返国际舞台 * #### 俄军袭击乌克兰巴士致20人死亡；导弹袭击迫使美国关闭驻基辅大使馆
+
+关闭
+
+* 关注我们
+
+* * * * * * * * * *
+
+* 网上服务
+
+* 卫星信息
+
+* 其他信息
+
+中国时间
+
+XS
+
+SM
+
+MD
+
+LG
+
+
+---
+### 特朗普总统表示盼望与北京达成由中国炼油厂加工美国原油的协议
+
+*2026-12-14 18:20*
+
+下一页
+
+关闭 上一页 下一页
+
+<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/img/player-spinner.png?w=800&ssl=1&quality=75" alt="Image 2: 请稍等"></div><p align="center"><em>Image 2: 请稍等</em></p>
+
+<div align="center"><img src="https://www.voachinese.com/a/trump-says-he-is-working-on-oil-refinery-deal-with-china-20261214/8234889.html" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
+
+此图片内容敏感，有些人可能会觉得反感或不安。 点击显示
+
+Print Options:
+
+* - [x] 图片 * - [x] Multimedia
+
+* - [x] Embedded Content * - [x] 评论
+
+取消 打印
+
+Link has been copied to clipboard
+
+关注我们
+
+检索
+
+<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-compact.svg?cb=325" alt="Image 4: site logo"></div><p align="center"><em>Image 4: site logo</em></p>
+
+<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo.svg?cb=325" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+
+直播
+
+<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=800&ssl=1&quality=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=800&ssl=1&quality=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+
 特朗普总统表示盼望与北京达成由中国炼油厂加工美国原油的协议
 
 分享
@@ -48,13 +970,13 @@ Link has been copied to clipboard
 
 VOA快讯
 
-中国时间 12:42 2026年12月15日 星期二
+中国时间 13:45 2026年12月15日 星期二
 
 * 美国之音
 
 2026年12月15日 02:20
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/649e7a7e-bbc4-4d00-88a4-bc0712c0763c_w1023_r1_s.jpg?w=800&ssl=1&quality=75" alt="Image 9: 美国总统唐纳德·特朗普在位于佛罗里达州迈阿密近郊多拉尔的特朗普多拉尔国家度假村(Trump National Doral resort)出席二十国集团领导人峰会首次全体会议。(2026年12月14日)"></div><p align="center"><em>Image 9: 美国总统唐纳德·特朗普在位于佛罗里达州迈阿密近郊多拉尔的特朗普多拉尔国家度假村(Trump National Doral resort)出席二十国集团领导人峰会首次全体会议。(2026年12月14日)</em></p>
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/649e7a7e-bbc4-4d00-88a4-bc0712c0763c_w1023_r1_s.jpg?w=800&ssl=1&quality=75" alt="Image 8: 美国总统唐纳德·特朗普在位于佛罗里达州迈阿密近郊多拉尔的特朗普多拉尔国家度假村(Trump National Doral resort)出席二十国集团领导人峰会首次全体会议。(2026年12月14日)"></div><p align="center"><em>Image 8: 美国总统唐纳德·特朗普在位于佛罗里达州迈阿密近郊多拉尔的特朗普多拉尔国家度假村(Trump National Doral resort)出席二十国集团领导人峰会首次全体会议。(2026年12月14日)</em></p>
 
 美国总统唐纳德·特朗普在位于佛罗里达州迈阿密近郊多拉尔的特朗普多拉尔国家度假村(Trump National Doral resort)出席二十国集团领导人峰会首次全体会议。(2026年12月14日)
 
@@ -98,17 +1020,327 @@ MD
 
 LG
 
+<div align="center"><img src="https://i3.wp.com/t.co/i/adsct?w=800&ssl=1&quality=75" alt="Image 9"></div><p align="center"><em>Image 9</em></p>
+
+<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=800&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+
+
+---
+### 美国官员告诉VOA：所有飞越科威特的伊朗无人机都被拦截
+
+*2026-12-14 18:13*
+
+Powered by Translate
+
+<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/googlelogo/1x/googlelogo_color_42x16dp.png?w=800&ssl=1&quality=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
+
+下一页
+
+关闭 上一页 下一页
+
+<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/img/player-spinner.png?w=800&ssl=1&quality=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
+
+<div align="center"><img src="https://www.voachinese.com/a/us-official-to-voa-all-iranian-drones-over-kuwait-intercepted-20261214/8234879.html" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
+
+此图片内容敏感，有些人可能会觉得反感或不安。 点击显示
+
+Print Options:
+
+* - [x] 图片 * - [x] Multimedia
+
+* - [x] Embedded Content * - [x] 评论
+
+取消 打印
+
+Link has been copied to clipboard
+
+关注我们
+
+检索
+
+<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-compact.svg?cb=325" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+
+<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo.svg?cb=325" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+
+直播
+
+<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=800&ssl=1&quality=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=800&ssl=1&quality=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
+
+美国官员告诉VOA：所有飞越科威特的伊朗无人机都被拦截
+
+分享
+
+* 复制链接 * Facebook * Twitter * WhatsApp * WhatsApp * Telegram * Line * Line * Email
+
+VOA快讯
+
+中国时间 13:30 2026年12月15日 星期二
+
+* 美国之音
+
+2026年12月15日 02:13
+
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/3e27f95f-5a57-427f-c195-08df3efe370f_w1023_r1_s.jpg?w=800&ssl=1&quality=75" alt="Image 9: 伊朗革命卫队称，他们对位于约旦的一处美军基地以及海湾地区的另外21个目标发射了导弹，以报复美方此前在霍尔木兹海峡周边采取的打击行动。画面据称拍摄于伊朗德黑兰，于2026年6月10日发布。"></div><p align="center"><em>Image 9: 伊朗革命卫队称，他们对位于约旦的一处美军基地以及海湾地区的另外21个目标发射了导弹，以报复美方此前在霍尔木兹海峡周边采取的打击行动。画面据称拍摄于伊朗德黑兰，于2026年6月10日发布。</em></p>
+
+伊朗革命卫队称，他们对位于约旦的一处美军基地以及海湾地区的另外21个目标发射了导弹，以报复美方此前在霍尔木兹海峡周边采取的打击行动。画面据称拍摄于伊朗德黑兰，于2026年6月10日发布。
+
+一名美国官员对美国之音说，过去几个小时，所有针对驻科威特美军的伊朗无人机都被拦截；这名官员反驳了伊朗关于其部队已打击一个美军通信与指挥中心的说法。
+
+在德黑兰声称对科威特境内一处由美军使用的空军基地发动了导弹和无人机袭击后，科威特表示“谴责并以最强烈的言辞抨击”伊朗的侵略行径。
+
+伊朗伊斯兰共和国通讯社(IRNA)援引伊朗伊斯兰革命卫队(IRGC)的消息称，其部队打击了一个由美军用于支持经由霍尔木兹海峡进行“石油走私”的无线电通信与控制中心。
+
+科威特外交部称此次袭击为“危险的升级”；陆军总参谋部则发表声明称，“所听到的任何爆炸声，都是防空系统拦截敌对袭击的结果。”
+
+美国中央司令部(CENTCOM)否认伊朗方面的另一项说法，即包括油轮在内的五艘商船在“违反伊朗海上限制措施”后，在海峡内触碰了水雷，并称此说法“不实”。
+
+中央司令部星期日在X上发文说，“在霍尔木兹海峡，从未有船只在通过国际公认航道时触碰水雷，”“今年早些时候，美军已清除了这条海峡内所有主要航道上的水雷，目前这些航道依然没有水雷。”
+
+另外，英国海上贸易行动办公室(UKMTO)星期一报告，一艘油轮在通过这条海峡时遭不明抛射物击中，导致船上发生火灾。目前暂无人员伤亡报告，对环境的影响尚不明确。办公室报告，另有一艘船只一天前在这条海峡遭遇了一起安全事件。
+
+印度外交部星期一说，一艘悬挂阿联酋旗帜的船只星期日在阿曼哈萨卜(Khasab)附近遭到袭击，船上有11名印度船员。该部在一份声明中说，事件造成三名船员受伤，两人失踪，六人获救。
+
+与此同时，美国总统唐纳德·特朗普(Donald Trump)星期日说，美国可能会针对伊朗采取“攻势”。特朗普还暗示，他很可能会否决一项企图限制其政府在伊朗采取军事行动的国防政策法案。
+
+五位众议院民主党人上星期对《国防授权法案》提出了一项修正案。这个法案是一项年度国防政策议案，目前在国会陷入停滞状态。这项由民主党人提出的修正案要求，在动用资金对伊朗或在伊朗境内采取军事行动之前，必须先由国会宣战或予以授权。
+
+特朗普指责民主党人试图切断战争经费。他说，“我们在极大地赢得这场战争，我们正奔向胜利。胜利很快就会到来，而民主党人却想让我们停止提供资金，打道回府，”“我们输掉这场战争的唯一可能，就是民主党人说：‘我们不会让你们彻底结束这场战争。’”
+
+民主党议员指出，对伊朗的战争并未获得国会授权。众议院少数党领袖哈基姆·杰弗里斯(Hakeem Jeffries)星期五说，“《国防授权法案》目前之所以无法推进，是因为我们拒绝为唐纳德·特朗普在伊朗发动的鲁莽又代价高昂的选择性战争再多给一分钱。”
+
+打印
+
+This item is part of
+
+关闭
+
+* 关注我们
+
+* * * * * * * * * *
+
+* 网上服务
+
+* 卫星信息
+
+* 其他信息
+
+中国时间
+
+XS
+
+SM
+
+MD
+
+LG
+
 <div align="center"><img src="https://i3.wp.com/t.co/i/adsct?w=800&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
-<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=800&ssl=1&quality=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=800&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=800&ssl=1&quality=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
 Original text
 
 Rate this translation
 
 Your feedback will be used to help improve Google Translate
+
+<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=800&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+
+
+---
+### 中国芯片走私改道欧洲，欧盟告诉美国之音正与美国加强联系
+
+*2026-12-14 17:43*
+
+伦敦 —
+
+在美国加紧打击经东南亚向中国走私先进超级智能(通常称人工智能或AI)芯片的活动后，专家指出，走私者开始转向欧洲国家采购美国先进芯片，再经香港转运中国。专家担心，这可能使欧洲成为全球防止中国军方获取先进芯片努力中的薄弱环节。欧盟官员对美国之音表示，欧盟正就如何执行出口管制规定与成员国和美国保持密切联系。
+
+训练人工智能模型，比如让电脑学会识别照片中的物体，需要进行大量计算。美国科技巨头英伟达(Nvidia)的先进芯片能同时处理许多计算任务。这种处理能力通常被称为“算力”。
+
+美国政府担心，中国军方也能利用这些芯片发展军事技术，因此要求企业在向中国出口某些高性能芯片前，先取得美国政府的许可。
+
+以英伟达的H200芯片为例，美国商务部工业与安全局(Bureau of Industry and Security, BIS)今年1月宣布，调整出口中国的许可审查，从以往的“推定拒绝”(presumption of denial)，转变为在符合特定安全要求的前提下“逐案审查”(case-by-case review)。
+
+如果订单上的买家在欧洲，最后使用芯片的却是另一家公司，谁来核实芯片的去向？欧盟委员会告诉美国之音，欧盟正就如何执行出口管制规定与成员国和美国保持密切联系。
+
+欧洲客户受审查较少，订单更容易获批
+
+英国《金融时报》12月8日援引多名知情人士的话报道，与亚洲客户相比，欧洲客户受到的审查较少，订单更容易获批。
+
+英国皇家联合军种研究所(RUSI)副研究员萨里·阿霍·哈夫伦(Sari Arho Havrén)在给美国之音的书面回复中说，美国收紧对东南亚转运渠道的管控后，走私网络似乎转向了欧洲。她说，欧洲各国各自负责海关执法，走私者会选择检查最宽松的地方转运芯片。
+
+《金融时报》报道，买家先把芯片运到欧洲，再转运到香港，最后送往中国大陆。过去，买家可以经东南亚运送整台服务器，也就是装有多块芯片、用来训练人工智能模型的高性能计算机。改道欧洲后，运送的通常是单颗芯片，买家得在中国重新组装设备。
+
+参与交易的人士告诉《金融时报》，经欧洲转运的数量较少，供货也不如从东南亚稳定。多名卖家说，在大约五个月内，英伟达一款型号为RTX5090的显卡在中国市场的价格从人民币2万元涨至5万元。
+
+美国司法部12月8日 公布了一份取代前项起诉书的最新起诉书 ，指控中国公民邵树伟(音译，Shuwei “Sam” Shao)在内的三名商人将包含英伟达(Nvidia)先进芯片的计算机服务器非法转运至中国。邵树伟据称曾代表新加坡云计算公司Megaspeed及其中国客户采购服务器，包括与中国军方有关联的客户。卷入英伟达掌门人黄仁勋婚外情事件的Megaspeed已否认邵树伟曾是该公司员工或曾获授权代表该公司行事。
+
+芯片留欧洲，中国企业以远程租用算力
+
+哈夫伦说：“最令人担心的是，在防止中国军方获得最先进算力的努力中，欧洲会成为薄弱环节。按照北京的军民融合战略，商业实验室采购的芯片最终可能被用来支持中国人民解放军。”
+
+英国、德国和丹麦有关部门在给美国之音的回复中均未证实具体转运个案，也未指明报道所涉芯片的最终用户。
+
+哈夫伦说，欧洲正加快建设数据中心，也就是集中存放和运行大量服务器的设施。数据中心经常大批采购芯片，替其他买家下单的公司就更容易混在正常采购的企业当中。数据中心更新设备时，换下来的芯片还可能流入二手市场。
+
+谈到远程使用算力，哈夫伦说：“一家中国公司只要能租到算力，就不必把芯片运走。”
+
+例如，一家中国企业可以通过互联网，把训练人工智能模型的任务交给欧洲数据中心的服务器，再从网上取回结果。提供这类服务的公司称为云服务商。要弄清谁在使用这些服务器，除了核实设备的位置，还得核对云服务商的客户记录。
+
+不过，美国政府已开始着手打击这个可能漏洞。商务部工业和安全局11月16日宣布了针对先进芯片和服务器远程访问的最新规定。如果出口商或数据中心知道，将提供超过1200万TPP算力(约334张B200算力卡)给总部设在中国或澳门的企业，就必须申请许可证。即使设在第三国的数据中心，也在新规约束范围。
+
+新规还要求数据中心、海外代工厂和芯片出口商必须对客户进行严格的尽职调查，包括客户是否由中国国家企业或澳门直接或间接拥有或控制。
+
+欧洲海关如何判断芯片能否出口
+
+欧盟委员会发言人说：“欧洲不能成为敏感技术转运的后门，无论这些技术来自哪里、运往何处。”
+
+欧盟委员会发言人说，欧盟协助各成员国分享信息、识别可疑交易，具体执法由各成员国负责。英国已脱离欧盟，有自己的出口管制清单和许可制度。
+
+美国限制某款芯片出口到中国，并不意味着英国和欧盟也自动实施同样的限制。据《金融时报》援引的专家分析，当地执法人员可以查验出口商是否如实申报货物，以及是否取得当地法律要求的出口许可。
+
+例如，一款芯片既能用于民用产品，也能用于军事设备，就可能属于“军民两用物项”。要判断从丹麦出口这款芯片是否需要许可，首先得看它是否列入欧盟的管制清单。
+
+丹麦商业管理局在给美国之音的回复中说：“自2025年起，部分先进芯片被列入欧盟两用物项管制清单。这意味着，受欧盟法规约束的企业将这类受管制芯片出口至欧盟以外地区时，必须取得出口许可。”
+
+德国海关总署发言人告诉美国之音，德国海关根据违规风险决定检查哪些货物，不披露个案信息，也不按商品类别公布扣押数据。丹麦海关的回复则说，查找记者询问的数据并评估依法能否公开，最多需要十天。
+
+英国税务海关总署在给美国之音的回复中说：“我们既不证实也不否认有关具体合规行动的推测。”
+
+香港海关回复美国之音说，不评论个别事件，但指出进出香港的货物均须符合香港法例。中国外交部发言人毛宁12月3日回答有关英伟达芯片流入中国的问题时说，她不了解具体情况，中方对美国对华芯片出口管制的立场一贯。
+
+追查芯片去向，还要核实谁在使用
+
+美国乔治城大学安全与新兴技术中心今年9月发表的研究指出，追踪芯片的位置有助于发现可疑情况。比如，一台设备显示的位置与买家申报的地点不符，执法人员就有了调查线索，但仍需到现场核实。
+
+英伟达首席执行官黄仁勋在为12月10日美国众议院情报委员会闭门听证会准备的书面开场陈述中说，英伟达计划向地区性云服务商提供新一代Vera Rubin计算系统，同时保留设备所有权。公司将通过现场检查和软件核实设备位置，并要求云服务商申报谁在使用这些设备。
+
+谈到美欧如何合作防止芯片违规转运，哈夫伦说：“技术上的解决办法是现成的，包括共享监控名单、要求数据中心和云服务商核实客户身份、统一处罚标准，以及核查芯片所在位置。”
+
+
+---
+### 美国、日本、加拿大等多国政府和领导人向中国甘肃地震灾民表达慰问
+
+*2026-12-14 17:22*
+
+Powered by Translate
+
+<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/googlelogo/1x/googlelogo_color_42x16dp.png?w=800&ssl=1&quality=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
+
+下一页
+
+关闭 上一页 下一页
+
+<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/img/player-spinner.png?w=800&ssl=1&quality=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
+
+<div align="center"><img src="https://www.voachinese.com/a/global-leaders-express-condolences-following-earthquake-in-china-s-gansu-province-20261214/8234854.html" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
+
+此图片内容敏感，有些人可能会觉得反感或不安。 点击显示
+
+Print Options:
+
+* - [x] 图片 * - [x] Multimedia
+
+* - [x] Embedded Content * - [x] 评论
+
+取消 打印
+
+Link has been copied to clipboard
+
+关注我们
+
+检索
+
+<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-compact.svg?cb=325" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+
+<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo.svg?cb=325" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+
+直播
+
+<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=800&ssl=1&quality=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=800&ssl=1&quality=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
+
+美国、日本、加拿大等多国政府和领导人向中国甘肃地震灾民表达慰问
+
+分享
+
+* 复制链接 * Facebook * Twitter * WhatsApp * WhatsApp * Telegram * Line * Line * Email
+
+VOA快讯
+
+中国时间 14:02 2026年12月15日 星期二
+
+* 美国之音
+
+2026年12月15日 01:22
+
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/12d856b3-e78e-4fd8-b30b-80f1ed2db73d_w1023_r1_s.jpg?w=800&ssl=1&quality=75" alt="Image 9: 2026年12月14日，在甘肃省会宁县老军坡镇阳照村官道社区，救援人员正在清理一处农舍倒塌房屋的废墟。"></div><p align="center"><em>Image 9: 2026年12月14日，在甘肃省会宁县老军坡镇阳照村官道社区，救援人员正在清理一处农舍倒塌房屋的废墟。</em></p>
+
+2026年12月14日，在甘肃省会宁县老军坡镇阳照村官道社区，救援人员正在清理一处农舍倒塌房屋的废墟。
+
+在中国甘肃省白银市会宁县12月14日发生5.8级地震，并造成数十人死亡后，日本首相、加拿大总理和包括美国驻华大使在内的多国领导人向中国地震灾民表达慰问。
+
+中国官媒报道，地震已造成甘肃、宁夏两地至少62人死亡、100多人受伤，甘肃境内超过6300栋房屋受损或倒塌。
+
+中国地震台网中心测定，地震发生于北京时间凌晨5时13分，震源深度10公里，震中位于甘肃与宁夏交界附近。
+
+美国驻中国大使庞德伟(David Perdue)美国东部时间星期一早上9点左右在社交平台X上发文说：“我向在甘肃和宁夏这场灾难性地震中失去亲人的家庭表达深切慰问。我们为伤者祈祷，也为冒着严寒、努力救助受灾民众的救援人员的安全祈祷。”
+
+> My heart goes out to the families who lost loved ones in the devastating earthquake in Gansu and Ningxia. We are praying for the injured and for the safety of the rescue workers battling the winter weather to reach those in need. > > — U.S. Ambassador to China David Perdue (@USAmbChina) December 14, 2026
+
+美国国务院发言人汤米·皮戈特(Tommy Pigott)晚些时候也发出了声明。他说：“美国向中国北部地区的地震受灾者的家属和亲友致以最深切的慰唁。我们心系所有受此次灾难影响的人，并祝愿伤者早日康复。”
+
+日本首相高市早苗在同一天用日、中、英三种语言在X平台表达对中国灾民的慰问。她写道：“闻悉中国甘肃省及宁夏回族自治区发生地震，造成重大灾害，对此深感悲痛。 当前，中国政府在风雪中全力以赴开展救援工作。 谨对遇难者致以深切哀悼，并向遇难者家属致以哀思。 同时，向受灾人民致以衷心慰问。”
+
+加拿大总理马克·卡尼(Mark Carney)也在差不多同一时间内表达了类似的慰问。他在X上写道：“中国甘肃省发生毁灭性地震，造成多人伤亡，房屋损毁严重。救援人员在严寒中奋战，搜寻幸存者。我谨向遇难者家属、伤者以及所有受灾民众致以最深切的慰问。
+
+台湾大陆委员会在地震发生的同一天发出声明，代表政府向中国大陆有关方面表达诚挚的慰问与关怀之意。声明说，“祈愿逝者安息、伤者早日康复，并盼家属能节哀，期盼搜救、后续复原及善后工作一切顺利。”
+
+除此之外，巴基斯坦、阿富汗、卡塔尔、马尔代夫、越南、奥地利、爱沙尼亚、哈萨克斯坦等国政府和领导人也向中国地震灾民表达了慰问。
+
+正在美国迈阿密出席G20峰会的中国国家主席习近平已要求全力开展抢险救援。
+
+打印
+
+This item is part of
+
+关闭
+
+* 关注我们
+
+* * * * * * * * * *
+
+* 网上服务
+
+* 卫星信息
+
+* 其他信息
+
+中国时间
+
+XS
+
+SM
+
+MD
+
+LG
+
+<div align="center"><img src="https://i3.wp.com/t.co/i/adsct?w=800&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=800&ssl=1&quality=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+
+Original text
+
+Rate this translation
+
+Your feedback will be used to help improve Google Translate
+
+<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=800&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 
 ---
@@ -1057,6 +2289,128 @@ Rate this translation
 Your feedback will be used to help improve Google Translate
 
 <div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=800&ssl=1&quality=75" alt="Image 22"></div><p align="center"><em>Image 22</em></p>
+
+
+---
+### G20峰会特别报道
+
+*2026-10-28 13:03*
+
+Link has been copied to clipboard
+
+关注我们
+
+检索
+
+<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-compact.svg?cb=325" alt="Image 2: site logo"></div><p align="center"><em>Image 2: site logo</em></p>
+
+<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo.svg?cb=325" alt="Image 3: site logo"></div><p align="center"><em>Image 3: site logo</em></p>
+
+直播
+
+<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=800&ssl=1&quality=75" alt="Image 4: site logo"></div><p align="center"><em>Image 4: site logo</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=800&ssl=1&quality=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+
+VOA快讯
+
+中国时间 14:01 2026年12月15日 星期二
+
+2026年12月15日 09:09
+
+* * *
+
+Video 2
+
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/b55e2935-9cd9-4492-e6e4-08df3f2283ee_w1023_r1.jpg?w=800&ssl=1&quality=75" alt="Image 6: G20峰会特别报道"></div><p align="center"><em>Image 6: G20峰会特别报道</em></p>
+
+Video Player is loading.
+
+播放
+
+暂停
+
+Current Time 0:00
+
+Loaded: 0%
+
+0:00
+
+Duration 0:00
+
+Stream Type直播
+
+音量
+
+* 更换播放源
+
+更换播放源Fullscreen
+
+This is a modal window.
+
+Beginning of dialog window. Escape will cancel and close the window.
+
+Text Color Opacity Text Background Color Opacity Caption Area Background Color Opacity
+
+Font Size Text Edge Style Font Family
+
+Reset Done
+
+Close Modal Dialog End of dialog window.
+
+嵌入
+
+代码已经复制到剪贴板。
+
+宽度 px 高度 px
+
+没有媒体可用资源
+
+下载
+
+第21届G20峰会12月14日在迈阿密登场，聚焦全球贸易、超级智能(AI)、战争与和平。特朗普总统与中国国家主席习近平今年第四度会面，贸易休战能否延长？双方是否会在台湾军售、人权议题以及英伟达芯片出口管制等敏感议题上交锋？美中关系是否面临一个重要的转折点？美国之音G20峰会特别报道提供同声传译、记者全程现场直击，并邀请哈德逊研究所中国中心主任余茂春教授以及经济学者李恒青先生，为您深入剖析美中关系走向与全球局势变化。美东时间12月14日下午5-7时敬请锁定美国之音G20峰会特别报道。
+
+分享
+
+* 复制链接 * Facebook * Twitter * WhatsApp * WhatsApp * Telegram * Line * Line * Email
+
+* 2026年12月12日#### VOA今日焦点 (2026年12月11日) 特朗普总统将在G20期间 与中国国家主席习近平会晤 * 2026年12月11日#### VOA今日焦点 (2026年12月10日) 特朗普总统：将延长美中贸易休战 * 2026年12月10日#### VOA今日焦点 (2026年12月9日) 卢比奥：美中两国领导人的互动是积极的 * 2026年12月9日#### VOA今日焦点 (2026年12月8日) 特朗普总统呼吁加重惩罚 华人厨师遇袭身亡案嫌疑人 * 2026年12月8日#### VOA今日焦点 (2026年12月7日) 中国厨师纽约地铁遇袭身亡 一名17岁少年被控谋杀罪 * 2026年12月5日#### VOA今日焦点 (2026年12月4日) 特朗普总统和美国科技业高管 齐聚台积电亚历桑那州扩厂典礼
+
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/e9829ffa-e24e-4a92-f299-08df3efe22be_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 8: VOA今日焦点 (2026年12月11日) 特朗普总统将在G20期间 与中国国家主席习近平会晤"></div><p align="center"><em>Image 8: VOA今日焦点 (2026年12月11日) 特朗普总统将在G20期间 与中国国家主席习近平会晤</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/81494a9a-9cc8-41d7-999b-08df3efe2be5_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 10: VOA今日焦点 (2026年12月10日) 特朗普总统：将延长美中贸易休战"></div><p align="center"><em>Image 10: VOA今日焦点 (2026年12月10日) 特朗普总统：将延长美中贸易休战</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/bdca06fb-66ac-4deb-0de4-08df3efe32e2_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 12: VOA今日焦点 (2026年12月9日) 卢比奥：美中两国领导人的互动是积极的"></div><p align="center"><em>Image 12: VOA今日焦点 (2026年12月9日) 卢比奥：美中两国领导人的互动是积极的</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/e5378728-ca0b-4f19-e63b-08df3f2283ee_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 14: VOA今日焦点 (2026年12月8日) 特朗普总统呼吁加重惩罚 华人厨师遇袭身亡案嫌疑人"></div><p align="center"><em>Image 14: VOA今日焦点 (2026年12月8日) 特朗普总统呼吁加重惩罚 华人厨师遇袭身亡案嫌疑人</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/84b6ee17-6975-4824-1063-08df3f223b28_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 16: VOA今日焦点 (2026年12月7日) 中国厨师纽约地铁遇袭身亡 一名17岁少年被控谋杀罪"></div><p align="center"><em>Image 16: VOA今日焦点 (2026年12月7日) 中国厨师纽约地铁遇袭身亡 一名17岁少年被控谋杀罪</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/2c9e263b-9393-4095-c2c6-08df3efe370f_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 18: VOA今日焦点 (2026年12月4日) 特朗普总统和美国科技业高管 齐聚台积电亚历桑那州扩厂典礼"></div><p align="center"><em>Image 18: VOA今日焦点 (2026年12月4日) 特朗普总统和美国科技业高管 齐聚台积电亚历桑那州扩厂典礼</em></p>
+
+* 关注我们
+
+* * * * * * * * * *
+
+* 网上服务
+
+* 卫星信息
+
+* 其他信息
+
+中国时间
+
+XS
+
+SM
+
+MD
+
+LG
+
+<div align="center"><img src="https://i3.wp.com/t.co/i/adsct?w=800&ssl=1&quality=75" alt="Image 19"></div><p align="center"><em>Image 19</em></p>
+
+<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=800&ssl=1&quality=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
 
 
 ---
@@ -2172,7 +3526,7 @@ Link has been copied to clipboard
 
 VOA快讯
 
-中国时间 11:59 2026年12月15日 星期二
+中国时间 14:02 2026年12月15日 星期二
 
 2026年12月1日 05:18
 
@@ -2240,15 +3594,15 @@ LG
 
 <div align="center"><img src="https://i3.wp.com/t.co/i/adsct?w=800&ssl=1&quality=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
 
-<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=800&ssl=1&quality=75" alt="Image 15"></div><p align="center"><em>Image 15</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=800&ssl=1&quality=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
+<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=800&ssl=1&quality=75" alt="Image 15"></div><p align="center"><em>Image 15</em></p>
 
 Original text
 
 Rate this translation
 
 Your feedback will be used to help improve Google Translate
+
+<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=800&ssl=1&quality=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
 
 
 ---
@@ -3013,1143 +4367,3 @@ LG
 但俄罗斯希望发表联合公报。俄罗斯总统助理乌沙科夫星期一向记者表示，克里姆林宫预计，星期四的三方会谈将发表联合公报。乌沙科夫说：“目前，我们暂且假定三位领导人将发表一份联合公报”，并指“ 换言之，有关此次会议的筹备工作及其成果的相关工作正在积极推进中。会议一定会举行，我也希望届时能有一份总结性文件”。
 
 新欧亚战略中心的副研究员奇加达耶夫说，中国控制了峰会，中国是不会允许任何有关重大谈判或是引人注目的文件出现的。他说：“也许会发表一份声明或联合声明，探讨为了确保核武器安全，有必要控制人工智能的发展。我认为他们会在这一点上达成共识。”
-
-
----
-### 美国收紧芯片管制，特习深圳会晤面临新考验
-
-*2026-11-17 22:30*
-
-华盛顿 —
-
-唐纳德·特朗普(Donald Trump)总统与中国国家主席习近平将于星期四(11月19日)在深圳会晤。美国进一步限制中国获取先进算力，引发新的争端，也使这次会晤面临一项考验：双方能否在维持经贸休战的同时，推进人工智能风险管控方面的有限合作。
-
-美国商务部11月16日宣布新规，针对通过海外数据中心远程获取美国先进芯片和服务器算力的活动加强管制。北京星期二谴责这一措施，称其背离两国领导人达成的共识，并威胁采取反制措施。
-
-特朗普与习近平将在11月18日至19日举行的亚太经济合作组织(APEC)领导人会议期间举行双边会晤及工作午餐。这将是两人继5月北京会晤和9月华盛顿会晤之后，今年第三次面对面会谈。
-
-美国官员将此次会谈主要定位为检视既有承诺的落实情况，而非谈判一项全面的新协议。双方在稀土供应、农产品采购和关税减让方面仍有分歧，新的科技争端进一步增加了会谈的压力。
-
-布鲁金斯学会高级研究员帕特里夏·金(Patricia Kim)在向美国之音(VOA)提供的书面评论中表示，目前的美中贸易休战仍然脆弱。她指出，英伟达事件后，华盛顿要求收紧对华出口限制的压力不断上升；与此同时，美方对北京未履行休战承诺、特别是稀土出口方面承诺的不满，也在加剧。
-
-科技争端升温
-
-美国商务部工业与安全局(BIS)表示，新规旨在防止有关方面通过第三国数据中心的远程计算安排，绕过美国对敏感技术的限制。
-
-新规对向总部位于中国及其他指定目的地的企业提供服务的海外数据中心增加了限制，同时对向若干被认为存在芯片转运风险的国家出口先进芯片提出新的许可要求。
-
-中国商务部星期二表示，美方滥用出口管制，冲击全球半导体产业链供应链稳定。中方敦促美方通过协商解决分歧，并表示，如果美国一意孤行，中国将采取反制措施。
-
-在新规公布之前，一名美国高级官员在上星期的一场白宫简报会上表示，美国的出口管制不属于谈判议题。这名官员还说，华盛顿对中国稀土供应的速度和数量不满意，预计特朗普将向习近平提出这一问题。
-
-经贸磋商机制启动，成果预期仍有限
-
-美中贸易理事会11月13日举行首次正式会议，为处理尚未解决的经贸问题提供了沟通渠道。
-
-中国商务部表示，双方讨论了关税、农产品贸易，以及对各自从对方进口的约300亿美元商品实施对等降税的安排。中方通报没有宣布具体实施时间表。
-
-华盛顿一直敦促北京履行农产品采购及关键矿产供应方面的承诺。北京则将扩大采购美国农产品与对等降税安排的落实联系起来。
-
-路透社星期一援引一名美国政府高级官员的话报道，双方不会在深圳宣布贸易理事会相关安排取得进一步进展。
-
-目前的经贸休战安排延续至明年1月，这也为双方在预计于12月佛罗里达州二十国集团(G20)峰会期间再次会面之前继续磋商，留下了时间。
-
-帕特里夏·金认为，在这样的背景下，此次双边会晤的结果将成为观察未来几个月美中关系走向的重要信号。
-
-“一个关键问题是，两位领导人是否展现出延长现有贸易休战安排的意愿。这一安排将于1月到期，”她说。
-
-布鲁金斯学会约翰·桑顿中国中心主任何瑞恩(Ryan Hass)在该机构11月12日发表的一篇前瞻文章中写道，12月还有一次会面机会，可能降低双方在深圳敲定更长期休战安排的紧迫性。
-
-“双方都没有为这次会晤准备雄心勃勃的成果，”他写道。
-
-SI安全合作仍存有限空间
-
-尽管科技争端持续，两国政府仍在探索如何合作应对能力日益强大的超级智能(通常被称为人工智能或AI)系统所带来的风险。
-
-美国财政部长斯科特·贝森特(Scott Bessent)上星期表示，双方计划交流先进模型的评估做法，确保人类保有控制权，并建立沟通渠道，通报涉及特朗普政府所称“超级智能”的严重事件。
-
-路透社星期一援引熟悉磋商情况的人士报道，拟议中的紧急事件通报机制尚未投入运作。双方计划在深圳峰会前后进一步讨论人工智能问题。
-
-布鲁金斯学会研究员陈凯新(Kyle Chan)在该机构的前瞻文章中主张，合作应从建立一个灵活的沟通渠道开始，交流非敏感技术信息。他认为，在双方互不信任程度较深的情况下，保持适度预期、有选择地交流信息，将更有利于合作起步并持续下去。
-
-帕特里夏·金认为，原则上，美中应当能够同时推进竞争与合作。
-
-“也就是说，在激烈争夺AI领导地位的同时，合作管控风险，”她说。
-
-但她指出，实际情况更加复杂：双边关系中的广泛紧张使这类合作更难开展。当双方为保护各自技术优势而加设限制、加剧竞争时，有意义的AI安全合作所需的政治意愿与政策精力也会受到削弱。
-
-峰会之后，关系如何维稳？
-
-美国国务卿马尔科·卢比奥(Marco Rubio)与中国外长王毅11月11日通话，讨论会晤筹备。中方通报强调对美政策的稳定性与连续性，以及妥善处理分歧。
-
-布鲁金斯学会研究员秦江南(Jonathan Czin)在前瞻文章中提出，预计12月举行的会面之后，两国领导人尚无后续会晤安排，届时什么因素能够支撑双边关系？他警告说，两国深层次的竞争压力可能挑战领导人之间达成的暂时性安排。
-
-史汀生中心(Stimson Center)中国项目主任孙韵此前接受美国之音采访时表示，中期选举之后美国国会的变化，不一定会改变北京对美国的整体判断与政策。
-
-“对于北京来说，北京肯定会面临更多的不确定性，但是这个不确定性也不是无限的，”她说。
-
-特朗普、习近平还将于星期四与俄罗斯总统弗拉基米尔·普京(Vladimir Putin)另外举行三方会晤。不过，特习双边会谈仍是双方讨论具体经贸承诺与科技分歧的场合。
-
-孙韵认为，相较于期待特朗普根本调整政策，他本人已经展现出的偏好更能说明接下来对华政策的走向。
-
-“就他本人的意愿，跟他目前所第二任期所表现出来的偏好来看，我并不认为现在特朗普对华政策的大方向会发生很大变化，”她说。
-
-
----
-### 联合国人权事务高级专员“人权日”警告：我们的权利正面临前所未有的挑战
-
-*2026-12-10 18:23*
-
-Powered by Translate
-
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/googlelogo/1x/googlelogo_color_42x16dp.png?w=800&ssl=1&quality=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
-
-下一页
-
-关闭 上一页 下一页
-
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/img/player-spinner.png?w=800&ssl=1&quality=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
-
-<div align="center"><img src="https://www.voachinese.com/a/world-leaders-warn-human-rights-are-under-pressure-on-human-rights-day-20261210/8233434.html" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
-
-此图片内容敏感，有些人可能会觉得反感或不安。 点击显示
-
-Print Options:
-
-* - [x] 图片 * - [x] Multimedia
-
-* - [x] Embedded Content * - [x] 评论
-
-取消 打印
-
-Link has been copied to clipboard
-
-关注我们
-
-检索
-
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-compact.svg?cb=325" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
-
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo.svg?cb=325" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
-
-直播
-
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=800&ssl=1&quality=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=800&ssl=1&quality=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
-
-联合国人权事务高级专员“人权日”警告：我们的权利正面临前所未有的挑战
-
-分享
-
-* 复制链接 * Facebook * Twitter * WhatsApp * WhatsApp * Telegram * Line * Line * Email
-
-VOA快讯
-
-中国时间 12:39 2026年12月15日 星期二
-
-* 美国之音
-
-2026年12月11日 02:23
-
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/5c88f74b-2941-4478-0df3-08df3efe32e2_w1023_r1_s.jpg?w=800&ssl=1&quality=75" alt="Image 9: 菲律宾民众在菲律宾首都马尼拉举行集会，纪念“国际人权日”。(2026年12月10日)"></div><p align="center"><em>Image 9: 菲律宾民众在菲律宾首都马尼拉举行集会，纪念“国际人权日”。(2026年12月10日)</em></p>
-
-菲律宾民众在菲律宾首都马尼拉举行集会，纪念“国际人权日”。(2026年12月10日)
-
-2026年12月10日是《世界人权宣言》发表78周年纪念日，也是“国际人权日”。联合国人权事务高级专员在“人权日”警告，人权正面临前所未有的挑战。其他国家政府也在这一天警告人权正面临各种严峻挑战，他们呼吁所有人都应该参与捍卫人权。
-
-联合国人权事务高级专员福尔克尔·蒂尔克(Volker Türk)在“人权日”发布 视频声明 ，表示人权保障了人们自由表达、过上健康而充实的生活以及在平等条件下追求梦想等权利。
-
-蒂尔克警告，人类所享有的权利正面临前所未有的挑战。他说：“在社会日益两极分化的当下，挺身捍卫他人的权利，是我们所能采取的最明智、最睿智、最有力的行动。”
-
-联合国秘书长安东尼奥·古特雷斯(António Guterres)早在12月8日就发表 声明 ，对全世界范围内人权所遭受的持续侵犯发出警告。古特雷斯表示监控正在蔓延，和平抗议遭到压制，在性别与种族平等领域来之不易的成果也正面临倒退。
-
-古特雷斯表示，无论行动大小，每个人都能有所作为。他呼吁各国政府、企业、民间社会以及世界各地的民众携起手来，共同维护并捍卫这些基本价值观。
-
-古特雷斯说：“只要齐心协力，我们就能加强全球人权架构，并保护专家、记者及民间社会活动人士免受侵害。”
-
-古特雷斯在声明中强调：“人权是道德的指南针：它是人类维护正义与和平、追究当权者责任的途径。”
-
-欧盟外交与安全政策高级代表兼欧盟委员会副主席卡娅·卡拉斯(Kaja Kallas)代表欧盟发表 声明 ，重申欧盟在欧盟内部及全球范围内捍卫普遍、不可分割且相互依存的人权承诺。
-
-声明也强调了来自战争、冲突、歧视与不平等、气候变化和虚假信息的威胁。声明特别指出：“科技的发展在带来机遇的同时，也引发了对未来的不确定性，并对人权构成了挑战。”
-
-声明表示欧盟无论在内部，还是在世界各地，都将与社会各界坚定不移地捍卫人权。
-
-台湾领导人赖清德(12月10日)日在出席“第21届亚洲民主人权奖颁奖典礼”时，回顾了台湾来之不易的公民自由背后所付出的牺牲。 赖清德 说：“台湾长期面对来自中国的压力与威胁。我们努力守护民主自由，就是希望下一代能够自由选择自己的生活，也能够传承这块土地的语言和文化。”
-
-赖清德强调“民主没有回头路，人权没有局外人”，他还誓言“不仅要守住台湾的民主，更要把对人权的关怀延伸到国界之外，支持所有在威权阴影下，努力为自由奋斗的人们。”
-
-13国警告中共新法恐加剧侵犯人权
-
-12月5日，在“国际人权日”前夕，美国及其它12个联合国成员国签署一份 联合声明 ，“对中国的人权侵犯以及跨国镇压手段日益恶化深感关切并持续关注”。
-
-签署国表示，他们担忧7月1日通过的《民族团结进步促进法》在全国范围内推广压制性措施，导致中国在新疆、内蒙古和西藏等地对维吾尔族、蒙古族、藏族及其他少数民族群体，实施了多项严重的人权侵犯和虐待行为。此外，其境外适用条款可能会加剧跨国镇压，恐吓海外侨民群体，并侵犯其他国家的主权。
-
-联合声明特别提到香港的公民自由和法治不断受到侵蚀，民主派人士被当局处以严厉刑法。
-
-13个签署国呼吁中国尊重普世人权与基本自由，并敦促联合国会员国促使中国承担实质性责任。
-
-这13个国家是阿尔巴尼亚、澳大利亚、加拿大、爱沙尼亚、以色列、日本、拉脱维亚、立陶宛、马绍尔群岛、北马其顿、帕劳、英国和美国。
-
-中国常驻联合国代表团发言人当天称联合声明的发布“出于政治目的”，中国对此“强烈不满、坚决反对、严正拒绝”。
-
-打印
-
-This item is part of
-
-* #### 黎智英狱中满79岁健康堪忧 英国议员联名致函李家超盼允许探监 * #### 美日英加等13国发表联合声明，对中国人权状况日益恶化和跨境镇压手段升级表示担忧 * #### 特朗普总统计划在G20峰会期间向习近平提及美华裔科学家陈友麟被中国秘密审判案 * #### 美籍学者敏辛被中国移送刑事羁押设施，美国务院:“正积极努力促其获释”
-
-关闭
-
-* 关注我们
-
-* * * * * * * * * *
-
-* 网上服务
-
-* 卫星信息
-
-* 其他信息
-
-中国时间
-
-XS
-
-SM
-
-MD
-
-LG
-
-<div align="center"><img src="https://i3.wp.com/t.co/i/adsct?w=800&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
-
-<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=800&ssl=1&quality=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=800&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
-
-Original text
-
-Rate this translation
-
-Your feedback will be used to help improve Google Translate
-
-
----
-### 2026年回顾：遇害记者人数减少，但全球新闻自由状况恶化，中国关押记者最多
-
-*2026-12-09 23:43｜美国之音*
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261211060435im_/https:/gdb.voanews.com/f171ae6b-af90-4a3d-a0b6-5e3e71cb8974_cx0_cy5_cw0_w250_r1_s.jpg?w=800&quality=75" alt="资料照片：在墨西哥坎佩切，独立报纸《Tribuna》的前新闻编辑室内散落着一些照片。该报已于两年前停刊。（2026年9月17日）"></div><p align="center"><em>资料照片：在墨西哥坎佩切，独立报纸《Tribuna》的前新闻编辑室内散落着一些照片。该报已于两年前停刊。（2026年9月17日）</em></p>
-
-国际媒体监督组织星期三(12月9日)警告说，尽管2026年被杀害或遭监禁的记者人数有所下降，但全球新闻自由状况出现恶化，其中，中东和拉丁美洲被列为对记者而言最危险的地区。 无国界记者(RSF)组织记录到全球共有35名新闻工作者被杀害，这是20年来最低数字，较前一年下降了49%。国际记者联盟(IFJ)则记录到24起死亡事件。 根据无国界记者的年度报告，13名新闻工作者在冲突区被打死，包括七人在加沙和黎巴嫩遇难。该报告说，有21名记者被杀害的方式通常与那些涉有组织犯罪人员有关。 国际记者联盟说，2025年全世界有128名记者被杀害，而无国界记者的最新报告说，2025年遇害记者人数为67人。两组织使用了不同的统计方法。 无国界记者形容死亡人数下降是“具有欺骗性的进步迹象”，其原因主要是冲突区的杀戮减少，特别是在加沙停火之后。 根据这份报告，35名被打死的记者中有18名在拉美遇害，其中墨西哥记录到九起死亡案例，使该国成为无国界记者统计的被杀记者最多的国家。 “新闻工作者没有遭到杀害，也不意味着新闻业没有走向死亡，”无国界记者组织秘书长柏儒廷(Thibaut Bruttin) 对美联社(The Associated Press)表示，“新闻自由的劫掠者已经改变了手法。” 威胁不断加大
-
-无国界记者和国际记者联盟的年度报告都提到针对新闻自由不断加大的威胁，包括逮捕、恐吓、无人机袭击和经济压力。 无国界记者在28个国家记录到至少451起针对报道抗议的记者的暴力或妨碍行为。该组织说，65%的案例涉及执法人员侵犯权利。受影响最大的是法国、塞尔维亚和阿尔巴尼亚。 在无国界记者组织评估的180个国家和地区中，超过半数的新闻自由状况首次被评为“困难”或“非常严重”。 无国界记者的统计显示，全球46个国家共有474名记者被拘押，国际记者联盟的记录则为475人。两组织均指出，中国是全球关押记者人数最多的国家。 两家监督组织警告说，政府和犯罪组织越来越利用逮捕、滥讼、限制准入、经济压力和网上骚扰来威胁或破坏新闻行业。 无国界记者秘书长柏儒廷说：“新闻行业正在达到一个临界点。” 国际记者联盟祖利亚娜·莱内斯(Zuliana Lainez)呼吁加强对新闻工作者的国际保护。 她说：“我们需要国际工具来追究那些针对、恐吓和杀害新闻工作者的人。” 无国界记者的 2026年指数 对180个国家和地区作出评估，该报告将挪威列为新闻最自由的国家，这是挪威连续10年高居榜首。 美国被该报告列在第64位。按照第一名为最佳、第180名为最差的排序，俄罗斯的排名为172，中国、朝鲜、厄立特里亚在该指数中垫底，排名分别是178、179和180。
-
-標籤：人权、中国、全球议题、新闻自由、每日要闻
-
-
----
-### 北约外长会晤讨论如何防止俄乌战火蔓延至乌克兰境外
-
-*2026-12-02*
-
-Powered by Translate
-
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/googlelogo/1x/googlelogo_color_42x16dp.png?w=800&ssl=1&quality=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
-
-Link has been copied to clipboard
-
-关注我们
-
-检索
-
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-compact.svg?cb=325" alt="Image 3: site logo"></div><p align="center"><em>Image 3: site logo</em></p>
-
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo.svg?cb=325" alt="Image 4: site logo"></div><p align="center"><em>Image 4: site logo</em></p>
-
-直播
-
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=800&ssl=1&quality=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=800&ssl=1&quality=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
-
-VOA快讯
-
-中国时间 12:43 2026年12月15日 星期二
-
-2026年12月3日 10:00
-
-* * *
-
-Video 2
-
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/5dee22eb-2335-4e0b-c291-08df3efe370f_tv_w1023_r0.jpg?w=800&ssl=1&quality=75" alt="Image 7: 北约外长会晤讨论如何防止俄乌战火蔓延至乌克兰境外"></div><p align="center"><em>Image 7: 北约外长会晤讨论如何防止俄乌战火蔓延至乌克兰境外</em></p>
-
-Video Player is loading.
-
-播放
-
-暂停
-
-Current Time 0:00
-
-Loaded: 0%
-
-0:00
-
-Duration 2:31
-
-Stream Type直播
-
-音量
-
-* 更换播放源 * 240p * 360p * 480p * 720p * 1080p * Auto, selected
-
-更换播放源Fullscreen
-
-This is a modal window.
-
-Beginning of dialog window. Escape will cancel and close the window.
-
-Text Color Opacity Text Background Color Opacity Caption Area Background Color Opacity
-
-Font Size Text Edge Style Font Family
-
-Reset Done
-
-Close Modal Dialog End of dialog window.
-
-嵌入
-
-代码已经复制到剪贴板。
-
-宽度 px 高度 px
-
-没有媒体可用资源
-
-下载
-
-北约各国外长周三在布鲁塞尔开会，讨论如何应对俄罗斯日益加剧的威胁。美国国务卿卢比奥警告，乌克兰战争有蔓延到其它国家的风险，波兰则敦促盟友趁还来得及，摧毁俄罗斯的导弹和无人机。
-
-分享
-
-* 复制链接 * Facebook * Twitter * WhatsApp * WhatsApp * Telegram * Line * Line * Email
-
-* 欧洲 #### 俄罗斯袭击基辅导致5人死亡、购物中心遭袭，德英使馆受损召见俄使节 * 欧洲 #### 特朗普总统：不预期普京会出席在佛罗里达州举行的G20峰会 * 欧洲 #### 俄罗斯主要核武器研究中心爆炸，五人丧生 * 欧洲 #### 英国情报官员：乌克兰战事爆发后已有60万俄军阵亡
-
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/3a6accc7-a911-4ff3-bd9b-f805ef76a83c_w144_r1.jpg?w=800&ssl=1&quality=75" alt="Image 9: 16x9 Image"></div><p align="center"><em>Image 9: 16x9 Image</em></p>
-
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/045875de-dc0f-4f4d-a8d9-cc4cbc34dfe0_w144_r1.jpg?w=800&ssl=1&quality=75" alt="Image 11: 16x9 Image"></div><p align="center"><em>Image 11: 16x9 Image</em></p>
-
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/c3e8fdaf-f825-478d-8e0e-193c0113e96a_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 13: 16x9 Image"></div><p align="center"><em>Image 13: 16x9 Image</em></p>
-
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/87c28304-5d6e-4082-ba64-f1e3d3047b69_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 15: 16x9 Image"></div><p align="center"><em>Image 15: 16x9 Image</em></p>
-
-* 2026年12月15日#### 特习会与G20特别报道｜孔明尚(Michael Cunningham)专访 * 2026年12月15日#### 从芯片到稀土，美中为何都不愿贸易摩擦升级？ * 2026年12月15日#### 迈阿密特习会，AI与芯片角力僵局料难突破 * 2026年12月12日#### 埃森科特正式取代内塔尼亚胡出任以色列总理 * 2026年12月11日#### G20承诺兑现率创新低！专家期待特朗普总统在迈阿密“让G20再次伟大” * 2026年12月11日#### 纽约华裔厨师遇害案引发关注 特朗致电习近平协助家属赴美
-
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/317fce6c-8ada-433d-f2db-08df3efe22be_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 17: 特习会与G20特别报道｜孔明尚(Michael Cunningham)专访"></div><p align="center"><em>Image 17: 特习会与G20特别报道｜孔明尚(Michael Cunningham)专访</em></p>
-
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01520157-f291-47ac-9a10-08df3efe2be5_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 19: 从芯片到稀土，美中为何都不愿贸易摩擦升级？"></div><p align="center"><em>Image 19: 从芯片到稀土，美中为何都不愿贸易摩擦升级？</em></p>
-
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/aa6527bc-1d63-4b96-f2d1-08df3efe22be_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 21: 迈阿密特习会，AI与芯片角力僵局料难突破"></div><p align="center"><em>Image 21: 迈阿密特习会，AI与芯片角力僵局料难突破</em></p>
-
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/2b783468-ed1d-4c28-0e1e-08df3efe32e2_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 23: 埃森科特正式取代内塔尼亚胡出任以色列总理"></div><p align="center"><em>Image 23: 埃森科特正式取代内塔尼亚胡出任以色列总理</em></p>
-
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/653fd0db-b5f1-43ba-e673-08df3f2283ee_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 25: G20承诺兑现率创新低！专家期待特朗普总统在迈阿密“让G20再次伟大”"></div><p align="center"><em>Image 25: G20承诺兑现率创新低！专家期待特朗普总统在迈阿密“让G20再次伟大”</em></p>
-
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/edf5ed00-c2f5-446a-0e02-08df3efe32e2_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 27: 纽约华裔厨师遇害案引发关注 特朗致电习近平协助家属赴美"></div><p align="center"><em>Image 27: 纽约华裔厨师遇害案引发关注 特朗致电习近平协助家属赴美</em></p>
-
-* 关注我们
-
-* * * * * * * * * *
-
-* 网上服务
-
-* 卫星信息
-
-* 其他信息
-
-中国时间
-
-XS
-
-SM
-
-MD
-
-LG
-
-<div align="center"><img src="https://i3.wp.com/t.co/i/adsct?w=800&ssl=1&quality=75" alt="Image 28"></div><p align="center"><em>Image 28</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=800&ssl=1&quality=75" alt="Image 29"></div><p align="center"><em>Image 29</em></p>
-
-Original text
-
-Rate this translation
-
-Your feedback will be used to help improve Google Translate
-
-<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=800&ssl=1&quality=75" alt="Image 30"></div><p align="center"><em>Image 30</em></p>
-
-
----
-### COP31联合国气候峰会结束，未能达成协议
-
-*2026-11-23 22:07｜美国之音*
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261124102345im_/https:/gdb.voanews.com/07b770c2-6895-4e56-e4af-08df3f2283ee_w250_r1_s.jpg?w=800&quality=75" alt="在土耳其安塔利亚举行的2026年联合国气候变化框架公约缔约方会议第31届会议(COP31)上，COP31主席穆拉特·库鲁姆(Murat Kurum)在闭幕全体会议上讲话。（2026年11月22日）"></div><p align="center"><em>在土耳其安塔利亚举行的2026年联合国气候变化框架公约缔约方会议第31届会议(COP31)上，COP31主席穆拉特·库鲁姆(Murat Kurum)在闭幕全体会议上讲话。（2026年11月22日）</em></p>
-
-在土耳其举行的联合国气候谈判星期日(11月22日)结束，历时两个多星期的磋商未能达成协议；各国在化石燃料和气候融资等问题上未能克服严重分歧。 作为共同东道国的土耳其和澳大利亚提交了最终草案，但草案未明确提及化石燃料，遭到了欧盟及一些小岛国的拒绝。 爱尔兰气候部长达拉·奥布莱恩(Darragh O’Brien)代表欧盟发言时说，这份拟议协议“甚至未提及化石燃料”，“根本无法应对我们所面临的气候紧急状况”。 他说，“我们竟然会有一部完全未提及化石燃料的气候法案，这简直令人无法接受。” 据接受路透社采访的谈判代表透露，沙特阿拉伯是反对在相关表述中加入减少对石油、天然气和煤炭的依赖这些措辞的国家之一。 美国前副总统阿尔·戈尔(Al Gore)在他的气候现实项目(Climate Reality Project)组织星期日发布的一份声明中也谴责这一结果。 戈尔在声明中说：“COP31(缔约方会议第31届会议)的失败令人愤慨——少数几个石油国家竟然拥有否决权，能够阻止在任何议题中提及化石燃料，这令人愤慨。” 戈尔呼吁对联合国气候谈判进程进行重大改革，并指出大多数参与国都支持采取更有力的行动。 在美国总统唐纳德·特朗普(Donald Trump)退出《巴黎气候协定》并着手退出联合国气候条约之后，美国未向COP31派出官方代表团。但由美国各州及地方领导人组成的一个联盟以非官方身份出席了会议。 美国政府一直主张，国际气候协定给美国施加了不公平的财政和经济负担，同时却未能让其他主要排放方承担相应责任。特朗普总统将《巴黎气候协定》斥为“一项不公平、片面且坑人的协议”，并表示，“美国绝不会在自身工业遭受损害的同时，任由中国肆无忌惮地进行污染。” 在题为《在国际环境协定中将美国置于首位》的第14162号行政命令中，特朗普写道，多边气候协定“将美国纳税人的资金输送给了那些并不需要、也不应获得财政援助的国家，这不符合美国人民的利益。” 行政令进一步指示，美国未来签署的任何能源或环境协议“不得给美国造成不当或不公平的负担”，也不得阻碍美国经济增长。 近200个国家参加了此次会议；会议11月9日在安塔利亚(Antalya)开幕，持续时间超出了原定星期五结束的计划。 拟议文本须在近200个国家达成共识后才能获得通过。 此次失败标志着2009年哥本哈根峰会以来，各国首次未能在联合国年度气候大会上达成一项统领性的政治协议。 尽管谈判破裂，此前做出的国际气候承诺依然有效。 此次峰会11月9日在安塔利亚开幕，原定星期五结束，但谈判超出了预定时间，使其成为有记录以来持续时间最长的联合国气候峰会。
-
-標籤：美国、生态环境、欧洲、中东、联合国事务、全球议题、每日要闻
-
-
----
-### 美中俄三方会谈 特朗普总统：我们正在创造历史，许多议题待讨论
-
-*2026-11-19 10:01*
-
-华盛顿 —
-
-美中俄三方会谈星期四(11月19日)下午在深圳展开，美国总统唐纳德·特朗普(Donald Trump)在会上表示，这是三国首次进行的三方会议，“我们正在创造历史”。他说，三人有许多议题需要探讨，“看看我们能否达成什么。”
-
-中国时间星期四下午4点26分，特朗普总统，中国国家主席习近平与俄罗斯总统弗拉基米尔·普京(Vladimir Putin)在一个蓝色背景前的讲台上拍照，背景以三种语言写着“中俄美元首深圳会晤”，两侧摆放着旗帜。三位领导人在拍照后进入会谈大厅，围坐在一张大圆桌旁，轮流发表开场致辞，正式展开三方会谈。
-
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/887c3744-a6e4-4b81-c138-08df3efe370f_w250_r1_s.jpg?w=800&ssl=1&quality=75" alt="Image 1: 美国总统唐纳德·特朗普(右)、中国国家主席习近平(中)和俄罗斯总统弗拉基米尔·普京在深圳亚太经济合作组织峰会间隙举行三方会谈。(2026年11月19日)"></div><p align="center"><em>Image 1: 美国总统唐纳德·特朗普(右)、中国国家主席习近平(中)和俄罗斯总统弗拉基米尔·普京在深圳亚太经济合作组织峰会间隙举行三方会谈。(2026年11月19日)</em></p>
-
-美国总统唐纳德·特朗普(右)、中国国家主席习近平(中)和俄罗斯总统弗拉基米尔·普京在深圳亚太经济合作组织峰会间隙举行三方会谈。(2026年11月19日)
-
-特朗普：看看我们能否达成什么吧
-
-根据白宫官方X账号“快速反应”(Rapid Response)发布的现场视频画面，特朗普总统在开幕致辞中说，“今天标志着我们三国之间的首次三方会议……能和你们在一起，我感到很荣幸，看看我们能否达成什么吧。”
-
-“我们确实正在创造历史，”特朗普说，“我们三人有许多议题需要探讨。”
-
-特朗普总统指出，我们有责任与存在分歧的国家进行交流。
-
-“我们有特别的责任，保持开放、尊重且富有成效的对话，讨论那些不仅影响我们人民，也影响整个地球的问题。过去的领导人往往避免与存在分歧的国家交流——而我们正好持相反看法。”他说。
-
-特朗普总统还表示，他在三方会谈前已经与俄罗斯总统普京就乌克兰问题进行了讨论。
-
-“我们接下来要讨论俄罗斯和乌克兰之间的战争……普京总统今天和我进行了长时间的讨论……我觉得事情正在发生变化。我认为他——我也希望另一方(乌克兰)——都希望看到那场战争结束。”特朗普总统说。
-
-路透社报道，俄罗斯总统普京在会上表示，三人应该讨论全球和地区问题以及能源安全。他向特朗普和习近平表示，如果美中俄三国进行建设性合作，可以增强全球稳定。
-
-三方会谈讨论核扩散问题
-
-针对核武器扩散问题，特朗普总统在会上表示，美国、俄罗斯和中国“在讨论如何减少地球上的核武器数量方面具有独特的地位。”
-
-他还说，一旦拥有核武器，要放弃核武器是“一件非常难做到的事情。”
-
-中国国家主席习近平则表示，应全面禁止并彻底销毁核武器，必须尽一切努力防止核战争。
-
-白宫发言人奥利维亚·威尔士(Olivia Wales)11月13日在总统亚洲行的简报会上告诉记者：“特朗普总统认为，核武器扩散非常危险。”
-
-美俄之间的《新削减战略武器条约》(New START)已于2026年2月正式到期。特朗普拒绝了俄罗斯将两国协议再延长一年的呼吁，并呼吁达成一项“新的、改进的、现代化的”协议，并将中国纳入其中。
-
-中国近年来一直在迅速扩充其核武库。五角大楼估计，中国目前拥有600多枚核弹头。到2030年，中国可能拥有超过1000枚可投入使用的核弹头。美国和俄罗斯的核武库目前都拥有5000多枚核弹头。
-
-三方会谈开始前，特朗普分别与习近平和普京进行了会面，并称两人为“朋友”。
-
-在与习近平举行的单独会谈上，特朗普总统表示，希望美中两国共同推动结束俄罗斯对乌克兰的战争。特朗普总统还谈到受伊朗战事影响的霍尔木兹海峡。他说，他和习近平都认为，必须确保石油能够通过这条水道运输。
-
-路透社报道，在为期两天的峰会期间，习近平至今尚未在任何公开表态中提及乌克兰或伊朗问题。
-
-分析人士指出，鉴于各方在乌克兰、伊朗、核武器及贸易问题上存在深刻分歧，此次三方会晤不太可能达成重大协议。
-
-美国国会两党的众议员星期三对美国之音(VOA)说，他们希望这次会晤有助于结束乌克兰战争。对于北京能在多大程度上影响普京，议员们看法不一。有议员指出，中国购买俄罗斯能源，为莫斯科继续作战提供了资金；也有议员认为，普京迄今没有表现出让步的意愿，北京对他的影响十分有限。
-
-
----
-### 联合国秘书长告诉VOA：如果美中俄能致力于实现无核化议程，那将是一项重大成就
-
-*2026-11-16 17:06*
-
-Powered by Translate
-
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/googlelogo/1x/googlelogo_color_42x16dp.png?w=800&ssl=1&quality=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
-
-下一页
-
-关闭 上一页 下一页
-
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/img/player-spinner.png?w=800&ssl=1&quality=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
-
-<div align="center"><img src="https://www.voachinese.com/a/un-chief-to-voa-if-us-russia-and-china-commit-to-denuclearization-program-sought-by-trump-it-would-be-great-achievement-20261116/8224182.html" alt="Image 4: 16x9 Image"></div><p align="center"><em>Image 4: 16x9 Image</em></p>
-
-此图片内容敏感，有些人可能会觉得反感或不安。 点击显示
-
-Print Options:
-
-* - [x] 图片 * - [x] Multimedia
-
-* - [x] Embedded Content * - [x] 评论
-
-取消 打印
-
-Link has been copied to clipboard
-
-关注我们
-
-检索
-
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-compact.svg?cb=325" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
-
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo.svg?cb=325" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
-
-直播
-
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=800&ssl=1&quality=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=800&ssl=1&quality=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
-
-联合国秘书长告诉VOA：如果美中俄能致力于实现无核化议程，那将是一项重大成就
-
-分享
-
-* 复制链接 * Facebook * Twitter * WhatsApp * WhatsApp * Telegram * Line * Line * Email
-
-VOA快讯
-
-中国时间 12:01 2026年12月15日 星期二
-
-* 利平 * 美国之音
-
-2026年11月17日 01:06
-
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/ad8d9261-506b-40d7-c0c1-08df3efe370f_w1023_r1_s.png?w=800&ssl=1&quality=1" alt="Image 9: 联合国秘书长安东尼奥·古特雷斯在菲律宾马尼拉出席东盟-联合国峰会，回答美国之音记者的提问。（美国之音记者利平拍摄）"></div><p align="center"><em>Image 9: 联合国秘书长安东尼奥·古特雷斯在菲律宾马尼拉出席东盟-联合国峰会，回答美国之音记者的提问。（美国之音记者利平拍摄）</em></p>
-
-联合国秘书长安东尼奥·古特雷斯在菲律宾马尼拉出席东盟-联合国峰会，回答美国之音记者的提问。（美国之音记者利平拍摄）
-
-马尼拉 — 联合国秘书长安东尼奥·古特雷斯(Antonio Guterres)表示，他支持美国总统唐纳德·特朗普(Donald Trump)的一项目标，即利用本星期与中国和俄罗斯领导人举行的一场罕见的三方峰会，推动这三个世界大国实现无核化。
-
-星期一(11月16日)，在马尼拉举行的一场新闻发布会上，古特雷斯在回答美国之音(VOA)记者提问时，提到了将参加星期四在中国深圳举行的峰会的“三位领导人”--特朗普、中国国家主席习近平和俄罗斯总统弗拉基米尔·普京(Vladimir Putin)。古特雷斯表示：“如果他们能够真正致力于实现有意义的无核化，那将是世界的重大成就。”
-
-古特雷斯是在与东南亚国家联盟(东盟，ASEAN)领导人会晤后向记者发表上述言论的。东盟年度峰会今年由菲律宾主办。
-
-白宫助理新闻秘书奥利维亚·威尔士(Olivia Wales)上星期五(11月13日)向记者透露，特朗普在本星期二和星期三于马尼拉会晤东盟领导人后，将飞往深圳参加一系列会议，其中最主要的是星期四举行的美中俄三方峰会。
-
-关于此次三方会晤的议程，威尔士表示，特朗普已明确指出，他将讨论包括全球核武器削减在内的议题；特朗普认为，核武器的扩散非常危险。
-
-作为约束美国和俄罗斯两个核大国核武库控制的最后一份条约《新削减战略武器条约》(New START)，已于2月份到期。
-
-《新削减战略武器条约》由美俄双方于2010年签署，并于2011年生效。它对双方部署的战略核弹头及其运载工具设定了限制，并允许进行相互实地核查。2021年，时任总统乔·拜登(Joe Biden)与普京将《新削减战略武器条约》延长了五年(即允许的最长期限)，但双方最终还是让该条约在今年2月到期失效。此前，为抗议美国援助乌克兰抵御俄罗斯的侵略战争，莫斯科已于2023年暂停参与该条约，并停止了相关的核查活动。
-
-特朗普上个月向记者表示，他希望俄罗斯和中国能与美国一起，就各自核武库的新限制进行谈判。他指出，俄罗斯的核武库规模仅次于美国，位居世界第二；中国位居第三，但正如他所言，中国正在“追赶上来”。
-
-中国外交部发言人林剑2月份表示，美国有责任与俄罗斯共同寻求解决《新削减战略武器条约》到期问题的方案。他表示，中国“目前”不会参与核裁军谈判，因为中国的核武库规模与美俄“完全不在同一个量级”。
-
-克里姆林宫发言人德米特里·佩斯科夫(Dmitry Peskov)上个月表示，莫斯科尊重中国的立场。他认为，以三方形式讨论去核化问题“不太可能”。
-
-联合国秘书长古特雷斯在马尼拉回答记者提问时表示，如果美、中、俄三国峰会能够促成一项去核化计划，联合国“随时准备全面参与其中，并为实现这一目标贡献力量”。
-
-但他补充道：“我们能否最终达成这一目标，目前尚无定论。”
-
-打印
-
-利平(Michael Lipin)是报道白宫事务、外交政策和国际事务的美国之音(VOA)多媒体记者
-
-This item is part of
-
-关闭
-
-* 关注我们
-
-* * * * * * * * * *
-
-* 网上服务
-
-* 卫星信息
-
-* 其他信息
-
-中国时间
-
-XS
-
-SM
-
-MD
-
-LG
-
-<div align="center"><img src="https://i3.wp.com/t.co/i/adsct?w=800&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
-
-<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=800&ssl=1&quality=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=800&ssl=1&quality=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
-
-Original text
-
-Rate this translation
-
-Your feedback will be used to help improve Google Translate
-
-
----
-### 美国、乌克兰、俄罗斯在阿布扎比开启今年2月以来的首次三方会谈
-
-*2026-11-10 16:47*
-
-Powered by Translate
-
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/googlelogo/1x/googlelogo_color_42x16dp.png?w=800&ssl=1&quality=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
-
-下一页
-
-关闭 上一页 下一页
-
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/img/player-spinner.png?w=800&ssl=1&quality=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
-
-<div align="center"><img src="https://www.voachinese.com/a/ukraine-russia-and-us-open-first-three-way-talks-since-february-in-abu-dhabi-20261110/8220987.html" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
-
-此图片内容敏感，有些人可能会觉得反感或不安。 点击显示
-
-Print Options:
-
-* - [x] 图片 * - [x] Multimedia
-
-* - [x] Embedded Content * - [x] 评论
-
-取消 打印
-
-Link has been copied to clipboard
-
-关注我们
-
-检索
-
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-compact.svg?cb=325" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
-
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo.svg?cb=325" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
-
-直播
-
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=800&ssl=1&quality=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=800&ssl=1&quality=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
-
-美国、乌克兰、俄罗斯在阿布扎比开启今年2月以来的首次三方会谈
-
-分享
-
-* 复制链接 * Facebook * Twitter * WhatsApp * WhatsApp * Telegram * Line * Line * Email
-
-VOA快讯
-
-中国时间 12:00 2026年12月15日 星期二
-
-* 美国之音
-
-2026年11月11日 00:47
-
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/0cfac005-8c75-4e85-0ab6-08df3efe32e2_cx0_cy10_cw0_w1023_r1_s.jpg?w=800&ssl=1&quality=75" alt="Image 9: 由美国主导的乌克兰与俄罗斯谈判星期二(2026年11月10日)在阿布扎比展开。"></div><p align="center"><em>Image 9: 由美国主导的乌克兰与俄罗斯谈判星期二(2026年11月10日)在阿布扎比展开。</em></p>
-
-由美国主导的乌克兰与俄罗斯谈判星期二(2026年11月10日)在阿布扎比展开。
-
-来自俄罗斯、乌克兰和美国的代表团星期二(11月10日)在阿布扎比举行了自从今年2月以来的首次三方和平谈判。美国一名特使表示，过去几个星期与双方的接触已“缩小了分歧”。
-
-美国特使、唐纳德·特朗普(Donald Trump)总统的女婿贾里德·库什纳(Jared Kush)在宣布会议开始时表示，美方对弥合剩下的分歧有“一些好主意”。
-
-库什纳说：“我们采取有效的方法，试着找出失败的问题所在，为什么我们会处在这种局面，并希望创建一个新的框架，带领我们走向数十年，甚至数百年的和平。”据俄罗斯新闻社(RIA Novosti)报道，星期二的谈判持续了近四个小时，双方代表团将于星期三再次会面。
-
-在会谈前一天，特朗普在白宫对记者表示，华盛顿注意到有“非常强烈的愿望”要结束战争。他说，双方都“厌倦了战斗”。
-
-美国阐述其做法
-
-库什纳星期一在X平台上写道：“这个过程的重要部分是鼓励各方开始认真思考战争结束后的情况。”他说，俄罗斯和欧洲方面最终需要就影响他们的安全安排进行直接对话。
-
-星期一在与记者的电话会议上，一名美国高级官员表示，华盛顿已要求莫斯科接受一项以北约共同防御承诺为模型的美国对乌克兰的安全保障。这位官员说，双方私下里对领土问题都有“一点灵活性”，但在了解战后安全状况之前，双方不太可能就边界问题达成共识。
-
-在巴黎，国务卿马尔科·卢比奥(Marco Rubio)星期二在七国集团外长会议间隙会晤了乌克兰外交部长安德里·西比哈(Andrii Sybiha)。国务院表示，双方谈话聚焦在结束战争的努力、乌克兰的能源韧性以及防务合作。
-
-卢比奥星期一告诉记者，让欧洲方面参与直接谈判“最终”会是积极的，“但我们还有一段路要走。”
-
-双方分期仍相距甚远
-
-乌克兰首席谈判代表鲁斯特姆·乌梅罗夫(Rustem Umerov)在开场发言时说：“我们的人民都在等着结束这场战争。”
-
-俄罗斯首席谈判代表、克里姆林宫助理弗拉基米尔·梅丁斯基(Vladimir Medinsky)告诉各代表团，他的团队“变得更大、更专业了”，并补充说，他希望这次会谈“能让我们在通向和平的道路上取得进展。”
-
-乌克兰总统弗拉基米尔·泽连斯基(Volodymyr Zelenskyy)告诉丹麦广播公司DR，结束战斗最快的方式是沿着当前的前线停火并转入谈判。
-
-泽连斯基在他发布在电报(Telegram)平台上的讲话中说：“如果普京不想停火，还说，‘不，我想要一个全面计划’……那就意味着他根本不想停止战争。”
-
-相比之下，莫斯科的官员表示，他们希望先解决更大的问题。
-
-俄罗斯外长谢尔盖·拉夫罗夫(Sergey Lavrov)告诉记者，在处理战争本身之前，先就欧洲未来的安全框架达成一致是“绝对合理的”。俄罗斯代表团的一名消息人士告诉路透社(Reuters)，结束乌克兰战争“次于”为欧洲大陆建立新安全秩序的“主要目标”。
-
-一名接近乌克兰代表团的人士告诉《乌克兰真理报》(Ukrainska Pravda)，双方星期二同意“在不久的将来”进行大规模换囚。
-
-袭击仍在持续
-
-在会谈已经开始之际，俄罗斯继续轰炸乌克兰。
-
-乌克兰官员说，俄罗斯连夜袭击10个州，并破坏了五个主要电力变电站，至少有两人在文尼察州丧生。
-
-乌克兰总理谢尔盖·科雷茨基(Sergii Koretskyi)在电报平台上表示，基洛沃格勒州、文尼察州、第聂伯罗彼得罗夫斯克州和第尔塔瓦州的变电站遭到袭击。乌克兰空军统计显示，俄军夜间共动用了162架俄罗斯无人机和一枚弹道导弹。
-
-另一方面，莫斯科表示其防空系统拦截了155架乌克兰无人机。
-
-打印
-
-This item is part of
-
-* #### 美乌俄三方会谈在阿布扎比举行，卢比奥称美方是唯一能促成俄乌谈判的国家 * #### 在阿布扎比会谈前，美国寻求为乌克兰提供北约式的安全保障 * #### 七国集团外长聚首巴黎，首要议题包括伊朗与乌克兰 * #### 美国特使:阿布扎比会谈目标是促使俄罗斯和乌克兰讨论战后安全 * #### 俄罗斯在乌克兰南部向救援人员发动袭击，泽连斯基称其是“彻头彻尾的冷酷与残暴” * #### 俄罗斯袭击乌克兰援助点造成的死亡人数升至53人
-
-关闭
-
-* 关注我们
-
-* * * * * * * * * *
-
-* 网上服务
-
-* 卫星信息
-
-* 其他信息
-
-中国时间
-
-XS
-
-SM
-
-MD
-
-LG
-
-<div align="center"><img src="https://i3.wp.com/t.co/i/adsct?w=800&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
-
-<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=800&ssl=1&quality=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=800&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
-
-Original text
-
-Rate this translation
-
-Your feedback will be used to help improve Google Translate
-
-
----
-### G20外长会将在亚特兰大举行，聚焦航行自由、能源和粮食安全以及供应链风险等
-
-*2026-10-27 18:54｜美国之音*
-
-二十国集团(G20)外长会议将于本星期五(10月30)到星期六在美国佐治亚州的亚特兰大举行。美国国务院说，美国将与G20伙伴国共同应对导致全球经济冲击的地缘政治危机，包括航行自由、能源和粮食安全以及供应链面临的威胁。
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261125030310im_/https:/gdb.voanews.com/e80fce12-42aa-4c50-a942-4e021c746a6d_w250_r1_s.jpg?w=800&quality=75" alt="资料照片：2026年7月23日，国务卿卢比奥在结束东南亚国家联盟外长会议，离开菲律宾马尼拉时在挥手告别。"></div><p align="center"><em>资料照片：2026年7月23日，国务卿卢比奥在结束东南亚国家联盟外长会议，离开菲律宾马尼拉时在挥手告别。</em></p>
-
-二十国集团(G20)外长会议将于本星期五(10月30日)到星期六在美国佐治亚州的亚特兰大举行。美国国务院说，美国将与G20伙伴国共同应对导致全球经济冲击的地缘政治危机，包括航行自由、能源和粮食安全以及供应链面临的威胁。
-
-美国国务院星期一在一份 声明 中说，国务卿马尔科·卢比奥(Marco Rubio)将主持本次的二十国集团外长会议。卢比奥将与来自世界主要经济体的外长，就共同面临的经济和安全挑战推进务实合作。声明还说，在会议期间，美国将与G20伙伴国共同应对导致全球经济冲击的地缘政治危机，包括航行自由、能源和粮食安全以及供应链面临的威胁。
-
-声明还说，全球安全与经济繁荣密不可分，此次讨论将为唐纳德·特朗普(Donald Trump)总统今年12月在美国迈阿密主持的G20领导人峰会以及领导人们将要探讨的更广泛的经济议程奠定基础。
-
-针对本次亚特兰大G20外长会，中国外交部尚未对外正式公布代表团名单。
-
-日本外务省表示，日本外相茂木敏充(Toshimitsu Motegi)将出席本次会议。
-
-韩国外交部消息，韩国外长赵显(Cho Hyun)计划出席此次会议，与伙伴国家探讨如何应对全球挑战，并加强国际合作。赵显还希望在会议期间与主要国家的外长举行双边会晤。
-
-韩联社报道说，如果赵显与卢比奥举行会晤，预计双方将就朝鲜半岛局势，包括朝鲜领导人金正恩近期访华等问题，以及其他双边议题交换意见。
-
-印度媒体报道， 鉴于印美关系面临外交挑战，印度外交部长苏杰生(S. Jaishankar)即将对美国进行的访问意义更加重大，将战略合作置于新的焦点。苏杰生此次访问亚特兰大，不仅会出席二十国集团会议，也将出席由美、日、印、澳组成的四方安全对话(Quad)成员国外长会议。
-
-二十国集团是一个由发展中国家和发达国家组成的国际论坛，旨在寻求解决全球经济和金融问题的方案。G20成员包括世界主要经济体，其国内生产总值占全球的85%，国际贸易额占全球的75%以上，人口约占世界总人口的三分之二。
-
-G20由19个国家和两个区域组织组成。成员包括：阿根廷、澳大利亚、巴西、加拿大、中国、法国、德国、印度、印度尼西亚、意大利、日本、韩国、墨西哥、俄罗斯、沙特阿拉伯、南非、土耳其、英国、美国，以及欧盟和非洲联盟。G20没有常设秘书处或工作人员，主席由成员国轮流担任。美国是今年的轮值主席国。
-
-標籤：美国、全球议题、每日要闻
-
-
----
-### 一文看懂：中菲外交辞令升温，南中国海局势面临哪些风险？
-
-*2026-10-16 20:38*
-
-Powered by Translate
-
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/googlelogo/1x/googlelogo_color_42x16dp.png?w=800&ssl=1&quality=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
-
-下一页
-
-关闭 上一页 下一页
-
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/img/player-spinner.png?w=800&ssl=1&quality=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
-
-<div align="center"><img src="https://www.voachinese.com/a/explainer-china-philippines-tensions-and-the-risks-in-the-south-china-sea-20261016/8212108.html" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
-
-此图片内容敏感，有些人可能会觉得反感或不安。 点击显示
-
-Print Options:
-
-* - [x] 图片 * - [x] Multimedia
-
-* - [x] Embedded Content * - [x] 评论
-
-取消 打印
-
-Link has been copied to clipboard
-
-关注我们
-
-检索
-
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-compact.svg?cb=325" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
-
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo.svg?cb=325" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
-
-直播
-
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=800&ssl=1&quality=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=800&ssl=1&quality=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
-
-一文看懂：中菲外交辞令升温，南中国海局势面临哪些风险？
-
-分享
-
-* 复制链接 * Facebook * Twitter * WhatsApp * WhatsApp * Telegram * Line * Line * Email
-
-VOA快讯
-
-中国时间 12:00 2026年12月15日 星期二
-
-* 美国之音
-
-2026年10月17日 04:38
-
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/7c28be14-8fb9-4678-841c-279ba5f44584_cx0_cy10_cw0_w1023_r1_s.jpg?w=800&ssl=1&quality=75" alt="Image 9: 资料照片：2026年7月21日菲律宾总统小费迪南德·马科斯(右)召见中国驻菲律宾大使井泉(中)就7月20日中国海警与菲律宾海军在有争议的南中国海水域发生冲突，导致两名菲律宾士兵受伤一事进行会谈。"></div><p align="center"><em>Image 9: 资料照片：2026年7月21日菲律宾总统小费迪南德·马科斯(右)召见中国驻菲律宾大使井泉(中)就7月20日中国海警与菲律宾海军在有争议的南中国海水域发生冲突，导致两名菲律宾士兵受伤一事进行会谈。</em></p>
-
-资料照片：2026年7月21日菲律宾总统小费迪南德·马科斯(右)召见中国驻菲律宾大使井泉(中)就7月20日中国海警与菲律宾海军在有争议的南中国海水域发生冲突，导致两名菲律宾士兵受伤一事进行会谈。
-
-菲律宾总统小费迪南德·马科斯(Ferdinand Marcos Jr.)星期五(10月16日)表示，中国驻菲律宾大使井泉有关“中国若动用武力可能轻易获胜”的言论，听起来“很像一种威胁。”马科斯称，他将召见中国大使，要求对方进一步解释。
-
-10月15日井泉在参加一场活动时接受媒体采访，被问及菲律宾国防部长吉尔伯托·特奥多罗(Gilberto Teodoro Jr.)将中国称为地区“麻烦制造者”的言论。井泉对此予以反驳，称这种说法“毫无道理”。
-
-“菲律宾应当感到庆幸，拥有中国这样一个邻居。如果我们想动用武力，我们可能轻易就能获胜。但我们不会选择武力，我们热爱和平。”他说。
-
-针对井泉的发言，菲律宾外交部10月15日声明表示，菲中当前关系复杂，中国大使的言论“无助于改善关系，”令人遗憾。
-
-中国外交部发言人毛宁星期五则表示，“中方改善发展中菲关系的立场是明确的。希望菲方准确全面理解。”
-
-随着中菲在南中国海的领土争端持续发酵，双方的外交交锋再次升温。这场争执不仅反映出两国互信面临的挑战，也使美国与菲律宾的安全合作，以及华盛顿如何防止南中国海局势进一步升级，受到关注。
-
-南中国海长期争端
-
-这场外交风波并非孤立事件，而是南中国海争端不断累积的结果。
-
-南中国海是连接东亚与世界其他地区的重要海上通道，承担大量国际贸易运输，同时具有渔业、能源资源和战略地理位置等价值。
-
-中国声称对南中国海大部分海域拥有主权，菲律宾、越南、马来西亚、文莱等国则对该海域存在不同主张。
-
-2016年南中国海仲裁案否定了中国基于“历史性权利”提出的相关广泛海洋权利主张，但北京不接受该裁决。
-
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/57034aee-689c-46ff-8e88-16a06bdd2519_w100_r1.jpg?w=800&ssl=1&quality=75" alt="Image 11: 中国海军军人在永兴岛（西沙群岛的岛屿之一）巡逻（ 2016年1月29日）"></div><p align="center"><em>Image 11: 中国海军军人在永兴岛（西沙群岛的岛屿之一）巡逻（ 2016年1月29日）</em></p>
-
-对菲律宾而言，南中国海争端涉及的不只是领土与海域归属，还包括渔民活动、海上执法、资源开发，以及菲律宾能否在相关海域行使其所主张的主权权利和管辖权。
-
-军事热线暂停
-
-近期该海域的摩擦进一步加剧了双方的紧张关系。
-
-9月27日，中国军方在南中国海有争议的斯卡伯勒浅滩(中国称黄岩岛，菲律宾称马辛洛克浅滩)周边举行了海空联合演训，遭到菲律宾和美国的反对。
-
-10月4日，菲律宾海岸警卫队说，中国船只阻挠了菲方针对一艘涉嫌在南中国海中业岛(菲律宾称帕加萨岛)附近进行炸鱼作业的外国渔船所开展的执法行动。
-
-10月8日，菲律宾方面称，中国海警船在仁爱礁(菲律宾称第二托马斯浅滩)附近阻挠菲方撤离一名生病的菲律宾军人，并使用高压水炮，导致撤离行动延误近10小时。病患最终经另一处汇合点撤离。
-
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/742315e3-c3cc-4f4d-8fd8-7dac32d10fe2_w100_r1.jpg?w=800&ssl=1&quality=75" alt="Image 13: 资料照：菲律宾国旗飘扬在菲律宾的“马德雷山”号军舰上。自1999年以来“马德雷山”号一直搁浅在有争议的第二托马斯浅滩(中国称仁爱礁，菲律宾称阿云津礁)中。(2014年3月29日)"></div><p align="center"><em>Image 13: 资料照：菲律宾国旗飘扬在菲律宾的“马德雷山”号军舰上。自1999年以来“马德雷山”号一直搁浅在有争议的第二托马斯浅滩(中国称仁爱礁，菲律宾称阿云津礁)中。(2014年3月29日)</em></p>
-
-请同时参阅： 南中国海争端又起：中菲相互指责南中国海医疗救援事件
-
-菲律宾国防部长特奥多罗10月15日表示，出于安全考虑，菲律宾与中国军方之间的军事热线已暂停，并指责北京滥用热线、扭曲通话内容。井泉则警告，如果菲律宾不恢复军事沟通，双方可能面临更高的对抗风险。
-
-美菲安全关系面临考验
-
-中菲争端的影响并不局限于两国之间。菲律宾与美国保持安全同盟关系，因此南中国海局势也涉及美国在印太地区的安全承诺，以及如何防止局部摩擦演变为更大规模的冲突。
-
-菲律宾与美国依据共同防御条约维持安全合作。美国官员曾表示，条约适用于在南中国海遭受武装攻击的菲律宾武装部队、飞机和公务船只。菲律宾也持续加强与日本、澳大利亚等伙伴的安全合作。
-
-对华盛顿而言，难题在于如何支持菲律宾、维持威慑，同时避免局部摩擦演变为更大规模的军事冲突。军事热线暂停尤其值得关注，因为在海上对峙期间，沟通不畅可能增加误判风险。
-
-核心总结
-
-这场争议的核心，不只是外交辞令是否恰当，更在于双方长期存在的海洋主张分歧、不断累积的安全疑虑，以及彼此对对方行动意图的不同判断。
-
-对菲律宾而言，维护自身海洋权益与国家安全，是处理对华关系的重要考量；对中国而言，维护其主权主张、反驳菲律宾方面的指责，同样是其公开表态所强调的立场。美国则需要在支持菲律宾这一安全盟友与防止美中之间发生更大规模冲突之间，处理复杂的政策权衡。
-
-接下来，菲律宾总统马科斯与中国驻菲律宾大使井泉能否通过直接沟通缓和争议、双方是否恢复军事联系，以及南海是否出现新的海上对峙，都将影响地区局势走向。此次风波凸显的核心问题，是中菲长期存在的海洋权益分歧与安全互信不足；外交沟通能否持续，将成为防止紧张局势进一步升级的重要考验。
-
-打印
-
-This item is part of
-
-* #### 菲律宾外交部驳斥中国驻菲大使井泉对马尼拉“动武”的威胁 * #### 北京称台湾向中国渔船动用水炮须“承担后果”，台湾强调“正常执法” * #### 南中国海争端又起：中菲相互指责南中国海医疗救援事件 * #### 中国在五海域开展实弹射击演习，台湾国防部长：持续密切关注 * #### 菲律宾指责中国海警在中业岛附近阻挠其执法行动 * #### 菲律宾出动最大型船只和飞机驱离在巴丹群岛海域活动的中国科考船 * #### 中国在南中国海争议岛礁周边举行演习，美国谴责北京采取危险升级行动
-
-关闭
-
-* 关注我们
-
-* * * * * * * * * *
-
-* 网上服务
-
-* 卫星信息
-
-* 其他信息
-
-中国时间
-
-XS
-
-SM
-
-MD
-
-LG
-
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=800&ssl=1&quality=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
-
-Original text
-
-Rate this translation
-
-Your feedback will be used to help improve Google Translate
-
-<div align="center"><img src="https://i3.wp.com/t.co/i/adsct?w=800&ssl=1&quality=75" alt="Image 15"></div><p align="center"><em>Image 15</em></p>
-
-<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=800&ssl=1&quality=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
-
-
----
-### 泽连斯基宣布乌克兰不再遵守能源停火协议后，俄罗斯称炼油厂遇袭
-
-*2026-10-15 17:30*
-
-Powered by Translate
-
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/googlelogo/1x/googlelogo_color_42x16dp.png?w=800&ssl=1&quality=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
-
-下一页
-
-关闭 上一页 下一页
-
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/img/player-spinner.png?w=800&ssl=1&quality=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
-
-<div align="center"><img src="https://www.voachinese.com/a/russia-reports-strike-on-oil-refinery-after-zelenskyy-says-ukraine-is-done-with-energy-ceasefire-20261015/8211586.html" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
-
-此图片内容敏感，有些人可能会觉得反感或不安。 点击显示
-
-Print Options:
-
-* - [x] 图片 * - [x] Multimedia
-
-* - [x] Embedded Content * - [x] 评论
-
-取消 打印
-
-Link has been copied to clipboard
-
-关注我们
-
-检索
-
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-compact.svg?cb=325" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
-
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo.svg?cb=325" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
-
-直播
-
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=800&ssl=1&quality=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=800&ssl=1&quality=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
-
-泽连斯基宣布乌克兰不再遵守能源停火协议后，俄罗斯称炼油厂遇袭
-
-分享
-
-* 复制链接 * Facebook * Twitter * WhatsApp * WhatsApp * Telegram * Line * Line * Email
-
-VOA快讯
-
-中国时间 12:00 2026年12月15日 星期二
-
-* 美国之音
-
-2026年10月16日 01:30
-
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/2fc9822e-a27f-4c9b-9603-751b0afa0c0c_cx0_cy9_cw0_w1023_r1_s.jpg?w=800&ssl=1&quality=75" alt="Image 9: 资料照片：2026年10月11日，基辅受到俄罗斯空袭，其间发生一次无人机爆炸。"></div><p align="center"><em>Image 9: 资料照片：2026年10月11日，基辅受到俄罗斯空袭，其间发生一次无人机爆炸。</em></p>
-
-资料照片：2026年10月11日，基辅受到俄罗斯空袭，其间发生一次无人机爆炸。
-
-俄罗斯星期四(10月15日)报告称，乌克兰袭击了位于梁赞的一家炼油厂；此前数小时，乌克兰总统弗拉基米尔·泽连斯基(Volodymyr Zelenskyy)表示，乌克兰已“结束”针对能源设施的停火状态。
-
-俄罗斯国防部表示，此次袭击动用了无人机和导弹，并导致炼油厂起火。
-
-数月来，乌克兰不断加大针对俄罗斯能源设施的打击力度。乌克兰领导人表示，这些袭击旨在削弱俄罗斯为战争提供资金的能力。
-
-此前，美国总统唐纳德·特朗普(Donald Trump)星期日宣布俄乌之间存在一项能源停火协议，而泽连斯基表示，尽管俄军袭击了乌克兰发电厂，但乌军保持克制，没有进行此类报复性的打击。
-
-据《金融时报》星期四发表的一篇报道援引泽连斯基的话称：“(有关袭击炼油厂的)禁令已解除。我们到此结束了。”
-
-美国之音(VOA)已就泽连斯基的言论向白宫寻求置评，目前正在等待回应。
-
-克里姆林宫发言人德米特里·佩斯科夫(Dmitry Peskov)星期四对记者表示，乌克兰从未停止过对能源设施的袭击。
-
-佩斯科夫说：“乌克兰基辅政权执意针对这些设施，这与美国及其谈判代表的和平努力发生了严重冲突，而美方实际上正大力推动开启和平进程。”
-
-泽连斯基发表上述言论之际，他正在西欧寻求盟友的更多援助。他此行已于星期三获得英国的支持承诺，他还将在布鲁塞尔与欧盟领导人举行会谈。
-
-“我们在欧洲的所有人都希望这场战争结束，” 泽连斯基在社交媒体平台X上写道。“要实现这一点，需要发出强有力的信号，即对俄罗斯施加更大的真正的压力，并向乌克兰提供更多的防务支持。现在，共同行动以保护生命尤为重要。”
-
-打印
-
-This item is part of
-
-* #### 海格塞斯再为1.5万亿美元国防预算辩护，称是重建美军的“跨时代投资” * #### 俄罗斯袭击乌克兰发电厂，泽连斯基称袭击违反能源停火 * #### 特朗普总统宣布：俄乌达成立即生效的“能源停火”协议 * #### 分析人士：细节是俄乌能源停火协议的关键
-
-关闭
-
-* 关注我们
-
-* * * * * * * * * *
-
-* 网上服务
-
-* 卫星信息
-
-* 其他信息
-
-中国时间
-
-XS
-
-SM
-
-MD
-
-LG
-
-<div align="center"><img src="https://i3.wp.com/t.co/i/adsct?w=800&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=800&ssl=1&quality=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
-
-Original text
-
-Rate this translation
-
-Your feedback will be used to help improve Google Translate
-
-<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=800&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
-
-
----
-### 美日第二次自由开放的印太对话，强调安全合作
-
-*2026-10-12 19:54*
-
-下一页
-
-关闭 上一页 下一页
-
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/img/player-spinner.png?w=800&ssl=1&quality=75" alt="Image 2: 请稍等"></div><p align="center"><em>Image 2: 请稍等</em></p>
-
-<div align="center"><img src="https://www.voachinese.com/a/second-u-s--japan-free-and-open-indo-pacific-dialogue-on-security-cooperation-20261012/8210469.html" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
-
-此图片内容敏感，有些人可能会觉得反感或不安。 点击显示
-
-Print Options:
-
-* - [x] 图片 * - [x] Multimedia
-
-* - [x] Embedded Content * - [x] 评论
-
-取消 打印
-
-Link has been copied to clipboard
-
-关注我们
-
-检索
-
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-compact.svg?cb=325" alt="Image 4: site logo"></div><p align="center"><em>Image 4: site logo</em></p>
-
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo.svg?cb=325" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
-
-直播
-
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=800&ssl=1&quality=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=800&ssl=1&quality=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
-
-VOA快讯
-
-中国时间 12:00 2026年12月15日 星期二
-
-* 美国之音
-
-2026年10月13日 03:54
-
-美日第二次自由开放的印太对话，强调安全合作
-
-分享
-
-* 复制链接 * Facebook * Twitter * WhatsApp * WhatsApp * Telegram * Line * Line * Email
-
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/a539cb8d-2568-47db-7950-08df13bedfec_cx0_cy9_cw0_w250_r1_s.jpg?w=800&ssl=1&quality=75" alt="Image 8: 美国国务院负责政治事务副国务卿艾莉森·胡克(Allison Hooker)和日本外务省外务审议官鲶博行(Namazu Hiroyuki)在东京会面。(2026年10月12日)"></div><p align="center"><em>Image 8: 美国国务院负责政治事务副国务卿艾莉森·胡克(Allison Hooker)和日本外务省外务审议官鲶博行(Namazu Hiroyuki)在东京会面。(2026年10月12日)</em></p>
-
-美国国务院负责政治事务副国务卿艾莉森·胡克(Allison Hooker)和日本外务省外务审议官鲶博行(Namazu Hiroyuki)在东京会面。(2026年10月12日)
-
-美国国务院负责政治事务副国务卿艾莉森·胡克(Allison Hooker)星期一(10月12日)与日本外务省外务审议官鲶博行(Namazu Hiroyuki)在东京举行第二次美日“自由开放的印太(FOIP)对话”。
-
-国务院发布的 新闻稿 指出，会谈中双方承诺将美国优先事项与日本首相高市早苗所提的新版自由开放印太愿景，保持紧密一致，将这一个共同愿景转化为实际成果，并对东南亚和太平洋岛国的海上安全援助进行协调。两位外交高官还指出了美日防务工业合作的进展，并重申了对朝鲜完全无核化及立即解决朝鲜绑架问题的承诺。
-
-“自由开放的印太”起源
-
-“自由开放的印太”(FOIP)愿景始于2007年。时任日本首相安倍晋三在日本发表演说，将印度洋和太平洋视为一个整体，提出“扩大的亚洲”概念。2016年安倍晋三在肯尼亚举行的第六届东京非洲发展国际会议上，首次正式提出“自由开放的印度太平洋”战略愿景。
-
-国务院表示，星期一的美日对话纪念了这个愿景提出10周年。美日高层讨论了如何在一些优先国家将外交援助和战略基础设施对齐，包括菲律宾的吕宋经济走廊以及日美湄公河能源伙伴关系(JUMPP)。
-
-今年9月，日本首相高市早苗在联合国大会一般性辩论中，提出了新版的“自由开放的印太”框架，把能源、重要矿产、供应链、经济等议题纳入其中，并提出各国需增强自主性和韧性。
-
-高市早苗在出席联合国大会期间，也与唐纳德·特朗普(Donald Trump)总统举行会谈。她感谢特朗普对美日同盟展现出的“极其坚定的承诺”，并表示在“日益严峻的安全环境”下，包括亚洲地区的安全局势，美日高层会晤是一个向世界展示“我们同盟关系非常稳固”的契机。
-
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/e08f405b-4cfb-44e4-a5f3-4662064f5623_cx7_cy3_cw92_w100_r1.jpg?w=800&ssl=1&quality=75" alt="Image 10: 美国总统唐纳德·特朗普在纽约举行的第81届联合国大会期间与日本首相高市早苗举行了会晤。(2026年9月22日)"></div><p align="center"><em>Image 10: 美国总统唐纳德·特朗普在纽约举行的第81届联合国大会期间与日本首相高市早苗举行了会晤。(2026年9月22日)</em></p>
-
-请同时参阅： 特朗普与高市早苗举行双边会谈，彰显美日同盟的牢固关系
-
-对话触及区域和经济安全
-
-国务院表示，星期一在东京举行的第二次对话中，双方同意更紧密地协调安全援助，特别是在东南亚和太平洋岛国的海上安全和海洋领域认知方面。双方回顾了经济安全的进展，“包括关键矿产供应链、深海矿产开发、数字连接以及能源安全”。在区域安全方面，双方讨论了与地区盟友和伙伴更紧密合作，并“对日本与北约日益增长的合作表示欢迎”。
-
-打印
-
-This item is part of
-
-* #### 特习峰会上特朗普据报敦促习近平改善日中关系，但习反应冷淡 * #### 朝鲜宣布试射一枚中程导弹，加剧朝鲜半岛紧张局势 * #### 日中两国就《联合国宪章》的“敌国条款”再度交锋 * #### 特习峰会前，卢比奥会晤日韩外长表达对台支持
-
-关闭
-
-* 关注我们
-
-* * * * * * * * * *
-
-* 网上服务
-
-* 卫星信息
-
-* 其他信息
-
-中国时间
-
-XS
-
-SM
-
-MD
-
-LG

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast/sbs-cantonese</id>
   <title><![CDATA[SBS Cantonese（澳洲特別廣播服務粵語頻道）]]></title>
-  <updated>2026-12-15T14:15:00+11:00</updated>
+  <updated>2026-12-15T16:30:00+11:00</updated>
   <author>
     <name>SBS Cantonese（澳洲特別廣播服務粵語頻道）</name>
   </author>
@@ -11,13 +11,23 @@
   <icon>https://external-content.duckduckgo.com/ip3/www.sbs.com.au.ico</icon>
   <subtitle>SBS Cantonese（澳洲特別廣播服務粵語頻道） 自動轉載 ─ 授權：版權屬澳洲特別廣播服務公司（SBS）及公眾</subtitle>
   <entry>
+    <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/abbie-ng-home-bakery-in-darwin/ta209a8b3</id>
+    <title><![CDATA[聖誕烘焙背後故事 達爾文港媽尋找生活新方向]]></title>
+    <updated>2026-12-15T16:30:00+11:00</updated>
+    <content type="html"><![CDATA[<p>四年多前與家人移居至達爾文，港媽於今年成功領取牌照創自家烘焙，將日式戚風蛋糕帶到不同家庭。<br /><br />#sbsaudiopodcast #cantonese #sbscantonese
+</p>]]></content>
+    <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/abbie-ng-home-bakery-in-darwin/ta209a8b3"/>
+    <summary><![CDATA[四年多前與家人移居至達爾文，港媽於今年成功領取牌照創自家烘焙，將日式戚風蛋糕帶到不同家庭。<br /><br />#sbsaudiopodcast #cantonese #sbscantonese]]></summary>
+    <published>2026-12-15T16:30:00+11:00</published>
+  </entry>
+  <entry>
     <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/australia-capital-cities-50c-heat-climate-warning/ntop39jtq</id>
     <title><![CDATA[全澳氣溫持續飆升 專家警告首府城市遲早現50度高溫]]></title>
     <updated>2026-12-15T14:15:00+11:00</updated>
-    <content type="html"><![CDATA[<p>最新大型氣候報告警告，澳洲未來二三十年，部份首府城市可能出現攝氏 50 度的極端高溫天氣。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese
+    <content type="html"><![CDATA[<p>最新大型氣候報告警告，澳洲未來二、三十年，部份首府城市可能出現攝氏 50 度的極端高溫天氣。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese
 </p>]]></content>
     <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/australia-capital-cities-50c-heat-climate-warning/ntop39jtq"/>
-    <summary><![CDATA[最新大型氣候報告警告，澳洲未來二三十年，部份首府城市可能出現攝氏 50 度的極端高溫天氣。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
+    <summary><![CDATA[最新大型氣候報告警告，澳洲未來二、三十年，部份首府城市可能出現攝氏 50 度的極端高溫天氣。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
     <published>2026-12-15T14:15:00+11:00</published>
   </entry>
   <entry>
@@ -999,15 +1009,5 @@
     <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-news-03122026/xamjxztun"/>
     <summary><![CDATA[2026 年 12 月 3 日 SBS 廣東話節目詳盡早晨新聞報道。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
     <published>2026-12-03T11:04:00+11:00</published>
-  </entry>
-  <entry>
-    <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/nationwide-heatwave-temperatures-set-to-top-40-c-as-paramedics-urge-australians-to-stay-indoors/hghtdujp1</id>
-    <title><![CDATA[【全國熱浪】部份地區氣溫破40度 醫護籲民眾留家避暑]]></title>
-    <updated>2026-12-03T10:07:00+11:00</updated>
-    <content type="html"><![CDATA[<p>澳洲剛踏入夏季，全國多地隨即出現今季首輪熱浪，預計州及領地均有地區最高氣溫突破攝氏 40 度，影響數以百萬計民眾，當局亦對多處發出極端山火警告。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese
-</p>]]></content>
-    <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/nationwide-heatwave-temperatures-set-to-top-40-c-as-paramedics-urge-australians-to-stay-indoors/hghtdujp1"/>
-    <summary><![CDATA[澳洲剛踏入夏季，全國多地隨即出現今季首輪熱浪，預計州及領地均有地區最高氣溫突破攝氏 40 度，影響數以百萬計民眾，當局亦對多處發出極端山火警告。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
-    <published>2026-12-03T10:07:00+11:00</published>
   </entry>
 </feed>

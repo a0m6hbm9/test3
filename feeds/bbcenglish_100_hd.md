@@ -6,11 +6,11 @@ Tuesday is the final day of talks in Miami before the G20 presidency is handed t
 
 
 ---
-### Diplomacy and Trump branding collide at G20 summit
+### Burnham and Johnson in row over UK's position on Ukraine
 
-*2026-12-14 21:38*
+*2026-12-15 05:50*
 
-The annual G20 Summit is taking place at the US president’s South Florida golf resort, Trump National Doral Miami.
+A two-word phrase is at the heart of the back and forth between the UK's current and former prime minister, writes BBC political editor Chris Mason.
 
 
 ---
@@ -62,27 +62,11 @@ Air Chief Marshall Sir Richard Knighton said there would be "gaps" as old equipm
 
 
 ---
-### Two men guilty of killing teenage girl in row over boy
-
-*2026-12-14 17:36*
-
-Blake Dowling and Archie Rycroft had been on trial at Leeds Crown Court over Chloe's death.
-
-
----
 ### Equality body says it will not take action against Greens over 'Zionism is racism' motion
 
 *2026-12-15 00:47*
 
 The Equality and Human Rights Commission say the party has taken steps to prevent discrimination.
-
-
----
-### Investment firm AJ Bell latest to be hit by suspected cyber-attack
-
-*2026-12-14 17:52*
-
-The firm says it has "identified a security incident" and is contacting affected customers.
 
 
 ---
@@ -94,11 +78,35 @@ A tiny Oklahoma town is grappling with the fallout after an elderly woman was pe
 
 
 ---
+### Two men guilty of killing teenage girl in row over boy
+
+*2026-12-14 17:36*
+
+Blake Dowling and Archie Rycroft had been on trial at Leeds Crown Court over Chloe's death.
+
+
+---
+### Investment firm AJ Bell latest to be hit by suspected cyber-attack
+
+*2026-12-14 17:52*
+
+The firm says it has "identified a security incident" and is contacting affected customers.
+
+
+---
 ### 'Getting Cher is better than Elvis,' organisers say, as Glastonbury grows and stages move
 
 *2026-12-15 00:44*
 
 Organiser Emily Eavis teases line-up additions and improvements to the site after a fallow year.
+
+
+---
+### Diplomacy and Trump branding collide at G20 summit
+
+*2026-12-14 21:38*
+
+The annual G20 Summit is taking place at the US president’s South Florida golf resort, Trump National Doral Miami.
 
 
 ---
@@ -118,6 +126,14 @@ With Nvidia's CEO caught in a scandal, can rival chip makers take a bite from it
 
 
 ---
+### The Papers: 'Burnham challenges Putin' and 'New war plan'
+
+*2026-12-15 05:40*
+
+Confrontations at the G20 and UK "prepares new war plans" are Tuesday's top stories.
+
+
+---
 ### 'I felt cursed': How vocal struggles shaped SOAK's most personal record
 
 *2026-12-15 01:04*
@@ -126,27 +142,11 @@ Following their third album in 2022, serious vocal problems left SOAK feeling "c
 
 
 ---
-### The Papers: 'Burnham challenges Putin' and 'New war plan'
-
-*2026-12-14 23:23*
-
-Confrontations at the G20 and UK "prepares new war plans" are Tuesday's top stories.
-
-
----
 ### A schoolboy killed a girl, then was declared insane. Her mum is suing for answers
 
 *2026-12-14 23:08*
 
 Aapple Wong is now suing the boy, his parents, school officials and the Malaysian government.
-
-
----
-### What a £100m rocket part gathering dust in Stevenage reveals about Europe's space dilemma
-
-*2026-12-14 01:09*
-
-Some Europeans dream of not relying on the US to reach the stars - but that comes with a price tag.
 
 
 ---

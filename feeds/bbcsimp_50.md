@@ -128,8 +128,6 @@
 
 他質疑烏克蘭政府及其國家機構的合法性，同時堅稱俄羅斯「願意致力解決烏克蘭衝突」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F094a%2Flive%2F582919a0-f4e6-11f1-b049-71404b6b1b11.jpg.webp&q=75" alt="4顆軟糖在一隻手上。"></div><p align="center"><em>4顆軟糖在一隻手上。</em></p>
-
 <div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0679/live/5e82c740-f7e0-11f1-82c2-513f66e982ef.jpg.webp?w=800&ssl=1&quality=75" alt="這張影像顯示各國領導人並肩排列成四排，唐納·特朗普（Donald Trump）位於最前排中央。眾人皆身著西裝，站在紅地毯上。他們身後是一棟帶有華麗柱飾的白色石造建築，建築陽台上可見儀隊衛兵。"></div><p align="center"><em>這張影像顯示各國領導人並肩排列成四排，唐納·特朗普（Donald Trump）位於最前排中央。眾人皆身著西裝，站在紅地毯上。他們身後是一棟帶有華麗柱飾的白色石造建築，建築陽台上可見儀隊衛兵。</em></p>
 
 圖像加註文字， G20 領袖拍攝「全家福」合照
@@ -225,8 +223,6 @@
 事件引發公眾強烈反響，檢方已就裁決提出上訴。她希望這能「為我女兒討回公道」。
 
 然而，黃麗萍決定更進一步。她已對18名被告提出民事訴訟，包括涉案男生、他的父母，以及馬來西亞政府。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F094a%2Flive%2F582919a0-f4e6-11f1-b049-71404b6b1b11.jpg.webp&q=75" alt="4顆軟糖在一隻手上。"></div><p align="center"><em>4顆軟糖在一隻手上。</em></p>
 
 黃麗萍想要答案：誰應該為芯嫙的死負責？事情何以發展至如此地步？
 
@@ -427,8 +423,6 @@
 香港大學哲學系助理教授黃裕舜（Brian Wong）向BBC中文表示，不應過度解讀特朗普沒有親自到機場迎接習近平的安排。
 
 他指出，特朗普今年早些時候已曾親自接機，而此次G20屬於多邊峰會，並非正式的雙邊國事訪問，因此適用一般外交禮賓慣例。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F094a%2Flive%2F582919a0-f4e6-11f1-b049-71404b6b1b11.jpg.webp&q=75" alt="4顆軟糖在一隻手上。"></div><p align="center"><em>4顆軟糖在一隻手上。</em></p>
 
 <div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c7e9/live/2329d3f0-f7ae-11f1-b26d-ad117c60d271.png.webp?w=800&ssl=1&quality=75" alt="Aapple Wong and Shing Xuen smile while on a boat cruise on a river"></div><p align="center"><em>Aapple Wong and Shing Xuen smile while on a boat cruise on a river</em></p>
 
@@ -642,8 +636,6 @@
 
 正在美國出席二十國集團（G20）領導人峰會的中國國家主席習近平作出指示，要求「全力開展搜救」，「最大限度減少人員傷亡」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F094a%2Flive%2F582919a0-f4e6-11f1-b049-71404b6b1b11.jpg.webp&q=75" alt="4顆軟糖在一隻手上。"></div><p align="center"><em>4顆軟糖在一隻手上。</em></p>
-
 救災隊伍正運送活動板房、帳篷、取暖爐及衣物，協助倖存者抵禦嚴寒氣溫。
 
 白銀市素有「銅城」之稱，是一座在1950年代因大規模銅及金屬開採業而興起的新興城市。如今該市人口約150萬，其中約40萬人居住在受災的會寧縣。
@@ -679,8 +671,6 @@
 菲臘·楊在案件開審前認罪，意味他從未在法庭上被要求交代自己的罪行。
 
 另外四名曾性侵喬安妮的男子則接受審訊，並於今年11月全部被裁定罪成。其中兩人被裁定強姦罪成；第五名男子則早前已承認強姦、以插入方式侵犯他人及性侵犯等控罪。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F094a%2Flive%2F582919a0-f4e6-11f1-b049-71404b6b1b11.jpg.webp&q=75" alt="4顆軟糖在一隻手上。"></div><p align="center"><em>4顆軟糖在一隻手上。</em></p>
 
 <div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/6d1c/live/9114d480-f57b-11f1-a11e-7d1d67700488.jpg.webp?w=800&ssl=1&quality=75" alt="《新聞之夜》節目訪談截圖：喬安妮身穿紅色上衣、黑色長褲，腳踩紅色高跟鞋；她對面坐著維多利亞·德比希爾，後者身穿黑白格紋洋裝，腳踩黑色高跟鞋。"></div><p align="center"><em>《新聞之夜》節目訪談截圖：喬安妮身穿紅色上衣、黑色長褲，腳踩紅色高跟鞋；她對面坐著維多利亞·德比希爾，後者身穿黑白格紋洋裝，腳踩黑色高跟鞋。</em></p>
 
@@ -885,8 +875,6 @@
 圖像加註文字， 特朗普在1985年買下了位於棕櫚灘的海湖莊園。
 
 美國總統與佛羅里達州的關係可追溯至四十多年前。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F094a%2Flive%2F582919a0-f4e6-11f1-b049-71404b6b1b11.jpg.webp&q=75" alt="4顆軟糖在一隻手上。"></div><p align="center"><em>4顆軟糖在一隻手上。</em></p>
 
 1985年，特朗普買下位於棕櫚灘島的豪華豪宅馬阿拉歌，距離多拉爾約一小時車程。「佛羅里達對特朗普一直很重要。但最初，他的焦點在馬阿拉歌，自第一任期以來，他就把它當作『冬季白宮』。」《邁阿密先驅報》記者克萊爾·赫德爾斯（Claire Heddles）今年3月告訴BBC西語部。
 
@@ -1128,8 +1116,6 @@
 
 當被問及如果有機會與普京對話他會說甚麼時，貝安德表示，他會要求烏克蘭立即停火，並明確提及在衝突中喪生的俄羅斯人數。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F094a%2Flive%2F582919a0-f4e6-11f1-b049-71404b6b1b11.jpg.webp&q=75" alt="4顆軟糖在一隻手上。"></div><p align="center"><em>4顆軟糖在一隻手上。</em></p>
-
 他補充道：「我想指出，俄羅斯傷亡人數高達數十萬，這或許是讓世界和俄羅斯民眾了解這一事實的機會。」
 
 <div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/3a08/live/20717c10-f73d-11f1-8851-fd9b8f0869f1.jpg.webp?w=800&ssl=1&quality=75" alt="貝安德和妻子瑪麗－法蘭絲·范希爾抵達邁阿密國際機場。"></div><p align="center"><em>貝安德和妻子瑪麗－法蘭絲·范希爾抵達邁阿密國際機場。</em></p>
@@ -1186,8 +1172,6 @@
 
 被視為代表全球法輪功組織發言的團體「法輪大法信息中心」（FDIC）於週五就事件 發出新聞稿 ，表示據現場多名目擊者說法，聯邦探員「突襲」校園及數處私人住所蒐集文件，稱而這類目的可以透過傳票輕易達成。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F094a%2Flive%2F582919a0-f4e6-11f1-b049-71404b6b1b11.jpg.webp&q=75" alt="4顆軟糖在一隻手上。"></div><p align="center"><em>4顆軟糖在一隻手上。</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc7e9%2Flive%2F2329d3f0-f7ae-11f1-b26d-ad117c60d271.png.webp&q=75" alt="Aapple Wong and Shing Xuen smile while on a boat cruise on a river"></div><p align="center"><em>Aapple Wong and Shing Xuen smile while on a boat cruise on a river</em></p>
 
 新聞稿稱，搜查行動令很多在校園內的學生「感到害怕」。
@@ -1243,8 +1227,6 @@
 她告訴當地媒體，他的親友們很慶幸能聚在一起共同哀悼，並親自向他致敬。
 
 梁傑財的家人表示，他們希望他的死亡能促進不同社群團結，而不是造成分裂。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F094a%2Flive%2F582919a0-f4e6-11f1-b049-71404b6b1b11.jpg.webp&q=75" alt="4顆軟糖在一隻手上。"></div><p align="center"><em>4顆軟糖在一隻手上。</em></p>
 
 吳律師向BBC表示：「他們想傳達團結一致的訊息。」
 

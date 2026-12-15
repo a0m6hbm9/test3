@@ -1,3 +1,85 @@
+### 週末大陸冷氣團將報到 氣象署估中部以北下探12℃
+
+*2026-12-15 12:35｜更新：2026-12-15 13:00｜彭耀祖*
+
+本週冷空氣一波接一波，尤其要特別留意，真正明顯降溫在週日到下週一，專家認為，有機會達到今（2026）年首波大陸冷氣團等級。氣象署預估，中部以北及宜蘭低溫下探12℃至14℃，17日及20日，3500公尺以上高山有降雪機會。
+
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304934/conversions/9qPZPocdWpl55eC8u8kKwHcY6PMNI6krUsi5vUim-cover_lg.webp?w=800&ssl=1&quality=75"></div>
+
+週二一早出門，冷風吹來加上綿綿細雨，讓不少民眾明顯感受到氣溫下降，受到東北季風影響，桃園以北及東半部有局部短暫雨，其他地區則是多雲到晴，不過本週冷空氣一波接一波，週四東北季風再度增強，基隆北海岸、宜蘭要留意局部較大雨勢，真正有感降溫，則要等20日更強冷空氣南下。
+
+氣象署預報員葉致均表示，「預計在這個禮拜天晚上到禮拜一清晨這段期間，會是這波冷空氣最強的時間點，預計在中部以北跟宜蘭地區的低溫上來講，大概落在12℃到14℃左右，在南部跟花東地區的話，則是在16℃到18℃。」
+
+冷空氣接力報到，專家提醒，19日晚間鋒面先行通過，水氣增加，全台都有降雨機會，其中，中部以北、東北部雨勢較明顯，接著20日鋒面遠離，北方冷空氣隨即南下，強度有機會達到今年首波大陸冷氣團等級。
+
+氣象專家林得恩指出，「屬於入冬以來最強的一次冷空氣影響，目前看起來至少會影響到12月22日左右。那這段期間降溫的狀況會是非常的顯著，就算中南部體感也是非常的明顯。」
+
+林得恩表示，20日到21日水氣減少、將轉為乾冷型態，氣象署也指出，21日水氣減少後，除了北東仍有局部短暫雨，其他地區轉為多雲到晴，同時提醒，17日跟20日兩天，如果溫度與水氣配合，3500公尺以上高山有降雪機會，民眾上山或外出都要注意保暖。
+
+
+---
+### 林宸佑涉共諜案50萬交保遭撤銷 橋頭地院今重開羈押庭
+
+*2026-12-15 12:35｜更新：2026-12-15 13:10｜蔡明孝*
+
+涉入共諜案的前電視台主播「馬德」林宸佑，遭檢方具體求刑12年。橋頭地院3日認定，林宸佑已羈押長達11個月，相關事證已掌握充足，裁定50萬元交保，檢方不服抗告。昨（14）日高雄高分院撤銷交保裁定，今（15）日上午橋頭地院重開羈押庭，結果尚未確定。
+
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304935/conversions/s5SaM8toKuPUl1XcCO9FwlIgvisXNq3JX9viPpqZ-cover_lg.webp?w=800&ssl=1&quality=75"></div>
+
+悄悄在召開羈押庭前1個半小時抵達高雄橋頭地院，前電視台主播「馬德」林宸佑遭民眾目擊與律師討論案情。12月3日他以50萬元交保後，檢方抗告成功，15日上午再次召開羈押庭。
+
+非本案律師洪紹倫表示，「高等法院撤銷地方法院交保的裁定，地方法院可以維持交保的裁定，但增加配戴電子腳鐐的措施，或是提高交保金，甚至命被告定期至派出所報到，或者可以改為裁定羈押。而裁定後，檢察官與被告均有針對裁定抗告之機會。」
+
+交保不到2週，林宸佑恐怕再度面臨羈押。今（2026）年初，他涉嫌收受中國資金，吸收台灣官兵洩露軍事機密，5月遭檢方具體求刑12年。一審法官裁定50萬元交保，限制住居、出境出海，以及接觸案件相關證人及騷擾司法人員，也不得向辯護人以外之人揭露案情或對外評論。
+
+橋頭地院發言人毛妍懿庭長11日表示，「林宸佑涉嫌《反滲透法》等案件，從偵查中起已羈押近11個月，本院審酌現有證據及整體案情，於本月3日裁定林宸佑具保50萬元。」
+
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304629/56AFKtfYwEDTLe43lR4KQgvR7XZfqECBA1MnGkal.jpg?w=800&ssl=1&quality=75" alt="「馬德」涉國安法獲50萬交保 檢方：仍有羈押必要已提抗告 ｜ 公視新聞 PNN"></div><p align="center"><em>「馬德」涉國安法獲50萬交保 檢方：仍有羈押必要已提抗告 ｜ 公視新聞 PNN</em></p>
+
+<div align="center"><img src="https://i3.wp.com/news.pts.org.tw/favicon-96.png?w=800&ssl=1&quality=75"></div>
+
+政府也多次示警，宗教活動在中國長期被視為統戰工具，2019年起，至少14件國人因宗教信仰，在對岸受拘禁、限制人身自由的陳情案件，尤其以一貫道最多，15日上午參加宗教表揚大會的總統賴清德，除了再度提醒國人留意，也強調保護民主自由、宗教自由的決心。
+
+總統賴清德說：「因為有民主自由，才有宗教自由，上禮拜，國際人權組織世界公民參與聯盟公布調查報告指出，台灣的公民自由高居亞洲之冠。」
+
+避免成為統戰目標，內政部也提醒，宗教團體前往中國，應審慎評估必要性並完成登錄，遭遇突發狀況才能讓政府即時協助與聯繫。
+
+
+---
+### 熟悉的機車，不熟悉的規則：外籍移居者在台灣的交通風險
+
+*2026-12-15 12:25｜更新：2026-12-15 12:27｜范國達(越南籍外籍研究生)*
+
+台灣街頭機車穿梭的景象，對許多來自越南的移居者而言並不陌生。然而，相似的機車文化，並不代表相同的交通規則。當熟悉的騎乘經驗遇上陌生的交通制度，語言隔閡、法規認知不足與駕駛習慣差異，都可能成為事故發生的潛在風險。
+
+本報導從一起越南籍學生無照騎車發生碰撞、事後面臨超過兩萬元新台幣賠償的案例出發，走進交通事故調解現場，透過翻譯人員、當事學生及在台越南移居者的經驗，呈現外籍人士在台灣道路上遭遇的實際困境。從機車兩段式左轉、專用待轉區、車道配置，到交通號誌與高速公路規定，許多看似平常的交通規則，對初來乍到的移居者而言，卻可能是陌生而容易誤判的考驗。
+
+根據統計，2026年上半年前七個月，越南籍人士在外國籍人士交通事故統計中居首，累計644件事故，並造成7人死亡、896人受傷。另一方面，酒駕及毒駕問題也為道路安全帶來更大的威脅。報導進一步探討，取得合法駕照固然是安全上路的基本條件，但真正的交通安全，還需要對當地法規的理解、正確的駕駛觀念，以及對自己與他人生命的尊重。
+
+當交通事故發生，語言障礙也可能讓外籍人士在事故處理、責任釐清與法律程序中面臨更多困難。如何讓移居者不只是取得駕照，更能真正理解台灣的交通文化與法律，並在發生事故時獲得必要的資訊與協助，是台灣邁向多元共融社會不可忽視的課題。
+
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304925/photo.jpg?w=800&ssl=1&quality=75" alt="報導人：越南外籍生范國達"></div><p align="center"><em>報導人：越南外籍生范國達</em></p>
+
+Những rủi ro phía sau tay lái của người nước ngoài
+
+Dòng xe máy cuồn cuộn đổ xuống phố như một con thác, tạo nên một bức tranh giao thông đặc trưng của Đài Loan mỗi buổi sáng sớm. Với khoảng 14,6 triệu xe máy, tương đương 63 xe trên mỗi 100 người dân, Đài Loan là một trong những nơi có mật độ xe máy cao hàng đầu thế giới. Sự tương đồng trong văn hóa sử dụng xe máy liệu có trở thành lợi thế cho người Việt Nam khi tham gia giao thông tại đây? Hay đằng sau cảm giác quen thuộc ấy vẫn còn những thách thức mà không phải ai cũng lường trước?
+
+Tại Ủy ban hòa giải, không khí trao đổi diễn ra liên tục, xen lẫn trong đó là những cuộc trò chuyện bằng tiếng Việt. Ẩn sau những buổi làm việc tưởng chừng chỉ là thủ tục giải quyết tranh chấp, lại có những câu chuyện liên quan đến các vụ va chạm giao thông của người nước ngoài đang sinh sống tại Đài Loan, trong đó có không ít trường hợp là người Việt Nam.
+
+Vừa mới sang Đài Loan chưa được bao lâu, em sinh viên Việt Nam này đã phải đối mặt với sự cố giao thông đầu tiên khi xảy ra va chạm xe máy trong lúc qua đường, dù chưa có bằng lái hợp lệ. Vụ việc khiến em phải tham gia hòa giải và đối diện với khoản bồi thường được đề cập hơn 20.000 Đài tệ. Đối với một sinh viên mới đến Đài Loan, đây không chỉ là áp lực tài chính mà còn là bài học về trách nhiệm và ý thức chấp hành luật giao thông trong một môi trường có những quy định và văn hóa giao thông khác biệt.
+
+Bên cạnh việc tuân thủ về giấy phép lái xe hợp lệ, việc làm quen với hệ thống giao thông tại Đài Loan cũng là một thách thức đối với nhiều người nước ngoài. Từ quy định xe máy phải rẽ trái hai giai đoạn tại một số giao lộ, cách phân chia làn đường dành riêng cho xe máy, đến việc nhận biết tín hiệu đèn xanh và đèn mũi tên, mỗi tình huống đều đòi hỏi người điều khiển phương tiện phải hiểu rõ và tuân thủ đúng quy định. So với thói quen tham gia giao thông tại Việt Nam, những khác biệt trong cách tổ chức giao thông và quy tắc lưu thông tại Đài Loan có thể khiến người mới sang gặp không ít bỡ ngỡ. Đặc biệt, khi chưa nắm vững biển báo, vạch kẻ đường và quyền ưu tiên tại các giao lộ, chỉ một quyết định xử lý thiếu chính xác cũng có thể dẫn đến nguy cơ va chạm.
+
+Không chỉ là những khó khăn trong quá trình thích nghi với luật lệ và văn hóa giao thông, số liệu thống kê cũng cho thấy thực trạng đáng quan tâm về tai nạn giao thông liên quan đến người Việt Nam tại Đài Loan. Trong 7 tháng đầu năm 2026, trong 10 quốc tịch được thống kê, người Việt Nam đứng đầu với 644 vụ tai nạn, cao gấp hơn 3 lần Indonesia, quốc gia đứng thứ hai với 184 vụ. Các vụ việc liên quan đến người Việt ghi nhận 7 trường hợp tử vong và 896 người bị thương. Đáng chú ý, nhìn lại giai đoạn từ năm 2022 đến 2025, số vụ tai nạn liên quan đến người Việt Nam tăng từ 4.281 vụ lên 6.259 vụ. Những con số này cho thấy quy mô các vụ việc được ghi nhận ngày càng lớn, đặt ra yêu cầu cần tìm hiểu sâu hơn về nguyên nhân, điều kiện tham gia giao thông và những rủi ro mà cộng đồng người Việt có thể gặp phải tại Đài Loan.
+
+Đối với người nước ngoài sinh sống tại Đài Loan, con đường để có được giấy phép lái xe không hoàn toàn giống nhau. Một số người lựa chọn làm thủ tục chuyển đổi giấy phép lái xe đã được cấp tại Việt Nam sang bằng lái Đài Loan. Trong khi đó, số khác lựa chọn việc thi bằng lái theo hệ thống của Đài Loan. Sự khác biệt không chỉ nằm ở thủ tục cấp bằng, mà còn ở quá trình tiếp cận luật giao thông địa phương cũng như là cơ hội để họ làm quen với các tình huống giao thông và yêu cầu sát hạch ngay từ đầu. Dù lựa chọn đổi bằng hay tham gia học và sát hạch trực tiếp tại Đài Loan, người điều khiển phương tiện đều cần hiểu rõ và tuân thủ các quy định giao thông tại đây. Tuy nhiên, có bằng lái và nắm được luật vẫn chưa đủ để bảo đảm an toàn. Thực tế, các trường hợp người Việt Nam điều khiển phương tiện sau khi sử dụng rượu bia, thậm chí trong tình trạng chịu ảnh hưởng của ma túy, cũng là vấn đề đáng quan tâm.
+
+Trong năm 2025, Đài Loan ghi nhận nhiều trường hợp người Việt Nam vi phạm liên quan đến các chất kích thích khi điều khiển phương tiện. Trên phạm vi toàn Đài Loan, riêng năm 2025 đã ghi nhận 6.965 vụ tai nạn có thương vong liên quan đến lái xe sau khi uống rượu bia, khiến 143 người tử vong và hơn 8.700 người bị thương. Không chỉ rượu bia, ma túy cũng có thể làm suy giảm khả năng phán đoán, phản xạ và kiểm soát hành vi. Gần đây nhất là vụ một lao động di trú người Việt ở Chương Hóa đã tự lái xe đâm vào dải phân cách đường trong trạng thái phê ma túy. Theo quy định tại Đài Loan, người điều khiển phương tiện sau khi sử dụng ma túy, nếu đáp ứng các điều kiện luật định, có thể bị truy cứu trách nhiệm hình sự, ngay cả khi chưa gây ra tai nạn. Những hành vi này không chỉ đặt người lái vào tình trạng nguy hiểm, mà còn có thể đe dọa trực tiếp đến tính mạng của những người vô can trên đường.
+
+Đối với người Việt Nam sinh sống tại Đài Loan, việc tham gia giao thông an toàn không chỉ đòi hỏi kỹ năng điều khiển phương tiện, mà còn cần sự hiểu biết về luật lệ, biển báo, tín hiệu giao thông và những khác biệt trong văn hóa lưu thông. Đặc biệt, rào cản ngôn ngữ đôi khi khiến việc tiếp cận thông tin, xử lý tình huống sau tai nạn và thực hiện các thủ tục pháp lý trở nên khó khăn hơn. Vì vậy, làm thế nào để người nước ngoài, đặc biệt là cộng đồng người Việt Nam, vừa nâng cao ý thức chấp hành pháp luật, vừa được tiếp cận đầy đủ thông tin và hỗ trợ cần thiết để bảo vệ quyền lợi hợp pháp của mình tại Đài Loan, vẫn là một vấn đề cần được quan tâm.
+
+
+---
 ### 北韓官員表態擴張核武軍備 點名日本領土為重要目標
 
 *2026-12-15 12:07｜更新：2026-12-15 12:07｜吳思嬋*
@@ -987,69 +1069,3 @@ Anthropic分析認為，支持加速發展的受訪者，多會提及個人或�
 而在「希望AI不要改變的事情」問題中，「工作與職位」、「友誼與社交生活」各占比12%最高、「藝術」10%緊追在後。若以不同地區來看，非洲、拉丁美洲、大洋洲以及亞洲多數地區的受訪者，較多希望不要改變工作與職位；北美與西歐民眾最常提到友誼與社交生活；東亞與東歐民眾則認為是藝術。
 
 至於台灣的受訪者中，不希望被改變的事情以「友誼與社交生活」與「藝術」各占比13%最高，「工作與職位」則占比11%。
-
-
----
-### 彰化抽驗手搖飲糖度近9成標示不符 「半糖」驗出最高9分糖含量
-
-*2026-12-14 15:37｜更新：2026-12-14 15:39｜吳仲安*
-
-彰化縣衛生局今（14）日公布手搖飲含糖量抽驗結果，第一波抽驗32家業者中，有29家業者、38件飲品實際含糖量與標示不符，其中34件標示「半糖」飲品，有30件實際含糖量為全糖的60%至95%，比例高達88.2％，已涉及廣告不實，將依《食安法》裁處4萬元至400萬元罰鍰。
-
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304839/conversions/sInWWCl1uLcgtTIOPQn49gO10mWcjC0LOkKFXImM-cover_lg.webp?w=800&ssl=1&quality=75" alt="（圖／彰化縣衛生局）"></div><p align="center"><em>（圖／彰化縣衛生局）</em></p>
-
-彰化縣衛生局今日公布手搖飲料含糖量抽驗結果，此次第一波共抽驗32家業者，其中包含30個連鎖體系與2家非連鎖業者。檢驗結果共有29家業者、38件飲料實際含糖量與廣告宣稱不符，涉及廣告不實，已違反《食品安全衛生管理法》第28條規定，將依法處4萬元以上，400萬元以下罰鍰。
-
-彰化縣衛生局指出，本次抽驗的飲品中，有34件為標示「半糖」飲料，但其中有30件檢出的實際含糖量，為全糖（正常糖）飲料的60%至95%，相當於市面慣用甜度表示方式的6分糖至9分糖，標示不符比例高達88.2％。
-
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304840/conversions/01M9SQVKQNFJQFB09Y88E96M26-webp.webp?w=800&ssl=1&quality=75" alt="（圖／彰化縣衛生局）"></div>
-
-此次抽驗對象還包含3件宣稱「3分糖」飲料，檢出含糖量範圍為全糖的44%至83%；4件宣稱「1分糖」飲料，檢出含糖量範圍為全糖的33%至75%，7件標示全數與實際含糖量不符；另外還有29件宣稱「無糖」之飲料，其中1件檢出含糖量為全糖29%，檢出之糖量係來自乳酸菌飲料原料。
-
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304841/conversions/01M9SQVKYMQERGFX55GEQQ7XVG-webp.webp?w=800&ssl=1&quality=75" alt="（圖／彰化縣衛生局）"></div>
-
-彰化縣衛生局呼籲，飲料業者應全面檢視各飲品之調製配方，將原料本身或烹煮過程加入的糖份，以及現場調製添加之蔗糖液、高果糖糖漿等含量一併納入計算，並如實進行標示及廣告，以提供消費者正確的含糖量資訊，避免民眾因相信所購買的是減糖飲品，而降低對糖分攝取警覺。
-
-
----
-### 決勝盤攻5分大局擊敗宿敵古巴 台灣奪五人制棒球世界冠軍
-
-*2026-12-14 14:47｜更新：2026-12-14 14:48｜吳思嬋*
-
-第三屆五人制棒球世界盃冠軍戰今（14）日於波多黎各登場，由台灣迎戰世界排名第一的衛冕軍古巴，但台灣靠著成功策略應用，以及把握對手防守不穩機會，終場以盤數2比1逆轉獲勝，拿下隊史上首座五人制棒球世界盃冠軍。
-
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304832/conversions/jazQCa71frKlW1BA4TWCXX6Rr3MJ4W37IFdGoFiG-cover_lg.webp?w=800&ssl=1&quality=75" alt="台灣首度拿下五人制棒球世界盃冠軍。（圖／WBSC提供）"></div><p align="center"><em>台灣首度拿下五人制棒球世界盃冠軍。（圖／WBSC提供）</em></p>
-
-在波多黎各開打的第三屆五人制棒球世界盃（WBSC Baseball5 World Cup 2026），冠軍戰台灣時間14日上午登場，由台灣代表隊碰上前兩屆均奪冠、世界排名高居第1的強敵古巴。
-
-五人制棒球採3盤2勝制，首盤台灣在策略應用下，刻意以3女2男陣容迎戰古巴3男2女隊形，最終以1比7吞敗。不過第2盤雙方變換隊形後，台灣隨即調整戰術以8比1扳回一城。
-
-關鍵的決勝盤，台灣首局把握古巴守備不穩機會，一口氣攻下5分大局奠定勝基，最後以11比6上演逆轉勝，成功拿下隊史首座世界冠軍，同時也報了11月青年奧運金牌戰落敗的一箭之仇。
-
-🏆 Chinese Taipei are the new Baseball5 world champions! 🥇 A spectacular comeback against two-time defending champions Cuba to claim their first-ever WBSC Baseball5 World Cup title! #B5WorldCup #PlayEverywhere https://t.co/ahZguacjMa
-
-中華民國棒球協會理事長周玲妏表示，五人制棒球雖是新興運動，但台灣代表隊近年在亞洲及世界賽事屢創佳績，此次更拿下世界盃冠軍，棒協未來將持續投入選手培訓及基層推廣，延續台灣在五人制棒球的優勢。
-
-五人制棒球源自古巴街頭流行的「四角遊戲」（Four Corners），世界棒壘球總會（WBSC）於2017年 啟動推廣計畫 ，主打「只需要一顆球就能開打」，以降低參與門檻，賽事採5對5形式進行，選手只能用手擊球和接球。
-
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304833/conversions/01M9SMXT8JM4DBX0QFTQSY02PZ-webp.webp?w=800&ssl=1&quality=75" alt="五人制棒球比賽規定，每盤派出5名球員上場，選手只能用手擊球和接球。（圖／WBSC提供）"></div><p align="center"><em>五人制棒球比賽規定，每盤派出5名球員上場，選手只能用手擊球和接球。（圖／WBSC提供）</em></p>
-
-
----
-### 海巡查獲中國走私禽流感疫苗 估可供12.5萬隻家禽施打
-
-*2026-12-14 12:41｜更新：2026-12-14 12:41｜吳思嬋*
-
-海巡署今（14）日公布偵破國內業者企圖走私中國禽流感疫苗入境案，共查獲160瓶、4萬毫升的未經許可輸入非法疫苗，估計可供12萬5千隻家禽施打。全案經移送後，已由桃園地檢署於11月時偵結，並依違反《動物用藥品管理法》起訴。
-
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304799/conversions/Ch47Np5GB1xKAUbkroIcqqknXudRIhQzopOpAwK8-cover_lg.webp?w=800&ssl=1&quality=75" alt="檢方查獲自中國走私來台的禽流感疫苗，估計可供約12萬5千隻家禽施打。（圖／海巡署）"></div><p align="center"><em>檢方查獲自中國走私來台的禽流感疫苗，估計可供約12萬5千隻家禽施打。（圖／海巡署）</em></p>
-
-海巡署今日公布 偵破非法走私動物疫苗案，由薛姓主嫌為首的走私集團，藉國內禽流感疫情爆發之際，從中國訂購未經許可的禽流感疫苗企圖闖關，全案經移送桃園地檢署偵辦後，已於11月依違反《動物用藥品管理法》偵結起訴。
-
-海巡署指出，薛嫌等人為規避海關查驗及實名認證制度，不僅冒用他人個資拆分包裹、虛報進口，甚至捏造收件人姓名及電話，並透過國內大型物流平台轉送至約定地點，企圖藉此製造查緝斷點，混淆偵辦人員方向。
-
-由海巡署、關務署與農業部防檢局等單位組成的專案小組掌握相關情資後，於今（2026）年2月24日趁薛姓嫌犯簽收、搬運貨物時，當場查獲4箱瓶身以簡體字標示「重組禽流感病毒疫苗」的非法疫苗，合計共160瓶、4萬毫升，若流入國內養殖業，估計約可供12萬5000隻家禽施打。
-
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304800/conversions/01M9SDPYB7N276CBCBZC3GZCCQ-webp.webp?w=800&ssl=1&quality=75" alt="海巡署查獲瓶身以簡體字標示的走私禽流感疫苗。（圖／海巡署）"></div><p align="center"><em>海巡署查獲瓶身以簡體字標示的走私禽流感疫苗。（圖／海巡署）</em></p>
-
-海巡署表示，該批遭查扣的疫苗成分不明，也未經檢驗，若流入國內恐危害動物防疫體系及肉類食品安全；呼籲業者及民眾切勿私自進口或使用來路不明的動物用藥，以免造成防疫破口。

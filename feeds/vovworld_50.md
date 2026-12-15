@@ -1,6 +1,248 @@
+### 甘肃地震：搜救行动结束
+
+*2026-12-14*
+
+Chinese
+
+English
+
+Vietnamese
+
+Chinese
+
+French
+
+German
+
+Indonesian
+
+Japanese
+
+Khmer
+
+Korean
+
+Lao
+
+Russian
+
+Spanish
+
+Thai
+
+关注 VOVworld
+
+(084) 24 38266809 24 38266809)
+
+(084) 38266707 38266707)
+
+[vovworld@vov.vn - vovtq@sina.com](mailto:vovworld@vov.vn - vovtq@sina.com)
+
+* * English * Vietnamese * Chinese * French * German * Indonesian * Japanese * Khmer * Korean * Lao * Russian * Spanish * Thai
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/2026-03/Frame%20499%20%282%29.png" alt="Image 55"></div><p align="center"><em>Image 55</em></p>
+
+Chinese Chinese)
+
+1. 新闻
+
+Facebook
+
+[VOVWORLD] - 中国已结束甘肃省5.8级地震后的搜救行动，目前正集中精力在恶劣天气条件下保障受灾居民的安全和保暖。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-12/15.12_fms_11.jpg" alt="Image 71: 2026年12月14日，中国西北部甘肃省会宁县发生地震后，医务人员检查村庄居民的状况"></div><p align="center"><em>Image 71: 2026年12月14日，中国西北部甘肃省会宁县发生地震后，医务人员检查村庄居民的状况</em></p>
+
+2026年12月14日，中国西北部甘肃省会宁县发生地震后，医务人员检查村庄居民的状况
+
+截至12月14日下午，地震造成的死亡人数已上升至62人。当天早些时候，中国国务院副总理刘国中率领国务院代表团前往甘肃省和宁夏回族自治区地震灾区，视察救灾和重建工作。
+
+12月14日凌晨5点13分（越南时间凌晨4点13分），甘肃省白银市会宁县发生地震，震源深度10公里。据甘肃省应急管理厅初步统计，地震造成全省6380栋房屋倒塌或受损。大雪、气温骤降至零下3摄氏度，以及山体滑坡和道路损毁等情况，都给救援和救灾工作带来了困难。
+
+Tag:VOV /VOVWORLD /甘肃 /地震 /搜救 /行动 /结束
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/bg-audio.png" alt="Image 72"></div><p align="center"><em>Image 72</em></p>
+
+Video Player is loading.
+
+Play Video
+
+Play Skip Backward Skip Forward
+
+Mute
+
+Current Time 0:00
+
+/
+
+Duration 0:00
+
+Loaded: 0%
+
+0:00
+
+Stream Type LIVE
+
+Seek to live, currently behind live LIVE
+
+Remaining Time-0:00
+
+1x
+
+Playback Rate
+
+Chapters
+
+* Chapters
+
+Descriptions
+
+* descriptions off, selected
+
+Subtitles
+
+* subtitles settings, opens subtitles settings dialog * subtitles off, selected
+
+Audio Track
+
+Picture-in-Picture Fullscreen
+
+This is a modal window.
+
+Beginning of dialog window. Escape will cancel and close the window.
+
+Text Color Opacity Text Background Color Opacity Caption Area Background Color Opacity
+
+Font Size Text Edge Style Font Family
+
+Reset restore all settings to the default values Done
+
+Close Modal Dialog End of dialog window.
+
+最新推荐
+
+● 永旺集团计划在越南追加20亿美元投资
+
+● 甘肃地震：搜救行动结束
+
+● 苏林总书记、国家主席：越南愿与二十国集团和国际社会一道促进对话、加强合作
+
+● 俄罗斯宣布圣诞及新年期间在乌克兰实施三轮停火
+
+● 2026年越南工贸部门126家卓越和模范企业获表彰
+
+● 越美结束ART协定谈判
+
+● 越南西宁省第11区人民法院通知书
+
+● 2026/12/14
+
+● 越方领导人就甘肃地震灾害向中方致慰问电
+
+● 将越南美术中的胡志明主席形象介绍给国际友人
+
+热点新闻
+
+越南之声对外部
+
+Director: Pho Cam Hoa
+
+Deputy Director: Nguyen Thu Hoa
+
+Deputy Director: Bui Manh Hung
+
+Deputy Director: Cao Dinh Trung
+
+(084) 38266707 38266707)
+
+
+---
+### 2026/12/14
+
+*2026-12-14*
+
+Chinese
+
+English
+
+Vietnamese
+
+Chinese
+
+French
+
+German
+
+Indonesian
+
+Japanese
+
+Khmer
+
+Korean
+
+Lao
+
+Russian
+
+Spanish
+
+Thai
+
+关注 VOVworld
+
+(084) 24 38266809 24 38266809)
+
+(084) 38266707 38266707)
+
+[vovworld@vov.vn - vovtq@sina.com](mailto:vovworld@vov.vn - vovtq@sina.com)
+
+* * English * Vietnamese * Chinese * French * German * Indonesian * Japanese * Khmer * Korean * Lao * Russian * Spanish * Thai
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/2026-03/Frame%20499%20%282%29.png" alt="Image 60"></div><p align="center"><em>Image 60</em></p>
+
+Chinese Chinese)
+
+1. 一周音频
+
+Facebook
+
+Tag:VOV VOVWORLD
+
+This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.
+
+您的评论将在发布前经过审核 提交评论
+
+●
+
+苏林总书记、国家主席：越南愿与二十国集团和国际社会一道促进对话、加强合作
+
+2026年越南工贸部门126家卓越和模范企业获表彰
+
+查看全部
+
+美国战略与国际问题研究中心评估在G20框架下推进美越贸易关系的前景
+
+2026年越南国际防务展开幕：和平、友谊、合作、共同发展
+
+价值300万美元的2026年全球科技奖授予6位海洋研究科学家
+
+越南之声对外部
+
+Director: Pho Cam Hoa
+
+Deputy Director: Nguyen Thu Hoa
+
+Deputy Director: Bui Manh Hung
+
+Deputy Director: Cao Dinh Trung
+
+(084) 38266707 38266707)
+
+
+---
 ### 2026/12/13
 
-*2026-12-13*
+*2026-12-15 06:14*
 
 English
 
@@ -54,13 +296,99 @@ Tag:VOV VOVWORLD
 
 ●
 
+苏林总书记、国家主席：越南愿与二十国集团和国际社会一道促进对话、加强合作
+
+2026年越南工贸部门126家卓越和模范企业获表彰
+
 查看全部
 
 美国战略与国际问题研究中心评估在G20框架下推进美越贸易关系的前景
 
-2027年APEC非正式高官会（ISOM）：从首场活动便留下印记
+2026年越南国际防务展开幕：和平、友谊、合作、共同发展
+
+价值300万美元的2026年全球科技奖授予6位海洋研究科学家
+
+越南之声对外部
+
+Director: Pho Cam Hoa
+
+Deputy Director: Nguyen Thu Hoa
+
+Deputy Director: Bui Manh Hung
+
+Deputy Director: Cao Dinh Trung
+
+(084) 38266707 38266707)
+
+
+---
+### 2026/12/12
+
+*2026-12-12*
+
+English
+
+<div align="center"><img src="https://i3.wp.com/flagcdn.com/24x18/gb.png?w=800&ssl=1&quality=75" alt="Image 26"></div><p align="center"><em>Image 26</em></p>
+
+English
+
+Vietnamese
+
+Chinese
+
+French
+
+German
+
+Indonesian
+
+Japanese
+
+Khmer
+
+Korean
+
+Lao
+
+Russian
+
+Spanish
+
+Thai
+
+关注 VOVworld
+
+(084) 24 38266809 24 38266809)
+
+(084) 38266707 38266707)
+
+[vovworld@vov.vn - vovtq@sina.com](mailto:vovworld@vov.vn - vovtq@sina.com)
+
+* * English * Vietnamese * Chinese * French * German * Indonesian * Japanese * Khmer * Korean * Lao * Russian * Spanish * Thai
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/2026-03/Frame%20499%20%282%29.png" alt="Image 60"></div><p align="center"><em>Image 60</em></p>
+
+English English)
+
+1. 一周音频
+
+Facebook
+
+Tag:VOV VOVWORLD
+
+●
+
+苏林总书记、国家主席：越南愿与二十国集团和国际社会一道促进对话、加强合作
+
+2026年越南工贸部门126家卓越和模范企业获表彰
+
+查看全部
+
+美国战略与国际问题研究中心评估在G20框架下推进美越贸易关系的前景
 
 2026年越南国际防务展开幕：和平、友谊、合作、共同发展
+
+价值300万美元的2026年全球科技奖授予6位海洋研究科学家
 
 越南之声对外部
 
@@ -238,6 +566,10 @@ Close Modal Dialog End of dialog window.
 
 最新推荐
 
+● 永旺集团计划在越南追加20亿美元投资
+
+● 甘肃地震：搜救行动结束
+
 ● 苏林总书记、国家主席：越南愿与二十国集团和国际社会一道促进对话、加强合作
 
 ● 俄罗斯宣布圣诞及新年期间在乌克兰实施三轮停火
@@ -254,15 +586,175 @@ Close Modal Dialog End of dialog window.
 
 ● 将越南美术中的胡志明主席形象介绍给国际友人
 
-● 2026年越南国际防务展：签署合同超10亿美元
-
-● 黎明兴要求提高人民保健质量
-
 热点新闻
 
 美国战略与国际问题研究中心评估在G20框架下推进美越贸易关系的前景
 
-联合国水资源大会：保障全球水安全需要超过430亿美元
+越南之声对外部
+
+Director: Pho Cam Hoa
+
+Deputy Director: Nguyen Thu Hoa
+
+Deputy Director: Bui Manh Hung
+
+Deputy Director: Cao Dinh Trung
+
+(084) 38266707 38266707)
+
+
+---
+### 2026/12/08
+
+*2026-12-15 06:14*
+
+English
+
+<div align="center"><img src="https://i3.wp.com/flagcdn.com/24x18/gb.png?w=800&ssl=1&quality=75" alt="Image 26"></div><p align="center"><em>Image 26</em></p>
+
+English
+
+Vietnamese
+
+Chinese
+
+French
+
+German
+
+Indonesian
+
+Japanese
+
+Khmer
+
+Korean
+
+Lao
+
+Russian
+
+Spanish
+
+Thai
+
+关注 VOVworld
+
+(084) 24 38266809 24 38266809)
+
+(084) 38266707 38266707)
+
+[vovworld@vov.vn - vovtq@sina.com](mailto:vovworld@vov.vn - vovtq@sina.com)
+
+* * English * Vietnamese * Chinese * French * German * Indonesian * Japanese * Khmer * Korean * Lao * Russian * Spanish * Thai
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/2026-03/Frame%20499%20%282%29.png" alt="Image 60"></div><p align="center"><em>Image 60</em></p>
+
+English English)
+
+1. 一周音频
+
+[VOVWORLD] -
+
+Facebook
+
+Tag:VOV VOVWORLD
+
+●
+
+苏林总书记、国家主席：越南愿与二十国集团和国际社会一道促进对话、加强合作
+
+2026年越南工贸部门126家卓越和模范企业获表彰
+
+查看全部
+
+美国战略与国际问题研究中心评估在G20框架下推进美越贸易关系的前景
+
+2026年越南国际防务展开幕：和平、友谊、合作、共同发展
+
+价值300万美元的2026年全球科技奖授予6位海洋研究科学家
+
+越南之声对外部
+
+Director: Pho Cam Hoa
+
+Deputy Director: Nguyen Thu Hoa
+
+Deputy Director: Bui Manh Hung
+
+Deputy Director: Cao Dinh Trung
+
+(084) 38266707 38266707)
+
+
+---
+### 2026/12/05
+
+*2026-12-05*
+
+English
+
+<div align="center"><img src="https://i3.wp.com/flagcdn.com/24x18/gb.png?w=800&ssl=1&quality=75" alt="Image 26"></div><p align="center"><em>Image 26</em></p>
+
+English
+
+Vietnamese
+
+Chinese
+
+French
+
+German
+
+Indonesian
+
+Japanese
+
+Khmer
+
+Korean
+
+Lao
+
+Russian
+
+Spanish
+
+Thai
+
+关注 VOVworld
+
+(084) 24 38266809 24 38266809)
+
+(084) 38266707 38266707)
+
+[vovworld@vov.vn - vovtq@sina.com](mailto:vovworld@vov.vn - vovtq@sina.com)
+
+* * English * Vietnamese * Chinese * French * German * Indonesian * Japanese * Khmer * Korean * Lao * Russian * Spanish * Thai
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/2026-03/Frame%20499%20%282%29.png" alt="Image 60"></div><p align="center"><em>Image 60</em></p>
+
+English English)
+
+1. 一周音频
+
+Facebook
+
+Tag:VOV VOVWORLD
+
+●
+
+苏林总书记、国家主席：越南愿与二十国集团和国际社会一道促进对话、加强合作
+
+2026年越南工贸部门126家卓越和模范企业获表彰
+
+查看全部
+
+美国战略与国际问题研究中心评估在G20框架下推进美越贸易关系的前景
+
+2026年越南国际防务展开幕：和平、友谊、合作、共同发展
+
+价值300万美元的2026年全球科技奖授予6位海洋研究科学家
 
 越南之声对外部
 
@@ -374,7 +866,7 @@ This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of S
 
 您的评论将在发布前经过审核 提交评论
 
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-11/30.11-6.12-gcg-anh_3.jpg?w=800&ssl=1&quality=75" alt="Image 76"></div><p align="center"><em>Image 76</em></p>
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_large/public/2026-11/30.11-6.12-gcg-anh_3.jpg" alt="Image 76"></div><p align="center"><em>Image 76</em></p>
 
 [VOVWORLD] - 2026年，越南在国防外交领域开展诸多卓有成效的活动，包括加强与邻国的关系、扩大与战略伙伴的合作、积极参与多边机制和联合国维和行动。专家认为，这些活动不仅有助于增强互信、提升国家地位，也体现了越南国防外交理念和做法的进步。
 
@@ -450,419 +942,9 @@ Close Modal Dialog End of dialog window.
 
 最新推荐
 
-● 越南西宁省第11区人民法院通知书
+● 永旺集团计划在越南追加20亿美元投资
 
-● 2026/12/14
-
-● 越方领导人就甘肃地震灾害向中方致慰问电
-
-● 将越南美术中的胡志明主席形象介绍给国际友人
-
-● 2026年越南国际防务展：签署合同超10亿美元
-
-● 黎明兴要求提高人民保健质量
-
-● 苏林会见美国一些集团、投资基金领导
-
-● 越南参加二十国集团峰会：扩大合作，争取发展资源
-
-● 中国甘肃地震：死亡人数升至61人
-
-● 越南西宁省第11区人民法院通知书
-
-热点新闻
-
-2027年APEC非正式高官会（ISOM）：从首场活动便留下印记
-
-越南之声对外部
-
-Director: Pho Cam Hoa
-
-Deputy Director: Nguyen Thu Hoa
-
-Deputy Director: Bui Manh Hung
-
-Deputy Director: Cao Dinh Trung
-
-(084) 38266707 38266707)
-
-
----
-### 越南文化日——文化活在当代
-
-*2026-11-26*
-
-Chinese
-
-English
-
-Vietnamese
-
-Chinese
-
-French
-
-German
-
-Indonesian
-
-Japanese
-
-Khmer
-
-Korean
-
-Lao
-
-Russian
-
-Spanish
-
-Thai
-
-关注 VOVworld
-
-(084) 24 38266809 24 38266809)
-
-(084) 38266707 38266707)
-
-[vovworld@vov.vn - vovtq@sina.com](mailto:vovworld@vov.vn - vovtq@sina.com)
-
-* * English * Vietnamese * Chinese * French * German * Indonesian * Japanese * Khmer * Korean * Lao * Russian * Spanish * Thai
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/2026-03/Frame%20499%20%282%29.png" alt="Image 67"></div><p align="center"><em>Image 67</em></p>
-
-Chinese Chinese)
-
-1. 图集和视频
-
-Facebook
-
-2026/11/26, Thứ năm, 19:02
-
-[VOVWORLD] - 2026年11月24日标志着越南文化日在全国范围内的首次举办。从大城市到各地方、各地区，多种文化、艺术、体育和展览活动纷纷举行，营造热烈气氛，吸引广大民众参加。这不仅是弘扬民族文化价值的契机，也是人们在当今生活中共同守护、创造和传播文化价值的机会。
-
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-11/bq-ngay_vh_1.jpg?w=800&ssl=1&quality=75" alt="Image 83"></div><p align="center"><em>Image 83</em></p>
-
-2026年11月24日，越共中央总书记、国家主席苏林与党和国家现任及前任领导出席第一次全国文化大会召开80周年纪念典礼。摄影：越强。
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-11/bq-ngay_vh_2.jpg" alt="Image 84"></div><p align="center"><em>Image 84</em></p>
-
-2026年，越南文化日首次在全国范围内举办，各省市当天举办了多场活动。文化日创造了遇见、体验和弘扬各地特色文化价值的空间。
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-11/ngay_vh_3.jpg" alt="Image 85: 在首都河内，响应越南文化日的活动吸引了广大市民和游客。各公共文化空间成为相约之地，公众有机会更近接触各类传统艺术和遗产。图片来源：VTC News，摄影：公明。"></div><p align="center"><em>Image 85: 在首都河内，响应越南文化日的活动吸引了广大市民和游客。各公共文化空间成为相约之地，公众有机会更近接触各类传统艺术和遗产。图片来源：VTC News，摄影：公明。</em></p>
-
-在首都河内，响应越南文化日的活动吸引了广大市民和游客。各公共文化空间成为相约之地，公众有机会更近接触各类传统艺术和遗产。图片来源：VTC News，摄影：公明。
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-11/bq-ngay_vh_4.jpg" alt="Image 86"></div><p align="center"><em>Image 86</em></p>
-
-传统艺术节目为越南文化日增添色彩。民歌、民间舞蹈和民族乐器不仅蕴含各地特色，还是代代保存、传承文化价值的方式。摄影：垂翘、光创。
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-11/bq-ngay_vh_5.jpg" alt="Image 87"></div><p align="center"><em>Image 87</em></p>
-
-通过手工艺表演和介绍活动，艺人给公众带来了解世代积累的技术、知识和经验的机会。每件产品背后都是关于灵巧、创意和热爱传统手工业的故事。
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-11/bq-ngay_vh_6.jpg" alt="Image 88"></div><p align="center"><em>Image 88</em></p>
-
-各项展示、展览活动带来对历史、风俗习惯和文化生活的多样视角。通过实物、图片和讲述的故事，遗产更贴近公众，尤其是年轻一代。图为：僧人李雄向年轻人介绍在芹苴市博物馆展示的高棉民族文化实物。图片来源：VOV九龙江平原地区记者站，摄影：红芳。
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-11/bq-ngay_vh_7.jpg" alt="Image 89"></div><p align="center"><em>Image 89</em></p>
-
-不仅欣赏，民众还可以亲自参加文化体验活动。从了解手工艺行业到探索民间艺术，每项体验都有助于让传统文化价值更贴近日常生活。图片来源：VOV九龙江平原地区记者站，摄影：茶荣。
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-11/bq-ngay_vh_8.jpg" alt="Image 90"></div><p align="center"><em>Image 90</em></p>
-
-面向儿童和青少年的活动也以生动、直观形式为其接触民族文化创造机会。他们的好奇、兴奋表明：教育和体验在培育对遗产的热爱中发挥着重要作用。摄影：玺黄、黄贵。
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-11/bq-ngay_vh_9.jpg" alt="Image 91"></div><p align="center"><em>Image 91</em></p>
-
-除传统艺术外，许多当代文化创意活动也丰富了越南文化日的面貌。民族文化元素与新艺术语言的结合开辟多种接触方式，符合现代公众喜好。摄影：水仙。
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-11/ngay_vh_10.jpg" alt="Image 92: 数字技术也为保存、介绍和推广遗产工作提供新方式。各项互动、放映和多媒体体验活动帮助公众以更直观、更生动方式接触文化价值。图片来源：越通社。"></div><p align="center"><em>Image 92: 数字技术也为保存、介绍和推广遗产工作提供新方式。各项互动、放映和多媒体体验活动帮助公众以更直观、更生动方式接触文化价值。图片来源：越通社。</em></p>
-
-数字技术也为保存、介绍和推广遗产工作提供新方式。各项互动、放映和多媒体体验活动帮助公众以更直观、更生动方式接触文化价值。图片来源：越通社。
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-11/ngay%20vh%2011.jpg" alt="Image 93: 庆祝越南文化日的艺术节目是从传统到现代多种表演类型汇聚的契机。通过音乐、舞蹈和舞台语言，民族文化价值以新形式展现，并与当代人建立联系。图片来源：VTC News，摄影：公明。"></div><p align="center"><em>Image 93: 庆祝越南文化日的艺术节目是从传统到现代多种表演类型汇聚的契机。通过音乐、舞蹈和舞台语言，民族文化价值以新形式展现，并与当代人建立联系。图片来源：VTC News，摄影：公明。</em></p>
-
-庆祝越南文化日的艺术节目是从传统到现代多种表演类型汇聚的契机。通过音乐、舞蹈和舞台语言，民族文化价值以新形式展现，并与当代人建立联系。图片来源：VTC News，摄影：公明。
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-11/bq-ngay_vh_12.jpg" alt="Image 94"></div><p align="center"><em>Image 94</em></p>
-
-从世代传承的遗产到当代生活中的新创意，越南文化一直生生不息。越南文化日不仅弘扬历史中沉淀的价值，还唤起每个人、每个社区对守护和发扬民族特色的责任。图为：安子文化价值通过每个民众，得到守护和传播。图片来源：VOV东北记者站，摄影：长江。
-
-Tag:VOV /VOVWORLD /越南 /文化日 /文化 /活在当代
-
-This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.
-
-您的评论将在发布前经过审核 提交评论
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_large/public/2026-11/25.11_fm_04.jpg" alt="Image 96"></div><p align="center"><em>Image 96</em></p>
-
-[VOVWORLD] - 特别艺术节目“越南万彩：文化照亮道路——山河同频”11月24日晚在河内美亭国家体育场举行，约5万名观众到场观看。节目恰逢越南文化日（11月24日），纪念首次全国文化会议80周年（1946至2026年）。
-
-<div align="center"><img src="https://vovworld.vn/zh-CN/tujiheshipin/yuenanwenhuari-wenhuahuozaidangdai-2483457.vov5" alt="Image 97"></div><p align="center"><em>Image 97</em></p>
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_medium/public/2026-11/24.11-am-12-concert_quoc_gia-anh_2.jpg" alt="Image 98"></div><p align="center"><em>Image 98</em></p>
-
-[VOVWORLD] - 11月24日20时，特别艺术节目“越南万彩：文化照亮道路——山河同频”将在河内市美亭国家体育场举行，以庆祝越南文化日，同时纪念首次全国文化会议召开80周年（1946年11月24日至2026年11月24日）。
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_medium/public/2026-11/24.11-ct_dac_biet-30_phut-anh_2_0.jpg" alt="Image 100"></div><p align="center"><em>Image 100</em></p>
-
-[VOVWORLD] - 2026年11月24日，是一个特殊的里程碑：首次在全国范围内，人民按照越共中央政治局第80号决议精神庆祝越南文化日。越南文化日有力地肯定了文化在国家发展战略中的中心地位。文化是精神基础，内生力量，也是越南自信步入新纪元的重要资源。
-
-<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/bg-audio.png" alt="Image 102"></div><p align="center"><em>Image 102</em></p>
-
-Video Player is loading.
-
-Play Video
-
-Play Skip Backward Skip Forward
-
-Mute
-
-Current Time 0:00
-
-/
-
-Duration 0:00
-
-Loaded: 0%
-
-0:00
-
-Stream Type LIVE
-
-Seek to live, currently behind live LIVE
-
-Remaining Time-0:00
-
-1x
-
-Playback Rate
-
-Chapters
-
-* Chapters
-
-Descriptions
-
-* descriptions off, selected
-
-Subtitles
-
-* subtitles settings, opens subtitles settings dialog * subtitles off, selected
-
-Audio Track
-
-Picture-in-Picture Fullscreen
-
-This is a modal window.
-
-Beginning of dialog window. Escape will cancel and close the window.
-
-Text Color Opacity Text Background Color Opacity Caption Area Background Color Opacity
-
-Font Size Text Edge Style Font Family
-
-Reset restore all settings to the default values Done
-
-Close Modal Dialog End of dialog window.
-
-最新推荐
-
-● 越美结束ART协定谈判
-
-● 越南西宁省第11区人民法院通知书
-
-● 2026/12/14
-
-● 越方领导人就甘肃地震灾害向中方致慰问电
-
-● 将越南美术中的胡志明主席形象介绍给国际友人
-
-● 2026年越南国际防务展：签署合同超10亿美元
-
-● 黎明兴要求提高人民保健质量
-
-● 苏林会见美国一些集团、投资基金领导
-
-● 越南参加二十国集团峰会：扩大合作，争取发展资源
-
-● 中国甘肃地震：死亡人数升至61人
-
-热点新闻
-
-越南之声对外部
-
-Director: Pho Cam Hoa
-
-Deputy Director: Nguyen Thu Hoa
-
-Deputy Director: Bui Manh Hung
-
-Deputy Director: Cao Dinh Trung
-
-(084) 38266707 38266707)
-
-
----
-### 弘扬宗教价值，在新纪元巩固大团结阵线
-
-*2026-11-05*
-
-Chinese
-
-English
-
-Vietnamese
-
-Chinese
-
-French
-
-German
-
-Indonesian
-
-Japanese
-
-Khmer
-
-Korean
-
-Lao
-
-Russian
-
-Spanish
-
-Thai
-
-关注 VOVworld
-
-(084) 24 38266809 24 38266809)
-
-(084) 38266707 38266707)
-
-[vovworld@vov.vn - vovtq@sina.com](mailto:vovworld@vov.vn - vovtq@sina.com)
-
-* * English * Vietnamese * Chinese * French * German * Indonesian * Japanese * Khmer * Korean * Lao * Russian * Spanish * Thai
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/2026-03/Frame%20499%20%282%29.png" alt="Image 55"></div><p align="center"><em>Image 55</em></p>
-
-Chinese Chinese)
-
-1. 越南新纪元
-
-Facebook
-
-2026/11/05, Thứ năm, 15:01
-
-[VOVWORLD] - 11月5日至7日，越南佛教协会第十次全国代表大会（2026至2031年任期）在胡志明市举行。大会恰逢协会成立45周年，是越南宗教生活中的重要里程碑，也是进一步了解越南尊重和保障宗教信仰自由的一贯政策的契机。
-
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-11/5.11-tsct_am-anh_1.jpg?w=800&ssl=1&quality=75" alt="Image 71: 释明忍上座"></div><p align="center"><em>Image 71: 释明忍上座</em></p>
-
-释明忍上座
-
-越南有16种宗教和数千万信众，宗教生活日益丰富多彩。各宗教组织不仅满足人民的精神需求，还积极参与社会、人道、教育等活动，为巩固全民族大团结阵线贡献力量。
-
-宗教与民族同行，为国家发展作出贡献
-
-秉持与民族紧密相连的方针，越南各宗教组织不仅满足人民的信仰和精神需求，还日益积极地参与社会、慈善、人道和社区建设活动。这些贡献既体现在大量实实在在的活动中，也体现在神职人员和信众积极参与国家政治社会生活中。
-
-在这一共同潮流中，越南佛教协会第十次全国代表大会（2026至2031年任期）在协会成立45周年之际举行，是回顾发展历程、明确新阶段活动方向的契机。大会以“纪律、革新、效力、实效”为主题，强调要建设团结、和谐、革新、服务众生的教会。治事理事会委员、中央弘法委员会副班长兼秘书长释明忍上座表示：“教会确定的目标是建设团结、和谐、严守纪律、勇于革新的教会，以戒律和道行为基础，以弘法和传学革新为核心任务，以服务众生为行动方针。”
-
-45年来，越南佛教协会参与了许多社会保障和社区健康照护活动，并就政策制定建言献策。越南佛教协会治事理事会主席、第十次全国佛教代表大会中央指导委员会主任释善仁长老表示：“越南佛教协会全体僧尼参与了重要政治社会问题的咨询和建言，例如，教会对47部法律以及党和国家方针政策类法律文件草案提出了2680条意见和建议。这表明佛教界有能力为完善体制政策贡献智慧，为可持续发展营造良好的法律环境。”
-
-除佛教外，越南其他合法宗教组织也积极参与社会活动，关心社区生活，与地方政府携手开展经济社会发展各项运动，帮扶困难群众，关心群众精神生活。由此，宗教的人文价值和社区责任精神在国家生活中继续得到弘扬。
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-11/5.11-tsct_am-anh_2.jpg" alt="Image 72: 释善仁长老"></div><p align="center"><em>Image 72: 释善仁长老</em></p>
-
-释善仁长老
-
-保障信仰自由，各宗教平等
-
-宗教组织的发展，与越南党和国家尊重、保障宗教信仰自由的一贯政策紧密相连。据政府宗教委员会数据，截至2026年初，全国超过95%的人口信仰宗教。16种宗教的43个组织已获承认并颁发活动登记证书，信众近2800万。各宗教各有特点、活动形式和传统，但活动权利均依法得到保障。越南福音教会副会长阮友莫牧师表示：“教会为各活动点和小组办理了宗教活动登记，地方政府为我们创造条件、颁发许可证，使我们能够邀请外国讲员。在宗教场所以外举行的共同活动，办理许可证也很便利。”
-
-除在实践中保障宗教信仰自由外，越南还不断完善法律体系，以适应新形势下的发展要求。2026年4月23日，越南第十六届国会通过了《信仰宗教法》修正案，共9章61条，自2027年1月1日起生效。该法简化行政审批手续，为个人和组织开展信仰宗教活动创造条件，同时对个人和组织在网络空间开展信仰宗教活动作出了具体规定。
-
-完善法律框架，不仅为组织和个人的信仰宗教活动创造更便利的条件，也有助于提高国家管理效果，保障人民的合法权益。其中，宗教平等、尊重差异、保障信仰自由、弘扬宗教人文价值的原则，是巩固全民族大团结阵线，为实现建设和平、繁荣、文明、幸福国家的目标作出贡献的基础。
-
-Tag:VOV /VOVWORLD /弘扬 /宗教 /价值 /新纪元 /巩固 /大团结 /阵线
-
-This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.
-
-您的评论将在发布前经过审核 提交评论
-
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-10/22.10-tsct_am-anh_3.jpg?w=800&ssl=1&quality=75" alt="Image 74"></div><p align="center"><em>Image 74</em></p>
-
-[VOVWORLD] - 土地既是经济发展的重要资源，也与每个公民的资产、生计和生活息息相关。因此，修改补充《土地法》不仅要解决土地管理和使用中的障碍，更要协调好经济发展、国家管理和保障土地使用者合法权益之间的关系。这也是第十六届国会第二次会议讨论《土地法》修正草案时提出的问题。
-
-<div align="center"><img src="https://vovworld.vn/zh-CN/yuenanxinjiyuan/hongyangzongjiaojiazhizaixinjiyuangonggudatuanjiezhenxian-2478095.vov5" alt="Image 75"></div><p align="center"><em>Image 75</em></p>
-
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-10/15.10-tsct-am-anh2.jpg?w=800&ssl=1&quality=75" alt="Image 76"></div><p align="center"><em>Image 76</em></p>
-
-[VOVWORLD] - 每年的10月17日是为了贫困者日‌。减贫的最终目标不仅是帮助贫困人口克服眼前的困难，更是为他们创造可持续脱贫的基础，并降低返贫风险。这正是越共十四大文件所阐述的精神，强调要构建多层次、现代化、覆盖全民的社会保障体系，确保不让任何人掉队。
-
-<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/bg-audio.png" alt="Image 78"></div><p align="center"><em>Image 78</em></p>
-
-Video Player is loading.
-
-Play Video
-
-Play Skip Backward Skip Forward
-
-Mute
-
-Current Time 0:00
-
-/
-
-Duration 0:00
-
-Loaded: 0%
-
-0:00
-
-Stream Type LIVE
-
-Seek to live, currently behind live LIVE
-
-Remaining Time-0:00
-
-1x
-
-Playback Rate
-
-Chapters
-
-* Chapters
-
-Descriptions
-
-* descriptions off, selected
-
-Subtitles
-
-* subtitles settings, opens subtitles settings dialog * subtitles off, selected
-
-Audio Track
-
-Picture-in-Picture Fullscreen
-
-This is a modal window.
-
-Beginning of dialog window. Escape will cancel and close the window.
-
-Text Color Opacity Text Background Color Opacity Caption Area Background Color Opacity
-
-Font Size Text Edge Style Font Family
-
-Reset restore all settings to the default values Done
-
-Close Modal Dialog End of dialog window.
-
-最新推荐
+● 甘肃地震：搜救行动结束
 
 ● 苏林总书记、国家主席：越南愿与二十国集团和国际社会一道促进对话、加强合作
 
@@ -880,10 +962,6 @@ Close Modal Dialog End of dialog window.
 
 ● 将越南美术中的胡志明主席形象介绍给国际友人
 
-● 2026年越南国际防务展：签署合同超10亿美元
-
-● 黎明兴要求提高人民保健质量
-
 热点新闻
 
 越南之声对外部
@@ -900,11 +978,13 @@ Deputy Director: Cao Dinh Trung
 
 
 ---
-### 越方在北京开展推广活动 吸引中国游客
+### 2026/12/07
 
-*2026-11-26*
+*2026-12-15 06:15*
 
-Chinese
+English
+
+<div align="center"><img src="https://i3.wp.com/flagcdn.com/24x18/gb.png?w=800&ssl=1&quality=75" alt="Image 26"></div><p align="center"><em>Image 26</em></p>
 
 English
 
@@ -942,117 +1022,23 @@ Thai
 
 * * English * Vietnamese * Chinese * French * German * Indonesian * Japanese * Khmer * Korean * Lao * Russian * Spanish * Thai
 
-<div align="center"><img src="https://vovworld.vn/sites/default/files/2026-03/Frame%20499%20%282%29.png" alt="Image 54"></div><p align="center"><em>Image 54</em></p>
+<div align="center"><img src="https://vovworld.vn/sites/default/files/2026-03/Frame%20499%20%282%29.png" alt="Image 60"></div><p align="center"><em>Image 60</em></p>
 
-Chinese Chinese)
+English English)
 
-1. 新闻
+1. 一周音频
 
 Facebook
 
-2026/11/26, Thứ năm, 10:24
+Tag:VOV VOVWORLD
 
-[VOVWORLD] - 越方在北京开展推广活动 吸引中国游客
+●
 
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-11/bq-26.11-fm%20sang-5-viet%20nam-anh%203.jpg?w=800&ssl=1&quality=75" alt="Image 70"></div><p align="center"><em>Image 70</em></p>
+苏林总书记、国家主席：越南愿与二十国集团和国际社会一道促进对话、加强合作
 
-11月25日，越南国家旅游局在中国北京举办越南旅游推介与商务对接活动。活动旨在介绍越南旅游目的地、产品及服务，同时在2026-2027越中旅游合作年框架下，促进两国企业合作。
+2026年越南工贸部门126家卓越和模范企业获表彰
 
-活动吸引30家越南旅游企业及约160名中国业界代表参与商务对接。会上重点推介了针对中国市场打造的越南旅游资源与产品及签证政策、专项优惠措施以及越南航空的航线网络。
-
-谈及发展方向，越南国家旅游局副局长阮氏花梅强调：“2026年8月22日，越南共产党中央政治局发布决议，旨在将越南旅游业发展成为新时代的重点经济产业。这是意义深远的战略导向，体现了越南对于旅游业在国家发展中所扮演角色的全新视角与愿景”。
-
-越南驻华大使范青平在活动上发言时指出，文化与旅游领域的合作是促进贸易与投资的重要桥梁，也是两国关系的一大亮点。他表示，本次活动有助于增进两国人民的相互了解与友好情谊，进而为构建具有战略意义的“越中命运共同体”提供助力。
-
-Tag:VOV /VOVWORLD /越方 /北京 /开展 /推广 /活动 /吸引 /中国 /游客
-
-This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.
-
-您的评论将在发布前经过审核 提交评论
-
-<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/bg-audio.png" alt="Image 72"></div><p align="center"><em>Image 72</em></p>
-
-Video Player is loading.
-
-Play Video
-
-Play Skip Backward Skip Forward
-
-Mute
-
-Current Time 0:00
-
-/
-
-Duration-:-:-
-
-Loaded: 0%
-
-0:00:00
-
-Stream Type LIVE
-
-Seek to live, currently behind live LIVE
-
-Remaining Time--:-:-
-
-1x
-
-Playback Rate
-
-Chapters
-
-* Chapters
-
-Descriptions
-
-* descriptions off, selected
-
-Subtitles
-
-* subtitles settings, opens subtitles settings dialog * subtitles off, selected
-
-Audio Track
-
-* default, selected
-
-Picture-in-Picture Fullscreen
-
-This is a modal window.
-
-Beginning of dialog window. Escape will cancel and close the window.
-
-Text Color Opacity Text Background Color Opacity Caption Area Background Color Opacity
-
-Font Size Text Edge Style Font Family
-
-Reset restore all settings to the default values Done
-
-Close Modal Dialog End of dialog window.
-
-最新推荐
-
-● 苏林总书记、国家主席：越南愿与二十国集团和国际社会一道促进对话、加强合作
-
-● 俄罗斯宣布圣诞及新年期间在乌克兰实施三轮停火
-
-● 2026年越南工贸部门126家卓越和模范企业获表彰
-
-● 越美结束ART协定谈判
-
-● 越南西宁省第11区人民法院通知书
-
-● 2026/12/14
-
-● 越方领导人就甘肃地震灾害向中方致慰问电
-
-● 将越南美术中的胡志明主席形象介绍给国际友人
-
-● 2026年越南国际防务展：签署合同超10亿美元
-
-● 黎明兴要求提高人民保健质量
-
-热点新闻
+查看全部
 
 美国战略与国际问题研究中心评估在G20框架下推进美越贸易关系的前景
 
@@ -1072,9 +1058,25 @@ Deputy Director: Cao Dinh Trung
 
 
 ---
-### 胡志明市为近7000名烈士家属采集DNA样本
+### 嘉莱省诸登亚火山进入金色花季
 
-*2026-11-12*
+*2026-11-07*
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261110154008im_/https:/vovworld.vn/sites/default/files/2026-11/mua_vang_13_0.jpg?w=800&quality=75"></div>
+
+星期六, 22:37, 07/11/2026
+
+[VOVWORLD] - 肿柄菊绽放在诸登亚（Chư Đăng Ya）火山山坡上，嘉莱族少女在花边温柔微笑，为嘉莱绚丽的花季增添色彩。
+
+Audio Player Latest Section Popular Section
+
+標籤：VOV、VOVWORLD、诸登亚、进入、金色、花季、嘉莱、少女、展现、风情
+
+
+---
+### 政策同步 保障人民权益
+
+*2026-10-22*
 
 Chinese
 
@@ -1118,49 +1120,71 @@ Thai
 
 Chinese Chinese)
 
-1. 新闻
+1. 越南新纪元
 
 Facebook
 
-2026/11/12, Thứ năm, 17:46
+2026/10/22, Thứ năm, 16:41
 
-[VOVWORLD] - 11月12日上午，胡志明市公安局与相关部门协调，启动2026年 DNA 样本采集活动的第二阶段，预计将为该市6920多名烈士的亲属采样。
+[VOVWORLD] - 土地既是经济发展的重要资源，也与每个公民的资产、生计和生活息息相关。因此，修改补充《土地法》不仅要解决土地管理和使用中的障碍，更要协调好经济发展、国家管理和保障土地使用者合法权益之间的关系。这也是第十六届国会第二次会议讨论《土地法》修正草案时提出的问题。
 
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-11/bq-16-thanh_pho-anh_1.jpeg?w=800&ssl=1&quality=75" alt="Image 72: 烈士亲属在富润坊的样本采集点登记采集 DNA 样本。"></div><p align="center"><em>Image 72: 烈士亲属在富润坊的样本采集点登记采集 DNA 样本。</em></p>
+2024年《土地法》的实施实际表明，从土地估价机制、土地征收、补偿、扶持和安置到投资项目实施程序等诸多方面，仍有许多问题需要进一步完善。土地与规划、投资、建设、住房和房地产经营等诸多领域密切相关。因此，如果法律法规缺乏一致性，实施过程中遇到的障碍不仅会影响项目进度和经营成本，还可能直接损害公民的权益。
 
-烈士亲属在富润坊的样本采集点登记采集 DNA 样本。
+政策同步，保障人民权利
 
-在这一阶段，胡志明市公安局在土龙木坊、巴地坊和富润坊设立了三个 DNA 样本采集点。此外，流动采集队已做好准备，将上门为年老体弱或残疾的烈士家属采集样本。
+《土地法》的修改补充必须与相关法律法规的审查和完善相衔接，确保原则与执行机制的一致性。土地估价至关重要，因为地价直接影响土地使用者的经济义务、投资成本、财政收入以及国家征地时的补偿水平。
 
-胡志明市公安局副局长陈鸿明大校在活动上致辞时说：“每一座无名烈士墓都是其家人永难磨灭的伤痛。这也代表着我们对前辈的责任和感恩。我们必须努力奋斗，全身心投入，竭尽全力履行这项责任。”
+国会主席陈青敏在10月22日的会议上强调，必须平衡国家、土地使用者和投资者的利益，并改进土地估价机制，使其更加透明，要建立数据库并采用适当的方法。陈青敏表示：“应补充平衡国家、土地使用者和投资者利益这条原则；应建立明确的标准地块价值调整系数。地价表应采用五年周期，或者更灵活地，在价格出现显著波动时尽早公布调整方案。必须有独立、透明的核查方法，核实输入数据。应明确地价表的应用以及补偿、土地使用费和土地租赁费的系数，以避免价格博弈。应建立互联互通、实时更新的全国地价数据库。长远目标是减轻企业和公民的负担。”
 
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-11/bq-16-thanh_pho-anh_2.jpeg" alt="Image 73: 胡志明市公安局副局长陈鸿明大校。"></div><p align="center"><em>Image 73: 胡志明市公安局副局长陈鸿明大校。</em></p>
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-10/22.10-tsct_am-anh_1.jpg" alt="Image 72: 国会主席陈青敏在10月22日的小组会议 图自: quochoi.vn"></div><p align="center"><em>Image 72: 国会主席陈青敏在10月22日的小组会议 图自: quochoi.vn</em></p>
 
-胡志明市公安局副局长陈鸿明大校。
+国会主席陈青敏在10月22日的小组会议 图自: quochoi.vn
 
-预计，胡志明市为烈士亲属采集 DNA 样本的高峰期将持续到11月17日。（完）
+政策同步不仅应体现在统一地价法规上，还应确保土地征收、补偿、扶持和安置等相关法规得到一致、透明的执行。如果说政策同步是法律顺利实施的前提条件，那么保障公民权利必须贯穿整个实施过程。从实施角度来看，简化程序、合理分级分权、提高管理过程的透明度也是至关重要的要求。西宁省国会代表阮廷春表示：“首先，简化土地审批程序。其次是分级分权。第三，确保透明度，并尽可能减少土地过度划分，特别是同一类别内的土地划分，例如一年生耕地、多年生作物用地和其他价值相当的农业用地，以利于更好地管理。”
 
-Tag:VOV /VOVWORLD /胡志明市 /烈士 /家属 /采集 /DNA /样本
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-10/22.10-tsct_am-anh_2.jpg" alt="Image 73: 西宁省国会代表阮廷春 图自：baotayninh.vn"></div><p align="center"><em>Image 73: 西宁省国会代表阮廷春 图自：baotayninh.vn</em></p>
+
+西宁省国会代表阮廷春 图自：baotayninh.vn
+
+提高执行效率，增强信任
+
+即使是精心设计的政策，如果没有具体的指导、各部门间的协调以及各级政府明确的责任，也难以有效实施。因此，在完善法律的同时，必须确保政策实施的条件，加强监督检查，并及时解决出现的问题。
+
+更重要的是，规划、土地价格、补偿和安置计划等信息的公开必须与接收和处理公民建议意见的机制相辅相成。当土地相关决策得到清晰解释、贯彻执行并落实问责时，社会共识才能得到加强。国会主席陈青敏强调完善法律草案的重要性，并指出：“土地法必须精心、全面地起草、讨论。鉴于《土地法》关系到整体经济和人民生活，我们必须在本次会议上优先完成并通过《土地法》。”
+
+<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-10/22.10-tsct_am-anh_3.jpg?w=800&ssl=1&quality=75" alt="Image 74: 10月22日的延鸿会场 图自: quochoi.vn"></div><p align="center"><em>Image 74: 10月22日的延鸿会场 图自: quochoi.vn</em></p>
+
+10月22日的延鸿会场 图自: quochoi.vn
+
+《土地法》的修改补充是释放发展资源、提高国家管理效率的关键一步。然而，要使这些资源真正成为发展的驱动力，政策的实施必须全面同步、透明、公平；其中，必须通过具体的法规和有效的执行机制来保障人民的合法权益。
+
+政策同步是消除瓶颈的先决条件；保障人民权利是凝聚共识的基础。将这两项要求结合起来，有助于更有效地利用土地，协调国家、人民和企业的利益，并有助于促进可持续的社会经济发展。（完）
+
+Tag:VOV /VOVWORLD /政策 /同步 /保障 /人民 /权益
 
 This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.
 
 您的评论将在发布前经过审核 提交评论
 
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_large/public/2026-09/bq-19.9-am%20toi-25-%20quy%20tap.jpg" alt="Image 75"></div><p align="center"><em>Image 75</em></p>
+<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-10/15.10-tsct-am-anh2.jpg?w=800&ssl=1&quality=75" alt="Image 76"></div><p align="center"><em>Image 76</em></p>
 
-[VOVWORLD] - K90队在干丹省归集了8具烈士遗骸，在磅清扬省归集了2具烈士遗骸。
+[VOVWORLD] - 每年的10月17日是为了贫困者日‌。减贫的最终目标不仅是帮助贫困人口克服眼前的困难，更是为他们创造可持续脱贫的基础，并降低返贫风险。这正是越共十四大文件所阐述的精神，强调要构建多层次、现代化、覆盖全民的社会保障体系，确保不让任何人掉队。
 
-<div align="center"><img src="https://vovworld.vn/zh-CN/xinwen/huzhimingshiweijin7000minglieshijiashucaijidnayangben-2479934.vov5" alt="Image 76"></div><p align="center"><em>Image 76</em></p>
+<div align="center"><img src="https://vovworld.vn/zh-CN/yuenanxinjiyuan/zhengcetongbu-baozhangrenminquanyi-2474785.vov5" alt="Image 77"></div><p align="center"><em>Image 77</em></p>
 
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_medium/public/2026-08/1008_am_16_0.jpg" alt="Image 77"></div><p align="center"><em>Image 77</em></p>
+<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-10/08.10-tsct-anh1.jpg?w=800&ssl=1&quality=75" alt="Image 78"></div><p align="center"><em>Image 78</em></p>
 
-[VOVWORLD] - 国会副主席阮氏红同中央工作代表团及莱州省领导走访慰问优抚家庭，并向平流乡50户政策家庭、革命有功人员、橙剂受害者和特困家庭赠送慰问品。
+[VOVWORLD] - 越南共产党第十四届中央委员会第四次全体会议于10月8日在河内闭幕。会议讨论的内容之一，是干部队伍建设以及根本、全面革新干部工作。一切决策，只有由品质、能力、责任感都过硬的干部队伍来执行，才能真正落地见效。
 
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_medium/public/2026-08/15-doi_k93.jpg" alt="Image 79"></div><p align="center"><em>Image 79</em></p>
+<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-09/17.9-tsct%20am-anh%201.jpg?w=800&ssl=1&quality=75" alt="Image 80"></div><p align="center"><em>Image 80</em></p>
 
-[VOVWORLD] - 安江省省军事指挥部政治处K93队8月8日在安江省知尊乡苏顺村搜寻并归集了4具烈士遗骸。至此，自8月初至今，K93队已在安江省搜寻和归集了11具烈士遗骸。
+[VOVWORLD] - 越南共产党领导革命100年总结、未来100年国家发展领导方向暨社会主义过渡时期国家建设纲领40年实施总结指导委员会第二次会议，9月17日上午在河内举行。在党领导革命近100年的历程中，许多规律性经验得到总结，成为越南在新发展阶段的宝贵财富。
 
-<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/bg-audio.png" alt="Image 81"></div><p align="center"><em>Image 81</em></p>
+<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-09/10.09_tsct_am_01_0.jpg?w=800&ssl=1&quality=75" alt="Image 82"></div><p align="center"><em>Image 82</em></p>
+
+[VOVWORLD] - 在过去二十多年里，人数超过650万的海外越南人群体已成为国家的重要资源。除资金资源外，海外侨胞在知识、经验和国际人脉方面的资源，也正通过适当的体制和机制，准确投入到新纪元国家发展洪流中。
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/bg-audio.png" alt="Image 84"></div><p align="center"><em>Image 84</em></p>
 
 Video Player is loading.
 
@@ -1222,6 +1246,10 @@ Close Modal Dialog End of dialog window.
 
 最新推荐
 
+● 永旺集团计划在越南追加20亿美元投资
+
+● 甘肃地震：搜救行动结束
+
 ● 苏林总书记、国家主席：越南愿与二十国集团和国际社会一道促进对话、加强合作
 
 ● 俄罗斯宣布圣诞及新年期间在乌克兰实施三轮停火
@@ -1238,15 +1266,7 @@ Close Modal Dialog End of dialog window.
 
 ● 将越南美术中的胡志明主席形象介绍给国际友人
 
-● 2026年越南国际防务展：签署合同超10亿美元
-
-● 黎明兴要求提高人民保健质量
-
 热点新闻
-
-美国战略与国际问题研究中心评估在G20框架下推进美越贸易关系的前景
-
-2026年越南国际防务展开幕：和平、友谊、合作、共同发展
 
 越南之声对外部
 
@@ -1262,9 +1282,9 @@ Deputy Director: Cao Dinh Trung
 
 
 ---
-### 将遗产与手工艺村纳入创意经济潮流
+### 当西贡人学会“数字化生活”
 
-*2026-11-26*
+*2026-12-15 06:15*
 
 Chinese
 
@@ -1304,53 +1324,53 @@ Thai
 
 * * English * Vietnamese * Chinese * French * German * Indonesian * Japanese * Khmer * Korean * Lao * Russian * Spanish * Thai
 
-<div align="center"><img src="https://vovworld.vn/sites/default/files/2026-03/Frame%20499%20%282%29.png" alt="Image 55"></div><p align="center"><em>Image 55</em></p>
+<div align="center"><img src="https://vovworld.vn/sites/default/files/2026-03/Frame%20499%20%282%29.png" alt="Image 56"></div><p align="center"><em>Image 56</em></p>
 
 Chinese Chinese)
 
-1. 都市生活节奏
+1. 越南数字转型
 
 Facebook
 
-2026/11/26, Thứ năm, 11:24
+[VOVWORLD] - 一系列与日常生活紧密相关的创新模式，例如：数字咖啡馆、数字公民站、市场4.0、移动社区数字技术团队以及儿童数字大使和数字女性陪伴项目正在胡志明市大力推广。数字化转型正在蓬勃推进，帮助每位市民成为积极主动的数字公民。
 
-[VOVWORLD] - 传统文化价值在与当代生活相连接并以创新方式加以开发时，将获得更多生命力。在兴安省大铜乡，将遗产空间与手工艺村相连接，正在开辟旅游发展方向，同时将本土文化价值转化为地方经济的资源。
+<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/bq_7-13.12_vncds_anh_1_0.jpg?w=800&ssl=1&quality=75" alt="Image 72: 老年人正在接受指导，学习如何使用“数字公民”和“越南身份证”（VneID）等应用程序"></div><p align="center"><em>Image 72: 老年人正在接受指导，学习如何使用“数字公民”和“越南身份证”（VneID）等应用程序</em></p>
 
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-12/30.11-6.12-van_hoa-anh_1_2.jpg" alt="Image 71: 兴安省大铜乡弄上村 图片来源：hungyentourism.com.vn"></div><p align="center"><em>Image 71: 兴安省大铜乡弄上村 图片来源：hungyentourism.com.vn</em></p>
+老年人正在接受指导，学习如何使用“数字公民”和“越南身份证”（VneID）等应用程序
 
-兴安省大铜乡弄上村 图片来源：hungyentourism.com.vn
+在胡志明市劳动联合会，武氏雪鸾说，她以前花费大量时间收集新闻和进行规划。参加“数字前线——数字普及教育”培训课程，并使用Gemini和笔记本（NotebookLM）等人工智能（AI）平台后，她的工作效率显著提高。
 
-在兴安省大铜乡弄上村（ Lộng Thượng）的作坊里，锤子和凿子的声音依然有节奏地回响，传统铜铸造工艺在这里代代守护和传承。弄上村又称“龙村”，是当地独具特色的传统手工艺村之一。据村里统计，弄上村约有200户从事铜器制作或经营铜制品。
+她说：“一起事件发生期间，往往会有大量信息涌现，过去，收集整理这些信息非常困难。但现在，借助人工智能工具，我可以在最短的时间内完成信息收集整理。”
 
-弄上村村民杨文保说： “我们村从事铜铸造，铸造各种祭祀用品，如：铜鼎、铜烛台、铜鹤、铜钟、铜像等。据老人们讲，这门手艺已有约200多年历史。按照祖师的传统，首先必须下定决心与手艺共存亡，必须热爱这门手艺。”
+“数字平民学务”运动目前已覆盖胡志明市全部168个乡、坊、镇。在龙山乡，社区数字技术团队不是开班讲授枯燥的理论，而是灵活采用“走遍每条巷、敲开每扇门、排查每座养殖排”的做法。
 
-对手艺的热爱和工匠的尽心尽力，是弄上铜铸造工艺得以代代传承的因素。在发展过程中，工匠们也不断探索、改进款式、提升质量并丰富产品种类，以满足市场需求。
+龙山乡社区数字技术团队成员、第五村村长兼村委会秘书陈文信表示：“我们优先考虑为每户家庭提供1至2人的数字平民学务名额。村里还明确提出数字化转型目标，即努力促进和鼓励村民在整个过程中在线获取信息和提交申请。”
 
-手工艺村产品不仅服务国内市场，还出口到日本、中国台湾、韩国。市场的拓展有助于维持生产活动，为民众创造就业和收入，同时将凝结在手工艺品中的文化价值带给更多客户。
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-12/bq_7-13.12_vncds_anh_2_1.jpg" alt="Image 73: 在平利乡开展的数字技能普及试点课程"></div><p align="center"><em>Image 73: 在平利乡开展的数字技能普及试点课程</em></p>
 
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-12/30.11-6.12-van_hoa-anh_2_0.jpg" alt="Image 72: 2026年8月，喃寺被认定为国家级历史文化遗迹旅游点 &lt;br&gt; 图片来源：hungyentourism.com.vn"></div><p align="center"><em>Image 72: 2026年8月，喃寺被认定为国家级历史文化遗迹旅游点 &lt;br&gt; 图片来源：hungyentourism.com.vn</em></p>
+在平利乡开展的数字技能普及试点课程
 
-2026年8月，喃寺被认定为国家级历史文化遗迹旅游点 图片来源：hungyentourism.com.vn
+数字技术和人工智能（AI）不仅在办公和日常生活中应用，也在开发全新的教学方式。13岁的李太祖中学学生武氏庆蓝积极使用Canva和ChatGPT来辅助学习，同时保持独立思考。
 
-弄上铜器上的每一道雕刻、每一处花纹，都不单纯是装饰细节，还体现了历代工匠积累的审美、信仰和灵巧。正是这些独特的价值造就了产品的吸引力，使传统工艺在市场上占有一席之地。北宁市客户邓文河说： “铜原料很正宗，产品非常精致。我在这里买了5尊佛像，花了4至5亿越盾，以后还会继续购买。在兴安，弄村的产品非常棒。”
+他说：“过度使用人工智能可能会导致过度依赖，但对我而言，如果我拥有扎实的知识，我会将人工智能作为寻求帮助的工具。”
 
-同样在大铜乡，距离弄上村近3公里处是喃村，这里有喃寺（Chùa Nôm）（字名灵通古寺），以古朴的建筑、静谧的空间和富有独特艺术价值的泥塑佛像而闻名远近。游客来到这里，可以感受宁静与安宁。
+贯彻落实中央政治局关于科技、创新和数字化转型突破发展的第57号决议，及政府“第6号提案”的精神，公安部社会秩序行政管理局和胡志明市公安局联合部署了“数字市民服务站”系统。这是将现代科技便利直接带给民众的具体举措，该系统整合了六大类服务，包括：公共管理、数字医疗、安全保障、社会服务、交通违章查询以及银行金融。
 
-一名女性说：“来到这座古寺，我感到非常平安，内心感到宁静。踏入寺门，不再思虑什么，只是一心向佛。”
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-12/bq_7-13.12_vncds_anh_3_1.jpg" alt="Image 74: 人们在“数字市民服务站”体验服务"></div><p align="center"><em>Image 74: 人们在“数字市民服务站”体验服务</em></p>
 
-另一名男性说：“第一次来到喃寺，我不仅被清净美景所打动，还感受到一种非常亲切的感觉，仿佛回到了古老的乡村。特别是那些古老的泥塑佛像和糯村的空间，让我真切感受到这里文化和历史的深度。这次旅行不仅给我留下宁静的感受，还非常难忘。”
+人们在“数字市民服务站”体验服务
 
-喃寺 周围是长满青苔的村门、石桥、古老的大铜亭、喃集市、古宅和古石井，共同构成北部乡村的特色风貌。对许多游客来说，喃村的魅力不仅在于古建筑的美丽，还在于回到古老乡村空间时那份宁静、亲切的感受。这些体验造就了目的地的独特价值。特别是，2026年8月，喃寺被认定为国家级历史文化遗迹旅游点，为弘扬这里的遗产价值增添了动力。
+胡志明市公安局“6号提案”实施负责人吴春寿大校说：“胡市公安局正与合作单位共同开发和扩建数字市民服务站，以更好地服务市民，将市民置于行政改革的核心。数字市民服务站提供诸多便利，即使没有智能手机或手机应用程序也能使用，从而获得各种服务。”
 
-从这个目的地出发，大铜乡正致力于打造一条连接历史文化遗产与弄上铜铸造手工艺村的体验之旅，让游客不仅参观、探索，还能体验地方的文化价值。大铜乡党委副书记、人民委员会主席孙玉准说：“今后，本乡将注重原状保护各遗迹；同时打造连接古村—喃寺—亭—手工艺村及区域内各目的地的旅游线路。其中，特别注重发展与文化保护相结合的旅游，发挥社区作用并为民众创造生计。”
+胡志明市正逐步将每位居民打造成为自信、充满活力的“数字市民”，成为建设智慧、文明、可持续发展城市的核心力量。（完）
 
-Tag:VOV /VOVWORLD /遗产 /手工艺村 /创意 /经济 /潮流
+Tag:VOV /VOVWORLD /西贡人 /学会 /数字化 /生活
 
 This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.
 
 您的评论将在发布前经过审核 提交评论
 
-<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/bg-audio.png" alt="Image 74"></div><p align="center"><em>Image 74</em></p>
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/bg-audio.png" alt="Image 76"></div><p align="center"><em>Image 76</em></p>
 
 Video Player is loading.
 
@@ -1412,6 +1432,16 @@ Close Modal Dialog End of dialog window.
 
 最新推荐
 
+● 永旺集团计划在越南追加20亿美元投资
+
+● 甘肃地震：搜救行动结束
+
+● 苏林总书记、国家主席：越南愿与二十国集团和国际社会一道促进对话、加强合作
+
+● 俄罗斯宣布圣诞及新年期间在乌克兰实施三轮停火
+
+● 2026年越南工贸部门126家卓越和模范企业获表彰
+
 ● 越美结束ART协定谈判
 
 ● 越南西宁省第11区人民法院通知书
@@ -1421,16 +1451,6 @@ Close Modal Dialog End of dialog window.
 ● 越方领导人就甘肃地震灾害向中方致慰问电
 
 ● 将越南美术中的胡志明主席形象介绍给国际友人
-
-● 2026年越南国际防务展：签署合同超10亿美元
-
-● 黎明兴要求提高人民保健质量
-
-● 苏林会见美国一些集团、投资基金领导
-
-● 越南参加二十国集团峰会：扩大合作，争取发展资源
-
-● 中国甘肃地震：死亡人数升至61人
 
 热点新闻
 
@@ -1445,3 +1465,17 @@ Deputy Director: Bui Manh Hung
 Deputy Director: Cao Dinh Trung
 
 (084) 38266707 38266707)
+
+
+---
+### 一组歌颂劳动者的时代金曲
+
+*2026-05-03*
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260809033959im_/http:/vovworld.vn:443/sites/default/files/world/Uploaded/bichthuan/2022_05_04/quoctelaodong_XXMJ.jpg?w=800&quality=75"></div>
+
+星期日, 21:04, 03/05/2026
+
+(VOVWORLD) - 劳动创造人类，劳动更创造未来。劳动者伟大、光荣，劳动者最值得歌颂。“五一”劳动节又到了，在今天的音乐节目里，请欣赏一组歌颂劳动者的不朽之歌。
+
+Audio Player Latest Section Popular Section

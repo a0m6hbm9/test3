@@ -30,11 +30,11 @@
 
 安华也说，《自我重塑》汇集他对国家未来的思考和见解，展现他思想演变的历程，而这些思想源于个人经历、广泛阅读，以及对不同文化和文明的接触与了解。
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/d2fbe98f4a961540d2e8e132777e667d6b20c7c0bbbc5-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c77b074fd313ca8d3f341c5caae8922f5f2670459b269-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/a286738aff223e8cd5e18e4efd32dedf6b20c32bd6b7d-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/836bb05cf233cd68dd6424b544b36ad86b20b733f3fc3-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：安华：多元团结是国家优势 · 促新生代摒弃狭隘种族主义、news malaysia
 
@@ -74,11 +74,11 @@
 
 他说，其他东盟国家如柬埔寨、泰国及汶莱也已表达兴趣，希望了解这三个国家如何处理网络安全课题。
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/d2fbe98f4a961540d2e8e132777e667d6b20c7c0bbbc5-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c77b074fd313ca8d3f341c5caae8922f5f2670459b269-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/a286738aff223e8cd5e18e4efd32dedf6b20c32bd6b7d-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/836bb05cf233cd68dd6424b544b36ad86b20b733f3fc3-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：马新同意加强网安合作保护儿童 · 法米：研究限制自动播放防沉迷、news malaysia
 
@@ -108,11 +108,11 @@
 
 陆兆福说，他始终相信，将资金和资源投入教育，是对国家最好的投资，就连他的国会议员选区拨款，每年至少有六成用于教育用途，包括中小学。
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/d2fbe98f4a961540d2e8e132777e667d6b20c7c0bbbc5-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c77b074fd313ca8d3f341c5caae8922f5f2670459b269-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/a286738aff223e8cd5e18e4efd32dedf6b20c32bd6b7d-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/836bb05cf233cd68dd6424b544b36ad86b20b733f3fc3-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：陆兆福复职交长履诺·捐薪10万助清寒学子【视频】、news malaysia
 
@@ -158,13 +158,53 @@
 
 他解释，卫生部无需再根据上个月的报告作出应对，而是能近乎实时地鉴定新出现的疾病集群及医院运作瓶颈，并在危机爆发之前，精准地为有需要的社区调派医生、安排病床及提供预防性医疗服务。
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/d2fbe98f4a961540d2e8e132777e667d6b20c7c0bbbc5-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c77b074fd313ca8d3f341c5caae8922f5f2670459b269-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/a286738aff223e8cd5e18e4efd32dedf6b20c32bd6b7d-medium?w=1200&ssl=1&quality=75"></div>
+
+標籤：放眼医疗机构数码化提前5年达标 · 卫生部：精准执行公共卫生工作、news malaysia
+
+
+---
+### 大马明年4月办耶路撒冷国际会议·外长：避免巴勒斯坦课题被遗忘
+
+*2026-12-15 12:55｜BERNAMA*
+
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/d2fbe98f4a961540d2e8e132777e667d6b20c7c0bbbc5?w=1200&ssl=1&quality=75"></div>
+
+（吉隆坡15日马新社讯）外交部长拿督斯里莫哈末哈山指出，马来西亚计划明年4月举办一场关于耶路撒冷的国际会议，以确保巴勒斯坦人民的斗争持续受到关注，不被国际社会遗忘。
+
+他说，这场会议定于4月5日至11日在首都举行，预计汇聚非政府组织和积极为巴勒斯坦人民权益发声的国际领袖。
+
+“我们正在策划，他们希望由我们主办这场会议，因为他们相信马来西亚在国际舞台上能够发出坚定而有力的声音。因此，他们认为由马来西亚主办更为合适。
+
+“这些领袖及非政府组织自愿前来，与我们共同推动相关议程，让巴勒斯坦人民所承受的苦难与暴行得以终止。”
+
+他今日在国会上议院回答上议员拿督莫哈末礼祖安教授建议将巴勒斯坦声援集会扩大至州及区域层面，以避免人民的支持热度减退，这么回答。
+
+此外，莫哈末哈山提到，我国正考虑接受与南非共同担任海牙集团联合主席的邀请，以加强国际社会在外交及法律层面对以色列施压的力度。
+
+他说，政府对这项邀请保持开放态度，但希望确保马来西亚在有关委员会中发挥真正积极且有效的作用。
+
+“我们正在考虑。担任联合主席是可以的，但我们必须发挥积极作用。我们不希望只是坐在主席位子上，却什么也不做。”
+
+他是在回答有关马来西亚对巴勒斯坦课题最新立场的提问时，这么说。
+
+莫哈末哈山指出，凝聚全球声音的努力面对国际政治压力的挑战，但马来西亚对支持巴勒斯坦人民斗争的立场坚定不移。
+
+另一方面，他说，政府今日将向联合国巴勒斯坦难民救济和工程处（UNRWA）及相关非政府组织提供总额1600万令吉的援助，以协助巴勒斯坦人民应对冬季及加沙严重水灾。
+
+他说，政府此前通过战略合作机制，动用巴勒斯坦人民人道主义信托基金（AKRP）于2023年及2024年期间筹集的款项，已拨出9600万令吉用于相关援助工作，合作伙伴包括国际红十字会与红新月会联合会，以及善行行动（Ops Ihsan）旗下的非政府组织联盟。
+
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c77b074fd313ca8d3f341c5caae8922f5f2670459b269-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/a286738aff223e8cd5e18e4efd32dedf6b20c32bd6b7d-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/836bb05cf233cd68dd6424b544b36ad86b20b733f3fc3-medium?w=1200&ssl=1&quality=75"></div>
 
-標籤：放眼医疗机构数码化提前5年达标 · 卫生部：精准执行公共卫生工作、news malaysia
+標籤：大马明年4月办耶路撒冷国际会议·外长：避免巴勒斯坦课题被遗忘、news malaysia
 
 
 ---
@@ -192,6 +232,10 @@
 
 RelatedNews Recommended
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/d2fbe98f4a961540d2e8e132777e667d6b20c7c0bbbc5-medium?w=1200&ssl=1&quality=75"></div>
+
+大马明年4月办耶路撒冷国际会议·外长：避免巴勒斯坦课题被遗忘
+
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/a286738aff223e8cd5e18e4efd32dedf6b20c32bd6b7d-medium?w=1200&ssl=1&quality=75"></div>
 
 【黄金投资案】16人到反洗黑钱办公室录供助查
@@ -199,10 +243,6 @@ RelatedNews Recommended
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/836bb05cf233cd68dd6424b544b36ad86b20b733f3fc3-medium?w=1200&ssl=1&quality=75"></div>
 
 尤斯尼受委第20任海军司令 · 任期于明年1月18日生效
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/0d404a70ee7ee64e45ffb85e0499a5fc6b20b2d0d2d12-medium?w=1200&ssl=1&quality=75"></div>
-
-PHB亏损逐年收窄至910万·安华：预计明年恢复盈利
 
 標籤：空军基地运毒案：主谋料明天押返大马、news malaysia
 
@@ -230,11 +270,11 @@ PHB亏损逐年收窄至910万·安华：预计明年恢复盈利
 
 根据媒体上周四的报道，警方在对有关黄金投资计划展开调查后，已逮捕12人及冻结总额超过318万令吉的34个银行户头。
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/d2fbe98f4a961540d2e8e132777e667d6b20c7c0bbbc5-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c77b074fd313ca8d3f341c5caae8922f5f2670459b269-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/836bb05cf233cd68dd6424b544b36ad86b20b733f3fc3-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/0d404a70ee7ee64e45ffb85e0499a5fc6b20b2d0d2d12-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：【黄金投资案】16人到反洗黑钱办公室录供助查、news malaysia
 
@@ -260,17 +300,55 @@ PHB亏损逐年收窄至910万·安华：预计明年恢复盈利
 
 RelatedNews Recommended
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/d2fbe98f4a961540d2e8e132777e667d6b20c7c0bbbc5-medium?w=1200&ssl=1&quality=75"></div>
+
+大马明年4月办耶路撒冷国际会议·外长：避免巴勒斯坦课题被遗忘
+
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c77b074fd313ca8d3f341c5caae8922f5f2670459b269-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/a286738aff223e8cd5e18e4efd32dedf6b20c32bd6b7d-medium?w=1200&ssl=1&quality=75"></div>
 
 【黄金投资案】16人到反洗黑钱办公室录供助查
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/0d404a70ee7ee64e45ffb85e0499a5fc6b20b2d0d2d12-medium?w=1200&ssl=1&quality=75"></div>
-
-PHB亏损逐年收窄至910万·安华：预计明年恢复盈利
-
 標籤：尤斯尼受委第20任海军司令 · 任期于明年1月18日生效、news malaysia
+
+
+---
+### PHB亏损逐年收窄至910万·安华：预计明年恢复盈利
+
+*2026-12-15 12:55｜BERNAMA*
+
+PHB亏损逐年收窄至910万·安华：预计明
+
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/0d404a70ee7ee64e45ffb85e0499a5fc6b20b2d0d2d12?w=1200&ssl=1&quality=75"></div>
+
+（吉隆坡15日马新社讯）首相兼财长拿督斯里安华指出，土著投资地产公司（PHB）预计最快明年转亏为盈。
+
+他说，PHB在计算租金收入及派发土著地产信托基金（AHB）的股息后，盈利从2017年的4280万令吉，下降至2018年的2280万令吉及2019年的430万令吉，随后于2020年蒙受2440万令吉亏损、2021年亏损5300万令吉，以及2022年亏损9450万令吉。
+
+“自昌明政府执政以来，我们更换PHB的领导层，并加强治理及投资纪律。
+
+“PHB的亏损连续3年收窄，从2023年的7100万令吉，降至2024年的5080万令吉及2025年的910万令吉。”
+
+他今日在国会上议院回答上议员拿督莫哈末哈达有关政府采取什么行动，以应对国会公共账目委员会揭发PHB偏离原有土著使命的问题时，这么回应。
+
+安华提到，政府通过官联投资公司（GLIC）及官联公司（GLC）实施多项措施，以加强土著发展议程。
+
+他说，其中包括落实体面生活工资，该工资标准两度上调，先调至3100令吉，明年再调至3400令吉，惠及23万名员工，包括土著群体。
+
+此外，由6家官联投资公司、国家石油公司（Petronas）及官联公司网络于今年推介的昌明人才计划，为年轻人提供培训及就业机会，目标是明年创造3万个新就业机会，包括通过私人界参与来实现。
+
+“官联公司及国油公司设定从土著企业取得450亿令吉采购额的目标。2006年以来未曾检讨的官联公司采购指南将在2027年进行更新。
+
+“供应商的成就，也体现在公司的成长、创新能力及对新市场的成功开拓上。”
+
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/d2fbe98f4a961540d2e8e132777e667d6b20c7c0bbbc5-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c77b074fd313ca8d3f341c5caae8922f5f2670459b269-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/a286738aff223e8cd5e18e4efd32dedf6b20c32bd6b7d-medium?w=1200&ssl=1&quality=75"></div>
+
+標籤：PHB亏损逐年收窄至910万·安华：预计明年恢复盈利、news malaysia
 
 
 ---
@@ -296,15 +374,15 @@ PHB亏损逐年收窄至910万·安华：预计明年恢复盈利
 
 RelatedNews Recommended
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/d2fbe98f4a961540d2e8e132777e667d6b20c7c0bbbc5-medium?w=1200&ssl=1&quality=75"></div>
+
+大马明年4月办耶路撒冷国际会议·外长：避免巴勒斯坦课题被遗忘
+
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c77b074fd313ca8d3f341c5caae8922f5f2670459b269-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/a286738aff223e8cd5e18e4efd32dedf6b20c32bd6b7d-medium?w=1200&ssl=1&quality=75"></div>
 
 【黄金投资案】16人到反洗黑钱办公室录供助查
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/836bb05cf233cd68dd6424b544b36ad86b20b733f3fc3-medium?w=1200&ssl=1&quality=75"></div>
-
-尤斯尼受委第20任海军司令 · 任期于明年1月18日生效
 
 標籤：陆兆福：争取拨款购置列车 · 冀半年内改善电动火车服务、news malaysia
 
@@ -330,15 +408,15 @@ RelatedNews Recommended
 
 RelatedNews Recommended
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/d2fbe98f4a961540d2e8e132777e667d6b20c7c0bbbc5-medium?w=1200&ssl=1&quality=75"></div>
+
+大马明年4月办耶路撒冷国际会议·外长：避免巴勒斯坦课题被遗忘
+
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c77b074fd313ca8d3f341c5caae8922f5f2670459b269-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/a286738aff223e8cd5e18e4efd32dedf6b20c32bd6b7d-medium?w=1200&ssl=1&quality=75"></div>
 
 【黄金投资案】16人到反洗黑钱办公室录供助查
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/836bb05cf233cd68dd6424b544b36ad86b20b733f3fc3-medium?w=1200&ssl=1&quality=75"></div>
-
-尤斯尼受委第20任海军司令 · 任期于明年1月18日生效
 
 標籤：安华：基设老化用水需求增加 · 促联邦各州携手加强水务管理、news malaysia
 
@@ -376,51 +454,13 @@ RelatedNews Recommended
 
 他促请民众协助打击走私活动，尤其是涉及香烟、酒精饮料、爆竹、毒品及交通工具的走私活动，知情者可拨打关税局免付费热线1-800-88-8855，或联络邻近的关税局办公室提供情报。
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/d2fbe98f4a961540d2e8e132777e667d6b20c7c0bbbc5-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c77b074fd313ca8d3f341c5caae8922f5f2670459b269-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/a286738aff223e8cd5e18e4efd32dedf6b20c32bd6b7d-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/836bb05cf233cd68dd6424b544b36ad86b20b733f3fc3-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：关税局11个月侦破6505宗走私案 · 起获逾27亿令吉物品香烟占24%、news malaysia
-
-
----
-### PHB亏损逐年收窄至910万·安华：预计明年恢复盈利
-
-*2026-12-15 11:59｜BERNAMA*
-
-PHB亏损逐年收窄至910万·安华：预计明
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/0d404a70ee7ee64e45ffb85e0499a5fc6b20b2d0d2d12?w=1200&ssl=1&quality=75"></div>
-
-（吉隆坡15日马新社讯）首相兼财长拿督斯里安华指出，土著投资地产公司（PHB）预计最快明年转亏为盈。
-
-他说，PHB在计算租金收入及派发土著地产信托基金（AHB）的股息后，盈利从2017年的4280万令吉，下降至2018年的2280万令吉及2019年的430万令吉，随后于2020年蒙受2440万令吉亏损、2021年亏损5300万令吉，以及2022年亏损9450万令吉。
-
-“自昌明政府执政以来，我们更换PHB的领导层，并加强治理及投资纪律。
-
-“PHB的亏损连续3年收窄，从2023年的7100万令吉，降至2024年的5080万令吉及2025年的910万令吉。”
-
-他今日在国会上议院回答上议员拿督莫哈末哈达有关政府采取什么行动，以应对国会公共账目委员会揭发PHB偏离原有土著使命的问题时，这么回应。
-
-安华提到，政府通过官联投资公司（GLIC）及官联公司（GLC）实施多项措施，以加强土著发展议程。
-
-他说，其中包括落实体面生活工资，该工资标准两度上调，先调至3100令吉，明年再调至3400令吉，惠及23万名员工，包括土著群体。
-
-此外，由6家官联投资公司、国家石油公司（Petronas）及官联公司网络于今年推介的昌明人才计划，为年轻人提供培训及就业机会，目标是明年创造3万个新就业机会，包括通过私人界参与来实现。
-
-“官联公司及国油公司设定从土著企业取得450亿令吉采购额的目标。2006年以来未曾检讨的官联公司采购指南将在2027年进行更新。
-
-“供应商的成就，也体现在公司的成长、创新能力及对新市场的成功开拓上。”
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c77b074fd313ca8d3f341c5caae8922f5f2670459b269-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/a286738aff223e8cd5e18e4efd32dedf6b20c32bd6b7d-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/836bb05cf233cd68dd6424b544b36ad86b20b733f3fc3-medium?w=1200&ssl=1&quality=75"></div>
-
-標籤：PHB亏损逐年收窄至910万·安华：预计明年恢复盈利、news malaysia
 
 
 ---
@@ -442,49 +482,13 @@ PHB亏损逐年收窄至910万·安华：预计明
 
 1967年马新社法令（780法令）规定，监管理事会主席由国家元首委任，按惯例由高庭法官出任，以保障该理事会的独立性和透明度，确保马新社始终遵循成立宗旨和原则。
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/d2fbe98f4a961540d2e8e132777e667d6b20c7c0bbbc5-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c77b074fd313ca8d3f341c5caae8922f5f2670459b269-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/a286738aff223e8cd5e18e4efd32dedf6b20c32bd6b7d-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/836bb05cf233cd68dd6424b544b36ad86b20b733f3fc3-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：马新社监管理事会：新主席拉惹阿末听取业务汇报、news malaysia
-
-
----
-### 明年执法津贴增至300令吉 · 逾4千陆交局执法人员受惠
-
-*2026-12-14 17:37｜BERNAMA*
-
-明年执法津贴增至300令吉 · 逾4千陆交局执法人员受惠
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/341871109c63a60689b065be6f18f4da685d04051483f?w=1200&ssl=1&quality=75"></div>
-
-（布城14日马新社讯）从明年1月开始，超过4000名陆路交通局执法官员及人员的每月执法津贴，将从200令吉调高至300令吉。
-
-陆交局总监拿督艾迪法德里今天发文告说，该局感谢首相宣布调高津贴，并指此举措反映政府肯定执法人员在履行交通执法职责时展现的敬业和奉献精神，以及责任感。
-
-“这项肯定为陆交局全体人员注入强心针，激励他们继续加强执法成效，并秉持廉正、专业及问责精神提升服务传递质量。
-
-他指出，陆交局也致力于继续加强该局的职能及责任，确保人民遵守交通法律，并提高道路安全水平，维护人民的利益及福祉。
-
-首相拿督斯里安华昨天宣布，符合资格的执法官员及人员，其执法激励金将从每月200令吉调高至300令吉，明年起生效。
-
-他说，该措施涉及执法官员及人员，包括约5000名陆交局人员、4000名移民局人员及2500名内贸部人员。
-
-RelatedNews Recommended
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c77b074fd313ca8d3f341c5caae8922f5f2670459b269-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/a286738aff223e8cd5e18e4efd32dedf6b20c32bd6b7d-medium?w=1200&ssl=1&quality=75"></div>
-
-【黄金投资案】16人到反洗黑钱办公室录供助查
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/836bb05cf233cd68dd6424b544b36ad86b20b733f3fc3-medium?w=1200&ssl=1&quality=75"></div>
-
-尤斯尼受委第20任海军司令 · 任期于明年1月18日生效
-
-標籤：明年执法津贴增至300令吉 · 逾4千陆交局执法人员受惠、news malaysia
 
 
 ---
@@ -532,11 +536,11 @@ RelatedNews Recommended
 
 苏尤迪说，涉案警员已被安置在特别拘留所等待纪律程序；两个集团的嫌犯则根据印尼毒品法令，面对包括死刑或终身监禁在内的刑罚，另外也可能被控洗黑钱罪名。
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/d2fbe98f4a961540d2e8e132777e667d6b20c7c0bbbc5-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c77b074fd313ca8d3f341c5caae8922f5f2670459b269-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/a286738aff223e8cd5e18e4efd32dedf6b20c32bd6b7d-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/836bb05cf233cd68dd6424b544b36ad86b20b733f3fc3-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：印尼警方捣毁两大贩毒集团 · 大马男涉向东爪哇供应冰毒、news malaysia
 
@@ -562,15 +566,15 @@ RelatedNews Recommended
 
 RelatedNews Recommended
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/d2fbe98f4a961540d2e8e132777e667d6b20c7c0bbbc5-medium?w=1200&ssl=1&quality=75"></div>
+
+大马明年4月办耶路撒冷国际会议·外长：避免巴勒斯坦课题被遗忘
+
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c77b074fd313ca8d3f341c5caae8922f5f2670459b269-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/a286738aff223e8cd5e18e4efd32dedf6b20c32bd6b7d-medium?w=1200&ssl=1&quality=75"></div>
 
 【黄金投资案】16人到反洗黑钱办公室录供助查
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/836bb05cf233cd68dd6424b544b36ad86b20b733f3fc3-medium?w=1200&ssl=1&quality=75"></div>
-
-尤斯尼受委第20任海军司令 · 任期于明年1月18日生效
 
 標籤：加拿大前总理马丁逝世 · 安华缅怀挚友及其贡献、news malaysia
 
@@ -592,15 +596,15 @@ RelatedNews Recommended
 
 RelatedNews Recommended
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/d2fbe98f4a961540d2e8e132777e667d6b20c7c0bbbc5-medium?w=1200&ssl=1&quality=75"></div>
+
+大马明年4月办耶路撒冷国际会议·外长：避免巴勒斯坦课题被遗忘
+
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c77b074fd313ca8d3f341c5caae8922f5f2670459b269-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/a286738aff223e8cd5e18e4efd32dedf6b20c32bd6b7d-medium?w=1200&ssl=1&quality=75"></div>
 
 【黄金投资案】16人到反洗黑钱办公室录供助查
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/836bb05cf233cd68dd6424b544b36ad86b20b733f3fc3-medium?w=1200&ssl=1&quality=75"></div>
-
-尤斯尼受委第20任海军司令 · 任期于明年1月18日生效
 
 標籤：用户反映Meta旗下平台故障·Whatsapp面子书IG受影响、news malaysia
 
@@ -640,11 +644,11 @@ RelatedNews Recommended
 
 东铁每周一至周四每天提供12个班次，两个方向各有6趟；周五至周日则增加至每天16个班次，两个方向各有8趟，运营时间从早上6时至午夜12时。
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/d2fbe98f4a961540d2e8e132777e667d6b20c7c0bbbc5-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c77b074fd313ca8d3f341c5caae8922f5f2670459b269-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/a286738aff223e8cd5e18e4efd32dedf6b20c32bd6b7d-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/836bb05cf233cd68dd6424b544b36ad86b20b733f3fc3-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：东铁扩大丹州中小企业商机 · 阿克玛：减少依赖当地市场、news malaysia
 
@@ -686,11 +690,11 @@ RelatedNews Recommended
 
 此外，大马设计理事会（MRM）也肩负协助本地企业，尤其是中小型企业建立自主品牌形象、提升产品品质和竞争力的职责，并推动企业从原始设备制造（OEM）模式，转向自主品牌制造（OBM）模式。
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/d2fbe98f4a961540d2e8e132777e667d6b20c7c0bbbc5-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c77b074fd313ca8d3f341c5caae8922f5f2670459b269-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/a286738aff223e8cd5e18e4efd32dedf6b20c32bd6b7d-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/836bb05cf233cd68dd6424b544b36ad86b20b733f3fc3-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：政府推“由大马制造” 议程·冀本地企业拥自主IP品牌、news malaysia
 
@@ -734,17 +738,53 @@ SOURCE: Dorsett Kai Tak, Hong Kong --BERNAMA
 
 RelatedNews Recommended
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/d2fbe98f4a961540d2e8e132777e667d6b20c7c0bbbc5-medium?w=1200&ssl=1&quality=75"></div>
+
+大马明年4月办耶路撒冷国际会议·外长：避免巴勒斯坦课题被遗忘
+
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c77b074fd313ca8d3f341c5caae8922f5f2670459b269-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/a286738aff223e8cd5e18e4efd32dedf6b20c32bd6b7d-medium?w=1200&ssl=1&quality=75"></div>
 
 【黄金投资案】16人到反洗黑钱办公室录供助查
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/836bb05cf233cd68dd6424b544b36ad86b20b733f3fc3-medium?w=1200&ssl=1&quality=75"></div>
-
-尤斯尼受委第20任海军司令 · 任期于明年1月18日生效
-
 標籤：香港启德帝盛酒店荣获2025 香港环境卓越大奖铜奖、news malaysia
+
+
+---
+### 明年执法津贴增至300令吉 · 逾4千陆交局执法人员受惠
+
+*2026-12-14 17:37｜BERNAMA*
+
+明年执法津贴增至300令吉 · 逾4千陆交局执法人员受惠
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F341871109c63a60689b065be6f18f4da685d04051483f&q=75"></div>
+
+（布城14日马新社讯）从明年1月开始，超过4000名陆路交通局执法官员及人员的每月执法津贴，将从200令吉调高至300令吉。
+
+陆交局总监拿督艾迪法德里今天发文告说，该局感谢首相宣布调高津贴，并指此举措反映政府肯定执法人员在履行交通执法职责时展现的敬业和奉献精神，以及责任感。
+
+“这项肯定为陆交局全体人员注入强心针，激励他们继续加强执法成效，并秉持廉正、专业及问责精神提升服务传递质量。
+
+他指出，陆交局也致力于继续加强该局的职能及责任，确保人民遵守交通法律，并提高道路安全水平，维护人民的利益及福祉。
+
+首相拿督斯里安华昨天宣布，符合资格的执法官员及人员，其执法激励金将从每月200令吉调高至300令吉，明年起生效。
+
+他说，该措施涉及执法官员及人员，包括约5000名陆交局人员、4000名移民局人员及2500名内贸部人员。
+
+RelatedNews Recommended
+
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/d2fbe98f4a961540d2e8e132777e667d6b20c7c0bbbc5-medium?w=1200&ssl=1&quality=75"></div>
+
+大马明年4月办耶路撒冷国际会议·外长：避免巴勒斯坦课题被遗忘
+
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c77b074fd313ca8d3f341c5caae8922f5f2670459b269-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/a286738aff223e8cd5e18e4efd32dedf6b20c32bd6b7d-medium?w=1200&ssl=1&quality=75"></div>
+
+【黄金投资案】16人到反洗黑钱办公室录供助查
+
+標籤：明年执法津贴增至300令吉 · 逾4千陆交局执法人员受惠、news malaysia
 
 
 ---
@@ -752,7 +792,7 @@ RelatedNews Recommended
 
 *2026-12-15 09:12｜BERNAMA*
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/f2852179392cd2874d0747f7e2f5ab346b1f913fb9712?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ff2852179392cd2874d0747f7e2f5ab346b1f913fb9712&q=75"></div>
 
 （吉隆坡14日马新社讯）首相兼财长拿督斯里安华指出，所有领袖包括政府首脑，都必须申报各自的财产及财富状况，以确保国家行政管理的廉正与问责。
 
@@ -774,11 +814,11 @@ RelatedNews Recommended
 
 有鉴于此，他向大型贪污宣战，并呼吁年轻人共同打击可能破坏制度及摧毁民族文明的贪腐行为。
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/d2fbe98f4a961540d2e8e132777e667d6b20c7c0bbbc5-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c77b074fd313ca8d3f341c5caae8922f5f2670459b269-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/a286738aff223e8cd5e18e4efd32dedf6b20c32bd6b7d-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/836bb05cf233cd68dd6424b544b36ad86b20b733f3fc3-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：所有领袖须申报财产确保廉正·安华：政治地位不能谋取私利【视频】、news malaysia
 
@@ -806,15 +846,15 @@ RelatedNews Recommended
 
 RelatedNews Recommended
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/d2fbe98f4a961540d2e8e132777e667d6b20c7c0bbbc5-medium?w=1200&ssl=1&quality=75"></div>
+
+大马明年4月办耶路撒冷国际会议·外长：避免巴勒斯坦课题被遗忘
+
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c77b074fd313ca8d3f341c5caae8922f5f2670459b269-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/a286738aff223e8cd5e18e4efd32dedf6b20c32bd6b7d-medium?w=1200&ssl=1&quality=75"></div>
 
 【黄金投资案】16人到反洗黑钱办公室录供助查
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/836bb05cf233cd68dd6424b544b36ad86b20b733f3fc3-medium?w=1200&ssl=1&quality=75"></div>
-
-尤斯尼受委第20任海军司令 · 任期于明年1月18日生效
 
 標籤：安华冀提高公正廉正醒觉意识·建议研讨会推广至城市和大学、news malaysia
 
@@ -846,11 +886,11 @@ RelatedNews Recommended
 
 双方互换的照会涵盖外交培训、能源合作、投资保护、避免双重征税及数码转型等重点领域。
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/d2fbe98f4a961540d2e8e132777e667d6b20c7c0bbbc5-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c77b074fd313ca8d3f341c5caae8922f5f2670459b269-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/a286738aff223e8cd5e18e4efd32dedf6b20c32bd6b7d-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/836bb05cf233cd68dd6424b544b36ad86b20b733f3fc3-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：安华拉赫蒙敲定合作方向 · 冀明上半年落实议定事项、news malaysia
 
@@ -882,11 +922,11 @@ RelatedNews Recommended
 
 大马对塔吉克斯坦的出口总额为7190万令吉（1690万美元），进口额则为10万令吉（3万1000美元）。
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/d2fbe98f4a961540d2e8e132777e667d6b20c7c0bbbc5-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c77b074fd313ca8d3f341c5caae8922f5f2670459b269-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/a286738aff223e8cd5e18e4efd32dedf6b20c32bd6b7d-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/836bb05cf233cd68dd6424b544b36ad86b20b733f3fc3-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：安华与塔总统拉赫蒙四眼会谈 · 探讨能源矿产及数码领域合作、news malaysia
 
@@ -922,11 +962,11 @@ RelatedNews Recommended
 
 出席者包括青年及体育部长道菲佐哈里医生、政府首席秘书丹斯里三苏阿兹里、公共服务局总监拿督阿都哈林等人。
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/d2fbe98f4a961540d2e8e132777e667d6b20c7c0bbbc5-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c77b074fd313ca8d3f341c5caae8922f5f2670459b269-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/a286738aff223e8cd5e18e4efd32dedf6b20c32bd6b7d-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/836bb05cf233cd68dd6424b544b36ad86b20b733f3fc3-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：政府研究开放亚罗士打周边土地 · 安华：外资对居林科技园兴趣浓、news malaysia
 
@@ -972,11 +1012,11 @@ RelatedNews Recommended
 
 他表明，经济部将继续推动经济结构转型，以解决可能导致我国发展落后的制约因素。
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/d2fbe98f4a961540d2e8e132777e667d6b20c7c0bbbc5-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c77b074fd313ca8d3f341c5caae8922f5f2670459b269-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/a286738aff223e8cd5e18e4efd32dedf6b20c32bd6b7d-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/836bb05cf233cd68dd6424b544b36ad86b20b733f3fc3-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：阿克玛：不能安于下游优势 · 大马须推动自主研发晶片、news malaysia
 
@@ -1018,11 +1058,11 @@ RelatedNews Recommended
 
 “对于LVGT，在12个月内销往大马的低价商品总额超过50万令吉的卖家，必须向大马皇家关税局注册。此义务也涵盖在LVGT条例之下，被视为卖家的平台营运商。”
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/d2fbe98f4a961540d2e8e132777e667d6b20c7c0bbbc5-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c77b074fd313ca8d3f341c5caae8922f5f2670459b269-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/a286738aff223e8cd5e18e4efd32dedf6b20c32bd6b7d-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/836bb05cf233cd68dd6424b544b36ad86b20b733f3fc3-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：第二财长：SJKP自2008年批近13万份申请、news malaysia
 
@@ -1048,11 +1088,11 @@ RelatedNews Recommended
 
 有鉴于此，沈志勤说，该数据显示我国人民的就业机会增加，尤其是在就业质量及薪金有所提升。
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/d2fbe98f4a961540d2e8e132777e667d6b20c7c0bbbc5-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c77b074fd313ca8d3f341c5caae8922f5f2670459b269-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/a286738aff223e8cd5e18e4efd32dedf6b20c32bd6b7d-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/836bb05cf233cd68dd6424b544b36ad86b20b733f3fc3-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：2022至今年9月制造业创逾33万工作、news malaysia
 
@@ -1090,11 +1130,11 @@ RelatedNews Recommended
 
 “许多制造业公司也面对同样的问题，他们无法达到相关要求。”
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/d2fbe98f4a961540d2e8e132777e667d6b20c7c0bbbc5-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c77b074fd313ca8d3f341c5caae8922f5f2670459b269-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/a286738aff223e8cd5e18e4efd32dedf6b20c32bd6b7d-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/836bb05cf233cd68dd6424b544b36ad86b20b733f3fc3-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：扎富睿：英伟达晶片许可短期不影响大马、news malaysia
 
@@ -1126,11 +1166,11 @@ RelatedNews Recommended
 
 这是拉赫蒙第3次访马，他于2003年来马展开工作访问，并于2014年进行国事访问。
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/d2fbe98f4a961540d2e8e132777e667d6b20c7c0bbbc5-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c77b074fd313ca8d3f341c5caae8922f5f2670459b269-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/a286738aff223e8cd5e18e4efd32dedf6b20c32bd6b7d-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/836bb05cf233cd68dd6424b544b36ad86b20b733f3fc3-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：拉赫蒙结束访问离马、news malaysia
 
@@ -1140,7 +1180,7 @@ RelatedNews Recommended
 
 *2026-12-11 18:07｜BERNAMA*
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/57860f39b70a24208234dd8ec3af7f746b1b9eaa0d750?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F57860f39b70a24208234dd8ec3af7f746b1b9eaa0d750&q=75"></div>
 
 （布城11日马新社讯）马来西亚同意支持塔吉克斯坦的提议，以参与开发该国自由经济区内的工业园及贸易物流枢纽，并在杜尚别设立贸易商行，从而加强双边经济合作。
 
@@ -1172,11 +1212,11 @@ RelatedNews Recommended
 
 此外，安华赞赏拉赫蒙的领导能力和丰富经验，带领塔吉克迈向和平与经济发展，并促进贸易和投资，并向在场的拉赫蒙保证，大马将继续加强与该国的友好关系与合作。
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/d2fbe98f4a961540d2e8e132777e667d6b20c7c0bbbc5-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c77b074fd313ca8d3f341c5caae8922f5f2670459b269-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/a286738aff223e8cd5e18e4efd32dedf6b20c32bd6b7d-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/836bb05cf233cd68dd6424b544b36ad86b20b733f3fc3-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：安华：大马支持塔吉克提议·参与工业园及贸易物流枢纽、news malaysia
 
@@ -1186,7 +1226,7 @@ RelatedNews Recommended
 
 *2026-12-12 09:14｜BERNAMA*
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/27f7537133035338c831683bb0f420276b1b805098f92?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F27f7537133035338c831683bb0f420276b1b805098f92&q=75"></div>
 
 （布城11日马新社讯）马来西亚与塔吉克斯坦秉持坚定且有原则的共同立场，谴责以色列每日在加沙和巴勒斯坦的暴行。
 
@@ -1204,11 +1244,11 @@ RelatedNews Recommended
 
 “让我们把握这个难得的机会，拉赫蒙总统在前苏联、中亚地区乃至塔吉克斯坦都拥有卓越的资历和丰富的经验。我们应借此机会分享他的经验，携手为穆斯林世界和国际社会做出贡献。”
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/d2fbe98f4a961540d2e8e132777e667d6b20c7c0bbbc5-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c77b074fd313ca8d3f341c5caae8922f5f2670459b269-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/a286738aff223e8cd5e18e4efd32dedf6b20c32bd6b7d-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/836bb05cf233cd68dd6424b544b36ad86b20b733f3fc3-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：马塔加强穆斯林世界合作 · 安华：齐推动阿富汗和平【视频】、news malaysia
 
@@ -1218,7 +1258,7 @@ RelatedNews Recommended
 
 *2026-12-11 12:47｜BERNAMA*
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/bc1df181d6000309e7ea15a0cc5878fc6b1b7dd9309c0?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fbc1df181d6000309e7ea15a0cc5878fc6b1b7dd9309c0&q=75"></div>
 
 （布城11日马新社讯）首相拿督斯里安华应塔吉克斯坦总统拉赫蒙邀请，计划于明年初报聘塔吉克斯坦，这将是马来西亚首相首次出访该国。
 
@@ -1246,11 +1286,11 @@ RelatedNews Recommended
 
 出席者包括外交部长拿督斯里莫哈末哈山、投资、贸易及工业部长拿督斯里佐哈里阿都干尼，以及经济部长阿克玛纳斯鲁拉。
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/d2fbe98f4a961540d2e8e132777e667d6b20c7c0bbbc5-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c77b074fd313ca8d3f341c5caae8922f5f2670459b269-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/a286738aff223e8cd5e18e4efd32dedf6b20c32bd6b7d-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/836bb05cf233cd68dd6424b544b36ad86b20b733f3fc3-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：安华应拉赫蒙邀请明年出访 · 成大马首位首相官访塔吉克、news malaysia
 
@@ -1260,7 +1300,7 @@ RelatedNews Recommended
 
 *2026-12-10 15:20｜BERNAMA*
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/2578b962d7b36fad8538a85ad6adda415e896ac15b01e?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F2578b962d7b36fad8538a85ad6adda415e896ac15b01e&q=75"></div>
 
 （峇株巴辖10日马新社讯）随着周二发生沙巴拿笃丹绒峇都（Tanjung Batu）沿海地区遭7名菲律宾籍持械分子闯入被捕事件，马来西亚武装部队已加强我国海域的巡逻和安全管制。
 
@@ -1280,11 +1320,11 @@ RelatedNews Recommended
 
 沙巴警察总监拿督维克多桑乔斯说，上述7名菲律宾公民被延扣4天至本星期日，警方援引1960年军火法令第8（a）条文，即在没有合法军火执照或准证的情况下，持有、保管、控制、携带或使用军火或弹药罪行，调查此案。
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/d2fbe98f4a961540d2e8e132777e667d6b20c7c0bbbc5-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c77b074fd313ca8d3f341c5caae8922f5f2670459b269-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/a286738aff223e8cd5e18e4efd32dedf6b20c32bd6b7d-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/836bb05cf233cd68dd6424b544b36ad86b20b733f3fc3-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：7菲律宾持械分子闯入沙沿海 · 防长：武装部队加强巡逻管制、news malaysia
 
@@ -1294,7 +1334,7 @@ RelatedNews Recommended
 
 *2026-12-08 13:20｜BERNAMA*
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/56751c987394c553f3933a313daa55d06b1793aa2b415?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F56751c987394c553f3933a313daa55d06b1793aa2b415&q=75"></div>
 
 （曼谷8日马新社讯）首相拿督斯里安华与泰国首相阿努廷今日重申，双方致力于加强双边合作，重点是将现有关系转化为惠及两国人民的切实利益。
 
@@ -1316,11 +1356,11 @@ RelatedNews Recommended
 
 两国已提前超越此前共同设定的2027年双边贸易额达300亿美元的目标。
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/d2fbe98f4a961540d2e8e132777e667d6b20c7c0bbbc5-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c77b074fd313ca8d3f341c5caae8922f5f2670459b269-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/a286738aff223e8cd5e18e4efd32dedf6b20c32bd6b7d-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/836bb05cf233cd68dd6424b544b36ad86b20b733f3fc3-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：马泰重申加强合作惠及人民 · 安华访问延续两国友谊互信、news malaysia
 
@@ -1358,15 +1398,15 @@ SOURCE: Space42 PLC --BERNAMA
 
 RelatedNews Recommended
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/d2fbe98f4a961540d2e8e132777e667d6b20c7c0bbbc5-medium?w=1200&ssl=1&quality=75"></div>
+
+大马明年4月办耶路撒冷国际会议·外长：避免巴勒斯坦课题被遗忘
+
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c77b074fd313ca8d3f341c5caae8922f5f2670459b269-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/a286738aff223e8cd5e18e4efd32dedf6b20c32bd6b7d-medium?w=1200&ssl=1&quality=75"></div>
 
 【黄金投资案】16人到反洗黑钱办公室录供助查
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/836bb05cf233cd68dd6424b544b36ad86b20b733f3fc3-medium?w=1200&ssl=1&quality=75"></div>
-
-尤斯尼受委第20任海军司令 · 任期于明年1月18日生效
 
 標籤：Space42 与 Viasat 携手成立 Equatys、news malaysia
 
@@ -1388,11 +1428,11 @@ RS Hyper 专为最大限度提高空间受限型仓库环境中的吞吐量而�
 
 RS Hyper 在高并发作业、路径密度、取货效率、运营安全和工业设计等方面实现了多项技术突破：
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/d2fbe98f4a961540d2e8e132777e667d6b20c7c0bbbc5-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c77b074fd313ca8d3f341c5caae8922f5f2670459b269-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/a286738aff223e8cd5e18e4efd32dedf6b20c32bd6b7d-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/836bb05cf233cd68dd6424b544b36ad86b20b733f3fc3-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：彰显紧凑空间内的高吞吐能力、news malaysia
 
@@ -1416,15 +1456,15 @@ SOURCE: Denodo Technologies Inc. (“Denodo”)
 
 RelatedNews Recommended
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/d2fbe98f4a961540d2e8e132777e667d6b20c7c0bbbc5-medium?w=1200&ssl=1&quality=75"></div>
+
+大马明年4月办耶路撒冷国际会议·外长：避免巴勒斯坦课题被遗忘
+
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c77b074fd313ca8d3f341c5caae8922f5f2670459b269-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/a286738aff223e8cd5e18e4efd32dedf6b20c32bd6b7d-medium?w=1200&ssl=1&quality=75"></div>
 
 【黄金投资案】16人到反洗黑钱办公室录供助查
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/836bb05cf233cd68dd6424b544b36ad86b20b733f3fc3-medium?w=1200&ssl=1&quality=75"></div>
-
-尤斯尼受委第20任海军司令 · 任期于明年1月18日生效
 
 標籤：news malaysia
 
@@ -1474,11 +1514,11 @@ MDP 是 Nearhuman 的第二款产品，此前其第一款产品车载 AI 安全�
 
 SOURCE: Nearhuman Ltd
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/d2fbe98f4a961540d2e8e132777e667d6b20c7c0bbbc5-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c77b074fd313ca8d3f341c5caae8922f5f2670459b269-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/a286738aff223e8cd5e18e4efd32dedf6b20c32bd6b7d-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/836bb05cf233cd68dd6424b544b36ad86b20b733f3fc3-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：Nearhuman 推出 MDP、以便于 AI 智能体操控联网硬件、news malaysia
 
@@ -1510,11 +1550,11 @@ Hong Ye Group Pte. Ltd. 是一家总部位于新加坡的清洁及设施服务�
 
 SOURCE: YYForce Inc.
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/d2fbe98f4a961540d2e8e132777e667d6b20c7c0bbbc5-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c77b074fd313ca8d3f341c5caae8922f5f2670459b269-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/a286738aff223e8cd5e18e4efd32dedf6b20c32bd6b7d-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/836bb05cf233cd68dd6424b544b36ad86b20b733f3fc3-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：news malaysia
 
@@ -1544,11 +1584,11 @@ YYForce Inc. 投资者关系部 电子邮箱：ir@yyforce.ai 官网： https://w
 
 SOURCE: YYForce Inc.
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/d2fbe98f4a961540d2e8e132777e667d6b20c7c0bbbc5-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c77b074fd313ca8d3f341c5caae8922f5f2670459b269-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/a286738aff223e8cd5e18e4efd32dedf6b20c32bd6b7d-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/836bb05cf233cd68dd6424b544b36ad86b20b733f3fc3-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：YYForce 力争 2027 年泰国业务营收突破 1 亿泰铢、news malaysia
 
@@ -1588,11 +1628,11 @@ Amazon Leo 是 Amazon 的低地球轨道卫星网络。其使命是为现有网�
 
 本公告所附照片可通过以下链接获取： http://www.globenewswire.com/NewsRoom/AttachmentNg/72d9b084-f23c-483e-a34c-2eb208d754f2
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/d2fbe98f4a961540d2e8e132777e667d6b20c7c0bbbc5-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c77b074fd313ca8d3f341c5caae8922f5f2670459b269-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/a286738aff223e8cd5e18e4efd32dedf6b20c32bd6b7d-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/836bb05cf233cd68dd6424b544b36ad86b20b733f3fc3-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：SPACE42 与 Amazon Leo 在阿联酋推出低地球轨道宽带服务、news malaysia
 
@@ -1638,10 +1678,10 @@ Gartner 于 2026 年 10 月警告称：“攻击者往往会在环境中潜伏�
 
 研究结果进一步表明，行业正日益将重心转向身份韧性：安全负责人不仅要检测威胁，还必须持续了解身份风险暴露情况、遏制安全失陷，并在预防措施失效时恢复可信的业务运行。
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/d2fbe98f4a961540d2e8e132777e667d6b20c7c0bbbc5-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c77b074fd313ca8d3f341c5caae8922f5f2670459b269-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/a286738aff223e8cd5e18e4efd32dedf6b20c32bd6b7d-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/836bb05cf233cd68dd6424b544b36ad86b20b733f3fc3-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：Quest Software 推动新一代身份安全发展、65% 的企业认为非人类身份是最大威胁、news malaysia

@@ -1,3 +1,61 @@
+### 韩联参议长人选：韩美移交战权条件已很成熟
+
+*2026-12-15 14:30｜全寅庆*
+
+韩联社首尔12月15日电 韩国联合参谋本部（联参）议长被提名人金圭河15日表示，韩方从美方收回战时作战指挥权（战权）的条件已经很成熟。
+
+金圭河当天在向国会国防委员会提交的人事听证答辩书中作如上表述。他表示，韩军一直以来为具备主导执行韩半岛防卫任务的能力而竭尽全力。
+
+就韩美在评估全面作战能力（FOC，即战权行使能力第二阶段评估）的过程中或出现意见分歧的情况，金圭河说，虽韩美按照“基于条件移交战权计划”推进相关工作，但双方在个别问题上出现意见分歧很正常。我认为，双方完全可以通过协商解决有关问题。
+
+对于“是否认为韩美随时都可移交战权”的提问，金圭河表示，将推动韩美朝着加强同盟与联合防卫态势的方向适时移交战权。（完）
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/04/PYH2026120402450001300_P4.jpg?w=1200&ssl=1&quality=75" alt="资料图片：12月4日，金圭河到首尔龙山区国防部大楼的听证筹备办公室上班。 韩联社"></div>
+
+资料图片：12月4日，金圭河到首尔龙山区国防部大楼的听证筹备办公室上班。 韩联社
+
+【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
+
+韩国安高官：韩美商定尽早重启核能合作磋商
+
+韩总统府：韩美就涉朝情报共享问题保持沟通
+
+韩国安高官魏圣洛：将力推韩美安全磋商获进展
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/15/MYH20261215005300038_P1.jpg?w=1200&ssl=1&quality=75" alt="朝鲜谈及韩美涉核磋商 称将增强核武力量"></div><p align="center"><em>朝鲜谈及韩美涉核磋商 称将增强核武力量</em></p>
+
+韩联参议长人选：韩美移交战权条件已很成熟
+
+
+---
+### NewJeans《Ditto》Spotify播放量破10亿
+
+*2026-12-15 14:19｜边龙珠*
+
+韩联社首尔12月15日电 经纪公司ADOR于15日表示，旗下女团NewJeans的热曲《Ditto》在全球最大音乐流媒体平台Spotify上的播放量突破10亿次大关。
+
+截至13日，《Ditto》累计播放量达到10.00368217亿次。这是继《OMG》后，NewJeans第二首在Spotify上累计播放量破10亿次的歌曲。
+
+《Ditto》是2022年12月发布的单曲辑《OMG》的收录曲。NewJeans凭借这首歌跻身公告牌百强单曲榜和英国官方排行榜百强单曲榜。
+
+另外，NewJeans明年上半年将由谐潾和惠仁两人继续以组合形式推出新专辑，回归歌坛。其余成员中，玟池将以演员身份活动，HANNI（范玉欣）则将以个人歌手身份开展活动。（完）
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/15/ACK20261215001600881_01_i_P4.jpg?w=1200&ssl=1&quality=75" alt="《Ditto》Spotify播放量破10亿纪念海报 ADOR供图（图片严禁转载复制）"></div>
+
+《Ditto》Spotify播放量破10亿纪念海报 ADOR供图（图片严禁转载复制）
+
+【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
+
+NewJeans谐潾惠仁明年上半年以两人组回归
+
+NewJeans《Super Shy》Spotify播放量破9亿
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/15/MYH20261215005300038_P1.jpg?w=1200&ssl=1&quality=75" alt="朝鲜谈及韩美涉核磋商 称将增强核武力量"></div><p align="center"><em>朝鲜谈及韩美涉核磋商 称将增强核武力量</em></p>
+
+NewJeans《Ditto》Spotify播放量破10亿
+
+
+---
 ### IU下月初将发行第六张正规专辑
 
 *2026-12-15 11:16｜边龙珠*
@@ -8,7 +66,7 @@
 
 新专发行后，IU将于明年在亚洲、澳大利亚等10个地区举行新一轮世界巡演“A Known Person”，首场演出将于明年1月16日至17日在泰国曼谷举行。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F15%2FACK20261215000800881_01_i_P4.jpg&q=75" alt="IU世巡“A Known Person”宣传海报 EDAM娱乐供图（图片严禁转载复制）"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/15/ACK20261215000800881_01_i_P4.jpg?w=1200&ssl=1&quality=75" alt="IU世巡“A Known Person”宣传海报 EDAM娱乐供图（图片严禁转载复制）"></div>
 
 IU世巡“A Known Person”宣传海报 EDAM娱乐供图（图片严禁转载复制）
 
@@ -16,9 +74,7 @@ IU世巡“A Known Person”宣传海报 EDAM娱乐供图（图片严禁转载�
 
 IU发行新单曲辑《Unknown Planet》
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F14%2FMYH20261214019700038_P1.jpg&q=75" alt="韩前行安部长李祥敏参与内乱案终审被判9年"></div>
-
-韩前行安部长李祥敏参与内乱案终审被判9年
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/15/MYH20261215005300038_P1.jpg?w=1200&ssl=1&quality=75" alt="朝鲜谈及韩美涉核磋商 称将增强核武力量"></div><p align="center"><em>朝鲜谈及韩美涉核磋商 称将增强核武力量</em></p>
 
 
 ---
@@ -30,7 +86,7 @@ IU发行新单曲辑《Unknown Planet》
 
 两只大熊猫当天并未露面，而是乘坐专用车辆缓缓绕行活动区域约20分钟。到场粉丝纷纷向它们道别，并送上美好祝福。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F10%2F19%2FPYH2026101903000088100_P4.jpg&q=75" alt="资料图片：三星物产度假村部门、主题游乐园“爱宝乐园”10月19日表示，双胞胎大熊猫“睿宝”和“辉宝”将从11月13日起进入检疫阶段。不久前，双胞胎熊猫返回中国的日程敲定，它们将于12月第三周被送往中国。图为“睿宝”（右）和“辉宝”。 韩联社/爱宝乐园供图（图片严禁转载复制）"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/10/19/PYH2026101903000088100_P4.jpg?w=1200&ssl=1&quality=75" alt="资料图片：三星物产度假村部门、主题游乐园“爱宝乐园”10月19日表示，双胞胎大熊猫“睿宝”和“辉宝”将从11月13日起进入检疫阶段。不久前，双胞胎熊猫返回中国的日程敲定，它们将于12月第三周被送往中国。图为“睿宝”（右）和“辉宝”。 韩联社/爱宝乐园供图（图片严禁转载复制）"></div>
 
 资料图片：三星物产度假村部门、主题游乐园“爱宝乐园”10月19日表示，双胞胎大熊猫“睿宝”和“辉宝”将从11月13日起进入检疫阶段。不久前，双胞胎熊猫返回中国的日程敲定，它们将于12月第三周被送往中国。图为“睿宝”（右）和“辉宝”。 韩联社/爱宝乐园供图（图片严禁转载复制）
 
@@ -38,13 +94,13 @@ IU发行新单曲辑《Unknown Planet》
 
 “睿宝”和“辉宝”于2023年7月7日在韩国出生。根据韩中签署的相关协议，在韩出生的大熊猫须在年满4岁、进入繁殖期前返回中国。两只熊猫回国相关日程安排将保密，以确保转移工作顺利完成。爱宝乐园饲养员和中国大熊猫保护研究中心相关负责人将全程陪同并照顾两只熊猫。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F01%2F15%2FPYH2026011511270088100_P4.jpg&q=75" alt="资料图片：1月15日，在京畿道龙仁市的爱宝乐园，“睿宝”和“辉宝”手捧竹笋大快朵颐，萌态可掬。 韩联社"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/01/15/PYH2026011511270088100_P4.jpg?w=1200&ssl=1&quality=75" alt="资料图片：1月15日，在京畿道龙仁市的爱宝乐园，“睿宝”和“辉宝”手捧竹笋大快朵颐，萌态可掬。 韩联社"></div>
 
 资料图片：1月15日，在京畿道龙仁市的爱宝乐园，“睿宝”和“辉宝”手捧竹笋大快朵颐，萌态可掬。 韩联社
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F14%2FMYH20261214019700038_P1.jpg&q=75" alt="韩前行安部长李祥敏参与内乱案终审被判9年"></div><p align="center"><em>韩前行安部长李祥敏参与内乱案终审被判9年</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/15/MYH20261215005300038_P1.jpg?w=1200&ssl=1&quality=75" alt="朝鲜谈及韩美涉核磋商 称将增强核武力量"></div><p align="center"><em>朝鲜谈及韩美涉核磋商 称将增强核武力量</em></p>
 
 
 ---
@@ -60,13 +116,13 @@ IU发行新单曲辑《Unknown Planet》
 
 至于“机会”，李在明表示，共享发展机会能为取得更大发展提供动力，这乃是韩国“全民发展”愿景的关键所在，并介绍了与此相关的韩国创业、AI政策。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F15%2FPYH2026121502190088100_P4.jpg&q=75" alt="当地时间12月14日，在美国迈阿密，韩国总统李在明（第一排居中）出席二十国集团（G20）领导人第二十一次峰会并发言。 韩联社/联合采访团（图片严禁转载复制）"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121502190088100_P4.jpg?w=1200&ssl=1&quality=75" alt="当地时间12月14日，在美国迈阿密，韩国总统李在明（第一排居中）出席二十国集团（G20）领导人第二十一次峰会并发言。 韩联社/联合采访团（图片严禁转载复制）"></div>
 
 当地时间12月14日，在美国迈阿密，韩国总统李在明（第一排居中）出席二十国集团（G20）领导人第二十一次峰会并发言。 韩联社/联合采访团（图片严禁转载复制）
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F14%2FMYH20261214019700038_P1.jpg&q=75" alt="韩前行安部长李祥敏参与内乱案终审被判9年"></div><p align="center"><em>韩前行安部长李祥敏参与内乱案终审被判9年</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/15/MYH20261215005300038_P1.jpg?w=1200&ssl=1&quality=75" alt="朝鲜谈及韩美涉核磋商 称将增强核武力量"></div><p align="center"><em>朝鲜谈及韩美涉核磋商 称将增强核武力量</em></p>
 
 
 ---
@@ -80,7 +136,7 @@ IU发行新单曲辑《Unknown Planet》
 
 当地时间14日凌晨，中国甘肃省白银市会宁县发生5.8级地震，已至少造成62人遇难。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F15%2FACK20261215000500881_02_i_P4.jpg&q=75" alt="资料图片：金正恩 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/15/ACK20261215000500881_02_i_P4.jpg?w=1200&ssl=1&quality=75" alt="资料图片：金正恩 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）"></div>
 
 资料图片：金正恩 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
 
@@ -88,9 +144,7 @@ IU发行新单曲辑《Unknown Planet》
 
 金正恩向中国和尼泊尔领导人就山洪灾害致慰问电
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F14%2FMYH20261214019700038_P1.jpg&q=75" alt="韩前行安部长李祥敏参与内乱案终审被判9年"></div>
-
-韩前行安部长李祥敏参与内乱案终审被判9年
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/15/MYH20261215005300038_P1.jpg?w=1200&ssl=1&quality=75" alt="朝鲜谈及韩美涉核磋商 称将增强核武力量"></div><p align="center"><em>朝鲜谈及韩美涉核磋商 称将增强核武力量</em></p>
 
 
 ---
@@ -104,7 +158,7 @@ IU发行新单曲辑《Unknown Planet》
 
 金正植介绍称，朝鲜国务委员会委员长金正恩前一天访问重要核武器基地并会见专家，听取工作报告并与他们进行讨论。这意味着，该领域的工作将被列入年底劳动党中央委全会的重要议题。全会小组会议将提出国家在核武建设方面需要采取的关键措施。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F30%2FPYH2026113005560004200_P4.jpg&q=75" alt="资料图片：11月29日，金正恩访问导弹总局旗下武器系统学院进行指导。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/11/30/PYH2026113005560004200_P4.jpg?w=1200&ssl=1&quality=75" alt="资料图片：11月29日，金正恩访问导弹总局旗下武器系统学院进行指导。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）"></div>
 
 资料图片：11月29日，金正恩访问导弹总局旗下武器系统学院进行指导。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
 
@@ -114,7 +168,7 @@ IU发行新单曲辑《Unknown Planet》
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F14%2FMYH20261214019700038_P1.jpg&q=75" alt="韩前行安部长李祥敏参与内乱案终审被判9年"></div><p align="center"><em>韩前行安部长李祥敏参与内乱案终审被判9年</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/15/MYH20261215005300038_P1.jpg?w=1200&ssl=1&quality=75" alt="朝鲜谈及韩美涉核磋商 称将增强核武力量"></div><p align="center"><em>朝鲜谈及韩美涉核磋商 称将增强核武力量</em></p>
 
 
 ---
@@ -126,9 +180,7 @@ KOSPI开盘报5105.12点，较前一交易日下跌26.12点。
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F14%2FMYH20261214019700038_P1.jpg&q=75" alt="韩前行安部长李祥敏参与内乱案终审被判9年"></div>
-
-韩前行安部长李祥敏参与内乱案终审被判9年
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/15/MYH20261215005300038_P1.jpg?w=1200&ssl=1&quality=75" alt="朝鲜谈及韩美涉核磋商 称将增强核武力量"></div><p align="center"><em>朝鲜谈及韩美涉核磋商 称将增强核武力量</em></p>
 
 
 ---
@@ -140,9 +192,7 @@ KOSDAQ开盘报735.38点，较前一交易日上升1.21点。
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F14%2FMYH20261214019700038_P1.jpg&q=75" alt="韩前行安部长李祥敏参与内乱案终审被判9年"></div>
-
-韩前行安部长李祥敏参与内乱案终审被判9年
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/15/MYH20261215005300038_P1.jpg?w=1200&ssl=1&quality=75" alt="朝鲜谈及韩美涉核磋商 称将增强核武力量"></div><p align="center"><em>朝鲜谈及韩美涉核磋商 称将增强核武力量</em></p>
 
 
 ---
@@ -172,9 +222,7 @@ KOSDAQ开盘报735.38点，较前一交易日上升1.21点。
 
 2026年12月10日韩国主要报纸头条新闻
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F14%2FMYH20261214019700038_P1.jpg&q=75" alt="韩前行安部长李祥敏参与内乱案终审被判9年"></div>
-
-韩前行安部长李祥敏参与内乱案终审被判9年
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/15/MYH20261215005300038_P1.jpg?w=1200&ssl=1&quality=75" alt="朝鲜谈及韩美涉核磋商 称将增强核武力量"></div><p align="center"><em>朝鲜谈及韩美涉核磋商 称将增强核武力量</em></p>
 
 2026年12月15日韩国主要报纸头条新闻
 
@@ -226,7 +274,7 @@ KOSDAQ开盘报735.38点，较前一交易日上升1.21点。
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F14%2FMYH20261214019700038_P1.jpg&q=75" alt="韩前行安部长李祥敏参与内乱案终审被判9年"></div><p align="center"><em>韩前行安部长李祥敏参与内乱案终审被判9年</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/15/MYH20261215005300038_P1.jpg?w=1200&ssl=1&quality=75" alt="朝鲜谈及韩美涉核磋商 称将增强核武力量"></div><p align="center"><em>朝鲜谈及韩美涉核磋商 称将增强核武力量</em></p>
 
 
 ---
@@ -242,13 +290,13 @@ KOSDAQ开盘报735.38点，较前一交易日上升1.21点。
 
 据悉，郑桂先还担任此次弹劾案的主审。主审由电子系统随机指定，按原则不对外公开。郑亨植和郑桂先曾参加前总统尹锡悦弹劾案的审理。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2026%2F12%2F14%2F32%2FPCM20261214000032990_P4.jpg&q=75" alt="资料图片：郑亨植（左）和郑桂先 韩联社"></div><p align="center"><em>资料图片：郑亨植（左）和郑桂先 韩联社</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/cms/2026/12/14/32/PCM20261214000032990_P4.jpg?w=1200&ssl=1&quality=75" alt="资料图片：郑亨植（左）和郑桂先 韩联社"></div><p align="center"><em>资料图片：郑亨植（左）和郑桂先 韩联社</em></p>
 
 zhanglili456@yna.co.kr
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F14%2FMYH20261214019700038_P1.jpg&q=75" alt="韩前行安部长李祥敏参与内乱案终审被判9年"></div><p align="center"><em>韩前行安部长李祥敏参与内乱案终审被判9年</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/15/MYH20261215005300038_P1.jpg?w=1200&ssl=1&quality=75" alt="朝鲜谈及韩美涉核磋商 称将增强核武力量"></div><p align="center"><em>朝鲜谈及韩美涉核磋商 称将增强核武力量</em></p>
 
 
 ---
@@ -262,7 +310,7 @@ zhanglili456@yna.co.kr
 
 央行表示，除通过既有国际黄金市场收购黄金之外，此次措施有效实现了黄金收购渠道多元化，持续购入国产黄金是央行的基本方针。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2021%2F12%2F24%2F17%2FPCM20211224000017990_P4.jpg&q=75" alt="资料图片：韩国银行办公楼 韩联社"></div><p align="center"><em>资料图片：韩国银行办公楼 韩联社</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/cms/2021/12/24/17/PCM20211224000017990_P4.jpg?w=1200&ssl=1&quality=75" alt="资料图片：韩国银行办公楼 韩联社"></div><p align="center"><em>资料图片：韩国银行办公楼 韩联社</em></p>
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
@@ -276,9 +324,7 @@ zhanglili456@yna.co.kr
 
 韩11月外储4492.6亿美元 创近4年7个月新高
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F14%2FMYH20261214019700038_P1.jpg&q=75" alt="韩前行安部长李祥敏参与内乱案终审被判9年"></div>
-
-韩前行安部长李祥敏参与内乱案终审被判9年
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/15/MYH20261215005300038_P1.jpg?w=1200&ssl=1&quality=75" alt="朝鲜谈及韩美涉核磋商 称将增强核武力量"></div><p align="center"><em>朝鲜谈及韩美涉核磋商 称将增强核武力量</em></p>
 
 
 ---
@@ -292,7 +338,7 @@ zhanglili456@yna.co.kr
 
 《可能的爱》是李沧东时隔8年推出的新片，由全度妍、薛景求、曹汝贞、赵寅成主演，讲述被解雇工人夫妇和用镜头记录他们生活的纪录片导演夫妇之间的故事。该影片此前在第83届威尼斯国际电影节上荣获评审团大奖（银狮奖）。之后接连斩获美国哥谭奖、纽约影评人协会奖及洛杉矶影评人协会奖，在国际影坛备受关注。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F14%2FACK20261214003300881_01_i_P4.jpg&q=75" alt="《可能的爱》海报 奈飞供图（图片严禁转载复制）"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/14/ACK20261214003300881_01_i_P4.jpg?w=1200&ssl=1&quality=75" alt="《可能的爱》海报 奈飞供图（图片严禁转载复制）"></div>
 
 《可能的爱》海报 奈飞供图（图片严禁转载复制）
 
@@ -300,7 +346,7 @@ zhanglili456@yna.co.kr
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F14%2FMYH20261214019700038_P1.jpg&q=75" alt="韩前行安部长李祥敏参与内乱案终审被判9年"></div><p align="center"><em>韩前行安部长李祥敏参与内乱案终审被判9年</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/15/MYH20261215005300038_P1.jpg?w=1200&ssl=1&quality=75" alt="朝鲜谈及韩美涉核磋商 称将增强核武力量"></div><p align="center"><em>朝鲜谈及韩美涉核磋商 称将增强核武力量</em></p>
 
 
 ---
@@ -312,7 +358,7 @@ zhanglili456@yna.co.kr
 
 这是继《Who》《Like Crazy》后，智旻第三首在Spotify上累计播放量破5亿次的个人曲。《Set Me Free Pt.2》是智旻首张个人专辑《FACE》的先行曲，传递将自己从痛苦、悲哀和空虚等内心中的种种情绪中摆脱出来，并自由前行的信息。该歌曲曾分别在美国公告牌百强单曲榜和英国官方排行榜百强单曲榜上排名第30位。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F14%2FACK20261214003200881_01_i_P4.jpg&q=75" alt="资料图片：智旻 BIGHIT MUSIC供图（图片严禁转载复制）"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/14/ACK20261214003200881_01_i_P4.jpg?w=1200&ssl=1&quality=75" alt="资料图片：智旻 BIGHIT MUSIC供图（图片严禁转载复制）"></div>
 
 资料图片：智旻 BIGHIT MUSIC供图（图片严禁转载复制）
 
@@ -322,9 +368,7 @@ zhanglili456@yna.co.kr
 
 防弹少年团成为2026年Melon音乐奖六冠王
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F14%2FMYH20261214019700038_P1.jpg&q=75" alt="韩前行安部长李祥敏参与内乱案终审被判9年"></div>
-
-韩前行安部长李祥敏参与内乱案终审被判9年
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/15/MYH20261215005300038_P1.jpg?w=1200&ssl=1&quality=75" alt="朝鲜谈及韩美涉核磋商 称将增强核武力量"></div><p align="center"><em>朝鲜谈及韩美涉核磋商 称将增强核武力量</em></p>
 
 BTS智旻《Set Me Free Pt.2》Spotify播放量破5亿
 
@@ -348,13 +392,13 @@ BTS智旻《Set Me Free Pt.2》Spotify播放量破5亿
 
 韩国政府和民企携手推出的全民人工智能（AI）服务“大家的AI”正式上线。从15日起，用户可通过手机应用程序、电话、短信、电视等多种方式使用AI服务，无论是搜索信息，还是预约、申办公共服务等，都可得到AI的帮助。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F14%2FACK20261214002500881_01_i_P4.jpg&q=75" alt="资料图片：当地时间9月22日，在纽约，韩国总统李在明（左）同美国总统特朗普举行会谈。 韩联社/联合采访团（图片严禁转载复制）"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/14/ACK20261214002500881_01_i_P4.jpg?w=1200&ssl=1&quality=75" alt="资料图片：当地时间9月22日，在纽约，韩国总统李在明（左）同美国总统特朗普举行会谈。 韩联社/联合采访团（图片严禁转载复制）"></div>
 
 资料图片：当地时间9月22日，在纽约，韩国总统李在明（左）同美国总统特朗普举行会谈。 韩联社/联合采访团（图片严禁转载复制）
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F14%2FMYH20261214019700038_P1.jpg&q=75" alt="韩前行安部长李祥敏参与内乱案终审被判9年"></div><p align="center"><em>韩前行安部长李祥敏参与内乱案终审被判9年</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/15/MYH20261215005300038_P1.jpg?w=1200&ssl=1&quality=75" alt="朝鲜谈及韩美涉核磋商 称将增强核武力量"></div><p align="center"><em>朝鲜谈及韩美涉核磋商 称将增强核武力量</em></p>
 
 
 ---
@@ -364,7 +408,7 @@ BTS智旻《Set Me Free Pt.2》Spotify播放量破5亿
 
 韩联社济州12月14日电 韩国济州国际自由城市开发中心（JDC）14日表示，该中心11日在上海与中国绿地集团总部签署加强济州医疗城投资合作的谅解备忘录（MOU），推动长期停滞的项目重回正轨。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2022%2F01%2F20%2FPYH2022012013040005600_P4.jpg&q=75" alt="资料图片：济州国际自由城市开发中心医疗服务中心 韩联社"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2022/01/20/PYH2022012013040005600_P4.jpg?w=1200&ssl=1&quality=75" alt="资料图片：济州国际自由城市开发中心医疗服务中心 韩联社"></div>
 
 资料图片：济州国际自由城市开发中心医疗服务中心 韩联社
 
@@ -374,7 +418,7 @@ BTS智旻《Set Me Free Pt.2》Spotify播放量破5亿
 
 济州医疗城位于济州道西归浦市，占地约154万平方米，是集医疗、休养等功能于一体的综合医疗园区。绿地济州自2017年起推动开设外资营利性医院，在韩国引发广泛争议。2019年，济州道撤销医院开设许可，项目此后长期陷入停滞。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F14%2FACK20261214002400881_01_i_P4.jpg&q=75" alt="12月11日，在上海，韩国济州国际自由城市开发中心与中国绿地集团总部签署加强济州医疗城投资合作的谅解备忘录。 济州国际自由城市开发中心供图（图片严禁转载复制）"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/14/ACK20261214002400881_01_i_P4.jpg?w=1200&ssl=1&quality=75" alt="12月11日，在上海，韩国济州国际自由城市开发中心与中国绿地集团总部签署加强济州医疗城投资合作的谅解备忘录。 济州国际自由城市开发中心供图（图片严禁转载复制）"></div>
 
 12月11日，在上海，韩国济州国际自由城市开发中心与中国绿地集团总部签署加强济州医疗城投资合作的谅解备忘录。 济州国际自由城市开发中心供图（图片严禁转载复制）
 
@@ -382,7 +426,7 @@ lizhengyun@yna.co.kr
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F14%2FMYH20261214019700038_P1.jpg&q=75" alt="韩前行安部长李祥敏参与内乱案终审被判9年"></div><p align="center"><em>韩前行安部长李祥敏参与内乱案终审被判9年</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/15/MYH20261215005300038_P1.jpg?w=1200&ssl=1&quality=75" alt="朝鲜谈及韩美涉核磋商 称将增强核武力量"></div><p align="center"><em>朝鲜谈及韩美涉核磋商 称将增强核武力量</em></p>
 
 
 ---
@@ -398,7 +442,7 @@ lizhengyun@yna.co.kr
 
 弹劾案需在180天的期限内，即明年6月8日之前完成审理，而曹喜大的任期则原本于明年6月5日结束。宪院公报官千才玹此前曾表示，宪院将迅速、公正地审理此案。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121403270001300_P4.jpg&q=75" alt="12月14日，宪法法院院长金尚焕正准备上班。 韩联社"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/14/PYH2026121403270001300_P4.jpg?w=1200&ssl=1&quality=75" alt="12月14日，宪法法院院长金尚焕正准备上班。 韩联社"></div>
 
 12月14日，宪法法院院长金尚焕正准备上班。 韩联社
 
@@ -406,7 +450,7 @@ zhanglili456@yna.co.kr
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F14%2FMYH20261214019700038_P1.jpg&q=75" alt="韩前行安部长李祥敏参与内乱案终审被判9年"></div><p align="center"><em>韩前行安部长李祥敏参与内乱案终审被判9年</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/15/MYH20261215005300038_P1.jpg?w=1200&ssl=1&quality=75" alt="朝鲜谈及韩美涉核磋商 称将增强核武力量"></div><p align="center"><em>朝鲜谈及韩美涉核磋商 称将增强核武力量</em></p>
 
 
 ---
@@ -418,9 +462,7 @@ KOSDAQ收盘报734.17点，较前一交易日上升26.29点。
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F14%2FMYH20261214019700038_P1.jpg&q=75" alt="韩前行安部长李祥敏参与内乱案终审被判9年"></div>
-
-韩前行安部长李祥敏参与内乱案终审被判9年
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/15/MYH20261215005300038_P1.jpg?w=1200&ssl=1&quality=75" alt="朝鲜谈及韩美涉核磋商 称将增强核武力量"></div><p align="center"><em>朝鲜谈及韩美涉核磋商 称将增强核武力量</em></p>
 
 
 ---
@@ -432,49 +474,7 @@ KOSPI收盘报5131.24点，较前一交易日上升66.92点。
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F14%2FMYH20261214019700038_P1.jpg&q=75" alt="韩前行安部长李祥敏参与内乱案终审被判9年"></div>
-
-韩前行安部长李祥敏参与内乱案终审被判9年
-
-
----
-### 15：30外汇汇率：1美元=1322.3韩元
-
-*2026-12-14 15:30｜中文新闻组*
-
-韩元对美元汇率报1322.3，较前一交易日上升5.4韩元。
-
-【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F14%2FMYH20261214019700038_P1.jpg&q=75" alt="韩前行安部长李祥敏参与内乱案终审被判9年"></div>
-
-韩前行安部长李祥敏参与内乱案终审被判9年
-
-15：30外汇汇率：1美元=1322.3韩元
-
-
----
-### 韩国政企携手推出全民AI服务
-
-*2026-12-14 15:20｜张黎莉*
-
-韩联社首尔12月14日电 韩国政府和民企携手推出的全民人工智能（AI）服务“大家的AI”正式上线。从15日起，用户可通过手机应用程序、电话、短信、电视等多种方式使用AI服务，无论是搜索信息，还是预约、申办公共服务等，都可得到AI的帮助。
-
-韩国科学技术信息通信部14日举行全民AI服务上线庆祝活动，副总理兼科学技术信息通信部长官裵庆勋，SK电讯、韩国电信（KT）、Kakao公司首席执行官以及普通民众等300多人出席。
-
-“大家的AI”是依托本土AI技术力量，由具备公共服务经验的民企主导、政府提供支持的全民AI服务项目。从明日上午10时起，用户可通过SK电讯、KT、Kakao三家公司平台使用该服务。除网页和APP外，不熟悉AI的民众还可以通过电话、短信、电视、KakaoTalk等多种渠道体验该服务。
-
-以此次AI服务上线为契机，科技信息通信部还将与有关部门合作，开设“AI国民教室”，帮助老年人和残障人士体验和使用AI服务。（完）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F09%2F04%2FPYH2026090407160001300_P4.jpg&q=75" alt="资料图片：9月4日，在首尔中区的韩国新闻中心，裵庆勋出席全民AI服务项目方座谈会并发表讲话。 韩联社"></div>
-
-资料图片：9月4日，在首尔中区的韩国新闻中心，裵庆勋出席全民AI服务项目方座谈会并发表讲话。 韩联社
-
-zhanglili456@yna.co.kr
-
-【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F14%2FMYH20261214019700038_P1.jpg&q=75" alt="韩前行安部长李祥敏参与内乱案终审被判9年"></div><p align="center"><em>韩前行安部长李祥敏参与内乱案终审被判9年</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/15/MYH20261215005300038_P1.jpg?w=1200&ssl=1&quality=75" alt="朝鲜谈及韩美涉核磋商 称将增强核武力量"></div><p align="center"><em>朝鲜谈及韩美涉核磋商 称将增强核武力量</em></p>
 
 
 ---
@@ -488,7 +488,7 @@ zhanglili456@yna.co.kr
 
 当天上午，国会行政安全委员会和文化体育观光委员会在执政党共同民主党的主导下表决通过针对两人的人事听证报告，最大在野党国民力量所属议员集体离场表示抗议。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F14%2FACK20261214001800881_01_i_P4.jpg&q=75" alt="资料图片：韩俊镐（左）和姜由桢 韩联社"></div><p align="center"><em>资料图片：韩俊镐（左）和姜由桢 韩联社</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/14/ACK20261214001800881_01_i_P4.jpg?w=1200&ssl=1&quality=75" alt="资料图片：韩俊镐（左）和姜由桢 韩联社"></div><p align="center"><em>资料图片：韩俊镐（左）和姜由桢 韩联社</em></p>
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
@@ -499,6 +499,12 @@ zhanglili456@yna.co.kr
 韩文体部长官人选：将了解旅游业界对华业务需求
 
 韩文体部长官人选：“韩流”有望进一步拓展中国市场
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121512750088100_P2.jpg?w=1200&ssl=1&quality=75" alt="G20峰会晚宴合影"></div><p align="center"><em>G20峰会晚宴合影</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121512220088100_P2.jpg?w=1200&ssl=1&quality=75" alt="双胞胎大熊猫欢送会"></div><p align="center"><em>双胞胎大熊猫欢送会</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261215/ck_339_20261215141418_P2.jpg?w=1200&ssl=1&quality=75" alt="李在明抵达G20峰会会场"></div><p align="center"><em>李在明抵达G20峰会会场</em></p>
 
 
 ---
@@ -512,7 +518,7 @@ zhanglili456@yna.co.kr
 
 在韩国，长官级（部长级）官员被提名人须经国会人事听证会，但获得任命并不需要国会同意，听证会被认为是“走形式”。须获国会同意的内阁成员只有国务总理一职。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121405110001300_P4.jpg&q=75" alt="12月14日，国会行政安全委员会召开全会，表决通过韩俊镐人事听证报告。国民力量议员们离开会场，以示反对。 韩联社"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/14/PYH2026121405110001300_P4.jpg?w=1200&ssl=1&quality=75" alt="12月14日，国会行政安全委员会召开全会，表决通过韩俊镐人事听证报告。国民力量议员们离开会场，以示反对。 韩联社"></div>
 
 12月14日，国会行政安全委员会召开全会，表决通过韩俊镐人事听证报告。国民力量议员们离开会场，以示反对。 韩联社
 
@@ -525,6 +531,12 @@ zhanglili456@yna.co.kr
 韩外长人选：基于韩美合作创造重启与朝对话条件
 
 韩国情报首长人选：推动中方为缓和半岛紧张局势发挥作用
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121512750088100_P2.jpg?w=1200&ssl=1&quality=75" alt="G20峰会晚宴合影"></div><p align="center"><em>G20峰会晚宴合影</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121512220088100_P2.jpg?w=1200&ssl=1&quality=75" alt="双胞胎大熊猫欢送会"></div><p align="center"><em>双胞胎大熊猫欢送会</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261215/ck_339_20261215141418_P2.jpg?w=1200&ssl=1&quality=75" alt="李在明抵达G20峰会会场"></div><p align="center"><em>李在明抵达G20峰会会场</em></p>
 
 韩行安、文体两部部长人选听证报告获国会通过
 
@@ -540,13 +552,19 @@ zhanglili456@yna.co.kr
 
 双方此前商定于12月在华盛顿举行双边会谈，并在此基础上于明年初举行第58次韩美安保会议（SCM）。预计双方此次将着力缩小在战时作战指挥权移交问题上的分歧，为明年初的安保会议取得实质性成果铺路。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F10%2F28%2FPYH2026102812350001300_P4.jpg&q=75" alt="资料图片：10月28日，在菲律宾宿务，韩国国防部长官姜信哲（右）同美国战争部长赫格塞思举行会晤。 韩联社/国防部供图（图片严禁转载复制）"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/10/28/PYH2026102812350001300_P4.jpg?w=1200&ssl=1&quality=75" alt="资料图片：10月28日，在菲律宾宿务，韩国国防部长官姜信哲（右）同美国战争部长赫格塞思举行会晤。 韩联社/国防部供图（图片严禁转载复制）"></div>
 
 资料图片：10月28日，在菲律宾宿务，韩国国防部长官姜信哲（右）同美国战争部长赫格塞思举行会晤。 韩联社/国防部供图（图片严禁转载复制）
 
 lizhengyun@yna.co.kr
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121512750088100_P2.jpg?w=1200&ssl=1&quality=75" alt="G20峰会晚宴合影"></div><p align="center"><em>G20峰会晚宴合影</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121512220088100_P2.jpg?w=1200&ssl=1&quality=75" alt="双胞胎大熊猫欢送会"></div><p align="center"><em>双胞胎大熊猫欢送会</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261215/ck_339_20261215141418_P2.jpg?w=1200&ssl=1&quality=75" alt="李在明抵达G20峰会会场"></div><p align="center"><em>李在明抵达G20峰会会场</em></p>
 
 
 ---
@@ -556,7 +574,7 @@ lizhengyun@yna.co.kr
 
 韩联社华盛顿12月13日电 美国总统特朗普在二十国集团（G20）领导人峰会前夕表示，他将与韩国总统李在明会面。双方是否会借此次峰会之机另举行双边首脑会谈备受关注。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F09%2F23%2FPYH2026092310060088100_P4.jpg&q=75" alt="资料图片：当地时间9月22日，在纽约，韩国总统李在明（左）同美国总统特朗普举行会谈。 韩联社/联合采访团（图片严禁转载复制）"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/09/23/PYH2026092310060088100_P4.jpg?w=1200&ssl=1&quality=75" alt="资料图片：当地时间9月22日，在纽约，韩国总统李在明（左）同美国总统特朗普举行会谈。 韩联社/联合采访团（图片严禁转载复制）"></div>
 
 资料图片：当地时间9月22日，在纽约，韩国总统李在明（左）同美国总统特朗普举行会谈。 韩联社/联合采访团（图片严禁转载复制）
 
@@ -566,13 +584,19 @@ lizhengyun@yna.co.kr
 
 若韩美首脑会谈得以举行，预计韩国建造核动力潜艇、扩大韩美核能合作等后续磋商将成为主要议题。双方可能就战时作战指挥权移交等韩美同盟议题，以及朝核问题、朝美对话等韩半岛局势相关事宜交换意见。经贸方面，双方或将讨论韩国对美投资计划等双边贸易协议的落实情况。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F19%2FPYH2026111910300088100_P4.jpg&q=75" alt="资料图片：当地时间11月19日，在深圳国际交流中心，韩国总统李在明（右）在亚太经合组织第三十三次领导人非正式会议合影环节与美国总统特朗普握手致意。 韩联社"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/11/19/PYH2026111910300088100_P4.jpg?w=1200&ssl=1&quality=75" alt="资料图片：当地时间11月19日，在深圳国际交流中心，韩国总统李在明（右）在亚太经合组织第三十三次领导人非正式会议合影环节与美国总统特朗普握手致意。 韩联社"></div>
 
 资料图片：当地时间11月19日，在深圳国际交流中心，韩国总统李在明（右）在亚太经合组织第三十三次领导人非正式会议合影环节与美国总统特朗普握手致意。 韩联社
 
 lizhengyun@yna.co.kr
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121512750088100_P2.jpg?w=1200&ssl=1&quality=75" alt="G20峰会晚宴合影"></div><p align="center"><em>G20峰会晚宴合影</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121512220088100_P2.jpg?w=1200&ssl=1&quality=75" alt="双胞胎大熊猫欢送会"></div><p align="center"><em>双胞胎大熊猫欢送会</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261215/ck_339_20261215141418_P2.jpg?w=1200&ssl=1&quality=75" alt="李在明抵达G20峰会会场"></div><p align="center"><em>李在明抵达G20峰会会场</em></p>
 
 
 ---
@@ -588,11 +612,17 @@ lizhengyun@yna.co.kr
 
 另外，法务部将于15日前后召开假释审查委员会会议，敲定圣诞节假释对象。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F10%2F13%2FPYH2026101312300001300_P4.jpg&q=75" alt="资料图片：法务部大楼 韩联社"></div><p align="center"><em>资料图片：法务部大楼 韩联社</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/10/13/PYH2026101312300001300_P4.jpg?w=1200&ssl=1&quality=75" alt="资料图片：法务部大楼 韩联社"></div><p align="center"><em>资料图片：法务部大楼 韩联社</em></p>
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
 详讯：韩国光复节特赦84万人 含革新党前党首曹国
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121512750088100_P2.jpg?w=1200&ssl=1&quality=75" alt="G20峰会晚宴合影"></div><p align="center"><em>G20峰会晚宴合影</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121512220088100_P2.jpg?w=1200&ssl=1&quality=75" alt="双胞胎大熊猫欢送会"></div><p align="center"><em>双胞胎大熊猫欢送会</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261215/ck_339_20261215141418_P2.jpg?w=1200&ssl=1&quality=75" alt="李在明抵达G20峰会会场"></div><p align="center"><em>李在明抵达G20峰会会场</em></p>
 
 
 ---
@@ -606,13 +636,19 @@ lizhengyun@yna.co.kr
 
 总统府青瓦台高级人士最近在记者会上表示，正在推进李在明借G20之机同主要国家领导人举行会谈。李在明是否将同特朗普举行会谈备受关注。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F07%2F24%2FPYH2026072408310001300_P4.jpg&q=75" alt="资料图片：7月24日，在首尔机场，李在明夫妇开启美国和南美之旅。 韩联社"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/07/24/PYH2026072408310001300_P4.jpg?w=1200&ssl=1&quality=75" alt="资料图片：7月24日，在首尔机场，李在明夫妇开启美国和南美之旅。 韩联社"></div>
 
 资料图片：7月24日，在首尔机场，李在明夫妇开启美国和南美之旅。 韩联社
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
 李在明13日起出访美国和秘鲁 将出席G20峰会
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121512750088100_P2.jpg?w=1200&ssl=1&quality=75" alt="G20峰会晚宴合影"></div><p align="center"><em>G20峰会晚宴合影</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121512220088100_P2.jpg?w=1200&ssl=1&quality=75" alt="双胞胎大熊猫欢送会"></div><p align="center"><em>双胞胎大熊猫欢送会</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261215/ck_339_20261215141418_P2.jpg?w=1200&ssl=1&quality=75" alt="李在明抵达G20峰会会场"></div><p align="center"><em>李在明抵达G20峰会会场</em></p>
 
 
 ---
@@ -622,19 +658,25 @@ lizhengyun@yna.co.kr
 
 韩联社首尔12月11日电 韩国国家情报院（国情院）院长被提名人康锦实11日就在野党方面质疑其“亲华倾向”一事回应称，除中国外，她还与美国进行了不少交流。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F11%2FPYH2026121107580001300_P4.jpg&q=75" alt="12月11日，在国会，康锦实出席国会情报委员会的人事听证会。 韩联社"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/11/PYH2026121107580001300_P4.jpg?w=1200&ssl=1&quality=75" alt="12月11日，在国会，康锦实出席国会情报委员会的人事听证会。 韩联社"></div>
 
 12月11日，在国会，康锦实出席国会情报委员会的人事听证会。 韩联社
 
 康锦实当天在国会情报委员会人事听证会上表述如上。她表示，自己曾受聘为中国地方政府特别顾问的2013年和2014年，恰好是不少韩国律所和企业积极进军中国的时期。特别顾问一职是无薪名誉职务，主要负责开展招商引资活动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F11%2FPYH2026121105080001300_P4.jpg&q=75" alt="12月11日，在国会，康锦实（左）在国会情报委员会人事听证会上递交宣誓书。 韩联社"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/11/PYH2026121105080001300_P4.jpg?w=1200&ssl=1&quality=75" alt="12月11日，在国会，康锦实（左）在国会情报委员会人事听证会上递交宣誓书。 韩联社"></div>
 
 12月11日，在国会，康锦实（左）在国会情报委员会人事听证会上递交宣誓书。 韩联社
 
 康锦实还介绍，她曾在由美国政府成立、支持六二五战争（韩国战争）战后重建项目的“亚洲基金会”担任理事职务10年，近期还通过律所与战略咨询公司“亚洲集团”进行了交流。她解释称，自己身为律师开展了各种全球性活动，并非仅涉及中国。（完）
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121512750088100_P2.jpg?w=1200&ssl=1&quality=75" alt="G20峰会晚宴合影"></div><p align="center"><em>G20峰会晚宴合影</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121512220088100_P2.jpg?w=1200&ssl=1&quality=75" alt="双胞胎大熊猫欢送会"></div><p align="center"><em>双胞胎大熊猫欢送会</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261215/ck_339_20261215141418_P2.jpg?w=1200&ssl=1&quality=75" alt="李在明抵达G20峰会会场"></div><p align="center"><em>李在明抵达G20峰会会场</em></p>
 
 
 ---
@@ -648,13 +690,19 @@ lizhengyun@yna.co.kr
 
 去年6月，韩国水电与核电公司同捷克电力公司所属的杜库凡尼二期电厂公司签署了，合同金额为26万亿韩元（约合人民币1302亿元）。据此，韩企将在杜库凡尼地区修建两座装机容量1吉瓦（GW）级的反应堆。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F11%2FPYH2026121106700088100_P4.jpg&q=75" alt="12月11日，在韩国总统府青瓦台，总统李在明（右）接见捷克副总理兼工贸部长卡雷尔·哈夫利切克。 韩联社"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/11/PYH2026121106700088100_P4.jpg?w=1200&ssl=1&quality=75" alt="12月11日，在韩国总统府青瓦台，总统李在明（右）接见捷克副总理兼工贸部长卡雷尔·哈夫利切克。 韩联社"></div>
 
 12月11日，在韩国总统府青瓦台，总统李在明（右）接见捷克副总理兼工贸部长卡雷尔·哈夫利切克。 韩联社
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
 韩捷领导人通话高度评价两国签署核电站建设项目合同
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121512750088100_P2.jpg?w=1200&ssl=1&quality=75" alt="G20峰会晚宴合影"></div><p align="center"><em>G20峰会晚宴合影</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121512220088100_P2.jpg?w=1200&ssl=1&quality=75" alt="双胞胎大熊猫欢送会"></div><p align="center"><em>双胞胎大熊猫欢送会</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261215/ck_339_20261215141418_P2.jpg?w=1200&ssl=1&quality=75" alt="李在明抵达G20峰会会场"></div><p align="center"><em>李在明抵达G20峰会会场</em></p>
 
 
 ---
@@ -672,11 +720,17 @@ lizhengyun@yna.co.kr
 
 就第二次会议将何时举行的提问，魏圣洛回答，希望第二次会议能尽早举行，但目前尚不宜提及具体时间。被问及双方能否在第二次会议上大概制定出核能合作时间表时，魏圣洛说，预计能做到。因为已经耽误了不少时间，我提议抓紧时间推进磋商进程，但具体内容有待在会上商榷。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F11%2FACK20261211000200881_03_i_P4.jpg&q=75" alt="当地时间12月10日，在美国华盛顿特区联合车站，魏圣洛回答韩媒记者提问。 韩联社"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/11/ACK20261211000200881_03_i_P4.jpg?w=1200&ssl=1&quality=75" alt="当地时间12月10日，在美国华盛顿特区联合车站，魏圣洛回答韩媒记者提问。 韩联社"></div>
 
 当地时间12月10日，在美国华盛顿特区联合车站，魏圣洛回答韩媒记者提问。 韩联社
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121512750088100_P2.jpg?w=1200&ssl=1&quality=75" alt="G20峰会晚宴合影"></div><p align="center"><em>G20峰会晚宴合影</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121512220088100_P2.jpg?w=1200&ssl=1&quality=75" alt="双胞胎大熊猫欢送会"></div><p align="center"><em>双胞胎大熊猫欢送会</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261215/ck_339_20261215141418_P2.jpg?w=1200&ssl=1&quality=75" alt="李在明抵达G20峰会会场"></div><p align="center"><em>李在明抵达G20峰会会场</em></p>
 
 
 ---
@@ -692,11 +746,17 @@ lizhengyun@yna.co.kr
 
 当天早些时候，国会召开全体会议，在执政党共同民主党的主导下表决通过曹喜大弹劾案。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2026%2F05%2F06%2F62%2FPCM20260506000062990_P4.jpg&q=75" alt="资料图片：青瓦台 韩联社"></div><p align="center"><em>资料图片：青瓦台 韩联社</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/cms/2026/05/06/62/PCM20260506000062990_P4.jpg?w=1200&ssl=1&quality=75" alt="资料图片：青瓦台 韩联社"></div><p align="center"><em>资料图片：青瓦台 韩联社</em></p>
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
 详讯：韩国国会通过最高院院长曹喜大弹劾案
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121512750088100_P2.jpg?w=1200&ssl=1&quality=75" alt="G20峰会晚宴合影"></div><p align="center"><em>G20峰会晚宴合影</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121512220088100_P2.jpg?w=1200&ssl=1&quality=75" alt="双胞胎大熊猫欢送会"></div><p align="center"><em>双胞胎大熊猫欢送会</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261215/ck_339_20261215141418_P2.jpg?w=1200&ssl=1&quality=75" alt="李在明抵达G20峰会会场"></div><p align="center"><em>李在明抵达G20峰会会场</em></p>
 
 
 ---
@@ -720,6 +780,12 @@ lizhengyun@yna.co.kr
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121512750088100_P2.jpg?w=1200&ssl=1&quality=75" alt="G20峰会晚宴合影"></div><p align="center"><em>G20峰会晚宴合影</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121512220088100_P2.jpg?w=1200&ssl=1&quality=75" alt="双胞胎大熊猫欢送会"></div><p align="center"><em>双胞胎大熊猫欢送会</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261215/ck_339_20261215141418_P2.jpg?w=1200&ssl=1&quality=75" alt="李在明抵达G20峰会会场"></div><p align="center"><em>李在明抵达G20峰会会场</em></p>
+
 
 ---
 ### 详讯：韩国国会通过最高院院长曹喜大弹劾案
@@ -728,7 +794,7 @@ lizhengyun@yna.co.kr
 
 韩联社首尔12月10日电 韩国国会10日召开全体会议，在执政党共同民主党的主导下表决通过大法院（最高法院）院长曹喜大弹劾案。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F10%2FPYH2026121023090001300_P4.jpg&q=75" alt="12月10日，在韩国国会，国民力量议员们手举标语牌，抗议弹劾大法院院长曹喜大。 韩联社"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/10/PYH2026121023090001300_P4.jpg?w=1200&ssl=1&quality=75" alt="12月10日，在韩国国会，国民力量议员们手举标语牌，抗议弹劾大法院院长曹喜大。 韩联社"></div>
 
 12月10日，在韩国国会，国民力量议员们手举标语牌，抗议弹劾大法院院长曹喜大。 韩联社
 
@@ -740,15 +806,21 @@ lizhengyun@yna.co.kr
 
 民主党党首金民锡表示，国会本着对宪法和历史负责的使命感作出了重大决断，希望宪法法院根据宪法和法律作出客观且严肃的判断。国民力量党鞭郑点植则表示，今天的不当弹劾不是针对曹喜大一人，而是针对司法部门、宪法秩序和全体国民。他呼吁各方团结一心，行使抵抗不公与压迫的权利。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F10%2FPYH2026121021290001300_P4.jpg&q=75" alt="12月10日，在韩国国会，国会议长赵正湜前往全体会议会场。 韩联社"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/10/PYH2026121021290001300_P4.jpg?w=1200&ssl=1&quality=75" alt="12月10日，在韩国国会，国会议长赵正湜前往全体会议会场。 韩联社"></div>
 
 12月10日，在韩国国会，国会议长赵正湜前往全体会议会场。 韩联社
 
 9日下午3时许，共同民主党和四大进步派政党向国会提出关于弹劾曹喜大的议案。弹劾案列举六大弹劾理由，包括曹喜大在“12·3”紧急戒严事件发生时未履行守护司法权的职责；审理在野党有力总统候选人违反《公职选举法》一案时采用不寻常的审判程序等；长期不行使大法官提请权并拒绝再次提请；内乱案庭审程序存在瑕疵等。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F10%2FPYH2026121021900001300_P4.jpg&q=75" alt="12月10日，在韩国国会，国民力量议员们手举标语牌，抗议弹劾大法院院长曹喜大。 韩联社"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/10/PYH2026121021900001300_P4.jpg?w=1200&ssl=1&quality=75" alt="12月10日，在韩国国会，国民力量议员们手举标语牌，抗议弹劾大法院院长曹喜大。 韩联社"></div>
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121512750088100_P2.jpg?w=1200&ssl=1&quality=75" alt="G20峰会晚宴合影"></div><p align="center"><em>G20峰会晚宴合影</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121512220088100_P2.jpg?w=1200&ssl=1&quality=75" alt="双胞胎大熊猫欢送会"></div><p align="center"><em>双胞胎大熊猫欢送会</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261215/ck_339_20261215141418_P2.jpg?w=1200&ssl=1&quality=75" alt="李在明抵达G20峰会会场"></div><p align="center"><em>李在明抵达G20峰会会场</em></p>
 
 
 ---
@@ -766,11 +838,17 @@ lizhengyun@yna.co.kr
 
 曹喜大表示，两起案件的审判程序均属于大法院依据《刑事诉讼法》等法律行使审判职权的范畴，不违宪、不违法。推进审判程序本身也属于司法职权范畴，在缺乏依据的情况下，仅以程序存在瑕疵为由发起弹劾，有侵害司法独立之虞。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F10%2FACK20261210005800881_01_i_P4.jpg&q=75" alt="12月10日，在韩国大法院，曹喜大发表立场。 韩联社/联合采访团"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/10/ACK20261210005800881_01_i_P4.jpg?w=1200&ssl=1&quality=75" alt="12月10日，在韩国大法院，曹喜大发表立场。 韩联社/联合采访团"></div>
 
 12月10日，在韩国大法院，曹喜大发表立场。 韩联社/联合采访团
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121512750088100_P2.jpg?w=1200&ssl=1&quality=75" alt="G20峰会晚宴合影"></div><p align="center"><em>G20峰会晚宴合影</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121512220088100_P2.jpg?w=1200&ssl=1&quality=75" alt="双胞胎大熊猫欢送会"></div><p align="center"><em>双胞胎大熊猫欢送会</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261215/ck_339_20261215141418_P2.jpg?w=1200&ssl=1&quality=75" alt="李在明抵达G20峰会会场"></div><p align="center"><em>李在明抵达G20峰会会场</em></p>
 
 
 ---
@@ -794,6 +872,12 @@ lizhengyun@yna.co.kr
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121512750088100_P2.jpg?w=1200&ssl=1&quality=75" alt="G20峰会晚宴合影"></div><p align="center"><em>G20峰会晚宴合影</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121512220088100_P2.jpg?w=1200&ssl=1&quality=75" alt="双胞胎大熊猫欢送会"></div><p align="center"><em>双胞胎大熊猫欢送会</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261215/ck_339_20261215141418_P2.jpg?w=1200&ssl=1&quality=75" alt="李在明抵达G20峰会会场"></div><p align="center"><em>李在明抵达G20峰会会场</em></p>
+
 
 ---
 ### 简讯：韩国国会通过最高院院长曹喜大弹劾案
@@ -806,7 +890,7 @@ lizhengyun@yna.co.kr
 
 9日下午3时许，共同民主党和四大进步派政党向国会提出关于弹劾曹喜大的议案。弹劾案列举六大弹劾理由，包括曹喜大在“12·3”紧急戒严事态发生时未履行守护司法权的职责；审理在野党有力总统候选人违反《公职选举法》一案时适用不寻常的审判程序等。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F10%2FPYH2026121003150001300_P4.jpg&q=75" alt="12月10日，大法院院长曹喜大走入大法院。 韩联社"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/10/PYH2026121003150001300_P4.jpg?w=1200&ssl=1&quality=75" alt="12月10日，大法院院长曹喜大走入大法院。 韩联社"></div>
 
 12月10日，大法院院长曹喜大走入大法院。 韩联社
 
@@ -824,6 +908,12 @@ lizhengyun@yna.co.kr
 
 韩最高法院长：国会和总统无法干预大法院长提请权
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121512750088100_P2.jpg?w=1200&ssl=1&quality=75" alt="G20峰会晚宴合影"></div><p align="center"><em>G20峰会晚宴合影</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121512220088100_P2.jpg?w=1200&ssl=1&quality=75" alt="双胞胎大熊猫欢送会"></div><p align="center"><em>双胞胎大熊猫欢送会</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261215/ck_339_20261215141418_P2.jpg?w=1200&ssl=1&quality=75" alt="李在明抵达G20峰会会场"></div><p align="center"><em>李在明抵达G20峰会会场</em></p>
+
 简讯：韩国国会通过最高院院长曹喜大弹劾案
 
 
@@ -832,9 +922,15 @@ lizhengyun@yna.co.kr
 
 *2026-12-10 18:04｜更新：2026-12-10 18:04｜尹洪京*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2023%2F08%2F24%2F18%2FPCM20230824000118990_P4.jpg&q=75" alt="韩联社快讯"></div><p align="center"><em>韩联社快讯</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/cms/2023/08/24/18/PCM20230824000118990_P4.jpg?w=1200&ssl=1&quality=75" alt="韩联社快讯"></div><p align="center"><em>韩联社快讯</em></p>
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121512750088100_P2.jpg?w=1200&ssl=1&quality=75" alt="G20峰会晚宴合影"></div><p align="center"><em>G20峰会晚宴合影</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121512220088100_P2.jpg?w=1200&ssl=1&quality=75" alt="双胞胎大熊猫欢送会"></div><p align="center"><em>双胞胎大熊猫欢送会</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261215/ck_339_20261215141418_P2.jpg?w=1200&ssl=1&quality=75" alt="李在明抵达G20峰会会场"></div><p align="center"><em>李在明抵达G20峰会会场</em></p>
 
 快讯：韩国国会通过最高院院长曹喜大弹劾案
 
@@ -844,9 +940,15 @@ lizhengyun@yna.co.kr
 
 *2026-12-10 17:06｜更新：2026-12-10 17:07｜尹洪京*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2023%2F08%2F24%2F18%2FPCM20230824000118990_P4.jpg&q=75" alt="韩联社快讯"></div><p align="center"><em>韩联社快讯</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/cms/2023/08/24/18/PCM20230824000118990_P4.jpg?w=1200&ssl=1&quality=75" alt="韩联社快讯"></div><p align="center"><em>韩联社快讯</em></p>
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121512750088100_P2.jpg?w=1200&ssl=1&quality=75" alt="G20峰会晚宴合影"></div><p align="center"><em>G20峰会晚宴合影</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121512220088100_P2.jpg?w=1200&ssl=1&quality=75" alt="双胞胎大熊猫欢送会"></div><p align="center"><em>双胞胎大熊猫欢送会</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261215/ck_339_20261215141418_P2.jpg?w=1200&ssl=1&quality=75" alt="李在明抵达G20峰会会场"></div><p align="center"><em>李在明抵达G20峰会会场</em></p>
 
 快讯：韩军称朝鲜从平壤一带发射多枚短程弹道导弹
 
@@ -866,41 +968,17 @@ lizhengyun@yna.co.kr
 
 李在明还将视察秘鲁海军造船厂，随后离开秘鲁前往加拿大温哥华，与当地韩侨举行午餐座谈会，之后回国。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F19%2FPYH2026111922230001300_P4.jpg&q=75" alt="资料图片：2026年11月19日，在中国深圳宝安国际机场，李在明（右）和夫人金惠景启程回国。图为李在明和金惠景在总统专机“空军一号”舷梯上向前来送行的人士挥手致意。 韩联社"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/11/19/PYH2026111922230001300_P4.jpg?w=1200&ssl=1&quality=75" alt="资料图片：2026年11月19日，在中国深圳宝安国际机场，李在明（右）和夫人金惠景启程回国。图为李在明和金惠景在总统专机“空军一号”舷梯上向前来送行的人士挥手致意。 韩联社"></div>
 
 资料图片：2026年11月19日，在中国深圳宝安国际机场，李在明（右）和夫人金惠景启程回国。图为李在明和金惠景在总统专机“空军一号”舷梯上向前来送行的人士挥手致意。 韩联社
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121512750088100_P2.jpg?w=1200&ssl=1&quality=75" alt="G20峰会晚宴合影"></div><p align="center"><em>G20峰会晚宴合影</em></p>
 
----
-### 韩总统府：韩美就涉朝情报共享问题保持沟通
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121512220088100_P2.jpg?w=1200&ssl=1&quality=75" alt="双胞胎大熊猫欢送会"></div><p align="center"><em>双胞胎大熊猫欢送会</em></p>
 
-*2026-12-10 16:46｜全寅庆*
-
-韩联社首尔12月10日电 韩国总统府青瓦台10日就美国限制与韩共享涉朝情报一事表示，韩美其间为解决相关问题开展磋商并持续取得进展，且在相关问题上保持紧密沟通。
-
-青瓦台一名负责人当天被媒体记者问及美方是否会以韩方高官和总统访美为契机全面解除相关限制措施时作如上回答。韩国国家安保室长魏圣洛8日启程赴美，总统李在明也将访美出席二十国集团（G20）领导人峰会。
-
-就韩美涉核动力潜艇的磋商能否以魏圣洛访美为契机取得进展的提问，该负责人称，魏圣洛将适时发布相关消息。
-
-后表示，我去年访美时原本计划加快推进韩美涉及核动力潜艇、核燃料浓缩与乏燃料后处理、战时作战指挥权移交等安全磋商进程，但由于众所周知的原因，相关磋商过去一年来处于停摆状态。我愿在此行中寻找突破口，推动相关磋商取得进展。（完）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2025%2F12%2F18%2F72%2FPCM20251218000072990_P4.jpg&q=75" alt="资料图片：青瓦台标志 韩联社"></div><p align="center"><em>资料图片：青瓦台标志 韩联社</em></p>
-
-【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
-
-韩国安高官魏圣洛：将力推韩美安全磋商获进展
-
-韩总统府：美方部分解除与韩共享涉朝情报限制
-
-韩国情报首长人选：推动中方为缓和半岛紧张局势发挥作用
-
-韩防长：韩美防长下月会晤 两军关系无异常
-
-韩国驻美大使：情报合作是韩美关系当前最大难题
-
-韩总统府：韩美就涉朝情报共享问题保持沟通
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261215/ck_339_20261215141418_P2.jpg?w=1200&ssl=1&quality=75" alt="李在明抵达G20峰会会场"></div><p align="center"><em>李在明抵达G20峰会会场</em></p>
 
 
 ---
@@ -910,7 +988,7 @@ lizhengyun@yna.co.kr
 
 韩联社首尔12月11日电 据朝中社11日报道，朝鲜外务省当天发表声明，抗议韩美核咨商小组（NCG）第七次会议重申“以朝鲜无核化为共同目标”，并谴责称谋求朝鲜无核化属于违宪之举，朝鲜将坚决应对敌国的违宪行为。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F30%2FPYH2026113005560004200_P4.jpg&q=75" alt="资料图片：据朝中社11月30日报道，朝鲜国务委员会委员长金正恩前一天对导弹总局旗下武器体系学院进行了现场指导。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/11/30/PYH2026113005560004200_P4.jpg?w=1200&ssl=1&quality=75" alt="资料图片：据朝中社11月30日报道，朝鲜国务委员会委员长金正恩前一天对导弹总局旗下武器体系学院进行了现场指导。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）"></div>
 
 资料图片：据朝中社11月30日报道，朝鲜国务委员会委员长金正恩前一天对导弹总局旗下武器体系学院进行了现场指导。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
 
@@ -927,6 +1005,12 @@ lizhengyun@yna.co.kr
 据朝中社5月27日报道，朝鲜导弹总局和国防科学院前一日进行了轻型多用途导弹发射系统和多管战术巡航导弹武器系统试验，国务委员会委员长金正恩到场观摩。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121512750088100_P2.jpg?w=1200&ssl=1&quality=75" alt="G20峰会晚宴合影"></div><p align="center"><em>G20峰会晚宴合影</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121512220088100_P2.jpg?w=1200&ssl=1&quality=75" alt="双胞胎大熊猫欢送会"></div><p align="center"><em>双胞胎大熊猫欢送会</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261215/ck_339_20261215141418_P2.jpg?w=1200&ssl=1&quality=75" alt="李在明抵达G20峰会会场"></div><p align="center"><em>李在明抵达G20峰会会场</em></p>
 
 
 ---
@@ -948,6 +1032,12 @@ lizhengyun@yna.co.kr
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121512750088100_P2.jpg?w=1200&ssl=1&quality=75" alt="G20峰会晚宴合影"></div><p align="center"><em>G20峰会晚宴合影</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121512220088100_P2.jpg?w=1200&ssl=1&quality=75" alt="双胞胎大熊猫欢送会"></div><p align="center"><em>双胞胎大熊猫欢送会</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261215/ck_339_20261215141418_P2.jpg?w=1200&ssl=1&quality=75" alt="李在明抵达G20峰会会场"></div><p align="center"><em>李在明抵达G20峰会会场</em></p>
+
 
 ---
 ### 金与正批韩美核咨商小组会议：拥核地位不可侵犯
@@ -965,6 +1055,12 @@ lizhengyun@yna.co.kr
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2025%2F08%2F20%2F02%2FPCM20250820000002990_P4.jpg&q=75" alt="资料图片：金与正 韩联社"></div><p align="center"><em>资料图片：金与正 韩联社</em></p>
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121512750088100_P2.jpg?w=1200&ssl=1&quality=75" alt="G20峰会晚宴合影"></div><p align="center"><em>G20峰会晚宴合影</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121512220088100_P2.jpg?w=1200&ssl=1&quality=75" alt="双胞胎大熊猫欢送会"></div><p align="center"><em>双胞胎大熊猫欢送会</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261215/ck_339_20261215141418_P2.jpg?w=1200&ssl=1&quality=75" alt="李在明抵达G20峰会会场"></div><p align="center"><em>李在明抵达G20峰会会场</em></p>
 
 
 ---
@@ -986,6 +1082,30 @@ lizhengyun@yna.co.kr
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121512750088100_P2.jpg?w=1200&ssl=1&quality=75" alt="G20峰会晚宴合影"></div><p align="center"><em>G20峰会晚宴合影</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121512220088100_P2.jpg?w=1200&ssl=1&quality=75" alt="双胞胎大熊猫欢送会"></div><p align="center"><em>双胞胎大熊猫欢送会</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261215/ck_339_20261215141418_P2.jpg?w=1200&ssl=1&quality=75" alt="李在明抵达G20峰会会场"></div><p align="center"><em>李在明抵达G20峰会会场</em></p>
+
+
+---
+### 15：30外汇汇率：1美元=1322.3韩元
+
+*2026-12-14 15:30｜中文新闻组*
+
+韩元对美元汇率报1322.3，较前一交易日上升5.4韩元。
+
+【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121512750088100_P2.jpg?w=1200&ssl=1&quality=75" alt="G20峰会晚宴合影"></div><p align="center"><em>G20峰会晚宴合影</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121512220088100_P2.jpg?w=1200&ssl=1&quality=75" alt="双胞胎大熊猫欢送会"></div><p align="center"><em>双胞胎大熊猫欢送会</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261215/ck_339_20261215141418_P2.jpg?w=1200&ssl=1&quality=75" alt="李在明抵达G20峰会会场"></div><p align="center"><em>李在明抵达G20峰会会场</em></p>
+
+15：30外汇汇率：1美元=1322.3韩元
+
 
 ---
 ### 股市开盘：KOSPI▲98.84
@@ -996,6 +1116,12 @@ KOSPI开盘报5163.16点，较前一交易日上升98.84点。
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121512750088100_P2.jpg?w=1200&ssl=1&quality=75" alt="G20峰会晚宴合影"></div><p align="center"><em>G20峰会晚宴合影</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121512220088100_P2.jpg?w=1200&ssl=1&quality=75" alt="双胞胎大熊猫欢送会"></div><p align="center"><em>双胞胎大熊猫欢送会</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261215/ck_339_20261215141418_P2.jpg?w=1200&ssl=1&quality=75" alt="李在明抵达G20峰会会场"></div><p align="center"><em>李在明抵达G20峰会会场</em></p>
+
 
 ---
 ### 股市开盘：KOSDAQ▲14.42
@@ -1005,6 +1131,12 @@ KOSPI开盘报5163.16点，较前一交易日上升98.84点。
 KOSDAQ开盘报722.30点，较前一交易日上升14.42点。
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121512750088100_P2.jpg?w=1200&ssl=1&quality=75" alt="G20峰会晚宴合影"></div><p align="center"><em>G20峰会晚宴合影</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121512220088100_P2.jpg?w=1200&ssl=1&quality=75" alt="双胞胎大熊猫欢送会"></div><p align="center"><em>双胞胎大熊猫欢送会</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261215/ck_339_20261215141418_P2.jpg?w=1200&ssl=1&quality=75" alt="李在明抵达G20峰会会场"></div><p align="center"><em>李在明抵达G20峰会会场</em></p>
 
 
 ---
@@ -1028,6 +1160,12 @@ SK海力士和三星电子HBM4 韩联社/SK海力士和三星电子供图（图�
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121512750088100_P2.jpg?w=1200&ssl=1&quality=75" alt="G20峰会晚宴合影"></div><p align="center"><em>G20峰会晚宴合影</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121512220088100_P2.jpg?w=1200&ssl=1&quality=75" alt="双胞胎大熊猫欢送会"></div><p align="center"><em>双胞胎大熊猫欢送会</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261215/ck_339_20261215141418_P2.jpg?w=1200&ssl=1&quality=75" alt="李在明抵达G20峰会会场"></div><p align="center"><em>李在明抵达G20峰会会场</em></p>
+
 
 ---
 ### 韩贫富差距加剧 上游两成家庭拥有超六成净资产
@@ -1045,6 +1183,12 @@ SK海力士和三星电子HBM4 韩联社/SK海力士和三星电子供图（图�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2019%2F08%2F22%2F77%2FPCM20190822000177990_P4.jpg&q=75" alt="资料图片 韩联社"></div><p align="center"><em>资料图片 韩联社</em></p>
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121512750088100_P2.jpg?w=1200&ssl=1&quality=75" alt="G20峰会晚宴合影"></div><p align="center"><em>G20峰会晚宴合影</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121512220088100_P2.jpg?w=1200&ssl=1&quality=75" alt="双胞胎大熊猫欢送会"></div><p align="center"><em>双胞胎大熊猫欢送会</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261215/ck_339_20261215141418_P2.jpg?w=1200&ssl=1&quality=75" alt="李在明抵达G20峰会会场"></div><p align="center"><em>李在明抵达G20峰会会场</em></p>
 
 
 ---
@@ -1064,6 +1208,12 @@ SK海力士和三星电子HBM4 韩联社/SK海力士和三星电子供图（图�
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121512750088100_P2.jpg?w=1200&ssl=1&quality=75" alt="G20峰会晚宴合影"></div><p align="center"><em>G20峰会晚宴合影</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121512220088100_P2.jpg?w=1200&ssl=1&quality=75" alt="双胞胎大熊猫欢送会"></div><p align="center"><em>双胞胎大熊猫欢送会</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261215/ck_339_20261215141418_P2.jpg?w=1200&ssl=1&quality=75" alt="李在明抵达G20峰会会场"></div><p align="center"><em>李在明抵达G20峰会会场</em></p>
+
 
 ---
 ### 韩中数字广告数据可信度提升研讨会在首尔举行
@@ -1081,6 +1231,12 @@ SK海力士和三星电子HBM4 韩联社/SK海力士和三星电子供图（图�
 韩中数字广告数据可信度提升研讨会合照 韩国广播广告振兴公社供图
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121512750088100_P2.jpg?w=1200&ssl=1&quality=75" alt="G20峰会晚宴合影"></div><p align="center"><em>G20峰会晚宴合影</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121512220088100_P2.jpg?w=1200&ssl=1&quality=75" alt="双胞胎大熊猫欢送会"></div><p align="center"><em>双胞胎大熊猫欢送会</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261215/ck_339_20261215141418_P2.jpg?w=1200&ssl=1&quality=75" alt="李在明抵达G20峰会会场"></div><p align="center"><em>李在明抵达G20峰会会场</em></p>
 
 韩中数字广告数据可信度提升研讨会在首尔举行
 
@@ -1102,6 +1258,12 @@ SK海力士和三星电子HBM4 韩联社/SK海力士和三星电子供图（图�
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121512750088100_P2.jpg?w=1200&ssl=1&quality=75" alt="G20峰会晚宴合影"></div><p align="center"><em>G20峰会晚宴合影</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121512220088100_P2.jpg?w=1200&ssl=1&quality=75" alt="双胞胎大熊猫欢送会"></div><p align="center"><em>双胞胎大熊猫欢送会</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261215/ck_339_20261215141418_P2.jpg?w=1200&ssl=1&quality=75" alt="李在明抵达G20峰会会场"></div><p align="center"><em>李在明抵达G20峰会会场</em></p>
+
 韩文体部长官人选：将了解旅游业界对华业务需求
 
 
@@ -1114,6 +1276,12 @@ KOSDAQ收盘报707.88点，较前一交易日下跌25.90点。
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121512750088100_P2.jpg?w=1200&ssl=1&quality=75" alt="G20峰会晚宴合影"></div><p align="center"><em>G20峰会晚宴合影</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121512220088100_P2.jpg?w=1200&ssl=1&quality=75" alt="双胞胎大熊猫欢送会"></div><p align="center"><em>双胞胎大熊猫欢送会</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261215/ck_339_20261215141418_P2.jpg?w=1200&ssl=1&quality=75" alt="李在明抵达G20峰会会场"></div><p align="center"><em>李在明抵达G20峰会会场</em></p>
+
 
 ---
 ### 股市收盘:KOSPI▼286.77
@@ -1124,6 +1292,12 @@ KOSPI收盘报5064.32点，较前一交易日下跌286.77点。
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121512750088100_P2.jpg?w=1200&ssl=1&quality=75" alt="G20峰会晚宴合影"></div><p align="center"><em>G20峰会晚宴合影</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121512220088100_P2.jpg?w=1200&ssl=1&quality=75" alt="双胞胎大熊猫欢送会"></div><p align="center"><em>双胞胎大熊猫欢送会</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261215/ck_339_20261215141418_P2.jpg?w=1200&ssl=1&quality=75" alt="李在明抵达G20峰会会场"></div><p align="center"><em>李在明抵达G20峰会会场</em></p>
+
 
 ---
 ### 15：30外汇汇率:1美元=1327.7韩元
@@ -1133,6 +1307,12 @@ KOSPI收盘报5064.32点，较前一交易日下跌286.77点。
 韩元对美元汇率报1327.7，较前一交易日下跌6.5韩元。
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121512750088100_P2.jpg?w=1200&ssl=1&quality=75" alt="G20峰会晚宴合影"></div><p align="center"><em>G20峰会晚宴合影</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121512220088100_P2.jpg?w=1200&ssl=1&quality=75" alt="双胞胎大熊猫欢送会"></div><p align="center"><em>双胞胎大熊猫欢送会</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261215/ck_339_20261215141418_P2.jpg?w=1200&ssl=1&quality=75" alt="李在明抵达G20峰会会场"></div><p align="center"><em>李在明抵达G20峰会会场</em></p>
 
 15：30外汇汇率:1美元=1327.7韩元
 
@@ -1156,6 +1336,12 @@ KOSPI收盘报5064.32点，较前一交易日下跌286.77点。
 
 韩国仁川机场上半年国际线旅客吞吐量全球居首
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121512750088100_P2.jpg?w=1200&ssl=1&quality=75" alt="G20峰会晚宴合影"></div><p align="center"><em>G20峰会晚宴合影</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121512220088100_P2.jpg?w=1200&ssl=1&quality=75" alt="双胞胎大熊猫欢送会"></div><p align="center"><em>双胞胎大熊猫欢送会</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261215/ck_339_20261215141418_P2.jpg?w=1200&ssl=1&quality=75" alt="李在明抵达G20峰会会场"></div><p align="center"><em>李在明抵达G20峰会会场</em></p>
+
 韩仁川机场今年国际线旅客吞吐量有望创新高
 
 
@@ -1167,6 +1353,40 @@ KOSPI收盘报5064.32点，较前一交易日下跌286.77点。
 KOSPI开盘报5139.76点，较前一交易日下跌211.33点。
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121512750088100_P2.jpg?w=1200&ssl=1&quality=75" alt="G20峰会晚宴合影"></div><p align="center"><em>G20峰会晚宴合影</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121512220088100_P2.jpg?w=1200&ssl=1&quality=75" alt="双胞胎大熊猫欢送会"></div><p align="center"><em>双胞胎大熊猫欢送会</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261215/ck_339_20261215141418_P2.jpg?w=1200&ssl=1&quality=75" alt="李在明抵达G20峰会会场"></div><p align="center"><em>李在明抵达G20峰会会场</em></p>
+
+
+---
+### 韩国政企携手推出全民AI服务
+
+*2026-12-14 15:20｜张黎莉*
+
+韩联社首尔12月14日电 韩国政府和民企携手推出的全民人工智能（AI）服务“大家的AI”正式上线。从15日起，用户可通过手机应用程序、电话、短信、电视等多种方式使用AI服务，无论是搜索信息，还是预约、申办公共服务等，都可得到AI的帮助。
+
+韩国科学技术信息通信部14日举行全民AI服务上线庆祝活动，副总理兼科学技术信息通信部长官裵庆勋，SK电讯、韩国电信（KT）、Kakao公司首席执行官以及普通民众等300多人出席。
+
+“大家的AI”是依托本土AI技术力量，由具备公共服务经验的民企主导、政府提供支持的全民AI服务项目。从明日上午10时起，用户可通过SK电讯、KT、Kakao三家公司平台使用该服务。除网页和APP外，不熟悉AI的民众还可以通过电话、短信、电视、KakaoTalk等多种渠道体验该服务。
+
+以此次AI服务上线为契机，科技信息通信部还将与有关部门合作，开设“AI国民教室”，帮助老年人和残障人士体验和使用AI服务。（完）
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/09/04/PYH2026090407160001300_P4.jpg?w=1200&ssl=1&quality=75" alt="资料图片：9月4日，在首尔中区的韩国新闻中心，裵庆勋出席全民AI服务项目方座谈会并发表讲话。 韩联社"></div>
+
+资料图片：9月4日，在首尔中区的韩国新闻中心，裵庆勋出席全民AI服务项目方座谈会并发表讲话。 韩联社
+
+zhanglili456@yna.co.kr
+
+【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121512750088100_P2.jpg?w=1200&ssl=1&quality=75" alt="G20峰会晚宴合影"></div><p align="center"><em>G20峰会晚宴合影</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121512220088100_P2.jpg?w=1200&ssl=1&quality=75" alt="双胞胎大熊猫欢送会"></div><p align="center"><em>双胞胎大熊猫欢送会</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261215/ck_339_20261215141418_P2.jpg?w=1200&ssl=1&quality=75" alt="李在明抵达G20峰会会场"></div><p align="center"><em>李在明抵达G20峰会会场</em></p>
 
 
 ---
@@ -1200,6 +1420,12 @@ lizhengyun@yna.co.kr
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121512750088100_P2.jpg?w=1200&ssl=1&quality=75" alt="G20峰会晚宴合影"></div><p align="center"><em>G20峰会晚宴合影</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121512220088100_P2.jpg?w=1200&ssl=1&quality=75" alt="双胞胎大熊猫欢送会"></div><p align="center"><em>双胞胎大熊猫欢送会</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261215/ck_339_20261215141418_P2.jpg?w=1200&ssl=1&quality=75" alt="李在明抵达G20峰会会场"></div><p align="center"><em>李在明抵达G20峰会会场</em></p>
+
 
 ---
 ### 韩前行安部长参与内乱案终审被判9年
@@ -1224,6 +1450,12 @@ lizhengyun@yna.co.kr
 
 韩前行安部长官涉执行内乱重任案一审被判7年
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121512750088100_P2.jpg?w=1200&ssl=1&quality=75" alt="G20峰会晚宴合影"></div><p align="center"><em>G20峰会晚宴合影</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121512220088100_P2.jpg?w=1200&ssl=1&quality=75" alt="双胞胎大熊猫欢送会"></div><p align="center"><em>双胞胎大熊猫欢送会</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261215/ck_339_20261215141418_P2.jpg?w=1200&ssl=1&quality=75" alt="李在明抵达G20峰会会场"></div><p align="center"><em>李在明抵达G20峰会会场</em></p>
+
 
 ---
 ### 统计：今年韩中民航客运量逼近2000万创新高
@@ -1241,6 +1473,12 @@ lizhengyun@yna.co.kr
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2025%2F12%2F23%2FPYH2025122302790001300_P4.jpg&q=75" alt="资料图片：仁川国际机场 韩联社"></div><p align="center"><em>资料图片：仁川国际机场 韩联社</em></p>
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121512750088100_P2.jpg?w=1200&ssl=1&quality=75" alt="G20峰会晚宴合影"></div><p align="center"><em>G20峰会晚宴合影</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121512220088100_P2.jpg?w=1200&ssl=1&quality=75" alt="双胞胎大熊猫欢送会"></div><p align="center"><em>双胞胎大熊猫欢送会</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261215/ck_339_20261215141418_P2.jpg?w=1200&ssl=1&quality=75" alt="李在明抵达G20峰会会场"></div><p align="center"><em>李在明抵达G20峰会会场</em></p>
 
 
 ---
@@ -1263,6 +1501,12 @@ lizhengyun@yna.co.kr
 两名涉嫌擅拍韩军设施和美航母中国人一审被判有罪
 
 涉嫌擅拍韩战机两名中国高中生被求判有期徒刑
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121512750088100_P2.jpg?w=1200&ssl=1&quality=75" alt="G20峰会晚宴合影"></div><p align="center"><em>G20峰会晚宴合影</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121512220088100_P2.jpg?w=1200&ssl=1&quality=75" alt="双胞胎大熊猫欢送会"></div><p align="center"><em>双胞胎大熊猫欢送会</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261215/ck_339_20261215141418_P2.jpg?w=1200&ssl=1&quality=75" alt="李在明抵达G20峰会会场"></div><p align="center"><em>李在明抵达G20峰会会场</em></p>
 
 
 ---
@@ -1295,6 +1539,12 @@ lizhengyun@yna.co.kr
 2026年12月8日韩国主要报纸头条新闻
 
 2026年12月7日韩国主要报纸头条新闻
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121512750088100_P2.jpg?w=1200&ssl=1&quality=75" alt="G20峰会晚宴合影"></div><p align="center"><em>G20峰会晚宴合影</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121512220088100_P2.jpg?w=1200&ssl=1&quality=75" alt="双胞胎大熊猫欢送会"></div><p align="center"><em>双胞胎大熊猫欢送会</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261215/ck_339_20261215141418_P2.jpg?w=1200&ssl=1&quality=75" alt="李在明抵达G20峰会会场"></div><p align="center"><em>李在明抵达G20峰会会场</em></p>
 
 2026年12月14日韩国主要报纸头条新闻
 
@@ -1340,6 +1590,12 @@ lizhengyun@yna.co.kr
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121512750088100_P2.jpg?w=1200&ssl=1&quality=75" alt="G20峰会晚宴合影"></div><p align="center"><em>G20峰会晚宴合影</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121512220088100_P2.jpg?w=1200&ssl=1&quality=75" alt="双胞胎大熊猫欢送会"></div><p align="center"><em>双胞胎大熊猫欢送会</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261215/ck_339_20261215141418_P2.jpg?w=1200&ssl=1&quality=75" alt="李在明抵达G20峰会会场"></div><p align="center"><em>李在明抵达G20峰会会场</em></p>
+
 
 ---
 ### 韩联社主办河南国际越野跑嘉年华圆满落幕
@@ -1369,6 +1625,12 @@ lizhengyun@yna.co.kr
 zhanglili456@yna.co.kr
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121512750088100_P2.jpg?w=1200&ssl=1&quality=75" alt="G20峰会晚宴合影"></div><p align="center"><em>G20峰会晚宴合影</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121512220088100_P2.jpg?w=1200&ssl=1&quality=75" alt="双胞胎大熊猫欢送会"></div><p align="center"><em>双胞胎大熊猫欢送会</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261215/ck_339_20261215141418_P2.jpg?w=1200&ssl=1&quality=75" alt="李在明抵达G20峰会会场"></div><p align="center"><em>李在明抵达G20峰会会场</em></p>
 
 
 ---
@@ -1404,6 +1666,12 @@ zhanglili456@yna.co.kr
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121512750088100_P2.jpg?w=1200&ssl=1&quality=75" alt="G20峰会晚宴合影"></div><p align="center"><em>G20峰会晚宴合影</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121512220088100_P2.jpg?w=1200&ssl=1&quality=75" alt="双胞胎大熊猫欢送会"></div><p align="center"><em>双胞胎大熊猫欢送会</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261215/ck_339_20261215141418_P2.jpg?w=1200&ssl=1&quality=75" alt="李在明抵达G20峰会会场"></div><p align="center"><em>李在明抵达G20峰会会场</em></p>
+
 
 ---
 ### 韩最高院长弹劾案审理下周启动 一线法官会否表态引关注
@@ -1423,6 +1691,12 @@ zhanglili456@yna.co.kr
 zhanglili456@yna.co.kr
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121512750088100_P2.jpg?w=1200&ssl=1&quality=75" alt="G20峰会晚宴合影"></div><p align="center"><em>G20峰会晚宴合影</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121512220088100_P2.jpg?w=1200&ssl=1&quality=75" alt="双胞胎大熊猫欢送会"></div><p align="center"><em>双胞胎大熊猫欢送会</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261215/ck_339_20261215141418_P2.jpg?w=1200&ssl=1&quality=75" alt="李在明抵达G20峰会会场"></div><p align="center"><em>李在明抵达G20峰会会场</em></p>
 
 
 ---
@@ -1459,6 +1733,12 @@ zhanglili456@yna.co.kr
 2017年 韩国总统文在寅抵达北京，开始对中国进行为期四天的国事访问。
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121512750088100_P2.jpg?w=1200&ssl=1&quality=75" alt="G20峰会晚宴合影"></div><p align="center"><em>G20峰会晚宴合影</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121512220088100_P2.jpg?w=1200&ssl=1&quality=75" alt="双胞胎大熊猫欢送会"></div><p align="center"><em>双胞胎大熊猫欢送会</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261215/ck_339_20261215141418_P2.jpg?w=1200&ssl=1&quality=75" alt="李在明抵达G20峰会会场"></div><p align="center"><em>李在明抵达G20峰会会场</em></p>
 
 
 ---
@@ -1508,6 +1788,12 @@ zhanglili456@yna.co.kr
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121512750088100_P2.jpg?w=1200&ssl=1&quality=75" alt="G20峰会晚宴合影"></div><p align="center"><em>G20峰会晚宴合影</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121512220088100_P2.jpg?w=1200&ssl=1&quality=75" alt="双胞胎大熊猫欢送会"></div><p align="center"><em>双胞胎大熊猫欢送会</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261215/ck_339_20261215141418_P2.jpg?w=1200&ssl=1&quality=75" alt="李在明抵达G20峰会会场"></div><p align="center"><em>李在明抵达G20峰会会场</em></p>
+
 
 ---
 ### 韩法官代表21日开会就最高院院长弹劾案表态
@@ -1528,6 +1814,12 @@ zhanglili456@yna.co.kr
 
 韩国法官代表发表联合声明反对弹劾最高法院院长
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121512750088100_P2.jpg?w=1200&ssl=1&quality=75" alt="G20峰会晚宴合影"></div><p align="center"><em>G20峰会晚宴合影</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121512220088100_P2.jpg?w=1200&ssl=1&quality=75" alt="双胞胎大熊猫欢送会"></div><p align="center"><em>双胞胎大熊猫欢送会</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261215/ck_339_20261215141418_P2.jpg?w=1200&ssl=1&quality=75" alt="李在明抵达G20峰会会场"></div><p align="center"><em>李在明抵达G20峰会会场</em></p>
+
 韩法官代表21日开会就最高院院长弹劾案表态
 
 
@@ -1547,3 +1839,9 @@ zhanglili456@yna.co.kr
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F11%2FPYH2026121103560001300_P4.jpg&q=75" alt="资料图片：韩国宪法裁判所 韩联社"></div><p align="center"><em>资料图片：韩国宪法裁判所 韩联社</em></p>
 
 【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121512750088100_P2.jpg?w=1200&ssl=1&quality=75" alt="G20峰会晚宴合影"></div><p align="center"><em>G20峰会晚宴合影</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121512220088100_P2.jpg?w=1200&ssl=1&quality=75" alt="双胞胎大熊猫欢送会"></div><p align="center"><em>双胞胎大熊猫欢送会</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261215/ck_339_20261215141418_P2.jpg?w=1200&ssl=1&quality=75" alt="李在明抵达G20峰会会场"></div><p align="center"><em>李在明抵达G20峰会会场</em></p>

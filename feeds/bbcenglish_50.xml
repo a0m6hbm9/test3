@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title><![CDATA[BBC News English（英國廣播公司英文）]]></title>
-  <updated>2026-12-15T04:15:13+00:00</updated>
+  <updated>2026-12-15T05:50:23+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -21,14 +21,14 @@
     <published>2026-12-15T04:15:13+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Diplomacy and Trump branding collide at G20 summit]]></title>
-    <updated>2026-12-14T21:38:18+00:00</updated>
-    <content type="html"><![CDATA[<p>The annual G20 Summit is taking place at the US president’s South Florida golf resort, Trump National Doral Miami.
+    <id>https://www.bbc.co.uk/news/articles/cky86z8jyp3zo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Burnham and Johnson in row over UK's position on Ukraine]]></title>
+    <updated>2026-12-15T05:50:23+00:00</updated>
+    <content type="html"><![CDATA[<p>A two-word phrase is at the heart of the back and forth between the UK's current and former prime minister, writes BBC political editor Chris Mason.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[The annual G20 Summit is taking place at the US president’s South Florida golf resort, Trump National Doral Miami.]]></summary>
-    <published>2026-12-14T21:38:18+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cky86z8jyp3zo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[A two-word phrase is at the heart of the back and forth between the UK's current and former prime minister, writes BBC political editor Chris Mason.]]></summary>
+    <published>2026-12-15T05:50:23+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqe87xknz10wo?at_medium=RSS&amp;at_campaign=rss</id>
@@ -91,16 +91,6 @@
     <published>2026-12-14T19:37:42+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmkgd8pn7wq7o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Two men guilty of killing teenage girl in row over boy]]></title>
-    <updated>2026-12-14T17:36:59+00:00</updated>
-    <content type="html"><![CDATA[<p>Blake Dowling and Archie Rycroft had been on trial at Leeds Crown Court over Chloe's death.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmkgd8pn7wq7o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Blake Dowling and Archie Rycroft had been on trial at Leeds Crown Court over Chloe's death.]]></summary>
-    <published>2026-12-14T17:36:59+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/cmy0xz1w4reqo?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[Equality body says it will not take action against Greens over 'Zionism is racism' motion]]></title>
     <updated>2026-12-15T00:47:19+00:00</updated>
@@ -109,16 +99,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cmy0xz1w4reqo?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[The Equality and Human Rights Commission say the party has taken steps to prevent discrimination.]]></summary>
     <published>2026-12-15T00:47:19+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Investment firm AJ Bell latest to be hit by suspected cyber-attack]]></title>
-    <updated>2026-12-14T17:52:09+00:00</updated>
-    <content type="html"><![CDATA[<p>The firm says it has "identified a security incident" and is contacting affected customers.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[The firm says it has "identified a security incident" and is contacting affected customers.]]></summary>
-    <published>2026-12-14T17:52:09+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&amp;at_campaign=rss</id>
@@ -131,6 +111,26 @@
     <published>2026-12-15T00:25:06+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cmkgd8pn7wq7o?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Two men guilty of killing teenage girl in row over boy]]></title>
+    <updated>2026-12-14T17:36:59+00:00</updated>
+    <content type="html"><![CDATA[<p>Blake Dowling and Archie Rycroft had been on trial at Leeds Crown Court over Chloe's death.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cmkgd8pn7wq7o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[Blake Dowling and Archie Rycroft had been on trial at Leeds Crown Court over Chloe's death.]]></summary>
+    <published>2026-12-14T17:36:59+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Investment firm AJ Bell latest to be hit by suspected cyber-attack]]></title>
+    <updated>2026-12-14T17:52:09+00:00</updated>
+    <content type="html"><![CDATA[<p>The firm says it has "identified a security incident" and is contacting affected customers.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[The firm says it has "identified a security incident" and is contacting affected customers.]]></summary>
+    <published>2026-12-14T17:52:09+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/c64gnyv3kd87o?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA['Getting Cher is better than Elvis,' organisers say, as Glastonbury grows and stages move]]></title>
     <updated>2026-12-15T00:44:10+00:00</updated>
@@ -139,6 +139,16 @@
     <link href="https://www.bbc.co.uk/news/articles/c64gnyv3kd87o?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[Organiser Emily Eavis teases line-up additions and improvements to the site after a fallow year.]]></summary>
     <published>2026-12-15T00:44:10+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Diplomacy and Trump branding collide at G20 summit]]></title>
+    <updated>2026-12-14T21:38:18+00:00</updated>
+    <content type="html"><![CDATA[<p>The annual G20 Summit is taking place at the US president’s South Florida golf resort, Trump National Doral Miami.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[The annual G20 Summit is taking place at the US president’s South Florida golf resort, Trump National Doral Miami.]]></summary>
+    <published>2026-12-14T21:38:18+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm174zrx7dweo?at_medium=RSS&amp;at_campaign=rss</id>
@@ -161,6 +171,16 @@
     <published>2026-12-15T00:03:13+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/c6pv9egmx3n8o?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[The Papers: 'Burnham challenges Putin' and 'New war plan']]></title>
+    <updated>2026-12-15T05:40:31+00:00</updated>
+    <content type="html"><![CDATA[<p>Confrontations at the G20 and UK "prepares new war plans" are Tuesday's top stories.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c6pv9egmx3n8o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[Confrontations at the G20 and UK "prepares new war plans" are Tuesday's top stories.]]></summary>
+    <published>2026-12-15T05:40:31+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cm9q8rv8g051o?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA['I felt cursed': How vocal struggles shaped SOAK's most personal record]]></title>
     <updated>2026-12-15T01:04:21+00:00</updated>
@@ -171,16 +191,6 @@
     <published>2026-12-15T01:04:21+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c6pv9egmx3n8o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[The Papers: 'Burnham challenges Putin' and 'New war plan']]></title>
-    <updated>2026-12-14T23:23:56+00:00</updated>
-    <content type="html"><![CDATA[<p>Confrontations at the G20 and UK "prepares new war plans" are Tuesday's top stories.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6pv9egmx3n8o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Confrontations at the G20 and UK "prepares new war plans" are Tuesday's top stories.]]></summary>
-    <published>2026-12-14T23:23:56+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/cme3dn9gezvwo?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[A schoolboy killed a girl, then was declared insane. Her mum is suing for answers]]></title>
     <updated>2026-12-14T23:08:01+00:00</updated>
@@ -189,16 +199,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cme3dn9gezvwo?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[Aapple Wong is now suing the boy, his parents, school officials and the Malaysian government.]]></summary>
     <published>2026-12-14T23:08:01+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cwyvd0j1ml0lo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[What a £100m rocket part gathering dust in Stevenage reveals about Europe's space dilemma]]></title>
-    <updated>2026-12-14T01:09:17+00:00</updated>
-    <content type="html"><![CDATA[<p>Some Europeans dream of not relying on the US to reach the stars - but that comes with a price tag.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cwyvd0j1ml0lo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Some Europeans dream of not relying on the US to reach the stars - but that comes with a price tag.]]></summary>
-    <published>2026-12-14T01:09:17+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cxdd1v8p9844o?at_medium=RSS&amp;at_campaign=rss</id>

@@ -1,3 +1,35 @@
+### 柬埔寨承诺将黑色和灰色经济活动转化为合法经营活动
+
+*2026-12-15｜Agence Kampuchea Presse - AKP*
+
+柬埔寨承诺将黑色和灰色经济活动转化为合法经营活动
+
+柬新社 金边， 2026 年 12 月 15 日
+
+柬埔寨王国政府首相洪玛奈亲王重申，王国政府将坚定不移地继续打击网络诈骗活动，并将所有黑色和灰色经济活动转化为合法经营活动。
+
+周一，在国公省148公里长的48号国家公路通车启用仪式上，洪玛奈首相强调，王国政府绝不会放松打击网络诈骗犯罪的力度。
+
+他表示：“柬埔寨绝不会退出打击网络诈骗犯罪的斗争。即使这些犯罪活动从大型园区转移并分散成规模较小的窝点，我们也将继续全力追查并彻底捣毁，全面清除经济领域中的黑色和灰色活动，将其转变为完全合法的经济活动。”
+
+洪玛奈亲王还呼吁大韩民国重新审视并解除于2025年底因网络诈骗问题而对柬埔寨部分地区实施的安全警告，并指出，这些地区的诈骗活动目前已被成功捣毁。
+
+首相对柬韩联合工作组在打击网络诈骗犯罪方面取得的成功合作表示赞赏。
+
+他还感谢韩国驻柬埔寨大使金昌龙将军阁下（H.E. Gen. Kim Chang Yong）。金昌龙曾担任韩国国家警察厅厅长，并于本月早些时候通过一场现场直播新闻通报会，协助向韩国公众说明柬埔寨安全形势的改善情况，以及柬方在打击和捣毁网络诈骗活动方面所作出的努力。
+
+柬埔寨王国政府持续加强执法力度，并深化与国际合作伙伴的协作，以彻底铲除网络诈骗犯罪网络，恢复公众信心，确保所有经济活动均在法律框架内开展。
+
+根据移民总局的数据，2026年前11个月，柬埔寨已驱逐来自93个国家和地区的近6万名外国公民。其中，来自38个国家和地区的近2万人涉嫌参与网络诈骗活动。
+
+中文编译 : 英淑萍 （ Im Sopheap ）
+
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/15/KIWgn9MnIL5AHXrlS9nfu29eO1ppas0GjSq8NN0J.jpg?w=1200&ssl=1&quality=75"></div>
+
+標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
+
+
+---
 ### 洪玛奈首相重申柬埔寨保护吴哥遗产的坚定承诺
 
 *2026-12-14｜Agence Kampuchea Presse - AKP*
@@ -28,6 +60,8 @@
 
 中文编译 : 英淑萍 （ Im Sopheap ）
 
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/15/KIWgn9MnIL5AHXrlS9nfu29eO1ppas0GjSq8NN0J.jpg?w=1200&ssl=1&quality=75"></div>
+
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
 
@@ -55,6 +89,8 @@
 上述三项措施体现了柬埔寨王国政府在推进边境地区交通基础设施建设和经济发展的同时，充分考虑当地居民意见与诉求的努力。
 
 中文编译 : 英淑萍 （ Im Sopheap ）
+
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/15/KIWgn9MnIL5AHXrlS9nfu29eO1ppas0GjSq8NN0J.jpg?w=1200&ssl=1&quality=75"></div>
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
@@ -86,7 +122,7 @@
 
 中文编译 : 英淑萍 （ Im Sopheap ）
 
-<div align="center"><img src="https://i3.wp.com/s04.flagcounter.com/count/gMTw/bg_FFFCF7/txt_000000/border_3DBECC/columns_8/maxflags_12/viewers_0/labels_0/pageviews_1/flags_0/percent_0?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/15/KIWgn9MnIL5AHXrlS9nfu29eO1ppas0GjSq8NN0J.jpg?w=1200&ssl=1&quality=75"></div>
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
@@ -122,7 +158,7 @@
 
 中文编译: 英淑萍（Im Sopheap）
 
-<div align="center"><img src="https://i3.wp.com/s04.flagcounter.com/count/gMTw/bg_FFFCF7/txt_000000/border_3DBECC/columns_8/maxflags_12/viewers_0/labels_0/pageviews_1/flags_0/percent_0?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/15/KIWgn9MnIL5AHXrlS9nfu29eO1ppas0GjSq8NN0J.jpg?w=1200&ssl=1&quality=75"></div>
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
@@ -147,6 +183,8 @@
 他还重申，柬埔寨坚定支持《国际人道主义法全球倡议》（Global Initiative on International Humanitarian Law），并愿意分享相关实践经验。同时，他敦促各方保护平民、尊重国际法，并通过和平方式解决争端。
 
 中文编译: 英淑萍（Im Sopheap）
+
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/15/KIWgn9MnIL5AHXrlS9nfu29eO1ppas0GjSq8NN0J.jpg?w=1200&ssl=1&quality=75"></div>
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
@@ -177,6 +215,8 @@
 该机场按照国际民航标准被评定为4F级国际机场，这是全球机场等级中的最高级别，能够接纳各类航空器，包括空中客车A380和波音747等世界上最大的客运飞机。
 
 中文编译: 英淑萍（Im Sopheap）
+
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/15/KIWgn9MnIL5AHXrlS9nfu29eO1ppas0GjSq8NN0J.jpg?w=1200&ssl=1&quality=75"></div>
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
@@ -214,7 +254,7 @@
 
 中文编译: 英淑萍（Im Sopheap）
 
-<div align="center"><img src="https://i3.wp.com/s04.flagcounter.com/count/gMTw/bg_FFFCF7/txt_000000/border_3DBECC/columns_8/maxflags_12/viewers_0/labels_0/pageviews_1/flags_0/percent_0?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/15/KIWgn9MnIL5AHXrlS9nfu29eO1ppas0GjSq8NN0J.jpg?w=1200&ssl=1&quality=75"></div>
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
@@ -242,7 +282,7 @@
 
 中文编译: 英淑萍（Im Sopheap）
 
-<div align="center"><img src="https://i3.wp.com/s04.flagcounter.com/count/gMTw/bg_FFFCF7/txt_000000/border_3DBECC/columns_8/maxflags_12/viewers_0/labels_0/pageviews_1/flags_0/percent_0?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/15/KIWgn9MnIL5AHXrlS9nfu29eO1ppas0GjSq8NN0J.jpg?w=1200&ssl=1&quality=75"></div>
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
@@ -276,33 +316,7 @@ TH Automotive Manufacturing Co., Ltd.是一家100%由柬埔寨资本拥有的汽
 
 中文编译: 英淑萍（Im Sopheap）
 
-標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
-
-
----
-### 柬埔寨发展理事会11月份批准价值约10亿美元的新投资项目
-
-*2026-12-10｜Agence Kampuchea Presse - AKP*
-
-柬埔寨发展理事会11月份批准价值约10亿美元的新投资项目
-
-柬新社 金边， 2026 年 12 月 10 日
-
-根据柬埔寨发展理事会（CDC）发布的新闻稿，2026年11月，柬埔寨发展理事会及首都-省级投资小组委员会共登记了21个投资项目，总投资额约为9.68亿美元。
-
-预计这些项目将为柬埔寨创造约29,000个就业岗位。
-
-其中，柬埔寨发展理事会登记了13个投资项目，总投资额约为9.42亿美元，预计可创造约24,000个就业岗位。
-
-与此同时，首都-省级投资小组委员会登记了8个投资项目，投资额约为2,600万美元，预计将创造约5,000个就业岗位。
-
-从投资来源来看，越南占投资总额的最大份额，达到67.49%；其次是中国，占29.14%；柬埔寨本土投资者占3.37%。
-
-2026年11月及前11个月，柬埔寨的投资活动在投资资本额方面呈现增长趋势，尽管投资项目数量较2025年同期有所下降。
-
-投资资本额的增长表明，柬埔寨持续吸引大型投资项目，尤其是在农业和农工业领域。与此同时，工业领域仍然是推动投资活动和创造就业机会的主要动力。
-
-中文编译 : 英淑萍 （ Im Sopheap ）
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/15/KIWgn9MnIL5AHXrlS9nfu29eO1ppas0GjSq8NN0J.jpg?w=1200&ssl=1&quality=75"></div>
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
@@ -328,7 +342,7 @@ TH Automotive Manufacturing Co., Ltd.是一家100%由柬埔寨资本拥有的汽
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F12%2F3.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/s04.flagcounter.com/count/gMTw/bg_FFFCF7/txt_000000/border_3DBECC/columns_8/maxflags_12/viewers_0/labels_0/pageviews_1/flags_0/percent_0?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/15/KIWgn9MnIL5AHXrlS9nfu29eO1ppas0GjSq8NN0J.jpg?w=1200&ssl=1&quality=75"></div>
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
@@ -344,6 +358,10 @@ Single Featured Post
 
 中国驻柬埔寨大使汪文斌于4月12日前往卜迭棉芷省与奥多棉芷省临时安置点，慰问当地流离失所民众，并向共计2108户家庭提供人道主义援助物资。其中，卜迭棉芷省共计1700户，奥多棉芷省408户。
 
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/15/KIWgn9MnIL5AHXrlS9nfu29eO1ppas0GjSq8NN0J.jpg?w=1200&ssl=1&quality=75"></div>
+
+柬埔寨承诺将黑色和灰色经济活动转化为合法经营活动
+
 洪玛奈首相重申柬埔寨保护吴哥遗产的坚定承诺
 
 柬埔寨在巴域市平衡居民诉求与边境基础设施建设
@@ -351,8 +369,6 @@ Single Featured Post
 柬埔寨参议院主席祝贺柬埔寨加入联合国71周年
 
 “威士特丹号”邮轮载近2,000名国际游客抵达西哈努克港
-
-<div align="center"><img src="https://i3.wp.com/s04.flagcounter.com/count/gMTw/bg_FFFCF7/txt_000000/border_3DBECC/columns_8/maxflags_12/viewers_0/labels_0/pageviews_1/flags_0/percent_0?w=1200&ssl=1&quality=75"></div>
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
@@ -380,6 +396,10 @@ Single Featured Post
 
 柬埔寨首相于年4月1日上午在和平大厦会见亚洲基础设施投资银行（AIIB）行长兼董事会主席邹加怡，双方进行了礼节性拜会并就相关工作交换意见。
 
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/15/KIWgn9MnIL5AHXrlS9nfu29eO1ppas0GjSq8NN0J.jpg?w=1200&ssl=1&quality=75"></div>
+
+柬埔寨承诺将黑色和灰色经济活动转化为合法经营活动
+
 洪玛奈首相重申柬埔寨保护吴哥遗产的坚定承诺
 
 柬埔寨在巴域市平衡居民诉求与边境基础设施建设
@@ -387,8 +407,6 @@ Single Featured Post
 柬埔寨参议院主席祝贺柬埔寨加入联合国71周年
 
 “威士特丹号”邮轮载近2,000名国际游客抵达西哈努克港
-
-<div align="center"><img src="https://i3.wp.com/s04.flagcounter.com/count/gMTw/bg_FFFCF7/txt_000000/border_3DBECC/columns_8/maxflags_12/viewers_0/labels_0/pageviews_1/flags_0/percent_0?w=1200&ssl=1&quality=75"></div>
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
@@ -422,6 +440,10 @@ Single Featured Post
 
 驻柬埔寨的各国大使及多个国际组织代表于3月27日前往菩萨省威荣县特摩达乡，实地视察泰军侵犯柬埔寨主权的行为。该视察活动由柬埔寨副首相兼外交与国际合作部部长巴速坤率团出席。
 
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/15/KIWgn9MnIL5AHXrlS9nfu29eO1ppas0GjSq8NN0J.jpg?w=1200&ssl=1&quality=75"></div>
+
+柬埔寨承诺将黑色和灰色经济活动转化为合法经营活动
+
 洪玛奈首相重申柬埔寨保护吴哥遗产的坚定承诺
 
 柬埔寨在巴域市平衡居民诉求与边境基础设施建设
@@ -429,8 +451,6 @@ Single Featured Post
 柬埔寨参议院主席祝贺柬埔寨加入联合国71周年
 
 “威士特丹号”邮轮载近2,000名国际游客抵达西哈努克港
-
-<div align="center"><img src="https://i3.wp.com/s04.flagcounter.com/count/gMTw/bg_FFFCF7/txt_000000/border_3DBECC/columns_8/maxflags_12/viewers_0/labels_0/pageviews_1/flags_0/percent_0?w=1200&ssl=1&quality=75"></div>
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
@@ -444,6 +464,10 @@ Single Featured Post
 
 柬埔寨第一夫人碧占莫妮前往磅清扬省，向为保卫国家领土而牺牲的烈士家属移交新居。此次移交的新居是由洪玛奈首相与碧占莫妮夫人共同捐赠，同时移交的物资包括慰问金、生活用品和食品等物资。
 
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/15/KIWgn9MnIL5AHXrlS9nfu29eO1ppas0GjSq8NN0J.jpg?w=1200&ssl=1&quality=75"></div>
+
+柬埔寨承诺将黑色和灰色经济活动转化为合法经营活动
+
 洪玛奈首相重申柬埔寨保护吴哥遗产的坚定承诺
 
 柬埔寨在巴域市平衡居民诉求与边境基础设施建设
@@ -451,8 +475,6 @@ Single Featured Post
 柬埔寨参议院主席祝贺柬埔寨加入联合国71周年
 
 “威士特丹号”邮轮载近2,000名国际游客抵达西哈努克港
-
-<div align="center"><img src="https://i3.wp.com/s04.flagcounter.com/count/gMTw/bg_FFFCF7/txt_000000/border_3DBECC/columns_8/maxflags_12/viewers_0/labels_0/pageviews_1/flags_0/percent_0?w=1200&ssl=1&quality=75"></div>
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
@@ -480,6 +502,10 @@ Single Featured Post
 
 图片：Hun Yuthkun & Kok Ky
 
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/15/KIWgn9MnIL5AHXrlS9nfu29eO1ppas0GjSq8NN0J.jpg?w=1200&ssl=1&quality=75"></div>
+
+柬埔寨承诺将黑色和灰色经济活动转化为合法经营活动
+
 洪玛奈首相重申柬埔寨保护吴哥遗产的坚定承诺
 
 柬埔寨在巴域市平衡居民诉求与边境基础设施建设
@@ -487,8 +513,6 @@ Single Featured Post
 柬埔寨参议院主席祝贺柬埔寨加入联合国71周年
 
 “威士特丹号”邮轮载近2,000名国际游客抵达西哈努克港
-
-<div align="center"><img src="https://i3.wp.com/s04.flagcounter.com/count/gMTw/bg_FFFCF7/txt_000000/border_3DBECC/columns_8/maxflags_12/viewers_0/labels_0/pageviews_1/flags_0/percent_0?w=1200&ssl=1&quality=75"></div>
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
@@ -514,6 +538,10 @@ Single Featured Post
 
 今日上午，柬埔寨首相洪玛奈在金边和平大厦会见新任联合国驻柬埔寨协调员瓦当卡·安瓦尔（Vladanka Andreeva）女士，双方进行了礼节性拜会并就相关工作交换意见。
 
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/15/KIWgn9MnIL5AHXrlS9nfu29eO1ppas0GjSq8NN0J.jpg?w=1200&ssl=1&quality=75"></div>
+
+柬埔寨承诺将黑色和灰色经济活动转化为合法经营活动
+
 洪玛奈首相重申柬埔寨保护吴哥遗产的坚定承诺
 
 柬埔寨在巴域市平衡居民诉求与边境基础设施建设
@@ -521,8 +549,6 @@ Single Featured Post
 柬埔寨参议院主席祝贺柬埔寨加入联合国71周年
 
 “威士特丹号”邮轮载近2,000名国际游客抵达西哈努克港
-
-<div align="center"><img src="https://i3.wp.com/s04.flagcounter.com/count/gMTw/bg_FFFCF7/txt_000000/border_3DBECC/columns_8/maxflags_12/viewers_0/labels_0/pageviews_1/flags_0/percent_0?w=1200&ssl=1&quality=75"></div>
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
@@ -552,6 +578,10 @@ Single Featured Post
 
 2月19日上午（美国时间），柬埔寨首相洪玛奈在美国华盛顿出席美国和平研究所（USIP）举行的“和平委员会”（Board of Peace）会议。该委员会由美国总统特朗普倡议设立。
 
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/15/KIWgn9MnIL5AHXrlS9nfu29eO1ppas0GjSq8NN0J.jpg?w=1200&ssl=1&quality=75"></div>
+
+柬埔寨承诺将黑色和灰色经济活动转化为合法经营活动
+
 洪玛奈首相重申柬埔寨保护吴哥遗产的坚定承诺
 
 柬埔寨在巴域市平衡居民诉求与边境基础设施建设
@@ -559,8 +589,6 @@ Single Featured Post
 柬埔寨参议院主席祝贺柬埔寨加入联合国71周年
 
 “威士特丹号”邮轮载近2,000名国际游客抵达西哈努克港
-
-<div align="center"><img src="https://i3.wp.com/s04.flagcounter.com/count/gMTw/bg_FFFCF7/txt_000000/border_3DBECC/columns_8/maxflags_12/viewers_0/labels_0/pageviews_1/flags_0/percent_0?w=1200&ssl=1&quality=75"></div>
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
@@ -592,6 +620,10 @@ Single Featured Post
 
 2月18日上午，柬埔寨外交与国际合作部代理部长Eat Sophea，以及国务部长兼打击网络诈骗委员会秘书长Chhay Sinarith，在金边外交与国际合作部共同主持召开专题通报会，向各国驻柬使节介绍柬埔寨政府近期开展打击网络犯罪行动的有关情况。
 
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/15/KIWgn9MnIL5AHXrlS9nfu29eO1ppas0GjSq8NN0J.jpg?w=1200&ssl=1&quality=75"></div>
+
+柬埔寨承诺将黑色和灰色经济活动转化为合法经营活动
+
 洪玛奈首相重申柬埔寨保护吴哥遗产的坚定承诺
 
 柬埔寨在巴域市平衡居民诉求与边境基础设施建设
@@ -599,7 +631,5 @@ Single Featured Post
 柬埔寨参议院主席祝贺柬埔寨加入联合国71周年
 
 “威士特丹号”邮轮载近2,000名国际游客抵达西哈努克港
-
-<div align="center"><img src="https://i3.wp.com/s04.flagcounter.com/count/gMTw/bg_FFFCF7/txt_000000/border_3DBECC/columns_8/maxflags_12/viewers_0/labels_0/pageviews_1/flags_0/percent_0?w=1200&ssl=1&quality=75"></div>
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
