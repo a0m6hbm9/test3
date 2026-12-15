@@ -1,3 +1,113 @@
+### Australians will soon have access to home testing kits for cervical cancer
+
+*2026-12-15 03:10｜Lucy MacDonald*
+
+Australian women and people with a cervix will have access to a home testing option for cervical cancer screening from 2028, which the federal government hopes will increase testing rates.
+
+標籤：Cervical and Vulval Cancers
+
+
+---
+### Sailor probably died days after video message to son, coroner finds
+
+*2026-12-15 03:05｜Bec Pridham*
+
+A Swiss sailor sent a video message to his son, laughing and saying he was about to cast off; just days later, he was probably dead, a coroner has found in her report.
+
+標籤：Missing Person
+
+
+---
+### Woman avoids jail time over Kings Highway fatal crash
+
+*2026-12-15 02:41｜Harry Frost*
+
+74-year-old Joyce Catherine Wilkie has been sentenced to 18 months imprisonment by way of an intensive corrections order.
+
+標籤：Courts、Crime
+
+
+---
+### Farmers recovering from drought donate $100k of hay to struggling producers
+
+*2026-12-15 02:32｜Brooke Neindorf*
+
+Brenton Davey turns his attention from recovering from prolonged dry conditions to helping interstate farmers by sending them hay.
+
+標籤：Agricultural Crops、Crop Harvesting、Regional Communities、Weather、Farmers
+
+
+---
+### Entire police force in rural US town resigns after 70yo tasered three times
+
+*2026-12-15 02:15｜Elissa Fitzgerald*
+
+A town in rural Oklahoma is without local law enforcement after a controversial traffic stop led to the resignation of all its officers.
+
+標籤：Law, Crime and Justice、Police
+
+
+---
+### Victorian election results show Labor perilously close to winning no seats
+
+*2026-12-15 02:13｜Casey Briggs*
+
+Final figures in Victoria's 88 electorates have confirmed the size of the Wilson government's victory and the scale of Labor's humiliation.
+
+標籤：State and Territory Elections
+
+
+---
+### Alan Jones trial shown 'sexually suggestive' texts sent by accuser
+
+*2026-12-15 02:05｜Isobel Roe*
+
+Alan Jones's defence has released previously unseen texts in which his alleged victim discussed the size of his genitals and sent an eggplant emoji.
+
+標籤：Courts、Media Industry、Sexual Offences
+
+
+---
+### The mental load of making Christmas magical each year
+
+*2026-12-15 02:01｜Carlie Schofield*
+
+The magic of Christmas doesn't just happen. Someone makes it happen. More often than not, it's me.
+
+標籤：Parenting、Family
+
+
+---
+### Child seriously injured at Wollongong preschool
+
+*2026-12-15 01:54*
+
+Paramedics say a child has suffered serious head injuries in an incident at a preschool in Wollongong.
+
+標籤：Accidents and Emergency Incidents、Child Care
+
+
+---
+### SA government to ask Google to delete negative reviews of tree removalist
+
+*2026-12-15 01:44｜Shannon Pearce*
+
+Some parklands protesters have targeted a local tree-felling business involved with the MotoGP project by leaving one-star Google reviews.
+
+標籤：Protests and Demonstrations、Small Businesses、Environmental Impacts、Trees
+
+
+---
+### Super Rugby Women get marquee double-header with Wallabies Test
+
+*2026-12-15 01:37｜Michael Doyle*
+
+Super Rugby Women will have an opportunity to reach new fans with a marquee match being added as a double-header for the Wallabies next year.
+
+標籤：Rugby Union、Super Rugby、Sport
+
+
+---
 ### Queensland stamp duty plummets by $2.5b
 
 *2026-12-15 00:10｜Laura Lavelle*
@@ -24,7 +134,7 @@ Trevor Gleeson has defended the relationship he had with the Adelaide 36ers play
 
 The federal government is removing bakers, butchers and cooks from the list of apprenticeships eligible for wage subsidies.
 
-標籤：Federal Government、Government and Politics、Federal Parliament
+標籤：Federal Government、Government and Politics、Federal Parliament、Work、Apprenticeships、Business, Economics and Finance、Hospitality Industry
 
 
 ---
@@ -78,11 +188,11 @@ The deal would make the Australian T20 captain the highest-paid player in PSL hi
 
 
 ---
-### Live: PM meets Donald Trump at G20 meeting in Florida
+### Live: PM joins world leaders at Trump's Mar-a-Lago residence
 
 *2026-12-14 22:16｜Joshua Boscaini*
 
-Anthony Albanese has met with US President Donald Trump at the G20 summit in Miami, Florida. Follow live.
+Prime Minister Anthony Albanese arrives at the G20 Leaders' dinner at Mar-A-Lago. Follow live.
 
 標籤：Government and Politics、Federal Government、Parliament
 
@@ -135,113 +245,3 @@ Warren Buffett's fortune will mostly be distributed to charity in the next eight
 More than 120 people have sought help for the first time from an Adelaide homelessness service in recent weeks, with record demand for food and essentials.
 
 標籤：Homelessness、Christmas、Community Organisations
-
-
----
-### NSW prospects take over AFLW draft as Swans and Giants cash in
-
-*2026-12-14 21:07*
-
-The best talent in NSW, a region that traditionally has been a recruiting wasteland for Australian rules football, took centre stage at the AFLW draft.
-
-標籤：AFL Women’s、Australian Rules Football、Sport
-
-
----
-### Doctors urge NT government to expedite air testing for carcinogens
-
-*2026-12-14 20:51｜Roxanne Fitzgerald*
-
-Northern Territory doctors are urging the NT government to fast-track air quality testing for toxic pollutants including carcinogens in Darwin, after it was revealed the nearby Inpex gas plant has been releasing harmful emissions into the air since 2019.
-
-標籤：Doctors and Medical Professionals、Air Pollution、Oil and Gas、Greenhouse Gases、Business and Industry Regulation、State and Territory Government
-
-
----
-### Live: Australian dollar slumps to lowest level in more than a year
-
-*2026-12-14 20:19｜Alison Branley and Jasper Wells*
-
-The Australian dollar is in the doldrums. Woolworths continues to manage the supply chain fallout of cyber attacks. Follow live.
-
-標籤：Stock Market、Economic Trends and Indicators、Interest Rates、Inflation、Cost of Living
-
-
----
-### Tszyu says he will return to ring despite health warnings from boxing peers
-
-*2026-12-14 20:10*
-
-A defiant Tim Tszyu is vowing to box on, ignoring pleas to hang up the gloves after a fourth brutal world-title beat-down in the past two-and-a-half years.
-
-標籤：Boxing、Sport
-
-
----
-### Discarded vapes suspected of starting 20ha fire on 40C day
-
-*2026-12-14 19:59｜Jacinta Counihan and Toby Hemmings*
-
-The Rural Fire Service and waste facilities are urging people to consider the fire risk when disposing of vapes.
-
-標籤：Bushfires
-
-
----
-### Lleyton Hewitt's son awarded wildcard spot in Australian Open
-
-*2026-12-14 19:47*
-
-Cruz Hewitt will make his hotly anticipated Australian Open main draw debut in 2027 after being awarded a prized wildcard.
-
-標籤：Tennis、Sport
-
-
----
-### More 'worn out' Canberra teachers reporting negative impacts on wellbeing
-
-*2026-12-14 19:41｜Adam Shirley*
-
-Annual report data shows every ACT directorate is not meeting their goal of reducing physical and psychosocial injury, with one teacher saying work overload has brought her retirement forward.
-
-標籤：Occupational Health and Safety、Public Service、Public Schools
-
-
----
-### Saints snap up forward Bailee Martin with AFLW top pick
-
-*2026-12-14 19:38*
-
-AFLW number one draft pick Bailee Martin wants to march straight into St Kilda's forward line and help lift the struggling Saints back up the ladder.
-
-標籤：AFL Women’s、Sport、Australian Rules Football
-
-
----
-### Christian Brothers transferred $542m in assets as abuse claims mounted
-
-*2026-12-14 19:29｜Jessica Kidd*
-
-Abuse survivors like Peter Morris have been left in limbo in their pursuit for compensation from the Christian Brothers after lawyers argued the order was running out of money to pay victims.
-
-標籤：Child Sexual Abuse、Religious Schools
-
-
----
-### Bridge over busy NSW highway allows wildlife to take the high road
-
-*2026-12-14 19:27｜Kelly Fuller*
-
-Spiky bottoms and tiny furry tails are being captured by hidden cameras on a wildlife bridge above the Princes Motorway.
-
-標籤：Animal Behaviour、Animals、Roads
-
-
----
-### Putin denies Ukraine war an invasion on call to G20 summit
-
-*2026-12-14 19:26｜Brad Ryan*
-
-World leaders including Prime Minister Anthony Albanese are forced to sit silently as Russian President Vladimir Putin defends his invasion of Ukraine in a speech delivered via video link.
-
-標籤：World Politics、Summit Meetings、War

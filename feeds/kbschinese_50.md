@@ -1,3 +1,35 @@
+### 韩国法务部集中查处济州非法滞留 两个月查获850人
+
+*2026-12-15 11:24*
+
+韩国国际广播电台报道：韩国法务部15日表示，针对滥用济州免签入境政策的非法滞留和非法就业行为开展集中查处，两个月内共查获850人。法务部表示，自10月7日起的两个月间，法务部在济州地区开展集中查处，共查获非法滞留、非法就业外国人708名，非法雇主142名。此次查获的708 ...
+
+《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75" alt="《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌"></div>
+
+
+---
+### 北韩称韩美核咨商小组（NCG）促使其加快核活动 金正恩提出核领域年度目标
+
+*2026-12-15 10:49*
+
+韩国国际广播电台报道：北韩近日提及韩美核咨商小组（NCG）会议，声称这加快了其核活动进程，并促使其重新设定核盾牌目标，同时表示，国务委员长金正恩提出了核领域的年度目标。据北韩官媒朝中社报道，北韩15日以劳动党中央委员会第一副部长金正植的名义发表谈话称，国家首脑（金正恩）14日视察 ...
+
+《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75" alt="《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌"></div>
+
+
+---
 ### 韩国行政安全部长官：将守护国民生命与安全 以更加谦逊的态度竭尽全力
 
 *2026-12-15 10:11*
@@ -10,7 +42,7 @@
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i3.wp.com/worldimg.kbs.co.kr/src/images/tmusic/261113092425_59.jpg?w=800&ssl=1&quality=75" alt="《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75" alt="《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌"></div>
 
 
 ---
@@ -26,7 +58,7 @@
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i3.wp.com/worldimg.kbs.co.kr/src/images/tmusic/261113092425_59.jpg?w=800&ssl=1&quality=75" alt="《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75" alt="《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌"></div>
 
 
 ---
@@ -42,7 +74,7 @@
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i3.wp.com/worldimg.kbs.co.kr/src/images/tmusic/261113092425_59.jpg?w=800&ssl=1&quality=75" alt="《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75" alt="《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌"></div>
 
 
 ---
@@ -58,7 +90,7 @@
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i3.wp.com/worldimg.kbs.co.kr/src/images/tmusic/261113092425_59.jpg?w=800&ssl=1&quality=75" alt="《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75" alt="《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌"></div>
 
 
 ---
@@ -74,7 +106,7 @@
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i3.wp.com/worldimg.kbs.co.kr/src/images/tmusic/261113092425_59.jpg?w=800&ssl=1&quality=75" alt="《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75" alt="《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌"></div>
 
 
 ---
@@ -90,7 +122,7 @@
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i3.wp.com/worldimg.kbs.co.kr/src/images/tmusic/261113092425_59.jpg?w=800&ssl=1&quality=75" alt="《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75" alt="《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌"></div>
 
 
 ---
@@ -106,7 +138,7 @@
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i3.wp.com/worldimg.kbs.co.kr/src/images/tmusic/261113092425_59.jpg?w=800&ssl=1&quality=75" alt="《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75" alt="《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌"></div>
 
 
 ---
@@ -122,39 +154,7 @@
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i3.wp.com/worldimg.kbs.co.kr/src/images/tmusic/261113092425_59.jpg?w=800&ssl=1&quality=75" alt="《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌"></div>
-
-
----
-### 双子座流星雨14日晚上演 每小时流星数最多可达150颗
-
-*2026-12-14 14:44*
-
-韩国国际广播电台报道：韩国国立果川科学馆14日表示，当晚将上演一场流星雨天象，届时每小时最多可有约150颗流星划过夜空。据介绍，国立果川科学馆定于14日晚9时至次日凌晨1时举办“2026双子座流星雨特别直播”，与公众共同观测这一冬季代表性天文现象。流星雨是彗星或小行星经过 ...
-
-《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://i3.wp.com/worldimg.kbs.co.kr/src/images/tmusic/261113092425_59.jpg?w=800&ssl=1&quality=75" alt="《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌"></div>
-
-
----
-### 韩去年新婚夫妇数量十年来首次增加 无子女新婚夫妇占比近一半
-
-*2026-12-14 14:24*
-
-韩国国际广播电台报道：去年韩国新婚夫妇数量同比增加2.1%，这是自开始实施相关统计以来首次出现增长。国家数据处14日公布的《2025新婚夫妇统计》显示，截至去年11月1日，登记结婚未满5年的夫妇为97.2万对，同比增加2万对，增幅为2.1%。这是自2015年开始实施相关统计以来， ...
-
-《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://i3.wp.com/worldimg.kbs.co.kr/src/images/tmusic/261113092425_59.jpg?w=800&ssl=1&quality=75" alt="《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75" alt="《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌"></div>
 
 
 ---
@@ -170,7 +170,7 @@
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i3.wp.com/worldimg.kbs.co.kr/src/images/tmusic/261113092425_59.jpg?w=800&ssl=1&quality=75" alt="《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75" alt="《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌"></div>
 
 
 ---
@@ -186,7 +186,7 @@
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i3.wp.com/worldimg.kbs.co.kr/src/images/tmusic/261113092425_59.jpg?w=800&ssl=1&quality=75" alt="《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75" alt="《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌"></div>
 
 
 ---
@@ -202,7 +202,7 @@
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i3.wp.com/worldimg.kbs.co.kr/src/images/tmusic/261113092425_59.jpg?w=800&ssl=1&quality=75" alt="《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75" alt="《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌"></div>
 
 
 ---
@@ -218,20 +218,4 @@
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i3.wp.com/worldimg.kbs.co.kr/src/images/tmusic/261113092425_59.jpg?w=800&ssl=1&quality=75" alt="《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌"></div>
-
-
----
-### 韩国围绕弹劾大法院院长的舆论战升级 执政党主导通过韩俊镐人事听证报告
-
-*2026-12-14 14:06*
-
-韩国国际广播电台报道：随着韩国高校纷纷发声谴责针对大法院院长曹喜大的弹劾动议，朝野双方的攻势日趋激烈。执政党共同民主党强调沟通，表示将与大学生和市民见面，倾听民意并作出充分说明。同时，该党批评第一大在野党国民力量党连日开展场外舆论战，称“已越过底线”，表示应停止无意义的呼喊，回到 ...
-
-《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://i3.wp.com/worldimg.kbs.co.kr/src/images/tmusic/261113092425_59.jpg?w=800&ssl=1&quality=75" alt="《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75" alt="《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌"></div>

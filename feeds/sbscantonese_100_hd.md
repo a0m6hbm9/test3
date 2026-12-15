@@ -1,3 +1,19 @@
+### 反對黨促簡化建築規範 專家憂能源及無障礙標準倒退
+
+*2026-12-15 12:51*
+
+澳洲房屋供應不足，樓價及租金持續高企，聯邦政府正研究簡化建築規範，降低建屋成本，加快增加房屋供應。反對黨兩黨聯盟提出更大幅度改革，建議將現時超過 2,000 頁的建築規範，大幅縮減至 80、90 頁，引起外界關注會否影響住宅質素。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
+### AI衝擊加上高息環境 澳洲就業市場受壓
+
+*2026-12-15 12:50*
+
+人工智能衝擊，加上高息環境，預料澳洲就業市場將持續疲弱。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### 【澳洲人海外求助】被捕個案泰國最多 中國91宗排第二
 
 *2026-12-15 11:20*
@@ -202,7 +218,7 @@ From food relief to trauma-informed support for children — Australia's communi
 
 *2026-12-11 13:34*
 
-聯邦政府公布年中經濟與財政展望 (MYEFO) 報告，財長查默斯形容，今次是歷來最負責任的中期財政更新。 #sbsaudiopodcast #sbscantonese #cantonese
+聯邦政府公布年中經濟及財政展望 (MYEFO) 報告，財長查默斯形容，今次是歷來最負責任的中期財政更新。 #sbsaudiopodcast #sbscantonese #cantonese
 
 
 ---
@@ -779,19 +795,3 @@ Museum of London 適逢五十周年慶祝，改名為 London Museum 外，亦搬
 *2026-12-03 10:00*
 
 Nvidia 行政總裁黃仁勳重返美國加州總部，回歸令公司的人事變動、管治問題，以及外界對其個人忠誠度的質疑，備受關注。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### SBS九點半新聞 (2026 年 12 月 3 日)
-
-*2026-12-03 09:50*
-
-2026 年 12 月 3 日 SBS 廣東話節目九點半新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 【金價高位急挫近四成】央行大舉買金仍難托市 黃金牛市告終？
-
-*2026-12-03 09:06*
-
-黃金被視為對沖通脹及避險資產，為何通脹升溫、股市受壓，金價反而急挫？全球央行持續買金，卻未能阻止金價跌穿 3,500 美元。今輪跌勢是大型調整，還是牛市終結？ #sbsaudiopodcast #sbscantonese #cantonese

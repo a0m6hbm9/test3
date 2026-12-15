@@ -8,11 +8,11 @@ The Amazonian leader resisted deforestation and encroachment on Indigenous lands
 
 
 ---
-### G20: Germany's Merz confronts Russia's Lavrov over 'pointless' war
+### G20 Summit: Germany's Merz calls out Russia over Ukraine war
 
 *2026-12-14 20:58*
 
-Following a remote address by Russia's President Vladimir Putin at G20, German Chancellor Friedrich Merz said 700,000 Russian soldiers have been killed and Moscow needed to "stop" before talks start. DW has the latest.
+European leaders, including Germany's Friedrich Merz, called out Russia's Vladimir Putin for his war against Ukraine. Russia's Vladimir Putin, appearing by video, denied invading Ukraine.
 
 標籤：News
 

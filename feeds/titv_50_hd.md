@@ -4,7 +4,7 @@
 
 115學年度HBL男子組12強複賽，錦和高中首戰對上基隆商工。這場比賽不僅攸關八強門票，更上演錦和「前後任教頭」的正面交鋒，現任總教練賴運昌，帶領球隊擊敗前任教練張立杰領軍的基商，終場以89比85驚險搶下首勝，也替接下來的八強卡位戰打出氣勢。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/0NdY6HZYh2M/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F0NdY6HZYh2M%2Fhqdefault.jpg&q=75"></div>
 
 115學年度HBL男子組12強複賽登場，錦和高中首戰碰上基隆商工，並以89比85收下第一場勝利。場上除了是攸關八強資格的關鍵賽事，也有一段教練傳承的故事。過去曾帶領錦和打進八強的基隆商工教練張立傑，如今帶著基商與昔日球隊正面交手，再次與前東家站上12強舞臺，心中也有不同感觸。
 
@@ -30,7 +30,7 @@
 
 HBL男子組12強複賽第一天，能仁家商就打出精彩一戰。今年面臨陣容換血的能仁，首戰就碰到上屆衛冕軍松山高中，開賽一度落後超過20分，球隊仍沒有放棄，在傷癒歸隊的葉以勒帶動下，下半場逐步追回比分，終場以69比66逆轉擊敗松山。由於今年A組強隊雲集，能仁這一勝也替接下來拚進八強拿下關鍵的優勢。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/UstVIvLeeX4/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FUstVIvLeeX4%2Fhqdefault.jpg&q=75"></div>
 
 HBL男子組12強複賽，能仁家商面對上屆衛冕軍松山高中，以驚人韌性上演精采的逆轉勝，終場以69比66、3分的領先拿下勝利 。
 
@@ -60,7 +60,7 @@ HBL男子組12強複賽，能仁家商面對上屆衛冕軍松山高中，以驚
 
 U18富邦城市邀請賽在新北市舉行，12/14上午彰化縣代表隊首戰迎戰韓國首爾藍。彰化前半段攻守一度不順，五局上半把握滿壘機會，打下關鍵分數，拿下首勝。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/dyZWOw0mOxU/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FdyZWOw0mOxU%2Fhqdefault.jpg&q=75"></div>
 
 滿壘時刻，吳哲愷敲出一壘安打，送回壘上兩名隊友，板凳席的隊友們情緒激動、替隊加油打氣，彰化再添兩分，比數來到5比2。
 
@@ -84,7 +84,7 @@ U18富邦城市邀請賽在新北市舉行，12/14上午彰化縣代表隊首戰
 
 族語傳承不只在課堂，也來自生活中的日常對話。泰雅語推青年團舉辦《linhuyan mrkyas Tayal－青年族語論壇》迴響場次，邀請六位青年以族語分享學習歷程，並從古調、部落故事到AI語料標註及Podcast等面向，交流族語傳承的多元實踐，讓族語在年輕世代的生活中持續延伸。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/KUm577dQbDg/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FKUm577dQbDg%2Fhqdefault.jpg&q=75"></div>
 
 臺下觀眾專注聆聽，不時低頭做筆記，紙上除了中文，也記錄著泰雅族語羅馬拼音 。臺上則是青年以泰雅族語分享自身經驗，讓族語不只是討論的主題，更成為現場交流的語言 。這是由泰雅語推青年團、泰雅語推組織及清華大學原住民語言學習中心共同舉辦的《從族語出發，說我們的文化與未來》青年論壇迴響場 。
 
@@ -108,7 +108,7 @@ Pasang表示，這場論壇也是泰雅語推青年團今年最後一場活動�
 
 平埔原住民族群復權歷程持續推進，相關法制化也讓族群身分認定進入新的階段。國立自然科學博物館推出《臺灣平埔原住民族復權特展》，呈現近年各地復權發展，同時舉辦2026平埔論壇，邀集族群代表、學者及民眾交流，從不同角度檢視復權後的實際需求與制度挑戰。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/-rp7hTCOt24/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F-rp7hTCOt24%2Fhqdefault.jpg&q=75"></div>
 
 透過歷史文獻、影像與文化資料，帶領民眾認識平埔原住民族群的復權行動，近年逐步從地方倡議延伸至政府政策與公共參與。國立自然科學博物館透過展覽，整理各地近兩年推動過程中的發展，讓民眾從法制面認識平埔原住民族群的復權歷程 。
 
@@ -138,7 +138,7 @@ Pasang表示，這場論壇也是泰雅語推青年團今年最後一場活動�
 
 平埔原住民族群身分法在去年（114）上路之後，相關權益如何落實，仍有不同看法。近期中部平埔族群青年聯盟質疑，政府透過行政函文及預算主決議限縮適用範圍，而原民立委伍麗華、鄭天財也分別從身分認定及立法制度提出不同主張。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/Vbu_Ie64hc8/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FVbu_Ie64hc8%2Fhqdefault.jpg&q=75"></div>
 
 寫著「平埔原住民就是原住民，不應再以行政手段製造排除」，中部平埔族群青年聯盟日前發出聲明質疑，政府在平埔族群權益保障上進展有限，卻透過行政函文及預算主決議，要求各部會限縮平埔族群適用現行原住民族相關法規的範圍，形同排除族群權益保障 。
 
@@ -164,7 +164,7 @@ Pasang表示，這場論壇也是泰雅語推青年團今年最後一場活動�
 
 花蓮壽豐鄉臺11線與花蓮大橋西側路口，12/13下午發生逆向對撞車禍，一名男子疑似路況不熟誤闖對向車道，與迎面而來的轎車正面撞上，所幸無人受傷。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/y2bga5xEmY8/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fy2bga5xEmY8%2Fhqdefault.jpg&q=75"></div>
 
 畫面中白色轎車沿路行駛，卻一路開進對向車道，下一秒直接與迎面而來的車輛正面撞上。13日下午4點半左右，花蓮壽豐鄉臺11線與花蓮大橋西側路口，兩輛白色自小客車在橋頭迎面碰撞，車頭緊緊貼在一起，引擎蓋與保險桿受損。
 
@@ -186,7 +186,7 @@ Pasang表示，這場論壇也是泰雅語推青年團今年最後一場活動�
 
 屏東來義鄉義林村近日因遊客尋找停車位，引發溝通誤會。有民眾在網路反映，部落集會所未開放、廁所上鎖，質疑對遊客不友善。對此，義林村長隨即發文說明當晚情況，希望釐清誤解，也呼籲遊客與公部門共同維護部落環境，在尊重部落生活與觀光需求之間取得平衡。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/5obuz8PHpKM/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F5obuz8PHpKM%2Fhqdefault.jpg&q=75"></div>
 
 日前有外地遊客開車前往屏東來義鄉義林村旅遊，事後卻在社群平臺發文反映想在當地停車卻被告知未對外開放，周邊廁所也上鎖，認為對遊客不夠友善，引發網友討論 。對此，來義鄉義林村長隨即發文說明，集會所周邊平時由部落自主管理、並未對外開放；當晚發現有外地休旅車停放，上前關心詢問時雙方溝通出現落差，期間也發現男廁原本固定的鎖頭一度不見，只好先用鐵絲固定門扇 。不過考量山區天色已晚、遊客不熟路況，基於安全最後仍同意讓對方暫停一晚，隔天巡視時鎖頭也已經找回 。
 
@@ -208,7 +208,7 @@ Pasang表示，這場論壇也是泰雅語推青年團今年最後一場活動�
 
 為了建構部落土地利用與管理制度，台東普悠瑪部落與台東縣政府合作，共同推動「Patatallu 共管計畫」，雙方經過了一整年的山林踏查與對話，日前還特別舉辦成果展，還同步發表年度紀實影片，帶領族人從歷史根源出發，一步步建立屬於自己的部落治理模式。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/olFbNsDoCX8/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FolFbNsDoCX8%2Fhqdefault.jpg&q=75"></div>
 
 展場裡一張張珍貴的歷史照片與田調紀錄，訴說著 Patatallu 南王山與普悠瑪部落相關的淵源與故事，由台東縣政府與普悠瑪部落共同舉辦地的 115 年 Patatallu 共管計畫成果展，以「『管』你什麼事？」為主題，希望透過展覽完整呈現部落組織與議事運作機制。
 
@@ -230,7 +230,7 @@ Pasang表示，這場論壇也是泰雅語推青年團今年最後一場活動�
 
 臺灣高科技產業用電需求持續增加，企業對再生能源的需求也日益提高。隨著臺積電等企業加入RE100倡議，地熱等再生能源如何加速開發、突破技術與成本瓶頸，也成為立法院教文委員會12/14的質詢焦點。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/RMyDyZV2Eog/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FRMyDyZV2Eog%2Fhqdefault.jpg&q=75"></div>
 
 臺灣高科技產業持續發展，用電需求也隨之增加，如何兼顧供電穩定與能源轉型，成為政府面臨的課題 。國際再生能源倡議組織推動的RE100，號召全球企業承諾在2050年前全面使用再生能源，臺積電也是倡議成員之一 。立委伍麗華在立法院質詢時，關注地熱能源開發進度，要求國科會說明如何協助突破相關瓶頸 。
 
@@ -252,7 +252,7 @@ Pasang表示，這場論壇也是泰雅語推青年團今年最後一場活動�
 
 立法院12/14舉行社會救助法修法方向公聽會，由於社會救助法超過十年沒有大修，各團體及學者紛紛表達立場。尤其在判定中低收入戶資格，採家戶計算方式，以及設定虛擬所得等方式，不少與會人士呼籲調整。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/cWeKuKJbbDo/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FcWeKuKJbbDo%2Fhqdefault.jpg&q=75"></div>
 
 社會救助法超過十年沒有大修過，12/14立法院展開修法方向公聽會。有民間團體及立委鎖定長久以來原保地以及禁伐補償被列入收入，而影響族人中低收入資格問題。
 
@@ -278,7 +278,7 @@ Pasang表示，這場論壇也是泰雅語推青年團今年最後一場活動�
 
 這個月初開放查詢明年度教召資訊，之後網路上一片哀嚎。因為教召制度除了改為每年一召，教召天數也延長14天。但這14天不只一般民眾有疑慮，現在也有許多雇主擔心，這麼長的教召時間，薪資照給但還要重新安排相關人力，恐怕成本費用造成負擔。國防部長顧立雄12/14指出，會再研議。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/Y5Ex6RAL870/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FY5Ex6RAL870%2Fhqdefault.jpg&q=75"></div>
 
 國軍教召從兩年一召改為一年一召，且集中四年完成，累計四次後就能解除教召編管。只不過教召一次就是14天，引起各界討論。
 
@@ -306,7 +306,7 @@ Pasang表示，這場論壇也是泰雅語推青年團今年最後一場活動�
 
 南投信義鄉公所，舉辦全鄉部落文健站聯合成果發表會，來自11個部落文健站的長輩熱情參與，現場除了展現長輩平日的運動健身，以及預防延緩失能的亮眼成果，還有精緻的手作工藝與族語展現，藉此機會也讓長輩跨部落交流聯絡情感，場面是格外地溫馨與熱鬧。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/VmV0RDYE5ro/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FVmV0RDYE5ro%2Fhqdefault.jpg&q=75"></div>
 
 長者上臺表演展現笑容也充滿活力，南投信義鄉公所舉辦，全鄉部落文健站聯合成果發表會，共有11個部落文健站長輩及照服員出席參加，就連部落村長代表等，也都前來共襄盛舉，宛如一場別開生面的嘉年華會。
 
@@ -330,7 +330,7 @@ Pasang表示，這場論壇也是泰雅語推青年團今年最後一場活動�
 
 第五屆G-EIGHT獨立遊戲展在台北登場，今年集結來自9個國家的172組參展團隊，展出超過260款遊戲，規模創下歷屆新高。其中，有遊戲開發團隊將布農族傳說、歲時祭儀及部落文化融入大富翁的遊戲玩法，希望透過遊戲為原民文化提供不同管道的推廣。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/nqOXJPdvgcU/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FnqOXJPdvgcU%2Fhqdefault.jpg&q=75"></div>
 
 大門一開，民眾迫不及待湧入會場，另一頭遊戲攤位前，也能看到不少民眾準備試玩。這裡是第五屆G-EIGHT獨立遊戲展，今年（115）集結來自9個國家的172組參展團隊，展出超過260款遊戲，規模創下歷屆新高。
 
@@ -354,7 +354,7 @@ G-EIGHT遊戲展共同創辦人 Tomas：「我們從五年前辦這個展，最�
 
 小米收成後，布農族人會舉行進倉祭，把新米迎進穀倉，也把舊米分享給有需要的族人。新北市今年最後一場歲時祭儀，12/12上午由布農族進倉祭在新北市原力廣場畫下句點，現場也安排體驗活動，邀請民眾一起認識布農族文化。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/SWf1vdwyirQ/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FSWf1vdwyirQ%2Fhqdefault.jpg&q=75"></div>
 
 背著小米，環繞祭場吟唱，族人們神情嚴肅莊重，這裡正在舉行布農族的進倉祭 。
 
@@ -382,7 +382,7 @@ G-EIGHT遊戲展共同創辦人 Tomas：「我們從五年前辦這個展，最�
 
 全國語文競賽原住民族語個人賽，來自各地的選手齊聚基隆。其中，屏東縣20位學生搭車北上參賽，家長也自費組成親友團陪伴，只為了在孩子上場時給他們支持。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/f_HawCJYJ5w/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ff_HawCJYJ5w%2Fhqdefault.jpg&q=75"></div>
 
 休息室裡，家長們對著鏡頭大聲替孩子加油，他們是從屏東北上的親友團，為了陪孩子站上全國賽舞臺，家長不惜自掏腰包、長途搭車前來，有家長坦言孩子還沒比賽就緊張得不得了 。
 
@@ -410,7 +410,7 @@ G-EIGHT遊戲展共同創辦人 Tomas：「我們從五年前辦這個展，最�
 
 臺灣今年已經正式啟動碳費制度，首波針對年碳排2.5萬噸以上的大廠開徵，原民會也開始實施碳匯示範場域計畫，而碳匯市場和部落又有什麼關係，部落是否能一步步走向碳權交易，我們請Iku用淺顯易懂的方式，來告訴族人朋友。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/JNu1Lq-198w/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FJNu1Lq-198w%2Fhqdefault.jpg&q=75"></div>
 
 全球暖化造成極端氣候，這幾年大家一定都很有感覺，颱風一來雨就下得特別急，常常一夕之間，部落的路就斷掉，農作物也跟著泡湯了。這背後最大的原因，正是平均氣溫持續上升，也就是地球發燒了，空氣裡累積了太多的二氧化碳，而現在全世界都在想辦法要幫地球退燒，光是靠著工廠減碳已經不夠，還得把空氣裡多出來的二氧化碳「吸回來」，這時候關鍵的做法就是「碳匯」。但碳匯到底是什麼？簡單來說，它就是大自然的「吸碳倉庫」，像是部落周邊樹林、竹子、泥土，只要能把二氧化碳「吸進去鎖起來」的，通通都是碳匯，族人朋友們所居的原鄉地區，就是臺灣最大的吸碳倉庫。
 
@@ -436,7 +436,7 @@ G-EIGHT遊戲展共同創辦人 Tomas：「我們從五年前辦這個展，最�
 
 全國語文競賽決賽12/12開始在基隆登場，12/13上午在仁愛國小舉行原住民族語朗讀、演說及情境式演說等項目，現場聚集各族學生及社會組的參賽者，大家把握上場前的時間反覆練習，準備在全國賽的舞臺中一較高下。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/ad9i-bHp8Vg/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fad9i-bHp8Vg%2Fhqdefault.jpg&q=75"></div>
 
 手拿講稿、一句一句練習族語，選手們神情專注，老師也在旁陪著練習、提醒 。
 
@@ -460,7 +460,7 @@ G-EIGHT遊戲展共同創辦人 Tomas：「我們從五年前辦這個展，最�
 
 台鐵南迴線12/13發生電力故障，造成列車一度受困在隧道內，影響南迴沿線部落族人與旅客行程，所幸人員全數平安，目前已恢復通車。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/8Ygnf5Lxk1k/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F8Ygnf5Lxk1k%2Fhqdefault.jpg&q=75"></div>
 
 大批旅客提著行李在月臺和剪票口焦急等待，台鐵428次列車12/13晚間7點多行經台東瀧溪到大武路段時，因電車線斷電，導致列車一度受困在大竹一號隧道內。
 
@@ -484,7 +484,7 @@ G-EIGHT遊戲展共同創辦人 Tomas：「我們從五年前辦這個展，最�
 
 宜蘭縣政府12/11舉辦文健站成果交流活動，邀集全縣22處文健站的長者、志工及照服員齊聚一堂，透過展演、成果展示及表揚活動，分享各站服務成果，也讓不同部落的長者有機會相聚交流，展現原鄉長者的活力與文化特色。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/O3fXUP9u4Uk/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FO3fXUP9u4Uk%2Fhqdefault.jpg&q=75"></div>
 
 來自宜蘭全縣22處文健站的長者、志工及照服員齊聚一堂，首先透過隊呼喊出活力，展現各站的精神。
 
@@ -514,7 +514,7 @@ G-EIGHT遊戲展共同創辦人 Tomas：「我們從五年前辦這個展，最�
 
 時間飛逝，很快又到一年的尾聲，歲末節慶活動頻繁，民眾熬夜、飲酒或用藥不規律，再加上冬季氣溫變化大，都可能增加腦中風風險。醫師提醒，尤其原鄉及偏遠地區民眾，受到交通距離及醫療資源限制，更要提高警覺，掌握中風徵兆，及早送醫，把握黃金治療時間。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/qYW_leP8vwA/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FqYW_leP8vwA%2Fhqdefault.jpg&q=75"></div>
 
 歲末將至，聖誕節、跨年等節慶活動接連登場，民眾作息也可能隨之改變。台灣腦中風學會舉辦歲末衛教記者會，提醒民眾，冬季氣溫變化大，若加上熬夜、飲酒及用藥不規律，都可能增加心血管負擔，提高腦中風風險。
 
@@ -536,7 +536,7 @@ G-EIGHT遊戲展共同創辦人 Tomas：「我們從五年前辦這個展，最�
 
 隨著高齡化社會來臨，越來越多中高齡勞工朋友持續在職場打拚。不過根據統計，從112年開始，「跌倒」已經躍升為職災傷病給付案件的第一名。為了守護東部勞工的職場安全，財團法人職業災害預防及重建中心，12/11特別在台東加開安全衛生宣導活動，不僅請來專科醫師傳授防跌祕訣，現場還提供心率變異分析檢測，保障勞工身心健康狀況。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/DK7fvLXADwo/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FDK7fvLXADwo%2Fhqdefault.jpg&q=75"></div>
 
 隨著台灣邁入高齡化，45歲以上中高齡工作者比例逐年提高，而為了宣導職場安全，財團法人職業災害預防及重建中心，特別跟原民會台東就業服務辦公室合作舉辦「安全衛生宣導活動」，吸引許多中高齡勞工參與。
 
@@ -560,7 +560,7 @@ G-EIGHT遊戲展共同創辦人 Tomas：「我們從五年前辦這個展，最�
 
 隨著時代變遷，民眾獲取資訊的方式逐漸從傳統紙本報紙轉向手機、電腦等3C產品，臺東縣大武鄉公所也調整過去提供鄰長訂閱報紙的補助方式，從今年起改為發放「鄰長為民服務作業費」，每位鄰長每月可領取300元，全年任職可領取3600元，希望讓經費運用更符合現今基層服務需求。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/B_-RUBNixsQ/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FB_-RUBNixsQ%2Fhqdefault.jpg&q=75"></div>
 
 協助政令宣導、傳遞村內各項訊息，以及反映居民需求，鄰長是地方基層行政重要的一環 。過去臺東縣大武鄉公所提供鄰長訂閱報紙的費用補助，不過隨著科技發展，民眾閱讀報紙的習慣逐漸改變，獲取資訊也多以手機、電腦等3C產品為主，因此公所從今年起將原有的報紙補助費用改為發放鄰長為民服務作業費 。
 
@@ -584,7 +584,7 @@ G-EIGHT遊戲展共同創辦人 Tomas：「我們從五年前辦這個展，最�
 
 台東太麻里地區農會近期傳出放貸與財務操作質疑，不少會員擔心存款受影響，12/11一早就趕到農會辦理解約；不僅如此，南迴線的達仁、金峰及太麻里鄉公所，明(116)年起也將把存放在農會的公庫資金轉存其他銀行，總金額超過4億元。對此，太麻里農會強調內部營運一切正常，公庫移轉是因為5年合約期滿，現階段不再代理相關公庫業務。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/s_ONHqU2kdk/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fs_ONHqU2kdk%2Fhqdefault.jpg&q=75"></div>
 
 一大早，就有存戶趕往台東太麻里地區農會信用部辦理解約，櫃臺前氣氛明顯緊繃，因為近期地方傳出，農會放貸流向不透明、財務操作爆出質疑聲浪，就怕畢生積蓄受到影響，部分農民會員，急著將存款轉出、提前解約，深怕風波擴大、血汗錢受到波及。
 
@@ -612,7 +612,7 @@ G-EIGHT遊戲展共同創辦人 Tomas：「我們從五年前辦這個展，最�
 
 12月正值臺東鬼頭刀漁期，但富岡漁市的拍賣臺上卻只見一尾，有魚販因為進不到貨，只能暫時停售。根據成功漁會統計，今年冬季漁獲截至目前約380公噸，低於前年的500多公噸。專家研判，海溫變化可能影響魚群洄游。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/3RhWs9lw26E/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F3RhWs9lw26E%2Fhqdefault.jpg&q=75"></div>
 
 拍賣還在進行，富岡漁市的臺面上，鬼頭刀卻只見到一尾 。12月正是臺東鬼頭刀的漁期，但劉姓船長說，早在今年清明前後，出海就已經捕不到多少鬼頭刀，而漁獲少，魚販進貨也跟著受影響 。
 
@@ -638,7 +638,7 @@ G-EIGHT遊戲展共同創辦人 Tomas：「我們從五年前辦這個展，最�
 
 烏尼囊關懷盃傳統射箭全國邀請賽12/12在桃園復興登場，今年首度增設幼幼組，一早與兒童組一起率先拉弓競技，讓幼兒園和國小低年級孩子從比賽中認識傳統文化。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/AFGdvIOoHoc/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FAFGdvIOoHoc%2Fhqdefault.jpg&q=75"></div>
 
 開心射中靶紙，家人給予滿滿的情緒價值 ！115年尼囊關懷盃傳統射箭賽，一早就由幼幼組與兒童組開賽，不少小選手是第一次上場，也有人只練了短短幾天就來挑戰 。
 
@@ -672,7 +672,7 @@ G-EIGHT遊戲展共同創辦人 Tomas：「我們從五年前辦這個展，最�
 
 烏尼囊關懷盃原住民族少年文化推廣傳統射箭全國邀請賽今（12）天在桃園復興登場，匯聚全台近37支隊伍同場競技，透過大型賽事串聯各部落與學校進行傳統弓箭技藝交流。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/kxY1zW1aLm4/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FkxY1zW1aLm4%2Fhqdefault.jpg&q=75"></div>
 
 115年烏尼囊關懷盃傳統射箭全國邀請賽12日在桃園市復興區三民里活動中心射箭場登場，吸引全台近37支隊伍齊聚，從幼兒園到國小高年級都有選手參與，展現各地推動傳統射箭的培訓成果 。
 
@@ -698,7 +698,7 @@ G-EIGHT遊戲展共同創辦人 Tomas：「我們從五年前辦這個展，最�
 
 離開部落到臺北求學，兩個泰雅年輕人相識相戀，二十多年後回到宜蘭南澳成家。新郎嵬浪・斗力和新娘倚惋・侯並12日在東岳籃球場舉辦婚宴，還安排族服走秀、文化見習和部落演出，邀請親友一起分享喜悅，也認識原住民族文化。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/iYekYJmn-TQ/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FiYekYJmn-TQ%2Fhqdefault.jpg&q=75"></div>
 
 穿上各族族服，親友們走上《原潮星光大道》，擺出Pose、秀出傳統舞蹈，臺下掌聲、歡呼聲不斷 。
 
@@ -732,7 +732,7 @@ G-EIGHT遊戲展共同創辦人 Tomas：「我們從五年前辦這個展，最�
 
 為了讓平埔原住民族群的需求獲得重視，臺南市政府12日辦理《臺南平埔族群聚落生活狀況及需求調查》說明座談會，公布問卷調查蒐集的族人意見，將作為政策規劃及資源投入參考。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/Us3jjmj4pWI/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FUs3jjmj4pWI%2Fhqdefault.jpg&q=75"></div>
 
 隨著平埔原住民族群身分法施行，臺南市府為了解族人生活、文化傳承及實際需求，12日在臺南新化教會辦理《臺南平埔族群聚落生活狀況及需求調查》說明座談會，透過問卷及意見交流，蒐集族人對生活環境、文化傳承及福利政策看法，作為後續政策規劃與資源配置的參考。
 
@@ -756,7 +756,7 @@ G-EIGHT遊戲展共同創辦人 Tomas：「我們從五年前辦這個展，最�
 
 花蓮縣長選舉重新計票程序在11日正式完成，包括全縣344個投開票所，近17萬多張選票展開檢驗。但是在驗票後發現雙方差距僅有2百多票，爭議選票超過2000票，嚴重影響選舉公平性，張峻團隊呼籲檢調機關積極介入偵辦所有涉嫌違法情事，同時預計在12/19前正式跟花蓮地方法院提起訴訟。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/ayLFEWnZBRg/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FayLFEWnZBRg%2Fhqdefault.jpg&q=75"></div>
 
 高舉手板，質疑選舉結果的訴求，花蓮縣長重新計票程序在11日正式結束，但是卻出現非常多令人質疑的重大瑕疵。包含選票封袋破損拆封、選舉人名冊塗改及簽章異常、指印領票未加蓋證明印章以及選務人員擅自更換且未配戴識別證等4項違法事證。此外在驗票過程中還出現空白選票遺落校園抽屜、有效票混入空白用餘票袋還有縣長票袋錯裝鄉長選票等，種種荒腔走板的現象，顯示花蓮選務工程出現嚴重問題。
 
@@ -780,7 +780,7 @@ G-EIGHT遊戲展共同創辦人 Tomas：「我們從五年前辦這個展，最�
 
 原鄉網路建設逐步普及，但族人的數位應用能力仍有落差。立委伍麗華指出，原鄉上網普及率已接近一般地區，但行動支付、網路銀行及數位創作的使用率仍偏低，要求教育部整合資源，強化部落數位教育，讓族人真正具備運用數位工具的能力。
 
-<div align="center"><img src="https://i3.wp.com/titv-images.tellustek.com/2026/12/%E5%8E%9F%E9%84%89%E7%B6%B2%E8%B7%AF%E6%99%AE%E5%8F%8A%E6%87%89%E7%94%A8%E4%BD%8E-%E4%BC%8D%E9%BA%97%E8%8F%AF%E4%BF%83%E5%BC%B7%E5%8C%96%E6%95%B8%E4%BD%8D%E6%95%99%E8%82%B2.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftitv-images.tellustek.com%2F2026%2F12%2F%E5%8E%9F%E9%84%89%E7%B6%B2%E8%B7%AF%E6%99%AE%E5%8F%8A%E6%87%89%E7%94%A8%E4%BD%8E-%E4%BC%8D%E9%BA%97%E8%8F%AF%E4%BF%83%E5%BC%B7%E5%8C%96%E6%95%B8%E4%BD%8D%E6%95%99%E8%82%B2.jpg&q=75"></div>
 
 原鄉網路建設逐步普及，但族人的數位使用能力仍存在落差。立法委員伍麗華10日在立法院教育及文化委員會審查預算時指出，原鄉上網普及率已接近一般地區，但在行動支付、網路銀行及數位創作等應用上，仍有明顯差距，顯示數位政策不能只著重網路建設，更應協助族人將網路資源落實在日常生活中。
 
@@ -802,7 +802,7 @@ G-EIGHT遊戲展共同創辦人 Tomas：「我們從五年前辦這個展，最�
 
 苗栗縣南庄鄉蓬萊國小12/11迎來創校105周年，校方舉辦村校聯合運動會，除了邀請同鄉的田美國小，今年更有遠從馬來西亞的師生一同參與。三校學生不僅透過競賽互動，也分享彼此的文化與校園生活。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/869oU5_zva8/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F869oU5_zva8%2Fhqdefault.jpg&q=75"></div>
 
 小選手一字排開，向在場的嘉賓舉手宣誓。這裡是苗栗南庄的蓬萊國小12/11舉辦的村校聯合運動會。除了有村里的鄉親參加外，還有來自田美國小和馬來西亞新華小學的師生，三校齊聚一堂，慶祝蓬萊國小創校105周年。
 
@@ -832,7 +832,7 @@ G-EIGHT遊戲展共同創辦人 Tomas：「我們從五年前辦這個展，最�
 
 台中首度舉辦國際U18排球邀請賽，集結台灣、日本及韓國共8支高中男女排球隊伍，展開為期三天的競技交流。台中在地的豐原高商及龍津高中也參與男子組賽事，選手把握機會跟國際隊伍切磋球技，累積實戰經驗。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/LvfmV71snJI/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FLvfmV71snJI%2Fhqdefault.jpg&q=75"></div>
 
 賽前積極暖身、反覆練習，選手為即將到來的賽事做好準備。首屆2026台中國際U18排球邀請賽，10日在台中東山高中登場，集結台灣、日本及韓國共8支高中男女排球隊伍，透過國際賽事交流，提供青年選手國際交流、切磋球技的機會。
 
@@ -864,7 +864,7 @@ G-EIGHT遊戲展共同創辦人 Tomas：「我們從五年前辦這個展，最�
 
 臺灣文化在法國巴黎發光發熱！在教育部青年百億海外圓夢基金計畫的支持下，這群來自臺灣的14位青年，將巴黎三個月的學習與見聞，轉化為一系列文化展演。透過母語、歌謠、影像、戲劇與手作，讓法國民眾遇見臺灣多元面貌。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/rvGciYq4-TU/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FrvGciYq4-TU%2Fhqdefault.jpg&q=75"></div>
 
 位在巴黎的臺灣餐廳 Ameia（阿妹仔），這兩天12/4、5日，成為臺灣文化交流的現場。14位青年將三個月來在巴黎的學習與見聞，轉化為一系列文化活動，從文學、影像到不同族群的語言與手作體驗，讓法國在地民眾走進台灣、遇見台灣。
 
@@ -896,7 +896,7 @@ Inalco法語教師 Laura Kana：「他們在法國經歷這段困難的時刻，
 
 原民會12/11舉行「原住民族語言推廣人員專案培訓」結業及分發典禮，24名學員歷經近8個月訓練後正式結業，即將投入第一線族語推廣行列。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/ebaEi4rewAQ/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FebaEi4rewAQ%2Fhqdefault.jpg&q=75"></div>
 
 原民會12/11在臺灣師範大學舉辦首期「115年度原住民族語言推廣人員專案培訓」結業及分發典禮，歷經近8個月的密集培訓，隨著課程結束，24名學員也做好準備返鄉投入第一線語推工作。
 
@@ -924,7 +924,7 @@ Inalco法語教師 Laura Kana：「他們在法國經歷這段困難的時刻，
 
 集結55位作者，書寫與太魯閣交織的生命故事。《我們的太魯閣》正式出版，太魯閣國家公園管理處舉辦新書發表會，邀請作者分享與山林、土地的生命連結，同時揭幕太魯閣40周年特展，透過文字、影像及歷史紀錄，回顧國家公園40年來的發展歷程。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/oUHsoLWZpTc/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FoUHsoLWZpTc%2Fhqdefault.jpg&q=75"></div>
 
 太管處今年適逢成立40周年，4月發起徵稿及邀稿活動，以第一人稱邀請各界寫下與太魯閣的故事，總計收到150多件投稿，最後選出並集結55位作者的作品出版成書。
 
@@ -948,7 +948,7 @@ Inalco法語教師 Laura Kana：「他們在法國經歷這段困難的時刻，
 
 *2026-12-11 11:24｜更新：2026-12-11 11:46｜Nxy/數位編輯*
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/Z_F6D10D8XI/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FZ_F6D10D8XI%2Fhqdefault.jpg&q=75"></div>
 
 pulingaw以傳統儀式為成果發表會祈福 。排灣族的pulingaw（靈媒），是連接族人、祖靈與神明的重要橋樑，更被視為「部落行動圖書館」 。
 
@@ -978,7 +978,7 @@ pulingaw以傳統儀式為成果發表會祈福 。排灣族的pulingaw（靈媒
 
 原民會重新開放原住民自製獵槍安全使用訓練報名，除了課程安全及槍彈準備，報名流程也將進一步檢討優化。原民會表示，訓練將常態性辦理，明年上半年前預計完成40場次，並持續依照族人需求調整後續課程安排。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/Wowx2ufQ_Ic/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FWowx2ufQ_Ic%2Fhqdefault.jpg&q=75"></div>
 
 中華民國射擊活動暨射擊器材權益促進會理事長 陳同心：「（壓下去、折，子彈就會跳出來，對、放上去，完了以後，瞄準目標，教官說射擊的時候，開始射擊，考試再把手（指伸進去），這個很重要。」
 
@@ -1008,7 +1008,7 @@ pulingaw以傳統儀式為成果發表會祈福 。排灣族的pulingaw（靈媒
 
 台東縣金峰鄉第23屆鄉民代表第二選區，因現任代表許政輝在11月14日因病離世，依法停止選舉。隨著12月10日重行選舉登記截止，共有6人完成登記，讓原本同額競選的局面，轉為6人角逐2席代表席次，而重行選舉將於明年1月9日舉行投開票。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/6AwMSB89B9Y/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F6AwMSB89B9Y%2Fhqdefault.jpg&q=75"></div>
 
 台東縣金峰鄉民代表許政輝，11月14日因病離世，而他所參選的第二選區，涵蓋新興及正興兩村，原本2人參選、應選2席，屬於同額競選，卻因許政輝離世，導致候選人數不足，台東縣選委會依法公告停止選舉，並辦理重行選舉。
 
@@ -1030,7 +1030,7 @@ pulingaw以傳統儀式為成果發表會祈福 。排灣族的pulingaw（靈媒
 
 今年12月10日，是原住民族委員會成立滿30周年的日子。細數過去30年，原民會從身分、土地權利再到文化保存陸續制定多項保障族人權益的法案。不過，至今仍有部分尚未落實。加上，隨著族人生活型態不斷改變，現有的原民政策也面臨新的挑戰。今天就讓Fuyan帶大家一起回顧原民會這30年的發展，以及未來可能面對的課。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/rFc1IuaeZ4E/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FrFc1IuaeZ4E%2Fhqdefault.jpg&q=75"></div>
 
 馬上帶您來關心原民會成立30周年。今年12月10日除了是國際人權日，同時也是原住民族委員會成立滿30周年的日子。不過，大家知不知道當初為什麼要成立原民會？而原民會成立後這30年來，又為台灣原住民族帶來哪些改變？
 
@@ -1066,7 +1066,7 @@ pulingaw以傳統儀式為成果發表會祈福 。排灣族的pulingaw（靈媒
 
 平埔原住民族群身分認定持續推進，台中市的巴布拉族人也積極整理族群歷史、凝聚認同，從族名統整到族人身分認定，都希望建立符合自身歷史與文化脈絡的認定基準。近日也召開討論身分認定基準草案會議，邀集族人及相關單位交換意見，針對認定要件、歷史資料查證及後續申請程序進行討論，為推動正名做好準備。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/jbdhXHx12QU/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FjbdhXHx12QU%2Fhqdefault.jpg&q=75"></div>
 
 台中市沙鹿區的巴布拉族人，長期推動族群身分認定，過去在歷史文獻中，族名曾出現多種不同的譯寫方式。這次身分認定基準草案會議，會也從族名使用出發，討論如何統整族群名稱，讓原有發音與文化記憶能夠延續。
 
@@ -1102,7 +1102,7 @@ pulingaw以傳統儀式為成果發表會祈福 。排灣族的pulingaw（靈媒
 
 原住民自製獵槍安全使用訓練，歷經課程調整跟槍彈採購，終於重新開放報名。不過，原住民自製獵槍安全使用訓練，其實早在去年就有開辦過，究竟是遇到什麼問題，中間暫緩，今年底才又再度開放報名呢？
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/KihM1lsVE7o/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FKihM1lsVE7o%2Fhqdefault.jpg&q=75"></div>
 
 這禮拜族人最關心的，莫過於12月9日，也就是這個禮拜三中午12點，開放報名的「原住民自製獵槍安全使用訓練課程」。不過，這項訓練其實已經推動一段時間，原民會早在去年就陸續辦理過第一、第二梯次訓練，為什麼中間經過一段時間，直到今年底才再度開放報名？這就要從獵槍管理制度的調整，以及實彈訓練的推動進度說起。
 
@@ -1124,7 +1124,7 @@ pulingaw以傳統儀式為成果發表會祈福 。排灣族的pulingaw（靈媒
 
 隨著聖誕腳步接近，臺東市街頭充滿濃濃節慶氛圍，包括縣議會舉辦的《星願飛羊》點燈活動，巨型白羊燈飾和繽紛聖誕樹，吸引大批親子拍照；另外由宜蘭全福會主辦的聖誕燈車環島活動，第一站也從臺東出發，車隊載著宜蘭監獄學員親手打造的聖經主題花燈遊行，提前把聖誕祝福送到臺東。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/fma8Um7fsFY/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ffma8Um7fsFY%2Fhqdefault.jpg&q=75"></div>
 
 倒數聲中，五彩燈光瞬間點亮臺東縣議會廣場，現場還飄起浪漫的泡泡雪花，大小朋友紛紛拿起手機搶拍 。聖誕節就快到了，臺東縣議會特別舉辦2026聖誕點燈活動，今年以《星願飛羊》為主題，打造大型白羊燈飾與高達10公尺的繽紛聖誕樹，成為夜裡最吸睛的打卡焦點 。
 
@@ -1152,7 +1152,7 @@ pulingaw以傳統儀式為成果發表會祈福 。排灣族的pulingaw（靈媒
 
 為了促進原住民族長者健康老化，花蓮縣59個文化健康站12/10齊聚一堂，舉辦活力健康操競賽，集結11個鄉鎮、超過1500名長者及照顧服務人員，透過音樂律動與團隊合作，展現長者健康活力，也融入原住民族文化特色，讓大家看見部落長者樂活老化的生命力。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/fUV5oUvpTEw/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FfUV5oUvpTEw%2Fhqdefault.jpg&q=75"></div>
 
 隨著音樂節奏，長者們整齊劃一地舞動身體，搭配活潑的肢體動作，展現平時練習的成果。花蓮縣政府舉辦115年度原住民族長期照顧文化健康站活力健康操活動，邀集全縣11個鄉鎮、59個文化健康站共同參與這場年度健康盛會，超過1500名長者及照顧服務人員熱情投入，現場氣氛相當熱鬧 。
 
@@ -1180,7 +1180,7 @@ pulingaw以傳統儀式為成果發表會祈福 。排灣族的pulingaw（靈媒
 
 12月10日是世界人權日，行政院也在這天公布新版「國家人權行動計畫」，除了持續保障原住民族、兒少及身心障礙者等群體的權益，也將AI數位監控、氣候變遷等新興人權議題納入。不過，早在2024年就已經預告草案的「反歧視法」，至今仍未完成立法，行政院也將這項工作列入新版計畫當中，希望加速法案的推動。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/taFs4qwtTFQ/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FtaFs4qwtTFQ%2Fhqdefault.jpg&q=75"></div>
 
 行政院12/10公布新版「國家人權行動計畫」，從2026到2029，未來4年政府將針對人權教育、平等與不歧視以及數位人權等7大議題，提出132項行動方案，其中也包括原住民族等特定群體的權利保障。
 
@@ -1202,7 +1202,7 @@ pulingaw以傳統儀式為成果發表會祈福 。排灣族的pulingaw（靈媒
 
 睽違8年，臺中市將再次承辦全國原住民族運動會，116年全原運將在3月26日至29日登場。臺中市政府公布賽會主視覺，並邀請旅日職棒投手古林睿煬及奧運拳擊國手陳念琴擔任首波代言人，透過運動競技結合原住民族文化，邀請全國民眾一起感受原力與活力。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/ecWlFXmR2bA/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FecWlFXmR2bA%2Fhqdefault.jpg&q=75"></div>
 
 116年全國原住民族運動會正式揭曉賽會標誌，由「臺灣金孫」之稱的古林睿煬，以及「拳擊女王」陳念琴共同揭曉主視覺，兩人也受邀擔任首波代言人。臺中市睽違8年再次舉辦全原運，期盼透過多元競技項目，展現原住民族體育實力。
 
@@ -1228,7 +1228,7 @@ pulingaw以傳統儀式為成果發表會祈福 。排灣族的pulingaw（靈媒
 
 為了讓排灣族傳統飲食文化與現代餐飲市場接軌，台東大武鄉公所透過原民會公益彩券回饋金補助，推動三年期原住民族特色飲食產業發展計畫，首年度與台東專科學校餐旅管理科合作，以小米為核心食材，結合樹豆、芋頭及南瓜等在地食材，研發出7道特色料理，希望透過傳統飲食創新，帶動地方餐飲產業及經濟發展。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/GN1sNDiy1jA/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FGN1sNDiy1jA%2Fhqdefault.jpg&q=75"></div>
 
 將小米融入雞肉捲、奶皇包，甚至製作成南瓜小米奶酪，一道道精緻的特色料理，打破過去民眾對小米料理的既有印象，而排灣族傳統美食吉拿夫，也透過食材搭配及配方調整，推出不同風味的葷、素版本，讓傳統飲食有了更多元的呈現方式。
 
@@ -1254,7 +1254,7 @@ pulingaw以傳統儀式為成果發表會祈福 。排灣族的pulingaw（靈媒
 
 農業部12/09舉行「科技農企業菁創獎」頒獎，肯定投入科技創新的農企業，其中獲獎的台一種苗場，長期與原鄉農民合作，透過健康種苗與栽培技術輔導，協助部落農業邁向永續發展。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/BfV-_x2ozko/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FBfV-_x2ozko%2Fhqdefault.jpg&q=75"></div>
 
 「科技農企業菁創獎」今年邁入第十屆，農業部定期舉辦頒獎典禮，表揚投入農業創新及科技應用的企業，肯定業者提升農業產值，帶動產業轉型與發展。
 
@@ -1276,7 +1276,7 @@ pulingaw以傳統儀式為成果發表會祈福 。排灣族的pulingaw（靈媒
 
 行政院國家永續發展委員會12/09舉行「115年國家永續發展獎」頒獎典禮，表揚在教育、企業與民間團體等領域推動永續發展的績優單位，肯定各界將永續理念落實到台灣各地。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/qRSKCAmzzJs/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FqRSKCAmzzJs%2Fhqdefault.jpg&q=75"></div>
 
 「115年國家永續發展獎」頒獎典禮12/09登場，行政院長卓榮泰親自出席頒獎，感謝得獎團隊長期在第一線耕耘，為環境保護與社會發展帶來具體改變。
 
@@ -1302,7 +1302,7 @@ pulingaw以傳統儀式為成果發表會祈福 。排灣族的pulingaw（靈媒
 
 原住民族的生活智慧，也能成為現代科技研發的基礎。清大原住民族科學發展中心12/9舉辦竹屋感恩季，除了透過小米粽分享原住民族飲食文化，也邀請紐西蘭學者來臺，分享如何將毛利族的傳統植物知識與現代科學結合，開發兼顧環境永續的水資源過濾技術。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/1aOH0MdiG2k/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F1aOH0MdiG2k%2Fhqdefault.jpg&q=75"></div>
 
 一顆顆小米粽擺上桌，準備要和大家分享 。這是清大原住民族科學發展中心舉辦的竹屋感恩季，今年（115）除了以小米粽介紹原住民的飲食文化，也特別邀請紐西蘭學者來臺，分享原住民族傳統知識在科學研究上的應用成果 。
 

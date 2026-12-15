@@ -1,3 +1,141 @@
+### https://youtu.be/fVAmJZJnhi8?si=RHnEZ4K_fW93UiPC
+
+*2026-12-15 03:04｜Cofacts 真的假的（社群查核資料）*
+
+https://youtu.be/fVAmJZJnhi8?si=RHnEZ4K_fW93UiPC
+
+
+---
+### https://www.threads.com/share/BAY-pZz7tn
+
+*2026-12-15 02:36｜Cofacts 真的假的（社群查核資料）*
+
+https://www.threads.com/share/BAY-pZz7tn
+
+
+---
+### https://youtube.com/shorts/YTS8uLqShH8?si=m3uzVua5LMgpcq4O
+
+*2026-12-15 02:24｜Cofacts 真的假的（社群查核資料）*
+
+https://youtube.com/shorts/YTS8uLqShH8?si=m3uzVua5LMgpcq4O
+
+
+---
+### https://www.threads.com/share/BAeSbetRiG
+
+*2026-12-15 02:20｜Cofacts 真的假的（社群查核資料）*
+
+https://www.threads.com/share/BAeSbetRiG
+
+
+---
+### https://naturalhealth.jakeomusic.com/3-65/?fbclid=IwZnRzaAWNgRFleHRuA2FlbQIxMQBw…
+
+*2026-12-15 02:13｜Cofacts 真的假的（社群查核資料）*
+
+https://naturalhealth.jakeomusic.com/3-65/?fbclid=IwZnRzaAWNgRFleHRuA2FlbQIxMQBwZG9mBWZkaWQWUUKzMiwp44r8laNIGO8SXS1_Unjec3NydGMGYXBwX2lkCjY2Mjg1NjgzNzkAAR9CrCcYYuThKmlmeLUEfv47SHMB-bs2vV_A6RH04kviBhGfQllVI9LsYZ0veA_aem_UX5DXwqXVbyX6b_6I90tWA
+
+
+---
+### 别擦。
+
+*2026-12-15 02:06｜Cofacts 真的假的（社群查核資料）*
+
+别擦。
+
+为什么？
+
+你这样直接擦，轻则烫伤皮肤，重则触电身亡。
+
+插头都拔了，哪里还有电？
+
+这件。
+
+这是什么？
+
+你进来看看就知道了。
+
+这有啥东西？
+
+高压电容。它的唯一工作就是存储电能。就算你把插头拔掉，它仍然死死握着2000伏的电流，这一爆能持续48小时。
+
+不小心碰到会怎么样？
+
+如果是手指不小心碰到内壁的某个金属触点，电瞬间就穿透身体，速度快到1‰秒都用不上，那一下的能量，足以让心脏在你的胸腔里停止跳动。
+
+这么吓人？我从来都不知道！
+
+很多家庭都栽在这个盲区里。之前有人擦微波炉，明明拔了插头，指尖误触金属触点，当场触电倒地。妻子发现时，人已经没有脉搏，直接错失抢救机会。还有人侥幸活下来，却被电流烧坏手部神经，一辈子手指无法正常抓握，留下永久后遗症。
+
+没想到拔了插头还藏着这么致命的隐患！
+
+这还只是第一个危险！是不是用了好几年，甚至八九年，十年？
+
+对啊，电器又没坏，难道不能用吗？而且看着干干净净的！
+
+外表干净不代表安全！超期服役的老微波炉，门体胶条老化，门框轻微变形，内壁涂层磨损脱落，密封层直接破损。工作时的微波辐射，会顺着缝隙源源不断往外漏。
+
+辐射？我天天站在旁边等热饭，岂不是一直被辐射照？
+
+没错！新机器辐射完全锁在炉内，老化机器正面30厘米处，辐射强度直接超标数倍。很多人微波炉摆放高度，刚好对齐人眼，每天反复站立等候加热，日积月累，伤害根本看不见摸不着。
+
+我的天，那我以后再也不敢站旁边等了！
+
+别急，还有更常见，更凶险的操作！你是不是经常用微波炉烧水，热牛奶？
+
+对啊，方便又快捷，这也有问题？
+
+这是隐形沸水炸弹！微波炉加热原理是全方位穿透水分子，内部温度突破100度，表面却平静无气泡。这就是过度加热现象！
+
+看着没烧开，不能碰吗？
+
+对，只要你拿出来轻轻一晃，放勺子，加咖啡粉，瞬间就会剧烈爆沸！
+
+之前有人热完水冲咖啡，整杯水瞬间喷发，脸部二度烫伤，直接进急诊！还有人热牛奶随手一晃，满身烫出水泡。这类事故每天都在发生！原来平静的水面全是暗藏的危险！不止液体，很多人加热食物的习惯，直接会点燃厨房！保鲜膜封盘加热，外卖塑料盒直接进炉，带金属边框餐具，铝箔纸包裹食物，全是致命错误！
+
+错在哪？
+
+高温会融化保鲜膜，释放有毒有害物质，直接渗入食物。金属放进微波炉，5秒就会产生蓝白色电弧火花，灼烧炉腔，引燃明火！
+
+消防数据显示，厨房家电火灾，微波炉起火稳居前三，近一半都是放错东西导致的！
+
+我一直以为它只是个热饭的普通电器，没想到这么凶险。那怎么能知道我家微波炉安不安？
+
+其实三分钟就能自测你家微波炉安不安！第一，开灯看炉内，检查内壁有没有焦黑，涂层起皮脱落。第二，关门摸边框，查看门框是否变形，胶条是否开裂漏缝。第三，清水加热30秒，感受门缝有没有热气泄漏、辐射外泄。
+
+就这么简单三步？
+
+对！但绝大多数人从来没检查过。记住，拔插头后，静置48小时再清洁炉内。热完液体严禁晃动。塑料盒、保鲜膜、金属制品严禁入炉。胶条老化、门框变形立刻停用。使用超十年直接更换。每一条规则，都是别人用血泪换来的教训。
+
+
+---
+### https://youtu.be/queHWvy9GBg?si=-PUaEnExbjGopo-1
+
+*2026-12-15 01:56｜Cofacts 真的假的（社群查核資料）*
+
+https://youtu.be/queHWvy9GBg?si=-PUaEnExbjGopo-1
+
+
+---
+### 在台灣公司上班的外勞移工員工是否有產假十薪資？
+
+*2026-12-15 01:40｜Cofacts 真的假的（社群查核資料）*
+
+在台灣公司上班的外勞移工員工是否有產假十薪資？
+
+
+---
+### 產假薪資有不一樣的規定，來工廠上班的有產假+薪資
+
+*2026-12-15 01:36｜Cofacts 真的假的（社群查核資料）*
+
+產假薪資有不一樣的規定，來工廠上班的有產假+薪資
+
+家庭幫傭那種才沒有
+
+
+---
 ### https://www.facebook.com/share/v/16aq31qKqZT/?mibextid=wwXIfr
 
 *2026-12-15 00:44｜Cofacts 真的假的（社群查核資料）*
@@ -1885,165 +2023,3 @@ https://liff.line.me/1454987169-1WAXAP3K/v3/article/aG7EzqO?utm_source=lineshare
 https://line.me/ti/p/~@973nvncf
 
 支援中心Line ID：@973nvncf
-
-
----
-### https://youtube.com/shorts/0eF_zXYj8y8?si=xCo5cu2nViRRKahj
-
-*2026-12-13 13:54｜Cofacts 真的假的（社群查核資料）*
-
-https://youtube.com/shorts/0eF_zXYj8y8?si=xCo5cu2nViRRKahj
-
-真? 假?
-
-
----
-### https://youtube.com/shorts/BoEUttjWyug?si=JEUmTaIXiT4eknht
-
-*2026-12-13 13:32｜Cofacts 真的假的（社群查核資料）*
-
-https://youtube.com/shorts/BoEUttjWyug?si=JEUmTaIXiT4eknht
-
-
----
-### 21:25
-
-*2026-12-13 13:26｜Cofacts 真的假的（社群查核資料）*
-
-21:25
-
-6
-
-⑤ vincent_garcia11@icloud...》
-
-您的 Apple ID 帳戶有一筆沒
-
-有完成的購買嘗試。
-
-我們系統偵測到您的 Apple
-
-ID 賬號出現異常的購買行
-
-為。一筆於2026/12/13提
-
-交的 Apple 禮品卡的訂單*
-
-數量:30張,金額:NT$
-
-90,000*由於付款失敗而未
-
-能成功完成交易。
-
-因這筆交易與您過往的消費
-
-習慣不符,且登入裝置存在
-
-異常,為了保護您的帳號ID
-
-安全,以防鎖定ID。
-
-請您於 2026/12/13 23:59 前
-
-聯絡 Apple 支援中心客服
-
-項目:Apple Store 禮品卡
-
-3000元 (30張)
-
-總計金額:NT$90,000
-
-狀態:等待付款
-
-如果是您本人正常購買,請
-
-勿繼續手動嘗試付款,系統
-
-將依綁定「信用卡/簽帳金融
-
-卡」自動扣款並寄出
-
-若您本人並未授權此筆交易,
-
-你的ID帳號密碼可能已經外
-
-46
-
-
----
-### https://www.ettoday.net/news/20261213/3288129.htm?from=ettoday_app
-
-*2026-12-13 13:19｜Cofacts 真的假的（社群查核資料）*
-
-https://www.ettoday.net/news/20261213/3288129.htm?from=ettoday_app
-
-
----
-### 故事-let it be
-
-*2026-12-13 13:04｜Cofacts 真的假的（社群查核資料）*
-
-故事-let it be
-
-有一首歌，幾十年來安慰了無數人，就是披頭四（The Beatles）的《Let It Be》。
-
-很多人以為歌中的 Mother Mary 是聖母馬利亞，其實不是。
-
-創作這首歌的保羅．麥卡尼（Paul McCartney），十四歲時失去了母親 Mary。多年後，當披頭四正面臨解散邊緣，團員彼此衝突，他自己也承受著巨大的壓力，常常不知道該怎麼辦。
-
-有一天晚上，他做了一個夢。
-
-夢裡，已經離世多年的母親，神情平靜地來到他身邊。沒有責備，沒有長篇大道理，只是溫柔地對他說了一句話：
-
-「Let it be。」
-
-意思不是「放棄吧」，也不是「什麼都不要做」，而是：「有些事不是你能控制的，就讓它照著它該有的樣子吧。」
-
-保羅醒來後，心裡充滿從未有過的平安。他坐到鋼琴前，很快就寫下了這首歌。
-
-幾十年過去了，這首歌依然感動著世界各地的人。每個人都會遇到無法改變的事情：失去、疾病、誤解、離別……我們總想找到一個答案，找到一個方法把一切修好。 然而，有時候，真正帶來平安的，不是找到答案，而是學會接受那些自己不能掌控的事。
-
-一句簡單的「Let it be」，不是消極，而是一種成熟；不是認輸，而是放下焦慮，繼續向前。 也許，這正是這首歌五十多年來始終打動人心的原因。
-
-Let it be 順其自然吧！
-
-https://youtu.be/T_9xGAhfRjc?si=luL1MIVeBmmZAulq
-
-
----
-### https://youtube.com/shorts/hw7tCuFfRm8?si=d1VFHZUG9S9k8t4J
-
-*2026-12-13 12:49｜Cofacts 真的假的（社群查核資料）*
-
-https://youtube.com/shorts/hw7tCuFfRm8?si=d1VFHZUG9S9k8t4J
-
-
----
-### https://www.facebook.com/share/r/1XTmBPALFS/
-
-*2026-12-13 12:44｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/r/1XTmBPALFS/
-
-
----
-### https://www.threads.com/share/BAP1877kil
-
-*2026-12-13 12:39｜Cofacts 真的假的（社群查核資料）*
-
-https://www.threads.com/share/BAP1877kil
-
-
----
-### https://youtube.com/shorts/r5WU6q1qyAE?si=hSC9_-nm0vuMn7KQ
-
-*2026-12-13 12:31｜Cofacts 真的假的（社群查核資料）*
-
-https://youtube.com/shorts/r5WU6q1qyAE?si=hSC9_-nm0vuMn7KQ
-
-
----
-### https://vt.tiktok.com/ZSGkxwgq7/
-
-*2026-12-13 12:16｜Cofacts 真的假的（社群查核資料）*
-
-https://vt.tiktok.com/ZSGkxwgq7/

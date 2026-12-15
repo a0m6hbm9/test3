@@ -2,7 +2,7 @@
 
 *2026-12-14 10:51｜Jeeridyne*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-14-at-4.18.35-PM.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-14-at-4.18.35-PM.jpeg&q=75"></div>
 
 （古晋14日讯）古晋德教会济兴善社配合药圣李时珍仙师神诞，举办中医义诊及施医赠药活动，秉持济世为怀的精神，不分种族为有需要民众提供医疗服务，将关爱传递至社区。
 
@@ -24,7 +24,7 @@
 
 *2026-12-14 10:37｜Dawson*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/%E5%9C%A3%E8%AF%9E%E8%81%9A%E9%A4%90.jpg?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2F%25E5%259C%25A3%25E8%25AF%259E%25E8%2581%259A%25E9%25A4%2590.jpg&q=75"></div>
 
 （古晋14日讯）配合圣诞佳节，砂其他宗教事务单位与砂联合教会昨日联办2026年圣诞节下午茶会，由砂元首敦旺朱乃迪主持，两位砂副总理拿督阿玛道格拉斯及拿督阿玛沈桂贤也出席活动。
 
@@ -48,7 +48,7 @@
 
 *2026-12-14 10:28｜Jeeridyne*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/Screenshot-2026-12-14-182547.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-14-182547.png&q=75"></div>
 
 （古晋14日讯）砂新一届内阁有望迎来领导层更新，吸纳更多年轻及女性领袖，以应对未来5年发展挑战。
 
@@ -80,7 +80,7 @@
 
 *2026-12-14 09:45｜Siaw Yan*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2025/01/Web-thumbnail-800-x-450-2025-01-17T170658.801.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2025%2F01%2FWeb-thumbnail-800-x-450-2025-01-17T170658.801.jpg&q=75"></div>
 
 （布城14日讯）大马皇家关税局今年1月至11月共侦破6505宗走私及关税与税务违规案件，充公物品连同涉及的关税及税款，总值达27亿3000万令吉。
 
@@ -106,7 +106,7 @@
 
 *2026-12-14 09:27｜Dawson*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-13T074739.479.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-13T074739.479.png&q=75"></div>
 
 （古晋14日讯）随着砂盟在刚落幕的第13届砂选举中取得压倒性胜利，新一届砂内阁阵容成为各界关注焦点。对此，砂总理拿督巴丁宜丹斯里阿邦佐哈里呼吁各界耐心等候，并透露新内阁阵容尚未敲定。
 
@@ -126,59 +126,35 @@
 
 
 ---
-### 76 petugas BSM IPD Padawan terima penghargaan
+### Dua individu ditahan disyaki curi buah sawit
 
-*2026-12-14 02:39｜TVS*
+*2026-12-14 14:09｜TVS*
 
-KUCHING, 14 Dis: Seramai 76 pegawai dan anggota Bantuan Sumber Manusia (BSM) menerima penghargaan atas sumbangan dan khidmat bakti sepanjang pelaksanaan penugasan Pilihan Raya Umum (PRU) Dewan Undangan Negeri (DUN) Sarawak ke-13 di bawah pentadbiran Ibu Pejabat Polis Daerah (IPD) Padawan. Penghargaan itu disampaikan menerusi Majlis Apresiasi Petugas BSM Peringkat IPD Padawan yang berlangsung di Dewan SLAK, IPD Padawan, semalam.
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-30.png&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-14T102513.018.png?w=800&ssl=1&quality=75"></div>
+SARATOK, 14 Dis: Polis menahan dua individu, masing-masing lelaki dan wanita bagi membantu siasatan kes kecurian buah kelapa sawit di sebuah kebun hari ini.
 
-Penghargaan itu disampaikan menerusi Majlis Apresiasi Petugas BSM Peringkat IPD Padawan yang berlangsung di Dewan SLAK, IPD Padawan, semalam.
+Kedua-dua suspek tempatan berusia 50 dan 35 tahun itu ditahan sepasukan pegawai dan anggota Bahagian Siasatan Jenayah Daerah (BSJD) Saratok di Kampung Nyabor, Kabong, kira-kira jam 12.30 tengah hari.
 
-Majlis berkenaan dihadiri Ketua Polis Daerah Padawan, Supt Barry William.
+Ketua Polis Daerah Saratok, DSP Mathew Manggie berkata, tangkapan dilakukan hasil maklumat dan siasatan berhubung laporan kecurian buah sawit di kebun berkenaan.
 
-Daripada jumlah itu, enam merupakan pegawai kanan polis manakala 70 lagi anggota polis terdiri daripada petugas Ibu Pejabat Polis Kontinjen (IPK) Sarawak, Pancaragam PDRM Kontinjen Sarawak dan Pusat Latihan Polis (PULAPOL) Kuching.
+Menurutnya, pengadu yang merupakan pesara polis berusia 70 tahun menyedari kira-kira 20 tandan buah sawit di kebunnya dipercayai dicuri oleh individu tidak dikenali pada 12 Disember lalu.
 
-Majoriti anggota BSM dari PULAPOL Kuching merupakan pelatih konstabel yang telah menamatkan latihan asas kepolisan dan sedang menunggu penempatan ke formasi baharu.
+“Pengadu mendapati tandan buah sawit pada kira-kira 40 pokok telah dipotong sebelum mengumpulkan 20 tandan yang masih terdapat di pokok untuk dijual kepada sebuah syarikat pemprosesan buah sawit di Kabong.
 
-Pada majlis itu, Barry bersama Timbalan Ketua Polis Daerah Padawan, DSP Dr Daram Ruer menyempurnakan penyampaian sijil penghargaan kepada wakil setiap pasukan BSM.
+“Bagaimanapun, pengadu mengesyaki kira-kira 20 tandan lagi telah diambil selepas dimaklumkan anak saudaranya mengenai sebuah kereta Perodua Viva berwarna hitam yang membawa buah sawit di dalam kenderaan itu pada awal pagi kejadian,” katanya dalam kenyataan hari ini.
 
-Barry berkata, pengiktirafan itu merupakan tanda penghargaan pihak pengurusan IPD Padawan terhadap komitmen, kerjasama, disiplin serta pengorbanan masa dan tenaga yang dicurahkan petugas sepanjang membantu pelaksanaan penugasan PRU DUN Sarawak Ke-13.
+Beliau berkata, anak saudara pengadu yang melakukan rondaan turut menyoal pemandu lelaki kenderaan berkenaan sebelum kereta itu memecut meninggalkan lokasi.
 
-“Sumbangan mereka turut memainkan peranan penting dalam memastikan kelancaran pelaksanaan tugas kepolisan sepanjang tempoh pilihan raya.
+“Hasil siasatan mendapati kedua-dua suspek dipercayai mengambil 10 tandan buah sawit yang ditinggalkan seorang lelaki di tepi jalan selepas individu berkenaan melarikan diri menggunakan motosikal.
 
-“Majlis ini diharap dapat menjadi kenangan bermakna kepada semua petugas, selain mengeratkan hubungan silaturahim dan menyemai semangat kerja berpasukan dalam kalangan warga PDRM,” katanya.-TVS
+“Suspek kemudian menyimpan buah sawit itu di dalam bonet kereta sebelum kenderaan mereka ditahan oleh anak saudara pengadu ketika dalam perjalanan keluar dari kawasan kebun,” ujarnya.
 
+Polis turut merampas sebuah kereta Perodua Viva yang dipercayai digunakan dalam kejadian itu.
 
----
-### PYFCL bantu lahir bakat baharu bola sepak Sarawak
+Mathew berkata, kedua-dua suspek didapati negatif dalam ujian saringan air kencing, manakala suspek lelaki mempunyai dua rekod lampau, masing-masing berkaitan Seksyen 324 Kanun Keseksaan dan Seksyen 15(1)(a) Akta Dadah Berbahaya 1952.
 
-*2026-12-14 02:17｜更新：2026-12-15 00:04｜TVS*
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/FSUqUaW3PdU/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
-
-KUCHING, 13 Dis: Penganjuran PETRONAS Youth Football Champions League (PYFCL) edisi ketiga terus membuka peluang kepada pemain muda tempatan mengembangkan potensi dan meningkatkan kemahiran, sekali gus memperkukuh pembangunan bola sepak di Sarawak.
-
-Jurulatih Kuching City FC Academy Bawah 16, Sufian Ibrahim berkata, kejohanan itu bukan sahaja menyediakan pendedahan menerusi persaingan kompetitif, malah membantu membentuk disiplin, komitmen dan keyakinan pemain ketika beraksi di atas padang.
-
-Menurutnya, penyertaan akademi bola sepak yang dibahagikan kepada tiga zon iaitu Kuching, Mukah dan Bintulu diyakini mampu menggilap bakat baharu, selain memberi peluang kepada pemain menimba pengalaman menentang pasukan berbeza.
-
-“Berdasarkan perkembangan pemain sebelum ini, saya melihat ini merupakan kali ketiga PETRONAS menganjurkan PYFCL. Pada edisi kali ini, saya dapati pemain menunjukkan banyak peningkatan dari segi teknik dan turut muncul bakat-bakat baharu,” katanya.
-
-Sementara itu, Jurulatih Sarikei FA Bawah 14, Michael Jackson berkata, penyertaan dalam kejohanan berkenaan memberikan pengalaman berharga kepada pemain, khususnya apabila berpeluang berdepan pasukan lawan yang lebih berpengalaman.
-
-Katanya, pengalaman itu merupakan aspek penting dalam pembangunan pemain muda kerana mereka berpeluang mempelajari teknik serta corak permainan pasukan lain.
-
-“Dalam persaingan ini, saya melihat pemain memperoleh banyak pengalaman. Itu sebenarnya perkara paling penting. Bagi pemain saya, saya lebih mengutamakan pengalaman kerana itulah yang akan membantu perkembangan mereka,” ujarnya.
-
-Senada dengan beliau, Penolong Jurulatih Warrior for Legacy (WFL) Bawah 16, Mohd Aznil Mohd Akmal berkata, penganjuran PYFCL turut meningkatkan pendedahan pemain terhadap perkembangan bola sepak moden, selain membantu membentuk disiplin dan komitmen mereka.
-
-“Apa yang saya lihat menerusi kejohanan ini ialah lebih banyak pendedahan diberikan kepada pemain melalui penganjurannya. Inilah yang kita mahukan dan berharap usaha ini diteruskan,” jelasnya.
-
-Beliau turut menjelaskan bahawa penggunaan platform alternatif seperti media sosial dan YouTube dapat membantu jurulatih serta pemain menambah pengetahuan berkaitan teknik, strategi dan perkembangan semasa bola sepak.
-
-Menurutnya, kejohanan seumpama itu turut memberi nilai tambah kepada pembangunan sukan berkenaan apabila membolehkan jurulatih mengenal pasti pemain berpotensi, termasuk bakat yang sebelum ini kurang mendapat pendedahan di peringkat lebih luas.-TVS
+Kes disiasat mengikut Seksyen 379 Kanun Keseksaan kerana mencuri.-TVS
 
 
 ---
@@ -186,7 +162,7 @@ Menurutnya, kejohanan seumpama itu turut memberi nilai tambah kepada pembangunan
 
 *2026-12-14 03:48｜更新：2026-12-15 00:14｜TVS*
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/WgBcfR_0Y_A/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FWgBcfR_0Y_A%2Fhqdefault.jpg&q=75"></div>
 
 KUALA LUMPUR, 14 Dis: Ketua Cawangan Parti Pesaka Bumiputera Bersatu (PBB) Murum, Michael Mujah Lihan hari ini mengangkat sumpah jawatan sebagai Ahli Dewan Negara bagi penggal kedua di hadapan Yang Dipertua Dewan Negara, Datuk Seri Awang Bemee Awang Ali Basah.
 
@@ -202,11 +178,37 @@ Pelantikan Michael dan Baharum dibuat mengikut Perkara 45(1)(a) Perlembagaan Per
 
 
 ---
+### Dua termasuk pegawai AKPS didakwa seludup migran di KLIA
+
+*2026-12-14 09:05｜Bernama*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FBER1572510_SG05_14122026_AKPS-ppr-e1797239100548.jpg&q=75"></div>
+
+KLANG, 14 Dis: Dua lelaki termasuk pegawai Agensi Kawalan dan Perlindungan Sempadan Malaysia (AKPS) dihadapkan ke Mahkamah Sesyen di sini hari ini atas pertuduhan menyeludup masuk migran di Lapangan Terbang Antarabangsa Kuala Lumpur (KLIA) pada November lepas.
+
+Penolong Penguasa Sempadan Arriffuddin Bahanudin, 40, mengangguk faham selepas pertuduhan dibacakan di hadapan Hakim Yasmin Abdul Razak namun tiada pengakuan direkodkan kerana kes itu di bawah bidang kuasa Mahkamah Tinggi.
+
+Arriffuddin sebagai penjawat awam didakwa menyeludup masuk seorang wanita Vietnam berusia 38 tahun di Kaunter Imigresen A2 (Apec/Diplomatik), Balai Ketibaan Antarabangsa, Terminal 2 KLIA pada 11.30 malam 16 Nov.
+
+Pertuduhan dibuat mengikut Seksyen 26(B) (d) Akta Anti Pemerdagangan Orang dan Anti Penyeludupan Migran (ATIPSOM) 2007 yang memperuntukkan hukuman penjara seumur hidup atau tidak kurang lima tahun dan sebatan jika sabit kesalahan.
+
+Sementara itu, petugas syarikat penerbangan Muhammad Ammar Mohamed Mokhtar, 36, didakwa atas pertuduhan dengan niat bersama dengan seorang individu yang masih bebas menyeludup seorang lelaki Bangladesh berusia 31 tahun di Pos Kawalan 1, Terminal 1 KLIA pada 10.10 malam 18 November.
+
+Pertuduhan dikemukakan mengikut Seksyen 26A ATIPSOM 2007 dibaca bersama dengan Seksyen 34 Kanun Keseksaan dan jika disabitkan kesalahan boleh dipenjara tidak lebih 20 tahun dan denda atau kedua-duanya.
+
+Timbalan Pendakwa Raya Nurilya Ellyna Nor Azmal dan Norhidayah Abdullah Sani mencadangkan tiada jaminan diberikan berikutan pertuduhan tersebut termasuk dalam kesalahan tidak boleh diikat jamin.
+
+Arriffuddin dan Muhammad Ammar tidak diwakili peguam.
+
+Mahkamah tidak membenarkan jaminan dan menetapkan 15 Feb 2027 untuk sebutan semula kes.-TVS.
+
+
+---
 ### 关税局反贪会联手执法 截获近400万令吉烟酒
 
 *2026-12-14 09:20｜Jeeridyne*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-14T133650.694.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-14T133650.694.png&q=75"></div>
 
 （民都鲁14日讯）大马皇家关税局民都鲁执法组联合反贪污委员会展开两项突击行动，成功查获逾316万支香烟及逾2万8000公升疑似未缴税酒类，并扣留两名男子协助调查。
 
@@ -236,7 +238,7 @@ Pelantikan Michael dan Baharum dibuat mengikut Perkara 45(1)(a) Perlembagaan Per
 
 *2026-12-14 08:57｜Siaw Yan*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-18-3.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-18-3.png&q=75"></div>
 
 （甘肃14日讯）中国甘肃省会宁县今日凌晨5时13分发生5.8级地震，截至目前已造成61人遇难。
 
@@ -258,7 +260,7 @@ Pelantikan Michael dan Baharum dibuat mengikut Perkara 45(1)(a) Perlembagaan Per
 
 （民都鲁14日讯）丹绒峇都区议员潘隆铭表示，亲近民众及服务人民的工作不会随着选举结束而停止，反而将继续成为其首要任务。
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-14T124713.637.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-14T124713.637.png&q=75"></div>
 
 （民都鲁14日讯）候任丹绒峇都区议员潘隆铭表示，亲近民众及服务人民的工作不会随着选举结束而停止，反而将继续成为其首要任务。
 
@@ -278,7 +280,7 @@ Pelantikan Michael dan Baharum dibuat mengikut Perkara 45(1)(a) Perlembagaan Per
 
 *2026-12-14 04:49｜Bong Yi Sien*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/micheal.jpg-e1797219921998.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2Fmicheal.jpg-e1797219921998.jpeg&q=75"></div>
 
 （吉隆坡14日讯）首相署（宗教事务）部长祖基菲里哈山和砂土保党姆伦区部主席迈克慕扎今天宣誓续任上议员。
 
@@ -300,7 +302,7 @@ Pelantikan Michael dan Baharum dibuat mengikut Perkara 45(1)(a) Perlembagaan Per
 
 *2026-12-14 04:34｜Dawson*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/05/AFP__20250918__74ZC9G3__v1__HighRes__ComboUsChinaPoliticsDiplomacyTrumpXi.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F05%2FAFP__20250918__74ZC9G3__v1__HighRes__ComboUsChinaPoliticsDiplomacyTrumpXi.jpg&q=75"></div>
 
 （美国14日讯）美国总统特朗普与中国国家主席习近平，预计将在迈向2027年之际，努力维持两国贸易关系稳定。本次在二十国集团峰会期间举行会晤，是两国领导人今年以来第4次会面。
 
@@ -324,7 +326,7 @@ Pelantikan Michael dan Baharum dibuat mengikut Perkara 45(1)(a) Perlembagaan Per
 
 （瓜拉雪兰莪）卫生部证实马来西亚迄今仅发现一宗冠病奥密克戎亚型变异株JN.1的亚分支。卫生部长拿督斯里祖基菲里指出，该变种目前并非我国主流毒株，所带来风险也相对较低。
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2023/02/PIXX-20232702-KUCHING-ENVATO-KES-COVID-19-MENURUN.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2023%2F02%2FPIXX-20232702-KUCHING-ENVATO-KES-COVID-19-MENURUN.jpg&q=75"></div>
 
 （瓜拉雪兰莪14日讯）卫生部证实我国迄今仅发现一宗冠病奥密克戎亚型变异株JN.1的亚分支。卫生部长拿督斯里祖基菲里指出，该变种目前并非我国主流毒株，所带来风险也相对较低。
 
@@ -346,7 +348,7 @@ Pelantikan Michael dan Baharum dibuat mengikut Perkara 45(1)(a) Perlembagaan Per
 
 *2026-12-14 03:20｜Siaw Yan*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/07/PIXX-20260717-CYBERJAYA-BERNAMA-AKMALNASRULLAH.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F07%2FPIXX-20260717-CYBERJAYA-BERNAMA-AKMALNASRULLAH.jpg&q=75"></div>
 
 （吉隆坡14日讯）经济部将于2027年把薪资问题列为重点议程之一，以应对中等收入陷阱，并确保薪资水平与生活成本及生产力相匹配。
 
@@ -372,7 +374,7 @@ Pelantikan Michael dan Baharum dibuat mengikut Perkara 45(1)(a) Perlembagaan Per
 
 *2026-12-14 03:13｜Siaw Yan*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-6-3.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-6-3.png&q=75"></div>
 
 （古晋14日讯）一辆轿车昨日清晨在古晋新渔村码头附近失控，冲进达闽河，车内两名女子在当地居民的协助下脱困，所幸均未受伤。
 
@@ -392,7 +394,7 @@ Pelantikan Michael dan Baharum dibuat mengikut Perkara 45(1)(a) Perlembagaan Per
 
 *2026-12-13 11:15｜Dawson*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-13T101504.334.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-13T101504.334.png&q=75"></div>
 
 （登嘉楼13日讯）乌鲁登嘉楼一名4岁男童疑遭继父虐待，导致肠道破裂，不幸身亡。警方已逮捕涉案的32岁男子，并从今日起将其延扣7天，以协助调查。
 
@@ -414,7 +416,7 @@ Pelantikan Michael dan Baharum dibuat mengikut Perkara 45(1)(a) Perlembagaan Per
 
 *2026-12-13 09:58｜Bong Yi Sien*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/11/WATERMARK-TVS-DO-NOT-DELETE-2026-11-04T215153.383.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F11%2FWATERMARK-TVS-DO-NOT-DELETE-2026-11-04T215153.383.jpg&q=75"></div>
 
 （吉隆坡13日讯）砂盟在第13届砂选举中取得压倒性胜利，通讯部长拿督斯里法米认为，这有助于增强联邦政治稳定的信心，让现有政府能稳定执政至本届任期结束。
 

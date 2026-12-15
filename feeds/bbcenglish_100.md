@@ -150,19 +150,19 @@ Some Europeans dream of not relying on the US to reach the stars - but that come
 
 
 ---
-### Scores killed as earthquake strikes mountainous Chinese region
+### First major redesign of Euro banknotes revealed
 
-*2026-12-14 09:19*
+*2026-12-15 02:21*
 
-Rescue teams have been working in snowy conditions after a magnitude 5.8 earthquake struck Gansu province in China's north-west.
+Birds and rivers feature on the first overhaul of the pan-European currency that could be in circulation in the early 2030s.
 
 
 ---
-### Watch: Eamonn Holmes remembered as 'titan of broadcasting' at his funeral
+### Guterres laments deepening conflict and division in farewell to United Nations
 
-*2026-12-14 18:53*
+*2026-12-15 02:18*
 
-The TV presenter passed away on 10 December at the age of 67, after a career spanning decades
+There is still no successor for the Secretary General, who leaves the role at the end of this month.
 
 
 ---
@@ -174,11 +174,11 @@ Baroness Anne Longfield warns that similar abuse is "still happening now" as the
 
 
 ---
-### Israel's new cabinet approves inquiry into 7 October 2023 attack
+### Watch: Eamonn Holmes remembered as 'titan of broadcasting' at his funeral
 
-*2026-12-14 16:03*
+*2026-12-14 18:53*
 
-It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.
+The TV presenter passed away on 10 December at the age of 67, after a career spanning decades
 
 
 ---

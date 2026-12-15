@@ -1,3 +1,19 @@
+### 反對黨促簡化建築規範 專家憂能源及無障礙標準倒退
+
+*2026-12-15 12:51*
+
+澳洲房屋供應不足，樓價及租金持續高企，聯邦政府正研究簡化建築規範，降低建屋成本，加快增加房屋供應。反對黨兩黨聯盟提出更大幅度改革，建議將現時超過 2,000 頁的建築規範，大幅縮減至 80、90 頁，引起外界關注會否影響住宅質素。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
+### AI衝擊加上高息環境 澳洲就業市場受壓
+
+*2026-12-15 12:50*
+
+人工智能衝擊，加上高息環境，預料澳洲就業市場將持續疲弱。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### 【澳洲人海外求助】被捕個案泰國最多 中國91宗排第二
 
 *2026-12-15 11:20*
@@ -202,7 +218,7 @@ From food relief to trauma-informed support for children — Australia's communi
 
 *2026-12-11 13:34*
 
-聯邦政府公布年中經濟與財政展望 (MYEFO) 報告，財長查默斯形容，今次是歷來最負責任的中期財政更新。 #sbsaudiopodcast #sbscantonese #cantonese
+聯邦政府公布年中經濟及財政展望 (MYEFO) 報告，財長查默斯形容，今次是歷來最負責任的中期財政更新。 #sbsaudiopodcast #sbscantonese #cantonese
 
 
 ---
@@ -379,19 +395,3 @@ From food relief to trauma-informed support for children — Australia's communi
 *2026-12-09 11:43*
 
 前香港立法會議員、澳洲律師許智峯 (Ted Hui) 證實，警方在公布拘捕一名懷疑中國間諜的消息前，曾與他聯絡。由於案件進入司法程序，他不就證據或相關指控作出評論。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 【派對小食之選】越式炸春卷
-
-*2026-12-09 11:12*
-
-今集【好煮意】，Anne Chen 和蔡苡雯會教大家自家煮「越式炸春卷」。詳盡食譜請參考以下網頁內容。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### SBS廣東話新聞 (2026 年 12 月 9 日)
-
-*2026-12-09 11:02*
-
-2026 年 12 月 9 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese

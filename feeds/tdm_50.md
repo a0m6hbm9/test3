@@ -1,3 +1,53 @@
+### 階梯式育兒增補津貼明年元旦起申請
+
+*2026-12-15 11:00｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F27a76951de144604e97ca9346b8f798f.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1c95e894f5871840891daaed609dd433.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F4a4a5d34f4997f91a205c49dd0f4d89c.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F4d01ce46ab7e6d1e8db56307b8e8e7a4.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff90e5c98c97c31e5c691f1cf64de3f93.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F64555e0b231155428208999dfd3c1666.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F7e42832568ce05541378f4b9597dde00.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F05447443f5042ca7295d9e9ec39cca8d.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff5fdc56fae51285c6b433f4f51d58b4d.jpg&q=75"></div>
+
+(澳門電台消息) 行政會完成討論《階梯式育兒增補津貼計劃》行政法規草案，將於明年(2027年) 1月1日起生效，引入按子女排序發放的增補津貼，鼓勵生育多孩的意願。
+
+受益對象須為育兒津貼受益人且屬在父母子女中排序第 2或之後的幼兒；除 2027年出生外，2024至 2026年出生者符合條件亦可受惠。排序僅計澳門居民子女，亦包括同住或受照顧繼子女，已成年的子女亦計入排序。連同原有津貼，排序第 2的合資格幼兒每年增補 9,000元，即共 2.7萬元，排序第 3或之後的幼兒每年則獲發 1.8萬元增補津貼，合計 3.6萬元。2027年出生的幼兒最多獲發 3年；2026年出生幼兒可獲發2027及2028兩個年度，2024至2025年獲發 2027一個年度。
+
+2027年度申請期為明年1月1日至2028年6月30日，父母任一方可經“一戶通”合併申請並轉帳發放，翌年合資格不需另辦手續。 (李惠珊 雷翠雲)
+
+
+---
+### 東民大廈行人天橋開標 將連A2橋通往漁翁街
+
+*2026-12-15 10:24｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa93978b210f4284780646192ff2431a8.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa0b53c9623ab92f1e2225b98d9d259d3.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F5919027be1f30913433f987da6385969.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1cee69dab454db94b76b36fba41ffd06.jpg&q=75"></div>
+
+(澳門電台消息) 新城 A區連接 A3地段至 B1地段綠化區行人天橋建造工程公開開標，共收到 17份標書。最長施工期為 390個工作天，預計明年(2027年) 第 2季動工。
+
+工程主要建造一條行人天橋連接 A3地段(東民大廈)至 B1地段綠化區，並連通往澳門半島漁翁街的 A2行人天橋，同時附設升降機、扶手電梯及無障礙設施，藉此優化區內步行環境，便利市民出行。
+
+公共建設局建築工程處處長許海岐受訪表示，新城 A區北區地段共規劃 4條行人天橋，目前已全部招標或施工。他又稱，為減輕施工對泰安大馬路一帶交通的影響，橋身吊裝工序一般會安排在晚間開展；天橋建成後，市民可直接由澳門半島步行往返新城 A區。 (蔡鎮涵 雷翠雲)
+
+
+---
 ### 習近平:G20成員發展之際應相互支持
 
 *2026-12-15 07:54｜澳廣視 TDM（澳門廣播電視）*
@@ -26,7 +76,7 @@
 
 *2026-12-15 07:45｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/866932954afb429d89e5620718719022.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F866932954afb429d89e5620718719022.jpg&q=75"></div>
 
 (澳門電台消息) 本澳正受東北季風影響，今日 (15日) 氣溫介乎 15至 21°C。天氣預報顯示，明日起多雲有雨，週末天氣寒冷，最低溫跌至 10°C。
 
@@ -38,7 +88,7 @@
 
 *2026-12-15 06:19｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f18c51c196bd4d43a5d549b43b1a6c61.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff18c51c196bd4d43a5d549b43b1a6c61.jpg&q=75"></div>
 
 (澳門電台消息) 國家主席習近平在美國邁阿密出席 20國集團 (G20) 領導人峰會，並發表重要講話，指出世界經濟面臨諸多挑戰，G20成員應展現應有擔當，為世界經濟謀增長，為全球治理謀動力，為各國人民謀福祉。
 
@@ -52,7 +102,7 @@
 
 *2026-12-14 14:36｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/95c71bfb93f333d58f144f04458a8556.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F95c71bfb93f333d58f144f04458a8556.png&q=75"></div>
 
 係瞓唔好定情緒警號？打破標籤快求助！
 
@@ -61,6 +111,110 @@
 請點擊連結收看： https://www.tdm.com.mo/zh-hant/news-detail/3342?isvideo=shortvideo&lang=zh-hant&shortvideo=1&category=27
 
 《澳門講場特派員》是由澳廣視中文電台新聞及資訊節目科製作的網上短視頻或圖文的節目。我們的特派員會跟進了解《澳門講場》聽眾反映的問題，採訪真情實況。歡迎大家透過澳廣視網站電台節目《澳門講場》網上重溫、澳廣視Facebook專頁、TDM 微信公眾號，以及訂閱TDM YouTube頻道收看短視頻節目。
+
+
+---
+### 金管局出席ASEL會員大會分享澳門創新經驗
+
+*2026-12-15 10:45｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fbf3e1afd3de80bd7f124e4603c5730aa.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F2d0329647350dc01376a6ce1aeb7cf06.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa9b11518d7d9881cf7d65b5dcffe620c.jpg&q=75"></div>
+
+(澳門電台消息)金融管理局赴聖多美和普林西比出席葡語國家/地區保險監管專員協會(ASEL)第 23屆會員大會及第 30屆年會，與各葡語國家保險監管機構代表深入交流監管實務，進一步深化中葡金融監管合作。
+
+在ASEL第 30屆年會期間，當局介紹了去年(2025年)本澳保險業的最新情況以及完善保險監管制度及推動市場穩健發展方面的最新進程，並在專題討論中分享以“一戶通”應對強制車險挑戰的實踐經驗。當局稱，會上亦公佈了《葡語國家醫療保險研究報告》，剖析各葡語國家及地區醫療保險市場的現況與發展趨勢，並提出具體建議，為與會方提供具價值的政策參考。
+
+當局表示，將繼續發揮澳門作為中國與葡語國家“精準聯繫人”及“中葡金融服務平台”的獨特優勢，持續深化在保險科技、數碼監管、防範欺詐及人才培訓等領域的交流合作，共同推動葡語國家/地區保險市場的高質量與穩健發展。(陳依琳 葉永貞)
+
+
+---
+### 教育基金多項獎助學金申請結果名單公布
+
+*2026-12-15 10:32｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F65f8745616ef6f215a5b39063f41087f.jpg&q=75"></div>
+
+(澳門電台消息) 教育基金 2026/2027學年“大專助學金資助計劃” 的獎學金、指定學科助學金、赴葡升學助學金，以及“資助於頂尖學府就讀獎學金計劃”的申請結果名單公布。
+
+獲甄選者須於明年 (2027年) 1月 12日或之前遞交確認領受獎助學金文件，已遞交確認文件且符合條件申請人的獎助學金分批於明年 (2027年) 3月起發放。(譚偉浩 李芬艷)
+
+
+---
+### 普京G20發言否認侵烏 願和平解決衝突
+
+*2026-12-15 10:14｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff0e2e715b33fca1f265fa4e6a4c98338.jpg&q=75"></div>
+
+(澳門電台消息) 俄羅斯總統普京以視像方式在 20國集團(G20)峰會發言，表明願與烏克蘭、美國及歐洲合作，推動和平解決俄烏衝突，但烏方須先確認領導層的合法性，才可達成和約。
+
+普京在講話中否認俄軍入侵烏克蘭，強調出兵符合國際法，旨在維護頓巴斯人民自決權。他感謝美國總統特朗普為推動和平作出重大貢獻，並批評西方對俄制裁導致歐洲去工業化及通脹，而俄方從未拒絕向別國供應能源。普京並警告人工智能軍事應用須受嚴格管控。
+
+英國首相貝安德、意大利總理梅洛尼、歐盟委員會主席馮德萊恩等與會歐洲領袖不滿普京的發言，促請俄方立即停火。東道主特朗普受訪時則強調，結束戰事須雙方配合。
+
+另一方面，俄烏同意在平安夜及聖誕節、除夕及元旦，以及東正教聖誕節停火共 3次，每次持續 2天。 (何嘉敏 梁舒婷)
+
+
+---
+### 吳惠嫻：推引導基金運作 為企業青年創機遇
+
+*2026-12-15 10:06｜澳廣視 TDM（澳門廣播電視）*
+
+政府引導基金已正式運作，並列為明年施政報告重點工作之一。經濟財政司司長吳惠嫻表示，明年將積極推動基金運作發展，期望透過吸引優質企業落戶，為中小企及青年創造更多發展機遇。就業方面，建議企業設本地居民培養期，推動外僱有序退場。
+
+政府引導基金於今年10月正式運作，並列為明年施政報告構建多元產業發展的重點工作。經濟財政司司長吳惠嫻表示，政府引導基金是長期主義和耐心資本的概念，希望透過基金吸引優質項目落戶本澳，支持產業升級、科技創新、科研成果轉化等。基金目前屬初始階段，明年將積極推動運作發展，又認為基金能為中小企和青年帶來發展新機會。
+
+經濟財政司司長吳惠嫻：“可能是未形成到一個體系的，但是很有潛質的，我們都會在政府引導基金考慮，然後讓它可以，在這個基金的支持下，可以快速地成長。整個基金的重點，是要配合‘1+4’經濟適度多元發展。我們透過政府引導基金，或科技研發產業園、澳門國際科技產業中心的成立，可以有吸引到很多不同的優質科創企業，或優質的高新企業來到這裡，來到這裡時，他們就可以有更多的機會，給予年青人，讓他們發揮所長。”
+
+就業方面，吳惠嫻表示，經分析部分企業反映“請不到澳門人”，可能是求職者缺乏相關工作經驗。她認為若休閒企業崗位在專業程度上屬本地人可掌握，便應設立培養期，待本地人累積足夠經驗可勝任後，外僱便須有序退場。勞工事務局初步分析，休閒企業有超過一千個適合本地人的崗位，同時青年亦應及早規劃職涯發展方向。
+
+經濟財政司司長吳惠嫻：“因為經常聽到，可能早幾年讀的科目，原來現在澳門已經慢慢機會變少了，所以他們是需要知道，無論是年青人，甚至我認為是家長，都要知道澳門的經濟發展，或往後產業發展的路徑，可以提供一些很好的指導。澳門亦都需要，更好地將適合澳門的年青人，或澳門人擔任的崗位，做些調整。”
+
+吳惠嫻又表示，科技研發產業園已完成設計，並開始土建工程，目前整體進度良好，爭取2029年第一期落成並正式對外營運，屆時將安排已與政府取得聯繫的科創企業進駐。
+
+
+---
+### 吳惠嫻：財政穩健 明年加快培育“1+4”產業
+
+*2026-12-15 10:02｜澳廣視 TDM（澳門廣播電視）*
+
+經濟財政司司長吳惠嫻表示，本澳公共財政穩健、儲備充足，明年將重點做優做強綜合旅遊休閒業，並加快培育“1+4”產業，深化澳琴產業聯動。她又指，未來將進一步加強跨部門合作，推動“票根經濟”和“粉絲經濟”聯動發展，進一步強化在社區的帶動效應。
+
+經濟財政司司長吳惠嫻：“在社會上聽到不同的聲音，一次次累積，聽到社會大眾在不同的範疇、不同的角度，他們有什麼希望我們經財可以做出來的，這些都是一個很難忘的經歷。”
+
+經濟財政司司長吳惠嫻於今年6月中上任。她在走訪社會各界後，認為經濟財政工作雖然涉及大量數據及文件，但實際上每項政策都要落實到市民生活之中，要令市民感受到經濟變化、找到工作及企業有好的發展。
+
+吳惠嫻總結今年經濟表現時指出，今年首十一個月幸運博彩毛收入合共約2,276億澳門元，按年增長0.5%；首三季旅客非博彩總消費按年增加16%。而公共財政亦穩健，截至今年9月底，財政儲備總額為7,013.5億澳門元，較去年底上升346億澳門元；截至10月底，外匯儲備總額2,502億澳門元，較去年底上升45.9億澳門元。
+
+經濟財政司司長吳惠嫻：“可以看到特區公共財政是穩健的，儲備是充足的，這也是我們可以應對外圍變化的底氣，以及可以有喘息的空間，令到我們更好地做好‘1+4’經濟適度多元，因為這是一個過程，不可以一下子全部都已很順利地建成，所以很希望社會大眾都可以支持我們，繼續推動好經濟適度多元發展。”
+
+明年施政報告提出要深挖“粉絲經濟”潛力、強化“票根經濟”。吳惠嫻表示，未來繼續探索將旅客及活動紅利延伸至不同社區，並研究與深合區合作推出旅遊聯乘項目，延長旅客逗留澳琴的時間。
+
+經濟財政司司長吳惠嫻：“澳門有超過四千萬的旅客，合作區內的長隆一年有一千七百多萬遊客，其實他們可能去完那邊後都會離開。我經常都說，兩地是不是可以有一些旅遊項目聯乘，值得他們例如已經來到合作區，不如去澳門那裡都玩一天，就有兩天或三天。同樣地，來到澳門玩一天，其實是不是可以去到合作區遊覽，然後又回來澳門，我們就有多一天的住宿條件。”
+
+吳惠嫻又指出，澳門與大灣區已形成一小時生活圈，交通便利，旅客完成核心活動後未必會留宿，未來除了深挖本地特色元素吸引旅客留下，同時會積極拓展國際客源。
+
+
+---
+### 習近平晤貝安德及馬克龍
+
+*2026-12-15 09:52｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa6576d6ed9886cd38aa27e5322e2f92d.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F55ecb2ec1b83cd15e8c61e11b22c73ec.jpg&q=75"></div>
+
+(澳門電台消息) 國家主席習近平在邁阿密出席 20國集團峰會期間會見英國首相貝安德。
+
+習近平指出，明年 (2027年) 是中英建立大使級外交關係 55周年，雙方要以此為契機，推動中英長期穩定的全面戰略夥伴關係不斷邁上新台階，要深化貿易和投資合作，進一步釋放金融、新能源、人工智能等合作潛力，並強調中英需擔起大國責任，就事關世界和平穩定的重大問題加強戰略溝通。
+
+貝安德表示，英方積極推進英中長期穩定的全面戰略夥伴關係，不受一時一事影響，清楚台灣問題對中國的敏感性，會堅持既定立場。
+
+習近平亦會見法國總統馬克龍，指出雙方要保持各層級密切溝通，尊重彼此核心利益。中方歡迎更多法國企業和商品進入中國市場，支持兩國企業挖掘新興合作潛力，又稱中歐要錨定夥伴定位，堅持坦誠對話、平等協商，在新的產業分工格局中開闢新的合作空間。 (梁舒婷 何嘉敏)
 
 
 ---
@@ -96,7 +250,7 @@
 
 *2026-12-15 07:46｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/8c6101f146263c61f9eedd92feba5216.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F8c6101f146263c61f9eedd92feba5216.jpg&q=75"></div>
 
 (澳門電台消息) 中國公民梁杰財在美國紐約遇襲身亡案，涉嫌謀殺的 17歲少年加迪斯特提堂，他否認控罪，辯方並請求案件移交家事法庭審訊，遭法院駁回。
 
@@ -110,9 +264,9 @@
 
 *2026-12-15 07:23｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/76270fd47f726e78308d74dc5a46a82f.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F76270fd47f726e78308d74dc5a46a82f.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/c626928da7196d83f0fc350dfee2534e.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fc626928da7196d83f0fc350dfee2534e.jpg&q=75"></div>
 
 (澳門電台消息) 甘肅白銀市會寧縣 5.8級地震至今造成 62人遇難，140多人受傷，其中 12人危重，災區所有道路搶通，震央全面恢復供電。當局稱至今錄得 100次餘震，大部分為 3級以下；經綜合分析，震區近幾日仍可能發生 4至 5級地震。
 
@@ -124,7 +278,7 @@
 
 *2026-12-14 23:58｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/6f63f972dbdb15bb98155eef40a4865b.jpg?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6f63f972dbdb15bb98155eef40a4865b.jpg&q=75"></div>
 
 (澳門電台消息) 國家主席習近平在美國邁阿密，出席 20國集團 (G20)領導人峰會，並同 20國集團領導人集體合照。
 
@@ -208,7 +362,7 @@
 
 *2026-12-14 23:43｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/8bcec5930986a8740e06282aaaa2fb29.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F8bcec5930986a8740e06282aaaa2fb29.jpg&q=75"></div>
 
 (澳門電台消息) 歐盟以網絡攻擊為由，制裁伊朗 3名個人和 1個實體。歐盟理事會發布公報稱，受制裁的是伊朗伊斯蘭革命衛隊電子與網絡中心下屬的“烈士卡韋赫”部隊，以及相關網絡中心負責人和部隊的 2名高級軍官。
 
@@ -246,7 +400,7 @@
 
 *2026-12-14 23:08｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/0154e4abb648e030656084c1a74116d3.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F0154e4abb648e030656084c1a74116d3.jpg&q=75"></div>
 
 (澳門電台消息) 秘魯政府宣布全國 24個省和卡亞俄直轄區，進入為期 90天的衛生緊急狀態，應對 2026年至 2027年超強厄爾尼諾現象帶來的影響。
 
@@ -258,7 +412,7 @@
 
 *2026-12-14 22:23｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/bc804512c01ae27b816ad2370fe92395.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fbc804512c01ae27b816ad2370fe92395.jpg&q=75"></div>
 
 (澳門電台消息) 甘肅會寧縣發生 5.8級地震，甘肅省舉行新聞發布會說明搜救和安置工作。當局表示，目前消防救援人員已完成第 2輪次排查搜救，搜救任務已基本結束，以及已妥善安置受災群眾 2,180戶、7,525人。
 
@@ -286,15 +440,15 @@
 
 *2026-12-14 21:31｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/d0837c7bee2647a39874d04472bc0fd0.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd0837c7bee2647a39874d04472bc0fd0.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e8987e8968a20f95f3453ba716e0a038.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe8987e8968a20f95f3453ba716e0a038.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e18807221823070a66fe7ab7f8ea53f3.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe18807221823070a66fe7ab7f8ea53f3.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/3e903f373cf59c072f42ab08c08b82b7.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F3e903f373cf59c072f42ab08c08b82b7.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b7cebbb4d151b254f2870d273b5d7d9d.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb7cebbb4d151b254f2870d273b5d7d9d.jpg&q=75"></div>
 
 (澳門電台消息) 新批發市場下午舉行火警疏散演習，多個部門聯同批發市場管理公司及商戶逾 230人參與。市政署表示，演習過程順利並達預期效果。
 
@@ -308,9 +462,9 @@
 
 *2026-12-14 21:15｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/6253aaee90bb0076b6b1c2aa9c77ee3a.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6253aaee90bb0076b6b1c2aa9c77ee3a.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/963a7cbbb151bde74492f49af73cce25.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F963a7cbbb151bde74492f49af73cce25.jpg&q=75"></div>
 
 (澳門電台消息) 第 4班“擔任處長官職資格課程”結業，共 37名學員合格完成課程，獲頒結業證書。
 
@@ -324,7 +478,7 @@
 
 *2026-12-14 21:08｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/fcfc41ac228b04aaba58b80d9b2bd908.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ffcfc41ac228b04aaba58b80d9b2bd908.jpg&q=75"></div>
 
 (澳門電台消息) 中共中央政治局委員、國務院副總理劉國中率國務院工作組趕赴甘肅、寧夏地震災區，指導抗震救災工作。劉國中抵達當地後，前往受災最重的甘肅會寧縣老君坡鎮、寧夏西吉縣震湖鄉，到搶險處置現場、轉移群眾臨時安置點和醫院，代表黨中央、國務院慰問受災群眾、看望受傷人員。
 
@@ -336,17 +490,17 @@
 
 *2026-12-14 20:51｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/6aabc428aa1d6187923e0d79f96b96b3.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6aabc428aa1d6187923e0d79f96b96b3.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/faf1db89ec0574ec1348171625562d01.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ffaf1db89ec0574ec1348171625562d01.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/30593faf6603a447da2b6c049c001b79.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F30593faf6603a447da2b6c049c001b79.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/d404de83cd231ea54ae7f786b55cb8ca.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd404de83cd231ea54ae7f786b55cb8ca.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f34286c365cb63750b42371d53c90f8d.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff34286c365cb63750b42371d53c90f8d.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/7d7686695fda11377ba22311de77dc69.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F7d7686695fda11377ba22311de77dc69.jpg&q=75"></div>
 
 (澳門電台消息) 澳門美術協會舉辦會員作品展，在休企展出 172位藝術家的作品，希望提供藝術交流平台，展期至明年 (2027年) 1月。
 
@@ -358,17 +512,17 @@
 
 *2026-12-14 20:37｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/824e55cc03a979e73ca633363939f065.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F824e55cc03a979e73ca633363939f065.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/0af29791b95dafa2e575562bb359fb91.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F0af29791b95dafa2e575562bb359fb91.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/eb88a520b6e06af3e75d69779ac1caa8.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Feb88a520b6e06af3e75d69779ac1caa8.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/94fbeeb6d841803500f3733ced725d77.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F94fbeeb6d841803500f3733ced725d77.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/260949df77f43cd7df138827dd04dc5c.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F260949df77f43cd7df138827dd04dc5c.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/5fa710e110ccbad3c83244519eb0b64c.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F5fa710e110ccbad3c83244519eb0b64c.jpg&q=75"></div>
 
 (澳門電台消息) 澳門寵物犬貓經橫琴口岸進入深合區優化措施明日 (15日) 起實施。在深合區學習、就業、創業或生活的澳門居民，只須憑由市政署出具的新版“往返合作區簽注”，就能在 60天臨床檢查有效期内，多次攜帶犬貓經橫琴口岸進入深合區。
 
@@ -382,7 +536,7 @@
 
 *2026-12-14 20:30｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/bd904778094150f088db3ba8c7f979a8.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fbd904778094150f088db3ba8c7f979a8.jpg&q=75"></div>
 
 (澳門電台專稿) 內地 1名女子自稱用廢棄鵝毛自製羽絨服，引起健康風險的討論。醫生提醒若自製羽絨服消毒不當，病原體容易被人體吸入，引發感染。請點撃收聽鄭家賜報導
 
@@ -402,7 +556,7 @@
 
 *2026-12-14 19:50｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/79250ff2b232aa0e3994041ab36272d9.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F79250ff2b232aa0e3994041ab36272d9.jpg&q=75"></div>
 
 (澳門電台消息) 行政長官岑浩輝致函甘肅省委書記吳曉軍及省長孔紹遜，對甘肅省白銀市會寧縣發生5.8級地震，造成重大人員傷亡表示深切慰問。全文如下:
 
@@ -420,7 +574,7 @@
 
 *2026-12-14 19:46｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f1e30b4436710719650ce460f62afc87.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff1e30b4436710719650ce460f62afc87.jpg&q=75"></div>
 
 (澳門電台消息) 勞校中學附屬幼稚園共 55名學童集體胃腸炎，衛生局表示，其中 3人需住院治療，現時病情穩定，其餘患者無重症或嚴重併發症。
 
@@ -474,7 +628,7 @@
 
 *2026-12-14 19:31｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/6490e303ab7630fc5428200e61b84af3.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6490e303ab7630fc5428200e61b84af3.jpg&q=75"></div>
 
 (澳門電台消息) 第 12場社文茶座將於本月 (12月) 28日晚上 8至 10時，在文化中心會議室舉行，主題聚焦“閱讀推廣X大眾運動”。
 
@@ -514,7 +668,7 @@
 
 *2026-12-14 19:27｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/3bbc37bea3f01a4f4663e112fbbe17b4.jpg?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F3bbc37bea3f01a4f4663e112fbbe17b4.jpg&q=70"></div>
 
 (澳門電台消息) 市政署表示，燈飾規劃積極融入“綠色智慧城市”理念，以精細化、可持續的管理思維推動“美麗智慧澳門”建設。項目執行方面，採用公開競投機制，廣泛吸納本地公司參與，保障專業品質，亦有效支持中小企業發展與產業轉型。
 
@@ -616,7 +770,7 @@
 
 *2026-12-14 18:57｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f423df6e49791f53da249707636fdc41.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff423df6e49791f53da249707636fdc41.jpg&q=75"></div>
 
 (澳門電台消息) 78歲有慢性病史的本澳男長者流感重症，衛生局稱，患者需入住深切治療部，現時病情危重。
 
@@ -630,118 +784,12 @@
 
 *2026-12-14 18:55｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/a5e57cd81da52636fb87efebffbe7efc.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa5e57cd81da52636fb87efebffbe7efc.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/2e0d2f90fcddbbe4279d3a681e4dc743.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F2e0d2f90fcddbbe4279d3a681e4dc743.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/393c04c12457fdd13f26b22c14b32b88.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F393c04c12457fdd13f26b22c14b32b88.jpg&q=75"></div>
 
 (澳門電台消息) 80歲本澳男長者感染俗稱退伍軍人症的軍團菌病，現時住院治療，病情穩定。
 
 衛生局表示，患者有慢性病史，常居於仁慈堂安老院，上週五(11日)因胸腹痛送鏡湖醫院治療，無發熱及咳嗽，胸片提示雙下肺炎，今日(14日)嗜肺軍團菌尿抗原檢測顯示陽性，診斷為軍團菌病。當局將派員到患者居住地點及其周邊環境採集環境樣本，進一步分析感染源頭，並按分析結果採取針對性改善措施。 (蔡宛凌 雷翠雲)
-
-
----
-### 甘肅地震增至62人遇難
-
-*2026-12-14 18:54｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/d06659c2a6eb9328de99250cfc6d794b.jpg?w=800&ssl=1&quality=75"></div>
-
-(澳門電台消息) 甘肅會寧 5.8級地震增至 62人死亡，其中甘肅 60人遇難，寧夏 2人遇難。中央組織部從代中央管理黨費中，劃撥專項資金 7,000萬元，用於支持甘肅、寧夏的抗震救災工作。
-
-央視報道，地震發生後，應急管理部迅速調派中央企業工程救援力量 80人和社會應急力量 21人赴震區全力搶險救援，以及協調周邊央企工程救援力量 812人做好增援準備。而寧夏西吉縣紅莊村受損亦較嚴重，初步統計共有 25戶、59人需安置，村內多處已搭置帳篷及配備採暖設備等。
-
-另外，中國地震台網中心組織專家研究分析甘肅會寧附近地震活動，震源機制解顯示，會寧 5.8級地震為 1次逆衝型破裂，距離最近的斷層是會寧-義崗斷裂，距離約 28公里。專家指出，今次地震位於青藏高原東北緣，是印度板塊與歐亞板塊持續碰撞擠壓遠程效應的重要響應區。(黃彩嬋 李美琪)
-
-
----
-### 澳門紅會向甘肅災區匯款30萬人民幣賑災
-
-*2026-12-14 18:25｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/3afa9694afe4102b917b61ffb2ef648c.jpg?w=800&ssl=1&quality=75"></div>
-
-(澳門電台消息) 甘肅會寧發生 5.8級地震，造成人員嚴重傷亡及房屋損毀，澳門紅十字會已緊急向災區匯出 30萬元人民幣，透過中國紅十字會總會轉交甘肅省紅十字會，用於採購救災物資及支援受災群眾安置等緊急救援工作，並向受災群眾致以深切慰問。
-
-澳門紅十字會表示，將繼續留意災區後續情況，如有需要，將進一步提供援助。 (黃偉昌 雷翠雲)
-
-
----
-### 李良汪促完善新城A區公交規劃
-
-*2026-12-14 18:19｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/833db430b0945d599adff8c889a5d044.jpg?w=800&ssl=1&quality=75"></div>
-
-(澳門電台消息) 議員李良汪提出書面質詢表示，新城 A區正處於人口持續增長、配套逐步完善的階段，促請政府公布新城 A區公共交通與康體設施的短中長期規劃及項目跟進機制。他又指出，區內至今仍未有巴士路線直達山頂醫院，促請當局研究增加相關巴士路線，或延伸其他直達山頂醫院的路線到 A區，回應居民出行需求。
-
-李良汪又質詢當局政府有否計劃在新城Ａ區內的北片區增設更多小型的康體及活動空間，以及留設街角綠地設兒童及長者活動設施。(蔡宛凌 李芬艷)
-
-
----
-### 黃少澤: 公共行政改革取階段性成果
-
-*2026-12-14 18:01｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/3a82d570e32e880362996efb96ed40b8.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/7d3be1e5c7a71d125bfddc6420ee5722.jpg?w=800&ssl=1&quality=75"></div>
-
-(澳門電台消息) 公共行政改革諮詢委員會舉行第 5次全體會議，由委員會主席、行政法務司司長黃少澤主持。黃少澤表示，今年 (2026年)在公共行政改革領導及統籌機制的協同推進下，“職能及架構”、“人員”、“服務”改革工作取得階段性成果，特區政府明年將繼續圍繞這些核心工作，有序推進公共部門落實各項改革任務。
-
-黃少澤亦強調，公共行政改革需持續凝聚社會共識，特區政府持續優化政策宣導模式，透過“改革同行”、“法改進程”、“澳琴共融”等網站專欄發佈改革動態，讓社會掌握行政法務工作進展，並加強與各界溝通互動，助力推進特區治理現代化。
-
-會上亦介紹今年公共行政改革工作成果及明年重點工作計劃。與會委員認同改革整體方向，並就推動科技賦能、深化人工智能在內部行政支援與公共服務中的應用等議題提出意見。黃少澤表示將認真梳理意見，結合實際情況納入未來工作規劃。(譚偉浩 李芬艷)
-
-
----
-### NBA：雷霆 116-110 速龍
-
-*2026-12-14 17:41｜澳廣視 TDM（澳門廣播電視）*
-
-NBA，奧克拉荷馬城雷霆主場116比110擊敗多倫多速龍，連贏兩場，排西岸第十位。
-
-藍衫的雷霆賽前因夏頓史甸背部痙攣未能上陣，加上多名主力長期養傷，主場對速龍一戰，相比開季首場五名核心正選，只剩下基祖斯阿歷辛達孤獨在場上，首節獨取13分，第二節有其他隊友接力，無人看管的麥卡恩在外線出手，今場三分球六射四中，貢獻17分。
-
-雷霆打出一波攻勢拉開，新秀馬拿在籃底強攻，這位2米21的西班牙中鋒，都交出17分及搶到12個籃板球的雙雙數據，還有4次封阻，一度落後雙位數的速龍，半場追至5分差距，第三節速龍打出34比26，反超前3分。
-
-不過進入最後一節，雷霆即刻著火，早已準備的史托斯接球後，隨即起手射入三分球，拉開4分差距，主場球迷落力打氣，球員都識做，攻入全場最高32分及4次助攻的基祖斯阿歷辛達，完成快攻，這節雙方最大分差只有7分，餘下5分鐘戰情緊張，這場巴列特進帳16分，聯手交出24分的史葛迪班尼斯，速龍一度追至1分距離，不過防守上，專注看著基祖斯阿歷辛達，走漏了麥卡恩，被麥卡恩射入三分球，最後2分鐘，雷霆頂著速龍的追擊，結果贏116比110，取得兩連勝，位列西岸第十，速龍排東岸第八。
-
-
----
-### 內地整治職業技能評價虛假宣傳等亂象
-
-*2026-12-14 17:20｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/9fc46c55f79875a7ce19fcd73af9e318.jpg?w=800&ssl=1&quality=75"></div>
-
-(澳門電台消息) 內地整治職業技能評價領域虛假宣傳、假冒權威、違規收費等亂象，重點整治使用“包過”、“代考”、“免考”、“內部推薦”等噱頭作欺詐的行為。
-
-人力資源社會保障部、中央網信辦和公安部等部門日前聯合發布通知，加強職業技能評價協同監管，包括嚴禁違規使用國徽、政府部門徽標及“國家”、“全國”等字樣；嚴厲查處收費標準不公開、非法制售證書等違法違規行為。(鄭家賜 李美琪)
-
-
----
-### 市諮會續推動市政工作緊貼民情民意
-
-*2026-12-14 17:19｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/bad7ebcf3b6817721cf7c70438a4760d.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/ce821441713d2fd9cd2c064f1709b477.jpg?w=800&ssl=1&quality=75"></div>
-
-(澳門電台消息) 市政諮詢委員會舉行特別大會，審議並一致通過 2026年度工作報告。市諮會主席許樂敏表示，全體委員未來將繼續透過所屬社團與專業網絡深入社區，持續跟進及梳理不同的民生個案，推動市政工作緊貼民情民意；堅持在行政主導下深化良性互動，發揮諮政實效，緊扣特區政府總體施政方針，將民生意見與專業智慧融入市政決策。
-
-市諮會在今年(2026年)共召開 24次全體大會及 17次專題小組會議；首次就專題研究開展系統性社團拜訪，累計開展 8場拜訪，聽取 11個社團意見，經整合後形成兼具民意基礎與專業建言的專題報告；完成 4份專題研究報告及 5份意見書，亦參與 40項市政署活動與交流，並實地視察 12項市政設施。 (譚偉浩 雷翠雲)
-
-
----
-### 內地漢涉直播賭局被捕
-
-*2026-12-14 17:07｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/5cd2d6dd1b7e4792b048d8e8c835bee5.jpg?w=800&ssl=1&quality=75"></div>
-
-(澳門電台消息) 司警拘捕 24歲內地男子，涉嫌在娛樂場不法直播賭局，嫌疑人經調查後被移送檢察院。
-
-司警在昨日(13日)凌晨 1時接獲線報，懷疑有人在路氹城區娛樂場，涉及俗稱“電投”的不法活動，司警到場截獲涉案男子，利用經改裝的外套掩飾，暗藏手機和佩戴藍牙耳機，在賭枱前直播賭局，嫌疑人每小時可獲 500港元。司警搜出 2部手機和一對藍牙耳機，沒有發現涉案現金或籌碼。 (黃偉昌 雷翠雲)
