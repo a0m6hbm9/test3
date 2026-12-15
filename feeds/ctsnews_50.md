@@ -908,7 +908,7 @@ YouTuber「大豐大哥大」李大豐來自英國，目前居住在高雄，時
 
 學生說：「有些材料的話可以和家人一起學，比較傳統希望它能傳承下去。」憑著這股堅持與巧思，將傳統春仔花加入創新，更透過校園傳承，讓這門指尖上的老工藝，繼續綻放新生命。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112284.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112284.jpg"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112283.jpg&q=75"></div>
 

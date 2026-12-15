@@ -454,7 +454,7 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Fkt.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Fqp.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/14/qp.jpg?w=800&ssl=1&quality=75"></div>
 
 標籤：第五区域海关分局进出口额首次突破3000亿美元大关
 
@@ -1730,7 +1730,7 @@ AIFC的运营模式对越南国际金融中心建设和运营过程具有重要�
 
 (北宁报网）越南农业与环境部表示，2026年11月，越南农林水产品出口额预计达71.3亿美元，环比增长4.5%。前11个月，出口总额预计达701亿美元，同比增长9.5%，首次超过2025年全年700.9亿美元的历史纪录。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F03%2Fkt3.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/03/kt3.jpg?w=800&ssl=1&quality=75"></div>
 
 越南农业与环境部表示，2026年11月，越南农林水产品出口额预计达71.3亿美元，环比增长4.5%。前11个月，出口总额预计达701亿美元，同比增长9.5%，首次超过2025年全年700.9亿美元的历史纪录。
 
@@ -1902,7 +1902,7 @@ AIFC的运营模式对越南国际金融中心建设和运营过程具有重要�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Fkt.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Fqp.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/14/qp.jpg?w=800&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Ftt.jpg&q=75"></div>
 

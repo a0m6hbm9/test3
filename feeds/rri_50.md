@@ -4,6 +4,8 @@
 
 据布加勒斯特工商会5月30日的声明，工商会在《卡罗一世》大厅举行了中国国际进口博览会推介会。为世界上最大的多行业进口展览会的中国国际进口博览会（CIIE）将从今年11月5日到10日在上海举行。
 
+<div align="center"><img src="https://www.rri.ro/wp-content/uploads/2023/10/eveniment-promovare-ciie-iuliu-stocklosa.jpg" alt="罗首都工商会推介中国提供的商机"></div><p align="center"><em>罗首都工商会推介中国提供的商机</em></p>
+
 Serban Toader (谢芦宾) , 30.05.2023, 17:29
 
 布加勒斯特的活动是由中国国际进口博览局、中国驻罗马尼亚大使馆、上海的国家会展中心、罗马尼亚出口理事会、中国-罗马尼亚国际贸易经济促进会（AFPICE）以及布加勒斯特工商会联合举办的，并且获得了中国银行（布加勒斯特 – 中东欧分行）的支持。
@@ -37,8 +39,6 @@ România Internațional
 *2020-01-23 10:33｜România Internațional*
 
 罗马尼亚国际广播电台汉语编辑部驻海内外的中国朋友们：春节快乐、身体健康、万事如意！！！
-
-<div align="center"><img src="https://www.rri.ro/wp-content/uploads/2023/10/img-6529.jpg" alt="春节快乐！"></div><p align="center"><em>春节快乐！</em></p>
 
 România Internațional
 
@@ -214,6 +214,8 @@ Su Yan (苏燕) , 09.11.2019, 11:22
 
 星期四是在锡比乌市举行的第26届题为《阿斯特拉》国际纪录片电影节（AFF）的第五天，该电影节于10月19日授予奖项，20日星期日闭幕。来自国内外的纪录片制片人跟专家参加本届电影节。共有数百个活动将在锡比乌古城里的9个放映厅举行。
 
+<div align="center"><img src="https://www.rri.ro/wp-content/uploads/2023/10/confucian-dream-2.jpeg" alt="《阿斯特拉》国际纪录片电影节（AFF）的第五天"></div><p align="center"><em>《阿斯特拉》国际纪录片电影节（AFF）的第五天</em></p>
+
 Serban Toader (谢芦宾) , 18.10.2019, 14:16
 
 来自世界各地的导演跟专家也参加映后讨论会。本届电影节将举行12个项目，内容涉及到当代社会的主要问题。其中也包括题为《未知的中国》项目，共有3部影片在此首映：女导演王男栿指导的《一个孩子的国家》、Inigo Westmeier指导的《龙之女》以及女导演 李米杰 指导的《孔子梦》。
@@ -275,6 +277,8 @@ Su Yan (苏燕) , 21.09.2019, 11:00
 *2019-09-19 10:19｜Serban Toader (谢芦宾)*
 
 今年 10月份罗马尼亚与中国庆祝建交 70周年。罗马尼亚国际广播电台的汉语编辑部也庆贺成立 20周年，我们是 1999年10月1日成立的。
+
+<div align="center"><img src="https://www.rri.ro/wp-content/uploads/2023/10/ro-cn.jpg" alt="罗中关系"></div><p align="center"><em>罗中关系</em></p>
 
 Serban Toader (谢芦宾) , 19.09.2019, 13:19
 

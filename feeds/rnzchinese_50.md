@@ -1,170 +1,70 @@
-### 因涉嫌向外国政府泄露敏感信息，华裔前公务员经四年调查后被解职
+### 数据预测南岛将在未来几十年间出现人口多样性大幅增长
 
-*2026-12-15 15:59｜RNZ | Te Reo Irirangi o Aotearoa*
+*2026-12-16 09:47｜RNZ | Te Reo Irirangi o Aotearoa*
 
-在经历长达四年的全薪停职调查后，一名受新西兰安全情报局（NZSIS）指控"对新西兰国家安全构成持续威胁"的高级公务员现已被解职，不再受雇于公共服务委员会（PSC）。该委员会向RNZ证实，与前雇员Yuan Zhao（Jason Zhao）的雇佣关系已经解除，目前他已不再为该委员会工作。
+Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3228214
 
-Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3223376
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--NSuAkL-Q--/w_32/f_auto/q_auto:eco/4JQECDT_morning_report_internal_cover_2026_png?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Lm5nmqjM--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JMUGM4_sam_sherwood_profile_photo_june_2026_png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--HmeeovbK--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4KPH1FV_census02_jpg?w=800&ssl=1&quality=75" alt="Stylised illustration of different people standing on a map of Aotearoa."></div><p align="center"><em>Stylised illustration of different people standing on a map of Aotearoa.</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--ZjUN42L6--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JDSOBP_Zhao_png&q=75" alt="Yuan Zhao, also known as Jason Zhao, is no longer employed by the Public Service Commission."></div><p align="center"><em>Yuan Zhao, also known as Jason Zhao, is no longer employed by the Public Service Commission.</em></p>
+Photo credit: RNZ
 
-Caption: 公共服务委员会已经解除了与Yuan Zhao（Jason Zhao）的雇佣关系。 Photo credit: Givealittle
+一份报告指出，新西兰人口多样性正在增长，不过有些新西兰人可能并不欢迎这一变化。
 
-不过，有关该名前雇员在受雇期间工作情况的问题，委员会将以【官方信息公开法】（OIA）流程为准。
+报告显示，预计到2048年，亚裔人口将占到新西兰总人口的33%，而这一比例在2023年为19%；同样，2023年时奥克兰的亚裔人口比例为33%，但预计到2048年，将有51%的奥克兰居民认同自己是亚裔。
 
-安情局一名发言人对RNZ表示，该局"惯例做法是不就涉及特定个人的可能属于（或不属于）情报行动的事项进行说明"。
+在相同统计预测周期内，其他亚裔人口比例显著增长的地区包括怀卡托（从14%增长至27%）和惠灵顿（从16%增长至29%）。
 
-公共服务委员会与Zhao之间的纠纷于今年8月时在惠灵顿劳动仲裁法庭开庭审理，当时Zhao向该法庭申请针对其雇主的一项临时禁令。
+相关地区的人口多样性增长由自然增长和净移民共同推动。
 
-法官Joanna Holden在8月18日的裁决中回溯了整起事件的经过。
+Simplicity经济学家Shamubeel Eaqub表示，未来20年到30年间，像南岛这种人口结构相对单一的地区将迎来多样性的大幅增长。
 
-Zhao在2021年8月起入职公共服务委员会，职位是高级数据分析师。在加入委员会之前，他已经有18年在其他政府部门工作的从业经历。
+"问题在于，有些地方还没有接受这个趋势。"
 
-裁决中称，公共服务委员会于2022年10月收到安全情报局的通报，称该局正在调查的一起国家安全事件与Zhao有关。
+Eaqub在海伦克拉克基金会2026年有关社会凝聚力的报告中表示，尽管新西兰人对移民的态度有所不同，但总体来说是非常包容的。
 
-"安情局判断，Zhao先生的活动对新西兰国家安全构成了持续性威胁，同时也给公共服务委员会造成了内部威胁。"
+"我们有超过三分之二的人认为多元文化主义对新西兰有益，但同时也可能认为移民无法对社会产生正面影响，或者认为移民无法成为好的公民。"
 
-据悉，相关安全调查与Zhao此前在其他政府部门工作时的职务行为有关。
+"我认为这其中确实存在种族歧视因素，因为当我们问到移民的具体来源的问题时，受访对象会说，我们喜欢澳大利亚和英国的移民，但不太喜欢中国或印度的移民。"
 
-"简单来说，安情局判断，Zhao先生此前在其他政府部门工作期间曾主动向外国政府透露并报告了需要其职务权限才能获得的内部观点和信息，以及从事的活动。"
+Eaqub表示，任何族群中都存在歧视或排外的情况，但追其原因可能是由于贫困、政治观点和年龄导致的。
 
-2022年10月20日，安情局在惠灵顿机场就相关国安事务对Zhao进行了问询。
+"当你发现自己无论怎么努力工作，哪怕打多份工都没办法改善生活，但与此同时大量的新移民不断涌入的时候，就很容易把矛头指向这些新来的人。"他说。
 
-"安情局报告称，此次问询中，Zhao先生交代了自己与该外国政府多名官方代表存在社交往来，但表示自己从未与这些人讨论过工作问题。"
+这份2026年报告指出，"经济情况困难的群体比宽裕群体或富裕群体更有可能认为移民规模过高，三者持此观点的比例分别为49%、32%、26%。"
 
-安情局还表示，Zhao曾主动表示愿意切断与该外国政府所有官方代表之间的联系。
+不过他表示，随着时间推移，人们会越来越包容。
 
-在对其进行问询的同一天，公共服务委员会也收到了该局有关国安事件的通报。委员会表示，当时这名员工的工作邮件、IT权限、门禁权限都受到了限制，且委员会考虑对其做出停职处理。
+"Balclutha就是一个很好的例子，这个镇的第二语言是萨摩亚语。"
 
-委员会当时就停职处理征求了Zhao本人的意见，他本人表示不予评论。
+"过去10到15年里，像Clutha这类地区持续增长，就业机会、住房都越来越多，所以当有新移民来到这里时，当地人不会觉得自己的机会被外人抢走了，而是会觉得这些新移民在给当地做贡献。"
 
-第二天，公共服务委员会对Zhao采取了全薪停职措施，同时展开内部调查。
+"因此，要确保本地人的机会得到保障，才能确保新移民不会被另眼相看。因为对于新西兰许多地方来说，我们确实需要人口增长，因为随着人口老龄化，我们的实际人口正在减少。"
 
-2022年12月，委员会向安情局询问，有关对其一名员工开展的国家安全风险的调查评估，是否可以进一步提供相关的非机密信息。
+他表示，对于地方社区来说，在当地园林、教堂、体育场馆等共识性社区公共空间长期持续进行深入的交流互动是一种行之有效的方法。
 
-"安情局表示无法透露与评估有关的信息，因为揭秘这些信息可能造成安全、国防以及外交方面的损害。不过该局对评估结果高度确信，即Zhao先生的确对新西兰国家安全构成持续性威胁，同时也对委员会构成内部威胁。"
+"一旦我们意识到不同族群之间的共同之处，我们就看到了人性中的共同之处。"
 
-Zhao随后就安情局此次调查向情报与安全监察总长（IGIS）发起投诉。
+不过他提醒道，这种情况不会自行发生，并且他最担忧的是新西兰的政治风向。
 
-2023年1月，他首次向公共服务委员会提出个人申诉，称雇主不公正的对待损害了他的权益。
-
-"申诉内容包括公共服务委员会对Zhao先生作出的停职决定，以及委员会正在进行的调查。"
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--pMp4KAd3--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4OJN6VA_copyright_image_96096&q=75" alt="People wait at Wellington airport after foul weather forced the cancellation and delay of dozens of flights."></div><p align="center"><em>People wait at Wellington airport after foul weather forced the cancellation and delay of dozens of flights.</em></p>
-
-2022年10月10日，新西兰安全情报局在惠灵顿国际机场对Zhao进行国安问询。 RNZ / Rebekah Parsons-King
-
-2022年10月10日，新西兰安全情报局在惠灵顿国际机场对Zhao进行国安问询。
-
-RNZ / Rebekah Parsons-King
-
-Holden法官称，公共服务委员会在2023年1月注意到，Zhao在众筹捐款网站Givealittle上发起了一个名为"伸张正义"（fight for justice）的页面。
-
-这个众筹页面中描述了他被安情局扣留的经历，同时还提到他"是公共服务委员会当中唯一一名出生于中国的移民雇员。"
-
-"安情局指控我的那些事情，我从来没做过，我自2006年入籍以来，始终对新西兰保持忠诚。"
-
-据悉，众筹页面的目的是为了筹集律师费以及未来可能产生的法律费用，还有持续支出的医疗费用。
-
-公共服务委员会就该页面向Zhao表达了关切，称其行为可能违反了委员会关于尚未结束的调查应予保密的指示。
-
-此外，该页面信息中包含了一段直接摘自安情局"保密简报"的内容，并且页面上陈述的内容对安情局和雇主均持批评态度。
-
-"委员会认为，Zhao先生在Givealittle募捐的行为可能违反了委员会政策或行为准则中规定的受雇义务。"
-
-裁决中还披露称，2023年3月，此案曾受到媒体关注。
-
-相关报道援引了中国驻新西兰大使馆的回应，称针对Zhao的指控的"最终目的是抹黑和攻击中国"。
-
-2023年4月，委员会完成了其内部雇佣关系调查，并将调查结果提交给委员会副专员Heather Baggott。
-
-Baggott随后在当年5月时书面通知Zhao，称对他的纪律处分调查中包含两个方面的问题。
-
-一方面是安情局此前提出的国安风险相关事项，另一方面是Zhao自行在公共平台筹款以及在媒体上发言的相关事项。Baggott要求与Zhao进行当面谈话。
-
-据悉，2023年5月18日，Zhao的律师向公共服务委员会提出一系列关切，其中包括委员会向Zhao披露的信息是否充分，以及委员会似乎急于得出内部结论，而不是等安全部门报告确定后再做决定。
-
-委员会同意推迟纪律处分会议，直至委员会就Zhao要求获取其所掌握的所有与本人有关的信息作出回应。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--2SdtDrMm--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4KBSJG4_250218_Public_service_comm_5_jpg&q=75" alt="Public service commission"></div><p align="center"><em>Public service commission</em></p>
-
-Yuan Zhao目前已经不再受雇于公共服务委员会。 RNZ / Samuel Rillstone
-
-Yuan Zhao目前已经不再受雇于公共服务委员会。
-
-RNZ / Samuel Rillstone
-
-2023年8月，Zhao提出了第二次个人申诉。
-
-此次申诉涵盖其被持续性停职、委员会决定启动纪律处分程序、为支持前述相关决定而向当事人提供的信息是否充分，以及委员会认为无需取得IGIS报告即可推进纪律处分流程的立场。
-
-随后，他还对自己因为"无法获得保密信息"导致无法回应相关指控的问题表达了担忧。
-
-2023年11月，情报与安全监察总长完成了独立外部调查。
-
-Holden法官在裁决中也引用了这份调查，调查结果认为，不支持Zhao所称的安情局缺乏正当调查理由或者存在种族歧视。
-
-此外，Zhao还就安情局提出其他进一步投诉，包括扣留他本人及家人、并强制要求他接受问询，以及扣押其电子设备的时间超出必要时限，但所有投诉均未获得支持。
-
-不过总长确实建议安情局进一步完善事前规划机制，明确应以以何种方式、在何时向雇主通报涉及其雇员的安全调查及安全风险。
-
-2023年12月，公共服务委员会提议任命一名特别辩护人来协助Zhao。
-
-"设立这个机制是为了减轻Zhao先生所担忧的自然公正原则的影响。"
-
-2025年5月，一名具备必要安全审查权限的律师获得该委任。
-
-委任条款中包括：其职责类似于法律规定中特别辩护人的职责；其报酬由公共服务委员会承担；他将通过书面形式与Zhao及其顾问沟通。在沟通过程中，政府通讯安全局GCSB将承担"监督机构"，负责安排这名律师查阅机密资料，并在给Zhao发送任何书面信息之前进行内容审查。
-
-此外，这名特别辩护人对接触到的相关涉密信息也负有保密义务，并且其所能接触的材料仅限于公共服务委员会已经掌握的材料。
-
-据悉，原计划与2026年3月举行的纪律处分会议将分成两场会议，一场为公开会议，一场为闭门会议。
-
-不过相关会议并未如期举行，并在随后改期至4月末和5月初举行。此后，该律师与政府的法律事务办公室又进行了一次会面，就对相关非涉密指控的表述如何调整进行讨论，以便让Zhao充分理解这些指控。
-
-这名律师还再次就此前在信息披露流程和程序正当性表达担忧。
-
-2026年6月，公共服务委员会告知，纪律处分会议已经被重新排期在8月3日那一周举行。
-
-"委员会当时告知Zhao先生，如果他拒绝出席公开会议，委员会将考虑综合所有相关材料就纪律处分事项作出初步决定。"
-
-Baggott称，在她就任何处理措施进行应对之前，Zhao都有机会发表意见。
-
-"不过Zhao先生已经被告知，如果Baggott女士认定他在上述任何一项或两项问题上的行为已经严重破坏了劳资双方中维系关系所需的基本信任，那么他可能要面临包括正式警告甚至解雇在内更高的纪律处分。"
-
-在Baggott告知Zhao，其雇主公共服务委员会准备继续推进程序，并初步考虑相关纪律处分之后，Zhao向劳动仲裁法庭提起诉讼，指控雇主的纪律处分程序让自己受到了不公正对待，损害了其利益，并申请临时禁令。
-
-Zhao希望借这项禁令暂时阻止雇主对他继续或进一步推进纪律处分程序，直至若干事项得到处理，其中包括委员会解决特别辩护人就机密资料提出的异议。
-
-Holden法官在权衡双方利益以及可能带来的潜在影响后，驳回了临时禁令请求。
-
-"这一判断主要基于纪律处分程序当前所处的阶段、程序已经耗费的时间以及诉讼程序结束前可能出现的延误，这将对双方产生影响。此外，还需要权衡公共服务委员会在解决此事前不得不继续保留Zhao先生的职位，同时维持其全薪停职期间所受到的影响。"
-
-法官表示，从本质上讲，本案涉及的是一名已经被全薪停职近四年的雇员是否应该继续处于停职状态的问题。
-
-"虽然Zhao先生及其法律团队（包括特别辩护人）对向Zhao先生披露的信息量、以及所披露材料的相关性和可靠性提出了担忧，但特别辩护人可以就这些问题向作为决策者的Baggott女士提交意见，而Baggott也需要对意见予以考虑。"
-
-"特别辩护人提交的意见陈述既可以包括对程序本身的担忧，比如提供的涉密材料不足的问题，也可以包括其他有权查阅的机密材料本身的内容。"
-
-法官最终认为，公共服务委员会继续推进纪律处分程序合理，对Zhao的禁令诉求不予支持。
+"我们的政治生态很大程度上是在放大分歧，而不是强调共同之处。我认为最大的挑战在于，我们感觉我们的很多行为都是对一个更加团结的社会的阻碍。"
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--x2wqlFiY--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JDSOBP_Zhao_png&q=75" alt="Yuan Zhao, also known as Jason Zhao, is no longer employed by the Public Service Commission."></div><p align="center"><em>Yuan Zhao, also known as Jason Zhao, is no longer employed by the Public Service Commission.</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--7rZ-lUZV--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JDP2W4_Junlin_png&q=75" alt="66-year-old fisherman, Junlin Zhou"></div><p align="center"><em>66-year-old fisherman, Junlin Zhou</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--onMhUdY9--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4N788F4_image_crop_85903&q=75" alt="white blank display monitor car video camera on windscreen"></div><p align="center"><em>white blank display monitor car video camera on windscreen</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--PxQffFkz--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JENXFO_261124_RNZ_generics_15_jpg&q=75" alt="RNZ"></div><p align="center"><em>RNZ</em></p>
-
-© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3223376
+© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3228214
 
 
 ---
 ### 钓友们看过来：做完这份中文测试，你的水上安全意识将大幅提高
 
-*2026-12-15 15:59｜RNZ | Te Reo Irirangi o Aotearoa*
+*2026-12-15 16:01｜RNZ | Te Reo Irirangi o Aotearoa*
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3223378
 
@@ -260,9 +160,169 @@ Scanlon说："如果你对自己的游泳能力没有信心，或者无法仰面
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--onMhUdY9--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4N788F4_image_crop_85903&q=75" alt="white blank display monitor car video camera on windscreen"></div><p align="center"><em>white blank display monitor car video camera on windscreen</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--PxQffFkz--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JENXFO_261124_RNZ_generics_15_jpg&q=75" alt="RNZ"></div><p align="center"><em>RNZ</em></p>
-
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3223378
+
+
+---
+### 因涉嫌向外国政府泄露敏感信息，华裔前公务员经四年调查后被解职
+
+*2026-12-15 15:59｜RNZ | Te Reo Irirangi o Aotearoa*
+
+在经历长达四年的全薪停职调查后，一名受新西兰安全情报局（NZSIS）指控"对新西兰国家安全构成持续威胁"的高级公务员现已被解职，不再受雇于公共服务委员会（PSC）。该委员会向RNZ证实，与前雇员Yuan Zhao（Jason Zhao）的雇佣关系已经解除，目前他已不再为该委员会工作。
+
+Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3223376
+
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--Lm5nmqjM--/w_32/f_auto/q_auto:eco/4JMUGM4_sam_sherwood_profile_photo_june_2026_png?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--ZjUN42L6--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JDSOBP_Zhao_png?w=800&ssl=1&quality=75" alt="Yuan Zhao, also known as Jason Zhao, is no longer employed by the Public Service Commission."></div><p align="center"><em>Yuan Zhao, also known as Jason Zhao, is no longer employed by the Public Service Commission.</em></p>
+
+Caption: 公共服务委员会已经解除了与Yuan Zhao（Jason Zhao）的雇佣关系。 Photo credit: Givealittle
+
+不过，有关该名前雇员在受雇期间工作情况的问题，委员会将以【官方信息公开法】（OIA）流程为准。
+
+安情局一名发言人对RNZ表示，该局"惯例做法是不就涉及特定个人的可能属于（或不属于）情报行动的事项进行说明"。
+
+公共服务委员会与Zhao之间的纠纷于今年8月时在惠灵顿劳动仲裁法庭开庭审理，当时Zhao向该法庭申请针对其雇主的一项临时禁令。
+
+法官Joanna Holden在8月18日的裁决中回溯了整起事件的经过。
+
+Zhao在2021年8月起入职公共服务委员会，职位是高级数据分析师。在加入委员会之前，他已经有18年在其他政府部门工作的从业经历。
+
+裁决中称，公共服务委员会于2022年10月收到安全情报局的通报，称该局正在调查的一起国家安全事件与Zhao有关。
+
+"安情局判断，Zhao先生的活动对新西兰国家安全构成了持续性威胁，同时也给公共服务委员会造成了内部威胁。"
+
+据悉，相关安全调查与Zhao此前在其他政府部门工作时的职务行为有关。
+
+"简单来说，安情局判断，Zhao先生此前在其他政府部门工作期间曾主动向外国政府透露并报告了需要其职务权限才能获得的内部观点和信息，以及从事的活动。"
+
+2022年10月20日，安情局在惠灵顿机场就相关国安事务对Zhao进行了问询。
+
+"安情局报告称，此次问询中，Zhao先生交代了自己与该外国政府多名官方代表存在社交往来，但表示自己从未与这些人讨论过工作问题。"
+
+安情局还表示，Zhao曾主动表示愿意切断与该外国政府所有官方代表之间的联系。
+
+在对其进行问询的同一天，公共服务委员会也收到了该局有关国安事件的通报。委员会表示，当时这名员工的工作邮件、IT权限、门禁权限都受到了限制，且委员会考虑对其做出停职处理。
+
+委员会当时就停职处理征求了Zhao本人的意见，他本人表示不予评论。
+
+第二天，公共服务委员会对Zhao采取了全薪停职措施，同时展开内部调查。
+
+2022年12月，委员会向安情局询问，有关对其一名员工开展的国家安全风险的调查评估，是否可以进一步提供相关的非机密信息。
+
+"安情局表示无法透露与评估有关的信息，因为揭秘这些信息可能造成安全、国防以及外交方面的损害。不过该局对评估结果高度确信，即Zhao先生的确对新西兰国家安全构成持续性威胁，同时也对委员会构成内部威胁。"
+
+Zhao随后就安情局此次调查向情报与安全监察总长（IGIS）发起投诉。
+
+2023年1月，他首次向公共服务委员会提出个人申诉，称雇主不公正的对待损害了他的权益。
+
+"申诉内容包括公共服务委员会对Zhao先生作出的停职决定，以及委员会正在进行的调查。"
+
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--pMp4KAd3--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4OJN6VA_copyright_image_96096?w=800&ssl=1&quality=75" alt="People wait at Wellington airport after foul weather forced the cancellation and delay of dozens of flights."></div><p align="center"><em>People wait at Wellington airport after foul weather forced the cancellation and delay of dozens of flights.</em></p>
+
+2022年10月10日，新西兰安全情报局在惠灵顿国际机场对Zhao进行国安问询。 RNZ / Rebekah Parsons-King
+
+2022年10月10日，新西兰安全情报局在惠灵顿国际机场对Zhao进行国安问询。
+
+RNZ / Rebekah Parsons-King
+
+Holden法官称，公共服务委员会在2023年1月注意到，Zhao在众筹捐款网站Givealittle上发起了一个名为"伸张正义"（fight for justice）的页面。
+
+这个众筹页面中描述了他被安情局扣留的经历，同时还提到他"是公共服务委员会当中唯一一名出生于中国的移民雇员。"
+
+"安情局指控我的那些事情，我从来没做过，我自2006年入籍以来，始终对新西兰保持忠诚。"
+
+据悉，众筹页面的目的是为了筹集律师费以及未来可能产生的法律费用，还有持续支出的医疗费用。
+
+公共服务委员会就该页面向Zhao表达了关切，称其行为可能违反了委员会关于尚未结束的调查应予保密的指示。
+
+此外，该页面信息中包含了一段直接摘自安情局"保密简报"的内容，并且页面上陈述的内容对安情局和雇主均持批评态度。
+
+"委员会认为，Zhao先生在Givealittle募捐的行为可能违反了委员会政策或行为准则中规定的受雇义务。"
+
+裁决中还披露称，2023年3月，此案曾受到媒体关注。
+
+相关报道援引了中国驻新西兰大使馆的回应，称针对Zhao的指控的"最终目的是抹黑和攻击中国"。
+
+2023年4月，委员会完成了其内部雇佣关系调查，并将调查结果提交给委员会副专员Heather Baggott。
+
+Baggott随后在当年5月时书面通知Zhao，称对他的纪律处分调查中包含两个方面的问题。
+
+一方面是安情局此前提出的国安风险相关事项，另一方面是Zhao自行在公共平台筹款以及在媒体上发言的相关事项。Baggott要求与Zhao进行当面谈话。
+
+据悉，2023年5月18日，Zhao的律师向公共服务委员会提出一系列关切，其中包括委员会向Zhao披露的信息是否充分，以及委员会似乎急于得出内部结论，而不是等安全部门报告确定后再做决定。
+
+委员会同意推迟纪律处分会议，直至委员会就Zhao要求获取其所掌握的所有与本人有关的信息作出回应。
+
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--2SdtDrMm--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4KBSJG4_250218_Public_service_comm_5_jpg?w=800&ssl=1&quality=75" alt="Public service commission"></div><p align="center"><em>Public service commission</em></p>
+
+Yuan Zhao目前已经不再受雇于公共服务委员会。 RNZ / Samuel Rillstone
+
+Yuan Zhao目前已经不再受雇于公共服务委员会。
+
+RNZ / Samuel Rillstone
+
+2023年8月，Zhao提出了第二次个人申诉。
+
+此次申诉涵盖其被持续性停职、委员会决定启动纪律处分程序、为支持前述相关决定而向当事人提供的信息是否充分，以及委员会认为无需取得IGIS报告即可推进纪律处分流程的立场。
+
+随后，他还对自己因为"无法获得保密信息"导致无法回应相关指控的问题表达了担忧。
+
+2023年11月，情报与安全监察总长完成了独立外部调查。
+
+Holden法官在裁决中也引用了这份调查，调查结果认为，不支持Zhao所称的安情局缺乏正当调查理由或者存在种族歧视。
+
+此外，Zhao还就安情局提出其他进一步投诉，包括扣留他本人及家人、并强制要求他接受问询，以及扣押其电子设备的时间超出必要时限，但所有投诉均未获得支持。
+
+不过总长确实建议安情局进一步完善事前规划机制，明确应以以何种方式、在何时向雇主通报涉及其雇员的安全调查及安全风险。
+
+2023年12月，公共服务委员会提议任命一名特别辩护人来协助Zhao。
+
+"设立这个机制是为了减轻Zhao先生所担忧的自然公正原则的影响。"
+
+2025年5月，一名具备必要安全审查权限的律师获得该委任。
+
+委任条款中包括：其职责类似于法律规定中特别辩护人的职责；其报酬由公共服务委员会承担；他将通过书面形式与Zhao及其顾问沟通。在沟通过程中，政府通讯安全局GCSB将承担"监督机构"，负责安排这名律师查阅机密资料，并在给Zhao发送任何书面信息之前进行内容审查。
+
+此外，这名特别辩护人对接触到的相关涉密信息也负有保密义务，并且其所能接触的材料仅限于公共服务委员会已经掌握的材料。
+
+据悉，原计划与2026年3月举行的纪律处分会议将分成两场会议，一场为公开会议，一场为闭门会议。
+
+不过相关会议并未如期举行，并在随后改期至4月末和5月初举行。此后，该律师与政府的法律事务办公室又进行了一次会面，就对相关非涉密指控的表述如何调整进行讨论，以便让Zhao充分理解这些指控。
+
+这名律师还再次就此前在信息披露流程和程序正当性表达担忧。
+
+2026年6月，公共服务委员会告知，纪律处分会议已经被重新排期在8月3日那一周举行。
+
+"委员会当时告知Zhao先生，如果他拒绝出席公开会议，委员会将考虑综合所有相关材料就纪律处分事项作出初步决定。"
+
+Baggott称，在她就任何处理措施进行应对之前，Zhao都有机会发表意见。
+
+"不过Zhao先生已经被告知，如果Baggott女士认定他在上述任何一项或两项问题上的行为已经严重破坏了劳资双方中维系关系所需的基本信任，那么他可能要面临包括正式警告甚至解雇在内更高的纪律处分。"
+
+在Baggott告知Zhao，其雇主公共服务委员会准备继续推进程序，并初步考虑相关纪律处分之后，Zhao向劳动仲裁法庭提起诉讼，指控雇主的纪律处分程序让自己受到了不公正对待，损害了其利益，并申请临时禁令。
+
+Zhao希望借这项禁令暂时阻止雇主对他继续或进一步推进纪律处分程序，直至若干事项得到处理，其中包括委员会解决特别辩护人就机密资料提出的异议。
+
+Holden法官在权衡双方利益以及可能带来的潜在影响后，驳回了临时禁令请求。
+
+"这一判断主要基于纪律处分程序当前所处的阶段、程序已经耗费的时间以及诉讼程序结束前可能出现的延误，这将对双方产生影响。此外，还需要权衡公共服务委员会在解决此事前不得不继续保留Zhao先生的职位，同时维持其全薪停职期间所受到的影响。"
+
+法官表示，从本质上讲，本案涉及的是一名已经被全薪停职近四年的雇员是否应该继续处于停职状态的问题。
+
+"虽然Zhao先生及其法律团队（包括特别辩护人）对向Zhao先生披露的信息量、以及所披露材料的相关性和可靠性提出了担忧，但特别辩护人可以就这些问题向作为决策者的Baggott女士提交意见，而Baggott也需要对意见予以考虑。"
+
+"特别辩护人提交的意见陈述既可以包括对程序本身的担忧，比如提供的涉密材料不足的问题，也可以包括其他有权查阅的机密材料本身的内容。"
+
+法官最终认为，公共服务委员会继续推进纪律处分程序合理，对Zhao的禁令诉求不予支持。
+
+您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--7rZ-lUZV--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JDP2W4_Junlin_png&q=75" alt="66-year-old fisherman, Junlin Zhou"></div><p align="center"><em>66-year-old fisherman, Junlin Zhou</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--onMhUdY9--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4N788F4_image_crop_85903&q=75" alt="white blank display monitor car video camera on windscreen"></div><p align="center"><em>white blank display monitor car video camera on windscreen</em></p>
+
+© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3223376
 
 
 ---
@@ -274,7 +334,7 @@ Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--PxIzviKT--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JLOMOY_susan_edmunds_profile_tight_2026_png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--YpM83ZL_--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4N788F4_image_crop_85903&q=75" alt="white blank display monitor car video camera on windscreen"></div><p align="center"><em>white blank display monitor car video camera on windscreen</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--YpM83ZL_--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4N788F4_image_crop_85903?w=800&ssl=1&quality=75" alt="white blank display monitor car video camera on windscreen"></div><p align="center"><em>white blank display monitor car video camera on windscreen</em></p>
 
 Caption: 新西兰车主很快将不再需要张贴纸质路税标签。 Photo credit: 123RF
 
@@ -296,55 +356,11 @@ Caption: 新西兰车主很快将不再需要张贴纸质路税标签。 Photo c
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--x2wqlFiY--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JDSOBP_Zhao_png&q=75" alt="Yuan Zhao, also known as Jason Zhao, is no longer employed by the Public Service Commission."></div><p align="center"><em>Yuan Zhao, also known as Jason Zhao, is no longer employed by the Public Service Commission.</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--x2wqlFiY--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDSOBP_Zhao_png?w=800&ssl=1&quality=75" alt="Yuan Zhao, also known as Jason Zhao, is no longer employed by the Public Service Commission."></div><p align="center"><em>Yuan Zhao, also known as Jason Zhao, is no longer employed by the Public Service Commission.</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--7rZ-lUZV--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JDP2W4_Junlin_png&q=75" alt="66-year-old fisherman, Junlin Zhou"></div><p align="center"><em>66-year-old fisherman, Junlin Zhou</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--PxQffFkz--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JENXFO_261124_RNZ_generics_15_jpg&q=75" alt="RNZ"></div><p align="center"><em>RNZ</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--7rZ-lUZV--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDP2W4_Junlin_png?w=800&ssl=1&quality=75" alt="66-year-old fisherman, Junlin Zhou"></div><p align="center"><em>66-year-old fisherman, Junlin Zhou</em></p>
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3221859%2F3
-
-
----
-### 警方暂停华裔失踪老人搜救，称将根据已有信息判断下一步搜救方向
-
-*2026-12-15 11:00｜RNZ | Te Reo Irirangi o Aotearoa*
-
-Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3222231
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--0z49QwZy--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JDP2W4_Junlin_png&q=75" alt="66-year-old fisherman, Junlin Zhou"></div><p align="center"><em>66-year-old fisherman, Junlin Zhou</em></p>
-
-Caption: Junlin Zhou. Photo credit: Supplied
-
-警方表示，在Castle Hill对华裔老人Junlin Zhou的搜索行动暂时停止。
-
-这名66岁的基督城钓鱼爱好者于11月28日外出钓鱼后至今未归。
-
-警长Shane Turner在本周二表示，警方之所以暂停，是因为需要分析此前搜索行动中掌握的包括搜救队提供的卫星定位在内的各类数据，这决定了下一步搜救方向。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--PajjjH0k--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JDN2VJ_934771504_4737160896612812_1596535025067252643_n_jpg&q=75" alt="Volunteers have come out in force to support the Police Search and Rescue operation currently running in the Castle Hill area looking for missing man Junlin. The search is entering its fourth day, and Police have grave concerns for the missing fisherman but still hold out hope for his safe return. A helicopter was contracted to search an area of interest today while specialised canyon teams scoured the more complicated water courses and expert kayakers paddled the heavy flow streams. Land-based search teams along with dogs continued to push into dense scrub and low flow streams looking for signs of Junlin. The search will continue tomorrow with drone teams assisting the management team to aerially clear some difficult terrain. We continue to appeal for information around Junlin’s disappearance. If you have any information that can help locate Junlin, such as CCTV, any sightings of him or his orange Toyota Hilux in the area around 28 November, please contact Police on 105. Please reference file number 261208/9"></div><p align="center"><em>Volunteers have come out in force to support the Police Search and Rescue operation currently running in the Castle Hill area looking for missing man Junlin. The search is entering its fourth day, and Police have grave concerns for the missing fisherman but still hold out hope for his safe return. A helicopter was contracted to search an area of interest today while specialised canyon teams scoured the more complicated water courses and expert kayakers paddled the heavy flow streams. Land-based search teams along with dogs continued to push into dense scrub and low flow streams looking for signs of Junlin. The search will continue tomorrow with drone teams assisting the management team to aerially clear some difficult terrain. We continue to appeal for information around Junlin’s disappearance. If you have any information that can help locate Junlin, such as CCTV, any sightings of him or his orange Toyota Hilux in the area around 28 November, please contact Police on 105. Please reference file number 261208/9</em></p>
-
-Supplied / Police Supplied / Police
-
-本周一时，警方使用了无人机和搜救犬小队，但没有收获。
-
-Turner表示，警方正竭尽全力争取最好结果，但恶劣的天气状况对河流沿岸的搜索工作造成了困难。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--e_p23jFn--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JDN2VJ_935467454_1449726133814555_1915668367339199988_n_jpg&q=75" alt="Volunteers have come out in force to support the Police Search and Rescue operation currently running in the Castle Hill area looking for missing man Junlin. The search is entering its fourth day, and Police have grave concerns for the missing fisherman but still hold out hope for his safe return. A helicopter was contracted to search an area of interest today while specialised canyon teams scoured the more complicated water courses and expert kayakers paddled the heavy flow streams. Land-based search teams along with dogs continued to push into dense scrub and low flow streams looking for signs of Junlin. The search will continue tomorrow with drone teams assisting the management team to aerially clear some difficult terrain. We continue to appeal for information around Junlin’s disappearance. If you have any information that can help locate Junlin, such as CCTV, any sightings of him or his orange Toyota Hilux in the area around 28 November, please contact Police on 105. Please reference file number 261208/9"></div>
-
-他还对参与此次搜救行动的志愿者表示感谢。
-
-"我们呼吁任何有线索的人，包括监控录像、或看到过Junlin的车的线索，请大家拨打105报警电话，并引用案件号261208/9249向警方提供线索。"
-
-您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--x2wqlFiY--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JDSOBP_Zhao_png&q=75" alt="Yuan Zhao, also known as Jason Zhao, is no longer employed by the Public Service Commission."></div><p align="center"><em>Yuan Zhao, also known as Jason Zhao, is no longer employed by the Public Service Commission.</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--onMhUdY9--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4N788F4_image_crop_85903&q=75" alt="white blank display monitor car video camera on windscreen"></div><p align="center"><em>white blank display monitor car video camera on windscreen</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--PxQffFkz--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JENXFO_261124_RNZ_generics_15_jpg&q=75" alt="RNZ"></div><p align="center"><em>RNZ</em></p>
-
-© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3222231
 
 
 ---
@@ -509,6 +525,8 @@ MERICS发现，中国的人形机器人产业在开发机器人智能方面严�
 张教授说，中国目前在硬件工程、供应链和快速商业化方面具有优势，而美国则拥有先进的AI芯片、基础模型和前沿研究。
 
 "这些优势既不是排他的，也不是一成不变的，"她说。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs---tmT7lJJ--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NMTL7M_image_crop_67792&q=75" alt="Credit card payment EFTPOS"></div><p align="center"><em>Credit card payment EFTPOS</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Vo4XfMqK--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JJ0EDM_Lok_Fung_Lorrence_Li_jpg&q=75" alt="Ellerslie double-murder trial begins"></div><p align="center"><em>Ellerslie double-murder trial begins</em></p>
 
@@ -732,8 +750,6 @@ RNZ（Radio New Zealand）是新西兰法定的民防应急广播电台，当紧
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--7rZ-lUZV--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JDP2W4_Junlin_png&q=75" alt="66-year-old fisherman, Junlin Zhou"></div><p align="center"><em>66-year-old fisherman, Junlin Zhou</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--onMhUdY9--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4N788F4_image_crop_85903&q=75" alt="white blank display monitor car video camera on windscreen"></div><p align="center"><em>white blank display monitor car video camera on windscreen</em></p>
-
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/559615
 
 
@@ -784,9 +800,47 @@ RNZ亚裔社区版块所发布的内容，也提供给新西兰全国各地和�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--7rZ-lUZV--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JDP2W4_Junlin_png&q=75" alt="66-year-old fisherman, Junlin Zhou"></div><p align="center"><em>66-year-old fisherman, Junlin Zhou</em></p>
 
+© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/494063%2Frnz
+
+
+---
+### 警方暂停华裔失踪老人搜救，称将根据已有信息判断下一步搜救方向
+
+*2026-12-15 11:00｜RNZ | Te Reo Irirangi o Aotearoa*
+
+Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3222231
+
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--0z49QwZy--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JDP2W4_Junlin_png?w=800&ssl=1&quality=75" alt="66-year-old fisherman, Junlin Zhou"></div><p align="center"><em>66-year-old fisherman, Junlin Zhou</em></p>
+
+Caption: Junlin Zhou. Photo credit: Supplied
+
+警方表示，在Castle Hill对华裔老人Junlin Zhou的搜索行动暂时停止。
+
+这名66岁的基督城钓鱼爱好者于11月28日外出钓鱼后至今未归。
+
+警长Shane Turner在本周二表示，警方之所以暂停，是因为需要分析此前搜索行动中掌握的包括搜救队提供的卫星定位在内的各类数据，这决定了下一步搜救方向。
+
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--PajjjH0k--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JDN2VJ_934771504_4737160896612812_1596535025067252643_n_jpg?w=800&ssl=1&quality=75" alt="Volunteers have come out in force to support the Police Search and Rescue operation currently running in the Castle Hill area looking for missing man Junlin. The search is entering its fourth day, and Police have grave concerns for the missing fisherman but still hold out hope for his safe return. A helicopter was contracted to search an area of interest today while specialised canyon teams scoured the more complicated water courses and expert kayakers paddled the heavy flow streams. Land-based search teams along with dogs continued to push into dense scrub and low flow streams looking for signs of Junlin. The search will continue tomorrow with drone teams assisting the management team to aerially clear some difficult terrain. We continue to appeal for information around Junlin’s disappearance. If you have any information that can help locate Junlin, such as CCTV, any sightings of him or his orange Toyota Hilux in the area around 28 November, please contact Police on 105. Please reference file number 261208/9"></div><p align="center"><em>Volunteers have come out in force to support the Police Search and Rescue operation currently running in the Castle Hill area looking for missing man Junlin. The search is entering its fourth day, and Police have grave concerns for the missing fisherman but still hold out hope for his safe return. A helicopter was contracted to search an area of interest today while specialised canyon teams scoured the more complicated water courses and expert kayakers paddled the heavy flow streams. Land-based search teams along with dogs continued to push into dense scrub and low flow streams looking for signs of Junlin. The search will continue tomorrow with drone teams assisting the management team to aerially clear some difficult terrain. We continue to appeal for information around Junlin’s disappearance. If you have any information that can help locate Junlin, such as CCTV, any sightings of him or his orange Toyota Hilux in the area around 28 November, please contact Police on 105. Please reference file number 261208/9</em></p>
+
+Supplied / Police Supplied / Police
+
+本周一时，警方使用了无人机和搜救犬小队，但没有收获。
+
+Turner表示，警方正竭尽全力争取最好结果，但恶劣的天气状况对河流沿岸的搜索工作造成了困难。
+
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--e_p23jFn--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JDN2VJ_935467454_1449726133814555_1915668367339199988_n_jpg?w=800&ssl=1&quality=75" alt="Volunteers have come out in force to support the Police Search and Rescue operation currently running in the Castle Hill area looking for missing man Junlin. The search is entering its fourth day, and Police have grave concerns for the missing fisherman but still hold out hope for his safe return. A helicopter was contracted to search an area of interest today while specialised canyon teams scoured the more complicated water courses and expert kayakers paddled the heavy flow streams. Land-based search teams along with dogs continued to push into dense scrub and low flow streams looking for signs of Junlin. The search will continue tomorrow with drone teams assisting the management team to aerially clear some difficult terrain. We continue to appeal for information around Junlin’s disappearance. If you have any information that can help locate Junlin, such as CCTV, any sightings of him or his orange Toyota Hilux in the area around 28 November, please contact Police on 105. Please reference file number 261208/9"></div>
+
+他还对参与此次搜救行动的志愿者表示感谢。
+
+"我们呼吁任何有线索的人，包括监控录像、或看到过Junlin的车的线索，请大家拨打105报警电话，并引用案件号261208/9249向警方提供线索。"
+
+您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--x2wqlFiY--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JDSOBP_Zhao_png&q=75" alt="Yuan Zhao, also known as Jason Zhao, is no longer employed by the Public Service Commission."></div><p align="center"><em>Yuan Zhao, also known as Jason Zhao, is no longer employed by the Public Service Commission.</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--onMhUdY9--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4N788F4_image_crop_85903&q=75" alt="white blank display monitor car video camera on windscreen"></div><p align="center"><em>white blank display monitor car video camera on windscreen</em></p>
 
-© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/494063%2Frnz
+© RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3222231
 
 
 ---
@@ -798,9 +852,9 @@ RNZ亚裔社区版块所发布的内容，也提供给新西兰全国各地和�
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3210301%2Frnz
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--f9Kktafz--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JM8EXH_craig_mcculloch_2_profile_tight_2026_png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--f9Kktafz--/w_32/f_auto/q_auto:eco/4JM8EXH_craig_mcculloch_2_profile_tight_2026_png?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--AhqnQu5t--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JENXFO_261124_RNZ_generics_15_jpg&q=75" alt="RNZ"></div><p align="center"><em>RNZ</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--AhqnQu5t--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JENXFO_261124_RNZ_generics_15_jpg?w=800&ssl=1&quality=75" alt="RNZ"></div><p align="center"><em>RNZ</em></p>
 
 Photo credit: RNZ / Samuel Rillstone
 
@@ -840,11 +894,9 @@ Etū工会总监Amy Hansen呼吁下届政府妥善处理RNZ的预算问题。
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--x2wqlFiY--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JDSOBP_Zhao_png&q=75" alt="Yuan Zhao, also known as Jason Zhao, is no longer employed by the Public Service Commission."></div><p align="center"><em>Yuan Zhao, also known as Jason Zhao, is no longer employed by the Public Service Commission.</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--x2wqlFiY--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDSOBP_Zhao_png?w=800&ssl=1&quality=75" alt="Yuan Zhao, also known as Jason Zhao, is no longer employed by the Public Service Commission."></div><p align="center"><em>Yuan Zhao, also known as Jason Zhao, is no longer employed by the Public Service Commission.</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--7rZ-lUZV--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JDP2W4_Junlin_png&q=75" alt="66-year-old fisherman, Junlin Zhou"></div><p align="center"><em>66-year-old fisherman, Junlin Zhou</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--onMhUdY9--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4N788F4_image_crop_85903&q=75" alt="white blank display monitor car video camera on windscreen"></div><p align="center"><em>white blank display monitor car video camera on windscreen</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--7rZ-lUZV--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDP2W4_Junlin_png?w=800&ssl=1&quality=75" alt="66-year-old fisherman, Junlin Zhou"></div><p align="center"><em>66-year-old fisherman, Junlin Zhou</em></p>
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3210301%2Frnz
 
@@ -856,7 +908,7 @@ Etū工会总监Amy Hansen呼吁下届政府妥善处理RNZ的预算问题。
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3203482
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--0z49QwZy--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JDP2W4_Junlin_png&q=75" alt="66-year-old fisherman, Junlin Zhou"></div><p align="center"><em>66-year-old fisherman, Junlin Zhou</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--0z49QwZy--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JDP2W4_Junlin_png?w=800&ssl=1&quality=75" alt="66-year-old fisherman, Junlin Zhou"></div><p align="center"><em>66-year-old fisherman, Junlin Zhou</em></p>
 
 Caption: 失踪老人Junlin Zhou。 Photo credit: Supplied
 
@@ -868,7 +920,7 @@ Caption: 失踪老人Junlin Zhou。 Photo credit: Supplied
 
 目前警方正在比对志愿者此前完成的搜索记录，以确定下一步的搜索方向。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--PajjjH0k--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JDN2VJ_934771504_4737160896612812_1596535025067252643_n_jpg&q=75" alt="Volunteers have come out in force to support the Police Search and Rescue operation currently running in the Castle Hill area looking for missing man Junlin. The search is entering its fourth day, and Police have grave concerns for the missing fisherman but still hold out hope for his safe return. A helicopter was contracted to search an area of interest today while specialised canyon teams scoured the more complicated water courses and expert kayakers paddled the heavy flow streams. Land-based search teams along with dogs continued to push into dense scrub and low flow streams looking for signs of Junlin. The search will continue tomorrow with drone teams assisting the management team to aerially clear some difficult terrain. We continue to appeal for information around Junlin’s disappearance. If you have any information that can help locate Junlin, such as CCTV, any sightings of him or his orange Toyota Hilux in the area around 28 November, please contact Police on 105. Please reference file number 261208/9"></div><p align="center"><em>Volunteers have come out in force to support the Police Search and Rescue operation currently running in the Castle Hill area looking for missing man Junlin. The search is entering its fourth day, and Police have grave concerns for the missing fisherman but still hold out hope for his safe return. A helicopter was contracted to search an area of interest today while specialised canyon teams scoured the more complicated water courses and expert kayakers paddled the heavy flow streams. Land-based search teams along with dogs continued to push into dense scrub and low flow streams looking for signs of Junlin. The search will continue tomorrow with drone teams assisting the management team to aerially clear some difficult terrain. We continue to appeal for information around Junlin’s disappearance. If you have any information that can help locate Junlin, such as CCTV, any sightings of him or his orange Toyota Hilux in the area around 28 November, please contact Police on 105. Please reference file number 261208/9</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--PajjjH0k--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JDN2VJ_934771504_4737160896612812_1596535025067252643_n_jpg?w=800&ssl=1&quality=75" alt="Volunteers have come out in force to support the Police Search and Rescue operation currently running in the Castle Hill area looking for missing man Junlin. The search is entering its fourth day, and Police have grave concerns for the missing fisherman but still hold out hope for his safe return. A helicopter was contracted to search an area of interest today while specialised canyon teams scoured the more complicated water courses and expert kayakers paddled the heavy flow streams. Land-based search teams along with dogs continued to push into dense scrub and low flow streams looking for signs of Junlin. The search will continue tomorrow with drone teams assisting the management team to aerially clear some difficult terrain. We continue to appeal for information around Junlin’s disappearance. If you have any information that can help locate Junlin, such as CCTV, any sightings of him or his orange Toyota Hilux in the area around 28 November, please contact Police on 105. Please reference file number 261208/9"></div><p align="center"><em>Volunteers have come out in force to support the Police Search and Rescue operation currently running in the Castle Hill area looking for missing man Junlin. The search is entering its fourth day, and Police have grave concerns for the missing fisherman but still hold out hope for his safe return. A helicopter was contracted to search an area of interest today while specialised canyon teams scoured the more complicated water courses and expert kayakers paddled the heavy flow streams. Land-based search teams along with dogs continued to push into dense scrub and low flow streams looking for signs of Junlin. The search will continue tomorrow with drone teams assisting the management team to aerially clear some difficult terrain. We continue to appeal for information around Junlin’s disappearance. If you have any information that can help locate Junlin, such as CCTV, any sightings of him or his orange Toyota Hilux in the area around 28 November, please contact Police on 105. Please reference file number 261208/9</em></p>
 
 警方搜索工作。 Supplied / Police
 
@@ -876,7 +928,7 @@ Caption: 失踪老人Junlin Zhou。 Photo credit: Supplied
 
 警方在上周日表示，他们对于这名失踪老人的境遇表示担忧。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--e_p23jFn--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JDN2VJ_935467454_1449726133814555_1915668367339199988_n_jpg&q=75" alt="Volunteers have come out in force to support the Police Search and Rescue operation currently running in the Castle Hill area looking for missing man Junlin. The search is entering its fourth day, and Police have grave concerns for the missing fisherman but still hold out hope for his safe return. A helicopter was contracted to search an area of interest today while specialised canyon teams scoured the more complicated water courses and expert kayakers paddled the heavy flow streams. Land-based search teams along with dogs continued to push into dense scrub and low flow streams looking for signs of Junlin. The search will continue tomorrow with drone teams assisting the management team to aerially clear some difficult terrain. We continue to appeal for information around Junlin’s disappearance. If you have any information that can help locate Junlin, such as CCTV, any sightings of him or his orange Toyota Hilux in the area around 28 November, please contact Police on 105. Please reference file number 261208/9"></div>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--e_p23jFn--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JDN2VJ_935467454_1449726133814555_1915668367339199988_n_jpg?w=800&ssl=1&quality=75" alt="Volunteers have come out in force to support the Police Search and Rescue operation currently running in the Castle Hill area looking for missing man Junlin. The search is entering its fourth day, and Police have grave concerns for the missing fisherman but still hold out hope for his safe return. A helicopter was contracted to search an area of interest today while specialised canyon teams scoured the more complicated water courses and expert kayakers paddled the heavy flow streams. Land-based search teams along with dogs continued to push into dense scrub and low flow streams looking for signs of Junlin. The search will continue tomorrow with drone teams assisting the management team to aerially clear some difficult terrain. We continue to appeal for information around Junlin’s disappearance. If you have any information that can help locate Junlin, such as CCTV, any sightings of him or his orange Toyota Hilux in the area around 28 November, please contact Police on 105. Please reference file number 261208/9"></div>
 
 Supplied / Police
 
@@ -890,8 +942,6 @@ Supplied / Police
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--7rZ-lUZV--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JDP2W4_Junlin_png&q=75" alt="66-year-old fisherman, Junlin Zhou"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--onMhUdY9--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4N788F4_image_crop_85903&q=75" alt="white blank display monitor car video camera on windscreen"></div><p align="center"><em>white blank display monitor car video camera on windscreen</em></p>
-
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3203482
 
 
@@ -902,9 +952,9 @@ Supplied / Police
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3167755
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Je9x_ftB--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JGBAY4_nine_to_noon_internal_cover_Jul_2026_png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--Je9x_ftB--/w_32/f_auto/q_auto:eco/4JGBAY4_nine_to_noon_internal_cover_Jul_2026_png?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--gboJ3ZqQ--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4LUL087_copyright_image_289541&q=75" alt="cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack"></div><p align="center"><em>cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--gboJ3ZqQ--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4LUL087_copyright_image_289541?w=800&ssl=1&quality=75" alt="cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack"></div><p align="center"><em>cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack</em></p>
 
 Photo credit: 123RF
 
@@ -920,7 +970,7 @@ NCSC主管Catriona Robinso对RNZ表示，这是一个很高的数量，自去年
 
 Robinson认为，本轮大规模袭击背后既有国家意志，也有网络犯罪分子，他们使用的是高效的人工智能工具，很难妥善防御。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--zHLImF0e--%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JHTTXJ_cat_robinson_jpg&q=75" alt="Head of the National Cyber Security Centre Catriona Robinson."></div><p align="center"><em>Head of the National Cyber Security Centre Catriona Robinson.</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--zHLImF0e--/w_614/f_auto/q_auto:eco/4JHTTXJ_cat_robinson_jpg?w=800&ssl=1&quality=75" alt="Head of the National Cyber Security Centre Catriona Robinson."></div><p align="center"><em>Head of the National Cyber Security Centre Catriona Robinson.</em></p>
 
 Catriona Robinson。 Supplied / NCSC
 
@@ -948,8 +998,6 @@ Robinson还建议人们不要点击钓鱼链接，使用身份验证程序以及
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--7rZ-lUZV--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JDP2W4_Junlin_png&q=75" alt="66-year-old fisherman, Junlin Zhou"></div><p align="center"><em>66-year-old fisherman, Junlin Zhou</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--onMhUdY9--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4N788F4_image_crop_85903&q=75" alt="white blank display monitor car video camera on windscreen"></div><p align="center"><em>white blank display monitor car video camera on windscreen</em></p>
-
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3167755
 
 
@@ -960,7 +1008,7 @@ Robinson还建议人们不要点击钓鱼链接，使用身份验证程序以及
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3160651
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--PO5KSwyt--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JDTZT4_Image_8_jfif&q=75" alt="Fire crews at the Swannanoa blaze which led to 86 households being evacuated. The fire has now been contained."></div><p align="center"><em>Fire crews at the Swannanoa blaze which led to 86 households being evacuated. The fire has now been contained.</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--PO5KSwyt--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JDTZT4_Image_8_jfif?w=800&ssl=1&quality=75" alt="Fire crews at the Swannanoa blaze which led to 86 households being evacuated. The fire has now been contained."></div><p align="center"><em>Fire crews at the Swannanoa blaze which led to 86 households being evacuated. The fire has now been contained.</em></p>
 
 Caption: 本周四，消防员在南岛Swannanoa进行灭火作业，86户居民被疏散。目前火情已经得到控制。 Photo credit: Nathan Mckinnon
 
@@ -981,8 +1029,6 @@ RNZ是新西兰法定的民防应急广播电台，当紧急情况发生时，RN
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--x2wqlFiY--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JDSOBP_Zhao_png&q=75" alt="Yuan Zhao, also known as Jason Zhao, is no longer employed by the Public Service Commission."></div><p align="center"><em>Yuan Zhao, also known as Jason Zhao, is no longer employed by the Public Service Commission.</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--7rZ-lUZV--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JDP2W4_Junlin_png&q=75" alt="66-year-old fisherman, Junlin Zhou"></div><p align="center"><em>66-year-old fisherman, Junlin Zhou</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--onMhUdY9--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4N788F4_image_crop_85903&q=75" alt="white blank display monitor car video camera on windscreen"></div><p align="center"><em>white blank display monitor car video camera on windscreen</em></p>
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3160651
 
@@ -1076,7 +1122,7 @@ Qi在中文社交媒体平台小红书上分享了自己的经历后，一些网
 
 Beaumont鼓励消费者浏览新西兰银行业协会的网站，了解更多银行安全 建议 。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Vo4XfMqK--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JJ0EDM_Lok_Fung_Lorrence_Li_jpg&q=75" alt="Ellerslie double-murder trial begins"></div><p align="center"><em>Ellerslie double-murder trial begins</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--Vo4XfMqK--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JJ0EDM_Lok_Fung_Lorrence_Li_jpg?w=800&ssl=1&quality=75" alt="Ellerslie double-murder trial begins"></div><p align="center"><em>Ellerslie double-murder trial begins</em></p>
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3137826%2F5000
 
@@ -1170,9 +1216,9 @@ For online shopping fraud, a hacker might have accessed a retailer's online cust
 
 Consumers were encouraged to check the association's website for more tips on banking safety, Beaumont said.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--OD0MzJum--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JDW455_c3d483b557f5d808553356f2ac28f93e_avif&q=75" alt="Shen Yixin is charged with intentional foreign interference and knowingly supporting a foreign intelligence agency. (LinkedIn: Yixin Shen)"></div><p align="center"><em>Shen Yixin is charged with intentional foreign interference and knowingly supporting a foreign intelligence agency. (LinkedIn: Yixin Shen)</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--OD0MzJum--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDW455_c3d483b557f5d808553356f2ac28f93e_avif?w=800&ssl=1&quality=75" alt="Shen Yixin is charged with intentional foreign interference and knowingly supporting a foreign intelligence agency. (LinkedIn: Yixin Shen)"></div><p align="center"><em>Shen Yixin is charged with intentional foreign interference and knowingly supporting a foreign intelligence agency. (LinkedIn: Yixin Shen)</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--s6dHURS3--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NJA642_gallery_image_55531&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--s6dHURS3--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NJA642_gallery_image_55531?w=800&ssl=1&quality=75"></div>
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_english/3136247%2Fcard-skimming-warning-amid-busy-shopping-season
 
@@ -1184,7 +1230,7 @@ Consumers were encouraged to check the association's website for more tips on ba
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3139328%2Fwong
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2F4JKMFZC_FOCUS_ON_POLITICS_luxon_opportunity_jpg&q=75" alt="Focus on Politics: Composite of Christopher Luxon and Qiulae Wong with Opportunity Party backdrop."></div><p align="center"><em>Focus on Politics: Composite of Christopher Luxon and Qiulae Wong with Opportunity Party backdrop.</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/4JKMFZC_FOCUS_ON_POLITICS_luxon_opportunity_jpg?w=800&ssl=1&quality=75" alt="Focus on Politics: Composite of Christopher Luxon and Qiulae Wong with Opportunity Party backdrop."></div><p align="center"><em>Focus on Politics: Composite of Christopher Luxon and Qiulae Wong with Opportunity Party backdrop.</em></p>
 
 Photo credit: RNZ
 
@@ -1214,11 +1260,9 @@ Seymour昨天（周三）证实，自谈判开始以来，他只与国家党和�
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--x2wqlFiY--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JDSOBP_Zhao_png&q=75" alt="Yuan Zhao, also known as Jason Zhao, is no longer employed by the Public Service Commission."></div><p align="center"><em>Yuan Zhao, also known as Jason Zhao, is no longer employed by the Public Service Commission.</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--x2wqlFiY--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDSOBP_Zhao_png?w=800&ssl=1&quality=75" alt="Yuan Zhao, also known as Jason Zhao, is no longer employed by the Public Service Commission."></div><p align="center"><em>Yuan Zhao, also known as Jason Zhao, is no longer employed by the Public Service Commission.</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--7rZ-lUZV--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JDP2W4_Junlin_png&q=75" alt="66-year-old fisherman, Junlin Zhou"></div><p align="center"><em>66-year-old fisherman, Junlin Zhou</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--onMhUdY9--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4N788F4_image_crop_85903&q=75" alt="white blank display monitor car video camera on windscreen"></div><p align="center"><em>white blank display monitor car video camera on windscreen</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--7rZ-lUZV--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDP2W4_Junlin_png?w=800&ssl=1&quality=75" alt="66-year-old fisherman, Junlin Zhou"></div><p align="center"><em>66-year-old fisherman, Junlin Zhou</em></p>
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3139328%2Fwong
 
@@ -1298,11 +1342,9 @@ ABC了解到，沈易欣还涉嫌收钱监视澳大利亚高级政府官员、�
 
 案件被押后至2月再审。不过，沈易欣的律师约翰·卡恩（John Kahn）表示，他将申请安排下周开庭，以替当事人申请保释。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--x2wqlFiY--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JDSOBP_Zhao_png&q=75" alt="Yuan Zhao, also known as Jason Zhao, is no longer employed by the Public Service Commission."></div><p align="center"><em>Yuan Zhao, also known as Jason Zhao, is no longer employed by the Public Service Commission.</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--x2wqlFiY--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDSOBP_Zhao_png?w=800&ssl=1&quality=75" alt="Yuan Zhao, also known as Jason Zhao, is no longer employed by the Public Service Commission."></div><p align="center"><em>Yuan Zhao, also known as Jason Zhao, is no longer employed by the Public Service Commission.</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--7rZ-lUZV--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JDP2W4_Junlin_png&q=75" alt="66-year-old fisherman, Junlin Zhou"></div><p align="center"><em>66-year-old fisherman, Junlin Zhou</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--onMhUdY9--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4N788F4_image_crop_85903&q=75" alt="white blank display monitor car video camera on windscreen"></div><p align="center"><em>white blank display monitor car video camera on windscreen</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--7rZ-lUZV--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDP2W4_Junlin_png?w=800&ssl=1&quality=75" alt="66-year-old fisherman, Junlin Zhou"></div><p align="center"><em>66-year-old fisherman, Junlin Zhou</em></p>
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3134461
 
@@ -1316,9 +1358,9 @@ RNZ / News / 中文 / 英语新闻
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_english/3136630%2Fwho-is-shen-yixin-the-alleged-lone-wolf-spy-for-china-charged-with-foreign-interference
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2F4KBFJML_partner_icon_abc_svg%3F_a%3DBAMAMikS0&q=75" alt="ABC News"></div><p align="center"><em>ABC News</em></p>
+<div align="center"><img src="https://kete-ta-rnz.vercel.app/_next/image?url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--wxIfdh1Z--%2F4KBFJML_partner_icon_abc_svg%3F_a%3DBAMAMikS0&w=3840&q=75" alt="ABC News"></div><p align="center"><em>ABC News</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--R-r1ZjeX--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JDW455_c3d483b557f5d808553356f2ac28f93e_avif&q=75" alt="Shen Yixin is charged with intentional foreign interference and knowingly supporting a foreign intelligence agency. (LinkedIn: Yixin Shen)"></div><p align="center"><em>Shen Yixin is charged with intentional foreign interference and knowingly supporting a foreign intelligence agency. (LinkedIn: Yixin Shen)</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--R-r1ZjeX--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JDW455_c3d483b557f5d808553356f2ac28f93e_avif?w=800&ssl=1&quality=75" alt="Shen Yixin is charged with intentional foreign interference and knowingly supporting a foreign intelligence agency. (LinkedIn: Yixin Shen)"></div><p align="center"><em>Shen Yixin is charged with intentional foreign interference and knowingly supporting a foreign intelligence agency. (LinkedIn: Yixin Shen)</em></p>
 
 Caption: Shen Yixin is charged with intentional foreign interference and knowingly supporting a foreign intelligence agency. (LinkedIn: Yixin Shen) Photo credit: LinkedIn: Yixin Shen
 
@@ -1398,7 +1440,7 @@ RNZ / News / 中文 / 精选新闻
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3114760
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--fgaqBv7T--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4NZF3U9_copyright_image_141749&q=75" alt="Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail"></div><p align="center"><em>Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--fgaqBv7T--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4NZF3U9_copyright_image_141749?w=800&ssl=1&quality=75" alt="Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail"></div><p align="center"><em>Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail</em></p>
 
 Caption: 中国涉外干预问题专家Anne-Marie Brady。 Photo credit: 123RF / Canterbury University
 
@@ -1438,7 +1480,7 @@ RNZ已向外交部求证该案中是否有身在澳大利亚或新西兰本土�
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3118434%2F25-ocr-3-percent
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--QYAy01nw--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4K0H8Q7_anna_breman_bank_jpg&q=75" alt="Anna Breman and banknotes"></div><p align="center"><em>Anna Breman and banknotes</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--QYAy01nw--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4K0H8Q7_anna_breman_bank_jpg?w=800&ssl=1&quality=75" alt="Anna Breman and banknotes"></div><p align="center"><em>Anna Breman and banknotes</em></p>
 
 Photo credit: RNZ / Supplied
 
@@ -1474,11 +1516,9 @@ ANZ银行高级经济师Miles Workman认为，央行明年可能还会有两次�
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--x2wqlFiY--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JDSOBP_Zhao_png&q=75" alt="Yuan Zhao, also known as Jason Zhao, is no longer employed by the Public Service Commission."></div><p align="center"><em>Yuan Zhao, also known as Jason Zhao, is no longer employed by the Public Service Commission.</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--x2wqlFiY--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDSOBP_Zhao_png?w=800&ssl=1&quality=75" alt="Yuan Zhao, also known as Jason Zhao, is no longer employed by the Public Service Commission."></div><p align="center"><em>Yuan Zhao, also known as Jason Zhao, is no longer employed by the Public Service Commission.</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--7rZ-lUZV--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JDP2W4_Junlin_png&q=75" alt="66-year-old fisherman, Junlin Zhou"></div><p align="center"><em>66-year-old fisherman, Junlin Zhou</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--onMhUdY9--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4N788F4_image_crop_85903&q=75" alt="white blank display monitor car video camera on windscreen"></div><p align="center"><em>white blank display monitor car video camera on windscreen</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--7rZ-lUZV--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDP2W4_Junlin_png?w=800&ssl=1&quality=75" alt="66-year-old fisherman, Junlin Zhou"></div><p align="center"><em>66-year-old fisherman, Junlin Zhou</em></p>
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3118434%2F25-ocr-3-percent
 
@@ -1492,9 +1532,9 @@ RNZ / News / 中文 / 精选新闻
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3114284%2Fellerslie-26
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--4_7F3GUp--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JLQFOI_amy_williams_profile_tight_2026_png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--4_7F3GUp--/w_32/f_auto/q_auto:eco/4JLQFOI_amy_williams_profile_tight_2026_png?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--1HzN9fqV--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JJ0EDM_Lok_Fung_Lorrence_Li_jpg&q=75" alt="Ellerslie double-murder trial begins"></div><p align="center"><em>Ellerslie double-murder trial begins</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--1HzN9fqV--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JJ0EDM_Lok_Fung_Lorrence_Li_jpg?w=800&ssl=1&quality=75" alt="Ellerslie double-murder trial begins"></div><p align="center"><em>Ellerslie double-murder trial begins</em></p>
 
 Caption: Lok Fung Lorrence Li , pictured in August. Photo credit: Nick Monro
 
@@ -1504,7 +1544,7 @@ Ellerslie华裔夫妇遇害案主犯凶手今日被定罪，Lok Fung Lorrence Li
 
 12月9日，法官Jane Anderson在奥克兰高院给出量刑判决，称Li对受害者夫妇施加的暴力令人发指、冷酷无情。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs---yZfeMLC--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JHLBWX_Fuk_Fu_Joseph_Kwok_and_Mei_Han_Chong_16x10_jpg&q=75" alt="Fuk Fu Joseph Kwok and Mei Han Chong"></div><p align="center"><em>Fuk Fu Joseph Kwok and Mei Han Chong</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s---yZfeMLC--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JHLBWX_Fuk_Fu_Joseph_Kwok_and_Mei_Han_Chong_16x10_jpg?w=800&ssl=1&quality=75" alt="Fuk Fu Joseph Kwok and Mei Han Chong"></div><p align="center"><em>Fuk Fu Joseph Kwok and Mei Han Chong</em></p>
 
 受害者Kwok夫妇。 NZ Police
 
@@ -1520,7 +1560,7 @@ Ellerslie华裔夫妇遇害案主犯凶手今日被定罪，Lok Fung Lorrence Li
 
 "任何人都不应该遭受那样的对待，任何人也都不应该眼睁睁地看着自己所爱的人遭受那样的对待。"
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--52ja1qWN--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JDVVTG_Ricky_Kwok_jpg&q=75" alt="Ricky Kwok told the court his father's birthday should be a day of celebration, but will now be a day of mourning."></div><p align="center"><em>Ricky Kwok told the court his father&#x27;s birthday should be a day of celebration, but will now be a day of mourning.</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--52ja1qWN--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JDVVTG_Ricky_Kwok_jpg?w=800&ssl=1&quality=75" alt="Ricky Kwok told the court his father's birthday should be a day of celebration, but will now be a day of mourning."></div><p align="center"><em>Ricky Kwok told the court his father&#x27;s birthday should be a day of celebration, but will now be a day of mourning.</em></p>
 
 Ricky Kwok。 RNZ / Amy Williams
 
@@ -1676,9 +1716,9 @@ RNZ / News / 中文 / 英语新闻
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_english/3080515%2Fpolice-assess-alleged-financial-irregularities-at-papatoetoe-business-society
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--xOA4dybR--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JMUAYH_Blessen_Tom_profile_tight_2026_png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--xOA4dybR--/w_32/f_auto/q_auto:eco/4JMUAYH_Blessen_Tom_profile_tight_2026_png?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--H1Oa2Z02--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JE8WQI_papatoetoe_png&q=75" alt="Papatoetoe."></div><p align="center"><em>Papatoetoe.</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--H1Oa2Z02--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JE8WQI_papatoetoe_png?w=800&ssl=1&quality=75" alt="Papatoetoe."></div><p align="center"><em>Papatoetoe.</em></p>
 
 Caption: Papatoetoe town centre Photo credit: RNZ / Blessen Tom
 
@@ -1706,7 +1746,7 @@ According to the report, the society had been trying to recover the assets from 
 
 RNZ has reached out to Lim multiple times for comment.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--LgO1GO3c--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JSUTOU_0S7A0388_jpg&q=75" alt="Albert Lim is a former chair of the Papatoetoe Central Main Street Society and a former member of Auckland’s Ōtara-Papatoetoe Local Board."></div>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--LgO1GO3c--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JSUTOU_0S7A0388_jpg?w=800&ssl=1&quality=75" alt="Albert Lim is a former chair of the Papatoetoe Central Main Street Society and a former member of Auckland’s Ōtara-Papatoetoe Local Board."></div>
 
 Albert Lim is a former chair of the Papatoetoe Central Main Street Society and a former member of Auckland’s Ōtara-Papatoetoe Local Board. RNZ / Blessen Tom
 
@@ -1740,7 +1780,7 @@ Police confirmed to RNZ they had received an allegation of fraud in June and wer
 
 "This matter is now back with police and awaiting assignment to an investigator.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs----Ub79BN--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JE8WMS_lim_2_png&q=75" alt="Albert Lim contested the April 2026 Papatoetoe subdivision by-election for the Ōtara-Papatoetoe Local Board under the Independently Papatoetoe ticket."></div>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s----Ub79BN--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JE8WMS_lim_2_png?w=800&ssl=1&quality=75" alt="Albert Lim contested the April 2026 Papatoetoe subdivision by-election for the Ōtara-Papatoetoe Local Board under the Independently Papatoetoe ticket."></div>
 
 Albert Lim contested the April 2026 Papatoetoe subdivision by-election for the Ōtara-Papatoetoe Local Board under the Independently Papatoetoe ticket. RNZ / Blessen Tom
 
@@ -1780,7 +1820,7 @@ Lim is a former member of Auckland’s Ōtara-Papatoetoe Local Board, serving fr
 
 He unsuccessfully contested the Papatoetoe subdivision election for the Ōtara-Papatoetoe Local Board under the Independently Papatoetoe ticket in April.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--OD0MzJum--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JDW455_c3d483b557f5d808553356f2ac28f93e_avif&q=75" alt="Shen Yixin is charged with intentional foreign interference and knowingly supporting a foreign intelligence agency. (LinkedIn: Yixin Shen)"></div><p align="center"><em>Shen Yixin is charged with intentional foreign interference and knowingly supporting a foreign intelligence agency. (LinkedIn: Yixin Shen)</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--OD0MzJum--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDW455_c3d483b557f5d808553356f2ac28f93e_avif?w=800&ssl=1&quality=75" alt="Shen Yixin is charged with intentional foreign interference and knowingly supporting a foreign intelligence agency. (LinkedIn: Yixin Shen)"></div><p align="center"><em>Shen Yixin is charged with intentional foreign interference and knowingly supporting a foreign intelligence agency. (LinkedIn: Yixin Shen)</em></p>
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_english/3080515%2Fpolice-assess-alleged-financial-irregularities-at-papatoetoe-business-society
 
@@ -2968,7 +3008,7 @@ RNZ / News / 中文 / 精选新闻
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2814085
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--NSuAkL-Q--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JQECDT_morning_report_internal_cover_2026_png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--NSuAkL-Q--/w_32/f_auto/q_auto:eco/4JQECDT_morning_report_internal_cover_2026_png?w=800&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--QsNliTPr--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JFYEM1_POU_2601028_0004_jpg&q=75" alt="A selection of tiki ready for their journey to China."></div><p align="center"><em>A selection of tiki ready for their journey to China.</em></p>
 

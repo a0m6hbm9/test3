@@ -438,7 +438,7 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 （北宁报网）第五区域海关分局进出口额首次突破3000亿美元，国家预算收入达201.35亿越盾，彰显了北宁市和太原省的生产与贸易活力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Fct7.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/14/ct7.jpg?w=1200&ssl=1&quality=75"></div>
 
 吴新凤同志和阮成明同志受托向成绩突出的个人颁发政府总理奖状。
 
@@ -450,7 +450,7 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 值此之际，第五区域海关分局举行了仪式，标记着进出口额突破3000亿美元的纪录；同时表彰了典型进出口企业。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Fsk.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/14/sk.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Fkt.jpg&q=75"></div>
 
@@ -560,7 +560,7 @@ SLP在北宁市开工建设一座占地12.7万平方米的双层厂房项目
 
 （北宁报网）2026年12月，SLP正式启动了位于北宁市安丰II-C工业园区的双层现成厂房（RBF）的SLP园区安丰2C建设项目。该项目标志着SLP在越南北部扩张战略的下一步，同时也为越南最具活力的工业中心之一增添了现代化、灵活且可立即投入运营的生产空间。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F11%2Fkt-copy-1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/11/kt-copy-1.jpg?w=1200&ssl=1&quality=75"></div>
 
 位于北宁市的SLP园区安丰2C双层厂房项目举行了奠基仪式。
 
@@ -660,7 +660,7 @@ MViSTA是一套连接越南、泰国、马来西亚和新加坡的国际海底�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F11%2Fct.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F10%2Ftt.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/10/tt.jpg?w=1200&ssl=1&quality=75"></div>
 
 標籤：北宁市：重组生产、推进绿色农业
 
@@ -936,9 +936,9 @@ BCI的优势之一在于其与70多家外商投资企业建立的合作关系网
 
 此外，以“From Tech to Life——将科技融入生活”为主题的全国创新创业人才选拔赛共吸引近200个项目报名参赛。系列投融资对接活动、论坛、会议及专题研讨会重点聚焦科研成果商业化转化、资金筹措、科技型企业培育、创业导师网络拓展以及深化国际合作等议题。众多部委、地方和相关机构也联合举办了围绕创新创业、数字经济、绿色创业及国际对接的专题论坛。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Fct7.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/14/ct7.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Fsk.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/14/sk.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Fkt.jpg&q=75"></div>
 
@@ -1546,7 +1546,7 @@ AIFC的运营模式对越南国际金融中心建设和运营过程具有重要�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F09%2Ftt.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F09%2Fkt1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/09/kt1.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F09%2Fxh6.jpg&q=75"></div>
 
@@ -1718,7 +1718,7 @@ AIFC的运营模式对越南国际金融中心建设和运营过程具有重要�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F03%2Fxh1.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F03%2Fkt3.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/03/kt3.jpg?w=1200&ssl=1&quality=75"></div>
 
 標籤：北宁：农业生产总值约达67万亿越盾
 
@@ -1730,7 +1730,7 @@ AIFC的运营模式对越南国际金融中心建设和运营过程具有重要�
 
 (北宁报网）越南农业与环境部表示，2026年11月，越南农林水产品出口额预计达71.3亿美元，环比增长4.5%。前11个月，出口总额预计达701亿美元，同比增长9.5%，首次超过2025年全年700.9亿美元的历史纪录。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F03%2Fkt3.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/03/kt3.jpg?w=1200&ssl=1&quality=75"></div>
 
 越南农业与环境部表示，2026年11月，越南农林水产品出口额预计达71.3亿美元，环比增长4.5%。前11个月，出口总额预计达701亿美元，同比增长9.5%，首次超过2025年全年700.9亿美元的历史纪录。
 
@@ -1888,7 +1888,7 @@ AIFC的运营模式对越南国际金融中心建设和运营过程具有重要�
 
 （北宁报网）12月12日下午，越南卫生部副部长陶春机率领的代表团与北宁市人民委员会就医疗检查和治疗、定期健康检查和筛查，以及该市各医疗机构与白梅医院之间的医疗检查和治疗数据数字化转型和互联互通等问题举行工作会议。北宁市委常委、市人民委员会副主席陶青长在座。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Fsk.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/14/sk.jpg?w=1200&ssl=1&quality=75"></div>
 
 陶春机同志在新颖医疗卫生站检查电子病历系统的实施情况。
 
@@ -1934,7 +1934,7 @@ AIFC的运营模式对越南国际金融中心建设和运营过程具有重要�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F11%2Fdoan-kieu-bao-tieu-bieu-dang-huong-tai-di-tich-quoc-gia-dac-biet-den-do.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F11%2Fkt-copy-1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/11/kt-copy-1.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F11%2Fct4.jpg&q=75"></div>
 
@@ -1970,7 +1970,7 @@ AIFC的运营模式对越南国际金融中心建设和运营过程具有重要�
 
 在访问框架内，杰出侨胞代表团前往都祠国家特别遗迹敬香、献花，了解和研究其中的价值。同时，体验该市典型产品展示空间、书法创作、东湖民间画印制。特别的是，代表团还欣赏了官贺演唱，并与当地官贺连兄连姐交流。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F11%2Fkt-copy-1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/11/kt-copy-1.jpg?w=1200&ssl=1&quality=75"></div>
 
 SLP在北宁市开工建设一座占地12.7万平方米的双层厂房项目
 
@@ -2062,7 +2062,7 @@ SLP在北宁市开工建设一座占地12.7万平方米的双层厂房项目
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F09%2Ftt.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F09%2Fkt1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/09/kt1.jpg?w=1200&ssl=1&quality=75"></div>
 
 標籤：海外越南人可通过税务部门官网查询暂缓出境信息
 
@@ -2380,7 +2380,7 @@ TTDI是一套用于评估各项因素和政策的指标体系，旨在衡量这�
 
 （北宁报网）届时，第三次官贺之乡足迹北宁遗产马拉松赛吸引55000至6000国内外选手参加。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F10%2Ftt.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/10/tt.jpg?w=1200&ssl=1&quality=75"></div>
 
 北宁市文化体育与旅游局副局长阮文影在会上发表总结讲话。
 
@@ -2424,7 +2424,7 @@ TTDI是一套用于评估各项因素和政策的指标体系，旨在衡量这�
 
 由285名运动员和56名教练员组成的北宁市体育代表团在29个比赛项目参加角逐。北宁市体育代表团所制定的目标是夺得90多枚奖牌，其中起码摘下30枚金牌，跻身本届全运会奖牌榜上前十位。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F09%2Fkt1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/09/kt1.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F09%2Fxh6.jpg&q=75"></div>
 

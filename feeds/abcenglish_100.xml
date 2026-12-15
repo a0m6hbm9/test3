@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title><![CDATA[ABC News English（澳洲廣播公司英文）]]></title>
-  <updated>2026-12-15T20:06:44+00:00</updated>
+  <updated>2026-12-15T21:19:44+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,102 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-16/calls-for-more-clarity-data-centre-after-new-wa-guidance/107501536</id>
+    <title><![CDATA[Calls for more clarity on data centres after WA government releases new guidance]]></title>
+    <updated>2026-12-15T21:19:44+00:00</updated>
+    <author>
+      <name>Keane Bourke</name>
+    </author>
+    <content type="html"><![CDATA[<p>The data centre industry and its opponents are demanding more clarity after the WA government released a set of "expectations" for the sector.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-16/calls-for-more-clarity-data-centre-after-new-wa-guidance/107501536"/>
+    <summary><![CDATA[The data centre industry and its opponents are demanding more clarity after the WA government released a set of "expectations" for the sector.]]></summary>
+    <category term="Data Centres"/>
+    <category term="Data Privacy"/>
+    <category term="Information Technology Industry"/>
+    <category term="State and Territory Government"/>
+    <category term="State and Territory Parliament"/>
+    <category term="Infrastructure Policy"/>
+    <category term="Government and Politics"/>
+    <published>2026-12-15T21:19:44+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-16/brisbane-2032-olympic-games-sport-inclusion-list/107504718</id>
+    <title><![CDATA[No automatic inclusion for hockey, equestrian at Brisbane Olympics]]></title>
+    <updated>2026-12-15T21:08:37+00:00</updated>
+    <author>
+      <name>Georgie Hewson</name>
+    </author>
+    <content type="html"><![CDATA[<p>The first 38 of 47 IOC-proposed disciplines are being recommended to the IOC Session for inclusion in the Brisbane 2032 Olympic program. Here's the list.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-16/brisbane-2032-olympic-games-sport-inclusion-list/107504718"/>
+    <summary><![CDATA[The first 38 of 47 IOC-proposed disciplines are being recommended to the IOC Session for inclusion in the Brisbane 2032 Olympic program. Here's the list.]]></summary>
+    <category term="Olympic Games"/>
+    <published>2026-12-15T21:08:37+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-16/nt-government-rejects-national-commissioner-child-protection-sub/107501452</id>
+    <title><![CDATA[NT government accused of cherrypicking advice on child protection laws]]></title>
+    <updated>2026-12-15T20:52:29+00:00</updated>
+    <author>
+      <name>Roxanne Fitzgerald</name>
+    </author>
+    <content type="html"><![CDATA[<p>Australia's National Indigenous Children's Commissioner is among leading experts who have been blocked from providing feedback on the NT government's latest proposed changes to child protection laws.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-16/nt-government-rejects-national-commissioner-child-protection-sub/107501452"/>
+    <summary><![CDATA[Australia's National Indigenous Children's Commissioner is among leading experts who have been blocked from providing feedback on the NT government's latest proposed changes to child protection laws.]]></summary>
+    <category term="Children"/>
+    <category term="State and Territory Government"/>
+    <category term="Human Rights"/>
+    <published>2026-12-15T20:52:29+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-16/heatwave-warning-northern-parts-of-sa/107501048</id>
+    <title><![CDATA[Parts of SA continue to sizzle in severe heatwave]]></title>
+    <updated>2026-12-15T20:32:17+00:00</updated>
+    <author>
+      <name>Natarsha Kallios</name>
+    </author>
+    <content type="html"><![CDATA[<p>Most of the northern parts of South Australia continue to swelter through a severe heatwave, as authorities remind residents about health risks when overnight temperatures remain elevated.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-16/heatwave-warning-northern-parts-of-sa/107501048"/>
+    <summary><![CDATA[Most of the northern parts of South Australia continue to swelter through a severe heatwave, as authorities remind residents about health risks when overnight temperatures remain elevated.]]></summary>
+    <category term="Heatwaves"/>
+    <category term="Weather"/>
+    <published>2026-12-15T20:32:17+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-16/asx-markets-business-live/107504176</id>
+    <title><![CDATA[Live: Wall Street worries drive another losing session, ASX set to fall again]]></title>
+    <updated>2026-12-15T20:19:46+00:00</updated>
+    <author>
+      <name>Stephen Letts</name>
+    </author>
+    <content type="html"><![CDATA[<p>The ASX is set for its fourth losing session as the selling continues on Wall Street. Follow the day's events and insights from our business reporters on our live blog.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-16/asx-markets-business-live/107504176"/>
+    <summary><![CDATA[The ASX is set for its fourth losing session as the selling continues on Wall Street. Follow the day's events and insights from our business reporters on our live blog.]]></summary>
+    <category term="Stock Market"/>
+    <category term="Financial Markets"/>
+    <category term="Currency"/>
+    <category term="Cryptocurrency"/>
+    <category term="Economy"/>
+    <category term="Company News"/>
+    <published>2026-12-15T20:19:46+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-16/mary-fowler-goal-manchester-city-crystal-palace-wsl/107504690</id>
+    <title><![CDATA[Fowler goal drought officially over after 48-hour wait]]></title>
+    <updated>2026-12-15T20:19:09+00:00</updated>
+    <content type="html"><![CDATA[<p>It took two days, but the WSL confirms Mary Fowler's goal drought is officially over.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-16/mary-fowler-goal-manchester-city-crystal-palace-wsl/107504690"/>
+    <summary><![CDATA[It took two days, but the WSL confirms Mary Fowler's goal drought is officially over.]]></summary>
+    <category term="Soccer"/>
+    <category term="Sport"/>
+    <published>2026-12-15T20:19:09+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-16/federal-politics-live-blog-albanese-g20/107502198</id>
     <title><![CDATA[Live: PM to discuss cyber attacks at national cabinet meeting]]></title>
@@ -88,8 +184,11 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-16/victoria-big-build-royal-commission-major-moments/107502574</id>
-    <title><![CDATA[Royal commission that sealed historic Labor loss wraps for 2026]]></title>
+    <title><![CDATA[Bikies, bracelets and a $20k souvlaki order: Big Build inquiry over for 2026]]></title>
     <updated>2026-12-15T19:33:36+00:00</updated>
+    <author>
+      <name>Judd Boaz, Antonia O'Flaherty, and Costa Haritos</name>
+    </author>
     <content type="html"><![CDATA[<p>The final Big Build royal commission hearings of 2026 have now been held, bringing weeks of testimony and revelations to a close.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-16/victoria-big-build-royal-commission-major-moments/107502574"/>
@@ -144,6 +243,9 @@
     <id>https://www.abc.net.au/news/2026-12-16/the-most-complained-about-ads-for-2026/107492376</id>
     <title><![CDATA['Disgusting' dog food ad tops 2026 complaints list]]></title>
     <updated>2026-12-15T19:23:17+00:00</updated>
+    <author>
+      <name>Liana Walker</name>
+    </author>
     <content type="html"><![CDATA[<p>A "disgusting" ad about cleaning up messy dog poo was the most complained-about ad this year, with viewers questioning why they had to see dog poo at dinner time.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-16/the-most-complained-about-ads-for-2026/107492376"/>
@@ -225,8 +327,19 @@
     <published>2026-12-15T18:30:00+00:00</published>
   </entry>
   <entry>
+    <id>https://www.abc.net.au/news/2026-12-16/travel-quiz-december-16/107492876</id>
+    <title><![CDATA[Quiz: Can you conquer our trip around the world?]]></title>
+    <updated>2026-12-15T18:30:00+00:00</updated>
+    <content type="html"><![CDATA[<p>The Statue of Unity, the world’s tallest, is found in which country? How many country names begin with the letter D?
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-16/travel-quiz-december-16/107492876"/>
+    <summary><![CDATA[The Statue of Unity, the world’s tallest, is found in which country? How many country names begin with the letter D?]]></summary>
+    <category term="Travel and Tourism"/>
+    <published>2026-12-15T18:30:00+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.abc.net.au/news/health/2026-12-16/toddler-milk-formula-advertising/107469896</id>
-    <title><![CDATA['Blurred lines' between baby formula and toddler milk confuse parents]]></title>
+    <title><![CDATA[Confusing marketing makes toddler milk seem essential, experts say]]></title>
     <updated>2026-12-15T18:30:00+00:00</updated>
     <author>
       <name>Lauren Roberts and Ellen Phiddian</name>
@@ -243,7 +356,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-16/dune-part-three-review-zendaya-timothee-chalamet/107500282</id>
-    <title><![CDATA[Dune: Part Three soars visually but can't stick the landing]]></title>
+    <title><![CDATA[Dune: Part Three doesn't know what to do with its women]]></title>
     <updated>2026-12-15T18:30:00+00:00</updated>
     <author>
       <name>Silvi Vann-Wall</name>
@@ -255,36 +368,6 @@
     <category term="Movies"/>
     <category term="Arts, Culture and Entertainment"/>
     <published>2026-12-15T18:30:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-16/travel-quiz-december-16/107492876</id>
-    <title><![CDATA[Quiz: Can you conquer our trip around the world?]]></title>
-    <updated>2026-12-15T18:30:00+00:00</updated>
-    <content type="html"><![CDATA[<p>The Statue of Unity, the world’s tallest, is found in which country? How many country names begin with the letter D?
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-16/travel-quiz-december-16/107492876"/>
-    <summary><![CDATA[The Statue of Unity, the world’s tallest, is found in which country? How many country names begin with the letter D?]]></summary>
-    <category term="Travel and Tourism"/>
-    <published>2026-12-15T18:30:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-16/victoria-scraps-vni-west-prioritising-gas-exploration-energy/107497364</id>
-    <title><![CDATA[Victoria set to turn back to gas for energy mix]]></title>
-    <updated>2026-12-15T18:00:00+00:00</updated>
-    <author>
-      <name>Norman Hermant</name>
-    </author>
-    <content type="html"><![CDATA[<p>Victoria's Labor government was all about electrification but the Coalition is now betting on gas.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-16/victoria-scraps-vni-west-prioritising-gas-exploration-energy/107497364"/>
-    <summary><![CDATA[Victoria's Labor government was all about electrification but the Coalition is now betting on gas.]]></summary>
-    <category term="Energy Industry"/>
-    <category term="Energy Policy"/>
-    <category term="Renewable Energy"/>
-    <category term="Oil and Gas"/>
-    <category term="Batteries"/>
-    <category term="State and Territory Government"/>
-    <published>2026-12-15T18:00:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-16/how-australians-travelled-domestically-and-internationally/107495650</id>
@@ -315,82 +398,5 @@
     <category term="Government and Politics"/>
     <category term="Federal Parliament"/>
     <published>2026-12-15T18:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-16/woolworths-hack-behind-the-scenes/107500700</id>
-    <title><![CDATA[Severity of Woolworths hack critical to recovery timelines, experts say]]></title>
-    <updated>2026-12-15T18:00:00+00:00</updated>
-    <author>
-      <name>Ange Lavoipierre</name>
-    </author>
-    <content type="html"><![CDATA[<p>There are several possible reasons why Woolworths is still offline more than a week after being hacked, cybersecurity experts say.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-16/woolworths-hack-behind-the-scenes/107500700"/>
-    <summary><![CDATA[There are several possible reasons why Woolworths is still offline more than a week after being hacked, cybersecurity experts say.]]></summary>
-    <category term="Cyber Security"/>
-    <category term="Cyber Crime"/>
-    <category term="AI"/>
-    <category term="AI Ethics"/>
-    <published>2026-12-15T18:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-16/russia-ukraine-prisoner-of-war-swap/107504314</id>
-    <title><![CDATA[Russia and Ukraine begin biggest prisoner-of-war exchange since Putin's invasion]]></title>
-    <updated>2026-12-15T15:40:31+00:00</updated>
-    <content type="html"><![CDATA[<p>Both sides begin an annual exchange that could free up to 1,700 prisoners of war, the largest since the Ukraine war began.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-16/russia-ukraine-prisoner-of-war-swap/107504314"/>
-    <summary><![CDATA[Both sides begin an annual exchange that could free up to 1,700 prisoners of war, the largest since the Ukraine war began.]]></summary>
-    <category term="World Politics"/>
-    <category term="Prisons"/>
-    <category term="Foreign Affairs"/>
-    <category term="Defence and National Security"/>
-    <published>2026-12-15T15:40:31+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-16/gas-and-heat-hamper-search-for-trapped-indian-mine-workers/107504440</id>
-    <title><![CDATA[Toxic gases and 'unbearable' temperatures hamper search for Indian miners]]></title>
-    <updated>2026-12-15T15:22:25+00:00</updated>
-    <content type="html"><![CDATA[<p>Rescuers say they are struggling with "unbearable" temperatures in the mine and "high concentrations of methane and inflammable gases" to reach more than 50 trapped workers.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-16/gas-and-heat-hamper-search-for-trapped-indian-mine-workers/107504440"/>
-    <summary><![CDATA[Rescuers say they are struggling with "unbearable" temperatures in the mine and "high concentrations of methane and inflammable gases" to reach more than 50 trapped workers.]]></summary>
-    <category term="Mining Accidents and Incidents"/>
-    <published>2026-12-15T15:22:25+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-16/australian-housing-market-loses-500-billion-dollars-value-2026/107501826</id>
-    <title><![CDATA[Australia's housing market takes $500 billion hit as prices tumble]]></title>
-    <updated>2026-12-15T13:00:41+00:00</updated>
-    <author>
-      <name>Hanan Dervisevic</name>
-    </author>
-    <content type="html"><![CDATA[<p>The total value of residential real estate fell from $12.2 trillion to $11.7 trillion in the year to November, according to Cotality data.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-16/australian-housing-market-loses-500-billion-dollars-value-2026/107501826"/>
-    <summary><![CDATA[The total value of residential real estate fell from $12.2 trillion to $11.7 trillion in the year to November, according to Cotality data.]]></summary>
-    <category term="Property Prices"/>
-    <category term="Real Estate Industry"/>
-    <category term="Economic Trends and Indicators"/>
-    <category term="Mortgages"/>
-    <category term="Economic Growth"/>
-    <published>2026-12-15T13:00:41+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-15/australia-cannot-defend-itself-without-us-help/107503800</id>
-    <title><![CDATA[Australia cannot defend itself without US help, Lowy report warns]]></title>
-    <updated>2026-12-15T12:29:18+00:00</updated>
-    <author>
-      <name>Olivia Caisley</name>
-    </author>
-    <content type="html"><![CDATA[<p>Australia could use its geography, local industry and upcoming US submarine rotations to leverage secure joint command for its defence, the report argues.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-15/australia-cannot-defend-itself-without-us-help/107503800"/>
-    <summary><![CDATA[Australia could use its geography, local industry and upcoming US submarine rotations to leverage secure joint command for its defence, the report argues.]]></summary>
-    <category term="Defence Forces"/>
-    <category term="Federal Government"/>
-    <category term="Government and Politics"/>
-    <category term="World Politics"/>
-    <published>2026-12-15T12:29:18+00:00</published>
   </entry>
 </feed>

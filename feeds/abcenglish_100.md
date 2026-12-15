@@ -1,3 +1,63 @@
+### Calls for more clarity on data centres after WA government releases new guidance
+
+*2026-12-15 21:19｜Keane Bourke*
+
+The data centre industry and its opponents are demanding more clarity after the WA government released a set of "expectations" for the sector.
+
+標籤：Data Centres、Data Privacy、Information Technology Industry、State and Territory Government、State and Territory Parliament、Infrastructure Policy、Government and Politics
+
+
+---
+### No automatic inclusion for hockey, equestrian at Brisbane Olympics
+
+*2026-12-15 21:08｜Georgie Hewson*
+
+The first 38 of 47 IOC-proposed disciplines are being recommended to the IOC Session for inclusion in the Brisbane 2032 Olympic program. Here's the list.
+
+標籤：Olympic Games
+
+
+---
+### NT government accused of cherrypicking advice on child protection laws
+
+*2026-12-15 20:52｜Roxanne Fitzgerald*
+
+Australia's National Indigenous Children's Commissioner is among leading experts who have been blocked from providing feedback on the NT government's latest proposed changes to child protection laws.
+
+標籤：Children、State and Territory Government、Human Rights
+
+
+---
+### Parts of SA continue to sizzle in severe heatwave
+
+*2026-12-15 20:32｜Natarsha Kallios*
+
+Most of the northern parts of South Australia continue to swelter through a severe heatwave, as authorities remind residents about health risks when overnight temperatures remain elevated.
+
+標籤：Heatwaves、Weather
+
+
+---
+### Live: Wall Street worries drive another losing session, ASX set to fall again
+
+*2026-12-15 20:19｜Stephen Letts*
+
+The ASX is set for its fourth losing session as the selling continues on Wall Street. Follow the day's events and insights from our business reporters on our live blog.
+
+標籤：Stock Market、Financial Markets、Currency、Cryptocurrency、Economy、Company News
+
+
+---
+### Fowler goal drought officially over after 48-hour wait
+
+*2026-12-15 20:19*
+
+It took two days, but the WSL confirms Mary Fowler's goal drought is officially over.
+
+標籤：Soccer、Sport
+
+
+---
 ### Live: PM to discuss cyber attacks at national cabinet meeting
 
 *2026-12-15 20:06｜Joshua Boscaini*
@@ -48,9 +108,9 @@ Tahlia McGrath claims her first international five-wicket haul, spearheading Aus
 
 
 ---
-### Royal commission that sealed historic Labor loss wraps for 2026
+### Bikies, bracelets and a $20k souvlaki order: Big Build inquiry over for 2026
 
-*2026-12-15 19:33*
+*2026-12-15 19:33｜Judd Boaz, Antonia O'Flaherty, and Costa Haritos*
 
 The final Big Build royal commission hearings of 2026 have now been held, bringing weeks of testimony and revelations to a close.
 
@@ -88,7 +148,7 @@ The regional Victorian shire of Baw Baw is growing significantly, but residents 
 ---
 ### 'Disgusting' dog food ad tops 2026 complaints list
 
-*2026-12-15 19:23*
+*2026-12-15 19:23｜Liana Walker*
 
 A "disgusting" ad about cleaning up messy dog poo was the most complained-about ad this year, with viewers questioning why they had to see dog poo at dinner time.
 
@@ -136,26 +196,6 @@ ABC Arts critics share their favourite reads of the year, including the latest r
 
 
 ---
-### 'Blurred lines' between baby formula and toddler milk confuse parents
-
-*2026-12-15 18:30｜Lauren Roberts and Ellen Phiddian*
-
-Australian parents struggle to tell the difference between advertising for baby formula and toddler milk, study suggests.
-
-標籤：Infant Health、Diet and Nutrition、Health、Children's Health
-
-
----
-### Dune: Part Three soars visually but can't stick the landing
-
-*2026-12-15 18:30｜Silvi Vann-Wall*
-
-The conclusion to Denis Villeneuve's Dune trilogy is bombastic, broad and beautiful but it can't compare to its predecessors.
-
-標籤：Movies、Arts, Culture and Entertainment
-
-
----
 ### Quiz: Can you conquer our trip around the world?
 
 *2026-12-15 18:30*
@@ -166,13 +206,23 @@ The Statue of Unity, the world’s tallest, is found in which country? How many 
 
 
 ---
-### Victoria set to turn back to gas for energy mix
+### Confusing marketing makes toddler milk seem essential, experts say
 
-*2026-12-15 18:00｜Norman Hermant*
+*2026-12-15 18:30｜Lauren Roberts and Ellen Phiddian*
 
-Victoria's Labor government was all about electrification but the Coalition is now betting on gas.
+Australian parents struggle to tell the difference between advertising for baby formula and toddler milk, study suggests.
 
-標籤：Energy Industry、Energy Policy、Renewable Energy、Oil and Gas、Batteries、State and Territory Government
+標籤：Infant Health、Diet and Nutrition、Health、Children's Health
+
+
+---
+### Dune: Part Three doesn't know what to do with its women
+
+*2026-12-15 18:30｜Silvi Vann-Wall*
+
+The conclusion to Denis Villeneuve's Dune trilogy is bombastic, broad and beautiful but it can't compare to its predecessors.
+
+標籤：Movies、Arts, Culture and Entertainment
 
 
 ---
@@ -193,53 +243,3 @@ Australians travelled overseas in 2026 more than last year, despite airfare pric
 After the Bondi terror attack, the nation's leaders agreed to gun reforms. It quickly fell apart.
 
 標籤：Federal Government、Government and Politics、Federal Parliament
-
-
----
-### Severity of Woolworths hack critical to recovery timelines, experts say
-
-*2026-12-15 18:00｜Ange Lavoipierre*
-
-There are several possible reasons why Woolworths is still offline more than a week after being hacked, cybersecurity experts say.
-
-標籤：Cyber Security、Cyber Crime、AI、AI Ethics
-
-
----
-### Russia and Ukraine begin biggest prisoner-of-war exchange since Putin's invasion
-
-*2026-12-15 15:40*
-
-Both sides begin an annual exchange that could free up to 1,700 prisoners of war, the largest since the Ukraine war began.
-
-標籤：World Politics、Prisons、Foreign Affairs、Defence and National Security
-
-
----
-### Toxic gases and 'unbearable' temperatures hamper search for Indian miners
-
-*2026-12-15 15:22*
-
-Rescuers say they are struggling with "unbearable" temperatures in the mine and "high concentrations of methane and inflammable gases" to reach more than 50 trapped workers.
-
-標籤：Mining Accidents and Incidents
-
-
----
-### Australia's housing market takes $500 billion hit as prices tumble
-
-*2026-12-15 13:00｜Hanan Dervisevic*
-
-The total value of residential real estate fell from $12.2 trillion to $11.7 trillion in the year to November, according to Cotality data.
-
-標籤：Property Prices、Real Estate Industry、Economic Trends and Indicators、Mortgages、Economic Growth
-
-
----
-### Australia cannot defend itself without US help, Lowy report warns
-
-*2026-12-15 12:29｜Olivia Caisley*
-
-Australia could use its geography, local industry and upcoming US submarine rotations to leverage secure joint command for its defence, the report argues.
-
-標籤：Defence Forces、Federal Government、Government and Politics、World Politics

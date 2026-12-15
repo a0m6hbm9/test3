@@ -48,6 +48,16 @@
 
 蓄意造成骚扰、惊恐或困扰，罪成则可被判监最长六个月、罚款最多5000元，或两者兼施。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_mailing_graphic_1.png%3Fitok%3Dmn9D8AZe&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F25%2Fstt_8world_thumbnail.jpg%3Fitok%3DIhannrd5&q=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
+
 標籤：网络霸凌、起底、人肉搜索、doxxing、harassment、防止骚扰法令
 
 
@@ -69,6 +79,16 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F3844202-20171003-sg-handcuffs-stock4.jpg%3Fitok%3D9mNk5F06&q=75" alt="示意图。（图: istock）"></div><p align="center"><em>示意图。（图: istock）</em></p>
 
 酒店发现可疑住客后报警，揭发一起涉及金条的诈骗相关案件。一名37岁男子涉嫌协助诈骗团伙收取和转交价值超过3万1000元的金条而被捕，他将在明天（16日）被控上法庭。 警方今天（15日）发文告说，当局昨天（14日）接获求助电话，指如切路一家酒店有一名可疑住客。 警员到场后检查男子的手机，发现他涉嫌代他人收取和转交涉及投资骗局的物品。 初步调查显示，男子曾向一名投资骗局的受害者收取两根总值约3万1640元的金条，再将金条转交给诈骗团伙中身份不明的成员。 男子将在明天被控协助他人保留犯罪所得。一旦罪成，可被判坐牢最长十年、罚款最高50万元，或两者兼施。 警方强调，当局严肃看待任何涉及诈骗的行为，并将依法处置违法者。 诈骗分子、诈骗团伙成员或为团伙招募成员的人士将面对至少六下、最多24下的强制鞭刑。协助诈骗分子清洗诈骗所得的钱骡，则可能被判最多12下鞭刑。 任何被发现与这类罪案有关的人士都将被追究责任。 在设施限制框架（Facility Restriction Framework）下，所有涉及钱骡罪行的人士都可能面临银行服务及手机线路使用的限制，以防止他们继续协助诈骗活动。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_mailing_graphic_1.png%3Fitok%3Dmn9D8AZe&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F25%2Fstt_8world_thumbnail.jpg%3Fitok%3DIhannrd5&q=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
 
 標籤：诈骗、钱骡、money laundering、police、新加坡警察部队、scam
 
@@ -111,6 +131,22 @@
 据报道，她乘坐中国南方航空的经济舱，从墨西哥城经蒂华纳（ Tijuana ）飞往深圳，飞行时间约 20 小时。
 
 彭博社指出，辛鲍姆的前任出售了总统专机，而节俭出访是她广受欢迎的核心因素。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_mailing_graphic_1.png%3Fitok%3Dmn9D8AZe&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fthumbnail.png%3Fitok%3DrOAwrZQw&q=75" alt="20261215 plane"></div><p align="center"><em>20261215 plane</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797336009-image.jpg%3Fitok%3DW_F7hc4j&q=75" alt="20261215_TR_Leadup_ThemeSong"></div><p align="center"><em>20261215_TR_Leadup_ThemeSong</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797326455-image.jpg%3Fitok%3DDA6qXshp&q=75" alt="20261215_HS_Vert"></div><p align="center"><em>20261215_HS_Vert</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F36_yzh_effie_lo_thumbnail_short_2_with_title.jpg%3Fitok%3DSz8k5OKB&q=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F25%2Fstt_8world_thumbnail.jpg%3Fitok%3DIhannrd5&q=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
 
 標籤：墨西哥、Mexico、辛鲍姆、Claudia Sheinbaum、经济舱乘、economy class、G20 Summit、二十国集团领导人峰会
 
@@ -166,6 +202,22 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fimg_8330.png%3Fitok%3DVtWaZQlq&q=75" alt="陆路交通管理局将加大执法力度 取缔重型车辆超载"></div><p align="center"><em>陆路交通管理局将加大执法力度 取缔重型车辆超载</em></p>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_mailing_graphic_1.png%3Fitok%3Dmn9D8AZe&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797336009-image.jpg%3Fitok%3DW_F7hc4j&q=75" alt="20261215_TR_Leadup_ThemeSong"></div><p align="center"><em>20261215_TR_Leadup_ThemeSong</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797326455-image.jpg%3Fitok%3DDA6qXshp&q=75" alt="20261215_HS_Vert"></div><p align="center"><em>20261215_HS_Vert</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F36_yzh_effie_lo_thumbnail_short_2_with_title.jpg%3Fitok%3DSz8k5OKB&q=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F25%2Fstt_8world_thumbnail.jpg%3Fitok%3DIhannrd5&q=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
+
 標籤：丹那美拉海岸路、脚踏车
 
 
@@ -214,6 +266,16 @@ ACRES野生动物救援与康复经理林倩俪（Karina Lim）表示，这只�
 
 协会指出，接获的救援个案中，越来越多野生动物已经习惯与人类接触。这些动物往往需要更长的康复时间，重新学习如何独立生存，才能重返大自然。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797336009-image.jpg%3Fitok%3DW_F7hc4j&q=75" alt="20261215_TR_Leadup_ThemeSong"></div><p align="center"><em>20261215_TR_Leadup_ThemeSong</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797326455-image.jpg%3Fitok%3DDA6qXshp&q=75" alt="20261215_HS_Vert"></div><p align="center"><em>20261215_HS_Vert</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F36_yzh_effie_lo_thumbnail_short_2_with_title.jpg%3Fitok%3DSz8k5OKB&q=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F25%2Fstt_8world_thumbnail.jpg%3Fitok%3DIhannrd5&q=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
+
 標籤：关爱动物研究协会、ACRES
 
 
@@ -243,6 +305,14 @@ ACRES野生动物救援与康复经理林倩俪（Karina Lim）表示，这只�
 许南盛表示：“我觉得这是一首很温暖的歌，很温暖然后又经历了可能很多人生历练，最后还是带着一个盼望，因为他最后唱到说‘心中无限辽阔，看对岸万家灯火’。很多时候这里的节奏太快了，你要把自己抽离出来，到那个小岛上看对岸的万家灯火。你再看到，真的是有海风的，是有味道的，是有人情的。”
 
 主题曲视频和更多创作幕后故事将在本周五推出。一连六集的《海岛岁月》从1月5日起每逢星期二晚上8点半，通过八频道和mewatch播出。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797336009-image.jpg%3Fitok%3DW_F7hc4j&q=75" alt="20261215_TR_Leadup_ThemeSong"></div><p align="center"><em>20261215_TR_Leadup_ThemeSong</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797326455-image.jpg%3Fitok%3DDA6qXshp&q=75" alt="20261215_HS_Vert"></div><p align="center"><em>20261215_HS_Vert</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F36_yzh_effie_lo_thumbnail_short_2_with_title.jpg%3Fitok%3DSz8k5OKB&q=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
 
 標籤：星期二特写、Tuesday Report、主题曲、新谣、xinyao、梁文福、许南盛
 
@@ -284,6 +354,22 @@ ACRES野生动物救援与康复经理林倩俪（Karina Lim）表示，这只�
 
 两国也将探讨永续航空燃料的政策与技术交流，推动国际航空业脱碳。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_mailing_graphic_1.png%3Fitok%3Dmn9D8AZe&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fthumbnail.png%3Fitok%3DrOAwrZQw&q=75" alt="20261215 plane"></div><p align="center"><em>20261215 plane</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797336009-image.jpg%3Fitok%3DW_F7hc4j&q=75" alt="20261215_TR_Leadup_ThemeSong"></div><p align="center"><em>20261215_TR_Leadup_ThemeSong</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797326455-image.jpg%3Fitok%3DDA6qXshp&q=75" alt="20261215_HS_Vert"></div><p align="center"><em>20261215_HS_Vert</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F36_yzh_effie_lo_thumbnail_short_2_with_title.jpg%3Fitok%3DSz8k5OKB&q=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F25%2Fstt_8world_thumbnail.jpg%3Fitok%3DIhannrd5&q=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
+
 標籤：荷兰、Netherlands、黄循财、Lawrence Wong
 
 
@@ -313,6 +399,22 @@ ACRES野生动物救援与康复经理林倩俪（Karina Lim）表示，这只�
 居民恩琳说：“我们看到更多居民晚饭后出来散步，他们会停下来和邻居聊聊天，打个招呼、拍拍照，也有其他地区的居民慕名而来，拍照留念和感受这里的佳节气氛。”
 
 缤纷的灯饰让居民有更多机会走出家门同邻居话家常，进一步拉近彼此的距离。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_mailing_graphic_1.png%3Fitok%3Dmn9D8AZe&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797336009-image.jpg%3Fitok%3DW_F7hc4j&q=75" alt="20261215_TR_Leadup_ThemeSong"></div><p align="center"><em>20261215_TR_Leadup_ThemeSong</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797326455-image.jpg%3Fitok%3DDA6qXshp&q=75" alt="20261215_HS_Vert"></div><p align="center"><em>20261215_HS_Vert</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F36_yzh_effie_lo_thumbnail_short_2_with_title.jpg%3Fitok%3DSz8k5OKB&q=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F25%2Fstt_8world_thumbnail.jpg%3Fitok%3DIhannrd5&q=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
 
 標籤：圣诞节、圣诞装饰、废弃材料、邻里、Christmas Decor
 
@@ -406,6 +508,16 @@ Mei表示，直到晚上8、9点后，才有相关人员前来记录事件经过
 
 《8视界新闻网》已向警方和SMRT查询更多详情。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797336009-image.jpg%3Fitok%3DW_F7hc4j&q=75" alt="20261215_TR_Leadup_ThemeSong"></div><p align="center"><em>20261215_TR_Leadup_ThemeSong</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797326455-image.jpg%3Fitok%3DDA6qXshp&q=75" alt="20261215_HS_Vert"></div><p align="center"><em>20261215_HS_Vert</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F36_yzh_effie_lo_thumbnail_short_2_with_title.jpg%3Fitok%3DSz8k5OKB&q=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F25%2Fstt_8world_thumbnail.jpg%3Fitok%3DIhannrd5&q=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
+
 標籤：穿着、妇女、地铁、Somerset mrt、SMRT Train、yishun
 
 
@@ -438,6 +550,14 @@ OpenAI也表示，不会等待联邦政府采取行动，而是会在这期间�
 
 多名商界领袖近期也对人工智能带来的安全风险发出警告。摩根大通首席执行官戴蒙（Jamie Dimon）和微软总裁史密斯（Brad Smith）上星期告诉美国国会议员，利用人工智能发动的网络攻击可能扰乱包括银行在内的关键基础设施。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797336009-image.jpg%3Fitok%3DW_F7hc4j&q=75" alt="20261215_TR_Leadup_ThemeSong"></div><p align="center"><em>20261215_TR_Leadup_ThemeSong</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797326455-image.jpg%3Fitok%3DDA6qXshp&q=75" alt="20261215_HS_Vert"></div><p align="center"><em>20261215_HS_Vert</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F36_yzh_effie_lo_thumbnail_short_2_with_title.jpg%3Fitok%3DSz8k5OKB&q=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
+
 標籤：OpenAI、人工智能、监管机构、安全标准、Artificial Intelligence
 
 
@@ -465,6 +585,22 @@ OpenAI也表示，不会等待联邦政府采取行动，而是会在这期间�
 一家国防人工智能企业的副总裁说，无人车辆能够自主执行指定任务，遇到紧急情况时则由人员接管。韩国陆军也在逐步打造全长约250公里的非军事区三维虚拟模型，让无人系统学习适应地形，并进行远程操作。
 
 不过要在非军事区部署无人设备，还需要联合国军司令部的配合。机器人或无人机一旦误闯军事分界线，就可能引发朝韩冲突。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_mailing_graphic_1.png%3Fitok%3Dmn9D8AZe&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fthumbnail.png%3Fitok%3DrOAwrZQw&q=75" alt="20261215 plane"></div><p align="center"><em>20261215 plane</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797336009-image.jpg%3Fitok%3DW_F7hc4j&q=75" alt="20261215_TR_Leadup_ThemeSong"></div><p align="center"><em>20261215_TR_Leadup_ThemeSong</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797326455-image.jpg%3Fitok%3DDA6qXshp&q=75" alt="20261215_HS_Vert"></div><p align="center"><em>20261215_HS_Vert</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F36_yzh_effie_lo_thumbnail_short_2_with_title.jpg%3Fitok%3DSz8k5OKB&q=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F25%2Fstt_8world_thumbnail.jpg%3Fitok%3DIhannrd5&q=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
 
 標籤：加强边境防卫、机器狗、无人机、韩国
 
@@ -508,6 +644,22 @@ OpenAI也表示，不会等待联邦政府采取行动，而是会在这期间�
 
 维拉尔塔表示，身为国民警卫队队员帮助他在事发时保持冷静、没有恐慌。他也希望涉事男子被找到，并获得所需帮助。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_mailing_graphic_1.png%3Fitok%3Dmn9D8AZe&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797336009-image.jpg%3Fitok%3DW_F7hc4j&q=75" alt="20261215_TR_Leadup_ThemeSong"></div><p align="center"><em>20261215_TR_Leadup_ThemeSong</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797326455-image.jpg%3Fitok%3DDA6qXshp&q=75" alt="20261215_HS_Vert"></div><p align="center"><em>20261215_HS_Vert</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F36_yzh_effie_lo_thumbnail_short_2_with_title.jpg%3Fitok%3DSz8k5OKB&q=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F25%2Fstt_8world_thumbnail.jpg%3Fitok%3DIhannrd5&q=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
+
 標籤：美国、United States、黑人男子、骚扰、亚裔
 
 
@@ -539,6 +691,24 @@ Instarem官网的通告具体（15日）显示，公司正在为用户进行退�
 旅游网站The MileLion创办人Aaron Wong说，他的读者从12月2日开始陆续反映出现问题。他亲自开启应用程序后，确认平台已完全瘫痪，而且他也同样无法利用amaze卡进行外币交易。 他说，这次服务中断正值年终旅游旺季，许多持卡人身在海外，受到服务中断影响。 他补充说：“真正雪上加霜的是，Instarem在这件事上的沟通相当欠缺。” 他也指出，应用程序早在12月2日就已无法使用，但公司直到12月5日才透露发现系统出现异常活动。 另一名用户Tony Yeoh原本打算下周带家人到中国旅行时也使用amaze卡付款，不料遇到这样的情况。 为了不让旅途受影响，他正在申请另一张多币种卡，希望在一个星期内就有新卡带出国。
 
 Instarem首席营运长Spencer Hanlon本月5日告诉亚洲新闻台，公司在发现异常活动后，立即启动了事故应变程序。 “鉴于金融服务业面临更广泛的安全挑战，我们采取了预防措施，暂时停止服务，以保障客户资金。” 他补充说，客户的资金没有在事故中受到影响。 一些Instarem客户也向CNA证实，他们上星期开始通过PayNow收到退款，金额似乎是他们的Instarem钱包余额。 金管局12月6日表示，正就服务暂停一事，向Instarem的母公司Nium跟进。 金管局当时说，公司必须进行彻底的“根本原因评估”，并采取必要的补救措施。 亚洲新闻台已向Instarem询问服务中断的原因及预计恢复服务的时间，并向金管局了解最新情况。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2Fscreenshot_2026-12-05_174210.png%3Fitok%3DFo873ZwD&q=75" alt="系统出现异常活动？Instarem暂停旗下所有服务"></div><p align="center"><em>系统出现异常活动？Instarem暂停旗下所有服务</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F05%2F14%2Fscreenshot_2025-05-14_165518.png%3Fitok%3D_NoFUiW2&q=75" alt="多元货币电子钱包Amaze出现技术问题 用户可见其他人信息"></div><p align="center"><em>多元货币电子钱包Amaze出现技术问题 用户可见其他人信息</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F31%2Fistock-2240286508.jpg%3Fitok%3DDhZqjdqs&q=75" alt="专家：佳节来临网络攻击料增加 慎防AI钓鱼邮件"></div><p align="center"><em>专家：佳节来临网络攻击料增加 慎防AI钓鱼邮件</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F02%2F17%2Fistock-2035601113.jpg%3Fitok%3DkXE52X0R&q=75" alt="iChange服务器遭入侵 支付卡服务至今未恢复"></div><p align="center"><em>iChange服务器遭入侵 支付卡服务至今未恢复</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797326455-image.jpg%3Fitok%3DDA6qXshp&q=75" alt="20261215_HS_Vert"></div><p align="center"><em>20261215_HS_Vert</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F36_yzh_effie_lo_thumbnail_short_2_with_title.jpg%3Fitok%3DSz8k5OKB&q=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F25%2Fstt_8world_thumbnail.jpg%3Fitok%3DIhannrd5&q=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
 
 標籤：InstaReM、Amaze、暂停服务、information vacuum、资讯真空、service disruption、电子钱包、电子转账、退款
 
@@ -612,6 +782,14 @@ Instarem首席营运长Spencer Hanlon本月5日告诉亚洲新闻台，公司在
 
 发言人强调，警员必须奉公守法，任何触犯法律的警员都将受到严厉处置。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797336009-image.jpg%3Fitok%3DW_F7hc4j&q=75" alt="20261215_TR_Leadup_ThemeSong"></div><p align="center"><em>20261215_TR_Leadup_ThemeSong</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797326455-image.jpg%3Fitok%3DDA6qXshp&q=75" alt="20261215_HS_Vert"></div><p align="center"><em>20261215_HS_Vert</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F36_yzh_effie_lo_thumbnail_short_2_with_title.jpg%3Fitok%3DSz8k5OKB&q=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
+
 標籤：坐牢、jail、下药、drug
 
 
@@ -635,6 +813,34 @@ Instarem首席营运长Spencer Hanlon本月5日告诉亚洲新闻台，公司在
 美联社在今天（15日）下午开始的线上直播中注明，泰国已故王太后诗丽吉（Queen Sirikit）的皇家火化仪式为期五天。（图：YouTube/美联社）
 
 副总理兼能源、贸易及工业部长（贸易）颜金勇明天（16日）将以总理特使（Special Emissary of the Prime Minister）身份，代表我国出席泰国已故王太后诗丽吉（Queen Sirikit）的皇家火化典礼。，15国的王室成员和政府官员将出席典礼。外交部今天（15日）发表文告说，能源、贸易及工业部和外交部的官员也将随同颜金勇前往泰国。泰国王太后诗丽吉于去年10月24日病逝，享耆寿93岁。泰国随后展开一年的哀悼期。
+
+泰王太后火葬典礼明天举行 15国代表包括颜金勇赴曼谷哀悼
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F27%2F2025-10-27_15h21_25.png%3Fitok%3DaMaicX8_&q=75" alt="泰王太后火葬典礼明天举行 15国代表包括颜金勇赴曼谷哀悼"></div>
+
+李资政访泰吊唁王太后诗丽吉 并同阿努廷会面
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F11%2F04%2Fimg_6348_0.jpeg%3Fitok%3DzhJt6ocM&q=75" alt="李资政访泰吊唁王太后诗丽吉 并同阿努廷会面"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F27%2F20251027_queen_sirikit.jpg%3Fitok%3DXlHDf4Jz&q=75" alt="我国多名领袖哀悼泰国王太后诗丽吉逝世"></div><p align="center"><em>我国多名领袖哀悼泰国王太后诗丽吉逝世</em></p>
+
+thailand royal family
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_mailing_graphic_1.png%3Fitok%3Dmn9D8AZe&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fthumbnail.png%3Fitok%3DrOAwrZQw&q=75" alt="20261215 plane"></div><p align="center"><em>20261215 plane</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797336009-image.jpg%3Fitok%3DW_F7hc4j&q=75" alt="20261215_TR_Leadup_ThemeSong"></div><p align="center"><em>20261215_TR_Leadup_ThemeSong</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797326455-image.jpg%3Fitok%3DDA6qXshp&q=75" alt="20261215_HS_Vert"></div><p align="center"><em>20261215_HS_Vert</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F36_yzh_effie_lo_thumbnail_short_2_with_title.jpg%3Fitok%3DSz8k5OKB&q=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F25%2Fstt_8world_thumbnail.jpg%3Fitok%3DIhannrd5&q=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
 
 標籤：颜金勇、总理特使、王太后诗丽吉、火化、cremation、thailand royal family
 
@@ -689,6 +895,22 @@ Instarem首席营运长Spencer Hanlon本月5日告诉亚洲新闻台，公司在
 由于并非所有售后处理个案都能归咎于电容器缺陷，法庭将截至去年9月底的相关个案数量下调两成。考虑到保修期陆续届满，预计日后的个案数量则下调三成。
 
 部分运输及返工费用仍有待确认，诉讼费及判决前利息等事项也尚待处理。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_mailing_graphic_1.png%3Fitok%3Dmn9D8AZe&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797336009-image.jpg%3Fitok%3DW_F7hc4j&q=75" alt="20261215_TR_Leadup_ThemeSong"></div><p align="center"><em>20261215_TR_Leadup_ThemeSong</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797326455-image.jpg%3Fitok%3DDA6qXshp&q=75" alt="20261215_HS_Vert"></div><p align="center"><em>20261215_HS_Vert</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F36_yzh_effie_lo_thumbnail_short_2_with_title.jpg%3Fitok%3DSz8k5OKB&q=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F25%2Fstt_8world_thumbnail.jpg%3Fitok%3DIhannrd5&q=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
 
 標籤：戴森、吸尘器、新加坡国际商业法庭、SICC、vacuum cleaner、Dyson
 

@@ -36,6 +36,14 @@
 
 G20普丁視訊稱否認入侵烏 義總理.歐盟：「即刻停戰」
 
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/X3s1CEUsYxw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/AzRc0jcF01M/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/j98fWIDPGiM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/_BH664FXE6o/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112326.jpg&q=75"></div>
 
 超越黃金！ 「特殊陸龜」20年漲幅逾10倍成新寵
@@ -114,6 +122,14 @@ JTBC新聞台主播說：「北韓勞動黨軍需工業部，第一副部長金�
 
 俄艦艇行經釣魚台列嶼附近 日本保持高度戒備
 
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/X3s1CEUsYxw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/AzRc0jcF01M/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/j98fWIDPGiM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/_BH664FXE6o/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610273094173.jpg&q=75"></div>
 
 標籤：日本、記者、逮捕、俄羅斯、居留
@@ -189,6 +205,14 @@ G20峰會焦點之一，包括歐洲各國圍剿俄羅斯總統普丁。普丁�
 而高雄六合夜市龜物品店，裡面就養了大大小小數十隻陸龜，品種都不同，但其實這都是別人棄養的陸龜。龜物品店業者說：「生病的烏龜，客人帶來，直接就會跟你講說他不養了，不想要治療牠了。」
 
 陸龜價格有高有低，後續的飼養空間，飲食和醫療照護，也都是一筆不小的開銷，業者也提醒飼養前一定要做好功課，不要一時喜歡就帶回家，最後又隨意棄養，讓牠們無家可歸。
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/X3s1CEUsYxw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/AzRc0jcF01M/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/j98fWIDPGiM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/_BH664FXE6o/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611243104669.jpg&q=75"></div>
 
@@ -322,7 +346,7 @@ G20峰會焦點之一，包括歐洲各國圍剿俄羅斯總統普丁。普丁�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112320.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112316.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112316.jpg&q=75"></div>
 
 標籤：宜蘭縣、議會、議長
 
@@ -381,6 +405,14 @@ G20峰會焦點之一，包括歐洲各國圍剿俄羅斯總統普丁。普丁�
 美國海軍作戰部長Daryl Caudle說：「1982年的這天(12/11)，俄亥俄級潛艦從第一趟，由三叉戟級潛艦執行的，戰略嚇阻巡弋任務歸來，在超過40年後，我們的俄亥俄級潛艦和操作員，仍是美國核三位一體中，最具生存能力的支柱。」
 
 幾千里外的美國佛州海湖莊園，G20峰會東道主總統川普，今年已經與中國領導人習近平，四度會面，兩人舉杯交談檯面下，美中角力棋局也正白熱化。
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/X3s1CEUsYxw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/AzRc0jcF01M/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/j98fWIDPGiM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/_BH664FXE6o/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112317.jpg&q=75"></div>
 
@@ -586,6 +618,14 @@ G20峰會焦點之一，包括歐洲各國圍剿俄羅斯總統普丁。普丁�
 
 資深媒體人單厚之說：「趁著國民黨還亂的時候，還沒穩定下來的時候，他要去拉高談判的籌碼，描繪那個未來藍白合的樣貌，等到你國民黨穩住的時候，可能已經在他的框架之下。」從布局總統大選到擴張立委席次，九合一選舉議員席次增加讓民眾黨，有了更多談判底氣。
 
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/X3s1CEUsYxw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/AzRc0jcF01M/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/j98fWIDPGiM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/_BH664FXE6o/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612083109644.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202611%2F202611283106332.jpg&q=75"></div>
@@ -642,6 +682,14 @@ G20峰會焦點之一，包括歐洲各國圍剿俄羅斯總統普丁。普丁�
 
 警方表示，張嫌過去曾有酒駕前科，被逮後不肯供出殺人動機，且語無倫次，詳細犯案動機仍待進一步調查釐清，全案朝向殺人未遂罪嫌偵辦。
 
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/X3s1CEUsYxw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/AzRc0jcF01M/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/j98fWIDPGiM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/_BH664FXE6o/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143112041.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fe4%2F76%2F59%2F07%2Fe47659079bb5776c82b906b2b17a9e7a.webp&q=75"></div>
@@ -697,6 +745,14 @@ G20峰會焦點之一，包括歐洲各國圍剿俄羅斯總統普丁。普丁�
 台北市議員(國)秦慧珠說：「剛剛那個白頭髮的那個助理呢，就是她比較信賴的資深的助理，(有聯繫上汪志冰議員嗎)，我還沒打電話給她，不可能在選後十幾天再把資料蒐集完成，所以可能在選前他們就關心到一些案子，選後才開始行動。」
 
 秦慧珠認為檢察官已掌握一定證據，為了避免影響選舉才在選後啟動，但檢方也強調案情仍在釐清當中，汪志冰25日是否能順利出席就職典禮，引發關注。
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/X3s1CEUsYxw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/AzRc0jcF01M/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/j98fWIDPGiM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/_BH664FXE6o/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112299.jpg&q=75"></div>
 
@@ -760,6 +816,14 @@ G20領袖峰會在美國佛羅里達州登場，對台灣來說，除了美國�
 
 不過有知情人士透露，草案並未納入引進核潛艦，還有緊急情況下允許運入核武的方針，另外還明文記載堅持「日中聯合聲明」等4文件的原則與共識，被解讀為在軍事上維持備戰，但在外交方面試圖降溫。
 
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/X3s1CEUsYxw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/AzRc0jcF01M/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/j98fWIDPGiM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/_BH664FXE6o/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112302.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611203103594.jpg&q=75"></div>
@@ -812,6 +876,14 @@ YouTuber「大豐大哥大」李大豐來自英國，目前居住在高雄，時
 
 聲明強調，如果有關頻道或李大豐本人的商業合作或活動邀約，請一律透過官方聯絡信箱與團隊聯繫，最後也祝福父親一切順利，感謝外界的關心與理解。
 
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/X3s1CEUsYxw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/AzRc0jcF01M/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/j98fWIDPGiM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/_BH664FXE6o/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fcf%2F4d%2Fb2%2F6e%2Fcf4db26eedac51192a1030a2b23f2ab0.webp&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F41%2F3c%2F89%2F7f%2F413c897fd0ccee862878b49c6d569ca1.webp&q=75"></div>
@@ -854,6 +926,14 @@ YouTuber「大豐大哥大」李大豐來自英國，目前居住在高雄，時
 
 * 北加州門市｜San Jose、Cupertino
 
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/X3s1CEUsYxw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/AzRc0jcF01M/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/j98fWIDPGiM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/_BH664FXE6o/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202609%2F202609203081361.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F49%2Fb6%2Fce%2Fca%2F49b6cecab6b413cec4537bd0b786d990.webp&q=75"></div>
@@ -879,6 +959,14 @@ YouTuber「大豐大哥大」李大豐來自英國，目前居住在高雄，時
 賽事主播VS.球評說：「反向，(打反向哦)，在游擊方向，啊，(陳恩，沒有處理好哦)。」罕見的失誤，讓分差持續擴大。5局下，穀保發動速度戰，再添得保險分。兩任投手也合力封鎖，先發的王浤州，主投5局只被敲3支安打丟1分，後援的廖浩丞，則是2局無失分守成。
 
 賽事主播VS.球評說：「這一棒，王聖穰打在左半邊，也沒打好，找到羅烈的手套，形成這場比賽的最後一個出局。」高一新秀，U12、U15國手王聖穰，沒能為平鎮創造奇蹟，終場由穀保以4比1拿下勝利。收下隊史第5座高中鋁聯冠軍，也是穀保家商校名的最後1冠。
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/X3s1CEUsYxw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/AzRc0jcF01M/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/j98fWIDPGiM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/_BH664FXE6o/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612153112266.jpg&q=75"></div>
 
@@ -908,7 +996,15 @@ YouTuber「大豐大哥大」李大豐來自英國，目前居住在高雄，時
 
 學生說：「有些材料的話可以和家人一起學，比較傳統希望它能傳承下去。」憑著這股堅持與巧思，將傳統春仔花加入創新，更透過校園傳承，讓這門指尖上的老工藝，繼續綻放新生命。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112284.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/X3s1CEUsYxw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/AzRc0jcF01M/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/j98fWIDPGiM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/_BH664FXE6o/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112284.jpg"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112283.jpg&q=75"></div>
 
@@ -952,6 +1048,14 @@ MLB封館後首次談判 「薪資上限」未達成共識
 
 Skubal正式降臨紐約 霸氣喊話「在大都會退休」
 
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/X3s1CEUsYxw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/AzRc0jcF01M/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/j98fWIDPGiM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/_BH664FXE6o/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612093110004.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112302.jpg&q=75"></div>
@@ -979,6 +1083,14 @@ Skubal正式降臨紐約 霸氣喊話「在大都會退休」
 蔡明翰建議，剛進買進台達電的投資人，若是閒錢這筆資金最好抱到年底，相對來說風險會比較低，如果只是1-2週的時間，短線較難獲利。總結而言，短線可考慮光寶科，長線則建議選擇市占率高且技術層次較佳的台達電。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F9c%2Fdd%2Fbd%2Fbd%2F9cddbdbd22b3b6add211a92a895eb033.webp&q=75" alt="放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/X3s1CEUsYxw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/AzRc0jcF01M/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/j98fWIDPGiM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/_BH664FXE6o/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F08%2F43%2Fd8%2Fd7%2F0843d8d77eac5b29a7a20afbc211919d.webp&q=75"></div>
 
@@ -1032,6 +1144,14 @@ Skubal正式降臨紐約 霸氣喊話「在大都會退休」
 
 從曾經的影子歌后，到如今唱出屬於自己的名字，歲月更迭歌聲依舊，林淑容始終懷抱對音樂的熱愛，唱著屬於自己的故事。
 
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/X3s1CEUsYxw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/AzRc0jcF01M/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/j98fWIDPGiM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/_BH664FXE6o/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612143111988.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612143111980.jpg&q=75"></div>
@@ -1058,9 +1178,9 @@ Skubal正式降臨紐約 霸氣喊話「在大都會退休」
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202602%2F20260228-1266964.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112326.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112326.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112325.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112325.jpg&q=75"></div>
 
 標籤：宜蘭、環境、博覽會、永續
 
@@ -1085,6 +1205,14 @@ Skubal正式降臨紐約 霸氣喊話「在大都會退休」
 國防部全動署副署長吳來益說：「例如說到了269旅，這4年，你就會在同一個單位來進行施訓，連續4年，讓他在一個熟悉的單位培養他作戰的默契，可以連續完成訓練，將有效地縮短他戰力恢復的時間。」
 
 國防部也強調教召並非隨機抽籤，包括階級軍職專長，退伍年限及召訓紀錄，也會優先選用剛退伍的弟兄，另外累計召訓滿4次後，就會解除編管隔年再由新退伍人員遞補，透過明確的緩召機制，以及專長導向的固定編組，在兼顧關鍵產業人力需求的同時，也要強化後備部隊戰力，提升整體防衛韌性。
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/X3s1CEUsYxw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/AzRc0jcF01M/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/j98fWIDPGiM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/_BH664FXE6o/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 標籤：國防部、台積電、改制、教召
 
@@ -1126,6 +1254,14 @@ Skubal正式降臨紐約 霸氣喊話「在大都會退休」
 
 傳魏平政空降參選 謝衣鳯等3人籲中央擇1人徵召
 
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/X3s1CEUsYxw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/AzRc0jcF01M/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/j98fWIDPGiM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/_BH664FXE6o/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202607%2F202607083053289.jpg&q=75"></div>
 
 藍白推經部主責「無人機」遭綠批 藍委：國防部仍監督機密
@@ -1155,6 +1291,14 @@ Skubal正式降臨紐約 霸氣喊話「在大都會退休」
 不只台灣女孩，還有台灣男孩，像是BTS師弟團CORTIS，CORTIS成員趙雨凡說：「準備好了嗎。」，成員中的趙雨凡，以及&TEAM成員王奕翔，都是來自台灣新北，還有一個團體，讓粉絲等好久，今(5)日下午約4點半，終於走進機場入境大廳，有24個人的大型團tripleS，成員中的許念慈，則是台灣台北人，5位台灣囡仔，這次都隨團回家鄉演出。
 
 只是tripleS有兩名成員，疑似因為護照問題，無法如期抵達，臨時取消今日的登台，粉絲說：「主辦單位跟相關售票單位應該要有一些補償的措施，不然對歌迷來說，真的是還滿傷心的，如果可以退的話，可能會退啦。」，粉絲難免失望，還有人喊退票，不過大部分的還是期待，她們第二場的精彩表演。
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/X3s1CEUsYxw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/AzRc0jcF01M/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/j98fWIDPGiM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/_BH664FXE6o/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F78%2F1f%2F58%2F5c%2F781f585ce3351b3e886ae8e4ac097362.webp&q=75"></div>
 

@@ -1038,7 +1038,7 @@ PNME 的研究顯示，電動車購買仍然集中在巴西東南部，該地區
 
 米翁波林地 涵蓋了剛果盆地和南部非洲的好幾個國家。 這些林地由熱帶和亞熱帶草原組成，每公頃每年可吸收 0.5 噸至 0.9 噸的碳 ，使它們成為抵消人類碳排放的重要組成部分。 布隆迪、坦尚尼亞、馬拉威、剛果民主共和國、安哥拉、莫三比克、南非、納米比亞、尚比亞和辛巴威等擁有米翁波林地的國家從森林中受益匪淺，因為這些森林能有效對抗全球暖化和侵蝕現象，並有助於 限制該地區的氣候災害 。
 
-<div align="center"><img src="https://i3.wp.com/globalvoices.org/wp-content/uploads/2024/06/Nyika_miombo.jpg?w=800&ssl=1&quality=65"></div>
+<div align="center"><img src="https://i3.wp.com/globalvoices.org/wp-content/uploads/2024/06/Nyika_miombo.jpg?w=800&ssl=1&quality=70"></div>
 
 馬拉維的米翁波森林。圖片許可： Wikicommons license CC BY-SA 3.0
 
@@ -1274,7 +1274,7 @@ The government aims to decarbonize the Amazon, to replace the diesel-based gener
 
 亞塞拜然針對女性的仇恨謀殺犯罪尚待被重視
 
-<div align="center"><img src="https://i3.wp.com/globalvoices.org/wp-content/uploads/2021/02/Screen-Shot-2021-02-13-at-16.34.17.png?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://i3.wp.com/globalvoices.org/wp-content/uploads/2021/02/Screen-Shot-2021-02-13-at-16.34.17.png?w=800&ssl=1&quality=75"></div>
 
 一群婦女拿著「殺謬女性是具政治性的手段」的標語。照片取自古爾娜拉·邁赫迪耶娃（Gulnara Mehdiyeva）的臉書專頁，通過OC Media的使用許可。
 
@@ -1870,7 +1870,7 @@ The location and nature of the response cannot be determined because it is linke
 
 緬懷 Ignacio Tomichá Chuvé ── 一位利用數位工具推動 Bésiro 復振的玻利維亞語言工作者。他所留下的影音內容，將會透過數位的方式被永久地保留下來，成為後人據以推廣 Bésiro 語及其文化的重要資產。
 
-<div align="center"><img src="https://i3.wp.com/globalvoices.org/wp-content/uploads/2023/09/ignaciotomicha.png?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://i3.wp.com/globalvoices.org/wp-content/uploads/2023/09/ignaciotomicha.png?w=800&ssl=1&quality=75"></div>
 
 Ignacio Tomichá Chuvé（照片提供：Anna Luisa Daigneault／瀕危語言振興協會／經授權使用）
 
@@ -2776,7 +2776,7 @@ Why do we have to see this poster [Editor's note: the poster reads “we want br
 
 「公民科學」的概念，就是鼓勵未經訓練的社會大眾〔一起投入科學活動〕，來協助專業團隊達成他們的研究目標；這些民眾可以參與的任務也是相當多元，比方說：在美國航太總署的「 特徵獵人 」計畫中，他們就在資料分析方面幫了大忙；在「 看見鬣蜥 」的計畫裡，他們也在瀕危物種的數量統計中起到了作用；有時候，他們也會協助收集樣本 ── 收集塑膠碎片的活動，便是這樣的例子。我總認為，如果可以從宏觀的角度去看事情、再搭配生活中的在地實踐，那麼便可以期待最好的結果 ── 因為你在拯救地球的同時，也可以造福鄉里。我在我任職的科學中心負責推動這項有關塑膠碎片的公民科學計畫時，也是這樣想的。
 
-<div align="center"><img src="https://i3.wp.com/globalvoices.org/wp-content/uploads/2022/07/Fot.-Michal-Karmelita-4.jpg?w=800&ssl=1&quality=65"></div>
+<div align="center"><img src="https://i3.wp.com/globalvoices.org/wp-content/uploads/2022/07/Fot.-Michal-Karmelita-4.jpg?w=800&ssl=1&quality=70"></div>
 
 公民科學的參與者是尋找塑膠碎片的重要助力（攝影：Michał Karmelita／經許可使用）
 

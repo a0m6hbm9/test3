@@ -340,6 +340,86 @@
 
 
 ---
+### 美聯準會官員估2027年將再次升息　因應高通膨
+
+*2026-12-16 05:08｜洪啓原*
+
+（中央社紐約15日綜合外電報導）美國紐約聯邦準備銀行總裁威廉斯（John Williams）今天表示，他預估聯準會2027年將進一步調高基準利率，以應對居高不下的通膨。
+
+法新社報導，威廉斯在彭博（Bloomberg）主辦的一場活動中提出他對2027年的展望，談到明年經濟成長將高於趨勢，更指「明年進一步緊縮政策立場將是適當之舉」。
+
+威廉斯說：「我堅定致力使通膨及時且持續回落至我們設定的2%目標。這是我們的職責所在」，並強調未來的政策決策也將把最新經濟數據納入考量。
+
+聯準會於美東時間9日決議升息1碼（0.25個百分點），使聯邦資金利率目標區間來到4.00%至4.25%，理由是通膨「位居高檔」。美國通膨率已持續近6年高於Fed設定的2%目標。
+
+Fed發布的預測也顯示，官員預估2027年至少還會升息2次。
+
+威廉斯在演說中觀察到，2026年經濟成長優於預期主要受人工智慧（AI）投資熱潮帶動。
+
+美國失業率出乎預料下滑，但物價壓力遠比預期來得嚴峻，部分歸因於AI基礎設施建設使供應鏈承壓，以及中東戰爭導致能源價格飆漲。
+
+威廉斯說道：「我預估關稅和能源價格對通膨的影響最終消退。然而，AI熱潮引發的定價壓力，明顯成為持續推動通膨的因素。AI供應鏈若要恢復供需平衡，可能還需要一段相當長的時間。」（編譯： 洪啓原 ）1151216
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：人工智慧、聯準會、通膨、美國、威廉斯、利率、彭博、升息、Fed
+
+
+---
+### 紐時擴大與Google合作　授權AI產品使用新聞內容
+
+*2026-12-16 04:56｜張曉雯*
+
+（中央社紐約15日綜合外電報導）「紐約時報」今天表示，根據雙方擴大後的授權協議，將允許谷歌（Google）在旗下人工智慧（AI）產品與服務中使用紐時內容。
+
+路透社報導，近來，AI開發商與各大出版業者陸續達成一系列協議，紐時與Google的合作正是最新一例。出版業者希望透過這類協議，為自家新聞內容的使用爭取報酬。
+
+紐時表示：「我們在建立這類夥伴關係時，一向要求合作符合我們的策略，並認可我們新聞報導的價值。這項新的AI內容協議符合我們的做法。」
+
+Google今年10月表示，已與400多家出版商合作，其中包括美國有線電視新聞網（CNN）與Axios，為其新聞AI試點計畫取得新聞內容授權。
+
+這項消息發布之際，出版業者正在加強採取法律行動，防止AI公司在未經授權下，使用他們的內容訓練大型語言模型。
+
+本月稍早，紐時控告太空探索科技公司（SpaceX）子公司SpaceXSI，指控這家公司在未經許可下，濫用紐時數百萬篇文章，以訓練其AI聊天機器人Grok。
+
+紐時也表示，正著手關閉旗下應用程式介面（API），以保護自身智慧財產權，避免內容遭未經授權的使用。
+
+紐時也是「出版商使用權標準」（Standards for Publisher Usage Rights, SPUR）成員，這個聯盟目的在防止AI公司在未經許可下使用出版業者的內容，或藉此牟利。（編譯： 張曉雯 ）1151216
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：Grok、人工智慧、紐時、紐約時報、美國有線電視新聞網、谷歌、太空探索科技公司
+
+
+---
 ### G20峰會能源場次　川普稱計劃和習近平達成煉油協議
 
 *2026-12-16 04:03｜侯姿瑩*
@@ -543,90 +623,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：澤倫斯基、美國、塔斯社、烏克蘭、俄羅斯、俄烏戰爭、阿拉伯聯合大公國、川普、20國集團
-
-
----
-### AI建設與利率不確定性籠罩市場　歐股收跌
-
-*2026-12-16 01:35｜張曉雯*
-
-AI建設與利率不確定性籠罩市場 歐股收跌
-
-（中央社倫敦15日綜合外電報導）由於人工智慧（AI）基礎設施擴張與利率走向的不確定性，持續壓抑市場投資信心，華爾街股市今天早盤的反彈漲勢大致消退。歐洲方面，倫敦、巴黎與法蘭克福股市也收低。
-
-法新社報導，投資人也正靜待歐洲中央銀行（European Central Bank）與英格蘭銀行（Bank of England）預計本週將宣布的升息決定。
-
-倫敦FTSE 100指數下滑152.85點或1.42%，收報10604.86點。
-
-法蘭克福DAX指數下跌216.55點或0.85%，收在25141.77點。
-
-巴黎CAC 40指數下挫92.06點或1.12%，收8124.02點。（編譯：）1151216
-
-川普G20峰會談AI稱拒絕全球監管 擬與習近平商議潛在護欄
-
-OpenAI傳擬向華府提案 成立人工智慧聯邦專責機構
-
-Omdia：記憶體供應吃緊後將過剩 2028年價格轉跌
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：人工智慧、歐洲中央銀行、華爾街、法蘭克福、倫敦、英格蘭銀行、巴黎
-
-
----
-### 土耳其移除俄防空系統　川普：很快將獲得F-35戰機
-
-*2026-12-16 00:54｜張曉雯*
-
-（中央社美國多羅15日綜合外電報導）美國總統川普今天表示，土耳其已移除一套俄羅斯防空系統，很快將能取得長期以來爭取購買的F-35戰機。華府先前因為安卡拉擁有這套系統，而阻止出售這款美製戰機。
-
-不過，法新社報導，儘管川普做出保證，這筆軍售案仍須美國國會採取行動，才能排除障礙。
-
-川普在佛羅里達州舉行的20國集團（G20）峰會期間，與土耳其總統艾爾段（Recep Tayyip Erdogan）會面時表示：「大家都喜歡F-35。你們完全符合資格。這些戰機很快就會抵達、完成交付。」
-
-2019年，美國因安卡拉當局兩年前決定採購俄製S-400防空系統，而將土耳其踢出F-35計畫。華府擔憂，如果土耳其將S-400整合進其防空系統，F-35的敏感資料可能有外洩到俄羅斯的風險。
-
-川普昨天表示，土耳其「必須移除S-400系統」才能獲得F-35戰機，而安卡拉當局已經這麼做了，但他並未具體說明是哪個國家買下這套系統。
-
-不過，美國也曾因土耳其採購S-400，根據「以制裁反擊美國敵人法案」（Countering America's Adversaries Through Sanctions Act）對土耳其實施制裁，而這些制裁須由國會採取行動才能解除。
-
-美國國會將於明年1月3日重新開議，屆時民主黨將掌控聯邦眾議院與參議院，無法保證他們會批准這筆F-35軍售案。
-
-美國親密盟友以色列強烈反對向土耳其出售F-35戰機。時任以色列總理尼坦雅胡（Benjamin Netanyahu）7月告訴美國有線電視新聞網（CNN），安卡拉當局若取得F-35戰機，將「破壞中東的權力平衡，因為我覺得土耳其懷有侵略野心」。
-
-以色列目前是中東地區唯一操作F-35戰機的國家，但華府今年稍早已批准以243億美元對沙烏地阿拉伯出售48架F-35戰機，這個局面將隨之改變。（編譯： 張曉雯 ）1151216
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：美國國會、以色列、美國有線電視新聞網、艾爾段、尼坦雅胡、川普、土耳其、F-35戰機、20國集團
 
 
 ---
@@ -976,6 +972,48 @@ Omdia：記憶體供應吃緊後將過剩 2028年價格轉跌
 
 
 ---
+### 土耳其移除俄防空系統　川普：很快將獲得F-35戰機
+
+*2026-12-16 00:54｜張曉雯*
+
+（中央社美國多羅15日綜合外電報導）美國總統川普今天表示，土耳其已移除一套俄羅斯防空系統，很快將能取得長期以來爭取購買的F-35戰機。華府先前因為安卡拉擁有這套系統，而阻止出售這款美製戰機。
+
+不過，法新社報導，儘管川普做出保證，這筆軍售案仍須美國國會採取行動，才能排除障礙。
+
+川普在佛羅里達州舉行的20國集團（G20）峰會期間，與土耳其總統艾爾段（Recep Tayyip Erdogan）會面時表示：「大家都喜歡F-35。你們完全符合資格。這些戰機很快就會抵達、完成交付。」
+
+2019年，美國因安卡拉當局兩年前決定採購俄製S-400防空系統，而將土耳其踢出F-35計畫。華府擔憂，如果土耳其將S-400整合進其防空系統，F-35的敏感資料可能有外洩到俄羅斯的風險。
+
+川普昨天表示，土耳其「必須移除S-400系統」才能獲得F-35戰機，而安卡拉當局已經這麼做了，但他並未具體說明是哪個國家買下這套系統。
+
+不過，美國也曾因土耳其採購S-400，根據「以制裁反擊美國敵人法案」（Countering America's Adversaries Through Sanctions Act）對土耳其實施制裁，而這些制裁須由國會採取行動才能解除。
+
+美國國會將於明年1月3日重新開議，屆時民主黨將掌控聯邦眾議院與參議院，無法保證他們會批准這筆F-35軍售案。
+
+美國親密盟友以色列強烈反對向土耳其出售F-35戰機。時任以色列總理尼坦雅胡（Benjamin Netanyahu）7月告訴美國有線電視新聞網（CNN），安卡拉當局若取得F-35戰機，將「破壞中東的權力平衡，因為我覺得土耳其懷有侵略野心」。
+
+以色列目前是中東地區唯一操作F-35戰機的國家，但華府今年稍早已批准以243億美元對沙烏地阿拉伯出售48架F-35戰機，這個局面將隨之改變。（編譯： 張曉雯 ）1151216
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：美國國會、以色列、美國有線電視新聞網、艾爾段、尼坦雅胡、川普、土耳其、F-35戰機、20國集團
+
+
+---
 ### 國際刑事法院獲沙卡洛夫獎　歐洲議會重申捍衛法治
 
 *2026-12-15 22:44｜吳柏緯*
@@ -1015,58 +1053,6 @@ Omdia：記憶體供應吃緊後將過剩 2028年價格轉跌
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：梅特索拉、歐洲議會、國際刑事法院、美國
-
-
----
-### 德國小島迎千隻海豹寶寶「慢電視」　5天直播育幼奇景
-
-*2026-12-15 22:25｜林尚縈*
-
-（中央社記者 林尚縈 柏林15日專電）德國北海一座面積不到1平方公里的小島，每逢冬季便迎來上千隻灰海豹寶寶。德國北德廣播公司昨天起連續5天、每天24小時直播海豹育幼實況，讓觀眾在不打擾野生動物的情況下，以「慢電視」方式，近距離觀察這場德國冬季自然奇景。
-
-北德廣播公司（NDR）14日至18日推出全天候網路直播，由兩名曾獲獎的生物學家兼生態攝影師掌鏡，捕捉幼崽在冬季暴風中首次嘗試爬行、母海豹哺乳，以及雄海豹爭奪地盤等畫面。
-
-●不到1平方公里 藏著德國最大灰海豹育幼場
-
-這場直播的舞台位於距離德國北部本土海岸約50公里的黑爾戈蘭島（Helgoland）。這座以紅色砂岩峭壁聞名的北海外島，旁邊還有一座面積僅約0.7平方公里的沙丘島（Düne），從主島搭渡輪約5分鐘即可抵達。
-
-每年11月至隔年1月，沙丘島的海灘搖身一變，成為德國規模最大的灰海豹育幼場。據北德廣播公司報導，今年11月以來，已有超過1000隻灰海豹在島上出生。
-
-灰海豹（Kegelrobbe）是德國體型最大的野生食肉動物。每逢繁殖季，平時在海中覓食的灰海豹便會上岸產子，剛出生的幼崽全身覆蓋白色絨毛，與成年海豹灰褐色的外觀截然不同。
-
-黑爾戈蘭島官方網站介紹，沙丘島之所以受到灰海豹青睞，原因之一是即使海水上漲，整座島也不會完全遭淹沒。剛出生的灰海豹雖然具備游泳能力，但受身上絨毛影響，無法長時間浮在水面上，需要乾燥的陸地棲身。
-
-海豹媽媽照顧幼崽的時間也相當短暫，僅約2至3週，之後小海豹就得靠自己生存。
-
-成年灰海豹的活動範圍則遠超過這座小島，德國漢諾威獸醫學院（TiHo）獸醫師兼研究人員葛洛斯（Stephanie Groß）今天在直播節目中介紹，研究團隊透過追蹤器掌握灰海豹在北海的游動路線，發現牠們甚至會一路游到英國。
-
-根據德國環境與自然保護聯盟（BUND），灰海豹因人類過度獵捕，16世紀時在瓦登海（Wadden Sea）的繁殖族群已消失，部分族群則在英國人跡罕至的岩石海岸倖存。
-
-隨著英國推動保育、灰海豹數量回升，牠們於20世紀下半葉陸續橫渡北海，重返德國沿岸。黑爾戈蘭島1996年冬季首次記錄到灰海豹出生，30年後，當地每年已有上千隻幼崽誕生，成為德英兩國野生動物保育的成功案例。
-
-北德廣播公司表示，這次直播希望讓觀眾在不干擾海豹群的情況下，近距離認識牠們的生活與棲地。主持人也邀請專家解答母海豹為何有時會留下幼崽獨自離開、人類活動造成的壓力對海豹有何影響等問題。
-
-為避免影響海豹育幼，攝影團隊僅能在島上巡護員指定的區域內拍攝，固定式攝影機的架設位置也經過特別安排。冬季造訪沙丘島的遊客則可沿著沙丘上的景觀步道，從高處觀察海豹群。
-
-這場結合自然教育、生態保育與地方觀光的直播，也展現「慢電視」（Slow TV）的魅力。慢電視透過長時間、少剪輯的實況畫面，讓觀眾跟著事件發生的自然節奏觀看。適逢聖誕節前夕，北德廣播公司在社群媒體介紹這場直播時，引用學術研究指出，以慢電視方式觀看自然環境影像有助於短期紓壓、調節情緒及恢復精神。（編輯：陳承功）1151215
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：德國
 
 
 ---
@@ -1844,6 +1830,52 @@ CIP表示，CIP在台10年，以彰芳西島、中能、渢妙1號、渢妙2號�
 
 
 ---
+### AI建設與利率不確定性籠罩市場　歐股收跌
+
+*2026-12-16 01:35｜張曉雯*
+
+AI建設與利率不確定性籠罩市場 歐股收跌
+
+（中央社倫敦15日綜合外電報導）由於人工智慧（AI）基礎設施擴張與利率走向的不確定性，持續壓抑市場投資信心，華爾街股市今天早盤的反彈漲勢大致消退。歐洲方面，倫敦、巴黎與法蘭克福股市也收低。
+
+法新社報導，投資人也正靜待歐洲中央銀行（European Central Bank）與英格蘭銀行（Bank of England）預計本週將宣布的升息決定。
+
+倫敦FTSE 100指數下滑152.85點或1.42%，收報10604.86點。
+
+法蘭克福DAX指數下跌216.55點或0.85%，收在25141.77點。
+
+巴黎CAC 40指數下挫92.06點或1.12%，收8124.02點。（編譯：）1151216
+
+美聯準會官員估2027年將再次升息 因應高通膨
+
+紐時擴大與Google合作 授權AI產品使用新聞內容
+
+川普G20峰會談AI稱拒絕全球監管 擬與習近平商議潛在護欄
+
+OpenAI傳擬向華府提案 成立人工智慧聯邦專責機構
+
+Omdia：記憶體供應吃緊後將過剩 2028年價格轉跌
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：人工智慧、歐洲中央銀行、華爾街、法蘭克福、倫敦、英格蘭銀行、巴黎
+
+
+---
 ### 主動中信台灣收益1/4除息　維持上月相同擬配發0.138元
 
 *2026-12-15 22:27｜曾仁凱*
@@ -2012,7 +2044,7 @@ AI題材投資重要指標首爾和台北股市今天收盤皆挫低逾2%，東�
 
 *2026-12-15 16:03｜更新：2026-12-15 16:11｜鍾榮峰*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261215%2F1200x900_wmky_0_C20261215000104.jpg&q=75" alt="明昌國際15日下午舉行興櫃前法人說明會，規劃17日每股42元登錄興櫃，擴大無人機和AI機櫃商機。圖左3為明昌國際董事長張庭維、右2為總經理陳琮仁，右3為創辦人張秋龍。 中央社記者鍾榮峰攝 115年12月15日"></div><p align="center"><em>明昌國際15日下午舉行興櫃前法人說明會，規劃17日每股42元登錄興櫃，擴大無人機和AI機櫃商機。圖左3為明昌國際董事長張庭維、右2為總經理陳琮仁，右3為創辦人張秋龍。 中央社記者鍾榮峰攝 115年12月15日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261215/1200x900_wmky_0_C20261215000104.jpg?w=1200&ssl=1&quality=75" alt="明昌國際15日下午舉行興櫃前法人說明會，規劃17日每股42元登錄興櫃，擴大無人機和AI機櫃商機。圖左3為明昌國際董事長張庭維、右2為總經理陳琮仁，右3為創辦人張秋龍。 中央社記者鍾榮峰攝 115年12月15日"></div><p align="center"><em>明昌國際15日下午舉行興櫃前法人說明會，規劃17日每股42元登錄興櫃，擴大無人機和AI機櫃商機。圖左3為明昌國際董事長張庭維、右2為總經理陳琮仁，右3為創辦人張秋龍。 中央社記者鍾榮峰攝 115年12月15日</em></p>
 
 （中央社記者 鍾榮峰 台北15日電）金屬櫃體廠商明昌國際將於17日以每股參考價新台幣42元登錄興櫃，董事長張庭維指出，產品應用切入商用無人機充（換）電櫃、Rack機櫃及Chassis機殼等領域，搶攻AI算力基礎建設、無人化設備及新能源產業商機。
 
@@ -2060,7 +2092,7 @@ AI題材投資重要指標首爾和台北股市今天收盤皆挫低逾2%，東�
 
 *2026-12-15 16:01｜更新：2026-12-15 17:31｜曾仁凱*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261215%2F1200x900_wmky_0_C20261215000113.jpg&q=75" alt="華南永昌證券舉行2027年投資趨勢展望會，華南永昌投顧董事長呂仁傑（圖）認為，近期包括輝達風波、美國升息，台股難逃影響，預估2027年台股將從「快牛」轉為「慢牛」，明年高點落在第4季。中央社記者曾仁凱攝 115年12月15日"></div><p align="center"><em>華南永昌證券舉行2027年投資趨勢展望會，華南永昌投顧董事長呂仁傑（圖）認為，近期包括輝達風波、美國升息，台股難逃影響，預估2027年台股將從「快牛」轉為「慢牛」，明年高點落在第4季。中央社記者曾仁凱攝 115年12月15日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261215/1200x900_wmky_0_C20261215000113.jpg?w=1200&ssl=1&quality=75" alt="華南永昌證券舉行2027年投資趨勢展望會，華南永昌投顧董事長呂仁傑（圖）認為，近期包括輝達風波、美國升息，台股難逃影響，預估2027年台股將從「快牛」轉為「慢牛」，明年高點落在第4季。中央社記者曾仁凱攝 115年12月15日"></div><p align="center"><em>華南永昌證券舉行2027年投資趨勢展望會，華南永昌投顧董事長呂仁傑（圖）認為，近期包括輝達風波、美國升息，台股難逃影響，預估2027年台股將從「快牛」轉為「慢牛」，明年高點落在第4季。中央社記者曾仁凱攝 115年12月15日</em></p>
 
 （中央社記者 曾仁凱 台北15日電）華南永昌證券今天舉行2027年投資趨勢展望會，華南永昌投顧董事長呂仁傑認為，近期輝達（NVIDIA）風波，台股難逃影響，預估2027年台股將從「快牛」轉為「慢牛」，明年高點落在第4季。
 
@@ -2098,7 +2130,7 @@ AI題材投資重要指標首爾和台北股市今天收盤皆挫低逾2%，東�
 
 *2026-12-15 18:55｜更新：2026-12-15 19:16｜楊啟芳*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261215%2F829x1200_wmky_0_C20261215000159.jpg&q=75" alt="韓國政府攜手3家民間企業打造的「全民AI」15日正式上線，其中，Kakao的「全民AI Talk Talk博士」可透過通訊軟體KakaoTalk，以如同聊天的方式使用，回答使用者提問，並支援KTX車票查詢及預訂等功能。中央社記者楊啟芳首爾攝 115年12月15日"></div><p align="center"><em>韓國政府攜手3家民間企業打造的「全民AI」15日正式上線，其中，Kakao的「全民AI Talk Talk博士」可透過通訊軟體KakaoTalk，以如同聊天的方式使用，回答使用者提問，並支援KTX車票查詢及預訂等功能。中央社記者楊啟芳首爾攝 115年12月15日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261215/829x1200_wmky_0_C20261215000159.jpg?w=1200&ssl=1&quality=75" alt="韓國政府攜手3家民間企業打造的「全民AI」15日正式上線，其中，Kakao的「全民AI Talk Talk博士」可透過通訊軟體KakaoTalk，以如同聊天的方式使用，回答使用者提問，並支援KTX車票查詢及預訂等功能。中央社記者楊啟芳首爾攝 115年12月15日"></div><p align="center"><em>韓國政府攜手3家民間企業打造的「全民AI」15日正式上線，其中，Kakao的「全民AI Talk Talk博士」可透過通訊軟體KakaoTalk，以如同聊天的方式使用，回答使用者提問，並支援KTX車票查詢及預訂等功能。中央社記者楊啟芳首爾攝 115年12月15日</em></p>
 
 （中央社記者 楊啟芳 首爾15日專電）韓國政府攜手3家民間企業打造的「全民AI」今天正式上線，由SKT、Kakao及KT分別提供服務，能協助處理訂購車票、申請證明文件等日常事務。總統李在明也表示，這是韓國AI重要里程碑。
 
@@ -2290,7 +2322,7 @@ Gemini Live不會因為與它的對話結束就停止工作，一旦把任務交
 
 *2026-12-15 08:57｜更新：2026-12-15 09:53｜林尚縈*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261215%2F720x480_wmkn_955726459435_0.jpg&q=75" alt="德國汽車大廠福斯將在德勒斯登的「透明工廠」設立車用晶片設計中心。（路透社）"></div><p align="center"><em>德國汽車大廠福斯將在德勒斯登的「透明工廠」設立車用晶片設計中心。（路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261215/720x480_wmkn_955726459435_0.jpg?w=1200&ssl=1&quality=75" alt="德國汽車大廠福斯將在德勒斯登的「透明工廠」設立車用晶片設計中心。（路透社）"></div><p align="center"><em>德國汽車大廠福斯將在德勒斯登的「透明工廠」設立車用晶片設計中心。（路透社）</em></p>
 
 （中央社記者 林尚縈 柏林14日專電）德國汽車大廠福斯位於德勒斯登的「透明工廠」，停止整車生產近1年後迎來新任務。福斯宣布，將在當地設立車用晶片設計中心，集結數百名研發人員，開發智慧駕駛及人工智慧（AI）應用所需晶片。
 
@@ -2342,7 +2374,7 @@ Gemini Live不會因為與它的對話結束就停止工作，一旦把任務交
 
 *2026-12-15 08:46｜更新：2026-12-15 09:06｜吳家豪*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261215%2F1112x1470_wmkn_674135183782_0.jpg&q=75" alt="蘋果公司產品iPhone 15日推出27.3版軟體更新。（中央社）"></div><p align="center"><em>蘋果公司產品iPhone 15日推出27.3版軟體更新。（中央社）</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261215/1112x1470_wmkn_674135183782_0.jpg?w=1200&ssl=1&quality=75" alt="蘋果公司產品iPhone 15日推出27.3版軟體更新。（中央社）"></div><p align="center"><em>蘋果公司產品iPhone 15日推出27.3版軟體更新。（中央社）</em></p>
 
 （中央社記者 吳家豪 台北15日電）蘋果公司（Apple）今天推出27.3版軟體更新，新一代數位助理Siri AI新增支援繁體中文、挪威文、土耳其文和越南文4種語言，能協助使用者在各種Apple App中處理更複雜的任務；這次更新也為iPhone和iPad提供重新設計的「健康」App，為Safari和iPhone Duo增加新功能，並推出Fitness+「健身房肌力訓練」。
 
@@ -2380,7 +2412,7 @@ Safari新增多項工具和功能，其中Vertical Tabs提供新的版面配置�
 
 *2026-12-14 19:11｜更新：2026-12-14 19:16｜吳家豪*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261214%2F960x630_wmkn_123324245575_0.jpg&q=75" alt="Meta公司旗下Instagram（IG）、臉書（Facebook）、Muse及WhatsApp在美國發生故障，大批用戶受到影響。（路透社）"></div><p align="center"><em>Meta公司旗下Instagram（IG）、臉書（Facebook）、Muse及WhatsApp在美國發生故障，大批用戶受到影響。（路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261214/960x630_wmkn_123324245575_0.jpg?w=1200&ssl=1&quality=75" alt="Meta公司旗下Instagram（IG）、臉書（Facebook）、Muse及WhatsApp在美國發生故障，大批用戶受到影響。（路透社）"></div><p align="center"><em>Meta公司旗下Instagram（IG）、臉書（Facebook）、Muse及WhatsApp在美國發生故障，大批用戶受到影響。（路透社）</em></p>
 
 （中央社記者 吳家豪 台北14日電）Meta公司旗下Instagram（IG）、臉書（Facebook）、Muse及WhatsApp今天在美國發生故障，大批用戶受到影響。Meta晚間發布聲明表示，今天稍早Meta部分服務因技術問題而中斷，已儘速完成修復，並對造成的不便深感抱歉。
 
@@ -2403,52 +2435,6 @@ Safari新增多項工具和功能，其中Vertical Tabs提供新的版面配置�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：Muse、臉書、WhatsApp、Threads、Meta
-
-
----
-### 韓國將推出免費國產AI服務　挑戰外國競爭者
-
-*2026-12-14 18:16｜更新：2026-12-15 10:52｜洪啓原*
-
-（中央社首爾14日綜合外電報導）韓國今天發表一項政府支持的免費人工智慧（AI）服務，預計明天開放使用，當局將其定調為AI聊天機器人ChatGPT等外國AI服務的國產替代方案。
-
-路透社報導，韓國科學技術資訊通信部（MSIT，下稱科技部）攜手電信公司鮮京電信（SK Telecom）、韓國電信（KT Corporation，KT）以及科技公司Kakao，推出名為「 全民AI 」（AI for All）的首波服務，全部採用韓國自研AI模型。
-
-這些服務預計當地時間15日上午10時起透過應用程式和網站開放民眾使用，還可利用電話、簡訊、線上即時通訊軟體及電視使用部分服務。
-
-科技部長裴慶勳（Bae Kyung-hoon）表示：「從學生、年輕人與新婚夫妻，到小型企業主與銀髮族，韓國公民將在人生每個階段使用各種AI助理。」
-
-鮮京電信提供的AI代理可提供定期簡報服務，還能代撥電話和預訂。
-
-Kakao的服務奠基於自家Kanana模型與LG AI研究院（LG AI Research）的EXAONE模型，這項服務取得用戶授權與身分驗證後，可代為申領政府公共證明文件和預訂火車票。
-
-韓國電信針對房地產、金融及社會福利等7大領域提供專業AI代理服務，標榜能夠辨識用戶可能符合資格的公共福利補助並協助用戶提出申請。
-
-裴慶勳本月稍早在一場內閣會議中說，「全民AI」服務的能力幾乎達到外國付費AI服務表現的90%，但未指名作為比較基準的外國服務名稱或評估標準。
-
-AI模型基準測試平台Artificial Analysis今天提供的資料顯示，「全民AI」服務營運商使用的底層模型在智慧指數得分介於8至11分。相較下，排名第一的Anthropic模型得分為65分。
-
-專家表示，這項服務適用韓國本地且僅採用韓國自研AI模型，這個做法顯得相當獨特。
-
-ChatGPT開發商OpenAI上月表示，韓國現為付費AI服務的最大使用國之一，且名列ChatGPT Pro付費訂戶的全球前五大市場。（編譯： 洪啓原 ）1151214
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：人工智慧、韓國、首爾、科技部、OpenAI、Kakao、ChatGPT
 
 
 ---

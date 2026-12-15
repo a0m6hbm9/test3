@@ -340,6 +340,86 @@
 
 
 ---
+### 美聯準會官員估2027年將再次升息　因應高通膨
+
+*2026-12-16 05:08｜洪啓原*
+
+（中央社紐約15日綜合外電報導）美國紐約聯邦準備銀行總裁威廉斯（John Williams）今天表示，他預估聯準會2027年將進一步調高基準利率，以應對居高不下的通膨。
+
+法新社報導，威廉斯在彭博（Bloomberg）主辦的一場活動中提出他對2027年的展望，談到明年經濟成長將高於趨勢，更指「明年進一步緊縮政策立場將是適當之舉」。
+
+威廉斯說：「我堅定致力使通膨及時且持續回落至我們設定的2%目標。這是我們的職責所在」，並強調未來的政策決策也將把最新經濟數據納入考量。
+
+聯準會於美東時間9日決議升息1碼（0.25個百分點），使聯邦資金利率目標區間來到4.00%至4.25%，理由是通膨「位居高檔」。美國通膨率已持續近6年高於Fed設定的2%目標。
+
+Fed發布的預測也顯示，官員預估2027年至少還會升息2次。
+
+威廉斯在演說中觀察到，2026年經濟成長優於預期主要受人工智慧（AI）投資熱潮帶動。
+
+美國失業率出乎預料下滑，但物價壓力遠比預期來得嚴峻，部分歸因於AI基礎設施建設使供應鏈承壓，以及中東戰爭導致能源價格飆漲。
+
+威廉斯說道：「我預估關稅和能源價格對通膨的影響最終消退。然而，AI熱潮引發的定價壓力，明顯成為持續推動通膨的因素。AI供應鏈若要恢復供需平衡，可能還需要一段相當長的時間。」（編譯： 洪啓原 ）1151216
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：人工智慧、聯準會、通膨、美國、威廉斯、利率、彭博、升息、Fed
+
+
+---
+### 紐時擴大與Google合作　授權AI產品使用新聞內容
+
+*2026-12-16 04:56｜張曉雯*
+
+（中央社紐約15日綜合外電報導）「紐約時報」今天表示，根據雙方擴大後的授權協議，將允許谷歌（Google）在旗下人工智慧（AI）產品與服務中使用紐時內容。
+
+路透社報導，近來，AI開發商與各大出版業者陸續達成一系列協議，紐時與Google的合作正是最新一例。出版業者希望透過這類協議，為自家新聞內容的使用爭取報酬。
+
+紐時表示：「我們在建立這類夥伴關係時，一向要求合作符合我們的策略，並認可我們新聞報導的價值。這項新的AI內容協議符合我們的做法。」
+
+Google今年10月表示，已與400多家出版商合作，其中包括美國有線電視新聞網（CNN）與Axios，為其新聞AI試點計畫取得新聞內容授權。
+
+這項消息發布之際，出版業者正在加強採取法律行動，防止AI公司在未經授權下，使用他們的內容訓練大型語言模型。
+
+本月稍早，紐時控告太空探索科技公司（SpaceX）子公司SpaceXSI，指控這家公司在未經許可下，濫用紐時數百萬篇文章，以訓練其AI聊天機器人Grok。
+
+紐時也表示，正著手關閉旗下應用程式介面（API），以保護自身智慧財產權，避免內容遭未經授權的使用。
+
+紐時也是「出版商使用權標準」（Standards for Publisher Usage Rights, SPUR）成員，這個聯盟目的在防止AI公司在未經許可下使用出版業者的內容，或藉此牟利。（編譯： 張曉雯 ）1151216
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：Grok、人工智慧、紐時、紐約時報、美國有線電視新聞網、谷歌、太空探索科技公司
+
+
+---
 ### G20峰會能源場次　川普稱計劃和習近平達成煉油協議
 
 *2026-12-16 04:03｜侯姿瑩*
@@ -543,90 +623,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：澤倫斯基、美國、塔斯社、烏克蘭、俄羅斯、俄烏戰爭、阿拉伯聯合大公國、川普、20國集團
-
-
----
-### AI建設與利率不確定性籠罩市場　歐股收跌
-
-*2026-12-16 01:35｜張曉雯*
-
-AI建設與利率不確定性籠罩市場 歐股收跌
-
-（中央社倫敦15日綜合外電報導）由於人工智慧（AI）基礎設施擴張與利率走向的不確定性，持續壓抑市場投資信心，華爾街股市今天早盤的反彈漲勢大致消退。歐洲方面，倫敦、巴黎與法蘭克福股市也收低。
-
-法新社報導，投資人也正靜待歐洲中央銀行（European Central Bank）與英格蘭銀行（Bank of England）預計本週將宣布的升息決定。
-
-倫敦FTSE 100指數下滑152.85點或1.42%，收報10604.86點。
-
-法蘭克福DAX指數下跌216.55點或0.85%，收在25141.77點。
-
-巴黎CAC 40指數下挫92.06點或1.12%，收8124.02點。（編譯：）1151216
-
-川普G20峰會談AI稱拒絕全球監管 擬與習近平商議潛在護欄
-
-OpenAI傳擬向華府提案 成立人工智慧聯邦專責機構
-
-Omdia：記憶體供應吃緊後將過剩 2028年價格轉跌
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：人工智慧、歐洲中央銀行、華爾街、法蘭克福、倫敦、英格蘭銀行、巴黎
-
-
----
-### 土耳其移除俄防空系統　川普：很快將獲得F-35戰機
-
-*2026-12-16 00:54｜張曉雯*
-
-（中央社美國多羅15日綜合外電報導）美國總統川普今天表示，土耳其已移除一套俄羅斯防空系統，很快將能取得長期以來爭取購買的F-35戰機。華府先前因為安卡拉擁有這套系統，而阻止出售這款美製戰機。
-
-不過，法新社報導，儘管川普做出保證，這筆軍售案仍須美國國會採取行動，才能排除障礙。
-
-川普在佛羅里達州舉行的20國集團（G20）峰會期間，與土耳其總統艾爾段（Recep Tayyip Erdogan）會面時表示：「大家都喜歡F-35。你們完全符合資格。這些戰機很快就會抵達、完成交付。」
-
-2019年，美國因安卡拉當局兩年前決定採購俄製S-400防空系統，而將土耳其踢出F-35計畫。華府擔憂，如果土耳其將S-400整合進其防空系統，F-35的敏感資料可能有外洩到俄羅斯的風險。
-
-川普昨天表示，土耳其「必須移除S-400系統」才能獲得F-35戰機，而安卡拉當局已經這麼做了，但他並未具體說明是哪個國家買下這套系統。
-
-不過，美國也曾因土耳其採購S-400，根據「以制裁反擊美國敵人法案」（Countering America's Adversaries Through Sanctions Act）對土耳其實施制裁，而這些制裁須由國會採取行動才能解除。
-
-美國國會將於明年1月3日重新開議，屆時民主黨將掌控聯邦眾議院與參議院，無法保證他們會批准這筆F-35軍售案。
-
-美國親密盟友以色列強烈反對向土耳其出售F-35戰機。時任以色列總理尼坦雅胡（Benjamin Netanyahu）7月告訴美國有線電視新聞網（CNN），安卡拉當局若取得F-35戰機，將「破壞中東的權力平衡，因為我覺得土耳其懷有侵略野心」。
-
-以色列目前是中東地區唯一操作F-35戰機的國家，但華府今年稍早已批准以243億美元對沙烏地阿拉伯出售48架F-35戰機，這個局面將隨之改變。（編譯： 張曉雯 ）1151216
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：美國國會、以色列、美國有線電視新聞網、艾爾段、尼坦雅胡、川普、土耳其、F-35戰機、20國集團
 
 
 ---
@@ -976,6 +972,48 @@ Omdia：記憶體供應吃緊後將過剩 2028年價格轉跌
 
 
 ---
+### 土耳其移除俄防空系統　川普：很快將獲得F-35戰機
+
+*2026-12-16 00:54｜張曉雯*
+
+（中央社美國多羅15日綜合外電報導）美國總統川普今天表示，土耳其已移除一套俄羅斯防空系統，很快將能取得長期以來爭取購買的F-35戰機。華府先前因為安卡拉擁有這套系統，而阻止出售這款美製戰機。
+
+不過，法新社報導，儘管川普做出保證，這筆軍售案仍須美國國會採取行動，才能排除障礙。
+
+川普在佛羅里達州舉行的20國集團（G20）峰會期間，與土耳其總統艾爾段（Recep Tayyip Erdogan）會面時表示：「大家都喜歡F-35。你們完全符合資格。這些戰機很快就會抵達、完成交付。」
+
+2019年，美國因安卡拉當局兩年前決定採購俄製S-400防空系統，而將土耳其踢出F-35計畫。華府擔憂，如果土耳其將S-400整合進其防空系統，F-35的敏感資料可能有外洩到俄羅斯的風險。
+
+川普昨天表示，土耳其「必須移除S-400系統」才能獲得F-35戰機，而安卡拉當局已經這麼做了，但他並未具體說明是哪個國家買下這套系統。
+
+不過，美國也曾因土耳其採購S-400，根據「以制裁反擊美國敵人法案」（Countering America's Adversaries Through Sanctions Act）對土耳其實施制裁，而這些制裁須由國會採取行動才能解除。
+
+美國國會將於明年1月3日重新開議，屆時民主黨將掌控聯邦眾議院與參議院，無法保證他們會批准這筆F-35軍售案。
+
+美國親密盟友以色列強烈反對向土耳其出售F-35戰機。時任以色列總理尼坦雅胡（Benjamin Netanyahu）7月告訴美國有線電視新聞網（CNN），安卡拉當局若取得F-35戰機，將「破壞中東的權力平衡，因為我覺得土耳其懷有侵略野心」。
+
+以色列目前是中東地區唯一操作F-35戰機的國家，但華府今年稍早已批准以243億美元對沙烏地阿拉伯出售48架F-35戰機，這個局面將隨之改變。（編譯： 張曉雯 ）1151216
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：美國國會、以色列、美國有線電視新聞網、艾爾段、尼坦雅胡、川普、土耳其、F-35戰機、20國集團
+
+
+---
 ### 國際刑事法院獲沙卡洛夫獎　歐洲議會重申捍衛法治
 
 *2026-12-15 22:44｜吳柏緯*
@@ -1015,58 +1053,6 @@ Omdia：記憶體供應吃緊後將過剩 2028年價格轉跌
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：梅特索拉、歐洲議會、國際刑事法院、美國
-
-
----
-### 德國小島迎千隻海豹寶寶「慢電視」　5天直播育幼奇景
-
-*2026-12-15 22:25｜林尚縈*
-
-（中央社記者 林尚縈 柏林15日專電）德國北海一座面積不到1平方公里的小島，每逢冬季便迎來上千隻灰海豹寶寶。德國北德廣播公司昨天起連續5天、每天24小時直播海豹育幼實況，讓觀眾在不打擾野生動物的情況下，以「慢電視」方式，近距離觀察這場德國冬季自然奇景。
-
-北德廣播公司（NDR）14日至18日推出全天候網路直播，由兩名曾獲獎的生物學家兼生態攝影師掌鏡，捕捉幼崽在冬季暴風中首次嘗試爬行、母海豹哺乳，以及雄海豹爭奪地盤等畫面。
-
-●不到1平方公里 藏著德國最大灰海豹育幼場
-
-這場直播的舞台位於距離德國北部本土海岸約50公里的黑爾戈蘭島（Helgoland）。這座以紅色砂岩峭壁聞名的北海外島，旁邊還有一座面積僅約0.7平方公里的沙丘島（Düne），從主島搭渡輪約5分鐘即可抵達。
-
-每年11月至隔年1月，沙丘島的海灘搖身一變，成為德國規模最大的灰海豹育幼場。據北德廣播公司報導，今年11月以來，已有超過1000隻灰海豹在島上出生。
-
-灰海豹（Kegelrobbe）是德國體型最大的野生食肉動物。每逢繁殖季，平時在海中覓食的灰海豹便會上岸產子，剛出生的幼崽全身覆蓋白色絨毛，與成年海豹灰褐色的外觀截然不同。
-
-黑爾戈蘭島官方網站介紹，沙丘島之所以受到灰海豹青睞，原因之一是即使海水上漲，整座島也不會完全遭淹沒。剛出生的灰海豹雖然具備游泳能力，但受身上絨毛影響，無法長時間浮在水面上，需要乾燥的陸地棲身。
-
-海豹媽媽照顧幼崽的時間也相當短暫，僅約2至3週，之後小海豹就得靠自己生存。
-
-成年灰海豹的活動範圍則遠超過這座小島，德國漢諾威獸醫學院（TiHo）獸醫師兼研究人員葛洛斯（Stephanie Groß）今天在直播節目中介紹，研究團隊透過追蹤器掌握灰海豹在北海的游動路線，發現牠們甚至會一路游到英國。
-
-根據德國環境與自然保護聯盟（BUND），灰海豹因人類過度獵捕，16世紀時在瓦登海（Wadden Sea）的繁殖族群已消失，部分族群則在英國人跡罕至的岩石海岸倖存。
-
-隨著英國推動保育、灰海豹數量回升，牠們於20世紀下半葉陸續橫渡北海，重返德國沿岸。黑爾戈蘭島1996年冬季首次記錄到灰海豹出生，30年後，當地每年已有上千隻幼崽誕生，成為德英兩國野生動物保育的成功案例。
-
-北德廣播公司表示，這次直播希望讓觀眾在不干擾海豹群的情況下，近距離認識牠們的生活與棲地。主持人也邀請專家解答母海豹為何有時會留下幼崽獨自離開、人類活動造成的壓力對海豹有何影響等問題。
-
-為避免影響海豹育幼，攝影團隊僅能在島上巡護員指定的區域內拍攝，固定式攝影機的架設位置也經過特別安排。冬季造訪沙丘島的遊客則可沿著沙丘上的景觀步道，從高處觀察海豹群。
-
-這場結合自然教育、生態保育與地方觀光的直播，也展現「慢電視」（Slow TV）的魅力。慢電視透過長時間、少剪輯的實況畫面，讓觀眾跟著事件發生的自然節奏觀看。適逢聖誕節前夕，北德廣播公司在社群媒體介紹這場直播時，引用學術研究指出，以慢電視方式觀看自然環境影像有助於短期紓壓、調節情緒及恢復精神。（編輯：陳承功）1151215
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：德國
 
 
 ---
@@ -1844,6 +1830,52 @@ CIP表示，CIP在台10年，以彰芳西島、中能、渢妙1號、渢妙2號�
 
 
 ---
+### AI建設與利率不確定性籠罩市場　歐股收跌
+
+*2026-12-16 01:35｜張曉雯*
+
+AI建設與利率不確定性籠罩市場 歐股收跌
+
+（中央社倫敦15日綜合外電報導）由於人工智慧（AI）基礎設施擴張與利率走向的不確定性，持續壓抑市場投資信心，華爾街股市今天早盤的反彈漲勢大致消退。歐洲方面，倫敦、巴黎與法蘭克福股市也收低。
+
+法新社報導，投資人也正靜待歐洲中央銀行（European Central Bank）與英格蘭銀行（Bank of England）預計本週將宣布的升息決定。
+
+倫敦FTSE 100指數下滑152.85點或1.42%，收報10604.86點。
+
+法蘭克福DAX指數下跌216.55點或0.85%，收在25141.77點。
+
+巴黎CAC 40指數下挫92.06點或1.12%，收8124.02點。（編譯：）1151216
+
+美聯準會官員估2027年將再次升息 因應高通膨
+
+紐時擴大與Google合作 授權AI產品使用新聞內容
+
+川普G20峰會談AI稱拒絕全球監管 擬與習近平商議潛在護欄
+
+OpenAI傳擬向華府提案 成立人工智慧聯邦專責機構
+
+Omdia：記憶體供應吃緊後將過剩 2028年價格轉跌
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：人工智慧、歐洲中央銀行、華爾街、法蘭克福、倫敦、英格蘭銀行、巴黎
+
+
+---
 ### 主動中信台灣收益1/4除息　維持上月相同擬配發0.138元
 
 *2026-12-15 22:27｜曾仁凱*
@@ -1967,41 +1999,3 @@ AI題材投資重要指標首爾和台北股市今天收盤皆挫低逾2%，東�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：陳慶棋、今國光
-
-
----
-### 雍智：明年擴資本支出　強化歐美客戶
-
-*2026-12-15 17:39｜鍾榮峰*
-
-（中央社記者 鍾榮峰 台北15日電）IC測試載板廠雍智今天預估，2027年資本支出規模將大幅增加，除了擴充前段測試載板設備及組裝產能外，持續擴充後段測試載板的特殊高階表面組裝技術（SMT）產線，並持續與上游供應鏈合作，增加前後段測試載板的代工業務。
-
-在海外市場擴展，雍智預期，明年至2028年直接往來的歐美客戶將逐步擴大。
-
-雍智下午受邀參加券商舉行法人說明會，展望明年營運，雍智指出，持續發展前後段測試載板技術及製程，跨驗多種老化測試平台的設計技術，拉高技術門檻，並持續投入前段測試載板設備資源及技術策略。
-
-觀察2027年半導體供應鏈，雍智評估產能瓶頸可能持續，包括印刷電路板、銅箔基板（CCL）、探針Probe pins交期拉長，觀察關鍵材料是否續有漲價變數。
-
-雍智自結前11月合併營收新台幣25.56億元，年增31.32%，法人預期雍智今年業績可成長超過3成，明年業績目標成長5成。
-
-雍智今年前3季營收20.27億元，毛利率49.14%，營業利益率27.81%，累計歸屬母公司業主獲利4.94億元，每股純益18.16元。
-
-觀察產品比重，今年前3季前段測試載板（晶圓探針卡測試載板）營收占比提升至50%，後段測試載板（IC測試及IC老化測試載板）占48%，其他產品占2%。（編輯：黃國倫）1151215
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：雍智

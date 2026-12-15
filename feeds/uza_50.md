@@ -312,13 +312,25 @@
 
 
 ---
+### 乌兹别克斯坦共和国人口统计指标（数据）
+
+*2026-01-28 11:15｜Sherzod Isayev*
+
+根据国家统计委员会的数据，截至2026年1月1日，乌兹别克斯坦共和国的主要人口统计指标如下：
+
+<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/2026/08/03/20/08/qmX8p687h2DuORGW111ho3jXJIOMIR4u_low.jpg?w=800&ssl=1&quality=75" alt="乌兹别克斯坦国内生产总值达到1072.7万亿苏姆"></div>
+
+乌兹别克斯坦国内生产总值达到1072.7万亿苏姆
+
+
+---
 ### 马尔代夫148年来首次遭遇热带气旋
 
 *2026-12-11 11:20｜Sherzod Isayev*
 
 马尔代夫群岛预计将出现强烈热带风暴。这可能是自1878年以来袭击该群岛的最强气旋。气象学家预计最糟糕的情况将出现在12月11日。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2021%2F05%2F07%2F06%2F06%2FeGVxZ6UMkByrjHGs6bPoXAwvaqF3zhJu_low.jpg&q=75" alt="马尔代夫前总统在该国首都爆炸中受伤"></div><p align="center"><em>马尔代夫前总统在该国首都爆炸中受伤</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/2021/05/07/06/06/eGVxZ6UMkByrjHGs6bPoXAwvaqF3zhJu_low.jpg?w=800&ssl=1&quality=75" alt="马尔代夫前总统在该国首都爆炸中受伤"></div><p align="center"><em>马尔代夫前总统在该国首都爆炸中受伤</em></p>
 
 
 ---
@@ -331,18 +343,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F09%2F24%2F15%2F43%2FeiYmVf1AFP4l0WqnqOgwlhynfG1wfrUu_low.jpg&q=75" alt="在安集延，确保经济增长和人民福祉的优先任务已经确定"></div>
 
 在安集延，确保经济增长和人民福祉的优先任务已经确定
-
-
----
-### 乌兹别克斯坦共和国人口统计指标（数据）
-
-*2026-01-28 11:15｜Sherzod Isayev*
-
-根据国家统计委员会的数据，截至2026年1月1日，乌兹别克斯坦共和国的主要人口统计指标如下：
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F08%2F03%2F20%2F08%2FqmX8p687h2DuORGW111ho3jXJIOMIR4u_low.jpg&q=75" alt="乌兹别克斯坦国内生产总值达到1072.7万亿苏姆"></div>
-
-乌兹别克斯坦国内生产总值达到1072.7万亿苏姆
 
 
 ---

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title><![CDATA[BBC News English（英國廣播公司英文）]]></title>
-  <updated>2026-12-15T20:03:29+00:00</updated>
+  <updated>2026-12-15T20:44:32+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -51,6 +51,16 @@
     <published>2026-12-15T17:42:03+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/ckregyn8eg7wo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Windsor Castle hosts silent disco as King seeks 'hand of friendship' for the lonely]]></title>
+    <updated>2026-12-15T19:11:15+00:00</updated>
+    <content type="html"><![CDATA[<p>King Charles says too many people will feel isolated and lonely at Christmas.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/ckregyn8eg7wo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[King Charles says too many people will feel isolated and lonely at Christmas.]]></summary>
+    <published>2026-12-15T19:11:15+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[Point at which humans can no longer keep pace with AI has begun, Anthropic says]]></title>
     <updated>2026-12-15T18:02:43+00:00</updated>
@@ -61,14 +71,14 @@
     <published>2026-12-15T18:02:43+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Millions of drivers face possible payment delays after car finance compensation scheme axed]]></title>
-    <updated>2026-12-15T16:46:39+00:00</updated>
-    <content type="html"><![CDATA[<p>An estimated 19 million complaints are affected with the average payout to drivers expected to be around £829 per mis-sold agreement.
+    <id>https://www.bbc.co.uk/news/articles/cm0rkl178540o?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Grooming gang victim 'prosecuted rather than protected', inquiry hears]]></title>
+    <updated>2026-12-15T17:24:07+00:00</updated>
+    <content type="html"><![CDATA[<p>A grooming gang victim says she was "raped more times than she can count"
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[An estimated 19 million complaints are affected with the average payout to drivers expected to be around £829 per mis-sold agreement.]]></summary>
-    <published>2026-12-15T16:46:39+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cm0rkl178540o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[A grooming gang victim says she was "raped more times than she can count"]]></summary>
+    <published>2026-12-15T17:24:07+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c6wy94d84533o?at_medium=RSS&amp;at_campaign=rss</id>
@@ -83,32 +93,22 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/ck1ew543nx9zo?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[Pre-Christmas Tube strikes called off after talks]]></title>
-    <updated>2026-12-15T19:15:25+00:00</updated>
+    <updated>2026-12-15T20:44:32+00:00</updated>
     <content type="html"><![CDATA[<p>Two 24-hour Tube strikes planned for later this week are called off, after talks between TfL and the RMT union.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/ck1ew543nx9zo?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[Two 24-hour Tube strikes planned for later this week are called off, after talks between TfL and the RMT union.]]></summary>
-    <published>2026-12-15T19:15:25+00:00</published>
+    <published>2026-12-15T20:44:32+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cm0rkl178540o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Grooming gang victim 'prosecuted rather than protected', inquiry hears]]></title>
-    <updated>2026-12-15T17:24:07+00:00</updated>
-    <content type="html"><![CDATA[<p>A grooming gang victim says she was "raped more times than she can count"
+    <id>https://www.bbc.co.uk/news/articles/cjkgke6146yyo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive]]></title>
+    <updated>2026-12-15T19:32:53+00:00</updated>
+    <content type="html"><![CDATA[<p>The museum that houses the Italian Renaissance masterpiece will increase daily admissions while hiking ticket prices.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cm0rkl178540o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[A grooming gang victim says she was "raped more times than she can count"]]></summary>
-    <published>2026-12-15T17:24:07+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/ckregyn8eg7wo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Windsor Castle hosts silent disco as King seeks 'hand of friendship' for the lonely]]></title>
-    <updated>2026-12-15T19:11:15+00:00</updated>
-    <content type="html"><![CDATA[<p>King Charles says too many people will feel isolated and lonely at Christmas.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/ckregyn8eg7wo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[King Charles says too many people will feel isolated and lonely at Christmas.]]></summary>
-    <published>2026-12-15T19:11:15+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cjkgke6146yyo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[The museum that houses the Italian Renaissance masterpiece will increase daily admissions while hiking ticket prices.]]></summary>
+    <published>2026-12-15T19:32:53+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/athletics/articles/c9j3kgd5yk7zo?at_medium=RSS&amp;at_campaign=rss</id>
@@ -161,6 +161,26 @@
     <published>2026-12-15T06:10:48+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cqy4j3yvry3mo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Two officers suspended over attacks footage claims]]></title>
+    <updated>2026-12-15T18:22:21+00:00</updated>
+    <content type="html"><![CDATA[<p>Two constables are being investigated criminally for misconduct in public office, as well as for gross misconduct.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cqy4j3yvry3mo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[Two constables are being investigated criminally for misconduct in public office, as well as for gross misconduct.]]></summary>
+    <published>2026-12-15T18:22:21+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Millions of drivers face possible payment delays after car finance compensation scheme axed]]></title>
+    <updated>2026-12-15T16:46:39+00:00</updated>
+    <content type="html"><![CDATA[<p>An estimated 19 million complaints are affected with the average payout to drivers expected to be around £829 per mis-sold agreement.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[An estimated 19 million complaints are affected with the average payout to drivers expected to be around £829 per mis-sold agreement.]]></summary>
+    <published>2026-12-15T16:46:39+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/c6wy4rxn0141o?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[Burnham insists UK stance on Russia over Ukraine unchanged after 'strategic defeat' row]]></title>
     <updated>2026-12-15T17:00:53+00:00</updated>
@@ -179,26 +199,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[European ministers have voted to develop plans for a regional space programme without the help of Nasa and SpaceX.]]></summary>
     <published>2026-12-15T16:49:01+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[AfD premier plans office to organise 'remigration' from eastern German state]]></title>
-    <updated>2026-12-15T17:02:38+00:00</updated>
-    <content type="html"><![CDATA[<p>Ulrich Siegmund announces a string of policies including the highly contentious migrant plan in first speech as Saxony-Anhalt leader.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Ulrich Siegmund announces a string of policies including the highly contentious migrant plan in first speech as Saxony-Anhalt leader.]]></summary>
-    <published>2026-12-15T17:02:38+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmkg5kngejlwo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Clare Balding named as new Desert Island Discs presenter]]></title>
-    <updated>2026-12-15T13:04:13+00:00</updated>
-    <content type="html"><![CDATA[<p>The presenter will take over from Lauren Laverne, who recently stepped down, in the new year.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmkg5kngejlwo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[The presenter will take over from Lauren Laverne, who recently stepped down, in the new year.]]></summary>
-    <published>2026-12-15T13:04:13+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/olympics/articles/cqgm30wx9gzno?at_medium=RSS&amp;at_campaign=rss</id>
@@ -221,14 +221,14 @@
     <published>2026-12-15T18:51:50+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cjkgke6146yyo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive]]></title>
-    <updated>2026-12-15T19:32:53+00:00</updated>
-    <content type="html"><![CDATA[<p>The museum that houses the Italian Renaissance masterpiece will increase daily admissions while hiking ticket prices.
+    <id>https://www.bbc.co.uk/news/articles/cmkg5kngejlwo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Clare Balding named as new Desert Island Discs presenter]]></title>
+    <updated>2026-12-15T13:04:13+00:00</updated>
+    <content type="html"><![CDATA[<p>The presenter will take over from Lauren Laverne, who recently stepped down, in the new year.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cjkgke6146yyo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[The museum that houses the Italian Renaissance masterpiece will increase daily admissions while hiking ticket prices.]]></summary>
-    <published>2026-12-15T19:32:53+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cmkg5kngejlwo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[The presenter will take over from Lauren Laverne, who recently stepped down, in the new year.]]></summary>
+    <published>2026-12-15T13:04:13+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c32l4j47275eo?at_medium=RSS&amp;at_campaign=rss</id>

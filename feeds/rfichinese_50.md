@@ -1,3 +1,41 @@
+### 黄仁勋缺席特朗普晚宴，美议员促收紧对华AI芯片出口管制
+
+*2026-12-15 20:50｜华盛顿特约记者 陈米亚*
+
+美国国会对先进人工智能（AI）芯片流向中国的疑虑升温。 众议院中国问题特别委员会主席穆勒纳尔（John Moolenaar）敦促特朗普政府进一步收紧对华芯片出口限制，包括扩大受制裁中国企业名单，以及限制中国企业透过海外及美国境内数据中心租用AI运算资源。 与此同时，美国国会正加大对英伟达（Nvidia）及其执行长黄仁勋的关注，调查受管制的美国先进芯片会否透过第三方流入中国。 黄仁勋虽获邀，但最终还是没有出席特朗普晚宴。
+
+发表时间： 15/12/2026 - 21:50
+
+<div align="center"><img src="https://s.rfi.fr/media/display/6ea12d04-edce-11f1-8554-7f8fe5b7a3f8/w:1024/p:16x9/2026-11-23T141712Z-473099447-RC27ZNA7H9F2-RTRMADP-3-NVIDIA-CEO.jpg" alt="特朗普和黄仁勋"></div><p align="center"><em>特朗普和黄仁勋</em></p>
+
+特朗普和黄仁勋 REUTERS - Evan Vucci
+
+美国众议院议长约翰逊（Mike Johnson）星期二表示，黄仁勋没有出席总统特朗普（Donald Trump）在佛罗里达州海湖庄园举行的二十国集团（G20）晚宴，从国家安全角度而言可能是较好的安排。他指出，国会仍有许多问题需要向黄仁勋了解，相关讨论也有待进一步进行。
+
+约翰逊在共和党众议院领导层记者会上说，国家安全始终是最重要的考量，黄仁勋缺席晚宴可能是较合适的安排。
+
+众议院民主党党团主席阿吉拉尔（Pete Aguilar）同日也表示，黄仁勋没有出席晚宴是较好的选择，但质疑他与特朗普政府关系密切。
+
+阿吉拉尔指出，特朗普曾称黄仁勋是朋友，副总统万斯（JD Vance）也曾在英伟达董事会面前为他发言。他认为，黄仁勋经常获邀出席总统参与的活动，因此今次获邀并不令人意外。
+
+黄仁勋虽获邀出席晚宴，但因工作安排留在加州。出席晚宴的科技界人士包括特斯拉执行长马斯克（Elon Musk）、OpenAI执行长奥特曼（Sam Altman）、谷歌共同创办人布林（Sergey Brin），以及AMD执行长苏姿丰（Lisa Su）等。中国国家主席习近平也受邀出席。
+
+在政策方面，穆勒纳尔星期日致函美国商务部，肯定当局上月提出的新规定，但认为现行措施仍不足以防堵中国取得美国先进技术的漏洞，促请商务部采取进一步行动。
+
+他在信中指出，中国一直调整策略以规避美国出口管制，每当一条途径被堵塞，便会寻找其他漏洞，因此美国有必要加强相关限制，以维持在人工智能领域的主导地位。
+
+穆勒纳尔提出的措施包括重新推动俗称“关联企业规则”的政策。该规则原于去年提出，用以限制已被美国列入制裁名单的企业，其旗下子公司及关联公司取得美国受管制技术的权利，但其后因美中贸易协议而暂缓实施。
+
+穆勒纳尔认为，恢复有关规则可防止中国企业透过未被直接列入制裁名单的子公司或关联公司取得美国技术，预计措施可能影响数以千计的中国企业。
+
+他也要求商务部限制中国企业使用美国境内数据中心提供的AI运算服务，以防企业在无法直接购买受管制芯片的情况下，改为透过租用运算资源取得相关技术能力。
+
+美国国会近期加强审视芯片转运问题，部分焦点涉及新加坡科技公司Megaspeed涉嫌将受管制的美国技术转运中国。美方官员忧虑，中国若取得大量先进美国芯片，可能加快军事人工智能技术发展，并削弱美国在全球AI竞争中的领先地位。
+
+標籤：美国、芯片、美洲
+
+
+---
 ### 俄外长：美方较欧洲更理解俄罗斯立场
 
 *2026-12-15 20:15｜更新：2026-12-15 20:18｜娜塔莎*
@@ -6,7 +44,7 @@
 
 发表时间： 15/12/2026 - 21:15 更改时间： 15/12/2026 - 21:18
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F3602c8c2-f8b9-11f1-afe2-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2FAP26349674296453.jpg&q=75" alt="2026年12月15日星期二，在迈阿密举行的二十国集团（G20）峰会结束后，俄罗斯外交部长谢尔盖·拉夫罗夫向记者发表讲话。"></div><p align="center"><em>2026年12月15日星期二，在迈阿密举行的二十国集团（G20）峰会结束后，俄罗斯外交部长谢尔盖·拉夫罗夫向记者发表讲话。</em></p>
+<div align="center"><img src="https://s.rfi.fr/media/display/3602c8c2-f8b9-11f1-afe2-b345180e84f4/w:1024/p:16x9/AP26349674296453.jpg" alt="2026年12月15日星期二，在迈阿密举行的二十国集团（G20）峰会结束后，俄罗斯外交部长谢尔盖·拉夫罗夫向记者发表讲话。"></div><p align="center"><em>2026年12月15日星期二，在迈阿密举行的二十国集团（G20）峰会结束后，俄罗斯外交部长谢尔盖·拉夫罗夫向记者发表讲话。</em></p>
 
 2026年12月15日星期二，在迈阿密举行的二十国集团（G20）峰会结束后，俄罗斯外交部长谢尔盖·拉夫罗夫向记者发表讲话。 © AP Photo/Rebecca Blackwell - Rebecca Blackwell
 
@@ -30,7 +68,7 @@
 
 发表时间： 15/12/2026 - 21:12 更改时间： 15/12/2026 - 21:17
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F2dccd1dc-f4ba-11f1-874d-efe0e62d6892%2Fw%3A1024%2Fp%3A16x9%2FAP-Markus-Schreiber-1.jpg&q=75" alt="2026年12月10日星期四，德国东部萨克森-安哈尔特州新当选州长、极右翼政党“德国选择党”（AfD）成员乌尔里希·齐格蒙德抵达德国联邦议院上院（联邦参议院），参加在柏林举行的联邦州长会议，并在抵达时接受媒体采访。"></div><p align="center"><em>2026年12月10日星期四，德国东部萨克森-安哈尔特州新当选州长、极右翼政党“德国选择党”（AfD）成员乌尔里希·齐格蒙德抵达德国联邦议院上院（联邦参议院），参加在柏林举行的联邦州长会议，并在抵达时接受媒体采访。</em></p>
+<div align="center"><img src="https://s.rfi.fr/media/display/2dccd1dc-f4ba-11f1-874d-efe0e62d6892/w:1024/p:16x9/AP-Markus-Schreiber-1.jpg" alt="2026年12月10日星期四，德国东部萨克森-安哈尔特州新当选州长、极右翼政党“德国选择党”（AfD）成员乌尔里希·齐格蒙德抵达德国联邦议院上院（联邦参议院），参加在柏林举行的联邦州长会议，并在抵达时接受媒体采访。"></div><p align="center"><em>2026年12月10日星期四，德国东部萨克森-安哈尔特州新当选州长、极右翼政党“德国选择党”（AfD）成员乌尔里希·齐格蒙德抵达德国联邦议院上院（联邦参议院），参加在柏林举行的联邦州长会议，并在抵达时接受媒体采访。</em></p>
 
 2026年12月10日星期四，德国东部萨克森-安哈尔特州新当选州长、极右翼政党“德国选择党”（AfD）成员乌尔里希·齐格蒙德抵达德国联邦议院上院（联邦参议院），参加在柏林举行的联邦州长会议，并在抵达时接受媒体采访。 AP Photo/Markus Schreiber - Markus Schreiber
 
@@ -52,7 +90,7 @@
 
 发表时间： 15/12/2026 - 20:58 更改时间： 15/12/2026 - 20:58
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F85f71d62-b5e1-11f1-a6b1-4d220c210a04%2Fw%3A1024%2Fp%3A16x9%2FAP26146481253686.jpg&q=75" alt="新生儿，示意图"></div><p align="center"><em>新生儿，示意图</em></p>
+<div align="center"><img src="https://s.rfi.fr/media/display/85f71d62-b5e1-11f1-a6b1-4d220c210a04/w:1024/p:16x9/AP26146481253686.jpg" alt="新生儿，示意图"></div><p align="center"><em>新生儿，示意图</em></p>
 
 新生儿，示意图 AP Photo/Evgeniy Maloletka - Evgeniy Maloletka
 
@@ -78,7 +116,7 @@
 
 发表时间： 15/12/2026 - 20:06 更改时间： 15/12/2026 - 20:07
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fc0dd42b8-ef33-11f1-bf25-bb901a9e300d%2Fw%3A1024%2Fp%3A16x9%2FCPI-IMG-E3561.jpg&q=75" alt="2026年11月23日，国际刑事法院的主入口。"></div><p align="center"><em>2026年11月23日，国际刑事法院的主入口。</em></p>
+<div align="center"><img src="https://s.rfi.fr/media/display/c0dd42b8-ef33-11f1-bf25-bb901a9e300d/w:1024/p:16x9/CPI-IMG-E3561.jpg" alt="2026年11月23日，国际刑事法院的主入口。"></div><p align="center"><em>2026年11月23日，国际刑事法院的主入口。</em></p>
 
 2026年11月23日，国际刑事法院的主入口。 © Stéphanie Maupas/RFI
 
@@ -102,7 +140,7 @@
 
 发表时间： 15/12/2026 - 19:48
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1446a81c-f8b8-11f1-9563-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F2026-12-01T084521Z-2086495261-RC2F4EAIVKF6-RTRMADP-3-EUROPE-AUTOS-SALES-TESLA.jpg&q=75" alt="资料图片：2025年4月24日，在法国巴黎附近的瓦朗顿，特斯拉电动汽车陈列在该公司的一处交付中心内。"></div><p align="center"><em>资料图片：2025年4月24日，在法国巴黎附近的瓦朗顿，特斯拉电动汽车陈列在该公司的一处交付中心内。</em></p>
+<div align="center"><img src="https://s.rfi.fr/media/display/1446a81c-f8b8-11f1-9563-93f4f5b28d02/w:1024/p:16x9/2026-12-01T084521Z-2086495261-RC2F4EAIVKF6-RTRMADP-3-EUROPE-AUTOS-SALES-TESLA.jpg" alt="资料图片：2025年4月24日，在法国巴黎附近的瓦朗顿，特斯拉电动汽车陈列在该公司的一处交付中心内。"></div><p align="center"><em>资料图片：2025年4月24日，在法国巴黎附近的瓦朗顿，特斯拉电动汽车陈列在该公司的一处交付中心内。</em></p>
 
 资料图片：2025年4月24日，在法国巴黎附近的瓦朗顿，特斯拉电动汽车陈列在该公司的一处交付中心内。 © Benoit Tessier, Reuters
 
@@ -128,7 +166,7 @@
 
 发表时间： 15/12/2026 - 19:41 更改时间： 15/12/2026 - 19:44
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F69a9fde4-f6c5-11f1-b646-2733bb4eb9ba%2Fw%3A1024%2Fp%3A16x9%2FAFP-20261212-AA-13122026-3084624-v1-MidRes-MemorialSetUpForJackyLiangAtFortHami.jpg&q=75" alt="2026年12月12日，一名女子在纽约布鲁克林汉密尔顿堡公园大道地铁站献花，悼念华裔主厨梁杰基——他于12月4日因在该站遭遇袭击而身亡。"></div><p align="center"><em>2026年12月12日，一名女子在纽约布鲁克林汉密尔顿堡公园大道地铁站献花，悼念华裔主厨梁杰基——他于12月4日因在该站遭遇袭击而身亡。</em></p>
+<div align="center"><img src="https://s.rfi.fr/media/display/69a9fde4-f6c5-11f1-b646-2733bb4eb9ba/w:1024/p:16x9/AFP-20261212-AA-13122026-3084624-v1-MidRes-MemorialSetUpForJackyLiangAtFortHami.jpg" alt="2026年12月12日，一名女子在纽约布鲁克林汉密尔顿堡公园大道地铁站献花，悼念华裔主厨梁杰基——他于12月4日因在该站遭遇袭击而身亡。"></div><p align="center"><em>2026年12月12日，一名女子在纽约布鲁克林汉密尔顿堡公园大道地铁站献花，悼念华裔主厨梁杰基——他于12月4日因在该站遭遇袭击而身亡。</em></p>
 
 2026年12月12日，一名女子在纽约布鲁克林汉密尔顿堡公园大道地铁站献花，悼念华裔主厨梁杰基——他于12月4日因在该站遭遇袭击而身亡。 © OLGA FEDOROVA / Anadolu via AFP
 
@@ -139,32 +177,6 @@
 纽约州政府表示，自加强查缉逃票以来，执法人员已查获超过70支枪械。警方数据显示，今年纽约地铁重大案件按年增加3%，其中重罪袭击上升近18%，不过整体犯罪率仍处于近15年来、疫情期间除外的第二低水平。
 
 標籤：美国、美洲
-
-
----
-### 调查：解放军持续采购英伟达晶片 涉核武与AI军事项目
-
-*2026-12-15 18:22｜娜塔莎*
-
-美国哥伦比亚广播公司（CBS News）报道，根据风险情报公司Strider Technologies分析超过300份中国政府采购纪录，自2023年以来，中国解放军及相关机构至少发起304项采购案，寻求取得英伟达（Nvidia）人工智能晶片，其中64项涉及美国已禁止出口中国的高阶晶片。
-
-发表时间： 15/12/2026 - 19:22
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F78777662-f8b4-11f1-9ebb-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2F2026-12-12T100005Z-777923509-RC2NFGAQZQCD-RTRMADP-3-NVIDIA-CEO-ALICE.jpg&q=75" alt="资料图片：在这张摄于2025年8月27日的插图中，可见英伟达（Nvidia）的标志、计算机芯片以及一个3D打印的机器人手模型。"></div><p align="center"><em>资料图片：在这张摄于2025年8月27日的插图中，可见英伟达（Nvidia）的标志、计算机芯片以及一个3D打印的机器人手模型。</em></p>
-
-资料图片：在这张摄于2025年8月27日的插图中，可见英伟达（Nvidia）的标志、计算机芯片以及一个3D打印的机器人手模型。 © Dado Ruvic, Reuters
-
-CBS News报道，这些晶片据称用于多个国防项目，包括核武研发机构、中国军方的大规模影像分析系统，以及针对菲律宾周边海域的卫星影像分析，用于识别机场、港口、道路等目标，强化军事情报能力。
-
-报道指出，部分采购纪录要求使用已受美国出口管制的A100 GPU等高阶晶片。分析人士认为，这显示中国仍透过第三方等渠道持续获取先进运算能力，以推进人工智能军事发展。
-
-英伟达向CBS表示，反对任何敌对军事用途，并支持防止产品遭转运或滥用。
-
-报道也提到，美国司法部日前起诉一名中国企业高管，指其涉嫌参与将受管制晶片非法转运至中国的行动。涉案企业与早前遭美国调查、涉嫌从事中国情报活动的黄爱丽（Alice Huang）商业网络有关。相关人士否认违法。
-
-不过，目前公开纪录仅反映部分采购情况，实际流入中国军方的高阶晶片数量仍无法确认。
-
-標籤：美国、中国、英伟达、科技、美洲
 
 
 ---
@@ -290,6 +302,32 @@ AI建设与利率前景不明 欧洲三大股市收低
 
 
 ---
+### 调查：解放军持续采购英伟达晶片 涉核武与AI军事项目
+
+*2026-12-15 18:22｜娜塔莎*
+
+美国哥伦比亚广播公司（CBS News）报道，根据风险情报公司Strider Technologies分析超过300份中国政府采购纪录，自2023年以来，中国解放军及相关机构至少发起304项采购案，寻求取得英伟达（Nvidia）人工智能晶片，其中64项涉及美国已禁止出口中国的高阶晶片。
+
+发表时间： 15/12/2026 - 19:22
+
+<div align="center"><img src="https://s.rfi.fr/media/display/78777662-f8b4-11f1-9ebb-dda51d11c6f2/w:1024/p:16x9/2026-12-12T100005Z-777923509-RC2NFGAQZQCD-RTRMADP-3-NVIDIA-CEO-ALICE.jpg" alt="资料图片：在这张摄于2025年8月27日的插图中，可见英伟达（Nvidia）的标志、计算机芯片以及一个3D打印的机器人手模型。"></div><p align="center"><em>资料图片：在这张摄于2025年8月27日的插图中，可见英伟达（Nvidia）的标志、计算机芯片以及一个3D打印的机器人手模型。</em></p>
+
+资料图片：在这张摄于2025年8月27日的插图中，可见英伟达（Nvidia）的标志、计算机芯片以及一个3D打印的机器人手模型。 © Dado Ruvic, Reuters
+
+CBS News报道，这些晶片据称用于多个国防项目，包括核武研发机构、中国军方的大规模影像分析系统，以及针对菲律宾周边海域的卫星影像分析，用于识别机场、港口、道路等目标，强化军事情报能力。
+
+报道指出，部分采购纪录要求使用已受美国出口管制的A100 GPU等高阶晶片。分析人士认为，这显示中国仍透过第三方等渠道持续获取先进运算能力，以推进人工智能军事发展。
+
+英伟达向CBS表示，反对任何敌对军事用途，并支持防止产品遭转运或滥用。
+
+报道也提到，美国司法部日前起诉一名中国企业高管，指其涉嫌参与将受管制晶片非法转运至中国的行动。涉案企业与早前遭美国调查、涉嫌从事中国情报活动的黄爱丽（Alice Huang）商业网络有关。相关人士否认违法。
+
+不过，目前公开纪录仅反映部分采购情况，实际流入中国军方的高阶晶片数量仍无法确认。
+
+標籤：美国、中国、英伟达、科技、美洲
+
+
+---
 ### 特朗普称会与习近平讨论AI领域的潜在安全防护措施
 
 *2026-12-15 17:57｜更新：2026-12-15 17:59｜弗林*
@@ -298,7 +336,7 @@ AI建设与利率前景不明 欧洲三大股市收低
 
 发表时间： 15/12/2026 - 18:57 更改时间： 15/12/2026 - 18:59
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fe90f3f0a-f8ae-11f1-8081-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2026-12-15T173711Z-1136099216-RC2H8PAV90MF-RTRMADP-3-G20-SUMMIT.jpg&q=75" alt="12月15日，在二十国集团领导人峰会期间，美国总统特朗普与中国外交部长王毅在以能源领域为议题的第二次全体会议上，于中国国家主席习近平身旁进行交谈。"></div><p align="center"><em>12月15日，在二十国集团领导人峰会期间，美国总统特朗普与中国外交部长王毅在以能源领域为议题的第二次全体会议上，于中国国家主席习近平身旁进行交谈。</em></p>
+<div align="center"><img src="https://s.rfi.fr/media/display/e90f3f0a-f8ae-11f1-8081-216aed18483f/w:1024/p:16x9/2026-12-15T173711Z-1136099216-RC2H8PAV90MF-RTRMADP-3-G20-SUMMIT.jpg" alt="12月15日，在二十国集团领导人峰会期间，美国总统特朗普与中国外交部长王毅在以能源领域为议题的第二次全体会议上，于中国国家主席习近平身旁进行交谈。"></div><p align="center"><em>12月15日，在二十国集团领导人峰会期间，美国总统特朗普与中国外交部长王毅在以能源领域为议题的第二次全体会议上，于中国国家主席习近平身旁进行交谈。</em></p>
 
 12月15日，在二十国集团领导人峰会期间，美国总统特朗普与中国外交部长王毅在以能源领域为议题的第二次全体会议上，于中国国家主席习近平身旁进行交谈。 © 路透社图片
 
@@ -330,7 +368,7 @@ AI建设与利率前景不明 欧洲三大股市收低
 
 发表时间： 15/12/2026 - 19:03
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fd7efbf12-f8b1-11f1-b132-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F2026-12-15T160403Z-1528250884-RC2E8PA8YCWU-RTRMADP-3-UKRAINE-CRISIS-PRISONERS-EXCHANGE.jpg&q=75" alt="2026年12月15日，在乌克兰某未公开地点，一群裹着国旗的乌克兰战俘在交换后一同归来。"></div><p align="center"><em>2026年12月15日，在乌克兰某未公开地点，一群裹着国旗的乌克兰战俘在交换后一同归来。</em></p>
+<div align="center"><img src="https://s.rfi.fr/media/display/d7efbf12-f8b1-11f1-b132-93f4f5b28d02/w:1024/p:16x9/2026-12-15T160403Z-1528250884-RC2E8PA8YCWU-RTRMADP-3-UKRAINE-CRISIS-PRISONERS-EXCHANGE.jpg" alt="2026年12月15日，在乌克兰某未公开地点，一群裹着国旗的乌克兰战俘在交换后一同归来。"></div><p align="center"><em>2026年12月15日，在乌克兰某未公开地点，一群裹着国旗的乌克兰战俘在交换后一同归来。</em></p>
 
 2026年12月15日，在乌克兰某未公开地点，一群裹着国旗的乌克兰战俘在交换后一同归来。 © Alina Smutko, Reuters
 
@@ -356,7 +394,7 @@ AI建设与利率前景不明 欧洲三大股市收低
 
 以便在搜索结果中优先显示 RFI 的内容。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fefd1cb04-f8aa-11f1-83c2-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2FCapture-3833.jpg&q=75" alt="日本首相高市早苗于15日在二十国集团峰会会场内，与中国国家主席习近平进行了交谈。"></div><p align="center"><em>日本首相高市早苗于15日在二十国集团峰会会场内，与中国国家主席习近平进行了交谈。</em></p>
+<div align="center"><img src="https://s.rfi.fr/media/display/efd1cb04-f8aa-11f1-83c2-93f4f5b28d02/w:1024/p:16x9/Capture-3833.jpg" alt="日本首相高市早苗于15日在二十国集团峰会会场内，与中国国家主席习近平进行了交谈。"></div><p align="center"><em>日本首相高市早苗于15日在二十国集团峰会会场内，与中国国家主席习近平进行了交谈。</em></p>
 
 日本首相高市早苗于15日在二十国集团峰会会场内，与中国国家主席习近平进行了交谈。 © 网络图片
 
@@ -376,7 +414,7 @@ AI建设与利率前景不明 欧洲三大股市收低
 
 发表时间： 15/12/2026 - 17:54 更改时间： 15/12/2026 - 18:00
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa5a3288a-f89f-11f1-a5e7-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2FAP26349548224103.jpg&q=75" alt="12月15日，美国总统特朗普在迈阿密举行的二十国集团峰会期间，在一次签字仪式上发表讲话。"></div><p align="center"><em>12月15日，美国总统特朗普在迈阿密举行的二十国集团峰会期间，在一次签字仪式上发表讲话。</em></p>
+<div align="center"><img src="https://s.rfi.fr/media/display/a5a3288a-f89f-11f1-a5e7-93f4f5b28d02/w:1024/p:16x9/AP26349548224103.jpg" alt="12月15日，美国总统特朗普在迈阿密举行的二十国集团峰会期间，在一次签字仪式上发表讲话。"></div><p align="center"><em>12月15日，美国总统特朗普在迈阿密举行的二十国集团峰会期间，在一次签字仪式上发表讲话。</em></p>
 
 12月15日，美国总统特朗普在迈阿密举行的二十国集团峰会期间，在一次签字仪式上发表讲话。 © 美联社图片
 
@@ -408,7 +446,7 @@ AI建设与利率前景不明 欧洲三大股市收低
 
 发表时间： 15/12/2026 - 15:29 更改时间： 15/12/2026 - 16:32
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F9210ed34-e0f3-11f1-87de-f71d22e7fea9%2Fw%3A1024%2Fp%3A16x9%2F2026-11-15T112742Z-1126522605-RC2138A6839V-RTRMADP-3-NVIDIA-CEO.jpg&q=75" alt="2024年6月2日，在2024年台北国际电脑展上，英伟达首席执行官黄仁勋在发表主题演讲后，与中国女商人黄乐打招呼。"></div><p align="center"><em>2024年6月2日，在2024年台北国际电脑展上，英伟达首席执行官黄仁勋在发表主题演讲后，与中国女商人黄乐打招呼。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/9210ed34-e0f3-11f1-87de-f71d22e7fea9/w:1024/p:16x9/2026-11-15T112742Z-1126522605-RC2138A6839V-RTRMADP-3-NVIDIA-CEO.jpg?w=800&ssl=1&quality=75" alt="2024年6月2日，在2024年台北国际电脑展上，英伟达首席执行官黄仁勋在发表主题演讲后，与中国女商人黄乐打招呼。"></div><p align="center"><em>2024年6月2日，在2024年台北国际电脑展上，英伟达首席执行官黄仁勋在发表主题演讲后，与中国女商人黄乐打招呼。</em></p>
 
 2024年6月2日，在2024年台北国际电脑展上，英伟达首席执行官黄仁勋在发表主题演讲后，与中国女商人黄乐打招呼。 © 路透社图片
 
@@ -474,7 +512,7 @@ AI建设与利率前景不明 欧洲三大股市收低
 
 发表时间： 15/12/2026 - 16:29 更改时间： 15/12/2026 - 16:30
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Ff1295a72-80ef-11f1-8428-005056a97e36%2Fw%3A1024%2Fp%3A16x9%2F2026-07-16T040506Z-41808582-RC28HKAUMDGD-RTRMADP-3-USA-TRUMP-BRAZIL-TARIFFS.jpg&q=75" alt="美国贸易代表格里尔资料图片"></div><p align="center"><em>美国贸易代表格里尔资料图片</em></p>
+<div align="center"><img src="https://s.rfi.fr/media/display/f1295a72-80ef-11f1-8428-005056a97e36/w:1024/p:16x9/2026-07-16T040506Z-41808582-RC28HKAUMDGD-RTRMADP-3-USA-TRUMP-BRAZIL-TARIFFS.jpg" alt="美国贸易代表格里尔资料图片"></div><p align="center"><em>美国贸易代表格里尔资料图片</em></p>
 
 美国贸易代表格里尔资料图片 © 路透社图片
 
@@ -500,13 +538,13 @@ AI建设与利率前景不明 欧洲三大股市收低
 
 *2026-12-15 15:23｜林兰*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F34ff26ea-7001-11ed-93fb-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E8%25A7%25A3%25E8%25AF%25B4-nouvellesimportantes.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/34ff26ea-7001-11ed-93fb-005056a90284/w:480/p:1x1/carre-3000-%E8%A6%81%E9%97%BB%E8%A7%A3%E8%AF%B4-nouvellesimportantes.jpg?w=800&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 15/12/2026 - 16:23
 
 迈阿密20国集团峰会第二天，能源和人工智能成为会议两大重点，这是东道主美国为此次峰会所设立的核心议题。特朗普将呼吁各主要经济体增加能源生产，加强AI创新领域的合作，借此推动全球经济增长。而在峰会接近尾声之际，外界尤其关注中美领导人今天的会晤，在这一两人今年的第四次会晤中，能否就延长即将在1月10日到期的中美贸易休战备受关注。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F4a6630f6-f89b-11f1-ac1f-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2026-12-15T025424Z-853425879-RC218PAN10VN-RTRMADP-3-G20-SUMMIT.jpg&q=75" alt="2026年12月14日，二十国集团（G20）领导人峰会上，美国总统特朗普迎接中国国家主席习近平出席晚宴。"></div><p align="center"><em>2026年12月14日，二十国集团（G20）领导人峰会上，美国总统特朗普迎接中国国家主席习近平出席晚宴。</em></p>
+<div align="center"><img src="https://s.rfi.fr/media/display/4a6630f6-f89b-11f1-ac1f-216aed18483f/w:1024/p:16x9/2026-12-15T025424Z-853425879-RC218PAN10VN-RTRMADP-3-G20-SUMMIT.jpg" alt="2026年12月14日，二十国集团（G20）领导人峰会上，美国总统特朗普迎接中国国家主席习近平出席晚宴。"></div><p align="center"><em>2026年12月14日，二十国集团（G20）领导人峰会上，美国总统特朗普迎接中国国家主席习近平出席晚宴。</em></p>
 
 2026年12月14日，二十国集团（G20）领导人峰会上，美国总统特朗普迎接中国国家主席习近平出席晚宴。 REUTERS - Jonathan Ernst
 
@@ -540,13 +578,13 @@ AI建设与利率前景不明 欧洲三大股市收低
 
 *2026-12-15 14:43｜夏榕*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F031d3934-6fff-11ed-95d1-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%25B3%2595%25E5%259B%25BD%25E6%258A%25A5%25E7%25BA%25B8%25E6%2591%2598%25E8%25A6%2581-revuedepressefrancaise.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/031d3934-6fff-11ed-95d1-005056a97e36/w:480/p:1x1/carre-3000-%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81-revuedepressefrancaise.jpg?w=800&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 15/12/2026 - 15:43
 
 周二12月15日出刊的法国主要日报头版关注国内新闻，例如《解放报》推出明年法国总统大选专题。与此同时，各报国际版面持续解析G20迈阿密峰会，《回声报》的迈阿密特派记者发回报道指出，G20峰会间隙，中国对欧盟态度忽冷忽热！
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa68c990c-f87c-11f1-99fd-2f75c4d19738%2Fw%3A1024%2Fp%3A16x9%2F2026-12-15T032723Z-1661940229-RC228PA1PG2C-RTRMADP-3-G20-SUMMIT.jpg&q=75" alt="US President Donald Trump, China's President Xi Jinping and French President Emmanuel Macron gather for a family photo session with G20 leaders and their spouses before dinner, on the first day of the G20 Leaders' Summit, at Mar-a-Lago Club in Palm Beach, Florida, US, December 14, 2026."></div><p align="center"><em>US President Donald Trump, China&#x27;s President Xi Jinping and French President Emmanuel Macron gather for a family photo session with G20 leaders and their spouses before dinner, on the first day of the G20 Leaders&#x27; Summit, at Mar-a-Lago Club in Palm Beach, Florida, US, December 14, 2026.</em></p>
+<div align="center"><img src="https://s.rfi.fr/media/display/a68c990c-f87c-11f1-99fd-2f75c4d19738/w:1024/p:16x9/2026-12-15T032723Z-1661940229-RC228PA1PG2C-RTRMADP-3-G20-SUMMIT.jpg" alt="US President Donald Trump, China's President Xi Jinping and French President Emmanuel Macron gather for a family photo session with G20 leaders and their spouses before dinner, on the first day of the G20 Leaders' Summit, at Mar-a-Lago Club in Palm Beach, Florida, US, December 14, 2026."></div><p align="center"><em>US President Donald Trump, China&#x27;s President Xi Jinping and French President Emmanuel Macron gather for a family photo session with G20 leaders and their spouses before dinner, on the first day of the G20 Leaders&#x27; Summit, at Mar-a-Lago Club in Palm Beach, Florida, US, December 14, 2026.</em></p>
 
 US President Donald Trump, China's President Xi Jinping and French President Emmanuel Macron gather for a family photo session with G20 leaders and their spouses before dinner, on the first day of the G20 Leaders' Summit, at Mar-a-Lago Club in Palm Beach, Florida, US, December 14, 2026. REUTERS - Jonathan Ernst
 
@@ -598,7 +636,7 @@ US President Donald Trump, China's President Xi Jinping and French President Emm
 
 发表时间： 15/12/2026 - 11:30
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Ff057b4d8-d6d9-11f0-b73f-005056bfb2b6%2Fw%3A1024%2Fp%3A16x9%2FUne-rangee-de-sanctions-menace-laccord-dinvestissement-UE-Chine-1-1.png&q=75" alt="欧洲议会议员支持“欧洲制造”等相关规定"></div><p align="center"><em>欧洲议会议员支持“欧洲制造”等相关规定</em></p>
+<div align="center"><img src="https://s.rfi.fr/media/display/f057b4d8-d6d9-11f0-b73f-005056bfb2b6/w:1024/p:16x9/Une-rangee-de-sanctions-menace-laccord-dinvestissement-UE-Chine-1-1.png" alt="欧洲议会议员支持“欧洲制造”等相关规定"></div><p align="center"><em>欧洲议会议员支持“欧洲制造”等相关规定</em></p>
 
 欧洲议会议员支持“欧洲制造”等相关规定 © REUTERS - POOL
 
@@ -622,7 +660,7 @@ US President Donald Trump, China's President Xi Jinping and French President Emm
 
 发表时间： 15/12/2026 - 11:43 更改时间： 15/12/2026 - 13:28
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1bcb27f0-f874-11f1-9e71-833189f0ed14%2Fw%3A1024%2Fp%3A16x9%2FCapture-3832.jpg&q=75" alt="美国司法部公布的邵树伟和廖益贤资料图片"></div><p align="center"><em>美国司法部公布的邵树伟和廖益贤资料图片</em></p>
+<div align="center"><img src="https://s.rfi.fr/media/display/1bcb27f0-f874-11f1-9e71-833189f0ed14/w:1024/p:16x9/Capture-3832.jpg" alt="美国司法部公布的邵树伟和廖益贤资料图片"></div><p align="center"><em>美国司法部公布的邵树伟和廖益贤资料图片</em></p>
 
 美国司法部公布的邵树伟和廖益贤资料图片 © 网络图片
 
@@ -651,68 +689,6 @@ Megaspeed曾于上月表示，英伟达首席执行官黄仁勋的婚外情对�
 美国司法部发布上述消息的两天后，利通电子于上周四（10日）表示，“目前公司经营正常，包括董事长在内的全体董事、高管都正常履职。后续公司与邵树伟先生会持续关注报导事项的进展，及时履行信披义务。邵树伟先生个人不排除通过法律手段坚 决维护自身合法权益”。利通电子并称，“要澄清的是，公司与公司海外子公司始终坚持合法经营，严格遵守我国及子公司所在国法律、法规，开展经营活动”。
 
 標籤：中国、科技、美国、国际
-
-
----
-### 北美来鸿 - 加拿大人抵制美国货后 中国制造填补市场真空
-
-*2026-12-15 14:31｜加拿大特约记者 温晓平*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F99d32f62-6fe8-11ed-9481-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E5%258C%2597%25E7%25BE%258E%25E6%259D%25A5%25E9%25B8%25BF-ameriquedunordord.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
-
-发表时间： 15/12/2026 - 15:31
-
-美加贸易战持续近两年，特朗普政府反复加征的关税与主权威胁言论，正从根本上改写北美数十年来高度一体化的消费模式。最新民调与海关数据揭示了一个极具讽刺意味的转折：当华盛顿试图以高墙围堵中国供应链之际，加拿大消费者却用实际行动抛弃美国品牌，当中最大得益者是中国。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F304a57e6-f568-11f1-8370-af8654021c81%2Fw%3A1024%2Fp%3A16x9%2FAP26344573752711.jpg&q=75" alt="2026年12月10日，加拿大总理马克-卡尼与加拿大安全情报局局长丹尼尔·罗杰斯（Daniel Rogers，左）及公共安全部长加里·阿南达桑加里（Gary Anandasangaree）一同出席在渥太华加拿大安全情报局（CSIS）总部举行的新闻发布会。"></div><p align="center"><em>2026年12月10日，加拿大总理马克-卡尼与加拿大安全情报局局长丹尼尔·罗杰斯（Daniel Rogers，左）及公共安全部长加里·阿南达桑加里（Gary Anandasangaree）一同出席在渥太华加拿大安全情报局（CSIS）总部举行的新闻发布会。</em></p>
-
-2026年12月10日，加拿大总理马克-卡尼与加拿大安全情报局局长丹尼尔·罗杰斯（Daniel Rogers，左）及公共安全部长加里·阿南达桑加里（Gary Anandasangaree）一同出席在渥太华加拿大安全情报局（CSIS）总部举行的新闻发布会。 Justin Tang/The Canadian Press v - Justin Tang
-
-最令人感到震惊的，是在购车意愿调查中，最少加拿大人选择的竟然是美国车，接受度甚至差过中国制汽车；从超市日用品到跨境网购，中国商品顺势填补美国货留下的市场真空。
-
-美制汽车取代中国成最受欢迎程度最低的品牌
-
-长久以来，美加汽车供应链深度融合，底特律与安大略省的车厂命运相连；但在关税战阴霾与部分车厂将产线撤回美国的刺激下，加拿大人的购车偏好出现历史性转折。
-
-根据民调机构 Angus Reid 联同战略治国中心（Centre for Strategic Statecraft）于 2026 年 11 月针对 1,604 名加拿大成年人进行的最新调查，在六大汽车生产国与地区之中，最少加拿大人愿意选择的竟然是美国车，接受度甚至比中国车还要低。
-
-按排序，最受欢迎的汽车是产自日本（85%）、欧盟（72%）、韩国（65%）与英国（63%），而愿意购买美国制造汽车的受访者仅剩 44%，高达 56% 明确表示完全不考虑；反观愿意购买中国制造汽车的比例却达到 48%，首次把美制汽车挤到最后一名。
-
-至于在计划下一辆车选购纯电动车的群体中，愿意购买中国车的比例更攀升至 66%。
-
-这组数字与两年前形成强烈反差，2024 年加拿大跟随美国对中国电动车征收 100% 关税时，曾有高达 61% 受访者抗拒中国制汽车。随着总理卡尼（Mark Carney）在 2026 年初将每年 4.9 万辆配额内的中国电动车关税大幅降至 6.1%，民意与政策同步出现松绑，让具备性价比优势的中国车在“抵制美国车”的缺口中迅速补上。
-
-民意调查的情绪转向，亦反映在加拿大海关的进出口账本上。根据丰业银行（Scotiabank）追踪加拿大统计局的数据，美国货占加拿大商品总进口的比重，已从 2024 年的 62% 连续下滑至 2026 年 10 月的 58%。
-
-在民生领域跌幅尤为显著，连锁超市在顾客压力下纷纷调整采购来源，令美国新鲜蔬菜在加国的进口市占率由 69% 跌至 62.6%。
-
-今年八月开始美加贸易战升级，令第三季加拿大来自中国进口总额强劲反弹 11.7%，消费品、机械与汽车零部件均有强劲增长，中国在加拿大“非美进口贸易额”中的占比亦升至近两成。
-
-网购版图大洗牌：弃用 Amazon，转投中国电商 Temu
-
-日常消费品的转向在电子商务领域最为明显。民调机构 Abacus Data 于 2026 年 10 月发布的追踪报告显示，贸易战爆发 19 个月后，仍有高达 77% 的加拿大人刻意避开美国产品（与 2025 年 2 月刚开战时的 78% 几乎丝毫未减），而明确表示减少在美国电商巨头 Amazon 网购、或避开 Walmart 的消费者比例均升至 26%（比贸易战初期增加 5 至 6 个百分点）。
-
-当消费者刻意疏离美资网购平台、却又面对物价高企压力时，中国拼多多旗下的跨境电商 Temu 成为最大赢家。根据电商行销机构 Omnisend 的 2026 年加拿大消费者调查，过去一年曾在 Temu 购物的加拿大人比例已由 2024 年的 39.3% 飙升至 56.5%，每月至少回购一次的比例亦升至 29.1%。
-
-由于美国政府在 2025 年取消中国小额包裹免税优惠并围堵中国电商，而加拿大并未跟随，Temu 遂将大量补贴资源转投加拿大，并推出“加拿大本地商家模式”打通 Shopify 系统，直接吸纳大批原本属于 Amazon 的买家。
-
-除了实体商品与网购，“弃美”效应更直接重创美国边境与阳光地带的旅游经济。根据加拿大统计局截至 2026 年 11 月的最新出入境数据，加拿大人外游呈现出鲜明的“弃美南下”趋势，赴美旅游较贸易战前锐减两至三成： 2026 年秋季（10 至 11 月），加拿大居民自驾赴美返国人次对比贸易战前的 2024 年同期大跌 24.7% 至 29.0%，航空赴美亦减少 14.7% 至 19.6%。
-
-许多原本冬天前往佛罗里达州、亚利桑那州及加州过冬的加拿大退休人士（“雪鸟族”）纷纷取消行程，令佛州及南卡罗来纳州多个传统热门度假区的加国旅客跌幅高达 50% 至 65%。
-
-原本流向美国的旅游消费大量转往拉丁美洲与加勒比海地区。2026 年第一季旺季期间，加拿大人赴海外（美国以外）旅游总人次达 460 万（按年升 6.2%），海外总消费更急升 16.7% 至 101 亿加元。其中墨西哥单季吸引约 130 万加拿大人次到访（按年再增约 5.1 万人次），稳居美国以外首选；多明尼加共和国录得 44.1 万人次；哥斯达黎加更吸引 19.3 万人次，创下自 2018 年有纪录以来的第一季历史新高。
-
-居住在温哥华的退休人士 Ulf 接受访问时表示，他与妻子过去两年都绕过了美国，直接到墨西哥过冬，原因十分简单，就是要抵制美国。
-
-至于他们日常消费，已经没有以前那样对中国消费品存在偏见，因为中国产品实在十分便宜。
-
-另一位华人陈先生表示，过去两年，他消费主要还是选择加拿大本地产品，如农产品，罐头酱汁等等，但他们未至于舍弃美国的苹果手机，也没有转用中国货，而且尽量避免去美国旅游。
-
-知名民调机构 Nanos Research 创办人 Nik Nanos 在接受 CTV News 访问时指出，一系列追踪数据清楚表明，加拿大民众并非只是口头抱怨，而是正在通过日常消费“用钱包投票”，藉避开美国商品与赴美旅游来为加拿大在贸易谈判中争取筹码。
-
-总结来说，对大多数加拿大人而言，反美情绪打开了放弃美国品牌的缺口，让传统强国美国在汽车等关键市场，沦为最不受欢迎的选项；而性价比与低价优势，则决定了谁能接住这波庞大的消费转移。在美国货品退场之后，只要能提供平价选择、又不直接受制于华盛顿的关税，无论来自日本、欧洲还是中国，都可以在这个拥有四千万人口的市场，得到半个世纪以来难得一遇的机会。
-
-標籤：中国、加拿大、经济、贸易、美洲、北美来鸿
 
 
 ---
@@ -866,6 +842,68 @@ Podcast © FMM
 
 
 ---
+### 北美来鸿 - 加拿大人抵制美国货后 中国制造填补市场真空
+
+*2026-12-15 14:31｜加拿大特约记者 温晓平*
+
+<div align="center"><img src="https://s.rfi.fr/media/display/99d32f62-6fe8-11ed-9481-005056bfb2b6/w:480/p:1x1/carre-3000-%E5%8C%97%E7%BE%8E%E6%9D%A5%E9%B8%BF-ameriquedunordord.jpg" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+
+发表时间： 15/12/2026 - 15:31
+
+美加贸易战持续近两年，特朗普政府反复加征的关税与主权威胁言论，正从根本上改写北美数十年来高度一体化的消费模式。最新民调与海关数据揭示了一个极具讽刺意味的转折：当华盛顿试图以高墙围堵中国供应链之际，加拿大消费者却用实际行动抛弃美国品牌，当中最大得益者是中国。
+
+<div align="center"><img src="https://s.rfi.fr/media/display/304a57e6-f568-11f1-8370-af8654021c81/w:1024/p:16x9/AP26344573752711.jpg" alt="2026年12月10日，加拿大总理马克-卡尼与加拿大安全情报局局长丹尼尔·罗杰斯（Daniel Rogers，左）及公共安全部长加里·阿南达桑加里（Gary Anandasangaree）一同出席在渥太华加拿大安全情报局（CSIS）总部举行的新闻发布会。"></div><p align="center"><em>2026年12月10日，加拿大总理马克-卡尼与加拿大安全情报局局长丹尼尔·罗杰斯（Daniel Rogers，左）及公共安全部长加里·阿南达桑加里（Gary Anandasangaree）一同出席在渥太华加拿大安全情报局（CSIS）总部举行的新闻发布会。</em></p>
+
+2026年12月10日，加拿大总理马克-卡尼与加拿大安全情报局局长丹尼尔·罗杰斯（Daniel Rogers，左）及公共安全部长加里·阿南达桑加里（Gary Anandasangaree）一同出席在渥太华加拿大安全情报局（CSIS）总部举行的新闻发布会。 Justin Tang/The Canadian Press v - Justin Tang
+
+最令人感到震惊的，是在购车意愿调查中，最少加拿大人选择的竟然是美国车，接受度甚至差过中国制汽车；从超市日用品到跨境网购，中国商品顺势填补美国货留下的市场真空。
+
+美制汽车取代中国成最受欢迎程度最低的品牌
+
+长久以来，美加汽车供应链深度融合，底特律与安大略省的车厂命运相连；但在关税战阴霾与部分车厂将产线撤回美国的刺激下，加拿大人的购车偏好出现历史性转折。
+
+根据民调机构 Angus Reid 联同战略治国中心（Centre for Strategic Statecraft）于 2026 年 11 月针对 1,604 名加拿大成年人进行的最新调查，在六大汽车生产国与地区之中，最少加拿大人愿意选择的竟然是美国车，接受度甚至比中国车还要低。
+
+按排序，最受欢迎的汽车是产自日本（85%）、欧盟（72%）、韩国（65%）与英国（63%），而愿意购买美国制造汽车的受访者仅剩 44%，高达 56% 明确表示完全不考虑；反观愿意购买中国制造汽车的比例却达到 48%，首次把美制汽车挤到最后一名。
+
+至于在计划下一辆车选购纯电动车的群体中，愿意购买中国车的比例更攀升至 66%。
+
+这组数字与两年前形成强烈反差，2024 年加拿大跟随美国对中国电动车征收 100% 关税时，曾有高达 61% 受访者抗拒中国制汽车。随着总理卡尼（Mark Carney）在 2026 年初将每年 4.9 万辆配额内的中国电动车关税大幅降至 6.1%，民意与政策同步出现松绑，让具备性价比优势的中国车在“抵制美国车”的缺口中迅速补上。
+
+民意调查的情绪转向，亦反映在加拿大海关的进出口账本上。根据丰业银行（Scotiabank）追踪加拿大统计局的数据，美国货占加拿大商品总进口的比重，已从 2024 年的 62% 连续下滑至 2026 年 10 月的 58%。
+
+在民生领域跌幅尤为显著，连锁超市在顾客压力下纷纷调整采购来源，令美国新鲜蔬菜在加国的进口市占率由 69% 跌至 62.6%。
+
+今年八月开始美加贸易战升级，令第三季加拿大来自中国进口总额强劲反弹 11.7%，消费品、机械与汽车零部件均有强劲增长，中国在加拿大“非美进口贸易额”中的占比亦升至近两成。
+
+网购版图大洗牌：弃用 Amazon，转投中国电商 Temu
+
+日常消费品的转向在电子商务领域最为明显。民调机构 Abacus Data 于 2026 年 10 月发布的追踪报告显示，贸易战爆发 19 个月后，仍有高达 77% 的加拿大人刻意避开美国产品（与 2025 年 2 月刚开战时的 78% 几乎丝毫未减），而明确表示减少在美国电商巨头 Amazon 网购、或避开 Walmart 的消费者比例均升至 26%（比贸易战初期增加 5 至 6 个百分点）。
+
+当消费者刻意疏离美资网购平台、却又面对物价高企压力时，中国拼多多旗下的跨境电商 Temu 成为最大赢家。根据电商行销机构 Omnisend 的 2026 年加拿大消费者调查，过去一年曾在 Temu 购物的加拿大人比例已由 2024 年的 39.3% 飙升至 56.5%，每月至少回购一次的比例亦升至 29.1%。
+
+由于美国政府在 2025 年取消中国小额包裹免税优惠并围堵中国电商，而加拿大并未跟随，Temu 遂将大量补贴资源转投加拿大，并推出“加拿大本地商家模式”打通 Shopify 系统，直接吸纳大批原本属于 Amazon 的买家。
+
+除了实体商品与网购，“弃美”效应更直接重创美国边境与阳光地带的旅游经济。根据加拿大统计局截至 2026 年 11 月的最新出入境数据，加拿大人外游呈现出鲜明的“弃美南下”趋势，赴美旅游较贸易战前锐减两至三成： 2026 年秋季（10 至 11 月），加拿大居民自驾赴美返国人次对比贸易战前的 2024 年同期大跌 24.7% 至 29.0%，航空赴美亦减少 14.7% 至 19.6%。
+
+许多原本冬天前往佛罗里达州、亚利桑那州及加州过冬的加拿大退休人士（“雪鸟族”）纷纷取消行程，令佛州及南卡罗来纳州多个传统热门度假区的加国旅客跌幅高达 50% 至 65%。
+
+原本流向美国的旅游消费大量转往拉丁美洲与加勒比海地区。2026 年第一季旺季期间，加拿大人赴海外（美国以外）旅游总人次达 460 万（按年升 6.2%），海外总消费更急升 16.7% 至 101 亿加元。其中墨西哥单季吸引约 130 万加拿大人次到访（按年再增约 5.1 万人次），稳居美国以外首选；多明尼加共和国录得 44.1 万人次；哥斯达黎加更吸引 19.3 万人次，创下自 2018 年有纪录以来的第一季历史新高。
+
+居住在温哥华的退休人士 Ulf 接受访问时表示，他与妻子过去两年都绕过了美国，直接到墨西哥过冬，原因十分简单，就是要抵制美国。
+
+至于他们日常消费，已经没有以前那样对中国消费品存在偏见，因为中国产品实在十分便宜。
+
+另一位华人陈先生表示，过去两年，他消费主要还是选择加拿大本地产品，如农产品，罐头酱汁等等，但他们未至于舍弃美国的苹果手机，也没有转用中国货，而且尽量避免去美国旅游。
+
+知名民调机构 Nanos Research 创办人 Nik Nanos 在接受 CTV News 访问时指出，一系列追踪数据清楚表明，加拿大民众并非只是口头抱怨，而是正在通过日常消费“用钱包投票”，藉避开美国商品与赴美旅游来为加拿大在贸易谈判中争取筹码。
+
+总结来说，对大多数加拿大人而言，反美情绪打开了放弃美国品牌的缺口，让传统强国美国在汽车等关键市场，沦为最不受欢迎的选项；而性价比与低价优势，则决定了谁能接住这波庞大的消费转移。在美国货品退场之后，只要能提供平价选择、又不直接受制于华盛顿的关税，无论来自日本、欧洲还是中国，都可以在这个拥有四千万人口的市场，得到半个世纪以来难得一遇的机会。
+
+標籤：中国、加拿大、经济、贸易、美洲、北美来鸿
+
+
+---
 ### 普京线上出席G20峰会 冯德莱恩等促其今日结束选择的战争
 
 *2026-12-15 10:18｜更新：2026-12-15 10:19｜弗林*
@@ -874,7 +912,7 @@ Podcast © FMM
 
 发表时间： 15/12/2026 - 11:18 更改时间： 15/12/2026 - 11:19
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6c5c7ea2-f870-11f1-8444-85715af6f68d%2Fw%3A1024%2Fp%3A16x9%2F2026-12-14T171524Z-984914927-RC2T7PA2ST23-RTRMADP-3-G20-SUMMIT-1.jpg&q=75" alt="12月14日，在佛罗里达州多拉尔的特朗普国家多拉尔度假村举行的二十国集团领导人峰会首次全体会议上，俄罗斯总统普京通过远程方式发表讲话，其画面出现在屏幕上；欧盟委员会主席冯德莱恩在一旁注视。"></div><p align="center"><em>12月14日，在佛罗里达州多拉尔的特朗普国家多拉尔度假村举行的二十国集团领导人峰会首次全体会议上，俄罗斯总统普京通过远程方式发表讲话，其画面出现在屏幕上；欧盟委员会主席冯德莱恩在一旁注视。</em></p>
+<div align="center"><img src="https://s.rfi.fr/media/display/6c5c7ea2-f870-11f1-8444-85715af6f68d/w:1024/p:16x9/2026-12-14T171524Z-984914927-RC2T7PA2ST23-RTRMADP-3-G20-SUMMIT-1.jpg" alt="12月14日，在佛罗里达州多拉尔的特朗普国家多拉尔度假村举行的二十国集团领导人峰会首次全体会议上，俄罗斯总统普京通过远程方式发表讲话，其画面出现在屏幕上；欧盟委员会主席冯德莱恩在一旁注视。"></div><p align="center"><em>12月14日，在佛罗里达州多拉尔的特朗普国家多拉尔度假村举行的二十国集团领导人峰会首次全体会议上，俄罗斯总统普京通过远程方式发表讲话，其画面出现在屏幕上；欧盟委员会主席冯德莱恩在一旁注视。</em></p>
 
 12月14日，在佛罗里达州多拉尔的特朗普国家多拉尔度假村举行的二十国集团领导人峰会首次全体会议上，俄罗斯总统普京通过远程方式发表讲话，其画面出现在屏幕上；欧盟委员会主席冯德莱恩在一旁注视。 © 路透社图片
 
@@ -934,7 +972,7 @@ Podcast © FMM
 
 发表时间： 15/12/2026 - 09:50
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Ffa0a8592-ecdb-11f0-b49c-005056bf30b7%2Fw%3A1024%2Fp%3A16x9%2F2025-12-31T011553Z-827378250-RC2NFGAYZT27-RTRMADP-3-BYTEDANCE-NVIDIA-CHIPS.jpg&q=75" alt="Illustration shows Nvidia logo and Chinese flag"></div><p align="center"><em>Illustration shows Nvidia logo and Chinese flag</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/fa0a8592-ecdb-11f0-b49c-005056bf30b7/w:1024/p:16x9/2025-12-31T011553Z-827378250-RC2NFGAYZT27-RTRMADP-3-BYTEDANCE-NVIDIA-CHIPS.jpg?w=800&ssl=1&quality=75" alt="Illustration shows Nvidia logo and Chinese flag"></div><p align="center"><em>Illustration shows Nvidia logo and Chinese flag</em></p>
 
 Illustration shows Nvidia logo and Chinese flag REUTERS - Dado Ruvic
 
@@ -964,7 +1002,7 @@ Illustration shows Nvidia logo and Chinese flag REUTERS - Dado Ruvic
 
 发表时间： 15/12/2026 - 08:41
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Ff503d702-f85a-11f1-854a-69cf48cc74da%2Fw%3A1024%2Fp%3A16x9%2F2026-12-14T162046Z-280028481-RC2S7PAHMV88-RTRMADP-3-G20-SUMMIT.jpg&q=75" alt="Japan's Prime Minister Sanae Takaichi, British Prime Minister Andy Burnham, China's President Xi Jinping, and US President Donald Trump attend the first plenary session at the G20 Leaders' Summit at Trump National Doral resort in Doral, Florida, a suburb of Miami, on December 14, 2026."></div><p align="center"><em>Japan&#x27;s Prime Minister Sanae Takaichi, British Prime Minister Andy Burnham, China&#x27;s President Xi Jinping, and US President Donald Trump attend the first plenary session at the G20 Leaders&#x27; Summit at Trump National Doral resort in Doral, Florida, a suburb of Miami, on December 14, 2026.</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/f503d702-f85a-11f1-854a-69cf48cc74da/w:1024/p:16x9/2026-12-14T162046Z-280028481-RC2S7PAHMV88-RTRMADP-3-G20-SUMMIT.jpg?w=800&ssl=1&quality=75" alt="Japan's Prime Minister Sanae Takaichi, British Prime Minister Andy Burnham, China's President Xi Jinping, and US President Donald Trump attend the first plenary session at the G20 Leaders' Summit at Trump National Doral resort in Doral, Florida, a suburb of Miami, on December 14, 2026."></div><p align="center"><em>Japan&#x27;s Prime Minister Sanae Takaichi, British Prime Minister Andy Burnham, China&#x27;s President Xi Jinping, and US President Donald Trump attend the first plenary session at the G20 Leaders&#x27; Summit at Trump National Doral resort in Doral, Florida, a suburb of Miami, on December 14, 2026.</em></p>
 
 Japan's Prime Minister Sanae Takaichi, British Prime Minister Andy Burnham, China's President Xi Jinping, and US President Donald Trump attend the first plenary session at the G20 Leaders' Summit at Trump National Doral resort in Doral, Florida, a suburb of Miami, on December 14, 2026. via REUTERS - OLI SCARFF
 
@@ -1000,7 +1038,7 @@ Japan's Prime Minister Sanae Takaichi, British Prime Minister Andy Burnham, Chin
 
 发表时间： 15/12/2026 - 09:43
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Ff17a5ff4-f0dd-11f1-9bee-bb901a9e300d%2Fw%3A1024%2Fp%3A16x9%2F2026-12-03T164614Z-148962279-RC2G0PAE1985-RTRMADP-3-EUROPE-SECURITY-GERMANY-BRITAIN.jpg&q=75" alt="2026年12月3日，德国外交部长约翰·瓦德富尔在柏林举行的新闻发布会上发言。"></div><p align="center"><em>2026年12月3日，德国外交部长约翰·瓦德富尔在柏林举行的新闻发布会上发言。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/f17a5ff4-f0dd-11f1-9bee-bb901a9e300d/w:1024/p:16x9/2026-12-03T164614Z-148962279-RC2G0PAE1985-RTRMADP-3-EUROPE-SECURITY-GERMANY-BRITAIN.jpg?w=800&ssl=1&quality=75" alt="2026年12月3日，德国外交部长约翰·瓦德富尔在柏林举行的新闻发布会上发言。"></div><p align="center"><em>2026年12月3日，德国外交部长约翰·瓦德富尔在柏林举行的新闻发布会上发言。</em></p>
 
 2026年12月3日，德国外交部长约翰·瓦德富尔在柏林举行的新闻发布会上发言。 © 路透社图片
 
@@ -1034,7 +1072,7 @@ Japan's Prime Minister Sanae Takaichi, British Prime Minister Andy Burnham, Chin
 
 发表时间： 15/12/2026 - 08:20 更改时间： 15/12/2026 - 09:12
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Ff9a0e0ca-f7dd-11f1-a5b2-af8654021c81%2Fw%3A1024%2Fp%3A16x9%2FAP26348596603417.jpg&q=75" alt="12月14日，在迈阿密特朗普国家多拉尔度假村举行的二十国集团峰会全体会议上，美国总统特朗普在与中国国家主席习近平并肩而坐时发言；他们的对面是加拿大总理卡尼。"></div><p align="center"><em>12月14日，在迈阿密特朗普国家多拉尔度假村举行的二十国集团峰会全体会议上，美国总统特朗普在与中国国家主席习近平并肩而坐时发言；他们的对面是加拿大总理卡尼。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/f9a0e0ca-f7dd-11f1-a5b2-af8654021c81/w:1024/p:16x9/AP26348596603417.jpg?w=800&ssl=1&quality=75" alt="12月14日，在迈阿密特朗普国家多拉尔度假村举行的二十国集团峰会全体会议上，美国总统特朗普在与中国国家主席习近平并肩而坐时发言；他们的对面是加拿大总理卡尼。"></div><p align="center"><em>12月14日，在迈阿密特朗普国家多拉尔度假村举行的二十国集团峰会全体会议上，美国总统特朗普在与中国国家主席习近平并肩而坐时发言；他们的对面是加拿大总理卡尼。</em></p>
 
 12月14日，在迈阿密特朗普国家多拉尔度假村举行的二十国集团峰会全体会议上，美国总统特朗普在与中国国家主席习近平并肩而坐时发言；他们的对面是加拿大总理卡尼。 © 美联社图片
 
@@ -1051,32 +1089,6 @@ Japan's Prime Minister Sanae Takaichi, British Prime Minister Andy Burnham, Chin
 公开资料显示，中国是炼油大国，近年年炼油能力约在每年 9.3亿至 9.68亿吨左右，但由於原油倚赖入口和政策等各种原因，对成品油出口有极大限制，包括要优先保障国内供应丶环保，以及稳定周边国家在燃料短缺时的油价没动等外交政策。另外，中国近年正把炼油业从「拼规模扩张」转向「控总量丶调结构丶重化工材料」，这都会影响特朗普的如意算盘能否打响。
 
 標籤：特朗普、习近平、中美贸易战、中国
-
-
----
-### 驻港公司三连升 今年升7% 李家超：超出「香港一五」目标
-
-*2026-12-15 07:15｜香港特约记者 麦燕庭*
-
-香港政府公布，今年母公司在中国内地及海外的驻港公司数目达到11810间，按年上升7%，连续三年创新高，亦超出《香港第一个五年规划》订定年增4%至5%的指标。另外，香港初创企业数目亦达到超过 5654间，按年增加8%。当局认为，结果反映全球企业对香港投资意欲增强，对本地的营商前景充满信心。
-
-发表时间： 15/12/2026 - 08:15
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F33377c44-f857-11f1-a93f-81092073cb3d%2Fw%3A1024%2Fp%3A16x9%2F15-12-%25E9%25A9%25BB%25E6%25B8%25AF%25E5%2585%25AC%25E5%258F%25B8%25E6%2595%25B0%25E7%259B%25AE%25E8%25BF%259E%25E7%25BB%25AD%25E4%25B8%2589%25E5%25B9%25B4%25E5%2588%259B%25E6%2596%25B0%25E9%25AB%2598-%25E8%2581%2598%25E7%2594%25A8%25E4%25BA%25BA%25E6%2595%25B0%25E5%25A2%259E%25E5%25B9%2585%25E5%2588%2599%25E4%25B8%258D%25E5%258F%258A%25E4%25BC%2581%25E4%25B8%259A%25E6%2595%25B0%25E7%259B%25AE%25E5%25A2%259E%25E5%25B9%2585-%25E7%25BD%2591%25E4%25B8%258A%25E8%25B5%2584%25E6%2596%2599%25E5%259B%25BE%25E7%2589%2587.jpg&q=75" alt="驻港公司数目连续三年创新高，聘用人数增幅则不及企业数目增幅。"></div><p align="center"><em>驻港公司数目连续三年创新高，聘用人数增幅则不及企业数目增幅。</em></p>
-
-驻港公司数目连续三年创新高，聘用人数增幅则不及企业数目增幅。 © 网上资料图片
-
-香港特首李家超今(15日)早出席香港工商业奖颁奖典礼致词时率先公布上述消息，并指出，在这些驻港公司当中，来自传统经济体和新兴经济体的公司数目均有上升；若以地域划分，来自中东的公司大升 19%丶新加坡和中国内地公司同样增加 14%丶澳洲公司增加近一成丶瑞士公司增加9%丶美国公司增加6%。
-
-但若以数量计算，则中国内地的公司数量最多，今年达到3530间；其次是美国(1640间)丶日本(1550间)丶英国(780间)及新加坡(680间)。
-
-若按业务划分，在首五大行业中，资讯科技服务业(690间)和金融及银行业(2700间)的升幅最高，分别上升 23%和 13%。但纯以数量计算，驻港公司数目最多的，仍是进出口贸易丶批发及零售业，有5310间。
-
-以雇用人口计算，所有驻港公司雇用人数达到52.2万人，按年上升约3%。至於企业升幅更大的初创企业，总雇用人数逾2万人，五年间增长38%，平均年增逾7%。
-
-李家超认为，数据反映环球投资者对香港的信心有增无减，为「香港一五」下，巩固提升香港国际金融中心地位和加快建设国际创新科技中心的工作，注入强大动力，港府将继续全力引进更多外资企业，促进海内外企业发挥联同效应。
-
-標籤：香港、经济、贸易、港台
 
 
 ---
@@ -1314,6 +1326,32 @@ printed miniature model of US President Donald Trump, the Vietnam flag and the w
 
 
 ---
+### 驻港公司三连升 今年升7% 李家超：超出「香港一五」目标
+
+*2026-12-15 07:15｜香港特约记者 麦燕庭*
+
+香港政府公布，今年母公司在中国内地及海外的驻港公司数目达到11810间，按年上升7%，连续三年创新高，亦超出《香港第一个五年规划》订定年增4%至5%的指标。另外，香港初创企业数目亦达到超过 5654间，按年增加8%。当局认为，结果反映全球企业对香港投资意欲增强，对本地的营商前景充满信心。
+
+发表时间： 15/12/2026 - 08:15
+
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/33377c44-f857-11f1-a93f-81092073cb3d/w:1024/p:16x9/15-12-%E9%A9%BB%E6%B8%AF%E5%85%AC%E5%8F%B8%E6%95%B0%E7%9B%AE%E8%BF%9E%E7%BB%AD%E4%B8%89%E5%B9%B4%E5%88%9B%E6%96%B0%E9%AB%98-%E8%81%98%E7%94%A8%E4%BA%BA%E6%95%B0%E5%A2%9E%E5%B9%85%E5%88%99%E4%B8%8D%E5%8F%8A%E4%BC%81%E4%B8%9A%E6%95%B0%E7%9B%AE%E5%A2%9E%E5%B9%85-%E7%BD%91%E4%B8%8A%E8%B5%84%E6%96%99%E5%9B%BE%E7%89%87.jpg?w=800&ssl=1&quality=75" alt="驻港公司数目连续三年创新高，聘用人数增幅则不及企业数目增幅。"></div><p align="center"><em>驻港公司数目连续三年创新高，聘用人数增幅则不及企业数目增幅。</em></p>
+
+驻港公司数目连续三年创新高，聘用人数增幅则不及企业数目增幅。 © 网上资料图片
+
+香港特首李家超今(15日)早出席香港工商业奖颁奖典礼致词时率先公布上述消息，并指出，在这些驻港公司当中，来自传统经济体和新兴经济体的公司数目均有上升；若以地域划分，来自中东的公司大升 19%丶新加坡和中国内地公司同样增加 14%丶澳洲公司增加近一成丶瑞士公司增加9%丶美国公司增加6%。
+
+但若以数量计算，则中国内地的公司数量最多，今年达到3530间；其次是美国(1640间)丶日本(1550间)丶英国(780间)及新加坡(680间)。
+
+若按业务划分，在首五大行业中，资讯科技服务业(690间)和金融及银行业(2700间)的升幅最高，分别上升 23%和 13%。但纯以数量计算，驻港公司数目最多的，仍是进出口贸易丶批发及零售业，有5310间。
+
+以雇用人口计算，所有驻港公司雇用人数达到52.2万人，按年上升约3%。至於企业升幅更大的初创企业，总雇用人数逾2万人，五年间增长38%，平均年增逾7%。
+
+李家超认为，数据反映环球投资者对香港的信心有增无减，为「香港一五」下，巩固提升香港国际金融中心地位和加快建设国际创新科技中心的工作，注入强大动力，港府将继续全力引进更多外资企业，促进海内外企业发挥联同效应。
+
+標籤：香港、经济、贸易、港台
+
+
+---
 ### 甘肃会宁县地震已造成62人死亡，房屋倒塌受损严重，美国国务院向北京表示哀悼
 
 *2026-12-14 22:45｜更新：2026-12-14 23:26｜阿曼亭*
@@ -1322,7 +1360,7 @@ printed miniature model of US President Donald Trump, the Vietnam flag and the w
 
 发表时间： 14/12/2026 - 23:45 更改时间： 15/12/2026 - 00:26
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F0f68f040-f79e-11f1-9318-79671445f994%2Fw%3A1024%2Fp%3A16x9%2FAP26348146042603.jpg&q=75" alt="甘肃会宁县地震已造成6４人死亡。"></div><p align="center"><em>甘肃会宁县地震已造成6４人死亡。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/0f68f040-f79e-11f1-9318-79671445f994/w:1024/p:16x9/AP26348146042603.jpg?w=800&ssl=1&quality=75" alt="甘肃会宁县地震已造成6４人死亡。"></div><p align="center"><em>甘肃会宁县地震已造成6４人死亡。</em></p>
 
 甘肃会宁县地震已造成6４人死亡。 Anonymous/Xinhua via AP - Anonymous
 
@@ -1358,7 +1396,7 @@ printed miniature model of US President Donald Trump, the Vietnam flag and the w
 
 发表时间： 14/12/2026 - 21:48
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fb2d2907c-f7ff-11f1-b828-51ed6efca356%2Fw%3A1024%2Fp%3A16x9%2FAP23198721856298-1.jpg&q=75" alt="资料图片——2021年8月11日，摩洛哥拉巴特外交部大楼内悬挂着摩洛哥国旗和以色列国旗。"></div><p align="center"><em>资料图片——2021年8月11日，摩洛哥拉巴特外交部大楼内悬挂着摩洛哥国旗和以色列国旗。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/b2d2907c-f7ff-11f1-b828-51ed6efca356/w:1024/p:16x9/AP23198721856298-1.jpg?w=800&ssl=1&quality=75" alt="资料图片——2021年8月11日，摩洛哥拉巴特外交部大楼内悬挂着摩洛哥国旗和以色列国旗。"></div><p align="center"><em>资料图片——2021年8月11日，摩洛哥拉巴特外交部大楼内悬挂着摩洛哥国旗和以色列国旗。</em></p>
 
 资料图片——2021年8月11日，摩洛哥拉巴特外交部大楼内悬挂着摩洛哥国旗和以色列国旗。 © Mosa'ab Elshamy, AP
 
@@ -1380,7 +1418,7 @@ printed miniature model of US President Donald Trump, the Vietnam flag and the w
 
 发表时间： 14/12/2026 - 21:30
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fe990679c-f6c4-11f1-acd2-efe0e62d6892%2Fw%3A1024%2Fp%3A16x9%2FAFP-20261213-MEI-USA-WDIM-NYJLD-20261212-001-v1-MidRes-NewYorkJackieLiangDemons.jpg&q=75" alt="美国纽约华裔厨师梁杰财遭三名未成年人在地铁站围殴致死。"></div><p align="center"><em>美国纽约华裔厨师梁杰财遭三名未成年人在地铁站围殴致死。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/e990679c-f6c4-11f1-acd2-efe0e62d6892/w:1024/p:16x9/AFP-20261213-MEI-USA-WDIM-NYJLD-20261212-001-v1-MidRes-NewYorkJackieLiangDemons.jpg?w=800&ssl=1&quality=75" alt="美国纽约华裔厨师梁杰财遭三名未成年人在地铁站围殴致死。"></div><p align="center"><em>美国纽约华裔厨师梁杰财遭三名未成年人在地铁站围殴致死。</em></p>
 
 美国纽约华裔厨师梁杰财遭三名未成年人在地铁站围殴致死。 © WALID IBRAHIM / Middle East Images via AFP
 
@@ -1436,7 +1474,7 @@ printed miniature model of US President Donald Trump, the Vietnam flag and the w
 
 发表时间： 14/12/2026 - 20:22
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fb09dadac-f7f3-11f1-b5b8-2dd007c79b74%2Fw%3A1024%2Fp%3A16x9%2F2026-12-14T183923Z-893429012-RC21H2AWB3Q8-RTRMADP-3-PEOPLE-RAONI-METUKTIRE.jpg&q=75" alt="资料图片：2023年8月4日，巴西原住民首领拉奥尼·梅图库蒂雷。"></div><p align="center"><em>资料图片：2023年8月4日，巴西原住民首领拉奥尼·梅图库蒂雷。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/b09dadac-f7f3-11f1-b5b8-2dd007c79b74/w:1024/p:16x9/2026-12-14T183923Z-893429012-RC21H2AWB3Q8-RTRMADP-3-PEOPLE-RAONI-METUKTIRE.jpg?w=800&ssl=1&quality=75" alt="资料图片：2023年8月4日，巴西原住民首领拉奥尼·梅图库蒂雷。"></div><p align="center"><em>资料图片：2023年8月4日，巴西原住民首领拉奥尼·梅图库蒂雷。</em></p>
 
 资料图片：2023年8月4日，巴西原住民首领拉奥尼·梅图库蒂雷。 REUTERS - Ueslei Marcelino
 
@@ -1458,7 +1496,7 @@ printed miniature model of US President Donald Trump, the Vietnam flag and the w
 
 发表时间： 14/12/2026 - 20:19 更改时间： 14/12/2026 - 20:40
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F05782cb4-f7d9-11f1-bac2-af8654021c81%2Fw%3A1024%2Fp%3A16x9%2F2026-12-14T155939Z-1595292631-RC2R7PAZEY3Y-RTRMADP-3-G20-SUMMIT.jpg&q=75" alt="Sans le Russe Sergueï Lavrov, le président américain Donald Trump et d'autres dirigeants du G20 posent pour une photo de groupe lors de la première journée du sommet des dirigeants du G20, au club de golf Trump National Doral Miami, à Doral, en Floride (États-Unis), le 14 décembre 2026."></div><p align="center"><em>Sans le Russe Sergueï Lavrov, le président américain Donald Trump et d&#x27;autres dirigeants du G20 posent pour une photo de groupe lors de la première journée du sommet des dirigeants du G20, au club de golf Trump National Doral Miami, à Doral, en Floride (États-Unis), le 14 décembre 2026.</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/05782cb4-f7d9-11f1-bac2-af8654021c81/w:1024/p:16x9/2026-12-14T155939Z-1595292631-RC2R7PAZEY3Y-RTRMADP-3-G20-SUMMIT.jpg?w=800&ssl=1&quality=75" alt="Sans le Russe Sergueï Lavrov, le président américain Donald Trump et d'autres dirigeants du G20 posent pour une photo de groupe lors de la première journée du sommet des dirigeants du G20, au club de golf Trump National Doral Miami, à Doral, en Floride (États-Unis), le 14 décembre 2026."></div><p align="center"><em>Sans le Russe Sergueï Lavrov, le président américain Donald Trump et d&#x27;autres dirigeants du G20 posent pour une photo de groupe lors de la première journée du sommet des dirigeants du G20, au club de golf Trump National Doral Miami, à Doral, en Floride (États-Unis), le 14 décembre 2026.</em></p>
 
 Sans le Russe Sergueï Lavrov, le président américain Donald Trump et d'autres dirigeants du G20 posent pour une photo de groupe lors de la première journée du sommet des dirigeants du G20, au club de golf Trump National Doral Miami, à Doral, en Floride (États-Unis), le 14 décembre 2026. © Jonathan Ernst / Reuters
 
@@ -1488,7 +1526,7 @@ Sans le Russe Sergueï Lavrov, le président américain Donald Trump et d'autres
 
 发表时间： 14/12/2026 - 20:17
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fbddb55de-f7f1-11f1-895b-2dd007c79b74%2Fw%3A1024%2Fp%3A16x9%2F2026-12-14T104406Z-1750758704-RC2M7PA7NJVM-RTRMADP-3-FRANCE-BUDGET.jpg&q=75" alt="法国总理塞巴斯蒂安·勒科尔尼出席了针对法国政府社会保障融资法案（2027年社会保障融资法案第二部分）和预算法案（2027年预算法案第一部分）的一系列不信任动议的辩论和表决。"></div><p align="center"><em>法国总理塞巴斯蒂安·勒科尔尼出席了针对法国政府社会保障融资法案（2027年社会保障融资法案第二部分）和预算法案（2027年预算法案第一部分）的一系列不信任动议的辩论和表决。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/bddb55de-f7f1-11f1-895b-2dd007c79b74/w:1024/p:16x9/2026-12-14T104406Z-1750758704-RC2M7PA7NJVM-RTRMADP-3-FRANCE-BUDGET.jpg?w=800&ssl=1&quality=75" alt="法国总理塞巴斯蒂安·勒科尔尼出席了针对法国政府社会保障融资法案（2027年社会保障融资法案第二部分）和预算法案（2027年预算法案第一部分）的一系列不信任动议的辩论和表决。"></div><p align="center"><em>法国总理塞巴斯蒂安·勒科尔尼出席了针对法国政府社会保障融资法案（2027年社会保障融资法案第二部分）和预算法案（2027年预算法案第一部分）的一系列不信任动议的辩论和表决。</em></p>
 
 法国总理塞巴斯蒂安·勒科尔尼出席了针对法国政府社会保障融资法案（2027年社会保障融资法案第二部分）和预算法案（2027年预算法案第一部分）的一系列不信任动议的辩论和表决。 © Benoit Tessier, Reuters
 
@@ -1504,37 +1542,11 @@ Sans le Russe Sergueï Lavrov, le président américain Donald Trump et d'autres
 
 
 ---
-### 印度启用首座稀土磁铁工厂 减少依赖中国进口
-
-*2026-12-14 19:00｜娜塔莎*
-
-印度启用首座稀土磁铁工厂 减少依赖中国进口
-
-印度星期一在中部城市海得拉巴启用全国首座稀土磁铁制造工厂，目标是减少对中国进口稀土产品的依赖。
-
-将 RFI 添加到 Google 收藏夹中
-
-以便在搜索结果中优先显示 RFI 的内容。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F99156060-f7f0-11f1-a657-39a63247833c%2Fw%3A1024%2Fp%3A16x9%2FAP9690048429742680-1.jpg&q=75" alt="美国公司MP Materials位于德克萨斯州沃思堡市的工厂内，一名工作人员正在检查一块稀土磁铁。"></div><p align="center"><em>美国公司MP Materials位于德克萨斯州沃思堡市的工厂内，一名工作人员正在检查一块稀土磁铁。</em></p>
-
-美国公司MP Materials位于德克萨斯州沃思堡市的工厂内，一名工作人员正在检查一块稀土磁铁。 © AP
-
-法新社报道，这座由印度企业Midwest Energy兴建的工厂，投资约2,500万欧元，初期年产能为500吨。稀土磁铁广泛应用于汽车、智能手机和国防工业，是高科技制造的重要零部件。
-
-中国目前仍是全球最大的稀土开采和加工国，并曾限制对部分国家出口稀土，令各国加快建立本土供应链。
-
-虽然印度拥有丰富的稀土资源，但长期开发不足。印度政府预计，到2030年，国内稀土磁铁需求将增加一倍，并已于2025年推出总值8亿1,500万美元的扶持计划，目标把年产能提升至6,000吨，加强供应自主，并推动印度成为全球稀土产业的重要参与者。
-
-標籤：印度、中国、稀土、亚洲
-
-
----
 ### 法国报纸摘要 - G20迈阿密峰会 习近平特朗普正努力维持脆弱的缓和关系
 
 *2026-12-14 12:11｜罗拉*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F031d3934-6fff-11ed-95d1-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%25B3%2595%25E5%259B%25BD%25E6%258A%25A5%25E7%25BA%25B8%25E6%2591%2598%25E8%25A6%2581-revuedepressefrancaise.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/031d3934-6fff-11ed-95d1-005056a97e36/w:480/p:1x1/carre-3000-%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81-revuedepressefrancaise.jpg?w=800&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 14/12/2026 - 13:11
 

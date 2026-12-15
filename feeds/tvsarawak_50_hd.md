@@ -222,41 +222,11 @@ Menurut Abdul Karim, penganjuran acara tahunan itu juga diharap dapat menarik le
 
 
 ---
-### 俄乌达阶段性停火 圣诞新年暂息战火
-
-*2026-12-15 04:11｜Jeeridyne*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FAFP__20261210__E26W3NQ__v1__MidRes__UkraineRussiaConflictWarChristmas.jpg&q=75"></div>
-
-（莫斯科15日讯）俄罗斯国防部周一宣布，俄军将在圣诞节、新年及东正教圣诞节期间，分三个阶段实施停火，每阶段为期48小时。
-
-乌克兰总统泽连斯基也证实，俄乌双方已就三阶段停火安排达成协议，并希望借此为推动和平谈判创造契机。
-
-根据俄罗斯国防部公布的安排，首轮停火将于莫斯科时间12月24日凌晨零时零一分开始，至12月26日凌晨零时零一分结束。
-
-第二轮停火则定于12月31日凌晨零时零一分生效，持续至明年1月2日凌晨零时零一分。第三轮停火安排在明年1月6日至8日。三轮停火各为期48小时。
-
-俄罗斯国防部发表声明指出，停火期间，俄军将全面停止在乌克兰全境展开炮击、导弹袭击及空袭行动，同时暂停使用各类远程精确制导武器和无人机发动军事攻击。
-
-美国总统特朗普上周五与俄罗斯总统普京通电话后表示，普京已同意在新年及东正教圣诞节期间实施停火。俄罗斯随后证实，停火安排也将涵盖12月下旬圣诞节假期。
-
-部分东正教信徒按照旧历，每年1月7日庆祝圣诞节，而大多数其他基督教教派则在12月25日庆祝。
-
-自俄罗斯于2022年对乌克兰发动全面军事行动以来，乌克兰政府已通过立法，将官方圣诞节日期从原本1月7日调整至12月25日。
-
-泽连斯基周一表示，乌克兰已做好落实全面停火准备，双方预计将在未来数天内敲定具体军事执行细节。
-
-他希望，这次停火能成为推动和平谈判的重要契机，而不是在短暂休战后，再度陷入战火。
-
-俄乌冲突至今已持续近五年。期间，双方曾多次实施临时停火，但相关安排往往伴随着双方互相指责对方违反协议情况，停火成效也因此受到质疑。
-
-
----
 ### 基层医疗诊所迈数码化 卫部力争2028前达标
 
 *2026-12-15 09:15｜Dawson*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FDSC_1752-scaled-e1797321284588.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/DSC_1752-scaled-e1797321284588.jpg?w=1200&ssl=1&quality=75"></div>
 
 （布城15日讯）卫生部放眼在2028年之前，全面落实在基层医疗诊所及牙科诊所的数码化，而医院则定于2030年全面数码化。
 
@@ -280,7 +250,7 @@ Menurut Abdul Karim, penganjuran acara tahunan itu juga diharap dapat menarik le
 
 *2026-12-15 09:12｜Dawson*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPUDIN.UDIN_.JPG-e1797317023450.jpeg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PUDIN.UDIN_.JPG-e1797317023450.jpeg?w=1200&ssl=1&quality=75"></div>
 
 （吉隆坡15日讯）武吉阿曼毒品罪案调查组团队，目前已抵达印尼，以敲定将涉嫌利用军事资产走私毒品集团主谋德维乌丁带回国程序。
 
@@ -308,7 +278,7 @@ Menurut Abdul Karim, penganjuran acara tahunan itu juga diharap dapat menarik le
 
 （古晋15日讯）砂拉越在2025年马来西亚家庭幸福指数中，以满分10分获得9.57分，成为全国排名第一邦区，在全国家庭幸福评估中位居榜首。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-16-3.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-16-3.png?w=1200&ssl=1&quality=75"></div>
 
 （古晋15日讯）砂拉越在2025年全马家庭幸福指数中，以满分10分获得9.57分，成为全国排名第一邦区，在全国家庭幸福评估中位居榜首。
 
@@ -368,7 +338,7 @@ Menurut Abdul Karim, penganjuran acara tahunan itu juga diharap dapat menarik le
 
 *2026-12-15 08:28｜Siaw Yan*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-11-4.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-11-4.png?w=1200&ssl=1&quality=75"></div>
 
 （古晋15日讯）随着砂总理目前正着手遴选新内阁成员，砂新内阁阵容预计将在本月31日前揭晓。
 
@@ -392,7 +362,7 @@ Menurut Abdul Karim, penganjuran acara tahunan itu juga diharap dapat menarik le
 
 *2026-12-15 08:17｜Siaw Yan*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-14-2.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-14-2.png?w=1200&ssl=1&quality=75"></div>
 
 （古晋15日讯）受中东冲突及旅游成本上涨影响，砂拉越今年截至年底的游客入境人次预计介于470万至480万，略低于去年。
 
@@ -422,7 +392,7 @@ Menurut Abdul Karim, penganjuran acara tahunan itu juga diharap dapat menarik le
 
 *2026-12-15 04:21｜Siaw Yan*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-14-at-20.21.50.jpeg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-14-at-20.21.50.jpeg?w=1200&ssl=1&quality=75"></div>
 
 （八打灵再也15日讯）首相拿督斯里安华呼吁人民秉持相互理解及尊重的精神，尊重不同种族与宗教之间的差异，共同维护社会和谐。
 
@@ -443,6 +413,36 @@ Menurut Abdul Karim, penganjuran acara tahunan itu juga diharap dapat menarik le
 “那么，我们为何要向那些愚弄我们的少数群体低头？这是一个值得深思的问题。”
 
 为此，安华强调，年轻一代应积极发挥自身作用，推动社会变革，并确保团结始终是国家发展的力量之源。
+
+
+---
+### 俄乌达阶段性停火 圣诞新年暂息战火
+
+*2026-12-15 04:11｜Jeeridyne*
+
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/AFP__20261210__E26W3NQ__v1__MidRes__UkraineRussiaConflictWarChristmas.jpg?w=1200&ssl=1&quality=75"></div>
+
+（莫斯科15日讯）俄罗斯国防部周一宣布，俄军将在圣诞节、新年及东正教圣诞节期间，分三个阶段实施停火，每阶段为期48小时。
+
+乌克兰总统泽连斯基也证实，俄乌双方已就三阶段停火安排达成协议，并希望借此为推动和平谈判创造契机。
+
+根据俄罗斯国防部公布的安排，首轮停火将于莫斯科时间12月24日凌晨零时零一分开始，至12月26日凌晨零时零一分结束。
+
+第二轮停火则定于12月31日凌晨零时零一分生效，持续至明年1月2日凌晨零时零一分。第三轮停火安排在明年1月6日至8日。三轮停火各为期48小时。
+
+俄罗斯国防部发表声明指出，停火期间，俄军将全面停止在乌克兰全境展开炮击、导弹袭击及空袭行动，同时暂停使用各类远程精确制导武器和无人机发动军事攻击。
+
+美国总统特朗普上周五与俄罗斯总统普京通电话后表示，普京已同意在新年及东正教圣诞节期间实施停火。俄罗斯随后证实，停火安排也将涵盖12月下旬圣诞节假期。
+
+部分东正教信徒按照旧历，每年1月7日庆祝圣诞节，而大多数其他基督教教派则在12月25日庆祝。
+
+自俄罗斯于2022年对乌克兰发动全面军事行动以来，乌克兰政府已通过立法，将官方圣诞节日期从原本1月7日调整至12月25日。
+
+泽连斯基周一表示，乌克兰已做好落实全面停火准备，双方预计将在未来数天内敲定具体军事执行细节。
+
+他希望，这次停火能成为推动和平谈判的重要契机，而不是在短暂休战后，再度陷入战火。
+
+俄乌冲突至今已持续近五年。期间，双方曾多次实施临时停火，但相关安排往往伴随着双方互相指责对方违反协议情况，停火成效也因此受到质疑。
 
 
 ---

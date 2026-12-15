@@ -28,11 +28,11 @@ The partial clearance is the upshot of a legal battle lasting years. Authorities
 
 
 ---
-### G20: Germany's Merz says EU is raising pressure on Moscow
+### G20: No mention of Ukraine in final 'Doral Declaration'
 
 *2026-12-15 17:16*
 
-Ukraine, Europe and the US are available to send their delegates to the UAE or Switzerland for peace talks with Russia "at any time," said German Chancellor Friedrich Merz from the G20 summit in Miami. DW has more.
+The White House has posted a 'Doral Declaration' as the G20 summit winds down in Miami, with much of it focusing on the potential of artificial intelligence, referred in the text as "Super Intelligence." DW has more.
 
 標籤：News
 
@@ -182,7 +182,7 @@ Walt Disney died 65 years later. An urban legend claims he was cryogenically pre
 
 *2026-12-15 09:11*
 
-Ulrich Siegmund, the first state premier from the far-right AfD, has presented his government's agenda in Saxony-Anhalt. DW is following events in Magdeburg as they unfold.
+Ulrich Siegmund, the first state premier from the far-right AfD, has presented his government's agenda in Saxony-Anhalt. DW followed events in Magdeburg as they unfolded.
 
 標籤：News
 

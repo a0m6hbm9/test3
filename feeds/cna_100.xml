@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.cna.com.tw/</id>
   <title><![CDATA[中央社 CNA 全球書面語新聞]]></title>
-  <updated>2026-12-16T04:03:00+08:00</updated>
+  <updated>2026-12-16T05:08:00+08:00</updated>
   <author>
     <name>中央社 CNA 全球書面語新聞</name>
   </author>
@@ -488,9 +488,119 @@
     <published>2026-12-13T15:31:00+08:00</published>
   </entry>
   <entry>
+    <id>https://www.cna.com.tw/news/aopl/202612160010.aspx</id>
+    <title><![CDATA[美聯準會官員估2027年將再次升息　因應高通膨]]></title>
+    <updated>2026-12-16T05:08:00+08:00</updated>
+    <author>
+      <name>洪啓原</name>
+    </author>
+    <content type="html"><![CDATA[<p>（中央社紐約15日綜合外電報導）美國紐約聯邦準備銀行總裁威廉斯（John Williams）今天表示，他預估聯準會2027年將進一步調高基準利率，以應對居高不下的通膨。
+</p>
+<p>法新社報導，威廉斯在彭博（Bloomberg）主辦的一場活動中提出他對2027年的展望，談到明年經濟成長將高於趨勢，更指「明年進一步緊縮政策立場將是適當之舉」。
+</p>
+<p>威廉斯說：「我堅定致力使通膨及時且持續回落至我們設定的2%目標。這是我們的職責所在」，並強調未來的政策決策也將把最新經濟數據納入考量。
+</p>
+<p>聯準會於美東時間9日決議升息1碼（0.25個百分點），使聯邦資金利率目標區間來到4.00%至4.25%，理由是通膨「位居高檔」。美國通膨率已持續近6年高於Fed設定的2%目標。
+</p>
+<p>Fed發布的預測也顯示，官員預估2027年至少還會升息2次。
+</p>
+<p>威廉斯在演說中觀察到，2026年經濟成長優於預期主要受人工智慧（AI）投資熱潮帶動。
+</p>
+<p>美國失業率出乎預料下滑，但物價壓力遠比預期來得嚴峻，部分歸因於AI基礎設施建設使供應鏈承壓，以及中東戰爭導致能源價格飆漲。
+</p>
+<p>威廉斯說道：「我預估關稅和能源價格對通膨的影響最終消退。然而，AI熱潮引發的定價壓力，明顯成為持續推動通膨的因素。AI供應鏈若要恢復供需平衡，可能還需要一段相當長的時間。」（編譯： 洪啓原 ）1151216
+</p>
+<hr/>
+<p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&amp;q=75"/>
+</p>
+<p align="center"><img alt="google news" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&amp;q=75"/>
+</p>
+<p align="center"><em>google news</em>
+</p>
+<p>選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+</p>
+<p>下載中央社「一手新聞」APP，即時掌握最新消息
+</p>
+<p align="center"><img alt="iOS App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&amp;q=75"/>
+</p>
+<p align="center"><em>iOS App下載</em>
+</p>
+<p align="center"><img alt="Android App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&amp;q=75"/>
+</p>
+<p align="center"><em>Android App下載</em>
+</p>]]></content>
+    <link href="https://www.cna.com.tw/news/aopl/202612160010.aspx"/>
+    <summary><![CDATA[美國紐約聯邦準備銀行總裁威廉斯（John Williams）今天表示，他預估聯準會2027年將進一步調高基準利率，以應對居高不下的通膨。]]></summary>
+    <category term="人工智慧"/>
+    <category term="聯準會"/>
+    <category term="通膨"/>
+    <category term="美國"/>
+    <category term="威廉斯"/>
+    <category term="利率"/>
+    <category term="彭博"/>
+    <category term="升息"/>
+    <category term="Fed"/>
+    <published>2026-12-16T05:08:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://www.cna.com.tw/news/ait/202612160009.aspx</id>
+    <title><![CDATA[紐時擴大與Google合作　授權AI產品使用新聞內容]]></title>
+    <updated>2026-12-16T04:56:00+08:00</updated>
+    <author>
+      <name>張曉雯</name>
+    </author>
+    <content type="html"><![CDATA[<p>（中央社紐約15日綜合外電報導）「紐約時報」今天表示，根據雙方擴大後的授權協議，將允許谷歌（Google）在旗下人工智慧（AI）產品與服務中使用紐時內容。
+</p>
+<p>路透社報導，近來，AI開發商與各大出版業者陸續達成一系列協議，紐時與Google的合作正是最新一例。出版業者希望透過這類協議，為自家新聞內容的使用爭取報酬。
+</p>
+<p>紐時表示：「我們在建立這類夥伴關係時，一向要求合作符合我們的策略，並認可我們新聞報導的價值。這項新的AI內容協議符合我們的做法。」
+</p>
+<p>Google今年10月表示，已與400多家出版商合作，其中包括美國有線電視新聞網（CNN）與Axios，為其新聞AI試點計畫取得新聞內容授權。
+</p>
+<p>這項消息發布之際，出版業者正在加強採取法律行動，防止AI公司在未經授權下，使用他們的內容訓練大型語言模型。
+</p>
+<p>本月稍早，紐時控告太空探索科技公司（SpaceX）子公司SpaceXSI，指控這家公司在未經許可下，濫用紐時數百萬篇文章，以訓練其AI聊天機器人Grok。
+</p>
+<p>紐時也表示，正著手關閉旗下應用程式介面（API），以保護自身智慧財產權，避免內容遭未經授權的使用。
+</p>
+<p>紐時也是「出版商使用權標準」（Standards for Publisher Usage Rights, SPUR）成員，這個聯盟目的在防止AI公司在未經許可下使用出版業者的內容，或藉此牟利。（編譯： 張曉雯 ）1151216
+</p>
+<hr/>
+<p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
+</p>
+<p align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"/>
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&amp;q=75"/>
+</p>
+<p>選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+</p>
+<p>下載中央社「一手新聞」APP，即時掌握最新消息
+</p>
+<p align="center"><img alt="iOS App下載" src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg"/>
+</p>
+<p align="center"><em>iOS App下載</em>
+</p>
+<p align="center"><img alt="Android App下載" src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg"/>
+</p>
+<p align="center"><em>Android App下載</em>
+</p>]]></content>
+    <link href="https://www.cna.com.tw/news/ait/202612160009.aspx"/>
+    <summary><![CDATA[「紐約時報」今天表示，根據雙方擴大後的授權協議，將允許谷歌（Google）在旗下人工智慧（AI）產品與服務中使用紐時內容。]]></summary>
+    <category term="Grok"/>
+    <category term="人工智慧"/>
+    <category term="紐時"/>
+    <category term="紐約時報"/>
+    <category term="美國有線電視新聞網"/>
+    <category term="谷歌"/>
+    <category term="太空探索科技公司"/>
+    <published>2026-12-16T04:56:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://www.cna.com.tw/news/aopl/202612160008.aspx</id>
     <title><![CDATA[G20峰會能源場次　川普稱計劃和習近平達成煉油協議]]></title>
-    <updated>2026-12-16T04:03:00+08:00</updated>
+    <updated>2026-12-15T20:03:00+00:00</updated>
     <author>
       <name>侯姿瑩</name>
     </author>
@@ -548,7 +658,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/aopl/202612160007.aspx</id>
     <title><![CDATA[金融時報：輝達售亞馬遜AI晶片　給予最長一年付款期]]></title>
-    <updated>2026-12-16T03:41:00+08:00</updated>
+    <updated>2026-12-15T19:41:00+00:00</updated>
     <author>
       <name>張曉雯</name>
     </author>
@@ -602,7 +712,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/aopl/202612160006.aspx</id>
     <title><![CDATA[加拿大總理卡尼：不會與美國達成劣質協議]]></title>
-    <updated>2026-12-16T03:27:00+08:00</updated>
+    <updated>2026-12-15T19:27:00+00:00</updated>
     <author>
       <name>洪啓原</name>
     </author>
@@ -653,7 +763,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/aopl/202612160005.aspx</id>
     <title><![CDATA[川普G20峰會談AI稱拒絕全球監管　擬與習近平商議潛在護欄]]></title>
-    <updated>2026-12-16T02:41:00+08:00</updated>
+    <updated>2026-12-15T18:41:00+00:00</updated>
     <author>
       <name>洪啓原</name>
     </author>
@@ -715,7 +825,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/aopl/202612160004.aspx</id>
     <title><![CDATA[俄烏大規模換俘首日　雙方各釋500名戰俘]]></title>
-    <updated>2026-12-16T02:35:00+08:00</updated>
+    <updated>2026-12-15T18:35:00+00:00</updated>
     <author>
       <name>張曉雯</name>
     </author>
@@ -772,120 +882,6 @@
     <category term="川普"/>
     <category term="20國集團"/>
     <published>2026-12-16T02:35:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.cna.com.tw/news/afe/202612160003.aspx</id>
-    <title><![CDATA[AI建設與利率不確定性籠罩市場　歐股收跌]]></title>
-    <updated>2026-12-15T20:21:09.212431+00:00</updated>
-    <author>
-      <name>張曉雯</name>
-    </author>
-    <content type="html"><![CDATA[<p>AI建設與利率不確定性籠罩市場 歐股收跌
-</p>
-<p>（中央社倫敦15日綜合外電報導）由於人工智慧（AI）基礎設施擴張與利率走向的不確定性，持續壓抑市場投資信心，華爾街股市今天早盤的反彈漲勢大致消退。歐洲方面，倫敦、巴黎與法蘭克福股市也收低。
-</p>
-<p>法新社報導，投資人也正靜待歐洲中央銀行（European Central Bank）與英格蘭銀行（Bank of England）預計本週將宣布的升息決定。
-</p>
-<p>倫敦FTSE 100指數下滑152.85點或1.42%，收報10604.86點。
-</p>
-<p>法蘭克福DAX指數下跌216.55點或0.85%，收在25141.77點。
-</p>
-<p>巴黎CAC 40指數下挫92.06點或1.12%，收8124.02點。（編譯：）1151216
-</p>
-<p>川普G20峰會談AI稱拒絕全球監管 擬與習近平商議潛在護欄
-</p>
-<p>OpenAI傳擬向華府提案 成立人工智慧聯邦專責機構
-</p>
-<p>Omdia：記憶體供應吃緊後將過剩 2028年價格轉跌
-</p>
-<hr/>
-<p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&amp;q=75"/>
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&amp;q=75"/>
-</p>
-<p>選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-</p>
-<p>下載中央社「一手新聞」APP，即時掌握最新消息
-</p>
-<p align="center"><img alt="iOS App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&amp;q=75"/>
-</p>
-<p align="center"><em>iOS App下載</em>
-</p>
-<p align="center"><img alt="Android App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&amp;q=75"/>
-</p>
-<p align="center"><em>Android App下載</em>
-</p>]]></content>
-    <link href="https://www.cna.com.tw/news/afe/202612160003.aspx"/>
-    <summary><![CDATA[由於人工智慧（AI）基礎設施擴張與利率走向的不確定性，持續壓抑市場投資信心，華爾街股市今天早盤的反彈漲勢大致消退。歐洲方面，倫敦、巴黎與法蘭克福股市也收低。]]></summary>
-    <category term="人工智慧"/>
-    <category term="歐洲中央銀行"/>
-    <category term="華爾街"/>
-    <category term="法蘭克福"/>
-    <category term="倫敦"/>
-    <category term="英格蘭銀行"/>
-    <category term="巴黎"/>
-    <published>2026-12-16T01:35:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.cna.com.tw/news/aopl/202612160002.aspx</id>
-    <title><![CDATA[土耳其移除俄防空系統　川普：很快將獲得F-35戰機]]></title>
-    <updated>2026-12-15T20:21:09.212431+00:00</updated>
-    <author>
-      <name>張曉雯</name>
-    </author>
-    <content type="html"><![CDATA[<p>（中央社美國多羅15日綜合外電報導）美國總統川普今天表示，土耳其已移除一套俄羅斯防空系統，很快將能取得長期以來爭取購買的F-35戰機。華府先前因為安卡拉擁有這套系統，而阻止出售這款美製戰機。
-</p>
-<p>不過，法新社報導，儘管川普做出保證，這筆軍售案仍須美國國會採取行動，才能排除障礙。
-</p>
-<p>川普在佛羅里達州舉行的20國集團（G20）峰會期間，與土耳其總統艾爾段（Recep Tayyip Erdogan）會面時表示：「大家都喜歡F-35。你們完全符合資格。這些戰機很快就會抵達、完成交付。」
-</p>
-<p>2019年，美國因安卡拉當局兩年前決定採購俄製S-400防空系統，而將土耳其踢出F-35計畫。華府擔憂，如果土耳其將S-400整合進其防空系統，F-35的敏感資料可能有外洩到俄羅斯的風險。
-</p>
-<p>川普昨天表示，土耳其「必須移除S-400系統」才能獲得F-35戰機，而安卡拉當局已經這麼做了，但他並未具體說明是哪個國家買下這套系統。
-</p>
-<p>不過，美國也曾因土耳其採購S-400，根據「以制裁反擊美國敵人法案」（Countering America's Adversaries Through Sanctions Act）對土耳其實施制裁，而這些制裁須由國會採取行動才能解除。
-</p>
-<p>美國國會將於明年1月3日重新開議，屆時民主黨將掌控聯邦眾議院與參議院，無法保證他們會批准這筆F-35軍售案。
-</p>
-<p>美國親密盟友以色列強烈反對向土耳其出售F-35戰機。時任以色列總理尼坦雅胡（Benjamin Netanyahu）7月告訴美國有線電視新聞網（CNN），安卡拉當局若取得F-35戰機，將「破壞中東的權力平衡，因為我覺得土耳其懷有侵略野心」。
-</p>
-<p>以色列目前是中東地區唯一操作F-35戰機的國家，但華府今年稍早已批准以243億美元對沙烏地阿拉伯出售48架F-35戰機，這個局面將隨之改變。（編譯： 張曉雯 ）1151216
-</p>
-<hr/>
-<p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&amp;q=75"/>
-</p>
-<p align="center"><img alt="google news" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&amp;q=75"/>
-</p>
-<p align="center"><em>google news</em>
-</p>
-<p>選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-</p>
-<p>下載中央社「一手新聞」APP，即時掌握最新消息
-</p>
-<p align="center"><img alt="iOS App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&amp;q=75"/>
-</p>
-<p align="center"><em>iOS App下載</em>
-</p>
-<p align="center"><img alt="Android App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&amp;q=75"/>
-</p>
-<p align="center"><em>Android App下載</em>
-</p>]]></content>
-    <link href="https://www.cna.com.tw/news/aopl/202612160002.aspx"/>
-    <summary><![CDATA[美國總統川普今天表示，土耳其已移除一套俄羅斯防空系統，很快將能取得長期以來爭取購買的F-35戰機。華府先前因為安卡拉擁有這套系統，而阻止出售這款美製戰機。]]></summary>
-    <category term="美國國會"/>
-    <category term="以色列"/>
-    <category term="美國有線電視新聞網"/>
-    <category term="艾爾段"/>
-    <category term="尼坦雅胡"/>
-    <category term="川普"/>
-    <category term="土耳其"/>
-    <category term="F-35戰機"/>
-    <category term="20國集團"/>
-    <published>2026-12-16T00:54:00+08:00</published>
   </entry>
   <entry>
     <id>https://www.cna.com.tw/news/aipl/202612150344.aspx</id>
@@ -1217,7 +1213,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/aipl/202612150271.aspx</id>
     <title><![CDATA[沈伯洋建議公幼缺額移轉　卓榮泰：儘快提方案]]></title>
-    <updated>2026-12-15T20:21:09.212431+00:00</updated>
+    <updated>2026-12-15T21:25:28.545031+00:00</updated>
     <author>
       <name>林敬殷</name>
     </author>
@@ -1236,7 +1232,7 @@
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&amp;q=75"/>
+<p align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"/>
 </p>
 <p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&amp;q=75"/>
 </p>
@@ -1244,11 +1240,11 @@
 </p>
 <p>下載中央社「一手新聞」APP，即時掌握最新消息
 </p>
-<p align="center"><img alt="iOS App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&amp;q=75"/>
+<p align="center"><img alt="iOS App下載" src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg"/>
 </p>
 <p align="center"><em>iOS App下載</em>
 </p>
-<p align="center"><img alt="Android App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&amp;q=75"/>
+<p align="center"><img alt="Android App下載" src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg"/>
 </p>
 <p align="center"><em>Android App下載</em>
 </p>]]></content>
@@ -1364,6 +1360,65 @@
     <published>2026-12-15T22:23:00+08:00</published>
   </entry>
   <entry>
+    <id>https://www.cna.com.tw/news/aopl/202612160002.aspx</id>
+    <title><![CDATA[土耳其移除俄防空系統　川普：很快將獲得F-35戰機]]></title>
+    <updated>2026-12-15T20:21:09.212431+00:00</updated>
+    <author>
+      <name>張曉雯</name>
+    </author>
+    <content type="html"><![CDATA[<p>（中央社美國多羅15日綜合外電報導）美國總統川普今天表示，土耳其已移除一套俄羅斯防空系統，很快將能取得長期以來爭取購買的F-35戰機。華府先前因為安卡拉擁有這套系統，而阻止出售這款美製戰機。
+</p>
+<p>不過，法新社報導，儘管川普做出保證，這筆軍售案仍須美國國會採取行動，才能排除障礙。
+</p>
+<p>川普在佛羅里達州舉行的20國集團（G20）峰會期間，與土耳其總統艾爾段（Recep Tayyip Erdogan）會面時表示：「大家都喜歡F-35。你們完全符合資格。這些戰機很快就會抵達、完成交付。」
+</p>
+<p>2019年，美國因安卡拉當局兩年前決定採購俄製S-400防空系統，而將土耳其踢出F-35計畫。華府擔憂，如果土耳其將S-400整合進其防空系統，F-35的敏感資料可能有外洩到俄羅斯的風險。
+</p>
+<p>川普昨天表示，土耳其「必須移除S-400系統」才能獲得F-35戰機，而安卡拉當局已經這麼做了，但他並未具體說明是哪個國家買下這套系統。
+</p>
+<p>不過，美國也曾因土耳其採購S-400，根據「以制裁反擊美國敵人法案」（Countering America's Adversaries Through Sanctions Act）對土耳其實施制裁，而這些制裁須由國會採取行動才能解除。
+</p>
+<p>美國國會將於明年1月3日重新開議，屆時民主黨將掌控聯邦眾議院與參議院，無法保證他們會批准這筆F-35軍售案。
+</p>
+<p>美國親密盟友以色列強烈反對向土耳其出售F-35戰機。時任以色列總理尼坦雅胡（Benjamin Netanyahu）7月告訴美國有線電視新聞網（CNN），安卡拉當局若取得F-35戰機，將「破壞中東的權力平衡，因為我覺得土耳其懷有侵略野心」。
+</p>
+<p>以色列目前是中東地區唯一操作F-35戰機的國家，但華府今年稍早已批准以243億美元對沙烏地阿拉伯出售48架F-35戰機，這個局面將隨之改變。（編譯： 張曉雯 ）1151216
+</p>
+<hr/>
+<p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&amp;q=75"/>
+</p>
+<p align="center"><img alt="google news" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&amp;q=75"/>
+</p>
+<p align="center"><em>google news</em>
+</p>
+<p>選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+</p>
+<p>下載中央社「一手新聞」APP，即時掌握最新消息
+</p>
+<p align="center"><img alt="iOS App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&amp;q=75"/>
+</p>
+<p align="center"><em>iOS App下載</em>
+</p>
+<p align="center"><img alt="Android App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&amp;q=75"/>
+</p>
+<p align="center"><em>Android App下載</em>
+</p>]]></content>
+    <link href="https://www.cna.com.tw/news/aopl/202612160002.aspx"/>
+    <summary><![CDATA[美國總統川普今天表示，土耳其已移除一套俄羅斯防空系統，很快將能取得長期以來爭取購買的F-35戰機。華府先前因為安卡拉擁有這套系統，而阻止出售這款美製戰機。]]></summary>
+    <category term="美國國會"/>
+    <category term="以色列"/>
+    <category term="美國有線電視新聞網"/>
+    <category term="艾爾段"/>
+    <category term="尼坦雅胡"/>
+    <category term="川普"/>
+    <category term="土耳其"/>
+    <category term="F-35戰機"/>
+    <category term="20國集團"/>
+    <published>2026-12-16T00:54:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://www.cna.com.tw/news/aopl/202612150341.aspx</id>
     <title><![CDATA[國際刑事法院獲沙卡洛夫獎　歐洲議會重申捍衛法治]]></title>
     <updated>2026-12-15T20:21:09.212431+00:00</updated>
@@ -1414,67 +1469,6 @@
     <category term="國際刑事法院"/>
     <category term="美國"/>
     <published>2026-12-15T22:44:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.cna.com.tw/news/aopl/202612150338.aspx</id>
-    <title><![CDATA[德國小島迎千隻海豹寶寶「慢電視」　5天直播育幼奇景]]></title>
-    <updated>2026-12-15T20:21:09.212431+00:00</updated>
-    <author>
-      <name>林尚縈</name>
-    </author>
-    <content type="html"><![CDATA[<p>（中央社記者 林尚縈 柏林15日專電）德國北海一座面積不到1平方公里的小島，每逢冬季便迎來上千隻灰海豹寶寶。德國北德廣播公司昨天起連續5天、每天24小時直播海豹育幼實況，讓觀眾在不打擾野生動物的情況下，以「慢電視」方式，近距離觀察這場德國冬季自然奇景。
-</p>
-<p>北德廣播公司（NDR）14日至18日推出全天候網路直播，由兩名曾獲獎的生物學家兼生態攝影師掌鏡，捕捉幼崽在冬季暴風中首次嘗試爬行、母海豹哺乳，以及雄海豹爭奪地盤等畫面。
-</p>
-<p>●不到1平方公里　藏著德國最大灰海豹育幼場
-</p>
-<p>這場直播的舞台位於距離德國北部本土海岸約50公里的黑爾戈蘭島（Helgoland）。這座以紅色砂岩峭壁聞名的北海外島，旁邊還有一座面積僅約0.7平方公里的沙丘島（Düne），從主島搭渡輪約5分鐘即可抵達。
-</p>
-<p>每年11月至隔年1月，沙丘島的海灘搖身一變，成為德國規模最大的灰海豹育幼場。據北德廣播公司報導，今年11月以來，已有超過1000隻灰海豹在島上出生。
-</p>
-<p>灰海豹（Kegelrobbe）是德國體型最大的野生食肉動物。每逢繁殖季，平時在海中覓食的灰海豹便會上岸產子，剛出生的幼崽全身覆蓋白色絨毛，與成年海豹灰褐色的外觀截然不同。
-</p>
-<p>黑爾戈蘭島官方網站介紹，沙丘島之所以受到灰海豹青睞，原因之一是即使海水上漲，整座島也不會完全遭淹沒。剛出生的灰海豹雖然具備游泳能力，但受身上絨毛影響，無法長時間浮在水面上，需要乾燥的陸地棲身。
-</p>
-<p>海豹媽媽照顧幼崽的時間也相當短暫，僅約2至3週，之後小海豹就得靠自己生存。
-</p>
-<p>成年灰海豹的活動範圍則遠超過這座小島，德國漢諾威獸醫學院（TiHo）獸醫師兼研究人員葛洛斯（Stephanie Groß）今天在直播節目中介紹，研究團隊透過追蹤器掌握灰海豹在北海的游動路線，發現牠們甚至會一路游到英國。
-</p>
-<p>根據德國環境與自然保護聯盟（BUND），灰海豹因人類過度獵捕，16世紀時在瓦登海（Wadden Sea）的繁殖族群已消失，部分族群則在英國人跡罕至的岩石海岸倖存。
-</p>
-<p>隨著英國推動保育、灰海豹數量回升，牠們於20世紀下半葉陸續橫渡北海，重返德國沿岸。黑爾戈蘭島1996年冬季首次記錄到灰海豹出生，30年後，當地每年已有上千隻幼崽誕生，成為德英兩國野生動物保育的成功案例。
-</p>
-<p>北德廣播公司表示，這次直播希望讓觀眾在不干擾海豹群的情況下，近距離認識牠們的生活與棲地。主持人也邀請專家解答母海豹為何有時會留下幼崽獨自離開、人類活動造成的壓力對海豹有何影響等問題。
-</p>
-<p>為避免影響海豹育幼，攝影團隊僅能在島上巡護員指定的區域內拍攝，固定式攝影機的架設位置也經過特別安排。冬季造訪沙丘島的遊客則可沿著沙丘上的景觀步道，從高處觀察海豹群。
-</p>
-<p>這場結合自然教育、生態保育與地方觀光的直播，也展現「慢電視」（Slow TV）的魅力。慢電視透過長時間、少剪輯的實況畫面，讓觀眾跟著事件發生的自然節奏觀看。適逢聖誕節前夕，北德廣播公司在社群媒體介紹這場直播時，引用學術研究指出，以慢電視方式觀看自然環境影像有助於短期紓壓、調節情緒及恢復精神。（編輯：陳承功）1151215
-</p>
-<hr/>
-<p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&amp;q=75"/>
-</p>
-<p align="center"><img alt="google news" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&amp;q=75"/>
-</p>
-<p align="center"><em>google news</em>
-</p>
-<p>選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-</p>
-<p>下載中央社「一手新聞」APP，即時掌握最新消息
-</p>
-<p align="center"><img alt="iOS App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&amp;q=75"/>
-</p>
-<p align="center"><em>iOS App下載</em>
-</p>
-<p align="center"><img alt="Android App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&amp;q=75"/>
-</p>
-<p align="center"><em>Android App下載</em>
-</p>]]></content>
-    <link href="https://www.cna.com.tw/news/aopl/202612150338.aspx"/>
-    <summary><![CDATA[德國北海一座面積不到1平方公里的小島，每逢冬季便迎來上千隻灰海豹寶寶。德國北德廣播公司昨天起連續5天、每天24小時直播海豹育幼實況，讓觀眾在不打擾野生動物的情況下，以「慢電視」方式，近距離觀察這場德國冬季自然奇景。]]></summary>
-    <category term="德國"/>
-    <published>2026-12-15T22:25:00+08:00</published>
   </entry>
   <entry>
     <id>https://www.cna.com.tw/news/acn/202612150321.aspx</id>
@@ -1648,7 +1642,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/acn/202612150252.aspx</id>
     <title><![CDATA[日中經濟協會招募團員　擬2027年3月組200人團訪中]]></title>
-    <updated>2026-12-15T20:21:09.212431+00:00</updated>
+    <updated>2026-12-15T21:25:28.545031+00:00</updated>
     <author>
       <name>廖文綺</name>
     </author>
@@ -1671,7 +1665,7 @@
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&amp;q=75"/>
+<p align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"/>
 </p>
 <p align="center"><img alt="google news" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&amp;q=75"/>
 </p>
@@ -1681,11 +1675,11 @@
 </p>
 <p>下載中央社「一手新聞」APP，即時掌握最新消息
 </p>
-<p align="center"><img alt="iOS App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&amp;q=75"/>
+<p align="center"><img alt="iOS App下載" src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg"/>
 </p>
 <p align="center"><em>iOS App下載</em>
 </p>
-<p align="center"><img alt="Android App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&amp;q=75"/>
+<p align="center"><img alt="Android App下載" src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg"/>
 </p>
 <p align="center"><em>Android App下載</em>
 </p>]]></content>
@@ -1798,7 +1792,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/acn/202612150170.aspx</id>
     <title><![CDATA[雙城論壇12/16登場　上海副市長盧山率團抵台]]></title>
-    <updated>2026-12-15T20:21:09.212431+00:00</updated>
+    <updated>2026-12-15T21:25:28.545031+00:00</updated>
     <author>
       <name>葉蓁芸</name>
     </author>
@@ -1831,7 +1825,7 @@
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&amp;q=75"/>
+<p align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"/>
 </p>
 <p align="center"><img alt="google news" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&amp;q=75"/>
 </p>
@@ -1841,11 +1835,11 @@
 </p>
 <p>下載中央社「一手新聞」APP，即時掌握最新消息
 </p>
-<p align="center"><img alt="iOS App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&amp;q=75"/>
+<p align="center"><img alt="iOS App下載" src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg"/>
 </p>
 <p align="center"><em>iOS App下載</em>
 </p>
-<p align="center"><img alt="Android App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&amp;q=75"/>
+<p align="center"><img alt="Android App下載" src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg"/>
 </p>
 <p align="center"><em>Android App下載</em>
 </p>]]></content>
@@ -1862,7 +1856,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/acn/202612150166.aspx</id>
     <title><![CDATA[DeepSeek稱透過輝達晶片更新最先進模型]]></title>
-    <updated>2026-12-15T20:21:09.212431+00:00</updated>
+    <updated>2026-12-15T21:25:28.545031+00:00</updated>
     <author>
       <name>朱建陵</name>
     </author>
@@ -1883,7 +1877,7 @@
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&amp;q=75"/>
+<p align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"/>
 </p>
 <p align="center"><img alt="google news" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&amp;q=75"/>
 </p>
@@ -1893,11 +1887,11 @@
 </p>
 <p>下載中央社「一手新聞」APP，即時掌握最新消息
 </p>
-<p align="center"><img alt="iOS App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&amp;q=75"/>
+<p align="center"><img alt="iOS App下載" src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg"/>
 </p>
 <p align="center"><em>iOS App下載</em>
 </p>
-<p align="center"><img alt="Android App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&amp;q=75"/>
+<p align="center"><img alt="Android App下載" src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg"/>
 </p>
 <p align="center"><em>Android App下載</em>
 </p>]]></content>
@@ -1912,7 +1906,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/acn/202612150164.aspx</id>
     <title><![CDATA[中國內需疲軟　11月社會消費品零售總額年增0.5%]]></title>
-    <updated>2026-12-15T20:21:09.212431+00:00</updated>
+    <updated>2026-12-15T21:25:28.545031+00:00</updated>
     <author>
       <name>李雅雯</name>
     </author>
@@ -1935,7 +1929,7 @@
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&amp;q=75"/>
+<p align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"/>
 </p>
 <p align="center"><img alt="google news" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&amp;q=75"/>
 </p>
@@ -1945,11 +1939,11 @@
 </p>
 <p>下載中央社「一手新聞」APP，即時掌握最新消息
 </p>
-<p align="center"><img alt="iOS App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&amp;q=75"/>
+<p align="center"><img alt="iOS App下載" src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg"/>
 </p>
 <p align="center"><em>iOS App下載</em>
 </p>
-<p align="center"><img alt="Android App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&amp;q=75"/>
+<p align="center"><img alt="Android App下載" src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg"/>
 </p>
 <p align="center"><em>Android App下載</em>
 </p>]]></content>
@@ -2085,7 +2079,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/afe/202612150327.aspx</id>
     <title><![CDATA[年底投資布局　凱基銀行建議聚焦5大產業]]></title>
-    <updated>2026-12-15T20:21:09.212431+00:00</updated>
+    <updated>2026-12-15T21:25:28.545031+00:00</updated>
     <author>
       <name>蘇思云</name>
     </author>
@@ -2106,7 +2100,7 @@
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&amp;q=75"/>
+<p align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"/>
 </p>
 <p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&amp;q=75"/>
 </p>
@@ -2114,11 +2108,11 @@
 </p>
 <p>下載中央社「一手新聞」APP，即時掌握最新消息
 </p>
-<p align="center"><img alt="iOS App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&amp;q=75"/>
+<p align="center"><img alt="iOS App下載" src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg"/>
 </p>
 <p align="center"><em>iOS App下載</em>
 </p>
-<p align="center"><img alt="Android App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&amp;q=75"/>
+<p align="center"><img alt="Android App下載" src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg"/>
 </p>
 <p align="center"><em>Android App下載</em>
 </p>]]></content>
@@ -2137,7 +2131,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/afe/202612150326.aspx</id>
     <title><![CDATA[橋頭出租宅爭議　台糖與承租商將朝合意解約方向辦理]]></title>
-    <updated>2026-12-15T20:21:09.212431+00:00</updated>
+    <updated>2026-12-15T21:25:28.545031+00:00</updated>
     <author>
       <name>梁家柔</name>
     </author>
@@ -2154,7 +2148,7 @@
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&amp;q=75"/>
+<p align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"/>
 </p>
 <p align="center"><img alt="google news" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&amp;q=75"/>
 </p>
@@ -2164,11 +2158,11 @@
 </p>
 <p>下載中央社「一手新聞」APP，即時掌握最新消息
 </p>
-<p align="center"><img alt="iOS App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&amp;q=75"/>
+<p align="center"><img alt="iOS App下載" src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg"/>
 </p>
 <p align="center"><em>iOS App下載</em>
 </p>
-<p align="center"><img alt="Android App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&amp;q=75"/>
+<p align="center"><img alt="Android App下載" src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg"/>
 </p>
 <p align="center"><em>Android App下載</em>
 </p>]]></content>
@@ -2183,7 +2177,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/afe/202612150323.aspx</id>
     <title><![CDATA[評議中心前3季收逾1.2萬件申訴　存款盜轉10多件]]></title>
-    <updated>2026-12-15T20:21:09.212431+00:00</updated>
+    <updated>2026-12-15T21:25:28.545031+00:00</updated>
     <author>
       <name>蘇思云</name>
     </author>
@@ -2218,7 +2212,7 @@
 </p>
 <p>下載中央社「一手新聞」APP，即時掌握最新消息
 </p>
-<p align="center"><img alt="iOS App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&amp;q=75"/>
+<p align="center"><img alt="iOS App下載" src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg"/>
 </p>
 <p align="center"><em>iOS App下載</em>
 </p>
@@ -2237,7 +2231,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/afe/202612150320.aspx</id>
     <title><![CDATA[水利署推動水岸綠地認養　全台認養面積達440公頃]]></title>
-    <updated>2026-12-15T20:21:09.212431+00:00</updated>
+    <updated>2026-12-15T21:25:28.545031+00:00</updated>
     <author>
       <name>梁家柔</name>
     </author>
@@ -2268,11 +2262,11 @@
 </p>
 <p>下載中央社「一手新聞」APP，即時掌握最新消息
 </p>
-<p align="center"><img alt="iOS App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&amp;q=75"/>
+<p align="center"><img alt="iOS App下載" src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg"/>
 </p>
 <p align="center"><em>iOS App下載</em>
 </p>
-<p align="center"><img alt="Android App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&amp;q=75"/>
+<p align="center"><img alt="Android App下載" src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg"/>
 </p>
 <p align="center"><em>Android App下載</em>
 </p>]]></content>
@@ -2286,7 +2280,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/afe/202612150318.aspx</id>
     <title><![CDATA[AI淨零／沃旭取得大肚1號840MW開發容量　規劃透過CPPA售電]]></title>
-    <updated>2026-12-15T20:21:09.212431+00:00</updated>
+    <updated>2026-12-15T21:25:28.545031+00:00</updated>
     <author>
       <name>梁家柔</name>
     </author>
@@ -2313,7 +2307,7 @@
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&amp;q=75"/>
+<p align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"/>
 </p>
 <p align="center"><img alt="google news" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&amp;q=75"/>
 </p>
@@ -2323,11 +2317,11 @@
 </p>
 <p>下載中央社「一手新聞」APP，即時掌握最新消息
 </p>
-<p align="center"><img alt="iOS App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&amp;q=75"/>
+<p align="center"><img alt="iOS App下載" src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg"/>
 </p>
 <p align="center"><em>iOS App下載</em>
 </p>
-<p align="center"><img alt="Android App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&amp;q=75"/>
+<p align="center"><img alt="Android App下載" src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg"/>
 </p>
 <p align="center"><em>Android App下載</em>
 </p>]]></content>
@@ -2345,7 +2339,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/afe/202612150316.aspx</id>
     <title><![CDATA[鴻海砸逾46億元取得台灣和暄綠能全數股份　布局綠色能源]]></title>
-    <updated>2026-12-15T20:21:09.212431+00:00</updated>
+    <updated>2026-12-15T21:25:28.545031+00:00</updated>
     <author>
       <name>鍾榮峰</name>
     </author>
@@ -2364,7 +2358,7 @@
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&amp;q=75"/>
+<p align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"/>
 </p>
 <p align="center"><img alt="google news" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&amp;q=75"/>
 </p>
@@ -2374,11 +2368,11 @@
 </p>
 <p>下載中央社「一手新聞」APP，即時掌握最新消息
 </p>
-<p align="center"><img alt="iOS App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&amp;q=75"/>
+<p align="center"><img alt="iOS App下載" src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg"/>
 </p>
 <p align="center"><em>iOS App下載</em>
 </p>
-<p align="center"><img alt="Android App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&amp;q=75"/>
+<p align="center"><img alt="Android App下載" src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg"/>
 </p>
 <p align="center"><em>Android App下載</em>
 </p>]]></content>
@@ -2392,7 +2386,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/afe/202612150314.aspx</id>
     <title><![CDATA[台灣智慧國家方案　吳誠文：10年擬編列3000億預算]]></title>
-    <updated>2026-12-15T20:21:09.212431+00:00</updated>
+    <updated>2026-12-15T21:25:28.545031+00:00</updated>
     <author>
       <name>趙敏雅</name>
     </author>
@@ -2433,11 +2427,11 @@
 </p>
 <p>下載中央社「一手新聞」APP，即時掌握最新消息
 </p>
-<p align="center"><img alt="iOS App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&amp;q=75"/>
+<p align="center"><img alt="iOS App下載" src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg"/>
 </p>
 <p align="center"><em>iOS App下載</em>
 </p>
-<p align="center"><img alt="Android App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&amp;q=75"/>
+<p align="center"><img alt="Android App下載" src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg"/>
 </p>
 <p align="center"><em>Android App下載</em>
 </p>]]></content>
@@ -2452,7 +2446,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/afe/202612150289.aspx</id>
     <title><![CDATA[台股跌926點投信賣超擴大　法人：因應ETF贖回變現]]></title>
-    <updated>2026-12-15T20:21:09.212431+00:00</updated>
+    <updated>2026-12-15T21:25:28.545031+00:00</updated>
     <author>
       <name>潘智義</name>
     </author>
@@ -2479,7 +2473,7 @@
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&amp;q=75"/>
+<p align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"/>
 </p>
 <p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&amp;q=75"/>
 </p>
@@ -2487,11 +2481,11 @@
 </p>
 <p>下載中央社「一手新聞」APP，即時掌握最新消息
 </p>
-<p align="center"><img alt="iOS App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&amp;q=75"/>
+<p align="center"><img alt="iOS App下載" src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg"/>
 </p>
 <p align="center"><em>iOS App下載</em>
 </p>
-<p align="center"><img alt="Android App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&amp;q=75"/>
+<p align="center"><img alt="Android App下載" src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg"/>
 </p>
 <p align="center"><em>Android App下載</em>
 </p>]]></content>
@@ -2505,9 +2499,68 @@
     <published>2026-12-15T19:17:00+08:00</published>
   </entry>
   <entry>
+    <id>https://www.cna.com.tw/news/afe/202612160003.aspx</id>
+    <title><![CDATA[AI建設與利率不確定性籠罩市場　歐股收跌]]></title>
+    <updated>2026-12-15T21:25:28.545031+00:00</updated>
+    <author>
+      <name>張曉雯</name>
+    </author>
+    <content type="html"><![CDATA[<p>AI建設與利率不確定性籠罩市場 歐股收跌
+</p>
+<p>（中央社倫敦15日綜合外電報導）由於人工智慧（AI）基礎設施擴張與利率走向的不確定性，持續壓抑市場投資信心，華爾街股市今天早盤的反彈漲勢大致消退。歐洲方面，倫敦、巴黎與法蘭克福股市也收低。
+</p>
+<p>法新社報導，投資人也正靜待歐洲中央銀行（European Central Bank）與英格蘭銀行（Bank of England）預計本週將宣布的升息決定。
+</p>
+<p>倫敦FTSE 100指數下滑152.85點或1.42%，收報10604.86點。
+</p>
+<p>法蘭克福DAX指數下跌216.55點或0.85%，收在25141.77點。
+</p>
+<p>巴黎CAC 40指數下挫92.06點或1.12%，收8124.02點。（編譯：）1151216
+</p>
+<p>美聯準會官員估2027年將再次升息 因應高通膨
+</p>
+<p>紐時擴大與Google合作 授權AI產品使用新聞內容
+</p>
+<p>川普G20峰會談AI稱拒絕全球監管 擬與習近平商議潛在護欄
+</p>
+<p>OpenAI傳擬向華府提案 成立人工智慧聯邦專責機構
+</p>
+<p>Omdia：記憶體供應吃緊後將過剩 2028年價格轉跌
+</p>
+<hr/>
+<p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
+</p>
+<p align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"/>
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&amp;q=75"/>
+</p>
+<p>選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+</p>
+<p>下載中央社「一手新聞」APP，即時掌握最新消息
+</p>
+<p align="center"><img alt="iOS App下載" src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg"/>
+</p>
+<p align="center"><em>iOS App下載</em>
+</p>
+<p align="center"><img alt="Android App下載" src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg"/>
+</p>
+<p align="center"><em>Android App下載</em>
+</p>]]></content>
+    <link href="https://www.cna.com.tw/news/afe/202612160003.aspx"/>
+    <summary><![CDATA[由於人工智慧（AI）基礎設施擴張與利率走向的不確定性，持續壓抑市場投資信心，華爾街股市今天早盤的反彈漲勢大致消退。歐洲方面，倫敦、巴黎與法蘭克福股市也收低。]]></summary>
+    <category term="人工智慧"/>
+    <category term="歐洲中央銀行"/>
+    <category term="華爾街"/>
+    <category term="法蘭克福"/>
+    <category term="倫敦"/>
+    <category term="英格蘭銀行"/>
+    <category term="巴黎"/>
+    <published>2026-12-16T01:35:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://www.cna.com.tw/news/afe/202612150339.aspx</id>
     <title><![CDATA[主動中信台灣收益1/4除息　維持上月相同擬配發0.138元]]></title>
-    <updated>2026-12-15T20:21:09.212431+00:00</updated>
+    <updated>2026-12-15T21:25:28.545031+00:00</updated>
     <author>
       <name>曾仁凱</name>
     </author>
@@ -2520,17 +2573,17 @@
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&amp;q=75"/>
+<p align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"/>
 </p>
 <p>選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 </p>
 <p>下載中央社「一手新聞」APP，即時掌握最新消息
 </p>
-<p align="center"><img alt="iOS App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&amp;q=75"/>
+<p align="center"><img alt="iOS App下載" src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg"/>
 </p>
 <p align="center"><em>iOS App下載</em>
 </p>
-<p align="center"><img alt="Android App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&amp;q=75"/>
+<p align="center"><img alt="Android App下載" src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg"/>
 </p>
 <p align="center"><em>Android App下載</em>
 </p>]]></content>
@@ -2578,7 +2631,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/afe/202612150277.aspx</id>
     <title><![CDATA[AI投資疑慮加升息隱憂　亞股收低台韓股挫逾2%]]></title>
-    <updated>2026-12-15T20:21:09.212431+00:00</updated>
+    <updated>2026-12-15T21:25:28.545031+00:00</updated>
     <author>
       <name>張正芊</name>
     </author>
@@ -2597,7 +2650,7 @@
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&amp;q=75"/>
+<p align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"/>
 </p>
 <p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&amp;q=75"/>
 </p>
@@ -2605,11 +2658,11 @@
 </p>
 <p>下載中央社「一手新聞」APP，即時掌握最新消息
 </p>
-<p align="center"><img alt="iOS App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&amp;q=75"/>
+<p align="center"><img alt="iOS App下載" src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg"/>
 </p>
 <p align="center"><em>iOS App下載</em>
 </p>
-<p align="center"><img alt="Android App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&amp;q=75"/>
+<p align="center"><img alt="Android App下載" src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg"/>
 </p>
 <p align="center"><em>Android App下載</em>
 </p>]]></content>
@@ -2624,7 +2677,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/afe/202612150267.aspx</id>
     <title><![CDATA[今國光遭列注意股　自結11月每股盈餘0.07元]]></title>
-    <updated>2026-12-15T20:21:09.212431+00:00</updated>
+    <updated>2026-12-15T21:25:28.545031+00:00</updated>
     <author>
       <name>趙敏雅</name>
     </author>
@@ -2639,7 +2692,7 @@
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&amp;q=75"/>
+<p align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"/>
 </p>
 <p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&amp;q=75"/>
 </p>
@@ -2647,11 +2700,11 @@
 </p>
 <p>下載中央社「一手新聞」APP，即時掌握最新消息
 </p>
-<p align="center"><img alt="iOS App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&amp;q=75"/>
+<p align="center"><img alt="iOS App下載" src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg"/>
 </p>
 <p align="center"><em>iOS App下載</em>
 </p>
-<p align="center"><img alt="Android App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&amp;q=75"/>
+<p align="center"><img alt="Android App下載" src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg"/>
 </p>
 <p align="center"><em>Android App下載</em>
 </p>]]></content>
@@ -2664,7 +2717,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/afe/202612150248.aspx</id>
     <title><![CDATA[雍智：明年擴資本支出　強化歐美客戶]]></title>
-    <updated>2026-12-15T20:21:09.212431+00:00</updated>
+    <updated>2026-12-15T21:25:28.545031+00:00</updated>
     <author>
       <name>鍾榮峰</name>
     </author>
@@ -2685,7 +2738,7 @@
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&amp;q=75"/>
+<p align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"/>
 </p>
 <p align="center"><img alt="google news" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&amp;q=75"/>
 </p>
@@ -2695,11 +2748,11 @@
 </p>
 <p>下載中央社「一手新聞」APP，即時掌握最新消息
 </p>
-<p align="center"><img alt="iOS App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&amp;q=75"/>
+<p align="center"><img alt="iOS App下載" src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg"/>
 </p>
 <p align="center"><em>iOS App下載</em>
 </p>
-<p align="center"><img alt="Android App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&amp;q=75"/>
+<p align="center"><img alt="Android App下載" src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg"/>
 </p>
 <p align="center"><em>Android App下載</em>
 </p>]]></content>
@@ -2711,11 +2764,11 @@
   <entry>
     <id>https://www.cna.com.tw/news/afe/202612150199.aspx</id>
     <title><![CDATA[明昌國際17日每股42元登錄興櫃　擴無人機AI機櫃商機]]></title>
-    <updated>2026-12-15T20:21:09.212431+00:00</updated>
+    <updated>2026-12-15T21:25:28.545031+00:00</updated>
     <author>
       <name>鍾榮峰</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img alt="明昌國際15日下午舉行興櫃前法人說明會，規劃17日每股42元登錄興櫃，擴大無人機和AI機櫃商機。圖左3為明昌國際董事長張庭維、右2為總經理陳琮仁，右3為創辦人張秋龍。 中央社記者鍾榮峰攝 115年12月15日" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261215%2F1200x900_wmky_0_C20261215000104.jpg&amp;q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img alt="明昌國際15日下午舉行興櫃前法人說明會，規劃17日每股42元登錄興櫃，擴大無人機和AI機櫃商機。圖左3為明昌國際董事長張庭維、右2為總經理陳琮仁，右3為創辦人張秋龍。 中央社記者鍾榮峰攝 115年12月15日" loading="lazy" src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261215/1200x900_wmky_0_C20261215000104.jpg?w=800&amp;ssl=1&amp;quality=75"/>
 </p>
 <p align="center"><em>明昌國際15日下午舉行興櫃前法人說明會，規劃17日每股42元登錄興櫃，擴大無人機和AI機櫃商機。圖左3為明昌國際董事長張庭維、右2為總經理陳琮仁，右3為創辦人張秋龍。 中央社記者鍾榮峰攝 115年12月15日</em>
 </p>
@@ -2744,7 +2797,7 @@
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&amp;q=75"/>
+<p align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"/>
 </p>
 <p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&amp;q=75"/>
 </p>
@@ -2752,11 +2805,11 @@
 </p>
 <p>下載中央社「一手新聞」APP，即時掌握最新消息
 </p>
-<p align="center"><img alt="iOS App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&amp;q=75"/>
+<p align="center"><img alt="iOS App下載" src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg"/>
 </p>
 <p align="center"><em>iOS App下載</em>
 </p>
-<p align="center"><img alt="Android App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&amp;q=75"/>
+<p align="center"><img alt="Android App下載" src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg"/>
 </p>
 <p align="center"><em>Android App下載</em>
 </p>]]></content>
@@ -2768,11 +2821,11 @@
   <entry>
     <id>https://www.cna.com.tw/news/afe/202612150197.aspx</id>
     <title><![CDATA[華南永昌：2027年台股走慢牛行情　先守後攻高點在第4季]]></title>
-    <updated>2026-12-15T20:21:09.212431+00:00</updated>
+    <updated>2026-12-15T21:25:28.545031+00:00</updated>
     <author>
       <name>曾仁凱</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img alt="華南永昌證券舉行2027年投資趨勢展望會，華南永昌投顧董事長呂仁傑（圖）認為，近期包括輝達風波、美國升息，台股難逃影響，預估2027年台股將從「快牛」轉為「慢牛」，明年高點落在第4季。中央社記者曾仁凱攝 115年12月15日" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261215%2F1200x900_wmky_0_C20261215000113.jpg&amp;q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img alt="華南永昌證券舉行2027年投資趨勢展望會，華南永昌投顧董事長呂仁傑（圖）認為，近期包括輝達風波、美國升息，台股難逃影響，預估2027年台股將從「快牛」轉為「慢牛」，明年高點落在第4季。中央社記者曾仁凱攝 115年12月15日" loading="lazy" src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261215/1200x900_wmky_0_C20261215000113.jpg?w=800&amp;ssl=1&amp;quality=75"/>
 </p>
 <p align="center"><em>華南永昌證券舉行2027年投資趨勢展望會，華南永昌投顧董事長呂仁傑（圖）認為，近期包括輝達風波、美國升息，台股難逃影響，預估2027年台股將從「快牛」轉為「慢牛」，明年高點落在第4季。中央社記者曾仁凱攝 115年12月15日</em>
 </p>
@@ -2791,7 +2844,7 @@
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&amp;q=75"/>
+<p align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"/>
 </p>
 <p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&amp;q=75"/>
 </p>
@@ -2799,11 +2852,11 @@
 </p>
 <p>下載中央社「一手新聞」APP，即時掌握最新消息
 </p>
-<p align="center"><img alt="iOS App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&amp;q=75"/>
+<p align="center"><img alt="iOS App下載" src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg"/>
 </p>
 <p align="center"><em>iOS App下載</em>
 </p>
-<p align="center"><img alt="Android App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&amp;q=75"/>
+<p align="center"><img alt="Android App下載" src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg"/>
 </p>
 <p align="center"><em>Android App下載</em>
 </p>]]></content>
@@ -2820,11 +2873,11 @@
   <entry>
     <id>https://www.cna.com.tw/news/ait/202612150283.aspx</id>
     <title><![CDATA[韓國3企業「全民AI」上線　李在明：重要里程碑]]></title>
-    <updated>2026-12-15T20:21:09.212431+00:00</updated>
+    <updated>2026-12-15T21:25:28.545031+00:00</updated>
     <author>
       <name>楊啟芳</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img alt="韓國政府攜手3家民間企業打造的「全民AI」15日正式上線，其中，Kakao的「全民AI Talk Talk博士」可透過通訊軟體KakaoTalk，以如同聊天的方式使用，回答使用者提問，並支援KTX車票查詢及預訂等功能。中央社記者楊啟芳首爾攝 115年12月15日" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261215%2F829x1200_wmky_0_C20261215000159.jpg&amp;q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img alt="韓國政府攜手3家民間企業打造的「全民AI」15日正式上線，其中，Kakao的「全民AI Talk Talk博士」可透過通訊軟體KakaoTalk，以如同聊天的方式使用，回答使用者提問，並支援KTX車票查詢及預訂等功能。中央社記者楊啟芳首爾攝 115年12月15日" loading="lazy" src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261215/829x1200_wmky_0_C20261215000159.jpg?w=800&amp;ssl=1&amp;quality=75"/>
 </p>
 <p align="center"><em>韓國政府攜手3家民間企業打造的「全民AI」15日正式上線，其中，Kakao的「全民AI Talk Talk博士」可透過通訊軟體KakaoTalk，以如同聊天的方式使用，回答使用者提問，並支援KTX車票查詢及預訂等功能。中央社記者楊啟芳首爾攝 115年12月15日</em>
 </p>
@@ -2847,7 +2900,7 @@
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&amp;q=75"/>
+<p align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"/>
 </p>
 <p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&amp;q=75"/>
 </p>
@@ -2855,11 +2908,11 @@
 </p>
 <p>下載中央社「一手新聞」APP，即時掌握最新消息
 </p>
-<p align="center"><img alt="iOS App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&amp;q=75"/>
+<p align="center"><img alt="iOS App下載" src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg"/>
 </p>
 <p align="center"><em>iOS App下載</em>
 </p>
-<p align="center"><img alt="Android App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&amp;q=75"/>
+<p align="center"><img alt="Android App下載" src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg"/>
 </p>
 <p align="center"><em>Android App下載</em>
 </p>]]></content>
@@ -2875,7 +2928,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/ait/202612150157.aspx</id>
     <title><![CDATA[昔核試基地成無人機實驗室　衛星照揭中國空戰布局]]></title>
-    <updated>2026-12-15T20:21:09.212431+00:00</updated>
+    <updated>2026-12-15T21:25:28.545031+00:00</updated>
     <author>
       <name>張茗喧</name>
     </author>
@@ -2908,7 +2961,7 @@
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&amp;q=75"/>
+<p align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"/>
 </p>
 <p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&amp;q=75"/>
 </p>
@@ -2916,11 +2969,11 @@
 </p>
 <p>下載中央社「一手新聞」APP，即時掌握最新消息
 </p>
-<p align="center"><img alt="iOS App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&amp;q=75"/>
+<p align="center"><img alt="iOS App下載" src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg"/>
 </p>
 <p align="center"><em>iOS App下載</em>
 </p>
-<p align="center"><img alt="Android App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&amp;q=75"/>
+<p align="center"><img alt="Android App下載" src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg"/>
 </p>
 <p align="center"><em>Android App下載</em>
 </p>]]></content>
@@ -2935,7 +2988,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/ait/202612150098.aspx</id>
     <title><![CDATA[蘋果因隱私疑慮　無限期延後推出部分AI智慧手錶功能]]></title>
-    <updated>2026-12-15T20:21:09.212431+00:00</updated>
+    <updated>2026-12-15T21:25:28.545031+00:00</updated>
     <author>
       <name>施施</name>
     </author>
@@ -2954,7 +3007,7 @@
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&amp;q=75"/>
+<p align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"/>
 </p>
 <p align="center"><img alt="google news" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&amp;q=75"/>
 </p>
@@ -2964,11 +3017,11 @@
 </p>
 <p>下載中央社「一手新聞」APP，即時掌握最新消息
 </p>
-<p align="center"><img alt="iOS App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&amp;q=75"/>
+<p align="center"><img alt="iOS App下載" src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg"/>
 </p>
 <p align="center"><em>iOS App下載</em>
 </p>
-<p align="center"><img alt="Android App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&amp;q=75"/>
+<p align="center"><img alt="Android App下載" src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg"/>
 </p>
 <p align="center"><em>Android App下載</em>
 </p>]]></content>
@@ -2983,7 +3036,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/ait/202612150094.aspx</id>
     <title><![CDATA[Google升級Gemini Live　變身代理人邊聊邊辦事]]></title>
-    <updated>2026-12-15T20:21:09.212431+00:00</updated>
+    <updated>2026-12-15T21:25:28.545031+00:00</updated>
     <author>
       <name>吳家豪</name>
     </author>
@@ -3002,7 +3055,7 @@
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&amp;q=75"/>
+<p align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"/>
 </p>
 <p align="center"><img alt="google news" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&amp;q=75"/>
 </p>
@@ -3012,11 +3065,11 @@
 </p>
 <p>下載中央社「一手新聞」APP，即時掌握最新消息
 </p>
-<p align="center"><img alt="iOS App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&amp;q=75"/>
+<p align="center"><img alt="iOS App下載" src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg"/>
 </p>
 <p align="center"><em>iOS App下載</em>
 </p>
-<p align="center"><img alt="Android App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&amp;q=75"/>
+<p align="center"><img alt="Android App下載" src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg"/>
 </p>
 <p align="center"><em>Android App下載</em>
 </p>]]></content>
@@ -3031,7 +3084,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/ait/202612150076.aspx</id>
     <title><![CDATA[蘋果衝刺服務營收　iCloud+訂閱在台納入影音與遊戲]]></title>
-    <updated>2026-12-15T20:21:09.212431+00:00</updated>
+    <updated>2026-12-15T21:25:28.545031+00:00</updated>
     <author>
       <name>吳家豪</name>
     </author>
@@ -3044,17 +3097,17 @@
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&amp;q=75"/>
+<p align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"/>
 </p>
 <p>選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 </p>
 <p>下載中央社「一手新聞」APP，即時掌握最新消息
 </p>
-<p align="center"><img alt="iOS App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&amp;q=75"/>
+<p align="center"><img alt="iOS App下載" src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg"/>
 </p>
 <p align="center"><em>iOS App下載</em>
 </p>
-<p align="center"><img alt="Android App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&amp;q=75"/>
+<p align="center"><img alt="Android App下載" src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg"/>
 </p>
 <p align="center"><em>Android App下載</em>
 </p>]]></content>
@@ -3067,11 +3120,11 @@
   <entry>
     <id>https://www.cna.com.tw/news/ait/202612150027.aspx</id>
     <title><![CDATA[福斯德勒斯登廠轉型晶片設計中心　布局智慧駕駛]]></title>
-    <updated>2026-12-15T20:21:09.212431+00:00</updated>
+    <updated>2026-12-15T21:25:28.545031+00:00</updated>
     <author>
       <name>林尚縈</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img alt="德國汽車大廠福斯將在德勒斯登的「透明工廠」設立車用晶片設計中心。（路透社）" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261215%2F720x480_wmkn_955726459435_0.jpg&amp;q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img alt="德國汽車大廠福斯將在德勒斯登的「透明工廠」設立車用晶片設計中心。（路透社）" loading="lazy" src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261215/720x480_wmkn_955726459435_0.jpg?w=800&amp;ssl=1&amp;quality=75"/>
 </p>
 <p align="center"><em>德國汽車大廠福斯將在德勒斯登的「透明工廠」設立車用晶片設計中心。（路透社）</em>
 </p>
@@ -3104,7 +3157,7 @@
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&amp;q=75"/>
+<p align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"/>
 </p>
 <p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&amp;q=75"/>
 </p>
@@ -3112,11 +3165,11 @@
 </p>
 <p>下載中央社「一手新聞」APP，即時掌握最新消息
 </p>
-<p align="center"><img alt="iOS App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&amp;q=75"/>
+<p align="center"><img alt="iOS App下載" src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg"/>
 </p>
 <p align="center"><em>iOS App下載</em>
 </p>
-<p align="center"><img alt="Android App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&amp;q=75"/>
+<p align="center"><img alt="Android App下載" src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg"/>
 </p>
 <p align="center"><em>Android App下載</em>
 </p>]]></content>
@@ -3131,11 +3184,11 @@
   <entry>
     <id>https://www.cna.com.tw/news/ait/202612150026.aspx</id>
     <title><![CDATA[蘋果推27.3版軟體更新　Siri AI支援繁體中文更個人化]]></title>
-    <updated>2026-12-15T20:21:09.212431+00:00</updated>
+    <updated>2026-12-15T21:25:28.545031+00:00</updated>
     <author>
       <name>吳家豪</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img alt="蘋果公司產品iPhone 15日推出27.3版軟體更新。（中央社）" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261215%2F1112x1470_wmkn_674135183782_0.jpg&amp;q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img alt="蘋果公司產品iPhone 15日推出27.3版軟體更新。（中央社）" loading="lazy" src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261215/1112x1470_wmkn_674135183782_0.jpg?w=800&amp;ssl=1&amp;quality=75"/>
 </p>
 <p align="center"><em>蘋果公司產品iPhone 15日推出27.3版軟體更新。（中央社）</em>
 </p>
@@ -3154,7 +3207,7 @@
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&amp;q=75"/>
+<p align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"/>
 </p>
 <p align="center"><img alt="google news" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&amp;q=75"/>
 </p>
@@ -3164,11 +3217,11 @@
 </p>
 <p>下載中央社「一手新聞」APP，即時掌握最新消息
 </p>
-<p align="center"><img alt="iOS App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&amp;q=75"/>
+<p align="center"><img alt="iOS App下載" src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg"/>
 </p>
 <p align="center"><em>iOS App下載</em>
 </p>
-<p align="center"><img alt="Android App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&amp;q=75"/>
+<p align="center"><img alt="Android App下載" src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg"/>
 </p>
 <p align="center"><em>Android App下載</em>
 </p>]]></content>
@@ -3182,11 +3235,11 @@
   <entry>
     <id>https://www.cna.com.tw/news/ait/202612140243.aspx</id>
     <title><![CDATA[IG與臉書一度當機　Meta致歉：技術問題已修復]]></title>
-    <updated>2026-12-15T20:21:09.212431+00:00</updated>
+    <updated>2026-12-15T21:25:28.545031+00:00</updated>
     <author>
       <name>吳家豪</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img alt="Meta公司旗下Instagram（IG）、臉書（Facebook）、Muse及WhatsApp在美國發生故障，大批用戶受到影響。（路透社）" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261214%2F960x630_wmkn_123324245575_0.jpg&amp;q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img alt="Meta公司旗下Instagram（IG）、臉書（Facebook）、Muse及WhatsApp在美國發生故障，大批用戶受到影響。（路透社）" loading="lazy" src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261214/960x630_wmkn_123324245575_0.jpg?w=800&amp;ssl=1&amp;quality=75"/>
 </p>
 <p align="center"><em>Meta公司旗下Instagram（IG）、臉書（Facebook）、Muse及WhatsApp在美國發生故障，大批用戶受到影響。（路透社）</em>
 </p>
@@ -3199,17 +3252,17 @@
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&amp;q=75"/>
+<p align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"/>
 </p>
 <p>選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 </p>
 <p>下載中央社「一手新聞」APP，即時掌握最新消息
 </p>
-<p align="center"><img alt="iOS App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&amp;q=75"/>
+<p align="center"><img alt="iOS App下載" src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg"/>
 </p>
 <p align="center"><em>iOS App下載</em>
 </p>
-<p align="center"><img alt="Android App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&amp;q=75"/>
+<p align="center"><img alt="Android App下載" src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg"/>
 </p>
 <p align="center"><em>Android App下載</em>
 </p>]]></content>
@@ -3223,70 +3276,9 @@
     <published>2026-12-14T19:11:00+08:00</published>
   </entry>
   <entry>
-    <id>https://www.cna.com.tw/news/ait/202612140224.aspx</id>
-    <title><![CDATA[韓國將推出免費國產AI服務　挑戰外國競爭者]]></title>
-    <updated>2026-12-15T20:21:09.212431+00:00</updated>
-    <author>
-      <name>洪啓原</name>
-    </author>
-    <content type="html"><![CDATA[<p>（中央社首爾14日綜合外電報導）韓國今天發表一項政府支持的免費人工智慧（AI）服務，預計明天開放使用，當局將其定調為AI聊天機器人ChatGPT等外國AI服務的國產替代方案。
-</p>
-<p>路透社報導，韓國科學技術資訊通信部（MSIT，下稱科技部）攜手電信公司鮮京電信（SK Telecom）、韓國電信（KT Corporation，KT）以及科技公司Kakao，推出名為「 全民AI 」（AI for All）的首波服務，全部採用韓國自研AI模型。
-</p>
-<p>這些服務預計當地時間15日上午10時起透過應用程式和網站開放民眾使用，還可利用電話、簡訊、線上即時通訊軟體及電視使用部分服務。
-</p>
-<p>科技部長裴慶勳（Bae Kyung-hoon）表示：「從學生、年輕人與新婚夫妻，到小型企業主與銀髮族，韓國公民將在人生每個階段使用各種AI助理。」
-</p>
-<p>鮮京電信提供的AI代理可提供定期簡報服務，還能代撥電話和預訂。
-</p>
-<p>Kakao的服務奠基於自家Kanana模型與LG AI研究院（LG AI Research）的EXAONE模型，這項服務取得用戶授權與身分驗證後，可代為申領政府公共證明文件和預訂火車票。
-</p>
-<p>韓國電信針對房地產、金融及社會福利等7大領域提供專業AI代理服務，標榜能夠辨識用戶可能符合資格的公共福利補助並協助用戶提出申請。
-</p>
-<p>裴慶勳本月稍早在一場內閣會議中說，「全民AI」服務的能力幾乎達到外國付費AI服務表現的90%，但未指名作為比較基準的外國服務名稱或評估標準。
-</p>
-<p>AI模型基準測試平台Artificial Analysis今天提供的資料顯示，「全民AI」服務營運商使用的底層模型在智慧指數得分介於8至11分。相較下，排名第一的Anthropic模型得分為65分。
-</p>
-<p>專家表示，這項服務適用韓國本地且僅採用韓國自研AI模型，這個做法顯得相當獨特。
-</p>
-<p>ChatGPT開發商OpenAI上月表示，韓國現為付費AI服務的最大使用國之一，且名列ChatGPT Pro付費訂戶的全球前五大市場。（編譯： 洪啓原 ）1151214
-</p>
-<hr/>
-<p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&amp;q=75"/>
-</p>
-<p align="center"><img alt="google news" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&amp;q=75"/>
-</p>
-<p align="center"><em>google news</em>
-</p>
-<p>選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-</p>
-<p>下載中央社「一手新聞」APP，即時掌握最新消息
-</p>
-<p align="center"><img alt="iOS App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&amp;q=75"/>
-</p>
-<p align="center"><em>iOS App下載</em>
-</p>
-<p align="center"><img alt="Android App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&amp;q=75"/>
-</p>
-<p align="center"><em>Android App下載</em>
-</p>]]></content>
-    <link href="https://www.cna.com.tw/news/ait/202612140224.aspx"/>
-    <summary><![CDATA[韓國今天發表一項政府支持的免費人工智慧（AI）服務，預計明天開放使用，當局將其定調為AI聊天機器人ChatGPT等外國AI服務的國產替代方案。]]></summary>
-    <category term="人工智慧"/>
-    <category term="韓國"/>
-    <category term="首爾"/>
-    <category term="科技部"/>
-    <category term="OpenAI"/>
-    <category term="Kakao"/>
-    <category term="ChatGPT"/>
-    <published>2026-12-14T18:16:00+08:00</published>
-  </entry>
-  <entry>
     <id>https://www.cna.com.tw/news/ahel/202612150328.aspx</id>
     <title><![CDATA[衛福部與直覺公司簽MOU　推動數位醫療創新]]></title>
-    <updated>2026-12-15T20:21:09.212431+00:00</updated>
+    <updated>2026-12-15T21:25:28.545031+00:00</updated>
     <author>
       <name>沈佩瑤</name>
     </author>
@@ -3319,7 +3311,7 @@
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&amp;q=75"/>
+<p align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"/>
 </p>
 <p align="center"><img alt="google news" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&amp;q=75"/>
 </p>
@@ -3329,11 +3321,11 @@
 </p>
 <p>下載中央社「一手新聞」APP，即時掌握最新消息
 </p>
-<p align="center"><img alt="iOS App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&amp;q=75"/>
+<p align="center"><img alt="iOS App下載" src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg"/>
 </p>
 <p align="center"><em>iOS App下載</em>
 </p>
-<p align="center"><img alt="Android App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&amp;q=75"/>
+<p align="center"><img alt="Android App下載" src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg"/>
 </p>
 <p align="center"><em>Android App下載</em>
 </p>]]></content>
@@ -3350,7 +3342,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/ahel/202612150334.aspx</id>
     <title><![CDATA[今彩539第115302期　頭獎3注中獎]]></title>
-    <updated>2026-12-15T20:21:09.212431+00:00</updated>
+    <updated>2026-12-15T21:25:28.545031+00:00</updated>
     <content type="html"><![CDATA[<p>今彩539第115302期 頭獎3注中獎
 </p>
 <p>（中央社台北15日電）今彩539第115302期開獎，中獎號碼09、14、11、29、04；派彩結果，頭獎3注中獎，每注獎金新台幣800萬元。
@@ -3364,7 +3356,7 @@
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&amp;q=75"/>
+<p align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"/>
 </p>
 <p align="center"><img alt="google news" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&amp;q=75"/>
 </p>
@@ -3374,11 +3366,11 @@
 </p>
 <p>下載中央社「一手新聞」APP，即時掌握最新消息
 </p>
-<p align="center"><img alt="iOS App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&amp;q=75"/>
+<p align="center"><img alt="iOS App下載" src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg"/>
 </p>
 <p align="center"><em>iOS App下載</em>
 </p>
-<p align="center"><img alt="Android App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&amp;q=75"/>
+<p align="center"><img alt="Android App下載" src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg"/>
 </p>
 <p align="center"><em>Android App下載</em>
 </p>]]></content>
@@ -3393,7 +3385,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/ahel/202612150331.aspx</id>
     <title><![CDATA[大樂透頭獎2注中獎各得0.77億元　獎落台北與新北]]></title>
-    <updated>2026-12-15T20:21:09.212431+00:00</updated>
+    <updated>2026-12-15T21:25:28.545031+00:00</updated>
     <content type="html"><![CDATA[<p>大樂透頭獎2注中獎各得0.77億元 獎落台北與新北
 </p>
 <p>（中央社台北15日電）大樂透第115114期今晚開獎。中獎號碼為31、28、32、47、45、03，特別號12；派彩結果，頭獎2注中獎，各得獎金新台幣7748萬7428元，獎落台北市大同區、新北市中和區。
@@ -3405,17 +3397,17 @@
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&amp;q=75"/>
+<p align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"/>
 </p>
 <p>選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 </p>
 <p>下載中央社「一手新聞」APP，即時掌握最新消息
 </p>
-<p align="center"><img alt="iOS App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&amp;q=75"/>
+<p align="center"><img alt="iOS App下載" src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg"/>
 </p>
 <p align="center"><em>iOS App下載</em>
 </p>
-<p align="center"><img alt="Android App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&amp;q=75"/>
+<p align="center"><img alt="Android App下載" src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg"/>
 </p>
 <p align="center"><em>Android App下載</em>
 </p>]]></content>
@@ -3428,7 +3420,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/ahel/202612150315.aspx</id>
     <title><![CDATA[大樂透第115114期開獎]]></title>
-    <updated>2026-12-15T20:21:09.212431+00:00</updated>
+    <updated>2026-12-15T21:25:28.545031+00:00</updated>
     <content type="html"><![CDATA[<p>（中央社台北15日電）大樂透第115114期今晚開獎。中獎號碼為31、28、32、47、45、03，特別號12。
 </p>
 <p>實際中獎獎號以台彩公布為準。1151215
@@ -3438,17 +3430,17 @@
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&amp;q=75"/>
+<p align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"/>
 </p>
 <p>選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 </p>
 <p>下載中央社「一手新聞」APP，即時掌握最新消息
 </p>
-<p align="center"><img alt="iOS App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&amp;q=75"/>
+<p align="center"><img alt="iOS App下載" src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg"/>
 </p>
 <p align="center"><em>iOS App下載</em>
 </p>
-<p align="center"><img alt="Android App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&amp;q=75"/>
+<p align="center"><img alt="Android App下載" src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg"/>
 </p>
 <p align="center"><em>Android App下載</em>
 </p>]]></content>
@@ -3461,7 +3453,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/ahel/202612150311.aspx</id>
     <title><![CDATA[今彩539第115302期開獎]]></title>
-    <updated>2026-12-15T20:21:09.212431+00:00</updated>
+    <updated>2026-12-15T21:25:28.545031+00:00</updated>
     <content type="html"><![CDATA[<p>（中央社台北15日電）今彩539第115302期開獎，中獎號碼09、14、11、29、04。3星彩中獎號碼584，4星彩中獎號碼5969。
 </p>
 <p>實際中獎獎號以台彩公布為準。1151215
@@ -3469,17 +3461,17 @@
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&amp;q=75"/>
+<p align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"/>
 </p>
 <p>選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 </p>
 <p>下載中央社「一手新聞」APP，即時掌握最新消息
 </p>
-<p align="center"><img alt="iOS App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&amp;q=75"/>
+<p align="center"><img alt="iOS App下載" src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg"/>
 </p>
 <p align="center"><em>iOS App下載</em>
 </p>
-<p align="center"><img alt="Android App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&amp;q=75"/>
+<p align="center"><img alt="Android App下載" src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg"/>
 </p>
 <p align="center"><em>Android App下載</em>
 </p>]]></content>
@@ -3494,7 +3486,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/ahel/202612150306.aspx</id>
     <title><![CDATA[早期肺癌術後標靶納健保　估3500名病友受惠]]></title>
-    <updated>2026-12-15T20:21:09.212431+00:00</updated>
+    <updated>2026-12-15T21:25:28.545031+00:00</updated>
     <author>
       <name>沈佩瑤</name>
     </author>
@@ -3519,7 +3511,7 @@
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&amp;q=75"/>
+<p align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"/>
 </p>
 <p align="center"><img alt="google news" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&amp;q=75"/>
 </p>
@@ -3529,11 +3521,11 @@
 </p>
 <p>下載中央社「一手新聞」APP，即時掌握最新消息
 </p>
-<p align="center"><img alt="iOS App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&amp;q=75"/>
+<p align="center"><img alt="iOS App下載" src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg"/>
 </p>
 <p align="center"><em>iOS App下載</em>
 </p>
-<p align="center"><img alt="Android App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&amp;q=75"/>
+<p align="center"><img alt="Android App下載" src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg"/>
 </p>
 <p align="center"><em>Android App下載</em>
 </p>]]></content>
@@ -3548,7 +3540,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/ahel/202612150298.aspx</id>
     <title><![CDATA[事後避孕藥擬試辦雙軌制　醫藥團體籲兼顧隱私安全]]></title>
-    <updated>2026-12-15T20:21:09.212431+00:00</updated>
+    <updated>2026-12-15T21:25:28.545031+00:00</updated>
     <author>
       <name>沈佩瑤</name>
     </author>
@@ -3577,7 +3569,7 @@
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&amp;q=75"/>
+<p align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"/>
 </p>
 <p align="center"><img alt="google news" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&amp;q=75"/>
 </p>
@@ -3587,11 +3579,11 @@
 </p>
 <p>下載中央社「一手新聞」APP，即時掌握最新消息
 </p>
-<p align="center"><img alt="iOS App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&amp;q=75"/>
+<p align="center"><img alt="iOS App下載" src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg"/>
 </p>
 <p align="center"><em>iOS App下載</em>
 </p>
-<p align="center"><img alt="Android App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&amp;q=75"/>
+<p align="center"><img alt="Android App下載" src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg"/>
 </p>
 <p align="center"><em>Android App下載</em>
 </p>]]></content>
@@ -3608,7 +3600,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/ahel/202612150269.aspx</id>
     <title><![CDATA[廈門翔安機場恐影響飛安　民航局已與中方達成共識【獨家】]]></title>
-    <updated>2026-12-15T20:21:09.212431+00:00</updated>
+    <updated>2026-12-15T21:25:28.545031+00:00</updated>
     <author>
       <name>余曉涵</name>
     </author>
@@ -3633,17 +3625,17 @@
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&amp;q=75"/>
+<p align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"/>
 </p>
 <p>選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 </p>
 <p>下載中央社「一手新聞」APP，即時掌握最新消息
 </p>
-<p align="center"><img alt="iOS App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&amp;q=75"/>
+<p align="center"><img alt="iOS App下載" src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg"/>
 </p>
 <p align="center"><em>iOS App下載</em>
 </p>
-<p align="center"><img alt="Android App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&amp;q=75"/>
+<p align="center"><img alt="Android App下載" src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg"/>
 </p>
 <p align="center"><em>Android App下載</em>
 </p>]]></content>
@@ -3658,7 +3650,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/ahel/202612150266.aspx</id>
     <title><![CDATA[傷口難癒竟是細菌築隱形堡壘　台大醫院新技術3分鐘現形]]></title>
-    <updated>2026-12-15T20:21:09.212431+00:00</updated>
+    <updated>2026-12-15T21:25:28.545031+00:00</updated>
     <author>
       <name>沈佩瑤</name>
     </author>
@@ -3685,7 +3677,7 @@
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&amp;q=75"/>
+<p align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"/>
 </p>
 <p align="center"><img alt="google news" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&amp;q=75"/>
 </p>
@@ -3695,11 +3687,11 @@
 </p>
 <p>下載中央社「一手新聞」APP，即時掌握最新消息
 </p>
-<p align="center"><img alt="iOS App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&amp;q=75"/>
+<p align="center"><img alt="iOS App下載" src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg"/>
 </p>
 <p align="center"><em>iOS App下載</em>
 </p>
-<p align="center"><img alt="Android App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&amp;q=75"/>
+<p align="center"><img alt="Android App下載" src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg"/>
 </p>
 <p align="center"><em>Android App下載</em>
 </p>]]></content>
@@ -3714,7 +3706,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/asoc/202612150287.aspx</id>
     <title><![CDATA[新北永和氣爆受傷消防員脫離險境　蔣根煌允全力協助]]></title>
-    <updated>2026-12-15T20:21:09.212431+00:00</updated>
+    <updated>2026-12-15T21:25:28.545031+00:00</updated>
     <author>
       <name>王鴻國</name>
     </author>
@@ -3735,7 +3727,7 @@
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&amp;q=75"/>
+<p align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"/>
 </p>
 <p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&amp;q=75"/>
 </p>
@@ -3743,11 +3735,11 @@
 </p>
 <p>下載中央社「一手新聞」APP，即時掌握最新消息
 </p>
-<p align="center"><img alt="iOS App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&amp;q=75"/>
+<p align="center"><img alt="iOS App下載" src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg"/>
 </p>
 <p align="center"><em>iOS App下載</em>
 </p>
-<p align="center"><img alt="Android App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&amp;q=75"/>
+<p align="center"><img alt="Android App下載" src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg"/>
 </p>
 <p align="center"><em>Android App下載</em>
 </p>]]></content>
@@ -3760,7 +3752,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/asoc/202612150284.aspx</id>
     <title><![CDATA[金門正副議長選舉　檢警調攜手查賄守護乾淨選風]]></title>
-    <updated>2026-12-15T20:21:09.212431+00:00</updated>
+    <updated>2026-12-15T21:25:28.545031+00:00</updated>
     <author>
       <name>吳玟嶸</name>
     </author>
@@ -3783,7 +3775,7 @@
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&amp;q=75"/>
+<p align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"/>
 </p>
 <p align="center"><img alt="google news" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&amp;q=75"/>
 </p>
@@ -3793,11 +3785,11 @@
 </p>
 <p>下載中央社「一手新聞」APP，即時掌握最新消息
 </p>
-<p align="center"><img alt="iOS App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&amp;q=75"/>
+<p align="center"><img alt="iOS App下載" src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg"/>
 </p>
 <p align="center"><em>iOS App下載</em>
 </p>
-<p align="center"><img alt="Android App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&amp;q=75"/>
+<p align="center"><img alt="Android App下載" src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg"/>
 </p>
 <p align="center"><em>Android App下載</em>
 </p>]]></content>
@@ -3811,7 +3803,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/asoc/202612150276.aspx</id>
     <title><![CDATA[歌詞涉抄襲朱德庸作品遭起訴　熱狗北院出庭否認犯罪]]></title>
-    <updated>2026-12-15T20:21:09.212431+00:00</updated>
+    <updated>2026-12-15T21:25:28.545031+00:00</updated>
     <author>
       <name>李念庭</name>
     </author>
@@ -3850,7 +3842,7 @@
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&amp;q=75"/>
+<p align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"/>
 </p>
 <p align="center"><img alt="google news" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&amp;q=75"/>
 </p>
@@ -3860,11 +3852,11 @@
 </p>
 <p>下載中央社「一手新聞」APP，即時掌握最新消息
 </p>
-<p align="center"><img alt="iOS App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&amp;q=75"/>
+<p align="center"><img alt="iOS App下載" src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg"/>
 </p>
 <p align="center"><em>iOS App下載</em>
 </p>
-<p align="center"><img alt="Android App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&amp;q=75"/>
+<p align="center"><img alt="Android App下載" src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg"/>
 </p>
 <p align="center"><em>Android App下載</em>
 </p>]]></content>
@@ -3878,7 +3870,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/asoc/202612150268.aspx</id>
     <title><![CDATA[台中男2個多月交通違規29件 涉竊安全帽遭逮送辦]]></title>
-    <updated>2026-12-15T20:21:09.212431+00:00</updated>
+    <updated>2026-12-15T21:25:28.545031+00:00</updated>
     <author>
       <name>趙麗妍</name>
     </author>
@@ -3899,7 +3891,7 @@
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&amp;q=75"/>
+<p align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"/>
 </p>
 <p align="center"><img alt="google news" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&amp;q=75"/>
 </p>
@@ -3909,11 +3901,11 @@
 </p>
 <p>下載中央社「一手新聞」APP，即時掌握最新消息
 </p>
-<p align="center"><img alt="iOS App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&amp;q=75"/>
+<p align="center"><img alt="iOS App下載" src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg"/>
 </p>
 <p align="center"><em>iOS App下載</em>
 </p>
-<p align="center"><img alt="Android App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&amp;q=75"/>
+<p align="center"><img alt="Android App下載" src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg"/>
 </p>
 <p align="center"><em>Android App下載</em>
 </p>]]></content>
@@ -3928,7 +3920,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/asoc/202612150260.aspx</id>
     <title><![CDATA[助國寶集團總裁朱國榮潛逃　遊艇業者二審改判刑1年]]></title>
-    <updated>2026-12-15T20:21:09.212431+00:00</updated>
+    <updated>2026-12-15T21:25:28.545031+00:00</updated>
     <author>
       <name>劉世怡</name>
     </author>
@@ -3957,7 +3949,7 @@
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&amp;q=75"/>
+<p align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"/>
 </p>
 <p align="center"><img alt="google news" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&amp;q=75"/>
 </p>
@@ -3967,11 +3959,11 @@
 </p>
 <p>下載中央社「一手新聞」APP，即時掌握最新消息
 </p>
-<p align="center"><img alt="iOS App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&amp;q=75"/>
+<p align="center"><img alt="iOS App下載" src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg"/>
 </p>
 <p align="center"><em>iOS App下載</em>
 </p>
-<p align="center"><img alt="Android App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&amp;q=75"/>
+<p align="center"><img alt="Android App下載" src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg"/>
 </p>
 <p align="center"><em>Android App下載</em>
 </p>]]></content>
@@ -3985,7 +3977,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/asoc/202612150230.aspx</id>
     <title><![CDATA[屏東縣議員當選人、萬巒鄉長林國順涉賄　羈押禁見]]></title>
-    <updated>2026-12-15T20:21:09.212431+00:00</updated>
+    <updated>2026-12-15T21:25:28.545031+00:00</updated>
     <author>
       <name>黃郁菁</name>
     </author>
@@ -4006,7 +3998,7 @@
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&amp;q=75"/>
+<p align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"/>
 </p>
 <p align="center"><img alt="google news" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&amp;q=75"/>
 </p>
@@ -4016,11 +4008,11 @@
 </p>
 <p>下載中央社「一手新聞」APP，即時掌握最新消息
 </p>
-<p align="center"><img alt="iOS App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&amp;q=75"/>
+<p align="center"><img alt="iOS App下載" src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg"/>
 </p>
 <p align="center"><em>iOS App下載</em>
 </p>
-<p align="center"><img alt="Android App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&amp;q=75"/>
+<p align="center"><img alt="Android App下載" src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg"/>
 </p>
 <p align="center"><em>Android App下載</em>
 </p>]]></content>
@@ -4037,7 +4029,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/asoc/202612150225.aspx</id>
     <title><![CDATA[林宸佑涉共諜案二度獲交保　橋檢認形成國安破口提抗告]]></title>
-    <updated>2026-12-15T20:21:09.212431+00:00</updated>
+    <updated>2026-12-15T21:25:28.545031+00:00</updated>
     <author>
       <name>張已亷</name>
     </author>
@@ -4062,7 +4054,7 @@
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&amp;q=75"/>
+<p align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"/>
 </p>
 <p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&amp;q=75"/>
 </p>
@@ -4070,11 +4062,11 @@
 </p>
 <p>下載中央社「一手新聞」APP，即時掌握最新消息
 </p>
-<p align="center"><img alt="iOS App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&amp;q=75"/>
+<p align="center"><img alt="iOS App下載" src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg"/>
 </p>
 <p align="center"><em>iOS App下載</em>
 </p>
-<p align="center"><img alt="Android App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&amp;q=75"/>
+<p align="center"><img alt="Android App下載" src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg"/>
 </p>
 <p align="center"><em>Android App下載</em>
 </p>]]></content>
@@ -4090,7 +4082,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/asoc/202612150219.aspx</id>
     <title><![CDATA[林宸佑涉共諜案更裁70萬交保科技監控　檢提抗告]]></title>
-    <updated>2026-12-15T20:21:09.212431+00:00</updated>
+    <updated>2026-12-15T21:25:28.545031+00:00</updated>
     <author>
       <name>洪學廣</name>
     </author>
@@ -4121,7 +4113,7 @@
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&amp;q=75"/>
+<p align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"/>
 </p>
 <p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&amp;q=75"/>
 </p>
@@ -4129,11 +4121,11 @@
 </p>
 <p>下載中央社「一手新聞」APP，即時掌握最新消息
 </p>
-<p align="center"><img alt="iOS App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&amp;q=75"/>
+<p align="center"><img alt="iOS App下載" src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg"/>
 </p>
 <p align="center"><em>iOS App下載</em>
 </p>
-<p align="center"><img alt="Android App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&amp;q=75"/>
+<p align="center"><img alt="Android App下載" src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg"/>
 </p>
 <p align="center"><em>Android App下載</em>
 </p>]]></content>
@@ -4147,7 +4139,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/asoc/202612150216.aspx</id>
     <title><![CDATA[桃園分署拍賣PS5吸44組競標　拍定價高於官方建議價]]></title>
-    <updated>2026-12-15T20:21:09.212431+00:00</updated>
+    <updated>2026-12-15T21:25:28.545031+00:00</updated>
     <author>
       <name>吳睿騏</name>
     </author>
@@ -4166,7 +4158,7 @@
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&amp;q=75"/>
+<p align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"/>
 </p>
 <p align="center"><img alt="google news" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&amp;q=75"/>
 </p>
@@ -4176,11 +4168,11 @@
 </p>
 <p>下載中央社「一手新聞」APP，即時掌握最新消息
 </p>
-<p align="center"><img alt="iOS App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&amp;q=75"/>
+<p align="center"><img alt="iOS App下載" src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg"/>
 </p>
 <p align="center"><em>iOS App下載</em>
 </p>
-<p align="center"><img alt="Android App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&amp;q=75"/>
+<p align="center"><img alt="Android App下載" src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg"/>
 </p>
 <p align="center"><em>Android App下載</em>
 </p>]]></content>
@@ -4193,7 +4185,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/aloc/202612150307.aspx</id>
     <title><![CDATA[基隆里長陳建平就職前病逝 妻：丈夫一生最想為民服務]]></title>
-    <updated>2026-12-15T20:21:09.212431+00:00</updated>
+    <updated>2026-12-15T21:25:28.545031+00:00</updated>
     <author>
       <name>王朝鈺</name>
     </author>
@@ -4216,7 +4208,7 @@
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&amp;q=75"/>
+<p align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"/>
 </p>
 <p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&amp;q=75"/>
 </p>
@@ -4224,11 +4216,11 @@
 </p>
 <p>下載中央社「一手新聞」APP，即時掌握最新消息
 </p>
-<p align="center"><img alt="iOS App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&amp;q=75"/>
+<p align="center"><img alt="iOS App下載" src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg"/>
 </p>
 <p align="center"><em>iOS App下載</em>
 </p>
-<p align="center"><img alt="Android App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&amp;q=75"/>
+<p align="center"><img alt="Android App下載" src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg"/>
 </p>
 <p align="center"><em>Android App下載</em>
 </p>]]></content>
@@ -4243,7 +4235,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/aloc/202612150293.aspx</id>
     <title><![CDATA[台中耶誕嘉年華遭批淘寶貨 市府：燈飾為原創]]></title>
-    <updated>2026-12-15T20:21:09.212431+00:00</updated>
+    <updated>2026-12-15T21:25:28.545031+00:00</updated>
     <author>
       <name>郝雪卿</name>
     </author>
@@ -4262,7 +4254,7 @@
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&amp;q=75"/>
+<p align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"/>
 </p>
 <p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&amp;q=75"/>
 </p>
@@ -4270,11 +4262,11 @@
 </p>
 <p>下載中央社「一手新聞」APP，即時掌握最新消息
 </p>
-<p align="center"><img alt="iOS App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&amp;q=75"/>
+<p align="center"><img alt="iOS App下載" src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg"/>
 </p>
 <p align="center"><em>iOS App下載</em>
 </p>
-<p align="center"><img alt="Android App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&amp;q=75"/>
+<p align="center"><img alt="Android App下載" src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg"/>
 </p>
 <p align="center"><em>Android App下載</em>
 </p>]]></content>
@@ -4290,7 +4282,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/aloc/202612150286.aspx</id>
     <title><![CDATA[馬管處迎晨曦活動　馬祖最高峰壁山迎元旦曙光]]></title>
-    <updated>2026-12-15T20:21:09.212431+00:00</updated>
+    <updated>2026-12-15T21:25:28.545031+00:00</updated>
     <author>
       <name>潘欣彤</name>
     </author>
@@ -4319,7 +4311,7 @@
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&amp;q=75"/>
+<p align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"/>
 </p>
 <p align="center"><img alt="google news" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&amp;q=75"/>
 </p>
@@ -4329,11 +4321,11 @@
 </p>
 <p>下載中央社「一手新聞」APP，即時掌握最新消息
 </p>
-<p align="center"><img alt="iOS App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&amp;q=75"/>
+<p align="center"><img alt="iOS App下載" src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg"/>
 </p>
 <p align="center"><em>iOS App下載</em>
 </p>
-<p align="center"><img alt="Android App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&amp;q=75"/>
+<p align="center"><img alt="Android App下載" src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg"/>
 </p>
 <p align="center"><em>Android App下載</em>
 </p>]]></content>
@@ -4348,7 +4340,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/aloc/202612150278.aspx</id>
     <title><![CDATA[連江縣油品聯合稽查　未發現囤貨或短缺情形]]></title>
-    <updated>2026-12-15T20:21:09.212431+00:00</updated>
+    <updated>2026-12-15T21:25:28.545031+00:00</updated>
     <author>
       <name>潘欣彤</name>
     </author>
@@ -4367,7 +4359,7 @@
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&amp;q=75"/>
+<p align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"/>
 </p>
 <p align="center"><img alt="google news" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&amp;q=75"/>
 </p>
@@ -4377,11 +4369,11 @@
 </p>
 <p>下載中央社「一手新聞」APP，即時掌握最新消息
 </p>
-<p align="center"><img alt="iOS App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&amp;q=75"/>
+<p align="center"><img alt="iOS App下載" src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg"/>
 </p>
 <p align="center"><em>iOS App下載</em>
 </p>
-<p align="center"><img alt="Android App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&amp;q=75"/>
+<p align="center"><img alt="Android App下載" src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg"/>
 </p>
 <p align="center"><em>Android App下載</em>
 </p>]]></content>
@@ -4397,7 +4389,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/aloc/202612150262.aspx</id>
     <title><![CDATA[盧秀燕卸任後動向 鄭照新：先凝聚共識再重建信心]]></title>
-    <updated>2026-12-15T20:21:09.212431+00:00</updated>
+    <updated>2026-12-15T21:25:28.545031+00:00</updated>
     <author>
       <name>郝雪卿</name>
     </author>
@@ -4416,7 +4408,7 @@
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&amp;q=75"/>
+<p align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"/>
 </p>
 <p align="center"><img alt="google news" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&amp;q=75"/>
 </p>
@@ -4426,11 +4418,11 @@
 </p>
 <p>下載中央社「一手新聞」APP，即時掌握最新消息
 </p>
-<p align="center"><img alt="iOS App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&amp;q=75"/>
+<p align="center"><img alt="iOS App下載" src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg"/>
 </p>
 <p align="center"><em>iOS App下載</em>
 </p>
-<p align="center"><img alt="Android App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&amp;q=75"/>
+<p align="center"><img alt="Android App下載" src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg"/>
 </p>
 <p align="center"><em>Android App下載</em>
 </p>]]></content>
@@ -4445,7 +4437,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/aloc/202612150256.aspx</id>
     <title><![CDATA[上海主團參訪動物園　園方：最快1月中移交白手長臂猿]]></title>
-    <updated>2026-12-15T20:21:09.212431+00:00</updated>
+    <updated>2026-12-15T21:25:28.545031+00:00</updated>
     <author>
       <name>葉蓁芸</name>
     </author>
@@ -4464,7 +4456,7 @@
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&amp;q=75"/>
+<p align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"/>
 </p>
 <p align="center"><img alt="google news" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&amp;q=75"/>
 </p>
@@ -4474,11 +4466,11 @@
 </p>
 <p>下載中央社「一手新聞」APP，即時掌握最新消息
 </p>
-<p align="center"><img alt="iOS App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&amp;q=75"/>
+<p align="center"><img alt="iOS App下載" src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg"/>
 </p>
 <p align="center"><em>iOS App下載</em>
 </p>
-<p align="center"><img alt="Android App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&amp;q=75"/>
+<p align="center"><img alt="Android App下載" src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg"/>
 </p>
 <p align="center"><em>Android App下載</em>
 </p>]]></content>
@@ -4498,7 +4490,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/aloc/202612150246.aspx</id>
     <title><![CDATA[桃園長者圓夢計畫809人參與　7項體適能指標進步]]></title>
-    <updated>2026-12-15T20:21:09.212431+00:00</updated>
+    <updated>2026-12-15T21:25:28.545031+00:00</updated>
     <author>
       <name>吳睿騏</name>
     </author>
@@ -4519,7 +4511,7 @@
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&amp;q=75"/>
+<p align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"/>
 </p>
 <p align="center"><img alt="google news" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&amp;q=75"/>
 </p>
@@ -4529,11 +4521,11 @@
 </p>
 <p>下載中央社「一手新聞」APP，即時掌握最新消息
 </p>
-<p align="center"><img alt="iOS App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&amp;q=75"/>
+<p align="center"><img alt="iOS App下載" src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg"/>
 </p>
 <p align="center"><em>iOS App下載</em>
 </p>
-<p align="center"><img alt="Android App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&amp;q=75"/>
+<p align="center"><img alt="Android App下載" src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg"/>
 </p>
 <p align="center"><em>Android App下載</em>
 </p>]]></content>
@@ -4547,7 +4539,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/aloc/202612150245.aspx</id>
     <title><![CDATA[竹市115年公共建設獲9獎　校舍古蹟公園各有亮點]]></title>
-    <updated>2026-12-15T20:21:09.212431+00:00</updated>
+    <updated>2026-12-15T21:25:28.545031+00:00</updated>
     <author>
       <name>魯鋼駿</name>
     </author>
@@ -4572,7 +4564,7 @@
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&amp;q=75"/>
+<p align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"/>
 </p>
 <p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&amp;q=75"/>
 </p>
@@ -4580,11 +4572,11 @@
 </p>
 <p>下載中央社「一手新聞」APP，即時掌握最新消息
 </p>
-<p align="center"><img alt="iOS App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&amp;q=75"/>
+<p align="center"><img alt="iOS App下載" src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg"/>
 </p>
 <p align="center"><em>iOS App下載</em>
 </p>
-<p align="center"><img alt="Android App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&amp;q=75"/>
+<p align="center"><img alt="Android App下載" src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg"/>
 </p>
 <p align="center"><em>Android App下載</em>
 </p>]]></content>
@@ -4599,7 +4591,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/aloc/202612150215.aspx</id>
     <title><![CDATA[六福村設高齡狐獴覓食設施　引導自然磨短指甲]]></title>
-    <updated>2026-12-15T20:21:09.212431+00:00</updated>
+    <updated>2026-12-15T21:25:28.545031+00:00</updated>
     <author>
       <name>郭宣彣</name>
     </author>
@@ -4620,7 +4612,7 @@
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&amp;q=75"/>
+<p align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"/>
 </p>
 <p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&amp;q=75"/>
 </p>
@@ -4628,11 +4620,11 @@
 </p>
 <p>下載中央社「一手新聞」APP，即時掌握最新消息
 </p>
-<p align="center"><img alt="iOS App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&amp;q=75"/>
+<p align="center"><img alt="iOS App下載" src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg"/>
 </p>
 <p align="center"><em>iOS App下載</em>
 </p>
-<p align="center"><img alt="Android App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&amp;q=75"/>
+<p align="center"><img alt="Android App下載" src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg"/>
 </p>
 <p align="center"><em>Android App下載</em>
 </p>]]></content>
@@ -4644,7 +4636,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/acul/202612150310.aspx</id>
     <title><![CDATA[維也納柏林首席獨奏家合奏團訪台　7人編制音色百變]]></title>
-    <updated>2026-12-15T20:21:09.212431+00:00</updated>
+    <updated>2026-12-15T21:25:28.545031+00:00</updated>
     <author>
       <name>趙靜瑜</name>
     </author>
@@ -4673,7 +4665,7 @@
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&amp;q=75"/>
+<p align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"/>
 </p>
 <p align="center"><img alt="google news" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&amp;q=75"/>
 </p>
@@ -4683,11 +4675,11 @@
 </p>
 <p>下載中央社「一手新聞」APP，即時掌握最新消息
 </p>
-<p align="center"><img alt="iOS App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&amp;q=75"/>
+<p align="center"><img alt="iOS App下載" src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg"/>
 </p>
 <p align="center"><em>iOS App下載</em>
 </p>
-<p align="center"><img alt="Android App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&amp;q=75"/>
+<p align="center"><img alt="Android App下載" src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg"/>
 </p>
 <p align="center"><em>Android App下載</em>
 </p>]]></content>
@@ -4702,7 +4694,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/acul/202612155004.aspx</id>
     <title><![CDATA[【文化普拉斯】文化＋發表「島嶼文化事」　書店人守住閱讀溫度]]></title>
-    <updated>2026-12-15T20:21:09.212431+00:00</updated>
+    <updated>2026-12-15T21:25:28.545031+00:00</updated>
     <content type="html"><![CDATA[<p>主持人：邱祖胤／中央社主任記者 與談人：廖志峰／允晨文化發行人、民樂書坊主人 洪沛澤／現流冊店負責人 林潔珊／現流冊店店長
 </p>
 <p align="center"><img alt="中央社「文化＋雙週報」發表《島嶼文化事．藝文的複調》電子書，允晨文化發行人暨民樂書坊主人廖志峰、現流冊店負責人洪沛澤與店長林潔珊同台對談，暢談出版與獨立書店的經營甘苦。中央社記者謝佳璋攝 115年11月19日" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261215%2F2000x1557_wmky_55182499940_0.jpg&amp;q=75"/>
@@ -4724,17 +4716,17 @@
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&amp;q=75"/>
+<p align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"/>
 </p>
 <p>選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 </p>
 <p>下載中央社「一手新聞」APP，即時掌握最新消息
 </p>
-<p align="center"><img alt="iOS App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&amp;q=75"/>
+<p align="center"><img alt="iOS App下載" src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg"/>
 </p>
 <p align="center"><em>iOS App下載</em>
 </p>
-<p align="center"><img alt="Android App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&amp;q=75"/>
+<p align="center"><img alt="Android App下載" src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg"/>
 </p>
 <p align="center"><em>Android App下載</em>
 </p>]]></content>
@@ -4747,7 +4739,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/acul/202612150209.aspx</id>
     <title><![CDATA[台文館開展吉訶德大人的文學冒險　探尋西班牙塞萬提斯影響]]></title>
-    <updated>2026-12-15T20:21:09.212431+00:00</updated>
+    <updated>2026-12-15T21:25:28.545031+00:00</updated>
     <author>
       <name>張榮祥</name>
     </author>
@@ -4774,7 +4766,7 @@
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&amp;q=75"/>
+<p align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"/>
 </p>
 <p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&amp;q=75"/>
 </p>
@@ -4782,11 +4774,11 @@
 </p>
 <p>下載中央社「一手新聞」APP，即時掌握最新消息
 </p>
-<p align="center"><img alt="iOS App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&amp;q=75"/>
+<p align="center"><img alt="iOS App下載" src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg"/>
 </p>
 <p align="center"><em>iOS App下載</em>
 </p>
-<p align="center"><img alt="Android App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&amp;q=75"/>
+<p align="center"><img alt="Android App下載" src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg"/>
 </p>
 <p align="center"><em>Android App下載</em>
 </p>]]></content>
@@ -4800,7 +4792,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/acul/202612150068.aspx</id>
     <title><![CDATA[書寫越南媳婦與台灣婆婆　阮氏秋芳獲移民工文學獎首獎]]></title>
-    <updated>2026-12-15T20:21:09.212431+00:00</updated>
+    <updated>2026-12-15T21:25:28.545031+00:00</updated>
     <author>
       <name>邱祖胤</name>
     </author>
@@ -4825,7 +4817,7 @@
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&amp;q=75"/>
+<p align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"/>
 </p>
 <p align="center"><img alt="google news" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&amp;q=75"/>
 </p>
@@ -4835,11 +4827,11 @@
 </p>
 <p>下載中央社「一手新聞」APP，即時掌握最新消息
 </p>
-<p align="center"><img alt="iOS App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&amp;q=75"/>
+<p align="center"><img alt="iOS App下載" src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg"/>
 </p>
 <p align="center"><em>iOS App下載</em>
 </p>
-<p align="center"><img alt="Android App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&amp;q=75"/>
+<p align="center"><img alt="Android App下載" src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg"/>
 </p>
 <p align="center"><em>Android App下載</em>
 </p>]]></content>
@@ -4853,7 +4845,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/acul/202612150057.aspx</id>
     <title><![CDATA[空總建築加油文化基地　邀建築與跨域團隊閱讀城市]]></title>
-    <updated>2026-12-15T20:21:09.212431+00:00</updated>
+    <updated>2026-12-15T21:25:28.545031+00:00</updated>
     <author>
       <name>邱祖胤</name>
     </author>
@@ -4876,7 +4868,7 @@
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&amp;q=75"/>
+<p align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"/>
 </p>
 <p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&amp;q=75"/>
 </p>
@@ -4884,11 +4876,11 @@
 </p>
 <p>下載中央社「一手新聞」APP，即時掌握最新消息
 </p>
-<p align="center"><img alt="iOS App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&amp;q=75"/>
+<p align="center"><img alt="iOS App下載" src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg"/>
 </p>
 <p align="center"><em>iOS App下載</em>
 </p>
-<p align="center"><img alt="Android App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&amp;q=75"/>
+<p align="center"><img alt="Android App下載" src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg"/>
 </p>
 <p align="center"><em>Android App下載</em>
 </p>]]></content>
@@ -4901,7 +4893,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/acul/202612140252.aspx</id>
     <title><![CDATA[國際大師鋼琴藝術節十年耕耘　新秀頻登國際舞台奪獎]]></title>
-    <updated>2026-12-15T20:21:09.212431+00:00</updated>
+    <updated>2026-12-15T21:25:28.545031+00:00</updated>
     <author>
       <name>趙靜瑜</name>
     </author>
@@ -4926,7 +4918,7 @@
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&amp;q=75"/>
+<p align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"/>
 </p>
 <p align="center"><img alt="google news" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&amp;q=75"/>
 </p>
@@ -4936,11 +4928,11 @@
 </p>
 <p>下載中央社「一手新聞」APP，即時掌握最新消息
 </p>
-<p align="center"><img alt="iOS App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&amp;q=75"/>
+<p align="center"><img alt="iOS App下載" src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg"/>
 </p>
 <p align="center"><em>iOS App下載</em>
 </p>
-<p align="center"><img alt="Android App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&amp;q=75"/>
+<p align="center"><img alt="Android App下載" src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg"/>
 </p>
 <p align="center"><em>Android App下載</em>
 </p>]]></content>
@@ -4954,7 +4946,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/acul/202612140247.aspx</id>
     <title><![CDATA[文總WE ARE開播5週年 首攜手總統府、中職推聯名帽T]]></title>
-    <updated>2026-12-15T20:21:09.212431+00:00</updated>
+    <updated>2026-12-15T21:25:28.545031+00:00</updated>
     <author>
       <name>王寶兒</name>
     </author>
@@ -4975,7 +4967,7 @@
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&amp;q=75"/>
+<p align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"/>
 </p>
 <p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&amp;q=75"/>
 </p>
@@ -4983,11 +4975,11 @@
 </p>
 <p>下載中央社「一手新聞」APP，即時掌握最新消息
 </p>
-<p align="center"><img alt="iOS App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&amp;q=75"/>
+<p align="center"><img alt="iOS App下載" src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg"/>
 </p>
 <p align="center"><em>iOS App下載</em>
 </p>
-<p align="center"><img alt="Android App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&amp;q=75"/>
+<p align="center"><img alt="Android App下載" src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg"/>
 </p>
 <p align="center"><em>Android App下載</em>
 </p>]]></content>
@@ -5005,7 +4997,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/acul/202612140066.aspx</id>
     <title><![CDATA[文化部預告修文資法　提高保存誘因、擴大公私協力]]></title>
-    <updated>2026-12-15T20:21:09.212431+00:00</updated>
+    <updated>2026-12-15T21:25:28.545031+00:00</updated>
     <author>
       <name>趙靜瑜</name>
     </author>
@@ -5032,7 +5024,7 @@
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&amp;q=75"/>
+<p align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"/>
 </p>
 <p align="center"><img alt="google news" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&amp;q=75"/>
 </p>
@@ -5042,11 +5034,11 @@
 </p>
 <p>下載中央社「一手新聞」APP，即時掌握最新消息
 </p>
-<p align="center"><img alt="iOS App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&amp;q=75"/>
+<p align="center"><img alt="iOS App下載" src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg"/>
 </p>
 <p align="center"><em>iOS App下載</em>
 </p>
-<p align="center"><img alt="Android App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&amp;q=75"/>
+<p align="center"><img alt="Android App下載" src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg"/>
 </p>
 <p align="center"><em>Android App下載</em>
 </p>]]></content>
@@ -5060,7 +5052,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/acul/202612140022.aspx</id>
     <title><![CDATA[颱風延期半年 紙風車368藝術工程重返花蓮連演3天]]></title>
-    <updated>2026-12-15T20:21:09.212431+00:00</updated>
+    <updated>2026-12-15T21:25:28.545031+00:00</updated>
     <author>
       <name>趙靜瑜</name>
     </author>
@@ -5083,7 +5075,7 @@
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&amp;q=75"/>
+<p align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"/>
 </p>
 <p align="center"><img alt="google news" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&amp;q=75"/>
 </p>
@@ -5093,11 +5085,11 @@
 </p>
 <p>下載中央社「一手新聞」APP，即時掌握最新消息
 </p>
-<p align="center"><img alt="iOS App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&amp;q=75"/>
+<p align="center"><img alt="iOS App下載" src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg"/>
 </p>
 <p align="center"><em>iOS App下載</em>
 </p>
-<p align="center"><img alt="Android App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&amp;q=75"/>
+<p align="center"><img alt="Android App下載" src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg"/>
 </p>
 <p align="center"><em>Android App下載</em>
 </p>]]></content>
@@ -5113,7 +5105,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/aspt/202612150300.aspx</id>
     <title><![CDATA[黃世堯變「快咖」新北U18跑關鍵分　頻遭觸身球曝原因]]></title>
-    <updated>2026-12-15T20:21:09.212431+00:00</updated>
+    <updated>2026-12-15T21:25:28.545031+00:00</updated>
     <author>
       <name>謝靜雯</name>
     </author>
@@ -5140,7 +5132,7 @@
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&amp;q=75"/>
+<p align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"/>
 </p>
 <p align="center"><img alt="google news" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&amp;q=75"/>
 </p>
@@ -5150,11 +5142,11 @@
 </p>
 <p>下載中央社「一手新聞」APP，即時掌握最新消息
 </p>
-<p align="center"><img alt="iOS App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&amp;q=75"/>
+<p align="center"><img alt="iOS App下載" src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg"/>
 </p>
 <p align="center"><em>iOS App下載</em>
 </p>
-<p align="center"><img alt="Android App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&amp;q=75"/>
+<p align="center"><img alt="Android App下載" src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg"/>
 </p>
 <p align="center"><em>Android App下載</em>
 </p>]]></content>
@@ -5168,7 +5160,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/aspt/202612150343.aspx</id>
     <title><![CDATA[美國職業足球大聯盟MVP　梅西三連霸創紀錄]]></title>
-    <updated>2026-12-15T20:21:09.212431+00:00</updated>
+    <updated>2026-12-15T21:25:28.545031+00:00</updated>
     <author>
       <name>陳正健</name>
     </author>
@@ -5181,17 +5173,17 @@
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&amp;q=75"/>
+<p align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"/>
 </p>
 <p>選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 </p>
 <p>下載中央社「一手新聞」APP，即時掌握最新消息
 </p>
-<p align="center"><img alt="iOS App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&amp;q=75"/>
+<p align="center"><img alt="iOS App下載" src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg"/>
 </p>
 <p align="center"><em>iOS App下載</em>
 </p>
-<p align="center"><img alt="Android App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&amp;q=75"/>
+<p align="center"><img alt="Android App下載" src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg"/>
 </p>
 <p align="center"><em>Android App下載</em>
 </p>]]></content>
@@ -5205,7 +5197,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/aspt/202612150291.aspx</id>
     <title><![CDATA[新北U18藍隊勝彰化　吳昊翔守備控球狀況多教頭再提醒]]></title>
-    <updated>2026-12-15T20:21:09.212431+00:00</updated>
+    <updated>2026-12-15T21:25:28.545031+00:00</updated>
     <author>
       <name>謝靜雯</name>
     </author>
@@ -5230,7 +5222,7 @@
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&amp;q=75"/>
+<p align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"/>
 </p>
 <p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&amp;q=75"/>
 </p>
@@ -5238,11 +5230,11 @@
 </p>
 <p>下載中央社「一手新聞」APP，即時掌握最新消息
 </p>
-<p align="center"><img alt="iOS App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&amp;q=75"/>
+<p align="center"><img alt="iOS App下載" src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg"/>
 </p>
 <p align="center"><em>iOS App下載</em>
 </p>
-<p align="center"><img alt="Android App下載" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&amp;q=75"/>
+<p align="center"><img alt="Android App下載" src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg"/>
 </p>
 <p align="center"><em>Android App下載</em>
 </p>]]></content>

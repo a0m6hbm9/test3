@@ -3702,7 +3702,7 @@ At the international level, democracies are being weakened by the asymmetry betw
 
 *2022-04-01 06:00｜更新：2022-12-25 14:37｜Arzu Geybullayeva*
 
-<div align="center"><img src="https://i3.wp.com/globalvoices.org/wp-content/uploads/2022/03/IMG_1652.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://globalvoices.org/wp-content/uploads/2022/03/IMG_1652.png"></div>
 
 伊斯坦堡：「俄人反戰」慈善音樂會（照片由作者提供）
 

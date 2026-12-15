@@ -30,6 +30,14 @@ Around 1,000 prisoners were exchanged on Tuesday, with more expected in coming d
 
 
 ---
+### Windsor Castle hosts silent disco as King seeks 'hand of friendship' for the lonely
+
+*2026-12-15 19:11*
+
+King Charles says too many people will feel isolated and lonely at Christmas.
+
+
+---
 ### Point at which humans can no longer keep pace with AI has begun, Anthropic says
 
 *2026-12-15 18:02*
@@ -38,11 +46,11 @@ Co-founder Jack Clark says the so-called "singularity" - which has long been pre
 
 
 ---
-### Millions of drivers face possible payment delays after car finance compensation scheme axed
+### Grooming gang victim 'prosecuted rather than protected', inquiry hears
 
-*2026-12-15 16:46*
+*2026-12-15 17:24*
 
-An estimated 19 million complaints are affected with the average payout to drivers expected to be around £829 per mis-sold agreement.
+A grooming gang victim says she was "raped more times than she can count"
 
 
 ---
@@ -56,25 +64,17 @@ Names, phone numbers, email and home addresses are thought to have been infiltra
 ---
 ### Pre-Christmas Tube strikes called off after talks
 
-*2026-12-15 19:15*
+*2026-12-15 20:44*
 
 Two 24-hour Tube strikes planned for later this week are called off, after talks between TfL and the RMT union.
 
 
 ---
-### Grooming gang victim 'prosecuted rather than protected', inquiry hears
+### Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive
 
-*2026-12-15 17:24*
+*2026-12-15 19:32*
 
-A grooming gang victim says she was "raped more times than she can count"
-
-
----
-### Windsor Castle hosts silent disco as King seeks 'hand of friendship' for the lonely
-
-*2026-12-15 19:11*
-
-King Charles says too many people will feel isolated and lonely at Christmas.
+The museum that houses the Italian Renaissance masterpiece will increase daily admissions while hiking ticket prices.
 
 
 ---
@@ -118,6 +118,22 @@ Burnham's first meeting with Xi seemed to signal that Britain is ready for a mor
 
 
 ---
+### Two officers suspended over attacks footage claims
+
+*2026-12-15 18:22*
+
+Two constables are being investigated criminally for misconduct in public office, as well as for gross misconduct.
+
+
+---
+### Millions of drivers face possible payment delays after car finance compensation scheme axed
+
+*2026-12-15 16:46*
+
+An estimated 19 million complaints are affected with the average payout to drivers expected to be around £829 per mis-sold agreement.
+
+
+---
 ### Burnham insists UK stance on Russia over Ukraine unchanged after 'strategic defeat' row
 
 *2026-12-15 17:00*
@@ -131,22 +147,6 @@ Former PM Boris Johnson has criticised Burnham for saying Britain does not seek 
 *2026-12-15 16:49*
 
 European ministers have voted to develop plans for a regional space programme without the help of Nasa and SpaceX.
-
-
----
-### AfD premier plans office to organise 'remigration' from eastern German state
-
-*2026-12-15 17:02*
-
-Ulrich Siegmund announces a string of policies including the highly contentious migrant plan in first speech as Saxony-Anhalt leader.
-
-
----
-### Clare Balding named as new Desert Island Discs presenter
-
-*2026-12-15 13:04*
-
-The presenter will take over from Lauren Laverne, who recently stepped down, in the new year.
 
 
 ---
@@ -166,11 +166,11 @@ Channel 4 said it was "conscious of the potential impact" of the film on sexual 
 
 
 ---
-### Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive
+### Clare Balding named as new Desert Island Discs presenter
 
-*2026-12-15 19:32*
+*2026-12-15 13:04*
 
-The museum that houses the Italian Renaissance masterpiece will increase daily admissions while hiking ticket prices.
+The presenter will take over from Lauren Laverne, who recently stepped down, in the new year.
 
 
 ---
