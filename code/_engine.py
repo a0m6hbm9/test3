@@ -1047,6 +1047,16 @@ async def process_item(ctx, client, item):
         item["content_html"] = sd_content
 
 
+def _soup_html(soup):
+    # BeautifulSoup/lxml 序列化片段會包 <html><body>，Atom content 要 HTML fragment：
+    # 抽返 body 入面內容（2026-12-15 生成 feeds 多個源 100/100 篇 wrapper 實證——
+    # 清理層剔走 wrapper 之後圖片最佳化再包返）
+    body_tag = soup.body
+    if body_tag is not None:
+        return "".join(str(node) for node in body_tag.contents)
+    return str(soup)
+
+
 def _merge_hd_fallback(hd_html, sd_html):
     # 高清版個別圖失敗（仲係原圖 URL）就用返省流版張圖；兩邊圖順序一致（同一批原圖、同一去重）
     if not hd_html or not sd_html:
@@ -1060,7 +1070,7 @@ def _merge_hd_fallback(hd_html, sd_html):
         sd_src = sd_img.get("src") or ""
         if hd_src != sd_src and not any(m in hd_src for m in ("wsrv.nl", "weserv", "i3.wp.com")) and any(m in sd_src for m in ("wsrv.nl", "weserv", "i3.wp.com")):
             hd_img["src"] = sd_src
-    return str(hd_soup)
+    return _soup_html(hd_soup)
 
 
 def _drop_empty_paras(soup):
@@ -1079,7 +1089,7 @@ async def optimize_item_images(ctx, client, item, width=800, fixed_q=None, recor
         for img_tag in soup.find_all("img"):
             img_tag.decompose()
         _drop_empty_paras(soup)
-        item["content_html"] = str(soup)
+        item["content_html"] = _soup_html(soup)
         return
     soup = BeautifulSoup(body, "lxml")
     semaphore = asyncio.Semaphore(4)
@@ -1178,7 +1188,7 @@ async def optimize_item_images(ctx, client, item, width=800, fixed_q=None, recor
             if isinstance(r, Exception):
                 ctx.log("⚠️", f"圖片處理異常（{type(r).__name__}: {r}）")
         _drop_empty_paras(soup)
-        item["content_html"] = str(soup)
+        item["content_html"] = _soup_html(soup)
 
 
 ITEM_CONCURRENCY = max(4, detect_cpu_cores())
@@ -1322,7 +1332,7 @@ def _xml_img_captions(body):
         em.string = alt
         cap.append(em)
         host.insert_after(cap)
-    return str(soup)
+    return _soup_html(soup)
 
 
 def _drop_vibes_items(ctx, items):

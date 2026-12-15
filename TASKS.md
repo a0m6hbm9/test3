@@ -327,3 +327,9 @@
 - tvbrics 標題尾綴（`| TV BRICS, 日期 | TV BRICS`）入 `_TITLE_RULES`。
 - 全樹模擬 5438 篇：md-link 殘留 78→0、dialog／wrapper marker 全零。
 - 193 測試 OK。注：呢批改動喺 CI run `49570451080`（`ec3215ad`）完成前唔 push（會令該輪 stale-skip），CI 落地後 rebase 再推並覆驗新 feeds。
+
+### 第八輪追加四（2026-12-15）：生成 feeds wrapper 根因（清理層剔走又被包返）
+
+- CI run `49570451080`（`ec3215ad`）成功落地（feeds commit `d693a7a1`），但生成 feeds 驗證揪到：多個源 100/100 篇仲有 `<html><body>`——清理層（`81d9880c`）剔走 wrapper 之後，`optimize_item_images` 用 `BeautifulSoup(..., "lxml")` 再 `str(soup)` 序列化，lxml 將片段包返做完整文件。
+- 修復：新增 `_soup_html()` 抽返 body 內容做 fragment，套用到全部 4 個序列化點（省流／高清圖片最佳化、`_merge_hd_fallback`、`_xml_img_captions`）。
+- 195 測試 OK（新增 SoupFragmentTests）。state DB 只存 URL 唔存內容，下輪 CI 重新生成即全清，唔使遷移。

@@ -3475,3 +3475,28 @@ class MarkdownLinkCleanupTests(unittest.TestCase):
         for bad in ("欢迎来到联合国", "全球视野", "搜索", "语言", "菜单", "##"):
             self.assertNotIn(bad, out)
         self.assertIn("儿童凶杀率是全球平均水平三倍多", out)
+
+
+class SoupFragmentTests(unittest.TestCase):
+    def test_soup_html_extracts_fragment(self):
+        # lxml 序列化會包 <html><body>，Atom content 要 fragment（2026-12-15 生成 feeds 實證）
+        try:
+            import _engine
+            from bs4 import BeautifulSoup
+        except Exception:
+            self.skipTest("_engine deps not installed")
+        soup = BeautifulSoup("<p>abc</p><p><img src=\"https://e.com/a.jpg\"></p>", "lxml")
+        out = _engine._soup_html(soup)
+        self.assertNotIn("<html", out)
+        self.assertNotIn("<body", out)
+        self.assertIn("<p>abc</p>", out)
+
+    def test_xml_img_captions_no_wrapper(self):
+        try:
+            import _engine
+        except Exception:
+            self.skipTest("_engine deps not installed")
+        body = '<p><img src="https://e.com/a.jpg" alt="測試圖說文字"></p><p>正文內容，長度足夠二十個字以上。</p>'
+        out = _engine._xml_img_captions(body)
+        self.assertNotIn("<html", out)
+        self.assertIn("測試圖說文字", out)
