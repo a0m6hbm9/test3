@@ -1492,7 +1492,7 @@ RNZ / News / 中文 / 精选新闻
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3114284%2Fellerslie-26
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--4_7F3GUp--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JLQFOI_amy_williams_profile_tight_2026_png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--4_7F3GUp--/w_32/f_auto/q_auto:eco/4JLQFOI_amy_williams_profile_tight_2026_png?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--1HzN9fqV--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JJ0EDM_Lok_Fung_Lorrence_Li_jpg&q=75" alt="Ellerslie double-murder trial begins"></div><p align="center"><em>Ellerslie double-murder trial begins</em></p>
 
@@ -1862,7 +1862,7 @@ RNZ / News / 中文 / 精选新闻
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3067742
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--4_7F3GUp--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JLQFOI_amy_williams_profile_tight_2026_png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--4_7F3GUp--/w_32/f_auto/q_auto:eco/4JLQFOI_amy_williams_profile_tight_2026_png?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--jsExG5Kw--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JHUHES_policy_guide_hero_immigration_png&q=75" alt="Clearcut photos of a New Zealand Residence Application form, an Air New Zealand plane and an airport International arrivals sign sit on a pastel blue to pink background."></div><p align="center"><em>Clearcut photos of a New Zealand Residence Application form, an Air New Zealand plane and an airport International arrivals sign sit on a pastel blue to pink background.</em></p>
 

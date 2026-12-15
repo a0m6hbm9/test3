@@ -1,3 +1,169 @@
+### 在酒吧女服务员杯里下药 24岁警员知法犯法被判监11个月
+
+*2026-12-15 21:16｜8world*
+
+摘要：一名24岁警员在克拉码头一间酒吧与女服务员喝酒聊天时，趁对方离开座位，将一颗含有抗焦虑药物阿普唑仑的药丸放入她的酒杯中。
+
+女服务员察觉异物后质问被告，被告企图利用警员身份掩盖罪行，警方接获通报后赶到现场，在他身上搜出类似药丸，并将他逮捕。
+
+被告承认一项企图以毒药致伤，以及一项妨碍司法公正的控状，最终被判坐牢11个月。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/whatsapp_image_2026-12-15_at_9.15.21_pm.jpeg?w=800&ssl=1&quality=75" alt="一名24岁警员偷偷在酒吧女服务员的酒杯中下药，事情败露后还企图利用警员身份逃避刑责。（图：iStock）"></div>
+
+一名24岁警员偷偷在酒吧女服务员的酒杯中下药，事情败露后还企图利用警员身份逃避刑责。（图：iStock）
+
+一名24岁警员偷偷在酒吧女服务员的酒杯中下药，事情败露后还企图利用警员身份逃避刑责。
+
+被告Mohammad Umar Sulaiman承认一项企图以毒药致伤，以及一项妨碍司法公正的控状，最终被判坐牢11个月。
+
+亚洲新闻台CNA报道，被告是特别行动指挥部的一名警长，受害者则是一名27岁的缅甸女子，案发时正在克拉码头的Cuba Libre Cafe & Bar担任服务员，正接受在职培训。
+
+案情显示，被告于2025年2月11日与亲友聚会后，与友人到酒吧喝酒。午夜过后，友人先行离开，被告则邀请女服务员与他喝酒。
+
+女服务员获得经理批准后答应了被告的邀请，并用自己带的干净酒杯与被告喝酒。
+
+在招待其他客人的间隙，女服务员与被告喝酒聊天，被告也向她倾诉心事，并透露自己是一名警员。
+
+然而，被告却趁女服务员离开桌子时，伺机在她的酒杯中放入一颗黄色药丸。
+
+约凌晨1点10分，女服务员回到桌边，与被告碰杯后喝了一口酒，随即发现杯中有类似灰尘的异物，由于酒吧环境昏暗，女服务员把东西捞出来仔细查看，发现竟是一颗黄色药丸。
+
+女服务员质问被告，被告却立即否认，装作毫不知情，还搬出自己的警员身份，声称会处理此事。
+
+女服务员按照被告的指示交出药丸并倒掉剩余的酒，但也将事情原委告知经理和保安。
+
+经理随后报警，警方到场后，在被告身上搜出另外三颗类似的黄色药丸，并将他逮捕。
+
+经检验，药丸含有《毒药法令》所列的阿普唑仑（alprazolam）。这是一种用于治疗焦虑症的处方药，副作用包括嗜睡、肌肉协调能力下降和记忆力受损。
+
+被告承认通过Telegram购买药丸，也知道自己的行为很可能对女服务员造成伤害。
+
+被告被捕后，自称有自杀倾向，因此被转介到心理卫生学院接受评估。
+
+被告当天也被调离前线岗位，并被禁止携带武器。
+
+控方要求判被告坐牢12至16个月，指他滥用了受害者对执法人员的信任。
+
+辩方则求情称，被告案发时年仅22岁，涉案药丸原本是被告自行服用、用来缓解抑郁症的药物。受害者并未受到伤害，被告也对自己的行为感到悔恨和羞愧，因此要求判监12周。
+
+法官形容被告的行为“可耻”，并指出镇静剂与酒精混合可能造成严重后果。
+
+“要不是受害者保持警觉，她至少会受到药物影响，甚至可能面对更严重的后果。”
+
+法官也指出，被告公然滥用警员身份企图逃避刑责，损害了新加坡警察部队的良好声誉。
+
+不过，法官也考虑到被告年轻且没有犯罪记录，最终判他坐牢11个月。
+
+企图以毒药致伤的罪名一旦成立，可被判监最长十年，以及罚款或鞭刑。妨碍司法公正罪的最高刑罚则是监禁七年，或罚款，或两者兼施。
+
+新加坡警察部队答复CNA询问时表示，警方迅速对Mohammad Umar Sulaiman展开调查，并立即将他调离前线岗位，改派行政工作。
+
+他目前已被停职，警方将对他展开内部纪律程序。
+
+发言人强调，警员必须奉公守法，任何触犯法律的警员都将受到严厉处置。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797321054-image.jpg%3Fitok%3DaUbZov-v&q=75" alt="20261215 trump xi g20"></div><p align="center"><em>20261215 trump xi g20</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797312702-image.jpg%3Fitok%3DU-namxVr&q=75" alt="20261215_pm_at_g20_dinner_ver2"></div><p align="center"><em>20261215_pm_at_g20_dinner_ver2</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fvlcsnap-2026-12-14-21h59m01s830.png%3Fitok%3DdvpXdTkK&q=75" alt="狮城有约 | 做体检是买安心还是浪费钱？医生：项目和频率因人而异"></div><p align="center"><em>狮城有约 | 做体检是买安心还是浪费钱？医生：项目和频率因人而异</em></p>
+
+標籤：坐牢、jail、下药、drug
+
+
+---
+### 让救护车穿过首席部长车队受罚 印度警员上诉被驳回
+
+*2026-12-15 21:17｜8world*
+
+摘要：印度卡纳塔克邦一名警员因让救护车穿过首席部长车队受罚，高等法院驳回其异议申请。
+
+事件发生于2024年12月班加罗尔；当局指他未立即通知控制室，给车队造成不便。
+
+法院称，紧急车辆须优先通行，但警员安保管理仍须警惕；行政法庭9月15日维持处分，扣发一年加薪。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/web_3.png?w=800&ssl=1&quality=75" alt="印度一名警员因允许一辆救护车穿过首席部长车队而受罚。（图：新德里电视台）"></div>
+
+印度一名警员因允许一辆救护车穿过首席部长车队而受罚。（图：新德里电视台）
+
+印度卡纳塔克邦（ Karnataka ）一名警员因允许一辆救护车穿过首席部长车队而受罚，他之后对处罚提出异议，但高等法院驳回其申请。
+
+新德里电视台（ NDTV ）报道，这起事件于 2024 年 12 月，在班加罗尔（ Bengaluru ）的一个路段发生。
+
+事发时，时任首席部长西达拉迈亚（ Siddaramaiah ）的车队正沿预定路线行驶。
+
+在首席部长的车队到达涉事路段时，警员拉维钱德拉 ·K （ Ravichandra K ）让一辆救护车优先通行。他因未立即通知控制室而受到处罚。
+
+当局指出，他的举动给首席部长车队造成不便，因此启动纪律程序。
+
+拉维钱德拉辩称，现场的军方人员移除了路障，允许救护车通过。他也指出，救护车司机在调查中也表示，车上载有病人。
+
+法院表示，紧急车辆必须优先通行，但警务人员在管理安保安排时也必须保持警惕。
+
+法院也指出，拉维钱德拉事发时有机会通知控制室却未这么做，也未声称缺乏立即传达信息所需的设备或时间，因此所有事实表明，他在事发时并不勤勉。
+
+卡纳塔克邦行政法庭（ State Administrative Tribunal ）于 9 月 15 日维持对拉维钱德拉的纪律处分命令，并因其涉嫌疏忽而扣发他一年的年度加薪。
+
+標籤：印度、India、卡纳塔克邦、Karnataka、警员、police、救护车、ambulance
+
+
+---
+### 峇淡岛拟扩建国际渡轮码头 应对国际旅客人数增长
+
+*2026-12-15 20:59｜8world*
+
+摘要：印尼峇淡岛计划扩建峇淡中心国际渡轮码头，以应付日益增加的国际旅客，并缩短通关等候时间。
+
+当局将扩大入境和出境检查区及登船等候区，使各区可容纳约600名旅客，入境区的自动通关闸门也将增至十个。
+
+当局也将增设哺乳室、儿童游乐区和无障碍通道，并推广网上订票及自助购票服务，让旅客通行更加顺畅。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/image-5bf7d386.jpg?w=800&ssl=1&quality=75" alt="峇淡中心国际渡轮码头。（图：安塔拉通讯社）"></div>
+
+峇淡中心国际渡轮码头。（图：安塔拉通讯社）
+
+印度尼西亚峇淡岛计划扩建峇淡中心国际渡轮码头，以应付不断增加的国际旅客，并缩短通关等候时间。
+
+《安塔拉通讯社》报道，印尼峇淡岛管理局表示，当局正扩大码头的入境检查区，预计可容纳约600名旅客。
+
+当局也将增设五个自动通关闸门，使入境区的自动通关闸门增加到十个。
+
+下一阶段的工程将扩大出境检查区和登船等候区，让这些设施也能容纳约600名旅客。工程预计明年1月动工，6月底完成。
+
+当局也将改善码头设施，包括增设闭路电视、哺乳室、儿童游乐区和无障碍通道。
+
+码头也将进一步推广网上订票和自助购票机，并在登船时扫描船票，让旅客通行更加顺畅。
+
+当局表示，希望通过提升码头设施和服务，加强峇淡岛作为国际海上交通枢纽和旅游门户的地位。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797321054-image.jpg%3Fitok%3DaUbZov-v&q=75" alt="20261215 trump xi g20"></div><p align="center"><em>20261215 trump xi g20</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797312702-image.jpg%3Fitok%3DU-namxVr&q=75" alt="20261215_pm_at_g20_dinner_ver2"></div><p align="center"><em>20261215_pm_at_g20_dinner_ver2</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
+
+狮城有约 | 做体检是买安心还是浪费钱？医生：项目和频率因人而异
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fvlcsnap-2026-12-14-21h59m01s830.png%3Fitok%3DdvpXdTkK&q=75" alt="狮城有约 | 做体检是买安心还是浪费钱？医生：项目和频率因人而异"></div>
+
+標籤：峇淡岛、扩建、渡轮码头、batam、expand、ferry
+
+
+---
 ### 颜金勇明以总理特使身份出席泰国王太后火化典礼
 
 *2026-12-15 19:58｜8world*
@@ -12,7 +178,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fdesign_untitled_24.png%3Fitok%3DegG-u_CW&q=75" alt="美联社在今天（15日）下午开始的线上直播中注明，泰国已故王太后诗丽吉（Queen Sirikit）的皇家火化仪式为期五天。（图：YouTube/美联社）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/design_untitled_24.png?w=800&ssl=1&quality=75" alt="美联社在今天（15日）下午开始的线上直播中注明，泰国已故王太后诗丽吉（Queen Sirikit）的皇家火化仪式为期五天。（图：YouTube/美联社）"></div>
 
 美联社在今天（15日）下午开始的线上直播中注明，泰国已故王太后诗丽吉（Queen Sirikit）的皇家火化仪式为期五天。（图：YouTube/美联社）
 
@@ -38,7 +204,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F09%2Fwhatsapp-image-2026-11-09-at-10.21.25-pm.jpeg%3Fitok%3Dn_WVtQht&q=75" alt="新柔长堤。（图：叶衍娴）"></div><p align="center"><em>新柔长堤。（图：叶衍娴）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/09/whatsapp-image-2026-11-09-at-10.21.25-pm.jpeg?w=800&ssl=1&quality=75" alt="新柔长堤。（图：叶衍娴）"></div><p align="center"><em>新柔长堤。（图：叶衍娴）</em></p>
 
 万名在新加坡工作的马国人，通过自愿缴纳公积金的方式，持续累积退休储蓄。
 
@@ -49,6 +215,8 @@
 这场交流会由大马驻新加坡最高专员拿汀巴杜卡阿妮占开幕，他也在会上向参与者介绍雇员公积金局的产品、福利及服务，并安排现场咨询服务。
 
 据报道，雇员公积金局将继续与在海外工作的马国人交流，鼓励他们做好退休规划。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
 標籤：马来西亚、Malaysia、雇员公积金局、EPF、越堤族、退休储蓄、Retirement Savings
 
@@ -70,7 +238,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F2026-12-04t123454z_1709566531_rc2v8oahy1l3_rtrmadp_3_tesla-autonomous-europe-france.jpg%3Fitok%3Dx6IL9bia&q=75" alt="一名特斯拉车主在斯洛伐克首都布拉迪斯拉发体验全自动驾驶。（图：路透社）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/2026-12-04t123454z_1709566531_rc2v8oahy1l3_rtrmadp_3_tesla-autonomous-europe-france.jpg?w=800&ssl=1&quality=75" alt="一名特斯拉车主在斯洛伐克首都布拉迪斯拉发体验全自动驾驶。（图：路透社）"></div>
 
 一名特斯拉车主在斯洛伐克首都布拉迪斯拉发体验全自动驾驶。（图：路透社）
 
@@ -90,6 +258,8 @@
 
 消息传出后，特斯拉股价在盘前交易中上涨2.4%。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
+
 標籤：特斯拉、TESLA、欧盟、辅助驾驶系统、assisted driving、European Union
 
 
@@ -108,7 +278,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F27%2F2025-10-27_15h21_25.png%3Fitok%3DWhLASisL&q=75" alt="泰国王太后诗丽吉逝世。（图：法新社）"></div><p align="center"><em>泰国王太后诗丽吉逝世。（图：法新社）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/27/2025-10-27_15h21_25.png?w=800&ssl=1&quality=75" alt="泰国王太后诗丽吉逝世。（图：法新社）"></div><p align="center"><em>泰国王太后诗丽吉逝世。（图：法新社）</em></p>
 
 泰国已故王太后诗丽吉的火葬典礼明天（16日）在曼谷举行，来自15个国家的王室成员和政府高官将出席，包括我国副总理颜金勇。
 
@@ -121,6 +291,8 @@
 为了方便民众参与，曼谷的地铁将提供免费乘车服务。
 
 泰国王太后诗丽吉是在去年10月24日逝世，享年93岁。泰国随后展开一年的哀悼期。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
 標籤：王太后诗丽吉、火葬、颜金勇、Queen Sirikit、cremation
 
@@ -140,7 +312,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fistock-2201919489.jpg%3Fitok%3DuD_OSTqr&q=75" alt="本地一家电子零件供应商为节省成本，擅自更改生产工序，导致戴森四款V系列无线吸尘器的故障率大幅上升。（示意图：iStock）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/istock-2201919489.jpg?w=800&ssl=1&quality=75" alt="本地一家电子零件供应商为节省成本，擅自更改生产工序，导致戴森四款V系列无线吸尘器的故障率大幅上升。（示意图：iStock）"></div>
 
 本地一家电子零件供应商为节省成本，擅自更改生产工序，导致戴森四款V系列无线吸尘器的故障率大幅上升。（示意图：iStock）
 
@@ -176,6 +348,8 @@
 
 部分运输及返工费用仍有待确认，诉讼费及判决前利息等事项也尚待处理。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
+
 標籤：戴森、吸尘器、新加坡国际商业法庭、SICC、vacuum cleaner、Dyson
 
 
@@ -194,7 +368,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fp2iq6wu73rp2dnq6wrc2bg6gxe.jpg%3Fitok%3DLWbvKeLS&q=75" alt="示意图。（图：路透社）"></div><p align="center"><em>示意图。（图：路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/p2iq6wu73rp2dnq6wrc2bg6gxe.jpg?w=800&ssl=1&quality=75" alt="示意图。（图：路透社）"></div><p align="center"><em>示意图。（图：路透社）</em></p>
 
 香港黄金交易所计划在荃湾设立容量达500吨的黄金仓库，并建议政府在北部都会区发展黄金产业园区，提升竞争力。
 
@@ -206,55 +380,9 @@
 
 张德熙也建议政府兴建大型黄金储存设施，让更多黄金资产留在香港，进一步提升香港作为国际黄金交易中心的地位。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
+
 標籤：黄金、Gold、Hong Kong、香港
-
-
----
-### 中国大陆官员罕见访台出席年度论坛 上海台办正副主任被拒入境
-
-*2026-12-15 19:07｜8world*
-
-摘要：上海副市长卢山等大陆官员15日罕见访台，将出席台北主办的年度双城论坛。
-
-台湾禁止上海市台办正副主任出席，是论坛2010年创办以来首次，引发争议。
-
-北京指台北阻碍交流；台湾陆委会驳斥，称已批准约100名代表赴台。双方16日预计签署时尚和交通合作协议。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fweb_2.png%3Fitok%3DlOBc7tRH&q=75" alt="上海副市长卢山及其他中国大陆官员罕见访问台湾。（图：法新社）"></div>
-
-上海副市长卢山及其他中国大陆官员罕见访问台湾。（图：法新社）
-
-尽管北京指责台北当局阻碍两岸交流，上海副市长卢山及其他中国大陆官员仍罕见访问台湾，并将出席由台北市政府主办的年度论坛。不过，台湾禁止上海市台湾事务办公室正副主任出席论坛，引发争议。
-
-法新社报道，自 2016 年民进党赢得台湾总统选举后，中国大陆便中断与台湾的高层接触。民进党则不接受中国大陆对台湾的主权主张。
-
-据报道，这是论坛自 2010 年创办以来，首次有上海市台湾事务办公室正副主任被禁止出席。
-
-这项论坛每年轮流在上海和台北举行，上海市台湾事务办公室副主任李骁东也曾出席 2024 年在台北举行的论坛。
-
-台北市政府表示，论坛是目前两岸仅存的直接交流平台。
-
-报道也指出，中国大陆官员今天（ 15 日）抵达台湾时，机场外有民众抗议。
-
-中国国务院台湾事务办公室发言人朱凤莲上星期在北京举行的记者会上，指责台北当局 “ 蓄意设置多重障碍 “ ，阻碍论坛进行。
-
-她也表示，目前两岸城市交流的障碍，完全在于民进党当局。
-
-不过，台湾政府的大陆委员会驳斥有关指责，并表示已批准约 100 名代表团成员赴台出席活动。
-
-台陆委员会发言人梁文杰说，既然副市长能够赴台，就没有必要过度关注一两名特定人士无法出席的问题。
-
-这次为期两天的访问，正值台湾上个月底举行地方选举之后。选举期间，台北曾警告北京试图影响选民，但北京否认有关指控。
-
-卢山今天将与国民党籍台北市长蒋万安出席欢迎晚宴。
-
-双方明天（ 16 日）将举行一日城市论坛，预计签署协议，推动时尚行业及交通领域的合作。
-
-標籤：中国、China、台湾、Taiwan、上海、Shanghai、论坛、forum
 
 
 ---
@@ -275,78 +403,6 @@
 我国迎来有记录以来最热的12月上半月，平均气温达29.1摄氏度，比2024年创下的纪录还要高出1摄氏度。 新加坡气象署今天（15日）回复《8视界新闻网》询问时表示，根据气象观测站的数据，12月1日到14日的平均气温为29.1摄氏度，创下历来12月同期最高纪录。 此前的纪录是在2024年创下的，当时的平均气温为28.1摄氏度。 根据气象署数据，12月的长期平均气温为26.8摄氏度，不过上半个月的天气一般比下半月炎热。 今年12月首14天，有十天的全岛最高气温达到35摄氏度或以上，其中以11日的35.8摄氏度最高。 此外，今年11月也是我国有记录以来第二炎热的11月，平均气温达28.1摄氏度，比长期平均气温高出0.9摄氏度。 气象署表示，虽然目前正出现厄尔尼诺现象，但这一现象在12月份对我国气温的影响较小。 近几个星期季候风风势有时较弱，加上一些日子只有局部地区出现阵雨，可能是我国近期天气较热的原因。 自11月底盛行东北季候风以来，我国大部分日子的午后都出现雷阵雨。今年11月的全岛平均降雨量为280.5毫米，略低于284.3毫米的长期平均水平。 这个月首14天的全岛平均降雨量则为110.7毫米，相当于12月份长期平均降雨量的约35%。 气象署预计，这周接下来几天的每日最高气温介于32到34摄氏度。
 
 標籤：国家环境局、新加坡气象署
-
-
----
-### 以色列耶路撒冷高楼失火 53人获救其中23人送院
-
-*2026-12-15 18:43｜8world*
-
-摘要：以色列耶路撒冷一栋20层高楼发生火患，53人获救，其中23人送院治疗，两人伤势严重。
-
-两名消防员为保护受困者，脱下自己的呼吸装置让他们使用，结果因吸入浓烟而受轻伤。
-
-火患从大楼地下室烧起，火势沿电缆竖井向上蔓延。当局发现，涉事大楼自2016年以来就没有有效的消防安全批准文件。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fisrael_fire.jpg%3Fitok%3D9mIbqKNo&q=75" alt="以色列耶路撒冷高楼失火，53人获救其中23人送院。（图：路透社/X/@ALONM01）"></div>
-
-以色列耶路撒冷高楼失火，53人获救其中23人送院。（图：路透社/X/@ALONM01）
-
-以色列耶路撒冷一栋高楼发生火患，53人获救，其中23人被送院治疗，两名消防员也因吸入浓烟而受轻伤。
-
-《美联社》报道，以色列消防与救援局发表文告说，一栋20层高楼昨晚（14日）发生火患，火势已到今天（15日）上午完全受控。
-
-当局表示，23名送院者当中，两人伤势严重、四人伤势中等，其余伤势轻微。
-
-两名消防员在疏散受困者时，为了保护他们免受浓烟影响，脱下自己的呼吸装置让他们使用，结果因吸入浓烟而受轻伤。
-
-当局表示，火患从大楼的地下室烧起，火势沿着电缆竖井蔓延到楼上。
-
-一名参与救援行动的消防员透露，起火点位于大楼地下三层的一个电气柜。
-
-消防局查阅相关记录后发现，涉事大楼自2016年以来就没有有效的消防安全批准文件。
-
-標籤：火患、fire、Israel、以色列
-
-
----
-### 日本法院裁定海外同性婚姻有效 尼崎市政府提出上诉
-
-*2026-12-15 18:19｜8world*
-
-摘要：日本尼崎市政府15日上诉，反对家事法院裁定两名女性海外同性婚姻在当地具法律效力。
-
-神户家事法院尼崎支部1日裁定，市长须受理这对2018年在法国结婚伴侣的婚姻申报。
-
-律师团队称，这是日本首例按户籍法承认海外同性婚姻有效的判决；日本最高法院明年3月24日将就同性婚姻问题开庭。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fweb_1.png%3Fitok%3DDHBwhEF9&q=75" alt="法籍Coralie Watanabe-Prosper与其日本伴侣Rei Watanabe-Prosper。（图：路透社）"></div>
-
-法籍Coralie Watanabe-Prosper与其日本伴侣Rei Watanabe-Prosper。（图：路透社）
-
-日本尼崎市一家家事法院近日裁定，两名女性在海外缔结的婚姻具有法律效力。尼崎市政府今天（ 15 日）就这项具有里程碑意义的法院裁决提出上诉。
-
-路透社报道，尼崎市政府表示，考虑到这项裁决对日本户籍制度的潜在影响，该市在咨询中央政府后提出上诉。发言人也指出，上诉程序的时间表尚未确定。
-
-据报道，神户家事法院（ Kobe Family Court ）尼崎支部于本月 1 日裁定，日籍的 Rei Watanabe-Prosper 与其法国伴侣 Coralie Watanabe-Prosper 的婚姻根据当地法律具有效力，市长须受理这项婚姻申报。
-
-这对伴侣于 2018 年在法国结婚，并在 2023 年因尼崎市政府拒绝受理她们在居住地法国提交的婚姻申报，而起诉该市政府。
-
-这对伴侣的法律团队表示，这项裁决看来是日本首例根据户籍法承认在海外进行的同性婚姻合法且有效的判决。
-
-日本是七国集团中唯一不承认同性婚姻的国家，而这项裁决并没有为其他法院确立具有约束力的先例。
-
-在日本六所高等法院中，已有五所裁定，将同性伴侣排除在婚姻之外属于违宪。最高法院于上星期三（ 9 日）表示，将在明年 3 月 24 日就此问题举行听证会。
-
-標籤：日本、Japan、同性婚姻、same sex marriage、法国、France
 
 
 ---
@@ -398,39 +454,17 @@
 
 非礼罪一旦罪成，可被判监禁最长三年、罚款、鞭刑，或任何多项刑法兼施。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F02%2F11%2Fcrime.jpg%3Fitok%3DSNvGjW9B&q=75" alt="涉坎贝拉通道非礼女子 37岁男子当天被捕明天面控"></div><p align="center"><em>涉坎贝拉通道非礼女子 37岁男子当天被捕明天面控</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F15%2Fsingapore-police-arresting-handcuffs-2_0.png%3Fitok%3DA7kJklUT&q=75" alt="组屋楼下非礼女子 21岁男同天被捕明面控"></div><p align="center"><em>组屋楼下非礼女子 21岁男同天被捕明面控</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F141843.jpg%3Fitok%3DM9jELvRL&q=75" alt="F1演唱会强抱陌生女子 英国男非礼罪成罚款5000元"></div><p align="center"><em>F1演唱会强抱陌生女子 英国男非礼罪成罚款5000元</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2023%2F09%2F27%2Fmolest.jpg%3Fitok%3D73G39CuX&q=75" alt="迷恋女性腰部频偷拍和非礼 自闭少年被令入住少年之家"></div><p align="center"><em>迷恋女性腰部频偷拍和非礼 自闭少年被令入住少年之家</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
+
 標籤：非礼、坐牢、赔偿、molest、outrage of modesty、jail、compensation
-
-
----
-### 泰国批准向外国游客征收约17新元入境费
-
-*2026-12-15 18:05｜8world*
-
-泰国政府批准向外国游客征收450泰铢，约相等于17新元的入境费。《彭博社》报道，泰国政府发言人表示，这项收费措施今天（15日）获内阁批准，并将在《皇家公报》公布180天后正式生效。这笔入境费是一次性收费，有效期为30天，初期将适用于乘飞机入境的外国游客，并在一年后扩大涵盖经陆路和海路入境的旅客。持有工作准证的外国人、过境旅客，以及两岁或以下的儿童则将豁免。预计，这项收费每年可为泰国带来149亿泰铢，约相等于4亿3900万美元的收入，用于改善旅游基础设施，并为外国游客提供保险保障，同时减轻政府的财政负担。
-
-摘要：泰国政府批准向外国游客征收450泰铢（约17新元）的入境费，将在《皇家公报》公布180天后生效。
-
-新收费初期适用于乘飞机入境的外国游客，一年后扩大至陆路和海路入境旅客。持工作准证者、过境旅客及两岁或以下儿童可获豁免。
-
-新措施预计每年带来149亿泰铢收入，用于改善旅游基础设施、为外国游客提供保险保障，以及减轻政府财政负担。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Ffdalybinbbnifn3tn5d25p2bpi.jpg%3Fitok%3DYLsScAWB&q=75" alt="泰国。（图：路透社）"></div><p align="center"><em>泰国。（图：路透社）</em></p>
-
-泰国政府批准向外国游客征收450泰铢，约相等于17新元的入境费。
-
-《彭博社》报道，泰国政府发言人表示，这项收费措施今天（15日）获内阁批准，并将在《皇家公报》公布180天后正式生效。
-
-这笔入境费是一次性收费，有效期为30天，初期将适用于乘飞机入境的外国游客，并在一年后扩大涵盖经陆路和海路入境的旅客。
-
-持有工作准证的外国人、过境旅客，以及两岁或以下的儿童则将豁免。
-
-预计，这项收费每年可为泰国带来149亿泰铢，约相等于4亿3900万美元的收入，用于改善旅游基础设施，并为外国游客提供保险保障，同时减轻政府的财政负担。
-
-標籤：入境费、entry fee、泰国、外国游客、foreign tourists、Thailand
 
 
 ---
@@ -438,7 +472,11 @@
 
 *2026-12-15 16:07｜许凯菱*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.omnycontent.com%2Fd%2Fclips%2F7740012e-e1bd-4f85-81c4-a7f50047134a%2Fe8f12ed4-5e65-4c37-9e86-a8400057488f%2F83c0ee60-fbf1-4d94-a443-b52100b5b361%2Fimage.jpg%3Ft%3D1797332552%26size%3DMedium&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fimg_1678.jpg%3Fitok%3D1TOTOdLn&q=75" alt="新加坡人道援助行动展开首个救援项目，投入逾20万元援助卡萨居民。（图：许凯菱）"></div>
+
+新加坡人道援助行动展开首个救援项目，投入逾20万元援助卡萨居民。（图：许凯菱）
+
+<div align="center"><img src="https://i3.wp.com/www.omnycontent.com/d/clips/7740012e-e1bd-4f85-81c4-a7f50047134a/e8f12ed4-5e65-4c37-9e86-a8400057488f/83c0ee60-fbf1-4d94-a443-b52100b5b361/image.jpg?w=800&ssl=1&quality=75"></div>
 
 新加坡人道援助行动展开首个联合救援项目，投入超过20万元，为卡萨居民提供冬季救援物资。
 
@@ -450,7 +488,7 @@
 
 “尽管新加坡远在千里之外，我们仍将发出一道光芒，让人们看到，距离绝不应成为我们关怀他人的界限。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fimg_1674.jpg%3Fitok%3DvVK8TAr5&q=75" alt="新加坡人道援助行动展开首个救援项目，投入逾20万元援助卡萨居民。（图：许凯菱）"></div><p align="center"><em>新加坡人道援助行动展开首个救援项目，投入逾20万元援助卡萨居民。（图：许凯菱）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fimg_1674.jpg%3Fitok%3DvVK8TAr5&q=75" alt="新加坡人道援助行动展开首个救援项目，投入逾20万元援助卡萨居民。（图：许凯菱）"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fimg_1667.jpg%3Fitok%3DIGYwa39E&q=75" alt="新加坡人道援助行动展开首个救援项目，投入逾20万元援助卡萨居民。（图：许凯菱）"></div>
 
@@ -508,6 +546,8 @@
 
 Immigration & Checkpoints Authority
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
+
 標籤：兀兰关卡、电子烟、漏税香烟、移民关卡局、Immigration & Checkpoints Authority
 
 
@@ -542,6 +582,8 @@ Immigration & Checkpoints Authority
 
 这些贝壳经过清洗和晒干后，会被装入特制钢笼，再沿着海岸设置，形成生态防波堤，减弱海浪对海岸线的冲击。 新科大也说，这些富含碳酸钙的贝壳，也能为牡蛎幼体和其他海洋生物提供附着和生长的环境。 研究团队也将采用由太阳能供电的低压直流电技术，促使海水中的矿物质在钢笼表面形成类似石灰岩的保护层，减缓钢笼腐蚀，同时为海洋生物创造有利的生长环境。 我国约有七成的海岸线受到海堤和防波堤等设施保护。研究团队希望通过生态礁，为现有的海岸防护设施提供补充。 团队已获得多家餐饮业者和酒店的支持，至今已收集到一公吨的贝壳。适逢佳节的到来，团队希望有更多餐饮业者响应号召，将废弃贝壳回收再利用。 “公众、学校和社区团体也可报名成为义工，协助收集、清洗和处理贝壳，为应对气候变化尽一份力。”
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
+
 標籤：新科大、贝壳、海鲜、新科大气候适应中心
 
 
@@ -560,13 +602,15 @@ Immigration & Checkpoints Authority
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fdesign_untitled_23.png%3Fitok%3DQPOWUKBM&q=75" alt="失踪男子Lim Ang Eng。（图：新加坡警察部队）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/design_untitled_23.png?w=800&ssl=1&quality=75" alt="失踪男子Lim Ang Eng。（图：新加坡警察部队）"></div>
 
 失踪男子Lim Ang Eng。（图：新加坡警察部队）
 
 一名80岁老翁从昨天（14日）起下落不明。警方呼吁民众留意，协助寻找男子下落。警方今天（15日）发文告表示，老翁Lim Ang Eng最后一次现身是在兀兰6道第679座组屋一带。他当时身穿深蓝色马球衫（polo t-shirt）和蓝色长裤。若公众得知老翁所在位置，可通过24小时警方热线1800-255-0000或线上平台 www.police.gov.sg/i-witness 提供线索。
 
 appeal for information
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
 標籤：寻人启事、失踪、missing person、兀兰6道、Woodlands Avenue 6、appeal for information
 
@@ -608,6 +652,8 @@ appeal for information
 
 下来三个月将登场的大型会展活动还包括：亚细安旅游交流展TRAVEX 2027（2027年1月20日至21日）、新加坡太空峰会（2027年2月25日至26日）以及2027年第42届亚太眼科学会大会（2027年3月18日至21日）。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
+
 標籤：游客、新加坡旅游局、Singapore Tourism Board
 
 
@@ -626,7 +672,7 @@ appeal for information
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F09%2F17%2Fstatecourts_cna_file.jpg%3Fitok%3DAJ6cahE3&q=75" alt="国家法院。（图：亚洲新闻台）"></div><p align="center"><em>国家法院。（图：亚洲新闻台）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/09/17/statecourts_cna_file.jpg?w=800&ssl=1&quality=75" alt="国家法院。（图：亚洲新闻台）"></div><p align="center"><em>国家法院。（图：亚洲新闻台）</em></p>
 
 五名男子和一家公司因涉嫌贪污、欺骗、转移犯罪所得和妨碍司法公正等罪行，今天（15日）被控上法庭，部分罪行涉及一份政府合同。
 
@@ -674,7 +720,7 @@ EMS公司则涉嫌在明知有关交易涉及犯罪所得的情况下，以至�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F11%2F17%2Fistock-1300086277.jpg%3Fitok%3Db_w3zBby&q=70" alt="本地上个月销售的新私宅项目和去年同期相比增加近20%（图：iStock）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/11/17/istock-1300086277.jpg?w=800&ssl=1&quality=60" alt="本地上个月销售的新私宅项目和去年同期相比增加近20%（图：iStock）"></div>
 
 本地上个月销售的新私宅项目和去年同期相比增加近20%（图：iStock）
 
@@ -684,41 +730,35 @@ EMS公司则涉嫌在明知有关交易涉及犯罪所得的情况下，以至�
 
 
 ---
-### 我国警方参与跨国打击勒索软件行动 扣押本地设施
+### 泰国批准向外国游客征收约17新元入境费
 
-*2026-12-15 14:27｜8world*
+*2026-12-15 18:05｜8world*
 
-摘要：我国警方参与国际联合执法行动，打击跨国勒索软件犯罪集团Akira，并扣押设在本地且相信与集团有关的基础设施。
+泰国政府批准向外国游客征收450泰铢，约相等于17新元的入境费。《彭博社》报道，泰国政府发言人表示，这项收费措施今天（15日）获内阁批准，并将在《皇家公报》公布180天后正式生效。这笔入境费是一次性收费，有效期为30天，初期将适用于乘飞机入境的外国游客，并在一年后扩大涵盖经陆路和海路入境的旅客。持有工作准证的外国人、过境旅客，以及两岁或以下的儿童则将豁免。预计，这项收费每年可为泰国带来149亿泰铢，约相等于4亿3900万美元的收入，用于改善旅游基础设施，并为外国游客提供保险保障，同时减轻政府的财政负担。
 
-多国执法单位上个星期三（9日）展开联合执法行动，在罗马尼亚逮捕一名嫌犯，并扣押超过300个用于支持犯罪集团运作的服务器和域名。
+摘要：泰国政府批准向外国游客征收450泰铢（约17新元）的入境费，将在《皇家公报》公布180天后生效。
 
-犯罪集团Akira被指涉及欧洲、北美洲和亚洲数百起勒索软件攻击事件；我国自2023年以来已发生至少37起相关案件，损失金额至少达183万元。
+新收费初期适用于乘飞机入境的外国游客，一年后扩大至陆路和海路入境旅客。持工作准证者、过境旅客及两岁或以下儿童可获豁免。
+
+新措施预计每年带来149亿泰铢收入，用于改善旅游基础设施、为外国游客提供保险保障，以及减轻政府财政负担。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2023%2F09%2F29%2Fonline_scam2.jpg%3Fitok%3DzET3In2C&q=75" alt="示意图。（图：iStock)"></div><p align="center"><em>示意图。（图：iStock)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Ffdalybinbbnifn3tn5d25p2bpi.jpg%3Fitok%3DYLsScAWB&q=75" alt="泰国。（图：路透社）"></div><p align="center"><em>泰国。（图：路透社）</em></p>
 
-我国警方参与国际联合执法行动，打击跨国勒索软件犯罪集团Akira，并扣押设在本地且相信与集团有关的基础设施。
+泰国政府批准向外国游客征收450泰铢，约相等于17新元的入境费。
 
-我国自2023年以来，已发生至少37起涉及相关勒索软件的案件，损失金额至少达183万元。
+《彭博社》报道，泰国政府发言人表示，这项收费措施今天（15日）获内阁批准，并将在《皇家公报》公布180天后正式生效。
 
-警方今天（15日）发文告表示，经过周密的策划和筹备后，多国执法单位上个星期三（9日）展开联合执法行动，并在罗马尼亚逮捕一名嫌犯，同时扣押超过300个用于支持犯罪集团运作的服务器和域名。
+这笔入境费是一次性收费，有效期为30天，初期将适用于乘飞机入境的外国游客，并在一年后扩大涵盖经陆路和海路入境的旅客。
 
-作为联合行动的一部分，我国警方的网络指挥处人员迅速扣押设在本地、相信被用于支持Akira勒索软件犯罪活动的基础设施。这不仅防止有关设施继续被用于犯罪活动，同时也为调查保留潜在证据。
+持有工作准证的外国人、过境旅客，以及两岁或以下的儿童则将豁免。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Feuropol_akira_ransomware_group.jpg%3Fitok%3DZyXdoCxm&q=75" alt="多国执法单位展开联合执法行动。（图：欧洲刑警组织）"></div>
+预计，这项收费每年可为泰国带来149亿泰铢，约相等于4亿3900万美元的收入，用于改善旅游基础设施，并为外国游客提供保险保障，同时减轻政府的财政负担。
 
-多国执法单位展开联合执法行动。（图：欧洲刑警组织）
-
-这项联合行动由欧洲刑警组织（Europol）和欧洲司法合作组织（Eurojust）协调。参与行动的包括芬兰、法国、德国、意大利、日本、荷兰、波兰、罗马尼亚、瑞典、瑞士、英国和美国的有关当局。
-
-跨国网络犯罪集团Akira被指涉及数百起勒索软件攻击事件，目标包括欧洲、北美洲和亚洲的大型企业、中小企业、教育机构、医疗机构和政府机构。
-
-警方表示，将继续同国际执法伙伴紧密合作，打击以我国为目标的网络犯罪分子，无论他们身处何地，都将追究他们的法律责任。
-
-標籤：执法行动、勒索软件、跨国犯罪、新加坡警察部队
+標籤：入境费、entry fee、泰国、外国游客、foreign tourists、Thailand
 
 
 ---
@@ -736,7 +776,7 @@ EMS公司则涉嫌在明知有关交易涉及犯罪所得的情况下，以至�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fdcwp3bddnflv5pnno22fkq6mpa.jpg%3Fitok%3DDOBUmH7n&q=75" alt="泰国机场。（图：路透社）"></div><p align="center"><em>泰国机场。（图：路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/dcwp3bddnflv5pnno22fkq6mpa.jpg?w=800&ssl=1&quality=75" alt="泰国机场。（图：路透社）"></div><p align="center"><em>泰国机场。（图：路透社）</em></p>
 
 泰国交通部长披帕表示，泰国必须提升机场设施和服务水平，才能同新加坡竞争航空枢纽的地位。
 
@@ -984,35 +1024,75 @@ EMS公司则涉嫌在明知有关交易涉及犯罪所得的情况下，以至�
 
 
 ---
-### 柔佛展开新柔地铁交通疏散测试 检视武吉查卡站周边转乘安排
+### 以色列耶路撒冷高楼失火 53人获救其中23人送院
 
-*2026-12-14 20:33｜8world*
+*2026-12-15 18:43｜8world*
 
-摘要：新柔地铁投入运作后预计每小时单向载客1万人次，柔佛州政府已展开交通疏散测试。
+摘要：以色列耶路撒冷一栋20层高楼发生火患，53人获救，其中23人送院治疗，两人伤势严重。
 
-测试重点检视武吉查卡站周边交通和转乘安排，柔佛州务大臣翁哈菲兹实地参与试跑。
+两名消防员为保护受困者，脱下自己的呼吸装置让他们使用，结果因吸入浓烟而受轻伤。
 
-当局规划停车场、接驳巴士、电召车区、巴士与德士转乘，以及新山中央车站衔接铁路和商场通道。
+火患从大楼地下室烧起，火势沿电缆竖井向上蔓延。当局发现，涉事大楼自2016年以来就没有有效的消防安全批准文件。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F09%2Fwhatsapp_image_2026-11-09_at_10.22.04_pm.jpeg%3Fitok%3DxdXgpqmG&q=75" alt="一列新柔地铁列车进行试运行。（图：叶衍娴）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/israel_fire.jpg?w=800&ssl=1&quality=75" alt="以色列耶路撒冷高楼失火，53人获救其中23人送院。（图：路透社/X/@ALONM01）"></div>
 
-一列新柔地铁列车进行试运行。（图：叶衍娴）
+以色列耶路撒冷高楼失火，53人获救其中23人送院。（图：路透社/X/@ALONM01）
 
-新柔地铁系统投入运作后，预计每小时单向载客量可达1万人次，为妥善疏导人潮及车流，马来西亚柔佛州政府已经展开交通疏散测试，以检视武吉查卡站周边交通和转乘安排。
+以色列耶路撒冷一栋高楼发生火患，53人获救，其中23人被送院治疗，两名消防员也因吸入浓烟而受轻伤。
 
-《东方日报》报道，柔佛州务大臣翁哈菲兹日前亲自乘搭柔佛和谐巴士，从亚逸摩烈监狱城前往武吉查卡捷运站，实地参与交通疏导试跑，以评估交通疏散安排的准备情况，并找出五项主要交通安排中有待改善之处。
+《美联社》报道，以色列消防与救援局发表文告说，一栋20层高楼昨晚（14日）发生火患，火势已到今天（15日）上午完全受控。
 
-翁哈菲兹今天（14日）在社交媒体发文透露，武吉查卡多层停车场可提供1550个轿车停车位及超过1000个摩哆停车位；监狱城则设有300个停车位，并提供往返捷运站的接驳巴士服务。此外，敦阿都拉萨路也设有专属电召车区，供乘客上下车。仁贵路将提供巴士及德士转乘配套，方便乘客衔接德士、BAS.MY及柔佛团结巴士服务。
+当局表示，23名送院者当中，两人伤势严重、四人伤势中等，其余伤势轻微。
 
-至于新山中央车站，则将加强交通衔接，方便乘客转乘马来亚铁道公司火车服务，并可通过有盖行人通道前往新山城中坊和城中城。其中，新山城中坊设有1250个停车位，城中城则提供1700个停车位。
+两名消防员在疏散受困者时，为了保护他们免受浓烟影响，脱下自己的呼吸装置让他们使用，结果因吸入浓烟而受轻伤。
 
-他希望新柔地铁系统能成为推动柔佛州公共交通系统全面发展的催化剂，进一步带动地方经济、创造更多就业及经商机会，提升柔佛人民的生活素质。
+当局表示，火患从大楼的地下室烧起，火势沿着电缆竖井蔓延到楼上。
 
-標籤：新柔地铁
+一名参与救援行动的消防员透露，起火点位于大楼地下三层的一个电气柜。
+
+消防局查阅相关记录后发现，涉事大楼自2016年以来就没有有效的消防安全批准文件。
+
+標籤：火患、fire、Israel、以色列
+
+
+---
+### 日本法院裁定海外同性婚姻有效 尼崎市政府提出上诉
+
+*2026-12-15 18:19｜8world*
+
+摘要：日本尼崎市政府15日上诉，反对家事法院裁定两名女性海外同性婚姻在当地具法律效力。
+
+神户家事法院尼崎支部1日裁定，市长须受理这对2018年在法国结婚伴侣的婚姻申报。
+
+律师团队称，这是日本首例按户籍法承认海外同性婚姻有效的判决；日本最高法院明年3月24日将就同性婚姻问题开庭。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fweb_1.png%3Fitok%3DDHBwhEF9&q=75" alt="法籍Coralie Watanabe-Prosper与其日本伴侣Rei Watanabe-Prosper。（图：路透社）"></div>
+
+法籍Coralie Watanabe-Prosper与其日本伴侣Rei Watanabe-Prosper。（图：路透社）
+
+日本尼崎市一家家事法院近日裁定，两名女性在海外缔结的婚姻具有法律效力。尼崎市政府今天（ 15 日）就这项具有里程碑意义的法院裁决提出上诉。
+
+路透社报道，尼崎市政府表示，考虑到这项裁决对日本户籍制度的潜在影响，该市在咨询中央政府后提出上诉。发言人也指出，上诉程序的时间表尚未确定。
+
+据报道，神户家事法院（ Kobe Family Court ）尼崎支部于本月 1 日裁定，日籍的 Rei Watanabe-Prosper 与其法国伴侣 Coralie Watanabe-Prosper 的婚姻根据当地法律具有效力，市长须受理这项婚姻申报。
+
+这对伴侣于 2018 年在法国结婚，并在 2023 年因尼崎市政府拒绝受理她们在居住地法国提交的婚姻申报，而起诉该市政府。
+
+这对伴侣的法律团队表示，这项裁决看来是日本首例根据户籍法承认在海外进行的同性婚姻合法且有效的判决。
+
+日本是七国集团中唯一不承认同性婚姻的国家，而这项裁决并没有为其他法院确立具有约束力的先例。
+
+在日本六所高等法院中，已有五所裁定，将同性伴侣排除在婚姻之外属于违宪。最高法院于上星期三（ 9 日）表示，将在明年 3 月 24 日就此问题举行听证会。
+
+標籤：日本、Japan、同性婚姻、same sex marriage、法国、France
 
 
 ---
@@ -1346,39 +1426,51 @@ EMS公司则涉嫌在明知有关交易涉及犯罪所得的情况下，以至�
 
 
 ---
-### 英伟达据报暂停向中国客户交付多款合规AI晶片
+### 中国大陆官员罕见访台出席年度论坛 上海台办正副主任被拒入境
 
-*2026-12-15 15:19｜8world*
+*2026-12-15 19:07｜8world*
 
-摘要：英伟达据报已通知中国客户，暂停交付多款符合美国出口管制规定的人工智能晶片，并取消原定本月小批量交付的新款晶片。
+摘要：上海副市长卢山等大陆官员15日罕见访台，将出席台北主办的年度双城论坛。
 
-字节跳动、阿里巴巴和腾讯据报已订购超过300万枚新款晶片，总值超过350亿美元。
+台湾禁止上海市台办正副主任出席，是论坛2010年创办以来首次，引发争议。
 
-目前尚不清楚英伟达暂停出货的原因及何时恢复供应。这项决定显示，英伟达在中国市场的业务策略出现重大转变。
+北京指台北阻碍交流；台湾陆委会驳斥，称已批准约100名代表赴台。双方16日预计签署时尚和交通合作协议。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F0712nvidia.jpg%3Fitok%3DWeMg-_KU&q=75" alt="英伟达近期涉及的风波引发市场关注。（图：法新社）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/web_2.png?w=800&ssl=1&quality=75" alt="上海副市长卢山及其他中国大陆官员罕见访问台湾。（图：法新社）"></div>
 
-英伟达近期涉及的风波引发市场关注。（图：法新社）
+上海副市长卢山及其他中国大陆官员罕见访问台湾。（图：法新社）
 
-据报道，美国晶片巨头英伟达（Nvidia）已通知中国客户，暂停交付多款符合美国出口管制规定的人工智能晶片。
+尽管北京指责台北当局阻碍两岸交流，上海副市长卢山及其他中国大陆官员仍罕见访问台湾，并将出席由台北市政府主办的年度论坛。不过，台湾禁止上海市台湾事务办公室正副主任出席论坛，引发争议。
 
-《路透社》引述两名知情人士的话说，受影响的是L20、RTX Pro 5000和RTX Pro 6000D四款晶片。
+法新社报道，自 2016 年民进党赢得台湾总统选举后，中国大陆便中断与台湾的高层接触。民进党则不接受中国大陆对台湾的主权主张。
 
-这些晶片主要用来运行人工智能模型，部分中国企业也利用它们训练规模较小的模型。
+据报道，这是论坛自 2010 年创办以来，首次有上海市台湾事务办公室正副主任被禁止出席。
 
-英伟达也取消了原定这个月小批量交付的新款RTX Pro 5500晶片。这款晶片原本预计明年第一季度开始出货。
+这项论坛每年轮流在上海和台北举行，上海市台湾事务办公室副主任李骁东也曾出席 2024 年在台北举行的论坛。
 
-根据早前的报道，字节跳动、阿里巴巴和腾讯已订购超过300万个RTX Pro 5500晶片，总价值超过350亿美元。
+台北市政府表示，论坛是目前两岸仅存的直接交流平台。
 
-目前还不清楚英伟达暂停向中国出货的原因，以及何时恢复供应。公司还未回应媒体的询问。
+报道也指出，中国大陆官员今天（ 15 日）抵达台湾时，机场外有民众抗议。
 
-这项决定显示英伟达在中国市场的业务策略出现重大转变。自美国在2022年限制先进晶片出口以来，英伟达一直通过销售性能较低、符合出口规定的晶片，维持中国市场的业务。
+中国国务院台湾事务办公室发言人朱凤莲上星期在北京举行的记者会上，指责台北当局 “ 蓄意设置多重障碍 “ ，阻碍论坛进行。
 
-標籤：英伟达、人工智能晶片、暂停交付、中国、NVIDIA
+她也表示，目前两岸城市交流的障碍，完全在于民进党当局。
+
+不过，台湾政府的大陆委员会驳斥有关指责，并表示已批准约 100 名代表团成员赴台出席活动。
+
+台陆委员会发言人梁文杰说，既然副市长能够赴台，就没有必要过度关注一两名特定人士无法出席的问题。
+
+这次为期两天的访问，正值台湾上个月底举行地方选举之后。选举期间，台北曾警告北京试图影响选民，但北京否认有关指控。
+
+卢山今天将与国民党籍台北市长蒋万安出席欢迎晚宴。
+
+双方明天（ 16 日）将举行一日城市论坛，预计签署协议，推动时尚行业及交通领域的合作。
+
+標籤：中国、China、台湾、Taiwan、上海、Shanghai、论坛、forum
 
 
 ---
@@ -2302,9 +2394,9 @@ A组中国的陈雨菲也取得小组赛二连胜，她以21比9、21比19，轻
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=800&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_app_graphic_1.png?w=800&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
@@ -2350,9 +2442,9 @@ A组中国的陈雨菲也取得小组赛二连胜，她以21比9、21比19，轻
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=800&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_app_graphic_1.png?w=800&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
@@ -2396,9 +2488,9 @@ A组中国的陈雨菲也取得小组赛二连胜，她以21比9、21比19，轻
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=800&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_app_graphic_1.png?w=800&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
@@ -2448,9 +2540,9 @@ ARTBOX也邀10名创意及表演艺术工作者参与，带来现场演出、开
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=800&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_app_graphic_1.png?w=800&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
@@ -2892,9 +2984,9 @@ VivoCity今年推出 “Super Mario Holiday Power-Up” ，将经典电玩世界
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=800&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_app_graphic_1.png?w=800&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
@@ -2988,9 +3080,9 @@ Pacific Emporium佳节下午茶（图：Pan Pacific Singapore）
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=800&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_app_graphic_1.png?w=800&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
@@ -3062,9 +3154,9 @@ MBTI 中的 “F” 人阿哲选了新专辑中的《相似形》： “ 我们�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=800&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_app_graphic_1.png?w=800&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
@@ -3112,9 +3204,9 @@ Terrence Howard于12日在IG道歉坦言，自己看到梁杰财命案的悲剧�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=800&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_app_graphic_1.png?w=800&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
@@ -3162,9 +3254,9 @@ Terrence Howard于12日在IG道歉坦言，自己看到梁杰财命案的悲剧�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=800&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_app_graphic_1.png?w=800&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
@@ -3218,9 +3310,9 @@ Terrence Howard于12日在IG道歉坦言，自己看到梁杰财命案的悲剧�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=800&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_app_graphic_1.png?w=800&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
@@ -3300,9 +3392,9 @@ A. 迫不及待先夹鸡肉，先尝最精华的部分，再吃鸡饭 B. 先扒�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=800&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_app_graphic_1.png?w=800&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
@@ -3360,9 +3452,9 @@ ARMY看过来！韩国天团BTS即将在新加坡演出4晚，你的应援装备
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=800&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_app_graphic_1.png?w=800&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
@@ -3442,9 +3534,9 @@ Stadium Riverside Walk开放“The Kallang Feel Alive Zone”，设有应援练�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=800&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_app_graphic_1.png?w=800&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
@@ -3506,9 +3598,9 @@ ARMY最关注的官方应援棒当然也没有缺席！现场售卖BTS第4代官
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=800&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_app_graphic_1.png?w=800&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
@@ -3564,9 +3656,9 @@ WeTV今年累计上线超过400部华语内容，涵盖剧集、综艺、纪录�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=800&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_app_graphic_1.png?w=800&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
@@ -3614,9 +3706,9 @@ WeTV今年累计上线超过400部华语内容，涵盖剧集、综艺、纪录�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=800&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_app_graphic_1.png?w=800&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
@@ -3690,9 +3782,9 @@ WeTV今年累计上线超过400部华语内容，涵盖剧集、综艺、纪录�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=800&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_app_graphic_1.png?w=800&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
@@ -3760,9 +3852,9 @@ WeTV今年累计上线超过400部华语内容，涵盖剧集、综艺、纪录�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=800&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_app_graphic_1.png?w=800&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
@@ -3842,9 +3934,9 @@ WeTV今年累计上线超过400部华语内容，涵盖剧集、综艺、纪录�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=800&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_app_graphic_1.png?w=800&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
@@ -3886,9 +3978,9 @@ WeTV今年累计上线超过400部华语内容，涵盖剧集、综艺、纪录�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=800&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_app_graphic_1.png?w=800&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
@@ -3958,9 +4050,9 @@ Tenderfresh所有餐点均获halal认证。以上所列价格全为净价。
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=800&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_app_graphic_1.png?w=800&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
@@ -4040,9 +4132,9 @@ Biscoff莓果圣诞彩球蛋糕（$98，800g） 则将焦糖饼干的香气与�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=800&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_app_graphic_1.png?w=800&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
@@ -4112,9 +4204,9 @@ Biscoff莓果圣诞彩球蛋糕（$98，800g） 则将焦糖饼干的香气与�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=800&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_app_graphic_1.png?w=800&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
@@ -4170,9 +4262,9 @@ Biscoff莓果圣诞彩球蛋糕（$98，800g） 则将焦糖饼干的香气与�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=800&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_app_graphic_1.png?w=800&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
@@ -4242,9 +4334,9 @@ Bic Camera优惠券： https://livejapan.com/public/operation/coupon/biccamera/e
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=800&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_app_graphic_1.png?w=800&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
@@ -4360,9 +4452,9 @@ Bic Camera优惠券： https://livejapan.com/public/operation/coupon/biccamera/e
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=800&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_app_graphic_1.png?w=800&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
@@ -4480,9 +4572,9 @@ Bic Camera优惠券： https://livejapan.com/public/operation/coupon/biccamera/e
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=800&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_app_graphic_1.png?w=800&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
@@ -4556,9 +4648,9 @@ Akairi坦言一开始会担心路人嘲笑自己，甚至偷拍照片放上网�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=800&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_app_graphic_1.png?w=800&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 

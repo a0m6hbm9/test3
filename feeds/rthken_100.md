@@ -1,3 +1,39 @@
+### Evening News on TV32 - Dec 15
+
+*2026-12-15 21:13*
+
+Top stories for Tuesday, Dec 15, 2026 &...
+
+added by RTHK
+
+Evening News on TV32 - Dec 15
+
+2026-12-15 HKT 21:13
+
+- President Xi Jinping calls for unfettered trade at the G20 summit. - The number of companies with parent corporations outside of Hong Kong reaches a record high. - The SAR has been hit by at least two more system breaches.
+
+Top stories for Tuesday, Dec 15, 2026
+
+
+---
+### US, India sign trade deal on G20 summit sidelines
+
+*2026-12-15 21:04*
+
+added by RTHK
+
+US, India sign trade deal on G20 summit sidelines
+
+2026-12-15 HKT 21:04
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881655_1_20261215210420.jpg?w=800&ssl=1&quality=75" alt="The agreement could help repair ties between the strategic partners following months of tensions over the US president's sweeping tariffs. Photo: Reuters"></div>
+
+The agreement could help repair ties between the strategic partners following months of tensions over the US president's sweeping tariffs. Photo: Reuters
+
+The United States and India signed a trade deal on Monday, with Donald Trump describing it as "one of the biggest" pacts ever, although the final tariffs on Indian goods remained unclear. The agreement, signed on the sidelines of the G20 summit in Miami after nearly two years of negotiations, could help repair ties between the strategic partners following months of tensions over the US president's sweeping tariffs. Speaking alongside Indian Prime Minister Narendra Modi, Trump said the pact was worth some US$500 billion and included purchases of Boeing aircraft. US Trade Representative Jamieson Greer said New Delhi had agreed to "eliminate or reduce tariffs" on American industrial, food and agricultural products. "In addition, India committed to purchase $500 billion of US energy products, aircraft and aircraft parts, technology products, and coal over the next five years," Greer said. India's commerce ministry said labour-intensive sectors accounting for US$30 billion in exports would benefit from "advantageous tariffs", while Indian automotive parts would receive preferential treatment. New Delhi's purchases of American products by 2030 would also include graphics processing units and other data centre equipment, it added. But India said it had protected sensitive agricultural sectors, including dairy, meat, poultry and cereals. Trade Minister Piyush Goyal said genetically modified foods, a key sticking point in negotiations, had been excluded from the agreement. "We have ensured that all GM food products will remain outside the Indian market [and] will not be given access to the Indian market," he told reporters. Goyal said the agreement would undergo a final legal review before implementation. (AFP)
+
+
+---
 ### Tsz Wan Shan gas leak prompts evacuation
 
 *2026-12-15 18:46*
@@ -8,7 +44,7 @@ Tsz Wan Shan gas leak prompts evacuation
 
 2026-12-15 HKT 18:46
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881639_1_20261215182446.jpg&q=65" alt="Police say preliminary findings show there was no actual explosion, only a gas leak. File photo: RTHK"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881639_1_20261215182446.jpg?w=800&ssl=1&quality=70" alt="Police say preliminary findings show there was no actual explosion, only a gas leak. File photo: RTHK"></div>
 
 Police say preliminary findings show there was no actual explosion, only a gas leak. File photo: RTHK
 
@@ -26,7 +62,7 @@ Regional media reps to get inside story on HK
 
 2026-12-15 HKT 18:25
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881634_1_20261215180123.jpg&q=75" alt="John Tse, front centre, meets with the regional media representatives. Photo courtesy of Information Services Dept"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881634_1_20261215180123.jpg?w=800&ssl=1&quality=70" alt="John Tse, front centre, meets with the regional media representatives. Photo courtesy of Information Services Dept"></div>
 
 John Tse, front centre, meets with the regional media representatives. Photo courtesy of Information Services Dept
 
@@ -1899,43 +1935,5 @@ Farm minister Amran chosen as Indonesia vice president
 Observers say Andi Amran Sulaiman's appointment could bring stability to the government. Photo: Reuters
 
 Indonesia's parliament selected a businessman-turned-minister to serve as vice president to Prabowo Subianto on Friday, at a time of plummeting public support for the government and investigations into an alleged treason plot. Lawmakers chose Agriculture Minister Andi Amran Sulaiman between two candidates nominated by the president himself, whose term since 2024 has been marked by societal grumbling and widespread protests over the economy, graft and deadly wildfires. The former vice president, Gibran Rakabuming Raka, was forced to resign last month following a scandal over his high school diploma. Lower house speaker Ahmad Muzani announced to the chamber that "Andi Amran Sulaiman has been appointed by consensus as vice president of Indonesia for the remainder of the 2026-2029 term." Amran promised in a speech to the legislature "to be of service to others, to do my work to the best of my ability and to live up to every responsibility entrusted to me". The 58-year-old, who is not a member of any political party, pipped longtime Prabowo loyalist Sugiono, a former foreign minister who was moved in October to the human development and culture portfolio. Gibran, the former vice president, is the son of former president Joko Widodo, popularly known as Jokowi – a former political rival whose support was seen as crucial to Prabowo's 2024 election victory. The vice president's departure came days after the arrest of Prabowo's chief of staff Listyo Sigit Prabowo – a former national police chief seen as close to Jokowi – on treason and illegal wiretapping charges, adding to the president's mounting woes. Prabowo claimed Listyo "wanted to kill me". Gibran's resignation sparked speculation of a possible rift between Prabowo and Jokowi, the two strongmen of Indonesian politics. Arya Fernandes of the Centre for Strategic and International Studies think tank said Amran's appointment could help bring some stability. "The vice president is crucial to prevent a power vacuum and assist the president in running the government," he said. Amran was an agribusiness entrepreneur before serving as agriculture minister under Jokowi between 2014 and 2019. He returned to the post following a corruption scandal involving his successor, and kept his job when Prabowo came to power in 2024. With a doctorate in agricultural science and several patents to his name, Amran headed the Tiran Group mining, energy and trading conglomerate before becoming the "wealthiest minister" in cabinet, according to a government resume of his career. "With his professional background and service as agriculture minister, he can help Prabowo achieve the food self-sufficiency programme and manage national strategic programmes," Arya said. "He can take policy initiatives without relying heavily on Prabowo's decisions." (AFP)
-
-Edited by Edmond Fong
-
-
----
-### Evening News on TV32 - Dec 11
-
-*2026-12-11 20:34*
-
-Top stories for Friday, Dec 11, 2026 &l...
-
-added by RTHK
-
-Evening News on TV32 - Dec 11
-
-2026-12-11 HKT 20:34
-
-- 14 people are arrested in connection with construction defects at Tung Chung West MTR station. - China confirms President Xi Jinping's attendance at the G20 summit in Miami next week. - Gadi Eisenkot has been sworn in as Israel's new prime minister.
-
-Top stories for Friday, Dec 11, 2026
-
-
----
-### Punch, a Japan zoo crowd favourite, dies
-
-*2026-12-11 19:56*
-
-added by RTHK
-
-Punch, a Japan zoo crowd favourite, dies
-
-2026-12-11 HKT 19:56
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881210_1_20261211195653.jpg&q=75" alt="The baby Japanese macaque Punch, next to a stuffed orangutan, was a global sensation. File photo: Reuters"></div>
-
-The baby Japanese macaque Punch, next to a stuffed orangutan, was a global sensation. File photo: Reuters
-
-Punch, the orphaned monkey at a Japanese zoo that clung to a stuffed orangutan toy and stole the hearts of many people worldwide, has died at 16 months, zoo officials said. The macaque developed a loss of appetite two days ago and died on Friday, the Ichikawa Zoological and Botanical Gardens said. In a solemn video message posted on the zoo's official X, Ichikawa Mayor Koh Tanaka said Punch was diagnosed with balantidiasis, a rare intestinal infection, though the exact cause of his death is still being investigated. He said Punch was treated with intravenous drips twice on Thursday. The monkey died after his heartbeat weakened and veterinarians gave him heart massage and cardiotonic, Tanaka said. Punch was abandoned by his mother after his birth in July 2025. Zookeepers nursed him and gave him the soft toy to develop his gripping ability, something newborn macaques need to survive. Images of baby Punch clinging to his toy posted by the zoo on social media became a global sensation and drove tens of thousands of visitors to the zoo, half of them from overseas. When other monkeys shooed the baby away, Punch rushed back to the toy orangutan, hugging it for comfort. Fans cheered him with a #HangInTherePunch tag on social media. Fans said his lone struggle to be gradually accepted by others struck a chord. In July, when Punch turned one, the zoo said he received some 2,500 birthday cards from well-wishers in Japan and beyond. (AP)
 
 Edited by Edmond Fong

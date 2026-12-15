@@ -508,7 +508,7 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 （北宁报网）北宁市人民委员会主席、市委副书记范黄山日前主持会见并与赴当地了解投资机会的中国台湾企业代表团举行工作会谈。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F11%2Fchu-tich-pham-hoang-son-tiep-doanh-nghiep-dai-loan-4.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/11/chu-tich-pham-hoang-son-tiep-doanh-nghiep-dai-loan-4.jpg?w=800&ssl=1&quality=75"></div>
 
 北宁市人民委员会主席、市委副书记范黄山和北宁市人民委员会副主席范文盛等领导出席会议。
 
@@ -542,7 +542,7 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 值此机会，北宁市人民委员会主席范黄山向两大企业领导人代表赠送“北宁文化遗产盘”纪念品。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F11%2Fct-copy-1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/11/ct-copy-1.jpg?w=800&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F11%2Fdl.jpg&q=75"></div>
 
@@ -774,9 +774,9 @@ MViSTA是一套连接越南、泰国、马来西亚和新加坡的国际海底�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F05%2Fkt.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F05%2Fdl1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/05/dl1.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F05%2Fct3.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/05/ct3.jpg?w=800&ssl=1&quality=75"></div>
 
 標籤：2026年北宁水果节绚丽色彩
 
@@ -954,7 +954,7 @@ BCI的优势之一在于其与70多家外商投资企业建立的合作关系网
 
 (北宁报网）从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情。2026年越南河粉日不仅将为胡志明市带来一场美食盛宴，也将成为向世界推介越南特色美食、提升越南河粉国际影响力的重要契机。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F13%2Fvh.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/13/vh.jpg?w=800&ssl=1&quality=75"></div>
 
 从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情。2026年越南河粉日不仅将为胡志明市带来一场美食盛宴，也将成为向世界推介越南特色美食、提升越南河粉国际影响力的重要契机。
 
@@ -988,7 +988,7 @@ BCI的优势之一在于其与70多家外商投资企业建立的合作关系网
 
 按照计划，12月12日18时30分将举行点火仪式，随后选手将在观众见证下通宵熬制高汤。决赛将于12月13日上午举行，并评选出各奖项优胜者。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F13%2Fct1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/13/ct1.jpg?w=800&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F12%2Fkt1.jpg&q=75"></div>
 
@@ -1150,9 +1150,9 @@ BCI的优势之一在于其与70多家外商投资企业建立的合作关系网
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F13%2Fkt1.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F13%2Fvh.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/13/vh.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F13%2Fct1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/13/ct1.jpg?w=800&ssl=1&quality=75"></div>
 
 
 ---
@@ -1328,7 +1328,7 @@ G20峰会：越南发挥作用、提升国家地位，负责任地参与国际�
 
 (北宁报网）越共中央总书记、国家主席苏林率领越南高级代表团于2026年12月12日至15日赴美国出席二十国集团（G20）领导人第二十一次峰会并在美国开展双边活动。这是越南第七次受邀出席G20峰会，体现了国际社会对越南在G20等具有全球作用和影响力的论坛上积极贡献的认可不断提高。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F11%2Fct-copy-1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/11/ct-copy-1.jpg?w=800&ssl=1&quality=75"></div>
 
 2026年9月1日，在美国北卡罗来纳州阿什维尔举行的二十国集团财长和央行行长会议。
 
@@ -1454,7 +1454,7 @@ G20峰会：越南发挥作用、提升国家地位，负责任地参与国际�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F10%2Ffu-nuv-jiang.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F10%2Fchu-kou-erjpg-1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/10/chu-kou-erjpg-1.jpg?w=800&ssl=1&quality=75"></div>
 
 標籤：越共中央总书记、国家主席苏林出席2026年越南国际防务展开幕式
 
@@ -1500,7 +1500,7 @@ AIFC的运营模式对越南国际金融中心建设和运营过程具有重要�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F10%2Ffu-nuv-jiang.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F10%2Fchu-kou-erjpg-1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/10/chu-kou-erjpg-1.jpg?w=800&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F10%2Fdl.jpg&q=75"></div>
 

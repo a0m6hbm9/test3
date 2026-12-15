@@ -22,6 +22,8 @@
 
 這位烏克蘭總統曾表達前往邁阿密的意願，但並未獲邀出席峰會。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F094a%2Flive%2F582919a0-f4e6-11f1-b049-71404b6b1b11.jpg.webp&q=75" alt="4顆軟糖在一隻手上。"></div><p align="center"><em>4顆軟糖在一隻手上。</em></p>
+
 烏克蘭並非G20成員國，然而此次活動仍有十多個其他非成員國派代表出席。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F23b8%2Flive%2F6c0139c0-f839-11f1-9b27-a536e19b45b0.jpg.webp&q=75" alt="2026年12月14日，各國領導人及其配偶在佛羅里達州棕櫚灘海湖莊園舉行的二十國集團（G20）領導人晚宴上拍攝「全家福」合影。"></div><p align="center"><em>2026年12月14日，各國領導人及其配偶在佛羅里達州棕櫚灘海湖莊園舉行的二十國集團（G20）領導人晚宴上拍攝「全家福」合影。</em></p>
@@ -300,6 +302,10 @@
 
 他的一名鄰居亦被列為受益人，將獲得10萬美元。
 
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/36f4/live/0c049e40-f2f3-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75" alt="克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。"></div><p align="center"><em>克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/af62/live/00f4b580-f852-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前"></div><p align="center"><em>特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pqylbd.jpg.webp&q=75" alt="音頻加註文字， 沃倫·巴菲特：非比尋常的億萬富翁（英語影片）"></div><p align="center"><em>音頻加註文字， 沃倫·巴菲特：非比尋常的億萬富翁（英語影片）</em></p>
 
 20年前，巴菲特承諾逐步將絕大部分財富捐作慈善用途。他後來表示，對這項決定「再滿意不過了」。
@@ -353,6 +359,10 @@
 普京發言前，克里姆林宮曾表示，他將主要聚焦經濟議題。但他演說中有相當大篇幅談及烏克蘭。
 
 他質疑烏克蘭政府及其國家機構的合法性，同時堅稱俄羅斯「願意致力解決烏克蘭衝突」。
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/36f4/live/0c049e40-f2f3-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75" alt="克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。"></div><p align="center"><em>克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/af62/live/00f4b580-f852-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前"></div><p align="center"><em>特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0679%2Flive%2F5e82c740-f7e0-11f1-82c2-513f66e982ef.jpg.webp&q=75" alt="這張影像顯示各國領導人並肩排列成四排，唐納·特朗普（Donald Trump）位於最前排中央。眾人皆身著西裝，站在紅地毯上。他們身後是一棟帶有華麗柱飾的白色石造建築，建築陽台上可見儀隊衛兵。"></div><p align="center"><em>這張影像顯示各國領導人並肩排列成四排，唐納·特朗普（Donald Trump）位於最前排中央。眾人皆身著西裝，站在紅地毯上。他們身後是一棟帶有華麗柱飾的白色石造建築，建築陽台上可見儀隊衛兵。</em></p>
 
@@ -740,6 +750,10 @@
 
 不過，上海市台辦主任金梅及副主任李驍東此次均未獲准來台。
 
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/36f4/live/0c049e40-f2f3-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75" alt="克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。"></div><p align="center"><em>克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/af62/live/00f4b580-f852-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前"></div><p align="center"><em>特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前</em></p>
+
 台北市副市長林奕華日前表示，上海市台辦是雙城論壇的承辦單位，過去主任及副主任作為工作層級官員，通常獲准來台。她指出，這次應是「首次」台辦正副主任均未獲准入境，對此感到遺憾。
 
 台北市長蔣萬安則表示，雙城論壇是目前兩岸層級最高、僅存的官方交流平台，認為善意交流越多越好，不希望論壇留下遺憾。他並質疑中央政府為何對相關交流「層層設限」。
@@ -869,6 +883,10 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fad9a%2Flive%2Fe00bc640-f76d-11f1-a11e-7d1d67700488.png.webp&q=75" alt="顯示甘肅省及會寧縣在中國地圖上位置的地圖"></div><p align="center"><em>顯示甘肅省及會寧縣在中國地圖上位置的地圖</em></p>
 
 正在美國出席二十國集團（G20）領導人峰會的中國國家主席習近平作出指示，要求「全力開展搜救」，「最大限度減少人員傷亡」。
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/36f4/live/0c049e40-f2f3-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75" alt="克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。"></div><p align="center"><em>克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/af62/live/00f4b580-f852-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前"></div><p align="center"><em>特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前</em></p>
 
 救災隊伍正運送活動板房、帳篷、取暖爐及衣物，協助倖存者抵禦嚴寒氣溫。
 
@@ -1150,6 +1168,10 @@
 
 當被問及如果有機會與普京對話他會說甚麼時，貝安德表示，他會要求烏克蘭立即停火，並明確提及在衝突中喪生的俄羅斯人數。
 
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/36f4/live/0c049e40-f2f3-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75" alt="克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。"></div><p align="center"><em>克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/af62/live/00f4b580-f852-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前"></div><p align="center"><em>特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前</em></p>
+
 他補充道：「我想指出，俄羅斯傷亡人數高達數十萬，這或許是讓世界和俄羅斯民眾了解這一事實的機會。」
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F3a08%2Flive%2F20717c10-f73d-11f1-8851-fd9b8f0869f1.jpg.webp&q=75" alt="貝安德和妻子瑪麗－法蘭絲·范希爾抵達邁阿密國際機場。"></div><p align="center"><em>貝安德和妻子瑪麗－法蘭絲·范希爾抵達邁阿密國際機場。</em></p>
@@ -1205,6 +1227,8 @@
 香港大學哲學系助理教授黃裕舜（Brian Wong）向BBC中文表示，不應過度解讀特朗普沒有親自到機場迎接習近平的安排。
 
 他指出，特朗普今年早些時候已曾親自接機，而此次G20屬於多邊峰會，並非正式的雙邊國事訪問，因此適用一般外交禮賓慣例。
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/36f4/live/0c049e40-f2f3-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75" alt="克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。"></div><p align="center"><em>克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。</em></p>
 
 「這類安排不一定意味著刻意冷落對方，或降低外交接待規格。」他說。
 
@@ -1486,6 +1510,10 @@ G20峰會：特朗普如何將邁阿密變成全球政治中心
 
 在11月的美國期中選舉中，民主黨在眾議院與參議院都取得壓倒性勝利。這場勝利部分源於選民的不滿，包括對數據中心、大型科技公司權力、人工智慧威脅，以及那些在某些選民眼中似乎不受約束地掌控整個科技產業的億萬富翁。
 
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/36f4/live/0c049e40-f2f3-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75" alt="克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。"></div><p align="center"><em>克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/af62/live/00f4b580-f852-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前"></div><p align="center"><em>特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前</em></p>
+
 如今，當民主黨將於明年1月掌控美國政府立法部門時，這些科技公司預計將面臨嚴格審查。
 
 與此同時，科技公司知道特朗普還有兩年總統任期，而此時幾乎美國每家主要科技公司都在競相擴張業務，並從AI成長中獲利。
@@ -1638,6 +1666,8 @@ G20峰會：特朗普如何將邁阿密變成全球政治中心
 
 不過，巴爾姆說：「一項太空服務中斷，可能會對地面上多個不同領域造成連鎖影響。」
 
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/36f4/live/0c049e40-f2f3-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75" alt="克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。"></div><p align="center"><em>克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。</em></p>
+
 巴爾姆向BBC表示，在1998年，「銀河四號（Galaxy IV）衛星的機載控制系統發生故障，導致美國約80%至90%的傳呼機無法運作，數百萬人受到影響，包括醫生和緊急聯絡人員。」
 
 「事故亦中斷了電台和電視訊號傳輸，並影響依賴電子通訊的企業。」
@@ -1756,6 +1786,8 @@ G20峰會：特朗普如何將邁阿密變成全球政治中心
 
 今年9月，美國首次公開承認曾測試太空武器。美國空軍部長（Secretary of the Air Force）特洛伊·梅因克（Troy Meink）當時表示，這種「軌道武器」（on-orbit weapon）是保護美軍部隊免受敵對行動威脅所必需的。
 
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/36f4/live/0c049e40-f2f3-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75" alt="克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。"></div><p align="center"><em>克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。</em></p>
+
 中國當時回應稱，應警惕在太空展開「軍備競賽」。
 
 特朗普政府表示，太空能力以及攔截飛彈，都是其規劃中的「金穹」（Golden Dome）防禦系統的重要組成部分，旨在保護美國免受空中威脅。
@@ -1797,6 +1829,8 @@ G20峰會：特朗普如何將邁阿密變成全球政治中心
 要限制未來升溫幅度並避免氣候變化最嚴重的後果，減少碳排放至關重要。然而，在減排的同時壓低能源價格，正被證明是一項艱鉅任務，而且不僅是英國面對這個問題。
 
 本週，各國領袖在土耳其安塔利亞（Antalya）出席聯合國氣候峰會COP31之際，全球各地都在面對同樣的矛盾。
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/36f4/live/0c049e40-f2f3-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75" alt="克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。"></div><p align="center"><em>克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。</em></p>
 
 能源和氣候政策已成為兩大能源超級大國競爭的前線，而其他國家則夾在其中。
 
@@ -1975,6 +2009,10 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 然而，他們走進的是一個灰色地帶：有些中介聲稱可以利用人脈關係，幫求職者進入國有企業（國企），並以此收取費用。事實上，如果中介確向國企支付費用以換取職位，這屬於違法行為。但對家長來說，這類服務看起來就像是花錢託人打通門路。小曬也以為自己找到了一條「捷徑」。在中國競爭激烈的就業市場中，求助人脈、花錢打通門路，是不少求職者和家庭會考慮的途徑。
 
 中國就業市場低迷，求職競爭異常激烈。有些招募中介聲稱可以利用人脈關係，並幫求職者打通就業門路。對家長來說，這看起來就像是花錢託人辦事。小曬也以為自己找到了一條「捷徑」。
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/36f4/live/0c049e40-f2f3-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75" alt="克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。"></div><p align="center"><em>克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/af62/live/00f4b580-f852-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前"></div><p align="center"><em>特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前</em></p>
 
 經過一年的調查，BBC發現，小曬的經歷並非個別例子。數千名畢業生在類似的招募過程中蒙受了上億元的損失。
 
@@ -2170,6 +2208,10 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 
 穆迪評級副總裁李秀軍、高級副總裁阿努什卡·沙阿（Anushka Shah）向BBC中文表示，北京在2026年水平之上加大財政擴張的意願較為有限，而化解地方政府債務風險、確保融資平台按時退出並優化完善相關金融支持政策的決心依然不變。隨著通過債務置換化解地方政府債務的工作接近完成，更多資源有望投向投資、民營經濟以及社會保障等重點領域。
 
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/36f4/live/0c049e40-f2f3-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75" alt="克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。"></div><p align="center"><em>克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/af62/live/00f4b580-f852-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前"></div><p align="center"><em>特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前</em></p>
+
 人工智能正日益成為一個跨領域政策議題，同時牽動產業競爭力、就業和安全治理三條線。AI在今年通稿中三度出現：「人工智能+」行動、AI對就業的影響，以及AI治理和風險防範處置體系。相比之下，2025年通稿出現過兩次，2024年一次。
 
 通稿還提出「做好超強厄爾尼諾（El Niño；聖嬰現象）應對」和「做好農資保供穩價」，顯示北京對氣候和供給風險的關注正在上升。
@@ -2255,6 +2297,8 @@ Muse是一款人工智能代理，根據官網簡介，用戶可為Muse設定目
 Muse今年9月在美國率先推出，隨後10月底在英國推出，歐盟27國在12月7日開放使用。
 
 台灣和香港在12月10日開放使用。而中國大陸、澳門仍未開放使用。
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/36f4/live/0c049e40-f2f3-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75" alt="克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。"></div><p align="center"><em>克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。</em></p>
 
 香港資訊科技商會榮譽會長方保僑向BBC中文表示，人工智能代理可以理解為「一位能夠代辦事情的數碼助手」，它與一般聊天機械人不同，不只回答問題或提供建議，更能在取得用戶同意後理解目標、拆解步驟、調用不同工具，並代為完成任務。
 
@@ -2358,6 +2402,8 @@ Muse並非首款人工智能代理，去年11月俗稱「龍蝦」的人工智�
 
 這條評論快速吸引使用簡體中文用戶的質詢。有人說，「你不是關心他，你只是被罵怕了」。谷愛凌則直接在評論區回覆這一條稱：「希望你也能進步」。
 
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/36f4/live/0c049e40-f2f3-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75" alt="克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。"></div><p align="center"><em>克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。</em></p>
+
 這條來自谷愛凌本人的回應迅速引發新一輪批評，不少網民認為，她將矛頭指向要求發聲的人，而非施暴者。
 
 在小紅書上，從12月9日晚至發稿，不少博主發佈文字、或影片，逐字分析谷愛凌的回應，認為這不妥。其中不少影片和貼文收穫數萬點贊。
@@ -2415,6 +2461,10 @@ Muse並非首款人工智能代理，去年11月俗稱「龍蝦」的人工智�
 「現在距離二十一大還有大約一年，不清楚上海下一任市委書記是否已經選定。」史宗瀚推測，要麼加快遴選，要麼張國清將一直身兼兩職，直到黨代會召開。
 
 前美國中情局（CIA）中國分析師、中國戰略集團（China Strategies Group）創辦人克里斯托弗·約翰遜（Christopher K. Johnson）也注意到張國清的履歷。他在近期一場Sinocism舉辦的線上活動中指出：「張國清去過很多地方『收拾殘局』：薄熙來事件後不久到了重慶，孫政才落馬時他在那裡；後來去天津，據我所知，是在當地主要領導被撤換之後；遼寧也是如此。他在這方面有很長的經歷，這是原因之一。」
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/36f4/live/0c049e40-f2f3-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75" alt="克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。"></div><p align="center"><em>克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/af62/live/00f4b580-f852-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前"></div><p align="center"><em>特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe7c4%2Flive%2Fb5b75f10-f39b-11f1-99b6-a35a62fa4264.jpg.webp&q=75" alt="2025年3月中國兩會期間，張國清和陳吉寧在會場交談。1年9個月後，陳吉寧落馬，張國清赴上海「收拾殘局」。"></div><p align="center"><em>2025年3月中國兩會期間，張國清和陳吉寧在會場交談。1年9個月後，陳吉寧落馬，張國清赴上海「收拾殘局」。</em></p>
 
@@ -2499,6 +2549,10 @@ Muse並非首款人工智能代理，去年11月俗稱「龍蝦」的人工智�
 8月中旬，他到寧夏夜市拜票，有支持者自製以「洋流」為名的應援海報，這後來被轉化成競選主軸，支持者則以「小水滴」自稱。
 
 在激烈的台北選戰中，沈伯洋最終以66萬票、45.69%得票率，敗給蔣萬安的78萬票、53.72%得票率。不過，這已是民進黨自1998年陳水扁競逐連任失利以來，在台北市長選舉中的最佳成績。
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/36f4/live/0c049e40-f2f3-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75" alt="克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。"></div><p align="center"><em>克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/af62/live/00f4b580-f852-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前"></div><p align="center"><em>特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pqhx4z.jpg.webp&q=75" alt="音頻加註文字， 觀看：台灣「九合一」選後民情與分析：藍綠陣營如何盤點得失？"></div><p align="center"><em>音頻加註文字， 觀看：台灣「九合一」選後民情與分析：藍綠陣營如何盤點得失？</em></p>
 
@@ -2666,6 +2720,8 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 「非洲年輕人正在全球尋找機會，而中國顯然已成為他們優先考慮的目的地之一。」
 
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/36f4/live/0c049e40-f2f3-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75" alt="克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。"></div><p align="center"><em>克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。</em></p>
+
 伊奇科維茨補充說：「對於希望與非洲建立長期關係的國家而言，能否在競爭中贏得這一代人的信任，成為他們實現抱負的地方，至關重要。」
 
 作為加強與非洲關係的一環，北京投入大量資源，推動教育交流和職業培訓，並為非洲學生提供獎學金。
@@ -2759,6 +2815,8 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 微短劇是專為手機觀看而製作、篇幅短小、節奏明快的肥皂劇式作品，近年在中國各地迅速走紅。據估計，中國有超過8.5億人觀看這類內容。
 
 中國政府一直支持微短劇產業的發展，視之為一個具有發展潛力的新興文化產業。但隨著這個產業迅速擴張，影響力日益增大，當局也越來越感到不安。
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/36f4/live/0c049e40-f2f3-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75" alt="克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。"></div><p align="center"><em>克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。</em></p>
 
 就在新規公布前幾個小時，中國官方媒體刊登了中國國家主席習近平有關互聯網治理的文章。
 
@@ -2855,6 +2913,10 @@ BBC在熱門短劇應用程式「紅果短劇」上簡單搜尋後發現，本�
 唐斯表示，這些煉油廠的利潤率微薄，採購策略非常靈活，總是在尋找價格最優惠的石油。
 
 路透社報道，2026年初，伊朗石油的售價一度較作為市場基準的布倫特原油每桶低10至11美元。
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/36f4/live/0c049e40-f2f3-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75" alt="克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。"></div><p align="center"><em>克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/af62/live/00f4b580-f852-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前"></div><p align="center"><em>特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前</em></p>
 
 然而，這些貿易活動大多沒有反映在中國官方的海關數據中。根據船舶追蹤數據，伊朗石油經常在馬來西亞附近海域由一艘油輪轉運至另一艘油輪，抵達中國時則申報原產地為馬來西亞或印度尼西亞。
 
@@ -2990,6 +3052,10 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 「很多人這輩子從來沒去過餐廳，」一名2017年逃離朝鮮的女性告訴BBC。
 
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/36f4/live/0c049e40-f2f3-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75" alt="克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。"></div><p align="center"><em>克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/af62/live/00f4b580-f852-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前"></div><p align="center"><em>特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前</em></p>
+
 「外出吃一餐的費用，幾乎等於全家一個月的米錢。這是一大筆錢，」這名要求匿名的女性說。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2e34%2Flive%2Fdbd17e40-e4b1-11f1-a1dc-9f4190df3aa7.jpg.webp&q=75" alt="餐廳燈光明亮，磚牆環繞，桌上擺放著烤肉架，食客們圍坐在餐桌旁。幾位大人和小孩坐在一起，有些人手裡拿著小小的朝鮮國旗。身著黑白制服的服務生端著餐盤穿梭在餐桌之間。"></div><p align="center"><em>餐廳燈光明亮，磚牆環繞，桌上擺放著烤肉架，食客們圍坐在餐桌旁。幾位大人和小孩坐在一起，有些人手裡拿著小小的朝鮮國旗。身著黑白制服的服務生端著餐盤穿梭在餐桌之間。</em></p>
@@ -3116,7 +3182,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 來自利物浦的內容創作者惠特尼·安斯科（Whitney Ainscough）最近在網上發文，表示過去三年一直向家人收取聖誕大餐費用，每名成人25英鎊、每名兒童15英鎊，引發討論。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Faf62%2Flive%2F00f4b580-f852-11f1-a177-cdd300155b36.jpg.webp&q=75" alt="特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前"></div><p align="center"><em>特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前</em></p>
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/36f4/live/0c049e40-f2f3-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75" alt="克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。"></div><p align="center"><em>克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。</em></p>
 
 這名33歲女子表示，收取的費用不僅涵蓋食物開支，還包括準備餐點所使用的電費。
 
@@ -3176,7 +3242,9 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 我的一些朋友過度執着於睡眠和運動的數據評分，甚至為了維持良好數據而不去酒吧。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Faf62%2Flive%2F00f4b580-f852-11f1-a177-cdd300155b36.jpg.webp&q=75" alt="特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前"></div><p align="center"><em>特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前</em></p>
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/af62/live/00f4b580-f852-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前"></div><p align="center"><em>特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F094a%2Flive%2F582919a0-f4e6-11f1-b049-71404b6b1b11.jpg.webp&q=75" alt="4顆軟糖在一隻手上。"></div><p align="center"><em>4顆軟糖在一隻手上。</em></p>
 
 那麼，真的可以透過「生物駭客」技術讓自己「變年輕」嗎？我為自己訂下目標：在10星期內年輕10歲。
 
@@ -3336,6 +3404,10 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 吃甚麼也很重要。他說，酒精是一種毒素，會在體內引發發炎反應，而高脂肪、高糖分的加工食品同樣如此。
 
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/36f4/live/0c049e40-f2f3-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75" alt="克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。"></div><p align="center"><em>克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/af62/live/00f4b580-f852-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前"></div><p align="center"><em>特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前</em></p>
+
 他說：「兩者疊加後會形成雙重打擊，引發更強烈的發炎反應，可能使腦霧、噁心和腸胃不適等症狀變得更嚴重。」
 
 斯科利表示，外出飲酒前較理想的餐點選擇是全麥意大利麵（意粉）。由於其纖維含量高、消化速度較慢，因此能減緩酒精的吸收。
@@ -3411,6 +3483,10 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 已有強力的證據顯示，重新定義人生事件可以有效地影響結果，就像我在我的作品《期望效應》（The Expectation Effect）一書中也探討過這一點。
 
 不妨參考有關探討人類對壓力態度的研究，「如果你將焦慮重新詮釋為興奮，你的表現會更好，你也會感到比較良好，」密西根大學研究員、即將就任耶魯大學心理學助理教授的米凱拉·羅德里格斯（Micaela Rodriguez）表示。
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/36f4/live/0c049e40-f2f3-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75" alt="克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。"></div><p align="center"><em>克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/af62/live/00f4b580-f852-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前"></div><p align="center"><em>特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前</em></p>
 
 重新評估壓力甚至能影響我們的生理：如果我們將焦慮視為一種能量的徵兆，在經歷壓力事件後，心臟將會恢復得更快。
 
@@ -3507,6 +3583,10 @@ BBC運用可公開獲取的技術，成功繞過了旨在防止 AI 散佈有害�
 英國政府向BBC表示，英國針對爆裂物設有嚴格法規，並期望所有網路平台採取強力措施，防止其係統遭濫用以進行非法活動。
 
 英國首相貝安德（Andy Burnham）上週警告 ，AI 正處於一個可能造成「重大危害」的「臨界點」。他表示，當英國明年接任二十國集團（G20）輪值主席國時，將推動各國領袖針對新的安全防護措施達成共識。
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/36f4/live/0c049e40-f2f3-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75" alt="克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。"></div><p align="center"><em>克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/af62/live/00f4b580-f852-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前"></div><p align="center"><em>特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前</em></p>
 
 首相指出，英國就業與退休金部（Department for Work and Pensions） 近期遭受的網路攻擊 ，極可能是利用 AI 工具所發動。因此，他希望能針對全球性的 AI 指導原則展開「新一輪的對話」。
 

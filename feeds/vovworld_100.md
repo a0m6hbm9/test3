@@ -496,25 +496,25 @@ Close Modal Dialog End of dialog window.
 
 最新推荐
 
-● 永旺集团计划在越南追加20亿美元投资
+● 促进越中两党合作和理论经验交流
 
-● 甘肃地震：搜救行动结束
+● 水产品出口预计达124亿美元，迈向新纪录
 
-● 苏林总书记、国家主席：越南愿与二十国集团和国际社会一道促进对话、加强合作
+● 2026年越南—欧盟日：发挥遗产价值促进可持续发展
 
-● 俄罗斯宣布圣诞及新年期间在乌克兰实施三轮停火
+● 越美贸易协定：拓展合作机遇，提升价值链
 
-● 2026年越南工贸部门126家卓越和模范企业获表彰
+● 美国总统特朗普在G20峰会开幕致辞中强调贸易与和平
 
-● 越美结束ART协定谈判
+● 黎氏莲公园再发现九具阵亡士兵遗骸
 
-● 越南西宁省第11区人民法院通知书
+● 推动社会主义学校模式切实有效实施
 
-● 2026/12/14
+● 黎明兴出席2050年岘港总体规划及2075年愿景公布大会
 
-● 越方领导人就甘肃地震灾害向中方致慰问电
+● 为辉煌的战功感到自豪，更加深刻体会到和平的来之不易
 
-● 将越南美术中的胡志明主席形象介绍给国际友人
+● 越美共同推动可持续互利贸易
 
 热点新闻
 
@@ -594,7 +594,11 @@ Facebook
 
 Tag:VOV /VOVWORLD /2026年 /越南 /国际 /防务展 /揭幕
 
-<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/bg-audio.png" alt="Image 72"></div><p align="center"><em>Image 72</em></p>
+This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.
+
+您的评论将在发布前经过审核 提交评论
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/bg-audio.png" alt="Image 73"></div><p align="center"><em>Image 73</em></p>
 
 Video Player is loading.
 
@@ -608,17 +612,17 @@ Current Time 0:00
 
 /
 
-Duration 0:00
+Duration-:-:-
 
 Loaded: 0%
 
-0:00
+0:00:00
 
 Stream Type LIVE
 
 Seek to live, currently behind live LIVE
 
-Remaining Time-0:00
+Remaining Time--:-:-
 
 1x
 
@@ -638,6 +642,8 @@ Subtitles
 
 Audio Track
 
+* default, selected
+
 Picture-in-Picture Fullscreen
 
 This is a modal window.
@@ -654,12 +660,6 @@ Close Modal Dialog End of dialog window.
 
 最新推荐
 
-● 黎明兴出席2050年岘港总体规划及2075年愿景公布大会
-
-● 为辉煌的战功感到自豪，更加深刻体会到和平的来之不易
-
-● 越美共同推动可持续互利贸易
-
 ● 永旺集团计划在越南追加20亿美元投资
 
 ● 甘肃地震：搜救行动结束
@@ -673,6 +673,12 @@ Close Modal Dialog End of dialog window.
 ● 越美结束ART协定谈判
 
 ● 越南西宁省第11区人民法院通知书
+
+● 2026/12/14
+
+● 越方领导人就甘肃地震灾害向中方致慰问电
+
+● 将越南美术中的胡志明主席形象介绍给国际友人
 
 热点新闻
 
@@ -692,7 +698,7 @@ Deputy Director: Cao Dinh Trung
 ---
 ### 2026/12/08
 
-*2026-12-15 06:14*
+*2026-12-08*
 
 English
 
@@ -758,8 +764,6 @@ Tag:VOV VOVWORLD
 
 2026年越南国际防务展开幕：和平、友谊、合作、共同发展
 
-价值300万美元的2026年全球科技奖授予6位海洋研究科学家
-
 越南之声对外部
 
 Director: Pho Cam Hoa
@@ -774,9 +778,9 @@ Deputy Director: Cao Dinh Trung
 
 
 ---
-### 2026/12/05
+### 2026/12/11
 
-*2026-12-05*
+*2026-12-15 06:56*
 
 English
 
@@ -840,8 +844,6 @@ Tag:VOV VOVWORLD
 
 2026年越南国际防务展开幕：和平、友谊、合作、共同发展
 
-价值300万美元的2026年全球科技奖授予6位海洋研究科学家
-
 越南之声对外部
 
 Director: Pho Cam Hoa
@@ -856,9 +858,9 @@ Deputy Director: Cao Dinh Trung
 
 
 ---
-### 2026/12/11
+### 2026/12/07
 
-*2026-12-15 11:42*
+*2026-12-15 06:15*
 
 English
 
@@ -911,184 +913,6 @@ Facebook
 Tag:VOV VOVWORLD
 
 ●
-
-2026年越南—欧盟日：发挥遗产价值促进可持续发展
-
-美国总统特朗普在G20峰会开幕致辞中强调贸易与和平
-
-黎明兴出席2050年岘港总体规划及2075年愿景公布大会
-
-为辉煌的战功感到自豪，更加深刻体会到和平的来之不易
-
-查看全部
-
-美国战略与国际问题研究中心评估在G20框架下推进美越贸易关系的前景
-
-2026年越南国际防务展开幕：和平、友谊、合作、共同发展
-
-越南之声对外部
-
-Director: Pho Cam Hoa
-
-Deputy Director: Nguyen Thu Hoa
-
-Deputy Director: Bui Manh Hung
-
-Deputy Director: Cao Dinh Trung
-
-(084) 38266707 38266707)
-
-
----
-### 2026/12/07
-
-*2026-12-07*
-
-Chinese
-
-English
-
-Vietnamese
-
-Chinese
-
-French
-
-German
-
-Indonesian
-
-Japanese
-
-Khmer
-
-Korean
-
-Lao
-
-Russian
-
-Spanish
-
-Thai
-
-关注 VOVworld
-
-(084) 24 38266809 24 38266809)
-
-(084) 38266707 38266707)
-
-[vovworld@vov.vn - vovtq@sina.com](mailto:vovworld@vov.vn - vovtq@sina.com)
-
-* * English * Vietnamese * Chinese * French * German * Indonesian * Japanese * Khmer * Korean * Lao * Russian * Spanish * Thai
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/2026-03/Frame%20499%20%282%29.png" alt="Image 60"></div><p align="center"><em>Image 60</em></p>
-
-Chinese Chinese)
-
-1. 一周音频
-
-Facebook
-
-Tag:VOV VOVWORLD
-
-This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.
-
-您的评论将在发布前经过审核 提交评论
-
-●
-
-2026年越南—欧盟日：发挥遗产价值促进可持续发展
-
-美国总统特朗普在G20峰会开幕致辞中强调贸易与和平
-
-黎明兴出席2050年岘港总体规划及2075年愿景公布大会
-
-为辉煌的战功感到自豪，更加深刻体会到和平的来之不易
-
-查看全部
-
-美国战略与国际问题研究中心评估在G20框架下推进美越贸易关系的前景
-
-2026年越南国际防务展开幕：和平、友谊、合作、共同发展
-
-越南之声对外部
-
-Director: Pho Cam Hoa
-
-Deputy Director: Nguyen Thu Hoa
-
-Deputy Director: Bui Manh Hung
-
-Deputy Director: Cao Dinh Trung
-
-(084) 38266707 38266707)
-
-
----
-### 2026/12/10
-
-*2026-12-10*
-
-Chinese
-
-English
-
-Vietnamese
-
-Chinese
-
-French
-
-German
-
-Indonesian
-
-Japanese
-
-Khmer
-
-Korean
-
-Lao
-
-Russian
-
-Spanish
-
-Thai
-
-关注 VOVworld
-
-(084) 24 38266809 24 38266809)
-
-(084) 38266707 38266707)
-
-[vovworld@vov.vn - vovtq@sina.com](mailto:vovworld@vov.vn - vovtq@sina.com)
-
-* * English * Vietnamese * Chinese * French * German * Indonesian * Japanese * Khmer * Korean * Lao * Russian * Spanish * Thai
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/2026-03/Frame%20499%20%282%29.png" alt="Image 60"></div><p align="center"><em>Image 60</em></p>
-
-Chinese Chinese)
-
-1. 一周音频
-
-Facebook
-
-2026/12/10, Thứ năm, 20:30
-
-Tag:VOV VOVWORLD
-
-This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.
-
-您的评论将在发布前经过审核 提交评论
-
-●
-
-黎明兴出席2050年岘港总体规划及2075年愿景公布大会
-
-为辉煌的战功感到自豪，更加深刻体会到和平的来之不易
 
 苏林总书记、国家主席：越南愿与二十国集团和国际社会一道促进对话、加强合作
 
@@ -1250,17 +1074,17 @@ Current Time 0:00
 
 /
 
-Duration-:-:-
+Duration 0:00
 
 Loaded: 0%
 
-0:00:00
+0:00
 
 Stream Type LIVE
 
 Seek to live, currently behind live LIVE
 
-Remaining Time--:-:-
+Remaining Time-0:00
 
 1x
 
@@ -1280,8 +1104,6 @@ Subtitles
 
 Audio Track
 
-* default, selected
-
 Picture-in-Picture Fullscreen
 
 This is a modal window.
@@ -1297,16 +1119,6 @@ Reset restore all settings to the default values Done
 Close Modal Dialog End of dialog window.
 
 最新推荐
-
-● 永旺集团计划在越南追加20亿美元投资
-
-● 甘肃地震：搜救行动结束
-
-● 苏林总书记、国家主席：越南愿与二十国集团和国际社会一道促进对话、加强合作
-
-● 俄罗斯宣布圣诞及新年期间在乌克兰实施三轮停火
-
-● 2026年越南工贸部门126家卓越和模范企业获表彰
 
 ● 越美结束ART协定谈判
 
@@ -1318,217 +1130,15 @@ Close Modal Dialog End of dialog window.
 
 ● 将越南美术中的胡志明主席形象介绍给国际友人
 
-热点新闻
+● 2026年越南国际防务展：签署合同超10亿美元
 
-VOV Sonata - FM89：拓展高质量音乐欣赏空间
+● 黎明兴要求提高人民保健质量
 
-越南之声对外部
+● 苏林会见美国一些集团、投资基金领导
 
-Director: Pho Cam Hoa
+● 越南参加二十国集团峰会：扩大合作，争取发展资源
 
-Deputy Director: Nguyen Thu Hoa
-
-Deputy Director: Bui Manh Hung
-
-Deputy Director: Cao Dinh Trung
-
-(084) 38266707 38266707)
-
-
----
-### 嘉莱省诸登亚火山进入金色花季
-
-*2026-11-07*
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261110154008im_/https:/vovworld.vn/sites/default/files/2026-11/mua_vang_13_0.jpg?w=800&quality=75"></div>
-
-星期六, 22:37, 07/11/2026
-
-[VOVWORLD] - 肿柄菊绽放在诸登亚（Chư Đăng Ya）火山山坡上，嘉莱族少女在花边温柔微笑，为嘉莱绚丽的花季增添色彩。
-
-Audio Player Latest Section Popular Section
-
-標籤：VOV、VOVWORLD、诸登亚、进入、金色、花季、嘉莱、少女、展现、风情
-
-
----
-### 从双边关系到共同创造愿景
-
-*2026-11-12*
-
-Chinese
-
-English
-
-Vietnamese
-
-Chinese
-
-French
-
-German
-
-Indonesian
-
-Japanese
-
-Khmer
-
-Korean
-
-Lao
-
-Russian
-
-Spanish
-
-Thai
-
-关注 VOVworld
-
-(084) 24 38266809 24 38266809)
-
-(084) 38266707 38266707)
-
-[vovworld@vov.vn - vovtq@sina.com](mailto:vovworld@vov.vn - vovtq@sina.com)
-
-* * English * Vietnamese * Chinese * French * German * Indonesian * Japanese * Khmer * Korean * Lao * Russian * Spanish * Thai
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/2026-03/Frame%20499%20%282%29.png" alt="Image 55"></div><p align="center"><em>Image 55</em></p>
-
-Chinese Chinese)
-
-1. 越南新纪元
-
-Facebook
-
-2026/11/12, Thứ năm, 22:59
-
-[VOVWORLD] - 越共中央总书记、国家主席苏林刚刚圆满结束对日本的正式访问。访问成果标志着两国关系进入新阶段：成为同行伙伴，共同创造，互利共赢，致力于高质量增长、战略自主和自强。此访是落实越共十四大对外路线的重要举措，有助于汇聚国家综合力量，为越南在新发展阶段实现快速、可持续发展奠定基础。
-
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-11/12.11-tsct_am-anh_2.jpg?w=800&ssl=1&quality=75" alt="Image 71"></div><p align="center"><em>Image 71</em></p>
-
-在越南和日本均步入新发展阶段、国际和地区形势快速复杂演变的背景下，苏林总书记、国家主席此次对日本的正式访问取得了许多重要成果。
-
-确立越日关系新的合作方向
-
-苏林总书记、国家主席此次对日本的正式访问，延续了2026年初以来对各战略伙伴和重要伙伴的一系列高层对外活动。访问不仅巩固了政治互信，还确立了新的合作思路：从传统伙伴关系转向以“同行、共同创造”为支柱的合作。
-
-访问期间，双方签署了一系列重大协议，包括11份部级文件、60份企业间协议，并确定了聚焦科技、创新、数字化转型、半导体、绿色能源和高质量教育培训等核心领域的优先合作方向，为越南工业化、现代化直接创造资源。这正是越南当前合作愿景的不同之处：越南不仅寻求更多投资，还着眼于吸收知识、技术、管理经验和研究能力。重要的是，合作要产生实质性的转移，帮助越南企业提升能力，逐步参与更高附加值的环节。
-
-外交部长黎怀忠评价说：“双方高度一致，并在关于越日关系未来愿景的联合声明中明确体现出来。这些协议非常重要，突出表明双边关系转入了新阶段：成为伙伴，同行，共同创造。目标是实现快速、高质量和可持续的增长。实际上，所签署的协议也为越南新发展阶段直接创造了资源，尤其是在我们关心的领域。
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-11/12.11-tsct_am-anh_3.jpeg" alt="Image 72"></div><p align="center"><em>Image 72</em></p>
-
-具体落实独立自主的对外路线
-
-越南共产党第十四次全国代表大会确定并提升了对外工作的先锋作用，明确其为重要且经常性的任务，有效服务发展和保卫祖国的目标。
-
-苏林总书记、国家主席此次访问日本，被视为落实党的十四大对外路线的重要举措，有助于为国家发展和增强国家实力创造资源和动力，对越南和伙伴双方都具有切实成效。越南驻日本大使范光校表示，此次访问的成果正如人们所期待的那样：
-
-“此次访问贯穿始终的信息是共同定位，确立更高水平的合作框架；在每一个战略领域都以长远眼光开辟发展空间；共同创造价值，让人民享受这些成果。”范光校大使表示。
-
-从地区角度看，越南最高领导人此次访问的意义超出了双边关系框架。从会见日本天皇和皇后、与高市早苗首相会谈，到在日本国会发表演讲，苏林总书记、国家主席在日本的一系列高层外交活动，传递了关于越南发展方向的更广泛信息：越南有决心扩大对外空间，使合作关系多样化，接触新技术和知识资源，同时提升自身在地区和国际事务中的作用。
-
-苏林总书记、国家主席此次对日本的正式访问，不仅是双边关系的新里程碑，也证明了越南坚定追求的方向：主动扩大伙伴关系，争取国际资源，巩固战略自主，提升发展能力。越南不仅希望参与地区变局，还日益朝着更主动塑造合作议程和经济未来的角色迈进，这符合世界发展趋势。
-
-Tag:VOV /VOVWORLD /双边 /关系 /共同 /创造 /愿景 /苏林 /日本
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_large/public/2026-11/11.11-amc-16_0.jpg" alt="Image 73"></div><p align="center"><em>Image 73</em></p>
-
-[VOVWORLD] - 11月11日，在对日本进行正式访问期间，苏林总书记、国家主席及夫人会见了日本德仁天皇和雅子皇后。
-
-<div align="center"><img src="https://vovworld.vn/zh-CN/yuenanxinjiyuan/congshuangbianguanxidaogongtongchuangzaoyuanjing-2480012.vov5" alt="Image 74"></div><p align="center"><em>Image 74</em></p>
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_medium_watermark/public/2026-11/bq-11.11-amc-17_0.jpg" alt="Image 75"></div><p align="center"><em>Image 75</em></p>
-
-[VOVWORLD] - 对日本进行正式访问期间，当地时间11日上午，苏林总书记、国家主席在东京会见了日本部分企业代表。苏林在发表讲话时表示，希望日本银行、证券公司、投资基金、保险机构和金融机构在发展市场基础设施、现代金融工具、长期投资产品和提升风险管理能力等方面加强与越南的合作。
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_medium/public/2026-11/11.11-fms-1-02.jpg" alt="Image 77"></div><p align="center"><em>Image 77</em></p>
-
-[VOVWORLD] - 在对日本进行正式访问期间，当地时间昨天（11月10日）下午，越共中央总书记、国家主席苏林率越南高级代表团访问了日本领先的电子集团之一——名幸集团（Meiko）。
-
-<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/bg-audio.png" alt="Image 79"></div><p align="center"><em>Image 79</em></p>
-
-Video Player is loading.
-
-Play Video
-
-Play Skip Backward Skip Forward
-
-Mute
-
-Current Time 0:00
-
-/
-
-Duration-:-:-
-
-Loaded: 0%
-
-0:00:00
-
-Stream Type LIVE
-
-Seek to live, currently behind live LIVE
-
-Remaining Time--:-:-
-
-1x
-
-Playback Rate
-
-Chapters
-
-* Chapters
-
-Descriptions
-
-* descriptions off, selected
-
-Subtitles
-
-* subtitles settings, opens subtitles settings dialog * subtitles off, selected
-
-Audio Track
-
-* default, selected
-
-Picture-in-Picture Fullscreen
-
-This is a modal window.
-
-Beginning of dialog window. Escape will cancel and close the window.
-
-Text Color Opacity Text Background Color Opacity Caption Area Background Color Opacity
-
-Font Size Text Edge Style Font Family
-
-Reset restore all settings to the default values Done
-
-Close Modal Dialog End of dialog window.
-
-最新推荐
-
-● 水产品出口预计达124亿美元，迈向新纪录
-
-● 2026年越南—欧盟日：发挥遗产价值促进可持续发展
-
-● 越美贸易协定：拓展合作机遇，提升价值链
-
-● 美国总统特朗普在G20峰会开幕致辞中强调贸易与和平
-
-● 黎氏莲公园再发现九具阵亡士兵遗骸
-
-● 推动社会主义学校模式切实有效实施
-
-● 黎明兴出席2050年岘港总体规划及2075年愿景公布大会
-
-● 为辉煌的战功感到自豪，更加深刻体会到和平的来之不易
-
-● 越美共同推动可持续互利贸易
-
-● 永旺集团计划在越南追加20亿美元投资
+● 中国甘肃地震：死亡人数升至61人
 
 热点新闻
 
@@ -1600,7 +1210,7 @@ Facebook
 
 [VOVWORLD] - 11月5日至7日，越南佛教协会第十次全国代表大会（2026至2031年任期）在胡志明市举行。大会恰逢协会成立45周年，是越南宗教生活中的重要里程碑，也是进一步了解越南尊重和保障宗教信仰自由的一贯政策的契机。
 
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-11/5.11-tsct_am-anh_1.jpg?w=800&ssl=1&quality=75" alt="Image 71: 释明忍上座"></div><p align="center"><em>Image 71: 释明忍上座</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2F5.11-tsct_am-anh_1.jpg&q=75" alt="Image 71: 释明忍上座"></div><p align="center"><em>Image 71: 释明忍上座</em></p>
 
 释明忍上座
 
@@ -1616,7 +1226,7 @@ Facebook
 
 除佛教外，越南其他合法宗教组织也积极参与社会活动，关心社区生活，与地方政府携手开展经济社会发展各项运动，帮扶困难群众，关心群众精神生活。由此，宗教的人文价值和社区责任精神在国家生活中继续得到弘扬。
 
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/styles/large/public/2026-11/5.11-tsct_am-anh_2.jpg?w=800&ssl=1&quality=75" alt="Image 72: 释善仁长老"></div><p align="center"><em>Image 72: 释善仁长老</em></p>
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-11/5.11-tsct_am-anh_2.jpg" alt="Image 72: 释善仁长老"></div><p align="center"><em>Image 72: 释善仁长老</em></p>
 
 释善仁长老
 
@@ -1634,13 +1244,13 @@ This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of S
 
 您的评论将在发布前经过审核 提交评论
 
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-10/22.10-tsct_am-anh_3.jpg?w=800&ssl=1&quality=75" alt="Image 74"></div><p align="center"><em>Image 74</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-10%2F22.10-tsct_am-anh_3.jpg&q=75" alt="Image 74"></div><p align="center"><em>Image 74</em></p>
 
 [VOVWORLD] - 土地既是经济发展的重要资源，也与每个公民的资产、生计和生活息息相关。因此，修改补充《土地法》不仅要解决土地管理和使用中的障碍，更要协调好经济发展、国家管理和保障土地使用者合法权益之间的关系。这也是第十六届国会第二次会议讨论《土地法》修正草案时提出的问题。
 
 <div align="center"><img src="https://vovworld.vn/zh-CN/yuenanxinjiyuan/hongyangzongjiaojiazhizaixinjiyuangonggudatuanjiezhenxian-2478095.vov5" alt="Image 75"></div><p align="center"><em>Image 75</em></p>
 
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-10/15.10-tsct-am-anh2.jpg?w=800&ssl=1&quality=75" alt="Image 76"></div><p align="center"><em>Image 76</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-10%2F15.10-tsct-am-anh2.jpg&q=75" alt="Image 76"></div><p align="center"><em>Image 76</em></p>
 
 [VOVWORLD] - 每年的10月17日是为了贫困者日‌。减贫的最终目标不仅是帮助贫困人口克服眼前的困难，更是为他们创造可持续脱贫的基础，并降低返贫风险。这正是越共十四大文件所阐述的精神，强调要构建多层次、现代化、覆盖全民的社会保障体系，确保不让任何人掉队。
 
@@ -1658,17 +1268,17 @@ Current Time 0:00
 
 /
 
-Duration-:-:-
+Duration 0:00
 
 Loaded: 0%
 
-0:00:00
+0:00
 
 Stream Type LIVE
 
 Seek to live, currently behind live LIVE
 
-Remaining Time--:-:-
+Remaining Time-0:00
 
 1x
 
@@ -1688,8 +1298,6 @@ Subtitles
 
 Audio Track
 
-* default, selected
-
 Picture-in-Picture Fullscreen
 
 This is a modal window.
@@ -1706,10 +1314,6 @@ Close Modal Dialog End of dialog window.
 
 最新推荐
 
-● 永旺集团计划在越南追加20亿美元投资
-
-● 甘肃地震：搜救行动结束
-
 ● 苏林总书记、国家主席：越南愿与二十国集团和国际社会一道促进对话、加强合作
 
 ● 俄罗斯宣布圣诞及新年期间在乌克兰实施三轮停火
@@ -1725,6 +1329,10 @@ Close Modal Dialog End of dialog window.
 ● 越方领导人就甘肃地震灾害向中方致慰问电
 
 ● 将越南美术中的胡志明主席形象介绍给国际友人
+
+● 2026年越南国际防务展：签署合同超10亿美元
+
+● 黎明兴要求提高人民保健质量
 
 热点新闻
 
@@ -1820,7 +1428,7 @@ Facebook
 
 更重要的是，规划、土地价格、补偿和安置计划等信息的公开必须与接收和处理公民建议意见的机制相辅相成。当土地相关决策得到清晰解释、贯彻执行并落实问责时，社会共识才能得到加强。国会主席陈青敏强调完善法律草案的重要性，并指出：“土地法必须精心、全面地起草、讨论。鉴于《土地法》关系到整体经济和人民生活，我们必须在本次会议上优先完成并通过《土地法》。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-10%2F22.10-tsct_am-anh_3.jpg&q=75" alt="Image 74: 10月22日的延鸿会场 图自: quochoi.vn"></div><p align="center"><em>Image 74: 10月22日的延鸿会场 图自: quochoi.vn</em></p>
+<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-10/22.10-tsct_am-anh_3.jpg?w=800&ssl=1&quality=75" alt="Image 74: 10月22日的延鸿会场 图自: quochoi.vn"></div><p align="center"><em>Image 74: 10月22日的延鸿会场 图自: quochoi.vn</em></p>
 
 10月22日的延鸿会场 图自: quochoi.vn
 
@@ -1834,7 +1442,7 @@ This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of S
 
 您的评论将在发布前经过审核 提交评论
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-10%2F15.10-tsct-am-anh2.jpg&q=75" alt="Image 76"></div><p align="center"><em>Image 76</em></p>
+<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-10/15.10-tsct-am-anh2.jpg?w=800&ssl=1&quality=75" alt="Image 76"></div><p align="center"><em>Image 76</em></p>
 
 [VOVWORLD] - 每年的10月17日是为了贫困者日‌。减贫的最终目标不仅是帮助贫困人口克服眼前的困难，更是为他们创造可持续脱贫的基础，并降低返贫风险。这正是越共十四大文件所阐述的精神，强调要构建多层次、现代化、覆盖全民的社会保障体系，确保不让任何人掉队。
 
@@ -1844,11 +1452,11 @@ This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of S
 
 [VOVWORLD] - 越南共产党第十四届中央委员会第四次全体会议于10月8日在河内闭幕。会议讨论的内容之一，是干部队伍建设以及根本、全面革新干部工作。一切决策，只有由品质、能力、责任感都过硬的干部队伍来执行，才能真正落地见效。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-09%2F17.9-tsct%2520am-anh%25201.jpg&q=75" alt="Image 80"></div><p align="center"><em>Image 80</em></p>
+<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-09/17.9-tsct%20am-anh%201.jpg?w=800&ssl=1&quality=75" alt="Image 80"></div><p align="center"><em>Image 80</em></p>
 
 [VOVWORLD] - 越南共产党领导革命100年总结、未来100年国家发展领导方向暨社会主义过渡时期国家建设纲领40年实施总结指导委员会第二次会议，9月17日上午在河内举行。在党领导革命近100年的历程中，许多规律性经验得到总结，成为越南在新发展阶段的宝贵财富。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-09%2F10.09_tsct_am_01_0.jpg&q=75" alt="Image 82"></div><p align="center"><em>Image 82</em></p>
+<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-09/10.09_tsct_am_01_0.jpg?w=800&ssl=1&quality=75" alt="Image 82"></div><p align="center"><em>Image 82</em></p>
 
 [VOVWORLD] - 在过去二十多年里，人数超过650万的海外越南人群体已成为国家的重要资源。除资金资源外，海外侨胞在知识、经验和国际人脉方面的资源，也正通过适当的体制和机制，准确投入到新纪元国家发展洪流中。
 
@@ -1914,209 +1522,11 @@ Close Modal Dialog End of dialog window.
 
 最新推荐
 
-● 永旺集团计划在越南追加20亿美元投资
+● 美国总统特朗普在G20峰会开幕致辞中强调贸易与和平
 
-● 甘肃地震：搜救行动结束
+● 黎氏莲公园再发现九具阵亡士兵遗骸
 
-● 苏林总书记、国家主席：越南愿与二十国集团和国际社会一道促进对话、加强合作
-
-● 俄罗斯宣布圣诞及新年期间在乌克兰实施三轮停火
-
-● 2026年越南工贸部门126家卓越和模范企业获表彰
-
-● 越美结束ART协定谈判
-
-● 越南西宁省第11区人民法院通知书
-
-● 2026/12/14
-
-● 越方领导人就甘肃地震灾害向中方致慰问电
-
-● 将越南美术中的胡志明主席形象介绍给国际友人
-
-热点新闻
-
-越南之声对外部
-
-Director: Pho Cam Hoa
-
-Deputy Director: Nguyen Thu Hoa
-
-Deputy Director: Bui Manh Hung
-
-Deputy Director: Cao Dinh Trung
-
-(084) 38266707 38266707)
-
-
----
-### 构建多层次、现代化、覆盖全民的社会保障体系
-
-*2026-10-15*
-
-Chinese
-
-English
-
-Vietnamese
-
-Chinese
-
-French
-
-German
-
-Indonesian
-
-Japanese
-
-Khmer
-
-Korean
-
-Lao
-
-Russian
-
-Spanish
-
-Thai
-
-关注 VOVworld
-
-(084) 24 38266809 24 38266809)
-
-(084) 38266707 38266707)
-
-[vovworld@vov.vn - vovtq@sina.com](mailto:vovworld@vov.vn - vovtq@sina.com)
-
-* * English * Vietnamese * Chinese * French * German * Indonesian * Japanese * Khmer * Korean * Lao * Russian * Spanish * Thai
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/2026-03/Frame%20499%20%282%29.png" alt="Image 55"></div><p align="center"><em>Image 55</em></p>
-
-Chinese Chinese)
-
-1. 越南新纪元
-
-Facebook
-
-2026/10/15, Thứ năm, 16:30
-
-[VOVWORLD] - 每年的10月17日是为了贫困者日‌。减贫的最终目标不仅是帮助贫困人口克服眼前的困难，更是为他们创造可持续脱贫的基础，并降低返贫风险。这正是越共十四大文件所阐述的精神，强调要构建多层次、现代化、覆盖全民的社会保障体系，确保不让任何人掉队。
-
-享有社会保障是人民的基本权利，是国家和全社会的责任，是对人民和国家未来的直接投资。政策的有效性必须通过社会稳定和人民信任得到充分肯定。
-
-减贫政策成效
-
-在岘港昆江山区乡，戈都族占人口的90%以上。通过有效整合国家目标资金和其他综合资金，扶贫工作取得了许多积极成果。岘港市昆江山区乡人委会主席杜友松表示：“昆江乡受益于三大国家重点项目政策，包括基础设施建设、经济发展和经济模式开发。贫困率年均下降超过5%，体现了党和国家对少数民族的关怀。”
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-10/15.10-tsct-am-anh1.jpg" alt="Image 71: 岘港市山区人民获得生猪养殖和畜牧业发展支持"></div><p align="center"><em>Image 71: 岘港市山区人民获得生猪养殖和畜牧业发展支持</em></p>
-
-岘港市山区人民获得生猪养殖和畜牧业发展支持
-
-作为纯农边境乡，西宁省宣平乡将减贫列为重点任务。该乡全面落实了对生计、住房和基本生活条件的扶持政策。仅在卡荣村，大多数村民就拥有稳定的住房。村委会副主任陈伯维表示：“目前，村里有5个贫困户，主要从事农业。今年，政府资助为一个贫困户盖了新房，村民们非常高兴。现在大多数贫困户都有了稳定的住所。至于另外2个近贫困户，地方政府正在寻求其他途径提供帮助。”
-
-投资社会保障就是投资未来
-
-越南的社会保障工作取得了显著成就。减贫、信贷、住房、医疗、教育、就业和灾害救助等方面的政策已成为数百万家庭的坚实依靠。根据越南多维贫困标准，2025年，越南的贫困户率降至1.3%左右，比2024年下降1个百分点。目前，越南有超过9900万人参加了医疗保险（覆盖96.9%的人口），约有250万人领取社会退休福利。
-
-然而，越南拥有超过1700万老年人口，预计到2036年，60岁及以上人口将占总人口的20%以上，这将使越南进入人口老龄化阶段，并对收入、医疗保健和长期护理产生迫切需求。自然灾害、流行病、自动化和劳动力市场波动也带来了新的脆弱性。为了保护民众免受上述风险的影响，国家必须制定正确的政策，并且社会保障体系必须具备预测、应对和及时提供支持的能力。
-
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-10/15.10-tsct-am-anh2.jpg?w=800&ssl=1&quality=75" alt="Image 72: 西宁省宣平乡加荣村的范氏原居民（32岁）现在有了稳定的工作和收入，负担减轻了"></div><p align="center"><em>Image 72: 西宁省宣平乡加荣村的范氏原居民（32岁）现在有了稳定的工作和收入，负担减轻了</em></p>
-
-西宁省宣平乡加荣村的范氏原居民（32岁）现在有了稳定的工作和收入，负担减轻了
-
-8月25日下午，在与政府党委会就社会保障政策落实情况举行的工作会议上，苏林总书记、国家主席强调，落实“不让任何人掉队”精神的成果必须是可验证的。苏林强调：“我们必须建立社会保障档案和中央服务联络点。政府必须抓紧建立国家社会保障数据库，将人口、保险、税收、就业、健康、教育、住房和自然灾害等数据纳入，做好安全和隐私保护。每个公民都应拥有伴其一生的社会保障档案，同时全面评估每个家庭的情况和救助需求。我们必须守好社会保障底线，革新社会救助政策。我们必须审查和整合重叠项目，减少服务点数量，规范核心标准，同时保留地方处理具体问题的空间。救助程度必须根据最低生活水平、物价波动和预算能力进行调整，为遭遇突发状况的人提供及时的额外救助。”
-
-落实该指示，越南政府近日发布了实施计划。该计划概述了具体的行动路线图，并设定了两个战略性时间节点：到2030年，基本建立起多层次、包容性和数字化的社会保障体系，确保所有公民享有最低社会保障；到2045年，该体系将达到高收入发达国家的标准，具备优质服务、可持续的财政资源、透明的实施以及快速应对风险的能力。
-
-社会保障并非短期救助政策，而是可持续的社会基础，巩固减贫目标成果，为越南增强自身能力、实现繁荣发展的愿景注入动力。（完）
-
-Tag:VOV /VOVWORLD /构建 /多层次 /现代化 /覆盖 /全民 /社会 /保障 /体系
-
-This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.
-
-您的评论将在发布前经过审核 提交评论
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_large/public/2026-10/14.10_tsqt_am.jpg" alt="Image 74"></div><p align="center"><em>Image 74</em></p>
-
-[VOVWORLD] - 10月9日，美国政府与俄罗斯达成协议，将从俄罗斯购买柴油，以缓解燃油价格压力。该协议不仅对能源市场产生重大影响，也被视为俄乌冲突中一个至关重要的地缘政治动向。
-
-<div align="center"><img src="https://vovworld.vn/zh-CN/yuenanxinjiyuan/goujianduocengcixiandaihuafugaiquanmindeshehuibaozhangtixi-2472968.vov5" alt="Image 75"></div><p align="center"><em>Image 75</em></p>
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_medium/public/2026-10/TSCT%20AM-anh%201.jpg" alt="Image 76"></div><p align="center"><em>Image 76</em></p>
-
-[VOVWORLD] - 10月13日是越南企业家日。越南企业家队伍正发挥决定性作用，成为推动国家向两位数增长目标冲刺突破的核心力量。新的使命不仅要求企业扩大规模，更要求企业家群体革新发展模式，自信地为独立自主的国内经济打造强大的竞争力。
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_medium_watermark/public/2026-10/bq-12.10-tsct-am-anh_2.jpg" alt="Image 78"></div><p align="center"><em>Image 78</em></p>
-
-[VOVWORLD] - 10月11日至15日，越南国会主席陈青敏对中国进行正式访问并共同主持越南国会与中国全国人大联合委员会第二次会议。此访延续两党、两国密切的高层交往，将高层共识化为具体计划、项目和切实合作成果。
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_medium/public/2026-10/10.10-tsqt-am-anh_2.jpg" alt="Image 80"></div><p align="center"><em>Image 80</em></p>
-
-[VOVWORLD] - 欧盟（EU）和中国正努力通过对话为贸易紧张降温，其背景是欧洲急于设法解决对华贸易逆差日益扩大问题，同时希望北京在市场开放或出口限制方面作出更具体的承诺。
-
-<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/bg-audio.png" alt="Image 82"></div><p align="center"><em>Image 82</em></p>
-
-Video Player is loading.
-
-Play Video
-
-Play Skip Backward Skip Forward
-
-Mute
-
-Current Time 0:00
-
-/
-
-Duration-:-:-
-
-Loaded: 0%
-
-0:00:00
-
-Stream Type LIVE
-
-Seek to live, currently behind live LIVE
-
-Remaining Time--:-:-
-
-1x
-
-Playback Rate
-
-Chapters
-
-* Chapters
-
-Descriptions
-
-* descriptions off, selected
-
-Subtitles
-
-* subtitles settings, opens subtitles settings dialog * subtitles off, selected
-
-Audio Track
-
-* default, selected
-
-Picture-in-Picture Fullscreen
-
-This is a modal window.
-
-Beginning of dialog window. Escape will cancel and close the window.
-
-Text Color Opacity Text Background Color Opacity Caption Area Background Color Opacity
-
-Font Size Text Edge Style Font Family
-
-Reset restore all settings to the default values Done
-
-Close Modal Dialog End of dialog window.
-
-最新推荐
+● 推动社会主义学校模式切实有效实施
 
 ● 黎明兴出席2050年岘港总体规划及2075年愿景公布大会
 
@@ -2131,12 +1541,6 @@ Close Modal Dialog End of dialog window.
 ● 苏林总书记、国家主席：越南愿与二十国集团和国际社会一道促进对话、加强合作
 
 ● 俄罗斯宣布圣诞及新年期间在乌克兰实施三轮停火
-
-● 2026年越南工贸部门126家卓越和模范企业获表彰
-
-● 越美结束ART协定谈判
-
-● 越南西宁省第11区人民法院通知书
 
 热点新闻
 
@@ -2208,7 +1612,7 @@ Facebook
 
 [VOVWORLD] - 越南共产党领导革命100年总结、未来100年国家发展领导方向暨社会主义过渡时期国家建设纲领40年实施总结指导委员会第二次会议，9月17日上午在河内举行。在党领导革命近100年的历程中，许多规律性经验得到总结，成为越南在新发展阶段的宝贵财富。
 
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-09/17.9-tsct%20am-anh%201.jpg?w=800&ssl=1&quality=75" alt="Image 71: 越南共产党领导革命100年总结、未来100年国家发展领导方向暨社会主义过渡时期国家建设纲领40年实施总结指导委员会第二次会议举行。苏林总书记、国家主席主持会议并发表讲话。"></div><p align="center"><em>Image 71: 越南共产党领导革命100年总结、未来100年国家发展领导方向暨社会主义过渡时期国家建设纲领40年实施总结指导委员会第二次会议举行。苏林总书记、国家主席主持会议并发表讲话。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-09%2F17.9-tsct%2520am-anh%25201.jpg&q=75" alt="Image 71: 越南共产党领导革命100年总结、未来100年国家发展领导方向暨社会主义过渡时期国家建设纲领40年实施总结指导委员会第二次会议举行。苏林总书记、国家主席主持会议并发表讲话。"></div><p align="center"><em>Image 71: 越南共产党领导革命100年总结、未来100年国家发展领导方向暨社会主义过渡时期国家建设纲领40年实施总结指导委员会第二次会议举行。苏林总书记、国家主席主持会议并发表讲话。</em></p>
 
 越南共产党领导革命100年总结、未来100年国家发展领导方向暨社会主义过渡时期国家建设纲领40年实施总结指导委员会第二次会议举行。苏林总书记、国家主席主持会议并发表讲话。
 
@@ -2246,7 +1650,7 @@ This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of S
 
 您的评论将在发布前经过审核 提交评论
 
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-09/10.09_tsct_am_01_0.jpg?w=800&ssl=1&quality=75" alt="Image 74"></div><p align="center"><em>Image 74</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-09%2F10.09_tsct_am_01_0.jpg&q=75" alt="Image 74"></div><p align="center"><em>Image 74</em></p>
 
 [VOVWORLD] - 在过去二十多年里，人数超过650万的海外越南人群体已成为国家的重要资源。除资金资源外，海外侨胞在知识、经验和国际人脉方面的资源，也正通过适当的体制和机制，准确投入到新纪元国家发展洪流中。
 
@@ -2322,213 +1726,17 @@ Close Modal Dialog End of dialog window.
 
 最新推荐
 
-● 永旺集团计划在越南追加20亿美元投资
+● 美国总统特朗普在G20峰会开幕致辞中强调贸易与和平
 
-● 甘肃地震：搜救行动结束
+● 黎氏莲公园再发现九具阵亡士兵遗骸
 
-● 苏林总书记、国家主席：越南愿与二十国集团和国际社会一道促进对话、加强合作
+● 推动社会主义学校模式切实有效实施
 
-● 俄罗斯宣布圣诞及新年期间在乌克兰实施三轮停火
+● 黎明兴出席2050年岘港总体规划及2075年愿景公布大会
 
-● 2026年越南工贸部门126家卓越和模范企业获表彰
+● 为辉煌的战功感到自豪，更加深刻体会到和平的来之不易
 
-● 越美结束ART协定谈判
-
-● 越南西宁省第11区人民法院通知书
-
-● 2026/12/14
-
-● 越方领导人就甘肃地震灾害向中方致慰问电
-
-● 将越南美术中的胡志明主席形象介绍给国际友人
-
-热点新闻
-
-越南之声对外部
-
-Director: Pho Cam Hoa
-
-Deputy Director: Nguyen Thu Hoa
-
-Deputy Director: Bui Manh Hung
-
-Deputy Director: Cao Dinh Trung
-
-(084) 38266707 38266707)
-
-
----
-### 将海外侨胞资源引入国家发展的正确轨道
-
-*2026-09-10*
-
-Chinese
-
-English
-
-Vietnamese
-
-Chinese
-
-French
-
-German
-
-Indonesian
-
-Japanese
-
-Khmer
-
-Korean
-
-Lao
-
-Russian
-
-Spanish
-
-Thai
-
-关注 VOVworld
-
-(084) 24 38266809 24 38266809)
-
-(084) 38266707 38266707)
-
-[vovworld@vov.vn - vovtq@sina.com](mailto:vovworld@vov.vn - vovtq@sina.com)
-
-* * English * Vietnamese * Chinese * French * German * Indonesian * Japanese * Khmer * Korean * Lao * Russian * Spanish * Thai
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/2026-03/Frame%20499%20%282%29.png" alt="Image 57"></div><p align="center"><em>Image 57</em></p>
-
-Chinese Chinese)
-
-1. 越南新纪元
-
-Facebook
-
-2026/09/10, Thứ năm, 14:57
-
-[VOVWORLD] - 在过去二十多年里，人数超过650万的海外越南人群体已成为国家的重要资源。除资金资源外，海外侨胞在知识、经验和国际人脉方面的资源，也正通过适当的体制和机制，准确投入到新纪元国家发展洪流中。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-09%2F10.09_tsct_am_01_0.jpg&q=75" alt="Image 73"></div><p align="center"><em>Image 73</em></p>
-
-在新阶段，问题不在于如何让海外侨胞作出更多贡献，而在于如何让有能力、有意愿贡献的人找到正确的地方、正确的需求，以及足够便利的机制，将其能力转化为国家的价值。中央第23号决议正是一个重要基础，为海外侨胞直接、实质和有效参与国家发展进程提供了机制和便利条件。
-
-海外侨胞的积极反响
-
-中央关于海外越南人工作的第36号决议颁布二十多年后，近期出台的第23号决议也正引发世界各地越南人社区的关注和积极响应。旅俄越南人协会副主席兼秘书长陈富顺表示："第23号决议有重要变化。第一，其核心是确定海外侨胞的地位和资源。以前是重要资源，现在是重要的战略资源。以前我们只将海外侨胞定义为民族大团结不可分割的一部分，如今第23号决议确定海外侨胞是助力国家发展的非常重要的资源之一。"
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-09/10.09_tsct_am_02_0.jpg" alt="Image 74: 旅俄越南人协会副主席兼秘书长陈富顺"></div><p align="center"><em>Image 74: 旅俄越南人协会副主席兼秘书长陈富顺</em></p>
-
-旅俄越南人协会副主席兼秘书长陈富顺
-
-从对地位认识的变化出发，第23号决议也提出了更大力发挥海外越南人资源作用的要求，不仅是资金，还包括智慧、专业、管理经验和国际人脉。从这一实际出发，广大海外侨胞正以新的心态准备为国家作出贡献。
-
-关注苏林总书记、国家主席对法国进行国事访问的越法全球对接协会（GCVF）主席陈辉煌期望："最重要的是如何将宏观战略层面的承诺转化为具体的合作计划，为两国人民和企业带来切实利益。总体而言，法国拥有许多与越南当前发展需求相契合的优势，特别是在科技、创新、高素质人才培养、绿色转型、能源和金融等领域。"
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-09/10.09_tsct_am_03_0.jpeg" alt="Image 75: 越法全球对接协会主席陈辉煌"></div><p align="center"><em>Image 75: 越法全球对接协会主席陈辉煌</em></p>
-
-越法全球对接协会主席陈辉煌
-
-与此同时，法国Bullion医院功能康复科主任武全忠医生表示："我们有大量在法国生活和工作的越南科技人才。推动越法关系将有助于更好地开发这一知识资源，比如加强各院所、大学之间的培训合作，以及推动由海外侨胞专家发挥核心作用的科技项目。"
-
-越南与世界间的桥梁
-
-发挥每一位海外越南人作为越南与世界桥梁的作用，是新形势下一个合适的方向。在近期的出访中，党和国家领导人一直特别关注，并举行与海外越南人社区的会面和接触，强调，海外侨胞不仅是越南民族共同体不可分割的一部分，更是国家发展进程中的重要资源，特别是在知识、技术、治理经验和国际人脉方面。
-
-这一信息得到了日益积极的响应，正如旅居荷兰的吴氏碧玉女士和澳大利亚4Ways集团总经理李黄维所分享：
-
-"每一位海外侨胞背后都有一个知识生态系统和资源，可以与越南对接，为国家的教育、科技和经济发展作出贡献。越南日益开放，海外侨胞希望合作并与越南共同发展。"
-
-"法律和支持企业的机制日益明确，为海外侨胞回国投资创造了有利条件。我愿继续联系更多海外伙伴和企业，共同回到家乡开展长期合作与发展。"
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-09/10.09_tsct_am_04_0.png" alt="Image 76: 旅居荷兰的吴氏碧玉女士和澳大利亚4Ways集团总经理李黄维"></div><p align="center"><em>Image 76: 旅居荷兰的吴氏碧玉女士和澳大利亚4Ways集团总经理李黄维</em></p>
-
-旅居荷兰的吴氏碧玉女士和澳大利亚4Ways集团总经理李黄维
-
-越来越多的海外越南专家、科学家和企业家回国，带来知识、技术、经验和国际人脉，直接为国家发展作出贡献。特别是，年轻一代海外越南人正成为连接越南与全球知识、技术、市场和机遇的"节点"，为家乡增添更多资源。
-
-Tag:VOV /VOVWORLD /海外 /侨胞 /资源 /引入 /国家 /发展 /正确 /轨道
-
-This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.
-
-您的评论将在发布前经过审核 提交评论
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_large/public/2026-09/3.9-tsct_am-anh_1_0.jpg" alt="Image 78"></div><p align="center"><em>Image 78</em></p>
-
-[VOVWORLD] - 由越共中央政治局、书记处于2026年9月3日上午组织的政治局若干决议、指示全国贯彻落实会议，不仅是一次广泛深入的政治活动，更传递了具有分量的信息，体现了越南国家治理思维中的战略眼光，也将提升党在新纪元的领导能力。
-
-<div align="center"><img src="https://vovworld.vn/zh-CN/yuenan-tengfeixinjiyuan/jianghaiwaiqiaobaoziyuanyinruguojiafazhandezhengqueguidao-2464348.vov5" alt="Image 79"></div><p align="center"><em>Image 79</em></p>
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_medium/public/2026-08/27.08_tsct_am_01_0.jpg" alt="Image 80"></div><p align="center"><em>Image 80</em></p>
-
-[VOVWORLD] - 从2004年3月26日的第36号决议到2026年8月2日的第23号决议，中央政治局关于海外越南人工作的思维已有了重要发展。如果说第36号决议为巩固民族大团结、关心、支持和创造条件让海外同胞心系祖国奠定了基础，那么第23号决议则进一步提升了思维高度——不仅建立联系，更要主动发挥资源作用，创造空间让海外越南人共同参与国家建设与发展。
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_medium/public/2026-08/bq-20.8-tsct%20am-anh%201.jpg" alt="Image 82"></div><p align="center"><em>Image 82</em></p>
-
-[VOVWORLD] - 越南人民正沉浸在纪念八月革命胜利81周年的热烈气氛中。八月革命不仅结束了殖民封建统治，更是一场为了人民的革命——为了人民的生存权、自由权和追求幸福权利的革命。自这场伟大胜利以来，人民的幸福已成为国家各个发展阶段的最优先目标。
-
-<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/bg-audio.png" alt="Image 84"></div><p align="center"><em>Image 84</em></p>
-
-Video Player is loading.
-
-Play Video
-
-Play Skip Backward Skip Forward
-
-Mute
-
-Current Time 0:00
-
-/
-
-Duration 0:00
-
-Loaded: 0%
-
-0:00
-
-Stream Type LIVE
-
-Seek to live, currently behind live LIVE
-
-Remaining Time-0:00
-
-1x
-
-Playback Rate
-
-Chapters
-
-* Chapters
-
-Descriptions
-
-* descriptions off, selected
-
-Subtitles
-
-* subtitles settings, opens subtitles settings dialog * subtitles off, selected
-
-Audio Track
-
-Picture-in-Picture Fullscreen
-
-This is a modal window.
-
-Beginning of dialog window. Escape will cancel and close the window.
-
-Text Color Opacity Text Background Color Opacity Caption Area Background Color Opacity
-
-Font Size Text Edge Style Font Family
-
-Reset restore all settings to the default values Done
-
-Close Modal Dialog End of dialog window.
-
-最新推荐
+● 越美共同推动可持续互利贸易
 
 ● 永旺集团计划在越南追加20亿美元投资
 
@@ -2537,18 +1745,6 @@ Close Modal Dialog End of dialog window.
 ● 苏林总书记、国家主席：越南愿与二十国集团和国际社会一道促进对话、加强合作
 
 ● 俄罗斯宣布圣诞及新年期间在乌克兰实施三轮停火
-
-● 2026年越南工贸部门126家卓越和模范企业获表彰
-
-● 越美结束ART协定谈判
-
-● 越南西宁省第11区人民法院通知书
-
-● 2026/12/14
-
-● 越方领导人就甘肃地震灾害向中方致慰问电
-
-● 将越南美术中的胡志明主席形象介绍给国际友人
 
 热点新闻
 
@@ -2620,7 +1816,7 @@ Facebook
 
 [VOVWORLD] - 越方在北京开展推广活动 吸引中国游客
 
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-11/bq-26.11-fm%20sang-5-viet%20nam-anh%203.jpg?w=800&ssl=1&quality=75" alt="Image 70"></div><p align="center"><em>Image 70</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2Fbq-26.11-fm%2520sang-5-viet%2520nam-anh%25203.jpg&q=75" alt="Image 70"></div><p align="center"><em>Image 70</em></p>
 
 11月25日，越南国家旅游局在中国北京举办越南旅游推介与商务对接活动。活动旨在介绍越南旅游目的地、产品及服务，同时在2026-2027越中旅游合作年框架下，促进两国企业合作。
 
@@ -2650,17 +1846,17 @@ Current Time 0:00
 
 /
 
-Duration 0:00
+Duration-:-:-
 
 Loaded: 0%
 
-0:00
+0:00:00
 
 Stream Type LIVE
 
 Seek to live, currently behind live LIVE
 
-Remaining Time-0:00
+Remaining Time--:-:-
 
 1x
 
@@ -2680,6 +1876,8 @@ Subtitles
 
 Audio Track
 
+* default, selected
+
 Picture-in-Picture Fullscreen
 
 This is a modal window.
@@ -2696,27 +1894,31 @@ Close Modal Dialog End of dialog window.
 
 最新推荐
 
-● 水产品出口预计达124亿美元，迈向新纪录
+● 苏林总书记、国家主席：越南愿与二十国集团和国际社会一道促进对话、加强合作
 
-● 2026年越南—欧盟日：发挥遗产价值促进可持续发展
+● 俄罗斯宣布圣诞及新年期间在乌克兰实施三轮停火
 
-● 越美贸易协定：拓展合作机遇，提升价值链
+● 2026年越南工贸部门126家卓越和模范企业获表彰
 
-● 美国总统特朗普在G20峰会开幕致辞中强调贸易与和平
+● 越美结束ART协定谈判
 
-● 黎氏莲公园再发现九具阵亡士兵遗骸
+● 越南西宁省第11区人民法院通知书
 
-● 推动社会主义学校模式切实有效实施
+● 2026/12/14
 
-● 黎明兴出席2050年岘港总体规划及2075年愿景公布大会
+● 越方领导人就甘肃地震灾害向中方致慰问电
 
-● 为辉煌的战功感到自豪，更加深刻体会到和平的来之不易
+● 将越南美术中的胡志明主席形象介绍给国际友人
 
-● 越美共同推动可持续互利贸易
+● 2026年越南国际防务展：签署合同超10亿美元
 
-● 永旺集团计划在越南追加20亿美元投资
+● 黎明兴要求提高人民保健质量
 
 热点新闻
+
+美国战略与国际问题研究中心评估在G20框架下推进美越贸易关系的前景
+
+2026年越南国际防务展开幕：和平、友谊、合作、共同发展
 
 越南之声对外部
 
@@ -2882,10 +2084,6 @@ Close Modal Dialog End of dialog window.
 
 最新推荐
 
-● 永旺集团计划在越南追加20亿美元投资
-
-● 甘肃地震：搜救行动结束
-
 ● 苏林总书记、国家主席：越南愿与二十国集团和国际社会一道促进对话、加强合作
 
 ● 俄罗斯宣布圣诞及新年期间在乌克兰实施三轮停火
@@ -2901,6 +2099,10 @@ Close Modal Dialog End of dialog window.
 ● 越方领导人就甘肃地震灾害向中方致慰问电
 
 ● 将越南美术中的胡志明主席形象介绍给国际友人
+
+● 2026年越南国际防务展：签署合同超10亿美元
+
+● 黎明兴要求提高人民保健质量
 
 热点新闻
 
@@ -3072,16 +2274,6 @@ Close Modal Dialog End of dialog window.
 
 最新推荐
 
-● 永旺集团计划在越南追加20亿美元投资
-
-● 甘肃地震：搜救行动结束
-
-● 苏林总书记、国家主席：越南愿与二十国集团和国际社会一道促进对话、加强合作
-
-● 俄罗斯宣布圣诞及新年期间在乌克兰实施三轮停火
-
-● 2026年越南工贸部门126家卓越和模范企业获表彰
-
 ● 越美结束ART协定谈判
 
 ● 越南西宁省第11区人民法院通知书
@@ -3091,6 +2283,16 @@ Close Modal Dialog End of dialog window.
 ● 越方领导人就甘肃地震灾害向中方致慰问电
 
 ● 将越南美术中的胡志明主席形象介绍给国际友人
+
+● 2026年越南国际防务展：签署合同超10亿美元
+
+● 黎明兴要求提高人民保健质量
+
+● 苏林会见美国一些集团、投资基金领导
+
+● 越南参加二十国集团峰会：扩大合作，争取发展资源
+
+● 中国甘肃地震：死亡人数升至61人
 
 热点新闻
 
@@ -3222,17 +2424,17 @@ Current Time 0:00
 
 /
 
-Duration 0:00
+Duration-:-:-
 
 Loaded: 0%
 
-0:00
+0:00:00
 
 Stream Type LIVE
 
 Seek to live, currently behind live LIVE
 
-Remaining Time-0:00
+Remaining Time--:-:-
 
 1x
 
@@ -3252,6 +2454,8 @@ Subtitles
 
 Audio Track
 
+* default, selected
+
 Picture-in-Picture Fullscreen
 
 This is a modal window.
@@ -3268,6 +2472,12 @@ Close Modal Dialog End of dialog window.
 
 最新推荐
 
+● 美国总统特朗普在G20峰会开幕致辞中强调贸易与和平
+
+● 黎氏莲公园再发现九具阵亡士兵遗骸
+
+● 推动社会主义学校模式切实有效实施
+
 ● 黎明兴出席2050年岘港总体规划及2075年愿景公布大会
 
 ● 为辉煌的战功感到自豪，更加深刻体会到和平的来之不易
@@ -3281,12 +2491,6 @@ Close Modal Dialog End of dialog window.
 ● 苏林总书记、国家主席：越南愿与二十国集团和国际社会一道促进对话、加强合作
 
 ● 俄罗斯宣布圣诞及新年期间在乌克兰实施三轮停火
-
-● 2026年越南工贸部门126家卓越和模范企业获表彰
-
-● 越美结束ART协定谈判
-
-● 越南西宁省第11区人民法院通知书
 
 热点新闻
 
@@ -3408,17 +2612,17 @@ Current Time 0:00
 
 /
 
-Duration 0:00
+Duration-:-:-
 
 Loaded: 0%
 
-0:00
+0:00:00
 
 Stream Type LIVE
 
 Seek to live, currently behind live LIVE
 
-Remaining Time-0:00
+Remaining Time--:-:-
 
 1x
 
@@ -3438,6 +2642,8 @@ Subtitles
 
 Audio Track
 
+* default, selected
+
 Picture-in-Picture Fullscreen
 
 This is a modal window.
@@ -3454,12 +2660,6 @@ Close Modal Dialog End of dialog window.
 
 最新推荐
 
-● 水产品出口预计达124亿美元，迈向新纪录
-
-● 2026年越南—欧盟日：发挥遗产价值促进可持续发展
-
-● 越美贸易协定：拓展合作机遇，提升价值链
-
 ● 美国总统特朗普在G20峰会开幕致辞中强调贸易与和平
 
 ● 黎氏莲公园再发现九具阵亡士兵遗骸
@@ -3473,6 +2673,12 @@ Close Modal Dialog End of dialog window.
 ● 越美共同推动可持续互利贸易
 
 ● 永旺集团计划在越南追加20亿美元投资
+
+● 甘肃地震：搜救行动结束
+
+● 苏林总书记、国家主席：越南愿与二十国集团和国际社会一道促进对话、加强合作
+
+● 俄罗斯宣布圣诞及新年期间在乌克兰实施三轮停火
 
 热点新闻
 

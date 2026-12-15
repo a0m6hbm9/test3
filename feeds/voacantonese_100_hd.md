@@ -446,19 +446,19 @@ Link has been copied to clipboard
 
 <div align="center"><img src="https://i3.wp.com/www.voacantonese.com/Content/responsive/VOA/zh-yue-CN/img/logo-print_color.png?w=1200&ssl=1&quality=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
 
-路透：美國在台協會政治組長獲任命駐北京大使館臨時代辦
-
-分享
-
-* Copy link * Facebook * Twitter * WhatsApp * Line * Line * WhatsApp * Email
-
 突發新聞
 
 * 美國之音
 
 2025年3月15日
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/ba90d11b-6543-4af9-10c4-08dd5c8d307c_cx0_cy30_cw97_w1023_r1_s.jpg?w=1200&ssl=1&quality=75" alt="Image 8: 武安妮(Anny Vu)"></div><p align="center"><em>Image 8: 武安妮(Anny Vu)</em></p>
+路透：美國在台協會政治組長獲任命駐北京大使館臨時代辦
+
+分享
+
+* Copy link * Facebook * Twitter * WhatsApp * Line * Line * WhatsApp * Email
+
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/ba90d11b-6543-4af9-10c4-08dd5c8d307c_cx0_cy30_cw97_w250_r1_s.jpg?w=1200&ssl=1&quality=75" alt="Image 8: 武安妮(Anny Vu)"></div><p align="center"><em>Image 8: 武安妮(Anny Vu)</em></p>
 
 武安妮(Anny Vu)
 
@@ -622,19 +622,19 @@ Link has been copied to clipboard
 
 <div align="center"><img src="https://i3.wp.com/www.voacantonese.com/Content/responsive/VOA/zh-yue-CN/img/logo-print_color.png?w=1200&ssl=1&quality=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
 
-突發新聞
-
-* 美國之音
-
-2025年3月15日
-
 克里姆林宮：有理由對停火協議感到樂觀
 
 分享
 
 * Copy link * Facebook * Twitter * WhatsApp * Line * Line * WhatsApp * Email
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/4db52748-a7a7-49aa-8f44-f2e30ba596b8_w250_r1_s.jpg?w=1200&ssl=1&quality=75" alt="Image 8: 烏克蘭國家緊急服務局在第聶伯羅彼得羅夫斯克州的新聞社發布的照片顯示，在克里維里赫一處俄羅斯導彈襲擊現場，救援人員治療一名受傷的居民。(2025年3月14日)"></div><p align="center"><em>Image 8: 烏克蘭國家緊急服務局在第聶伯羅彼得羅夫斯克州的新聞社發布的照片顯示，在克里維里赫一處俄羅斯導彈襲擊現場，救援人員治療一名受傷的居民。(2025年3月14日)</em></p>
+突發新聞
+
+* 美國之音
+
+2025年3月15日
+
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/4db52748-a7a7-49aa-8f44-f2e30ba596b8_w1023_r1_s.jpg?w=1200&ssl=1&quality=75" alt="Image 8: 烏克蘭國家緊急服務局在第聶伯羅彼得羅夫斯克州的新聞社發布的照片顯示，在克里維里赫一處俄羅斯導彈襲擊現場，救援人員治療一名受傷的居民。(2025年3月14日)"></div><p align="center"><em>Image 8: 烏克蘭國家緊急服務局在第聶伯羅彼得羅夫斯克州的新聞社發布的照片顯示，在克里維里赫一處俄羅斯導彈襲擊現場，救援人員治療一名受傷的居民。(2025年3月14日)</em></p>
 
 烏克蘭國家緊急服務局在第聶伯羅彼得羅夫斯克州的新聞社發布的照片顯示，在克里維里赫一處俄羅斯導彈襲擊現場，救援人員治療一名受傷的居民。(2025年3月14日)
 
@@ -3270,13 +3270,107 @@ This item is part of
 ---
 ### 特朗普實施“極限施壓”後中國與俄羅斯、伊朗進行三方會談
 
-*2025-03-14 09:54｜美國之音*
+*2025-03-14 09:54*
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20251210005439im_/https:/gdb.voanews.com/6914beaa-7531-4d80-af24-818445725097_cx0_cy5_cw84_w250_r1_s.png?w=1200&quality=75"></div>
+前進
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20251210005439im_/https:/gdb.voanews.com/6914beaa-7531-4d80-af24-818445725097_w250_r1.png?w=1200&quality=75" alt="特朗普實施“極限施壓”後中國與俄羅斯、伊朗進行三方會談"></div><p align="center"><em>特朗普實施“極限施壓”後中國與俄羅斯、伊朗進行三方會談</em></p>
+關閉 後退 前進
+
+<div align="center"><img src="https://i3.wp.com/www.voacantonese.com/Content/responsive/img/player-spinner.png?w=1200&ssl=1&quality=75" alt="Image 2: please wait"></div><p align="center"><em>Image 2: please wait</em></p>
+
+<div align="center"><img src="https://www.voacantonese.com/a/china-iran-russia-nuclear-talk-20250314/8010523.html" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
+
+This image contains sensitive content which some people may find offensive or disturbing. Click to reveal
+
+Print Options:
+
+* - [x] Images * - [x] Multimedia
+
+* - [x] Embedded Content * - [x] Comments
+
+取消 打印
+
+Link has been copied to clipboard
+
+關注我們
+
+檢索
+
+<div align="center"><img src="https://www.voacantonese.com/Content/responsive/VOA/zh-yue-CN/img/logo-compact.svg?cb=325" alt="Image 4: site logo"></div><p align="center"><em>Image 4: site logo</em></p>
+
+<div align="center"><img src="https://www.voacantonese.com/Content/responsive/VOA/zh-yue-CN/img/logo.svg?cb=325" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+
+直播
+
+<div align="center"><img src="https://i3.wp.com/www.voacantonese.com/Content/responsive/VOA/zh-yue-CN/img/logo-print.gif?w=1200&ssl=1&quality=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.voacantonese.com/Content/responsive/VOA/zh-yue-CN/img/logo-print_color.png?w=1200&ssl=1&quality=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+
+特朗普實施“極限施壓”後中國與俄羅斯、伊朗進行三方會談
+
+分享
+
+* Copy link * Facebook * Twitter * WhatsApp * Line * Line * WhatsApp * Email
+
+突發新聞
+
+* 美國之音
+
+2025年3月14日
+
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/6914beaa-7531-4d80-af24-818445725097_cx0_cy5_cw84_w1023_r1_s.png?w=1200&ssl=1&quality=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/6914beaa-7531-4d80-af24-818445725097_w250_r1.png?w=1200&ssl=1&quality=75" alt="Image 9: 特朗普實施“極限施壓”後中國與俄羅斯、伊朗進行三方會談"></div><p align="center"><em>Image 9: 特朗普實施“極限施壓”後中國與俄羅斯、伊朗進行三方會談</em></p>
+
+Video Player is loading.
+
+play
+
+Current Time 0:00
+
+Loaded: 0%
+
+Duration-:-
+
+Stream Type Live
+
+volume
+
+source switch
+
+This is a modal window.
+
+The media could not be loaded, either because the server or network failed or because the format is not supported.
+
+Beginning of dialog window. Escape will cancel and close the window.
+
+Text Color Opacity Text Background Color Opacity Caption Area Background Color Opacity
+
+Font Size Text Edge Style Font Family
+
+Reset Done
+
+Close Modal Dialog End of dialog window.
+
+嵌入 分享
+
+by 美國之音
+
+代碼已複製到剪貼板。
+
+The URL has been copied to your clipboard
+
+* * *
+
+* * *
 
 No media source currently available
+
+下載
+
+* 64 kbps | MP3
+
+彈出播放器
 
 在美國總統特朗普(Donald Trump)恢復對伊朗實施“極限施壓”之後，中國星期五(3月14日)在北京就伊朗核問題與俄羅斯、伊朗舉行三國副外長層級的會談。
 
@@ -3312,9 +3406,45 @@ No media source currently available
 
 哈梅內伊本週表示，伊朗“沒有核武”，而且“不尋求”核武。
 
-2023年是習近平提出的“一帶一路”倡議10週年。中國已投入萬億美元，在世界各地建設基礎設施項目。 自倡議首次提出以來，習近平進一步擴大“一帶一路”項目的範圍，以覆蓋醫療、教育和技術等領域。
+Follow us
 
-標籤：國際、美國、編輯推薦、中國、俄羅斯、伊朗、伊朗核問題、特朗普
+打印
+
+This item is part of
+
+* #### 美國指責伊朗無視國際社會關注其核計劃 * #### 中國、伊朗和俄羅斯在中東舉行聯合海軍演習 德黑蘭與美國之間的緊張同時加劇 * #### 聯合國使團：伊朗考慮與美國就核計畫軍事化的擔憂舉行談判 * #### 就新核協議向伊朗施壓 特朗普放話準備採取軍事行動 * #### 特朗普: 他給伊朗領導人發信要求就伊朗核問題談判
+
+關閉
+
+* 關注我們
+
+* * * * * *
+
+* 視頻
+
+* 聯絡我們
+
+* 聯絡我們
+
+* 音頻
+
+* 新聞報導
+
+* 聚合新聞
+
+* 聚合新聞
+
+* 關於我們
+
+* 其他信息
+
+XS
+
+SM
+
+MD
+
+LG
 
 
 ---

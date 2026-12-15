@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title><![CDATA[BBC News English（英國廣播公司英文）]]></title>
-  <updated>2026-12-15T12:34:25+00:00</updated>
+  <updated>2026-12-15T13:32:22+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -13,12 +13,12 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[Millions of drivers face possible payment delays after car finance compensation scheme axed]]></title>
-    <updated>2026-12-15T11:52:01+00:00</updated>
+    <updated>2026-12-15T13:32:22+00:00</updated>
     <content type="html"><![CDATA[<p>An estimated 19 million complaints are affected with the average payout to drivers expected to be around £829 per mis-sold agreement.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[An estimated 19 million complaints are affected with the average payout to drivers expected to be around £829 per mis-sold agreement.]]></summary>
-    <published>2026-12-15T11:52:01+00:00</published>
+    <published>2026-12-15T13:32:22+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqe87xknz10wo?at_medium=RSS&amp;at_campaign=rss</id>
@@ -41,24 +41,34 @@
     <published>2026-12-15T12:17:43+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20]]></title>
-    <updated>2026-12-15T10:24:52+00:00</updated>
-    <content type="html"><![CDATA[<p>The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miami.
+    <id>https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Russia and Ukraine to swap 3,000 prisoners in largest exchange of war]]></title>
+    <updated>2026-12-15T13:18:32+00:00</updated>
+    <content type="html"><![CDATA[<p>The exchange will take place in Belarus on Tuesday and Wednesday, after the swap was agreed during talks in Abu Dhabi last month.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miami.]]></summary>
-    <published>2026-12-15T10:24:52+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[The exchange will take place in Belarus on Tuesday and Wednesday, after the swap was agreed during talks in Abu Dhabi last month.]]></summary>
+    <published>2026-12-15T13:18:32+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/videos/crjwjed5jn2vo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA['Some of them I do not like': Trump on G20 leaders]]></title>
-    <updated>2026-12-15T07:42:28+00:00</updated>
-    <content type="html"><![CDATA[<p>Donald Trump hosted a banquet and Mar-a-Lago in Palm Beach, Florida on Monday night, attended by G20 leaders and prominent business leaders.
+    <id>https://www.bbc.co.uk/news/articles/cqvg20m52zm1o?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Three people injured after planes clip tails at JFK airport in New York]]></title>
+    <updated>2026-12-15T12:51:18+00:00</updated>
+    <content type="html"><![CDATA[<p>Authorities say three people received minor injuries and that the airport is running as normal.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/crjwjed5jn2vo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Donald Trump hosted a banquet and Mar-a-Lago in Palm Beach, Florida on Monday night, attended by G20 leaders and prominent business leaders.]]></summary>
-    <published>2026-12-15T07:42:28+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cqvg20m52zm1o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[Authorities say three people received minor injuries and that the airport is running as normal.]]></summary>
+    <published>2026-12-15T12:51:18+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cmkg5kngejlwo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Clare Balding named as new Desert Island Discs presenter]]></title>
+    <updated>2026-12-15T13:04:13+00:00</updated>
+    <content type="html"><![CDATA[<p>The presenter will take over from Lauren Laverne, who recently stepped down, in the new year.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cmkg5kngejlwo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[The presenter will take over from Lauren Laverne, who recently stepped down, in the new year.]]></summary>
+    <published>2026-12-15T13:04:13+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&amp;at_campaign=rss</id>
@@ -69,16 +79,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[A police officer used a stun gun on a 70-year-old woman, causing a fallout that has led to events being cancelled.]]></summary>
     <published>2026-12-15T11:00:17+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmkg5kngejlwo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Clare Balding named as new Desert Island Discs presenter]]></title>
-    <updated>2026-12-15T12:33:53+00:00</updated>
-    <content type="html"><![CDATA[<p>The presenter will take over from Lauren Laverne, who recently stepped down, in the new year.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmkg5kngejlwo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[The presenter will take over from Lauren Laverne, who recently stepped down, in the new year.]]></summary>
-    <published>2026-12-15T12:33:53+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqrkgv6787k1o?at_medium=RSS&amp;at_campaign=rss</id>
@@ -92,7 +92,7 @@
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmewve2p7xydo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Nurses and midwives warned off snooping patient records]]></title>
+    <title><![CDATA[Nurses and midwives warned against snooping on patient records]]></title>
     <updated>2026-12-15T11:00:43+00:00</updated>
     <content type="html"><![CDATA[<p>Accessing patient records inappropriately will be a formal breach of ethical code of conduct, warns UK regulator in major update.
 </p>]]></content>
@@ -103,32 +103,22 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[Dangerous AI incident could be weeks away, warns PM]]></title>
-    <updated>2026-12-15T10:49:58+00:00</updated>
+    <updated>2026-12-15T13:21:46+00:00</updated>
     <content type="html"><![CDATA[<p>Andy Burnham made the comments after meeting AI bosses on the sidelines of the G20 summit in Miami.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[Andy Burnham made the comments after meeting AI bosses on the sidelines of the G20 summit in Miami.]]></summary>
-    <published>2026-12-15T10:49:58+00:00</published>
+    <published>2026-12-15T13:21:46+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c5742ykn02vro?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[Man found guilty of murdering friend whose body was found in freezer]]></title>
-    <updated>2026-12-15T12:34:25+00:00</updated>
+    <updated>2026-12-15T13:13:52+00:00</updated>
     <content type="html"><![CDATA[<p>George Gordon, 65, killed Delia McInerney in April 2023, days before she was due to move to abroad.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/c5742ykn02vro?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[George Gordon, 65, killed Delia McInerney in April 2023, days before she was due to move to abroad.]]></summary>
-    <published>2026-12-15T12:34:25+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Billionaire Warren Buffett leaves millions for longtime employees]]></title>
-    <updated>2026-12-15T12:06:41+00:00</updated>
-    <content type="html"><![CDATA[<p>The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.]]></summary>
-    <published>2026-12-15T12:06:41+00:00</published>
+    <published>2026-12-15T13:13:52+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/athletics/articles/c9j3kgd5yk7zo?at_medium=RSS&amp;at_campaign=rss</id>
@@ -211,24 +201,24 @@
     <published>2026-12-15T11:15:07+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c65y150d1n3go?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Pay growth fails to outstrip price rises for first time in more than three years]]></title>
-    <updated>2026-12-15T08:44:20+00:00</updated>
-    <content type="html"><![CDATA[<p>Growth in regular earnings slowed to 3.4% in the three months to October and was unchanged once the impact of inflation is taken into account.
+    <id>https://www.bbc.co.uk/news/articles/c6wy94d84533o?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Sainsbury's hit by data breach as spate of cyber incidents continues]]></title>
+    <updated>2026-12-15T13:07:23+00:00</updated>
+    <content type="html"><![CDATA[<p>Names, phone numbers, email and home addresses are thought to have been infiltrated by criminals targeting its Food to Order website.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c65y150d1n3go?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Growth in regular earnings slowed to 3.4% in the three months to October and was unchanged once the impact of inflation is taken into account.]]></summary>
-    <published>2026-12-15T08:44:20+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c6wy94d84533o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[Names, phone numbers, email and home addresses are thought to have been infiltrated by criminals targeting its Food to Order website.]]></summary>
+    <published>2026-12-15T13:07:23+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/ckn90ww23xg9o?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[UK 2030 electric vehicle sales target to be cut by government]]></title>
-    <updated>2026-12-15T09:31:02+00:00</updated>
+    <updated>2026-12-15T13:31:51+00:00</updated>
     <content type="html"><![CDATA[<p>New petrol or diesel cars are due to be phased out by 2030 and by 2035 all new cars must be zero emission.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/ckn90ww23xg9o?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[New petrol or diesel cars are due to be phased out by 2030 and by 2035 all new cars must be zero emission.]]></summary>
-    <published>2026-12-15T09:31:02+00:00</published>
+    <published>2026-12-15T13:31:51+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c67920y7vx10o?at_medium=RSS&amp;at_campaign=rss</id>
@@ -251,14 +241,14 @@
     <published>2026-12-15T02:21:05+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmy0xz1w4reqo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Equality body says it will not take action against Greens over 'Zionism is racism' motion]]></title>
-    <updated>2026-12-15T09:32:19+00:00</updated>
-    <content type="html"><![CDATA[<p>The Equality and Human Rights Commission say the party has taken steps to prevent discrimination.
+    <id>https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Billionaire Warren Buffett leaves millions for longtime employees]]></title>
+    <updated>2026-12-15T12:06:41+00:00</updated>
+    <content type="html"><![CDATA[<p>The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmy0xz1w4reqo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[The Equality and Human Rights Commission say the party has taken steps to prevent discrimination.]]></summary>
-    <published>2026-12-15T09:32:19+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.]]></summary>
+    <published>2026-12-15T12:06:41+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c5vg2j7zp4mvo?at_medium=RSS&amp;at_campaign=rss</id>
@@ -291,14 +281,14 @@
     <published>2026-12-05T06:00:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/cmkg5wwpe4z8o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Hull's winning streak is longest in Premier League - and sums up its unpredictability]]></title>
-    <updated>2026-12-14T23:10:23+00:00</updated>
-    <content type="html"><![CDATA[<p>Taking away Premier League leaders Arsenal, England's top flight has rarely been more unpredictable. But why?
+    <id>https://www.bbc.co.uk/sport/football/articles/cmn90r30nj5wo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA['Liability' Fernandes among those who should not be at Man Utd - Rooney]]></title>
+    <updated>2026-12-15T12:55:52+00:00</updated>
+    <content type="html"><![CDATA[<p>Former Manchester United forward Wayne Rooney says captain Bruno Fernandes, Marcus Rashford, Luke Shaw and Harry Maguire should not still be at the club.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/cmkg5wwpe4z8o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Taking away Premier League leaders Arsenal, England's top flight has rarely been more unpredictable. But why?]]></summary>
-    <published>2026-12-14T23:10:23+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cmn90r30nj5wo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[Former Manchester United forward Wayne Rooney says captain Bruno Fernandes, Marcus Rashford, Luke Shaw and Harry Maguire should not still be at the club.]]></summary>
+    <published>2026-12-15T12:55:52+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/cricket/articles/cmy863p65j97o?at_medium=RSS&amp;at_campaign=rss</id>
@@ -311,6 +301,26 @@
     <published>2026-12-15T12:06:46+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/sport/boxing/articles/c5pv9g4k7384o?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Fury-Joshua watched by 21m - fewer than Paul-Joshua fight]]></title>
+    <updated>2026-12-15T13:19:41+00:00</updated>
+    <content type="html"><![CDATA[<p>Anthony Joshua's victory against Tyson Fury draws a global audience of nearly 21m and a UK audience of 7.6m, according to Netflix.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/boxing/articles/c5pv9g4k7384o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[Anthony Joshua's victory against Tyson Fury draws a global audience of nearly 21m and a UK audience of 7.6m, according to Netflix.]]></summary>
+    <published>2026-12-15T13:19:41+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/football/articles/cmkg5wwpe4z8o?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Hull's winning streak is longest in Premier League - and sums up its unpredictability]]></title>
+    <updated>2026-12-14T23:10:23+00:00</updated>
+    <content type="html"><![CDATA[<p>Taking away Premier League leaders Arsenal, England's top flight has rarely been more unpredictable. But why?
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cmkg5wwpe4z8o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[Taking away Premier League leaders Arsenal, England's top flight has rarely been more unpredictable. But why?]]></summary>
+    <published>2026-12-14T23:10:23+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/cvlyjp46gjgzo?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[The weird and wonderful phenomenon of 'positionless' players]]></title>
     <updated>2026-12-15T07:03:21+00:00</updated>
@@ -319,26 +329,6 @@
     <link href="https://www.bbc.co.uk/sport/football/articles/cvlyjp46gjgzo?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[BBC Sport aims to highlight the weird and wonderful phenomenon of 'positionless' players and the thinking behind this approach.]]></summary>
     <published>2026-12-15T07:03:21+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/golf/articles/ckvg26d6eplgo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Players claim £182m in lost earnings from LIV Golf]]></title>
-    <updated>2026-12-15T09:35:31+00:00</updated>
-    <content type="html"><![CDATA[<p>A host of golfers, including Bryson DeChambeau and Dustin Johnson, as well as a number of companies, are claiming lost earnings of about $345m (£269m) as part of LIV Golf's bankruptcy proceedings.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/golf/articles/ckvg26d6eplgo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[A host of golfers, including Bryson DeChambeau and Dustin Johnson, as well as a number of companies, are claiming lost earnings of about $345m (£269m) as part of LIV Golf's bankruptcy proceedings.]]></summary>
-    <published>2026-12-15T09:35:31+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Cushing leading candidate to become Arsenal head coach]]></title>
-    <updated>2026-12-15T12:29:24+00:00</updated>
-    <content type="html"><![CDATA[<p>Nick Cushing is the leading candidate to become Arsenal Women head coach.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Nick Cushing is the leading candidate to become Arsenal Women head coach.]]></summary>
-    <published>2026-12-15T12:29:24+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/cr20v920218qo?at_medium=RSS&amp;at_campaign=rss</id>

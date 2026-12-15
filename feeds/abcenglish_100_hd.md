@@ -1,3 +1,13 @@
+### Australia's housing market takes $500 billion hit as prices tumble
+
+*2026-12-15 13:00｜Hanan Dervisevic*
+
+The total value of residential real estate fell from $12.2 trillion to $11.7 trillion in the year to November, according to Cotality data.
+
+標籤：Property Prices、Real Estate Industry、Economic Trends and Indicators、Mortgages、Economic Growth
+
+
+---
 ### Australia cannot defend itself without US help, Lowy report warns
 
 *2026-12-15 12:29｜Olivia Caisley*
@@ -235,13 +245,3 @@ Internal messages seen by the ABC show Woolworths staff are tracking stock by ha
 A federal judge dismisses a criminal case accusing former FBI director James Comey of authorising a leak of classified information to a journalist.
 
 標籤：World Politics
-
-
----
-### Legal Aid NSW, NSW Police website latest victims of cyber attacks
-
-*2026-12-15 05:01｜Nick Dole and Ethan Rix*
-
-Legal Aid NSW, TAFE and a NSW Police website have become the latest victims of cyber security incidents.
-
-標籤：Cyber Security、Cyber Crime

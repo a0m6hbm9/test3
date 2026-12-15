@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title><![CDATA[Deutsche Welle English（德國之聲英文）]]></title>
-  <updated>2026-12-15T11:09:00+00:00</updated>
+  <updated>2026-12-15T13:30:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,50 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/eu-greenlights-assisted-driving-software-for-musk-s-tesla/a-80229749?maca=en-rss-en-all-1573-rdf</id>
+    <title><![CDATA[EU greenlights assisted driving software for Musk's Tesla]]></title>
+    <updated>2026-12-15T13:30:00+00:00</updated>
+    <content type="html"><![CDATA[<p>The technology takes over most driving functions but still requires a person to be behind the wheel. The EU decision comes despite repeated criticism from Tesla founder Elon Musk.
+</p>]]></content>
+    <link href="https://www.dw.com/en/eu-greenlights-assisted-driving-software-for-musk-s-tesla/a-80229749?maca=en-rss-en-all-1573-rdf"/>
+    <summary><![CDATA[The technology takes over most driving functions but still requires a person to be behind the wheel. The EU decision comes despite repeated criticism from Tesla founder Elon Musk.]]></summary>
+    <category term="News"/>
+    <published>2026-12-15T13:30:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.dw.com/en/india-eu-trade-deal-the-real-test-begins-for-indian-firms/a-80229748?maca=en-rss-en-all-1573-rdf</id>
+    <title><![CDATA[India-EU trade deal: The real test begins for Indian firms]]></title>
+    <updated>2026-12-15T13:22:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Indian Prime Minister Narendra Modi is set to sign a historic trade deal with the 27-nation EU that could transform how India and Europe do business. But can Indian businesses seize the opportunity?
+</p>]]></content>
+    <link href="https://www.dw.com/en/india-eu-trade-deal-the-real-test-begins-for-indian-firms/a-80229748?maca=en-rss-en-all-1573-rdf"/>
+    <summary><![CDATA[Indian Prime Minister Narendra Modi is set to sign a historic trade deal with the 27-nation EU that could transform how India and Europe do business. But can Indian businesses seize the opportunity?]]></summary>
+    <category term="World"/>
+    <published>2026-12-15T13:22:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.dw.com/en/international-criminal-court-receives-eu-s-sakharov-prize/a-80229812?maca=en-rss-en-all-1573-rdf</id>
+    <title><![CDATA[International Criminal Court receives EU's Sakharov Prize]]></title>
+    <updated>2026-12-15T13:14:00+00:00</updated>
+    <content type="html"><![CDATA[<p>The European Parliament has presented the award to this year's winner of its Sakharov Prize for freedom of thought. The International Criminal Court, under fire from the Trump administration, is the 2026 winner.
+</p>]]></content>
+    <link href="https://www.dw.com/en/international-criminal-court-receives-eu-s-sakharov-prize/a-80229812?maca=en-rss-en-all-1573-rdf"/>
+    <summary><![CDATA[The European Parliament has presented the award to this year's winner of its Sakharov Prize for freedom of thought. The International Criminal Court, under fire from the Trump administration, is the 2026 winner.]]></summary>
+    <category term="News"/>
+    <published>2026-12-15T13:14:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.dw.com/en/israel-looks-to-reset-eu-relations-vows-crackdown-on-settler-violence/a-80228493?maca=en-rss-en-all-1573-rdf</id>
+    <title><![CDATA[Israel looks to reset EU relations, vows crackdown on settler violence]]></title>
+    <updated>2026-12-15T12:56:00+00:00</updated>
+    <content type="html"><![CDATA[<p>The EU's top diplomat welcomed the change in tone on settler attacks in the occupied West Bank, but said there were still "worrying" policies to discuss.
+</p>]]></content>
+    <link href="https://www.dw.com/en/israel-looks-to-reset-eu-relations-vows-crackdown-on-settler-violence/a-80228493?maca=en-rss-en-all-1573-rdf"/>
+    <summary><![CDATA[The EU's top diplomat welcomed the change in tone on settler attacks in the occupied West Bank, but said there were still "worrying" policies to discuss.]]></summary>
+    <category term="News"/>
+    <published>2026-12-15T12:56:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/south-korea-introduces-free-native-ai-chatbots/a-80227535?maca=en-rss-en-all-1573-rdf</id>
     <title><![CDATA[South Korea introduces free native AI chatbots]]></title>
@@ -77,13 +121,13 @@
     <published>2026-12-15T09:34:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.dw.com/en/russia-and-ukraine-set-for-largest-prisoner-exchange/live-80226795?maca=en-rss-en-all-1573-rdf</id>
-    <title><![CDATA[Russia and Ukraine set for largest prisoner exchange]]></title>
+    <id>https://www.dw.com/en/russia-and-ukraine-stage-largest-prisoner-exchange/live-80226795?maca=en-rss-en-all-1573-rdf</id>
+    <title><![CDATA[Russia and Ukraine stage largest prisoner exchange]]></title>
     <updated>2026-12-15T09:32:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Russia and Ukraine are preparing for their biggest prisoner swap since the full-scale invasion in 2022. Elsewhere, Donald Trump has singled out Friedrich Merz's unusually direct rebuke of Russia at the G20.
+    <content type="html"><![CDATA[<p>Russia and Ukraine are holding their biggest prisoner swap since the full-scale invasion in 2022. Elsewhere, Donald Trump has singled out Friedrich Merz's unusually direct rebuke of Russia at the G20.
 </p>]]></content>
-    <link href="https://www.dw.com/en/russia-and-ukraine-set-for-largest-prisoner-exchange/live-80226795?maca=en-rss-en-all-1573-rdf"/>
-    <summary><![CDATA[Russia and Ukraine are preparing for their biggest prisoner swap since the full-scale invasion in 2022. Elsewhere, Donald Trump has singled out Friedrich Merz's unusually direct rebuke of Russia at the G20.]]></summary>
+    <link href="https://www.dw.com/en/russia-and-ukraine-stage-largest-prisoner-exchange/live-80226795?maca=en-rss-en-all-1573-rdf"/>
+    <summary><![CDATA[Russia and Ukraine are holding their biggest prisoner swap since the full-scale invasion in 2022. Elsewhere, Donald Trump has singled out Friedrich Merz's unusually direct rebuke of Russia at the G20.]]></summary>
     <category term="News"/>
     <published>2026-12-15T09:32:00+00:00</published>
   </entry>
@@ -196,39 +240,6 @@
     <summary><![CDATA[Manuela Schwesig is expected to take over as leader of the center-left Social Democratic Party (SPD) in January. She could give the party new momentum and make life difficult for German Chancellor Friedrich Merz.]]></summary>
     <category term="Germany"/>
     <published>2026-12-14T17:35:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/russia-confirms-three-christmas-and-new-year-ceasefires-in-ukraine/a-80222328?maca=en-rss-en-all-1573-rdf</id>
-    <title><![CDATA[Russia confirms three Christmas and New Year ceasefires in Ukraine]]></title>
-    <updated>2026-12-14T16:26:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Russia's military has said it will pause its invasion of Ukraine during the Christmas and New Year holidays. The Kremlin's campaign is approaching its sixth year, with no end in sight as it flounders on the battlefield.
-</p>]]></content>
-    <link href="https://www.dw.com/en/russia-confirms-three-christmas-and-new-year-ceasefires-in-ukraine/a-80222328?maca=en-rss-en-all-1573-rdf"/>
-    <summary><![CDATA[Russia's military has said it will pause its invasion of Ukraine during the Christmas and New Year holidays. The Kremlin's campaign is approaching its sixth year, with no end in sight as it flounders on the battlefield.]]></summary>
-    <category term="News"/>
-    <published>2026-12-14T16:26:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/when-dialogue-takes-courage-dw-in-tanzania/a-80198269?maca=en-rss-en-all-1573-rdf</id>
-    <title><![CDATA[When dialogue takes courage: DW in Tanzania]]></title>
-    <updated>2026-12-14T15:12:00+00:00</updated>
-    <content type="html"><![CDATA[<p>DW and Star TV have launched a new format to bring together different views while supporting and encouraging free speech. "Convince Me" explores how compromise and understanding can actually emerge from disagreement.
-</p>]]></content>
-    <link href="https://www.dw.com/en/when-dialogue-takes-courage-dw-in-tanzania/a-80198269?maca=en-rss-en-all-1573-rdf"/>
-    <summary><![CDATA[DW and Star TV have launched a new format to bring together different views while supporting and encouraging free speech. "Convince Me" explores how compromise and understanding can actually emerge from disagreement.]]></summary>
-    <category term="World"/>
-    <published>2026-12-14T15:12:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/india-s-young-traders-are-betting-on-quick-money-big-risks/a-80220044?maca=en-rss-en-all-1573-rdf</id>
-    <title><![CDATA[India's young traders are betting on quick money, big risks]]></title>
-    <updated>2026-12-14T14:30:00+00:00</updated>
-    <content type="html"><![CDATA[<p>As more young Indians enter the high-risk derivatives market, many are learning the cost of trading the hard way.
-</p>]]></content>
-    <link href="https://www.dw.com/en/india-s-young-traders-are-betting-on-quick-money-big-risks/a-80220044?maca=en-rss-en-all-1573-rdf"/>
-    <summary><![CDATA[As more young Indians enter the high-risk derivatives market, many are learning the cost of trading the hard way.]]></summary>
-    <category term="World"/>
-    <published>2026-12-14T14:30:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/why-earthlings-want-new-rules-to-keep-companies-from-cluttering-space/a-80195154?maca=en-rss-en-all-1573-rdf</id>
@@ -548,16 +559,5 @@
     <summary><![CDATA[The AfD has appointed an all-male cabinet for Saxony-Anhalt. Several of the new state ministers have neo-Nazi backgrounds or stand accused of having had ties to far-right extremist groups in the past.]]></summary>
     <category term="Germany"/>
     <published>2026-12-09T16:42:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/turkish-cypriot-election-result-boosts-federal-camp-ahead-of-un-talks/a-80181485?maca=en-rss-en-all-1573-rdf</id>
-    <title><![CDATA[Turkish Cypriot election result boosts federal camp ahead of UN talks]]></title>
-    <updated>2026-12-09T15:04:00+00:00</updated>
-    <content type="html"><![CDATA[<p>What does Sunday's election victory for the Turkish Cypriot left mean for talks at the UN in New York on Thursday that seek to resume negotiations aimed at resolving the Cyprus issue and ending the island's division?
-</p>]]></content>
-    <link href="https://www.dw.com/en/turkish-cypriot-election-result-boosts-federal-camp-ahead-of-un-talks/a-80181485?maca=en-rss-en-all-1573-rdf"/>
-    <summary><![CDATA[What does Sunday's election victory for the Turkish Cypriot left mean for talks at the UN in New York on Thursday that seek to resume negotiations aimed at resolving the Cyprus issue and ending the island's division?]]></summary>
-    <category term="World"/>
-    <published>2026-12-09T15:04:00+00:00</published>
   </entry>
 </feed>

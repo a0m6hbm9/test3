@@ -1,14 +1,30 @@
+### 岘港拓展发展空间、联通全球：整合资源提升国际竞争力
+
+*2026-12-15 14:50｜更新：2026-12-15 15:25｜Vietnam+ (VietnamPlus)*
+
+《岘港市至2050年总体规划（展望2075年）》为城市未来发展描绘了新的蓝图，不仅拓展了城市发展空间，也明确了新的经济增长方向，目标是将岘港建设成为区域性经济、金融、科技、物流和旅游中心。凭借优越的地理位置、丰富的文化遗产和多样的自然资源，岘港正迎来新的发展机遇。如何有效筹集和配置资源，在推动经济增长的同时改善民生，是城市迈向国际化必须解决的重要课题。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FS9ruuLUhI27S2pwzUG3LJMHtbPmcuLmZaSzd8Eur1XjlGTLs4XmXrk5rZShaUEyuTm4PQUknumJGTy224W4iKyX9UiQNnoPaT6DNl2bXk-tutivicRVDk3mVIirxi-5PaNM6gI7GOlfbpmcszzPFQw%2F90a0-nbae18dt-top-10-91ibbc4e1bfn-lbd-tb0bbe1a5t-thbae19bi-dbbc3c3c4e19bi.png.avif&q=75" alt="岘港入选全球十大圣诞与新年理想旅游目的地"></div>
+
+岘港入选全球十大圣诞与新年理想旅游目的地
+
+国际旅游杂志《孤独星球》（Lonely Planet）将岘港列为圣诞至新年前夕期间全球十大最佳旅游目的地之一，排名第四。该市凭借其海滨风光与山地景观的和谐交融、地道美食，以及邻近多处联合国教科文组织世界遗产的地理优势而备受推崇。岘港跻身《孤独星球》年终假期推荐目的地榜单第四位，进一步彰显了这座城市在国际旅游版图上日益增长的吸引力。
+
+標籤：岘港、2050年总体规划、城市发展、区域经济中心、国际金融中心、自由贸易区、莲沼港、物流、绿色发展、文化遗产
+
+
+---
 ### 越南国会主席陈青敏：弘扬全国抗战精神 建设和平、独立、富强的国家
 
 *2026-12-15 15:08｜更新：2026-12-15 15:44｜Vietnam+ (VietnamPlus)*
 
 12月15日上午，越共中央政治局委员、国会主席陈青敏在河内出席纪念全国抗战80周年（1946年12月19日—2026年12月19日）的党和国家领导人与革命老干部、有功人员及历史见证人代表座谈会并发表讲话。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxkzlutkjcs5lc-INuXOaPM8mKLPq_SQ2evbUfqmfLAyHt49R0x4U3CAr6PqsQ7IOZHE8i4Sh1N9EB0QnIOWLy07nL2mnGZBq0X6CuUBDDKLTxagUmbzLDrLH2RV_hMTBNFZOR5EqJ5ZgptZIb854D51VCdp6E30JmvkGCQ9PIZlnB%2Fvnanet_potal-viet-nam-va-hoa-ky-ky-tuyen-bo-chung-hoan-tat-dam-phan-hiep-dinh-thuong-mai-art-9220436.jpg.avif&q=75" alt="越共中央总书记、国家主席苏林与美国总统特朗普 图自越通社"></div><p align="center"><em>越共中央总书记、国家主席苏林与美国总统特朗普 图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FdnYyIDUB4W3btKcHR7LjzRIwy2DFRhET2rI9YvGC7UVSjj6bqMbFB4qP4lrl-IHanQir6x-nhc_SK3QHd-IxpY6AGg1W3Xm36El5AeA5bcy1YtRNv_vvndLM0ySYdGuFkd5KFxJT-kwwbo3Z8_znt6_MCh1SAOirYGgji3UKHMxZKOujoy1ZaaLb_Pw0_3So%2Fvnanet_potal-hiep-dinh-thuong-mai-viet-nam-hoa-ky-mo-rong-co-hoi-hop-tac-nang-tam-chuoi-gia-tri-9221109.jpg.avif&q=75" alt="越南工贸部副部长梁黄泰。图自越通社"></div><p align="center"><em>越南工贸部副部长梁黄泰。图自越通社</em></p>
 
-越南与美国签署联合声明 宣布结束对等贸易协定谈判
+越美贸易协定：拓展合作机遇 提升价值链地位
 
-据越通社特派记者报道，当地时间12月14日下午，值此二十国集团（G20）峰会在美国佛罗里达州迈阿密举行之际，越共中央总书记、国家主席苏林与美国总统唐纳德·特朗普共同签署《越南与美国关于结束公平、对等和平衡贸易协定（ART）谈判的联合声明》。双方将继续推进后续工作，争取尽早正式签署协定。
+越共中央总书记、国家主席苏林在出席于美国佛罗里达州迈阿密举行的二十国集团（G20）领导人峰会期间，于当地时间12月14日下午（越南时间12月15日上午）与美国总统唐纳德·特朗普（Donald Trump）共同签署了《越南与美国关于结束公平、对等和平衡贸易协定（ART）谈判的联合声明》。
 
 標籤：全国抗战80周年、陈青敏、越南国会主席、全国抗战精神、胡志明主席、越南民族团结、革命有功人员、优抚政策、烈士遗骸搜寻、越南人民军
 
@@ -20,29 +36,61 @@
 
 在岘港市开展调研工作期间，12月15日上午，越南政府总理黎明兴前往现场进行实地视察了14B国道与岘港—广义高速公路互通立交项目的施工情况。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxkzlutkjcs5lc-INuXOaPM8mKLPq_SQ2evbUfqmfLAyHt49R0x4U3CAr6PqsQ7IOZHE8i4Sh1N9EB0QnIOWLy07nL2mnGZBq0X6CuUBDDKLTxagUmbzLDrLH2RV_hMTBNFZOR5EqJ5ZgptZIb854D51VCdp6E30JmvkGCQ9PIZlnB%2Fvnanet_potal-viet-nam-va-hoa-ky-ky-tuyen-bo-chung-hoan-tat-dam-phan-hiep-dinh-thuong-mai-art-9220436.jpg.avif&q=75" alt="越共中央总书记、国家主席苏林与美国总统特朗普 图自越通社"></div><p align="center"><em>越共中央总书记、国家主席苏林与美国总统特朗普 图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FdnYyIDUB4W3btKcHR7LjzRIwy2DFRhET2rI9YvGC7UVSjj6bqMbFB4qP4lrl-IHanQir6x-nhc_SK3QHd-IxpY6AGg1W3Xm36El5AeA5bcy1YtRNv_vvndLM0ySYdGuFkd5KFxJT-kwwbo3Z8_znt6_MCh1SAOirYGgji3UKHMxZKOujoy1ZaaLb_Pw0_3So%2Fvnanet_potal-hiep-dinh-thuong-mai-viet-nam-hoa-ky-mo-rong-co-hoi-hop-tac-nang-tam-chuoi-gia-tri-9221109.jpg.avif&q=75" alt="越南工贸部副部长梁黄泰。图自越通社"></div><p align="center"><em>越南工贸部副部长梁黄泰。图自越通社</em></p>
 
-越南与美国签署联合声明 宣布结束对等贸易协定谈判
+越美贸易协定：拓展合作机遇 提升价值链地位
 
-据越通社特派记者报道，当地时间12月14日下午，值此二十国集团（G20）峰会在美国佛罗里达州迈阿密举行之际，越共中央总书记、国家主席苏林与美国总统唐纳德·特朗普共同签署《越南与美国关于结束公平、对等和平衡贸易协定（ART）谈判的联合声明》。双方将继续推进后续工作，争取尽早正式签署协定。
+越共中央总书记、国家主席苏林在出席于美国佛罗里达州迈阿密举行的二十国集团（G20）领导人峰会期间，于当地时间12月14日下午（越南时间12月15日上午）与美国总统唐纳德·特朗普（Donald Trump）共同签署了《越南与美国关于结束公平、对等和平衡贸易协定（ART）谈判的联合声明》。
 
 標籤：黎明兴总理、岘港互通立交项目、14B国道、岘港—广义高速公路、交通互联互通、交通基础设施、施工进度、CPTPP、NQ 59、HNNG 33_2
 
 
 ---
-### 黎明兴总理：岘港需集中落实三大战略转型
+### 越南国会常务委员会第九次会议：确保各项决策得到认真、统一、有效落实
 
-*2026-12-15 14:36｜更新：2026-12-15 14:54｜Vietnam+ (VietnamPlus)*
+*2026-12-15 20:13｜更新：2026-12-15 20:19｜Vietnam+ (VietnamPlus)*
 
-12月15日，越南政府总理黎明兴在岘港市行政中心出席《至2050年和展望至2075年岘港市总体规划》公布仪式暨2026年投资促进会议。
+在第九次会议框架下，越南国会常务委员会于12月15日下午就第十六届国会第二次会议总结报告以及第三次会议的初步筹备工作提出意见。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxkzlutkjcs5lc-INuXOaPM8mKLPq_SQ2evbUfqmfLAyHt49R0x4U3CAr6PqsQ7IOZHE8i4Sh1N9EB0QnIOWLy07nL2mnGZBq0X6CuUBDDKLTxagUmbzLDrLH2RV_hMTBNFZOR5EqJ5ZgptZIb854D51VCdp6E30JmvkGCQ9PIZlnB%2Fvnanet_potal-viet-nam-va-hoa-ky-ky-tuyen-bo-chung-hoan-tat-dam-phan-hiep-dinh-thuong-mai-art-9220436.jpg.avif&q=75" alt="越共中央总书记、国家主席苏林与美国总统特朗普 图自越通社"></div><p align="center"><em>越共中央总书记、国家主席苏林与美国总统特朗普 图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FdnYyIDUB4W3btKcHR7LjzRIwy2DFRhET2rI9YvGC7UVSjj6bqMbFB4qP4lrl-IHanQir6x-nhc_SK3QHd-IxpY6AGg1W3Xm36El5AeA5bcy1YtRNv_vvndLM0ySYdGuFkd5KFxJT-kwwbo3Z8_znt6_MCh1SAOirYGgji3UKHMxZKOujoy1ZaaLb_Pw0_3So%2Fvnanet_potal-hiep-dinh-thuong-mai-viet-nam-hoa-ky-mo-rong-co-hoi-hop-tac-nang-tam-chuoi-gia-tri-9221109.jpg.avif&q=75" alt="越南工贸部副部长梁黄泰。图自越通社"></div><p align="center"><em>越南工贸部副部长梁黄泰。图自越通社</em></p>
 
-越南与美国签署联合声明 宣布结束对等贸易协定谈判
+越美贸易协定：拓展合作机遇 提升价值链地位
 
-据越通社特派记者报道，当地时间12月14日下午，值此二十国集团（G20）峰会在美国佛罗里达州迈阿密举行之际，越共中央总书记、国家主席苏林与美国总统唐纳德·特朗普共同签署《越南与美国关于结束公平、对等和平衡贸易协定（ART）谈判的联合声明》。双方将继续推进后续工作，争取尽早正式签署协定。
+越共中央总书记、国家主席苏林在出席于美国佛罗里达州迈阿密举行的二十国集团（G20）领导人峰会期间，于当地时间12月14日下午（越南时间12月15日上午）与美国总统唐纳德·特朗普（Donald Trump）共同签署了《越南与美国关于结束公平、对等和平衡贸易协定（ART）谈判的联合声明》。
 
-標籤：黎明兴总理、岘港市规划、战略转型、Kỷ nguyên mới、KNM、Hệ giá trị Việt _2、HNNG 33_2
+標籤：越南国会常务委员会、第十六届国会第二次会议、第三次会议初步筹备工作、Nghị quyết 66、pháp luật、đột phá thể chế、NQ 66
+
+
+---
+### 越南国会常务委员会第九次会议开幕
+
+*2026-12-15 16:41｜更新：2026-12-15 16:47｜Vietnam+ (VietnamPlus)*
+
+12月15日下午，越南国会常务委员会第九次会议在国会大厦开幕。这是2026年最后一次例行会议，将审议多项重要议题。国会主席陈青敏主持会议并致开幕词。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F3PDnhs7iydJ9piojA2UN1eBQvkTrS-U8OuaO40-Mqsi2_kxIsL_giVZpIms2YKPuEMGoZnkIeMvzfWpyLQIppVcQ2yWi_RWZeHDFIqEQ-vU%2F0110-phien-hop-thu-7-uy-ban-thuong-vu-quoc-hoi.jpg.avif&q=75" alt="据国会办公厅消息，国会常务委员会第八次会议预计分四个阶段举行 图自越通社"></div><p align="center"><em>据国会办公厅消息，国会常务委员会第八次会议预计分四个阶段举行 图自越通社</em></p>
+
+国会常务委员会第八次会议将审议35项法律和决议草案的意见采纳及修改完善工作
+
+据国会办公厅消息，国会常务委员会第八次会议预计分四个阶段举行：第一阶段为2026年11月2日下午（预计17时至20时）；第二阶段为11月10日、11日和13日三个半天（国会全体会议讨论结束后举行）；第三阶段为11月17日和18日；第四阶段为11月25日上午。会议地点为国会大厦新潮会议室。国会主席陈青敏将致开幕辞，并与各位国会副主席轮流主持会议各项议程。
+
+標籤：越南国会、国会常务委员会、第九次会议、陈青敏、2027年工作计划、立法工作、数字化转型、越南政治、Nghị quyết 66、pháp luật
+
+
+---
+### 越共中央书记处常务书记陈锦秀：提高战略参谋质量，推动数字化转型取得实效
+
+*2026-12-07 21:24｜更新：2026-12-07 22:01｜Vietnam+ (VietnamPlus)*
+
+12月7日，越共中央政治局委员、中央书记处常务书记、中央党机关党委书记陈锦秀在河内主持召开中央党机关党委常务委员会会议，按照越共中央政治局第366-QĐ/TW号规定，对集体和个人进行检视、评估和分类定级。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FdnYyIDUB4W3btKcHR7LjzRIwy2DFRhET2rI9YvGC7UVSjj6bqMbFB4qP4lrl-IHanQir6x-nhc_SK3QHd-IxpY6AGg1W3Xm36El5AeA5bcy1YtRNv_vvndLM0ySYdGuFkd5KFxJT-kwwbo3Z8_znt6_MCh1SAOirYGgji3UKHMxZKOujoy1ZaaLb_Pw0_3So%2Fvnanet_potal-hiep-dinh-thuong-mai-viet-nam-hoa-ky-mo-rong-co-hoi-hop-tac-nang-tam-chuoi-gia-tri-9221109.jpg.avif&q=75" alt="越南工贸部副部长梁黄泰。图自越通社"></div><p align="center"><em>越南工贸部副部长梁黄泰。图自越通社</em></p>
+
+越美贸易协定：拓展合作机遇 提升价值链地位
+
+越共中央总书记、国家主席苏林在出席于美国佛罗里达州迈阿密举行的二十国集团（G20）领导人峰会期间，于当地时间12月14日下午（越南时间12月15日上午）与美国总统唐纳德·特朗普（Donald Trump）共同签署了《越南与美国关于结束公平、对等和平衡贸易协定（ART）谈判的联合声明》。
+
+標籤：越共中央书记处、常务书记、陈锦秀、战略参谋、数字化转型、Nghị quyết 66、pháp luật、đột phá thể chế、NQ 66
 
 
 ---
@@ -62,22 +110,6 @@
 
 
 ---
-### 岘港拓展发展空间、联通全球：整合资源提升国际竞争力
-
-*2026-12-15 14:50｜更新：2026-12-15 15:25｜Vietnam+ (VietnamPlus)*
-
-《岘港市至2050年总体规划（展望2075年）》为城市未来发展描绘了新的蓝图，不仅拓展了城市发展空间，也明确了新的经济增长方向，目标是将岘港建设成为区域性经济、金融、科技、物流和旅游中心。凭借优越的地理位置、丰富的文化遗产和多样的自然资源，岘港正迎来新的发展机遇。如何有效筹集和配置资源，在推动经济增长的同时改善民生，是城市迈向国际化必须解决的重要课题。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FS9ruuLUhI27S2pwzUG3LJMHtbPmcuLmZaSzd8Eur1XjlGTLs4XmXrk5rZShaUEyuTm4PQUknumJGTy224W4iKyX9UiQNnoPaT6DNl2bXk-tutivicRVDk3mVIirxi-5PaNM6gI7GOlfbpmcszzPFQw%2F90a0-nbae18dt-top-10-91ibbc4e1bfn-lbd-tb0bbe1a5t-thbae19bi-dbbc3c3c4e19bi.png.avif&q=75" alt="岘港入选全球十大圣诞与新年理想旅游目的地"></div>
-
-岘港入选全球十大圣诞与新年理想旅游目的地
-
-国际旅游杂志《孤独星球》（Lonely Planet）将岘港列为圣诞至新年前夕期间全球十大最佳旅游目的地之一，排名第四。该市凭借其海滨风光与山地景观的和谐交融、地道美食，以及邻近多处联合国教科文组织世界遗产的地理优势而备受推崇。岘港跻身《孤独星球》年终假期推荐目的地榜单第四位，进一步彰显了这座城市在国际旅游版图上日益增长的吸引力。
-
-標籤：岘港、2050年总体规划、城市发展、区域经济中心、国际金融中心、自由贸易区、莲沼港、物流、绿色发展、文化遗产
-
-
----
 ### 2026年“越南—欧盟日”：弘扬遗产价值 促进可持续发展
 
 *2026-12-15 16:49｜更新：2026-12-15 16:52｜Vietnam+ (VietnamPlus)*
@@ -94,13 +126,29 @@
 
 
 ---
+### 越南始终将发展对华关系置于优先位置
+
+*2026-12-15 19:56｜Vietnam+ (VietnamPlus)*
+
+12月15日上午在党中央总部，越共中央政治局委员、中央书记处书记、中央检查委员会主任陈士清会见了中国驻越南大使何炜。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FkuyHIcyJdluox96TkzGVHXqFB-PbVNoSsMmZ0eX1yZgxgqU10cT4nEvpnGV_PQ9YfJbU3sU91jXyK4fxFyBEWg%2F170042-gear00000000.jpg.avif&q=75" alt="从最细微之处实现自主：越南自研护具产品亮相防务展"></div>
+
+从最细微之处实现自主：越南自研护具产品亮相防务展
+
+这些天，位于河内嘉林机场的2026年越南国际防务展体验区总是人头攒动，民众纷纷前来参观。人人都想通过试戴军队的装备来亲身体验一次当兵的感觉。其中，护膝、护肘套装吸引了不少人戴上、跪下、撑地，像战场上的士兵一样，感受一件虽小却伴随部队每一刻训练的装备。
+
+標籤：中央检查委员会、陈士清、中国驻越南大使、何炜
+
+
+---
 ### 越美贸易协定：拓展合作机遇 提升价值链地位
 
 *2026-12-15 18:55｜更新：2026-12-15 19:31｜Vietnam+ (VietnamPlus)*
 
 越共中央总书记、国家主席苏林在出席于美国佛罗里达州迈阿密举行的二十国集团（G20）领导人峰会期间，于当地时间12月14日下午（越南时间12月15日上午）与美国总统唐纳德·特朗普（Donald Trump）共同签署了《越南与美国关于结束公平、对等和平衡贸易协定（ART）谈判的联合声明》。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F3PDnhs7iydJ9piojA2UN1Tlutkjcs5lc-INuXOaPM8mKLPq_SQ2evbUfqmfLAyHt49R0x4U3CAr6PqsQ7IOZHE8i4Sh1N9EB0QnIOWLy07nL2mnGZBq0X6CuUBDDKLTxagUmbzLDrLH2RV_hMTBNFZOR5EqJ5ZgptZIb854D51VCdp6E30JmvkGCQ9PIZlnB%2Fvnanet_potal-viet-nam-va-hoa-ky-ky-tuyen-bo-chung-hoan-tat-dam-phan-hiep-dinh-thuong-mai-art-9220436.jpg.avif&q=75" alt="越共中央总书记、国家主席苏林与美国总统特朗普 图自越通社"></div><p align="center"><em>越共中央总书记、国家主席苏林与美国总统特朗普 图自越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/3PDnhs7iydJ9piojA2UN1Tlutkjcs5lc-INuXOaPM8mKLPq_SQ2evbUfqmfLAyHt49R0x4U3CAr6PqsQ7IOZHE8i4Sh1N9EB0QnIOWLy07nL2mnGZBq0X6CuUBDDKLTxagUmbzLDrLH2RV_hMTBNFZOR5EqJ5ZgptZIb854D51VCdp6E30JmvkGCQ9PIZlnB/vnanet_potal-viet-nam-va-hoa-ky-ky-tuyen-bo-chung-hoan-tat-dam-phan-hiep-dinh-thuong-mai-art-9220436.jpg.avif?w=1200&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林与美国总统特朗普 图自越通社"></div><p align="center"><em>越共中央总书记、国家主席苏林与美国总统特朗普 图自越通社</em></p>
 
 越南与美国签署联合声明 宣布结束对等贸易协定谈判
 
@@ -116,7 +164,7 @@
 
 12月14日，在美国迈阿密举行的二十国集团（G20）峰会系列活动框架内，推动签署《越美避免双重征税协定》，并使其尽早生效的问题继续受到美国企业界的高度关注，充分彰显了双边税收合作框架对于促进两国经贸和投资关系的重要意义。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxkzlutkjcs5lc-INuXOaPM8l-ARqcKlcCEWcgjWYXAmh3j2-Dv-DyWEzXTw1EwSIJdlSTR4o7gPC-GeybqvnSvBPFRYFyC7X08JWAL6lw00raQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_potal-lien-chieu-mo-cua-ngo-logistics-moi-cho-da-nang-8965355.jpg.avif&q=75" alt="莲沼港一期工程全景：港区内部集疏运道路系统逐步成型，为港口与后方交通网络衔接奠定基础。图：越通社"></div><p align="center"><em>莲沼港一期工程全景：港区内部集疏运道路系统逐步成型，为港口与后方交通网络衔接奠定基础。图：越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/bKB08O_S664AscxONkJxkzlutkjcs5lc-INuXOaPM8l-ARqcKlcCEWcgjWYXAmh3j2-Dv-DyWEzXTw1EwSIJdlSTR4o7gPC-GeybqvnSvBPFRYFyC7X08JWAL6lw00raQnaehN9CZr5BgkPTyGZZwQ/vnanet_potal-lien-chieu-mo-cua-ngo-logistics-moi-cho-da-nang-8965355.jpg.avif?w=1200&ssl=1&quality=75" alt="莲沼港一期工程全景：港区内部集疏运道路系统逐步成型，为港口与后方交通网络衔接奠定基础。图：越通社"></div><p align="center"><em>莲沼港一期工程全景：港区内部集疏运道路系统逐步成型，为港口与后方交通网络衔接奠定基础。图：越通社</em></p>
 
 岘港拓展发展空间、联通全球：整合资源提升国际竞争力
 
@@ -132,11 +180,11 @@
 
 12月15日上午，越共中央政治局委员、中央书记处书记、中央检查委员会主任陈士青在河内会见了中国驻越南特命全权大使何炜。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxkzlutkjcs5lc-INuXOaPM8mKLPq_SQ2evbUfqmfLAyHt49R0x4U3CAr6PqsQ7IOZHE8i4Sh1N9EB0QnIOWLy07nL2mnGZBq0X6CuUBDDKLTxagUmbzLDrLH2RV_hMTBNFZOR5EqJ5ZgptZIb854D51VCdp6E30JmvkGCQ9PIZlnB%2Fvnanet_potal-viet-nam-va-hoa-ky-ky-tuyen-bo-chung-hoan-tat-dam-phan-hiep-dinh-thuong-mai-art-9220436.jpg.avif&q=75" alt="越共中央总书记、国家主席苏林与美国总统特朗普 图自越通社"></div><p align="center"><em>越共中央总书记、国家主席苏林与美国总统特朗普 图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FdnYyIDUB4W3btKcHR7LjzRIwy2DFRhET2rI9YvGC7UVSjj6bqMbFB4qP4lrl-IHanQir6x-nhc_SK3QHd-IxpY6AGg1W3Xm36El5AeA5bcy1YtRNv_vvndLM0ySYdGuFkd5KFxJT-kwwbo3Z8_znt6_MCh1SAOirYGgji3UKHMxZKOujoy1ZaaLb_Pw0_3So%2Fvnanet_potal-hiep-dinh-thuong-mai-viet-nam-hoa-ky-mo-rong-co-hoi-hop-tac-nang-tam-chuoi-gia-tri-9221109.jpg.avif&q=75" alt="越南工贸部副部长梁黄泰。图自越通社"></div><p align="center"><em>越南工贸部副部长梁黄泰。图自越通社</em></p>
 
-越南与美国签署联合声明 宣布结束对等贸易协定谈判
+越美贸易协定：拓展合作机遇 提升价值链地位
 
-据越通社特派记者报道，当地时间12月14日下午，值此二十国集团（G20）峰会在美国佛罗里达州迈阿密举行之际，越共中央总书记、国家主席苏林与美国总统唐纳德·特朗普共同签署《越南与美国关于结束公平、对等和平衡贸易协定（ART）谈判的联合声明》。双方将继续推进后续工作，争取尽早正式签署协定。
+越共中央总书记、国家主席苏林在出席于美国佛罗里达州迈阿密举行的二十国集团（G20）领导人峰会期间，于当地时间12月14日下午（越南时间12月15日上午）与美国总统唐纳德·特朗普（Donald Trump）共同签署了《越南与美国关于结束公平、对等和平衡贸易协定（ART）谈判的联合声明》。
 
 標籤：陈士青、何炜、越中关系、中央检查委员会、中央纪律检查委员会、越中党内检查、DHD
 
@@ -148,29 +196,13 @@
 
 越南财政部长吴文俊在二十国集团领导人第二十一次峰会期间开展的双边活动框架下，于当地时间12月14日与花旗集团（Citigroup）和美国进出口银行（US Eximbank）领导代表举行工作会谈，就资本市场、信用评级和出口信贷领域的合作方向交换意见。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxkzlutkjcs5lc-INuXOaPM8mKLPq_SQ2evbUfqmfLAyHt49R0x4U3CAr6PqsQ7IOZHE8i4Sh1N9EB0QnIOWLy07nL2mnGZBq0X6CuUBDDKLTxagUmbzLDrLH2RV_hMTBNFZOR5EqJ5ZgptZIb854D51VCdp6E30JmvkGCQ9PIZlnB%2Fvnanet_potal-viet-nam-va-hoa-ky-ky-tuyen-bo-chung-hoan-tat-dam-phan-hiep-dinh-thuong-mai-art-9220436.jpg.avif&q=75" alt="越共中央总书记、国家主席苏林与美国总统特朗普 图自越通社"></div><p align="center"><em>越共中央总书记、国家主席苏林与美国总统特朗普 图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FdnYyIDUB4W3btKcHR7LjzRIwy2DFRhET2rI9YvGC7UVSjj6bqMbFB4qP4lrl-IHanQir6x-nhc_SK3QHd-IxpY6AGg1W3Xm36El5AeA5bcy1YtRNv_vvndLM0ySYdGuFkd5KFxJT-kwwbo3Z8_znt6_MCh1SAOirYGgji3UKHMxZKOujoy1ZaaLb_Pw0_3So%2Fvnanet_potal-hiep-dinh-thuong-mai-viet-nam-hoa-ky-mo-rong-co-hoi-hop-tac-nang-tam-chuoi-gia-tri-9221109.jpg.avif&q=75" alt="越南工贸部副部长梁黄泰。图自越通社"></div><p align="center"><em>越南工贸部副部长梁黄泰。图自越通社</em></p>
 
-越南与美国签署联合声明 宣布结束对等贸易协定谈判
+越美贸易协定：拓展合作机遇 提升价值链地位
 
-据越通社特派记者报道，当地时间12月14日下午，值此二十国集团（G20）峰会在美国佛罗里达州迈阿密举行之际，越共中央总书记、国家主席苏林与美国总统唐纳德·特朗普共同签署《越南与美国关于结束公平、对等和平衡贸易协定（ART）谈判的联合声明》。双方将继续推进后续工作，争取尽早正式签署协定。
+越共中央总书记、国家主席苏林在出席于美国佛罗里达州迈阿密举行的二十国集团（G20）领导人峰会期间，于当地时间12月14日下午（越南时间12月15日上午）与美国总统唐纳德·特朗普（Donald Trump）共同签署了《越南与美国关于结束公平、对等和平衡贸易协定（ART）谈判的联合声明》。
 
 標籤：越南财政部长吴文俊、二十国集团领导人第二十一次峰会、G20、花旗集团、Citigroup、美国进出口银行、US Eximbank、资本市场信用评级、出口信贷领域、CPTPP
-
-
----
-### 2027 APEC“越南年”：推广国家形象 提升越南国际地位的良机
-
-*2026-12-15 16:15｜更新：2026-12-15 16:49｜Vietnam+ (VietnamPlus)*
-
-2027 APEC“越南年”不仅是促进经济合作的契机，也是越南向各成员经济体和国际友人推介文化特色和友好、好客国家形象的宝贵平台。从党和国家的政策、各地方的积极筹备到每一位民众的参与，服务于这一重大盛会的文化外交工作正得到同步推进。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxkzlutkjcs5lc-INuXOaPM8mKLPq_SQ2evbUfqmfLAyHt49R0x4U3CAr6PqsQ7IOZHE8i4Sh1N9EB0QnIOWLy07nL2mnGZBq0X6CuUBDDKLTxagUmbzLDrLH2RV_hMTBNFZOR5EqJ5ZgptZIb854D51VCdp6E30JmvkGCQ9PIZlnB%2Fvnanet_potal-viet-nam-va-hoa-ky-ky-tuyen-bo-chung-hoan-tat-dam-phan-hiep-dinh-thuong-mai-art-9220436.jpg.avif&q=75" alt="越共中央总书记、国家主席苏林与美国总统特朗普 图自越通社"></div><p align="center"><em>越共中央总书记、国家主席苏林与美国总统特朗普 图自越通社</em></p>
-
-越南与美国签署联合声明 宣布结束对等贸易协定谈判
-
-据越通社特派记者报道，当地时间12月14日下午，值此二十国集团（G20）峰会在美国佛罗里达州迈阿密举行之际，越共中央总书记、国家主席苏林与美国总统唐纳德·特朗普共同签署《越南与美国关于结束公平、对等和平衡贸易协定（ART）谈判的联合声明》。双方将继续推进后续工作，争取尽早正式签署协定。
-
-標籤：2027 APEC“越南年”、APEC、融入国际、亚太经合组织、文化产业、第80号决议、CPTPP、NQ 59、HNNG 33_2、NQ10
 
 
 ---
@@ -206,6 +238,84 @@
 
 
 ---
+### 越南与2027年APEC的新纪元连接使命
+
+*2026-12-14 06:00｜Vietnam+ (VietnamPlus)*
+
+第33届APEC领导人会议周落下帷幕，亚太经合组织的协调火炬正式移交给越南。这不仅是越南第三次承担这一重大使命，更标志着经过近三十年融入国际社会后，越南对外地位实现强劲转变。
+
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/aKHCXZ2q30qCZSQEcXpLdZaodBfqOoiGwKErx-Rj3gOFKg7vo885sJZ3EX0NJqis/apec-ava.jpg.avif?w=1200&ssl=1&quality=75" alt="一周要闻: 越共中央总书记、国家主席苏林率团赴华出席APEC会议"></div>
+
+一周要闻: 越共中央总书记、国家主席苏林率团赴华出席APEC会议
+
+应中共中央总书记、国家主席习近平及夫人邀请，越共中央总书记、国家主席苏林及夫人吴芳璃率领越南高级代表团抵达中国深圳市，开始出席于2026年11月17日至20日举行的亚太经合组织（APEC）第三十三次领导人会议周并在中国开展双边活动。此访通过高层外交、多边合作和经贸科技交流，进一步深化越中关系，彰显越南积极参与国际事务、推动区域合作的责任担当。
+
+標籤：APEC2027、越南外交、富国岛、经济一体化、数字转型、绿色增长、中等强国、供应链韧性
+
+
+---
+### 一周要闻: 2026年越南国际防务展：多款新型装备首次公开亮相
+
+*2026-12-11 06:00｜Vietnam+ (VietnamPlus)*
+
+本周，2026年第三届越南国际防务展在河内嘉林机场举行，吸引众多企业、组织和国际军事代表团参加。
+
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/hsBD5bBjuqtEspIxhI-wzy-wTSIQRm1YHADwooHqIUeehAktCbdpOaoFFTd5Iyhy/images.jpg.avif?w=1200&ssl=1&quality=75" alt="富国岛：从“玉岛”到国际盛会举办地"></div><p align="center"><em>富国岛：从“玉岛”到国际盛会举办地</em></p>
+
+在越南西南部海域，有一座风光旖旎的岛屿。这里碧海蓝天，白沙绵延，热带风光令人流连忘返。它曾以理想度假胜地的形象为人熟知，如今，正朝着更广阔的国际舞台迈进。这就是被誉为越南“珍珠岛”的富国岛。从一个备受游客青睐的海滨度假胜地，到各国领导人和国际宾客汇聚的盛会举办地，富国岛正在经历怎样的转变？2027年APEC又将为这座“珍珠岛”带来哪些新的发展机遇？
+
+標籤：越南国际防务展、新型装备、国际军事代表团、一周要闻
+
+
+---
+### 2027 APEC“越南年”：推广国家形象 提升越南国际地位的良机
+
+*2026-12-15 16:15｜更新：2026-12-15 16:49｜Vietnam+ (VietnamPlus)*
+
+2027 APEC“越南年”不仅是促进经济合作的契机，也是越南向各成员经济体和国际友人推介文化特色和友好、好客国家形象的宝贵平台。从党和国家的政策、各地方的积极筹备到每一位民众的参与，服务于这一重大盛会的文化外交工作正得到同步推进。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxkzlutkjcs5lc-INuXOaPM8mKLPq_SQ2evbUfqmfLAyHt49R0x4U3CAr6PqsQ7IOZHE8i4Sh1N9EB0QnIOWLy07nL2mnGZBq0X6CuUBDDKLTxagUmbzLDrLH2RV_hMTBNFZOR5EqJ5ZgptZIb854D51VCdp6E30JmvkGCQ9PIZlnB%2Fvnanet_potal-viet-nam-va-hoa-ky-ky-tuyen-bo-chung-hoan-tat-dam-phan-hiep-dinh-thuong-mai-art-9220436.jpg.avif&q=75" alt="越共中央总书记、国家主席苏林与美国总统特朗普 图自越通社"></div><p align="center"><em>越共中央总书记、国家主席苏林与美国总统特朗普 图自越通社</em></p>
+
+越南与美国签署联合声明 宣布结束对等贸易协定谈判
+
+据越通社特派记者报道，当地时间12月14日下午，值此二十国集团（G20）峰会在美国佛罗里达州迈阿密举行之际，越共中央总书记、国家主席苏林与美国总统唐纳德·特朗普共同签署《越南与美国关于结束公平、对等和平衡贸易协定（ART）谈判的联合声明》。双方将继续推进后续工作，争取尽早正式签署协定。
+
+標籤：2027 APEC“越南年”、APEC、融入国际、亚太经合组织、文化产业、第80号决议、CPTPP、NQ 59、HNNG 33_2、NQ10
+
+
+---
+### 国际媒体积极评价越美经贸合作前景
+
+*2026-12-15 16:20｜更新：2026-12-15 16:46｜Vietnam+ (VietnamPlus)*
+
+多家国际通讯社及主流媒体于12月15日纷纷报道，当地时间12月14日，值此二十国集团（G20）峰会在美国佛罗里达州迈阿密举行之际，越共中央总书记、国家主席苏林与美国总统唐纳德·特朗普共同签署了关于结束《越南与美国对等、公平与平衡贸易协定》（ART）谈判的联合声明。
+
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/bKB08O_S664AscxONkJxkzlutkjcs5lc-INuXOaPM8l-ARqcKlcCEWcgjWYXAmh3j2-Dv-DyWEzXTw1EwSIJdlSTR4o7gPC-GeybqvnSvBPFRYFyC7X08JWAL6lw00raQnaehN9CZr5BgkPTyGZZwQ/vnanet_potal-lien-chieu-mo-cua-ngo-logistics-moi-cho-da-nang-8965355.jpg.avif?w=1200&ssl=1&quality=75" alt="莲沼港一期工程全景：港区内部集疏运道路系统逐步成型，为港口与后方交通网络衔接奠定基础。图：越通社"></div><p align="center"><em>莲沼港一期工程全景：港区内部集疏运道路系统逐步成型，为港口与后方交通网络衔接奠定基础。图：越通社</em></p>
+
+岘港拓展发展空间、联通全球：整合资源提升国际竞争力
+
+《岘港市至2050年总体规划（展望2075年）》为城市未来发展描绘了新的蓝图，不仅拓展了城市发展空间，也明确了新的经济增长方向，目标是将岘港建设成为区域性经济、金融、科技、物流和旅游中心。凭借优越的地理位置、丰富的文化遗产和多样的自然资源，岘港正迎来新的发展机遇。如何有效筹集和配置资源，在推动经济增长的同时改善民生，是城市迈向国际化必须解决的重要课题。
+
+標籤：ART谈判、国际主流媒体、苏林总书记、特朗普总统、越美经贸关系、全球供应链、G20迈阿密峰会、双边多领域合作前景、CPTPP、NQ 59
+
+
+---
+### ☕️ 越通社新闻下午茶（2026.12.15）
+
+*2026-12-15 16:29｜更新：2026-12-15 16:41｜Vietnam+ (VietnamPlus)*
+
+越通社新闻下午茶为您梳理今日主要资讯，每天一分钟，知晓天下事！
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FdnYyIDUB4W3btKcHR7LjzRIwy2DFRhET2rI9YvGC7UVSjj6bqMbFB4qP4lrl-IHanQir6x-nhc_SK3QHd-IxpY6AGg1W3Xm36El5AeA5bcy1YtRNv_vvndLM0ySYdGuFkd5KFxJT-kwwbo3Z8_znt6_MCh1SAOirYGgji3UKHMxZKOujoy1ZaaLb_Pw0_3So%2Fvnanet_potal-hiep-dinh-thuong-mai-viet-nam-hoa-ky-mo-rong-co-hoi-hop-tac-nang-tam-chuoi-gia-tri-9221109.jpg.avif&q=75" alt="越南工贸部副部长梁黄泰。图自越通社"></div><p align="center"><em>越南工贸部副部长梁黄泰。图自越通社</em></p>
+
+越美贸易协定：拓展合作机遇 提升价值链地位
+
+越共中央总书记、国家主席苏林在出席于美国佛罗里达州迈阿密举行的二十国集团（G20）领导人峰会期间，于当地时间12月14日下午（越南时间12月15日上午）与美国总统唐纳德·特朗普（Donald Trump）共同签署了《越南与美国关于结束公平、对等和平衡贸易协定（ART）谈判的联合声明》。
+
+標籤：下午茶、CPTPP、NQ 59、HNNG 33_2、NQ10、越通社新闻 下午茶
+
+
+---
 ### 弘扬全国抗战精神 建设和平、独立、富强的国家
 
 *2026-12-15 16:39｜Vietnam+ (VietnamPlus)*
@@ -222,95 +332,17 @@
 
 
 ---
-### 越南与2027年APEC的新纪元连接使命
-
-*2026-12-14 06:00｜Vietnam+ (VietnamPlus)*
-
-第33届APEC领导人会议周落下帷幕，亚太经合组织的协调火炬正式移交给越南。这不仅是越南第三次承担这一重大使命，更标志着经过近三十年融入国际社会后，越南对外地位实现强劲转变。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FaKHCXZ2q30qCZSQEcXpLdZaodBfqOoiGwKErx-Rj3gOFKg7vo885sJZ3EX0NJqis%2Fapec-ava.jpg.avif&q=75" alt="一周要闻: 越共中央总书记、国家主席苏林率团赴华出席APEC会议"></div>
-
-一周要闻: 越共中央总书记、国家主席苏林率团赴华出席APEC会议
-
-应中共中央总书记、国家主席习近平及夫人邀请，越共中央总书记、国家主席苏林及夫人吴芳璃率领越南高级代表团抵达中国深圳市，开始出席于2026年11月17日至20日举行的亚太经合组织（APEC）第三十三次领导人会议周并在中国开展双边活动。此访通过高层外交、多边合作和经贸科技交流，进一步深化越中关系，彰显越南积极参与国际事务、推动区域合作的责任担当。
-
-標籤：APEC2027、越南外交、富国岛、经济一体化、数字转型、绿色增长、中等强国、供应链韧性
-
-
----
-### 一周要闻: 2026年越南国际防务展：多款新型装备首次公开亮相
-
-*2026-12-11 06:00｜Vietnam+ (VietnamPlus)*
-
-本周，2026年第三届越南国际防务展在河内嘉林机场举行，吸引众多企业、组织和国际军事代表团参加。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FhsBD5bBjuqtEspIxhI-wzy-wTSIQRm1YHADwooHqIUeehAktCbdpOaoFFTd5Iyhy%2Fimages.jpg.avif&q=75" alt="富国岛：从“玉岛”到国际盛会举办地"></div><p align="center"><em>富国岛：从“玉岛”到国际盛会举办地</em></p>
-
-在越南西南部海域，有一座风光旖旎的岛屿。这里碧海蓝天，白沙绵延，热带风光令人流连忘返。它曾以理想度假胜地的形象为人熟知，如今，正朝着更广阔的国际舞台迈进。这就是被誉为越南“珍珠岛”的富国岛。从一个备受游客青睐的海滨度假胜地，到各国领导人和国际宾客汇聚的盛会举办地，富国岛正在经历怎样的转变？2027年APEC又将为这座“珍珠岛”带来哪些新的发展机遇？
-
-標籤：越南国际防务展、新型装备、国际军事代表团、一周要闻
-
-
----
-### 越南国会常务委员会第九次会议开幕
-
-*2026-12-15 16:41｜更新：2026-12-15 16:47｜Vietnam+ (VietnamPlus)*
-
-12月15日下午，越南国会常务委员会第九次会议在国会大厦开幕。这是2026年最后一次例行会议，将审议多项重要议题。国会主席陈青敏主持会议并致开幕词。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F3PDnhs7iydJ9piojA2UN1eBQvkTrS-U8OuaO40-Mqsi2_kxIsL_giVZpIms2YKPuEMGoZnkIeMvzfWpyLQIppVcQ2yWi_RWZeHDFIqEQ-vU%2F0110-phien-hop-thu-7-uy-ban-thuong-vu-quoc-hoi.jpg.avif&q=75" alt="据国会办公厅消息，国会常务委员会第八次会议预计分四个阶段举行 图自越通社"></div><p align="center"><em>据国会办公厅消息，国会常务委员会第八次会议预计分四个阶段举行 图自越通社</em></p>
-
-国会常务委员会第八次会议将审议35项法律和决议草案的意见采纳及修改完善工作
-
-据国会办公厅消息，国会常务委员会第八次会议预计分四个阶段举行：第一阶段为2026年11月2日下午（预计17时至20时）；第二阶段为11月10日、11日和13日三个半天（国会全体会议讨论结束后举行）；第三阶段为11月17日和18日；第四阶段为11月25日上午。会议地点为国会大厦新潮会议室。国会主席陈青敏将致开幕辞，并与各位国会副主席轮流主持会议各项议程。
-
-標籤：越南国会、国会常务委员会、第九次会议、陈青敏、2027年工作计划、立法工作、数字化转型、越南政治、Nghị quyết 66、pháp luật
-
-
----
-### 国际媒体积极评价越美经贸合作前景
-
-*2026-12-15 16:20｜更新：2026-12-15 16:46｜Vietnam+ (VietnamPlus)*
-
-多家国际通讯社及主流媒体于12月15日纷纷报道，当地时间12月14日，值此二十国集团（G20）峰会在美国佛罗里达州迈阿密举行之际，越共中央总书记、国家主席苏林与美国总统唐纳德·特朗普共同签署了关于结束《越南与美国对等、公平与平衡贸易协定》（ART）谈判的联合声明。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxkzlutkjcs5lc-INuXOaPM8l-ARqcKlcCEWcgjWYXAmh3j2-Dv-DyWEzXTw1EwSIJdlSTR4o7gPC-GeybqvnSvBPFRYFyC7X08JWAL6lw00raQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_potal-lien-chieu-mo-cua-ngo-logistics-moi-cho-da-nang-8965355.jpg.avif&q=75" alt="莲沼港一期工程全景：港区内部集疏运道路系统逐步成型，为港口与后方交通网络衔接奠定基础。图：越通社"></div><p align="center"><em>莲沼港一期工程全景：港区内部集疏运道路系统逐步成型，为港口与后方交通网络衔接奠定基础。图：越通社</em></p>
-
-岘港拓展发展空间、联通全球：整合资源提升国际竞争力
-
-《岘港市至2050年总体规划（展望2075年）》为城市未来发展描绘了新的蓝图，不仅拓展了城市发展空间，也明确了新的经济增长方向，目标是将岘港建设成为区域性经济、金融、科技、物流和旅游中心。凭借优越的地理位置、丰富的文化遗产和多样的自然资源，岘港正迎来新的发展机遇。如何有效筹集和配置资源，在推动经济增长的同时改善民生，是城市迈向国际化必须解决的重要课题。
-
-標籤：ART谈判、国际主流媒体、苏林总书记、特朗普总统、越美经贸关系、全球供应链、G20迈阿密峰会、双边多领域合作前景、CPTPP、NQ 59
-
-
----
-### ☕️ 越通社新闻下午茶（2026.12.15）
-
-*2026-12-15 16:29｜更新：2026-12-15 16:41｜Vietnam+ (VietnamPlus)*
-
-越通社新闻下午茶为您梳理今日主要资讯，每天一分钟，知晓天下事！
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxkzlutkjcs5lc-INuXOaPM8mKLPq_SQ2evbUfqmfLAyHt49R0x4U3CAr6PqsQ7IOZHE8i4Sh1N9EB0QnIOWLy07nL2mnGZBq0X6CuUBDDKLTxagUmbzLDrLH2RV_hMTBNFZOR5EqJ5ZgptZIb854D51VCdp6E30JmvkGCQ9PIZlnB%2Fvnanet_potal-viet-nam-va-hoa-ky-ky-tuyen-bo-chung-hoan-tat-dam-phan-hiep-dinh-thuong-mai-art-9220436.jpg.avif&q=75" alt="越共中央总书记、国家主席苏林与美国总统特朗普 图自越通社"></div><p align="center"><em>越共中央总书记、国家主席苏林与美国总统特朗普 图自越通社</em></p>
-
-越南与美国签署联合声明 宣布结束对等贸易协定谈判
-
-据越通社特派记者报道，当地时间12月14日下午，值此二十国集团（G20）峰会在美国佛罗里达州迈阿密举行之际，越共中央总书记、国家主席苏林与美国总统唐纳德·特朗普共同签署《越南与美国关于结束公平、对等和平衡贸易协定（ART）谈判的联合声明》。双方将继续推进后续工作，争取尽早正式签署协定。
-
-標籤：下午茶、CPTPP、NQ 59、HNNG 33_2、NQ10、越通社新闻 下午茶
-
-
----
 ### 全国抗战80周年：独立渴望是越南力量的源泉
 
 *2026-12-15 11:28｜更新：2026-12-15 16:20｜Vietnam+ (VietnamPlus)*
 
 民族独立渴望以及经济与社会平等愿望，是助力越南民主共和国政府在抗击法国殖民主义战争中凝聚人民力量的重要因素。早在1946年，越南就愿同法国作出让步以寻求和平解决途径，但决不以牺牲民族独立为代价。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxkzlutkjcs5lc-INuXOaPM8mKLPq_SQ2evbUfqmfLAyHt49R0x4U3CAr6PqsQ7IOZHE8i4Sh1N9EB0QnIOWLy07nL2mnGZBq0X6CuUBDDKLTxagUmbzLDrLH2RV_hMTBNFZOR5EqJ5ZgptZIb854D51VCdp6E30JmvkGCQ9PIZlnB%2Fvnanet_potal-viet-nam-va-hoa-ky-ky-tuyen-bo-chung-hoan-tat-dam-phan-hiep-dinh-thuong-mai-art-9220436.jpg.avif&q=75" alt="越共中央总书记、国家主席苏林与美国总统特朗普 图自越通社"></div><p align="center"><em>越共中央总书记、国家主席苏林与美国总统特朗普 图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FdnYyIDUB4W3btKcHR7LjzRIwy2DFRhET2rI9YvGC7UVSjj6bqMbFB4qP4lrl-IHanQir6x-nhc_SK3QHd-IxpY6AGg1W3Xm36El5AeA5bcy1YtRNv_vvndLM0ySYdGuFkd5KFxJT-kwwbo3Z8_znt6_MCh1SAOirYGgji3UKHMxZKOujoy1ZaaLb_Pw0_3So%2Fvnanet_potal-hiep-dinh-thuong-mai-viet-nam-hoa-ky-mo-rong-co-hoi-hop-tac-nang-tam-chuoi-gia-tri-9221109.jpg.avif&q=75" alt="越南工贸部副部长梁黄泰。图自越通社"></div><p align="center"><em>越南工贸部副部长梁黄泰。图自越通社</em></p>
 
-越南与美国签署联合声明 宣布结束对等贸易协定谈判
+越美贸易协定：拓展合作机遇 提升价值链地位
 
-据越通社特派记者报道，当地时间12月14日下午，值此二十国集团（G20）峰会在美国佛罗里达州迈阿密举行之际，越共中央总书记、国家主席苏林与美国总统唐纳德·特朗普共同签署《越南与美国关于结束公平、对等和平衡贸易协定（ART）谈判的联合声明》。双方将继续推进后续工作，争取尽早正式签署协定。
+越共中央总书记、国家主席苏林在出席于美国佛罗里达州迈阿密举行的二十国集团（G20）领导人峰会期间，于当地时间12月14日下午（越南时间12月15日上午）与美国总统唐纳德·特朗普（Donald Trump）共同签署了《越南与美国关于结束公平、对等和平衡贸易协定（ART）谈判的联合声明》。
 
 標籤：全国抗战80周年、独立渴望、越南力量、越南民主共和国、DLVN
 
@@ -348,22 +380,6 @@
 
 
 ---
-### 印尼增拨超50亿美元用于能源补贴
-
-*2026-12-15 14:58｜更新：2026-12-15 15:33｜Vietnam+ (VietnamPlus)*
-
-印尼财政部长苏阿哈西尔·纳扎拉（Suahasil Nazara）14日表示，在雅加达正考虑调整燃料价格以减轻国家预算压力的背景下，印尼政府12月将增拨至少100万亿印尼盾（约合54.4亿美元），用于弥补向民众提供补贴燃料和电力的成本。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FMLEOCBr0H1YaveOAgSgFD1LRrF4g9kwqJhIpsxdpykQIV0Wz-5Mbgj0Z3Ezh_Z82ICsOUk_-iIT2fNnmAqcXyUH4muhGZPhqhhQahglZSO0_4PwL8ScO-lftNaLPDz3pS25qrDNMspCFXkiMGYNouIC3n_HeYIJYEmJqlEtLI7aMsXc8-cfuourdzwEzSKI3n1wT1HORt0-UfhmcuNu6qQ%2Fvnanet_potal-pgs-ts-doan-minh-huan-tiep-doan-dai-bieu-cap-cao-hoc-vien-tu-cuong-dan-toc-cong-hoa-indonesia-9133596.jpg.avif&q=75" alt="胡志明国家政治学院院长段明训会见印度尼西亚国防研究院代表团。图自越通社"></div><p align="center"><em>胡志明国家政治学院院长段明训会见印度尼西亚国防研究院代表团。图自越通社</em></p>
-
-越南与印尼扩大学术交流、干部培训和研究结果分享
-
-段明训强调越南和印度尼西亚在独立、自主、自强和民族大团结精神方面的相似之处；同时提出四个重点合作方向，包括轮流举办关于战略问题的国际研讨会和论坛；建设专家网络，加强干部培训培养中的教师、学员交流；建立定期理论交流和战略对话渠道；研究、维护和弘扬胡志明主席和苏加诺总统的历史价值和思想遗产。
-
-標籤：印尼、能源补贴、能源安全、印度尼西亚、ANPTT
-
-
----
 ### 第十六届国会第二次会议：正式新增两个法定带薪节假日
 
 *2026-11-21 15:39｜更新：2026-11-21 15:55｜Vietnam+ (VietnamPlus)*
@@ -386,7 +402,7 @@
 
 2026年11月17日上午，在赴中国出席第三十三届亚太经合组织（APEC）领导人会议周并开展双边活动期间，越共中央总书记、国家主席苏林在深圳市与中共中央总书记、国家主席习近平举行会谈。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F7_b_A2A-7C7DBYWDqXzOSgKMo7wloVZAr6oYlXInC0nyiw6-8f7wXCpisBagXStR4Juu7ZxBtERL6A6Hx6xKqARsAho7h67AikLyaYvFl3ZR6GS-g4SxqT7SvVDyAGYllurd_TrMvkId8s9_HtPIuwpLWPVisrsQ468aCQNtUFdCdp6E30JmvkGCQ9PIZlnB%2Fvnanet_vnannet-potal-tong-bi-thu-chu-tich-nuoc-to-lam-len-duong-du-tuan-le-cap-cao-apec-33-9158876.jpg.avif&q=75" alt="越共中央总书记、国家主席苏林启程出席2026年APEC领导人会议周并在中国开展双边活动"></div>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/7_b_A2A-7C7DBYWDqXzOSgKMo7wloVZAr6oYlXInC0nyiw6-8f7wXCpisBagXStR4Juu7ZxBtERL6A6Hx6xKqARsAho7h67AikLyaYvFl3ZR6GS-g4SxqT7SvVDyAGYllurd_TrMvkId8s9_HtPIuwpLWPVisrsQ468aCQNtUFdCdp6E30JmvkGCQ9PIZlnB/vnanet_vnannet-potal-tong-bi-thu-chu-tich-nuoc-to-lam-len-duong-du-tuan-le-cap-cao-apec-33-9158876.jpg.avif?w=1200&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林启程出席2026年APEC领导人会议周并在中国开展双边活动"></div>
 
 越共中央总书记、国家主席苏林启程出席2026年APEC领导人会议周并在中国开展双边活动
 
@@ -400,7 +416,7 @@
 
 2026年11月19日，越共中央总书记、国家主席苏林出席2026年亚太经合组织第33次领导人非正式会议并接任2027年东道主职责。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FMLEOCBr0H1YaveOAgSgFD2Ws3yKCuqxARsp9PhPMoeSFwzcRdfRneYq4azs67TjVQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_01-isom-apec.jpg.avif&q=75" alt="2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕"></div>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/MLEOCBr0H1YaveOAgSgFD2Ws3yKCuqxARsp9PhPMoeSFwzcRdfRneYq4azs67TjVQnaehN9CZr5BgkPTyGZZwQ/vnanet_01-isom-apec.jpg.avif?w=1200&ssl=1&quality=75" alt="2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕"></div>
 
 2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕
 
@@ -414,7 +430,7 @@
 
 据越通社特派记者报道，当地时间12月14日下午，值此二十国集团（G20）峰会在美国佛罗里达州迈阿密举行之际，越共中央总书记、国家主席苏林与美国总统唐纳德·特朗普共同签署《越南与美国关于结束公平、对等和平衡贸易协定（ART）谈判的联合声明》。双方将继续推进后续工作，争取尽早正式签署协定。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F3PDnhs7iydJ9piojA2UN1fbvEA7qCpG3qgzH3DrcpCAdYCoXhA_QXPw3iQ7wKYD0g0aS0OkRP5g_kLo8W9LksFPohrYGc3V_L7WcTb3Riq9qAbHmadp9gOL_ZBk_igTE99wsejlL58cvF2GAQWamv-fRlA81lfCIES2k3WTFLEhmkgoLCRxmhFLf8LyJSHqNsIfzi_m0lopkq9_0FAYPxQ%2Fvnanet_potal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-lanh-dao-cac-cong-ty-jadestone-energy-va-carlyle-aviation-partners-9218506.jpg.avif&q=75" alt="越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社"></div><p align="center"><em>越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/3PDnhs7iydJ9piojA2UN1fbvEA7qCpG3qgzH3DrcpCAdYCoXhA_QXPw3iQ7wKYD0g0aS0OkRP5g_kLo8W9LksFPohrYGc3V_L7WcTb3Riq9qAbHmadp9gOL_ZBk_igTE99wsejlL58cvF2GAQWamv-fRlA81lfCIES2k3WTFLEhmkgoLCRxmhFLf8LyJSHqNsIfzi_m0lopkq9_0FAYPxQ/vnanet_potal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-lanh-dao-cac-cong-ty-jadestone-energy-va-carlyle-aviation-partners-9218506.jpg.avif?w=1200&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社"></div><p align="center"><em>越共中央总书记、国家主席苏林会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德。图：越通社</em></p>
 
 越共中央总书记、国家主席苏林在美国会见Jadestone Energy和Carlyle Aviation Partners公司负责人
 
@@ -462,7 +478,7 @@
 
 12月12日晚，在河内创新倡议计划框架下，为响应2026年越南国家创新创业节（TECHFEST Vietnam 2026）、迎接2027 APEC越南年，河内市正式启动河内市科学技术与创新发展基金（HANSTIF），同时推出超级应用iHanoi（SuperApp iHanoi）和科学技术、创新与数字化转型政策支持门户HanoiNext两大数字平台。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FMLEOCBr0H1YaveOAgSgFDxAkjEy4vh8Kk9-SvVAccwKEJypM0ogSKyCcxmVv2-Tbqd9893Fbu3qkMa0_yGMGV_jPr-gV384QqWob4hwI3Q1HTjw6sed5J1A_8nEB-a80LdSQNtTu74AkDpyQ_PEW3KFwXBnJYLgzc2pvtOMH7yc%2Fvnanet_potal-dien-dan-hop-tac-hoc-thuat-viet-nam-nhat-ban-mua-dong-2026-9202563-1.jpg.avif&q=75" alt="2026年越日学术合作冬季论坛现场。图自越通社"></div><p align="center"><em>2026年越日学术合作冬季论坛现场。图自越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/MLEOCBr0H1YaveOAgSgFDxAkjEy4vh8Kk9-SvVAccwKEJypM0ogSKyCcxmVv2-Tbqd9893Fbu3qkMa0_yGMGV_jPr-gV384QqWob4hwI3Q1HTjw6sed5J1A_8nEB-a80LdSQNtTu74AkDpyQ_PEW3KFwXBnJYLgzc2pvtOMH7yc/vnanet_potal-dien-dan-hop-tac-hoc-thuat-viet-nam-nhat-ban-mua-dong-2026-9202563-1.jpg.avif?w=1200&ssl=1&quality=75" alt="2026年越日学术合作冬季论坛现场。图自越通社"></div><p align="center"><em>2026年越日学术合作冬季论坛现场。图自越通社</em></p>
 
 第23号决议：凝聚在日越南知识分子力量 促进科技与创新合作
 
@@ -478,7 +494,7 @@
 
 距离河内市中心约25公里的三兴乡贝溪寺不仅是一座拥有数百年历史的古寺，还保存着一处与抗法战争密切相关的特殊历史遗迹。鲜为人知的是，在这座古寺的院落地下，至今仍留存着一套曾用于革命活动的秘密地道系统。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FMLEOCBr0H1YaveOAgSgFD5yRagmu10fSF6OENFLG2Au9SgmdkI8oZAF8hnLr9jbrmZY4QncV3Aru19Bo2pNEJg%2Fvnanet_cong-chieng-tay-nguyen.jpg.avif&q=75" alt="西原锣钲遗产的保护与传播之旅"></div><p align="center"><em>西原锣钲遗产的保护与传播之旅</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/MLEOCBr0H1YaveOAgSgFD5yRagmu10fSF6OENFLG2Au9SgmdkI8oZAF8hnLr9jbrmZY4QncV3Aru19Bo2pNEJg/vnanet_cong-chieng-tay-nguyen.jpg.avif?w=1200&ssl=1&quality=75" alt="西原锣钲遗产的保护与传播之旅"></div><p align="center"><em>西原锣钲遗产的保护与传播之旅</em></p>
 
 锣钲何时出现在饱经阳光风雨的西原大地上，无人知晓。它如同浸润着生活气息的地下水流。这一独特文化类型的主人是西原各民族居民：巴拿族、埃地族、嘉莱族、墨侬族等等。锣钲就是西原人的生活。它是最珍贵的财产，是人同神灵、祖先和超自然世界沟通的神圣媒介。锣声伴随每个人的生命历程，从出生、成长、成年直到归于尘土。锣声也是村庄在刺牛节、新米节、关仓节、新龙屋落成节等节庆中的心跳，铸就了无比牢固的社区凝聚力。
 
@@ -492,7 +508,7 @@
 
 胡志明市人民委员会14日颁布第8320号决定，将昆岛特区军民医学中心并入胡志明市卫生局下属115人民医院。这是提高昆岛特区诊疗质量、确保民众公平获得医疗服务的一项措施。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FMLEOCBr0H1YaveOAgSgFD9IhI8YvuT5y5aEQD8p3_ZeKgWziLV33IYALLIT7OQar%2Fcon-dao.png.avif&q=75" alt="昆岛——碧海蓝天间的“红色地址”"></div><p align="center"><em>昆岛——碧海蓝天间的“红色地址”</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/MLEOCBr0H1YaveOAgSgFD9IhI8YvuT5y5aEQD8p3_ZeKgWziLV33IYALLIT7OQar/con-dao.png.avif?w=1200&ssl=1&quality=75" alt="昆岛——碧海蓝天间的“红色地址”"></div><p align="center"><em>昆岛——碧海蓝天间的“红色地址”</em></p>
 
 据昆岛国家遗迹区管理委员会统计，7月1日至22日期间，前往杭阳烈士陵园、杭胶烈士陵园、昆岛博物馆及各历史遗迹参观、祭奠的游客量达近7.25万人次。游客数量大幅增长，对维护治安秩序、交通疏导、环境卫生以及住宿、交通运输等服务保障提出了更高要求。昆岛特区和遗迹管理部门悬挂了1600多面红旗，摆放了3000余盆鲜花，并安排工作人员24小时值守，全力保障系列缅怀活动顺利开展。
 
@@ -538,7 +554,7 @@
 
 同塔梅生态保护区保存着独具特色的湿地生态系统，栖息着数十种动植物，为保护生物多样性、推动可持续发展奠定了基础。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FMLEOCBr0H1YaveOAgSgFD2Ws3yKCuqxARsp9PhPMoeSFwzcRdfRneYq4azs67TjVQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_01-isom-apec.jpg.avif&q=75" alt="2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕"></div>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/MLEOCBr0H1YaveOAgSgFD2Ws3yKCuqxARsp9PhPMoeSFwzcRdfRneYq4azs67TjVQnaehN9CZr5BgkPTyGZZwQ/vnanet_01-isom-apec.jpg.avif?w=1200&ssl=1&quality=75" alt="2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕"></div>
 
 2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕
 
@@ -552,7 +568,7 @@
 
 当地时间2026年12月14日上午（河内时间当晚），第二十一届二十国集团（G20）领导人峰会在美国佛罗里达州迈阿密市开幕。越共中央总书记、国家主席苏林以受邀嘉宾身份出席峰会。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FMLEOCBr0H1YaveOAgSgFD2Ws3yKCuqxARsp9PhPMoeSFwzcRdfRneYq4azs67TjVQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_01-isom-apec.jpg.avif&q=75" alt="2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕"></div>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/MLEOCBr0H1YaveOAgSgFD2Ws3yKCuqxARsp9PhPMoeSFwzcRdfRneYq4azs67TjVQnaehN9CZr5BgkPTyGZZwQ/vnanet_01-isom-apec.jpg.avif?w=1200&ssl=1&quality=75" alt="2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕"></div>
 
 2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕
 
@@ -566,7 +582,7 @@
 
 由LOALOA Show与升龙—河内遗产保护中心联合推出的创新旅游项目“舞宴升龙”（Vũ Yến Thăng Long），正受到越来越多游客的关注。该项目将传统艺术展演与美食、民族服饰体验有机结合，以丰富多元、富有感染力的形式，让游客近距离感受越南传统文化遗产的独特魅力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FMLEOCBr0H1YaveOAgSgFD2Ws3yKCuqxARsp9PhPMoeSFwzcRdfRneYq4azs67TjVQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_01-isom-apec.jpg.avif&q=75" alt="2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕"></div>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/MLEOCBr0H1YaveOAgSgFD2Ws3yKCuqxARsp9PhPMoeSFwzcRdfRneYq4azs67TjVQnaehN9CZr5BgkPTyGZZwQ/vnanet_01-isom-apec.jpg.avif?w=1200&ssl=1&quality=75" alt="2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕"></div>
 
 2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕
 
@@ -594,7 +610,7 @@
 
 2026年机队扩充竞赛、多条新航线密集开通以及航空港基础设施投资提速，正为越南航空业带来前所未有的发展机遇。高空经济有望为2027年国内生产总值（GDP）增长注入强劲动力，并在未来数十年间开辟全新的发展空间。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxkzlutkjcs5lc-INuXOaPM8l-ARqcKlcCEWcgjWYXAmh3j2-Dv-DyWEzXTw1EwSIJdlSTR4o7gPC-GeybqvnSvBPFRYFyC7X08JWAL6lw00raQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_potal-lien-chieu-mo-cua-ngo-logistics-moi-cho-da-nang-8965355.jpg.avif&q=75" alt="莲沼港一期工程全景：港区内部集疏运道路系统逐步成型，为港口与后方交通网络衔接奠定基础。图：越通社"></div><p align="center"><em>莲沼港一期工程全景：港区内部集疏运道路系统逐步成型，为港口与后方交通网络衔接奠定基础。图：越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/bKB08O_S664AscxONkJxkzlutkjcs5lc-INuXOaPM8l-ARqcKlcCEWcgjWYXAmh3j2-Dv-DyWEzXTw1EwSIJdlSTR4o7gPC-GeybqvnSvBPFRYFyC7X08JWAL6lw00raQnaehN9CZr5BgkPTyGZZwQ/vnanet_potal-lien-chieu-mo-cua-ngo-logistics-moi-cho-da-nang-8965355.jpg.avif?w=1200&ssl=1&quality=75" alt="莲沼港一期工程全景：港区内部集疏运道路系统逐步成型，为港口与后方交通网络衔接奠定基础。图：越通社"></div><p align="center"><em>莲沼港一期工程全景：港区内部集疏运道路系统逐步成型，为港口与后方交通网络衔接奠定基础。图：越通社</em></p>
 
 岘港拓展发展空间、联通全球：整合资源提升国际竞争力
 
@@ -684,7 +700,7 @@
 
 12月19日至20日，宁平将成为来自35个国家和地区的1000多名体育舞蹈选手同场竞技的舞台，届时这里将举办一系列亚洲和世界级赛事。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FJ_FJdDPifpXC36gPHbIMC8c6eDivip-Yc0tpg_idRrqQzXOgpofQzQaOndWYUt5dQeJ2AXtlXJmG29AFarFa8A%2Fkhieu-vu-100725-1.jpg.avif&q=75" alt="运动员的集体表演。图自越通社"></div><p align="center"><em>运动员的集体表演。图自越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/J_FJdDPifpXC36gPHbIMC8c6eDivip-Yc0tpg_idRrqQzXOgpofQzQaOndWYUt5dQeJ2AXtlXJmG29AFarFa8A/khieu-vu-100725-1.jpg.avif?w=1200&ssl=1&quality=75" alt="运动员的集体表演。图自越通社"></div><p align="center"><em>运动员的集体表演。图自越通社</em></p>
 
 2025年越南体育舞蹈节：3000多名国内外选手同台竞技
 
@@ -700,7 +716,7 @@
 
 老街省文化、体育和旅游厅10日表示，截至目前，已有400多名越南和中国运动员报名参加2026年“两国一赛道”老街（越南）—河口（中国）国际自行车赛。其中，越方有来自全国多个省市的23个代表团200多名运动员报名参赛。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk6ZuQtDC9Q657oTsbj7_iGAe6Sl7e4c0WfSE7OwK21JvRAQdtrbHnurakv7CYaJl9fEfr-jc2tr0_VEjhidRuR2tkEmT-WK66rqnYDthdp55eDHSMeDpXpsxW3-yYcx2_u6vNLBU-MNcK2mRjJTOO0I%2Fvnanet_potal-vo-co-truyen-viet-nam-nhip-cau-ket-noi-van-hoa-viet-nam-va-algeria-9124664-1.jpg.avif&q=75" alt="越南传统武术不仅是一项体育赛事，更展现了越南文化在数千公里之外的阿尔及利亚所焕发的生命力和传播力 图自越通社"></div><p align="center"><em>越南传统武术不仅是一项体育赛事，更展现了越南文化在数千公里之外的阿尔及利亚所焕发的生命力和传播力 图自越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/bKB08O_S664AscxONkJxk6ZuQtDC9Q657oTsbj7_iGAe6Sl7e4c0WfSE7OwK21JvRAQdtrbHnurakv7CYaJl9fEfr-jc2tr0_VEjhidRuR2tkEmT-WK66rqnYDthdp55eDHSMeDpXpsxW3-yYcx2_u6vNLBU-MNcK2mRjJTOO0I/vnanet_potal-vo-co-truyen-viet-nam-nhip-cau-ket-noi-van-hoa-viet-nam-va-algeria-9124664-1.jpg.avif?w=1200&ssl=1&quality=75" alt="越南传统武术不仅是一项体育赛事，更展现了越南文化在数千公里之外的阿尔及利亚所焕发的生命力和传播力 图自越通社"></div><p align="center"><em>越南传统武术不仅是一项体育赛事，更展现了越南文化在数千公里之外的阿尔及利亚所焕发的生命力和传播力 图自越通社</em></p>
 
 10月30日至11月1日，在阿尔及利亚学习越南传统武术的学员参加了在布迈尔代斯省举行的比赛，角逐国家队入选资格。这不仅是一项体育赛事，更展现了越南文化在数千公里之外的阿尔及利亚所焕发的生命力和传播力。在这个越南侨民人数不多的国家，越南文化价值依然受到当地民众的欢迎和珍视，并得到传承。
 
@@ -714,7 +730,7 @@
 
 12月6日晚，2026年越南长山国际越野拉力短道赛（Petrolimex XCR Sprint Cup Vietnam 2026 - Trường Sơn Rally）组委会在广治省举行闭幕式暨颁奖典礼，表彰取得优异成绩的车队和运动员。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F3PDnhs7iydJ9piojA2UN1aZuQtDC9Q657oTsbj7_iGAe6Sl7e4c0WfSE7OwK21JvRAQdtrbHnurakv7CYaJl9fEfr-jc2tr0_VEjhidRuR2tkEmT-WK66rqnYDthdp55eDHSMeDpXpsxW3-yYcx2_u6vNLBU-MNcK2mRjJTOO0I%2Fvnanet_potal-vo-co-truyen-viet-nam-nhip-cau-ket-noi-van-hoa-viet-nam-va-algeria-9124664-1.jpg.avif&q=75" alt="越南传统武术不仅是一项体育赛事，更展现了越南文化在数千公里之外的阿尔及利亚所焕发的生命力和传播力 图自越通社"></div><p align="center"><em>越南传统武术不仅是一项体育赛事，更展现了越南文化在数千公里之外的阿尔及利亚所焕发的生命力和传播力 图自越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/3PDnhs7iydJ9piojA2UN1aZuQtDC9Q657oTsbj7_iGAe6Sl7e4c0WfSE7OwK21JvRAQdtrbHnurakv7CYaJl9fEfr-jc2tr0_VEjhidRuR2tkEmT-WK66rqnYDthdp55eDHSMeDpXpsxW3-yYcx2_u6vNLBU-MNcK2mRjJTOO0I/vnanet_potal-vo-co-truyen-viet-nam-nhip-cau-ket-noi-van-hoa-viet-nam-va-algeria-9124664-1.jpg.avif?w=1200&ssl=1&quality=75" alt="越南传统武术不仅是一项体育赛事，更展现了越南文化在数千公里之外的阿尔及利亚所焕发的生命力和传播力 图自越通社"></div><p align="center"><em>越南传统武术不仅是一项体育赛事，更展现了越南文化在数千公里之外的阿尔及利亚所焕发的生命力和传播力 图自越通社</em></p>
 
 10月30日至11月1日，在阿尔及利亚学习越南传统武术的学员参加了在布迈尔代斯省举行的比赛，角逐国家队入选资格。这不仅是一项体育赛事，更展现了越南文化在数千公里之外的阿尔及利亚所焕发的生命力和传播力。在这个越南侨民人数不多的国家，越南文化价值依然受到当地民众的欢迎和珍视，并得到传承。
 
@@ -728,7 +744,7 @@
 
 国际足联（FIFA）主席吉安尼·因凡蒂诺（Gianni Infantino）重申将继续陪伴并支持越南足球发展，同时同意研究关于在越南南部地区投资建设一座青少年足球学院的提议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk6ZuQtDC9Q657oTsbj7_iGAe6Sl7e4c0WfSE7OwK21JvRAQdtrbHnurakv7CYaJl9fEfr-jc2tr0_VEjhidRuR2tkEmT-WK66rqnYDthdp55eDHSMeDpXpsxW3-yYcx2_u6vNLBU-MNcK2mRjJTOO0I%2Fvnanet_potal-vo-co-truyen-viet-nam-nhip-cau-ket-noi-van-hoa-viet-nam-va-algeria-9124664-1.jpg.avif&q=75" alt="越南传统武术不仅是一项体育赛事，更展现了越南文化在数千公里之外的阿尔及利亚所焕发的生命力和传播力 图自越通社"></div><p align="center"><em>越南传统武术不仅是一项体育赛事，更展现了越南文化在数千公里之外的阿尔及利亚所焕发的生命力和传播力 图自越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/bKB08O_S664AscxONkJxk6ZuQtDC9Q657oTsbj7_iGAe6Sl7e4c0WfSE7OwK21JvRAQdtrbHnurakv7CYaJl9fEfr-jc2tr0_VEjhidRuR2tkEmT-WK66rqnYDthdp55eDHSMeDpXpsxW3-yYcx2_u6vNLBU-MNcK2mRjJTOO0I/vnanet_potal-vo-co-truyen-viet-nam-nhip-cau-ket-noi-van-hoa-viet-nam-va-algeria-9124664-1.jpg.avif?w=1200&ssl=1&quality=75" alt="越南传统武术不仅是一项体育赛事，更展现了越南文化在数千公里之外的阿尔及利亚所焕发的生命力和传播力 图自越通社"></div><p align="center"><em>越南传统武术不仅是一项体育赛事，更展现了越南文化在数千公里之外的阿尔及利亚所焕发的生命力和传播力 图自越通社</em></p>
 
 10月30日至11月1日，在阿尔及利亚学习越南传统武术的学员参加了在布迈尔代斯省举行的比赛，角逐国家队入选资格。这不仅是一项体育赛事，更展现了越南文化在数千公里之外的阿尔及利亚所焕发的生命力和传播力。在这个越南侨民人数不多的国家，越南文化价值依然受到当地民众的欢迎和珍视，并得到传承。
 
@@ -838,7 +854,7 @@
 
 2026年越南国家创新创业节（TECHFEST Vietnam 2026）框架内，越南科技部创业与科技企业局与国家创新研究院于12月13日联合举行《2026年越南创新创业生态系统报告》发布会。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FHpbxXqWuXMGD-E8rPsYvkKEDl7Pox3xbIitD-jRrr5lGomB-TYSVoeyjvSdKTv7xQeJ2AXtlXJmG29AFarFa8A%2Fvnanet-ha-noi2.jpg.avif&q=75" alt="河内市启动科学技术与创新发展基金。图自越通社"></div><p align="center"><em>河内市启动科学技术与创新发展基金。图自越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/HpbxXqWuXMGD-E8rPsYvkKEDl7Pox3xbIitD-jRrr5lGomB-TYSVoeyjvSdKTv7xQeJ2AXtlXJmG29AFarFa8A/vnanet-ha-noi2.jpg.avif?w=1200&ssl=1&quality=75" alt="河内市启动科学技术与创新发展基金。图自越通社"></div><p align="center"><em>河内市启动科学技术与创新发展基金。图自越通社</em></p>
 
 河内市启动科学技术与创新发展基金 推出两个新数字平台
 
@@ -854,7 +870,7 @@
 
 12月11日，100多名代表出席了题为“越南—保加利亚：核电与灵活电力系统经验交流及合作机遇”的研讨会。在研讨会框架内，保加利亚国家与世界经济大学（UNWE）同越南大叻大学签署了合作谅解备忘录，为两校开展人才培养、科学研究和学术交流开辟了新机遇。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxkzlutkjcs5lc-INuXOaPM8l-ARqcKlcCEWcgjWYXAmh3j2-Dv-DyWEzXTw1EwSIJdlSTR4o7gPC-GeybqvnSvBPFRYFyC7X08JWAL6lw00raQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_potal-lien-chieu-mo-cua-ngo-logistics-moi-cho-da-nang-8965355.jpg.avif&q=75" alt="莲沼港一期工程全景：港区内部集疏运道路系统逐步成型，为港口与后方交通网络衔接奠定基础。图：越通社"></div><p align="center"><em>莲沼港一期工程全景：港区内部集疏运道路系统逐步成型，为港口与后方交通网络衔接奠定基础。图：越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/bKB08O_S664AscxONkJxkzlutkjcs5lc-INuXOaPM8l-ARqcKlcCEWcgjWYXAmh3j2-Dv-DyWEzXTw1EwSIJdlSTR4o7gPC-GeybqvnSvBPFRYFyC7X08JWAL6lw00raQnaehN9CZr5BgkPTyGZZwQ/vnanet_potal-lien-chieu-mo-cua-ngo-logistics-moi-cho-da-nang-8965355.jpg.avif?w=1200&ssl=1&quality=75" alt="莲沼港一期工程全景：港区内部集疏运道路系统逐步成型，为港口与后方交通网络衔接奠定基础。图：越通社"></div><p align="center"><em>莲沼港一期工程全景：港区内部集疏运道路系统逐步成型，为港口与后方交通网络衔接奠定基础。图：越通社</em></p>
 
 岘港拓展发展空间、联通全球：整合资源提升国际竞争力
 
@@ -896,13 +912,29 @@
 
 
 ---
+### 印尼增拨超50亿美元用于能源补贴
+
+*2026-12-15 14:58｜更新：2026-12-15 15:33｜Vietnam+ (VietnamPlus)*
+
+印尼财政部长苏阿哈西尔·纳扎拉（Suahasil Nazara）14日表示，在雅加达正考虑调整燃料价格以减轻国家预算压力的背景下，印尼政府12月将增拨至少100万亿印尼盾（约合54.4亿美元），用于弥补向民众提供补贴燃料和电力的成本。
+
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/MLEOCBr0H1YaveOAgSgFD1LRrF4g9kwqJhIpsxdpykQIV0Wz-5Mbgj0Z3Ezh_Z82ICsOUk_-iIT2fNnmAqcXyUH4muhGZPhqhhQahglZSO0_4PwL8ScO-lftNaLPDz3pS25qrDNMspCFXkiMGYNouIC3n_HeYIJYEmJqlEtLI7aMsXc8-cfuourdzwEzSKI3n1wT1HORt0-UfhmcuNu6qQ/vnanet_potal-pgs-ts-doan-minh-huan-tiep-doan-dai-bieu-cap-cao-hoc-vien-tu-cuong-dan-toc-cong-hoa-indonesia-9133596.jpg.avif?w=1200&ssl=1&quality=75" alt="胡志明国家政治学院院长段明训会见印度尼西亚国防研究院代表团。图自越通社"></div><p align="center"><em>胡志明国家政治学院院长段明训会见印度尼西亚国防研究院代表团。图自越通社</em></p>
+
+越南与印尼扩大学术交流、干部培训和研究结果分享
+
+段明训强调越南和印度尼西亚在独立、自主、自强和民族大团结精神方面的相似之处；同时提出四个重点合作方向，包括轮流举办关于战略问题的国际研讨会和论坛；建设专家网络，加强干部培训培养中的教师、学员交流；建立定期理论交流和战略对话渠道；研究、维护和弘扬胡志明主席和苏加诺总统的历史价值和思想遗产。
+
+標籤：印尼、能源补贴、能源安全、印度尼西亚、ANPTT
+
+
+---
 ### 摩洛哥与东盟同意制定深化经济合作路线图
 
 *2026-12-14 10:38｜更新：2026-12-14 10:40｜Vietnam+ (VietnamPlus)*
 
 摩洛哥与东盟近日一致同意制定合作路线图，推动在多个领域上开展合作，其中优先聚焦贸易、投资、互联互通、能源及粮食安全。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoaySYiizFfEaidIczuURlxQIej5ked04SHWzCsqzp42toX9QLsQFWuRYosCJKXLU%2Flogo.jpg.avif&q=75" alt="印尼增拨超50亿美元用于能源补贴"></div><p align="center"><em>印尼增拨超50亿美元用于能源补贴</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/oaySYiizFfEaidIczuURlxQIej5ked04SHWzCsqzp42toX9QLsQFWuRYosCJKXLU/logo.jpg.avif?w=1200&ssl=1&quality=75" alt="印尼增拨超50亿美元用于能源补贴"></div><p align="center"><em>印尼增拨超50亿美元用于能源补贴</em></p>
 
 印尼财政部长苏阿哈西尔·纳扎拉（Suahasil Nazara）14日表示，在雅加达正考虑调整燃料价格以减轻国家预算压力的背景下，印尼政府12月将增拨至少100万亿印尼盾（约合54.4亿美元），用于弥补向民众提供补贴燃料和电力的成本。
 
@@ -916,7 +948,7 @@
 
 据越通社驻金边记者报道，柬埔寨政府、联合国及合作伙伴呼吁加强协调行动，以制止针对妇女和女童的网络暴力，保护女性并追究肇事者责任。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F3PDnhs7iydJ9piojA2UN1dQYL3afweLbeCGchxFZ_4pv_81OxRF2X5Su2AHJMWcKaQsZfzpYMQNIndpf269sj5A1UWIYue21hj2O_d-Oy3LU5BSy6n-NFY2H5Hl8li5hQeJ2AXtlXJmG29AFarFa8A%2Fvnanet_potal-bo-ngoai-giao-hop-bao-thuong-ky-thang-112026-9134318.jpg.avif&q=75" alt="外交部发言人范秋姮回答新闻媒体代表提问。图：越通社"></div><p align="center"><em>外交部发言人范秋姮回答新闻媒体代表提问。图：越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/3PDnhs7iydJ9piojA2UN1dQYL3afweLbeCGchxFZ_4pv_81OxRF2X5Su2AHJMWcKaQsZfzpYMQNIndpf269sj5A1UWIYue21hj2O_d-Oy3LU5BSy6n-NFY2H5Hl8li5hQeJ2AXtlXJmG29AFarFa8A/vnanet_potal-bo-ngoai-giao-hop-bao-thuong-ky-thang-112026-9134318.jpg.avif?w=1200&ssl=1&quality=75" alt="外交部发言人范秋姮回答新闻媒体代表提问。图：越通社"></div><p align="center"><em>外交部发言人范秋姮回答新闻媒体代表提问。图：越通社</em></p>
 
 越南外交部例行记者会：越南强烈谴责各类网络攻击行为
 
@@ -1204,11 +1236,11 @@
 
 值此越南全国抗战日80周年、越南人民军建军82周年暨全民国防日37周年之际，12月5日晚，《山河誓言》特别文艺晚会在河内美亭国家体育场举行。越共中央总书记、国家主席、中央军委书记苏林出席活动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxkzlutkjcs5lc-INuXOaPM8nUhoHayqRxd_sNdktTC0L0upbw9PSdHsBGfNVy7vXYnDk1LGlN8GmpRY2xYIWaKjDI22KRAjvACuQ5T1xI1mEpP-BdTPUDSm7eGr7dVNNDxc85DG1h3o0VY0o-nWNBev8HO0XGNj1JUpeWHLI6n-n1QnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_potal-apec-2027-viet-nam-co-nhieu-loi-the-thuc-day-hop-tac-va-lien-ket-kinh-te-chau-a-thai-binh-duong-9220613.jpg.avif&q=75" alt="中国云南农业大学副教授、博士刘莹 图自越通社"></div><p align="center"><em>中国云南农业大学副教授、博士刘莹 图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FdnYyIDUB4W3btKcHR7LjzRIwy2DFRhET2rI9YvGC7UVSjj6bqMbFB4qP4lrl-IHanQir6x-nhc_SK3QHd-IxpY6AGg1W3Xm36El5AeA5bcy1YtRNv_vvndLM0ySYdGuFkd5KFxJT-kwwbo3Z8_znt6_MCh1SAOirYGgji3UKHMxZKOujoy1ZaaLb_Pw0_3So%2Fvnanet_potal-hiep-dinh-thuong-mai-viet-nam-hoa-ky-mo-rong-co-hoi-hop-tac-nang-tam-chuoi-gia-tri-9221109.jpg.avif&q=75" alt="越南工贸部副部长梁黄泰。图自越通社"></div><p align="center"><em>越南工贸部副部长梁黄泰。图自越通社</em></p>
 
-2027 APEC “越南年”：越南具备推动亚太经济合作与区域联动的多重优势
+越美贸易协定：拓展合作机遇 提升价值链地位
 
-在世界经济和亚太地区经济面临诸多不确定性、全球供应链深度调整重构的背景下，越南于2027年主办亚太经合组织（APEC）会议，具备发挥协调、联通作用，推动区域经济合作的多重优势。这是中国云南农业大学副教授、博士刘莹在接受越通社记者采访时作出的评价。
+越共中央总书记、国家主席苏林在出席于美国佛罗里达州迈阿密举行的二十国集团（G20）领导人峰会期间，于当地时间12月14日下午（越南时间12月15日上午）与美国总统唐纳德·特朗普（Donald Trump）共同签署了《越南与美国关于结束公平、对等和平衡贸易协定（ART）谈判的联合声明》。
 
 標籤：越共中央总书记、国家主席苏林、山河誓言、特别文艺晚会、文艺晚会、VNHP
 
@@ -1300,7 +1332,7 @@
 
 据河内市文化体育与旅游局消息，11月21日至24日，河内市将在还剑湖周边区域及市内部分地区举行庆祝2026年越南文化日（11月24日）的多项活动，包括文艺演出、文化遗产巡游、展览以及传统文化体验等活动，旨在弘扬民族文化，发挥社区在文化遗产保护和传承中的作用。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F3PDnhs7iydJ9piojA2UN1ex34UjVw9KnIxooxV2tewbP5cxCBOV8lqVtQJEhDitOLUBE9g-1gxovBmorRoNmY1RHWwuDRg665DBcydfolpaOGVOriTzmoKitftgyJIOxYh_Egacm9eJLHZCLXyUXiBuHtkpO6UxFG5VkfP5qTHY%2Fvnanet_potal-dem-hoi-trang-ram-diem-hen-gan-ket-cong-dong-nguoi-viet-nam-tai-han-quoc-9037332.jpg.avif&q=75" alt="嘉宾、代表、组委会成员及儿童出席在韩国举行的2026年第三届“中秋之夜——满月节”活动的嘉宾、代表、组委会成员及儿童。图：越通社"></div><p align="center"><em>嘉宾、代表、组委会成员及儿童出席在韩国举行的2026年第三届“中秋之夜——满月节”活动的嘉宾、代表、组委会成员及儿童。图：越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/3PDnhs7iydJ9piojA2UN1ex34UjVw9KnIxooxV2tewbP5cxCBOV8lqVtQJEhDitOLUBE9g-1gxovBmorRoNmY1RHWwuDRg665DBcydfolpaOGVOriTzmoKitftgyJIOxYh_Egacm9eJLHZCLXyUXiBuHtkpO6UxFG5VkfP5qTHY/vnanet_potal-dem-hoi-trang-ram-diem-hen-gan-ket-cong-dong-nguoi-viet-nam-tai-han-quoc-9037332.jpg.avif?w=1200&ssl=1&quality=75" alt="嘉宾、代表、组委会成员及儿童出席在韩国举行的2026年第三届“中秋之夜——满月节”活动的嘉宾、代表、组委会成员及儿童。图：越通社"></div><p align="center"><em>嘉宾、代表、组委会成员及儿童出席在韩国举行的2026年第三届“中秋之夜——满月节”活动的嘉宾、代表、组委会成员及儿童。图：越通社</em></p>
 
 越南全国文化大会召开80周年：以文化凝聚海外越南人社群
 
@@ -1316,7 +1348,7 @@
 
 本周，在中国厦门举行的《保护非物质文化遗产公约》政府间委员会第21次会议通过决定，将越南芒族“芒巫仪式”列入《急需保护的非物质文化遗产名录》。这是越南第18项被联合国教科文组织列入非物质文化遗产名录的遗产。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FaKHCXZ2q30qCZSQEcXpLdQRDZEfym9kZryjeQuCNh-EO-S9n-XPApw23lgAYX6vNn1wT1HORt0-UfhmcuNu6qQ%2Fvnanet-nang-nong-3.jpg.avif&q=75" alt="一周要闻：极端高温来袭 全国用电量连续刷新纪录"></div>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/aKHCXZ2q30qCZSQEcXpLdQRDZEfym9kZryjeQuCNh-EO-S9n-XPApw23lgAYX6vNn1wT1HORt0-UfhmcuNu6qQ/vnanet-nang-nong-3.jpg.avif?w=1200&ssl=1&quality=75" alt="一周要闻：极端高温来袭 全国用电量连续刷新纪录"></div>
 
 一周要闻：极端高温来袭 全国用电量连续刷新纪录
 
@@ -1348,7 +1380,7 @@
 
 在世界经济和亚太地区经济面临诸多不确定性、全球供应链深度调整重构的背景下，越南于2027年主办亚太经合组织（APEC）会议，具备发挥协调、联通作用，推动区域经济合作的多重优势。这是中国云南农业大学副教授、博士刘莹在接受越通社记者采访时作出的评价。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FJ_FJdDPifpXC36gPHbIMCzNZaPPeQ7RJB57Ys0s4GmLUhoHayqRxd_sNdktTC0L0Us0CR3_GT2L6Sj2kNCrX8GJij259KwNx3d3pymLR-uTm5sJOd2dWPF8LisZoJ6DF-hYG_8dMbkJTBByWUXqrfH5KfRM9n6Hxk_qgaFLuN8HMwzSXknVXt5HThb-BEZe-%2Fvnanet_potal-apec-2027-viet-nam-co-co-hoi-thuc-day-tang-truong-bao-trum-va-hop-tac-doi-moi-sang-tao-9190015.jpg.avif&q=75" alt="中国人民大学经济学院教授王孝松。图自越通社"></div><p align="center"><em>中国人民大学经济学院教授王孝松。图自越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/J_FJdDPifpXC36gPHbIMCzNZaPPeQ7RJB57Ys0s4GmLUhoHayqRxd_sNdktTC0L0Us0CR3_GT2L6Sj2kNCrX8GJij259KwNx3d3pymLR-uTm5sJOd2dWPF8LisZoJ6DF-hYG_8dMbkJTBByWUXqrfH5KfRM9n6Hxk_qgaFLuN8HMwzSXknVXt5HThb-BEZe-/vnanet_potal-apec-2027-viet-nam-co-co-hoi-thuc-day-tang-truong-bao-trum-va-hop-tac-doi-moi-sang-tao-9190015.jpg.avif?w=1200&ssl=1&quality=75" alt="中国人民大学经济学院教授王孝松。图自越通社"></div><p align="center"><em>中国人民大学经济学院教授王孝松。图自越通社</em></p>
 
 中国专家：越南有望在2027年APEC会议上推动包容性增长与创新合作
 
@@ -1371,22 +1403,6 @@
 根据谷歌（Google）、淡马锡（Temasek）和贝恩公司（Bain & Company）联合发布的《2026年东南亚电子经济报告》（e-Conomy SEA 2026），今年越南电子商务市场商品交易总额（GMV）预计将达320亿美元，同比增长22%。电商继续成为贡献最大的领域，约占越南数字经济总规模（预计达490亿美元，同比增长20%）的三分之二。
 
 標籤：国家电子商务日、线上星期五、越南网络零售规模、跨境电子商务出口、电子商务法生效、地方特产直播带货、零距离电商、Nghị quyết 57、NQ 57
-
-
----
-### APEC 2027：越南提升国际地位的重要契机
-
-*2026-12-15 10:25｜更新：2026-12-15 10:39｜Vietnam+ (VietnamPlus)*
-
-越南担任2027年亚太经合组织（APEC）领导人会议主办国，不仅是对国家发展成就的认可，也为越南展现自身作用及对未来国际合作的贡献提供了契机。这是以色列-越南友好协会主席埃亚勒·布维尔斯基（Eyal Buvilski）在接受越通社驻以色列记者采访时作出的评价。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxkzlutkjcs5lc-INuXOaPM8mKLPq_SQ2evbUfqmfLAyHt49R0x4U3CAr6PqsQ7IOZHE8i4Sh1N9EB0QnIOWLy07nL2mnGZBq0X6CuUBDDKLTxagUmbzLDrLH2RV_hMTBNFZOR5EqJ5ZgptZIb854D51VCdp6E30JmvkGCQ9PIZlnB%2Fvnanet_potal-viet-nam-va-hoa-ky-ky-tuyen-bo-chung-hoan-tat-dam-phan-hiep-dinh-thuong-mai-art-9220436.jpg.avif&q=75" alt="越共中央总书记、国家主席苏林与美国总统特朗普 图自越通社"></div><p align="center"><em>越共中央总书记、国家主席苏林与美国总统特朗普 图自越通社</em></p>
-
-越南与美国签署联合声明 宣布结束对等贸易协定谈判
-
-据越通社特派记者报道，当地时间12月14日下午，值此二十国集团（G20）峰会在美国佛罗里达州迈阿密举行之际，越共中央总书记、国家主席苏林与美国总统唐纳德·特朗普共同签署《越南与美国关于结束公平、对等和平衡贸易协定（ART）谈判的联合声明》。双方将继续推进后续工作，争取尽早正式签署协定。
-
-標籤：APEC 2027、越南、国际地位、2027年亚太经合组织、DLVN
 
 
 ---
@@ -1444,11 +1460,11 @@
 
 针对记者就部分侨胞担忧在回国欢度2027年春节时可能因欠税被暂缓出境一事的提问，12月10日下午，越南外交部发言人范秋姮在外交部例行记者会上表示，外交部理解部分海外越南同胞对该问题的关切与担忧，同时指出国家正在实施多项政策以处理积欠税款问题，减轻财务负担并为纳税人提供便利。这些政策统一适用，一视同仁。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxkzlutkjcs5lc-INuXOaPM8mKLPq_SQ2evbUfqmfLAyHt49R0x4U3CAr6PqsQ7IOZHE8i4Sh1N9EB0QnIOWLy07nL2mnGZBq0X6CuUBDDKLTxagUmbzLDrLH2RV_hMTBNFZOR5EqJ5ZgptZIb854D51VCdp6E30JmvkGCQ9PIZlnB%2Fvnanet_potal-viet-nam-va-hoa-ky-ky-tuyen-bo-chung-hoan-tat-dam-phan-hiep-dinh-thuong-mai-art-9220436.jpg.avif&q=75" alt="越共中央总书记、国家主席苏林与美国总统特朗普 图自越通社"></div><p align="center"><em>越共中央总书记、国家主席苏林与美国总统特朗普 图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FdnYyIDUB4W3btKcHR7LjzRIwy2DFRhET2rI9YvGC7UVSjj6bqMbFB4qP4lrl-IHanQir6x-nhc_SK3QHd-IxpY6AGg1W3Xm36El5AeA5bcy1YtRNv_vvndLM0ySYdGuFkd5KFxJT-kwwbo3Z8_znt6_MCh1SAOirYGgji3UKHMxZKOujoy1ZaaLb_Pw0_3So%2Fvnanet_potal-hiep-dinh-thuong-mai-viet-nam-hoa-ky-mo-rong-co-hoi-hop-tac-nang-tam-chuoi-gia-tri-9221109.jpg.avif&q=75" alt="越南工贸部副部长梁黄泰。图自越通社"></div><p align="center"><em>越南工贸部副部长梁黄泰。图自越通社</em></p>
 
-越南与美国签署联合声明 宣布结束对等贸易协定谈判
+越美贸易协定：拓展合作机遇 提升价值链地位
 
-据越通社特派记者报道，当地时间12月14日下午，值此二十国集团（G20）峰会在美国佛罗里达州迈阿密举行之际，越共中央总书记、国家主席苏林与美国总统唐纳德·特朗普共同签署《越南与美国关于结束公平、对等和平衡贸易协定（ART）谈判的联合声明》。双方将继续推进后续工作，争取尽早正式签署协定。
+越共中央总书记、国家主席苏林在出席于美国佛罗里达州迈阿密举行的二十国集团（G20）领导人峰会期间，于当地时间12月14日下午（越南时间12月15日上午）与美国总统唐纳德·特朗普（Donald Trump）共同签署了《越南与美国关于结束公平、对等和平衡贸易协定（ART）谈判的联合声明》。
 
 標籤：外交部例行记者会、海外越南人、纳税义务、CPTPP、NQ 59、HNNG 33_2、NQ10
 
@@ -1545,19 +1561,3 @@
 2027年丁未年春节将至，海外越南人回国探亲、阖家团聚的需求日益增加。围绕欠税引发的相关问题，一些不准确甚至歪曲、误读法律规定的说法容易误导公众，使人误以为欠税人员将无法回国。事实上，暂缓出境与入境是两个不同的法律概念，适用范围必须明确区分；对有关部门正在采取的措施，也应客观看待，推动解决实际问题，切实保障民众的合法权益。
 
 標籤：500个昼夜行动、烈士遗骸样本、采样任务、烈士陵园、DNA鉴定、500 ngày đêm、Liệt sĩ
-
-
----
-### Online Friday 2026线上购物周：促进网络消费，推广越南国货
-
-*2026-12-09 11:32｜更新：2026-12-09 11:34｜Vietnam+ (VietnamPlus)*
-
-12月10日至16日，越南电子商务周（Online Friday 2026）暨12·12国家电子商务日将在全国范围内举行，期间将推出多项科技体验、越南国货推广及线上消费刺激活动。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxkzlutkjcs5lc-INuXOaPM8l-ARqcKlcCEWcgjWYXAmh3j2-Dv-DyWEzXTw1EwSIJdlSTR4o7gPC-GeybqvnSvBPFRYFyC7X08JWAL6lw00raQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_potal-lien-chieu-mo-cua-ngo-logistics-moi-cho-da-nang-8965355.jpg.avif&q=75" alt="莲沼港一期工程全景：港区内部集疏运道路系统逐步成型，为港口与后方交通网络衔接奠定基础。图：越通社"></div><p align="center"><em>莲沼港一期工程全景：港区内部集疏运道路系统逐步成型，为港口与后方交通网络衔接奠定基础。图：越通社</em></p>
-
-岘港拓展发展空间、联通全球：整合资源提升国际竞争力
-
-《岘港市至2050年总体规划（展望2075年）》为城市未来发展描绘了新的蓝图，不仅拓展了城市发展空间，也明确了新的经济增长方向，目标是将岘港建设成为区域性经济、金融、科技、物流和旅游中心。凭借优越的地理位置、丰富的文化遗产和多样的自然资源，岘港正迎来新的发展机遇。如何有效筹集和配置资源，在推动经济增长的同时改善民生，是城市迈向国际化必须解决的重要课题。
-
-標籤：越南电子商务周、Online Friday、国家电子商务日、科技体验、越南国货、Nghị quyết 57、NQ 57

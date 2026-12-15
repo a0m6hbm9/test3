@@ -250,6 +250,30 @@ Japan's Prime Minister Sanae Takaichi, British Prime Minister Andy Burnham, Chin
 
 
 ---
+### 欧洲议会批准　西班牙籍戴柯斯接任欧洲央行总裁
+
+*2026-12-15 13:03｜RFI - 法国国际广播电台*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+
+（法新社史特拉斯堡15日电） 欧洲议会今天批准由西班牙籍戴柯斯（Pablo Hernandez de Cos）出任欧洲中央银行（ECB）下任总裁，取代现任总裁拉加德。
+
+发表时间： 15/12/2026 - 14:03
+
+法新报导，戴柯斯获得欧洲议会（European Parliament）477名议员支持，有89人投下反对票，另有37人弃权。
+
+戴柯斯现年55岁，自去年起担任总部位于瑞士的国际清算银行（BIS）总经理，且曾于2018年至2024年担任西班牙央行总裁。
+
+欧洲议会的批准仅具建议性质。戴柯斯的任命最终将由欧盟领袖决定，预计将于明天拍板。
+
+拉加德（Christine Lagarde）将于明年2月卸任，是欧元区（Eurozone）央行高层人事大幅改组的一环，欧元区共有21个成员国。
+
+欧洲央行首席经济学家及一名执委会重要成员也将离任，接替他们的是获得欧洲议会支持的德国及法国经济学家。
+
+欧洲议会议长梅特索拉（Roberta Metsola）在表决后向戴柯斯道贺。她在社群媒体上指出：「祝你在新职务上一切顺利。我期待与你合作，强化欧洲金融韧性、提升竞争力，并巩固我们的战略自主。」
+
+
+---
 ### 欧盟放行特斯拉辅助驾驶系统　可望全境推出
 
 *2026-12-15 12:02｜RFI - 法国国际广播电台*
@@ -333,36 +357,6 @@ AI题材投资重要指标首尔和台北股市今天收盘皆挫低逾2%，东�
 艾思普雷雅就职总统前，曾于7月承诺上任后将与古巴和尼加拉瓜断交。
 
 哥伦比亚政府9月时也宣布与伊朗断交，成为拉丁美洲国家中，最新一个与美国宿敌伊朗切断关系的华府盟友。
-
-
----
-### 日本尼崎市抗告 盼法院推翻受理海外同婚命令
-
-*2026-12-15 09:46｜RFI - 法国国际广播电台*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
-
-（法新社东京15日电） 日本法院本月命令兵库县尼崎市受理一名日本人与其同性伴侣在法国的结婚证书。不过尼崎市不服，今天表示已向高等法院提出即时抗告。
-
-发表时间： 15/12/2026 - 10:46
-
-这对佳偶为日本人与法国人。她们2018年在法国结婚，目前住在法国。法国承认同性婚姻。
-
-她们根据日本的户籍法，使用在法国的结婚证书副本等文件，于2023年向礼在日本的户籍地尼崎市办理结婚。
-
-不过，尼崎市以「宪法、民法是以男女之间的婚姻为前提，并未规定同性之间的婚姻」为由拒绝受理。这对伴侣因此不服，向家事法院提出异议。
-
-神户家事法院尼崎分部本月1日指出，国民接受同性婚姻的意识正在逐渐普及，并认定规定婚姻制度的日本宪法第24条「容许同性婚姻」。
-
-神户家事法院最后认定，「只要『民法』与『户籍法』尚未将同性婚姻纳入制度，在日本国内便无法透过申办使同性婚姻成立；但对于日本人在外国成立的同性婚姻，则可以判断其法律效力。」
-
-两人的律师团表示，这似乎是日本司法首度认定，在海外成立的同性婚姻依日本法律也具有法律效力。
-
-尼崎市长松本真今天说明，「包含申办结婚在内的户籍事务，被定位为法定受托事务（国家委托地方办理的事务），而处理户籍事务本来是中央的责任，必须确保能适当地处理。」
-
-松本真接着表示，「这次的判决结果会对全国统一执行的户籍事务产生很大的影响，因此与国家协议后，已提出即时抗告」。
-
-由于尼崎市提出即时抗告，这项司法判断尚未定谳，案件将移交大阪高等法院审理。
 
 
 ---
@@ -1140,17 +1134,59 @@ Le président Donald Trump participe à une réunion avec le ministre saoudien d
 
 
 ---
+### 科技时空 - 身份认同丧失、团队凝聚力减弱 人工智能在企业中产生的副作用
+
+*2026-12-15 11:32｜更新：2026-12-15 13:22｜罗拉*
+
+<div align="center"><img src="https://s.rfi.fr/media/display/ea0ba1e6-12d8-11ea-b111-005056a99247/w:480/p:1x1/science-2.jpg"></div>
+
+发表时间： 15/12/2026 - 12:32
+
+法国国家信息与自动化研究院 (Inria)）和初创公司 Datacraft 最新发出的研究显示人工智能在企业中除了让生产力提升和收益增加之外，还会在企业中留下企业难以预测的副作用。
+
+<div align="center"><img src="https://s.rfi.fr/media/display/5bb29d52-d6a1-11f1-aa47-695cb59fade5/w:1024/p:16x9/AP26289259936992.jpg" alt="身份认同丧失、团队凝聚力减弱 人工智能在企业中产生的副作用"></div><p align="center"><em>身份认同丧失、团队凝聚力减弱 人工智能在企业中产生的副作用</em></p>
+
+身份认同丧失、团队凝聚力减弱 人工智能在企业中产生的副作用 © Ahn Young-joon / AP Photo
+
+人工智能的浪潮正席卷企业和员工, 每个企业都在竭力追求速度、效率以及节约成本，大家正面临着人工智能巨头们向我们的承诺“一场巨大的革命，彻底颠覆世界和我们的工作方式”。
+
+参加研究的科学总监扬·弗格森 (Yann Ferguson )指出 : “ 人工智能和大语言模型在提升生产力作用日益显著，不过一些企业在预测也产生隐性副作用，如同冰山一角。 ”
+
+隶属于法国国家信息与自动化研究院 和初创公司的科学总监扬·弗格森 (Yann Ferguson )指出，人工智能系统给企业造成的负面成本最初是看不见，但随着的使用而不断累积会越来越明显，这项研究在 12 月初发表，并将人工智能给企业带来的威胁与 20 世纪 90 年代的技术发展引发问题相比，就是当时由于仓促部署软件，IT 部门发现自己面临着繁重的维护问题等。
+
+人工智能的更加普遍使用给企业带来了需要应对的问题，麻省理工学院曾经在2025年的研究揭示了应用人工智能造成的认知债务或学习债务，这也是目前讨论最多的问题。
+
+学者扬·弗格森指出 :“使用人工智能的人能更快地取得好结果，但对结果的控制力更弱，也更难解释或捍卫这些结果。”
+
+分析认为随着人工智能从生成式转向智能体，这个问题会变得更加尖锐，在智能体人工智能中，人类不再只是提出问题，而是将行动能力委托给人工智能。“在生成式人工智能中，我们学习得更少，但仍然存在某种程度的‘行动’。而在智能体人工智能中，人们自己的‘行动’完全消失了，只剩下监督。”
+
+12月初在巴黎举行的LaborIA项目成果展示会上，法国国家空间研究中心员工、数字技术专家莫里斯·庞塞特（Maurice Poncet）强调了人工智能对该公共机构新员工的影响，他表示 :“传统上如果你要想成为资深专家，就必须先经历初级阶段：面对理论与实践的碰撞，犯错，然后改正。由于懒惰是人类的普遍特征，如果人工智能能比我做得更好，有些人就懒得学习了。”
+
+科学家扬·弗格森认为，这种认知或学习债务会因组织债务而加剧，他观察到，随着人工智能在企业中的广泛应用，集体智力激励正在消失。“人工智能取代了向同事请教的本能反应。人工智能总是随叫随到，总是友好回应，总是有求必应而且让人感满意。“
+
+不过人工智能最大的问题是它消除不同意见，损害了我们构建集体经验的方式，其问题隐藏得更深，例如身份债务：人工智能带来的标准化抹杀了与员工或机构个人风格相关的所有缺陷 ; 还有质量债务：人工智能模型提供的正确答案会抑制人们追求更加出色的动力。
+
+学者扬·弗格森指出 :“我们研究的目标并非否定人工智能的益处，一旦我们识别出这些人工智能潜在的弊端，就已经取得了进展：我们可以正视它们并实施解决方案。”
+
+随着人工智能这项技术在全球范围内加速部署，识别这些弊端同样迫在眉睫。
+
+分析指出问题不在于人工智能是否正在改变工作，因为它已经改变，而在于我们想要什么样的改变。这个问题必须由员工、工会、管理层和公共机构共同探讨。人工智能是一种社会选择，而非技术发展的必然结果。
+
+標籤：科技、中国、欧洲、科技时空
+
+
+---
 ### 法国生活 - Z世代VS婴儿潮世代：如今在法国做年轻人更难吗？
 
 *2026-12-14 14:32｜艾米*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fd05a247e-b451-11ee-94f4-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fmain-paris--autre-angle-v3.png&q=75" alt="法国生活"></div><p align="center"><em>法国生活</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/d05a247e-b451-11ee-94f4-005056bfb2b6/w:480/p:1x1/main-paris--autre-angle-v3.png?w=800&ssl=1&quality=70" alt="法国生活"></div><p align="center"><em>法国生活</em></p>
 
 发表时间： 14/12/2026 - 15:32
 
 如今在法国做年轻人更难吗？这是一段时间以来，尤其是法国高中大学生抗议潮以来，媒体高度关注的话题，报道分析的一个焦点集中在Z 世代和婴儿潮一代之间代际冲突。退休、工作、住房等引发 Z 世代和婴儿潮一代之间代际冲突的热门话题。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F10d7825e-c709-11f1-adf6-e362370cce2e%2Fw%3A1024%2Fp%3A16x9%2F2026-10-13T130745Z-610076641-RC2C2OALYP27-RTRMADP-3-FRANCE-PROTEST.jpg&q=75" alt="2026年10月13日，在巴黎举行的示威活动中，高中生和大学生挥舞着法国国旗，走过塞纳河上的一座桥。"></div><p align="center"><em>2026年10月13日，在巴黎举行的示威活动中，高中生和大学生挥舞着法国国旗，走过塞纳河上的一座桥。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/10d7825e-c709-11f1-adf6-e362370cce2e/w:1024/p:16x9/2026-10-13T130745Z-610076641-RC2C2OALYP27-RTRMADP-3-FRANCE-PROTEST.jpg?w=800&ssl=1&quality=75" alt="2026年10月13日，在巴黎举行的示威活动中，高中生和大学生挥舞着法国国旗，走过塞纳河上的一座桥。"></div><p align="center"><em>2026年10月13日，在巴黎举行的示威活动中，高中生和大学生挥舞着法国国旗，走过塞纳河上的一座桥。</em></p>
 
 2026年10月13日，在巴黎举行的示威活动中，高中生和大学生挥舞着法国国旗，走过塞纳河上的一座桥。 REUTERS - Abdul Saboor
 
@@ -1407,56 +1443,6 @@ printed miniature model of US President Donald Trump, the Vietnam flag and the w
 不过，无论这起对华裔厨师梁杰财残暴的袭击是否为针对亚裔族群的仇恨犯罪，可以看到的是，这已激起美国亚裔社群强烈的恐惧与不安。一位美国财经作家雷小山这么说，华人在美国社会里的隐性歧视从未被正视与解决，并且愈演愈烈。而纽约华人社会一定感受到了那种威胁，于是走上街头高呼「华人的命也是命」。
 
 標籤：中国、美国、微言微语
-
-
----
-### 聚焦台海 - 「台湾干爹」黄仁勋可能二次下台 台湾产业链恐遭波及？
-
-*2026-12-12 12:40｜台北特约记者 陈筱涵*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F770a47dc-50c4-11ee-a73a-005056a90284%2Fw%3A480%2Fp%3A1x1%2FKINMEN-National-Park-Map-Taiwan-1.png&q=75" alt="台湾海峡"></div><p align="center"><em>台湾海峡</em></p>
-
-发表时间： 12/12/2026 - 13:40
-
-黄仁勋风波的真正核心其实是「晶片走私疑云」，在3日的美国国会听证会中，其攻防焦点在于黄仁勋对英伟达高阶晶片流向中国的情况究竟知情多少。而美国晶片走私相关调查是否可能扩大至台湾企业则会是接下来关注重点。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F87d673b6-f4e4-11f1-b84b-f7e012e49acf%2Fw%3A1024%2Fp%3A16x9%2F2026-12-10T184809Z-964910166-RC265PA9YWP1-RTRMADP-3-NVIDIA-CEO.jpg&q=75" alt="2026年12月10日，在美国华盛顿特区国会山，英伟达（NVIDIA）首席执行官黄仁勋出席了众议院情报委员会的一次闭门听证会。"></div><p align="center"><em>2026年12月10日，在美国华盛顿特区国会山，英伟达（NVIDIA）首席执行官黄仁勋出席了众议院情报委员会的一次闭门听证会。</em></p>
-
-2026年12月10日，在美国华盛顿特区国会山，英伟达（NVIDIA）首席执行官黄仁勋出席了众议院情报委员会的一次闭门听证会。 © REUTERS - Evelyn Hockstein摄影
-
-英伟达执行长黄仁勋日前因与「中国间谍」黄乐婚外情争议短暂辞职后，在美国总统特朗普的力挺下又再度复职。在3 日黄仁勋出席美国参议院公开听证会，作为唯一证人接受 23 名跨党派参议员长达逾三小时的质询，内容包括 AI 晶片出口管制与走私、白宫捐款争议和个人婚外情风波。
-
-作为人工智慧晶片龙头的英伟达在经历黄仁勋辞职后复职，其股价一度连续重挫，创单日跌幅达 14%。但在黄仁勋复职后股价则强弹超过 30%，同时也激励其他科技股大幅反弹。然而，这场由单一企业高层去留引发的市场动荡，也引发大众对 AI 概念股高估值风险的忧虑。
-
-在黄仁勋辞去公司职务后，引起台湾社会热议。根据《BBC》报导，黄仁勋1963年出生于台南，9岁与家人移民美国，长年以「台湾之子」身份频繁回台。他的台语说得比华语好。黄仁勋每次来到台湾夜市都会被民众围住要签名，知名度有如好莱坞明星，更有「国民爸爸」、「台湾之光」或是「台湾干爹」等昵称。另外，英伟达也是台湾最重要的企业台积电最大的客户，可以说黄仁勋为台湾科技产业贡献重大。
-
-在11月甚至有不少网友在社群平台发起点灯支持黄仁勋倡议，随后由台湾科技与供应链业界人士出资，台北101董事长贾永婕协助促成，于11月16日晚间在台北101外墙点灯「台湾爱Jensen」等字样来声援。由此可看出，台湾对于其在全球AI革命中扮演重要角色，除了台积电等企业长期累积的实力，也离不开黄仁勋与英伟达的推动。对某些台湾民众而言，黄仁勋甚至有如近乎「神一般」的地位。
-
-然而，近期黄仁勋在美国国会听证会回应遭质疑「避重就轻」，以及晶片流向的争议，再度出现「二次下台」的讨论与市场动荡。而这将如何影响台湾科技产业链？
-
-根据科技专家林宏文，英伟达和台积电的合作从1990年代末就开始了，两家公司一路互相成就，英伟达绝大多数的GPU都由台积电制造，台积电的先进制程和先进封装，也在英伟达的订单推动下不断往前冲。到了AI时代，这条供应链更扩大成一整个半导体产业聚落，包括大厂鸿海、广达等上百家台湾公司，让「台湾是AI岛」不再只是口号。
-
-然而，这次英伟达风暴，美股暴跌民众人心惶惶。台股却反而强弹逾千点，联发科更一度涨停，这似乎印证了市场对台湾半导体产业链底气的信心。据《中央社》报导，有专家表示，黄仁勋辞职对台厂完全没有影响，在AI持续升级且「去中化」趋势下，台湾AI供应链仍无可取代。且英伟达的高阶晶片只有台积电会做，不管谁当CEO，都需要台积电。
-
-但林宏文则提醒，台湾AI荣景有一部分是绑在一家公司身上，甚至绑在一个人的人情和关系上。他认为黄仁勋在的时候是优势，但若他不在了人情就会被合约取代，信任就会被法务流程取代。
-
-然而，黄仁勋风波的真正核心其实是「晶片走私疑云」，在3日的美国国会听证会中，其攻防焦点在于黄仁勋对英伟达高阶晶片流向中国的情况究竟知情多少。黄仁勋在听证会中坦承其高阶AI晶片曾遭走私至海外其他国家，引发美国国会议员对中国取得先进运算硬体的疑虑，要求进一步加强晶片出口管控。
-
-台湾财经专家陈重铭对此强调，这并不等于英伟达直接违法出售晶片给中国，也不代表台湾供应链就是走私事件的参与者。这件事对台湾真正的影响在于，未来美国出口管制与供应链查核只会更加严格。
-
-但这并非对所有台厂都是坏事，当美国对晶片流向的要求越来越严格，国际客户势必更加重视供应商的可信度与合规能力。因此，客户分散、技术具有竞争优势，而且能够配合国际规范的企业，反而有机会取得更多订单。因此值得注意的是在供应链重新洗牌中谁能取得机会。
-
-在这样的背景下，台湾经济部目前也正依据《贸易法》及「台美对等贸易协定（ART）」研议扩大高阶晶片出口管制，并与美方联手追查经由第三地违规转运至中国的案件。
-
-台湾经济学家吴嘉隆在6日表示，观察黄仁勋在美国国会接受质询时的表现，认为其多次回避问题，以「我不知道」、「我不记得」来回应，未能有效消除国会议员的疑虑。股价方面，英伟达近期股价持续下跌，先前黄仁勋回任执行长时约31％的涨幅，已几乎全数回吐。
-
-因此接下来观察重点将在黄仁勋是否能够继续担任英伟达执行长。吴嘉隆列出三项可能影响产业及市场的后续发展，首先是英伟达若面临高层人事异动，将如何安排接班。其次是公司能否降低经营动荡对美国AI产业领先地位的影响。
-
-第三项则涉及台湾供应链，吴嘉隆表示，美国晶片走私相关调查是否可能扩大至台湾企业，进一步检视有无受到美国出口管制的产品经由其他管道流向中国。
-
-然而，黄仁勋事件并未让台湾半导体产业链立即崩盘，台积电的产能与技术底气仍支撑着台湾半导体产业的地位。或许这场台湾干爹光速跌落神坛的事件，最深刻的冲击在于观念。台湾社会对他的崇拜、政治对他的政绩绑定，以及产业对他个人的依赖，都在重新校准中。
-
-標籤：台湾、国际、聚焦台海
 
 
 ---
@@ -1735,48 +1721,6 @@ printed miniature model of US President Donald Trump, the Vietnam flag and the w
 与此同时，以色列新政府还计划成立调查委员会，对2023年10月7日哈马斯袭击发生前的安全失职展开调查，相关提案需要在14日获得批准。
 
 標籤：加沙地带、巴以冲突、中东、国际
-
-
----
-### 科技时空 - 身份认同丧失、团队凝聚力减弱 人工智能在企业中产生的副作用
-
-*2026-12-15 11:32｜罗拉*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fea0ba1e6-12d8-11ea-b111-005056a99247%2Fw%3A480%2Fp%3A1x1%2Fscience-2.jpg&q=75"></div>
-
-发表时间： 15/12/2026 - 12:32
-
-法国国家信息与自动化研究院 (Inria)）和初创公司 Datacraft 最新发出的研究显示人工智能在企业中除了让生产力提升和收益增加之外，还会在企业中留下企业难以预测的副作用。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F5bb29d52-d6a1-11f1-aa47-695cb59fade5%2Fw%3A1024%2Fp%3A16x9%2FAP26289259936992.jpg&q=75" alt="身份认同丧失、团队凝聚力减弱 人工智能在企业中产生的副作用"></div><p align="center"><em>身份认同丧失、团队凝聚力减弱 人工智能在企业中产生的副作用</em></p>
-
-身份认同丧失、团队凝聚力减弱 人工智能在企业中产生的副作用 © Ahn Young-joon / AP Photo
-
-人工智能的浪潮正席卷企业和员工, 每个企业都在竭力追求速度、效率以及节约成本，大家正面临着人工智能巨头们向我们的承诺“一场巨大的革命，彻底颠覆世界和我们的工作方式”。
-
-参加研究的科学总监扬·弗格森 (Yann Ferguson )指出 : “ 人工智能和大语言模型在提升生产力作用日益显著，不过一些企业在预测也产生隐性副作用，如同冰山一角。 ”
-
-隶属于法国国家信息与自动化研究院 和初创公司的科学总监扬·弗格森 (Yann Ferguson )指出，人工智能系统给企业造成的负面成本最初是看不见，但随着的使用而不断累积会越来越明显，这项研究在 12 月初发表，并将人工智能给企业带来的威胁与 20 世纪 90 年代的技术发展引发问题相比，就是当时由于仓促部署软件，IT 部门发现自己面临着繁重的维护问题等。
-
-人工智能的更加普遍使用给企业带来了需要应对的问题，麻省理工学院曾经在2025年的研究揭示了应用人工智能造成的认知债务或学习债务，这也是目前讨论最多的问题。
-
-学者扬·弗格森指出 :“使用人工智能的人能更快地取得好结果，但对结果的控制力更弱，也更难解释或捍卫这些结果。”
-
-分析认为随着人工智能从生成式转向智能体，这个问题会变得更加尖锐，在智能体人工智能中，人类不再只是提出问题，而是将行动能力委托给人工智能。“在生成式人工智能中，我们学习得更少，但仍然存在某种程度的‘行动’。而在智能体人工智能中，人们自己的‘行动’完全消失了，只剩下监督。”
-
-12月初在巴黎举行的LaborIA项目成果展示会上，法国国家空间研究中心员工、数字技术专家莫里斯·庞塞特（Maurice Poncet）强调了人工智能对该公共机构新员工的影响，他表示 :“传统上如果你要想成为资深专家，就必须先经历初级阶段：面对理论与实践的碰撞，犯错，然后改正。由于懒惰是人类的普遍特征，如果人工智能能比我做得更好，有些人就懒得学习了。”
-
-科学家扬·弗格森认为，这种认知或学习债务会因组织债务而加剧，他观察到，随着人工智能在企业中的广泛应用，集体智力激励正在消失。“人工智能取代了向同事请教的本能反应。人工智能总是随叫随到，总是友好回应，总是有求必应而且让人感满意。“
-
-不过人工智能最大的问题是它消除不同意见，损害了我们构建集体经验的方式，其问题隐藏得更深，例如身份债务：人工智能带来的标准化抹杀了与员工或机构个人风格相关的所有缺陷 ; 还有质量债务：人工智能模型提供的正确答案会抑制人们追求更加出色的动力。
-
-学者扬·弗格森指出 :“我们研究的目标并非否定人工智能的益处，一旦我们识别出这些人工智能潜在的弊端，就已经取得了进展：我们可以正视它们并实施解决方案。”
-
-随着人工智能这项技术在全球范围内加速部署，识别这些弊端同样迫在眉睫。
-
-分析指出问题不在于人工智能是否正在改变工作，因为它已经改变，而在于我们想要什么样的改变。这个问题必须由员工、工会、管理层和公共机构共同探讨。人工智能是一种社会选择，而非技术发展的必然结果。
-
-標籤：科技、中国、欧洲、科技时空
 
 
 ---
@@ -2788,7 +2732,7 @@ Poland's PM Tusk visits China via REUTERS - ADEK BERRY
 
 发表时间： 13/12/2026 - 20:13 更改时间： 13/12/2026 - 20:13
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fc84d548e-f6e5-11f1-bb46-79671445f994%2Fw%3A1024%2Fp%3A16x9%2FAFP-20261213-E2D96XV-v1-HighRes-France2027PoliticsElection.jpg&q=75" alt="2026年12月13日，法国绿党（Les Ecologistes）主席玛丽娜·通德利耶在巴黎举行新闻发布会。"></div><p align="center"><em>2026年12月13日，法国绿党（Les Ecologistes）主席玛丽娜·通德利耶在巴黎举行新闻发布会。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/c84d548e-f6e5-11f1-bb46-79671445f994/w:1024/p:16x9/AFP-20261213-E2D96XV-v1-HighRes-France2027PoliticsElection.jpg?w=800&ssl=1&quality=75" alt="2026年12月13日，法国绿党（Les Ecologistes）主席玛丽娜·通德利耶在巴黎举行新闻发布会。"></div><p align="center"><em>2026年12月13日，法国绿党（Les Ecologistes）主席玛丽娜·通德利耶在巴黎举行新闻发布会。</em></p>
 
 2026年12月13日，法国绿党（Les Ecologistes）主席玛丽娜·通德利耶在巴黎举行新闻发布会。 © Kenzo Tribouillard / AFP
 
@@ -2816,7 +2760,7 @@ Poland's PM Tusk visits China via REUTERS - ADEK BERRY
 
 发表时间： 13/12/2026 - 19:13 更改时间： 13/12/2026 - 21:42
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F09a3591e-f71e-11f1-b8fd-79671445f994%2Fw%3A1024%2Fp%3A16x9%2FAFP-20261213-E2DR4LC-v1-HighRes-France2027PoliticsElection.jpg&q=75" alt="2026年12月13日，2027年总统大选中“新能量”党的候选人大卫·利斯纳在里昂附近举行的一场竞选集会上发表讲话。"></div><p align="center"><em>2026年12月13日，2027年总统大选中“新能量”党的候选人大卫·利斯纳在里昂附近举行的一场竞选集会上发表讲话。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/09a3591e-f71e-11f1-b8fd-79671445f994/w:1024/p:16x9/AFP-20261213-E2DR4LC-v1-HighRes-France2027PoliticsElection.jpg?w=800&ssl=1&quality=75" alt="2026年12月13日，2027年总统大选中“新能量”党的候选人大卫·利斯纳在里昂附近举行的一场竞选集会上发表讲话。"></div><p align="center"><em>2026年12月13日，2027年总统大选中“新能量”党的候选人大卫·利斯纳在里昂附近举行的一场竞选集会上发表讲话。</em></p>
 
 2026年12月13日，2027年总统大选中“新能量”党的候选人大卫·利斯纳在里昂附近举行的一场竞选集会上发表讲话。 © Alex Martin, AFP
 
@@ -2840,7 +2784,7 @@ Poland's PM Tusk visits China via REUTERS - ADEK BERRY
 
 发表时间： 12/12/2026 - 21:46 更改时间： 12/12/2026 - 21:47
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fdb7a1c5a-c296-11f1-bbf1-c55799ef8309%2Fw%3A1024%2Fp%3A16x9%2F2026-09-10T140411Z-1315495157-RC2VFNAHQ2FY-RTRMADP-3-FRANCE-ECONOMY.jpg&q=75" alt="2026年9月9日，位于法国巴黎的法国经济与财政部大楼。"></div><p align="center"><em>2026年9月9日，位于法国巴黎的法国经济与财政部大楼。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/db7a1c5a-c296-11f1-bbf1-c55799ef8309/w:1024/p:16x9/2026-09-10T140411Z-1315495157-RC2VFNAHQ2FY-RTRMADP-3-FRANCE-ECONOMY.jpg?w=800&ssl=1&quality=75" alt="2026年9月9日，位于法国巴黎的法国经济与财政部大楼。"></div><p align="center"><em>2026年9月9日，位于法国巴黎的法国经济与财政部大楼。</em></p>
 
 2026年9月9日，位于法国巴黎的法国经济与财政部大楼。 © Abdul Saboor, Reuters
 
@@ -2864,7 +2808,7 @@ Poland's PM Tusk visits China via REUTERS - ADEK BERRY
 
 发表时间： 11/12/2026 - 21:43
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F0bfc35d6-f3c8-11f1-9a89-39135063a4e7%2Fw%3A1024%2Fp%3A16x9%2FAFP-20261202-HL-AJAUSSAUD-3410110-v1-HighRes-FrancePoliceRiotShieldsProtestCrow.jpg&q=75" alt="2026年12月1日，巴黎街头，全副武装的防暴警察手持盾牌。"></div><p align="center"><em>2026年12月1日，巴黎街头，全副武装的防暴警察手持盾牌。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/0bfc35d6-f3c8-11f1-9a89-39135063a4e7/w:1024/p:16x9/AFP-20261202-HL-AJAUSSAUD-3410110-v1-HighRes-FrancePoliceRiotShieldsProtestCrow.jpg?w=800&ssl=1&quality=75" alt="2026年12月1日，巴黎街头，全副武装的防暴警察手持盾牌。"></div><p align="center"><em>2026年12月1日，巴黎街头，全副武装的防暴警察手持盾牌。</em></p>
 
 2026年12月1日，巴黎街头，全副武装的防暴警察手持盾牌。 © Hans Lucas via AFP - ANTOINE JAUSSAUD
 
@@ -2890,7 +2834,7 @@ Poland's PM Tusk visits China via REUTERS - ADEK BERRY
 
 发表时间： 11/12/2026 - 21:32 更改时间： 11/12/2026 - 21:33
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fd7c9ffde-f4e2-11f1-a2c5-f7e012e49acf%2Fw%3A1024%2Fp%3A16x9%2F2026-12-10T111846Z-1948243647-RC2Z4PA82SYQ-RTRMADP-3-FRANCE-DEFENCE-MACRON.jpg&q=75" alt="2026年12月10日，法国总统埃马纽埃尔·马克龙在位于法国巴黎军事学院（Ecole Militaire）园区内的战争学院（Ecole de Guerre）150周年纪念仪式上发表讲话。"></div><p align="center"><em>2026年12月10日，法国总统埃马纽埃尔·马克龙在位于法国巴黎军事学院（Ecole Militaire）园区内的战争学院（Ecole de Guerre）150周年纪念仪式上发表讲话。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/d7c9ffde-f4e2-11f1-a2c5-f7e012e49acf/w:1024/p:16x9/2026-12-10T111846Z-1948243647-RC2Z4PA82SYQ-RTRMADP-3-FRANCE-DEFENCE-MACRON.jpg?w=800&ssl=1&quality=75" alt="2026年12月10日，法国总统埃马纽埃尔·马克龙在位于法国巴黎军事学院（Ecole Militaire）园区内的战争学院（Ecole de Guerre）150周年纪念仪式上发表讲话。"></div><p align="center"><em>2026年12月10日，法国总统埃马纽埃尔·马克龙在位于法国巴黎军事学院（Ecole Militaire）园区内的战争学院（Ecole de Guerre）150周年纪念仪式上发表讲话。</em></p>
 
 2026年12月10日，法国总统埃马纽埃尔·马克龙在位于法国巴黎军事学院（Ecole Militaire）园区内的战争学院（Ecole de Guerre）150周年纪念仪式上发表讲话。 © Thomas Samson, via Reuters
 
@@ -2916,7 +2860,7 @@ Poland's PM Tusk visits China via REUTERS - ADEK BERRY
 
 发表时间： 11/12/2026 - 17:55
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fdb3ceb56-f55d-11f1-97a2-79671445f994%2Fw%3A1024%2Fp%3A16x9%2FAFP-20261211-HL-XBOUZAS-3417786-v1-HighRes-FrancePoliticsGovernment493Plfss2027.jpg&q=75" alt="周五（12月11日），法国总理勒科尔尼在议会发言。"></div><p align="center"><em>周五（12月11日），法国总理勒科尔尼在议会发言。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/db3ceb56-f55d-11f1-97a2-79671445f994/w:1024/p:16x9/AFP-20261211-HL-XBOUZAS-3417786-v1-HighRes-FrancePoliticsGovernment493Plfss2027.jpg?w=800&ssl=1&quality=75" alt="周五（12月11日），法国总理勒科尔尼在议会发言。"></div><p align="center"><em>周五（12月11日），法国总理勒科尔尼在议会发言。</em></p>
 
 周五（12月11日），法国总理勒科尔尼在议会发言。 Hans Lucas via AFP - XOSE BOUZAS
 
@@ -2942,7 +2886,7 @@ Poland's PM Tusk visits China via REUTERS - ADEK BERRY
 
 发表时间： 11/12/2026 - 17:09 更改时间： 11/12/2026 - 17:09
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa250feb2-f57c-11f1-8326-efe0e62d6892%2Fw%3A1024%2Fp%3A16x9%2F2026-12-11T112730Z-946019487-RC2N5PACBSSJ-RTRMADP-3-CHINA-FRANCE.jpg&q=75" alt="2026年12月11日，法国外交部长让-诺埃尔·巴罗在中国北京举行的新闻发布会上向记者发表讲话。（Adek Berry/Pool via REUTERS）"></div><p align="center"><em>2026年12月11日，法国外交部长让-诺埃尔·巴罗在中国北京举行的新闻发布会上向记者发表讲话。（Adek Berry/Pool via REUTERS）</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/a250feb2-f57c-11f1-8326-efe0e62d6892/w:1024/p:16x9/2026-12-11T112730Z-946019487-RC2N5PACBSSJ-RTRMADP-3-CHINA-FRANCE.jpg?w=800&ssl=1&quality=75" alt="2026年12月11日，法国外交部长让-诺埃尔·巴罗在中国北京举行的新闻发布会上向记者发表讲话。（Adek Berry/Pool via REUTERS）"></div><p align="center"><em>2026年12月11日，法国外交部长让-诺埃尔·巴罗在中国北京举行的新闻发布会上向记者发表讲话。（Adek Berry/Pool via REUTERS）</em></p>
 
 2026年12月11日，法国外交部长让-诺埃尔·巴罗在中国北京举行的新闻发布会上向记者发表讲话。（Adek Berry/Pool via REUTERS） via REUTERS - ADEK BERRY
 
@@ -2990,7 +2934,7 @@ Poland's PM Tusk visits China via REUTERS - ADEK BERRY
 
 发表时间： 10/12/2026 - 22:53
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F19070ae0-f4e4-11f1-88fb-f7e012e49acf%2Fw%3A1024%2Fp%3A16x9%2F2026-12-10T113055Z-395343254-RC2Z4PATXS6Y-RTRMADP-3-FRANCE-DEFENCE-MACRON.jpg&q=75" alt="French President Macron attends Ecole de Guerre anniversary in Paris"></div><p align="center"><em>French President Macron attends Ecole de Guerre anniversary in Paris</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/19070ae0-f4e4-11f1-88fb-f7e012e49acf/w:1024/p:16x9/2026-12-10T113055Z-395343254-RC2Z4PATXS6Y-RTRMADP-3-FRANCE-DEFENCE-MACRON.jpg?w=800&ssl=1&quality=75" alt="French President Macron attends Ecole de Guerre anniversary in Paris"></div><p align="center"><em>French President Macron attends Ecole de Guerre anniversary in Paris</em></p>
 
 French President Macron attends Ecole de Guerre anniversary in Paris via REUTERS - Thomas Samson
 
@@ -3018,7 +2962,7 @@ French President Macron attends Ecole de Guerre anniversary in Paris via REUTERS
 
 发表时间： 10/12/2026 - 22:44
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fd7c9ffde-f4e2-11f1-a2c5-f7e012e49acf%2Fw%3A1024%2Fp%3A16x9%2F2026-12-10T111846Z-1948243647-RC2Z4PA82SYQ-RTRMADP-3-FRANCE-DEFENCE-MACRON.jpg&q=75" alt="French President Macron attends Ecole de Guerre anniversary in Paris"></div><p align="center"><em>French President Macron attends Ecole de Guerre anniversary in Paris</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/d7c9ffde-f4e2-11f1-a2c5-f7e012e49acf/w:1024/p:16x9/2026-12-10T111846Z-1948243647-RC2Z4PA82SYQ-RTRMADP-3-FRANCE-DEFENCE-MACRON.jpg?w=800&ssl=1&quality=75" alt="French President Macron attends Ecole de Guerre anniversary in Paris"></div><p align="center"><em>French President Macron attends Ecole de Guerre anniversary in Paris</em></p>
 
 French President Macron attends Ecole de Guerre anniversary in Paris via REUTERS - Thomas Samson
 
@@ -3048,7 +2992,7 @@ French President Macron attends Ecole de Guerre anniversary in Paris via REUTERS
 
 发表时间： 09/12/2026 - 22:25
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F02a3833c-f417-11f1-8fcd-79671445f994%2Fw%3A1024%2Fp%3A16x9%2Fimages-332.jpg&q=75" alt="France/Ukraine"></div><p align="center"><em>France/Ukraine</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/02a3833c-f417-11f1-8fcd-79671445f994/w:1024/p:16x9/images-332.jpg?w=800&ssl=1&quality=75" alt="France/Ukraine"></div><p align="center"><em>France/Ukraine</em></p>
 
 France/Ukraine © REUTERS - Alice Sacco
 
@@ -3080,7 +3024,7 @@ France/Ukraine © REUTERS - Alice Sacco
 
 发表时间： 09/12/2026 - 00:19
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F0aaf750a-f259-11f1-a00e-bb901a9e300d%2Fw%3A1024%2Fp%3A16x9%2F2026-12-07T160223Z-1241755137-RC223PAAZ0TK-RTRMADP-3-FRANCE-PROTEST-PM.jpg&q=75" alt="法国总理勒科尔尼"></div><p align="center"><em>法国总理勒科尔尼</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/0aaf750a-f259-11f1-a00e-bb901a9e300d/w:1024/p:16x9/2026-12-07T160223Z-1241755137-RC223PAAZ0TK-RTRMADP-3-FRANCE-PROTEST-PM.jpg?w=800&ssl=1&quality=75" alt="法国总理勒科尔尼"></div><p align="center"><em>法国总理勒科尔尼</em></p>
 
 法国总理勒科尔尼 via REUTERS - JULIEN DE ROSA
 
@@ -3128,7 +3072,7 @@ France/Ukraine © REUTERS - Alice Sacco
 
 发表时间： 08/12/2026 - 22:29
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F71c4f0c6-f34e-11f1-a7cd-bb901a9e300d%2Fw%3A1024%2Fp%3A16x9%2F2026-12-08T094540Z-1947556056-RC2L3PATH94A-RTRMADP-3-FRANCE-POLITICS-NUCLEAR.jpg&q=75" alt="French President Macron holds a meeting about nuclear energy plans, in Paris"></div><p align="center"><em>French President Macron holds a meeting about nuclear energy plans, in Paris</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/71c4f0c6-f34e-11f1-a7cd-bb901a9e300d/w:1024/p:16x9/2026-12-08T094540Z-1947556056-RC2L3PATH94A-RTRMADP-3-FRANCE-POLITICS-NUCLEAR.jpg?w=800&ssl=1&quality=75" alt="French President Macron holds a meeting about nuclear energy plans, in Paris"></div><p align="center"><em>French President Macron holds a meeting about nuclear energy plans, in Paris</em></p>
 
 French President Macron holds a meeting about nuclear energy plans, in Paris via REUTERS - Teresa Suarez
 
@@ -3166,7 +3110,7 @@ French President Macron holds a meeting about nuclear energy plans, in Paris via
 
 发表时间： 07/12/2026 - 22:23
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6172191c-f284-11f1-b838-39135063a4e7%2Fw%3A1024%2Fp%3A16x9%2F2f9d585dbe1cc49c2a329b2a325fd91377bb78ff.jpg&q=75" alt="Le secrétaire général de la Défense et la sécurité nationale (SGDSN) Nicolas Roche, à Paris le 19 novembre 2026"></div><p align="center"><em>Le secrétaire général de la Défense et la sécurité nationale (SGDSN) Nicolas Roche, à Paris le 19 novembre 2026</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/6172191c-f284-11f1-b838-39135063a4e7/w:1024/p:16x9/2f9d585dbe1cc49c2a329b2a325fd91377bb78ff.jpg?w=800&ssl=1&quality=75" alt="Le secrétaire général de la Défense et la sécurité nationale (SGDSN) Nicolas Roche, à Paris le 19 novembre 2026"></div><p align="center"><em>Le secrétaire général de la Défense et la sécurité nationale (SGDSN) Nicolas Roche, à Paris le 19 novembre 2026</em></p>
 
 Le secrétaire général de la Défense et la sécurité nationale (SGDSN) Nicolas Roche, à Paris le 19 novembre 2026 © 网络
 
@@ -3210,7 +3154,7 @@ Le secrétaire général de la Défense et la sécurité nationale (SGDSN) Nicol
 
 法新社报道，法国2027年总统大选竞逐升温，社会民主派候选人格吕克斯曼星期日举行首场大型竞选集会，试图在民调落后的情况下建立声势。他向支持者表示，希望避免法国走向一场由极右翼国民联盟领袖勒庞，与左翼激进派领袖梅朗雄对决的“自杀式第二轮选举”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fe461785a-f1b1-11f1-bc24-dbc46eed09f8%2Fw%3A1024%2Fp%3A16x9%2F2026-12-06T184905Z-337013913-RC2C2PANIT6R-RTRMADP-3-FRANCE-POLITICS.jpg&q=75" alt="2026年12月6日，在法国巴黎，一名支持者出席了拉斐尔·格卢克斯曼的首场大型总统竞选集会。"></div><p align="center"><em>2026年12月6日，在法国巴黎，一名支持者出席了拉斐尔·格卢克斯曼的首场大型总统竞选集会。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/e461785a-f1b1-11f1-bc24-dbc46eed09f8/w:1024/p:16x9/2026-12-06T184905Z-337013913-RC2C2PANIT6R-RTRMADP-3-FRANCE-POLITICS.jpg?w=800&ssl=1&quality=75" alt="2026年12月6日，在法国巴黎，一名支持者出席了拉斐尔·格卢克斯曼的首场大型总统竞选集会。"></div><p align="center"><em>2026年12月6日，在法国巴黎，一名支持者出席了拉斐尔·格卢克斯曼的首场大型总统竞选集会。</em></p>
 
 2026年12月6日，在法国巴黎，一名支持者出席了拉斐尔·格卢克斯曼的首场大型总统竞选集会。 © Sarah Meyssonnier, Reuters
 
@@ -3264,7 +3208,7 @@ Le secrétaire général de la Défense et la sécurité nationale (SGDSN) Nicol
 
 发表时间： 06/12/2026 - 22:05 更改时间： 06/12/2026 - 22:36
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F76f373b0-f1b9-11f1-b592-39135063a4e7%2Fw%3A1024%2Fp%3A16x9%2FMeeting-de-R-Glucksmann-au-Paris-Event-Center-le-6-d%25C3%25A9cembre-2026.jpeg&q=75" alt="Glucksmann lors de son meeting à Paris le 06 décembre 2026"></div><p align="center"><em>Glucksmann lors de son meeting à Paris le 06 décembre 2026</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/76f373b0-f1b9-11f1-b592-39135063a4e7/w:1024/p:16x9/Meeting-de-R-Glucksmann-au-Paris-Event-Center-le-6-d%C3%A9cembre-2026.jpeg?w=800&ssl=1&quality=75" alt="Glucksmann lors de son meeting à Paris le 06 décembre 2026"></div><p align="center"><em>Glucksmann lors de son meeting à Paris le 06 décembre 2026</em></p>
 
 Glucksmann lors de son meeting à Paris le 06 décembre 2026 © AP Photo/Teresa Suarez
 
@@ -3302,7 +3246,7 @@ Glucksmann lors de son meeting à Paris le 06 décembre 2026 © AP Photo/Teresa 
 
 发表时间： 05/12/2026 - 21:43
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F16b0a8c8-f0c0-11f1-8aa3-3d6b480227b1%2Fw%3A1024%2Fp%3A16x9%2FAP26339463580873.jpg&q=75" alt="Le Français Léon Marchand a remporté l'or ce samedi 5 décembre 2026 sur le 400 m 4 nages à Pékin en établissant un nouveau record du monde."></div><p align="center"><em>Le Français Léon Marchand a remporté l&#x27;or ce samedi 5 décembre 2026 sur le 400 m 4 nages à Pékin en établissant un nouveau record du monde.</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/16b0a8c8-f0c0-11f1-8aa3-3d6b480227b1/w:1024/p:16x9/AP26339463580873.jpg?w=800&ssl=1&quality=75" alt="Le Français Léon Marchand a remporté l'or ce samedi 5 décembre 2026 sur le 400 m 4 nages à Pékin en établissant un nouveau record du monde."></div><p align="center"><em>Le Français Léon Marchand a remporté l&#x27;or ce samedi 5 décembre 2026 sur le 400 m 4 nages à Pékin en établissant un nouveau record du monde.</em></p>
 
 Le Français Léon Marchand a remporté l'or ce samedi 5 décembre 2026 sur le 400 m 4 nages à Pékin en établissant un nouveau record du monde. AP Photo/Andy Wong - Andy Wong
 
@@ -3338,7 +3282,7 @@ Le Français Léon Marchand a remporté l'or ce samedi 5 décembre 2026 sur le 4
 
 法国巴黎近郊特拉普市一宗涉及种族动机袭击案的死者家属和支持者，星期五举行游行，悼念26岁黑人男子彭戈・博西奥・万吉(Pengo Bossio Wangi)，并呼吁法国社会正视种族主义问题。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F5491b0d8-efc1-11f1-b54c-39135063a4e7%2Fw%3A1024%2Fp%3A16x9%2FAFP-20261204-HL-XBOUZAS-3412356-v1-HighRes-FrancePoliticsNationalTributeTerrori.jpg&q=75" alt="2026年12月4日，在法国巴黎荣军院举行的、由总理主持的全国悼念仪式上，陈列着彭戈·博西奥·万吉的肖像。"></div><p align="center"><em>2026年12月4日，在法国巴黎荣军院举行的、由总理主持的全国悼念仪式上，陈列着彭戈·博西奥·万吉的肖像。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/5491b0d8-efc1-11f1-b54c-39135063a4e7/w:1024/p:16x9/AFP-20261204-HL-XBOUZAS-3412356-v1-HighRes-FrancePoliticsNationalTributeTerrori.jpg?w=800&ssl=1&quality=75" alt="2026年12月4日，在法国巴黎荣军院举行的、由总理主持的全国悼念仪式上，陈列着彭戈·博西奥·万吉的肖像。"></div><p align="center"><em>2026年12月4日，在法国巴黎荣军院举行的、由总理主持的全国悼念仪式上，陈列着彭戈·博西奥·万吉的肖像。</em></p>
 
 2026年12月4日，在法国巴黎荣军院举行的、由总理主持的全国悼念仪式上，陈列着彭戈·博西奥·万吉的肖像。 © Xose Bouzas / Hans Lucas via AFP
 
@@ -3414,7 +3358,7 @@ CNews否认相关指控，表示市长的言论属于诽谤，损害频道记者
 
 发表时间： 04/12/2026 - 14:18
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fc9bd81c2-efe2-11f1-994d-7347ce762d59%2Fw%3A1024%2Fp%3A16x9%2F2026-12-04T101509Z-468112001-RC2X0PA47RM7-RTRMADP-3-UKRAINE-CRISIS-FRANCE-BRITAIN.jpg&q=75" alt="法国外交部长巴罗指出 : ”由于俄罗斯驻法大使已离任，我们召见俄罗斯临时代办，以表达我们的抗议。”"></div><p align="center"><em>法国外交部长巴罗指出 : ”由于俄罗斯驻法大使已离任，我们召见俄罗斯临时代办，以表达我们的抗议。”</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/c9bd81c2-efe2-11f1-994d-7347ce762d59/w:1024/p:16x9/2026-12-04T101509Z-468112001-RC2X0PA47RM7-RTRMADP-3-UKRAINE-CRISIS-FRANCE-BRITAIN.jpg?w=800&ssl=1&quality=75" alt="法国外交部长巴罗指出 : ”由于俄罗斯驻法大使已离任，我们召见俄罗斯临时代办，以表达我们的抗议。”"></div><p align="center"><em>法国外交部长巴罗指出 : ”由于俄罗斯驻法大使已离任，我们召见俄罗斯临时代办，以表达我们的抗议。”</em></p>
 
 法国外交部长巴罗指出 : ”由于俄罗斯驻法大使已离任，我们召见俄罗斯临时代办，以表达我们的抗议。” © Teresa Suarez/Pool via Reuters
 
@@ -3448,7 +3392,7 @@ CNews否认相关指控，表示市长的言论属于诽谤，损害频道记者
 
 4日出版的法国《费加罗报》头版头条聚焦中国国安部门在法国境内非法设立警察站，监控在法侨民等非法行为。该报指出，法国情报部门发现了数十个为中国政府服务的秘密警察站，这些警察站主要分布在巴黎大区。法国政府对这些非法行为构成的威胁十分重视，认为它们严重危害国家主权以及法国的根本利益。法国行政法院已经就此针对四名在法华人发出了驱逐令。《费加罗报》还特别介绍了法国情报部门对中国驻法大使馆政治处公使衔参赞冯学伟的调查。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fb4091c92-0ec6-11ea-916d-005056a9aa4d%2Fw%3A1024%2Fp%3A16x9%2Ffa_guo_bao_zhi_zhai_yao_wb15399-rfi-cn-20100304_cartouche.jpg&q=75" alt="法国报纸摘要"></div><p align="center"><em>法国报纸摘要</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/b4091c92-0ec6-11ea-916d-005056a9aa4d/w:1024/p:16x9/fa_guo_bao_zhi_zhai_yao_wb15399-rfi-cn-20100304_cartouche.jpg?w=800&ssl=1&quality=75" alt="法国报纸摘要"></div><p align="center"><em>法国报纸摘要</em></p>
 
 法国报纸摘要 RFI
 
@@ -3498,7 +3442,7 @@ CNews否认相关指控，表示市长的言论属于诽谤，损害频道记者
 
 发表时间： 03/12/2026 - 10:37
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F16b23ce8-eefd-11f1-b6b0-3d6b480227b1%2Fw%3A1024%2Fp%3A16x9%2F2026-12-03T083500Z-1040084329-RC2BMOAWDOZY-RTRMADP-3-DENMARK-FRANCE-1.jpg&q=75" alt="丹麦首相弗雷德里克森近照。"></div><p align="center"><em>丹麦首相弗雷德里克森近照。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/16b23ce8-eefd-11f1-b6b0-3d6b480227b1/w:1024/p:16x9/2026-12-03T083500Z-1040084329-RC2BMOAWDOZY-RTRMADP-3-DENMARK-FRANCE-1.jpg?w=800&ssl=1&quality=75" alt="丹麦首相弗雷德里克森近照。"></div><p align="center"><em>丹麦首相弗雷德里克森近照。</em></p>
 
 丹麦首相弗雷德里克森近照。 © REUTERS - Natalia Campos摄影
 
@@ -3522,7 +3466,7 @@ CNews否认相关指控，表示市长的言论属于诽谤，损害频道记者
 
 发表时间： 02/12/2026 - 21:30
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F197be6ba-ed57-11f1-bdc8-1991d4929b54%2Fw%3A1024%2Fp%3A16x9%2F2026-11-26T193509Z-943065891-RC2VVOAMXZRC-RTRMADP-3-EU-SUMMIT.jpg&q=75" alt="Emmanuel Macron pede a Donald Trump que não “interfira” nas eleições francesas"></div><p align="center"><em>Emmanuel Macron pede a Donald Trump que não “interfira” nas eleições francesas</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/197be6ba-ed57-11f1-bdc8-1991d4929b54/w:1024/p:16x9/2026-11-26T193509Z-943065891-RC2VVOAMXZRC-RTRMADP-3-EU-SUMMIT.jpg?w=800&ssl=1&quality=75" alt="Emmanuel Macron pede a Donald Trump que não “interfira” nas eleições francesas"></div><p align="center"><em>Emmanuel Macron pede a Donald Trump que não “interfira” nas eleições francesas</em></p>
 
 Emmanuel Macron pede a Donald Trump que não “interfira” nas eleições francesas REUTERS - Stephanie Lecocq
 
@@ -3552,7 +3496,7 @@ Emmanuel Macron pede a Donald Trump que não “interfira” nas eleições fran
 
 发表时间： 02/12/2026 - 21:26
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fabc20468-ee8e-11f1-9c7d-abf6b28f8633%2Fw%3A1024%2Fp%3A16x9%2Fsudouest-photo-1-22574748.jpg&q=75" alt="Virus du Nil occidental : près de 240 cas autochtones et sept décès en France, un nouveau record"></div><p align="center"><em>Virus du Nil occidental : près de 240 cas autochtones et sept décès en France, un nouveau record</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/abc20468-ee8e-11f1-9c7d-abf6b28f8633/w:1024/p:16x9/sudouest-photo-1-22574748.jpg?w=800&ssl=1&quality=75" alt="Virus du Nil occidental : près de 240 cas autochtones et sept décès en France, un nouveau record"></div><p align="center"><em>Virus du Nil occidental : près de 240 cas autochtones et sept décès en France, un nouveau record</em></p>
 
 Virus du Nil occidental : près de 240 cas autochtones et sept décès en France, un nouveau record © illustration AFP
 
@@ -3586,7 +3530,7 @@ SpF在其最新的虫媒病毒周报中指出：“随着冬季环境条件的�
 
 12月1日，法国迎来新一轮全国性罢工和示威。法国公共部门工作人员与私营部门雇员共同参与本次行动，主要诉求是提高工资、维护购买力。法国总工会和法国民主劳工联盟等指责雇主阻碍薪资谈判，呼吁更多劳动者加入行动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fcb557e80-ed86-11f1-94c7-7f8fe5b7a3f8%2Fw%3A1024%2Fp%3A16x9%2F2026-12-01T092710Z-2134444812-RC2WYOAIUPR2-RTRMADP-3-FRANCE-PROTEST.jpg&q=75" alt="2026年12月1日，法国巴黎伏尔泰高中门前，高中生聚集在一起，现场可见燃烧的垃圾桶。当天，法国公共部门工会在学生工会的支持下举行了罢工与抗议活动，此处为抗议封锁现场之一。"></div><p align="center"><em>2026年12月1日，法国巴黎伏尔泰高中门前，高中生聚集在一起，现场可见燃烧的垃圾桶。当天，法国公共部门工会在学生工会的支持下举行了罢工与抗议活动，此处为抗议封锁现场之一。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/cb557e80-ed86-11f1-94c7-7f8fe5b7a3f8/w:1024/p:16x9/2026-12-01T092710Z-2134444812-RC2WYOAIUPR2-RTRMADP-3-FRANCE-PROTEST.jpg?w=800&ssl=1&quality=75" alt="2026年12月1日，法国巴黎伏尔泰高中门前，高中生聚集在一起，现场可见燃烧的垃圾桶。当天，法国公共部门工会在学生工会的支持下举行了罢工与抗议活动，此处为抗议封锁现场之一。"></div><p align="center"><em>2026年12月1日，法国巴黎伏尔泰高中门前，高中生聚集在一起，现场可见燃烧的垃圾桶。当天，法国公共部门工会在学生工会的支持下举行了罢工与抗议活动，此处为抗议封锁现场之一。</em></p>
 
 2026年12月1日，法国巴黎伏尔泰高中门前，高中生聚集在一起，现场可见燃烧的垃圾桶。当天，法国公共部门工会在学生工会的支持下举行了罢工与抗议活动，此处为抗议封锁现场之一。 © REUTERS - Abdul Saboor摄影
 
@@ -3612,7 +3556,7 @@ SpF在其最新的虫媒病毒周报中指出：“随着冬季环境条件的�
 
 发表时间： 01/12/2026 - 10:44 更改时间： 01/12/2026 - 15:43
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F338c2460-ed1c-11f1-a2e3-f3f429403790%2Fw%3A1024%2Fp%3A16x9%2FAFP-20261120-D86269T-v1-HighRes-France2027PoliticsElection.jpg&q=75" alt="法国生态绿党主席、总统选举候选人Marine Tondelier."></div><p align="center"><em>法国生态绿党主席、总统选举候选人Marine Tondelier.</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/338c2460-ed1c-11f1-a2e3-f3f429403790/w:1024/p:16x9/AFP-20261120-D86269T-v1-HighRes-France2027PoliticsElection.jpg?w=800&ssl=1&quality=75" alt="法国生态绿党主席、总统选举候选人Marine Tondelier."></div><p align="center"><em>法国生态绿党主席、总统选举候选人Marine Tondelier.</em></p>
 
 法国生态绿党主席、总统选举候选人Marine Tondelier. AFP - ALEX MARTIN
 
@@ -3644,7 +3588,7 @@ SpF在其最新的虫媒病毒周报中指出：“随着冬季环境条件的�
 
 发表时间： 30/11/2026 - 13:17
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F274eac32-eca3-11f1-b832-f9cf020caef6%2Fw%3A1024%2Fp%3A16x9%2FAP26331446611177.jpg&q=75" alt="法国前总统萨科齐近照：2026年10月20日，萨科齐在巴黎观看巴黎圣日耳曼足球队与西班牙巴塞罗那足球队的比赛。"></div><p align="center"><em>法国前总统萨科齐近照：2026年10月20日，萨科齐在巴黎观看巴黎圣日耳曼足球队与西班牙巴塞罗那足球队的比赛。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/274eac32-eca3-11f1-b832-f9cf020caef6/w:1024/p:16x9/AP26331446611177.jpg?w=800&ssl=1&quality=75" alt="法国前总统萨科齐近照：2026年10月20日，萨科齐在巴黎观看巴黎圣日耳曼足球队与西班牙巴塞罗那足球队的比赛。"></div><p align="center"><em>法国前总统萨科齐近照：2026年10月20日，萨科齐在巴黎观看巴黎圣日耳曼足球队与西班牙巴塞罗那足球队的比赛。</em></p>
 
 法国前总统萨科齐近照：2026年10月20日，萨科齐在巴黎观看巴黎圣日耳曼足球队与西班牙巴塞罗那足球队的比赛。 AP Photo/Teresa Suarez - Teresa Suarez
 
@@ -3678,7 +3622,7 @@ SpF在其最新的虫媒病毒周报中指出：“随着冬季环境条件的�
 
 周一出版的法国 全国性报刊主要关注法国国内新闻，但焦点各不相同。法共人道报和左派解放报聚焦因利比亚金融案可能将再次入狱的前总统萨科齐，人道报质疑这是《一名囚犯（撰写）新日记 ?》的机会, 巴黎上诉法院周一将就利比亚资助2007年总统竞选一案作出判决；那么这位前国家元首很可能重返铁窗之后的生活。而解放报则以《萨科齐，团结的诱惑》为标题，指出鉴于玛丽娜·勒庞有望在明年的总统选举中获胜，将在今天得知在利比亚案上诉中自己是否被定罪的这位前国家元首正推动右翼政党与极右的国民联盟走向和解。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fda1c6ac2-e9db-11f1-aa4b-77d069279b82%2Fw%3A1024%2Fp%3A16x9%2FAP26267477800087.jpg&q=75" alt="中国汽车制造商比亚迪已开始就收购位于法国东部摩泽尔省的一家工厂进行谈判。"></div><p align="center"><em>中国汽车制造商比亚迪已开始就收购位于法国东部摩泽尔省的一家工厂进行谈判。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/da1c6ac2-e9db-11f1-aa4b-77d069279b82/w:1024/p:16x9/AP26267477800087.jpg?w=800&ssl=1&quality=75" alt="中国汽车制造商比亚迪已开始就收购位于法国东部摩泽尔省的一家工厂进行谈判。"></div><p align="center"><em>中国汽车制造商比亚迪已开始就收购位于法国东部摩泽尔省的一家工厂进行谈判。</em></p>
 
 中国汽车制造商比亚迪已开始就收购位于法国东部摩泽尔省的一家工厂进行谈判。 © Eraldo Peres / AP
 
@@ -3718,7 +3662,7 @@ SpF在其最新的虫媒病毒周报中指出：“随着冬季环境条件的�
 
 发表时间： 28/11/2026 - 22:43
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fd915efda-eb3f-11f1-b6c9-1991d4929b54%2Fw%3A1024%2Fp%3A16x9%2F2026-11-28T131612Z-448377214-RC2ZWOAFE2XA-RTRMADP-3-FRANCE-PROTEST.jpg&q=75" alt="Protest against high cost of living, in Paris"></div><p align="center"><em>Protest against high cost of living, in Paris</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/d915efda-eb3f-11f1-b6c9-1991d4929b54/w:1024/p:16x9/2026-11-28T131612Z-448377214-RC2ZWOAFE2XA-RTRMADP-3-FRANCE-PROTEST.jpg?w=800&ssl=1&quality=75" alt="Protest against high cost of living, in Paris"></div><p align="center"><em>Protest against high cost of living, in Paris</em></p>
 
 Protest against high cost of living, in Paris REUTERS - Abdul Saboor
 
@@ -3780,6 +3724,10 @@ Protest against high cost of living, in Paris REUTERS - Abdul Saboor
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
 
+将 RFI 添加到 Google 收藏夹中
+
+以便在搜索结果中优先显示 RFI 的内容。
+
 （法新社华盛顿22日电） 美国总统川普竞选阵营今天宣布，不再与律师鲍尔（Sidney Powell）合作。
 
 川普竞选阵营的律师朱利安尼（Rudy Giuliani）和艾里斯（Jenna Ellis）在声明中说：「鲍尔现在自行执行律师业务，她不是川普法律团队一员。」
@@ -3800,6 +3748,10 @@ Protest against high cost of living, in Paris REUTERS - Abdul Saboor
 
 哥伦比亚一天两起攻击事件 至少13死2伤
 
+将 RFI 添加到 Google 收藏夹中
+
+以便在搜索结果中优先显示 RFI 的内容。
+
 （法新社波哥大22日电） 有关当局今天表示，哥伦比亚不同地区发生两起屠杀事件，至少13人丧生。
 
 两场屠杀分别发生在西北部的安迪奥奎亚（Antioquia）和西南部的考卡（Cauca）。
@@ -3818,8 +3770,40 @@ Protest against high cost of living, in Paris REUTERS - Abdul Saboor
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
 
+将 RFI 添加到 Google 收藏夹中
+
+以便在搜索结果中优先显示 RFI 的内容。
+
 （法新社香港23日电） 前香港众志秘书长黄之锋、前主席林朗彦和成员周庭今天在法庭承认煽惑他人参加未经批准集结等罪，法官宣布12月2日判刑，各人还押监房看管。
 
 黄之锋、周庭和林朗彦遭控涉嫌于去年6月21日「反送中」运动期间鼓动支持者包围香港警察总部，分别被控煽惑他人明知而参与未经批准的集结、组织未经批准的集结及明知而参与未经批准的集结罪。案件今早在西九龙裁判法院再度审讯。
 
 综合法庭的消息，黄之锋在庭上承认前两项罪名，否认明知而参与未经批准集结罪，结果获控方撤诉；林朗彦和周庭承认所有控罪。
+
+
+---
+### 磋商期限逼近 WTO努力催生渔业补贴禁令 – 法国国际广播电台 - RFI
+
+*2020-11-23 06:35｜RFI - 法国国际广播电台*
+
+磋商期限逼近 WTO努力催生渔业补贴禁令
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+
+发表时间： 23/11/2020 - 07:35
+
+（法新社日内瓦22日电） 随着敲定协议的期限日渐接近，本身已问题丛生的世界贸易组织（WTO），现又得面临能否完成数十亿美元渔业补贴禁令的关键时刻。
+
+各方歧见仍在，特别是禁止渔业补贴会对开发中国家带来何种影响，成员国间仍意见不一；与此同时，过度捕捞仍继续危害着数以百万计人们赖以为生的海洋资源。
+
+相关协商2001年在杜哈（Doha）展开，联合国2015 提出永续发展目标（UN Sustainable Development Goals）后，增添协商须加紧脚步完成的必要。
+
+当时订出2020年底做为一个不具约束力的期限，要求根除渔业补贴以免助长非法、未报准和不受监督的捕捞，也盼能禁止恐助长滥捕量与能力的特定形式补贴，但允诺会对开发中和低开发国家提供特殊待遇。
+
+WTO成员国目前尚未能达成协议，随着期限逼近，谈判人员9月时已开始着手一份保密性的工作文件，但据知悉协商的消息人士透露，相关工作仍受新型冠状病毒疫情与部分国家所累而延宕，包括印度、斯里兰卡、印尼和纳米比亚等，使得禁止渔业补贴协议能否赶在期限前敲定，仍在未定之天。
+
+加拿大英属哥伦比亚大学（University of British Columbia）学者苏迈拉（Ussif Rashid Sumaila）在一份外交圈时常引用的研究中指出，2018年全球渔业补贴达到354亿美元，其中220亿用于扩充渔船船队规模。
+
+联合国农粮组织（FAO）表示，2017年有1/3的商业渔获量是透过竭泽而渔的等级取得。
+
+2018年的全球渔获量则来史上新高的9640万吨，较过去3年的平均增加5.4%，增加主要在渔获量最高7国的海洋渔获。中国、印尼，秘鲁、印度、俄罗斯、美国、越南这7国的海洋渔获已占将近全球渔获的一半。

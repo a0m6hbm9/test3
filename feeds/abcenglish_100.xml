@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title><![CDATA[ABC News English（澳洲廣播公司英文）]]></title>
-  <updated>2026-12-15T12:29:18+00:00</updated>
+  <updated>2026-12-15T13:00:41+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,24 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-16/australian-housing-market-loses-500-billion-dollars-value-2026/107501826</id>
+    <title><![CDATA[Australia's housing market takes $500 billion hit as prices tumble]]></title>
+    <updated>2026-12-15T13:00:41+00:00</updated>
+    <author>
+      <name>Hanan Dervisevic</name>
+    </author>
+    <content type="html"><![CDATA[<p>The total value of residential real estate fell from $12.2 trillion to $11.7 trillion in the year to November, according to Cotality data.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-16/australian-housing-market-loses-500-billion-dollars-value-2026/107501826"/>
+    <summary><![CDATA[The total value of residential real estate fell from $12.2 trillion to $11.7 trillion in the year to November, according to Cotality data.]]></summary>
+    <category term="Property Prices"/>
+    <category term="Real Estate Industry"/>
+    <category term="Economic Trends and Indicators"/>
+    <category term="Mortgages"/>
+    <category term="Economic Growth"/>
+    <published>2026-12-15T13:00:41+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-15/australia-cannot-defend-itself-without-us-help/107503800</id>
     <title><![CDATA[Australia cannot defend itself without US help, Lowy report warns]]></title>
@@ -373,20 +391,5 @@
     <summary><![CDATA[A federal judge dismisses a criminal case accusing former FBI director James Comey of authorising a leak of classified information to a journalist.]]></summary>
     <category term="World Politics"/>
     <published>2026-12-15T05:21:39+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-15/nsw-tafe-cyber-security-saga-unauthorised-information-accessed/107503112</id>
-    <title><![CDATA[Legal Aid NSW, NSW Police website latest victims of cyber attacks]]></title>
-    <updated>2026-12-15T05:01:35+00:00</updated>
-    <author>
-      <name>Nick Dole and Ethan Rix</name>
-    </author>
-    <content type="html"><![CDATA[<p>Legal Aid NSW, TAFE and a NSW Police website have become the latest victims of cyber security incidents.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-15/nsw-tafe-cyber-security-saga-unauthorised-information-accessed/107503112"/>
-    <summary><![CDATA[Legal Aid NSW, TAFE and a NSW Police website have become the latest victims of cyber security incidents.]]></summary>
-    <category term="Cyber Security"/>
-    <category term="Cyber Crime"/>
-    <published>2026-12-15T05:01:35+00:00</published>
   </entry>
 </feed>

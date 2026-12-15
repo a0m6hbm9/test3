@@ -1,3 +1,43 @@
+### EU greenlights assisted driving software for Musk's Tesla
+
+*2026-12-15 13:30*
+
+The technology takes over most driving functions but still requires a person to be behind the wheel. The EU decision comes despite repeated criticism from Tesla founder Elon Musk.
+
+標籤：News
+
+
+---
+### India-EU trade deal: The real test begins for Indian firms
+
+*2026-12-15 13:22*
+
+Indian Prime Minister Narendra Modi is set to sign a historic trade deal with the 27-nation EU that could transform how India and Europe do business. But can Indian businesses seize the opportunity?
+
+標籤：World
+
+
+---
+### International Criminal Court receives EU's Sakharov Prize
+
+*2026-12-15 13:14*
+
+The European Parliament has presented the award to this year's winner of its Sakharov Prize for freedom of thought. The International Criminal Court, under fire from the Trump administration, is the 2026 winner.
+
+標籤：News
+
+
+---
+### Israel looks to reset EU relations, vows crackdown on settler violence
+
+*2026-12-15 12:56*
+
+The EU's top diplomat welcomed the change in tone on settler attacks in the occupied West Bank, but said there were still "worrying" policies to discuss.
+
+標籤：News
+
+
+---
 ### South Korea introduces free native AI chatbots
 
 *2026-12-15 11:09*
@@ -58,11 +98,11 @@ Just days after assuming control, the far-right Alternative for Germany governme
 
 
 ---
-### Russia and Ukraine set for largest prisoner exchange
+### Russia and Ukraine stage largest prisoner exchange
 
 *2026-12-15 09:32*
 
-Russia and Ukraine are preparing for their biggest prisoner swap since the full-scale invasion in 2022. Elsewhere, Donald Trump has singled out Friedrich Merz's unusually direct rebuke of Russia at the G20.
+Russia and Ukraine are holding their biggest prisoner swap since the full-scale invasion in 2022. Elsewhere, Donald Trump has singled out Friedrich Merz's unusually direct rebuke of Russia at the G20.
 
 標籤：News
 
@@ -165,36 +205,6 @@ Republicans have won the last two midterm races in Louisiana, where votes were s
 Manuela Schwesig is expected to take over as leader of the center-left Social Democratic Party (SPD) in January. She could give the party new momentum and make life difficult for German Chancellor Friedrich Merz.
 
 標籤：Germany
-
-
----
-### Russia confirms three Christmas and New Year ceasefires in Ukraine
-
-*2026-12-14 16:26*
-
-Russia's military has said it will pause its invasion of Ukraine during the Christmas and New Year holidays. The Kremlin's campaign is approaching its sixth year, with no end in sight as it flounders on the battlefield.
-
-標籤：News
-
-
----
-### When dialogue takes courage: DW in Tanzania
-
-*2026-12-14 15:12*
-
-DW and Star TV have launched a new format to bring together different views while supporting and encouraging free speech. "Convince Me" explores how compromise and understanding can actually emerge from disagreement.
-
-標籤：World
-
-
----
-### India's young traders are betting on quick money, big risks
-
-*2026-12-14 14:30*
-
-As more young Indians enter the high-risk derivatives market, many are learning the cost of trading the hard way.
-
-標籤：World
 
 
 ---
@@ -485,13 +495,3 @@ Azerbaijani president Ilham Aliyev's political opponent Karimli has been behind 
 The AfD has appointed an all-male cabinet for Saxony-Anhalt. Several of the new state ministers have neo-Nazi backgrounds or stand accused of having had ties to far-right extremist groups in the past.
 
 標籤：Germany
-
-
----
-### Turkish Cypriot election result boosts federal camp ahead of UN talks
-
-*2026-12-09 15:04*
-
-What does Sunday's election victory for the Turkish Cypriot left mean for talks at the UN in New York on Thursday that seek to resume negotiations aimed at resolving the Cyprus issue and ending the island's division?
-
-標籤：World

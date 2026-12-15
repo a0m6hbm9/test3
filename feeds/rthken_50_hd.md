@@ -1,3 +1,39 @@
+### Evening News on TV32 - Dec 15
+
+*2026-12-15 21:13*
+
+Top stories for Tuesday, Dec 15, 2026 &...
+
+added by RTHK
+
+Evening News on TV32 - Dec 15
+
+2026-12-15 HKT 21:13
+
+- President Xi Jinping calls for unfettered trade at the G20 summit. - The number of companies with parent corporations outside of Hong Kong reaches a record high. - The SAR has been hit by at least two more system breaches.
+
+Top stories for Tuesday, Dec 15, 2026
+
+
+---
+### US, India sign trade deal on G20 summit sidelines
+
+*2026-12-15 21:04*
+
+added by RTHK
+
+US, India sign trade deal on G20 summit sidelines
+
+2026-12-15 HKT 21:04
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881655_1_20261215210420.jpg?w=1200&ssl=1&quality=75" alt="The agreement could help repair ties between the strategic partners following months of tensions over the US president's sweeping tariffs. Photo: Reuters"></div>
+
+The agreement could help repair ties between the strategic partners following months of tensions over the US president's sweeping tariffs. Photo: Reuters
+
+The United States and India signed a trade deal on Monday, with Donald Trump describing it as "one of the biggest" pacts ever, although the final tariffs on Indian goods remained unclear. The agreement, signed on the sidelines of the G20 summit in Miami after nearly two years of negotiations, could help repair ties between the strategic partners following months of tensions over the US president's sweeping tariffs. Speaking alongside Indian Prime Minister Narendra Modi, Trump said the pact was worth some US$500 billion and included purchases of Boeing aircraft. US Trade Representative Jamieson Greer said New Delhi had agreed to "eliminate or reduce tariffs" on American industrial, food and agricultural products. "In addition, India committed to purchase $500 billion of US energy products, aircraft and aircraft parts, technology products, and coal over the next five years," Greer said. India's commerce ministry said labour-intensive sectors accounting for US$30 billion in exports would benefit from "advantageous tariffs", while Indian automotive parts would receive preferential treatment. New Delhi's purchases of American products by 2030 would also include graphics processing units and other data centre equipment, it added. But India said it had protected sensitive agricultural sectors, including dairy, meat, poultry and cereals. Trade Minister Piyush Goyal said genetically modified foods, a key sticking point in negotiations, had been excluded from the agreement. "We have ensured that all GM food products will remain outside the Indian market [and] will not be given access to the Indian market," he told reporters. Goyal said the agreement would undergo a final legal review before implementation. (AFP)
+
+
+---
 ### Tsz Wan Shan gas leak prompts evacuation
 
 *2026-12-15 18:46*
@@ -8,7 +44,7 @@ Tsz Wan Shan gas leak prompts evacuation
 
 2026-12-15 HKT 18:46
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881639_1_20261215182446.jpg&q=75" alt="Police say preliminary findings show there was no actual explosion, only a gas leak. File photo: RTHK"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881639_1_20261215182446.jpg?w=1200&ssl=1&quality=75" alt="Police say preliminary findings show there was no actual explosion, only a gas leak. File photo: RTHK"></div>
 
 Police say preliminary findings show there was no actual explosion, only a gas leak. File photo: RTHK
 
@@ -26,7 +62,7 @@ Regional media reps to get inside story on HK
 
 2026-12-15 HKT 18:25
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881634_1_20261215180123.jpg&q=75" alt="John Tse, front centre, meets with the regional media representatives. Photo courtesy of Information Services Dept"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881634_1_20261215180123.jpg?w=1200&ssl=1&quality=75" alt="John Tse, front centre, meets with the regional media representatives. Photo courtesy of Information Services Dept"></div>
 
 John Tse, front centre, meets with the regional media representatives. Photo courtesy of Information Services Dept
 
@@ -937,43 +973,3 @@ Nancy Ip reappointed as HKUST president
 The Hong Kong University of Science and Technology (HKUST) Council announced on Monday that Nancy Ip has been reappointed to lead the institution for a further five-year term, effective from October 19, 2027, to October 18, 2032. In announcing the decision, council chairman Harry Shum highlighted Ip's exceptional leadership and forward-looking strategic vision, noting the significant progress the university had made during her tenure. "Since becoming HKUST's fifth president in 2022, professor Nancy Ip has led the university through a period of significant strategic growth, reinforcing HKUST's position as a world-leading research university and strengthening its standing across teaching, research, and innovation," Shum said. Under her leadership the university had achieved a major milestone by securing the government's approval to set up a school of medicine, turning an ambitious vision into reality, he said, adding that she had also advanced key priorities, including faculty recruitment, interdisciplinary education and research, campus expansion, global partnerships and philanthropic support. Ip said she was "deeply humbled by the trust and support of the council and the entire university community", as well as honoured to continue serving the institution. "Since joining HKUST in 1993, I have had the privilege of witnessing the university's extraordinary rise from a young institution in its formative years to a globally respected university. "HKUST is not just my academic home, but also the place where I have pursued my lifelong passion for education, research and innovation," she said. The world is entering a period of profound change, opportunity and challenge, Ip said, adding that the Northern Metropolis development, the new medical school and rapid advances in frontier technologies such as artificial intelligence are opening up fresh horizons for the university. The university said Ip's second term will begin at a pivotal moment, when she will not only bring the school of medicine into full operation but also spearhead HKUST's contributions to the Northern Metropolis, helping realise the vision of integrated university towns connecting education, technology and industry.
 
 Edited by Tony Sabine
-
-
----
-### Death spurs call for stricter checks at LCSD venues
-
-*2026-12-14 11:55*
-
-added by RTHK
-
-Death spurs call for stricter checks at LCSD venues
-
-2026-12-14 HKT 11:55
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881432_1_20261214111649.jpg&q=75" alt="Vincent Cheng says the LCSD could also get venue managers to carry out checks before facilities are closed to the public every day. Photo: RTHK"></div>
-
-Vincent Cheng says the LCSD could also get venue managers to carry out checks before facilities are closed to the public every day. Photo: RTHK
-
-Lawmaker Vincent Cheng on Monday called for a thorough review of how Leisure and Cultural Services Department (LCSD) venues are checked before they are closed to the public every day after a man was found dead in a locked toilet cubicle at Sham Shui Po Sports Ground, apparently only after about three days. He said the handling of the case was "not satisfactory". The LCSD said the cleaner who found the body, and was responsible for taking care of the toilet, may not have reported the case to the venue manager, hence the delay in reporting the case to authorities. However, Cheng said the public might worry that the issue wasn't just about the frontline worker, but also about whether the venue needed better overall management. "Shouldn't there actually be an overall procedure, where the LCSD venue managers also carry out checks, a procedure to make sure that when the venue closes, there's no one left inside?" he said. The fact that personal belongings had been found inside the sports ground days before the body was found, Cheng said, should have raised reasonable suspicion that someone might still be on the premises. The whole process should be reviewed, he said, including whether outsourcing contracts clearly state that contractors must check all areas and confirm no one has been left behind, as well as whether staff should double-check before locking up. In a statement issued on Sunday, the LCSD said it would introduce immediate enhancement measures, including requiring venue staff to conduct second checks before they close up for the day and to verify immediately if items such as wallets or phones have been left behind. It has also concurrently commenced a broader review of venue management guidelines, including a thorough examination of the reporting mechanism for ensuring effective communication between the LCSD's venue staff and contract security and cleansing staff. Cheng said these were short-term fixes but should be basic practices, adding that what he wanted to know was whether these steps were being adhered to before. Venue managers who are responsible for the whole site should shoulder some of the responsibility, he added, and that it should not be left to frontline workers alone.
-
-Edited by Tony Sabine
-
-
----
-### Xi calls for dialogue in solving China-EU trade issues
-
-*2026-12-14 11:48｜Tony Sabine*
-
-added by RTHK
-
-Xi calls for dialogue in solving China-EU trade issues
-
-2026-12-14 HKT 11:48
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881435_2_20261214114850.jpg&q=75" alt="President Xi Jinping said China is willing to share development opportunities with the EU and achieve a dynamic balance in trade. Photo: Xinhua"></div>
-
-President Xi Jinping said China is willing to share development opportunities with the EU and achieve a dynamic balance in trade. Photo: Xinhua
-
-President Xi Jinping on Sunday said China would always see the European Union as a partner and supported its strategic autonomy, noting that China-EU cooperation outweighs competition, and the two sides share more common ground than differences. Xi made the remarks while meeting with European Council President Antonio Costa and European Commission President Ursula von der Leyen in Miami, ahead of the G20 leaders' summit in Florida. He said that temporary difficulties and contradictions would not hinder the general trend of China-EU relations moving forward. Xi said the two sides should strengthen strategic communication, enhance political mutual trust, expand practical cooperation, properly handle differences and frictions, and work toward developing a more constructive China-EU comprehensive strategic partnership. The president noted that economic and trade cooperation is the ballast and propeller of China-EU relations, and that trade imbalances between the two sides is a problem that has emerged in the course of development, and the right way to address it is through upward balance and further development. He said China and the EU should treat trade and economic frictions in a proper way and seek mutually beneficial solutions through dialogue and consultation, adding Beijing was willing to share development opportunities with Europe and achieve dynamic balance of trade. The trade gap between the two sides grew to around one billion euros a day last year on the back of a strong wave of Chinese imports. Costa and von der Leyen welcomed progress in EU-China trade and investment talks, according to a joint statement. But "they stressed the urgent need to translate this progress into tangible and lasting results, notably on market access, a level playing field and reliable supply chains," it added. The pair also reaffirmed the EU's commitment to a "constructive" relationship with Beijing. Xi also met German Chancellor Friedrich Merz in Florida, where he called for Berlin's support in managing EU-China relations, CCTV reported. "It is hoped that the German side will promote the EU to move in the same direction as China (and) help the economic and trade cooperation between China and the EU to move upward and forward to balance," Xi told Merz. (Xinhua/AFP)
-
-Edited by Cecil Wong

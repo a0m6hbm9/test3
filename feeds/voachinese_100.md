@@ -1564,7 +1564,7 @@ Link has been copied to clipboard
 
 VOA快讯
 
-中国时间 14:02 2026年12月15日 星期二
+中国时间 21:37 2026年12月15日 星期二
 
 * 美国之音
 
@@ -1581,8 +1581,6 @@ VOA快讯
 中国地震台网中心测定，地震发生于北京时间凌晨5时13分，震源深度10公里，震中位于甘肃与宁夏交界附近。
 
 美国驻中国大使庞德伟(David Perdue)美国东部时间星期一早上9点左右在社交平台X上发文说：“我向在甘肃和宁夏这场灾难性地震中失去亲人的家庭表达深切慰问。我们为伤者祈祷，也为冒着严寒、努力救助受灾民众的救援人员的安全祈祷。”
-
-> My heart goes out to the families who lost loved ones in the devastating earthquake in Gansu and Ningxia. We are praying for the injured and for the safety of the rescue workers battling the winter weather to reach those in need. > > — U.S. Ambassador to China David Perdue (@USAmbChina) December 14, 2026
 
 美国国务院发言人汤米·皮戈特(Tommy Pigott)晚些时候也发出了声明。他说：“美国向中国北部地区的地震受灾者的家属和亲友致以最深切的慰唁。我们心系所有受此次灾难影响的人，并祝愿伤者早日康复。”
 
@@ -1624,15 +1622,15 @@ LG
 
 <div align="center"><img src="https://i3.wp.com/t.co/i/adsct?w=800&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=800&ssl=1&quality=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=800&ssl=1&quality=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=800&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 Original text
 
 Rate this translation
 
 Your feedback will be used to help improve Google Translate
-
-<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=800&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 
 ---
@@ -1914,13 +1912,11 @@ Your feedback will be used to help improve Google Translate
 
 
 ---
-### “释放繁荣，带来切实成果”：G20峰会开幕，主打经济议题
+### “释放繁荣，取得实效”：G20峰会开幕，主打经济议题
 
-*2026-12-14 14:11｜郑裕文*
+*2026-12-14 14:11*
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261214153235im_/https:/gdb.voanews.com/11104464-6244-42c0-f2bd-08df3efe22be_cx0_cy10_cw0_w250_r1_s.jpg?w=800&quality=75" alt="在佛罗里达州多拉尔的特朗普国家多拉尔度假村举行的G20峰会会场。(2026年12月14日)"></div><p align="center"><em>在佛罗里达州多拉尔的特朗普国家多拉尔度假村举行的G20峰会会场。(2026年12月14日)</em></p>
-
-二十国集团(G20)领袖峰会星期一(12月14日)在美国佛罗里达州迈阿密揭幕，东道主美国总统唐纳德·特朗普(Donald Trump)为峰会设定了“释放繁荣，带来切实成果”(Unleashing Prosperity, Delivering Real Results)的主题，预计峰会将重点关注经济增长、提升竞争力和加强伙伴关系，是否能在更广泛的全球协议方面达成进展并发表联合公报值得关注。
+二十国集团(G20)领袖峰会星期一(12月14日)在美国佛罗里达州迈阿密揭幕，东道主美国总统唐纳德·特朗普(Donald Trump)为峰会设定了“释放繁荣，取得实效”(Unleashing Prosperity, Delivering Real Results)的主题，预计峰会将重点关注经济增长、提升竞争力和加强伙伴关系，是否能在更广泛的全球协议方面达成进展并发表联合公报值得关注。
 
 特朗普总统星期天晚上抵达迈阿密时表示，峰会即将开始，各国领导人将专注于和平而非战争。
 
@@ -1929,6 +1925,8 @@ Your feedback will be used to help improve Google Translate
 在各国领导人齐聚特朗普总统位于佛罗里达州多拉尔(Doral)的高尔夫度假村参加峰会之际，全球地缘政治局势持续变化：乌克兰与伊朗战火尚未停息，全球芯片巨头英伟达(Nvidia)的丑闻继续发酵，美中贸易和技术竞争日益升温。
 
 路透社报道，特朗普正努力在峰会上营造友好氛围。此次峰会将包括中国国家主席习近平的到访，以及俄罗斯总统弗拉基米尔·普京(Vladimir Putin)通过视频通话出席。
+
+聚焦经济增长和科技创新
 
 根据G20 官网 ，此次峰会将重新聚焦推动经济增长和繁荣以取得成果，并优先考虑三个核心主题：通过限制监管负担释放经济繁荣，解锁价格合理且安全的能源供应链，以及在超级智能(通常称人工智能或AI)和新兴技术领域进行开创性创新。
 
@@ -1944,7 +1942,7 @@ Your feedback will be used to help improve Google Translate
 
 美将与印越签贸易协议，美中贸易休战能否延期
 
-美国贸易代表杰米森·格里尔(Jamieson Greer)星期天接受‘福克斯新闻网采访时透露，越南将把所有美国工业品的关税降至零，并取消几乎所有农产品的关税，作为两国在二十国集团峰会上签署的贸易协议的一部分。格里尔表示协议“将为美国创造一个巨大的新市场”。
+美国贸易代表杰米森·格里尔(Jamieson Greer)星期天接受福克斯新闻网采访时透露，越南将把所有美国工业品的关税降至零，并取消几乎所有农产品的关税，作为两国在二十国集团峰会上签署的贸易协议的一部分。格里尔表示协议“将为美国创造一个巨大的新市场”。
 
 上个月，特朗普宣布对美国14个主要贸易伙伴的商品加征新一轮关税后，引发各国积极与美国洽谈双边贸易协议。
 
@@ -1955,6 +1953,8 @@ Your feedback will be used to help improve Google Translate
 至于备受关注的美中贸易，特朗普总统上周四表示，美国和中国将延长贸易休战。他对记者说。“他们会购买更多的大豆和其他商品。”他没有说明打算延长多久，也没有透露美方愿意为此开出什么条件。
 
 美国之音在峰会前采访的多位专家认为，中国采购美国农产品的进度，以及北京审批对美稀土出口许可证的速度，可能影响华盛顿愿意把休战期延长多久。
+
+峰会恐难促成俄乌终止战争
 
 英国首相安迪·伯纳姆(Andy Burnham)星期天抵达迈阿密时表示，如果俄罗斯总统普京通过视频连线出席二十国集团峰会，他将留在会场，就乌克兰问题当面质问普京，并“公开谴责俄罗斯对乌克兰的非法入侵”。伯纳姆表示，他将利用此次会议，再次展现英国对乌克兰及其总统弗拉基米尔·泽连斯基(Volodymyr Zelenskiy)“坚定不移”的支持。
 
@@ -1968,6 +1968,8 @@ Your feedback will be used to help improve Google Translate
 
 特朗普和美国政府官员多次表示，乌克兰没有被邀请参加二十国集团峰会，因为它不是成员国。而俄罗斯受邀，是因其为创始成员国。
 
+与各国会谈，建立关系
+
 特朗普星期天抵达迈阿密后不久，便会见了沙特阿拉伯国防大臣哈立德·本·萨勒曼(Khalid bin Salman Al Saud)，并表示他将熬夜工作。星期一他将迎来繁忙的一天，包括与越南签署贸易协议、与土耳其总统埃尔多安(Recep Tayyip Erdoğan)举行会谈以及会见中亚国家领导人。特朗普还表示，他将与法国和意大利领导人会面。
 
 星期一晚上，特朗普将在位于佛罗里达州棕榈滩的海湖庄园(Mar-a-Lago)为二十国集团领导人举办晚宴。星期六在被问及此次峰会的主要目标时，特朗普强调了他希望促进的友好关系。
@@ -1979,10 +1981,6 @@ Your feedback will be used to help improve Google Translate
 这次峰会的亮点之一是星期二晚上，特朗普将在多拉尔酒店与中国国家主席习近平共进晚餐。这将是美中领导人今年内的第四次会晤。
 
 路透社报道，据一位美国官员表示，特习四会可能就超级智能、经济和地缘政治等议题进行讨论，并评估当前的贸易协议。
-
-VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持人
-
-標籤：美国、经济·金融·贸易、中国、科技、G20峰会、每日要闻、美中关系、贸易、二十国集团峰会、2026 G20 Miami Summit
 
 
 ---
@@ -2114,9 +2112,7 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 ---
 ### 泽连斯基接受特朗普提议的俄乌假日停火，但警告盟友不要轻易欢迎俄罗斯重返国际舞台
 
-*2026-12-13 19:04｜美国之音*
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261214073135im_/https:/gdb.voanews.com/8094a1ba-fb7c-4714-a84b-6381a1428ca6_w250_r1_s.jpg?w=800&quality=75" alt="资料照片：乌克兰总统弗拉基米尔·泽连斯基在芬兰万塔市柯尼希斯泰特庄园(Königstedt Manor)出席“乌克兰民防避难所联盟”领导人峰会。(2026年12月8日)"></div><p align="center"><em>资料照片：乌克兰总统弗拉基米尔·泽连斯基在芬兰万塔市柯尼希斯泰特庄园(Königstedt Manor)出席“乌克兰民防避难所联盟”领导人峰会。(2026年12月8日)</em></p>
+*2026-12-13 19:04*
 
 乌克兰总统弗拉基米尔·泽连斯基(Volodymyr Zelenskyy)星期天(12月13日)警告基辅的合作伙伴，切勿让俄罗斯重返国际舞台，因为俄军目前正持续猛烈打击乌克兰的电力基础设施。
 
@@ -2154,6 +2150,8 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 特朗普过去一段时间以来一直呼吁和推动俄乌双方通过谈判结束战争。他上个月在深圳出席亚太经合组织(APEC)领导人峰会时还与中国国家主席习近平和普京举行了一场前所未有的三方峰会，并且在峰会中称普京为“我的朋友”。此举曾让泽连斯基感到不满。
 
+泽连斯基再次邀请特朗普访问乌克兰
+
 泽连斯基在星期六凌晨发布的一条社媒贴文中表示，他希望特朗普能够访问乌克兰，“亲眼看看、亲耳听听乌克兰人真正的想法”。
 
 特朗普在担任总统期间从未访问过乌克兰，尽管他的特使史蒂夫·威特科夫(Steve Witkoff)和贾里德·库什纳(Jared Kushner)曾于9月前往基辅进行和平谈判。
@@ -2171,8 +2169,6 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 泽连斯基星期天表示，俄军在星期六夜间和星期天凌晨对扎波罗热、切尔尼戈夫、尼古拉耶夫、第聂伯罗彼得罗夫斯克、切尔诺夫策和捷尔诺波尔等州发动新的袭击，并破坏了当地关键基础设施。
 
 泽连斯基说，在过去一周里，俄罗斯向乌克兰发射了约1740架无人机、投下了近1500枚航空炸弹，并动用了80多枚各类导弹。
-
-標籤：欧洲、军事、乌克兰局势、每日要闻
 
 
 ---
@@ -2668,9 +2664,59 @@ Your feedback will be used to help improve Google Translate
 
 *2026-12-14 20:49*
 
-华盛顿 —
+下一页
 
-日本首相高市早苗星期一(12月14日)在二十国集团(G20)峰会上发表了措辞强硬的讲话，公开不点名批评了中国的一些令人担忧的贸易和安全政策，包括以武力胁迫单方面改变现状、过度补贴、不公平贸易以及任意限制关键矿产的出口等。
+关闭 上一页 下一页
+
+<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/img/player-spinner.png?w=800&ssl=1&quality=75" alt="Image 2: 请稍等"></div><p align="center"><em>Image 2: 请稍等</em></p>
+
+<div align="center"><img src="https://www.voachinese.com/a/japanese-pm-takaichi-indirectly-criticized-china-s-trade-and-security-policies-at-g20-20261214/8234963.html" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
+
+此图片内容敏感，有些人可能会觉得反感或不安。 点击显示
+
+Print Options:
+
+* - [x] 图片 * - [x] Multimedia
+
+* - [x] Embedded Content * - [x] 评论
+
+取消 打印
+
+Link has been copied to clipboard
+
+关注我们
+
+检索
+
+<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-compact.svg?cb=325" alt="Image 4: site logo"></div><p align="center"><em>Image 4: site logo</em></p>
+
+<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo.svg?cb=325" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+
+直播
+
+<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=800&ssl=1&quality=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=800&ssl=1&quality=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+
+日本首相G20峰会不点名批评中国的贸易和安全政策
+
+分享
+
+* 复制链接 * Facebook * Twitter * WhatsApp * WhatsApp * Telegram * Line * Line * Email
+
+VOA快讯
+
+中国时间 21:14 2026年12月15日 星期二
+
+* 斯洋
+
+2026年12月15日 04:49
+
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/ebe9a386-347c-4517-a916-6ff3c40d2542_w1023_r1_s.jpg?w=800&ssl=1&quality=75" alt="Image 8: 2026年12月14日，日本首相高市早苗在佛罗里达州多拉尔的特朗普国家多拉尔迈阿密度假村出席G20峰会全体会议并发表讲话。"></div><p align="center"><em>Image 8: 2026年12月14日，日本首相高市早苗在佛罗里达州多拉尔的特朗普国家多拉尔迈阿密度假村出席G20峰会全体会议并发表讲话。</em></p>
+
+2026年12月14日，日本首相高市早苗在佛罗里达州多拉尔的特朗普国家多拉尔迈阿密度假村出席G20峰会全体会议并发表讲话。
+
+华盛顿 — 日本首相高市早苗星期一(12月14日)在二十国集团(G20)峰会上发表了措辞强硬的讲话，公开不点名批评了中国的一些令人担忧的贸易和安全政策，包括以武力胁迫单方面改变现状、过度补贴、不公平贸易以及任意限制关键矿产的出口等。
 
 高市早苗讲话的时候，中国领导人习近平也在现场。高市早苗在讲话中指出：“任何企图以武力或胁迫手段单方面改变现状的行为，在世界任何地方都绝不能容忍。”
 
@@ -2696,7 +2742,35 @@ G20峰会采用轮流发言的形式，唐纳德·特朗普(Donald Trump)介绍�
 
 习近平定于星期二与特朗普总统举行双边会谈。这是两人今年的第四次会谈。
 
+打印
+
 This item is part of
+
+关闭
+
+* 关注我们
+
+* * * * * * * * * *
+
+* 网上服务
+
+* 卫星信息
+
+* 其他信息
+
+中国时间
+
+XS
+
+SM
+
+MD
+
+LG
+
+<div align="center"><img src="https://i3.wp.com/t.co/i/adsct?w=800&ssl=1&quality=75" alt="Image 9"></div><p align="center"><em>Image 9</em></p>
+
+<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=800&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
 
 ---
@@ -5174,13 +5248,17 @@ Your feedback will be used to help improve Google Translate
 
 *2026-11-23 16:17*
 
+Powered by Translate
+
+<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/googlelogo/1x/googlelogo_color_42x16dp.png?w=800&ssl=1&quality=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
+
 下一页
 
 关闭 上一页 下一页
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/img/player-spinner.png?w=800&ssl=1&quality=75" alt="Image 2: 请稍等"></div><p align="center"><em>Image 2: 请稍等</em></p>
+<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/img/player-spinner.png?w=800&ssl=1&quality=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
 
-<div align="center"><img src="https://www.voachinese.com/a/us-and-taiwan-customs-enforcement-officers-hold-seminar-to-combat-smuggling-20261123/8226948.html" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
+<div align="center"><img src="https://www.voachinese.com/a/us-and-taiwan-customs-enforcement-officers-hold-seminar-to-combat-smuggling-20261123/8226948.html" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
 
 此图片内容敏感，有些人可能会觉得反感或不安。 点击显示
 
@@ -5198,23 +5276,15 @@ Link has been copied to clipboard
 
 检索
 
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-compact.svg?cb=325" alt="Image 4: site logo"></div><p align="center"><em>Image 4: site logo</em></p>
+<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-compact.svg?cb=325" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
 
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo.svg?cb=325" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo.svg?cb=325" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
 
 直播
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=800&ssl=1&quality=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=800&ssl=1&quality=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=800&ssl=1&quality=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
-
-VOA快讯
-
-中国时间 16:40 2026年12月15日 星期二
-
-* 美国之音
-
-2026年11月24日 00:17
+<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=800&ssl=1&quality=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
 
 美台海关执法人员举行研讨会，合作打击跨国犯罪
 
@@ -5222,7 +5292,15 @@ VOA快讯
 
 * 复制链接 * Facebook * Twitter * WhatsApp * WhatsApp * Telegram * Line * Line * Email
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/236d7d86-351c-4ab5-e4be-08df3f2283ee_cx0_cy8_cw0_w250_r1_s.jpeg?w=800&ssl=1&quality=75" alt="Image 8: 美国国土安全调查局在X平台公布的照片显示，该机构与台湾关务署2026年11月19日至20日共同主办第20届美台反走私情资交流研讨会。"></div><p align="center"><em>Image 8: 美国国土安全调查局在X平台公布的照片显示，该机构与台湾关务署2026年11月19日至20日共同主办第20届美台反走私情资交流研讨会。</em></p>
+VOA快讯
+
+中国时间 21:38 2026年12月15日 星期二
+
+* 美国之音
+
+2026年11月24日 00:17
+
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/236d7d86-351c-4ab5-e4be-08df3f2283ee_cx0_cy8_cw0_w1023_r1_s.jpeg?w=800&ssl=1&quality=75" alt="Image 9: 美国国土安全调查局在X平台公布的照片显示，该机构与台湾关务署2026年11月19日至20日共同主办第20届美台反走私情资交流研讨会。"></div><p align="center"><em>Image 9: 美国国土安全调查局在X平台公布的照片显示，该机构与台湾关务署2026年11月19日至20日共同主办第20届美台反走私情资交流研讨会。</em></p>
 
 美国国土安全调查局在X平台公布的照片显示，该机构与台湾关务署2026年11月19日至20日共同主办第20届美台反走私情资交流研讨会。
 
@@ -5267,6 +5345,18 @@ SM
 MD
 
 LG
+
+<div align="center"><img src="https://i3.wp.com/t.co/i/adsct?w=800&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+
+<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=800&ssl=1&quality=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=800&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+
+Original text
+
+Rate this translation
+
+Your feedback will be used to help improve Google Translate
 
 
 ---
@@ -7378,27 +7468,63 @@ Your feedback will be used to help improve Google Translate
 ---
 ### 南非法官纳维·皮莱获2026年诺贝尔和平奖
 
-*2026-10-10｜美国之音*
+*2026-10-09*
 
-中国时间 9:01 2026年10月10日 星期六
+关注我们
 
-南非法官纳维·皮莱获2026年诺贝尔和平奖
+检索
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261010010408im_/https:/gdb.voanews.com/da5c7728-9f59-4ced-7930-08df13bedfec_tv_b1_w250_r1.jpg?w=800&quality=75" alt="南非法官纳维·皮莱获2026年诺贝尔和平奖"></div>
+<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-compact.svg?cb=325" alt="Image 1: site logo"></div><p align="center"><em>Image 1: site logo</em></p>
+
+<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo.svg?cb=325" alt="Image 2: site logo"></div><p align="center"><em>Image 2: site logo</em></p>
+
+直播
+
+<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=800&ssl=1&quality=75" alt="Image 3: site logo"></div><p align="center"><em>Image 3: site logo</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=800&ssl=1&quality=75" alt="Image 4: site logo"></div><p align="center"><em>Image 4: site logo</em></p>
+
+VOA快讯
+
+中国时间 21:38 2026年12月15日 星期二
+
+2026年10月10日 08:00
+
+* 美国之音
+
+Video 3
+
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/da5c7728-9f59-4ced-7930-08df13bedfec_tv_w1023_r0.jpg?w=800&ssl=1&quality=75" alt="Image 5: 南非法官纳维·皮莱获2026年诺贝尔和平奖"></div><p align="center"><em>Image 5: 南非法官纳维·皮莱获2026年诺贝尔和平奖</em></p>
+
+Video Player is loading.
+
+Current Time 0:00
+
+Loaded: 0%
+
+Duration 3:56
+
+Stream Type直播
+
+* 更换播放源 * 240p * 360p * 480p * 720p * 1080p * Auto, selected
+
+嵌入
+
+代码已经复制到剪贴板。
+
+* * *
+
+宽度 px 高度 px
+
+没有媒体可用资源
+
+下载
 
 曾任联合国人权事务高级专员及国际法院法官的纳维·皮莱(Navi Pillay)10月9日获颁诺贝尔和平奖。挪威诺贝尔委员会赞扬了她在国际法领域的贡献。
 
-台湾驻美代表处举办双十酒会，俞大㵢强调对台军售不会停止
+* 2026年12月15日
 
-黄仁勋、苏姿丰、马斯克等六位科技领袖获美国最高科学与技术创新荣誉
-
-历史学者潘东凯：卢比奥雅典演说“项庄舞剑、意在沛公” 以西方文明抗衡共产主义
-
-特朗普政府收紧美签：25万张签证被撤，一次看懂美签规则最新变化
-
-FBI逮捕中共监视赖清德之子特工 台湾政府：谴责中共跨国镇压野蛮行径
-
-標籤：每日视频新闻
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/317fce6c-8ada-433d-f2db-08df3efe22be_tv_b1_w256_r1.jpg?w=800&ssl=1&quality=75" alt="Image 6: 特习会与G20特别报道｜孔明尚(Michael Cunningham)专访"></div><p align="center"><em>Image 6: 特习会与G20特别报道｜孔明尚(Michael Cunningham)专访</em></p>
 
 
 ---
@@ -10842,17 +10968,13 @@ Your feedback will be used to help improve Google Translate
 
 *2026-12-11 18:36*
 
-Powered by Translate
-
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/googlelogo/1x/googlelogo_color_42x16dp.png?w=800&ssl=1&quality=75" alt="Image 3: Google Translate"></div><p align="center"><em>Image 3: Google Translate</em></p>
-
 下一页
 
 关闭 上一页 下一页
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/img/player-spinner.png?w=800&ssl=1&quality=75" alt="Image 4: 请稍等"></div><p align="center"><em>Image 4: 请稍等</em></p>
+<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/img/player-spinner.png?w=800&ssl=1&quality=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
 
-<div align="center"><img src="https://www.voachinese.com/a/former-us-army-soldier-sentenced-for-conspiracy-to-obtain-and-transmit-defense-information-to-the-people-s-republic-of-china-20261211/8233980.html" alt="Image 5"></div><p align="center"><em>Image 5</em></p>
+<div align="center"><img src="https://www.voachinese.com/a/former-us-army-soldier-sentenced-for-conspiracy-to-obtain-and-transmit-defense-information-to-the-people-s-republic-of-china-20261211/8233980.html" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
 
 此图片内容敏感，有些人可能会觉得反感或不安。 点击显示
 
@@ -10870,15 +10992,15 @@ Link has been copied to clipboard
 
 检索
 
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-compact.svg?cb=325" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-compact.svg?cb=325" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
 
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo.svg?cb=325" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo.svg?cb=325" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
 
 直播
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=800&ssl=1&quality=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
+<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=800&ssl=1&quality=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=800&ssl=1&quality=75" alt="Image 9: site logo"></div><p align="center"><em>Image 9: site logo</em></p>
+<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=800&ssl=1&quality=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
 
 一名前美陆军士兵因串谋获取并向中国传输国防信息被判70个月监禁
 
@@ -10888,13 +11010,13 @@ Link has been copied to clipboard
 
 VOA快讯
 
-中国时间 15:15 2026年12月15日 星期二
+中国时间 21:38 2026年12月15日 星期二
 
 * 美国之音
 
 2026年12月12日 02:36
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/18b39d75-6009-478e-805c-08decae8682a_w1023_r1_s.jpg?w=800&ssl=1&quality=75" alt="Image 10: 资料照片：台湾军方在台中举行的演习中模拟敌军入侵时使用美制“海马斯”多管火箭系统进行实弹射击。(2026年6月10日)"></div><p align="center"><em>Image 10: 资料照片：台湾军方在台中举行的演习中模拟敌军入侵时使用美制“海马斯”多管火箭系统进行实弹射击。(2026年6月10日)</em></p>
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/18b39d75-6009-478e-805c-08decae8682a_w1023_r1_s.jpg?w=800&ssl=1&quality=75" alt="Image 9: 资料照片：台湾军方在台中举行的演习中模拟敌军入侵时使用美制“海马斯”多管火箭系统进行实弹射击。(2026年6月10日)"></div><p align="center"><em>Image 9: 资料照片：台湾军方在台中举行的演习中模拟敌军入侵时使用美制“海马斯”多管火箭系统进行实弹射击。(2026年6月10日)</em></p>
 
 资料照片：台湾军方在台中举行的演习中模拟敌军入侵时使用美制“海马斯”多管火箭系统进行实弹射击。(2026年6月10日)
 
@@ -10908,7 +11030,7 @@ VOA快讯
 
 段某还将身为陆军士官的赵坚与中国的买家建立联系，促成多项交易，涉及具备加密功能的军用计算机、贴有密级标签的硬盘、与“海马斯”系统相关的文件以及其他敏感的陆军资料。
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/c69079c1-6b7e-4bff-e4e4-08df3f2283ee_w250_r1_s.png?w=800&ssl=1&quality=75" alt="Image 11: 联邦检察官公布的照片显示赵坚(音译，Jian Zhao)拍摄军事文件。"></div><p align="center"><em>Image 11: 联邦检察官公布的照片显示赵坚(音译，Jian Zhao)拍摄军事文件。</em></p>
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/c69079c1-6b7e-4bff-e4e4-08df3f2283ee_w250_r1_s.png?w=800&ssl=1&quality=75" alt="Image 10: 联邦检察官公布的照片显示赵坚(音译，Jian Zhao)拍摄军事文件。"></div><p align="center"><em>Image 10: 联邦检察官公布的照片显示赵坚(音译，Jian Zhao)拍摄军事文件。</em></p>
 
 联邦检察官公布的照片显示赵坚(音译，Jian Zhao)拍摄军事文件。
 
@@ -10956,17 +11078,9 @@ MD
 
 LG
 
-<div align="center"><img src="https://i3.wp.com/t.co/i/adsct?w=800&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://i3.wp.com/t.co/i/adsct?w=800&ssl=1&quality=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=800&ssl=1&quality=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
-
-Original text
-
-Rate this translation
-
-Your feedback will be used to help improve Google Translate
-
-<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=800&ssl=1&quality=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
+<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=800&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 
 ---
@@ -10974,9 +11088,63 @@ Your feedback will be used to help improve Google Translate
 
 *2026-12-11 18:14*
 
-伦敦 —
+Powered by Translate
 
-星期四(12月10日)国际人权日当天，在伦敦中国驻英国大使馆前，包括香港活动人士、藏人、维吾尔人和中国活动人士举行集会，参加者在路边展开写着“结束一党专政”“中国值得民主”的横幅，呼吁中国政府释放所有政治犯。
+<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/googlelogo/1x/googlelogo_color_42x16dp.png?w=800&ssl=1&quality=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
+
+下一页
+
+关闭 上一页 下一页
+
+<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/img/player-spinner.png?w=800&ssl=1&quality=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
+
+<div align="center"><img src="https://www.voachinese.com/a/uk-china-embassy-human-rights-day-rally-20261211/8233879.html" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
+
+此图片内容敏感，有些人可能会觉得反感或不安。 点击显示
+
+Print Options:
+
+* - [x] 图片 * - [x] Multimedia
+
+* - [x] Embedded Content * - [x] 评论
+
+取消 打印
+
+Link has been copied to clipboard
+
+关注我们
+
+检索
+
+<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-compact.svg?cb=325" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+
+<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo.svg?cb=325" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+
+直播
+
+<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=800&ssl=1&quality=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=800&ssl=1&quality=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
+
+“结束一党专政，中国值得民主” 国际人权日示威者在伦敦中国使馆前抗议
+
+分享
+
+* 复制链接 * Facebook * Twitter * WhatsApp * WhatsApp * Telegram * Line * Line * Email
+
+VOA快讯
+
+中国时间 21:38 2026年12月15日 星期二
+
+* 李伯安
+
+2026年12月12日 02:14
+
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/e11de3cf-b05d-4b5b-e68c-08df3f2283ee_cx10_cy9_cw83_w1023_r1_s.jpg?w=800&ssl=1&quality=75" alt="Image 9: 2026年国际人权日当天，示威者在伦敦中国驻英国大使馆对面集会。一条黄色横幅上以英文写着“释放所有政治犯”，并写有中文标语“结束一党专政”。(2026年12月10日)"></div><p align="center"><em>Image 9: 2026年国际人权日当天，示威者在伦敦中国驻英国大使馆对面集会。一条黄色横幅上以英文写着“释放所有政治犯”，并写有中文标语“结束一党专政”。(2026年12月10日)</em></p>
+
+2026年国际人权日当天，示威者在伦敦中国驻英国大使馆对面集会。一条黄色横幅上以英文写着“释放所有政治犯”，并写有中文标语“结束一党专政”。(2026年12月10日)
+
+伦敦 — 星期四(12月10日)国际人权日当天，在伦敦中国驻英国大使馆前，包括香港活动人士、藏人、维吾尔人和中国活动人士举行集会，参加者在路边展开写着“结束一党专政”“中国值得民主”的横幅，呼吁中国政府释放所有政治犯。
 
 香港自由委员会基金会(The Committee for Freedom in Hong Kong Foundation)公共事务及倡议经理Alan Dai以个人身份参加集会。他对美国之音说，作为香港人，他看重国际人权日，因为香港人、维吾尔人和藏人的权利都受到中国共产党侵害。
 
@@ -11021,3 +11189,43 @@ Your feedback will be used to help improve Google Translate
 集会前几天，美国、英国、日本和加拿大等13国于12月5日在联合国大会第三委员会发表联合声明，点名新疆的任意拘留和强迫劳动、西藏的宗教和语言文化权利，以及香港当局对海外活动人士通缉和悬赏的做法。声明还警告，中国《民族团结进步促进法》的域外适用条款可能加剧跨国镇压，并恐吓海外社群。
 
 中国常驻联合国代表团当天回应说，声明出于政治目的，相关指控毫无根据。中方称新疆、西藏等少数民族地区在人权发展方面取得进展，并称香港事务属于中国内政。
+
+打印
+
+This item is part of
+
+* #### 联合国人权事务高级专员“人权日”警告：我们的权利正面临前所未有的挑战 * #### 纪念国际人权日 美国众议院举办人权展会 * #### 英国召见中国大使，指使馆人员以电击棒威胁示威者“不可接受” * #### 美日英加等13国发表联合声明，对中国人权状况日益恶化和跨境镇压手段升级表示担忧 * #### “保护卫士”报告：中国境外干预与镇压规模持续扩大；多国议员指“侨联”为中共白手套
+
+关闭
+
+* 关注我们
+
+* * * * * * * * * *
+
+* 网上服务
+
+* 卫星信息
+
+* 其他信息
+
+中国时间
+
+XS
+
+SM
+
+MD
+
+LG
+
+<div align="center"><img src="https://i3.wp.com/t.co/i/adsct?w=800&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=800&ssl=1&quality=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+
+Original text
+
+Rate this translation
+
+Your feedback will be used to help improve Google Translate
+
+<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=800&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>

@@ -68,17 +68,17 @@
 
 
 ---
-### 阿塔夫先生在尼亚美受到尼日尔共和国总统接见
+### 两国总统在合作领域作出的所有承诺均已落实
 
-*2026-12-14*
+*2026-12-15*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F786ce96ab803eb6750d989b3ffcaf761.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www.aps.dz/cn/assets/article/45ef959d80a6fdcb58a5712d54f1d4fb.webp?w=800&ssl=1&quality=75"></div>
 
-阿塔夫先生在尼亚美受到尼日尔共和国总统接见
+两国总统在合作领域作出的所有承诺均已落实
 
-2026年十二月14日 周一 19:51
+2026年十二月15日 周二 10:08
 
-阿尔及尔——阿尔及利亚国务部长兼外交部长、海外侨民事务及非洲事务部长艾哈迈德·阿塔夫（Ahmed Attaf）周一在尼亚美受到尼日尔共和国总统、国家元首阿卜杜拉赫曼·蒂亚尼陆军上将（Abdourahamane Tiani）的接见。此次会晤是在他以共和国总统阿卜杜勒马吉德·特本特使身份对这个友好邻国进行正式访问期间举行的。阿尔及利亚外交部在一份声明中公布了这一消息。
+尼亚美—— 阿尔及利亚国务部长兼外交、海外侨民和非洲事务部长艾哈迈德·阿塔夫（Ahmed Attaf）周一在尼亚美表示，阿尔及利亚共和国总统阿卜杜勒-马吉德·特本（Abdelmadjid Tebboune）与尼日尔总统阿卜杜拉哈马内·蒂亚尼（Abdourahamane Tiani）将军在合作领域作出的所有承诺均已得到落实。
 
 
 ---

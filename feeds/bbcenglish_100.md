@@ -1,6 +1,6 @@
 ### Millions of drivers face possible payment delays after car finance compensation scheme axed
 
-*2026-12-15 11:52*
+*2026-12-15 13:32*
 
 An estimated 19 million complaints are affected with the average payout to drivers expected to be around £829 per mis-sold agreement.
 
@@ -22,19 +22,27 @@ Former PM Boris Johnson has criticised Burnham for saying Britain does not seek 
 
 
 ---
-### Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20
+### Russia and Ukraine to swap 3,000 prisoners in largest exchange of war
 
-*2026-12-15 10:24*
+*2026-12-15 13:18*
 
-The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miami.
+The exchange will take place in Belarus on Tuesday and Wednesday, after the swap was agreed during talks in Abu Dhabi last month.
 
 
 ---
-### 'Some of them I do not like': Trump on G20 leaders
+### Three people injured after planes clip tails at JFK airport in New York
 
-*2026-12-15 07:42*
+*2026-12-15 12:51*
 
-Donald Trump hosted a banquet and Mar-a-Lago in Palm Beach, Florida on Monday night, attended by G20 leaders and prominent business leaders.
+Authorities say three people received minor injuries and that the airport is running as normal.
+
+
+---
+### Clare Balding named as new Desert Island Discs presenter
+
+*2026-12-15 13:04*
+
+The presenter will take over from Lauren Laverne, who recently stepped down, in the new year.
 
 
 ---
@@ -46,14 +54,6 @@ A police officer used a stun gun on a 70-year-old woman, causing a fallout that 
 
 
 ---
-### Clare Balding named as new Desert Island Discs presenter
-
-*2026-12-15 12:33*
-
-The presenter will take over from Lauren Laverne, who recently stepped down, in the new year.
-
-
----
 ### 'We've lived the same stories,' Gisèle Pelicot tells Joanne Young as they meet for the first time
 
 *2026-12-14 18:03*
@@ -62,7 +62,7 @@ The two women, brought together in Paris by BBC Newsnight, discuss why they spok
 
 
 ---
-### Nurses and midwives warned off snooping patient records
+### Nurses and midwives warned against snooping on patient records
 
 *2026-12-15 11:00*
 
@@ -72,7 +72,7 @@ Accessing patient records inappropriately will be a formal breach of ethical cod
 ---
 ### Dangerous AI incident could be weeks away, warns PM
 
-*2026-12-15 10:49*
+*2026-12-15 13:21*
 
 Andy Burnham made the comments after meeting AI bosses on the sidelines of the G20 summit in Miami.
 
@@ -80,17 +80,9 @@ Andy Burnham made the comments after meeting AI bosses on the sidelines of the G
 ---
 ### Man found guilty of murdering friend whose body was found in freezer
 
-*2026-12-15 12:34*
+*2026-12-15 13:13*
 
 George Gordon, 65, killed Delia McInerney in April 2023, days before she was due to move to abroad.
-
-
----
-### Billionaire Warren Buffett leaves millions for longtime employees
-
-*2026-12-15 12:06*
-
-The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.
 
 
 ---
@@ -158,17 +150,17 @@ The workers became trapped after a blast inside a coal mine in India's West Beng
 
 
 ---
-### Pay growth fails to outstrip price rises for first time in more than three years
+### Sainsbury's hit by data breach as spate of cyber incidents continues
 
-*2026-12-15 08:44*
+*2026-12-15 13:07*
 
-Growth in regular earnings slowed to 3.4% in the three months to October and was unchanged once the impact of inflation is taken into account.
+Names, phone numbers, email and home addresses are thought to have been infiltrated by criminals targeting its Food to Order website.
 
 
 ---
 ### UK 2030 electric vehicle sales target to be cut by government
 
-*2026-12-15 09:31*
+*2026-12-15 13:31*
 
 New petrol or diesel cars are due to be phased out by 2030 and by 2035 all new cars must be zero emission.
 
@@ -190,11 +182,11 @@ Birds and rivers feature on the first overhaul of the pan-European currency that
 
 
 ---
-### Equality body says it will not take action against Greens over 'Zionism is racism' motion
+### Billionaire Warren Buffett leaves millions for longtime employees
 
-*2026-12-15 09:32*
+*2026-12-15 12:06*
 
-The Equality and Human Rights Commission say the party has taken steps to prevent discrimination.
+The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.
 
 
 ---
@@ -222,11 +214,11 @@ How did poison get into the drinks of a couple killed in Vietnam? Sian Eleri inv
 
 
 ---
-### Hull's winning streak is longest in Premier League - and sums up its unpredictability
+### 'Liability' Fernandes among those who should not be at Man Utd - Rooney
 
-*2026-12-14 23:10*
+*2026-12-15 12:55*
 
-Taking away Premier League leaders Arsenal, England's top flight has rarely been more unpredictable. But why?
+Former Manchester United forward Wayne Rooney says captain Bruno Fernandes, Marcus Rashford, Luke Shaw and Harry Maguire should not still be at the club.
 
 
 ---
@@ -238,27 +230,27 @@ England Test coach Stephen Fleming says "the foundations have been rocked" by bi
 
 
 ---
+### Fury-Joshua watched by 21m - fewer than Paul-Joshua fight
+
+*2026-12-15 13:19*
+
+Anthony Joshua's victory against Tyson Fury draws a global audience of nearly 21m and a UK audience of 7.6m, according to Netflix.
+
+
+---
+### Hull's winning streak is longest in Premier League - and sums up its unpredictability
+
+*2026-12-14 23:10*
+
+Taking away Premier League leaders Arsenal, England's top flight has rarely been more unpredictable. But why?
+
+
+---
 ### The weird and wonderful phenomenon of 'positionless' players
 
 *2026-12-15 07:03*
 
 BBC Sport aims to highlight the weird and wonderful phenomenon of 'positionless' players and the thinking behind this approach.
-
-
----
-### Players claim £182m in lost earnings from LIV Golf
-
-*2026-12-15 09:35*
-
-A host of golfers, including Bryson DeChambeau and Dustin Johnson, as well as a number of companies, are claiming lost earnings of about $345m (£269m) as part of LIV Golf's bankruptcy proceedings.
-
-
----
-### Cushing leading candidate to become Arsenal head coach
-
-*2026-12-15 12:29*
-
-Nick Cushing is the leading candidate to become Arsenal Women head coach.
 
 
 ---

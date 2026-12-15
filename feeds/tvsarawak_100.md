@@ -182,85 +182,91 @@ Katanya, pendedahan kepada kepelbagaian budaya serantau mampu membantu pelajar m
 
 
 ---
-### Pili bomba jauh, kebakaran sukar dipadam
+### Dewan Negara: Gaji minimum RM2,000 mulai Jun 2027, lebih 4 juta pekerja terima manfaat
 
-*2026-12-14 12:51｜TVS*
+*2026-12-15 05:20｜更新：2026-12-15 06:46｜Ali Toupan Rajalee*
 
-BINTULU, 14 Dis: Kedudukan pili bomba kira-kira tiga kilometer dari lokasi kejadian menyukarkan operasi memadam kebakaran di tapak pembuangan tandan sawit di Ladang Suburmas, hari ini. Keadaan itu menyebabkan operasi pemadaman tidak dapat dilakukan secara berterusan, dengan hanya kira-kira 30 peratus kawasan kebakaran berjaya dipadamkan dan dikawal.
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/DSC_1664-scaled-e1797311877974.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-10-4.png&q=75"></div>
+KUALA LUMPUR, 15 Dis: Kerajaan menjangkakan lebih empat juta pekerja mendapat manfaat menerusi kenaikan kadar gaji minimum daripada RM1,700 kepada RM2,000 sebulan yang akan berkuat kuasa mulai Jun 2027.
 
-Keadaan itu menyebabkan operasi pemadaman tidak dapat dilakukan secara berterusan, dengan hanya kira-kira 30 peratus kawasan kebakaran berjaya dipadamkan dan dikawal.
+Timbalan Menteri Sumber Manusia, Datuk Khairul Firdaus Akbar Khan berkata, kajian semula Perintah Gaji Minimum (PGM) 2024 mendapati kos tiga keperluan asas utama isi rumah iaitu makanan, kediaman dan pengangkutan menunjukkan peningkatan.
 
-Menurut kenyataan Pusat Gerakan Operasi (PGO) Jabatan Bomba dan Penyelamat Malaysia (JBPM) Sarawak, pihaknya menerima panggilan kecemasan berhubung kejadian itu pada jam 12.06 tengah hari.
+“Kerajaan komited memperkukuh kuasa beli rakyat menerusi kenaikan gaji minimum ini sebagai langkah proaktif dalam mendepani cabaran kos sara hidup.
 
-“Pasukan dari Balai Bomba dan Penyelamat (BBP) Samalaju tiba di lokasi tujuh minit kemudian, iaitu pada jam 12.13 tengah hari, selepas menempuh perjalanan kira-kira enam kilometer.
+“Bagaimanapun, kenaikan harga barangan bukan disebabkan oleh kenaikan gaji semata-mata, sebaliknya turut dipengaruhi faktor global, geopolitik dunia serta nilai mata wang,” katanya di Dewan Negara, hari ini.
 
-“Kebakaran melibatkan tapak pembuangan tandan sawit di kawasan ladang seluas kira-kira 0.4 hektar,” menurut kenyataan itu.
+Beliau menjawab soalan Senator Datuk Seri Mohamad Zaini Salleh berkaitan keberkesanan pelaksanaan kadar gaji minimum dalam membantu pekerja menghadapi peningkatan kos sara hidup.
 
-Operasi pemadaman dijalankan menggunakan satu aliran hos sepanjang 300 kaki dengan dua pancutan nozel melalui pam jentera, selain bantuan sebuah pam terapung yang menggunakan sumber air terbuka.
+Mengulas kebimbangan kenaikan gaji minimum menyebabkan lonjakan harga barang,Khairul Firdaus berkata dapatan kajian menunjukkan struktur makroekonomi negara kekal berdaya tahan dan stabil.
 
-Bagaimanapun, keadaan tapak pembuangan tandan sawit serta jarak pili bomba yang jauh menyebabkan bekalan air tidak dapat disalurkan secara berterusan bagi menyokong operasi pemadaman.
+Tambahnya, pelaksanaan Sistem Upah yang Dikaitkan dengan Produktiviti (PLWS) dan Dasar Gaji Progresif (DGP) turut berfungsi sebagai pelengkap kepada dasar gaji minimum sedia ada.
 
-Bagi menghalang api daripada terus merebak, pihak bomba turut mengarahkan pihak pengurusan Suburmas membina parit penghadang api ( firebreak ) menggunakan jengkaut.
+Dalam aspek penguatkuasaan, beliau berkata Jabatan Tenaga Kerja (JTK) akan meneruskan pemeriksaan berkanun di premis pekerjaan.
 
-Operasi pemadaman ditangguhkan pada jam 5.30 petang atas faktor keselamatan anggota bomba dan jentera selepas mengambil kira keadaan di lokasi kejadian.
-
-Seramai lima anggota BBP Samalaju bersama sebuah jentera Fire Rescue Tender (FRT) terlibat dalam operasi berkenaan.-TVS
+“Ini bagi memastikan pematuhan majikan, dengan kegagalan berbuat demikian boleh dikenakan denda sehingga RM10,000 bagi setiap pekerja,” katanya. – TVS
 
 
 ---
-### Polis Indonesia tumpaskan dua sindiket dadah, rampas aset RM1.02 bilion
+### Rolland berikrar tunaikan amanah rakyat Meluan
 
-*2026-12-14 12:54｜TVS*
+*2026-12-15 01:28｜TVS*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FIMG_4254.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-5-2.jpg?w=800&ssl=1&quality=75"></div>
 
-JAKARTA, 14 Dis: Polis Indonesia berjaya menumpaskan dua sindiket pengedaran dadah utama yang mencatatkan transaksi kewangan keseluruhan berjumlah Rp4.52 trilion (kira-kira RM1.02 bilion), selain menahan 30 individu dan merampas pelbagai aset yang dipercayai berkaitan kegiatan pengubahan wang haram.
+JULAU, 15 Dis: Mandat baharu yang diberikan rakyat menjadi pemangkin kepada Dato Rolland Duat Jubin untuk terus mempergiat usaha pembangunan dan meningkatkan kesejahteraan penduduk di DUN Meluan.
 
-Ketua Polis Indonesia, Jeneral Suyudi Ario Seto berkata, kedua-dua sindiket yang beroperasi di wilayah Jawa Timur dan Kalimantan Timur itu dipercayai membangunkan rangkaian pengedaran dadah serta pengurusan kewangan secara sistematik sejak beberapa tahun lalu.
+Ahli Dewan Undangan Negeri (ADUN) Meluan itu berkata, kepercayaan yang diberikan itu menjadi dorongan untuk beliau terus memperkukuh agenda pembangunan serta meningkatkan kesejahteraan rakyat.
 
-“Ini merupakan ciri-ciri ketua sindiket dadah berskala besar, berbeza dengan kurier yang ditangkap ketika membawa dadah,” katanya pada sidang media di Ibu Pejabat Polis Indonesia di sini, hari ini.
+Beliau turut merakamkan penghargaan kepada pengundi N.48 Meluan yang sekali lagi memberikan sokongan kepada beliau dan Gabungan Parti Sarawak (GPS).
 
-Beliau berkata, sebahagian besar dadah dipercayai telah diedarkan, manakala hasil kegiatan haram berkenaan ditukar kepada pelbagai bentuk aset bagi menyembunyikan sumber kewangan sindiket.
+“Saya mewakili GPS dan seluruh keluarga mengucapkan ribuan terima kasih kepada rakyat Meluan kerana sekali lagi memberi kepercayaan dan mandat kepada saya untuk terus menerajui pembangunan kawasan ini.
 
-Menurut Suyudi, hasil siasatan turut mengesan kemungkinan hubungan kedua-dua sindiket dengan pembekal dadah dari Malaysia.
+“Keputusan rakyat memberikan kemenangan kepada GPS membuktikan pilihan dan penilaian mereka terhadap kepimpinan yang dipilih,” katanya ketika dihubungi hari ini.
 
-Beliau mengesahkan seorang warga Malaysia yang dikenal pasti menggunakan inisial G dipercayai bertindak sebagai pembekal dadah jenis syabu kepada sindiket yang beroperasi di Jawa Timur.
+Menurutnya, usaha membangunkan Meluan memerlukan komitmen berterusan dan kerjasama semua pihak bagi memastikan manfaat pembangunan dapat dinikmati seluruh penduduk.
 
-Selain itu, siasatan turut menunjukkan kemungkinan wujud penglibatan anggota polis dalam kegiatan pengedaran dadah berkenaan.
+Katanya, pelbagai pendekatan dan inisiatif akan terus diperkasakan bagi memastikan perancangan pembangunan kawasan itu dapat dilaksanakan dengan lancar.
 
-Dalam sidang media itu, polis turut mempamerkan suspek yang ditahan termasuk individu yang didakwa sebagai ketua sindiket dadah di Kalimantan Timur bersama pelbagai aset yang dirampas.
+“Saya juga amat menghargai kerjasama semua pihak yang selama ini membantu menjayakan pelbagai agenda pembangunan dan berjanji akan melaksanakan amanah diberikan dengan penuh tanggungjawab,” katanya.
 
-Suspek daripada kedua-dua sindiket berdepan hukuman berat termasuk hukuman mati atau penjara seumur hidup mengikut undang-undang narkotik Indonesia, selain pertuduhan berkaitan pengubahan wang haram.-TVS
+Pada PRU Sarawak ke-13, Rolland berjaya mempertahankan kerusi DUN Meluan dengan majoriti 1,628 undi. -TVS
 
 
 ---
-### APMM rampas 1.36 tan minyak masak, dua lelaki ditahan
+### Andmesh, bunga api 10 minit gegarkan Sarawak Countdown 2027
 
-*2026-12-14 13:18｜TVS*
+*2026-12-15 05:17｜TVS*
 
-LAHAD DATU, 14 Dis: Agensi Penguatkuasaan Maritim Malaysia (APMM) berjaya mematahkan cubaan menyeludup 1.36 tan minyak masak paket selepas memintas sebuah bot pam yang dinaiki dua lelaki warga Filipina di perairan Tunku, Felda Sahabat, awal pagi tadi. Pengarah Maritim Zon Lahad Datu, Komander Maritim Dzulfikhar Ali berkata, bot berkenaan dikesan kira-kira jam 4.10 pagi hasil maklumat risikan ketika anggota APMM menjalankan rondaan menerusi Ops Sejahtera 1/2022 dan Ops Tiris 4.0.
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-12-4.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-84.jpg&q=75"></div>
+KUCHING, 15 Dis: Penyanyi popular Indonesia, Andmesh Kamaleng bakal menjadi antara tarikan utama Sarawak Countdown 2027 apabila tampil menghiburkan orang ramai secara percuma di Tebingan Kuching pada 31 Disember ini.
 
-Pengarah Maritim Zon Lahad Datu, Komander Maritim Dzulfikhar Ali berkata, bot berkenaan dikesan kira-kira jam 4.10 pagi hasil maklumat risikan ketika anggota APMM menjalankan rondaan menerusi Ops Sejahtera 1/2022 dan Ops Tiris 4.0.
+Sambutan ambang tahun baharu itu turut dimeriahkan dengan pertunjukan bunga api selama 10 minit serta persembahan dron tepat pada tengah malam.
 
-Menurutnya, bot yang dikesan kira-kira 1.24 batu nautika di selatan Kampung Sahabat itu bertindak memecut ke arah daratan sebaik menyedari kehadiran bot ronda APMM.
+Menteri Pelancongan, Industri Kreatif dan Seni Persembahan Sarawak, Dato Sri Abdul Karim Rahman Hamzah berkata, keputusan membawa kembali penyanyi itu ke Sarawak mengambil kira popularitinya dalam kalangan peminat tempatan serta sambutan menggalakkan terhadap konsertnya sebelum ini.
 
-Bagaimanapun, pasukan penguat kuasa berjaya memintas bot terbabit kira-kira 20 minit kemudian pada kedudukan 1.2 batu nautika di selatan kampung berkenaan.
+“Sebelum ini, beliau pernah mengadakan konsert di Stadium Perpaduan dengan semua tiket habis dijual. Saya sendiri hadir dan persembahannya sangat menghiburkan.
 
-“Pemeriksaan mendapati bot itu membawa muatan sebanyak 1,360 kilogram minyak masak paket seberat satu kilogram berjenama Mawar yang dipercayai cuba diseludup.
+“Saya fikir itu juga antara sebab kita membawanya kembali untuk orang ramai. Jika sebelum ini konsertnya berbayar, kali ini orang ramai khususnya rakyat Sarawak berpeluang menyaksikannya secara percuma,” katanya pada sidang media Sarawak Countdown 2027 di sini, hari ini.
 
-“Dua lelaki warga Filipina berusia 30 dan 39 tahun yang berada di dalam bot turut ditahan selepas gagal mengemukakan dokumen pengenalan diri yang sah,” katanya dalam kenyataan hari ini.
+Selain Andmesh, sambutan bertemakan ‘Let’s Celebrate’ itu turut menampilkan penyanyi popular tanah air, Hael Husaini, Adira dan Noh Salleh.
 
-Dzulfikhar berkata, pemeriksaan lanjut mendapati bot yang dilengkapi dua enjin pam itu tidak mempunyai nombor pendaftaran.
+Barisan artis tempatan turut diberi peluang berkongsi pentas menerusi persembahan diiringi Simfoni Orkestra Negeri Sarawak (SONS) Big Band.
 
-Nilai keseluruhan rampasan termasuk bot, dua enjin dan muatan minyak masak dianggarkan berjumlah RM15,000.
+Sambutan itu turut mengetengahkan bakat muda daripada Kelas Bimbingan Seni Majlis Seni Sarawak dan Junior SONS sebagai sebahagian usaha melahirkan pelapis industri kreatif negeri.
 
-Kedua-dua suspek bersama barang rampasan kemudian dibawa ke Jeti Pangkalan Maritim Felda Sahabat sebelum diserahkan kepada pegawai penyiasat Maritim Zon Lahad Datu untuk tindakan lanjut.
+Abdul Karim berkata, acara yang berlangsung dari jam 3 petang hingga 1.30 pagi itu dibahagikan kepada tiga segmen, iaitu prapersembahan, acara rasmi dan persembahan selepas tengah malam.
 
-Kes disiasat mengikut Akta Kawalan Bekalan 1961 dan Akta Imigresen 1959/63.-TVS
+Segmen rasmi bermula jam 10 malam dengan persembahan pembukaan khas serta tayangan video terbitan Unit Komunikasi Awam Sarawak (UKAS), sebelum kemuncaknya menerusi pertunjukan bunga api dan dron tepat tengah malam.
+
+Yang di-Pertua Negeri Sarawak, Tun Pehin Sri Dr Wan Junaidi Tuanku Jaafar dan Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg turut dijadualkan menghadiri sambutan berkenaan.
+
+Menurut Abdul Karim, penganjuran acara tahunan itu juga diharap dapat menarik lebih ramai pelancong dari negara jiran, khususnya Indonesia, untuk berkunjung ke Sarawak.
+
+“Saya masih ingat tahun lalu, selama tiga hari pada 29, 30 dan 31 Disember berlaku kesesakan di pintu masuk sempadan Tebedu dan Lundu apabila ramai pengunjung dari Indonesia mahu memasuki Sarawak.
+
+“Kita berharap acara ini dapat menggalakkan lebih ramai pengunjung, terutama dari negara jiran, datang ke Kuching, meneroka tarikan di Sarawak serta mengenali kekayaan budaya, layanan mesra dan kreativiti masyarakat kita,” katanya.
 
 
 ---
@@ -400,63 +406,11 @@ Kes disiasat mengikut Akta Kawalan Bekalan 1961 dan Akta Imigresen 1959/63.-TVS
 
 
 ---
-### Rolland berikrar tunaikan amanah rakyat Meluan
-
-*2026-12-15 01:28｜TVS*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-5-2.jpg&q=75"></div>
-
-JULAU, 15 Dis: Mandat baharu yang diberikan rakyat menjadi pemangkin kepada Dato Rolland Duat Jubin untuk terus mempergiat usaha pembangunan dan meningkatkan kesejahteraan penduduk di DUN Meluan.
-
-Ahli Dewan Undangan Negeri (ADUN) Meluan itu berkata, kepercayaan yang diberikan itu menjadi dorongan untuk beliau terus memperkukuh agenda pembangunan serta meningkatkan kesejahteraan rakyat.
-
-Beliau turut merakamkan penghargaan kepada pengundi N.48 Meluan yang sekali lagi memberikan sokongan kepada beliau dan Gabungan Parti Sarawak (GPS).
-
-“Saya mewakili GPS dan seluruh keluarga mengucapkan ribuan terima kasih kepada rakyat Meluan kerana sekali lagi memberi kepercayaan dan mandat kepada saya untuk terus menerajui pembangunan kawasan ini.
-
-“Keputusan rakyat memberikan kemenangan kepada GPS membuktikan pilihan dan penilaian mereka terhadap kepimpinan yang dipilih,” katanya ketika dihubungi hari ini.
-
-Menurutnya, usaha membangunkan Meluan memerlukan komitmen berterusan dan kerjasama semua pihak bagi memastikan manfaat pembangunan dapat dinikmati seluruh penduduk.
-
-Katanya, pelbagai pendekatan dan inisiatif akan terus diperkasakan bagi memastikan perancangan pembangunan kawasan itu dapat dilaksanakan dengan lancar.
-
-“Saya juga amat menghargai kerjasama semua pihak yang selama ini membantu menjayakan pelbagai agenda pembangunan dan berjanji akan melaksanakan amanah diberikan dengan penuh tanggungjawab,” katanya.
-
-Pada PRU Sarawak ke-13, Rolland berjaya mempertahankan kerusi DUN Meluan dengan majoriti 1,628 undi. -TVS
-
-
----
-### Dewan Negara: Gaji minimum RM2,000 mulai Jun 2027, lebih 4 juta pekerja terima manfaat
-
-*2026-12-15 05:20｜更新：2026-12-15 06:46｜Ali Toupan Rajalee*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FDSC_1664-scaled-e1797311877974.jpg&q=75"></div>
-
-KUALA LUMPUR, 15 Dis: Kerajaan menjangkakan lebih empat juta pekerja mendapat manfaat menerusi kenaikan kadar gaji minimum daripada RM1,700 kepada RM2,000 sebulan yang akan berkuat kuasa mulai Jun 2027.
-
-Timbalan Menteri Sumber Manusia, Datuk Khairul Firdaus Akbar Khan berkata, kajian semula Perintah Gaji Minimum (PGM) 2024 mendapati kos tiga keperluan asas utama isi rumah iaitu makanan, kediaman dan pengangkutan menunjukkan peningkatan.
-
-“Kerajaan komited memperkukuh kuasa beli rakyat menerusi kenaikan gaji minimum ini sebagai langkah proaktif dalam mendepani cabaran kos sara hidup.
-
-“Bagaimanapun, kenaikan harga barangan bukan disebabkan oleh kenaikan gaji semata-mata, sebaliknya turut dipengaruhi faktor global, geopolitik dunia serta nilai mata wang,” katanya di Dewan Negara, hari ini.
-
-Beliau menjawab soalan Senator Datuk Seri Mohamad Zaini Salleh berkaitan keberkesanan pelaksanaan kadar gaji minimum dalam membantu pekerja menghadapi peningkatan kos sara hidup.
-
-Mengulas kebimbangan kenaikan gaji minimum menyebabkan lonjakan harga barang,Khairul Firdaus berkata dapatan kajian menunjukkan struktur makroekonomi negara kekal berdaya tahan dan stabil.
-
-Tambahnya, pelaksanaan Sistem Upah yang Dikaitkan dengan Produktiviti (PLWS) dan Dasar Gaji Progresif (DGP) turut berfungsi sebagai pelengkap kepada dasar gaji minimum sedia ada.
-
-Dalam aspek penguatkuasaan, beliau berkata Jabatan Tenaga Kerja (JTK) akan meneruskan pemeriksaan berkanun di premis pekerjaan.
-
-“Ini bagi memastikan pematuhan majikan, dengan kegagalan berbuat demikian boleh dikenakan denda sehingga RM10,000 bagi setiap pekerja,” katanya. – TVS
-
-
----
 ### 砂今年料迎480万游客 古晋跨年酒店订满
 
 *2026-12-15 08:17｜Siaw Yan*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-14-2.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-14-2.png?w=800&ssl=1&quality=75"></div>
 
 （古晋15日讯）受中东冲突及旅游成本上涨影响，砂拉越今年截至年底的游客入境人次预计介于470万至480万，略低于去年。
 
@@ -486,7 +440,7 @@ Dalam aspek penguatkuasaan, beliau berkata Jabatan Tenaga Kerja (JTK) akan mener
 
 *2026-12-15 04:21｜Siaw Yan*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-14-at-20.21.50.jpeg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-14-at-20.21.50.jpeg?w=800&ssl=1&quality=75"></div>
 
 （八打灵再也15日讯）首相拿督斯里安华呼吁人民秉持相互理解及尊重的精神，尊重不同种族与宗教之间的差异，共同维护社会和谐。
 
@@ -514,7 +468,7 @@ Dalam aspek penguatkuasaan, beliau berkata Jabatan Tenaga Kerja (JTK) akan mener
 
 *2026-12-15 04:11｜Jeeridyne*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FAFP__20261210__E26W3NQ__v1__MidRes__UkraineRussiaConflictWarChristmas.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/AFP__20261210__E26W3NQ__v1__MidRes__UkraineRussiaConflictWarChristmas.jpg?w=800&ssl=1&quality=75"></div>
 
 （莫斯科15日讯）俄罗斯国防部周一宣布，俄军将在圣诞节、新年及东正教圣诞节期间，分三个阶段实施停火，每阶段为期48小时。
 
@@ -544,7 +498,7 @@ Dalam aspek penguatkuasaan, beliau berkata Jabatan Tenaga Kerja (JTK) akan mener
 
 *2026-12-15 04:04｜Siaw Yan*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2024%2F07%2FPIXX-20240718-ENVATO-PEMANDU.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2024/07/PIXX-20240718-ENVATO-PEMANDU.jpg?w=800&ssl=1&quality=75"></div>
 
 （古晋15日讯）政府促请大马零工经济理事会（MyGig）在2027年4月前，敲定电召车及外送服务领域最低收费标准的落实方案，获得北马电召车司机协会（NeHDA）的欢迎。
 
@@ -570,7 +524,7 @@ Dalam aspek penguatkuasaan, beliau berkata Jabatan Tenaga Kerja (JTK) akan mener
 
 *2026-12-15 03:55｜Siaw Yan*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-6-2.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-6-2.jpg?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡15日讯）大马零工经济理事会（MyGig）受指示在2027年4月前，审视零工经济从业者的福利诉求，包括电召车司机和外送员，并提出后续行动方案。
 
