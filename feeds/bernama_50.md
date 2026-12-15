@@ -2,7 +2,7 @@
 
 *2026-12-15 14:51｜BERNAMA*
 
-<div align="center"><img src="https://web14.bernama.com/storage/photos/d2660a5cdc027738bfcb88ad15626b4f6b20e33b20dec"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/d2660a5cdc027738bfcb88ad15626b4f6b20e33b20dec?w=800&ssl=1&quality=75"></div>
 
 （布城15日马新社讯）政府放眼最迟在2027年第2次国会会议前，完成4项治理改革议程，包括将首相任期限制在10年，以及律政司与检控官职能分离。
 
@@ -28,7 +28,7 @@
 
 其他优先事项包括涉及高教机构的第二阶段反霸凌法令修正案、2027年验尸官法案、煽动法令相关的法律倡议，以及2027年法律改革委员会法案。
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/a286738aff223e8cd5e18e4efd32dedf6b20c32bd6b7d-medium?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/d2fbe98f4a961540d2e8e132777e667d6b20c7c0bbbc5-medium?w=800&ssl=1&quality=75"></div>
 
 標籤：政府放眼明年完成4项治理改革·阿莎丽娜：成立特工队推进改革、news malaysia
 
@@ -140,6 +140,38 @@ PHB亏损逐年收窄至910万·安华：预计明
 
 
 ---
+### 砂拉越新内阁仍在评估中· 料跨年庆典前两三天宣誓
+
+*2026-12-15 15:36｜BERNAMA*
+
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/0448a25968c2bb44e28ee3c3a904b3a06b20ed766c16d?w=800&ssl=1&quality=75"></div>
+
+（古晋15日马新社讯）砂拉越总理丹斯里阿邦佐哈里指出，新内阁阵容仍在评估中，需要经过审慎考虑后才能作出最终决定。
+
+他说，他需要时间考虑此事，毕竟州政府有5年时间履行职责。
+
+“请给我一些时间（做决定），因为我们必须履行未来5年的职责，所以我需要先考虑清楚。”
+
+他今日出席国家人口及家庭发展局（LPPKN）砂拉越家庭中心开幕仪式后，向记者这么说。
+
+由阿邦佐哈里领导的砂拉越政党联盟在上周六举行的第13届砂拉越州选举中取得压倒性胜利，阿邦佐哈里隔天宣誓就任砂拉越总理。
+
+针对牛麻区候任州议员安益查纳提出会面要求，阿邦佐哈里说，他对此无异议。
+
+“如果他想见面，随时欢迎。没有问题，我的大门永远敞开。”
+
+安益查纳在州选举中以独立人士身分竞选及获胜，击败砂盟及砂拉越达雅党候选人。
+
+此外，砂盟宣传主任拿督斯里阿都卡林指出，砂拉越新内阁预计在本月杪宣誓就职，仪式料在2027年跨年庆典前两三天举行。
+
+他在2027年跨年倒计时活动新闻发布会上说，阿邦佐哈里在州选举中获得新委托后，目前仍在筹组新内阁。
+
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/d2fbe98f4a961540d2e8e132777e667d6b20c7c0bbbc5-medium?w=800&ssl=1&quality=75"></div>
+
+標籤：砂拉越新内阁仍在评估中· 料跨年庆典前两三天宣誓、news malaysia
+
+
+---
 ### 大马明年4月办耶路撒冷国际会议·外长：避免巴勒斯坦课题被遗忘
 
 *2026-12-15 12:55｜BERNAMA*
@@ -170,8 +202,6 @@ PHB亏损逐年收窄至910万·安华：预计明
 
 他说，政府此前通过战略合作机制，动用巴勒斯坦人民人道主义信托基金（AKRP）于2023年及2024年期间筹集的款项，已拨出9600万令吉用于相关援助工作，合作伙伴包括国际红十字会与红新月会联合会，以及善行行动（Ops Ihsan）旗下的非政府组织联盟。
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/a286738aff223e8cd5e18e4efd32dedf6b20c32bd6b7d-medium?w=800&ssl=1&quality=75"></div>
-
 標籤：大马明年4月办耶路撒冷国际会议·外长：避免巴勒斯坦课题被遗忘、news malaysia
 
 
@@ -200,13 +230,11 @@ PHB亏损逐年收窄至910万·安华：预计明
 
 RelatedNews Recommended
 
+NetBox Labs 获得 8,500 万美元 C 轮融资，助力企业应对 Ai 发展带来的网络管理挑战，吸引了 Lead Edge Capital 等多家实力雄厚的战略投资者参与投资
+
+砂拉越新内阁仍在评估中· 料跨年庆典前两三天宣誓
+
 政府放眼明年完成4项治理改革·阿莎丽娜：成立特工队推进改革
-
-大马明年4月办耶路撒冷国际会议·外长：避免巴勒斯坦课题被遗忘
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/a286738aff223e8cd5e18e4efd32dedf6b20c32bd6b7d-medium?w=800&ssl=1&quality=75"></div>
-
-【黄金投资案】16人到反洗黑钱办公室录供助查
 
 標籤：空军基地运毒案：主谋料明天押返大马、news malaysia
 
@@ -216,7 +244,7 @@ RelatedNews Recommended
 
 *2026-12-15 14:46｜BERNAMA*
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/a286738aff223e8cd5e18e4efd32dedf6b20c32bd6b7d?w=800&ssl=1&quality=1"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/a286738aff223e8cd5e18e4efd32dedf6b20c32bd6b7d?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡15日马新社讯）16人包括6名女子今天在位于敦拉萨路的反洗黑钱办公室录供，以协助调查斯里士曼丹（Sri Semantan）黄金投资案。
 
@@ -268,9 +296,11 @@ RelatedNews Recommended
 
 RelatedNews Recommended
 
-政府放眼明年完成4项治理改革·阿莎丽娜：成立特工队推进改革
+NetBox Labs 获得 8,500 万美元 C 轮融资，助力企业应对 Ai 发展带来的网络管理挑战，吸引了 Lead Edge Capital 等多家实力雄厚的战略投资者参与投资
 
-大马明年4月办耶路撒冷国际会议·外长：避免巴勒斯坦课题被遗忘
+砂拉越新内阁仍在评估中· 料跨年庆典前两三天宣誓
+
+政府放眼明年完成4项治理改革·阿莎丽娜：成立特工队推进改革
 
 標籤：尤斯尼受委第20任海军司令 · 任期于明年1月18日生效、news malaysia
 
@@ -282,7 +312,7 @@ RelatedNews Recommended
 
 陆兆福：争取拨款购置列车 · 冀半年内改善电动火车服务
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F9a17d85e07549976e7060c11f5b8fc4263edeb87b0e02&q=60"></div>
+<div align="center"><img src="https://web14.bernama.com/storage/photos/9a17d85e07549976e7060c11f5b8fc4263edeb87b0e02"></div>
 
 （吉隆坡14日马新社讯）交通部将争取额外拨款解决电动火车服务问题，放眼乘客可在3至6个月内感受到服务获改善。
 
@@ -298,9 +328,11 @@ RelatedNews Recommended
 
 RelatedNews Recommended
 
-政府放眼明年完成4项治理改革·阿莎丽娜：成立特工队推进改革
+NetBox Labs 获得 8,500 万美元 C 轮融资，助力企业应对 Ai 发展带来的网络管理挑战，吸引了 Lead Edge Capital 等多家实力雄厚的战略投资者参与投资
 
-大马明年4月办耶路撒冷国际会议·外长：避免巴勒斯坦课题被遗忘
+砂拉越新内阁仍在评估中· 料跨年庆典前两三天宣誓
+
+政府放眼明年完成4项治理改革·阿莎丽娜：成立特工队推进改革
 
 標籤：陆兆福：争取拨款购置列车 · 冀半年内改善电动火车服务、news malaysia
 
@@ -312,7 +344,7 @@ RelatedNews Recommended
 
 安华：基设老化用水需求增加 · 促联邦各州携手加强水务管理
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F40e7f2b0a2b2c8dfb325af429d800aa16b1fc0cf52f7e&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/40e7f2b0a2b2c8dfb325af429d800aa16b1fc0cf52f7e?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡14日马新社讯）首相拿督斯里安华敦促联邦政府与州政府同心协力克服水务管理挑战，不受繁文缛节或管辖权限的限制，从而确保尽快解决融资和执行方面的问题。
 
@@ -326,9 +358,11 @@ RelatedNews Recommended
 
 RelatedNews Recommended
 
-政府放眼明年完成4项治理改革·阿莎丽娜：成立特工队推进改革
+NetBox Labs 获得 8,500 万美元 C 轮融资，助力企业应对 Ai 发展带来的网络管理挑战，吸引了 Lead Edge Capital 等多家实力雄厚的战略投资者参与投资
 
-大马明年4月办耶路撒冷国际会议·外长：避免巴勒斯坦课题被遗忘
+砂拉越新内阁仍在评估中· 料跨年庆典前两三天宣誓
+
+政府放眼明年完成4项治理改革·阿莎丽娜：成立特工队推进改革
 
 標籤：安华：基设老化用水需求增加 · 促联邦各州携手加强水务管理、news malaysia
 
@@ -340,7 +374,7 @@ RelatedNews Recommended
 
 关税局11个月侦破6505宗走私案 · 起获
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ff6b01d17f5b33fad217fb2ea674bd04364b79ab223715&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/f6b01d17f5b33fad217fb2ea674bd04364b79ab223715?w=800&ssl=1&quality=75"></div>
 
 （布城14日马新社讯）在今年1月至11月期间，大马皇家关税局录得6505宗走私及逃税案，查获物品包括税款总值高达27亿3000万令吉。
 
@@ -389,36 +423,6 @@ RelatedNews Recommended
 1967年马新社法令（780法令）规定，监管理事会主席由国家元首委任，按惯例由高庭法官出任，以保障该理事会的独立性和透明度，确保马新社始终遵循成立宗旨和原则。
 
 標籤：马新社监管理事会：新主席拉惹阿末听取业务汇报、news malaysia
-
-
----
-### 明年执法津贴增至300令吉 · 逾4千陆交局执法人员受惠
-
-*2026-12-14 17:37｜BERNAMA*
-
-明年执法津贴增至300令吉 · 逾4千陆交局执法人员受惠
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/341871109c63a60689b065be6f18f4da685d04051483f?w=800&ssl=1&quality=75"></div>
-
-（布城14日马新社讯）从明年1月开始，超过4000名陆路交通局执法官员及人员的每月执法津贴，将从200令吉调高至300令吉。
-
-陆交局总监拿督艾迪法德里今天发文告说，该局感谢首相宣布调高津贴，并指此举措反映政府肯定执法人员在履行交通执法职责时展现的敬业和奉献精神，以及责任感。
-
-“这项肯定为陆交局全体人员注入强心针，激励他们继续加强执法成效，并秉持廉正、专业及问责精神提升服务传递质量。
-
-他指出，陆交局也致力于继续加强该局的职能及责任，确保人民遵守交通法律，并提高道路安全水平，维护人民的利益及福祉。
-
-首相拿督斯里安华昨天宣布，符合资格的执法官员及人员，其执法激励金将从每月200令吉调高至300令吉，明年起生效。
-
-他说，该措施涉及执法官员及人员，包括约5000名陆交局人员、4000名移民局人员及2500名内贸部人员。
-
-RelatedNews Recommended
-
-政府放眼明年完成4项治理改革·阿莎丽娜：成立特工队推进改革
-
-大马明年4月办耶路撒冷国际会议·外长：避免巴勒斯坦课题被遗忘
-
-標籤：明年执法津贴增至300令吉 · 逾4千陆交局执法人员受惠、news malaysia
 
 
 ---
@@ -490,9 +494,11 @@ RelatedNews Recommended
 
 RelatedNews Recommended
 
-政府放眼明年完成4项治理改革·阿莎丽娜：成立特工队推进改革
+NetBox Labs 获得 8,500 万美元 C 轮融资，助力企业应对 Ai 发展带来的网络管理挑战，吸引了 Lead Edge Capital 等多家实力雄厚的战略投资者参与投资
 
-大马明年4月办耶路撒冷国际会议·外长：避免巴勒斯坦课题被遗忘
+砂拉越新内阁仍在评估中· 料跨年庆典前两三天宣誓
+
+政府放眼明年完成4项治理改革·阿莎丽娜：成立特工队推进改革
 
 標籤：加拿大前总理马丁逝世 · 安华缅怀挚友及其贡献、news malaysia
 
@@ -514,9 +520,11 @@ RelatedNews Recommended
 
 RelatedNews Recommended
 
-政府放眼明年完成4项治理改革·阿莎丽娜：成立特工队推进改革
+NetBox Labs 获得 8,500 万美元 C 轮融资，助力企业应对 Ai 发展带来的网络管理挑战，吸引了 Lead Edge Capital 等多家实力雄厚的战略投资者参与投资
 
-大马明年4月办耶路撒冷国际会议·外长：避免巴勒斯坦课题被遗忘
+砂拉越新内阁仍在评估中· 料跨年庆典前两三天宣誓
+
+政府放眼明年完成4项治理改革·阿莎丽娜：成立特工队推进改革
 
 標籤：用户反映Meta旗下平台故障·Whatsapp面子书IG受影响、news malaysia
 
@@ -600,11 +608,63 @@ RelatedNews Recommended
 
 
 ---
+### NetBox Labs 获得 8,500 万美元 C 轮融资，助力企业应对 Ai 发展带来的网络管理挑战，吸引了 Lead Edge Capital 等多家实力雄厚的战略投资者参与投资
+
+*2026-12-15 15:48｜BERNAMA*
+
+NetBox Labs 获得 8,500 万美元 C 轮融资，
+
+随着 AI 对网络和数据中心的需求日益增加，新一轮战略投资将进一步推动基础设施智能化与自动化发展
+
+纽约, Dec 15 (Bernama) -- 用于建模和管理网络及数据中心的开源平台 NetBox 的开发公司 NetBox Labs 今日宣布，已完成超过 8,500 万美元的 C 轮融资，本轮融资由 Lead Edge Capital 领投。 新加入的战略投资方包括 Grafana Labs、SE Ventures（由 Schneider Electric 支持）、Comcast Ventures、Wipro Ventures 及 Cisco Investments。 现有投资方 IBM Ventures、Notable Capital 和 Sorenson Capital 也参与了本轮融资，使公司的累计融资总额达到 1.4 亿美元。
+
+此次融资正值 AI 对支撑全球经济运行的基础设施带来前所未有的压力之际。 随着网络规模不断扩大、互联程度日益加深，任何一处配置错误都可能产生连锁反应，进而影响企业和消费者日常依赖的各类服务。 与此同时，企业和云服务提供商正在高速扩建数据中心、增加网络连接，其团队却难以实时跟进。 然而，目前大多数基础设施仍依赖电子表格和各种彼此割裂的工具进行管理，许多变更仍需人工完成。 NetBox Labs 为运维人员提供统一、准确的技术环境记录，全面呈现每一台设备、每一条连接及其依赖关系；同时提供基于这些数据构建的自动化工具和 AI 智能体，使其能够直接依据这些记录执行操作，并通过必要的变更治理机制，确保自动化和 AI 技术能够帮助企业在安全状态下扩大规模。
+
+此次融资恰逢 Gartner® 预测全球 IT 支出到 2030 年将超过 8.9 万亿美元之际*。
+
+NetBox Labs 联合创始人兼首席执行官 Kris Beevers 表示：“网络和基础设施现代化升级应当成为企业董事会的优先议题。 每一个 AI 模型、每一笔银行转账，以及每一项在线服务，都离不开网络和数据中心的支持，而这些基础设施正变得越发庞大且复杂。 面对 AI 驱动的‘补丁末日’ (patchpocalypse)，运维团队已经难以招架。他们迫切需要一个统一、可信的数据记录系统，以梳理日益复杂、分布广泛的网络与基础设施，因为企业自身及其客户所依赖的业务都建立在这些基础之上。 Grafana Labs、SE Ventures（由 Schneider Electric 支持）、Comcast Ventures、Wipro、IBM Ventures 和 Cisco Investments 等机构纷纷投资同一家公司，这充分说明，无论是在数据中心、企业网络，还是关键基础设施环境中，准确掌握基础设施的实际状况已经变得至关重要。 这笔融资将帮助我们为每一支网络和基础设施团队提供清晰、全面的视角，同时赋予他们相应的自动化能力和 AI 智能体，使其能够大规模执行相关操作。”
+
+NetBox Labs 在企业市场与 AI 基础设施领域的快速增长
+
+自 2025 年 7 月宣布完成 B 轮融资以来，NetBox Labs 实现了惊人的业务增长。 随着基础设施智能平台的推出，以及业务向 AI 数据中心市场拓展，自上轮融资以来，公司年度经常性收入 (ARR) 增长近 400%，客户数量增至此前的两倍以上，NetBox Cloud 的部署数量也达到数千个。
+
+NetBox Labs 曾帮助 Arm 将数据中心接入所需时间缩短 92%；其客户还包括 CoreWeave、JPMorgan Chase 及 Kaiser Permanente。 目前全球 90% 的领先新型云服务提供商都在使用 NetBox，预计到 2030 年，NetBox Labs 平台将为新增的 100 吉瓦数据中心容量提供支持。
+
+公司将利用本轮融资进一步拓展其基础设施智能平台、扩大商业业务规模、加大对 NetBox 开源社区的投入，并拓展全球合作伙伴网络
+
+本轮战略投资方包括开源智能体可观测性领域的领先企业 Grafana Labs、由能源技术领导者 Schneider Electric 支持的 SE Ventures、在 AI 领域积极布局的基础设施企业 Cisco 的旗下投资机构 Cisco Investments、企业技术与 AI 巨头 IBM、全球媒体与科技公司 Comcast 旗下的风险投资机构 Comcast Ventures，以及全球系统集成商 Wipro，充分体现了 NetBox Labs 在整个技术基础设施行业中的广泛影响力。
+
+推动公司业务增长的，是两大趋势的叠加：一方面，AI 发展带动数据中心投资激增；另一方面，企业迫切希望实现复杂网络和基础设施环境的现代化升级与自动化管理，以应对不断变化的工作负载和安全风险所带来的巨大压力。 依托 NetBox 广泛的市场应用基础，NetBox Labs 平台不仅简化了网络和数据中心的管理，还让大规模智能体自动化成为可能。
+
+本轮融资由 Lead Edge Capital 领投。Lead Edge Capital 是一家管理规模达 90 亿美元的成长型股权投资公司，投资组合涵盖 Grafana Labs、Databricks、ClickHouse 和 Spotify 等全球知名品牌。
+
+Lead Edge Capital 创始人兼管理合伙人 Mitchell Green 表示：“从企业网络到当今正在建设的​大多数大型 AI 数据中心，NetBox 已经得到了广泛应用。 当我们联系 NetBox 社区中的客户和合作伙伴进行调研时，所得到的反馈之积极，在我们以往评调研过的企业中名列前茅。 人们认可他们的产品；而随着企业不断升级网络并启用新的基础设施，准确了解系统中究竟运行着什么，以及各部分之间如何相互连接，变得比以往任何时候都更加重要。 本轮融资汇聚了如此高水准的投资方，也充分说明了业界对 Kris 及其团队所打造的产品和业务给予了多高的重视。”
+
+本轮融资还获得了早期投资者 Notable Capital 和 Sorenson Capital 的持续支持。 Notable Capital 管理合伙人兼 Vercel、HashiCorp、Anthropic 和 Slack 的投资人 Glenn Solomon 表示：“NetBox Labs 团队正在攻克当今技术基础设施领域最棘手的难题，并以极快的速度打造一家具有划时代意义的公司。 我们自其成立之初就一直坚定支持这支团队，如今在这一关键发展节点，我们非常高兴能够继续为其提供支持。”
+
+如需了解更多有关 NetBox Labs 的信息，请访问 Netboxlabs.com 。
+
+*Gartner：到 2030 年全球 IT 支出将超过 8.9 万亿美元：各国概况 (IT Spending to Top $8.9 Trillion by 2030: Country Profiles)，2026 年 9 月 15 日， Amarendra
+
+Gartner 是 Gartner, Inc. 和/或其附属公司的商标。
+
+NetBox Labs 致力于简化全球最严苛的技术环境中整个基础设施生命周期的管理方式。 作为 NetBox 的商业化运营方，NetBox Labs 依托这一十余年来深受全球逾 10,000 家组织信赖的开源基础设施记录系统，为人类团队和 AI 智能体简化基础设施的采购、建模、部署与管理流程。Arm、CoreWeave、JPMorgan Chase、及 Kaiser Permanente 等头部企业均依托 NetBox Labs 管理对其业务至关重要的网络与基础设施。
+
+NetBox Labs 总部位于纽约市，已获得来自 Lead Edge Capital、Notable Capital、NGP、Flybridge、Deviation Capital 和 Sorenson Capital 的投资支持，以及 Grafana Labs、SE Ventures（由 Schneider Electric 支持）、Comcast Ventures、Wipro Ventures、IBM Ventures 和 Cisco Investments 的战略投资。 访问 netboxlabs.com 。
+
+媒体联系方式：Rhiannon Pacheco，NetBox Labs press@netboxlabs.com
+
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/d2fbe98f4a961540d2e8e132777e667d6b20c7c0bbbc5-medium?w=800&ssl=1&quality=75"></div>
+
+標籤：NetBox Labs 获得 8、500 万美元 C 轮融资、助力企业应对 Ai 发展带来的网络管理挑战、吸引了 Lead Edge Capital 等多家实力雄厚的战略投资者参与投资、news malaysia
+
+
+---
 ### 安华拉赫蒙敲定合作方向 · 冀明上半年落实议定事项
 
 *2026-12-11 12:54｜BERNAMA*
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/2337327f5e27e3ecae231eed3d7793ad6b1b7f5df3ee1?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F2337327f5e27e3ecae231eed3d7793ad6b1b7f5df3ee1&q=75"></div>
 
 （布城11日马新社讯）塔吉克斯坦有意在伊斯兰金融、数码经济、互联互通、培训及高等教育交流方面，扩大与马来西亚的合作。
 
@@ -634,7 +694,7 @@ RelatedNews Recommended
 
 *2026-12-11 10:28｜BERNAMA*
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/63f74ae6740f97943f10fe2be5f9f3d96b1b5fc004477?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F63f74ae6740f97943f10fe2be5f9f3d96b1b5fc004477&q=75"></div>
 
 （布城11日马新社讯）首相拿督斯里安华今日在首相署，与塔吉克斯坦总统拉赫蒙举行四眼会谈。
 
@@ -664,7 +724,7 @@ RelatedNews Recommended
 
 *2026-12-10 15:50｜BERNAMA*
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/f4546bbaf74bc1612c9f3fbbc8854f2c6b1a59c4d0a85?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ff4546bbaf74bc1612c9f3fbbc8854f2c6b1a59c4d0a85&q=75"></div>
 
 （亚罗士打10日马新社讯）鉴于慕达农业发展局（MADA）管辖范围的限制，加上有必要保护国家稻田，政府原则上同意研究开放吉打亚罗士打周边更多土地，供住宅及工业发展用途。
 
@@ -698,7 +758,7 @@ RelatedNews Recommended
 
 *2026-12-10 12:38｜BERNAMA*
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/72544f073a030aebbce248f64e5c88c362b7ed5911e52?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F72544f073a030aebbce248f64e5c88c362b7ed5911e52&q=75"></div>
 
 （布城10日马新社讯）经济部长阿克玛指出，马来西亚不能安于半导体业的现有优势，反而必须进一步巩固在产业链中的地位，包括自主研发晶片，以应对国际产业竞争。
 
@@ -744,7 +804,7 @@ RelatedNews Recommended
 
 第二财长：SJKP自2008年批近13万份申请
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/9c98be7104b2e81d2e59ec8fc8c763e7649a65a73fe3f?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F9c98be7104b2e81d2e59ec8fc8c763e7649a65a73fe3f&q=75"></div>
 
 （吉隆坡9日马新社讯）房屋信贷担保计划（SJKP）自2008年开始运作以来，截至今年10月已在全国批准近13万份房屋融资申请，总额达318亿3000万令吉。
 
@@ -782,7 +842,7 @@ RelatedNews Recommended
 
 *2026-12-09 16:04｜BERNAMA*
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/58348c96414a0906b2ccdc9567647b425eda0418e0b40?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F58348c96414a0906b2ccdc9567647b425eda0418e0b40&q=75"></div>
 
 （吉隆坡9日马新社讯）在2022年至今年9月期间，于投资、贸易及工业部和大马投资发展局（MIDA）监管下的制造业项目，一共创造33万9741个就业机会。
 
@@ -806,7 +866,7 @@ RelatedNews Recommended
 
 *2026-12-09 14:55｜BERNAMA*
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/5517b346cd4040a8c2f347d5c216c7796b18fb495fd6d?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5517b346cd4040a8c2f347d5c216c7796b18fb495fd6d&q=75"></div>
 
 （吉隆坡9日马新社讯）大马投资发展局（MIDA）主席东姑扎富睿说，美国对英伟达（Nvidia）晶片及服务器落实的许可要求，预计不会对大马半导体业产生任何短期影响。
 
@@ -872,7 +932,7 @@ RelatedNews Recommended
 
 *2026-12-11 18:07｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F57860f39b70a24208234dd8ec3af7f746b1b9eaa0d750&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/57860f39b70a24208234dd8ec3af7f746b1b9eaa0d750?w=800&ssl=1&quality=75"></div>
 
 （布城11日马新社讯）马来西亚同意支持塔吉克斯坦的提议，以参与开发该国自由经济区内的工业园及贸易物流枢纽，并在杜尚别设立贸易商行，从而加强双边经济合作。
 
@@ -912,7 +972,7 @@ RelatedNews Recommended
 
 *2026-12-12 09:14｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F27f7537133035338c831683bb0f420276b1b805098f92&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/27f7537133035338c831683bb0f420276b1b805098f92?w=800&ssl=1&quality=75"></div>
 
 （布城11日马新社讯）马来西亚与塔吉克斯坦秉持坚定且有原则的共同立场，谴责以色列每日在加沙和巴勒斯坦的暴行。
 
@@ -938,7 +998,7 @@ RelatedNews Recommended
 
 *2026-12-11 12:47｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fbc1df181d6000309e7ea15a0cc5878fc6b1b7dd9309c0&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/bc1df181d6000309e7ea15a0cc5878fc6b1b7dd9309c0?w=800&ssl=1&quality=75"></div>
 
 （布城11日马新社讯）首相拿督斯里安华应塔吉克斯坦总统拉赫蒙邀请，计划于明年初报聘塔吉克斯坦，这将是马来西亚首相首次出访该国。
 
@@ -974,7 +1034,7 @@ RelatedNews Recommended
 
 *2026-12-10 15:20｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F2578b962d7b36fad8538a85ad6adda415e896ac15b01e&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/2578b962d7b36fad8538a85ad6adda415e896ac15b01e?w=800&ssl=1&quality=75"></div>
 
 （峇株巴辖10日马新社讯）随着周二发生沙巴拿笃丹绒峇都（Tanjung Batu）沿海地区遭7名菲律宾籍持械分子闯入被捕事件，马来西亚武装部队已加强我国海域的巡逻和安全管制。
 
@@ -1002,7 +1062,7 @@ RelatedNews Recommended
 
 *2026-12-08 13:20｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F56751c987394c553f3933a313daa55d06b1793aa2b415&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/56751c987394c553f3933a313daa55d06b1793aa2b415?w=800&ssl=1&quality=75"></div>
 
 （曼谷8日马新社讯）首相拿督斯里安华与泰国首相阿努廷今日重申，双方致力于加强双边合作，重点是将现有关系转化为惠及两国人民的切实利益。
 
@@ -1066,9 +1126,11 @@ SOURCE: Dorsett Kai Tak, Hong Kong --BERNAMA
 
 RelatedNews Recommended
 
-政府放眼明年完成4项治理改革·阿莎丽娜：成立特工队推进改革
+NetBox Labs 获得 8,500 万美元 C 轮融资，助力企业应对 Ai 发展带来的网络管理挑战，吸引了 Lead Edge Capital 等多家实力雄厚的战略投资者参与投资
 
-大马明年4月办耶路撒冷国际会议·外长：避免巴勒斯坦课题被遗忘
+砂拉越新内阁仍在评估中· 料跨年庆典前两三天宣誓
+
+政府放眼明年完成4项治理改革·阿莎丽娜：成立特工队推进改革
 
 標籤：香港启德帝盛酒店荣获2025 香港环境卓越大奖铜奖、news malaysia
 
@@ -1106,9 +1168,11 @@ SOURCE: Space42 PLC --BERNAMA
 
 RelatedNews Recommended
 
-政府放眼明年完成4项治理改革·阿莎丽娜：成立特工队推进改革
+NetBox Labs 获得 8,500 万美元 C 轮融资，助力企业应对 Ai 发展带来的网络管理挑战，吸引了 Lead Edge Capital 等多家实力雄厚的战略投资者参与投资
 
-大马明年4月办耶路撒冷国际会议·外长：避免巴勒斯坦课题被遗忘
+砂拉越新内阁仍在评估中· 料跨年庆典前两三天宣誓
+
+政府放眼明年完成4项治理改革·阿莎丽娜：成立特工队推进改革
 
 標籤：Space42 与 Viasat 携手成立 Equatys、news malaysia
 
@@ -1152,9 +1216,11 @@ SOURCE: Denodo Technologies Inc. (“Denodo”)
 
 RelatedNews Recommended
 
-政府放眼明年完成4项治理改革·阿莎丽娜：成立特工队推进改革
+NetBox Labs 获得 8,500 万美元 C 轮融资，助力企业应对 Ai 发展带来的网络管理挑战，吸引了 Lead Edge Capital 等多家实力雄厚的战略投资者参与投资
 
-大马明年4月办耶路撒冷国际会议·外长：避免巴勒斯坦课题被遗忘
+砂拉越新内阁仍在评估中· 料跨年庆典前两三天宣誓
+
+政府放眼明年完成4项治理改革·阿莎丽娜：成立特工队推进改革
 
 標籤：news malaysia
 
@@ -1301,47 +1367,3 @@ Amazon Leo 是 Amazon 的低地球轨道卫星网络。其使命是为现有网�
 本公告所附照片可通过以下链接获取： http://www.globenewswire.com/NewsRoom/AttachmentNg/72d9b084-f23c-483e-a34c-2eb208d754f2
 
 標籤：SPACE42 与 Amazon Leo 在阿联酋推出低地球轨道宽带服务、news malaysia
-
-
----
-### Quest Software 推动新一代身份安全发展，65% 的企业认为非人类身份是最大威胁
-
-*2026-12-08 16:53｜BERNAMA*
-
-Quest Software 推动新一代身份安全发展
-
-得克萨斯州奥斯汀, Dec 8 (Bernama) -- 身份安全领域领军企业 Quest Software 今日宣布，为其 Security Management Platform 推出四项全新创新，旨在应对网络安全领域最严峻的挑战之一：身份韧性。新功能包括 AD Lockdown，可在 Active Directory 遭到恶意更改前予以阻止；Attack Narrative，可用通俗易懂的语言还原针对身份的攻击过程，加快调查；Secure Replay，可恢复可信的运行状态，同时避免重新引入攻击者所做的更改；Guardian Exposure Management，可帮助组织发现隐蔽的身份风险。这些功能在同一平台上协同运行，帮助组织更快地从检测推进到干净恢复。
-
-随着 AI 智能体、服务账户及其他非人类身份不断增多，传统的身份管理与安全工具已难以应对这一变化。 Quest Security Labs 第四次开展的年度 《2027 年 ITDR 现状研究》（State of ITDR 2027） 发现，65% 的组织认为非人类身份是其最难应对的身份安全挑战，而仅有 37% 的组织非常有把握在遭遇网络攻击后完全恢复身份基础设施。
-
-这些创新共同帮助组织持续发现身份暴露、防范身份失陷、加快响应并有把握地完成恢复，从而在 Microsoft 混合环境中形成更具韧性的身份安全做法。
-
-“近期发生的服务中断表明，一个关键系统出现故障，短时间内就可能扰乱数千家组织，”Quest Software 首席执行官 Tim Page 表示， “身份系统或许是所有控制系统中影响最深远的一个。身份失陷时，企业必须阻止攻击、恢复信任，让业务重新运转。当今的 AI 威胁需要专为身份安全与韧性打造的解决方案，这正是我们构建 Quest Security Management Platform 的原因。”
-
-Quest Security Management Platform 是业界面向 Microsoft Active Directory 和 Entra ID 的功能最全面的身份威胁检测与响应（ITDR）平台，与 NIST 网络安全框架保持一致。Quest 帮助组织增强运营韧性，应对日益复杂的、以身份为目标的攻击。此次发布标志着 Quest 进一步加大对面向 Microsoft 的解决方案的投入。Quest 近期 获 Microsoft 认可，从 4,500 家公司中脱颖而出，成为其年度合作伙伴奖的入围者 。随着 Active Directory 和 Entra ID 对安全与韧性愈发关键，Microsoft 对 Quest 的认可让客户确信，他们正与值得信赖的合作伙伴协作。
-
-全新 Identity Defense 增强功能帮助组织更快阻止攻击
-
-Quest 还发布了 全新 Identity Defense 功能 ，可在攻击蔓延前将其阻止，并在攻击发生时加快调查。AD Lockdown 可在更改发生前阻断常见的 Active Directory 攻击手法，包括注册恶意域控制器（DCShadow）、滥用目录复制功能（DCSync）和削弱账户加密强度（Kerberoasting）。一旦攻击突破防线，Attack Narrative 会自动根据审计事件，用通俗易懂的语言说明攻击经过，识别恶意更改，并帮助加快恢复。
-
-“Quest AI 通过自动检测异常登录模式，帮助我们改进了身份安全工作，使我们能够更快应对潜在威胁，”DATAGROUP 的 IT 顾问 Alexander Hammer 表示， “Quest 持续让复杂的身份安全挑战更易于理解和应对。”
-
-全新恢复创新 帮助组织弥补恢复准备中的关键缺口
-
-Quest 还宣布扩展 Secure Replay——Quest Security Management Platform 推出的最重要的恢复创新之一 。使用原生恢复工具或企业备份工具时，每次恢复都必须作出取舍：回滚到干净的备份，丢失数天的实际工作成果；或者恢复到最新状态，承担攻击者随之卷土重来的风险。
-
-Gartner 于 2026 年 10 月警告称：“攻击者往往会在环境中潜伏数周甚至数月，修改配置并植入恶意软件，导致干净的恢复点更难确定，也动摇了传统的 RTO/RPO 假设。”1 Secure Replay 将 Active Directory 恢复至攻击前最干净的恢复点，重新应用自该恢复点以来的所有合法更改，并排除攻击者所做的更改。Secure Replay 应对了 Gartner 强调的一项挑战：“恶意更改往往在事件被发现前数周或数月就已发生，因此，恢复工作应在利用备份数据的同时掌握相关更改，并纳入威胁调查和恢复验证流程。”2
-
-“恢复仍是网络安全领域最大的短板之一，”Quest Software 产品副总裁 Rakesh Shah 表示， “Secure Replay 与 Attack Narrative 使用相同的身份数据，因此在需要恢复时，平台已经知道哪些更改是恶意的。客户可以通过一套连贯的流程完成从检测到恢复的全过程，减少所需工具和人工操作，同时避免在各个环节浪费时间。”
-
-全新 Quest Guardian Exposure Management 服务帮助组织发现并消除隐蔽的身份风险
-
-为帮助组织落地这些功能，Quest 还将托管服务从恢复拓展至预防。在 近期推出的 Quest Guardian Managed Recovery Service 基础上，Quest 又推出了全新的年度订阅服务 Quest Guardian Exposure Management。该服务面向 Active Directory 和 Entra ID 环境，将依托 Quest Identity Defense 和 Quest Identity Insights 提供支持的持续自动化身份评估，与每月一次的专家审查相结合。该服务评估人类身份、非人类身份及受支持的智能体身份，并在每月面向高管的报告中将这些身份与 MITRE ATT&CK 框架进行映射，同时提供整改指引。客户可直接向 Quest 购买该服务，也可通过 Quest 合作伙伴购买，包括以自有品牌贴牌提供该服务的合作伙伴。
-
-“如果连某个身份的存在都不知道，就无从保护它，”Shah 表示， “AI 智能体、服务账户和遗留权限叠加，在几乎每家企业中都造成了安全盲区。Exposure Management 帮助组织在攻击者利用这些隐蔽的访问路径之前发现并消除它们。”
-
-此次产品发布恰逢 Quest Security Labs 发布年度《2027 年 ITDR 现状研究》。研究发现，目前已有 66% 的组织建立了 ITDR 实践体系，高于去年的 57%。尽管取得了进展，仍有 65% 的组织表示，非人类身份是其身份基础设施中最难监控或保护的部分；目前仅有 46% 的组织使用自动化威胁响应功能；73% 的组织每年进行身份恢复测试的次数不足两次。只有 37% 的组织表示，非常有把握在遭遇勒索软件攻击后完全恢复身份系统。
-
-研究结果进一步表明，行业正日益将重心转向身份韧性：安全负责人不仅要检测威胁，还必须持续了解身份风险暴露情况、遏制安全失陷，并在预防措施失效时恢复可信的业务运行。
-
-標籤：Quest Software 推动新一代身份安全发展、65% 的企业认为非人类身份是最大威胁、news malaysia

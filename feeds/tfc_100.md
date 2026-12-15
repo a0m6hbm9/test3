@@ -250,11 +250,11 @@
 ---
 ### 【徵才】台灣事實查核中心編務部門誠徵長期工讀生一名
 
-*2026-12-11 08:50｜更新：2026-12-11 08:53｜esther5*
+*2026-12-11 08:50｜更新：2026-12-15 07:28｜esther5*
 
 我們在找這樣的人： 1. 大學部與研究所在學生或應屆畢業生，傳播相關科系優先 2.對傳播、新聞、事實查核，以及社群平台生態感興趣 3.積極主動、善於溝通，流暢的文字架構能力 工作內容： 1.整理民眾回傳的傳言，回報與初步查核。 2.回覆讀者訊息。 3.協助彙整事實查核報告資料
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F05%2F%E3%80%90%E5%BE%B5%E6%89%8D%E8%B3%87%E8%A8%8A%E3%80%91-%E9%95%B7%E6%9C%9F%E5%AE%A2%E6%9C%8D%E5%B7%A5%E8%AE%80%E7%94%9F.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F157451-0.png&q=75"></div>
 
 1. 大學部與研究所在學生或應屆畢業生，傳播相關科系優先
 

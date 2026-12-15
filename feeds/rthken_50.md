@@ -1,3 +1,23 @@
+### 'Strait of Hormuz remains perilous for shipping'
+
+*2026-12-15 15:24*
+
+added by RTHK
+
+'Strait of Hormuz remains perilous for shipping'
+
+2026-12-15 HKT 15:24
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881599_1_20261215152431.jpg?w=800&ssl=1&quality=75" alt="John Denholm (third left) says the Strait of Hormuz has become more dangerous than it was during the summer. Photo: RTHK"></div>
+
+John Denholm (third left) says the Strait of Hormuz has become more dangerous than it was during the summer. Photo: RTHK
+
+The number of incidents affecting ships along the Strait of Hormuz has increased despite the recent ease of overall tensions in the Middle East, according to the International Chamber of Shipping (ICS). ICS chairman John Denholm on Tuesday said the situation for traffic through the Bab el-Mandeb – the strait at the mouth of the Red Rea – had improved, even though the Hormuz strait had become more dangerous than it had been during the summer. "Against that, Bab el-Mandeb has really opened up. I think unless you’re one of the nationalities that the Houthis are targeting, it’s pretty safe for you to go through Bab el-Mandeb, and we are seeing a huge amount of increased traffic going through the Suez Canal again, which is effectively that artery returning to normality,” he said. “I think Hormuz hasn’t become easier, but actually Bab el-Mandeb has become easier. That has a huge impact on reducing the amount of tonne miles [that ships need to sail] and increasing the efficiency of shipping.” He expressed hope there would be a peaceful resolution to the war that broke out in February, when US and Israeli forces attacked Iran, adding that the conflict has put sea farers and the marine environment at risk. Separately, Denholm expects Hong Kong to take on a new role in leading the green revolution and decarbonisation within the shipping sector due to its ability to supply green fuel to vessels. It comes as the government is working to turn the city into a high-quality green maritime fuel bunkering and trading centre. It aims to establish five green shipping and energy corridors by 2030 as unveiled in its inaugural five-year plan. “Availability of fuels is one of the big impediments to decarbonisation,” Denholm said. “Through China’s development of hydrogen, in bulk and in volume, Hong Kong is going to be one of the few places, one of the leaders in producing modern green fuels, and that is therefore going to be central to the revolution in decarbonisation.” He described the SAR as "strategically, ideally placed on the mouth of a great river with a great seaport on the main trade route", which will go from strength to strength under the government's support for the shipping sector.
+
+Edited by Tony Sabine
+
+
+---
 ### eClass system goes offline after 'malicious attack'
 
 *2026-12-15 13:47*
@@ -12,7 +32,7 @@ eClass system goes offline after 'malicious attack'
 
 An online photo shows a school laying out in a message to readers the reasons the eClass system is unavailable.
 
-An online electronic learning and school administration platform used by institutions and parents has suffered abnormal connectivity problems, with some campuses issuing notices to say the system is having issues on Tuesday. Some parents who tried to log in on Tuesday morning were unable to do so, getting instead screen messages stating that the server could not be connected and to try again later. One school posted a notice on its website saying the eClass system had a security problem. The notice said a malicious attack was found on Monday and that, after further investigation and a risk assessment, more time was needed for security checks and related work in order to safeguard school systems and data. The school said it would switch to paper-based roll calls instead of using the system. Other schools also told parents that the system was down and would be suspended for the whole of Tuesday.
+An online electronic learning and school administration platform used by institutions and parents has suffered abnormal connectivity problems, with some campuses issuing notices to say the system is having issues on Tuesday. Some parents who tried to log in on Tuesday morning were unable to do so, getting instead screen messages stating that the server could not be connected and to try again later. One school posted a notice on its website saying the eClass system had a security problem. The notice said a malicious attack was found on Monday and that, after further investigation and a risk assessment, more time was needed for security checks and related work in order to safeguard school systems and data. The school said it would switch to paper-based roll calls instead of using the system. Other schools also told parents that the system was down and would be suspended for the whole of Tuesday. In response, the Education Bureau said it was highly concerned about the outage, saying it had immediately reached out to the software developer to find out the latest progress. It also urged the supplier to carry out a thorough and full investigation of the security loopholes and to report to as well as seek help from government departments immediately when necessary. The platform is a commercial service provided by a private organisation that is procured and used by schools according to their own needs, it said. The bureau said it is maintaining close communication with schools, reminding them to take urgent measures to plug security loopholes and to activate school-based contingency mechanisms, flexibly using other channels to keep in touch with parents and handle daily school affairs, and to make flexible arrangements where necessary.
 
 Edited by Edmond Fong
 
@@ -68,7 +88,7 @@ Cyberattack hits supply chain for Woolworths
 
 2026-12-15 HKT 13:10
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881591_1_20261215124958.jpg?w=800&ssl=1&quality=70" alt="Shelves that are usually laden with products are almost barren at a Woolworths supermarket in Melbourne. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881591_1_20261215124958.jpg?w=800&ssl=1&quality=75" alt="Shelves that are usually laden with products are almost barren at a Woolworths supermarket in Melbourne. Photo: Reuters"></div>
 
 Shelves that are usually laden with products are almost barren at a Woolworths supermarket in Melbourne. Photo: Reuters
 
@@ -987,27 +1007,5 @@ Former Canadian PM Paul Martin dies at 88
 Martin was one of the key figures in the move to create the Group of 20 nations in 1999. File photo: Reuters
 
 Former Canadian Prime Minister Paul Martin, who eliminated the country’s federal deficit as finance minister and helped create the Group of 20, has died. He was 88. Martin died of natural causes at 2.30 pm ET on Sunday, surrounded by his family, said Lucie Santoro, a spokesperson for the Martin Family Initiative, a non-profit organisation founded by the former prime minister. "With deep sadness, we wish to confirm the passing of our father, Canada's twenty-first prime minister," a statement from his family said. "Together, we said our goodbyes as a family alongside our mother Sheila, his loved and loving wife of 61 years," it said. A private ceremony will be held for the family and public arrangements will be shared in due course, the statement said. Martin succeeded fellow Liberal Jean Chrétien in December 2003 after a feud that divided their party. He served just over two years as prime minister, and his government legalised same-sex marriage nationwide in 2005. As finance minister, Martin took on a federal deficit that stood at nearly 6 percent of Canada’s economy in 1993. The country posted its first surplus in nearly three decades in 1997-98. “Much of the fiscal strength Canada relies on today rests on foundations Paul Martin helped lay,” Prime Minister Mark Carney said in a statement. Chrétien defeated Martin for the Liberal leadership in 1990 and later made him finance minister. Their feud divided the party before Martin succeeded Chrétien. Martin ordered a public inquiry into a scandal over federal spending to promote Canadian unity in Quebec. The Liberals lost their parliamentary majority in 2004 and were defeated by Stephen Harper’s Conservatives in 2006. Martin helped launch the G20 in 1999 as a forum for finance ministers and central bankers from industrialised and emerging economies and served as its first chair. The group began meeting at the leaders’ level during the 2008 global financial crisis. Martin ran Canada Steamship Lines before entering Parliament in 1988. He is survived by his wife, Sheila, and their three sons. (Agencies)
-
-Edited by Cecil Wong
-
-
----
-### New Israel FM acknowledges 'human tragedy' in Gaza
-
-*2026-12-14 07:08*
-
-added by RTHK
-
-New Israel FM acknowledges 'human tragedy' in Gaza
-
-2026-12-14 HKT 07:08
-
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881394_1_20261214070839.jpg?w=800&ssl=1&quality=75" alt="Yair Lapid said the suffering of the residents of Gaza is a &quot;human tragedy and contributes nothing to Israel's security&quot;. Photo: Reuters"></div>
-
-Yair Lapid said the suffering of the residents of Gaza is a "human tragedy and contributes nothing to Israel's security". Photo: Reuters
-
-Jamie Clarke reports
-
-Israeli Foreign Minister Yair Lapid on Sunday ruled out Palestinian statehood "in the coming years" but said there were other ways to improve relations with the Palestinians. In his first major policy speech since taking office, Lapid vowed to engage with states whose ties with Israel deteriorated under former prime minister Benjamin Netanyahu, including France, while rejecting accusations of genocide and apartheid. "It is acceptable for friends to ask difficult questions. And it is incumbent on us to provide better answers," he told employees at the Foreign Ministry in Jerusalem. Lapid, who was previously foreign minister from 2021 to 2022 before briefly serving as prime minister, acknowledged many allies would be disappointed with the government's position on Palestinian statehood, which Netanyahu also openly opposed. "A Palestinian state will not be established in the coming years. It is not feasible from a security standpoint, and following October 7, it also lacks majority support within Israel," he said, referring to the October 2023 Hamas attack. Successive Israeli governments have opposed the establishment of a Palestinian state and few foreign governments would have expected a major policy shift following the election. Gadi Eisenkot, Israel's new prime minister, campaigned on the promise that if elected, his government would not allow a Palestinian state. Lapid said that Israel would "not sell the world any illusions" when it came to the question of Palestinian statehood but that relations with the Palestinians were not a "zero-sum game" and could be improved in many ways, though he offered no specifics and made no mention of the Ramallah-based Palestinian Authority. He said Israel would make "a genuine effort to improve the situation regarding the Palestinians" in the occupied West Bank and to implement US President Donald Trump's plan to end the Gaza war. The Gaza plan, which has stalled, in part due to resistance from Netanyahu, offers the possibility of Palestinian statehood. In the West Bank, Eisenkot's government would "put an end" to Israeli militant settler violence against Palestinians, Lapid said, calling perpetrators criminals and terrorists. Violent settler attacks surged under the previous government, led by Netanyahu, which pursued a policy of expanding settlements that most countries consider illegal under international law. The violence has drawn widespread international criticism, including from the United States, Israel's closest ally, while Britain, France and Canada, once staunch supporters of Israel, in September announced sanctions targeting settlements. Lapid acknowledged the dire conditions facing Palestinians in Gaza, describing their suffering as a "human tragedy" that did nothing to improve Israel's security, and said that "children should not have to die in the wars of adults". He also said it was "unfathomable" that Hamas, whose October 7, 2023, attack triggered the war in Gaza, still had weapons and retained control in the territory. "We will have to address this," he said. Alluding to previous statements from Netanyahu's cabinet members, Lapid vowed that under Eisenkot, "if a minister says that it is permissible to starve civilians, he will be dismissed". Hamas nonetheless dismissed Lapid's remarks, describing them as an attempt to "whitewash the image of the occupation and cover up the heinous crimes committed against our Palestinian people". Israel has continued to carry out frequent air strikes in Gaza since an October 2025 ceasefire. At least four Palestinians were killed in an Israeli air strike on central Gaza on Sunday, Palestinian medics said. An Israeli military spokesperson said the military had carried out a strike targeting militants. Lapid also said he would revive and expand regional diplomatic and economic initiatives, including the Abraham Accords, the Negev Forum and I2U2 – which groups India, Israel, the UAE and the US – as well as a proposed trade corridor linking India to Europe through the Middle East. He indicated a reset with countries that have led opposition to Israel's policies in Gaza, saying Israel would return its ambassador to Spain and inform Ireland it wished to reopen its embassy in Dublin. (Agencies)
 
 Edited by Cecil Wong

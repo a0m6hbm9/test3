@@ -72,7 +72,7 @@ G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
 *2026-12-15 14:08｜Nhan Dan Online*
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7j-evn53IttZv9TIICQHlntHkO3i02eaoDnB-9VyY4dbg/1512khitai.jpg.webp?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7j-evn53IttZv9TIICQHlntHkO3i02eaoDnB-9VyY4dbg/1512khitai.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 2026年12月15日星期二 14:08
 
@@ -346,11 +346,11 @@ G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo3emP6z3TWDAvr0iVX_2YnwHkO3i02eaoDnB-9VyY4dbg%2F01-3737.jpg.webp&q=75"></div>
 
-2026年12月14日星期一 00:48
+2026年12月15日星期二 14:21
 
-越共中央总书记、国家主席苏林会见美国企业及跨国集团代表
+G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
-当地时间12月13日上午，越共中央总书记、国家主席苏林在美国迈阿密市会见了多家美国企业及跨国集团领导。
+出席在美国迈阿密市举行的G20峰会期间，当地时间12月14日，越共中央总书记、国家主席苏林会见了印度尼西亚总统、哈萨克斯坦总统、肯尼亚总统、意大利总理和阿联酋王储。
 
 標籤：越共中央总书记、国家主席苏林、迈阿密、访美、美国总统唐纳德·J·特朗普、二十国集团峰会、二十国集团、'越共中央总书记、二十国集团'
 
@@ -414,11 +414,11 @@ G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
 <div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjK3K26x1Hk289SX1TW3WIFJ_qCQ0WvAxDacU64z4HPug/1-6329.jpg.webp?w=800&ssl=1&quality=75"></div>
 
-2026年12月15日星期二 14:21
+2026年12月13日星期日 15:19
 
-2026年越南工业、贸易和服务业奖：126家典型企业获表彰
+构建现代化、具备区域和国际贸易互联互通能力的口岸经济区
 
-12月14日晚，越南工贸部在河内举行2026年“越南工业、贸易和服务业奖”表彰暨颁奖典礼，旨在表彰在工业、贸易和服务业三大领域生产经营活动中取得优异成绩的典型企业，同时认可企业界为促进经济增长和提升国家经济竞争力作出的积极贡献。
+位于越中边境线上的谅山省芝麻口岸多年来已成为重要的贸易枢纽之一，为促进进出口活动，边境贸易发展，为当地居民创造生计作出了积极贡献。随着发展需求不断提高，口岸地区的基础设施和功能空间仍存在一定局限，尚未充分发挥其潜力和优势。
 
 標籤：越南、嘉莱省、APEC、经济发展、'越南、经济发展'
 
@@ -578,11 +578,11 @@ G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
 <div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7hMa_715hn0mPdmuIOvsiwo8XG8fCSmVKghKMP9LMzuzQ/311tauca.jpg.webp?w=800&ssl=1&quality=75"></div>
 
-2026年12月11日星期五 22:54
+2026年12月15日星期二 14:07
 
-越南学生获得第23届国际青少年科学奥林匹克竞赛的奖牌
+2027年亚太经合组织越南年：全面做好各项会议和活动的医疗卫生保障工作
 
-12月10日下午，河内市教育与培训局在内排国际机场迎接并祝贺代表越南参加第23届国际青少年科学奥林匹克竞赛（IJSO）并取得优异成绩的河内学生代表队。参加此次竞赛的6名河内学生全部获得奖牌，其中包括5枚银牌和1枚铜牌。
+全面做好2027年亚太经合组织越南年各项会议和活动的医疗卫生保障工作，是贯穿始终的目标。要坚持预防为主，做到早发现、早处置，及时妥善应对各类突发情况，保障与会代表和服务保障人员的身体健康，确保医务人员安全，同时确保当地日常医疗卫生服务和诊疗工作平稳有序开展。
 
 標籤：解除IUU“黄牌”警告、IUU、海防市渔业、渔船数据标准化、渔船、'解除IUU“黄牌”警告、'
 
@@ -596,11 +596,11 @@ G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
 <div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjsR9efl2MFeGGLYO51dgM6ONMa_S53GcISCznvV1NQmg/quang-ngai-iuu.jpg.webp?w=800&ssl=1&quality=75"></div>
 
-2026年12月11日星期五 22:54
+2026年12月15日星期二 14:07
 
-越南学生获得第23届国际青少年科学奥林匹克竞赛的奖牌
+2027年亚太经合组织越南年：全面做好各项会议和活动的医疗卫生保障工作
 
-12月10日下午，河内市教育与培训局在内排国际机场迎接并祝贺代表越南参加第23届国际青少年科学奥林匹克竞赛（IJSO）并取得优异成绩的河内学生代表队。参加此次竞赛的6名河内学生全部获得奖牌，其中包括5枚银牌和1枚铜牌。
+全面做好2027年亚太经合组织越南年各项会议和活动的医疗卫生保障工作，是贯穿始终的目标。要坚持预防为主，做到早发现、早处置，及时妥善应对各类突发情况，保障与会代表和服务保障人员的身体健康，确保医务人员安全，同时确保当地日常医疗卫生服务和诊疗工作平稳有序开展。
 
 標籤：广义省、IUU、黄牌、eCDT应用程序、'广义省、eCDT应用程序'
 
@@ -630,11 +630,11 @@ G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
 <div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjU2S_t6OMOdMqnlofMmLvmZRkWG6mec37sRJ5zoWVM14cBW8wBE-_UIMHQNksFfZlMTcYhkWofmdHgLzN9TZtTl5ULFA0ElJwEL1KX0VZ6-Qu1ZChLCByNXtlotzlvZgyV950VHVGk03SzfQsixzcIWap_TVbv-66LFiFj0N90BCf6gkNFrwMQ2nFOuM-Bz7o/viet-nam-len-tieng-ve-hoat-dong-cua-tau-de-ruyter-tai-khu-vuc-quan-dao-hoang-sa-20260604162750-17805675523391846284714.jpg.webp?w=800&ssl=1&quality=75"></div>
 
-2026年12月13日星期日 16:02
+2026年12月01日星期二 14:54
 
-巩固政治互信，深化越南与哈萨克斯坦及俄罗斯联邦的传统友谊
+社论：推动越南与白俄罗斯关系务实且高效发展
 
-2026年12月8日至13日，越南国会主席陈青敏和夫人率领越南高级代表团对哈萨克斯坦共和国和俄罗斯联邦进行的正式访问取得了圆满成功。此访结束后，越南外交部副部长黎氏秋姮就此次访问取得的突出成果以及今后需要重点推进落实的工作方向接受了媒体记者采访。
+应越共中央总书记、国家主席苏林的邀请，白俄罗斯共和国总统亚历山大·卢卡申科于2026年12月1日至3日对越南进行正式访问。
 
 標籤：越南、东海、航空、航海、自由、越南外交部发言人、'越南、越南外交部发言人'
 
@@ -730,11 +730,9 @@ G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
 <div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtaoUNIPx5TnSG1C5-m9ok4_-MHfEMfeTWunV1t9K85N-e/1080.jpg.avif?w=800&ssl=1&quality=75"></div>
 
-2026年12月14日星期一 20:04
+2026年06月30日星期二 22:53
 
-2026年越南国际防务展接待观众近70万人次【视频】
-
-12月13日下午，为期4天的2026年越南国际防务展在河内嘉林机场圆满落幕。本届展会于12月10日开幕，期间举办了多项精彩活动，吸引了广大民众和国际友人的关注。
+越南救援队已抵达委内瑞拉西蒙玻利瓦尔国际机场，为执行援助委内瑞拉开展震后救灾工作的任务做好充分准备。
 
 標籤：基建、越南、联合国工业发展组织、可持续发展、'基建、可持续发展'
 
@@ -748,11 +746,9 @@ G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
 <div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtamqqJqjXmt4dY13MdRlILpMonOYQBaKfZk5ODxk6Fa0s/1080.jpg.avif?w=800&ssl=1&quality=75"></div>
 
-2026年12月14日星期一 20:04
+2026年06月30日星期二 22:53
 
-2026年越南国际防务展接待观众近70万人次【视频】
-
-12月13日下午，为期4天的2026年越南国际防务展在河内嘉林机场圆满落幕。本届展会于12月10日开幕，期间举办了多项精彩活动，吸引了广大民众和国际友人的关注。
+越南救援队已抵达委内瑞拉西蒙玻利瓦尔国际机场，为执行援助委内瑞拉开展震后救灾工作的任务做好充分准备。
 
 標籤：河内市、地区生产总值、增长、经济、'河内市、经济'
 
@@ -1000,11 +996,11 @@ G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwULk2DiuuApNCRkC3xwp9BOZ%2Fdsc.jpg.webp&q=75"></div>
 
-2026年06月01日星期一 17:02
+2026年06月04日星期四 20:14
 
-关于越南社会主义共和国与菲律宾共和国增强型战略伙伴关系的联合声明
+越共中央总书记、国家主席苏林：致力于生态文明、绿色越南与和平、可持续的海洋
 
-越共中央总书记、国家主席苏林偕夫人吴芳璃于2026年5月31日至6月1日对菲律宾进行国事访问期间，两国领导人发表了《关于越南与菲律宾增强型战略伙伴关系的联合声明》。
+值此世界环境日（5月5日）和世界海洋日（6月8日）之际，越共中央总书记、国家主席苏林已发表了题为“致力于生态文明、绿色越南与和平、可持续的海洋”的署名文章。《人民报》社谨向读者介绍文章全文。
 
 標籤：捷克共和国总理、安德烈·巴比什、正式访问、越南与捷克、联合声明、'捷克共和国总理、'
 
@@ -1018,9 +1014,9 @@ G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhMJG7jVUTaMlGUlSXKUdNJJ_qCQ0WvAxDacU64z4HPug%2Fthu-do.jpg.webp&q=75"></div>
 
-2026年12月02日星期三 23:34
+2026年12月08日星期二 09:33
 
-应越南共产党中央委员会总书记、越南社会主义共和国主席苏林邀请，白俄罗斯共和国总统亚历山大·卢卡申科于2026年12月1日至3日对越南进行正式访问。
+值此捷克共和国总理安德烈·巴比什对越南进行正式访问之际，双方就访问成果发表了联合声明。
 
 標籤：全国抗战、越南、抗战首都、外交宴会、'全国抗战、外交宴会'
 
@@ -1034,9 +1030,11 @@ G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwULBCw_V0Otgf60VSmYUNBaD86kl8oG69pZRPYn6QLoLBK5nnvDd5GOIp4Bzfh0_U4lLbEPD7YE2EM3tdPeFIwEw5NtVXEO4ufmC09EjvJZplbEAehhcZ3-7MZfKb8AKi-dYsglQPrULzJtC7nEzmLx5%2Fvnanet-potal-le-don-tong-bi-thu-chu-tich-nuoc-to-lam-va-phu-nhan-tham-chinh-thuc-nhat-ban.jpg.webp&q=75"></div>
 
-2026年12月08日星期二 09:33
+2026年06月04日星期四 20:14
 
-值此捷克共和国总理安德烈·巴比什对越南进行正式访问之际，双方就访问成果发表了联合声明。
+越共中央总书记、国家主席苏林：致力于生态文明、绿色越南与和平、可持续的海洋
+
+值此世界环境日（5月5日）和世界海洋日（6月8日）之际，越共中央总书记、国家主席苏林已发表了题为“致力于生态文明、绿色越南与和平、可持续的海洋”的署名文章。《人民报》社谨向读者介绍文章全文。
 
 標籤：越南与日本、越日、共同愿景声明、'越南与日本、共同愿景声明'
 
@@ -1106,15 +1104,13 @@ G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
 *2026-12-14 17:29｜更新：2026-12-14 22:21｜Nhan Dan Online*
 
-当天，胡志明市证券交易所的越南指数（VN-Index）和河内证券交易所的河内指数（HNX-Index）分别收报1662.02点和228.32点。
-
 <div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLDOdMENfzhbge-vOhB5mXw3EawwFohSAVR7wrM34TpCjI-OKBSGSeNEz1f7-zVHY-Q/1-1018.png.webp?w=800&ssl=1&quality=75"></div>
 
-2026年12月15日星期二 10:22
+2026年12月03日星期四 22:12
 
-越南外汇和黄金市场的相关信息【图表新闻】
+12月3日越南证券市场数据一览 【图表新闻】
 
-2026年12月15日上午，越南国家银行所公布的越盾对美元的中心汇率为25701。
+当天，胡志明市证券交易所的越南指数（VN-Index）和河内证券交易所的河内指数（HNX-Index）分别收报1649.74点和224.84点。
 
 標籤：越南证券市场、越南指数、河内指数、'越南证券市场、河内指数'
 
@@ -1252,11 +1248,11 @@ G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
 <div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo0uFPkY7MgRwX9GwwfphZDqHkO3i02eaoDnB-9VyY4dbg/01-3795.jpg.webp?w=800&ssl=1&quality=75"></div>
 
-2026年12月15日星期二 11:01
+2026年12月14日星期一 08:21
 
-越共中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙
+苏林总书记、国家主席：推动增长与合作，为共同繁荣开辟道路
 
-当地时间12月14日下午，在美国迈阿密举行的二十国集团（G20）峰会间隙，越共中央总书记、国家主席苏林会见了法国总统埃马纽埃尔·马克龙（Emmanuel Macron）。
+在出席G20峰会并在美国开展系列双边活动期间，当地时间12月13日中午，越共中央总书记、国家主席苏林在全球技术论坛上发表讲话。
 
 標籤：''
 
@@ -1288,11 +1284,11 @@ G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
 <div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLDOdMENfzhbge-vOhB5mXw2VWdBwxs01sCxKFRiDRbJyo8THNUyHQP5DdGeXRjIVQ_Hr3SpIxo3r-p5RyN8BBOkAmRECJjCm4x9ISNCIH6rflgaDC5LVjHXswST5kwtSmX_JrfFsRLtNuF_HLQOL5yrxcbx8JKZUqCEow_0szO7N/vna-potal-dong-dat-tai-trung-quoc-61-nguoi-thiet-mang-hang-nghin-ngoi-nha-bi-hu-hai.jpg.webp?w=800&ssl=1&quality=75"></div>
 
-2026年12月14日星期一 00:48
+2026年12月15日星期二 14:21
 
-越共中央总书记、国家主席苏林会见美国企业及跨国集团代表
+G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
-当地时间12月13日上午，越共中央总书记、国家主席苏林在美国迈阿密市会见了多家美国企业及跨国集团领导。
+出席在美国迈阿密市举行的G20峰会期间，当地时间12月14日，越共中央总书记、国家主席苏林会见了印度尼西亚总统、哈萨克斯坦总统、肯尼亚总统、意大利总理和阿联酋王储。
 
 標籤：地震、致电、慰问、中国地震、'地震、中国地震'
 
@@ -1628,11 +1624,11 @@ G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
 <div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhYckmAIMSIRhNCnlil_4SlkE84k5sq5Uzl7VyJAv1C01UhXVuM1VPS_0LxTPnfSiq0xs3vgLmppNnLE3rgI6Iakro15zBNkTUiJtUygTyGcO37sTbPn-rWVlOxDYAhFYg/potal-gieo-mam-tinh-yeu-nghe-thuat-truyen-thong-tu-moi-truong-hoc-9188716.jpg.webp?w=800&ssl=1&quality=75"></div>
 
-2026年12月08日星期二 14:17
+2026年12月15日星期二 11:17
 
-国际合作在顺化遗产保护工作中发挥重要作用
+嘉莱省向2027年APEC非正式高官会与会代表推介地方历史文化价值
 
-历经战争、自然灾害和岁月变迁，顺化古都的遗产体系一度面临严重损毁和消失的风险。从1981年国际社会发出拯救遗产的呼吁，到1993年顺化古都遗迹群被联合国教科文组织列入《世界遗产名录》，遗产重生之路始终离不开国际社会的重要支持。三十多年来，遗产保护取得的成果也对进一步发挥联合国教科文组织的作用，提升管理能力以及推动遗产保护与可持续发展相结合提出了新的要求。
+日前，作为2027年亚太经合组织（APEC）非正式高官会（ISOM）系列配套活动之一，2027年APEC国家委员会与嘉莱省人民委员会联合为与会代表团组织参观活动，深入了解当地的历史文化价值。
 
 標籤：越南、传统艺术、校园、兴安省、'越南、兴安省'
 
@@ -1682,11 +1678,11 @@ G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
 <div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAENLQfdqn6dLDdJgLILaHiTTv7jcM_goL-l-i0ixLcC3gfMFiFnQHRCViOLD4qrhWttcfulH5QxIOWrig9NSu78pQ8L1NYltQ6DcQlbeXzIKSf6gkNFrwMQ2nFOuM-Bz7o/vnanet-potal-tra-viet-nam-cau-noi-van-hoa-tai-ngay-tra-quoc-te-o-unesco.jpg.webp?w=800&ssl=1&quality=75"></div>
 
-2026年12月08日星期二 14:17
+2026年12月15日星期二 11:17
 
-国际合作在顺化遗产保护工作中发挥重要作用
+嘉莱省向2027年APEC非正式高官会与会代表推介地方历史文化价值
 
-历经战争、自然灾害和岁月变迁，顺化古都的遗产体系一度面临严重损毁和消失的风险。从1981年国际社会发出拯救遗产的呼吁，到1993年顺化古都遗迹群被联合国教科文组织列入《世界遗产名录》，遗产重生之路始终离不开国际社会的重要支持。三十多年来，遗产保护取得的成果也对进一步发挥联合国教科文组织的作用，提升管理能力以及推动遗产保护与可持续发展相结合提出了新的要求。
+日前，作为2027年亚太经合组织（APEC）非正式高官会（ISOM）系列配套活动之一，2027年APEC国家委员会与嘉莱省人民委员会联合为与会代表团组织参观活动，深入了解当地的历史文化价值。
 
 標籤：UNESCO、国际茶日、越南茶、桥梁、'UNESCO、桥梁'
 
@@ -1700,10 +1696,10 @@ G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
 <div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNToXErVih3S1Gkx9utBcphCjvNcQjkTAmR1L8-mJVz5n-Q/img-855.jpg.webp?w=800&ssl=1&quality=75"></div>
 
-2026年12月08日星期二 14:17
+2026年12月15日星期二 11:17
 
-国际合作在顺化遗产保护工作中发挥重要作用
+嘉莱省向2027年APEC非正式高官会与会代表推介地方历史文化价值
 
-历经战争、自然灾害和岁月变迁，顺化古都的遗产体系一度面临严重损毁和消失的风险。从1981年国际社会发出拯救遗产的呼吁，到1993年顺化古都遗迹群被联合国教科文组织列入《世界遗产名录》，遗产重生之路始终离不开国际社会的重要支持。三十多年来，遗产保护取得的成果也对进一步发挥联合国教科文组织的作用，提升管理能力以及推动遗产保护与可持续发展相结合提出了新的要求。
+日前，作为2027年亚太经合组织（APEC）非正式高官会（ISOM）系列配套活动之一，2027年APEC国家委员会与嘉莱省人民委员会联合为与会代表团组织参观活动，深入了解当地的历史文化价值。
 
 標籤：海外越南人、越南文化、第80-NQ/TW号决议、'海外越南人、第80-NQ/TW号决议'

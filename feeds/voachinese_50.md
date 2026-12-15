@@ -1388,6 +1388,160 @@ Your feedback will be used to help improve Google Translate
 
 
 ---
+### 纽约市长：梁杰财遇害案引发有关针对亚裔美国人暴力和骚扰问题的关注和讨论
+
+*2026-12-14 16:33*
+
+Powered by Translate
+
+<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/googlelogo/1x/googlelogo_color_42x16dp.png?w=800&ssl=1&quality=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
+
+下一页
+
+关闭 上一页 下一页
+
+<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/img/player-spinner.png?w=800&ssl=1&quality=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
+
+<div align="center"><img src="https://www.voachinese.com/a/liang-killing-spurs-talk-on-anti-asian-violence-nyc-mayor-tells-nbc-20261214/8234801.html" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
+
+此图片内容敏感，有些人可能会觉得反感或不安。 点击显示
+
+Print Options:
+
+* - [x] 图片 * - [x] Multimedia
+
+* - [x] Embedded Content * - [x] 评论
+
+取消 打印
+
+Link has been copied to clipboard
+
+关注我们
+
+检索
+
+<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-compact.svg?cb=325" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+
+<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo.svg?cb=325" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+
+直播
+
+<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=800&ssl=1&quality=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=800&ssl=1&quality=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
+
+纽约市长：梁杰财遇害案引发有关针对亚裔美国人暴力和骚扰问题的关注和讨论
+
+分享
+
+* 复制链接 * Facebook * Twitter * WhatsApp * WhatsApp * Telegram * Line * Line * Email
+
+VOA快讯
+
+中国时间 15:49 2026年12月15日 星期二
+
+* 美国之音
+
+2026年12月15日 00:33
+
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/c4c9b294-55c7-42aa-bd21-c970d0715e50_w1023_r1_s.jpg?w=800&ssl=1&quality=75" alt="Image 9: 在纽约的一处纪念地，人们留下了蜡烛和鲜花，以悼念梁杰财。(2026年12月13日)"></div><p align="center"><em>Image 9: 在纽约的一处纪念地，人们留下了蜡烛和鲜花，以悼念梁杰财。(2026年12月13日)</em></p>
+
+在纽约的一处纪念地，人们留下了蜡烛和鲜花，以悼念梁杰财。(2026年12月13日)
+
+纽约市长佐兰·马姆达尼(Zohran Mamdani)星期天(12月13日)表示，华人移民厨师梁杰财在纽约地铁上遭未成年人殴打致死，引发了一场“早该进行”的讨论，即关于针对亚裔美国人的暴力和骚扰问题。与此同时，美国首都华盛顿联邦检察官珍妮·皮罗(Jeanine Pirro)则呼吁改革针对被控犯有严重罪行的未成年人的起诉方式，“不能仅凭生理年龄来判定一个人是否应承担刑事责任”。
+
+梁杰财离世令亚裔群体进行深刻反思
+
+纽约市长马姆达尼星期天在接受美国全国广播公司(NBC News)《会见新闻界》(Meet the Press)节目采访时表示，袭击事件本身并未显示出明确的仇恨动机，但是这一惨案还是全国范围内引发的强烈愤慨，尤其是在全美各地的亚裔美国人社区中。
+
+“我们所了解的事实是，这一时刻促使整个城市乃至全国的亚裔美国人--特别是华裔美国人--群体进行深刻反思。他们纷纷分享了自己因族裔或种族背景而成为攻击目标的经历。”马姆达尼说。
+
+11月25日深夜，42岁的华人厨师梁杰财在一家中餐馆做完11小时的厨师工作后乘地铁回家，在地铁车厢里无端遭到几个少年的挑衅和侮辱。
+
+旁观者拍摄的视频显示，梁杰财逃下列车后，两名少年紧追不舍，并在他无助地倒在站台上时对他进行猛烈殴打。其中一名较年幼的少年甚至跳到空中，猛力踩踏已经失去知觉的梁杰财。
+
+梁杰财在医院接受了超过一周的救治，但由于伤势过重，最终于12月4日不幸离世。
+
+梁杰财遇害引起整个华裔、亚裔以及美国主流社会的强烈愤慨。成千上万的人先后两个周末走上街头，抗议针对华裔、亚裔的暴力，呼吁改革针对犯有重罪未成年人的起诉和处罚方式，为梁杰财讨还公道、伸张正义。
+
+对12岁嫌疑人的量刑可以进一步延长
+
+涉案的三名未成年人--一名17岁男孩、一名15岁女孩，以及一名在案发时年仅12岁、现年13岁的男孩——目前均已被捕并受到指控。
+
+在梁杰才去世后，针对那名17岁嫌疑人的指控已升级为谋杀罪。其他两名嫌疑人则因年龄原因，将在家庭法院(Family Court)受审。但是根据目前的州法律，那位案发时年仅12岁、但是对梁杰财下手特别残忍的嫌疑人即使因谋杀罪在家庭法院被定罪，最高处罚也只是入狱18个月。这项法律引起包括美国总统唐纳德·特朗普(Donald Trump)在内的许多族裔民众的强烈不满。
+
+马姆达尼星期天针对那位现已13岁的犯罪嫌疑人可能因其年龄而面临较轻处罚一事作出回应。
+
+“我是本市市长。根据州法律的相关限制，对于在袭击发生时年仅12岁的涉案儿童，最高刑期（或拘留期限）为18个月，”马姆达尼在接受采访时表示，“我的职责是确保在法律允许的最大范围内寻求正义。因此，检察官针对此案提出了18个月的期限。”
+
+不过他强调，根据法律规定，在18个月刑期届满时，这一刑期还可以进一步延长。
+
+特朗普上星期一，在联邦调查局(FBI)学院发表演讲时提到了这起袭击事件，并呼吁进行司法改革，允许将未成年人按成年人进行审判，并判处终身监禁。
+
+“难道真的有人认为，那个杀害了华人厨师梁杰财--一位深受大家喜爱的好人--的12岁‘孩子’，将来会成为美国的一名杰出公民吗？”特朗普星期六在“真相社交”(Truth Social)上发文称。“这绝不可能，一点机会都没有。这个心理扭曲、丧心病狂的暴徒必须受到应有的惩处。针对未成年人的法律规定必须改变，而且要快！”
+
+华盛顿联邦法官：不能仅凭生理年龄来判罪
+
+同一天，美国首都华盛顿联邦检察官珍妮·皮罗(Jeanine Pirro)则呼吁改革针对被控犯有严重罪行的未成年人的起诉方式，“不能仅凭生理年龄来判定一个人是否应承担刑事责任”。
+
+美国首都华盛顿哥伦比亚特区联邦检察官珍妮·皮罗星期天在接受福克斯新闻频道(Fox News)《美国周六》节目采访时猛烈抨击了纽约州这项偏袒犯下重罪未成年人的法律。
+
+“我们不能再仅凭生理年龄来判定一个人是否应承担刑事责任，”皮罗说，“我们必须考量这些年轻人过往是否有过暴力行为。”
+
+那位案发时尚未年满13岁的嫌疑人据称此前至少被捕过两次：一次是因为涉嫌殴打一名正在睡觉的无家可归者，另一次则是因为涉嫌袭击一名13岁的同学。
+
+皮罗本人曾经担任纽约州威斯特彻斯特县地方检察官。她回忆称，她在任职期间曾成功让一名13岁的少年因谋杀罪被定罪。
+
+“那是正确的做法，”她说。“但现在却有人为这种行为找借口、开脱--怎么敢有人夺走一个无辜且勤奋工作的人的生命！我们绝不能容忍这种事。”
+
+上星期三，一个由亚裔美国人社区组织组成的联盟发表了一封公开信，敦促纽约州议会修订该州的“提高刑事责任年龄”(Raise the Age)法案，允许将涉嫌犯下严重暴力重罪的12岁未成年人移送至刑事法庭受审。
+
+公开信还呼吁赋予法官更大的自由裁量权，使其在量刑时能够考量未成年人过往的暴力行为记录，并在涉及谋杀的案件中判处更长的监禁期。
+
+“当一名未成年人夺去他人生命时，其所承担的后果应当与罪行的严重程度相匹配。”公开信说。
+
+打印
+
+This item is part of
+
+* #### 纽约华裔厨师遇害案引发关注 特朗致电习近平协助家属赴美 * #### 全美各地举行大规模集会纪念华人厨师梁杰财；特朗普说梁的家人已抵达美国 * #### 特朗普总统就纽约华人厨师遇害与习近平通话；强调严厉打击美国严重刑事犯罪 * #### 特朗普总统称纽约华人厨师遇袭身亡案未成年嫌疑人为“畜生”，并呼吁加重惩罚 * #### 梁杰财家属代理律师：各界帮助“难以置信”，盼案件推动修法 * #### 纽约地铁中国厨师遇袭身亡案，纽约检察官以“谋杀罪”起诉17岁嫌犯 * #### 中国厨师地铁遇袭身亡后，特朗普表示联邦政府愿意协助纽约消除犯罪
+
+关闭
+
+* 关注我们
+
+* * * * * * * * * *
+
+* 网上服务
+
+* 卫星信息
+
+* 其他信息
+
+中国时间
+
+XS
+
+SM
+
+MD
+
+LG
+
+<div align="center"><img src="https://i3.wp.com/t.co/i/adsct?w=800&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+
+<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=800&ssl=1&quality=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=800&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+
+Original text
+
+Rate this translation
+
+Your feedback will be used to help improve Google Translate
+
+
+---
 ### “释放繁荣，带来切实成果”：G20峰会开幕，主打经济议题
 
 *2026-12-14 14:11｜郑裕文*
@@ -1520,7 +1674,7 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 *2026-12-13 21:33｜美国之音*
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261214052155im_/https:/gdb.voanews.com/1a7a15dc-854d-46fd-b852-916986a9b69a_w250_r1_s.jpg?w=800&quality=1" alt="在耶路撒冷的总统官邸，以色列总统伊萨克·赫尔佐格(前左)与新当选的总理加迪·艾森科特(前右)在宣誓就职仪式后，与以色列新内阁成员合影留念；两人共同点燃了烛台上的蜡烛。(2026年12月10日)"></div><p align="center"><em>在耶路撒冷的总统官邸，以色列总统伊萨克·赫尔佐格(前左)与新当选的总理加迪·艾森科特(前右)在宣誓就职仪式后，与以色列新内阁成员合影留念；两人共同点燃了烛台上的蜡烛。(2026年12月10日)</em></p>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261214052155im_/https:/gdb.voanews.com/1a7a15dc-854d-46fd-b852-916986a9b69a_w250_r1_s.jpg?w=800&quality=75" alt="在耶路撒冷的总统官邸，以色列总统伊萨克·赫尔佐格(前左)与新当选的总理加迪·艾森科特(前右)在宣誓就职仪式后，与以色列新内阁成员合影留念；两人共同点燃了烛台上的蜡烛。(2026年12月10日)"></div><p align="center"><em>在耶路撒冷的总统官邸，以色列总统伊萨克·赫尔佐格(前左)与新当选的总理加迪·艾森科特(前右)在宣誓就职仪式后，与以色列新内阁成员合影留念；两人共同点燃了烛台上的蜡烛。(2026年12月10日)</em></p>
 
 以色列新总理加迪·艾森科特(Gadi Eisenkot)表示，他所领导的新政府将于本周启动一项各方期待已久的调查，以查明2023年10月7日哈马斯对以色列发动突然袭击前以方所存在的安全疏漏。哈马斯那次袭击是以色列历史上伤亡最惨重的一天。
 
@@ -1890,7 +2044,7 @@ Anthropic首席执行官达里奥·阿莫迪(Dario Amodei)最近表示，只有�
 
 *2026-12-12 21:40｜美国之音*
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261213232956im_/https:/gdb.voanews.com/6d0d6406-4cdf-4260-bd97-78a3805207fe_w250_r1_s.jpg?w=800&quality=1" alt="资料照片：美国财政部长斯科特·贝森特(Scott Bessent)在财政部举行的记者会上发表讲话。(2026年12月8日)"></div><p align="center"><em>资料照片：美国财政部长斯科特·贝森特(Scott Bessent)在财政部举行的记者会上发表讲话。(2026年12月8日)</em></p>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261213232956im_/https:/gdb.voanews.com/6d0d6406-4cdf-4260-bd97-78a3805207fe_w250_r1_s.jpg?w=800&quality=75" alt="资料照片：美国财政部长斯科特·贝森特(Scott Bessent)在财政部举行的记者会上发表讲话。(2026年12月8日)"></div><p align="center"><em>资料照片：美国财政部长斯科特·贝森特(Scott Bessent)在财政部举行的记者会上发表讲话。(2026年12月8日)</em></p>
 
 美国财政部长斯科特·贝森特(Scott Bessent)星期六(12月12日)高度评价美国军方在霍尔木兹海峡周边海域对伊朗的封锁行动，认为这一封锁行动已经有效切断伊朗对其最大客户中国的石油出口。
 
@@ -2472,9 +2626,13 @@ Your feedback will be used to help improve Google Translate
 
 
 ---
-### G20峰会特别报道
+### 亲中派日商被关3年9个月获释 外资还敢派员工去中国？
 
-*2026-10-28 13:03*
+*2026-12-15 03:08*
+
+Powered by Translate
+
+<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/googlelogo/1x/googlelogo_color_42x16dp.png?w=800&ssl=1&quality=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
 
 Link has been copied to clipboard
 
@@ -2482,19 +2640,155 @@ Link has been copied to clipboard
 
 检索
 
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-compact.svg?cb=325" alt="Image 2: site logo"></div><p align="center"><em>Image 2: site logo</em></p>
+<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-compact.svg?cb=325" alt="Image 3: site logo"></div><p align="center"><em>Image 3: site logo</em></p>
 
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo.svg?cb=325" alt="Image 3: site logo"></div><p align="center"><em>Image 3: site logo</em></p>
+<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo.svg?cb=325" alt="Image 4: site logo"></div><p align="center"><em>Image 4: site logo</em></p>
 
 直播
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=800&ssl=1&quality=75" alt="Image 4: site logo"></div><p align="center"><em>Image 4: site logo</em></p>
+<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=800&ssl=1&quality=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=800&ssl=1&quality=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=800&ssl=1&quality=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
 
 VOA快讯
 
-中国时间 14:01 2026年12月15日 星期二
+中国时间 15:07 2026年12月15日 星期二
+
+2026年12月15日 03:08
+
+* * *
+
+Video 2
+
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/e8deef07-4aba-49d3-111f-08df3f223b28_w1023_r1.png?w=800&ssl=1&quality=1" alt="Image 7: 亲中派日商被关3年9个月获释 外资还敢派员工去中国？"></div><p align="center"><em>Image 7: 亲中派日商被关3年9个月获释 外资还敢派员工去中国？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/59ca5c09-b904-4d81-1121-08df3f223b28_w100_r6.jpg?w=800&ssl=1&quality=75" alt="Image 8: 亲中派日商被关3年9个月获释 外资还敢派员工去中国？"></div><p align="center"><em>Image 8: 亲中派日商被关3年9个月获释 外资还敢派员工去中国？</em></p>
+
+Video Player is loading.
+
+播放
+
+暂停
+
+Current Time 0:01
+
+Loaded: 21.69%
+
+0:01
+
+Duration 2:36
+
+Stream Type直播
+
+音量
+
+* 更换播放源 * 136p * 202p * 270p * 404p * 608p * Auto, selected
+
+更换播放源Fullscreen
+
+This is a modal window.
+
+Beginning of dialog window. Escape will cancel and close the window.
+
+Text Color Opacity Text Background Color Opacity Caption Area Background Color Opacity
+
+Font Size Text Edge Style Font Family
+
+Reset Done
+
+Close Modal Dialog End of dialog window.
+
+嵌入
+
+代码已经复制到剪贴板。
+
+宽度 px 高度 px
+
+没有媒体可用资源
+
+下载
+
+12月14日，日本安斯泰来制药公司的高管在失去自由3年9个月后获释返回日本。他精通中文、在中国生活十多年，被视为是亲中派的商人，在2023年3月被捕，最终以间谍罪被判处3年6个月，但中方从未说明他究竟窃取什么机密。
+
+分享
+
+* 复制链接 * Facebook * Twitter * WhatsApp * WhatsApp * Telegram * Line * Line * Email
+
+* 2026年12月11日#### 杨有林30年贪22亿 习近平反腐没效果？ * 2026年12月9日#### 立委赴中修法纳管遭挡1447次 台湾国会三党在吵什么？ * 2026年12月9日#### 上海突换帅！张国清兼任市委书记，习近平二十一大布局浮现？ * 2026年12月7日#### 中国整顿AI短剧！霸总、重生、逆袭系列全被点名，15万部恐下架 * 2026年12月4日#### 中国留学生推人落轨致死 中国官媒：日方须管制滋事者 * 2026年12月2日#### 首次21响礼炮、国宾规格接待金正恩 北京图朝鲜什么？
+
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/fd5287a4-f17a-413b-c373-08df3efe370f_w33_r1.png?w=800&ssl=1&quality=75" alt="Image 10: Shiban-1210"></div><p align="center"><em>Image 10: Shiban-1210</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/0ff0e11c-314e-4eed-e644-08df3f2283ee_w33_r1.png?w=800&ssl=1&quality=75" alt="Image 12: Shiban-1209"></div><p align="center"><em>Image 12: Shiban-1209</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/b2f1c1b5-c003-4aa6-995b-08df3efe2be5_w33_r1.png?w=800&ssl=1&quality=75" alt="Image 14: Shiban-1208"></div><p align="center"><em>Image 14: Shiban-1208</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/35ce6a20-c81f-4b6e-9926-08df3efe2be5_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 16: 中国整顿AI短剧！霸总、重生、逆袭系列全被点名，15万部恐下架"></div><p align="center"><em>Image 16: 中国整顿AI短剧！霸总、重生、逆袭系列全被点名，15万部恐下架</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/50b2229a-4985-451d-98d6-08df3efe2be5_w33_r1.png?w=800&ssl=1&quality=75" alt="Image 18: Shiban-1203"></div><p align="center"><em>Image 18: Shiban-1203</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/a977ffb3-3d8d-4e6b-98b0-08df3efe2be5_cx0_cy8_cw0_w33_r1.png?w=800&ssl=1&quality=75" alt="Image 20: Shiban-1202"></div><p align="center"><em>Image 20: Shiban-1202</em></p>
+
+* 关注我们
+
+* * * * * * * * * *
+
+* 网上服务
+
+* 卫星信息
+
+* 其他信息
+
+中国时间
+
+XS
+
+SM
+
+MD
+
+LG
+
+<div align="center"><img src="https://i3.wp.com/t.co/i/adsct?w=800&ssl=1&quality=75" alt="Image 21"></div><p align="center"><em>Image 21</em></p>
+
+<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=800&ssl=1&quality=75" alt="Image 22"></div><p align="center"><em>Image 22</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=800&ssl=1&quality=75" alt="Image 23"></div><p align="center"><em>Image 23</em></p>
+
+Original text
+
+Rate this translation
+
+Your feedback will be used to help improve Google Translate
+
+
+---
+### G20峰会特别报道
+
+*2026-12-14*
+
+Powered by Translate
+
+<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/googlelogo/1x/googlelogo_color_42x16dp.png?w=800&ssl=1&quality=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
+
+Link has been copied to clipboard
+
+关注我们
+
+检索
+
+<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-compact.svg?cb=325" alt="Image 3: site logo"></div><p align="center"><em>Image 3: site logo</em></p>
+
+<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo.svg?cb=325" alt="Image 4: site logo"></div><p align="center"><em>Image 4: site logo</em></p>
+
+直播
+
+<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=800&ssl=1&quality=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=800&ssl=1&quality=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+
+VOA快讯
+
+中国时间 15:49 2026年12月15日 星期二
 
 2026年12月15日 09:09
 
@@ -2502,7 +2796,7 @@ VOA快讯
 
 Video 2
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/b55e2935-9cd9-4492-e6e4-08df3f2283ee_w1023_r1.jpg?w=800&ssl=1&quality=75" alt="Image 6: G20峰会特别报道"></div><p align="center"><em>Image 6: G20峰会特别报道</em></p>
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/b55e2935-9cd9-4492-e6e4-08df3f2283ee_w1023_r1.jpg?w=800&ssl=1&quality=75" alt="Image 7: G20峰会特别报道"></div><p align="center"><em>Image 7: G20峰会特别报道</em></p>
 
 Video Player is loading.
 
@@ -2512,17 +2806,17 @@ Video Player is loading.
 
 Current Time 0:00
 
-Loaded: 0%
+Loaded: 0.00%
 
-0:00
+0:00:00
 
-Duration 0:00
+Duration 1:59:59
 
 Stream Type直播
 
 音量
 
-* 更换播放源
+* 更换播放源 * 240p * 360p * 480p * 720p * 1080p * Auto, selected
 
 更换播放源Fullscreen
 
@@ -2556,17 +2850,17 @@ Close Modal Dialog End of dialog window.
 
 * 2026年12月12日#### VOA今日焦点 (2026年12月11日) 特朗普总统将在G20期间 与中国国家主席习近平会晤 * 2026年12月11日#### VOA今日焦点 (2026年12月10日) 特朗普总统：将延长美中贸易休战 * 2026年12月10日#### VOA今日焦点 (2026年12月9日) 卢比奥：美中两国领导人的互动是积极的 * 2026年12月9日#### VOA今日焦点 (2026年12月8日) 特朗普总统呼吁加重惩罚 华人厨师遇袭身亡案嫌疑人 * 2026年12月8日#### VOA今日焦点 (2026年12月7日) 中国厨师纽约地铁遇袭身亡 一名17岁少年被控谋杀罪 * 2026年12月5日#### VOA今日焦点 (2026年12月4日) 特朗普总统和美国科技业高管 齐聚台积电亚历桑那州扩厂典礼
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/e9829ffa-e24e-4a92-f299-08df3efe22be_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 8: VOA今日焦点 (2026年12月11日) 特朗普总统将在G20期间 与中国国家主席习近平会晤"></div><p align="center"><em>Image 8: VOA今日焦点 (2026年12月11日) 特朗普总统将在G20期间 与中国国家主席习近平会晤</em></p>
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/e9829ffa-e24e-4a92-f299-08df3efe22be_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 9: VOA今日焦点 (2026年12月11日) 特朗普总统将在G20期间 与中国国家主席习近平会晤"></div><p align="center"><em>Image 9: VOA今日焦点 (2026年12月11日) 特朗普总统将在G20期间 与中国国家主席习近平会晤</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/81494a9a-9cc8-41d7-999b-08df3efe2be5_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 10: VOA今日焦点 (2026年12月10日) 特朗普总统：将延长美中贸易休战"></div><p align="center"><em>Image 10: VOA今日焦点 (2026年12月10日) 特朗普总统：将延长美中贸易休战</em></p>
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/81494a9a-9cc8-41d7-999b-08df3efe2be5_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 11: VOA今日焦点 (2026年12月10日) 特朗普总统：将延长美中贸易休战"></div><p align="center"><em>Image 11: VOA今日焦点 (2026年12月10日) 特朗普总统：将延长美中贸易休战</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/bdca06fb-66ac-4deb-0de4-08df3efe32e2_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 12: VOA今日焦点 (2026年12月9日) 卢比奥：美中两国领导人的互动是积极的"></div><p align="center"><em>Image 12: VOA今日焦点 (2026年12月9日) 卢比奥：美中两国领导人的互动是积极的</em></p>
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/bdca06fb-66ac-4deb-0de4-08df3efe32e2_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 13: VOA今日焦点 (2026年12月9日) 卢比奥：美中两国领导人的互动是积极的"></div><p align="center"><em>Image 13: VOA今日焦点 (2026年12月9日) 卢比奥：美中两国领导人的互动是积极的</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/e5378728-ca0b-4f19-e63b-08df3f2283ee_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 14: VOA今日焦点 (2026年12月8日) 特朗普总统呼吁加重惩罚 华人厨师遇袭身亡案嫌疑人"></div><p align="center"><em>Image 14: VOA今日焦点 (2026年12月8日) 特朗普总统呼吁加重惩罚 华人厨师遇袭身亡案嫌疑人</em></p>
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/e5378728-ca0b-4f19-e63b-08df3f2283ee_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 15: VOA今日焦点 (2026年12月8日) 特朗普总统呼吁加重惩罚 华人厨师遇袭身亡案嫌疑人"></div><p align="center"><em>Image 15: VOA今日焦点 (2026年12月8日) 特朗普总统呼吁加重惩罚 华人厨师遇袭身亡案嫌疑人</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/84b6ee17-6975-4824-1063-08df3f223b28_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 16: VOA今日焦点 (2026年12月7日) 中国厨师纽约地铁遇袭身亡 一名17岁少年被控谋杀罪"></div><p align="center"><em>Image 16: VOA今日焦点 (2026年12月7日) 中国厨师纽约地铁遇袭身亡 一名17岁少年被控谋杀罪</em></p>
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/84b6ee17-6975-4824-1063-08df3f223b28_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 17: VOA今日焦点 (2026年12月7日) 中国厨师纽约地铁遇袭身亡 一名17岁少年被控谋杀罪"></div><p align="center"><em>Image 17: VOA今日焦点 (2026年12月7日) 中国厨师纽约地铁遇袭身亡 一名17岁少年被控谋杀罪</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/2c9e263b-9393-4095-c2c6-08df3efe370f_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 18: VOA今日焦点 (2026年12月4日) 特朗普总统和美国科技业高管 齐聚台积电亚历桑那州扩厂典礼"></div><p align="center"><em>Image 18: VOA今日焦点 (2026年12月4日) 特朗普总统和美国科技业高管 齐聚台积电亚历桑那州扩厂典礼</em></p>
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/2c9e263b-9393-4095-c2c6-08df3efe370f_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 19: VOA今日焦点 (2026年12月4日) 特朗普总统和美国科技业高管 齐聚台积电亚历桑那州扩厂典礼"></div><p align="center"><em>Image 19: VOA今日焦点 (2026年12月4日) 特朗普总统和美国科技业高管 齐聚台积电亚历桑那州扩厂典礼</em></p>
 
 * 关注我们
 
@@ -2588,9 +2882,17 @@ MD
 
 LG
 
-<div align="center"><img src="https://i3.wp.com/t.co/i/adsct?w=800&ssl=1&quality=75" alt="Image 19"></div><p align="center"><em>Image 19</em></p>
+<div align="center"><img src="https://i3.wp.com/t.co/i/adsct?w=800&ssl=1&quality=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
 
-<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=800&ssl=1&quality=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
+<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=800&ssl=1&quality=75" alt="Image 21"></div><p align="center"><em>Image 21</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=800&ssl=1&quality=75" alt="Image 22"></div><p align="center"><em>Image 22</em></p>
+
+Original text
+
+Rate this translation
+
+Your feedback will be used to help improve Google Translate
 
 
 ---
@@ -4474,9 +4776,9 @@ Your feedback will be used to help improve Google Translate
 ---
 ### 美中俄三方会谈后，美日领导人通话 分析：消除盟友疑虑
 
-*2026-11-19 19:54｜吴心欣*
+*2026-11-19 19:54*
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261122142057im_/https:/gdb.voanews.com/d6227a5b-9f71-47f8-e467-08df3f2283ee_cx0_cy8_cw0_w250_r1_s.jpg?w=800&quality=75" alt="日本首相高市早苗在中国深圳举行的亚太经合组织(APEC)领导人会议期间，在新闻发布会上发言。(2026年11月19日)"></div><p align="center"><em>日本首相高市早苗在中国深圳举行的亚太经合组织(APEC)领导人会议期间，在新闻发布会上发言。(2026年11月19日)</em></p>
+华盛顿 —
 
 唐纳德·特朗普(Donald Trump)星期四(11月19日)在与中国和俄罗斯领导人举行史无前例的三方会谈后和日本首相高市早苗举行了电话会谈，双方讨论了诸多国际问题。另外，高市早苗同一天重申，日本政府对台湾问题的基本立场没有任何改变。日本分析人士指出，高市在台湾问题上的表态，目的应该是让中日冲突不要再升温，而美日领导人会后通话可以起到稳定日本国内政治和消除同盟国疑虑的作用。
 
@@ -4484,11 +4786,15 @@ Your feedback will be used to help improve Google Translate
 
 高市指出，日本“一直与美国保持着密切沟通，致力于加强日美同盟，并就包括印太局势在内的各类议题进行磋商。”
 
+> フィリピン・マニラ及び中国・深圳（シンセン）での一連の日程を終えて、帰国しました。 本日午前は、APEC首脳会議に出席しました。 世界経済の不確実性が高まる中、地域の成長と繁栄に向け、以下の点を強調しました。 ・「ルールに基づく自由で公正な国際経済秩序」の強化 ・エネルギーを始めとするサプライチェーン強靱化の必要性 ・WTO改革への積極的な関与 今回採択された「深圳首脳宣言」には、質の高いインフラや、越境データの信頼強化といった、我が国が重視する要素も多く盛り込まれました。 日本の考えが、参加エコノミーに広く共有され、支持された証と受け止めています。 今回の外遊を通じて深めることのできた各国との協力を基に、国際社会の課題への対処に一層注力してまいります。 そして、帰国直後の先ほど、午後10時半から、エアフォース・ワンで帰国中のトランプ大統領と電話会談を行いました。 トランプ大統領からは、今般の米中首脳会談や米中露首脳会談について詳細に説明があり、インド太平洋情勢やウクライナ情勢を含む国際社会の諸課題について率直に意見交換を行いました。 これまで米国との間では、日米同盟の強化やインド太平洋情勢を含む諸課題について緊密に意思疎通を行ってきています。 私自身も、今週マニラにおいてトランプ大統領に対して、クアッド首脳会合の場においても、別途、二人の間で懇談した機会においても、我が国の考え方を改めてお伝えしました。 今や最も信頼し合える同盟国である日米の関係を、更なる高みに引き上げてまいります。 また、今般、民主主義国家であるクアッドの首脳が揺るぎない結束を示したように、同盟国・同志国とも緊密に連携し、自由で開かれた国際秩序の維持・強化に向けて取り組んでいきます。 > > — 高市早苗 (@takaichi_sanae) November 19, 2026
+
 日本秋田国际教养大学(Akita International University)全球研究项目副教授陈宥桦告诉美国之音(VOA)，美日关系在高市时期比以往时期都不密切，日本政府正用各种制度性的方式来维系美日关系，“会后通话”就是这种方式之一。
 
 特朗普总统五月在与习近平在北京会晤后，也与高市早苗通了电话。
 
 陈宥桦表示：“这可以起到稳定日本国内政治、以及消除美日相关同盟国疑虑的作用。”
+
+高市再次就台湾问题表态
 
 同一天早些时候，高市早苗在亚太经合组织(APEC)领导人峰会后的记者会上重申，依据1972年《日中共同声明》，日本政府对台湾问题的基本立场没有任何改变。
 
@@ -4499,6 +4805,8 @@ Your feedback will be used to help improve Google Translate
 陈宥桦说：“高市的目的应该是想让中日冲突不要再升温。”
 
 高市早苗2025年11月在国会答询时表示，如果台海发生涉及武力冲突的紧急事态，可能构成日本法律所称的“存立危机事态”，为日本行使集体自卫权提供依据。这番言论引发中国强烈不满，也使日中关系持续紧张。中国不断加大对日本的施压力度，措施包括限制军民两用物项对日出口、鼓励中国公民不要赴日旅游，并对稀土等战略物资实施出口管制作为反制措施。
+
+高市在中国遭冷落
 
 据日本共同社报道，中国国家主席习近平与高市早苗在此次亚太经合组织论坛开幕式上有一个简短接触，当时高市主动和习近平搭话，但是未得到回应。
 
@@ -4515,223 +4823,3 @@ Your feedback will be used to help improve Google Translate
 艾德菲大学政治学教授王维正告诉美国之音，高市和习近平在APEC上的短暂会面，是自去年11月两国爆发激烈外交争端以来，两人的首次接触，而此次高市所受到的待遇，更是反映出目前日中关系处于低潮期。
 
 日本政府可能在2026年底前通过内阁会议修改《国家安全保障战略》《国家防卫战略》和《防卫力量整备计划》这三份安保文件。观察人士普遍认为，日中关系恐将面临更为紧张的局面。
-
-標籤：印太、美国、中国、每日要闻
-
-
----
-### 美中俄元首重申冷战时期防止核冲突共识--“核战争打不赢，也打不得”
-
-*2026-11-19 17:59*
-
-台北 —
-
-11月19日(星期四)，美中俄三国元首在历史性会谈后发表《和平宣言》，重申“核战争打不赢，也打不得”。分析人士说，《和平宣言》最重要的部分就是三国就核战争达成共识，虽然有关核战争的声明含糊简短，也没有明确的交付成果，但因为三国“基本上同意不让其他国家拥有核武器，避免拥有核武器，并避免彼此之间发生核战争，”所以，结果已经好于预期。
-
-唐纳德·特朗普(Donald Trump)总统与中国领导人习近平以及俄罗斯总统弗拉基米尔·普京(Vladimir Putin)在进行了大约90分钟的闭门会谈后，签署并发表了“ 美俄中三国元首和平宣言 ”(U.S.-Russia-China Heads of State Declaration toward Peace)。宣言包括四大要点：承诺改革联合国；计划提高精炼石油产品的生产和供应；同意国际刑事法院和类似机构不应滥用权力以及确认核战争中不会有赢家。
-
-“核战争打不赢，也打不得”是冷战时期由美国总统罗纳德·里根(Ronald Reagan)与前苏联最高领导人米哈伊尔·戈尔巴乔夫(Mikhail Gorbachev)在1985年日内瓦峰会上共同确立的著名核军控原则。2022年1月3日，联合国安理会五个常任理事国(中国、俄罗斯、美国、英国、法国，同时也是《不扩散核武器条约》承认的五个法定有核国家)领导人发表《关于防止核战争与避免军备竞赛的联合声明》，明确申明“核战争打不赢也打不得”。
-
-声明说，三国元首就当前国际形势深入交换了意见，致力于维护战略稳定和国际安全；三国也将就减少核风险、防止核扩散进行对话，但并未就削减核武数量或核查机制达成具体协议。
-
-华盛顿智库哈德逊研究所的政治军事中心主任兼高级研究员理查德·魏茨(Richard Weitz)在接受美国之音采访时说，这份声明比预期的要好。
-
-“我觉得这在一定程度上回应了军控界的关切。他们没有承诺立即裁军来满足他们的军事关切。但他们基本上同意不让其他国家拥有核武器，避免核武器，避免彼此之间发生核战争。所以这算是好事，比人们预期的要好。”他说。
-
-三方会晤前，许多观察人士认为，本次会晤的象征意义超出实质性进展。
-
-总部位于华盛顿的非营利组织美国高级国防研究中心C4ADS的分析师艾伦·马加德(Allen Maggard)认为这样一份声明可以提升三方的形象。
-
-“与美国在核不扩散问题上合作，有助于提升俄罗斯所宣称的大国地位；而与俄罗斯合作，则能使美国展现出其具有前瞻性的问题解决能力。在核不扩散问题上开展合作是一项明智的政策，不仅因为它能保障各方安全，还能提升各方的形象。北京或许并不打算削减中国的核武库，但同意就核不扩散问题展开对话对北京而言并无任何成本，反而有助于提升中国作为负责任的全球大国的形象。”马加德在给美国之音的电子邮件中说。
-
-特朗普呼吁削减核武器 重申不允许伊朗拥有核武
-
-特朗普总统一直以来主张美中俄罗就减少核风险以及防止核扩散进行会谈。
-
-特朗普在闭门会前表示，作为迄今世界上三个最大的核武国家，美国、俄罗斯和中国可以讨论如何减少地球上的核武器数量，并降低这些武器有朝一日被使用的风险。
-
-根据瑞典斯德哥尔摩国际和平研究所“2026年全球核武报告”，截至今年1月，俄罗斯与美国拥有逾5千枚核弹头，近年来积极扩核武库的中国以620枚位居第三。
-
-美俄之间的《新削减战略武器条约》(New START)已于2026年2月正式到期。特朗普期望能将中国纳入一项“新的、改进的、现代化的”协议，但中国长期以来拒绝参与涉及削减或限制自身核武库的核军控谈判，主张核武库规模远超自身的美国和俄罗斯应率先承担裁军责任。
-
-特朗普说道，美中俄三国元首会晤举世瞩目、非常重要，创造了历史。三方应共同防止核扩散，避免核武器给人类带来灾难。他还强调，国家一旦拥有核武器，就很难再放弃；美国不会允许伊朗拥有核武器。
-
-习近平称建立无核武器世界 中国核武裁撤进程仍待观察
-
-针对三方会谈上的核问题，新华社报道称，中国国家主席习近平表示，核武器是悬在人类头上的“达摩克利斯之剑”，应该全面禁止并彻底销毁，最终建立无核武器世界。核战争打不赢也打不得。要尽一切努力防止核战争，遵守《不扩散核武器条约》，维护全球战略稳定。
-
-哈德逊研究所的魏茨认为，这是习近平在“巧妙地、先发制人地回避”美国要求中国参与军控的呼声。“他重申了我们早已知晓的立场，即中国声称希望消除核武器，但他却避而不谈他们经常暗示的那部分，那就是美国和俄罗斯必须率先行动，因为他们拥有更多核武器，中国才会效仿。我推测这仍然是中国的立场，但他很聪明地没有直接说出来。”
-
-魏茨说，习近平这么做既没有质疑美国在核裁军问题上的立场，也没有表示支持。他只是表达了对消除核武器的广泛支持，但没有为此做出任何具体承诺。
-
-另有观察人士说，习近平看似响应特朗普的主张，也抬高了自身的道德地位，然而中国在多大程度上会着手裁撤核武仍有待观察。
-
-台湾大学政治系副教授陈世民接受美国之音采访时表示，裁撤核武涉及庞大且复杂的幕僚作业，绝对不是三个领导人第一次碰面就能谈成的议题。习近平话虽然说得漂亮，但依然没提出具体的核裁武谈判进程。
-
-位于台北的政治大学国关中心研究员严震生则认为，习近平这次在谈及无核化的用词积极度，令人大感意外。
-
-他解释说，中国一直以来都不愿和美俄谈控核、裁核，可是这一次不仅愿意谈，习近平直接就提出“全面销毁核武”的提议，如果真能落实，中国在无核化和平运动中将有它的历史定位。
-
-严震生告诉美国之音：“来自于一个已经有核武，而且很有潜在能力发展更多的，他提出来，那至少他要对他自己的话负责吧。 他应该不会再去增加(核武)了，已经算是对他的提案是比较负责的，那你们(美俄)都减，我们就跟着减。”
-
-香港智明研究所总监许桢认为，中国在这个议题上已经占据道德高地，接下来就是看俄罗斯和美国这两个核大国，再视情况决定裁撤核武进度。
-
-许桢说，在中国看来，美国推动“奥库斯”(AUKUS)促成澳大利亚拥有核潜舰、允许韩国建造核潜舰都属于广义“核扩散”；另一方面普京动辄以动用核武威胁乌克兰，也绝不是北京乐见的情况。
-
-普京故意展示核肌肉，维护其大国地位
-
-相较于习近平正面回应裁撤核武议题，克里姆林宫的声明与新华社报道都未提及普京对该议题的反应。
-
-相反地，普京在三方会谈前似乎有意展现俄罗斯的核肌肉。
-
-星期二，俄罗斯2架具备核武搭载能力的Tu-95MS战略轰炸机飞抵越南，为苏联时代以来首见。韩国、日本、台湾均宣称俄罗斯军机侵入其防空识别区。
-
-另外，在亚太经合组织峰会期间，俄罗斯国营电视台罕见公开拍摄到陪同普京访问，并携带核手提箱的军官。
-
-当时，俄罗斯国营电视台记者叶夫根尼·波波夫(Yevgeny Popov)指着公文包告诉观众：“这就是核按钮手提箱。” 随行的军官微笑着证实，这的确是“切格特”（Cheget），是俄罗斯核武指挥与控制系统的一部分。
-
-哈德逊研究所的魏茨认为，这是普京在故意展示俄罗斯的核威慑力，以维持俄罗斯的大国地位。
-
-他说：“我认为俄罗斯人最不愿意移除核武器，因为如果没有核武器，普京就不会被邀请参加这类会议。俄罗斯经济规模只有美国的十分之一，中国的八分之一。所以，俄罗斯维持大国地位的唯一途径就是展示这类武器。”
-
-奥斯陆和平研究所的研究员帕维尔·巴耶夫(Pavel Baev)在三方会谈前对美国之音表示，核裁军确实非常重要，如果特朗普与习近平能向普京传达这样的信息，将会非常有用。
-
-“在与乌克兰的战争中，核升级的风险正显著增加……如果这两位全球级的人物，能够以各自的方式，巧妙地向弗拉基米尔·普京解释，他根本不应该考虑这种事情，那就非常有用了。”他说。
-
-美国之音记者斯洋、魏之对本文也有贡献。
-
-
----
-### 特朗普总统抵达深圳 中国国家主席习近平机场迎接
-
-*2026-11-18 10:55*
-
-下一页
-
-关闭 上一页 下一页
-
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/img/player-spinner.png?w=800&ssl=1&quality=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
-
-<div align="center"><img src="https://www.voachinese.com/a/trump-arrives-shenzhen-ahead-of-trilateral-summit-20261118/8224985.html" alt="Image 4: 16x9 Image"></div><p align="center"><em>Image 4: 16x9 Image</em></p>
-
-此图片内容敏感，有些人可能会觉得反感或不安。 点击显示
-
-Print Options:
-
-* - [x] 图片 * - [x] Multimedia
-
-* - [x] Embedded Content * - [x] 评论
-
-取消 打印
-
-Link has been copied to clipboard
-
-关注我们
-
-检索
-
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-compact.svg?cb=325" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
-
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo.svg?cb=325" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
-
-直播
-
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=800&ssl=1&quality=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=800&ssl=1&quality=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
-
-特朗普总统抵达深圳 中国国家主席习近平机场迎接
-
-分享
-
-* 复制链接 * Facebook * Twitter * WhatsApp * WhatsApp * Telegram * Line * Line * Email
-
-VOA快讯
-
-中国时间 12:00 2026年12月15日 星期二
-
-* 郑裕文
-
-2026年11月18日 18:55
-
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/7efc5759-a014-4eb6-f017-08df3efe22be_w1023_r1_s.jpg?w=800&ssl=1&quality=75" alt="Image 9: 美国总统唐纳德·特朗普抵达中国深圳宝安国际机场，中国国家主席习近平前往机场迎接。(2026年11月18日)"></div><p align="center"><em>Image 9: 美国总统唐纳德·特朗普抵达中国深圳宝安国际机场，中国国家主席习近平前往机场迎接。(2026年11月18日)</em></p>
-
-美国总统唐纳德·特朗普抵达中国深圳宝安国际机场，中国国家主席习近平前往机场迎接。(2026年11月18日)
-
-美国总统唐纳德·特朗普(Donald Trump)星期三(11月18日)抵达中国深圳，中国国家主席习近平前往机场迎接。特朗普总统将在深圳出席亚太经合组织(APEC)领导人会议，并与习近平和俄罗斯总统弗拉基米尔·普京(Vladimir Putin)举行历史性的三方峰会，这标志着特朗普总统此次亚洲外交之行的高潮。
-
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/69e5ed49-4a4b-4e49-0b9a-08df3efe32e2_w250_r0_s.jpg?w=800&ssl=1&quality=75" alt="Image 10: 美国总统唐纳德·特朗普抵达中国深圳宝安国际机场，中国国家主席习近平前往机场迎接。(2026年11月18日)"></div><p align="center"><em>Image 10: 美国总统唐纳德·特朗普抵达中国深圳宝安国际机场，中国国家主席习近平前往机场迎接。(2026年11月18日)</em></p>
-
-特朗普总统在中国当地时间星期三下午4点43分抵达深圳宝安国际机场，中国领导人习近平前往机场迎接。这是习近平就任中国国家主席以来，首次到机场迎接来访的外国领导人。今年9月23日习近平访美时，特朗普总统曾亲赴华盛顿安德鲁斯空军基地迎接。
-
-星期三稍早，俄罗斯总统普京抵达深圳时，到机场迎接他的是中共中央政治局常委、中央书记处书记蔡奇。
-
-特朗普总统将在星期三晚间参加APEC峰会领导人欢迎晚宴，星期四出席APEC领导人峰会后，他将与习近平举行今年以来美中第三次领导人峰会。
-
-美国官员将此次美中领导人峰会主要定位为检视既有承诺的落实情况，而非谈判一项全面的新协议。
-
-美国财政部长斯科特·贝森特(Scott Bessent)上星期二表示，美国希望与中国建立“更加平衡”的经济关系，目标是“去风险，而非脱钩”。
-
-不过，美中双方在稀土供应、农产品采购和关税减让方面仍有分歧，新的科技争端进一步增加了会谈的压力。
-
-美国商务部11月16日宣布新规，针对通过海外数据中心远程获取美国先进芯片和服务器算力的活动加强管制。北京星期二谴责这一措施，称其背离两国领导人达成的共识，并威胁采取反制措施。
-
-美国国务院中文发言人贾博(Jakob Lengacher)星期二在马尼拉接受美国之音记者黄耀毅专访时表示，特朗普总统在中国访问期间，肯定会提到超级智能(通常称人工智能或AI)。
-
-“因为美国政府认为超级智能这个领域具有强大的潜力，也是推动经济增长的最有效措施之一。所以美国在参加东盟峰会有讨论到超级智能，出席APEC，很有可能会讨论到超级智能，因为大家都非常关注这个新型技术。”他说。
-
-特朗普总统星期二表示，他预计中国国家主席习近平会主动向他提出台湾议题。对此，贾博表示，美国重视亚太地区的和平稳定，美国的对台政策保持不变。
-
-“川普总统说他自己不会提的，但是他估计习近平就会提到。美国对台政策保持不变，我们还是要维持现状，反对任何一方单方面改变现状，毕竟美国重视的就是南中国海，甚至整个亚太地区的和平稳定。“贾博说。
-
-星期四在与习近平结束会谈后，特朗普总统将与习近平、普京举行美中俄三方峰会。
-
-特朗普总统星期一在启程前往亚洲时告诉记者，他将与习近平和普京讨论核武器、伊朗以及乌克兰。
-
-“我们将讨论无核化问题。我们会谈到伊朗。伊朗问题目前很好。但我们还是会简单谈谈伊朗。我们将讨论我最喜欢的话题--乌克兰。”他说。
-
-三方峰会还将触及哪些具体议题，美国国务院中文发言人贾博对美国之音表示：“具体的话题现在有点过早说，特朗普总统说，他参加这次三方会面，非常想要讨论无核化问题，因为他非常重视和平。而他认为在实现无核化方面取得一定的进步对维护世界和平，至关重要。”
-
-中国曾多次拒绝特朗普提出的美俄中三方核军控会谈的提议。中国表示，现阶段要求中方参加裁军谈判不公平、不合理，也不可能。中国还提出三方核裁军对话的前提条件是，美国和俄罗斯必须首先大幅削减各自的核武库。
-
-美国官员们也淡化了就核问题达成新协议的可能性，并表示此次会谈将是一个起点。“我们预计不会达成任何协议，”一位美国高级官员表示，“我会将此视为两国领导人之间对话的切入点，是双方领导人之间的首次对话。”
-
-分析人士普遍认为，三方会谈的象征意义大于实际意义，不会有重大突破。
-
-智库新欧亚战略中心研究中俄关系的副研究员阿列克谢·奇加达耶夫(Aleksei Chigadaev)对美国之音说，中国控制了峰会，北京是不会允许任何有关重大谈判或是引人注目的文件出现的。
-
-“也许会发表一份声明或联合声明，探讨为了确保核武器安全，有必要控制人工智能的发展。我认为他们会在这一点上达成共识。”他说。
-
-打印
-
-VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持人
-
-This item is part of
-
-* #### 史无前例的美中俄三方会谈，不容错过的几个关键问题 * #### 美国收紧芯片管制，特习深圳会晤面临新考验 * #### “四方安全对话”峰会结束，美日印澳深化“自由开放的印太”愿景 * #### 特朗普在马尼拉会晤地区伙伴，开启亚洲之行 * #### 美国封堵中国通过海外数据中心远程使用先进超级智能芯片 * #### 美国众议院两党报告指中国削弱美国制造业，呼吁重建关键产业
-
-关闭
-
-* 关注我们
-
-* * * * * * * * * *
-
-* 网上服务
-
-* 卫星信息
-
-* 其他信息
-
-中国时间
-
-XS
-
-SM
-
-MD
-
-LG
-
-<div align="center"><img src="https://i3.wp.com/t.co/i/adsct?w=800&ssl=1&quality=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
-
-<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=800&ssl=1&quality=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>

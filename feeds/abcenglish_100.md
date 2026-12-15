@@ -1,4 +1,24 @@
-### How an explosion in Serbia highlights dangers for migrant labour
+### Big Build program a 'pot of honey' for bikie gangs, expert says
+
+*2026-12-15 07:30｜Costa Haritos and Antonia O'Flaherty*
+
+Victoria Police's anti-gangs expert told the royal commission that rival outlaw motorcycle gangs made an unlikely peace on Big Build construction projects to rake in "decent money".
+
+標籤：Royal Commissions
+
+
+---
+### Pauline Hanson feeds Guinness to reindeer
+
+*2026-12-15 07:27｜Courtney Gould*
+
+Australians are being reminded not to give their animals alcohol this holiday season after Pauline Hanson fed a reindeer a pint of Guinness.
+
+標籤：Federal Government、Government and Politics、Federal Parliament
+
+
+---
+### Deadly blast in Serbia sends shock waves through Indonesian migrant workforce
 
 *2026-12-15 07:05｜Natasya Salim*
 
@@ -8,7 +28,7 @@ Economic pressure in Indonesia has forced many to look for work abroad. That has
 
 
 ---
-### Teen's brutal machete attack sparks push for tougher youth violence laws
+### Perth mum launches petition to address youth mob violence after son attacked
 
 *2026-12-15 07:00｜Lucy Murray*
 
@@ -98,13 +118,13 @@ The industry group slams the "shock" decision to reject plans for the Bowdens Si
 
 
 ---
-### Woolworths struggles to track stock and roster staff a week into cyber attack
+### Stock chaos and shift cuts at Woolworths one week on from hack
 
 *2026-12-15 05:21｜Bronwyn Herbert and Cam Wilson*
 
 Internal messages seen by the ABC show Woolworths staff are tracking stock by hand and losing shifts days before Christmas, while the company says supply is plentiful.
 
-標籤：Cyber Security、Cyber Crime、AI、AI Ethics
+標籤：Cyber Security、Cyber Crime
 
 
 ---
@@ -225,23 +245,3 @@ Australian women and people with a cervix will have access to a home testing opt
 A Swiss sailor sent a video message to his son, laughing and saying he was about to cast off; just days later, he was probably dead, a coroner has found in her report.
 
 標籤：Missing Person
-
-
----
-### Woman avoids jail time over Kings Highway fatal crash
-
-*2026-12-15 02:41｜Harry Frost*
-
-74-year-old Joyce Catherine Wilkie has been sentenced to 18 months imprisonment by way of an intensive corrections order.
-
-標籤：Courts、Crime
-
-
----
-### Farmers recovering from drought donate $100k of hay to struggling producers
-
-*2026-12-15 02:32｜Brooke Neindorf*
-
-Brenton Davey turns his attention from recovering from prolonged dry conditions to helping interstate farmers by sending them hay.
-
-標籤：Agricultural Crops、Crop Harvesting、Regional Communities、Weather、Farmers

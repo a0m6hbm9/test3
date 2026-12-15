@@ -446,6 +446,86 @@ Deputy Director: Cao Dinh Trung
 
 
 ---
+### 2026/12/05
+
+*2026-12-15 08:02*
+
+English
+
+<div align="center"><img src="https://i3.wp.com/flagcdn.com/24x18/gb.png?w=800&ssl=1&quality=75" alt="Image 26"></div><p align="center"><em>Image 26</em></p>
+
+English
+
+Vietnamese
+
+Chinese
+
+French
+
+German
+
+Indonesian
+
+Japanese
+
+Khmer
+
+Korean
+
+Lao
+
+Russian
+
+Spanish
+
+Thai
+
+关注 VOVworld
+
+(084) 24 38266809 24 38266809)
+
+(084) 38266707 38266707)
+
+[vovworld@vov.vn - vovtq@sina.com](mailto:vovworld@vov.vn - vovtq@sina.com)
+
+* * English * Vietnamese * Chinese * French * German * Indonesian * Japanese * Khmer * Korean * Lao * Russian * Spanish * Thai
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/2026-03/Frame%20499%20%282%29.png" alt="Image 60"></div><p align="center"><em>Image 60</em></p>
+
+English English)
+
+1. 一周音频
+
+Facebook
+
+Tag:VOV VOVWORLD
+
+●
+
+苏林总书记、国家主席：越南愿与二十国集团和国际社会一道促进对话、加强合作
+
+2026年越南工贸部门126家卓越和模范企业获表彰
+
+查看全部
+
+美国战略与国际问题研究中心评估在G20框架下推进美越贸易关系的前景
+
+2026年越南国际防务展开幕：和平、友谊、合作、共同发展
+
+越南之声对外部
+
+Director: Pho Cam Hoa
+
+Deputy Director: Nguyen Thu Hoa
+
+Deputy Director: Bui Manh Hung
+
+Deputy Director: Cao Dinh Trung
+
+(084) 38266707 38266707)
+
+
+---
 ### 2026年越南国际防务展揭幕
 
 *2026-12-10*
@@ -1616,6 +1696,400 @@ Deputy Director: Cao Dinh Trung
 
 
 ---
+### 将海外侨胞资源引入国家发展的正确轨道
+
+*2026-09-10*
+
+Chinese
+
+English
+
+Vietnamese
+
+Chinese
+
+French
+
+German
+
+Indonesian
+
+Japanese
+
+Khmer
+
+Korean
+
+Lao
+
+Russian
+
+Spanish
+
+Thai
+
+关注 VOVworld
+
+(084) 24 38266809 24 38266809)
+
+(084) 38266707 38266707)
+
+[vovworld@vov.vn - vovtq@sina.com](mailto:vovworld@vov.vn - vovtq@sina.com)
+
+* * English * Vietnamese * Chinese * French * German * Indonesian * Japanese * Khmer * Korean * Lao * Russian * Spanish * Thai
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/2026-03/Frame%20499%20%282%29.png" alt="Image 57"></div><p align="center"><em>Image 57</em></p>
+
+Chinese Chinese)
+
+1. 越南新纪元
+
+Facebook
+
+2026/09/10, Thứ năm, 14:57
+
+[VOVWORLD] - 在过去二十多年里，人数超过650万的海外越南人群体已成为国家的重要资源。除资金资源外，海外侨胞在知识、经验和国际人脉方面的资源，也正通过适当的体制和机制，准确投入到新纪元国家发展洪流中。
+
+<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-09/10.09_tsct_am_01_0.jpg?w=800&ssl=1&quality=75" alt="Image 73"></div><p align="center"><em>Image 73</em></p>
+
+在新阶段，问题不在于如何让海外侨胞作出更多贡献，而在于如何让有能力、有意愿贡献的人找到正确的地方、正确的需求，以及足够便利的机制，将其能力转化为国家的价值。中央第23号决议正是一个重要基础，为海外侨胞直接、实质和有效参与国家发展进程提供了机制和便利条件。
+
+海外侨胞的积极反响
+
+中央关于海外越南人工作的第36号决议颁布二十多年后，近期出台的第23号决议也正引发世界各地越南人社区的关注和积极响应。旅俄越南人协会副主席兼秘书长陈富顺表示："第23号决议有重要变化。第一，其核心是确定海外侨胞的地位和资源。以前是重要资源，现在是重要的战略资源。以前我们只将海外侨胞定义为民族大团结不可分割的一部分，如今第23号决议确定海外侨胞是助力国家发展的非常重要的资源之一。"
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-09/10.09_tsct_am_02_0.jpg" alt="Image 74: 旅俄越南人协会副主席兼秘书长陈富顺"></div><p align="center"><em>Image 74: 旅俄越南人协会副主席兼秘书长陈富顺</em></p>
+
+旅俄越南人协会副主席兼秘书长陈富顺
+
+从对地位认识的变化出发，第23号决议也提出了更大力发挥海外越南人资源作用的要求，不仅是资金，还包括智慧、专业、管理经验和国际人脉。从这一实际出发，广大海外侨胞正以新的心态准备为国家作出贡献。
+
+关注苏林总书记、国家主席对法国进行国事访问的越法全球对接协会（GCVF）主席陈辉煌期望："最重要的是如何将宏观战略层面的承诺转化为具体的合作计划，为两国人民和企业带来切实利益。总体而言，法国拥有许多与越南当前发展需求相契合的优势，特别是在科技、创新、高素质人才培养、绿色转型、能源和金融等领域。"
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-09/10.09_tsct_am_03_0.jpeg" alt="Image 75: 越法全球对接协会主席陈辉煌"></div><p align="center"><em>Image 75: 越法全球对接协会主席陈辉煌</em></p>
+
+越法全球对接协会主席陈辉煌
+
+与此同时，法国Bullion医院功能康复科主任武全忠医生表示："我们有大量在法国生活和工作的越南科技人才。推动越法关系将有助于更好地开发这一知识资源，比如加强各院所、大学之间的培训合作，以及推动由海外侨胞专家发挥核心作用的科技项目。"
+
+越南与世界间的桥梁
+
+发挥每一位海外越南人作为越南与世界桥梁的作用，是新形势下一个合适的方向。在近期的出访中，党和国家领导人一直特别关注，并举行与海外越南人社区的会面和接触，强调，海外侨胞不仅是越南民族共同体不可分割的一部分，更是国家发展进程中的重要资源，特别是在知识、技术、治理经验和国际人脉方面。
+
+这一信息得到了日益积极的响应，正如旅居荷兰的吴氏碧玉女士和澳大利亚4Ways集团总经理李黄维所分享：
+
+"每一位海外侨胞背后都有一个知识生态系统和资源，可以与越南对接，为国家的教育、科技和经济发展作出贡献。越南日益开放，海外侨胞希望合作并与越南共同发展。"
+
+"法律和支持企业的机制日益明确，为海外侨胞回国投资创造了有利条件。我愿继续联系更多海外伙伴和企业，共同回到家乡开展长期合作与发展。"
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-09/10.09_tsct_am_04_0.png" alt="Image 76: 旅居荷兰的吴氏碧玉女士和澳大利亚4Ways集团总经理李黄维"></div><p align="center"><em>Image 76: 旅居荷兰的吴氏碧玉女士和澳大利亚4Ways集团总经理李黄维</em></p>
+
+旅居荷兰的吴氏碧玉女士和澳大利亚4Ways集团总经理李黄维
+
+越来越多的海外越南专家、科学家和企业家回国，带来知识、技术、经验和国际人脉，直接为国家发展作出贡献。特别是，年轻一代海外越南人正成为连接越南与全球知识、技术、市场和机遇的"节点"，为家乡增添更多资源。
+
+Tag:VOV /VOVWORLD /海外 /侨胞 /资源 /引入 /国家 /发展 /正确 /轨道
+
+This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.
+
+您的评论将在发布前经过审核 提交评论
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_large/public/2026-09/3.9-tsct_am-anh_1_0.jpg" alt="Image 78"></div><p align="center"><em>Image 78</em></p>
+
+[VOVWORLD] - 由越共中央政治局、书记处于2026年9月3日上午组织的政治局若干决议、指示全国贯彻落实会议，不仅是一次广泛深入的政治活动，更传递了具有分量的信息，体现了越南国家治理思维中的战略眼光，也将提升党在新纪元的领导能力。
+
+<div align="center"><img src="https://vovworld.vn/zh-CN/yuenan-tengfeixinjiyuan/jianghaiwaiqiaobaoziyuanyinruguojiafazhandezhengqueguidao-2464348.vov5" alt="Image 79"></div><p align="center"><em>Image 79</em></p>
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_medium/public/2026-08/27.08_tsct_am_01_0.jpg" alt="Image 80"></div><p align="center"><em>Image 80</em></p>
+
+[VOVWORLD] - 从2004年3月26日的第36号决议到2026年8月2日的第23号决议，中央政治局关于海外越南人工作的思维已有了重要发展。如果说第36号决议为巩固民族大团结、关心、支持和创造条件让海外同胞心系祖国奠定了基础，那么第23号决议则进一步提升了思维高度——不仅建立联系，更要主动发挥资源作用，创造空间让海外越南人共同参与国家建设与发展。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_medium/public/2026-08/bq-20.8-tsct%20am-anh%201.jpg" alt="Image 82"></div><p align="center"><em>Image 82</em></p>
+
+[VOVWORLD] - 越南人民正沉浸在纪念八月革命胜利81周年的热烈气氛中。八月革命不仅结束了殖民封建统治，更是一场为了人民的革命——为了人民的生存权、自由权和追求幸福权利的革命。自这场伟大胜利以来，人民的幸福已成为国家各个发展阶段的最优先目标。
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/bg-audio.png" alt="Image 84"></div><p align="center"><em>Image 84</em></p>
+
+Video Player is loading.
+
+Play Video
+
+Play Skip Backward Skip Forward
+
+Mute
+
+Current Time 0:00
+
+/
+
+Duration 0:00
+
+Loaded: 0%
+
+0:00
+
+Stream Type LIVE
+
+Seek to live, currently behind live LIVE
+
+Remaining Time-0:00
+
+1x
+
+Playback Rate
+
+Chapters
+
+* Chapters
+
+Descriptions
+
+* descriptions off, selected
+
+Subtitles
+
+* subtitles settings, opens subtitles settings dialog * subtitles off, selected
+
+Audio Track
+
+Picture-in-Picture Fullscreen
+
+This is a modal window.
+
+Beginning of dialog window. Escape will cancel and close the window.
+
+Text Color Opacity Text Background Color Opacity Caption Area Background Color Opacity
+
+Font Size Text Edge Style Font Family
+
+Reset restore all settings to the default values Done
+
+Close Modal Dialog End of dialog window.
+
+最新推荐
+
+● 永旺集团计划在越南追加20亿美元投资
+
+● 甘肃地震：搜救行动结束
+
+● 苏林总书记、国家主席：越南愿与二十国集团和国际社会一道促进对话、加强合作
+
+● 俄罗斯宣布圣诞及新年期间在乌克兰实施三轮停火
+
+● 2026年越南工贸部门126家卓越和模范企业获表彰
+
+● 越美结束ART协定谈判
+
+● 越南西宁省第11区人民法院通知书
+
+● 2026/12/14
+
+● 越方领导人就甘肃地震灾害向中方致慰问电
+
+● 将越南美术中的胡志明主席形象介绍给国际友人
+
+热点新闻
+
+越南之声对外部
+
+Director: Pho Cam Hoa
+
+Deputy Director: Nguyen Thu Hoa
+
+Deputy Director: Bui Manh Hung
+
+Deputy Director: Cao Dinh Trung
+
+(084) 38266707 38266707)
+
+
+---
+### 胡志明市为近7000名烈士家属采集DNA样本
+
+*2026-11-12*
+
+Chinese
+
+English
+
+Vietnamese
+
+Chinese
+
+French
+
+German
+
+Indonesian
+
+Japanese
+
+Khmer
+
+Korean
+
+Lao
+
+Russian
+
+Spanish
+
+Thai
+
+关注 VOVworld
+
+(084) 24 38266809 24 38266809)
+
+(084) 38266707 38266707)
+
+[vovworld@vov.vn - vovtq@sina.com](mailto:vovworld@vov.vn - vovtq@sina.com)
+
+* * English * Vietnamese * Chinese * French * German * Indonesian * Japanese * Khmer * Korean * Lao * Russian * Spanish * Thai
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/2026-03/Frame%20499%20%282%29.png" alt="Image 56"></div><p align="center"><em>Image 56</em></p>
+
+Chinese Chinese)
+
+1. 新闻
+
+Facebook
+
+2026/11/12, Thứ năm, 17:46
+
+[VOVWORLD] - 11月12日上午，胡志明市公安局与相关部门协调，启动2026年 DNA 样本采集活动的第二阶段，预计将为该市6920多名烈士的亲属采样。
+
+<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-11/bq-16-thanh_pho-anh_1.jpeg?w=800&ssl=1&quality=75" alt="Image 72: 烈士亲属在富润坊的样本采集点登记采集 DNA 样本。"></div><p align="center"><em>Image 72: 烈士亲属在富润坊的样本采集点登记采集 DNA 样本。</em></p>
+
+烈士亲属在富润坊的样本采集点登记采集 DNA 样本。
+
+在这一阶段，胡志明市公安局在土龙木坊、巴地坊和富润坊设立了三个 DNA 样本采集点。此外，流动采集队已做好准备，将上门为年老体弱或残疾的烈士家属采集样本。
+
+胡志明市公安局副局长陈鸿明大校在活动上致辞时说：“每一座无名烈士墓都是其家人永难磨灭的伤痛。这也代表着我们对前辈的责任和感恩。我们必须努力奋斗，全身心投入，竭尽全力履行这项责任。”
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-11/bq-16-thanh_pho-anh_2.jpeg" alt="Image 73: 胡志明市公安局副局长陈鸿明大校。"></div><p align="center"><em>Image 73: 胡志明市公安局副局长陈鸿明大校。</em></p>
+
+胡志明市公安局副局长陈鸿明大校。
+
+预计，胡志明市为烈士亲属采集 DNA 样本的高峰期将持续到11月17日。（完）
+
+Tag:VOV /VOVWORLD /胡志明市 /烈士 /家属 /采集 /DNA /样本
+
+This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.
+
+您的评论将在发布前经过审核 提交评论
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_large/public/2026-09/bq-19.9-am%20toi-25-%20quy%20tap.jpg" alt="Image 75"></div><p align="center"><em>Image 75</em></p>
+
+[VOVWORLD] - K90队在干丹省归集了8具烈士遗骸，在磅清扬省归集了2具烈士遗骸。
+
+<div align="center"><img src="https://vovworld.vn/zh-CN/xinwen/huzhimingshiweijin7000minglieshijiashucaijidnayangben-2479934.vov5" alt="Image 76"></div><p align="center"><em>Image 76</em></p>
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_medium/public/2026-08/1008_am_16_0.jpg" alt="Image 77"></div><p align="center"><em>Image 77</em></p>
+
+[VOVWORLD] - 国会副主席阮氏红同中央工作代表团及莱州省领导走访慰问优抚家庭，并向平流乡50户政策家庭、革命有功人员、橙剂受害者和特困家庭赠送慰问品。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_medium/public/2026-08/15-doi_k93.jpg" alt="Image 79"></div><p align="center"><em>Image 79</em></p>
+
+[VOVWORLD] - 安江省省军事指挥部政治处K93队8月8日在安江省知尊乡苏顺村搜寻并归集了4具烈士遗骸。至此，自8月初至今，K93队已在安江省搜寻和归集了11具烈士遗骸。
+
+<div align="center"><img src="https://vovworld.vn/themes/custom/vov_5/images/bg-audio.png" alt="Image 81"></div><p align="center"><em>Image 81</em></p>
+
+Video Player is loading.
+
+Play Video
+
+Play Skip Backward Skip Forward
+
+Mute
+
+Current Time 0:00
+
+/
+
+Duration-:-:-
+
+Loaded: 0%
+
+0:00:00
+
+Stream Type LIVE
+
+Seek to live, currently behind live LIVE
+
+Remaining Time--:-:-
+
+1x
+
+Playback Rate
+
+Chapters
+
+* Chapters
+
+Descriptions
+
+* descriptions off, selected
+
+Subtitles
+
+* subtitles settings, opens subtitles settings dialog * subtitles off, selected
+
+Audio Track
+
+* default, selected
+
+Picture-in-Picture Fullscreen
+
+This is a modal window.
+
+Beginning of dialog window. Escape will cancel and close the window.
+
+Text Color Opacity Text Background Color Opacity Caption Area Background Color Opacity
+
+Font Size Text Edge Style Font Family
+
+Reset restore all settings to the default values Done
+
+Close Modal Dialog End of dialog window.
+
+最新推荐
+
+● 永旺集团计划在越南追加20亿美元投资
+
+● 甘肃地震：搜救行动结束
+
+● 苏林总书记、国家主席：越南愿与二十国集团和国际社会一道促进对话、加强合作
+
+● 俄罗斯宣布圣诞及新年期间在乌克兰实施三轮停火
+
+● 2026年越南工贸部门126家卓越和模范企业获表彰
+
+● 越美结束ART协定谈判
+
+● 越南西宁省第11区人民法院通知书
+
+● 2026/12/14
+
+● 越方领导人就甘肃地震灾害向中方致慰问电
+
+● 将越南美术中的胡志明主席形象介绍给国际友人
+
+热点新闻
+
+越南之声对外部
+
+Director: Pho Cam Hoa
+
+Deputy Director: Nguyen Thu Hoa
+
+Deputy Director: Bui Manh Hung
+
+Deputy Director: Cao Dinh Trung
+
+(084) 38266707 38266707)
+
+
+---
 ### 将遗产与手工艺村纳入创意经济潮流
 
 *2026-11-26*
@@ -1987,17 +2461,3 @@ Deputy Director: Bui Manh Hung
 Deputy Director: Cao Dinh Trung
 
 (084) 38266707 38266707)
-
-
----
-### 一组歌颂劳动者的时代金曲
-
-*2026-05-03*
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260809033959im_/http:/vovworld.vn:443/sites/default/files/world/Uploaded/bichthuan/2022_05_04/quoctelaodong_XXMJ.jpg?w=800&quality=75"></div>
-
-星期日, 21:04, 03/05/2026
-
-(VOVWORLD) - 劳动创造人类，劳动更创造未来。劳动者伟大、光荣，劳动者最值得歌颂。“五一”劳动节又到了，在今天的音乐节目里，请欣赏一组歌颂劳动者的不朽之歌。
-
-Audio Player Latest Section Popular Section

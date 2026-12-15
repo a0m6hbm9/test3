@@ -1,3 +1,23 @@
+### 'Strait of Hormuz remains perilous for shipping'
+
+*2026-12-15 15:24*
+
+added by RTHK
+
+'Strait of Hormuz remains perilous for shipping'
+
+2026-12-15 HKT 15:24
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881599_1_20261215152431.jpg?w=800&ssl=1&quality=75" alt="John Denholm (third left) says the Strait of Hormuz has become more dangerous than it was during the summer. Photo: RTHK"></div>
+
+John Denholm (third left) says the Strait of Hormuz has become more dangerous than it was during the summer. Photo: RTHK
+
+The number of incidents affecting ships along the Strait of Hormuz has increased despite the recent ease of overall tensions in the Middle East, according to the International Chamber of Shipping (ICS). ICS chairman John Denholm on Tuesday said the situation for traffic through the Bab el-Mandeb – the strait at the mouth of the Red Rea – had improved, even though the Hormuz strait had become more dangerous than it had been during the summer. "Against that, Bab el-Mandeb has really opened up. I think unless you’re one of the nationalities that the Houthis are targeting, it’s pretty safe for you to go through Bab el-Mandeb, and we are seeing a huge amount of increased traffic going through the Suez Canal again, which is effectively that artery returning to normality,” he said. “I think Hormuz hasn’t become easier, but actually Bab el-Mandeb has become easier. That has a huge impact on reducing the amount of tonne miles [that ships need to sail] and increasing the efficiency of shipping.” He expressed hope there would be a peaceful resolution to the war that broke out in February, when US and Israeli forces attacked Iran, adding that the conflict has put sea farers and the marine environment at risk. Separately, Denholm expects Hong Kong to take on a new role in leading the green revolution and decarbonisation within the shipping sector due to its ability to supply green fuel to vessels. It comes as the government is working to turn the city into a high-quality green maritime fuel bunkering and trading centre. It aims to establish five green shipping and energy corridors by 2030 as unveiled in its inaugural five-year plan. “Availability of fuels is one of the big impediments to decarbonisation,” Denholm said. “Through China’s development of hydrogen, in bulk and in volume, Hong Kong is going to be one of the few places, one of the leaders in producing modern green fuels, and that is therefore going to be central to the revolution in decarbonisation.” He described the SAR as "strategically, ideally placed on the mouth of a great river with a great seaport on the main trade route", which will go from strength to strength under the government's support for the shipping sector.
+
+Edited by Tony Sabine
+
+
+---
 ### eClass system goes offline after 'malicious attack'
 
 *2026-12-15 13:47*
@@ -12,7 +32,7 @@ eClass system goes offline after 'malicious attack'
 
 An online photo shows a school laying out in a message to readers the reasons the eClass system is unavailable.
 
-An online electronic learning and school administration platform used by institutions and parents has suffered abnormal connectivity problems, with some campuses issuing notices to say the system is having issues on Tuesday. Some parents who tried to log in on Tuesday morning were unable to do so, getting instead screen messages stating that the server could not be connected and to try again later. One school posted a notice on its website saying the eClass system had a security problem. The notice said a malicious attack was found on Monday and that, after further investigation and a risk assessment, more time was needed for security checks and related work in order to safeguard school systems and data. The school said it would switch to paper-based roll calls instead of using the system. Other schools also told parents that the system was down and would be suspended for the whole of Tuesday.
+An online electronic learning and school administration platform used by institutions and parents has suffered abnormal connectivity problems, with some campuses issuing notices to say the system is having issues on Tuesday. Some parents who tried to log in on Tuesday morning were unable to do so, getting instead screen messages stating that the server could not be connected and to try again later. One school posted a notice on its website saying the eClass system had a security problem. The notice said a malicious attack was found on Monday and that, after further investigation and a risk assessment, more time was needed for security checks and related work in order to safeguard school systems and data. The school said it would switch to paper-based roll calls instead of using the system. Other schools also told parents that the system was down and would be suspended for the whole of Tuesday. In response, the Education Bureau said it was highly concerned about the outage, saying it had immediately reached out to the software developer to find out the latest progress. It also urged the supplier to carry out a thorough and full investigation of the security loopholes and to report to as well as seek help from government departments immediately when necessary. The platform is a commercial service provided by a private organisation that is procured and used by schools according to their own needs, it said. The bureau said it is maintaining close communication with schools, reminding them to take urgent measures to plug security loopholes and to activate school-based contingency mechanisms, flexibly using other channels to keep in touch with parents and handle daily school affairs, and to make flexible arrangements where necessary.
 
 Edited by Edmond Fong
 
@@ -68,7 +88,7 @@ Cyberattack hits supply chain for Woolworths
 
 2026-12-15 HKT 13:10
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881591_1_20261215124958.jpg?w=800&ssl=1&quality=70" alt="Shelves that are usually laden with products are almost barren at a Woolworths supermarket in Melbourne. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881591_1_20261215124958.jpg?w=800&ssl=1&quality=75" alt="Shelves that are usually laden with products are almost barren at a Woolworths supermarket in Melbourne. Photo: Reuters"></div>
 
 Shelves that are usually laden with products are almost barren at a Woolworths supermarket in Melbourne. Photo: Reuters
 
@@ -1024,7 +1044,7 @@ Serbia tightens security as blast toll rises to 14
 
 2026-12-14 HKT 06:54
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881393_1_20261214065437.jpg?w=800&ssl=1&quality=65" alt="A satellite photo shows the ruins of the Prva Iskra ammunition factory and neighbouring houses following the explosion on Saturday. Photo: handout via AFP"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881393_1_20261214065437.jpg?w=800&ssl=1&quality=70" alt="A satellite photo shows the ruins of the Prva Iskra ammunition factory and neighbouring houses following the explosion on Saturday. Photo: handout via AFP"></div>
 
 A satellite photo shows the ruins of the Prva Iskra ammunition factory and neighbouring houses following the explosion on Saturday. Photo: handout via AFP
 
@@ -1917,17 +1937,3 @@ Chip pilot lines 'can help make mass production jump'
 John Lee unveils a plaque at the Hong Kong Microelectronics Research and Development Institute. Photo courtesy of Information Services Department
 
 Chief Executive John Lee said on Friday that third-generation semiconductor pilot lines at Hong Kong Microelectronics Research and Development Institute will help bridge the gulf that lies between research and mass production. He said this in a speech marking the launch and plaque-unveiling ceremony of the institute's two pilot lines at the Microelectronics Centre in Yuen Long InnoPark. Since its establishment in 2024, the institute has been leading cooperative efforts in the research and development of third-generation semiconductor chips in such places as universities, enterprises and research institutions. Lee emphasised the utmost importance that pilot lines hold in helping innovative research projects make the jump to mass production. "With the launch of these two pilot lines today, the Microelectronics R&D Institute will offer strong support to the industry, providing key facilities for the process R&D equipment and materials validation that the sector needs," he said. Lee also thanked the central government for its support in developing the National Manufacturing Innovation Centre in Hong Kong, saying it facilitates the integration of the city into overall national development. He also laid out four expectations for the institute: helping assemble a public, neutral R&D platform for enterprises and universities; encouraging increased cooperation with corporates within the supply chain; promoting the development of talent in the high-tech industry; and expanding all-round connectivity, especially in the Greater Bay Area and with markets in the Belt and Road Initiative. Competition in the semiconductor industry is, Lee said, never a sprint but a marathon, and the launch of the pilot lines will help Hong Kong's determination to develop microelectronics take root.
-
-
----
-### 14 nabbed over substandard pillars at Tung Chung West
-
-*2026-12-11 12:18*
-
-added by RTHK
-
-14 nabbed over substandard pillars at Tung Chung West
-
-2026-12-11 HKT 12:18
-
-The ICAC has arrested 14 workers from the main contractor of the Tung Chung West station project for allegedly defrauding the MTR Corporation to cover up construction defects. The arrests came after the Buildings Department earlier found dozens of substandard concrete pillars with gaps at the top, failing to reach the ceiling and exposing reinforcement bars. The graft watchdog said the suspects allegedly used false documents to defraud the railway operator and carried out unauthorised repairs that failed to meet specifications in an attempt to conceal the defects. A total of 13 men and one woman, aged between 29 and 57, were arrested on Wednesday and Thursday. Those detained are seven project supervisors and seven frontline site staff. They were arrested on suspicion of conspiracy to offer an advantage to an agent, conspiracy to use documents with intent to deceive a principal, and conspiracy to defraud under the Prevention of Bribery Ordinance. According to the watchdog, 24 out of 32 concrete pillars at the station platform were found to have construction defects, with gaps below the ceiling ranging from 0.5 centimetres to more than 20 centimetres. Instead of reporting the issue to the MTR Corporation in a timely manner, the ICAC said supervisors and frontline workers allegedly stuffed the gaps with polystyrene foam, sand and gravel. The Buildings Department said the substandard pillars pose no immediate threat to structural safety because the station is supported by a temporary shoring system, which will only be removed once the project's registered structural engineering team confirms the works are properly completed. Wong Kong-yeung, a government engineer from the Highways Department, said the department would ensure the 2029 commissioning target remains unchanged. “The Highways Department will closely monitor the MTRC to ensure their remedial proposal would be accepted by the relevant department – the Buildings Department – and also after they get the necessary approval to carry out their remedial action, measure as soon as possible, so as to ensure the target commissioning of 2029 remains unchanged,” he said. Wong Wai-kit, director of investigation at the ICAC, said its probe is ongoing, including looking into how much money and how many people are involved, adding that more arrests could follow. He noted that there was no evidence indicating any MTR staff were involved, nor was there an issue with the quality of the concrete itself. Asked if the ICAC would proactively conduct random checks on other public infrastructure projects, Wong said there was an established work process involving tests at each stage.

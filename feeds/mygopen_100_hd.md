@@ -96,6 +96,42 @@ Déclaration conjointe de Downing Street et du Palais de l’Élysée.
 
 
 ---
+### 【錯誤】川普宣布提供永久居留權給梁傑財妻兒？誤導描述！僅批准赴美簽證
+
+*2026-12-15*
+
+網傳川普視訊梁傑財妻兒、批准永久居留權，與事實不符。公開資訊顯示梁傑財一家獲准的是赴美簽證，而非綠卡。
+
+原始謠傳版本：主要流傳這個影片： 並在社群平台流傳：查證解釋：資料來源：FOX News - The Hill - ABC7 NY - 延伸閱讀：
+
+（1）網傳影片為 AI 生成影片，並非真實視訊畫面。（2）川普給予梁傑財一家的是赴美簽證，並非永久居留權（綠卡）。
+
+網傳「川普發給梁傑財妻兒居留權」的影片及訊息，聲稱美國總統川普近期宣布給予已故中國廚師梁傑財的妻兒永久居留權（綠卡），雙方也進行了一次視訊連線。經查證，網傳影片是 AI 生成影像，梁傑財於 12 月 4 日過世後，川普於 12 月 7 日批准梁傑財一家的赴美簽證，並非給予永久居留權，網傳訊息與事實不符。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjvIL3zAfOb6KNFvEZabq04CPBtOPmncdN_jAF_MT7dMhzvqYEM6mHgu9qRW0YpWfZzjL0LHteoymuuCXbjhz32VHNLYRd_0BiTTKVMbdRGENlQpQDavmvnDSuQWKoLgDn_vjAkWZ2KZKaNTdqc3rdwwdme3HcayZ-B7EabbChwGgrC52XXyJTqrrStJvg%2Fs1600%2Fsocial-cover-1797319861939.png&q=75"></div>
+
+川普總統今天決定，給予在紐約地鐵站被3個黑人青少年殺害的華人廚師梁傑財在中國的妻子和11歲兒子「美國永久居留權」（綠卡）。川普說：梁傑財的不幸離世令我深感悲痛。沒有哪個家庭應該承受如此令人心碎的痛苦。「我希望梁傑財的妻兒知道，面臨如此難以想像的困境之際，他們並不孤單，我的政府（美國）與梁家站在一起」。 川普說：梁的家人「理應得到支持、同情以及重建生活的機會」。 奧巴馬、克林頓、拜登、佩洛西、AOC等左派領袖都沉默，只有川普爲梁傑財大聲疾呼，高低立判！
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEiRxkZ6z7nKPsYC2C6-MNyivWMDpdvozD8xOEc7b4UbOgV5zPh4cVx05LPH0uAge26G710sIuRwdZiURGspqPyVtooNpHSQYTH-qNz3CkfRufKNN6CqjOGvxaI7CMM-3LXsQs47GI_r78ATizQFBfeprFtwTSvW6k307MkpZ7Is29724DPk4VFTjknnTQI%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-12-15%2520%25E4%25B8%258B%25E5%258D%25883.06.27-stamped.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgjTcTrvjioucFsLnpL5UzvsZwnRVnNRzdbVNUmxCSRYsqyvXBILtfA5kibKkTrevOCpaulL9nNROQ9nqAfLpoRWKlr5qcJAGYEfeTIbAqDBoeza4X7-Iee8hG8J3ba2SQaH-g8hpWDpUwvx4K0AyeTpy8S_4e0_CherX3ktDoyALOqN4hJ-8GIq92Cua4%2Fs1200%2Fclipboard.jpeg&q=75" alt="社群貼文截圖，已裁去人物畫面"></div><p align="center"><em>社群貼文截圖，已裁去人物畫面</em></p>
+
+MyGoPen 利用圖片反搜工具「Google Lens」進行搜索，可以找到社群平台 X 用戶「」於 2026 年 12 月 8 日發布的貼文，聲稱美國總統川普批准中國籍廚師梁傑財的妻兒取得永久居留權，川普也歡迎他們隨時前來美國，影片經檢視後，確認即為網傳訊息原始出處。檢視「@jimmieX07」的其他貼文，會發現他，例如川普承諾提供俄羅斯軍武援助、川普要求國防部長赫格塞斯前往中國迎接梁傑財妻兒等，而且這些貼文大多會附上一段 AI 生成影片。利用 AI 影像偵測工具「HIVE Moderation」、「」等進行檢測，會發現。根據美國（FOX News）、（The Hill）等媒體報導，梁傑財在紐約地鐵遭 3 名青少年圍毆，12 月 4 日傷重不治，紐約市長（Zohran Kwame Mamdani）於 12 月 7 日發文，表示川普已批准梁傑財一家赴美簽證，而一家也於 12 月 12 日飛抵美國，處理後事。總結來說，川普是批准梁傑財一家的赴美簽證，並非永久居留權或是綠卡，網傳訊息不正確。
+
+網傳影片有 AI 生成的痕跡，且影片中川普的聲音，也是使用深偽技術後製而成，並非真實影片
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhcQnwqAx1Cv2JMrs6SIHeIG0njWq5zWj4TRZGW8-L5CrfDKsrtP-r2NhjPAgeE6QySNiTIf1DUdTQ4t4tJfPb0JAMqSpgoukOWBiRtKUuP0JCA1GhMljIHKa2oxkiB4LPuKTKjWP0C5DRUCQi5O1-2jSW_3dCYRexSGSwupfSqnD7ixGr7XmntOkCjkRM%2Fs1200%2Fclipboard.jpeg&q=75" alt="Attestiv 影片檢測結果"></div><p align="center"><em>Attestiv 影片檢測結果</em></p>
+
+Family of slain subway victim Jacky Liang arrives in NYC after Trump approves visas, Mamdani says
+
+Trump thanks Xi for helping Jacky Liang’s family travel to US for funeral
+
+Jacky Liang's 11-year-old son, now in the US, awaits father's funeral after deadly NYC subway attack
+
+【錯誤】網傳紐約廚師梁傑財之死不存在、實為割器官？陰謀論文章！捐贈器官為家屬決定
+
+
+---
 ### 【錯誤】社群流傳馬喰町站推人落軌案監視器畫面？AI生成影像！日本警方未公開畫面
 
 *2026-12-15*
@@ -4037,35 +4073,3 @@ MyGoPen 檢視網傳訊息所附連結，可以找到 YouTube 頻道「心境平
 （五）癌症病人通常氣血虛弱 亂用反而身體更差
 
 專業的中醫藥況且是「輔助治療」，傳言卻把「食療黑木耳＋中藥山楂陳皮」講成能治療癌症，傳言錯誤
-
-
----
-### 【錯誤】橘子越爛越值錢？發黴橘子水噴植物能防爛根？專家：菌種不可控且有健康風險
-
-*2026-10-06*
-
-原始謠傳版本： 主要流傳這段影片 並在社群平台流傳： 查證解釋： 衛教資源：食藥署 - 食藥好文網 - 諮詢專家：中興大學植物病理學系名譽教授 - 曾德賜
-
-（1）傳言將發黴橘子密封做成發酵水，黴菌屬於好氧性、會受到抑制，產生的厭氧菌是好菌還是壞菌只能碰運氣，發黴橘子水就像「垃圾場」。 （2）除了黴菌本身，還可能產生有毒物質而被植物吸收，殘留在作物的話就可能危害人體或動物。
-
-網路流傳「沒想到發黴的爛橘子還能派上這麼大用場」影片，片中將發黴橘子搗碎、加入烈酒和水發酵二天。專家表示，光是發黴的橘子上可能就有上億、上兆顆黴菌孢子，搗碎過程會高度污染空氣。臺灣環境高溫高濕，不管是食物發黴、環境物品發黴都很常見，千萬別因來路不明的影片而誤以為發黴的東西還能有用處，青黴菌產生青黴素、再製成盤尼西林的例子是科學製藥的過程，不是民眾辦家家酒就可以仿效的。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEj2gBZOoj-9OMXWhwWt4xsjSFKRT2pEu2cGDDC8vpS5v3d6ByXzjwiJT1o3yJpqcNLFewv5yv7SFzY_fEd8Kcq816FzhF7jMPJ-dKUrtol4KibXOJfm382eSJewQVjny2-gckU4HCW474YvNOBaapG0IcZjEAI3jJSuUUVEEfHRBYsZ2ott7JecesmPJyQ%2Fs1600%2Fsocial-cover-1791293303883.png&q=75"></div>
-
-我是萬萬沒想到，橘子竟然越爛越值錢，真的驚呆我了，沒想到發黴的爛橘子還能拍上這麼大的用場！！！ #爛橘子 #發黴橘子
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhGVwyWOMcUNmsUfsCcfKXlfVQdn3THcqfw-2FbP4k6EVT0q7x5w2e4ZwTaCkTiRm2q0U8Iqu1F01ajVqecR_lXPPaOWDYd63_lWbwfdSKfNjHIDB_yveXXgmYkDEX_sRq3KTBai_UxDo8t5upJc5TWHENpJw_OBv16sowIS2u8dGcg7hO9fYAddz4_PU4%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-10-06%2520%25E6%2599%259A%25E4%25B8%258A9.29.32-stamped.png&q=75"></div>
-
-傳言提到「用發黴的橘子、加入兩滴烈酒和水，用保鮮膜密封兩天」。MyGoPen 致電諮詢曾任中興大學植物病理學系主任，目前為該系名譽教授的曾德賜，他表示影片中的橘子發黴的部位，上面長的黴菌根本不知道有多少種，哪些是好菌、哪些是壞菌，最後誰會變成優勢菌，整體的變數太多。曾德賜指出，黴菌是需要空氣的「好氧性」微生物、並非厭氧性，傳言說要用保鮮膜密封，這樣黴菌就會長不好，而其它喜歡酸性的細菌反而就在裡面繁殖、分解橘子的果肉和果汁，也就是說，那一團被搗碎的腐爛發黴橘子裡，可能什麼樣的菌都有，例如黴菌可能被後來長出來的厭氧菌分解掉，但也可能還留有一些黴菌。如果運氣好長出來的是酵母類的微生物，它們喜歡這樣偏酸性的環境、能適應厭氧環境，就有可能發酵、生長得比較好，拿這樣的酵母水去澆花沒什麼大問題。但如果是其它各式各樣的壞菌，天曉得會出什麼問題，沒人知道、也找不到人負責，曾德賜強調，黴菌的問題很複雜，發黴橘子水裡就像「垃圾場」一樣，學傳言影片依樣畫葫蘆只能說「願打願挨、風險自負」。。傳言提到「加入兩滴烈酒和水，用保鮮膜密封兩天，兩天後打開發酵橙水」。曾德賜強調，傳言的配方說要加一點點烈酒，主要作用只是想利用厭氧細菌怕高濃度酒精的特性來防止發臭，但實際上只加兩滴烈酒，根本無法達到壓制效果。曾德賜補充表示，如果發黴的東西本身是屬於澱粉類，像花生、米、黃豆等，則會長出屬於黴菌類的黃麴黴菌、產生民眾熟知的「黃麴毒素」，不但有肝毒性還會致命；而咖啡在高溫高濕的環境下也很容易產生具有腎毒性的「赭麴毒素」；橘子雖然沒有什麼澱粉，主要就是橘子汁裡有一些酸性成分、沒多少東西可分解，所以可以看到影片中的黴菌是先長在表皮上，往裡面爛掉時只會把裡面的果肉果汁爛成水。曾德賜指出，黴菌剛開始長的時候會變白，然後慢慢變得比較淺綠色，甚至再濃綠一點，最後會變黑色，黑色的黴菌是非常不好的。曾德賜強調，大家都知道抗生素盤尼西林是從「青黴菌」發現的，但是大家卻不知道青黴菌有好的、有壞的，青黴菌分泌青黴素，除了被做成盤尼西林抗生素的特定青黴素是萬中選一以外，青黴菌還會產生很多不明的有毒物質，這些物質成千上萬，無法一一釐清、通常也沒必要釐清；「青黴菌」不等於「青黴素」，而青黴素的特殊菌株選株、純化、量產，製藥變成「盤尼西林抗生素」又是另外一件事，千萬不能把這些事情混為一談。曾德賜提醒，光是影片中拿過發黴橘子水噴瓶的手、事後都要馬上徹底洗手，嚴禁直接摸口鼻或是食物，更遑論影片中發黴橘子上可能有上億、上兆顆黴菌孢子，傳言竟拿去搗碎，黴菌孢子早就散逸到空氣中、弄得到處都是。他強調植病系是接觸黴菌最多的科系，但都是在實驗箱、戴防護用具的情況下操作；曾德賜說他看到傳言影片中長滿黴菌的橘子時，下意識就想伸手拿口罩戴上，可見黴菌的危害對專業族群而言多麼深植人心；他建議民眾，。傳言影片示範拿「發酵橙水」去噴植物，宣稱「可以幫助植物更茂盛的生長、還可以防止根腐病」。曾德賜強調，拿這樣菌種、有毒物質不明的水去澆花、噴植物，把觀賞性植物弄死了也許無所謂，但是絕對不能拿去澆菜、澆果樹，這樣種出來的蔬果有可能殘留這些不明的有毒物質。曾德賜以一個「春蘭」外銷的南投花農為例，一直依照著過去經驗種植都沒事，但後來卻突然發生「蘭花長不起來」的問題。曾德賜到了現場發現，花農過去慣用花生殼發酵後當植料的基質，既透氣又保水，但正在用的花生殼卻黑黑軟軟的、看起來就不太正常。花農也自述以前買到的花生殼比較乾淨，近期因為雨量太多導致供應商賣的花生殼變差。曾德賜因此提醒花農如果花生殼本身已經長黴，又堆積發酵拿去種春蘭，黴菌與有毒物質混雜在一起，到底有什麼不好的東西也無法確定，要檢驗的項目太多、根本不划算，導致實務上不會去鑑定，建議花農去買乾淨一點的花生殼，後來果然就解決了。曾德賜提醒，觀賞用的蘭花況且都因為花生殼帶黴而受影響，更遑論民眾要吃進肚子裡的穀物、蔬菜、水果等作物，過去曾有人因為某些特定的「鐮刀菌」會產生有助植物生長的「勃激素」而想要走這條研發途徑，但這種真菌也可能會產生嘔吐毒素等各種不明的有毒物質，根本不是那麼簡單容易的事。曾德賜強調，對植物有益的不管是酵母類也好、勃激素也罷，實驗室尚且無法完全控制，操作過程中也充滿不可預知的變數；傳言竟然隨便拿一顆發黴的橘子就宣稱能有益植物生長，就算真的有效，也純屬運氣好、碰巧優勢菌是無害的而已。傳言將機率的結果講成普遍的情況，傳言錯誤。總結而言，傳言宣稱將發黴橘子製成發酵水拿去噴植物能有益生長。不過專家表示，這樣的做法變數極多且極具危險性，就算運氣好培養出無害的菌種，也只是機率的結果。但如果培養出壞菌與有毒物質，不僅可能傷害植物，更有可能被作物吸收而殘留；更遑論在一開始的製作過程中，黴菌孢子早就在空氣中四處散逸，直接危害到人體的呼吸道健康。
-
-（一）密封會產生厭氧菌 發黴橘子水像「垃圾場」
-
-傳言只說明了製作發黴橘子水的方法與可能的好處，卻沒說出其它風險，為錯誤說法
-
-（二）不只黴菌 還有很多有毒物質也不能忽略
-
-正常的作法根本就應該直接拿塑膠袋裝好密封，不會有別的做法。傳言就算不愛惜自己的呼吸道健康，也不應亂講不正確的內容，害到其他不熟悉專業知識、生活常識的民眾
-
-（三）難以分離不同物質 有害物質可能被植物吸收
-
-食品中黃麴毒素從何而來？如何避免吃下肚？

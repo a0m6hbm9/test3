@@ -230,60 +230,6 @@ Mahkamah tidak membenarkan jaminan dan menetapkan 15 Feb 2027 untuk sebutan semu
 
 
 ---
-### Dewan Negara: Saratok terima RM7.29 juta, tiada projek diluluskan di Kabong bagi 2027
-
-*2026-12-14 07:21｜更新：2026-12-14 07:22｜Ali Toupan Rajalee*
-
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/JNC_0491-scaled-e1797231883855.jpg?w=800&ssl=1&quality=75"></div>
-
-KUALA LUMPUR, 14 Dis: Daerah Saratok di Sarawak menerima peruntukan sebanyak RM7.29 juta bagi pelaksanaan tujuh projek pembangunan infrastruktur luar bandar pada 2027, kata Datuk Rubiah Wang.
-
-Beliau yang juga Timbalan Menteri di Kementerian Kemajuan Desa dan Wilayah (KKDW) memaklumkan bagaimanapun tiada projek diluluskan untuk Daerah Kabong bagi tahun berkenaan.
-
-Jelas beliau, kelulusan di Saratok itu bertujuan memenuhi keperluan asas penduduk setempat menerusi penyediaan kemudahan yang lebih menyeluruh.
-
-“Peruntukan berkenaan merangkumi RM5.4 juta bagi tiga projek jalan luar bandar, RM1.5 juta untuk dua projek bekalan air luar bandar serta RM390,000 bagi dua projek jambatan luar bandar.
-
-“Bagi tahun 2027 di Daerah Saratok telah diluluskan pelaksanaan tujuh projek dengan jumlah peruntukan sebanyak RM7,290,000,” katanya di Dewan Negara hari ini.
-
-Beliau menjawab soalan Senator Pele Peter Tinggom yang meminta Menteri Kemajuan Desa dan Wilayah menyatakan jumlah peruntukan bagi Sarawak, khususnya Daerah Saratok dan Kabong untuk 2027 pada sesi pertanyaan lisan di Dewan Negara, hari ini.
-
-Mengulas status Daerah Kabong, Rubiah menjelaskan KKDW sentiasa komited memastikan pembangunan seimbang dan akan mempertimbangkan permohonan projek baharu bagi kawasan itu menerusi permohonan bajet akan datang.
-
-“KKDW sentiasa prihatin dan komited dalam memastikan pembangunan yang seimbang serta kesejahteraan masyarakat luar bandar,” ujarnya.
-
-Katanya, sebarang kelulusan pada masa hadapan tertakluk kepada tahap keutamaan, keperluan mendesak rakyat setempat serta kedudukan kewangan semasa kerajaan.-TVS
-
-
----
-### 麦哥穆查续任上议员 坚定维护砂民权益
-
-*2026-12-15 03:47｜Siaw Yan*
-
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-14-at-11.59.08-AM-e1797224651522.jpeg?w=800&ssl=1&quality=75"></div>
-
-（吉隆坡15日讯）代表砂拉越的国会上议员麦哥穆查承诺，将继续在联邦层面捍卫砂人民的权益，并致力推动人民诉求获得落实。
-
-他是在获续任上议员后作出上述承诺。其第二届任期为期三年，从2026年12月11日起至2029年12月10日届满。
-
-麦哥穆查表示，将秉持诚信原则履行这项重任，确保人民的心声，尤其是乡区及内陆地区民众的诉求，在联邦政策制定过程中持续受到重视。
-
-“迈入新任期，我的承诺非常明确，即继续以高效、积极主动及坚守原则的态度履行上议员职责，在上议院捍卫砂人民的权益。”
-
-“我将充分利用每一次辩论、审议法案及参与委员会工作的机会，确保人民的心声，包括乡区及内陆地区民众的诉求，在联邦政策制定过程中得到倾听和考量。”
-
-他于星期一在首都国会大厦召开记者会时，如是表示。
-
-麦哥穆查指出，将充分运用首届上议员任期内所累积的经验，以及担任砂总理政治秘书期间的工作经验，进一步巩固联邦政府与砂政府之间的关系。
-
-他也强调，基础设施建设、民生福祉、经济发展、教育及人才培育，都是推动砂拉越持续发展的重要领域。
-
-麦哥穆查首届上议员任期为2023年12月11日至2026年12月10日。他随后在上议院主席拿督斯里阿旺比米面前宣誓就职，正式开启第二届任期。
-
-麦哥穆查毕业于沙巴亚庇玛拉工艺大学（UiTM），持有公共行政文凭，并自2016年起担任砂总理拿督巴丁宜丹斯里阿邦佐哈里的政治秘书。
-
-
----
 ### 砂新内阁有望换血 青年女性领袖受关注
 
 *2026-12-14 10:28｜Jeeridyne*
@@ -316,11 +262,39 @@ Katanya, sebarang kelulusan pada masa hadapan tertakluk kepada tahap keutamaan, 
 
 
 ---
+### 麦哥穆查续任上议员 坚定维护砂民权益
+
+*2026-12-15 03:47｜Siaw Yan*
+
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-14-at-11.59.08-AM-e1797224651522.jpeg?w=800&ssl=1&quality=75"></div>
+
+（吉隆坡15日讯）代表砂拉越的国会上议员麦哥穆查承诺，将继续在联邦层面捍卫砂人民的权益，并致力推动人民诉求获得落实。
+
+他是在获续任上议员后作出上述承诺。其第二届任期为期三年，从2026年12月11日起至2029年12月10日届满。
+
+麦哥穆查表示，将秉持诚信原则履行这项重任，确保人民的心声，尤其是乡区及内陆地区民众的诉求，在联邦政策制定过程中持续受到重视。
+
+“迈入新任期，我的承诺非常明确，即继续以高效、积极主动及坚守原则的态度履行上议员职责，在上议院捍卫砂人民的权益。”
+
+“我将充分利用每一次辩论、审议法案及参与委员会工作的机会，确保人民的心声，包括乡区及内陆地区民众的诉求，在联邦政策制定过程中得到倾听和考量。”
+
+他于星期一在首都国会大厦召开记者会时，如是表示。
+
+麦哥穆查指出，将充分运用首届上议员任期内所累积的经验，以及担任砂总理政治秘书期间的工作经验，进一步巩固联邦政府与砂政府之间的关系。
+
+他也强调，基础设施建设、民生福祉、经济发展、教育及人才培育，都是推动砂拉越持续发展的重要领域。
+
+麦哥穆查首届上议员任期为2023年12月11日至2026年12月10日。他随后在上议院主席拿督斯里阿旺比米面前宣誓就职，正式开启第二届任期。
+
+麦哥穆查毕业于沙巴亚庇玛拉工艺大学（UiTM），持有公共行政文凭，并自2016年起担任砂总理拿督巴丁宜丹斯里阿邦佐哈里的政治秘书。
+
+
+---
 ### 关税局侦破6505宗案件 首11个月涉案值27.3亿
 
 *2026-12-14 09:45｜Siaw Yan*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2025/01/Web-thumbnail-800-x-450-2025-01-17T170658.801.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2025%2F01%2FWeb-thumbnail-800-x-450-2025-01-17T170658.801.jpg&q=75"></div>
 
 （布城14日讯）大马皇家关税局今年1月至11月共侦破6505宗走私及关税与税务违规案件，充公物品连同涉及的关税及税款，总值达27亿3000万令吉。
 
@@ -346,7 +320,7 @@ Katanya, sebarang kelulusan pada masa hadapan tertakluk kepada tahap keutamaan, 
 
 *2026-12-14 09:27｜Dawson*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-13T074739.479.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-13T074739.479.png&q=75"></div>
 
 （古晋14日讯）随着砂盟在刚落幕的第13届砂选举中取得压倒性胜利，新一届砂内阁阵容成为各界关注焦点。对此，砂总理拿督巴丁宜丹斯里阿邦佐哈里呼吁各界耐心等候，并透露新内阁阵容尚未敲定。
 

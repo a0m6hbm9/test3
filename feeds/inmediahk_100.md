@@ -1,3 +1,25 @@
+### 環保署：WEEE·PARK電器捐贈系統遭黑客入侵 涉5,400名申請人資料
+
+*2026-12-15 06:01｜獨媒報導*
+
+<div align="center"><img src="https://www.inmediahk.net/files/column_images/20261215_1358-01.jpg"></div>
+
+（獨媒報導）本港接連發生資訊保安事故，最新中招的是另一政府部門環境保護署。環保署今日公布，昨日接獲廢電器電子產品處理及回收設施WEEE·PARK承辦商通報，發現其電器捐贈申請系統被黑客非法進入，涉及約5,400名申請人的個人資料，包括姓名、電話號碼、地址及部分身份證明文件號碼，及約1,300名協助申請的社工或非政府機構人員的聯絡資料。
+
+署方稱承辦商在發現事件後，已即時採取措施中斷相關系統的運作及相關電腦伺服器的對外連接，防止黑客進一步入侵，並已向警方報案及通知個人資料私隱專員公署。
+
+環保署表示，WEEE·PARK的電器捐贈申請系統主要用作收集及處理捐贈申請，將收集到而仍可運作的舊電器修復後，再轉贈給有需要人士或家庭。該系統由承辦商自資開發及擁有，現正進行內部測試，尚未推出使用。
+
+署方稱初步調查顯示，事件涉及約5,400名申請人的個人資料，包括姓名、電話號碼、地址及部分身份證明文件號碼，及約1,300名協助申請的社工或非政府機構人員的聯絡資料。
+
+環保署稱高度關注 承辦商7日內提交報告
+
+環保署表示高度關注事件，已即時要求承辦商就事件進行深入調查並在7日內提交報告。承辦商正陸續通知受影響人士。
+
+此外，環保署稱會徵詢個人資料私隱專員公署的意見，並與承辦商全面檢視事件，以及進一步加強承辦商電腦系統的保護措施，以防止同類事件再次發生。
+
+
+---
 ### 創科及北都大洗？財會主席吳永嘉：唔存在較寬鬆
 
 *2026-12-14 11:53｜獨媒報導*
@@ -10,7 +32,7 @@
 
 吳永嘉
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55707731939_64ca6291f2_c.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55707731939_64ca6291f2_c.jpg?w=800&ssl=1&quality=75"></div>
 
 財委會今年批出51個項目 涉1,688億
 
@@ -32,7 +54,7 @@
 
 周浩鼎
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55707952395_1e89371a17_c.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55707952395_1e89371a17_c.jpg?w=800&ssl=1&quality=75"></div>
 
 陳紹雄：工務小組展現高效務實作風
 
@@ -44,7 +66,7 @@
 
 陳紹雄
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55706551777_0c3c732360_c.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55706551777_0c3c732360_c.jpg?w=800&ssl=1&quality=75"></div>
 
 宏福苑撥款增至50億用作收購業權 吳永嘉：不方便評論
 
@@ -80,7 +102,7 @@
 
 Skye
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55707408318_6d10bf859a_b.jpg&q=75" alt="2"></div><p align="center"><em>2</em></p>
+<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55707408318_6d10bf859a_b.jpg?w=800&ssl=1&quality=75" alt="2"></div><p align="center"><em>2</em></p>
 
 出席記者會的青年 Skye 指，家人看到自己「捱夜」，第一句便是問「做咩咁夜都唔瞓」、「你已經係大人黎」。她坦言自己還有其他事情處理，對被家人責罵亦感到不開心，認為在家中得不到理解，故漸漸減少跟家人談心事。
 
@@ -98,7 +120,7 @@ Skye
 
 駐校社工嚴家詠
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55706294937_828cc21a77_b.jpg&q=75" alt="3"></div><p align="center"><em>3</em></p>
+<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55706294937_828cc21a77_b.jpg?w=800&ssl=1&quality=75" alt="3"></div><p align="center"><em>3</em></p>
 
 資深駐校社工嚴家詠指，青年捱夜並非欠缺時間管理，亦非紀律不足，更多是情緒問題的結果。她指現今學生課業壓力嚴重，部分學生下課後亦需「兼職」補習，面對時間被切碎的處境。嚴家詠強調，青年渴望有自己的 Me Time，家長過多的說教往往令對話無法開始。
 
@@ -110,11 +132,11 @@ Skye
 
 香港浸會大學中醫藥學院助理教授陳錦華
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55707290321_14fd0176a4_b.jpg&q=75" alt="4"></div><p align="center"><em>4</em></p>
+<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55707290321_14fd0176a4_b.jpg?w=800&ssl=1&quality=75" alt="4"></div><p align="center"><em>4</em></p>
 
 香港浸會大學中醫藥學院助理教授陳錦華指，抑鬱、煩躁會令肝氣不舒、鬱而化火，肝火擾動心神，而飲食不節則「胃不和則臥不安」。此外，思慮勞倦過度或長期睡眠不足，會耗傷心脾陰血，導致心神不安。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55707408303_9e423fed4c_b.jpg&q=75" alt="IMG_3215"></div><p align="center"><em>IMG_3215</em></p>
+<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55707408303_9e423fed4c_b.jpg?w=800&ssl=1&quality=75" alt="IMG_3215"></div><p align="center"><em>IMG_3215</em></p>
 
 
 ---
@@ -138,7 +160,7 @@ Skye
 
 徐女士和患嚴重關節炎的兒子，租住200多呎僭建天台屋。今年12月4日，她發現家門貼上政府告示，要求她在12月18日前遷出，她主動聯絡有關部門後方獲安排社工跟進。徐女士任職地盤散工，收入不穩，擔憂無法負擔日後的租金，亦憂慮搬遷帶來的額外開支，例如搬屋費用、需重新購買傢具等。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55707273301_2f41617328_b.jpg&q=75" alt="IMG_3139"></div><p align="center"><em>IMG_3139</em></p>
+<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55707273301_2f41617328_b.jpg?w=800&ssl=1&quality=75" alt="IMG_3139"></div><p align="center"><em>IMG_3139</em></p>
 
 跨區搬遷代價沉重
 
@@ -148,7 +170,7 @@ Skye
 
 街坊阿禮（大會圖片）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55707391443_f599f42dfd_b.jpg&q=75" alt="３"></div><p align="center"><em>３</em></p>
+<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55707391443_f599f42dfd_b.jpg?w=800&ssl=1&quality=75" alt="３"></div><p align="center"><em>３</em></p>
 
 街坊阿禮批評「依家成日兩日後搬，叫人點算？」他指如果公屋政策完善，便不會出現劏房，促請政府「唔好淨係執法，要有跟進。」
 
@@ -158,7 +180,7 @@ Skye
 
 執法流程方面，團體望「先安置、後清拆」，包括在行動前廣泛發放資訊，執法時設立即時轉介機制及居民熱線。此外設立專責社工隊，或將現時「分間單位區域服務隊」擴展至涵蓋天台屋、工廈、寮屋及無家者範圍，協助他們獲得適切安置。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55707273371_7ae1e5be0b_b.jpg&q=75" alt="４"></div><p align="center"><em>４</em></p>
+<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55707273371_7ae1e5be0b_b.jpg?w=800&ssl=1&quality=75" alt="４"></div><p align="center"><em>４</em></p>
 
 
 ---
@@ -174,11 +196,11 @@ Skye
 
 另外，莫文韜希望，會所未來加入更多復康設施，及從飲品入手，讓球員恢復得更快及改善身體質素。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55706018695_35a071a3ac_b.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55706018695_35a071a3ac_b.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55705795684_d671a7d113_b.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55705795684_d671a7d113_b.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55704615877_3849aa6082_b.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55704615877_3849aa6082_b.jpg?w=800&ssl=1&quality=75"></div>
 
 預告將增兵 嘆欠運要搵風水師
 
@@ -186,9 +208,9 @@ Skye
 
 莫文韜認為球隊今季有進步空間，亦出現欠運的情況：「一開始賽程，都唔知點解賽程排成咁，全部對晒頭嗰啲，好易被佢打到無信心。」他續提到在之後的四場比賽與同級的球隊交手，卻被對手在補時扳平：「真係唔係好得，除咗搵外援之外，我哋會拜神，同埋搵風水師睇一睇。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55706021035_8419734121_b.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55706021035_8419734121_b.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55704618062_a06a35a37c_b.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55704618062_a06a35a37c_b.jpg?w=800&ssl=1&quality=75"></div>
 
 伍樂城：女團做音樂與踢波均需台下十年功
 
@@ -196,7 +218,7 @@ Skye
 
 伍樂城又期望透過今次合作，Honey Punch 能夠成為橋樑，將充滿動感的流行音樂元素，帶入球場，令球場更熱血沸騰。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55704619062_b4f59aaf34_b.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55704619062_b4f59aaf34_b.jpg?w=800&ssl=1&quality=75"></div>
 
 獲委任為青苗發展專員 李輝立：原本是出任賽事監督
 
@@ -204,7 +226,7 @@ Skye
 
 李輝立稱原本是出任賽事監督一職，惟姚基斯認為其出任流浪總監數十年，在退休後卻改任賽事監督是十分低微：「佢突然間整個『專員』俾我，我被人笑我級數好高，內部可能有啲人覺得唔係咁好。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55705801569_2c8745b1b8_b.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55705801569_2c8745b1b8_b.jpg?w=800&ssl=1&quality=75"></div>
 
 足總董事局未通過該委任 冀一併協助三梯隊
 
@@ -222,43 +244,43 @@ Skye
 
 （獨媒報導）至尊沙田周日在主場斧山道運動場出戰港超聯，以2：0擊敗冠忠南區，取得今季第二場聯賽勝仗，並且為各項共13場賽事以來，第一次保持清白之身。今場焦點之一落在來自韓國的女藝人，現為台灣味全龍 Dragon Beauties 啦啦隊成員李多慧，她在半場表演，並先以流利普通話發言多謝球迷，並熱舞打氣助慶。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55705620176_aea72cfe58_b.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55705620176_aea72cfe58_b.jpg?w=800&ssl=1&quality=75"></div>
 
 至尊沙田今場由黃梓謙把關，並盡用6名外援，包括馬斯奧、鄧達思、安沙、鷹取聖、艾托爾及占士史葛。南區則續有隊長佐佐木周任正選，配合黃皓雋、井上龍也及卡朗攻堅。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55706030160_36cd107758_b.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55706030160_36cd107758_b.jpg?w=800&ssl=1&quality=75"></div>
 
 上半場南區先開波，至尊沙田欲採取主動，18分鐘，占士史葛右路盤球推進，此子勉強起腳，皮球落入林學曦腳下，後者禁區外起腳得手，收死伍瑋謙，主隊先拔頭籌領先1：0。鄧達思及後在禁區內疑犯手球，惟球證黃寶陞未有表示，引起南區球員不滿，至尊沙田半場領先一球。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55706031120_d8f44dc8f2_b.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55706031120_d8f44dc8f2_b.jpg?w=800&ssl=1&quality=75"></div>
 
 李多慧半場表演助慶 安沙下半場入波
 
 今場焦點之一落在來自韓國的女藝人，現為台灣味全龍Dragon Beauties 啦啦隊成員李多慧，至尊沙田邀請其在半場表演，她先以流利普通話發言多謝球迷，並熱舞打氣助慶。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55705625641_16356be45b_b.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55705625641_16356be45b_b.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55704633937_bf1bf996a2_b.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55704633937_bf1bf996a2_b.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55704635267_6d1807256d_b.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55704635267_6d1807256d_b.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55705817229_7dbdc3b478_b.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55705817229_7dbdc3b478_b.jpg?w=800&ssl=1&quality=75"></div>
 
 下半場換邊，南區換入史提芬彭利拿，收起卡朗，惟仍未能取回主導權，只能透過兩翼高空攻勢。56分鐘，至尊沙田一次角球攻勢，安沙接應頂入，主隊贏到2：0。58分鐘，南區眼見勢色不對，派出潘沛軒、川瀨浩太，收起佐佐木周及李嘉耀。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55705816469_3a3eb2e15b_b.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55705816469_3a3eb2e15b_b.jpg?w=800&ssl=1&quality=75"></div>
 
 逾千人入場 王至尊對贏波感非常開心
 
 南區及後繼續加強攻勢，透過高空轟炸。67分鐘，史提芬彭利拿禁區內竟用「上帝之手」拍打皮球，被罰黃牌。兩隊及後互有攻勢，均未能轉化成入球。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55705631306_7714227ee2_b.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55705631306_7714227ee2_b.jpg?w=800&ssl=1&quality=75"></div>
 
 戰至補時階段，潘沛軒左路單刀竟射中柱，未能為南區破蛋，至尊沙田最後2：0贏波，取得今季第二場聯賽勝仗，兼為各項共13場賽事以來，首次保持清白之身，安沙在賽後獲選為今場最佳球員。
 
 今場入場人數為1,033人，至尊沙田班主兼球員王至尊在賽後表示，對贏波感到非常開心，因為球隊今季成為網絡熱話，「流量大咗，成隊波都一齊承受」：「我哋作為升班馬，每一場都進步緊。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55705818064_fd01d09155_b.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55705818064_fd01d09155_b.jpg?w=800&ssl=1&quality=75"></div>
 
 下月簽兩名新外援 指本地球員欠選擇
 
@@ -272,7 +294,7 @@ Skye
 
 記者追問王至尊，該名「一場限定」的世界級球員「有無提示」，他表示「國籍一講就知」、「好大提示㗎啦已經」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55705631436_2ba3fed0dc_b.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55705631436_2ba3fed0dc_b.jpg?w=800&ssl=1&quality=75"></div>
 
 港超聯或改期遷就省港盃 王至尊：希望就唔好改啦
 
@@ -280,13 +302,13 @@ Skye
 
 至尊沙田原定在1月10日重返「真主場」，在沙田運動場出戰大埔，被問到改期會否打亂部署，王至尊表明至尊沙田完全配合港隊，但球隊現正護級，已沒有失分空間：「希望就唔好改啦，因為後面嗰四場主場嘉賓我都請晒。如果佢一改，我又要再改啲嘉賓，就有啲溝通成本。你話如果配合返港隊，我都願意。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55705819129_2ff6261b72_b.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55705819129_2ff6261b72_b.jpg?w=800&ssl=1&quality=75"></div>
 
 力保主場入場人數1,000人 王灝兒落淚
 
 王至尊提到，今季KPI是力保球隊主場平均入場人數為1,000人，即使轉往沙田運動場作賽，亦有信心做到。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55706041305_04d60190e5_b.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55706041305_04d60190e5_b.jpg?w=800&ssl=1&quality=75"></div>
 
 在接受記者訪問後，王至尊向看台嗌咪，感謝一眾球迷尤其創始會員的支持，表示再次贏波並不容易，並揚言在下月對大埔的賽事贏波，其妻子兼歌手王灝兒聞言後落淚，王至尊立刻擁抱安慰。
 
@@ -302,7 +324,7 @@ Skye
 
 《奈義町小日子》劇照
 
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55683380056_9ac263d7b1_b.jpg?w=800&ssl=1&quality=65"></div>
+<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55683380056_9ac263d7b1_b.jpg?w=800&ssl=1&quality=70"></div>
 
 以奈義町為藍本 描繪砲擊聲下的日常
 
@@ -382,7 +404,7 @@ Skye
 
 潘權輝
 
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55702443093_b34dbf8f49_b.jpg?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55702443093_b34dbf8f49_b.jpg?w=800&ssl=1&quality=75"></div>
 
 安記海味董事總經理潘權輝表示，本港市民的消費力在7月至8月較強，其後稍為回落，形容市民需要「唞一唞」，期望隨着年尾做冬及農曆新年等節日臨近，「消費力可再次釋放」。他表示，過往工展會購買海味的顧客以本港市民為主，內地旅客約佔一成，近年隨着有關自用合理數量的海味乾貨可合法攜帶入境內地的資訊加強宣傳，明顯有更多內地旅客專程攜帶手提箱到場選購海味。
 
@@ -707,63 +729,3 @@ Skye
 學者：海洋公園應定位保育
 
 恒大市場學系助理教授鄺家麒在同一節目指，海洋公園定位上應更清晰，「究竟佢係主題樂園，定係一個以保育、教育為主嘅公營機構？」他指周邊地區的樂園性價比亦較高，認為海洋公園應定位保育，並著力發展中小學教學團或導賞團，加強保育及教育工作。
-
-
----
-### 【宏福苑五級火】民建聯關愛隊隊長疑偷拍居民 同黨胡綽謙：未搵到佢，無回應
-
-*2026-12-10 05:11｜獨媒報導*
-
-<div align="center"><img src="https://www.inmediahk.net/files/column_images/%E7%B6%B2%E7%AB%99%E9%A6%96%E5%9C%96%20%281%29_1.png"></div>
-
-（獨媒報導）多名宏福苑居民近日表示屢受跟蹤、偷拍等滋擾，在周二晚上舉行的業主大會後， 更有兩名男子被居民「斷正」指涉在場偷拍 。其中一名被指偷拍者的外形與民建聯大埔支部副主席、大埔寶雅關愛隊隊長葉俊傑非常相似，引起網民討論。《獨媒》昨日三度致電葉俊傑，但均未能接通，短訊查詢亦不獲回覆。《獨媒》今早再致電民建聯大埔支部主席、大埔區議員胡綽謙查詢，問他是否了解情況，胡綽謙稱「唔好意思，我未搵到佢，無回應」，然後隨即收線。
-
-疑為葉俊傑的被指偷拍者
-
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55697198146_d9e063820f_b.jpg?w=800&ssl=1&quality=75"></div>
-
-另一名被帶上警車男子
-
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55696206952_b9f1679766_b.jpg?w=800&ssl=1&quality=75"></div>
-
-翻查資料，葉俊傑自2023年起擔任大埔寶雅關愛隊隊長，並曾兩度參選區議會但均落敗。2019年區選，葉俊傑代表民建聯出戰大埔區寶雅選區，以3,300票大敗予6,657 票的新民主同盟周炫瑋。2023年區選「完善」後，葉出戰大埔區地區委員會界別選舉，獲得44票，未獲當選。
-
-圖片來源：葉俊傑社交媒體
-
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55698991030_9cb805e950_b.jpg?w=800&ssl=1&quality=65"></div>
-
-離開時向警員指自己 警員稱不知是否同僚
-
-宏福苑周年業主大會在周二（8日）晚上9時左右結束後，不少出席會議的居民在場外接受記者訪問。不過採訪期間，先後有兩名男子被居民質疑涉偷拍。其中一名男子被「斷正」後與居民發生拉扯，最終被帶上警車。
-
-另一名疑為葉俊傑的男子則戴帽和耳機，被居民發現偷拍後隨即離開，離開時疑向在場警員「打手勢」指著自己，他未有回應記者追問，登上的士離開。記者追問期間，四名傳媒聯絡隊警員跟隨記者，稱怕記者走出馬路。《獨媒》即場向其中一名警員查詢戴帽男子是否警員，警員稱不知道。
-
-《獨媒》翌日再向警方查詢兩名被指偷拍男子的身份、會否以任何罪行跟進被帶上警車的男子等。警方回覆指，當晚在大埔鄉事會街近大埔綜合大樓，發現一名男子被多人包圍，為確保公眾安全和秩序，警員將該名男子帶離現場。
-
-當晚在場的其他關愛隊成員。
-
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55700347888_4ecc7d258c_b.jpg?w=800&ssl=1&quality=75"></div>
-
-民政：寶雅關愛隊當晚無到場支援
-
-當晚業主大會舉行前後，有穿上關愛隊背心的成員在場協助居民。不過，民政事務總署回覆《獨媒》查詢時表示，葉俊傑所屬的寶雅關愛隊當晚無到場支援，又指關愛隊執行職務時，需穿上關愛隊制服，並遵守由民政署制定的《行為守則》，以保障服務使用者，確保關愛隊有效地履行職務。
-
-當晚照片（左一）；葉俊傑的社交媒體相片（左二、右二）；社交媒體上標註了葉俊傑的相片（右一）
-
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55699249637_240d77bdfe_b.jpg?w=800&ssl=1&quality=75"></div>
-
-當晚照片（左）；葉俊傑的社交媒體相片（中、右）
-
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55700344448_9dfe9918f3_b.jpg?w=800&ssl=1&quality=75"></div>
-
-當晚照片（左）；葉俊傑的社交媒體相片（右）
-
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55699249632_75f0dde1a1_b.jpg?w=800&ssl=1&quality=75"></div>
-
-當晚照片（左）；葉俊傑的社交媒體相片（右）
-
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55700635335_922688af4a_b.jpg?w=800&ssl=1&quality=75"></div>
-
-翻查舊照 有同款波鞋、相同位置有癦 《獨媒》翻查葉俊傑的社交媒體相片，發現葉與當晚疑涉偷拍的戴帽男子外形相似，包括左邊耳朵下方有癦和右邊頸有癦；另外，葉有與該名男子款式相近的黑白色帶手錶、牛仔褲及同款波鞋。
-
-《獨媒》亦向民建聯查詢，至截稿前未獲回覆。

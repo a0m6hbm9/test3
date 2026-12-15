@@ -1,210 +1,400 @@
-### 从咨询到复苏抢救：戈梅利医务人员准备好为俄乌战俘提供必要帮助
+### 俄罗斯人对新年假期赴白俄罗斯度假的兴趣明显上升
 
-*2026-12-15 10:11｜更新：2026-12-15 10:25*
+*2026-12-15 10:45*
 
 Tuesday, 15 December 2026
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75" alt="Image 6: Flag"></div><p align="center"><em>Image 6: Flag</em></p>
+
+菜单
+
+显示更多
+
+10:45 俄罗斯人对新年假期赴白俄罗斯度假的兴趣明显上升 社会/体育
+
+10:11 从咨询到复苏抢救：戈梅利医务人员准备好为俄乌战俘提供必要帮助 政治
+
+10:07 科斯捷维奇：人道主义任务帮助人们回归正常生活 政治
+
+10:04 农产品、投资：格罗德诺州与甘肃省合作前景如何 科技/经济
+
+09:35 力量、团结与对国家的支持：白俄罗斯妇女联盟带来什么 社会/体育
+
+09:00 议员：海外白俄罗斯人法运行良好，无需修改 社会/体育
+
+08:44 以兰特拉托娃为首的俄罗斯代表团抵达戈梅利机场 政治
+
+08:21 白俄罗斯12月15日至16日将举行俄罗斯和乌克兰战俘最大规模交换 政治
+
+14.12.26
+
+14.12.26 22:02 波洛茨克国立大学计划与中国伙伴共建新学院 社会/体育
+
+14.12.26 21:40 习近平表示限制措施解决不了贸易失衡问题 社会/体育
+
+14.12.26 21:31 20多万颗热忱之心：白俄罗斯妇女联盟庆祝35周年 社会/体育
+
+14.12.26 21:00 斯诺普科夫与连锁商超和电商平台讨论节日期间保障商品种类丰富 科技/经济
+
+14.12.26 20:30 白俄罗斯提高液化烃类气体出口关税 科技/经济
+
+14.12.26 20:00 阿夫多宁：今天青年对全白俄罗斯人民大会和国家未来表现出浓厚兴趣 社会/体育
+
+14.12.26 19:32 维捷布斯克国立大学校长谈全白人民大会重要信号：教育、科学与生产须深度融合 社会/体育
+
+14.12.26 19:00 因布鲁塞尔破坏性言论，欧盟代表被召见至白俄罗斯外交部 政治
+
+14.12.26 18:28 独联体国家外交部间信息协作磋商在明斯克举行 政治
+
+14.12.26 18:07 卢卡申科祝贺白俄罗斯妇女联盟：“国家在巩固家庭制度、维护和平与和谐中的支柱” 总统
+
+14.12.26 17:32 卢卡申科签署完善外汇监测体系的命令 总统
+
+14.12.26 17:20 谢克列塔前往塞尔维亚使馆吊唁巴里奇爆炸遇难者 政治
+
+14.12.26 17:04 白俄罗斯与阿根廷拟完善合作条约法律框架 政治
+
+14.12.26 16:25 卢卡舍维奇接收纳米比亚、尼日利亚、黎巴嫩三国大使递交的国书副本 政治
+
+14.12.26 15:48 玩脱了：历史学家剖析苏联解体的诱因 社会/体育
+
+14.12.26 15:01 欧亚经济联盟农工综合体合作财政支持机制将于2027年初启动 科技/经济
+
+[14.12.26 14:49 "白俄罗斯石油"今年已开采200万吨石油 科技/经济](https://chn.belta.by/economics/view/200-50082-2026/ " \"白俄罗斯石油\"今年已开采200万吨石油 ")
+
+14.12.26 14:33 白俄罗斯愿向库尔斯克州供应客运、市政和农业机械 科技/经济
+
+14.12.26 14:18 白俄罗斯在欧亚经济联盟国家中粮食自给率最高 科技/经济
+
+[14.12.26 14:05 "对此有一切理由"：库尔斯克州州长谈实现对白贸易额10亿美元目标 科技/经济](https://chn.belta.by/economics/view/10-50079-2026/ " \"对此有一切理由\"：库尔斯克州州长谈实现对白贸易额10亿美元目标 ")
+
+[14.12.26 13:52 国家高级官员将在"我们的孩子"行动期间访问150多家机构 社会/体育](https://chn.belta.by/society/view/150-50078-2026/ " 国家高级官员将在\"我们的孩子\"行动期间访问150多家机构 ")
+
+14.12.26 13:37 库尔斯克州州长提议白俄罗斯解决扩大贸易额的雄心任务 科技/经济
+
+2026 十二月 15, 10:45
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1797320569_50107_big.jpg?w=1200&ssl=1&quality=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
+
+白通社明斯克12月15日电 白通社从俄罗斯旅游业联盟获悉。俄罗斯人在新年假期赴白俄罗斯旅行的兴趣明显上升。
+
+据“Sletat.ru”服务平台数据，白俄罗斯占新年假期境外游销售量的1.8%，泰国占26%，埃及占23%，越南占12.6%，阿联酋占6.7%，中国占5%，土耳其占4%，斯里兰卡和马尔代夫各占2%。节日季趋势包括对优质酒店需求增加，以及入住高峰向1月初前几天偏移。
+
+总体而言，冬季假期境外游预订量目前比去年同期低7%。与此同时，白俄罗斯销量增长最为显著，超过3.6倍。
+
+白俄罗斯还进入了俄罗斯旅游运营商“Intourist”新年假期旅游销售量前十名。
+
+订阅我们：
+
+所有新闻
+
 从咨询到复苏抢救：戈梅利医务人员准备好为俄乌战俘提供必要帮助
 
-科斯捷维奇：人道主义任务帮助人们回归正常生活
+热门新闻
 
-农产品、投资：格罗德诺州与甘肃省合作前景如何
+* 1 * 2 * 3
 
-力量、团结与对国家的支持：白俄罗斯妇女联盟带来什么
+推广文化与塑造国家形象：雷任科夫谈海外白俄罗斯人的重要作用
 
-议员：海外白俄罗斯人法运行良好，无需修改
+科恰诺娃解读总统 “人是第一位” 理念如何引领国家发展
 
-以兰特拉托娃为首的俄罗斯代表团抵达戈梅利机场
+捷尔捷利：俄罗斯与乌克兰计划下周在白俄罗斯境内进行大规模交换
 
-白俄罗斯12月15日至16日将举行俄罗斯和乌克兰战俘最大规模交换
-
-波洛茨克国立大学计划与中国伙伴共建新学院
-
-20多万颗热忱之心：白俄罗斯妇女联盟庆祝35周年
-
-斯诺普科夫与连锁商超和电商平台讨论节日期间保障商品种类丰富
-
-阿夫多宁：今天青年对全白俄罗斯人民大会和国家未来表现出浓厚兴趣
-
-维捷布斯克国立大学校长谈全白人民大会重要信号：教育、科学与生产须深度融合
-
-因布鲁塞尔破坏性言论，欧盟代表被召见至白俄罗斯外交部
-
-独联体国家外交部间信息协作磋商在明斯克举行
+白俄罗斯青年柔道选手在埃及比赛中夺得 12 枚奖牌
 
 卢卡申科祝贺白俄罗斯妇女联盟：“国家在巩固家庭制度、维护和平与和谐中的支柱”
 
-谢克列塔前往塞尔维亚使馆吊唁巴里奇爆炸遇难者
+因布鲁塞尔破坏性言论，欧盟代表被召见至白俄罗斯外交部
 
-卢卡舍维奇接收纳米比亚、尼日利亚、黎巴嫩三国大使递交的国书副本
+["对此有一切理由"：库尔斯克州州长谈实现对白贸易额10亿美元目标](https://chn.belta.by/economics/view/10-50079-2026/ " \"对此有一切理由\"：库尔斯克州州长谈实现对白贸易额10亿美元目标 ")
 
-欧亚经济联盟农工综合体合作财政支持机制将于2027年初启动
+力量、团结与对国家的支持：白俄罗斯妇女联盟带来什么
 
-"白俄罗斯石油"今年已开采200万吨石油
+卢卡申科：出访时通过加密通信与报告机制确保对国内局势的控制
 
-白俄罗斯愿向库尔斯克州供应客运、市政和农业机械
+接受
 
-白俄罗斯在欧亚经济联盟国家中粮食自给率最高
+拒绝
 
-"对此有一切理由"：库尔斯克州州长谈实现对白贸易额10亿美元目标
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75" alt="Image 18: RSS"></div><p align="center"><em>Image 18: RSS</em></p>
 
-国家高级官员将在"我们的孩子"行动期间访问150多家机构
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/alt.png?w=1200&ssl=1&quality=75" alt="Image 19"></div><p align="center"><em>Image 19</em></p>
 
-库尔斯克州州长提议白俄罗斯解决扩大贸易额的雄心任务
 
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1797319137_50106_big.jpg?w=1200&ssl=1&quality=75"></div>
+---
+### 从咨询到复苏抢救：戈梅利医务人员准备好为俄乌战俘提供必要帮助
+
+*2026-12-15 10:11*
+
+Tuesday, 15 December 2026
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75" alt="Image 12: Flag"></div><p align="center"><em>Image 12: Flag</em></p>
+
+菜单
+
+显示更多
+
+10:11 从咨询到复苏抢救：戈梅利医务人员准备好为俄乌战俘提供必要帮助 政治
+
+10:07 科斯捷维奇：人道主义任务帮助人们回归正常生活 政治
+
+10:04 农产品、投资：格罗德诺州与甘肃省合作前景如何 科技/经济
+
+09:35 力量、团结与对国家的支持：白俄罗斯妇女联盟带来什么 社会/体育
+
+09:00 议员：海外白俄罗斯人法运行良好，无需修改 社会/体育
+
+08:44 以兰特拉托娃为首的俄罗斯代表团抵达戈梅利机场 政治
+
+08:21 白俄罗斯12月15日至16日将举行俄罗斯和乌克兰战俘最大规模交换 政治
+
+14.12.26
+
+14.12.26 22:02 波洛茨克国立大学计划与中国伙伴共建新学院 社会/体育
+
+14.12.26 21:40 习近平表示限制措施解决不了贸易失衡问题 社会/体育
+
+14.12.26 21:31 20多万颗热忱之心：白俄罗斯妇女联盟庆祝35周年 社会/体育
+
+14.12.26 21:00 斯诺普科夫与连锁商超和电商平台讨论节日期间保障商品种类丰富 科技/经济
+
+14.12.26 20:30 白俄罗斯提高液化烃类气体出口关税 科技/经济
+
+14.12.26 20:00 阿夫多宁：今天青年对全白俄罗斯人民大会和国家未来表现出浓厚兴趣 社会/体育
+
+14.12.26 19:32 维捷布斯克国立大学校长谈全白人民大会重要信号：教育、科学与生产须深度融合 社会/体育
+
+14.12.26 19:00 因布鲁塞尔破坏性言论，欧盟代表被召见至白俄罗斯外交部 政治
+
+14.12.26 18:28 独联体国家外交部间信息协作磋商在明斯克举行 政治
+
+14.12.26 18:07 卢卡申科祝贺白俄罗斯妇女联盟：“国家在巩固家庭制度、维护和平与和谐中的支柱” 总统
+
+14.12.26 17:32 卢卡申科签署完善外汇监测体系的命令 总统
+
+14.12.26 17:20 谢克列塔前往塞尔维亚使馆吊唁巴里奇爆炸遇难者 政治
+
+14.12.26 17:04 白俄罗斯与阿根廷拟完善合作条约法律框架 政治
+
+14.12.26 16:25 卢卡舍维奇接收纳米比亚、尼日利亚、黎巴嫩三国大使递交的国书副本 政治
+
+14.12.26 15:48 玩脱了：历史学家剖析苏联解体的诱因 社会/体育
+
+14.12.26 15:01 欧亚经济联盟农工综合体合作财政支持机制将于2027年初启动 科技/经济
+
+[14.12.26 14:49 "白俄罗斯石油"今年已开采200万吨石油 科技/经济](https://chn.belta.by/economics/view/200-50082-2026/ " \"白俄罗斯石油\"今年已开采200万吨石油 ")
+
+14.12.26 14:33 白俄罗斯愿向库尔斯克州供应客运、市政和农业机械 科技/经济
+
+14.12.26 14:18 白俄罗斯在欧亚经济联盟国家中粮食自给率最高 科技/经济
+
+[14.12.26 14:05 "对此有一切理由"：库尔斯克州州长谈实现对白贸易额10亿美元目标 科技/经济](https://chn.belta.by/economics/view/10-50079-2026/ " \"对此有一切理由\"：库尔斯克州州长谈实现对白贸易额10亿美元目标 ")
+
+[14.12.26 13:52 国家高级官员将在"我们的孩子"行动期间访问150多家机构 社会/体育](https://chn.belta.by/society/view/150-50078-2026/ " 国家高级官员将在\"我们的孩子\"行动期间访问150多家机构 ")
+
+14.12.26 13:37 库尔斯克州州长提议白俄罗斯解决扩大贸易额的雄心任务 科技/经济
+
+[14.12.26 13:23 议员批准与越南教育合作协议议定书 社会/体育](https://chn.belta.by/society/view/-50076-2026/ " 议员批准与越南教育合作协议议定书
+
+")
+
+2026 十二月 15, 10:11
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1797319137_50106_big.jpg?w=1200&ssl=1&quality=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
 
 白通社戈梅利12月15日电 白通社报道。戈梅利医务人员准备好在人道主义交换行动期间为俄罗斯和乌克兰战俘提供必要帮助。出诊急救队医生向记者通报了这一消息。
 
 据报道，白俄罗斯12月15日至16日将举行俄罗斯和乌克兰战俘最大规模交换。具体而言，12月15日上午起，戈梅利机场有十多辆急救车和一辆复苏救护车值守，等待载有乌克兰战俘的飞机。
 
-这位医生表示，医务人员准备根据人员状况提供必要帮助。她说："止痛药品配备已加强。此外，我们明白，人们不仅需要此时此刻的帮助，重要的是保障他们安全通行并移交给双方。人们应当尽可能舒适地抵达目的地。"
+这位医生表示，医务人员准备根据人员状况提供必要帮助。她说 道："止痛药品配备已加强。此外，我们明白，人们不仅需要此时此刻的帮助，重要的是保障他们安全通行并移交给双方。人们应当尽可能舒适地抵达目的地。"
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/MVAS3075_rezultat3075.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/MVAS3075_rezultat3075.jpg?w=1200&ssl=1&quality=75" alt="Image 15"></div><p align="center"><em>Image 15</em></p>
 
 这位医生强调："有标准的初步检查，我们评估患者的生命功能、心理状态等。然后根据发现的异常分阶段提供帮助。"
 
 根据参与此类人道主义任务的经验，医务人员强调：往往人们首先需要的是心理帮助和人文支持。这位医务人员列举了可能的情况："与患者交谈，让他放松，使他在我们急救队这里感到舒适。然后进行体检，并根据状况个别提供必要帮助。比如，有人需要额外包扎，以免转运过程中患者不适、伤势加重。我们根据情况逐一处理。可能有人在路上紧张了，血压升高了。"
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/ANSN0674_rezultat0674.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/ANSN0674_rezultat0674.jpg?w=1200&ssl=1&quality=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/ANSN0682_rezultat0682-1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/ANSN0682_rezultat0682-1.jpg?w=1200&ssl=1&quality=75" alt="Image 17"></div><p align="center"><em>Image 17</em></p>
 
 白俄罗斯医务人员准备在各方向提供应有水平的必要帮助，从咨询、心理支持、测量血压到复苏抢救。
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/MVAS3116_rezultat3116-1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/MVAS3116_rezultat3116-1.jpg?w=1200&ssl=1&quality=75" alt="Image 18"></div><p align="center"><em>Image 18</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/ANSK0145_rezultat0145-1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/ANSK0145_rezultat0145-1.jpg?w=1200&ssl=1&quality=75" alt="Image 19"></div><p align="center"><em>Image 19</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/ANSK0152_rezultat0152.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/ANSK0152_rezultat0152.jpg?w=1200&ssl=1&quality=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
 
 白俄罗斯一贯秉持爱好和平立场，展现维和政策，组织人道主义路线，协助家庭团聚、交换战俘和阵亡军人遗体。白俄罗斯已进行约80次交换行动。
 
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1797318875_50105_medium.jpg?w=1200&ssl=1&quality=75"></div>
+订阅我们：
 
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1797314916_50101_medium.jpg?w=1200&ssl=1&quality=75"></div>
+所有新闻
 
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1797315385_50102_medium.jpg?w=1200&ssl=1&quality=75"></div>
+从咨询到复苏抢救：戈梅利医务人员准备好为俄乌战俘提供必要帮助
 
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1797259639_50091_medium.png?w=1200&ssl=1&quality=75"></div>
+热门新闻
 
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1797259632_50090_medium.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1797257871_50087_medium.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1797315385_50102_small.jpg?w=1200&ssl=1&quality=75"></div>
-
-noindex /noindex /noindex
-
-卢卡申科提议助力库尔斯克州推进区域气化工程
-
-战略多元化：政治学家谈卢卡申科访问远弧国家的意义
-
-卢卡申科：出访时通过加密通信与报告机制确保对国内局势的控制
-
-白俄罗斯核电站二号机组开始计划性预防维修
-
-卢卡申科祝贺加迪・艾森科特被批准为以色列总理
+* 1 * 2 * 3
 
 推广文化与塑造国家形象：雷任科夫谈海外白俄罗斯人的重要作用
 
 科恰诺娃解读总统 “人是第一位” 理念如何引领国家发展
+
+捷尔捷利：俄罗斯与乌克兰计划下周在白俄罗斯境内进行大规模交换
+
+白俄罗斯青年柔道选手在埃及比赛中夺得 12 枚奖牌
+
+卢卡申科祝贺白俄罗斯妇女联盟：“国家在巩固家庭制度、维护和平与和谐中的支柱”
+
+因布鲁塞尔破坏性言论，欧盟代表被召见至白俄罗斯外交部
+
+["对此有一切理由"：库尔斯克州州长谈实现对白贸易额10亿美元目标](https://chn.belta.by/economics/view/10-50079-2026/ " \"对此有一切理由\"：库尔斯克州州长谈实现对白贸易额10亿美元目标 ")
+
+力量、团结与对国家的支持：白俄罗斯妇女联盟带来什么
+
+卢卡申科：出访时通过加密通信与报告机制确保对国内局势的控制
+
+接受
+
+拒绝
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75" alt="Image 30: RSS"></div><p align="center"><em>Image 30: RSS</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/alt.png?w=1200&ssl=1&quality=75" alt="Image 31"></div><p align="center"><em>Image 31</em></p>
 
 
 ---
 ### 科斯捷维奇：人道主义任务帮助人们回归正常生活
 
-*2026-12-15 10:07｜更新：2026-12-15 10:20*
+*2026-12-15 10:07*
 
 Tuesday, 15 December 2026
 
-从咨询到复苏抢救：戈梅利医务人员准备好为俄乌战俘提供必要帮助
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75" alt="Image 8: Flag"></div><p align="center"><em>Image 8: Flag</em></p>
 
-科斯捷维奇：人道主义任务帮助人们回归正常生活
+菜单
 
-农产品、投资：格罗德诺州与甘肃省合作前景如何
+显示更多
 
-力量、团结与对国家的支持：白俄罗斯妇女联盟带来什么
+10:11 从咨询到复苏抢救：戈梅利医务人员准备好为俄乌战俘提供必要帮助 政治
 
-议员：海外白俄罗斯人法运行良好，无需修改
+10:07 科斯捷维奇：人道主义任务帮助人们回归正常生活 政治
 
-以兰特拉托娃为首的俄罗斯代表团抵达戈梅利机场
+10:04 农产品、投资：格罗德诺州与甘肃省合作前景如何 科技/经济
 
-白俄罗斯12月15日至16日将举行俄罗斯和乌克兰战俘最大规模交换
+09:35 力量、团结与对国家的支持：白俄罗斯妇女联盟带来什么 社会/体育
 
-波洛茨克国立大学计划与中国伙伴共建新学院
+09:00 议员：海外白俄罗斯人法运行良好，无需修改 社会/体育
 
-20多万颗热忱之心：白俄罗斯妇女联盟庆祝35周年
+08:44 以兰特拉托娃为首的俄罗斯代表团抵达戈梅利机场 政治
 
-斯诺普科夫与连锁商超和电商平台讨论节日期间保障商品种类丰富
+08:21 白俄罗斯12月15日至16日将举行俄罗斯和乌克兰战俘最大规模交换 政治
 
-阿夫多宁：今天青年对全白俄罗斯人民大会和国家未来表现出浓厚兴趣
+14.12.26
 
-维捷布斯克国立大学校长谈全白人民大会重要信号：教育、科学与生产须深度融合
+14.12.26 22:02 波洛茨克国立大学计划与中国伙伴共建新学院 社会/体育
 
-因布鲁塞尔破坏性言论，欧盟代表被召见至白俄罗斯外交部
+14.12.26 21:40 习近平表示限制措施解决不了贸易失衡问题 社会/体育
 
-独联体国家外交部间信息协作磋商在明斯克举行
+14.12.26 21:31 20多万颗热忱之心：白俄罗斯妇女联盟庆祝35周年 社会/体育
 
-卢卡申科祝贺白俄罗斯妇女联盟：“国家在巩固家庭制度、维护和平与和谐中的支柱”
+14.12.26 21:00 斯诺普科夫与连锁商超和电商平台讨论节日期间保障商品种类丰富 科技/经济
 
-谢克列塔前往塞尔维亚使馆吊唁巴里奇爆炸遇难者
+14.12.26 20:30 白俄罗斯提高液化烃类气体出口关税 科技/经济
 
-卢卡舍维奇接收纳米比亚、尼日利亚、黎巴嫩三国大使递交的国书副本
+14.12.26 20:00 阿夫多宁：今天青年对全白俄罗斯人民大会和国家未来表现出浓厚兴趣 社会/体育
 
-欧亚经济联盟农工综合体合作财政支持机制将于2027年初启动
+14.12.26 19:32 维捷布斯克国立大学校长谈全白人民大会重要信号：教育、科学与生产须深度融合 社会/体育
 
-"白俄罗斯石油"今年已开采200万吨石油
+14.12.26 19:00 因布鲁塞尔破坏性言论，欧盟代表被召见至白俄罗斯外交部 政治
 
-白俄罗斯愿向库尔斯克州供应客运、市政和农业机械
+14.12.26 18:28 独联体国家外交部间信息协作磋商在明斯克举行 政治
 
-白俄罗斯在欧亚经济联盟国家中粮食自给率最高
+14.12.26 18:07 卢卡申科祝贺白俄罗斯妇女联盟：“国家在巩固家庭制度、维护和平与和谐中的支柱” 总统
 
-"对此有一切理由"：库尔斯克州州长谈实现对白贸易额10亿美元目标
+14.12.26 17:32 卢卡申科签署完善外汇监测体系的命令 总统
 
-国家高级官员将在"我们的孩子"行动期间访问150多家机构
+14.12.26 17:20 谢克列塔前往塞尔维亚使馆吊唁巴里奇爆炸遇难者 政治
 
-库尔斯克州州长提议白俄罗斯解决扩大贸易额的雄心任务
+14.12.26 17:04 白俄罗斯与阿根廷拟完善合作条约法律框架 政治
 
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1797318875_50105_big.jpg?w=1200&ssl=1&quality=75"></div>
+14.12.26 16:25 卢卡舍维奇接收纳米比亚、尼日利亚、黎巴嫩三国大使递交的国书副本 政治
+
+14.12.26 15:48 玩脱了：历史学家剖析苏联解体的诱因 社会/体育
+
+14.12.26 15:01 欧亚经济联盟农工综合体合作财政支持机制将于2027年初启动 科技/经济
+
+[14.12.26 14:49 "白俄罗斯石油"今年已开采200万吨石油 科技/经济](https://chn.belta.by/economics/view/200-50082-2026/ " \"白俄罗斯石油\"今年已开采200万吨石油 ")
+
+14.12.26 14:33 白俄罗斯愿向库尔斯克州供应客运、市政和农业机械 科技/经济
+
+14.12.26 14:18 白俄罗斯在欧亚经济联盟国家中粮食自给率最高 科技/经济
+
+[14.12.26 14:05 "对此有一切理由"：库尔斯克州州长谈实现对白贸易额10亿美元目标 科技/经济](https://chn.belta.by/economics/view/10-50079-2026/ " \"对此有一切理由\"：库尔斯克州州长谈实现对白贸易额10亿美元目标 ")
+
+[14.12.26 13:52 国家高级官员将在"我们的孩子"行动期间访问150多家机构 社会/体育](https://chn.belta.by/society/view/150-50078-2026/ " 国家高级官员将在\"我们的孩子\"行动期间访问150多家机构 ")
+
+14.12.26 13:37 库尔斯克州州长提议白俄罗斯解决扩大贸易额的雄心任务 科技/经济
+
+[14.12.26 13:23 议员批准与越南教育合作协议议定书 社会/体育](https://chn.belta.by/society/view/-50076-2026/ " 议员批准与越南教育合作协议议定书
+
+")
+
+2026 十二月 15, 10:07
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1797318875_50105_big.jpg?w=1200&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
 白通社戈梅利区12月15日电 白通社报道。白俄罗斯的人道主义任务帮助人们回归正常生活。众议院劳动和社会问题常设委员会主席伊琳娜·科斯捷维奇向记者作出上述表示。
 
 伊琳娜·科斯捷维奇指出："今天白俄罗斯境内再次开展人道主义任务。应当说，整个期间已开展约80次此类任务，我国积极保障解决非常重要的生活问题：我们帮助人们重拾希望和信念，相信生活仍在继续，帮助人们回归这种生活。"
 
+白方根据国家元首指示，在此类活动中保障一切必要事项：从乌克兰到俄罗斯及反向的转运、热食、医疗救助。为此动用了大量来自白俄罗斯各机构的服务人员。
+
+这位议员强调："非常重要的是，在此类活动中不仅解决人道主义问题，俄罗斯和乌克兰的监察专员还坐到谈判桌前，就非常重要的问题达成一致，既涉及进一步交换，也涉及接近和平，需要解决哪些问题才能最大限度地接近解决所有人期待的非常复杂的实现和平问题。"
+
+<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/ANSN0741_rezultat0741.jpg?w=1200&ssl=1&quality=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+
 12月15日至16日，戈梅利州将举行俄罗斯和乌克兰战俘最大规模交换。交换在白俄罗斯总统亚历山大·卢卡申科的赞助下进行。白方承担了必要问题的组织工作。已建立完整的物流链条，从戈梅利机场飞机降落地点到客车车队沿路线直接前往"新古塔"口岸，交换程序在那里进行。还安排了热食供应，并在必要时提供医疗救助。
+
+<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/ANSN0616_rezultat0616_rezultat0616-1.jpg?w=1200&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 白俄罗斯一贯秉持爱好和平立场，展现维和政策，组织人道主义路线，协助家庭团聚、交换战俘和阵亡军人遗体。
 
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1797319137_50106_medium.jpg?w=1200&ssl=1&quality=75"></div>
+订阅我们：
 
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1797314916_50101_medium.jpg?w=1200&ssl=1&quality=75"></div>
+所有新闻
 
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1797315385_50102_medium.jpg?w=1200&ssl=1&quality=75"></div>
+热门新闻
 
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1797259639_50091_medium.png?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1797259632_50090_medium.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797257871_50087_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1797315385_50102_small.jpg?w=1200&ssl=1&quality=75"></div>
-
-noindex /noindex /noindex
-
-卢卡申科提议助力库尔斯克州推进区域气化工程
-
-战略多元化：政治学家谈卢卡申科访问远弧国家的意义
-
-卢卡申科：出访时通过加密通信与报告机制确保对国内局势的控制
-
-白俄罗斯核电站二号机组开始计划性预防维修
-
-卢卡申科祝贺加迪・艾森科特被批准为以色列总理
+* 1 * 2 * 3
 
 推广文化与塑造国家形象：雷任科夫谈海外白俄罗斯人的重要作用
 
 科恰诺娃解读总统 “人是第一位” 理念如何引领国家发展
+
+捷尔捷利：俄罗斯与乌克兰计划下周在白俄罗斯境内进行大规模交换
+
+卢卡申科祝贺白俄罗斯妇女联盟：“国家在巩固家庭制度、维护和平与和谐中的支柱”
+
+从咨询到复苏抢救：戈梅利医务人员准备好为俄乌战俘提供必要帮助
+
+因布鲁塞尔破坏性言论，欧盟代表被召见至白俄罗斯外交部
+
+["对此有一切理由"：库尔斯克州州长谈实现对白贸易额10亿美元目标](https://chn.belta.by/economics/view/10-50079-2026/ " \"对此有一切理由\"：库尔斯克州州长谈实现对白贸易额10亿美元目标 ")
+
+力量、团结与对国家的支持：白俄罗斯妇女联盟带来什么
+
+卢卡申科：出访时通过加密通信与报告机制确保对国内局势的控制
+
+接受
+
+拒绝
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75" alt="Image 22: RSS"></div><p align="center"><em>Image 22: RSS</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/alt.png?w=1200&ssl=1&quality=75" alt="Image 23"></div><p align="center"><em>Image 23</em></p>
 
 
 ---
@@ -214,55 +404,79 @@ noindex /noindex /noindex
 
 Tuesday, 15 December 2026
 
-农产品、投资：格罗德诺州与甘肃省合作前景如何
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75" alt="Image 6: Flag"></div><p align="center"><em>Image 6: Flag</em></p>
 
-力量、团结与对国家的支持：白俄罗斯妇女联盟带来什么
+菜单
 
-议员：海外白俄罗斯人法运行良好，无需修改
+显示更多
 
-以兰特拉托娃为首的俄罗斯代表团抵达戈梅利机场
+10:04 农产品、投资：格罗德诺州与甘肃省合作前景如何 科技/经济
 
-白俄罗斯12月15日至16日将举行俄罗斯和乌克兰战俘最大规模交换
+09:35 力量、团结与对国家的支持：白俄罗斯妇女联盟带来什么 社会/体育
 
-波洛茨克国立大学计划与中国伙伴共建新学院
+09:00 议员：海外白俄罗斯人法运行良好，无需修改 社会/体育
 
-20多万颗热忱之心：白俄罗斯妇女联盟庆祝35周年
+08:44 以兰特拉托娃为首的俄罗斯代表团抵达戈梅利机场 政治
 
-斯诺普科夫与连锁商超和电商平台讨论节日期间保障商品种类丰富
+08:21 白俄罗斯12月15日至16日将举行俄罗斯和乌克兰战俘最大规模交换 政治
 
-阿夫多宁：今天青年对全白俄罗斯人民大会和国家未来表现出浓厚兴趣
+14.12.26
 
-维捷布斯克国立大学校长谈全白人民大会重要信号：教育、科学与生产须深度融合
+14.12.26 22:02 波洛茨克国立大学计划与中国伙伴共建新学院 社会/体育
 
-因布鲁塞尔破坏性言论，欧盟代表被召见至白俄罗斯外交部
+14.12.26 21:40 习近平表示限制措施解决不了贸易失衡问题 社会/体育
 
-独联体国家外交部间信息协作磋商在明斯克举行
+14.12.26 21:31 20多万颗热忱之心：白俄罗斯妇女联盟庆祝35周年 社会/体育
 
-卢卡申科祝贺白俄罗斯妇女联盟：“国家在巩固家庭制度、维护和平与和谐中的支柱”
+14.12.26 21:00 斯诺普科夫与连锁商超和电商平台讨论节日期间保障商品种类丰富 科技/经济
 
-谢克列塔前往塞尔维亚使馆吊唁巴里奇爆炸遇难者
+14.12.26 20:30 白俄罗斯提高液化烃类气体出口关税 科技/经济
 
-卢卡舍维奇接收纳米比亚、尼日利亚、黎巴嫩三国大使递交的国书副本
+14.12.26 20:00 阿夫多宁：今天青年对全白俄罗斯人民大会和国家未来表现出浓厚兴趣 社会/体育
 
-欧亚经济联盟农工综合体合作财政支持机制将于2027年初启动
+14.12.26 19:32 维捷布斯克国立大学校长谈全白人民大会重要信号：教育、科学与生产须深度融合 社会/体育
 
-"白俄罗斯石油"今年已开采200万吨石油
+14.12.26 19:00 因布鲁塞尔破坏性言论，欧盟代表被召见至白俄罗斯外交部 政治
 
-白俄罗斯愿向库尔斯克州供应客运、市政和农业机械
+14.12.26 18:28 独联体国家外交部间信息协作磋商在明斯克举行 政治
 
-白俄罗斯在欧亚经济联盟国家中粮食自给率最高
+14.12.26 18:07 卢卡申科祝贺白俄罗斯妇女联盟：“国家在巩固家庭制度、维护和平与和谐中的支柱” 总统
 
-"对此有一切理由"：库尔斯克州州长谈实现对白贸易额10亿美元目标
+14.12.26 17:32 卢卡申科签署完善外汇监测体系的命令 总统
 
-国家高级官员将在"我们的孩子"行动期间访问150多家机构
+14.12.26 17:20 谢克列塔前往塞尔维亚使馆吊唁巴里奇爆炸遇难者 政治
 
-库尔斯克州州长提议白俄罗斯解决扩大贸易额的雄心任务
+14.12.26 17:04 白俄罗斯与阿根廷拟完善合作条约法律框架 政治
 
-白俄罗斯驻埃及侨民代表："我们想为祖国福祉发挥自身潜力"
+14.12.26 16:25 卢卡舍维奇接收纳米比亚、尼日利亚、黎巴嫩三国大使递交的国书副本 政治
 
-欧亚经济委员会部长：白俄罗斯是欧亚经济联盟合作链建设的真正推动者
+14.12.26 15:48 玩脱了：历史学家剖析苏联解体的诱因 社会/体育
 
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1797318005_50104_big.jpg?w=1200&ssl=1&quality=75"></div>
+14.12.26 15:01 欧亚经济联盟农工综合体合作财政支持机制将于2027年初启动 科技/经济
+
+[14.12.26 14:49 "白俄罗斯石油"今年已开采200万吨石油 科技/经济](https://chn.belta.by/economics/view/200-50082-2026/ " \"白俄罗斯石油\"今年已开采200万吨石油 ")
+
+14.12.26 14:33 白俄罗斯愿向库尔斯克州供应客运、市政和农业机械 科技/经济
+
+14.12.26 14:18 白俄罗斯在欧亚经济联盟国家中粮食自给率最高 科技/经济
+
+[14.12.26 14:05 "对此有一切理由"：库尔斯克州州长谈实现对白贸易额10亿美元目标 科技/经济](https://chn.belta.by/economics/view/10-50079-2026/ " \"对此有一切理由\"：库尔斯克州州长谈实现对白贸易额10亿美元目标 ")
+
+[14.12.26 13:52 国家高级官员将在"我们的孩子"行动期间访问150多家机构 社会/体育](https://chn.belta.by/society/view/150-50078-2026/ " 国家高级官员将在\"我们的孩子\"行动期间访问150多家机构 ")
+
+14.12.26 13:37 库尔斯克州州长提议白俄罗斯解决扩大贸易额的雄心任务 科技/经济
+
+[14.12.26 13:23 议员批准与越南教育合作协议议定书 社会/体育](https://chn.belta.by/society/view/-50076-2026/ " 议员批准与越南教育合作协议议定书
+
+")
+
+[14.12.26 13:09 白俄罗斯驻埃及侨民代表："我们想为祖国福祉发挥自身潜力" 政治](https://chn.belta.by/politics/view/-50075-2026/ " 白俄罗斯驻埃及侨民代表：\"我们想为祖国福祉发挥自身潜力\" ")
+
+14.12.26 12:51 欧亚经济委员会部长：白俄罗斯是欧亚经济联盟合作链建设的真正推动者 科技/经济
+
+2026 十二月 15, 10:04
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1797318005_50104_big.jpg?w=1200&ssl=1&quality=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
 
 白通社格罗德诺12月15日电 白通社报道。格罗德诺州与中国甘肃省打算在农产品供应和投资领域发展合作。格罗德诺州执行委员会副主席安德烈·博尔特里克在与中华人民共和国代表团会晤后向记者作出上述表示。
 
@@ -274,31 +488,17 @@ Tuesday, 15 December 2026
 
 代表团访问该地区的目的是落实吸引中国投资和技术的投资项目，扩大经贸联系。
 
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1797266548_50095_medium.jpg?w=1200&ssl=1&quality=75"></div>
+订阅我们：
 
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1797266455_50094_medium.jpg?w=1200&ssl=1&quality=75"></div>
+[ ](https://chn.belta.by/economics/view/200-50082-2026/ " \"白俄罗斯石油\"今年已开采200万吨石油 ")["白俄罗斯石油"今年已开采200万吨石油](https://chn.belta.by/economics/view/200-50082-2026/ " \"白俄罗斯石油\"今年已开采200万吨石油 ")
 
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1797247843_50083_medium.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1797247279_50082_medium.jpg&q=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
 
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1797247279_50082_medium.jpg?w=1200&ssl=1&quality=75"></div>
+所有新闻
 
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1797246382_50081_medium.jpg?w=1200&ssl=1&quality=75"></div>
+热门新闻
 
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1797244570_50080_medium.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1797315385_50102_small.jpg?w=1200&ssl=1&quality=75"></div>
-
-noindex /noindex /noindex
-
-卢卡申科提议助力库尔斯克州推进区域气化工程
-
-战略多元化：政治学家谈卢卡申科访问远弧国家的意义
-
-卢卡申科：出访时通过加密通信与报告机制确保对国内局势的控制
-
-白俄罗斯核电站二号机组开始计划性预防维修
-
-卢卡申科祝贺加迪・艾森科特被批准为以色列总理
+* 1 * 2 * 3
 
 推广文化与塑造国家形象：雷任科夫谈海外白俄罗斯人的重要作用
 
@@ -307,6 +507,24 @@ noindex /noindex /noindex
 捷尔捷利：俄罗斯与乌克兰计划下周在白俄罗斯境内进行大规模交换
 
 白俄罗斯青年柔道选手在埃及比赛中夺得 12 枚奖牌
+
+卢卡申科祝贺白俄罗斯妇女联盟：“国家在巩固家庭制度、维护和平与和谐中的支柱”
+
+因布鲁塞尔破坏性言论，欧盟代表被召见至白俄罗斯外交部
+
+["对此有一切理由"：库尔斯克州州长谈实现对白贸易额10亿美元目标](https://chn.belta.by/economics/view/10-50079-2026/ " \"对此有一切理由\"：库尔斯克州州长谈实现对白贸易额10亿美元目标 ")
+
+力量、团结与对国家的支持：白俄罗斯妇女联盟带来什么
+
+卢卡申科：出访时通过加密通信与报告机制确保对国内局势的控制
+
+接受
+
+拒绝
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75" alt="Image 18: RSS"></div><p align="center"><em>Image 18: RSS</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/alt.png?w=1200&ssl=1&quality=75" alt="Image 19"></div><p align="center"><em>Image 19</em></p>
 
 
 ---
@@ -314,81 +532,31 @@ noindex /noindex /noindex
 
 *2026-12-15 09:35*
 
-Tuesday, 15 December 2026
-
-力量、团结与对国家的支持：白俄罗斯妇女联盟带来什么
-
-议员：海外白俄罗斯人法运行良好，无需修改
-
-以兰特拉托娃为首的俄罗斯代表团抵达戈梅利机场
-
-白俄罗斯12月15日至16日将举行俄罗斯和乌克兰战俘最大规模交换
-
-波洛茨克国立大学计划与中国伙伴共建新学院
-
-20多万颗热忱之心：白俄罗斯妇女联盟庆祝35周年
-
-斯诺普科夫与连锁商超和电商平台讨论节日期间保障商品种类丰富
-
-阿夫多宁：今天青年对全白俄罗斯人民大会和国家未来表现出浓厚兴趣
-
-维捷布斯克国立大学校长谈全白人民大会重要信号：教育、科学与生产须深度融合
-
-因布鲁塞尔破坏性言论，欧盟代表被召见至白俄罗斯外交部
-
-独联体国家外交部间信息协作磋商在明斯克举行
-
-卢卡申科祝贺白俄罗斯妇女联盟：“国家在巩固家庭制度、维护和平与和谐中的支柱”
-
-谢克列塔前往塞尔维亚使馆吊唁巴里奇爆炸遇难者
-
-卢卡舍维奇接收纳米比亚、尼日利亚、黎巴嫩三国大使递交的国书副本
-
-欧亚经济联盟农工综合体合作财政支持机制将于2027年初启动
-
-"白俄罗斯石油"今年已开采200万吨石油
-
-白俄罗斯愿向库尔斯克州供应客运、市政和农业机械
-
-白俄罗斯在欧亚经济联盟国家中粮食自给率最高
-
-"对此有一切理由"：库尔斯克州州长谈实现对白贸易额10亿美元目标
-
-国家高级官员将在"我们的孩子"行动期间访问150多家机构
-
-库尔斯克州州长提议白俄罗斯解决扩大贸易额的雄心任务
-
-白俄罗斯驻埃及侨民代表："我们想为祖国福祉发挥自身潜力"
-
-欧亚经济委员会部长：白俄罗斯是欧亚经济联盟合作链建设的真正推动者
-
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1797316283_50103_big.jpg?w=1200&ssl=1&quality=75"></div>
-
 白通社明斯克12月15日电 白通社报道。白俄罗斯妇女联盟是一支可以永远依靠的强大力量。白俄罗斯总统办公厅第一副主任弗拉基米尔·佩尔佐夫在明斯克举行的白俄罗斯妇女联盟成立35周年庆祝活动上作出上述表示。
 
 弗拉基米尔·佩尔佐夫称白俄罗斯妇女联盟是政治版图上的一颗钻石，并指出它在社会团体和政党中的特殊地位。他强调："除了你们散发的美丽和你们所做的巨大工作（而且远非全部工作都能登上报纸版面和电视屏幕），你们本身就是一支强大力量。它随时可以成为对抗任何针对我国的侵略的力量。永远可以依靠你们。"
 
 总统办公厅第一副主任还指出白俄罗斯妇女联盟在爱国主义教育、发展慈善事业和推广母性方面的贡献。他宣读了国家元首亚历山大·卢卡申科的贺信，并颁发了白俄罗斯总统办公厅荣誉证书。
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_2557_result-1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_2557_result-1.jpg?w=1200&ssl=1&quality=75" alt="Image 1"></div><p align="center"><em>Image 1</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_1969_result-1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_1969_result-1.jpg?w=1200&ssl=1&quality=75" alt="Image 2"></div><p align="center"><em>Image 2</em></p>
 
 共和国院主席娜塔莉亚·科恰诺娃也热烈祝贺联盟成立周年。她称白俄罗斯妇女联盟是由充满活力、积极主动、善良勇敢的女性组成的独特联合体，她们在主权白俄罗斯形成的所有岁月里作为一个团队工作。女性代表与各方密切协作，在困难时刻帮助人们，支持家庭和精神道德价值观。
 
 娜塔莉亚·科恰诺娃指出："我们的联合体有着光荣的根源和传统。那些在战争年代与男性并肩捍卫国家自由和独立的女性，以及那些从废墟中恢复国民经济的女性，联合在了一起。这是劳动女性、母亲女性，是用双肩承担所有艰难困苦的女性。光荣传统由此而来。正因如此，我们的联合体如此统一、团结和坚不可摧。我们必须在一起，支持和巩固我们的政权、我们的总统。"
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_4273_result.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_4273_result.jpg?w=1200&ssl=1&quality=75" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_2017_result-1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_2017_result-1.jpg?w=1200&ssl=1&quality=75" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
 
 白俄罗斯总统新闻秘书娜塔莉亚·艾斯蒙特确信，白俄罗斯女性有一个共同的、虽然不成文的生活格言：什么都来得及，即确定优先事项的同时处理好所有事情。
 
 回忆与白俄罗斯妇女联盟有关的鲜明事件时，她讲述了2024年尼日利亚第一夫人奥卢雷米·蒂努布的访问。7月10日在独立宫与白俄罗斯总统工作会晤期间，客人分享了对国家的印象，首先提到了白俄罗斯妇女联盟。新闻秘书坦言："我们的客人说，这是一群令人敬畏的女性。她说这话如此真诚，而总统听后如此大声、发自内心地笑了。太棒了。"
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_9284_result-1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_9284_result-1.jpg?w=1200&ssl=1&quality=75" alt="Image 5"></div><p align="center"><em>Image 5</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_2224_result.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_2224_result.jpg?w=1200&ssl=1&quality=75" alt="Image 6"></div><p align="center"><em>Image 6</em></p>
 
 此外，娜塔莉亚·艾斯蒙特提到白俄罗斯妇女联盟的"我们不同，但我们团结"项目。在参观独立宫期间，来自各州的代表团共同创作了一件独特的艺术装置"团结地图"。正是这些女性游览给她留下了特别深刻的记忆。
 
@@ -396,75 +564,43 @@ Tuesday, 15 December 2026
 
 白俄罗斯妇女联盟成立35年来，联合了20多万名女性代表。庆祝活动包括表彰积极分子、奖励组织杰出代表和节日音乐会。周年纪念成为总结联盟工作的契机，该联盟旨在保护妇女利益、支持家庭和加强社会伙伴关系。
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_1274_result.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_1274_result.jpg?w=1200&ssl=1&quality=75" alt="Image 7"></div><p align="center"><em>Image 7</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_4878_1_result.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_4878_1_result.jpg&q=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_0569_1_result.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_0569_1_result.jpg&q=75" alt="Image 9"></div><p align="center"><em>Image 9</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_3924_result.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_3924_result.jpg&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_9491_result.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_9491_result.jpg&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_0986_1_result.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_0986_1_result.jpg&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_7181_result.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_7181_result.jpg?w=1200&ssl=1&quality=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_8096_result.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_8096_result.jpg?w=1200&ssl=1&quality=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_5593_result.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_5593_result.jpg&q=75" alt="Image 15"></div><p align="center"><em>Image 15</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_0301_result.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_0301_result.jpg&q=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_0342_result.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_0342_result.jpg&q=75" alt="Image 17"></div><p align="center"><em>Image 17</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_0389_result.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_0389_result.jpg&q=75" alt="Image 18"></div><p align="center"><em>Image 18</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_0439_result.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_0439_result.jpg&q=75" alt="Image 19"></div><p align="center"><em>Image 19</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_0839_result.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_0839_result.jpg&q=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_0558_result.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_0558_result.jpg&q=75" alt="Image 21"></div><p align="center"><em>Image 21</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_0674_result.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_0674_result.jpg&q=75" alt="Image 22"></div><p align="center"><em>Image 22</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_0817_result.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_0817_result.jpg&q=75" alt="Image 23"></div><p align="center"><em>Image 23</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_0651_result.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_0651_result.jpg&q=75" alt="Image 24"></div><p align="center"><em>Image 24</em></p>
 
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1797312629_50100_medium.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1797273731_50098_medium.png?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1797273633_50097_medium.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797273142_50096_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1797266247_50093_medium.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1797259075_50089_medium.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1797315385_50102_small.jpg?w=1200&ssl=1&quality=75"></div>
-
-noindex /noindex /noindex
-
-卢卡申科提议助力库尔斯克州推进区域气化工程
-
-战略多元化：政治学家谈卢卡申科访问远弧国家的意义
-
-卢卡申科：出访时通过加密通信与报告机制确保对国内局势的控制
-
-白俄罗斯核电站二号机组开始计划性预防维修
-
-卢卡申科祝贺加迪・艾森科特被批准为以色列总理
-
-推广文化与塑造国家形象：雷任科夫谈海外白俄罗斯人的重要作用
-
-科恰诺娃解读总统 “人是第一位” 理念如何引领国家发展
-
-捷尔捷利：俄罗斯与乌克兰计划下周在白俄罗斯境内进行大规模交换
-
-白俄罗斯青年柔道选手在埃及比赛中夺得 12 枚奖牌
+订阅我们：
 
 
 ---
@@ -474,53 +610,79 @@ noindex /noindex /noindex
 
 Tuesday, 15 December 2026
 
-议员：海外白俄罗斯人法运行良好，无需修改
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75" alt="Image 6: Flag"></div><p align="center"><em>Image 6: Flag</em></p>
 
-以兰特拉托娃为首的俄罗斯代表团抵达戈梅利机场
+菜单
 
-白俄罗斯12月15日至16日将举行俄罗斯和乌克兰战俘最大规模交换
+显示更多
 
-波洛茨克国立大学计划与中国伙伴共建新学院
+09:00 议员：海外白俄罗斯人法运行良好，无需修改 社会/体育
 
-20多万颗热忱之心：白俄罗斯妇女联盟庆祝35周年
+08:44 以兰特拉托娃为首的俄罗斯代表团抵达戈梅利机场 政治
 
-斯诺普科夫与连锁商超和电商平台讨论节日期间保障商品种类丰富
+08:21 白俄罗斯12月15日至16日将举行俄罗斯和乌克兰战俘最大规模交换 社会/体育
 
-阿夫多宁：今天青年对全白俄罗斯人民大会和国家未来表现出浓厚兴趣
+14.12.26
 
-维捷布斯克国立大学校长谈全白人民大会重要信号：教育、科学与生产须深度融合
+14.12.26 22:02 波洛茨克国立大学计划与中国伙伴共建新学院 社会/体育
 
-因布鲁塞尔破坏性言论，欧盟代表被召见至白俄罗斯外交部
+14.12.26 21:40 习近平表示限制措施解决不了贸易失衡问题 社会/体育
 
-独联体国家外交部间信息协作磋商在明斯克举行
+14.12.26 21:31 20多万颗热忱之心：白俄罗斯妇女联盟庆祝35周年 社会/体育
 
-卢卡申科祝贺白俄罗斯妇女联盟：“国家在巩固家庭制度、维护和平与和谐中的支柱”
+14.12.26 21:00 斯诺普科夫与连锁商超和电商平台讨论节日期间保障商品种类丰富 科技/经济
 
-谢克列塔前往塞尔维亚使馆吊唁巴里奇爆炸遇难者
+14.12.26 20:30 白俄罗斯提高液化烃类气体出口关税 科技/经济
 
-卢卡舍维奇接收纳米比亚、尼日利亚、黎巴嫩三国大使递交的国书副本
+14.12.26 20:00 阿夫多宁：今天青年对全白俄罗斯人民大会和国家未来表现出浓厚兴趣 社会/体育
 
-欧亚经济联盟农工综合体合作财政支持机制将于2027年初启动
+14.12.26 19:32 维捷布斯克国立大学校长谈全白人民大会重要信号：教育、科学与生产须深度融合 社会/体育
 
-"白俄罗斯石油"今年已开采200万吨石油
+14.12.26 19:00 因布鲁塞尔破坏性言论，欧盟代表被召见至白俄罗斯外交部 政治
 
-白俄罗斯愿向库尔斯克州供应客运、市政和农业机械
+14.12.26 18:28 独联体国家外交部间信息协作磋商在明斯克举行 政治
 
-白俄罗斯在欧亚经济联盟国家中粮食自给率最高
+14.12.26 18:07 卢卡申科祝贺白俄罗斯妇女联盟：“国家在巩固家庭制度、维护和平与和谐中的支柱” 总统
 
-"对此有一切理由"：库尔斯克州州长谈实现对白贸易额10亿美元目标
+14.12.26 17:32 卢卡申科签署完善外汇监测体系的命令 总统
 
-国家高级官员将在"我们的孩子"行动期间访问150多家机构
+14.12.26 17:20 谢克列塔前往塞尔维亚使馆吊唁巴里奇爆炸遇难者 政治
 
-库尔斯克州州长提议白俄罗斯解决扩大贸易额的雄心任务
+14.12.26 17:04 白俄罗斯与阿根廷拟完善合作条约法律框架 政治
 
-白俄罗斯驻埃及侨民代表："我们想为祖国福祉发挥自身潜力"
+14.12.26 16:25 卢卡舍维奇接收纳米比亚、尼日利亚、黎巴嫩三国大使递交的国书副本 政治
 
-欧亚经济委员会部长：白俄罗斯是欧亚经济联盟合作链建设的真正推动者
+14.12.26 15:48 玩脱了：历史学家剖析苏联解体的诱因 社会/体育
 
-白俄罗斯核电站二号机组开始计划性预防维修
+14.12.26 15:01 欧亚经济联盟农工综合体合作财政支持机制将于2027年初启动 科技/经济
 
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1797312629_50100_big.jpg?w=1200&ssl=1&quality=75"></div>
+[14.12.26 14:49 "白俄罗斯石油"今年已开采200万吨石油 科技/经济](https://chn.belta.by/economics/view/200-50082-2026/ " \"白俄罗斯石油\"今年已开采200万吨石油 ")
+
+14.12.26 14:33 白俄罗斯愿向库尔斯克州供应客运、市政和农业机械 科技/经济
+
+14.12.26 14:18 白俄罗斯在欧亚经济联盟国家中粮食自给率最高 科技/经济
+
+[14.12.26 14:05 "对此有一切理由"：库尔斯克州州长谈实现对白贸易额10亿美元目标 科技/经济](https://chn.belta.by/economics/view/10-50079-2026/ " \"对此有一切理由\"：库尔斯克州州长谈实现对白贸易额10亿美元目标 ")
+
+[14.12.26 13:52 国家高级官员将在"我们的孩子"行动期间访问150多家机构 社会/体育](https://chn.belta.by/society/view/150-50078-2026/ " 国家高级官员将在\"我们的孩子\"行动期间访问150多家机构 ")
+
+14.12.26 13:37 库尔斯克州州长提议白俄罗斯解决扩大贸易额的雄心任务 科技/经济
+
+[14.12.26 13:23 议员批准与越南教育合作协议议定书 社会/体育](https://chn.belta.by/society/view/-50076-2026/ " 议员批准与越南教育合作协议议定书
+
+")
+
+[14.12.26 13:09 白俄罗斯驻埃及侨民代表："我们想为祖国福祉发挥自身潜力" 政治](https://chn.belta.by/politics/view/-50075-2026/ " 白俄罗斯驻埃及侨民代表：\"我们想为祖国福祉发挥自身潜力\" ")
+
+14.12.26 12:51 欧亚经济委员会部长：白俄罗斯是欧亚经济联盟合作链建设的真正推动者 科技/经济
+
+14.12.26 12:38 防止犯罪所得合法化问题法案一读通过 社会/体育
+
+14.12.26 12:20 白俄罗斯核电站二号机组开始计划性预防维修 社会/体育
+
+2026 十二月 15, 09:00
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1797312629_50100_big.jpg?w=1200&ssl=1&quality=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
 
 白通社明斯克12月15日电 白通社报道。现行《海外白俄罗斯人法》运行良好，无需修改。白俄罗斯众议院人权、民族关系和大众传媒常设委员会委员、白俄罗斯国民会议海外白俄罗斯人事务工作组组长、白俄罗斯共和国功勋文化工作者、金砖国家作家协会白俄罗斯协调员弗拉基米尔·加夫里洛维奇向记者通报了这一消息。
 
@@ -536,29 +698,15 @@ Tuesday, 15 December 2026
 
 作为合作工作的例子，这位议员展示了国际年鉴的联合出版物，其中收录了当代斯拉夫作家的作品。这一文学艺术、文化启蒙项目的创建者是弗拉基米尔·加夫里洛维奇。
 
-<div align="center"><img src="https://chn.belta.by/images/storage/news/with_archive/2026/000022_1797312398_50099_medium.jpg"></div>
+订阅我们：
 
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1797273731_50098_medium.png?w=1200&ssl=1&quality=75"></div>
+所有新闻
 
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1797273633_50097_medium.jpg?w=1200&ssl=1&quality=75"></div>
+白俄罗斯12月15日至16日将举行俄罗斯和乌克兰战俘最大规模交换
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797273142_50096_medium.jpg&q=75"></div>
+热门新闻
 
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1797266247_50093_medium.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1797259075_50089_medium.jpg?w=1200&ssl=1&quality=75"></div>
-
-我们会一直支持、鼎力相助：卢卡申科谈及与库尔斯克州的合作发展
-
-noindex /noindex /noindex
-
-卢卡申科提议助力库尔斯克州推进区域气化工程
-
-战略多元化：政治学家谈卢卡申科访问远弧国家的意义
-
-卢卡申科：出访时通过加密通信与报告机制确保对国内局势的控制
-
-卢卡申科祝贺加迪・艾森科特被批准为以色列总理
+* 1 * 2 * 3
 
 推广文化与塑造国家形象：雷任科夫谈海外白俄罗斯人的重要作用
 
@@ -568,215 +716,279 @@ noindex /noindex /noindex
 
 白俄罗斯青年柔道选手在埃及比赛中夺得 12 枚奖牌
 
-卢卡申科总结大型外访成果：“此行收获百倍于投入”
+卢卡申科祝贺白俄罗斯妇女联盟：“国家在巩固家庭制度、维护和平与和谐中的支柱”
+
+因布鲁塞尔破坏性言论，欧盟代表被召见至白俄罗斯外交部
+
+["对此有一切理由"：库尔斯克州州长谈实现对白贸易额10亿美元目标](https://chn.belta.by/economics/view/10-50079-2026/ " \"对此有一切理由\"：库尔斯克州州长谈实现对白贸易额10亿美元目标 ")
+
+卢卡申科：出访时通过加密通信与报告机制确保对国内局势的控制
+
+接受
+
+拒绝
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75" alt="Image 18: RSS"></div><p align="center"><em>Image 18: RSS</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/alt.png?w=1200&ssl=1&quality=75" alt="Image 19"></div><p align="center"><em>Image 19</em></p>
 
 
 ---
 ### 以兰特拉托娃为首的俄罗斯代表团抵达戈梅利机场
 
-*2026-12-15 08:44｜更新：2026-12-15 10:22*
+*2026-12-15 08:44*
 
 Tuesday, 15 December 2026
 
-从咨询到复苏抢救：戈梅利医务人员准备好为俄乌战俘提供必要帮助
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75" alt="Image 10: Flag"></div><p align="center"><em>Image 10: Flag</em></p>
 
-科斯捷维奇：人道主义任务帮助人们回归正常生活
+菜单
 
-农产品、投资：格罗德诺州与甘肃省合作前景如何
+显示更多
 
-力量、团结与对国家的支持：白俄罗斯妇女联盟带来什么
+10:11 从咨询到复苏抢救：戈梅利医务人员准备好为俄乌战俘提供必要帮助 政治
 
-议员：海外白俄罗斯人法运行良好，无需修改
+10:07 科斯捷维奇：人道主义任务帮助人们回归正常生活 政治
 
-以兰特拉托娃为首的俄罗斯代表团抵达戈梅利机场
+10:04 农产品、投资：格罗德诺州与甘肃省合作前景如何 科技/经济
 
-白俄罗斯12月15日至16日将举行俄罗斯和乌克兰战俘最大规模交换
+09:35 力量、团结与对国家的支持：白俄罗斯妇女联盟带来什么 社会/体育
 
-波洛茨克国立大学计划与中国伙伴共建新学院
+09:00 议员：海外白俄罗斯人法运行良好，无需修改 社会/体育
 
-20多万颗热忱之心：白俄罗斯妇女联盟庆祝35周年
+08:44 以兰特拉托娃为首的俄罗斯代表团抵达戈梅利机场 政治
 
-斯诺普科夫与连锁商超和电商平台讨论节日期间保障商品种类丰富
+08:21 白俄罗斯12月15日至16日将举行俄罗斯和乌克兰战俘最大规模交换 政治
 
-阿夫多宁：今天青年对全白俄罗斯人民大会和国家未来表现出浓厚兴趣
+14.12.26
 
-维捷布斯克国立大学校长谈全白人民大会重要信号：教育、科学与生产须深度融合
+14.12.26 22:02 波洛茨克国立大学计划与中国伙伴共建新学院 社会/体育
 
-因布鲁塞尔破坏性言论，欧盟代表被召见至白俄罗斯外交部
+14.12.26 21:40 习近平表示限制措施解决不了贸易失衡问题 社会/体育
 
-独联体国家外交部间信息协作磋商在明斯克举行
+14.12.26 21:31 20多万颗热忱之心：白俄罗斯妇女联盟庆祝35周年 社会/体育
 
-卢卡申科祝贺白俄罗斯妇女联盟：“国家在巩固家庭制度、维护和平与和谐中的支柱”
+14.12.26 21:00 斯诺普科夫与连锁商超和电商平台讨论节日期间保障商品种类丰富 科技/经济
 
-谢克列塔前往塞尔维亚使馆吊唁巴里奇爆炸遇难者
+14.12.26 20:30 白俄罗斯提高液化烃类气体出口关税 科技/经济
 
-卢卡舍维奇接收纳米比亚、尼日利亚、黎巴嫩三国大使递交的国书副本
+14.12.26 20:00 阿夫多宁：今天青年对全白俄罗斯人民大会和国家未来表现出浓厚兴趣 社会/体育
 
-欧亚经济联盟农工综合体合作财政支持机制将于2027年初启动
+14.12.26 19:32 维捷布斯克国立大学校长谈全白人民大会重要信号：教育、科学与生产须深度融合 社会/体育
 
-"白俄罗斯石油"今年已开采200万吨石油
+14.12.26 19:00 因布鲁塞尔破坏性言论，欧盟代表被召见至白俄罗斯外交部 政治
 
-白俄罗斯愿向库尔斯克州供应客运、市政和农业机械
+14.12.26 18:28 独联体国家外交部间信息协作磋商在明斯克举行 政治
 
-白俄罗斯在欧亚经济联盟国家中粮食自给率最高
+14.12.26 18:07 卢卡申科祝贺白俄罗斯妇女联盟：“国家在巩固家庭制度、维护和平与和谐中的支柱” 总统
 
-"对此有一切理由"：库尔斯克州州长谈实现对白贸易额10亿美元目标
+14.12.26 17:32 卢卡申科签署完善外汇监测体系的命令 总统
 
-国家高级官员将在"我们的孩子"行动期间访问150多家机构
+14.12.26 17:20 谢克列塔前往塞尔维亚使馆吊唁巴里奇爆炸遇难者 政治
 
-库尔斯克州州长提议白俄罗斯解决扩大贸易额的雄心任务
+14.12.26 17:04 白俄罗斯与阿根廷拟完善合作条约法律框架 政治
 
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1797314916_50101_big.jpg?w=1200&ssl=1&quality=75"></div>
+14.12.26 16:25 卢卡舍维奇接收纳米比亚、尼日利亚、黎巴嫩三国大使递交的国书副本 政治
+
+14.12.26 15:48 玩脱了：历史学家剖析苏联解体的诱因 社会/体育
+
+14.12.26 15:01 欧亚经济联盟农工综合体合作财政支持机制将于2027年初启动 科技/经济
+
+[14.12.26 14:49 "白俄罗斯石油"今年已开采200万吨石油 科技/经济](https://chn.belta.by/economics/view/200-50082-2026/ " \"白俄罗斯石油\"今年已开采200万吨石油 ")
+
+14.12.26 14:33 白俄罗斯愿向库尔斯克州供应客运、市政和农业机械 科技/经济
+
+14.12.26 14:18 白俄罗斯在欧亚经济联盟国家中粮食自给率最高 科技/经济
+
+[14.12.26 14:05 "对此有一切理由"：库尔斯克州州长谈实现对白贸易额10亿美元目标 科技/经济](https://chn.belta.by/economics/view/10-50079-2026/ " \"对此有一切理由\"：库尔斯克州州长谈实现对白贸易额10亿美元目标 ")
+
+[14.12.26 13:52 国家高级官员将在"我们的孩子"行动期间访问150多家机构 社会/体育](https://chn.belta.by/society/view/150-50078-2026/ " 国家高级官员将在\"我们的孩子\"行动期间访问150多家机构 ")
+
+14.12.26 13:37 库尔斯克州州长提议白俄罗斯解决扩大贸易额的雄心任务 科技/经济
+
+[14.12.26 13:23 议员批准与越南教育合作协议议定书 社会/体育](https://chn.belta.by/society/view/-50076-2026/ " 议员批准与越南教育合作协议议定书
+
+")
+
+2026 十二月 15, 08:44
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1797314916_50101_big.jpg?w=1200&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 白通社戈梅利区12月15日电 白通社报道。一架载有俄罗斯代表的飞机抵达戈梅利机场，他们将参加俄罗斯和乌克兰战俘最大规模交换。
 
-白俄罗斯一贯秉持爱好和平立场，展现维和政策，组织人道主义路线，协助家庭团聚、交换战俘和阵亡军人遗体。白俄罗斯已进行约80次交换行动。
-
 俄罗斯代表团由俄罗斯联邦人权事务专员亚娜·兰特拉托娃率领。
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/ANSN0623_rezultat0623.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/ANSN0623_rezultat0623.jpg?w=1200&ssl=1&quality=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/ANSK0051_rezultat0051.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/ANSK0051_rezultat0051.jpg?w=1200&ssl=1&quality=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/ANSN0627_rezultat0627.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/ANSN0627_rezultat0627.jpg?w=1200&ssl=1&quality=75" alt="Image 15"></div><p align="center"><em>Image 15</em></p>
 
 交换将在白俄罗斯总统亚历山大·卢卡申科的赞助下进行。白方承担了必要问题的组织工作。已建立完整的物流链条，从戈梅利机场飞机降落地点到客车车队沿路线直接前往“新古塔”口岸，交换程序在那里进行。还安排了热食供应，并在必要时提供医疗救助。
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/ANSN0616_rezultat0616.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/ANSN0616_rezultat0616.jpg?w=1200&ssl=1&quality=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
 
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1797319137_50106_medium.jpg?w=1200&ssl=1&quality=75"></div>
+白俄罗斯一贯秉持爱好和平立场，展现维和政策，组织人道主义路线，协助家庭团聚、交换战俘和阵亡军人遗体。白俄罗斯已进行约80次交换行动。
 
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1797318875_50105_medium.jpg?w=1200&ssl=1&quality=75"></div>
+订阅我们：
 
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1797315385_50102_medium.jpg?w=1200&ssl=1&quality=75"></div>
+所有新闻
 
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1797259639_50091_medium.png?w=1200&ssl=1&quality=75"></div>
+热门新闻
 
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1797259632_50090_medium.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1797257871_50087_medium.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1797315385_50102_small.jpg?w=1200&ssl=1&quality=75"></div>
-
-noindex /noindex /noindex
-
-卢卡申科提议助力库尔斯克州推进区域气化工程
-
-战略多元化：政治学家谈卢卡申科访问远弧国家的意义
+* 1 * 2 * 3
 
 卢卡申科：出访时通过加密通信与报告机制确保对国内局势的控制
-
-白俄罗斯核电站二号机组开始计划性预防维修
-
-卢卡申科祝贺加迪・艾森科特被批准为以色列总理
 
 推广文化与塑造国家形象：雷任科夫谈海外白俄罗斯人的重要作用
 
 科恰诺娃解读总统 “人是第一位” 理念如何引领国家发展
+
+卢卡申科祝贺白俄罗斯妇女联盟：“国家在巩固家庭制度、维护和平与和谐中的支柱”
+
+从咨询到复苏抢救：戈梅利医务人员准备好为俄乌战俘提供必要帮助
+
+因布鲁塞尔破坏性言论，欧盟代表被召见至白俄罗斯外交部
+
+["对此有一切理由"：库尔斯克州州长谈实现对白贸易额10亿美元目标](https://chn.belta.by/economics/view/10-50079-2026/ " \"对此有一切理由\"：库尔斯克州州长谈实现对白贸易额10亿美元目标 ")
+
+力量、团结与对国家的支持：白俄罗斯妇女联盟带来什么
+
+接受
+
+拒绝
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75" alt="Image 26: RSS"></div><p align="center"><em>Image 26: RSS</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/alt.png?w=1200&ssl=1&quality=75" alt="Image 27"></div><p align="center"><em>Image 27</em></p>
 
 
 ---
 ### 白俄罗斯12月15日至16日将举行俄罗斯和乌克兰战俘最大规模交换
 
-*2026-12-15 08:21｜更新：2026-12-15 10:23*
-
-已建立完整的物流链条，从戈梅利机场飞机降落地点到客车车队沿路线直接前往“新古塔”口岸，交换程序在那里进行。
+*2026-12-15 08:21*
 
 Tuesday, 15 December 2026
 
-从咨询到复苏抢救：戈梅利医务人员准备好为俄乌战俘提供必要帮助
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75" alt="Image 10: Flag"></div><p align="center"><em>Image 10: Flag</em></p>
 
-科斯捷维奇：人道主义任务帮助人们回归正常生活
+菜单
 
-农产品、投资：格罗德诺州与甘肃省合作前景如何
+显示更多
 
-力量、团结与对国家的支持：白俄罗斯妇女联盟带来什么
+10:11 从咨询到复苏抢救：戈梅利医务人员准备好为俄乌战俘提供必要帮助 政治
 
-议员：海外白俄罗斯人法运行良好，无需修改
+10:07 科斯捷维奇：人道主义任务帮助人们回归正常生活 政治
 
-以兰特拉托娃为首的俄罗斯代表团抵达戈梅利机场
+10:04 农产品、投资：格罗德诺州与甘肃省合作前景如何 科技/经济
 
-白俄罗斯12月15日至16日将举行俄罗斯和乌克兰战俘最大规模交换
+09:35 力量、团结与对国家的支持：白俄罗斯妇女联盟带来什么 社会/体育
 
-波洛茨克国立大学计划与中国伙伴共建新学院
+09:00 议员：海外白俄罗斯人法运行良好，无需修改 社会/体育
 
-20多万颗热忱之心：白俄罗斯妇女联盟庆祝35周年
+08:44 以兰特拉托娃为首的俄罗斯代表团抵达戈梅利机场 政治
 
-斯诺普科夫与连锁商超和电商平台讨论节日期间保障商品种类丰富
+08:21 白俄罗斯12月15日至16日将举行俄罗斯和乌克兰战俘最大规模交换 政治
 
-阿夫多宁：今天青年对全白俄罗斯人民大会和国家未来表现出浓厚兴趣
+14.12.26
 
-维捷布斯克国立大学校长谈全白人民大会重要信号：教育、科学与生产须深度融合
+14.12.26 22:02 波洛茨克国立大学计划与中国伙伴共建新学院 社会/体育
 
-因布鲁塞尔破坏性言论，欧盟代表被召见至白俄罗斯外交部
+14.12.26 21:40 习近平表示限制措施解决不了贸易失衡问题 社会/体育
 
-独联体国家外交部间信息协作磋商在明斯克举行
+14.12.26 21:31 20多万颗热忱之心：白俄罗斯妇女联盟庆祝35周年 社会/体育
 
-卢卡申科祝贺白俄罗斯妇女联盟：“国家在巩固家庭制度、维护和平与和谐中的支柱”
+14.12.26 21:00 斯诺普科夫与连锁商超和电商平台讨论节日期间保障商品种类丰富 科技/经济
 
-谢克列塔前往塞尔维亚使馆吊唁巴里奇爆炸遇难者
+14.12.26 20:30 白俄罗斯提高液化烃类气体出口关税 科技/经济
 
-卢卡舍维奇接收纳米比亚、尼日利亚、黎巴嫩三国大使递交的国书副本
+14.12.26 20:00 阿夫多宁：今天青年对全白俄罗斯人民大会和国家未来表现出浓厚兴趣 社会/体育
 
-欧亚经济联盟农工综合体合作财政支持机制将于2027年初启动
+14.12.26 19:32 维捷布斯克国立大学校长谈全白人民大会重要信号：教育、科学与生产须深度融合 社会/体育
 
-"白俄罗斯石油"今年已开采200万吨石油
+14.12.26 19:00 因布鲁塞尔破坏性言论，欧盟代表被召见至白俄罗斯外交部 政治
 
-白俄罗斯愿向库尔斯克州供应客运、市政和农业机械
+14.12.26 18:28 独联体国家外交部间信息协作磋商在明斯克举行 政治
 
-白俄罗斯在欧亚经济联盟国家中粮食自给率最高
+14.12.26 18:07 卢卡申科祝贺白俄罗斯妇女联盟：“国家在巩固家庭制度、维护和平与和谐中的支柱” 总统
 
-"对此有一切理由"：库尔斯克州州长谈实现对白贸易额10亿美元目标
+14.12.26 17:32 卢卡申科签署完善外汇监测体系的命令 总统
 
-国家高级官员将在"我们的孩子"行动期间访问150多家机构
+14.12.26 17:20 谢克列塔前往塞尔维亚使馆吊唁巴里奇爆炸遇难者 政治
 
-库尔斯克州州长提议白俄罗斯解决扩大贸易额的雄心任务
+14.12.26 17:04 白俄罗斯与阿根廷拟完善合作条约法律框架 政治
 
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1797315385_50102_big.jpg?w=1200&ssl=1&quality=75"></div>
+14.12.26 16:25 卢卡舍维奇接收纳米比亚、尼日利亚、黎巴嫩三国大使递交的国书副本 政治
+
+14.12.26 15:48 玩脱了：历史学家剖析苏联解体的诱因 社会/体育
+
+14.12.26 15:01 欧亚经济联盟农工综合体合作财政支持机制将于2027年初启动 科技/经济
+
+[14.12.26 14:49 "白俄罗斯石油"今年已开采200万吨石油 科技/经济](https://chn.belta.by/economics/view/200-50082-2026/ " \"白俄罗斯石油\"今年已开采200万吨石油 ")
+
+14.12.26 14:33 白俄罗斯愿向库尔斯克州供应客运、市政和农业机械 科技/经济
+
+14.12.26 14:18 白俄罗斯在欧亚经济联盟国家中粮食自给率最高 科技/经济
+
+[14.12.26 14:05 "对此有一切理由"：库尔斯克州州长谈实现对白贸易额10亿美元目标 科技/经济](https://chn.belta.by/economics/view/10-50079-2026/ " \"对此有一切理由\"：库尔斯克州州长谈实现对白贸易额10亿美元目标 ")
+
+[14.12.26 13:52 国家高级官员将在"我们的孩子"行动期间访问150多家机构 社会/体育](https://chn.belta.by/society/view/150-50078-2026/ " 国家高级官员将在\"我们的孩子\"行动期间访问150多家机构 ")
+
+14.12.26 13:37 库尔斯克州州长提议白俄罗斯解决扩大贸易额的雄心任务 科技/经济
+
+[14.12.26 13:23 议员批准与越南教育合作协议议定书 社会/体育](https://chn.belta.by/society/view/-50076-2026/ " 议员批准与越南教育合作协议议定书
+
+")
+
+2026 十二月 15, 08:21
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1797315385_50102_big.jpg?w=1200&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 白通社戈梅利区12月15日电 白通社报道。白俄罗斯戈梅利州12月15日至16日将举行俄罗斯和乌克兰战俘最大规模交换。
 
 交换将在白俄罗斯总统亚历山大·卢卡申科的赞助下进行。白方承担了必要问题的组织工作。已建立完整的物流链条，从戈梅利机场飞机降落地点到客车车队沿路线直接前往“新古塔”口岸，交换程序在那里进行。还安排了热食供应，并在必要时提供医疗救助。
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/MVAS3070_rezultat3070.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/MVAS3070_rezultat3070.jpg?w=1200&ssl=1&quality=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/ANSN0682_rezultat0682.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/ANSN0682_rezultat0682.jpg?w=1200&ssl=1&quality=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/MVAS3116_rezultat3116.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/MVAS3116_rezultat3116.jpg?w=1200&ssl=1&quality=75" alt="Image 15"></div><p align="center"><em>Image 15</em></p>
 
 白俄罗斯一贯秉持爱好和平立场，展现维和政策，组织人道主义路线，协助家庭团聚、交换战俘和阵亡军人遗体。白俄罗斯已进行约80次交换行动。
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/ANSN0616_rezultat0616_rezultat0616.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/ANSN0616_rezultat0616_rezultat0616.jpg?w=1200&ssl=1&quality=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
 
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1797319137_50106_medium.jpg?w=1200&ssl=1&quality=75"></div>
+订阅我们：
 
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1797318875_50105_medium.jpg?w=1200&ssl=1&quality=75"></div>
+所有新闻
 
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1797314916_50101_medium.jpg?w=1200&ssl=1&quality=75"></div>
+热门新闻
 
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1797259639_50091_medium.png?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1797259632_50090_medium.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1797257871_50087_medium.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1797315385_50102_small.jpg?w=1200&ssl=1&quality=75"></div>
-
-noindex /noindex /noindex
-
-卢卡申科提议助力库尔斯克州推进区域气化工程
-
-战略多元化：政治学家谈卢卡申科访问远弧国家的意义
+* 1 * 2 * 3
 
 卢卡申科：出访时通过加密通信与报告机制确保对国内局势的控制
-
-白俄罗斯核电站二号机组开始计划性预防维修
-
-卢卡申科祝贺加迪・艾森科特被批准为以色列总理
 
 推广文化与塑造国家形象：雷任科夫谈海外白俄罗斯人的重要作用
 
 科恰诺娃解读总统 “人是第一位” 理念如何引领国家发展
+
+卢卡申科祝贺白俄罗斯妇女联盟：“国家在巩固家庭制度、维护和平与和谐中的支柱”
+
+从咨询到复苏抢救：戈梅利医务人员准备好为俄乌战俘提供必要帮助
+
+因布鲁塞尔破坏性言论，欧盟代表被召见至白俄罗斯外交部
+
+["对此有一切理由"：库尔斯克州州长谈实现对白贸易额10亿美元目标](https://chn.belta.by/economics/view/10-50079-2026/ " \"对此有一切理由\"：库尔斯克州州长谈实现对白贸易额10亿美元目标 ")
+
+力量、团结与对国家的支持：白俄罗斯妇女联盟带来什么
+
+接受
+
+拒绝
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75" alt="Image 26: RSS"></div><p align="center"><em>Image 26: RSS</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/alt.png?w=1200&ssl=1&quality=75" alt="Image 27"></div><p align="center"><em>Image 27</em></p>
 
 
 ---
@@ -786,51 +998,77 @@ noindex /noindex /noindex
 
 Monday, 14 December 2026
 
-波洛茨克国立大学计划与中国伙伴共建新学院
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75" alt="Image 6: Flag"></div><p align="center"><em>Image 6: Flag</em></p>
 
-20多万颗热忱之心：白俄罗斯妇女联盟庆祝35周年
+菜单
 
-斯诺普科夫与连锁商超和电商平台讨论节日期间保障商品种类丰富
+显示更多
 
-阿夫多宁：今天青年对全白俄罗斯人民大会和国家未来表现出浓厚兴趣
+22:02 波洛茨克国立大学计划与中国伙伴共建新学院 社会/体育
 
-维捷布斯克国立大学校长谈全白人民大会重要信号：教育、科学与生产须深度融合
+21:40 习近平表示限制措施解决不了贸易失衡问题 社会/体育
 
-因布鲁塞尔破坏性言论，欧盟代表被召见至白俄罗斯外交部
+21:31 20多万颗热忱之心：白俄罗斯妇女联盟庆祝35周年 社会/体育
 
-独联体国家外交部间信息协作磋商在明斯克举行
+21:00 斯诺普科夫与连锁商超和电商平台讨论节日期间保障商品种类丰富 科技/经济
 
-卢卡申科祝贺白俄罗斯妇女联盟：“国家在巩固家庭制度、维护和平与和谐中的支柱”
+20:30 白俄罗斯提高液化烃类气体出口关税 科技/经济
 
-谢克列塔前往塞尔维亚使馆吊唁巴里奇爆炸遇难者
+20:00 阿夫多宁：今天青年对全白俄罗斯人民大会和国家未来表现出浓厚兴趣 社会/体育
 
-卢卡舍维奇接收纳米比亚、尼日利亚、黎巴嫩三国大使递交的国书副本
+19:32 维捷布斯克国立大学校长谈全白人民大会重要信号：教育、科学与生产须深度融合 社会/体育
 
-欧亚经济联盟农工综合体合作财政支持机制将于2027年初启动
+19:00 因布鲁塞尔破坏性言论，欧盟代表被召见至白俄罗斯外交部 政治
 
-"白俄罗斯石油"今年已开采200万吨石油
+18:28 独联体国家外交部间信息协作磋商在明斯克举行 政治
 
-白俄罗斯愿向库尔斯克州供应客运、市政和农业机械
+18:07 卢卡申科祝贺白俄罗斯妇女联盟：“国家在巩固家庭制度、维护和平与和谐中的支柱” 总统
 
-白俄罗斯在欧亚经济联盟国家中粮食自给率最高
+17:32 卢卡申科签署完善外汇监测体系的命令 总统
 
-"对此有一切理由"：库尔斯克州州长谈实现对白贸易额10亿美元目标
+17:20 谢克列塔前往塞尔维亚使馆吊唁巴里奇爆炸遇难者 政治
 
-国家高级官员将在"我们的孩子"行动期间访问150多家机构
+17:04 白俄罗斯与阿根廷拟完善合作条约法律框架 政治
 
-库尔斯克州州长提议白俄罗斯解决扩大贸易额的雄心任务
+16:25 卢卡舍维奇接收纳米比亚、尼日利亚、黎巴嫩三国大使递交的国书副本 政治
 
-白俄罗斯驻埃及侨民代表："我们想为祖国福祉发挥自身潜力"
+15:48 玩脱了：历史学家剖析苏联解体的诱因 社会/体育
 
-欧亚经济委员会部长：白俄罗斯是欧亚经济联盟合作链建设的真正推动者
+15:01 欧亚经济联盟农工综合体合作财政支持机制将于2027年初启动 科技/经济
 
-白俄罗斯核电站二号机组开始计划性预防维修
+[14:49 "白俄罗斯石油"今年已开采200万吨石油 科技/经济](https://chn.belta.by/economics/view/200-50082-2026/ " \"白俄罗斯石油\"今年已开采200万吨石油 ")
 
-卢卡申科提议助力库尔斯克州推进区域气化工程
+14:33 白俄罗斯愿向库尔斯克州供应客运、市政和农业机械 科技/经济
 
-第七届全白俄罗斯人民大会第二次会议如何更新最高法院和宪法法院组成
+14:18 白俄罗斯在欧亚经济联盟国家中粮食自给率最高 科技/经济
 
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1797273731_50098_big.png?w=1200&ssl=1&quality=75"></div>
+[14:05 "对此有一切理由"：库尔斯克州州长谈实现对白贸易额10亿美元目标 科技/经济](https://chn.belta.by/economics/view/10-50079-2026/ " \"对此有一切理由\"：库尔斯克州州长谈实现对白贸易额10亿美元目标 ")
+
+[13:52 国家高级官员将在"我们的孩子"行动期间访问150多家机构 社会/体育](https://chn.belta.by/society/view/150-50078-2026/ " 国家高级官员将在\"我们的孩子\"行动期间访问150多家机构 ")
+
+13:37 库尔斯克州州长提议白俄罗斯解决扩大贸易额的雄心任务 科技/经济
+
+[13:23 议员批准与越南教育合作协议议定书 社会/体育](https://chn.belta.by/society/view/-50076-2026/ " 议员批准与越南教育合作协议议定书
+
+")
+
+[13:09 白俄罗斯驻埃及侨民代表："我们想为祖国福祉发挥自身潜力" 政治](https://chn.belta.by/politics/view/-50075-2026/ " 白俄罗斯驻埃及侨民代表：\"我们想为祖国福祉发挥自身潜力\" ")
+
+12:51 欧亚经济委员会部长：白俄罗斯是欧亚经济联盟合作链建设的真正推动者 科技/经济
+
+12:38 防止犯罪所得合法化问题法案一读通过 社会/体育
+
+12:20 白俄罗斯核电站二号机组开始计划性预防维修 社会/体育
+
+12:01 共和国院下属青年委员会选出新主席 社会/体育
+
+11:42 卢卡申科提议助力库尔斯克州推进区域气化工程 总统
+
+11:32 第七届全白俄罗斯人民大会第二次会议如何更新最高法院和宪法法院组成 社会/体育
+
+2026 十二月 14, 22:02
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797273731_50098_big.png&q=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
 
 白通社明斯克12月14日电 白通社报道，以叶夫罗西尼娅·波洛茨卡娅命名的波洛茨克国立大学校长尤里·罗曼诺夫斯基在白俄罗斯电视台“第一信息”频道“热点访谈”节目中介绍，该校计划与中国伙伴开设信息技术方向联合学院。
 
@@ -846,27 +1084,19 @@ Monday, 14 December 2026
 
 此外，该校还出现了全国唯一的建筑3D打印机。学生已在掌握新技术。
 
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1797273633_50097_medium.jpg?w=1200&ssl=1&quality=75"></div>
+订阅我们：
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797273142_50096_medium.jpg&q=75"></div>
+[ ](https://chn.belta.by/society/view/150-50078-2026/ " 国家高级官员将在\"我们的孩子\"行动期间访问150多家机构 ")[国家高级官员将在"我们的孩子"行动期间访问150多家机构](https://chn.belta.by/society/view/150-50078-2026/ " 国家高级官员将在\"我们的孩子\"行动期间访问150多家机构 ")
 
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1797266247_50093_medium.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797243238_50078_medium.jpg&q=75" alt="Image 15"></div><p align="center"><em>Image 15</em></p>
 
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1797259075_50089_medium.jpg?w=1200&ssl=1&quality=75"></div>
+所有新闻
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797254028_50084_medium.png&q=75"></div>
+第七届全白俄罗斯人民大会第二次会议如何更新最高法院和宪法法院组成
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797243238_50078_medium.jpg&q=75"></div>
+热门新闻
 
-我们会一直支持、鼎力相助：卢卡申科谈及与库尔斯克州的合作发展
-
-noindex /noindex /noindex
-
-战略多元化：政治学家谈卢卡申科访问远弧国家的意义
-
-卢卡申科：出访时通过加密通信与报告机制确保对国内局势的控制
-
-卢卡申科祝贺加迪・艾森科特被批准为以色列总理
+* 1 * 2 * 3
 
 推广文化与塑造国家形象：雷任科夫谈海外白俄罗斯人的重要作用
 
@@ -876,61 +1106,101 @@ noindex /noindex /noindex
 
 白俄罗斯青年柔道选手在埃及比赛中夺得 12 枚奖牌
 
-卢卡申科总结大型外访成果：“此行收获百倍于投入”
+卢卡申科祝贺白俄罗斯妇女联盟：“国家在巩固家庭制度、维护和平与和谐中的支柱”
+
+因布鲁塞尔破坏性言论，欧盟代表被召见至白俄罗斯外交部
+
+["对此有一切理由"：库尔斯克州州长谈实现对白贸易额10亿美元目标](https://chn.belta.by/economics/view/10-50079-2026/ " \"对此有一切理由\"：库尔斯克州州长谈实现对白贸易额10亿美元目标 ")
+
+卢卡申科：出访时通过加密通信与报告机制确保对国内局势的控制
+
+接受
+
+拒绝
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75" alt="Image 18: RSS"></div><p align="center"><em>Image 18: RSS</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/alt.png?w=1200&ssl=1&quality=75" alt="Image 19"></div><p align="center"><em>Image 19</em></p>
 
 
 ---
 ### 习近平表示限制措施解决不了贸易失衡问题
 
-*2026-12-14 21:40｜更新：2026-12-14 21:40*
+*2026-12-14 21:40*
 
 Monday, 14 December 2026
 
-20多万颗热忱之心：白俄罗斯妇女联盟庆祝35周年
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75" alt="Image 6: Flag"></div><p align="center"><em>Image 6: Flag</em></p>
 
-斯诺普科夫与连锁商超和电商平台讨论节日期间保障商品种类丰富
+菜单
 
-阿夫多宁：今天青年对全白俄罗斯人民大会和国家未来表现出浓厚兴趣
+显示更多
 
-维捷布斯克国立大学校长谈全白人民大会重要信号：教育、科学与生产须深度融合
+21:40 习近平表示限制措施解决不了贸易失衡问题 社会/体育
 
-因布鲁塞尔破坏性言论，欧盟代表被召见至白俄罗斯外交部
+21:31 20多万颗热忱之心：白俄罗斯妇女联盟庆祝35周年 社会/体育
 
-独联体国家外交部间信息协作磋商在明斯克举行
+21:00 斯诺普科夫与连锁商超和电商平台讨论节日期间保障商品种类丰富 科技/经济
 
-卢卡申科祝贺白俄罗斯妇女联盟：“国家在巩固家庭制度、维护和平与和谐中的支柱”
+20:30 白俄罗斯提高液化烃类气体出口关税 科技/经济
 
-谢克列塔前往塞尔维亚使馆吊唁巴里奇爆炸遇难者
+20:00 阿夫多宁：今天青年对全白俄罗斯人民大会和国家未来表现出浓厚兴趣 社会/体育
 
-卢卡舍维奇接收纳米比亚、尼日利亚、黎巴嫩三国大使递交的国书副本
+19:32 维捷布斯克国立大学校长谈全白人民大会重要信号：教育、科学与生产须深度融合 社会/体育
 
-欧亚经济联盟农工综合体合作财政支持机制将于2027年初启动
+19:00 因布鲁塞尔破坏性言论，欧盟代表被召见至白俄罗斯外交部 政治
 
-"白俄罗斯石油"今年已开采200万吨石油
+18:28 独联体国家外交部间信息协作磋商在明斯克举行 政治
 
-白俄罗斯愿向库尔斯克州供应客运、市政和农业机械
+18:07 卢卡申科祝贺白俄罗斯妇女联盟：“国家在巩固家庭制度、维护和平与和谐中的支柱” 总统
 
-白俄罗斯在欧亚经济联盟国家中粮食自给率最高
+17:32 卢卡申科签署完善外汇监测体系的命令 总统
 
-"对此有一切理由"：库尔斯克州州长谈实现对白贸易额10亿美元目标
+17:20 谢克列塔前往塞尔维亚使馆吊唁巴里奇爆炸遇难者 政治
 
-国家高级官员将在"我们的孩子"行动期间访问150多家机构
+17:04 白俄罗斯与阿根廷拟完善合作条约法律框架 政治
 
-库尔斯克州州长提议白俄罗斯解决扩大贸易额的雄心任务
+16:25 卢卡舍维奇接收纳米比亚、尼日利亚、黎巴嫩三国大使递交的国书副本 政治
 
-白俄罗斯驻埃及侨民代表："我们想为祖国福祉发挥自身潜力"
+15:48 玩脱了：历史学家剖析苏联解体的诱因 社会/体育
 
-欧亚经济委员会部长：白俄罗斯是欧亚经济联盟合作链建设的真正推动者
+15:01 欧亚经济联盟农工综合体合作财政支持机制将于2027年初启动 科技/经济
 
-白俄罗斯核电站二号机组开始计划性预防维修
+[14:49 "白俄罗斯石油"今年已开采200万吨石油 科技/经济](https://chn.belta.by/economics/view/200-50082-2026/ " \"白俄罗斯石油\"今年已开采200万吨石油 ")
 
-卢卡申科提议助力库尔斯克州推进区域气化工程
+14:33 白俄罗斯愿向库尔斯克州供应客运、市政和农业机械 科技/经济
 
-第七届全白俄罗斯人民大会第二次会议如何更新最高法院和宪法法院组成
+14:18 白俄罗斯在欧亚经济联盟国家中粮食自给率最高 科技/经济
 
-我们会一直支持、鼎力相助：卢卡申科谈及与库尔斯克州的合作发展
+[14:05 "对此有一切理由"：库尔斯克州州长谈实现对白贸易额10亿美元目标 科技/经济](https://chn.belta.by/economics/view/10-50079-2026/ " \"对此有一切理由\"：库尔斯克州州长谈实现对白贸易额10亿美元目标 ")
 
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1797273633_50097_big.jpg?w=1200&ssl=1&quality=75"></div>
+[13:52 国家高级官员将在"我们的孩子"行动期间访问150多家机构 社会/体育](https://chn.belta.by/society/view/150-50078-2026/ " 国家高级官员将在\"我们的孩子\"行动期间访问150多家机构 ")
+
+13:37 库尔斯克州州长提议白俄罗斯解决扩大贸易额的雄心任务 科技/经济
+
+[13:23 议员批准与越南教育合作协议议定书 社会/体育](https://chn.belta.by/society/view/-50076-2026/ " 议员批准与越南教育合作协议议定书
+
+")
+
+[13:09 白俄罗斯驻埃及侨民代表："我们想为祖国福祉发挥自身潜力" 政治](https://chn.belta.by/politics/view/-50075-2026/ " 白俄罗斯驻埃及侨民代表：\"我们想为祖国福祉发挥自身潜力\" ")
+
+12:51 欧亚经济委员会部长：白俄罗斯是欧亚经济联盟合作链建设的真正推动者 科技/经济
+
+12:38 防止犯罪所得合法化问题法案一读通过 社会/体育
+
+12:20 白俄罗斯核电站二号机组开始计划性预防维修 社会/体育
+
+12:01 共和国院下属青年委员会选出新主席 社会/体育
+
+11:42 卢卡申科提议助力库尔斯克州推进区域气化工程 总统
+
+11:32 第七届全白俄罗斯人民大会第二次会议如何更新最高法院和宪法法院组成 社会/体育
+
+11:24 我们会一直支持、鼎力相助：卢卡申科谈及与库尔斯克州的合作发展 总统
+
+2026 十二月 14, 21:40
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797273633_50097_big.jpg&q=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
 
 白通社明斯克12月14日电 据俄罗斯新闻社报道，中国国家主席习近平在二十国集团峰会上表示，人为限制贸易无法消除贸易失衡。
 
@@ -940,23 +1210,25 @@ Monday, 14 December 2026
 
 二十国集团峰会12月14日至15日在迈阿密举行，将结束美国2026年担任二十国集团主席国任期。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797273142_50096_medium.jpg&q=75"></div>
+订阅我们：
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797266247_50093_medium.jpg&q=75"></div>
+[ ](https://chn.belta.by/society/view/150-50078-2026/ " 国家高级官员将在\"我们的孩子\"行动期间访问150多家机构 ")[国家高级官员将在"我们的孩子"行动期间访问150多家机构](https://chn.belta.by/society/view/150-50078-2026/ " 国家高级官员将在\"我们的孩子\"行动期间访问150多家机构 ")
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797254028_50084_medium.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797243238_50078_medium.jpg&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797243238_50078_medium.jpg&q=75"></div>
+[ ](https://chn.belta.by/society/view/-50076-2026/ " 议员批准与越南教育合作协议议定书
 
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1797241908_50076_medium.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797241908_50076_medium.jpg&q=75" alt="Image 15"></div><p align="center"><em>Image 15</em></p>
 
-noindex /noindex /noindex
+")[议员批准与越南教育合作协议议定书](https://chn.belta.by/society/view/-50076-2026/ " 议员批准与越南教育合作协议议定书
 
-战略多元化：政治学家谈卢卡申科访问远弧国家的意义
+所有新闻
 
-卢卡申科：出访时通过加密通信与报告机制确保对国内局势的控制
+第七届全白俄罗斯人民大会第二次会议如何更新最高法院和宪法法院组成
 
-卢卡申科祝贺加迪・艾森科特被批准为以色列总理
+热门新闻
+
+* 1 * 2 * 3
 
 推广文化与塑造国家形象：雷任科夫谈海外白俄罗斯人的重要作用
 
@@ -966,7 +1238,349 @@ noindex /noindex /noindex
 
 白俄罗斯青年柔道选手在埃及比赛中夺得 12 枚奖牌
 
-卢卡申科总结大型外访成果：“此行收获百倍于投入”
+卢卡申科祝贺白俄罗斯妇女联盟：“国家在巩固家庭制度、维护和平与和谐中的支柱”
+
+因布鲁塞尔破坏性言论，欧盟代表被召见至白俄罗斯外交部
+
+["对此有一切理由"：库尔斯克州州长谈实现对白贸易额10亿美元目标](https://chn.belta.by/economics/view/10-50079-2026/ " \"对此有一切理由\"：库尔斯克州州长谈实现对白贸易额10亿美元目标 ")
+
+卢卡申科：出访时通过加密通信与报告机制确保对国内局势的控制
+
+接受
+
+拒绝
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75" alt="Image 18: RSS"></div><p align="center"><em>Image 18: RSS</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/alt.png?w=1200&ssl=1&quality=75" alt="Image 19"></div><p align="center"><em>Image 19</em></p>
+
+
+---
+### 20多万颗热忱之心：白俄罗斯妇女联盟庆祝35周年
+
+*2026-12-14 21:31*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797273142_50096_big.jpg&q=75" alt="Image 1"></div><p align="center"><em>Image 1</em></p>
+
+白通社明斯克12月14日电 白通社记者报道，白俄罗斯妇女联盟今天庆祝成立35周年。明斯克为此举行庆祝活动。
+
+庆祝活动包括表彰积极分子、奖励组织杰出代表和节日音乐会。周年纪念成为总结这一旨在保护妇女利益、支持家庭和加强社会伙伴关系的联合组织工作的契机。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_1771_result.jpg&q=75" alt="Image 2"></div><p align="center"><em>Image 2</em></p>
+
+白俄罗斯妇女联盟主席奥莉加·什皮列夫斯卡娅指出，过去一年联盟不仅数量增长，质量也提升。2026年有400多个基层组织加入联盟。今天白俄罗斯妇女联盟汇聚20多万名女性代表。她说：“如果妇女加入我们的社会组织，说明她们信任我们，在这里看到发展前景。这些是热心人，共同的思想、目标和任务把她们联系在一起。我们想让世界更美好。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_2050_result.jpg&q=75" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
+
+35年来，白俄罗斯妇女联盟实施了众多项目，活动扩展到全国各地区。组织关注与妇女健康和福祉、支持老一辈、儿童和处于困难生活境遇者相关的广泛问题。白俄罗斯妇女联盟还帮助在押人员，为公民提供法律咨询。奥莉加·什皮列夫斯卡娅强调：“哪里需要我们，我们就愿意到哪里。这不仅是大型共和国活动：6500多个基层组织每一个都在本单位举办活动、实施行动和倡议。我们都是热心妇女，希望我们亲爱的白俄罗斯变得更好、更美、更温暖、更明亮。”
+
+白俄罗斯妇女联盟长老会副主席莉莉娅·阿纳尼奇介绍了联盟的创建。正是在1991年大变革时期，白俄罗斯妇女感到必须团结起来：力量在于团结，而妇女的使命是创造。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_1935_result.jpg&q=75" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
+
+莉莉娅·阿纳尼奇指出：“从一开始我们就承担社会责任，实施帮助人们的项目。白俄罗斯妇女联盟始终站在支持白俄罗斯总统的前列，我们历来伸出坚强的女性肩膀。白俄罗斯妇女联盟是在各领域开展数千个项目：建设、卫生、社会支持、志愿服务、保存精神道德价值和历史记忆、关爱儿童。我们当年倡议设立母亲节。我们始终把握脉搏，感受到人们何时需要支持和团结。”
+
+据她所说，白俄罗斯妇女联盟活动的主旨是“携手建设白俄罗斯”。妇女们团结起来不仅为了自己家庭的福祉和孩子的发展，也为了国家的未来。她最后说：“白俄罗斯人民是一个大家庭。在白俄罗斯妇女年，我们庆祝联盟成立35周年。我相信，前面还有许多光荣篇章和造福白俄罗斯人民的岁月。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_2557_result.jpg&q=75" alt="Image 5"></div><p align="center"><em>Image 5</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_1969_result.jpg&q=75" alt="Image 6"></div><p align="center"><em>Image 6</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_4317_result.jpg&q=75" alt="Image 7"></div><p align="center"><em>Image 7</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_2017_result.jpg&q=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_4878_1_result.jpg&q=75" alt="Image 9"></div><p align="center"><em>Image 9</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_0569_1_result.jpg&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_5385_result-1.jpg&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_3924_result.jpg&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_9491_result.jpg&q=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_0986_1_result.jpg&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_5593_result.jpg&q=75" alt="Image 15"></div><p align="center"><em>Image 15</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_0301_result.jpg&q=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_0342_result.jpg&q=75" alt="Image 17"></div><p align="center"><em>Image 17</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_0389_result.jpg&q=75" alt="Image 18"></div><p align="center"><em>Image 18</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_0439_result.jpg&q=75" alt="Image 19"></div><p align="center"><em>Image 19</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_0839_result.jpg&q=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_0558_result.jpg&q=75" alt="Image 21"></div><p align="center"><em>Image 21</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_0651_result.jpg&q=75" alt="Image 22"></div><p align="center"><em>Image 22</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_0817_result.jpg&q=75" alt="Image 23"></div><p align="center"><em>Image 23</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_0674_result.jpg&q=75" alt="Image 24"></div><p align="center"><em>Image 24</em></p>
+
+订阅我们：
+
+
+---
+### 斯诺普科夫与连锁商超和电商平台讨论节日期间保障商品种类丰富
+
+*2026-12-14 21:00*
+
+Monday, 14 December 2026
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75" alt="Image 6: Flag"></div><p align="center"><em>Image 6: Flag</em></p>
+
+菜单
+
+显示更多
+
+21:31 20多万颗热忱之心：白俄罗斯妇女联盟庆祝35周年 社会/体育
+
+21:00 斯诺普科夫与连锁商超和电商平台讨论节日期间保障商品种类丰富 科技/经济
+
+20:30 白俄罗斯提高液化烃类气体出口关税 科技/经济
+
+20:00 阿夫多宁：今天青年对全白俄罗斯人民大会和国家未来表现出浓厚兴趣 社会/体育
+
+19:32 维捷布斯克国立大学校长谈全白人民大会重要信号：教育、科学与生产须深度融合 社会/体育
+
+19:00 因布鲁塞尔破坏性言论，欧盟代表被召见至白俄罗斯外交部 政治
+
+18:28 独联体国家外交部间信息协作磋商在明斯克举行 政治
+
+18:07 卢卡申科祝贺白俄罗斯妇女联盟：“国家在巩固家庭制度、维护和平与和谐中的支柱” 总统
+
+17:32 卢卡申科签署完善外汇监测体系的命令 总统
+
+17:20 谢克列塔前往塞尔维亚使馆吊唁巴里奇爆炸遇难者 政治
+
+17:04 白俄罗斯与阿根廷拟完善合作条约法律框架 政治
+
+16:25 卢卡舍维奇接收纳米比亚、尼日利亚、黎巴嫩三国大使递交的国书副本 政治
+
+15:48 玩脱了：历史学家剖析苏联解体的诱因 社会/体育
+
+15:01 欧亚经济联盟农工综合体合作财政支持机制将于2027年初启动 科技/经济
+
+[14:49 "白俄罗斯石油"今年已开采200万吨石油 科技/经济](https://chn.belta.by/economics/view/200-50082-2026/ " \"白俄罗斯石油\"今年已开采200万吨石油 ")
+
+14:33 白俄罗斯愿向库尔斯克州供应客运、市政和农业机械 科技/经济
+
+14:18 白俄罗斯在欧亚经济联盟国家中粮食自给率最高 科技/经济
+
+[14:05 "对此有一切理由"：库尔斯克州州长谈实现对白贸易额10亿美元目标 科技/经济](https://chn.belta.by/economics/view/10-50079-2026/ " \"对此有一切理由\"：库尔斯克州州长谈实现对白贸易额10亿美元目标 ")
+
+[13:52 国家高级官员将在"我们的孩子"行动期间访问150多家机构 社会/体育](https://chn.belta.by/society/view/150-50078-2026/ " 国家高级官员将在\"我们的孩子\"行动期间访问150多家机构 ")
+
+13:37 库尔斯克州州长提议白俄罗斯解决扩大贸易额的雄心任务 科技/经济
+
+[13:23 议员批准与越南教育合作协议议定书 社会/体育](https://chn.belta.by/society/view/-50076-2026/ " 议员批准与越南教育合作协议议定书
+
+")
+
+[13:09 白俄罗斯驻埃及侨民代表："我们想为祖国福祉发挥自身潜力" 政治](https://chn.belta.by/politics/view/-50075-2026/ " 白俄罗斯驻埃及侨民代表：\"我们想为祖国福祉发挥自身潜力\" ")
+
+12:51 欧亚经济委员会部长：白俄罗斯是欧亚经济联盟合作链建设的真正推动者 科技/经济
+
+12:38 防止犯罪所得合法化问题法案一读通过 社会/体育
+
+12:20 白俄罗斯核电站二号机组开始计划性预防维修 社会/体育
+
+12:01 共和国院下属青年委员会选出新主席 社会/体育
+
+11:42 卢卡申科提议助力库尔斯克州推进区域气化工程 总统
+
+11:32 第七届全白俄罗斯人民大会第二次会议如何更新最高法院和宪法法院组成 社会/体育
+
+11:24 我们会一直支持、鼎力相助：卢卡申科谈及与库尔斯克州的合作发展 总统
+
+11:11 推广文化与塑造国家形象：雷任科夫谈海外白俄罗斯人的重要作用 政治
+
+2026 十二月 14, 21:00
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1797266548_50095_big.jpg&q=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
+
+白通社明斯克12月14日电 白通社从政府新闻处获悉，第一副总理尼古拉·斯诺普科夫会见连锁商超和电商平台，会上指出商业设施供应饱和情况平稳。
+
+连锁商超保证，准备好在新年节日期间以丰富商品种类接待消费者。反垄断调控和贸易部对商业设施进行监测，检查商品供应和贸易及定价法规遵守情况。特别监控鸡肉、鸡蛋、糕点、“红菜汤套餐”、黄瓜、番茄、水果的供应。
+
+会议特别关注节日餐桌酒精饮料。白俄罗斯生产商提供丰富种类。仅明斯克起泡酒厂就准备提供33种国产产品。
+
+会议还就各地区商店和明斯克便民商店的新年节日装饰下达了额外指示。
+
+订阅我们：
+
+[ ](https://chn.belta.by/economics/view/200-50082-2026/ " \"白俄罗斯石油\"今年已开采200万吨石油 ")["白俄罗斯石油"今年已开采200万吨石油](https://chn.belta.by/economics/view/200-50082-2026/ " \"白俄罗斯石油\"今年已开采200万吨石油 ")
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1797247279_50082_medium.jpg&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+
+[ ](https://chn.belta.by/economics/view/10-50079-2026/ " \"对此有一切理由\"：库尔斯克州州长谈实现对白贸易额10亿美元目标 ")["对此有一切理由"：库尔斯克州州长谈实现对白贸易额10亿美元目标](https://chn.belta.by/economics/view/10-50079-2026/ " \"对此有一切理由\"：库尔斯克州州长谈实现对白贸易额10亿美元目标 ")
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1797244297_50079_medium.jpg&q=75" alt="Image 15"></div><p align="center"><em>Image 15</em></p>
+
+所有新闻
+
+第七届全白俄罗斯人民大会第二次会议如何更新最高法院和宪法法院组成
+
+热门新闻
+
+* 1 * 2 * 3
+
+推广文化与塑造国家形象：雷任科夫谈海外白俄罗斯人的重要作用
+
+科恰诺娃解读总统 “人是第一位” 理念如何引领国家发展
+
+捷尔捷利：俄罗斯与乌克兰计划下周在白俄罗斯境内进行大规模交换
+
+白俄罗斯青年柔道选手在埃及比赛中夺得 12 枚奖牌
+
+卢卡申科祝贺白俄罗斯妇女联盟：“国家在巩固家庭制度、维护和平与和谐中的支柱”
+
+因布鲁塞尔破坏性言论，欧盟代表被召见至白俄罗斯外交部
+
+["对此有一切理由"：库尔斯克州州长谈实现对白贸易额10亿美元目标](https://chn.belta.by/economics/view/10-50079-2026/ " \"对此有一切理由\"：库尔斯克州州长谈实现对白贸易额10亿美元目标 ")
+
+卢卡申科：出访时通过加密通信与报告机制确保对国内局势的控制
+
+接受
+
+拒绝
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75" alt="Image 18: RSS"></div><p align="center"><em>Image 18: RSS</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/alt.png?w=1200&ssl=1&quality=75" alt="Image 19"></div><p align="center"><em>Image 19</em></p>
+
+
+---
+### 白俄罗斯提高液化烃类气体出口关税
+
+*2026-12-14 20:30*
+
+Monday, 14 December 2026
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75" alt="Image 6: Flag"></div><p align="center"><em>Image 6: Flag</em></p>
+
+菜单
+
+显示更多
+
+20:30 白俄罗斯提高液化烃类气体出口关税 科技/经济
+
+20:00 阿夫多宁：今天青年对全白俄罗斯人民大会和国家未来表现出浓厚兴趣 社会/体育
+
+19:32 维捷布斯克国立大学校长谈全白人民大会重要信号：教育、科学与生产须深度融合 社会/体育
+
+19:00 因布鲁塞尔破坏性言论，欧盟代表被召见至白俄罗斯外交部 政治
+
+18:28 独联体国家外交部间信息协作磋商在明斯克举行 政治
+
+18:07 卢卡申科祝贺白俄罗斯妇女联盟：“国家在巩固家庭制度、维护和平与和谐中的支柱” 总统
+
+17:32 卢卡申科签署完善外汇监测体系的命令 总统
+
+17:20 谢克列塔前往塞尔维亚使馆吊唁巴里奇爆炸遇难者 政治
+
+17:04 白俄罗斯与阿根廷拟完善合作条约法律框架 政治
+
+16:25 卢卡舍维奇接收纳米比亚、尼日利亚、黎巴嫩三国大使递交的国书副本 政治
+
+15:48 玩脱了：历史学家剖析苏联解体的诱因 社会/体育
+
+15:01 欧亚经济联盟农工综合体合作财政支持机制将于2027年初启动 科技/经济
+
+[14:49 "白俄罗斯石油"今年已开采200万吨石油 科技/经济](https://chn.belta.by/economics/view/200-50082-2026/ " \"白俄罗斯石油\"今年已开采200万吨石油 ")
+
+14:33 白俄罗斯愿向库尔斯克州供应客运、市政和农业机械 科技/经济
+
+14:18 白俄罗斯在欧亚经济联盟国家中粮食自给率最高 科技/经济
+
+[14:05 "对此有一切理由"：库尔斯克州州长谈实现对白贸易额10亿美元目标 科技/经济](https://chn.belta.by/economics/view/10-50079-2026/ " \"对此有一切理由\"：库尔斯克州州长谈实现对白贸易额10亿美元目标 ")
+
+[13:52 国家高级官员将在"我们的孩子"行动期间访问150多家机构 社会/体育](https://chn.belta.by/society/view/150-50078-2026/ " 国家高级官员将在\"我们的孩子\"行动期间访问150多家机构 ")
+
+13:37 库尔斯克州州长提议白俄罗斯解决扩大贸易额的雄心任务 科技/经济
+
+[13:23 议员批准与越南教育合作协议议定书 社会/体育](https://chn.belta.by/society/view/-50076-2026/ " 议员批准与越南教育合作协议议定书
+
+")
+
+[13:09 白俄罗斯驻埃及侨民代表："我们想为祖国福祉发挥自身潜力" 政治](https://chn.belta.by/politics/view/-50075-2026/ " 白俄罗斯驻埃及侨民代表：\"我们想为祖国福祉发挥自身潜力\" ")
+
+12:51 欧亚经济委员会部长：白俄罗斯是欧亚经济联盟合作链建设的真正推动者 科技/经济
+
+12:38 防止犯罪所得合法化问题法案一读通过 社会/体育
+
+12:20 白俄罗斯核电站二号机组开始计划性预防维修 社会/体育
+
+12:01 共和国院下属青年委员会选出新主席 社会/体育
+
+11:42 卢卡申科提议助力库尔斯克州推进区域气化工程 总统
+
+11:32 第七届全白俄罗斯人民大会第二次会议如何更新最高法院和宪法法院组成 社会/体育
+
+11:24 我们会一直支持、鼎力相助：卢卡申科谈及与库尔斯克州的合作发展 总统
+
+11:11 推广文化与塑造国家形象：雷任科夫谈海外白俄罗斯人的重要作用 政治
+
+11:02 卢卡申科就甘肃地震向习近平致慰问电 总统
+
+10:56 值白俄罗斯妇女年，大赦法案二读获得通过 社会/体育
+
+2026 十二月 14, 20:30
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1797266455_50094_big.jpg&q=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
+
+白通社明斯克12月14日电 白通社从政府新闻处获悉，白俄罗斯提高液化烃类气体出口关税。总理亚历山大·图尔钦签署了相关决议。
+
+根据决议，液化烃类气体关税从每吨61.5美元提高到148.1美元，乙烷、丁烷和异丁烷从每吨55.3美元提高到133.2美元。
+
+决议在正式公布后生效，并适用于2026年12月1日起产生的关系。
+
+订阅我们：
+
+[ ](https://chn.belta.by/economics/view/200-50082-2026/ " \"白俄罗斯石油\"今年已开采200万吨石油 ")["白俄罗斯石油"今年已开采200万吨石油](https://chn.belta.by/economics/view/200-50082-2026/ " \"白俄罗斯石油\"今年已开采200万吨石油 ")
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1797247279_50082_medium.jpg&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+
+[ ](https://chn.belta.by/economics/view/10-50079-2026/ " \"对此有一切理由\"：库尔斯克州州长谈实现对白贸易额10亿美元目标 ")["对此有一切理由"：库尔斯克州州长谈实现对白贸易额10亿美元目标](https://chn.belta.by/economics/view/10-50079-2026/ " \"对此有一切理由\"：库尔斯克州州长谈实现对白贸易额10亿美元目标 ")
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1797244297_50079_medium.jpg&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
+
+所有新闻
+
+第七届全白俄罗斯人民大会第二次会议如何更新最高法院和宪法法院组成
+
+热门新闻
+
+* 1 * 2 * 3
+
+推广文化与塑造国家形象：雷任科夫谈海外白俄罗斯人的重要作用
+
+科恰诺娃解读总统 “人是第一位” 理念如何引领国家发展
+
+捷尔捷利：俄罗斯与乌克兰计划下周在白俄罗斯境内进行大规模交换
+
+白俄罗斯青年柔道选手在埃及比赛中夺得 12 枚奖牌
+
+卢卡申科祝贺白俄罗斯妇女联盟：“国家在巩固家庭制度、维护和平与和谐中的支柱”
+
+因布鲁塞尔破坏性言论，欧盟代表被召见至白俄罗斯外交部
+
+["对此有一切理由"：库尔斯克州州长谈实现对白贸易额10亿美元目标](https://chn.belta.by/economics/view/10-50079-2026/ " \"对此有一切理由\"：库尔斯克州州长谈实现对白贸易额10亿美元目标 ")
+
+卢卡申科：出访时通过加密通信与报告机制确保对国内局势的控制
+
+接受
+
+拒绝
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75" alt="Image 18: RSS"></div><p align="center"><em>Image 18: RSS</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/alt.png?w=1200&ssl=1&quality=75" alt="Image 19"></div><p align="center"><em>Image 19</em></p>
 
 
 ---
@@ -976,51 +1590,77 @@ noindex /noindex /noindex
 
 Monday, 14 December 2026
 
-阿夫多宁：今天青年对全白俄罗斯人民大会和国家未来表现出浓厚兴趣
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75" alt="Image 6: Flag"></div><p align="center"><em>Image 6: Flag</em></p>
 
-维捷布斯克国立大学校长谈全白人民大会重要信号：教育、科学与生产须深度融合
+菜单
 
-因布鲁塞尔破坏性言论，欧盟代表被召见至白俄罗斯外交部
+显示更多
 
-独联体国家外交部间信息协作磋商在明斯克举行
+20:00 阿夫多宁：今天青年对全白俄罗斯人民大会和国家未来表现出浓厚兴趣 社会/体育
 
-卢卡申科祝贺白俄罗斯妇女联盟：“国家在巩固家庭制度、维护和平与和谐中的支柱”
+19:32 维捷布斯克国立大学校长谈全白人民大会重要信号：教育、科学与生产须深度融合 社会/体育
 
-谢克列塔前往塞尔维亚使馆吊唁巴里奇爆炸遇难者
+19:00 因布鲁塞尔破坏性言论，欧盟代表被召见至白俄罗斯外交部 政治
 
-卢卡舍维奇接收纳米比亚、尼日利亚、黎巴嫩三国大使递交的国书副本
+18:28 独联体国家外交部间信息协作磋商在明斯克举行 政治
 
-欧亚经济联盟农工综合体合作财政支持机制将于2027年初启动
+18:07 卢卡申科祝贺白俄罗斯妇女联盟：“国家在巩固家庭制度、维护和平与和谐中的支柱” 总统
 
-"白俄罗斯石油"今年已开采200万吨石油
+17:32 卢卡申科签署完善外汇监测体系的命令 总统
 
-白俄罗斯愿向库尔斯克州供应客运、市政和农业机械
+17:20 谢克列塔前往塞尔维亚使馆吊唁巴里奇爆炸遇难者 政治
 
-白俄罗斯在欧亚经济联盟国家中粮食自给率最高
+17:04 白俄罗斯与阿根廷拟完善合作条约法律框架 政治
 
-"对此有一切理由"：库尔斯克州州长谈实现对白贸易额10亿美元目标
+16:25 卢卡舍维奇接收纳米比亚、尼日利亚、黎巴嫩三国大使递交的国书副本 政治
 
-国家高级官员将在"我们的孩子"行动期间访问150多家机构
+15:48 玩脱了：历史学家剖析苏联解体的诱因 社会/体育
 
-库尔斯克州州长提议白俄罗斯解决扩大贸易额的雄心任务
+15:01 欧亚经济联盟农工综合体合作财政支持机制将于2027年初启动 科技/经济
 
-白俄罗斯驻埃及侨民代表："我们想为祖国福祉发挥自身潜力"
+[14:49 "白俄罗斯石油"今年已开采200万吨石油 科技/经济](https://chn.belta.by/economics/view/200-50082-2026/ " \"白俄罗斯石油\"今年已开采200万吨石油 ")
 
-欧亚经济委员会部长：白俄罗斯是欧亚经济联盟合作链建设的真正推动者
+14:33 白俄罗斯愿向库尔斯克州供应客运、市政和农业机械 科技/经济
 
-白俄罗斯核电站二号机组开始计划性预防维修
+14:18 白俄罗斯在欧亚经济联盟国家中粮食自给率最高 科技/经济
 
-卢卡申科提议助力库尔斯克州推进区域气化工程
+[14:05 "对此有一切理由"：库尔斯克州州长谈实现对白贸易额10亿美元目标 科技/经济](https://chn.belta.by/economics/view/10-50079-2026/ " \"对此有一切理由\"：库尔斯克州州长谈实现对白贸易额10亿美元目标 ")
 
-第七届全白俄罗斯人民大会第二次会议如何更新最高法院和宪法法院组成
+[13:52 国家高级官员将在"我们的孩子"行动期间访问150多家机构 社会/体育](https://chn.belta.by/society/view/150-50078-2026/ " 国家高级官员将在\"我们的孩子\"行动期间访问150多家机构 ")
 
-我们会一直支持、鼎力相助：卢卡申科谈及与库尔斯克州的合作发展
+13:37 库尔斯克州州长提议白俄罗斯解决扩大贸易额的雄心任务 科技/经济
 
-推广文化与塑造国家形象：雷任科夫谈海外白俄罗斯人的重要作用
+[13:23 议员批准与越南教育合作协议议定书 社会/体育](https://chn.belta.by/society/view/-50076-2026/ " 议员批准与越南教育合作协议议定书
 
-白俄罗斯在独联体框架下推出新倡议：常驻代表委员会明斯克会议总结 2026 年工作成果
+")
 
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1797266247_50093_big.jpg?w=1200&ssl=1&quality=75"></div>
+[13:09 白俄罗斯驻埃及侨民代表："我们想为祖国福祉发挥自身潜力" 政治](https://chn.belta.by/politics/view/-50075-2026/ " 白俄罗斯驻埃及侨民代表：\"我们想为祖国福祉发挥自身潜力\" ")
+
+12:51 欧亚经济委员会部长：白俄罗斯是欧亚经济联盟合作链建设的真正推动者 科技/经济
+
+12:38 防止犯罪所得合法化问题法案一读通过 社会/体育
+
+12:20 白俄罗斯核电站二号机组开始计划性预防维修 社会/体育
+
+12:01 共和国院下属青年委员会选出新主席 社会/体育
+
+11:42 卢卡申科提议助力库尔斯克州推进区域气化工程 总统
+
+11:32 第七届全白俄罗斯人民大会第二次会议如何更新最高法院和宪法法院组成 社会/体育
+
+11:24 我们会一直支持、鼎力相助：卢卡申科谈及与库尔斯克州的合作发展 总统
+
+11:11 推广文化与塑造国家形象：雷任科夫谈海外白俄罗斯人的重要作用 政治
+
+11:02 卢卡申科就甘肃地震向习近平致慰问电 总统
+
+10:56 值白俄罗斯妇女年，大赦法案二读获得通过 社会/体育
+
+10:43 白俄罗斯在独联体框架下推出新倡议：常驻代表委员会明斯克会议总结 2026 年工作成果 社会/体育
+
+2026 十二月 14, 20:00
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797266247_50093_big.jpg&q=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
 
 白通社明斯克12月14日电 白通社记者报道，白俄罗斯“知识”协会共和国国家社会组织理事会主席阿列克谢·阿夫多宁在明斯克“我的大会。全白俄罗斯人民大会30年：昨天、今天、明天”信息启蒙项目中表示，今天青年对全白俄罗斯人民大会和国家未来，即社会经济发展、安全、国家和社会进一步发展等问题表现出浓厚兴趣。
 
@@ -1032,7 +1672,7 @@ Monday, 14 December 2026
 
 该项目旨在表明：任何算法和干巴巴的数字都不能取代现场对话和人的情感。其延续将是“给代表的寄语”倡议，即各地区和首都参与者的问题和建议将被系统整理并直接转交全白俄罗斯人民大会。
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/photo_2026-12-14_17-26-08_result.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fphoto_2026-12-14_17-26-08_result.jpg&q=75" alt="Image 9"></div><p align="center"><em>Image 9</em></p>
 
 明斯克会晤的主要部分用于大厅与各领域专家的公开对话。发言人包括共和国院国际事务和国家安全常设委员会委员、第七届全白俄罗斯人民大会代表亚历山大·卢基扬诺夫。他说：“‘知识’协会的活动已在全共和国广泛开展。在全白俄罗斯人民大会前夕于明斯克收官，具有象征意义。不同代际的全白俄罗斯人民大会代表为巩固最高人民政权机构作出了贡献。我们为在第七届全白俄罗斯人民大会中代表首都利益的153名代表感到自豪。明斯克不仅是政治和经济首都，也是文化和工业技术首都。这里有大量高校、职业和技术教育机构。这一信息活动旨在让社会深入了解最重要的社会政治事件。”
 
@@ -1042,23 +1682,27 @@ Monday, 14 December 2026
 
 他补充说，正是第七届全白俄罗斯人民大会开启了新的历史阶段，大会获得宪法地位并通过了将影响后代生活的重要决定。亚历山大·卢基扬诺夫总结说：“正是全白俄罗斯人民大会应当维护我们的团结，保护国家免受灾难，并在决定白俄罗斯人民未来时凝聚其意见。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797254028_50084_medium.png&q=75"></div>
+订阅我们：
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797243238_50078_medium.jpg&q=75"></div>
+[ ](https://chn.belta.by/society/view/150-50078-2026/ " 国家高级官员将在\"我们的孩子\"行动期间访问150多家机构 ")[国家高级官员将在"我们的孩子"行动期间访问150多家机构](https://chn.belta.by/society/view/150-50078-2026/ " 国家高级官员将在\"我们的孩子\"行动期间访问150多家机构 ")
 
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1797241908_50076_medium.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797243238_50078_medium.jpg&q=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
 
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1797238875_50073_medium.jpg?w=1200&ssl=1&quality=75"></div>
+[ ](https://chn.belta.by/society/view/-50076-2026/ " 议员批准与越南教育合作协议议定书
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797237877_50072_medium.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797241908_50076_medium.jpg&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
 
-noindex /noindex /noindex
+")[议员批准与越南教育合作协议议定书](https://chn.belta.by/society/view/-50076-2026/ " 议员批准与越南教育合作协议议定书
 
-战略多元化：政治学家谈卢卡申科访问远弧国家的意义
+所有新闻
 
-卢卡申科：出访时通过加密通信与报告机制确保对国内局势的控制
+第七届全白俄罗斯人民大会第二次会议如何更新最高法院和宪法法院组成
 
-卢卡申科祝贺加迪・艾森科特被批准为以色列总理
+热门新闻
+
+* 1 * 2 * 3
+
+推广文化与塑造国家形象：雷任科夫谈海外白俄罗斯人的重要作用
 
 科恰诺娃解读总统 “人是第一位” 理念如何引领国家发展
 
@@ -1066,7 +1710,21 @@ noindex /noindex /noindex
 
 白俄罗斯青年柔道选手在埃及比赛中夺得 12 枚奖牌
 
-卢卡申科总结大型外访成果：“此行收获百倍于投入”
+卢卡申科祝贺白俄罗斯妇女联盟：“国家在巩固家庭制度、维护和平与和谐中的支柱”
+
+因布鲁塞尔破坏性言论，欧盟代表被召见至白俄罗斯外交部
+
+["对此有一切理由"：库尔斯克州州长谈实现对白贸易额10亿美元目标](https://chn.belta.by/economics/view/10-50079-2026/ " \"对此有一切理由\"：库尔斯克州州长谈实现对白贸易额10亿美元目标 ")
+
+卢卡申科：出访时通过加密通信与报告机制确保对国内局势的控制
+
+接受
+
+拒绝
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75" alt="Image 19: RSS"></div><p align="center"><em>Image 19: RSS</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/alt.png?w=1200&ssl=1&quality=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
 
 
 ---
@@ -1076,51 +1734,77 @@ noindex /noindex /noindex
 
 Monday, 14 December 2026
 
-维捷布斯克国立大学校长谈全白人民大会重要信号：教育、科学与生产须深度融合
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75" alt="Image 6: Flag"></div><p align="center"><em>Image 6: Flag</em></p>
 
-谢克列塔前往塞尔维亚使馆吊唁巴里奇爆炸遇难者
+菜单
 
-卢卡舍维奇接收纳米比亚、尼日利亚、黎巴嫩三国大使递交的国书副本
+显示更多
 
-欧亚经济联盟农工综合体合作财政支持机制将于2027年初启动
+18:00 维捷布斯克国立大学校长谈全白人民大会重要信号：教育、科学与生产须深度融合 社会/体育
 
-"白俄罗斯石油"今年已开采200万吨石油
+17:32 卢卡申科签署完善外汇监测体系的命令 总统
 
-白俄罗斯愿向库尔斯克州供应客运、市政和农业机械
+17:20 谢克列塔前往塞尔维亚使馆吊唁巴里奇爆炸遇难者 政治
 
-白俄罗斯在欧亚经济联盟国家中粮食自给率最高
+17:04 白俄罗斯与阿根廷拟完善合作条约法律框架 政治
 
-"对此有一切理由"：库尔斯克州州长谈实现对白贸易额10亿美元目标
+16:25 卢卡舍维奇接收纳米比亚、尼日利亚、黎巴嫩三国大使递交的国书副本 政治
 
-国家高级官员将在"我们的孩子"行动期间访问150多家机构
+15:48 玩脱了：历史学家剖析苏联解体的诱因 社会/体育
 
-库尔斯克州州长提议白俄罗斯解决扩大贸易额的雄心任务
+15:01 欧亚经济联盟农工综合体合作财政支持机制将于2027年初启动 科技/经济
 
-白俄罗斯驻埃及侨民代表："我们想为祖国福祉发挥自身潜力"
+[14:49 "白俄罗斯石油"今年已开采200万吨石油 科技/经济](https://chn.belta.by/economics/view/200-50082-2026/ " \"白俄罗斯石油\"今年已开采200万吨石油 ")
 
-欧亚经济委员会部长：白俄罗斯是欧亚经济联盟合作链建设的真正推动者
+14:33 白俄罗斯愿向库尔斯克州供应客运、市政和农业机械 科技/经济
 
-白俄罗斯核电站二号机组开始计划性预防维修
+14:18 白俄罗斯在欧亚经济联盟国家中粮食自给率最高 科技/经济
 
-卢卡申科提议助力库尔斯克州推进区域气化工程
+[14:05 "对此有一切理由"：库尔斯克州州长谈实现对白贸易额10亿美元目标 科技/经济](https://chn.belta.by/economics/view/10-50079-2026/ " \"对此有一切理由\"：库尔斯克州州长谈实现对白贸易额10亿美元目标 ")
 
-第七届全白俄罗斯人民大会第二次会议如何更新最高法院和宪法法院组成
+[13:52 国家高级官员将在"我们的孩子"行动期间访问150多家机构 社会/体育](https://chn.belta.by/society/view/150-50078-2026/ " 国家高级官员将在\"我们的孩子\"行动期间访问150多家机构 ")
 
-我们会一直支持、鼎力相助：卢卡申科谈及与库尔斯克州的合作发展
+13:37 库尔斯克州州长提议白俄罗斯解决扩大贸易额的雄心任务 科技/经济
 
-推广文化与塑造国家形象：雷任科夫谈海外白俄罗斯人的重要作用
+[13:23 议员批准与越南教育合作协议议定书 社会/体育](https://chn.belta.by/society/view/-50076-2026/ " 议员批准与越南教育合作协议议定书
 
-白俄罗斯在独联体框架下推出新倡议：常驻代表委员会明斯克会议总结 2026 年工作成果
+")
 
-内务部长解读1996 年护法体系为何濒临承压极限
+[13:09 白俄罗斯驻埃及侨民代表："我们想为祖国福祉发挥自身潜力" 政治](https://chn.belta.by/politics/view/-50075-2026/ " 白俄罗斯驻埃及侨民代表：\"我们想为祖国福祉发挥自身潜力\" ")
 
-科恰诺娃解读总统 “人是第一位” 理念如何引领国家发展
+12:51 欧亚经济委员会部长：白俄罗斯是欧亚经济联盟合作链建设的真正推动者 科技/经济
 
-宪法法院院长解读全白人民代表大会遴选机制的独特之处
+12:38 防止犯罪所得合法化问题法案一读通过 社会/体育
 
-谢尔盖延科：全白人民代表大会是重要平台，每位代表都能为国家发展贡献力量
+12:20 白俄罗斯核电站二号机组开始计划性预防维修 社会/体育
 
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1797259075_50089_big.jpg?w=1200&ssl=1&quality=75"></div>
+12:01 共和国院下属青年委员会选出新主席 社会/体育
+
+11:42 卢卡申科提议助力库尔斯克州推进区域气化工程 总统
+
+11:32 第七届全白俄罗斯人民大会第二次会议如何更新最高法院和宪法法院组成 社会/体育
+
+11:24 我们会一直支持、鼎力相助：卢卡申科谈及与库尔斯克州的合作发展 总统
+
+11:11 推广文化与塑造国家形象：雷任科夫谈海外白俄罗斯人的重要作用 政治
+
+11:02 卢卡申科就甘肃地震向习近平致慰问电 总统
+
+10:56 值白俄罗斯妇女年，大赦法案二读获得通过 社会/体育
+
+10:43 白俄罗斯在独联体框架下推出新倡议：常驻代表委员会明斯克会议总结 2026 年工作成果 社会/体育
+
+10:05 内务部长解读1996 年护法体系为何濒临承压极限 社会/体育
+
+09:52 科恰诺娃解读总统 “人是第一位” 理念如何引领国家发展 政治
+
+09:37 宪法法院院长解读全白人民代表大会遴选机制的独特之处 社会/体育
+
+09:23 谢尔盖延科：全白人民代表大会是重要平台，每位代表都能为国家发展贡献力量 社会/体育
+
+2026 十二月 14, 18:00
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797259075_50089_big.jpg&q=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
 
 白通社维捷布斯克12月14日电 白通社记者报道，全白俄罗斯人民大会确定国家发展的根本方向，总统始终关注教育领域。以马舍罗夫命名的维捷布斯克国立大学校长、第七届全白俄罗斯人民大会代表瓦莲京娜·博加特廖娃向白通社记者介绍了该校今天依托全白俄罗斯人民大会哪些寄语。
 
@@ -1132,41 +1816,55 @@ Monday, 14 December 2026
 
 瓦莲京娜·博加特廖娃分享了在全白俄罗斯人民大会上与其他代表交流的感受。这位校长说：“休息时可以走到活动参与者身边，简单询问我们毕业生的命运、他们的成功或问题。对我来说，全白俄罗斯人民大会是把已有专业联系提升到更高水平、为现有和新项目注入动力的机会。总统在全白俄罗斯人民大会上始终向人民发出经过校准的建设性寄语。我特别记得去年的会议，因为谈的是高校专家培养。提出了完全具体的任务，包括提高实践导向方法的效率。”
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/photo_5260519130496967200_y_result.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fphoto_5260519130496967200_y_result.jpg&q=75" alt="Image 9"></div><p align="center"><em>Image 9</em></p>
 
 现代国家发展在很大程度上取决于教育体系质量和科学潜力水平。她说：“白俄罗斯高等教育领域持续适应时代挑战。特别关注教育、科学与生产一体化。国家元首责成提高融资效率并推广成果，要求突破性研发。今天高校实施科学、科技和创新活动优先方向：数字技术和人工智能、工业创新技术、生物、化学制药和医疗技术、农工综合体和食品工业创新技术，以及社会和国家安全科学科技保障。其中一些方向在维捷布斯克国立大学也在发展。我校科学家积极从事基于神经网络在医疗卫生领域创建创新信息技术开发，在生物化学、生态和自然利用以及信息技术在各经济部门应用方面进行研究。我校是‘智力白俄罗斯’计划参与者，正在制定建设新现代教学实验楼的设计预算文件。”
 
 瓦莲京娜·博加特廖娃强调，维捷布斯克国立大学有自己的增长点，但这不是一个想法，而是一组方向，大学在其中真正有机会实现质的飞跃。这位高校负责人认为：“大学活动中引入突破性方向，如科学与实践一体化（建立中心，基础研究针对具体工业或社会任务开展）、发展创业生态系统（在大学创建商业环境，与公司共建实验室、双文凭项目，使大学成为创意和创业文化生成与实现的中心）、国际合作，即学生交流、教师和学生实习、联合双文凭。这提高竞争力并拓展长远前景。但即使最先进的技术，如果没有训练有素、有积极性的教师队伍和参与的学生群体，也不会产生结果。为此需要配套的激励机制，因为大学是活的机体，需要同时严格而用心的态度。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797254028_50084_medium.png&q=75"></div>
+订阅我们：
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797243238_50078_medium.jpg&q=75"></div>
+[ ](https://chn.belta.by/society/view/150-50078-2026/ " 国家高级官员将在\"我们的孩子\"行动期间访问150多家机构 ")[国家高级官员将在"我们的孩子"行动期间访问150多家机构](https://chn.belta.by/society/view/150-50078-2026/ " 国家高级官员将在\"我们的孩子\"行动期间访问150多家机构 ")
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797241908_50076_medium.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797243238_50078_medium.jpg&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1797238875_50073_medium.jpg?w=1200&ssl=1&quality=75"></div>
+[ ](https://chn.belta.by/society/view/-50076-2026/ " 议员批准与越南教育合作协议议定书
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797237877_50072_medium.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797241908_50076_medium.jpg&q=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
 
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1797237493_50071_medium.jpg?w=1200&ssl=1&quality=75"></div>
+")[议员批准与越南教育合作协议议定书](https://chn.belta.by/society/view/-50076-2026/ " 议员批准与越南教育合作协议议定书
 
-noindex /noindex /noindex
+所有新闻
 
-战略多元化：政治学家谈卢卡申科访问远弧国家的意义
+第七届全白俄罗斯人民大会第二次会议如何更新最高法院和宪法法院组成
 
-卢卡申科：出访时通过加密通信与报告机制确保对国内局势的控制
+热门新闻
 
-卢卡申科祝贺加迪・艾森科特被批准为以色列总理
+* 1 * 2 * 3
 
 捷尔捷利：俄罗斯与乌克兰计划下周在白俄罗斯境内进行大规模交换
 
 白俄罗斯青年柔道选手在埃及比赛中夺得 12 枚奖牌
 
-卢卡申科总结大型外访成果：“此行收获百倍于投入”
-
 “强领袖为盾护民族，独路径作鉴启西方”西方学界重估白俄罗斯模式与卢卡申科角色
 
 卢卡申科称印度是南亚关键利益方向，最高层访问正在筹备
+
+["对此有一切理由"：库尔斯克州州长谈实现对白贸易额10亿美元目标](https://chn.belta.by/economics/view/10-50079-2026/ " \"对此有一切理由\"：库尔斯克州州长谈实现对白贸易额10亿美元目标 ")
+
+卢卡申科：出访时通过加密通信与报告机制确保对国内局势的控制
+
+推广文化与塑造国家形象：雷任科夫谈海外白俄罗斯人的重要作用
+
+科恰诺娃解读总统 “人是第一位” 理念如何引领国家发展
+
+接受
+
+拒绝
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75" alt="Image 19: RSS"></div><p align="center"><em>Image 19: RSS</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/alt.png?w=1200&ssl=1&quality=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
 
 
 ---
@@ -1176,51 +1874,77 @@ noindex /noindex /noindex
 
 Monday, 14 December 2026
 
-因布鲁塞尔破坏性言论，欧盟代表被召见至白俄罗斯外交部
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75" alt="Image 6: Flag"></div><p align="center"><em>Image 6: Flag</em></p>
 
-独联体国家外交部间信息协作磋商在明斯克举行
+菜单
 
-卢卡申科祝贺白俄罗斯妇女联盟：“国家在巩固家庭制度、维护和平与和谐中的支柱”
+显示更多
 
-谢克列塔前往塞尔维亚使馆吊唁巴里奇爆炸遇难者
+19:00 因布鲁塞尔破坏性言论，欧盟代表被召见至白俄罗斯外交部 政治
 
-卢卡舍维奇接收纳米比亚、尼日利亚、黎巴嫩三国大使递交的国书副本
+18:28 独联体国家外交部间信息协作磋商在明斯克举行 政治
 
-欧亚经济联盟农工综合体合作财政支持机制将于2027年初启动
+18:07 卢卡申科祝贺白俄罗斯妇女联盟：“国家在巩固家庭制度、维护和平与和谐中的支柱” 总统
 
-"白俄罗斯石油"今年已开采200万吨石油
+17:32 卢卡申科签署完善外汇监测体系的命令 总统
 
-白俄罗斯愿向库尔斯克州供应客运、市政和农业机械
+17:20 谢克列塔前往塞尔维亚使馆吊唁巴里奇爆炸遇难者 政治
 
-白俄罗斯在欧亚经济联盟国家中粮食自给率最高
+17:04 白俄罗斯与阿根廷拟完善合作条约法律框架 政治
 
-"对此有一切理由"：库尔斯克州州长谈实现对白贸易额10亿美元目标
+16:25 卢卡舍维奇接收纳米比亚、尼日利亚、黎巴嫩三国大使递交的国书副本 政治
 
-国家高级官员将在"我们的孩子"行动期间访问150多家机构
+15:48 玩脱了：历史学家剖析苏联解体的诱因 社会/体育
 
-库尔斯克州州长提议白俄罗斯解决扩大贸易额的雄心任务
+15:01 欧亚经济联盟农工综合体合作财政支持机制将于2027年初启动 科技/经济
 
-白俄罗斯驻埃及侨民代表："我们想为祖国福祉发挥自身潜力"
+[14:49 "白俄罗斯石油"今年已开采200万吨石油 科技/经济](https://chn.belta.by/economics/view/200-50082-2026/ " \"白俄罗斯石油\"今年已开采200万吨石油 ")
 
-欧亚经济委员会部长：白俄罗斯是欧亚经济联盟合作链建设的真正推动者
+14:33 白俄罗斯愿向库尔斯克州供应客运、市政和农业机械 科技/经济
 
-白俄罗斯核电站二号机组开始计划性预防维修
+14:18 白俄罗斯在欧亚经济联盟国家中粮食自给率最高 科技/经济
 
-卢卡申科提议助力库尔斯克州推进区域气化工程
+[14:05 "对此有一切理由"：库尔斯克州州长谈实现对白贸易额10亿美元目标 科技/经济](https://chn.belta.by/economics/view/10-50079-2026/ " \"对此有一切理由\"：库尔斯克州州长谈实现对白贸易额10亿美元目标 ")
 
-第七届全白俄罗斯人民大会第二次会议如何更新最高法院和宪法法院组成
+[13:52 国家高级官员将在"我们的孩子"行动期间访问150多家机构 社会/体育](https://chn.belta.by/society/view/150-50078-2026/ " 国家高级官员将在\"我们的孩子\"行动期间访问150多家机构 ")
 
-我们会一直支持、鼎力相助：卢卡申科谈及与库尔斯克州的合作发展
+13:37 库尔斯克州州长提议白俄罗斯解决扩大贸易额的雄心任务 科技/经济
 
-推广文化与塑造国家形象：雷任科夫谈海外白俄罗斯人的重要作用
+[13:23 议员批准与越南教育合作协议议定书 社会/体育](https://chn.belta.by/society/view/-50076-2026/ " 议员批准与越南教育合作协议议定书
 
-白俄罗斯在独联体框架下推出新倡议：常驻代表委员会明斯克会议总结 2026 年工作成果
+")
 
-内务部长解读1996 年护法体系为何濒临承压极限
+[13:09 白俄罗斯驻埃及侨民代表："我们想为祖国福祉发挥自身潜力" 政治](https://chn.belta.by/politics/view/-50075-2026/ " 白俄罗斯驻埃及侨民代表：\"我们想为祖国福祉发挥自身潜力\" ")
 
-科恰诺娃解读总统 “人是第一位” 理念如何引领国家发展
+12:51 欧亚经济委员会部长：白俄罗斯是欧亚经济联盟合作链建设的真正推动者 科技/经济
 
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1797259639_50091_big.png?w=1200&ssl=1&quality=75"></div>
+12:38 防止犯罪所得合法化问题法案一读通过 社会/体育
+
+12:20 白俄罗斯核电站二号机组开始计划性预防维修 社会/体育
+
+12:01 共和国院下属青年委员会选出新主席 社会/体育
+
+11:42 卢卡申科提议助力库尔斯克州推进区域气化工程 总统
+
+11:32 第七届全白俄罗斯人民大会第二次会议如何更新最高法院和宪法法院组成 社会/体育
+
+11:24 我们会一直支持、鼎力相助：卢卡申科谈及与库尔斯克州的合作发展 总统
+
+11:11 推广文化与塑造国家形象：雷任科夫谈海外白俄罗斯人的重要作用 政治
+
+11:02 卢卡申科就甘肃地震向习近平致慰问电 总统
+
+10:56 值白俄罗斯妇女年，大赦法案二读获得通过 社会/体育
+
+10:43 白俄罗斯在独联体框架下推出新倡议：常驻代表委员会明斯克会议总结 2026 年工作成果 社会/体育
+
+10:05 内务部长解读1996 年护法体系为何濒临承压极限 社会/体育
+
+09:52 科恰诺娃解读总统 “人是第一位” 理念如何引领国家发展 政治
+
+2026 十二月 14, 19:00
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797259639_50091_big.png&q=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
 
 白通社明斯克12月14日电 白通社记者报道，因欧洲对外行动署领导层一系列破坏性言论和行动，欧盟驻白俄罗斯临时代办斯滕·尼尔洛夫被召见至白俄罗斯外交部。白俄罗斯外交部发言人鲁斯兰·瓦兰科夫向记者通报了这一消息。
 
@@ -1232,28 +1956,2548 @@ Monday, 14 December 2026
 
 鲁斯兰·瓦兰科夫表示：“白方呼吁欧洲同行重新审视其做法，以利于地区稳定与安全，而通过平等和相互尊重的对话可以实现这一点。”
 
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1797259632_50090_medium.jpg?w=1200&ssl=1&quality=75"></div>
+订阅我们：
 
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1797257871_50087_medium.jpg?w=1200&ssl=1&quality=75"></div>
+[ ](https://chn.belta.by/politics/view/-50075-2026/ " 白俄罗斯驻埃及侨民代表：\"我们想为祖国福祉发挥自身潜力\" ")[白俄罗斯驻埃及侨民代表："我们想为祖国福祉发挥自身潜力"](https://chn.belta.by/politics/view/-50075-2026/ " 白俄罗斯驻埃及侨民代表：\"我们想为祖国福祉发挥自身潜力\" ")
 
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1797257130_50086_medium.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1797240520_50075_medium.jpg?w=1200&ssl=1&quality=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
 
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1797254463_50085_medium.jpg?w=1200&ssl=1&quality=75"></div>
+所有新闻
 
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1797240520_50075_medium.jpg?w=1200&ssl=1&quality=75"></div>
+第七届全白俄罗斯人民大会第二次会议如何更新最高法院和宪法法院组成
 
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1797235616_50067_medium.jpg?w=1200&ssl=1&quality=75"></div>
+热门新闻
 
-noindex /noindex /noindex
+* 1 * 2 * 3
 
-战略多元化：政治学家谈卢卡申科访问远弧国家的意义
+推广文化与塑造国家形象：雷任科夫谈海外白俄罗斯人的重要作用
 
-卢卡申科：出访时通过加密通信与报告机制确保对国内局势的控制
-
-卢卡申科祝贺加迪・艾森科特被批准为以色列总理
+科恰诺娃解读总统 “人是第一位” 理念如何引领国家发展
 
 捷尔捷利：俄罗斯与乌克兰计划下周在白俄罗斯境内进行大规模交换
 
 白俄罗斯青年柔道选手在埃及比赛中夺得 12 枚奖牌
 
-卢卡申科总结大型外访成果：“此行收获百倍于投入”
+卢卡申科祝贺白俄罗斯妇女联盟：“国家在巩固家庭制度、维护和平与和谐中的支柱”
+
+因布鲁塞尔破坏性言论，欧盟代表被召见至白俄罗斯外交部
+
+["对此有一切理由"：库尔斯克州州长谈实现对白贸易额10亿美元目标](https://chn.belta.by/economics/view/10-50079-2026/ " \"对此有一切理由\"：库尔斯克州州长谈实现对白贸易额10亿美元目标 ")
+
+卢卡申科：出访时通过加密通信与报告机制确保对国内局势的控制
+
+接受
+
+拒绝
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75" alt="Image 18: RSS"></div><p align="center"><em>Image 18: RSS</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/alt.png?w=1200&ssl=1&quality=75" alt="Image 19"></div><p align="center"><em>Image 19</em></p>
+
+
+---
+### 独联体国家外交部间信息协作磋商在明斯克举行
+
+*2026-12-14 18:28*
+
+Monday, 14 December 2026
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75" alt="Image 6: Flag"></div><p align="center"><em>Image 6: Flag</em></p>
+
+菜单
+
+显示更多
+
+18:28 独联体国家外交部间信息协作磋商在明斯克举行 政治
+
+18:07 卢卡申科祝贺白俄罗斯妇女联盟：“国家在巩固家庭制度、维护和平与和谐中的支柱” 总统
+
+17:32 卢卡申科签署完善外汇监测体系的命令 总统
+
+17:20 谢克列塔前往塞尔维亚使馆吊唁巴里奇爆炸遇难者 政治
+
+17:04 白俄罗斯与阿根廷拟完善合作条约法律框架 政治
+
+16:25 卢卡舍维奇接收纳米比亚、尼日利亚、黎巴嫩三国大使递交的国书副本 政治
+
+15:48 玩脱了：历史学家剖析苏联解体的诱因 社会/体育
+
+15:01 欧亚经济联盟农工综合体合作财政支持机制将于2027年初启动 科技/经济
+
+[14:49 "白俄罗斯石油"今年已开采200万吨石油 科技/经济](https://chn.belta.by/economics/view/200-50082-2026/ " \"白俄罗斯石油\"今年已开采200万吨石油 ")
+
+14:33 白俄罗斯愿向库尔斯克州供应客运、市政和农业机械 科技/经济
+
+14:18 白俄罗斯在欧亚经济联盟国家中粮食自给率最高 科技/经济
+
+[14:05 "对此有一切理由"：库尔斯克州州长谈实现对白贸易额10亿美元目标 科技/经济](https://chn.belta.by/economics/view/10-50079-2026/ " \"对此有一切理由\"：库尔斯克州州长谈实现对白贸易额10亿美元目标 ")
+
+[13:52 国家高级官员将在"我们的孩子"行动期间访问150多家机构 社会/体育](https://chn.belta.by/society/view/150-50078-2026/ " 国家高级官员将在\"我们的孩子\"行动期间访问150多家机构 ")
+
+13:37 库尔斯克州州长提议白俄罗斯解决扩大贸易额的雄心任务 科技/经济
+
+[13:23 议员批准与越南教育合作协议议定书 社会/体育](https://chn.belta.by/society/view/-50076-2026/ " 议员批准与越南教育合作协议议定书
+
+")
+
+[13:09 白俄罗斯驻埃及侨民代表："我们想为祖国福祉发挥自身潜力" 政治](https://chn.belta.by/politics/view/-50075-2026/ " 白俄罗斯驻埃及侨民代表：\"我们想为祖国福祉发挥自身潜力\" ")
+
+12:51 欧亚经济委员会部长：白俄罗斯是欧亚经济联盟合作链建设的真正推动者 科技/经济
+
+12:38 防止犯罪所得合法化问题法案一读通过 社会/体育
+
+12:20 白俄罗斯核电站二号机组开始计划性预防维修 社会/体育
+
+12:01 共和国院下属青年委员会选出新主席 社会/体育
+
+11:42 卢卡申科提议助力库尔斯克州推进区域气化工程 总统
+
+11:32 第七届全白俄罗斯人民大会第二次会议如何更新最高法院和宪法法院组成 社会/体育
+
+11:24 我们会一直支持、鼎力相助：卢卡申科谈及与库尔斯克州的合作发展 总统
+
+11:11 推广文化与塑造国家形象：雷任科夫谈海外白俄罗斯人的重要作用 政治
+
+11:02 卢卡申科就甘肃地震向习近平致慰问电 总统
+
+10:56 值白俄罗斯妇女年，大赦法案二读获得通过 社会/体育
+
+10:43 白俄罗斯在独联体框架下推出新倡议：常驻代表委员会明斯克会议总结 2026 年工作成果 社会/体育
+
+10:05 内务部长解读1996 年护法体系为何濒临承压极限 社会/体育
+
+09:52 科恰诺娃解读总统 “人是第一位” 理念如何引领国家发展 政治
+
+09:37 宪法法院院长解读全白人民代表大会遴选机制的独特之处 社会/体育
+
+2026 十二月 14, 18:28
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1797259632_50090_big.jpg?w=1200&ssl=1&quality=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
+
+白通社明斯克12月14日电 白通社从白俄罗斯外交部门获悉，独联体成员国外交部信息部门磋商12月14日在明斯克举行。
+
+此次磋商聚焦信息领域协作问题，在独联体总部举行。
+
+白俄罗斯、俄罗斯、阿塞拜疆、亚美尼亚、哈萨克斯坦、塔吉克斯坦、乌兹别克斯坦以及独联体执行委员会代表参加。白俄罗斯代表团由外交部信息与数字外交局副局长阿列克谢·日巴诺夫率领。
+
+与会者就独联体空间内外交政策信息保障和媒体工作的形式、方法及特点交换意见，包括结合落实2026年10月9日独联体国家元首理事会《关于在信息空间形成独联体及其成员国正面形象的措施》决定。
+
+白方分享了信息工作经验，并提出一系列建议，以进一步提高独联体活动信息保障效率、深化外交部门与独联体国家媒体务实协作。
+
+订阅我们：
+
+[ ](https://chn.belta.by/politics/view/-50075-2026/ " 白俄罗斯驻埃及侨民代表：\"我们想为祖国福祉发挥自身潜力\" ")[白俄罗斯驻埃及侨民代表："我们想为祖国福祉发挥自身潜力"](https://chn.belta.by/politics/view/-50075-2026/ " 白俄罗斯驻埃及侨民代表：\"我们想为祖国福祉发挥自身潜力\" ")
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1797240520_50075_medium.jpg?w=1200&ssl=1&quality=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
+
+所有新闻
+
+第七届全白俄罗斯人民大会第二次会议如何更新最高法院和宪法法院组成
+
+热门新闻
+
+* 1 * 2 * 3
+
+科恰诺娃解读总统 “人是第一位” 理念如何引领国家发展
+
+捷尔捷利：俄罗斯与乌克兰计划下周在白俄罗斯境内进行大规模交换
+
+白俄罗斯青年柔道选手在埃及比赛中夺得 12 枚奖牌
+
+“强领袖为盾护民族，独路径作鉴启西方”西方学界重估白俄罗斯模式与卢卡申科角色
+
+卢卡申科祝贺白俄罗斯妇女联盟：“国家在巩固家庭制度、维护和平与和谐中的支柱”
+
+["对此有一切理由"：库尔斯克州州长谈实现对白贸易额10亿美元目标](https://chn.belta.by/economics/view/10-50079-2026/ " \"对此有一切理由\"：库尔斯克州州长谈实现对白贸易额10亿美元目标 ")
+
+卢卡申科：出访时通过加密通信与报告机制确保对国内局势的控制
+
+推广文化与塑造国家形象：雷任科夫谈海外白俄罗斯人的重要作用
+
+接受
+
+拒绝
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75" alt="Image 18: RSS"></div><p align="center"><em>Image 18: RSS</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/alt.png?w=1200&ssl=1&quality=75" alt="Image 19"></div><p align="center"><em>Image 19</em></p>
+
+
+---
+### 卢卡申科祝贺白俄罗斯妇女联盟：“国家在巩固家庭制度、维护和平与和谐中的支柱”
+
+*2026-12-14 18:07*
+
+Monday, 14 December 2026
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75" alt="Image 6: Flag"></div><p align="center"><em>Image 6: Flag</em></p>
+
+菜单
+
+显示更多
+
+18:07 卢卡申科祝贺白俄罗斯妇女联盟：“国家在巩固家庭制度、维护和平与和谐中的支柱” 总统
+
+18:00 维捷布斯克国立大学校长谈全白人民大会重要信号：教育、科学与生产须深度融合 社会/体育
+
+17:32 卢卡申科签署完善外汇监测体系的命令 总统
+
+17:20 谢克列塔前往塞尔维亚使馆吊唁巴里奇爆炸遇难者 政治
+
+17:04 白俄罗斯与阿根廷拟完善合作条约法律框架 政治
+
+16:25 卢卡舍维奇接收纳米比亚、尼日利亚、黎巴嫩三国大使递交的国书副本 政治
+
+15:48 玩脱了：历史学家剖析苏联解体的诱因 社会/体育
+
+15:01 欧亚经济联盟农工综合体合作财政支持机制将于2027年初启动 科技/经济
+
+[14:49 "白俄罗斯石油"今年已开采200万吨石油 科技/经济](https://chn.belta.by/economics/view/200-50082-2026/ " \"白俄罗斯石油\"今年已开采200万吨石油 ")
+
+14:33 白俄罗斯愿向库尔斯克州供应客运、市政和农业机械 科技/经济
+
+14:18 白俄罗斯在欧亚经济联盟国家中粮食自给率最高 科技/经济
+
+[14:05 "对此有一切理由"：库尔斯克州州长谈实现对白贸易额10亿美元目标 科技/经济](https://chn.belta.by/economics/view/10-50079-2026/ " \"对此有一切理由\"：库尔斯克州州长谈实现对白贸易额10亿美元目标 ")
+
+[13:52 国家高级官员将在"我们的孩子"行动期间访问150多家机构 社会/体育](https://chn.belta.by/society/view/150-50078-2026/ " 国家高级官员将在\"我们的孩子\"行动期间访问150多家机构 ")
+
+13:37 库尔斯克州州长提议白俄罗斯解决扩大贸易额的雄心任务 科技/经济
+
+[13:23 议员批准与越南教育合作协议议定书 社会/体育](https://chn.belta.by/society/view/-50076-2026/ " 议员批准与越南教育合作协议议定书
+
+")
+
+[13:09 白俄罗斯驻埃及侨民代表："我们想为祖国福祉发挥自身潜力" 政治](https://chn.belta.by/politics/view/-50075-2026/ " 白俄罗斯驻埃及侨民代表：\"我们想为祖国福祉发挥自身潜力\" ")
+
+12:51 欧亚经济委员会部长：白俄罗斯是欧亚经济联盟合作链建设的真正推动者 科技/经济
+
+12:38 防止犯罪所得合法化问题法案一读通过 社会/体育
+
+12:20 白俄罗斯核电站二号机组开始计划性预防维修 社会/体育
+
+12:01 共和国院下属青年委员会选出新主席 社会/体育
+
+11:42 卢卡申科提议助力库尔斯克州推进区域气化工程 总统
+
+11:32 第七届全白俄罗斯人民大会第二次会议如何更新最高法院和宪法法院组成 社会/体育
+
+11:24 我们会一直支持、鼎力相助：卢卡申科谈及与库尔斯克州的合作发展 总统
+
+11:11 推广文化与塑造国家形象：雷任科夫谈海外白俄罗斯人的重要作用 政治
+
+11:02 卢卡申科就甘肃地震向习近平致慰问电 总统
+
+10:56 值白俄罗斯妇女年，大赦法案二读获得通过 社会/体育
+
+10:43 白俄罗斯在独联体框架下推出新倡议：常驻代表委员会明斯克会议总结 2026 年工作成果 社会/体育
+
+10:05 内务部长解读1996 年护法体系为何濒临承压极限 社会/体育
+
+09:52 科恰诺娃解读总统 “人是第一位” 理念如何引领国家发展 政治
+
+09:37 宪法法院院长解读全白人民代表大会遴选机制的独特之处 社会/体育
+
+2026 十二月 14, 18:07
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000019_1797260850_50092_big.jpg?w=1200&ssl=1&quality=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
+
+白通社明斯克12月14日电 白通社从白俄罗斯领导人新闻处获悉，白俄罗斯总统亚历山大·卢卡申科向白俄罗斯妇女联盟成立35周年庆祝活动参与者致贺。
+
+贺词中说：“衷心祝贺你们迎来这一重要日期，它恰逢白俄罗斯妇女年，具有象征意义。作为独立白俄罗斯的同龄人，今天该组织汇聚了20多万名不同年龄、职业和兴趣的女性代表。对祖国的忠诚、对祖国未来的责任、积极的公民立场、创造并给需要者带来希望与关怀的愿望，把你们联系在一起。”
+
+国家元首强调，三十五年来，妇女联盟已成为一支有影响力的力量。总统指出：“你们是国家在巩固家庭制度、维护和平与和谐中的可靠支柱。你们善于通过各种工作形式展示母性的美丽和现代女性的多面性，展现她们非凡的才华，这尤其值得尊敬。”
+
+亚历山大·卢卡申科祝愿妇女们身体健康、在落实善良倡议中取得成功：“愿白俄罗斯妇女联盟今后继续团结积极分子，她们如此不同，但在让我们的国家更美好、让人们更幸福的意愿上是一致的。”
+
+订阅我们：
+
+所有新闻
+
+第七届全白俄罗斯人民大会第二次会议如何更新最高法院和宪法法院组成
+
+热门新闻
+
+* 1 * 2 * 3
+
+科恰诺娃解读总统 “人是第一位” 理念如何引领国家发展
+
+捷尔捷利：俄罗斯与乌克兰计划下周在白俄罗斯境内进行大规模交换
+
+白俄罗斯青年柔道选手在埃及比赛中夺得 12 枚奖牌
+
+“强领袖为盾护民族，独路径作鉴启西方”西方学界重估白俄罗斯模式与卢卡申科角色
+
+卢卡申科祝贺白俄罗斯妇女联盟：“国家在巩固家庭制度、维护和平与和谐中的支柱”
+
+["对此有一切理由"：库尔斯克州州长谈实现对白贸易额10亿美元目标](https://chn.belta.by/economics/view/10-50079-2026/ " \"对此有一切理由\"：库尔斯克州州长谈实现对白贸易额10亿美元目标 ")
+
+卢卡申科：出访时通过加密通信与报告机制确保对国内局势的控制
+
+推广文化与塑造国家形象：雷任科夫谈海外白俄罗斯人的重要作用
+
+接受
+
+拒绝
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75" alt="Image 18: RSS"></div><p align="center"><em>Image 18: RSS</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/alt.png?w=1200&ssl=1&quality=75" alt="Image 19"></div><p align="center"><em>Image 19</em></p>
+
+
+---
+### 卢卡申科签署完善外汇监测体系的命令
+
+*2026-12-14 17:32*
+
+Tuesday, 15 December 2026
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75" alt="Image 6: Flag"></div><p align="center"><em>Image 6: Flag</em></p>
+
+菜单
+
+显示更多
+
+09:35 力量、团结与对国家的支持：白俄罗斯妇女联盟带来什么 社会/体育
+
+09:00 议员：海外白俄罗斯人法运行良好，无需修改 社会/体育
+
+08:44 以兰特拉托娃为首的俄罗斯代表团抵达戈梅利机场 政治
+
+08:21 白俄罗斯12月15日至16日将举行俄罗斯和乌克兰战俘最大规模交换 政治
+
+14.12.26
+
+14.12.26 22:02 波洛茨克国立大学计划与中国伙伴共建新学院 社会/体育
+
+14.12.26 21:40 习近平表示限制措施解决不了贸易失衡问题 社会/体育
+
+14.12.26 21:31 20多万颗热忱之心：白俄罗斯妇女联盟庆祝35周年 社会/体育
+
+14.12.26 21:00 斯诺普科夫与连锁商超和电商平台讨论节日期间保障商品种类丰富 科技/经济
+
+14.12.26 20:30 白俄罗斯提高液化烃类气体出口关税 科技/经济
+
+14.12.26 20:00 阿夫多宁：今天青年对全白俄罗斯人民大会和国家未来表现出浓厚兴趣 社会/体育
+
+14.12.26 19:32 维捷布斯克国立大学校长谈全白人民大会重要信号：教育、科学与生产须深度融合 社会/体育
+
+14.12.26 19:00 因布鲁塞尔破坏性言论，欧盟代表被召见至白俄罗斯外交部 政治
+
+14.12.26 18:28 独联体国家外交部间信息协作磋商在明斯克举行 政治
+
+14.12.26 18:07 卢卡申科祝贺白俄罗斯妇女联盟：“国家在巩固家庭制度、维护和平与和谐中的支柱” 总统
+
+14.12.26 17:32 卢卡申科签署完善外汇监测体系的命令 总统
+
+14.12.26 17:20 谢克列塔前往塞尔维亚使馆吊唁巴里奇爆炸遇难者 政治
+
+14.12.26 17:04 白俄罗斯与阿根廷拟完善合作条约法律框架 政治
+
+14.12.26 16:25 卢卡舍维奇接收纳米比亚、尼日利亚、黎巴嫩三国大使递交的国书副本 政治
+
+14.12.26 15:48 玩脱了：历史学家剖析苏联解体的诱因 社会/体育
+
+14.12.26 15:01 欧亚经济联盟农工综合体合作财政支持机制将于2027年初启动 科技/经济
+
+[14.12.26 14:49 "白俄罗斯石油"今年已开采200万吨石油 科技/经济](https://chn.belta.by/economics/view/200-50082-2026/ " \"白俄罗斯石油\"今年已开采200万吨石油 ")
+
+14.12.26 14:33 白俄罗斯愿向库尔斯克州供应客运、市政和农业机械 科技/经济
+
+14.12.26 14:18 白俄罗斯在欧亚经济联盟国家中粮食自给率最高 科技/经济
+
+[14.12.26 14:05 "对此有一切理由"：库尔斯克州州长谈实现对白贸易额10亿美元目标 科技/经济](https://chn.belta.by/economics/view/10-50079-2026/ " \"对此有一切理由\"：库尔斯克州州长谈实现对白贸易额10亿美元目标 ")
+
+[14.12.26 13:52 国家高级官员将在"我们的孩子"行动期间访问150多家机构 社会/体育](https://chn.belta.by/society/view/150-50078-2026/ " 国家高级官员将在\"我们的孩子\"行动期间访问150多家机构 ")
+
+14.12.26 13:37 库尔斯克州州长提议白俄罗斯解决扩大贸易额的雄心任务 科技/经济
+
+[14.12.26 13:23 议员批准与越南教育合作协议议定书 社会/体育](https://chn.belta.by/society/view/-50076-2026/ " 议员批准与越南教育合作协议议定书
+
+")
+
+[14.12.26 13:09 白俄罗斯驻埃及侨民代表："我们想为祖国福祉发挥自身潜力" 政治](https://chn.belta.by/politics/view/-50075-2026/ " 白俄罗斯驻埃及侨民代表：\"我们想为祖国福祉发挥自身潜力\" ")
+
+14.12.26 12:51 欧亚经济委员会部长：白俄罗斯是欧亚经济联盟合作链建设的真正推动者 科技/经济
+
+14.12.26 12:38 防止犯罪所得合法化问题法案一读通过 社会/体育
+
+2026 十二月 14, 17:32
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000019_1797258775_50088_big.jpg?w=1200&ssl=1&quality=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
+
+白通社明斯克12月14日电 白通社从白俄罗斯领导人新闻处获悉，白俄罗斯总统亚历山大·卢卡申科14日签署第425号命令，规定以新版表述2022年8月22日第291号《关于提高对外经济活动效率》命令。
+
+该命令扩大了有权获取经营主体外汇合同履行进展信息的利害关系人范围，现在包括银行和国家机关。
+
+修改旨在提高对外经济活动效率、完善外汇监测体系。
+
+命令在正式公布三个月后生效。
+
+订阅我们：
+
+所有新闻
+
+热门新闻
+
+* 1 * 2 * 3
+
+推广文化与塑造国家形象：雷任科夫谈海外白俄罗斯人的重要作用
+
+科恰诺娃解读总统 “人是第一位” 理念如何引领国家发展
+
+捷尔捷利：俄罗斯与乌克兰计划下周在白俄罗斯境内进行大规模交换
+
+白俄罗斯青年柔道选手在埃及比赛中夺得 12 枚奖牌
+
+卢卡申科祝贺白俄罗斯妇女联盟：“国家在巩固家庭制度、维护和平与和谐中的支柱”
+
+因布鲁塞尔破坏性言论，欧盟代表被召见至白俄罗斯外交部
+
+["对此有一切理由"：库尔斯克州州长谈实现对白贸易额10亿美元目标](https://chn.belta.by/economics/view/10-50079-2026/ " \"对此有一切理由\"：库尔斯克州州长谈实现对白贸易额10亿美元目标 ")
+
+力量、团结与对国家的支持：白俄罗斯妇女联盟带来什么
+
+卢卡申科：出访时通过加密通信与报告机制确保对国内局势的控制
+
+接受
+
+拒绝
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75" alt="Image 18: RSS"></div><p align="center"><em>Image 18: RSS</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/alt.png?w=1200&ssl=1&quality=75" alt="Image 19"></div><p align="center"><em>Image 19</em></p>
+
+
+---
+### 谢克列塔前往塞尔维亚使馆吊唁巴里奇爆炸遇难者
+
+*2026-12-14 17:20*
+
+Monday, 14 December 2026
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75" alt="Image 6: Flag"></div><p align="center"><em>Image 6: Flag</em></p>
+
+菜单
+
+显示更多
+
+17:20 谢克列塔前往塞尔维亚使馆吊唁巴里奇爆炸遇难者 政治
+
+17:04 白俄罗斯与阿根廷拟完善合作条约法律框架 政治
+
+16:25 卢卡舍维奇接收纳米比亚、尼日利亚、黎巴嫩三国大使递交的国书副本 政治
+
+15:48 玩脱了：历史学家剖析苏联解体的诱因 社会/体育
+
+15:01 欧亚经济联盟农工综合体合作财政支持机制将于2027年初启动 科技/经济
+
+[14:49 "白俄罗斯石油"今年已开采200万吨石油 科技/经济](https://chn.belta.by/economics/view/200-50082-2026/ " \"白俄罗斯石油\"今年已开采200万吨石油 ")
+
+14:33 白俄罗斯愿向库尔斯克州供应客运、市政和农业机械 科技/经济
+
+14:18 白俄罗斯在欧亚经济联盟国家中粮食自给率最高 科技/经济
+
+[14:05 "对此有一切理由"：库尔斯克州州长谈实现对白贸易额10亿美元目标 科技/经济](https://chn.belta.by/economics/view/10-50079-2026/ " \"对此有一切理由\"：库尔斯克州州长谈实现对白贸易额10亿美元目标 ")
+
+[13:52 国家高级官员将在"我们的孩子"行动期间访问150多家机构 社会/体育](https://chn.belta.by/society/view/150-50078-2026/ " 国家高级官员将在\"我们的孩子\"行动期间访问150多家机构 ")
+
+13:37 库尔斯克州州长提议白俄罗斯解决扩大贸易额的雄心任务 科技/经济
+
+[13:23 议员批准与越南教育合作协议议定书 社会/体育](https://chn.belta.by/society/view/-50076-2026/ " 议员批准与越南教育合作协议议定书
+
+")
+
+[13:09 白俄罗斯驻埃及侨民代表："我们想为祖国福祉发挥自身潜力" 政治](https://chn.belta.by/politics/view/-50075-2026/ " 白俄罗斯驻埃及侨民代表：\"我们想为祖国福祉发挥自身潜力\" ")
+
+12:51 欧亚经济委员会部长：白俄罗斯是欧亚经济联盟合作链建设的真正推动者 科技/经济
+
+12:38 防止犯罪所得合法化问题法案一读通过 社会/体育
+
+12:20 白俄罗斯核电站二号机组开始计划性预防维修 社会/体育
+
+12:01 共和国院下属青年委员会选出新主席 社会/体育
+
+11:42 卢卡申科提议助力库尔斯克州推进区域气化工程 总统
+
+11:32 第七届全白俄罗斯人民大会第二次会议如何更新最高法院和宪法法院组成 社会/体育
+
+11:24 我们会一直支持、鼎力相助：卢卡申科谈及与库尔斯克州的合作发展 总统
+
+11:11 推广文化与塑造国家形象：雷任科夫谈海外白俄罗斯人的重要作用 政治
+
+11:02 卢卡申科就甘肃地震向习近平致慰问电 总统
+
+10:56 值白俄罗斯妇女年，大赦法案二读获得通过 社会/体育
+
+10:43 白俄罗斯在独联体框架下推出新倡议：常驻代表委员会明斯克会议总结 2026 年工作成果 社会/体育
+
+10:05 内务部长解读1996 年护法体系为何濒临承压极限 社会/体育
+
+09:52 科恰诺娃解读总统 “人是第一位” 理念如何引领国家发展 政治
+
+09:37 宪法法院院长解读全白人民代表大会遴选机制的独特之处 社会/体育
+
+09:23 谢尔盖延科：全白人民代表大会是重要平台，每位代表都能为国家发展贡献力量 社会/体育
+
+09:00 独联体常驻代表委员会例会将在明斯克举行 社会/体育
+
+13.12.26
+
+13.12.26 22:10 战略多元化：政治学家谈卢卡申科访问远弧国家的意义 政治
+
+2026 十二月 14, 17:20
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797257871_50087_big.jpg&q=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
+
+白通社明斯克 12 月 14 日电 白通社从白俄罗斯外交部报道。外交部副部长伊戈尔・谢克列塔就塞尔维亚巴里奇居民点爆炸事件遇难者表示慰问。
+
+外交部消息称：“伊戈尔・谢克列塔前往塞尔维亚驻白俄罗斯大使馆，在吊唁簿上留言，悼念巴里奇爆炸事故中大量伤亡人员。”
+
+订阅我们：
+
+[ ](https://chn.belta.by/politics/view/-50075-2026/ " 白俄罗斯驻埃及侨民代表：\"我们想为祖国福祉发挥自身潜力\" ")[白俄罗斯驻埃及侨民代表："我们想为祖国福祉发挥自身潜力"](https://chn.belta.by/politics/view/-50075-2026/ " 白俄罗斯驻埃及侨民代表：\"我们想为祖国福祉发挥自身潜力\" ")
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1797240520_50075_medium.jpg?w=1200&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+
+所有新闻
+
+第七届全白俄罗斯人民大会第二次会议如何更新最高法院和宪法法院组成
+
+白俄罗斯在独联体框架下推出新倡议：常驻代表委员会明斯克会议总结 2026 年工作成果
+
+热门新闻
+
+* 1 * 2 * 3
+
+捷尔捷利：俄罗斯与乌克兰计划下周在白俄罗斯境内进行大规模交换
+
+白俄罗斯青年柔道选手在埃及比赛中夺得 12 枚奖牌
+
+“强领袖为盾护民族，独路径作鉴启西方”西方学界重估白俄罗斯模式与卢卡申科角色
+
+卢卡申科称印度是南亚关键利益方向，最高层访问正在筹备
+
+["对此有一切理由"：库尔斯克州州长谈实现对白贸易额10亿美元目标](https://chn.belta.by/economics/view/10-50079-2026/ " \"对此有一切理由\"：库尔斯克州州长谈实现对白贸易额10亿美元目标 ")
+
+卢卡申科：出访时通过加密通信与报告机制确保对国内局势的控制
+
+推广文化与塑造国家形象：雷任科夫谈海外白俄罗斯人的重要作用
+
+科恰诺娃解读总统 “人是第一位” 理念如何引领国家发展
+
+接受
+
+拒绝
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75" alt="Image 18: RSS"></div><p align="center"><em>Image 18: RSS</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/alt.png?w=1200&ssl=1&quality=75" alt="Image 19"></div><p align="center"><em>Image 19</em></p>
+
+
+---
+### 白俄罗斯与阿根廷拟完善合作条约法律框架
+
+*2026-12-14 17:04*
+
+Monday, 14 December 2026
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75" alt="Image 6: Flag"></div><p align="center"><em>Image 6: Flag</em></p>
+
+菜单
+
+显示更多
+
+17:04 白俄罗斯与阿根廷拟完善合作条约法律框架 政治
+
+16:25 卢卡舍维奇接收纳米比亚、尼日利亚、黎巴嫩三国大使递交的国书副本 政治
+
+15:48 玩脱了：历史学家剖析苏联解体的诱因 社会/体育
+
+15:01 欧亚经济联盟农工综合体合作财政支持机制将于2027年初启动 科技/经济
+
+[14:49 "白俄罗斯石油"今年已开采200万吨石油 科技/经济](https://chn.belta.by/economics/view/200-50082-2026/ " \"白俄罗斯石油\"今年已开采200万吨石油 ")
+
+14:33 白俄罗斯愿向库尔斯克州供应客运、市政和农业机械 科技/经济
+
+14:18 白俄罗斯在欧亚经济联盟国家中粮食自给率最高 科技/经济
+
+[14:05 "对此有一切理由"：库尔斯克州州长谈实现对白贸易额10亿美元目标 科技/经济](https://chn.belta.by/economics/view/10-50079-2026/ " \"对此有一切理由\"：库尔斯克州州长谈实现对白贸易额10亿美元目标 ")
+
+[13:52 国家高级官员将在"我们的孩子"行动期间访问150多家机构 社会/体育](https://chn.belta.by/society/view/150-50078-2026/ " 国家高级官员将在\"我们的孩子\"行动期间访问150多家机构 ")
+
+13:37 库尔斯克州州长提议白俄罗斯解决扩大贸易额的雄心任务 科技/经济
+
+[13:23 议员批准与越南教育合作协议议定书 社会/体育](https://chn.belta.by/society/view/-50076-2026/ " 议员批准与越南教育合作协议议定书
+
+")
+
+[13:09 白俄罗斯驻埃及侨民代表："我们想为祖国福祉发挥自身潜力" 政治](https://chn.belta.by/politics/view/-50075-2026/ " 白俄罗斯驻埃及侨民代表：\"我们想为祖国福祉发挥自身潜力\" ")
+
+12:51 欧亚经济委员会部长：白俄罗斯是欧亚经济联盟合作链建设的真正推动者 科技/经济
+
+12:38 防止犯罪所得合法化问题法案一读通过 社会/体育
+
+12:20 白俄罗斯核电站二号机组开始计划性预防维修 社会/体育
+
+12:01 共和国院下属青年委员会选出新主席 社会/体育
+
+11:42 卢卡申科提议助力库尔斯克州推进区域气化工程 总统
+
+11:32 第七届全白俄罗斯人民大会第二次会议如何更新最高法院和宪法法院组成 社会/体育
+
+11:24 我们会一直支持、鼎力相助：卢卡申科谈及与库尔斯克州的合作发展 总统
+
+11:11 推广文化与塑造国家形象：雷任科夫谈海外白俄罗斯人的重要作用 政治
+
+11:02 卢卡申科就甘肃地震向习近平致慰问电 总统
+
+10:56 值白俄罗斯妇女年，大赦法案二读获得通过 社会/体育
+
+10:43 白俄罗斯在独联体框架下推出新倡议：常驻代表委员会明斯克会议总结 2026 年工作成果 社会/体育
+
+10:05 内务部长解读1996 年护法体系为何濒临承压极限 社会/体育
+
+09:52 科恰诺娃解读总统 “人是第一位” 理念如何引领国家发展 政治
+
+09:37 宪法法院院长解读全白人民代表大会遴选机制的独特之处 社会/体育
+
+09:23 谢尔盖延科：全白人民代表大会是重要平台，每位代表都能为国家发展贡献力量 社会/体育
+
+09:00 独联体常驻代表委员会例会将在明斯克举行 社会/体育
+
+13.12.26
+
+13.12.26 22:10 战略多元化：政治学家谈卢卡申科访问远弧国家的意义 政治
+
+13.12.26 21:59 白俄罗斯对海湾国家有何吸引力？政治学家观点 社会/体育
+
+2026 十二月 14, 17:04
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797257130_50086_big.jpg&q=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
+
+白通社明斯克 12 月 14 日电 白通社从白俄罗斯外交部报道。外交部副部长叶夫根尼・舍斯塔科夫 14 日接收常驻莫斯科、兼驻白俄罗斯的阿根廷特命全权大使恩里克・伊格纳西奥・费雷拉・维埃拉递交的国书副本。
+
+双方就双边议程热点问题交换意见，涵盖两国外交部门协作、完善条约法律基础等内容。
+
+会谈重点探讨了白俄罗斯与阿根廷经贸关系的发展前景。
+
+订阅我们：
+
+[ ](https://chn.belta.by/politics/view/-50075-2026/ " 白俄罗斯驻埃及侨民代表：\"我们想为祖国福祉发挥自身潜力\" ")[白俄罗斯驻埃及侨民代表："我们想为祖国福祉发挥自身潜力"](https://chn.belta.by/politics/view/-50075-2026/ " 白俄罗斯驻埃及侨民代表：\"我们想为祖国福祉发挥自身潜力\" ")
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1797240520_50075_medium.jpg?w=1200&ssl=1&quality=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+
+所有新闻
+
+第七届全白俄罗斯人民大会第二次会议如何更新最高法院和宪法法院组成
+
+白俄罗斯在独联体框架下推出新倡议：常驻代表委员会明斯克会议总结 2026 年工作成果
+
+热门新闻
+
+* 1 * 2 * 3
+
+捷尔捷利：俄罗斯与乌克兰计划下周在白俄罗斯境内进行大规模交换
+
+白俄罗斯青年柔道选手在埃及比赛中夺得 12 枚奖牌
+
+“强领袖为盾护民族，独路径作鉴启西方”西方学界重估白俄罗斯模式与卢卡申科角色
+
+卢卡申科称印度是南亚关键利益方向，最高层访问正在筹备
+
+["对此有一切理由"：库尔斯克州州长谈实现对白贸易额10亿美元目标](https://chn.belta.by/economics/view/10-50079-2026/ " \"对此有一切理由\"：库尔斯克州州长谈实现对白贸易额10亿美元目标 ")
+
+卢卡申科：出访时通过加密通信与报告机制确保对国内局势的控制
+
+推广文化与塑造国家形象：雷任科夫谈海外白俄罗斯人的重要作用
+
+科恰诺娃解读总统 “人是第一位” 理念如何引领国家发展
+
+接受
+
+拒绝
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75" alt="Image 18: RSS"></div><p align="center"><em>Image 18: RSS</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/alt.png?w=1200&ssl=1&quality=75" alt="Image 19"></div><p align="center"><em>Image 19</em></p>
+
+
+---
+### 卢卡舍维奇接收纳米比亚、尼日利亚、黎巴嫩三国大使递交的国书副本
+
+*2026-12-14 16:25*
+
+Monday, 14 December 2026
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75" alt="Image 6: Flag"></div><p align="center"><em>Image 6: Flag</em></p>
+
+菜单
+
+显示更多
+
+17:20 谢克列塔前往塞尔维亚使馆吊唁巴里奇爆炸遇难者 政治
+
+17:04 白俄罗斯与阿根廷拟完善合作条约法律框架 政治
+
+16:25 卢卡舍维奇接收纳米比亚、尼日利亚、黎巴嫩三国大使递交的国书副本 政治
+
+15:48 玩脱了：历史学家剖析苏联解体的诱因 社会/体育
+
+15:01 欧亚经济联盟农工综合体合作财政支持机制将于2027年初启动 科技/经济
+
+[14:49 "白俄罗斯石油"今年已开采200万吨石油 科技/经济](https://chn.belta.by/economics/view/200-50082-2026/ " \"白俄罗斯石油\"今年已开采200万吨石油 ")
+
+14:33 白俄罗斯愿向库尔斯克州供应客运、市政和农业机械 科技/经济
+
+14:18 白俄罗斯在欧亚经济联盟国家中粮食自给率最高 科技/经济
+
+[14:05 "对此有一切理由"：库尔斯克州州长谈实现对白贸易额10亿美元目标 科技/经济](https://chn.belta.by/economics/view/10-50079-2026/ " \"对此有一切理由\"：库尔斯克州州长谈实现对白贸易额10亿美元目标 ")
+
+[13:52 国家高级官员将在"我们的孩子"行动期间访问150多家机构 社会/体育](https://chn.belta.by/society/view/150-50078-2026/ " 国家高级官员将在\"我们的孩子\"行动期间访问150多家机构 ")
+
+13:37 库尔斯克州州长提议白俄罗斯解决扩大贸易额的雄心任务 科技/经济
+
+[13:23 议员批准与越南教育合作协议议定书 社会/体育](https://chn.belta.by/society/view/-50076-2026/ " 议员批准与越南教育合作协议议定书
+
+")
+
+[13:09 白俄罗斯驻埃及侨民代表："我们想为祖国福祉发挥自身潜力" 政治](https://chn.belta.by/politics/view/-50075-2026/ " 白俄罗斯驻埃及侨民代表：\"我们想为祖国福祉发挥自身潜力\" ")
+
+12:51 欧亚经济委员会部长：白俄罗斯是欧亚经济联盟合作链建设的真正推动者 科技/经济
+
+12:38 防止犯罪所得合法化问题法案一读通过 社会/体育
+
+12:20 白俄罗斯核电站二号机组开始计划性预防维修 社会/体育
+
+12:01 共和国院下属青年委员会选出新主席 社会/体育
+
+11:42 卢卡申科提议助力库尔斯克州推进区域气化工程 总统
+
+11:32 第七届全白俄罗斯人民大会第二次会议如何更新最高法院和宪法法院组成 社会/体育
+
+11:24 我们会一直支持、鼎力相助：卢卡申科谈及与库尔斯克州的合作发展 总统
+
+11:11 推广文化与塑造国家形象：雷任科夫谈海外白俄罗斯人的重要作用 政治
+
+11:02 卢卡申科就甘肃地震向习近平致慰问电 总统
+
+10:56 值白俄罗斯妇女年，大赦法案二读获得通过 社会/体育
+
+10:43 白俄罗斯在独联体框架下推出新倡议：常驻代表委员会明斯克会议总结 2026 年工作成果 社会/体育
+
+10:05 内务部长解读1996 年护法体系为何濒临承压极限 社会/体育
+
+09:52 科恰诺娃解读总统 “人是第一位” 理念如何引领国家发展 政治
+
+09:37 宪法法院院长解读全白人民代表大会遴选机制的独特之处 社会/体育
+
+09:23 谢尔盖延科：全白人民代表大会是重要平台，每位代表都能为国家发展贡献力量 社会/体育
+
+09:00 独联体常驻代表委员会例会将在明斯克举行 社会/体育
+
+13.12.26
+
+13.12.26 22:10 战略多元化：政治学家谈卢卡申科访问远弧国家的意义 政治
+
+2026 十二月 14, 16:25
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797254463_50085_big.jpg&q=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
+
+白通社明斯克 12 月 14 日电 白通社援引白俄罗斯外交部报道。外交部第一副部长谢尔盖・卢卡舍维奇于 14 日接收纳米比亚、尼日利亚、黎巴嫩三国驻白俄罗斯特命全权大使的国书副本。
+
+谢尔盖・卢卡舍维奇接收纳米比亚、尼日利亚、黎巴嫩特命全权大使的国书副本，上述大使常驻莫斯科、兼驻白俄罗斯：纳米比亚大使莫妮卡・恩迪利亚维凯・纳尚迪、尼日利亚大使约瑟夫・奥卢索拉・伊吉、黎巴嫩大使巴希尔・阿扎姆。
+
+白方同纳米比亚大使探讨了两国友好关系发展前景，重点围绕经贸合作、农业机械化与粮食安全项目、白俄罗斯农业及矿山设备出口等议题交流。双方确认，有意推动政治对话、完善条约法律基础，并在国际平台开展协作。
+
+谢尔盖・卢卡舍维奇向尼日利亚大使履新表示祝贺，表示白方愿意为其推进双边关系的工作提供协助。双方商议了保持常态化政治对话、完善双边法律条约体系的相关事宜。
+
+白方同黎巴嫩大使就加强政治对话、拓展经贸与人文合作、维持常态化工作联络的可能性交换意见。
+
+订阅我们：
+
+[ ](https://chn.belta.by/politics/view/-50075-2026/ " 白俄罗斯驻埃及侨民代表：\"我们想为祖国福祉发挥自身潜力\" ")[白俄罗斯驻埃及侨民代表："我们想为祖国福祉发挥自身潜力"](https://chn.belta.by/politics/view/-50075-2026/ " 白俄罗斯驻埃及侨民代表：\"我们想为祖国福祉发挥自身潜力\" ")
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1797240520_50075_medium.jpg?w=1200&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+
+所有新闻
+
+第七届全白俄罗斯人民大会第二次会议如何更新最高法院和宪法法院组成
+
+白俄罗斯在独联体框架下推出新倡议：常驻代表委员会明斯克会议总结 2026 年工作成果
+
+热门新闻
+
+* 1 * 2 * 3
+
+捷尔捷利：俄罗斯与乌克兰计划下周在白俄罗斯境内进行大规模交换
+
+白俄罗斯青年柔道选手在埃及比赛中夺得 12 枚奖牌
+
+“强领袖为盾护民族，独路径作鉴启西方”西方学界重估白俄罗斯模式与卢卡申科角色
+
+卢卡申科称印度是南亚关键利益方向，最高层访问正在筹备
+
+["对此有一切理由"：库尔斯克州州长谈实现对白贸易额10亿美元目标](https://chn.belta.by/economics/view/10-50079-2026/ " \"对此有一切理由\"：库尔斯克州州长谈实现对白贸易额10亿美元目标 ")
+
+卢卡申科：出访时通过加密通信与报告机制确保对国内局势的控制
+
+推广文化与塑造国家形象：雷任科夫谈海外白俄罗斯人的重要作用
+
+科恰诺娃解读总统 “人是第一位” 理念如何引领国家发展
+
+接受
+
+拒绝
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75" alt="Image 18: RSS"></div><p align="center"><em>Image 18: RSS</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/alt.png?w=1200&ssl=1&quality=75" alt="Image 19"></div><p align="center"><em>Image 19</em></p>
+
+
+---
+### 玩脱了：历史学家剖析苏联解体的诱因
+
+*2026-12-14 15:48*
+
+Monday, 14 December 2026
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75" alt="Image 6: Flag"></div><p align="center"><em>Image 6: Flag</em></p>
+
+菜单
+
+显示更多
+
+15:48 玩脱了：历史学家剖析苏联解体的诱因 社会/体育
+
+15:01 欧亚经济联盟农工综合体合作财政支持机制将于2027年初启动 科技/经济
+
+[14:49 "白俄罗斯石油"今年已开采200万吨石油 科技/经济](https://chn.belta.by/economics/view/200-50082-2026/ " \"白俄罗斯石油\"今年已开采200万吨石油 ")
+
+14:33 白俄罗斯愿向库尔斯克州供应客运、市政和农业机械 科技/经济
+
+14:18 白俄罗斯在欧亚经济联盟国家中粮食自给率最高 科技/经济
+
+[14:05 "对此有一切理由"：库尔斯克州州长谈实现对白贸易额10亿美元目标 科技/经济](https://chn.belta.by/economics/view/10-50079-2026/ " \"对此有一切理由\"：库尔斯克州州长谈实现对白贸易额10亿美元目标 ")
+
+[13:52 国家高级官员将在"我们的孩子"行动期间访问150多家机构 社会/体育](https://chn.belta.by/society/view/150-50078-2026/ " 国家高级官员将在\"我们的孩子\"行动期间访问150多家机构 ")
+
+13:37 库尔斯克州州长提议白俄罗斯解决扩大贸易额的雄心任务 科技/经济
+
+[13:23 议员批准与越南教育合作协议议定书 社会/体育](https://chn.belta.by/society/view/-50076-2026/ " 议员批准与越南教育合作协议议定书
+
+")
+
+[13:09 白俄罗斯驻埃及侨民代表："我们想为祖国福祉发挥自身潜力" 政治](https://chn.belta.by/politics/view/-50075-2026/ " 白俄罗斯驻埃及侨民代表：\"我们想为祖国福祉发挥自身潜力\" ")
+
+12:51 欧亚经济委员会部长：白俄罗斯是欧亚经济联盟合作链建设的真正推动者 科技/经济
+
+12:38 防止犯罪所得合法化问题法案一读通过 社会/体育
+
+12:20 白俄罗斯核电站二号机组开始计划性预防维修 社会/体育
+
+12:01 共和国院下属青年委员会选出新主席 社会/体育
+
+11:42 卢卡申科提议助力库尔斯克州推进区域气化工程 总统
+
+11:32 第七届全白俄罗斯人民大会第二次会议如何更新最高法院和宪法法院组成 社会/体育
+
+11:24 我们会一直支持、鼎力相助：卢卡申科谈及与库尔斯克州的合作发展 总统
+
+11:11 推广文化与塑造国家形象：雷任科夫谈海外白俄罗斯人的重要作用 政治
+
+11:02 卢卡申科就甘肃地震向习近平致慰问电 总统
+
+10:56 值白俄罗斯妇女年，大赦法案二读获得通过 社会/体育
+
+10:43 白俄罗斯在独联体框架下推出新倡议：常驻代表委员会明斯克会议总结 2026 年工作成果 社会/体育
+
+10:05 内务部长解读1996 年护法体系为何濒临承压极限 社会/体育
+
+09:52 科恰诺娃解读总统 “人是第一位” 理念如何引领国家发展 政治
+
+09:37 宪法法院院长解读全白人民代表大会遴选机制的独特之处 社会/体育
+
+09:23 谢尔盖延科：全白人民代表大会是重要平台，每位代表都能为国家发展贡献力量 社会/体育
+
+09:00 独联体常驻代表委员会例会将在明斯克举行 社会/体育
+
+13.12.26
+
+13.12.26 22:10 战略多元化：政治学家谈卢卡申科访问远弧国家的意义 政治
+
+13.12.26 21:59 白俄罗斯对海湾国家有何吸引力？政治学家观点 社会/体育
+
+13.12.26 21:48 沃尔福维奇：欧盟国家军事化不利于恢复睦邻对话 政治
+
+13.12.26 21:36 白俄罗斯计划到2040年恢复多达30%的受损泥炭地和沼泽 社会/体育
+
+2026 十二月 14, 15:48
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797254028_50084_big.png&q=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
+
+白通社明斯克 12 月 14 日电 白通社报道。在白通社《主题》栏目中，历史学家叶夫根尼・斯皮岑解读了米哈伊尔・戈尔巴乔夫致使苏联解体的一项关键失误。
+
+在回答苏共中央最后一任总书记戈尔巴乔夫行事背后的动因时，叶夫根尼・斯皮岑表示：“很多人都在琢磨这个问题。不少人找不到答案，或者得出很浅显的解读。有人说他早在战争年代就被策反了，但这种说法无从证实。我很难相信，1942 年德国人会长远布局，去拉拢一个 11 岁孩子，指望多年之后由他瓦解苏联。况且 1942 年希特勒还笃定苏联会在战争中战败。”
+
+历史学家说：“戈尔巴乔夫刚上台时，当然不存在瓦解苏联、甚至颠覆苏联社会制度的计划。他只是自视伟大的改革者，最后玩脱了。他没有一套切实可行的方案。他手里仅有一些经济改革的初步储备材料 ，自 1982 年 12 月起，他就加入工作组，筹备苏联大规模经济改革。上台前虽然积累了一些素材，但这些思路很大程度建立在趋同论之上，也就是试图把资本主义经济要素植入苏联社会主义经济体系。”
+
+叶夫根尼・斯皮岑引用苏联经济专家格里戈里・哈宁的研究观点指出：戈尔巴乔夫及其核心圈子最大的问题，就是盲目迷信那些名头响亮的经济学家（通讯院士、院士）。“他们一味追捧这些人的头衔，根本看不懂对方提出的方案。还有一些名气没那么大的经济学者，大多是经济学副博士，一眼就看出这是个陷阱：有人要把早在 19 世纪就已经过时的资本主义经济模式参数搬到苏联经济里，完全是落伍的东西。”
+
+叶夫根尼・斯皮岑认为：“改革本应当在社会主义经济框架内推进。当时全球经济，包括欧美资本主义经济的主流方向，恰恰是强化经济模式中的计划因素，建立类似国家计划委员会的机构，让经济及其主要板块接受计划调控，而不是回到 19 世纪至 20 世纪初那种市场自发无序发展的老路。”
+
+订阅我们：
+
+[ ](https://chn.belta.by/society/view/150-50078-2026/ " 国家高级官员将在\"我们的孩子\"行动期间访问150多家机构 ")[国家高级官员将在"我们的孩子"行动期间访问150多家机构](https://chn.belta.by/society/view/150-50078-2026/ " 国家高级官员将在\"我们的孩子\"行动期间访问150多家机构 ")
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797243238_50078_medium.jpg&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+
+[ ](https://chn.belta.by/society/view/-50076-2026/ " 议员批准与越南教育合作协议议定书
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797241908_50076_medium.jpg&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+
+")[议员批准与越南教育合作协议议定书](https://chn.belta.by/society/view/-50076-2026/ " 议员批准与越南教育合作协议议定书
+
+所有新闻
+
+第七届全白俄罗斯人民大会第二次会议如何更新最高法院和宪法法院组成
+
+白俄罗斯在独联体框架下推出新倡议：常驻代表委员会明斯克会议总结 2026 年工作成果
+
+热门新闻
+
+* 1 * 2 * 3
+
+捷尔捷利：俄罗斯与乌克兰计划下周在白俄罗斯境内进行大规模交换
+
+白俄罗斯青年柔道选手在埃及比赛中夺得 12 枚奖牌
+
+“强领袖为盾护民族，独路径作鉴启西方”西方学界重估白俄罗斯模式与卢卡申科角色
+
+卢卡申科称印度是南亚关键利益方向，最高层访问正在筹备
+
+["对此有一切理由"：库尔斯克州州长谈实现对白贸易额10亿美元目标](https://chn.belta.by/economics/view/10-50079-2026/ " \"对此有一切理由\"：库尔斯克州州长谈实现对白贸易额10亿美元目标 ")
+
+卢卡申科：出访时通过加密通信与报告机制确保对国内局势的控制
+
+推广文化与塑造国家形象：雷任科夫谈海外白俄罗斯人的重要作用
+
+科恰诺娃解读总统 “人是第一位” 理念如何引领国家发展
+
+接受
+
+拒绝
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75" alt="Image 18: RSS"></div><p align="center"><em>Image 18: RSS</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/alt.png?w=1200&ssl=1&quality=75" alt="Image 19"></div><p align="center"><em>Image 19</em></p>
+
+
+---
+### 欧亚经济联盟农工综合体合作财政支持机制将于2027年初启动
+
+*2026-12-14 15:01*
+
+Monday, 14 December 2026
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75" alt="Image 6: Flag"></div><p align="center"><em>Image 6: Flag</em></p>
+
+菜单
+
+显示更多
+
+15:01 欧亚经济联盟农工综合体合作财政支持机制将于2027年初启动 科技/经济
+
+[14:49 "白俄罗斯石油"今年已开采200万吨石油 科技/经济](https://chn.belta.by/economics/view/200-50082-2026/ " \"白俄罗斯石油\"今年已开采200万吨石油 ")
+
+14:33 白俄罗斯愿向库尔斯克州供应客运、市政和农业机械 科技/经济
+
+14:18 白俄罗斯在欧亚经济联盟国家中粮食自给率最高 科技/经济
+
+[14:05 "对此有一切理由"：库尔斯克州州长谈实现对白贸易额10亿美元目标 科技/经济](https://chn.belta.by/economics/view/10-50079-2026/ " \"对此有一切理由\"：库尔斯克州州长谈实现对白贸易额10亿美元目标 ")
+
+[13:52 国家高级官员将在"我们的孩子"行动期间访问150多家机构 社会/体育](https://chn.belta.by/society/view/150-50078-2026/ " 国家高级官员将在\"我们的孩子\"行动期间访问150多家机构 ")
+
+13:37 库尔斯克州州长提议白俄罗斯解决扩大贸易额的雄心任务 科技/经济
+
+[13:23 议员批准与越南教育合作协议议定书 社会/体育](https://chn.belta.by/society/view/-50076-2026/ " 议员批准与越南教育合作协议议定书
+
+")
+
+[13:09 白俄罗斯驻埃及侨民代表："我们想为祖国福祉发挥自身潜力" 政治](https://chn.belta.by/politics/view/-50075-2026/ " 白俄罗斯驻埃及侨民代表：\"我们想为祖国福祉发挥自身潜力\" ")
+
+12:51 欧亚经济委员会部长：白俄罗斯是欧亚经济联盟合作链建设的真正推动者 科技/经济
+
+12:38 防止犯罪所得合法化问题法案一读通过 社会/体育
+
+12:20 白俄罗斯核电站二号机组开始计划性预防维修 社会/体育
+
+12:01 共和国院下属青年委员会选出新主席 社会/体育
+
+11:42 卢卡申科提议助力库尔斯克州推进区域气化工程 总统
+
+11:32 第七届全白俄罗斯人民大会第二次会议如何更新最高法院和宪法法院组成 社会/体育
+
+11:24 我们会一直支持、鼎力相助：卢卡申科谈及与库尔斯克州的合作发展 总统
+
+11:11 推广文化与塑造国家形象：雷任科夫谈海外白俄罗斯人的重要作用 政治
+
+11:02 卢卡申科就甘肃地震向习近平致慰问电 总统
+
+10:56 值白俄罗斯妇女年，大赦法案二读获得通过 社会/体育
+
+10:43 白俄罗斯在独联体框架下推出新倡议：常驻代表委员会明斯克会议总结 2026 年工作成果 社会/体育
+
+10:05 内务部长解读1996 年护法体系为何濒临承压极限 社会/体育
+
+09:52 科恰诺娃解读总统 “人是第一位” 理念如何引领国家发展 政治
+
+09:37 宪法法院院长解读全白人民代表大会遴选机制的独特之处 社会/体育
+
+09:23 谢尔盖延科：全白人民代表大会是重要平台，每位代表都能为国家发展贡献力量 社会/体育
+
+09:00 独联体常驻代表委员会例会将在明斯克举行 社会/体育
+
+13.12.26
+
+13.12.26 22:10 战略多元化：政治学家谈卢卡申科访问远弧国家的意义 政治
+
+13.12.26 21:59 白俄罗斯对海湾国家有何吸引力？政治学家观点 社会/体育
+
+13.12.26 21:48 沃尔福维奇：欧盟国家军事化不利于恢复睦邻对话 政治
+
+13.12.26 21:36 白俄罗斯计划到2040年恢复多达30%的受损泥炭地和沼泽 社会/体育
+
+[13.12.26 21:26 "白俄罗斯林业造纸工业"康采恩：林业产品平均70%用于出口 科技/经济](https://chn.belta.by/economics/view/70-50054-2026/ " \"白俄罗斯林业造纸工业\"康采恩：林业产品平均70%用于出口 ")
+
+2026 十二月 14, 15:01
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1797247843_50083_big.jpg&q=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
+
+白通社莫斯科12月14日电 白通社报道。欧亚经济联盟农工综合体合作财政支持机制将于2027年初开始运作。欧亚经济委员会工业和农工综合体委员（部长）戈阿尔·巴尔谢吉扬在关于欧亚经济联盟国家工业和农工综合体合作的电视连线中通报了这一消息。
+
+戈阿尔·巴尔谢吉扬提醒说，12月10日在莫斯科举行的欧亚政府间理事会会议上批准了农业领域合作项目遴选条例。她表示："到2027年初，我们将准备好启动农业领域的试点项目。实质上，这是农工综合体领域第一项真正的支持措施。我相信，这将为'五国'框架内该方向合作发展开辟新机遇。"
+
+欧亚经济委员会部长说明，目前适用于工业合作项目支持的相同条件也将适用于农工综合体。具体而言，补贴额度等于项目融资所用本国货币的关键（核算）利率（关键利率的100%）；单个项目每年最高补贴额为3.5亿俄罗斯卢布。参与该机制的银行最高利率不应超过关键利率加6.5%的水平。
+
+合作的基本类型也保持不变，如供应材料或机械、提供工程服务和建设服务、向项目投入财产出资。同时，考虑到农工综合体的行业特点，允许通过开展科学研究、租赁土地以及提供农作物和动物种植养殖服务的方式参与。
+
+欧亚经济委员会部长说明，支持将面向四个方向的项目：种子繁育、畜牧业、农业物流和食品加工。
+
+订阅我们：
+
+[ ](https://chn.belta.by/economics/view/200-50082-2026/ " \"白俄罗斯石油\"今年已开采200万吨石油 ")["白俄罗斯石油"今年已开采200万吨石油](https://chn.belta.by/economics/view/200-50082-2026/ " \"白俄罗斯石油\"今年已开采200万吨石油 ")
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1797247279_50082_medium.jpg&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+
+[ ](https://chn.belta.by/economics/view/10-50079-2026/ " \"对此有一切理由\"：库尔斯克州州长谈实现对白贸易额10亿美元目标 ")["对此有一切理由"：库尔斯克州州长谈实现对白贸易额10亿美元目标](https://chn.belta.by/economics/view/10-50079-2026/ " \"对此有一切理由\"：库尔斯克州州长谈实现对白贸易额10亿美元目标 ")
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1797244297_50079_medium.jpg&q=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
+
+所有新闻
+
+第七届全白俄罗斯人民大会第二次会议如何更新最高法院和宪法法院组成
+
+白俄罗斯在独联体框架下推出新倡议：常驻代表委员会明斯克会议总结 2026 年工作成果
+
+热门新闻
+
+* 1 * 2 * 3
+
+捷尔捷利：俄罗斯与乌克兰计划下周在白俄罗斯境内进行大规模交换
+
+白俄罗斯青年柔道选手在埃及比赛中夺得 12 枚奖牌
+
+“强领袖为盾护民族，独路径作鉴启西方”西方学界重估白俄罗斯模式与卢卡申科角色
+
+卢卡申科称印度是南亚关键利益方向，最高层访问正在筹备
+
+["对此有一切理由"：库尔斯克州州长谈实现对白贸易额10亿美元目标](https://chn.belta.by/economics/view/10-50079-2026/ " \"对此有一切理由\"：库尔斯克州州长谈实现对白贸易额10亿美元目标 ")
+
+卢卡申科：出访时通过加密通信与报告机制确保对国内局势的控制
+
+推广文化与塑造国家形象：雷任科夫谈海外白俄罗斯人的重要作用
+
+科恰诺娃解读总统 “人是第一位” 理念如何引领国家发展
+
+接受
+
+拒绝
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75" alt="Image 18: RSS"></div><p align="center"><em>Image 18: RSS</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/alt.png?w=1200&ssl=1&quality=75" alt="Image 19"></div><p align="center"><em>Image 19</em></p>
+
+
+---
+### "白俄罗斯石油"今年已开采200万吨石油
+
+*2026-12-14 14:49*
+
+Monday, 14 December 2026
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75" alt="Image 6: Flag"></div><p align="center"><em>Image 6: Flag</em></p>
+
+菜单
+
+显示更多
+
+17:20 谢克列塔前往塞尔维亚使馆吊唁巴里奇爆炸遇难者 政治
+
+17:04 白俄罗斯与阿根廷拟完善合作条约法律框架 政治
+
+16:25 卢卡舍维奇接收纳米比亚、尼日利亚、黎巴嫩三国大使递交的国书副本 政治
+
+15:48 玩脱了：历史学家剖析苏联解体的诱因 社会/体育
+
+15:01 欧亚经济联盟农工综合体合作财政支持机制将于2027年初启动 科技/经济
+
+[14:49 "白俄罗斯石油"今年已开采200万吨石油 科技/经济](https://chn.belta.by/economics/view/200-50082-2026/ " \"白俄罗斯石油\"今年已开采200万吨石油 ")
+
+14:33 白俄罗斯愿向库尔斯克州供应客运、市政和农业机械 科技/经济
+
+14:18 白俄罗斯在欧亚经济联盟国家中粮食自给率最高 科技/经济
+
+[14:05 "对此有一切理由"：库尔斯克州州长谈实现对白贸易额10亿美元目标 科技/经济](https://chn.belta.by/economics/view/10-50079-2026/ " \"对此有一切理由\"：库尔斯克州州长谈实现对白贸易额10亿美元目标 ")
+
+[13:52 国家高级官员将在"我们的孩子"行动期间访问150多家机构 社会/体育](https://chn.belta.by/society/view/150-50078-2026/ " 国家高级官员将在\"我们的孩子\"行动期间访问150多家机构 ")
+
+13:37 库尔斯克州州长提议白俄罗斯解决扩大贸易额的雄心任务 科技/经济
+
+[13:23 议员批准与越南教育合作协议议定书 社会/体育](https://chn.belta.by/society/view/-50076-2026/ " 议员批准与越南教育合作协议议定书
+
+")
+
+[13:09 白俄罗斯驻埃及侨民代表："我们想为祖国福祉发挥自身潜力" 政治](https://chn.belta.by/politics/view/-50075-2026/ " 白俄罗斯驻埃及侨民代表：\"我们想为祖国福祉发挥自身潜力\" ")
+
+12:51 欧亚经济委员会部长：白俄罗斯是欧亚经济联盟合作链建设的真正推动者 科技/经济
+
+12:38 防止犯罪所得合法化问题法案一读通过 社会/体育
+
+12:20 白俄罗斯核电站二号机组开始计划性预防维修 社会/体育
+
+12:01 共和国院下属青年委员会选出新主席 社会/体育
+
+11:42 卢卡申科提议助力库尔斯克州推进区域气化工程 总统
+
+11:32 第七届全白俄罗斯人民大会第二次会议如何更新最高法院和宪法法院组成 社会/体育
+
+11:24 我们会一直支持、鼎力相助：卢卡申科谈及与库尔斯克州的合作发展 总统
+
+11:11 推广文化与塑造国家形象：雷任科夫谈海外白俄罗斯人的重要作用 政治
+
+11:02 卢卡申科就甘肃地震向习近平致慰问电 总统
+
+10:56 值白俄罗斯妇女年，大赦法案二读获得通过 社会/体育
+
+10:43 白俄罗斯在独联体框架下推出新倡议：常驻代表委员会明斯克会议总结 2026 年工作成果 社会/体育
+
+10:05 内务部长解读1996 年护法体系为何濒临承压极限 社会/体育
+
+09:52 科恰诺娃解读总统 “人是第一位” 理念如何引领国家发展 政治
+
+09:37 宪法法院院长解读全白人民代表大会遴选机制的独特之处 社会/体育
+
+09:23 谢尔盖延科：全白人民代表大会是重要平台，每位代表都能为国家发展贡献力量 社会/体育
+
+09:00 独联体常驻代表委员会例会将在明斯克举行 社会/体育
+
+13.12.26
+
+13.12.26 22:10 战略多元化：政治学家谈卢卡申科访问远弧国家的意义 政治
+
+2026 十二月 14, 14:49
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1797247279_50082_big.jpg?w=1200&ssl=1&quality=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
+
+白通社戈梅利12月14日电 白通社从企业获悉。"白俄罗斯石油"今年已开采200万吨石油。
+
+白俄罗斯石油工人比2025年提前半个月达到这一生产里程碑。
+
+公司强调，到年底预计开采210万吨，这是40多年来的创纪录指标。
+
+"白俄罗斯石油"提醒说，碳氢化合物开采峰值曾达每年近800万吨，出现在1975年，此后由于客观原因，开采进程逐渐放缓。企业介绍："自2013年起，年产量稳定在164.5万吨。2017年开始逐步提高。2024年增至193.8万吨。2025年创下30年纪录，开采200万吨石油。"
+
+积极态势得益于对难采石油的综合工作，白俄罗斯难采石油占全部储量的一半以上。生产数字化，特别是石油开采数字化，发挥了重要作用。
+
+"白俄罗斯石油"生产联合体成立于1966年。该企业从事油田寻找、勘探和开发、钻井、白俄罗斯境内石油和伴生石油气开采，并在其他国家石油领域开展业务。如今，"白俄罗斯石油"拥有超过2.75万名员工。企业有60多种经济活动，从地震勘探到农业。公司是国家充电基础设施发展运营商。在俄罗斯、中国、厄瓜多尔的子公司运作有效。
+
+订阅我们：
+
+[ ](https://chn.belta.by/economics/view/10-50079-2026/ " \"对此有一切理由\"：库尔斯克州州长谈实现对白贸易额10亿美元目标 ")["对此有一切理由"：库尔斯克州州长谈实现对白贸易额10亿美元目标](https://chn.belta.by/economics/view/10-50079-2026/ " \"对此有一切理由\"：库尔斯克州州长谈实现对白贸易额10亿美元目标 ")
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1797244297_50079_medium.jpg&q=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
+
+所有新闻
+
+第七届全白俄罗斯人民大会第二次会议如何更新最高法院和宪法法院组成
+
+白俄罗斯在独联体框架下推出新倡议：常驻代表委员会明斯克会议总结 2026 年工作成果
+
+热门新闻
+
+* 1 * 2 * 3
+
+捷尔捷利：俄罗斯与乌克兰计划下周在白俄罗斯境内进行大规模交换
+
+白俄罗斯青年柔道选手在埃及比赛中夺得 12 枚奖牌
+
+“强领袖为盾护民族，独路径作鉴启西方”西方学界重估白俄罗斯模式与卢卡申科角色
+
+卢卡申科称印度是南亚关键利益方向，最高层访问正在筹备
+
+["对此有一切理由"：库尔斯克州州长谈实现对白贸易额10亿美元目标](https://chn.belta.by/economics/view/10-50079-2026/ " \"对此有一切理由\"：库尔斯克州州长谈实现对白贸易额10亿美元目标 ")
+
+卢卡申科：出访时通过加密通信与报告机制确保对国内局势的控制
+
+推广文化与塑造国家形象：雷任科夫谈海外白俄罗斯人的重要作用
+
+科恰诺娃解读总统 “人是第一位” 理念如何引领国家发展
+
+接受
+
+拒绝
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75" alt="Image 18: RSS"></div><p align="center"><em>Image 18: RSS</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/alt.png?w=1200&ssl=1&quality=75" alt="Image 19"></div><p align="center"><em>Image 19</em></p>
+
+
+---
+### 白俄罗斯愿向库尔斯克州供应客运、市政和农业机械
+
+*2026-12-14 14:33*
+
+Monday, 14 December 2026
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75" alt="Image 9: Flag"></div><p align="center"><em>Image 9: Flag</em></p>
+
+菜单
+
+显示更多
+
+14:33 白俄罗斯愿向库尔斯克州供应客运、市政和农业机械 科技/经济
+
+14:18 白俄罗斯在欧亚经济联盟国家中粮食自给率最高 科技/经济
+
+[14:05 "对此有一切理由"：库尔斯克州州长谈实现对白贸易额10亿美元目标 科技/经济](https://chn.belta.by/economics/view/10-50079-2026/ " \"对此有一切理由\"：库尔斯克州州长谈实现对白贸易额10亿美元目标 ")
+
+[13:52 国家高级官员将在"我们的孩子"行动期间访问150多家机构 社会/体育](https://chn.belta.by/society/view/150-50078-2026/ " 国家高级官员将在\"我们的孩子\"行动期间访问150多家机构 ")
+
+13:37 库尔斯克州州长提议白俄罗斯解决扩大贸易额的雄心任务 科技/经济
+
+[13:23 议员批准与越南教育合作协议议定书 社会/体育](https://chn.belta.by/society/view/-50076-2026/ " 议员批准与越南教育合作协议议定书
+
+")
+
+[13:09 白俄罗斯驻埃及侨民代表："我们想为祖国福祉发挥自身潜力" 政治](https://chn.belta.by/politics/view/-50075-2026/ " 白俄罗斯驻埃及侨民代表：\"我们想为祖国福祉发挥自身潜力\" ")
+
+12:51 欧亚经济委员会部长：白俄罗斯是欧亚经济联盟合作链建设的真正推动者 科技/经济
+
+12:38 防止犯罪所得合法化问题法案一读通过 社会/体育
+
+12:20 白俄罗斯核电站二号机组开始计划性预防维修 社会/体育
+
+12:01 共和国院下属青年委员会选出新主席 社会/体育
+
+11:42 卢卡申科提议助力库尔斯克州推进区域气化工程 总统
+
+11:32 第七届全白俄罗斯人民大会第二次会议如何更新最高法院和宪法法院组成 社会/体育
+
+11:24 我们会一直支持、鼎力相助：卢卡申科谈及与库尔斯克州的合作发展 总统
+
+11:11 推广文化与塑造国家形象：雷任科夫谈海外白俄罗斯人的重要作用 政治
+
+11:02 卢卡申科就甘肃地震向习近平致慰问电 总统
+
+10:56 值白俄罗斯妇女年，大赦法案二读获得通过 社会/体育
+
+10:43 白俄罗斯在独联体框架下推出新倡议：常驻代表委员会明斯克会议总结 2026 年工作成果 社会/体育
+
+10:05 内务部长解读1996 年护法体系为何濒临承压极限 社会/体育
+
+09:52 科恰诺娃解读总统 “人是第一位” 理念如何引领国家发展 政治
+
+09:37 宪法法院院长解读全白人民代表大会遴选机制的独特之处 社会/体育
+
+09:23 谢尔盖延科：全白人民代表大会是重要平台，每位代表都能为国家发展贡献力量 社会/体育
+
+09:00 独联体常驻代表委员会例会将在明斯克举行 社会/体育
+
+13.12.26
+
+13.12.26 22:10 战略多元化：政治学家谈卢卡申科访问远弧国家的意义 政治
+
+13.12.26 21:59 白俄罗斯对海湾国家有何吸引力？政治学家观点 社会/体育
+
+13.12.26 21:48 沃尔福维奇：欧盟国家军事化不利于恢复睦邻对话 政治
+
+13.12.26 21:36 白俄罗斯计划到2040年恢复多达30%的受损泥炭地和沼泽 社会/体育
+
+[13.12.26 21:26 "白俄罗斯林业造纸工业"康采恩：林业产品平均70%用于出口 科技/经济](https://chn.belta.by/economics/view/70-50054-2026/ " \"白俄罗斯林业造纸工业\"康采恩：林业产品平均70%用于出口 ")
+
+[13.12.26 20:58 "白俄罗斯能源"公司介绍电力工作者如何在恶劣天气下消除事故断电 社会/体育](https://chn.belta.by/society/view/-50053-2026/ " \"白俄罗斯能源\"公司介绍电力工作者如何在恶劣天气下消除事故断电 ")
+
+13.12.26 20:38 波洛茨克举办塔里奇业余电影公开竞赛：谁捧走了大奖？社会/体育
+
+2026 十二月 14, 14:33
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1797246382_50081_big.jpg?w=1200&ssl=1&quality=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+
+白通社明斯克12月14日电 白通社报道。白俄罗斯愿充分保障库尔斯克州对客运、市政、农业、应急救援和消防机械的供应。白俄罗斯副总理亚历山大·捷列霍夫在与俄罗斯库尔斯克州州长亚历山大·欣施泰因会晤时作出上述表示。
+
+亚历山大·捷列霍夫表示："库尔斯克州是白俄罗斯最重要的贸易经济伙伴。在我们互动中，特别关注的对象无疑是我分管的建筑领域以及住房和公共事业问题。我们愿继续根据库尔斯克地区的需求建设住房、基础设施和社会设施。我们真诚珍视该地区领导层和居民的高度信任。我们愿继续积极参与落实你们的规划。"
+
+<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/NPET8831_rezultat.jpg?w=1200&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+
+同时，不仅项目设计和建筑组织的服务会有需求，白俄罗斯工业产品也会有需求。副总理指出："包括货运机械、专用电梯设备、电气设备。实际上，就是建设住房及任何其他设施所使用的全部产品品类。"
+
+生产协作方面也形成了良好基础。具体而言，正在研究企业间的联合项目，从库尔斯克"电气机组"公司在明斯克发动机厂发动机基础上制造船舶装置，到"格罗德诺氮肥"与"联盟纺织-ST"公司合作开发新型帘线织物。
+
+农工综合体也是同样有前景的方向。亚历山大·捷列霍夫指出："库尔斯克州仍是白俄罗斯的油菜籽关键供应方。此外，2026年白俄罗斯大幅增加了库尔斯克葵花籽油和猪肉的进口量。反过来，白俄罗斯生产商愿满足库尔斯克农民对化肥、杀虫剂和除草剂，以及种子、兽药、饲料、畜牧用预混料等诸多产品的需求。"
+
+<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/NPET8711_rezultat.jpg?w=1200&ssl=1&quality=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
+
+副总理补充说："发展住房和公共事业基础设施是另一个双方有巨大共同利益的领域。我们明确表示愿意讨论并让白俄罗斯专业组织参与库尔斯克州气化规划的实施以及排水和供水设施建设项目。我们积累了不错的项目储备，也应用了不错的技术，包括白俄罗斯自己培育的技术。"
+
+除经济和贸易外，会晤还讨论了人文方面。亚历山大·捷列霍夫补充说："教育领域互动积极发展。在青年军事爱国主义教育方面，正在实施联合研究项目，这最终有助于巩固双方关系的基础。借此机会我想说，白俄罗斯向所有库尔斯克人敞开大门。因为白俄罗斯是一个拥有有趣历史、丰富传统和美丽自然的国家。白俄罗斯被称为城堡之国，因此邀请你们参观白俄罗斯境内的历史遗迹。"
+
+库尔斯克州州长则指出，与白俄罗斯的互动在各个方向都在发展。具体而言，俄罗斯该地区的儿童在白俄罗斯疗养院休养和治疗。贸易经济合作和扩大贸易额也是关注重点。
+
+<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/NPET8923_rezultat.jpg?w=1200&ssl=1&quality=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
+
+据州长介绍，来到白俄罗斯的有该地区政府代表以及大型商界代表团，包括工业和农业最大企业的负责人。其中既有已经与白俄罗斯积极互动并希望扩大合作的企业，也有刚刚迈出第一步的企业。
+
+亚历山大·欣施泰因宣布："我们所谈的一切，我们都准备立即与所有官员、商界代表共同落实，他们将继续执行双方之间的协议和约定。顺便说一句，今天已经与维捷布斯克州、戈梅利州、格罗德诺州、莫吉廖夫州和明斯克签署了协议。访问期间计划与布列斯特州签署协议。"
+
+<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/NPET8533_1_rezultat.jpg?w=1200&ssl=1&quality=75" alt="Image 15"></div><p align="center"><em>Image 15</em></p>
+
+订阅我们：
+
+[ ](https://chn.belta.by/economics/view/10-50079-2026/ " \"对此有一切理由\"：库尔斯克州州长谈实现对白贸易额10亿美元目标 ")["对此有一切理由"：库尔斯克州州长谈实现对白贸易额10亿美元目标](https://chn.belta.by/economics/view/10-50079-2026/ " \"对此有一切理由\"：库尔斯克州州长谈实现对白贸易额10亿美元目标 ")
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1797244297_50079_medium.jpg&q=75" alt="Image 18"></div><p align="center"><em>Image 18</em></p>
+
+[ ](https://chn.belta.by/economics/view/70-50054-2026/ " \"白俄罗斯林业造纸工业\"康采恩：林业产品平均70%用于出口 ")["白俄罗斯林业造纸工业"康采恩：林业产品平均70%用于出口](https://chn.belta.by/economics/view/70-50054-2026/ " \"白俄罗斯林业造纸工业\"康采恩：林业产品平均70%用于出口 ")
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1797185394_50054_medium.jpg?w=1200&ssl=1&quality=75" alt="Image 21"></div><p align="center"><em>Image 21</em></p>
+
+所有新闻
+
+第七届全白俄罗斯人民大会第二次会议如何更新最高法院和宪法法院组成
+
+白俄罗斯在独联体框架下推出新倡议：常驻代表委员会明斯克会议总结 2026 年工作成果
+
+热门新闻
+
+* 1 * 2 * 3
+
+捷尔捷利：俄罗斯与乌克兰计划下周在白俄罗斯境内进行大规模交换
+
+白俄罗斯青年柔道选手在埃及比赛中夺得 12 枚奖牌
+
+“强领袖为盾护民族，独路径作鉴启西方”西方学界重估白俄罗斯模式与卢卡申科角色
+
+卢卡申科称印度是南亚关键利益方向，最高层访问正在筹备
+
+["对此有一切理由"：库尔斯克州州长谈实现对白贸易额10亿美元目标](https://chn.belta.by/economics/view/10-50079-2026/ " \"对此有一切理由\"：库尔斯克州州长谈实现对白贸易额10亿美元目标 ")
+
+卢卡申科：出访时通过加密通信与报告机制确保对国内局势的控制
+
+推广文化与塑造国家形象：雷任科夫谈海外白俄罗斯人的重要作用
+
+科恰诺娃解读总统 “人是第一位” 理念如何引领国家发展
+
+接受
+
+拒绝
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75" alt="Image 25: RSS"></div><p align="center"><em>Image 25: RSS</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/alt.png?w=1200&ssl=1&quality=75" alt="Image 26"></div><p align="center"><em>Image 26</em></p>
+
+
+---
+### 白俄罗斯在欧亚经济联盟国家中粮食自给率最高
+
+*2026-12-14 14:18*
+
+Monday, 14 December 2026
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75" alt="Image 6: Flag"></div><p align="center"><em>Image 6: Flag</em></p>
+
+菜单
+
+显示更多
+
+16:25 卢卡舍维奇接收纳米比亚、尼日利亚、黎巴嫩三国大使递交的国书副本 政治
+
+15:48 玩脱了：历史学家剖析苏联解体的诱因 社会/体育
+
+15:01 欧亚经济联盟农工综合体合作财政支持机制将于2027年初启动 科技/经济
+
+[14:49 "白俄罗斯石油"今年已开采200万吨石油 科技/经济](https://chn.belta.by/economics/view/200-50082-2026/ " \"白俄罗斯石油\"今年已开采200万吨石油 ")
+
+14:33 白俄罗斯愿向库尔斯克州供应客运、市政和农业机械 科技/经济
+
+14:18 白俄罗斯在欧亚经济联盟国家中粮食自给率最高 科技/经济
+
+[14:05 "对此有一切理由"：库尔斯克州州长谈实现对白贸易额10亿美元目标 科技/经济](https://chn.belta.by/economics/view/10-50079-2026/ " \"对此有一切理由\"：库尔斯克州州长谈实现对白贸易额10亿美元目标 ")
+
+[13:52 国家高级官员将在"我们的孩子"行动期间访问150多家机构 社会/体育](https://chn.belta.by/society/view/150-50078-2026/ " 国家高级官员将在\"我们的孩子\"行动期间访问150多家机构 ")
+
+13:37 库尔斯克州州长提议白俄罗斯解决扩大贸易额的雄心任务 科技/经济
+
+[13:23 议员批准与越南教育合作协议议定书 社会/体育](https://chn.belta.by/society/view/-50076-2026/ " 议员批准与越南教育合作协议议定书
+
+")
+
+[13:09 白俄罗斯驻埃及侨民代表："我们想为祖国福祉发挥自身潜力" 政治](https://chn.belta.by/politics/view/-50075-2026/ " 白俄罗斯驻埃及侨民代表：\"我们想为祖国福祉发挥自身潜力\" ")
+
+12:51 欧亚经济委员会部长：白俄罗斯是欧亚经济联盟合作链建设的真正推动者 科技/经济
+
+12:38 防止犯罪所得合法化问题法案一读通过 社会/体育
+
+12:20 白俄罗斯核电站二号机组开始计划性预防维修 社会/体育
+
+12:01 共和国院下属青年委员会选出新主席 社会/体育
+
+11:42 卢卡申科提议助力库尔斯克州推进区域气化工程 总统
+
+11:32 第七届全白俄罗斯人民大会第二次会议如何更新最高法院和宪法法院组成 社会/体育
+
+11:24 我们会一直支持、鼎力相助：卢卡申科谈及与库尔斯克州的合作发展 总统
+
+11:11 推广文化与塑造国家形象：雷任科夫谈海外白俄罗斯人的重要作用 政治
+
+11:02 卢卡申科就甘肃地震向习近平致慰问电 总统
+
+10:56 值白俄罗斯妇女年，大赦法案二读获得通过 社会/体育
+
+10:43 白俄罗斯在独联体框架下推出新倡议：常驻代表委员会明斯克会议总结 2026 年工作成果 社会/体育
+
+10:05 内务部长解读1996 年护法体系为何濒临承压极限 社会/体育
+
+09:52 科恰诺娃解读总统 “人是第一位” 理念如何引领国家发展 政治
+
+09:37 宪法法院院长解读全白人民代表大会遴选机制的独特之处 社会/体育
+
+09:23 谢尔盖延科：全白人民代表大会是重要平台，每位代表都能为国家发展贡献力量 社会/体育
+
+09:00 独联体常驻代表委员会例会将在明斯克举行 社会/体育
+
+13.12.26
+
+13.12.26 22:10 战略多元化：政治学家谈卢卡申科访问远弧国家的意义 政治
+
+13.12.26 21:59 白俄罗斯对海湾国家有何吸引力？政治学家观点 社会/体育
+
+13.12.26 21:48 沃尔福维奇：欧盟国家军事化不利于恢复睦邻对话 政治
+
+2026 十二月 14, 14:18
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1797244570_50080_big.jpg?w=1200&ssl=1&quality=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
+
+白通社莫斯科12月14日电 白通社报道。白俄罗斯在欧亚经济联盟国家中粮食自给率最高。欧亚经济委员会工业和农工综合体委员（部长）戈阿尔·巴尔谢吉扬在关于欧亚经济联盟国家工业和农工综合体合作的电视连线中作出上述表示。
+
+据欧亚经济委员会部长介绍，目前欧亚经济联盟粮食自给率总体为93%，2026年这一指标应提高到93.7%。她表示："粮食自给率最高的是白俄罗斯，为91.5%，俄罗斯为91.2%。哈萨克斯坦为87%，吉尔吉斯斯坦为77.2%，亚美尼亚为68.3%。同时，通过积极的相互贸易，联盟国家有效互补。"
+
+今年1至8月，欧亚经济联盟农业产值增长2%，达到980亿美元。欧亚经济委员会部长强调："其中，白俄罗斯、俄罗斯和哈萨克斯坦增速领先。"
+
+欧亚经济联盟在粮食、糖、植物油、肉类方面完全依靠自身生产满足内部需求，牛奶、牛肉、土豆和蔬菜也几乎100%自给。对进口水果的依赖正在减少。
+
+戈阿尔·巴尔谢吉扬指出，欧亚经济联盟内部的一定专业分工已经自然形成。她表示："具体而言，白俄罗斯传统上在乳制品行业、蔬菜种植和油菜籽种植方面领先。亚美尼亚以水果和浆果产品著称，哈萨克斯坦以粮食、豆类、油料作物和畜牧业见长。吉尔吉斯斯坦重点发展蔬菜、水果和瓜类作物。俄罗斯是粮食、油料和蔬菜及其他多种农产品最大的生产国。至于严格行政划分角色，一方只生产牛奶，另一方只生产禽肉，我认为这不合适，我们对此不予讨论。"
+
+订阅我们：
+
+[ ](https://chn.belta.by/economics/view/200-50082-2026/ " \"白俄罗斯石油\"今年已开采200万吨石油 ")["白俄罗斯石油"今年已开采200万吨石油](https://chn.belta.by/economics/view/200-50082-2026/ " \"白俄罗斯石油\"今年已开采200万吨石油 ")
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1797247279_50082_medium.jpg&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+
+[ ](https://chn.belta.by/economics/view/10-50079-2026/ " \"对此有一切理由\"：库尔斯克州州长谈实现对白贸易额10亿美元目标 ")["对此有一切理由"：库尔斯克州州长谈实现对白贸易额10亿美元目标](https://chn.belta.by/economics/view/10-50079-2026/ " \"对此有一切理由\"：库尔斯克州州长谈实现对白贸易额10亿美元目标 ")
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1797244297_50079_medium.jpg&q=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
+
+所有新闻
+
+第七届全白俄罗斯人民大会第二次会议如何更新最高法院和宪法法院组成
+
+白俄罗斯在独联体框架下推出新倡议：常驻代表委员会明斯克会议总结 2026 年工作成果
+
+热门新闻
+
+* 1 * 2 * 3
+
+捷尔捷利：俄罗斯与乌克兰计划下周在白俄罗斯境内进行大规模交换
+
+白俄罗斯青年柔道选手在埃及比赛中夺得 12 枚奖牌
+
+“强领袖为盾护民族，独路径作鉴启西方”西方学界重估白俄罗斯模式与卢卡申科角色
+
+卢卡申科称印度是南亚关键利益方向，最高层访问正在筹备
+
+["对此有一切理由"：库尔斯克州州长谈实现对白贸易额10亿美元目标](https://chn.belta.by/economics/view/10-50079-2026/ " \"对此有一切理由\"：库尔斯克州州长谈实现对白贸易额10亿美元目标 ")
+
+卢卡申科：出访时通过加密通信与报告机制确保对国内局势的控制
+
+推广文化与塑造国家形象：雷任科夫谈海外白俄罗斯人的重要作用
+
+科恰诺娃解读总统 “人是第一位” 理念如何引领国家发展
+
+接受
+
+拒绝
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75" alt="Image 18: RSS"></div><p align="center"><em>Image 18: RSS</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/alt.png?w=1200&ssl=1&quality=75" alt="Image 19"></div><p align="center"><em>Image 19</em></p>
+
+
+---
+### "对此有一切理由"：库尔斯克州州长谈实现对白贸易额10亿美元目标
+
+*2026-12-14 14:05*
+
+Monday, 14 December 2026
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75" alt="Image 12: Flag"></div><p align="center"><em>Image 12: Flag</em></p>
+
+菜单
+
+显示更多
+
+16:25 卢卡舍维奇接收纳米比亚、尼日利亚、黎巴嫩三国大使递交的国书副本 政治
+
+15:48 玩脱了：历史学家剖析苏联解体的诱因 社会/体育
+
+15:01 欧亚经济联盟农工综合体合作财政支持机制将于2027年初启动 科技/经济
+
+[14:49 "白俄罗斯石油"今年已开采200万吨石油 科技/经济](https://chn.belta.by/economics/view/200-50082-2026/ " \"白俄罗斯石油\"今年已开采200万吨石油 ")
+
+14:33 白俄罗斯愿向库尔斯克州供应客运、市政和农业机械 科技/经济
+
+14:18 白俄罗斯在欧亚经济联盟国家中粮食自给率最高 科技/经济
+
+[14:05 "对此有一切理由"：库尔斯克州州长谈实现对白贸易额10亿美元目标 科技/经济](https://chn.belta.by/economics/view/10-50079-2026/ " \"对此有一切理由\"：库尔斯克州州长谈实现对白贸易额10亿美元目标 ")
+
+[13:52 国家高级官员将在"我们的孩子"行动期间访问150多家机构 社会/体育](https://chn.belta.by/society/view/150-50078-2026/ " 国家高级官员将在\"我们的孩子\"行动期间访问150多家机构 ")
+
+13:37 库尔斯克州州长提议白俄罗斯解决扩大贸易额的雄心任务 科技/经济
+
+[13:23 议员批准与越南教育合作协议议定书 社会/体育](https://chn.belta.by/society/view/-50076-2026/ " 议员批准与越南教育合作协议议定书
+
+")
+
+[13:09 白俄罗斯驻埃及侨民代表："我们想为祖国福祉发挥自身潜力" 政治](https://chn.belta.by/politics/view/-50075-2026/ " 白俄罗斯驻埃及侨民代表：\"我们想为祖国福祉发挥自身潜力\" ")
+
+12:51 欧亚经济委员会部长：白俄罗斯是欧亚经济联盟合作链建设的真正推动者 科技/经济
+
+12:38 防止犯罪所得合法化问题法案一读通过 社会/体育
+
+12:20 白俄罗斯核电站二号机组开始计划性预防维修 社会/体育
+
+12:01 共和国院下属青年委员会选出新主席 社会/体育
+
+11:42 卢卡申科提议助力库尔斯克州推进区域气化工程 总统
+
+11:32 第七届全白俄罗斯人民大会第二次会议如何更新最高法院和宪法法院组成 社会/体育
+
+11:24 我们会一直支持、鼎力相助：卢卡申科谈及与库尔斯克州的合作发展 总统
+
+11:11 推广文化与塑造国家形象：雷任科夫谈海外白俄罗斯人的重要作用 政治
+
+11:02 卢卡申科就甘肃地震向习近平致慰问电 总统
+
+10:56 值白俄罗斯妇女年，大赦法案二读获得通过 社会/体育
+
+10:43 白俄罗斯在独联体框架下推出新倡议：常驻代表委员会明斯克会议总结 2026 年工作成果 社会/体育
+
+10:05 内务部长解读1996 年护法体系为何濒临承压极限 社会/体育
+
+09:52 科恰诺娃解读总统 “人是第一位” 理念如何引领国家发展 政治
+
+09:37 宪法法院院长解读全白人民代表大会遴选机制的独特之处 社会/体育
+
+09:23 谢尔盖延科：全白人民代表大会是重要平台，每位代表都能为国家发展贡献力量 社会/体育
+
+09:00 独联体常驻代表委员会例会将在明斯克举行 社会/体育
+
+13.12.26
+
+13.12.26 22:10 战略多元化：政治学家谈卢卡申科访问远弧国家的意义 政治
+
+13.12.26 21:59 白俄罗斯对海湾国家有何吸引力？政治学家观点 社会/体育
+
+13.12.26 21:48 沃尔福维奇：欧盟国家军事化不利于恢复睦邻对话 政治
+
+2026 十二月 14, 14:05
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1797244297_50079_big.jpg?w=1200&ssl=1&quality=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
+
+白通社明斯克12月14日电 白通社报道。白俄罗斯与俄罗斯库尔斯克州贸易额进一步增长具备充分理由。俄罗斯该地区州长亚历山大·欣施泰因在与白俄罗斯总统会晤后向记者作出上述表示。
+
+州长表示："我们的贸易额已达到6亿美元。过去四年这一数字增长了好几倍。因此我在总统会晤中（白通社注：在总统会晤中）谈到了前景，作为一个目标，它虽然雄心勃勃，但重要的是为自己设定并为之努力。需要朝着这一指标推进，我们有一切理由这样做。"
+
+<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/GOR_9625-kopija_result.jpg?w=1200&ssl=1&quality=75" alt="Image 15"></div><p align="center"><em>Image 15</em></p>
+
+他指出，目前白俄罗斯与库尔斯克州在工业协作和农业方面正积极发展互动。库尔斯克州许多商界代表来到白俄罗斯，讨论进一步合作前景。
+
+<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/GOR_1270-kopija_result-1.jpg?w=1200&ssl=1&quality=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/MGUK2158_result-1.jpg?w=1200&ssl=1&quality=75" alt="Image 17"></div><p align="center"><em>Image 17</em></p>
+
+据亚历山大·欣施泰因介绍，有优先方向，其中之一是建筑领域。他补充说："我们将非常高兴白方扩大在库尔斯克州的参与。我们即将实施恢复被毁边境地区的大规模计划。但除此之外，今天已经有一些设施，我们很高兴在那里看到白俄罗斯朋友和伙伴。"
+
+例如，他提议白方考虑参与在库尔斯克建设新木偶剧院大楼的项目。建设用地已经选定，设计阶段即将开始。这位俄罗斯地区领导人表示："如果白俄罗斯兄弟参与这个项目，那对所有库尔斯克居民来说确实将非常具有标志性和纪念意义。"
+
+<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/GOR_3128_result-1.jpg?w=1200&ssl=1&quality=75" alt="Image 18"></div><p align="center"><em>Image 18</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/GOR_3268_result-1-2.jpg?w=1200&ssl=1&quality=75" alt="Image 19"></div><p align="center"><em>Image 19</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/MGUK3063-kopija_result.jpg?w=1200&ssl=1&quality=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
+
+该州已通过气化规划，合作伙伴也看到这一领域有很大的合作潜力。
+
+亚历山大·欣施泰因对白方不仅口头、而且实际行动上的帮助和支持表示感谢。他表示："总体而言，没有任何一个活动方向是我们封闭的。相反，我们极其希望扩大合作，欢迎白俄罗斯投资者前来。从这个意义上说，活动空间非常广阔，因为自去年起库尔斯克州全境被赋予自由经济区地位。"
+
+除了落实共同经济潜力，亚历山大·欣施泰因还认为，扩大与白俄罗斯在文化、体育、人文合作以及维护共同历史记忆方面的联系具有巨大前景。
+
+关于文化领域，州长提议考虑在库尔斯克州奥博扬市为白俄罗斯人民诗人雅库布·科拉斯设立纪念碑，他曾在那里任教数年。明年将是这位诗人诞辰145周年。亚历山大·欣施泰因不排除这可以是明斯克独立大街上所立纪念碑的缩小版。
+
+订阅我们：
+
+[ ](https://chn.belta.by/economics/view/200-50082-2026/ " \"白俄罗斯石油\"今年已开采200万吨石油 ")["白俄罗斯石油"今年已开采200万吨石油](https://chn.belta.by/economics/view/200-50082-2026/ " \"白俄罗斯石油\"今年已开采200万吨石油 ")
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1797247279_50082_medium.jpg&q=75" alt="Image 23"></div><p align="center"><em>Image 23</em></p>
+
+所有新闻
+
+第七届全白俄罗斯人民大会第二次会议如何更新最高法院和宪法法院组成
+
+白俄罗斯在独联体框架下推出新倡议：常驻代表委员会明斯克会议总结 2026 年工作成果
+
+热门新闻
+
+* 1 * 2 * 3
+
+捷尔捷利：俄罗斯与乌克兰计划下周在白俄罗斯境内进行大规模交换
+
+白俄罗斯青年柔道选手在埃及比赛中夺得 12 枚奖牌
+
+“强领袖为盾护民族，独路径作鉴启西方”西方学界重估白俄罗斯模式与卢卡申科角色
+
+卢卡申科称印度是南亚关键利益方向，最高层访问正在筹备
+
+["对此有一切理由"：库尔斯克州州长谈实现对白贸易额10亿美元目标](https://chn.belta.by/economics/view/10-50079-2026/ " \"对此有一切理由\"：库尔斯克州州长谈实现对白贸易额10亿美元目标 ")
+
+卢卡申科：出访时通过加密通信与报告机制确保对国内局势的控制
+
+推广文化与塑造国家形象：雷任科夫谈海外白俄罗斯人的重要作用
+
+科恰诺娃解读总统 “人是第一位” 理念如何引领国家发展
+
+接受
+
+拒绝
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75" alt="Image 30: RSS"></div><p align="center"><em>Image 30: RSS</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/alt.png?w=1200&ssl=1&quality=75" alt="Image 31"></div><p align="center"><em>Image 31</em></p>
+
+
+---
+### 国家高级官员将在"我们的孩子"行动期间访问150多家机构
+
+*2026-12-14 13:52*
+
+Monday, 14 December 2026
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75" alt="Image 6: Flag"></div><p align="center"><em>Image 6: Flag</em></p>
+
+菜单
+
+显示更多
+
+[13:52 国家高级官员将在"我们的孩子"行动期间访问150多家机构 社会/体育](https://chn.belta.by/society/view/150-50078-2026/ " 国家高级官员将在\"我们的孩子\"行动期间访问150多家机构 ")
+
+13:37 库尔斯克州州长提议白俄罗斯解决扩大贸易额的雄心任务 科技/经济
+
+[13:23 议员批准与越南教育合作协议议定书 社会/体育](https://chn.belta.by/society/view/-50076-2026/ " 议员批准与越南教育合作协议议定书
+
+")
+
+[13:09 白俄罗斯驻埃及侨民代表："我们想为祖国福祉发挥自身潜力" 政治](https://chn.belta.by/politics/view/-50075-2026/ " 白俄罗斯驻埃及侨民代表：\"我们想为祖国福祉发挥自身潜力\" ")
+
+12:51 欧亚经济委员会部长：白俄罗斯是欧亚经济联盟合作链建设的真正推动者 科技/经济
+
+12:38 防止犯罪所得合法化问题法案一读通过 社会/体育
+
+12:20 白俄罗斯核电站二号机组开始计划性预防维修 社会/体育
+
+12:01 共和国院下属青年委员会选出新主席 社会/体育
+
+11:42 卢卡申科提议助力库尔斯克州推进区域气化工程 总统
+
+11:32 第七届全白俄罗斯人民大会第二次会议如何更新最高法院和宪法法院组成 社会/体育
+
+11:24 我们会一直支持、鼎力相助：卢卡申科谈及与库尔斯克州的合作发展 总统
+
+11:11 推广文化与塑造国家形象：雷任科夫谈海外白俄罗斯人的重要作用 政治
+
+11:02 卢卡申科就甘肃地震向习近平致慰问电 总统
+
+10:56 值白俄罗斯妇女年，大赦法案二读获得通过 社会/体育
+
+10:43 白俄罗斯在独联体框架下推出新倡议：常驻代表委员会明斯克会议总结 2026 年工作成果 社会/体育
+
+10:05 内务部长解读1996 年护法体系为何濒临承压极限 社会/体育
+
+09:52 科恰诺娃解读总统 “人是第一位” 理念如何引领国家发展 政治
+
+09:37 宪法法院院长解读全白人民代表大会遴选机制的独特之处 社会/体育
+
+09:23 谢尔盖延科：全白人民代表大会是重要平台，每位代表都能为国家发展贡献力量 社会/体育
+
+09:00 独联体常驻代表委员会例会将在明斯克举行 社会/体育
+
+13.12.26
+
+13.12.26 22:10 战略多元化：政治学家谈卢卡申科访问远弧国家的意义 政治
+
+13.12.26 21:59 白俄罗斯对海湾国家有何吸引力？政治学家观点 社会/体育
+
+13.12.26 21:48 沃尔福维奇：欧盟国家军事化不利于恢复睦邻对话 政治
+
+13.12.26 21:36 白俄罗斯计划到2040年恢复多达30%的受损泥炭地和沼泽 社会/体育
+
+[13.12.26 21:26 "白俄罗斯林业造纸工业"康采恩：林业产品平均70%用于出口 科技/经济](https://chn.belta.by/economics/view/70-50054-2026/ " \"白俄罗斯林业造纸工业\"康采恩：林业产品平均70%用于出口 ")
+
+[13.12.26 20:58 "白俄罗斯能源"公司介绍电力工作者如何在恶劣天气下消除事故断电 社会/体育](https://chn.belta.by/society/view/-50053-2026/ " \"白俄罗斯能源\"公司介绍电力工作者如何在恶劣天气下消除事故断电 ")
+
+13.12.26 20:38 波洛茨克举办塔里奇业余电影公开竞赛：谁捧走了大奖？社会/体育
+
+[13.12.26 18:57 "我们不各回各的'民族小院'"：斯皮岑谈1991年别洛韦日协议如何被呈现 社会/体育](https://chn.belta.by/society/view/1991-50051-2026/ " \"我们不各回各的'民族小院'\"：斯皮岑谈1991年别洛韦日协议如何被呈现 ")
+
+[13.12.26 18:01 "家庭是最好的教育学校"："布列斯特英雄要塞"纪念综合体主任谈爱国主义 社会/体育](https://chn.belta.by/society/view/-50050-2026/ " \"家庭是最好的教育学校\"：\"布列斯特英雄要塞\"纪念综合体主任谈爱国主义 ")
+
+13.12.26 17:27 莫斯科国际关系学院教授：西方政客如今积极谈论核武器扩散而非裁军 社会/体育
+
+2026 十二月 14, 13:52
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1797243238_50078_big.jpg?w=1200&ssl=1&quality=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
+
+白通社明斯克12月14日电 白通社报道。国家高级官员、共和国国家管理机关负责人、社会组织代表将在"我们的孩子"行动期间访问150多家机构。教育部意识形态、教育工作与青年政策总局教育和社会工作管理局顾问维克托·菲利片科向记者通报了这一消息。
+
+来宾们将带着善行马拉松访问儿童寄宿机构、卫生组织、矫正发展教育和康复中心、教育机构和家庭型儿童福利院。
+
+共和国慈善行动"我们的孩子"将于12月15日至2027年1月14日在白俄罗斯举行。维克托·菲利片科介绍道："该行动在我国已举办超过30年，服务于国家最重要的目标之一，即关爱年轻一代。在新年前夕，孤儿、失去父母照料的儿童以及处于复杂生活境况的孩子们将能够感受到所有热心人士的关注和支持。"
+
+订阅我们：
+
+[ ](https://chn.belta.by/society/view/-50076-2026/ " 议员批准与越南教育合作协议议定书
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797241908_50076_medium.jpg&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+
+")[议员批准与越南教育合作协议议定书](https://chn.belta.by/society/view/-50076-2026/ " 议员批准与越南教育合作协议议定书
+
+所有新闻
+
+第七届全白俄罗斯人民大会第二次会议如何更新最高法院和宪法法院组成
+
+面向 2030 年的战略：第七届全白俄罗斯人民大会第二次会议代表为五年期确定了哪些优先事项
+
+热门新闻
+
+* 1 * 2 * 3
+
+“强领袖为盾护民族，独路径作鉴启西方”西方学界重估白俄罗斯模式与卢卡申科角色
+
+卢卡申科称印度是南亚关键利益方向，最高层访问正在筹备
+
+卢卡申科：出访时通过加密通信与报告机制确保对国内局势的控制
+
+推广文化与塑造国家形象：雷任科夫谈海外白俄罗斯人的重要作用
+
+科恰诺娃解读总统 “人是第一位” 理念如何引领国家发展
+
+捷尔捷利：俄罗斯与乌克兰计划下周在白俄罗斯境内进行大规模交换
+
+白俄罗斯青年柔道选手在埃及比赛中夺得 12 枚奖牌
+
+接受
+
+拒绝
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75" alt="Image 18: RSS"></div><p align="center"><em>Image 18: RSS</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/alt.png?w=1200&ssl=1&quality=75" alt="Image 19"></div><p align="center"><em>Image 19</em></p>
+
+
+---
+### 库尔斯克州州长提议白俄罗斯解决扩大贸易额的雄心任务
+
+*2026-12-14 13:37*
+
+Monday, 14 December 2026
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75" alt="Image 6: Flag"></div><p align="center"><em>Image 6: Flag</em></p>
+
+菜单
+
+显示更多
+
+15:48 玩脱了：历史学家剖析苏联解体的诱因 社会/体育
+
+15:01 欧亚经济联盟农工综合体合作财政支持机制将于2027年初启动 科技/经济
+
+[14:49 "白俄罗斯石油"今年已开采200万吨石油 科技/经济](https://chn.belta.by/economics/view/200-50082-2026/ " \"白俄罗斯石油\"今年已开采200万吨石油 ")
+
+14:33 白俄罗斯愿向库尔斯克州供应客运、市政和农业机械 科技/经济
+
+14:18 白俄罗斯在欧亚经济联盟国家中粮食自给率最高 科技/经济
+
+[14:05 "对此有一切理由"：库尔斯克州州长谈实现对白贸易额10亿美元目标 科技/经济](https://chn.belta.by/economics/view/10-50079-2026/ " \"对此有一切理由\"：库尔斯克州州长谈实现对白贸易额10亿美元目标 ")
+
+[13:52 国家高级官员将在"我们的孩子"行动期间访问150多家机构 社会/体育](https://chn.belta.by/society/view/150-50078-2026/ " 国家高级官员将在\"我们的孩子\"行动期间访问150多家机构 ")
+
+13:37 库尔斯克州州长提议白俄罗斯解决扩大贸易额的雄心任务 科技/经济
+
+[13:23 议员批准与越南教育合作协议议定书 社会/体育](https://chn.belta.by/society/view/-50076-2026/ " 议员批准与越南教育合作协议议定书
+
+")
+
+[13:09 白俄罗斯驻埃及侨民代表："我们想为祖国福祉发挥自身潜力" 政治](https://chn.belta.by/politics/view/-50075-2026/ " 白俄罗斯驻埃及侨民代表：\"我们想为祖国福祉发挥自身潜力\" ")
+
+12:51 欧亚经济委员会部长：白俄罗斯是欧亚经济联盟合作链建设的真正推动者 科技/经济
+
+12:38 防止犯罪所得合法化问题法案一读通过 社会/体育
+
+12:20 白俄罗斯核电站二号机组开始计划性预防维修 社会/体育
+
+12:01 共和国院下属青年委员会选出新主席 社会/体育
+
+11:42 卢卡申科提议助力库尔斯克州推进区域气化工程 总统
+
+11:32 第七届全白俄罗斯人民大会第二次会议如何更新最高法院和宪法法院组成 社会/体育
+
+11:24 我们会一直支持、鼎力相助：卢卡申科谈及与库尔斯克州的合作发展 总统
+
+11:11 推广文化与塑造国家形象：雷任科夫谈海外白俄罗斯人的重要作用 政治
+
+11:02 卢卡申科就甘肃地震向习近平致慰问电 总统
+
+10:56 值白俄罗斯妇女年，大赦法案二读获得通过 社会/体育
+
+10:43 白俄罗斯在独联体框架下推出新倡议：常驻代表委员会明斯克会议总结 2026 年工作成果 社会/体育
+
+10:05 内务部长解读1996 年护法体系为何濒临承压极限 社会/体育
+
+09:52 科恰诺娃解读总统 “人是第一位” 理念如何引领国家发展 政治
+
+09:37 宪法法院院长解读全白人民代表大会遴选机制的独特之处 社会/体育
+
+09:23 谢尔盖延科：全白人民代表大会是重要平台，每位代表都能为国家发展贡献力量 社会/体育
+
+09:00 独联体常驻代表委员会例会将在明斯克举行 社会/体育
+
+13.12.26
+
+13.12.26 22:10 战略多元化：政治学家谈卢卡申科访问远弧国家的意义 政治
+
+13.12.26 21:59 白俄罗斯对海湾国家有何吸引力？政治学家观点 社会/体育
+
+13.12.26 21:48 沃尔福维奇：欧盟国家军事化不利于恢复睦邻对话 政治
+
+13.12.26 21:36 白俄罗斯计划到2040年恢复多达30%的受损泥炭地和沼泽 社会/体育
+
+2026 十二月 14, 13:37
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1797242896_50077_big.jpg?w=1200&ssl=1&quality=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
+
+白通社明斯克12月14日电 白通社报道。俄罗斯库尔斯克州州长亚历山大·欣施泰因认为有可能大幅提升与白俄罗斯的贸易经济合作。他在与白俄罗斯总统亚历山大·卢卡申科会晤时作出上述表示。
+
+首先，这位地区领导人感谢白俄罗斯国家元首邀请他访问该国并提供会晤机会。他指出，随行代表团不仅有州政府代表，还有商界人士和许多企业负责人，包括工业和农业领域的企业。他表示："正是为了扩大我们的联系与合作。"
+
+关于贸易经济合作，去年双边贸易额为6.55亿美元。州长指出，邻近的布良斯克州力争将对白贸易额提升至10亿美元。这一目标此前由白俄罗斯国家元首确定。亚历山大·欣施泰因认为，库尔斯克州的贸易额也可以达到这一指标。他表示："如果我们也能为自己设定这样一个雄心目标，我会非常高兴。不过，这需要我们付出很大努力。"
+
+<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/GOR_9975-kopija_result.jpg?w=1200&ssl=1&quality=75" alt="Image 9"></div><p align="center"><em>Image 9</em></p>
+
+目前，在双边贸易结构中，农业占有很大比重。包括在"共同体"农工控股公司及其位于格罗德诺州"白俄罗斯农业码头"有限责任公司的多作物榨油厂框架内开展的合作。
+
+但州长确信，其他行业也有很大的互动空间。例如，谈到明斯克发动机厂与俄罗斯"电气机组"公司正在实施的联合项目。首批备用电源装置样品已经制造完成。
+
+"电气机组"是俄罗斯最大的备用电源（不同功率发电机）生产商之一。库尔斯克州领导人解释说："这对我们来说是一个非常现实的议题，因为敌方蓄意打击热电厂和变电站。当然，需要为全国各地和地区的各类设施（白通社注：各类设施）提供大量发电机。"
+
+双方还有很大前景的另一个方向是建筑。亚历山大·欣施泰因强调："我们非常希望白俄罗斯建筑商更积极地进入本地区。"他说明，该地区正在实施一项大规模的联邦边境地区恢复计划，还有大量重建和恢复被毁基础设施的工作要做。
+
+州长总体特别感谢白方对库尔斯克州的帮助，包括协助排雷和居民返回该地区。
+
+他表示："白俄罗斯人、白俄罗斯共和国以及您本人在困难时刻向我们伸出了援手。我们的公民通过白俄罗斯返回。交换在白俄罗斯境内进行。我见过那些返回的人（白通社注：返回的人）。他们对白俄罗斯人帮助其回家无比感激。"
+
+亚历山大·欣施泰因在继续谈及亚历山大·卢卡申科提到的家族历史时指出，他的一位祖父确实在库尔斯克弧形地带阵亡，而通过另一位亲属他与白俄罗斯密切相关。他强调："我的第二位祖父来自奥尔沙附近。因此，对我来说，白俄罗斯土地在所有意义上都不陌生。我非常高兴、非常激动地来到这里。"
+
+这位俄罗斯地区领导人总结说："我希望这次以州长身份的首次访问（白通社注：以州长身份）能在各个方向取得重大成果。"
+
+订阅我们：
+
+[ ](https://chn.belta.by/economics/view/200-50082-2026/ " \"白俄罗斯石油\"今年已开采200万吨石油 ")["白俄罗斯石油"今年已开采200万吨石油](https://chn.belta.by/economics/view/200-50082-2026/ " \"白俄罗斯石油\"今年已开采200万吨石油 ")
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1797247279_50082_medium.jpg&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+
+[ ](https://chn.belta.by/economics/view/10-50079-2026/ " \"对此有一切理由\"：库尔斯克州州长谈实现对白贸易额10亿美元目标 ")["对此有一切理由"：库尔斯克州州长谈实现对白贸易额10亿美元目标](https://chn.belta.by/economics/view/10-50079-2026/ " \"对此有一切理由\"：库尔斯克州州长谈实现对白贸易额10亿美元目标 ")
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1797244297_50079_medium.jpg&q=75" alt="Image 15"></div><p align="center"><em>Image 15</em></p>
+
+所有新闻
+
+第七届全白俄罗斯人民大会第二次会议如何更新最高法院和宪法法院组成
+
+白俄罗斯在独联体框架下推出新倡议：常驻代表委员会明斯克会议总结 2026 年工作成果
+
+热门新闻
+
+* 1 * 2 * 3
+
+捷尔捷利：俄罗斯与乌克兰计划下周在白俄罗斯境内进行大规模交换
+
+白俄罗斯青年柔道选手在埃及比赛中夺得 12 枚奖牌
+
+“强领袖为盾护民族，独路径作鉴启西方”西方学界重估白俄罗斯模式与卢卡申科角色
+
+卢卡申科称印度是南亚关键利益方向，最高层访问正在筹备
+
+["对此有一切理由"：库尔斯克州州长谈实现对白贸易额10亿美元目标](https://chn.belta.by/economics/view/10-50079-2026/ " \"对此有一切理由\"：库尔斯克州州长谈实现对白贸易额10亿美元目标 ")
+
+卢卡申科：出访时通过加密通信与报告机制确保对国内局势的控制
+
+推广文化与塑造国家形象：雷任科夫谈海外白俄罗斯人的重要作用
+
+科恰诺娃解读总统 “人是第一位” 理念如何引领国家发展
+
+接受
+
+拒绝
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75" alt="Image 19: RSS"></div><p align="center"><em>Image 19: RSS</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/alt.png?w=1200&ssl=1&quality=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
+
+
+---
+### 卢卡申科祝贺加迪・艾森科特被批准为以色列总理
+
+*2026-12-12 10:22*
+
+Saturday, 12 December 2026
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75" alt="Image 6: Flag"></div><p align="center"><em>Image 6: Flag</em></p>
+
+菜单
+
+显示更多
+
+10:22 卢卡申科祝贺加迪・艾森科特被批准为以色列总理 总统
+
+10:19 白俄罗斯批准电子孕产假病假条使用程序 社会/体育
+
+09:46 卢卡申科：白俄罗斯高度重视巩固与肯尼亚的关系 总统
+
+09:20 卢卡申科祝贺以科兹洛夫命名的明斯克电工技术厂建厂 70 周年 总统
+
+09:00 卢卡申科：白俄罗斯与土库曼斯坦的友好关系继续富有成效地发展 总统
+
+11.12.26
+
+11.12.26 22:00 卢卡申科签署 2027 年主要预算税收文件 总统
+
+11.12.26 21:42 国防部长说明白俄罗斯特种作战部队改组为空降突击部队的原因 社会/体育
+
+11.12.26 21:21 捷尔捷利：俄罗斯与乌克兰计划下周在白俄罗斯境内进行大规模交换 社会/体育
+
+11.12.26 21:04 卢卡申科批准与俄罗斯关于两国军队后勤和医疗保障的协定草案 总统
+
+11.12.26 20:44 白俄罗斯与乌兹别克斯坦准备发展航空和公路货运合作 科技/经济
+
+11.12.26 20:27 卢卡申科签署批准与朝鲜、俄罗斯、独联体和乌兹别克斯坦国际条约的法律 总统
+
+11.12.26 19:58 卢卡申科批准两项独联体国际条约草案 总统
+
+11.12.26 19:35 斯克州 28 名妇女被授予母亲勋章 总统
+
+11.12.26 19:20 联盟交通：白俄罗斯与俄罗斯如何发展地铁和铁路运输领域协作 科技/经济
+
+11.12.26 18:37 想用战争吓唬民众: 卢卡申科谈西方关于白俄罗斯和俄罗斯 “威胁” 的言论 总统
+
+11.12.26 18:25 卢卡申科：欧盟可以给乌克兰输血，但战争不只是、也不主要是武器 总统
+
+11.12.26 18:00 东方学家谈伊朗冲突中应顾及哪个“灰衣主教” 社会/体育
+
+11.12.26 17:49 美国想要和平吗？卢卡申科对此表示怀疑，但肯定了特朗普 总统
+
+11.12.26 17:42 我们的政策是同所有人对话：卢卡申科谈白俄罗斯与立陶宛外交部代表接触 总统
+
+11.12.26 17:32 戴牙套前需要拔智齿吗？正畸医生解释 社会/体育
+
+11.12.26 17:01 卢卡申科总统支持国家银行外汇监管提议 科技/经济
+
+11.12.26 17:00 卢卡申科：明斯克外科、移植和血液学科学实用中心的成就闻名世界 总统
+
+11.12.26 16:44 卢卡申科披露未来出访计划：非洲、印度等国在列 总统
+
+11.12.26 16:38 卢卡申科谈是否满意“明斯克迪纳摩”本赛季表现 总统
+
+11.12.26 16:31 国家安全专家：欧洲无意开展和平对话，手中另备“替代方案” 社会/体育
+
+11.12.26 16:00 中白工业园开发公司注册资本将增加5500万美元 科技/经济
+
+11.12.26 15:52 卢卡申科给民众的理财建议：千万别把钱藏起来 总统
+
+11.12.26 15:38 卢卡申科评“马克龙-伯纳姆密谈”文本新意：“问题在于本质，其中有何新鲜内容？” 总统
+
+11.12.26 15:24 卢卡申科谈粮食过境白俄罗斯的可能性：“只要不损害俄罗斯利益，我们会做” 总统
+
+11.12.26 15:14 卢卡申科：出访时通过加密通信与报告机制确保对国内局势的控制 总统
+
+2026 十二月 12, 10:22
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000019_1797060216_50019_big.jpg?w=1200&ssl=1&quality=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
+
+白通社明斯克 12 月 12 日电 白通社从白俄罗斯领导人新闻处报道。白俄罗斯总统亚历山大・卢卡申科祝贺加迪・艾森科特被批准为以色列总理。
+
+贺词中说：“您是在国家和整个地区的艰难时期，开始履行这一负责任的使命。”
+
+国家元首表示相信，加迪・艾森科特的社会政治、军事和人生阅历，他的勇气和坚毅，将有助于以色列顺利完成面临的各项任务。
+
+总统强调：“我坚信，扩大政治、经贸和文化人文领域的合作，符合白俄罗斯和以色列的利益，并将增进两国人民的福祉。”
+
+亚历山大・卢卡申科祝加迪・艾森科特身体健康、精力充沛、有力量实现所有计划，祝以色列居民和平、繁荣。
+
+订阅我们：
+
+所有新闻
+
+卢卡申科预测：2026年白俄罗斯GDP将实现可观增长
+
+热门新闻
+
+* 1 * 2 * 3
+
+图尔钦：独联体国家共同文化密码为形成共同电影市场奠定基础
+
+莫霍尔在中国论坛发言：信息碎片化时代，媒体应助公众重拾方向感
+
+卢卡申科：出访时通过加密通信与报告机制确保对国内局势的控制
+
+捷尔捷利：俄罗斯与乌克兰计划下周在白俄罗斯境内进行大规模交换
+
+“强领袖为盾护民族，独路径作鉴启西方”西方学界重估白俄罗斯模式与卢卡申科角色
+
+卢卡申科称印度是南亚关键利益方向，最高层访问正在筹备
+
+卢卡申科主持专题会议，讨论扩大外汇合同信息查询权限
+
+接受
+
+拒绝
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75" alt="Image 18: RSS"></div><p align="center"><em>Image 18: RSS</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/alt.png?w=1200&ssl=1&quality=75" alt="Image 19"></div><p align="center"><em>Image 19</em></p>
+
+
+---
+### 推广文化与塑造国家形象：雷任科夫谈海外白俄罗斯人的重要作用
+
+*2026-12-14 11:11*
+
+Monday, 14 December 2026
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75" alt="Image 6: Flag"></div><p align="center"><em>Image 6: Flag</em></p>
+
+菜单
+
+显示更多
+
+11:11 推广文化与塑造国家形象：雷任科夫谈海外白俄罗斯人的重要作用 政治
+
+11:02 卢卡申科就甘肃地震向习近平致慰问电 总统
+
+10:56 值白俄罗斯妇女年，大赦法案二读获得通过 社会/体育
+
+10:43 白俄罗斯在独联体框架下推出新倡议：常驻代表委员会明斯克会议总结 2026 年工作成果 社会/体育
+
+10:05 内务部长解读1996 年护法体系为何濒临承压极限 社会/体育
+
+09:52 科恰诺娃解读总统 “人是第一位” 理念如何引领国家发展 政治
+
+09:37 宪法法院院长解读全白人民代表大会遴选机制的独特之处 社会/体育
+
+09:23 谢尔盖延科：全白人民代表大会是重要平台，每位代表都能为国家发展贡献力量 社会/体育
+
+09:00 独联体常驻代表委员会例会将在明斯克举行 社会/体育
+
+13.12.26
+
+13.12.26 22:10 战略多元化：政治学家谈卢卡申科访问远弧国家的意义 政治
+
+13.12.26 21:59 白俄罗斯对海湾国家有何吸引力？政治学家观点 社会/体育
+
+13.12.26 21:48 沃尔福维奇：欧盟国家军事化不利于恢复睦邻对话 政治
+
+13.12.26 21:36 白俄罗斯计划到2040年恢复多达30%的受损泥炭地和沼泽 社会/体育
+
+[13.12.26 21:26 "白俄罗斯林业造纸工业"康采恩：林业产品平均70%用于出口 科技/经济](https://chn.belta.by/economics/view/70-50054-2026/ " \"白俄罗斯林业造纸工业\"康采恩：林业产品平均70%用于出口 ")
+
+[13.12.26 20:58 "白俄罗斯能源"公司介绍电力工作者如何在恶劣天气下消除事故断电 社会/体育](https://chn.belta.by/society/view/-50053-2026/ " \"白俄罗斯能源\"公司介绍电力工作者如何在恶劣天气下消除事故断电 ")
+
+13.12.26 20:38 波洛茨克举办塔里奇业余电影公开竞赛：谁捧走了大奖？社会/体育
+
+[13.12.26 18:57 "我们不各回各的'民族小院'"：斯皮岑谈1991年别洛韦日协议如何被呈现 社会/体育](https://chn.belta.by/society/view/1991-50051-2026/ " \"我们不各回各的'民族小院'\"：斯皮岑谈1991年别洛韦日协议如何被呈现 ")
+
+[13.12.26 18:01 "家庭是最好的教育学校"："布列斯特英雄要塞"纪念综合体主任谈爱国主义 社会/体育](https://chn.belta.by/society/view/-50050-2026/ " \"家庭是最好的教育学校\"：\"布列斯特英雄要塞\"纪念综合体主任谈爱国主义 ")
+
+13.12.26 17:27 莫斯科国际关系学院教授：西方政客如今积极谈论核武器扩散而非裁军 社会/体育
+
+13.12.26 17:00 总统视察与特别嘱托：布列斯特要塞“边境岛”如何向游客敞开大门 社会/体育
+
+13.12.26 16:22 滑雪运动员托鲁巴罗娃在哈萨克斯坦东欧杯分站赛夺得两枚铜牌 社会/体育
+
+13.12.26 16:01 历史学家：乌克兰国家体制的建立始于全面违反法律 社会/体育
+
+13.12.26 15:47 自由式滑雪运动员皮利片科和杰鲁戈在欧洲杯芬兰站获奖 社会/体育
+
+13.12.26 15:12 总统工作周报：水事峰会谋共识，阿联酋合作拓新路，外访文集鉴征程，预算审议定全局 总统
+
+13.12.26 15:00 莫吉廖夫话剧院院长：年接待观众逾6.5万，文化旅游成新增长点 社会/体育
+
+13.12.26 14:31 白俄罗斯女网球选手夺得埃及国际网联双打冠军 社会/体育
+
+13.12.26 14:01 “林间湖泊”疗养院更新医疗基础并开设皮肤病治疗 社会/体育
+
+13.12.26 13:33 伊利亚·普罗塔斯进球并当选“华盛顿”获胜比赛第二明星 社会/体育
+
+13.12.26 13:02 紧急情况部工作人员帮助被困雪路司机 社会/体育
+
+13.12.26 12:30 白俄罗斯组合未进入乌法俄罗斯冬季两项杯单混合接力前十 社会/体育
+
+2026 十二月 14, 11:11
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1797235616_50067_big.jpg?w=1200&ssl=1&quality=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
+
+白通社明斯克12月14日电 白通社报道。白俄罗斯侨民在海外推广国家文化、塑造国家形象。外交部长马克西姆·雷任科夫在白俄罗斯外交部海外白俄罗斯人事务协商委员会会议上作出上述表示。
+
+这位部长感谢委员会成员尽管面临一些国家政策造成的交通和其他障碍，仍能来到明斯克讨论过去一年的共同工作。马克西姆·雷任科夫表示："我们将尽一切努力，不仅为你们，也为你们所代表国家的公民，简化与祖国的联系。在与外国伙伴的所有谈判中，都提出了简化签证手续、开通新航空航线、防止陆路交通关闭的问题。但一些政客野心膨胀，有时作出的决定完全不符合睦邻逻辑。"
+
+白俄罗斯外交部门负责人积极评价海外白俄罗斯侨民组织的工作。在外交部支持下，举办了60多场活动，纪念白俄罗斯历史上的重大事件：独立日、民族团结日、胜利日等。这位部长强调："所有这些活动一方面有助于保存记忆，另一方面有助于维护关于我国外交政策和平、非常友善、友好、睦邻性质的叙事。"
+
+他还补充说，白俄罗斯侨民以此方式为总统、外交部和各部委在国际舞台上定位白俄罗斯所作的努力提供了极大支持。此外，在举办的活动中，高度重视推广白俄罗斯人民的精神和物质遗产。
+
+白俄罗斯共和国外交部海外白俄罗斯人事务协商委员会第11次会议正在明斯克举行。该委员会是一个合议机构，参与者协商加强国家与海外白俄罗斯人伙伴关系的共同步骤。
+
+订阅我们：
+
+所有新闻
+
+面向 2030 年的战略：第七届全白俄罗斯人民大会第二次会议代表为五年期确定了哪些优先事项
+
+白俄罗斯在独联体框架下推出新倡议：常驻代表委员会明斯克会议总结 2026 年工作成果
+
+热门新闻
+
+* 1 * 2 * 3
+
+卢卡申科称印度是南亚关键利益方向，最高层访问正在筹备
+
+卢卡申科主持专题会议，讨论扩大外汇合同信息查询权限
+
+图尔钦：独联体国家共同文化密码为形成共同电影市场奠定基础
+
+卢卡申科：出访时通过加密通信与报告机制确保对国内局势的控制
+
+推广文化与塑造国家形象：雷任科夫谈海外白俄罗斯人的重要作用
+
+科恰诺娃解读总统 “人是第一位” 理念如何引领国家发展
+
+捷尔捷利：俄罗斯与乌克兰计划下周在白俄罗斯境内进行大规模交换
+
+白俄罗斯青年柔道选手在埃及比赛中夺得 12 枚奖牌
+
+“强领袖为盾护民族，独路径作鉴启西方”西方学界重估白俄罗斯模式与卢卡申科角色
+
+接受
+
+拒绝
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75" alt="Image 18: RSS"></div><p align="center"><em>Image 18: RSS</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/alt.png?w=1200&ssl=1&quality=75" alt="Image 19"></div><p align="center"><em>Image 19</em></p>
+
+
+---
+### 科恰诺娃解读总统 “人是第一位” 理念如何引领国家发展
+
+*2026-12-14 09:52*
+
+Monday, 14 December 2026
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75" alt="Image 6: Flag"></div><p align="center"><em>Image 6: Flag</em></p>
+
+菜单
+
+显示更多
+
+[13:09 白俄罗斯驻埃及侨民代表："我们想为祖国福祉发挥自身潜力" 政治](https://chn.belta.by/politics/view/-50075-2026/ " 白俄罗斯驻埃及侨民代表：\"我们想为祖国福祉发挥自身潜力\" ")
+
+12:51 欧亚经济委员会部长：白俄罗斯是欧亚经济联盟合作链建设的真正推动者 科技/经济
+
+12:38 防止犯罪所得合法化问题法案一读通过 社会/体育
+
+12:20 白俄罗斯核电站二号机组开始计划性预防维修 社会/体育
+
+12:01 共和国院下属青年委员会选出新主席 社会/体育
+
+11:42 卢卡申科提议助力库尔斯克州推进区域气化工程 总统
+
+11:32 第七届全白俄罗斯人民大会第二次会议如何更新最高法院和宪法法院组成 社会/体育
+
+11:24 我们会一直支持、鼎力相助：卢卡申科谈及与库尔斯克州的合作发展 总统
+
+11:11 推广文化与塑造国家形象：雷任科夫谈海外白俄罗斯人的重要作用 政治
+
+11:02 卢卡申科就甘肃地震向习近平致慰问电 总统
+
+10:56 值白俄罗斯妇女年，大赦法案二读获得通过 社会/体育
+
+10:43 白俄罗斯在独联体框架下推出新倡议：常驻代表委员会明斯克会议总结 2026 年工作成果 社会/体育
+
+10:05 内务部长解读1996 年护法体系为何濒临承压极限 社会/体育
+
+09:52 科恰诺娃解读总统 “人是第一位” 理念如何引领国家发展 政治
+
+09:37 宪法法院院长解读全白人民代表大会遴选机制的独特之处 社会/体育
+
+09:23 谢尔盖延科：全白人民代表大会是重要平台，每位代表都能为国家发展贡献力量 社会/体育
+
+09:00 独联体常驻代表委员会例会将在明斯克举行 社会/体育
+
+13.12.26
+
+13.12.26 22:10 战略多元化：政治学家谈卢卡申科访问远弧国家的意义 政治
+
+13.12.26 21:59 白俄罗斯对海湾国家有何吸引力？政治学家观点 社会/体育
+
+13.12.26 21:48 沃尔福维奇：欧盟国家军事化不利于恢复睦邻对话 政治
+
+13.12.26 21:36 白俄罗斯计划到2040年恢复多达30%的受损泥炭地和沼泽 社会/体育
+
+[13.12.26 21:26 "白俄罗斯林业造纸工业"康采恩：林业产品平均70%用于出口 科技/经济](https://chn.belta.by/economics/view/70-50054-2026/ " \"白俄罗斯林业造纸工业\"康采恩：林业产品平均70%用于出口 ")
+
+[13.12.26 20:58 "白俄罗斯能源"公司介绍电力工作者如何在恶劣天气下消除事故断电 社会/体育](https://chn.belta.by/society/view/-50053-2026/ " \"白俄罗斯能源\"公司介绍电力工作者如何在恶劣天气下消除事故断电 ")
+
+13.12.26 20:38 波洛茨克举办塔里奇业余电影公开竞赛：谁捧走了大奖？社会/体育
+
+[13.12.26 18:57 "我们不各回各的'民族小院'"：斯皮岑谈1991年别洛韦日协议如何被呈现 社会/体育](https://chn.belta.by/society/view/1991-50051-2026/ " \"我们不各回各的'民族小院'\"：斯皮岑谈1991年别洛韦日协议如何被呈现 ")
+
+[13.12.26 18:01 "家庭是最好的教育学校"："布列斯特英雄要塞"纪念综合体主任谈爱国主义 社会/体育](https://chn.belta.by/society/view/-50050-2026/ " \"家庭是最好的教育学校\"：\"布列斯特英雄要塞\"纪念综合体主任谈爱国主义 ")
+
+13.12.26 17:27 莫斯科国际关系学院教授：西方政客如今积极谈论核武器扩散而非裁军 社会/体育
+
+13.12.26 17:00 总统视察与特别嘱托：布列斯特要塞“边境岛”如何向游客敞开大门 社会/体育
+
+13.12.26 16:22 滑雪运动员托鲁巴罗娃在哈萨克斯坦东欧杯分站赛夺得两枚铜牌 社会/体育
+
+13.12.26 16:01 历史学家：乌克兰国家体制的建立始于全面违反法律 社会/体育
+
+2026 十二月 14, 09:52
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1797230593_50062_big.jpg?w=1200&ssl=1&quality=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
+
+白通社明斯克 12 月 14 日电 白通社报道。共和国院主席娜塔莉亚・科恰诺娃在国家电视一台节目中谈及全白人民代表大会的意义时表示，白俄罗斯总统亚历山大・卢卡申科一贯强调，人是最重要的，凡事要听取民众意见，遵循这一理念主导着国家发展。
+
+谈及 2020 年相关事件，娜塔莉亚・科恰诺娃指出，当年白俄罗斯遭遇企图分裂国家的冲击，这类风险任何国家都有可能面对。她说：“但在我国，这一图谋没能得逞，原因很简单：我们有一位无论在何种情况下，都绝不会背弃人民和国家的领导人。”
+
+在阐述全白人民代表大会的意义时，共和国院主席表示：“总统常说，最重要的是人民，要多和人民商量。正因为如此，我们才有今天的成果，才有这样的国家。”
+
+订阅我们：
+
+[ ](https://chn.belta.by/politics/view/-50075-2026/ " 白俄罗斯驻埃及侨民代表：\"我们想为祖国福祉发挥自身潜力\" ")[白俄罗斯驻埃及侨民代表："我们想为祖国福祉发挥自身潜力"](https://chn.belta.by/politics/view/-50075-2026/ " 白俄罗斯驻埃及侨民代表：\"我们想为祖国福祉发挥自身潜力\" ")
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1797240520_50075_medium.jpg?w=1200&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+
+所有新闻
+
+第七届全白俄罗斯人民大会第二次会议如何更新最高法院和宪法法院组成
+
+面向 2030 年的战略：第七届全白俄罗斯人民大会第二次会议代表为五年期确定了哪些优先事项
+
+热门新闻
+
+* 1 * 2 * 3
+
+“强领袖为盾护民族，独路径作鉴启西方”西方学界重估白俄罗斯模式与卢卡申科角色
+
+卢卡申科称印度是南亚关键利益方向，最高层访问正在筹备
+
+卢卡申科：出访时通过加密通信与报告机制确保对国内局势的控制
+
+推广文化与塑造国家形象：雷任科夫谈海外白俄罗斯人的重要作用
+
+科恰诺娃解读总统 “人是第一位” 理念如何引领国家发展
+
+捷尔捷利：俄罗斯与乌克兰计划下周在白俄罗斯境内进行大规模交换
+
+白俄罗斯青年柔道选手在埃及比赛中夺得 12 枚奖牌
+
+接受
+
+拒绝
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75" alt="Image 18: RSS"></div><p align="center"><em>Image 18: RSS</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/alt.png?w=1200&ssl=1&quality=75" alt="Image 19"></div><p align="center"><em>Image 19</em></p>
+
+
+---
+### 捷尔捷利：俄罗斯与乌克兰计划下周在白俄罗斯境内进行大规模交换
+
+*2026-12-11 21:21*
+
+Saturday, 12 December 2026
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75" alt="Image 6: Flag"></div><p align="center"><em>Image 6: Flag</em></p>
+
+菜单
+
+显示更多
+
+09:20 卢卡申科祝贺以科兹洛夫命名的明斯克电工技术厂建厂 70 周年 总统
+
+09:00 卢卡申科：白俄罗斯与土库曼斯坦的友好关系继续富有成效地发展 总统
+
+11.12.26
+
+11.12.26 21:42 国防部长说明白俄罗斯特种作战部队改组为空降突击部队的原因 社会/体育
+
+11.12.26 21:21 捷尔捷利：俄罗斯与乌克兰计划下周在白俄罗斯境内进行大规模交换 社会/体育
+
+11.12.26 21:04 卢卡申科批准与俄罗斯关于两国军队后勤和医疗保障的协定草案 总统
+
+11.12.26 20:44 白俄罗斯与乌兹别克斯坦准备发展航空和公路货运合作 科技/经济
+
+11.12.26 20:27 卢卡申科签署批准与朝鲜、俄罗斯、独联体和乌兹别克斯坦国际条约的法律 总统
+
+11.12.26 19:58 卢卡申科批准两项独联体国际条约草案 总统
+
+11.12.26 19:35 斯克州 28 名妇女被授予母亲勋章 总统
+
+11.12.26 19:20 联盟交通：白俄罗斯与俄罗斯如何发展地铁和铁路运输领域协作 科技/经济
+
+11.12.26 18:37 想用战争吓唬民众: 卢卡申科谈西方关于白俄罗斯和俄罗斯 “威胁” 的言论 总统
+
+11.12.26 18:25 卢卡申科：欧盟可以给乌克兰输血，但战争不只是、也不主要是武器 总统
+
+11.12.26 18:00 东方学家谈伊朗冲突中应顾及哪个“灰衣主教” 社会/体育
+
+11.12.26 17:49 美国想要和平吗？卢卡申科对此表示怀疑，但肯定了特朗普 总统
+
+11.12.26 17:42 我们的政策是同所有人对话：卢卡申科谈白俄罗斯与立陶宛外交部代表接触 总统
+
+11.12.26 17:32 戴牙套前需要拔智齿吗？正畸医生解释 社会/体育
+
+11.12.26 17:01 卢卡申科总统支持国家银行外汇监管提议 科技/经济
+
+11.12.26 17:00 卢卡申科：明斯克外科、移植和血液学科学实用中心的成就闻名世界 总统
+
+11.12.26 16:44 卢卡申科披露未来出访计划：非洲、印度等国在列 总统
+
+11.12.26 16:38 卢卡申科谈是否满意“明斯克迪纳摩”本赛季表现 总统
+
+11.12.26 16:31 国家安全专家：欧洲无意开展和平对话，手中另备“替代方案” 社会/体育
+
+11.12.26 16:00 中白工业园开发公司注册资本将增加5500万美元 科技/经济
+
+11.12.26 15:52 卢卡申科给民众的理财建议：千万别把钱藏起来 总统
+
+11.12.26 15:38 卢卡申科评“马克龙-伯纳姆密谈”文本新意：“问题在于本质，其中有何新鲜内容？” 总统
+
+11.12.26 15:24 卢卡申科谈粮食过境白俄罗斯的可能性：“只要不损害俄罗斯利益，我们会做” 总统
+
+11.12.26 15:14 卢卡申科：出访时通过加密通信与报告机制确保对国内局势的控制 总统
+
+11.12.26 15:07 卢卡申科谈对南方国家休假的看法：“我是冬天的人” 总统
+
+11.12.26 15:00 政治学家格沃尔吉扬解析中东动荡策源地：南高加索局势“极度紧张” 社会/体育
+
+11.12.26 15:00 卢卡申科称关于其海外藏匿个人资产的报道“纯属胡扯”总统
+
+11.12.26 14:42 独联体政府首脑理事会批准约二十份文件一揽子方案 社会/体育
+
+2026 十二月 11, 21:21
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1797013341_50011_big.jpg?w=1200&ssl=1&quality=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
+
+白通社明斯克 12 月 11 日电 白通社报道。俄罗斯与乌克兰之间的大规模交换计划于下周在白俄罗斯境内进行。国家安全委员会主席伊万・捷尔捷利在对外经济活动现实问题会议结束、向总统汇报后向记者讲述了这一消息。国家元首听取了强力部门关于安全问题的汇报。
+
+伊万・捷尔捷利说：“下周计划在白俄罗斯共和国境内，由我国国家元首主持、白俄罗斯方面组织，在人道主义使命框架下进行俄罗斯与乌克兰之间的大规模交换。这项工作奉总统之命已经开展了很长时间，截至目前，已进行约 80 次交换行动。具体个人的命运，尤其是当他们陷入极其艰难的生活处境时，始终处于国家元首的关注之下。”
+
+国家安全委员会主席提醒说，根据法律，该部门履行特殊职能。该部门负责人指出：“已向国家元首汇报了他始终关注的那些问题，这当然就是本地区正在形成的军事政治局势。局势并不简单，我们确认欧洲地区个别地点出现了一定程度的升级。”
+
+伊万・捷尔捷利补充说，国家安全委员会正在制定各项措施，以解决与国家安全有关的所有问题。国家安全委员会主席说：“其中之一可以说是落实总统的指示，即寻找各种可能的平台，以防止局势进一步升级。”
+
+此外，还就属于国家安全机关职权范围的其他问题向国家元首作了汇报：对外情报、反间谍和反恐。
+
+订阅我们：
+
+所有新闻
+
+卢卡申科预测：2026年白俄罗斯GDP将实现可观增长
+
+热门新闻
+
+* 1 * 2 * 3
+
+莫霍尔在中国论坛发言：信息碎片化时代，媒体应助公众重拾方向感
+
+“八个月窖藏、秘制风味平衡”探访沃尔科维斯克让卢卡申科品尝的那款奶酪
+
+卢卡申科：出访时通过加密通信与报告机制确保对国内局势的控制
+
+捷尔捷利：俄罗斯与乌克兰计划下周在白俄罗斯境内进行大规模交换
+
+“强领袖为盾护民族，独路径作鉴启西方”西方学界重估白俄罗斯模式与卢卡申科角色
+
+卢卡申科称印度是南亚关键利益方向，最高层访问正在筹备
+
+卢卡申科主持专题会议，讨论扩大外汇合同信息查询权限
+
+图尔钦：独联体国家共同文化密码为形成共同电影市场奠定基础
+
+接受
+
+拒绝
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75" alt="Image 18: RSS"></div><p align="center"><em>Image 18: RSS</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/alt.png?w=1200&ssl=1&quality=75" alt="Image 19"></div><p align="center"><em>Image 19</em></p>
+
+
+---
+### 白俄罗斯青年柔道选手在埃及比赛中夺得 12 枚奖牌
+
+*2026-12-12 11:28*
+
+Tuesday, 15 December 2026
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75" alt="Image 6: Flag"></div><p align="center"><em>Image 6: Flag</em></p>
+
+菜单
+
+显示更多
+
+10:11 从咨询到复苏抢救：戈梅利医务人员准备好为俄乌战俘提供必要帮助 政治
+
+10:07 科斯捷维奇：人道主义任务帮助人们回归正常生活 政治
+
+10:04 农产品、投资：格罗德诺州与甘肃省合作前景如何 科技/经济
+
+09:35 力量、团结与对国家的支持：白俄罗斯妇女联盟带来什么 社会/体育
+
+09:00 议员：海外白俄罗斯人法运行良好，无需修改 社会/体育
+
+08:44 以兰特拉托娃为首的俄罗斯代表团抵达戈梅利机场 政治
+
+08:21 白俄罗斯12月15日至16日将举行俄罗斯和乌克兰战俘最大规模交换 政治
+
+14.12.26
+
+14.12.26 22:02 波洛茨克国立大学计划与中国伙伴共建新学院 社会/体育
+
+14.12.26 21:40 习近平表示限制措施解决不了贸易失衡问题 社会/体育
+
+14.12.26 21:31 20多万颗热忱之心：白俄罗斯妇女联盟庆祝35周年 社会/体育
+
+14.12.26 21:00 斯诺普科夫与连锁商超和电商平台讨论节日期间保障商品种类丰富 科技/经济
+
+14.12.26 20:30 白俄罗斯提高液化烃类气体出口关税 科技/经济
+
+14.12.26 20:00 阿夫多宁：今天青年对全白俄罗斯人民大会和国家未来表现出浓厚兴趣 社会/体育
+
+14.12.26 19:32 维捷布斯克国立大学校长谈全白人民大会重要信号：教育、科学与生产须深度融合 社会/体育
+
+14.12.26 19:00 因布鲁塞尔破坏性言论，欧盟代表被召见至白俄罗斯外交部 政治
+
+14.12.26 18:28 独联体国家外交部间信息协作磋商在明斯克举行 政治
+
+14.12.26 18:07 卢卡申科祝贺白俄罗斯妇女联盟：“国家在巩固家庭制度、维护和平与和谐中的支柱” 总统
+
+14.12.26 17:32 卢卡申科签署完善外汇监测体系的命令 总统
+
+14.12.26 17:20 谢克列塔前往塞尔维亚使馆吊唁巴里奇爆炸遇难者 政治
+
+14.12.26 17:04 白俄罗斯与阿根廷拟完善合作条约法律框架 政治
+
+14.12.26 16:25 卢卡舍维奇接收纳米比亚、尼日利亚、黎巴嫩三国大使递交的国书副本 政治
+
+14.12.26 15:48 玩脱了：历史学家剖析苏联解体的诱因 社会/体育
+
+14.12.26 15:01 欧亚经济联盟农工综合体合作财政支持机制将于2027年初启动 科技/经济
+
+[14.12.26 14:49 "白俄罗斯石油"今年已开采200万吨石油 科技/经济](https://chn.belta.by/economics/view/200-50082-2026/ " \"白俄罗斯石油\"今年已开采200万吨石油 ")
+
+14.12.26 14:33 白俄罗斯愿向库尔斯克州供应客运、市政和农业机械 科技/经济
+
+14.12.26 14:18 白俄罗斯在欧亚经济联盟国家中粮食自给率最高 科技/经济
+
+[14.12.26 14:05 "对此有一切理由"：库尔斯克州州长谈实现对白贸易额10亿美元目标 科技/经济](https://chn.belta.by/economics/view/10-50079-2026/ " \"对此有一切理由\"：库尔斯克州州长谈实现对白贸易额10亿美元目标 ")
+
+[14.12.26 13:52 国家高级官员将在"我们的孩子"行动期间访问150多家机构 社会/体育](https://chn.belta.by/society/view/150-50078-2026/ " 国家高级官员将在\"我们的孩子\"行动期间访问150多家机构 ")
+
+14.12.26 13:37 库尔斯克州州长提议白俄罗斯解决扩大贸易额的雄心任务 科技/经济
+
+[14.12.26 13:23 议员批准与越南教育合作协议议定书 社会/体育](https://chn.belta.by/society/view/-50076-2026/ " 议员批准与越南教育合作协议议定书
+
+")
+
+2026 十二月 12, 11:28
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1797068541_50021_big.jpg?w=1200&ssl=1&quality=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
+
+白通社明斯克 12 月 12 日电 白通社从体育部新闻处报道。在埃及沙姆沙伊赫举行的青少年和青年非洲公开杯上，九名白俄罗斯选手登上领奖台。
+
+来自 15 个国家的 125 名柔道运动员参加了 18 岁以下男女组比赛。阿莉西娅・扎尔斯卡娅（52 公斤以下）、索菲娅・亚尔蒙托维奇（70 公斤以下）和阿列克谢・布德克维奇（90 公斤以上）在各自级别夺冠。阿纳斯塔西娅・库里洛获得 70 公斤以上级银牌，斯韦特兰娜・苏斯洛（63 公斤以下）和伊万・布尔杜克维奇（66 公斤以下）获得铜牌。
+
+此外，扎尔斯卡娅在 21 岁以下青年女子组夺得金牌，苏斯洛和亚尔蒙托维奇获得铜牌。亚历山大・阿列伊尼科夫在 81 公斤以下级获得亚军，丹尼尔・诺维科夫（81 公斤以下）和达尼尔・卢卡舍维奇（100 公斤以上）登上第三名领奖台。21 岁以下比赛共有来自 18 个国家的 134 人参加。
+
+12 月 12 日和 13 日，成年运动员将在埃及非洲杯上登场。
+
+订阅我们：
+
+所有新闻
+
+热门新闻
+
+* 1 * 2 * 3
+
+卢卡申科：出访时通过加密通信与报告机制确保对国内局势的控制
+
+推广文化与塑造国家形象：雷任科夫谈海外白俄罗斯人的重要作用
+
+科恰诺娃解读总统 “人是第一位” 理念如何引领国家发展
+
+卢卡申科祝贺白俄罗斯妇女联盟：“国家在巩固家庭制度、维护和平与和谐中的支柱”
+
+从咨询到复苏抢救：戈梅利医务人员准备好为俄乌战俘提供必要帮助
+
+因布鲁塞尔破坏性言论，欧盟代表被召见至白俄罗斯外交部
+
+["对此有一切理由"：库尔斯克州州长谈实现对白贸易额10亿美元目标](https://chn.belta.by/economics/view/10-50079-2026/ " \"对此有一切理由\"：库尔斯克州州长谈实现对白贸易额10亿美元目标 ")
+
+力量、团结与对国家的支持：白俄罗斯妇女联盟带来什么
+
+接受
+
+拒绝
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg&q=75" alt="Image 18: RSS"></div><p align="center"><em>Image 18: RSS</em></p>
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/alt.png?w=1200&ssl=1&quality=75" alt="Image 19"></div><p align="center"><em>Image 19</em></p>

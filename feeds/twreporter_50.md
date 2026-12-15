@@ -104,9 +104,9 @@
 
 <div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-desktop.png?w=800&ssl=1&quality=75" alt="報導者學院"></div><p align="center"><em>報導者學院</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-mobile.png?w=800&ssl=1&quality=75" alt="報導者學院"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75" alt="報導者學院"></div>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/ciao.png?w=800&ssl=1&quality=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
 
 
 ---
@@ -186,7 +186,7 @@ VR看似取消了景框與距離，看似讓人擺脫取景、丈量、占有世
 
 你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75" alt="有你才有報導者"></div><p align="center"><em>有你才有報導者</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/pencil.png?w=800&ssl=1&quality=75" alt="有你才有報導者"></div><p align="center"><em>有你才有報導者</em></p>
 
 這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
 
@@ -198,11 +198,11 @@ VR看似取消了景框與距離，看似讓人擺脫取景、丈量、占有世
 
 衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75" alt="報導者學院"></div><p align="center"><em>報導者學院</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-desktop.png?w=800&ssl=1&quality=75" alt="報導者學院"></div><p align="center"><em>報導者學院</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75" alt="報導者學院"></div>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-mobile.png?w=800&ssl=1&quality=75" alt="報導者學院"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/ciao.png?w=800&ssl=1&quality=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
 
 
 ---
@@ -316,7 +316,7 @@ VR看似取消了景框與距離，看似讓人擺脫取景、丈量、占有世
 
 你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/pencil.png?w=800&ssl=1&quality=75" alt="有你才有報導者"></div><p align="center"><em>有你才有報導者</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75" alt="有你才有報導者"></div><p align="center"><em>有你才有報導者</em></p>
 
 這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
 
@@ -432,7 +432,7 @@ paSta'ay近乎肅穆低沉的氛圍，始終帶有獨樹一幟的神祕氣息。
 
 ★繼續閱讀： 〈走進賽夏族心靈宇宙──在paSta'ay十年大祭與矮靈的約定〉
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261210003908-44fda0deeaf0ad4fba584596dec26650-w400.jpg?w=800&ssl=1&quality=75" alt="走進賽夏族心靈宇宙──在paSta'ay十年大祭與矮靈的約定"></div><p align="center"><em>走進賽夏族心靈宇宙──在paSta&#x27;ay十年大祭與矮靈的約定</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210003908-44fda0deeaf0ad4fba584596dec26650-w400.jpg&q=75" alt="走進賽夏族心靈宇宙──在paSta'ay十年大祭與矮靈的約定"></div><p align="center"><em>走進賽夏族心靈宇宙──在paSta&#x27;ay十年大祭與矮靈的約定</em></p>
 
 記者隨著《矮人祭之歌》數位修復版放映，走進位於新竹縣五峰鄉原拍攝地的賽夏矮靈祭場。恰逢十年大祭，我們從祭典的準備期、河邊會議、練歌現場、祭場，最後隨著族人抵達溪邊完成河邊送靈儀式，感受到矮人與賽夏人的約定，百年來根深蒂固。
 
@@ -468,7 +468,7 @@ paSta'ay近乎肅穆低沉的氛圍，始終帶有獨樹一幟的神祕氣息。
 
 你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75" alt="有你才有報導者"></div><p align="center"><em>有你才有報導者</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/pencil.png?w=800&ssl=1&quality=75" alt="有你才有報導者"></div><p align="center"><em>有你才有報導者</em></p>
 
 這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
 
@@ -482,7 +482,7 @@ paSta'ay近乎肅穆低沉的氛圍，始終帶有獨樹一幟的神祕氣息。
 
 <div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-desktop.png?w=800&ssl=1&quality=75" alt="報導者學院"></div><p align="center"><em>報導者學院</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-mobile.png?w=800&ssl=1&quality=75" alt="報導者學院"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75" alt="報導者學院"></div>
 
 <div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/ciao.png?w=800&ssl=1&quality=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
 
@@ -608,7 +608,7 @@ paSta'ay近乎肅穆低沉的氛圍，始終帶有獨樹一幟的神祕氣息。
 
 在尚未建立族語書寫系統、也沒有電子設備協助記錄的年代，賽夏族人仰賴口耳相傳與百年來的身體實踐，將paSta'ay的文化意涵傳承至今。在世代交替之際，青壯輩也努力在長輩的叮囑與指導下，摸索一條自己能穩穩踏上的路。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20230131144600-af3379e30de71062ab6252de3fad4d36-w400.jpg?w=800&ssl=1&quality=75" alt="重新伐下族人親手種的樹──賽夏族重返山林的漫漫回家路"></div><p align="center"><em>重新伐下族人親手種的樹──賽夏族重返山林的漫漫回家路</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20230131144600-af3379e30de71062ab6252de3fad4d36-w400.jpg&q=75" alt="重新伐下族人親手種的樹──賽夏族重返山林的漫漫回家路"></div><p align="center"><em>重新伐下族人親手種的樹──賽夏族重返山林的漫漫回家路</em></p>
 
 2022年，苗栗南庄首度出現賽夏族人組成的林業合作社，承包林務局伐木業務，寫下台灣林業史新頁──其中還包含曾參與盜伐的山老鼠。歷經近80年與林務局的對立、和解，原住民終以主角身分抬頭挺胸走進森林。
 
@@ -812,7 +812,7 @@ MOMO也來了，他掛心這些散落在海外的青年夥伴，因此若有機�
 
 你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75" alt="有你才有報導者"></div><p align="center"><em>有你才有報導者</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/pencil.png?w=800&ssl=1&quality=75" alt="有你才有報導者"></div><p align="center"><em>有你才有報導者</em></p>
 
 這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
 
@@ -824,11 +824,11 @@ MOMO也來了，他掛心這些散落在海外的青年夥伴，因此若有機�
 
 衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75" alt="報導者學院"></div><p align="center"><em>報導者學院</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-desktop.png?w=800&ssl=1&quality=75" alt="報導者學院"></div><p align="center"><em>報導者學院</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75" alt="報導者學院"></div>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-mobile.png?w=800&ssl=1&quality=75" alt="報導者學院"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/ciao.png?w=800&ssl=1&quality=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
 
 
 ---
@@ -1024,7 +1024,7 @@ MOMO也來了，他掛心這些散落在海外的青年夥伴，因此若有機�
 
 你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/pencil.png?w=800&ssl=1&quality=75" alt="有你才有報導者"></div><p align="center"><em>有你才有報導者</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75" alt="有你才有報導者"></div><p align="center"><em>有你才有報導者</em></p>
 
 這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
 
@@ -1036,11 +1036,11 @@ MOMO也來了，他掛心這些散落在海外的青年夥伴，因此若有機�
 
 衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-desktop.png?w=800&ssl=1&quality=75" alt="報導者學院"></div><p align="center"><em>報導者學院</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75" alt="報導者學院"></div><p align="center"><em>報導者學院</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-mobile.png?w=800&ssl=1&quality=75" alt="報導者學院"></div>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/ciao.png?w=800&ssl=1&quality=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
 
 
 ---
@@ -1168,9 +1168,9 @@ MOMO也來了，他掛心這些散落在海外的青年夥伴，因此若有機�
 
 衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-desktop.png?w=800&ssl=1&quality=75" alt="報導者學院"></div><p align="center"><em>報導者學院</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75" alt="報導者學院"></div><p align="center"><em>報導者學院</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-mobile.png?w=800&ssl=1&quality=75" alt="報導者學院"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75" alt="報導者學院"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
 
@@ -1416,7 +1416,7 @@ MOMO也來了，他掛心這些散落在海外的青年夥伴，因此若有機�
 
 *2026-12-14 16:00*
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261214202446-f65306a2139f01b1cae44d29fef1f745-mobile.png?w=800&ssl=1&quality=70" alt="隨著都市發展與擴張，都市中的綠蔭正在逐漸凋零，如何維持都市綠蔭、降低樹木倒伏風險，是面對全球暖化極端高溫下，各國都在試圖解決的問題。（攝影／謝佩穎；設計／黃禹禛）"></div><p align="center"><em>隨著都市發展與擴張，都市中的綠蔭正在逐漸凋零，如何維持都市綠蔭、降低樹木倒伏風險，是面對全球暖化極端高溫下，各國都在試圖解決的問題。（攝影／謝佩穎；設計／黃禹禛）</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261214202446-f65306a2139f01b1cae44d29fef1f745-mobile.png?w=800&ssl=1&quality=75" alt="隨著都市發展與擴張，都市中的綠蔭正在逐漸凋零，如何維持都市綠蔭、降低樹木倒伏風險，是面對全球暖化極端高溫下，各國都在試圖解決的問題。（攝影／謝佩穎；設計／黃禹禛）"></div><p align="center"><em>隨著都市發展與擴張，都市中的綠蔭正在逐漸凋零，如何維持都市綠蔭、降低樹木倒伏風險，是面對全球暖化極端高溫下，各國都在試圖解決的問題。（攝影／謝佩穎；設計／黃禹禛）</em></p>
 
 近年來奧斯陸、新加坡、巴賽隆納等多個城市推動「3-30-300」的都市林目標，希望達到家家戶戶窗戶看出去至少有3棵樹、社區樹冠覆蓋率達到30%、從城市各個角落走300公尺就能找到綠地。我國環境部也以此為目標，從2027年啟動「 國土綠蔭氣候調適計畫 」。
 
@@ -1482,7 +1482,7 @@ MOMO也來了，他掛心這些散落在海外的青年夥伴，因此若有機�
 
 台中市都會區內的樹冠則減少約8.7公頃，其中成片減少約5公頃，包含北屯台中巨蛋周圍的土地開發及台中文山焚化爐附近的土地利用等；零星樹冠面積則減少約3.7公頃，但也增加約2.7公頃，減少的區域集中在北屯區，而樹冠增加的區域則大多分布在西屯的東海大學、中央公園及旱溪河濱步道。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261214104857-a3859e4e441725c13276a3ae999972fa-mobile.png?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261214104857-a3859e4e441725c13276a3ae999972fa-mobile.png?w=800&ssl=1&quality=75"></div>
 
 高雄市都會區則減少了約35公頃的樹冠面積，有約26.8公頃是成片樹冠的消失，主要集中在前鎮凱旋站、左營世運站、楠梓台積電以及大林蒲南星計畫周邊的土地開發；而市區零星的樹冠縮減約8.4公頃，有60%位在左營及楠梓區，與近年都市擴張的輪廓相符。
 
@@ -1518,7 +1518,7 @@ MOMO也來了，他掛心這些散落在海外的青年夥伴，因此若有機�
 
 陳鴻楷說，樹木種植、環境改善、健康診斷、風險評估、移除與修剪各自都是專業，如果專業人才不足，光靠規範還是難以實現目標。他指出，從專業人才的培訓認證、標準樹苗的規範、道路工程與建築法規都需要把都市林納入考量進行調整，需要有完整的配套措施，「種樹造林是漫漫長路，我希望政府不要急於一時，能通盤完整地規劃，否則20年後可能又要回來檢討我們是不是種錯了、沒種好，又要再砍掉重來。」
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261214120039-c2c3b7b279990af9ea23de61f504abaf-mobile.jpg?w=800&ssl=1&quality=70" alt="都市林是氣候變遷的解方，但同時也受到極端氣候的威脅，當暴雨、乾旱、寒害、熱浪加劇，都市裡的樹木也愈來愈難維持健康生長。（攝影／謝佩穎）"></div><p align="center"><em>都市林是氣候變遷的解方，但同時也受到極端氣候的威脅，當暴雨、乾旱、寒害、熱浪加劇，都市裡的樹木也愈來愈難維持健康生長。（攝影／謝佩穎）</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261214120039-c2c3b7b279990af9ea23de61f504abaf-mobile.jpg?w=800&ssl=1&quality=75" alt="都市林是氣候變遷的解方，但同時也受到極端氣候的威脅，當暴雨、乾旱、寒害、熱浪加劇，都市裡的樹木也愈來愈難維持健康生長。（攝影／謝佩穎）"></div><p align="center"><em>都市林是氣候變遷的解方，但同時也受到極端氣候的威脅，當暴雨、乾旱、寒害、熱浪加劇，都市裡的樹木也愈來愈難維持健康生長。（攝影／謝佩穎）</em></p>
 
 本文分析台北、縣市合併前的原台中市跟原高雄市的樹冠變化方式，是透過歐洲太空總署解析度為10公尺的哨兵2號（Sentinel-2）衛星影像計算。我們參考中研院生物多樣性研究中心研究員沈聖峰的分析方式，選擇2024、2025、2026年，這三年7～9月間的衛星影像，將影像以10公尺乘10公尺為一格分割，每一個城市分割成百萬格以上，接著判斷每一格中是否有樹冠。
 
@@ -1656,7 +1656,7 @@ MOMO也來了，他掛心這些散落在海外的青年夥伴，因此若有機�
 
 台灣行道樹有數十種，每一棵樹的樹齡、樹形、周圍環境、面臨問題都不同，所需要的修剪及養護方式都不一樣，要把每一項規範具文訂成標準並不容易，也可能過於僵化。因此林試所認為應該要從人才培訓做起。吳孟玲說，一個專業的樹木管理人員，就像醫生一樣，可以面對不同的徵狀，給出適當的處方。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261214110419-de5d250fb9b28ee84ab4975f6afad3c3-mobile.jpg?w=800&ssl=1&quality=70" alt="數名外包廠商員工將移除的樹木枝條整理裝載於卡車，依照規定台北市政府公園處承包商移除或修剪的樹木枝葉都需要送往焚化爐處理，不得私自處理。（攝影／謝佩穎）"></div><p align="center"><em>數名外包廠商員工將移除的樹木枝條整理裝載於卡車，依照規定台北市政府公園處承包商移除或修剪的樹木枝葉都需要送往焚化爐處理，不得私自處理。（攝影／謝佩穎）</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261214110419-de5d250fb9b28ee84ab4975f6afad3c3-mobile.jpg?w=800&ssl=1&quality=75" alt="數名外包廠商員工將移除的樹木枝條整理裝載於卡車，依照規定台北市政府公園處承包商移除或修剪的樹木枝葉都需要送往焚化爐處理，不得私自處理。（攝影／謝佩穎）"></div><p align="center"><em>數名外包廠商員工將移除的樹木枝條整理裝載於卡車，依照規定台北市政府公園處承包商移除或修剪的樹木枝葉都需要送往焚化爐處理，不得私自處理。（攝影／謝佩穎）</em></p>
 
 事實上，目前坊間的人才考證制度相當複雜，除了各縣市政府的課程，勞動部也有園藝技術士、造園景觀技術士的考證制度，在民間也有來自美國的國際樹藝協會（International Society of Arboriculture, ISA）認證樹藝師。內政部又有要求涉及庭園與景觀、園藝、植生綠化工程的專業營造業者要有相關證照並參與技術研習。
 
@@ -1676,7 +1676,7 @@ MOMO也來了，他掛心這些散落在海外的青年夥伴，因此若有機�
 
 「環境部正在研議一個都市林的專法，預計年底前會把草案送入行政院。」張根穆透露，環境部希望能透過這部專法補上目前的法源空白，讓都市林相關規定更明確，無論是私人土地或公有土地，無論是中央單位或地方政府，只要是在都市公共空間做綠化與造林的規劃、種植、修剪、調查、移除與移植都應該有一套完整的規範，也會對接林保署的樹保人員制度。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261213230016-a3ba424be5b08e7787d4e28e4a976cdc-mobile.jpg?w=800&ssl=1&quality=60" alt="松山菸廠文化園區中有一棵受保護樹木「編號3919」印度橡膠木，雖感染褐根病，仍持續救治，並以支架撐起。（攝影／謝佩穎）"></div><p align="center"><em>松山菸廠文化園區中有一棵受保護樹木「編號3919」印度橡膠木，雖感染褐根病，仍持續救治，並以支架撐起。（攝影／謝佩穎）</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261213230016-a3ba424be5b08e7787d4e28e4a976cdc-mobile.jpg?w=800&ssl=1&quality=65" alt="松山菸廠文化園區中有一棵受保護樹木「編號3919」印度橡膠木，雖感染褐根病，仍持續救治，並以支架撐起。（攝影／謝佩穎）"></div><p align="center"><em>松山菸廠文化園區中有一棵受保護樹木「編號3919」印度橡膠木，雖感染褐根病，仍持續救治，並以支架撐起。（攝影／謝佩穎）</em></p>
 
 談到行政院目前要推動的都市造林計畫，陳鴻楷表示，每到選舉時樹木議題會引起很多民眾與政治人物關注，但一次又一次都只是爭吵而沒有解決問題，他希望這次環境部要訂定都市林專法、建立專責單位，林保署要做專業樹保人員的考訓並通盤檢討目前的諸多弊端，才能長遠解決問題。
 
@@ -1860,7 +1860,7 @@ MOMO也來了，他掛心這些散落在海外的青年夥伴，因此若有機�
 
 而交通部公路局的 《行道樹移植暨移除作業注意事項》 規定，只有「涉及連續20株以上米高徑大於20公分的喬木行道樹要移除或移植，應加強資訊公開及地方溝通」，包含施工的10天前舉辦說明會、發布新聞稿，並於7天前在現場進行告示。其餘樹木移除則不用。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261213213947-ebdaf39e42ac60271934fdacffc4ae36-mobile.jpg?w=800&ssl=1&quality=55" alt="日本樹木醫受邀來到大安森林公園協助進行樹木健診，會以三人一組的方式診斷樹木健康情況及倒伏風險。（攝影／謝佩穎）"></div><p align="center"><em>日本樹木醫受邀來到大安森林公園協助進行樹木健診，會以三人一組的方式診斷樹木健康情況及倒伏風險。（攝影／謝佩穎）</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261213213947-ebdaf39e42ac60271934fdacffc4ae36-mobile.jpg?w=800&ssl=1&quality=60" alt="日本樹木醫受邀來到大安森林公園協助進行樹木健診，會以三人一組的方式診斷樹木健康情況及倒伏風險。（攝影／謝佩穎）"></div><p align="center"><em>日本樹木醫受邀來到大安森林公園協助進行樹木健診，會以三人一組的方式診斷樹木健康情況及倒伏風險。（攝影／謝佩穎）</em></p>
 
 不過，笠松滋久認為，診斷報告公開未必比較能保護樹木，例如有些民眾很討厭家門前的樹木擋路、落葉，他們如果看到樹木被評估為有風險，可能就會反映說：「那麼危險，快砍掉吧。」所以目前還是只會在高風險樹木上貼公告說，「這棵樹有倒伏風險，即將移除」，跟台北市目前公告的方式相同。
 
@@ -1974,7 +1974,7 @@ PETA議題活動專員林婷憶指出，從台灣的《動保法》角度思考�
 
 2024年參與偵辦新世紀鴿會案的台南市刑警大隊警務員黃俊璟表示，也因為這長期的地方生態，鴿會並不覺得自己在賭博。新世紀鴿會被鎖定，正因鴿會對外宣稱比賽公平、公正、公開，直接把賭客的參賽資料、鴿數、插組金額、獎金分配都在官網公告。「賭客也不認為這是賭，說這（以賭博罪偵辦賽鴿）是惡法，他們認為鴿子的天命就是比賽。」
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20241231161153-532476446f0b8c55efae633418581aab-mobile.jpg?w=800&ssl=1&quality=70" alt="2018年9月5日，林務局新竹林管處在苗栗通霄山區巡查，赫見國有林地內遭人架設大型鳥網，網上7隻賽鴿有的已經死亡。（攝影／余建勳／中央社傳真）"></div><p align="center"><em>2018年9月5日，林務局新竹林管處在苗栗通霄山區巡查，赫見國有林地內遭人架設大型鳥網，網上7隻賽鴿有的已經死亡。（攝影／余建勳／中央社傳真）</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20241231161153-532476446f0b8c55efae633418581aab-mobile.jpg?w=800&ssl=1&quality=75" alt="2018年9月5日，林務局新竹林管處在苗栗通霄山區巡查，赫見國有林地內遭人架設大型鳥網，網上7隻賽鴿有的已經死亡。（攝影／余建勳／中央社傳真）"></div><p align="center"><em>2018年9月5日，林務局新竹林管處在苗栗通霄山區巡查，赫見國有林地內遭人架設大型鳥網，網上7隻賽鴿有的已經死亡。（攝影／余建勳／中央社傳真）</em></p>
 
 30年前陸翔時期，從山頭到溪谷，賽鴿通過處都有鳥網埋伏。改為海翔後，擄鴿減少，卻不曾消失，每逢賽季，各地都有鴿會自組的「掃網大隊」上山掃網，此時警方亦微妙轉換角色，與鴿會站在同一陣線偵辦組織犯罪。
 
@@ -2430,7 +2430,7 @@ PETA議題活動專員林婷憶指出，從台灣的《動保法》角度思考�
 
 你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/pencil.png?w=800&ssl=1&quality=75" alt="有你才有報導者"></div><p align="center"><em>有你才有報導者</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75" alt="有你才有報導者"></div><p align="center"><em>有你才有報導者</em></p>
 
 這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
 
@@ -2444,9 +2444,9 @@ PETA議題活動專員林婷憶指出，從台灣的《動保法》角度思考�
 
 <div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-desktop.png?w=800&ssl=1&quality=75" alt="報導者學院"></div><p align="center"><em>報導者學院</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-mobile.png?w=800&ssl=1&quality=75" alt="報導者學院"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75" alt="報導者學院"></div>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/ciao.png?w=800&ssl=1&quality=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
 
 
 ---
@@ -3874,7 +3874,7 @@ Isabelle長期探索生命與檔案之間的交會點，培養皿一直是她創
 
 陽明交大土木工程學系副教授趙韋安解釋，當米克拉颱風可能帶來大雨讓堰塞湖溢流時間提前，應變團隊在極短時間內能做的只有撤離；但颱風帶來的預期雨量不如預期，溢流時間往後延，就有時間派出特遣隊，尋找更靠近堰塞湖的地點以及通訊良好的地方，後續才能在較近的位置使用無人機空中勘察並快速回傳影像，更精確掌握堰塞湖狀況，「有多少應變時間，規劃能做多少事。」
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20260722202445-c3907c9b2bdd39ddc90597c58e81f37b-mobile.png?w=800&ssl=1&quality=45"></div>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20260722202445-c3907c9b2bdd39ddc90597c58e81f37b-mobile.png?w=800&ssl=1&quality=55"></div>
 
 不過，6月25日的實際降雨量不如預期，堰塞湖的水位持續維持在3成左右，且中央氣象署預報雨量又下修，6月26日下午4點花蓮分署解除黃色警戒，預估不會在48小時內溢流，花蓮縣政府的災害應變中心降為常態開設，預警性疏散的居民也得以返家。
 
@@ -4078,7 +4078,7 @@ Isabelle長期探索生命與檔案之間的交會點，培養皿一直是她創
 
 《報導者》根據警政署開放資料，盤點發生在全台119個圓環的4,696筆不重複傷亡事故數據，並依照圓環的大小、車道配置、常發生的事故類型分析，整理出台灣大車流量圓環設計的三大潛在安全問題。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20251223213014-ea8a43ce6f6c0a33690e68ddb802f93e-w400.png?w=800&ssl=1&quality=70" alt="2025圓環體檢_設計_新"></div><p align="center"><em>2025圓環體檢_設計_新</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20251223213014-ea8a43ce6f6c0a33690e68ddb802f93e-w400.png?w=800&ssl=1&quality=75" alt="2025圓環體檢_設計_新"></div><p align="center"><em>2025圓環體檢_設計_新</em></p>
 
 翻開台灣圓環改造年表，從2022年台南歸仁圓環以來，全台共有11個新設置、或舊圓環大幅度更新標誌標線、或從正交改為圓環⋯⋯本文分析這些變革的成效，也作為其他路口改造的參考。
 
@@ -4264,7 +4264,7 @@ KKBOX｜ https://bit.ly/3vHAeED
 
 《報導者》能持續不受任何政治與廣告干預走到現在，仰賴所有捐款者的支持。我們深知自己還有許多不足之處，期待所有讀者、捐款者給予鞭策指教。希望每一筆捐款匯聚成持續改變的力量，與我們一起走更長遠的路。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20210208145233-fcf73a95c56d6ec43939c0408bbaf27c-mobile.JPG?w=800&ssl=1&quality=55" alt="2020影響力報告內頁圖"></div><p align="center"><em>2020影響力報告內頁圖</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20210208145233-fcf73a95c56d6ec43939c0408bbaf27c-mobile.JPG?w=800&ssl=1&quality=60" alt="2020影響力報告內頁圖"></div><p align="center"><em>2020影響力報告內頁圖</em></p>
 
 創立4年、獲得超過40座國內外專業新聞獎項之後，《報導者》第一份影響力報告出爐，完整呈現《報導者》走過的路。
 

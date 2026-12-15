@@ -1,16 +1,8 @@
-### Social care failings in England enough to make blood boil, says government review
+### Stories of social care failings enough to make blood boil, says government review
 
 *2026-12-15 07:03*
 
 Interim report from Casey Commission reveals devastating failures in England's care system and calls for radical overhaul.
-
-
----
-### Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20
-
-*2026-12-15 04:15*
-
-Tuesday is the final day of talks in Miami before the G20 presidency is handed to the UK for next year's event.
 
 
 ---
@@ -19,6 +11,14 @@ Tuesday is the final day of talks in Miami before the G20 presidency is handed t
 *2026-12-15 05:50*
 
 A two-word phrase is at the heart of the back and forth between the UK's current and former prime minister, writes BBC political editor Chris Mason.
+
+
+---
+### 'Some of them I do not like', Trump on G20 leaders
+
+*2026-12-15 07:42*
+
+Donald Trump hosted a banquet and Mar-a-Lago in Palm Beach, Florida on Monday night, attended by G20 leaders and prominent business leaders.
 
 
 ---
@@ -43,6 +43,14 @@ The two women, brought together in Paris by BBC Newsnight, discuss why they spok
 *2026-12-14 18:00*
 
 BBC Newsnight organised for the two survivors of abuse to meeting and talk in Paris.
+
+
+---
+### Pay growth fails to outstrip price rises for first time in more than three years
+
+*2026-12-15 07:42*
+
+Growth in regular earnings slowed to 3.4% in the three months to October and was unchanged once the impact of inflation is taken into account.
 
 
 ---
@@ -83,14 +91,6 @@ A tiny Oklahoma town is grappling with the fallout after an elderly woman was pe
 *2026-12-14 17:36*
 
 Blake Dowling and Archie Rycroft had been on trial at Leeds Crown Court over Chloe's death.
-
-
----
-### Investment firm AJ Bell latest to be hit by suspected cyber-attack
-
-*2026-12-14 17:52*
-
-The firm says it has "identified a security incident" and is contacting affected customers.
 
 
 ---
@@ -166,6 +166,14 @@ There is still no successor for the Secretary General, who leaves the role at th
 
 
 ---
+### Investment firm AJ Bell latest to be hit by suspected cyber-attack
+
+*2026-12-14 17:52*
+
+The firm says it has "identified a security incident" and is contacting affected customers.
+
+
+---
 ### 'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94
 
 *2026-12-15 04:14*
@@ -179,14 +187,6 @@ The prominent Brazilian Indigenous leader first took his Amazon advocacy to the 
 *2026-12-14 16:23*
 
 If the December and January ceasefires are observed, Ukraine will have a total of six days of respite.
-
-
----
-### 'No squeamishness' in grooming gangs inquiry, says chairwoman
-
-*2026-12-14 16:37*
-
-Baroness Anne Longfield warns that similar abuse is "still happening now" as the inquiry holds its first hearing.
 
 
 ---
@@ -270,11 +270,11 @@ BBC Sport aims to highlight the weird and wonderful phenomenon of 'positionless'
 
 
 ---
-### Lack of response to Tarling death unbearable, says father
+### 'A lot of confusion' - why isn't Earps starting for London City?
 
-*2026-12-14 21:12*
+*2026-12-15 07:16*
 
-The father of cyclist Fin Tarling, who died in a collision with a van during a race, says there has been an "unbearable" lack of subsequent action from the sport's world governing body.
+Mary Earps sat on the bench as London City goalkeeper Elene Lete struggled at the weekend - so why isn't the ex-England number one starting?
 
 
 ---

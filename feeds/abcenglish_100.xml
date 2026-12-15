@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title><![CDATA[ABC News English（澳洲廣播公司英文）]]></title>
-  <updated>2026-12-15T07:05:03+00:00</updated>
+  <updated>2026-12-15T07:30:24+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -11,8 +11,38 @@
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
   <entry>
+    <id>https://www.abc.net.au/news/2026-12-15/vic-big-build-royal-commission-final-2026-hearing-bikie-gangs/107501174</id>
+    <title><![CDATA[Big Build program a 'pot of honey' for bikie gangs, expert says]]></title>
+    <updated>2026-12-15T07:30:24+00:00</updated>
+    <author>
+      <name>Costa Haritos and Antonia O'Flaherty</name>
+    </author>
+    <content type="html"><![CDATA[<p>Victoria Police's anti-gangs expert told the royal commission that rival outlaw motorcycle gangs made an unlikely peace on Big Build construction projects to rake in "decent money".
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-15/vic-big-build-royal-commission-final-2026-hearing-bikie-gangs/107501174"/>
+    <summary><![CDATA[Victoria Police's anti-gangs expert told the royal commission that rival outlaw motorcycle gangs made an unlikely peace on Big Build construction projects to rake in "decent money".]]></summary>
+    <category term="Royal Commissions"/>
+    <published>2026-12-15T07:30:24+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-15/pauline-hanson-feeds-reindeer-guinness/107503146</id>
+    <title><![CDATA[Pauline Hanson feeds Guinness to reindeer]]></title>
+    <updated>2026-12-15T07:27:09+00:00</updated>
+    <author>
+      <name>Courtney Gould</name>
+    </author>
+    <content type="html"><![CDATA[<p>Australians are being reminded not to give their animals alcohol this holiday season after Pauline Hanson fed a reindeer a pint of Guinness.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-15/pauline-hanson-feeds-reindeer-guinness/107503146"/>
+    <summary><![CDATA[Australians are being reminded not to give their animals alcohol this holiday season after Pauline Hanson fed a reindeer a pint of Guinness.]]></summary>
+    <category term="Federal Government"/>
+    <category term="Government and Politics"/>
+    <category term="Federal Parliament"/>
+    <published>2026-12-15T07:27:09+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.abc.net.au/news/2026-12-15/indonesian-worker-killed-in-serbia-explosion/107498132</id>
-    <title><![CDATA[How an explosion in Serbia highlights dangers for migrant labour]]></title>
+    <title><![CDATA[Deadly blast in Serbia sends shock waves through Indonesian migrant workforce]]></title>
     <updated>2026-12-15T07:05:03+00:00</updated>
     <author>
       <name>Natasya Salim</name>
@@ -26,7 +56,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-15/petition-calls-for-tougher-penalties-for-youth-mob-violence/107501542</id>
-    <title><![CDATA[Teen's brutal machete attack sparks push for tougher youth violence laws]]></title>
+    <title><![CDATA[Perth mum launches petition to address youth mob violence after son attacked]]></title>
     <updated>2026-12-15T07:00:00+00:00</updated>
     <author>
       <name>Lucy Murray</name>
@@ -163,7 +193,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-15/woolworths-staff-and-stock-chaos/107500698</id>
-    <title><![CDATA[Woolworths struggles to track stock and roster staff a week into cyber attack]]></title>
+    <title><![CDATA[Stock chaos and shift cuts at Woolworths one week on from hack]]></title>
     <updated>2026-12-15T05:21:54+00:00</updated>
     <author>
       <name>Bronwyn Herbert and Cam Wilson</name>
@@ -174,8 +204,6 @@
     <summary><![CDATA[Internal messages seen by the ABC show Woolworths staff are tracking stock by hand and losing shifts days before Christmas, while the company says supply is plentiful.]]></summary>
     <category term="Cyber Security"/>
     <category term="Cyber Crime"/>
-    <category term="AI"/>
-    <category term="AI Ethics"/>
     <published>2026-12-15T05:21:54+00:00</published>
   </entry>
   <entry>
@@ -344,38 +372,5 @@
     <summary><![CDATA[A Swiss sailor sent a video message to his son, laughing and saying he was about to cast off; just days later, he was probably dead, a coroner has found in her report.]]></summary>
     <category term="Missing Person"/>
     <published>2026-12-15T03:05:19+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-15/woman-avoids-jail-time-over-kings-highway-fatal-crash/107500632</id>
-    <title><![CDATA[Woman avoids jail time over Kings Highway fatal crash]]></title>
-    <updated>2026-12-15T02:41:52+00:00</updated>
-    <author>
-      <name>Harry Frost</name>
-    </author>
-    <content type="html"><![CDATA[<p>74-year-old Joyce Catherine Wilkie has been sentenced to 18 months imprisonment by way of an intensive corrections order.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-15/woman-avoids-jail-time-over-kings-highway-fatal-crash/107500632"/>
-    <summary><![CDATA[74-year-old Joyce Catherine Wilkie has been sentenced to 18 months imprisonment by way of an intensive corrections order.]]></summary>
-    <category term="Courts"/>
-    <category term="Crime"/>
-    <published>2026-12-15T02:41:52+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-15/south-australian-farmers-enjoy-bumper-hay-season-and-donate/107496792</id>
-    <title><![CDATA[Farmers recovering from drought donate $100k of hay to struggling producers]]></title>
-    <updated>2026-12-15T02:32:34+00:00</updated>
-    <author>
-      <name>Brooke Neindorf</name>
-    </author>
-    <content type="html"><![CDATA[<p>Brenton Davey turns his attention from recovering from prolonged dry conditions to helping interstate farmers by sending them hay.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-15/south-australian-farmers-enjoy-bumper-hay-season-and-donate/107496792"/>
-    <summary><![CDATA[Brenton Davey turns his attention from recovering from prolonged dry conditions to helping interstate farmers by sending them hay.]]></summary>
-    <category term="Agricultural Crops"/>
-    <category term="Crop Harvesting"/>
-    <category term="Regional Communities"/>
-    <category term="Weather"/>
-    <category term="Farmers"/>
-    <published>2026-12-15T02:32:34+00:00</published>
   </entry>
 </feed>

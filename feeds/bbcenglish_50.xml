@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title><![CDATA[BBC News English（英國廣播公司英文）]]></title>
-  <updated>2026-12-15T07:03:36+00:00</updated>
+  <updated>2026-12-15T07:42:31+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -12,23 +12,13 @@
   <subtitle>BBC News English（英國廣播公司英文） 自動轉載 ─ 授權：版權屬英國廣播公司（BBC）及公眾</subtitle>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqe87xknz10wo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Social care failings in England enough to make blood boil, says government review]]></title>
+    <title><![CDATA[Stories of social care failings enough to make blood boil, says government review]]></title>
     <updated>2026-12-15T07:03:36+00:00</updated>
     <content type="html"><![CDATA[<p>Interim report from Casey Commission reveals devastating failures in England's care system and calls for radical overhaul.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cqe87xknz10wo?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[Interim report from Casey Commission reveals devastating failures in England's care system and calls for radical overhaul.]]></summary>
     <published>2026-12-15T07:03:36+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20]]></title>
-    <updated>2026-12-15T04:15:13+00:00</updated>
-    <content type="html"><![CDATA[<p>Tuesday is the final day of talks in Miami before the G20 presidency is handed to the UK for next year's event.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Tuesday is the final day of talks in Miami before the G20 presidency is handed to the UK for next year's event.]]></summary>
-    <published>2026-12-15T04:15:13+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cky86z8jyp3zo?at_medium=RSS&amp;at_campaign=rss</id>
@@ -39,6 +29,16 @@
     <link href="https://www.bbc.co.uk/news/articles/cky86z8jyp3zo?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[A two-word phrase is at the heart of the back and forth between the UK's current and former prime minister, writes BBC political editor Chris Mason.]]></summary>
     <published>2026-12-15T05:50:23+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/videos/crjwjed5jn2vo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA['Some of them I do not like', Trump on G20 leaders]]></title>
+    <updated>2026-12-15T07:42:28+00:00</updated>
+    <content type="html"><![CDATA[<p>Donald Trump hosted a banquet and Mar-a-Lago in Palm Beach, Florida on Monday night, attended by G20 leaders and prominent business leaders.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/videos/crjwjed5jn2vo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[Donald Trump hosted a banquet and Mar-a-Lago in Palm Beach, Florida on Monday night, attended by G20 leaders and prominent business leaders.]]></summary>
+    <published>2026-12-15T07:42:28+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/ckn90ww23xg9o?at_medium=RSS&amp;at_campaign=rss</id>
@@ -69,6 +69,16 @@
     <link href="https://www.bbc.co.uk/news/videos/cwm25r0z41nyo?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[BBC Newsnight organised for the two survivors of abuse to meeting and talk in Paris.]]></summary>
     <published>2026-12-14T18:00:56+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c65y150d1n3go?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Pay growth fails to outstrip price rises for first time in more than three years]]></title>
+    <updated>2026-12-15T07:42:31+00:00</updated>
+    <content type="html"><![CDATA[<p>Growth in regular earnings slowed to 3.4% in the three months to October and was unchanged once the impact of inflation is taken into account.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c65y150d1n3go?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[Growth in regular earnings slowed to 3.4% in the three months to October and was unchanged once the impact of inflation is taken into account.]]></summary>
+    <published>2026-12-15T07:42:31+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&amp;at_campaign=rss</id>
@@ -119,16 +129,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cmkgd8pn7wq7o?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[Blake Dowling and Archie Rycroft had been on trial at Leeds Crown Court over Chloe's death.]]></summary>
     <published>2026-12-14T17:36:59+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Investment firm AJ Bell latest to be hit by suspected cyber-attack]]></title>
-    <updated>2026-12-14T17:52:09+00:00</updated>
-    <content type="html"><![CDATA[<p>The firm says it has "identified a security incident" and is contacting affected customers.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[The firm says it has "identified a security incident" and is contacting affected customers.]]></summary>
-    <published>2026-12-14T17:52:09+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c64gnyv3kd87o?at_medium=RSS&amp;at_campaign=rss</id>
@@ -221,6 +221,16 @@
     <published>2026-12-15T02:18:29+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Investment firm AJ Bell latest to be hit by suspected cyber-attack]]></title>
+    <updated>2026-12-14T17:52:09+00:00</updated>
+    <content type="html"><![CDATA[<p>The firm says it has "identified a security incident" and is contacting affected customers.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[The firm says it has "identified a security incident" and is contacting affected customers.]]></summary>
+    <published>2026-12-14T17:52:09+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA['Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94]]></title>
     <updated>2026-12-15T04:14:31+00:00</updated>
@@ -239,16 +249,6 @@
     <link href="https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[If the December and January ceasefires are observed, Ukraine will have a total of six days of respite.]]></summary>
     <published>2026-12-14T16:23:19+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cqvg25yvrlyyo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA['No squeamishness' in grooming gangs inquiry, says chairwoman]]></title>
-    <updated>2026-12-14T16:37:46+00:00</updated>
-    <content type="html"><![CDATA[<p>Baroness Anne Longfield warns that similar abuse is "still happening now" as the inquiry holds its first hearing.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cqvg25yvrlyyo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Baroness Anne Longfield warns that similar abuse is "still happening now" as the inquiry holds its first hearing.]]></summary>
-    <published>2026-12-14T16:37:46+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o?at_medium=RSS&amp;at_campaign=rss</id>
@@ -351,14 +351,14 @@
     <published>2026-12-15T07:03:21+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/cycling/articles/cx4gnqygjnleo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Lack of response to Tarling death unbearable, says father]]></title>
-    <updated>2026-12-14T21:12:15+00:00</updated>
-    <content type="html"><![CDATA[<p>The father of cyclist Fin Tarling, who died in a collision with a van during a race, says there has been an "unbearable" lack of subsequent action from the sport's world governing body.
+    <id>https://www.bbc.co.uk/sport/football/articles/cr20v920218qo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA['A lot of confusion' - why isn't Earps starting for London City?]]></title>
+    <updated>2026-12-15T07:16:16+00:00</updated>
+    <content type="html"><![CDATA[<p>Mary Earps sat on the bench as London City goalkeeper Elene Lete struggled at the weekend - so why isn't the ex-England number one starting?
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/cycling/articles/cx4gnqygjnleo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[The father of cyclist Fin Tarling, who died in a collision with a van during a race, says there has been an "unbearable" lack of subsequent action from the sport's world governing body.]]></summary>
-    <published>2026-12-14T21:12:15+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cr20v920218qo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[Mary Earps sat on the bench as London City goalkeeper Elene Lete struggled at the weekend - so why isn't the ex-England number one starting?]]></summary>
+    <published>2026-12-15T07:16:16+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/c64gnvvz0j12o?at_medium=RSS&amp;at_campaign=rss</id>
