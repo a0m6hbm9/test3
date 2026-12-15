@@ -1,3 +1,51 @@
+### 輝達再陷出口危機！　美議員要求撤對中出口許可 - 國際
+
+*2026-12-15 14:10｜華視新聞網*
+
+輝達再陷出口危機！ 美議員要求撤對中出口許可
+
+輝達晶片走私風波持續延燒！美國跨黨派參議員14日聯名致函商務部長盧特尼克，要求美國政府立即撤銷或暫停輝達AI晶片和伺服器系統，銷往中國及東南亞中間商的所有現行出口許可。
+
+4名跨黨派議員，一共提出10項要求，除了加強打擊晶片走私網絡，將新加坡企業Megaspeed的關聯企業列入出口管制黑名單，還要求徹查輝達現任和前任高層，是否曾向聯邦官員作出不實或具誤導性的陳述，甚至涉嫌違反出口管制法規。
+
+盧特尼克預計將在美東時間17日出席聯邦參議院銀行委員會公開聽證會，議員更要求他在作證前，就以書面確認是否已經落實相關措施。
+
+[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
+
+川普受訪讚魏哲家是傑出人才 稱台積電將在德州建廠
+
+輝達晶片走私風波 中國取得管道及國產技術進展受關注
+
+美媒：盧比歐憂輝達不利對中政策 向川普示警國安威脅
+
+范斯：未見黃仁勳犯罪證據 輝達晶片對AI領先至關重要
+
+晶片業者尋求降低對輝達依賴 SK海力士台積電面臨營收集中風險
+
+川普稱與習近平對AI監管有共識 將合作制定安全規範
+
+黃仁勳捲間諜疑雲 輝達設國安出口管制監督委員會
+
+黃仁勳醜聞掀客戶疑慮 恐危及輝達中國數十億美元業務
+
+輝達擴大國安出口管制 追蹤高階AI晶片防止非法轉運
+
+Megaspeed遭美列黑名單 黃循財：查有無違反新加坡法律
+
+美加強管制輝達晶片 專家籲台灣AI供應鏈正視地緣政治風險
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/UT55Bq_n1FU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/yIuWO1M_KE8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/g6Kk4CX4-3I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/OYRDwTElqsU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+標籤：美國、走私、晶片、輝達、黃仁勳
+
+
+---
 ### 12強連霸考驗多　中職會長換人.球員徵召添變數 - 運動
 
 *2026-12-15 13:55｜華視新聞網*
@@ -18,13 +66,13 @@
 
 一級國際賽接踵而來，2027年底的12強賽，除了要拚衛冕，也攸關2028洛杉磯奧運資格。負責組訓的中職聯盟，又面臨會長交接之際，考驗Team Taiwan的內部整合。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/-f60TilVwoI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/UT55Bq_n1FU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/qdtdPIa47aI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/yIuWO1M_KE8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/oDS8hnQdwHo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/g6Kk4CX4-3I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/eJR9uDepZRc/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/OYRDwTElqsU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612033108047.jpg"></div>
 
@@ -33,70 +81,6 @@
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112155.jpg"></div>
 
 標籤：球員、徵召、中職、會長、Team Taiwan
-
-
----
-### 賴清德南下「同框」出席活動　外傳陳其邁接閣揆 - 政治
-
-*2026-12-15 13:50｜華視新聞網*
-
-賴清德南下「同框」出席活動 外傳陳其邁接閣揆
-
-總統賴清德15日上午南下和高雄市長陳其邁共同出席宗教團體表揚大會，2人同時間抵達會場，而隨著九合一選舉落幕，外界也關心內閣改組與人事布局，有風聲傳出陳其邁可能接任行政院長，而行政院副院長鄭麗君可能轉任駐美代表，對此，行政院長卓榮泰上午也回應，目前沒有討論相關議題。
-
-記者VS.總統賴清德說：「總統，內閣會改組嗎，其邁市長有機會接閣揆嗎。」被問到內閣改組議題，總統賴清德笑而不語，一旁高雄市長陳其邁則是揮手示意。
-
-15日上午，賴清德南下和陳其邁一同出席115年宗教團體表揚大會，兩人進場前不斷交談，總統賴清德說：「能夠自由的從事各項活動是因為台灣是一個，百分之百的民主國家。」高雄市長陳其邁說：「今天特別要代表我們高雄市歡迎所有160家，獲獎的宗教團體能夠來到高雄。」
-
-一前一後上台致詞，賴清德跟陳其邁在頒獎過程沒有太多互動，在九合一選舉結束後，外界有風聲，陳其邁可能接任行政院長，現任行政院副院長鄭麗君，則可能轉任駐美代表，負責台美關係及後續經貿協商，兩人上午都沒有多做回應，而行政院長卓榮泰上午接受訪問時僅簡短表示，行政院長卓榮泰說：「目前都沒有談論相關的議題。」
-
-內閣人事異動傳聞再起，對於外界揣測，卓榮泰回答，還沒討論相關議題，而民進黨立院黨團幹事長莊瑞雄日前受訪時指出，關於鄭麗君轉任駐美代表的說法純屬傳聞，但針對外界猜測陳其邁接任閣揆相當合理，不過仍會尊重總統賴清德的人事布局。
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/-f60TilVwoI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/qdtdPIa47aI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/oDS8hnQdwHo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/eJR9uDepZRc/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612013107052.jpg"></div>
-
-標籤：陳其邁、賴清德、內閣
-
-
----
-### 耗資3342萬！　「全國首座」廢棄漁網處理場落成 - 綜合
-
-*2026-12-15 13:45｜華視新聞網*
-
-耗資3342萬！ 「全國首座」廢棄漁網處理場落成
-
-廢棄漁網該如何處裡，一直是難以解決的重要環保議題。宜蘭縣蘇澳鎮的南方澳漁港，在中央與宜蘭縣政府合作之下，耗資3342萬元，設置全國第一座廢棄漁網具整備曝曬處理場，能有效將漁網進行分類回收，再透過分類清洗曝曬與撕碎等標準化作業，把漁業垃圾轉變為可合法清除處理，或可再生利用的材料，讓海洋廢棄物轉化為循環經濟的新資源。
-
-工作人員說：「正常是要把它拉開啦，一個小時差不多500公斤。」工作人員合力抓住一大把廢棄漁網，用刀子割開先做簡單地初步處理，因為接下來，要將重責大任交給它。
-
-將廢棄漁網送上，高效能網具破碎機，漁網瞬間變成細微碎屑，再進行分類，蘇澳漁會總幹事陳春生，蘇澳漁會總幹事陳春生說：「可燃的有一些可以作為燃燒棒，燃燒棒就可以去到包括我們的水泥工廠，不可利用的部分，我們要怎樣處理完畢，然後拿到垃圾焚化爐去焚燒完成。」
-
-這裡是全台第一座，位在南方澳的廢棄漁網具整備曝曬處理場，是中央與縣府聯手耗資3342萬元，除了有專屬的整備曝曬場，還引進要價692萬元的高效能網具破碎機，讓原本體積龐大，難以搬運的廢棄網具與繩索，即時被裁切破碎，大幅縮小體積，釋放碼頭周邊空間，使漁事作業保持順暢安全，也大幅降低後端清運與處理成本。
-
-透過標準化作業，一條龍式將廢棄漁網進行分類清洗曝曬撕碎，轉化漁業垃圾，海保署長陸曉筠說：「它可以再利用欸，它可以變成是衣服，剛才理事長也提到，變成衣服，變成袋子，變成各式各樣的東西。」南方澳是國內3大漁港之一，過去廢棄漁網多採掩埋處理，不僅耗費空間，也將廢棄物與海洋汙染風險留給子孫，現在希望透過處理場，達到資源回收再生的循環經濟新模式，翻轉廢棄漁網百年不爛的環保難題。
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/-f60TilVwoI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/qdtdPIa47aI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/oDS8hnQdwHo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/eJR9uDepZRc/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611233104405.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610173090787.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610143089826.jpg"></div>
-
-標籤：漁網、廢棄、首座、處理場
 
 
 ---
@@ -120,13 +104,13 @@
 
 高雄市警鳳山分局偵查隊副隊長李沐浤說：「從案發至查獲，不到兩小時，詳細犯案動機，仍待進一步釐清。」而動手砍人的男子因為無法正常對話，還留在警局偵訊，全案將朝殺人未遂移送偵辦。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/-f60TilVwoI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/UT55Bq_n1FU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/qdtdPIa47aI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/yIuWO1M_KE8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/oDS8hnQdwHo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/g6Kk4CX4-3I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/eJR9uDepZRc/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/OYRDwTElqsU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/69/53/eb/cf/6953ebcf4cde28b632d69192152c0b9e.webp"></div>
 
@@ -166,13 +150,13 @@
 
 東北季風逐漸減弱 溫度回升 迎風面仍須留意局部大雨
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/-f60TilVwoI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/UT55Bq_n1FU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/qdtdPIa47aI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/yIuWO1M_KE8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/oDS8hnQdwHo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/g6Kk4CX4-3I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/eJR9uDepZRc/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/OYRDwTElqsU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112144.jpg"></div>
 
@@ -206,13 +190,13 @@ G20風會川普大讚台積電 邀習近平率先發言
 
 至於曾發文吐露太累了想退休的，民政局長陳永德確定卸任，將轉任國民黨北市黨部主委，民政局長陳永德VS.記者說：「對，可能會接任市黨部主委，(市長沒有慰留您)，沒有沒有，我自己選擇的。」至於北市小內閣是否納入民眾黨人士，蔣萬安重申人才不分黨派沒把話說死，也為北市府藍白合布局留下伏筆。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/-f60TilVwoI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/UT55Bq_n1FU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/qdtdPIa47aI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/yIuWO1M_KE8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/oDS8hnQdwHo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/g6Kk4CX4-3I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/eJR9uDepZRc/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/OYRDwTElqsU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612053108747.jpg"></div>
 
@@ -240,13 +224,13 @@ G20風會川普大讚台積電 邀習近平率先發言
 
 原本想減輕育兒負擔，卻發生異常加熱情況，引發產品安全疑慮，對此當事業者回應，接獲產品異常情形後，已經立即啟動調查，同時安排回收異常機台，進行檢驗、測試及原因分析，依據調查結果採取必要的改善，及處置措施，保障消費者的安全與權益。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/-f60TilVwoI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/UT55Bq_n1FU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/qdtdPIa47aI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/yIuWO1M_KE8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/oDS8hnQdwHo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/g6Kk4CX4-3I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/eJR9uDepZRc/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/OYRDwTElqsU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112144.jpg"></div>
 
@@ -274,13 +258,13 @@ G20風會川普大讚台積電 邀習近平率先發言
 
 除了養象龜，飼主家中還養了許多鸚鵡，相當喜愛小動物，如今愛龜失蹤飼主已經報警求助，而他的鄰居也幫忙在社群平台PO文，希望號召網友揪出偷龜賊。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/-f60TilVwoI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/UT55Bq_n1FU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/qdtdPIa47aI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/yIuWO1M_KE8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/oDS8hnQdwHo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/g6Kk4CX4-3I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/eJR9uDepZRc/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/OYRDwTElqsU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112144.jpg"></div>
 
@@ -312,13 +296,13 @@ G20風會川普大讚台積電 邀習近平率先發言
 
 至於收取70萬高額清潔費，被指控的第19屆主委澄清，這項規約並無通過審議，是管委會另一名委員個人作為，都發局也表示，召開區權會須由合法召集人召集，若對方無正當理由拒絕召開，依公寓大廈管理條例最高可罰1萬5千元，至於管委會改選交接爭議仍有待司法釐清。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/-f60TilVwoI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/UT55Bq_n1FU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/qdtdPIa47aI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/yIuWO1M_KE8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/oDS8hnQdwHo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/g6Kk4CX4-3I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/eJR9uDepZRc/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/OYRDwTElqsU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612053108866.jpg"></div>
 
@@ -352,13 +336,13 @@ G20峰會，14日在美國佛羅里達州盛大登場！身為東道主的美國
 
 結束白天的會議行程，川普夫婦晚間轉往海湖莊園，川普預計還會在當地時間15日晚間，另外設宴款待習近平，白天才在會議桌上交鋒的兩人，能否在餐桌上化解貿易分歧，也成了全球關注焦點。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/-f60TilVwoI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/UT55Bq_n1FU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/qdtdPIa47aI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/yIuWO1M_KE8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/oDS8hnQdwHo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/g6Kk4CX4-3I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/eJR9uDepZRc/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/OYRDwTElqsU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612143111729.jpg"></div>
 
@@ -386,13 +370,13 @@ G20峰會，14日在美國佛羅里達州盛大登場！身為東道主的美國
 
 何欣純這趟苗栗行，先到後龍山邊媽祖宮參拜，隨後還要前往通霄白沙屯拱天宮，向兩位媽祖表達感謝，距離25日入住市府剩下10天，何欣純除了感謝媽祖庇佑，更祈求市政推動順利。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/-f60TilVwoI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/UT55Bq_n1FU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/qdtdPIa47aI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/yIuWO1M_KE8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/oDS8hnQdwHo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/g6Kk4CX4-3I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/eJR9uDepZRc/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/OYRDwTElqsU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612133111646.jpg"></div>
 
@@ -422,13 +406,13 @@ G20峰會，14日在美國佛羅里達州盛大登場！身為東道主的美國
 
 影片曝光後不少網友紛紛留言，「會永遠記得這六年有你的高雄」、「聽第一句就掉眼淚」、「看到哭是正常的嗎」、「謝謝邁邁市長」、「中午而已耶 就要逼人流淚」、「為什麼加了好多洋蔥」、「影片有洋蔥」、「留友邊吃午飯邊哭」等。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/-f60TilVwoI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/UT55Bq_n1FU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/qdtdPIa47aI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/yIuWO1M_KE8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/oDS8hnQdwHo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/g6Kk4CX4-3I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/eJR9uDepZRc/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/OYRDwTElqsU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112148.jpg"></div>
 
@@ -456,13 +440,13 @@ YouTuber「大豐大哥大」李大豐來自英國，目前居住在高雄，時
 
 聲明強調，如果有關頻道或李大豐本人的商業合作或活動邀約，請一律透過官方聯絡信箱與團隊聯繫，最後也祝福父親一切順利，感謝外界的關心與理解。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/-f60TilVwoI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/UT55Bq_n1FU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/qdtdPIa47aI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/yIuWO1M_KE8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/oDS8hnQdwHo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/g6Kk4CX4-3I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/eJR9uDepZRc/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/OYRDwTElqsU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/cf/4d/b2/6e/cf4db26eedac51192a1030a2b23f2ab0.webp"></div>
 
@@ -496,13 +480,13 @@ YouTuber「大豐大哥大」李大豐來自英國，目前居住在高雄，時
 
 近期挺鄭、拱盧兩派人馬隔空交火，從黨主席路線到未來大選布局，歧見始終難解。這場鄭盧會能否化解黨內分歧，穩住基層不安，也成為藍營接下來的觀察焦點。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/-f60TilVwoI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/UT55Bq_n1FU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/qdtdPIa47aI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/yIuWO1M_KE8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/oDS8hnQdwHo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/g6Kk4CX4-3I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/eJR9uDepZRc/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/OYRDwTElqsU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612093110036.jpg"></div>
 
@@ -526,13 +510,13 @@ YouTuber「大豐大哥大」李大豐來自英國，目前居住在高雄，時
 
 而主辦單位稍早也在社群平台發文，今日全面啟售門票現已售罄。售票系統將整理未完成結帳及退票票券，於12月18日(五） 19:00 重新釋票。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/-f60TilVwoI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/UT55Bq_n1FU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/qdtdPIa47aI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/yIuWO1M_KE8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/oDS8hnQdwHo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/g6Kk4CX4-3I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/eJR9uDepZRc/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/OYRDwTElqsU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611203103340.jpg"></div>
 
@@ -572,13 +556,13 @@ YouTuber「大豐大哥大」李大豐來自英國，目前居住在高雄，時
 
 (九)烏日區： 榮泉里、湖日里、九德里、五光里、前竹里、仁德里、光明里、烏日里(部分)、三和里(部分)、東園里(部分)。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/-f60TilVwoI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/UT55Bq_n1FU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/qdtdPIa47aI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/yIuWO1M_KE8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/oDS8hnQdwHo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/g6Kk4CX4-3I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/eJR9uDepZRc/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/OYRDwTElqsU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/1c/83/13/7e/1c83137e6a5421eb2a206b4bfe679ebc.webp"></div>
 
@@ -596,7 +580,7 @@ YouTuber「大豐大哥大」李大豐來自英國，目前居住在高雄，時
 
 打翻水壺害誠品書浸溼！她霸氣花1.4萬買下還要免費送 網讚：太有品！
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/ad/4f/c6/a7/ad4fc6a773ef2d80ebdb558887b3f49b.webp" alt="圖／資料照"></div><p align="center"><em>圖／資料照</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fad%2F4f%2Fc6%2Fa7%2Fad4fc6a773ef2d80ebdb558887b3f49b.webp&q=75" alt="圖／資料照"></div><p align="center"><em>圖／資料照</em></p>
 
 實在太有品了！一名女網友昨天(13日)發文分享，自己去逛台中勤美誠品，因不慎打翻水壺，導致架上整排書全被浸溼，事後她負責任買下這些書，花費高達1萬4124元，並宣布要免費送給需要的人。貼文一出，立刻在threads掀起熱議。
 
@@ -608,17 +592,17 @@ YouTuber「大豐大哥大」李大豐來自英國，目前居住在高雄，時
 
 不過，原PO說，有先依照明細把書單整理出來，如果她有私訊回應的話，請詢問人告訴她要哪一本。另外，她沒有開賣貨便和轉帳，所以希望盡量以台中北區面交為主。其他網友則留言提醒，已經有詐騙集團來盜圖，大家務必小心堤坊。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/-f60TilVwoI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/UT55Bq_n1FU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/qdtdPIa47aI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/yIuWO1M_KE8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/oDS8hnQdwHo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/g6Kk4CX4-3I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/eJR9uDepZRc/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/OYRDwTElqsU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612033107923.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612143111988.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612143111988.jpg&q=75"></div>
 
 標籤：網友、誠品、水壺、書籍、消費、贈送
 
@@ -644,13 +628,13 @@ YouTuber「大豐大哥大」李大豐來自英國，目前居住在高雄，時
 
 盧秀燕要不要參選總統大位，檯面上沒有鬆口，檯面下卻展開布局，國民黨提名總統規則未明，盧秀燕似乎已提前就位。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/-f60TilVwoI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/UT55Bq_n1FU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/qdtdPIa47aI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/yIuWO1M_KE8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/oDS8hnQdwHo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/g6Kk4CX4-3I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/eJR9uDepZRc/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/OYRDwTElqsU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612143111897.jpg"></div>
 
@@ -662,43 +646,117 @@ YouTuber「大豐大哥大」李大豐來自英國，目前居住在高雄，時
 
 
 ---
-### 「蓬萊米百年特展暨市集活動」11/28-29華山盛大登場 - 產業
+### 台南百年古蹟知事官邸生活館明年三月結束營業 即日起全館商品大優惠 - 產業
 
-*2026-12-14 11:36｜華視新聞網*
+*2026-12-15 14:35｜華視新聞網*
 
-「蓬萊米百年特展暨市集活動」11/28-29華山盛大登場
+台南百年古蹟知事官邸生活館明年三月結束營業 即日起全館商品大優惠
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F89%2F52%2F0b%2F62%2F89520b628c0b337376a3cf5b00a22a9c.webp&q=75" alt="蓬萊米百年特展暨市集活動"></div><p align="center"><em>蓬萊米百年特展暨市集活動</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/6b/38/75/8c/6b38758c0847228fd5932cd97d86b0ef.webp" alt="台南知事官邸生活館明年三月底結束營業"></div><p align="center"><em>台南知事官邸生活館明年三月底結束營業</em></p>
 
-從1926年育成的第一粒蓬萊米，到如今餐桌上不可或缺的熱飯，蓬萊米在今年迎來百年里程碑。農業部特別以「一粒米的時代行旅」為題，於11月28日至29日在臺北華山1914文創園區東2C及東2D館推出「蓬萊米百年特展暨市集活動」。農業部胡忠一次長指出，臺灣稻米已從提升量產，蛻變為追求極致口感，近年來更積極導入AI科技，以因應氣候變遷；臺灣米風味口感同時也深受日本消費者的喜愛，114年更外銷逾萬噸支援日本缺糧危機。胡次長表示，本次特展除展現稻米世紀育種脈絡，現場更規劃食米教育互動體驗、「精饌米獎」品牌米試吃，並集結優質米糧業者舉辦市集活動，誠摯邀請國人於週末投完票後，前往共同見證臺灣米食百年的傳承與榮耀。
+雖然挺過了疫情，但附近地下道封閉，交通衝擊等等因素，有最浪漫古蹟封號的台南知事官邸，宣布明年三月底結束營運。館方自即日起至熄燈日止，全面展開「感恩告別特惠」，除了館內精選文創商品、家具選物、藝術展品特賣優惠外，更釋出活動與館內設備，邀請所有市民與喜愛官邸的朋友把握最後機會帶走屬於知事官邸的生活美學記憶，開放同業與創業者整批議價，希望讓美學設備在其他地方繼續發揮價值。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Ff3%2F45%2Ffb%2F33%2Ff345fb334b882271c21e7c71d147b120.webp&q=75" alt="光影長廊探索百年蓬萊米的演進"></div><p align="center"><em>光影長廊探索百年蓬萊米的演進</em></p>
+台南知事官邸建於1900年，是台灣現存典型的英國南洋殖民樣式建築。日治時期除了作為台南知事官邸，更兼任日本皇族來台期間的「御泊所」，包含昭和天皇在內都曾在此停留，見證台灣百年來的歷史變遷。自2020年轉型為「知事官邸生活館」後，經營團隊保留古蹟原有風貌，並開辦展覽、美學課程、家居選物、午茶及餐酒等多元項目。近7年間舉辦過多場極具口碑的展覽與風格活動，將古蹟打造成市民體驗美學的日常空間。近日團隊宣布將於明年3月底退場，後續這棟百年建築將由台南市文化局與新經營者重新規劃決定。
 
-農業部說明，本次特展在華山園區精心規劃四大核心展區與寓教於樂的互動體驗，非常適合全家大小及親子一同前來探索學習。展覽首先引領民眾穿越第一展區「時代的演進」，回顧蓬萊米自1926年定名，見證從以前「能吃飽」就好，到現在追求「香Q好吃」，看似平常的白飯，藏著無數人的智慧與汗水；第二展區「土地、農民與生活」透過傳統農耕機具實體展示，重現早期鄰舍互助與順應節氣的農村生活記憶；第三展區「從田裡到餐桌」則呈現稻穀蛻變為米飯的過程，現場打造古早「割稻飯」打卡場景，並規劃精饌米獎好米試吃活動，外食族民眾在外用餐時認明「臺灣米標章」，即可輕鬆吃到品質新鮮的優質國產米，為日常飲食健康把關。
+營業日進入倒數，館方宣布即日起至2027年3月31日止，舉辦感恩特賣活動。商品範圍除了設計選物、文創產品、風格擺飾外，過去策展留存的精緻展示品也將釋出。此外，針對餐飲同業與市集主辦，館內展演燈光音響、活動桌椅、市集攤位架、展示櫃等，亦全面開放現場看貨洽詢，接受整批打包，希望讓這些美學設備在其他地方繼續發揮價值。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F80%2F32%2F2a%2F8c%2F80322a8ca429cd0d7819135d4f4b25c7.webp&q=75" alt="現場有親子共學互動闖關任務"></div><p align="center"><em>現場有親子共學互動闖關任務</em></p>
+【台南知事官邸生活館－營業與感恩特惠資訊】
 
-至於第四展區「蓬萊米科技發展區」，則呈現全國農業試驗所及七大農業改良場以現代科技守護稻米的成果，讓每一口飯更好吃、更友善環境，包括面對極端氣候，育出更耐熱、節水的新品種，利用無人機、AI智慧監測與智慧水門落實精準控水，達到省水減碳；以及推出義式燉飯米、清酒專用米與多元米烘焙製品等，讓米食成為您我飲食日常。為了吸引更多親子共學，現場將推出「時空米粒集章護照」闖關任務，只要在展區完成農業趣味問答集滿印章，或參加「蓬萊米大搜查」化身米糧偵探尋找指定打卡線索並拍照上傳Facebook，即可至服務台兌換精美限量米禮，讓小朋友玩得開心、滿載而歸！
+• 地點： 台南市東區衛民街1號（前鋒路博愛國小旁）
 
-除了四大主題展區外，米糧市集更是本次百年盛會不容錯過的焦點。全臺各地優質好米、純米製成的米蛋糕、米漢堡、米鳳梨酥、米蛋捲及各式米點心伴手禮，提供消費者一站式購足在地好米的絕佳機會。為實質回饋支持國產優質好米的民眾，農業部特別規劃「市集消費滿額贈」超值優惠活動，凡於市集各攤位消費累積達到指定門檻，憑消費憑證即可兌換限量好禮！
+• 營業時間： 週二至週日 11:00 - 20:00（每週一公休）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F10%2F17%2F35%2F24%2F10173524ab5079c7211f8d0bea4578dd.webp&q=75" alt="米糧市集"></div><p align="center"><em>米糧市集</em></p>
+• 活動期間： 即日起至2027年3月31日止
 
-11月28日至29日適逢週末假期，民眾在投下神聖一票、履行公民權利之餘，歡迎攜家帶眷相約華山1914文創園區，共同見證蓬萊米走過百年的璀璨歷程，親身感受臺灣稻作一路走來的科技進程與豐碩研發成果，並力挺在地辛勤耕耘的稻農與優質品牌，把產地直送的優質米糧與安心美味打包帶回家！
+• 活動內容： 館內商品優惠、展品與生財活動設備現況出清
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/-f60TilVwoI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+近七年來，台南知事官邸生活館舉辦多場藝文活動
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/qdtdPIa47aI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/df/c6/36/6c/dfc6366cead59b3837e0f996a6435a81.webp" alt="近七年來，台南知事官邸生活館舉辦多場藝文活動"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/oDS8hnQdwHo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/84/5b/d8/4f/845bd84fa791b67da82007b22facdcd9.webp" alt="館內展覽空間也有不定期藝術策展"></div><p align="center"><em>館內展覽空間也有不定期藝術策展</em></p>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/eJR9uDepZRc/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/a8/19/3e/c8/a8193ec8a0d245b7c54766b6b5e94b0c.webp" alt="即日起至明年三月底館方舉辦展品特賣會"></div><p align="center"><em>即日起至明年三月底館方舉辦展品特賣會</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202611%2F202611253105022.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/UT55Bq_n1FU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202610%2F202610223092826.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/yIuWO1M_KE8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-標籤：蓬萊米
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/g6Kk4CX4-3I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/OYRDwTElqsU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112176.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112166.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112156.jpg"></div>
+
+標籤：文創、台南知事官邸
+
+
+---
+### 賴清德南下「同框」出席活動　外傳陳其邁接閣揆 - 政治
+
+*2026-12-15 13:50｜華視新聞網*
+
+賴清德南下「同框」出席活動 外傳陳其邁接閣揆
+
+總統賴清德15日上午南下和高雄市長陳其邁共同出席宗教團體表揚大會，2人同時間抵達會場，而隨著九合一選舉落幕，外界也關心內閣改組與人事布局，有風聲傳出陳其邁可能接任行政院長，而行政院副院長鄭麗君可能轉任駐美代表，對此，行政院長卓榮泰上午也回應，目前沒有討論相關議題。
+
+記者VS.總統賴清德說：「總統，內閣會改組嗎，其邁市長有機會接閣揆嗎。」被問到內閣改組議題，總統賴清德笑而不語，一旁高雄市長陳其邁則是揮手示意。
+
+15日上午，賴清德南下和陳其邁一同出席115年宗教團體表揚大會，兩人進場前不斷交談，總統賴清德說：「能夠自由的從事各項活動是因為台灣是一個，百分之百的民主國家。」高雄市長陳其邁說：「今天特別要代表我們高雄市歡迎所有160家，獲獎的宗教團體能夠來到高雄。」
+
+一前一後上台致詞，賴清德跟陳其邁在頒獎過程沒有太多互動，在九合一選舉結束後，外界有風聲，陳其邁可能接任行政院長，現任行政院副院長鄭麗君，則可能轉任駐美代表，負責台美關係及後續經貿協商，兩人上午都沒有多做回應，而行政院長卓榮泰上午接受訪問時僅簡短表示，行政院長卓榮泰說：「目前都沒有談論相關的議題。」
+
+內閣人事異動傳聞再起，對於外界揣測，卓榮泰回答，還沒討論相關議題，而民進黨立院黨團幹事長莊瑞雄日前受訪時指出，關於鄭麗君轉任駐美代表的說法純屬傳聞，但針對外界猜測陳其邁接任閣揆相當合理，不過仍會尊重總統賴清德的人事布局。
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/UT55Bq_n1FU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/yIuWO1M_KE8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/g6Kk4CX4-3I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/OYRDwTElqsU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612013107052.jpg"></div>
+
+標籤：陳其邁、賴清德、內閣
+
+
+---
+### 耗資3342萬！　「全國首座」廢棄漁網處理場落成 - 綜合
+
+*2026-12-15 13:45｜華視新聞網*
+
+耗資3342萬！ 「全國首座」廢棄漁網處理場落成
+
+廢棄漁網該如何處裡，一直是難以解決的重要環保議題。宜蘭縣蘇澳鎮的南方澳漁港，在中央與宜蘭縣政府合作之下，耗資3342萬元，設置全國第一座廢棄漁網具整備曝曬處理場，能有效將漁網進行分類回收，再透過分類清洗曝曬與撕碎等標準化作業，把漁業垃圾轉變為可合法清除處理，或可再生利用的材料，讓海洋廢棄物轉化為循環經濟的新資源。
+
+工作人員說：「正常是要把它拉開啦，一個小時差不多500公斤。」工作人員合力抓住一大把廢棄漁網，用刀子割開先做簡單地初步處理，因為接下來，要將重責大任交給它。
+
+將廢棄漁網送上，高效能網具破碎機，漁網瞬間變成細微碎屑，再進行分類，蘇澳漁會總幹事陳春生，蘇澳漁會總幹事陳春生說：「可燃的有一些可以作為燃燒棒，燃燒棒就可以去到包括我們的水泥工廠，不可利用的部分，我們要怎樣處理完畢，然後拿到垃圾焚化爐去焚燒完成。」
+
+這裡是全台第一座，位在南方澳的廢棄漁網具整備曝曬處理場，是中央與縣府聯手耗資3342萬元，除了有專屬的整備曝曬場，還引進要價692萬元的高效能網具破碎機，讓原本體積龐大，難以搬運的廢棄網具與繩索，即時被裁切破碎，大幅縮小體積，釋放碼頭周邊空間，使漁事作業保持順暢安全，也大幅降低後端清運與處理成本。
+
+透過標準化作業，一條龍式將廢棄漁網進行分類清洗曝曬撕碎，轉化漁業垃圾，海保署長陸曉筠說：「它可以再利用欸，它可以變成是衣服，剛才理事長也提到，變成衣服，變成袋子，變成各式各樣的東西。」南方澳是國內3大漁港之一，過去廢棄漁網多採掩埋處理，不僅耗費空間，也將廢棄物與海洋汙染風險留給子孫，現在希望透過處理場，達到資源回收再生的循環經濟新模式，翻轉廢棄漁網百年不爛的環保難題。
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/UT55Bq_n1FU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/yIuWO1M_KE8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/g6Kk4CX4-3I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/OYRDwTElqsU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611233104405.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610173090787.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610143089826.jpg"></div>
+
+標籤：漁網、廢棄、首座、處理場
 
 
 ---
@@ -720,13 +778,13 @@ YouTuber「大豐大哥大」李大豐來自英國，目前居住在高雄，時
 
 隨著時代轉變，刺繡產業也走向機械化，即便機器刺繡逐漸取代人工，謝玉華沒有放下手中的針線，持續用雙手延續傳統老工藝。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/-f60TilVwoI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/UT55Bq_n1FU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/qdtdPIa47aI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/yIuWO1M_KE8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/oDS8hnQdwHo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/g6Kk4CX4-3I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/eJR9uDepZRc/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/OYRDwTElqsU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612013107330.jpg"></div>
 
@@ -772,13 +830,13 @@ Skubal正式降臨紐約 霸氣喊話「在大都會退休」
 
 新勞資協議談不攏 大聯盟宣布12/2下午正式封館
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/-f60TilVwoI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/UT55Bq_n1FU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/qdtdPIa47aI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/yIuWO1M_KE8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/oDS8hnQdwHo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/g6Kk4CX4-3I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/eJR9uDepZRc/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/OYRDwTElqsU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612093110004.jpg"></div>
 
@@ -808,19 +866,19 @@ Skubal正式降臨紐約 霸氣喊話「在大都會退休」
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/9c/dd/bd/bd/9cddbdbd22b3b6add211a92a895eb033.webp" alt="放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/-f60TilVwoI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/UT55Bq_n1FU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/qdtdPIa47aI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/yIuWO1M_KE8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/oDS8hnQdwHo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/g6Kk4CX4-3I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/eJR9uDepZRc/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/OYRDwTElqsU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/08/43/d8/d7/0843d8d77eac5b29a7a20afbc211919d.webp"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/4a/bc/7d/19/4abc7d19a49365468cb4b9555476a3d6.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612143111988.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612143111988.jpg&q=75"></div>
 
 標籤：台達電、盧燕俐、鈔錢部署
 
@@ -868,17 +926,17 @@ Skubal正式降臨紐約 霸氣喊話「在大都會退休」
 
 從曾經的影子歌后，到如今唱出屬於自己的名字，歲月更迭歌聲依舊，林淑容始終懷抱對音樂的熱愛，唱著屬於自己的故事。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/-f60TilVwoI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/UT55Bq_n1FU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/qdtdPIa47aI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/yIuWO1M_KE8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/oDS8hnQdwHo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/g6Kk4CX4-3I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/eJR9uDepZRc/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/OYRDwTElqsU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612143111988.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612143111988.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612143111980.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612143111980.jpg&q=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612143111977.jpg"></div>
 
@@ -900,19 +958,19 @@ Skubal正式降臨紐約 霸氣喊話「在大都會退休」
 
 主辦單位設置了18個永續展區，要寓教於樂，傳達環境永續、愛護自然生態的理念，現場還有親子設施可以讓家長和小朋友一起同樂，希望能讓大小朋友，在探索萬物同時，一起為環境永續盡一份心力。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/-f60TilVwoI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/UT55Bq_n1FU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/qdtdPIa47aI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/yIuWO1M_KE8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/oDS8hnQdwHo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/g6Kk4CX4-3I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/eJR9uDepZRc/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/OYRDwTElqsU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202602/20260228-1266964.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612143111988.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612143111988.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612143111980.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612143111980.jpg&q=75"></div>
 
 標籤：宜蘭、環境、博覽會、永續
 
@@ -954,13 +1012,13 @@ Skubal正式降臨紐約 霸氣喊話「在大都會退休」
 
 傳魏平政空降參選 謝衣鳯等3人籲中央擇1人徵召
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/-f60TilVwoI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/UT55Bq_n1FU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/qdtdPIa47aI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/yIuWO1M_KE8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/oDS8hnQdwHo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/g6Kk4CX4-3I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/eJR9uDepZRc/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/OYRDwTElqsU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202607/202607083053289.jpg"></div>
 
@@ -992,13 +1050,13 @@ Skubal正式降臨紐約 霸氣喊話「在大都會退休」
 
 只是tripleS有兩名成員，疑似因為護照問題，無法如期抵達，臨時取消今日的登台，粉絲說：「主辦單位跟相關售票單位應該要有一些補償的措施，不然對歌迷來說，真的是還滿傷心的，如果可以退的話，可能會退啦。」，粉絲難免失望，還有人喊退票，不過大部分的還是期待，她們第二場的精彩表演。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/-f60TilVwoI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/UT55Bq_n1FU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/qdtdPIa47aI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/yIuWO1M_KE8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/oDS8hnQdwHo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/g6Kk4CX4-3I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/eJR9uDepZRc/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/OYRDwTElqsU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/78/1f/58/5c/781f585ce3351b3e886ae8e4ac097362.webp"></div>
 

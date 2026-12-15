@@ -38,7 +38,7 @@
 
 凝聚全球越南智慧：从愿景走向行动 共筑2045年越南梦想
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F15%2F615-7-41-9.png&q=75" alt="2027 APEC越南年：彰显越南在重要多边机制中的引领能力"></div><p align="center"><em>2027 APEC越南年：彰显越南在重要多边机制中的引领能力</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/615-7-41-9.png?w=800&ssl=1&quality=1" alt="2027 APEC越南年：彰显越南在重要多边机制中的引领能力"></div><p align="center"><em>2027 APEC越南年：彰显越南在重要多边机制中的引领能力</em></p>
 
 2027 APEC“越南年”：彰显越南在重要多边机制中的引领能力
 
@@ -662,7 +662,7 @@ Rosoboronexport公司代表强调，俄方提议立足于本国国防工业的�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F15%2F515-7-41-7.png&q=75" alt="凝聚全球越南智慧：从愿景走向行动 共筑2045年越南梦想"></div><p align="center"><em>凝聚全球越南智慧：从愿景走向行动 共筑2045年越南梦想</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F15%2F615-7-41-9.png&q=75" alt="2027 APEC越南年：彰显越南在重要多边机制中的引领能力"></div><p align="center"><em>2027 APEC越南年：彰显越南在重要多边机制中的引领能力</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/615-7-41-9.png?w=800&ssl=1&quality=1" alt="2027 APEC越南年：彰显越南在重要多边机制中的引领能力"></div><p align="center"><em>2027 APEC越南年：彰显越南在重要多边机制中的引领能力</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F15%2F115-7-41-1.jpg&q=75" alt="越南与美国签署联合声明 宣布结束对等贸易协定谈判"></div><p align="center"><em>越南与美国签署联合声明 宣布结束对等贸易协定谈判</em></p>
 
@@ -706,7 +706,7 @@ Rosoboronexport公司代表强调，俄方提议立足于本国国防工业的�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F15%2F515-7-41-7.png&q=75" alt="凝聚全球越南智慧：从愿景走向行动 共筑2045年越南梦想"></div><p align="center"><em>凝聚全球越南智慧：从愿景走向行动 共筑2045年越南梦想</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F15%2F615-7-41-9.png&q=75" alt="2027 APEC越南年：彰显越南在重要多边机制中的引领能力"></div><p align="center"><em>2027 APEC越南年：彰显越南在重要多边机制中的引领能力</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/615-7-41-9.png?w=800&ssl=1&quality=1" alt="2027 APEC越南年：彰显越南在重要多边机制中的引领能力"></div><p align="center"><em>2027 APEC越南年：彰显越南在重要多边机制中的引领能力</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F15%2F115-7-41-1.jpg&q=75" alt="越南与美国签署联合声明 宣布结束对等贸易协定谈判"></div><p align="center"><em>越南与美国签署联合声明 宣布结束对等贸易协定谈判</em></p>
 
@@ -758,7 +758,7 @@ Rosoboronexport公司代表强调，俄方提议立足于本国国防工业的�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F15%2F515-7-41-7.png&q=75" alt="凝聚全球越南智慧：从愿景走向行动 共筑2045年越南梦想"></div><p align="center"><em>凝聚全球越南智慧：从愿景走向行动 共筑2045年越南梦想</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F15%2F615-7-41-9.png&q=75" alt="2027 APEC越南年：彰显越南在重要多边机制中的引领能力"></div><p align="center"><em>2027 APEC越南年：彰显越南在重要多边机制中的引领能力</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/615-7-41-9.png?w=800&ssl=1&quality=1" alt="2027 APEC越南年：彰显越南在重要多边机制中的引领能力"></div><p align="center"><em>2027 APEC越南年：彰显越南在重要多边机制中的引领能力</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F15%2F115-7-41-1.jpg&q=75" alt="越南与美国签署联合声明 宣布结束对等贸易协定谈判"></div><p align="center"><em>越南与美国签署联合声明 宣布结束对等贸易协定谈判</em></p>
 
@@ -824,7 +824,7 @@ Rosoboronexport公司代表强调，俄方提议立足于本国国防工业的�
 
 越共中央总书记、国家主席苏林出席二十国集团领导人峰会
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/615-7-41-9.png?w=800&ssl=1&quality=1" alt="2027 APEC越南年：彰显越南在重要多边机制中的引领能力"></div><p align="center"><em>2027 APEC越南年：彰显越南在重要多边机制中的引领能力</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F15%2F615-7-41-9.png&q=75" alt="2027 APEC越南年：彰显越南在重要多边机制中的引领能力"></div><p align="center"><em>2027 APEC越南年：彰显越南在重要多边机制中的引领能力</em></p>
 
 2027 APEC“越南年”：彰显越南在重要多边机制中的引领能力
 
@@ -978,7 +978,7 @@ Rosoboronexport公司代表强调，俄方提议立足于本国国防工业的�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F15%2F515-7-41-7.png&q=75" alt="凝聚全球越南智慧：从愿景走向行动 共筑2045年越南梦想"></div><p align="center"><em>凝聚全球越南智慧：从愿景走向行动 共筑2045年越南梦想</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F15%2F615-7-41-9.png&q=75" alt="2027 APEC越南年：彰显越南在重要多边机制中的引领能力"></div><p align="center"><em>2027 APEC越南年：彰显越南在重要多边机制中的引领能力</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/615-7-41-9.png?w=800&ssl=1&quality=1" alt="2027 APEC越南年：彰显越南在重要多边机制中的引领能力"></div><p align="center"><em>2027 APEC越南年：彰显越南在重要多边机制中的引领能力</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F15%2F115-7-41-1.jpg&q=75" alt="越南与美国签署联合声明 宣布结束对等贸易协定谈判"></div><p align="center"><em>越南与美国签署联合声明 宣布结束对等贸易协定谈判</em></p>
 
@@ -1228,7 +1228,7 @@ Rosoboronexport公司代表强调，俄方提议立足于本国国防工业的�
 
 凝聚全球越南智慧：从愿景走向行动 共筑2045年越南梦想
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F15%2F615-7-41-9.png&q=75" alt="2027 APEC越南年：彰显越南在重要多边机制中的引领能力"></div><p align="center"><em>2027 APEC越南年：彰显越南在重要多边机制中的引领能力</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/615-7-41-9.png?w=800&ssl=1&quality=1" alt="2027 APEC越南年：彰显越南在重要多边机制中的引领能力"></div><p align="center"><em>2027 APEC越南年：彰显越南在重要多边机制中的引领能力</em></p>
 
 2027 APEC“越南年”：彰显越南在重要多边机制中的引领能力
 
@@ -1290,7 +1290,7 @@ Rosoboronexport公司代表强调，俄方提议立足于本国国防工业的�
 
 凝聚全球越南智慧：从愿景走向行动 共筑2045年越南梦想
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F15%2F615-7-41-9.png&q=75" alt="2027 APEC越南年：彰显越南在重要多边机制中的引领能力"></div><p align="center"><em>2027 APEC越南年：彰显越南在重要多边机制中的引领能力</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/615-7-41-9.png?w=800&ssl=1&quality=1" alt="2027 APEC越南年：彰显越南在重要多边机制中的引领能力"></div><p align="center"><em>2027 APEC越南年：彰显越南在重要多边机制中的引领能力</em></p>
 
 2027 APEC“越南年”：彰显越南在重要多边机制中的引领能力
 
@@ -1376,7 +1376,7 @@ Rosoboronexport公司代表强调，俄方提议立足于本国国防工业的�
 
 凝聚全球越南智慧：从愿景走向行动 共筑2045年越南梦想
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F15%2F615-7-41-9.png&q=75" alt="2027 APEC越南年：彰显越南在重要多边机制中的引领能力"></div><p align="center"><em>2027 APEC越南年：彰显越南在重要多边机制中的引领能力</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/615-7-41-9.png?w=800&ssl=1&quality=1" alt="2027 APEC越南年：彰显越南在重要多边机制中的引领能力"></div><p align="center"><em>2027 APEC越南年：彰显越南在重要多边机制中的引领能力</em></p>
 
 2027 APEC“越南年”：彰显越南在重要多边机制中的引领能力
 
@@ -2210,7 +2210,7 @@ Saigon Co.op 副总经理阮玉胜表示，企业应将礼品市场作为提升�
 
 陈青章表示，在交通基础设施方面，老街省优先推进具有区域互联互通和跨境连接功能的项目。其中，轨距为1435毫米的老街—河内—海防铁路项目已正式开工。该项目对于加强越中两国货物运输衔接，以及与河口一侧铁路系统实现互联互通具有重要意义。 在加大基础设施投资的同时，加强口岸管理协调和数字技术应用也具有重要意义。老街省希望推动双方海关、边防、检疫等部门之间的电子数据互联，研究实施批次货物通关，逐步实现“一站式”通关模式，加强对农产品检疫和质量检验结果的相互认可，并统一口岸工作时间。 上述机制有助于缩短货物通关时间、降低物流成本，尤其是对储存和运输时效要求较高的农产品。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F14%2F114-22-19-54.png&q=75" alt="弘扬林海特色，向世界罗布斯塔咖啡之都目标迈进"></div><p align="center"><em>弘扬林海特色，向世界罗布斯塔咖啡之都目标迈进</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/14/114-22-19-54.png?w=800&ssl=1&quality=1" alt="弘扬林海特色，向世界罗布斯塔咖啡之都目标迈进"></div><p align="center"><em>弘扬林海特色，向世界罗布斯塔咖啡之都目标迈进</em></p>
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/113-13-8-18.png?w=800&ssl=1&quality=1" alt="越南年货礼品市场提前升温"></div><p align="center"><em>越南年货礼品市场提前升温</em></p>
 

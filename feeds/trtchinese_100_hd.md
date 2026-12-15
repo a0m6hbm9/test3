@@ -1,34 +1,32 @@
-### 泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争
+### 特朗普：“美国与土耳其就F-35问题可以说已达成协议”
 
-*2026-12-14 08:59*
+*2026-12-15 06:46*
 
-泽连斯基批评二十国集团对俄罗斯的热情欢迎，指出俄方在严寒天气中企图使乌克兰停电。
+美国总统特朗普还说，“S-400导弹系统将被转移到另一个国家”，并表示自己知道这个国家是哪里，但不会透露。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F09%2F03%2F6a99bb156c151919c552b804%2Foriginal%2F50d64880-dda8-48ab-a55f-2877edd81982-1788459797203.jpg&q=75" alt="泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争"></div><p align="center"><em>泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争</em></p>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/14/6b201725e59bf2a18a146e0b/original/9075ebaf-dfc1-4d22-92fb-3772a08d5ce0-1797265189225.jpg?w=1200&ssl=1&quality=75" alt="特朗普：“美国与土耳其就F-35问题可以说已达成协议”"></div><p align="center"><em>特朗普：“美国与土耳其就F-35问题可以说已达成协议”</em></p>
 
-泽连斯基未受邀出席峰会。特朗普周六对记者表示，乌克兰总统并非G20成员。 / AFP (Wire)
+美国总统特朗普：“（在与土耳其的F-35问题上）可以说我们已经达成了协议” / AFP (Wire)
 
-克里姆林宫证实俄罗斯总统弗拉基米尔·普京将以视频连线方式参加二十国集团（G20）峰会后，乌克兰总统弗拉基米尔·泽连斯基敦促世界各国领导人不要忘记，是莫斯科对乌克兰发动了战争。
+美国总统唐纳德·特朗普在评价他与土耳其总统雷杰普·塔伊普·埃尔多安在美国迈阿密举行的二十国集团（G20）领导人峰会期间的会晤时，就出售F-35战斗机一事表示：“可以说我们已经达成了一项协议。”
 
-泽连斯基周日表示：“要持久结束这场战争，我们不能忘记真正的侵略者是谁。”
+特朗普是在与越南国家主席苏林共同出席协议签署仪式时，谈及与埃尔多安举行的双边会晤的。
 
-他批评一些人在俄罗斯“试图在严寒天气中造成乌克兰大停电之际，却热烈欢迎俄罗斯重返国际舞台”。
+签署仪式结束后，特朗普回答了记者有关他与埃尔多安闭门会晤的问题。
 
-克里姆林宫发言人德米特里·佩斯科夫表示，普京将通过视频会议方式向在佛罗里达州多拉尔举行的峰会发表讲话。峰会将于12月14日至15日在迈阿密附近举行。
+特朗普表示，土耳其希望购买F-35战斗机，并已准备处理掉S-400防空系统。他说：“既然他们现在已经就S-400问题达成协议，我们就可以促成这件事。我们希望与他们（土耳其）做生意。在我看来，土耳其一直是一个很好的伙伴。”
 
-佩斯科夫说，美国总统唐纳德·特朗普在12月11日与普京通电话时提出了这一参会方式。他表示：“目前正与组织方商讨技术细节。”
+特朗普说：“他们想购买F-35，同时也想购买F-16，我们现在可以做到这一点。”
 
-佩斯科夫说，俄罗斯外长谢尔盖·拉夫罗夫将亲自出席峰会，并率领一个由总统办公厅、外交部以及经济部门和机构的高级官员与专家组成的代表团。俄罗斯总统乌克兰问题解决事务特使基里尔·德米特里耶夫也将随团出席。
+当被问及就F-35问题是否已与土耳其方达成协议时，特朗普回答说：“是的，仍在商谈中。我想可以说我们已经达成了一项协议。”
 
-泽连斯基未获邀参加峰会。特朗普周六对记者表示，乌克兰总统不是二十国集团成员。
+特朗普还表示，S-400系统将被转交给另一个国家，他知道是哪个国家，但不会透露。
 
-此次峰会是美国担任二十国集团2026年轮值主席国期间的最后一项重大活动。
+在回答有关将向土耳其出售多少架F-35的问题时，特朗普说：“他们想购买很多，所以我们正在谈判。不过我不想说具体数量，但数量相当多。”
 
-特朗普表示，会议议程将主要聚焦经济问题和人工智能，而非乌克兰冲突。
+特朗普表示，美国和土耳其一直是很好的盟友，两国也一直相互友好相待。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F10%2F6b1a6b185fb7c92fdd7e5b81%2Foriginal%2Fabbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp&q=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F09%2F6a4fb6131ab706f758ff8642%2Foriginal%2Ff20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg&q=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div><p align="center"><em>部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;</em></p>
 
 
 ---
@@ -86,9 +84,9 @@
 
 有一点是确定的：这不仅仅是一辆车的更替，而是一时代的更替。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其向索马里表示慰问"></div><p align="center"><em>土耳其向索马里表示慰问</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F09%2F6a4fb6131ab706f758ff8642%2Foriginal%2Ff20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg&q=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div><p align="center"><em>部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F10%2F6b1a6b185fb7c92fdd7e5b81%2Foriginal%2Fabbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp&q=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
 
 
 ---
@@ -190,7 +188,7 @@
 
 桑达尔补充道：“我拒绝这种观点，相反，我呼吁政策制定者采取更强有力的措施，将这个‘恶魔’重新装回瓶中。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F09%2F6a4fb6131ab706f758ff8642%2Foriginal%2Ff20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg&q=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div><p align="center"><em>部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F10%2F6b1a6b185fb7c92fdd7e5b81%2Foriginal%2Fabbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp&q=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
 
 
 ---
@@ -300,35 +298,43 @@
 
 那么，我们面临的问题是：人类能否在为时已晚之前，找到一个共同利用太空的解决方案？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F09%2F6a4fb6131ab706f758ff8642%2Foriginal%2Ff20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg&q=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div><p align="center"><em>部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;</em></p>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其向索马里表示慰问"></div><p align="center"><em>土耳其向索马里表示慰问</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F10%2F6b1a6b185fb7c92fdd7e5b81%2Foriginal%2Fabbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp&q=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
 
 
 ---
-### 特朗普敦促尊重普京 英国誓言在G20峰会上"公开点名"俄罗斯
+### 泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争
 
-*2026-12-14 08:46*
+*2026-12-14 08:59*
 
-特朗普在前往其位于迈阿密附近的多拉尔高尔夫度假村途中发表讲话时表示，他有信心各国领导人会以尊重的态度对待俄罗斯总统。特朗普将在该度假村主办二十国集团峰会。
+泽连斯基批评二十国集团对俄罗斯的热情欢迎，指出俄方在严寒天气中企图使乌克兰停电。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fap%2F2026%2F12%2F13%2F6b1df7ebcccce77d9f1fdc2a%2Foriginal%2F8a166f89-f480-471b-b639-1247c68fa9f9-1797126123668.jpg%3Fwidth%3D1440%26format%3Dwebp%26quality%3D80&q=75" alt="特朗普敦促尊重普京 英国誓言在G20峰会上&quot;公开点名&quot;俄罗斯"></div><p align="center"><em>特朗普敦促尊重普京 英国誓言在G20峰会上&quot;公开点名&quot;俄罗斯</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F09%2F03%2F6a99bb156c151919c552b804%2Foriginal%2F50d64880-dda8-48ab-a55f-2877edd81982-1788459797203.jpg&q=75" alt="泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争"></div><p align="center"><em>泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争</em></p>
 
-唐纳德·特朗普总统抵达佛罗里达州西棕榈滩后向记者发表讲话。 / AP (Wire)
+泽连斯基未受邀出席峰会。特朗普周六对记者表示，乌克兰总统并非G20成员。 / AFP (Wire)
 
-英国首相安迪·伯纳姆表示，将在二十国集团（G20）峰会上就乌克兰战争“公开批评”俄罗斯总统弗拉基米尔·普京。美国总统唐纳德·特朗普随后表示，他预计各国领导人在普京通过视频连线参会时会表现出“尊重”的态度。
+克里姆林宫证实俄罗斯总统弗拉基米尔·普京将以视频连线方式参加二十国集团（G20）峰会后，乌克兰总统弗拉基米尔·泽连斯基敦促世界各国领导人不要忘记，是莫斯科对乌克兰发动了战争。
 
-特朗普在前往迈阿密附近的多拉尔高尔夫度假村途中对记者说：“我确信他们会表现出尊重的态度。我想他们会的。”
+泽连斯基周日表示：“要持久结束这场战争，我们不能忘记真正的侵略者是谁。”
 
-普京拒绝出席峰会的邀请，但特朗普周六表示，这位俄罗斯领导人将通过视频连线与会，此举引发了一些欧洲国家首都的不安。
+他批评一些人在俄罗斯“试图在严寒天气中造成乌克兰大停电之际，却热烈欢迎俄罗斯重返国际舞台”。
 
-伯纳姆在专机上对媒体说：“我仔细考虑过这件事。正确的做法是留在会场，明确谴责俄罗斯对乌克兰的非法入侵，并呼吁立即停火。”
+克里姆林宫发言人德米特里·佩斯科夫表示，普京将通过视频会议方式向在佛罗里达州多拉尔举行的峰会发表讲话。峰会将于12月14日至15日在迈阿密附近举行。
 
-他补充说：“我还会指出，俄罗斯已有数十万人伤亡。这或许是一个机会，让全世界和俄罗斯民众了解这一事实。”
+佩斯科夫说，美国总统唐纳德·特朗普在12月11日与普京通电话时提出了这一参会方式。他表示：“目前正与组织方商讨技术细节。”
 
-“所以我会这么做。我认为，这比无效的抗议行为更有力，直接指出来更好。”
+佩斯科夫说，俄罗斯外长谢尔盖·拉夫罗夫将亲自出席峰会，并率领一个由总统办公厅、外交部以及经济部门和机构的高级官员与专家组成的代表团。俄罗斯总统乌克兰问题解决事务特使基里尔·德米特里耶夫也将随团出席。
 
-伯纳姆还表示，英国明年在北部城市曼彻斯特主办G20峰会时，不会邀请普京出席。
+泽连斯基未获邀参加峰会。特朗普周六对记者表示，乌克兰总统不是二十国集团成员。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F09%2F6a4fb6131ab706f758ff8642%2Foriginal%2Ff20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg&q=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div><p align="center"><em>部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;</em></p>
+此次峰会是美国担任二十国集团2026年轮值主席国期间的最后一项重大活动。
+
+特朗普表示，会议议程将主要聚焦经济问题和人工智能，而非乌克兰冲突。
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其向索马里表示慰问"></div><p align="center"><em>土耳其向索马里表示慰问</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F10%2F6b1a6b185fb7c92fdd7e5b81%2Foriginal%2Fabbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp&q=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
 
 
 ---
@@ -420,7 +426,9 @@ netanyahu trump / TRT World
 
 现在，所有人的目光都集中在即将组建的以色列新政府上。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F09%2F6a4fb6131ab706f758ff8642%2Foriginal%2Ff20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg&q=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div><p align="center"><em>部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;</em></p>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其向索马里表示慰问"></div><p align="center"><em>土耳其向索马里表示慰问</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F10%2F6b1a6b185fb7c92fdd7e5b81%2Foriginal%2Fabbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp&q=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
 
 
 ---
@@ -528,8 +536,6 @@ Tuesday’s vote endorses a memorandum of understanding signed in November 2019 
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F10%2F6b1a6b185fb7c92fdd7e5b81%2Foriginal%2Fabbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp&q=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F09%2F6a4fb6131ab706f758ff8642%2Foriginal%2Ff20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg&q=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div><p align="center"><em>部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;</em></p>
-
 
 ---
 ### 从柏林到安塔利亚：全球气候外交31年的历程
@@ -616,7 +622,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 峰会期间，亚马逊雨林的保护以及作为受气候危机影响最严重的群体之一的土著人民所面临的问题成为焦点。在此背景下，土著人民在包括获得融资在内的多个领域所面临的困难屡屡被提及。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F09%2F6a4fb6131ab706f758ff8642%2Foriginal%2Ff20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg&q=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div><p align="center"><em>部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;</em></p>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
 
 
 ---
@@ -688,7 +694,9 @@ Turkish FM Hakan Fidan met Mohamed Miftah Takala, Chairman of the High Council o
 
 塔什奇表示，土耳其在开展外交接触的同时保持实地存在，这对发展与利比亚各派系的关系起到了积极作用。预计未来双方的合作将围绕维护利比亚的统一、保护其资源以及捍卫其在东地中海的权益而推进。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F09%2F6a4fb6131ab706f758ff8642%2Foriginal%2Ff20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg&q=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div><p align="center"><em>部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;</em></p>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其向索马里表示慰问"></div><p align="center"><em>土耳其向索马里表示慰问</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F10%2F6b1a6b185fb7c92fdd7e5b81%2Foriginal%2Fabbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp&q=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
 
 
 ---
@@ -768,9 +776,35 @@ Turkish FM Hakan Fidan met Mohamed Miftah Takala, Chairman of the High Council o
 
 问题在于，这种介导会拓宽还是狭窄病人被倾听的空间。一个无法相信面前这个人的卫生体系，就不再是一个真正的卫生体系。医学以信任为运行基础，无论多么准确的模型，都无法替代病人的声音。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F10%2F6b1a6b185fb7c92fdd7e5b81%2Foriginal%2Fabbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp&q=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F09%2F6a4fb6131ab706f758ff8642%2Foriginal%2Ff20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg&q=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div><p align="center"><em>部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;</em></p>
+
+---
+### 特朗普敦促尊重普京 英国誓言在G20峰会上"公开点名"俄罗斯
+
+*2026-12-14 08:46*
+
+特朗普在前往其位于迈阿密附近的多拉尔高尔夫度假村途中发表讲话时表示，他有信心各国领导人会以尊重的态度对待俄罗斯总统。特朗普将在该度假村主办二十国集团峰会。
+
+<div align="center"><img src="https://d341l694dl30ad.cloudfront.net/images/ap/2026/12/13/6b1df7ebcccce77d9f1fdc2a/original/8a166f89-f480-471b-b639-1247c68fa9f9-1797126123668.jpg?width=1440&format=webp&quality=80" alt="特朗普敦促尊重普京 英国誓言在G20峰会上&quot;公开点名&quot;俄罗斯"></div><p align="center"><em>特朗普敦促尊重普京 英国誓言在G20峰会上&quot;公开点名&quot;俄罗斯</em></p>
+
+唐纳德·特朗普总统抵达佛罗里达州西棕榈滩后向记者发表讲话。 / AP (Wire)
+
+英国首相安迪·伯纳姆表示，将在二十国集团（G20）峰会上就乌克兰战争“公开批评”俄罗斯总统弗拉基米尔·普京。美国总统唐纳德·特朗普随后表示，他预计各国领导人在普京通过视频连线参会时会表现出“尊重”的态度。
+
+特朗普在前往迈阿密附近的多拉尔高尔夫度假村途中对记者说：“我确信他们会表现出尊重的态度。我想他们会的。”
+
+普京拒绝出席峰会的邀请，但特朗普周六表示，这位俄罗斯领导人将通过视频连线与会，此举引发了一些欧洲国家首都的不安。
+
+伯纳姆在专机上对媒体说：“我仔细考虑过这件事。正确的做法是留在会场，明确谴责俄罗斯对乌克兰的非法入侵，并呼吁立即停火。”
+
+他补充说：“我还会指出，俄罗斯已有数十万人伤亡。这或许是一个机会，让全世界和俄罗斯民众了解这一事实。”
+
+“所以我会这么做。我认为，这比无效的抗议行为更有力，直接指出来更好。”
+
+伯纳姆还表示，英国明年在北部城市曼彻斯特主办G20峰会时，不会邀请普京出席。
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
 
 
 ---
@@ -780,7 +814,7 @@ Turkish FM Hakan Fidan met Mohamed Miftah Takala, Chairman of the High Council o
 
 以色列已摧毁加沙90%的民用基础设施，联合国估计重建费用约为700亿美元，与此同时，致命袭击仍在持续。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F13%2F6b1e86e0e59bf2a18a1464e6%2Foriginal%2F316f720c-736d-4855-8258-c09a73462ed3-1797162720719.webp&q=75" alt="埃森科特就任三天 以色列对加沙的致命袭击仍在持续"></div><p align="center"><em>埃森科特就任三天 以色列对加沙的致命袭击仍在持续</em></p>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/13/6b1e86e0e59bf2a18a1464e6/original/316f720c-736d-4855-8258-c09a73462ed3-1797162720719.webp?w=1200&ssl=1&quality=75" alt="埃森科特就任三天 以色列对加沙的致命袭击仍在持续"></div><p align="center"><em>埃森科特就任三天 以色列对加沙的致命袭击仍在持续</em></p>
 
 加沙卫生部门表示，自2023年10月以来，已有74,893名巴勒斯坦人在以色列发动的战争中丧生，176,555人受伤。 / AFP (Wire)
 
@@ -806,7 +840,9 @@ Turkish FM Hakan Fidan met Mohamed Miftah Takala, Chairman of the High Council o
 
 根据巴勒斯坦方面的数据，自2023年10月以来，随着以军和非法定居者加紧发动袭击，约旦河西岸已有超过1221名巴勒斯坦人遇难，超过26000人被捕。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F09%2F6a4fb6131ab706f758ff8642%2Foriginal%2Ff20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg&q=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div><p align="center"><em>部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;</em></p>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其向索马里表示慰问"></div><p align="center"><em>土耳其向索马里表示慰问</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
 
 
 ---
@@ -816,7 +852,7 @@ Turkish FM Hakan Fidan met Mohamed Miftah Takala, Chairman of the High Council o
 
 在搜救工作仍在进行的同时，仍有群众被困或处于废墟中。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fap%2F2026%2F10%2F23%2F6adab7c71f3c2ab93121c6c2%2Foriginal%2F4c6749dd-21e0-43cf-b52a-5bef04f16c4e-1792718791880.jpg&q=75" alt="中国甘肃省发生5.8级地震 61人遇难"></div><p align="center"><em>中国甘肃省发生5.8级地震 61人遇难</em></p>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/10/23/6adab7c71f3c2ab93121c6c2/original/4c6749dd-21e0-43cf-b52a-5bef04f16c4e-1792718791880.jpg?w=1200&ssl=1&quality=75" alt="中国甘肃省发生5.8级地震 61人遇难"></div><p align="center"><em>中国甘肃省发生5.8级地震 61人遇难</em></p>
 
 Çin'de deprem meydana geldi (ARŞİV) / AP (Wire)
 
@@ -832,6 +868,10 @@ Turkish FM Hakan Fidan met Mohamed Miftah Takala, Chairman of the High Council o
 
 当地搜救工作仍在进行，死亡人数可能进一步上升。
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其向索马里表示慰问"></div><p align="center"><em>土耳其向索马里表示慰问</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
+
 菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”
 
 Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
@@ -839,8 +879,6 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 日本在紧张局势升级之际于俄附近部署远程导弹
 
 普京：阿库尤项目正在落实埃尔多安设定的目标
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F09%2F6a4fb6131ab706f758ff8642%2Foriginal%2Ff20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg&q=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div>
 
 部长拜拉克塔尔："土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔"
 
@@ -862,7 +900,7 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 埃尔多安将在峰会期间的3场会议中发表讲话。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F13%2F6b1e6fdc1b0363c0a29ecabd%2Foriginal%2F61b697ac-b5cd-4568-96f4-3311d3d6c927-1797156828598.webp&q=75" alt="埃尔多安总统抵达美国出席G20领导人峰会"></div>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/13/6b1e6fdc1b0363c0a29ecabd/original/61b697ac-b5cd-4568-96f4-3311d3d6c927-1797156828598.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统抵达美国出席G20领导人峰会"></div>
 
 Cumhurbaşkanı Erdoğan, G20 Liderler Zirvesi'ne katılmak üzere ABD'de
 
@@ -870,15 +908,15 @@ Cumhurbaşkanı Erdoğan, G20 Liderler Zirvesi'ne katılmak üzere ABD'de
 
 搭载埃尔多安总统的“TUR”专机于土耳其时间00时30分降落在迈阿密国际机场。
 
+特朗普：“美国与土耳其就F-35问题可以说已达成协议”
+
 菲丹：土耳其不是一个会被迫接受人为设定选项的国家
-
-埃尔多安总统与沙特阿拉伯王储萨勒曼通电话
-
-土耳其强烈谴责针对美国伊斯兰中心的袭击事件
 
 土耳其驻华盛顿大使塞达特·厄纳尔、土耳其驻迈阿密总领事耶希姆·凯巴普恰奥卢及有关人员迎接了埃尔多安。随后，他前往下榻酒店。
 
 预计埃尔多安总统将在峰会期间的“增长与放松管制”、“能源充裕”和“创新”三个议题会议上发言，并与二十国集团成员国及其他受邀国家领导人举行双边会晤。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F10%2F6b1a6b185fb7c92fdd7e5b81%2Foriginal%2Fabbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp&q=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
 
 菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”
 
@@ -889,8 +927,6 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 中国已解除对土耳其禽肉及禽制品出口的限制
 
 普京：阿库尤项目正在落实埃尔多安设定的目标
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F09%2F6a4fb6131ab706f758ff8642%2Foriginal%2Ff20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg&q=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div>
 
 部长拜拉克塔尔："土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔"
 
@@ -910,7 +946,7 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 伊朗伊斯兰革命卫队宣布，霍尔木兹海峡3艘油轮触雷后发生爆炸。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F13%2F6b1e89735fb7c92fdd7e76c6%2Foriginal%2F62e63751-921b-497f-9ebc-c4cf6eb3b463-1797163379372.jpg&q=75" alt="伊朗：霍尔木兹海峡3艘油轮发生爆炸"></div><p align="center"><em>伊朗：霍尔木兹海峡3艘油轮发生爆炸</em></p>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/13/6b1e89735fb7c92fdd7e76c6/original/62e63751-921b-497f-9ebc-c4cf6eb3b463-1797163379372.jpg?w=1200&ssl=1&quality=75" alt="伊朗：霍尔木兹海峡3艘油轮发生爆炸"></div><p align="center"><em>伊朗：霍尔木兹海峡3艘油轮发生爆炸</em></p>
 
 伊朗：霍尔木兹海峡3艘油轮发生爆炸。（TRT HABER） / TRT Haber
 
@@ -928,6 +964,8 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 6月，德黑兰与华盛顿达成协议后，霍尔木兹海峡重新开放船舶通行。由于协议未能得到落实，美军7月8日开始对伊朗发动袭击后，海峡再次关闭。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F10%2F6b1a6b185fb7c92fdd7e5b81%2Foriginal%2Fabbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp&q=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
+
 菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”
 
 Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
@@ -937,8 +975,6 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 中国已解除对土耳其禽肉及禽制品出口的限制
 
 普京：阿库尤项目正在落实埃尔多安设定的目标
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F09%2F6a4fb6131ab706f758ff8642%2Foriginal%2Ff20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg&q=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div>
 
 部长拜拉克塔尔："土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔"
 
@@ -980,6 +1016,8 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 特朗普指出，俄罗斯和乌克兰必须达成协议。他说：“（泽连斯基）必须达成协议。我们说的是泽连斯基和普京。他们需要达成协议。我认为，普京比泽连斯基更愿意达成协议。”
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
+
 菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”
 
 Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
@@ -989,8 +1027,6 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 中国已解除对土耳其禽肉及禽制品出口的限制
 
 普京：阿库尤项目正在落实埃尔多安设定的目标
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F09%2F6a4fb6131ab706f758ff8642%2Foriginal%2Ff20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg&q=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div>
 
 部长拜拉克塔尔："土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔"
 
@@ -1018,15 +1054,15 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 陪同土耳其总统雷杰普·塔伊普·埃尔多安出行的还有其夫人埃米内·埃尔多安、外交部长哈坎·菲丹、财政部长穆罕默德·希姆谢克、能源和自然资源部长阿尔帕尔斯兰·巴伊拉克塔尔、总统府通讯署署长布尔汉丁·杜兰、总统外交与安全首席顾问阿基夫·恰阿泰·克勒奇、国家情报局局长易卜拉欣·卡林、总统府网络安全局局长于米特·厄纳尔，以及正义与发展党副主席兼发言人厄梅尔·切利克。
 
+特朗普：“美国与土耳其就F-35问题可以说已达成协议”
+
 埃尔多安总统抵达美国出席G20领导人峰会
 
 菲丹：土耳其不是一个会被迫接受人为设定选项的国家
 
-埃尔多安总统与沙特阿拉伯王储萨勒曼通电话
-
-土耳其强烈谴责针对美国伊斯兰中心的袭击事件
-
 预计埃尔多安总统将在峰会上“增长与放松管制”“能源充裕”和“创新”三个议题的会议中发言，并在峰会期间与二十国集团（G20）成员国及其他受邀国家领导人举行双边会谈。
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其向索马里表示慰问"></div><p align="center"><em>土耳其向索马里表示慰问</em></p>
 
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
 
@@ -1039,8 +1075,6 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 中国已解除对土耳其禽肉及禽制品出口的限制
 
 普京：阿库尤项目正在落实埃尔多安设定的目标
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F09%2F6a4fb6131ab706f758ff8642%2Foriginal%2Ff20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg&q=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div>
 
 部长拜拉克塔尔："土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔"
 
@@ -1088,7 +1122,7 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 菲丹部长谈及对国家利益至关重要、塑造欧洲新安全架构的北约安卡拉峰会时表示：“通过提出具体政策建议并作出贡献，我们表明自己是这一进程中最重要的参与者之一。这里不仅涉及接待和礼宾工作，更重要的是把握这些会议的战略内容。值得庆幸的是，我们也出色地完成了这项工作。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F09%2F6a4fb6131ab706f758ff8642%2Foriginal%2Ff20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg&q=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div><p align="center"><em>部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;</em></p>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
 
 
 ---
@@ -1120,6 +1154,8 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 密尔沃基警察局长杰弗里·诺曼此前表示，奥尔斯顿出手阻止袭击者，避免了更多人员伤亡。
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
+
 菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”
 
 Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
@@ -1129,8 +1165,6 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 中国已解除对土耳其禽肉及禽制品出口的限制
 
 普京：阿库尤项目正在落实埃尔多安设定的目标
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F09%2F6a4fb6131ab706f758ff8642%2Foriginal%2Ff20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg&q=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div>
 
 部长拜拉克塔尔："土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔"
 
@@ -1160,13 +1194,13 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 埃尔多安对近期胡塞武装针对沙特阿拉伯的袭击造成沙特人员死亡表示悲痛和慰问。他表示，以理智和冷静的态度应对局势十分重要，尽管面临挑衅，仍应防止本地区，特别是海湾地区的局势再次升级。
 
+特朗普：“美国与土耳其就F-35问题可以说已达成协议”
+
 埃尔多安总统抵达美国出席G20领导人峰会
 
-菲丹：土耳其不是一个会被迫接受人为设定选项的国家
-
-土耳其强烈谴责针对美国伊斯兰中心的袭击事件
-
 埃尔多安表示，土耳其正密切关注麦加防御联盟框架下开展的活动，并将继续加大支持力度。
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
 
 菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”
 
@@ -1177,8 +1211,6 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 中国已解除对土耳其禽肉及禽制品出口的限制
 
 普京：阿库尤项目正在落实埃尔多安设定的目标
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F09%2F6a4fb6131ab706f758ff8642%2Foriginal%2Ff20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg&q=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div>
 
 部长拜拉克塔尔："土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔"
 
@@ -1208,15 +1240,15 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 声明表示，土耳其外交部强烈谴责针对该伊斯兰中心的袭击，并指出：
 
+特朗普：“美国与土耳其就F-35问题可以说已达成协议”
+
 埃尔多安总统抵达美国出席G20领导人峰会
-
-菲丹：土耳其不是一个会被迫接受人为设定选项的国家
-
-埃尔多安总统与沙特阿拉伯王储萨勒曼通电话
 
 “我们祈求真主赐予袭击中的遇难者安息，并祝愿伤者早日康复。我们相信，这起旨在破坏社会安宁与和睦共处文化的袭击将得到全面调查。我们再次强调，国际社会在打击反伊斯兰情绪和仇外心理方面采取共同、坚定且有原则的立场至关重要。”
 
 此前有报道称，美国威斯康星州密尔沃基市一座名为“伊斯兰宣教中心”的清真寺遭到枪击，造成1人死亡、1人受伤。
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
 
 菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”
 
@@ -1227,8 +1259,6 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 中国已解除对土耳其禽肉及禽制品出口的限制
 
 普京：阿库尤项目正在落实埃尔多安设定的目标
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F09%2F6a4fb6131ab706f758ff8642%2Foriginal%2Ff20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg&q=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div>
 
 部长拜拉克塔尔："土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔"
 
@@ -1256,13 +1286,13 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 根据杜兰的声明，埃尔多安将在峰会期间就“增长与放松监管”“能源充裕”“创新”三个主题的会议发表讲话。
 
+特朗普：“美国与土耳其就F-35问题可以说已达成协议”
+
 埃尔多安总统抵达美国出席G20领导人峰会
 
-菲丹：土耳其不是一个会被迫接受人为设定选项的国家
-
-埃尔多安总统与沙特阿拉伯王储萨勒曼通电话
-
 预计埃尔多安还将在峰会期间与G20成员国及其他受邀国家的领导人举行双边会谈。
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其向索马里表示慰问"></div><p align="center"><em>土耳其向索马里表示慰问</em></p>
 
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
 
@@ -1275,56 +1305,6 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 中国已解除对土耳其禽肉及禽制品出口的限制
 
 普京：阿库尤项目正在落实埃尔多安设定的目标
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F09%2F6a4fb6131ab706f758ff8642%2Foriginal%2Ff20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg&q=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div>
-
-部长拜拉克塔尔："土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔"
-
-土耳其表示美国对F-35和F-16的诉求给出了"积极回应"
-
-土耳其、阿塞拜疆与格鲁吉亚之间建立了三方机制
-
-埃尔多安呼吁国际社会确保人道援助畅通进入加沙，推动落实两国方案
-
-土耳其大国民议会议长库尔图尔穆什发表“世界人权日”讯息
-
-
----
-### 塞尔维亚一家国防工厂发生剧烈爆炸
-
-*2026-12-12 08:58*
-
-塞尔维亚首都贝尔格莱德以西约30公里的巴里奇镇，一家名为“Prva Iskra”的国防工业工厂凌晨发生剧烈爆炸。
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf2035fb7c92fdd7e6c20/original/be0ac2fd-ea41-4006-bb92-811a14d09d8d-1797059075600.jpg?w=1200&ssl=1&quality=75" alt="塞尔维亚一家国防工厂发生剧烈爆炸"></div><p align="center"><em>塞尔维亚一家国防工厂发生剧烈爆炸</em></p>
-
-塞尔维亚发生爆炸。(AFP) / AFP (Wire)
-
-塞尔维亚警方表示，工厂发生爆炸及随后接连发生的爆炸，导致这座约有6000名居民的小镇部分地区受损。警方称，许多人受伤，部分伤者可能伤势严重。
-
-当地医务人员表示，已有300多人前往医院就诊。
-
-泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争
-
-埃森科特就任三天 以色列对加沙的致命袭击仍在持续
-
-特朗普敦促尊重普京 英国誓言在G20峰会上"公开点名"俄罗斯
-
-由于担心可能发生新的爆炸，火势也可能蔓延至工厂其他区域的爆炸物，当局决定疏散整个巴里奇镇。周边房屋的窗户被震碎，建筑物受损，大批应急救援人员被派往现场。应急部门官员卢卡·乔希奇谈及镇上的情况时说：“几乎没有一栋房屋没有受损。”
-
-根据该公司网站上的信息，这座工厂成立于1938年，是世界上少数拥有自主技术生产高破坏力爆炸物的工厂之一。
-
-菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”
-
-Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
-
-日本在紧张局势升级之际于俄附近部署远程导弹
-
-中国已解除对土耳其禽肉及禽制品出口的限制
-
-普京：阿库尤项目正在落实埃尔多安设定的目标
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F09%2F6a4fb6131ab706f758ff8642%2Foriginal%2Ff20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg&q=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div>
 
 部长拜拉克塔尔："土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔"
 
@@ -1360,6 +1340,8 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 马德里自治区政府则称，教育行业的罢工具有政治性质。政府提出加薪400欧元，并声称工会的其他要求将导致28万名学生无学可上。
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
+
 菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”
 
 Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
@@ -1369,8 +1351,6 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 中国已解除对土耳其禽肉及禽制品出口的限制
 
 普京：阿库尤项目正在落实埃尔多安设定的目标
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F09%2F6a4fb6131ab706f758ff8642%2Foriginal%2Ff20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg&q=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div>
 
 部长拜拉克塔尔："土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔"
 
@@ -1412,7 +1392,9 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 泽连斯基说：“有些时候，我们两三个月都没有从美国获得导弹。遗憾的是，我们只能在没有这些导弹的情况下生活，也因此失去生命。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F09%2F6a4fb6131ab706f758ff8642%2Foriginal%2Ff20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg&q=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div><p align="center"><em>部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;</em></p>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其向索马里表示慰问"></div><p align="center"><em>土耳其向索马里表示慰问</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
 
 
 ---
@@ -1444,8 +1426,6 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F09%2F6a4fb6131ab706f758ff8642%2Foriginal%2Ff20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg&q=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div><p align="center"><em>部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;</em></p>
-
 
 ---
 ### 英国士兵在俄罗斯与爱沙尼亚边境挖掘战壕
@@ -1470,29 +1450,37 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 美国总统特朗普也对记者表示：“如果政府停摆，就没有钱给乌克兰或其他任何人了。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F09%2F6a4fb6131ab706f758ff8642%2Foriginal%2Ff20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg&q=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div><p align="center"><em>部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;</em></p>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
 
 
 ---
-### 土耳其向索马里表示慰问
+### 塞尔维亚一家国防工厂发生剧烈爆炸
 
-*2026-12-12 08:21*
+*2026-12-12 08:58*
 
-土耳其外交部发表声明称：“对于今天索马里国民军一架直升机在瓦尔奇绍地区坠毁并造成人员伤亡，我们深感悲痛。”
+塞尔维亚首都贝尔格莱德以西约30公里的巴里奇镇，一家名为“Prva Iskra”的国防工业工厂凌晨发生剧烈爆炸。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F12%2F6b1cf6eafc627b401b30d408%2Foriginal%2Fe1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg&q=75" alt="土耳其向索马里表示慰问"></div><p align="center"><em>土耳其向索马里表示慰问</em></p>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf2035fb7c92fdd7e6c20/original/be0ac2fd-ea41-4006-bb92-811a14d09d8d-1797059075600.jpg?w=1200&ssl=1&quality=75" alt="塞尔维亚一家国防工厂发生剧烈爆炸"></div><p align="center"><em>塞尔维亚一家国防工厂发生剧烈爆炸</em></p>
 
-土耳其共和国外交部。（TRT新闻） / TRT Haber
+塞尔维亚发生爆炸。(AFP) / AFP (Wire)
 
-索马里军方一架直升机坠毁，造成13人死亡。
+塞尔维亚警方表示，工厂发生爆炸及随后接连发生的爆炸，导致这座约有6000名居民的小镇部分地区受损。警方称，许多人受伤，部分伤者可能伤势严重。
 
-埃尔多安总统抵达美国出席G20领导人峰会
+当地医务人员表示，已有300多人前往医院就诊。
 
-菲丹：土耳其不是一个会被迫接受人为设定选项的国家
+泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争
 
-埃尔多安总统与沙特阿拉伯王储萨勒曼通电话
+埃森科特就任三天 以色列对加沙的致命袭击仍在持续
 
-“我们对索马里国民军一架直升机在瓦尔奇绍地区坠毁造成的人员死亡深感悲痛。愿真主慈悯遇难者，向索马里政府和人民表示慰问。”
+特朗普敦促尊重普京 英国誓言在G20峰会上"公开点名"俄罗斯
+
+由于担心可能发生新的爆炸，火势也可能蔓延至工厂其他区域的爆炸物，当局决定疏散整个巴里奇镇。周边房屋的窗户被震碎，建筑物受损，大批应急救援人员被派往现场。应急部门官员卢卡·乔希奇谈及镇上的情况时说：“几乎没有一栋房屋没有受损。”
+
+根据该公司网站上的信息，这座工厂成立于1938年，是世界上少数拥有自主技术生产高破坏力爆炸物的工厂之一。
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其向索马里表示慰问"></div><p align="center"><em>土耳其向索马里表示慰问</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
 
 菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”
 
@@ -1504,7 +1492,47 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 普京：阿库尤项目正在落实埃尔多安设定的目标
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F09%2F6a4fb6131ab706f758ff8642%2Foriginal%2Ff20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg&q=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div>
+部长拜拉克塔尔："土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔"
+
+土耳其表示美国对F-35和F-16的诉求给出了"积极回应"
+
+土耳其、阿塞拜疆与格鲁吉亚之间建立了三方机制
+
+埃尔多安呼吁国际社会确保人道援助畅通进入加沙，推动落实两国方案
+
+土耳其大国民议会议长库尔图尔穆什发表“世界人权日”讯息
+
+
+---
+### 土耳其向索马里表示慰问
+
+*2026-12-12 08:21*
+
+土耳其外交部发表声明称：“对于今天索马里国民军一架直升机在瓦尔奇绍地区坠毁并造成人员伤亡，我们深感悲痛。”
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其向索马里表示慰问"></div><p align="center"><em>土耳其向索马里表示慰问</em></p>
+
+土耳其共和国外交部。（TRT新闻） / TRT Haber
+
+索马里军方一架直升机坠毁，造成13人死亡。
+
+特朗普：“美国与土耳其就F-35问题可以说已达成协议”
+
+埃尔多安总统抵达美国出席G20领导人峰会
+
+“我们对索马里国民军一架直升机在瓦尔奇绍地区坠毁造成的人员死亡深感悲痛。愿真主慈悯遇难者，向索马里政府和人民表示慰问。”
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
+
+菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”
+
+Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
+
+日本在紧张局势升级之际于俄附近部署远程导弹
+
+中国已解除对土耳其禽肉及禽制品出口的限制
+
+普京：阿库尤项目正在落实埃尔多安设定的目标
 
 部长拜拉克塔尔："土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔"
 
@@ -1548,7 +1576,7 @@ BILGE 旨在让公共服务等领域的敏感数据在封闭的内部系统中�
 
 他说，该模型在土耳其语人工智能应用中的表现将更好。他补充道：“更重要的是，它将属于我们，属于土耳其，而且值得信赖。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F09%2F6a4fb6131ab706f758ff8642%2Foriginal%2Ff20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg&q=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div><p align="center"><em>部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F28%2F6a40da0f178b887e2db52853%2Foriginal%2F45448c35-a4bc-4b41-a864-717959e410bb-1782635023678.jpg&q=75" alt="德国约有2.8万人露宿街头"></div><p align="center"><em>德国约有2.8万人露宿街头</em></p>
 
 
 ---
@@ -1568,6 +1596,10 @@ BILGE 旨在让公共服务等领域的敏感数据在封闭的内部系统中�
 
 消防人员扑灭了火灾。火灾造成3人死亡，33名伤者被送往医院。
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其向索马里表示慰问"></div><p align="center"><em>土耳其向索马里表示慰问</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
+
 菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”
 
 Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
@@ -1575,8 +1607,6 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 日本在紧张局势升级之际于俄附近部署远程导弹
 
 普京：阿库尤项目正在落实埃尔多安设定的目标
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F09%2F6a4fb6131ab706f758ff8642%2Foriginal%2Ff20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg&q=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div>
 
 部长拜拉克塔尔："土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔"
 
@@ -1628,9 +1658,9 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 菲丹表示，埃尔多安的外交政策理念优先考虑和平而非冲突、共同点而非分歧。他补充说，在中东地区运用这一理念，有助于为地区和全球的持久稳定奠定基础。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其向索马里表示慰问"></div><p align="center"><em>土耳其向索马里表示慰问</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F09%2F6a4fb6131ab706f758ff8642%2Foriginal%2Ff20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg&q=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div><p align="center"><em>部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;</em></p>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
 
 
 ---
@@ -1670,7 +1700,7 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 
 阿莫代伊说：“我认为他们（行业领导者）看待这个问题的角度是，如果我们正在开发的东西不安全，那就可以停下来，或者认为这只是一个工程问题。比如，你只需查看系统内部，如果发现漏洞，就把它修复。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F09%2F6a4fb6131ab706f758ff8642%2Foriginal%2Ff20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg&q=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div><p align="center"><em>部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;</em></p>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
 
 
 ---
@@ -1706,7 +1736,7 @@ Anthropic还表示，自8月以来，人工智能系统违背人类意图行事�
 
 今年3月，日本在西南部九州地区的熊本部署了25式高速滑翔弹。这是一种陆基机动打击导弹系统，部署地点靠近中国。日本与北京的关系也处于极度低迷的状态。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F09%2F6a4fb6131ab706f758ff8642%2Foriginal%2Ff20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg&q=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div><p align="center"><em>部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;</em></p>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
 
 
 ---
@@ -1741,8 +1771,6 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 日本在紧张局势升级之际于俄附近部署远程导弹
 
 普京：阿库尤项目正在落实埃尔多安设定的目标
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F09%2F6a4fb6131ab706f758ff8642%2Foriginal%2Ff20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg&q=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div>
 
 部长拜拉克塔尔："土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔"
 
@@ -1782,7 +1810,9 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 普京说，俄罗斯计划提高核能在本国能源结构中的占比。他预计，随着人工智能技术推动电力需求增长，全球核能行业将迎来发展。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F09%2F6a4fb6131ab706f758ff8642%2Foriginal%2Ff20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg&q=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div><p align="center"><em>部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;</em></p>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其向索马里表示慰问"></div><p align="center"><em>土耳其向索马里表示慰问</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
 
 
 ---
@@ -1792,8 +1822,6 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 能源和自然资源部长阿尔帕斯兰·拜拉克塔尔表示，尼日尔的生产将作为土耳其在国外由政府主导实施的首个黄金生产项目载入史册。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F09%2F6a4fb6131ab706f758ff8642%2Foriginal%2Ff20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg&q=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div><p align="center"><em>部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;</em></p>
-
 （资料图）巴伊拉克塔尔部长：“土耳其由官方在海外开展的首次黄金生产位于尼日尔” / Anadolu Agency (Wire)
 
 阿尔帕斯兰·巴伊拉克塔尔在尼日尔一座黄金生产设施的启用仪式上发表讲话。他表示：“作为土耳其，我们致力于在本国及友好和盟友国家全面保障能源与矿产安全。我们希望自己拥有的，也希望所有朋友，包括你们，都能拥有。我们将本国海域和陆地取得的勘探与生产势头，同公共机构和私营部门掌握的高科技、工程知识积累和现场经验相结合，将其拓展到国际领域。今天我们将在这里开展的生产，将作为土耳其首次由公共部门在海外开展黄金生产而载入我国历史。”
@@ -1801,6 +1829,8 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 巴伊拉克塔尔表示，他坚信在尼日尔迈出的这一历史性步伐，也将为今后在其他大洲和友好国家实施的新项目开路。
 
 他说：“尼日尔拥有丰富的地下资源和年轻的人口，不仅是西非，也是整个非洲大陆最具潜力的地区之一。土耳其公共采矿部门的机构实力与尼日尔丰富的自然资源相结合，将产生强大的协同效应。我们建立的这一伙伴关系将直接推动尼日尔的工业化和发展，同时也将把两国战略关系提升到一个全新水平。”
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
 
 
 ---
@@ -1820,15 +1850,15 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 在回答有关采购F-35和F-16战斗机、美国《以制裁反击美国敌人法》（CAATSA）制裁以及S-400防空系统的问题时，阿克图尔克表示，土耳其正根据国家安全需求，继续推进获取F-35战斗机以及采购和升级F-16战斗机的工作。
 
+特朗普：“美国与土耳其就F-35问题可以说已达成协议”
+
 埃尔多安总统抵达美国出席G20领导人峰会
-
-菲丹：土耳其不是一个会被迫接受人为设定选项的国家
-
-埃尔多安总统与沙特阿拉伯王储萨勒曼通电话
 
 他说，安卡拉希望通过持续接触，加强与华盛顿之间的互信，并推动解除CAATSA制裁。
 
 关于S-400防空系统，阿克图尔克表示，相关工作仍在继续。
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
 
 菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”
 
@@ -1839,8 +1869,6 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 中国已解除对土耳其禽肉及禽制品出口的限制
 
 普京：阿库尤项目正在落实埃尔多安设定的目标
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F09%2F6a4fb6131ab706f758ff8642%2Foriginal%2Ff20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg&q=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div>
 
 部长拜拉克塔尔："土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔"
 
@@ -1870,47 +1898,15 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 奇夫特奇强调，不会让犯罪及犯罪分子有可乘之机。他说：“无论犯罪分子逃往何处、藏身于世界上哪个国家，我都要说，那里已不再是他们的安全港。今后，我们将继续坚定不移地追捕他们，将他们从逃往的国家带回我国，让他们在我们的国旗和人民面前屈膝，并将他们绳之以法。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F09%2F6a4fb6131ab706f758ff8642%2Foriginal%2Ff20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg&q=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div><p align="center"><em>部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;</em></p>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
 
 
 ---
-### 四位土耳其物理学家跻身全球百强榜单
+### zh.svg
 
-*2026-12-10 12:39*
+*2025-09-12 09:09*
 
-土耳其高等教育委员会（YÖK）宣布，在AD Scientific Index 2027发布的“2027年全球女性科学家百强榜单”中，土耳其共有4位女性物理学家跻身全球前100名。
-
-4名土耳其物理学家跻身全球前100名。（TRT HABER） / TRT Haber
-
-据土耳其高等教育委员会（YÖK）发布的声明，这份基于11月12日数据的榜单对来自221个国家的6343643名科学家进行了评估。前100名来自28个国家的76家机构；在国家排名中，土耳其有4名学者上榜，与巴西并列第六。
-
-这4名学者分别任职于不同大学，共同研究领域是高能物理和粒子物理。他们参与欧洲核子研究中心（CERN）的国际实验，致力于研究宇宙和物质的基本构成。
-
-安卡拉大学加速器技术研究所教授哈蒂杰·杜兰·耶尔德兹凭借在高能物理和加速器技术领域的研究，位列榜单第10名。
-
-耶尔德兹从攻读博士学位时起便专注于高能物理研究，曾在大型强子对撞机上对希格斯粒子的产生和衰变进行建模。
-
-丘库罗瓦大学物理系教授艾塞尔·卡伊什·托帕克苏凭借在实验高能物理和粒子物理领域的研究，位列榜单第29名。
-
-托帕克苏于1993年开始参与欧洲核子研究中心的工作，目前还在欧盟项目框架下继续开展中微子研究。
-
-位列榜单第73名的居尔森·厄嫩居特教授，是推动丘库罗瓦大学实验高能物理领域发展的先驱之一。她参与了欧洲核子研究中心的CHORUS和CMS实验，并通过学术工作为培养众多研究人员作出了贡献。
-
-厄嫩居特也是托帕克苏的老师，师生二人共同登上榜单，是科学知识代际传承的一个引人注目的例子。
-
-切尔奇通过以接近光速碰撞质子研究物质的基本构成
-
-耶尔德兹技术大学物理系教授德尼兹·苏纳尔·切尔奇凭借在高能物理和粒子物理领域的研究，位列榜单第50名。
-
-切尔奇在丘库罗瓦大学完成本科和硕士学业，攻读博士学位期间曾在德国DESY研究实验室工作。自2009年以来，她一直参与欧洲核子研究中心的CMS实验，通过以接近光速碰撞质子，研究物质最基本的构成。
-
-三位学者建议有志于走上科学道路的年轻人保持好奇心，不要放弃提问和奋斗。
-
-耶尔德兹对年轻人说：“相信自己，相信自己的好奇心。”
-
-托帕克苏寄语年轻人：“不要失去好奇心，多提问，勤学习。”切尔奇则呼吁年轻人：“追随自己的好奇心，永不放弃，始终保持提问并寻找答案。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F09%2F6a4fb6131ab706f758ff8642%2Foriginal%2Ff20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg&q=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div><p align="center"><em>部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;</em></p>
+A 61x12 small image, likely a logo, icon or avatar
 
 
 ---
@@ -1948,7 +1944,9 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 埃尔多安表示，希望世界人权日能为巴勒斯坦人以及所有基本权利持续受到侵犯的人开启新的篇章。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F09%2F6a4fb6131ab706f758ff8642%2Foriginal%2Ff20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg&q=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div><p align="center"><em>部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;</em></p>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其向索马里表示慰问"></div><p align="center"><em>土耳其向索马里表示慰问</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
 
 
 ---
@@ -1976,7 +1974,7 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 我希望这个有意义的日子能为包括巴勒斯坦兄弟在内、所有基本权利遭到肆意践踏的人们开启一个新时期；我衷心祝贺我国人民和全人类的人权日。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F09%2F6a4fb6131ab706f758ff8642%2Foriginal%2Ff20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg&q=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div><p align="center"><em>部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;</em></p>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
 
 
 ---
@@ -1992,11 +1990,9 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 土耳其大国民议会议长库尔图尔穆什在社交媒体上发文表示，保护人权意味着维护人类的尊严、良知和未来。他写道：
 
+特朗普：“美国与土耳其就F-35问题可以说已达成协议”
+
 埃尔多安总统抵达美国出席G20领导人峰会
-
-菲丹：土耳其不是一个会被迫接受人为设定选项的国家
-
-埃尔多安总统与沙特阿拉伯王储萨勒曼通电话
 
 “今天，人类比以往任何时候都更需要一种以公平和正义为基础、以尊重人的尊严为基本原则、认为人生而平等的理念。土耳其将继续毫不妥协地捍卫人权，并带头推动建设一个更加公正的世界。我希望12月10日世界人权日能为建立这样一个世界创造契机：包括巴勒斯坦人民在内的所有受压迫者都能获得自己的权利和自由，正义与和平得以实现。”
 
@@ -2010,8 +2006,6 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 普京：阿库尤项目正在落实埃尔多安设定的目标
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F09%2F6a4fb6131ab706f758ff8642%2Foriginal%2Ff20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg&q=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div>
-
 部长拜拉克塔尔："土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔"
 
 土耳其表示美国对F-35和F-16的诉求给出了"积极回应"
@@ -2020,51 +2014,7 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 埃尔多安呼吁国际社会确保人道援助畅通进入加沙，推动落实两国方案
 
-
----
-### 韩国和日本称：朝鲜向东海发射导弹
-
-*2026-12-10 08:35*
-
-韩国此前也于昨日宣布，朝鲜向东海方向发射了数枚短程弹道导弹。
-
-（资料图）韩国和日本宣布朝鲜向半岛东部海域发射导弹 / AFP (Wire)
-
-韩国和日本报告称，朝鲜向东部海域发射了导弹。
-
-韩国联合参谋本部在声明中表示，朝鲜向东部海域发射了导弹。
-
-泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争
-
-埃森科特就任三天 以色列对加沙的致命袭击仍在持续
-
-特朗普敦促尊重普京 英国誓言在G20峰会上"公开点名"俄罗斯
-
-韩国昨天也曾通报，朝鲜向东部海域发射了数枚短程弹道导弹。
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
-
-菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”
-
-Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
-
-日本在紧张局势升级之际于俄附近部署远程导弹
-
-中国已解除对土耳其禽肉及禽制品出口的限制
-
-普京：阿库尤项目正在落实埃尔多安设定的目标
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F09%2F6a4fb6131ab706f758ff8642%2Foriginal%2Ff20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg&q=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div>
-
-部长拜拉克塔尔："土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔"
-
-土耳其表示美国对F-35和F-16的诉求给出了"积极回应"
-
-土耳其、阿塞拜疆与格鲁吉亚之间建立了三方机制
-
-埃尔多安呼吁国际社会确保人道援助畅通进入加沙，推动落实两国方案
-
-土耳其大国民议会议长库尔图尔穆什发表“世界人权日”讯息
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F28%2F6a40da0f178b887e2db52853%2Foriginal%2F45448c35-a4bc-4b41-a864-717959e410bb-1782635023678.jpg&q=75" alt="德国约有2.8万人露宿街头"></div><p align="center"><em>德国约有2.8万人露宿街头</em></p>
 
 
 ---
@@ -2094,6 +2044,8 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 伯纳姆指出，为此，需要与欧洲伙伴共同推进利用被冻结俄罗斯资产的相关工作。
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
+
 菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”
 
 Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
@@ -2103,8 +2055,6 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 中国已解除对土耳其禽肉及禽制品出口的限制
 
 普京：阿库尤项目正在落实埃尔多安设定的目标
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F09%2F6a4fb6131ab706f758ff8642%2Foriginal%2Ff20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg&q=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div>
 
 部长拜拉克塔尔："土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔"
 
@@ -2148,7 +2098,7 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 以色列媒体报道称，亚沙尔党预计将在组阁后继续就联合托拉犹太教党加入联盟一事进行谈判。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F09%2F6a4fb6131ab706f758ff8642%2Foriginal%2Ff20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg&q=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div><p align="center"><em>部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;</em></p>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
 
 
 ---
@@ -2174,7 +2124,9 @@ CIA局长约翰·拉特克利夫 / AP (Wire)
 
 拉特克利夫说：“我们在这方面的情报能力极强，清楚地知道伊朗在化学、生物、放射性和核领域究竟在做什么。总统也会获悉相关情况，以便在适当的时候作出正确决定。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F09%2F6a4fb6131ab706f758ff8642%2Foriginal%2Ff20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg&q=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div><p align="center"><em>部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;</em></p>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其向索马里表示慰问"></div><p align="center"><em>土耳其向索马里表示慰问</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
 
 
 ---
@@ -2198,7 +2150,7 @@ CIA局长约翰·拉特克利夫 / AP (Wire)
 
 沙拉还谈到了与卡塔尔埃米尔谢赫塔米姆·本·哈马德·阿勒萨尼、沙特阿拉伯王储穆罕默德·本·萨勒曼、阿联酋总统穆罕默德·本·扎耶德、土耳其总统雷杰普·塔伊普·埃尔多安和约旦国王阿卜杜拉建立的关系。他表示，叙利亚也有能力在俄罗斯、美国和法国之间的关系平衡中发挥作用。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F09%2F6a4fb6131ab706f758ff8642%2Foriginal%2Ff20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg&q=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div><p align="center"><em>部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;</em></p>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
 
 
 ---
@@ -2230,6 +2182,10 @@ CIA局长约翰·拉特克利夫 / AP (Wire)
 
 声明指出，事件发生在一处进行非核生产的场所，事发时正在开展日常工作。声明称：“不幸的是，5名工作人员在事件中丧生。”
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其向索马里表示慰问"></div><p align="center"><em>土耳其向索马里表示慰问</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
+
 菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”
 
 Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
@@ -2239,8 +2195,6 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 中国已解除对土耳其禽肉及禽制品出口的限制
 
 普京：阿库尤项目正在落实埃尔多安设定的目标
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F09%2F6a4fb6131ab706f758ff8642%2Foriginal%2Ff20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg&q=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div>
 
 部长拜拉克塔尔："土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔"
 
@@ -2284,7 +2238,7 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 虽然文本中未包含任何关于伊朗战争的限制条款，但五角大楼必须在2027年4月1日之前向公众披露该战争的成本。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F09%2F6a4fb6131ab706f758ff8642%2Foriginal%2Ff20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg&q=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div><p align="center"><em>部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;</em></p>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
 
 
 ---
@@ -2356,7 +2310,9 @@ TDT在匈牙利首都布达佩斯开设了代表处，此举旨在不仅加强�
 
 国旗的每个角还分别代表着“ 突厥 国家组织”的正式成员国和观察员国。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F09%2F6a4fb6131ab706f758ff8642%2Foriginal%2Ff20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg&q=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div><p align="center"><em>部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;</em></p>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其向索马里表示慰问"></div><p align="center"><em>土耳其向索马里表示慰问</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
 
 
 ---
@@ -2397,8 +2353,6 @@ TDT在匈牙利首都布达佩斯开设了代表处，此举旨在不仅加强�
 然而，《柳叶刀》杂志在2022年12月建议，在“理智的文明”中，社会应对以名称污名化疾病负责，并“严肃谴责这些不可接受的做法”。“采用中性名称是发现病毒及其疾病的第一步，但除非我们改变人类的行为，否则这肯定不会是最终的解决方案。”
 
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F09%2F6a4fb6131ab706f758ff8642%2Foriginal%2Ff20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg&q=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div><p align="center"><em>部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;</em></p>
 
 
 ---
@@ -2458,7 +2412,9 @@ TDT在匈牙利首都布达佩斯开设了代表处，此举旨在不仅加强�
 
 除了令人惊叹的拍摄场景，土耳其电视剧之所以能引起全球观众的共鸣，还因为它们聚焦于观众能够感同身受的普遍主题。“土耳其剧更像真实生活，而不是单纯的电视剧，”马苏玛说道。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F09%2F6a4fb6131ab706f758ff8642%2Foriginal%2Ff20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg&q=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div><p align="center"><em>部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;</em></p>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其向索马里表示慰问"></div><p align="center"><em>土耳其向索马里表示慰问</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
 
 
 ---
@@ -2504,9 +2460,9 @@ TDT在匈牙利首都布达佩斯开设了代表处，此举旨在不仅加强�
 
 当陵墓上的灰尘和蜘蛛网最终被清除后，加扎利的思想将在世界上得到更多的体现。也许世人在生活和工作上将比以往任何时候都更需要加扎利的教诲。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其向索马里表示慰问"></div><p align="center"><em>土耳其向索马里表示慰问</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F09%2F6a4fb6131ab706f758ff8642%2Foriginal%2Ff20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg&q=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div><p align="center"><em>部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;</em></p>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
 
 
 ---
@@ -2570,7 +2526,7 @@ TDT在匈牙利首都布达佩斯开设了代表处，此举旨在不仅加强�
 
 人们只是一厢情愿，但认为尽管两极分化如此之大，电影制片人可能会自力更生地从阿玛尔·阿克巴尔·安东尼手中夺回迷人的阿克巴，打乱伊斯兰恐惧症的剧本，尽管目前这种可能性很小。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F09%2F6a4fb6131ab706f758ff8642%2Foriginal%2Ff20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg&q=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div><p align="center"><em>部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;</em></p>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
 
 
 ---
@@ -2598,7 +2554,7 @@ TRT合拍的《All of a Sudden》和《Minotaur》两部电影在第84届金球�
 
 第84届金球奖颁奖典礼将于2027年1月10日举行，届时将揭晓各奖项归属。金球奖是电影界颇具声望的奖项之一。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F09%2F6a4fb6131ab706f758ff8642%2Foriginal%2Ff20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg&q=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div><p align="center"><em>部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;</em></p>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
 
 
 ---
@@ -2622,6 +2578,10 @@ TRT合拍的《All of a Sudden》和《Minotaur》两部电影在第84届金球�
 
 这件夹克由黛博拉·纳杜尔曼·兰迪斯设计，旨在让杰克逊的肩膀显得更宽，使其身形呈现明显的V字形。它在20世纪80年代成为全球流行文化的一部分，并在时尚界掀起了一股潮流。
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其向索马里表示慰问"></div><p align="center"><em>土耳其向索马里表示慰问</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
+
 菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”
 
 Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
@@ -2631,8 +2591,6 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 中国已解除对土耳其禽肉及禽制品出口的限制
 
 普京：阿库尤项目正在落实埃尔多安设定的目标
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F09%2F6a4fb6131ab706f758ff8642%2Foriginal%2Ff20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg&q=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div>
 
 部长拜拉克塔尔："土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔"
 
@@ -2676,9 +2634,9 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 马姆达尼指出，纽约有超过1.7万名突厥裔居民。他表示，很高兴纽约能够举办电影节开幕活动，并对组织者为推广突厥社群的文化遗产和传统所作的努力表示祝贺。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其向索马里表示慰问"></div><p align="center"><em>土耳其向索马里表示慰问</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F09%2F6a4fb6131ab706f758ff8642%2Foriginal%2Ff20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg&q=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div><p align="center"><em>部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;</em></p>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
 
 
 ---
@@ -2710,7 +2668,9 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 2013年12月5日，联合国教科文组织将土耳其咖啡文化和传统列入遗产名录。此后，每年都会庆祝世界土耳其咖啡日，以推广土耳其咖啡文化，建立文化纽带。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F09%2F6a4fb6131ab706f758ff8642%2Foriginal%2Ff20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg&q=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div><p align="center"><em>部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;</em></p>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其向索马里表示慰问"></div><p align="center"><em>土耳其向索马里表示慰问</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
 
 
 ---
@@ -2730,6 +2690,10 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 “有特殊需求的兄弟姐妹中有些人凭借自己的成就为人所知，有些人每天都在面对我们大多数人甚至未曾察觉的困难。他们每个人的存在都弥足珍贵，每个人都是我们的骄傲。我们每个人都有责任消除彼此之间的偏见壁垒，在生活的每一刻陪伴在他们身边。希望12月3日国际残疾人日能够帮助我们跨越思想中的障碍。”
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1cf6eafc627b401b30d408/original/e1283d15-e990-49b4-a030-481cd169a8ff-1797060330211.jpg?w=1200&ssl=1&quality=75" alt="土耳其向索马里表示慰问"></div><p align="center"><em>土耳其向索马里表示慰问</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a6b185fb7c92fdd7e5b81/original/abbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp?w=1200&ssl=1&quality=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
+
 菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”
 
 Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
@@ -2739,8 +2703,6 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 中国已解除对土耳其禽肉及禽制品出口的限制
 
 普京：阿库尤项目正在落实埃尔多安设定的目标
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F09%2F6a4fb6131ab706f758ff8642%2Foriginal%2Ff20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg&q=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div>
 
 部长拜拉克塔尔："土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔"
 

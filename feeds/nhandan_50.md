@@ -336,11 +336,11 @@
 
 <div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhvWmPoNYtrELr0-u7Ucc_rQF5R2dpNEbBtiOt6FL7bg3tLs5mkj25zuRa2Zxohi7l6tYRCc2_th7idTHOy-QARJdhqCibafpnABnQa05MBSyjLyAmLVvj34ETyO0-dRkEn-oJDRa8DENpxTrjPgc-6/tong-bi-thu-chu-tich-nuoc-to-lam-len-duong-tham-du-hoi-nghi-thuong-dinh-g20-tai-hoa-ky.jpg.webp?w=800&ssl=1&quality=75"></div>
 
-2026年12月12日星期六 21:20
+2026年12月14日星期一 00:48
 
-越南与塔吉克斯坦深化传统友好合作 开启双边关系新篇章
+越共中央总书记、国家主席苏林会见美国企业及跨国集团代表
 
-应越共中央总书记、国家主席苏林邀请，塔吉克斯坦总统埃莫马利·拉赫蒙于2026年12月8日至10日对越南进行正式访问。此访进一步巩固了两国传统友谊，明确了新阶段双边合作方向。越南外交部副部长黎英俊就此次访问的意义、成果及未来合作重点接受媒体采访。
+当地时间12月13日上午，越共中央总书记、国家主席苏林在美国迈阿密市会见了多家美国企业及跨国集团领导。
 
 標籤：美国、越共中央总书记、越南国家主席、苏林、二十国集团峰会、'美国、二十国集团峰会'
 
@@ -684,11 +684,9 @@ APEC 2027：越南提出科技合作倡议的契机
 
 <div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtaoUNIPx5TnSG1C5-m9ok4_-MHfEMfeTWunV1t9K85N-e/1080.jpg.avif?w=800&ssl=1&quality=75"></div>
 
-2026年05月14日星期四 18:29
+2026年06月30日星期二 22:53
 
-越南祖国阵线——凝聚民心、汇聚人民意志与力量的核心平台【视频】
-
-自5月12日至13日在河内成功召开的越南祖国阵线第十一次全国代表大会（2026—2031年任期）是一次重要的政治社会事件，紧接在越共十四大成功召开以及第十六届国会和2026—2031年任期各级人民议会选举之后举行。
+越南救援队已抵达委内瑞拉西蒙玻利瓦尔国际机场，为执行援助委内瑞拉开展震后救灾工作的任务做好充分准备。
 
 標籤：基建、越南、联合国工业发展组织、可持续发展、'基建、可持续发展'
 
@@ -702,11 +700,9 @@ APEC 2027：越南提出科技合作倡议的契机
 
 <div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtamqqJqjXmt4dY13MdRlILpMonOYQBaKfZk5ODxk6Fa0s/1080.jpg.avif?w=800&ssl=1&quality=75"></div>
 
-2026年12月14日星期一 20:04
+2026年06月30日星期二 22:53
 
-2026年越南国际防务展接待观众近70万人次【视频】
-
-12月13日下午，为期4天的2026年越南国际防务展在河内嘉林机场圆满落幕。本届展会于12月10日开幕，期间举办了多项精彩活动，吸引了广大民众和国际友人的关注。
+越南救援队已抵达委内瑞拉西蒙玻利瓦尔国际机场，为执行援助委内瑞拉开展震后救灾工作的任务做好充分准备。
 
 標籤：河内市、地区生产总值、增长、经济、'河内市、经济'
 
@@ -720,9 +716,11 @@ APEC 2027：越南提出科技合作倡议的契机
 
 <div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfF7MTR806Z5YnNKJMcfu161cJLrLgK8Q2RTTF7NtPgmk/1080.jpg.avif?w=800&ssl=1&quality=75"></div>
 
-2026年06月30日星期二 22:53
+2026年12月14日星期一 20:04
 
-越南救援队已抵达委内瑞拉西蒙玻利瓦尔国际机场，为执行援助委内瑞拉开展震后救灾工作的任务做好充分准备。
+2026年越南国际防务展接待观众近70万人次【视频】
+
+12月13日下午，为期4天的2026年越南国际防务展在河内嘉林机场圆满落幕。本届展会于12月10日开幕，期间举办了多项精彩活动，吸引了广大民众和国际友人的关注。
 
 標籤：胡志明主席陵、胡志明主席遗容、游客、'胡志明主席陵、游客'
 

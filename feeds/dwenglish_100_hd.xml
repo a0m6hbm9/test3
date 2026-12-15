@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title><![CDATA[Deutsche Welle English（德國之聲英文）]]></title>
-  <updated>2026-12-15T04:16:00+00:00</updated>
+  <updated>2026-12-15T06:46:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,28 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/india-and-us-sign-interim-trade-deal-eye-500-billion-target-by-2030/live-80225792?maca=en-rss-en-all-1573-rdf</id>
+    <title><![CDATA[India and US sign interim trade deal, eye $500 billion target by 2030]]></title>
+    <updated>2026-12-15T06:46:00+00:00</updated>
+    <content type="html"><![CDATA[<p>India and the US have signed an interim trade pact that President Trump said is worth at least $500 billion. DW has the latest.
+</p>]]></content>
+    <link href="https://www.dw.com/en/india-and-us-sign-interim-trade-deal-eye-500-billion-target-by-2030/live-80225792?maca=en-rss-en-all-1573-rdf"/>
+    <summary><![CDATA[India and the US have signed an interim trade pact that President Trump said is worth at least $500 billion. DW has the latest.]]></summary>
+    <category term="News"/>
+    <published>2026-12-15T06:46:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.dw.com/en/israel-s-new-government-approves-inquiry-into-october-7-hamas-attacks/a-80225193?maca=en-rss-en-all-1573-rdf</id>
+    <title><![CDATA[Israel's new government approves inquiry into October 7 Hamas attacks]]></title>
+    <updated>2026-12-15T06:26:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Israel's new prime minister, Gadi Eisenkot, has fulfilled a key campaign promise after years of resistance from his predecessor, Benjamin Netanyahu. The inquiry could scrutinize members of the new government, as well.
+</p>]]></content>
+    <link href="https://www.dw.com/en/israel-s-new-government-approves-inquiry-into-october-7-hamas-attacks/a-80225193?maca=en-rss-en-all-1573-rdf"/>
+    <summary><![CDATA[Israel's new prime minister, Gadi Eisenkot, has fulfilled a key campaign promise after years of resistance from his predecessor, Benjamin Netanyahu. The inquiry could scrutinize members of the new government, as well.]]></summary>
+    <category term="News"/>
+    <published>2026-12-15T06:26:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/venezuela-grants-amnesty-to-more-than-1-000-detainees/a-80225744?maca=en-rss-en-all-1573-rdf</id>
     <title><![CDATA[Venezuela grants amnesty to more than 1,000 detainees]]></title>
@@ -91,10 +113,10 @@
     <id>https://www.dw.com/en/russia-confirms-three-christmas-and-new-year-ceasefires-in-ukraine/a-80222328?maca=en-rss-en-all-1573-rdf</id>
     <title><![CDATA[Russia confirms three Christmas and New Year ceasefires in Ukraine]]></title>
     <updated>2026-12-14T16:26:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Russia's military has said it will pause its invasion of Ukraine during the Christmas and New Year holidays. Moscow's campaign is approaching its fifth year, with no end in sight as it flounders on the battlefield.
+    <content type="html"><![CDATA[<p>Russia's military has said it will pause its invasion of Ukraine during the Christmas and New Year holidays. The Kremlin's campaign is approaching its sixth year, with no end in sight as it flounders on the battlefield.
 </p>]]></content>
     <link href="https://www.dw.com/en/russia-confirms-three-christmas-and-new-year-ceasefires-in-ukraine/a-80222328?maca=en-rss-en-all-1573-rdf"/>
-    <summary><![CDATA[Russia's military has said it will pause its invasion of Ukraine during the Christmas and New Year holidays. Moscow's campaign is approaching its fifth year, with no end in sight as it flounders on the battlefield.]]></summary>
+    <summary><![CDATA[Russia's military has said it will pause its invasion of Ukraine during the Christmas and New Year holidays. The Kremlin's campaign is approaching its sixth year, with no end in sight as it flounders on the battlefield.]]></summary>
     <category term="News"/>
     <published>2026-12-14T16:26:00+00:00</published>
   </entry>
@@ -124,10 +146,10 @@
     <id>https://www.dw.com/en/eu-targets-iranian-unit-over-french-supermarket-hacks/a-80220810?maca=en-rss-en-all-1573-rdf</id>
     <title><![CDATA[EU targets Iranian unit over French supermarket hacks]]></title>
     <updated>2026-12-14T14:24:00+00:00</updated>
-    <content type="html"><![CDATA[<p>French supermarkets had to throw away perishable food after cyberattacks sent fridge and freezer temperatures rising. The EU says an Iranian unit was behind the attacks and has imposed sanctions on it and three officials
+    <content type="html"><![CDATA[<p>French supermarkets threw away perishable food after cyberattacks sent fridge and freezer temperatures rising. The EU says an Iranian unit was behind the attacks and has imposed sanctions on it and three officials.
 </p>]]></content>
     <link href="https://www.dw.com/en/eu-targets-iranian-unit-over-french-supermarket-hacks/a-80220810?maca=en-rss-en-all-1573-rdf"/>
-    <summary><![CDATA[French supermarkets had to throw away perishable food after cyberattacks sent fridge and freezer temperatures rising. The EU says an Iranian unit was behind the attacks and has imposed sanctions on it and three officials]]></summary>
+    <summary><![CDATA[French supermarkets threw away perishable food after cyberattacks sent fridge and freezer temperatures rising. The EU says an Iranian unit was behind the attacks and has imposed sanctions on it and three officials.]]></summary>
     <category term="News"/>
     <published>2026-12-14T14:24:00+00:00</published>
   </entry>
@@ -858,17 +880,6 @@
     <published>2026-12-05T08:31:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.dw.com/en/russia-what-really-happened-at-the-nuclear-research-center-blast/a-80146970?maca=en-rss-en-all-1573-rdf</id>
-    <title><![CDATA[Russia: What really happened at the nuclear research center blast?]]></title>
-    <updated>2026-12-04T23:59:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Russian authorities have given the all-clear after 5 were killed in a fire and explosion at a Russian nuclear research facility. Experts say it is not comparable to the Chernobyl nuclear disaster, but questions remain.
-</p>]]></content>
-    <link href="https://www.dw.com/en/russia-what-really-happened-at-the-nuclear-research-center-blast/a-80146970?maca=en-rss-en-all-1573-rdf"/>
-    <summary><![CDATA[Russian authorities have given the all-clear after 5 were killed in a fire and explosion at a Russian nuclear research facility. Experts say it is not comparable to the Chernobyl nuclear disaster, but questions remain.]]></summary>
-    <category term="World"/>
-    <published>2026-12-04T23:59:00+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.dw.com/en/christine-lagarde-elected-to-head-wef-in-davos-as-ecb-stint-wraps-up/a-80146521?maca=en-rss-en-all-1573-rdf</id>
     <title><![CDATA[Christine Lagarde elected to head WEF in Davos, as ECB stint wraps up]]></title>
     <updated>2026-12-04T20:03:00+00:00</updated>
@@ -1098,16 +1109,5 @@
     <summary><![CDATA["Slopaganda," in its modern usage, marries the ideas of AI "slop" content and propaganda. Oxford University Press said the award didn't just reflect concerns about slopaganda, but also growing public awareness of it.]]></summary>
     <category term="News"/>
     <published>2026-12-01T17:04:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/us-green-energy-booms-defying-trump-rollbacks/a-79998622?maca=en-rss-en-all-1573-rdf</id>
-    <title><![CDATA[US green energy booms, defying Trump rollbacks]]></title>
-    <updated>2026-12-01T10:41:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Despite the Trump administration's efforts to wind back solar and wind energy, an oil crisis and rush to cash in on tax credits have helped renewables outpace fossil fuels — for now.
-</p>]]></content>
-    <link href="https://www.dw.com/en/us-green-energy-booms-defying-trump-rollbacks/a-79998622?maca=en-rss-en-all-1573-rdf"/>
-    <summary><![CDATA[Despite the Trump administration's efforts to wind back solar and wind energy, an oil crisis and rush to cash in on tax credits have helped renewables outpace fossil fuels — for now.]]></summary>
-    <category term="Environment"/>
-    <published>2026-12-01T10:41:00+00:00</published>
   </entry>
 </feed>

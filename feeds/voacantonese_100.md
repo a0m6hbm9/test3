@@ -898,11 +898,59 @@ No media source currently available
 ---
 ### 加沙巴勒斯坦人外遷計畫正在實施 美聯社: 可能地點在非洲
 
-*2025-03-14 16:15｜美國之音*
+*2025-03-14 16:15*
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20251208024911im_/https:/gdb.voanews.com/01000000-0a00-0242-8d98-08dc2e7304a1_cx0_cy66_cw0_w250_r1_s.png?w=800&quality=75" alt="加沙附近的內提維特哈薩拉以色列社區中被哈馬斯摧毀的房屋，2023年11月15日(美國之音/斯特芬妮·傅萊德)"></div><p align="center"><em>加沙附近的內提維特哈薩拉以色列社區中被哈馬斯摧毀的房屋，2023年11月15日(美國之音/斯特芬妮·傅萊德)</em></p>
+前進
 
-美國和以色列官員已經與三個東非國家的官員接觸，商談將加沙巴勒斯坦人安置在這三個國家的可能性。出於加沙戰後重建的需要，美國總統唐納德·特朗普（Donald Trump）提議在中東地區之外尋找地方安置加沙得巴勒斯坦人。
+關閉 後退 前進
+
+<div align="center"><img src="https://i3.wp.com/www.voacantonese.com/Content/responsive/img/player-spinner.png?w=800&ssl=1&quality=75" alt="Image 2: please wait"></div><p align="center"><em>Image 2: please wait</em></p>
+
+<div align="center"><img src="https://www.voacantonese.com/a/us-and-israel-look-to-africa-to-resettle-palestinians-from-gaza-202503114/8010820.html" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
+
+This image contains sensitive content which some people may find offensive or disturbing. Click to reveal
+
+Print Options:
+
+* - [x] Images * - [x] Multimedia
+
+* - [x] Embedded Content * - [x] Comments
+
+取消 打印
+
+Link has been copied to clipboard
+
+關注我們
+
+檢索
+
+<div align="center"><img src="https://www.voacantonese.com/Content/responsive/VOA/zh-yue-CN/img/logo-compact.svg?cb=325" alt="Image 4: site logo"></div><p align="center"><em>Image 4: site logo</em></p>
+
+<div align="center"><img src="https://www.voacantonese.com/Content/responsive/VOA/zh-yue-CN/img/logo.svg?cb=325" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+
+直播
+
+<div align="center"><img src="https://i3.wp.com/www.voacantonese.com/Content/responsive/VOA/zh-yue-CN/img/logo-print.gif?w=800&ssl=1&quality=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.voacantonese.com/Content/responsive/VOA/zh-yue-CN/img/logo-print_color.png?w=800&ssl=1&quality=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+
+突發新聞
+
+* 美國之音
+
+2025年3月15日
+
+加沙巴勒斯坦人外遷計畫正在實施 美聯社: 可能地點在非洲
+
+分享
+
+* Copy link * Facebook * Twitter * WhatsApp * Line * Line * WhatsApp * Email
+
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-0a00-0242-8d98-08dc2e7304a1_cx0_cy66_cw0_w250_r1_s.png?w=800&ssl=1&quality=75" alt="Image 8: 加沙附近的內提維特哈薩拉以色列社區中被哈馬斯摧毀的房屋，2023年11月15日(美國之音/斯特芬妮·傅萊德)"></div><p align="center"><em>Image 8: 加沙附近的內提維特哈薩拉以色列社區中被哈馬斯摧毀的房屋，2023年11月15日(美國之音/斯特芬妮·傅萊德)</em></p>
+
+加沙附近的內提維特哈薩拉以色列社區中被哈馬斯摧毀的房屋，2023年11月15日(美國之音/斯特芬妮·傅萊德)
+
+華盛頓 — 美國和以色列官員已經與三個東非國家的官員接觸，商談將加沙巴勒斯坦人安置在這三個國家的可能性。出於加沙戰後重建的需要，美國總統唐納德·特朗普（Donald Trump）提議在中東地區之外尋找地方安置加沙得巴勒斯坦人。
 
 美聯社週五（3月14日）報告說，美國和以色列官員向美聯社透露，兩國官員正在與蘇丹、索馬里和從索馬里分裂出來的領土索馬利蘭等非洲國家就此事進行接觸。美聯社說，最新披露的資訊顯示出美以官員對於落實加薩巴勒斯坦人外遷計畫的態度是認真的，儘管這項計畫在阿拉伯世界及其他國家中引起了廣泛的批評，他們稱這個計畫將會產生許多嚴重的法律和道德問題。
 
@@ -918,6 +966,8 @@ No media source currently available
 
 加沙的巴勒斯坦人拒絕這項計劃，阿拉伯國家也對此表示譴責。本月稍早，阿拉伯國家領導人通過了一項埃及提出的在巴勒斯坦人不用離開的情況下，為加沙進行重建的價值530億美元的計畫。
 
+參與會議的國家就包含了蘇丹和sai日。
+
 不過美聯社引述白宮的話說，特朗普“堅持他的看法”。
 
 美聯社指出，受訪的美以官員不願具名，因為他們討論的是一項秘密的外交行動。美以官員證實已經跟索馬里和索馬利蘭官員有接觸，另有美方官員證實已與蘇丹官員有接觸。但他們都表示並不清楚這項外交行動已經取得多少進展或接觸是在哪一個政府層級進行。
@@ -926,9 +976,45 @@ No media source currently available
 
 美聯社指出，美以手中握有各種各樣的獎勵措施可以提供給潛在的非洲夥伴，包括財政、外交和安全支援。五年前，特朗普曾經運用同樣的談判策略在中東促成亞伯拉罕協議，讓以色列實現了與阿拉伯聯合大公國和巴林的關係正常化。
 
-2023年是習近平提出的“一帶一路”倡議10週年。中國已投入萬億美元，在世界各地建設基礎設施項目。 自倡議首次提出以來，習近平進一步擴大“一帶一路”項目的範圍，以覆蓋醫療、教育和技術等領域。
+Follow us
 
-標籤：國際、編輯推薦、美國、以色列、巴勒斯坦、索馬里、加沙、哈馬斯、加沙戰爭、特朗普
+打印
+
+This item is part of
+
+* #### 以色列禁援助進入加沙後 胡塞武裝稱將恢復攻擊以色列船隻 * #### 以色列稱將切斷對加沙的電力供應 * #### 特朗普特使：美國與哈馬斯的會晤“非常有益” * #### 埃及提議讓巴勒斯坦人在重建期間留在加沙並讓技術官僚管理加沙
+
+關閉
+
+* 關注我們
+
+* * * * * *
+
+* 視頻
+
+* 聯絡我們
+
+* 聯絡我們
+
+* 音頻
+
+* 新聞報導
+
+* 聚合新聞
+
+* 聚合新聞
+
+* 關於我們
+
+* 其他信息
+
+XS
+
+SM
+
+MD
+
+LG
 
 
 ---
@@ -4394,33 +4480,125 @@ LG
 ---
 ### 海外港人： 英國港人老師使用粵語幫助新來學子打破隔膜 (第一集)
 
-*2025-01-05 22:50*
+*2025-01-05*
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260115092834/https:/gdb.voanews.com/01000000-0a00-0242-9ad8-08dbf7383e2c_w50_r5.png?w=800&quality=75" alt="海外港人"></div><p align="center"><em>海外港人</em></p>
+Link has been copied to clipboard
 
-海外港人： 英國港人老師使用粵語幫助新來學子打破隔膜 (第一集)
+關注我們
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260115092834im_/https:/gdb.voanews.com/01000000-0a00-0242-c0d0-08db6b5222b4_w250_r1.png?w=800&quality=75" alt="歡迎香港人委員會 (Welcoming Committee for Hong Kongers) 發表的研究報告 《課堂新生：學校如何幫助香港兒童和家庭定居和融入社會》。"></div><p align="center"><em>歡迎香港人委員會 (Welcoming Committee for Hong Kongers) 發表的研究報告 《課堂新生：學校如何幫助香港兒童和家庭定居和融入社會》。</em></p>
+檢索
 
-The URL has been copied to your clipboard
+<div align="center"><img src="https://www.voacantonese.com/Content/responsive/VOA/zh-yue-CN/img/logo-compact.svg?cb=325" alt="Image 3: site logo"></div><p align="center"><em>Image 3: site logo</em></p>
+
+<div align="center"><img src="https://www.voacantonese.com/Content/responsive/VOA/zh-yue-CN/img/logo.svg?cb=325" alt="Image 4: site logo"></div><p align="center"><em>Image 4: site logo</em></p>
+
+直播
+
+<div align="center"><img src="https://i3.wp.com/www.voacantonese.com/Content/responsive/VOA/zh-yue-CN/img/logo-print.gif?w=800&ssl=1&quality=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.voacantonese.com/Content/responsive/VOA/zh-yue-CN/img/logo-print_color.png?w=800&ssl=1&quality=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+
+突發新聞
+
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-0a00-0242-9ad8-08dbf7383e2c_w144_r5.png?w=800&ssl=1&quality=75" alt="Image 7: 海外港人"></div><p align="center"><em>Image 7: 海外港人</em></p>
+
+2025年1月5日
+
+* * *
+
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-0a00-0242-c0d0-08db6b5222b4_w250_r1.png?w=800&ssl=1&quality=75" alt="Image 8: 歡迎香港人委員會 (Welcoming Committee for Hong Kongers) 發表的研究報告 《課堂新生：學校如何幫助香港兒童和家庭定居和融入社會》。"></div><p align="center"><em>Image 8: 歡迎香港人委員會 (Welcoming Committee for Hong Kongers) 發表的研究報告 《課堂新生：學校如何幫助香港兒童和家庭定居和融入社會》。</em></p>
+
+Video Player is loading.
+
+play
+
+Current Time 0:00
+
+Loaded: 0%
+
+Duration-:-
+
+Stream Type Live
+
+volume
+
+source switch
+
+This is a modal window.
+
+The media could not be loaded, either because the server or network failed or because the format is not supported.
+
+Beginning of dialog window. Escape will cancel and close the window.
+
+Text Color Opacity Text Background Color Opacity Caption Area Background Color Opacity
+
+Font Size Text Edge Style Font Family
+
+Reset Done
+
+Close Modal Dialog End of dialog window.
+
+嵌入
+
+代碼已複製到剪貼板。
 
 No media source currently available
 
+下載
+
+* 64 kbps | MP3
+
 移英港人子女湧入英國學校這股洪流中，學生或有失落與迷惘的時候，但一位早已落地生根的香港人，守護在這些被連根拔起的幼苗中，適時提供協助，希望他們能在被移植的英倫新土壤中茁壯成長。鄧婉姍是一位在英國劍橋區任教的中學數學老師，來自香港的她能說一口流利粵語。
 
-海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第二集)
+彈出播放器
 
-海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第一集)
+分享
 
-海外港人： 英國港人老師使用粵語幫助新來學子打破隔膜 (第二集)
+* Copy link * Facebook * Twitter "Twitter") * WhatsApp * Line * Line * WhatsApp * Email "Email")
 
-海外港人：回港藝術家創作荒誕P圖 學習委內瑞拉人幽默感 (第二集)
+* [ ](https://www.voacantonese.com/a/7988769.html "海外港人：反擊\"說好故事\"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第二集)")2025年2月26日#### 海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第二集) * [ ](https://www.voacantonese.com/a/7988764.html "海外港人：反擊\"說好故事\"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第一集)")2025年2月26日#### 海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第一集) * 2025年1月5日#### 海外港人： 英國港人老師使用粵語幫助新來學子打破隔膜 (第二集) * 2025年1月5日#### 海外港人：回港藝術家創作荒誕P圖 學習委內瑞拉人幽默感 (第二集) * 2025年1月5日#### 海外港人：回港藝術家創作荒誕P圖 學習委內瑞拉人幽默感 (第一集) * 2024年11月28日#### 海外港人：移英港人推動粵語文化創新 (第二集)
 
-海外港人：回港藝術家創作荒誕P圖 學習委內瑞拉人幽默感 (第一集)
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-0aff-0242-53ad-08db5ab31f4d_w256_r1.png?w=800&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
-海外港人：移英港人推動粵語文化創新 (第二集)
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/bcd6e209-b9b7-413b-b515-fadb11973273_w256_r1.jpg?w=800&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
-標籤：海外港人
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-0aff-0242-a75c-08db603cd307_w256_r1.png?w=800&ssl=1&quality=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-0a00-0242-50b3-08db644707b0_w256_r1.png?w=800&ssl=1&quality=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-c0a8-0242-020c-08db64463592_w256_r1.png?w=800&ssl=1&quality=75" alt="Image 18"></div><p align="center"><em>Image 18</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-c0a8-0242-eba5-08dbbfb69313_w256_r1.png?w=800&ssl=1&quality=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
+
+* 關注我們
+
+* * * * * *
+
+* 視頻
+
+* 聯絡我們
+
+* 聯絡我們
+
+* 音頻
+
+* 新聞報導
+
+* 聚合新聞
+
+* 聚合新聞
+
+* 關於我們
+
+* 其他信息
+
+XS
+
+SM
+
+MD
+
+LG
 
 
 ---
@@ -5220,19 +5398,19 @@ Link has been copied to clipboard
 
 <div align="center"><img src="https://i3.wp.com/www.voacantonese.com/Content/responsive/VOA/zh-yue-CN/img/logo-print_color.png?w=800&ssl=1&quality=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
 
-白宮向播客和網紅開放媒體報道
-
-分享
-
-* Copy link * Facebook * Twitter * WhatsApp * Line * Line * WhatsApp * Email
-
 突發新聞
 
 * 宋禮安
 
 2025年1月29日
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/b7aed9f6-157f-4a08-871d-1234a2a25e47_w1023_r1_s.jpg?w=800&ssl=1&quality=75" alt="Image 8: 白宮新聞秘書卡洛琳·萊維特在1月28日首次主持白宮簡報會。 (2025年1月28日)"></div><p align="center"><em>Image 8: 白宮新聞秘書卡洛琳·萊維特在1月28日首次主持白宮簡報會。 (2025年1月28日)</em></p>
+白宮向播客和網紅開放媒體報道
+
+分享
+
+* Copy link * Facebook * Twitter * WhatsApp * Line * Line * WhatsApp * Email
+
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/b7aed9f6-157f-4a08-871d-1234a2a25e47_w250_r1_s.jpg?w=800&ssl=1&quality=75" alt="Image 8: 白宮新聞秘書卡洛琳·萊維特在1月28日首次主持白宮簡報會。 (2025年1月28日)"></div><p align="center"><em>Image 8: 白宮新聞秘書卡洛琳·萊維特在1月28日首次主持白宮簡報會。 (2025年1月28日)</em></p>
 
 白宮新聞秘書卡洛琳·萊維特在1月28日首次主持白宮簡報會。 (2025年1月28日)
 

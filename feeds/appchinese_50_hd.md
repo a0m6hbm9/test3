@@ -2,8 +2,6 @@
 
 *2026-12-14*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FSherry-Rehman-1.jpeg&q=75"></div>
-
 巴通社伊斯兰堡12月14日电 巴基斯坦人民党副主席兼参议员谢里·拉赫曼表示，巴基斯坦与中国长达75年的友谊是历史纽带、互信与战略合作的典范，尽管经历了战争、政治变迁和全球形势的变化，两国友谊依然牢固。
 
 她在议会大厦举行的纪念巴中建交75周年研讨会上发表讲话时指出，巴基斯坦是第一个在1950年承认中华人民共和国的穆斯林占多数的国家。
@@ -42,11 +40,7 @@
 
 在讲话的最后，她表示，通过对话、机构合作和民间交流加强巴中友谊是两国的共同责任。她重申，巴基斯坦和中国之间历久弥新的友谊仍然是地区稳定和经济合作的坚实支柱，并在讲话结束时强调了这一点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAPP26-011026PM-Islamabad-e1791267739179-768x558-1.jpg&q=75"></div>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAsif-Ali-Zardari-e1783398991364-1024x682-1.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FBeijing-Shanghai-high.jpeg&q=75"></div>
 
 
 ---
@@ -54,7 +48,7 @@
 
 *2026-12-14*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAPP26-011026PM-Islamabad-e1791267739179-768x558-1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/10/APP26-011026PM-Islamabad-e1791267739179-768x558-1.jpg?w=1200&ssl=1&quality=75"></div>
 
 巴通社伊斯兰堡12月13日电巴基斯坦总理穆罕默德·夏巴兹·谢里夫周日就卡尼飓风造成的灾害向马尔代夫总统穆罕默德·穆伊祖博士及所有受灾家庭表示深切慰问。
 
@@ -66,19 +60,23 @@
 
 Sherry Rehman：巴中友谊是互信与战略合作的典范
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FSherry-Rehman-1.jpeg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Sherry-Rehman-1.jpeg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAsif-Ali-Zardari-e1783398991364-1024x682-1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/10/Asif-Ali-Zardari-e1783398991364-1024x682-1.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Final-APP-Digital-Logo-04.png?w=1200&ssl=1&quality=75"></div>
 
 中国电动汽车制造商助力东南亚构建本地供应链
 
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/11/china-pakistan-flags-1-2.jpg?w=1200&ssl=1&quality=75"></div>
+
 中国武术国际大赛在徐州举行 巴基斯坦青年表现出色
+
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-41.jpg?w=1200&ssl=1&quality=75"></div>
 
 国际会议探讨中巴经济走廊2.0框架下青年机遇与数字化转型
 
 技术部长与华为代表团探讨人工智能网络安全和数字基础设施领域的合作
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FBeijing-Shanghai-high.jpeg&q=75"></div>
 
 北京—上海高铁将再次提速，所有列车将采用时速350公里的“复兴号”动车组
 
@@ -88,7 +86,7 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 *2026-12-14*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAsif-Ali-Zardari-e1783398991364-1024x682-1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/10/Asif-Ali-Zardari-e1783398991364-1024x682-1.jpg?w=1200&ssl=1&quality=75"></div>
 
 巴通社伊斯兰堡12月14日电 巴基斯坦总统阿西夫·阿里·扎尔达里周一就中国甘肃省地震造成的宝贵生命损失和巨大破坏表示深切哀悼。
 
@@ -100,19 +98,25 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 中国电动汽车制造商助力东南亚构建本地供应链
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FSherry-Rehman-1.jpeg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Sherry-Rehman-1.jpeg?w=1200&ssl=1&quality=75"></div>
 
 Sherry Rehman：巴中友谊是互信与战略合作的典范
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAPP26-011026PM-Islamabad-e1791267739179-768x558-1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/10/APP26-011026PM-Islamabad-e1791267739179-768x558-1.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Final-APP-Digital-Logo-04.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/11/china-pakistan-flags-1-2.jpg?w=1200&ssl=1&quality=75"></div>
 
 中国武术国际大赛在徐州举行 巴基斯坦青年表现出色
+
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-41.jpg?w=1200&ssl=1&quality=75"></div>
 
 国际会议探讨中巴经济走廊2.0框架下青年机遇与数字化转型
 
 技术部长与华为代表团探讨人工智能网络安全和数字基础设施领域的合作
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FBeijing-Shanghai-high.jpeg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Beijing-Shanghai-high.jpeg?w=1200&ssl=1&quality=75"></div>
 
 北京—上海高铁将再次提速，所有列车将采用时速350公里的“复兴号”动车组
 
@@ -121,6 +125,8 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 ### 中国电动汽车制造商助力东南亚构建本地供应链
 
 *2026-12-14*
+
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Final-APP-Digital-Logo-04.png?w=1200&ssl=1&quality=75"></div>
 
 巴通社北京12月12日电 9月21日，一辆比亚迪Atto 3在泰国东海岸的罗勇府下线。这是这家中国汽车制造商在两年多一点的时间里，在泰国生产的第10万辆汽车。
 
@@ -152,13 +158,17 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 其中一项举措是奇瑞汽车与马来西亚投资局于2025年5月合作开展的，该举措汇集了奇瑞的12家中国供应商和23家马来西亚供应商，并就零部件、技术转让和合资投资签署了四份备忘录。今年11月，马来西亚零部件制造商沙布拉工业（Sapura Industrial）表示，其子公司赢得了其中两项合作备忘录。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FSherry-Rehman-1.jpeg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Sherry-Rehman-1.jpeg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAPP26-011026PM-Islamabad-e1791267739179-768x558-1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/10/APP26-011026PM-Islamabad-e1791267739179-768x558-1.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAsif-Ali-Zardari-e1783398991364-1024x682-1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/10/Asif-Ali-Zardari-e1783398991364-1024x682-1.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FBeijing-Shanghai-high.jpeg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/11/china-pakistan-flags-1-2.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-41.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Beijing-Shanghai-high.jpeg?w=1200&ssl=1&quality=75"></div>
 
 
 ---
@@ -182,17 +192,15 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 中国电动汽车制造商助力东南亚构建本地供应链
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FSherry-Rehman-1.jpeg&q=75"></div>
-
 Sherry Rehman：巴中友谊是互信与战略合作的典范
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAPP26-011026PM-Islamabad-e1791267739179-768x558-1.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAsif-Ali-Zardari-e1783398991364-1024x682-1.jpg&q=75"></div>
 
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Final-APP-Digital-Logo-04.png?w=1200&ssl=1&quality=75"></div>
+
 技术部长与华为代表团探讨人工智能网络安全和数字基础设施领域的合作
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FBeijing-Shanghai-high.jpeg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-11-at-10.51.13-AM-2048x1366-1.jpeg?w=1200&ssl=1&quality=75"></div>
 
 北京—上海高铁将再次提速，所有列车将采用时速350公里的“复兴号”动车组
 
@@ -201,6 +209,8 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 ### 国际会议探讨中巴经济走廊2.0框架下青年机遇与数字化转型
 
 *2026-12-11*
+
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-41.jpg?w=1200&ssl=1&quality=75"></div>
 
 据周五发布的新闻稿，此次会议由巴赫里亚大学伊斯兰堡校区人文与社会科学学院联合中国传媒大学共同未来研究院以及中国驻巴基斯坦大使馆共同举办。
 
@@ -226,13 +236,15 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 发言嘉宾包括Muhammad Asim Khan Nyazee、Zarmina Baloch博士、Sidra Jalil、Junaid Ahmed、Kamran Khan以及巴赫里亚大学学生Laiba Farid。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FSherry-Rehman-1.jpeg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Sherry-Rehman-1.jpeg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAPP26-011026PM-Islamabad-e1791267739179-768x558-1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/10/APP26-011026PM-Islamabad-e1791267739179-768x558-1.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAsif-Ali-Zardari-e1783398991364-1024x682-1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/10/Asif-Ali-Zardari-e1783398991364-1024x682-1.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FBeijing-Shanghai-high.jpeg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Final-APP-Digital-Logo-04.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Beijing-Shanghai-high.jpeg?w=1200&ssl=1&quality=75"></div>
 
 
 ---
@@ -262,19 +274,27 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 双方探讨了与华为合作建立国家人工智能中心的可能性，旨在为初创企业、开发者、专业人士和学生提供价格合理的计算资源。双方还探讨了人工智能代币和本地人工智能基础设施投资的相关机遇。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FSherry-Rehman-1.jpeg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Sherry-Rehman-1.jpeg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAPP26-011026PM-Islamabad-e1791267739179-768x558-1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/10/APP26-011026PM-Islamabad-e1791267739179-768x558-1.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAsif-Ali-Zardari-e1783398991364-1024x682-1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/10/Asif-Ali-Zardari-e1783398991364-1024x682-1.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FBeijing-Shanghai-high.jpeg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Final-APP-Digital-Logo-04.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/11/china-pakistan-flags-1-2.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-41.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Beijing-Shanghai-high.jpeg?w=1200&ssl=1&quality=75"></div>
 
 
 ---
 ### 总理向商界保证全力支持解决贸易壁垒
 
 *2026-12-11*
+
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-11-at-10.51.13-AM-2048x1366-1.jpeg?w=1200&ssl=1&quality=75"></div>
 
 巴通社伊斯兰堡12月11日电巴基斯坦总理穆罕默德·夏巴兹·谢里夫周五向商界领袖保证，政府将全力支持他们应对贸易相关挑战，并指示有关部门在他们赴新加坡开展业务之前解决运输、认证和其他问题。
 
@@ -294,21 +314,23 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 技术部长与华为代表团探讨人工智能网络安全和数字基础设施领域的合作
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FSherry-Rehman-1.jpeg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Sherry-Rehman-1.jpeg?w=1200&ssl=1&quality=75"></div>
 
 Sherry Rehman：巴中友谊是互信与战略合作的典范
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAPP26-011026PM-Islamabad-e1791267739179-768x558-1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/10/APP26-011026PM-Islamabad-e1791267739179-768x558-1.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAsif-Ali-Zardari-e1783398991364-1024x682-1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/10/Asif-Ali-Zardari-e1783398991364-1024x682-1.jpg?w=1200&ssl=1&quality=75"></div>
 
 中国电动汽车制造商助力东南亚构建本地供应链
 
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/11/china-pakistan-flags-1-2.jpg?w=1200&ssl=1&quality=75"></div>
+
 中国武术国际大赛在徐州举行 巴基斯坦青年表现出色
 
-国际会议探讨中巴经济走廊2.0框架下青年机遇与数字化转型
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-41.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FBeijing-Shanghai-high.jpeg&q=75"></div>
+国际会议探讨中巴经济走廊2.0框架下青年机遇与数字化转型
 
 
 ---
@@ -320,11 +342,17 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 巴通社伊斯兰堡10月4日电 巴基斯坦总统阿里夫·阿尔维周二表示，根据中巴经济走廊(CPEC)第二阶段在全国范围内发展的经济特区(SEZ)将进一步促进巴基斯坦的工业增长，提升交通、基础设施和能源行业。 总统在巴基斯坦总统府举行的第三次圆桌会议上发表讲话，主题为“巴基斯坦投资天堂和中巴经济走廊-2030：从喀什到瓜达尔及其他地方的经济革命”，他表示，中巴经济走廊正在开发的五个经济特区将拥有最先进的基础设施。 他说，巴基斯坦政府将提供一切必要的便利，在经济特区建立该行业。他敦促当地和外国投资者充分受益于该国改善的经商便利性，并利用该国的商业和投资友好政策提供的机会。 中国驻巴基斯坦大使农融和巴基斯坦观察家报总编辑Faisal Zahid Malik也在会上致辞，外交界人士、媒体和商界人士出席了会议。 总统强调，巴基斯坦的投资友好政策已经开始产生效果，鼓励著名手机品牌在巴基斯坦投资制造和组装手机。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FSherry-Rehman-1.jpeg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Sherry-Rehman-1.jpeg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAPP26-011026PM-Islamabad-e1791267739179-768x558-1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/10/APP26-011026PM-Islamabad-e1791267739179-768x558-1.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAsif-Ali-Zardari-e1783398991364-1024x682-1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/10/Asif-Ali-Zardari-e1783398991364-1024x682-1.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Final-APP-Digital-Logo-04.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/11/china-pakistan-flags-1-2.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-41.jpg?w=1200&ssl=1&quality=75"></div>
 
 
 ---
@@ -336,11 +364,17 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 巴通社伊斯兰堡10月4日电 到目前为止，已有46,500名巴基斯坦人受雇于中巴经济走廊(CPEC)下的能源项目(已建成和在建)。 中国三峡国际最近发布的一份题为《巴基斯坦电力行业概况及其未来展望》的报告称，考虑到巴基斯坦普遍存在的各种经济裂痕(即不公平的欠发达、低能源获取、低人力资本以及伴随而来的低生产率)，中巴经济走廊发电厂在提高整个巴基斯坦当地的总体直接就业(4.65万人)方面表现良好。 报告称，大约4.6万个家庭的总体社会经济人口得到了提高，因此熟练劳动力享受到了当地和国际专业人员的现场培训，专业的工作环境远远超过了他们在当地其他项目中受雇时得到的那种工作环境。 它说，所有中巴经济走廊发电厂都是根据GOP政策2002、2015以及AEDB政策2006和2019年作为独立发电商(IPP)安装的，都是纯粹的国际直接投资(FDI)。所有股权和私人债务都由各自的项目公司安排。 煤基中巴经济走廊项目基于超临界煤炭技术。目前工程学毕业生的技能不足以满足对技术人员的要求。因此，中国管理层开始关注巴基斯坦特定大学毕业生的就业问题。 第一批完全是从卡拉奇的NED工程技术大学和伊斯兰堡的巴基斯坦国立科技大学(NUST)聘请的。600名年轻而充满活力的工程师被选中，并被派往中国进行为期6个月的技术和管理培训。训练结束后，他们回到项目现场，负责重要的作业工作。招聘后不久，工程人员被派往中国进行为期6个月的技术培训，以完成专门为这些发电厂的运营阶段设计的模块计划。报告补充说，目前，外国工人大多受雇于维修部门，并有三年的退出巴基斯坦劳动力市场的窗口。 该公司表示，根据公司领导层的愿景和方向，巴基斯坦劳动力的份额将在未来五年内从目前的68%提高到80%。此外，在未来十年，工厂将完全(100%)由巴基斯坦劳动力运营。从调查中可以明显看出，这一阶段雇用的外国工人将在5-10年内返回本国，因为他们的合同期限很长，而且作为工地本身的做法，还有持续的人力资源开发。考虑到这一点，在这一阶段采用的雇用劳动力的有利办法包括一项政策，要求所有家政工人都是来自巴基斯坦境内许多工程大学的新获得资格的工程师。 此外，计划在园区内开设新的高级技术培训机构，为国内工人提供免费的技术培训，例如中国三峡南亚投资有限公司(CSAIL)与当地政府合作，为当地居民建立技术培训学校。 为了满足卡洛特水电项目的技术人力需求，该公司从当地挑选学生，并根据深思熟虑的国际奖学金计划授予他们电气工程学位。报告补充说，这些学生已经完成了他们的学位，并在卡洛特水电站找到了工作。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FSherry-Rehman-1.jpeg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Sherry-Rehman-1.jpeg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAPP26-011026PM-Islamabad-e1791267739179-768x558-1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/10/APP26-011026PM-Islamabad-e1791267739179-768x558-1.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAsif-Ali-Zardari-e1783398991364-1024x682-1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/10/Asif-Ali-Zardari-e1783398991364-1024x682-1.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Final-APP-Digital-Logo-04.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/11/china-pakistan-flags-1-2.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-41.jpg?w=1200&ssl=1&quality=75"></div>
 
 
 ---
@@ -352,11 +386,17 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 巴通社华盛顿10月5日电 马苏德·汗大使在一次筹款活动上表示，妇女和儿童在临时避难所遭受的痛苦最大，这突显了巴基斯坦数百万人流离失所的洪水浩劫。 根据巴基斯坦大使馆的一份新闻稿，巴基斯坦大使表示，这些气候难民被迫在临时避难所面临各种困难，经历着数不清的苦难，他们需要国际社会的紧急关注和长期承诺。 马苏德·汗是在全球难民女孩组织（RGW）组织的活动上发表上述讲话。RGW组织是一个非营利性慈善组织，致力于改善土耳其、巴勒斯坦、乌克兰、巴基斯坦和加拿大的难民女孩。 出席会议的有散居海外的著名巴基斯坦人、慈善家以及美国国务院和巴基斯坦大使馆的官员。 马苏德·汗说，在3300万受洪灾影响的人口中，妇女和儿童占70%以上。每天有2000名妇女在不安全和不卫生的条件下分娩。他说，胃肠道感染和其他通过水传播的疾病，包括登革热和疟疾，已经造成了“灾难中的灾难”。 大使在感谢美国政府、公民社会、慈善家，特别是巴基斯坦裔美国人在救援行动中的慷慨捐助的同时，呼吁国际社会为重建阶段做出长期承诺。 美国国务院的Christopher Jester在会上谈到了美国对洪灾影响的援助，并表示需要创新的方式来帮助洪灾灾民进行重建和恢复。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FSherry-Rehman-1.jpeg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Sherry-Rehman-1.jpeg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAPP26-011026PM-Islamabad-e1791267739179-768x558-1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/10/APP26-011026PM-Islamabad-e1791267739179-768x558-1.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAsif-Ali-Zardari-e1783398991364-1024x682-1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/10/Asif-Ali-Zardari-e1783398991364-1024x682-1.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Final-APP-Digital-Logo-04.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/11/china-pakistan-flags-1-2.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-41.jpg?w=1200&ssl=1&quality=75"></div>
 
 
 ---
@@ -432,11 +472,17 @@ Al-Yami真诚地感谢并赞赏由其秘书长Sheikh Dr. Muhammad bin Abdul Kari
 
 联盟总干事Mohammed bin Abdulrab Al-Yami代表联盟签名，主管企业传播的助理秘书长Abdulwahab Al-Shehri代表伊斯兰世界联盟签名。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FSherry-Rehman-1.jpeg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Sherry-Rehman-1.jpeg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAPP26-011026PM-Islamabad-e1791267739179-768x558-1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/10/APP26-011026PM-Islamabad-e1791267739179-768x558-1.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAsif-Ali-Zardari-e1783398991364-1024x682-1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/10/Asif-Ali-Zardari-e1783398991364-1024x682-1.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Final-APP-Digital-Logo-04.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/11/china-pakistan-flags-1-2.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-41.jpg?w=1200&ssl=1&quality=75"></div>
 
 
 ---
@@ -460,11 +506,17 @@ Al-Yami真诚地感谢并赞赏由其秘书长Sheikh Dr. Muhammad bin Abdul Kari
 
 他强调，任何权利受到侵犯的人都必须获得司法救济和公平对待。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FSherry-Rehman-1.jpeg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Sherry-Rehman-1.jpeg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAPP26-011026PM-Islamabad-e1791267739179-768x558-1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/10/APP26-011026PM-Islamabad-e1791267739179-768x558-1.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAsif-Ali-Zardari-e1783398991364-1024x682-1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/10/Asif-Ali-Zardari-e1783398991364-1024x682-1.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Final-APP-Digital-Logo-04.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/11/china-pakistan-flags-1-2.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-41.jpg?w=1200&ssl=1&quality=75"></div>
 
 
 ---
@@ -488,11 +540,17 @@ Al-Yami真诚地感谢并赞赏由其秘书长Sheikh Dr. Muhammad bin Abdul Kari
 
 他说，这笔资金原本可以用于建设3万至3.5万所学校，或15所世界一流大学。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FSherry-Rehman-1.jpeg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Sherry-Rehman-1.jpeg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAPP26-011026PM-Islamabad-e1791267739179-768x558-1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/10/APP26-011026PM-Islamabad-e1791267739179-768x558-1.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAsif-Ali-Zardari-e1783398991364-1024x682-1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/10/Asif-Ali-Zardari-e1783398991364-1024x682-1.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Final-APP-Digital-Logo-04.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/11/china-pakistan-flags-1-2.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-41.jpg?w=1200&ssl=1&quality=75"></div>
 
 
 ---
@@ -522,11 +580,17 @@ Shehbaz Sharif重申，巴基斯坦数十年来在打击恐怖主义过程中已
 
 他呼吁国际社会支持巴基斯坦消除恐怖主义，并表示沙特阿拉伯、美国、中国、澳大利亚、南非、英国、法国、俄罗斯等多个国家已发表声明，谴责此次恐怖袭击。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FSherry-Rehman-1.jpeg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Sherry-Rehman-1.jpeg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAPP26-011026PM-Islamabad-e1791267739179-768x558-1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/10/APP26-011026PM-Islamabad-e1791267739179-768x558-1.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAsif-Ali-Zardari-e1783398991364-1024x682-1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/10/Asif-Ali-Zardari-e1783398991364-1024x682-1.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Final-APP-Digital-Logo-04.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/11/china-pakistan-flags-1-2.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-41.jpg?w=1200&ssl=1&quality=75"></div>
 
 
 ---
@@ -534,7 +598,7 @@ Shehbaz Sharif重申，巴基斯坦数十年来在打击恐怖主义过程中已
 
 *2026-12-07*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F11%2Fasif-ali-zardari-1-1.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/11/asif-ali-zardari-1-1.webp?w=1200&ssl=1&quality=75"></div>
 
 巴通社伊斯兰堡12月5日电 巴基斯坦总统周六对中国福建省福鼎市发生的严重隧道火灾表示深切悲痛。此次火灾造成宝贵生命损失。
 
@@ -548,17 +612,23 @@ Shehbaz Sharif重申，巴基斯坦数十年来在打击恐怖主义过程中已
 
 巴基斯坦孔子学院教学点赞赏中国对巴基斯坦航天事业的支持，中文学习热度持续上升
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FSherry-Rehman-1.jpeg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Sherry-Rehman-1.jpeg?w=1200&ssl=1&quality=75"></div>
 
 Sherry Rehman：巴中友谊是互信与战略合作的典范
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAPP26-011026PM-Islamabad-e1791267739179-768x558-1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/10/APP26-011026PM-Islamabad-e1791267739179-768x558-1.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAsif-Ali-Zardari-e1783398991364-1024x682-1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/10/Asif-Ali-Zardari-e1783398991364-1024x682-1.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Final-APP-Digital-Logo-04.png?w=1200&ssl=1&quality=75"></div>
 
 中国电动汽车制造商助力东南亚构建本地供应链
 
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/11/china-pakistan-flags-1-2.jpg?w=1200&ssl=1&quality=75"></div>
+
 中国武术国际大赛在徐州举行 巴基斯坦青年表现出色
+
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-41.jpg?w=1200&ssl=1&quality=75"></div>
 
 国际会议探讨中巴经济走廊2.0框架下青年机遇与数字化转型
 
@@ -584,11 +654,17 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 普京总统对巴基斯坦总理的来访表示欢迎，感谢他接受俄罗斯的邀请并率领庞大的代表团出访，并表示希望此次访问取得丰硕成果。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FSherry-Rehman-1.jpeg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Sherry-Rehman-1.jpeg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAPP26-011026PM-Islamabad-e1791267739179-768x558-1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/10/APP26-011026PM-Islamabad-e1791267739179-768x558-1.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAsif-Ali-Zardari-e1783398991364-1024x682-1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/10/Asif-Ali-Zardari-e1783398991364-1024x682-1.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Final-APP-Digital-Logo-04.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/11/china-pakistan-flags-1-2.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-41.jpg?w=1200&ssl=1&quality=75"></div>
 
 
 ---
@@ -610,17 +686,23 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 总理强调加强巴基斯坦与俄罗斯企业间联系和投资合作
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FSherry-Rehman-1.jpeg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Sherry-Rehman-1.jpeg?w=1200&ssl=1&quality=75"></div>
 
 Sherry Rehman：巴中友谊是互信与战略合作的典范
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAPP26-011026PM-Islamabad-e1791267739179-768x558-1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/10/APP26-011026PM-Islamabad-e1791267739179-768x558-1.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAsif-Ali-Zardari-e1783398991364-1024x682-1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/10/Asif-Ali-Zardari-e1783398991364-1024x682-1.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Final-APP-Digital-Logo-04.png?w=1200&ssl=1&quality=75"></div>
 
 中国电动汽车制造商助力东南亚构建本地供应链
 
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/11/china-pakistan-flags-1-2.jpg?w=1200&ssl=1&quality=75"></div>
+
 中国武术国际大赛在徐州举行 巴基斯坦青年表现出色
+
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-41.jpg?w=1200&ssl=1&quality=75"></div>
 
 国际会议探讨中巴经济走廊2.0框架下青年机遇与数字化转型
 
@@ -656,11 +738,17 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 总理Shehbaz Sharif邀请总统Vladimir Putin于2027年访问巴基斯坦，出席由巴基斯坦主办的上海合作组织成员国元首理事会峰会。总统Vladimir Putin对巴基斯坦担任上海合作组织轮值主席国表示良好祝愿，并承诺俄罗斯将给予全力支持。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FSherry-Rehman-1.jpeg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Sherry-Rehman-1.jpeg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAPP26-011026PM-Islamabad-e1791267739179-768x558-1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/10/APP26-011026PM-Islamabad-e1791267739179-768x558-1.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAsif-Ali-Zardari-e1783398991364-1024x682-1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/10/Asif-Ali-Zardari-e1783398991364-1024x682-1.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Final-APP-Digital-Logo-04.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/11/china-pakistan-flags-1-2.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-41.jpg?w=1200&ssl=1&quality=75"></div>
 
 
 ---
@@ -688,8 +776,14 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 他谈到不断发展的数字媒体格局时表示，提供真实信息和倡导负责任的新闻报道的重要性显著提升。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FSherry-Rehman-1.jpeg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Sherry-Rehman-1.jpeg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAPP26-011026PM-Islamabad-e1791267739179-768x558-1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/10/APP26-011026PM-Islamabad-e1791267739179-768x558-1.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAsif-Ali-Zardari-e1783398991364-1024x682-1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/10/Asif-Ali-Zardari-e1783398991364-1024x682-1.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Final-APP-Digital-Logo-04.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/11/china-pakistan-flags-1-2.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-41.jpg?w=1200&ssl=1&quality=75"></div>

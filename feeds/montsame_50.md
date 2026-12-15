@@ -20,7 +20,7 @@
 
 *2026-12-14 02:35｜Myagmardulam S*
 
-<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FwyiMoTLlc80RnUa7kib6Z349006-13122026-1797142810-129277808-r0ibrn1QrQ6ZuHy3tf0n.jpg&q=75"></div>
 
 蒙通社乌兰巴托12月14日电， 将于2026年12月14日至12月20日举行的活动目录：
 
@@ -236,7 +236,7 @@
 
 *2026-12-14 06:51｜Munkhtuul Banzragch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FTehoUBesvpgY1yjAdK4vM111111.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FwyiMoTLlc80RnUa7kib6Z349006-13122026-1797142810-129277808-r0ibrn1QrQ6ZuHy3tf0n.jpg&q=75"></div>
 
 蒙古国代表团出席联合国国际移民组织第117届理事会会议
 
@@ -262,7 +262,7 @@
 
 *2026-12-14 03:27｜Munkhtuul Banzragch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FjQdNpwne1usnzzLNM2TUAimages%2B%284%29.jpeg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FwyiMoTLlc80RnUa7kib6Z349006-13122026-1797142810-129277808-r0ibrn1QrQ6ZuHy3tf0n.jpg&q=75"></div>
 
 蒙通社乌兰巴托12月14日电， 为确保自2027年1月1日起对含糖饮料、含代糖饮料及饮用水征收特别税的相关措施顺利实施，蒙古国近日召开跨部门协调会议，重点评估各项准备工作的落实情况，加强部门间协调配合，并研究解决政策实施过程中可能出现的问题。
 
@@ -342,7 +342,7 @@
 
 蒙通社乌兰巴托12月11日电，12月4日至6日，ENJOY AI 2026全球总决赛暨横店影视AI科技嘉年华在中国浙江省横店举办，世界81个国家和地区的青少年选手通过人工智能与科技技能展开激烈角逐。代表蒙古国参加本届比赛的蒙古国第11普通教育学校的学生再创佳绩，超越以往成绩，在世界舞台上取得了历史性突破。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FVL8wPnSdk4fOb3HptYnGqUntitled.png&q=60"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FaTKGtZAdWKiDFnoGRkmKqmedia.jpg&q=75"></div>
 
 蒙古学生在ENJOY AI 2026全球总决赛中夺得金牌
 
@@ -942,7 +942,7 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 
 蒙通社乌兰巴托11月29日电，蒙古国“Royal Dance”舞团在2026年世界拉丁编排舞锦标赛中夺冠，再次荣获冠军奖杯。此次夺冠巩固了去年的优异成绩，成为两届世界冠军，提升了蒙古国在国际舞蹈体育舞台上的声誉。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FVL8wPnSdk4fOb3HptYnGqUntitled.png&q=60"></div>
+<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=800&ssl=1&quality=75"></div>
 
 “Royal Dance”舞团在世界拉丁编排舞锦标赛中夺冠
 

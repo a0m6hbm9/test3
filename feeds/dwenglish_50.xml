@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title><![CDATA[Deutsche Welle English（德國之聲英文）]]></title>
-  <updated>2026-12-15T04:16:00+00:00</updated>
+  <updated>2026-12-15T06:46:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,28 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/india-and-us-sign-interim-trade-deal-eye-500-billion-target-by-2030/live-80225792?maca=en-rss-en-all-1573-rdf</id>
+    <title><![CDATA[India and US sign interim trade deal, eye $500 billion target by 2030]]></title>
+    <updated>2026-12-15T06:46:00+00:00</updated>
+    <content type="html"><![CDATA[<p>India and the US have signed an interim trade pact that President Trump said is worth at least $500 billion. DW has the latest.
+</p>]]></content>
+    <link href="https://www.dw.com/en/india-and-us-sign-interim-trade-deal-eye-500-billion-target-by-2030/live-80225792?maca=en-rss-en-all-1573-rdf"/>
+    <summary><![CDATA[India and the US have signed an interim trade pact that President Trump said is worth at least $500 billion. DW has the latest.]]></summary>
+    <category term="News"/>
+    <published>2026-12-15T06:46:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.dw.com/en/israel-s-new-government-approves-inquiry-into-october-7-hamas-attacks/a-80225193?maca=en-rss-en-all-1573-rdf</id>
+    <title><![CDATA[Israel's new government approves inquiry into October 7 Hamas attacks]]></title>
+    <updated>2026-12-15T06:26:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Israel's new prime minister, Gadi Eisenkot, has fulfilled a key campaign promise after years of resistance from his predecessor, Benjamin Netanyahu. The inquiry could scrutinize members of the new government, as well.
+</p>]]></content>
+    <link href="https://www.dw.com/en/israel-s-new-government-approves-inquiry-into-october-7-hamas-attacks/a-80225193?maca=en-rss-en-all-1573-rdf"/>
+    <summary><![CDATA[Israel's new prime minister, Gadi Eisenkot, has fulfilled a key campaign promise after years of resistance from his predecessor, Benjamin Netanyahu. The inquiry could scrutinize members of the new government, as well.]]></summary>
+    <category term="News"/>
+    <published>2026-12-15T06:26:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/venezuela-grants-amnesty-to-more-than-1-000-detainees/a-80225744?maca=en-rss-en-all-1573-rdf</id>
     <title><![CDATA[Venezuela grants amnesty to more than 1,000 detainees]]></title>
@@ -91,10 +113,10 @@
     <id>https://www.dw.com/en/russia-confirms-three-christmas-and-new-year-ceasefires-in-ukraine/a-80222328?maca=en-rss-en-all-1573-rdf</id>
     <title><![CDATA[Russia confirms three Christmas and New Year ceasefires in Ukraine]]></title>
     <updated>2026-12-14T16:26:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Russia's military has said it will pause its invasion of Ukraine during the Christmas and New Year holidays. Moscow's campaign is approaching its fifth year, with no end in sight as it flounders on the battlefield.
+    <content type="html"><![CDATA[<p>Russia's military has said it will pause its invasion of Ukraine during the Christmas and New Year holidays. The Kremlin's campaign is approaching its sixth year, with no end in sight as it flounders on the battlefield.
 </p>]]></content>
     <link href="https://www.dw.com/en/russia-confirms-three-christmas-and-new-year-ceasefires-in-ukraine/a-80222328?maca=en-rss-en-all-1573-rdf"/>
-    <summary><![CDATA[Russia's military has said it will pause its invasion of Ukraine during the Christmas and New Year holidays. Moscow's campaign is approaching its fifth year, with no end in sight as it flounders on the battlefield.]]></summary>
+    <summary><![CDATA[Russia's military has said it will pause its invasion of Ukraine during the Christmas and New Year holidays. The Kremlin's campaign is approaching its sixth year, with no end in sight as it flounders on the battlefield.]]></summary>
     <category term="News"/>
     <published>2026-12-14T16:26:00+00:00</published>
   </entry>
@@ -124,10 +146,10 @@
     <id>https://www.dw.com/en/eu-targets-iranian-unit-over-french-supermarket-hacks/a-80220810?maca=en-rss-en-all-1573-rdf</id>
     <title><![CDATA[EU targets Iranian unit over French supermarket hacks]]></title>
     <updated>2026-12-14T14:24:00+00:00</updated>
-    <content type="html"><![CDATA[<p>French supermarkets had to throw away perishable food after cyberattacks sent fridge and freezer temperatures rising. The EU says an Iranian unit was behind the attacks and has imposed sanctions on it and three officials
+    <content type="html"><![CDATA[<p>French supermarkets threw away perishable food after cyberattacks sent fridge and freezer temperatures rising. The EU says an Iranian unit was behind the attacks and has imposed sanctions on it and three officials.
 </p>]]></content>
     <link href="https://www.dw.com/en/eu-targets-iranian-unit-over-french-supermarket-hacks/a-80220810?maca=en-rss-en-all-1573-rdf"/>
-    <summary><![CDATA[French supermarkets had to throw away perishable food after cyberattacks sent fridge and freezer temperatures rising. The EU says an Iranian unit was behind the attacks and has imposed sanctions on it and three officials]]></summary>
+    <summary><![CDATA[French supermarkets threw away perishable food after cyberattacks sent fridge and freezer temperatures rising. The EU says an Iranian unit was behind the attacks and has imposed sanctions on it and three officials.]]></summary>
     <category term="News"/>
     <published>2026-12-14T14:24:00+00:00</published>
   </entry>
@@ -537,27 +559,5 @@
     <summary><![CDATA[What does Sunday's election victory for the Turkish Cypriot left mean for talks at the UN in New York on Thursday that seek to resume negotiations aimed at resolving the Cyprus issue and ending the island's division?]]></summary>
     <category term="World"/>
     <published>2026-12-09T15:04:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/bayern-munich-reeling-as-problems-pile-up/a-80180411?maca=en-rss-en-all-1573-rdf</id>
-    <title><![CDATA[Bayern Munich reeling as problems pile up]]></title>
-    <updated>2026-12-09T14:34:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Bayern Munich are used to breaking records but a shock Champions League defeat saw them rack up a number of unwanted milestones. That is far from the only concern for the serial German champions.
-</p>]]></content>
-    <link href="https://www.dw.com/en/bayern-munich-reeling-as-problems-pile-up/a-80180411?maca=en-rss-en-all-1573-rdf"/>
-    <summary><![CDATA[Bayern Munich are used to breaking records but a shock Champions League defeat saw them rack up a number of unwanted milestones. That is far from the only concern for the serial German champions.]]></summary>
-    <category term="Sports"/>
-    <published>2026-12-09T14:34:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/g20-summit-can-it-overcome-growing-geopolitical-divisions/a-80174194?maca=en-rss-en-all-1573-rdf</id>
-    <title><![CDATA[G20 summit: Can it overcome growing geopolitical divisions?]]></title>
-    <updated>2026-12-09T11:26:00+00:00</updated>
-    <content type="html"><![CDATA[<p>As trade disputes and geopolitical tensions deepen, experts say the G20 remains vital for global economic cooperation. But can leaders deliver meaningful results?
-</p>]]></content>
-    <link href="https://www.dw.com/en/g20-summit-can-it-overcome-growing-geopolitical-divisions/a-80174194?maca=en-rss-en-all-1573-rdf"/>
-    <summary><![CDATA[As trade disputes and geopolitical tensions deepen, experts say the G20 remains vital for global economic cooperation. But can leaders deliver meaningful results?]]></summary>
-    <category term="Business"/>
-    <published>2026-12-09T11:26:00+00:00</published>
   </entry>
 </feed>

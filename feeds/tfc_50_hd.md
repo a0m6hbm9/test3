@@ -1,3 +1,129 @@
+### 移工政策傳言動態
+
+*2026-12-15 06:38｜更新：2026-12-15 06:38｜spring*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F157640_2.png&q=75"></div>
+
+2026年，台灣社會持續關注移工議題，本專區聚焦移工政策、勞動權益、生育補助與生活治安等網路傳言，透過事實查核報告釐清各類誤導訊息。（最後更新：2026年12月15日）
+
+2026 年 4 月｜社會熱議「誰開放的？」 ． 網傳焦點 ：稱總統選前否認、選後政策轉彎，質疑誰偷渡開放。 ．查核真相 ：還原政見會 談話脈絡 ；台印 MOU 是由政府簽訂，並經立法院 跨黨派審查 通過。 2026 年 6 月｜傳「最快今年引進」 ． 網傳焦點 ：社群熱傳印度移工最快 2026 年就會引進台灣。 ．查核真相 ：勞動部明確表示引進印度移工「 沒有時間表 」，網傳說法並非事實。 2026 年 11 月｜舊聞重炒，掀起議論 ． 網傳焦點 ：社群大量轉傳舊新聞片段，誤導民眾以為印度移工已開始來台。 ．查核真相 ：印度移工 尚未開放來台 ，討論多為挪用過時新聞引發誤解。 2026 年 12 月｜看圖說故事、衍生新變體 ． 網傳焦點 ：社群流傳「台印直航是為了載移工」、「桃園移民署擠滿印度人」等。 ．查核真相 ： 直航重啟 是航空業者開發轉乘商機（半數乘客為轉機）； 移民署傳言 則是社群留言經媒體擴大渲染的誤導。
+
+1. 產業移工（適用《勞基法》） ． 工作場域： 工廠（製造業）、工地（營造業）、農林牧漁業。 ．關鍵特徵： 受《勞基法》保障，適用基本工資、加班費與法定休假規定。 2. 社福移工（依場域分為兩種） ．家事移工（家庭看護、家庭幫傭）： 在一般家庭照顧長輩或協助家務。不適用《勞基法》，薪資與休假依雙方簽訂的勞動契約辦理。 ．機構移工（機構看護）： 在安養院、長照機構工作。適用《勞基法》。 3. 外國技術人力（非一般移工） ．符合資格： 外籍碼頭技術工、各產業資深移工、大專校院畢業僑生。 ．關鍵特徵： 需要具備特定學歷、語言能力或專業技術門檻，薪資水準與規定皆與一般移工不同。
+
+移工來台起薪就有 3.9 萬元，待遇比台灣人好？
+
+不是一般移工。3.9 萬是給需具備學歷、語言與專業門檻的「外籍碼頭技術工」。
+
+政府推零付費政策，未來請移工都要雇主全額買單？
+
+僅適用「製造業、漁撈業」。一般家庭請的看護／幫傭（家事移工）與建築業不適用。
+
+政府延長產假、陪產假只給移工，台灣人一項都沒有？
+
+本國勞工、產業及機構移工全部都適用，網傳說法是刻意製造對立。
+
+移工只要在台灣工作 10 年，就能領到百萬退休金？
+
+算法錯誤。產業移工適用勞退舊制，請領條件嚴苛，只要更換雇主，年資就會歸零重算，並不是做滿 10 年就能領。
+
+移工確診愛滋病，一來就能直接用台灣健保免費吃藥？
+
+有 2 年門檻。 合法移工必須先自費或靠民間捐助服藥滿 2 年後，才適用健保給付。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F05%2F4142-0.jpg&q=75"></div>
+
+網傳「移工只要工作1年能領老人年金」是過度簡化的誤導訊息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F05%2F4143-1.jpg&q=75"></div>
+
+產業移工適用勞退舊制，更換雇主年資就要重新計算，並非網傳「工作10年就能領退休金」
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F09%2F4297-1.jpg&q=75"></div>
+
+網傳「移工起薪3.9萬」是錯誤訊息，這是需要學歷、語言與技術門檻的「外籍碼頭技術工」
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F4420-1.jpg&q=75"></div>
+
+網路流傳「移工工作10年領百萬退休金」是錯誤計算的誤導訊息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F04%2F4125-1.jpg&q=75"></div>
+
+台灣遠洋漁船長期「通訊真空」有違勞權，政府鼓勵裝設WIFI，沒有強制性
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F04%2F4129-1.jpg&q=75"></div>
+
+移工請領家屬死亡津貼於法有據，網路傳言提供片面資訊誤導影響勞健保財務
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F07%2F4233-1.jpg&q=75"></div>
+
+移工若染愛滋，自費或民間捐助服藥滿2年後，才適用健保給付
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F10%2F4369-1.jpg&q=75"></div>
+
+移工零付費政策適用製造、漁撈業，不適用家事、建築類移工
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F4404-1.jpg&q=75"></div>
+
+產假、陪產假天數延長，本勞、產業及機構移工均適用。網傳「台灣人一項都沒有」刻意誤導、製造對立
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F4394-1.jpg&q=75"></div>
+
+教育部臺灣獎學金每年450個名額，114學年度僅有約2.73%的外籍生有機會領取
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F4402-1.jpg&q=75"></div>
+
+外交部臺灣獎學金主要獎助邦交國學生，115學年僅開放500位學生申請
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F03%2F4069-1.jpg&q=75"></div>
+
+網傳「懷孕移工可領高額補助、政府養小孩到6歲」為不實訊息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F04%2F4087-1.jpg&q=75"></div>
+
+網路傳言誇大懷孕移工生育補助及小孩安置費用
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F09%2F4333-1.jpg&q=75"></div>
+
+社群謠言挪用過時且錯誤的新聞，誤導移工小孩每天可領600元
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F04%2F4104_1.jpg&q=75"></div>
+
+網路流傳片面資訊，誤導雇主需照護懷孕移工
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F05%2F4133-1-1.jpg&q=75"></div>
+
+聯合國公約禁止歧視懷孕移工，網傳「日本、韓國、香港發現移工懷孕即遣返」並非事實
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F04%2F4110-1.jpg&q=75"></div>
+
+網傳「加拿大設告示牌禁止印度人隨地便溺」為變造圖片，實為迦納公衛宣導看板
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F4442-1.jpg&q=75"></div>
+
+網傳「菲籍移工吸毒拒絕遣返，勞動部協助安置」為錯誤訊息。移工先因勞資糾紛被安置，後續才被通報疑似涉毒
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F4447-0.jpg&q=75"></div>
+
+社群留言經媒體擴大渲染，誤導「桃園移民署擠滿印度人」
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F4450-7.jpg&q=75"></div>
+
+網傳「500位逃難伊朗女性入境台灣」是AI生成的虛構敘事
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F08%2F4272-1.jpg&q=75"></div>
+
+「移工免費健康檢查」已經舉辦20多年，跟印尼國慶無關，且僅限持合法身份者參加
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F4388-1.jpg&q=75"></div>
+
+印尼在台宗教紀念日活動，被誤傳為「印尼閱兵」
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F4449-1.jpg&q=75"></div>
+
+台北車站黑白格大廳可席地而坐，但禁止躺臥
+
+
+---
 ### 【2026/12/7-2026/12/13】闢謠TOP10
 
 *2026-12-14 07:51｜更新：2026-12-14 08:45｜esther5*
@@ -1985,63 +2111,3 @@ Pagella Politica 與 Facta 副執行長托馬索・卡內塔（Tommaso Canetta�
 沈伯洋的爺爺真實背景與網傳內容也不相符。沈伯洋曾在受訪時提及，自己的老家與祖先開墾地是在五分埔，並非網傳的民生社區。雖然他的爺爺當年確實曾以傘兵身分被徵召參與八二三砲戰，但他一直活到90多歲，且已於2021年過世，不可能在2026年將參選文宣貼在社區門口。
 
 【❌錯誤】網傳「沈伯洋說他78歲的爺爺，親自打過古寧頭、八二三戰役」？ 【❌錯誤】網傳「最新巧虎島民調，民進黨六都市長選舉領先」？ 【⚠️部分錯誤】網傳「今天晚上10點春安開始到2月11號晚上12點止，每天有臨檢及重大違規取締」？ 【❌錯誤】網傳影片「萬聖節糖果有藏針風險，先用磁鐵檢查」？ 【❌錯誤】網傳「美國FDA公告禁止日本特定食品輸入；別買超市的日本蘋果、地瓜」？ 【⚠️部分錯誤】網傳圖卡「明年製造業、營建業、家事移工來台，最高由雇主支付19萬費用」？ 【❌錯誤】網傳「移工只做10年領百萬退休金」？ 【❌錯誤】網傳「車庫娛樂來信，旗下串流GP+重複訂閱，請加入線上客服協助退訂作業」？ 【❌錯誤】網傳影片「用冷水煮蛋會讓營養大幅流失」？ 【❌錯誤】網傳「科技大廠員工分享股票明牌，私訊、加好友免費領取」？
-
-
----
-### 查證賽「se4rch.net」開放報名！誰是最強數位偵探？
-
-*2026-10-27 04:00｜zhangyuteng*
-
-2026青年查證挑戰賽「se4rch.net」開放報名至11月20日，邀請15至24歲青年組隊參賽，透過線上即時對戰提升查證能力，爭取台灣賽與國際賽獎金。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F10%2F155812-1.png&q=75" alt="2026青年查證挑戰賽「se4rch.net」"></div><p align="center"><em>2026青年查證挑戰賽「se4rch.net」</em></p>
-
-報名期間：2026/10/27（二）～2026/11/20（五）
-
-台灣賽：2025/12/5（六）14:00-15:00（台灣時間）
-
-國際賽：2025/12/12（六）15:00-16:00（台灣時間）
-
-年齡15-24歲華語使用者（生日區間：2002年～2011年）
-
-需持有Google帳號（Gmail或GoogleWorkspace）
-
-全程線上進行，以團體賽形式進行即時對戰，多題挑戰，每隊2～3人。
-
-台灣賽以中文進行，國際賽以英文進行，提供中文翻譯。
-
-第一名NT$15,000；第二名NT$9,000；第三名NT$6,000
-
-第一名US$1,000；第二名US$600；第三名US$400
-
-2026年報名請至網站報名（https://se4rch.net）
-
-網站作答，並藉由即時會議軟體直播（台灣賽使用GoogleMeet、國際賽使用Zoom）
-
-報名成功後請留意E-mail（含垃圾信匣）
-
-建議使用個人電腦或平板作答，並保持網路穩定，以確保比賽過程順暢。
-
-本活動將蒐集參賽者姓名、電話、E-mail等個人資料，僅用於報名、聯絡與通知，不會公開或挪作其他用途。
-
-依《個人資料保護法》，參賽者可行使查詢／閱覽、製給複製本、補充或更正、停止利用及刪除等權利。
-
-完成報名即視為同意主辦單位依本政策使用個人資料。
-
-本活動於活動中進行錄影與拍攝，相關影像僅用於教育推廣及成果紀錄。
-
-參賽者必須遵守比賽規範，嚴禁霸凌、歧視、恐嚇、仇恨言論及任何作弊行為，違者將取消資格。
-
-主辦單位有權要求參賽者提供身份證明以確認報名資格。
-
-參賽者同意授權主辦單位使用活動影像與成果於教育推廣及宣傳相關用途。
-
-暖身賽為個人賽；台灣賽與國際賽須組隊（2-3人）
-
-完成報名，並全程參與台灣賽即可獲得電子證書。認證依據以12月5日（台灣賽當日）登錄資料為準。
-
-忘記暱稱、隊伍名稱或比賽相關資料怎麼辦？
-
-完成報名後，我們會寄送確認信至隊伍代表人的Email，請留意郵件是否被誤分類至垃圾信件匣，如不確定，歡迎來信詢問。
-
-線上說明會屬於自由參加，但內容將對後續比賽關卡解題非常有幫助，建議您參加，以提升查證技術與答題效率。

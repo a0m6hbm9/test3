@@ -1,3 +1,23 @@
+### India and US sign interim trade deal, eye $500 billion target by 2030
+
+*2026-12-15 06:46*
+
+India and the US have signed an interim trade pact that President Trump said is worth at least $500 billion. DW has the latest.
+
+標籤：News
+
+
+---
+### Israel's new government approves inquiry into October 7 Hamas attacks
+
+*2026-12-15 06:26*
+
+Israel's new prime minister, Gadi Eisenkot, has fulfilled a key campaign promise after years of resistance from his predecessor, Benjamin Netanyahu. The inquiry could scrutinize members of the new government, as well.
+
+標籤：News
+
+
+---
 ### Venezuela grants amnesty to more than 1,000 detainees
 
 *2026-12-15 04:16*
@@ -72,7 +92,7 @@ Manuela Schwesig is expected to take over as leader of the center-left Social De
 
 *2026-12-14 16:26*
 
-Russia's military has said it will pause its invasion of Ukraine during the Christmas and New Year holidays. Moscow's campaign is approaching its fifth year, with no end in sight as it flounders on the battlefield.
+Russia's military has said it will pause its invasion of Ukraine during the Christmas and New Year holidays. The Kremlin's campaign is approaching its sixth year, with no end in sight as it flounders on the battlefield.
 
 標籤：News
 
@@ -102,7 +122,7 @@ As more young Indians enter the high-risk derivatives market, many are learning 
 
 *2026-12-14 14:24*
 
-French supermarkets had to throw away perishable food after cyberattacks sent fridge and freezer temperatures rising. The EU says an Iranian unit was behind the attacks and has imposed sanctions on it and three officials
+French supermarkets threw away perishable food after cyberattacks sent fridge and freezer temperatures rising. The EU says an Iranian unit was behind the attacks and has imposed sanctions on it and three officials.
 
 標籤：News
 
@@ -768,16 +788,6 @@ Frank-Walter Steinmeier has renewed his call for a two-state solution during a v
 
 
 ---
-### Russia: What really happened at the nuclear research center blast?
-
-*2026-12-04 23:59*
-
-Russian authorities have given the all-clear after 5 were killed in a fire and explosion at a Russian nuclear research facility. Experts say it is not comparable to the Chernobyl nuclear disaster, but questions remain.
-
-標籤：World
-
-
----
 ### Christine Lagarde elected to head WEF in Davos, as ECB stint wraps up
 
 *2026-12-04 20:03*
@@ -985,13 +995,3 @@ Michael Caine, the British actor who rose to fame in Alfie and The Italian Job, 
 "Slopaganda," in its modern usage, marries the ideas of AI "slop" content and propaganda. Oxford University Press said the award didn't just reflect concerns about slopaganda, but also growing public awareness of it.
 
 標籤：News
-
-
----
-### US green energy booms, defying Trump rollbacks
-
-*2026-12-01 10:41*
-
-Despite the Trump administration's efforts to wind back solar and wind energy, an oil crisis and rush to cash in on tax credits have helped renewables outpace fossil fuels — for now.
-
-標籤：Environment

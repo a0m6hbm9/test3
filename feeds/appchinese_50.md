@@ -350,6 +350,8 @@ Al-Yami真诚地感谢并赞赏由其秘书长Sheikh Dr. Muhammad bin Abdul Kari
 
 联盟总干事Mohammed bin Abdulrab Al-Yami代表联盟签名，主管企业传播的助理秘书长Abdulwahab Al-Shehri代表伊斯兰世界联盟签名。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAsif-Ali-Zardari-e1783398991364-1024x682-1.jpg&q=75"></div>
+
 
 ---
 ### 总统在国际人权日重申巴基斯坦对人权的承诺
@@ -394,6 +396,8 @@ Al-Yami真诚地感谢并赞赏由其秘书长Sheikh Dr. Muhammad bin Abdul Kari
 
 他说，这笔资金原本可以用于建设3万至3.5万所学校，或15所世界一流大学。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAsif-Ali-Zardari-e1783398991364-1024x682-1.jpg&q=75"></div>
+
 
 ---
 ### 巴基斯坦总理誓言彻底根除恐怖主义，将Reko Diq袭击事件肇事者绳之以法
@@ -428,7 +432,7 @@ Shehbaz Sharif重申，巴基斯坦数十年来在打击恐怖主义过程中已
 
 *2026-12-07*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F11%2Fasif-ali-zardari-1-1.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/11/asif-ali-zardari-1-1.webp?w=800&ssl=1&quality=75"></div>
 
 巴通社伊斯兰堡12月5日电 巴基斯坦总统周六对中国福建省福鼎市发生的严重隧道火灾表示深切悲痛。此次火灾造成宝贵生命损失。
 

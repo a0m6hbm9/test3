@@ -1150,6 +1150,50 @@ Your feedback will be used to help improve Google Translate
 
 
 ---
+### 因间谍罪在中国入狱服刑三年半的日本男子刑满获释后回到日本
+
+*2026-12-14 18:04*
+
+日本驻华大使金杉宪治(Kenji Kanasugi)星期一(12月14日)证实，一名在中国因间谍罪名被定罪的日本男子，在三年半有期徒刑服刑期满后于星期一获释，并立即回到日本。他还表示，对该男子直到刑期届满才获释表示“深感愧疚”
+
+该男子的身份尚未对外公开，但是金杉宪治在星期一举行的记者会上表示，该男子抵达日本时身体状况良好，并表示能平安归来，“由衷地松了一口气”。
+
+据日本媒体报道，该男子现年60多岁，曾供职于日本大型制药企业安斯泰来制药(Astellas Pharma Inc.)在中国的分部，并曾担任日本在华主要商业游说团体的高管。
+
+他于2023年3月被中国以涉嫌从事间谍活动被捕，并于2024年被起诉。在被裁定犯有间谍罪后，他于2025年7月被判刑，刑期三年半。但是有关具体的案情和判决细节却从未对外披露。
+
+美国广播公司(ABC)在报道中指出，在中国，涉及国家安全的案件通常以不公开审理的方式进行。而人权组织则指出，涉嫌间谍罪的被告人往往无法获得进行有效辩护的机会。
+
+日本内阁官房长官木原稔(Minoru Kihara)表示，日本政府曾提出请求，希望中国政府让这名日本男子提前获释，但是遭到中方拒绝。他称，这“令人遗憾”。根据日本NHK新闻说，金杉宪治对于该男子直到刑期届满才获释也表示“深感愧疚”。
+
+木原稔还表示，日本将继续争取让目前仍在中国被扣押的日本公民早日获释，并推动相关司法程序的透明化。
+
+据报道，星期一刑满释放的这名日本男子曾在中国工作了二十年，此前曾担任日本在华主要商业游说团体的高管。据日本共同社报道，此人是在计划回国前夕突然被中方扣留。
+
+日本外务省2025年的统计数据显示，2015年以来，包括刑满释放的这名男子，已有17名日本公民在中国被扣留，其中4人目前仍被关押。
+
+中日关系过去曾因东中国海，特别是围绕日本行政管辖但中国声称拥有主权的尖阁诸岛(中国称“钓鱼岛”)的领土主权争议而常常关系紧张。
+
+但是两国关系急转直下则因为日本首相高市早苗于去年11月7日在国会众议院接受质询时表示，如果发生“台湾有事”，可能构成日本可行使集体自卫权的“存亡危机事态”，日本自卫队不排除进行武力干预。
+
+高市早苗的这番发言导致日中关系持续恶化、并迅速跌入谷底。
+
+中国声称台湾是中国领土，并长期誓言要将其置于自身控制之下，必要时不惜动用武力。中方称台湾问题为“核心利益中的核心”，并表示绝不容许外部势力干涉其所谓的内政。
+
+高市在国会有关“台湾有事”的表述被北京视为“明目张胆的挑衅”和“干预”中国内政之举，因此立即引发北京的口诛笔伐。
+
+中国政府要求东京撤回高市在议会的发言，但是遭到拒绝。日方只愿重申“政策不变”，而这无法平息北京的愤怒。中方随后逐渐加大对日本的政治和经济施压力度，包括对制造各种高科技产品所需的稀土实施贸易限制。
+
+中国商务部后来将多家日本实体列为出口管制对象，禁止向它们出口任何可能用于军事用途的物资。北京还批评了高市早苗政府的扩军政策，声称日本国内“新军国主义”正在抬头。
+
+高市早苗上个月曾赴深圳出席亚太经合组织(APEC)领导人峰会，这也是她担任首相后首次访华。日方曾要求她与中国国家主席习近平举行一次双边峰会，但是遭到中方婉拒。日本媒体认为高市早苗在峰会期间遭到中方的冷遇。
+
+中国外交部发言人郭嘉昆在星期一举行的例行记者会上曾简短回应日本男子刑满获释的相关问题。“中国是法治国家，依法查处违法犯罪活动。”郭嘉昆说。
+
+由于中日政治、经济和外交关系恶化以及在中国因涉嫌间谍罪被捕判刑的风险已经迫使一些日本公司撤资和一些日本商人回国。日本帝国数据银行(Teikoku Databank)9月28日发布的调查显示在华经营的日本企业数量较2012年的峰值减少近30%，仅过去两年就下降了22%。
+
+
+---
 ### 中国芯片走私改道欧洲，欧盟告诉美国之音正与美国加强联系
 
 *2026-12-14 17:43*
@@ -2090,9 +2134,9 @@ Your feedback will be used to help improve Google Translate
 ---
 ### 特朗普称美中将延长贸易休战，北京尚未确认；迈阿密特习会能否化解经贸分歧？
 
-*2026-12-11 21:39｜林枫*
+*2026-12-11 21:39*
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261214005235im_/https:/gdb.voanews.com/ffbf3ba3-a358-49d6-c106-08df3efe370f_cx0_cy3_cw0_w250_r1_s.jpg?w=1200&quality=75" alt="唐纳德·特朗普总统和中国国家主席习近平抵达中国深圳市的深圳国际交流中心，出席亚太经合组织(APEC)经济领导人会议的欢迎晚宴。(2026年11月18日)"></div><p align="center"><em>唐纳德·特朗普总统和中国国家主席习近平抵达中国深圳市的深圳国际交流中心，出席亚太经合组织(APEC)经济领导人会议的欢迎晚宴。(2026年11月18日)</em></p>
+华盛顿 —
 
 唐纳德·特朗普(Donald Trump)总统表示，美国和中国将延长贸易休战。中国外交部星期五(12月11日)证实，中国国家主席习近平将前来美国佛罗里达州出席二十国集团(G20)峰会，但没有确认双方已就延期达成协议。两大经济体的贸易休战即将在明年1月10日到期，休战能否延长、延长多久以及附带哪些条件，都还有待双方敲定。
 
@@ -2103,6 +2147,8 @@ Your feedback will be used to help improve Google Translate
 中国外交部发言人毛宁星期五在回答有关特朗普这番话的提问时表示，中美双方应共同落实两国元首达成的重要共识，保持双边经贸关系稳定发展。她没有证实双方已同意延长贸易休战。
 
 习近平此次行程为12月13日至16日。特朗普和习近平预计将在12月14日至15日于迈阿密附近举行的二十国集团峰会期间会面。这将是两人今年第四次面对面会晤，距离上一次在中国深圳会面还不到一个月。
+
+华盛顿愿意把休战期延长多久？
 
 美国贸易代表杰米森·格里尔(Jamieson Greer)在深圳会晤后透露了华盛顿的考量。他11月20日接受彭博电视采访时说，美中两国政府9月同意将贸易休战期只延长两个月，主要是出于对履约情况的担忧。
 
@@ -2126,6 +2172,8 @@ Your feedback will be used to help improve Google Translate
 
 路透社查阅的美国政府数据显示，从5月北京特习会到9月底，美国对华出口的这类农产品总值不足25亿美元。这一数字只涵盖这段时间内实际出口的货物。中国另有多少已签约、尚待交货的订单，从这组数据中还看不出来。
 
+稀土出口许可仍是谈判难点
+
 对美国制造商来说，中国何时批准稀土出口申请，可能决定它们能否及时拿到原料，维持生产线运转。
 
 美中经济与安全审查委员会(USCC)在11月公布的 报告 中说，企业向北京申请稀土出口许可证时仍屡遇审批延误。申请方必须详细说明最终用户是谁、这些材料将用于什么用途。
@@ -2133,6 +2181,8 @@ Your feedback will be used to help improve Google Translate
 中国海关数据显示，中国对美国的稀土永磁体出口量9月比8月增加18%，10月又比9月下降6.7%，降至563.6公吨。但仅凭这些数据，还无法判断审批延误在多大程度上导致了出口量下降。
 
 美国智库哈德逊研究所(Hudson Institute)高级研究员约翰·李(John Lee)对美国之音说，北京有能力限制稀土供应，这让中国在短期内占有优势。不过，他说，中国经济面临的困难也让习近平有理由避免再打一场关税战。
+
+相互降税能走多远？
 
 今年9月，两国政府成立的双边经贸机制美中贸易理事会(U.S.-China Board of Trade)建议，两国各自对从对方进口的价值300亿美元的非敏感商品降低关税。
 
@@ -2144,6 +2194,8 @@ Your feedback will be used to help improve Google Translate
 
 谈到两国经贸争端的根源，他说：“我认为，双方会一次又一次地延长贸易休战期，但我不认为这个问题最终能得到解决。”
 
+休战一旦到期，美国出口商面临哪些风险？
+
 对美国出口商来说，明年1月10日还有另一层意义。美国商务部一项扩大出口管制范围的规定，目前暂缓执行的期限也将在当天届满。
 
 根据这项规定，如果一家企业由美国商务部“实体清单”(Entity List)上的一个或多个实体合计持股至少50%，即使这家企业本身没有被列入清单，也可能受到相关出口限制。
@@ -2153,8 +2205,6 @@ Your feedback will be used to help improve Google Translate
 他说，北京随后可能挑选个别美国企业作为报复对象，或进一步收紧稀土出口管制。
 
 “我觉得，局面很快就会变得非常混乱，”雷希特沙芬说。
-
-標籤：经济·金融·贸易、美中关系、编辑推荐、G20峰会、美中经贸、美中峰会、每日要闻、美中贸易休战、2026 G20 Miami Summit
 
 
 ---
@@ -3226,9 +3276,7 @@ Your feedback will be used to help improve Google Translate
 ---
 ### 美国亚洲盟友加强合作，菲律宾防长称中方对菲澳防务合作说三道四是一种“偏执”
 
-*2026-12-02 19:01｜美国之音*
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261205111029im_/https:/gdb.voanews.com/837283f1-cfa8-4427-8ae8-678fceaff8de_w250_r1_s.jpg?w=1200&quality=75" alt="资料照片：在第49届东南亚国家联盟会议期间，澳大利亚与菲律宾签署了国防合作安排。澳大利亚总理安东尼·阿尔巴尼斯(中)在场见证，澳大利亚驻菲律宾大使马克·因内斯-布朗(左)与菲律宾国防部长吉尔伯托·特奥多罗(右)在签署仪式上交换了协议文本。(2026年11月15日)"></div><p align="center"><em>资料照片：在第49届东南亚国家联盟会议期间，澳大利亚与菲律宾签署了国防合作安排。澳大利亚总理安东尼·阿尔巴尼斯(中)在场见证，澳大利亚驻菲律宾大使马克·因内斯-布朗(左)与菲律宾国防部长吉尔伯托·特奥多罗(右)在签署仪式上交换了协议文本。(2026年11月15日)</em></p>
+*2026-12-02 19:01*
 
 菲律宾国防部长吉尔伯托·特奥多罗(Gilberto Teodoro Jr.)星期三(12月2日)将中国对菲律宾与澳大利亚最近签署防务合作协议的反应是一种“偏执”表现，强调这一合作有可能破坏北京怀有的某种图谋。
 
@@ -3236,15 +3284,23 @@ Your feedback will be used to help improve Google Translate
 
 菲律宾与澳大利亚11月15日签署了一项被称为“菲律宾-澳大利亚防务合作安排”的新国防协议，旨在加强合作，简化两国联合军事行动的协调程序，并“加强嚇阻”中国在南中国海的军事扩张。
 
-特奥多罗当时向记者表示，该协议通过简化协调程序，使两国双边《访问部队地位协定》(SOVFA)的执行过程更加顺畅。 “以前做一件事可能需要100个步骤，现在只需10个步骤即可完成，”他说。 特奥多罗指出，该协议将为双方在海、空、陆军力量，以及人道主义援助和救灾方面的更紧密合作铺平道路，并将增强菲律宾的“可信威慑态势”，包括在南中国海地区。
+特奥多罗当时向记者表示，该协议通过简化协调程序，使两国双边《访问部队地位协定》(SOVFA)的执行过程更加顺畅。
+
+“以前做一件事可能需要100个步骤，现在只需10个步骤即可完成，”他说。
+
+特奥多罗指出，该协议将为双方在海、空、陆军力量，以及人道主义援助和救灾方面的更紧密合作铺平道路，并将增强菲律宾的“可信威慑态势”，包括在南中国海地区。
 
 澳大利亚最近还宣布计划升级菲律宾境内的五个基地，以扩大双方的防务合作。与此同时，美国也在菲律宾境内的军事基地进行投资扩建，以此应对中国在南中国海持续的军事扩张。
+
+中国指责菲律宾“搅局闹海”
 
 中国国防部发言人陈曦大校在11月26日举行的例行记者会上不指名地批评“菲个别政客”出于一己私利散步涉华虚假叙事，不断挑衅滋事，“妄图拉拢域外势力撑腰壮胆、搅局闹海”，因此“只会加剧局势紧张，破坏地区稳定”。
 
 陈曦还呼吁“有关域外国家”切实尊重中方在南中国海的主权和权益，“停止插手介入南海问题”。
 
 “他们所表现出的这种偏执是在掩盖某种图谋。如果你们没有某种会被这种安排破坏的的意图，就不会表现出这种偏执，”特奥多罗星期三针对陈曦的批评反驳说。
+
+日本加强与菲律宾合作
 
 同样与中国存在领土主权争议、而且与北京关系持续恶化的日本政府11月9日与菲律宾签署协议，根据“政府安全保障能力强化支援”(OSA)框架，向菲律宾无偿提供价值43亿日元(约合2,673万美元)的沿岸监视雷达和监视用无人航空器(UAV)。
 
@@ -3254,6 +3310,8 @@ Your feedback will be used to help improve Google Translate
 
 “为抗衡凭借力量单方面改变现状的尝试，日本将继续协助志同道合国家提升威慑力，” 日本驻菲律宾大使北川克郎在签字仪式上致辞时表示。
 
+美菲合作升级巴斯科机场
+
 美国最近也与菲律宾宣布合作升级位于菲律宾最北端巴丹群岛省巴丹岛的巴斯科机场。该机场距离台湾仅190公里，扼守巴士海峡，战略地位十分重要。
 
 美国总统唐纳德·特朗普(Donald Trump)11月18日访问马尼拉并与菲律宾总统小费迪南德·马科斯(Ferdinand Marcos Jr.)举行峰会后，白宫正式公布这一美菲合作项目。
@@ -3262,9 +3320,13 @@ Your feedback will be used to help improve Google Translate
 
 1960年签署的《美日安保条约》是美日维护亚太地区和平、稳定和繁荣的重要基石。不过两国最近除了强化安全关系外，也在防务分担、关键矿产、供应链韧性以及前沿科技拓展等方面深化合作。
 
+美日构建“第一岛链”防御体系
+
 日本防卫相小泉进次郎与美国战争部长皮特·赫格塞思(Pete Hegseth)10月28日在菲律宾宿务举行会谈，一致同意为构建从日本南西诸岛连接台湾、菲律宾的“第一岛链”防御体系而展开合作，以遏制中国。
 
 去年11月日本首相高市早苗在国会答辩时称，如果北京对台湾发动武力攻击，可能构成日本“存立危机事态”，暗示日本自卫队可行使自卫权武力介入。此举对中日关系造成严重的冲击，让双边关系跌入1972年建交以来的谷底。
+
+日本、菲律宾加强与台湾关系
 
 但是日本与台湾的经贸关系却持续蓬勃发展。台湾国家发展委员会主委叶俊显星期三在台湾立法院答询时暗示，台湾与日本下周将签署经贸协定。他并表示，台湾未来希望与日本深化稀土供应链、产业及金融等领域合作。
 
@@ -3274,13 +3336,67 @@ Your feedback will be used to help improve Google Translate
 
 中国政府随着其经济与军事实力的崛起，正在南中国海、东中国海以及台海地区以越来越咄咄逼人的方式声张主权和权益，不断与周边国家产生摩擦、对峙和冲突，这也迫使美国在亚太的一些盟国，特别是中国的邻国协调立场和政策，加强合作，以更有效地应对共同的挑战。
 
-標籤：印太、每日要闻
-
 
 ---
 ### 金正恩首次对华国事访问，中朝各打什么算盘？
 
 *2026-12-01 20:57*
+
+Powered by Translate
+
+<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/googlelogo/1x/googlelogo_color_42x16dp.png?w=1200&ssl=1&quality=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
+
+下一页
+
+关闭 上一页 下一页
+
+<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/img/player-spinner.png?w=1200&ssl=1&quality=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
+
+<div align="center"><img src="https://www.voachinese.com/a/xi-holds-talks-with-kim-in-historic-state-visit-20261201/8230040.html" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
+
+此图片内容敏感，有些人可能会觉得反感或不安。 点击显示
+
+Print Options:
+
+* - [x] 图片 * - [x] Multimedia
+
+* - [x] Embedded Content * - [x] 评论
+
+取消 打印
+
+Link has been copied to clipboard
+
+关注我们
+
+检索
+
+<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-compact.svg?cb=325" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+
+<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo.svg?cb=325" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+
+直播
+
+<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=1200&ssl=1&quality=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=1200&ssl=1&quality=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
+
+金正恩首次对华国事访问，中朝各打什么算盘？
+
+分享
+
+* 复制链接 * Facebook * Twitter * WhatsApp * WhatsApp * Telegram * Line * Line * Email
+
+VOA快讯
+
+中国时间 14:51 2026年12月15日 星期二
+
+* 吴心欣
+
+2026年12月2日 04:57
+
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/2ac7aef6-dd20-4527-c26d-08df3efe370f_cx0_cy6_cw0_w1023_r1_s.jpg?w=1200&ssl=1&quality=75" alt="Image 9: 中国北京一家餐馆的电视上播放的新闻画面：中国国家主席习近平及其夫人彭丽媛与朝鲜领导人金正恩及其夫人李雪主合影留念。(2026年12月1日)"></div><p align="center"><em>Image 9: 中国北京一家餐馆的电视上播放的新闻画面：中国国家主席习近平及其夫人彭丽媛与朝鲜领导人金正恩及其夫人李雪主合影留念。(2026年12月1日)</em></p>
+
+中国北京一家餐馆的电视上播放的新闻画面：中国国家主席习近平及其夫人彭丽媛与朝鲜领导人金正恩及其夫人李雪主合影留念。(2026年12月1日)
 
 中国国家主席习近平星期二(12月1日)欢迎朝鲜领导人金正恩访问北京。这是金正恩首次对中国进行国事访问。分析人士认为，此次会晤凸显了中朝之间日益紧密的关系和朝鲜试图在中俄两大国间取得平衡的努力。
 
@@ -3335,6 +3451,46 @@ Your feedback will be used to help improve Google Translate
 不过王维正指出，金正恩隔几年就希望在国际事务上多争取到一些注意力，特别是美国的注意力，这倒是不争的事实，值得外界仔细观察。
 
 截至发稿，美国国务院尚未回复美国之音关于金正恩访华的置评请求。
+
+打印
+
+This item is part of
+
+* #### 金正恩会晤习近平，是否谈及朝鲜无核化受关注 * #### 金正恩将对中国进行国事访问，专家：习近平或在G20峰会上向特朗普传话 * #### 应习近平邀请，朝鲜领导人金正恩近期将访华 * #### 金正恩传12月初访华，李在明：中朝峰会值得期待但变数很多
+
+关闭
+
+* 关注我们
+
+* * * * * * * * * *
+
+* 网上服务
+
+* 卫星信息
+
+* 其他信息
+
+中国时间
+
+XS
+
+SM
+
+MD
+
+LG
+
+<div align="center"><img src="https://i3.wp.com/t.co/i/adsct?w=1200&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+
+<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=1200&ssl=1&quality=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=1200&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+
+Original text
+
+Rate this translation
+
+Your feedback will be used to help improve Google Translate
 
 
 ---
@@ -3608,13 +3764,117 @@ Your feedback will be used to help improve Google Translate
 ---
 ### 菲律宾前总统杜特尔特在国际刑事法院的庭审中拒绝认罪
 
-*2026-11-30 19:04｜美国之音*
+*2026-11-30 19:04*
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261202115942im_/https:/gdb.voanews.com/b0439099-1a2b-4f77-98ce-439530a5663b_w250_r1_s.jpg?w=1200&quality=75" alt="菲律宾前总统罗德里戈·杜特尔特在荷兰海牙的国际刑事法院出庭，就其涉嫌犯有反人类罪接受审判。（2026年11月30日）"></div><p align="center"><em>菲律宾前总统罗德里戈·杜特尔特在荷兰海牙的国际刑事法院出庭，就其涉嫌犯有反人类罪接受审判。（2026年11月30日）</em></p>
+Powered by Translate
 
-菲律宾前总统罗德里戈·杜特尔特(Rodrigo Duterte)星期一(11月30日)在海牙国际刑事法院受审，并对三项反人类罪指控表示无罪。 检察官说，杜特尔特组建并领导了由警员及其他人组成的队伍，“肩负着杀害罪犯的使命”，尤其针对那些被指涉嫌毒品犯罪的人员。 检察官说，杜特尔特2011年至2019年间从事了这些活动，包括他担任达沃(Davao)市市长以及担任菲律宾总统时期。 杜特尔特的法律团队说，他对警方及武装团体的行为不承担责任，且相关指控不足以构成“反人类罪”。 国际刑事法院检察官朱利安·尼科尔斯(Julian Nicholls)星期一向法庭表示，杜特尔特所为并非是开展“禁毒战争”，而是“蓄意的大规模杀戮，即由行刑队和警察对平民进行的屠杀”。 菲律宾执法部门报告，在杜特尔特任内发生了6000多起杀戮事件，人权组织则表示，这一数字可能高达三万。 国际刑事法院说，已有500多名受害者获准参与诉讼程序，整个审判过程可能需要几年时间才能完成。 在检察官针对此案展开初步调查后，菲律宾于2019年退出了国际刑事法院。杜特尔特在宣布这一决定时说，这个法院违背了正当程序和无罪推定原则。
+<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/googlelogo/1x/googlelogo_color_42x16dp.png?w=1200&ssl=1&quality=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
 
-標籤：印太、欧洲、人权、法律、每日要闻
+下一页
+
+关闭 上一页 下一页
+
+<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/img/player-spinner.png?w=1200&ssl=1&quality=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
+
+<div align="center"><img src="https://www.voachinese.com/a/former-philippines-president-duterte-pleads-not-guilty-as-trial-begins-at-international-criminal-court-20261130/8229562.html" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
+
+此图片内容敏感，有些人可能会觉得反感或不安。 点击显示
+
+Print Options:
+
+* - [x] 图片 * - [x] Multimedia
+
+* - [x] Embedded Content * - [x] 评论
+
+取消 打印
+
+Link has been copied to clipboard
+
+关注我们
+
+检索
+
+<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-compact.svg?cb=325" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+
+<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo.svg?cb=325" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+
+直播
+
+<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=1200&ssl=1&quality=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=1200&ssl=1&quality=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
+
+菲律宾前总统杜特尔特在国际刑事法院的庭审中拒绝认罪
+
+分享
+
+* 复制链接 * Facebook * Twitter * WhatsApp * WhatsApp * Telegram * Line * Line * Email
+
+VOA快讯
+
+中国时间 14:51 2026年12月15日 星期二
+
+* 美国之音
+
+2026年12月1日 03:04
+
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/b0439099-1a2b-4f77-98ce-439530a5663b_w1023_r1_s.jpg?w=1200&ssl=1&quality=75" alt="Image 9: 菲律宾前总统罗德里戈·杜特尔特在荷兰海牙的国际刑事法院出庭，就其涉嫌犯有反人类罪接受审判。（2026年11月30日）"></div><p align="center"><em>Image 9: 菲律宾前总统罗德里戈·杜特尔特在荷兰海牙的国际刑事法院出庭，就其涉嫌犯有反人类罪接受审判。（2026年11月30日）</em></p>
+
+菲律宾前总统罗德里戈·杜特尔特在荷兰海牙的国际刑事法院出庭，就其涉嫌犯有反人类罪接受审判。（2026年11月30日）
+
+菲律宾前总统罗德里戈·杜特尔特(Rodrigo Duterte)星期一(11月30日)在海牙国际刑事法院受审，并对三项反人类罪指控表示无罪。
+
+检察官说，杜特尔特组建并领导了由警员及其他人组成的队伍，“肩负着杀害罪犯的使命”，尤其针对那些被指涉嫌毒品犯罪的人员。
+
+检察官说，杜特尔特2011年至2019年间从事了这些活动，包括他担任达沃(Davao)市市长以及担任菲律宾总统时期。
+
+杜特尔特的法律团队说，他对警方及武装团体的行为不承担责任，且相关指控不足以构成“反人类罪”。
+
+国际刑事法院检察官朱利安·尼科尔斯(Julian Nicholls)星期一向法庭表示，杜特尔特所为并非是开展“禁毒战争”，而是“蓄意的大规模杀戮，即由行刑队和警察对平民进行的屠杀”。
+
+菲律宾执法部门报告，在杜特尔特任内发生了6000多起杀戮事件，人权组织则表示，这一数字可能高达三万。
+
+国际刑事法院说，已有500多名受害者获准参与诉讼程序，整个审判过程可能需要几年时间才能完成。
+
+在检察官针对此案展开初步调查后，菲律宾于2019年退出了国际刑事法院。杜特尔特在宣布这一决定时说，这个法院违背了正当程序和无罪推定原则。
+
+打印
+
+This item is part of
+
+关闭
+
+* 关注我们
+
+* * * * * * * * * *
+
+* 网上服务
+
+* 卫星信息
+
+* 其他信息
+
+中国时间
+
+XS
+
+SM
+
+MD
+
+LG
+
+<div align="center"><img src="https://i3.wp.com/t.co/i/adsct?w=1200&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+
+<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=1200&ssl=1&quality=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=1200&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+
+Original text
+
+Rate this translation
+
+Your feedback will be used to help improve Google Translate
 
 
 ---
@@ -5170,7 +5430,7 @@ Link has been copied to clipboard
 
 VOA快讯
 
-中国时间 12:00 2026年12月15日 星期二
+中国时间 14:51 2026年12月15日 星期二
 
 * 美国之音
 
@@ -5266,15 +5526,15 @@ MD
 
 LG
 
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=1200&ssl=1&quality=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
+<div align="center"><img src="https://i3.wp.com/t.co/i/adsct?w=1200&ssl=1&quality=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=1200&ssl=1&quality=75" alt="Image 15"></div><p align="center"><em>Image 15</em></p>
 
 Original text
 
 Rate this translation
 
 Your feedback will be used to help improve Google Translate
-
-<div align="center"><img src="https://i3.wp.com/t.co/i/adsct?w=1200&ssl=1&quality=75" alt="Image 15"></div><p align="center"><em>Image 15</em></p>
 
 <div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=1200&ssl=1&quality=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
 
@@ -5406,13 +5666,17 @@ Your feedback will be used to help improve Google Translate
 
 *2026-10-12 19:54*
 
+Powered by Translate
+
+<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/googlelogo/1x/googlelogo_color_42x16dp.png?w=1200&ssl=1&quality=75" alt="Image 2: Google Translate"></div><p align="center"><em>Image 2: Google Translate</em></p>
+
 下一页
 
 关闭 上一页 下一页
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/img/player-spinner.png?w=1200&ssl=1&quality=75" alt="Image 2: 请稍等"></div><p align="center"><em>Image 2: 请稍等</em></p>
+<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/img/player-spinner.png?w=1200&ssl=1&quality=75" alt="Image 3: 请稍等"></div><p align="center"><em>Image 3: 请稍等</em></p>
 
-<div align="center"><img src="https://www.voachinese.com/a/second-u-s--japan-free-and-open-indo-pacific-dialogue-on-security-cooperation-20261012/8210469.html" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
+<div align="center"><img src="https://www.voachinese.com/a/second-u-s--japan-free-and-open-indo-pacific-dialogue-on-security-cooperation-20261012/8210469.html" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
 
 此图片内容敏感，有些人可能会觉得反感或不安。 点击显示
 
@@ -5430,23 +5694,15 @@ Link has been copied to clipboard
 
 检索
 
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-compact.svg?cb=325" alt="Image 4: site logo"></div><p align="center"><em>Image 4: site logo</em></p>
+<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-compact.svg?cb=325" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
 
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo.svg?cb=325" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo.svg?cb=325" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
 
 直播
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=1200&ssl=1&quality=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=1200&ssl=1&quality=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=1200&ssl=1&quality=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
-
-VOA快讯
-
-中国时间 12:00 2026年12月15日 星期二
-
-* 美国之音
-
-2026年10月13日 03:54
+<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=1200&ssl=1&quality=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
 
 美日第二次自由开放的印太对话，强调安全合作
 
@@ -5454,7 +5710,15 @@ VOA快讯
 
 * 复制链接 * Facebook * Twitter * WhatsApp * WhatsApp * Telegram * Line * Line * Email
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/a539cb8d-2568-47db-7950-08df13bedfec_cx0_cy9_cw0_w250_r1_s.jpg?w=1200&ssl=1&quality=75" alt="Image 8: 美国国务院负责政治事务副国务卿艾莉森·胡克(Allison Hooker)和日本外务省外务审议官鲶博行(Namazu Hiroyuki)在东京会面。(2026年10月12日)"></div><p align="center"><em>Image 8: 美国国务院负责政治事务副国务卿艾莉森·胡克(Allison Hooker)和日本外务省外务审议官鲶博行(Namazu Hiroyuki)在东京会面。(2026年10月12日)</em></p>
+VOA快讯
+
+中国时间 14:51 2026年12月15日 星期二
+
+* 美国之音
+
+2026年10月13日 03:54
+
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/a539cb8d-2568-47db-7950-08df13bedfec_cx0_cy9_cw0_w1023_r1_s.jpg?w=1200&ssl=1&quality=75" alt="Image 9: 美国国务院负责政治事务副国务卿艾莉森·胡克(Allison Hooker)和日本外务省外务审议官鲶博行(Namazu Hiroyuki)在东京会面。(2026年10月12日)"></div><p align="center"><em>Image 9: 美国国务院负责政治事务副国务卿艾莉森·胡克(Allison Hooker)和日本外务省外务审议官鲶博行(Namazu Hiroyuki)在东京会面。(2026年10月12日)</em></p>
 
 美国国务院负责政治事务副国务卿艾莉森·胡克(Allison Hooker)和日本外务省外务审议官鲶博行(Namazu Hiroyuki)在东京会面。(2026年10月12日)
 
@@ -5472,7 +5736,7 @@ VOA快讯
 
 高市早苗在出席联合国大会期间，也与唐纳德·特朗普(Donald Trump)总统举行会谈。她感谢特朗普对美日同盟展现出的“极其坚定的承诺”，并表示在“日益严峻的安全环境”下，包括亚洲地区的安全局势，美日高层会晤是一个向世界展示“我们同盟关系非常稳固”的契机。
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/e08f405b-4cfb-44e4-a5f3-4662064f5623_cx7_cy3_cw92_w100_r1.jpg?w=1200&ssl=1&quality=75" alt="Image 10: 美国总统唐纳德·特朗普在纽约举行的第81届联合国大会期间与日本首相高市早苗举行了会晤。(2026年9月22日)"></div><p align="center"><em>Image 10: 美国总统唐纳德·特朗普在纽约举行的第81届联合国大会期间与日本首相高市早苗举行了会晤。(2026年9月22日)</em></p>
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/e08f405b-4cfb-44e4-a5f3-4662064f5623_cx7_cy3_cw92_w100_r1.jpg?w=1200&ssl=1&quality=75" alt="Image 11: 美国总统唐纳德·特朗普在纽约举行的第81届联合国大会期间与日本首相高市早苗举行了会晤。(2026年9月22日)"></div><p align="center"><em>Image 11: 美国总统唐纳德·特朗普在纽约举行的第81届联合国大会期间与日本首相高市早苗举行了会晤。(2026年9月22日)</em></p>
 
 请同时参阅： 特朗普与高市早苗举行双边会谈，彰显美日同盟的牢固关系
 
@@ -5507,6 +5771,18 @@ SM
 MD
 
 LG
+
+<div align="center"><img src="https://i3.wp.com/t.co/i/adsct?w=1200&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=1200&ssl=1&quality=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
+
+Original text
+
+Rate this translation
+
+Your feedback will be used to help improve Google Translate
+
+<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=1200&ssl=1&quality=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
 
 
 ---
@@ -6306,25 +6582,21 @@ Your feedback will be used to help improve Google Translate
 
 *2026-09-22*
 
-Powered by Translate
-
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/googlelogo/1x/googlelogo_color_42x16dp.png?w=1200&ssl=1&quality=75" alt="Image 3: Google Translate"></div><p align="center"><em>Image 3: Google Translate</em></p>
-
 Link has been copied to clipboard
 
 关注我们
 
 检索
 
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-compact.svg?cb=325" alt="Image 4: site logo"></div><p align="center"><em>Image 4: site logo</em></p>
+<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-compact.svg?cb=325" alt="Image 3: site logo"></div><p align="center"><em>Image 3: site logo</em></p>
 
-<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo.svg?cb=325" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo.svg?cb=325" alt="Image 4: site logo"></div><p align="center"><em>Image 4: site logo</em></p>
 
 直播
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=1200&ssl=1&quality=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=1200&ssl=1&quality=75" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=1200&ssl=1&quality=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=1200&ssl=1&quality=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
 
 特别报道：美国总统特朗普第81届联大演说(同声传译)
 
@@ -6334,7 +6606,7 @@ Link has been copied to clipboard
 
 VOA快讯
 
-中国时间 12:44 2026年12月15日 星期二
+中国时间 14:51 2026年12月15日 星期二
 
 2026年9月22日 21:40
 
@@ -6344,7 +6616,7 @@ VOA快讯
 
 Video 3
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/35f417d1-c9ba-4f39-d448-08df13de69b6_w1023_r1.jpg?w=1200&ssl=1&quality=75" alt="Image 8: 特别报道：美国总统特朗普第81届联大演说(同声传译)"></div><p align="center"><em>Image 8: 特别报道：美国总统特朗普第81届联大演说(同声传译)</em></p>
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/35f417d1-c9ba-4f39-d448-08df13de69b6_w1023_r1.jpg?w=1200&ssl=1&quality=75" alt="Image 7: 特别报道：美国总统特朗普第81届联大演说(同声传译)"></div><p align="center"><em>Image 7: 特别报道：美国总统特朗普第81届联大演说(同声传译)</em></p>
 
 Video Player is loading.
 
@@ -6412,17 +6684,9 @@ MD
 
 LG
 
-<div align="center"><img src="https://i3.wp.com/t.co/i/adsct?w=1200&ssl=1&quality=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
+<div align="center"><img src="https://i3.wp.com/t.co/i/adsct?w=1200&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
-<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=1200&ssl=1&quality=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=1200&ssl=1&quality=75" alt="Image 15"></div><p align="center"><em>Image 15</em></p>
-
-Original text
-
-Rate this translation
-
-Your feedback will be used to help improve Google Translate
+<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=1200&ssl=1&quality=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
 
 
 ---
@@ -6810,7 +7074,7 @@ Link has been copied to clipboard
 
 VOA快讯
 
-中国时间 12:44 2026年12月15日 星期二
+中国时间 14:51 2026年12月15日 星期二
 
 * 美国之音
 
@@ -7010,9 +7274,9 @@ Your feedback will be used to help improve Google Translate
 ---
 ### 入世25年中国变身世贸规则制定者 过剩产能、低价倾销冲击全球
 
-*2026-12-11 14:45｜杨安*
+*2026-12-11 14:45*
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261212212216im_/https:/gdb.voanews.com/fe191e38-98a0-4c4b-aaf2-4c48eab3da62_w250_r1_s.jpg?w=1200&quality=75" alt="资料照片：一艘停靠在中国山东省青岛港的集装箱船。(2025年3月4日)"></div><p align="center"><em>资料照片：一艘停靠在中国山东省青岛港的集装箱船。(2025年3月4日)</em></p>
+台北 —
 
 星期五(12月11日)是中国加入世界贸易组织(WTO)届满25年的日子。2001年在中国加入时，西方相信融入国际经贸体系的中国，最终能与西方世界接轨。25年后的中国，已然从规则的接受者摇身一变成为制定者，甚至为国际经贸体系带来新的冲击。
 
@@ -7038,6 +7302,8 @@ Your feedback will be used to help improve Google Translate
 
 中国游走世贸组织规则灰色地带，经济量体成长之快，超乎经济学家所估计。
 
+中国制造从低端到高端 产能过剩各国棘手
+
 《经济学人》12月5日的封面故事指出，今年中国有望出口价值4万亿美元；今年迄今为止，中国的贸易顺差已突破100亿美元。这两项空前的数字，还是在世界各国先后祭出反倾销措施下所达成。
 
 针对中国商品的反倾销措施呈翻倍式成长。2023年27件，2024年51件，2025年97件。今年仅上半年就有58件，占同期全球总数的45%。受影响的一方包括加拿大等富裕国家、巴西等中等收入国家以及印度等较贫穷国家。
@@ -7052,6 +7318,8 @@ Your feedback will be used to help improve Google Translate
 
 围绕着产能过剩与低价倾销的是被称为“新三样”的新能源车、锂电池、太阳能产品。面对看似无解的难题，《经济学人》称最乐观的情景是中国开始更多消费其生产的商品。
 
+拉中国入世错了吗？
+
 随着中国成长为一头不受控的经济巨兽，西方世界也不禁反思：“当初让中国加入WTO是否错了？”
 
 美国贸易代表贾米森·格里尔(Jamieson Greer)就认为，2001年允许中国加入WTO的原始协议是一场失败的交易与政策误判。副总统JD·万斯(J.D. Vance)任参议员之时，也曾参与国会两院共和党人推出的《中国贸易关系法》，要求取消中国的永久正常贸易关系地位。
@@ -7059,6 +7327,8 @@ Your feedback will be used to help improve Google Translate
 不过曾任美国副贸易代表与WTO副秘书长的艾伦·沃尔夫(Alan Wm. Wolff)近日撰文指出：“支持中国加入世贸组织不仅是美国正确的决定，也是唯一可行的选择。”
 
 沃尔夫强调，尽管现任政府官员现在声称中国加入世贸组织是个错误，但他们并未指出当时有其他可行的替代方案。将中国排除在贸易体系之外既不可取也不可行；这样做可能会使中国变成一个像朝鲜一样孤立且充满敌意的国家。
+
+特朗普总统发动对华贸易战
 
 刘孟俊认为，中国如今不再是世贸组织规则的接受者，而是制定者，更是多边体制坚定的维护者。
 
@@ -7071,8 +7341,6 @@ Your feedback will be used to help improve Google Translate
 美国驻华大使庞德伟星期五说，特朗普总统的做法是要确保进行公平对等的贸易。
 
 特朗普总统星期四表示，美国将延长与中国的贸易休战期，各界都在关注特朗普与中国国家主席习近平下周在二十国集团峰会间隙举行的会谈，是否能就关税、采购、出口管制等经贸议题达成新协议。
-
-標籤：经济·金融·贸易、中国、每日要闻
 
 
 ---
@@ -7564,6 +7832,62 @@ Your feedback will be used to help improve Google Translate
 
 *2026-12-08 21:59*
 
+Powered by Translate
+
+<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/googlelogo/1x/googlelogo_color_42x16dp.png?w=1200&ssl=1&quality=75" alt="Image 3: Google Translate"></div><p align="center"><em>Image 3: Google Translate</em></p>
+
+下一页
+
+关闭 上一页 下一页
+
+<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/img/player-spinner.png?w=1200&ssl=1&quality=75" alt="Image 4: 请稍等"></div><p align="center"><em>Image 4: 请稍等</em></p>
+
+<div align="center"><img src="https://www.voachinese.com/a/us-charges-three-in-scheme-to-divert-nvidia-si-technology-to-china-20261208/8232629.html" alt="Image 5"></div><p align="center"><em>Image 5</em></p>
+
+此图片内容敏感，有些人可能会觉得反感或不安。 点击显示
+
+Print Options:
+
+* - [x] 图片 * - [x] Multimedia
+
+* - [x] Embedded Content * - [x] 评论
+
+取消 打印
+
+Link has been copied to clipboard
+
+关注我们
+
+检索
+
+<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-compact.svg?cb=325" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+
+<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo.svg?cb=325" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+
+直播
+
+<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=1200&ssl=1&quality=75" alt="Image 8: site logo"></div><p align="center"><em>Image 8: site logo</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=1200&ssl=1&quality=75" alt="Image 9: site logo"></div><p align="center"><em>Image 9: site logo</em></p>
+
+美国指控三人串谋将英伟达超级智能技术非法转运中国
+
+分享
+
+* 复制链接 * Facebook * Twitter * WhatsApp * WhatsApp * Telegram * Line * Line * Email
+
+VOA快讯
+
+中国时间 14:51 2026年12月15日 星期二
+
+* 美国之音
+
+2026年12月9日 05:59
+
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/daefcfa0-1b06-4223-62ba-08decd2fb674_w1023_r1_s.jpeg?w=1200&ssl=1&quality=75" alt="Image 10: 资料照片：位于华盛顿的美国司法部总部大楼。(2026年7月27日)"></div><p align="center"><em>Image 10: 资料照片：位于华盛顿的美国司法部总部大楼。(2026年7月27日)</em></p>
+
+资料照片：位于华盛顿的美国司法部总部大楼。(2026年7月27日)
+
 美国司法部星期二(12月8日)解封了一份扩展的起诉书，指控三名商人串谋将包含英伟达(Nvidia)先进超级智能(通常称人工智能)技术芯片的计算机服务器非法转运至中国。
 
 根据司法部的声明，检察官指控中国公民邵树伟(音译，Shuwei “Sam” Shao)与美国公民廖益贤(音译，Yih-Shyan“Wally”Liaw)和台湾公民张瑞沧(音译，Ruei-Tsang“Steven”Chang)合谋，参与涉及大约25亿美元的犯罪计划。
@@ -7598,7 +7922,7 @@ Your feedback will be used to help improve Google Translate
 
 检方表示，尽管超微电脑在2025年2月下旬左右针对与Megaspeed的业务往来实施了合规冻结，但廖益贤继续与邵树伟合作，代表Megaspeed及其中国客户从超微电脑采购服务器。他们两人2025年全年保持着往来，并数次在亚洲会面。他们在短信中明确承认邵树伟利用不同的公司下订单。美国司法部还提到，廖益贤与邵树伟都意识到Megaspeed以及那位高管引起的公共关注。
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/4b6c04a9-2dca-4944-e63a-08df3f2283ee_w250_r0_s.png?w=1200&ssl=1&quality=75" alt="Image 1: 美国司法部公布的照片显示廖益贤(右)与邵树伟会面。"></div><p align="center"><em>Image 1: 美国司法部公布的照片显示廖益贤(右)与邵树伟会面。</em></p>
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/4b6c04a9-2dca-4944-e63a-08df3f2283ee_w250_r0_s.png?w=1200&ssl=1&quality=75" alt="Image 11: 美国司法部公布的照片显示廖益贤(右)与邵树伟会面。"></div><p align="center"><em>Image 11: 美国司法部公布的照片显示廖益贤(右)与邵树伟会面。</em></p>
 
 美国司法部公布的照片显示廖益贤(右)与邵树伟会面。
 
@@ -7613,6 +7937,46 @@ Your feedback will be used to help improve Google Translate
 黄仁勋上个月因婚外情曝光而辞职，但不到两周后复职。
 
 出于国家安全方面的考量，美国限制向中国出口先进的超级智能技术。
+
+打印
+
+This item is part of
+
+* #### 英伟达、AMD加强AI芯片追踪，能否堵住流向中国的漏洞？ * #### Anthropic首席执行官：美国不能单方面暂停AI开发，除非中国参与其中 * #### 台湾经济部：正与美国合作调查超级智能服务器转运中国一事 * #### 美司法部长：目前没有证据显示黄仁勋或英伟达涉嫌违法 * #### 美国中情局局长大体证实了黄仁勋婚外情人黄乐与中国情报机构的关联 * #### 黄仁勋国会闭门问询记录公布，下周将再赴众院情报委员会接受质询 * #### Anthropic、OpenAI再发声明，将提前将系统迁移到后量子加密 * #### 美国起诉三人涉嫌向中国走私尖端AI芯片设备，涉案金额高达数十亿美元
+
+关闭
+
+* 关注我们
+
+* * * * * * * * * *
+
+* 网上服务
+
+* 卫星信息
+
+* 其他信息
+
+中国时间
+
+XS
+
+SM
+
+MD
+
+LG
+
+<div align="center"><img src="https://i3.wp.com/t.co/i/adsct?w=1200&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=1200&ssl=1&quality=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
+
+Original text
+
+Rate this translation
+
+Your feedback will be used to help improve Google Translate
+
+<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=1200&ssl=1&quality=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
 
 
 ---
@@ -7666,7 +8030,7 @@ Link has been copied to clipboard
 
 VOA快讯
 
-中国时间 12:44 2026年12月15日 星期二
+中国时间 14:52 2026年12月15日 星期二
 
 * 美国之音
 
@@ -8144,7 +8508,7 @@ Link has been copied to clipboard
 
 VOA快讯
 
-中国时间 12:44 2026年12月15日 星期二
+中国时间 14:52 2026年12月15日 星期二
 
 * 锺辰芳
 
@@ -8208,15 +8572,15 @@ LG
 
 <div align="center"><img src="https://i3.wp.com/t.co/i/adsct?w=1200&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
-<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=1200&ssl=1&quality=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=1200&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://i3.wp.com/www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.png?w=1200&ssl=1&quality=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
 Original text
 
 Rate this translation
 
 Your feedback will be used to help improve Google Translate
+
+<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=1200&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 
 ---
@@ -8590,6 +8954,58 @@ LG
 
 *2026-12-02 20:16*
 
+下一页
+
+关闭 上一页 下一页
+
+<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/img/player-spinner.png?w=1200&ssl=1&quality=75" alt="Image 2: 请稍等"></div><p align="center"><em>Image 2: 请稍等</em></p>
+
+<div align="center"><img src="https://www.voachinese.com/a/world-leaders-business-executives-mourn-warren-buffett-20261202/8230469.html" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
+
+此图片内容敏感，有些人可能会觉得反感或不安。 点击显示
+
+Print Options:
+
+* - [x] 图片 * - [x] Multimedia
+
+* - [x] Embedded Content * - [x] 评论
+
+取消 打印
+
+Link has been copied to clipboard
+
+关注我们
+
+检索
+
+<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-compact.svg?cb=325" alt="Image 4: site logo"></div><p align="center"><em>Image 4: site logo</em></p>
+
+<div align="center"><img src="https://www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo.svg?cb=325" alt="Image 5: site logo"></div><p align="center"><em>Image 5: site logo</em></p>
+
+直播
+
+<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print.gif?w=1200&ssl=1&quality=75" alt="Image 6: site logo"></div><p align="center"><em>Image 6: site logo</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.voachinese.com/Content/responsive/VOA/zh-CN/img/logo-print_color.png?w=1200&ssl=1&quality=75" alt="Image 7: site logo"></div><p align="center"><em>Image 7: site logo</em></p>
+
+各国领导人、商界高管悼念沃伦·巴菲特
+
+分享
+
+* 复制链接 * Facebook * Twitter * WhatsApp * WhatsApp * Telegram * Line * Line * Email
+
+VOA快讯
+
+中国时间 14:02 2026年12月15日 星期二
+
+* 美国之音
+
+2026年12月3日 04:16
+
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/ed56179a-293e-49cc-98bd-08df3efe2be5_w1023_r1_s.jpg?w=1200&ssl=1&quality=75" alt="Image 8: 沃伦·巴菲特辞世后第二天，人们聚集在纽约证券交易所外悼念他。（2026年12月2日）"></div><p align="center"><em>Image 8: 沃伦·巴菲特辞世后第二天，人们聚集在纽约证券交易所外悼念他。（2026年12月2日）</em></p>
+
+沃伦·巴菲特辞世后第二天，人们聚集在纽约证券交易所外悼念他。（2026年12月2日）
+
 世界各国领导人、政府官员及商界领袖纷纷向美国亿万富翁、投资者兼慈善家沃伦·巴菲特(Warren Buffett)致以敬意。巴菲特于星期二(12月1日)去世，享年96岁。各界人士高度赞扬了他的投资成就、慷慨善举以及高尚品格。
 
 美国财政部长斯科特·贝森特(Scott Bessent)在接受美国消费者新闻与商业频道(CNBC)采访时表示，巴菲特不仅是“一位卓越的风险管理者”，还“始终超常乐观”。
@@ -8597,8 +9013,6 @@ LG
 美国前总统巴拉克·奥巴马(Barack Obama)称赞了巴菲特的正直与慷慨。
 
 奥巴马在社交平台X上写道：“沃伦·巴菲特作为投资者的非凡才能使他跻身全球最富有的人之列，而他的高尚品格则让他成为最受敬仰的人之一。”
-
-> Warren Buffett’s skill as an investor made him one of the richest men in the world, but his integrity made him one of the most admired. He didn’t wear fancy suits or drive fancy cars. Instead, he doggedly sought out value, put his weight behind promising companies, devoted the vast majority of his wealth to those who were suffering, and pressed others of great means to do the same. When we had lunch together in Omaha a few weeks ago, Warren had lost a step physically. But his mind and spirit — his trademark honesty, humility, good humor and optimism — remained undiminished. At a time when so much of our culture celebrates those things that are transitory, Warren never lost sight of what really mattered. He’ll be sorely missed. Michelle and I are thinking of his family, and will be grateful for not only his friendship but the example he set for all of us. > > — Barack Obama (@BarackObama) December 2, 2026
 
 美国前总统比尔·克林顿(Bill Clinton)和前国务卿希拉里·克林顿(Hillary Clinton)称巴菲特为“开创性的慈善家”。
 
@@ -8632,8 +9046,6 @@ LG
 
 布隆伯格在X上写道：“正如他的观点能够撼动市场一样，他的捐赠也促使更多人以更宏大的视野去思考，并更慷慨地解囊相助。”
 
-> Warren Buffett was a legend of finance, whose instincts were unparalleled and whose opinions had the power to move markets, but his biggest impact came not from how he made money but how he gave it away. Just as his views moved markets, his giving moved more people to think bigger and reach deeper into their pockets. Warren never forgot his roots, loved his work, and gave generously. I was lucky to call him a friend, and the world – even more than his investors – will miss him. > > — Mike Bloomberg (@MikeBloomberg) December 2, 2026
-
 摩根大通首席执行官杰米·戴蒙(Jamie Dimon)称赞了巴菲特的商业遗产及其爱国情怀。
 
 戴蒙说：“沃伦代表了美国资本主义最优秀的一面--在许多方面，他也代表了美国最美好的一面。”
@@ -8646,9 +9058,37 @@ LG
 
 盖茨在X上写道：“沃伦的离世让我心碎。他是我生命中最重要的人之一--既是挚友、导师，也如父亲般给予我指引。”
 
-> I am heartbroken by Warren's passing. He was one of the most important people in my life—a cherished friend, mentor, and father figure. Warren’s definition of success was simple: Do the people you love, love you back? By that standard, Warren was wildly successful. I will miss him terribly. > > — Bill Gates (@BillGates) December 1, 2026
+打印
 
 This item is part of
+
+* #### “股神”巴菲特去世，享年96岁
+
+关闭
+
+* 关注我们
+
+* * * * * * * * * *
+
+* 网上服务
+
+* 卫星信息
+
+* 其他信息
+
+中国时间
+
+XS
+
+SM
+
+MD
+
+LG
+
+<div align="center"><img src="https://i3.wp.com/t.co/i/adsct?w=1200&ssl=1&quality=75" alt="Image 9"></div><p align="center"><em>Image 9</em></p>
+
+<div align="center"><img src="https://i3.wp.com/analytics.twitter.com/i/adsct?w=1200&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
 
 ---

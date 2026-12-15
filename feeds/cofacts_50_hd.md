@@ -1,3 +1,19 @@
+### https://www.facebook.com/share/r/1EGQHFbTkJ/
+
+*2026-12-15 06:35｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/r/1EGQHFbTkJ/
+
+
+---
+### https://youtu.be/yobisg_Mr9g
+
+*2026-12-15 06:02｜Cofacts 真的假的（社群查核資料）*
+
+https://youtu.be/yobisg_Mr9g
+
+
+---
 ### 【中華電信】會員您好，您的5990點Hami Point點數即將於今天24:00到期。時間所剩無幾，未兌換的點數屆時將全部歸零，專屬禮品亦無法再領取。請立即處理…
 
 *2026-12-15 05:40｜Cofacts 真的假的（社群查核資料）*
@@ -893,55 +909,3 @@ https://youtube.com/shorts/3xoyjGTiPdQ?si=jlRxvtc91yyufh68
 官方 LINE 客服 ID：@078iblud
 
 myfone網路門市 敬上
-
-
----
-### 快檢查你家冰箱！台灣超市5款無糖豆漿紅黑榜大公開！第一名竟是護血管神物🟢這3款暗藏傷腎危機❌再亂喝血管直接報廢https://youtu.be/cmiFeB0-…
-
-*2026-12-14 11:05｜Cofacts 真的假的（社群查核資料）*
-
-快檢查你家冰箱！台灣超市5款無糖豆漿紅黑榜大公開！第一名竟是護血管神物🟢這3款暗藏傷腎危機❌再亂喝血管直接報廢https://youtu.be/cmiFeB0-kbo?si=XByQ_BYHz9cyaAl2
-
-
----
-### 【Apple ID 安全通知】
-
-*2026-12-14 10:55｜Cofacts 真的假的（社群查核資料）*
-
-【Apple ID 安全通知】
-
-系統偵測到疑似未經授權的購買嘗試，交易已遭攔截。
-
-■ 訂單詳情
-
-- 項目：Nintendo eShop 禮物卡 3000 元（30 張）
-
-- 金額：NT$ 90,000
-
-- 日期：2026/12/14
-
-- 狀態：等待付款
-
-■ 異常原因
-
-- 消費模式不符
-
-- 登入裝置異常
-
-■ 處理要求
-
-- 目的：避免帳號 ID 安全問題及遭鎖定
-
-- 期限：2026/12/14 23:59 前
-
-- 動作：聯絡 Apple 支援中心
-
-■ 注意事項
-
-- 本人操作：請勿手動嘗試付款，系統將自動從綁定信用卡／簽帳金融卡扣款並寄出禮物卡。
-
-- 非本人授權：代表 Apple ID 帳密可能已外洩，請立即聯絡 Apple 支援中心 Line。
-
-支援中心 Line ID：@432hmihz
-
-https://line.me/ti/p/~@432hmihz

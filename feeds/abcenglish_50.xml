@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title><![CDATA[ABC News English（澳洲廣播公司英文）]]></title>
-  <updated>2026-12-15T06:00:48+00:00</updated>
+  <updated>2026-12-15T06:45:19+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,94 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-15/scone-football-players-jailed-for-rape/107416076</id>
+    <title><![CDATA[Rugby league players jailed for at least four years over rape of woman]]></title>
+    <updated>2026-12-15T06:45:19+00:00</updated>
+    <author>
+      <name>Giselle Wakatama and Carly Cook</name>
+    </author>
+    <content type="html"><![CDATA[<p>A judge has sentenced two Scone Thoroughbreds rugby league players to at least four years' jail after they were found guilty of raping a woman in 2023.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-15/scone-football-players-jailed-for-rape/107416076"/>
+    <summary><![CDATA[A judge has sentenced two Scone Thoroughbreds rugby league players to at least four years' jail after they were found guilty of raping a woman in 2023.]]></summary>
+    <category term="Sexual Offences"/>
+    <category term="Courts"/>
+    <published>2026-12-15T06:45:19+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-15/wa-aboriginal-cultural-centre-cost-blowout-billionaire-donations/107502044</id>
+    <title><![CDATA[Government wants billionaires to fund eyewatering Aboriginal Cultural Centre shortfall]]></title>
+    <updated>2026-12-15T06:37:34+00:00</updated>
+    <author>
+      <name>Courtney Withers</name>
+    </author>
+    <content type="html"><![CDATA[<p>The WA government seeks hundreds of millions in donations from wealthy would-be donors as the cost of its long-promised Aboriginal Cultural Centre balloons to $708 million.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-15/wa-aboriginal-cultural-centre-cost-blowout-billionaire-donations/107502044"/>
+    <summary><![CDATA[The WA government seeks hundreds of millions in donations from wealthy would-be donors as the cost of its long-promised Aboriginal Cultural Centre balloons to $708 million.]]></summary>
+    <category term="Infrastructure"/>
+    <category term="State and Territory Government"/>
+    <category term="Indigenous Culture"/>
+    <published>2026-12-15T06:37:34+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-15/truckload-covering-laws-enforcement-calls-donnybrook-bus-crash/107503340</id>
+    <title><![CDATA[Council calls for truckload-covering crackdown after fatal bus crash]]></title>
+    <updated>2026-12-15T06:33:48+00:00</updated>
+    <author>
+      <name>Margaret Paul</name>
+    </author>
+    <content type="html"><![CDATA[<p>An outer Melbourne council is calling for a crackdown on truckload laws after a bus driver was struck and killed by a rock in Donnybrook earlier this month.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-15/truckload-covering-laws-enforcement-calls-donnybrook-bus-crash/107503340"/>
+    <summary><![CDATA[An outer Melbourne council is calling for a crackdown on truckload laws after a bus driver was struck and killed by a rock in Donnybrook earlier this month.]]></summary>
+    <category term="Transport Accidents and Incidents"/>
+    <category term="Occupational Health and Safety"/>
+    <published>2026-12-15T06:33:48+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-15/how-to-avoid-tick-bites-what-to-do-if-you-are-bitten/107502668</id>
+    <title><![CDATA[How to remove ticks safely to reduce your risk of serious allergy]]></title>
+    <updated>2026-12-15T06:21:09+00:00</updated>
+    <author>
+      <name>Daniel Johnson</name>
+    </author>
+    <content type="html"><![CDATA[<p>Hotspots for tick-induced mammalian meat allergy (MMA) are also some of our most popular Christmas and summer holiday destinations. Here's how to prevent bites and safely remove ticks if you are bitten.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-15/how-to-avoid-tick-bites-what-to-do-if-you-are-bitten/107502668"/>
+    <summary><![CDATA[Hotspots for tick-induced mammalian meat allergy (MMA) are also some of our most popular Christmas and summer holiday destinations. Here's how to prevent bites and safely remove ticks if you are bitten.]]></summary>
+    <category term="Diseases and Disorders"/>
+    <category term="Animals"/>
+    <category term="Scientific Research"/>
+    <published>2026-12-15T06:21:09+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-15/g20-summit-leaders-split-on-trade-conflicts-ai/107503158</id>
+    <title><![CDATA[G20 summit opens with leaders split on trade, conflicts and AI risks]]></title>
+    <updated>2026-12-15T06:20:37+00:00</updated>
+    <content type="html"><![CDATA[<p>The more than three-hour opening session underscored the competing priorities confronting a disparate group of leaders hosted in Florida by US President Donald Trump.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-15/g20-summit-leaders-split-on-trade-conflicts-ai/107503158"/>
+    <summary><![CDATA[The more than three-hour opening session underscored the competing priorities confronting a disparate group of leaders hosted in Florida by US President Donald Trump.]]></summary>
+    <category term="World Politics"/>
+    <published>2026-12-15T06:20:37+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-15/man-jailed-32-years-toddler-murder-coffs-harbour/107445952</id>
+    <title><![CDATA['Father figure' jailed for 32 years for toddler's murder]]></title>
+    <updated>2026-12-15T06:14:48+00:00</updated>
+    <author>
+      <name>Nakita Jager</name>
+    </author>
+    <content type="html"><![CDATA[<p>A man who was a "father figure" to his former partner's two-year-old son has been jailed for 32 years for the child's murder.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-15/man-jailed-32-years-toddler-murder-coffs-harbour/107445952"/>
+    <summary><![CDATA[A man who was a "father figure" to his former partner's two-year-old son has been jailed for 32 years for the child's murder.]]></summary>
+    <category term="Courts"/>
+    <category term="Homicide"/>
+    <published>2026-12-15T06:14:48+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-15/big-bash-indian-move-a-success-as-privatisation-looms/107502908</id>
     <title><![CDATA[Big Bash's Indian showcase just the beginning as investors circle]]></title>
@@ -173,7 +261,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-15/dave-warner-pat-cummins-usman-khawaja-sandpaper/107502148</id>
-    <title><![CDATA[Warner reveals Sandpaper toll, criticises 'narrative']]></title>
+    <title><![CDATA[David Warner criticises 'narrative' as he reveals personal toll of Sandpaper saga]]></title>
     <updated>2026-12-15T03:27:06+00:00</updated>
     <content type="html"><![CDATA[<p>Speaking for the first time since he was pulled from Fox Cricket's television coverage, David Warner has revealed the personal toll of the recent rehashing of Sandpapergate.
 </p>]]></content>
@@ -286,95 +374,5 @@
     <summary><![CDATA[Final figures in Victoria's 88 electorates confirm the size of the Wilson government's victory and the scale of Labor's humiliation.]]></summary>
     <category term="Elections"/>
     <published>2026-12-15T02:13:23+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-15/nsw-alan-jones-trial-sexually-suggestive-texts-defendant/107501380</id>
-    <title><![CDATA[Alan Jones trial shown 'sexually suggestive' texts sent by accuser]]></title>
-    <updated>2026-12-15T02:05:21+00:00</updated>
-    <author>
-      <name>Isobel Roe</name>
-    </author>
-    <content type="html"><![CDATA[<p>Alan Jones's defence has released previously unseen texts in which his alleged victim discussed the size of his genitals and sent an eggplant emoji.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-15/nsw-alan-jones-trial-sexually-suggestive-texts-defendant/107501380"/>
-    <summary><![CDATA[Alan Jones's defence has released previously unseen texts in which his alleged victim discussed the size of his genitals and sent an eggplant emoji.]]></summary>
-    <category term="Courts"/>
-    <category term="Media Industry"/>
-    <category term="Sexual Offences"/>
-    <published>2026-12-15T02:05:21+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-15/perspective-on-making-christmas-happen/107335516</id>
-    <title><![CDATA[The mental load of making Christmas magical each year]]></title>
-    <updated>2026-12-15T02:01:18+00:00</updated>
-    <author>
-      <name>Carlie Schofield</name>
-    </author>
-    <content type="html"><![CDATA[<p>The magic of Christmas doesn't just happen. Someone makes it happen. More often than not, it's me.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-15/perspective-on-making-christmas-happen/107335516"/>
-    <summary><![CDATA[The magic of Christmas doesn't just happen. Someone makes it happen. More often than not, it's me.]]></summary>
-    <category term="Parenting"/>
-    <category term="Family"/>
-    <published>2026-12-15T02:01:18+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-15/child-seriously-injured-at-wollongong-preschool/107501616</id>
-    <title><![CDATA[Child seriously injured at Wollongong preschool]]></title>
-    <updated>2026-12-15T01:54:03+00:00</updated>
-    <content type="html"><![CDATA[<p>Police say the girl has suffered serious head injuries in an incident in the playground of the preschool in Wollongong.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-15/child-seriously-injured-at-wollongong-preschool/107501616"/>
-    <summary><![CDATA[Police say the girl has suffered serious head injuries in an incident in the playground of the preschool in Wollongong.]]></summary>
-    <category term="Accidents and Emergency Incidents"/>
-    <category term="Child Care"/>
-    <published>2026-12-15T01:54:03+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-15/sa-protesters-target-tree-felling-business-motogp-review/107500036</id>
-    <title><![CDATA[SA government to ask Google to delete negative reviews of tree removalist]]></title>
-    <updated>2026-12-15T01:44:49+00:00</updated>
-    <author>
-      <name>Shannon Pearce</name>
-    </author>
-    <content type="html"><![CDATA[<p>Some parklands protesters have targeted a local tree-felling business involved with the MotoGP project by leaving one-star Google reviews.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-15/sa-protesters-target-tree-felling-business-motogp-review/107500036"/>
-    <summary><![CDATA[Some parklands protesters have targeted a local tree-felling business involved with the MotoGP project by leaving one-star Google reviews.]]></summary>
-    <category term="Protests and Demonstrations"/>
-    <category term="Small Businesses"/>
-    <category term="Environmental Impacts"/>
-    <category term="Trees"/>
-    <published>2026-12-15T01:44:49+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-15/super-rugby-women-get-marquee-double-header-with-wallabies/107501296</id>
-    <title><![CDATA[Super Rugby Women get marquee double-header with Wallabies Test]]></title>
-    <updated>2026-12-15T01:37:27+00:00</updated>
-    <author>
-      <name>Michael Doyle</name>
-    </author>
-    <content type="html"><![CDATA[<p>Super Rugby Women will have an opportunity to reach new fans with a marquee match being added as a double-header for the Wallabies next year.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-15/super-rugby-women-get-marquee-double-header-with-wallabies/107501296"/>
-    <summary><![CDATA[Super Rugby Women will have an opportunity to reach new fans with a marquee match being added as a double-header for the Wallabies next year.]]></summary>
-    <category term="Rugby Union"/>
-    <category term="Super Rugby"/>
-    <category term="Sport"/>
-    <published>2026-12-15T01:37:27+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-15/qld-government-mid-year-economic-review/107500446</id>
-    <title><![CDATA[Queensland stamp duty plummets by $2.5b]]></title>
-    <updated>2026-12-15T00:10:14+00:00</updated>
-    <author>
-      <name>Laura Lavelle</name>
-    </author>
-    <content type="html"><![CDATA[<p>The state treasurer says Commonwealth tax changes have pushed Queensland's budget further into the red.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-15/qld-government-mid-year-economic-review/107500446"/>
-    <summary><![CDATA[The state treasurer says Commonwealth tax changes have pushed Queensland's budget further into the red.]]></summary>
-    <category term="State and Territory Government"/>
-    <published>2026-12-15T00:10:14+00:00</published>
   </entry>
 </feed>

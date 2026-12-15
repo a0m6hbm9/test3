@@ -1,3 +1,23 @@
+### India and US sign interim trade deal, eye $500 billion target by 2030
+
+*2026-12-15 06:46*
+
+India and the US have signed an interim trade pact that President Trump said is worth at least $500 billion. DW has the latest.
+
+標籤：News
+
+
+---
+### Israel's new government approves inquiry into October 7 Hamas attacks
+
+*2026-12-15 06:26*
+
+Israel's new prime minister, Gadi Eisenkot, has fulfilled a key campaign promise after years of resistance from his predecessor, Benjamin Netanyahu. The inquiry could scrutinize members of the new government, as well.
+
+標籤：News
+
+
+---
 ### Venezuela grants amnesty to more than 1,000 detainees
 
 *2026-12-15 04:16*
@@ -72,7 +92,7 @@ Manuela Schwesig is expected to take over as leader of the center-left Social De
 
 *2026-12-14 16:26*
 
-Russia's military has said it will pause its invasion of Ukraine during the Christmas and New Year holidays. Moscow's campaign is approaching its fifth year, with no end in sight as it flounders on the battlefield.
+Russia's military has said it will pause its invasion of Ukraine during the Christmas and New Year holidays. The Kremlin's campaign is approaching its sixth year, with no end in sight as it flounders on the battlefield.
 
 標籤：News
 
@@ -102,7 +122,7 @@ As more young Indians enter the high-risk derivatives market, many are learning 
 
 *2026-12-14 14:24*
 
-French supermarkets had to throw away perishable food after cyberattacks sent fridge and freezer temperatures rising. The EU says an Iranian unit was behind the attacks and has imposed sanctions on it and three officials
+French supermarkets threw away perishable food after cyberattacks sent fridge and freezer temperatures rising. The EU says an Iranian unit was behind the attacks and has imposed sanctions on it and three officials.
 
 標籤：News
 
@@ -475,23 +495,3 @@ The AfD has appointed an all-male cabinet for Saxony-Anhalt. Several of the new 
 What does Sunday's election victory for the Turkish Cypriot left mean for talks at the UN in New York on Thursday that seek to resume negotiations aimed at resolving the Cyprus issue and ending the island's division?
 
 標籤：World
-
-
----
-### Bayern Munich reeling as problems pile up
-
-*2026-12-09 14:34*
-
-Bayern Munich are used to breaking records but a shock Champions League defeat saw them rack up a number of unwanted milestones. That is far from the only concern for the serial German champions.
-
-標籤：Sports
-
-
----
-### G20 summit: Can it overcome growing geopolitical divisions?
-
-*2026-12-09 11:26*
-
-As trade disputes and geopolitical tensions deepen, experts say the G20 remains vital for global economic cooperation. But can leaders deliver meaningful results?
-
-標籤：Business

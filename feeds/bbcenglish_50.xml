@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title><![CDATA[BBC News English（英國廣播公司英文）]]></title>
-  <updated>2026-12-15T05:50:23+00:00</updated>
+  <updated>2026-12-15T06:32:28+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -22,7 +22,7 @@
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cky86z8jyp3zo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Burnham and Johnson in row over UK's position on Ukraine]]></title>
+    <title><![CDATA[Chris Mason: Burnham and Johnson in row over UK's position on Ukraine]]></title>
     <updated>2026-12-15T05:50:23+00:00</updated>
     <content type="html"><![CDATA[<p>A two-word phrase is at the heart of the back and forth between the UK's current and former prime minister, writes BBC political editor Chris Mason.
 </p>]]></content>
@@ -141,14 +141,14 @@
     <published>2026-12-15T00:44:10+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Diplomacy and Trump branding collide at G20 summit]]></title>
-    <updated>2026-12-14T21:38:18+00:00</updated>
-    <content type="html"><![CDATA[<p>The annual G20 Summit is taking place at the US president’s South Florida golf resort, Trump National Doral Miami.
+    <id>https://www.bbc.co.uk/news/articles/cje396zeqydeo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Beijing to Balmoral: Is UK entering a new era with China?]]></title>
+    <updated>2026-12-15T06:10:48+00:00</updated>
+    <content type="html"><![CDATA[<p>Burnham's first meeting with Xi seemed to signal that Britain is ready for a more predictable relationship with Beijing, writes the BBC's Laura Bicker.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[The annual G20 Summit is taking place at the US president’s South Florida golf resort, Trump National Doral Miami.]]></summary>
-    <published>2026-12-14T21:38:18+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cje396zeqydeo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[Burnham's first meeting with Xi seemed to signal that Britain is ready for a more predictable relationship with Beijing, writes the BBC's Laura Bicker.]]></summary>
+    <published>2026-12-15T06:10:48+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm174zrx7dweo?at_medium=RSS&amp;at_campaign=rss</id>
@@ -304,11 +304,21 @@
     <id>https://www.bbc.co.uk/sport/football/articles/cmkg5wwpe4z8o?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[A 'weird' and 'chaotic' Premier League - low quality or harder than ever?]]></title>
     <updated>2026-12-14T23:10:23+00:00</updated>
-    <content type="html"><![CDATA[<p>Taking away Premier League leaders Arsenal, England's top-flight has rarely been more unpredictable. But why?
+    <content type="html"><![CDATA[<p>Taking away Premier League leaders Arsenal, England's top flight has rarely been more unpredictable. But why?
 </p>]]></content>
     <link href="https://www.bbc.co.uk/sport/football/articles/cmkg5wwpe4z8o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Taking away Premier League leaders Arsenal, England's top-flight has rarely been more unpredictable. But why?]]></summary>
+    <summary><![CDATA[Taking away Premier League leaders Arsenal, England's top flight has rarely been more unpredictable. But why?]]></summary>
     <published>2026-12-14T23:10:23+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/athletics/articles/c9j3kgd5yk7zo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[The teen sprinter whose unusual style went viral]]></title>
+    <updated>2026-12-15T06:32:28+00:00</updated>
+    <content type="html"><![CDATA[<p>Teenager Bronson Hearn-Smith's unusual running style has gone viral but it's also winning him medals and catching the eye of some of sport's biggest names.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/athletics/articles/c9j3kgd5yk7zo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[Teenager Bronson Hearn-Smith's unusual running style has gone viral but it's also winning him medals and catching the eye of some of sport's biggest names.]]></summary>
+    <published>2026-12-15T06:32:28+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/cmlyjld7l890o?at_medium=RSS&amp;at_campaign=rss</id>
@@ -332,23 +342,13 @@
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/boxing/articles/cwr7gdk553g5o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Fury does not need to fight anymore - Warren]]></title>
+    <title><![CDATA[Fury does not need to fight any more - Warren]]></title>
     <updated>2026-12-14T19:03:29+00:00</updated>
     <content type="html"><![CDATA[<p>Boxing promoter Frank Warren says he does not feel that Tyson Fury needs to fight again - but a rematch with Anthony Joshua could still happen.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/sport/boxing/articles/cwr7gdk553g5o?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[Boxing promoter Frank Warren says he does not feel that Tyson Fury needs to fight again - but a rematch with Anthony Joshua could still happen.]]></summary>
     <published>2026-12-14T19:03:29+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/darts/articles/c6lywe7e012po?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Former winners Smith and Cross progress to second round]]></title>
-    <updated>2026-12-14T23:16:29+00:00</updated>
-    <content type="html"><![CDATA[<p>Former champions Michael Smith and Rob Cross progress to the second round of the PDC World Championship with comfortable victories.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/darts/articles/c6lywe7e012po?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Former champions Michael Smith and Rob Cross progress to the second round of the PDC World Championship with comfortable victories.]]></summary>
-    <published>2026-12-14T23:16:29+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/cycling/articles/cx4gnqygjnleo?at_medium=RSS&amp;at_campaign=rss</id>

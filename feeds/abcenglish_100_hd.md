@@ -1,3 +1,63 @@
+### Rugby league players jailed for at least four years over rape of woman
+
+*2026-12-15 06:45｜Giselle Wakatama and Carly Cook*
+
+A judge has sentenced two Scone Thoroughbreds rugby league players to at least four years' jail after they were found guilty of raping a woman in 2023.
+
+標籤：Sexual Offences、Courts
+
+
+---
+### Government wants billionaires to fund eyewatering Aboriginal Cultural Centre shortfall
+
+*2026-12-15 06:37｜Courtney Withers*
+
+The WA government seeks hundreds of millions in donations from wealthy would-be donors as the cost of its long-promised Aboriginal Cultural Centre balloons to $708 million.
+
+標籤：Infrastructure、State and Territory Government、Indigenous Culture
+
+
+---
+### Council calls for truckload-covering crackdown after fatal bus crash
+
+*2026-12-15 06:33｜Margaret Paul*
+
+An outer Melbourne council is calling for a crackdown on truckload laws after a bus driver was struck and killed by a rock in Donnybrook earlier this month.
+
+標籤：Transport Accidents and Incidents、Occupational Health and Safety
+
+
+---
+### How to remove ticks safely to reduce your risk of serious allergy
+
+*2026-12-15 06:21｜Daniel Johnson*
+
+Hotspots for tick-induced mammalian meat allergy (MMA) are also some of our most popular Christmas and summer holiday destinations. Here's how to prevent bites and safely remove ticks if you are bitten.
+
+標籤：Diseases and Disorders、Animals、Scientific Research
+
+
+---
+### G20 summit opens with leaders split on trade, conflicts and AI risks
+
+*2026-12-15 06:20*
+
+The more than three-hour opening session underscored the competing priorities confronting a disparate group of leaders hosted in Florida by US President Donald Trump.
+
+標籤：World Politics
+
+
+---
+### 'Father figure' jailed for 32 years for toddler's murder
+
+*2026-12-15 06:14｜Nakita Jager*
+
+A man who was a "father figure" to his former partner's two-year-old son has been jailed for 32 years for the child's murder.
+
+標籤：Courts、Homicide
+
+
+---
 ### Big Bash's Indian showcase just the beginning as investors circle
 
 *2026-12-15 06:00｜David Mark*
@@ -108,7 +168,7 @@ Carnarvon mango growers are expecting severe income losses this season, with man
 
 
 ---
-### Warner reveals Sandpaper toll, criticises 'narrative'
+### David Warner criticises 'narrative' as he reveals personal toll of Sandpaper saga
 
 *2026-12-15 03:27*
 
@@ -185,63 +245,3 @@ A town in rural Oklahoma is without local law enforcement after a controversial 
 Final figures in Victoria's 88 electorates confirm the size of the Wilson government's victory and the scale of Labor's humiliation.
 
 標籤：Elections
-
-
----
-### Alan Jones trial shown 'sexually suggestive' texts sent by accuser
-
-*2026-12-15 02:05｜Isobel Roe*
-
-Alan Jones's defence has released previously unseen texts in which his alleged victim discussed the size of his genitals and sent an eggplant emoji.
-
-標籤：Courts、Media Industry、Sexual Offences
-
-
----
-### The mental load of making Christmas magical each year
-
-*2026-12-15 02:01｜Carlie Schofield*
-
-The magic of Christmas doesn't just happen. Someone makes it happen. More often than not, it's me.
-
-標籤：Parenting、Family
-
-
----
-### Child seriously injured at Wollongong preschool
-
-*2026-12-15 01:54*
-
-Police say the girl has suffered serious head injuries in an incident in the playground of the preschool in Wollongong.
-
-標籤：Accidents and Emergency Incidents、Child Care
-
-
----
-### SA government to ask Google to delete negative reviews of tree removalist
-
-*2026-12-15 01:44｜Shannon Pearce*
-
-Some parklands protesters have targeted a local tree-felling business involved with the MotoGP project by leaving one-star Google reviews.
-
-標籤：Protests and Demonstrations、Small Businesses、Environmental Impacts、Trees
-
-
----
-### Super Rugby Women get marquee double-header with Wallabies Test
-
-*2026-12-15 01:37｜Michael Doyle*
-
-Super Rugby Women will have an opportunity to reach new fans with a marquee match being added as a double-header for the Wallabies next year.
-
-標籤：Rugby Union、Super Rugby、Sport
-
-
----
-### Queensland stamp duty plummets by $2.5b
-
-*2026-12-15 00:10｜Laura Lavelle*
-
-The state treasurer says Commonwealth tax changes have pushed Queensland's budget further into the red.
-
-標籤：State and Territory Government
