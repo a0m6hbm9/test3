@@ -2,8 +2,6 @@
 
 *2026-11-23 09:30｜更新：2026-11-23 09:32｜MANG MANG Editorial*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21du0G%21%2Cw_36%2Ch_36%2Cc_fill%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F570e0402-d56c-4658-ba5f-be1020297878_400x400.jpeg&q=75" alt="MANG MANG Editorial's avatar"></div><p align="center"><em>MANG MANG Editorial&#x27;s avatar</em></p>
-
 编者按 ：当我们在伦敦的抗议人群、清迈的数字游民部落、吉隆坡的青年空间或是小红书与Threads相互平行的算法结界里描绘“华语青年”时，会发现“大江大海”或“血浓于水”的单一乡愁似乎早已悄然变化。在地缘挤压、数字高墙与离散浪潮的冲刷下，似乎原来以两岸四地为中心的“华语世界”正在迅速崩解、重构。在“华人”、“华裔”这些沉重且包罗万象的标签下，新生代青年正试图从性别、国族等不同的锚点出发，重新锚定自身的坐标。他们在充斥敌意的数字丛林中寻找喘息的缝隙，在家乡的浊水溪中重写历史，在家庭的餐桌上直面撕裂。认同的重塑充满阵痛与敌意，却也催生出了极具生命力的多元宇宙。
 
 本文是专题“华语青年的多元宇宙”的文章，本专题无意缝合注定无法愈合的伤口，也不唱“四海一家”的高调。我们只想在其中追问：当宏大叙事退场又上场，散落全球的青年将如何诠释自己的生命经验？在充满地雷与偏见的语境中，我们是否还有勇气看见彼此，以新的姿态重新联结？
@@ -198,8 +196,6 @@
 
 “以前在中国国内，她多少觉得自己没有机会建立政治参与的路径。不过在巴黎目睹了一场又一场示威的发生，她开始将眼前的经历与原本陌生的政治概念连结起来。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21du0G%21%2Cw_36%2Ch_36%2Cc_fill%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F570e0402-d56c-4658-ba5f-be1020297878_400x400.jpeg&q=75" alt="MANG MANG Editorial's avatar"></div><p align="center"><em>MANG MANG Editorial&#x27;s avatar</em></p>
-
 提示：本文字数约7700字，阅读约需10分钟。
 
 今年9月17日， 巴黎圣埃克苏佩里高中（Lycée Saint-Exupéry） 因为不满意长期教育资源问题，学生发起了抗议，并随后占领校园、示威封锁的一系列行动。参与者包括学生、家长、教育工作者。其后法国其他学校随之响应，从高中扩大到大学、工会乃至一般民众。意大利、西班牙、德国等国亦有响应。这次的诉求包括师生比不平均、校舍设备老旧、课程安排时间不当、没有空调等等基础问题，引发民众强烈共鸣。
@@ -388,8 +384,6 @@ Bolona也同样观察到，亚裔作为抗议参与者，似乎往往因为“�
 
 “他本就为了在中国做生意充满不确定性，才带着一家人来到日本，却又因为日本的签证政策变动而不得不面临新的身份危机。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21du0G%21%2Cw_36%2Ch_36%2Cc_fill%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F570e0402-d56c-4658-ba5f-be1020297878_400x400.jpeg&q=75" alt="MANG MANG Editorial's avatar"></div><p align="center"><em>MANG MANG Editorial&#x27;s avatar</em></p>
-
 提示：本文字数约8500字，阅读约需13分钟。
 
 2026年5月，华人企业主阿木委托行政书士前往日本入境管理局咨询“经营·管理”签证续签事宜时，没有料到得到的回复会是：签证更新将十分困难。
@@ -550,8 +544,6 @@ BS认为，日本对外来居民一直不友好，根源之一在于“它在法
 
 *2026-09-13 10:37｜更新：2026-09-13 11:14｜MANG MANG Editorial*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21du0G%21%2Cw_36%2Ch_36%2Cc_fill%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F570e0402-d56c-4658-ba5f-be1020297878_400x400.jpeg&q=75" alt="MANG MANG Editorial's avatar"></div><p align="center"><em>MANG MANG Editorial&#x27;s avatar</em></p>
-
 提示：本文字数约4000字，阅读约需8分钟。
 
 在社群应用程式Threads逐渐成为中文使用者发表贴文、交流意见的主流平台之后，舆论、炎上、笔战逐渐成为常态。几乎每隔几个星期，针对性别、政治、身分认同的网络战争，都会掀起一股争论热潮，随后成为过眼云烟。
@@ -631,8 +623,6 @@ BS认为，日本对外来居民一直不友好，根源之一在于“它在法
 *2026-08-31 12:50｜更新：2026-08-31 12:53｜MANG MANG Editorial*
 
 “身份词语的更迭，是我们在寻找出路——从1989年挪用“同志”破冰，到互联网早期的社群集结；从“拉拉”讲出女同性恋的独立性，到“酷儿”挑战主流的异性恋框架；再到如今面对审查机器，大家退回社交网络，用‘通讯录’和‘室友’这样的暗语在夹缝中生存。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21du0G%21%2Cw_36%2Ch_36%2Cc_fill%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F570e0402-d56c-4658-ba5f-be1020297878_400x400.jpeg&q=75" alt="MANG MANG Editorial's avatar"></div><p align="center"><em>MANG MANG Editorial&#x27;s avatar</em></p>
 
 提示：本文字数约9000字，阅读约需18分钟。
 
@@ -774,8 +764,6 @@ Erica提到在做活动时，大家不再纠结于定义身份，而更看重在
 
 *2026-08-20 11:23｜更新：2026-08-29 09:05｜MANG MANG Editorial*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21du0G%21%2Cw_36%2Ch_36%2Cc_fill%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F570e0402-d56c-4658-ba5f-be1020297878_400x400.jpeg&q=75" alt="MANG MANG Editorial's avatar"></div><p align="center"><em>MANG MANG Editorial&#x27;s avatar</em></p>
-
 提示：本文字数约7000字，阅读约需12分钟。
 
 二月的悉尼正处于一年中最炎热的时候。下午两点，阳光穿过Ashfield Town Hall的彩绘玻璃窗，落在一盏盏大红色灯笼上。活动大厅里， Drag秀 与纪录片放映连番登场。有人执起笔墨学写女书，有人在美食摊前品尝四川小吃。有天真烂漫的孩童伏在桌上画彩虹小马，也有三五好友成群聚在一起搓麻将。
@@ -914,8 +902,6 @@ Cedric被这句话激怒了。 那时群里已经聚集了一千多人。他看�
 
 *2026-08-08 11:06｜更新：2026-08-21 19:17｜MANG MANG Editorial*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21du0G%21%2Cw_36%2Ch_36%2Cc_fill%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F570e0402-d56c-4658-ba5f-be1020297878_400x400.jpeg&q=75" alt="MANG MANG Editorial's avatar"></div><p align="center"><em>MANG MANG Editorial&#x27;s avatar</em></p>
-
 提示：本文字数约7300字，阅读约需15分钟。
 
 “那么，在哪里可以看到你们组织的同性婚礼和社群活动呢？”
@@ -1043,8 +1029,6 @@ Kole还记得2019年5月台湾同婚法案通过的那一天，他在大雨中�
 *2026-07-21 09:39｜更新：2026-08-21 19:15｜MANG MANG Editorial*
 
 一场最初诉求不过是“把小狗要回来”的集会，为何最后会演变到这一步？
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21du0G%21%2Cw_36%2Ch_36%2Cc_fill%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F570e0402-d56c-4658-ba5f-be1020297878_400x400.jpeg&q=75" alt="MANG MANG Editorial's avatar"></div><p align="center"><em>MANG MANG Editorial&#x27;s avatar</em></p>
 
 提示：本文字数约7500字，阅读约需15分钟。
 
@@ -1202,8 +1186,6 @@ Kole还记得2019年5月台湾同婚法案通过的那一天，他在大雨中�
 
 *2026-07-18 04:30｜更新：2026-07-18 09:50｜MANG MANG Editorial*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21du0G%21%2Cw_36%2Ch_36%2Cc_fill%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F570e0402-d56c-4658-ba5f-be1020297878_400x400.jpeg&q=75" alt="MANG MANG Editorial's avatar"></div><p align="center"><em>MANG MANG Editorial&#x27;s avatar</em></p>
-
 提示：本文字数约5800字，阅读约需10分钟。
 
 2026年6月24日傍晚，香港警务处国家安全处突袭搜查了位于深水埗的独立书店“猎人书店”，并以涉嫌“出于煽动意图作出具煽动意图的作为”及“洗钱”罪名，逮捕了书店负责人黄文萱及她的先生。
@@ -1322,8 +1304,6 @@ Kole还记得2019年5月台湾同婚法案通过的那一天，他在大雨中�
 
 从武汉大学开放争议到“大学高中化”，校园开放之争背后，是青年对大学、安全与自由的不同想象。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21du0G%21%2Cw_36%2Ch_36%2Cc_fill%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F570e0402-d56c-4658-ba5f-be1020297878_400x400.jpeg&q=75" alt="MANG MANG Editorial's avatar"></div><p align="center"><em>MANG MANG Editorial&#x27;s avatar</em></p>
-
 提示：本文字数约4700字，阅读约需7分钟。本文为评论作品，平台仅进行事实核查，不干预作者观点。
 
 今年5月13日，武汉大学取消社会公众进校预约制度，被官媒称为高校开放、资源共享的表率。三天后，第一个开放周末到来，学生却开始在社交平台上抱怨食堂爆满、游客爬树、网红直播体育课。原本被赞扬的“开放”，迅速变成一场关于校园边界的争论，在微博，小红书乃至Threads上延烧。
@@ -1379,8 +1359,6 @@ Kole还记得2019年5月台湾同婚法案通过的那一天，他在大雨中�
 *2026-07-04 13:10｜更新：2026-07-04 14:34｜MANG MANG Editorial*
 
 《台湾漫游录》为什么被批评“恋殖”，又被视为台湾文学的重要时刻？
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21du0G%21%2Cw_36%2Ch_36%2Cc_fill%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F570e0402-d56c-4658-ba5f-be1020297878_400x400.jpeg&q=75" alt="MANG MANG Editorial's avatar"></div><p align="center"><em>MANG MANG Editorial&#x27;s avatar</em></p>
 
 作者 / 谢宜安。著有小说《可爱的仇人》、《蛇郎君、蚝镜窗的新娘》、非虚构《必修！台湾校园鬼故事考》、《特搜！台湾都市传说》，合著《台湾都市传说百科》。拿过文化部创作奖励补助，作品入选台湾文学外译计划Book From Taiwan。 2025年加入了罢免立委的作家连署，因「笔杆接力罢免到底」所写的小说收录入 《为什么相信文学有力量？ 》 当中。
 
@@ -1487,8 +1465,6 @@ Kole还记得2019年5月台湾同婚法案通过的那一天，他在大雨中�
 *2026-06-05 08:01｜更新：2026-06-26 16:04｜MANG MANG Editorial*
 
 外媒给他带来的破灭感不像中国政府的审查那样：“那种‘铁拳’般的物理攻击其实比较明显，但是外媒里的这些糟心事，像一种‘法术或化学攻击’。它在你身边，却摸不着，也不能用非常简单的‘极权’‘威权’去解释和批判。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21du0G%21%2Cw_36%2Ch_36%2Cc_fill%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F570e0402-d56c-4658-ba5f-be1020297878_400x400.jpeg&q=75" alt="MANG MANG Editorial's avatar"></div><p align="center"><em>MANG MANG Editorial&#x27;s avatar</em></p>
 
 提示：本文字数约7800，阅读约需15分钟
 
@@ -1634,8 +1610,6 @@ Julian则将希望寄托在中文独立媒体上。他期待未来能够有可�
 
 *2026-06-23 10:15｜更新：2026-06-23 21:12｜MANG MANG Editorial*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21du0G%21%2Cw_36%2Ch_36%2Cc_fill%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F570e0402-d56c-4658-ba5f-be1020297878_400x400.jpeg&q=75" alt="MANG MANG Editorial's avatar"></div><p align="center"><em>MANG MANG Editorial&#x27;s avatar</em></p>
-
 栏目编者按： 中文互联网上从不缺“吵架”。无论是对公共事件的追问和接力发声，还是不同观点的争锋相对，或是亚文化圈子里带有暗语的骂战，社交媒体已成为青年群体讨论和互动的前线，却也受不同平台和公权力的制度影响，如此形成了各异的舆论环境。我们想观察：不仅是中国的软件如微博、豆瓣、小红书，还是中文用户聚集的国际软件如推特、Threads、长毛象，在这些以中文使用者为主的社交媒体上，青年人积极参与了哪些讨论。
 
 本栏目以“青年吵什么”为名。我们想在信息洪流里舀起一勺，将其中具有公共性的讨论留存下来——当“吵架”的内容和脉络被完整呈现，个体的诸多戾气或已消散大半；当“吵架”背后的暗流被理解，人们在下一次意见交锋时或更能面对差异、同理彼此。
@@ -1723,8 +1697,6 @@ Julian则将希望寄托在中文独立媒体上。他期待未来能够有可�
 *2026-04-25 12:26｜更新：2026-04-25 13:56｜MANG MANG Editorial*
 
 “在他们之中，有甘愿放弃隐私、几十年如一日发声的受害者，有为受害者争取公义的律师，有匿名检举的吹哨人，有幕后调查的记者，也有持续为公开文件倡议的非政府组织等。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21du0G%21%2Cw_36%2Ch_36%2Cc_fill%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F570e0402-d56c-4658-ba5f-be1020297878_400x400.jpeg&q=75" alt="MANG MANG Editorial's avatar"></div><p align="center"><em>MANG MANG Editorial&#x27;s avatar</em></p>
 
 提示：本文字数约7000，阅读约需15分钟。本文涉及性暴力相关描述，可能引发不安，敬请读者留意。
 
@@ -1886,8 +1858,6 @@ Julian则将希望寄托在中文独立媒体上。他期待未来能够有可�
 
 “我想这其中最振奋人心的部分在于：在任何一个社区里，都有人为争取（移民）释放而努力的。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21du0G%21%2Cw_36%2Ch_36%2Cc_fill%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F570e0402-d56c-4658-ba5f-be1020297878_400x400.jpeg&q=75" alt="MANG MANG Editorial's avatar"></div><p align="center"><em>MANG MANG Editorial&#x27;s avatar</em></p>
-
 提示：本文字数约7500，阅读约需15分钟
 
 “废除ICE”、“停止联邦占领！”、“民主没有国王！”……3月28日，近20万人的抗议声浪响彻明尼苏达州双子城，将全美第三次“无王之日”（No Kings Day）的 抗议浪潮 推向顶峰。作为这场超过800万人参与的全国性抗争主阵地，双子城承载着沉重的血色记忆：两个月前，美国公民亚历克斯·普雷蒂（Alex Pretti）和蕾恩·古德（Renee Good）相继死于联邦移民特工的枪下，彻底引爆了当地公民社会与特朗普政府移民执法中的极限对抗。
@@ -2009,8 +1979,6 @@ Zhang是在朋友介绍下与两个当地的美国草根社运组织者取得联
 ### 女人真的无国家吗？一场“简中女”争议，与无法共用的认同座标
 
 *2026-03-20 10:56｜更新：2026-03-26 15:02｜MANG MANG Editorial*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21du0G%21%2Cw_36%2Ch_36%2Cc_fill%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F570e0402-d56c-4658-ba5f-be1020297878_400x400.jpeg&q=75" alt="MANG MANG Editorial's avatar"></div><p align="center"><em>MANG MANG Editorial&#x27;s avatar</em></p>
 
 编者按 ：当我们在伦敦的抗议人群、清迈的数字游民部落、吉隆坡的青年空间或是小红书与Threads相互平行的算法结界里描绘“华语青年”时，会发现“大江大海”或“血浓于水”的单一乡愁似乎早已悄然变化。在地缘挤压、数字高墙与离散浪潮的冲刷下，似乎原来以两岸四地为中心的“华语世界”正在迅速崩解、重构。在“华人”、“华裔”这些沉重且包罗万象的标签下，新生代青年正试图从性别、国族等不同的锚点出发，重新锚定自身的坐标。他们在充斥敌意的数字丛林中寻找喘息的缝隙，在家乡的浊水溪中重写历史，在家庭的餐桌上直面撕裂。认同的重塑充满阵痛与敌意，却也催生出了极具生命力的多元宇宙。
 
@@ -2146,8 +2114,6 @@ Zhang是在朋友介绍下与两个当地的美国草根社运组织者取得联
 
 “改变现状需要一群女性，而非一个高市早苗。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21du0G%21%2Cw_36%2Ch_36%2Cc_fill%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F570e0402-d56c-4658-ba5f-be1020297878_400x400.jpeg&q=75" alt="MANG MANG Editorial's avatar"></div><p align="center"><em>MANG MANG Editorial&#x27;s avatar</em></p>
-
 提示：本文字数约6300，阅读约需10分钟。本文为评论作品，平台仅进行事实核查，不干预作者观点。
 
 2026日本众议院选举中，自民党获得了历史性的压倒性胜利，单一政党横扫超过三分之二以上的席次（316/452），形成自民党一党独大的局面，几乎没有在野势力能在国会制衡执政，简直有如独裁政府使用各种手段不让反对势力能够参选的开票结果。
@@ -2260,8 +2226,6 @@ Zhang是在朋友介绍下与两个当地的美国草根社运组织者取得联
 
 在这个春天，正式作为独立媒体的莽莽，将会走上怎样新的旅途？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21du0G%21%2Cw_36%2Ch_36%2Cc_fill%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F570e0402-d56c-4658-ba5f-be1020297878_400x400.jpeg&q=75" alt="MANG MANG Editorial's avatar"></div><p align="center"><em>MANG MANG Editorial&#x27;s avatar</em></p>
-
 2022年11月以来，莽莽已走过3年零3个月。在这段时间里，我们发布了3期纸本杂志，线上线下大约积累了60余篇作品。这些内容关注青年视角下的全球社会运动、华语社会的时事、离散人群的生活和思考等。
 
 最初我们以一本杂志的面貌与读者见面，是希望能在纸面上留下一份不被审查、不可被轻易删除和屏蔽的记录；最初我们从中国社群出发，希望在运动浪潮中发出属于社群的声音。
@@ -2297,8 +2261,6 @@ Zhang是在朋友介绍下与两个当地的美国草根社运组织者取得联
 *2026-02-15 14:26｜更新：2026-02-15 14:27｜MANG MANG Editorial*
 
 “华语独立放映”的生态不仅广阔，这个分类本身也正在被各个组织所处的不同现实撕扯。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21du0G%21%2Cw_36%2Ch_36%2Cc_fill%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F570e0402-d56c-4658-ba5f-be1020297878_400x400.jpeg&q=75" alt="MANG MANG Editorial's avatar"></div><p align="center"><em>MANG MANG Editorial&#x27;s avatar</em></p>
 
 提示：本文字数约6300，阅读约需10分钟
 
@@ -2383,8 +2345,6 @@ Zhang是在朋友介绍下与两个当地的美国草根社运组织者取得联
 *2026-01-19 18:14｜更新：2026-01-19 18:22｜MANG MANG Editorial*
 
 “你有帮手，有出一份力，就会觉得你更加属于这个社会。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21du0G%21%2Cw_36%2Ch_36%2Cc_fill%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F570e0402-d56c-4658-ba5f-be1020297878_400x400.jpeg&q=75" alt="MANG MANG Editorial's avatar"></div><p align="center"><em>MANG MANG Editorial&#x27;s avatar</em></p>
 
 提示：本文字数约7500，阅读约需15分钟
 
@@ -2544,8 +2504,6 @@ Marwan回到大陆后，感受到强烈的落差。几天前，大陆媒体还�
 
 “我失业近一年了，没法领失业金，是不是不在统计范围啊。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21du0G%21%2Cw_36%2Ch_36%2Cc_fill%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F570e0402-d56c-4658-ba5f-be1020297878_400x400.jpeg&q=75" alt="MANG MANG Editorial's avatar"></div><p align="center"><em>MANG MANG Editorial&#x27;s avatar</em></p>
-
 提示：本文字数约4200，阅读约需10分钟
 
 2025年10月发布的二十届四中全会公报里，“就业”出现了四次，包括“高质量充分就业”、“着力稳就业”、“加强稳岗促就业工作，促进重点群体稳定就业”。
@@ -2630,8 +2588,6 @@ Marwan回到大陆后，感受到强烈的落差。几天前，大陆媒体还�
 
 面对香港大埔的火灾，一些简中网络舆论对竹棚设施极尽指责，似乎为了证明中国比香港更进步。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21du0G%21%2Cw_36%2Ch_36%2Cc_fill%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F570e0402-d56c-4658-ba5f-be1020297878_400x400.jpeg&q=75" alt="MANG MANG Editorial's avatar"></div><p align="center"><em>MANG MANG Editorial&#x27;s avatar</em></p>
-
 提示：本文字数约2670，阅读约需5分钟
 
 当地时间11月26日下午，香港大埔宏福苑多栋高层住宅在维修时发生大火，截至11月28日早上5时，火灾已造成94人死亡，包括一名消防员殉职，另外至少78人受伤。这场火灾已成为香港至少63年来伤亡最严重的火灾。
@@ -2683,8 +2639,6 @@ Marwan回到大陆后，感受到强烈的落差。几天前，大陆媒体还�
 *2025-11-26 12:03｜更新：2025-11-26 12:08｜MANG MANG Editorial*
 
 “华人在荷兰并不需要单一的声音，需要的是多样性。只有在所有政治光谱中都拥有华人的身影，华人在荷兰的政治中才拥有了韧性。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21du0G%21%2Cw_36%2Ch_36%2Cc_fill%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F570e0402-d56c-4658-ba5f-be1020297878_400x400.jpeg&q=75" alt="MANG MANG Editorial's avatar"></div><p align="center"><em>MANG MANG Editorial&#x27;s avatar</em></p>
 
 提示：本文字数约5800，阅读约需15分钟
 
@@ -2767,8 +2721,6 @@ Marwan回到大陆后，感受到强烈的落差。几天前，大陆媒体还�
 *2025-11-08 10:02｜更新：2025-11-08 10:06｜MANG MANG Editorial*
 
 “当社会预设‘应该怎么爱人、谁应该成为什么样的人’，这股保守力量影响着所有人的生活。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21du0G%21%2Cw_36%2Ch_36%2Cc_fill%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F570e0402-d56c-4658-ba5f-be1020297878_400x400.jpeg&q=75" alt="MANG MANG Editorial's avatar"></div><p align="center"><em>MANG MANG Editorial&#x27;s avatar</em></p>
 
 提示：本文字数约4300，阅读约需13分钟
 
@@ -2878,8 +2830,6 @@ Marwan回到大陆后，感受到强烈的落差。几天前，大陆媒体还�
 
 2025年7月，曼谷，有一场题为“威权团结”的展览，被中国政府施压，要求撤下藏族、香港和维吾尔族艺术家的作品。开幕后的三天，部分展品被移除，展览介绍中“香港”、“西藏”和“维吾尔”等字样以及相关艺术家的名字都被黑色胶布遮挡。10月12日，一群来自香港、中国、台湾和泰国，经历过中国当局审查的观众们，发起了一项艺术/社会行动，来表达共同的抗议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21du0G%21%2Cw_36%2Ch_36%2Cc_fill%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F570e0402-d56c-4658-ba5f-be1020297878_400x400.jpeg&q=75" alt="MANG MANG Editorial's avatar"></div><p align="center"><em>MANG MANG Editorial&#x27;s avatar</em></p>
-
 提示：本文字数约3800，阅读约需10分钟
 
 2025年8月，曼谷文化艺术中心（Bangkok Art and Culture Centre, BACC）举办的名为《共谋星座：视觉化威权团结的全球机器》（Constellation of Complicity: Visualising the Global Machinery of Authoritarian Solidarity）展览遭到来自中国政府的审查。联合策展人称，中国大使馆官员曾到访画廊，要求撤下藏族、香港和维吾尔族艺术家的作品。
@@ -2941,8 +2891,6 @@ Mia是一位参与本次行动的香港艺术家， ta谈到香港在国安法�
 *2025-10-07 09:00｜更新：2025-10-08 16:29｜MANG MANG Editorial*
 
 “这让我狠狠体验了一把祖国的‘伟大’，以及背‘井’离乡的深刻含义。在我看来，那与其说是背在我背上，不如说是刻在我背上的‘井’，是每个中国人几乎穷尽一生也无法摆脱的重负。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21du0G%21%2Cw_36%2Ch_36%2Cc_fill%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F570e0402-d56c-4658-ba5f-be1020297878_400x400.jpeg&q=75" alt="MANG MANG Editorial's avatar"></div><p align="center"><em>MANG MANG Editorial&#x27;s avatar</em></p>
 
 编者按： 杨斌曾是一名中国体制内的检察官，2015年后辞职成为辩护律师。 1 2023年，她离开中国，在德国柏林度过了六个月的时光，这是她出走的第一站。如今的杨斌已经去往不同的地方，但留下了这份记录了初始离散生活的札记。
 
@@ -3053,8 +3001,6 @@ Queen是拜访我的第一个客人，也是我在柏林的第一个朋友。记
 *2025-09-01 18:01｜更新：2025-09-01 18:05｜MANG MANG Editorial*
 
 中国摇滚圈的MeToo行动，亦随着2018年的MeToo浪潮而起。尽管这一切实在太困难，被指控者很少受到应有的惩罚；但有乐迷们持续在进行反性骚扰行动，亦有许多人开始办女权议题的演出。在艰难处境中的ta们说：“有的东西就是只要你体验过一次，你就会知道ta很重要。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21du0G%21%2Cw_36%2Ch_36%2Cc_fill%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F570e0402-d56c-4658-ba5f-be1020297878_400x400.jpeg&q=75" alt="MANG MANG Editorial's avatar"></div><p align="center"><em>MANG MANG Editorial&#x27;s avatar</em></p>
 
 提示：本文字数约7700，阅读约需20分钟。
 
@@ -3213,8 +3159,6 @@ runrunrun乐队-窦朝：https://chinadigitaltimes.net/chinese/590888.html
 *2025-08-01 08:20｜更新：2025-08-30 23:22｜MANG MANG Editorial*
 
 边缘者的聚集、探索、实践皆难能可贵，“我们的行动如果能够影响到一些人，哪怕只有一个人，就已经非常重要。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21du0G%21%2Cw_36%2Ch_36%2Cc_fill%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F570e0402-d56c-4658-ba5f-be1020297878_400x400.jpeg&q=75" alt="MANG MANG Editorial's avatar"></div><p align="center"><em>MANG MANG Editorial&#x27;s avatar</em></p>
 
 提示：本文字数为13456，阅读约需35分钟。
 
@@ -3446,8 +3390,6 @@ Civil Society News. (2020年9月10日). Covid fund for BAME charities was seven 
 
 在摇滚乐这层由认同、崇拜、幻想构成的滤镜下，性同意是否能真正实现？女性音乐工作者的成果，是否总被隐于结构性的性别歧视里？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21du0G%21%2Cw_36%2Ch_36%2Cc_fill%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F570e0402-d56c-4658-ba5f-be1020297878_400x400.jpeg&q=75" alt="MANG MANG Editorial's avatar"></div><p align="center"><em>MANG MANG Editorial&#x27;s avatar</em></p>
-
 这篇文章由作者自身的女性乐迷经验出发，回顾了摇滚乐与性别文化——涵盖女权和摇滚的交汇处“Riot grrrl”文化的科普、对摇滚乐性别歧视的梳理，以及尝试描绘一个常被忽视的文化参与者：女性/酷儿乐迷。 在#MeToo运动之后，中文独立音乐圈的性别暴力指控频发，乐迷的应对方式也逐渐发生了变化。ta们最终走进了施暴者的音乐现场。
 
 如果你此前并不关心摇滚乐，你或许可以在这篇文章里找到行动者的多样性，发掘在你熟悉的领域里和这些行动故事的交叉，或者思考：是否还有一些未被发掘的场域可以作为行动的载体？
@@ -3564,8 +3506,6 @@ Tara Rodgers (2010). Pink Noises: Women on Electronic Music and Sound. Duke Univ
 
 这是一个陈年的故事，来自上世纪八十年代。彼时的同志人群还受制于“流氓罪”的阴影之下。大家聚集于“点儿”（大多数为公园等场所），交换情感和欲望；而警察也常出没于此，抓捕那些“不符合规范”的人们……
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21du0G%21%2Cw_36%2Ch_36%2Cc_fill%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F570e0402-d56c-4658-ba5f-be1020297878_400x400.jpeg&q=75" alt="MANG MANG Editorial's avatar"></div><p align="center"><em>MANG MANG Editorial&#x27;s avatar</em></p>
-
 注：本漫画分为纸刊版和网络版，取材于同一脚本。纸刊版请见莽莽Vol.3《好彩！酷儿声音》，本篇为网络版。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21Woen%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Ffd758d6f-c3a2-4189-8804-b08f5ffdb892_3150x3937.jpeg&q=45"></div>
@@ -3599,8 +3539,6 @@ Tara Rodgers (2010). Pink Noises: Women on Electronic Music and Sound. Duke Univ
 *2025-06-06 20:55｜更新：2025-06-27 20:23｜MANG MANG Editorial*
 
 这是一个虚构的故事。小区要拆迁了，但有一位“钉子户”老太太极尽干涉，在居委会门口把邻居和领导骂了个遍，也成为了所有人的眼中钉。时光倒回年轻的妇人时期，她独身抚养自己的儿子，在1988年，她曾送儿子登上火车去北京上大学……
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21du0G%21%2Cw_36%2Ch_36%2Cc_fill%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F570e0402-d56c-4658-ba5f-be1020297878_400x400.jpeg&q=75" alt="MANG MANG Editorial's avatar"></div><p align="center"><em>MANG MANG Editorial&#x27;s avatar</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21MMRx%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F36b46ad4-4310-40eb-86bd-df81fdcfed52_1080x1350.jpeg&q=35"></div>
 
@@ -3641,8 +3579,6 @@ Tara Rodgers (2010). Pink Noises: Women on Electronic Music and Sound. Duke Univ
 *2025-06-14 20:33｜更新：2025-06-14 20:47｜MANG MANG Editorial*
 
 酷儿这一身份是折叠的。在一二线城市成长、和在县城或小镇成长起来的酷儿个体可能拥有完全不同的学业和职业背景、身份认同历程、社群经验；底层的或经济更加脆弱的酷儿，可能也更难现身，去讲述自己的故事和困境……
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21du0G%21%2Cw_36%2Ch_36%2Cc_fill%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F570e0402-d56c-4658-ba5f-be1020297878_400x400.jpeg&q=75" alt="MANG MANG Editorial's avatar"></div><p align="center"><em>MANG MANG Editorial&#x27;s avatar</em></p>
 
 提示：本文字数约6700，阅读约需20分钟。
 
@@ -3703,8 +3639,6 @@ Tara Rodgers (2010). Pink Noises: Women on Electronic Music and Sound. Duke Univ
 *2024-08-28 12:06｜更新：2025-06-05 00:57｜MANG MANG Editorial*
 
 生长在“互联网一代”的人，同时也是在墙内长大的一代，ta们的一些人长大后成为了互联网审核员。我们不禁会问起，这样庞大的互联网审核系统是如何运转的？系统中的人如何使这套机器有效运行？而身处于“螺丝钉”之位上的人们，ta们的故事往往隐身，被这个强大的系统本身所过滤掉，鲜有人知。《莽莽》特约作者采访了多位互联网大厂审核员，聆听ta们谈“墙”、谈“圈禁下的人生”。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21du0G%21%2Cw_36%2Ch_36%2Cc_fill%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F570e0402-d56c-4658-ba5f-be1020297878_400x400.jpeg&q=75" alt="MANG MANG Editorial's avatar"></div><p align="center"><em>MANG MANG Editorial&#x27;s avatar</em></p>
 
 在电话中，他直言他的心理咨询师要价每小时400元人民币，是他三天的工资收入。他很心疼，但他觉得这钱花得值。
 
@@ -3942,8 +3876,6 @@ Tara Rodgers (2010). Pink Noises: Women on Electronic Music and Sound. Duke Univ
 
 赖可是一位中国跨性别行动者，她与伙伴们一同为遭遇家暴和社会隔绝的跨性别群体提供救助、庇护和自杀干预工作，亦承受着来自国家和跨儿受助者家庭的双重压力。2023年初，赖可决定出国，但在出境香港时遭到拘捕和关押。监狱之外，跨性别的救助行动仍在继续。无论是持续关注赖可的案件进度，或是紧急救援被限制人身自由的伙伴，或为自杀伙伴留下一份小小档案，每个个体于无助和痛苦之中寻得一丝光线或一根稻草，以此来对抗深渊。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21du0G%21%2Cw_36%2Ch_36%2Cc_fill%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F570e0402-d56c-4658-ba5f-be1020297878_400x400.jpeg&q=75" alt="MANG MANG Editorial's avatar"></div><p align="center"><em>MANG MANG Editorial&#x27;s avatar</em></p>
-
 注：为了保护仍在国内的工作者，部分人物使用化名。文中观点来自受访者。
 
 提示：本文提及监狱里的压迫情况，以及跨性别个体的自杀事件，敬请读者留意。
@@ -4082,8 +4014,6 @@ Christine不知道的是，赖可为紫风写了一篇长长的悼文。不幸�
 
 作者 / 吕泉靖 莽莽日前已刊发一篇揭露社运圈反性骚扰现象的报道，呈现了性骚扰于社运环境中的隐秘伤害。在「撬动冰山」、曝光问题之后，如何带着反思继续行动，是本文想直面的议题。我们试图通过走近个别性骚扰事件的处理过程，窥见年轻一代草根行动者社群应对性骚扰相关议题时的进展与困境，也通过受访伙伴和作者的反思，来探讨社运中反性骚扰行动的价值和可能性。 本文中的一手经验和感受，主要来自活跃在海外各地年轻一代社运社群的伙伴，除了都参与处理过社群内或社群间的性骚扰事件，有的伙伴也曾是性骚扰事件的当事人和支援者。作为关键词的「社群」是一个相对宽泛的概念，它既包括具有核心团队、成员之间具有情感联结的长期社群，又包含由单个活动连接起陌生人的松散社群，两者之间往往也有所交叠。而「社群」概念的模糊和复杂性，也正是文章透过反性骚扰这个议题想要探讨的。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21du0G%21%2Cw_36%2Ch_36%2Cc_fill%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F570e0402-d56c-4658-ba5f-be1020297878_400x400.jpeg&q=75" alt="MANG MANG Editorial's avatar"></div><p align="center"><em>MANG MANG Editorial&#x27;s avatar</em></p>
-
 莽莽日前已刊发一篇 揭露社运圈反性骚扰现象的报道 ，呈现了性骚扰于社运环境中的隐秘伤害。在「撬动冰山」、曝光问题之后，如何带着反思继续行动，是本文想直面的议题。我们试图通过走近个别性骚扰事件的处理过程，窥见年轻一代草根行动者社群应对性骚扰相关议题时的进展与困境，也通过受访伙伴和作者的反思，来探讨社运中反性骚扰行动的价值和可能性。
 
 本文中的一手经验和感受，主要来自活跃在海外各地年轻一代社运社群的伙伴，除了都参与处理过社群内或社群间的性骚扰事件，有的伙伴也曾是性骚扰事件的当事人和支援者。作为关键词的「社群」是一个相对宽泛的概念，它既包括具有核心团队、成员之间具有情感联结的长期社群，又包含由单个活动连接起陌生人的松散社群，两者之间往往也有所交叠。而「社群」概念的模糊和复杂性，也正是文章透过反性骚扰这个议题想要探讨的。 文章以社群为反性骚扰行动的基本单位，勾勒出了社运圈性骚扰常见的三个场景以及分别对应的问题：
@@ -4199,8 +4129,6 @@ MeToo运动的意义包括让个体看见彼此、让受害者和行动者去原
 *2025-03-07 14:03｜更新：2025-03-07 14:08｜MANG MANG Editorial*
 
 我们试图勾勒出中国同志的运动之旅。这也是一场现身之旅。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21du0G%21%2Cw_36%2Ch_36%2Cc_fill%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F570e0402-d56c-4658-ba5f-be1020297878_400x400.jpeg&q=75" alt="MANG MANG Editorial's avatar"></div><p align="center"><em>MANG MANG Editorial&#x27;s avatar</em></p>
 
 注：本文为节选版，以供试读。完整版请见《莽莽·好彩！酷儿声音》纸刊。本文字数约10,000字，阅读约需40分钟。
 
@@ -4368,8 +4296,6 @@ Sam说：希望这次大会就像中国共产党第一次代表大会一样，�
 
 2025年1月23日，泰国同性婚姻法案正式生效。在此之前，泰国已成为中国跨性别者寻求性别肯定手术、中国LGBTQ+群体参与骄傲节的理想之地。本文作者认为，泰国在友好的表象下有着自己的社会问题和抗争脉络；看到遍地有中文标识的商店招牌，也意识到当地经济依赖于中国游客，而自己作为走出来的中国行动者，有责任了解更多当地的历史和观点、甚至加入ta们的抗争。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21du0G%21%2Cw_36%2Ch_36%2Cc_fill%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F570e0402-d56c-4658-ba5f-be1020297878_400x400.jpeg&q=75" alt="MANG MANG Editorial's avatar"></div><p align="center"><em>MANG MANG Editorial&#x27;s avatar</em></p>
-
 提示：本文字数约6000，阅读约需20分钟。
 
 作为最受中国人欢迎的旅游胜地之一，泰国在一些人眼中是“贫穷落后但便宜好玩的”，在另一些人眼中是酷儿友好的打卡地点，特别是今年六月婚姻平等法案通过之后。今年曼谷的骄傲节在政府官方支持下规模空前，吸引了来自世界各地特别是中国的大批游客。
@@ -4465,8 +4391,6 @@ https://www.amnesty.org/en/latest/news/2024/05/thailand-state-backed-digital-vio
 *2025-01-28 11:12｜更新：2025-01-28 11:16｜MANG MANG Editorial*
 
 无性恋，指感受不到性吸引力的人，但根据个人感受性吸引力的强弱、频率和产生模式的不同，它也是一个包含诸多定义和描述的光谱。本文通过对多位受访者的采写，呈现了各自“无性”的经历和感受。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21du0G%21%2Cw_36%2Ch_36%2Cc_fill%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F570e0402-d56c-4658-ba5f-be1020297878_400x400.jpeg&q=75" alt="MANG MANG Editorial's avatar"></div><p align="center"><em>MANG MANG Editorial&#x27;s avatar</em></p>
 
 提示：本文字数约14600，阅读约需35分钟。
 
@@ -4650,8 +4574,6 @@ Yahoo 新闻. 终院限港府两年内承认同性关系 同志团体倡増设�
 
 在防火墙坚固不倒、算法精准推送、审查力度严格的前提下，“小红书外交”能否打破来自两个国家的人们的壁垒，翻译功能是否得以穿透语言的误区，爱好社区又能否让友谊延续下去，我们还需等待浪潮退去后留下的现实。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21du0G%21%2Cw_36%2Ch_36%2Cc_fill%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F570e0402-d56c-4658-ba5f-be1020297878_400x400.jpeg&q=75" alt="MANG MANG Editorial's avatar"></div><p align="center"><em>MANG MANG Editorial&#x27;s avatar</em></p>
-
 提示：本文字数约4100，阅读约需10分钟。本文为评论作品，平台仅进行事实核查，不干预作者观点。
 
 在被戏称为“洋抖难民”的外国用户齐齐涌入小红书、简中互联网掀起一阵“世界来到我家门前”的短暂狂欢后，TikTok的命运终于迎来了转机。在美东时间18日晚，TikTok向美国用户推送消息告知服务暂停。然而仅仅十二小时后——得益于特朗普的努力——TikTok又重新上线运营商店，恢复了正常使用。而就在几乎同一天，小红书上线了一键翻译功能。
@@ -4719,8 +4641,6 @@ TikTok与联邦政府的龃龉由来已久。去年4月，拜登政府签署法�
 *2025-01-22 12:02｜更新：2025-01-22 12:05｜MANG MANG Editorial*
 
 When You Live Your Values Every Day, There's No Need for Activist Guilt——回答读者关于决策疲劳、组织策略（organizing tactics）以及永远做得“不够”的羞耻的问题。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21du0G%21%2Cw_36%2Ch_36%2Cc_fill%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F570e0402-d56c-4658-ba5f-be1020297878_400x400.jpeg&q=75" alt="MANG MANG Editorial's avatar"></div><p align="center"><em>MANG MANG Editorial&#x27;s avatar</em></p>
 
 原文地址 / https://drdevonprice.substack.com/p/when-you-live-your-values-every-day （已获授权）
 
@@ -4835,8 +4755,6 @@ When You Live Your Values Every Day, There's No Need for Activist Guilt——回
 ### 在台湾街头，一场由八位大学生主办的METOO游行
 
 *2024-04-22 14:06｜更新：2025-01-16 00:00｜MANG MANG Editorial*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21du0G%21%2Cw_36%2Ch_36%2Cc_fill%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F570e0402-d56c-4658-ba5f-be1020297878_400x400.jpeg&q=75" alt="MANG MANG Editorial's avatar"></div><p align="center"><em>MANG MANG Editorial&#x27;s avatar</em></p>
 
 在二零二三年的夏天，性骚扰与性侵犯事件在台湾社会接连二三得到了揭露，政界和娱乐圈的知名人物被直指对Ta人曾有过基于性别权力不对等的伤害行为。“我们不要算了”，在这样“穷追不舍”和“死咬不放”的决心驱动下，受害者及其周边支持者利用法律诉讼和网络曝光，一次次震声发问，将性骚扰这一沉重的黑箱逼至了聚光灯下。除去这两道途径，在八月，有一群年轻人走上了街头，用游行的方式打开了性骚扰议题在社会中的讨论度。
 
@@ -4953,8 +4871,6 @@ MeToo行动常常招致“以大局为重”这一名由的打压。原先在某
 *2024-04-01 08:30｜更新：2025-01-16 00:01｜MANG MANG Editorial*
 
 「如果说四年前的“米兔在中国”展是高潮时的叠影，那么四年后的这场东京MeToo展便是回声，是浪潮续起时的风帆，亦是崭新时代开启时一处小小的注脚。」——题记
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21du0G%21%2Cw_36%2Ch_36%2Cc_fill%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F570e0402-d56c-4658-ba5f-be1020297878_400x400.jpeg&q=75" alt="MANG MANG Editorial's avatar"></div><p align="center"><em>MANG MANG Editorial&#x27;s avatar</em></p>
 
 11月初的东京已经微有凉意 ，但东京大学驹场校区的食堂里，尽管已经过了饭点，却仍人流如梭。频频有人在走廊处驻足，他们静观、交目、低语，偶有惊异之声。
 
@@ -5087,8 +5003,6 @@ MeToo事件里，发声与记录的第一阶段过去后，便会迎来第二个
 *2024-02-17 17:59｜更新：2025-01-16 00:02｜MANG MANG Editorial*
 
 “我们不要就这么算了！”——《人选之人：造浪者》
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21du0G%21%2Cw_36%2Ch_36%2Cc_fill%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F570e0402-d56c-4658-ba5f-be1020297878_400x400.jpeg&q=75" alt="MANG MANG Editorial's avatar"></div><p align="center"><em>MANG MANG Editorial&#x27;s avatar</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21TijZ%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fe68b8e34-29bc-419d-99dc-92fc102fe1b3_1080x720.jpeg&q=75"></div>
 
@@ -5248,8 +5162,6 @@ S本人也参与了该线上讨论，她说：“当初我参加这个活动是�
 
 如今大选已经尘埃落定，但民主不只关乎胜败。外界和政党最关注的莫过于选举结果和政治权力的分配，而作为一个人—— 一个来自中国，从来没有参与过自由选举的人，我来到台湾不只是观看一场选举，更是想看民主是什么，人民和民主的距离与关系，以及民主的语言。 ｜作者：風泰
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21du0G%21%2Cw_36%2Ch_36%2Cc_fill%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F570e0402-d56c-4658-ba5f-be1020297878_400x400.jpeg&q=75" alt="MANG MANG Editorial's avatar"></div><p align="center"><em>MANG MANG Editorial&#x27;s avatar</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21jiIK%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F47c64e63-f4dc-41a7-92d8-800cc891ee59_1080x720.jpeg&q=75"></div>
 
 1月13日是台湾大选的日子。当天市民纷纷走进投票所投票。在投票所外侧走廊公示张贴着各政党总统副总统候选人和各立法委员的选举公报，上面详细展示了被选举者的个人信息及政见。
@@ -5343,8 +5255,6 @@ S本人也参与了该线上讨论，她说：“当初我参加这个活动是�
 ### 莽莽×热风 | 高悬穹苍的那颗星
 
 *2024-01-28 20:38｜更新：2025-01-16 00:05｜MANG MANG Editorial*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21du0G%21%2Cw_36%2Ch_36%2Cc_fill%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F570e0402-d56c-4658-ba5f-be1020297878_400x400.jpeg&q=75" alt="MANG MANG Editorial's avatar"></div><p align="center"><em>MANG MANG Editorial&#x27;s avatar</em></p>
 
 “热风Zephyr Society”是一个致力于连接海外离散社群的非营利平台，旨在通过线下活动，让不同背景、关心中国社会民生的朋友们真诚放心地对话交流、建立连接。莽莽平台将以图文形式持续记录“热风”的活动内容。
 
@@ -5534,8 +5444,6 @@ Q：她身上是否存在与中国传统的冲突，又是怎么处理的呢？
 
 *2023-12-31 20:38｜更新：2025-01-16 00:03｜MANG MANG Editorial*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21du0G%21%2Cw_36%2Ch_36%2Cc_fill%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F570e0402-d56c-4658-ba5f-be1020297878_400x400.jpeg&q=75" alt="MANG MANG Editorial's avatar"></div><p align="center"><em>MANG MANG Editorial&#x27;s avatar</em></p>
-
 今年，随着疫情防控的放开、二十大后更加看不到政改的可能、国内经济也同样面临严峻形势等等，社会陷入新的困局——处于某种不知所措、看不到前路和希望的“迷雾”中。 2023年是什么样的一年？ 《莽莽》在去年新年献词中写道：2022年是“抗争元年”。而2023年是否延续了这一历史进程？ 我们看到自解封后，去年人们的那阵愤怒渐渐消退，尝试改变封控制度乃至政治制度的呼声再次降到最低点，仿佛一夜之间，当初的愤怒随着健康码、核酸亭一道消失与拆解了。官方应势抹去了三年苛政人祸之公共记忆，人们很快拥抱了解封后重获“自由”的生活，宛若刚从一场噩梦中惊醒，梦魇则变成生活里的一道影子，挥之不去。 转向海外，今年以来线下集会抗议式微，公共场域的线下抗争行动与去年相较急剧萎缩。去年站出来的人，仍然继续愿意投身于行动者有几何？ 当今运动浪潮退却，留下来的人们自建组织，希冀能够抵御这股政治行动的“冷却潮”。 去年我们在新年献词里提出来这样的愿景：“带着这份（对明天的）想象，我们可以时刻意识到，这些我们在乎的价值理念，在今后的抗争里会被不断反思与实践，在一个又一个小小的团体里，我们将一道保存与守护这些珍贵的火种。” 在今年我们看到“民主讨论决策”、“包容异见”、“去中心化”等等的价值和理念在海外新生代的社群与组织中不断被尝试和实践，在当下中国政治环境中被压制与稀缺的公民社会、自治组织的雏形渐渐萌芽与生长。 “民主自由的价值”不是一句单纯的口号和空虚的幻想，亦不会自动降临在一个民族和国家，唯有在细微的个人、组织中通过具体的实践和不断的训练才能被真正理解。 2023年接续了2022年的运动星火，怒火与街头抗争逐渐向日常式的连结、反思和新的公共生活过渡。 过去从未有过“民主训练”的普通素人在这一年间学习这些经验，但这同时也带来了新的困惑。不少组织在这一年中面临着发展、转型的困惑，身处其中的人开始发问：我们是谁？我们要做什么？
 
 这些问题背后的考虑因素多为如何定位组织（一群人）想要做的事情，实现的目标和价值；在此基础上如何来寻找人脉和资源；如何分配资源等等。
@@ -5566,8 +5474,6 @@ Q：她身上是否存在与中国传统的冲突，又是怎么处理的呢？
 
 莽莽为何关注这位年长的人权捍卫者的故事？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21du0G%21%2Cw_36%2Ch_36%2Cc_fill%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F570e0402-d56c-4658-ba5f-be1020297878_400x400.jpeg&q=75" alt="MANG MANG Editorial's avatar"></div><p align="center"><em>MANG MANG Editorial&#x27;s avatar</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21_UKW%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F903ef568-43cf-46ce-97a7-0016d33dac82_1080x720.jpeg&q=75"></div>
 
 起初看到这样一篇关于人权律师的投稿，我本人对这个题并没有太多兴趣，更多是出于责任（my duty）来接这篇稿子，这种很强烈的“责任感”，支撑我做到最后。
@@ -5593,8 +5499,6 @@ Q：她身上是否存在与中国传统的冲突，又是怎么处理的呢？
 *2023-11-20 11:31｜更新：2025-01-16 00:05｜MANG MANG Editorial*
 
 李昱函，曾经是一名为了儿子维权的母亲，数年前选择踏上更加危险的道路：成为一名人权律师。在代理了709镇压中的王宇案后，她正在面临报复。如今，她已经在看守所里度过了六年，刚刚过完74岁生日。“人民”法院一纸迟来的判决决定了她还要再等待半年时间才能回家。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21du0G%21%2Cw_36%2Ch_36%2Cc_fill%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F570e0402-d56c-4658-ba5f-be1020297878_400x400.jpeg&q=75" alt="MANG MANG Editorial's avatar"></div><p align="center"><em>MANG MANG Editorial&#x27;s avatar</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21dkoq%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F39a1747e-f80e-4352-b40e-dfc6bee3ef19_1080x720.jpeg&q=75"></div>
 
@@ -5830,8 +5734,6 @@ Q：她身上是否存在与中国传统的冲突，又是怎么处理的呢？
 
 这篇文章来自一位柏林社群行动者“秦晓洁”的投稿。作为一名典型的“留德华”，Ta从为自己起的德语名字出发，讲述了自己从赴德读语言班到大学再到工作后关于身份认同的心路历程。而当Ta参与过在柏林的勃兰登堡门举行的乌鲁木齐大火遇难者烛光悼念活动后，Ta的想法却突然发生了转变：不想再成为“融入”，不想再成为“他者”了。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21du0G%21%2Cw_36%2Ch_36%2Cc_fill%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F570e0402-d56c-4658-ba5f-be1020297878_400x400.jpeg&q=75" alt="MANG MANG Editorial's avatar"></div><p align="center"><em>MANG MANG Editorial&#x27;s avatar</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21SYWO%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fe34e1c99-e6c3-42b9-8719-aa8f4e3fa069_1080x1080.jpeg&q=75"></div>
 
 我叫秦晓洁 1 。从我到德国的第一天起，我就知道，正确地读出我的名字，对于德国人来说是一件不可能完成的事情，无论是我的姓里面的“q”，还是名里面的“x”或者“j”，德国人都根本没有办法准确地发音。从我上语言班开始，老师努力却又别扭地叫我的名字，就是一件令我们双方都觉得颇为尴尬的事情。
@@ -5909,8 +5811,6 @@ Q：她身上是否存在与中国传统的冲突，又是怎么处理的呢？
 *2023-10-25 15:09｜更新：2025-01-16 00:06｜MANG MANG Editorial*
 
 这是对三位伦敦运动社群行动者的采访，他们来自中国反贼（China Deviants）、伦敦女权开放麦（50 shades of feminism）、左翼中国学生联盟（Left Chinese Student Association）。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21du0G%21%2Cw_36%2Ch_36%2Cc_fill%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F570e0402-d56c-4658-ba5f-be1020297878_400x400.jpeg&q=75" alt="MANG MANG Editorial's avatar"></div><p align="center"><em>MANG MANG Editorial&#x27;s avatar</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%214NBs%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Ffa1f3324-282e-418e-8865-cd2cdb6b3f37_941x630.png&q=75" alt="China Deviants 在伦敦特拉法加广场组织的六四舞台剧（图片来源：IG@han_zifei）"></div><p align="center"><em>China Deviants 在伦敦特拉法加广场组织的六四舞台剧（图片来源：IG@han_zifei）</em></p>
 

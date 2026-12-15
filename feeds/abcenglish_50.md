@@ -1,3 +1,83 @@
+### Queensland stamp duty plummets by $2.5b
+
+*2026-12-15 00:10｜Laura Lavelle*
+
+The state treasurer says Commonwealth tax changes have pushed Queensland's budget further into the red.
+
+標籤：State and Territory Government
+
+
+---
+### Sacked 36ers coach defends team relationship amid 'disconnect' claim
+
+*2026-12-15｜Sophie Holder*
+
+Trevor Gleeson has defended the relationship he had with the Adelaide 36ers playing group, after the club said there had been a growing disconnect between the players and coach in recent weeks.
+
+標籤：Basketball、Sports Coaching、NBL
+
+
+---
+### Apprentice bakers and butchers face wage subsidy cuts
+
+*2026-12-14 23:50｜Holly Tregenza*
+
+The federal government is removing bakers, butchers and cooks from the list of apprenticeships eligible for wage subsidies.
+
+標籤：Federal Government、Government and Politics、Federal Parliament
+
+
+---
+### Man charged after allegedly biting and spitting at SA Police officers
+
+*2026-12-14 23:47*
+
+Seven police officers and two police security officers required medical treatment after the man allegedly assaulted them at the Adelaide City Watch House.
+
+標籤：Police、Assault
+
+
+---
+### Country town trucks in drinking water as restrictions escalate
+
+*2026-12-14 23:39｜Lily Plass*
+
+Coonamble in western NSW carts water for drinking, washing and watering after restrictions quickly escalate during a heatwave.
+
+標籤：Water Supply
+
+
+---
+### Horner may want Ferrari's top job but unlikely to get it, says former F1 boss
+
+*2026-12-14 23:20*
+
+Christian Horner might accept the job of Ferrari team boss but is unlikely to be asked, according to former Formula 1 supremo Bernie Ecclestone.
+
+標籤：Formula 1、Motor Racing、Sport
+
+
+---
+### Retailers laud new anti-shoplifting unit in nation's 'retail crime capital'
+
+*2026-12-14 22:35*
+
+Police say 60 per cent of retail crime in Victoria is committed by just 10 per cent of offenders, with thefts becoming more organised and targeted.
+
+標籤：Crime
+
+
+---
+### Mitch Marsh signs huge T20 contract worth reported $13m in Pakistan
+
+*2026-12-14 22:24*
+
+The deal would make the Australian T20 captain the highest-paid player in PSL history.
+
+標籤：Cricket、Sport
+
+
+---
 ### Live: PM meets Donald Trump at G20 meeting in Florida
 
 *2026-12-14 22:16｜Joshua Boscaini*
@@ -30,7 +110,7 @@ Supermarket giant Woolworths says supply gaps have extended to metro Sydney and 
 ---
 ### Hobart City Council rejects bid for mandatory Acknowledgement of Country
 
-*2026-12-14 22:07｜Lucy Shannon*
+*2026-12-14 22:07｜Lucy Shannon and Jano Gibson*
 
 Hobart City Council has knocked back a bid to introduce mandatory Acknowledgements of Country at the start of every meeting.
 
@@ -38,11 +118,11 @@ Hobart City Council has knocked back a bid to introduce mandatory Acknowledgemen
 
 
 ---
-### Warren Buffet will donate fortune to employees as well as charity
+### Warren Buffett will donate fortune to employees as well as charity
 
 *2026-12-14 21:54*
 
-Warren Buffet's fortune will mostly be distributed to charity in the next eight years. But the billionaire left millions to family members and others in his circle. The details are now public.
+Warren Buffett's fortune will mostly be distributed to charity in the next eight years. But the billionaire left millions to family members and others in his circle. The details are now public.
 
 標籤：Business, Economics and Finance
 
@@ -78,11 +158,11 @@ Northern Territory doctors are urging the NT government to fast-track air qualit
 
 
 ---
-### Live: Woolworths says SE Qld, Adelaide hit hardest by grocery supply gaps
+### Live: Australian dollar slumps to lowest level in more than a year
 
 *2026-12-14 20:19｜Alison Branley and Jasper Wells*
 
-Woolworths says it's working hard to ensure supplies, while the Australian dollar is in the doldrums. Follow live.
+The Australian dollar is in the doldrums. Woolworths continues to manage the supply chain fallout of cyber attacks. Follow live.
 
 標籤：Stock Market、Economic Trends and Indicators、Interest Rates、Inflation、Cost of Living
 
@@ -165,83 +245,3 @@ Spiky bottoms and tiny furry tails are being captured by hidden cameras on a wil
 World leaders including Prime Minister Anthony Albanese are forced to sit silently as Russian President Vladimir Putin defends his invasion of Ukraine in a speech delivered via video link.
 
 標籤：World Politics、Summit Meetings、War
-
-
----
-### Risk of modern slavery if PALM scheme oversight not improved, institute says
-
-*2026-12-14 19:08｜Emma Field and Justine Longmore*
-
-A new report recommends the Australian Taxation Office oversee PALM scheme employer repayments to prevent the exploitation of workers.
-
-標籤：Agricultural Workers、Migration Policy、Agriculture
-
-
----
-### No 'clear rules' in AI rollout across SA government, union says
-
-*2026-12-14 19:07｜Thomas Kelsall and Kathryn Bermingham*
-
-Government departments are adopting artificial intelligence "largely without consultation, training, clear rules or agreed protections", the state's public sector union claims.
-
-標籤：AI、Public Service、Technology、Unions
-
-
----
-### Vietnam account of Australian man's detention 'full of lies', wife says
-
-*2026-12-14 19:07｜Mary Tran and Stephen Dziedzic*
-
-Vietnam has "firmly and categorically" rejected allegations it abducted Melbourne pro-democracy campaigner Hiep Tran from Cambodia and bundled him across the border in September.
-
-標籤：Human Rights、Foreign Affairs、World Politics
-
-
----
-### Major climate report warns of dangerous heat and humidity duo
-
-*2026-12-14 19:05｜Romy Stephens*
-
-Australian scientists have warned about the most dangerous kind of heat after a year where our changing climate continued to wreak havoc.
-
-標籤：Climate Change、Extreme Weather Events、Heatwaves、Fires
-
-
----
-### How much do you know about ultra-processed foods?
-
-*2026-12-14 18:30｜Georgia Hitch*
-
-Try your hand at our quiz and see how much you know about what's in the food we eat and what impact it could be having on our health.
-
-標籤：Food and Drink、Human Interest、Food and Beverage Processing Industry、Food Technology、Public Health
-
-
----
-### The 10 best TV shows that kept us glued to our screens this year
-
-*2026-12-14 18:30｜Ce Benedict, Rudi Bremer, Dan Condon, Nicola Heath, Yasmin Jeffery, Sky Kirkham, Hannah Reich, Katherine Smyrk, Hannah Story, and Velvet Winter*
-
-From a gritty crime show about a sexual assault in rural Queensland to a not-so-trashy teen drama, these are our favourite TV shows of 2026.
-
-標籤：Television、Arts, Culture and Entertainment、TV Comedy、TV Drama、Science Fiction TV
-
-
----
-### Peter Garrett portrait appears in Anh Do's first-ever solo show
-
-*2026-12-14 18:30｜Nicola Heath*
-
-The five-time Archibald Prize finalist — and bestselling author and stand-up comedian — reveals a new side of his art in an exhibition at Newcastle Art Gallery.
-
-標籤：Visual Art、Arts, Culture and Entertainment、Libraries, Museums and Galleries、Painting
-
-
----
-### Some breast cancer patients may be safe with less treatment, study suggests
-
-*2026-12-14 18:30｜Lauren Roberts*
-
-A new analysis suggests some patients with early-stage triple-negative breast cancer may not need post-operative immunotherapy. But more research is needed before guidelines change.
-
-標籤：Breast Cancer、Cancer、Medical Research

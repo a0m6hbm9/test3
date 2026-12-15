@@ -16,9 +16,25 @@ BBC Newsnight organised for the two survivors of abuse to meeting and talk in Pa
 ---
 ### Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'
 
-*2026-12-14 19:35*
+*2026-12-15 00:57*
 
 Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia.
+
+
+---
+### Diplomacy and Trump branding collide at G20 summit
+
+*2026-12-14 21:38*
+
+The annual G20 Summit is taking place at the US president’s South Florida golf resort, Trump National Doral Miami.
+
+
+---
+### Social care failings in England enough to make blood boil, says government review
+
+*2026-12-15 00:41*
+
+Interim report from Casey Commission reveals devastating failures in England's care system and calls for radical overhaul.
 
 
 ---
@@ -27,14 +43,6 @@ Speaking to the gathering of world leaders by video link, Putin also blasts West
 *2026-12-14 19:37*
 
 Air Chief Marshall Sir Richard Knighton said there would be "gaps" as old equipment was retired and replacements were not ready to be deployed.
-
-
----
-### Watch: Eamonn Holmes remembered as 'titan of broadcasting' at his funeral
-
-*2026-12-14 18:53*
-
-The TV presenter passed away on 10 December at the age of 67, after a career spanning decades
 
 
 ---
@@ -54,19 +62,27 @@ The firm says it has "identified a security incident" and is contacting affected
 
 
 ---
-### 'No squeamishness' in grooming gangs inquiry, says chairwoman
-
-*2026-12-14 16:37*
-
-Baroness Anne Longfield warns that similar abuse is "still happening now" as the inquiry holds its first hearing.
-
-
----
 ### UK electric vehicle sales target to be cut by government
 
 *2026-12-14 22:02*
 
 New petrol or diesel cars are due to be phased out by 2030 and by 2035 all new cars must be zero emission.
+
+
+---
+### Equality body says it will not take action against Greens over 'Zionism is racism' motion
+
+*2026-12-15 00:47*
+
+The Equality and Human Rights Commission say the party has taken steps to prevent discrimination.
+
+
+---
+### Billionaire Warren Buffett leaves millions for longtime employees
+
+*2026-12-14 23:27*
+
+The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.
 
 
 ---
@@ -78,35 +94,51 @@ If the December and January ceasefires are observed, Ukraine will have a total o
 
 
 ---
-### Israel's new cabinet approves inquiry into 7 October 2023 attack
+### 'Getting Cher is better than Elvis,' organisers say, as Glastonbury grows and stages move
 
-*2026-12-14 16:03*
+*2026-12-15 00:44*
 
-It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.
-
-
----
-### UK must build more data centres to support AI, says ex-PM Blair
-
-*2026-12-14 15:57*
-
-Ex-PM Tony Blair says AI without data centres is like the industrial revolution without coal.
+Organiser Emily Eavis teases line-up additions and improvements to the site after a fallow year.
 
 
 ---
-### Should I ask my family to pay towards Christmas dinner?
+### 'I got a £25 dessert for £2.87' - how to save on Christmas dinner with yellow sticker items
 
-*2026-12-14 00:01*
+*2026-12-15 00:55*
 
-Sharing the cost can ease the financial burden, but asking guests to chip in may feel awkward.
+As shoppers try to drive down the cost of a Christmas dinner, some are turning to discounted yellow sticker items.
 
 
 ---
-### In the absence of answers, rumours swirl over deadly Serbian explosion
+### Will the Nvidia scandal help rival chip makers?
 
-*2026-12-14 17:55*
+*2026-12-15 00:03*
 
-Human error, mechanical failure or state-sponsored sabotage – whatever the story of Prva Iskra may be, it is a defining one.
+With Nvidia's CEO caught in a scandal, can rival chip makers take a bite from its market share?
+
+
+---
+### 'I felt cursed': How vocal struggles shaped SOAK's most personal record
+
+*2026-12-15 01:04*
+
+Following their third album in 2022, serious vocal problems left SOAK feeling "cursed" and delayed their next release by two years.
+
+
+---
+### The Papers: 'Burnham challenges Putin' and 'New war plan'
+
+*2026-12-14 23:23*
+
+Confrontations at the G20 and UK "prepares new war plans" are Tuesday's top stories.
+
+
+---
+### A schoolboy killed a girl, then was declared insane. Her mum is suing for answers
+
+*2026-12-14 23:08*
+
+Aapple Wong is now suing the boy, his parents, school officials and the Malaysian government.
 
 
 ---
@@ -118,22 +150,6 @@ Some Europeans dream of not relying on the US to reach the stars - but that come
 
 
 ---
-### How Man Utd defence has got worse - and a dilemma for January
-
-*2026-12-14 13:07*
-
-Manchester United can't stop conceding goals and it risks costing them their place in the Premier League.
-
-
----
-### Andy contracted HIV from infected blood aged seven – now he's got weeks to live
-
-*2026-12-14 06:21*
-
-The musician and campaigner was given infected blood at a children's hospital when he was aged seven.
-
-
----
 ### Scores killed as earthquake strikes mountainous Chinese region
 
 *2026-12-14 09:19*
@@ -142,11 +158,27 @@ Rescue teams have been working in snowy conditions after a magnitude 5.8 earthqu
 
 
 ---
-### Transport minister defends using Welsh government car 100 times in six months
+### Watch: Eamonn Holmes remembered as 'titan of broadcasting' at his funeral
 
-*2026-12-14 19:04*
+*2026-12-14 18:53*
 
-Plaid Cymru's Mark Hooper previously described private car use as "a massive problem".
+The TV presenter passed away on 10 December at the age of 67, after a career spanning decades
+
+
+---
+### 'No squeamishness' in grooming gangs inquiry, says chairwoman
+
+*2026-12-14 16:37*
+
+Baroness Anne Longfield warns that similar abuse is "still happening now" as the inquiry holds its first hearing.
+
+
+---
+### Israel's new cabinet approves inquiry into 7 October 2023 attack
+
+*2026-12-14 16:03*
+
+It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.
 
 
 ---
@@ -162,15 +194,7 @@ The move is likely to trigger fresh debate about Britain's energy strategy and t
 
 *2026-12-14 22:25*
 
-Naizaya Gaddist will be tried as an adult in a criminal court, while the other two suspects, aged 13 and 15, will face the charges in a family court for the fatal attack.
-
-
----
-### MPs urge home secretary to 'urgently review' Prince Harry's family security
-
-*2026-12-14 01:44*
-
-The group argue the Duke of Sussex's protection should be considered as he is "one of the most recognisable people in the world".
+Naizaya Gaddist will be tried as an adult in criminal court, while the other two suspects, aged 13 and 15, will face charges in family court.
 
 
 ---
@@ -179,14 +203,6 @@ The group argue the Duke of Sussex's protection should be considered as he is "o
 *2026-12-14 16:49*
 
 Illia Bilyk told police a Russian speaker recruited him on Telegram and paid him for spraying graffiti.
-
-
----
-### Thousands dress up as Santa for annual Mexico City race
-
-*2026-12-14 19:31*
-
-Runners were joined by children and pets also dressed in costume for the eighth annual run that took place on Sunday.
 
 
 ---
@@ -214,6 +230,30 @@ Richard Curtis brings the romcom to the natural world.
 
 
 ---
+### A 'weird' and 'chaotic' Premier League - low quality or harder than ever?
+
+*2026-12-14 23:10*
+
+Taking away Premier League leaders Arsenal, England's top-flight has rarely been more unpredictable. But why?
+
+
+---
+### De Zerbi's January dilemma as Tottenham striker problems laid bare
+
+*2026-12-14 23:43*
+
+Tottenham have been linked with signing a striker and calls from fans to bolster the forward line are increasing.
+
+
+---
+### Hull punish Spurs' early errors to extend unbeaten run
+
+*2026-12-14 22:32*
+
+Hull climb to sixth in the Premier League after capitalising on two first-half errors to beat Tottenham 2-0, extending their unbeaten run to five matches. Goalkeeper Antonin Kinsky's 10th-minute own goal was followed by an Oli McBurnie penalty after a Mohammed Kudus handball.
+
+
+---
 ### Fury does not need to fight anymore - Warren
 
 *2026-12-14 19:03*
@@ -222,11 +262,11 @@ Boxing promoter Frank Warren says he does not feel that Tyson Fury needs to figh
 
 
 ---
-### Six-game ban is sad and weird - Springboks' Erasmus
+### Former winners Smith and Cross progress to second round
 
-*2026-12-14 16:25*
+*2026-12-14 23:16*
 
-South Africa head coach Rassie Erasmus says a six-match ban, which means he will not be involved in Springboks' matchdays until next summer, is "sad".
+Former champions Michael Smith and Rob Cross progress to the second round of the PDC World Championship with comfortable victories.
 
 
 ---
@@ -238,16 +278,8 @@ The father of cyclist Fin Tarling, who died in a collision with a van during a r
 
 
 ---
-### PSG rival Arsenal for Nusa - Tuesday's gossip
+### Who has made Troy's Premier League team of the week?
 
-*2026-12-14 21:06*
+*2026-12-14 23:05*
 
-Arsenal will face competition from Paris St-Germain for RB Leipzig's Antonio Nusa, while Victor Osimhen is keen to join Manchester United.
-
-
----
-### The English coaches set to battle the Lionesses in Brazil
-
-*2026-12-14 08:00*
-
-When the Lionesses head to the 2027 Women's World Cup next summer, there will be four Englishwomen hoping to beat them to the title.
+After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?

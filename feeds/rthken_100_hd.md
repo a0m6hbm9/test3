@@ -1,12 +1,262 @@
+### Man dies in head-on crash and fire on Tai Po Road
+
+*2026-12-15 09:06*
+
+added by RTHK
+
+Man dies in head-on crash and fire on Tai Po Road
+
+2026-12-15 HKT 09:06
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881551_1_20261215090700.jpg?w=1200&ssl=1&quality=75" alt="The accident happened on Tai Po Road and left one person dead. File photo: RTHK"></div>
+
+The accident happened on Tai Po Road and left one person dead. File photo: RTHK
+
+Police are investigating a fatal traffic accident in Cheung Sha Wan in which a man died. Officers received a report at about 10.10pm on Monday that a private car reportedly crossed into the opposite lane and collided with a light goods vehicle when approaching Kowloon Reservoir. Both vehicles subsequently caught fire. A 20-year-old male passenger in the private car was trapped inside the car compartment and was certified dead at the scene. The 20-year-old male private car driver sustained a pelvic injury and was sent to Princess Margaret Hospital in a semi-conscious state. The 66-year-old LGV driver sustained no injuries and required no hospital treatment. The private car driver was arrested for dangerous driving causing grievous bodily harm and is being detained for further enquiries.
+
+Edited by Tony Sabine
+
+
+---
+### Brazil mourns 'giant' Amazon activist Chief Raoni
+
+*2026-12-15 08:13*
+
+added by RTHK
+
+Brazil mourns 'giant' Amazon activist Chief Raoni
+
+2026-12-15 HKT 08:13
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881548_1_20261215081325.jpg?w=1200&ssl=1&quality=75" alt="Raoni Metuktire was presented with France’s highest order of merit by French President Emmanuel Macron and Brazil's President Luiz Inacio Lula da Silva in 2024. File photo: Reuters"></div>
+
+Raoni Metuktire was presented with France’s highest order of merit by French President Emmanuel Macron and Brazil's President Luiz Inacio Lula da Silva in 2024. File photo: Reuters
+
+Brazilian President Luiz Inacio Lula da Silva announced three days of national mourning for Brazilian chief Raoni, an iconic and tireless defender of the Amazon rainforest who died on Monday at the age of 94. The leader of the Kayapo people, recognisable by his large wooden lip plate and feather headdress, had suffered from various health problems in recent months. Raoni Metuktire led a half-century battle against the illegal miners and loggers hacking away at the world's biggest rainforest. He was diagnosed with digestive cancer in September. He had been receiving palliative care at his home in the west-central city of Peixoto de Azevedo, near the Amazon village where he lived for decades. On Saturday, he was admitted to the hospital in serious condition, suffering from a lung infection and kidney failure. Writing on X, Lula eulogized Raoni as a "giant" whose "courageous and unwavering spirit lives on." "It lives in the forests that bring life to our planet. In the people who resist the threats of those who seek only profit. And in the struggles of all who care for our future," Lula added, ending the post: "Goodbye, my friend. Goodbye, warrior." Raoni rose to prominence in the 1970s, when he campaigned against a trans-Amazonian highway during Brazil's military dictatorship. He went on to travel the world with British activist-rock star Sting to press for Indigenous rights, securing audiences with presidents, popes and royals. "The world has lost a great defender of the Amazon. I have lost a friend," French President Emmanuel Macron wrote on X, alongside a picture of him embracing the elderly activist. Even as Raoni's health failed in the past year, he continued to speak out on threats to the Amazon. "You non-Indigenous people harbour this destructive mindset of destroying nature and polluting rivers, which is what causes this climate crisis," he said at a gathering of Indigenous people in Brasilia in April. Born in the village of Kapot, in Mato Grosso, Raoni grew up and lived in Metuktire, a remote village where some 400 people now live on protected Indigenous land. He saw a white man for the first time when he was around 20 years old. In 2023, leftist President Luiz Inacio Lula da Silva invited Raoni to join him as he was inaugurated for a third term. The pair ascended the ramp of the presidential palace together. He supported Lula this year in his successful campaign for a fourth term but was critical of Lula's support for a mega oil project near the mouth of the Amazon River. Lula visited the bedridden leader in November, shortly after his election victory. "There is no Brazilian more authentic than our comrade Raoni. He represents the past, he represents the present, and his ideas represent the future of Indigenous peoples in this country," Lula said. In the wake of the meeting, Brazil recognised Raoni's ancestral land, which covers an area almost twice the size of Greater London, as protected Indigenous territory. (AFP)
+
+Edited by Cecil Wong
+
+
+---
+### Belgian police hunt partner of clothes-swap escapee
+
+*2026-12-15 08:06*
+
+added by RTHK
+
+Belgian police hunt partner of clothes-swap escapee
+
+2026-12-15 HKT 08:06
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881521_1_20261215011625.jpg?w=1200&ssl=1&quality=75" alt="Convicted murderer Jessica Lancini escaped during an unsupervised family visit, after swapping clothes with her eldest daughter. File photo: Reuters"></div>
+
+Convicted murderer Jessica Lancini escaped during an unsupervised family visit, after swapping clothes with her eldest daughter. File photo: Reuters
+
+Belgian police on Monday issued a wanted notice with photographs for the partner of a woman who escaped prison by swapping clothes with her teenage daughter. Jessica Lancini, serving a 30-year sentence for killing her ex-husband, made her dramatic getaway from Haren prison in Brussels on December 6. Several dozen tips have been received since an initial international wanted notice was issued on December 7 for the 44-year-old. Police have now named her partner whom she is suspected of fleeing with as 37-year-old Bilel El Arrass, described as having "short greying hair, a slightly receding hairline and a beard." Investigators also released photos of him wearing trainers, khaki trousers and a black jacket. Lancini escaped during an unsupervised family visit, swapping clothes with her eldest daughter before leaving the prison as if she were a visitor. Her partner, who was taking part in the visit, fled with her in an SUV, a Dacia Duster, found later that day in Couvin, southern Belgium. Police suspect the couple fled abroad. In March, Lancini was sentenced by a Belgian court to 30 years in prison for the 2019 murder of her ex-husband, whom she was in the process of divorcing. The conviction became final on December 2 when her appeal to the Court of Cassation was rejected. (AFP)
+
+Edited by Cecil Wong
+
+
+---
+### US judge dismisses case against James Comey
+
+*2026-12-15 08:03*
+
+added by RTHK
+
+US judge dismisses case against James Comey
+
+2026-12-15 HKT 08:03
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881545_1_20261215080332.jpg?w=1200&ssl=1&quality=75" alt="A US federal judge dismissed the US Justice Department's case accusing former FBI Director James Comey of leaking classified information in 2016. File photo: Reuters"></div>
+
+A US federal judge dismissed the US Justice Department's case accusing former FBI Director James Comey of leaking classified information in 2016. File photo: Reuters
+
+A US judge on Monday dismissed charges against former FBI director James Comey for allegedly disclosing classified information, the second criminal case brought against the outspoken critic of President Donald Trump to be tossed out. District Judge Trevor McFadden said federal prosecutors had failed to secure a grand jury indictment of Comey on the charges within the required 10-year statute of limitations. Comey was accused of communicating national defence information in October 2016, when he was the head of the Federal Bureau of Investigation, to a "person not entitled to receive it." The dismissal of the charges is the second failed attempt by the Trump Justice Department to bring Comey to trial. Comey was charged in September 2025 with making false statements to Congress and obstructing a congressional proceeding in what was widely seen as retribution by the Republican president against a political foe. A federal judge threw out the case on the grounds that the US attorney handpicked by Trump who brought the charges had been unlawfully appointed. Comey was indicted again in April of this year, this time for allegedly threatening Trump's life in an Instagram post that showed the numbers "86 47" spelled out in sea shells. The Trump administration's Justice Department has claimed that "86 47" constitutes a threat to the president, "86" meaning to kill and "47" a reference to Trump being the 47th president. Comey has denied threatening the president's life. In his opinion dismissing the case, McFadden, a Trump appointee, said "the executive does not wield unbridled power to prosecute and punish as it pleases." "Criminal law operates against background limits on state action, due process protections for those facing the state's punitive wrath," he said. "They act as a check on executive overreach." However he did not close the door on the government pursuing Comey. "Today's ruling does not bar a grand jury from investigating Comey or a timely indictment against him," the judge said. "The Court simply holds that the current information is a legal nullity and cannot serve as a basis for prosecuting Comey." Since returning to the White House, Trump has taken a number of punitive measures against his perceived enemies, purging government officials deemed to be disloyal, targeting law firms involved in past cases against him and pulling federal funding from universities. (AFP)
+
+Edited by Cecil Wong
+
+
+---
+### Manchester City lawyer 'confident' in financial appeal
+
+*2026-12-15 07:45*
+
+added by RTHK
+
+Manchester City lawyer 'confident' in financial appeal
+
+2026-12-15 HKT 07:45
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881541_1_20261215071118.jpg?w=1200&ssl=1&quality=75" alt="City denies wrongdoing and argues the commission's ruling contains material errors. File photo: Reuters"></div>
+
+City denies wrongdoing and argues the commission's ruling contains material errors. File photo: Reuters
+
+Manchester City lawyer David Pannick said Monday he was "confident" at the start of the club's appeal against the verdict that it had committed multiple breaches of Premier League financial rules. The Premier League announced in September that the 10-time English champions had been found guilty of more than 100 charges following years of speculation over City's financial affairs. Pannick said "I'm always confident", as he and other legal representatives of the club and the Premier League arrived at the International Dispute Resolution Centre in London. UAE-owned City were found to have arranged "sham" deals to artificially inflate revenues, and reduce costs, by more than £900 million over a nine-year period, with the aim of circumventing spending rules. The findings are damning for senior City executives, including chairman Khaldoon Al Mubarak and chief executive Ferran Soriano, who the commission believes were fully aware of a "disguised funding scheme" that enabled City to inflate their sponsorship revenue. City, currently second in the Premier League, deny any wrongdoing and the club is understood to believe it will win its appeal, which it lodged on October 1 – two days after the commission's guilty verdict was published. Under Premier League rules, the hearing can last no more than five days and must be heard in one block, with a decision to be communicated to all parties within 30 days of the final day of the hearing. City manager Enzo Maresca told reporters on Monday that dwelling on the club's appeal was a "waste of energy", stressing that the ongoing case had not affected his players despite their recent poor run of results. Maresca's men, who have won just two of their past 12 matches, host third-tier Bradford in the League Cup quarter-finals on Tuesday. City are the holders after beating Arsenal in last season's final. "Until two days ago, I was thinking about Chelsea (a 3-3 draw on Saturday)," said Maresca. "Now I am thinking tomorrow, then Hull City. "It is something that thinking about (the appeal) would be a waste of energy. I don't have any idea. I don't know." Former Chelsea boss Maresca, who replaced Pep Guardiola at the Etihad Stadium, said he did not ask about the financial misconduct charges when he was appointed in June. Asked why, he added: "At that moment, I didn't think it was a problem. After, yes, but not then. "I was not focused on that, I was just focused on how to rebuild a new cycle, a winning cycle. "When you just change the manager and 50 percent of the squad, there is a rebuild. I was focused on how we can rebuild a winning cycle, not about the noise and the problems around the club." The independent commission found shortfalls in sponsorship revenue at City were plugged by Abu Dhabi United Group, which at the time was the club's ultimate holding company, controlled by owner Sheikh Mansour. The commission found, however, there was "no direct evidence" that owner Sheikh Mansour was aware of the scheme. City contend no deals were subsidised by funding from its owners and were instead part-funded by the Abu Dhabi government and that all payments to the club in question were therefore permissible under Premier League rules. A decision is expected early next year. If City lose their appeal, they could face severe punishment, to be determined at a separate hearing by the original commission. A wide variety of sanctions are available under Premier League rules, including expulsion from the English top flight, a huge points deduction that would effectively relegate City, and a fine. (AFP)
+
+Edited by Cecil Wong
+
+
+---
+### Kinsky howler condemns Spurs to defeat at Hull
+
+*2026-12-15 07:43*
+
+added by RTHK
+
+Kinsky howler condemns Spurs to defeat at Hull
+
+2026-12-15 HKT 07:43
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881537_1_20261215062634.jpg?w=1200&ssl=1&quality=75" alt="An error from Tottenham Hotspur goalkeeper Antonin Kinsky gave Hull an early lead at the MKM Stadium. Photo: Reuters"></div>
+
+An error from Tottenham Hotspur goalkeeper Antonin Kinsky gave Hull an early lead at the MKM Stadium. Photo: Reuters
+
+Tottenham crashed to a 2-0 defeat at Hull on Monday after an embarrassing blunder by goalkeeper Antonin Kinsky paved the way for their first loss in five matches. Roberto De Zerbi's side were stunned by Kinsky's costly mistake early in the first half at the MKM Stadium. He allowed Matt Crooks's cross-shot to squirm into the net for a woeful own goal. Oli McBurnie's penalty deservedly doubled Hull's lead before the break. That was more than enough to end Tottenham's recent unbeaten run, leaving them languishing in 12th place in the Premier League. Tottenham's failure to build on last weekend's 1-1 draw with leaders Arsenal in the north London derby was typical of their inconsistent season, which features five wins, five draws and five defeats in the top flight. Perhaps it was no surprise that they folded so tamely on their visit to Humberside, where Hull are one of three sides, along with Arsenal and Leeds, yet to lose at home in the Premier League this season. The Tigers, winners of four of their last five matches, have made a superb start to their first season among English football's elite since 2017. Sergej Jakirovic's team sit in sixth place – an unthinkable prospect when they were written off as relegation certainties following last season's Championship play-off final win against Middlesbrough. Tottenham defender Tosin Adarabioyo threatened an early opener when he rose highest to send a header just wide. But Kinsky curtailed Tottenham's bright start with his 10th-minute blunder. He started his own downfall with a woeful clearance that allowed Hull to attack. There still should have been no problem for Kinsky when Crooks cut the ball back towards the near post, but instead of making a routine save, the Czech somehow allowed it to deflect off himself and into the net. It was another nightmare moment for Kinsky, who was infamously substituted after just 17 minutes following a pair of errors that led to goals in Tottenham's Champions League defeat against Atletico Madrid last season. Tottenham had gone 51 games in all competitions, dating back to November 2024, without winning after conceding the first goal – they never looked like ending that futile streak. Kinsky saved Regan Slater's well-struck effort moments later, but he had to pick the ball out of the net again in the 21st minute. Once again Tottenham were guilty of a self-inflicted wound as Mohammed Kudus needlessly handled at a Hull corner, conceding a penalty that McBurnie converted with ease for his fifth goal in four games. Tottenham failed to muster a single shot on target in the first half. Hull suffered a blow early in the second period when McBurnie was forced off following a heavy collision. But although Tottenham had more possession after the interval, they rarely looked like getting back in the match. In a rare moment of menace from the north Londoners, James Maddison picked out Dominic Solanke inside the Hull area for a low drive that brought a good stop from Konstantinos Tzolakis. Tottenham were powerless to prevent Hull seeing out the victory with ease, underlining the contrasting fortunes of the clubs this season. (AFP)
+
+Edited by Cecil Wong
+
+
+---
+### French PM survives new no-confidence votes over budget
+
+*2026-12-15 07:41*
+
+French Prime Minister Sébastien Lecornu on Monday survived four no-confidence votes with backing from the far rig...
+
+added by RTHK
+
+French PM survives new no-confidence votes over budget
+
+2026-12-15 HKT 07:41
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881525_2_20261215074115.jpg?w=1200&ssl=1&quality=75" alt="Sebastien Lecornu survived four no-confidence votes over his use of special constitutional powers to ram through the budget without a vote in parliament. Photo: Reuters"></div>
+
+Sebastien Lecornu survived four no-confidence votes over his use of special constitutional powers to ram through the budget without a vote in parliament. Photo: Reuters
+
+French Prime Minister Sébastien Lecornu on Monday survived four no-confidence votes with backing from the far right as he seeks to force a 2027 budget through a hung parliament by year-end. Lecornu is under intense pressure to pass his spending plan before the Christmas holidays starting at the end of the week, ahead of a high-stakes presidential election next year to replace centrist President Emmanuel Macron. Since last week, he has resorted to using a constitutional power to force it through parliament without a vote. Lecornu is having to invoke Article 49.3 of the constitution for all its segments, exposing himself to no-confidence motions to topple his government at every turn. He survived two such votes on Friday after making a concession to the far-right National Rally (RN) party of presidential front-runner Marine Le Pen, who has said her party preferred "a bad budget that we can change as soon as we take office" over "no budget at all." Lecornu emerged unscathed from another four votes on Monday, meaning approval for the income sections of the social security budget and state budget bills. The RN had said it would not oppose the government in Monday's four votes – in return for a tax exemption on pensions. Le Pen said on Sunday she wanted to avoid obstructing a spending plan, as "the onset of a financial crisis in France would have absolutely cataclysmic consequences." International investors are increasingly concerned about French public debt, which stands at around 120 percent of GDP – one of the highest levels in the eurozone and far above the European Union limit of 60 percent. The country has in recent months also faced nationwide protests denouncing the surging cost of living and demanding higher spending on education. Lecornu on Monday again used the constitutional tool to muscle through the expenses sections of the social security budget and state budget bills. Left-wing lawmakers are expected to again respond with a barrage of no-confidence motions, which are due to be debated on Wednesday morning but cannot pass without far-right support. Macron called snap legislative elections in 2024 in a bid to stem the advance of the far right. But the move backfired, leading the RN to become the largest single party in the lower chamber and him to lose his parliamentary majority. (AFP)
+
+Edited by Cecil Wong
+
+
+---
+### DPRK to revise nuclear buildup plans amid 'threats'
+
+*2026-12-15 07:33*
+
+The Democratic People's Republic of Korea plans to revise its nuclear buildup goals in response to growing military...
+
+added by RTHK
+
+DPRK to revise nuclear buildup plans amid 'threats'
+
+2026-12-15 HKT 07:33
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881544_1_20261215073359.jpg?w=1200&ssl=1&quality=75" alt="Pyongyang said it is resetting its nuclear defence posture in response to growing military threats from the US, South Korea and Japan. File photo: KCNA via Reuters"></div>
+
+Pyongyang said it is resetting its nuclear defence posture in response to growing military threats from the US, South Korea and Japan. File photo: KCNA via Reuters
+
+The Democratic People's Republic of Korea plans to revise its nuclear buildup goals in response to growing military threats from the US, South Korea and Japan, state media KCNA reported on Tuesday, citing a ruling party official who warned that Japan had made itself a target. Kim Jong Sik, a senior Workers' Party official, said additional measures to strengthen nuclear forces would be proposed at a year-end party meeting, following leader Kim Jong Un's visit to a major nuclear weapons base on Monday. He singled out Japan, saying it had made its territory an "important target" for the DPRK, without elaborating. The warning follows Kim Jong Sik's statement on Saturday condemning Japan's deployment of Type-25 high-speed glide projectiles in Hokkaido, which he said would prompt Pyongyang to designate Japanese military sites as targets for its strategic weapons. The official said on Tuesday that recent US-South Korea nuclear consultations had also accelerated Pyongyang's nuclear activities, warning that its enemies would witness "unimaginable radical change." Some nuclear buildup plans would be revised in response to evolving security threats, he said, describing the country's nuclear expansion as "irreversible and unchangeable." Kim Jong Un's visit coincided with the completion of a year-long nuclear sector inspection, during which he reviewed nuclear combat forces, emergency combat units and nuclear arsenal management systems. The statement cited nuclear scientist Kang Kyong Ho as dismissing assessments by International Atomic Energy Agency chief Rafael Grossi about Pyongyang's nuclear capabilities. Grossi said at a Washington security forum last week that The DPRK's nuclear arsenal was approaching 100 weapons and that it could conduct a seventh nuclear test at any time, citing a restored tunnel at its Punggye-ri test site. "The outside world doesn't know about us," Kang was quoted as saying, citing insufficient information behind foreign assessments. (Reuters)
+
+Edited by Cecil Wong
+
+
+---
+### Teen in Jacky Liang murder to be tried as adult
+
+*2026-12-15 07:19*
+
+added by RTHK
+
+Teen in Jacky Liang murder to be tried as adult
+
+2026-12-15 HKT 07:19
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881529_1_20261215051003.jpg?w=1200&ssl=1&quality=75" alt="The case of chef Jacky Liang has prompted angry protests across the US. Photo: Reuters"></div>
+
+The case of chef Jacky Liang has prompted angry protests across the US. Photo: Reuters
+
+Jamie Clarke reports
+
+The 17-year-old charged with the murder of Chinese immigrant chef "Jacky" Liang Jiecai on a New York City subway pleaded not guilty in a Brooklyn courtroom on Monday, court filings showed, following a killing that prompted national outrage and calls for harsher juvenile justice laws. Naizaya Gaddist will be tried as an adult after being indicted last week on second-degree murder and manslaughter charges, a judge ruled on Monday, rejecting a request by the defence to move his case to family court. If convicted, he faces a possible sentence of life in prison. Justice Craig Walker, who had leeway to move the case to family court, decided to keep it in criminal court after watching a video recording of the attack during the hearing and citing Liang's significant physical injuries. “Mr Liang has lost his life. It does not get any more serious than that,” said the judge. Video footage captured Liang being brutally beaten in a Brooklyn subway station on November 25, the night before the Thanksgiving holiday. He died from his injuries on December 4. Gaddist led the chase after Liang jumped off the train at the station and slammed him onto the concrete platform, according to prosecutors. "Mr Gaddist was not part, he was a primary antagonist in this vicious murder," Senior Assistant District Attorney Robert Schwartz said. Gaddist appeared in court with bushy hair, wearing a white shirt buttoned all the way up. He kept his head down and did not speak. The two other teenagers charged in the attack, aged 13 and 15, are being tried in family court due to their age. The 13-year-old boy, who was 12 at the time of the attack, faces a maximum of 18 months in detention if convicted under New York law, which critics say is too lenient. The 15-year-old girl is not charged with taking part in the fatal beating, but prosecutors contend she helped fuel the initial confrontation on the train. Gaddist's indictment is "an important step toward justice for Mr Liang’s loved ones and community," Brooklyn District Attorney Eric Gonzalez said in a statement, adding that the attack "sent shockwaves across the city and beyond." Later on Monday, a Brooklyn family court judge declined to order the immediate release of the 15-year-old girl but indicated that she could be released if her home state of Connecticut provided appropriate child services for her. Lawyer Robert Marinelli, who represents the girl, insisted at the hearing that she did not beat Liang and asked the judge to release her from custody. "She's locked up for doing nothing," he said in the courtroom. The judge ruled that the identities of the 13-year-old and 15-year-old suspects should not be disclosed by the press. Protesters took to the streets in dozens of US cities over the weekend in solidarity with Liang and his family. Outside the courthouse on Monday, dozens of mostly Asian American protesters chanted "All lives matter" and "Justice for Jacky, justice for all." (Reuters)
+
+Edited by Cecil Wong
+
+
+---
+### Western leaders slam Putin over Ukraine at G20
+
+*2026-12-15 07:09*
+
+added by RTHK
+
+Western leaders slam Putin over Ukraine at G20
+
+2026-12-15 HKT 07:09
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881540_1_20261215070910.jpg?w=1200&ssl=1&quality=75" alt="Putin told the G20 summit via video link that Russia did not invade Ukraine, but was seeking to respect the rights of people to exercise their right of self-determination. Photo: AFP"></div>
+
+Putin told the G20 summit via video link that Russia did not invade Ukraine, but was seeking to respect the rights of people to exercise their right of self-determination. Photo: AFP
+
+Western leaders pressed Russian President Vladimir Putin to end his war in Ukraine at Donald Trump's sprawling Florida golf club on Monday, highlighting divisions with the US president over the nearly five-year-old conflict after he invited Putin to the Group of 20 summit but excluded Ukraine's leader. British Prime Minister Andy Burnham led the criticism at the start of the two-day gathering, placing responsibility for ending the war squarely on Putin, in contrast to Trump's frequent suggestions that Ukrainian President Volodymyr Zelensky must do more to secure peace. "There is one person who could end the killing now and bring about a permanent ceasefire, and that is President Putin," said Burnham, whose country will take over the G20's rotating presidency from the US in 2027. Others including German Chancellor Friedrich Merz, French President Emmanuel Macron, Italian Prime Minister Giorgia Meloni and Canadian Prime Minister Mark Carney echoed Burnham's call at the summit, where trade and artificial intelligence were also on the agenda. "How many soldiers from Russia do you intend to sacrifice for this senseless war?" Merz asked directly of Russian Foreign Minister Sergei Lavrov, who was attending the summit in Putin's place. Putin, who did not attend in person, delivered remarks via video link, denying that the war was an illegal invasion. The Russian leader told the summit that "it is not about an invasion of Ukraine by Russian troops, but the need to respect the legitimate rights of people to exercise their rights of self-determination." Speaking with reporters after signing a trade deal with Vietnam, Trump said he hoped a Christmas armistice could lead to a permanent ceasefire, while again saying Ukraine had as much responsibility to end the war as Russia. "Well, it takes two to tango.... You have to get President Zelensky also. He has to work on it also," Trump said. Trump has said Zelensky was not invited because his country is not a member of the G20, unlike Russia. But the US invited leaders from more than a dozen countries that are not current G20 members, while excluding South Africa, the largest economy in Africa and a founding member of the grouping. Breaking with tradition, Trump also declined to invite the leaders of the International Monetary Fund and World Bank as he sought to narrow the summit's focus to pro-growth policies and deregulation. During Monday's opening meeting, several leaders also warned of the dangers of artificial intelligence – with most avoiding Trump's preferred term "super intelligence" – and called for stronger guardrails, in contrast to Trump's more laissez-faire approach. Politically weakened after his Republicans lost their congressional majorities in last month's midterm elections, Trump is seeking a diplomatic boost through trade agreements and talks with President Xi Jinping, despite continuing tensions over US tariff policies. Trump is also due to meet Indian Prime Minister Narendra Modi and Turkish President Recep Tayyip Erdogan. Trump signed separate trade deals with Vietnam and India. Trump said the Vietnam deal would eliminate tariffs on almost all US exports to that country, remove other trade barriers and strengthen intellectual property protections. Vietnamese firms also agreed to buy more than US$2.6 billion in US agricultural goods, he said. The trade deal with India aims to more than double the annual bilateral trade between the two countries, seeking to reach US$500 billion by 2030. Trump said on Monday that the US and Türkiye were discussing the sale of more than 100 F-35 fighter jets after Ankara agreed to get rid of its Russian-made S-400 missile defense system, whose purchase in 2019 triggered US sanctions and Türkiye’s removal from the F-35 programme. (Reuters/AFP)
+
+Edited by Cecil Wong
+
+
+---
+### Xi calls for unfettered trade at G20 summit
+
+*2026-12-15 06:48*
+
+added by RTHK
+
+Xi calls for unfettered trade at G20 summit
+
+2026-12-15 HKT 06:48
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881528_2_20261215064848.jpg?w=1200&ssl=1&quality=75" alt="President Xi Jinping told world leaders at the G20 gathering in Miami that unfettered trade, not protectionism, is the key to a healthy global economy. Photo: Xinhua"></div>
+
+President Xi Jinping told world leaders at the G20 gathering in Miami that unfettered trade, not protectionism, is the key to a healthy global economy. Photo: Xinhua
+
+Jamie Clarke reports
+
+President Xi Jinping said on Monday the way to address trade imbalances was through greater cooperation, not new restrictions, sharply contrasting with US President Donald Trump's defence of tariffs as a driver of investment and growth at the G20 summit. Xi's remarks at an opening session of the G20 leaders summit immediately followed Trump's opening remarks extolling his tariff campaign as driving new investment and growth in the United States. "Protectionism cannot protect or nurture new industries or new jobs, nor can it make any of us more competitive. Unfettered trade is critical to the metabolism of a healthy global economy," Xi said. "The right way to address trade imbalance is not to impose restrictions on trade flows, but to expand cooperation and promote the upward balance of trade," Xi added. He also called for countries to work together "to keep industrial supply chains stable and unimpeded." Xi said that China's growth was being driven by innovation and would provide the world with more investment, market and cooperation opportunities. Noting that China is committed to realising the great rejuvenation of the Chinese nation, and that other G20 members also have their own development blueprints, Xi said these can be aligned and are compatible with each other, enabling all to succeed together through mutually beneficial cooperation. Xi added that China will "always be a long-term, reliable cooperation partner for all countries" and that it would keep making positive contributions to the development and prosperity of the world. Trump preceded Xi's remarks by saying that his economic agenda was driving strong growth into the US through tax cuts, deregulation and tariffs. He cited trillions of US dollars of new manufacturing investments, including a major new chip plant being built in Arizona. "The tariffs are rewarding businesses because when you build in the United States, there's no tariff," Trump told leaders. "So as soon as your plant opens and you start selling that product, there is no tariff. But if you don't build in the United States, as other countries have practiced over the years, as you know, then there's a penalty." Trump and Xi are due to discuss a potential extension of a year-old US-China trade truce on Tuesday during a bilateral meeting as the two-day G20 summit wraps up. The truce, due to expire on January 10, has capped Trump's second-term tariffs on Chinese imports at 20 percent and provided a measure of stability in the trade relationship, restoring some flows of Chinese rare earths that were suspended last year amid tit-for-tat escalation. Trump mentioned a potential new deal with Xi for US crude oil to be sold to China for refining there, but he did not specify where the resulting products would be sold. He said that the US and China would be cooperating on refineries, calling it a "tremendous deal for both countries." US sanctions have limited the availability of crude oil from Iran and Russia to Chinese refiners, which have traditionally been among those countries' biggest oil customers. (Agencies)
+
+Edited by Cecil Wong
+
+
+---
+### Wall Street falls as AI worries persist
+
+*2026-12-15 06:31*
+
+added by RTHK
+
+Wall Street falls as AI worries persist
+
+2026-12-15 HKT 06:31
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881533_1_20261215055502.jpg?w=1200&ssl=1&quality=75" alt="The main indexes on Wall Street started the day well but ended down by more than one percent. File photo: Reuters"></div>
+
+The main indexes on Wall Street started the day well but ended down by more than one percent. File photo: Reuters
+
+All three major US stock indexes fell more than 1 percent on Monday, led by declines in technology and other AI-linked shares still under pressure after last week's selloff. Nvidia and other chipmakers were among the hardest hit. An index of chipmakers dropped 3.1 percent, while technology fell 2 percent, leading declines among S&P 500 sectors. Shares of Nvidia fell 3.1 percent and were the S&P 500's biggest drag, as doubts over the company's export controls persisted. Last week, Nvidia flagged AI financing risks for the first time in a delayed filing. Also, Nvidia-backed Nscale said it was pausing the construction of its West Virginia data center due to a funding crunch, feeding worries about AI spending. Stocks turned lower after rising early in the session. "This is a really nervous market, unable to create any momentum because of just the sheer importance of the AI trade and AI buildout," said Jake Dollarhide, chief executive officer of Longbow Asset Management in Tulsa, Oklahoma. With issues surrounding Nvidia and its CEO, Wall Street's "lead actor has been in effect suspended from this market," Dollarhide said, adding: "I don't know if we're going to get a Santa rally this year." The Dow Jones Industrial Average fell 494.33 points, or 1 percent, to 48,499.55, the S&P 500 lost 81.59 points, or 1.2 percent, to 6,984.58 and the Nasdaq Composite lost 279.21 points, or 1.2 percent, to 23,308.75. Known as the Santa Claus rally, the combined last five trading days of December and first two days of January have delivered an average gain of 1.3 percent since 1950, according to Stock Trader's Almanac. But the Santa Claus rally in recent years has not been generous, with the seven-day period since 2010 delivering an average gain of just 0.3 percent. "I wouldn't view this selloff as the end of the bull market, but rather a repositioning by investors for the next leg of the bull market and elimination of some concentration risk, taking some profits," said Oliver Pursche, senior vice president for Wealthspire Advisors in Westport, Connecticut. Bucking the day's trend, Anthropic shares rose 1.3 percent after it received largely bullish ratings from Morgan Stanley and Jefferies as its post-IPO quiet period ended. Among other decliners were shares of Bristol Myers Squibb , which dropped 8.4 percent after its experimental blood thinner failed a late-stage trial. After the closing bell, shares of Oracle rose 2.6 percent after it reported quarterly results and gave an upbeat revenue outlook. Investors may also be keen to see quarterly results from Micron, also due this week. (Reuters)
+
+Edited by Cecil Wong
+
+
+---
 ### Rescuers race to reach 57 trapped in India mine
 
 *2026-12-14 22:42*
+
+added by RTHK
 
 Rescuers race to reach 57 trapped in India mine
 
 2026-12-14 HKT 22:42
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881505_1_20261214224235.jpg&q=75" alt="Relatives of trapped coal miners react as they wait for updates. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881505_1_20261214224235.jpg?w=1200&ssl=1&quality=75" alt="Relatives of trapped coal miners react as they wait for updates. Photo: Reuters"></div>
 
 Relatives of trapped coal miners react as they wait for updates. Photo: Reuters
 
@@ -18,11 +268,13 @@ Rescuers in India navigated a maze of tunnels filled with toxic methane gas on M
 
 *2026-12-14 21:30*
 
+added by RTHK
+
 LCSD vows accountability after venue death
 
 2026-12-14 HKT 21:30
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881496_1_20261214204650.jpg&q=75" alt="Leisure and Cultural Services Department Director Manda Chan offered her deepest condolences to the deceased’s family. Photo: RTHK"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881496_1_20261214204650.jpg?w=1200&ssl=1&quality=75" alt="Leisure and Cultural Services Department Director Manda Chan offered her deepest condolences to the deceased’s family. Photo: RTHK"></div>
 
 Leisure and Cultural Services Department Director Manda Chan offered her deepest condolences to the deceased’s family. Photo: RTHK
 
@@ -34,11 +286,13 @@ The Leisure and Cultural Services Department (LCSD) on Monday said it will not o
 
 *2026-12-14 20:52*
 
+added by RTHK
+
 EU sanctions Iran Guards over fridge hacks
 
 2026-12-14 HKT 20:52
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881497_1_20261214205300.jpg&q=75" alt="Hackers crippled refrigeration systems across Europe in October, with 700 supermarkets in France alone going offline. File photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881497_1_20261214205300.jpg?w=1200&ssl=1&quality=75" alt="Hackers crippled refrigeration systems across Europe in October, with 700 supermarkets in France alone going offline. File photo: Reuters"></div>
 
 Hackers crippled refrigeration systems across Europe in October, with 700 supermarkets in France alone going offline. File photo: Reuters
 
@@ -51,6 +305,8 @@ The EU on Monday imposed sanctions on a cyber unit run by Iran's Revolutionary G
 *2026-12-14 20:32*
 
 Top stories for Monday, Dec 14, 2026 &l...
+
+added by RTHK
 
 Evening News on TV32 - Dec 14
 
@@ -66,11 +322,13 @@ Top stories for Monday, Dec 14, 2026
 
 *2026-12-14 17:12*
 
+added by RTHK
+
 HK, mainland markets hop up amid wait for summit talks
 
 2026-12-14 HKT 17:12
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881465_1_20261214162351.jpg&q=75" alt="The Hang Seng Index ended 104 points, or 0.5 percent, to 22,332 in Hong Kong on Monday. File photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881465_1_20261214162351.jpg?w=1200&ssl=1&quality=75" alt="The Hang Seng Index ended 104 points, or 0.5 percent, to 22,332 in Hong Kong on Monday. File photo: Reuters"></div>
 
 The Hang Seng Index ended 104 points, or 0.5 percent, to 22,332 in Hong Kong on Monday. File photo: Reuters
 
@@ -84,11 +342,13 @@ Edited by Tony Sabine
 
 *2026-12-14 17:06*
 
+added by RTHK
+
 November surge helps visitor numbers surge past 2025
 
 2026-12-14 HKT 17:06
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881469_1_20261214162334.jpg&q=75" alt="The Tourism Board said cumulative visitor arrivals for the first 11 months of the year reached nearly 50.5 million. File photo: RTHK"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881469_1_20261214162334.jpg?w=1200&ssl=1&quality=75" alt="The Tourism Board said cumulative visitor arrivals for the first 11 months of the year reached nearly 50.5 million. File photo: RTHK"></div>
 
 The Tourism Board said cumulative visitor arrivals for the first 11 months of the year reached nearly 50.5 million. File photo: RTHK
 
@@ -102,11 +362,13 @@ Edited by Tony Sabine
 
 *2026-12-14 16:49*
 
+added by RTHK
+
 UK accuses Russia of cyberattack on energy sector
 
 2026-12-14 HKT 16:49
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881472_1_20261214164941.jpg&q=75" alt="British PM Andy Burnham says his government was 'almost certain' Russia's security services launched cyber attacks on the UK energy sector. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881472_1_20261214164941.jpg?w=1200&ssl=1&quality=75" alt="British PM Andy Burnham says his government was 'almost certain' Russia's security services launched cyber attacks on the UK energy sector. Photo: Reuters"></div>
 
 British PM Andy Burnham says his government was 'almost certain' Russia's security services launched cyber attacks on the UK energy sector. Photo: Reuters
 
@@ -120,11 +382,13 @@ Edited by Tony Sabine
 
 *2026-12-14 16:44*
 
+added by RTHK
+
 Three injured in Tsuen Wan food facility blast
 
 2026-12-14 HKT 16:44
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881470_1_20261214163504.jpg&q=75" alt="Preliminary investigations suggest that someone was cooking on an induction cooker, which triggered the blaze. File photo: RTHK"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881470_1_20261214163504.jpg?w=1200&ssl=1&quality=75" alt="Preliminary investigations suggest that someone was cooking on an induction cooker, which triggered the blaze. File photo: RTHK"></div>
 
 Preliminary investigations suggest that someone was cooking on an induction cooker, which triggered the blaze. File photo: RTHK
 
@@ -140,11 +404,13 @@ Edited by Tony Sabine
 
 *2026-12-14 16:03*
 
+added by RTHK
+
 National academy vows full support for HK's I&T push
 
 2026-12-14 HKT 16:03
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881449_1_20261214133902.jpg&q=75" alt="Zhang Yuzhuo says seven Chinese Academy of Engineering academicians are already based in Hong Kong. Photo: RTHK"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881449_1_20261214133902.jpg?w=1200&ssl=1&quality=75" alt="Zhang Yuzhuo says seven Chinese Academy of Engineering academicians are already based in Hong Kong. Photo: RTHK"></div>
 
 Zhang Yuzhuo says seven Chinese Academy of Engineering academicians are already based in Hong Kong. Photo: RTHK
 
@@ -158,11 +424,13 @@ Edited by Tony Sabine
 
 *2026-12-14 15:16*
 
+added by RTHK
+
 Officials urged to think out of box to deliver for HK
 
 2026-12-14 HKT 15:16
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881451_1_20261214151606.jpg&q=75" alt="John Lee says more than 1,000 civil servants attended the two-and-a-half-hour long seminar on Monday. Photo: RTHK"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881451_1_20261214151606.jpg?w=1200&ssl=1&quality=75" alt="John Lee says more than 1,000 civil servants attended the two-and-a-half-hour long seminar on Monday. Photo: RTHK"></div>
 
 John Lee says more than 1,000 civil servants attended the two-and-a-half-hour long seminar on Monday. Photo: RTHK
 
@@ -174,9 +442,13 @@ Chief Executive John Lee on Monday called on Hong Kong officials to step out of 
 
 *2026-12-14 14:56*
 
+added by RTHK
+
 Meta hit by outage for WhatsApp, Facebook, Instagram
 
 2026-12-14 HKT 14:56
+
+Lawmaker Duncan Chiu speaks to Hailey Yip
 
 Some global users of Instagram, WhatsApp and other platforms run by US tech giant Meta reported service outages on Monday. The DownDetector website, which tracks reports of outages, showed a surge in users unable to access Instagram from around noon Hong Kong time on Monday. More than 32,900 users had reported problems with Instagram as of 11.36pm Eastern time on Sunday, according to Downdetector, which tracks outages by collecting status reports from several sources, including user-submitted errors. DownDetector logs for WhatsApp, Facebook and AI agent tool Muse showed a similar pattern, although outage reports for those networks appeared to have peaked. The company's site that displays the status of Meta business products said three tools – WhatsApp Business Platform, Facebook Ads Manager and Marketing application programming interface – were experiencing "high disruptions" but all others had "no known issues". "We're working to get things back to normal as quickly as possible and we apologise for any inconvenience," a Meta spokesperson told BBC. (Agencies)
 
@@ -188,11 +460,13 @@ Edited by Altis Wong
 
 *2026-12-14 13:40*
 
+added by RTHK
+
 Two killed, 48 trapped in Indian coal mine blast
 
 2026-12-14 HKT 13:40
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881448_1_20261214133005.jpg&q=75" alt="Relatives await news of their loved ones outside the Chinakuri No. 3 Colliery near Asansol in West Bengal. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881448_1_20261214133005.jpg?w=1200&ssl=1&quality=75" alt="Relatives await news of their loved ones outside the Chinakuri No. 3 Colliery near Asansol in West Bengal. Photo: Reuters"></div>
 
 Relatives await news of their loved ones outside the Chinakuri No. 3 Colliery near Asansol in West Bengal. Photo: Reuters
 
@@ -206,11 +480,13 @@ Edited by Tony Sabine
 
 *2026-12-14 13:32*
 
+added by RTHK
+
 Muslim-majority nations slam latest deadly Gaza strike
 
 2026-12-14 HKT 13:32
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881446_1_20261214130728.jpg&q=75" alt="A child mourns the killing of a local basketball player in an Israeli airstrike on the Maghazi refugee camp in Gaza Strip. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881446_1_20261214130728.jpg?w=1200&ssl=1&quality=75" alt="A child mourns the killing of a local basketball player in an Israeli airstrike on the Maghazi refugee camp in Gaza Strip. Photo: Reuters"></div>
 
 A child mourns the killing of a local basketball player in an Israeli airstrike on the Maghazi refugee camp in Gaza Strip. Photo: Reuters
 
@@ -224,11 +500,13 @@ Edited by Tony Sabine
 
 *2026-12-14 13:23*
 
+added by RTHK
+
 Follow party lead on self-improvement, officials urged
 
 2026-12-14 HKT 13:23
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881434_2_20261214112336.jpg&q=75" alt="Liaison office director Zhou Ji says the seminar shows Beijing's support and care for the SAR. Photo: RTHK"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881434_2_20261214112336.jpg?w=1200&ssl=1&quality=75" alt="Liaison office director Zhou Ji says the seminar shows Beijing's support and care for the SAR. Photo: RTHK"></div>
 
 Liaison office director Zhou Ji says the seminar shows Beijing's support and care for the SAR. Photo: RTHK
 
@@ -244,11 +522,13 @@ Edited by Tony Sabine
 
 A member of the central government’s publicity delegation on Monday said the key to maintaining the long-term pros...
 
+added by RTHK
+
 Fifth Plenary Session of great significance: official
 
 2026-12-14 HKT 12:35
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881438_1_20261214115501.jpg&q=75" alt="Xie Chuntao highlighted the importance and urgency of full and rigorous Party self-governance. Photo: RTHK"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881438_1_20261214115501.jpg?w=1200&ssl=1&quality=75" alt="Xie Chuntao highlighted the importance and urgency of full and rigorous Party self-governance. Photo: RTHK"></div>
 
 Xie Chuntao highlighted the importance and urgency of full and rigorous Party self-governance. Photo: RTHK
 
@@ -261,6 +541,8 @@ Edited by Tony Sabine
 ### Nancy Ip reappointed as HKUST president
 
 *2026-12-14 12:20*
+
+added by RTHK
 
 Nancy Ip reappointed as HKUST president
 
@@ -276,11 +558,13 @@ Edited by Tony Sabine
 
 *2026-12-14 11:55*
 
+added by RTHK
+
 Death spurs call for stricter checks at LCSD venues
 
 2026-12-14 HKT 11:55
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881432_1_20261214111649.jpg&q=75" alt="Vincent Cheng says the LCSD could also get venue managers to carry out checks before facilities are closed to the public every day. Photo: RTHK"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881432_1_20261214111649.jpg?w=1200&ssl=1&quality=75" alt="Vincent Cheng says the LCSD could also get venue managers to carry out checks before facilities are closed to the public every day. Photo: RTHK"></div>
 
 Vincent Cheng says the LCSD could also get venue managers to carry out checks before facilities are closed to the public every day. Photo: RTHK
 
@@ -294,11 +578,13 @@ Edited by Tony Sabine
 
 *2026-12-14 11:48｜Tony Sabine*
 
+added by RTHK
+
 Xi calls for dialogue in solving China-EU trade issues
 
 2026-12-14 HKT 11:48
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881435_2_20261214114850.jpg&q=75" alt="President Xi Jinping said China is willing to share development opportunities with the EU and achieve a dynamic balance in trade. Photo: Xinhua"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881435_2_20261214114850.jpg?w=1200&ssl=1&quality=75" alt="President Xi Jinping said China is willing to share development opportunities with the EU and achieve a dynamic balance in trade. Photo: Xinhua"></div>
 
 President Xi Jinping said China is willing to share development opportunities with the EU and achieve a dynamic balance in trade. Photo: Xinhua
 
@@ -312,11 +598,13 @@ Edited by Cecil Wong
 
 *2026-12-14 11:14｜Cecil Wong*
 
+added by RTHK
+
 Gansu quake death toll rises to 62
 
 2026-12-14 HKT 11:14
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881430_1_20261214110857.jpg&q=75" alt="Rescue workers are battling heavy snow to reach victims of the Gansu quake. Photo: Xinhua"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881430_1_20261214110857.jpg?w=1200&ssl=1&quality=75" alt="Rescue workers are battling heavy snow to reach victims of the Gansu quake. Photo: Xinhua"></div>
 
 Rescue workers are battling heavy snow to reach victims of the Gansu quake. Photo: Xinhua
 
@@ -332,11 +620,13 @@ Edited by Cecil Wong
 
 *2026-12-14 11:02*
 
+added by RTHK
+
 HK, region up as AI faces new earnings, Lutnick tests
 
 2026-12-14 HKT 11:02
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881422_1_20261214103936.jpg&q=75" alt="The Shenzhen Component Index opened 69 points, or 0.65 percent, higher at 10,753 on Monday. File photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881422_1_20261214103936.jpg?w=1200&ssl=1&quality=75" alt="The Shenzhen Component Index opened 69 points, or 0.65 percent, higher at 10,753 on Monday. File photo: Reuters"></div>
 
 The Shenzhen Component Index opened 69 points, or 0.65 percent, higher at 10,753 on Monday. File photo: Reuters
 
@@ -350,15 +640,17 @@ Edited by Tony Sabine
 
 *2026-12-14 10:19*
 
+added by RTHK
+
 49ers clinch NFL playoff spot as Bengals dump Chiefs
 
 2026-12-14 HKT 10:19
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881423_1_20261214100023.jpg&q=75" alt="The Niners defeated rivals the Los Angeles Rams at home to wrap up the NFC West title, improving to a league-best record of 12-1. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881423_1_20261214100023.jpg?w=1200&ssl=1&quality=75" alt="The Niners defeated rivals the Los Angeles Rams at home to wrap up the NFC West title, improving to a league-best record of 12-1. Photo: Reuters"></div>
 
 The Niners defeated rivals the Los Angeles Rams at home to wrap up the NFC West title, improving to a league-best record of 12-1. Photo: Reuters
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881423_2_20261214100023.jpg&q=75" alt="The Cincinnati Bengals defeated the Kansas City Chiefs 30-20 in a pivotal week 14 showdown. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881423_2_20261214100023.jpg?w=1200&ssl=1&quality=75" alt="The Cincinnati Bengals defeated the Kansas City Chiefs 30-20 in a pivotal week 14 showdown. Photo: Reuters"></div>
 
 The Cincinnati Bengals defeated the Kansas City Chiefs 30-20 in a pivotal week 14 showdown. Photo: Reuters
 
@@ -372,11 +664,13 @@ Edited by Tony Sabine
 
 *2026-12-14 09:18｜Tony Sabine*
 
+added by RTHK
+
 At least 14 dead in Gansu quake
 
 2026-12-14 HKT 09:18
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881409_2_20261214095240.jpg&q=75" alt="Rescue efforts are underway at the quake-hit Huining County of Baiyin City in Gansu province. Screenshot: Xinhua"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881409_2_20261214095240.jpg?w=1200&ssl=1&quality=75" alt="Rescue efforts are underway at the quake-hit Huining County of Baiyin City in Gansu province. Screenshot: Xinhua"></div>
 
 Rescue efforts are underway at the quake-hit Huining County of Baiyin City in Gansu province. Screenshot: Xinhua
 
@@ -392,11 +686,13 @@ Edited by Cecil Wong
 
 *2026-12-14 07:41*
 
+added by RTHK
+
 Real Madrid rout Osasuna to stay in Liga title fight
 
 2026-12-14 HKT 07:41
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881400_1_20261214073744.jpg&q=75" alt="Real Madrid crushed Osasuna 5-0 to remain eight points behind leaders Barcelona. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881400_1_20261214073744.jpg?w=1200&ssl=1&quality=75" alt="Real Madrid crushed Osasuna 5-0 to remain eight points behind leaders Barcelona. Photo: Reuters"></div>
 
 Real Madrid crushed Osasuna 5-0 to remain eight points behind leaders Barcelona. Photo: Reuters
 
@@ -410,11 +706,13 @@ Edited by Cecil Wong
 
 *2026-12-14 07:39*
 
+added by RTHK
+
 'Six Million Dollar Man' star Lee Majors dies
 
 2026-12-14 HKT 07:39
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881402_1_20261214073938.jpg&q=75" alt="Lee Majors was one of the biggest stars in 1970s US television with the action series &quot;The Six Million Dollar Man&quot;. File photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881402_1_20261214073938.jpg?w=1200&ssl=1&quality=75" alt="Lee Majors was one of the biggest stars in 1970s US television with the action series &quot;The Six Million Dollar Man&quot;. File photo: Reuters"></div>
 
 Lee Majors was one of the biggest stars in 1970s US television with the action series "The Six Million Dollar Man". File photo: Reuters
 
@@ -428,11 +726,13 @@ Edited by Cecil Wong
 
 *2026-12-14 07:32*
 
+added by RTHK
+
 Australians mark one year since Bondi Beach shooting
 
 2026-12-14 HKT 07:32
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881399_1_20261214073204.jpg&q=75" alt="Australian lifesavers gather on Bondi Beach to mark the first anniversary of a mass shooting that targeted a Hanukkah celebration. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881399_1_20261214073204.jpg?w=1200&ssl=1&quality=75" alt="Australian lifesavers gather on Bondi Beach to mark the first anniversary of a mass shooting that targeted a Hanukkah celebration. Photo: Reuters"></div>
 
 Australian lifesavers gather on Bondi Beach to mark the first anniversary of a mass shooting that targeted a Hanukkah celebration. Photo: Reuters
 
@@ -448,15 +748,17 @@ Edited by Cecil Wong
 
 Manchester United's miserable season hit a new low in a 2-1 defeat against relegation rivals Crystal Palace, while...
 
+added by RTHK
+
 Man U misery continues as Arsenal end winless run
 
 2026-12-14 HKT 07:25
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881397_1_20261214072005.jpg&q=75" alt="Manchester United plunged deeper into relegation after falling to Crystal Palace in a bottom of the table clash. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881397_1_20261214072005.jpg?w=1200&ssl=1&quality=75" alt="Manchester United plunged deeper into relegation after falling to Crystal Palace in a bottom of the table clash. Photo: Reuters"></div>
 
 Manchester United plunged deeper into relegation after falling to Crystal Palace in a bottom of the table clash. Photo: Reuters
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881397_2_20261214072005.jpg&q=75" alt="Arsenal ended a six-match winless streak across all competitions with a 4-1 home victory over Bournemouth. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881397_2_20261214072005.jpg?w=1200&ssl=1&quality=75" alt="Arsenal ended a six-match winless streak across all competitions with a 4-1 home victory over Bournemouth. Photo: Reuters"></div>
 
 Arsenal ended a six-match winless streak across all competitions with a 4-1 home victory over Bournemouth. Photo: Reuters
 
@@ -470,11 +772,13 @@ Edited by Cecil Wong
 
 *2026-12-14 07:17*
 
+added by RTHK
+
 Former Canadian PM Paul Martin dies at 88
 
 2026-12-14 HKT 07:17
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881395_1_20261214071756.jpg&q=75" alt="Martin was one of the key figures in the move to create the Group of 20 nations in 1999. File photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881395_1_20261214071756.jpg?w=1200&ssl=1&quality=75" alt="Martin was one of the key figures in the move to create the Group of 20 nations in 1999. File photo: Reuters"></div>
 
 Martin was one of the key figures in the move to create the Group of 20 nations in 1999. File photo: Reuters
 
@@ -488,11 +792,13 @@ Edited by Cecil Wong
 
 *2026-12-14 07:08*
 
+added by RTHK
+
 New Israel FM acknowledges 'human tragedy' in Gaza
 
 2026-12-14 HKT 07:08
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881394_1_20261214070839.jpg&q=75" alt="Yair Lapid said the suffering of the residents of Gaza is a &quot;human tragedy and contributes nothing to Israel's security&quot;. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881394_1_20261214070839.jpg?w=1200&ssl=1&quality=75" alt="Yair Lapid said the suffering of the residents of Gaza is a &quot;human tragedy and contributes nothing to Israel's security&quot;. Photo: Reuters"></div>
 
 Yair Lapid said the suffering of the residents of Gaza is a "human tragedy and contributes nothing to Israel's security". Photo: Reuters
 
@@ -508,15 +814,17 @@ Edited by Cecil Wong
 
 *2026-12-14 06:54*
 
+added by RTHK
+
 Serbia tightens security as blast toll rises to 14
 
 2026-12-14 HKT 06:54
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881393_1_20261214065437.jpg&q=75" alt="A satellite photo shows the ruins of the Prva Iskra ammunition factory and neighbouring houses following the explosion on Saturday. Photo: handout via AFP"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881393_1_20261214065437.jpg?w=1200&ssl=1&quality=75" alt="A satellite photo shows the ruins of the Prva Iskra ammunition factory and neighbouring houses following the explosion on Saturday. Photo: handout via AFP"></div>
 
 A satellite photo shows the ruins of the Prva Iskra ammunition factory and neighbouring houses following the explosion on Saturday. Photo: handout via AFP
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881393_2_20261214065437.jpg&q=75" alt="Members of the Serbian Red Cross assist people evacuated from the suburb of Baric following the blasts. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881393_2_20261214065437.jpg?w=1200&ssl=1&quality=75" alt="Members of the Serbian Red Cross assist people evacuated from the suburb of Baric following the blasts. Photo: Reuters"></div>
 
 Members of the Serbian Red Cross assist people evacuated from the suburb of Baric following the blasts. Photo: Reuters
 
@@ -530,11 +838,13 @@ Edited by Cecil Wong
 
 *2026-12-14 06:42*
 
+added by RTHK
+
 Iran says mines hit five tankers in Strait of Hormuz
 
 2026-12-14 HKT 06:42
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881392_1_20261214064244.jpg&q=75" alt="The US Central Command has rejected Iran's claim that five tankers have hit mines in the Strait of Hormuz. File photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881392_1_20261214064244.jpg?w=1200&ssl=1&quality=75" alt="The US Central Command has rejected Iran's claim that five tankers have hit mines in the Strait of Hormuz. File photo: Reuters"></div>
 
 The US Central Command has rejected Iran's claim that five tankers have hit mines in the Strait of Hormuz. File photo: Reuters
 
@@ -547,6 +857,8 @@ Edited by Cecil Wong
 ### President Xi arrives in Miami for G20 summit
 
 *2026-12-14 06:26｜Cecil Wong*
+
+added by RTHK
 
 President Xi arrives in Miami for G20 summit
 
@@ -562,11 +874,13 @@ Edited by Cecil Wong
 
 *2026-12-13 20:42*
 
+added by RTHK
+
 Elusive tiger caught in India after frustrating search
 
 2026-12-13 HKT 20:42
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881369_1_20261213204241.jpg&q=75" alt="Workers put up fencing near a compound where a tiger that escaped from a zoo was spotted earlier. File photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881369_1_20261213204241.jpg?w=1200&ssl=1&quality=75" alt="Workers put up fencing near a compound where a tiger that escaped from a zoo was spotted earlier. File photo: Reuters"></div>
 
 Workers put up fencing near a compound where a tiger that escaped from a zoo was spotted earlier. File photo: Reuters
 
@@ -579,6 +893,8 @@ A tiger that escaped from a wildlife centre and eluded rescuers for eight days w
 *2026-12-13 20:28*
 
 Top stories for Sunday, Dec 13, 2026 &l...
+
+added by RTHK
 
 Evening News on TV32 - Dec 13
 
@@ -594,11 +910,13 @@ Top stories for Sunday, Dec 13, 2026
 
 *2026-12-13 16:33*
 
+added by RTHK
+
 More space missions for HKers in future: tech chief
 
 2026-12-13 HKT 16:33
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881352_1_20261213163323.jpg&q=75" alt="Sun Dong says Lai Ka-ying is currently undergoing quarantine medical checks and health recovery. File Photo: RTHK"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881352_1_20261213163323.jpg?w=1200&ssl=1&quality=75" alt="Sun Dong says Lai Ka-ying is currently undergoing quarantine medical checks and health recovery. File Photo: RTHK"></div>
 
 Sun Dong says Lai Ka-ying is currently undergoing quarantine medical checks and health recovery. File Photo: RTHK
 
@@ -610,11 +928,13 @@ Technology minister Sun Dong on Sunday said more astronauts from the two SARs co
 
 *2026-12-13 16:18｜Aaron Tam*
 
+added by RTHK
+
 President Xi Jinping leaves for G20 summit in Miami
 
 2026-12-13 HKT 16:18
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881354_1_20261213161821.jpg&q=75" alt="Xi Jinping will be meeting Donald Trump for a fourth time this year in Miami. File photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881354_1_20261213161821.jpg?w=1200&ssl=1&quality=75" alt="Xi Jinping will be meeting Donald Trump for a fourth time this year in Miami. File photo: Reuters"></div>
 
 Xi Jinping will be meeting Donald Trump for a fourth time this year in Miami. File photo: Reuters
 
@@ -626,11 +946,13 @@ President Xi Jinping left Beijing on Sunday to attend the G20 summit in Miami an
 
 *2026-12-13 15:32*
 
+added by RTHK
+
 FS vows financial support for blueprint policies
 
 2026-12-13 HKT 15:32
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881349_1_20261213150522.jpg&q=75" alt="Paul Chan says Hong Kong must manage its finances prudently. Photo courtesy of Paul Chan’s blog"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881349_1_20261213150522.jpg?w=1200&ssl=1&quality=75" alt="Paul Chan says Hong Kong must manage its finances prudently. Photo courtesy of Paul Chan’s blog"></div>
 
 Paul Chan says Hong Kong must manage its finances prudently. Photo courtesy of Paul Chan’s blog
 
@@ -642,11 +964,13 @@ Financial Secretary Paul Chan on Sunday said the public consultation for the 202
 
 *2026-12-13 14:25*
 
+added by RTHK
+
 One dead, one rescued after construction accident
 
 2026-12-13 HKT 14:25
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881343_1_20261213135736.jpg&q=75" alt="Emergency personnel conduct rescue work at the Cheung Sha Wan construction site. Photo: RTHK"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881343_1_20261213135736.jpg?w=1200&ssl=1&quality=75" alt="Emergency personnel conduct rescue work at the Cheung Sha Wan construction site. Photo: RTHK"></div>
 
 Emergency personnel conduct rescue work at the Cheung Sha Wan construction site. Photo: RTHK
 
@@ -659,6 +983,8 @@ Last updated: 2026-12-13 HKT 21:59
 ### Officials pay tribute to Nanjing Massacre victims
 
 *2026-12-13 12:26*
+
+added by RTHK
 
 Officials pay tribute to Nanjing Massacre victims
 
@@ -674,11 +1000,13 @@ Edited by Tony Sabine
 
 *2026-12-13 12:18*
 
+added by RTHK
+
 HKIRC to launch real-time cyber threat alerts
 
 2026-12-13 HKT 12:18
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881334_1_20261213113340.jpg&q=75" alt="Secretary for Innovation, Technology and Industry Sun Dong says the new initiative will immediately alert enterprises once an hack attack was spotted. File Photo: RTHK"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881334_1_20261213113340.jpg?w=1200&ssl=1&quality=75" alt="Secretary for Innovation, Technology and Industry Sun Dong says the new initiative will immediately alert enterprises once an hack attack was spotted. File Photo: RTHK"></div>
 
 Secretary for Innovation, Technology and Industry Sun Dong says the new initiative will immediately alert enterprises once an hack attack was spotted. File Photo: RTHK
 
@@ -692,11 +1020,13 @@ Edited by Tony Sabine
 
 *2026-12-13 11:30*
 
+added by RTHK
+
 Vance declares 'era of globalisation is over'
 
 2026-12-13 HKT 11:30
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881332_1_20261213113010.jpg&q=75" alt="In a speech to US executives from some of America's biggest companies, JD Vance said the era of unfettered global trade was drawing to a close. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881332_1_20261213113010.jpg?w=1200&ssl=1&quality=75" alt="In a speech to US executives from some of America's biggest companies, JD Vance said the era of unfettered global trade was drawing to a close. Photo: Reuters"></div>
 
 In a speech to US executives from some of America's biggest companies, JD Vance said the era of unfettered global trade was drawing to a close. Photo: Reuters
 
@@ -710,11 +1040,13 @@ Edited by Tony Sabine
 
 *2026-12-13 11:22*
 
+added by RTHK
+
 Canada, India agree to slash or eliminate most tariffs
 
 2026-12-13 HKT 11:22
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881331_1_20261213112240.jpg&q=75" alt="Canadian Prime Minister Mark Carney hailed the agreement with India as one of the most significant ever for Canada. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881331_1_20261213112240.jpg?w=1200&ssl=1&quality=75" alt="Canadian Prime Minister Mark Carney hailed the agreement with India as one of the most significant ever for Canada. Photo: Reuters"></div>
 
 Canadian Prime Minister Mark Carney hailed the agreement with India as one of the most significant ever for Canada. Photo: Reuters
 
@@ -728,11 +1060,13 @@ Edited by Tony Sabine
 
 *2026-12-13 09:11*
 
+added by RTHK
+
 Thousands rally against AfD party's rise to power
 
 2026-12-13 HKT 09:11
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881320_1_20261213091200.jpg&q=75" alt="Demonstrators at Brandenburg Gate in Berlin protest against the Alternative for Germany party. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881320_1_20261213091200.jpg?w=1200&ssl=1&quality=75" alt="Demonstrators at Brandenburg Gate in Berlin protest against the Alternative for Germany party. Photo: Reuters"></div>
 
 Demonstrators at Brandenburg Gate in Berlin protest against the Alternative for Germany party. Photo: Reuters
 
@@ -745,6 +1079,8 @@ Edited by Tony Sabine
 ### Fundraising drive, rallies for family of slain chef
 
 *2026-12-13 07:56*
+
+added by RTHK
 
 Fundraising drive, rallies for family of slain chef
 
@@ -760,11 +1096,13 @@ Edited by Tony Sabine
 
 *2026-12-13 07:47*
 
+added by RTHK
+
 Man City, Liverpool stumble in pursuit of Arsenal
 
 2026-12-13 HKT 07:47
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881315_1_20261213074715.jpg&q=75" alt="Manchester City's Erling Haaland shoots at goal at the Etihad Stadium. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881315_1_20261213074715.jpg?w=1200&ssl=1&quality=75" alt="Manchester City's Erling Haaland shoots at goal at the Etihad Stadium. Photo: Reuters"></div>
 
 Manchester City's Erling Haaland shoots at goal at the Etihad Stadium. Photo: Reuters
 
@@ -780,11 +1118,13 @@ Edited by Tony Sabine
 
 After a decade in the making, Malaysia's China-backed, US$18 billion railway began operations on Saturday, in a mil...
 
+added by RTHK
+
 Malaysian railway rolls in new link for Belt and Road
 
 2026-12-12 HKT 23:20
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881280_1_20261212165702.jpg&q=75" alt="The East Coast Rail Link connects the east and west coasts of peninsula Malaysia. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881280_1_20261212165702.jpg?w=1200&ssl=1&quality=75" alt="The East Coast Rail Link connects the east and west coasts of peninsula Malaysia. Photo: Reuters"></div>
 
 The East Coast Rail Link connects the east and west coasts of peninsula Malaysia. Photo: Reuters
 
@@ -796,11 +1136,13 @@ After a decade in the making, Malaysia's China-backed, US$18 billion railway beg
 
 *2026-12-12 21:14*
 
+added by RTHK
+
 Death toll rises, injuries top 1700 after Serbia blast
 
 2026-12-12 HKT 21:14
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881301_1_20261212211426.jpg&q=75" alt="Smoke and fire rise from the site of the explosion at an area housing a chemical industrial compound in Baric, Belgrade, Serbia. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881301_1_20261212211426.jpg?w=1200&ssl=1&quality=75" alt="Smoke and fire rise from the site of the explosion at an area housing a chemical industrial compound in Baric, Belgrade, Serbia. Photo: Reuters"></div>
 
 Smoke and fire rise from the site of the explosion at an area housing a chemical industrial compound in Baric, Belgrade, Serbia. Photo: Reuters
 
@@ -816,6 +1158,8 @@ Last updated: 2026-12-12 HKT 23:26
 
 Top stories for Saturday, Dec 12, 2026 ...
 
+added by RTHK
+
 Evening News on TV32 - Dec 12
 
 2026-12-12 HKT 20:45
@@ -830,11 +1174,13 @@ Top stories for Saturday, Dec 12, 2026
 
 *2026-12-12 19:42*
 
+added by RTHK
+
 Israel strikes in Gaza kill pregnant woman, 3 others
 
 2026-12-12 HKT 19:42
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881294_1_20261212194218.jpg&q=75" alt="Palestinian boys stand on a front-end loader as Palestinians search for missing people beneath the rubble in Gaza. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881294_1_20261212194218.jpg?w=1200&ssl=1&quality=75" alt="Palestinian boys stand on a front-end loader as Palestinians search for missing people beneath the rubble in Gaza. Photo: Reuters"></div>
 
 Palestinian boys stand on a front-end loader as Palestinians search for missing people beneath the rubble in Gaza. Photo: Reuters
 
@@ -846,11 +1192,13 @@ Israeli strikes in Gaza on Saturday killed four people including a man and his p
 
 *2026-12-12 19:15*
 
+added by RTHK
+
 Pricerite and AXA hit in latest data-breach attacks
 
 2026-12-12 HKT 19:15
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881283_1_20261212171547.jpg&q=75" alt="Two data breaches hit retailer Pricerite while a third hit insurer AXA. Photo montage: RTHK"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881283_1_20261212171547.jpg?w=1200&ssl=1&quality=75" alt="Two data breaches hit retailer Pricerite while a third hit insurer AXA. Photo montage: RTHK"></div>
 
 Two data breaches hit retailer Pricerite while a third hit insurer AXA. Photo montage: RTHK
 
@@ -861,6 +1209,8 @@ A fresh wave of data-breach cases has hit Hong Kong, with the city’s largest h
 ### Man found dead in sports ground toilet days after jog
 
 *2026-12-12 17:48*
+
+added by RTHK
 
 Man found dead in sports ground toilet days after jog
 
@@ -874,11 +1224,13 @@ The Leisure and Cultural Services Department has launched an investigation after
 
 *2026-12-12 16:45*
 
+added by RTHK
+
 Hung Shui Kiu 'drawing strong interest from unis'
 
 2026-12-12 HKT 16:45
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881282_1_20261212163057.jpg&q=75" alt="Christine Choi says universities with more diversified and stable funding plans will score higher in assessments. Photo: RTHK"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881282_1_20261212163057.jpg?w=1200&ssl=1&quality=75" alt="Christine Choi says universities with more diversified and stable funding plans will score higher in assessments. Photo: RTHK"></div>
 
 Christine Choi says universities with more diversified and stable funding plans will score higher in assessments. Photo: RTHK
 
@@ -889,6 +1241,8 @@ Secretary for Education Christine Choi said bids for the three sites in the Hung
 ### Brands and products expo opens with 'rich rewards' vow
 
 *2026-12-12 15:54*
+
+added by RTHK
 
 Brands and products expo opens with 'rich rewards' vow
 
@@ -902,11 +1256,13 @@ Crowds gathered at Victoria Park on Saturday for the opening of the annual Hong 
 
 *2026-12-12 15:28*
 
+added by RTHK
+
 Celtics down Spurs to deny Wemby yet another NBA Cup
 
 2026-12-12 HKT 15:28
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881268_1_20261212132916.jpg&q=75" alt="The Boston Celtics celebrate the win over the San Antonio Spurs in Indianapolis. Photo: Imagn Images via Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881268_1_20261212132916.jpg?w=1200&ssl=1&quality=75" alt="The Boston Celtics celebrate the win over the San Antonio Spurs in Indianapolis. Photo: Imagn Images via Reuters"></div>
 
 The Boston Celtics celebrate the win over the San Antonio Spurs in Indianapolis. Photo: Imagn Images via Reuters
 
@@ -917,6 +1273,8 @@ Paul George scored 22 points to spark the Boston Celtics over San Antonio 94-84 
 ### At least 700 injured in blasts at Serbian factory
 
 *2026-12-12 15:19*
+
+added by RTHK
 
 At least 700 injured in blasts at Serbian factory
 
@@ -932,11 +1290,13 @@ Last updated: 2026-12-12 HKT 16:40
 
 *2026-12-12 15:06｜Robert Yeap*
 
+added by RTHK
+
 OpenAI sets up first Chinese unit in electronics push
 
 2026-12-12 HKT 15:06
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881265_1_20261212123722.jpg&q=75" alt="OpenAI says its Shanghai unit has been set up to support supply-chain operations. Illustration: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881265_1_20261212123722.jpg?w=1200&ssl=1&quality=75" alt="OpenAI says its Shanghai unit has been set up to support supply-chain operations. Illustration: Reuters"></div>
 
 OpenAI says its Shanghai unit has been set up to support supply-chain operations. Illustration: Reuters
 
@@ -948,11 +1308,13 @@ ChatGPT maker OpenAI has established its first subsidiary on the Chinese mainlan
 
 *2026-12-12 14:58*
 
+added by RTHK
+
 Mable Chan says bus fare hikes 'difficult but needed'
 
 2026-12-12 HKT 14:58
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881271_1_20261212141224.jpg&q=75" alt="Kowloon Motor Bus, Citybus and New Lantao Bus will raise fares starting January 3. File photo: RTHK"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881271_1_20261212141224.jpg?w=1200&ssl=1&quality=75" alt="Kowloon Motor Bus, Citybus and New Lantao Bus will raise fares starting January 3. File photo: RTHK"></div>
 
 Kowloon Motor Bus, Citybus and New Lantao Bus will raise fares starting January 3. File photo: RTHK
 
@@ -963,6 +1325,8 @@ Secretary for Transport and Logistics Mable Chan described the upcoming bus fare
 ### Two die in 'targeted' gun attack at Milwaukee mosque
 
 *2026-12-12 12:36*
+
+added by RTHK
 
 Two die in 'targeted' gun attack at Milwaukee mosque
 
@@ -980,6 +1344,8 @@ Edited by Robert Kemp
 
 The first approval under Hong Kong's primary evaluation system for drugs and medical products could come within the...
 
+added by RTHK
+
 New drug-approval system 'brings faster, cheaper care'
 
 2026-12-12 HKT 12:31
@@ -994,11 +1360,13 @@ Edited by Robert Kemp
 
 *2026-12-12 12:23*
 
+added by RTHK
+
 US senate averts government shutdown just in time
 
 2026-12-12 HKT 12:23
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881258_1_20261212112544.jpg&q=75" alt="The US senate passed the House bill by a 82-14 margin, making averting a shutdown virtually certain. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881258_1_20261212112544.jpg?w=1200&ssl=1&quality=75" alt="The US senate passed the House bill by a 82-14 margin, making averting a shutdown virtually certain. Photo: Reuters"></div>
 
 The US senate passed the House bill by a 82-14 margin, making averting a shutdown virtually certain. Photo: Reuters
 
@@ -1012,11 +1380,13 @@ Edited by Robert Kemp
 
 *2026-12-12 12:06*
 
+added by RTHK
+
 Joshua beats Fury as 'Battle of Britain' falls flat
 
 2026-12-12 HKT 12:06
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881260_1_20261212114448.jpg&q=75" alt="Both Anthony Joshua and Tyson Fury fail to connect at one stage in their fight in Cardiff. Photo: Action Images via Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881260_1_20261212114448.jpg?w=1200&ssl=1&quality=75" alt="Both Anthony Joshua and Tyson Fury fail to connect at one stage in their fight in Cardiff. Photo: Action Images via Reuters"></div>
 
 Both Anthony Joshua and Tyson Fury fail to connect at one stage in their fight in Cardiff. Photo: Action Images via Reuters
 
@@ -1030,11 +1400,13 @@ Edited by Robert Kemp
 
 *2026-12-12 11:55*
 
+added by RTHK
+
 HK to adopt London bullion market standards
 
 2026-12-12 HKT 11:55
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881255_1_20261212103324.jpg&q=75" alt="Christopher Hui says the partnership will embed London Bullion Market Association standards in the SAR’s gold infrastructure. Photo: RTHK"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881255_1_20261212103324.jpg?w=1200&ssl=1&quality=75" alt="Christopher Hui says the partnership will embed London Bullion Market Association standards in the SAR’s gold infrastructure. Photo: RTHK"></div>
 
 Christopher Hui says the partnership will embed London Bullion Market Association standards in the SAR’s gold infrastructure. Photo: RTHK
 
@@ -1048,11 +1420,13 @@ Edited by Robert Kemp
 
 *2026-12-12 06:21*
 
+added by RTHK
+
 Maresca tight-lipped ahead of return to Chelsea
 
 2026-12-12 HKT 06:21
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881239_1_20261212062203.jpg&q=75" alt="Enzo Maresca says he has no regrets about joining Manchester City despite its legal woes. File photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881239_1_20261212062203.jpg?w=1200&ssl=1&quality=75" alt="Enzo Maresca says he has no regrets about joining Manchester City despite its legal woes. File photo: Reuters"></div>
 
 Enzo Maresca says he has no regrets about joining Manchester City despite its legal woes. File photo: Reuters
 
@@ -1066,11 +1440,13 @@ Edited by Robert Kemp
 
 *2026-12-12 06:18*
 
+added by RTHK
+
 US markets end mixed, helped by fall in oil prices
 
 2026-12-12 HKT 06:18
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881237_1_20261212061843.jpg&q=75" alt="Wall Street closed mixed, but regained some lost ground. File photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881237_1_20261212061843.jpg?w=1200&ssl=1&quality=75" alt="Wall Street closed mixed, but regained some lost ground. File photo: Reuters"></div>
 
 Wall Street closed mixed, but regained some lost ground. File photo: Reuters
 
@@ -1084,11 +1460,13 @@ Edited by Robert Kemp
 
 *2026-12-12 06:12*
 
+added by RTHK
+
 Iran to have fresh public holiday to save energy
 
 2026-12-12 HKT 06:12
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881235_1_20261212061258.jpg&q=75" alt="Customers sit in a darkened cafe in Tehran during a power outage. File photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881235_1_20261212061258.jpg?w=1200&ssl=1&quality=75" alt="Customers sit in a darkened cafe in Tehran during a power outage. File photo: Reuters"></div>
 
 Customers sit in a darkened cafe in Tehran during a power outage. File photo: Reuters
 
@@ -1102,11 +1480,13 @@ Edited by Robert Kemp
 
 *2026-12-11 22:19*
 
+added by RTHK
+
 Wai Yuen Tong database hit by unauthorised access
 
 2026-12-11 HKT 22:19
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881217_1_20261211212019.jpg&q=75" alt="The incident was identified through an internal security review. Image courtesy of Wai Yuen Tong's Facebook"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881217_1_20261211212019.jpg?w=1200&ssl=1&quality=75" alt="The incident was identified through an internal security review. Image courtesy of Wai Yuen Tong's Facebook"></div>
 
 The incident was identified through an internal security review. Image courtesy of Wai Yuen Tong's Facebook
 
@@ -1122,11 +1502,13 @@ Edited by Edmond Fong
 
 Indonesia's parliament selected a businessman-turned-minister to serve as vice president to Prabowo Subianto on Fri...
 
+added by RTHK
+
 Farm minister Amran chosen as Indonesia vice president
 
 2026-12-11 HKT 21:23
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881196_1_20261211173737.jpg&q=75" alt="Observers say Andi Amran Sulaiman's appointment could bring stability to the government. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881196_1_20261211173737.jpg?w=1200&ssl=1&quality=75" alt="Observers say Andi Amran Sulaiman's appointment could bring stability to the government. Photo: Reuters"></div>
 
 Observers say Andi Amran Sulaiman's appointment could bring stability to the government. Photo: Reuters
 
@@ -1142,6 +1524,8 @@ Edited by Edmond Fong
 
 Top stories for Friday, Dec 11, 2026 &l...
 
+added by RTHK
+
 Evening News on TV32 - Dec 11
 
 2026-12-11 HKT 20:34
@@ -1156,11 +1540,13 @@ Top stories for Friday, Dec 11, 2026
 
 *2026-12-11 19:56*
 
+added by RTHK
+
 Punch, a Japan zoo crowd favourite, dies
 
 2026-12-11 HKT 19:56
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881210_1_20261211195653.jpg&q=75" alt="The baby Japanese macaque Punch, next to a stuffed orangutan, was a global sensation. File photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881210_1_20261211195653.jpg?w=1200&ssl=1&quality=75" alt="The baby Japanese macaque Punch, next to a stuffed orangutan, was a global sensation. File photo: Reuters"></div>
 
 The baby Japanese macaque Punch, next to a stuffed orangutan, was a global sensation. File photo: Reuters
 
@@ -1174,11 +1560,13 @@ Edited by Edmond Fong
 
 *2026-12-11 19:30*
 
+added by RTHK
+
 Unregistered injections seized, 1 arrested
 
 2026-12-11 HKT 19:30
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881201_1_20261211182942.jpg&q=75" alt="Authorities seize 250 unregistered injections at a medical centre in Mong Kok on Friday. Photo: RTHK"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881201_1_20261211182942.jpg?w=1200&ssl=1&quality=75" alt="Authorities seize 250 unregistered injections at a medical centre in Mong Kok on Friday. Photo: RTHK"></div>
 
 Authorities seize 250 unregistered injections at a medical centre in Mong Kok on Friday. Photo: RTHK
 
@@ -1192,11 +1580,13 @@ Edited by Edmond Fong
 
 *2026-12-11 17:50*
 
+added by RTHK
+
 QMH to move clinical service to new block starting Jan
 
 2026-12-11 HKT 17:50
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881190_1_20261211172302.jpg&q=75" alt="Rectification works, a pilot run and simulation tests for all 28 lifts at Queen Mary Hospital's new 34-storey block were completed earlier this month. File photo: RTHK"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881190_1_20261211172302.jpg?w=1200&ssl=1&quality=75" alt="Rectification works, a pilot run and simulation tests for all 28 lifts at Queen Mary Hospital's new 34-storey block were completed earlier this month. File photo: RTHK"></div>
 
 Rectification works, a pilot run and simulation tests for all 28 lifts at Queen Mary Hospital's new 34-storey block were completed earlier this month. File photo: RTHK
 
@@ -1208,11 +1598,13 @@ The Health Bureau announced that the Architectural Services Department plans to 
 
 *2026-12-11 17:02*
 
+added by RTHK
+
 HSI slips as US AI concerns fuel Asia selloff
 
 2026-12-11 HKT 17:02
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881179_1_20261211164037.jpg&q=75" alt="The Nikkei finished 2,249 points, or 3.8 percent, down at 57,564 in Tokyo on Friday. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881179_1_20261211164037.jpg?w=1200&ssl=1&quality=75" alt="The Nikkei finished 2,249 points, or 3.8 percent, down at 57,564 in Tokyo on Friday. Photo: Reuters"></div>
 
 The Nikkei finished 2,249 points, or 3.8 percent, down at 57,564 in Tokyo on Friday. Photo: Reuters
 
@@ -1224,11 +1616,13 @@ Mainland stocks fell on Friday as renewed financing concerns over the US AI sect
 
 *2026-12-11 15:55*
 
+added by RTHK
+
 US Senate in race to avoid government shutdown
 
 2026-12-11 HKT 15:55
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881176_1_20261211154750.jpg&q=75" alt="US senators will need to reach a unanimous agreement to speed up proceedings to vote on the House-passed bill to avert a shutdown. File photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881176_1_20261211154750.jpg?w=1200&ssl=1&quality=75" alt="US senators will need to reach a unanimous agreement to speed up proceedings to vote on the House-passed bill to avert a shutdown. File photo: Reuters"></div>
 
 US senators will need to reach a unanimous agreement to speed up proceedings to vote on the House-passed bill to avert a shutdown. File photo: Reuters
 
@@ -1239,6 +1633,8 @@ US senators scrambled on Friday to avert a holiday-season government shutdown, w
 ### Xi to attend G20 summit and give important speech
 
 *2026-12-11 15:50｜Robert Yeap*
+
+added by RTHK
 
 Xi to attend G20 summit and give important speech
 
@@ -1252,11 +1648,13 @@ President Xi Jinping will travel to Miami from December 13 to 16 to attend the G
 
 *2026-12-11 14:47*
 
+added by RTHK
+
 'Legco has strengthened HK's development momentum'
 
 2026-12-11 HKT 14:47
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881152_1_20261211125436.jpg&q=75" alt="Starry Lee summed up the session’s work as upholding integrity and innovation while taking responsibility for the people. Photo: RTHK"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881152_1_20261211125436.jpg?w=1200&ssl=1&quality=75" alt="Starry Lee summed up the session’s work as upholding integrity and innovation while taking responsibility for the people. Photo: RTHK"></div>
 
 Starry Lee summed up the session’s work as upholding integrity and innovation while taking responsibility for the people. Photo: RTHK
 
@@ -1268,11 +1666,13 @@ Starry Lee said the biggest challenge in her first year as Legislative Council p
 
 *2026-12-11 14:22｜Robert Yeap*
 
+added by RTHK
+
 Wuxia game Phantom Blade Zero wins best action title
 
 2026-12-11 HKT 14:22
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881154_1_20261211125810.jpg&q=75" alt="The creators of &quot;Phantom Blade Zero&quot; gather for a photo on the sidelines of the Game Awards in Los Angeles. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881154_1_20261211125810.jpg?w=1200&ssl=1&quality=75" alt="The creators of &quot;Phantom Blade Zero&quot; gather for a photo on the sidelines of the Game Awards in Los Angeles. Photo: Reuters"></div>
 
 The creators of "Phantom Blade Zero" gather for a photo on the sidelines of the Game Awards in Los Angeles. Photo: Reuters
 
@@ -1284,11 +1684,13 @@ A Chinese mainland action role-playing game, rooted in wuxia worldbuilding and a
 
 *2026-12-11 14:10*
 
+added by RTHK
+
 Reckoning looms for Netanyahu on 2023 attack failures
 
 2026-12-11 HKT 14:10
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881149_1_20261211123022.jpg&q=75" alt="Benjamin Netanyahu could face a criminal probe if the inquiry finds he bears responsibility for security failures in the 2023 attack. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881149_1_20261211123022.jpg?w=1200&ssl=1&quality=75" alt="Benjamin Netanyahu could face a criminal probe if the inquiry finds he bears responsibility for security failures in the 2023 attack. Photo: Reuters"></div>
 
 Benjamin Netanyahu could face a criminal probe if the inquiry finds he bears responsibility for security failures in the 2023 attack. Photo: Reuters
 
@@ -1300,11 +1702,13 @@ Newly ousted from power in Israel, Benjamin Netanyahu could face a reckoning ove
 
 *2026-12-11 14:06*
 
+added by RTHK
+
 Chip pilot lines 'can help make mass production jump'
 
 2026-12-11 HKT 14:06
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881163_1_20261211135158.jpg&q=75" alt="John Lee unveils a plaque at the Hong Kong Microelectronics Research and Development Institute. Photo courtesy of Information Services Department"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881163_1_20261211135158.jpg?w=1200&ssl=1&quality=75" alt="John Lee unveils a plaque at the Hong Kong Microelectronics Research and Development Institute. Photo courtesy of Information Services Department"></div>
 
 John Lee unveils a plaque at the Hong Kong Microelectronics Research and Development Institute. Photo courtesy of Information Services Department
 
@@ -1315,6 +1719,8 @@ Chief Executive John Lee said on Friday that third-generation semiconductor pilo
 ### 14 nabbed over substandard pillars at Tung Chung West
 
 *2026-12-11 12:18*
+
+added by RTHK
 
 14 nabbed over substandard pillars at Tung Chung West
 
@@ -1328,11 +1734,13 @@ The ICAC has arrested 14 workers from the main contractor of the Tung Chung West
 
 *2026-12-11 11:33*
 
+added by RTHK
+
 'AI to vastly outstrip most capable humans by 2028'
 
 2026-12-11 HKT 11:33
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881141_1_20261211111324.jpg&q=75" alt="The AI leap may see humans surpassed in fields such as math, biology, medicine, physics, robotics and chemistry. Photo illustration: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881141_1_20261211111324.jpg?w=1200&ssl=1&quality=75" alt="The AI leap may see humans surpassed in fields such as math, biology, medicine, physics, robotics and chemistry. Photo illustration: Reuters"></div>
 
 The AI leap may see humans surpassed in fields such as math, biology, medicine, physics, robotics and chemistry. Photo illustration: Reuters
 
@@ -1343,6 +1751,8 @@ Further development of advanced artificial intelligence models, increasingly car
 ### Password-protected files 'may no longer be safe'
 
 *2026-12-11 11:22*
+
+added by RTHK
 
 Password-protected files 'may no longer be safe'
 
@@ -1356,11 +1766,13 @@ A cybersecurity professor said on Friday that people should immediately stop ass
 
 *2026-12-11 11:01*
 
+added by RTHK
+
 Tech fears see HK and regional market losses scale up
 
 2026-12-11 HKT 11:01
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881133_1_20261211104715.jpg&q=75" alt="The Shanghai Composite Index opened trading down 36 points, or 0.99 percent, at 3,616 on Friday. File photo: RTHK"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881133_1_20261211104715.jpg?w=1200&ssl=1&quality=75" alt="The Shanghai Composite Index opened trading down 36 points, or 0.99 percent, at 3,616 on Friday. File photo: RTHK"></div>
 
 The Shanghai Composite Index opened trading down 36 points, or 0.99 percent, at 3,616 on Friday. File photo: RTHK
 
@@ -1372,11 +1784,13 @@ Asian stocks slumped on Friday as renewed financing concerns hit the AI sector, 
 
 *2026-12-11 10:54*
 
+added by RTHK
+
 Two injured in Mei Foo gas explosion
 
 2026-12-11 HKT 10:54
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881137_1_20261211105402.jpg&q=75" alt="Two injured in Mei Foo gas explosion"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881137_1_20261211105402.jpg?w=1200&ssl=1&quality=75" alt="Two injured in Mei Foo gas explosion"></div>
 
 Two people were injured in what police say was a suspected liquefied petroleum gas explosion at a flat in Mei Foo Sun Chuen on Friday morning, prompting the evacuation of dozens of residents. The blast happened at around 6am in a unit in phase two of the estate. By the time firefighters arrived, a brief fire that broke out had already dissipated. A female resident suffered extensive burns while a man had burn injuries to his left hand and thigh. Both were taken to Princess Margaret Hospital. About 50 residents were evacuated during the incident.
 
@@ -1388,11 +1802,13 @@ Edited by Cecil Wong
 
 *2026-12-11 08:02*
 
+added by RTHK
+
 Uzbekistan's Sindarov wins World Chess Championship
 
 2026-12-11 HKT 08:02
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881114_1_20261211074449.jpg&q=75" alt="Javokhir Sindarov, 21, is the 19th player to be crowned world champion and the first from Uzbekistan. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881114_1_20261211074449.jpg?w=1200&ssl=1&quality=75" alt="Javokhir Sindarov, 21, is the 19th player to be crowned world champion and the first from Uzbekistan. Photo: Reuters"></div>
 
 Javokhir Sindarov, 21, is the 19th player to be crowned world champion and the first from Uzbekistan. Photo: Reuters
 
@@ -1406,11 +1822,13 @@ Edited by Cecil Wong
 
 *2026-12-11 07:48*
 
+added by RTHK
+
 Rushdie attacker gets 10 more years in prison
 
 2026-12-11 HKT 07:48
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881115_1_20261211074857.jpg&q=75" alt="Hadi Matar's 2022 attack on Salman Rushdie left the author blind in one eye. File photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881115_1_20261211074857.jpg?w=1200&ssl=1&quality=75" alt="Hadi Matar's 2022 attack on Salman Rushdie left the author blind in one eye. File photo: Reuters"></div>
 
 Hadi Matar's 2022 attack on Salman Rushdie left the author blind in one eye. File photo: Reuters
 
@@ -1424,11 +1842,13 @@ Edited by Cecil Wong
 
 *2026-12-11 07:42*
 
+added by RTHK
+
 US House demands end to Iran war in rebuke to Trump
 
 2026-12-11 HKT 07:42
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881113_1_20261211074238.jpg&q=75" alt="The largely symbolic resolution says US President Donald Trump should withdraw US forces from hostilities against Iran unless he has congressional approval. File photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881113_1_20261211074238.jpg?w=1200&ssl=1&quality=75" alt="The largely symbolic resolution says US President Donald Trump should withdraw US forces from hostilities against Iran unless he has congressional approval. File photo: Reuters"></div>
 
 The largely symbolic resolution says US President Donald Trump should withdraw US forces from hostilities against Iran unless he has congressional approval. File photo: Reuters
 
@@ -1442,11 +1862,13 @@ Edited by Cecil Wong
 
 *2026-12-11 07:41*
 
+added by RTHK
+
 Bournemouth made to wait for Europa League last 16
 
 2026-12-11 HKT 07:41
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881112_1_20261211073830.jpg&q=75" alt="Defeat for Bournemouth snaps their perfect start in Europe's second-tier competition. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881112_1_20261211073830.jpg?w=1200&ssl=1&quality=75" alt="Defeat for Bournemouth snaps their perfect start in Europe's second-tier competition. Photo: Reuters"></div>
 
 Defeat for Bournemouth snaps their perfect start in Europe's second-tier competition. Photo: Reuters
 
@@ -1459,6 +1881,8 @@ Edited by Cecil Wong
 ### Bye bye, American Pie: Don McLean dead at 81
 
 *2026-12-11 07:31*
+
+added by RTHK
 
 Bye bye, American Pie: Don McLean dead at 81
 
@@ -1474,332 +1898,16 @@ Edited by Cecil Wong
 
 *2026-12-11 07:16*
 
+added by RTHK
+
 English football cup to trial manager challenge system
 
 2026-12-11 HKT 07:16
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881095_1_20261211013119.jpg&q=75" alt="Football Video Support, or FVS, is mooted as a less intrusive method of video review than VAR, which has been routinely blamed for delays and incorrect decisions. File photo: AFP"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881095_1_20261211013119.jpg?w=1200&ssl=1&quality=75" alt="Football Video Support, or FVS, is mooted as a less intrusive method of video review than VAR, which has been routinely blamed for delays and incorrect decisions. File photo: AFP"></div>
 
 Football Video Support, or FVS, is mooted as a less intrusive method of video review than VAR, which has been routinely blamed for delays and incorrect decisions. File photo: AFP
 
 English football chiefs on Thursday announced a trial of a potential VAR alternative that allows managers to challenge referees' decisions. Football video support (FVS) technology will be used in the English Football League (EFL) Trophy, a competition largely featuring lower-league clubs, from January. It allows two challenges for each team per match on incidents deemed reviewable, with challenges kept if the initial decision was incorrect. Under FVS, the referee is able to review potential game-changing incidents from inside the stadium, without the need for remote monitoring by a separate team of officials, as happens under the controversial video assistant referee system. It is currently being trialled in several European leagues and has been used in Fifa youth tournaments. The system is intended as a less intrusive method of video review than VAR, which has been routinely blamed for delays and incorrect decisions. "The participation in the trial reflects the EFL's ongoing commitment to exploring developments in officiating technology that have the potential to improve decision-making, while also balancing cost, infrastructure requirements and supporter experience," the EFL said in a statement. (AFP)
 
 Edited by Cecil Wong
-
-
----
-### Villa boss Emery signs new deal until 2031
-
-*2026-12-11 07:15*
-
-Villa boss Emery signs new deal until 2031
-
-2026-12-11 HKT 07:15
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881089_1_20261211003959.jpg&q=75" alt="Unai Emery steered Villa to the Europa League title in May, their first major trophy in 30 years. File photo: Reuters"></div>
-
-Unai Emery steered Villa to the Europa League title in May, their first major trophy in 30 years. File photo: Reuters
-
-Aston Villa manager Unai Emery has signed a new contract that runs until 2031, the Premier League club announced on Thursday. The 55-year-old Spaniard, whose previous deal was set to expire in 2029, was linked with the Manchester United job before Mauricio Pochettino succeeded Michael Carrick last month. The former Arsenal and Paris Saint-Germain boss ended Villa's 30-year wait for a major trophy by winning the Europa League in May. The Birmingham-based team has qualified for Europe in every season since his appointment in November 2022. "Working closely with the club's owners, management team and staff, Unai has helped establish a clear vision for sustained success, driving continued progress both on and off the pitch," a club statement said. "Everyone at Aston Villa looks forward to continuing this exciting journey with Unai as manager." Tuesday's 1-1 draw with PSG means Villa have taken 10 points from their opening six Champions League games this season and are just one point outside the eight automatic qualification spots for the knockout stage. The 1982 European champions are 11th in the Premier League. (AFP)
-
-Edited by Cecil Wong
-
-
----
-### US consumer inflation slows in November, as expected
-
-*2026-12-11 07:13*
-
-US consumer inflation slows in November, as expected
-
-2026-12-11 HKT 07:13
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881090_1_20261211004637.jpg&q=75" alt="Food prices remain a concern for US households, and the data showed grocery prices were up 3.1 percent year-on-year. File photo: Reuters"></div>
-
-Food prices remain a concern for US households, and the data showed grocery prices were up 3.1 percent year-on-year. File photo: Reuters
-
-US consumer inflation slowed slightly in November compared to the previous month, government data released on Thursday showed, in line with analyst expectations. The consumer price index (CPI) for November decreased by 0.1 percent compared to the previous month, data from the Bureau of Labour Statistics (BLS) showed, with the year-on-year figure coming in at 3.7 percent. October's data did not feature a year-on-year figure because there was no report a year earlier due to a government shutdown. November's CPI data shows a slowing in price increases but inflation remains well above the US Federal Reserve's long-term two-percent target. US households and businesses have been battered by years of higher-than-target inflation, with consumer prices up more than 30 percent since the start of the pandemic almost seven years ago. The new data showed a 4.6 percent drop in energy prices from the preceding month, in line with falling global oil and natural gas prices. Energy prices remain above the levels seen before US President Donald Trump launched the war on Iran, which has plunged the Middle East into violence and sent oil and gas prices skyrocketing. Year-on-year, energy prices are up 13.9 percent, the data showed. Food prices remain a concern for households, and the data showed grocery prices were up 3.1 percent year-on-year. The US Federal Reserve on Wednesday raised interest rates for the second time this year as it seeks to claw inflation back to its two-percent target. The Fed's preferred inflation gauge, based on the Personal Consumption Expenditures (PCE) index, hit a three-year high of 3.8 percent in October. (AFP)
-
-Edited by Cecil Wong
-
-
----
-### Anthropic CEO Dario Amodei named 'Person of the Year'
-
-*2026-12-11 07:12*
-
-Anthropic CEO Dario Amodei named 'Person of the Year'
-
-2026-12-11 HKT 07:12
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881087_1_20261211002402.jpg&q=75" alt="Time magazine said Amodei is the author of this &quot;dizzying moment&quot; and a &quot;prophet of the AI age&quot;. File photo: Reuters"></div>
-
-Time magazine said Amodei is the author of this "dizzying moment" and a "prophet of the AI age". File photo: Reuters
-
-Time magazine on Thursday named Anthropic chief executive Dario Amodei as its Person of the Year, heralding the tech entrepreneur as "author of this dizzying moment" in rapidly expanding AI capabilities. "Again and again, the biggest stories of the year led back to AI's exploding capabilities and, remarkably often, to Amodei himself," the magazine's editor-in-chief Sam Jacobs wrote in a letter to readers. "More than anyone else, Amodei is the author of this dizzying moment. "For pioneering a new form of intelligence, for giving voice to the promise and the risks of this new age, and for leading an epoch-defining race, Dario Amodei is TIME's 2026 Person of the Year." Time's Person of the Year selection is an acknowledgement of the year's most influential figure. The title last year went to "Architects of AI," highlighting the US tech titans whose work on cutting-edge artificial intelligence is transforming the world. The magazine, which is owned by Silicon Valley billionaire Marc Benioff, justified its selection by noting that AI had emerged as the most impactful technology in the world. In previous years, the title went to US President Donald Trump, singer Taylor Swift and Ukrainian leader Volodymyr Zelensky. Time noted that Anthropic, the maker of Claude and one of the world's leading AI companies, had emerged as "one of the most successful startups in history" in less than six years. "Claude, its family of AI models, is now used in warfare and classrooms, in boardrooms and biolabs; it is a fixation of spies and militaries, investors and policymakers," the magazine said. "In recent months, its capabilities have accelerated at frightening speed, outsmarting the best human mathematicians and finding vulnerabilities in the encryption systems that undergird the internet." Last month, a mathematician at Anthropic said that he had used the firm's Claude chatbot to prove the Riemann Hypothesis, a problem that has eluded mathematicians for more than 160 years. But Amodei's selection comes as pressure to rein in AI is mounting amid growing fears that artificial intelligence tools could slip out of human control – from autonomous bots going rogue online to people using the technology to create bioweapons. AI models are growing more powerful, including some that escaped their testing environments this summer and others that have exposed weaknesses in the encryption that keeps everyday online activity secure. Last month, Amodei rejected claims that he wanted humanity to give up its free will to AI. "No, I do not believe that we should 'surrender human free will' to AI systems, and it's absurd to suggest that I do," Amodei wrote in a lengthy post on X. "We should never sacrifice legitimacy or self-determination at the altar of efficiency or security," he added in the post, which came a week after Anthropic's record-setting stock market debut. (AFP)
-
-Edited by Cecil Wong
-
-
----
-### IMF says war taking 'heavy toll' on Iranian economy
-
-*2026-12-11 07:08*
-
-IMF says war taking 'heavy toll' on Iranian economy
-
-2026-12-11 HKT 07:08
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881097_1_20261211035422.jpg&q=75" alt="Iran declared a nationwide public holiday on Wednesday in an effort to save resources. File photo: Reuters"></div>
-
-Iran declared a nationwide public holiday on Wednesday in an effort to save resources. File photo: Reuters
-
-The International Monetary Fund said on Thursday the US-Israeli war against Iran had taken a "heavy toll" on that country's economy, with seaborne oil exports now non-existent amid a US naval blockade. "Our assessment is that it is at zero, that it is effectively stopped," IMF chief spokesperson Julie Kozack said of Iran's oil exports by sea, noting volumes had earlier dropped from around 1.8 million barrels per day before the war to around 0.3 million barrels per day from May to August. Kozack said Iranians were facing "extremely high" inflation of more than 80 percent for the last seven months and that the country's currency had lost 60 percent of its value against the US dollar in the last year. Iran has faced increasing economic pressure as part of the US-Israel war on the country, which began in February and plunged the region into violence. Tehran's retaliatory action targeted Washington's allies in the region and effectively blocked a key energy trading waterway, the Strait of Hormuz. Control of the strait remains contested, with both sides claiming they are operating a blockade. US naval forces routinely disable tankers that attempt to use Iranian ports. And Iran continues to fire on shipping that uses routes it hasn't approved – although US naval escorts successfully accompany at least some of the traffic through the strait. In August, Washington launched plans for the "economic asphyxiation" of Iran using sanctions and other measures. The sanctions have aimed to squeeze the country's economic lifelines, including its key energy export sector. The economic pain has begun to hit Iranians hard, with state TV reporting on Thursday that schools and universities across half of the country would be closed for more than a week to conserve energy. Iran had already declared a nationwide public holiday on Wednesday in an effort to save resources, closing government offices and public institutions for the day. Despite its substantial resources, Iran has long experienced shortages of natural gas, which is essential for heating systems in the country. (AFP)
-
-Edited by Cecil Wong
-
-
----
-### Quake jolts Venezuela, no major damage reported
-
-*2026-12-11 07:05*
-
-Quake jolts Venezuela, no major damage reported
-
-2026-12-11 HKT 07:05
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881109_1_20261211070547.jpg&q=75" alt="Acting President Delcy Rodriguez said the shallow tremor was felt strongly, but no significant damage was immediately reported. File photo: Reuters"></div>
-
-Acting President Delcy Rodriguez said the shallow tremor was felt strongly, but no significant damage was immediately reported. File photo: Reuters
-
-A low-magnitude but shallow earthquake, lasting seconds, shook Venezuela's capital Caracas and several other locations around the country on Thursday, though acting President Delcy Rodriguez said there were no reports of significant damage. Twin earthquakes struck the country in June, killing at least 6,500 people and causing billions of dollars in damage. The US Geological Survey said the 4.6-magnitude quake struck offshore at a depth of 10 kilometres just opposite La Guaira state, which suffered widespread damage and deaths in the June quakes. The Venezuela Seismological Investigations Foundation had earlier registered the quake as 4.3 magnitude at 1.6 kilometres deep. Rodriguez in a call broadcast on state television cited the metrics from the local seismological agency and said the shallow depth meant the quake was felt strongly. "So far, we do not have reports of any significant damage but we continue following and are permanently monitoring," Rodriguez said. Reuters witnesses in Caracas reported communications and electricity were working. Zulay Barrios, 64, said she clutched a table to steady herself as the ground shook in Caracas. "It was horrible. The table moved, I grabbed onto it, and I heard a horrible noise in the earth," she said. Thursday's quake epicentre was 19.6 km from Caraballeda, according to the USGS. That coastal town is about 15 km from Caracas. (Reuters)
-
-Edited by Cecil Wong
-
-
----
-### Nvidia unveils AI chip supply overhaul
-
-*2026-12-11 06:52*
-
-Nvidia unveils AI chip supply overhaul
-
-2026-12-11 HKT 06:52
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881107_1_20261211065239.jpg&q=75" alt="Nvidia CEO Jensen Huang leaves the US Capitol after a closed House Intelligence Committee hearing. Photo: Reuters"></div>
-
-Nvidia CEO Jensen Huang leaves the US Capitol after a closed House Intelligence Committee hearing. Photo: Reuters
-
-Nvidia chief Jensen Huang pledged on Thursday to overhaul how the US technology giant supplies advanced artificial intelligence systems to cloud providers, retaining ownership of the equipment to prevent restricted chips from being diverted to China. The pledge came in remarks prepared for a closed-door House Intelligence Committee hearing. "Let me be clear: we comply with export control laws and we have fully cooperated with the Justice Department... But compliance alone is not enough," Huang said in a statement released as he arrived for the hearing. "That is why we are making a significant change in how we do business, to stop diversion and better protect our national security." Under the plan, Nvidia would supply regional cloud providers – companies offering computing power to other businesses – with complete AI computer systems while retaining ownership throughout their working lives. The company would conduct periodic physical inspections and deploy technology to verify the identity and location of its graphics processing units, the powerful chips used to run AI applications. Cloud providers would have to disclose their end users and obtain any required US government licenses before granting access. Nvidia would also share intelligence with Washington to help detect unauthorised use. Huang said the new arrangements would apply immediately to the company's latest Vera Rubin systems offered to regional cloud providers, in coordination with US authorities. "A cloud provider cannot resell systems it does not own," he said, arguing that the proposed safeguards would have addressed concerns surrounding Singapore-based Megaspeed International. "The supply chain for chips and computers is vast and complex. That complexity explains how diversion happens. It does not excuse it," he said. The hearing marked Huang's third congressional grilling in little more than a week. The billionaire also apologised for his affair with Alice Huang, a former Megaspeed executive who is alleged to have ties to Chinese intelligence by some US officials. Beijing denies the allegations. "My affair with Alice Huang was a serious personal mistake. It also reflected poor judgment about security. So did my handling of my devices," he said. "I have seen no evidence that they were compromised, but that is not the standard." Huang resigned as chief executive on November 12 after the scandal erupted, only to return 11 days later following pressure from US President Donald Trump on Nvidia's board. Huang left at the end of the session without commenting. (Agencies)
-
-Edited by Cecil Wong
-
-
----
-### Wall St tumbles as AI fears jolt tech
-
-*2026-12-11 06:38*
-
-Wall Street's main indexes tumbled about 3 percent on Thursday as a selloff in AI-aligned stocks gathered momentum...
-
-Wall St tumbles as AI fears jolt tech
-
-2026-12-11 HKT 06:38
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881106_1_20261211063830.jpg&q=75" alt="The Dow sank 3.1 percent in its biggest one-day drop since early November. Photo: Reuters"></div>
-
-The Dow sank 3.1 percent in its biggest one-day drop since early November. Photo: Reuters
-
-Wall Street's main indexes tumbled about 3 percent on Thursday as a selloff in AI-aligned stocks gathered momentum over renewed financing concerns, while the latest inflation data did little to soothe worries about further US interest-rate hikes. The S&P 500 information technology sector fell 3.8 percent, the biggest drag on the benchmark index during the session after Nvidia-backed Nscale announced it was pausing work at its West Virginia data centre while it sought financing. Shares in Caterpillar tumbled 7.8 percent, pressuring the blue-chip Dow because the construction equipment giant is a key supplier for data centre builders. The news also pressured neocloud companies. CoreWeave fell 6.4 percent and Nebius dived 9.9 percent. Investors were still digesting the US Federal Reserve's quarter-percentage-point interest rate increase on Wednesday and its projection of two rate hikes in 2027. The latest inflation report showed US consumer prices fell in November as gasoline prices retreated. But it also showed stubbornly high inflation, which kept traders anxious about interest rates. "The broad-based selling that we're seeing is a function of slower growth concerns because of a tighter Fed monetary policy path. That is being amplified by fears of the sustainability of the AI build-out right now and the access to capital," said Jeff Schulze, head investment strategist at Franklin Templeton Institute. Several factors, rather than a singular worry, drove the market's decline, along with a lack of positive catalysts, according to Carol Schleif, chief market strategist at BMO Private Wealth. "The worry-closet door is wide open. It's like opening a messy hall closet where any potential concern people had in the past few months all came flooding out together," said Schleif, noting that concerns about AI and inflation were exacerbated by the sale of money-losing stocks close to year-end to reduce investors' tax bills. "It's year-end, so you've also got some tax-loss trading going on, so anything that's down is going to get extra pressure between here and year-end as people sell to realise the loss," she said. Shares in AI-chip leader Nvidia sank 5.5 percent for its sixth losing session of the last seven. The company's delayed regulatory filings on Wednesday showed it slashed CEO Jensen Huang's salary to US$1 a year following revelations of his affairs. Also, the chipmaker said data-centre partners were struggling to secure financing, land and power for projects, its first warning about rising AI financing risks. Meanwhile, after the Fed meeting, brokerages including Morgan Stanley and Barclays raised rate-hike forecasts for next year to at least two. Separately, data showed initial jobless claims rose to 193,000 in the week ended December 5, above an expected 191,000. The Dow Jones Industrial Average fell 1,586.58 points, or 3.1 percent, to 49,148.59, its biggest one-day drop since November 5. The S&P 500 lost 211.50 points, or 2.9 percent, to close at 7,046.57 for its deepest daily drop since November 20. This was also the case for the Nasdaq Composite, which lost 729.04 points, or 3 percent, to finish at 23,334.34. The Cboe volatility index added 5.5 points to finish at 26.23, its highest close since November 26. Going against the trend was Broadcom, whose shares rallied 2 percent, the only tech stock up for the day after the chip designer raised its fiscal 2027 AI semiconductor revenue forecast. Adobe fell just under 2 percent after the midpoint of the Photoshop maker's 2027 revenue forecast fell short of estimates. And networking technology firm Ciena's shares plunged 11.6 percent after its fourth-quarter profit missed expectations. (Reuters)
-
-Edited by Cecil Wong
-
-
----
-### Eisenkot ousts Netanyahu as PM, promises 'new chapter'
-
-*2026-12-11 05:20*
-
-Eisenkot ousts Netanyahu as PM, promises 'new chapter'
-
-2026-12-11 HKT 05:20
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881099_1_20261211050915.jpg&q=75" alt="Gadi Eisenkot had aligned with an ultra-Orthodox party in order to cobble together a coalition that parliament would approve. Photo: Reuters"></div>
-
-Gadi Eisenkot had aligned with an ultra-Orthodox party in order to cobble together a coalition that parliament would approve. Photo: Reuters
-
-Jamie Clarke reports
-
-Gadi Eisenkot ousted the polarising Benjamin Netanyahu as Israel's prime minister on Thursday, promising to get to work healing the country's divisions and rehabilitating an international image battered by the Gaza war and settler violence in the West Bank. Right-wing lawmakers loudly and persistently heckled Eisenkot as he calmly read out a speech to parliament, which hours later approved his diverse left-to-right government backed by members of Israel's Arab minority. Refusing to acknowledge the shouts, the former general deplored the tensions that proliferated under Netanyahu, Israel's longest-serving prime minister whose tenure will be remembered for Hamas's attack on October 7, 2023, the deadliest day in the country's history. "Israel needs new leadership that will close the chapter of October 7, of rupture and division, and begin a new chapter in Israel's history," Eisenkot said. "A chapter in which we put things right, heal and strengthen the bonds that unite us." Under the combative Netanyahu, Israel has faced intensifying criticism around the world including in its historic defender, the United States, where Democrats will likely take a tougher line when they assume control of Congress next month. Israel's relentless attacks in retaliation for October 7 have reduced Gaza to rubble, and European powers have imposed targeted sanctions in outrage over widespread violence by extremist settlers in the occupied West Bank. "The government will begin the long and complex task of restoring Israel's international standing, with particular emphasis on our standing in the community of democracies and among our allies in Europe," Eisenkot said. "To our friends around the world, and particularly in the United States, I say: we hear your concerns." The son of working-class Moroccan immigrants, the 66-year-old Eisenkot is the first Israeli prime minister who is not Ashkenazi, Jews who trace their recent heritage to Europe. After inconclusive elections on October 27, Eisenkot cobbled together a diverse coalition that ranges from left to right, includes secular and ultra-Orthodox Jews, and enjoys outside support from Arab-Israelis. Netanyahu – who has been in and out of power for three decades, governing for the last four years with the far right – became opposition leader and vowed to topple the government based on "fraud and lies." "I will lead you in a daily struggle against this bad, dangerous left-wing government to bring it down, and with God's help, it will happen much sooner than you think," Netanyahu said in remarks boycotted by a number of lawmakers. Netanyahu's allies chanted during the parliamentary vote "there is no Jewish majority" after Eisenkot received votes from Arab-Israelis – descendants of Palestinians who stayed after Israel's creation in 1948. The community had voted in record numbers fuelled by anger over the outgoing government. Eisenkot in his speech denounced the "ugly" rhetoric against Arab citizens in recent weeks, saying it went against Israel's core values. Hoping to reduce reliance on Arab-Israeli lawmakers, Eisenkot aligned with an ultra-Orthodox party whose near-singular focus is on preserving an exemption for religious students from military service. The alliance led to "no" votes from several members of Eisenkot's bloc who resent the exemption at a time when reservists are stretched thin. The bloc is mostly united around intense dislike towards Netanyahu. In liberal Tel Aviv, hundreds threw a public dance party, beating drums and waving flags to celebrate his fall. Since the Hamas attack, Netanyahu has ordered strikes in Gaza, the West Bank, Iran, Lebanon, Syria, Yemen and Qatar. Netanyahu kept Israel on a knife's edge in the weeks since the election with repeated threats to resume the war on Iran. Eisenkot, and apparently US President Donald Trump, refused to back an attack in the immediate term. Trump, who had endorsed Netanyahu and joined his war on Iran, said on Thursday he believed Eisenkot, to whom he spoke by phone last week, would make an "excellent" prime minister. Eisenkot in his speech vowed to prevent Iran from obtaining nuclear capabilities and warned that the Gaza war was not over. He named as defence minister and his number two Avigdor Liberman, a veteran hawk who resigned from the same position under Netanyahu in 2018, calling him too soft on Hamas. By contrast, Eisenkot put Israel's most prominent liberal, Yair Golan, in charge of internal security, a role in which he can try to crack down on settler violence in the West Bank. Yair Lapid, an urbane former television presenter, returns as foreign minister. "There's a new dawn of leadership in Israel," said Yonatan Shalev, an Eisenkot ally who at 24 is the youngest-ever member of parliament. "We want to reconnect to the world once again and not to be an isolated pariah state." Netanyahu faces an arrest warrant from the International Criminal Court over alleged war crimes in Gaza, as well as a corruption trial at home in which he loses his political leverage upon leaving office. Netanyahu denies all the charges. Keeping a longstanding promise, Eisenkot vowed to move quickly with an independent commission into security failures that allowed the October 7 attack, a move long resisted by Netanyahu. (AFP)
-
-Edited by Robert Kemp
-
-
----
-### Trump says US will extend trade truce with China
-
-*2026-12-10 22:51*
-
-Trump says US will extend trade truce with China
-
-2026-12-10 HKT 22:51
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881086_1_20261210225104.jpg&q=75" alt="Presidents Xi Jinping and Donald Trump, who held talks in Shenzhen last month, are set to meet again in Miami next week. File photo: Reuters"></div>
-
-Presidents Xi Jinping and Donald Trump, who held talks in Shenzhen last month, are set to meet again in Miami next week. File photo: Reuters
-
-Jamie Clarke reports
-
-US President Donald Trump said on Thursday that the US will extend the trade truce with China, ahead of a meeting with President Xi Jinping next week. The leaders are due to meet for a fourth time this year at the Group of 20 summit in Florida. They were expected to discuss extending their trade truce, which expires on January 10. "We'll extend it, yeah," Trump said, when asked about the truce. "They’re going to buy a lot more soybeans and other things. They’ve already promised." Friction between the world's two biggest economies has been building up over US restrictions on exports of advanced AI chips made by Nvidia and other suppliers, as well as what Washington describes as Chinese industrial overcapacity which Beijing denies. Trump's proposed tariff hikes earlier this month are within the bounds of the trade truce, but the US left room for more, raising the stakes for the Miami meeting, as well as risks for China's economic performance next year. (Reuters, additional reporting by AP)
-
-Edited by Edmond Fong
-
-
----
-### Wang Fuk residents warned of false messaging account
-
-*2026-12-10 22:00*
-
-Wang Fuk residents warned of false messaging account
-
-2026-12-10 HKT 22:00
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881072_1_20261210220032.jpg&q=75" alt="The Social Welfare Department says it has passed the case to the police for follow-up. File photo: RTHK"></div>
-
-The Social Welfare Department says it has passed the case to the police for follow-up. File photo: RTHK
-
-The Social Welfare Department (SWD) on Thursday issued a warning about a fraudulent messaging application account targeting Wang Fuk Court residents. "The fraudulent account, bearing the departmental logo of the SWD, falsely claimed to be representing a member of the SWD staff, luring Wang Fuk Court residents to respond to its messages or click on unknown hyperlinks embedded for stealing their personal and bank account information," the department said in a statement. "The SWD emphasises that the account has no connection with the department." The department has referred the case to the police for follow-up. Wang Fuk Court residents were told not to respond to any messages from the account or provide any personal information. And anyone who has offered personal information to the account should contact the police.
-
-Edited by Edmond Fong
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880032_1_20261202123340.jpg&q=75" alt="More Wang Fuk Court residents retrieve belongings"></div>
-
-More Wang Fuk Court residents retrieve belongings
-
-2026-12-02 HKT 12:58
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1879644_1_20261129113352.jpg&q=75" alt="Tuen Mun scaffolding fire 'likely caused by cigarette'"></div>
-
-Tuen Mun scaffolding fire 'likely caused by cigarette'
-
-2026-11-29 HKT 11:54
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1879596_1_20261128153713.jpg&q=75" alt="Gold Medal for Bravery for fallen firefighter"></div>
-
-Gold Medal for Bravery for fallen firefighter
-
-2026-11-28 HKT 16:18
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1879584_1_20261128113838.jpg&q=75" alt="'Decision on Wang Fuk site's future may take years'"></div>
-
-'Decision on Wang Fuk site's future may take years'
-
-2026-11-28 HKT 13:11
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1879412_1_20261126215905.jpg&q=75" alt="Flowers moved to make room at remembrance site: govt"></div>
-
-Flowers moved to make room at remembrance site: govt
-
-2026-11-26 HKT 22:31
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1879360_1_20261126160708.jpg&q=75" alt="Tai Po fire victims remembered, one year on"></div>
-
-Tai Po fire victims remembered, one year on
-
-2026-11-26 HKT 16:07
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1879336_1_20261126113029.jpg&q=75" alt="Govt pledges continued support for Wang Fuk residents"></div>
-
-Govt pledges continued support for Wang Fuk residents
-
-2026-11-26 HKT 12:16
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1879235_1_20261125171726.jpg&q=75" alt="CE pledges full support for Wang Fuk Court residents"></div>
-
-CE pledges full support for Wang Fuk Court residents
-
-2026-11-25 HKT 17:36
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1879181_1_20261125111719.jpg&q=75" alt="'Bid-rigging task force proves powerful deterrent'"></div>
-
-'Bid-rigging task force proves powerful deterrent'
-
-2026-11-25 HKT 11:41
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1879042_1_20261124104204.jpg&q=75" alt="Building-upkeep sector warned bid-rigging days over"></div>
-
-Building-upkeep sector warned bid-rigging days over
-
-2026-11-24 HKT 11:20
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1879026_1_20261124093714.jpg&q=75" alt="HK$630m new support measures for Wang Fuk Court"></div>
-
-HK$630m new support measures for Wang Fuk Court
-
-2026-11-24 HKT 09:37
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1878978_1_20261123211559.jpg&q=75" alt="Govt to speed up building maintenance reforms: CE"></div>
-
-Govt to speed up building maintenance reforms: CE
-
-2026-11-23 HKT 21:35
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1878969_1_20261123192211.jpg&q=75" alt="Govt task force 'dismantles bid-rigging syndicate'"></div>
-
-Govt task force 'dismantles bid-rigging syndicate'
-
-2026-11-23 HKT 19:39
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1878901_1_20261123105442.jpg&q=75" alt="'Longer approval time worth it for major projects'"></div>
-
-'Longer approval time worth it for major projects'
-
-2026-11-23 HKT 11:32
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1878624_1_20261120183331.jpg&q=75" alt="Govt going all out to help Wang Fuk residents: CS"></div>
-
-Govt going all out to help Wang Fuk residents: CS
-
-2026-11-20 HKT 18:47
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1878589_1_20261120141409.jpg&q=75" alt="Stiffer penalties in works in Buildings Ordinance fix"></div>
-
-Stiffer penalties in works in Buildings Ordinance fix
-
-2026-11-20 HKT 15:50
-
-標籤：enca_taipofire
-
-
----
-### Key conference highlights economic priorities
-
-*2026-12-10 21:32｜Edmond Fong*
-
-Key conference highlights economic priorities
-
-2026-12-10 HKT 21:32
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881079_1_20261210213203.jpg&q=75" alt="President Xi Jinping delivers an important speech at the Central Economic Work Conference. Photo: Xinhua"></div>
-
-President Xi Jinping delivers an important speech at the Central Economic Work Conference. Photo: Xinhua
-
-Beijing has pledged to boost domestic consumption and imports while upgrading the industrial sector and leading advanced technologies, according to the Central Economic Work Conference held on Wednesday and Thursday. President Xi Jinping, who's also general secretary of the Communist Party of China Central Committee, attended the conference in Beijing and delivered an important speech, Xinhua News Agency reported. The Central Economic Work Conference is key Party gathering that sets the policy agenda and targets. In his speech, Xi reviewed the country's economic work in 2026, analysed the current economic situation and made arrangements for next year's economic work. The meeting stressed that the world's second-largest economy has forged ahead steadily in 2026. It also noted that many new changes have emerged. "Changes unseen in a century are unfolding across the world at a faster pace and relations between major countries have an important bearing on the international landscape, resulting in dynamics that exert a profound impact on the domestic development," according to the meeting. It stressed the need for China to overcome various difficulties as it seeks to maintain stable growth, adjust the economic structure, prevent risks and improve people's well-being. Officials also vowed to "appropriately expand imports to promote balanced trade development", and to raise domestic demand, CCTV reported. The country's trade surpluses have drawn complaints from some of its key trading partners. On artificial intelligence, the leaders said they would step up "risk prevention" to protect data and networks, at a time of growing concern for the future of cybersecurity. Beijing has set a GDP growth target of 4.5-5 percent for the year. (Xinhua & agencies)
-
-Edited by Edmond Fong
-
-
----
-### Evening News on TV32 - Dec 10
-
-*2026-12-10 20:45*
-
-Top stories for Thursday, Dec 10, 2026 ...
-
-Evening News on TV32 - Dec 10
-
-2026-12-10 HKT 20:45
-
-- Hong Kong banks put their interest rates up following hikes by the Monetary Authority and Fed. - The government warns that hackers are stronger than Hong Kong's defences. - Beijing slams US legislation that could ban Chinese cars.
-
-Top stories for Thursday, Dec 10, 2026

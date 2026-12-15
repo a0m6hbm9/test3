@@ -1,3 +1,67 @@
+### https://www.facebook.com/share/v/16aq31qKqZT/?mibextid=wwXIfr
+
+*2026-12-15 00:44｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/v/16aq31qKqZT/?mibextid=wwXIfr
+
+
+---
+### https://www.facebook.com/share/v/1eCXp7uxWK/
+
+*2026-12-15 00:26｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/v/1eCXp7uxWK/
+
+
+---
+### https://youtube.com/shorts/hee_ofja7Qw?si=7z6oN30VrU4LqbV9
+
+*2026-12-15 00:14｜Cofacts 真的假的（社群查核資料）*
+
+https://youtube.com/shorts/hee_ofja7Qw?si=7z6oN30VrU4LqbV9
+
+
+---
+### 發現下圖的裝置
+
+*2026-12-14 23:01｜Cofacts 真的假的（社群查核資料）*
+
+發現下圖的裝置
+
+請通報「調查局」
+
+目前
+
+宜蘭、桃園、高雄沿海
+
+共發現47個
+
+此裝置
+
+屬高精度定位服務業者
+
+「GEODNET」
+
+該公司雖於美國與新加坡註冊，但其定位部門主管Yudan Yi曾任職於「千尋位置」。千尋位置是由中國兵器工業集團與阿里巴巴合資成立，負責提供中國「北斗衛星」地基增強服務
+
+該公司透過Facebook刊登廣告，以「每年500美元報酬」及「免費高精度定位服務」為餌，誘募台灣民眾在自家屋頂架設「全球導航衛星系統」（GNSS）基準站
+
+安全單位證實，這套設備可供中國「北斗衛星」精確定位，導引飛彈、無人機精準攻擊
+
+若戰時北斗衛星遭電子干擾而失效，這些散布在台灣的地面站台就能直接構成「局部導航備援網」
+
+此裝置連上台灣的網路傳送資料時，會成為駭客入侵並竊取機密的中繼站
+
+
+---
+### https://youtube.com/shorts/44NScMzu7QY?si=Y6pf9RXFCtPqQuHf
+
+*2026-12-14 22:28｜Cofacts 真的假的（社群查核資料）*
+
+https://youtube.com/shorts/44NScMzu7QY?si=Y6pf9RXFCtPqQuHf
+
+
+---
 ### That shit happens! Real life, I’ll stomp you fuck out!
 
 *2026-12-14 21:29｜Cofacts 真的假的（社群查核資料）*
@@ -1983,135 +2047,3 @@ https://youtube.com/shorts/r5WU6q1qyAE?si=hSC9_-nm0vuMn7KQ
 *2026-12-13 12:16｜Cofacts 真的假的（社群查核資料）*
 
 https://vt.tiktok.com/ZSGkxwgq7/
-
-
----
-### https://www.facebook.com/share/r/1CmJLvPK3n/?mibextid=wwXIfr
-
-*2026-12-13 12:02｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/r/1CmJLvPK3n/?mibextid=wwXIfr
-
-
----
-### https://www.instagram.com/reel/DbNvd8eh4Bt/?cnvx=Z2MycHY4cXViZnA=
-
-*2026-12-13 11:48｜Cofacts 真的假的（社群查核資料）*
-
-https://www.instagram.com/reel/DbNvd8eh4Bt/?cnvx=Z2MycHY4cXViZnA=
-
-
----
-### 首次合作「讓公司挺你」
-
-*2026-12-13 11:22｜Cofacts 真的假的（社群查核資料）*
-
-首次合作「讓公司挺你」
-
-程式測試員 成功提領實證
-
-17:03
-
-已讀 這樣要怎麼詐騙呢?
-
-。 程式測試員
-
-活動儲菌存款 ∠
-
-對對對 17:04
-
-054840T0Y00045
-
-轉帳
-
-提款
-
-存款 分享帳號
-
-就是這樣我才選擇跟你們合作看看的!
-
-17:04
-
-$357,783
-
-可用餘 $357,783
-
-有這筆錢我終於可以把之前借的信用貸
-
-款還清了。
-
-17:05
-
-當日成功提領
-
-17:06 以後對於自身的財務規劃需要謹慎打理唷!
-
-$357,783
-
-已經收到獲利了! 17:00
-
-程式測試員 林先生
-
-必須好好給你們一個好評!
-
-回饋好評
-
-真的很專業又很有耐心,過程都透明,
-
-讓我很放心
-
-17:08
-
-當初跟你們配合還以為是詐騙
-
-真不好意思是我想太多了
-
-17:02
-
-已請
-
-17:02
-
-林先生別這樣說
-
-會再介紹朋友給你們的!謝謝
-
-17:10
-
-已讀
-
-17:02
-
-只是我們公司提供資金,
-
-也提供技術支援
-
-已請
-
-17:03
-
-第一您的財物沒有損失,第二您的資料
-
-也沒有提供給我們,提款跟資產分配都是
-
-您實際操作。
-
-+ 輸入訊息
-
-有機會一定會介紹朋友來合作的! 17:08
-
-17:09
-
-感謝林先生的信任與支持!
-
-我們會持續提供最優質的服務
-
-資金由您操作|
-
-利潤當日提領
-
-技術專人支援
-
-過程公開透明
-
-立即領取限定回饋名額

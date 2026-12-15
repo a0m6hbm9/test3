@@ -1,3 +1,377 @@
+### 國1統聯客運追撞大貨車「車頭全毀」！　駕駛遭夾、13人送醫 - 生活
+
+*2026-12-15 09:35｜華視新聞網*
+
+國1統聯客運追撞大貨車「車頭全毀」！ 駕駛遭夾、13人送醫
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/44/9b/92/4d/449b924d97b0d8f88cbaea32f29409d5.webp" alt="(圖/資料照片)"></div><p align="center"><em>(圖/資料照片)</em></p>
+
+國道1號南向335.9K、台南仁德段今(15)日清晨5時許發生一輛統聯客運與一輛大貨車碰撞事故，客運車頭變形全毀，車上包含客運駕駛在內共造成13人受傷。統聯客運則表示，駕駛腳遭夾住，所幸意識清醒；乘客大多數為輕傷，皆已送醫治療，事故原因尚待釐清。
+
+今清晨5時許，一輛統聯客運從台北發車開往高雄，行經國道1號南向335.9K台南仁德路段時，與另輛大貨車發生事故。客運車頭嚴重變形，62歲吳姓駕駛一度受困，另外車上還有12名乘客也受傷送醫，73歲林姓大貨車駕駛則未受傷。
+
+統聯客運表示，事故詳細細節正在了解中，初步掌握事故第一時間因車頭毀損，駕駛腳遭夾住，所幸意識清醒可回報，受傷乘客已搭救護車送醫治療，大多是輕傷。公司已派員前往各醫院探視，並致慰問金，也會協助辦理出院。
+
+另外，公路局也表示，將前往客運與大貨車兩家業者公司進行全面安全查核。
+
+[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
+
+環團發布能源韌性兵推模擬 籲建置地方風險地圖
+
+配合禁用廚餘養豬 環境部籲縣市訂處理費用標準
+
+校事會議擬回歸教評會機制 調查人員比例成爭點
+
+家庭雇主外籍看護空窗期擬取消 勞動部1個月內提方案
+
+吳德榮：20日起冷空氣南下 台北低溫探14度以下
+
+立榮台北－花蓮航線載客率約24％ 將減班因應
+
+章魚燒「玩出新滋味」！ 雞蛋沙拉.番茄醬+起司吸客
+
+年終加碼100元變200元！中市府推「甲安埔美食物調券」 發放時間、地點一次看
+
+國1彰化段嚴重車禍「4車連環撞」 3人搶救不治、16人輕重傷
+
+短影音恐影響孩子專注力 專家籲每日閱讀1小時
+
+15日天氣似今天 20日愈晚愈冷中部以北低溫探13度
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/56/4a/2f/2b/564a2f2b6ed05c8062de2b377fbf97af.webp"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112017.jpg"></div>
+
+哥倫比亞爆襲擊14死 當局懸賞95萬元緝凶
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112016.jpg"></div>
+
+空服員比乘客多！ 華信明年2/11起停飛高雄-花蓮線
+
+標籤：車禍、客運、大貨車、國道
+
+
+---
+### 曬與彭于晏母合照　始源喊「媽媽　照顧好自己」 - 娛樂
+
+*2026-12-15 09:00｜華視新聞網*
+
+曬與彭于晏母合照 始源喊「媽媽 照顧好自己」
+
+韓團Super Junior成員始源，在社群上曬出與彭于晏的合照，還稱呼對方的母親「媽媽」。
+
+始源近期因拍攝電影、戲劇而待在台灣半年，始源發文回憶2014年與彭于晏拍攝「破風」時，他的母親曾帶便當到片場。始員受傷時，彭于晏母親更心疼落淚，一直照顧始員，甚至回韓國當兵，彭于晏與母親更親自前往探望，讓始源感性喊話「媽媽，下次讓我請妳吃飯，要好好照顧自己」。
+
+[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
+
+「洋流」惡搞成「佯瘤」 沈伯洋：對合照者不好意思
+
+搶Jolin門票 阿本刷卡成功卻顯示「付款失敗」
+
+新片狂被李多慧嚇 徐若瑄演法醫殯儀館取景不害怕
+
+馬斯克親赴輝達總部送暖 帶兩孩和黃仁勳合照
+
+普丁變哈比人！ 普丁與莫三比克總統合照惹議
+
+王彩樺蹲馬步自爆「上緊下鬆」想放屁！郭子乾首演就惹怒陳亞蘭
+
+沈伯洋小水滴線上見 蔣萬安同學PO老照片催票
+
+犯人越獄搬大銀幕 「高寮大劫」票房破4220萬
+
+始源吃完暴紅！火鍋店訂位滿 花生糖老店電話被打爆
+
+子瑜AAA演出突遭取消！總製作人曬合照喊一句 全網怒了：請解釋
+
+天團魔力紅2027高雄演唱會 「不可抗力因素」取消
+
+蔡依林6場演唱會24萬張門票售罄 18日釋票
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/eb/47/5e/2c/eb475e2c17cdf45e5d797c968a52c896.webp"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612023107601.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611253105308.jpg"></div>
+
+標籤：合照、彭于晏、始源
+
+
+---
+### 哥倫比亞爆襲擊14死　當局懸賞95萬元緝凶 - 國際
+
+*2026-12-15 09:00｜華視新聞網*
+
+哥倫比亞爆襲擊14死 當局懸賞95萬元緝凶
+
+南美洲哥倫比亞考卡省，有武裝暴力團體發動襲擊，造成14人死亡。
+
+案發現場血跡斑斑，牆壁上還留有不少彈孔。當局表示,死者年紀都介於18到23歲間，當時正在參加聚會。同時懸賞1億哥倫比亞披索、大約新台幣95萬元，希望儘快破案。
+
+[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
+
+川普G20演說力讚關稅政策 習近平稱處理貿易失衡應擴大合作
+
+范德賴恩G20批普丁阻礙和平 籲盡速結束俄烏戰火
+
+G20開幕 高市：不容任何人武力單方改變現狀
+
+川普G20峰會開幕致詞 稱將與習近平討論AI
+
+FBI懸賞1.6億台幣毒梟 與墨西哥警激烈槍戰落網
+
+美期中選舉前夕！ 川普懸賞百萬美元抓選舉舞弊
+
+普丁G20否認俄羅斯侵略 烏克蘭抨擊謊話連篇
+
+G20場邊川普與越南簽貿易協議 美國印度也簽署
+
+北韓年底擬調整核計畫 警告日本成重要目標
+
+沙國與葉門武裝組織「青年運動」衝突持續升級
+
+駐巴西代表處攜僑界歲末送暖 捐物資助弱勢家庭過節
+
+G20峰會 梅洛尼火力全開嗆普丁、提3建言促成長
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611213103905.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610273094301.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202609/202609173080021.jpg"></div>
+
+標籤：懸賞、襲擊、武裝
+
+
+---
+### 空服員比乘客多！　華信明年2/11起停飛高雄-花蓮線 - 綜合
+
+*2026-12-15 09:00｜華視新聞網*
+
+空服員比乘客多！ 華信明年2/11起停飛高雄-花蓮線
+
+華信航空，高雄到花蓮的航線，因載客率不佳，10月起，從每周7班減為5班，但載客率依舊低迷。
+
+因此，華信航空公告，明年2月11日起停飛高雄至花蓮航線，董事長表示，因為這條航線常常只有個位數，有時甚至空服員比乘客多，虧損太多，不得已做出這樣決定，並表示旅客如果手上有票，可以在終止營運前搭乘，或是在有效期限內辦理全額退票。
+
+[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
+
+荷莫茲海峽供應風險加劇 國際油價交投清淡小升
+
+拆解GEODNET礦機！ 裝設地點專家：涵蓋紅色沙灘
+
+AI熱潮及聯準會升息引發投資人疑慮 美股收盤挫跌
+
+年給500美元架定位站 國安單位：恐助精準攻擊
+
+市場靜待ECB利率決策和通膨數據 歐股收盤走勢分歧
+
+9大投行看旺美股 標普500指數2027年底有望大漲20%
+
+市場關注G20峰會 美股早盤走高那指勁揚1.2%
+
+搶攻AI商機 SK海力士擬赴日設首座晶圓廠
+
+「雙子座流星雨」登場 每小時150顆照亮夜空
+
+2越南航空公司與美企簽260億美元訂單 為貿易協議打頭陣
+
+內線交易案延燒長榮鋼鐵 張國華夫妻再遭告發
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112010.jpg"></div>
+
+搶Jolin門票 阿本刷卡成功卻顯示「付款失敗」
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112011.jpg"></div>
+
+川普G20峰會開幕致詞 稱將與習近平討論AI
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112012.jpg"></div>
+
+G20開幕 高市：不容任何人武力單方改變現狀
+
+標籤：花蓮、華信、航空、航線
+
+
+---
+### 「雙子座流星雨」登場　每小時150顆照亮夜空 - 綜合
+
+*2026-12-15 08:55｜華視新聞網*
+
+「雙子座流星雨」登場 每小時150顆照亮夜空
+
+天文迷看過來，2026年壓軸的「雙子座流星雨」，昨晚登場。
+
+台北市立天文館表示，今年雙子座流星雨，每小時最多可欣賞150顆，而且不受月光影響，從昨晚至今天凌晨，流星數量最多，雖輻射點位於雙子座，但實際上，流星會從四面八方劃過天際，因此吸引不少追星族守夜觀星。
+
+[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
+
+荷莫茲海峽供應風險加劇 國際油價交投清淡小升
+
+AI熱潮及聯準會升息引發投資人疑慮 美股收盤挫跌
+
+雙子座流星雨12/14極大登場！ 平安夜還有「年度最大滿月」
+
+雙子座流星雨來了！ 氣象署揭最佳觀測時間.地點
+
+9大投行看旺美股 標普500指數2027年底有望大漲20%
+
+言承旭、吳建豪、周渝民攜手阿信 斥資5億唱進大巨蛋
+
+2越南航空公司與美企簽260億美元訂單 為貿易協議打頭陣
+
+十月星空精彩看點 土星衝、火星遇蜂巢星團、獵戶座流星雨接力登場
+
+市場關注G20峰會 美股早盤走高那指勁揚1.2%
+
+市場靜待ECB利率決策和通膨數據 歐股收盤走勢分歧
+
+搶攻AI商機 SK海力士擬赴日設首座晶圓廠
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/44/20/55/94/4420559400d69f71f85ef0036a7ddf08.webp"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612133111435.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/9b/03/10/44/9b0310447d2b640a9a77c416863d576f.webp"></div>
+
+標籤：流星雨、天文、雙子座
+
+
+---
+### 東北季風續影響　今迎風面濕涼.沿海強陣風 - 氣象
+
+*2026-12-15 08:55｜華視新聞網*
+
+東北季風續影響 今迎風面濕涼.沿海強陣風
+
+今(15)日持續受東北季風影響，基隆北海岸、大臺北地區、東半部及恆春半島有局部短暫雨，桃園亦有零星降雨機率，其他地區為多雲到晴；氣溫方面，夜晚清晨中部以北及宜花低溫約17、18度，其他地區為18至20度，白天高溫在北部及宜花僅19到21度，整日仍偏涼，外出請加件外套做好保暖，其他地區則可來到27、28度，感受較舒適溫暖，留意日夜溫差較大。
+
+[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
+
+挑戰入冬首波冷氣團！ 週末有感降溫「低溫下探12度」
+
+北海岸.宜花蓮大雨!東北季風今明溼涼 週日好天氣
+
+東北季風減弱高溫飆30度 基.宜花山區防大雨
+
+北.宜甩雨濕涼 週末挑戰「首波冷氣團」探12度
+
+東北季風襲！迎風面大雨 北部濕涼南北溫差大
+
+鋒面襲+東北季風增強 北東濕涼沿海強陣風
+
+今雨緩天氣穩定 北台氣溫回升高溫上看30度
+
+今中南部逾30度 北.東部晚起變天轉雨降溫
+
+週末回溫!東北季風減弱 北東短暫雨 各地多雲到晴
+
+東北季風逐漸減弱 溫度回升 迎風面仍須留意局部大雨
+
+北部上空現「明顯雨帶」 鄭明典曝：結構上很有「春雨」特徵
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112010.jpg"></div>
+
+搶Jolin門票 阿本刷卡成功卻顯示「付款失敗」
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112011.jpg"></div>
+
+川普G20峰會開幕致詞 稱將與習近平討論AI
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112012.jpg"></div>
+
+G20開幕 高市：不容任何人武力單方改變現狀
+
+標籤：天氣、氣象、華視生活氣象
+
+
+---
+### G20開幕　高市：不容任何人武力單方改變現狀 - 國際
+
+*2026-12-15 08:55｜華視新聞網*
+
+G20開幕 高市：不容任何人武力單方改變現狀
+
+G20領袖峰會，日本首相高市早苗在致詞時表示，安定的國際情勢至關重要，並且不容許任何人用武力單方面改變現狀。高市早苗也提到不透明的補貼制度等，非市場政策導致的產能過剩，正在加劇全球失衡，限制關鍵礦產，更威脅到全球經濟發展不可或缺的供應鏈。
+
+日本首相高市早苗說：「安定的國際情勢對世界經濟成長至關重要，包括荷姆茲海峽以及曼德海峽，自由且安全的航行在內，地區整體必需盡早安定下來，歐洲大西洋與印度太平洋的安全保障，也越來越密不可分，另外無論在世界何處，企圖由武力或威壓單方面改變現狀，是絕對不能容忍的事情。」
+
+[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
+
+高市早苗飛美參加G20 擬川習會前見川普
+
+高市早苗G20峰會致詞 不容許以武力單方面改變現狀
+
+川普G20峰會開幕致詞 稱將與習近平討論AI
+
+駐巴西代表處攜僑界歲末送暖 捐物資助弱勢家庭過節
+
+G20場邊川普與越南簽貿易協議 美國印度也簽署
+
+日相高市早苗籲廢「舊敵國條款」 再觸動日中敏感神經
+
+范德賴恩G20批普丁阻礙和平 籲盡速結束俄烏戰火
+
+G20峰會 梅洛尼火力全開嗆普丁、提3建言促成長
+
+中國移民梁傑財紐約遇害 17歲青少年被控謀殺不認罪
+
+川普G20演說力讚關稅政策 習近平稱處理貿易失衡應擴大合作
+
+北韓年底擬調整核計畫 警告日本成重要目標
+
+普丁G20否認俄羅斯侵略 烏克蘭抨擊謊話連篇
+
+標籤：國際、G20、武力、高市早苗
+
+
+---
+### 川普G20峰會開幕致詞　稱將與習近平討論AI - 國際
+
+*2026-12-15 08:55｜華視新聞網*
+
+川普G20峰會開幕致詞 稱將與習近平討論AI
+
+美國總統川普在G20峰會開幕致詞，表示各國領袖將討論貿易、戰爭及和平等議題，並將與中國國家領導人習近平討論AI。
+
+另外，對於烏俄戰爭，川普也說兩國敲定了3次停火，分別在[耶誕節、跨年，以及俄羅斯東正教耶誕節期間，認為兩國都有意願達成協議。不過德國總理梅爾茨指出，只有停戰不夠，必須讓俄羅斯坐上談判桌,才能解決戰爭。
+
+美國總統川普說：「我們(美中)談了一點點，超級智慧，探討是否應設立防護機制，這些機制是否要具備雙向性，以及我們該採取共同合作，還是各自獨立的方式來處理，甚至是否不該設立這種機制，這大概就是我們今天討論的主題。」
+
+[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
+
+美前大使：輝達醜聞衝擊美中和緩局勢 籲川普推進對台軍售
+
+習近平抵美！ 各國領袖齊聚邁阿密 G20將登場
+
+習近平抵美出席G20峰會 川習迎今年第4度會晤
+
+高市早苗飛美參加G20 擬川習會前見川普
+
+G20維安 川普海湖莊園周遭部署「復仇者」防空彈
+
+G20前夕 傳中國秘密審判華裔地震學家陳友麟
+
+中國駐美大使謝鋒預告 川習四會G20期間有望登場
+
+邁阿密G20峰會倒數 美議員喊落實對台軍援
+
+台股放量重挫 新台幣閃現33元午盤暫收32.997元
+
+2028大選提前布局？ 范斯G20前夕勾勒經濟藍圖
+
+普丁下月將赴美出席G20？ 川普：歡迎 俄：尚未決定
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612143111879.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612143111729.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612143111688.jpg"></div>
+
+標籤：開幕、致詞、AI、G20、川普
+
+
+---
 ### 被中國控從事間諜行動　日製藥公司員工刑滿獲釋 - 國際
 
 *2026-12-14 21:30｜華視新聞網*
@@ -34,23 +408,15 @@
 
 梁傑財事件暴露治安問題 美精品茶品牌憤而遷出紐約
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F_kComYyCjmI%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fny8BMezfEDg%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FxWcvTDY0-8k%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ft7Kz49U8DzY%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612143111964.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612143111964.jpg"></div>
 
 新北議會藍綠爭正副議長 民眾黨團：不預設立場
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612143111961.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612143111961.jpg"></div>
 
 律師告張國華涉內線交易 盼北檢儘速搜索扣押
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612143111960.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612143111960.jpg"></div>
 
 境外勢力威脅加劇 最高檢：國安案件新收139件超越去年
 
@@ -74,19 +440,11 @@
 
 至於小內閣其他人事，陳亭妃採1天公布1名局處首長方式，預計23日壓軸公布3位副市長，而日前陳亭妃參加活動時曾透露，未來的副市長中有兩位具有城市發展和社會福利專業，目前現任社會局長郭乃文確定卸任，到底誰會接下重要左右手之位，外界持續關注。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F_kComYyCjmI%2Fmaxresdefault.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612143111887.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fny8BMezfEDg%2Fmaxresdefault.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612143111740.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FxWcvTDY0-8k%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ft7Kz49U8DzY%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612143111887.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612143111740.jpg&q=1"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611293106595.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611293106595.jpg"></div>
 
 標籤：台南、陳亭妃、葉澤山、小內閣
 
@@ -112,19 +470,11 @@
 
 台中市長當選人(民)何欣純說：「我說我要組成最強的台中隊，延攬的還有不分黨派的人才。」何欣純首波小內閣，跨縣市攬才也啟用年輕世代，她也預告第二波局處名單，將在下週陸續公布。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F_kComYyCjmI%2Fmaxresdefault.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202611/202611283106363.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fny8BMezfEDg%2Fmaxresdefault.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612143111940.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FxWcvTDY0-8k%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ft7Kz49U8DzY%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202611%2F202611283106363.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111940.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111938.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612143111938.jpg"></div>
 
 標籤：台中、民進黨、盧秀燕、卸任
 
@@ -148,19 +498,11 @@
 
 中國國務院副總理丁薛祥說：「科技進步是世界性時代性問題，唯有開放合作才是正道。」相較陳吉寧的作法，丁薛祥主張從中共中央，由上而下統一布局的路線，也就是所謂的，「全國一盤棋」模式，更接近習近平想要的，華爾街日報還透露，負責調查陳吉寧案的人員，已經陸續約談上海，代表性AI企業的高層，同時檢視陳吉寧任內，關於AI的施政，有部分分析認為，這可能是中國準備，整頓AI產業的開端。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F_kComYyCjmI%2Fmaxresdefault.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610153090231.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fny8BMezfEDg%2Fmaxresdefault.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202610/202610133089482.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FxWcvTDY0-8k%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ft7Kz49U8DzY%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610153090231.jpg&q=1"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202610%2F202610133089482.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fd2%2Fb8%2Fa9%2F21%2Fd2b8a92137fcf127e5d568f64eb48809.webp&q=70"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/d2/b8/a9/21/d2b8a92137fcf127e5d568f64eb48809.webp"></div>
 
 標籤：中國、貪腐、AI、落馬、陳吉寧
 
@@ -184,19 +526,11 @@
 
 有「千塘之鄉」美名的桃園，不僅地面上遍布上千口埤塘，地面下還有滯洪池打造的「地下宮殿」，不僅讓人驚嘆這「地下奇景」，也看見城市防洪的另一種面貌。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F_kComYyCjmI%2Fmaxresdefault.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/5a/54/b4/7a/5a54b47a3c118cb91dd57fbd45892958.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fny8BMezfEDg%2Fmaxresdefault.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/ad/4f/c6/a7/ad4fc6a773ef2d80ebdb558887b3f49b.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FxWcvTDY0-8k%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ft7Kz49U8DzY%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F5a%2F54%2Fb4%2F7a%2F5a54b47a3c118cb91dd57fbd45892958.webp&q=1"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fad%2F4f%2Fc6%2Fa7%2Fad4fc6a773ef2d80ebdb558887b3f49b.webp&q=1"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111647.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612133111647.jpg"></div>
 
 標籤：桃園、滯洪池、埤塘、龍山埤塘生態公園
 
@@ -206,7 +540,7 @@
 
 *2026-12-14 17:01｜華視新聞網*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fac%2F86%2Fe8%2F78%2Fac86e878d093b4c737c5eb19c2761ff6.webp&q=1" alt="蔡依林演唱會開搶爆災情 主辦公布重新釋票時間"></div><p align="center"><em>蔡依林演唱會開搶爆災情 主辦公布重新釋票時間</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/ac/86/e8/78/ac86e878d093b4c737c5eb19c2761ff6.webp" alt="蔡依林演唱會開搶爆災情 主辦公布重新釋票時間"></div><p align="center"><em>蔡依林演唱會開搶爆災情 主辦公布重新釋票時間</em></p>
 
 天后Jolin蔡依林日前宣布明年農曆年前，將在台北大巨蛋嗨唱六場，演唱會門票於今（14）日在 Ticket Plus 遠大售票系統全面開賣，而門票一開賣就傳出不少異常災情。對此，遠大售票也在社群平台上發文表示，部分訂單未順利完成付款，付款期限延長至今日18:00。而主辦單位也公布重新釋票時間。
 
@@ -216,125 +550,77 @@
 
 而主辦單位稍早也在社群平台發文，今日全面啟售門票現已售罄。售票系統將整理未完成結帳及退票票券，於12月18日(五） 19:00 重新釋票。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F_kComYyCjmI%2Fmaxresdefault.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611203103340.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fny8BMezfEDg%2Fmaxresdefault.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/84/a4/64/9a/84a4649a2a519814ce58cf030f197623.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FxWcvTDY0-8k%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ft7Kz49U8DzY%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611203103340.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F84%2Fa4%2F64%2F9a%2F84a4649a2a519814ce58cf030f197623.webp&q=1"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F1c%2F2b%2Fe8%2F38%2F1c2be8389fe332f7551458028e5dbd05.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/1c/2b/e8/38/1c2be8389fe332f7551458028e5dbd05.webp"></div>
 
 標籤：蔡依林、演唱會、搶票
 
 
 ---
-### 千萬遮陽傘焊痕滿布爆爭議　市府強調驗收合格才啟用 - 社會
+### 台中12/15起「停水46小時」！　停水時間、影響範圍一次看 - 生活
 
-*2026-12-14 14:00｜華視新聞網*
+*2026-12-02 10:40｜華視新聞網*
 
-千萬遮陽傘焊痕滿布爆爭議 市府強調驗收合格才啟用
+台中12/15起「停水46小時」！ 停水時間、影響範圍一次看
 
-台北市信義區正在興建8座遮陽傘，總共花了將近6000萬元，平均一座就要744萬元！不過有議員接獲民眾陳情，發現現場施工相當粗糙，焊接處凹凸不平還有黑痕，跟原本精美的示意圖簡直天差地遠。對此北市府緊急澄清，目前只是施工過程，未來會再研磨拋光，一定驗收合格才會啟用。
+<div align="center"><img src="https://www.cts.com.tw/data/images/1d/cd/7d/bc/1dcd7dbc5c39ad201fdf8b1e87164643.webp" alt="(圖/台中市政府)"></div><p align="center"><em>(圖/台中市政府)</em></p>
 
-記者李宜蒨說：「台北市政府在信義區打造8座遮陽設施，不過動工至今，卻被質疑和設計圖差很大。」平均一座要價744萬元的遮陽傘，坐落在市中心預計12月底就要完工，不過仔細看，不鏽鋼版焊接處凹凸不平還布滿黑褐色痕跡，被質疑和當初曝光的示意圖天差地遠。
+台灣自來水公司辦理「115年台中市第三供水區備援管線改接五合一工程」聯合停水工程，預計自12月15日（週二）0時至16日（週三） 22時停水，共計46小時。停水區域包含台中市北屯區、北區、東區、中區、南區、大里區、太平區、烏日區以及大肚區等9區，停水戶數29萬8,771戶，呼籲市民儘早儲水備用。
 
-台北市議員(社民)苗博雅說：「未來市府又號稱說要用30年，但是保固只有2年，所以說是不是整整28年的期間，如果這個傘有什麼狀況，又變成我們納稅人要一直花錢來維護它。」台北市工務局新工處工務科中區工務所主任洪辰儒說：「目前的接縫是現場焊接所產生的氧化變色，為正常現象，並非最終施工的樣貌，外觀還會接著進行研磨、拋光、塗裝等工序。」
+台灣自來水公司第四區管理處為強化大台中地區供水備援能力，提升供水系統調度彈性、供水韌性及穩定性，辦理備援管線建置及相關閥類更新工程，為避免重複停水，辦理「115年台中市第三供水區備援管線改接五合一工程」聯合停水工程。
 
-北市工務局強調，從結構安全到外觀細節，一定會確認驗收合格才會啟用，但台北市社民黨議員苗博雅再揭露，8支遮陽傘將近6000萬元的經費，全數來自北市府的平均地權基金，還將設計監造跟施工費分成兩個項目，以規避動用5000萬以上預算，要送到議會備查的規定。
+停水時間自12月15日0時至16日22時，共計46小時，自來水公司建議民眾，預先於停水前12小時完成儲水，避免於開始停水前大量儲水，導致管線末端用戶無水可用。
 
-台北市議員(社民)苗博雅說：「這個基金去年送進來議會審查的時候，並沒有寫到有遮陽傘的這個項目，後來是因為蔣萬安他就把基金，當成他的小金庫，直接來動用，市民看在眼裡，會覺得這個市政府好像就是，鐵了心要買這樣子昂貴華而不實的東西，連到議會審查都不敢。」
+因應此次停水，自來水公司將派遣14台水車巡迴補水，並設置140處臨時取水站，民眾可於停水期間洽詢1910免付費服務專線，查詢停、復水狀況，另歡迎市民加入自來水公司LINE官方帳號，即時接收停水通知。
 
-對此，北市都發局回應，設計監造費及工程費分別於114年及115年，經平均地權基金管理委員會審議通過，市府也已經於115年5月主動函知議會，絕無以小金庫規避議會監督情事，信義區遮陽傘，從預算審查到施工品質，持續引發市政攻防。
+台中市政府經發局提醒，停水期間市民應關閉抽水機電源，避免馬達空轉而損壞或導致火災，復水後請將抽水機「排氣閥打開排氣｣，避免空氣阻塞無法進水。此外，水量運送過程及復水調配水量須分段排氣，於恢復供水時，大樓或用戶配水池及水塔須補滿水量，故管線末端或巷弄區域，將延後恢復供水，呼籲市民儘早儲水備用。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F_kComYyCjmI%2Fmaxresdefault.jpg&q=75"></div>
+(一)北屯區： 軍功里、水景里、三和里、廍子里、民政里、東山里、和平里、民德里、大坑里、北興里、北京里、北屯里、三光里、平昌里、平安里、平德里、舊社里(部分)、東光里(部分)、松勇里(部分)、松茂里(部分)。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fny8BMezfEDg%2Fmaxresdefault.jpg&q=75"></div>
+(二)北區： 建成里、錦洲里、建德里、錦村里(部分)、金華里(部分)。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FxWcvTDY0-8k%2Fmaxresdefault.jpg&q=75"></div>
+(五)南區： 新榮里、長榮里、工學里、永和里、長春里、和平里、福順里、南和里、國光里、城隍里、福興里、永興里、平和里、樹義里、江川里、南門里、積善里、德義里、崇倫里(部分)、樹德里(部分)、福平里(部分)。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ft7Kz49U8DzY%2Fmaxresdefault.jpg&q=75"></div>
+(八)大肚區： 中和里、王田里、福山里、社腳里、營埔里。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111775.jpg&q=75"></div>
+(九)烏日區： 榮泉里、湖日里、九德里、五光里、前竹里、仁德里、光明里、烏日里(部分)、三和里(部分)、東園里(部分)。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612143111766.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/1c/83/13/7e/1c83137e6a5421eb2a206b4bfe679ebc.webp"></div>
 
-標籤：北市府、遮陽傘、焊痕
+<div align="center"><img src="https://www.cts.com.tw/data/images/56/63/a8/38/5663a83842659eeee66363990407ac58.webp"></div>
 
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612143111829.jpg"></div>
 
----
-### 內線交易案延燒長榮鋼鐵　張國華夫妻再遭告發 - 綜合
-
-*2026-12-14 19:35｜華視新聞網*
-
-內線交易案延燒長榮鋼鐵 張國華夫妻再遭告發
-
-長榮集團內線交易風波延燒，長榮集團創辦人張榮發的長子張國華，7月份才被台北地檢署約談，認為他涉嫌以長榮海運內線交易，訊後以1億2000萬元高額交保。今(14)日下午，過去被認為是「弟弟派」張國煒陣營律師林文鵬，到台北地檢署按鈴控告，指控張國華夫妻，疑似趁長榮鋼鐵財報公布前，大量購買股票，不法獲利近2億元，而長榮鋼鐵則表示，這次的事件與公司經營無關。
-
-律師團大陣仗，到北檢按鈴控告，再把矛頭對準，長榮創辦人張榮發長子張國華，涉嫌利用長榮鋼鐵內線交易，張國煒委任律師林文鵬說：「張國華長期掌控長榮集團，也透過他的太太，擔任負責人的「繪公司」還有「御公司」，掌控長榮集團旗下的各公司，卻一再地利用長榮集團各公司旗下的利好消息，公開之前。」
-
-張國煒委任律師林文鵬說：「在市場上買進長榮集團的股票。」拿出長榮鋼鐵財報，比對出兩大疑點，包括2022年8月，第二季獲利巨幅成長，張國華和妻子楊美珍，持股暴增3100張，隔年7月第二季財報，獲利相比前一季又成長282%，張國華夫妻疑似透過旗下公司，買進2萬多張股票，獲利近2億元。
-
-長榮海運董事張國華vs. 記者(7.7)說：「(關於內線交易，有什麼說法嗎)，以後再說吧。」今年7月檢方大動作搜索約談，追查長榮海運內線交易案，張國華訊後以1.2億高額交保，離開北檢時沒多說但外界認為，背後和長榮經營權之爭，脫不了關係。
-
-張國煒委任律師林文鵬說：「我想我就是以告訴人的身份，針對這個張國華先生，他這樣子一再的利用重大消息公開之前，然後戕害整個市場秩序的行為，我們希望能夠，請檢調盡速的來處理。」
-
-對於相關指控，長榮鋼鐵回應事件是大股東家族紛爭，與公司經營無關，而林文鵬本身具長榮股東身分，也是星宇航空董事長張國煒，經營權之爭委任律師，外傳張國煒不滿哥哥，遺產分配拖10年，選擇以刑事告發對槓兄嫂，意圖逼出民事進度，訴訟再開新戰場。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F_kComYyCjmI%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fny8BMezfEDg%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FxWcvTDY0-8k%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ft7Kz49U8DzY%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111931.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111932.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111930.jpg&q=1"></div>
-
-標籤：張國華、長榮集團、告發
+標籤：自來水、台中、停水、儲水
 
 
 ---
-### 天團魔力紅2027高雄演唱會　「不可抗力因素」取消 - 娛樂
+### 打翻水壺害誠品書浸溼！她霸氣花1.4萬買下還要免費送　網讚：太有品！ - 生活
 
-*2026-12-14 18:50｜華視新聞網*
+*2026-12-14 09:53｜華視新聞網*
 
-天團魔力紅2027高雄演唱會 「不可抗力因素」取消
+打翻水壺害誠品書浸溼！她霸氣花1.4萬買下還要免費送 網讚：太有品！
 
-知名天團魔力紅，原定明年1月24日登上高雄世運主場館，但售票系統今(14)日貼出演出異動公告，寫著因不可抗力因素取消，消息一出引發討論。先前魔力紅才在臉書宣布2027年亞洲巡演，選定高雄世運作為第一站，如今演出取消，魔力紅臉書及官網在截稿前沒有更多消息，售票系統也列出退票退費方式，道歉之餘也感謝大家的理解與體諒。
+<div align="center"><img src="https://www.cts.com.tw/data/images/ad/4f/c6/a7/ad4fc6a773ef2d80ebdb558887b3f49b.webp" alt="圖／資料照"></div><p align="center"><em>圖／資料照</em></p>
 
-知名天團魔力紅，去年2月14日情人節當天，登上高雄世運主場館開唱，歌迷這一等等了6年，原本宣布明年1月24日，還要強勢重返高雄，臉書，魔力紅先前宣布2027年，在亞洲巡演首站就在高雄，再一路唱到首爾東京印尼雅加達，不過現在高雄場取消了。
+實在太有品了！一名女網友昨天(13日)發文分享，自己去逛台中勤美誠品，因不慎打翻水壺，導致架上整排書全被浸溼，事後她負責任買下這些書，花費高達1萬4124元，並宣布要免費送給需要的人。貼文一出，立刻在threads掀起熱議。
 
-售票系統網頁寫著演出異動，演唱會因不可抗力因素取消，魔力紅官網高雄的欄位，現在點進去也寫著大大的取消，2019年魔力紅首次將，世界級巡演帶到高雄世運主場館，2025年是第二次，原定2027年將三度站上這個舞台，要創下「史上首支，三度登上世運開唱的西洋樂團」紀錄，現在無預警取消，售票系統顯示，已購票的消費者，將透過原付款方式退費，深感抱歉也感謝大家的理解與體諒。
+原PO表示，事發後，她當場決定買下書以示負責，但更令人意外的是，她買下後並沒有打算丟棄，反而想免費贈與需要的人，而這些被浸溼的書均為日檢書籍，從原PO分享的照片可見，從N1到N5都有，至於刷卡總額則高達1萬4124元。
 
-民眾VS.記者說：「就是要有相對應的措施，(相對應的措施)才對得起粉絲吧。」民眾說：「不可抗力因素有很多嘛，所以是哪一方面的問題，我們沒有辦法確認，但就是，我覺得他們可能需要給一個解釋吧。」
+貼文曝光後，至今已累積17萬人按讚，儘管書本的頁面因受潮變形，留有波浪狀痕跡，但原PO負責任的態度，加上後續以公益方式處理書籍，也讓不少網友大讚，實在太有品，甚至還有曾在書店工作的網友也留言大讚，並分享曾遇過好幾起類似事件，但兇手都跑掉，如今看到這篇貼文也相當有感。
 
-魔力紅主唱Adam(10.30)說：「這裡是魔力紅的Adam，我們很期待見到你們。」魔力紅主唱Adam，10月底還在臉書宣傳演出行程，如今取消歌迷從期望變失望，至於售票系統及樂團官網，截稿前都沒有進一步說明。
+後續貼文也受到網友熱烈回響，原PO則表示，因為書太多，所以請店員幫忙寄回家，可能需要等待幾天，強調到時候會再拍書況跟目前有的書給大家領取。怎料，網上熱度持續，也讓原PO又再度發文表示，訊息回不完，透露收到上百則陌生訊息，自己會盡量回覆，目前書也不在身邊。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F_kComYyCjmI%2Fmaxresdefault.jpg&q=75"></div>
+不過，原PO說，有先依照明細把書單整理出來，如果她有私訊回應的話，請詢問人告訴她要哪一本。另外，她沒有開賣貨便和轉帳，所以希望盡量以台中北區面交為主。其他網友則留言提醒，已經有詐騙集團來盜圖，大家務必小心堤坊。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fny8BMezfEDg%2Fmaxresdefault.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612033107923.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FxWcvTDY0-8k%2Fmaxresdefault.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612143111988.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ft7Kz49U8DzY%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F6d%2F2a%2F57%2Fc4%2F6d2a57c43105a5cbda9245c030c6eae7.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202609%2F202609293084057.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111904.jpg&q=75"></div>
-
-標籤：高雄、演唱會、取消、魔力紅
+標籤：網友、誠品、水壺、書籍、消費、贈送
 
 
 ---
@@ -344,129 +630,29 @@
 
 「蓬萊米百年特展暨市集活動」11/28-29華山盛大登場
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F89%2F52%2F0b%2F62%2F89520b628c0b337376a3cf5b00a22a9c.webp&q=75" alt="蓬萊米百年特展暨市集活動"></div><p align="center"><em>蓬萊米百年特展暨市集活動</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/89/52/0b/62/89520b628c0b337376a3cf5b00a22a9c.webp" alt="蓬萊米百年特展暨市集活動"></div><p align="center"><em>蓬萊米百年特展暨市集活動</em></p>
 
 從1926年育成的第一粒蓬萊米，到如今餐桌上不可或缺的熱飯，蓬萊米在今年迎來百年里程碑。農業部特別以「一粒米的時代行旅」為題，於11月28日至29日在臺北華山1914文創園區東2C及東2D館推出「蓬萊米百年特展暨市集活動」。農業部胡忠一次長指出，臺灣稻米已從提升量產，蛻變為追求極致口感，近年來更積極導入AI科技，以因應氣候變遷；臺灣米風味口感同時也深受日本消費者的喜愛，114年更外銷逾萬噸支援日本缺糧危機。胡次長表示，本次特展除展現稻米世紀育種脈絡，現場更規劃食米教育互動體驗、「精饌米獎」品牌米試吃，並集結優質米糧業者舉辦市集活動，誠摯邀請國人於週末投完票後，前往共同見證臺灣米食百年的傳承與榮耀。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Ff3%2F45%2Ffb%2F33%2Ff345fb334b882271c21e7c71d147b120.webp&q=75" alt="光影長廊探索百年蓬萊米的演進"></div><p align="center"><em>光影長廊探索百年蓬萊米的演進</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/f3/45/fb/33/f345fb334b882271c21e7c71d147b120.webp" alt="光影長廊探索百年蓬萊米的演進"></div><p align="center"><em>光影長廊探索百年蓬萊米的演進</em></p>
 
 農業部說明，本次特展在華山園區精心規劃四大核心展區與寓教於樂的互動體驗，非常適合全家大小及親子一同前來探索學習。展覽首先引領民眾穿越第一展區「時代的演進」，回顧蓬萊米自1926年定名，見證從以前「能吃飽」就好，到現在追求「香Q好吃」，看似平常的白飯，藏著無數人的智慧與汗水；第二展區「土地、農民與生活」透過傳統農耕機具實體展示，重現早期鄰舍互助與順應節氣的農村生活記憶；第三展區「從田裡到餐桌」則呈現稻穀蛻變為米飯的過程，現場打造古早「割稻飯」打卡場景，並規劃精饌米獎好米試吃活動，外食族民眾在外用餐時認明「臺灣米標章」，即可輕鬆吃到品質新鮮的優質國產米，為日常飲食健康把關。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F80%2F32%2F2a%2F8c%2F80322a8ca429cd0d7819135d4f4b25c7.webp&q=75" alt="現場有親子共學互動闖關任務"></div><p align="center"><em>現場有親子共學互動闖關任務</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/80/32/2a/8c/80322a8ca429cd0d7819135d4f4b25c7.webp" alt="現場有親子共學互動闖關任務"></div><p align="center"><em>現場有親子共學互動闖關任務</em></p>
 
 至於第四展區「蓬萊米科技發展區」，則呈現全國農業試驗所及七大農業改良場以現代科技守護稻米的成果，讓每一口飯更好吃、更友善環境，包括面對極端氣候，育出更耐熱、節水的新品種，利用無人機、AI智慧監測與智慧水門落實精準控水，達到省水減碳；以及推出義式燉飯米、清酒專用米與多元米烘焙製品等，讓米食成為您我飲食日常。為了吸引更多親子共學，現場將推出「時空米粒集章護照」闖關任務，只要在展區完成農業趣味問答集滿印章，或參加「蓬萊米大搜查」化身米糧偵探尋找指定打卡線索並拍照上傳Facebook，即可至服務台兌換精美限量米禮，讓小朋友玩得開心、滿載而歸！
 
 除了四大主題展區外，米糧市集更是本次百年盛會不容錯過的焦點。全臺各地優質好米、純米製成的米蛋糕、米漢堡、米鳳梨酥、米蛋捲及各式米點心伴手禮，提供消費者一站式購足在地好米的絕佳機會。為實質回饋支持國產優質好米的民眾，農業部特別規劃「市集消費滿額贈」超值優惠活動，凡於市集各攤位消費累積達到指定門檻，憑消費憑證即可兌換限量好禮！
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F10%2F17%2F35%2F24%2F10173524ab5079c7211f8d0bea4578dd.webp&q=75" alt="米糧市集"></div><p align="center"><em>米糧市集</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/10/17/35/24/10173524ab5079c7211f8d0bea4578dd.webp" alt="米糧市集"></div><p align="center"><em>米糧市集</em></p>
 
 11月28日至29日適逢週末假期，民眾在投下神聖一票、履行公民權利之餘，歡迎攜家帶眷相約華山1914文創園區，共同見證蓬萊米走過百年的璀璨歷程，親身感受臺灣稻作一路走來的科技進程與豐碩研發成果，並力挺在地辛勤耕耘的稻農與優質品牌，把產地直送的優質米糧與安心美味打包帶回家！
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F_kComYyCjmI%2Fmaxresdefault.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202611/202611253105022.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fny8BMezfEDg%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FxWcvTDY0-8k%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ft7Kz49U8DzY%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202611%2F202611253105022.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202610%2F202610223092826.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202610/202610223092826.jpg"></div>
 
 標籤：蓬萊米
-
-
----
-### 章魚燒「玩出新滋味」！　雞蛋沙拉.番茄醬+起司吸客 - 生活
-
-*2026-12-14 19:40｜華視新聞網*
-
-章魚燒「玩出新滋味」！ 雞蛋沙拉.番茄醬+起司吸客
-
-您喜歡吃章魚燒嗎？不過隨著美食戰場競爭愈來愈激烈，有很多業者求新求變。有的把雞蛋沙拉放在章魚燒上，一口吃下去多了清爽風味。也有業者結合番茄醬和濃郁起司，能同時吃到甜、鹹、酸三種滋味。另外還有店家，就直接把小章魚放在章魚燒上，同時滿足視覺和味覺體驗。
-
-金黃色麵糊倒進烤盤，加入天婦羅酥章魚等，業者手沒停下，邊翻邊動一顆顆章魚燒就成型了，大口一咬外酥內軟，舌尖上還能品味驚喜，您沒看錯綿密的雞蛋沙拉不是小菜，而是章魚燒的靈魂配角，業者出奇招讓每一口不只有章魚鮮味，還多了清爽風味。
-
-民眾說：「雞蛋沙拉，章魚吃起來滿有咬勁的，又不是那種有點辣，或者是說有點太鹹，因為我是最怕是太鹹的，就是很清爽啊，吃起來真的口感很棒。」如果口味重一點的來來來，同樣是日式章魚燒，還有業者在章魚燒上，鋪上一層酸甜番茄醬，還淋上誘人濃郁雙色起司，熱呼呼的起司彷彿瀑布般流下，讓甜鹹酸三種滋味一次滿足。
-
-章魚燒店經理莊宗文說：「台灣這邊，我們想要多做出一些，更多的一些多樣化的口味，是因為符合現在很多的年輕的族群，我們每季也會就是重新製定這次新的菜單。」
-
-還有台式章魚燒業者，在口感上下功夫，把小章魚放在章魚燒上，滿足消費者視覺味覺雙重享受，烤盤上滿滿的章魚燒也有滿滿的小章魚，每一口都能嘗盡鮮味。
-
-常見的章魚燒，透過食材選擇和創意配料，讓饕客嘗鮮有更多新選擇，日常每一口都能「玩味」。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F_kComYyCjmI%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fny8BMezfEDg%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FxWcvTDY0-8k%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ft7Kz49U8DzY%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111937.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111931.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111930.jpg&q=1"></div>
-
-標籤：番茄醬、起司、章魚燒、雞蛋沙拉
-
-
----
-### 東北季風影響　迎風面溼涼沿海強陣風 - 氣象
-
-*2026-12-14 19:06｜華視新聞網*
-
-明(15)日持續受東北季風影響，基隆北海岸、大臺北地區、東半部及恆春半島有局部短暫雨，桃園亦有零星降雨機率，其他地區為多雲到晴；氣溫方面，夜晚清晨中部以北及宜花低溫約17、18度，其他地區為18至20度，白天高溫在北部及宜花僅19到21度，整日仍偏涼，外出請加件外套做好保暖，其他地區則可來到27、28度，感受較舒適溫暖，留意日夜溫差較大。
-
-[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
-
-週末回溫!東北季風減弱 北東短暫雨 各地多雲到晴
-
-今雨緩天氣穩定 北台氣溫回升高溫上看30度
-
-挑戰入冬首波冷氣團！ 週末有感降溫「低溫下探12度」
-
-東北季風+華南雲雨區影響 北東整日濕冷！
-
-鋒面襲+東北季風增強 北東濕涼沿海強陣風
-
-北.宜甩雨濕涼 週末挑戰「首波冷氣團」探12度
-
-東北季風減弱高溫飆30度 基.宜花山區防大雨
-
-今中南部逾30度 北.東部晚起變天轉雨降溫
-
-北海岸.宜花蓮大雨!東北季風今明溼涼 週日好天氣
-
-東北季風逐漸減弱 溫度回升 迎風面仍須留意局部大雨
-
-東北季風襲！迎風面大雨 北部濕涼南北溫差大
-
-北部上空現「明顯雨帶」 鄭明典曝：結構上很有「春雨」特徵
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F_kComYyCjmI%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fny8BMezfEDg%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FxWcvTDY0-8k%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ft7Kz49U8DzY%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111948.jpg&q=75"></div>
-
-陳亭妃首波小內閣人事公布 葉澤山回鍋接掌文化局
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111940.jpg&q=75"></div>
-
-陳吉寧落馬不只因貪腐？ 美媒：上海AI發展悖離中央
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111947.jpg&q=75"></div>
-
-綠營轟盧將10名首長轉任「卡位」 人事處：均依法辦理
-
-標籤：天氣、氣象、華視生活氣象
 
 
 ---
@@ -488,19 +674,11 @@
 
 隨著時代轉變，刺繡產業也走向機械化，即便機器刺繡逐漸取代人工，謝玉華沒有放下手中的針線，持續用雙手延續傳統老工藝。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F_kComYyCjmI%2Fmaxresdefault.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612013107330.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fny8BMezfEDg%2Fmaxresdefault.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611103099338.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FxWcvTDY0-8k%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ft7Kz49U8DzY%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612013107330.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611103099338.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611063098242.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611063098242.jpg"></div>
 
 標籤：刺繡、手工、斗南、謝玉華
 
@@ -540,17 +718,9 @@ Skubal正式降臨紐約 霸氣喊話「在大都會退休」
 
 新勞資協議談不攏 大聯盟宣布12/2下午正式封館
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F_kComYyCjmI%2Fmaxresdefault.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612093110004.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fny8BMezfEDg%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FxWcvTDY0-8k%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ft7Kz49U8DzY%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612093110004.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F1c%2F2b%2Fe8%2F38%2F1c2be8389fe332f7551458028e5dbd05.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/1c/2b/e8/38/1c2be8389fe332f7551458028e5dbd05.webp"></div>
 
 挑戰入冬首波冷氣團！ 週末有感降溫「低溫下探12度」
 
@@ -562,33 +732,25 @@ Skubal正式降臨紐約 霸氣喊話「在大都會退休」
 
 *2026-09-04 16:57｜華視新聞網*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fb3%2F74%2F04%2F9c%2Fb374049c4ee736dd81b9972ea131efa3.webp&q=75" alt="放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法"></div><p align="center"><em>放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/b3/74/04/9c/b374049c4ee736dd81b9972ea131efa3.webp" alt="放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法"></div><p align="center"><em>放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法</em></p>
 
 電源雙雄台達電和光寶科，近期股價表現兩樣情！台達電漲幅壓抑，光寶科卻逆勢大漲，半年來漲幅將近一倍，讓不少台達電投資人感到無奈。資深分析師蔡明翰分析，不同屬性的投資人，就會做出不一樣的選擇，以目前盤勢來看，光寶科適合短線操作，長線還是選擇台達電。
 
 蔡明翰比對台達電和光寶科優勢並指出，台達電是AI電力基礎建設龍頭，台達電護城河較深且廣，盈餘能見度高；光寶科集中於特定強勢產品，盈餘快速改善但波動較大。他進一步解釋，光寶科因為現在基期低，所以相對比較有成長空間，但波動也會因此變大。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F56%2Fc9%2Fa7%2Ff7%2F56c9a7f7eb6f129b5b88145d3ae7c7ec.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/56/c9/a7/f7/56c9a7f7eb6f129b5b88145d3ae7c7ec.webp"></div>
 
 從未來預估獲利成長幅度來看，資料顯示，台達電去年EPS成長幅度是70%，2026年再成長77%，甚至到2027年還有58.5%的成長幅度；光寶科2025年EPS成長幅度是27%，2026年成長52%，2027年成長13.5%。以目前的預估來看，長線來看，台達電是較有成長潛力，光寶科則是反映今年營收的成長。
 
 蔡明翰建議，剛進買進台達電的投資人，若是閒錢這筆資金最好抱到年底，相對來說風險會比較低，如果只是1-2週的時間，短線較難獲利。總結而言，短線可考慮光寶科，長線則建議選擇市占率高且技術層次較佳的台達電。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F9c%2Fdd%2Fbd%2Fbd%2F9cddbdbd22b3b6add211a92a895eb033.webp&q=75" alt="放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/9c/dd/bd/bd/9cddbdbd22b3b6add211a92a895eb033.webp" alt="放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F_kComYyCjmI%2Fmaxresdefault.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/08/43/d8/d7/0843d8d77eac5b29a7a20afbc211919d.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fny8BMezfEDg%2Fmaxresdefault.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/4a/bc/7d/19/4abc7d19a49365468cb4b9555476a3d6.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FxWcvTDY0-8k%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ft7Kz49U8DzY%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F08%2F43%2Fd8%2Fd7%2F0843d8d77eac5b29a7a20afbc211919d.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F4a%2Fbc%2F7d%2F19%2F4abc7d19a49365468cb4b9555476a3d6.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612143111988.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612143111988.jpg"></div>
 
 標籤：台達電、盧燕俐、鈔錢部署
 
@@ -636,19 +798,11 @@ Skubal正式降臨紐約 霸氣喊話「在大都會退休」
 
 從曾經的影子歌后，到如今唱出屬於自己的名字，歲月更迭歌聲依舊，林淑容始終懷抱對音樂的熱愛，唱著屬於自己的故事。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F_kComYyCjmI%2Fmaxresdefault.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612143111988.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fny8BMezfEDg%2Fmaxresdefault.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612143111980.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FxWcvTDY0-8k%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ft7Kz49U8DzY%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111649.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111647.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111648.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612143111977.jpg"></div>
 
 標籤：藝人、歌曲、歌手、華視新聞雜誌、演唱會、歌后、經典
 
@@ -668,19 +822,11 @@ Skubal正式降臨紐約 霸氣喊話「在大都會退休」
 
 主辦單位設置了18個永續展區，要寓教於樂，傳達環境永續、愛護自然生態的理念，現場還有親子設施可以讓家長和小朋友一起同樂，希望能讓大小朋友，在探索萬物同時，一起為環境永續盡一份心力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F_kComYyCjmI%2Fmaxresdefault.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202602/20260228-1266964.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fny8BMezfEDg%2Fmaxresdefault.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612143111988.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FxWcvTDY0-8k%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ft7Kz49U8DzY%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202602%2F20260228-1266964.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612143111988.jpg&q=1"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612143111980.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612143111980.jpg"></div>
 
 標籤：宜蘭、環境、博覽會、永續
 
@@ -722,23 +868,15 @@ Skubal正式降臨紐約 霸氣喊話「在大都會退休」
 
 傳魏平政空降參選 謝衣鳯等3人籲中央擇1人徵召
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F_kComYyCjmI%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fny8BMezfEDg%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FxWcvTDY0-8k%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ft7Kz49U8DzY%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202607%2F202607083053289.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202607/202607083053289.jpg"></div>
 
 藍白推經部主責「無人機」遭綠批 藍委：國防部仍監督機密
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fac%2Fec%2F8c%2Faf%2Facec8caf5fcbfb87fb794643f8d80fae.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/ac/ec/8c/af/acec8caf5fcbfb87fb794643f8d80fae.webp"></div>
 
 痛批翁曉玲「一稿13用」亂砍13部會預算 吳思瑤：無差別預算恐攻
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202606%2F202606163044611.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202606/202606163044611.jpg"></div>
 
 會期中！ 立委現身印尼台商晚宴 政院籲速審預算
 
@@ -760,18 +898,10 @@ Skubal正式降臨紐約 霸氣喊話「在大都會退休」
 
 只是tripleS有兩名成員，疑似因為護照問題，無法如期抵達，臨時取消今日的登台，粉絲說：「主辦單位跟相關售票單位應該要有一些補償的措施，不然對歌迷來說，真的是還滿傷心的，如果可以退的話，可能會退啦。」，粉絲難免失望，還有人喊退票，不過大部分的還是期待，她們第二場的精彩表演。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F_kComYyCjmI%2Fmaxresdefault.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/78/1f/58/5c/781f585ce3351b3e886ae8e4ac097362.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fny8BMezfEDg%2Fmaxresdefault.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612143111776.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FxWcvTDY0-8k%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ft7Kz49U8DzY%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F78%2F1f%2F58%2F5c%2F781f585ce3351b3e886ae8e4ac097362.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111776.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612143111775.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612143111775.jpg"></div>
 
 標籤：高雄、音樂、亞洲明星盛典AAA
