@@ -241,3 +241,14 @@
 - 根因：第六輪「summary 截斷」修復條件用「正文**文字** <20 字就換 summary」，純相片文文字長度 = 0，中招後成個 body（連 14 張圖）俾首行 summary 換走。屬我哋自己引入嘅 regression。
 - 修復：`build_feed`／`build_markdown` 條件加 `"<img" not in body`——只有「文字 <20 字 **兼完全冇圖**」先用 summary 頂上；純圖片文保留全部圖。
 - 驗證：本機重跑 montsame（50/100 版 EMPTY-BODY 6/6 → 0/0）、uza（1/2 → 0/0）；全樹 audit 由 26 issues → **0 issues**；validator ALL OK；158 測試 OK（新增純圖片文回歸測試）。
+
+### 第七輪追加（2026-12-15）：站方樣板圖／相關文章 widget 清洗
+
+- ctsnews：19/19 篇文章都嵌同一組 4 張 YouTube 相關影片縮圖（76 張入 feed），加 `CROSSDUP_SLUGS`；模擬真實 feed 76 → 0，文章自己 62 張 CTS 圖保留。
+- 全樹掃描「同一張圖喺同源 ≥50% 文章重複」揪出 9 個源：逐源分類處理——
+  - sputnikzh：loader／logo／wechat／license 4 張站飾，JUNK_IMG 全剔（250 張文章圖保留）。
+  - matsunews：`uploads/ad/` 係真廣告 → AD_IMG 保留並搬文末（75 篇全部有分隔線）；logo/top2 站飾剔。
+  - mangmang 36×36 頭像、kinmennews Facebook logo、rcichinese w_160 相關文章縮圖（204 張）、vovworld 站頭 SVG icons／logo（13 張）：JUNK_IMG 剔，文章主圖（rcichinese w_635/w_740、mangmang 文章圖）保留。
+  - ptstaigi 3 張相關新聞縮圖（39/39 篇）、unescozh small_fixed 相關文章縮圖（94/100 篇）：入 `CROSSDUP_SLUGS`，模擬後 ptstaigi 117 → 0 圖但全部文章文字 ≥257 字、unescozh 757 → 312 圖（unique 圖保留），兩源零空殼。
+- 混合段落（文字＋圖）入面嘅 junk 圖（vovworld「Listen on」分享 icon、首段 logo）而家都會剔；廣告分類不受影響（照保留）。
+- 159 測試 OK。

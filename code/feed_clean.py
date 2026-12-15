@@ -177,6 +177,12 @@ JUNK_TEXT = {
     ),
     "vovworld": (
         r"\[if IE",
+        r"^45 Ba Trieu, Hanoi, Vietnam\s*$",
+        r"^关注 VOVworld:\s*$",
+        r"^Listen on$",
+        r"^##\s",
+        r"^Menu footer",
+        r"^版权所有 © VOV5",
     ),
 }
 
@@ -259,6 +265,29 @@ JUNK_IMG = {
         r"stiri-chineza",
         r"themes/rri/images/foto-default",
     ),
+    "sputnikzh": (
+        r"cdn\.sputniknews\.cn/i/loader\.svg",
+        r"cdn\.sputniknews\.cn/i/logo/logo\.svg",
+        r"cdn\.sputniknews\.cn/i/wechat\.png",
+        r"cdn\.sputniknews\.cn/i/sites/cn/cn-license\.png",
+    ),
+    "matsunews": (
+        r"www\.matsu-news\.gov\.tw/frontend/img/I?top2\.png",
+        r"www\.matsu-news\.gov\.tw/logo520\.png",
+    ),
+    "mangmang": (
+        r"substackcdn\.com/image/fetch/.*w_36,h_36",
+    ),
+    "vovworld": (
+        r"vovworld\.vn/themes/custom/[^\"']*\.svg",
+        r"vovworld\.vn/sites/default/files/2026-04/logovov5\.png",
+    ),
+    "kinmennews": (
+        r"kmdn\.gov\.tw/media/\d+/fblogo-ss\.jpg",
+    ),
+    "rcichinese": (
+        r"images\.radio-canada\.ca/q_auto,w_160/",
+    ),
 }
 
 # 廣告／宣傳圖片（屬於廣告，保留但搬到文章末尾）
@@ -279,6 +308,12 @@ AD_IMG = {
     ),
     "8world": (
         r"/vibes_(?:mailing|app|telegram)_graphic",
+    ),
+    "matsunews": (
+        r"www\.matsu-news\.gov\.tw/uploads/ad/",
+    ),
+    "rtinews": (
+        r"d1qd3zoyy91a2c\.cloudfront\.net/image/rti/images/bannersmallimg/",
     ),
 }
 
@@ -306,6 +341,14 @@ CROSSDUP_SLUGS = frozenset({
     "trtchinese",
     "twreporter",
     "yna",
+    # ctsnews 每篇文章頁都嵌同一組 4 張 YouTube 影片縮圖（19/19 篇完全相同的相關影片
+    # widget，2026-12-15 實證），當站方樣板剔走；文章自己嘅相片唔受影響
+    "ctsnews",
+    # 以下兩個源每頁都嵌「相關文章」縮圖組，同一批圖喺幾十篇文章重複（2026-12-15 實證）：
+    # ptstaigi 3 張 -small.png 39/39 篇；unescozh small_fixed 縮圖 94/100 篇；
+    # rcichinese 嘅 w_160 縮圖已入 JUNK_IMG 精準剔（保留 w_635/w_740 文章圖），唔使 crossdup
+    "ptstaigi",
+    "unescozh",
 })
 CROSSDUP_MIN_COUNT = 5
 CROSSDUP_MIN_RATIO = 0.3
@@ -614,6 +657,10 @@ def clean_article_html(slug, html_text, drop_srcs=frozenset(), drop_texts=frozen
                         return mm.group(0)
                     ident = img_identity(sm.group(1))
                     if ident in seen_img_ids:
+                        return ""
+                    # 混合段落（文字＋圖）都要剔 junk 圖：vovworld 站頭 logo／分享 icon
+                    # 同「Listen on」文字綁埋一齊，舊邏輯只處理純圖段落會漏（2026-12-15 實證）
+                    if classify(slug, "img", sm.group(1)) == "junk":
                         return ""
                     seen_img_ids.add(ident)
                     return mm.group(0)

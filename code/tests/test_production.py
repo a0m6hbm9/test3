@@ -3016,3 +3016,29 @@ class PostCleanSubstanceTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)
+
+
+class CtsNewsVideoWidgetTests(unittest.TestCase):
+    def test_shared_video_widget_images_dropped(self):
+        # CTS 每頁嵌同一組 YouTube 相關影片縮圖（2026-12-15 實證 19/19 篇），
+        # crossdup 要剔走共用 widget 圖，文章自己嘅獨有圖片要保留
+        from feed_clean import dedup_items
+        widget = "".join(
+            f'<p><img src="https://i.ytimg.com/vi/SHARED{k}/maxresdefault.jpg"/></p>'
+            for k in range(4)
+        )
+        items = []
+        for i in range(10):
+            items.append({
+                "link": f"https://news.cts.com.tw/a/{i}.html",
+                "content_html": (
+                    f'<p>第 {i} 篇獨有正文內容，講述不同新聞事件。</p>'
+                    + widget
+                    + f'<p><img src="https://www.cts.com.tw/data/unique-{i}.jpg"/></p>'
+                ),
+            })
+        out = dedup_items("ctsnews", items)
+        joined = "".join(it["content_html"] for it in out)
+        self.assertNotIn("i.ytimg.com", joined)
+        self.assertIn("unique-0.jpg", joined)
+        self.assertIn("unique-9.jpg", joined)
