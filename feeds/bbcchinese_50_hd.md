@@ -236,6 +236,8 @@ Nvidia 的芯片運算能力極為強大，但耗電量也極高。這些芯片�
 
 利用這些人工智能處理商業、科學問題，甚至規劃旅行行程，稱為「推論」（inference）。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F252a%2Flive%2F9dd78ac0-f88a-11f1-8c6e-a14b8e065084.jpg.webp&q=75" alt="在歐洲的一條高速公路上，一名司機雙手放在膝上，而她的特斯拉正在行駛。"></div><p align="center"><em>在歐洲的一條高速公路上，一名司機雙手放在膝上，而她的特斯拉正在行駛。</em></p>
+
 這也包括「代理式人工智能」（agentic AI），它能處理更複雜的任務，例如客戶支援或財務分析。
 
 因此，人工智能的運作可以分為訓練和推論兩部分，而兩者對芯片有不同的要求。
@@ -357,6 +359,8 @@ Kao Data 的另一名客戶則使用矽谷企業 Cerebras 的芯片，協助其�
 今年5月，特朗普曾暗示可能對古巴發動軍事行動。古巴總統米格爾·迪亞斯-卡內爾（Miguel Díaz-Canel）當時警告，美國的攻擊可能導致一場「後果不堪設想的血腥屠殺」。
 
 早前，特朗普政府對古巴實施近乎全面的燃料封鎖、進一步收緊制裁，並以前所未有的謀殺罪名起訴古巴前領導人勞爾·卡斯特羅（Raúl Castro，勞爾·卡斯楚）。華盛頓與哈瓦那的關係急劇惡化。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F252a%2Flive%2F9dd78ac0-f88a-11f1-8c6e-a14b8e065084.jpg.webp&q=75" alt="在歐洲的一條高速公路上，一名司機雙手放在膝上，而她的特斯拉正在行駛。"></div><p align="center"><em>在歐洲的一條高速公路上，一名司機雙手放在膝上，而她的特斯拉正在行駛。</em></p>
 
 專家表示，目前華盛頓很可能繼續向哈瓦那施加經濟和政治壓力。
 
@@ -480,6 +484,8 @@ Kao Data 的另一名客戶則使用矽谷企業 Cerebras 的芯片，協助其�
 
 談到特朗普所屬政黨在上個月中期選舉表現不佳後，特朗普的心情如何，據報導，特納爵士表示，總統「感到意外，但並沒有受到太大打擊」。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F252a%2Flive%2F9dd78ac0-f88a-11f1-8c6e-a14b8e065084.jpg.webp&q=75" alt="在歐洲的一條高速公路上，一名司機雙手放在膝上，而她的特斯拉正在行駛。"></div><p align="center"><em>在歐洲的一條高速公路上，一名司機雙手放在膝上，而她的特斯拉正在行駛。</em></p>
+
 他補充說：「任命斯蒂芬·米勒（Stephen Miller）出任白宮幕僚長，反映出一個緊密的核心團隊將會加倍堅持原有立場，而不是退讓。
 
 「用『憤怒的小鳥』而非『跛腳鴨』來形容他，更為貼切。」
@@ -546,7 +552,7 @@ Anthropic共同創辦人克拉克表示，人工智能界多名領軍人物長�
 
 競爭對手OpenAI的行政總裁薩姆·奧爾特曼（Sam Altman）也表示，他相信奇點已非常接近。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Faf62%2Flive%2F00f4b580-f852-11f1-a177-cdd300155b36.jpg.webp&q=75" alt="特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前"></div><p align="center"><em>特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F252a%2Flive%2F9dd78ac0-f88a-11f1-8c6e-a14b8e065084.jpg.webp&q=75" alt="在歐洲的一條高速公路上，一名司機雙手放在膝上，而她的特斯拉正在行駛。"></div><p align="center"><em>在歐洲的一條高速公路上，一名司機雙手放在膝上，而她的特斯拉正在行駛。</em></p>
 
 不過，也有人認為這些言論只是企業為旗下產品製造的營銷噱頭。
 
@@ -601,6 +607,8 @@ Anthropic及其競爭對手OpenAI也表示，反對全面實現遞迴自我改�
 他補充說：「每個人都清楚，俄羅斯是這場戰爭的唯一根源，而普京只是在尋找更多藉口，將戰爭拖延到明年。」
 
 這位烏克蘭總統曾表達前往邁阿密的意願，但並未獲邀出席峰會。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F252a%2Flive%2F9dd78ac0-f88a-11f1-8c6e-a14b8e065084.jpg.webp&q=75" alt="在歐洲的一條高速公路上，一名司機雙手放在膝上，而她的特斯拉正在行駛。"></div><p align="center"><em>在歐洲的一條高速公路上，一名司機雙手放在膝上，而她的特斯拉正在行駛。</em></p>
 
 烏克蘭並非G20成員國，然而此次活動仍有十多個其他非成員國派代表出席。
 
@@ -752,6 +760,8 @@ Anthropic及其競爭對手OpenAI也表示，反對全面實現遞迴自我改�
 
 此外，雙方仍有一連串尚未解決的分歧，涉及關稅、關鍵礦產，以至台灣問題。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F252a%2Flive%2F9dd78ac0-f88a-11f1-8c6e-a14b8e065084.jpg.webp&q=75" alt="在歐洲的一條高速公路上，一名司機雙手放在膝上，而她的特斯拉正在行駛。"></div><p align="center"><em>在歐洲的一條高速公路上，一名司機雙手放在膝上，而她的特斯拉正在行駛。</em></p>
+
 兩名領導人或許已找到融洽相處的方式，但兩國之間的關係卻是另一回事。
 
 在峰會上，二人已在關稅及貿易提出不同的看法。
@@ -855,6 +865,8 @@ Anthropic及其競爭對手OpenAI也表示，反對全面實現遞迴自我改�
 42歲的中國移民梁傑財（家人暱稱他為Jacky）於11月25日從一家粵菜餐廳下班回家途中，在布魯克林一列地鐵車廂內，被兩名男孩及一名女孩接近。
 
 據稱，兩名男孩其後追趕梁傑財至地鐵月台，控方指他們在月台上毆打梁傑財。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F252a%2Flive%2F9dd78ac0-f88a-11f1-8c6e-a14b8e065084.jpg.webp&q=75" alt="在歐洲的一條高速公路上，一名司機雙手放在膝上，而她的特斯拉正在行駛。"></div><p align="center"><em>在歐洲的一條高速公路上，一名司機雙手放在膝上，而她的特斯拉正在行駛。</em></p>
 
 控方表示，17歲少年將梁傑財擊倒在地，並拳打其頭部；較年幼的男孩則涉嫌「用全身的力量」跳到他的頸部。
 
@@ -1017,6 +1029,8 @@ Anthropic及其競爭對手OpenAI也表示，反對全面實現遞迴自我改�
 事件引發公眾強烈反響，檢方已就裁決提出上訴。她希望這能「為我女兒討回公道」。
 
 然而，黃麗萍決定更進一步。她已對18名被告提出民事訴訟，包括涉案男生、他的父母，以及馬來西亞政府。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F252a%2Flive%2F9dd78ac0-f88a-11f1-8c6e-a14b8e065084.jpg.webp&q=75" alt="在歐洲的一條高速公路上，一名司機雙手放在膝上，而她的特斯拉正在行駛。"></div><p align="center"><em>在歐洲的一條高速公路上，一名司機雙手放在膝上，而她的特斯拉正在行駛。</em></p>
 
 黃麗萍想要答案：誰應該為芯嫙的死負責？事情何以發展至如此地步？
 
@@ -1215,6 +1229,8 @@ Anthropic及其競爭對手OpenAI也表示，反對全面實現遞迴自我改�
 巴菲特被廣泛視為全球最成功的投資者。他亦設立一項2,000萬美元的信託基金，為約24人提供緊急醫療開支及應對可能出現的個人財務危機，受益人大多是他的家人。
 
 他的一名鄰居亦被列為受益人，將獲得10萬美元。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F252a%2Flive%2F9dd78ac0-f88a-11f1-8c6e-a14b8e065084.jpg.webp&q=75" alt="在歐洲的一條高速公路上，一名司機雙手放在膝上，而她的特斯拉正在行駛。"></div><p align="center"><em>在歐洲的一條高速公路上，一名司機雙手放在膝上，而她的特斯拉正在行駛。</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pqylbd.jpg.webp&q=75" alt="音頻加註文字， 沃倫·巴菲特：非比尋常的億萬富翁（英語影片）"></div><p align="center"><em>音頻加註文字， 沃倫·巴菲特：非比尋常的億萬富翁（英語影片）</em></p>
 
@@ -1460,6 +1476,8 @@ G20峰會在美國佛羅里達州拉開帷幕。美國總統特朗普與中國�
 
 他指出，特朗普今年早些時候已曾親自接機，而此次G20屬於多邊峰會，並非正式的雙邊國事訪問，因此適用一般外交禮賓慣例。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F252a%2Flive%2F9dd78ac0-f88a-11f1-8c6e-a14b8e065084.jpg.webp&q=75" alt="在歐洲的一條高速公路上，一名司機雙手放在膝上，而她的特斯拉正在行駛。"></div><p align="center"><em>在歐洲的一條高速公路上，一名司機雙手放在膝上，而她的特斯拉正在行駛。</em></p>
+
 「這類安排不一定意味著刻意冷落對方，或降低外交接待規格。」他說。
 
 新加坡國立大學政治學副教授莊嘉穎也認為，接機與否雖然具有象徵意義，但不應將其等同於實際外交成果。
@@ -1539,6 +1557,8 @@ G20峰會在美國佛羅里達州拉開帷幕。美國總統特朗普與中國�
 自特朗普於2025年重返白宮以來，主要科技公司的老闆似乎成為美國總統身邊的常客。
 
 在11月的美國期中選舉中，民主黨在眾議院與參議院都取得壓倒性勝利。這場勝利部分源於選民的不滿，包括對數據中心、大型科技公司權力、人工智慧威脅，以及那些在某些選民眼中似乎不受約束地掌控整個科技產業的億萬富翁。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F252a%2Flive%2F9dd78ac0-f88a-11f1-8c6e-a14b8e065084.jpg.webp&q=75" alt="在歐洲的一條高速公路上，一名司機雙手放在膝上，而她的特斯拉正在行駛。"></div><p align="center"><em>在歐洲的一條高速公路上，一名司機雙手放在膝上，而她的特斯拉正在行駛。</em></p>
 
 如今，當民主黨將於明年1月掌控美國政府立法部門時，這些科技公司預計將面臨嚴格審查。
 
@@ -1691,6 +1711,8 @@ G20峰會在美國佛羅里達州拉開帷幕。美國總統特朗普與中國�
 這種依賴在很大程度上「不為公眾所察覺」，因為衛星服務已融入人們視為理所當然的日常科技和基礎設施，例如智能手機、衛星導航，以及網上銀行和支付服務。
 
 不過，巴爾姆說：「一項太空服務中斷，可能會對地面上多個不同領域造成連鎖影響。」
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F252a%2Flive%2F9dd78ac0-f88a-11f1-8c6e-a14b8e065084.jpg.webp&q=75" alt="在歐洲的一條高速公路上，一名司機雙手放在膝上，而她的特斯拉正在行駛。"></div><p align="center"><em>在歐洲的一條高速公路上，一名司機雙手放在膝上，而她的特斯拉正在行駛。</em></p>
 
 巴爾姆向BBC表示，在1998年，「銀河四號（Galaxy IV）衛星的機載控制系統發生故障，導致美國約80%至90%的傳呼機無法運作，數百萬人受到影響，包括醫生和緊急聯絡人員。」
 
@@ -1857,6 +1879,8 @@ G20峰會在美國佛羅里達州拉開帷幕。美國總統特朗普與中國�
 圖像加註文字， 特朗普在1985年買下了位於棕櫚灘的海湖莊園。
 
 美國總統與佛羅里達州的關係可追溯至四十多年前。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F252a%2Flive%2F9dd78ac0-f88a-11f1-8c6e-a14b8e065084.jpg.webp&q=75" alt="在歐洲的一條高速公路上，一名司機雙手放在膝上，而她的特斯拉正在行駛。"></div><p align="center"><em>在歐洲的一條高速公路上，一名司機雙手放在膝上，而她的特斯拉正在行駛。</em></p>
 
 1985年，特朗普買下位於棕櫚灘島的豪華豪宅馬阿拉歌，距離多拉爾約一小時車程。「佛羅里達對特朗普一直很重要。但最初，他的焦點在馬阿拉歌，自第一任期以來，他就把它當作『冬季白宮』。」《邁阿密先驅報》記者克萊爾·赫德爾斯（Claire Heddles）今年3月告訴BBC西語部。
 
@@ -2170,6 +2194,8 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 
 穆迪評級副總裁李秀軍、高級副總裁阿努什卡·沙阿（Anushka Shah）向BBC中文表示，北京在2026年水平之上加大財政擴張的意願較為有限，而化解地方政府債務風險、確保融資平台按時退出並優化完善相關金融支持政策的決心依然不變。隨著通過債務置換化解地方政府債務的工作接近完成，更多資源有望投向投資、民營經濟以及社會保障等重點領域。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F252a%2Flive%2F9dd78ac0-f88a-11f1-8c6e-a14b8e065084.jpg.webp&q=75" alt="在歐洲的一條高速公路上，一名司機雙手放在膝上，而她的特斯拉正在行駛。"></div><p align="center"><em>在歐洲的一條高速公路上，一名司機雙手放在膝上，而她的特斯拉正在行駛。</em></p>
+
 人工智能正日益成為一個跨領域政策議題，同時牽動產業競爭力、就業和安全治理三條線。AI在今年通稿中三度出現：「人工智能+」行動、AI對就業的影響，以及AI治理和風險防範處置體系。相比之下，2025年通稿出現過兩次，2024年一次。
 
 通稿還提出「做好超強厄爾尼諾（El Niño；聖嬰現象）應對」和「做好農資保供穩價」，顯示北京對氣候和供給風險的關注正在上升。
@@ -2261,6 +2287,8 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 圖像加註文字， 圖為大衛羅蘭出席2018年尤金妮公主的婚禮
 
 電郵也顯示，2019年9月，宮方將指控轉交給當時的盧森堡總理澤維爾·貝特爾（Xavier Bettel），而羅蘭父子的私人銀行哈維蘭銀行（Banque Havilland）總部設於該國。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F252a%2Flive%2F9dd78ac0-f88a-11f1-8c6e-a14b8e065084.jpg.webp&q=75" alt="在歐洲的一條高速公路上，一名司機雙手放在膝上，而她的特斯拉正在行駛。"></div><p align="center"><em>在歐洲的一條高速公路上，一名司機雙手放在膝上，而她的特斯拉正在行駛。</em></p>
 
 貝特爾向BBC確認收到宮方警告。他表示已轉交盧森堡銀行監管機構CSSF，該機構寫信給原始舉報人要求查看證據。
 
@@ -2376,6 +2404,8 @@ Muse今年9月在美國率先推出，隨後10月底在英國推出，歐盟27�
 
 台灣和香港在12月10日開放使用。而中國大陸、澳門仍未開放使用。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F252a%2Flive%2F9dd78ac0-f88a-11f1-8c6e-a14b8e065084.jpg.webp&q=75" alt="在歐洲的一條高速公路上，一名司機雙手放在膝上，而她的特斯拉正在行駛。"></div><p align="center"><em>在歐洲的一條高速公路上，一名司機雙手放在膝上，而她的特斯拉正在行駛。</em></p>
+
 香港資訊科技商會榮譽會長方保僑向BBC中文表示，人工智能代理可以理解為「一位能夠代辦事情的數碼助手」，它與一般聊天機械人不同，不只回答問題或提供建議，更能在取得用戶同意後理解目標、拆解步驟、調用不同工具，並代為完成任務。
 
 「例如用戶只需說出想預訂餐廳、整理電郵或規劃行程，它便會在背後查資料、比較選擇、跟進進度，並在關鍵步驟向用戶確認。這種由『問答』走向『辦事』的轉變，正是AI變得更實用的重要一步。」
@@ -2475,6 +2505,8 @@ Muse並非首款人工智能代理，去年11月俗稱「龍蝦」的人工智�
 8月中旬，他到寧夏夜市拜票，有支持者自製以「洋流」為名的應援海報，這後來被轉化成競選主軸，支持者則以「小水滴」自稱。
 
 在激烈的台北選戰中，沈伯洋最終以66萬票、45.69%得票率，敗給蔣萬安的78萬票、53.72%得票率。不過，這已是民進黨自1998年陳水扁競逐連任失利以來，在台北市長選舉中的最佳成績。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F252a%2Flive%2F9dd78ac0-f88a-11f1-8c6e-a14b8e065084.jpg.webp&q=75" alt="在歐洲的一條高速公路上，一名司機雙手放在膝上，而她的特斯拉正在行駛。"></div><p align="center"><em>在歐洲的一條高速公路上，一名司機雙手放在膝上，而她的特斯拉正在行駛。</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pqhx4z.jpg.webp&q=75" alt="音頻加註文字， 觀看：台灣「九合一」選後民情與分析：藍綠陣營如何盤點得失？"></div><p align="center"><em>音頻加註文字， 觀看：台灣「九合一」選後民情與分析：藍綠陣營如何盤點得失？</em></p>
 
@@ -2641,6 +2673,8 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 「這有力地反映出全球機遇的版圖正在如何改變。」《非洲青年調查》的創辦人及委託人伊沃·伊奇科維茨（Ivor Ichikowitz）說。
 
 「非洲年輕人正在全球尋找機會，而中國顯然已成為他們優先考慮的目的地之一。」
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F252a%2Flive%2F9dd78ac0-f88a-11f1-8c6e-a14b8e065084.jpg.webp&q=75" alt="在歐洲的一條高速公路上，一名司機雙手放在膝上，而她的特斯拉正在行駛。"></div><p align="center"><em>在歐洲的一條高速公路上，一名司機雙手放在膝上，而她的特斯拉正在行駛。</em></p>
 
 伊奇科維茨補充說：「對於希望與非洲建立長期關係的國家而言，能否在競爭中贏得這一代人的信任，成為他們實現抱負的地方，至關重要。」
 
@@ -3092,6 +3126,8 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 來自利物浦的內容創作者惠特尼·安斯科（Whitney Ainscough）最近在網上發文，表示過去三年一直向家人收取聖誕大餐費用，每名成人25英鎊、每名兒童15英鎊，引發討論。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F252a%2Flive%2F9dd78ac0-f88a-11f1-8c6e-a14b8e065084.jpg.webp&q=75" alt="在歐洲的一條高速公路上，一名司機雙手放在膝上，而她的特斯拉正在行駛。"></div><p align="center"><em>在歐洲的一條高速公路上，一名司機雙手放在膝上，而她的特斯拉正在行駛。</em></p>
+
 這名33歲女子表示，收取的費用不僅涵蓋食物開支，還包括準備餐點所使用的電費。
 
 她向BBC表示：「沒有人投訴。我喜歡招待客人。他們都收到了邀請。如果他們願意付錢，那又有甚麼問題？」
@@ -3481,6 +3517,8 @@ BBC運用可公開獲取的技術，成功繞過了旨在防止 AI 散佈有害�
 英國政府向BBC表示，英國針對爆裂物設有嚴格法規，並期望所有網路平台採取強力措施，防止其係統遭濫用以進行非法活動。
 
 英國首相貝安德（Andy Burnham）上週警告 ，AI 正處於一個可能造成「重大危害」的「臨界點」。他表示，當英國明年接任二十國集團（G20）輪值主席國時，將推動各國領袖針對新的安全防護措施達成共識。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F252a%2Flive%2F9dd78ac0-f88a-11f1-8c6e-a14b8e065084.jpg.webp&q=75" alt="在歐洲的一條高速公路上，一名司機雙手放在膝上，而她的特斯拉正在行駛。"></div><p align="center"><em>在歐洲的一條高速公路上，一名司機雙手放在膝上，而她的特斯拉正在行駛。</em></p>
 
 首相指出，英國就業與退休金部（Department for Work and Pensions） 近期遭受的網路攻擊 ，極可能是利用 AI 工具所發動。因此，他希望能針對全球性的 AI 指導原則展開「新一輪的對話」。
 

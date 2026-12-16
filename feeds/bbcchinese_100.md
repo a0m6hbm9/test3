@@ -236,6 +236,8 @@ Nvidia 的芯片運算能力極為強大，但耗電量也極高。這些芯片�
 
 利用這些人工智能處理商業、科學問題，甚至規劃旅行行程，稱為「推論」（inference）。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F252a%2Flive%2F9dd78ac0-f88a-11f1-8c6e-a14b8e065084.jpg.webp&q=75" alt="在歐洲的一條高速公路上，一名司機雙手放在膝上，而她的特斯拉正在行駛。"></div><p align="center"><em>在歐洲的一條高速公路上，一名司機雙手放在膝上，而她的特斯拉正在行駛。</em></p>
+
 這也包括「代理式人工智能」（agentic AI），它能處理更複雜的任務，例如客戶支援或財務分析。
 
 因此，人工智能的運作可以分為訓練和推論兩部分，而兩者對芯片有不同的要求。
@@ -357,6 +359,8 @@ Kao Data 的另一名客戶則使用矽谷企業 Cerebras 的芯片，協助其�
 今年5月，特朗普曾暗示可能對古巴發動軍事行動。古巴總統米格爾·迪亞斯-卡內爾（Miguel Díaz-Canel）當時警告，美國的攻擊可能導致一場「後果不堪設想的血腥屠殺」。
 
 早前，特朗普政府對古巴實施近乎全面的燃料封鎖、進一步收緊制裁，並以前所未有的謀殺罪名起訴古巴前領導人勞爾·卡斯特羅（Raúl Castro，勞爾·卡斯楚）。華盛頓與哈瓦那的關係急劇惡化。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F252a%2Flive%2F9dd78ac0-f88a-11f1-8c6e-a14b8e065084.jpg.webp&q=75" alt="在歐洲的一條高速公路上，一名司機雙手放在膝上，而她的特斯拉正在行駛。"></div><p align="center"><em>在歐洲的一條高速公路上，一名司機雙手放在膝上，而她的特斯拉正在行駛。</em></p>
 
 專家表示，目前華盛頓很可能繼續向哈瓦那施加經濟和政治壓力。
 
@@ -546,7 +550,7 @@ Anthropic共同創辦人克拉克表示，人工智能界多名領軍人物長�
 
 競爭對手OpenAI的行政總裁薩姆·奧爾特曼（Sam Altman）也表示，他相信奇點已非常接近。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Faf62%2Flive%2F00f4b580-f852-11f1-a177-cdd300155b36.jpg.webp&q=75" alt="特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前"></div><p align="center"><em>特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F252a%2Flive%2F9dd78ac0-f88a-11f1-8c6e-a14b8e065084.jpg.webp&q=75" alt="在歐洲的一條高速公路上，一名司機雙手放在膝上，而她的特斯拉正在行駛。"></div><p align="center"><em>在歐洲的一條高速公路上，一名司機雙手放在膝上，而她的特斯拉正在行駛。</em></p>
 
 不過，也有人認為這些言論只是企業為旗下產品製造的營銷噱頭。
 
@@ -601,6 +605,8 @@ Anthropic及其競爭對手OpenAI也表示，反對全面實現遞迴自我改�
 他補充說：「每個人都清楚，俄羅斯是這場戰爭的唯一根源，而普京只是在尋找更多藉口，將戰爭拖延到明年。」
 
 這位烏克蘭總統曾表達前往邁阿密的意願，但並未獲邀出席峰會。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F252a%2Flive%2F9dd78ac0-f88a-11f1-8c6e-a14b8e065084.jpg.webp&q=75" alt="在歐洲的一條高速公路上，一名司機雙手放在膝上，而她的特斯拉正在行駛。"></div><p align="center"><em>在歐洲的一條高速公路上，一名司機雙手放在膝上，而她的特斯拉正在行駛。</em></p>
 
 烏克蘭並非G20成員國，然而此次活動仍有十多個其他非成員國派代表出席。
 
@@ -856,6 +862,8 @@ Anthropic及其競爭對手OpenAI也表示，反對全面實現遞迴自我改�
 
 據稱，兩名男孩其後追趕梁傑財至地鐵月台，控方指他們在月台上毆打梁傑財。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F252a%2Flive%2F9dd78ac0-f88a-11f1-8c6e-a14b8e065084.jpg.webp&q=75" alt="在歐洲的一條高速公路上，一名司機雙手放在膝上，而她的特斯拉正在行駛。"></div><p align="center"><em>在歐洲的一條高速公路上，一名司機雙手放在膝上，而她的特斯拉正在行駛。</em></p>
+
 控方表示，17歲少年將梁傑財擊倒在地，並拳打其頭部；較年幼的男孩則涉嫌「用全身的力量」跳到他的頸部。
 
 控方曾在庭上表示，該名年紀較小的男孩還涉及另外兩宗案件，一宗涉嫌拳打一名女同學，另一宗則涉及襲擊一名無家者，被控企圖謀殺。
@@ -1017,6 +1025,8 @@ Anthropic及其競爭對手OpenAI也表示，反對全面實現遞迴自我改�
 事件引發公眾強烈反響，檢方已就裁決提出上訴。她希望這能「為我女兒討回公道」。
 
 然而，黃麗萍決定更進一步。她已對18名被告提出民事訴訟，包括涉案男生、他的父母，以及馬來西亞政府。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F252a%2Flive%2F9dd78ac0-f88a-11f1-8c6e-a14b8e065084.jpg.webp&q=75" alt="在歐洲的一條高速公路上，一名司機雙手放在膝上，而她的特斯拉正在行駛。"></div><p align="center"><em>在歐洲的一條高速公路上，一名司機雙手放在膝上，而她的特斯拉正在行駛。</em></p>
 
 黃麗萍想要答案：誰應該為芯嫙的死負責？事情何以發展至如此地步？
 
@@ -1459,6 +1469,8 @@ G20峰會在美國佛羅里達州拉開帷幕。美國總統特朗普與中國�
 香港大學哲學系助理教授黃裕舜（Brian Wong）向BBC中文表示，不應過度解讀特朗普沒有親自到機場迎接習近平的安排。
 
 他指出，特朗普今年早些時候已曾親自接機，而此次G20屬於多邊峰會，並非正式的雙邊國事訪問，因此適用一般外交禮賓慣例。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F252a%2Flive%2F9dd78ac0-f88a-11f1-8c6e-a14b8e065084.jpg.webp&q=75" alt="在歐洲的一條高速公路上，一名司機雙手放在膝上，而她的特斯拉正在行駛。"></div><p align="center"><em>在歐洲的一條高速公路上，一名司機雙手放在膝上，而她的特斯拉正在行駛。</em></p>
 
 「這類安排不一定意味著刻意冷落對方，或降低外交接待規格。」他說。
 
@@ -3149,8 +3161,6 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 圖像加註文字， 作為實驗的一部分，我使用了一種非侵入式的醫療級腦部刺激裝置。
 
 我的一些朋友過度執着於睡眠和運動的數據評分，甚至為了維持良好數據而不去酒吧。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F252a%2Flive%2F9dd78ac0-f88a-11f1-8c6e-a14b8e065084.jpg.webp&q=75" alt="在歐洲的一條高速公路上，一名司機雙手放在膝上，而她的特斯拉正在行駛。"></div><p align="center"><em>在歐洲的一條高速公路上，一名司機雙手放在膝上，而她的特斯拉正在行駛。</em></p>
 
 那麼，真的可以透過「生物駭客」技術讓自己「變年輕」嗎？我為自己訂下目標：在10星期內年輕10歲。
 

@@ -12,7 +12,7 @@
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif" alt="捷斯文-2027跨年"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=1200&ssl=1&quality=75" alt="捷斯文-2027跨年"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=1200&ssl=1&quality=75" alt="縣長臉書"></div><p align="center"><em>縣長臉書</em></p>
 
@@ -286,7 +286,7 @@ li> 縣選委會頒發南竿、北竿、莒光鄉長當選證書 ShareThis BEGIN
 
 ShareThis BEGIN ShareThis END
 
-<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/news/thumb/20261214232305_99.jpg" alt="南竿鄉長林志東、北竿鄉長吳金平及莒光鄉長陳樂禮連任當選，連江縣選委會14日頒發當選證書。（圖／文：馮紹夫）"></div>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261214232305_99.jpg?w=1200&ssl=1&quality=75" alt="南竿鄉長林志東、北竿鄉長吳金平及莒光鄉長陳樂禮連任當選，連江縣選委會14日頒發當選證書。（圖／文：馮紹夫）"></div>
 
 南竿鄉長林志東、北竿鄉長吳金平及莒光鄉長陳樂禮連任當選，連江縣選委會14日頒發當選證書。（圖／文：馮紹夫）
 
@@ -398,7 +398,7 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif" alt="捷斯文-2027跨年"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=1200&ssl=1&quality=75" alt="捷斯文-2027跨年"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=1200&ssl=1&quality=75" alt="縣長臉書"></div><p align="center"><em>縣長臉書</em></p>
 
@@ -886,7 +886,7 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif" alt="捷斯文-2027跨年"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=1200&ssl=1&quality=75" alt="捷斯文-2027跨年"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=1200&ssl=1&quality=75" alt="縣長臉書"></div><p align="center"><em>縣長臉書</em></p>
 
@@ -998,7 +998,7 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif" alt="捷斯文-2027跨年"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=1200&ssl=1&quality=75" alt="捷斯文-2027跨年"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=1200&ssl=1&quality=75" alt="縣長臉書"></div><p align="center"><em>縣長臉書</em></p>
 
@@ -1102,7 +1102,7 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif" alt="捷斯文-2027跨年"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=1200&ssl=1&quality=75" alt="捷斯文-2027跨年"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=1200&ssl=1&quality=75" alt="縣長臉書"></div><p align="center"><em>縣長臉書</em></p>
 
@@ -1154,7 +1154,7 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif" alt="捷斯文-2027跨年"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=1200&ssl=1&quality=75" alt="捷斯文-2027跨年"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=1200&ssl=1&quality=75" alt="縣長臉書"></div><p align="center"><em>縣長臉書</em></p>
 
@@ -1206,7 +1206,7 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif" alt="捷斯文-2027跨年"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=1200&ssl=1&quality=75" alt="捷斯文-2027跨年"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=1200&ssl=1&quality=75" alt="縣長臉書"></div><p align="center"><em>縣長臉書</em></p>
 
@@ -1258,7 +1258,7 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif" alt="捷斯文-2027跨年"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=1200&ssl=1&quality=75" alt="捷斯文-2027跨年"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=1200&ssl=1&quality=75" alt="縣長臉書"></div><p align="center"><em>縣長臉書</em></p>
 
@@ -1310,7 +1310,7 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif" alt="捷斯文-2027跨年"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=1200&ssl=1&quality=75" alt="捷斯文-2027跨年"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=1200&ssl=1&quality=75" alt="縣長臉書"></div><p align="center"><em>縣長臉書</em></p>
 
@@ -1358,7 +1358,7 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif" alt="捷斯文-2027跨年"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=1200&ssl=1&quality=75" alt="捷斯文-2027跨年"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=1200&ssl=1&quality=75" alt="縣長臉書"></div><p align="center"><em>縣長臉書</em></p>
 
@@ -1454,7 +1454,7 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif" alt="捷斯文-2027跨年"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=1200&ssl=1&quality=75" alt="捷斯文-2027跨年"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=1200&ssl=1&quality=75" alt="縣長臉書"></div><p align="center"><em>縣長臉書</em></p>
 
@@ -1550,7 +1550,7 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif" alt="捷斯文-2027跨年"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=1200&ssl=1&quality=75" alt="捷斯文-2027跨年"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=1200&ssl=1&quality=75" alt="縣長臉書"></div><p align="center"><em>縣長臉書</em></p>
 
@@ -1646,7 +1646,7 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif" alt="捷斯文-2027跨年"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=1200&ssl=1&quality=75" alt="捷斯文-2027跨年"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=1200&ssl=1&quality=75" alt="縣長臉書"></div><p align="center"><em>縣長臉書</em></p>
 
@@ -1742,7 +1742,7 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif" alt="捷斯文-2027跨年"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=1200&ssl=1&quality=75" alt="捷斯文-2027跨年"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=1200&ssl=1&quality=75" alt="縣長臉書"></div><p align="center"><em>縣長臉書</em></p>
 
@@ -1790,7 +1790,7 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif" alt="捷斯文-2027跨年"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=1200&ssl=1&quality=75" alt="捷斯文-2027跨年"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=1200&ssl=1&quality=75" alt="縣長臉書"></div><p align="center"><em>縣長臉書</em></p>
 
@@ -1838,7 +1838,7 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif" alt="捷斯文-2027跨年"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=1200&ssl=1&quality=75" alt="捷斯文-2027跨年"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=1200&ssl=1&quality=75" alt="縣長臉書"></div><p align="center"><em>縣長臉書</em></p>
 
@@ -1934,7 +1934,7 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif" alt="捷斯文-2027跨年"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=1200&ssl=1&quality=75" alt="捷斯文-2027跨年"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=1200&ssl=1&quality=75" alt="縣長臉書"></div><p align="center"><em>縣長臉書</em></p>
 
@@ -1982,7 +1982,7 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif" alt="捷斯文-2027跨年"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=1200&ssl=1&quality=75" alt="捷斯文-2027跨年"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=1200&ssl=1&quality=75" alt="縣長臉書"></div><p align="center"><em>縣長臉書</em></p>
 
@@ -2030,7 +2030,7 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif" alt="捷斯文-2027跨年"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=1200&ssl=1&quality=75" alt="捷斯文-2027跨年"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=1200&ssl=1&quality=75" alt="縣長臉書"></div><p align="center"><em>縣長臉書</em></p>
 
@@ -2126,7 +2126,7 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif" alt="捷斯文-2027跨年"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=1200&ssl=1&quality=75" alt="捷斯文-2027跨年"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=1200&ssl=1&quality=75" alt="縣長臉書"></div><p align="center"><em>縣長臉書</em></p>
 
@@ -2174,7 +2174,7 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif" alt="捷斯文-2027跨年"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=1200&ssl=1&quality=75" alt="捷斯文-2027跨年"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=1200&ssl=1&quality=75" alt="縣長臉書"></div><p align="center"><em>縣長臉書</em></p>
 
@@ -2222,7 +2222,7 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif" alt="捷斯文-2027跨年"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=1200&ssl=1&quality=75" alt="捷斯文-2027跨年"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=1200&ssl=1&quality=75" alt="縣長臉書"></div><p align="center"><em>縣長臉書</em></p>
 
@@ -2318,7 +2318,7 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif" alt="捷斯文-2027跨年"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=1200&ssl=1&quality=75" alt="捷斯文-2027跨年"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=1200&ssl=1&quality=75" alt="縣長臉書"></div><p align="center"><em>縣長臉書</em></p>
 
@@ -2366,7 +2366,7 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif" alt="捷斯文-2027跨年"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=1200&ssl=1&quality=75" alt="捷斯文-2027跨年"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=1200&ssl=1&quality=75" alt="縣長臉書"></div><p align="center"><em>縣長臉書</em></p>
 
@@ -2414,7 +2414,7 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif" alt="捷斯文-2027跨年"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=1200&ssl=1&quality=75" alt="捷斯文-2027跨年"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=1200&ssl=1&quality=75" alt="縣長臉書"></div><p align="center"><em>縣長臉書</em></p>
 
@@ -2510,7 +2510,7 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif" alt="捷斯文-2027跨年"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=1200&ssl=1&quality=75" alt="捷斯文-2027跨年"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=1200&ssl=1&quality=75" alt="縣長臉書"></div><p align="center"><em>縣長臉書</em></p>
 

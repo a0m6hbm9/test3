@@ -2626,7 +2626,7 @@ Lai还表示，由于费用问题，小企业往往会放弃商标争议。
 
 RNZ / News / 中文 / 精选新闻
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--a8JwdH3_--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JM8EXH_Jo_Moir_2_profile_tight_2026_png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--a8JwdH3_--/w_32/f_auto/q_auto:eco/4JM8EXH_Jo_Moir_2_profile_tight_2026_png?w=800&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--2Pw8G99s--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JEHYM8_Image_10_jfif?w=800&ssl=1&quality=75" alt="National leader Christopher Luxon speaks after the final results for the 2026 election were announced."></div><p align="center"><em>National leader Christopher Luxon speaks after the final results for the 2026 election were announced.</em></p>
 

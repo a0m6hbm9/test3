@@ -172,13 +172,37 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 
 ---
+### 越南评估报告股份公司公布2026年全国最具大型企业吸引力十个省市榜单
+
+*2026-12-16 21:00*
+
+据越通社报道，越南评估报告股份公司（Vietnam Report）12月16日公布2026年全国最具大型企业吸引力十个省市榜单，包括富寿、广宁、河内、海防、兴安、宁平、岘港、同奈、西宁和胡志明市。这10个地方的2026年地区生产总值（GRDP）增速预计均达两位数，今年前11个月新批和增资外商直接投资（FDI）注册总额约达316亿美元。
+
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_16/cai-mep-8441-3010.jpg?w=800&ssl=1&quality=75" alt="丐密港口。图自越通社"></div><p align="center"><em>丐密港口。图自越通社</em></p>
+
+该研究基于三大类标准：2022—2026年期间入选越南最大企业500强榜单（VNR500）企业的集聚程度；2026年投资环境及吸引外资能力；对国家经济增长的贡献度。
+
+据越南评估报告股份公司报告，2026年是2026—2030年社经发展阶段的开局之年，年均国内生产总值（GDP）增长目标设定为10%以上。世界银行预测，2026年越南GDP增速有望达9.2%，创近三十年来新高。2026年前9个月，外资企业出口额增长29.3%，而国内企业仅增长7.3%。这一差距凸显出激发内生动力的迫切要求，其中大型企业在培育供应商网络和推动创新方面发挥核心引领作用。
+
+越南评估报告股份公司总经理武登荣表示，集聚在上述10个地方的VNR500企业占比已从2007年的82.4%升至2026年的87.8%。
+
+胡志明市和河内继续发挥双引擎作用。胡志明市共有252家企业入选VNR500，今年前11个月吸引外资161.2亿美元，全年GRDP预计增长10.12%。河内共有221家企业入选VNR500，GRDP预计增长10.26%，连续第四年位居全国地方创新指数（PII）榜首。
+
+随着行政机构不断完善，战略交通基础设施、国际金融中心及自由贸易区正重塑各地方的优势格局。广宁以13.19%的GRDP预计增速领跑。海防增长12.48%、兴安增长11.56%、宁平增长11.40%、岘港增长11.29%、同奈增长11.13%、西宁增长10.62%、富寿增长10.14%等。
+
+报告同时指出，富寿、广宁、海防和岘港跻身省级竞争力指数（PCI）2.0经济治理质量最佳前五名。为实现2026—2030年阶段两位数增长目标，各地方需缩短从投资承诺到实际投产的周期，疏通行政审批、能源、基础设施和人力资源瓶颈，并推动大型企业与本土供应商建立深度联结。
+
+標籤：越南、越南评估报告股份公司（Vietnam Report）、富寿、广宁、胡志明市、河內、海防、兴安、宁平、岘港
+
+
+---
 ### 外交部长黎怀忠：越南重申主动、积极全面深入融入国际社会的方针
 
 *2026-12-16 20:00*
 
 据越通社报道，应美国总统唐纳德·特朗普（Donald Trump）邀请，越南党中央总书记、国家主席苏林率越南高级代表团于12月12日至15日赴美国出席二十国集团（G20）峰会并开展双边活动的行程已圆满结束。值此机会，越南党中央政治局委员、外交部长黎怀忠就此次工作访问成果接受了媒体记者采访。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_16%2Fpotal-viet-nam-khang-dinh-chu-truong-chu-dong-tich-cuc-hoi-nhap-quoc-te-toan-dien-sau-rong-9251-2987.jpg&q=75" alt="越南党中央政治局委员、外交部长黎怀忠。图自越通社"></div><p align="center"><em>越南党中央政治局委员、外交部长黎怀忠。图自越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_16/potal-viet-nam-khang-dinh-chu-truong-chu-dong-tich-cuc-hoi-nhap-quoc-te-toan-dien-sau-rong-9251-2987.jpg?w=800&ssl=1&quality=75" alt="越南党中央政治局委员、外交部长黎怀忠。图自越通社"></div><p align="center"><em>越南党中央政治局委员、外交部长黎怀忠。图自越通社</em></p>
 
 黎怀忠部长表示，本届二十国集团峰会在世界局势快速、复杂且难以预料地演变，全球经济面临诸多挑战的同时也涌现出新机遇与新增长动力的背景下举行。峰会已取得了一系列重要成果，旨在寻求疏通资源渠道、提高生产率以及增强世界经济应对快速复杂变化适应能力的解决方案。
 
@@ -208,7 +232,7 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 据越通社报道，12月16日，柬埔寨亚洲航空公司（AirAsia Cambodia）正式重启暹粒至富国的直飞航线，将柬埔寨“古迹之都”与越南顶尖海岛度假胜地之一紧密相连，单程飞行时间仅约1小时。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_16%2Fair-asia-cambodia-6699-9520.jpg&q=75" alt="柬埔寨亚洲航空飞机。"></div><p align="center"><em>柬埔寨亚洲航空飞机。</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_16/air-asia-cambodia-6699-9520.jpg?w=800&ssl=1&quality=75" alt="柬埔寨亚洲航空飞机。"></div><p align="center"><em>柬埔寨亚洲航空飞机。</em></p>
 
 该航线每周执飞3班，班期为每周三、周五和周日，将持续运营至2027年3月26日。
 
@@ -230,7 +254,7 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 据越通社报道，以“加强国际合作，推动数字时代现代治理、高效劳动力市场和包容性发展”为主题的2026年越南内务部与国际伙伴政策对话会于12月16日上午举行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_16%2Fpotal-bo-noi-vu-doi-thoai-voi-cac-doi-tac-quoc-te-nam-2026-1-8244-2993.jpg&q=75" alt="越南内务部与国际伙伴举行政策对话。图自越通社"></div><p align="center"><em>越南内务部与国际伙伴举行政策对话。图自越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_16/potal-bo-noi-vu-doi-thoai-voi-cac-doi-tac-quoc-te-nam-2026-1-8244-2993.jpg?w=800&ssl=1&quality=75" alt="越南内务部与国际伙伴举行政策对话。图自越通社"></div><p align="center"><em>越南内务部与国际伙伴举行政策对话。图自越通社</em></p>
 
 会议由内务部副部长武战胜主持，联合国常驻越南协调员波琳·塔梅西斯(Pauline Tamesis)及国内外100余名代表通过线上线下方式参会。
 
@@ -246,7 +270,7 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 她高度评价越南内务部积极借鉴国际经验、结合本国实际推进改革的做法，并指出，2027—2031年新一轮合作框架将重点关注建设现代化、数字化、值得信赖的治理体系；打造适应人工智能时代的劳动力市场；促进包容性发展三个方向。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_16%2Fpotal-bo-noi-vu-doi-thoai-voi-cac-doi-tac-quoc-te-nam-2026-2-3846-837.jpg&q=75" alt="potal-bo-noi-vu-doi-thoai-voi-cac-doi-tac-quoc-te-nam-2026-2.jpg"></div><p align="center"><em>potal-bo-noi-vu-doi-thoai-voi-cac-doi-tac-quoc-te-nam-2026-2.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_16/potal-bo-noi-vu-doi-thoai-voi-cac-doi-tac-quoc-te-nam-2026-2-3846-837.jpg?w=800&ssl=1&quality=75" alt="potal-bo-noi-vu-doi-thoai-voi-cac-doi-tac-quoc-te-nam-2026-2.jpg"></div><p align="center"><em>potal-bo-noi-vu-doi-thoai-voi-cac-doi-tac-quoc-te-nam-2026-2.jpg</em></p>
 
 内务部副部长武战胜主持，联合国常驻越南协调员波琳·塔梅西斯(Pauline Tamesis) 主持会议。图自越通社
 
@@ -270,7 +294,7 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 据越通社报道， 2027年将是越南第三次担任亚太经合组织（APEC）东道主，重点活动是预计于2027年11月在富国举行的APEC领导人会议周。越通社驻独联体记者采访了哈萨克斯坦越南知识分子协会创始主席、哈萨克斯坦纳扎尔巴耶夫大学计算机科学与人工智能学院教授杜德尊博士。他认为，这是一个值得自豪的里程碑，也是越南展示活力、融入国际社会并主动参与制定区域合作议程的机遇。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_16%2Fpotal-tong-bi-thu-chu-tich-nuoc-thi-sat-kiem-tra-mot-so-cong-trinh-phuc-vu-apec-2027-tai-phu-quoc-9186718-6916-778.jpeg&q=75" alt="2027年亚太经合组织（APEC）会议中心。"></div><p align="center"><em>2027年亚太经合组织（APEC）会议中心。</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_16/potal-tong-bi-thu-chu-tich-nuoc-thi-sat-kiem-tra-mot-so-cong-trinh-phuc-vu-apec-2027-tai-phu-quoc-9186718-6916-778.jpeg?w=800&ssl=1&quality=75" alt="2027年亚太经合组织（APEC）会议中心。"></div><p align="center"><em>2027年亚太经合组织（APEC）会议中心。</em></p>
 
 杜德尊博士认为，2027年APEC“共建自立自强、创新创意与共同繁荣的新纪元”这一主题为人工智能（AI）时代提出了新的发展方向。自强并不意味着事事都要依靠自身完成，而是指在国际合作基础上具备选择、吸收、发展和掌握技术的能力。从科技角度看，越南面临的最大机遇是从主要吸引资本、技术和生产活动，转向发展自身的研究、设计和技术创造能力。APEC可以为高校、研究院所、企业和投资者搭建联系平台，推动人工智能、自动化、半导体、清洁能源和高素质人才培养等领域的合作。衡量2027年APEC是否成功，应看会议结束后是否形成务实项目、开发出相关技术，以及培养出一代又一代人才。
 
@@ -292,28 +316,6 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 
 ---
-### 美国—东盟商务理事会欢迎越美贸易谈判取得进展
-
-*2026-12-16 19:01*
-
-据越通社报道，美国—东盟商务理事会（USABC）12月15日发表声明，欢迎越南和美国签署关于基本完成《互惠、公平与平衡贸易协定》（ART）谈判的联合声明，肯定这是两国经济、贸易关系中的重要里程碑。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_16%2Fpotal-viet-nam-va-hoa-ky-ky-tuyen-bo-chung-hoan-tat-dam-phan-hiep-dinh-thuong-mai-475-865.jpg&q=75" alt="越南党中央总书记、国家主席苏林与美国总统唐纳德·J·特朗普及各位代表合影。图自越通社"></div><p align="center"><em>越南党中央总书记、国家主席苏林与美国总统唐纳德·J·特朗普及各位代表合影。图自越通社</em></p>
-
-USABC表示，美越经济关系是美国私营部门增长最快的贸易伙伴关系之一。目前，越南位列美国全球前五大双向贸易伙伴。更重要的是，这一关系有助于美国消费者和企业以更实惠成本获得商品，同时增强美国多个领域全球供应链的抗风险能力。
-
-USABC董事会主席、华平（Warburg Pincus）投资集团首席执行官杰弗里·珀尔曼（Jeffrey Perlman）评价，美国总统唐纳德·特朗普与越南党中央总书记、国家主席苏林签署联合声明，发出关于越美经济关系长期战略和商业重要性的强烈信号。他表示希望继续与两国伙伴合作，扩大贸易和投资。
-
-USABC总裁兼首席执行官布莱恩·麦克菲特斯（Brian McFeeters）强调，鉴于越南明年将位列世界增长最快经济体组的前景，完成对等贸易协定继续是成员企业的头等优先。美国企业界期待该协定将扩大市场准入，为企业、农民和美国劳动者增添经营机会，同时充分发挥双边经济关系潜力。
-
-USABC肯定将继续与两国政府密切配合，推动协定完成和成功实施，从而为两国共同利益巩固双边经济关系。
-
-USABC成立于1984年，目前有180多家成员企业，总营收近7万亿美元，在全球雇用超过1450万名劳动者。
-
-標籤：越南、党中央总书记、国家主席、苏林、美国、总统、唐纳德·特朗普、美国—东盟商务理事会（USABC）、《互惠、公平与平衡贸易协定》（ART）
-
-
----
 ### 头顿崇正天后宫向贫困户派发200份礼物
 
 *2026-12-16 16:12｜趣儿*
@@ -332,13 +334,41 @@ USABC成立于1984年，目前有180多家成员企业，总营收近7万亿美�
 
 
 ---
+### 2027年邦美蜀咖啡节扩大体验空间
+
+*2026-12-16 21:06*
+
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_16/potal-tp-ho-chi-minh-chuoi-su-kien-quang-ba-va-cong-bo-chu-de-le-hoi-ca-phe-buon-ma-thuot-lan-thu-10-nam-2027-9222187-1-4879-6908.jpg?w=800&ssl=1&quality=75" alt="12月15日在胡志明市举行的第十届邦美蜀咖啡节宣传活动。图自越通社"></div><p align="center"><em>12月15日在胡志明市举行的第十届邦美蜀咖啡节宣传活动。图自越通社</em></p>
+
+据越通社报道，2027年第十届邦美蜀咖啡节将在更广阔空间举办，连接各原料区、村寨、高原旅游点与沿海地区。
+
+今年咖啡节以“邦美蜀——世界罗布斯塔咖啡之都”为主题，预计吸引游客130万人次。
+
+德乐省文化、体育和旅游厅厅长、咖啡节组委会常务委员陈鸿进在12月15日于胡志明市举行的第十届邦美蜀咖啡节宣传活动上表示，该活动旨在宣传邦美蜀咖啡品牌、发展精品咖啡、促进咖啡和农产品加工投资；致敬咖啡种植者、加工者和经营者，介绍各民族文化和刺激旅游需求。
+
+今年咖啡节还与纪念邦美蜀胜利52周年（1975年3月10日—2027年3月10日）和富安解放52周年（1975年4月1日—2027年4月1日）活动相结合。约25项活动按三大内容组展开，包括宣传推广、咖啡节后留下的工程项目和产品以及系列相关活动和响应计划。
+
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/xX4FBcBlAcyvhgPS0_UDaeUupy9Oi8jWjT8_Eui17a7Y4Jh9U6ZbK8aKJx26NkPVx3ydfi0RiCOYjABFemz3p5e01kh15lUDpF0mn4wTXW8199ZSVPz_Gk3TXHw4JL2omUS_GgDS-QJbF1RI1k7dVB1pavkZgrXXEM-LQk8KToxbulznWIKrMqcDTL__OdVB05CJ2AGcdqDPQna1yBWqjg/vnanet_potal-tp-ho-chi-minh-chuoi-su-kien-quang-ba-va-cong-bo-chu-de-le-hoi-ca-phe-buon-ma-thuot-lan-thu-10-nam-2027-9222187-2.jpg.avif?w=800&ssl=1&quality=75" alt="第十届邦美蜀咖啡节宣传活动期间举行的产品展示活动。图自越通社"></div><p align="center"><em>第十届邦美蜀咖啡节宣传活动期间举行的产品展示活动。图自越通社</em></p>
+
+活动于2027年3月6日至4月4日进入高峰期。新看点是首次在合并后的全省范围内扩大节庆空间。
+
+德乐省人委会副主席、咖啡节组委会副主任Y Nhuân Byă表示，今年咖啡节新看点是以邦美蜀为中心，连接原料区、村寨、湖泊、森林和沿海地区。每个地方选择符合优势的活动，同时建设连接体验线路。咖啡节有烘焙、冲泡、品尝咖啡、农场体验、美食和社区文化等实践活动。创新创造、智慧咖啡种植、溯源、绿色生产和深加工等主题活动也将举行。
+
+游客服务工作将大力应用数字技术，包括统一识别系统、活动日程、数字地图、旅游线路信息、二维码、AI聊天机器人和“德乐咖啡护照”等。组委会将公开日程、服务价格、承载量和联系单位，便于游客选择体验。
+
+咖啡节期间还举办专业的贸易投资促进活动，以提高咖啡价值、扩大国际合作，其中最突出的是“邦美蜀——世界罗布斯塔之都”国际会议及咖啡深加工投资促进会、咖啡专业展销会、咖啡行业创新创意空间、越南精品咖啡周和罗布斯塔咖啡师比赛等。
+
+標籤：邦美蜀、咖啡节、世界罗布斯塔咖啡之都、德乐省、陈鸿进、西贡解放日报
+
+
+---
 ### 《互惠、公平和平衡贸易协定》：保持出口市场份额 促进体制改革
 
 *2026-12-16 19:42*
 
 据越通社报道，在全球贸易依然充满不确定性的背景下，越南与美国结束《互惠、公平和平衡贸易协定》（ART）谈判的意义已超越一份双边贸易协定的范畴。这一成果不仅有助于巩固两国经贸关系、为越南商品继续进入美国市场、保持市场存在提供更多基础，同时也提出了平衡贸易利益、改善营商环境以及提升越南在全球供应链中地位的要求。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_16%2Fpotal-viet-nam-hoa-ky-30-nam-vuot-qua-khac-biet-cung-co-quan-he-doi-tac-chien-luoc-toan-dien-9328-7313.jpg&q=75" alt="在销往美国市场的水产品中，虾类产品是主要的出口商品。图自越通社"></div><p align="center"><em>在销往美国市场的水产品中，虾类产品是主要的出口商品。图自越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_16/potal-viet-nam-hoa-ky-30-nam-vuot-qua-khac-biet-cung-co-quan-he-doi-tac-chien-luoc-toan-dien-9328-7313.jpg?w=800&ssl=1&quality=75" alt="在销往美国市场的水产品中，虾类产品是主要的出口商品。图自越通社"></div><p align="center"><em>在销往美国市场的水产品中，虾类产品是主要的出口商品。图自越通社</em></p>
 
 河内国家大学所属经济大学专家黎光明博士认为，如果说提升为全面战略伙伴关系构建了政治与外交框架，那么ART正是从经济层面将这一框架落到实处的体制支柱。
 
@@ -372,7 +402,7 @@ USABC成立于1984年，目前有180多家成员企业，总营收近7万亿美�
 
 12月16日，越南MM Mega Market在胡志明市举办“越南OCOP——从地方特产走向全国市场”活动，旨在连接地方生产商与现代分销体系，拓宽OCOP产品的销售渠道。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_16%2Fmr-dung-2369-7933-5238-5373.jpg&q=75" alt="12月16日中午，胡志明市人民议会副主席阮文勇参观胡志明市平富MM Mega Market超市的OCOP产品展位。图：江青"></div><p align="center"><em>12月16日中午，胡志明市人民议会副主席阮文勇参观胡志明市平富MM Mega Market超市的OCOP产品展位。图：江青</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_16/mr-dung-2369-7933-5238-5373.jpg?w=800&ssl=1&quality=75" alt="12月16日中午，胡志明市人民议会副主席阮文勇参观胡志明市平富MM Mega Market超市的OCOP产品展位。图：江青"></div><p align="center"><em>12月16日中午，胡志明市人民议会副主席阮文勇参观胡志明市平富MM Mega Market超市的OCOP产品展位。图：江青</em></p>
 
 出席活动的有胡志明市人民议会副主席阮文勇以及各厅、部门代表。
 
@@ -382,23 +412,23 @@ USABC成立于1984年，目前有180多家成员企业，总营收近7万亿美�
 
 活动上，胡志明市工商厅副厅长阮原方强调，推动OCOP产品生产商与现代分销体系对接，旨在拓展销售渠道、提升竞争力，并推动地方商品质量标准化。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faopovun%2F2026_12_16%2Fmr-nguyen-phuong-4185-2230.jpg.webp&q=75" alt="胡志明市工商厅副厅长阮原方在活动上发言。图：青江"></div><p align="center"><em>胡志明市工商厅副厅长阮原方在活动上发言。图：青江</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aopovun/2026_12_16/mr-nguyen-phuong-4185-2230.jpg.webp?w=800&ssl=1&quality=75" alt="胡志明市工商厅副厅长阮原方在活动上发言。图：青江"></div><p align="center"><em>胡志明市工商厅副厅长阮原方在活动上发言。图：青江</em></p>
 
 越南MM Mega Market及柬埔寨Big C执行总经理阮德全表示，要让OCOP产品走向更广阔的市场，除了保证质量和地方特色，还需要与分销单位建立切实有效的合作联系。
 
 通过BJC Big C在该地区的网络，企业希望进一步创造机会，将越南产品推向国际市场。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faopovun%2F2026_12_16%2Fmr-toan-1612-7666-4311.jpg.webp&q=75" alt="越南MM Mega Market执行总经理阮德全在活动上发言。图：江青"></div><p align="center"><em>越南MM Mega Market执行总经理阮德全在活动上发言。图：江青</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aopovun/2026_12_16/mr-toan-1612-7666-4311.jpg.webp?w=800&ssl=1&quality=75" alt="越南MM Mega Market执行总经理阮德全在活动上发言。图：江青"></div><p align="center"><em>越南MM Mega Market执行总经理阮德全在活动上发言。图：江青</em></p>
 
 目前，越南MM Mega Market在其整个系统内分销约200种OCOP产品，数量较去年同期增加一倍。
 
 该系统优先选择达到OCOP三星级及以上标准的产品，且须严格满足包装规范、食品安全、质量检验以及原产地溯源等方面的要求。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faopovun%2F2026_12_16%2F1612-mm-mega-market-binh-phu-2381-7041.jpg.webp&q=75" alt="12月16日，胡志明市人民议会副主席阮文勇与各位代表出席活动。图：江青"></div><p align="center"><em>12月16日，胡志明市人民议会副主席阮文勇与各位代表出席活动。图：江青</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aopovun/2026_12_16/1612-mm-mega-market-binh-phu-2381-7041.jpg.webp?w=800&ssl=1&quality=75" alt="12月16日，胡志明市人民议会副主席阮文勇与各位代表出席活动。图：江青"></div><p align="center"><em>12月16日，胡志明市人民议会副主席阮文勇与各位代表出席活动。图：江青</em></p>
 
 在活动期间，越南MM Mega Market还设立展位，响应“Shopping Season in Vibrant HCMC”活动，展示优质越南商品、生活必需品及自有品牌商品，迎接年末和2027年春节消费旺季。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faopovun%2F2026_12_16%2Fntd-mua-gio-qua-tet-2049-1434.jpg.webp&q=75" alt="消费者在GO!超市选购春节礼篮。图：新青"></div><p align="center"><em>消费者在GO!超市选购春节礼篮。图：新青</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aopovun/2026_12_16/ntd-mua-gio-qua-tet-2049-1434.jpg.webp?w=800&ssl=1&quality=75" alt="消费者在GO!超市选购春节礼篮。图：新青"></div><p align="center"><em>消费者在GO!超市选购春节礼篮。图：新青</em></p>
 
 同日，Central Retail集团表示，GO!大型超市系统已推出40多款2027年春节预包装礼篮和礼盒，内含糕点、蜜饯、茶叶、咖啡、葡萄酒及各类坚果。产品主要分为三个价格档次：30万至55万元、70万至85万元以及120万至180万元。
 
@@ -424,15 +454,37 @@ USABC成立于1984年，目前有180多家成员企业，总营收近7万亿美�
 
 这是响应“500个昼夜加大烈士遗骸搜寻、归集和身份确认工作力度”行动的活动之一，旨在迎接荣军烈士节80周年（1947年7月27日—2027年7月27日）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fkpuouht%2F2026_12_16%2F1797411818897-3873217365245460346-3873217365245460346-cee9e1578383922121b539a917b6e50d-3416-9920.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/kpuouht/2026_12_16/1797411818897-3873217365245460346-3873217365245460346-cee9e1578383922121b539a917b6e50d-3416-9920.jpg.webp?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fkpuouht%2F2026_12_16%2F1797411818829-3873217365245460346-3873217365245460346-b0bbcfa512fb5124ee9a612e272c41ae-7457-5214.jpg.webp&q=75" alt="两名烈士的遗骸被送往巴地—头顿烈士陵园安葬。"></div><p align="center"><em>两名烈士的遗骸被送往巴地—头顿烈士陵园安葬。</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/kpuouht/2026_12_16/1797411818829-3873217365245460346-3873217365245460346-b0bbcfa512fb5124ee9a612e272c41ae-7457-5214.jpg.webp?w=800&ssl=1&quality=75" alt="两名烈士的遗骸被送往巴地—头顿烈士陵园安葬。"></div><p align="center"><em>两名烈士的遗骸被送往巴地—头顿烈士陵园安葬。</em></p>
 
 ﻿两名烈士的遗骸被送往巴地—头顿烈士陵园安葬。
 
 在胡志明市，烈士遗骸搜寻、归集工作正与采样、ADN鉴定工作同步开展，以确认身份信息尚不完整的烈士。
 
 標籤：胡志明市、州德乡、越强村、烈士遗骸、巴地—头顿、烈士陵园、西贡解放日报
+
+
+---
+### 美国—东盟商务理事会欢迎越美贸易谈判取得进展
+
+*2026-12-16 19:01*
+
+据越通社报道，美国—东盟商务理事会（USABC）12月15日发表声明，欢迎越南和美国签署关于基本完成《互惠、公平与平衡贸易协定》（ART）谈判的联合声明，肯定这是两国经济、贸易关系中的重要里程碑。
+
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_16/potal-viet-nam-va-hoa-ky-ky-tuyen-bo-chung-hoan-tat-dam-phan-hiep-dinh-thuong-mai-475-865.jpg?w=800&ssl=1&quality=75" alt="越南党中央总书记、国家主席苏林与美国总统唐纳德·J·特朗普及各位代表合影。图自越通社"></div><p align="center"><em>越南党中央总书记、国家主席苏林与美国总统唐纳德·J·特朗普及各位代表合影。图自越通社</em></p>
+
+USABC表示，美越经济关系是美国私营部门增长最快的贸易伙伴关系之一。目前，越南位列美国全球前五大双向贸易伙伴。更重要的是，这一关系有助于美国消费者和企业以更实惠成本获得商品，同时增强美国多个领域全球供应链的抗风险能力。
+
+USABC董事会主席、华平（Warburg Pincus）投资集团首席执行官杰弗里·珀尔曼（Jeffrey Perlman）评价，美国总统唐纳德·特朗普与越南党中央总书记、国家主席苏林签署联合声明，发出关于越美经济关系长期战略和商业重要性的强烈信号。他表示希望继续与两国伙伴合作，扩大贸易和投资。
+
+USABC总裁兼首席执行官布莱恩·麦克菲特斯（Brian McFeeters）强调，鉴于越南明年将位列世界增长最快经济体组的前景，完成对等贸易协定继续是成员企业的头等优先。美国企业界期待该协定将扩大市场准入，为企业、农民和美国劳动者增添经营机会，同时充分发挥双边经济关系潜力。
+
+USABC肯定将继续与两国政府密切配合，推动协定完成和成功实施，从而为两国共同利益巩固双边经济关系。
+
+USABC成立于1984年，目前有180多家成员企业，总营收近7万亿美元，在全球雇用超过1450万名劳动者。
+
+標籤：越南、党中央总书记、国家主席、苏林、美国、总统、唐纳德·特朗普、美国—东盟商务理事会（USABC）、《互惠、公平与平衡贸易协定》（ART）
 
 
 ---
@@ -446,13 +498,13 @@ USABC成立于1984年，目前有180多家成员企业，总营收近7万亿美�
 
 在胡志明市，贯彻落实中央指示精神，本市已完成核查并批准了62位“越南英雄母亲”和507名重号荣军（身体伤残率达从81%以上）的受赠名单，他们将获得Vingroup集团提供的铭恩慰问礼品，其中包括住房修缮建设辅助或赠送存折，每份铭恩慰问礼品价值均为10亿元。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_16%2Fanh-so-noi-vu-tphcm-phoi-hop-quy-thien-tam-tap-doan-vingroup-to-chuc-le-trao-tang-so-tiet-kiem-3381-7608.jpg&q=75" alt="1- Sở Nội vụ TPHCM phối hợp Quỹ Thiện Tâm (Tập đoàn Vingroup) tổ chức lễ trao tặng sổ tiết kiệm.jpg"></div><p align="center"><em>1- Sở Nội vụ TPHCM phối hợp Quỹ Thiện Tâm (Tập đoàn Vingroup) tổ chức lễ trao tặng sổ tiết kiệm.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_16/anh-so-noi-vu-tphcm-phoi-hop-quy-thien-tam-tap-doan-vingroup-to-chuc-le-trao-tang-so-tiet-kiem-3381-7608.jpg?w=800&ssl=1&quality=75" alt="1- Sở Nội vụ TPHCM phối hợp Quỹ Thiện Tâm (Tập đoàn Vingroup) tổ chức lễ trao tặng sổ tiết kiệm.jpg"></div><p align="center"><em>1- Sở Nội vụ TPHCM phối hợp Quỹ Thiện Tâm (Tập đoàn Vingroup) tổ chức lễ trao tặng sổ tiết kiệm.jpg</em></p>
 
 ﻿胡志明市内务厅与Vingroup集团善心基金会配合举行存折赠送仪式。图：芳鸾
 
 Vingroup集团善心基金会代表冯氏美丽在仪式上表达了对革命先辈无私奉献的深切感激，特别是对那些为祖国独立与自由献出部分身躯的伤残军人致以崇高敬意，正是他们的牺牲奉献换来了当今世代在和平环境中生活、学习与工作的幸福时光。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_16%2F1-thuong-binh-14-6798-7810-4128-5723.jpeg&q=75" alt="2-thuong-binh-14-6798-7810.jpeg"></div><p align="center"><em>2-thuong-binh-14-6798-7810.jpeg</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_16/1-thuong-binh-14-6798-7810-4128-5723.jpeg?w=800&ssl=1&quality=75" alt="2-thuong-binh-14-6798-7810.jpeg"></div><p align="center"><em>2-thuong-binh-14-6798-7810.jpeg</em></p>
 
 ﻿Vingroup集团善心基金会代表冯氏美丽向重号荣军赠送价值10亿元的存折。图：芳鸾
 
@@ -466,7 +518,7 @@ Vingroup集团善心基金会代表冯氏美丽在仪式上表达了对革命先
 
 *2026-12-16 18:31*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_16%2Fpotal-ha-noi-tang-cuong-ket-noi-mo-rong-hop-tac-dau-tu-voi-doanh-nghiep-hoa-ky-9222949-2587-2472.jpg&q=75" alt="河内市人委会主席武大胜在党中央总书记、国家主席苏林及越南高级代表团见证下，向Trump International越南股份公司代表颁发批准Trump Tower Hanoi项目投资主张的决定。图：越通社"></div><p align="center"><em>河内市人委会主席武大胜在党中央总书记、国家主席苏林及越南高级代表团见证下，向Trump International越南股份公司代表颁发批准Trump Tower Hanoi项目投资主张的决定。图：越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_16/potal-ha-noi-tang-cuong-ket-noi-mo-rong-hop-tac-dau-tu-voi-doanh-nghiep-hoa-ky-9222949-2587-2472.jpg?w=800&ssl=1&quality=75" alt="河内市人委会主席武大胜在党中央总书记、国家主席苏林及越南高级代表团见证下，向Trump International越南股份公司代表颁发批准Trump Tower Hanoi项目投资主张的决定。图：越通社"></div><p align="center"><em>河内市人委会主席武大胜在党中央总书记、国家主席苏林及越南高级代表团见证下，向Trump International越南股份公司代表颁发批准Trump Tower Hanoi项目投资主张的决定。图：越通社</em></p>
 
 据越通社报道，12月12日至15日，党中央委员、河内市人委会主席武大胜陪同党中央总书记、国家主席苏林赴美国出席二十国集团（G20）领导人峰会并开展双边活动期间，率领河内市代表团与美国多家大型企业负责人举行会谈，促进双方在高新技术、人工智能（AI）、半导体、数字化转型、生物医学及娱乐产业等领域的合作。
 
@@ -514,11 +566,11 @@ Vingroup集团善心基金会代表冯氏美丽在仪式上表达了对革命先
 
 12月16日上午，胡志明市左关坊黎鸿峰高中专校举行了STEM教育实习室落成仪式。这是越南天然气总公司（PV GAS）向胡志明市多所高中学校赞助兴建的重点教育设施之一。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_16%2F1-hoc-sinh-truong-thpt-chuyen-le-hong-phong-phuong-cho-quan-tphcm-hoc-tap-tai-phong-thuc-hanh-giao-duc-stem-3496-7195.jpg&q=75" alt="胡志明市左关坊黎鸿峰高中专校学生在STEM教育实习室内学习。"></div><p align="center"><em>胡志明市左关坊黎鸿峰高中专校学生在STEM教育实习室内学习。</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_16/1-hoc-sinh-truong-thpt-chuyen-le-hong-phong-phuong-cho-quan-tphcm-hoc-tap-tai-phong-thuc-hanh-giao-duc-stem-3496-7195.jpg?w=800&ssl=1&quality=75" alt="胡志明市左关坊黎鸿峰高中专校学生在STEM教育实习室内学习。"></div><p align="center"><em>胡志明市左关坊黎鸿峰高中专校学生在STEM教育实习室内学习。</em></p>
 
 黎鸿峰高中专校校长胡晋明在STEM教育实习室落成仪式上致辞时表示，历代黎鸿峰高中专校师生们始终高度重视科学精神，坚持学以致用、理论联系实际。在国家大力推进科学技术、革新创新和数字化转型的背景下，学校将STEM教育与科学研究确立为重点班人才培养的核心方向。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_16%2F2-thay-ho-tan-minh-hieu-truong-truong-thpt-chuyen-le-hong-phong-phat-bieu-tai-le-khanh-thanh-phong-thuc-hanh-giao-duc-stem-5565-9433.jpg&q=75" alt="2-Thầy Hồ Tấn Minh, Hiệu trưởng Trường THPT chuyên Lê Hồng Phong phát biểu tại Lễ Khánh thành Phòng thực hành giáo dục STEM..jpg"></div><p align="center"><em>2-Thầy Hồ Tấn Minh, Hiệu trưởng Trường THPT chuyên Lê Hồng Phong phát biểu tại Lễ Khánh thành Phòng thực hành giáo dục STEM..jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_16/2-thay-ho-tan-minh-hieu-truong-truong-thpt-chuyen-le-hong-phong-phat-bieu-tai-le-khanh-thanh-phong-thuc-hanh-giao-duc-stem-5565-9433.jpg?w=800&ssl=1&quality=75" alt="2-Thầy Hồ Tấn Minh, Hiệu trưởng Trường THPT chuyên Lê Hồng Phong phát biểu tại Lễ Khánh thành Phòng thực hành giáo dục STEM..jpg"></div><p align="center"><em>2-Thầy Hồ Tấn Minh, Hiệu trưởng Trường THPT chuyên Lê Hồng Phong phát biểu tại Lễ Khánh thành Phòng thực hành giáo dục STEM..jpg</em></p>
 
 ﻿ 黎鸿峰高中专校校长胡晋明在STEM教育实习室落成仪式上致辞。
 
@@ -526,7 +578,7 @@ Vingroup集团善心基金会代表冯氏美丽在仪式上表达了对革命先
 
 胡晋明校长表示：“在STEM实习室里，学生可以完整经历科研工作者的全流程——从提出科学问题、方案设计、动手制作、实验测试直至产品迭代改进。然而，只有被高频次充分利用，实践室才能真正体现其价值。学校郑重承诺，实习室将全天候向学生开放，为同学们提供充足的体验与学习空间。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_16%2F3-dai-bieu-mo-bang-khanh-thanh-phong-thuc-hanh-giao-duc-stem-3928-240.jpg&q=75" alt="3-Đại biểu mở băng khánh thánh Phòng thực hành giáo dục STEM.jpg"></div><p align="center"><em>3-Đại biểu mở băng khánh thánh Phòng thực hành giáo dục STEM.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_16/3-dai-bieu-mo-bang-khanh-thanh-phong-thuc-hanh-giao-duc-stem-3928-240.jpg?w=800&ssl=1&quality=75" alt="3-Đại biểu mở băng khánh thánh Phòng thực hành giáo dục STEM.jpg"></div><p align="center"><em>3-Đại biểu mở băng khánh thánh Phòng thực hành giáo dục STEM.jpg</em></p>
 
 ﻿ 与会代表为STEM教育实习室落成揭幕。
 
@@ -534,67 +586,13 @@ Vingroup集团善心基金会代表冯氏美丽在仪式上表达了对革命先
 
 胡志明市教育与培训厅厅长阮晋发副教授、博士指出，这座配备现代化器材、水平接近发达国家的STEM教育实习室，为学生开展科研探索与创新实践活动提供了优越的实验与体验条件，有助于激发科学热情，为他们日后进入大学开展深层次专业学习奠定坚实基础。他希望学校和学生能够高效利用这批设施，并每年持续提出新增设备配置建议，以满足学生日益多元化的学习需求。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_16%2F4-hoc-sinh-gioi-thieu-voi-cac-dai-bieu-ve-hoat-dong-cua-phong-thuc-hanh-giao-duc-stem-2780-238.jpg&q=75" alt="4-Học sinh giới thiệu với các đại biểu về hoạt động của Phòng thực hành giáo dục STEM..jpg"></div><p align="center"><em>4-Học sinh giới thiệu với các đại biểu về hoạt động của Phòng thực hành giáo dục STEM..jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_16/4-hoc-sinh-gioi-thieu-voi-cac-dai-bieu-ve-hoat-dong-cua-phong-thuc-hanh-giao-duc-stem-2780-238.jpg?w=800&ssl=1&quality=75" alt="4-Học sinh giới thiệu với các đại biểu về hoạt động của Phòng thực hành giáo dục STEM..jpg"></div><p align="center"><em>4-Học sinh giới thiệu với các đại biểu về hoạt động của Phòng thực hành giáo dục STEM..jpg</em></p>
 
 ﻿学生向与会代表介绍STEM教育实习室的运行与学习情况。
 
 值此之际，越南天然气总公司与AIG公司共同向家境困难、勤奋好学的学生捐赠了1亿元奖学金，鼓励他们克服困难、奋发向上，创造更好的学习成才条件。
 
 標籤：胡志明市、STEM教育实习室、越南天然气总公司、AIG公司、市教育与培训厅、阮晋发、黎鸿峰高中专校、胡晋明、左关坊
-
-
----
-### 公安破获两个电缆盗窃团伙 抓获12人
-
-*2026-12-16 17:42｜阮新*
-
-胡志明市公安厅刑警科捣毁两个盗窃、销赃电缆团伙，涉案电缆总价值逾8亿7000万元。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_16%2Fcong-an-pha-2-nhom-trom-day-cap-dien-bat-12-nguoi-0110-5557-4820-7839-7416.jpg&q=75" alt="公安起诉并拘留12名涉案人员。图：胡志明市公安"></div><p align="center"><em>公安起诉并拘留12名涉案人员。图：胡志明市公安</em></p>
-
-12月16日，胡志明市公安厅刑警科表示，近日捣毁两个专门在施工工地及电力线路系统盗窃电缆的团伙，抓获12名涉案人员。经调查，公安查明13起盗窃案件，被盗财产总价值逾8亿7000万元。
-
-为落实2027年丁未年春节期间打击、镇压犯罪活动高峰行动，胡志明市公安厅刑警科加强情况掌握，打击各类犯罪团伙。从此发现多个在建工程及电力线路系统发生电缆盗窃案件。
-
-经调查，公安确定由黎文明和丁文智带头，共有11名成员的两个团伙。这些人通常利用夜间、偏僻地段以及财产管理和保护工作中的漏洞，盗窃电缆，然后将其出售并瓜分所得。
-
-其中，黎文明的团伙在油汀乡及平阳坊、富利坊实施了6起盗窃案，窃取财产价值逾5亿元。丁文智的团伙则在宝鹏乡和清安乡实施了7起盗窃案，涉案财产总价值逾3亿7000万元。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fapluahu%2F2026_12_16%2Fcong-an-pha-2-nhom-trom-day-cap-dien-bat-12-nguoi-5721-8456.jpg.webp&q=75" alt="盗窃电缆的团伙随后将赃物卖给废品回收商。图：胡志明市公安"></div><p align="center"><em>盗窃电缆的团伙随后将赃物卖给废品回收商。图：胡志明市公安</em></p>
-
-扩大调查范围后，公安以收购、销赃他人犯罪所得财物的行为逮捕阮英武。初步查明，他以每公斤15万元的价格收购电缆。截至目前，刑警科已查明13起盗窃案件，涉案财产总价值逾8亿7000万元。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fapluahu%2F2026_12_16%2Fcong-an-pha-2-nhom-trom-day-cap-dien-bat-12-nguoi-00-1058-5876.jpg.webp&q=75" alt="公安查获的赃物。图：胡志明市公安"></div><p align="center"><em>公安查获的赃物。图：胡志明市公安</em></p>
-
-標籤：胡志明市、公安厅、刑警科、电缆盗窃团伙、盗窃案件、丁未年春节、西贡解放日报
-
-
----
-### 越美企业座谈会：连接资金、技术和市场，促进共同繁荣
-
-*2026-12-16 17:35*
-
-据越通社报道， 当地时间12月15日，在美国迈阿密市，值越南党中央总书记、国家主席苏林赴美工作访问并出席二十国集团（G20）领导人峰会之际，越南财政部长吴文俊主持题为“连接资金、技术和市场，促进共同繁荣”的越美企业座谈会。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_16%2Fpotal-toa-dam-doanh-nghiep-viet-hoa-ky-ket-noi-nguon-von-cong-nghe-va-thi-truong-vi-su-thinh-vuong-chung-8723-3337.jpg&q=75" alt="越美企业座谈会。图自越通社"></div><p align="center"><em>越美企业座谈会。图自越通社</em></p>
-
-据越通社记者从迈阿密发回的报道，座谈会由越南财政部与国际谅解商业理事会（BCIU）、King & Spalding律师事务所和苹果集团联合举办，吸引多个部委、地方领导，越南典型企业，以及美国集团、金融机构、投资基金和投资贸易促进机构代表参加。
-
-吴文俊部长在开幕致辞中表示，越美全面战略伙伴关系正为促进经济、贸易和投资合作务实、平衡、可持续和互利发展创造有利基础。2026年前11个月，双边贸易额突破2000亿美元。越南吸引FDI 资金581.1亿美元，同比增长72.5%。面向2045年成为高收入发达国家目标，越南积极推进体制革新、发展战略基础设施、提高人力资源质量并推动科学技术、创新创意、数字化转型。
-
-吴文俊部长期待美国企业不仅扩大在越生产经营，还参与创建新经济产业、新价值链和长期增长动力，聚焦双向金融与投资；高科技与创新创意；基础设施、能源和物流，将技术与长期资金动员和风险管理解决方案相结合。
-
-苹果集团代表在座谈会上发言，祝贺越南经济贸易取得的突出成就，欢迎两国签署对等税收协定，为投资、贸易合作增添动力。此外，苹果高度评价越南在税收、海关、风险控制和改善营商环境方面的改革努力，肯定越南已成为全球生产中心，同时表示愿扩大投资、推动绿色清洁生产，并在全球供应链中与越南科技企业界开展更紧密的合作。
-
-讨论环节中，代表们深入交流新合作机会和模式、解决投资障碍以及从2027年开展具体计划、项目的可能性。许多意见集中于巨大能源需求和美国的支持潜力（包括可再生能源与和平利用核能），建议支持Meta技术项目、海关改革—数字化、财政政策、修改《投资法》和承包商税务制度，以及迈阿密和佛罗里达州在吸引三方投资和拓展拉美、加勒比市场中的桥梁作用。
-
-关于今后路线图，吴文俊部长建议加强两国企业与佛罗里达、迈阿密和美洲伙伴对接，研究连接美国投资者与国家创新中心（NIC）、国际金融中心和越南科技社群的计划。
-
-吴文俊部长还建议利用2027 APEC“越南年”、世界贸易中心协会全球商业论坛（预计2027年4月在越南举行）以及佛罗里达企业代表团预计2028年初访越，推动可行项目。
-
-此前，吴文俊部长与苹果集团亚太区执行总监迈克·奥吉尔和代表卡罗琳·吴举行工作会谈。双方就苹果在越南活动情况、为投资、经营、进出口创造便利的解决方案以及扩大研发合作、提高供应链能力方向交换了意见。
-
-標籤：越南、越美全面战略伙伴关系、美国、党中央总书记、国家主席、苏林、二十国集团（G20）领导人峰会、财政部、吴文俊、越美企业座谈会
 
 
 ---
@@ -938,13 +936,67 @@ T﻿胡志明市公安厅厅长梅煌中将在出征仪式上发表讲话。图�
 
 
 ---
+### 公安破获两个电缆盗窃团伙 抓获12人
+
+*2026-12-16 17:42｜阮新*
+
+胡志明市公安厅刑警科捣毁两个盗窃、销赃电缆团伙，涉案电缆总价值逾8亿7000万元。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_16%2Fcong-an-pha-2-nhom-trom-day-cap-dien-bat-12-nguoi-0110-5557-4820-7839-7416.jpg&q=75" alt="公安起诉并拘留12名涉案人员。图：胡志明市公安"></div><p align="center"><em>公安起诉并拘留12名涉案人员。图：胡志明市公安</em></p>
+
+12月16日，胡志明市公安厅刑警科表示，近日捣毁两个专门在施工工地及电力线路系统盗窃电缆的团伙，抓获12名涉案人员。经调查，公安查明13起盗窃案件，被盗财产总价值逾8亿7000万元。
+
+为落实2027年丁未年春节期间打击、镇压犯罪活动高峰行动，胡志明市公安厅刑警科加强情况掌握，打击各类犯罪团伙。从此发现多个在建工程及电力线路系统发生电缆盗窃案件。
+
+经调查，公安确定由黎文明和丁文智带头，共有11名成员的两个团伙。这些人通常利用夜间、偏僻地段以及财产管理和保护工作中的漏洞，盗窃电缆，然后将其出售并瓜分所得。
+
+其中，黎文明的团伙在油汀乡及平阳坊、富利坊实施了6起盗窃案，窃取财产价值逾5亿元。丁文智的团伙则在宝鹏乡和清安乡实施了7起盗窃案，涉案财产总价值逾3亿7000万元。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fapluahu%2F2026_12_16%2Fcong-an-pha-2-nhom-trom-day-cap-dien-bat-12-nguoi-5721-8456.jpg.webp&q=75" alt="盗窃电缆的团伙随后将赃物卖给废品回收商。图：胡志明市公安"></div><p align="center"><em>盗窃电缆的团伙随后将赃物卖给废品回收商。图：胡志明市公安</em></p>
+
+扩大调查范围后，公安以收购、销赃他人犯罪所得财物的行为逮捕阮英武。初步查明，他以每公斤15万元的价格收购电缆。截至目前，刑警科已查明13起盗窃案件，涉案财产总价值逾8亿7000万元。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fapluahu%2F2026_12_16%2Fcong-an-pha-2-nhom-trom-day-cap-dien-bat-12-nguoi-00-1058-5876.jpg.webp&q=75" alt="公安查获的赃物。图：胡志明市公安"></div><p align="center"><em>公安查获的赃物。图：胡志明市公安</em></p>
+
+標籤：胡志明市、公安厅、刑警科、电缆盗窃团伙、盗窃案件、丁未年春节、西贡解放日报
+
+
+---
+### 越美企业座谈会：连接资金、技术和市场，促进共同繁荣
+
+*2026-12-16 17:35*
+
+据越通社报道， 当地时间12月15日，在美国迈阿密市，值越南党中央总书记、国家主席苏林赴美工作访问并出席二十国集团（G20）领导人峰会之际，越南财政部长吴文俊主持题为“连接资金、技术和市场，促进共同繁荣”的越美企业座谈会。
+
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_16/potal-toa-dam-doanh-nghiep-viet-hoa-ky-ket-noi-nguon-von-cong-nghe-va-thi-truong-vi-su-thinh-vuong-chung-8723-3337.jpg?w=800&ssl=1&quality=75" alt="越美企业座谈会。图自越通社"></div><p align="center"><em>越美企业座谈会。图自越通社</em></p>
+
+据越通社记者从迈阿密发回的报道，座谈会由越南财政部与国际谅解商业理事会（BCIU）、King & Spalding律师事务所和苹果集团联合举办，吸引多个部委、地方领导，越南典型企业，以及美国集团、金融机构、投资基金和投资贸易促进机构代表参加。
+
+吴文俊部长在开幕致辞中表示，越美全面战略伙伴关系正为促进经济、贸易和投资合作务实、平衡、可持续和互利发展创造有利基础。2026年前11个月，双边贸易额突破2000亿美元。越南吸引FDI 资金581.1亿美元，同比增长72.5%。面向2045年成为高收入发达国家目标，越南积极推进体制革新、发展战略基础设施、提高人力资源质量并推动科学技术、创新创意、数字化转型。
+
+吴文俊部长期待美国企业不仅扩大在越生产经营，还参与创建新经济产业、新价值链和长期增长动力，聚焦双向金融与投资；高科技与创新创意；基础设施、能源和物流，将技术与长期资金动员和风险管理解决方案相结合。
+
+苹果集团代表在座谈会上发言，祝贺越南经济贸易取得的突出成就，欢迎两国签署对等税收协定，为投资、贸易合作增添动力。此外，苹果高度评价越南在税收、海关、风险控制和改善营商环境方面的改革努力，肯定越南已成为全球生产中心，同时表示愿扩大投资、推动绿色清洁生产，并在全球供应链中与越南科技企业界开展更紧密的合作。
+
+讨论环节中，代表们深入交流新合作机会和模式、解决投资障碍以及从2027年开展具体计划、项目的可能性。许多意见集中于巨大能源需求和美国的支持潜力（包括可再生能源与和平利用核能），建议支持Meta技术项目、海关改革—数字化、财政政策、修改《投资法》和承包商税务制度，以及迈阿密和佛罗里达州在吸引三方投资和拓展拉美、加勒比市场中的桥梁作用。
+
+关于今后路线图，吴文俊部长建议加强两国企业与佛罗里达、迈阿密和美洲伙伴对接，研究连接美国投资者与国家创新中心（NIC）、国际金融中心和越南科技社群的计划。
+
+吴文俊部长还建议利用2027 APEC“越南年”、世界贸易中心协会全球商业论坛（预计2027年4月在越南举行）以及佛罗里达企业代表团预计2028年初访越，推动可行项目。
+
+此前，吴文俊部长与苹果集团亚太区执行总监迈克·奥吉尔和代表卡罗琳·吴举行工作会谈。双方就苹果在越南活动情况、为投资、经营、进出口创造便利的解决方案以及扩大研发合作、提高供应链能力方向交换了意见。
+
+標籤：越南、越美全面战略伙伴关系、美国、党中央总书记、国家主席、苏林、二十国集团（G20）领导人峰会、财政部、吴文俊、越美企业座谈会
+
+
+---
 ### 茉莉园坊就重建吴嘉嗣公寓楼群征求居民意见
 
 *2026-12-16 17:06｜廷裕*
 
 胡志明市茉莉园坊人委会近日发布通知，就吴嘉嗣公寓楼群改造重建计划草案征询公寓所有者和使用者的意见。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_16%2Fc8fb2f06c4b944e71da8-1497-8884-5993-5009.jpg&q=75" alt="吴嘉嗣公寓楼群现有17栋楼需要改造重建。图：廷裕"></div><p align="center"><em>吴嘉嗣公寓楼群现有17栋楼需要改造重建。图：廷裕</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_16/c8fb2f06c4b944e71da8-1497-8884-5993-5009.jpg?w=800&ssl=1&quality=75" alt="吴嘉嗣公寓楼群现有17栋楼需要改造重建。图：廷裕"></div><p align="center"><em>吴嘉嗣公寓楼群现有17栋楼需要改造重建。图：廷裕</em></p>
 
 吴嘉嗣旧公寓楼群共有17栋楼（建于1975年以前）和2块空地，现有住房2152套。
 
@@ -970,13 +1022,13 @@ T﻿胡志明市公安厅厅长梅煌中将在出征仪式上发表讲话。图�
 
 12月16日，胡志明市越南祖国阵线委员会举行了2025—2030年任期第四次会议暨2026年阵线工作总结会议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_16%2F1-pho-chu-tich-tong-thu-ky-uy-ban-trung-uong-mttq-viet-nam-ha-thi-nga-trao-huan-chuong-lao-dong-hang-nhat-den-nguyen-pho-chu-tich-uy-ban-mttq-viet-nam-tphcm-nguyen-thi-kim-thuy-5414-6119.jpg&q=75" alt="越南祖国阵线中央委员会副主席兼秘书长何氏娥向胡志明市越南祖国阵线委员会原副主席阮氏金翠颁发一等劳动勋章。图：越勇"></div><p align="center"><em>越南祖国阵线中央委员会副主席兼秘书长何氏娥向胡志明市越南祖国阵线委员会原副主席阮氏金翠颁发一等劳动勋章。图：越勇</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_16/1-pho-chu-tich-tong-thu-ky-uy-ban-trung-uong-mttq-viet-nam-ha-thi-nga-trao-huan-chuong-lao-dong-hang-nhat-den-nguyen-pho-chu-tich-uy-ban-mttq-viet-nam-tphcm-nguyen-thi-kim-thuy-5414-6119.jpg?w=800&ssl=1&quality=75" alt="越南祖国阵线中央委员会副主席兼秘书长何氏娥向胡志明市越南祖国阵线委员会原副主席阮氏金翠颁发一等劳动勋章。图：越勇"></div><p align="center"><em>越南祖国阵线中央委员会副主席兼秘书长何氏娥向胡志明市越南祖国阵线委员会原副主席阮氏金翠颁发一等劳动勋章。图：越勇</em></p>
 
 党中央委员、越南祖国阵线中央委员会副主席兼秘书长何氏娥；党中央委员、胡志明市市委副书记、市人委会主席黎国峰；党中央委员、胡志明市市委副书记、市祖国阵线及各社政团体党委书记、市越南祖国阵线委员会主席阮福禄等出席会议。
 
 越南祖国阵线中央委员会副主席兼秘书长何氏娥在会上作指导讲话时，高度评价2026年胡志明市各级祖国阵线系统作出的积极努力，指出胡志明市取得的整体发展成就中，凝聚着市祖国阵线系统的重要贡献。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_16%2F3-dong-chi-nguyen-phuoc-loc-trao-bang-khen-cua-uy-ban-trung-uong-mttq-viet-nam-den-tap-the-ca-nhan-751-3198.jpg&q=75" alt="2-Đồng chí Lê Quốc Phong trao cờ thi đua của Ủy ban MTTQ Việt Nam TPHCM.jpg"></div><p align="center"><em>2-Đồng chí Lê Quốc Phong trao cờ thi đua của Ủy ban MTTQ Việt Nam TPHCM.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_16/3-dong-chi-nguyen-phuoc-loc-trao-bang-khen-cua-uy-ban-trung-uong-mttq-viet-nam-den-tap-the-ca-nhan-751-3198.jpg?w=800&ssl=1&quality=75" alt="2-Đồng chí Lê Quốc Phong trao cờ thi đua của Ủy ban MTTQ Việt Nam TPHCM.jpg"></div><p align="center"><em>2-Đồng chí Lê Quốc Phong trao cờ thi đua của Ủy ban MTTQ Việt Nam TPHCM.jpg</em></p>
 
 ﻿黎国峰同志颁发胡志明市越南祖国阵线委员会的竞赛锦旗。图：越勇
 
@@ -984,7 +1036,7 @@ T﻿胡志明市公安厅厅长梅煌中将在出征仪式上发表讲话。图�
 
 胡志明市市委副书记、市越南祖国阵线委员会主席阮福禄在认真吸纳上级指示精神时肯定，市越南祖国阵线委员会系统将继续提高社会监督与建言献策质量，将发扬民主与履行代表职能、依法维护人民群众合法正当权益紧密结合起来。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_16%2F3-dong-chi-nguyen-phuoc-loc-trao-bang-khen-cua-uy-ban-trung-uong-mttq-viet-nam-den-tap-the-ca-nhan-7211-6534.jpg&q=75" alt="3-Đồng chí Nguyễn Phước Lộc trao Bằng khen của Ủy ban Trung ương MTTQ Việt Nam đến tập thể, cá nhân.jpg"></div><p align="center"><em>3-Đồng chí Nguyễn Phước Lộc trao Bằng khen của Ủy ban Trung ương MTTQ Việt Nam đến tập thể, cá nhân.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_16/3-dong-chi-nguyen-phuoc-loc-trao-bang-khen-cua-uy-ban-trung-uong-mttq-viet-nam-den-tap-the-ca-nhan-7211-6534.jpg?w=800&ssl=1&quality=75" alt="3-Đồng chí Nguyễn Phước Lộc trao Bằng khen của Ủy ban Trung ương MTTQ Việt Nam đến tập thể, cá nhân.jpg"></div><p align="center"><em>3-Đồng chí Nguyễn Phước Lộc trao Bằng khen của Ủy ban Trung ương MTTQ Việt Nam đến tập thể, cá nhân.jpg</em></p>
 
 ﻿阮福禄同志向先进集体和个人颁发越南祖国阵线中央委员会奖状。图：越勇
 
@@ -994,7 +1046,7 @@ T﻿胡志明市公安厅厅长梅煌中将在出征仪式上发表讲话。图�
 
 坚持民主、纪律与法治相结合。不断扩大基层民主，积极促进社会对话，同时强化执行纪律、坚持法治至上并尊重合理差异。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_16%2F4-cac-tap-the-duoc-tang-co-thi-dua-7664-654.jpg&q=75" alt="4-Các tập thể được tặng cờ thi đua.jpg"></div><p align="center"><em>4-Các tập thể được tặng cờ thi đua.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_16/4-cac-tap-the-duoc-tang-co-thi-dua-7664-654.jpg?w=800&ssl=1&quality=75" alt="4-Các tập thể được tặng cờ thi đua.jpg"></div><p align="center"><em>4-Các tập thể được tặng cờ thi đua.jpg</em></p>
 
 ﻿荣获竞赛锦旗的集体代表。图：越勇
 
@@ -1010,7 +1062,7 @@ T﻿胡志明市公安厅厅长梅煌中将在出征仪式上发表讲话。图�
 
 据国家气象水文预报中心消息，目前冷空气已影响北部各省和清化省。北部山区部分地区气温已降至11摄氏度以下。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_16%2F1k9uqad7p-8s14a0-4903-9885-6854-5518.jpeg&q=75" alt="预计即将到来的冷空气可能导致大范围严寒，并伴有冰冻风险。资料图"></div><p align="center"><em>预计即将到来的冷空气可能导致大范围严寒，并伴有冰冻风险。资料图</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_16/1k9uqad7p-8s14a0-4903-9885-6854-5518.jpeg?w=800&ssl=1&quality=75" alt="预计即将到来的冷空气可能导致大范围严寒，并伴有冰冻风险。资料图"></div><p align="center"><em>预计即将到来的冷空气可能导致大范围严寒，并伴有冰冻风险。资料图</em></p>
 
 预计从12月19日夜间至22日，北部和清化省将继续出现大范围寒冷天气，山区将出现严寒。日平均气温普遍为11至13摄氏度。高山地区部分地方气温可能降至8摄氏度以下，有出现冰冻和霜冻的风险。
 
@@ -1030,7 +1082,7 @@ T﻿胡志明市公安厅厅长梅煌中将在出征仪式上发表讲话。图�
 
 *2026-12-16 16:18*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_16%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-du-phien-thao-luan-so-2-hoi-nghi-thuong-dinh-g20-9222742-867-1430.jpg&q=75" alt="党中央总书记、国家主席苏林会见美国总统唐纳德·特朗普。图自越通社"></div><p align="center"><em>党中央总书记、国家主席苏林会见美国总统唐纳德·特朗普。图自越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_16/potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-phien-thao-luan-so-2-hoi-nghi-thuong-dinh-g20-9222742-867-1430.jpg?w=800&ssl=1&quality=75" alt="党中央总书记、国家主席苏林会见美国总统唐纳德·特朗普。图自越通社"></div><p align="center"><em>党中央总书记、国家主席苏林会见美国总统唐纳德·特朗普。图自越通社</em></p>
 
 据越通社特派记者报道，党中央总书记、国家主席苏林在美国佛罗里达州迈阿密市出席二十国集团（G20）领导人峰会期间，于当地时间12月15日会见了美国总统唐纳德·特朗普。
 
@@ -1047,56 +1099,6 @@ T﻿胡志明市公安厅厅长梅煌中将在出征仪式上发表讲话。图�
 借此机会，苏林总书记、国家主席再次诚挚邀请特朗普总统及夫人访问越南，出席在富国举行的2027年亚太经合组织（APEC）领导人会议周，并希望美国支持越南成功举办2027 APEC“越南年”。特朗普总统感谢邀请，表示支持越南成功举办2027 APEC“越南年”，并希望早日再次访问越南。
 
 標籤：党中央总书记、国家主席、苏林、美国总统、唐纳德·特朗普、二十国集团（G20）领导人峰会、佛罗里达州迈阿密市、越美全面战略伙伴关系、2027 APEC“越南年”、富国
-
-
----
-### 越南祖国阵线中央委员会主席致信慰问中国地震灾区受影响家庭
-
-*2026-12-16 15:56*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_16%2Fpotal-dong-dat-tai-trung-quoc-61-nguoi-thiet-mang-hang-nghin-ngoi-nha-bi-hu-hai-9219375-6327-9716.jpg&q=75" alt="2026年12月14日地震发生后，救援力量将受伤人员送往中国西北部甘肃省白银市会宁县医院。图：新华社/越通社发"></div><p align="center"><em>2026年12月14日地震发生后，救援力量将受伤人员送往中国西北部甘肃省白银市会宁县医院。图：新华社/越通社发</em></p>
-
-据越通社报道，获悉2026年12月14日中国甘肃省白银市会宁县发生严重地震，造成人员伤亡和财产重大损失，党中央政治局委员、中央书记处书记、越南祖国阵线中央委员会主席裴氏明怀代表越南祖国阵线中央委员会致信中共中央政治局常委、全国政协主席王沪宁表示慰问。
-
-慰问信中写道：“我谨代表越南祖国阵线中央委员会并以个人名义，向您并通过您向中国全国政协、遇难者和伤者家属以及受灾地区人民转达诚挚的慰问和深切的哀悼。”
-
-裴氏明怀主席指出，发扬越中两国的优良友好传统以及越南祖国阵线与中国全国政协之间的密切合作关系，越南人民始终关心、同情并分担中国人民正在经历的困难和损失。
-
-她表示，相信在中共中央总书记、国家主席习近平的英明领导下，在中国政府及时有效的指导和管理下，在中国人民齐心协力以及中国全国政协积极参与下，受灾地区人民一定能够克服困难，开展震后恢复重建工作，逐步恢复生产，早日恢复正常生活。
-
-標籤：越南祖国阵线中央委员会、裴氏明怀、中国全国政协、王沪宁、慰问信、甘肃省白银市会宁县、地震、越中关系、西贡解放日报
-
-
----
-### 胡志明市人委会主席黎国峰：决心在2027年内动工建设5条地铁线路
-
-*2026-12-16 15:42｜文明*
-
-12月16日，胡志明市越南祖国阵线委员会举行了2025—2030年任期第四次会议暨2026年阵线工作总结会议。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_16%2F1-chu-tich-ubnd-tphcm-le-quoc-phong-ben-trai-gap-go-dai-bieu-du-hoi-nghi-lan-thu-4-uy-ban-mttq-viet-nam-tphcm-4382-1109.jpg&q=75" alt="胡志明市人委会主席黎国峰（左）与出席市越南祖国阵线委员会第四次会议的代表亲切交谈。图：越勇"></div><p align="center"><em>胡志明市人委会主席黎国峰（左）与出席市越南祖国阵线委员会第四次会议的代表亲切交谈。图：越勇</em></p>
-
-会上，胡志明市人委会主席黎国峰通报了关于本市2026年社经发展情况以及2027年各项重点工作任务与解决方案。
-
-在谈及缓解交通拥堵的举措时，黎国峰同志表示，胡志明市将继续加大力度投资发展交通基础设施。仅在2027年，本市便决心动工建设5条地铁线路。与此同时，本市将继续维持公交车免费乘车政策，并研究将该政策适用范围扩大至其他线路，以更好地满足广大市民的日常出行需求。
-
-关于防洪排涝工作，胡志明市人委会主席指出，本市设定了逐步减少现有内涝积水点的目标，并确保在都市发展进程中不新增积水点。为实现这一目标，胡志明市将对全市排水系统进行全面研究与综合评估，同时制定科学调度运行方案，以充分发挥防潮闸系统的工程效益。
-
-此外，胡志明市还将集中精力落实各项举措，不断提高“无毒乡、坊”比例，朝着把胡志明市建设成为“无毒城市”的目标迈进，切实守护人民群众的安宁生活。
-
-胡志明市人委会主席黎国峰表示，从现在起到2027年第一季度末，市人委会将把具体落实《都市发展法》的其余全部内容提交市人民议会审议并作出决定。
-
-黎国峰同志希望胡志明市越南祖国阵线委员会继续与市人委会携手同行、密切配合。通过社会监督与建言献策活动，各级祖国阵线能够及时发现基层实践中涌现的、群众高度关注的热点难点问题，并向市人委会提出建议，以便集中力量加以解决。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_16%2F2-chu-tich-ubnd-tphcm-le-quoc-phong-trao-co-thi-dua-cua-uy-ban-mttq-viet-nam-tphcm-3916-572.jpg&q=75" alt="2-Chủ tịch UBND TPHCM Lê Quốc Phong trao cờ thi đua của Ủy ban MTTQ Việt Nam TPHCM.jpg"></div><p align="center"><em>2-Chủ tịch UBND TPHCM Lê Quốc Phong trao cờ thi đua của Ủy ban MTTQ Việt Nam TPHCM.jpg</em></p>
-
-胡志明市人委会主席黎国峰向市越南祖国阵线委员会颁发竞赛锦旗。图：越勇
-
-黎国峰同志强调，胡志明市人委会有责任本着求真务实、虚心纳谏的精神，全面倾听胡志明市越南祖国阵线委员会的各项意见与建议，认真开展研究并充分吸纳，从而不断提升政府施政效能。
-
-胡志明市人委会也将继续与市越南祖国阵线委员会紧密协作，扎实做好社会民生保障工作，悉心关爱和改善人民群众的生活。
-
-標籤：胡志明市、市人委会主席、黎国峰、市越南祖国阵线委员会、竞赛锦旗、地铁线路、缓解交通拥堵、防洪排涝工作、无毒乡、坊
 
 
 ---
@@ -1224,7 +1226,7 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 据新华社报道，尼日利亚疾病预防控制中心12月15日发布的报告显示，截至11月29日，该国今年已累计报告1266例拉沙热确诊病例，其中283人死亡，病死率达22.4%，高于去年同期的18.1%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_15%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-gap-tong-thong-phap-emmanuel-macron-786-9592.jpg&q=75" alt="越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社"></div><p align="center"><em>越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_15/potal-tong-bi-thu-chu-tich-nuoc-to-lam-gap-tong-thong-phap-emmanuel-macron-786-9592.jpg?w=800&ssl=1&quality=75" alt="越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社"></div><p align="center"><em>越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社</em></p>
 
 越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙
 

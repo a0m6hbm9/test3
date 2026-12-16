@@ -1,3 +1,13 @@
+### Cricket: Why IPL players are being poached by Pakistan
+
+*2026-12-16 14:03*
+
+Since its inception, the Indian Premier League (IPL) has been the preferred destination for the world's best T20 cricketers. But now the rival Pakistan Super League is luring top foreign talent away from India.
+
+標籤：Sports
+
+
+---
 ### Ukraine: US hails record prisoner swap as Russia's strikes continue
 
 *2026-12-16 11:26*
@@ -795,16 +805,6 @@ Key German carmakers turned in losses in the third quarter, while international 
 People around the world are having less sex and fewer children. Researchers believe that such factors as smartphones, pornography and sex dolls may be partly to blame.
 
 標籤：Science
-
-
----
-### Germany is desperately seeking its fighter jet of the future
-
-*2026-12-06 06:10*
-
-Germany's military needs a new fighter jet. Since plans to develop one with France collapsed earlier this year, Germany has been looking for an alternative. But time is short and the price is high.
-
-標籤：Germany
 
 
 ---

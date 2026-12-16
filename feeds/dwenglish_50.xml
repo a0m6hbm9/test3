@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-16T11:26:00+00:00</updated>
+  <updated>2026-12-16T14:03:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/cricket-why-ipl-players-are-being-poached-by-pakistan/a-80239545?maca=en-rss-en-all-1573-rdf</id>
+    <title>Cricket: Why IPL players are being poached by Pakistan</title>
+    <updated>2026-12-16T14:03:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Since its inception, the Indian Premier League (IPL) has been the preferred destination for the world's best T20 cricketers. But now the rival Pakistan Super League is luring top foreign talent away from India.
+</p>]]></content>
+    <link href="https://www.dw.com/en/cricket-why-ipl-players-are-being-poached-by-pakistan/a-80239545?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Since its inception, the Indian Premier League (IPL) has been the preferred destination for the world's best T20 cricketers. But now the rival Pakistan Super League is luring top foreign talent away from India.</summary>
+    <category term="Sports"/>
+    <published>2026-12-16T14:03:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/ukraine-us-hails-record-prisoner-swap-as-russia-s-strikes-continue/live-80238867?maca=en-rss-en-all-1573-rdf</id>
     <title>Ukraine: US hails record prisoner swap as Russia's strikes continue</title>
@@ -548,16 +559,5 @@
     <summary>Announced 20 years ago, the long-delayed museum designed by Frank Gehry finally opens. It is part of the Emirates' push to change its conservative image.</summary>
     <category term="Culture"/>
     <published>2026-12-10T13:41:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/women-s-football-study-finds-1-in-5-players-unpaid-for-country/a-80188745?maca=en-rss-en-all-1573-rdf</id>
-    <title>Women's football: Study finds 1 in 5 players unpaid for country</title>
-    <updated>2026-12-10T12:23:00+00:00</updated>
-    <content type="html"><![CDATA[<p>As FIFA gears up for the draw for next year's Women's World Cup, a survey shows that the vast majority of players remain unhappy about their pay and conditions, particularly at international tournaments.
-</p>]]></content>
-    <link href="https://www.dw.com/en/women-s-football-study-finds-1-in-5-players-unpaid-for-country/a-80188745?maca=en-rss-en-all-1573-rdf"/>
-    <summary>As FIFA gears up for the draw for next year's Women's World Cup, a survey shows that the vast majority of players remain unhappy about their pay and conditions, particularly at international tournaments.</summary>
-    <category term="Sports"/>
-    <published>2026-12-10T12:23:00+00:00</published>
   </entry>
 </feed>

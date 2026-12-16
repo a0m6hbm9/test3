@@ -1,3 +1,13 @@
+### Cricket: Why IPL players are being poached by Pakistan
+
+*2026-12-16 14:03*
+
+Since its inception, the Indian Premier League (IPL) has been the preferred destination for the world's best T20 cricketers. But now the rival Pakistan Super League is luring top foreign talent away from India.
+
+標籤：Sports
+
+
+---
 ### Ukraine: US hails record prisoner swap as Russia's strikes continue
 
 *2026-12-16 11:26*
@@ -485,13 +495,3 @@ Jews in Germany have reacted to the Alternative for Germany's rise to power in S
 Announced 20 years ago, the long-delayed museum designed by Frank Gehry finally opens. It is part of the Emirates' push to change its conservative image.
 
 標籤：Culture
-
-
----
-### Women's football: Study finds 1 in 5 players unpaid for country
-
-*2026-12-10 12:23*
-
-As FIFA gears up for the draw for next year's Women's World Cup, a survey shows that the vast majority of players remain unhappy about their pay and conditions, particularly at international tournaments.
-
-標籤：Sports

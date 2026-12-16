@@ -1,3 +1,39 @@
+### 安华暗示团结政府仍获国家元首支持
+
+*2026-12-16 22:04｜8world*
+
+摘要：马国首相安华暗示，团结政府仍获国家元首苏丹依布拉欣支持。
+
+安华说，国家元首谕令他继续维护国家稳定、推动经济增长，并加强国防与安全。
+
+最新民调显示，安华执政满意度从8月的50%升至56%；巫统否认讨论撤回支持。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/930415787_1525037166390085_1224294550265225019_n.jpg?w=1200&ssl=1&quality=75" alt="安华前往新山巴西柏兰宜王宫，觐见苏丹依布拉欣。（图：Facebook / Anwar Ibrahim）"></div>
+
+安华前往新山巴西柏兰宜王宫，觐见苏丹依布拉欣。（图：Facebook / Anwar Ibrahim）
+
+在马来西亚砂拉越州选举刚落幕，坊间盛传国民阵线最大成员党巫统可能联手砂拉越政党联盟推翻现有政府之际，首相安华暗示，他所领导的团结政府依然获得国家元首苏丹依布拉欣的支持。
+
+安华今天下午5点20分在社交网站Facebook贴文说，他今天前往新山巴西柏兰宜王宫，觐见苏丹依布拉欣，禀报涉及国家利益的近期发展。
+
+安华说，国家元首谕令他和团队继续肩负重任，维护国家稳定、推动经济增长，并加强国防与国家安全。
+
+另一方面，默迪卡民意调查中心的最新民调显示，安华的执政满意度从今年8月的50%，上升6个百分点，到56%，远高于其他政党领袖。
+
+巫统昨晚（15日）召开最高理事会会议，引发外界高度关注与揣测。
+
+巫统总秘书阿斯拉夫会后发文告澄清，昨晚的会议只属于每月例行会议。
+
+巫统最高理事莫哈末沙卡（Mohd Sharkar Shamsudin）也澄清，会议并没有讨论撤回对团结政府的支持。
+
+標籤：安华、Anwar Ibrahim、苏丹依布拉欣、国家元首
+
+
+---
 ### 新元兑人民币跌至近四年新低 兑美元也走软
 
 *2026-12-16 18:39｜8world*
@@ -12,7 +48,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2023%2F09%2F28%2Fistock-514727623.jpg%3Fitok%3D4whlTwNr&q=75" alt="新元。（图：iStock）"></div><p align="center"><em>新元。（图：iStock）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2023/09/28/istock-514727623.jpg?w=1200&ssl=1&quality=75" alt="新元。（图：iStock）"></div><p align="center"><em>新元。（图：iStock）</em></p>
 
 新元兑人民币汇率跌至近四年来的低位，一度跌至1新元兑5.136人民币。至于兑美元汇率也跌到超过一年的低位，1新元兑大约0.768美元。
 
@@ -44,7 +80,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1612jensen.jpeg%3Fitok%3D2IfWAgo0&q=75" alt="12月3日，黄仁勋在美国华盛顿国会山的迪克森参议院办公大楼，出席参议院银行、住房与城市事务委员会听证会后离开会场。（图：CNBC）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1612jensen.jpeg?w=1200&ssl=1&quality=75" alt="12月3日，黄仁勋在美国华盛顿国会山的迪克森参议院办公大楼，出席参议院银行、住房与城市事务委员会听证会后离开会场。（图：CNBC）"></div>
 
 12月3日，黄仁勋在美国华盛顿国会山的迪克森参议院办公大楼，出席参议院银行、住房与城市事务委员会听证会后离开会场。（图：CNBC）
 
@@ -98,7 +134,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F09%2F12%2Fhigh-court-supreme-court-03-data.jpg%3Fitok%3Dq3UMjeY1&q=75" alt="新加坡高等法院。（图：CNA）"></div><p align="center"><em>新加坡高等法院。（图：CNA）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2022/09/12/high-court-supreme-court-03-data.jpg?w=1200&ssl=1&quality=75" alt="新加坡高等法院。（图：CNA）"></div><p align="center"><em>新加坡高等法院。（图：CNA）</em></p>
 
 本地一名执业30年的资深律师因没有妥善监督员工，导致客户用来办理房产过户的22万5000元疑遭员工挪用，加上在出现利益冲突后仍继续代表客户，最终被吊销律师资格。
 
@@ -150,7 +186,7 @@ Dendroff经营自己的律师事务所J P Dendroff & Co。2017年4月，女子An
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F26%2Fistock-177836560.jpg%3Fitok%3DJgryWp1Q&q=75" alt="新加坡民众。（图：iStock）"></div><p align="center"><em>新加坡民众。（图：iStock）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/26/istock-177836560.jpg?w=1200&ssl=1&quality=75" alt="新加坡民众。（图：iStock）"></div><p align="center"><em>新加坡民众。（图：iStock）</em></p>
 
 一项调查显示，近半数受访本地企业高管表示，所属企业过去一年曾遭遇网络攻击或发生网络安全事故。 不过，尽管人工智能使网络攻击手法更难识别，但只有不到四成本地受访者表示，所属企业已为所有已识别的高风险岗位和业务职能提供针对性网安培训。 保险集团QBE昨天（15日）公布的调查结果显示，49%的本地受访企业高管表示，所属企业过去12个月曾遭遇网络攻击或网络安全事件。当中，八成认为自己所属的部门或业务职能曾成为直接攻击的目标。 在所属部门或业务职能遭到攻击的受访者当中，半数从事资讯科技、科技及网络安全相关工作，两成是企业高层或董事会成员，16%从事财务、会计及薪资管理工作。 这项由市场研究机构Opinium Research展开的调查，共访问新加坡、澳大利亚、加拿大、瑞典、英国和美国六个市场的2500名企业决策者，其中250人来自新加坡。 认为特定部门或业务职能是主要攻击目标的本地受访者中，42%认为不法分子试图通过这些部门或业务职能获取客户资料。同样比例的受访者认为，不法分子企图获取财务资料，并通过付款、发票及财务审批流程骗取钱财。 另有36%怀疑不法分子企图获取员工的敏感资料，29%认为不法分子试图借此入侵企业其他部门。
 
@@ -176,7 +212,7 @@ Dendroff经营自己的律师事务所J P Dendroff & Co。2017年4月，女子An
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fscreenshot_2026-12-16_194934.png%3Fitok%3DXIs2uKVz&q=75" alt="大卫乌丁。（图：马国警方）"></div><p align="center"><em>大卫乌丁。（图：马国警方）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/screenshot_2026-12-16_194934.png?w=1200&ssl=1&quality=75" alt="大卫乌丁。（图：马国警方）"></div><p align="center"><em>大卫乌丁。（图：马国警方）</em></p>
 
 印度尼西亚警方今天将马来西亚空军运毒案主嫌犯大卫乌丁移交给马国警方。
 
@@ -210,7 +246,7 @@ Dendroff经营自己的律师事务所J P Dendroff & Co。2017年4月，女子An
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F28%2Fweb-2.png%3Fitok%3DhmnPV_ry&q=75" alt="加拿大航空快运客机在拉瓜迪亚机场降落时，与一辆消防车相撞，造成两名飞行员死亡，数十人受伤。（图：路透社）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/28/web-2.png?w=1200&ssl=1&quality=75" alt="加拿大航空快运客机在拉瓜迪亚机场降落时，与一辆消防车相撞，造成两名飞行员死亡，数十人受伤。（图：路透社）"></div>
 
 加拿大航空快运客机在拉瓜迪亚机场降落时，与一辆消防车相撞，造成两名飞行员死亡，数十人受伤。（图：路透社）
 
@@ -246,7 +282,7 @@ Dendroff经营自己的律师事务所J P Dendroff & Co。2017年4月，女子An
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F21%2Fscreenshot_2026-11-21_075107.png%3Fitok%3DytAQN-45&q=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/21/screenshot_2026-11-21_075107.png?w=1200&ssl=1&quality=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 瑞士企业和关键基础设施运营商通报的网络安全事件数量，连续两个月创下新高。
 
@@ -278,13 +314,13 @@ Meta在为期三天的行动中，从Facebook和Instagram移除超过24万5000�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fgfx_spf_meta.jpeg%3Fitok%3DEKFKS50m&q=75" alt="联合行动由泰国皇家警察反网络诈骗中心主导，Meta和美国联邦调查局合作展开。（图：泰国皇家警察）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/gfx_spf_meta.jpeg?w=1200&ssl=1&quality=75" alt="联合行动由泰国皇家警察反网络诈骗中心主导，Meta和美国联邦调查局合作展开。（图：泰国皇家警察）"></div>
 
 联合行动由泰国皇家警察反网络诈骗中心主导，Meta和美国联邦调查局合作展开。（图：泰国皇家警察）
 
 新加坡警察部队提供的情报，协助Meta移除超过2万1700个涉及投资诈骗及恶意软件诈骗的账户。这也是一项更大规模的国际联合行动的一部分。行动主要针对以缅甸为基地的犯罪诈骗网络，以及支持这些网络运作的基础设施。 Meta今天（16日）发文告表示，为期三天的联合行动从12月2日开始，由泰国皇家警察反网络诈骗中心主导，Meta和美国联邦调查局（FBI）合作展开。 Meta在这次联合行动中，从Facebook和Instagram移除超过24万5000个与犯罪诈骗中心有关的账户。行动也切断超过1万8000个IP地址的未经授权互联网连接，阻断泰国与缅甸边境地区的部分通信能力。 执法机构也识别出422个与犯罪诈骗集团有关的数码钱包，并冻结总值约2亿3100万泰铢（约680万美元）的数码资产。 另外，当局还共享了涉及40个诈骗中心的线索，并逮捕与36起网络骗局相关的50名嫌犯，进一步调查仍在进行中。 文告指出，联合行动期间共享的情报，不但为进一步深入调查创造新机会，还有助数码平台扩大识别犯罪网络的能力，并加强针对犯罪集团的执法及打击行动。 我国警察部队在这次联合行动中提供的情报，协助Meta调查人员识别与诈骗有关的内容，并采取相应行动。这项成果显示，与新加坡执法机构合作，能够让打击行动超越个别诈骗举报，进一步瓦解相互关联的犯罪网络。 新加坡警察部队网络指挥处副司令江雨阳副助理警察总监说：“执法机构与业界合作伙伴之间的有效合作，对于让诈骗集团承担违法后果至关重要。新加坡警察部队期待继续与业界合作，识别并瓦解诈骗集团的运作，同时将诈骗分子绳之以法。” Meta副总裁兼副总法律顾问Chris Sonderby则说：“过去一年，我们总共移除了超过1770万个与犯罪诈骗中心有关的账户。我们将继续与执法机构及业界合作，无论诈骗分子在哪里运作，都将持续追查和打击他们。” 这次的联合行动汇集了泰国网络服务供应商、国际执法机构，以及科技业合作伙伴，共同打击主要在缅甸运作的诈骗网络。这些诈骗网络以多个国家及地区的民众为目标，包括新加坡、美国、泰国、印度尼西亚等。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F10%2Fscreenshot_2026-07-10_223954.png%3Fitok%3DaaAUiSEi&q=75" alt="Meta与警方加强情报共享 7月删除逾364万个涉诈“空壳页面”"></div><p align="center"><em>Meta与警方加强情报共享 7月删除逾364万个涉诈“空壳页面”</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/07/10/screenshot_2026-07-10_223954.png?w=1200&ssl=1&quality=75" alt="Meta与警方加强情报共享 7月删除逾364万个涉诈“空壳页面”"></div><p align="center"><em>Meta与警方加强情报共享 7月删除逾364万个涉诈“空壳页面”</em></p>
 
 標籤：新加坡警察部队、singapore police force、SPF、Meta、诈骗
 
@@ -304,7 +340,7 @@ Meta在为期三天的行动中，从Facebook和Instagram移除超过24万5000�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fhock_lai_seng_saf_hunter_afv_runs_red_light_roadssg_20261212.jpg%3Fitok%3DCyR2PTAt&q=75" alt="行车记录器画面显示，十字路口的车辆正在右转，但拖格罗厘却继续前行。（图：ROADS.sg）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/hock_lai_seng_saf_hunter_afv_runs_red_light_roadssg_20261212.jpg?w=1200&ssl=1&quality=75" alt="行车记录器画面显示，十字路口的车辆正在右转，但拖格罗厘却继续前行。（图：ROADS.sg）"></div>
 
 行车记录器画面显示，十字路口的车辆正在右转，但拖格罗厘却继续前行。（图：ROADS.sg）
 
@@ -328,7 +364,7 @@ Meta在为期三天的行动中，从Facebook和Instagram移除超过24万5000�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1612china.jpg%3Fitok%3DOSiYvBkN&q=75" alt="单亲妈妈李芳（化名）卖淫逾20年供三名女儿深造，遇害前已经买了一套房屋预备退休后享清福。（图：南方周末）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1612china.jpg?w=1200&ssl=1&quality=75" alt="单亲妈妈李芳（化名）卖淫逾20年供三名女儿深造，遇害前已经买了一套房屋预备退休后享清福。（图：南方周末）"></div>
 
 单亲妈妈李芳（化名）卖淫逾20年供三名女儿深造，遇害前已经买了一套房屋预备退休后享清福。（图：南方周末）
 
@@ -410,7 +446,7 @@ Meta在为期三天的行动中，从Facebook和Instagram移除超过24万5000�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fwhatsapp_image_2026-12-16_at_6.09.12_pm.jpeg%3Fitok%3DsZF1y9Rj&q=75" alt="大士南发生一起涉及罗厘和迷你巴士等四辆交通工具的交通事故，造成11人送院。（图：Facebook/LeanGlow Studio）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/whatsapp_image_2026-12-16_at_6.09.12_pm.jpeg?w=1200&ssl=1&quality=75" alt="大士南发生一起涉及罗厘和迷你巴士等四辆交通工具的交通事故，造成11人送院。（图：Facebook/LeanGlow Studio）"></div>
 
 大士南发生一起涉及罗厘和迷你巴士等四辆交通工具的交通事故，造成11人送院。（图：Facebook/LeanGlow Studio）
 
@@ -427,38 +463,6 @@ Meta在为期三天的行动中，从Facebook和Instagram移除超过24万5000�
 民防部队则表示，其中七人被送往国大医院，还有四人被送往黄廷方综合医院。
 
 標籤：新加坡警察部队、新加坡民防部队、大士南、tuas south
-
-
----
-### 英国政府拟向每户家庭征费 助英国广播公司缓解财务压力
-
-*2026-12-16 18:04｜8world*
-
-摘要：英国政府拟议从2028年起向每户家庭征收150英镑费用，以支付英国广播公司运营成本。
-
-现行制度只要求观看电视节目或直播串流者缴付每年180英镑执照费；只看Netflix等点播串流者无需付费。
-
-方案须获国会通过；保守党批评等同向每户征税，美国政府也指将损害美国串流媒体业利益。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fscreenshot_2026-12-16_180447.png%3Fitok%3DiyS3DNYB&q=75" alt="英国广播公司。（图：路透社）"></div><p align="center"><em>英国广播公司。（图：路透社）</em></p>
-
-英国政府拟议向当地每一户家庭收费，以支付英国广播公司的运营成本，协助减轻这家公共媒体机构的严峻成本压力。
-
-目前，只有观看电视节目，包括其他频道或串流服务平台实况转播节目的英国民众，必须支付每年180英镑的执照费。只观看奈飞（Netflix）等平台串流节目的民众则不必付费。
-
-英国首相伯纳姆说，在改革计划下，他领导的政府拟议改向所有家庭征收150英镑的费用。他表示，这意味，英国民众将支付较低的执照费。
-
-如果有关建议获得国会通过，新收费将从2028年起生效。
-
-不过，新收费预计将引起政治争议，在野的保守党党魁巴德诺赫（Kemi Badenoch）已经发声，形容新收费等于“向每户家庭征税”。
-
-美国政府也批评这项措施，认为这将损害美国串流媒体业巨头的利益。
-
-標籤：英国广播公司、BBC、财务压力、运营成本、households
 
 
 ---
@@ -1000,35 +1004,35 @@ Healthhub应用程序。（图：保健卫生部）
 
 
 ---
-### 泰王太后火葬典礼明天举行 15国代表包括颜金勇赴曼谷哀悼
+### 英国政府拟向每户家庭征费 助英国广播公司缓解财务压力
 
-*2026-12-15 19:30｜8world*
+*2026-12-16 18:04｜8world*
 
-摘要：泰国已故王太后诗丽吉的火葬典礼明天在曼谷举行，来自15个国家的王室成员和政府高官将出席，包括我国副总理颜金勇。
+摘要：英国政府拟议从2028年起向每户家庭征收150英镑费用，以支付英国广播公司运营成本。
 
-王室灵柩队伍将于早上7点从曼谷大皇宫出发，前往皇家火葬场。当地已设置24个大型屏幕转播点，地铁也将提供免费乘车服务。
+现行制度只要求观看电视节目或直播串流者缴付每年180英镑执照费；只看Netflix等点播串流者无需付费。
 
-诗丽吉去年10月24日逝世，享年93岁，泰国随后展开为期一年的哀悼期。
+方案须获国会通过；保守党批评等同向每户征税，美国政府也指将损害美国串流媒体业利益。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F27%2F2025-10-27_15h21_25.png%3Fitok%3DWhLASisL&q=75" alt="泰国王太后诗丽吉逝世。（图：法新社）"></div><p align="center"><em>泰国王太后诗丽吉逝世。（图：法新社）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/screenshot_2026-12-16_180447.png?w=1200&ssl=1&quality=75" alt="英国广播公司。（图：路透社）"></div><p align="center"><em>英国广播公司。（图：路透社）</em></p>
 
-泰国已故王太后诗丽吉的火葬典礼明天（16日）在曼谷举行，来自15个国家的王室成员和政府高官将出席，包括我国副总理颜金勇。
+英国政府拟议向当地每一户家庭收费，以支付英国广播公司的运营成本，协助减轻这家公共媒体机构的严峻成本压力。
 
-泰国《民族报》报道，不丹国王和王后，以及日本天皇德仁的弟弟、秋筱宫亲王文仁和夫人等也会出席典礼。
+目前，只有观看电视节目，包括其他频道或串流服务平台实况转播节目的英国民众，必须支付每年180英镑的执照费。只观看奈飞（Netflix）等平台串流节目的民众则不必付费。
 
-王室灵柩队伍将在早上7点，从曼谷大皇宫出发，前往皇家火葬场。
+英国首相伯纳姆说，在改革计划下，他领导的政府拟议改向所有家庭征收150英镑的费用。他表示，这意味，英国民众将支付较低的执照费。
 
-曼谷市政府已设置24个大型屏幕转播点，让民众观看典礼。
+如果有关建议获得国会通过，新收费将从2028年起生效。
 
-为了方便民众参与，曼谷的地铁将提供免费乘车服务。
+不过，新收费预计将引起政治争议，在野的保守党党魁巴德诺赫（Kemi Badenoch）已经发声，形容新收费等于“向每户家庭征税”。
 
-泰国王太后诗丽吉是在去年10月24日逝世，享年93岁。泰国随后展开一年的哀悼期。
+美国政府也批评这项措施，认为这将损害美国串流媒体业巨头的利益。
 
-標籤：王太后诗丽吉、火葬、颜金勇、Queen Sirikit、cremation
+標籤：英国广播公司、BBC、财务压力、运营成本、households
 
 
 ---

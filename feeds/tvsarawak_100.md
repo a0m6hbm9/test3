@@ -176,35 +176,11 @@ Justeru, Kuching City perlu memanfaatkan sepenuhnya kekuatan pemain sedia ada ba
 
 
 ---
-### BN dan PH bermesyuarat serentak malam ini di tengah-tengah spekulasi pergeseran kerajaan
-
-*2026-12-15 13:35｜更新：2026-12-15 13:43｜Vivie Emirza*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-15-at-21.33.08.jpeg&q=75"></div>
-
-KUALA LUMPUR, 15 Dis: Dua gabungan utama yang membentuk Kerajaan Perpaduan iaitu Pakatan Harapan (PH) dan Barisan Nasional (BN) mengadakan mesyuarat secara berasingan malam ini.
-
-Perkembangan itu berlaku susulan pergeseran politik yang membabitkan kedua-dua tonggak pentadbiran Kerajaan Persekutuan berkenaan sejak beberapa bulan lalu.
-
-Di Menara Dato’ Onn, Pusat Dagangan Dunia Kuala Lumpur (WTCKL) yang menempatkan ibu pejabat UMNO, tumpuan terarah kepada Mesyuarat Majlis Kerja Tertinggi (MKT) parti itu. Mesyuarat berkenaan dipengerusikan Presiden UMNO merangkap Pengerusi BN dan Timbalan Perdana Menteri, Datuk Seri Dr Ahmad Zahid Hamidi.
-
-Turut kelihatan tiba bagi menghadiri mesyuarat tersebut ialah Timbalan Presiden UMNO, Datuk Seri Mohamad Hasan; Naib Presiden UMNO, Datuk Seri Mohamed Khaled Nordin, Datuk Seri Johari Abdul Ghani dan Datuk Seri Wan Rosdy Wan Ismail; serta Setiausaha Agung UMNO, Datuk Dr Asyraf Wajdi Dusuki. Hadir sama Menteri di Jabatan Perdana Menteri (Undang-Undang dan Reformasi Institusi), Datuk Seri Azalina Othman Said; Pengerusi BN Melaka, Datuk Seri Ab Rauf Yusoh; serta Ahli MKT UMNO, Datuk Seri Dr Ahmad Maslan.
-
-Pemerhatian TVS di lokasi mendapati mesyuarat itu masih berlangsung setakat jam 9 malam ini, manakala pengamal media terus berkumpul di pekarangan bangunan bagi menantikan sebarang kenyataan rasmi.
-
-Terdahulu, tular di media sosial dakwaan kononnya kakitangan pejabat menteri daripada BN mula mengosongkan ruang kerja masing-masing sebagai persediaan melepaskan jawatan dalam Kabinet, namun kesahihan maklumat tersebut belum dapat dipastikan.
-
-Pada masa sama, kepimpinan PH turut dilaporkan mengadakan mesyuarat secara berasingan di Putrajaya malam ini.
-
-BERITA LANJUT MENYUSUL.-TVS
-
-
----
 ### Bapa maut dalam pertengkaran dengan anak
 
 *2026-12-15 14:40｜TVS*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2021%2F06%2Flogo-polis-pdrm.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2021/06/logo-polis-pdrm.jpg?w=800&ssl=1&quality=75"></div>
 
 GEORGE TOWN, 15 Dis: Seorang lelaki maut dipercayai selepas terbabit dalam pertengkaran dengan anak lelakinya di sebuah rumah di Lebuh Carnarvon di sini hari ini.
 
@@ -230,7 +206,7 @@ Kes disiasat mengikut Seksyen 302 Kanun Keseksaan kerana membunuh. – TVS
 
 *2026-12-15 14:34｜TVS*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FIMG_1189.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/IMG_1189.jpg?w=800&ssl=1&quality=75"></div>
 
 JAKARTA, 15 Dis: Polis Diraja Malaysia (PDRM) mengenal pasti dua lagi individu di Sabah yang dipercayai menjadi dalang utama sindiket penyeludupan dadah yang turut membabitkan suspek utama, Devid Udin.
 
@@ -271,6 +247,28 @@ Dalam pada itu, PETROS turut merakamkan penghargaan kepada bekas Pengerusi PETRO
 Menurut kenyataan itu, di bawah kepimpinan Hamid, PETROS berkembang menjadi antara pemain utama industri minyak dan gas di Malaysia, selain berperanan sebagai pemacu pertumbuhan ekonomi serta pembangunan sektor tenaga dan perindustrian Sarawak.
 
 “Berlandaskan pencapaian ini, PETROS kekal komited dalam melaksanakan mandatnya, memperkukuh peranan dalam keseluruhan rantaian nilai tenaga serta menyumbang kepada pembangunan ekonomi jangka panjang Sarawak,” menurut kenyataan itu.
+
+
+---
+### JPJ bantu pelajar baiki motosikal dalam perjalanan menduduki ujian
+
+*2026-12-16 01:57｜TVS*
+
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/Watermark-18-1.png?w=800&ssl=1&quality=75"></div>
+
+KUCHING, 16 Dis: Seorang pelajar kolej yang berdepan masalah kerosakan rantai motosikal ketika dalam perjalanan untuk menduduki ujian, semalam, dibantu anggota Jabatan Pengangkutan Jalan (JPJ) Kuching.
+
+JPJ Sarawak dalam kenyataan memaklumkan, bantuan itu diberikan anggota Unit Operasi JPJ Kuching ketika menjalankan rondaan penguatkuasaan harian di sekitar bandar raya ini.
+
+Menurut kenyataan itu, sebaik tiba di lokasi, anggota bertugas segera mengawal aliran trafik bagi memastikan keselamatan pengguna jalan raya.
+
+“Dalam masa sama, anggota lain membantu membaiki rantai motosikal berkenaan bagi membolehkan pelajar itu meneruskan perjalanan dengan selamat.
+
+“JPJ Sarawak turut mendoakan agar segala urusan pelajar berkenaan dipermudahkan dan memperoleh keputusan cemerlang dalam ujian yang didudukinya,” menurut kenyataan itu.
+
+Sementara itu, JPJ Sarawak menasihatkan penunggang motosikal supaya memastikan kenderaan masing-masing berada dalam keadaan baik dan selamat sebelum memulakan perjalanan.
+
+Pemeriksaan berkala terhadap komponen motosikal termasuk rantai, tayar, brek dan lampu penting bagi mengelakkan kerosakan, sekali gus mengurangkan risiko kemalangan jalan raya. – TVS
 
 
 ---

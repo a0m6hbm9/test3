@@ -1,8 +1,18 @@
+### 共和国总统定期接受本国媒体代表的采访
+
+*2026-12-16*
+
+2026年十二月16日 周三 15:24
+
+阿尔及尔——阿尔及利亚共和国总统阿卜杜勒马吉德·特本先生接受了国家新闻媒体代表的定期采访，该采访将于周三晚 21:00 在国家电视台和国家广播电台播出。
+
+
+---
 ### 共和国总统祝贺拳击手伊曼·哈利夫在首场职业比赛中获胜
 
 *2026-12-16*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F2b99b1b332bcb8028012779934062c99.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www.aps.dz/cn/assets/article/2b99b1b332bcb8028012779934062c99.webp?w=1200&ssl=1&quality=75"></div>
 
 共和国总统祝贺拳击手伊曼·哈利夫在首场职业比赛中获胜
 
@@ -16,27 +26,13 @@
 
 *2026-12-14*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F00a44ef34002aab8b21f1a885e72999c.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www.aps.dz/cn/assets/article/00a44ef34002aab8b21f1a885e72999c.webp?w=1200&ssl=1&quality=75"></div>
 
 共和国总统就中国西北部发生强烈地震，向中国国家主席习近平致以慰问
 
 2026年十二月14日 周一 17:04
 
 阿尔及尔——共和国总统阿卜杜勒马吉德·特本先生向中华人民共和国主席习近平先生致信，就中国西北部发生的强烈地震表达诚挚的哀悼、深切的慰问和声援。此次地震造成多人遇难和受伤。
-
-
----
-### 共和国总统会见中国全国人民代表大会常务委员会委员长
-
-*2026-12-14*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Ff476eac35e8a003eaa7f2ef16c5cff53.webp&q=75"></div>
-
-共和国总统会见中国全国人民代表大会常务委员会委员长
-
-2026年十二月14日 周一 16:42
-
-阿尔及尔——共和国总统阿卜杜勒马吉德·特本先生于本周一会见了中国全国人民代表大会常务委员会委员长赵乐际先生及其随行代表团。
 
 
 ---
@@ -130,11 +126,25 @@
 
 
 ---
+### 共和国总统会见中国全国人民代表大会常务委员会委员长
+
+*2026-12-14*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Ff476eac35e8a003eaa7f2ef16c5cff53.webp&q=75"></div>
+
+共和国总统会见中国全国人民代表大会常务委员会委员长
+
+2026年十二月14日 周一 16:42
+
+阿尔及尔——共和国总统阿卜杜勒马吉德·特本先生于本周一会见了中国全国人民代表大会常务委员会委员长赵乐际先生及其随行代表团。
+
+
+---
 ### 共和国总统解除国家投资促进局局长的职务
 
 *2026-12-12*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Faff7d89d6b9e9e3ce52269809676cb0a.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www.aps.dz/cn/assets/article/aff7d89d6b9e9e3ce52269809676cb0a.webp?w=1200&ssl=1&quality=75"></div>
 
 2026年十二月12日 周六 18:09
 
@@ -174,7 +184,7 @@
 
 *2026-12-09*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F0de69fceeeb3d1c488f7efa38eb3b716.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www.aps.dz/cn/assets/article/0de69fceeeb3d1c488f7efa38eb3b716.webp?w=1200&ssl=1&quality=75"></div>
 
 共和国总统会见美国“西方石油公司”首席执行官
 
@@ -186,7 +196,7 @@
 
 *2026-12-09*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fb0990bcf234ddfc9cf04e3753eee87bc.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www.aps.dz/cn/assets/article/b0990bcf234ddfc9cf04e3753eee87bc.webp?w=1200&ssl=1&quality=75"></div>
 
 阿尔及尔——共和国总统阿卜杜勒马吉德·特本（Abdelmadjid Tebboune）先生于周三会见了意大利埃尼集团（Eni）首席执行官克劳迪奥·德斯卡尔齐（Claudio Descalzi）先生及其随行代表团。
 
@@ -196,7 +206,7 @@
 
 *2026-12-08*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F212ca51b896a4a7169e83fdf064c94f7.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www.aps.dz/cn/assets/article/212ca51b896a4a7169e83fdf064c94f7.webp?w=1200&ssl=1&quality=75"></div>
 
 共和国总统主持召开专题工作会议，研究贝沙尔省图米亚特铁精矿厂项目
 
@@ -208,7 +218,7 @@
 
 *2026-12-08*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F519de51b7779c609d68289bc51a6272b.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www.aps.dz/cn/assets/article/519de51b7779c609d68289bc51a6272b.webp?w=1200&ssl=1&quality=75"></div>
 
 阿尔及尔——共和国总统阿卜杜勒马吉德·特本（Abdelmadjid Tebboune）先生于本周二接见了刚果共和国碳氢化合物部长史蒂夫·桑普利斯·奥南加（Steve Simplice Onanga）先生，后者向其转交了刚果共和国总统的信函。
 
@@ -218,20 +228,8 @@
 
 *2026-12-07*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F047eb851f5190419e3bfd75af3bb8675.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www.aps.dz/cn/assets/article/047eb851f5190419e3bfd75af3bb8675.webp?w=1200&ssl=1&quality=75"></div>
 
 共和国总统指示加快电子支付手段的深化推广和全面普及工作
 
 阿尔及尔——共和国总统阿卜杜勒马吉德·特本先生在其于星期日主持召开的部长会议上，指示加快电子支付手段的深化推广和全面普及工作，并要求所有相关部门加强协调，使这一进程与阿尔及利亚在通信技术领域取得的进步保持同步，特别是互联网网速的提升。
-
-
----
-### 共和国总统下令成立一个国家委员会，负责提出地方管理改革方案
-
-*2026-12-07*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F43e1b5d661aa6ac00aa7a7f7977d3cf2.webp&q=75"></div>
-
-共和国总统下令成立一个国家委员会，负责提出地方管理改革方案
-
-阿尔及尔——共和国总统阿卜杜勒马吉德·特本先生在其于星期日主持召开的部长会议上，下令成立一个国家委员会，负责提出地方管理改革方案。

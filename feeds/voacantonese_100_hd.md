@@ -134,17 +134,19 @@ G7外長星期五發表聯合聲明，增加了有關台灣的措辭，並刪除
 
 
 ---
-### ??????? ????????40???????????
+### 為維護國家安全 特朗普政府考慮對40多國實施簽證禁限制措施
 
-*2025-03-15 13:34｜美國之音*
+*2025-03-15 13:34*
 
-??????????????????Donald Trump????????????????????????????????????????
+* 美國之音
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261009045504im_%2Fhttps%3A%2Fgdb.voanews.com%2F597CAD29-E1CA-4855-B805-69E437D28B51_w250_r1_s.jpg&q=75" alt="?????(????)"></div><p align="center"><em>?????(????)</em></p>
+2025年3月15日
+
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/597CAD29-E1CA-4855-B805-69E437D28B51_w250_r1_s.jpg?w=1200&ssl=1&quality=75" alt="Image 8: 美國國務院(資料圖片)"></div><p align="center"><em>Image 8: 美國國務院(資料圖片)</em></p>
 
 美國國務院(資料圖片)
 
-消息人士向媒體透露，美國總統特朗普（Donald Trump）領導的政府正在考慮收緊美國的簽證政策，對全球幾十個國家實施分級簽證禁限制措施。
+華盛頓 — 消息人士向媒體透露，美國總統特朗普（Donald Trump）領導的政府正在考慮收緊美國的簽證政策，對全球幾十個國家實施分級簽證禁限制措施。
 
 路透社和紐約時報星期五（3月14日）報道說，美國外交和安全部門起草了一份簽證禁限制措施的國家列表，對三個類別的國家實施不同程度的簽證限制。不過這兩家媒體的報道對國家列表的內容和三個類別國家的區分存在分歧。
 
@@ -175,8 +177,6 @@ G7外長星期五發表聯合聲明，增加了有關台灣的措辭，並刪除
 特朗普在2023年10月的一場演說中就曾坦言，他要限制加沙地帶、利比亞、索馬里、敘利亞、也門、以及 “任何威脅我們安全的其他地方” 的人進入美國。
 
 路透社曾聯絡美國國務院，尋求對此事的評論，但是沒有收到立即的回應。
-
-標籤：國際、美國、編輯推薦、美國國家安全、美國實施簽證禁限制措施、美國簽證禁限制措施、美國簽證禁限制
 
 
 ---
@@ -264,9 +264,9 @@ AIT官網上已經移除了武安妮的個人簡歷頁面；至截稿前AIT未�
 ---
 ### G7促俄國接受停火協議 否則面臨進一步制裁
 
-*2025-03-15 12:48｜美國之音*
+*2025-03-15 12:48*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261009045505im_%2Fhttps%3A%2Fgdb.voanews.com%2Fb1f26314-3f69-4076-0962-08dd5c8b1668_w250_r1_s.jpg&q=75" alt="來自英國、加拿大、法國、德國、意大利、日本和美國的首席外交官在魁北克省夏洛瓦會面的合影。(照片來源：七國集團網站)"></div><p align="center"><em>來自英國、加拿大、法國、德國、意大利、日本和美國的首席外交官在魁北克省夏洛瓦會面的合影。(照片來源：七國集團網站)</em></p>
+加拿大魁北克夏洛瓦 —
 
 七個主要民主國家的首席外交官星期五(3月14日)敦促莫斯科接受美國提出的俄烏戰爭停火建議，否則將可能面臨新的制裁。
 
@@ -298,6 +298,8 @@ AIT官網上已經移除了武安妮的個人簡歷頁面；至截稿前AIT未�
 
 七國集團會議在加拿大魁北克省的夏洛瓦舉行，英國、加拿大、法國、德國、意大利、日本和美國的首席外交官參加這次會議。
 
+有關中國的立場
+
 除了烏克蘭問題以外，七國集團外長還閉門討論了中國在全球安全中的作用，印太地區的穩定以及海上安全等。
 
 星期五，七國集團外長舉行會議，著重討論了中國、北韓、伊朗和俄羅斯構成的戰略挑戰。很多外交政策的分析人士和軍事官員將這四個國家稱為 “混亂軸心” (Axis of Upheaval)，以此來指他們越來越反西方的合作。
@@ -317,8 +319,6 @@ AIT官網上已經移除了武安妮的個人簡歷頁面；至截稿前AIT未�
 “我並不認為，歐洲或烏克蘭的無休止的、正在進行的衝突對印太地區有益。它分散了世界對威脅不斷增加的地區的大量注意力、時間和資源，” 盧比奧國務卿本星期早些時候在一架空軍飛機上對記者說。
 
 “在很多方面，如果我們能給歐洲大陸帶來和平，我們就能將甚至更多的時間投入印太地區，” 這位首席美國外交官說。
-
-標籤：國際、烏克蘭何去何從、編輯推薦、烏克蘭、七國集團、烏克蘭停火協議、G7促俄國接受停火協議、烏戰停火協議
 
 
 ---
@@ -556,9 +556,23 @@ AIT官網上已經移除了武安妮的個人簡歷頁面；至截稿前AIT未�
 ---
 ### 文革陰魂不散 廣西街頭驚現防疫違規遭遊街示眾者
 
-*2021-12-29 18:55｜美國之音*
+*2021-12-29 18:55*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261109225543im_%2Fhttps%3A%2Fgdb.voanews.com%2F4ebb69ad-de60-4fe1-900d-b0e594546053_w250_r1_s.jpg&q=75" alt="資料照：習近平的父親習仲勳在“文革”中被遊街批鬥。 （網絡圖片）"></div><p align="center"><em>資料照：習近平的父親習仲勳在“文革”中被遊街批鬥。 （網絡圖片）</em></p>
+文革陰魂不散 廣西街頭驚現防疫違規遭遊街示眾者
+
+* 美國之音 * 松仁
+
+2021年12月30日
+
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/4ebb69ad-de60-4fe1-900d-b0e594546053_w1023_r1_s.jpg?w=1200&ssl=1&quality=75" alt="Image 8: 資料照：習近平的父親習仲勳在“文革”中被遊街批鬥。 （網絡圖片）"></div><p align="center"><em>Image 8: 資料照：習近平的父親習仲勳在“文革”中被遊街批鬥。 （網絡圖片）</em></p>
+
+資料照：習近平的父親習仲勳在“文革”中被遊街批鬥。 （網絡圖片）
+
+華盛頓 —
+
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/4ebb69ad-de60-4fe1-900d-b0e594546053_w250_r1.jpg?w=1200&ssl=1&quality=75" alt="Image 9: 文革陰魂不散 廣西街頭驚現防疫違規遭遊街示眾者"></div><p align="center"><em>Image 9: 文革陰魂不散 廣西街頭驚現防疫違規遭遊街示眾者</em></p>
+
+by 美國之音
 
 中國政府由於不計代價實施對新冠病毒和疫情零容忍的政策，常常出台令人咂舌的嚴苛管控措施早已讓人見怪不怪。但是最近在廣西街頭出現的防疫違規者被押解遊街示眾的視頻曝光，卻讓人不僅驚嘆“羞辱人格”無底線，而且痛感“文革”陰魂不散。
 
@@ -586,13 +600,13 @@ AIT官網上已經移除了武安妮的個人簡歷頁面；至截稿前AIT未�
 
 針對遊街示眾觸犯的眾怒，廣西靖西市公安局曾辯解稱，這屬於“現場懲戒警示活動，是按要求處罰，沒有不合適”，而且這麼做也可以“嚇阻邊境犯罪行為”。
 
+不過中國網民對此並不買賬。
+
 有人在社媒上質問，“建議刑罰裡有沒有油階（遊街）這一條？”
 
 “遊街？這是在清朝嗎？” 另一位網友問。
 
 “按照法律來行不？法律裡有哪一條是遊街示眾的？”還有人指出。
-
-標籤：中國、遊街示眾
 
 
 ---
@@ -2758,29 +2772,29 @@ _(本文依據了路透社的報導。)_
 ---
 ### 海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第二集)
 
-*2025-02-26 22:46*
+*2025-02-26*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260124171357%2Fhttps%3A%2Fgdb.voanews.com%2F01000000-0a00-0242-9ad8-08dbf7383e2c_w50_r5.png&q=75" alt="海外港人"></div><p align="center"><em>海外港人</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-9ad8-08dbf7383e2c_w144_r5.png&q=75" alt="Image 7: 海外港人"></div><p align="center"><em>Image 7: 海外港人</em></p>
 
-海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第二集)
+2025年2月26日
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260124171357im_%2Fhttps%3A%2Fgdb.voanews.com%2F01000000-0aff-0242-53ad-08db5ab31f4d_w250_r1.png&q=75" alt="流亡委內瑞拉年輕人權活動人士馬蒂諾(Daniel Di Martino)的個人簡介。"></div><p align="center"><em>流亡委內瑞拉年輕人權活動人士馬蒂諾(Daniel Di Martino)的個人簡介。</em></p>
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-0aff-0242-53ad-08db5ab31f4d_w250_r1.png?w=1200&ssl=1&quality=75" alt="Image 8: 流亡委內瑞拉年輕人權活動人士馬蒂諾(Daniel Di Martino)的個人簡介。"></div><p align="center"><em>Image 8: 流亡委內瑞拉年輕人權活動人士馬蒂諾(Daniel Di Martino)的個人簡介。</em></p>
 
 無獨有偶，原來“說好香港故事”這招客的伎倆，遠在16,356公里遠的南美洲委內瑞拉首都卡拉卡斯，同期間也出現了一個“說好委內瑞拉故事”的宣傳活動。
 
-海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第一集)
+* 2025年2月26日 海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第一集) * 2025年1月5日 海外港人： 英國港人老師使用粵語幫助新來學子打破隔膜 (第二集) * 2025年1月5日 海外港人： 英國港人老師使用粵語幫助新來學子打破隔膜 (第一集) * 2025年1月5日 海外港人：回港藝術家創作荒誕P圖 學習委內瑞拉人幽默感 (第二集) * 2025年1月5日 海外港人：回港藝術家創作荒誕P圖 學習委內瑞拉人幽默感 (第一集) * 2024年11月28日 海外港人：移英港人推動粵語文化創新 (第二集)
 
-海外港人： 英國港人老師使用粵語幫助新來學子打破隔膜 (第二集)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fbcd6e209-b9b7-413b-b515-fadb11973273_w256_r1.jpg&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
-海外港人： 英國港人老師使用粵語幫助新來學子打破隔膜 (第一集)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0aff-0242-a75c-08db603cd307_w256_r1.png&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
-海外港人：回港藝術家創作荒誕P圖 學習委內瑞拉人幽默感 (第二集)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-c0d0-08db6b5222b4_w256_r1.png&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
 
-海外港人：回港藝術家創作荒誕P圖 學習委內瑞拉人幽默感 (第一集)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-50b3-08db644707b0_w256_r1.png&q=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
 
-海外港人：移英港人推動粵語文化創新 (第二集)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-c0a8-0242-020c-08db64463592_w256_r1.png&q=75" alt="Image 18"></div><p align="center"><em>Image 18</em></p>
 
-標籤：海外港人
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-c0a8-0242-eba5-08dbbfb69313_w256_r1.png&q=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
 
 
 ---
@@ -2814,29 +2828,29 @@ _(本文依據了路透社的報導。)_
 ---
 ### 海外港人： 英國港人老師使用粵語幫助新來學子打破隔膜 (第二集)
 
-*2025-01-05 22:54*
+*2025-01-05*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260122073438%2Fhttps%3A%2Fgdb.voanews.com%2F01000000-0a00-0242-9ad8-08dbf7383e2c_w50_r5.png&q=75" alt="海外港人"></div><p align="center"><em>海外港人</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-9ad8-08dbf7383e2c_w144_r5.png&q=75" alt="Image 7: 海外港人"></div><p align="center"><em>Image 7: 海外港人</em></p>
 
-海外港人： 英國港人老師使用粵語幫助新來學子打破隔膜 (第二集)
+2025年1月5日
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20260122073438im_%2Fhttps%3A%2Fgdb.voanews.com%2F01000000-0aff-0242-a75c-08db603cd307_w250_r1.png&q=75" alt="《課堂新生：學校如何幫助香港兒童和家庭定居和融入社會》研究報告。"></div><p align="center"><em>《課堂新生：學校如何幫助香港兒童和家庭定居和融入社會》研究報告。</em></p>
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-0aff-0242-a75c-08db603cd307_w250_r1.png?w=1200&ssl=1&quality=75" alt="Image 8: 《課堂新生：學校如何幫助香港兒童和家庭定居和融入社會》研究報告。"></div><p align="center"><em>Image 8: 《課堂新生：學校如何幫助香港兒童和家庭定居和融入社會》研究報告。</em></p>
 
 鄧婉姍是一位在英國劍橋區任教的中學數學老師，來自香港的她能說一口流利粵語。在近年來大量香港父母選擇永久離開香港的背景下，英國全國各地接收了不少這些香港學生。這些學生在課堂學習與生活上的適應能力，也為各學校帶來挑戰。
 
-海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第二集)
+* 2025年2月26日 海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第二集) * 2025年2月26日 海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第一集) * 2025年1月5日 海外港人： 英國港人老師使用粵語幫助新來學子打破隔膜 (第一集) * 2025年1月5日 海外港人：回港藝術家創作荒誕P圖 學習委內瑞拉人幽默感 (第二集) * 2025年1月5日 海外港人：回港藝術家創作荒誕P圖 學習委內瑞拉人幽默感 (第一集) * 2024年11月28日 海外港人：移英港人推動粵語文化創新 (第二集)
 
-海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第一集)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0aff-0242-53ad-08db5ab31f4d_w256_r1.png&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
-海外港人： 英國港人老師使用粵語幫助新來學子打破隔膜 (第一集)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fbcd6e209-b9b7-413b-b515-fadb11973273_w256_r1.jpg&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
-海外港人：回港藝術家創作荒誕P圖 學習委內瑞拉人幽默感 (第二集)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-c0d0-08db6b5222b4_w256_r1.png&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
 
-海外港人：回港藝術家創作荒誕P圖 學習委內瑞拉人幽默感 (第一集)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-50b3-08db644707b0_w256_r1.png&q=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
 
-海外港人：移英港人推動粵語文化創新 (第二集)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-c0a8-0242-020c-08db64463592_w256_r1.png&q=75" alt="Image 18"></div><p align="center"><em>Image 18</em></p>
 
-標籤：海外港人
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-c0a8-0242-eba5-08dbbfb69313_w256_r1.png&q=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
 
 
 ---
@@ -2921,34 +2935,6 @@ _(本文依據了路透社的報導。)_
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-50b3-08db644707b0_w256_r1.png&q=75" alt="Image 18"></div><p align="center"><em>Image 18</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-c0a8-0242-eba5-08dbbfb69313_w256_r1.png&q=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
-
-
----
-### 海外港人：離散香港青年 用“另類”方式説好香港故事 (第二集)
-
-*2024-11-27 19:33*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260212194910%2Fhttps%3A%2Fgdb.voanews.com%2F01000000-0a00-0242-9ad8-08dbf7383e2c_w50_r5.png&q=75" alt="海外港人"></div><p align="center"><em>海外港人</em></p>
-
-海外港人：離散香港青年 用“另類”方式説好香港故事 (第二集)
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260212194910im_%2Fhttps%3A%2Fgdb.voanews.com%2F01000000-0a00-0242-44d1-08db89f3ec93_w250_r1.png&q=75" alt="JER仔以搞笑手法吸引香港年輕網民留意時事。(圖片來源：JER仔Instagram 帳號)"></div><p align="center"><em>JER仔以搞笑手法吸引香港年輕網民留意時事。(圖片來源：JER仔Instagram 帳號)</em></p>
-
-“JER 仔” 那 “誇張” 謾罵的表達手法，臉部表情豐富，帶有幽默效果，在網絡上受到追捧，一時成為新一代針對“小粉紅”的網絡“打手”。
-
-海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第二集)
-
-海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第一集)
-
-海外港人： 英國港人老師使用粵語幫助新來學子打破隔膜 (第二集)
-
-海外港人： 英國港人老師使用粵語幫助新來學子打破隔膜 (第一集)
-
-海外港人：回港藝術家創作荒誕P圖 學習委內瑞拉人幽默感 (第二集)
-
-海外港人：回港藝術家創作荒誕P圖 學習委內瑞拉人幽默感 (第一集)
-
-標籤：海外港人
 
 
 ---
@@ -3443,6 +3429,18 @@ by 美國之音
 特朗普星期三晚間在他的社群媒體真相社群(Truth Social)上發表貼文說：“作為38年的媒體研究中心(Media Research Center)創辦人和主席，沒有幾個人比布倫特更了解印刷、電視和網路的全球媒體格局了。”
 
 除了美國之音之外，美國全球媒體總署還負責管理中東廣播網(Middle East Broadcasting Networks)、自由歐洲電台/自由電台(RFE/RL)、自由亞洲電台(RFA)和古巴廣播辦公室(Office of Cuba Broadcasting)。這些機構加在一起每周向全球超過4.2億人提供新聞和資訊。
+
+
+---
+### 美國之音、《當前時間》和英國廣播公司的記者被俄羅斯加入外國代理人名錄
+
+*2025-01-18 01:57｜美國之音*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260208134602im_%2Fhttps%3A%2Fgdb.voanews.com%2F769a990c-1935-4343-894c-680e5b0734f0_w250_r1_s.jpg&q=75" alt="美國之音俄語組記者科西娜·圖爾科娃在美國之音攝影棚參加節目。"></div><p align="center"><em>美國之音俄語組記者科西娜·圖爾科娃在美國之音攝影棚參加節目。</em></p>
+
+俄羅斯司法部星期五(1月17日)又把一些新聞工作者加入其所謂的外國代理人清單中，包括美國之音(VOA)、《當前時間》(Current Time)和英國廣播公司(BBC)的記者。 六名被加入名錄的記者包括在華盛頓為美國之音俄語組工作的科西娜·圖爾科娃(Ksenia Turkova)、為自由歐洲/自由電台(RFE/RL)與美國之音合作節目《當前時間》工作的伊琳娜‧羅瑪利伊斯卡(Iryna Romaliiska)。 其他被俄羅斯添入黑名單的人包括英國廣播公司俄語組的阿納斯塔西婭·洛塔列娃(Anastasia Lotareva)和安德烈·科津科(Andrey Kozenko)、柏林卡內基俄羅斯歐亞中心(Carnegie Russia Eurasia Center)記者兼研究員亞歷山德拉·普羅科彭科(Alexandra Prokopenko)以及流亡媒體莫斯科迴聲(Ekho Moskvy)記者安東·魯賓(Anton Rubin)，他同時也是一家幫助孤兒的非政府組織的負責人。 俄羅斯的外國代理人法最早於2012年生效。從那以後，觀察家說，該法一直被當局用來打擊對克里姆林宮持批評態度的組織和個人。已有數百媒體、新聞工作者和公民社會團體被俄羅斯司法部列入名單。 那些被列為外國代理人必須在任何網絡內容、甚至包括個人社群媒體貼文中標註來自外國代理人，並必須分享財務細節。如未能遵守，有可能導致罰款甚至監禁。 美國之音及其姊妹網絡自由歐洲電台/自由電台都已被俄羅斯認定為所謂的外國代理人。圖爾科娃是第一位被個人點名的美國之音記者。 美國之音台長麥克·阿布拉莫維茨(Mike Abramowitz)在一則聲明中說，美國之音及其記者依照法律提供“一貫可靠和權威的全球新聞來源”。 他說：“我們與我們的新聞工作者站在一起，他們經常因提供這一關鍵公共服務而面臨惡果，我們仍將致力於確保受眾能夠獲取美國之音提供的關鍵內容。” 圖爾科娃對美國之音表示，她認為俄羅斯做出的這項認定是“毫無意義的標籤”。 “對當局來說，它是‘叛徒’、‘人民的敵人’的同義詞。對於俄羅斯當局針對的人來說，這是一個空洞的聲音，一個絕對毫無意義的詞，” 她說。 圖爾科娃之前曾在烏克蘭工作，並報告俄羅斯對克里米亞的佔領、頓巴斯戰爭和莫斯科採取的鎮壓行為。 自從搬到華盛頓以來，庫爾科娃說：“我繼續寫和談論我認為非常重要的話題。首先，是烏克蘭的戰爭。還有俄羅斯境內的鎮壓，以及宣傳所扮演的角色。” 《目前時間》的羅瑪利伊斯卡說，她不在乎這項認定。 她告訴《當前時間》：“這僅意味著《當前時間》頻道運行極好，我們的團隊工作出色，不管有什麼名單和身份，我們都會繼續這樣做。” 俄羅斯新聞自由記錄糟糕，在無國界記者(RSF)的世界新聞自由指數(World Press Freedom Index)中，俄羅斯在180個國家和地區中排名第162。第一名表示新聞自由環境最佳。 根據保護記者委員會(CPJ)週四公佈的數據，俄羅斯還是監禁記者居首的國家，有30名新聞工作者身陷囹圄。 這份報告指出，2024年，除了有這麼多的記者被關押之外，俄羅斯還“把跨國鎮壓帶入新的水平”。 外國記者和流亡的俄羅斯記者面臨缺席逮捕令或判刑。保護記者委員會的報告說，這一行動是“一種恐嚇手段”，並補充說，“這是莫斯科執意控制其烏克蘭戰爭敘事的令人不寒而慄的例證。”
+
+標籤：國際、文娛、美國、新聞自由、編輯推薦、新聞真相
 
 
 ---

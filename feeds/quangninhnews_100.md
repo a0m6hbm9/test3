@@ -1,3 +1,105 @@
+### 广宁市与德国黑森州加强交流、拓展合作
+
+*2026-12-16 21:10｜新闻 - 广宁报纸*
+
+（本报讯）继续在德国开展工作访问期间，12月15日下午，越共中央委员、广宁市委书记、广宁市国会代表团团长管明强率领的工作代表团在黑森州政府办公厅与黑森州政府举行工作会谈，就两地发展经验及进一步拓展合作的机遇交换意见。黑森州负责联邦、欧洲及国际事务的国务秘书卡琳·穆勒（Karin Müller）会见了代表团并出席会谈。
+
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXZmVSKvDINvgON2kCNpaXwIRwkWo7HDDePdEdFzWUEo3RbIX0PV2liqicwxCg4uAwA/anh-hessen-6465.jpg.avif?w=800&ssl=1&quality=75" alt="anh-hessen-6465.jpg"></div><p align="center"><em>anh-hessen-6465.jpg</em></p>
+
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXZCvd-HqyL3nCFbVfIaifXe6pkIDPtIwdNS4ONiuH9iu/dc-bt.jpg.avif?w=800&ssl=1&quality=75" alt="dc-bt.jpg"></div><p align="center"><em>dc-bt.jpg</em></p>
+
+越共中央委员、广宁市委书记、广宁市国会代表团团长管明强在会谈中发言。
+
+越共中央委员、广宁市委书记、广宁市国会代表团团长管明强在会谈中感谢黑森州政府的热情接待和周到安排，并简要介绍了广宁的发展潜力、优势及未来发展方向。他表示，广宁地处对外开放和互联互通的重要门户，拥有多种运输方式相互衔接的交通基础设施，在工业、旅游、口岸经济、物流和海运等领域具有优势。这些条件为广宁加强与国外地方及国际合作伙伴的交流合作奠定了良好基础。
+
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXZmVSKvDINvgON2kCNpaXwIKJYsQUI5UhafXWnsE0WGP/anh-hessen.jpg.avif?w=800&ssl=1&quality=75" alt="anh-hessen.jpg"></div><p align="center"><em>anh-hessen.jpg</em></p>
+
+黑森州负责联邦、欧洲及国际事务的国务秘书卡琳·穆勒在会谈中发言。
+
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXbsn0yD0hoPdHFwgmfS1rh57Ot-5LEbLa_z2HzMrdqygRbIX0PV2liqicwxCg4uAwA/tang-qua-hessen.jpg.avif?w=800&ssl=1&quality=75" alt="tang-qua-hessen.jpg"></div><p align="center"><em>tang-qua-hessen.jpg</em></p>
+
+越共中央委员、广宁市委书记、广宁市国会代表团团长管明强向黑森州负责联邦、欧洲及国际事务的国务秘书卡琳·穆勒赠送纪念品。
+
+管明强表示相信，在越德战略伙伴关系的基础上，加之双方领导人均有加强合作的诚意，此次会谈将为广宁与黑森州开展长期务实合作创造机遇，为两地人民和企业带来实实在在的利益。他诚挚邀请卡琳·穆勒及黑森州其他领导人访问广宁，开展交流与合作。会谈结束后，管明强一行前往黑森州首府威斯巴登市，实地考察当地部分经济社会机构。
+
+標籤：德国
+
+
+---
+### 越南广宁拟承办世界最美海湾协会成立30周年庆祝活动
+
+*2026-12-16 14:56｜更新：2026-12-16 15:00｜新闻 - 广宁报纸*
+
+（本报讯）12月15日上午，下龙湾—安子山世界自然遗产管理委员会与世界最美海湾协会代表团举行工作会谈。代表团由协会主席布鲁诺·博达尔（Bruno Bodard）率领，双方就拟于2027年4月28日至5月2日在广宁下龙湾举行的协会成立30周年庆祝活动筹备工作交换了意见。
+
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXfelczfpGe-qf9lgVXU_Mfl1KZlTZ7adE-0BVge_-EAPecTiu4mFV4_cgITw3Q_IDw/img-9052-11zon.jpg.avif?w=800&ssl=1&quality=75" alt="img-9052-11zon.jpg"></div><p align="center"><em>img-9052-11zon.jpg</em></p>
+
+会上，世界最美海湾协会、下龙湾—安子山世界自然遗产管理委员会以及有关部门和单位代表就加强下龙湾世界遗产的管理与保护、进一步发挥其遗产价值等内容进行了交流，并就双方今后的合作方向展开讨论。
+
+2027年协会成立30周年庆祝活动的筹备工作是此次会谈的重点。双方重点围绕活动规模、系列活动安排及组织协调机制等内容进行了讨论，并就相关事项达成共识，以确保各项筹备工作有序协调、按计划推进。
+
+1997年，下龙湾参与发起成立世界最美海湾协会，成为协会创始成员之一。该协会秉持联合国教科文组织的宗旨，致力于构建全球合作网络，推动各成员海湾携手开展保护工作，持续弘扬和发挥海湾的价值。目前，协会拥有来自25个国家和地区的42个海湾成员。
+
+標籤：世界最美海湾协会
+
+
+---
+### 广宁市工作代表团赴德国法兰克福交流城市交通发展经验
+
+*2026-12-16 15:04｜新闻 - 广宁报纸*
+
+(本报讯） 在访问德国期间，12月15日，由越共中央委员、广宁市委书记、市人民议会代表团团长管明强率领的广宁市工作代表团与法兰克福市交通运输与物流厅举行工作会谈，就都市交通网络规划、投资、管理和发展等方面交流经验。
+
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/BgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q-7DEgPIbykAWDH97DycSXy/chia-se.jpg.avif?w=800&ssl=1&quality=75" alt="chia-se.jpg"></div><p align="center"><em>chia-se.jpg</em></p>
+
+广宁市代表团与法兰克福市交通、运输与物流厅就都市交通网络规划、投资、管理和发展等方面交流经验。
+
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/BgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q_9kjhnjKh7yftUjsR59e3c/2.jpg.avif?w=800&ssl=1&quality=75" alt="2.jpg"></div><p align="center"><em>2.jpg</em></p>
+
+越共中央委员、广宁市委书记、市人民议会代表团团长管明强在会谈中发表讲话。
+
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/BgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q_ycm2BX5lXpAY9IqvVXxO7/gd-so.jpg.avif?w=800&ssl=1&quality=75" alt="gd-so.jpg"></div><p align="center"><em>gd-so.jpg</em></p>
+
+法兰克福市交通、运输与物流厅厅长Yannick Schwander在会谈中发表讲话。
+
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/BgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q-rjfjD5HMc9Erlnmc9IP6d/4.jpg.avif?w=800&ssl=1&quality=75" alt="4.jpg"></div><p align="center"><em>4.jpg</em></p>
+
+越共中央委员、广宁市委书记、市人民议会代表团团长管明强向法兰克福市交通、运输与物流厅领导赠送纪念品。
+
+会谈中，管明强强调，交通基础设施对经济社会发展和加强区域互联互通具有重要作用，并指出广宁与法兰克福在多个方面具有相似之处。广宁拥有公路、航空、海运及国际口岸等多种交通连接优势。 基于此，管明强建议法兰克福分享城市交通管理和运营方面的经验，特别是在利用数据开展规划、需求预测以及公共交通系统运营组织等方面的经验；同时，就投资资源筹集机制、各级政府职责划分，以及交通规划与城市建设规划之间的衔接等问题进行交流。此次交流所分享的经验将为广宁研究发展公共交通、提升城市管理能力，以及建设符合广宁实际情况的智慧城市和绿色城市提供参考。
+
+標籤：德国
+
+
+---
+### 农业旅游可持续发展需要各方携手
+
+*2026-12-16 14:57｜新闻 - 广宁报纸*
+
+（本报讯）背上行囊，远离城市的喧嚣，走进乡村和山区，闻一闻泥土的芬芳，体验农家的日常生活：种稻、摘八角、捕鱼……在越南广宁，这些新鲜而独特的体验正逐渐成为农业旅游的新风尚。
+
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXXek7IXEYxxjjzDXU8BNLseY-qWFfNV3_GZ7BNvvSJ-9qOhe80KnFDCtAf9R4SmloUYWbDphP6fwJTMEHsmcmp_JwPrwglBeR2c4vIK_0W_J0_HXIs9lGwjY59C7DENTFcm-2-n9RbqI80YpyjRRg7s/1797094715349-1584671167053188786-5939033793570217764-ec59b376002a3e9979f920d42dda7c57.jpg.avif?w=800&ssl=1&quality=75" alt="1797094715349-1584671167053188786-5939033793570217764-ec59b376002a3e9979f920d42dda7c57.jpg"></div><p align="center"><em>1797094715349-1584671167053188786-5939033793570217764-ec59b376002a3e9979f920d42dda7c57.jpg</em></p>
+
+先安乡梯田风光。
+
+横模旅游可以说是乡村旅游的典型代表。自11月以来，当地先后举办了金色丰收节和油茶花节。节庆过后，横模依然风光旖旎：层层梯田一片金黄，洁白的油茶花开遍山野，成片的野生芒草也染上了紫红色。游客可以体验割稻、舂米，用新收获的糯米制作糍粑，还可以采摘八角、观赏油茶花，亲眼见证油茶籽榨制成健康食用油的过程。置身辽阔的山野之间，游客还可以尽情欣赏大片芒草随风起伏的壮美景致。
+
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXV-uAAZdl3ZNgHfULCTlc1FcS9m3WhuoSlEHUuja1QrC/hoanh-mo.jpg.avif?w=800&ssl=1&quality=75" alt="hoanh-mo.jpg"></div><p align="center"><em>hoanh-mo.jpg</em></p>
+
+广宁市农民协会与横模乡为黄山民宿授予“农业与乡村旅游点”牌匾。
+
+高山花园也为横模农业旅游增添了别样乐趣。园内数百种花卉四季次第绽放，游客可以赏花拍照、参加节庆活动，在海拔1000米的高地体验农事活动，还可以观赏巨型南瓜，其中有的重量超过200公斤。
+
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXXek7IXEYxxjjzDXU8BNLse2xuyZaIMNE0m3R9qWs0QHAuqsedIVnJ3KNgpq9wysuiRMrBDTcDD4WgEkTk5b-odRLSTazdpvLRMC_AuSh7iHbCpFIjdQzucTDAfzssdxInnUDC3skUfXKXMYShN_Wpc/1797081727680-8472822373577017050-8472822373577017050-e0b1630cb4d4aada4a7de286368093bf.jpg.avif?w=800&ssl=1&quality=75" alt="1797081727680-8472822373577017050-8472822373577017050-e0b1630cb4d4aada4a7de286368093bf.jpg"></div><p align="center"><em>1797081727680-8472822373577017050-8472822373577017050-e0b1630cb4d4aada4a7de286368093bf.jpg</em></p>
+
+游客在黄山李子园拍照留念。
+
+凭借农业旅游优势，横模乡2026年预计接待游客超过15.2万人次，其中过夜游客超过7000人次，旅游收入预计超过650亿越南盾。2027年，该乡计划接待游客16.5万人次，其中过夜游客8000人次，力争实现旅游收入720亿越南盾。
+
+標籤：农业
+
+
+---
 ### 2026年下龙国际帆船赛将在巡洲国际邮轮港举行
 
 *2026-12-16 14:55｜新闻 - 广宁报纸*
@@ -11,6 +113,80 @@
 本届赛事吸引了来自8个国家和地区的11支参赛队伍、共44名运动员参加，其中包括越南、俄罗斯、新加坡、印度、马来西亚等国家和地区。赛事有望为海上体育旅游发展开辟新方向，同时助力推广广宁充满活力、现代化的旅游形象。此前，广宁下龙曾作为克利伯环球帆船赛（Clipper Round the World Yacht Race）的停靠站之一，在国际帆船赛事版图上崭露头角。值得一提的是，代表广宁参赛的“越南---下龙湾”帆船队曾在2023—2024赛季夺得冠军。
 
 標籤：球帆船赛
+
+
+---
+### 越中双方在北仑河口开展联合巡逻
+
+*2026-12-16 21:12｜新闻 - 广宁报纸*
+
+（本报讯）12月15日，越南广宁市边防部队同文边防哨所与中国防城边防部队会晤会谈站在北仑河开展联合巡逻执法活动。
+
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXZmVSKvDINvgON2kCNpaXwJzXseyo5EixEQqWyqbLc3s/a1.jpg.avif?w=800&ssl=1&quality=75" alt="a1.jpg"></div><p align="center"><em>a1.jpg</em></p>
+
+双方巡逻人员在北仑河口水域开展检查。
+
+在实地巡逻中，双方执行了从1374号界碑至1377号界碑的巡逻任务，依法查处在北仑河口水域活动的“三无”船舶（无船名船号、无船舶证书、无船籍港）；严厉打击非法出入境、走私以及非法跨境运输货物等违法犯罪活动。
+
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXZmVSKvDINvgON2kCNpaXwJ4ETEZxyrM05tEa3UBHews/a3.jpg.avif?w=800&ssl=1&quality=75" alt="a3.jpg"></div><p align="center"><em>a3.jpg</em></p>
+
+巡逻人员在1377号界碑处进行检查。
+
+巡逻期间，双方还联合面向两国边境地区群众开展普法宣传教育活动，进一步加深边民对《中越陆地边界管理制度协定》以及两国关于北仑河口自由通航区船舶航行的相关协定等内容的了解，增强边民的法律意识。
+
+通过此次联合巡逻，进一步加强了两国边防力量在边境管控、打击犯罪等方面的协调配合，共同妥善处置各类突发情况，维护边境地区安全与秩序，为维护边境地区社会治安稳定、保障两国边民安居乐业和经济社会发展、共同建设和平、友好、合作与发展的边界作出了积极贡献。
+
+標籤：巡逻
+
+
+---
+### 越南广宁市人民委员会领导会见古巴《格拉玛报》代表团
+
+*2026-12-16 21:11｜新闻 - 广宁报纸*
+
+(本报讯）12月15日下午，广宁市人民委员会副主席武氏梅英礼节性会见了由古巴《格拉玛报》副总编辑、古巴共和国全国人民政权代表大会代表莱迪丝·玛丽亚·拉布拉多·埃雷拉（Leidys Maria Labrador Herrera）同志率领的《格拉玛报》代表团。
+
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXbdMuCFahbxhd9qKa7gNX3ttFQerLZMFbCb2Esa8Jh-H/img.jpg.avif?w=800&ssl=1&quality=75" alt="img.jpg"></div><p align="center"><em>img.jpg</em></p>
+
+越古传统友谊与特殊团结关系是由两国历代领导人和人民精心培育起来的。广宁省党委、政府和人民始终珍视这份深厚情谊，愿继续为维护、巩固和发展两国特殊友好关系贡献力量。
+
+武氏梅英还简要介绍了广宁的发展潜力、优势和今后发展方向，希望代表团成员借此访获得更多实地考察的机会，深入了解广宁的风土人情和发展成就。
+
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXbdMuCFahbxhd9qKa7gNX3syRR577T1PYVX3v3S9I-CG/img-7303.jpg.avif?w=800&ssl=1&quality=75" alt="img-7303.jpg"></div><p align="center"><em>img-7303.jpg</em></p>
+
+广宁市人民委员会副主席武氏梅英向莱迪丝·玛丽亚·拉布拉多·埃雷拉赠送纪念品。
+
+莱迪丝·玛丽亚·拉布拉多·埃雷拉对市领导的热情、隆重接待表示衷心感谢，并强调，古巴和越南两国人民之间的团结与深厚情谊是宝贵财富，需要继续加以维护和培育；同时希望通过此次访问，代表团将有更多机会了解广宁的风土人情以及当地在经济社会发展方面的经验。
+
+標籤：古巴
+
+
+---
+### 越南广宁市与俄罗斯雅罗斯拉夫尔州探讨旅游合作机遇
+
+*2026-12-16 21:11｜新闻 - 广宁报纸*
+
+(本报讯）12月15日，在赴俄罗斯参加2026年全球会奖旅游大会（Meet Global MICE Congress 2026）期间，广宁市代表团在莫斯科与雅罗斯拉夫尔州政府代表举行会谈，就两地旅游合作的潜力和机遇交换意见。越南驻俄罗斯联邦特命全权大使邓明魁出席会谈。
+
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXXek7IXEYxxjjzDXU8BNLsesJtYhNkgLRV1MpTLy6RiLCOBNuOkQj8vFeNLiP1A7Yzm1j-q82Uz9DrARR2D592YkzJXMi35pizrNgxx6Vt7e8d03ki8sAqsmXshN5LVLUBqJ0lkr4ly3vpLYT7cYCZQ/1797359042048-3681178362154901872-3681178362154901872-d3eba05478892013af5a41f8851c046d.jpg.avif?w=800&ssl=1&quality=75" alt="1797359042048-3681178362154901872-3681178362154901872-d3eba05478892013af5a41f8851c046d.jpg"></div><p align="center"><em>1797359042048-3681178362154901872-3681178362154901872-d3eba05478892013af5a41f8851c046d.jpg</em></p>
+
+双方就广宁市与俄罗斯雅罗斯拉夫尔州旅游合作的潜力和机遇进行交流。
+
+雅罗斯拉夫尔州副州长、州政府驻俄罗斯联邦政府代表处主任戈尔布诺夫·瓦西里·亚历山德罗维奇（Gorbunov Vasily Aleksandrovich）接待了广宁市代表团。
+
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXXek7IXEYxxjjzDXU8BNLsdHXHSyOFSDrUDd8mfruGCiCOBNuOkQj8vFeNLiP1A7Yzm1j-q82Uz9DrARR2D592bsbxSPJoZJZ8V9RnswB4CjIGLCXwapFZh8n-MvI_Y5MznxPEbV9l2Ai2OwN8FB8ng/1797359042008-3681178362154901872-3681178362154901872-59b9f1f6ac4693cfaa50d159e2287907.jpg.avif?w=800&ssl=1&quality=75" alt="1797359042008-3681178362154901872-3681178362154901872-59b9f1f6ac4693cfaa50d159e2287907.jpg"></div><p align="center"><em>1797359042008-3681178362154901872-3681178362154901872-59b9f1f6ac4693cfaa50d159e2287907.jpg</em></p>
+
+会谈上，广宁市代表团代表向雅罗斯拉夫尔州代表赠送纪念品。
+
+广宁市代表团介绍了可满足俄罗斯游客需求的旅游产品，包括海岛休闲度假、乘坐游船游览下龙湾，以及在安子山体验文化与遗产等。
+
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXXek7IXEYxxjjzDXU8BNLsfKd9uABK8RWA9vvI4ayiruCOBNuOkQj8vFeNLiP1A7Yzm1j-q82Uz9DrARR2D592b3imncHjgwNn3KitSdpCV5HBX_eApZO4ZlSRdoHgyjtR7VqVOdTPIYDT4FBk3bfas/1797359042032-3681178362154901872-3681178362154901872-40cc610cd05bc9a0bd9532bb3d77797b.jpg.avif?w=800&ssl=1&quality=75" alt="1797359042032-3681178362154901872-3681178362154901872-40cc610cd05bc9a0bd9532bb3d77797b.jpg"></div><p align="center"><em>1797359042032-3681178362154901872-3681178362154901872-40cc610cd05bc9a0bd9532bb3d77797b.jpg</em></p>
+
+与会代表合影留念。
+
+广宁方面建议双方建立并保持两地旅游管理机构、协会和企业之间的常态化沟通机制。通过这一机制，双方企业可以深入了解彼此游客的需求，研究开发旅游线路，并共同开展目的地宣传推广。工作代表团还表示，希望邀请雅罗斯拉夫尔州政府及企业代表赴广宁实地考察。
+
+標籤：俄罗斯
 
 
 ---
@@ -108,170 +284,6 @@
 
 
 ---
-### 广宁市工作代表团赴德国法兰克福交流城市交通发展经验
-
-*2026-12-16 15:04｜新闻 - 广宁报纸*
-
-(本报讯） 在访问德国期间，12月15日，由越共中央委员、广宁市委书记、市人民议会代表团团长管明强率领的广宁市工作代表团与法兰克福市交通运输与物流厅举行工作会谈，就都市交通网络规划、投资、管理和发展等方面交流经验。
-
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/BgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q-7DEgPIbykAWDH97DycSXy/chia-se.jpg.avif?w=800&ssl=1&quality=75" alt="chia-se.jpg"></div><p align="center"><em>chia-se.jpg</em></p>
-
-广宁市代表团与法兰克福市交通、运输与物流厅就都市交通网络规划、投资、管理和发展等方面交流经验。
-
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/BgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q_9kjhnjKh7yftUjsR59e3c/2.jpg.avif?w=800&ssl=1&quality=75" alt="2.jpg"></div><p align="center"><em>2.jpg</em></p>
-
-越共中央委员、广宁市委书记、市人民议会代表团团长管明强在会谈中发表讲话。
-
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/BgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q_ycm2BX5lXpAY9IqvVXxO7/gd-so.jpg.avif?w=800&ssl=1&quality=75" alt="gd-so.jpg"></div><p align="center"><em>gd-so.jpg</em></p>
-
-法兰克福市交通、运输与物流厅厅长Yannick Schwander在会谈中发表讲话。
-
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/BgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q-rjfjD5HMc9Erlnmc9IP6d/4.jpg.avif?w=800&ssl=1&quality=75" alt="4.jpg"></div><p align="center"><em>4.jpg</em></p>
-
-越共中央委员、广宁市委书记、市人民议会代表团团长管明强向法兰克福市交通、运输与物流厅领导赠送纪念品。
-
-会谈中，管明强强调，交通基础设施对经济社会发展和加强区域互联互通具有重要作用，并指出广宁与法兰克福在多个方面具有相似之处。广宁拥有公路、航空、海运及国际口岸等多种交通连接优势。 基于此，管明强建议法兰克福分享城市交通管理和运营方面的经验，特别是在利用数据开展规划、需求预测以及公共交通系统运营组织等方面的经验；同时，就投资资源筹集机制、各级政府职责划分，以及交通规划与城市建设规划之间的衔接等问题进行交流。此次交流所分享的经验将为广宁研究发展公共交通、提升城市管理能力，以及建设符合广宁实际情况的智慧城市和绿色城市提供参考。
-
-標籤：德国
-
-
----
-### 越南广宁拟承办世界最美海湾协会成立30周年庆祝活动
-
-*2026-12-16 14:56｜更新：2026-12-16 15:00｜新闻 - 广宁报纸*
-
-（本报讯）12月15日上午，下龙湾—安子山世界自然遗产管理委员会与世界最美海湾协会代表团举行工作会谈。代表团由协会主席布鲁诺·博达尔（Bruno Bodard）率领，双方就拟于2027年4月28日至5月2日在广宁下龙湾举行的协会成立30周年庆祝活动筹备工作交换了意见。
-
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXfelczfpGe-qf9lgVXU_Mfl1KZlTZ7adE-0BVge_-EAPecTiu4mFV4_cgITw3Q_IDw/img-9052-11zon.jpg.avif?w=800&ssl=1&quality=75" alt="img-9052-11zon.jpg"></div><p align="center"><em>img-9052-11zon.jpg</em></p>
-
-会上，世界最美海湾协会、下龙湾—安子山世界自然遗产管理委员会以及有关部门和单位代表就加强下龙湾世界遗产的管理与保护、进一步发挥其遗产价值等内容进行了交流，并就双方今后的合作方向展开讨论。
-
-2027年协会成立30周年庆祝活动的筹备工作是此次会谈的重点。双方重点围绕活动规模、系列活动安排及组织协调机制等内容进行了讨论，并就相关事项达成共识，以确保各项筹备工作有序协调、按计划推进。
-
-1997年，下龙湾参与发起成立世界最美海湾协会，成为协会创始成员之一。该协会秉持联合国教科文组织的宗旨，致力于构建全球合作网络，推动各成员海湾携手开展保护工作，持续弘扬和发挥海湾的价值。目前，协会拥有来自25个国家和地区的42个海湾成员。
-
-標籤：世界最美海湾协会
-
-
----
-### 农业旅游可持续发展需要各方携手
-
-*2026-12-16 14:57｜新闻 - 广宁报纸*
-
-（本报讯）背上行囊，远离城市的喧嚣，走进乡村和山区，闻一闻泥土的芬芳，体验农家的日常生活：种稻、摘八角、捕鱼……在越南广宁，这些新鲜而独特的体验正逐渐成为农业旅游的新风尚。
-
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXXek7IXEYxxjjzDXU8BNLseY-qWFfNV3_GZ7BNvvSJ-9qOhe80KnFDCtAf9R4SmloUYWbDphP6fwJTMEHsmcmp_JwPrwglBeR2c4vIK_0W_J0_HXIs9lGwjY59C7DENTFcm-2-n9RbqI80YpyjRRg7s/1797094715349-1584671167053188786-5939033793570217764-ec59b376002a3e9979f920d42dda7c57.jpg.avif?w=800&ssl=1&quality=75" alt="1797094715349-1584671167053188786-5939033793570217764-ec59b376002a3e9979f920d42dda7c57.jpg"></div><p align="center"><em>1797094715349-1584671167053188786-5939033793570217764-ec59b376002a3e9979f920d42dda7c57.jpg</em></p>
-
-先安乡梯田风光。
-
-横模旅游可以说是乡村旅游的典型代表。自11月以来，当地先后举办了金色丰收节和油茶花节。节庆过后，横模依然风光旖旎：层层梯田一片金黄，洁白的油茶花开遍山野，成片的野生芒草也染上了紫红色。游客可以体验割稻、舂米，用新收获的糯米制作糍粑，还可以采摘八角、观赏油茶花，亲眼见证油茶籽榨制成健康食用油的过程。置身辽阔的山野之间，游客还可以尽情欣赏大片芒草随风起伏的壮美景致。
-
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXV-uAAZdl3ZNgHfULCTlc1FcS9m3WhuoSlEHUuja1QrC/hoanh-mo.jpg.avif?w=800&ssl=1&quality=75" alt="hoanh-mo.jpg"></div><p align="center"><em>hoanh-mo.jpg</em></p>
-
-广宁市农民协会与横模乡为黄山民宿授予“农业与乡村旅游点”牌匾。
-
-高山花园也为横模农业旅游增添了别样乐趣。园内数百种花卉四季次第绽放，游客可以赏花拍照、参加节庆活动，在海拔1000米的高地体验农事活动，还可以观赏巨型南瓜，其中有的重量超过200公斤。
-
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXXek7IXEYxxjjzDXU8BNLse2xuyZaIMNE0m3R9qWs0QHAuqsedIVnJ3KNgpq9wysuiRMrBDTcDD4WgEkTk5b-odRLSTazdpvLRMC_AuSh7iHbCpFIjdQzucTDAfzssdxInnUDC3skUfXKXMYShN_Wpc/1797081727680-8472822373577017050-8472822373577017050-e0b1630cb4d4aada4a7de286368093bf.jpg.avif?w=800&ssl=1&quality=75" alt="1797081727680-8472822373577017050-8472822373577017050-e0b1630cb4d4aada4a7de286368093bf.jpg"></div><p align="center"><em>1797081727680-8472822373577017050-8472822373577017050-e0b1630cb4d4aada4a7de286368093bf.jpg</em></p>
-
-游客在黄山李子园拍照留念。
-
-凭借农业旅游优势，横模乡2026年预计接待游客超过15.2万人次，其中过夜游客超过7000人次，旅游收入预计超过650亿越南盾。2027年，该乡计划接待游客16.5万人次，其中过夜游客8000人次，力争实现旅游收入720亿越南盾。
-
-標籤：农业
-
-
----
-### 万安橙熟时
-
-*2026-12-14 08:57｜新闻 - 广宁报纸*
-
-(本报讯）年底这几天，越南广宁市云屯特区万安的橙园满园金黄，吸引着游客前来。漫步在果实累累的橙树间，亲手摘下鲜橙，品尝当地风味，在山野间放松身心，都是这个时节值得体验的乐趣。
-
-其中，最受游客欢迎的打卡点之一是位于万安二村陈文厚先生家的“68号橙园”。这片果园占地11公顷多，成片的橙树沿着山坡铺展开来，其间点缀着天然溪流和瀑布，非常适合游客周末与家人、朋友一同前来游玩散心。
-
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXSmwGaDGTvb8pPc0sKn3HSFwRYWO5jFli7sIadO1ZtI3ecTiu4mFV4_cgITw3Q_IDw/888-5829-11zon.jpg.avif?w=800&ssl=1&quality=40" alt="888-5829-11zon.jpg"></div><p align="center"><em>888-5829-11zon.jpg</em></p>
-
-68号橙园里，成片的老橙树硕果累累，枝头挂满了金黄色的成熟果实，格外悦目。
-
-沿着溪边的小径漫步，游客可以尽情欣赏压弯枝头的累累硕果，在树荫下寻找绝佳的拍照角度，或是极目远眺，将点缀着金黄色泽的整片山丘尽收眼底。本季果园采收的是云屯本地纸皮橙，其特点是皮薄、瓣小、多汁，味道清甜，并带有独特的果香。
-
-要品尝这份独特的风味，最有趣的莫过于亲自挑选、采摘。穿行在一行行橙树之间，游客可以挑选饱满的果实，亲手摘下后直接在果园里品尝。对于带孩子出游的家庭来说，这也是一次亲近自然的好机会。孩子们既能观察橙树的生长特点，了解果农日常如何照料果树，也能亲身体验采摘的乐趣，感受丰收的喜悦。
-
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXQR1YY2GK35-jfptAzEqLIy00FXX_aP9Pwim-XLaAXut/588-11zon.jpg.avif?w=800&ssl=1&quality=75" alt="588-11zon.jpg"></div><p align="center"><em>588-11zon.jpg</em></p>
-
-游客一家人在橙园里露营，享受悠闲时光。
-
-对于想暂时放慢都市生活节奏的人来说，只需在园中悠闲漫步，聆听溪水潺潺，闻闻林间果香，便能让身心得到放松。游览完68号橙园后，游客还可以前往万安二村10-10片区的其他果园，继续探访万安橙产区。每到一处，都可以欣赏橙熟时节的美景，了解橙子的种植过程，与当地居民聊聊天，还可以挑选一些新鲜美味的橙子带回去馈赠亲友。
-
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXbi8P83P_DFuASC8nLheLphFkfACEcKfcbBcjjKFQP76/999-11zon-1.jpg.avif?w=800&ssl=1&quality=20" alt="999-11zon-1.jpg"></div><p align="center"><em>999-11zon-1.jpg</em></p>
-
-探访橙园，体验采摘之乐
-
-无需安排繁琐的行程，只需花上一天时间，漫步在硕果累累的橙园中，尽情感受大自然的美好，品尝丰收季节的甘甜，便是在岁末之际放松身心、换一种生活方式的好选择。
-
-標籤：橙子
-
-
----
-### 广宁矿区的电影“博物馆”
-
-*2026-12-14 08:57｜新闻 - 广宁报纸*
-
-（本报讯）在越南故事片制片厂剧本创作管理与交易部原主任、编剧郑清雅看来，每一部讲述广宁矿区故事的电影，都像是一座用影像留存矿区记忆的“博物馆”。如今，我们还需要更多新“博物馆”，用新的电影作品记录今天的矿区。
-
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXY3cgzWD9yWDg6JSsse7_UxO2fidkQISyKzVBR0WDEOA/1d0a9544.jpg.avif?w=800&ssl=1&quality=75" alt="1d0a9544.jpg"></div><p align="center"><em>1d0a9544.jpg</em></p>
-
-编剧郑清雅与演员妙纯、清贵参观广宁博物馆。
-
-广宁曾是多部经典影视作品的取景地。第一故事片股份公司董事长兼总经理潘廷清认为，从反抗外来侵略的革命斗争到一代代工人的生活，这片土地深厚的历史积淀为电影创作提供了丰富素材，广宁完全具备发展电影事业的良好条件。
-
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXY3cgzWD9yWDg6JSsse7_Uyd4suqQ-NOuzUXLAotuKIx/1d0a0250.jpg.avif?w=800&ssl=1&quality=75" alt="1d0a0250.jpg"></div><p align="center"><em>1d0a0250.jpg</em></p>
-
-越南优秀艺术家妙纯重访河修煤矿采场。
-
-今后，这些电影作品将有助于广宁发展文化产业和遗产经济。潘廷清建议，广宁市和煤炭行业应组织编剧、制片人深入当地体验生活，发掘题材，踏勘拍摄场地，为创作优秀作品积累素材。
-
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXY3cgzWD9yWDg6JSsse7_UwZWV303j_8JhUMyeG_kaVL/1d0a0291.jpg.avif?w=800&ssl=1&quality=75" alt="1d0a0291.jpg"></div><p align="center"><em>1d0a0291.jpg</em></p>
-
-越南优秀艺术家妙纯与矿工们交谈。
-
-广宁可在下龙湾、安子山名胜古迹群运用虚拟现实（VR）、增强现实（AR）和三维投影映射（3D Mapping）技术，面向国际游客推出数字体验游览线路、虚拟展览和多语种导览服务。着眼长远，广宁还可依托下龙湾、拜子龙湾和平辽的自然风光，制定支持电影拍摄的优惠政策，吸引国际电影项目来此取景拍摄，逐步将广宁打造成为世界影坛的“天然摄影棚”。
-
-標籤：矿区
-
-
----
-### 越南广宁市芒街一坊拓展边境旅游空间
-
-*2026-12-12 08:14｜新闻 - 广宁报纸*
-
-（本报讯）依托区位和旅游资源优势，芒街一坊正统筹推进多项举措，进一步挖掘边境旅游潜力。
-
-芒街一坊区位优势突出，经芒街国际口岸和北仑河一桥、二桥可直达中国广西省东兴市。当地拥有7个市场和商贸中心、4家口岸免税店、132家住宿接待单位和15家旅行社。辖区内有15处旅游景点，包括茶古海滩、沙尾角、茶古红树林、茶古亭、南寿寺、芒街教堂和卡龙河沿岸风景区等。这些条件为开发串联城区、口岸和滨海地区的旅游线路创造了有利条件。
-
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXa9VQSD9hh5ac74fpvGaYarV-oBrvb0cPZ0y6G-lZ_dKJJ_vyhERWDpwBnh4A4Bo1A/img20261029153747-1-11zon.jpg.avif?w=800&ssl=1&quality=75" alt="img20261029153747-1-11zon.jpg"></div><p align="center"><em>img20261029153747-1-11zon.jpg</em></p>
-
-中国游客经芒街国际口岸北仑河二桥通道入境越南。
-
-芒街一坊人民委员会将边境旅游和滨海旅游作为两大发展重点，持续深化跨境旅游合作，不断丰富旅游产品。当地依托芒街国际口岸，积极加强与国际旅行社的合作，定期联合组织旅游线路考察活动（Famtrip），大力推广“芒街一坊—东兴”旅游线路。针对一日游游客，当地重点开发边境风光游、宗教与民俗文化体验、市场及免税店购物、越中美食品鉴等特色旅游产品。
-
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXTvi95mqY6HfxbMwWVO7tRDS5OWE01CAEcMKs7nq1Rr_svVGB0e_z70unbhRqxKjQeLm6satTifyzJtxd9dny1nnxA6RbiiBCMsKP9ybeN-caF3gTvpPZq8RfCBlAuiYIABpv00iRqklkJ2aC5qUCvN5xOK7iYVXj9yAhPDdD8gP/1796375567534-7523521471170002645-7523521471170002645-067a311076ac6a262a3fe9e892d08c27-1-11zon.jpg.avif?w=800&ssl=1&quality=75" alt="1796375567534-7523521471170002645-7523521471170002645-067a311076ac6a262a3fe9e892d08c27-1-11zon.jpg"></div><p align="center"><em>1796375567534-7523521471170002645-7523521471170002645-067a311076ac6a262a3fe9e892d08c27-1-11zon.jpg</em></p>
-
-游客参观芒街一坊沙尾边境宣传展示区。
-
-近日，芒街一坊人民委员会出台了《茶古片区发展规划（至2030年、展望2045年）》，提出将遗产经济发展、夜间旅游产品开发与当地夜间经济发展有机结合。根据计划，当地将在茶古和长尾两个街区重点试行夜间经营模式，营业时间为每日18时至次日6时。
-
-为提升夜间旅游吸引力，芒街一坊正优化步行街、海鲜美食街和“一乡一品”（OCOP）产品展示与销售区的布局，并在这些街区组织街头艺术表演。同时，当地积极鼓励企业投资将住宿设施提升至五星级标准，吸引知名时尚和体育品牌入驻茶古地区开设门店，并大力发展高端海上娱乐服务。
-
-当地还依托“探访祖国边陲文化遗产”旅游线路，深入挖掘和弘扬本土文化价值。该线路串联茶古亭、茶古教堂和沙尾边境宣传展示区，游客还可通过拉网、织网、钓鱿鱼等活动，亲身体验渔村生活。此外，当地持续举办“阔步祖国边陲”马拉松赛和大型沙滩体育赛事，这些活动也成为吸引国内外游客的重要亮点。
-
-今年以来，芒街一坊已接待游客超过400万人次，旅游服务收入超过11.6万亿越南盾。下一步，当地将继续完善基础设施，提升服务质量，进一步巩固其作为越南东北边陲集口岸旅游、滨海旅游和夜间消费于一体的旅游目的地地位，为游客营造文明、安全的旅游环境。
-
-標籤：芒街
-
-
----
 ### 越南广宁市人民委员会领导礼节性会见东帝汶代表团
 
 *2026-12-12 08:13｜新闻 - 广宁报纸*
@@ -293,64 +305,6 @@
 黎文映表示，希望双方立足各自的发展潜力、优势和方向，围绕工业园区和经济区规划、管理与发展，公共投资管理、城市发展、投资促进与招商引资、企业对接等领域，加强信息交流与经验分享，逐步探索具有合作潜力的领域，推动双方实现互利共赢。
 
 標籤：东帝汶
-
-
----
-### 越南广宁与泰国加强新闻交流合作
-
-*2026-12-11 14:33｜更新：2026-12-11 14:33｜新闻 - 广宁报纸*
-
-（本报讯）12月10日上午，广宁市新闻工作者协会、广宁报暨广播电视与由泰国地方媒体协会主席诺莉妮率领的泰国地方媒体协会代表团举行工作会谈。
-
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXdYCCZRZivqrxXk6ldHbzis_704pD1pQP0DUw2RFJZ2wecTiu4mFV4_cgITw3Q_IDw/dsc08799-11zon.jpg.avif?w=800&ssl=1&quality=75" alt="dsc08799-11zon.jpg"></div><p align="center"><em>dsc08799-11zon.jpg</em></p>
-
-广宁市新闻工作者协会、广宁报暨广播电视与泰国地方媒体协会代表团举行工作会谈。
-
-会谈中，双方就地方新闻媒体的工作情况、社交媒体和技术发展对传媒环境的影响，以及新闻机构数字化转型的要求等议题进行了交流。广宁方面分享了实施地方两级政府模式后新闻机构的组织架构和运行模式。双方还就创新新闻内容生产与传播方式、提升内容质量和适应新技术的能力等方面分享了经验，并围绕当前地方新闻事业的发展方向交换了意见。
-
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXdYCCZRZivqrxXk6ldHbzitfz3Sfnfs8PQKez7MlkKLkEyvaJdWS9TSfeM0ZZjM8hA/dsc08804-2128-11zon.jpg.avif?w=800&ssl=1&quality=75" alt="dsc08804-2128-11zon.jpg"></div><p align="center"><em>dsc08804-2128-11zon.jpg</em></p>
-
-广宁报暨广播电视总编辑阮世览同志介绍本单位的组织架构和运行模式。
-
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXdYCCZRZivqrxXk6ldHbziv3otbvj9Sep3z3TKKJg35SEyvaJdWS9TSfeM0ZZjM8hA/dsc08836-7270-11zon.jpg.avif?w=800&ssl=1&quality=75" alt="dsc08836-7270-11zon.jpg"></div><p align="center"><em>dsc08836-7270-11zon.jpg</em></p>
-
-泰国地方媒体协会会长诺莉妮表示，广宁报暨广播电视台的规模、设施条件以及专业化运营水平给他留下了深刻印象。
-
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXdYCCZRZivqrxXk6ldHbzivZjQFN3VwlCrnE-khlbks8ecTiu4mFV4_cgITw3Q_IDw/dsc08972-11zon.jpg.avif?w=800&ssl=1&quality=75" alt="dsc08972-11zon.jpg"></div><p align="center"><em>dsc08972-11zon.jpg</em></p>
-
-代表团参观广宁报暨广播电视的设施。
-
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXdYCCZRZivqrxXk6ldHbziuFTbIaOClUpAF2eMoVJ7AZecTiu4mFV4_cgITw3Q_IDw/dsc08936-11zon.jpg.avif?w=800&ssl=1&quality=75" alt="dsc08936-11zon.jpg"></div><p align="center"><em>dsc08936-11zon.jpg</em></p>
-
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXVMhvQhmaWS5LlhvxVTL6DlTkpQMn0MRaVQPYqefo0GCGqTEeXFiii_-NOxOUVkFH-ReFIUC7zu3g73QHjl4itGnpQ7AM8Fgr9dllqR7s2fmE94Mp-7ZZPtUYso8MisbINDJKfz2YhRElhOgAp9FRTk/1796883040160-3024190573599734669-3024190573599734669-8a636e61536cb5a3ce50bb44930dc760-11zon.jpg.avif?w=800&ssl=1&quality=75" alt="1796883040160-3024190573599734669-3024190573599734669-8a636e61536cb5a3ce50bb44930dc760-11zon.jpg"></div><p align="center"><em>1796883040160-3024190573599734669-3024190573599734669-8a636e61536cb5a3ce50bb44930dc760-11zon.jpg</em></p>
-
-此次交流有助于巩固广宁与泰国新闻工作者之间的合作关系，拓展国际交流与互学互鉴的机会，更好地适应现代新闻事业发展的要求。 在12月7日至11日访越期间，泰国地方媒体协会代表团赴河内、北宁和广宁，参观了解当地新闻媒体的运作模式以及文化、旅游发展情况。
-
-標籤：泰国
-
-
----
-### 云屯特区和冒溪坊被列为特级社级行政单位
-
-*2026-12-10 10:57｜新闻 - 广宁报纸*
-
-（本报讯）越南内务部近日发布决定，正式将云屯特区和冒溪坊分别评定为特级特区和特级坊。根据现行规定，这是特区和坊两类乡级行政单位的最高等级。
-
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXbs1L4h-9DaIY6iDAztGYWnpKLuHHspGD_851W7eaGyiFbLkUlqJWtnwglOm5CXwFA/picture2-11zon-1.jpg.avif?w=800&ssl=1&quality=75" alt="picture2-11zon-1.jpg"></div><p align="center"><em>picture2-11zon-1.jpg</em></p>
-
-澳仙国际港是云屯特区水路交通和水上贸易的重要门户。
-
-云屯特区总面积约2171平方公里，其中陆地面积583.9平方公里，海域面积超过1587平方公里，拥有近600座大小岛屿。云屯在发展海洋经济、旅游业、服务业和物流业方面具有重要的战略地位，同时对巩固国防安全、维护海洋和岛屿主权具有重要意义。当地重点发展高端生态旅游、娱乐产业、高新技术、金融及创意服务等领域。
-
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXSflKSsF9bSHw8Zgv5M8AMfM6n5h9gpLEHu53MJMRoPCO1qAumlgcrmsifHaAmL89F800zPcSwvC6hgyJEM8PHV2v5CBviVYdf1DDUHViore/933036981-1473946794685260-8303241198148343779-n-11zon.jpg.avif?w=800&ssl=1&quality=75" alt="933036981-1473946794685260-8303241198148343779-n-11zon.jpg"></div><p align="center"><em>933036981-1473946794685260-8303241198148343779-n-11zon.jpg</em></p>
-
-冒溪坊市镇面貌不断拓展，为发展商贸和服务业、吸引投资奠定了良好基础。
-
-冒溪坊由原冒溪坊、春山坊、金山坊和安寿坊四个坊合并而成，辖区涵盖原四个坊的全部区域和人口。合并后，冒溪坊总面积为46.55平方公里，人口超过7.2万。冒溪地处广宁省西部门户，位于18A号国道沿线，区位优势突出，与海防市及红河三角洲各省市联系便捷。当地工业发展历史悠久，与煤炭开采业及广宁矿区的发展密切相关，是该地区重要的工业和商贸中心。
-
-云屯和冒溪被评定为特级乡级行政单位，不仅充分体现了对两地发展规模、区位优势及特殊因素的认可，也对进一步创新管理和调控方式、充分挖掘潜力和发挥优势提出了新的要求。这也是全市及各地进一步完善组织机构、制定符合实际的发展政策、提升服务民众和企业的质量，推动经济社会发展与国防安全保障紧密结合的重要基础。
-
-標籤：特级社级
 
 
 ---
@@ -424,6 +378,68 @@
 
 
 ---
+### 万安橙熟时
+
+*2026-12-14 08:57｜新闻 - 广宁报纸*
+
+(本报讯）年底这几天，越南广宁市云屯特区万安的橙园满园金黄，吸引着游客前来。漫步在果实累累的橙树间，亲手摘下鲜橙，品尝当地风味，在山野间放松身心，都是这个时节值得体验的乐趣。
+
+其中，最受游客欢迎的打卡点之一是位于万安二村陈文厚先生家的“68号橙园”。这片果园占地11公顷多，成片的橙树沿着山坡铺展开来，其间点缀着天然溪流和瀑布，非常适合游客周末与家人、朋友一同前来游玩散心。
+
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXSmwGaDGTvb8pPc0sKn3HSFwRYWO5jFli7sIadO1ZtI3ecTiu4mFV4_cgITw3Q_IDw/888-5829-11zon.jpg.avif?w=800&ssl=1&quality=40" alt="888-5829-11zon.jpg"></div><p align="center"><em>888-5829-11zon.jpg</em></p>
+
+68号橙园里，成片的老橙树硕果累累，枝头挂满了金黄色的成熟果实，格外悦目。
+
+沿着溪边的小径漫步，游客可以尽情欣赏压弯枝头的累累硕果，在树荫下寻找绝佳的拍照角度，或是极目远眺，将点缀着金黄色泽的整片山丘尽收眼底。本季果园采收的是云屯本地纸皮橙，其特点是皮薄、瓣小、多汁，味道清甜，并带有独特的果香。
+
+要品尝这份独特的风味，最有趣的莫过于亲自挑选、采摘。穿行在一行行橙树之间，游客可以挑选饱满的果实，亲手摘下后直接在果园里品尝。对于带孩子出游的家庭来说，这也是一次亲近自然的好机会。孩子们既能观察橙树的生长特点，了解果农日常如何照料果树，也能亲身体验采摘的乐趣，感受丰收的喜悦。
+
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXQR1YY2GK35-jfptAzEqLIy00FXX_aP9Pwim-XLaAXut/588-11zon.jpg.avif?w=800&ssl=1&quality=75" alt="588-11zon.jpg"></div><p align="center"><em>588-11zon.jpg</em></p>
+
+游客一家人在橙园里露营，享受悠闲时光。
+
+对于想暂时放慢都市生活节奏的人来说，只需在园中悠闲漫步，聆听溪水潺潺，闻闻林间果香，便能让身心得到放松。游览完68号橙园后，游客还可以前往万安二村10-10片区的其他果园，继续探访万安橙产区。每到一处，都可以欣赏橙熟时节的美景，了解橙子的种植过程，与当地居民聊聊天，还可以挑选一些新鲜美味的橙子带回去馈赠亲友。
+
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXbi8P83P_DFuASC8nLheLphFkfACEcKfcbBcjjKFQP76/999-11zon-1.jpg.avif?w=800&ssl=1&quality=20" alt="999-11zon-1.jpg"></div><p align="center"><em>999-11zon-1.jpg</em></p>
+
+探访橙园，体验采摘之乐
+
+无需安排繁琐的行程，只需花上一天时间，漫步在硕果累累的橙园中，尽情感受大自然的美好，品尝丰收季节的甘甜，便是在岁末之际放松身心、换一种生活方式的好选择。
+
+標籤：橙子
+
+
+---
+### 越南广宁市芒街一坊拓展边境旅游空间
+
+*2026-12-12 08:14｜新闻 - 广宁报纸*
+
+（本报讯）依托区位和旅游资源优势，芒街一坊正统筹推进多项举措，进一步挖掘边境旅游潜力。
+
+芒街一坊区位优势突出，经芒街国际口岸和北仑河一桥、二桥可直达中国广西省东兴市。当地拥有7个市场和商贸中心、4家口岸免税店、132家住宿接待单位和15家旅行社。辖区内有15处旅游景点，包括茶古海滩、沙尾角、茶古红树林、茶古亭、南寿寺、芒街教堂和卡龙河沿岸风景区等。这些条件为开发串联城区、口岸和滨海地区的旅游线路创造了有利条件。
+
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXa9VQSD9hh5ac74fpvGaYarV-oBrvb0cPZ0y6G-lZ_dKJJ_vyhERWDpwBnh4A4Bo1A/img20261029153747-1-11zon.jpg.avif?w=800&ssl=1&quality=75" alt="img20261029153747-1-11zon.jpg"></div><p align="center"><em>img20261029153747-1-11zon.jpg</em></p>
+
+中国游客经芒街国际口岸北仑河二桥通道入境越南。
+
+芒街一坊人民委员会将边境旅游和滨海旅游作为两大发展重点，持续深化跨境旅游合作，不断丰富旅游产品。当地依托芒街国际口岸，积极加强与国际旅行社的合作，定期联合组织旅游线路考察活动（Famtrip），大力推广“芒街一坊—东兴”旅游线路。针对一日游游客，当地重点开发边境风光游、宗教与民俗文化体验、市场及免税店购物、越中美食品鉴等特色旅游产品。
+
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXTvi95mqY6HfxbMwWVO7tRDS5OWE01CAEcMKs7nq1Rr_svVGB0e_z70unbhRqxKjQeLm6satTifyzJtxd9dny1nnxA6RbiiBCMsKP9ybeN-caF3gTvpPZq8RfCBlAuiYIABpv00iRqklkJ2aC5qUCvN5xOK7iYVXj9yAhPDdD8gP/1796375567534-7523521471170002645-7523521471170002645-067a311076ac6a262a3fe9e892d08c27-1-11zon.jpg.avif?w=800&ssl=1&quality=75" alt="1796375567534-7523521471170002645-7523521471170002645-067a311076ac6a262a3fe9e892d08c27-1-11zon.jpg"></div><p align="center"><em>1796375567534-7523521471170002645-7523521471170002645-067a311076ac6a262a3fe9e892d08c27-1-11zon.jpg</em></p>
+
+游客参观芒街一坊沙尾边境宣传展示区。
+
+近日，芒街一坊人民委员会出台了《茶古片区发展规划（至2030年、展望2045年）》，提出将遗产经济发展、夜间旅游产品开发与当地夜间经济发展有机结合。根据计划，当地将在茶古和长尾两个街区重点试行夜间经营模式，营业时间为每日18时至次日6时。
+
+为提升夜间旅游吸引力，芒街一坊正优化步行街、海鲜美食街和“一乡一品”（OCOP）产品展示与销售区的布局，并在这些街区组织街头艺术表演。同时，当地积极鼓励企业投资将住宿设施提升至五星级标准，吸引知名时尚和体育品牌入驻茶古地区开设门店，并大力发展高端海上娱乐服务。
+
+当地还依托“探访祖国边陲文化遗产”旅游线路，深入挖掘和弘扬本土文化价值。该线路串联茶古亭、茶古教堂和沙尾边境宣传展示区，游客还可通过拉网、织网、钓鱿鱼等活动，亲身体验渔村生活。此外，当地持续举办“阔步祖国边陲”马拉松赛和大型沙滩体育赛事，这些活动也成为吸引国内外游客的重要亮点。
+
+今年以来，芒街一坊已接待游客超过400万人次，旅游服务收入超过11.6万亿越南盾。下一步，当地将继续完善基础设施，提升服务质量，进一步巩固其作为越南东北边陲集口岸旅游、滨海旅游和夜间消费于一体的旅游目的地地位，为游客营造文明、安全的旅游环境。
+
+標籤：芒街
+
+
+---
 ### 越南广宁博物馆迎来2026年第100万名游客
 
 *2026-12-11 14:34｜新闻 - 广宁报纸*
@@ -490,27 +506,31 @@
 
 
 ---
-### 2026年陆魂油茶花节将于12月19日举行
+### 广宁矿区的电影“博物馆”
 
-*2026-12-06 07:51｜新闻 - 广宁报纸*
+*2026-12-14 08:57｜新闻 - 广宁报纸*
 
-（本报讯）2026年越南广宁市陆魂乡油茶花节将于12月19日在同心村举行。12月18日至20日，当地将举办一系列文化、美食和体育活动。游客可在洁白的油茶花盛开之际，赏花游玩，体验当地风情。
+（本报讯）在越南故事片制片厂剧本创作管理与交易部原主任、编剧郑清雅看来，每一部讲述广宁矿区故事的电影，都像是一座用影像留存矿区记忆的“博物馆”。如今，我们还需要更多新“博物馆”，用新的电影作品记录今天的矿区。
 
-将于12月19日举行的新米宴比赛是本届油茶花节的一大亮点。活动期间，各村将展示新米宴菜品，并介绍新米宴的文化内涵，让游客领略当地各族群众独具特色的饮食文化。
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXY3cgzWD9yWDg6JSsse7_UxO2fidkQISyKzVBR0WDEOA/1d0a9544.jpg.avif?w=800&ssl=1&quality=75" alt="1d0a9544.jpg"></div><p align="center"><em>1d0a9544.jpg</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXe9Z7_C07_dz6D3UqA1rudNtIJRShWxltnOuIkOKXdWP/555.jpg.avif?w=800&ssl=1&quality=75" alt="555.jpg"></div><p align="center"><em>555.jpg</em></p>
+编剧郑清雅与演员妙纯、清贵参观广宁博物馆。
 
-每到年末，油茶林里白花盛开，吸引众多游客前来观赏游览。
+广宁曾是多部经典影视作品的取景地。第一故事片股份公司董事长兼总经理潘廷清认为，从反抗外来侵略的革命斗争到一代代工人的生活，这片土地深厚的历史积淀为电影创作提供了丰富素材，广宁完全具备发展电影事业的良好条件。
 
-本届油茶花节期间，游客可在展区参观“一乡一品”（OCOP）产品、地方特产、手工艺品和摄影作品，还可通过美食展位了解新米宴和五色糯米饭，观看传统糍粑的舂制过程，感受当地饮食文化。此外，各学校还将参加展位布置和现场讲解比赛，向游客介绍陆魂的文化遗产、历史文化、自然风光、旅游资源以及当地人文风情。
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXY3cgzWD9yWDg6JSsse7_Uyd4suqQ-NOuzUXLAotuKIx/1d0a0250.jpg.avif?w=800&ssl=1&quality=75" alt="1d0a0250.jpg"></div><p align="center"><em>1d0a0250.jpg</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXQKFOhdL81wNik5uBymSaLYGONDIU-5RUoOl4jGxGZ9xfuAxKF1061XVFoGoJyOWt0CNlloT2vcl9Rq7IkEpl-o/39ba20d8-c1f0-486e-8e12-93c21bf76889.jpg.avif?w=800&ssl=1&quality=75" alt="39ba20d8-c1f0-486e-8e12-93c21bf76889.jpg"></div><p align="center"><em>39ba20d8-c1f0-486e-8e12-93c21bf76889.jpg</em></p>
+越南优秀艺术家妙纯重访河修煤矿采场。
 
-漫山遍野洁白盛开的油茶花与丰富多彩的节庆活动，有望吸引众多游客前来观光。
+今后，这些电影作品将有助于广宁发展文化产业和遗产经济。潘廷清建议，广宁市和煤炭行业应组织编剧、制片人深入当地体验生活，发掘题材，踏勘拍摄场地，为创作优秀作品积累素材。
 
-为迎接游客，陆魂乡正积极开展油茶林景观整治美化工作，重新布置游客接待区，修缮拍照打卡点，并设置旅游咨询服务台。同心村油茶林内的地方美食区将于2026年12月至2027年1月持续开放，进一步丰富游客在整个花季期间的游览体验。
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXY3cgzWD9yWDg6JSsse7_UwZWV303j_8JhUMyeG_kaVL/1d0a0291.jpg.avif?w=800&ssl=1&quality=75" alt="1d0a0291.jpg"></div><p align="center"><em>1d0a0291.jpg</em></p>
 
-標籤：油茶花节
+越南优秀艺术家妙纯与矿工们交谈。
+
+广宁可在下龙湾、安子山名胜古迹群运用虚拟现实（VR）、增强现实（AR）和三维投影映射（3D Mapping）技术，面向国际游客推出数字体验游览线路、虚拟展览和多语种导览服务。着眼长远，广宁还可依托下龙湾、拜子龙湾和平辽的自然风光，制定支持电影拍摄的优惠政策，吸引国际电影项目来此取景拍摄，逐步将广宁打造成为世界影坛的“天然摄影棚”。
+
+標籤：矿区
 
 
 ---
@@ -693,36 +713,6 @@ Tết Đoan Ngọ ngày nay của Việt Nam đã được truyền lại qua m�
 2026年第二次越中北部湾分界线附近海域联合巡逻取得圆满成功，实现了全方位安全保障。双方密切配合，高质量完成了既定各项任务和计划。
 
 標籤：中越海警海域联合巡逻
-
-
----
-### 广宁市与防城区共商提升口岸通关效能新举措
-
-*2026-11-27 10:13｜新闻 - 广宁报纸*
-
-11月25日上午，在横模口岸管理委员会，越南广宁市口岸管理委员会代表团与中国广西防城港市防城区人民政府代表团举行2026年岁末工作会谈，旨在评估双方职能部门间的协同配合成效，梳理2026年4月29日会谈共识的落实情况，并就破解堵点难点问题、促进进出口贸易及推动边境贸易发展达成一系列共识。
-
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-_DL40Uz7d78cp5Ut4ll9lL/ptc-1658.jpg.avif?w=800&ssl=1&quality=75" alt="ptc-1658.jpg"></div><p align="center"><em>ptc-1658.jpg</em></p>
-
-会谈中，双方重点围绕进出口货物跨境直通车运输模式的运行情况进行了深入交流。
-
-其中，横模—峒中口岸自2022年起试行鱼粉、腰果等部分商品的跨境车辆直通通关模式，年均通关量约50个集装箱；北风生通道自2026年6月17日起实施冷链货物车辆直通通关模式，月均通关量达60个集装箱左右。
-
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-8JkQ4r9XWiZD7GkLjS5qXw/ptc-9212.jpg.avif?w=800&ssl=1&quality=75" alt="ptc-9212.jpg"></div><p align="center"><em>ptc-9212.jpg</em></p>
-
-越方代表团在会谈上发言提出相关建议并达成共识。
-
-在肯定既有成效的同时，双方也指出当前该模式运行仍面临一些困难与局限，如直通货物总量尚处低位，未能充分释放模式效能；越方进出口企业的跨境货运驾驶员人数仍较为有限等。
-
-在充分沟通协商的基础上，双方一致同意继续加强协同联动，共同提请上级主管部门研究延长峒中口岸及里火通道的通关时间；研究扩大允许经横模口岸和北风生通道出口的越南商品目录，优先纳入水果、农产品、林产品、鲜活水产品、冰鲜及冷冻水产品以及其他完全符合中国准入条件与进口标准的商品。
-
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-_w419Uy8h04mQc1EoNfLZs/ptc.jpg.avif?w=800&ssl=1&quality=75" alt="ptc.jpg"></div><p align="center"><em>ptc.jpg</em></p>
-
-中方代表团在会谈上表示赞同并提出切实可行的落实举措。
-
-双方还就进一步研究灵活运用相关管理规定、持续优化进出口货物及出入境运输工具的查验监管流程，切实压缩通关时间、提升通关效率达成共识；；同时强化两地职能部门间的信息互通共享，及时协同处置各类突发情况，全力维护口岸区域安全稳定与良好秩序，确保双边经贸往来持续畅通平稳运行。
-
-標籤：越南广宁市口岸管理委员会、横模口岸管理委员会
 
 
 ---
@@ -1065,6 +1055,64 @@ Tết Đoan Ngọ ngày nay của Việt Nam đã được truyền lại qua m�
 临近凌晨5时，满载海产品的车辆陆续发动，驶离港口，赶在城市迎来新一天之前，将鲜活水产送往各地民生市场和餐饮店。
 
 標籤：海鲜批发市场
+
+
+---
+### 越南广宁与泰国加强新闻交流合作
+
+*2026-12-11 14:33｜更新：2026-12-11 14:33｜新闻 - 广宁报纸*
+
+（本报讯）12月10日上午，广宁市新闻工作者协会、广宁报暨广播电视与由泰国地方媒体协会主席诺莉妮率领的泰国地方媒体协会代表团举行工作会谈。
+
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXdYCCZRZivqrxXk6ldHbzis_704pD1pQP0DUw2RFJZ2wecTiu4mFV4_cgITw3Q_IDw/dsc08799-11zon.jpg.avif?w=800&ssl=1&quality=75" alt="dsc08799-11zon.jpg"></div><p align="center"><em>dsc08799-11zon.jpg</em></p>
+
+广宁市新闻工作者协会、广宁报暨广播电视与泰国地方媒体协会代表团举行工作会谈。
+
+会谈中，双方就地方新闻媒体的工作情况、社交媒体和技术发展对传媒环境的影响，以及新闻机构数字化转型的要求等议题进行了交流。广宁方面分享了实施地方两级政府模式后新闻机构的组织架构和运行模式。双方还就创新新闻内容生产与传播方式、提升内容质量和适应新技术的能力等方面分享了经验，并围绕当前地方新闻事业的发展方向交换了意见。
+
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXdYCCZRZivqrxXk6ldHbzitfz3Sfnfs8PQKez7MlkKLkEyvaJdWS9TSfeM0ZZjM8hA/dsc08804-2128-11zon.jpg.avif?w=800&ssl=1&quality=75" alt="dsc08804-2128-11zon.jpg"></div><p align="center"><em>dsc08804-2128-11zon.jpg</em></p>
+
+广宁报暨广播电视总编辑阮世览同志介绍本单位的组织架构和运行模式。
+
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXdYCCZRZivqrxXk6ldHbziv3otbvj9Sep3z3TKKJg35SEyvaJdWS9TSfeM0ZZjM8hA/dsc08836-7270-11zon.jpg.avif?w=800&ssl=1&quality=75" alt="dsc08836-7270-11zon.jpg"></div><p align="center"><em>dsc08836-7270-11zon.jpg</em></p>
+
+泰国地方媒体协会会长诺莉妮表示，广宁报暨广播电视台的规模、设施条件以及专业化运营水平给他留下了深刻印象。
+
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXdYCCZRZivqrxXk6ldHbzivZjQFN3VwlCrnE-khlbks8ecTiu4mFV4_cgITw3Q_IDw/dsc08972-11zon.jpg.avif?w=800&ssl=1&quality=75" alt="dsc08972-11zon.jpg"></div><p align="center"><em>dsc08972-11zon.jpg</em></p>
+
+代表团参观广宁报暨广播电视的设施。
+
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXdYCCZRZivqrxXk6ldHbziuFTbIaOClUpAF2eMoVJ7AZecTiu4mFV4_cgITw3Q_IDw/dsc08936-11zon.jpg.avif?w=800&ssl=1&quality=75" alt="dsc08936-11zon.jpg"></div><p align="center"><em>dsc08936-11zon.jpg</em></p>
+
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXVMhvQhmaWS5LlhvxVTL6DlTkpQMn0MRaVQPYqefo0GCGqTEeXFiii_-NOxOUVkFH-ReFIUC7zu3g73QHjl4itGnpQ7AM8Fgr9dllqR7s2fmE94Mp-7ZZPtUYso8MisbINDJKfz2YhRElhOgAp9FRTk/1796883040160-3024190573599734669-3024190573599734669-8a636e61536cb5a3ce50bb44930dc760-11zon.jpg.avif?w=800&ssl=1&quality=75" alt="1796883040160-3024190573599734669-3024190573599734669-8a636e61536cb5a3ce50bb44930dc760-11zon.jpg"></div><p align="center"><em>1796883040160-3024190573599734669-3024190573599734669-8a636e61536cb5a3ce50bb44930dc760-11zon.jpg</em></p>
+
+此次交流有助于巩固广宁与泰国新闻工作者之间的合作关系，拓展国际交流与互学互鉴的机会，更好地适应现代新闻事业发展的要求。 在12月7日至11日访越期间，泰国地方媒体协会代表团赴河内、北宁和广宁，参观了解当地新闻媒体的运作模式以及文化、旅游发展情况。
+
+標籤：泰国
+
+
+---
+### 云屯特区和冒溪坊被列为特级社级行政单位
+
+*2026-12-10 10:57｜新闻 - 广宁报纸*
+
+（本报讯）越南内务部近日发布决定，正式将云屯特区和冒溪坊分别评定为特级特区和特级坊。根据现行规定，这是特区和坊两类乡级行政单位的最高等级。
+
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXbs1L4h-9DaIY6iDAztGYWnpKLuHHspGD_851W7eaGyiFbLkUlqJWtnwglOm5CXwFA/picture2-11zon-1.jpg.avif?w=800&ssl=1&quality=75" alt="picture2-11zon-1.jpg"></div><p align="center"><em>picture2-11zon-1.jpg</em></p>
+
+澳仙国际港是云屯特区水路交通和水上贸易的重要门户。
+
+云屯特区总面积约2171平方公里，其中陆地面积583.9平方公里，海域面积超过1587平方公里，拥有近600座大小岛屿。云屯在发展海洋经济、旅游业、服务业和物流业方面具有重要的战略地位，同时对巩固国防安全、维护海洋和岛屿主权具有重要意义。当地重点发展高端生态旅游、娱乐产业、高新技术、金融及创意服务等领域。
+
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXSflKSsF9bSHw8Zgv5M8AMfM6n5h9gpLEHu53MJMRoPCO1qAumlgcrmsifHaAmL89F800zPcSwvC6hgyJEM8PHV2v5CBviVYdf1DDUHViore/933036981-1473946794685260-8303241198148343779-n-11zon.jpg.avif?w=800&ssl=1&quality=75" alt="933036981-1473946794685260-8303241198148343779-n-11zon.jpg"></div><p align="center"><em>933036981-1473946794685260-8303241198148343779-n-11zon.jpg</em></p>
+
+冒溪坊市镇面貌不断拓展，为发展商贸和服务业、吸引投资奠定了良好基础。
+
+冒溪坊由原冒溪坊、春山坊、金山坊和安寿坊四个坊合并而成，辖区涵盖原四个坊的全部区域和人口。合并后，冒溪坊总面积为46.55平方公里，人口超过7.2万。冒溪地处广宁省西部门户，位于18A号国道沿线，区位优势突出，与海防市及红河三角洲各省市联系便捷。当地工业发展历史悠久，与煤炭开采业及广宁矿区的发展密切相关，是该地区重要的工业和商贸中心。
+
+云屯和冒溪被评定为特级乡级行政单位，不仅充分体现了对两地发展规模、区位优势及特殊因素的认可，也对进一步创新管理和调控方式、充分挖掘潜力和发挥优势提出了新的要求。这也是全市及各地进一步完善组织机构、制定符合实际的发展政策、提升服务民众和企业的质量，推动经济社会发展与国防安全保障紧密结合的重要基础。
+
+標籤：特级社级
 
 
 ---
@@ -1584,70 +1632,6 @@ APEC财长会预计为期4天，参会人数约500人，包括来自APEC 21个�
 
 
 ---
-### 广宁市领导礼节性会见联合国教科文组织（UNESCO）驻越南代表处首席代表
-
-*2026-10-29 22:04｜新闻 - 广宁报纸*
-
-10月29日，广宁市人民委员会副主席武氏梅英礼节性会见了联合国教科文组织（UNESCO）驻越南代表首席代表乔纳森•华莱士•贝克（Jonathan Wallace Baker）先生。
-
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACZyjS8_UyNuyfpOj2AuRU4w48yPJ6jD2qYj8Vta1kbyqlT1aEZpf-n8lsj79nWFofyoWrP9eSlTqoojUqghN68w/bqn_tr_2910-c-mai-anh-jpg-20261029.jpg.avif?w=800&ssl=1&quality=75" alt="bqn_tr_2910-c-mai-anh-jpg-20261029.jpg"></div><p align="center"><em>bqn_tr_2910-c-mai-anh-jpg-20261029.jpg</em></p>
-
-广宁市人民委员会副主席武氏梅英礼节性会见联合国教科文组织驻越南代表处首席代表乔纳森•华莱士•贝克先生。
-
-会见中，广宁市人民委员会副主席高度评价联合国教科文组织驻越南代表处在推动科技、教育、文化等领域，特别是世界遗产管理领域的交流与合作所给予的关心与协调配合。
-
-继承近年来广宁市与联合国教科文组织驻越南代表处成功合作的良好势头，并在UNESCO正在制定在越五年行动战略与计划的背景下，武氏梅英副主席建议双方继续维持现有的合作项目，同时加强信息交流、经验分享，并扩大在共同关心领域的合作。
-
-广宁市希望UNESCO就数字技术在遗产管理中的应用、文化产业与创新发展相结合、提高世界遗产管理与保护效能等提供经验支持；同时，分享关于制定机制政策、筹集与分配遗产保护和修缮资源、环境保护及目的地管理等方面的经验，从而提升遗产保护与价值发扬相结合的成效。此外，进一步推动合作活动，向国际朋友宣传推介广宁的形象、特色文化价值以及下龙湾、安子等世界遗产。
-
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACZyjS8_UyNuyfpOj2AuRU4wsYI44--2x119WDfypVl-HySWhrHFDvrOvokrdkwytRGaZd7TAobi4ZU9YNtLuOlt5xOK7iYVXj9yAhPDdD8gP/bqn_tr_2910-tang-qua-luu-niem-jpg-20261029.jpg.avif?w=800&ssl=1&quality=75" alt="bqn_tr_2910-tang-qua-luu-niem-jpg-20261029.jpg"></div><p align="center"><em>bqn_tr_2910-tang-qua-luu-niem-jpg-20261029.jpg</em></p>
-
-广宁市人民委员会副主席武氏梅英向联合国教科文组织驻越南代表处首席代表赠送纪念品。
-
-联合国教科文组织驻越南代表处首席代表乔纳森•华莱士•贝克先生确认，随时准备在广宁市优先发展的领域提供伴随支持，特别是教育、文化、遗产价值的管理、保护与发扬，以及科技、创新和数字化转型等领域。这也是UNESCO在越南给予关注和优先推动的领域。
-
-在谈到具体合作机遇时，乔纳森•华莱士•贝克先生建议继续与广宁市各厅局部门保持工作对接与交流，以确定具备高效实施可行性的适当内容。值得注意的是，UNESCO目前正在实施一项海洋教育项目，旨在提高儿童对海洋保护的意识。UNESCO驻越南代表处首席代表表达了希望与广宁市配合研究并实施该项目，为提高年轻一代的环境保护意识作出贡献。
-
-標籤：联合国教科文组织
-
-
----
-### 越南广宁市人民委员会主席礼节性会见印度尼西亚代表团
-
-*2026-10-29 22:03｜新闻 - 广宁报纸*
-
-10月29日，广宁市委副书记、市人民委员会主席裴文康礼节性会见了印度尼西亚中爪哇省省长阿赫玛德·鲁特菲（Ahmad Luthfi）率领的代表团。该代表团此行是为参加在广宁市举行的“2026年印尼见面会”。印度尼西亚驻越南特命全权大使一同参加会见。
-
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACZyjS8_UyNuyfpOj2AuRU4w48yPJ6jD2qYj8Vta1kbyqHKd6FhF9MljuM3jydxc0B32bs0KtlgZKRYqIcMy7b4w/bqn_tr_2910-chu-tich-jpg-20261029.jpg.avif?w=800&ssl=1&quality=75" alt="bqn_tr_2910-chu-tich-jpg-20261029.jpg"></div><p align="center"><em>bqn_tr_2910-chu-tich-jpg-20261029.jpg</em></p>
-
-广宁市委副书记、市人民委员会主席裴文康礼节性会见印度尼西亚代表团。
-
-欢迎中爪哇省省长及印度尼西亚代表团在参加“2026年印尼见面会”期间访问广宁市并开展工作时，广宁市委副书记、市人民委员会主席裴文康同志强调，该活动旨在推动越南与印度尼西亚全面战略伙伴关系走深走实，同时搭建直接对话平台，向印度尼西亚企业界全面推介广宁市的发展潜力、投资机遇以及贸易和旅游优势。
-
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACZyjS8_UyNuyfpOj2AuRU4w48yPJ6jD2qYj8Vta1kbyqOL6ZZHc3MrOe03e70mvfg32bs0KtlgZKRYqIcMy7b4w/bqn_tr_2910-ct-khang-jpg-20261029.jpg.avif?w=800&ssl=1&quality=75" alt="bqn_tr_2910-ct-khang-jpg-20261029.jpg"></div><p align="center"><em>bqn_tr_2910-ct-khang-jpg-20261029.jpg</em></p>
-
-广宁市委副书记、市人民委员会主席裴文康与中爪哇省省长阿赫玛德·鲁特菲交流。
-
-广宁市人民委员会主席简要介绍了广宁市的潜力、优势以及经济社会发展取得的突出成果，并指出，近年来，广宁市与印度尼西亚各地方及合作伙伴之间的友好合作关系不断发展，为增进双方相互了解与信任作出了积极贡献。
-
-广宁市人民委员会主席建议双方继续加强交流对接，深入研究具体且具有互补性、能够为双方带来切实利益的合作领域。广宁市希望与印度尼西亚各地方、机构和企业交流经验、拓展合作，重点涉及港口服务、物流和现代海洋经济产业发展，水产品养殖与深加工，工业发展，以及科技应用、创新和数字化转型等领域。
-
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACZyjS8_UyNuyfpOj2AuRU4w48yPJ6jD2qYj8Vta1kbyqDaz2lFbTQewxEYyNHcY3otlEFTD_2TICjqTFVLj8ldQ/bqn_tr_2910-ct-bat-tay-jpg-20261029.jpg.avif?w=800&ssl=1&quality=75" alt="bqn_tr_2910-ct-bat-tay-jpg-20261029.jpg"></div><p align="center"><em>bqn_tr_2910-ct-bat-tay-jpg-20261029.jpg</em></p>
-
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACZyjS8_UyNuyfpOj2AuRU4zCCA7fBZoS0k1bjFZHLQSQLwU8oJtI1RmRH3KHaKqg6SoWrP9eSlTqoojUqghN68w/bqn_tr_2910-anh-khang-jpg-20261029.jpg.avif?w=800&ssl=1&quality=75" alt="bqn_tr_2910-anh-khang-jpg-20261029.jpg"></div><p align="center"><em>bqn_tr_2910-anh-khang-jpg-20261029.jpg</em></p>
-
-广宁市委副书记、市人民委员会主席裴文康欢迎中爪哇省省长阿赫玛德·鲁特菲及印度尼西亚代表团访问广宁市并开展工作。
-
-在旅游领域，广宁市人民委员会主席建议双方加强经验交流、推动企业对接并制定合作计划，特别是加强与中爪哇省的合作。两地在依托文化遗产、自然景观和地方特色发展旅游业方面具有诸多相似之处，也具备优势互补的潜力。广宁市还希望交流开发符合清真（Halal）标准的产品和服务的经验，以提升服务质量，吸引更多穆斯林游客。
-
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACZyjS8_UyNuyfpOj2AuRU4zc7le6UA-Iq-wGSd4831fK3KiZLtGiCz69xRn4tvFlBQ/2910-ct-khang-tang-qua.jpg.avif?w=800&ssl=1&quality=75" alt="2910-ct-khang-tang-qua.jpg"></div><p align="center"><em>2910-ct-khang-tang-qua.jpg</em></p>
-
-广宁市委副书记、市人民委员会主席裴文康向中爪哇省省长阿赫玛德·鲁特菲赠送纪念品。
-
-標籤：印度尼西亚
-
-
----
 ### 越南广宁市经济增长创历史新高
 
 *2026-12-10 11:04｜新闻 - 广宁报纸*
@@ -2148,6 +2132,30 @@ Athena Premium游轮全长110米，总面积达1万平方米，设有标准客�
 
 
 ---
+### 2026年陆魂油茶花节将于12月19日举行
+
+*2026-12-06 07:51｜新闻 - 广宁报纸*
+
+（本报讯）2026年越南广宁市陆魂乡油茶花节将于12月19日在同心村举行。12月18日至20日，当地将举办一系列文化、美食和体育活动。游客可在洁白的油茶花盛开之际，赏花游玩，体验当地风情。
+
+将于12月19日举行的新米宴比赛是本届油茶花节的一大亮点。活动期间，各村将展示新米宴菜品，并介绍新米宴的文化内涵，让游客领略当地各族群众独具特色的饮食文化。
+
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXe9Z7_C07_dz6D3UqA1rudNtIJRShWxltnOuIkOKXdWP/555.jpg.avif?w=800&ssl=1&quality=75" alt="555.jpg"></div><p align="center"><em>555.jpg</em></p>
+
+每到年末，油茶林里白花盛开，吸引众多游客前来观赏游览。
+
+本届油茶花节期间，游客可在展区参观“一乡一品”（OCOP）产品、地方特产、手工艺品和摄影作品，还可通过美食展位了解新米宴和五色糯米饭，观看传统糍粑的舂制过程，感受当地饮食文化。此外，各学校还将参加展位布置和现场讲解比赛，向游客介绍陆魂的文化遗产、历史文化、自然风光、旅游资源以及当地人文风情。
+
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXQKFOhdL81wNik5uBymSaLYGONDIU-5RUoOl4jGxGZ9xfuAxKF1061XVFoGoJyOWt0CNlloT2vcl9Rq7IkEpl-o/39ba20d8-c1f0-486e-8e12-93c21bf76889.jpg.avif?w=800&ssl=1&quality=75" alt="39ba20d8-c1f0-486e-8e12-93c21bf76889.jpg"></div><p align="center"><em>39ba20d8-c1f0-486e-8e12-93c21bf76889.jpg</em></p>
+
+漫山遍野洁白盛开的油茶花与丰富多彩的节庆活动，有望吸引众多游客前来观光。
+
+为迎接游客，陆魂乡正积极开展油茶林景观整治美化工作，重新布置游客接待区，修缮拍照打卡点，并设置旅游咨询服务台。同心村油茶林内的地方美食区将于2026年12月至2027年1月持续开放，进一步丰富游客在整个花季期间的游览体验。
+
+標籤：油茶花节
+
+
+---
 ### 12月8日0时至11时，游客可免费乘坐缆车前往卧云
 
 *2026-12-03 11:23｜新闻 - 广宁报纸*
@@ -2585,46 +2593,6 @@ Sun Travel首席执行官Kim Heon Joong表示，除了自然风光和住宿设�
 在面向热衷探索的游客推荐的目的地中，《每日电讯报》将越南列于首位，并建议游客乘坐游轮，穿行于下龙湾数以千计、雄奇壮丽的石灰岩岛屿之间。文章还介绍了广宁的多项旅游体验，包括乘坐女王缆车俯瞰海湾、探访拜寨夜市以及前往光亨享受温泉度假。由此可见，广宁旅游的吸引力不仅在于其世界遗产景观，还在于丰富多样的旅游服务以及度假、娱乐配套设施，具备全年吸引游客的条件。
 
 標籤：下龙湾
-
-
----
-### 周末寻访绿意田园
-
-*2026-11-15 21:36｜新闻 - 广宁报纸*
-
-（本报讯）周末，比起前往人潮拥挤的游乐场，不少家庭更愿意走进田园、鱼塘，让孩子尽情探索，让大人在绿意盎然、宁静舒适的环境中放松身心。农场旅游正成为周末休闲、“换换环境”、放松心情的热门选择。
-
-凭借亲近自然、适合不同年龄段游客的体验活动，农场旅游日益受到青睐，推动多种新业态不断涌现，旅游体验项目也日益丰富。这股吸引力甚至延伸至居民区周边，一片片绿色空间正成为人们周末休闲的好去处。
-
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXRwntefVEpjc5BGvxg9wyo1GVn26eAmPMeaEhVexyaG_/56.jpg.avif?w=800&ssl=1&quality=70" alt="56.jpg"></div><p align="center"><em>56.jpg</em></p>
-
-Đòng Đòng Farmstay及其他农场绿意盎然、宁静宜人的环境，正成为众多游客青睐的休闲选择。
-
-在越南广宁市横蒲坊，位于棉村的Ita花村于2026年初开门迎客，占地6公顷以上，设有稻田、菜园、鱼塘和动物饲养区，骑行、垂钓、露营等体验活动颇具吸引力。同在横蒲坊，欧绿溪（Khe O Xanh）自4月30日假期前后开始营业，凭借天然溪流旁的休闲环境吸引游客前来郊游。由全富合作社社员经营的Đòng Đòng Farmstay，则充分利用果园、菜畦和鱼塘等资源，将乡土美食与田园休闲相结合。各个旅游点各具特色，以地道的乡村美食和宁静的田园风光，为游客带来别样体验。
-
-离开横蒲的田园绿意，游客还可以前往云屯，探寻果实成熟季节的独特魅力。在万安橙产区，位于盖宝村的68号橙园是年末采摘季值得一访的好去处。在溪流潺潺的山坡果园里，游客可以亲手采摘橙子，了解当地特色橙子品种，还可以直接在果园选购农产品。同样位于云屯的梅溪农场（Khe Mai Farm）则联合当地农户，组织游客开展观光体验，并根据不同季节采摘番石榴、杨梅、荔枝和火龙果，同时提供垂钓、品尝当地美食和入住木屋等活动。这样的旅程不仅让游客体验采摘乐趣，还能进一步了解当地果农的种植故事和特色农产品。
-
-继续这场农业探索之旅，横模山区又为游客带来了别具特色的体验。横模的高山花园里种植着大丽花、文心兰，还有大西洋巨人（Atlantic Giant）南瓜，其中曾有南瓜果实重达126公斤，令人不禁对其种植方式产生好奇。同样位于横模的黄山（Hoàng Sằn）民宿，依托田园风光、李子园以及复原的岱依族传统土屋，为游客营造出浓郁的乡土氛围。游客可以了解当地的炉灶、农具、日常饮食和山区生活习俗，从而进一步感受当地居民的日常生活。
-
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXRwntefVEpjc5BGvxg9wyo385uiIl_SWYCRk9ijLQyXN/56666.jpg.avif?w=800&ssl=1&quality=75" alt="56666.jpg"></div><p align="center"><em>56666.jpg</em></p>
-
-在黄山（Hoàng Sằn）民宿（横模乡）探寻当地文化之美。
-
-除了上述景点，农场旅游也日益拓展至更多乡、坊。西部地区有位于汪秘的Happy Farm、位于冒溪的Green Farm 188（设有水培蔬菜温室），以及黄桂境内的安德乡村田园。东部地区，位于堂花的广隆茶山着力开发采茶、制茶体验项目；海谅的Family Ecozone将农场体验与自然休闲相结合；人桃农场（芒街一坊）则向游客开放果园和养殖区，供游客参观体验。
-
-尽管景观特色和运营方式各不相同，这些农场旅游模式却有着共同的吸引力：让游客亲身参与其中，而不只是驻足观赏。由于休闲时间有限，许多家庭更倾向于选择距离居住地较近、体验项目适合不同年龄段游客的旅游点。
-
-大人可以在绿树环绕的环境中放松身心，孩子则能亲手接触泥土，了解瓜果的生长过程以及食物的生产方式。在日常生活日益离不开电子屏幕的背景下，人们对户外活动和面对面交流的需求，也让农场旅游更具吸引力。因此，这类旅程的价值更多体现在真实的体验和亲情互动上，而不只是拍照打卡。
-
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXRwntefVEpjc5BGvxg9wyo2vDnYBUrfGuEcdWa_OPaCG/58.jpg.avif?w=800&ssl=1&quality=70" alt="58.jpg"></div><p align="center"><em>58.jpg</em></p>
-
-游客在梅溪农场兴致勃勃地参观、拍照打卡，并亲手采摘火龙果。
-
-然而，要实现长远发展并持续吸引游客，各农场仍需解决旅游体验受季节影响较大、花果季过后体验项目不足等问题。目前，服务内容仍偏重餐饮和拍照打卡，而导览服务、卫生条件、安全保障及价格管理等方面的水平尚不均衡。此外，过度设置景观小品、进行水泥硬化，也容易削弱乡村原有的文化特色。
-
-在谈及这一问题时，亚洲旅游发展研究院院长范海琼强调，应“以体验质量、经济效益和可持续性作为衡量标准”。对于农场旅游而言，应将果园、传统手工艺村、特色美食与农场民宿有机结合，根据不同季节设计体验活动，让游客有再次到访的理由。农场经营者应开发具有实际参与价值的体验项目，安排熟悉当地生产技艺的人员讲述相关故事，做到服务价格公开透明，并加强与旅行社等旅游经营单位的合作。
-
-標籤：农场
 
 
 ---
