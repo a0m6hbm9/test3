@@ -503,3 +503,18 @@ python3 -m unittest discover -s code/tests -v  # 回歸測試（喺 code/tests/�
 - 注意：crossdup 門檻按每輪抓取篇數計（ratio），煙霧跑 `MAX_ITEMS=4` 唔會觸發
   rcichinese 嘅 10 篇門檻，要 100 篇或 clean_feeds 遷移先見到效果。
 - 第二階段（同日）：`shihang` 純 URL 導航行、VOA 中英文「敏感內容」遮罩佔位字同分享列、`vovworld` 留言表、`undpzh` 文末英文新聞稿全文（TEXT_CROSSDUP 3 篇／50%）、`sbschinese` AD_TEXT pattern typo（「請登上的 SBS」永遠唔中）都已修；純 URL 段落係全域 junk（`^(?:https?://\S+\s*)+$`）。審計仍有 twreporter／sbschinese／dwchinese 廣告同 BBC 翻譯聲明、RRI 版權聲明、RNZ 共用插圖——全部係政策保留，唔好當 bug 再修。
+
+## plaintext／CDATA 邊界（2026-12-16 追加十三）
+
+- `_amp_is_ambiguous` 只認「完整實體名＋分號」同 legacy（可無分號）實體；
+  `?x=1&lang=zh-hant`、`&shortvideo=1` 呢類 query 參數保持裸 `&`（以前用全表前綴
+  誤判，tdm 實證）。`&amp;copy;` 咁樣真係會構成 character reference 嘅先保留 `&amp;`。
+- HTML 屬性值同時有 `"` 同 `'` 冇合法裸引號寫法：呢類 alt 文字搬做可見 `<em>` 圖說、
+  剔走 alt（rthken／sbschinese／rcichinese／unnews 實證）；alt 同現有 `<em>` 圖說
+  逐字相同都剔 alt。`clean_article_html` 出口、`_xml_img_captions`、`build_markdown`
+  三處一致。
+- MD 純文字（標題／作者／標籤／正文行）用 `feed_clean.plaintext_md_text()`：
+  唔 escape `<`（cofacts「<6000 #」實證），只保留似實體嘅 `&`；HTML 圖行照用
+  `plaintext_html`（屬性要引號轉義）。`clean_feeds` MD 遷移同步。
+- 全量遷移後 XML CDATA 內實體 0、MD 實體 0；XML 屬性值（`<link href>`／
+  `<category term>`）嘅 `&amp;` 係 XML 規格必需，唔好當 bug。

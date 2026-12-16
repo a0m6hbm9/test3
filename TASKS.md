@@ -398,3 +398,8 @@
   - 實測：六個源全量模擬殘留 0、`substance_kept` 全部 100%、belta 文字量 32%（其餘係首頁列表）、其他源 64-95%；vietnamplus／hakkanews／rcichinese／rnzchinese 真源煙霧跑全部成功、XML／MD 零實體。
 - 第十二輪第二階段（同日）：全量模擬審計再揪嘅殘留——`shihang` 純 URL 導航行（13/13 篇）、`voacantonese`／`voachinese` 敏感內容遮罩佔位字（23／50 篇）同 VOA 分享列（`* 复制链接`，56 篇）、`vovworld` 留言表（發表評論／reCAPTCHA／審核後發布／發送評論，57 篇）、`undpzh` 文末黐同一篇英文新聞稿全文（4/4 篇）、`sbschinese` 追蹤專頁提示 AD_TEXT pattern 有「的」字 typo 永遠唔中（16 篇，修正後正確歸類廣告搬文末）。全部有回歸測試（228 個 OK），shihang／voachinese 真源煙霧 0 殘留、XML／MD 0 實體。
 - 政策保留（審計仍然見到但係刻意）：twreporter 捐款呼籲、sbschinese 追蹤專頁提示、dwchinese Instagram 宣傳（AD_TEXT 真 house ad）；bbcchinese／bbcsimp AI 翻譯聲明、rri 版權聲明（來源法律／編輯披露）；rnzchinese 共用插圖（文章本身 lead image，非 rail）。
+- 第十二輪第三階段（同日）：全量遷移（328 XML＋329 MD）揪出嘅最後 62 個 CDATA 內實體同 74 個 MD 實體，全部歸零：
+  - `&amp;` 假實體誤判：`_amp_is_ambiguous` 以前用 `html.entities.html5` 全表前綴判斷，`?isvideo=shortvideo&amp;lang=zh-hant` 嘅 `&lang=` 被當成實體（`lang;` 存在）而保留 `&amp;`；而家只有「完整實體名＋分號」或 legacy（可無分號）實體先保留，tdm 兩處 URL 還原裸 `&`。
+  - alt 單雙引號：HTML 屬性值同時有 `"` 同 `'` 嗰陣冇合法裸引號寫法，焗住 `&quot;`（rthken「"largest ever"」、sbschinese、rcichinese 48 張、unnews）。`_dedupe_alt_and_captions` 改為將呢類 alt 文字搬做可見 `<em>` 圖說、剔走 alt 屬性；alt 同現有 `<em>` 圖說逐字相同都剔 alt（文字已可見）。`_xml_img_captions`／`build_markdown` 有防禦式同款處理。
+  - MD 純文字行：`clean_feeds` 以前全行經 `plaintext_html`，文字 `<` 被轉義（cofacts「&lt;6000 #」）；新增 `feed_clean.plaintext_md_text()`，標題／作者／標籤／純文字行唔再 escape `<`，HTML 圖行維持屬性轉義；MD 圖行同時有單雙引號 alt 就轉圖說。
+- 全量遷移實測（`/tmp/opencode/mig48`，由 `cur46` 快照重跑）：CDATA 內實體 **0**（前 304,076）、MD 實體 **0**（前 788）；只剩 28 個 XML 嘅屬性值 1,646 個 `&amp;`（`<link href>`／`<category term>` 等，XML 規格必需，reader 自動解碼）。rthken／cofacts 真源煙霧跑 XML／MD 全部 0 實體、正文正常。233 測試 OK（新增 PlaintextEntityEdgeTests 5 個）。

@@ -26,7 +26,7 @@ from feedgen.feed import FeedGenerator
 from feed_clean import (absolutize_url, atom_cdata_normalize, atomic_write_text, clean_article_html,
                         clean_text_line, clean_title, dedup_items, dedupe_by_link, dedupe_by_title_date,
                         filter_substance, img_identity, md_url_encode, og_text, parse_date,
-                        plaintext_html, plaintext_text, unescape_text_deep)
+                        plaintext_html, plaintext_md_text, plaintext_text, unescape_text_deep)
 from rss_imageopt import (favicon_url, normalize_original_url, optimize_image_quality,
                           wsrv_base_url, wsrv_base_url_raw)
 from _concurrency import detect_cpu_cores, worker_count
@@ -1350,6 +1350,10 @@ def _xml_img_captions(body):
             node.wrap(div)
             host = div
         alt = " ".join((img.get("alt") or "").split())
+        if alt and '"' in alt and "'" in alt:
+            # 同時含單雙引號嘅屬性值冇辦法完全唔轉義，改為純圖說（rthken 實證）；
+            # feed_clean 已經喺清理階段做過，呢度係防禦式補漏
+            img.attrs.pop("alt", None)
         if not alt or alt in seen_alts or alt in existing_texts:
             continue  # 冇 alt 唔 invent；同文重複 alt／alt 同正文已有段落逐字相同 圖說只出一次／唔出
         seen_alts.add(alt)
@@ -1443,8 +1447,8 @@ def build_markdown(ctx, items, hd=False):
             else:
                 meta.append("更新：" + _src_upd.strftime("%Y-%m-%d"))
         if it["author"]:
-            meta.append(plaintext_text(it["author"]))
-        lines.append("### " + plaintext_text(it["title"]))
+            meta.append(plaintext_md_text(it["author"]))
+        lines.append("### " + plaintext_md_text(it["title"]))
         if meta:
             lines.append("")
             lines.append("*" + "｜".join(meta) + "*")
@@ -1473,8 +1477,13 @@ def build_markdown(ctx, items, hd=False):
                             # 有 alt：用 HTML 出圖＋可見圖說（GitHub 原生 div/p align 寫法；
                             # Ghost 嘅 figure/figcaption/class 會俾 GitHub 剝走，唔抄）；
                             # MD 側 HTML 收縮做一行（圖＋圖說同行）
-                            _img_html = ('<div align="center"><img src="' + md_url_encode(img_src)
-                                         + '" alt="' + _escape_alt_attr(alt_txt) + '"></div>')
+                            if '"' in alt_txt and "'" in alt_txt:
+                                # 屬性值冇合法裸引號寫法，焗住 &quot;：改為純圖說，唔出 alt
+                                _img_html = ('<div align="center"><img src="' + md_url_encode(img_src)
+                                             + '"></div>')
+                            else:
+                                _img_html = ('<div align="center"><img src="' + md_url_encode(img_src)
+                                             + '" alt="' + _escape_alt_attr(alt_txt) + '"></div>')
                             if alt_txt not in _seen_caption_alts and alt_txt not in _body_para_texts:
                                 _seen_caption_alts.add(alt_txt)
                                 _img_html += '<p align="center"><em>' + html_mod.escape(alt_txt) + "</em></p>"
@@ -1499,7 +1508,7 @@ def build_markdown(ctx, items, hd=False):
         if it.get("tags"):
             # 標籤放文章尾（頁尾行之前），唔再喺頂部 meta
             lines.append("")
-            lines.append("標籤：" + "、".join(plaintext_text(t) for t in it["tags"]))
+            lines.append("標籤：" + "、".join(plaintext_md_text(t) for t in it["tags"]))
         # 用戶定版（2026-12-14）：MD 唔再 append 頁尾署名行；廣告段保留喺正文末，標籤行係最後一行
         lines.append("")
     return "\n".join(lines)

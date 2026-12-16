@@ -1068,6 +1068,10 @@ def _trim_trailing_headlines(body):
 
 
 _HTML5_ENTITY_NAMES = frozenset(k.rstrip(";").casefold() for k in html_mod.entities.html5)
+# 可以無分號就解碼嘅 legacy 實體（&amp &copy …）；html5 表入面冇分號嘅 key 就係呢批
+_HTML5_LEGACY_ENTITY_NAMES = frozenset(
+    k.casefold() for k in html_mod.entities.html5 if not k.endswith(";")
+)
 _ATTR_PAIR_RE = re.compile(r"""([a-zA-Z_:][-a-zA-Z0-9_:.]*)(\s*=\s*)("([^"]*)"|'([^']*)')""")
 _TAG_SPLIT_RE = re.compile(r"(<[^>]*>)")
 
@@ -1087,9 +1091,13 @@ def _amp_is_ambiguous(s, i):
     if k == j:
         return False
     name = s[j:k].casefold()
-    # legacy 實體可以無分號（&copy &amp 等），任何前綴中招都保守 escape
+    # 完整實體名＋分號：瀏覽器一定解碼（&copy; &lang; 等），要保留 &amp;
+    if k < n and s[k] == ";" and name in _HTML5_ENTITY_NAMES:
+        return True
+    # 冇分號：只有 legacy 實體（&amp &copy …）先會解碼；
+    # &lang=zh-hant／&shortvideo=1 呢類唔算（tdm 實證，2026-12-16）
     for end in range(1, len(name) + 1):
-        if name[:end] in _HTML5_ENTITY_NAMES:
+        if name[:end] in _HTML5_LEGACY_ENTITY_NAMES:
             return True
     return False
 
@@ -1119,6 +1127,13 @@ def plaintext_text(text):
     if "<" in s:
         s = s.replace("<", "&lt;")
     return s
+
+
+def plaintext_md_text(text):
+    """MD 純文字（標題／作者／標籤／正文行）plaintext 化：唔使 HTML 轉義，
+    連 < 都還原做原文（cofacts 實證「&lt;6000」；MD 平台唔會當佢標籤）。
+    只保留睇落似實體嘅 &，避免平台誤解碼。"""
+    return _plaintext_amp(html_mod.unescape(text or ""))
 
 
 def _plaintext_attr(raw):
@@ -1216,7 +1231,68 @@ def _dedupe_alt_and_captions(body):
         return mm.group(0)
 
     body = _CAPTION_PARA_RE.sub(_cap_repl, body)
-    return body
+
+    # alt 同文章入面 <em> 圖說逐字相同（rcichinese 實證 48 張）：文字已經可見，
+    # alt 屬性多餘；而且佢同時有單雙引號，焗住輸出 &quot;，raw feed 睇唔順
+    em_texts = set()
+    for em in re.finditer(r"<em>(.*?)</em>", body, re.S | re.I):
+        key = _alt_key(_text_of(em.group(1)))
+        if key:
+            em_texts.add(key)
+    # 同時含單雙引號嘅 alt 喺 HTML 屬性入面冇辦法完全唔轉義（rthken「"largest ever"」、
+    # sbschinese 實證）：改為可見圖說段落，alt 屬性剔走，正文 text 節點可以出裸引號
+    seen_both_quotes = set()
+
+    def _alt_text(am):
+        raw = am.group(1)
+        val = raw[1:-1] if raw[:1] in ("\"", "'") else raw
+        return " ".join(html_mod.unescape(val).split())
+
+    def _para_both_quote(mm):
+        block = mm.group(0)
+        if "<img" not in block:
+            return block
+        caps = []
+
+        def _img_clean(im):
+            tag = im.group(0)
+            am = _ALT_ATTR_RE.search(tag)
+            if not am:
+                return tag
+            text = _alt_text(am)
+            key = _alt_key(text)
+            if not key:
+                return tag
+            if key in em_texts:
+                return tag[: am.start()] + tag[am.end():]
+            if '"' in text and "'" in text:
+                caps.append(text)
+                return tag[: am.start()] + tag[am.end():]
+            return tag
+
+        block = _IMG_TAG_RE.sub(_img_clean, block)
+        for cap in caps:
+            key = _alt_key(cap)
+            if not key or key in seen_both_quotes:
+                continue
+            seen_both_quotes.add(key)
+            block += '\n<p align="center"><em>' + html_mod.escape(cap, quote=False) + "</em></p>"
+        return block
+
+    body = re.sub(r"<p\b[^>]*>.*?</p\s*>", _para_both_quote, body, flags=re.S | re.I)
+
+    # <p> 以外嘅圖：同 em 圖說重複就淨係剔 alt（唔亂插圖說位置）
+    def _img_outside_p(im):
+        tag = im.group(0)
+        am = _ALT_ATTR_RE.search(tag)
+        if not am:
+            return tag
+        text = _alt_text(am)
+        if _alt_key(text) in em_texts:
+            return tag[: am.start()] + tag[am.end():]
+        return tag
+
+    return _IMG_TAG_RE.sub(_img_outside_p, body)
 
 
 def clean_article_html(slug, html_text, drop_srcs=frozenset(), drop_texts=frozenset()):

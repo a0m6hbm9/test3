@@ -3939,3 +3939,62 @@ class ResidualBoilerplateTests(unittest.TestCase):
         self.assertIn("正文段落", out)
         self.assertIn(AD_DIVIDER, out)
         self.assertLess(out.index("正文段落"), out.index("瀏覽更多最新時事資訊"))
+
+
+class PlaintextEntityEdgeTests(unittest.TestCase):
+    def test_amp_query_lookalike_stays_bare(self):
+        try:
+            from feed_clean import plaintext_text
+        except Exception:
+            self.skipTest("feed_clean deps not installed")
+        # &lang= / &shortvideo= 唔係 legacy 實體（tdm 實證），保持裸 &
+        self.assertEqual(plaintext_text("?a=1&lang=zh-hant&shortvideo=1"), "?a=1&lang=zh-hant&shortvideo=1")
+        # 真係會構成 character reference 嘅先保留 &amp;
+        self.assertEqual(plaintext_text("&amp;copy; 2026"), "&amp;copy; 2026")
+
+    def test_both_quote_alt_becomes_caption(self):
+        try:
+            from feed_clean import clean_article_html
+        except Exception:
+            self.skipTest("feed_clean deps not installed")
+        body = ('<p>正文段落，講述新聞事件，內容足夠長。' + "字" * 30 + '</p>'
+                '<p align="center"><img alt="He said &quot;largest ever&quot; and it\'s done. Photo: Reuters" '
+                'src="https://e.com/a.jpg"></p>')
+        out = clean_article_html("rthken", body)
+        self.assertNotIn("&quot;", out)
+        self.assertNotIn("alt=", out)
+        self.assertIn('<em>He said "largest ever" and it\'s done. Photo: Reuters</em>', out)
+
+    def test_alt_equal_em_caption_dropped(self):
+        try:
+            from feed_clean import clean_article_html
+        except Exception:
+            self.skipTest("feed_clean deps not installed")
+        body = ('<p align="center"><img alt="圖片說明" src="https://e.com/b.jpg">'
+                '<em>圖片說明</em></p><p>正文段落，內容足夠長。</p>')
+        out = clean_article_html("rcichinese", body)
+        self.assertNotIn("alt=", out)
+        self.assertEqual(out.count("<em>圖片說明</em>"), 1)
+
+    def test_md_plain_line_lt_decoded(self):
+        try:
+            import clean_feeds
+        except Exception:
+            self.skipTest("clean_feeds import failed")
+        lines = ["### T", "", "&lt;6000 # 合", "", "正文內容，講述今日發生嘅新聞事件，長度足夠二十個字以上。"]
+        out = "\n".join(clean_feeds._clean_article_lines("cofacts", lines, frozenset()))
+        self.assertIn("<6000 # 合", out)
+        self.assertNotIn("&lt;6000", out)
+
+    def test_clean_feeds_md_both_quote_alt_dropped(self):
+        try:
+            import clean_feeds
+        except Exception:
+            self.skipTest("clean_feeds import failed")
+        lines = ["### T", "",
+                 '<div align="center"><img src="https://e.com/a.jpg" alt="He said &quot;largest ever&quot; and it\'s done."></div>', "",
+                 "正文內容，講述今日發生嘅新聞事件，長度足夠二十個字以上。"]
+        out = "\n".join(clean_feeds._clean_article_lines("rthken", lines, frozenset()))
+        self.assertNotIn("&quot;", out)
+        self.assertNotIn("alt=", out)
+        self.assertIn('<em>He said "largest ever" and it\'s done.</em>', out)

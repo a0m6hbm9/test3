@@ -18,6 +18,7 @@ from feed_clean import (  # noqa: E402
     atom_cdata_normalize,
     atomic_write_text,
     plaintext_html,
+    plaintext_md_text,
     CROSSDUP_MIN_COUNT,
     CROSSDUP_MIN_RATIO,
     CROSSDUP_SLUGS,
@@ -298,9 +299,34 @@ def _clean_article_lines(slug, lines, drop_srcs, drop_texts=frozenset()):
     # 用戶定版（2026-12-14）：頁尾署名行唔再保留，遷移時直接剔走（新生成器唔再 append）；
     # 廣告段喺正文 body 入面（AD_DIVIDER 之前）唔受影響，照保留
     tail = [l for l in tail if not ATTR_LINE_RE.match(l)]
-    # plaintext 化（用戶 2026-12-16 要求）：MD 行內嘅 &quot; &#x27; &amp; 同 URL query 還原原文，
-    # 只留 HTML 合法性必需嘅轉義
-    return [plaintext_html(l) for l in result + tail]
+    # plaintext 化（用戶 2026-12-16 要求）：MD 行內嘅 &quot; &#x27; &amp; 同 URL query 還原原文；
+    # HTML 圖行保留屬性轉義，純文字行連 < 都還原（cofacts「&lt;6000」實證）
+    _MD_IMG_LINE_RE = re.compile(
+        r'^<div align="center"><img\b[^>]*\balt="([^"]*)"[^>]*>(?:</div>)?(.*)$', re.I)
+
+    def _md_plain(line):
+        m = _MD_IMG_LINE_RE.match(line)
+        if m:
+            alt_text = " ".join(html_mod.unescape(m.group(1)).split())
+            rest = m.group(2)
+            em = re.search(r"<em>(.*?)</em>", rest, re.S)
+            em_text = " ".join(re.sub(r"<[^>]+>", "", em.group(1)).split()) if em else ""
+            key, em_key = html_mod.unescape(alt_text).casefold(), em_text.casefold()
+            # 只有「同時含單雙引號」先焗住要處理（屬性冇合法裸引號寫法）；
+            # 純粹 alt 同圖說相同就維持生成器格式（XML／MD 兩邊一致）
+            if key and '"' in alt_text and "'" in alt_text:
+                am = re.search(r'\s+alt="[^"]*"', line)
+                if am:
+                    line = line[: am.start()] + line[am.end():]
+                if key != em_key:
+                    line += ('<p align="center"><em>'
+                             + html_mod.escape(alt_text, quote=False) + "</em></p>")
+            return plaintext_html(line)
+        if re.match(r"^\s*<(?:div|p|img|br|hr|table|a|em|strong)\b", line, re.I) or "<img" in line.lower():
+            return plaintext_html(line)
+        return plaintext_md_text(line)
+
+    return [_md_plain(l) for l in result + tail]
 
 
 def _article_link(lines):
