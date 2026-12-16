@@ -896,7 +896,7 @@ OpenAI基金会生命科学与疾病治疗事务主管特雷费森说：“我�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6eb36614d0fb3983fd199a2863cf6b8a6d548638c3b6a2a3ac2b182e128057c2&q=75" alt="G20宣言未提俄乌与伊朗战事 巴西不满遗漏气候议题拒绝支持"></div><p align="center"><em>G20宣言未提俄乌与伊朗战事 巴西不满遗漏气候议题拒绝支持</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F57e66389aa12e8e1f2647edf0e418b76f33f0facd86f7812476193a28e4bffb0&q=75" alt="美国主场受冷落 G20领导人绕开特朗普"></div><p align="center"><em>美国主场受冷落 G20领导人绕开特朗普</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/57e66389aa12e8e1f2647edf0e418b76f33f0facd86f7812476193a28e4bffb0?w=1200&ssl=1&quality=75" alt="美国主场受冷落 G20领导人绕开特朗普"></div><p align="center"><em>美国主场受冷落 G20领导人绕开特朗普</em></p>
 
 10月间在中国深圳举办的亚太经合组织（APEC）领导人非正式会议期间，高市也曾主动要与当时是东道主身份的习近平交谈，现场画面显示习近平无表情。《朝日新闻》形容，三番四次接触，展现了首相“对对话持开放态度”。
 

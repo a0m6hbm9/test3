@@ -94,11 +94,65 @@
 
 他認為，這次事件中很多華人參與進來是一間好事，說明梁杰財的命運引起了大家的共鳴，希望能夠繼續和其他族裔聯手，共同面對和解決社區的困難。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fjensen-huang-temoingage-congres-etats-unis-26165.JPG&q=75" alt="黃仁勛。"></div><p align="center"><em>黃仁勛。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/gouvernement-federal-drapeau-canada-fonctionnaires.jpg?w=1200&ssl=1&quality=75" alt="加拿大國旗。"></div><p align="center"><em>加拿大國旗。</em></p>
 
 在2026年米蘭-科爾蒂納冬奧會（Milano-Cortina 2026 Games）上，加拿大代表團共收獲21枚獎牌，創下24年來的最低紀錄。
 
-部分城市的銷量跌幅更為顯著。與去年同期相比，蒙特利爾的房屋銷量下跌16.6%，卡爾加里下跌12.4%。
+
+---
+### 大型網絡攻擊危機日增，聯邦政府推出應急清單
+
+*2026-12-16 19:43*
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/gouvernement-federal-drapeau-canada-fonctionnaires.jpg?w=1200&ssl=1&quality=75" alt="加拿大國旗。"></div><p align="center"><em>加拿大國旗。</em></p>
+
+聯邦政府近日發布了應急清單，敦促民眾防范一旦失去網上付費、聯絡親友、獲取可靠資訊能力時的亂象。 照片：La Presse canadienne / Sean Kilpatrick
+
+聯邦政府近日發布了應急清單，敦促民眾防范一旦失去網上付費、聯絡親友、獲取可靠資訊能力時的亂象。
+
+照片：La Presse canadienne / Sean Kilpatrick
+
+隨著人工智能（AI）驅動的網絡攻擊日益頻繁，聯邦政府發布了旨在保護政府網絡和關鍵基礎設施的新版網絡行動計劃，并同步推出應急清單，敦促民眾防范一旦失去網上付費、聯絡親友、獲取可靠資訊能力時的亂象。
+
+應急清單幫助各家庭應對銀行、通信、公用事業及其他基本服務可能出現的中斷：
+
+就 應急現金 的金額是多少，財務專家指數字各人不同。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-premiere/16x9/finances-personnelles-faillites-billets-argent-budget-main-generique-tum-10-11-23.jpg?w=1200&ssl=1&quality=75" alt="手上拿著紙幣。"></div><p align="center"><em>手上拿著紙幣。</em></p>
+
+安大略省倫敦市科技分析師兼記者利維（Carmi Levy）表示，一般的經驗法則是確保手頭有足夠應對至少三天日常開支的能力。 照片：Radio-Canada / Jean-François Fortier
+
+安大略省倫敦市科技分析師兼記者利維（Carmi Levy）表示，一般的經驗法則是確保手頭有足夠應對至少三天日常開支的能力。
+
+照片：Radio-Canada / Jean-François Fortier
+
+安大略省倫敦市科技分析師兼記者利維（Carmi Levy）表示，一般的經驗法則是確保手頭有足夠應對至少三天日常開支的能力，直到管理個人財務的關鍵系統恢復正常，因此每人皆不盡相同。
+
+滑鐵盧大學（University of Waterloo）政治學教授亨斯特拉（Daniel Henstra）表示： 政府發布這項建議的原因，是因為政府沒有能力在第一時間迅速觸達每個人，因此三天是在外部援助到達前的最短自持時間。
+
+亨斯特拉建議在家里存放最高100元的現金以備不時之需： 即便我說的只是100元……但在生活成本高企的危機之中，這對部分家庭來說，與額外囤積食物都會有些吃力。
+
+更重要的建議是，務必確保這些現金都是小面額的。因為你得設想一下去本地商店買東西的場景：當時商家正試圖改用現金交易，他們手頭不會有太多現鈔來為你找零大面額紙幣。
+
+利維表示，最新的指引引發了廣泛擔憂，但如果這種擔憂能讓民眾變得更加謹慎、為這類突發狀況做好準備，這并不是一件壞事。
+
+除了實用指引外，政府還于周二發布計劃，旨在加強聯邦網絡防御、保護關鍵基礎設施、促進全國范圍內的協作，并幫助加拿大民眾提升應對數字服務中斷的能力。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/gary-anandasangaree-nathalie-provost.JPG?w=1200&ssl=1&quality=75" alt="公共安全部長阿南達桑加里（Gary Anandasangaree）。"></div>
+
+公共安全部長阿南達桑加里（Gary Anandasangaree）。 照片：La Presse canadienne / Adrian Wyld
+
+公共安全部長阿南達桑加里（Gary Anandasangaree）。
+
+照片：La Presse canadienne / Adrian Wyld
+
+公共安全部長阿南達桑加里（Gary Anandasangaree）周二介紹政府網絡防御計劃時表示： 我們今天要告訴加拿大民眾的是，這些威脅不僅針對加拿大，也正席卷世界許多其他地區。
+
+他補充說： 這些威脅正在不斷演變，且十分復雜。 他還指出，政府多年來一直在努力加強對此類威脅的防御。
+
+就在幾周前， 加拿大全球事務部的在線出口管制系統遭到入侵 ，約4600名個人和機構以及約12.5萬份文件受到影響。政府表示此次攻擊是其在聯邦系統中偵測到的更廣泛未經授權活動的一部分，這些入侵行為似乎是由使用 AI 輔助工具的惡意行為者所為。
+
+The Canadian Press et Sara Jabakhanji de CBC News. Adaptation en chinois par Donna Chan.
 
 
 ---
@@ -106,7 +160,7 @@
 
 *2026-12-16 16:12*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fjensen-huang-temoingage-congres-etats-unis-26165.JPG&q=75" alt="黃仁勛。"></div><p align="center"><em>黃仁勛。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/jensen-huang-temoingage-congres-etats-unis-26165.JPG?w=1200&ssl=1&quality=75" alt="黃仁勛。"></div><p align="center"><em>黃仁勛。</em></p>
 
 《紐約時報》（New York Times）援引熟悉黃仁勛作機密證詞的人士報道稱，黃仁勛承認曾與臺灣一名女子以及至少另外一名外籍女子發生過性關系。 照片：Reuters / Eric Lee
 
@@ -156,7 +210,7 @@ Thomson Reuters et Agence France-Presse, avec les informations de CBC News. adap
 
 *2026-12-16 15:29*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fair-canada-laguardia.JPG&q=75" alt="調查人員在檢查與地面車輛相撞的客機。"></div><p align="center"><em>調查人員在檢查與地面車輛相撞的客機。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/air-canada-laguardia.JPG?w=1200&ssl=1&quality=75" alt="調查人員在檢查與地面車輛相撞的客機。"></div><p align="center"><em>調查人員在檢查與地面車輛相撞的客機。</em></p>
 
 2026年3月23日，美國調查人員在紐約拉瓜迪亞機場（LaGuardia Airport）檢查與地面車輛相撞的加拿大航空快運（Air Canada Express）客機。 照片：Reuters / Shannon Stapleton
 
@@ -168,7 +222,7 @@ Thomson Reuters et Agence France-Presse, avec les informations de CBC News. adap
 
 今年三月在拉瓜迪亞機場發生的34年來首宗致命墜機事故，一班載有72名乘客和4名機組人員的加航班機，在 降落機場時撞上跑道上一輛消防車 。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fcamion-pompiers-accident-avion-air-canada-laguardia.jpg&q=75" alt="與飛機相撞的消防車。"></div><p align="center"><em>與飛機相撞的消防車。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/camion-pompiers-accident-avion-air-canada-laguardia.jpg?w=1200&ssl=1&quality=75" alt="與飛機相撞的消防車。"></div><p align="center"><em>與飛機相撞的消防車。</em></p>
 
 與飛機相撞的消防車，當時正前去救援另一架報告出現“異味”的客機。 照片：Getty Images / AFP / TIMOTHY A. CLARY
 
@@ -204,7 +258,7 @@ The Associated Press, adaptation en chinois par Donna Chan.
 
 *2026-12-15 22:15*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fassets%2F16x9%2Flula-carney-sheinbaum-reunion-g20-florida.JPG&q=75" alt="總理卡尼與巴西總統盧拉（Luiz Inácio Lula da Silva）聆聽墨西哥總統希恩鮑姆（Claudia Sheinbaum）發言。"></div><p align="center"><em>總理卡尼與巴西總統盧拉（Luiz Inácio Lula da Silva）聆聽墨西哥總統希恩鮑姆（Claudia Sheinbaum）發言。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/assets/16x9/lula-carney-sheinbaum-reunion-g20-florida.JPG?w=1200&ssl=1&quality=75" alt="總理卡尼與巴西總統盧拉（Luiz Inácio Lula da Silva）聆聽墨西哥總統希恩鮑姆（Claudia Sheinbaum）發言。"></div><p align="center"><em>總理卡尼與巴西總統盧拉（Luiz Inácio Lula da Silva）聆聽墨西哥總統希恩鮑姆（Claudia Sheinbaum）發言。</em></p>
 
 在佛羅里達州舉行的二十國集團（G20）峰會上，總理卡尼與巴西總統盧拉（Luiz Inácio Lula da Silva）在三方會晤時聆聽墨西哥總統希恩鮑姆（Claudia Sheinbaum）發言。 照片：The Canadian Press / Adrian Wyld
 
@@ -222,7 +276,7 @@ The Associated Press, adaptation en chinois par Donna Chan.
 
 在與巴西總統盧拉（Luiz Inácio Lula da Silva）舉行雙邊會晤時，卡尼表示與這位左翼總統在貿易、關鍵礦產、氣候變化和人權方面的合作，是他參加此次二十國集團（G20）峰會的 最大亮點 。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fassets%2F16x9%2Fmark-carney.JPG&q=75" alt="總理卡尼與巴西總統盧拉（Luiz Inácio Lula da Silva）。"></div><p align="center"><em>總理卡尼與巴西總統盧拉（Luiz Inácio Lula da Silva）。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/assets/16x9/mark-carney.JPG?w=1200&ssl=1&quality=75" alt="總理卡尼與巴西總統盧拉（Luiz Inácio Lula da Silva）。"></div><p align="center"><em>總理卡尼與巴西總統盧拉（Luiz Inácio Lula da Silva）。</em></p>
 
 總理卡尼與巴西總統盧拉（Luiz Inácio Lula da Silva）上月已曾在菲律賓馬尼拉舉行的東盟（ASEAN）峰會上會晤。 照片：The Canadian Press / Adrian Wyld
 
@@ -260,7 +314,7 @@ The Associated Press, adaptation en chinois par Donna Chan.
 
 在同一場合中，卡尼也含沙射影地提到了特朗普的貿易戰。在加美貿易關系岌岌可危之際，他列舉了加拿大近期與其他國家簽署的一系列貿易協定。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fg20-trump-statue-or.jpg&q=75" alt="一座總統特朗普的金色雕像。"></div><p align="center"><em>一座總統特朗普的金色雕像。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/g20-trump-statue-or.jpg?w=1200&ssl=1&quality=75" alt="一座總統特朗普的金色雕像。"></div><p align="center"><em>一座總統特朗普的金色雕像。</em></p>
 
 在二十國集團（G20）領導人峰會的舉行地點、佛羅里達州特朗普國家多拉爾度假村（Trump National Doral）園區內，矗立了一座總統特朗普的金色雕像。 照片：Getty Images / MANDEL NGAN
 
@@ -288,7 +342,7 @@ John Paul Tasker de CBC News et la Presse canadienne, adaptation en chinois par 
 
 *2026-12-15 18:42*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fgalen-weston-investissement-sport-canadien-excellence.JPG&q=75" alt="韋斯頓家族的 George Weston Limited 董事長韋斯頓（Galen Weston）。"></div>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/galen-weston-investissement-sport-canadien-excellence.JPG?w=1200&ssl=1&quality=75" alt="韋斯頓家族的 George Weston Limited 董事長韋斯頓（Galen Weston）。"></div>
 
 韋斯頓家族的 George Weston Limited 董事長韋斯頓（Galen Weston）。 照片：La Presse canadienne / Sammy Kogan
 
@@ -302,7 +356,7 @@ John Paul Tasker de CBC News et la Presse canadienne, adaptation en chinois par 
 
 韋斯頓家族的上司公司 George Weston Limited 的業務包括零售業巨頭 Loblaw Companies Limited及房地產投資信托基金 。公司董事長韋斯頓（Galen Weston）此前已宣布，會以十億元 振興加拿大 ，今次是該承諾的其中一部分。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2Fjeux-olympiques%2F16x9%2Ffaits-saillants-medailles-canada-olympiqes.jpg&q=75" alt="奧爾德姆（Megan Oldham）奪得個人首枚奧運金牌。"></div><p align="center"><em>奧爾德姆（Megan Oldham）奪得個人首枚奧運金牌。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/jeux-olympiques/16x9/faits-saillants-medailles-canada-olympiqes.jpg?w=1200&ssl=1&quality=75" alt="奧爾德姆（Megan Oldham）奪得個人首枚奧運金牌。"></div><p align="center"><em>奧爾德姆（Megan Oldham）奪得個人首枚奧運金牌。</em></p>
 
 今年二月，奧爾德姆（Megan Oldham）在米蘭-科爾蒂納（Milan-Cortina）冬奧會自由式滑雪大跳臺項目中奪得個人首枚奧運金牌。 照片：Getty Images / Hannah Peters
 
@@ -312,7 +366,7 @@ John Paul Tasker de CBC News et la Presse canadienne, adaptation en chinois par 
 
 Loblaw 旗下的零售店在全國共有逾2400家店舖，包括雜貨店 Loblaws、No Frills、 Real Canadian Superstore、大統華、Maxi；以及藥房Shoppers Drug Mart、Wellwise 及 Specialty Health Network等。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Floblaw-magasin-epicerie-alimentation-supermarche.jpg&q=75" alt="Loblaws雜貨店 。"></div><p align="center"><em>Loblaws雜貨店 。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/loblaw-magasin-epicerie-alimentation-supermarche.jpg?w=1200&ssl=1&quality=75" alt="Loblaws雜貨店 。"></div><p align="center"><em>Loblaws雜貨店 。</em></p>
 
 Loblaws及其名下零售店之多，在加拿大為人所知。 照片：Reuters / Chris Wattie
 
@@ -332,7 +386,7 @@ Loblaws及其名下零售店之多，在加拿大為人所知。
 
 兩屆奧運會大道速滑冠軍布隆丹（Ivanie Blondin）欣喜地表示： 像這樣的投資對加拿大體育的未來至關重要，有助于確保下一代運動員獲得實現夢想所需的支持和資源。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2Fjeux-olympiques%2F16x9%2Fivanie-blondin-patinage-vitesse-longue-piste.jpg&q=75" alt="加拿大速滑運動員布隆丹（Ivanie Blondin）。"></div>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/jeux-olympiques/16x9/ivanie-blondin-patinage-vitesse-longue-piste.jpg?w=1200&ssl=1&quality=75" alt="加拿大速滑運動員布隆丹（Ivanie Blondin）。"></div>
 
 加拿大速滑運動員布隆丹（Ivanie Blondin）。 照片：Getty Images / AFP/DANIEL MUNOZ
 
@@ -356,7 +410,7 @@ Radio-Canada sport et CBC Sports, adaptation en chinois par Donna Chan.
 
 *2026-12-15 17:02*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fimmobilier-construction-saskatchewan.jpg&q=75" alt="一處建筑工地。"></div><p align="center"><em>一處建筑工地。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/immobilier-construction-saskatchewan.jpg?w=1200&ssl=1&quality=75" alt="一處建筑工地。"></div><p align="center"><em>一處建筑工地。</em></p>
 
 加拿大房地產協會表示，由于加拿大央行加息，令潛在買家保持觀望，11月加拿大房屋銷售出現下滑。 照片：Radio-Canada / Édith Boisvert
 
@@ -374,7 +428,7 @@ Radio-Canada sport et CBC Sports, adaptation en chinois par Donna Chan.
 
 衡量平均房價的全國綜合房價指數在11月也有所回落。11月平均房價同比下跌2.9%，較2022年初房地產市場火熱時期低了約20%。卡思卡特預計，明年大多數市場的房價將繼續走低。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-premiere%2F16x9%2Fip-leve-tot-maison-a-vendre-pancarte-montreal.jpg&q=75" alt="蒙特利爾房屋放售。"></div><p align="center"><em>蒙特利爾房屋放售。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-premiere/16x9/ip-leve-tot-maison-a-vendre-pancarte-montreal.jpg?w=1200&ssl=1&quality=75" alt="蒙特利爾房屋放售。"></div><p align="center"><em>蒙特利爾房屋放售。</em></p>
 
 與去年同期相比，蒙特利爾的房屋銷量下跌16.6%。 照片：Radio-Canada / Ivanoh Demers
 
@@ -391,78 +445,6 @@ Radio-Canada sport et CBC Sports, adaptation en chinois par Donna Chan.
 展望未來，卡思卡特認為，央行暫停加息的可能性，或會促使部分觀望中的潛在買家重新入市。由于油價下跌，11月通脹大幅降溫，經濟學家認為央行因此也沒有了繼續加息的理由。
 
 Abby Hughes de CBC News, adaptation en chinois par Donna Chan.
-
-
----
-### 多名元首G20峰會上向普京施壓
-
-*2026-12-14 22:40*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Frussian-president-vladimir-putin-55970.png&q=75" alt="俄羅斯總統普京通過視頻連線發表講話。"></div><p align="center"><em>俄羅斯總統普京通過視頻連線發表講話。</em></p>
-
-在特朗普國家多拉爾邁阿密高爾夫俱樂部（Trump National Doral Miami）舉行的二十國集團（G20）峰會中，俄羅斯總統普京通過視頻連線向各國領導人在開幕式發表講話。 照片：(Yves Herman/Reuters)
-
-在特朗普國家多拉爾邁阿密高爾夫俱樂部（Trump National Doral Miami）舉行的二十國集團（G20）峰會中，俄羅斯總統普京通過視頻連線向各國領導人在開幕式發表講話。
-
-照片：(Yves Herman/Reuters)
-
-在美國佛羅里達州多拉爾（Doral）高爾夫俱樂部舉行的二十國集團峰會開幕式上，俄羅斯總統普京透過視頻向與會多國領導人表示，俄羅斯對烏克蘭發動的戰爭“并非入侵”。
-
-普京的回應出現在首先發言的英國首相貝安德 （亦稱伯納姆，Andy Burnham）之后。貝安德表示： 只有一個人能夠立即結束流血沖突并實現永久停火，那就是普京總統。
-
-俄羅斯總統普京回應時，援引了《聯合國憲章》第一條，稱： 這不是俄羅斯軍隊入侵烏克蘭，而是出于尊重各民族行使自決權這合法權利的需要 ，暗示莫斯科希望 解放 的烏克蘭俄語群體。
-
-作為東道主，美國總統特朗普簡要談及俄烏戰爭不斷攀升的死亡人數，并提及三項短期停火協議，涵蓋圣誕節、新年以及東正教圣誕節。
-
-特朗普表示看到雙方 試圖達成和平協議的跡象 。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Ftrump-g20.jpg&q=75" alt="特朗普國家多拉爾邁阿密高爾夫俱樂部（Trump National Doral Miami）。"></div><p align="center"><em>特朗普國家多拉爾邁阿密高爾夫俱樂部（Trump National Doral Miami）。</em></p>
-
-2026年二十國集團（G20）領導人峰會在特朗普國家多拉爾邁阿密高爾夫俱樂部（Trump National Doral Miami）舉行。 照片：Getty Images / Joe Raedle
-
-2026年二十國集團（G20）領導人峰會在特朗普國家多拉爾邁阿密高爾夫俱樂部（Trump National Doral Miami）舉行。
-
-照片：Getty Images / Joe Raedle
-
-盡管特朗普邀請了包括卡塔爾、哈薩克斯坦和尼日利亞等16個非G20成員國出席峰會，卻未有邀請烏克蘭總統澤連斯基。
-
-至于俄羅斯總統普京就婉拒親自出席，改派外交部長拉夫羅夫（Sergey Lavrov）代表出席。
-
-總理卡尼及多位歐洲領導人，則明確譴責普京的戰爭行徑。
-
-總理卡尼直接向俄羅斯總統發聲： 請允許我直接向剛剛援引第一條的普京總統說幾句。既然你想援引《聯合國憲章》，那我們不妨看看第二條：該條款規定所有會員國，尤其是安理會常任理事國，必須優先以和平方式解決爭端，并尊重其他國家的領土完整和政治獨立。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fvladimir-poutine-mark-carney-g20-doral-videoconference.jpg&q=75" alt="加拿大總理卡尼等與會領導人在場聆聽俄羅斯總統普京的講話。"></div>
-
-加拿大總理卡尼等與會領導人在場聆聽俄羅斯總統普京的講話。 照片：Getty Images / Anna Moneymaker
-
-加拿大總理卡尼等與會領導人在場聆聽俄羅斯總統普京的講話。
-
-照片：Getty Images / Anna Moneymaker
-
-德國總理默茨（Friedrich Merz）則直接質問拉夫羅夫： 既然你在這里，拉夫羅夫先生，我只想問您一個問題：為了這場戰爭，為了這場毫無理智的戰爭，你們還準備犧牲多少俄羅斯士兵？
-
-意大利總理斥入侵行為嚴重打擊全球經濟及和平
-
-意大利總理梅洛尼（Giorgia Meloni）指責俄羅斯近年來對全球增長與和平造成了 最沉重的打擊 ，她多次強調俄羅斯的入侵行徑，并重申支持烏克蘭。
-
-她嚴厲指出： 這場入侵不僅散播了死亡與毀滅，還推高了能源價格、加劇了通貨膨脹，并威脅到全球一半人口的糧食供應。莫斯科能夠為全球增長與和平作出的最大貢獻，就是結束這場戰爭。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fg20-dirigeants-miami-photo-groupe.JPG&q=75" alt="美國總統特朗普在邁阿密與二十國集團（G20）峰會與會者合影留念。"></div>
-
-美國總統特朗普在邁阿密與二十國集團（G20）峰會與會者合影留念。 照片：Reuters / Jonathan Ernst
-
-美國總統特朗普在邁阿密與二十國集團（G20）峰會與會者合影留念。
-
-照片：Reuters / Jonathan Ernst
-
-普京在聲明中列出了實現和平的前提條件，包括他所謂的 確認烏克蘭領導層及其憲法法院的合法性 。
-
-美國智庫大西洋理事會（Atlantic Council）加拿大籍高級研究員博丘爾基夫（Michael Bociurkiw）表示，普京的言論表明，他正在加倍推進入侵行動： 普京已經非常明確地表明，除非烏克蘭舉行選舉，否則他不會結束這場戰爭、戰爭罪行以及大規模殺戮。
-
-不過，博丘爾基夫認為普京對俄羅斯經濟慘淡現狀了解，加上特朗普的共和黨在中期選舉失利后渴望取得重大外交政策勝利，這兩大因素疊加在一起，為結束戰爭創造了強有力的動因。
-
-Mike Crawley de CBC News et Sophie-Hélène Lebeuf de Radio-Canada. Adaptation en chinois par Donna Chan.
 
 
 ---
@@ -605,8 +587,6 @@ Same：我自己是過來人，想對新移民朋友說，在加拿大累積信�
 加拿大首都渥太華的議會山莊。 照片：FB/Rechie Valdez
 
 加拿大議員是如何被選舉出來的？誰可以成為候選人？誰有權投票？各政黨的經費從哪里來？瀏覽一下這些問題的答案，將有助于您理解加拿大的政治生活。
-
-在2026年米蘭-科爾蒂納冬奧會（Milano-Cortina 2026 Games）上，加拿大代表團共收獲21枚獎牌，創下24年來的最低紀錄。
 
 
 ---
@@ -919,8 +899,6 @@ Le président Donald Trump s'adresse aux journalistes avant de monter à bord d'
 伊朗發生因通貨膨脹經濟惡化而引發的民眾抗議，已造成6人死亡。
 
 伊朗經濟困境引發的示威活動周四蔓延至邊遠省份，當局稱，至少有六人喪生，這是此次示威活動首次出現死亡事件。
-
-在2026年米蘭-科爾蒂納冬奧會（Milano-Cortina 2026 Games）上，加拿大代表團共收獲21枚獎牌，創下24年來的最低紀錄。
 
 
 ---
@@ -2290,8 +2268,6 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 米歇爾.朱諾-卡蘇亞曾經在九零年代擔任加拿大安全情報機構（CSIS）的亞太區主任，研究中國在加拿大的影響力超過三十年。
 
-政府表示，如今各項服務之間的關聯性越來越強，這意味著其中一項服務的中斷可能會波及其他領域，包括通信、銀行、醫療保健、交通、電力以及信息獲取等。
-
 
 ---
 ### 俄羅斯入侵烏克蘭
@@ -2702,8 +2678,6 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 這筆資金將被用于建立新的移民途徑，加快申請處理，并在新移民抵達加拿大后提供支持。
 
-政府表示，如今各項服務之間的關聯性越來越強，這意味著其中一項服務的中斷可能會波及其他領域，包括通信、銀行、醫療保健、交通、電力以及信息獲取等。
-
 
 ---
 ### 以哈戰事
@@ -3090,8 +3064,6 @@ Le navire Concience (Photo d'archives)
 
 黎巴嫩發生傳呼機同時爆炸，造成12人死，近3000人傷的事件。傳呼機品牌、臺灣金阿波羅公司的負責人指，該型號是由總部位于匈牙利布達佩斯的BAC Consulting公司制造。
 
-在2026年米蘭-科爾蒂納冬奧會（Milano-Cortina 2026 Games）上，加拿大代表團共收獲21枚獎牌，創下24年來的最低紀錄。
-
 
 ---
 ### 【報道】蒙特利爾華裔聲援梁杰財大游行：人人都有安全回家的權利
@@ -3177,8 +3149,6 @@ Camille Lee表示，少數族裔所面臨的結構性歧視和社會困境，并
 集會人群中的Nancy告訴加廣記者，自己感到非常悲哀，所以，今天是為Jacky而來。
 
 Camille Lee最后表示，她更希望大家在游行結束之后，能夠重新投入自己的學習、工作和生活。作為少數族裔，我們既有為社會作出貢獻的責任，也有獲得平等、尊嚴與安全的權利。這些權利并不取決于我們的學歷、職業或社會地位。
-
-在2026年米蘭-科爾蒂納冬奧會（Milano-Cortina 2026 Games）上，加拿大代表團共收獲21枚獎牌，創下24年來的最低紀錄。
 
 
 ---
@@ -3268,8 +3238,6 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 
 照片：Radio-Canada / WeChat
 
-在2026年米蘭-科爾蒂納冬奧會（Milano-Cortina 2026 Games）上，加拿大代表團共收獲21枚獎牌，創下24年來的最低紀錄。
-
 
 ---
 ### 【報道】經濟下行，加拿大藝術家如何面對沖擊？
@@ -3345,8 +3313,6 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 而龍燧洋淡然地說，作為藝術家個人，其實沒有什么其他辦法，很多藝術家也兼做其他職業謀生，包括他自己。
 
 他希望，未來五年，自己的畫廊可以保持 小而精 的狀態，不盲目擴張，繼續踏實做有意義的展覽。
-
-在2026年米蘭-科爾蒂納冬奧會（Milano-Cortina 2026 Games）上，加拿大代表團共收獲21枚獎牌，創下24年來的最低紀錄。
 
 
 ---
@@ -3470,8 +3436,6 @@ Guillaume Côté是 Ensemble pour les sans-abris 組織的發起人，過去三�
 
 卡加利： 卡城華人社區服務中心 Diversecities （新窗口）
 
-在2026年米蘭-科爾蒂納冬奧會（Milano-Cortina 2026 Games）上，加拿大代表團共收獲21枚獎牌，創下24年來的最低紀錄。
-
 
 ---
 ### 【評論】傳染病學家王培忠：對錯誤及虛假信息要始終保持警惕
@@ -3561,8 +3525,6 @@ Dr. Yoo表示，二十年前，人們對健康有任何疑問，會去咨詢醫�
 他表示，今年，北美華人健康中心得到了加拿大公共衛生署和約克郡的支持，繼續就華裔老人健康狀況等做出調查和建議。
 
 不過，我們沒有政府固定的資助，需要不斷就具體項目進行申請，希望為社區健康做更多的事情。
-
-在2026年米蘭-科爾蒂納冬奧會（Milano-Cortina 2026 Games）上，加拿大代表團共收獲21枚獎牌，創下24年來的最低紀錄。
 
 
 ---
@@ -4258,8 +4220,6 @@ Ariane Fournier de Radio-Canada, adaptation en chinois par Donna Chan.
 
 他說，只要我們能繼續抗爭，我們絕對會堅持下去。
 
-政府表示，如今各項服務之間的關聯性越來越強，這意味著其中一項服務的中斷可能會波及其他領域，包括通信、銀行、醫療保健、交通、電力以及信息獲取等。
-
 
 ---
 ### 美國中期選舉中，原住民女性創造歷史
@@ -4594,77 +4554,77 @@ Des ambulances ont été dépêchées sur le lieu de l'accident à Tsawwassen Mi
 
 一份聲明指出，警員已抵達現場，正在調查。警方將其定性為 醫療相關事件 的事故，同時呼吁公眾避開該區域。
 
-在2026年米蘭-科爾蒂納冬奧會（Milano-Cortina 2026 Games）上，加拿大代表團共收獲21枚獎牌，創下24年來的最低紀錄。
-
 
 ---
-### 美起訴書指控中國商人助Megaspeed購英偉達芯片
+### 多名元首G20峰會上向普京施壓
 
-*2026-12-08 23:09*
+*2026-12-14 22:40*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fnvidia-jensen-huang-entreprise-scandale-ia.JPG&q=75" alt="英偉達（Nvidia）芯片"></div><p align="center"><em>英偉達（Nvidia）芯片</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/russian-president-vladimir-putin-55970.png?w=1200&ssl=1&quality=75" alt="俄羅斯總統普京通過視頻連線發表講話。"></div><p align="center"><em>俄羅斯總統普京通過視頻連線發表講話。</em></p>
 
-美國司法部的起訴書中，英偉達（Nvidia）是受害目標。但國會議員預計仍將繼續向黃仁勛施壓，質詢其公司是否有盡力防止中國獲取尖端芯片。 照片：Reuters / Dado Ruvic
+在特朗普國家多拉爾邁阿密高爾夫俱樂部（Trump National Doral Miami）舉行的二十國集團（G20）峰會中，俄羅斯總統普京通過視頻連線向各國領導人在開幕式發表講話。 照片：(Yves Herman/Reuters)
 
-美國司法部的起訴書中，英偉達（Nvidia）是受害目標。但國會議員預計仍將繼續向黃仁勛施壓，質詢其公司是否有盡力防止中國獲取尖端芯片。
+在特朗普國家多拉爾邁阿密高爾夫俱樂部（Trump National Doral Miami）舉行的二十國集團（G20）峰會中，俄羅斯總統普京通過視頻連線向各國領導人在開幕式發表講話。
 
-照片：Reuters / Dado Ruvic
+照片：(Yves Herman/Reuters)
 
-美國司法部周二公開起訴書，指控一名代表Megaspeed行事的中國商人，與他人合謀將總值逾25億美元、裝有英偉達（Nvidia，亦稱輝達）人工智能芯片的計算機服務器走私至中國。
+在美國佛羅里達州多拉爾（Doral）高爾夫俱樂部舉行的二十國集團峰會開幕式上，俄羅斯總統普京透過視頻向與會多國領導人表示，俄羅斯對烏克蘭發動的戰爭“并非入侵”。
 
-這份更新后的起訴書，是特朗普政府迄今為止對新加坡云計算公司Megaspeed最明確的指控。
+普京的回應出現在首先發言的英國首相貝安德 （亦稱伯納姆，Andy Burnham）之后。貝安德表示： 只有一個人能夠立即結束流血沖突并實現永久停火，那就是普京總統。
 
-但這份起訴書未有直接提及與黃仁勛發展婚外情的 Megaspeed前高層黃樂 。
+俄羅斯總統普京回應時，援引了《聯合國憲章》第一條，稱： 這不是俄羅斯軍隊入侵烏克蘭，而是出于尊重各民族行使自決權這合法權利的需要 ，暗示莫斯科希望 解放 的烏克蘭俄語群體。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fmegaspeed-singapour-scandale-nvidia.jpg&q=75" alt="新加坡云計算公司Megaspeed。"></div><p align="center"><em>新加坡云計算公司Megaspeed。</em></p>
+作為東道主，美國總統特朗普簡要談及俄烏戰爭不斷攀升的死亡人數，并提及三項短期停火協議，涵蓋圣誕節、新年以及東正教圣誕節。
 
-檢方正就涉嫌違反出口管制法規一事對新加坡云計算公司Megaspeed展開刑事調查。 照片：AFP / TARYN NG
+特朗普表示看到雙方 試圖達成和平協議的跡象 。
 
-檢方正就涉嫌違反出口管制法規一事對新加坡云計算公司Megaspeed展開刑事調查。
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/trump-g20.jpg?w=1200&ssl=1&quality=75" alt="特朗普國家多拉爾邁阿密高爾夫俱樂部（Trump National Doral Miami）。"></div><p align="center"><em>特朗普國家多拉爾邁阿密高爾夫俱樂部（Trump National Doral Miami）。</em></p>
 
-自上月黃仁勛與疑為中國間諜的黃樂的婚外情曝光、并因此辭去首席執行官一職以來，本案成為首起涉及英偉達的芯片非法轉運起訴案。惟英偉達董事會于不到兩周后恢復了黃仁勛的職務。
+2026年二十國集團（G20）領導人峰會在特朗普國家多拉爾邁阿密高爾夫俱樂部（Trump National Doral Miami）舉行。 照片：Getty Images / Joe Raedle
 
-檢方正就涉嫌違反出口管制法規一事對Megaspeed展開刑事調查。
+2026年二十國集團（G20）領導人峰會在特朗普國家多拉爾邁阿密高爾夫俱樂部（Trump National Doral Miami）舉行。
 
-美國司法部長布蘭奇（Todd Blanche）周日在電視采訪中表示，司法部沒有任何證據表明黃仁勛違法。
+照片：Getty Images / Joe Raedle
 
-英偉達在起訴書中是受害目標。盡管如此， 國會議員預計仍將繼續向黃仁勛施壓 ，質詢其公司是否有盡力防止中國獲取尖端芯片。
+盡管特朗普邀請了包括卡塔爾、哈薩克斯坦和尼日利亞等16個非G20成員國出席峰會，卻未有邀請烏克蘭總統澤連斯基。
 
-美國司法部的起訴書，把Megaspeed定性為一家 表面上提供合法云計算服務，實則協助將英偉達技術走私 至中國公司。
+至于俄羅斯總統普京就婉拒親自出席，改派外交部長拉夫羅夫（Sergey Lavrov）代表出席。
 
-起訴書指控中國一家與Megaspeed及中國軍方有關聯的電子公司，稱該公司的首席執行官兼東主邵樹偉（譯自Shao Shuwei Sam）與Megaspeed合作，隱瞞買家身份，并為Megaspeed采購計算機服務器提供資金，并協調將服務器運往中國。
+總理卡尼及多位歐洲領導人，則明確譴責普京的戰爭行徑。
 
-與邵一同被起訴的，還有廖益賢（譯自Liaw Yih-Shyan Wally ）和張瑞滄（譯自Chang Ruei-Tsang Steven ）。兩人均曾任職于加州AI服務器制造商美超微電腦（Super Micro Computer Inc.）。
+總理卡尼直接向俄羅斯總統發聲： 請允許我直接向剛剛援引第一條的普京總統說幾句。既然你想援引《聯合國憲章》，那我們不妨看看第二條：該條款規定所有會員國，尤其是安理會常任理事國，必須優先以和平方式解決爭端，并尊重其他國家的領土完整和政治獨立。
 
-臺灣籍的張瑞滄目前仍在逃，廖義賢則否認控罪。
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/vladimir-poutine-mark-carney-g20-doral-videoconference.jpg?w=1200&ssl=1&quality=75" alt="加拿大總理卡尼等與會領導人在場聆聽俄羅斯總統普京的講話。"></div>
 
-另一名被起訴的承包商孫庭偉（譯自 Sun Ting-Wei Willy）已于十月在紐約市聯邦法院認罪。
+加拿大總理卡尼等與會領導人在場聆聽俄羅斯總統普京的講話。 照片：Getty Images / Anna Moneymaker
 
-盡管起訴書未提及黃樂，也未指控她存在任何不當行為，但文中多次提到一位 東主一號 （Owner-1），描述與她相符。
+加拿大總理卡尼等與會領導人在場聆聽俄羅斯總統普京的講話。
 
-起訴書稱，2025年4月，廖益賢給邵樹偉發短信說： 我想要一張美女老板的照片！
+照片：Getty Images / Anna Moneymaker
 
-起訴書指出，邵樹偉隨后回復了一張合影，廖益賢回復道： 哇……這就是Megaspeed美女老板的家嗎？ 邵樹偉回答： 嗯哼。
+德國總理默茨（Friedrich Merz）則直接質問拉夫羅夫： 既然你在這里，拉夫羅夫先生，我只想問您一個問題：為了這場戰爭，為了這場毫無理智的戰爭，你們還準備犧牲多少俄羅斯士兵？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fjensen-huang-alice-taipei-taiwan-nvidia.JPG&q=75" alt="英偉達（Nvidia，亦稱輝達）首席執行官黃仁勛與Megaspeed前高管黃樂"></div><p align="center"><em>英偉達（Nvidia，亦稱輝達）首席執行官黃仁勛與Megaspeed前高管黃樂</em></p>
+意大利總理斥入侵行為嚴重打擊全球經濟及和平
 
-英偉達（Nvidia，亦稱輝達）首席執行官黃仁勛在參議院聽證會作證期間，并未否認與Megaspeed前高管黃樂存在性關系，但他在宣誓后稱“我們并沒有墮入愛河”。 照片：Reuters / Ann Wang
+意大利總理梅洛尼（Giorgia Meloni）指責俄羅斯近年來對全球增長與和平造成了 最沉重的打擊 ，她多次強調俄羅斯的入侵行徑，并重申支持烏克蘭。
 
-英偉達（Nvidia，亦稱輝達）首席執行官黃仁勛在參議院聽證會作證期間，并未否認與Megaspeed前高管黃樂存在性關系，但他在宣誓后稱“我們并沒有墮入愛河”。
+她嚴厲指出： 這場入侵不僅散播了死亡與毀滅，還推高了能源價格、加劇了通貨膨脹，并威脅到全球一半人口的糧食供應。莫斯科能夠為全球增長與和平作出的最大貢獻，就是結束這場戰爭。
 
-照片：Reuters / Ann Wang
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/g20-dirigeants-miami-photo-groupe.JPG?w=1200&ssl=1&quality=75" alt="美國總統特朗普在邁阿密與二十國集團（G20）峰會與會者合影留念。"></div>
 
-幾個月后，廖益賢向邵樹偉發送了《紐約時報》2025年10月一篇關于黃樂的文章截圖，標題為：《神秘首席執行官與數十億美元銷售額：中國是否正在購買被禁的英偉達芯片？》
+美國總統特朗普在邁阿密與二十國集團（G20）峰會與會者合影留念。 照片：Reuters / Jonathan Ernst
 
-該報道描述了黃仁勛與黃樂之間的密切關系，并詳細介紹了美國官員如何開始調查Megaspeed是否正在協助中國企業獲取英偉達芯片。邵樹偉對此回復了一個哭泣的表情符號。
+美國總統特朗普在邁阿密與二十國集團（G20）峰會與會者合影留念。
 
-美國商務部于2024年就Megaspeed展開調查，公司在2025年6月被列入禁售名單。
+照片：Reuters / Jonathan Ernst
 
-Megaspeed稱公司是 合法合規經營業務 ，正在進行內部調查。又稱黃樂已于去年離職。
+普京在聲明中列出了實現和平的前提條件，包括他所謂的 確認烏克蘭領導層及其憲法法院的合法性 。
 
-中國方面否認曾企圖拉攏或設局陷害黃仁勛，稱 所謂中國間諜的指控毫無根據 ， 完全是對中國的抹黑 。
+美國智庫大西洋理事會（Atlantic Council）加拿大籍高級研究員博丘爾基夫（Michael Bociurkiw）表示，普京的言論表明，他正在加倍推進入侵行動： 普京已經非常明確地表明，除非烏克蘭舉行選舉，否則他不會結束這場戰爭、戰爭罪行以及大規模殺戮。
 
-The Associated Press, adaptation en chinois par Donna Chan.
+不過，博丘爾基夫認為普京對俄羅斯經濟慘淡現狀了解，加上特朗普的共和黨在中期選舉失利后渴望取得重大外交政策勝利，這兩大因素疊加在一起，為結束戰爭創造了強有力的動因。
+
+Mike Crawley de CBC News et Sophie-Hélène Lebeuf de Radio-Canada. Adaptation en chinois par Donna Chan.
 
 
 ---
@@ -5188,8 +5148,6 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 
 照片：Radio Canada International / Samir Bendjafer
 
-政府表示，如今各項服務之間的關聯性越來越強，這意味著其中一項服務的中斷可能會波及其他領域，包括通信、銀行、醫療保健、交通、電力以及信息獲取等。
-
 
 ---
 ### 【評論】臺北市長選舉吸睛堪比總統大選，專家：鹿死誰手難以預料
@@ -5280,8 +5238,6 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 
 照片：Reuters / Ann Wang
 
-在2026年米蘭-科爾蒂納冬奧會（Milano-Cortina 2026 Games）上，加拿大代表團共收獲21枚獎牌，創下24年來的最低紀錄。
-
 
 ---
 ### 【評論】特朗普親自施壓，黃仁勛復職，對中國AI發展是利好消息？
@@ -5369,8 +5325,6 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 夏明教授認為，希望華裔在社交媒體上留意一下，是否有人刻意帶風向，動用水軍把一個國家安全，全球AI競爭的嚴肅問題，變成一個私人道德，甚至歸咎于種族的討論。
 
 他最后表示，我希望人們能看清這件事情的本質，我們移居美國，做為新移民，該如何理解這個國家，該如何以美國利益為核心，而不要讓一些舊有的觀點來傷害破壞這個國家的法律體系。
-
-政府表示，如今各項服務之間的關聯性越來越強，這意味著其中一項服務的中斷可能會波及其他領域，包括通信、銀行、醫療保健、交通、電力以及信息獲取等。
 
 
 ---
@@ -5484,8 +5438,6 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 2026年夏季的移民沙龍（SIIQ）活動上，新移民可以在這里找到與法語學習、工作機會、移民程序、社會服務、以及魁省其他地區等不同的信息。
 
-政府表示，如今各項服務之間的關聯性越來越強，這意味著其中一項服務的中斷可能會波及其他領域，包括通信、銀行、醫療保健、交通、電力以及信息獲取等。
-
 
 ---
 ### 【評論】加拿大正試圖在美中之間尋找平衡，成效如何？
@@ -5579,8 +5531,6 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 加拿大第三季度對華出口，2026年（紅色）與2025年（灰色）對比，從上至下：菜籽粕、油菜籽、干豌豆、牛肉、以及龍蝦。
 
 照片：Radio-Canada / Statistics Canada/CBC
-
-在2026年米蘭-科爾蒂納冬奧會（Milano-Cortina 2026 Games）上，加拿大代表團共收獲21枚獎牌，創下24年來的最低紀錄。
 
 
 ---
@@ -5818,8 +5768,6 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 加廣感謝杰森.肯尼接收采訪，作為與平反華裔人頭稅的整個過程最為密切的政府官員代表，與我們共同回顧那段對華裔來說非常重要的歷史。
 
-政府表示，如今各項服務之間的關聯性越來越強，這意味著其中一項服務的中斷可能會波及其他領域，包括通信、銀行、醫療保健、交通、電力以及信息獲取等。
-
 
 ---
 ### 【專訪】葉銘恒進入加拿大歐洲歌唱大賽選拔終選名單：我有信心
@@ -5902,8 +5850,6 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 來自溫哥華的華裔-烏克蘭/波蘭混血歌手葉銘恒（Tayler Shaw）。
 
-在2026年米蘭-科爾蒂納冬奧會（Milano-Cortina 2026 Games）上，加拿大代表團共收獲21枚獎牌，創下24年來的最低紀錄。
-
 
 ---
 ### 【專訪】石油業高管老牛：艾伯塔公投看“傳統能源業輝煌不再”
@@ -5985,8 +5931,6 @@ Steven Neu （網名：老牛）是艾省卡爾加里某石油公司付總裁，
 2008年，老牛出版作品《印第安悲歌》（本人提供） 照片：Radio-Canada
 
 2008年，老牛出版作品《印第安悲歌》（本人提供）
-
-政府表示，如今各項服務之間的關聯性越來越強，這意味著其中一項服務的中斷可能會波及其他領域，包括通信、銀行、醫療保健、交通、電力以及信息獲取等。
 
 
 ---
@@ -6110,8 +6054,6 @@ CBC的報道稱，總理卡尼表示，他對憲法改革持開放態度。
 
 照片：Radio-Canada / 本人提供
 
-在2026年米蘭-科爾蒂納冬奧會（Milano-Cortina 2026 Games）上，加拿大代表團共收獲21枚獎牌，創下24年來的最低紀錄。
-
 
 ---
 ### 【報道】香港失明人士陸耀輝獲安省律師資格：為人權努力，回饋加拿大
@@ -6215,8 +6157,6 @@ Hong Kong people participate in their annual pro-democracy march to insist their
 陸耀輝在10月19日，安省律師宣誓典禮上留影。
 
 照片：Radio-Canada / 本人提供
-
-在2026年米蘭-科爾蒂納冬奧會（Milano-Cortina 2026 Games）上，加拿大代表團共收獲21枚獎牌，創下24年來的最低紀錄。
 
 
 ---
@@ -6326,4 +6266,4 @@ Hong Kong people participate in their annual pro-democracy march to insist their
 
 照片：The Canadian Press / Jack Farrell
 
-政府表示，如今各項服務之間的關聯性越來越強，這意味著其中一項服務的中斷可能會波及其他領域，包括通信、銀行、醫療保健、交通、電力以及信息獲取等。
+在2026年米蘭-科爾蒂納冬奧會（Milano-Cortina 2026 Games）上，加拿大代表團共收獲21枚獎牌，創下24年來的最低紀錄。

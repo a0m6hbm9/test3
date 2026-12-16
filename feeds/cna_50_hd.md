@@ -340,6 +340,46 @@
 
 
 ---
+### 桃色醜聞衝擊輝達股價　黃仁勳身家蒸發逾3兆
+
+*2026-12-17 03:47｜陳正健*
+
+（中央社紐約16日綜合外電報導）輝達曾是全球市值最高的公司，自執行長黃仁勳婚外情事件曝光後，輝達股價大幅下跌，市值不到10月時的一半，而黃仁勳的身家如今已蒸發逾1000億美元（約新台幣3.37兆元）。
+
+富比世（Forbes）估算，黃仁勳身家目前為1047億美元，其財富在昨天交易期間縮水10%。輝達（Nvidia ）股價昨天下跌3.6%，富比世估計，黃仁勳持有輝達3.5%的股份。
+
+輝達昨天股價收在120美元以下，是自2025年5月以來首見，與今年10月6日創下的高點（238.86美元收盤價）相比，股價目前已下跌逾50%。
+
+在「紐約時報」（The New York Times）10月29日刊出重磅報導披露黃仁勳與黃樂（Alice Huang）建立密切關係後，輝達股價便開始大幅下挫。
+
+黃樂曾任新加坡企業Megaspeed高階主管，該公司是輝達晶片的重要買家。美國官員懷疑她是中國情報人員。
+
+黃仁勳10月時身家隨著輝達股價同步攀升，最高達2070億美元，如今自當時以來已縮水約1020億美元。
+
+黃仁勳昨天單日身家減少116億美元，使他在富比世全球即時億萬富豪排行榜（Real-Time Billionaires List）下滑一個名次，落居全球第18大富豪。
+
+在醜聞爆發前，黃仁勳一直是全球前10大富豪榜上的常客，今年夏天甚至曾躋身前6名。（編譯： 陳正健 ）1151217
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：黃樂、Megaspeed、晶片、富比世、輝達、黃仁勳、紐約時報、股價、人工智慧、AI
+
+
+---
 ### 美警方追捕遭竊曳引車　尋獲價值66億輝達晶片
 
 *2026-12-17 02:52｜陳正健*
@@ -554,85 +594,11 @@
 
 
 ---
-### 美4州聯手告美中AI巨頭　OpenAI、阿里巴巴列被告
-
-*2026-12-17 01:00｜陳正健*
-
-（中央社舊金山16日綜合外電報導）路透社檢視過的一份訴狀顯示，美國4州已對美中兩國主要人工智慧（AI）公司提起訴訟，要求法院下令阻止它們開發及發布對兒童與公共安全構成不可接受風險的AI系統。
-
-路透社報導，美國肯塔基州、新墨西哥州、新罕布夏州及羅德島州州檢察長組成的跨黨派聯盟，今天在羅德島州聯邦地方法院提起訴訟。
-
-他們控告的對象包括OpenAI、Anthropic、Alphabet旗下谷歌（Google）、Meta、美國太空探索科技公司（SpaceX），以及中國的阿里巴巴和深度求索（DeepSeek）等業者。
-
-這些州並未尋求金錢賠償，而是要求法院發布禁制令，禁止相關公司在未經獨立安全監督的情況下，開發或發布高風險AI模型。
-
-上述州在訴狀中指控，這些公司目前的做法違反公共妨害相關法律，屬於「異常危險活動」。這項法律概念通常適用於處理爆裂物或野生動物等「極度危險」活動。
-
-根據擬議中的禁制令，相關公司必須開放內部作業流程供獨立第三方查閱，並防止AI系統在幾乎或完全沒有人為介入的情況下，透過「遞迴式自我改進」擴展自身能力。
-
-相關公司也必須暫停開發及發布高風險AI系統，直到獨立監督人員確認這些系統「具有合理安全性」為止。
-
-上述AI公司代表未立即回應置評要求。（編譯： 陳正健 ）1151217
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：Anthropic、深度求索、人工智慧、美國、阿里巴巴、谷歌、太空探索科技公司、中國、OpenAI、Meta
-
-
----
-### 民眾黨團欲查任教兼職資料　沈伯洋：真的就是雙標
-
-*2026-12-17 00:56｜林克倫*
-
-（中央社記者 林克倫 台北17日電）民眾黨立法院黨團昨天呼籲台北大學應盡速提供民進黨立委沈伯洋任教時兼職與研究計畫相關資料。沈伯洋昨天深夜回應，他就任立委後，都會向公督盟繳交各項兼職資料，但國民黨、民眾黨卻拒絕提供，「我覺得這真的就是雙標」。
-
-九合一選舉落幕，民眾黨立法院黨團主任陳智菡昨天表示，沈伯洋曾任台灣民主實驗室理事長，並獲外國基金會研究補助，該期間仍在校任職，適用教師兼職等相關辦法。
-
-民眾黨團對此提出3問，沈伯洋有沒有依法申請、有沒有取得校方核准、有沒有依規定提列管理費；呼籲台北大學盡速依法提供沈伯洋歷年兼職及研究計畫等相關資料，教育部應善盡主管機關的監督責任。
-
-沈伯洋昨天深夜透過自錄影片說明，他是2024年才就任立委，民眾黨團竟要去跟台北大學，索取2017年、他還沒當政治人物時，基於學術所做的各式各樣的資料，以及兼職擔任各協會理事、理事長等資料以及研究計畫。
-
-沈伯洋說，更重要的是，他在就任立委後，都會向公督盟繳交各項兼職資料，但國民黨跟民眾黨是拒絕交出資料，結果還去跟學校要他還未當立委時的資料，「我覺得這真的就是雙標」。（編輯： 林克倫 ）1151217
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：國民黨、沈伯洋、立法院黨團、民眾黨、陳智菡、教育部、台灣民主實驗室、台北大學、公督盟
-
-
----
 ### 黨團決議明年3月中前提總統參選人　藍：制度不該因人而廢
 
 *2026-12-16 22:46｜更新：2026-12-16 23:09｜劉冠廷*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F1200x746_wmky_24582948004_202609220107000000.jpg&q=75" alt="圖為國民黨中央黨部。（中央社檔案照片）"></div><p align="center"><em>圖為國民黨中央黨部。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/1200x746_wmky_24582948004_202609220107000000.jpg?w=1200&ssl=1&quality=75" alt="圖為國民黨中央黨部。（中央社檔案照片）"></div><p align="center"><em>圖為國民黨中央黨部。（中央社檔案照片）</em></p>
 
 （中央社記者 劉冠廷 台北16日電）針對國民黨團今天發表共同聲明，文傳會主委陳以信晚間表示，國民黨是具有完整組織制度的民主政黨，總統參選人與黨中央的權責分配，以及不分區立委的提名權限，都應共同尊重並維護黨的制度，不該因人而廢。
 
@@ -669,6 +635,40 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：藍白合、立法院、陳以信、國民黨團
+
+
+---
+### 民眾黨團欲查任教兼職資料　沈伯洋：真的就是雙標
+
+*2026-12-17 00:56｜林克倫*
+
+（中央社記者 林克倫 台北17日電）民眾黨立法院黨團昨天呼籲台北大學應盡速提供民進黨立委沈伯洋任教時兼職與研究計畫相關資料。沈伯洋昨天深夜回應，他就任立委後，都會向公督盟繳交各項兼職資料，但國民黨、民眾黨卻拒絕提供，「我覺得這真的就是雙標」。
+
+九合一選舉落幕，民眾黨立法院黨團主任陳智菡昨天表示，沈伯洋曾任台灣民主實驗室理事長，並獲外國基金會研究補助，該期間仍在校任職，適用教師兼職等相關辦法。
+
+民眾黨團對此提出3問，沈伯洋有沒有依法申請、有沒有取得校方核准、有沒有依規定提列管理費；呼籲台北大學盡速依法提供沈伯洋歷年兼職及研究計畫等相關資料，教育部應善盡主管機關的監督責任。
+
+沈伯洋昨天深夜透過自錄影片說明，他是2024年才就任立委，民眾黨團竟要去跟台北大學，索取2017年、他還沒當政治人物時，基於學術所做的各式各樣的資料，以及兼職擔任各協會理事、理事長等資料以及研究計畫。
+
+沈伯洋說，更重要的是，他在就任立委後，都會向公督盟繳交各項兼職資料，但國民黨跟民眾黨是拒絕交出資料，結果還去跟學校要他還未當立委時的資料，「我覺得這真的就是雙標」。（編輯： 林克倫 ）1151217
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：國民黨、沈伯洋、立法院黨團、民眾黨、陳智菡、教育部、台灣民主實驗室、台北大學、公督盟
 
 
 ---
@@ -1010,6 +1010,46 @@
 
 
 ---
+### 美4州聯手告美中AI巨頭　OpenAI、阿里巴巴列被告
+
+*2026-12-17 01:00｜陳正健*
+
+（中央社舊金山16日綜合外電報導）路透社檢視過的一份訴狀顯示，美國4州已對美中兩國主要人工智慧（AI）公司提起訴訟，要求法院下令阻止它們開發及發布對兒童與公共安全構成不可接受風險的AI系統。
+
+路透社報導，美國肯塔基州、新墨西哥州、新罕布夏州及羅德島州州檢察長組成的跨黨派聯盟，今天在羅德島州聯邦地方法院提起訴訟。
+
+他們控告的對象包括OpenAI、Anthropic、Alphabet旗下谷歌（Google）、Meta、美國太空探索科技公司（SpaceX），以及中國的阿里巴巴和深度求索（DeepSeek）等業者。
+
+這些州並未尋求金錢賠償，而是要求法院發布禁制令，禁止相關公司在未經獨立安全監督的情況下，開發或發布高風險AI模型。
+
+上述州在訴狀中指控，這些公司目前的做法違反公共妨害相關法律，屬於「異常危險活動」。這項法律概念通常適用於處理爆裂物或野生動物等「極度危險」活動。
+
+根據擬議中的禁制令，相關公司必須開放內部作業流程供獨立第三方查閱，並防止AI系統在幾乎或完全沒有人為介入的情況下，透過「遞迴式自我改進」擴展自身能力。
+
+相關公司也必須暫停開發及發布高風險AI系統，直到獨立監督人員確認這些系統「具有合理安全性」為止。
+
+上述AI公司代表未立即回應置評要求。（編譯： 陳正健 ）1151217
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：Anthropic、深度求索、人工智慧、美國、阿里巴巴、谷歌、太空探索科技公司、中國、OpenAI、Meta
+
+
+---
 ### 美光、蘋果擴大合作　簽2800億元美製記憶體晶片協議
 
 *2026-12-16 23:59｜陳彥鈞*
@@ -1079,40 +1119,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：洪災、尼泊爾
-
-
----
-### 美國11月零售銷售基本持平　符合市場預期
-
-*2026-12-16 22:26｜陳彥鈞*
-
-美國11月零售銷售基本持平 符合市場預期
-
-（中央社華盛頓16日綜合外電報導）美國政府今天公布報告顯示，11月零售銷售數據與前一個月相比基本維持不變，並符合市場預期。
-
-美國商務部數據指出，11月零售銷售額跟前一個月相比基本持平，若剔除汽車經銷商和加油站的銷售額後，零售銷售成長0.7%。
-
-美國11月零售銷售之所以持平，是因為汽油價格下跌抑制加油站收入，抵銷了其他消費領域的強勁成長。
-
-美國商務部報告還寫道，10月零售銷售的月增幅從0.2%小幅上修至0.3%。（編譯：）1151216
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：美國商務部、加油站
 
 
 ---

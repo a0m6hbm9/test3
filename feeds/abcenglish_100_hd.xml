@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-16T19:36:26+00:00</updated>
+  <updated>2026-12-16T19:53:23+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,33 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-17/diphtheria-outbreak-qld-gulf-of-carpentaria/107507330</id>
+    <title>Diphtheria outbreak spreads to Gulf of Carpentaria communities</title>
+    <updated>2026-12-16T19:53:23+00:00</updated>
+    <author>
+      <name>Abbey Halter</name>
+    </author>
+    <content type="html"><![CDATA[<p>There have been 16 confirmed cases in Mornington Island and Doomadgee, but health authorities fear there are likely more as they administer mass vaccinations.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-17/diphtheria-outbreak-qld-gulf-of-carpentaria/107507330"/>
+    <summary>There have been 16 confirmed cases in Mornington Island and Doomadgee, but health authorities fear there are likely more as they administer mass vaccinations.</summary>
+    <category term="Public Health"/>
+    <published>2026-12-16T19:53:23+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-17/ipl-australia-mahli-beardman-cricket-delhi-capitals/107509750</id>
+    <title>Young Aussie quick lands lucrative IPL deal</title>
+    <updated>2026-12-16T19:42:48+00:00</updated>
+    <content type="html"><![CDATA[<p>Mahli Beardman scoops a handsome payday after the promising young Australian quick bowler found himself the subject of a bidding war at the Indian Premier League auction.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-17/ipl-australia-mahli-beardman-cricket-delhi-capitals/107509750"/>
+    <summary>Mahli Beardman scoops a handsome payday after the promising young Australian quick bowler found himself the subject of a bidding war at the Indian Premier League auction.</summary>
+    <category term="Cricket"/>
+    <category term="Sport"/>
+    <category term="Twenty20"/>
+    <published>2026-12-16T19:42:48+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-17/qld-byron-haddow-death-inquest-bali-pool/107503346</id>
     <title>Family 'none the wiser' about son's Bali death after three-day inquest</title>
@@ -164,26 +191,6 @@
     <published>2026-12-16T18:05:56+00:00</published>
   </entry>
   <entry>
-    <id>https://www.abc.net.au/news/2026-12-17/landmark-child-sexual-abuse-redress-scheme-to-be-extended/107508796</id>
-    <title>Scheme for child sexual abuse survivors gets extension following backlog fears</title>
-    <updated>2026-12-16T18:00:00+00:00</updated>
-    <author>
-      <name>Claudia Long</name>
-    </author>
-    <content type="html"><![CDATA[<p>Analysis has shown thousands of victim survivors would be left behind without an extension to the national scheme.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-17/landmark-child-sexual-abuse-redress-scheme-to-be-extended/107508796"/>
-    <summary>Analysis has shown thousands of victim survivors would be left behind without an extension to the national scheme.</summary>
-    <category term="Federal Government"/>
-    <category term="Royal Commissions"/>
-    <category term="Child Abuse"/>
-    <category term="Sexual Offences"/>
-    <category term="Federal - State Issues"/>
-    <category term="Crime"/>
-    <category term="Family and Relationships"/>
-    <published>2026-12-16T18:00:00+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.abc.net.au/news/2026-12-17/yemen-humanitarian-crisis-al-shaab-camp-aden/107485946</id>
     <title>At Al Shaab camp, the human cost of Yemen's war is laid bare</title>
     <updated>2026-12-16T18:00:00+00:00</updated>
@@ -197,25 +204,6 @@
     <category term="War"/>
     <category term="Foreign Aid"/>
     <category term="Refugees"/>
-    <published>2026-12-16T18:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-17/matildas-defender-winonah-heatley-wants-to-discuss-mental-health/107501762</id>
-    <title>Matildas defender wants mental health talk after stepbrother's death</title>
-    <updated>2026-12-16T18:00:00+00:00</updated>
-    <author>
-      <name>Amanda Shalala</name>
-    </author>
-    <content type="html"><![CDATA[<p>Wini Heatley lost her older stepbrother Josh to suicide a year ago. Now, she says she's ready to break down the taboo subject, in the hopes of helping others.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-17/matildas-defender-winonah-heatley-wants-to-discuss-mental-health/107501762"/>
-    <summary>Wini Heatley lost her older stepbrother Josh to suicide a year ago. Now, she says she's ready to break down the taboo subject, in the hopes of helping others.</summary>
-    <category term="Mental Health"/>
-    <category term="Matildas"/>
-    <category term="Sport"/>
-    <category term="Suicide"/>
-    <category term="Australia Soccer"/>
-    <category term="Soccer"/>
     <published>2026-12-16T18:00:00+00:00</published>
   </entry>
   <entry>
@@ -279,6 +267,45 @@
     <link href="https://www.abc.net.au/news/2026-12-17/voting-one-nation-whatsapp-group-uncovered/107489488"/>
     <summary>Right-wing influencers, political volunteers, supporters and One Nation coordinators joined a WhatsApp group with one purpose: to get One Nation elected. Then "the purge" happened.</summary>
     <category term="One Nation"/>
+    <published>2026-12-16T18:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-17/landmark-child-sexual-abuse-redress-scheme-to-be-extended/107508796</id>
+    <title>Redress scheme to get $234m extension as government wrestles with backlog</title>
+    <updated>2026-12-16T18:00:00+00:00</updated>
+    <author>
+      <name>Claudia Long</name>
+    </author>
+    <content type="html"><![CDATA[<p>Analysis has shown thousands of victim survivors would be left behind without an extension to the national scheme.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-17/landmark-child-sexual-abuse-redress-scheme-to-be-extended/107508796"/>
+    <summary>Analysis has shown thousands of victim survivors would be left behind without an extension to the national scheme.</summary>
+    <category term="Federal Government"/>
+    <category term="Royal Commissions"/>
+    <category term="Child Abuse"/>
+    <category term="Sexual Offences"/>
+    <category term="Federal - State Issues"/>
+    <category term="Crime"/>
+    <category term="Family and Relationships"/>
+    <published>2026-12-16T18:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-17/matildas-defender-winonah-heatley-wants-to-discuss-mental-health/107501762</id>
+    <title>Matildas defender wants mental health talk after stepbrother's death</title>
+    <updated>2026-12-16T18:00:00+00:00</updated>
+    <author>
+      <name>Amanda Shalala</name>
+    </author>
+    <content type="html"><![CDATA[<p>Wini Heatley lost her older stepbrother Josh to suicide a year ago. Now, she says she's ready to break down the taboo subject, in the hopes of helping others.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-17/matildas-defender-winonah-heatley-wants-to-discuss-mental-health/107501762"/>
+    <summary>Wini Heatley lost her older stepbrother Josh to suicide a year ago. Now, she says she's ready to break down the taboo subject, in the hopes of helping others.</summary>
+    <category term="Mental Health"/>
+    <category term="Matildas"/>
+    <category term="Sport"/>
+    <category term="Suicide"/>
+    <category term="Australia Soccer"/>
+    <category term="Soccer"/>
     <published>2026-12-16T18:00:00+00:00</published>
   </entry>
   <entry>
@@ -359,31 +386,5 @@
     <category term="Print Media"/>
     <category term="Journalism"/>
     <published>2026-12-16T13:40:23+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-16/nz-uk-advise-three-day-stockpile-after-cyber-attacks/107508894</id>
-    <title>NZ residents told to stock three days of essentials amid cyber threats</title>
-    <updated>2026-12-16T12:08:01+00:00</updated>
-    <author>
-      <name>Annabel Bowles</name>
-    </author>
-    <content type="html"><![CDATA[<p>New Zealanders have also been encouraged to have at least two different bank accounts following a spike in cybercrime across the globe.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-16/nz-uk-advise-three-day-stockpile-after-cyber-attacks/107508894"/>
-    <summary>New Zealanders have also been encouraged to have at least two different bank accounts following a spike in cybercrime across the globe.</summary>
-    <category term="Cyber Security"/>
-    <category term="Cyber Crime"/>
-    <published>2026-12-16T12:08:01+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-16/josh-hazlewood-ruled-out-second-test/107508968</id>
-    <title>Josh Hazlewood joins Pat Cummins, ruled out of second Test against New Zealand</title>
-    <updated>2026-12-16T10:28:36+00:00</updated>
-    <content type="html"><![CDATA[<p>Hazlewood, who missed the series-opening draw in Perth, is out of the Adelaide Test starting on Thursday because of lower back soreness.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-16/josh-hazlewood-ruled-out-second-test/107508968"/>
-    <summary>Hazlewood, who missed the series-opening draw in Perth, is out of the Adelaide Test starting on Thursday because of lower back soreness.</summary>
-    <category term="Cricket"/>
-    <published>2026-12-16T10:28:36+00:00</published>
   </entry>
 </feed>

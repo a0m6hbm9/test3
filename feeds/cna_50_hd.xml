@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.cna.com.tw/</id>
   <title>中央社 CNA 全球書面語新聞</title>
-  <updated>2026-12-17T02:52:00+08:00</updated>
+  <updated>2026-12-17T03:47:00+08:00</updated>
   <author>
     <name>中央社 CNA 全球書面語新聞</name>
   </author>
@@ -485,9 +485,67 @@
     <published>2026-12-16T23:05:00+08:00</published>
   </entry>
   <entry>
+    <id>https://www.cna.com.tw/news/aopl/202612170010.aspx</id>
+    <title>桃色醜聞衝擊輝達股價　黃仁勳身家蒸發逾3兆</title>
+    <updated>2026-12-17T03:47:00+08:00</updated>
+    <author>
+      <name>陳正健</name>
+    </author>
+    <content type="html"><![CDATA[<p>（中央社紐約16日綜合外電報導）輝達曾是全球市值最高的公司，自執行長黃仁勳婚外情事件曝光後，輝達股價大幅下跌，市值不到10月時的一半，而黃仁勳的身家如今已蒸發逾1000億美元（約新台幣3.37兆元）。
+</p>
+<p>富比世（Forbes）估算，黃仁勳身家目前為1047億美元，其財富在昨天交易期間縮水10%。輝達（Nvidia ）股價昨天下跌3.6%，富比世估計，黃仁勳持有輝達3.5%的股份。
+</p>
+<p>輝達昨天股價收在120美元以下，是自2025年5月以來首見，與今年10月6日創下的高點（238.86美元收盤價）相比，股價目前已下跌逾50%。
+</p>
+<p>在「紐約時報」（The New York Times）10月29日刊出重磅報導披露黃仁勳與黃樂（Alice Huang）建立密切關係後，輝達股價便開始大幅下挫。
+</p>
+<p>黃樂曾任新加坡企業Megaspeed高階主管，該公司是輝達晶片的重要買家。美國官員懷疑她是中國情報人員。
+</p>
+<p>黃仁勳10月時身家隨著輝達股價同步攀升，最高達2070億美元，如今自當時以來已縮水約1020億美元。
+</p>
+<p>黃仁勳昨天單日身家減少116億美元，使他在富比世全球即時億萬富豪排行榜（Real-Time Billionaires List）下滑一個名次，落居全球第18大富豪。
+</p>
+<p>在醜聞爆發前，黃仁勳一直是全球前10大富豪榜上的常客，今年夏天甚至曾躋身前6名。（編譯： 陳正健 ）1151217
+</p>
+<hr/>
+<p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"/>
+</p>
+<p align="center"><img alt="google news" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"/>
+</p>
+<p align="center"><em>google news</em>
+</p>
+<p>選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+</p>
+<p>下載中央社「一手新聞」APP，即時掌握最新消息
+</p>
+<p align="center"><img alt="iOS App下載" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"/>
+</p>
+<p align="center"><em>iOS App下載</em>
+</p>
+<p align="center"><img alt="Android App下載" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"/>
+</p>
+<p align="center"><em>Android App下載</em>
+</p>]]></content>
+    <link href="https://www.cna.com.tw/news/aopl/202612170010.aspx"/>
+    <summary>輝達曾是全球市值最高的公司，自執行長黃仁勳婚外情事件曝光後，輝達股價大幅下跌，市值不到10月時的一半，而黃仁勳的身家如今已蒸發逾1000億美元（約新台幣3.37兆元）。</summary>
+    <category term="黃樂"/>
+    <category term="Megaspeed"/>
+    <category term="晶片"/>
+    <category term="富比世"/>
+    <category term="輝達"/>
+    <category term="黃仁勳"/>
+    <category term="紐約時報"/>
+    <category term="股價"/>
+    <category term="人工智慧"/>
+    <category term="AI"/>
+    <published>2026-12-17T03:47:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://www.cna.com.tw/news/aopl/202612170008.aspx</id>
     <title>美警方追捕遭竊曳引車　尋獲價值66億輝達晶片</title>
-    <updated>2026-12-17T02:52:00+08:00</updated>
+    <updated>2026-12-16T18:52:00+00:00</updated>
     <author>
       <name>陳正健</name>
     </author>
@@ -768,34 +826,42 @@
     <published>2026-12-17T01:28:00+08:00</published>
   </entry>
   <entry>
-    <id>https://www.cna.com.tw/news/aopl/202612170003.aspx</id>
-    <title>美4州聯手告美中AI巨頭　OpenAI、阿里巴巴列被告</title>
-    <updated>2026-12-16T17:00:00+00:00</updated>
+    <id>https://www.cna.com.tw/news/aipl/202612160370.aspx</id>
+    <title>黨團決議明年3月中前提總統參選人　藍：制度不該因人而廢</title>
+    <updated>2026-12-16T20:08:26.415569+00:00</updated>
     <author>
-      <name>陳正健</name>
+      <name>劉冠廷</name>
     </author>
-    <content type="html"><![CDATA[<p>（中央社舊金山16日綜合外電報導）路透社檢視過的一份訴狀顯示，美國4州已對美中兩國主要人工智慧（AI）公司提起訴訟，要求法院下令阻止它們開發及發布對兒童與公共安全構成不可接受風險的AI系統。
+    <content type="html"><![CDATA[<p align="center"><img alt="圖為國民黨中央黨部。（中央社檔案照片）" loading="lazy" src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/1200x746_wmky_24582948004_202609220107000000.jpg?w=1200&ssl=1&quality=75"/>
 </p>
-<p>路透社報導，美國肯塔基州、新墨西哥州、新罕布夏州及羅德島州州檢察長組成的跨黨派聯盟，今天在羅德島州聯邦地方法院提起訴訟。
+<p align="center"><em>圖為國民黨中央黨部。（中央社檔案照片）</em>
 </p>
-<p>他們控告的對象包括OpenAI、Anthropic、Alphabet旗下谷歌（Google）、Meta、美國太空探索科技公司（SpaceX），以及中國的阿里巴巴和深度求索（DeepSeek）等業者。
+<p>（中央社記者 劉冠廷 台北16日電）針對國民黨團今天發表共同聲明，文傳會主委陳以信晚間表示，國民黨是具有完整組織制度的民主政黨，總統參選人與黨中央的權責分配，以及不分區立委的提名權限，都應共同尊重並維護黨的制度，不該因人而廢。
 </p>
-<p>這些州並未尋求金錢賠償，而是要求法院發布禁制令，禁止相關公司在未經獨立安全監督的情況下，開發或發布高風險AI模型。
+<p>國民黨立法院黨團今天發表共同聲明，國民黨必須在2027年3月中旬前完成2028年總統參選人提名，由其決定不分區立委提名名單及排序，並以最大誠意與善意推動藍白合作。
 </p>
-<p>上述州在訴狀中指控，這些公司目前的做法違反公共妨害相關法律，屬於「異常危險活動」。這項法律概念通常適用於處理爆裂物或野生動物等「極度危險」活動。
+<p>陳以信晚間發布新聞稿表示，感謝黨團提出建言，黨中央與黨團有共同目標，對於凝聚黨內共識、促進在野合作，黨中央始終秉持開放、誠懇的態度。
 </p>
-<p>根據擬議中的禁制令，相關公司必須開放內部作業流程供獨立第三方查閱，並防止AI系統在幾乎或完全沒有人為介入的情況下，透過「遞迴式自我改進」擴展自身能力。
+<p>針對總統參選人提名時程，陳以信說，黨中央理解黨團希望及早完成提名的期待，但總統參選人的產生有其必要民主程序。
 </p>
-<p>相關公司也必須暫停開發及發布高風險AI系統，直到獨立監督人員確認這些系統「具有合理安全性」為止。
+<p>陳以信指出，若要在2027年3月中旬前完成提名，就必須回推相關作業時程，包括提名辦法、參選資格、登記期程、初選方式及整合機制等，均須經過黨內充分討論，並由中常會依權責審議通過，讓所有有志承擔者都有公平參與、充分準備的機會，最後依黨章完成提名程序。
 </p>
-<p>上述AI公司代表未立即回應置評要求。（編譯： 陳正健 ）1151217
+<p>關於總統參選人與黨中央的權責分配，以及不分區立法委員的提名權限，陳以信強調，國民黨是具有完整組織制度的民主政黨，一切應回歸黨章及相關規章。總統參選人對國政團隊及國會布局的意見，自然應受到充分尊重，若有調整現行制度的必要，也應循黨內民主程序辦理。
+</p>
+<p>陳以信表示，無論是黨主席、總統參選人或立法院黨團，都應共同尊重並維護黨的制度。權責相符與民主治理並不衝突，制度不該因人而設、因人而廢。
+</p>
+<p>陳以信說，團結並不意味著沒有不同意見，而是能夠透過充分溝通化解分歧、透過公平制度建立互信、透過民主程序凝聚共識。黨中央將以最大誠意與胸襟，廣納各方建言，與立法院黨團、地方執政團隊及全體黨員攜手合作。
+</p>
+<p>陳以信強調，2028年實現政黨輪替，是黨中央、立法院黨團及全體黨員共同目標。黨中央期盼全黨珍惜團結、相互信任、彼此尊重，以國家利益與人民福祉為重，在共同遵守黨章及民主程序的基礎上凝聚共識，持續推動在野合作，為2028年政黨輪替共同努力。（編輯：林克倫、楊蘭軒）1151216
 </p>
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
 <p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"/>
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"/>
+<p align="center"><img alt="google news" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"/>
+</p>
+<p align="center"><em>google news</em>
 </p>
 <p>選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 </p>
@@ -809,19 +875,13 @@
 </p>
 <p align="center"><em>Android App下載</em>
 </p>]]></content>
-    <link href="https://www.cna.com.tw/news/aopl/202612170003.aspx"/>
-    <summary>路透社檢視過的一份訴狀顯示，美國4州已對美中兩國主要人工智慧（AI）公司提起訴訟，要求法院下令阻止它們開發及發布對兒童與公共安全構成不可接受風險的AI系統。</summary>
-    <category term="Anthropic"/>
-    <category term="深度求索"/>
-    <category term="人工智慧"/>
-    <category term="美國"/>
-    <category term="阿里巴巴"/>
-    <category term="谷歌"/>
-    <category term="太空探索科技公司"/>
-    <category term="中國"/>
-    <category term="OpenAI"/>
-    <category term="Meta"/>
-    <published>2026-12-17T01:00:00+08:00</published>
+    <link href="https://www.cna.com.tw/news/aipl/202612160370.aspx"/>
+    <summary>針對國民黨團今天發表共同聲明，文傳會主委陳以信晚間表示，國民黨是具有完整組織制度的民主政黨，總統參選人與黨中央的權責分配，以及不分區立委的提名權限，都應共同尊重並維護黨的制度，不該因人而廢。</summary>
+    <category term="藍白合"/>
+    <category term="立法院"/>
+    <category term="陳以信"/>
+    <category term="國民黨團"/>
+    <published>2026-12-16T22:46:00+08:00</published>
   </entry>
   <entry>
     <id>https://www.cna.com.tw/news/aipl/202612170002.aspx</id>
@@ -873,64 +933,6 @@
     <category term="台北大學"/>
     <category term="公督盟"/>
     <published>2026-12-17T00:56:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.cna.com.tw/news/aipl/202612160370.aspx</id>
-    <title>黨團決議明年3月中前提總統參選人　藍：制度不該因人而廢</title>
-    <updated>2026-12-16T19:01:04.435237+00:00</updated>
-    <author>
-      <name>劉冠廷</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img alt="圖為國民黨中央黨部。（中央社檔案照片）" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F1200x746_wmky_24582948004_202609220107000000.jpg&q=75"/>
-</p>
-<p align="center"><em>圖為國民黨中央黨部。（中央社檔案照片）</em>
-</p>
-<p>（中央社記者 劉冠廷 台北16日電）針對國民黨團今天發表共同聲明，文傳會主委陳以信晚間表示，國民黨是具有完整組織制度的民主政黨，總統參選人與黨中央的權責分配，以及不分區立委的提名權限，都應共同尊重並維護黨的制度，不該因人而廢。
-</p>
-<p>國民黨立法院黨團今天發表共同聲明，國民黨必須在2027年3月中旬前完成2028年總統參選人提名，由其決定不分區立委提名名單及排序，並以最大誠意與善意推動藍白合作。
-</p>
-<p>陳以信晚間發布新聞稿表示，感謝黨團提出建言，黨中央與黨團有共同目標，對於凝聚黨內共識、促進在野合作，黨中央始終秉持開放、誠懇的態度。
-</p>
-<p>針對總統參選人提名時程，陳以信說，黨中央理解黨團希望及早完成提名的期待，但總統參選人的產生有其必要民主程序。
-</p>
-<p>陳以信指出，若要在2027年3月中旬前完成提名，就必須回推相關作業時程，包括提名辦法、參選資格、登記期程、初選方式及整合機制等，均須經過黨內充分討論，並由中常會依權責審議通過，讓所有有志承擔者都有公平參與、充分準備的機會，最後依黨章完成提名程序。
-</p>
-<p>關於總統參選人與黨中央的權責分配，以及不分區立法委員的提名權限，陳以信強調，國民黨是具有完整組織制度的民主政黨，一切應回歸黨章及相關規章。總統參選人對國政團隊及國會布局的意見，自然應受到充分尊重，若有調整現行制度的必要，也應循黨內民主程序辦理。
-</p>
-<p>陳以信表示，無論是黨主席、總統參選人或立法院黨團，都應共同尊重並維護黨的制度。權責相符與民主治理並不衝突，制度不該因人而設、因人而廢。
-</p>
-<p>陳以信說，團結並不意味著沒有不同意見，而是能夠透過充分溝通化解分歧、透過公平制度建立互信、透過民主程序凝聚共識。黨中央將以最大誠意與胸襟，廣納各方建言，與立法院黨團、地方執政團隊及全體黨員攜手合作。
-</p>
-<p>陳以信強調，2028年實現政黨輪替，是黨中央、立法院黨團及全體黨員共同目標。黨中央期盼全黨珍惜團結、相互信任、彼此尊重，以國家利益與人民福祉為重，在共同遵守黨章及民主程序的基礎上凝聚共識，持續推動在野合作，為2028年政黨輪替共同努力。（編輯：林克倫、楊蘭軒）1151216
-</p>
-<hr/>
-<p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"/>
-</p>
-<p align="center"><img alt="google news" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"/>
-</p>
-<p align="center"><em>google news</em>
-</p>
-<p>選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-</p>
-<p>下載中央社「一手新聞」APP，即時掌握最新消息
-</p>
-<p align="center"><img alt="iOS App下載" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"/>
-</p>
-<p align="center"><em>iOS App下載</em>
-</p>
-<p align="center"><img alt="Android App下載" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"/>
-</p>
-<p align="center"><em>Android App下載</em>
-</p>]]></content>
-    <link href="https://www.cna.com.tw/news/aipl/202612160370.aspx"/>
-    <summary>針對國民黨團今天發表共同聲明，文傳會主委陳以信晚間表示，國民黨是具有完整組織制度的民主政黨，總統參選人與黨中央的權責分配，以及不分區立委的提名權限，都應共同尊重並維護黨的制度，不該因人而廢。</summary>
-    <category term="藍白合"/>
-    <category term="立法院"/>
-    <category term="陳以信"/>
-    <category term="國民黨團"/>
-    <published>2026-12-16T22:46:00+08:00</published>
   </entry>
   <entry>
     <id>https://www.cna.com.tw/news/aipl/202612160357.aspx</id>
@@ -1397,6 +1399,62 @@
     <published>2026-12-16T20:18:00+08:00</published>
   </entry>
   <entry>
+    <id>https://www.cna.com.tw/news/aopl/202612170003.aspx</id>
+    <title>美4州聯手告美中AI巨頭　OpenAI、阿里巴巴列被告</title>
+    <updated>2026-12-16T17:00:00+00:00</updated>
+    <author>
+      <name>陳正健</name>
+    </author>
+    <content type="html"><![CDATA[<p>（中央社舊金山16日綜合外電報導）路透社檢視過的一份訴狀顯示，美國4州已對美中兩國主要人工智慧（AI）公司提起訴訟，要求法院下令阻止它們開發及發布對兒童與公共安全構成不可接受風險的AI系統。
+</p>
+<p>路透社報導，美國肯塔基州、新墨西哥州、新罕布夏州及羅德島州州檢察長組成的跨黨派聯盟，今天在羅德島州聯邦地方法院提起訴訟。
+</p>
+<p>他們控告的對象包括OpenAI、Anthropic、Alphabet旗下谷歌（Google）、Meta、美國太空探索科技公司（SpaceX），以及中國的阿里巴巴和深度求索（DeepSeek）等業者。
+</p>
+<p>這些州並未尋求金錢賠償，而是要求法院發布禁制令，禁止相關公司在未經獨立安全監督的情況下，開發或發布高風險AI模型。
+</p>
+<p>上述州在訴狀中指控，這些公司目前的做法違反公共妨害相關法律，屬於「異常危險活動」。這項法律概念通常適用於處理爆裂物或野生動物等「極度危險」活動。
+</p>
+<p>根據擬議中的禁制令，相關公司必須開放內部作業流程供獨立第三方查閱，並防止AI系統在幾乎或完全沒有人為介入的情況下，透過「遞迴式自我改進」擴展自身能力。
+</p>
+<p>相關公司也必須暫停開發及發布高風險AI系統，直到獨立監督人員確認這些系統「具有合理安全性」為止。
+</p>
+<p>上述AI公司代表未立即回應置評要求。（編譯： 陳正健 ）1151217
+</p>
+<hr/>
+<p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"/>
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"/>
+</p>
+<p>選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+</p>
+<p>下載中央社「一手新聞」APP，即時掌握最新消息
+</p>
+<p align="center"><img alt="iOS App下載" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"/>
+</p>
+<p align="center"><em>iOS App下載</em>
+</p>
+<p align="center"><img alt="Android App下載" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"/>
+</p>
+<p align="center"><em>Android App下載</em>
+</p>]]></content>
+    <link href="https://www.cna.com.tw/news/aopl/202612170003.aspx"/>
+    <summary>路透社檢視過的一份訴狀顯示，美國4州已對美中兩國主要人工智慧（AI）公司提起訴訟，要求法院下令阻止它們開發及發布對兒童與公共安全構成不可接受風險的AI系統。</summary>
+    <category term="Anthropic"/>
+    <category term="深度求索"/>
+    <category term="人工智慧"/>
+    <category term="美國"/>
+    <category term="阿里巴巴"/>
+    <category term="谷歌"/>
+    <category term="太空探索科技公司"/>
+    <category term="中國"/>
+    <category term="OpenAI"/>
+    <category term="Meta"/>
+    <published>2026-12-17T01:00:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://www.cna.com.tw/news/aopl/202612160375.aspx</id>
     <title>美光、蘋果擴大合作　簽2800億元美製記憶體晶片協議</title>
     <updated>2026-12-16T19:01:04.435237+00:00</updated>
@@ -1486,50 +1544,6 @@
     <category term="洪災"/>
     <category term="尼泊爾"/>
     <published>2026-12-16T22:27:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.cna.com.tw/news/aopl/202612160366.aspx</id>
-    <title>美國11月零售銷售基本持平　符合市場預期</title>
-    <updated>2026-12-16T14:26:00+00:00</updated>
-    <author>
-      <name>陳彥鈞</name>
-    </author>
-    <content type="html"><![CDATA[<p>美國11月零售銷售基本持平 符合市場預期
-</p>
-<p>（中央社華盛頓16日綜合外電報導）美國政府今天公布報告顯示，11月零售銷售數據與前一個月相比基本維持不變，並符合市場預期。
-</p>
-<p>美國商務部數據指出，11月零售銷售額跟前一個月相比基本持平，若剔除汽車經銷商和加油站的銷售額後，零售銷售成長0.7%。
-</p>
-<p>美國11月零售銷售之所以持平，是因為汽油價格下跌抑制加油站收入，抵銷了其他消費領域的強勁成長。
-</p>
-<p>美國商務部報告還寫道，10月零售銷售的月增幅從0.2%小幅上修至0.3%。（編譯：）1151216
-</p>
-<hr/>
-<p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"/>
-</p>
-<p align="center"><img alt="google news" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"/>
-</p>
-<p align="center"><em>google news</em>
-</p>
-<p>選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-</p>
-<p>下載中央社「一手新聞」APP，即時掌握最新消息
-</p>
-<p align="center"><img alt="iOS App下載" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"/>
-</p>
-<p align="center"><em>iOS App下載</em>
-</p>
-<p align="center"><img alt="Android App下載" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"/>
-</p>
-<p align="center"><em>Android App下載</em>
-</p>]]></content>
-    <link href="https://www.cna.com.tw/news/aopl/202612160366.aspx"/>
-    <summary>美國政府今天公布報告顯示，11月零售銷售數據與前一個月相比基本維持不變，並符合市場預期。</summary>
-    <category term="美國商務部"/>
-    <category term="加油站"/>
-    <published>2026-12-16T22:26:00+08:00</published>
   </entry>
   <entry>
     <id>https://www.cna.com.tw/news/acn/202612160287.aspx</id>

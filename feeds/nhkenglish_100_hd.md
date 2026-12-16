@@ -244,33 +244,13 @@ In their social media posts, they said they will continue to dedicate themselves
 
 
 ---
-### Takaichi, von der Leyen aim for 'Trusted Partnership'
-
-*2026-12-15 20:29*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261215de92009_E0000276623_L.jpg&q=75"></div>
-
-Japanese Prime Minister Takaichi Sanae and the President of the European Commission, Ursula von der Leyen, have agreed to launch talks aimed at building what they call a "Trusted Partnership" in trade and investment. The discussions will include a proposed EU policy to provide subsidies for electric vehicles produced within the bloc.
-
-The two leaders met for about 20 minutes on Monday on the sidelines of the Group of 20 summit in the United States.
-
-Takaichi expressed her wish to hold candid discussions on issues relating to bilateral ties, and demonstrate their strong partnership.
-
-In a joint statement issued following their meeting, the two reaffirmed the importance of the Japan-EU strategic partnership in areas including democracy, human rights and the rules-based international order. The EU's proposed incentives for EVs produced within the bloc are expected to exclude Japanese-made EVs. But the two leaders stressed the importance of avoiding disruptions to trade and investment and confirmed their intention to continue dialogue.
-
-The Japanese government is seeking equal treatment for vehicles assembled in Japan with those produced within the EU.
-
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
-
-
----
 ### Russia announces Christmas, New Year truces with Ukraine
 
 *2026-12-15 22:26*
 
 Russia's defense ministry has announced it will pause fighting with Ukraine over the upcoming Christmas and New Year holidays.
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261215de92013_E0000276627_L.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261215de92013_E0000276627_L.jpg&q=75"></div>
 
 It said on Monday that a ceasefire will be observed over three 48-hour windows, beginning on December 24 for Catholic Christmas, December 31 to mark the New Year, and January 6 for Orthodox Christmas.
 
@@ -283,6 +263,26 @@ It also warned of countermeasures to any truce violations by Ukraine such as att
 The temporary pauses to hostilities are the result of an agreement reached by US President Donald Trump and Russian President Vladimir Putin over the phone last week. Ukraine's President Volodymyr Zelenskyy also signaled his approval.
 
 Zelenskyy said in a video address on Monday that "it is very important that all of this works out." He also said, "We would like to avoid having to return to war after this ceasefire," but that "Russia must have the same desire."
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
+
+---
+### Takaichi, von der Leyen aim for 'Trusted Partnership'
+
+*2026-12-15 20:29*
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261215de92009_E0000276623_L.jpg?w=1200&ssl=1&quality=75"></div>
+
+Japanese Prime Minister Takaichi Sanae and the President of the European Commission, Ursula von der Leyen, have agreed to launch talks aimed at building what they call a "Trusted Partnership" in trade and investment. The discussions will include a proposed EU policy to provide subsidies for electric vehicles produced within the bloc.
+
+The two leaders met for about 20 minutes on Monday on the sidelines of the Group of 20 summit in the United States.
+
+Takaichi expressed her wish to hold candid discussions on issues relating to bilateral ties, and demonstrate their strong partnership.
+
+In a joint statement issued following their meeting, the two reaffirmed the importance of the Japan-EU strategic partnership in areas including democracy, human rights and the rules-based international order. The EU's proposed incentives for EVs produced within the bloc are expected to exclude Japanese-made EVs. But the two leaders stressed the importance of avoiding disruptions to trade and investment and confirmed their intention to continue dialogue.
+
+The Japanese government is seeking equal treatment for vehicles assembled in Japan with those produced within the EU.
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 

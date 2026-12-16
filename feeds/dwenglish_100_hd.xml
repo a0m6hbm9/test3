@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-16T17:42:00+00:00</updated>
+  <updated>2026-12-16T19:34:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/us-supreme-court-to-hear-trump-appeal-in-e-jean-carroll-case/a-80245201?maca=en-rss-en-all-1573-rdf</id>
+    <title>US Supreme Court to hear Trump appeal in E. Jean Carroll case</title>
+    <updated>2026-12-16T19:34:00+00:00</updated>
+    <content type="html"><![CDATA[<p>The US president was ordered to pay $83 million in damages for defaming the writer by denying her claim that he had sexually assaulted her.
+</p>]]></content>
+    <link href="https://www.dw.com/en/us-supreme-court-to-hear-trump-appeal-in-e-jean-carroll-case/a-80245201?maca=en-rss-en-all-1573-rdf"/>
+    <summary>The US president was ordered to pay $83 million in damages for defaming the writer by denying her claim that he had sexually assaulted her.</summary>
+    <category term="News"/>
+    <published>2026-12-16T19:34:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/shamonda-a-cattle-virus-has-infected-humans-for-the-first-time/a-80237807?maca=en-rss-en-all-1573-rdf</id>
     <title>Shamonda: A cattle virus has infected humans for the first time</title>
@@ -44,13 +55,13 @@
     <published>2026-12-16T17:22:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.dw.com/en/un-peacekeepers-from-nepal-killed-in-israeli-strike-in-syria/a-80243384?maca=en-rss-en-all-1573-rdf</id>
-    <title>UN peacekeepers from Nepal killed in Israeli strike in Syria</title>
+    <id>https://www.dw.com/en/several-un-peacekeepers-from-nepal-killed-in-israeli-strike-in-syria/a-80243384?maca=en-rss-en-all-1573-rdf</id>
+    <title>Several UN peacekeepers from Nepal killed in Israeli strike in Syria</title>
     <updated>2026-12-16T16:30:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Israel's military confirmed that an artillery shell hit a United Nations facility in southern Syria, expressing regret over the "unintended hit." Syria has called the strike a "blatant attack."
+    <content type="html"><![CDATA[<p>Israel's military confirmed that an artillery shell hit a UN facility in southern Syria, expressing regret over the "unintended hit" that it says killed four people. Syria has called the strike a "blatant attack."
 </p>]]></content>
-    <link href="https://www.dw.com/en/un-peacekeepers-from-nepal-killed-in-israeli-strike-in-syria/a-80243384?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Israel's military confirmed that an artillery shell hit a United Nations facility in southern Syria, expressing regret over the "unintended hit." Syria has called the strike a "blatant attack."</summary>
+    <link href="https://www.dw.com/en/several-un-peacekeepers-from-nepal-killed-in-israeli-strike-in-syria/a-80243384?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Israel's military confirmed that an artillery shell hit a UN facility in southern Syria, expressing regret over the "unintended hit" that it says killed four people. Syria has called the strike a "blatant attack."</summary>
     <category term="News"/>
     <published>2026-12-16T16:30:00+00:00</published>
   </entry>
@@ -218,17 +229,6 @@
     <summary>US President Donald Trump said Russia appeared more interested in a peace deal than Ukrainian President Zelenskyy. Meanwhile, Russia and Ukraine held their biggest prisoner swap since the full-scale invasion in 2022.</summary>
     <category term="News"/>
     <published>2026-12-15T23:41:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/afd-control-of-eastern-state-tests-postwar-consensus-in-germany/a-80229498?maca=en-rss-en-all-1573-rdf</id>
-    <title>AfD control of eastern state tests postwar consensus in Germany</title>
-    <updated>2026-12-15T22:06:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Questions of identity, migration and democratic values have turned into major talking points as the rise of the Alternative for Germany party marks a sharp turn from the postwar consensus.
-</p>]]></content>
-    <link href="https://www.dw.com/en/afd-control-of-eastern-state-tests-postwar-consensus-in-germany/a-80229498?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Questions of identity, migration and democratic values have turned into major talking points as the rise of the Alternative for Germany party marks a sharp turn from the postwar consensus.</summary>
-    <category term="World"/>
-    <published>2026-12-15T22:06:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/how-germany-wants-to-attract-more-people-to-voluntary-service/a-80220322?maca=en-rss-en-all-1573-rdf</id>

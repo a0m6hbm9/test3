@@ -1,3 +1,23 @@
+### Diphtheria outbreak spreads to Gulf of Carpentaria communities
+
+*2026-12-16 19:53｜Abbey Halter*
+
+There have been 16 confirmed cases in Mornington Island and Doomadgee, but health authorities fear there are likely more as they administer mass vaccinations.
+
+標籤：Public Health
+
+
+---
+### Young Aussie quick lands lucrative IPL deal
+
+*2026-12-16 19:42*
+
+Mahli Beardman scoops a handsome payday after the promising young Australian quick bowler found himself the subject of a bidding war at the Indian Premier League auction.
+
+標籤：Cricket、Sport、Twenty20
+
+
+---
 ### Family 'none the wiser' about son's Bali death after three-day inquest
 
 *2026-12-16 19:36｜Jordan Bissell, Claudia Williams, and Lottie Twyford*
@@ -98,16 +118,6 @@ The Australian Childhood Foundation has urged parents to educate themselves abou
 
 
 ---
-### Scheme for child sexual abuse survivors gets extension following backlog fears
-
-*2026-12-16 18:00｜Claudia Long*
-
-Analysis has shown thousands of victim survivors would be left behind without an extension to the national scheme.
-
-標籤：Federal Government、Royal Commissions、Child Abuse、Sexual Offences、Federal - State Issues、Crime、Family and Relationships
-
-
----
 ### At Al Shaab camp, the human cost of Yemen's war is laid bare
 
 *2026-12-16 18:00｜Matthew Doran and Cherine Yazbeck*
@@ -115,16 +125,6 @@ Analysis has shown thousands of victim survivors would be left behind without an
 The ABC travels to the Al Shaab camp on the outskirts of Aden, where 180 displaced families face grave threats in a nation gripped by more than a decade of civil war.
 
 標籤：War、Foreign Aid、Refugees
-
-
----
-### Matildas defender wants mental health talk after stepbrother's death
-
-*2026-12-16 18:00｜Amanda Shalala*
-
-Wini Heatley lost her older stepbrother Josh to suicide a year ago. Now, she says she's ready to break down the taboo subject, in the hopes of helping others.
-
-標籤：Mental Health、Matildas、Sport、Suicide、Australia Soccer、Soccer
 
 
 ---
@@ -165,6 +165,26 @@ If a single issue — and individual — dominated the G20 meeting in Miami this
 Right-wing influencers, political volunteers, supporters and One Nation coordinators joined a WhatsApp group with one purpose: to get One Nation elected. Then "the purge" happened.
 
 標籤：One Nation
+
+
+---
+### Redress scheme to get $234m extension as government wrestles with backlog
+
+*2026-12-16 18:00｜Claudia Long*
+
+Analysis has shown thousands of victim survivors would be left behind without an extension to the national scheme.
+
+標籤：Federal Government、Royal Commissions、Child Abuse、Sexual Offences、Federal - State Issues、Crime、Family and Relationships
+
+
+---
+### Matildas defender wants mental health talk after stepbrother's death
+
+*2026-12-16 18:00｜Amanda Shalala*
+
+Wini Heatley lost her older stepbrother Josh to suicide a year ago. Now, she says she's ready to break down the taboo subject, in the hopes of helping others.
+
+標籤：Mental Health、Matildas、Sport、Suicide、Australia Soccer、Soccer
 
 
 ---
@@ -225,23 +245,3 @@ The same separatist militant group which struck the Barrick project site earlier
 The anti-immigration activist known as Tommy Robinson, whose real name Stephen Yaxley-Lennon, was found guilty in October.
 
 標籤：Courts、Print Media、Journalism
-
-
----
-### NZ residents told to stock three days of essentials amid cyber threats
-
-*2026-12-16 12:08｜Annabel Bowles*
-
-New Zealanders have also been encouraged to have at least two different bank accounts following a spike in cybercrime across the globe.
-
-標籤：Cyber Security、Cyber Crime
-
-
----
-### Josh Hazlewood joins Pat Cummins, ruled out of second Test against New Zealand
-
-*2026-12-16 10:28*
-
-Hazlewood, who missed the series-opening draw in Perth, is out of the Adelaide Test starting on Thursday because of lower back soreness.
-
-標籤：Cricket
