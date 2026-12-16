@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title><![CDATA[Deutsche Welle English（德國之聲英文）]]></title>
-  <updated>2026-12-16T05:47:00+00:00</updated>
+  <updated>2026-12-16T07:08:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/europe-us-and-australia-increasingly-buy-cocaine-from-latin-america/a-80231650?maca=en-rss-en-all-1573-rdf</id>
+    <title><![CDATA[Europe, US and Australia increasingly buy cocaine from Latin America]]></title>
+    <updated>2026-12-16T07:08:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Never before has so much cocaine been produced, consumed and seized worldwide. Europe's major cities face rising trafficking and drug abuse on the streets. Policymakers are struggling to find solutions.
+</p>]]></content>
+    <link href="https://www.dw.com/en/europe-us-and-australia-increasingly-buy-cocaine-from-latin-america/a-80231650?maca=en-rss-en-all-1573-rdf"/>
+    <summary><![CDATA[Never before has so much cocaine been produced, consumed and seized worldwide. Europe's major cities face rising trafficking and drug abuse on the streets. Policymakers are struggling to find solutions.]]></summary>
+    <category term="World"/>
+    <published>2026-12-16T07:08:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/us-ice-agent-who-killed-alex-pretti-charged-with-murder/a-80235612?maca=en-rss-en-all-1573-rdf</id>
     <title><![CDATA[US: ICE agent who killed Alex Pretti charged with murder]]></title>
@@ -55,13 +66,13 @@
     <published>2026-12-15T23:41:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.dw.com/en/germany-success-of-afd-puts-democracy-to-the-test/a-80229498?maca=en-rss-en-all-1573-rdf</id>
-    <title><![CDATA[Germany: Success of AfD puts democracy to the test]]></title>
+    <id>https://www.dw.com/en/germany-success-of-far-right-afd-puts-democracy-to-the-test/a-80229498?maca=en-rss-en-all-1573-rdf</id>
+    <title><![CDATA[Germany: Success of far-right AfD puts democracy to the test]]></title>
     <updated>2026-12-15T22:06:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Questions on identity, migration and democratic values have turned into major talking points in Germany, as the stellar rise of the Alternative for Germany (AfD) party upends values previously thought to be unshakable.
+    <content type="html"><![CDATA[<p>Questions of identity, migration and democratic values have turned into major talking points as the rise of the Alternative for Germany party marks a sharp turn from the postwar consensus.
 </p>]]></content>
-    <link href="https://www.dw.com/en/germany-success-of-afd-puts-democracy-to-the-test/a-80229498?maca=en-rss-en-all-1573-rdf"/>
-    <summary><![CDATA[Questions on identity, migration and democratic values have turned into major talking points in Germany, as the stellar rise of the Alternative for Germany (AfD) party upends values previously thought to be unshakable.]]></summary>
+    <link href="https://www.dw.com/en/germany-success-of-far-right-afd-puts-democracy-to-the-test/a-80229498?maca=en-rss-en-all-1573-rdf"/>
+    <summary><![CDATA[Questions of identity, migration and democratic values have turned into major talking points as the rise of the Alternative for Germany party marks a sharp turn from the postwar consensus.]]></summary>
     <category term="World"/>
     <published>2026-12-15T22:06:00+00:00</published>
   </entry>
@@ -218,17 +229,6 @@
     <summary><![CDATA[How do Nvidia's advanced AI chips reach China despite US export controls? DW examines supply chain weaknesses, chip smuggling and Washington's efforts to restrict remote access.]]></summary>
     <category term="Business"/>
     <published>2026-12-15T10:43:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/colombia-cuts-diplomatic-ties-with-cuba-and-nicaragua/a-80226434?maca=en-rss-en-all-1573-rdf</id>
-    <title><![CDATA[Colombia cuts diplomatic ties with Cuba and Nicaragua]]></title>
-    <updated>2026-12-15T10:16:00+00:00</updated>
-    <content type="html"><![CDATA[<p>President Abelardo de la Espriella had promised to sever ties with Cuba and Nicaragua during his presidential campaign. The Cuban government accused Bogota of "clear subordination" to US President Donald Trump
-</p>]]></content>
-    <link href="https://www.dw.com/en/colombia-cuts-diplomatic-ties-with-cuba-and-nicaragua/a-80226434?maca=en-rss-en-all-1573-rdf"/>
-    <summary><![CDATA[President Abelardo de la Espriella had promised to sever ties with Cuba and Nicaragua during his presidential campaign. The Cuban government accused Bogota of "clear subordination" to US President Donald Trump]]></summary>
-    <category term="News"/>
-    <published>2026-12-15T10:16:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/saxony-anhalt-s-afd-government-moves-to-defund-public-broadcaster/a-80227523?maca=en-rss-en-all-1573-rdf</id>

@@ -82,21 +82,9 @@
 
 个人数据保护委员会答复《8视界新闻网》询问时表示，委员会已知晓这起网安事故，并且正在调查中。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fthumbnail.png%3Fitok%3DrOAwrZQw&q=75" alt="20261215 plane"></div><p align="center"><em>20261215 plane</em></p>
+网络安全局也表示已知晓事件，并已联系曾兄弟就应对措施提出建议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797336009-image.jpg%3Fitok%3DW_F7hc4j&q=75" alt="20261215_TR_Leadup_ThemeSong"></div><p align="center"><em>20261215_TR_Leadup_ThemeSong</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F36_yzh_effie_lo_thumbnail_short_2_with_title.jpg%3Fitok%3DSz8k5OKB&q=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Funtitled_design_1.jpg%3Fitok%3DEHGXJDYx&q=75" alt="地铁上大骂女生衣着不当 警方：63岁妇女涉扰乱公共秩序助查"></div><p align="center"><em>地铁上大骂女生衣着不当 警方：63岁妇女涉扰乱公共秩序助查</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fparking-sg-app.png%3Fitok%3DzoepH6Op&q=75" alt="Parking.sg网安事故 黑客尝试入侵多达254次"></div><p align="center"><em>Parking.sg网安事故 黑客尝试入侵多达254次</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww16.mediacorp.sg%2F8world%2Fstatic%2Ffifa-images%2F240510-know-it-more-banner.png&q=75"></div>
 
 標籤：曾兄弟旅行社、Chan Brothers Travel、网安事件、资料外泄、data breach
 
@@ -122,11 +110,9 @@
 
 这名司机坦言目前辛苦了一天，可能也赚不了多少钱，如今无人驾驶汽车开始试行，可能会进一步加重他们的经济负担。首尔市政府计划在明年第一季，将无人驾驶德士增加到三辆，并争取在2028年，将服务扩展到江南等主要地区，到时将撤走车内安全员，并开始向乘客收费。市政府的目标是到了2030年时，能透过这项试点计划，累计收集1亿公里的自动驾驶学习数据，以帮助韩国企业，缩小同美国和中国等竞争对手的差距。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww16.mediacorp.sg%2F8world%2Fstatic%2Ffifa-images%2F240510-know-it-more-banner.png&q=75"></div>
 
 標籤：韩国、South Korea、无人驾驶、driverless car
 
@@ -151,10 +137,6 @@
 大批家属在东部奇纳库里的矿场外，焦急等待亲人的消息。这座位于西孟加拉邦的煤矿，星期天深夜发生爆炸，至少50名矿工受困井下。由于爆炸破坏矿井的通风系统，井下充斥浓烟和有毒气体，危险环境加上异常高温，加剧救援难度。也有部分救援人员在搜救过程中身体不适。
 
 这名男子说受困的女婿是家中支柱，如果女婿无法平安归来，两个家庭都会支离破碎。初步调查显示，爆炸可能是在开采煤炭时，因甲烷气体积聚而引发，导致矿井的通风系统受损。有矿工指在事发前曾反映上述问题，但管理层无视警告。另一名矿工也声称主管要求他保持沉默，继续钻孔放置炸药。印度煤矿工人协会发声明指，这起意外是一场严重忽视安全，以及缺乏适当监督机制造成的结果。西孟加拉邦首席部长表示，公司管理层在事故后逃离现场，还切断矿井电源。当局目前已经逮捕一名公司董事，以及另一名员工。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
 
 標籤：印度、India、煤矿场、爆炸、blast、coal mine
 
@@ -196,11 +178,7 @@
 
 截至今年11月底，新航集团的客运网络已覆盖35个国家和地区的139个目的地，货运网络则涵盖36个国家和地区的142个目的地。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww16.mediacorp.sg%2F8world%2Fstatic%2Ffifa-images%2F240510-know-it-more-banner.png&q=75"></div>
 
 標籤：新航、Singapore Airlines、营运数据
 
@@ -244,11 +222,7 @@
 
 法官因此驳回诉讼，并谕令原告支付1万6000元堂费和956.20元的相关开支，另加适用的消费税。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww16.mediacorp.sg%2F8world%2Fstatic%2Ffifa-images%2F240510-know-it-more-banner.png&q=75"></div>
 
 標籤：许晓沛、Iris Koh、Telegram、诽谤、defamation
 
@@ -294,21 +268,7 @@
 
 研究结果目前已发表在医学期刊《BMC Medicine》。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fthumbnail.png%3Fitok%3DrOAwrZQw&q=75" alt="20261215 plane"></div><p align="center"><em>20261215 plane</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797336009-image.jpg%3Fitok%3DW_F7hc4j&q=75" alt="20261215_TR_Leadup_ThemeSong"></div><p align="center"><em>20261215_TR_Leadup_ThemeSong</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F36_yzh_effie_lo_thumbnail_short_2_with_title.jpg%3Fitok%3DSz8k5OKB&q=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Funtitled_design_1.jpg%3Fitok%3DEHGXJDYx&q=75" alt="地铁上大骂女生衣着不当 警方：63岁妇女涉扰乱公共秩序助查"></div><p align="center"><em>地铁上大骂女生衣着不当 警方：63岁妇女涉扰乱公共秩序助查</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/parking-sg-app.png?w=800&ssl=1&quality=75" alt="Parking.sg网安事故 黑客尝试入侵多达254次"></div><p align="center"><em>Parking.sg网安事故 黑客尝试入侵多达254次</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww16.mediacorp.sg%2F8world%2Fstatic%2Ffifa-images%2F240510-know-it-more-banner.png&q=75"></div>
 
 標籤：乳房X光检查、mammogram、乳癌、breast cancer、新加坡科技研究局、A*star
 
@@ -354,17 +314,7 @@ Swee Lee表示，公司已审查服务供应商提交的报告，并就事件通
 
 个人资料保护委员会在回应CNA询问时表示，已获悉这起事件，并正联系相关方面，以获取更多资料。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fthumbnail.png%3Fitok%3DrOAwrZQw&q=75" alt="20261215 plane"></div><p align="center"><em>20261215 plane</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797336009-image.jpg%3Fitok%3DW_F7hc4j&q=75" alt="20261215_TR_Leadup_ThemeSong"></div><p align="center"><em>20261215_TR_Leadup_ThemeSong</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F36_yzh_effie_lo_thumbnail_short_2_with_title.jpg%3Fitok%3DSz8k5OKB&q=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Funtitled_design_1.jpg%3Fitok%3DEHGXJDYx&q=75" alt="地铁上大骂女生衣着不当 警方：63岁妇女涉扰乱公共秩序助查"></div><p align="center"><em>地铁上大骂女生衣着不当 警方：63岁妇女涉扰乱公共秩序助查</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fparking-sg-app.png%3Fitok%3DzoepH6Op&q=75" alt="Parking.sg网安事故 黑客尝试入侵多达254次"></div><p align="center"><em>Parking.sg网安事故 黑客尝试入侵多达254次</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww16.mediacorp.sg%2F8world%2Fstatic%2Ffifa-images%2F240510-know-it-more-banner.png&q=75"></div>
 
 標籤：Swee Lee、资料外泄、data breach、个人资料
 
@@ -398,9 +348,7 @@ Swee Lee表示，公司已审查服务供应商提交的报告，并就事件通
 
 特朗普则形容习近平是伟大的领导人，并表示，两人相互理解、相互尊重。他愿意同习近平保持密切交往，就美中关系重大问题坦诚深入沟通，促进两国战略稳定关系不断发展。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww16.mediacorp.sg%2F8world%2Fstatic%2Ffifa-images%2F240510-know-it-more-banner.png&q=75"></div>
 
 標籤：特朗普、习近平、Donald Trump、xijinping、America、China
 
@@ -436,11 +384,7 @@ Swee Lee表示，公司已审查服务供应商提交的报告，并就事件通
 
 其次是澳大利亚和文莱，分别有1122人和857人。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww16.mediacorp.sg%2F8world%2Fstatic%2Ffifa-images%2F240510-know-it-more-banner.png&q=75"></div>
 
 標籤：马来西亚、Malaysia、放弃国籍、新加坡、最多
 
@@ -480,11 +424,7 @@ Swee Lee表示，公司已审查服务供应商提交的报告，并就事件通
 
 她指出，系统性风险可能有限，但银行将面临融资交易减少及手续费收入下滑的冲击，而数据中心业务对业绩的巨大贡献，短期内恐怕难以完全由其他业务填补。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww16.mediacorp.sg%2F8world%2Fstatic%2Ffifa-images%2F240510-know-it-more-banner.png&q=75"></div>
 
 標籤：华侨银行、星展银行、大华银行、晶片出口
 
@@ -520,10 +460,6 @@ Swee Lee表示，公司已审查服务供应商提交的报告，并就事件通
 
 诗丽吉的骨灰将同丈夫的一样，分别安放在大皇宫和两座皇家寺庙。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
 標籤：泰国、王太后诗丽吉、火化、国葬
 
 
@@ -547,12 +483,6 @@ Swee Lee表示，公司已审查服务供应商提交的报告，并就事件通
 事故发生后一名15岁少年倒地不起，另一人则是手肘和膝盖受伤。（图：Tiktok/SWIMWITHUS）
 
 一群少年夜间在西海岸大路（West Coast Highway）上骑行时，与一辆摩托车发生碰撞，其中两名15岁骑士受伤送院。 这起事故发生在前天（14日）晚上8点40分左右，地点是朝惹兰布罗（Jalan Buroh）方向的西海岸大路。 根据Tiktok用户SWIMWITHUS上载的视频画面，一名穿着黑衣的少年倒在路旁，表情痛苦，旁边有一辆前轮已经毁坏的脚踏车。另有一名站在旁边的少年自称是倒地少年的朋友，他的右手肘受伤流血，左脚膝盖处也贴着贴布。 除了两人之外，另有至少四名少年出现在现场，路边也停着多辆脚车。 视频是由一名驾车路过现场并提供救援的男子拍下。该男子从车里的急救箱中取出贴布为受伤的少年贴上，并向少年解释在路上骑行时应该如何注意安全。 不久后，救护人员来到现场，在检查了倒地少年的伤势后，用担架将他送上救护车。 警方受询时表示，这起事故涉及一辆摩托车和两辆脚车。两名脚车骑士皆为15岁，他们在清醒状态下被送往医院，目前正在协助警方调查，相关事故的调查正在进行中。 民防部队受询时则表示，救护人员将两人送到了国大医院。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
 
 標籤：西海岸大路、夜间骑行活动、公路安全、脚踏车意外
 
@@ -578,11 +508,7 @@ Swee Lee表示，公司已审查服务供应商提交的报告，并就事件通
 
 兀兰关卡今早出境交通拥堵，前往马来西亚新山的通关时间一度超过两个小时。移民与关卡局今早（16日）9点55分在Facebook发文说，由于马来西亚方面的车龙回堵，导致兀兰关卡出境交通繁忙，预计通关将出现延误。根据手机应用Checkpoint.sg，早上10点51分左右，通过兀兰关卡前往新山，通关时间约需85分钟到130分钟。若通过兀兰关卡从新山入境我国，也需55至80分钟。在大士关卡方面，出境预计需时50至75分钟，入境则需25至35分钟。移民与关卡局建议旅客在出发前先查看交通状况，并关注当局的Facebook专页，以获取最新消息。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww16.mediacorp.sg%2F8world%2Fstatic%2Ffifa-images%2F240510-know-it-more-banner.png&q=75"></div>
 
 標籤：兀兰关卡、大士关卡、ica、移民与关卡局、陆交局
 
@@ -640,11 +566,7 @@ ActiveSG会员可使用积分全额支付健身房及游泳池通行证、体育
 
 会员可登录MyActiveSG+，查询积分余额、使用积分，以及查看可使用积分的体育活动和课程。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww16.mediacorp.sg%2F8world%2Fstatic%2Ffifa-images%2F240510-know-it-more-banner.png&q=75"></div>
 
 標籤：SG60 ActiveSG积分、ActiveSG、新加坡体育理事会、SportSG
 
@@ -695,10 +617,6 @@ ActiveSG会员可使用积分全额支付健身房及游泳池通行证、体育
 警方强调，酒后驾驶是极其危险且不负责任的行为，警方绝不姑息酒驾行为，并将严厉对付违例者。
 
 警方也提醒驾驶者，如果打算饮酒，就不应开车，而应选择乘搭德士、私召车或公共交通工具，另外也可使用代客驾驶服务，或安排没有饮酒的人开车送自己回家。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
 
 標籤：酒后驾驶、drink driving、疏忽驾驶
 
@@ -2466,6 +2384,8 @@ A组中国的陈雨菲也取得小组赛二连胜，她以21比9、21比19，轻
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_yj.jpg?w=800&ssl=1&quality=75"></div>
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ent_avengers-doomsday_16.jpg?w=800&ssl=1&quality=75" alt="（图：Disney+）"></div><p align="center"><em>（图：Disney+）</em></p>
+
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ent_avengers-doomsday_02.jpg?w=800&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ent_avengers-doomsday_11.jpg?w=800&ssl=1&quality=75"></div>
@@ -2578,6 +2498,8 @@ J.Sheon自2017年凭《街巷》崭露头角，随后以《巷子内》《结果
 
 ---
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ent_jsheon_01.jpg?w=800&ssl=1&quality=75" alt="（图：J.Sheon IG）"></div><p align="center"><em>（图：J.Sheon IG）</em></p>
+
 由滨海艺术中心呈献的第25届华艺节，将于2027年2月19日至28日登场，以10天的精彩节目欢庆农历新年。适逢火羊年，华艺节2027汇聚多位堪称华人艺术界“历代翘楚”（Greatest Of All Time，简称G.O.A.T.）的艺术家，既有观众熟悉的老朋友，也有首次亮相的新面孔，带来戏剧、音乐、舞蹈及传统艺术等多元节目。
 
 除了早前宣布的温蒂漫步、汉堡黄及声音玩具乐队将首度登上滨海艺术中心的舞台，华艺节2027再添音乐重头戏！
@@ -2625,10 +2547,6 @@ J.Sheon于2017年推出首张个人专辑《街巷》，凭借融合R&B、嘻哈
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_avengers-doomsday_16.jpg%3Fitok%3DVFyqXnhY&q=75" alt="“Avengers: Doomsday” 毁灭是为了新的开始"></div><p align="center"><em>“Avengers: Doomsday” 毁灭是为了新的开始</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_jsheon_01.jpg%3Fitok%3DTviTEyeY&q=75" alt="华艺节2027音乐阵容再升级，J.Sheon首办狮城大型个人专场"></div><p align="center"><em>华艺节2027音乐阵容再升级，J.Sheon首办狮城大型个人专场</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_tonyleung.png%3Fitok%3DQPeLPuXr&q=75"></div>
 
@@ -2772,6 +2690,52 @@ Shaw Theatres将于12月31日跨年夜，在Shaw Theatres Lido推出仅此一晚
 
 
 ---
+### 遇严重车祸腿骨断成4截，台语歌手蔡义德紧急输血保命！
+
+*2026-12-16 14:44｜vibes by 8world*
+
+摘要：有“台湾鸭王”称号的蔡义德，9日在台南演出后返家途中，于10日凌晨在云林县东势乡遇上严重车祸，座车与对向来车相撞后再撞电线杆。
+
+蔡义德大腿骨严重断成4截，历经8小时手术并输入3000cc血液抢救；女儿蔡多多曾昏迷2天，目前已顺利苏醒。
+
+蔡义德目前住院休养，经纪公司宣布原定26、27日在台中中兴大学惠荪堂举行的“声声不息演唱会”延期。
+
+蔡义德已向歌迷报平安，希望尽快康复，并期待2027年重返舞台与歌迷见面。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ent_tsaiyide.png?w=800&ssl=1&quality=75"></div>
+
+（综合讯）有“台湾鸭王”封号的台语歌手蔡义德，10日深夜结束演出后驾车载女儿回家，不幸遭遇重大车祸。女儿整整昏迷了2天，蔡义德自己则大腿骨严重断裂成4截，紧急输入3000cc血液才保住一命。经纪公司也宣布，原本26日要在台中举办的演唱会，确定延期。
+
+61岁的蔡义德，小时候罹患小儿麻痹，虽然身障，却是积极面对人生，除了发挥歌唱长才，更投入养鸭与食品事业，有"台湾番鸭王"与"生命斗士"称号，堂妹是知名台语歌手蔡秋凤。
+
+蔡义德父女两人，9日在台南庙会演出结束，座车却在10日凌晨，在云林县东势乡，与对向来车，发生猛烈撞击。
+
+车辆旋转了两圈后，撞上电线杆。蔡多多一度昏迷两天，所幸顺利苏醒。而蔡义德本人。大腿骨断成四截，经历长达8小时的手术抢救。
+
+蔡义德住院疗养中，最挂心的，还是原本预订26、27两天，要在台中中兴大学惠荪堂所举办，声声不息演唱会，但是，确定要延期。
+
+蔡义德透过声明，向关心他的歌迷报平安，希望大家能为他集气，自己也期待早日康复，2027年重新站上舞台与歌迷见面。
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+標籤：蔡义德
+
+
+---
 ### Lisa家人遭人身攻击，公司强硬出手采取法律行动
 
 *2026-12-16 14:26｜vibes by 8world*
@@ -2790,8 +2754,6 @@ LLOUD于15日发声明表示，已委托法律代理人处理相关案件，并�
 
 华艺节2027音乐阵容再升级，J.Sheon首办狮城大型个人专场
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_jsheon_01.jpg%3Fitok%3DTviTEyeY&q=75" alt="华艺节2027音乐阵容再升级，J.Sheon首办狮城大型个人专场"></div>
-
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ent_lisa.jpg?w=800&ssl=1&quality=75" alt="（图：Lisa IG）"></div><p align="center"><em>（图：Lisa IG）</em></p>
 
 （综合讯）韩国超人气女团BLACKPINK成员Lisa出道多年，拥有大批粉丝支持，却也屡屡成为网络恶意言论攻击的对象，甚至连家人都受到波及。
@@ -2808,7 +2770,7 @@ LLOUD于15日发声明表示，已委托法律代理人处理相关案件，并�
 
 Lisa惊喜现身BTS曼谷演唱会！台下害羞捂脸，后台惊喜同框J-Hope、柾国
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_lisa_j_hope_jungkok_01.jpg%3Fitok%3D9xN9e1yF&q=75" alt="Lisa惊喜现身BTS曼谷演唱会！台下害羞捂脸，后台惊喜同框J-Hope、柾国"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/20261207_ent_lisa_j_hope_jungkok_01.jpg?w=800&ssl=1&quality=75" alt="Lisa惊喜现身BTS曼谷演唱会！台下害羞捂脸，后台惊喜同框J-Hope、柾国"></div>
 
 BLACKPINK Lisa新MV取景地！曼谷文青新地图，从艺术馆玩到创意园区
 
@@ -2907,10 +2869,6 @@ Russo兄弟透露，“Avengers: Doomsday”部分重要桥段已保密多年，
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_avengers-doomsday_16.jpg%3Fitok%3DVFyqXnhY&q=75" alt="“Avengers: Doomsday” 毁灭是为了新的开始"></div><p align="center"><em>“Avengers: Doomsday” 毁灭是为了新的开始</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_jsheon_01.jpg%3Fitok%3DTviTEyeY&q=75" alt="华艺节2027音乐阵容再升级，J.Sheon首办狮城大型个人专场"></div><p align="center"><em>华艺节2027音乐阵容再升级，J.Sheon首办狮城大型个人专场</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ent_therussobrothers.jpg?w=800&ssl=1&quality=75" alt="（图：The Russo Brothers IG）"></div>
 
@@ -3044,7 +3002,7 @@ Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神�
 
 华艺节2027音乐阵容再升级，J.Sheon首办狮城大型个人专场
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_nickywu.jpg%3Fitok%3D23ATJYUj&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ent_nickywu.jpg?w=800&ssl=1&quality=75"></div>
 
 （综合讯）长年定居上海的吴奇隆，近日分享深夜煮泡面的“秘密橱柜”，一打开全都是台湾古早味泡面！
 
@@ -3058,19 +3016,19 @@ Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神�
 
 吴奇隆时隔33年香港献唱！梁咏琪秒变迷妹撒娇求抱抱，直呼美梦成真
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F30%2F20261130_ent_gigi-leung-nicky-wu.png%3Fitok%3DZ3NTbB45&q=75" alt="吴奇隆时隔33年香港献唱！梁咏琪秒变迷妹撒娇求抱抱，直呼美梦成真"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/30/20261130_ent_gigi-leung-nicky-wu.png?w=800&ssl=1&quality=75" alt="吴奇隆时隔33年香港献唱！梁咏琪秒变迷妹撒娇求抱抱，直呼美梦成真"></div>
 
 吴奇隆56岁生日感动落泪！镜头外传女性笑声意外引话题
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F03%2F20261103_ent_nicky-wu.jpg%3Fitok%3D-qOf9pfQ&q=75" alt="吴奇隆56岁生日感动落泪！镜头外传女性笑声意外引话题"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/03/20261103_ent_nicky-wu.jpg?w=800&ssl=1&quality=75" alt="吴奇隆56岁生日感动落泪！镜头外传女性笑声意外引话题"></div>
 
 吴奇隆突曝“不拍戏了”！亲揭近年重心转移，全放在这些事
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F05%2F20261005_ent_nicky-wu.jpg%3Fitok%3DYPqkqcvF&q=75" alt="吴奇隆突曝“不拍戏了”！亲揭近年重心转移，全放在这些事"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/05/20261005_ent_nicky-wu.jpg?w=800&ssl=1&quality=65" alt="吴奇隆突曝“不拍戏了”！亲揭近年重心转移，全放在这些事"></div>
 
 曾是亚运储备跆拳道选手，吴奇隆曾夺23冠135面奖牌！
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F01%2F20261001_ent_nickywu.jpeg%3Fitok%3Dfa0L7jm6&q=75" alt="曾是亚运储备跆拳道选手，吴奇隆曾夺23冠135面奖牌！"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/01/20261001_ent_nickywu.jpeg?w=800&ssl=1&quality=75" alt="曾是亚运储备跆拳道选手，吴奇隆曾夺23冠135面奖牌！"></div>
 
 2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！
 
@@ -3126,17 +3084,17 @@ ARMY看过来！韩国天团BTS即将在新加坡演出4晚，你的应援装备
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/20261211_ls_pandamart.png?w=800&ssl=1&quality=75" alt="（图：foodpanda）"></div><p align="center"><em>（图：foodpanda）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F19%2F20261019_ent_bts_01.jpg%3Fitok%3DDnNk6I4F&q=75" alt="全岛变身BTS粉丝乐园！新加坡12月迎东南亚独家“BTS THE CITY ARIRANG”活动"></div><p align="center"><em>全岛变身BTS粉丝乐园！新加坡12月迎东南亚独家“BTS THE CITY ARIRANG”活动</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/19/20261019_ent_bts_01.jpg?w=800&ssl=1&quality=75" alt="全岛变身BTS粉丝乐园！新加坡12月迎东南亚独家“BTS THE CITY ARIRANG”活动"></div><p align="center"><em>全岛变身BTS粉丝乐园！新加坡12月迎东南亚独家“BTS THE CITY ARIRANG”活动</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F10%2F20261110_ls_bts-the-city-arirang-singapore_03.jpg%3Fitok%3DAdP6hZIr&q=75" alt="BTS主题活动12月登陆新加坡！Orchard Central、Clarke Quay Central变身打卡圣地"></div><p align="center"><em>BTS主题活动12月登陆新加坡！Orchard Central、Clarke Quay Central变身打卡圣地</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/10/20261110_ls_bts-the-city-arirang-singapore_03.jpg?w=800&ssl=1&quality=75" alt="BTS主题活动12月登陆新加坡！Orchard Central、Clarke Quay Central变身打卡圣地"></div><p align="center"><em>BTS主题活动12月登陆新加坡！Orchard Central、Clarke Quay Central变身打卡圣地</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F10%2F20261110_ls_bts-the-city-arirang-singapore_0.jpg%3Fitok%3D3AH1fshs&q=75" alt="BTS旋风12月席卷狮城！无人机派对、烟花秀……全岛主题活动一次看"></div><p align="center"><em>BTS旋风12月席卷狮城！无人机派对、烟花秀……全岛主题活动一次看</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/10/20261110_ls_bts-the-city-arirang-singapore_0.jpg?w=800&ssl=1&quality=75" alt="BTS旋风12月席卷狮城！无人机派对、烟花秀……全岛主题活动一次看"></div><p align="center"><em>BTS旋风12月席卷狮城！无人机派对、烟花秀……全岛主题活动一次看</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F24%2F20261124_ls_travel_bts_arirang_mandai.jpg%3Fitok%3DnAm3J7Xp&q=75" alt="BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食"></div><p align="center"><em>BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/24/20261124_ls_travel_bts_arirang_mandai.jpg?w=800&ssl=1&quality=75" alt="BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食"></div><p align="center"><em>BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/05/20261205_ent_bts.jpeg?w=800&ssl=1&quality=75" alt="BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有"></div><p align="center"><em>BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts.jpeg%3Fitok%3DKcHaPb3w&q=75" alt="BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有"></div><p align="center"><em>BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts_02_0.jpg%3Fitok%3DbCp45H9j&q=75" alt="圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空"></div><p align="center"><em>圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/05/20261205_ent_bts_02_0.jpg?w=800&ssl=1&quality=75" alt="圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空"></div><p align="center"><em>圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空</em></p>
 
 ---
 
@@ -3212,13 +3170,13 @@ Stadium Riverside Walk开放“The Kallang Feel Alive Zone”，设有应援练�
 
 “The Kallang Feel Alive Zone”及限定贴纸兑换活动将持续至12月22日，地点为Stadium Riverside Walk（1 Stadium Drive）。更多活动详情可浏览The Kallang官方网站或下载The Kallang App。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_lisa_j_hope_jungkok_01.jpg%3Fitok%3D9xN9e1yF&q=75" alt="Lisa惊喜现身BTS曼谷演唱会！台下害羞捂脸，后台惊喜同框J-Hope、柾国"></div><p align="center"><em>Lisa惊喜现身BTS曼谷演唱会！台下害羞捂脸，后台惊喜同框J-Hope、柾国</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/20261207_ent_lisa_j_hope_jungkok_01.jpg?w=800&ssl=1&quality=75" alt="Lisa惊喜现身BTS曼谷演唱会！台下害羞捂脸，后台惊喜同框J-Hope、柾国"></div><p align="center"><em>Lisa惊喜现身BTS曼谷演唱会！台下害羞捂脸，后台惊喜同框J-Hope、柾国</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts_02_0.jpg%3Fitok%3DbCp45H9j&q=75" alt="圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空"></div><p align="center"><em>圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/05/20261205_ent_bts_02_0.jpg?w=800&ssl=1&quality=75" alt="圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空"></div><p align="center"><em>圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/05/20261205_ent_bts.jpeg?w=800&ssl=1&quality=75" alt="BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有"></div><p align="center"><em>BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts.jpeg%3Fitok%3DKcHaPb3w&q=75" alt="BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有"></div><p align="center"><em>BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F24%2F20261124_ls_travel_bts_arirang_mandai.jpg%3Fitok%3DnAm3J7Xp&q=75" alt="BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食"></div><p align="center"><em>BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/24/20261124_ls_travel_bts_arirang_mandai.jpg?w=800&ssl=1&quality=75" alt="BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食"></div><p align="center"><em>BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食</em></p>
 
 ---
 
@@ -3274,15 +3232,15 @@ ARMY最关注的官方应援棒当然也没有缺席！现场售卖BTS第4代官
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/05/20261205_ent_bts_02.jpeg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F24%2F20261124_ls_travel_bts_arirang_mandai.jpg%3Fitok%3DnAm3J7Xp&q=75" alt="BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食"></div><p align="center"><em>BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/24/20261124_ls_travel_bts_arirang_mandai.jpg?w=800&ssl=1&quality=75" alt="BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食"></div><p align="center"><em>BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts_02_0.jpg%3Fitok%3DbCp45H9j&q=75" alt="圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空"></div><p align="center"><em>圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/05/20261205_ent_bts_02_0.jpg?w=800&ssl=1&quality=75" alt="圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空"></div><p align="center"><em>圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F10%2F20261110_ls_bts-the-city-arirang-singapore_0.jpg%3Fitok%3D3AH1fshs&q=75" alt="BTS旋风12月席卷狮城！无人机派对、烟花秀……全岛主题活动一次看"></div><p align="center"><em>BTS旋风12月席卷狮城！无人机派对、烟花秀……全岛主题活动一次看</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/10/20261110_ls_bts-the-city-arirang-singapore_0.jpg?w=800&ssl=1&quality=75" alt="BTS旋风12月席卷狮城！无人机派对、烟花秀……全岛主题活动一次看"></div><p align="center"><em>BTS旋风12月席卷狮城！无人机派对、烟花秀……全岛主题活动一次看</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F10%2F20261110_ls_bts-the-city-arirang-singapore_03.jpg%3Fitok%3DAdP6hZIr&q=75" alt="BTS主题活动12月登陆新加坡！Orchard Central、Clarke Quay Central变身打卡圣地"></div><p align="center"><em>BTS主题活动12月登陆新加坡！Orchard Central、Clarke Quay Central变身打卡圣地</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/10/20261110_ls_bts-the-city-arirang-singapore_03.jpg?w=800&ssl=1&quality=75" alt="BTS主题活动12月登陆新加坡！Orchard Central、Clarke Quay Central变身打卡圣地"></div><p align="center"><em>BTS主题活动12月登陆新加坡！Orchard Central、Clarke Quay Central变身打卡圣地</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F19%2F20261019_ent_bts_01.jpg%3Fitok%3DDnNk6I4F&q=75" alt="全岛变身BTS粉丝乐园！新加坡12月迎东南亚独家“BTS THE CITY ARIRANG”活动"></div><p align="center"><em>全岛变身BTS粉丝乐园！新加坡12月迎东南亚独家“BTS THE CITY ARIRANG”活动</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/19/20261019_ent_bts_01.jpg?w=800&ssl=1&quality=75" alt="全岛变身BTS粉丝乐园！新加坡12月迎东南亚独家“BTS THE CITY ARIRANG”活动"></div><p align="center"><em>全岛变身BTS粉丝乐园！新加坡12月迎东南亚独家“BTS THE CITY ARIRANG”活动</em></p>
 
 ---
 
@@ -3640,7 +3598,7 @@ MBTI 中的 “F” 人阿哲选了新专辑中的《相似形》： “ 我们�
 
 材料：方形鱼鳔/1大块鸡上汤A/1杯盐A（煨鱼鳔用）/少许盐B（备用调味）/半茶匙粟粉A（上浆用）/1汤匙粟粉B（拌汁用）/2汤匙清水/2汤匙鱼胶/250g肉碎/250g马蹄（去皮剁碎）/5个鱼露/2汤匙胡椒粉/半茶匙麻油A/半茶匙西兰花/150g食油/半汤匙鸡上汤B/¾杯粟粉C（加水调成粟粉水，用于勾芡）/2茶匙麻油B/半茶匙做法：1. 将方形鱼鳔放入平底锅，加入鸡上汤A及盐A，以中火慢煮至鱼鳔变柔软，汤汁逐渐收干。关火后取出放凉，切成12块大小均匀的小方块备用。2. 准备一个大碗，加入鱼胶、肉碎、马蹄碎、鱼露、胡椒粉及麻油A。用筷子朝同一个方向持续搅拌，直到所有材料充分混合，肉馅出现黏性。将肉馅拿起，反复摔打数次，让鱼胶与肉碎充分融合，增加肉馅的黏性与弹性。最后将肉馅平均分成12份备用。3. 将切好的鱼鳔块平放在工作台上，表面轻轻抹上一层薄薄的粟粉。取一份肉馅放在鱼鳔上，用手轻轻压实，让肉馅与鱼鳔紧密贴合。再用少许粟粉水轻轻刷在肉馅表面，使表面更加平滑。依次完成12件，整齐排列在蒸盘中。4. 蒸锅预先烧滚水，将酿好的鱼鳔放入蒸锅。盖上锅盖，以大火蒸约15分钟，确保肉馅中心完全熟透后，取出备用。5. 西兰花切成小朵，放入滚水中焯烫至熟。捞起后沥干水分，整齐摆放在盘子四周，作为配菜及装饰。6. 锅中加入食油，倒入鸡上汤B。加入预先调匀的粟粉水及麻油B，以中小火不断搅拌，煮至芡汁滚起，呈现透明、滑顺且略带浓稠的状态即可。7. 将蒸好的酿鱼鳔整齐排入盘中，周围摆上烫熟的西兰花。最后把刚煮好的鸡汤芡汁均匀淋在酿鱼鳔上，即成。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261216_ls_food_fish-maw-with-meatballs-recipe.jpeg%3Fitok%3DQfVcLa1h&q=75" alt="（食谱、图：Mr. Peter Cooking Show FB）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261216_ls_food_fish-maw-with-meatballs-recipe.jpeg?w=800&ssl=1&quality=70" alt="（食谱、图：Mr. Peter Cooking Show FB）"></div>
 
 （食谱、图：Mr. Peter Cooking Show FB）
 
@@ -3648,19 +3606,19 @@ MBTI 中的 “F” 人阿哲选了新专辑中的《相似形》： “ 我们�
 
 1. 将方形鱼鳔放入平底锅，加入鸡上汤A及盐A，以中火慢煮至鱼鳔变柔软，汤汁逐渐收干。关火后取出放凉，切成12块大小均匀的小方块备用。 2. 准备一个大碗，加入鱼胶、肉碎、马蹄碎、鱼露、胡椒粉及麻油A。用筷子朝同一个方向持续搅拌，直到所有材料充分混合，肉馅出现黏性。将肉馅拿起，反复摔打数次，让鱼胶与肉碎充分融合，增加肉馅的黏性与弹性。最后将肉馅平均分成12份备用。 3. 将切好的鱼鳔块平放在工作台上，表面轻轻抹上一层薄薄的粟粉。取一份肉馅放在鱼鳔上，用手轻轻压实，让肉馅与鱼鳔紧密贴合。再用少许粟粉水轻轻刷在肉馅表面，使表面更加平滑。依次完成12件，整齐排列在蒸盘中。 4. 蒸锅预先烧滚水，将酿好的鱼鳔放入蒸锅。盖上锅盖，以大火蒸约15分钟，确保肉馅中心完全熟透后，取出备用。 5. 西兰花切成小朵，放入滚水中焯烫至熟。捞起后沥干水分，整齐摆放在盘子四周，作为配菜及装饰。 6. 锅中加入食油，倒入鸡上汤B。加入预先调匀的粟粉水及麻油B，以中小火不断搅拌，煮至芡汁滚起，呈现透明、滑顺且略带浓稠的状态即可。 7. 将蒸好的酿鱼鳔整齐排入盘中，周围摆上烫熟的西兰花。最后把刚煮好的鸡汤芡汁均匀淋在酿鱼鳔上，即成。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F05%2F20261005_ls_food_sweet-and-sour_pork-meatballs-recipe.jpeg%3Fitok%3D_O7gUP-0&q=75" alt="食谱：咕咾肉丸子"></div><p align="center"><em>食谱：咕咾肉丸子</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/05/20261005_ls_food_sweet-and-sour_pork-meatballs-recipe.jpeg?w=800&ssl=1&quality=75" alt="食谱：咕咾肉丸子"></div><p align="center"><em>食谱：咕咾肉丸子</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F07%2F20260907_ls_food_braised-meatballs-with-winter-melon.jpeg%3Fitok%3D-FQtV0hz&q=75" alt="食谱：冬瓜炖肉丸"></div><p align="center"><em>食谱：冬瓜炖肉丸</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/07/20260907_ls_food_braised-meatballs-with-winter-melon.jpeg?w=800&ssl=1&quality=75" alt="食谱：冬瓜炖肉丸"></div><p align="center"><em>食谱：冬瓜炖肉丸</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F10%2F20260710_ls_food_crispy-curry-meatball-recipe.jpeg%3Fitok%3DpVy3fNsK&q=75" alt="食谱：咖喱肉丸"></div><p align="center"><em>食谱：咖喱肉丸</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/07/10/20260710_ls_food_crispy-curry-meatball-recipe.jpeg?w=800&ssl=1&quality=75" alt="食谱：咖喱肉丸"></div><p align="center"><em>食谱：咖喱肉丸</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F30%2F20260630_ls_food_mangho-meat-ball-recipe.jpeg%3Fitok%3D1ZmEZS47&q=75" alt="食谱：芒果肉丸"></div><p align="center"><em>食谱：芒果肉丸</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/06/30/20260630_ls_food_mangho-meat-ball-recipe.jpeg?w=800&ssl=1&quality=75" alt="食谱：芒果肉丸"></div><p align="center"><em>食谱：芒果肉丸</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F31%2F20260331_ls_food_braised-pork-meatball-recipe.jpeg%3Fitok%3DQGwCpkvM&q=75" alt="食谱：红烧肉丸"></div><p align="center"><em>食谱：红烧肉丸</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/31/20260331_ls_food_braised-pork-meatball-recipe.jpeg?w=800&ssl=1&quality=75" alt="食谱：红烧肉丸"></div><p align="center"><em>食谱：红烧肉丸</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F15%2F20251015_ls_food_fried-meat-ball-recipe.jpg%3Fitok%3D4rwMi6Qg&q=75" alt="食谱：炸猪肉丸"></div><p align="center"><em>食谱：炸猪肉丸</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/15/20251015_ls_food_fried-meat-ball-recipe.jpg?w=800&ssl=1&quality=75" alt="食谱：炸猪肉丸"></div><p align="center"><em>食谱：炸猪肉丸</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F07%2F20250707-_ls_food_meat-ball-recipe.jpg%3Fitok%3DhHb1E4sn&q=75" alt="食谱：苏打饼炸肉丸"></div><p align="center"><em>食谱：苏打饼炸肉丸</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/07/20250707-_ls_food_meat-ball-recipe.jpg?w=800&ssl=1&quality=75" alt="食谱：苏打饼炸肉丸"></div><p align="center"><em>食谱：苏打饼炸肉丸</em></p>
 
 ---
 
@@ -3784,7 +3742,7 @@ Tenderfresh所有餐点均获halal认证。以上所列价格全为净价。
 
 其他新菜包括搭配烧烤酱的山核桃木烟熏猪肋排（Hickory-smoked Barbecued Pork Rib, $170），以及佐以罗勒青酱奶油及柠檬的酥皮三文鱼（Salmon en Croûte, $180），两者皆可供4至6人分享。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/20261214_ls_pan-pacific-festive-takeaways.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/20261214_ls_pan-pacific-festive-takeaways.jpg?w=800&ssl=1&quality=70"></div>
 
 （图：Pan Pacific Singapore）
 
@@ -3946,13 +3904,13 @@ A. 迫不及待先夹鸡肉，先尝最精华的部分，再吃鸡饭 B. 先扒�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_bodysos_is-steamed-food-always-healthy_01.jpg%3Fitok%3DABFnc7vn&q=75" alt="（图：Pexels）"></div><p align="center"><em>（图：Pexels）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_bodysos_is-steamed-food-always-healthy_01.jpg?w=800&ssl=1&quality=75" alt="（图：Pexels）"></div><p align="center"><em>（图：Pexels）</em></p>
 
 不少人以为清蒸无需高温油炸、能锁住原味，便是最健康的烹饪方式。
 
 然而，食物是否健康取决于食材本身、加工程度与调味。若原料自带高油、高盐或高糖，即便不加一滴油，清蒸后依然是身体负担。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_bodysos_is-steamed-food-always-healthy_02.jpg%3Fitok%3DnIbKS0Gp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_bodysos_is-steamed-food-always-healthy_02.jpg?w=800&ssl=1&quality=75"></div>
 
 梅菜扣肉、粉蒸肉、蒸排骨多选用五花肉、猪小排等高脂部位，即便蒸出部分油脂，肉质本身与吸油的米粉、酱汁依然热量惊人。
 
@@ -3964,7 +3922,7 @@ A. 迫不及待先夹鸡肉，先尝最精华的部分，再吃鸡饭 B. 先扒�
 
 糯米鸡、荷叶饭、蒸年糕等以支链淀粉为主，极易消化并引起血糖快速飙升；若再包入腊肠、五花肉和咸蛋黄，热量与钠含量更是成倍叠加。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_bodysos_is-steamed-food-always-healthy_03.jpg%3Fitok%3DLp9877wF&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_bodysos_is-steamed-food-always-healthy_03.jpg?w=800&ssl=1&quality=75"></div>
 
 臭豆腐、霉千张、腐乳等在腌制过程中加入大量食盐，即便清蒸也改变不了高钠本质，长期过量摄取会推高血压与心血管疾病风险。
 
@@ -3976,13 +3934,13 @@ A. 迫不及待先夹鸡肉，先尝最精华的部分，再吃鸡饭 B. 先扒�
 
 做减法调味：多用葱、姜、蒜、香菜提鲜，严格控制酱油、耗油等高钠调料的用量，避开加工肉类与厚重酱汁。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F20261016_ls_bodysos_what-happens-if-you-eat-oxidized-food_01.png%3Fitok%3D24S6XpVC&q=75" alt="食物氧化了，吃了会怎样？"></div><p align="center"><em>食物氧化了，吃了会怎样？</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/16/20261016_ls_bodysos_what-happens-if-you-eat-oxidized-food_01.png?w=800&ssl=1&quality=75" alt="食物氧化了，吃了会怎样？"></div><p align="center"><em>食物氧化了，吃了会怎样？</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F28%2F20260928_ls_bodysos_ways-to-balance-up-high-sodium-food_01.jpg%3Fitok%3DhByERyD7&q=75" alt="躲不开的盐 把这套“钾钠搭配法”融入日常饮食中"></div><p align="center"><em>躲不开的盐 把这套“钾钠搭配法”融入日常饮食中</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/28/20260928_ls_bodysos_ways-to-balance-up-high-sodium-food_01.jpg?w=800&ssl=1&quality=75" alt="躲不开的盐 把这套“钾钠搭配法”融入日常饮食中"></div><p align="center"><em>躲不开的盐 把这套“钾钠搭配法”融入日常饮食中</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F09%2F20260709_ls_bodyss_healthy-ingredients-that-become-unhealhy_01.jpeg%3Fitok%3D1P4sYjyD&q=75" alt="这些健康的原型食材，被一步步加工成了垃圾食品！"></div><p align="center"><em>这些健康的原型食材，被一步步加工成了垃圾食品！</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/07/09/20260709_ls_bodyss_healthy-ingredients-that-become-unhealhy_01.jpeg?w=800&ssl=1&quality=75" alt="这些健康的原型食材，被一步步加工成了垃圾食品！"></div><p align="center"><em>这些健康的原型食材，被一步步加工成了垃圾食品！</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F18%2F20260318_ls_bodysps_soup-may-be-harmful.jpeg%3Fitok%3D9AFNQx-c&q=75" alt="一碗汤，怎么就变成了“垃圾食物”？"></div><p align="center"><em>一碗汤，怎么就变成了“垃圾食物”？</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/18/20260318_ls_bodysps_soup-may-be-harmful.jpeg?w=800&ssl=1&quality=75" alt="一碗汤，怎么就变成了“垃圾食物”？"></div><p align="center"><em>一碗汤，怎么就变成了“垃圾食物”？</em></p>
 
 ---
 
@@ -4006,11 +3964,11 @@ A. 迫不及待先夹鸡肉，先尝最精华的部分，再吃鸡饭 B. 先扒�
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_sh.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ls_singapore-chinese-music-competition-2.jpg%3Fitok%3DZNxV-Bko&q=75" alt="（图：主办方提供）"></div><p align="center"><em>（图：主办方提供）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_singapore-chinese-music-competition-2.jpg?w=800&ssl=1&quality=75" alt="（图：主办方提供）"></div><p align="center"><em>（图：主办方提供）</em></p>
 
 从7岁孩童到38岁成人，386名华乐好手同台较劲，谁能脱颖而出？第4届新加坡华乐比赛（Singapore Chinese Music Competition，简称SCMC）圆满落幕，19岁二胡演奏者焦惠凭一曲《第二二胡狂想曲》摘下卓越组大奖，赢走1万元奖金；板胡演奏者林祐辰则拿下“观众投选奖”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ls_singapore-chinese-music-competition-1.jpg%3Fitok%3Dti0rA2OG&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_singapore-chinese-music-competition-1.jpg?w=800&ssl=1&quality=75"></div>
 
 由新加坡华乐团主办的2年一度新加坡华乐比赛，从11月24日至12月12日举行。经过近3周的激烈角逐，共有67名独奏参赛者及6个组合夺得各组别奖项。文化、社区及青年部长兼教育部第二部长梁振伟担任昨晚（12日）卓越组决赛暨颁奖典礼的主宾。
 
@@ -4022,7 +3980,7 @@ A. 迫不及待先夹鸡肉，先尝最精华的部分，再吃鸡饭 B. 先扒�
 
 焦惠在国际赛场上也有亮眼表现，曾于2017年获得柏林夏季国际音乐比赛二胡一等奖，今年更在第3届敦煌杯南洋艺术学院二胡国际比赛及第7届南洋国际音乐大赛中摘银。她近期也考入新加坡国家青年华乐团。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ls_singapore-chinese-music-competition-3.jpg%3Fitok%3DozDd3gN_&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_singapore-chinese-music-competition-3.jpg?w=800&ssl=1&quality=75"></div>
 
 除了专业评委选出的大奖得主，现场观众也有机会为自己心仪的演奏者投票。林祐辰以富有感染力的板胡演奏赢得观众青睐，获颁“观众投选奖”，奖金为1000元。
 
@@ -4164,7 +4122,7 @@ ARTBOX也邀10名创意及表演艺术工作者参与，带来现场演出、开
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_lau-pa-sat-_1.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_lau-pa-sat-_2.jpg?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_lau-pa-sat-_2.jpg?w=800&ssl=1&quality=65"></div>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_lau-pa-sat-_4.jpg?w=800&ssl=1&quality=75"></div>
 
@@ -4188,17 +4146,17 @@ ARTBOX也邀10名创意及表演艺术工作者参与，带来现场演出、开
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_sceneca-square-_1.jpeg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_sceneca-square-_1_1.jpg?w=800&ssl=1&quality=40"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_sceneca-square-_1_1.jpg?w=800&ssl=1&quality=35"></div>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_sceneca-square-_2.jpeg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_sceneca-square-_2_1.jpg?w=800&ssl=1&quality=40"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_sceneca-square-_2_1.jpg?w=800&ssl=1&quality=35"></div>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_sceneca-square-_3.jpg?w=800&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_sceneca-square-_4.jpg?w=800&ssl=1&quality=60"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_sceneca-square-_5.jpg?w=800&ssl=1&quality=65"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_sceneca-square-_5.jpg?w=800&ssl=1&quality=60"></div>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_sceneca-square-_6.jpg?w=800&ssl=1&quality=75"></div>
 
@@ -4214,7 +4172,7 @@ ARTBOX也邀10名创意及表演艺术工作者参与，带来现场演出、开
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_chijmes-1_1_0.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_chijmes-1_5.jpg?w=800&ssl=1&quality=60"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_chijmes-1_5.jpg?w=800&ssl=1&quality=55"></div>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_chijmes-1_17.jpg?w=800&ssl=1&quality=75"></div>
 
@@ -4226,7 +4184,7 @@ ARTBOX也邀10名创意及表演艺术工作者参与，带来现场演出、开
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_chijmes-1_3.png?w=800&ssl=1&quality=70"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_chijmes-1_3_0.jpg?w=800&ssl=1&quality=40"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_chijmes-1_3_0.jpg?w=800&ssl=1&quality=35"></div>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_chijmes-1_4.jpg?w=800&ssl=1&quality=75"></div>
 
@@ -4244,7 +4202,7 @@ ARTBOX也邀10名创意及表演艺术工作者参与，带来现场演出、开
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_chijmes-1_14.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_chijmes-1_15.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_chijmes-1_15.jpg?w=800&ssl=1&quality=70"></div>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_chijmes-1_13.jpg?w=800&ssl=1&quality=75"></div>
 
@@ -4324,7 +4282,7 @@ WEAVE商场也安排了现场音乐表演、圣诞颂歌、亲子娱乐活动，
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_uss-_7.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_uss-_10.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_uss-_10.jpg?w=800&ssl=1&quality=70"></div>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_uss-_9.jpg?w=800&ssl=1&quality=75"></div>
 
@@ -4334,7 +4292,7 @@ WEAVE商场也安排了现场音乐表演、圣诞颂歌、亲子娱乐活动，
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_uss-_13.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_uss-_14.jpg?w=800&ssl=1&quality=65"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_uss-_14.jpg?w=800&ssl=1&quality=60"></div>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_uss-_15.jpg?w=800&ssl=1&quality=75"></div>
 
@@ -4370,15 +4328,15 @@ WEAVE商场也安排了现场音乐表演、圣诞颂歌、亲子娱乐活动，
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_orchardgateway-_13.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_orchardgateway-_14.jpg?w=800&ssl=1&quality=60"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_orchardgateway-_14.jpg?w=800&ssl=1&quality=55"></div>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_orchardgateway-_15.jpg?w=800&ssl=1&quality=60"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_orchardgateway-_16.jpg?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_orchardgateway-_16.jpg?w=800&ssl=1&quality=65"></div>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_orchardgateway-_17.jpg?w=800&ssl=1&quality=60"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_orchardgateway-_18.jpg?w=800&ssl=1&quality=65"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_orchardgateway-_18.jpg?w=800&ssl=1&quality=60"></div>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_orchardgateway-_19.jpg?w=800&ssl=1&quality=75"></div>
 
@@ -4388,7 +4346,7 @@ WEAVE商场也安排了现场音乐表演、圣诞颂歌、亲子娱乐活动，
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_orchardgateway-_22.jpg?w=800&ssl=1&quality=55"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_orchardgateway-_31.jpg?w=800&ssl=1&quality=55"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_orchardgateway-_31.jpg?w=800&ssl=1&quality=50"></div>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_orchardgateway-_30.jpg?w=800&ssl=1&quality=75"></div>
 
@@ -4444,7 +4402,7 @@ WEAVE商场也安排了现场音乐表演、圣诞颂歌、亲子娱乐活动，
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/29/20261129_ls_mario-vivocity-_1_1.jpg?w=800&ssl=1&quality=65"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/29/20261129_ls_mario-vivocity-_2.jpg?w=800&ssl=1&quality=60"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/29/20261129_ls_mario-vivocity-_2.jpg?w=800&ssl=1&quality=55"></div>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/29/20261129_ls_mario-vivocity-_3.jpg?w=800&ssl=1&quality=75"></div>
 
@@ -4476,9 +4434,9 @@ VivoCity今年推出 “Super Mario Holiday Power-Up” ，将经典电玩世界
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_marina-square-_3.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_marina-square-_5.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_marina-square-_5.jpg?w=800&ssl=1&quality=70"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_marina-square-_6.jpg?w=800&ssl=1&quality=35"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_marina-square-_6.jpg?w=800&ssl=1&quality=30"></div>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_marina-square-_7.jpg?w=800&ssl=1&quality=75"></div>
 
@@ -4488,7 +4446,7 @@ VivoCity今年推出 “Super Mario Holiday Power-Up” ，将经典电玩世界
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_marina-square-_9.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_marina-square-_12.jpg?w=800&ssl=1&quality=30"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_marina-square-_12.jpg?w=800&ssl=1&quality=25"></div>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_marina-square-_11.jpg?w=800&ssl=1&quality=75"></div>
 
@@ -4551,75 +4509,3 @@ VivoCity今年推出 “Super Mario Holiday Power-Up” ，将经典电玩世界
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：圣诞2026、Sentosa Sensoryscape、Marina Square、monopoly、VivoCity、Super Mario、Orchardgateway、Butterbear、Resorts World Sentosa、Universal Studios Singapore
-
-
----
-### 日本旅游别再花冤枉钱！9个省钱神招，药妆还能折上折
-
-*2026-12-13 17:14｜陈宝珠*
-
-摘要：文章整理9个日本旅游省钱技巧，涵盖交通、购物、住宿和乐园玩法，提醒旅客别因买错Pass、忽略折扣或盲目跟风消费而超支。
-
-交通方面，JR Pass、地铁Pass和Green Car未必最划算，应先按行程比价；大阪、京都及东京近郊的一日优惠套票，适合跑多个景点时使用。
-
-购物时别只看爆款，药妆和电器可先比价，再查松本清、Bic Camera等游客优惠券；日本11月退税新制实施后，部分优惠仍可配合退税。
-
-住宿与玩乐方面，可考虑上野、人形町、滨松町等交通方便但房价较友善的地区；主题乐园则可先确认Single Rider，未必需要加买Fast Pass。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_japan_01.jpg?w=800&ssl=1&quality=60" alt="（图：Pexels）"></div><p align="center"><em>（图：Pexels）</em></p>
-
-日本好买好逛好玩，但钱包也特别容易失守。从买错交通Pass，到药妆店漏领优惠券，有些钱花得冤自己还蒙在鼓里。这9招帮你守住荷包，把旅费花在真正值得的地方！
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_japan_jr.jpg?w=800&ssl=1&quality=75" alt="（图：Japan Rail Pass官网）"></div>
-
-（图：Japan Rail Pass官网）
-
-全国版JR Pass的7日普通车厢票价，官网购买¥50,000（约S$405），海外代理则要¥53,000（约S$430）。光在东京、大阪市区玩，通常很难回本。先用Google Maps估算车费，再比较单买车票或地区Pass，别为了回本硬把假期玩成铁路马拉松。
-
-想体验新干线，不必一上车就升级Green Car。普通车厢已有舒适座椅，省下的钱够多吃几顿好料。订票前还可上smartEX查询EX Hayatoku早鸟优惠，部分路线提前1至21天预订有折扣。
-
-东京Tokyo Subway Ticket有24、48及72小时版本，票价分别为¥1,000（约S$8）、¥1,500（约S$12）及¥2,000（约S$16）。以24小时券为例，搭6趟地铁肯定划算，但如果只搭两三趟，刷Suica或PASMO可能更省。注意，这款通票仅适用于东京Metro地铁及都营地铁，不包括JR线路，买之前先看行程。
-
-日本各地都有观光套票，买对了能省不少。例如大阪周游卡1日券¥3,500（约S$28），包含地铁及约40个景点入场；京都地铁巴士1日券¥1,100（约S$9），适合一天跑多个景点。东京近郊也有镰仓、箱根等优惠套票。不过先算好路线和搭乘次数，别为了省钱买Pass，结果反而亏了。
-
-看到小红书推荐就整篮扫货？先冷静！松本清、Sundrug、Welcia等连锁店，即使同款商品也可能有价差。热门药妆不一定比新加坡便宜，先比价再下手，免得囤了一堆还得扛回国，行李超重又多花一笔。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_japan_coupon.jpg?w=800&ssl=1&quality=75" alt="（图：松本清官网）"></div><p align="center"><em>（图：松本清官网）</em></p>
-
-这招超容易被忽略。松本清官方游客优惠券，消费满¥10,000（约S$81）享3%折扣、满¥30,000（约S$243）享5%、满¥50,000（约S$405）享7%，还能配合退税。Bic Camera也有最高7%额外折扣，部分百货公司如高岛屋、伊势丹也提供外国游客专属优惠。结账前搜店名加上游客优惠券，几秒钟可能就省下一笔！
-
-日本11月实施退税新制后，这些优惠券仍可配合退税使用，但须留意适用商品及使用条件。
-
-松本清优惠券： https://matsumotokiyoshi.net/coupon
-
-Bic Camera优惠券： https://livejapan.com/public/operation/coupon/biccamera/en.html
-
-以东京住宿为例，别只盯着新宿、涩谷这些热门地带，不仅房价贵，房间还可能小得怀疑人生。上野可搭Skyliner直达成田机场，而近来人气渐涨的人形町、滨松町也值得挖宝，邻近车站可搭直通列车往返羽田及成田机场。交通方便，房价也有机会更亲民，省钱不必牺牲便利。
-
-订日本酒店别只看Agoda、Booking.com，官网可能藏着更好的优惠！例如东横INN（Toyoko Inn）部分酒店推出连住优惠，第2、3晚各省¥1,000（约S$8）；连住7至29晚，最高还能享10%折扣。订房前搜搜“連泊プラン”（连住优惠），留意各项优惠的附带条件，再比较官网和订房平台价格，可能省下一笔。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_japan_mariokart.jpg?w=800&ssl=1&quality=50" alt="（图：Universal Studios Japan）"></div>
-
-（图：Universal Studios Japan）
-
-主题乐园的快速通关票动辄加价，难道不买就得排到天荒地老？其实有窍门！大阪环球影城的Mario Kart、Harry Potter等热门设施设有Single Rider单人通道。
-
-今年1月起，东京迪士尼也将这项服务扩大至“Beauty and the Beast”、“Frozen”、“Peter Pan”等3大热门设施。只要愿意跟同伴分开坐，就有机会免费缩短排队时间。不过单人通道不一定全天开放，建议先向现场工作人员查询，再决定要不要买快速通关票，把钱花在刀口上。
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
-
-標籤：日本、旅游攻略

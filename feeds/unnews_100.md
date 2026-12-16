@@ -652,17 +652,21 @@ Share
 
 *2025-09-22*
 
+Video 3
+
 Seek 10 seconds backwards
 
 Seek 10 seconds forward
 
-00:00 / 00:00
+00:00 / 56:00
 
 Mute
 
 Volume control
 
 Press TAB to open volume control Use the arrows to control the volume
+
+Settings
 
 Turn on Picture in picture
 
@@ -681,6 +685,10 @@ Play video
 由联合国全球传播部与上海文广国际传播中心联合制作的纪录片《联合国80后》，跨越四大洲历时一年拍摄和制作，将镜头对准年轻一代联合国工作人员。他们或许只是庞大机构中的普通一员，却以专业、勇气与坚持，守护着联合国的初心与理想。
 
 影片通过五位典型人物的故事，串联起难民救助、人道主义救援、气候变化、跨国犯罪打击和维和行动等多个领域。他们的面孔，成为今日联合国最鲜活的注脚。
+
+Video 4
+
+Share
 
 联合国新闻 联合国难民署的高级采购官罗比娜·科洛克。
 

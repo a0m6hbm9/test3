@@ -48,7 +48,7 @@
 
 > “1991年的法律奠定了国家制度的基石，而2026年通过的新宪法则在更新后的政治法律框架下进一步推动了国家发展。”
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-10/f9f2e03c-1f7f-4955-baa5-929ad7c63d14.webp?w=800&ssl=1&quality=75" alt="Image 1: Алмас Қанатов"></div><p align="center"><em>Image 1: Алмас Қанатов</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-10%2Ff9f2e03c-1f7f-4955-baa5-929ad7c63d14.webp&q=75" alt="Image 1: Алмас Қанатов"></div><p align="center"><em>Image 1: Алмас Қанатов</em></p>
 
 Фото: Алмас Қанатовтың жеке мұрағатынан
 
@@ -62,7 +62,7 @@
 
 > “总统、库鲁尔泰（议会）、政府和人民理事会之间的协同互动，将进一步完善国家权力的制度结构。”
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-10/f58c04dd-438f-4098-aceb-aa85dda54c7b.webp?w=800&ssl=1&quality=75" alt="Image 2: Қуат Бораш."></div><p align="center"><em>Image 2: Қуат Бораш.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-10%2Ff58c04dd-438f-4098-aceb-aa85dda54c7b.webp&q=75" alt="Image 2: Қуат Бораш."></div><p align="center"><em>Image 2: Қуат Бораш.</em></p>
 
 Фото: qalamger.kz
 
@@ -78,7 +78,7 @@
 
 金融专家包尔詹·伊斯哈科夫指出，独立以来最主要的经济成就，在于哈萨克斯坦建立了自主经济体系，并在全球经济版图中占据了一席之地。
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-02/49b86406-2f25-410b-9809-ba9d4996ebdc.webp?w=800&ssl=1&quality=75" alt="Image 3: Бауыржан Ысқақов"></div><p align="center"><em>Image 3: Бауыржан Ысқақов</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-02%2F49b86406-2f25-410b-9809-ba9d4996ebdc.webp&q=75" alt="Image 3: Бауыржан Ысқақов"></div><p align="center"><em>Image 3: Бауыржан Ысқақов</em></p>
 
 Фото: Бауыржан Ысқақовтың жеке мұрағатынан
 
@@ -100,7 +100,7 @@
 
 政治学者加济兹·阿比舍夫认为，“全民建设”倡议的影响力不仅体现在新建项目的数量上，更在于能够带动本土企业释放产能。
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-10/d5822f51-e32e-4a33-b9c2-1e8bd5e3d708.webp?w=800&ssl=1&quality=75" alt="Image 4: Ғазиз Әбішев."></div><p align="center"><em>Image 4: Ғазиз Әбішев.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-10%2Fd5822f51-e32e-4a33-b9c2-1e8bd5e3d708.webp&q=75" alt="Image 4: Ғазиз Әбішев."></div><p align="center"><em>Image 4: Ғазиз Әбішев.</em></p>
 
 Фото: Jibek Joly телеарнасынан скрин
 
@@ -122,7 +122,7 @@
 
 > “托卡耶夫总统外交政策的主要成果，在于推动哈萨克斯坦同世界主要力量中心发展关系，并扩大了本国自主决策的空间。多边外交有力维护了国家主权与民族利益，保障了国家的长期稳定发展。”
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-10/12359a99-4233-4fad-9fed-cd9efad45bc5.webp?w=800&ssl=1&quality=75" alt="Image 5: Санат Көшкімбаев."></div><p align="center"><em>Image 5: Санат Көшкімбаев.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-10%2F12359a99-4233-4fad-9fed-cd9efad45bc5.webp&q=75" alt="Image 5: Санат Көшкімбаев."></div><p align="center"><em>Image 5: Санат Көшкімбаев.</em></p>
 
 Фото: ҚСЗИ
 
@@ -136,13 +136,13 @@
 
 * 分析
 
-<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=800&ssl=1&quality=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
 
 10:21, 16 12月 2026
 
 （哈萨克国际通讯社讯）欧盟委员会主席乌尔苏拉·冯德莱恩在二十国集团（G20）峰会期间同哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫举行会谈后指出，2027年将成为哈萨克斯坦与欧盟的伙伴关系年。她表示，此次会谈富有成效。
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-16/e059a35a-9066-4064-8d2d-f6e858a0094d.avif?w=800&ssl=1&quality=75" alt="Image 8: 2027 жыл Қазақстан мен Еуропа одағының әріптестік жылы болмақ"></div><p align="center"><em>Image 8: 2027 жыл Қазақстан мен Еуропа одағының әріптестік жылы болмақ</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-16%2Fe059a35a-9066-4064-8d2d-f6e858a0094d.avif&q=75" alt="Image 8: 2027 жыл Қазақстан мен Еуропа одағының әріптестік жылы болмақ"></div><p align="center"><em>Image 8: 2027 жыл Қазақстан мен Еуропа одағының әріптестік жылы болмақ</em></p>
 
 Фото: Ақорда
 
@@ -156,8 +156,6 @@
 
 此前，托卡耶夫总统在 会见欧盟委员会主席 时，就进一步拓展哈萨克斯坦与欧盟全面伙伴关系深入交换了意见。
 
-> Good talks with President @TokayevKZ. 2027 will be the year of the 🇪🇺🇰🇿 partnership! From the EU-Central Asia Summit next spring. Our connectivity summit in Varna. To my visit to Astana in April. We can bring our cooperation on connectivity, critical raw materials and clean energy to new levels! > > — Ursula von der Leyen (@vonderleyen) December 15, 2026
-
 达娜 努尔巴克提 编译
 
 
@@ -170,7 +168,7 @@
 
 * 分析
 
-<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=800&ssl=1&quality=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
 
 21:25, 15 12月 2026
 
@@ -190,8 +188,6 @@
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 9: 达娜 努尔巴克提"></div><p align="center"><em>Image 9: 达娜 努尔巴克提</em></p>
-
 
 ---
 ### 下一届G20峰会将于2027年11月在曼彻斯特举行
@@ -202,13 +198,13 @@
 
 * 分析
 
-<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=800&ssl=1&quality=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
 
 03:22, 16 12月 2026
 
 （哈萨克国际通讯社讯）二十国集团（G20）峰会的最后一场全体会议已在迈阿密结束。英国将担任该组织明年的轮值主席国，下一届峰会将于2027年11月在曼彻斯特举行。
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-07-18/d520cebb-4055-4438-abb5-d0ff490ec400.webp?w=800&ssl=1&quality=75" alt="Image 8: Энди Бернем"></div><p align="center"><em>Image 8: Энди Бернем</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-07-18%2Fd520cebb-4055-4438-abb5-d0ff490ec400.webp&q=75" alt="Image 8: Энди Бернем"></div><p align="center"><em>Image 8: Энди Бернем</em></p>
 
 Фото: Alamy
 
@@ -238,7 +234,7 @@
 
 > “我对为实现和平而迈出妥协果敢步伐的朋友们——阿塞拜疆和亚美尼亚领导人怀有崇高敬意。这是我们多年来一直期盼的。哈萨克斯坦一贯支持旨在促成两个友好国家实现和解的任何努力。我们曾多次提供平台，供两国外长开展直接谈判。”托卡耶夫说。
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-16/3087e0b9-8965-4ad1-88e3-a507900af5ab.webp?w=800&ssl=1&quality=75" alt="Image 1: 签署“特朗普路线”宣言、阐述能源安全主张——托卡耶夫在G20峰会第二天重点谈了什么？"></div><p align="center"><em>Image 1: 签署“特朗普路线”宣言、阐述能源安全主张——托卡耶夫在G20峰会第二天重点谈了什么？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-16%2F3087e0b9-8965-4ad1-88e3-a507900af5ab.webp&q=75" alt="Image 1: 签署“特朗普路线”宣言、阐述能源安全主张——托卡耶夫在G20峰会第二天重点谈了什么？"></div><p align="center"><em>Image 1: 签署“特朗普路线”宣言、阐述能源安全主张——托卡耶夫在G20峰会第二天重点谈了什么？</em></p>
 
 Фото: Ақорда
 
@@ -248,7 +244,7 @@
 
 仪式最后，托卡耶夫向美国总统唐纳德·特朗普授予了哈萨克斯坦最高国家奖章——“金鹰”勋章。托卡耶夫谈及这一勋章的寓意时表示，在哈萨克斯坦人民的认知中，雄鹰象征着自由、强大力量与崇高精神。
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-16/8e8c0067-42a4-4582-a093-2abc99e6075e.webp?w=800&ssl=1&quality=75" alt="Image 2: 签署“特朗普路线”宣言、阐述能源安全主张——托卡耶夫在G20峰会第二天重点谈了什么？"></div><p align="center"><em>Image 2: 签署“特朗普路线”宣言、阐述能源安全主张——托卡耶夫在G20峰会第二天重点谈了什么？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-16%2F8e8c0067-42a4-4582-a093-2abc99e6075e.webp&q=75" alt="Image 2: 签署“特朗普路线”宣言、阐述能源安全主张——托卡耶夫在G20峰会第二天重点谈了什么？"></div><p align="center"><em>Image 2: 签署“特朗普路线”宣言、阐述能源安全主张——托卡耶夫在G20峰会第二天重点谈了什么？</em></p>
 
 美国总统特朗普特别强调了哈萨克斯坦和乌兹别克斯坦对这条计划于2027年正式开通的交通路线所作的贡献。
 
@@ -256,13 +252,13 @@
 
 阿塞拜疆总统阿利耶夫在谈及“特朗普路线”框架下的后续合作时表示：
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-16/60baf33a-ca8e-482c-97ee-b719f2cfb4c6.webp?w=800&ssl=1&quality=75" alt="Image 3: 签署“特朗普路线”宣言、阐述能源安全主张——托卡耶夫在G20峰会第二天重点谈了什么？"></div><p align="center"><em>Image 3: 签署“特朗普路线”宣言、阐述能源安全主张——托卡耶夫在G20峰会第二天重点谈了什么？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-16%2F60baf33a-ca8e-482c-97ee-b719f2cfb4c6.webp&q=75" alt="Image 3: 签署“特朗普路线”宣言、阐述能源安全主张——托卡耶夫在G20峰会第二天重点谈了什么？"></div><p align="center"><em>Image 3: 签署“特朗普路线”宣言、阐述能源安全主张——托卡耶夫在G20峰会第二天重点谈了什么？</em></p>
 
 > “我认为，为了不浪费时间，将我们即将签署的项目、这份政治宣言——即特朗普宣言转化为实际行动，应当考虑成立一个常设工作组，即某种咨询委员会。为了确保这一进程在短期内顺利推进，有必要定期召开该咨询委员会的会议，或许每年至少一次，审议与贸易、技术和政治发展相关的所有问题。”
 
 土耳其总统雷杰普·塔伊普·埃尔多安表示完全支持TRIPP倡议。
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-16/27dc0f57-b791-4506-8add-40ceb015aab4.webp?w=800&ssl=1&quality=75" alt="Image 4: 签署“特朗普路线”宣言、阐述能源安全主张——托卡耶夫在G20峰会第二天重点谈了什么？"></div><p align="center"><em>Image 4: 签署“特朗普路线”宣言、阐述能源安全主张——托卡耶夫在G20峰会第二天重点谈了什么？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-16%2F27dc0f57-b791-4506-8add-40ceb015aab4.webp&q=75" alt="Image 4: 签署“特朗普路线”宣言、阐述能源安全主张——托卡耶夫在G20峰会第二天重点谈了什么？"></div><p align="center"><em>Image 4: 签署“特朗普路线”宣言、阐述能源安全主张——托卡耶夫在G20峰会第二天重点谈了什么？</em></p>
 
 > “这是一个契合我们在南高加索问题上立场与愿景的项目。对此我们毫无疑问。核心目标是实现阿塞拜疆与亚美尼亚之间的持久和平，今后我们也将继续支持这一方向上的所有倡议。TRIPP项目意义重大，因为它有助于加强地区国家间的联系，这与我们推动全区域交通物流互联互通的理念高度一致。”埃尔多安说。
 
@@ -272,13 +268,13 @@
 
 > “欧盟进口石油的约13%以及全球铀产量的约40%来自哈萨克斯坦。仅去年一年，哈萨克斯坦就提供了美国核电工业所需铀的28%。我们与雪佛龙、埃克森美孚、埃尼、壳牌、道达尔能源等石油巨头，以及中国和俄罗斯企业开展的长期合作清楚表明，长期投资与互信能够带来怎样的成果。”托卡耶夫说。
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-16/2a82a174-9e2f-47eb-8e8f-9158078b6f05.webp?w=800&ssl=1&quality=75" alt="Image 5: 签署“特朗普路线”宣言、阐述能源安全主张——托卡耶夫在G20峰会第二天重点谈了什么？"></div><p align="center"><em>Image 5: 签署“特朗普路线”宣言、阐述能源安全主张——托卡耶夫在G20峰会第二天重点谈了什么？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-16%2F2a82a174-9e2f-47eb-8e8f-9158078b6f05.webp&q=75" alt="Image 5: 签署“特朗普路线”宣言、阐述能源安全主张——托卡耶夫在G20峰会第二天重点谈了什么？"></div><p align="center"><em>Image 5: 签署“特朗普路线”宣言、阐述能源安全主张——托卡耶夫在G20峰会第二天重点谈了什么？</em></p>
 
 谈及本国能源部门发展规划，托卡耶夫表示：
 
 > “哈萨克斯坦的目标是在2029年前确保国内储备的可靠性，并全面满足电力需求。为此，我们已启动发电厂和电网现代化改造，推广应用‘清洁煤’技术，扩大太阳能和风能利用规模，并规划建设核电站，同时也在研究小型模块化反应堆的潜力。为防范未来可能出现的核燃料短缺，我们计划建立150吨铀的国家战略储备。”
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-16/025e1003-07ce-43b1-92a7-49f1df3b297f.webp?w=800&ssl=1&quality=75" alt="Image 6: 签署“特朗普路线”宣言、阐述能源安全主张——托卡耶夫在G20峰会第二天重点谈了什么？"></div><p align="center"><em>Image 6: 签署“特朗普路线”宣言、阐述能源安全主张——托卡耶夫在G20峰会第二天重点谈了什么？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-16%2F025e1003-07ce-43b1-92a7-49f1df3b297f.webp&q=75" alt="Image 6: 签署“特朗普路线”宣言、阐述能源安全主张——托卡耶夫在G20峰会第二天重点谈了什么？"></div><p align="center"><em>Image 6: 签署“特朗普路线”宣言、阐述能源安全主张——托卡耶夫在G20峰会第二天重点谈了什么？</em></p>
 
 此外，托卡耶夫建议G20将水安全与能源安全作为整体性议题统筹研究，并表示哈方愿分享中亚地区积累的经验。
 
@@ -286,15 +282,15 @@
 
 托卡耶夫在G20峰会第二天会见了欧盟委员会主席乌尔苏拉·冯德莱恩，强调深化同主要经贸伙伴欧盟的战略伙伴关系。冯德莱恩指出，应稳步落实已达成的协议，为哈萨克斯坦与欧洲国家的伙伴关系充实新内涵。
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-16/c1348808-8f07-4fa7-a410-9e97c637e0c8.webp?w=800&ssl=1&quality=75" alt="Image 7: 2027 жыл Қазақстан мен Еуропа одағының әріптестік жылы болмақ"></div><p align="center"><em>Image 7: 2027 жыл Қазақстан мен Еуропа одағының әріптестік жылы болмақ</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-16%2Fc1348808-8f07-4fa7-a410-9e97c637e0c8.webp&q=75" alt="Image 7: 2027 жыл Қазақстан мен Еуропа одағының әріптестік жылы болмақ"></div><p align="center"><em>Image 7: 2027 жыл Қазақстан мен Еуропа одағының әріптестік жылы болмақ</em></p>
 
 在与法国总统埃马纽埃尔·马克龙会晤时，托卡耶夫重点谈及在能源、工业、农业、制药、人工智能及数字化领域深化合作的机遇。马克龙高度评价双边关系发展势头，认为进一步巩固合作潜力巨大。
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-16/614671fe-1873-470d-ab91-1ae4779bad1a.webp?w=800&ssl=1&quality=75" alt="Image 8: Президенттер"></div><p align="center"><em>Image 8: Президенттер</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-16%2F614671fe-1873-470d-ab91-1ae4779bad1a.webp&q=75" alt="Image 8: Президенттер"></div><p align="center"><em>Image 8: Президенттер</em></p>
 
 托卡耶夫还同英国首相安迪·伯纳姆举行会晤，就能源、关键矿产、先进技术和人工智能领域的投资合作前景交换意见。会晤结束时，双方确认愿加强两国战略伙伴关系，并商定在双方方便的时候安排互访。
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-16/b34ab7bf-8249-4ddd-af0b-1bd8ed2e8e7c.webp?w=800&ssl=1&quality=75" alt="Image 9: Энди Бёрнем"></div><p align="center"><em>Image 9: Энди Бёрнем</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-16%2Fb34ab7bf-8249-4ddd-af0b-1bd8ed2e8e7c.webp&q=75" alt="Image 9: Энди Бёрнем"></div><p align="center"><em>Image 9: Энди Бёрнем</em></p>
 
 
 ---
@@ -400,13 +396,13 @@ AWS Outposts是一套全托管解决方案，可将亚马逊云科技的基础�
 
 * 分析
 
-<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=800&ssl=1&quality=75" alt="Image 7: 35"></div><p align="center"><em>Image 7: 35</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 7: 35"></div><p align="center"><em>Image 7: 35</em></p>
 
 10:43, 16 12月 2026
 
 （哈萨克国际通讯社讯）哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫向在埃及举行的国际棋联（FIDE）7至17岁青少年快棋和超快棋世界锦标赛上取得优异成绩的哈萨克斯坦代表队致以祝贺。总统顾问兼新闻秘书阿依别克·斯玛迪亚尔沃夫通过其官方Telegram频道发布了这一消息。
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-16/11db8ee5-bcc6-4037-a9cb-b7aab13c8d9a.avif?w=800&ssl=1&quality=75" alt="Image 9: 托卡耶夫祝贺在埃及国际象棋世青赛上取得佳绩的哈萨克斯坦青少年棋手"></div><p align="center"><em>Image 9: 托卡耶夫祝贺在埃及国际象棋世青赛上取得佳绩的哈萨克斯坦青少年棋手</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-16%2F11db8ee5-bcc6-4037-a9cb-b7aab13c8d9a.avif&q=75" alt="Image 9: 托卡耶夫祝贺在埃及国际象棋世青赛上取得佳绩的哈萨克斯坦青少年棋手"></div><p align="center"><em>Image 9: 托卡耶夫祝贺在埃及国际象棋世青赛上取得佳绩的哈萨克斯坦青少年棋手</em></p>
 
 Фото: kazchess.kz
 
@@ -504,7 +500,7 @@ AWS Outposts是一套全托管解决方案，可将亚马逊云科技的基础�
 
 在与英国国王的交谈中，部长转达了哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫的问候与良好祝愿，并对国王陛下为推动国际环境合作所作出的贡献表示感谢。
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-15/22448d87-c7c4-42d7-a678-bc574f7a2c57.webp?w=800&ssl=1&quality=75" alt="Image 1: Қазақстан Ұлыбританиямен метанды бақылау бойынша пилоттық жоба ұсынды"></div><p align="center"><em>Image 1: Қазақстан Ұлыбританиямен метанды бақылау бойынша пилоттық жоба ұсынды</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-15%2F22448d87-c7c4-42d7-a678-bc574f7a2c57.webp&q=75" alt="Image 1: Қазақстан Ұлыбританиямен метанды бақылау бойынша пилоттық жоба ұсынды"></div><p align="center"><em>Image 1: Қазақстан Ұлыбританиямен метанды бақылау бойынша пилоттық жоба ұсынды</em></p>
 
 Фото: ҚР Экология және табиғи ресурстар министрігі
 
@@ -516,7 +512,7 @@ AWS Outposts是一套全托管解决方案，可将亚马逊云科技的基础�
 
 未来的计划包括：在国际层面统一甲烷排放的测量、核算及核查方法，并建立技术合作伙伴关系。在拟议的试点项目框架内，计划对相关技术进行测试，以监测甲烷扩散、识别泄漏并消除泄漏。此外，该倡议还设想对项目成果进行独立评估，并探讨在整个区域内推广所积累经验的可能性。
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-15/9627fc83-8eeb-4025-968b-84ae3463704d.webp?w=800&ssl=1&quality=75" alt="Image 2: Қазақстан Ұлыбританиямен метанды бақылау бойынша пилоттық жоба ұсынды"></div><p align="center"><em>Image 2: Қазақстан Ұлыбританиямен метанды бақылау бойынша пилоттық жоба ұсынды</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-15%2F9627fc83-8eeb-4025-968b-84ae3463704d.webp&q=75" alt="Image 2: Қазақстан Ұлыбританиямен метанды бақылау бойынша пилоттық жоба ұсынды"></div><p align="center"><em>Image 2: Қазақстан Ұлыбританиямен метанды бақылау бойынша пилоттық жоба ұсынды</em></p>
 
 Фото: ҚР Экология және табиғи ресурстар министрлігі
 
@@ -566,13 +562,13 @@ AWS Outposts是一套全托管解决方案，可将亚马逊云科技的基础�
 
 * 分析
 
-<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=800&ssl=1&quality=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
 
 04:30, 16 12月 2026
 
 （哈萨克国际通讯社讯）哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫当地时间15日在迈阿密会见英国首相安迪·伯纳姆。
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-15/30a9e44c-b67a-4d35-a6b1-71b65bdb8719.avif?w=800&ssl=1&quality=75" alt="Image 8: Мемлекет басшысы Ұлыбритания Премьер-министрі Энди Бёрнеммен кездесу өткізді"></div><p align="center"><em>Image 8: Мемлекет басшысы Ұлыбритания Премьер-министрі Энди Бёрнеммен кездесу өткізді</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-15%2F30a9e44c-b67a-4d35-a6b1-71b65bdb8719.avif&q=75" alt="Image 8: Мемлекет басшысы Ұлыбритания Премьер-министрі Энди Бёрнеммен кездесу өткізді"></div><p align="center"><em>Image 8: Мемлекет басшысы Ұлыбритания Премьер-министрі Энди Бёрнеммен кездесу өткізді</em></p>
 
 Фото: Ақорда
 
@@ -594,8 +590,6 @@ AWS Outposts是一套全托管解决方案，可将亚马逊云科技的基础�
 
 木合塔尔 哈力木拉 编译
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/a39d226e-4ede-4ddd-8666-75d8f7071021.webp?w=800&ssl=1&quality=75" alt="Image 9: 木合塔尔 哈力木拉"></div><p align="center"><em>Image 9: 木合塔尔 哈力木拉</em></p>
-
 
 ---
 ### 托卡耶夫总统会见法国总统马克龙
@@ -606,13 +600,13 @@ AWS Outposts是一套全托管解决方案，可将亚马逊云科技的基础�
 
 * 分析
 
-<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=800&ssl=1&quality=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
 
 04:02, 16 12月 2026
 
 （哈萨克国际通讯社讯）据总统府新闻局消息，哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫当地时间15日在迈阿密举行的二十国集团（G20）峰会框架下会见法国总统埃马纽埃尔·马克龙。
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-15/153a75d1-88ae-4eb6-bd86-975106e0dea4.avif?w=800&ssl=1&quality=75" alt="Image 8: Мемлекет басшысы Франция Президенті Эмманюэль Макронмен кездесу өткізді"></div><p align="center"><em>Image 8: Мемлекет басшысы Франция Президенті Эмманюэль Макронмен кездесу өткізді</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-15%2F153a75d1-88ae-4eb6-bd86-975106e0dea4.avif&q=75" alt="Image 8: Мемлекет басшысы Франция Президенті Эмманюэль Макронмен кездесу өткізді"></div><p align="center"><em>Image 8: Мемлекет басшысы Франция Президенті Эмманюэль Макронмен кездесу өткізді</em></p>
 
 Фото: Ақорда
 
@@ -630,6 +624,8 @@ AWS Outposts是一套全托管解决方案，可将亚马逊云科技的基础�
 
 木合塔尔 哈力木拉 编译
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Fa39d226e-4ede-4ddd-8666-75d8f7071021.webp&q=75" alt="Image 9: 木合塔尔 哈力木拉"></div><p align="center"><em>Image 9: 木合塔尔 哈力木拉</em></p>
+
 
 ---
 ### 哈萨克斯坦总统会见欧盟委员会主席
@@ -640,13 +636,13 @@ AWS Outposts是一套全托管解决方案，可将亚马逊云科技的基础�
 
 * 分析
 
-<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=800&ssl=1&quality=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
 
 03:40, 16 12月 2026
 
 （哈萨克国际通讯社讯）在迈阿密举行的二十国集团（G20）峰会第二天，哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫与欧盟委员会主席乌尔苏拉·冯德莱恩举行了会晤。
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-15/fbe1d373-8959-40ec-b29f-f33e8208765a.avif?w=800&ssl=1&quality=75" alt="Image 8: Мемлекет басшысы Еуропалық Комиссияның Төрағасы Урсула фон дер Ляйенмен кездесті"></div><p align="center"><em>Image 8: Мемлекет басшысы Еуропалық Комиссияның Төрағасы Урсула фон дер Ляйенмен кездесті</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-15%2Ffbe1d373-8959-40ec-b29f-f33e8208765a.avif&q=75" alt="Image 8: Мемлекет басшысы Еуропалық Комиссияның Төрағасы Урсула фон дер Ляйенмен кездесті"></div><p align="center"><em>Image 8: Мемлекет басшысы Еуропалық Комиссияның Төрағасы Урсула фон дер Ляйенмен кездесті</em></p>
 
 Фото: Ақорда
 
@@ -662,7 +658,7 @@ AWS Outposts是一套全托管解决方案，可将亚马逊云科技的基础�
 
 木合塔尔 哈力木拉 编译
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/a39d226e-4ede-4ddd-8666-75d8f7071021.webp?w=800&ssl=1&quality=75" alt="Image 9: 木合塔尔 哈力木拉"></div><p align="center"><em>Image 9: 木合塔尔 哈力木拉</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Fa39d226e-4ede-4ddd-8666-75d8f7071021.webp&q=75" alt="Image 9: 木合塔尔 哈力木拉"></div><p align="center"><em>Image 9: 木合塔尔 哈力木拉</em></p>
 
 
 ---
@@ -674,13 +670,13 @@ AWS Outposts是一套全托管解决方案，可将亚马逊云科技的基础�
 
 * 分析
 
-<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=800&ssl=1&quality=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
 
 02:55, 16 12月 2026
 
 （哈萨克国际通讯社讯）据哈通社驻华盛顿记者报道，亚美尼亚总理尼科尔·帕希尼扬表示，“特朗普国际和平与繁荣之路”（TRIPP）倡议正从区域层面扩展至全球范围，亚美尼亚已成为该倡议的创始成员之一。
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-15/5721fd1d-b245-4809-a657-e476176139f3.avif?w=800&ssl=1&quality=75" alt="Image 8: Армения становится одним из основателей масштабного проекта TRIPP"></div><p align="center"><em>Image 8: Армения становится одним из основателей масштабного проекта TRIPP</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-15%2F5721fd1d-b245-4809-a657-e476176139f3.avif&q=75" alt="Image 8: Армения становится одним из основателей масштабного проекта TRIPP"></div><p align="center"><em>Image 8: Армения становится одним из основателей масштабного проекта TRIPP</em></p>
 
 Фото: youtube.com
 
@@ -732,7 +728,7 @@ AWS Outposts是一套全托管解决方案，可将亚马逊云科技的基础�
 
 > - 正如特朗普总统所指出的，过去八月份取得的一项重大成就是阿塞拜疆与亚美尼亚签署了“特朗普国际和平与繁荣之路”（TRIPP）文件。-他说。
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-15/19c186fb-7003-4bcb-a505-4ca9bddf5c49.webp?w=800&ssl=1&quality=75" alt="Image 1: G20"></div><p align="center"><em>Image 1: G20</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-15%2F19c186fb-7003-4bcb-a505-4ca9bddf5c49.webp&q=75" alt="Image 1: G20"></div><p align="center"><em>Image 1: G20</em></p>
 
 Фото: Ақорда
 
@@ -760,13 +756,13 @@ AWS Outposts是一套全托管解决方案，可将亚马逊云科技的基础�
 
 * 分析
 
-<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=800&ssl=1&quality=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
 
 23:33, 15 12月 2026
 
 （哈萨克国际通讯社讯）在二十国集团（G20）峰会期间举行的一次多边会议上，雷杰普·塔伊普·埃尔多安强调了“特朗普国际和平与繁荣之路”（TRIPP）的重要性。
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-15/f9e67981-dd18-45bb-a213-8c04a3d71476.avif?w=800&ssl=1&quality=75" alt="Image 8: Режеп Тайип Ердоған"></div><p align="center"><em>Image 8: Режеп Тайип Ердоған</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-15%2Ff9e67981-dd18-45bb-a213-8c04a3d71476.avif&q=75" alt="Image 8: Режеп Тайип Ердоған"></div><p align="center"><em>Image 8: Режеп Тайип Ердоған</em></p>
 
 Фото: Ақорда
 
@@ -780,7 +776,7 @@ AWS Outposts是一套全托管解决方案，可将亚马逊云科技的基础�
 
 木合塔尔 哈力木拉 编译
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/a39d226e-4ede-4ddd-8666-75d8f7071021.webp?w=800&ssl=1&quality=75" alt="Image 9: 木合塔尔 哈力木拉"></div><p align="center"><em>Image 9: 木合塔尔 哈力木拉</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Fa39d226e-4ede-4ddd-8666-75d8f7071021.webp&q=75" alt="Image 9: 木合塔尔 哈力木拉"></div><p align="center"><em>Image 9: 木合塔尔 哈力木拉</em></p>
 
 
 ---
@@ -792,13 +788,13 @@ AWS Outposts是一套全托管解决方案，可将亚马逊云科技的基础�
 
 * 分析
 
-<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=800&ssl=1&quality=75" alt="Image 7: 35"></div><p align="center"><em>Image 7: 35</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 7: 35"></div><p align="center"><em>Image 7: 35</em></p>
 
 19:15, 15 12月 2026
 
 (哈萨克国际通讯社讯) 据新华社报道，泰国政府官网15日发布公告称，泰国内阁会议已批准向外国游客征收旅游入境费。泰国政府将向通过所有渠道入境泰国的外国游客收取每人450泰铢（1美元约合34泰铢）费用。游客30天内如多次出入境只需缴纳一次费用，同时可享受旅游保险。
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-15/823685a0-a4ac-405c-bc9f-8d3063d148da.avif?w=800&ssl=1&quality=75" alt="Image 9: 泰国政府将向外国游客收取旅游入境费"></div><p align="center"><em>Image 9: 泰国政府将向外国游客收取旅游入境费</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-15%2F823685a0-a4ac-405c-bc9f-8d3063d148da.avif&q=75" alt="Image 9: 泰国政府将向外国游客收取旅游入境费"></div><p align="center"><em>Image 9: 泰国政府将向外国游客收取旅游入境费</em></p>
 
 Фото: Unsplash.com
 
@@ -820,13 +816,13 @@ AWS Outposts是一套全托管解决方案，可将亚马逊云科技的基础�
 
 * 分析
 
-<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=800&ssl=1&quality=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
 
 10:50, 15 12月 2026
 
 （哈萨克国际通讯社讯）据阿纳多卢通讯社报道，美国总统唐纳德·特朗普14日表示，根据新签署的贸易协议，越南将取消对大部分美国进口商品征收的关税，并以创纪录的规模采购美国国防产品。
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-15/df6ac5cf-f220-4dd7-aef2-9b1ff97ddb66.avif?w=800&ssl=1&quality=75" alt="Image 8: Трамп заявил об отмене пошлин на американские товары во Вьетнаме"></div><p align="center"><em>Image 8: Трамп заявил об отмене пошлин на американские товары во Вьетнаме</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-15%2Fdf6ac5cf-f220-4dd7-aef2-9b1ff97ddb66.avif&q=75" alt="Image 8: Трамп заявил об отмене пошлин на американские товары во Вьетнаме"></div><p align="center"><em>Image 8: Трамп заявил об отмене пошлин на американские товары во Вьетнаме</em></p>
 
 Фото: Anadolu
 
@@ -1050,7 +1046,7 @@ AWS Outposts是一套全托管解决方案，可将亚马逊云科技的基础�
 
 > 他说道：“很多车主不愿以低于当初买入价的价格出手。比如一年前花1000万坚戈买的车，现在不舍得700万坚戈卖掉，宁愿死守价格慢慢等买家。但一旦急需用钱，就只能降价出手。眼下市场上谁的报价更有诚意，谁的车就能卖得快。”
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-15/76e3db50-3993-4b60-9dbc-6eeaefc11afc.webp?w=800&ssl=1&quality=75" alt="Image 1: 2027 жылы көлік бағасы қандай болады — маман кеңесі"></div><p align="center"><em>Image 1: 2027 жылы көлік бағасы қандай болады — маман кеңесі</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-15%2F76e3db50-3993-4b60-9dbc-6eeaefc11afc.webp&q=75" alt="Image 1: 2027 жылы көлік бағасы қандай болады — маман кеңесі"></div><p align="center"><em>Image 1: 2027 жылы көлік бағасы қандай болады — маман кеңесі</em></p>
 
 Видеодан алынған скрин
 
@@ -1470,7 +1466,7 @@ NASA的主要业务领域包括：
 
 * 分析
 
-<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=800&ssl=1&quality=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
 
 11:32, 15 12月 2026
 
@@ -1506,13 +1502,13 @@ NASA的主要业务领域包括：
 
 * 分析
 
-<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=800&ssl=1&quality=75" alt="Image 7: 35"></div><p align="center"><em>Image 7: 35</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 7: 35"></div><p align="center"><em>Image 7: 35</em></p>
 
 22:25, 15 12月 2026
 
 (哈萨克国际通讯社讯) 据哈萨克斯坦总统府消息，哈萨克斯坦共和国副总统叶尔兰·卡林日前主持召开专题会议，研究世界和传统宗教领袖大会框架下的重点工作。
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-15/36c8f0bc-9785-4a0b-abd3-14abe806299e.avif?w=800&ssl=1&quality=75" alt="Image 9: Вице-Президент РК провел совещание по вопросам работы Съезда лидеров мировых и традиционных религий"></div><p align="center"><em>Image 9: Вице-Президент РК провел совещание по вопросам работы Съезда лидеров мировых и традиционных религий</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-15%2F36c8f0bc-9785-4a0b-abd3-14abe806299e.avif&q=75" alt="Image 9: Вице-Президент РК провел совещание по вопросам работы Съезда лидеров мировых и традиционных религий"></div><p align="center"><em>Image 9: Вице-Президент РК провел совещание по вопросам работы Съезда лидеров мировых и традиционных религий</em></p>
 
 Фото: Акорда
 
@@ -1532,7 +1528,7 @@ NASA的主要业务领域包括：
 
 * 分析
 
-<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=800&ssl=1&quality=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
 
 20:56, 15 12月 2026
 
@@ -1598,7 +1594,7 @@ Photo credit: Yuz.uz
 
 在题为《你未曾想到却不容错过的丝路海滨胜地》的文章中，作者带领读者领略了阿克套的城市风貌及其滨海生活。长期以来，许多游客主要将阿克套视为前往曼吉斯套州各地旅行的出发地，而这篇报道则从新的视角出发，将其介绍为一处独立的里海度假目的地。
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-11/5b3d3fa0-0d13-4373-afc9-ecc684c50f6b.webp?w=800&ssl=1&quality=75" alt="Image 1: 英国《i报》将阿克套推介为夏日度假优选目的地"></div><p align="center"><em>Image 1: 英国《i报》将阿克套推介为夏日度假优选目的地</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-11%2F5b3d3fa0-0d13-4373-afc9-ecc684c50f6b.webp&q=75" alt="Image 1: 英国《i报》将阿克套推介为夏日度假优选目的地"></div><p align="center"><em>Image 1: 英国《i报》将阿克套推介为夏日度假优选目的地</em></p>
 
 Фото: Яндекс
 
@@ -1608,13 +1604,41 @@ Photo credit: Yuz.uz
 
 近年来，外国媒体对曼吉斯套州的关注不断增加。今年，《Travel + Leisure India & South Asia》《Architectural Digest》以及《CNA Lifestyle》等媒体也相继介绍了该地区的旅游潜力。这些报道向国际读者展示了曼吉斯套州丰富多样的旅游资源，从奇特壮观的自然地貌和文化圣地，到里海沿岸的休闲度假体验及地方特色美食。
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-11/aa16dcf3-fbe8-4668-93f4-20cb62b3fa14.webp?w=800&ssl=1&quality=75" alt="Image 2: 英国《i报》将阿克套推介为夏日度假优选目的地"></div><p align="center"><em>Image 2: 英国《i报》将阿克套推介为夏日度假优选目的地</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-11%2Faa16dcf3-fbe8-4668-93f4-20cb62b3fa14.webp&q=75" alt="Image 2: 英国《i报》将阿克套推介为夏日度假优选目的地"></div><p align="center"><em>Image 2: 英国《i报》将阿克套推介为夏日度假优选目的地</em></p>
 
 Фото: Виктор Федюнин / Kazinform
 
 此类国际媒体报道有助于展现哈萨克斯坦更加多元的旅游形象，向海外游客介绍该国丰富的旅游资源和发展潜力。
 
 据悉，《i报》（The i Paper）创刊于2010年，是英国全国性日报，报道内容涵盖国际和国内新闻、政治、经济、文化、旅游及生活方式等领域。该报月均数字读者规模约为710万人。
+
+
+---
+### 坚戈汇率走强：交易所美元兑坚戈汇率跌至467.52
+
+*2026-12-15 19:54*
+
+中文
+
+* 分析
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
+
+19:54, 15 12月 2026
+
+(哈萨克国际通讯社讯) 根据哈萨克斯坦证券交易所（KASE）最新交易结果，美元兑坚戈汇率出现回落。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-15%2F2e3a1ca0-8a26-4786-8d99-9a0f4beff266.avif&q=75" alt="Image 8: 坚戈汇率走强：交易所美元兑坚戈汇率跌至467.52"></div><p align="center"><em>Image 8: 坚戈汇率走强：交易所美元兑坚戈汇率跌至467.52</em></p>
+
+Фото: Kazinform
+
+日间交易时段结束后，美元加权平均汇率下跌2.95坚戈，报1美元兑467.52坚戈。哈萨克斯坦国家银行公布的官方汇率为1美元兑470.41坚戈。
+
+据汇率监测平台Kurs.kz数据，截至目前，首都阿斯塔纳各货币兑换点的外汇牌价分别为：美元买入价465.00坚戈、卖出价472.00坚戈；欧元买入价501.00坚戈、卖出价511.00坚戈；俄罗斯卢布买入价5.35坚戈、卖出价5.55坚戈；人民币买入价68.53坚戈、卖出价72.18坚戈。
+
+在阿拉木图，各货币兑换点的美元平均买入价为467.32坚戈、卖出价为469.41坚戈；欧元报价区间为500.71至505.03坚戈；卢布报价区间为5.38至5.50坚戈；人民币买入价为69.10坚戈、卖出价为71.77坚戈。
+
+达娜 努尔巴克提 编译
 
 
 ---
@@ -1626,7 +1650,7 @@ Photo credit: Yuz.uz
 
 * 分析
 
-<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=800&ssl=1&quality=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
 
 16:50, 15 12月 2026
 
@@ -1654,6 +1678,42 @@ Photo credit: Yuz.uz
 
 
 ---
+### 独立35周年：哈萨克斯坦中小企业占GDP比重升至40.4%
+
+*2026-12-15 11:52*
+
+11:52, 15 12月 2026
+
+（哈萨克国际通讯社讯）值此哈萨克斯坦独立35周年之际，哈萨克斯坦战略规划和改革署国家统计局发布了一系列重要统计数据，全面展现自20世纪90年代初以来哈萨克斯坦在经济发展、基础设施建设、人口增长、民生改善及企业发展等领域取得的成果。
+
+国家统计局数据显示，1994年至2025年，哈萨克斯坦经济实际规模增长至原来的4倍以上。按现价计算，国内生产总值（GDP）由1994年的119亿美元增至2025年的3060亿美元，规模扩大至原来的约26倍。
+
+同期，人均国内生产总值由735.9美元增至15006.4美元。初步统计数据显示，2026年1—9月，哈萨克斯坦经济增长4.2%，国内生产总值达2411亿美元。
+
+哈萨克斯坦对外贸易规模也显著扩大。货物进出口总额由1995年的91亿美元增至2025年的1446亿美元。2026年1—10月，这一数据达1307亿美元。
+
+伴随经济发展，交通基础设施建设也取得显著进展。1991年至2025年，哈萨克斯坦累计建成并投入使用超过1.26万公里公路和5200公里铁路，进一步提升了交通运输能力，加强了各地区之间的互联互通。
+
+人口发展领域同样呈现积极变化。独立以来，哈萨克斯坦人口总数由1650万增至2026年11月1日的2060万。
+
+作为衡量居民生活质量的重要指标之一，人均预期寿命由1991年的67.6岁提高至2025年的75.97岁，创有统计记录以来的最高水平。与此同时，婴儿死亡率由每千名活产婴儿27.3例降至5.85例，降幅约为78.6%。
+
+居民生活水平也得到显著改善。收入低于最低生活保障标准的人口占比由2001年的46.7%降至2026年第二季度的5%。
+
+住房建设规模扩大至原来的约3.3倍，竣工住宅面积由1991年的610万平方米增至2025年的2010万平方米。2026年1—10月，全国竣工住宅面积达1490万平方米。
+
+企业发展领域同样取得显著成果。中小企业增加值占国内生产总值的比重由2005年的10.5%提高至2025年的39.5%，并于2026年上半年进一步升至40.4%。
+
+实际运营的中小企业经营主体数量由2005年的50.74万家增至2025年的218万家。中小企业吸纳就业能力也显著增强，从业人员数量由2005年的188万人增至2025年的454万人。
+
+在企业持续发展的同时，工业领域也取得积极进展。2025年，制造业工业生产指数较1991年水平提高40.2%。
+
+学前教育覆盖范围也在不断扩大。学前教育毛入学率由2000年的19.1%提高至2025年的77.9%，达到原来的4倍以上。
+
+此前，哈通社曾报道，2026年上半年，哈萨克斯坦国内生产总值增长4.1%。其中，乌勒套州、突厥斯坦州和北哈萨克斯坦州的经济增速位居全国前列。
+
+
+---
 ### 哈萨克斯坦前11个月零售贸易额突破26万亿坚戈
 
 *2026-12-15 07:45*
@@ -1662,13 +1722,13 @@ Photo credit: Yuz.uz
 
 * 分析
 
-<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=800&ssl=1&quality=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
 
 07:45, 15 12月 2026
 
 （哈萨克国际通讯社讯）据哈萨克斯坦国家统计局数据，2026年1—11月，哈萨克斯坦零售贸易额达到26.3万亿坚戈，较去年同期增长5%。
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-10-16/7fa43b7a-5afc-4478-9f10-08c960d39d4b.avif?w=800&ssl=1&quality=75" alt="Image 8: Почти 70% розничных продаж Жамбылской области приходится на Тараз"></div><p align="center"><em>Image 8: Почти 70% розничных продаж Жамбылской области приходится на Тараз</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-10-16%2F7fa43b7a-5afc-4478-9f10-08c960d39d4b.avif&q=75" alt="Image 8: Почти 70% розничных продаж Жамбылской области приходится на Тараз"></div><p align="center"><em>Image 8: Почти 70% розничных продаж Жамбылской области приходится на Тараз</em></p>
 
 Фото: Kazinform / ИИ
 
@@ -1734,7 +1794,7 @@ Photo credit: Yuz.uz
 
 * 分析
 
-<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=800&ssl=1&quality=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
 
 07:26, 11 12月 2026
 
@@ -1826,6 +1886,144 @@ Photo credit: Yuz.uz
 
 
 ---
+### 独立35周年丨总检察长阿斯洛夫：法治是衡量国家与社会成熟程度的重要标尺
+
+*2026-12-02 09:57*
+
+阿斯洛夫指出，独立35年来，哈萨克斯坦经历了国家建设、发展和现代化的不同阶段，不断巩固国家主权，确立国家制度基础，建立经济和金融机构，完善法律体系，提升国际地位，并明确了进一步推进现代化建设的发展方向。
+
+根据托卡耶夫总统确定的战略方针，随着2026年3月15日全民公投通过新宪法，哈萨克斯坦迈入了新的历史发展阶段。
+
+新宪法序言确立了“公正的哈萨克斯坦”和“法律与秩序”理念，并将维护国家主权和独立、保障公民权利与自由、确保法律与秩序至上、提高人民福祉以及弘扬爱国主义、勤劳、进步和知识等价值观确立为国家活动的基本原则。
+
+> 这些原则为社会各领域的进一步发展奠定了坚实的法律、制度和价值观基础，也为提高国家治理水平、增强经济潜力、维护社会稳定、保障公民合法权益、营造良好营商环境以及为企业和投资者提供稳定保障明确了方向。贯穿所有这些领域的共同基础，就是法治。
+
+阿斯洛夫强调，托卡耶夫总统始终指出，如果不能确保法律至上和公民安全，任何社会经济发展目标都难以顺利实现。法律面前人人平等，是国家实现长期发展的基本条件。
+
+> 在这一意义上，法治是衡量社会与国家成熟程度的重要标尺，是保障人民生活质量的基础，也是提升国家投资吸引力和国际声誉的重要支撑。法治基础越牢固，国际伙伴和专家对我国及我国履行国际义务能力的信任就越强。
+
+据介绍，今年哈萨克斯坦在全球投资者安全国家排名中跃升17位，在150个国家中位列第53位。此外，哈萨克斯坦在全球和平指数中升至第44位，在全球民众福祉排名中位居第33位。
+
+谈及检察机关的发展历程，阿斯洛夫表示，现代检察体系的建立与哈萨克斯坦实现国家独立、巩固国家制度的历史进程密不可分。
+
+1990年10月25日，哈萨克苏维埃社会主义共和国通过《国家主权宣言》，明确由总检察长负责监督共和国境内法律的严格和统一执行。
+
+1991年12月6日，哈萨克苏维埃社会主义共和国最高苏维埃主席团通过关于成立检察机关的决议，明确其主要任务是从法律层面维护国家主权，确保法制统一，并监督共和国境内法律的严格执行。
+
+这一决定确保了哈萨克斯坦于同年12月16日宣布独立前后法律监督工作的连续性。1992年1月17日，哈萨克斯坦通过首部《关于哈萨克斯坦共和国检察机关的法律》，正式确立检察机关开展工作的基本原则。
+
+此后，随着1993年和1995年宪法的通过，以及2007年、2017年和2022年宪法改革的实施，检察机关的法律地位、职能和监督机制不断得到完善。
+
+其中，2022年宪法改革赋予总检察长直接向宪法法院提出申请的权利，并首次将检察机关活动的法律规范提升至宪法性法律层级。
+
+> 今年新宪法的通过，标志着检察机关发展历程进入新的阶段，也将为进一步提高检察监督职能的有效性注入新的动力。在国家制度建设的各个历史阶段，检察机关始终肩负着确保法律至上、巩固宪法价值观的重要使命。
+
+在谈及检察机关近年来取得的主要成果时，阿斯洛夫指出，保障公民社会权益、保护儿童以及维护社会弱势群体利益，始终是检察机关的重点工作方向之一。
+
+过去7年，在检察机关的推动下，全国累计追缴子女抚养费约300亿坚戈，清偿拖欠工资220亿坚戈，恢复了35.6万名公民的住房权益。
+
+维护国家经济利益同样是检察机关的战略重点。通过检察监督措施，已有超过6000亿坚戈资金返还国家，涉及地下资源和土地非法划拨及使用、总金额超过11万亿坚戈的违法问题得到纠正。仅过去两年，检察机关就阻止了8160亿坚戈国家资金被违法支出。
+
+> 此前，我们已向社会详细介绍了价值1.3万亿坚戈的非法获取资产追回工作。如今，这些通过非法途径获取的资本正在服务于人民福祉。其中相当一部分资金已用于建设450多个社会基础设施项目，包括学校、医院、幼儿园、体育综合体及供水设施等。
+
+在刑事司法领域，自2021年引入相关程序性权利保障机制以来，检察机关已使超过2.2万名公民免遭不当刑事追诉。
+
+阿斯洛夫表示，独立以来，哈萨克斯坦的犯罪结构和犯罪治理体系也发生了深刻变化。
+
+过去7年，全国登记在案的刑事违法行为数量下降近一半。其中，故意杀人案件减少约50%，流氓滋事案件减少75%，抢夺案件减少80%，盗窃案件减少约83%。
+
+通过检察机关与有关国家部门、银行及其他金融机构开展系统性合作，今年网络诈骗案件数量下降了26%。
+
+目前，哈萨克斯坦的犯罪治理工作正进一步向预防性治理转变，重点包括消除犯罪诱因、促进社会融入和就业、营造安全生活环境，以及在“法律与秩序”理念框架下加强公民法治教育。
+
+与此同时，人工智能和数字技术正在成为检察机关提高犯罪预防和执法效率的重要工具。
+
+在“明确成效”（Айқын нәтиже）项目框架下，检察机关与地方政府及物业管理公司合作，不断扩大城乡街道、居民区和住宅楼入口处的智能视频监控网络，并借助人工智能技术识别犯罪高风险区域、优化警方巡逻路线及改善街道照明条件。
+
+目前，阿拉木图已有500多个住宅小区和50多家娱乐场所的视频监控设备接入自动化视频分析系统，可识别破坏住宅门锁、攻击性行为、尾随儿童等可疑行为，并及时向有关部门发出预警。
+
+在相关人工智能系统覆盖的区域，流氓滋事案件减少55%，盗窃案件减少22%，抢夺案件减少63%，入室盗窃案件已基本得到遏制。
+
+此外，检察机关今年依托Alem.ai平台，与本国信息技术企业合作，将先进数字化解决方案引入刑事案件调查工作，成功查明并冻结价值2000万美元的资产，其中包括离岸地区的加密货币资产。
+
+> 人工智能的发展也带来了技术被用于犯罪活动的新风险。这要求我们在执法工作中采用全新的方法，同时培养掌握数字技术、具备分析思维能力，并能够有效应对现代网络安全威胁的新一代专业人才。
+
+目前，总检察院下属执法机关学院正加快建设集科研、教育、执法实践和信息技术于一体的技术平台，并已设立网络犯罪应对与数字技术研究所、网络安全实训平台及前瞻研究中心，着手培养能够在数字环境中开展工作的网络检察官。
+
+在国际合作方面，哈萨克斯坦总检察院积极参与刑事司法合作、非法资产追回和投资者权益保护等领域的国际协作。目前，哈萨克斯坦已与39个国家签署92项双边协议。
+
+今年，哈萨克斯坦批准了《布达佩斯网络犯罪公约》，近期还批准了《欧洲刑事司法互助公约》，后者为哈萨克斯坦与近50个欧洲国家开展刑事司法互助创造了新的条件。
+
+谈及营商环境和投资者权益保护，阿斯洛夫指出，经济繁荣与社会安全密切相关。稳定就业、家庭收入以及职业发展机会的增加，有助于缓解社会矛盾，降低犯罪风险。
+
+根据托卡耶夫总统的指示，自2023年起，检察机关开始对投资项目提供全程法律保障，并逐步完善涉及行政审批和国家机关决策的“绿色通道”及检察审查机制。
+
+2025年，根据总统签署的相关法令，总检察长被赋予投资监察专员职能，总检察院下设投资者权益保护委员会。
+
+目前，检察机关正在为超过3600个投资项目提供法律保障。在检察机关的支持下，已有390个生产项目投入运营，创造了3.9万个就业岗位。
+
+> 我们的目标是确保企业家的合法权益得到保护，增强投资者对其投资安全的信心，并为公民创造体面生活和劳动所需的条件。这正是检察机关为巩固哈萨克斯坦经济安全和社会安全作出的直接贡献。
+
+在回顾独立35年来检察机关的发展历程时，阿斯洛夫强调，尽管国家治理体系、社会环境和执法技术不断发生变化，但检察机关始终坚守职业传承、专业素养、道德准则以及对一切违法行为零容忍的基本原则。
+
+> 检察官这一职业的本质始终没有改变，即客观评价事实，坚定维护法治。我们的任务是在传承优秀职业经验的同时，培养具有前瞻思维、勇于创新、真诚爱国、追求公正，并践行“诚信公民”理念的新一代检察官。
+
+阿斯洛夫最后表示，站在国家独立35周年和检察机关成立35周年的新历史起点上，哈萨克斯坦检察机关将充分发挥长期积累的专业经验和制度潜力，致力于实现宪法确立的崇高目标，落实托卡耶夫总统提出的建设公正、强大、廉洁、进步的哈萨克斯坦的战略方针，始终将人及其生命、权利和自由视为最高价值。
+
+
+---
+### 哈萨克斯坦投资者协会董事长：加强市场制度建设对于改善投资环境至关重要
+
+*2026-11-10 20:14*
+
+20:14, 10 11月 2026
+
+（ 哈萨克国际通讯社讯 ）哈萨克斯坦投资者协会董事会主席鲁斯塔姆·朱尔森诺夫10日在接受哈通社记者采访时表示，为提升哈萨克斯坦经济的投资吸引力，首要任务是降低公共部门在经济中的比重，强化市场机制，保护私有财产权，并确保法治。
+
+据他介绍，该协会的代表从外部视角评估了哈萨克斯坦的投资环境，并分析了国家新经济模式的重点方向。
+
+> - 我们对国家元首就经济问题所发表的全部言论和声明进行了梳理与分析。由此，哈萨克斯坦经济发展的新基础及路径已清晰呈现。我们已将这些结论系统化，并形成了书面文件。-朱尔森诺夫说。
+
+他认为，哈萨克斯坦经济面临的主要风险之一是国家参与度过高。世界银行和欧洲复兴开发银行等主要国际机构也认为这是哈萨克斯坦经济面临的一项重大挑战。
+
+> - 当前，我们面临着一个重要的抉择：是建立国家资本主义，还是发展市场经济？在我看来，国家元首在其关于经济自由化的法令中，已就这一问题给出了明确的回答。我们需要制定一项具体方案，旨在降低国家在经济中的参与比重。-他说。
+
+此外，投资者协会董事会主席还谈到了宏观经济形势。据他介绍，在参与调查的企业家中，78%的人表示，由于国家银行的紧缩货币政策，他们在获得银行融资方面面临诸多限制。
+
+在这方面，他还强调了最近几次会议中观察到的积极变化。此外，他指出，法律环境的质量和投资者对国家的信心水平在塑造投资环境方面起着决定性作用。
+
+鲁斯塔姆·朱尔森诺夫表示，该协会的代表们构建了一个特殊的“投资金字塔”，旨在阐明投资环境的关键要素。在他看来，向投资者提供的税收优惠及各类特惠政策，不应成为投资政策的主要基石。
+
+> - 每当讨论起投资环境，话题往往会迅速转向税收激励与优惠政策。然而，这些不过是一座房屋的屋顶和上层结构——显然，没有人会从屋顶开始盖房子。我们首先必须明确：我们要构建的是什么样的经济体系？那应当是一个拥有完善市场机制、具备坚实社会基础的强大国家。-他说。
+
+投资者协会负责人指出，对于任何做出投资决策的投资者而言，首要考量因素在于能否在资本投入国（即投资所在司法管辖区）内安全地开展运营。
+
+从这一视角来看，制度环境包含三个基本条件：私有产权的保护、游戏规则的稳定性，以及纠纷的公平解决。
+
+> - 对投资者而言，最关键的问题在于：其资产能否得到保护？相关规则是否保持稳定？一旦发生纠纷，能否得到公平的解决？在接受调查的企业中，有52%的企业指出，“游戏规则”变动频繁。此外，在解决纠纷时，若自身立场正确，就理应获得公平的结果——无论诉讼中的对方当事人是谁。这些都是任何投资者最核心的关切。-他说。
+
+他还指出，私营部门具备与国有部门竞争的能力。在他看来，公共部门在经济中所占份额过大，阻碍了私营企业的发展。
+
+> - 投资者关心的另一个关键问题是，国家是否会进入市场并产生“挤出效应”。因此，必须以严肃且果断的态度，着手降低国家在经济中的份额。在私营部门能够高效运作的领域，限制国家直接参与尤为重要，因为对于私营企业家而言，与国家竞争极其困难。-他说。
+
+此外，投资项目的成功实施需要将市场规模和销售机遇纳入考量。在此背景下，不仅要关注哈萨克斯坦，还应着眼于涵盖中亚及里海地区的更广阔市场。
+
+> - 如今，我们关注的不仅是哈萨克斯坦国内市场，还包括整个中亚及里海地区的市场。这是一个庞大且重要的市场，覆盖人口超过1亿。因此，这也为投资者带来了新的机遇。-朱尔森诺夫说。
+
+鲁斯塔姆·朱尔森诺夫认为，投资金字塔的下一层级应该关注项目融资和再融资的机会，以及项目实际实施所需的条件。
+
+具体而言，诸如投资者可获取的土地资源、基础设施的完备程度，以及生产要素的获取渠道等问题，都至关重要。在这方面，国家元首发布的相关法令将开展大规模基础设施建设列为优先事项。
+
+> - 必须能够为项目实施规划融资，并在必要时安排再融资。此外，还必须确保能够获取土地、基础设施和生产资源。在此背景下，国家元首关于将开展大规模建设工程作为经济发展举措之一的指示，具有重要意义。-他说。
+
+在他看来，国家支持措施应占据“投资金字塔”的顶端——这意味着税收优惠和补贴不能替代投资环境的基础要素。首先，必须建立必要的法律、制度和经济条件。
+
+最后，哈萨克斯坦投资者协会董事会主席表示支持国家元首制定新民法典的任务。
+
+> - 我们欢迎国家元首关于制定一部新《民法典》的指示。毕竟，《民法典》堪称国家的“经济宪法”。经济关系的基本原则、私有财产权的保护，以及与之相关的其他重大事项，都与这部法律文件直接相关。-他说。
+
+
+---
 ### 25岁哈萨克斯坦女海员担任油轮大副：下一目标是成为船长
 
 *2026-10-31 10:00*
@@ -1912,7 +2110,7 @@ Photo credit: Yuz.uz
 
 > - 欧盟进口石油的约13%以及世界铀产量的约40%属于哈萨克斯坦。去年，哈萨克斯坦就提供了美国核电工业所需铀的 28%。我们与雪佛龙、埃克森美孚、埃尼、壳牌、道达尔能源等石油巨头，以及中国和俄罗斯公司的长期合作清楚地表明，长期投资和相互信任可以取得什么样的成果。-他说。
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-15/20db715e-cf1a-4fb7-8a98-dd5dbc6402d4.webp?w=800&ssl=1&quality=75" alt="Image 1: G20"></div><p align="center"><em>Image 1: G20</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-15%2F20db715e-cf1a-4fb7-8a98-dd5dbc6402d4.webp&q=75" alt="Image 1: G20"></div><p align="center"><em>Image 1: G20</em></p>
 
 Фото: Ақорда
 
@@ -1922,7 +2120,7 @@ Photo credit: Yuz.uz
 
 国家元首指出，由国际原子能机构（IAEA）设立的低浓缩铀储备库位于哈萨克斯坦。
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-15/b106e4a5-fec6-4bd6-b4ed-a67bac81939d.webp?w=800&ssl=1&quality=75" alt="Image 2: Тоқаев"></div><p align="center"><em>Image 2: Тоқаев</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-15%2Fb106e4a5-fec6-4bd6-b4ed-a67bac81939d.webp&q=75" alt="Image 2: Тоқаев"></div><p align="center"><em>Image 2: Тоқаев</em></p>
 
 托卡耶夫总统强调了向全球市场安全、稳定地供应能源资源的重要性。
 
@@ -1930,7 +2128,7 @@ Photo credit: Yuz.uz
 
 > - 哈萨克斯坦拥有丰富的此类矿产资源储备。我们愿与美国及其他国际伙伴开展合作，共同开发矿产资源，并在哈萨克斯坦境内进行加工。我呼吁G20成员国高度重视确保关键矿产原材料供应可靠与稳定的问题。-他说。
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-15/df3021f4-3134-4dd8-9b08-a934a1bafb91.webp?w=800&ssl=1&quality=75" alt="Image 3: п"></div><p align="center"><em>Image 3: п</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-15%2Fdf3021f4-3134-4dd8-9b08-a934a1bafb91.webp&q=75" alt="Image 3: п"></div><p align="center"><em>Image 3: п</em></p>
 
 国家元首指出，日益增长的电力需求不能与水资源状况割裂开来看待。
 
@@ -1938,17 +2136,17 @@ Photo credit: Yuz.uz
 
 据悉，中国、英国、日本、巴西、墨西哥、韩国及其他国家的领导人在会上发表了讲话。
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-15/75547ef3-587f-4af8-974c-ff00df2a9b9c.webp?w=800&ssl=1&quality=75" alt="Image 4: Вторая сессия саммита лидеров G20"></div><p align="center"><em>Image 4: Вторая сессия саммита лидеров G20</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-15%2F75547ef3-587f-4af8-974c-ff00df2a9b9c.webp&q=75" alt="Image 4: Вторая сессия саммита лидеров G20"></div><p align="center"><em>Image 4: Вторая сессия саммита лидеров G20</em></p>
 
 Фото: Акорда
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-15/2671b51e-c598-49ca-a947-6cec4d4ea3a1.webp?w=800&ssl=1&quality=75" alt="Image 5: Вторая сессия саммита лидеров G20"></div><p align="center"><em>Image 5: Вторая сессия саммита лидеров G20</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-15%2F2671b51e-c598-49ca-a947-6cec4d4ea3a1.webp&q=75" alt="Image 5: Вторая сессия саммита лидеров G20"></div><p align="center"><em>Image 5: Вторая сессия саммита лидеров G20</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-15/b7a95fe6-dd84-44d9-9810-5aaba78ea372.webp?w=800&ssl=1&quality=75" alt="Image 6: Вторая сессия саммита лидеров G20"></div><p align="center"><em>Image 6: Вторая сессия саммита лидеров G20</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-15%2Fb7a95fe6-dd84-44d9-9810-5aaba78ea372.webp&q=75" alt="Image 6: Вторая сессия саммита лидеров G20"></div><p align="center"><em>Image 6: Вторая сессия саммита лидеров G20</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-15/a7d7cb73-2af3-4a6b-a134-9402f62e2a12.webp?w=800&ssl=1&quality=75" alt="Image 7: Вторая сессия саммита лидеров G20"></div><p align="center"><em>Image 7: Вторая сессия саммита лидеров G20</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-15%2Fa7d7cb73-2af3-4a6b-a134-9402f62e2a12.webp&q=75" alt="Image 7: Вторая сессия саммита лидеров G20"></div><p align="center"><em>Image 7: Вторая сессия саммита лидеров G20</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-15/30e8d2e7-458b-4126-9a15-43fb1b835d3d.webp?w=800&ssl=1&quality=75" alt="Image 8: к"></div><p align="center"><em>Image 8: к</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-15%2F30e8d2e7-458b-4126-9a15-43fb1b835d3d.webp&q=75" alt="Image 8: к"></div><p align="center"><em>Image 8: к</em></p>
 
 
 ---
@@ -1996,13 +2194,13 @@ Photo credit: Yuz.uz
 
 * 分析
 
-<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=800&ssl=1&quality=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
 
 00:27, 16 12月 2026
 
 （哈萨克国际通讯社讯）正在对美国进行访问的哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫15日宣布，哈萨克斯坦明年将举办终极格斗冠军赛（UFC）格斗之夜（Fight night）比赛。
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-15/c249de93-3ab0-4dbe-9a6d-7a43b979f4d9.avif?w=800&ssl=1&quality=75" alt="Image 8: Церемония подписания декларации по «Маршруту Трампа»: какие инициативы озвучил Токаев"></div><p align="center"><em>Image 8: Церемония подписания декларации по «Маршруту Трампа»: какие инициативы озвучил Токаев</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-15%2Fc249de93-3ab0-4dbe-9a6d-7a43b979f4d9.avif&q=75" alt="Image 8: Церемония подписания декларации по «Маршруту Трампа»: какие инициативы озвучил Токаев"></div><p align="center"><em>Image 8: Церемония подписания декларации по «Маршруту Трампа»: какие инициативы озвучил Токаев</em></p>
 
 Фото: Акорда
 
@@ -2060,13 +2258,13 @@ Photo credit: Yuz.uz
 
 * 分析
 
-<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=800&ssl=1&quality=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
 
 14:45, 10 8月 2026
 
 （哈萨克国际通讯社讯）据德国之声援引欧盟哥白尼气候变化服务局（Copernicus）数据报道，2026年6月至7月，西欧平均气温创有气象观测记录以来同期最高纪录。
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-08-10/4a3585c0-ef62-4e78-aefd-95fde956314d.webp?w=800&ssl=1&quality=75" alt="Image 8: Июнь и июль 2026 года побили рекорды температур в Западной Европе"></div><p align="center"><em>Image 8: Июнь и июль 2026 года побили рекорды температур в Западной Европе</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-08-10%2F4a3585c0-ef62-4e78-aefd-95fde956314d.webp&q=75" alt="Image 8: Июнь и июль 2026 года побили рекорды температур в Западной Европе"></div><p align="center"><em>Image 8: Июнь и июль 2026 года побили рекорды температур в Западной Европе</em></p>
 
 Фото: People.com
 
@@ -2086,7 +2284,7 @@ Photo credit: Yuz.uz
 
 木合塔尔 木拉提 编译
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/fd0c59ef-7eac-4103-9749-35dcbcf3383d.webp?w=800&ssl=1&quality=75" alt="Image 9: 木合塔尔 木拉提"></div><p align="center"><em>Image 9: 木合塔尔 木拉提</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Ffd0c59ef-7eac-4103-9749-35dcbcf3383d.webp&q=75" alt="Image 9: 木合塔尔 木拉提"></div><p align="center"><em>Image 9: 木合塔尔 木拉提</em></p>
 
 
 ---
@@ -2102,7 +2300,7 @@ Photo credit: Yuz.uz
 
 （哈萨克国际通讯社讯） 阿塞拜疆和格鲁吉亚日前就优化铁路跨境运输流程达成一系列协议，预计可将货运列车通过两国边境的时间缩短近一半，并进一步提升中间走廊国际运输线路的物流效率。
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-08-03/6d3f8a8b-8b8f-4341-9e40-9d2e17c6a435.webp?w=800&ssl=1&quality=75" alt="Image 8: Әзербайжан мен Грузия жүк пойыздарының шекарадан өту уақытын екі есеге қысқартады"></div><p align="center"><em>Image 8: Әзербайжан мен Грузия жүк пойыздарының шекарадан өту уақытын екі есеге қысқартады</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-08-03%2F6d3f8a8b-8b8f-4341-9e40-9d2e17c6a435.webp&q=75" alt="Image 8: Әзербайжан мен Грузия жүк пойыздарының шекарадан өту уақытын екі есеге қысқартады"></div><p align="center"><em>Image 8: Әзербайжан мен Грузия жүк пойыздарының шекарадан өту уақытын екі есеге қысқартады</em></p>
 
 Фото: Азертадж
 
@@ -2132,13 +2330,13 @@ Photo credit: Yuz.uz
 
 * 分析
 
-<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=800&ssl=1&quality=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
 
 08:54, 27 7月 2026
 
 （哈萨克国际通讯社讯）联合国秘书长安东尼奥·古特雷斯谴责以色列违反1974年《部队脱离接触协议》的行为，并呼吁以方停止相关行动，全面尊重叙利亚的主权、独立、统一和领土完整。
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2024-09-03/0b308b9c-9a7b-41a3-bdff-4772369bf781.webp?w=800&ssl=1&quality=75" alt="Image 8: Генеральный секретарь ООН Антониу Гутерриш"></div><p align="center"><em>Image 8: Генеральный секретарь ООН Антониу Гутерриш</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-09-03%2F0b308b9c-9a7b-41a3-bdff-4772369bf781.webp&q=75" alt="Image 8: Генеральный секретарь ООН Антониу Гутерриш"></div><p align="center"><em>Image 8: Генеральный секретарь ООН Антониу Гутерриш</em></p>
 
 Фото: ООН/Э. Шнайдер
 
@@ -2164,13 +2362,13 @@ Photo credit: Yuz.uz
 
 * 分析
 
-<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=800&ssl=1&quality=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
 
 13:23, 26 7月 2026
 
 （哈萨克国际通讯社讯）联合国秘书长安东尼奥·古特雷斯在阿萨德政权倒台后首次访问叙利亚时表示，叙利亚不仅有机会实现战后重建，更有望建设一个稳定、包容和繁荣的国家。据联合国新闻网站报道，古特雷斯是在访问期间作出上述表态的。
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-07-26/ce1d8a2d-7481-4c71-83f9-6dd12b74c216.webp?w=800&ssl=1&quality=75" alt="Image 8: Глава ООН находится с первым после падения режима Асада визитом в Сирии"></div><p align="center"><em>Image 8: Глава ООН находится с первым после падения режима Асада визитом в Сирии</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-07-26%2Fce1d8a2d-7481-4c71-83f9-6dd12b74c216.webp&q=75" alt="Image 8: Глава ООН находится с первым после падения режима Асада визитом в Сирии"></div><p align="center"><em>Image 8: Глава ООН находится с первым после падения режима Асада визитом в Сирии</em></p>
 
 Фото: служба новостей ООН
 
@@ -2212,13 +2410,13 @@ Photo credit: Yuz.uz
 
 * 分析
 
-<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=800&ssl=1&quality=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
 
 12:55, 23 7月 2026
 
 （哈萨克国际通讯社讯）美国与巴西之间的贸易争端进一步升级。自7月22日起，美国开始对部分巴西进口商品加征25%的关税。新关税措施预计将影响巴西每年约70亿至110亿美元的对美出口额，占巴西对美国出口总额的18%至26%。
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-07-23/2341ed0e-cd65-48b9-a0c2-2a2b2c480101.webp?w=800&ssl=1&quality=75" alt="Image 8: АҚШ Бразилия тауарларына 25% баж салығын енгізді"></div><p align="center"><em>Image 8: АҚШ Бразилия тауарларына 25% баж салығын енгізді</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-07-23%2F2341ed0e-cd65-48b9-a0c2-2a2b2c480101.webp&q=75" alt="Image 8: АҚШ Бразилия тауарларына 25% баж салығын енгізді"></div><p align="center"><em>Image 8: АҚШ Бразилия тауарларына 25% баж салығын енгізді</em></p>
 
 Фото: Kazinform
 
@@ -2244,7 +2442,7 @@ Photo credit: Yuz.uz
 
 （哈萨克国际通讯社讯）委内瑞拉卫生部21日证实，该国东北部安索阿特吉州已有3人因感染汉坦病毒死亡，目前相关部门已就事件展开全面调查。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261010023527im_/https:/img.inform.kz/kazinform-photobank/media/2026-07-22/fb54241b-abec-4337-b5b7-9b731eaaf5d8.webp?w=800&quality=75" alt="委内瑞拉发生3例汉坦病毒死亡病例"></div><p align="center"><em>委内瑞拉发生3例汉坦病毒死亡病例</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261010023527im_%2Fhttps%3A%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-07-22%2Ffb54241b-abec-4337-b5b7-9b731eaaf5d8.webp&q=75" alt="委内瑞拉发生3例汉坦病毒死亡病例"></div><p align="center"><em>委内瑞拉发生3例汉坦病毒死亡病例</em></p>
 
 Фото: Anadolu
 
@@ -2268,7 +2466,7 @@ Legacy multi-author rendering via news.Authors removed
 
 （哈萨克国际通讯社讯）据塔斯社报道，伊朗伊斯兰革命卫队称，美军位于巴林和科威特的多处军事基础设施已被摧毁。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261007145644im_/https:/img.inform.kz/kazinform-photobank/media/2026-07-21/983d2926-2fb2-4f64-a477-234df7352dc0.webp?w=800&quality=75" alt="伊朗称美军在巴林和科威特的军事设施被摧毁"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261007145644im_%2Fhttps%3A%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-07-21%2F983d2926-2fb2-4f64-a477-234df7352dc0.webp&q=75" alt="伊朗称美军在巴林和科威特的军事设施被摧毁"></div>
 
 Фото: Fars News
 
@@ -2294,13 +2492,13 @@ Legacy multi-author rendering via news.Authors removed
 
 * 分析
 
-<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=800&ssl=1&quality=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
 
 15:21, 20 7月 2026
 
 （哈萨克国际通讯社讯）据塔斯社报道，委内瑞拉国民议会议长豪尔赫·罗德里格斯表示，该国强烈地震造成的死亡人数已升至5208人。
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-07-17/74a55e62-7ca3-41a9-8b2a-de92def4aaad.webp?w=800&ssl=1&quality=75" alt="Image 8: Venezuela earthquake death toll climbs to 5,069"></div><p align="center"><em>Image 8: Venezuela earthquake death toll climbs to 5,069</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-07-17%2F74a55e62-7ca3-41a9-8b2a-de92def4aaad.webp&q=75" alt="Image 8: Venezuela earthquake death toll climbs to 5,069"></div><p align="center"><em>Image 8: Venezuela earthquake death toll climbs to 5,069</em></p>
 
 Photo credit: Anadolu Agency
 
@@ -2324,13 +2522,13 @@ Photo credit: Anadolu Agency
 
 * 分析
 
-<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=800&ssl=1&quality=75" alt="Image 7: 35"></div><p align="center"><em>Image 7: 35</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 7: 35"></div><p align="center"><em>Image 7: 35</em></p>
 
 07:45, 20 7月 2026
 
 （哈萨克国际通讯社讯）美国军方已开始对伊朗境内目标实施新一轮打击。美国中央司令部7月19日发布了相关消息。
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-07-13/c9e22b4e-470d-4be2-8e9f-08d8f3ea2e6a.webp?w=800&ssl=1&quality=75" alt="Image 9: США и Иран обменялись новыми ударами"></div><p align="center"><em>Image 9: США и Иран обменялись новыми ударами</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-07-13%2Fc9e22b4e-470d-4be2-8e9f-08d8f3ea2e6a.webp&q=75" alt="Image 9: США и Иран обменялись новыми ударами"></div><p align="center"><em>Image 9: США и Иран обменялись новыми ударами</em></p>
 
 Фото: CENTCOM
 
@@ -2350,13 +2548,13 @@ Photo credit: Anadolu Agency
 
 * 分析
 
-<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=800&ssl=1&quality=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
 
 09:55, 17 7月 2026
 
 （哈萨克国际通讯社讯）6月底席卷西欧的极端高温天气已造成超过1.2万人死亡。
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-07-16/c44f5ca9-3c10-441b-9b7e-ed58e34c3a58.webp?w=800&ssl=1&quality=75" alt="Image 8: аптап ыстық"></div><p align="center"><em>Image 8: аптап ыстық</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-07-16%2Fc44f5ca9-3c10-441b-9b7e-ed58e34c3a58.webp&q=75" alt="Image 8: аптап ыстық"></div><p align="center"><em>Image 8: аптап ыстық</em></p>
 
 Фото: Magnific
 
@@ -2376,8 +2574,6 @@ Photo credit: Anadolu Agency
 
 木合塔尔 木拉提 编译
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/fd0c59ef-7eac-4103-9749-35dcbcf3383d.webp?w=800&ssl=1&quality=75" alt="Image 9: 木合塔尔 木拉提"></div><p align="center"><em>Image 9: 木合塔尔 木拉提</em></p>
-
 
 ---
 ### 伊朗称打击驻科威特和约旦美军基地 中东局势进一步升级
@@ -2388,13 +2584,13 @@ Photo credit: Anadolu Agency
 
 * 分析
 
-<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=800&ssl=1&quality=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
 
 11:05, 16 7月 2026
 
 （哈萨克国际通讯社讯）随着美国与伊朗之间的军事冲突持续升级，紧张局势正向波斯湾地区其他国家蔓延。伊朗方面表示，已向驻扎有美军的科威特和约旦境内军事目标发射导弹和无人机。
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-07-16/8466693a-640b-4e09-971b-f493c7a5f054.webp?w=800&ssl=1&quality=75" alt="Image 8: Иран соққы жасағанын мәлімдеді"></div><p align="center"><em>Image 8: Иран соққы жасағанын мәлімдеді</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-07-16%2F8466693a-640b-4e09-971b-f493c7a5f054.webp&q=75" alt="Image 8: Иран соққы жасағанын мәлімдеді"></div><p align="center"><em>Image 8: Иран соққы жасағанын мәлімдеді</em></p>
 
 фото: AP
 
@@ -2422,13 +2618,13 @@ Photo credit: Anadolu Agency
 
 * 分析
 
-<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=800&ssl=1&quality=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
 
 20:45, 14 12月 2026
 
 （哈萨克国际通讯社讯）据哈萨克斯坦国家统计局数据，2026年1—11月，哈萨克斯坦交通运输与仓储服务业总规模较去年同期增长7.1%，客运与货运指标均保持增长态势。
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-14/edcefb15-c379-475a-8a79-c27023ea8639.avif?w=800&ssl=1&quality=75" alt="Image 8: транспорт"></div><p align="center"><em>Image 8: транспорт</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-14%2Fedcefb15-c379-475a-8a79-c27023ea8639.avif&q=75" alt="Image 8: транспорт"></div><p align="center"><em>Image 8: транспорт</em></p>
 
 Фото: Kazinform/ИИ
 
@@ -2462,13 +2658,13 @@ Photo credit: Anadolu Agency
 
 * 分析
 
-<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=800&ssl=1&quality=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
 
 18:56, 14 12月 2026
 
 （哈萨克国际通讯社讯）据哈萨克斯坦国家统计局数据，2025年底，哈萨克斯坦按账面价值计算的国民财富总额达到150.3万亿坚戈，较上一年增长21.3%。
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-14/9644aded-fc91-433b-8c6e-b809d488a46b.avif?w=800&ssl=1&quality=75" alt="Image 8: 十年翻近两番：哈萨克斯坦国民财富增至150.3万亿坚戈"></div><p align="center"><em>Image 8: 十年翻近两番：哈萨克斯坦国民财富增至150.3万亿坚戈</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-14%2F9644aded-fc91-433b-8c6e-b809d488a46b.avif&q=75" alt="Image 8: 十年翻近两番：哈萨克斯坦国民财富增至150.3万亿坚戈"></div><p align="center"><em>Image 8: 十年翻近两番：哈萨克斯坦国民财富增至150.3万亿坚戈</em></p>
 
 Фото: Kazinform
 
@@ -2502,13 +2698,13 @@ Photo credit: Anadolu Agency
 
 * 分析
 
-<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=800&ssl=1&quality=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
 
 18:18, 14 12月 2026
 
 （哈萨克国际通讯社讯）据哈萨克斯坦文化和信息部消息，2025年哈萨克斯坦创意产品出口额达到1.143亿美元，较2022年水平实现翻番。
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-14/640ed551-922a-44f3-a5ce-abe90545a56a.avif?w=800&ssl=1&quality=75" alt="Image 8: 2025年哈萨克斯坦创意产品出口额达1.143亿美元 较2022年翻一番"></div><p align="center"><em>Image 8: 2025年哈萨克斯坦创意产品出口额达1.143亿美元 较2022年翻一番</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-14%2F640ed551-922a-44f3-a5ce-abe90545a56a.avif&q=75" alt="Image 8: 2025年哈萨克斯坦创意产品出口额达1.143亿美元 较2022年翻一番"></div><p align="center"><em>Image 8: 2025年哈萨克斯坦创意产品出口额达1.143亿美元 较2022年翻一番</em></p>
 
 Фото: Kazinform
 
@@ -2542,7 +2738,7 @@ Photo credit: Anadolu Agency
 
 卡拉舒克耶夫介绍，近三年来，江布尔州地区生产总值（GRP）增速在全国排名中上升了7个位次，目前全州地区生产总值规模已达到3.3万亿坚戈。2026年前10个月，全州经济增长11.7%，各主要经济部门均保持积极增长态势。
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-14/5995dc84-a54d-44d2-a684-33a1a898770f.webp?w=800&ssl=1&quality=75" alt="Image 1: Жамбыл облысы өнеркәсіп өсімі бойынша үздік бес өңірдің қатарына енді"></div><p align="center"><em>Image 1: Жамбыл облысы өнеркәсіп өсімі бойынша үздік бес өңірдің қатарына енді</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-14%2F5995dc84-a54d-44d2-a684-33a1a898770f.webp&q=75" alt="Image 1: Жамбыл облысы өнеркәсіп өсімі бойынша үздік бес өңірдің қатарына енді"></div><p align="center"><em>Image 1: Жамбыл облысы өнеркәсіп өсімі бойынша үздік бес өңірдің қатарына енді</em></p>
 
 Фото: Жамбыл облысының әкімдігі
 
@@ -2550,7 +2746,7 @@ Photo credit: Anadolu Agency
 
 今年前10个月，江布尔州工业总产值达到1.2万亿坚戈，较去年同期增长17.8%，工业增速成功跻身全国前五行列。
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-14/594dc03a-bcb5-44de-a6a2-cb75a81e2f6e.webp?w=800&ssl=1&quality=75" alt="Image 2: Жамбыл облысы өнеркәсіп өсімі бойынша үздік бес өңірдің қатарына енді"></div><p align="center"><em>Image 2: Жамбыл облысы өнеркәсіп өсімі бойынша үздік бес өңірдің қатарына енді</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-14%2F594dc03a-bcb5-44de-a6a2-cb75a81e2f6e.webp&q=75" alt="Image 2: Жамбыл облысы өнеркәсіп өсімі бойынша үздік бес өңірдің қатарына енді"></div><p align="center"><em>Image 2: Жамбыл облысы өнеркәсіп өсімі бойынша үздік бес өңірдің қатарына енді</em></p>
 
 其中，制造业增长26.5%，增速位居全国第四，该行业产值占全州工业总产值的66%。与此同时，流向制造业的投资规模达到3810亿坚戈，较去年同期增长0.7倍（即达到去年同期的1.7倍）。
 
@@ -2558,11 +2754,11 @@ Photo credit: Anadolu Agency
 
 此外，今年江布尔州加工产品出口额已达1.365亿美元，出口增速位居全国第二位。
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-14/ce5eaa5c-698e-425c-89ab-b3b85f687740.webp?w=800&ssl=1&quality=75" alt="Image 3: Жамбыл облысы өнеркәсіп өсімі бойынша үздік бес өңірдің қатарына енді"></div><p align="center"><em>Image 3: Жамбыл облысы өнеркәсіп өсімі бойынша үздік бес өңірдің қатарына енді</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-14%2Fce5eaa5c-698e-425c-89ab-b3b85f687740.webp&q=75" alt="Image 3: Жамбыл облысы өнеркәсіп өсімі бойынша үздік бес өңірдің қатарына енді"></div><p align="center"><em>Image 3: Жамбыл облысы өнеркәсіп өсімі бойынша үздік бес өңірдің қатарына енді</em></p>
 
 Фото: Kazinform
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-14/fcd403ab-8807-438f-813d-d4c6804f8f9e.webp?w=800&ssl=1&quality=75" alt="Image 4: Жамбыл облысы өнеркәсіп өсімі бойынша үздік бес өңірдің қатарына енді"></div><p align="center"><em>Image 4: Жамбыл облысы өнеркәсіп өсімі бойынша үздік бес өңірдің қатарына енді</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-14%2Ffcd403ab-8807-438f-813d-d4c6804f8f9e.webp&q=75" alt="Image 4: Жамбыл облысы өнеркәсіп өсімі бойынша үздік бес өңірдің қатарына енді"></div><p align="center"><em>Image 4: Жамбыл облысы өнеркәсіп өсімі бойынша үздік бес өңірдің қатарына енді</em></p>
 
 
 ---
@@ -2574,13 +2770,13 @@ Photo credit: Anadolu Agency
 
 * 分析
 
-<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=800&ssl=1&quality=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
 
 14:14, 14 12月 2026
 
 （哈萨克国际通讯社讯）2026年，阿拜州在农业生产、农作物种植结构多元化及农村地区发展等方面取得一系列积极成果。今年前10个月，全州农业产值达4771亿坚戈。同时，通过“从城市到农村”试点项目，已有523户家庭迁居农村地区。
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-14/fb9c622d-c586-4112-babf-83d5fced2a70.avif?w=800&ssl=1&quality=75" alt="Image 8: Agricultural output in Abai region exceeds 470 bn tenge"></div><p align="center"><em>Image 8: Agricultural output in Abai region exceeds 470 bn tenge</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-14%2Ffb9c622d-c586-4112-babf-83d5fced2a70.avif&q=75" alt="Image 8: Agricultural output in Abai region exceeds 470 bn tenge"></div><p align="center"><em>Image 8: Agricultural output in Abai region exceeds 470 bn tenge</em></p>
 
 Photo credit: Akimat of the Abai region
 
@@ -2614,13 +2810,13 @@ Photo credit: Akimat of the Abai region
 
 * 分析
 
-<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=800&ssl=1&quality=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
 
 10:34, 14 12月 2026
 
 （哈萨克国际通讯社讯）阿斯塔纳和阿拉木图两市货币兑换点公布了最新外币兑换汇率。
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-13/47bc5b25-4936-4b2b-9a5e-22d62b0d8d3f.avif?w=800&ssl=1&quality=75" alt="Image 8: 13 декабрь куни Қозоғистонда доллар қанча тенгедан сотилади"></div><p align="center"><em>Image 8: 13 декабрь куни Қозоғистонда доллар қанча тенгедан сотилади</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-13%2F47bc5b25-4936-4b2b-9a5e-22d62b0d8d3f.avif&q=75" alt="Image 8: 13 декабрь куни Қозоғистонда доллар қанча тенгедан сотилади"></div><p align="center"><em>Image 8: 13 декабрь куни Қозоғистонда доллар қанча тенгедан сотилади</em></p>
 
 Фото: Kazinform/СИ
 
@@ -2658,13 +2854,13 @@ Photo credit: Akimat of the Abai region
 
 * 分析
 
-<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=800&ssl=1&quality=75" alt="Image 7: 35"></div><p align="center"><em>Image 7: 35</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 7: 35"></div><p align="center"><em>Image 7: 35</em></p>
 
 07:32, 14 12月 2026
 
 （哈萨克国际通讯社讯）据总统府新闻局消息，亚马逊云科技（Amazon Web Services，简称AWS）副总裁大卫·阿佩尔（David Appel）对双方关于依托AWS Outposts构建混合云基础设施的意向联合声明表示欢迎。
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-14/42620636-a5b7-4272-be54-266a3a455f8b.avif?w=800&ssl=1&quality=75" alt="Image 9: Kazakhstan and Amazon set to develop hybrid cloud infrastructure"></div><p align="center"><em>Image 9: Kazakhstan and Amazon set to develop hybrid cloud infrastructure</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-14%2F42620636-a5b7-4272-be54-266a3a455f8b.avif&q=75" alt="Image 9: Kazakhstan and Amazon set to develop hybrid cloud infrastructure"></div><p align="center"><em>Image 9: Kazakhstan and Amazon set to develop hybrid cloud infrastructure</em></p>
 
 Photo credit: Akorda
 
@@ -2676,7 +2872,7 @@ Photo credit: Akorda
 
 木合塔尔 木拉提 编译
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/fd0c59ef-7eac-4103-9749-35dcbcf3383d.webp?w=800&ssl=1&quality=75" alt="Image 10: 木合塔尔 木拉提"></div><p align="center"><em>Image 10: 木合塔尔 木拉提</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Ffd0c59ef-7eac-4103-9749-35dcbcf3383d.webp&q=75" alt="Image 10: 木合塔尔 木拉提"></div><p align="center"><em>Image 10: 木合塔尔 木拉提</em></p>
 
 
 ---
@@ -2730,7 +2926,7 @@ Photo credit: Akorda
 
 国家元首指出，这一倡议体现了双方致力于建设稳定、繁荣未来的共同愿望。
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-06/089f5019-4621-4af5-917f-805be6ef7fa0.webp?w=800&ssl=1&quality=75" alt="Image 1: Қасым-Жомарт Тоқаев Иордания Королі II Абдалламен кездесті"></div><p align="center"><em>Image 1: Қасым-Жомарт Тоқаев Иордания Королі II Абдалламен кездесті</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-06%2F089f5019-4621-4af5-917f-805be6ef7fa0.webp&q=75" alt="Image 1: Қасым-Жомарт Тоқаев Иордания Королі II Абдалламен кездесті"></div><p align="center"><em>Image 1: Қасым-Жомарт Тоқаев Иордания Королі II Абдалламен кездесті</em></p>
 
 Фото: Ақорда
 
@@ -2738,7 +2934,7 @@ Photo credit: Akorda
 
 国家元首指出，阿卜杜拉二世国王不久前对哈萨克斯坦进行的正式访问，开启了两国关系发展史上的新篇章，为双方多领域合作注入了新的动力。
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-06/aa1cc1ba-5466-47b6-bdac-fda48d813338.webp?w=800&ssl=1&quality=75" alt="Image 2: Президент Казахстана встретился с Королем Иордании Абдаллой II в Аммане"></div><p align="center"><em>Image 2: Президент Казахстана встретился с Королем Иордании Абдаллой II в Аммане</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-06%2Faa1cc1ba-5466-47b6-bdac-fda48d813338.webp&q=75" alt="Image 2: Президент Казахстана встретился с Королем Иордании Абдаллой II в Аммане"></div><p align="center"><em>Image 2: Президент Казахстана встретился с Королем Иордании Абдаллой II в Аммане</em></p>
 
 Фото: Акорда
 
@@ -2748,7 +2944,7 @@ Photo credit: Akorda
 
 约旦国王重申，约方愿稳步落实两国元首达成的各项共识，进一步拓展哈约战略伙伴关系。
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-06/99ef2481-c7f5-4d4b-8e19-fc6c57ec9369.webp?w=800&ssl=1&quality=75" alt="Image 3: Президент Казахстана встретился с Королем Иордании Абдаллой II в Аммане"></div><p align="center"><em>Image 3: Президент Казахстана встретился с Королем Иордании Абдаллой II в Аммане</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-06%2F99ef2481-c7f5-4d4b-8e19-fc6c57ec9369.webp&q=75" alt="Image 3: Президент Казахстана встретился с Королем Иордании Абдаллой II в Аммане"></div><p align="center"><em>Image 3: Президент Казахстана встретился с Королем Иордании Абдаллой II в Аммане</em></p>
 
 阿卜杜拉二世高度评价哈萨克斯坦为维护地区及全球和平与安全作出的重要贡献，并对哈方在遵守和加强国际人道法方面秉持的积极立场表示赞赏。
 
@@ -2764,13 +2960,13 @@ Photo credit: Akorda
 
 * 分析
 
-<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=800&ssl=1&quality=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
 
 10:58, 28 10月 2026
 
 （哈萨克国际通讯社讯）哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫（Қасым-Жомарт Тоқаев）在库鲁尔泰会议上向全国人民发表国情咨文。国情咨文的主题为《新历史阶段哈萨克斯坦面临的紧迫任务》。
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-10-27/542a732a-1a11-4887-9693-7b0fd99f517b.avif?w=800&ssl=1&quality=75" alt="Image 8: LIVE: Прямая трансляция Послания Президента Касым-Жомарта Токаева народу Казахстана"></div><p align="center"><em>Image 8: LIVE: Прямая трансляция Послания Президента Касым-Жомарта Токаева народу Казахстана</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-10-27%2F542a732a-1a11-4887-9693-7b0fd99f517b.avif&q=75" alt="Image 8: LIVE: Прямая трансляция Послания Президента Касым-Жомарта Токаева народу Казахстана"></div><p align="center"><em>Image 8: LIVE: Прямая трансляция Послания Президента Касым-Жомарта Токаева народу Казахстана</em></p>
 
 Фото: Kazinform
 
@@ -2796,7 +2992,7 @@ Photo credit: Akorda
 
 托卡耶夫对特朗普的良好祝愿表示感谢，并重申邀请美国总统访问哈萨克斯坦。
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-09-12/ae239e9b-0b4a-4f20-b14d-99082d002b4d.webp?w=800&ssl=1&quality=75" alt="Image 1: Трамп передал Токаеву личное послание через спецпосланника США"></div><p align="center"><em>Image 1: Трамп передал Токаеву личное послание через спецпосланника США</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-09-12%2Fae239e9b-0b4a-4f20-b14d-99082d002b4d.webp&q=75" alt="Image 1: Трамп передал Токаеву личное послание через спецпосланника США"></div><p align="center"><em>Image 1: Трамп передал Токаеву личное послание через спецпосланника США</em></p>
 
 Фото: Акорда
 
@@ -2804,13 +3000,13 @@ Photo credit: Akorda
 
 > “目前，我正在为出席迈阿密二十国集团（G20）峰会做准备。我认为，这将是讨论双边议程相关问题的良好机会。在推动互利合作方面，我们更愿意以实际行动取代空谈。”托卡耶夫说。
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-09-12/2d57672d-8c5b-4761-8576-ae8f0287484d.webp?w=800&ssl=1&quality=75" alt="Image 2: Трамп передал Токаеву личное послание через спецпосланника США"></div><p align="center"><em>Image 2: Трамп передал Токаеву личное послание через спецпосланника США</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-09-12%2F2d57672d-8c5b-4761-8576-ae8f0287484d.webp&q=75" alt="Image 2: Трамп передал Токаеву личное послание через спецпосланника США"></div><p align="center"><em>Image 2: Трамп передал Токаеву личное послание через спецпосланника США</em></p>
 
 塞尔吉奥·戈尔表示，得益于哈美两国领导人之间密切且建立在相互信任基础上的关系，两国合作已达到前所未有的高水平。
 
 > “目前，两国经贸联系与合作正在积极发展。我们的总统高度重视加强与哈萨克斯坦以及整个中亚地区的伙伴关系。”戈尔说。
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-09-12/e556e378-e869-4689-815e-8444a6148f92.webp?w=800&ssl=1&quality=75" alt="Image 3: Трамп передал Токаеву личное послание через спецпосланника США"></div><p align="center"><em>Image 3: Трамп передал Токаеву личное послание через спецпосланника США</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-09-12%2Fe556e378-e869-4689-815e-8444a6148f92.webp&q=75" alt="Image 3: Трамп передал Токаеву личное послание через спецпосланника США"></div><p align="center"><em>Image 3: Трамп передал Токаеву личное послание через спецпосланника США</em></p>
 
 会谈期间，双方还就共同合作的重要方向交换意见，重点讨论了人工智能和数字技术等优先领域。
 
@@ -2830,7 +3026,7 @@ Photo credit: Akorda
 
 （哈萨克国际通讯社讯）哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫会见塔吉克斯坦总统埃莫马利·拉赫蒙。
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-07-29/e627e974-fef3-4790-8692-2b9799d386d3.webp?w=800&ssl=1&quality=75" alt="Image 8: Глава государства провел в Астане встречу с Президентом Таджикистана."></div><p align="center"><em>Image 8: Глава государства провел в Астане встречу с Президентом Таджикистана.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-07-29%2Fe627e974-fef3-4790-8692-2b9799d386d3.webp&q=75" alt="Image 8: Глава государства провел в Астане встречу с Президентом Таджикистана."></div><p align="center"><em>Image 8: Глава государства провел в Астане встречу с Президентом Таджикистана.</em></p>
 
 Фото: Акорда
 
@@ -2850,13 +3046,7 @@ Photo credit: Akorda
 ---
 ### 七大政党竞逐库鲁尔泰选举：聚焦经济、民生与改革，各自提出施政蓝图
 
-*2026-07-28 11:13｜更新：2026-07-28 11:20｜木合塔尔 木拉提*
-
-（哈萨克国际通讯社讯）随着8月23日哈萨克斯坦库鲁尔泰选举竞选活动全面展开，参选的七个政党陆续公布竞选纲领，勾勒出未来数年的施政愿景。尽管各党普遍将经济增长、社会保障、医疗卫生和国家治理列为重点议题，但在发展理念、政策重点和改革路径上各具特色，反映出不同政治力量对国家未来发展的不同思考。
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261007125931im_/https:/img.inform.kz/kazinform-photobank/media/2026-07-28/e23f6b13-8891-4524-b35f-2b243cb7de85.webp?w=800&quality=75" alt="құрылтай сайлау 2026"></div><p align="center"><em>құрылтай сайлау 2026</em></p>
-
-Фото: Kazinform
+*2026-07-28 11:13*
 
 “公正党”（Adilet）公布了面向2031年的竞选纲领，提出七大战略目标和十项重点任务，强调以可量化的发展成果取代政治口号。
 
@@ -2940,13 +3130,13 @@ Respublica党将竞选纲领概括为四大支柱——“富裕公民”“责�
 
 * 分析
 
-<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=800&ssl=1&quality=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
 
 09:07, 25 7月 2026
 
 （哈萨克国际通讯社讯）据哈萨克斯坦总统府新闻局消息，应俄罗斯总统弗拉基米尔·普京邀请，哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫将于7月25日赴俄罗斯鄂木斯克市，出席第二十二届哈萨克斯坦—俄罗斯地区间合作论坛。
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-07-25/088544bb-a49f-4515-ac07-9e48daf0f9e0.webp?w=800&ssl=1&quality=75" alt="Image 8: Ақорда"></div><p align="center"><em>Image 8: Ақорда</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-07-25%2F088544bb-a49f-4515-ac07-9e48daf0f9e0.webp&q=75" alt="Image 8: Ақорда"></div><p align="center"><em>Image 8: Ақорда</em></p>
 
 Фото: Kazinform
 
@@ -2970,7 +3160,7 @@ Respublica党将竞选纲领概括为四大支柱——“富裕公民”“责�
 
 此外，哈萨克斯坦外长特别强调了进一步完善上合组织，并使其机构适应现代挑战和威胁的必要性。
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-07-24/fa12f2c5-aef0-4a62-b84b-204fed0c83b8.webp?w=800&ssl=1&quality=75" alt="Image 1: Ермек Көшербаев"></div><p align="center"><em>Image 1: Ермек Көшербаев</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-07-24%2Ffa12f2c5-aef0-4a62-b84b-204fed0c83b8.webp&q=75" alt="Image 1: Ермек Көшербаев"></div><p align="center"><em>Image 1: Ермек Көшербаев</em></p>
 
 Фото: ҚР СІМ
 
@@ -2984,7 +3174,7 @@ Respublica党将竞选纲领概括为四大支柱——“富裕公民”“责�
 
 根据会议结果，旨在提高上合组织效力的关键文件草案获得批准，其中包括为纪念上合组织成立25周年而制定的《比什凯克宣言》。
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-07-24/1a0be5b4-8fcd-4e81-9db7-f8c8b14393c9.webp?w=800&ssl=1&quality=75" alt="Image 2: Ермек Көшербаев"></div><p align="center"><em>Image 2: Ермек Көшербаев</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-07-24%2F1a0be5b4-8fcd-4e81-9db7-f8c8b14393c9.webp&q=75" alt="Image 2: Ермек Көшербаев"></div><p align="center"><em>Image 2: Ермек Көшербаев</em></p>
 
 会议框架下，上合组织成员国外交部长集体会见吉尔吉斯斯坦总统萨德尔·扎帕罗夫。
 
@@ -3006,7 +3196,7 @@ Respublica党将竞选纲领概括为四大支柱——“富裕公民”“责�
 
 别克帖诺夫表示，在哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫和乌兹别克斯坦总统沙夫卡特·米尔济约耶夫的共同推动下，哈乌全方位合作持续深化，已成为中亚地区国家合作的典范。去年11月托卡耶夫总统对乌兹别克斯坦进行国事访问，进一步彰显了两国伙伴关系的高水平和互信基础。
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-07-24/5d6c7781-a95c-430c-a2fb-bfe5c563edb2.webp?w=800&ssl=1&quality=75" alt="Image 1: Казахстан и Узбекистан реализуют 80 совместных проектов на $1,8 млрд"></div><p align="center"><em>Image 1: Казахстан и Узбекистан реализуют 80 совместных проектов на $1,8 млрд</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-07-24%2F5d6c7781-a95c-430c-a2fb-bfe5c563edb2.webp&q=75" alt="Image 1: Казахстан и Узбекистан реализуют 80 совместных проектов на $1,8 млрд"></div><p align="center"><em>Image 1: Казахстан и Узбекистан реализуют 80 совместных проектов на $1,8 млрд</em></p>
 
 Фото: пресс-служба Правительства РК
 
@@ -3014,7 +3204,7 @@ Respublica党将竞选纲领概括为四大支柱——“富裕公民”“责�
 
 数据显示，2025年哈乌双边贸易额达到48亿美元。2026年前五个月，两国贸易额同比增长37%，达到23亿美元。哈萨克斯坦在冶金、机械制造、石油化工、化工、制药、交通运输装备及建材等领域具有较大出口潜力。
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-07-24/c089346b-e45a-44f0-845b-1355cbac437d.webp?w=800&ssl=1&quality=75" alt="Image 2: Казахстан и Узбекистан реализуют 80 совместных проектов на $1,8 млрд"></div><p align="center"><em>Image 2: Казахстан и Узбекистан реализуют 80 совместных проектов на $1,8 млрд</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-07-24%2Fc089346b-e45a-44f0-845b-1355cbac437d.webp&q=75" alt="Image 2: Казахстан и Узбекистан реализуют 80 совместных проектов на $1,8 млрд"></div><p align="center"><em>Image 2: Казахстан и Узбекистан реализуют 80 совместных проектов на $1,8 млрд</em></p>
 
 别克帖诺夫强调，应高质量落实总金额78亿美元的投资与贸易合作路线图，通过实施相关项目推动贸易结构多元化、扩大双向贸易并吸引更多投资，其中工业合作仍是双方合作的重要方向。
 
@@ -3022,7 +3212,7 @@ Respublica党将竞选纲领概括为四大支柱——“富裕公民”“责�
 
 双方还讨论了交通互联互通和物流通道建设。2025年，哈乌铁路货运量同比增长16%，达到3230万吨。为进一步提升运输能力，两国制定了联合行动计划，拟将铁路运输通道年通行能力由3500万吨提升至6000万吨。
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-07-24/556fbb05-08fd-4b23-9d6d-8ba3105cb6d9.webp?w=800&ssl=1&quality=75" alt="Image 3: Казахстан и Узбекистан реализуют 80 совместных проектов на $1,8 млрд"></div><p align="center"><em>Image 3: Казахстан и Узбекистан реализуют 80 совместных проектов на $1,8 млрд</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-07-24%2F556fbb05-08fd-4b23-9d6d-8ba3105cb6d9.webp&q=75" alt="Image 3: Казахстан и Узбекистан реализуют 80 совместных проектов на $1,8 млрд"></div><p align="center"><em>Image 3: Казахстан и Узбекистан реализуют 80 совместных проектов на $1,8 млрд</em></p>
 
 别克帖诺夫表示，应继续加强铁路基础设施建设，进一步拓展与中亚国家的运输联系，并建议研究升级两国相邻铁路区段、增设新的边境口岸。
 
@@ -3030,7 +3220,7 @@ Respublica党将竞选纲领概括为四大支柱——“富裕公民”“责�
 
 在水资源领域，双方重申将在相互理解、兼顾双方利益的基础上继续深化合作。
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-07-24/0f9b5bb0-e4ea-4813-afa0-426a445a9939.webp?w=800&ssl=1&quality=75" alt="Image 4: Казахстан и Узбекистан реализуют 80 совместных проектов на $1,8 млрд"></div><p align="center"><em>Image 4: Казахстан и Узбекистан реализуют 80 совместных проектов на $1,8 млрд</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-07-24%2F0f9b5bb0-e4ea-4813-afa0-426a445a9939.webp&q=75" alt="Image 4: Казахстан и Узбекистан реализуют 80 совместных проектов на $1,8 млрд"></div><p align="center"><em>Image 4: Казахстан и Узбекистан реализуют 80 совместных проектов на $1,8 млрд</em></p>
 
 双方还强调加强文化和人文交流的重要性。目前，两国正共同推进将两国历史文化遗产联合申报为联合国教科文组织世界遗产项目——“丝绸之路：费尔干纳—锡尔河走廊”。
 
@@ -3038,7 +3228,7 @@ Respublica党将竞选纲领概括为四大支柱——“富裕公民”“责�
 
 会议结束后，双方一致同意进一步加强工业、交通运输及过境物流等领域合作，并签署了哈乌双边合作联合政府间委员会第二十三次会议议定书。
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-07-24/7c1b9b38-4a61-4c49-bf67-087ec4354512.webp?w=800&ssl=1&quality=75" alt="Image 5: Казахстан и Узбекистан реализуют 80 совместных проектов на $1,8 млрд"></div><p align="center"><em>Image 5: Казахстан и Узбекистан реализуют 80 совместных проектов на $1,8 млрд</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-07-24%2F7c1b9b38-4a61-4c49-bf67-087ec4354512.webp&q=75" alt="Image 5: Казахстан и Узбекистан реализуют 80 совместных проектов на $1,8 млрд"></div><p align="center"><em>Image 5: Казахстан и Узбекистан реализуют 80 совместных проектов на $1,8 млрд</em></p>
 
 
 ---
@@ -3050,13 +3240,13 @@ Respublica党将竞选纲领概括为四大支柱——“富裕公民”“责�
 
 * 分析
 
-<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=800&ssl=1&quality=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
 
 13:12, 24 7月 2026
 
 （哈萨克国际通讯社讯） 哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫24日同乌兹别克斯坦总统沙夫卡特·米尔济约耶夫通电话，并向其致以生日祝福，祝愿他在造福兄弟般的乌兹别克斯坦人民的国家治理事业中不断取得新成就。
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-04-11/fa715c4a-d314-4ac9-aeab-134b32037fcc.webp?w=800&ssl=1&quality=75" alt="Image 8: Қасым-Жомарт Тоқаев Өзбекстан президенті Шавкат Мирзиёевпен бейресми кездесу өткізді"></div><p align="center"><em>Image 8: Қасым-Жомарт Тоқаев Өзбекстан президенті Шавкат Мирзиёевпен бейресми кездесу өткізді</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-04-11%2Ffa715c4a-d314-4ac9-aeab-134b32037fcc.webp&q=75" alt="Image 8: Қасым-Жомарт Тоқаев Өзбекстан президенті Шавкат Мирзиёевпен бейресми кездесу өткізді"></div><p align="center"><em>Image 8: Қасым-Жомарт Тоқаев Өзбекстан президенті Шавкат Мирзиёевпен бейресми кездесу өткізді</em></p>
 
 Фото: Ақорда
 
@@ -3092,7 +3282,7 @@ Respublica党将竞选纲领概括为四大支柱——“富裕公民”“责�
 
 候选人及其所属政党可通过合法渠道向选民介绍自身的竞选纲领、政治主张及相关活动内容。
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-07-23/45862105-3cde-410b-925c-9563abf8a7ed.webp?w=800&ssl=1&quality=75" alt="Image 1: Құрылтай сайлау"></div><p align="center"><em>Image 1: Құрылтай сайлау</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-07-23%2F45862105-3cde-410b-925c-9563abf8a7ed.webp&q=75" alt="Image 1: Құрылтай сайлау"></div><p align="center"><em>Image 1: Құрылтай сайлау</em></p>
 
 Фото: Kazinform
 
@@ -3120,7 +3310,7 @@ Respublica党将竞选纲领概括为四大支柱——“富裕公民”“责�
 
 与此同时，地方执行机构和地方自治机构还须按照统一、公平的原则，为候选人与选民见面活动提供场地。违反相关规定的，将被处以30个月计算指数罚款。
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-07-23/e442603c-3ed5-45ba-b08d-eef4a2d2b452.webp?w=800&ssl=1&quality=75" alt="Image 2: Құрылтай сайлау"></div><p align="center"><em>Image 2: Құрылтай сайлау</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-07-23%2Fe442603c-3ed5-45ba-b08d-eef4a2d2b452.webp&q=75" alt="Image 2: Құрылтай сайлау"></div><p align="center"><em>Image 2: Құрылтай сайлау</em></p>
 
 根据总检察院的声明，所有竞选宣传材料都必须依法公开相关信息，包括：
 
@@ -3182,13 +3372,13 @@ Respublica党将竞选纲领概括为四大支柱——“富裕公民”“责�
 
 * 分析
 
-<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=800&ssl=1&quality=75" alt="Image 7: 35"></div><p align="center"><em>Image 7: 35</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 7: 35"></div><p align="center"><em>Image 7: 35</em></p>
 
 12:35, 23 7月 2026
 
 （哈萨克国际通讯社讯） 据总统府新闻局消息，哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫7月23日向埃及总统阿卜杜勒·法塔赫·塞西致贺电，祝贺埃及阿拉伯共和国国庆——革命日。
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-07-23/340c1b21-7515-44a6-ba12-d2e1fb53bcf4.webp?w=800&ssl=1&quality=75" alt="Image 9: Мемлекет басшысы Мысыр Президентіне құттықтау жеделхатын жолдады"></div><p align="center"><em>Image 9: Мемлекет басшысы Мысыр Президентіне құттықтау жеделхатын жолдады</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-07-23%2F340c1b21-7515-44a6-ba12-d2e1fb53bcf4.webp&q=75" alt="Image 9: Мемлекет басшысы Мысыр Президентіне құттықтау жеделхатын жолдады"></div><p align="center"><em>Image 9: Мемлекет басшысы Мысыр Президентіне құттықтау жеделхатын жолдады</em></p>
 
 Фото: Ақорда
 
@@ -3208,13 +3398,13 @@ Respublica党将竞选纲领概括为四大支柱——“富裕公民”“责�
 
 * 分析
 
-<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=800&ssl=1&quality=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 8: 35"></div><p align="center"><em>Image 8: 35</em></p>
 
 10:45, 21 7月 2026
 
 （哈萨克国际通讯社讯）哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫7月21日就比利时国庆日向比利时国王菲利普致贺电。
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-07-21/02ba2be5-c135-4cec-bb3c-243f6d51108f.webp?w=800&ssl=1&quality=75" alt="Image 8: Қасым-Жомарт Тоқаев Король Филиппке құттықтау жеделхатын жолдады"></div><p align="center"><em>Image 8: Қасым-Жомарт Тоқаев Король Филиппке құттықтау жеделхатын жолдады</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-07-21%2F02ba2be5-c135-4cec-bb3c-243f6d51108f.webp&q=75" alt="Image 10: Қасым-Жомарт Тоқаев Король Филиппке құттықтау жеделхатын жолдады"></div><p align="center"><em>Image 10: Қасым-Жомарт Тоқаев Король Филиппке құттықтау жеделхатын жолдады</em></p>
 
 Фото: Ақорда
 
@@ -3225,5 +3415,3 @@ Respublica党将竞选纲领概括为四大支柱——“富裕公民”“责�
 托卡耶夫祝愿菲利普国王各项事业取得成功，并祝友好的比利时人民繁荣昌盛、幸福安康。
 
 达娜 努尔巴克提 编译
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 9: 达娜 努尔巴克提"></div><p align="center"><em>Image 9: 达娜 努尔巴克提</em></p>

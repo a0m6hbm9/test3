@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title><![CDATA[BBC News English（英國廣播公司英文）]]></title>
-  <updated>2026-12-16T06:21:05+00:00</updated>
+  <updated>2026-12-16T06:44:15+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -10,16 +10,6 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.bbc.com.ico</icon>
   <subtitle>BBC News English（英國廣播公司英文） 自動轉載 ─ 授權：版權屬英國廣播公司（BBC）及公眾</subtitle>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cqgklvze1lp2o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Government to propose £150 fee on all households to fund]]></title>
-    <updated>2026-12-16T05:59:53+00:00</updated>
-    <content type="html"><![CDATA[<p>The prime minister says "everybody will be asked to contribute" under the new model, which will see the licence fee cut from £180.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cqgklvze1lp2o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[The prime minister says "everybody will be asked to contribute" under the new model, which will see the licence fee cut from £180.]]></summary>
-    <published>2026-12-16T05:59:53+00:00</published>
-  </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/videos/ck879z5r53jeo?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[Watch: Burnham on importance of BBC in 'an era of misinformation']]></title>
@@ -61,16 +51,6 @@
     <published>2026-12-16T05:53:15+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[US immigration agent charged with murder over Alex Pretti shooting]]></title>
-    <updated>2026-12-16T00:07:01+00:00</updated>
-    <content type="html"><![CDATA[<p>Border Patrol agent Jesus Ochoa faces two counts of murder over the killing of  Pretti, a US citizen, whose death sparked nationwide protests.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Border Patrol agent Jesus Ochoa faces two counts of murder over the killing of  Pretti, a US citizen, whose death sparked nationwide protests.]]></summary>
-    <published>2026-12-16T00:07:01+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/cmzx9l1l6191o?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[Harry and Meghan share Christmas card with Archie and Lilibet at their home]]></title>
     <updated>2026-12-15T22:01:19+00:00</updated>
@@ -81,14 +61,14 @@
     <published>2026-12-15T22:01:19+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c3rrgyz9gj4qo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Unrest challenges Lebanese government's pledge to disarm Hezbollah]]></title>
-    <updated>2026-12-16T06:09:13+00:00</updated>
-    <content type="html"><![CDATA[<p>At the heart of the standoff is an issue that has long divided the country: Hezbollah's arsenal, and the question of who has the right to keep weapons.
+    <id>https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[US immigration agent charged with murder over Alex Pretti shooting]]></title>
+    <updated>2026-12-16T00:07:01+00:00</updated>
+    <content type="html"><![CDATA[<p>Border Patrol agent Jesus Ochoa faces two counts of murder over the killing of  Pretti, a US citizen, whose death sparked nationwide protests.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c3rrgyz9gj4qo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[At the heart of the standoff is an issue that has long divided the country: Hezbollah's arsenal, and the question of who has the right to keep weapons.]]></summary>
-    <published>2026-12-16T06:09:13+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[Border Patrol agent Jesus Ochoa faces two counts of murder over the killing of  Pretti, a US citizen, whose death sparked nationwide protests.]]></summary>
+    <published>2026-12-16T00:07:01+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&amp;at_campaign=rss</id>
@@ -99,6 +79,16 @@
     <link href="https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[If the trial gets the go-ahead it could be an important step towards the wider use of drones for deliveries.]]></summary>
     <published>2026-12-16T00:16:03+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c3rrgyz9gj4qo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Unrest challenges Lebanese government's pledge to disarm Hezbollah]]></title>
+    <updated>2026-12-16T06:09:13+00:00</updated>
+    <content type="html"><![CDATA[<p>At the heart of the standoff is an issue that has long divided the country: Hezbollah's arsenal, and the question of who has the right to keep weapons.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c3rrgyz9gj4qo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[At the heart of the standoff is an issue that has long divided the country: Hezbollah's arsenal, and the question of who has the right to keep weapons.]]></summary>
+    <published>2026-12-16T06:09:13+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&amp;at_campaign=rss</id>
@@ -271,6 +261,16 @@
     <published>2026-12-15T23:20:06+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/sport/sport-climbing/articles/cm1ewy04gw17o?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[The visually impaired 'climbing nerd' whose summit keeps getting higher]]></title>
+    <updated>2026-12-16T06:44:15+00:00</updated>
+    <content type="html"><![CDATA[<p>Abbie Robinson thought she had reached the summit of her sport, so quit. Then climbing was added to the Paralympics.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/sport-climbing/articles/cm1ewy04gw17o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[Abbie Robinson thought she had reached the summit of her sport, so quit. Then climbing was added to the Paralympics.]]></summary>
+    <published>2026-12-16T06:44:15+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/sport/darts/articles/c65y1n08nz57o?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[Teenager Self becomes second-youngest main-draw winner]]></title>
     <updated>2026-12-15T17:14:45+00:00</updated>
@@ -309,15 +309,5 @@
     <link href="https://www.bbc.co.uk/sport/football/articles/cmn90r30nj5wo?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[Former Manchester United forward Wayne Rooney says captain Bruno Fernandes, Marcus Rashford, Luke Shaw and Harry Maguire should not still be at the club.]]></summary>
     <published>2026-12-15T12:55:52+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/cjr4gy66nn0eo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Is Man City appeal the beginning of the end or just the end of the beginning?]]></title>
-    <updated>2026-12-15T14:48:37+00:00</updated>
-    <content type="html"><![CDATA[<p>It is the story that seemingly has no definitive end point - but when will we finally find out what is going to happen to Man City?
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/cjr4gy66nn0eo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[It is the story that seemingly has no definitive end point - but when will we finally find out what is going to happen to Man City?]]></summary>
-    <published>2026-12-15T14:48:37+00:00</published>
   </entry>
 </feed>

@@ -1,3 +1,31 @@
+### 你好，我們發現你的 Apple ID 有一筆沒成功的付款紀錄，看起來像是未經授權的購買。
+
+*2026-12-16 07:02｜Cofacts 真的假的（社群查核資料）*
+
+你好，我們發現你的 Apple ID 有一筆沒成功的付款紀錄，看起來像是未經授權的購買。
+
+交易明細請確認：
+
+日期：2026/12/16
+
+項目：Nintendo eShop 禮物卡 3000 元（30 張）
+
+金額：NT$ 90,000
+
+狀態：等待付款（交易已被系統攔截）
+
+因為這次交易跟你的消費習慣不同，且登入裝置有異常，為了防止帳號 ID 被鎖定或影響安全，請在 2026/12/16 23:59 前聯絡 Apple 支援中心處理。
+
+如果這筆購買是你本人操作的，請不要手動嘗試付款，系統會自動從綁定的信用卡／簽帳金融卡扣款並寄出禮物卡。
+
+如果你沒有授權這筆交易，表示你的 Apple ID 帳密可能外洩了，請立即聯絡 Apple 支援中心Line。
+
+https://line.me/ti/p/~@529yvghc
+
+支援中心Line ID：@529yvghc
+
+
+---
 ### https://www.facebook.com/share/v/1N7U728eXJ/
 
 *2026-12-16 06:19｜Cofacts 真的假的（社群查核資料）*
@@ -1387,11 +1415,3 @@ https://youtu.be/fVAmJZJnhi8?si=RHnEZ4K_fW93UiPC
 *2026-12-15 02:36｜Cofacts 真的假的（社群查核資料）*
 
 https://www.threads.com/share/BAY-pZz7tn
-
-
----
-### https://youtube.com/shorts/YTS8uLqShH8?si=m3uzVua5LMgpcq4O
-
-*2026-12-15 02:24｜Cofacts 真的假的（社群查核資料）*
-
-https://youtube.com/shorts/YTS8uLqShH8?si=m3uzVua5LMgpcq4O

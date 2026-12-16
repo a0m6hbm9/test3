@@ -1340,29 +1340,13 @@ APEC 2027：汇聚知识、共创未来的机遇
 
 
 ---
-### 2026年魅力小姐大赛：53名选手抵达越南 开启为期三周的皇冠争夺之旅
-
-*2026-11-17 10:31｜更新：2026-12-11 10:54｜Vietnam+ (VietnamPlus)*
-
-随着53位国际佳丽自11月13日起陆续抵达越南，2026年第四届魅力小姐（Miss Charm 2026）大赛气氛日渐升温。在持续至12月6日的赛程中，各国佳丽将在胡志明市和大叻参加一系列文化体验、交流、培训及竞赛活动，最终角逐新一届桂冠。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk2vFEvKvxp5DhCyU419m-NagwIp0NbP7jwZ4O1D66bCF%2Fngay-cua-pho.jpg.avif&q=75" alt="从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情 图自越通社"></div><p align="center"><em>从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情 图自越通社</em></p>
-
-越南河粉荟萃 南北风味开启香飘世界新征程
-
-从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情。2026年越南河粉日不仅将为胡志明市带来一场美食盛宴，也将成为向世界推介越南特色美食、提升越南河粉国际影响力的重要契机。
-
-標籤：2026年魅力小姐大赛、越南、皇冠争夺、Miss Charm 2026、Văn hóa soi đường、NQ 80、Hệ giá trị Việt_ 1
-
-
----
 ### 一周要闻: 越南芒族“芒巫”正式被列入《UNESCO急需保护的非物质文化遗产名录》
 
 *2026-12-04 06:00｜Vietnam+ (VietnamPlus)*
 
 本周，在中国厦门举行的《保护非物质文化遗产公约》政府间委员会第21次会议通过决定，将越南芒族“芒巫仪式”列入《急需保护的非物质文化遗产名录》。这是越南第18项被联合国教科文组织列入非物质文化遗产名录的遗产。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/aKHCXZ2q30qCZSQEcXpLdQRDZEfym9kZryjeQuCNh-EO-S9n-XPApw23lgAYX6vNn1wT1HORt0-UfhmcuNu6qQ/vnanet-nang-nong-3.jpg.avif?w=1200&ssl=1&quality=75" alt="一周要闻：极端高温来袭 全国用电量连续刷新纪录"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FaKHCXZ2q30qCZSQEcXpLdQRDZEfym9kZryjeQuCNh-EO-S9n-XPApw23lgAYX6vNn1wT1HORt0-UfhmcuNu6qQ%2Fvnanet-nang-nong-3.jpg.avif&q=75" alt="一周要闻：极端高温来袭 全国用电量连续刷新纪录"></div>
 
 一周要闻：极端高温来袭 全国用电量连续刷新纪录
 
@@ -1561,3 +1545,19 @@ APEC 2027：汇聚知识、共创未来的机遇
 2027年将是越南第三次担任亚太经合组织（APEC）东道主，重点活动是预计于2027年11月在富国举行的APEC领导人会议周。越通社驻独联体记者采访了哈萨克斯坦越南知识分子协会创始主席、哈萨克斯坦纳扎尔巴耶夫大学计算机科学与人工智能学院教授杜德尊博士。他认为，这是一个值得自豪的里程碑，也是越南展示活力、融入国际社会并主动参与制定区域合作议程的机遇。
 
 標籤：外交部例行记者会、海外越南人、纳税义务、CPTPP、NQ 59、HNNG 33_2、NQ10
+
+
+---
+### 2026年越南近9000万人接受健康检查
+
+*2026-12-10 14:36｜更新：2026-12-10 14:45｜Vietnam+ (VietnamPlus)*
+
+2026年，全国约有8930万人接受定期体检或疾病筛查，占人口总数的87%。2027年，卫生部门力争将这一比例提升至95%以上。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk3Lt-bwn1cM1Bkps6pJiOXrieaxmkKVZmnGSi8h5dtkxD93KaYZ5EJC4g_82n_KhxBlFrWCUkH1V8ka0255THvVf_WV3N8nH_fe5Gv8ldzYAHtL-iFEjwAmfu6zCOmQuS3aJkkVhhLN7rfTgh2w32lpCdp6E30JmvkGCQ9PIZlnB%2Fvnanet_potal-cuc-thue-giai-dap-vuong-mac-cua-kieu-bao-ve-tam-hoan-xuat-canh-do-nghia-vu-thue-9212832.jpg.avif&q=75" alt="2026年12月10日晚，越南外交部海外越南人国家委员会与财政部税务局在河内联合举行见面会，就涉及纳税义务的暂缓出境规定执行情况及相关纾困措施与侨胞进行交流。图：越通社"></div><p align="center"><em>2026年12月10日晚，越南外交部海外越南人国家委员会与财政部税务局在河内联合举行见面会，就涉及纳税义务的暂缓出境规定执行情况及相关纾困措施与侨胞进行交流。图：越通社</em></p>
+
+正确认识欠税暂缓出境规定 助力海外侨胞安心回国过年
+
+2027年丁未年春节将至，海外越南人回国探亲、阖家团聚的需求日益增加。围绕欠税引发的相关问题，一些不准确甚至歪曲、误读法律规定的说法容易误导公众，使人误以为欠税人员将无法回国。事实上，暂缓出境与入境是两个不同的法律概念，适用范围必须明确区分；对有关部门正在采取的措施，也应客观看待，推动解决实际问题，切实保障民众的合法权益。
+
+標籤：2026年、越南、健康检查、疾病筛查、Nghị quyết 72、Sức khỏe、NQ 72

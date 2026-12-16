@@ -96,6 +96,58 @@ Déclaration conjointe de Downing Street et du Palais de l’Élysée.
 
 
 ---
+### 【錯誤】網傳幫幼兒打疫苗醫師可賺8萬美元獎金？去脈絡化！曲解預防醫學獎勵機制
+
+*2026-12-16*
+
+原始謠傳版本： 並在社群平台流傳類似的圖片或影片： 查證解釋： 資料來源：PolitiFact - USA Today - 美聯社 - 衛教資源：疾管署 - 諮詢專家：新光醫院健康管理部醫療副主任、家醫科醫師 - 柳朋馳延伸閱讀：
+
+（1）傳言所稱的 4 萬、8 萬美元獎金，實為舊部落格文章自行推算的數字；美國查核單位向保險公司求證，實際金額遠低於此，傳言為錯誤資訊。 （2）打疫苗僅是眾多「醫療品質指標」之一（另包含減重、衛教、篩檢等），傳言刻意針對疫苗渲染，為去脈絡化的疫苗陰謀論。
+
+網傳「疫苗的黑幕」、「這就是為什麼你的醫生會如此積極主動鼓勵施打疫苗！」的貼文，聲稱保險公司會以 4 萬、8 萬美元獎金誘使醫師替幼兒打疫苗。但專家指出，各國保險機構的核心皆為「預防醫學」，與其事後支付龐大重症醫療費，不如鼓勵前端預防；且獎勵對象也不限醫護，例如臺灣衛福部今年 10 月起亦推接種疫苗發「健康幣」給民眾。傳言將維護公共衛生的制度美意曲解為醫界牟利，為錯誤資訊。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjx_HswpBZgm8zaXcFgJW2EkhcU4QhyphenhyphenUkBTGk_fWNvYH5Pxa28a0zjYXeux1TnEByWjv9UNfYME0l4eEIF9LD0ikJXAKBCReNQ_KnLsKik-VJ5O_yHVtcRnne74idu0fk1mRQeGZMw7lnWE_XXAm3Xy8rRdQMfb5opBfA4NhXJKiH2o8TFTjdwB2xVGf1U%2Fs1600%2Fsocial-cover-1797403286878.png&q=75"></div>
+
+網傳醫師替幼兒打疫苗可獲 4 萬、8 萬美元獎金？
+
+疫苗的黑幕這就是為什麼你的醫生會如此積極主動鼓勵施打疫苗！謀財害命的主流醫學。美國藍十字藍盾保險公司會向醫生支付 4 萬美元的獎金，獎勵他為 100 名 2 歲以下兒童完成全部疫苗接種。如果醫生能為 200 名兒童完成全部疫苗接種，獎金將躍升至 8 萬美元。但根據藍十字藍盾保險公司的規定，如果兒科醫生未能確保至少 63% 的患者完成全部疫苗接種（包括流感疫苗），他將失去全部獎金。所以，這不僅僅是在你孩子身上拿到 400 美元——而是全部獎金。對醫生來說，父母決定給幼兒接種疫苗，可能影響他的收入4 萬美元，甚至更多，這取決於醫院診所規模。註：新的兒童疫苗都有 mRNA，用以改變人體基因，將會帶來無止境的各種兒童疾病。莫德納 (Moderna) 首款利用信使核糖核酸 (mRNA) 技術製成的流感疫苗「mFlusiva」已在藥局上市。台灣媒體也大肆宣傳，鼓吹施打老人各種疫苗。建議小孩、老人各種疫苗都不要打，否則出事後悔無窮。This is why your doctor gets aggressive.Blue Cross Blue Shield pays your doctor a $40,000 bonus for fully vaccinating 100 patients under the age of 2. If your doctor manages to fully vaccinate 200 patients, that bonus jumps to $80,000.But here’s the catch: Under Blue Cross Blue Shield’s rules, pediatricians lose the whole bonus unless at least 63% of patients are fully vaccinated, and that includes the flu vaccine. So it’s not just $400 on your child’s head-it could be the whole bonus. To your doctor, your decision to vaccinate your child might be worth $40,000, or much more, depending on the size of his or her practice.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEiJe9Pqg-JW0RxZuu2Ro_m5F3PNja0P8bJ-AJ6GoPwPBvEPP3utpiUnkrX0qI-CW2U95IZoP4m2g4sUlXkiqNosSW0ATvvN6KWiG1Y0_lT163MDPyRSNR0zZnUKej89jhWALg2VSS5qklWe6CijMhEBaIbtgzYlWUqdDZ5fnvo-IoBiOarUXQ4NQUlhB_0%2Fs1600%2Fmerged-images-stamped%2520%25283%2529.png&q=75"></div>
+
+傳言提到「美國藍十字藍盾保險公司會向醫生支付 4 萬美元的獎金，獎勵 100 名 2 歲以下兒童完成全部疫苗接種。如果 200 名兒童完成全部疫苗接種，獎金將躍升至 8 萬美元」。MyGoPen 以關鍵字搜尋，2022 年 1 月知名的政治查核代表性機構 POLITIFACT 發表，提到：（1）藍十字藍盾（Blue Cross and Blue Shield）是由 35 家獨立的美國健康保險公司組成的聯盟，發言人表示：如果有獎勵措施的話，目的都是為了獎勵提供成熟的、以證據為基礎的最佳處置。雖然疫苗接種可能屬於此類，但這並非唯一的衡量標準。（2）藍十字藍盾首席醫療官（chief medical officer）表示：傳言暗示醫生僅僅出於經濟原因而推行兒童疫苗接種是錯誤的。（3）「強烈建議接種疫苗，認為這是預防疾病、殘疾和死亡最安全、最經濟有效的方法」。，以預防可預防且可能危及生命的疾病，並提供了一份從出生到 18 歲兒童的。此外，美國媒體 USA Today 也於 2022 年 2 月提出查核報告，提到：（1）藍十字藍盾保險聯盟發言人表示，提供的獎勵並非只基於疫苗接種患者的數量。是否施打疫苗，最終由醫療服務提供者、患者及其家長共同做出決定。（2）各州的獎勵計畫各不相同，並要求醫師達到多項不同、但相關的指標。以加州藍盾保險公司於 2021 年推出的混合支付模式為例，每次支付給醫療機構約 75 美分，用於免疫接種、乳癌篩檢、體重評估和其他醫療保健措施。（3）喬治華盛頓大學衛生政策與管理系副教授則表示，付款的機構必須遵守相關法律，以防止詐欺、回扣和自我轉介，會「仔細起草符合法律規定的付款合約，而不是違反法律」。由上述資料可知，獎勵計畫包括多項指標，並不是只有打疫苗一項，傳言以偏概全、缺乏完整的背景及脈絡，傳言錯誤。 傳言也提到「給幼兒接種疫苗，可能影響醫師收入 4 萬美元」、「更多兒童接種疫苗，獎金將躍升至 8 萬美元」。MyGoPen 查詢發現，根據《美聯社》於 2023 年 3 月提出的查核報告，提到：（1）傳言並沒有提供任何證據。同樣的數字也出現在一篇 2016 年的部落格文章中，該文章提到 2016 年版的密西根州藍十字藍盾醫療計畫，從其中的數字自行推算 4 萬美元、8 萬美元等金額。（2）密西根州藍十字藍盾保險公司向《美聯社》表示，2016 年獎勵計畫中，支付的獎勵金額在 400 美元到 9600 美元之間，也就是說，遠低於傳言聲稱的 4 萬、8 萬美元的範圍。從上述美國的查核報告可知，傳言引述的金額其實沒有根據，源自過去自行推算的部落格文章。傳言不講證據，只講誇大的數字、聳動的標題。 傳言提到「新的兒童疫苗都有 mRNA」、「莫德納首款 mRNA 的 mFlusiva 流感疫苗已上市」、「大肆宣傳，鼓吹施打」。傳言將原本對「所有疫苗」、「疫苗黑幕」的說法，又轉向針對 mRNA 疫苗。而 mRNA 疫苗最重要的上市進度、最大規模施打，是 2020 年底的輝瑞 - BNT疫苗，以及莫德納疫苗，以因應 2019 年底由中國開始、2020 年初爆發的全球新冠病毒疫情。但根據上述 USA Today 的查核報告，其實施打疫苗的獎勵計畫早就行之有年：（1）羅德島藍十字藍盾保險公司 2019 年的一份獎勵計畫手冊指出，各州的醫療服務提供者獎勵計畫各不相同，旨在獎勵醫生提供營養和運動諮詢、體重指數（BMI）評估、免疫接種情況檢查和發育篩檢等服務。（2）密西根州藍十字藍盾保險公司 2017 年的一份手冊也指出，該獎勵計畫的目的是「透過支付有意義的報酬，來鼓勵積極的臨床結果，同時也獎勵患者進行預防性篩檢和治療」。（3）阿拉巴馬州的醫師在 2012 年可以透過完成乳癌篩檢、膽固醇篩檢、成人 BMI 評估等服務獲得獎金。從上述資料可知，。 傳言提到「mRNA 用以改變人體基因」、「莫德納 Moderna 的 mRNA 流感疫苗已上市」。MyGoPen 曾於 2026 年 10 月提出的查核報告中，引述臺灣疾管署的公開宣導，「」。該查核報告並且諮詢了新光醫院健康管理部醫療副主任、家醫科醫師柳朋馳，解釋了疫苗打進去的 mRNA 在人體中的作用機轉。 MyGoPen 再次致電柳朋馳、諮詢有關此次疫苗獎勵的傳言，他表示，傳言的說法曲解了政策目的，事實上這類計畫是一種多目標的醫療品質確保機制，包括臺灣健保署在總額制度之下的品質指標計畫或試辦計畫，都是類似的機制，主要是從預防醫學的角度，希望將資源分配、投資在前端的預防上，例如衛教、減重、施打疫苗、追蹤等，避免後端發生嚴重的病情，導致病人重症、產生高額醫療費用。柳朋馳以打疫苗為例，基層醫護要花時間向民眾衛教、解釋疫苗的疑慮，還要負擔冷鏈低溫保存的賠償風險，而實際上的「疫苗接種處置費」很低，所以提供適度的獎勵金是要讓醫護人員有執行的動力，但絕非賺取暴利，更何況通常還有定量額度的限制，額度用滿了就不會有獎勵。傳言將預防醫學的品質獎勵機制，簡化成「醫師為了錢推廣疫苗」，傳言是跳過專業、去脈絡化的錯誤資訊。 總結而言，傳言引述一篇舊部落格文章講的 4、8 萬美元，但那篇部落格文章卻是以推算的方式算出這些金額的，傳言為道聽途說、沒有證據的錯誤資訊。更何況施打疫苗是眾多醫療品質計畫的指標「之一」，這些指標的目的是為了「預防醫學」，保險機構寧願提早花錢在前期源頭的健康管理、小病早點治、預防重於治療，而不是花大錢在後面的病人急症、重症；疫苗陰謀論者將 mRNA 牽扯進來，傳言為疫苗陰謀論東拼西湊的另一新作。
+
+（一）醫療品質指標不只打疫苗 是複雜的多種指標混合計算
+
+「不，藍十字藍盾的醫生不會因為完成疫苗接種指標而獲得獎金」查核報告
+
+「事實查核：醫生獎勵計畫是基於品質指標，而非僅限於數量」
+
+（二）傳言沒提證據 實際金額遠低於傳言數字
+
+「傳言誇大了保險公司對兒童疫苗接種的獎勵措施」
+
+（三）疫苗獎勵措施行之有年 非始於 mRNA 疫苗
+
+推廣疫苗、給醫療人員獎勵制度，在 mRNA 新冠疫苗之前早就存在，「疫苗陰謀論者」將這種制度擴大成「mRNA 陰謀論」，傳言只是將舊謠言重新包裝，藉此攻擊 mRNA 疫苗，為錯誤資訊
+
+（四）疾管署：mRNA 疫苗不會改變人體 DNA
+
+「【錯誤】網傳五角大廈禁接種莫德納 mRNA 流感疫苗？非安全性疑慮！行政程序尚未更新」
+
+疫苗中的 mRNA 不會進入細胞核、不會改變人體的 DNA，或與 DNA 產生交互作用
+
+醫：臺灣也有類似的措施 其實只有一點點、不好賺
+
+No, Blue Cross Blue Shield physicians aren’t paid bonuses for meeting vaccination targets
+
+Fact check: Physician incentive programs are based on quality measures, not volume alone
+
+Posts exaggerate insurance incentives for child vaccinations
+
+【錯誤】網傳五角大廈禁接種莫德納mRNA流感疫苗？非安全性疑慮！行政程序尚未更新
+
+
+---
 ### 【錯誤】川普下令將梁傑財案涉案3名青少年的父母驅逐出境？虛構內容！訊息源自X假資訊帳號
 
 *2026-12-15*
@@ -4031,41 +4083,3 @@ Fête de la Musique 2025: rock and metal on Place Saint-Michel in Paris
 France's school protests: What lies behind the anger
 
 Live Updates: Students Rally in France for Second Day of Mass Protests in a Week
-
-
----
-### 【錯誤】網傳銀行不會告訴你的3項資訊？開設聯名帳戶？農場頻道影片！內容多與台灣實際情況不符
-
-*2026-10-09*
-
-原始謠傳版本： 主要在社群平台流傳這段影片： 查證解釋： 資料來源：韓聯社 - 安承Anherit - 我的 E 政府 - 法務部全國法規資料庫 - 我的 E 政府 - 亮遠法律事務所 - 商業周刊 - LINE Bank - 聯合新聞網 - 延伸閱讀：
-
-（1）網傳影片出自 YouTube 內容農場頻道，有諸多錯誤且與實際情況不符，並非優良資訊獲取管道。 （2）台灣各家銀行並沒有提供「指定身故受益人授權書」，也沒有銀行推出「聯名帳戶」。
-
-網傳「銀行不會告訴你的 3 項資訊」的影片及訊息，內容聲稱民眾遇到家人重病或失智時，往往因為法規問題，無法直接提領存款，可以藉由簽訂「指定身故受益人授權書」，跳過繁雜程序，也可以申請「聯名帳戶」，讓父母與子女名字出現在同一本存摺上。經查證，網傳影片出自 YouTube 農場頻道，並非優良的資訊獲取管道。台灣各家銀行並沒有提供「指定身故受益人授權書」，親人過世後，存款會立即成為遺產，需經過各項申報才能進行財產分配，「指定身故受益人授權書」大多只會出現在保單上，可以不受遺產法規限制；目前台灣也沒有銀行推出「聯名帳戶」，僅有類似 LINE Bank「友感帳戶」，或是「正卡與附卡」的功能，因此不可能出現一份存摺上有兩個名字的情況，網傳訊息有諸多錯誤資訊，與實際情況不符。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhaF5EOfZO_w9C0arKWKDOCFwnTyjbFotEo_7tkCgbOStRWd15W-ft_UcDZVxGVssxHpPjin1cc3CXfWuJ0hTfYXjHMZdz-XacEIFsO5jrgTw2UzAP5bnRsjeGLup_fNynNyiPIPcD2NohhYkit7B2Rl_QLMAYdAkFVuJ7GpePGLAf0uK1PXDen9kgentg%2Fs1600%2Fsocial-cover-1791506077825.png&q=75"></div>
-
-銀行絕對不會先告訴你的3項資訊｜如果你已滿65歲，請今天立刻做好準備
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgw0ER3RXgCMrGzMngCaqCizXQPaJ3sx6DUadEdLggjlRbIj4zdOxilWN3XWQnsJPGrc7JjvXrAcpOV9uC3MMGRmHz-8-uWwDdMyJPBZO5NXNAWhbPjdHAZk2v5Y1ar0ZVZWyOYW6hzRqUSHEB6bH9lsC1L4MlySadU9lc9TRFTOX4kKDP7XH5QufZ3Y8M%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-10-09%2520%25E4%25B8%258A%25E5%258D%25888.27.11-stamped.png&q=75"></div>
-
-MyGoPen 檢視網傳訊息所附連結，可以找到 YouTube 頻道「心境平靜」於 2025 年 11 月 25 日發布的影片，經檢視後，確認即為網傳影片原始出處。「心境平靜」屬於典型的農場頻道，自 2025 年 10 月 3 日創立以來，發布過 59 部影片，主題以飛航規定，或是與台灣相關的議題，不過影片都使用來源不明的畫面，。 實際檢視網傳影片，內容提到多項台灣與銀行相關的規定，例如重病或失智時，如果沒有事先授權，兒女無法領錢等，但資訊有許多與現行法規不符之處。舉例來說，影片聲稱台灣在 1993 年實施金融實名制（2：38 秒開始），實際上是南韓而非台灣。根據報導，南韓總統金泳三於 1993 年 8 月 12 日宣布「金融實名制和保密條例」，當天晚上 8 時開始實行，南韓民眾應使用真實姓名而非假名或他人名義進行交易。影片提到民眾可以盡早到銀行，辦理「指定身故受益人授權書」，但台灣各大銀行並沒有這項服務。當一人因病或因故過世時，他的銀行存款會成為遺產，即使子女持有銀行卡、存摺，甚至知道提領密碼，也不可擅自將錢領出來，因為這些遺產屬於全體繼承人「」。根據，親人過世後，有 4 大面向須處理：除戶、財產、稅務、保險，各自都有不同的負責單位，財產部分涉及地政事務所、保險公司、國稅局、金融機構等；稅務（遺產稅、所得稅）則須到亡者戶籍的稅捐稽徵處，以及國稅局或地方稅徵機關辦理，不是生前簽下「指定身故受益人授權書」，就能省略這些步驟。補充：「指定身故受益人授權書」大多是在亡者生前時，可以確認是否指定受益人。根據規定「保險金額約定於被保險人死亡時給付於其所指定之受益人者，其金額不得作為被保險人之遺產。」只有保險可以指定身故受益人，不行（有特留分限制）。至於重病或是失智的，子女必須要向法院聲請監護宣告，通過後才可以使用父母親的存款。由於監護宣告鑑定時間長短不一，若是有醫療費、看護費等需求，可以在聲請監護宣告同時，視情況向法院聲請「暫時處分」。影片還提到家人可以開立「聯名帳戶」，類似一個存摺上面同時有媽媽跟女兒的名字，未來若是發生事故，另一人可以動用帳戶內的錢。如果以「聯名帳戶、台灣」等關鍵字搜索，，只有類似 LINE Bank 推出的「」，可以邀請好友加入將錢轉入共同帳戶，但只有持有人才能提領或轉帳，其他成員只能看交易紀錄。另外就是銀行提供的「」，讓家人可以使用附卡消費，帳單則會匯到正卡。總結來說，網傳訊息出自 YouTube 內容農場頻道，內容有諸多虛構或是錯誤之處，提到有關生前財產規劃部分，也與台灣現行法規不符，不是優良的資訊獲取管道，建議民眾對於財產運用與分配有任何問題，仍應直接洽詢銀行或是保險公司。
-
-搭配 AI 旁白配音，加上聳動標題，藉此吸引民眾點閱，賺取流量
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhI04Tt6Hust9Jpq5-DSWspxas5cTNlCVZK22qm6S5hHGgl8lDgYyEW_4OZa6RT_-WmdJbAW8tcjTKi6QH8iqB8qex883GZdoD67Pc4Z1jwaoRWN7SmXt_WkvvC7Nvm15gIyW24CKC7c7ZVMY07pATrg83IDzAghPD3CmZKcDGINiZMpbGH1DeVyfJM_ec%2Fs1600%2Fimage.jpeg&q=75"></div>
-
-公同共有和分別共有差在哪？一篇搞懂公同共有遺產分配方式
-
-親人離世後，遺產稅申報與過戶該如何處理？
-
-保險金是不是遺產？指定受益人、拋棄繼承與稅務處理
-
-父母失智後，子女能代領存款嗎？監護宣告、暫時處分一次看
-
-辦信用卡附卡給小孩要注意什麼？父母先搞懂「這三件事」
-
-【誤導】影片：全支付驚爆39人慘遭盜刷340萬？別綁銀行帳戶？實為釣魚網站詐騙與誇大描述
-
-【錯誤】13款超商冷藏鮮食藏保濕劑與注水陷阱？出自AI內容農場頻道！缺乏檢驗依據

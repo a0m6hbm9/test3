@@ -532,6 +532,8 @@ UN调查：俄罗斯对乌克兰儿童思想灌输，涉嫌战争罪
 
 从芯片到稀土，美中为何都不愿贸易摩擦升级？
 
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261215150524im_/https:/gdb.voanews.com/01520157-f291-47ac-9a10-08df3efe2be5_tv_b1_w250_r1.jpg?w=800&quality=75" alt="从芯片到稀土，美中为何都不愿贸易摩擦升级？"></div>
+
 美国掌握技术出口管制，中国掌握稀土供应。史汀生中心中国问题专家孔明尚在特习迈阿密会晤前接受美国之音采访时说，美中双方对彼此履行贸易承诺的情况都不太满意，但只要能防止摩擦进一步升级，就可以把这次会晤视为一种胜利。
 
 迈阿密特习会——约翰·李谈美中贸易、芯片管制与台海安全
@@ -944,121 +946,31 @@ Global Reach组织的莱布森12月8日告诉美国之音，美国政府官员�
 
 
 ---
-### G20峰会落幕 美中能源竞争，谁掌握未来？
+### 经济学者：美国关税常态化重塑供应链，G20美中休战延长难解结构摩擦
 
-*2026-12-15*
+*2026-12-16 15:00*
 
-2026年12月16日 12:00
+2026年12月16日 15:00
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/4e501a05-7fd5-412a-114a-08df3f223b28_tv_w1023_r0.jpg?w=800&ssl=1&quality=75" alt="Image 7: G20峰会落幕 美中能源竞争，谁掌握未来？"></div><p align="center"><em>Image 7: G20峰会落幕 美中能源竞争，谁掌握未来？</em></p>
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/c708fab8-559d-4caa-114b-08df3f223b28_tv_w1023_r0.jpg?w=800&ssl=1&quality=75" alt="Image 7: 经济学者：美国关税常态化重塑供应链，G20美中休战延长难解结构摩擦"></div><p align="center"><em>Image 7: 经济学者：美国关税常态化重塑供应链，G20美中休战延长难解结构摩擦</em></p>
 
-石油、天然气、核能、关键矿产，甚至AI背后的电力供应，全球能源竞争已经超越石油。迈阿密二十国集团(G20)领导人峰会再次将能源安全和供应链韧性推上议程。美国战略与国际研究中心(CSIS)能源安全与气候变化项目高级研究员简·中野(Jane Nakano)，探讨美中能源竞争如何影响全球市场，以及在竞争之外，两国是否有合作空间。她还指出，AI带来的电力需求增长，将成为未来重塑全球能源格局的重要力量。
-
-* 复制链接 * Facebook * Twitter * WhatsApp * WhatsApp * Telegram * Line * Line * Email
-
-* 2026年12月16日 美国之音G20峰会专访美国务院发言人谈峰会成果与特习四会 * 2026年12月15日 迈阿密特习会——约翰·李谈美中贸易、芯片管制与台海安全 * 2026年12月15日 迈阿密特习会——孔明尚谈美中贸易休战、SI安全与台湾 * 2026年12月15日 从芯片到稀土，美中为何都不愿贸易摩擦升级？ * 2026年12月15日 迈阿密特习会，AI与芯片角力僵局料难突破 * 2026年12月12日 埃森科特正式取代内塔尼亚胡出任以色列总理
-
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/5af03629-6fb0-4711-1148-08df3f223b28_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 9: 美国之音G20峰会专访美国务院发言人谈峰会成果与特习四会"></div><p align="center"><em>Image 9: 美国之音G20峰会专访美国务院发言人谈峰会成果与特习四会</em></p>
-
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/76b175e1-b7ef-4f94-1133-08df3f223b28_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 11: 迈阿密特习会——约翰·李谈美中贸易、芯片管制与台海安全"></div><p align="center"><em>Image 11: 迈阿密特习会——约翰·李谈美中贸易、芯片管制与台海安全</em></p>
-
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/317fce6c-8ada-433d-f2db-08df3efe22be_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 13: 迈阿密特习会——孔明尚谈美中贸易休战、SI安全与台湾"></div><p align="center"><em>Image 13: 迈阿密特习会——孔明尚谈美中贸易休战、SI安全与台湾</em></p>
-
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01520157-f291-47ac-9a10-08df3efe2be5_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 15: 从芯片到稀土，美中为何都不愿贸易摩擦升级？"></div><p align="center"><em>Image 15: 从芯片到稀土，美中为何都不愿贸易摩擦升级？</em></p>
-
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/aa6527bc-1d63-4b96-f2d1-08df3efe22be_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 17: 迈阿密特习会，AI与芯片角力僵局料难突破"></div><p align="center"><em>Image 17: 迈阿密特习会，AI与芯片角力僵局料难突破</em></p>
-
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/2b783468-ed1d-4c28-0e1e-08df3efe32e2_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 19: 埃森科特正式取代内塔尼亚胡出任以色列总理"></div><p align="center"><em>Image 19: 埃森科特正式取代内塔尼亚胡出任以色列总理</em></p>
-
-
----
-### 美国之音G20峰会专访美国务院发言人谈峰会成果与特习四会
-
-*2026-12-15*
-
-2026年12月16日 11:14
-
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/5af03629-6fb0-4711-1148-08df3f223b28_tv_w1023_r0.jpg?w=800&ssl=1&quality=75" alt="Image 7: 美国之音G20峰会专访美国务院发言人谈峰会成果与特习四会"></div><p align="center"><em>Image 7: 美国之音G20峰会专访美国务院发言人谈峰会成果与特习四会</em></p>
-
-二十国集团领导人峰会12月14与5日在迈阿密召开，美国国务院中文发言人贾博在峰会现场接受美国之音黄耀毅@ParisHuangDC专访，除了谈峰会取得的成果，包括与越南的贸易协议跟民用核能合作等，也表示今年四次特习会，使美中关系取得进展，在购买美国商品、芬太尼管制、稀土出口等，都有积极发展。
+美国关税常态化推动供应链区域化。佛罗里达国际大学经济学系主任米娅拉·平蒂亚(Mihaela Pintea)指出，G20美中聚焦延长关税休战，但中国受制于人口与房市问题，内需转型缓慢，出口导向仍引发贸易摩擦；峰会对贸易与能源的讨论也牵动美国企业与民生。
 
 * 复制链接 * Facebook * Twitter * WhatsApp * WhatsApp * Telegram * Line * Line * Email
 
-* 2026年12月16日 G20峰会落幕 美中能源竞争，谁掌握未来？ * 2026年12月15日 迈阿密特习会——约翰·李谈美中贸易、芯片管制与台海安全 * 2026年12月15日 迈阿密特习会——孔明尚谈美中贸易休战、SI安全与台湾 * 2026年12月15日 从芯片到稀土，美中为何都不愿贸易摩擦升级？ * 2026年12月15日 迈阿密特习会，AI与芯片角力僵局料难突破 * 2026年12月12日 埃森科特正式取代内塔尼亚胡出任以色列总理
+* 2026年12月16日 G20峰会观察：美方掌握三大议程，中国配合度与美国新国会牵制受瞩目 * 2026年12月16日 G20峰会落幕 美中能源竞争，谁掌握未来？ * 2026年12月16日 美国之音G20峰会专访美国务院发言人谈峰会成果与特习四会 * 2026年12月15日 迈阿密特习会——约翰·李谈美中贸易、芯片管制与台海安全 * 2026年12月15日 迈阿密特习会——孔明尚谈美中贸易休战、SI安全与台湾 * 2026年12月15日 从芯片到稀土，美中为何都不愿贸易摩擦升级？
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/4e501a05-7fd5-412a-114a-08df3f223b28_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 9: G20峰会落幕 美中能源竞争，谁掌握未来？"></div><p align="center"><em>Image 9: G20峰会落幕 美中能源竞争，谁掌握未来？</em></p>
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/8adaefff-1dde-4e74-9a35-08df3efe2be5_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 9: G20峰会观察：美方掌握三大议程，中国配合度与美国新国会牵制受瞩目"></div><p align="center"><em>Image 9: G20峰会观察：美方掌握三大议程，中国配合度与美国新国会牵制受瞩目</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/76b175e1-b7ef-4f94-1133-08df3f223b28_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 11: 迈阿密特习会——约翰·李谈美中贸易、芯片管制与台海安全"></div><p align="center"><em>Image 11: 迈阿密特习会——约翰·李谈美中贸易、芯片管制与台海安全</em></p>
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/4e501a05-7fd5-412a-114a-08df3f223b28_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 11: G20峰会落幕 美中能源竞争，谁掌握未来？"></div><p align="center"><em>Image 11: G20峰会落幕 美中能源竞争，谁掌握未来？</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/317fce6c-8ada-433d-f2db-08df3efe22be_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 13: 迈阿密特习会——孔明尚谈美中贸易休战、SI安全与台湾"></div><p align="center"><em>Image 13: 迈阿密特习会——孔明尚谈美中贸易休战、SI安全与台湾</em></p>
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/5af03629-6fb0-4711-1148-08df3f223b28_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 13: 美国之音G20峰会专访美国务院发言人谈峰会成果与特习四会"></div><p align="center"><em>Image 13: 美国之音G20峰会专访美国务院发言人谈峰会成果与特习四会</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01520157-f291-47ac-9a10-08df3efe2be5_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 15: 从芯片到稀土，美中为何都不愿贸易摩擦升级？"></div><p align="center"><em>Image 15: 从芯片到稀土，美中为何都不愿贸易摩擦升级？</em></p>
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/76b175e1-b7ef-4f94-1133-08df3f223b28_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 15: 迈阿密特习会——约翰·李谈美中贸易、芯片管制与台海安全"></div><p align="center"><em>Image 15: 迈阿密特习会——约翰·李谈美中贸易、芯片管制与台海安全</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/aa6527bc-1d63-4b96-f2d1-08df3efe22be_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 17: 迈阿密特习会，AI与芯片角力僵局料难突破"></div><p align="center"><em>Image 17: 迈阿密特习会，AI与芯片角力僵局料难突破</em></p>
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/317fce6c-8ada-433d-f2db-08df3efe22be_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 17: 迈阿密特习会——孔明尚谈美中贸易休战、SI安全与台湾"></div><p align="center"><em>Image 17: 迈阿密特习会——孔明尚谈美中贸易休战、SI安全与台湾</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/2b783468-ed1d-4c28-0e1e-08df3efe32e2_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 19: 埃森科特正式取代内塔尼亚胡出任以色列总理"></div><p align="center"><em>Image 19: 埃森科特正式取代内塔尼亚胡出任以色列总理</em></p>
-
-
----
-### 高市早苗与习近平互动 当面表示反对武力改变现状
-
-*2026-12-16 02:04*
-
-2026年12月16日 02:04
-
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/49251be8-a2e4-4a67-9a24-08df3efe2be5_w1023_r1.png?w=800&ssl=1&quality=1" alt="Image 6: 高市早苗与习近平互动 当面表示反对武力改变现状"></div><p align="center"><em>Image 6: 高市早苗与习近平互动 当面表示反对武力改变现状</em></p>
-
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/e20372ab-198e-42ba-e6f0-08df3f2283ee_w100_r6.jpg?w=800&ssl=1&quality=75" alt="Image 7: 高市早苗与习近平互动 当面表示反对武力改变现状"></div><p align="center"><em>Image 7: 高市早苗与习近平互动 当面表示反对武力改变现状</em></p>
-
-12月14日在美国迈阿密举行的G20峰会上，日本首相高市早苗主动走近中国国家主席习近平握手，对甘肃地震表示慰问。有人认为这是日本示弱，但随后高市早苗在会议中表示，“反对在任何地方，以武力或胁迫单方面改变现状”，没有明说但显然就是指向台海问题。另外，高市早苗也批评过度补贴造成产能过剩。 自从一年多以前高市早苗的“台海有事就是日本有事”言论后，日中关系进入冰点。即便今年APEC、G20峰会上，双方有见面，但关系的改善短期应该很难见到。
-
-* 复制链接 * Facebook * Twitter * WhatsApp * WhatsApp * Telegram * Line * Line * Email
-
-12月14日在美国迈阿密举行的G20峰会上，日本首相高市早苗主动走近中国国家主席习近平握手，对甘肃地震表示慰问。有人认为这是日本示弱，但随后高市早苗在会议中表示，“反对在任何地方，以武力或胁迫单方面改变现状”，没有明说但显然就是指向台海问题。另外，高市早苗也批评过度补贴造成产能过剩。
-
-自从一年多以前高市早苗的“台海有事就是日本有事”言论后，日中关系进入冰点。即便今年APEC、G20峰会上，双方有见面，但关系的改善短期应该很难见到。
-
-* 2026年12月15日 亲中派日商被关3年9个月获释 外资还敢派员工去中国？ * 2026年12月11日 杨有林30年贪22亿 习近平反腐没效果？ * 2026年12月9日 立委赴中修法纳管遭挡1447次 台湾国会三党在吵什么？ * 2026年12月9日 上海突换帅！张国清兼任市委书记，习近平二十一大布局浮现？ * 2026年12月7日 中国整顿AI短剧！霸总、重生、逆袭系列全被点名，15万部恐下架 * 2026年12月4日 中国留学生推人落轨致死 中国官媒：日方须管制滋事者
-
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/e8deef07-4aba-49d3-111f-08df3f223b28_w33_r1.png?w=800&ssl=1&quality=75" alt="Image 9: Shiban-1214"></div><p align="center"><em>Image 9: Shiban-1214</em></p>
-
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/fd5287a4-f17a-413b-c373-08df3efe370f_w33_r1.png?w=800&ssl=1&quality=75" alt="Image 11: Shiban-1210"></div><p align="center"><em>Image 11: Shiban-1210</em></p>
-
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/0ff0e11c-314e-4eed-e644-08df3f2283ee_w33_r1.png?w=800&ssl=1&quality=75" alt="Image 13: Shiban-1209"></div><p align="center"><em>Image 13: Shiban-1209</em></p>
-
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/b2f1c1b5-c003-4aa6-995b-08df3efe2be5_w33_r1.png?w=800&ssl=1&quality=75" alt="Image 15: Shiban-1208"></div><p align="center"><em>Image 15: Shiban-1208</em></p>
-
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/35ce6a20-c81f-4b6e-9926-08df3efe2be5_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 17: 中国整顿AI短剧！霸总、重生、逆袭系列全被点名，15万部恐下架"></div><p align="center"><em>Image 17: 中国整顿AI短剧！霸总、重生、逆袭系列全被点名，15万部恐下架</em></p>
-
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/50b2229a-4985-451d-98d6-08df3efe2be5_w33_r1.png?w=800&ssl=1&quality=75" alt="Image 19: Shiban-1203"></div><p align="center"><em>Image 19: Shiban-1203</em></p>
-
-
----
-### 迈阿密特习会——约翰·李谈美中贸易、芯片管制与台海安全
-
-*2026-12-15*
-
-2026年12月15日 22:27
-
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/76b175e1-b7ef-4f94-1133-08df3f223b28_tv_w1023_r0.jpg?w=800&ssl=1&quality=75" alt="Image 7: 迈阿密特习会——约翰·李谈美中贸易、芯片管制与台海安全"></div><p align="center"><em>Image 7: 迈阿密特习会——约翰·李谈美中贸易、芯片管制与台海安全</em></p>
-
-唐纳德·特朗普总统将在佛罗里达州迈阿密地区举行的G20峰会期间，与中国国家主席习近平举行今年第四次面对面会晤。特朗普总统12月10日表示，美中将延长原定明年1月10日到期的贸易安排。继深圳会晤之后，两位领导人这次还能谈出哪些具体成果？美中在稀土、先进芯片和台湾等议题上的分歧，又会怎样影响这场会晤？美国之音记者林枫在华盛顿的哈德逊研究所采访了该所高级研究员约翰·李博士。他曾担任澳大利亚外交部长的高级国家安全顾问，研究中国政治经济和印太战略。
-
-* 复制链接 * Facebook * Twitter * WhatsApp * WhatsApp * Telegram * Line * Line * Email
-
-* 2026年12月16日 G20峰会落幕 美中能源竞争，谁掌握未来？ * 2026年12月16日 美国之音G20峰会专访美国务院发言人谈峰会成果与特习四会 * 2026年12月15日 迈阿密特习会——孔明尚谈美中贸易休战、SI安全与台湾 * 2026年12月15日 从芯片到稀土，美中为何都不愿贸易摩擦升级？ * 2026年12月15日 迈阿密特习会，AI与芯片角力僵局料难突破 * 2026年12月12日 埃森科特正式取代内塔尼亚胡出任以色列总理
-
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/4e501a05-7fd5-412a-114a-08df3f223b28_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 9: G20峰会落幕 美中能源竞争，谁掌握未来？"></div><p align="center"><em>Image 9: G20峰会落幕 美中能源竞争，谁掌握未来？</em></p>
-
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/5af03629-6fb0-4711-1148-08df3f223b28_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 11: 美国之音G20峰会专访美国务院发言人谈峰会成果与特习四会"></div><p align="center"><em>Image 11: 美国之音G20峰会专访美国务院发言人谈峰会成果与特习四会</em></p>
-
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/317fce6c-8ada-433d-f2db-08df3efe22be_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 13: 迈阿密特习会——孔明尚谈美中贸易休战、SI安全与台湾"></div><p align="center"><em>Image 13: 迈阿密特习会——孔明尚谈美中贸易休战、SI安全与台湾</em></p>
-
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01520157-f291-47ac-9a10-08df3efe2be5_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 15: 从芯片到稀土，美中为何都不愿贸易摩擦升级？"></div><p align="center"><em>Image 15: 从芯片到稀土，美中为何都不愿贸易摩擦升级？</em></p>
-
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/aa6527bc-1d63-4b96-f2d1-08df3efe22be_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 17: 迈阿密特习会，AI与芯片角力僵局料难突破"></div><p align="center"><em>Image 17: 迈阿密特习会，AI与芯片角力僵局料难突破</em></p>
-
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/2b783468-ed1d-4c28-0e1e-08df3efe32e2_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 19: 埃森科特正式取代内塔尼亚胡出任以色列总理"></div><p align="center"><em>Image 19: 埃森科特正式取代内塔尼亚胡出任以色列总理</em></p>
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01520157-f291-47ac-9a10-08df3efe2be5_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 19: 从芯片到稀土，美中为何都不愿贸易摩擦升级？"></div><p align="center"><em>Image 19: 从芯片到稀土，美中为何都不愿贸易摩擦升级？</em></p>
 
 
 ---
@@ -1264,9 +1176,9 @@ AIT指出，美台在开创性太空科技领域携手合作，是从1990年代�
 ---
 ### 日本在北海道部署远程导弹，分析人士：这是事关东北亚安全的里程碑事件
 
-*2026-12-11 21:02｜吴心欣*
+*2026-12-11 21:02*
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261212101319im_/https:/gdb.voanews.com/4091ff75-a976-4003-c387-08df3efe370f_w250_r1_s.jpg?w=800&quality=75" alt="资料照片：日本自卫队队员在东京防卫省入口处执勤(2026年4月6日)"></div><p align="center"><em>资料照片：日本自卫队队员在东京防卫省入口处执勤(2026年4月6日)</em></p>
+华盛顿 —
 
 星期五(12月11日)，日本证实已在北海道部署远程导弹“25式高速滑翔弹”。中国和俄罗斯对此部署提出抗议。不过也有分析人士认为，此项部署是东北亚安全的里程碑事件，预计将对东北亚地区安全带来积极影响。
 
@@ -1275,6 +1187,8 @@ AIT指出，美台在开创性太空科技领域携手合作，是从1990年代�
 该型导弹射程达数百公里，具备高超音速飞行和滑翔变轨能力，且难以被传统防空系统拦截，防卫省此前称其可在紧急情况下作为拥有“反击能力”的装备使用。
 
 上富良野驻地靠近千岛群岛。该群岛南部四个岛屿二战前属于日本，二战末期被苏联占领，此后一直由俄罗斯实际控制。日俄两国几十年来因日本所称的“北方四岛”归属问题长期争议不断。
+
+中俄提出抗议
 
 俄罗斯外交部12月8日发布通报称，12月7日已向日本驻俄大使馆提出抗议。俄方称，上富良野距离“俄罗斯领土”库纳希尔岛只有大约200公里，此举对俄罗斯安全构成直接威胁，若日本付诸实施，俄方将不得不采取反制措施。
 
@@ -1290,17 +1204,23 @@ AIT指出，美台在开创性太空科技领域携手合作，是从1990年代�
 
 加拿大曼尼托巴大学(University of Manitoba)防务与安全研究中心学者赖小刚也持类似的观点。 赖小刚告诉美国之音说：“它标志着日本以更为积极的态度承担起自己的安全责任，也标志着日本国防工业的新水平。”
 
+对东北亚地区带来什么影响？
+
 居住在日本秋田的陈宥桦告诉美国之音，虽然日本《读卖新闻》与日本国际问题研究所今年的民调显示，74%的日本人赞成强化日本的防卫能力，但居住在导弹部署地附近的居民还是会有“避邻效应”。
 
 陈宥桦表示，目前上富良野驻地附近有部分居民抗议，担心导弹意外爆炸或者上富良野会成为敌国的攻击目标；不过，陈宥桦强调，该部署对整体印太区域而言，代表着日本“对于承担自身、乃至印太地区的防卫责任与稳定，一直都采取实际作为而非只是口号，不会因它国施压而停止”。
 
 曾是解放军中校的赖小刚指出，“25式高速滑翔弹” 的部署是事关东北亚安全的里程碑事件。他说：“这会有效增强民主国家海上联盟的军事威慑，也会巩固东北亚以及整个西太平洋的安全与稳定”。
 
+日俄关系近期不断恶化
+
 11月17日，日本防卫省通报称，两架疑似俄罗斯军机短暂进入了日本西南沿海的领空，日本航空自卫队随即紧急出动战机应对。据日本媒体报道，这是自2013年以来，日方首次确认有飞机沿类似航线进入日本领空。
 
 日本防卫大臣小泉进次郎称此次侵入是对日本主权的严重侵害及安全威胁。内阁官房长官木原稔(Minoru Kihara)也通过外交渠道向俄方提出强烈抗议，并要求采取措施防止此类事件再次发生。
 
 自10月以来，日本《北海道新闻》一位记者在俄罗斯因涉嫌间谍活动被拘留，同时日本烟草公司在俄四家制造实体于11月被俄方“临时管理”，其控制权移交至一家俄罗斯公司，再加上双方长期以来的领土争端，日俄关系持续恶化。
+
+导弹部署
 
 日本防卫省今年3月底在熊本市首次部署了具备“反击能力”的远程导弹“25式陆基反舰导弹”，当时外界普遍认为这是日本防卫政策向“反击能力”转型的重要一步。
 
@@ -1309,8 +1229,6 @@ AIT指出，美台在开创性太空科技领域携手合作，是从1990年代�
 陈宥桦告诉美国之音，日本在熊本部署不同类型的远程导弹，也暗示了“俄罗斯与中国一直是日本认为的两个潜在对手” 。
 
 美国战争部在回复美国之音请求置评的电邮中，表示对日本部署远程导弹一事“无可置评”。
-
-標籤：印太、军事、每日要闻
 
 
 ---
@@ -2826,15 +2744,13 @@ COP31联合国气候峰会结束，未能达成协议
 
 此图片内容敏感，有些人可能会觉得反感或不安。 点击显示
 
-G20外长会将在亚特兰大举行，聚焦航行自由、能源和粮食安全以及供应链风险等
-
-* 复制链接 * Facebook * Twitter * WhatsApp * WhatsApp * Telegram * Line * Line * Email
-
 * 美国之音
 
 2026年10月28日 02:54
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/e80fce12-42aa-4c50-a942-4e021c746a6d_w1023_r1_s.jpg?w=800&ssl=1&quality=75" alt="Image 8: 资料照片：2026年7月23日，国务卿卢比奥在结束东南亚国家联盟外长会议，离开菲律宾马尼拉时在挥手告别。"></div><p align="center"><em>Image 8: 资料照片：2026年7月23日，国务卿卢比奥在结束东南亚国家联盟外长会议，离开菲律宾马尼拉时在挥手告别。</em></p>
+* 复制链接 * Facebook * Twitter * WhatsApp * WhatsApp * Telegram * Line * Line * Email
+
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/e80fce12-42aa-4c50-a942-4e021c746a6d_w250_r1_s.jpg?w=800&ssl=1&quality=75" alt="Image 8: 资料照片：2026年7月23日，国务卿卢比奥在结束东南亚国家联盟外长会议，离开菲律宾马尼拉时在挥手告别。"></div><p align="center"><em>Image 8: 资料照片：2026年7月23日，国务卿卢比奥在结束东南亚国家联盟外长会议，离开菲律宾马尼拉时在挥手告别。</em></p>
 
 资料照片：2026年7月23日，国务卿卢比奥在结束东南亚国家联盟外长会议，离开菲律宾马尼拉时在挥手告别。
 
@@ -3479,6 +3395,24 @@ VOA： 议员先生，谢谢您。我们今天的访谈到这边就结束了。�
 ### 特朗普总统与泽连斯基纽约会晤前夕，俄罗斯空袭乌克兰导致五人死亡
 
 *2026-09-22 17:02*
+
+下一页
+
+关闭 上一页 下一页
+
+此图片内容敏感，有些人可能会觉得反感或不安。 点击显示
+
+特朗普总统与泽连斯基纽约会晤前夕，俄罗斯空袭乌克兰导致五人死亡
+
+* 复制链接 * Facebook * Twitter * WhatsApp * WhatsApp * Telegram * Line * Line * Email
+
+* 美国之音
+
+2026年9月23日 01:02
+
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/e0f2ae71-b3dc-4804-97df-0d209e0bc2a1_cx0_cy10_cw0_w1023_r1_s.jpg?w=800&ssl=1&quality=75" alt="Image 9: 资料照片：美国总统唐纳德·特朗普和乌克兰总统弗拉基米尔·泽连斯基在佛罗里达州棕榈滩海湖俱乐部会晤后举行联合记者会。(2025年12月28日)"></div><p align="center"><em>Image 9: 资料照片：美国总统唐纳德·特朗普和乌克兰总统弗拉基米尔·泽连斯基在佛罗里达州棕榈滩海湖俱乐部会晤后举行联合记者会。(2025年12月28日)</em></p>
+
+资料照片：美国总统唐纳德·特朗普和乌克兰总统弗拉基米尔·泽连斯基在佛罗里达州棕榈滩海湖俱乐部会晤后举行联合记者会。(2025年12月28日)
 
 乌克兰官员星期二(9月22日)表示，俄罗斯使用导弹和无人机连夜轰炸乌克兰，造成五人死亡。与此同时，乌克兰总统弗拉基米尔·泽连斯基(Volodymyr Zelenskyy)准备在纽约联合国大会期间会见美国总统唐纳德·特朗普(Donald Trump)。
 
@@ -4338,13 +4272,15 @@ Anthropic首席执行官达里奥·阿莫迪(Dario Amodei)最近表示，只有�
 
 此图片内容敏感，有些人可能会觉得反感或不安。 点击显示
 
+美联储再次上调关键利率25个基点，并表示还可能加息
+
+* 复制链接 * Facebook * Twitter * WhatsApp * WhatsApp * Telegram * Line * Line * Email
+
 * 美国之音
 
 2026年12月10日 06:39
 
-* 复制链接 * Facebook * Twitter * WhatsApp * WhatsApp * Telegram * Line * Line * Email
-
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/4fbc145d-adc6-419a-109f-08df3f223b28_w250_r1_s.jpg?w=800&ssl=1&quality=75" alt="Image 8: 美联储主席凯文·沃什宣布将利率上调0.25个百分点。(2026年12月9日)"></div><p align="center"><em>Image 8: 美联储主席凯文·沃什宣布将利率上调0.25个百分点。(2026年12月9日)</em></p>
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/4fbc145d-adc6-419a-109f-08df3f223b28_w1023_r1_s.jpg?w=800&ssl=1&quality=75" alt="Image 9: 美联储主席凯文·沃什宣布将利率上调0.25个百分点。(2026年12月9日)"></div><p align="center"><em>Image 9: 美联储主席凯文·沃什宣布将利率上调0.25个百分点。(2026年12月9日)</em></p>
 
 美联储主席凯文·沃什宣布将利率上调0.25个百分点。(2026年12月9日)
 

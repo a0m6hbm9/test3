@@ -1,3 +1,39 @@
+### 立委補選　國民黨金門縣徵召楊鎮浯參戰
+
+*2026-12-16 14:56｜劉冠廷*
+
+（中央社記者 劉冠廷 台北16日電）九合一選戰落幕，將有8席立委補選，國民黨主席鄭麗文今天宣布，金門縣立委補選，國民黨將徵召金門縣黨部主委楊鎮浯參選；至於其他選區，目前也已開始徵詢，同時也將了解友黨、無黨籍人士的參選意願。
+
+九合一選舉結束，有8席區域立委須補選，包括台中市、雲林縣、金門縣、嘉義縣、嘉義市、台南市、高雄市、彰化縣。國民黨日前確定，此次補選將採徵召方式提名人選。
+
+國民黨下午召開中常會，鄭麗文在會中宣布，金門縣立委補選，將徵召楊鎮浯參選。鄭麗文說，相關選區的地方黨部已按照提名辦法，開始徵詢各界推薦的適合人選或有參選意願的人士。
+
+鄭麗文強調，除了國民黨從政人員外，提名辦法中也強調，在地無黨籍、友黨包括民眾黨在內等，是否也有參選意願者，都要徵詢以及尊重協調 。
+
+此外，鄭麗文也提及，她剛從桃園回來，恭喜市長張善政順利連任，在檢討過程中，桃園的團隊沒有自滿，還立下更高的要求與標準，也非常徹底進行相關檢討，希望未來能有更好的成績。
+
+鄭麗文說，她日前曾公開表揚南投縣的團隊作戰，桃園也值得表揚；桃園過去由民進黨籍市長鄭文燦執政8年後，國民黨不但收復，且每次戰役都有亮眼成績，實屬不易，這次連任也不負大家期待，桃園的陸軍、空軍表現值得肯定。（編輯：翟思嘉、萬淑彰）1151216
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：鄭麗文、鄭文燦、國民黨、民眾黨、楊鎮浯、張善政、九合一
+
+
+---
 ### 雲林斗六市長選舉驗票　藍綠雙方盼公平公正公開
 
 *2026-12-16 09:51｜更新：2026-12-16 10:01｜姜宜菁*
@@ -80,7 +116,7 @@
 
 *2026-12-14 17:46｜更新：2026-12-14 20:48｜李先鳳*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261214%2F1200x900_wmky_275122540527_0.jpg&q=75" alt="花蓮縣長選舉驗票完成重新計票，經花蓮地院合議庭確認所有資料後，14日公布重新計票結果，張峻（右）獲有效票6萬2548票，游淑貞（左）獲有效票6萬2786票，以238票差距勝出。（中央社檔案照片）"></div><p align="center"><em>花蓮縣長選舉驗票完成重新計票，經花蓮地院合議庭確認所有資料後，14日公布重新計票結果，張峻（右）獲有效票6萬2548票，游淑貞（左）獲有效票6萬2786票，以238票差距勝出。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261214/1200x900_wmky_275122540527_0.jpg?w=1200&ssl=1&quality=75" alt="花蓮縣長選舉驗票完成重新計票，經花蓮地院合議庭確認所有資料後，14日公布重新計票結果，張峻（右）獲有效票6萬2548票，游淑貞（左）獲有效票6萬2786票，以238票差距勝出。（中央社檔案照片）"></div><p align="center"><em>花蓮縣長選舉驗票完成重新計票，經花蓮地院合議庭確認所有資料後，14日公布重新計票結果，張峻（右）獲有效票6萬2548票，游淑貞（左）獲有效票6萬2786票，以238票差距勝出。（中央社檔案照片）</em></p>
 
 （中央社記者 李先鳳 花蓮縣14日電）花蓮縣長選舉驗票歷經6個工作天，11日完成全部344個投開票所重新計票，經花蓮地院合議庭確認所有資料後，今天公布重新計票結果，張峻獲有效票6萬2548票，游淑貞獲有效票6萬2786票，以238票差距勝出。
 
@@ -92,7 +128,7 @@
 
 花蓮地院表示，將依公職人員選舉罷免法第69條第1項、法院辦理公職人員選舉罷免法第69條重新計票事件參考要點第10點規定，以公文通知主管選舉委員會，並副知聲請人及同選區其他候選人。（編輯：張雅淨）1151214
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261214%2F1200x900_wmky_0_C20261214000095.jpg&q=75" alt="花蓮縣長選舉驗票，經花蓮地院合議庭確認所有資料後，14日公布重新計票結果，無黨籍張峻獲有效票6萬2548票；國民黨籍游淑貞獲有效票6萬2786票。圖為投開票當晚各鄉鎮選票彌封送至縣選委會。中央社記者李先鳳攝 115年12月14日"></div><p align="center"><em>花蓮縣長選舉驗票，經花蓮地院合議庭確認所有資料後，14日公布重新計票結果，無黨籍張峻獲有效票6萬2548票；國民黨籍游淑貞獲有效票6萬2786票。圖為投開票當晚各鄉鎮選票彌封送至縣選委會。中央社記者李先鳳攝 115年12月14日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261214/1200x900_wmky_0_C20261214000095.jpg?w=1200&ssl=1&quality=75" alt="花蓮縣長選舉驗票，經花蓮地院合議庭確認所有資料後，14日公布重新計票結果，無黨籍張峻獲有效票6萬2548票；國民黨籍游淑貞獲有效票6萬2786票。圖為投開票當晚各鄉鎮選票彌封送至縣選委會。中央社記者李先鳳攝 115年12月14日"></div><p align="center"><em>花蓮縣長選舉驗票，經花蓮地院合議庭確認所有資料後，14日公布重新計票結果，無黨籍張峻獲有效票6萬2548票；國民黨籍游淑貞獲有效票6萬2786票。圖為投開票當晚各鄉鎮選票彌封送至縣選委會。中央社記者李先鳳攝 115年12月14日</em></p>
 
 ---
 
@@ -118,7 +154,7 @@
 
 *2026-12-14 11:02｜更新：2026-12-14 11:27｜謝怡璇*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20220705%2F1920x1280_89994884073.jpg&q=75" alt="示意圖。（圖取自pixabay圖庫）"></div><p align="center"><em>示意圖。（圖取自pixabay圖庫）</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20220705/1920x1280_89994884073.jpg?w=1200&ssl=1&quality=75" alt="示意圖。（圖取自pixabay圖庫）"></div><p align="center"><em>示意圖。（圖取自pixabay圖庫）</em></p>
 
 （中央社記者溫貴香、 謝怡璇 台北14日電）九合一選舉落幕，國安官員表示，境外訊息操弄未歇，從選前鋪陳「做票」說法削弱選舉正當性，到選後透過假帳號發布不實罷免連署書、炒作對立，形成「境外造假、境內成真」模式，持續打擊選舉公信力。
 
@@ -158,7 +194,7 @@
 
 *2026-12-13 22:03｜更新：2026-12-13 22:18｜楊堯茹*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F1350x900_wmky_0_C20261213000154.jpg&q=75" alt="九合一選舉落幕，兼任民進黨主席的總統賴清德（中）13日在台北圓山大飯店設宴，餐敘後，率落選戰將與民眾擊掌互動。中央社記者徐肇昌攝 115年12月13日"></div><p align="center"><em>九合一選舉落幕，兼任民進黨主席的總統賴清德（中）13日在台北圓山大飯店設宴，餐敘後，率落選戰將與民眾擊掌互動。中央社記者徐肇昌攝 115年12月13日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/1350x900_wmky_0_C20261213000154.jpg?w=1200&ssl=1&quality=75" alt="九合一選舉落幕，兼任民進黨主席的總統賴清德（中）13日在台北圓山大飯店設宴，餐敘後，率落選戰將與民眾擊掌互動。中央社記者徐肇昌攝 115年12月13日"></div><p align="center"><em>九合一選舉落幕，兼任民進黨主席的總統賴清德（中）13日在台北圓山大飯店設宴，餐敘後，率落選戰將與民眾擊掌互動。中央社記者徐肇昌攝 115年12月13日</em></p>
 
 （中央社記者 楊堯茹 台北13日電）九合一選舉落幕，兼任民進黨主席的總統賴清德今天宴請落選戰將，參選宜蘭市長的韓瑩在餐敘後轉述，賴總統提出3大方向，首先是持續深耕地方，其次是與小水滴保持合作，最後是黨中央將與地方黨部協調力求席次最大化，並勉勵選將找到戰鬥位置。
 
@@ -166,9 +202,9 @@
 
 此次共邀請21位選將，其中19人出席、2人請假，時間長達3個半小時。餐敘結束後，賴清德在飯店大廳向等候許久的民眾逐一致意，參選台北市長的立委沈伯洋受到民眾包圍要求合影。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F1350x900_wmky_0_C20261213000158.jpg&q=75" alt="九合一選舉落幕，兼任民進黨主席的總統賴清德13日在台北圓山大飯店宴請落選戰將，立委沈伯洋（後左4）、陳瑩（後左3）等人會後與民眾擊掌互動。中央社記者徐肇昌攝 115年12月13日"></div><p align="center"><em>九合一選舉落幕，兼任民進黨主席的總統賴清德13日在台北圓山大飯店宴請落選戰將，立委沈伯洋（後左4）、陳瑩（後左3）等人會後與民眾擊掌互動。中央社記者徐肇昌攝 115年12月13日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/1350x900_wmky_0_C20261213000158.jpg?w=1200&ssl=1&quality=75" alt="九合一選舉落幕，兼任民進黨主席的總統賴清德13日在台北圓山大飯店宴請落選戰將，立委沈伯洋（後左4）、陳瑩（後左3）等人會後與民眾擊掌互動。中央社記者徐肇昌攝 115年12月13日"></div><p align="center"><em>九合一選舉落幕，兼任民進黨主席的總統賴清德13日在台北圓山大飯店宴請落選戰將，立委沈伯洋（後左4）、陳瑩（後左3）等人會後與民眾擊掌互動。中央社記者徐肇昌攝 115年12月13日</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F1200x900_wmky_0_C20261213000156.jpg&q=75" alt="九合一選舉落幕，兼任民進黨主席的總統賴清德（前右）13日在台北圓山大飯店餐敘後，率未能當選的縣市長與鄉鎮市長等候選人在大廳與民眾互動。中央社記者徐肇昌攝 115年12月13日"></div><p align="center"><em>九合一選舉落幕，兼任民進黨主席的總統賴清德（前右）13日在台北圓山大飯店餐敘後，率未能當選的縣市長與鄉鎮市長等候選人在大廳與民眾互動。中央社記者徐肇昌攝 115年12月13日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/1200x900_wmky_0_C20261213000156.jpg?w=1200&ssl=1&quality=75" alt="九合一選舉落幕，兼任民進黨主席的總統賴清德（前右）13日在台北圓山大飯店餐敘後，率未能當選的縣市長與鄉鎮市長等候選人在大廳與民眾互動。中央社記者徐肇昌攝 115年12月13日"></div><p align="center"><em>九合一選舉落幕，兼任民進黨主席的總統賴清德（前右）13日在台北圓山大飯店餐敘後，率未能當選的縣市長與鄉鎮市長等候選人在大廳與民眾互動。中央社記者徐肇昌攝 115年12月13日</em></p>
 
 民進黨前發言人韓瑩在餐敘後接受聯訪指出，賴清德邀請多位鄉鎮市長選舉得票第2名選將，期許繼續在地方深耕，希望從第2名變成第1名，而各選將也輪流提出非常多建議。
 
@@ -178,9 +214,9 @@
 
 被問及餐敘時間較長，沈伯洋說，主要是這次真的是暢所欲言，各選將針對在各自地區遇到的困境與成功之處有諸多分享；今天很高興的是，賴清德勉勵無論如何都要持續深耕地方，就各地進行微調與資源分配，這是接下來的重要課題。（編輯：林克倫、林興盟）1151213
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F1350x900_wmky_0_C20261213000157.jpg&q=75" alt="九合一選舉落幕，兼任民進黨主席的總統賴清德13日傍晚在台北圓山大飯店宴請落選戰將，宴席結束後，參選宜蘭市長的韓瑩（前左3）等人向媒體轉述晚宴情形。中央社記者徐肇昌攝 115年12月13日"></div><p align="center"><em>九合一選舉落幕，兼任民進黨主席的總統賴清德13日傍晚在台北圓山大飯店宴請落選戰將，宴席結束後，參選宜蘭市長的韓瑩（前左3）等人向媒體轉述晚宴情形。中央社記者徐肇昌攝 115年12月13日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/1350x900_wmky_0_C20261213000157.jpg?w=1200&ssl=1&quality=75" alt="九合一選舉落幕，兼任民進黨主席的總統賴清德13日傍晚在台北圓山大飯店宴請落選戰將，宴席結束後，參選宜蘭市長的韓瑩（前左3）等人向媒體轉述晚宴情形。中央社記者徐肇昌攝 115年12月13日"></div><p align="center"><em>九合一選舉落幕，兼任民進黨主席的總統賴清德13日傍晚在台北圓山大飯店宴請落選戰將，宴席結束後，參選宜蘭市長的韓瑩（前左3）等人向媒體轉述晚宴情形。中央社記者徐肇昌攝 115年12月13日</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F1200x900_wmkn_0_C20261213000162.jpg&q=75" alt="九合一選舉落幕，兼任民進黨主席的總統賴清德13日宴請縣市長與鄉鎮市長落選人，共邀請21位選將，其中19人出席、2人請假。圖為餐敘現場。（民進黨提供）中央社記者楊堯茹傳真 115年12月13日"></div><p align="center"><em>九合一選舉落幕，兼任民進黨主席的總統賴清德13日宴請縣市長與鄉鎮市長落選人，共邀請21位選將，其中19人出席、2人請假。圖為餐敘現場。（民進黨提供）中央社記者楊堯茹傳真 115年12月13日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/1200x900_wmkn_0_C20261213000162.jpg?w=1200&ssl=1&quality=75" alt="九合一選舉落幕，兼任民進黨主席的總統賴清德13日宴請縣市長與鄉鎮市長落選人，共邀請21位選將，其中19人出席、2人請假。圖為餐敘現場。（民進黨提供）中央社記者楊堯茹傳真 115年12月13日"></div><p align="center"><em>九合一選舉落幕，兼任民進黨主席的總統賴清德13日宴請縣市長與鄉鎮市長落選人，共邀請21位選將，其中19人出席、2人請假。圖為餐敘現場。（民進黨提供）中央社記者楊堯茹傳真 115年12月13日</em></p>
 
 ---
 
@@ -206,7 +242,7 @@
 
 *2026-12-13 18:38｜更新：2026-12-13 18:51｜楊堯茹*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F1350x900_wmky_0_C20261213000126.jpg&q=75" alt="九合一選舉落幕，兼任民進黨主席的總統賴清德（前左）13日下午在台北圓山大飯店邀集未能當選的縣市長及鄉鎮市長候選人餐敘，抵達時向媒體揮手致意。中央社記者徐肇昌攝 115年12月13日"></div><p align="center"><em>九合一選舉落幕，兼任民進黨主席的總統賴清德（前左）13日下午在台北圓山大飯店邀集未能當選的縣市長及鄉鎮市長候選人餐敘，抵達時向媒體揮手致意。中央社記者徐肇昌攝 115年12月13日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/1350x900_wmky_0_C20261213000126.jpg?w=1200&ssl=1&quality=75" alt="九合一選舉落幕，兼任民進黨主席的總統賴清德（前左）13日下午在台北圓山大飯店邀集未能當選的縣市長及鄉鎮市長候選人餐敘，抵達時向媒體揮手致意。中央社記者徐肇昌攝 115年12月13日"></div><p align="center"><em>九合一選舉落幕，兼任民進黨主席的總統賴清德（前左）13日下午在台北圓山大飯店邀集未能當選的縣市長及鄉鎮市長候選人餐敘，抵達時向媒體揮手致意。中央社記者徐肇昌攝 115年12月13日</em></p>
 
 （中央社記者 楊堯茹 台北13日電）九合一選舉落幕，兼任民進黨主席的總統賴清德今天宴請落選戰將。賴清德在餐敘前表示，民進黨在各縣市找到跨黨派優秀人才投入選戰，從結果看，此策略受到支持，但仍有遺珠之憾，期許落選者持續在地方深耕、經營，黨中央會協助。
 
@@ -226,11 +262,11 @@
 
 被問及參選新北市長的立委蘇巧慧今天請假，沈伯洋表示，應該是有行程上的安排，所以沒有出席。（編輯：林克倫、林興盟）1151213
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F1350x900_wmky_0_C20261213000110.jpg&q=75" alt="兼任民進黨主席的總統賴清德13日在台北圓山大飯店宴請民進黨籍落選縣市參選人，立委沈伯洋（前左立者）會前接受媒體聯訪，回應時事。中央社記者徐肇昌攝 115年12月13日"></div><p align="center"><em>兼任民進黨主席的總統賴清德13日在台北圓山大飯店宴請民進黨籍落選縣市參選人，立委沈伯洋（前左立者）會前接受媒體聯訪，回應時事。中央社記者徐肇昌攝 115年12月13日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/1350x900_wmky_0_C20261213000110.jpg?w=1200&ssl=1&quality=75" alt="兼任民進黨主席的總統賴清德13日在台北圓山大飯店宴請民進黨籍落選縣市參選人，立委沈伯洋（前左立者）會前接受媒體聯訪，回應時事。中央社記者徐肇昌攝 115年12月13日"></div><p align="center"><em>兼任民進黨主席的總統賴清德13日在台北圓山大飯店宴請民進黨籍落選縣市參選人，立委沈伯洋（前左立者）會前接受媒體聯訪，回應時事。中央社記者徐肇昌攝 115年12月13日</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F1200x900_wmky_0_C20261213000127.jpg&q=75" alt="兼任民進黨主席的總統賴清德13日在台北圓山大飯店宴請未能當選的縣市長及鄉鎮市長候選人，立委陳瑩（前）赴會進入飯店。中央社記者徐肇昌攝 115年12月13日"></div><p align="center"><em>兼任民進黨主席的總統賴清德13日在台北圓山大飯店宴請未能當選的縣市長及鄉鎮市長候選人，立委陳瑩（前）赴會進入飯店。中央社記者徐肇昌攝 115年12月13日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/1200x900_wmky_0_C20261213000127.jpg?w=1200&ssl=1&quality=75" alt="兼任民進黨主席的總統賴清德13日在台北圓山大飯店宴請未能當選的縣市長及鄉鎮市長候選人，立委陳瑩（前）赴會進入飯店。中央社記者徐肇昌攝 115年12月13日"></div><p align="center"><em>兼任民進黨主席的總統賴清德13日在台北圓山大飯店宴請未能當選的縣市長及鄉鎮市長候選人，立委陳瑩（前）赴會進入飯店。中央社記者徐肇昌攝 115年12月13日</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F1350x900_wmky_0_C20261213000128.jpg&q=75" alt="兼任民進黨主席的總統賴清德13日在台北圓山大飯店宴請未能當選的縣市長及鄉鎮市長選將，參選桃園市長的黃世杰（左）現身赴會。中央社記者徐肇昌攝 115年12月13日"></div><p align="center"><em>兼任民進黨主席的總統賴清德13日在台北圓山大飯店宴請未能當選的縣市長及鄉鎮市長選將，參選桃園市長的黃世杰（左）現身赴會。中央社記者徐肇昌攝 115年12月13日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/1350x900_wmky_0_C20261213000128.jpg?w=1200&ssl=1&quality=75" alt="兼任民進黨主席的總統賴清德13日在台北圓山大飯店宴請未能當選的縣市長及鄉鎮市長選將，參選桃園市長的黃世杰（左）現身赴會。中央社記者徐肇昌攝 115年12月13日"></div><p align="center"><em>兼任民進黨主席的總統賴清德13日在台北圓山大飯店宴請未能當選的縣市長及鄉鎮市長選將，參選桃園市長的黃世杰（左）現身赴會。中央社記者徐肇昌攝 115年12月13日</em></p>
 
 ---
 
@@ -256,7 +292,7 @@
 
 *2026-12-13 15:31｜更新：2026-12-13 16:37｜李先鳳*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F1200x900_wmky_0_C20261213000095.jpg&q=75" alt="花蓮縣長選舉驗票落幕，無黨籍候選人張峻（右）指出4大選務違失，宣布將在19日法定期限前提起選舉無效之訴。圖為11月28日開票當晚，張峻與妻子公開向支持者道歉自己努力不夠。中央社記者李先鳳攝 115年12月13日"></div><p align="center"><em>花蓮縣長選舉驗票落幕，無黨籍候選人張峻（右）指出4大選務違失，宣布將在19日法定期限前提起選舉無效之訴。圖為11月28日開票當晚，張峻與妻子公開向支持者道歉自己努力不夠。中央社記者李先鳳攝 115年12月13日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/1200x900_wmky_0_C20261213000095.jpg?w=1200&ssl=1&quality=75" alt="花蓮縣長選舉驗票落幕，無黨籍候選人張峻（右）指出4大選務違失，宣布將在19日法定期限前提起選舉無效之訴。圖為11月28日開票當晚，張峻與妻子公開向支持者道歉自己努力不夠。中央社記者李先鳳攝 115年12月13日"></div><p align="center"><em>花蓮縣長選舉驗票落幕，無黨籍候選人張峻（右）指出4大選務違失，宣布將在19日法定期限前提起選舉無效之訴。圖為11月28日開票當晚，張峻與妻子公開向支持者道歉自己努力不夠。中央社記者李先鳳攝 115年12月13日</em></p>
 
 （中央社記者 李先鳳 花蓮縣13日電）花蓮縣長選舉驗票落幕，無黨籍候選人張峻今天在臉書貼文，批評驗票過程揭露4大選務違失，宣布將在12月19日法定期限前提起選舉無效之訴，並呼籲檢調介入徹查。
 
@@ -298,107 +334,27 @@
 
 
 ---
-### 劉建國著手布局雲林縣政　小內閣名單陸續公布
+### 民眾黨備戰立委補選　成立專責小組綜合評估8選區
 
-*2026-12-12 17:51｜更新：2026-12-12 21:56｜姜宜菁*
+*2026-12-16 14:48｜更新：2026-12-16 15:01｜黎婧*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261212%2F2000x1324_wmky_64043738472358_202611300046000000.jpg&q=75" alt="雲林縣長選舉驗票12日完成，雲林縣長當選人劉建國（前中）表示小內閣名單將陸續公布。（中央社檔案照片）"></div><p align="center"><em>雲林縣長選舉驗票12日完成，雲林縣長當選人劉建國（前中）表示小內閣名單將陸續公布。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/1200x900_wmkn_0_C20261216000102.jpg?w=1200&ssl=1&quality=75" alt="民眾黨16日由秘書長周榆修（圖）主持召開中央委員會，正式啟動立委補選提名作業，並表示黨中央將成立專責工作小組，綜合評估全國8個選區的地方經營、適當人選、與其他政黨的溝通協調及整體選情。（民眾黨提供）中央社記者黎婧傳真 115年12月16日"></div><p align="center"><em>民眾黨16日由秘書長周榆修（圖）主持召開中央委員會，正式啟動立委補選提名作業，並表示黨中央將成立專責工作小組，綜合評估全國8個選區的地方經營、適當人選、與其他政黨的溝通協調及整體選情。（民眾黨提供）中央社記者黎婧傳真 115年12月16日</em></p>
 
-（中央社記者 姜宜菁 雲林縣12日電）雲林縣長選舉驗票今天完成，雲林縣長當選人劉建國表示，著手推動縣政，至於眾人關注的小內閣名單將陸續公布。
+（中央社記者 黎婧 台北16日電）民眾黨今天啟動立委補選提名作業，秘書長周榆修表示，黨中央將成立專責工作小組，綜合評估全國8個選區的地方經營、適當人選、與其他政黨的溝通協調及整體選情。
 
-中國國民黨籍立法委員張嘉郡在雲林縣長選戰中以173票差距敗給劉建國，張嘉郡依法提驗票，台灣雲林地方法院7日起展開重新計票，今天下午完成；張嘉郡接受結果，不提選舉無效訴訟。
+民眾黨今天由周榆修主持召開中央委員會，並在會後發布新聞稿表示，會中完成「台灣民眾黨第11屆區域立法委員出缺補選提名作業要點」備查。
 
-劉建國接受媒體訪問時感謝所有參與驗票人員，共同完成民主檢驗，並將致電張嘉郡，希望未來一起攜手讓雲林大步向前。
+要點適用台中市第7選區、台南市第3選區、高雄市第8選區、彰化縣第4選區、雲林縣第2選區、嘉義縣第1選區、嘉義市及金門縣，共8個選區。
 
-他說，當選隔天開始著手推動縣政，為加速地方產業轉型，他已與行政院及相關部會溝通，積極爭取再利用環球科技大學校地，打造為「無人機人才培訓新創基地」，期盼相關行政程序盡快到位，讓培訓能量早日進駐雲林。
+依據要點，補選工作小組由秘書長兼任召集人，另遴選3至5名黨員擔任成員，報請黨主席核定，負責各選區人選徵詢及評估、與其他政黨溝通協調、研擬選戰策略等事項。
 
-劉建國表示，國家高齡醫學暨健康福祉研究中心已啟用，國立台灣大學醫學院附設醫院雲林分院虎尾院區擴建工程正在進行，相關醫療資源逐漸成形，打造「醫療照護產業園區」刻不容緩，提升高齡者照護量能並留住醫療專業人才。此外，兼顧農業科技和生技的雙技園區等都是上任後首先推動要務。
+工作小組將考量最大勝選可能性、地方經營及整體選情，向黨主席陳報評估結果及建議人選。黨主席參酌建議後，依黨內「公職人員選舉提名條例」相關規定提出人選，經中央委員會議決通過，由中央黨部正式公告。
 
-他說，上任後加速推動敬老卡加碼福利，計劃提供長者每月1000點福利點數等，期盼可獲雲林縣議會支持，透過追加減預算案，希望2027年上路。（編輯：李明宗）1151212
+周榆修表示，民眾黨將積極徵詢黨內人才，評估各選區的地方經營基礎及整體選情。至於政黨合作，民眾黨秉持「開大門走大路」的態度，樂於透過坦誠且具互信基礎的溝通尋求共識。
 
----
+他指出，民眾黨對立委補選已有明確規劃與時程，將加速評估各選區人選及研擬選戰策略，依既定步調全力推進提名及後續競選作業。
 
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：雲林縣長選舉、環球科技大學、劉建國、張嘉郡
-
-
----
-### G20峰會宣言未提俄烏戰爭　俄外長與美官員熱絡互動引批評
-
-*2026-12-16 14:18｜更新：2026-12-16 14:31｜陳昱婷*
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/800x874_wmkn_655415242439_0.jpg?w=1200&ssl=1&quality=75" alt="G20峰會14日晚宴上，美國國務卿盧比歐（中）與副總統范斯（右）與俄羅斯外長拉夫羅夫（左）交談。（Maria Zakharova via Telegram/Handout via 路透社）"></div><p align="center"><em>G20峰會14日晚宴上，美國國務卿盧比歐（中）與副總統范斯（右）與俄羅斯外長拉夫羅夫（左）交談。（Maria Zakharova via Telegram/Handout via 路透社）</em></p>
-
-（中央社華盛頓15日綜合外電報導）白宮公布一份長達3000字的 20國集團（G20）領袖峰會宣言 ，內容完全未提及烏克蘭，也未提到俄羅斯持續入侵烏克蘭的行動。
-
-英國「衛報」（The Guardian）報導，就在宣言公布數小時前，美國國務卿盧比歐（Marco Rubio）與副總統范斯（JD Vance）才被拍到與俄羅斯外長拉夫羅夫（Sergei Lavrov）談笑風生的畫面。
-
-川普昨天在海湖俱樂部（Mar-a-Lago）發表冗長演說並舉行深夜聚會後，急忙設法讓峰會重回正軌。當時盧比歐與范斯在場與拉夫羅夫互動熱絡，引來外界廣泛批評。
-
-美國總統川普的特使魏科夫（Steve Witkoff）與庫許納（Jared Kushner）拒絕表態俄羅斯入侵烏克蘭是否屬於違法行為，進一步引發外界質疑川普政府處理俄烏戰爭的方式。魏科夫告訴美國有線電視新聞網（CNN）：「我認為他們各自都有自己的看法。」
-
-川普今天抱怨在這場全球最大經濟體峰會上，部分領袖「發言時間稍微過長」後，要求一些領袖放棄發言機會，並直接在談判桌上吃午餐，以「為我們爭取多一點時間」。
-
-儘管各國領袖接連發表演說譴責俄羅斯總統普丁（Vladimir Putin ）入侵烏克蘭，峰會結束後公布的「多羅宣言」（Doral Declaration）卻完全未提及烏克蘭戰爭。與此同時，根據基輔市長克里契科（Vitali Putin Klitschko），俄羅斯今天以彈道飛彈攻擊烏克蘭首都，造成至少7人喪生，並導致部分地區供暖中斷。
-
-川普形容這場峰會是「史上最具影響力的G20峰會」。對於有報導指出，烏克蘭總統澤倫斯基（Volodymyr Zelenskyy）曾表示，如果普丁願意結束戰爭，他已準備好卸下職務，且不參加未來的選舉，川普回應說：「那他就應該這麼做。」
-
-川普拒絕譴責普丁，反而表示，即使俄羅斯持續侵略，澤倫斯基仍應在烏克蘭舉行選舉。
-
-川普說：「澤倫斯基一開始擁有一個完整的國家。如果當時我是總統，他現在依然會擁有一個完整的國家…但如今他的國土已經減少25%，還有100萬人不是身受重傷、負傷、住進精神療養機構，就是已經死亡，另外還有許多人逃離家園。當建築物不斷倒塌，誰還會願意留在那裡？這一切本不該發生。」（編譯： 陳昱婷 ）1151216
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：普丁、范斯、盧比歐、澤倫斯基、衛報、烏克蘭戰爭、海湖俱樂部、美國有線電視新聞網、俄烏戰爭、拉夫羅夫
-
-
----
-### 外籍看護工20日遊行爭薪資　雇主團體同步上街捍衛權益
-
-*2026-12-16 14:33｜吳欣紜*
-
-（中央社記者 吳欣紜 台北16日電）外籍看護工勞動權益近期引發熱議，由印尼家庭看護工組成的台灣照顧勞動產業工會20日將在台北車站周邊遊行，訴求合理薪資及休假，雇主團體也將同步上街頭，捍衛自身權益。
-
-台灣照顧勞動產業工會日前宣布，20日將在台北車站舉行「站出來挺看護」集會活動，並將以台北車站為中心遊行，呼籲社會正視移工家庭看護工長期面臨的低薪、過勞及休假權缺乏實質保障等問題。
-
-台灣照顧勞動產業工會表示，台灣最低工資逐年調漲，已到新台幣3萬元左右，但家庭看護工的薪資從2022年調漲至2萬元後未再調整，看護工與其他勞工的薪資差距日益擴大，早已不只是移工權益問題，更涉及照顧專業與女性勞動價值長期被低估的歧視問題。
-
-台灣照顧勞動產業工會認為，應建立穩定納入勞工團體意見的薪資調整機制，依據生活成本及經濟發展定期調整看護工薪資，跟上時代與社會的變化。
-
-台灣照顧勞動產業工會也說，現行勞動契約雖然名義上保障看護工每週1天的休假，但實務上許多看護工仍因雇主不同意而無法真正休假，甚至有會員來台工作多年，從未休過一天假。
-
-台灣照顧勞動產業工會要求，透過法律明確保障看護工每月固定且足夠的休假天數，每日休假應為完整、連續的24小時，雇主不得拒絕，也不得以加班費取代法定休假。
-
-與此同時，移工雇主團體台灣失能者家庭暨看護雇主國際協會不滿移工工會訴求，將於同時間在台北車站召開集會，要求移工履行工作契約。
-
-台灣雇主協會也提出5大訴求，包括反對政府將政策成本轉嫁合法雇主、落實勞資權利義務對等、全面檢討勞健保及相關福利制度、公開就業安定基金及長照與安置補助經費流向，以及建立完善制度，確保失能者照護不中斷。（編輯：張雅淨）1151216
+此外，民眾黨第3屆黨主席選舉僅黃國昌1人完成登記並通過連署資格審查，政見發表會將於17日中午12時舉行。黨主席選舉併同第4屆黨員代表選舉，19日上午9時至下午4時進行黨員線上投票，當天在中央黨部開票，並公布得票統計及選舉結果。選舉委員會23日將結果提請中央委員會確認後，公告當選名單。（編輯：蘇龍麒）1151216
 
 ---
 
@@ -416,31 +372,149 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：台北車站
+標籤：台灣民眾黨、黃國昌、周榆修
 
 
 ---
-### 黃仁勳婚外情、晶片走私疑雲延燒　傳紐約州跟進調查輝達
+### 印度東部煤礦爆炸　死亡人數增至18、數十人受困地下
 
-*2026-12-16 14:33｜李佩珊*
+*2026-12-16 14:59｜劉文瑜*
 
-（中央社紐約15日綜合外電報導）知情人士表示，美國紐約州檢察長詹樂霞正調查輝達董事會及公司高層對執行長黃仁勳婚外情的知情程度，以及黃仁勳與一名客戶的往來；美國官員懷疑這名客戶走私人工智慧（AI）晶片到中國。
+（中央社印度阿散索爾16日綜合外電報導）印度東部一處煤礦日前發生爆炸，當局表示，隨著搜救人員尋獲更多遺體，死亡人數今天攀升至18人，目前仍有數十名礦工受困地下、下落不明。
 
-「華爾街日報」（The Wall Street Journal）報導，知情人士表示，詹樂霞（Letitia James）辦公室的調查人員上月已向輝達（Nvidia）發出傳票。
+法新社報導，根據礦場業者說法，西孟加拉邦（West Bengal）奇納庫里（Chinakuri）煤礦13日深夜在開採過程中，甲烷氣體累積引發爆炸，58名礦工因此受困地下。
 
-黃仁勳11月坦承與中國籍科技業高層黃樂（Alice Huang）有婚外情；她任職於新加坡資料中心公司Megaspeed International，美國官員認為她曾向中國情報機構傳遞資訊。
+法新社記者在現場目擊，死者遺體被裝入白色屍袋，隨後送往附近的醫療機構。
 
-自這起醜聞爆發以來，紐約州的調查是已知第2起由州政府主導的重大調查。這場風波震撼華府與矽谷，並對輝達及金融市場造成衝擊。
+焦急等待親人消息的家屬悲痛表示，當局不允許他們查看遺體。
 
-輝達上週在提交給美國證券管理委員會（SEC）的季度申報文件中揭露，「多個州政府機關正調查與Megaspeed或其他輝達前任或現任客戶相關的事項、出口管制合規性、黃先生的私人關係、決策與行動、我們的內部控制、董事會針對黃先生所做的決定及對輝達的監督，以及我們的公開揭露內容」。
+擁有這處煤礦的國營企業東方煤田有限公司（Eastern Coalfields Limited）表示，搜救人員今天再尋獲10具遺體。這處煤礦位於工業城市阿散索爾（Asansol）附近。
 
-加州檢察長邦塔（Rob Bonta）11月也向輝達發出調查傳票，要求提供有關輝達是否誤導投資人，以及公司行為是否協助中國取得先進晶片或機密資訊的資料。
+東方煤田在聲明中說：「（搜救人員）又在礦坑內發現10具遺體，罹難人數目前累計18人。」
 
-邦塔在新聞稿中說：「輝達身處一場複雜的跨國風波，但我們公司證券法的基本原則很明確：企業不得誤導投資人。」
+東方煤田表示，事故發生時共有58名工人在礦坑內，修正先前估計的57人，意味仍有40人下落不明。
 
-邦塔隨後接受彭博（Bloomberg News）專訪時表示，加州政府也正調查這起事件是否涉及刑事違法行為。
+公司指出，目前已將8具遺體移出礦坑，搜救人員正設法將另外10具遺體運至地面。
 
-此外，美國證券管理委員會、美國司法部與商務部也正對輝達展開調查。（編譯： 李佩珊 ）1151216
+由於礦坑內溫度極高且充斥有毒氣體，包括軍方人員在內的搜救團隊難以接近受困礦工。
+
+西孟加拉邦官員艾德希卡里（Suvendu Adhikari）說，負責營運這座煤礦的私人公司有一名主管和一名員工被捕。
+
+自2022年以來，印度各地已發生144起採礦事故，造成至少172人死亡。
+
+奇納庫里煤礦過去也曾發生印度史上最嚴重的礦災之一，1958年的一場爆炸造成至少175人罹難。（編譯： 劉文瑜 ）1151216
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：西孟加拉邦、爆炸、印度
+
+
+---
+### 聯電攜手Silicon Box　推進面板級封裝解決方案
+
+*2026-12-16 14:58｜張建中*
+
+（中央社記者 張建中 新竹16日電）晶圓代工廠聯電今天宣布與Silicon Box合作，加速推動面板級封裝解決方案商用化，滿足下世代人工智慧（AI）基礎設施及其他採用小晶片架構的高效能產品需求。
+
+聯電發布新聞稿，資深副總經理洪圭鈞表示，透過與Silicon Box合作，聯電將晶圓級整合及供電方面的專長延伸至面板級封裝，已成功驗證整合成果。
+
+洪圭鈞說，與Silicon Box合作，符合聯電與生態系夥伴協作的策略，協助客戶降低整合複雜度，並更有信心將先進封裝解決方案推向市場。
+
+Silicon Box表示，與聯電攜手導入新的製造方案，結合聯電的先進矽晶圓能力與Silicon Box的面板級封裝技術，並將在新加坡先進生產設施中，快速擴大產能並維持高良率。
+
+聯電指出，未來雙方將持續深化技術合作、與客戶的共同設計及製造協作，拓展2.5D與3D異質整合的應用，並攜手打造具競爭力的產業生態系發展，滿足客戶快速成長的先進封裝需求。（編輯：林家嫻）1151216
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：人工智慧、聯電、新加坡
+
+
+---
+### 陶晶瑩首度主持雙城論壇　蔣萬安：非常適合的人選
+
+*2026-12-16 14:56｜葉蓁芸*
+
+（中央社記者 葉蓁芸 台北16日電）雙城論壇今天登場，藝人陶晶瑩首度擔綱主持人，引發討論。台北市長蔣萬安表示，陶晶瑩非常資深、專業，有豐富主持經驗，且今年簽署時尚產業的合作備忘錄，是非常適合的主持人選。
+
+由台北市政府舉辦的雙城論壇今天上午在晶華酒店登場，今年首度邀請陶晶瑩擔任主持人。陶晶瑩進入會場前被媒體詢問為何接下主持一職，她表示，了解一下是什麼內容，被問及心情則回應「心情很好」。
+
+陶晶瑩開場表示，今天她以資深台北市民身分站在台上，「身為一個資深的市民，當然要關心城市論壇到底有哪些備忘錄、能夠促進什麼樣的合作。」
+
+陶晶瑩引述台北市長蔣萬安昨天晚宴提到，「每年要見上這一面多不容易，但是有多有意義」，以及上海副市長盧山說的3個「親」字，希望在交流中有更多對話，在對話中創造更多合作契機。她也笑稱：「看到我本人覺得很漂亮對不對？醫美也是要做的。」盼未來雙城能有這方面交流。
+
+蔣萬安於主論壇結束後接受媒體聯訪被問及此事，媒體指出，消息曝光後陶晶瑩在網路上遭批評。蔣萬安表示，非常不認同網路攻擊、出征，台灣是民主多元社會，不管哪個陣營都不該有出征文化。
+
+蔣萬安說，陶晶瑩是非常資深、專業的主持人，有豐富主持經驗，加上她也說自己是資深台北市民，且今年簽署時尚產業的合作備忘錄，所以她是非常適合的主持人選。他也感謝陶晶瑩願意參與，讓活動過程生動活潑，也非常圓滿。
+
+北市府昨天晚間表示，上海方都會找知名主持人主持雙城論壇，「那我們就想說今年試試看。」（編輯：龍柏安）1151216
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：雙城論壇、蔣萬安、陶晶瑩
+
+
+---
+### 泰國強化應對跨境河川污染　將接觸緬甸武裝團體
+
+*2026-12-16 14:53｜李宗憲*
+
+（中央社記者 李宗憲 曼谷16日專電）泰國政府將加強處理北部河川砷與重金屬污染問題，並計畫直接接觸緬甸境內掌控礦區的武裝團體及地方勢力，盼從源頭改善跨境污染問題。政府目前已辨識沿河逾57座礦場，其中17座與流入泰國的混濁河水有關。
+
+泰國北部河川污染源疑似與上游的緬甸東北部撣邦境內礦場有關，泰國民代和民團曾多次要求中國政府針對中資投資緬甸礦場造成的跨境污染負責。
+
+泰國媒體報導，副總理兼高等教育、科學、研究與創新部長尤德查南（Yodchanan Wongsawat）15日表示，政府希望逐一與相關礦場業者接觸，了解污染整治面臨的限制及困難。
+
+他說：「如果以約50座對泰國造成影響的礦場為目標，我們希望逐一協商，了解哪些礦場願意配合，以及面臨哪些問題。」
+
+泰國英文媒體「鮮新聞英文報」（Khaosod English）15日報導，政府掌握數據顯示，緬甸境內相關河川沿線有逾57處污染源及礦場，其中17處直接影響泰國水質。
+
+部分礦場位於緬甸叛亂組織「瓦邦聯合軍」（United Wa State Army, UWSA）及其他撣邦少數民族武裝團體勢力範圍，緬甸中央政府難以直接管轄，因此僅透過政府間協商可能難以解決問題。
+
+尤德查南預計將於19日與泰國第3軍區司令會晤，以便與軍方及邊境管理機制進行協調。
+
+報導指出，此項行動將延續先前泰緬官員、撣邦代表及中國方面之間的討論，盼從源頭解決跨境污染。（編輯：陳承功）1151216
 
 ---
 
@@ -458,7 +532,77 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：黃樂、邦塔、人工智慧、華爾街日報、美國證券管理委員會、輝達、詹樂霞、黃仁勳、彭博、中國
+標籤：尤德查南、緬甸、泰國
+
+
+---
+### 台南景點德陽艦傾斜　疑船體遭敲破滲水
+
+*2026-12-16 14:52｜楊思瑞*
+
+（中央社記者 楊思瑞 台南16日電）台南市安平區景點「定情碼頭德陽艦園區」德陽艦船體出現傾斜，主管機關研判疑似有民眾駕駛小筏，持工具敲擊採集附著船身的貝類，造成破損滲水，已調度機具及潛水人員搶修。
+
+台南市政府文化局今天發布新聞稿指出，上午園區工作人員於上班進行例行巡檢時，發現德陽艦船體出現異常傾斜狀況，隨即通報營運廠商及文化局。
+
+文化局表示，經檢視周邊跡象與水下初步評估，推測原因疑似有不肖民眾或漁民違規駕駛小筏靠近艦體，以硬物敲取附著船身的牡蠣等貝類生物，進而造成老舊鋼板受損破洞、海水滲入艙間所致。
+
+文化局指出，為防止傾斜加劇並儘速恢復船體平衡，營運廠商已於第一時間向安平區公所及市府水利局緊急調借多部抽水馬達進行艙內排水作業，同時派遣專業潛水人員下水進行全面排查，針對破損處進行水下封堵與修補工程，確認船體結構穩固、排水作業完成且安全無虞前，將暫停開放登艦參觀。
+
+文化局表示，除將配合相關單位追究不法行為責任外，後續將強化海域巡查與警示，並增設科技監控設備，同時建立定期水下檢測機制，避免類似情形再度發生。（編輯：張雅淨）1151216
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：台南市政府文化局
+
+
+---
+### 俄烏展開千人換俘首日　俄羅斯飛彈襲擊基輔釀7死
+
+*2026-12-16 14:51｜陳昱婷*
+
+（中央社基輔15日綜合外電報導）俄羅斯飛彈攻擊造成烏克蘭首都基輔至少7人喪生之際，交戰雙方也在鄰國白俄羅斯展開大規模戰俘交換，美國特使預計明天造訪白俄羅斯。
+
+法新社報導，基輔市長表示，今晚的彈道飛彈密集攻擊還造成12人受傷，並導致基輔部分地區供暖中斷，而當時氣溫已降至攝氏零度以下。
+
+這起攻擊發生在兩國爆發全面衝突5年以來、規模最大的一場換俘行動首日。
+
+根據俄羅斯國防部，交戰雙方各自交換500名戰俘。
+
+烏克蘭總統澤倫斯基（Volodymyr Zelenskyy）也證實獲釋返國的烏克蘭戰俘中，有些人自2022年俄羅斯發動全面入侵以來便一直遭到監禁。
+
+美國特使魏科夫（Steve Witkoff）與庫許納（Jared Kushner）表示，他們明天將前往白俄羅斯監督這次換俘行動。川普的女婿庫許納說，他們希望最終能促成3400名戰俘獲釋。（編譯： 陳昱婷 ）1151216
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：魏科夫、澤倫斯基、庫許納、飛彈、基輔、烏克蘭、白俄羅斯
 
 
 ---
@@ -490,72 +634,6 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=1200&ssl=1&quality=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：國土綠蔭氣候調適計畫、彭啓明、環境部、立法院、蘇清泉、林淑芬
-
-
----
-### 公視董監事卡關受矚 李遠下週啟動拜會朝野黨團
-
-*2026-12-16 14:28｜王寶兒*
-
-（中央社記者 王寶兒 台北16日電）立法院教育文化委員會今天解凍文化部115年預算共3億5550萬元，並通過附帶決議，文化部1個月內拜會朝野黨團討論公視董監事遴選。文化部長李遠說，他比誰都急，下週便會開始進行。
-
-文化部115年預算共遭凍結3億元8550萬元，其中公視遭凍結3億元，提案立委主張解凍條件為公視第8屆董監事出爐，今天立委們針對公視解凍條件進行超過1小時討論後通過附帶決議，續凍結公視2000萬元、TaiwanPlus 1000萬元。
-
-李遠今天會後受訪表示，他很感謝立委們共同討論公共電視重要性，並解凍2.8億元可以馬上用。「我的承諾就是在一個月內，我要去拜會黨團之外，我會尋求如何去解決這個問題，就是公共電視新董監事怎麼產生。」
-
-李遠說，他今天覺得鬆一口氣，因為公共電視真的很缺錢，包括器材、人員、節目，都做的比以前少了。「因為我自己了解他們，真的節目變少，而且錢不能動，也非常感謝他們（立委）同意可以解凍。」下週便會去拜會各黨團。（編輯：龍柏安）1151216
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：立法院教育文化委員會、公共電視、李遠、文化部、TaiwanPlus
-
-
----
-### 台中男國小旁持木棍隨機打傷學童 恐嚇公眾等罪起訴
-
-*2026-12-16 14:27｜蘇木春*
-
-（中央社記者 蘇木春 台中16日電）台中呂姓男子上月間持木棍在北屯區一處國小旁，隨機攻擊1名9歲男童致擦挫傷，沿途還揮舞木棍嚇壞路人；中檢偵辦後，今天依恐嚇公眾及違反兒少法等罪嫌將呂男起訴。
-
-依據檢方的起訴書，呂姓男子今年11月4日下午4時多，手持木棍自台中市北屯區的住處外出，並沿北屯區軍福十九路往松竹五路的方向步行。
-
-呂男步行至附近一處國小，見1名9歲男童放學經過，欲搭乘父親駕駛的小客車時，呂男突然持木棍攻擊男童，致男童受有右腰擦挫傷。
-
-呂男犯案後，即沿原路返回住處，沿途仍不斷揮舞木棍，造成孩童、家長與往來民眾畏懼，經民眾報案警方循線將呂男逮捕送辦。
-
-全案經檢方偵辦後，今天依刑法恐嚇公眾罪、兒童及少年福利與權益保障法罪嫌將呂男起訴。（編輯：張銘坤）1151216
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
@@ -566,75 +644,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：國小、兒童及少年福利與權益保障法、台中市、北屯區、中檢
-
-
----
-### 校事會議擬回歸教評會　全家盟：教師比例不能過半
-
-*2026-12-16 14:24｜陳至中*
-
-（中央社記者 陳至中 台北16日電）教育部正檢討校事會議，考慮回歸教評會機制。全國家長團體聯盟今天發布聲明指出，教評會應納入獨立的外部調查機制，且教師代表比例不能過半，才能杜絕「球員兼裁判」的疑慮。
-
-教育部長鄭英耀10日在立法院，承諾2週內對教師輕生的案例提出調查報告，並重申會檢討校事會議制度，擬回歸教師評審委員會（教評會）機制。教育部預計17日召集相關團體，開會討論改革方向。
-
-全國家長團體聯盟（全家盟）今天發布聲明指出，涉及體罰、霸凌及不當管教案件，不可直接交由現行易遭杯葛的教評會，或是封閉的考核會處理。
-
-全家盟指出，如果要廢除現行的校事會議機制，應同步修正「教師法」，納入獨立的外部調查機制，教評會教師代表不能多於1/2，且涉及兒少權益的案件，更須常態性地納入外部學者專家。
-
-全家盟也強調，事後調查與懲處只是最後防線，若要從源頭減少校園師生衝突摩擦，須落實「品格教育」與「親師生社會情緒學習」。
-
-現行校事會議調查小組委員是由3到5人組成（全外聘），遇到須審理的案件時，由主管機關從調查人才庫推舉3到5倍的人選，再由學校遴選，至少須選1名法律專家學者。目前教師團體多主張調查人員應納入第一線教學人員，但家長團體則希望維持外部人員調查。
-
-鄭英耀今天稍早在立法院受訪表示，各界對於校事會議退場，以及重大案件調查委員「全外聘」有一定共識，對明天的會議狀況審慎樂觀。（編輯：張銘坤）1151216
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：校事會議、教師法、全國家長團體聯盟、鄭英耀、教育部
-
-
----
-### 東協財經／奇鋐越南子公司斥資5.2億元購入營業用不動產
-
-*2026-12-16 14:24*
-
-掌握新南向，放眼東協經濟脈動。中央社「東南亞財經資訊專網」每日為您精選多則泰國、越南、印尼、馬來西亞、菲律賓等國的財經頭條。無論是政府新政、產業動向或投資商機，讓您即時掌握關鍵資訊，洞悉市場，搶占商機。
-
-（中央社台北16日電）散熱廠奇鋐科技今天代越南子公司AVC TECH.(VIETNAM) CO., LTD.公告，董事會通過斥資約新台幣5.2億元，在寧平省同文三工業區購入土地、建物，供營業使用。
-
-據公告，AVC TECH.(VIETNAM) CO., LTD.取得土地面積為6萬1259平方公尺，建物面積2萬3167平方公尺；交易相對人為金箭科技(越南)有限責任公司，非關係人。
-
-奇鋐先前在法人說明會上提及，因應客戶強大需求，持續擴產，今年資本支出約達150億元，2027年資本支出還會更高，最多上看200億元，主要用於越南擴廠，以及中國廠區添購設備，奇鋐估計2027年液冷相關產品產能將擴充逾5成， CDU（冷卻液分配裝置）、機箱產能也都會持續增加。1151216
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：東協財經、奇鋐
+標籤：國土綠蔭氣候調適計畫、彭啓明、環境部、立法院、蘇清泉、林淑芬
 
 
 ---
@@ -846,85 +856,29 @@
 
 
 ---
-### 護理師留任合約爭議 勞動部研議是否納專案勞檢
+### 黃仁勳婚外情、晶片走私疑雲延燒　傳紐約州跟進調查輝達
 
-*2026-12-16 13:14｜更新：2026-12-16 13:21｜張璦*
+*2026-12-16 14:33｜更新：2026-12-16 14:52｜李佩珊*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/1588x900_wmky_0_C20261216000061.jpg?w=1200&ssl=1&quality=75" alt="台灣護理產業工會16日在立法院舉行記者會，揭露護理人員留任合約衍生的勞資爭議，護理師現身控訴離職後遭索賠、拒發離職證明甚至遭提告等情形，並戴上象徵遭合約束縛的手銬，高喊「要加薪、拒綁約、還我離職自由」口號，呼籲政府介入，保障護理人員勞動權益。中央社記者王飛華攝 115年12月16日"></div><p align="center"><em>台灣護理產業工會16日在立法院舉行記者會，揭露護理人員留任合約衍生的勞資爭議，護理師現身控訴離職後遭索賠、拒發離職證明甚至遭提告等情形，並戴上象徵遭合約束縛的手銬，高喊「要加薪、拒綁約、還我離職自由」口號，呼籲政府介入，保障護理人員勞動權益。中央社記者王飛華攝 115年12月16日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/1200x800_wmky_148634619080_0.jpg?w=1200&ssl=1&quality=75" alt="華爾街日報報導，知情人士表示，美國紐約州檢察長辦公室的調查人員上個月已向輝達發出傳票，調查公司高層對執行長黃仁勳婚外情的知情程度及AI晶片走私疑雲。（中央社檔案照片）"></div><p align="center"><em>華爾街日報報導，知情人士表示，美國紐約州檢察長辦公室的調查人員上個月已向輝達發出傳票，調查公司高層對執行長黃仁勳婚外情的知情程度及AI晶片走私疑雲。（中央社檔案照片）</em></p>
 
-（中央社記者 張璦 台北16日電）台灣護理產業工會今天控訴部分醫療院所留任合約有陷阱，包含要求離職護理師全額返還留任獎金等，要求行政機關建立實質監督機制。針對相關爭議是否納入專案勞檢項目，勞動部表示，會進行評估研議，實務上也要看勞檢人員執行的可行性。
+（中央社紐約15日綜合外電報導）知情人士表示，美國紐約州檢察長詹樂霞正調查輝達董事會及公司高層對執行長黃仁勳婚外情的知情程度，以及黃仁勳與一名客戶的往來；美國官員懷疑這名客戶走私人工智慧（AI）晶片到中國。
 
-台灣護理產業工會今天在立法院舉行記者會，控訴醫療院所留任合約陷阱，導致護理師離職淪為被告。除民眾黨立委邱慧洳、台中市議員吳佩芸等人出席，曾在北部、中部的醫療長照機構任職的3位護理師現身說法，其中1位面臨院方提告求償近新台幣30萬元的護理師忍不住淚灑當場。
+「華爾街日報」（The Wall Street Journal）報導，知情人士表示，詹樂霞（Letitia James）辦公室的調查人員上月已向輝達（Nvidia）發出傳票。
 
-台灣護理產業工會理事長羅運生表示，從近年護理師會員爭議案件中可發現，留任合約存在多種陷阱，比如全額追討留任獎金，還要求額外支付高額懲罰性違約金，或拒發離職證明。另外，甚至有醫療機構在沒有提供護理師專業培訓之下，仍要求綁約、離職就要賠錢。
+黃仁勳11月坦承與中國籍科技業高層黃樂（Alice Huang）有婚外情；她任職於新加坡資料中心公司Megaspeed International，美國官員認為她曾向中國情報機構傳遞資訊。
 
-羅運生指出，勞動基準法與勞動部函釋，早已對最低服務年限及違約金約定設有限制，留任獎金的返還應依「尚未履行服務期間」按比例計算，不得要求全額返還，但實務上，醫療機構仍仗著勞資雙方權力不對等，讓護理師簽下不合理、甚至可能違法的合約，要求衛福部、勞動部主動清查醫療機構的留任及訓練合約，建立實質監督機制。
+自這起醜聞爆發以來，紐約州的調查是已知第2起由州政府主導的重大調查。這場風波震撼華府與矽谷，並對輝達及金融市場造成衝擊。
 
-勞動部勞動關係司科長黃春玉表示，與會護理師所述個案內容，的確有嚴重違法狀況，勞動部也已發布通函重申勞基法第15條之1規定，提醒留意雇主與勞工約定最低服務年限，應合法並具備必要性及合理性，且雇主不得要求全額返還留任獎金等，相關內容也將納入衛福部「醫療機構與護理人員勞動契約建議應記載及不得記載事項」。
+輝達上週在提交給美國證券管理委員會（SEC）的季度申報文件中揭露，「多個州政府機關正調查與Megaspeed或其他輝達前任或現任客戶相關的事項、出口管制合規性、黃先生的私人關係、決策與行動、我們的內部控制、董事會針對黃先生所做的決定及對輝達的監督，以及我們的公開揭露內容」。
 
-媒體會後追問，最低服務年限與留任獎金全數返還等爭議，能否納入專案勞檢。對此黃春玉指出，會進行研議，也會討論勞檢人員有沒有辦法進行合理性跟必要性的判斷。
+加州檢察長邦塔（Rob Bonta）11月也向輝達發出調查傳票，要求提供有關輝達是否誤導投資人，以及公司行為是否協助中國取得先進晶片或機密資訊的資料。
 
-衛福部護理及健康照護司科長李雅琳會後表示，衛福部會努力在今年底之前公告新版「醫療機構與護理人員勞動契約建議應記載及不得記載事項」，若發現有醫療院所違反，相關懲處回歸勞基法處理。
+邦塔在新聞稿中說：「輝達身處一場複雜的跨國風波，但我們公司證券法的基本原則很明確：企業不得誤導投資人。」
 
-媒體提問若獲獎項、獎金的醫療院所被發現存有留任合約等爭議，是否會把獎項、獎金撤回。李雅琳說，未來在推動護理友善職場典範認證時，會討論此意見。（編輯：翟思嘉）1151216
+邦塔隨後接受彭博（Bloomberg News）專訪時表示，加州政府也正調查這起事件是否涉及刑事違法行為。
 
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：台灣護理產業工會、護理師、衛福部、勞動部、勞動基準法、立法院
-
-
----
-### 陸軍M1A2T戰車聯勇測考實彈射擊　砲聲隆隆發揚火力
-
-*2026-12-16 12:51｜更新：2026-12-16 13:36｜吳書緯*
-
-（中央社記者 吳書緯 屏東16日電）陸軍聯兵584旅14日起在恆春三軍聯訓基地，展開「三軍聯合火力實彈測考115之5、6號」營實彈測考，首度參與聯勇測考的M1A2T戰車今天進行日間實彈射擊，20輛M1A2T戰車發射76發戰車砲彈，現場砲聲隆隆，展現陸軍火力升級成果。
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/1350x900_wmky_0_C20261216000060.jpg?w=1200&ssl=1&quality=75" alt="陸軍聯兵584旅16日以M1A2T戰車進行日間實彈射擊，多輛M1A2T戰車輪流對目標進行射擊。中央社記者吳書緯攝 115年12月16日"></div><p align="center"><em>陸軍聯兵584旅16日以M1A2T戰車進行日間實彈射擊，多輛M1A2T戰車輪流對目標進行射擊。中央社記者吳書緯攝 115年12月16日</em></p>
-
-三軍聯訓基地是國軍最重要的三軍聯合作戰訓練場地，可提供國軍聯兵旅級實兵實彈測考，其重要性無可替代。
-
-中央社記者上午6時許赴恆春的五里亭集結場採訪，584旅聯兵一營官兵昨天晚間雖經歷夜間實彈射擊訓練，依舊精神抖擻為戰、甲車進行檢整，官兵逐一將M1A2T戰車砲口防風沙的砲口帽拆掉，也將套在CM34雲豹甲車30公厘鏈砲的砲管套卸下，官兵也拿著刷子拭去落山風吹到戰車觀察窗的沙塵。
-
-聯兵一營官兵隨後進行彈藥整補，每車標準是裝填6發120公厘鈍性高爆彈，部分預備車組僅裝填1發戰車砲彈，每發砲彈重約28公斤，比起舊型105公厘戰車砲彈重了約10公斤，官兵徒手自彈藥檢整區搬運戰車砲彈至M1A2T戰車旁，搬運砲彈的官兵大喊「傳彈」，站在戰車上接收到彈藥的官兵大喊「接彈」，隨後再將戰車砲彈透過裝填手頂門蓋，傳給砲塔內的官兵置入彈藥艙。
-
-據想定，敵軍部隊進行攻擊，584旅聯兵一營實施晝間機動防禦；聯兵一營各式戰甲車輛約8時許開拔至保力山訓場，演訓首先由155榴彈砲與81迫擊砲對目標區實施檢驗射擊，陸航部隊的AH-1W攻擊直升機發射2.75吋火箭彈與20機砲壓制敵軍，空軍IDF戰機、F-16戰機接力對敵攻擊，海軍艦艇在海上模擬以艦砲支援。
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/1350x900_wmky_0_C20261216000059.jpg?w=1200&ssl=1&quality=75" alt="陸軍聯兵584旅16日以M1A2T戰車進行日間實彈射擊，發砲瞬間砲口火光四射。中央社記者吳書緯攝 115年12月16日"></div><p align="center"><em>陸軍聯兵584旅16日以M1A2T戰車進行日間實彈射擊，發砲瞬間砲口火光四射。中央社記者吳書緯攝 115年12月16日</em></p>
-
-隸屬於聯兵一營火力連的狙擊組官兵，手持7.62公厘T93K1狙擊槍在戰場四周進行偵搜、回報情資，並伺機狙擊敵高價值目標。
-
-隨後，M1A2T戰車與雲豹甲車進入戰場，交互掩護分別發射120公厘戰車砲與30鏈砲對目標進行射擊，摧毀意圖進犯的敵戰甲車部隊，M1A2T戰車發砲時，砲口周圍發出紅色火光，隨後砲聲響盪周遭山谷，展現新式戰車強大火力。
-
-據了解，與過往聯勇操演較為不同之處，是雲豹甲車的步兵此次並未下車掃蕩敵人，而是以M1A2T的120公厘戰車砲，以及CM34雲豹甲車的30公厘鏈砲，透過戰甲車的火力達到殲滅敵人之效，也展現陸軍火力升級成果。
-
-此次配合進訓聯勇操演，隸屬於化學兵群的發煙車也施放煙幕掩護M1A2T戰車移動，而心戰大隊的心戰喊話車也對殘存之敵，實施心戰作為。
-
-聯兵一營營長黃邵儒中校受訪表示，這次聯勇操演主要是驗證部隊在聯合作戰環境下的整體作戰能力，透過演習想定遂行上級任務，把平時訓練成果，落實到戰場環境，透過實兵、實地演練，強化應變與協同作戰能力。（編輯：蘇龍麒）1151216
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/1350x900_wmky_0_C20261216000065.jpg?w=1200&ssl=1&quality=75" alt="陸軍584旅16日於聯勇測考期間，M1A2T戰車與雲豹八輪甲車對敵目標進行攻擊。中央社記者吳書緯攝 115年12月16日"></div><p align="center"><em>陸軍584旅16日於聯勇測考期間，M1A2T戰車與雲豹八輪甲車對敵目標進行攻擊。中央社記者吳書緯攝 115年12月16日</em></p>
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/1350x900_wmky_0_C20261216000067.jpg?w=1200&ssl=1&quality=75" alt="陸軍584旅16日於聯勇測考期間，隸屬於聯兵營的狙擊組也參與測考，狙擊手（中）持國造T93K1狙擊槍。中央社記者吳書緯攝 115年12月16日"></div><p align="center"><em>陸軍584旅16日於聯勇測考期間，隸屬於聯兵營的狙擊組也參與測考，狙擊手（中）持國造T93K1狙擊槍。中央社記者吳書緯攝 115年12月16日</em></p>
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/1350x900_wmky_0_C20261216000069.jpg?w=1200&ssl=1&quality=75" alt="隸屬於陸軍584旅的M1A2T戰車16日於聯勇測考期間，對目標進行射擊。中央社記者吳書緯攝 115年12月16日"></div><p align="center"><em>隸屬於陸軍584旅的M1A2T戰車16日於聯勇測考期間，對目標進行射擊。中央社記者吳書緯攝 115年12月16日</em></p>
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/1350x900_wmky_0_C20261216000070.jpg?w=1200&ssl=1&quality=75" alt="陸軍584旅16日於聯勇測考期間，官兵傳遞戰車砲彈，透過裝填手頂門蓋，傳給砲塔內的官兵置入彈藥艙。中央社記者吳書緯攝 115年12月16日"></div><p align="center"><em>陸軍584旅16日於聯勇測考期間，官兵傳遞戰車砲彈，透過裝填手頂門蓋，傳給砲塔內的官兵置入彈藥艙。中央社記者吳書緯攝 115年12月16日</em></p>
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/1350x900_wmky_0_C20261216000071.jpg?w=1200&ssl=1&quality=75" alt="陸軍584旅16日於聯勇測考期間，官兵徒手搬運重約28公斤的戰車砲彈，準備將戰車砲彈傳遞至M1A2T戰車內。中央社記者吳書緯攝 115年12月16日"></div><p align="center"><em>陸軍584旅16日於聯勇測考期間，官兵徒手搬運重約28公斤的戰車砲彈，準備將戰車砲彈傳遞至M1A2T戰車內。中央社記者吳書緯攝 115年12月16日</em></p>
+此外，美國證券管理委員會、美國司法部與商務部也正對輝達展開調查。（編譯： 李佩珊 ）1151216
 
 ---
 
@@ -942,31 +896,33 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：M1A2T戰車、恆春、三軍聯訓基地、F-16戰機
+標籤：黃樂、邦塔、人工智慧、華爾街日報、美國證券管理委員會、輝達、詹樂霞、黃仁勳、彭博、中國
 
 
 ---
-### 政治受難者呂昱告別式　卓榮泰代頒總統褒揚令
+### G20峰會宣言未提俄烏戰爭　俄外長與美官員熱絡互動引批評
 
-*2026-12-16 12:45｜楊思瑞*
+*2026-12-16 14:18｜更新：2026-12-16 14:31｜陳昱婷*
 
-（中央社記者 楊思瑞 台南16日電）政治受難者、作家呂昱（呂建興）11月30日辭世，告別式今天在台南殯儀館舉行，行政院長卓榮泰代總統賴清德頒發總統褒揚令，承諾政府持續推動轉型正義，完成呂昱尚未走完的路。
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/800x874_wmkn_655415242439_0.jpg?w=1200&ssl=1&quality=75" alt="G20峰會14日晚宴上，美國國務卿盧比歐（中）與副總統范斯（右）與俄羅斯外長拉夫羅夫（左）交談。（Maria Zakharova via Telegram/Handout via 路透社）"></div><p align="center"><em>G20峰會14日晚宴上，美國國務卿盧比歐（中）與副總統范斯（右）與俄羅斯外長拉夫羅夫（左）交談。（Maria Zakharova via Telegram/Handout via 路透社）</em></p>
 
-告別式中除了由卓榮泰頒發總統褒揚令，教育部及台南市政府分別頒贈教育部教育專業獎章及卓越市民證書，由呂昱家屬接受。
+（中央社華盛頓15日綜合外電報導）白宮公布一份長達3000字的 20國集團（G20）領袖峰會宣言 ，內容完全未提及烏克蘭，也未提到俄羅斯持續入侵烏克蘭的行動。
 
-卓榮泰致詞表示，呂昱辭世前一天仍在國家人權博物館擔任導覽工作、做自己最掛念的事，就是希望台灣人不可忘記過去歷史的傷痛，讓自由的火種繼續代代相傳。
+英國「衛報」（The Guardian）報導，就在宣言公布數小時前，美國國務卿盧比歐（Marco Rubio）與副總統范斯（JD Vance）才被拍到與俄羅斯外長拉夫羅夫（Sergei Lavrov）談笑風生的畫面。
 
-卓榮泰表示，呂昱是威權壓迫體制下受大家敬重的繼承者，20歲時因參與學生運動被捕入獄，歷經被電擊酷刑，15年牢獄之災，在獄中持續思考創作，出獄後未被歷史傷痛打倒，除了創辦南方雜誌，並透過寫書來抵抗對制度的不滿與苦難。
+川普昨天在海湖俱樂部（Mar-a-Lago）發表冗長演說並舉行深夜聚會後，急忙設法讓峰會重回正軌。當時盧比歐與范斯在場與拉夫羅夫互動熱絡，引來外界廣泛批評。
 
-他說，在威權尚未完全退去的時代，呂昱勇敢走入校園串聯年輕世代，也為1990年野百合學運點起民主火種，許多在體制內推動改革及在從事街頭運動的年輕人，都受到南方雜誌的啟發與影響。
+美國總統川普的特使魏科夫（Steve Witkoff）與庫許納（Jared Kushner）拒絕表態俄羅斯入侵烏克蘭是否屬於違法行為，進一步引發外界質疑川普政府處理俄烏戰爭的方式。魏科夫告訴美國有線電視新聞網（CNN）：「我認為他們各自都有自己的看法。」
 
-卓榮泰表示，呂昱一生積極投入轉型正義推動，近年參與行政院推動轉型正義會報，探查歷史真相、不義遺址保存、中正紀念堂轉型等工作。有關中正紀念堂轉型部分，政府接下來將依照過去討論方向及時程持續推動，成為民主教育園區。
+川普今天抱怨在這場全球最大經濟體峰會上，部分領袖「發言時間稍微過長」後，要求一些領袖放棄發言機會，並直接在談判桌上吃午餐，以「為我們爭取多一點時間」。
 
-卓榮泰指出，呂昱曾說過，轉型正義不能有假期，也不能妥協，更不能因選舉或政治壓力放掉對歷史的責任，大家應把呂昱呼籲與期待時刻記在心中，政府會繼續推動轉型正義重要工作，完成前輩還沒走完的路。
+儘管各國領袖接連發表演說譴責俄羅斯總統普丁（Vladimir Putin ）入侵烏克蘭，峰會結束後公布的「多羅宣言」（Doral Declaration）卻完全未提及烏克蘭戰爭。與此同時，根據基輔市長克里契科（Vitali Putin Klitschko），俄羅斯今天以彈道飛彈攻擊烏克蘭首都，造成至少7人喪生，並導致部分地區供暖中斷。
 
-他說，呂昱的辭世是國家重大損失，呂昱用充滿行動力的人生告訴大家，威權永遠無法打敗追求民主自人權的心，相信呂昱的精神與對民主追求的努力，會繼續照亮疼愛這塊土地的後輩，鼓勵大家一棒接一棒，守護自由與人權。
+川普形容這場峰會是「史上最具影響力的G20峰會」。對於有報導指出，烏克蘭總統澤倫斯基（Volodymyr Zelenskyy）曾表示，如果普丁願意結束戰爭，他已準備好卸下職務，且不參加未來的選舉，川普回應說：「那他就應該這麼做。」
 
-告別式完成後，近百名民眾自發集結「轉型正義向前行旗隊」，從告別式會場舉旗步行到火化場，象徵陪伴呂昱走最後一段路。（編輯：陳清芳）1151216
+川普拒絕譴責普丁，反而表示，即使俄羅斯持續侵略，澤倫斯基仍應在烏克蘭舉行選舉。
+
+川普說：「澤倫斯基一開始擁有一個完整的國家。如果當時我是總統，他現在依然會擁有一個完整的國家…但如今他的國土已經減少25%，還有100萬人不是身受重傷、負傷、住進精神療養機構，就是已經死亡，另外還有許多人逃離家園。當建築物不斷倒塌，誰還會願意留在那裡？這一切本不該發生。」（編譯： 陳昱婷 ）1151216
 
 ---
 
@@ -974,7 +930,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -984,7 +940,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：野百合學運、轉型正義、國家人權博物館、卓榮泰、賴清德、中正紀念堂
+標籤：普丁、范斯、盧比歐、澤倫斯基、衛報、烏克蘭戰爭、海湖俱樂部、美國有線電視新聞網、俄烏戰爭、拉夫羅夫
 
 
 ---
@@ -1216,128 +1172,6 @@ Grail表示，這項檢測的定價將立即從949美元（約新台幣3萬1430�
 
 
 ---
-### 傳輝達提供甲骨文157億美元設備融資　深化AI投資布局
-
-*2026-12-16 12:52｜徐睿承*
-
-（中央社奧斯汀15日綜合外電報導）美國新聞網站Semafor今天報導，輝達是甲骨文本週披露的一筆157億美元融資案背後的設備供應商。這項交易將進一步深化輝達在人工智慧（AI）基礎建設擴張中的角色，不僅供應晶片，也參與資金挹注。
-
-輝達（Nvidia）未立即回應置評請求，甲骨文（Oracle）則拒絕評論。路透社無法獨立查證這項報導。
-
-甲骨文昨天在第二季財報電話會議中披露這筆有擔保融資額度，但未透露供應商名稱。
-
-甲骨文財務長馬克森（Hilary Maxson）表示，這筆借款固定利率為5.5%，分5年償還，以融資購買的設備作為擔保；甲骨文沒有必須動用這筆額度的義務。
-
-近來，輝達愈來愈積極為購買其晶片的客戶提供融資或信用支持，包括投資OpenAI、承諾支持新興雲端服務供應商，以及為俄亥俄州一座資料中心園區提供高達1050億美元的擔保。
-
-這種做法引發市場對AI基礎建設投資可能形成「循環融資」（circular financing）的疑慮，也就是企業透過資金投資、融資或擔保，支持客戶購買自身產品，形成資金與營收相互支撐的模式。
-
-Semafor報導，這筆交易是在黃仁勳重新出任輝達執行長後敲定。
-
-報導也指出，輝達給予亞馬遜（Amazon）近一年的付款期限，以支付晶片貨款。此外，在美國商務部制定限制先進晶片遠端存取的規定後，輝達正設法鞏固訂單。亞馬遜與輝達拒絕向Semafor置評。
-
-輝達上週提交的季度報告揭露，對AI雲端合作夥伴的雲端服務採購承諾達320億美元，另外也包括俄亥俄州資料中心園區的擔保承諾。
-
-輝達表示，應收帳款增加，部分是因輝達對某些具投資等級信評的客戶延長付款期限。（編譯： 徐睿承 ）1151216
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：Semafor、甲骨文、人工智慧、輝達、黃仁勳、亞馬遜
-
-
----
-### 非核三原則是否設例外　日相高市稱堅持原則
-
-*2026-12-16 12:45｜楊惟敬*
-
-（中央社邁阿密15日綜合外電報導）日媒近期披露，日本政府研議在「非核三原則」設下例外，若發生緊急事態，擬例外允許引進核武。日相高市早苗今天受訪時表示，「堅持非核三原則作為政策上的方針」。
-
-高市在美國邁阿密出席20國集團（G20）峰會後，召開記者會時被媒體問及修訂安全保障相關3文件時，是否會例外記載「不引進」核武部分。
-
-高市回應，「堅持非核三原則作為政策上的方針」，也表示執政黨內正在協調安保相關3文件，避免直接回答。
-
-「非核三原則」是日本的基本核政策，即是「不擁有、不生產、不引進」核武。而日本預計本月修訂的安保相關3文件也包含「非核三原則」。
-
-長崎電視台（KTN）與日本TBS電視台報導，自民黨內部對於這項例外性規定持審慎態度。此外，在草案曝光後，長崎4個原子彈爆炸受害者團體發布聲明，抗議日本政府評估修改「非核三原則」以及評估導入核動力潛艦。
-
-後來，日本政府14日向執政黨提出的綱要草案中，則未納入例外規定。對此，自民黨內部幾乎沒有異議；不過自民黨的執政聯盟夥伴「日本維新會」則對此表示不滿。
-
-「讀賣新聞」報導，包含長崎縣內的原子彈爆炸受害者團體在內的共71個團體，15日發布聲明抗議修改「非核三原則」與導入核動力潛艦等議題被討論。（編譯： 楊惟敬 ）1151216
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：非核三原則、核動力潛艦、高市早苗、日本維新會、自民黨、日本政府、20國集團
-
-
----
-### 東京20日有望迎初雪　白天若下雨氣溫可能降至2度
-
-*2026-12-16 12:34｜更新：2026-12-16 13:51｜戴雅真*
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/2000x1500_wmky_05534144733051_202602080041000000.jpg?w=1200&ssl=1&quality=75" alt="日本東京車站今年2月下雪景色。（中央社檔案照片）"></div><p align="center"><em>日本東京車站今年2月下雪景色。（中央社檔案照片）</em></p>
-
-（中央社記者 戴雅真 東京16日專電）日本東京有望迎來今年冬天第一場雪。受南岸低氣壓影響，日本關東地區20日至21日將出現大範圍降雨或降雪，包括東京都心在內的平原地區也有機會飄雪。東京20日可能出現雨夾雪，最高氣溫可能掉到攝氏5度左右，若加上降雨，甚至可能僅有2度。
-
-日本氣象廳指出，東日本及東北地區17、18日可能出現局部大雨，18日至20日鋒面將從東海延伸至日本東方海域，日本南方海域則將形成低氣壓，為關東地區帶來大範圍降水。
-
-根據氣象廳模擬，20日凌晨長野縣、群馬縣及栃木縣等地將率先出現降雪，上午降雪範圍可能擴及東京都多摩地區、埼玉縣西部及神奈川縣西部。東京都心則預計在20日晚間先出現降雨，隨後21日凌晨可能轉為降雪。
-
-即使東京最終與初雪擦身而過，寒冷天氣仍難以避免。根據日本氣象廳一週天氣預報，東京近期預測最高氣溫，18日為攝氏16度、19日為13度，20日則降至8度，短短兩天驟降8度。
-
-日本氣象網站tenki.jp的預測則更低，20日東京都心等市區最高氣溫可能僅有5度左右，視降雨時段而定，白天氣溫甚至可能徘徊在2度左右。
-
-目前氣象廳預測，東京、埼玉、千葉及神奈川20日均為陰時有雨，降水機率達60%，21日東京降水機率則為40%。埼玉市、熊谷市、秩父市、長野市及松本市等地，20日的天氣預報已出現降雪圖示。
-
-近期計畫赴日旅遊的民眾，不妨期待東京初雪，但也別忘了準備厚外套、圍巾及手套，並隨時掌握最新氣象資訊。（編輯：唐聲揚）1151216
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：關東地區、日本氣象廳
-
-
----
 ### 海基會人員赴陸屢遭拒 國台辦搬出「九二共識」舊調
 
 *2026-12-16 12:57｜更新：2026-12-16 13:11｜張淑伶*
@@ -1375,6 +1209,46 @@ Semafor報導，這筆交易是在黃仁勳重新出任輝達執行長後敲定�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：陳斌華、海基會、邱垂正、羅文嘉、國台辦、九二共識
+
+
+---
+### 中國遭受雨雪天氣襲擊　上海崇明降雪湖北武漢停課2天
+
+*2026-12-16 14:47｜李雅雯*
+
+（中央社記者 李雅雯 上海16日電）中國遭受雨雪天氣襲擊。上海崇明今天上午測得全市最低氣溫攝氏1.1度，地面觀測到降雪；湖北武漢4個氣象站測得累積雨雪量刷新1961年12月以來紀錄，全市今天、昨天停課。
+
+上海崇明今天上午觀測到降雪。上海市氣象局官方微博「上海市天氣」今天上午表示，上海崇明觀測到降雪，上午9時30分僅有1.1度，為全市最低氣溫。
+
+由於海洋調節、熱島效應、冷暖空氣平衡等原因，上海較少見到積雪。澎湃新聞檢視過去25年（2001至2025年）氣象資料發現，上海有22個年份出現降雪，累計降雪日110天；雪每年都來，不過落地後很快融化，年均積雪日僅約3.8天。
+
+湖北武漢多地積雪明顯。武漢市氣象台16日通報，這波降雪（14日晚間8時至16日上午7時）以來，全市大部分區域出現暴雪到大暴雪，在5個氣象站中，有4個測得累積雨雪量刷新1961年12月以來最高紀錄；另1個氣象站測得量為有紀錄以來第二高。
+
+為保障學生安全，武漢市教育局15至16日連兩天發布停課通知，全市幼兒園、小學、初中（國中）停課，後續是否繼續停課將視天氣狀況決定。
+
+陸路交通也受到影響。據航班管家15日單日統計，武漢天河、南京祿口、長沙黃花、合肥新橋、貴陽龍洞堡、恩施許家坪、張家界荷花等7處機場合計取消592架次航班。中國多地鐵路停運，高速公路實施交通管制。
+
+中國中央氣象台今天上午8時發布氣象提示指出，中國中東部15日雨雪冰凍過程進入最強影響時段，湖北、安徽、湖南等地為強降雪集中地；預估17日夜間起至19日，黃河以南大部分地區將再次出現大範圍雨雪冰凍天氣。
+
+中國氣象服務協會會長許小峰在15日央視訪問中說，超強聖嬰現象與目前的冰凍雨雪天氣有相關；不過更應該認知到，目前全球暖化加劇，對於極端天氣出現頻率與強度影響更大，超強聖嬰現象僅是其中一個因素，面對極端天氣要做好準備。（編輯：邱國強）1151216
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：武漢、微博、湖北、中國中央氣象台、中國、上海
 
 
 ---
@@ -1528,7 +1402,7 @@ Semafor報導，這筆交易是在黃仁勳重新出任輝達執行長後敲定�
 
 *2026-12-16 09:29｜更新：2026-12-16 09:41｜邱國強*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F960x640_wmkn_053544725945_0.jpg&q=75" alt="輝達執行長黃仁勳（右）2025年4月在白宮與美國總統川普（左）會面。（路透社）"></div><p align="center"><em>輝達執行長黃仁勳（右）2025年4月在白宮與美國總統川普（左）會面。（路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/960x640_wmkn_053544725945_0.jpg?w=1200&ssl=1&quality=75" alt="輝達執行長黃仁勳（右）2025年4月在白宮與美國總統川普（左）會面。（路透社）"></div><p align="center"><em>輝達執行長黃仁勳（右）2025年4月在白宮與美國總統川普（左）會面。（路透社）</em></p>
 
 （中央社台北16日電）路透社報導，美國總統川普15日在20國集團（G20）峰會後記者會表示，他曾與中國國家主席習近平提到輝達（Nvidia）執行長黃仁勳面臨的相關指控，並指這場爭議「已對美國經濟造成傷害」。
 
@@ -1640,44 +1514,6 @@ Semafor報導，這筆交易是在黃仁勳重新出任輝達執行長後敲定�
 
 
 ---
-### 寒流推升中國最大用電負荷　創冬季歷史新高
-
-*2026-12-15 22:14｜廖文綺*
-
-（中央社台北15日電）中國國家能源局最新數據顯示，今天全中國最大電力負荷達到14.53億千瓦，今年入冬以來首度打破歷年冬季紀錄。12月以來，中國中東部迎來兩輪寒流，導致用電負荷飆升。
-
-中國官媒新華社報導，中國國家能源局指出，今年12月以來，中國中東部迎來兩輪寒流，全國電力負荷迅速抬升，相隔一週連續邁過13億千瓦、14億千瓦大關，並於15日創下歷年冬季新高，達到14.53億千瓦。
-
-入冬以來，西藏、甘肅、寧夏、蒙西等11個區域、省級電網負荷累計44次創歷史新高。
-
-在今年1月19日至21日，中國最大電力負荷連續3天創歷年冬季新高，1月21日最高達14.33億千瓦。
-
-中國國家能源局稱，目前，全國各地電力供應平穩有序，燃料供應充足，發電用煤庫存可供使用30天。
-
-據中國中央氣象台今天傍晚發布的天氣公報，預計15日夜間至16日，江漢、江淮及貴州等地將出現雨雪天氣。其中，湖北、安徽、湖南等地部分地區有大雪至暴雪，局部地區有大暴雪；湖北、貴州、湖南、安徽及江西等地部分地區則有凍雨或冰粒。
-
-17日夜間至19日，黃河以南地區還將出現大範圍低溫、雨雪及冰凍天氣。（編輯： 廖文綺 ）1151215
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：冬季、寒流、中國國家能源局、中國
-
-
----
 ### 台積電德州新廠占地392萬坪　地方估帶動逾7000就業機會
 
 *2026-12-16 12:12｜更新：2026-12-16 12:29｜張茗喧*
@@ -1723,6 +1559,36 @@ Semafor報導，這筆交易是在黃仁勳重新出任輝達執行長後敲定�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：布拉左斯郡、艾波特、台積電、德州
+
+
+---
+### 東協財經／奇鋐越南子公司斥資5.2億元購入營業用不動產
+
+*2026-12-16 14:24*
+
+掌握新南向，放眼東協經濟脈動。中央社「東南亞財經資訊專網」每日為您精選多則泰國、越南、印尼、馬來西亞、菲律賓等國的財經頭條。無論是政府新政、產業動向或投資商機，讓您即時掌握關鍵資訊，洞悉市場，搶占商機。
+
+（中央社台北16日電）散熱廠奇鋐科技今天代越南子公司AVC TECH.(VIETNAM) CO., LTD.公告，董事會通過斥資約新台幣5.2億元，在寧平省同文三工業區購入土地、建物，供營業使用。
+
+據公告，AVC TECH.(VIETNAM) CO., LTD.取得土地面積為6萬1259平方公尺，建物面積2萬3167平方公尺；交易相對人為金箭科技(越南)有限責任公司，非關係人。
+
+奇鋐先前在法人說明會上提及，因應客戶強大需求，持續擴產，今年資本支出約達150億元，2027年資本支出還會更高，最多上看200億元，主要用於越南擴廠，以及中國廠區添購設備，奇鋐估計2027年液冷相關產品產能將擴充逾5成， CDU（冷卻液分配裝置）、機箱產能也都會持續增加。1151216
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：東協財經、奇鋐
 
 
 ---
@@ -1950,23 +1816,111 @@ Semafor報導，這筆交易是在黃仁勳重新出任輝達執行長後敲定�
 
 
 ---
-### 境外業者招募導航基準站　財部：可能來台組裝、加強邊境查緝
+### 台股開低走高震盪2099點　台積電領軍收漲764點
 
-*2026-12-16 10:16｜更新：2026-12-16 10:24｜呂晏慈*
+*2026-12-16 14:48｜更新：2026-12-16 14:57｜鍾榮峰*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/1206x1732_wmkn_017140557002_0.jpg?w=1200&ssl=1&quality=75" alt="Taiwan ADIZ粉絲專頁發文指出，境外業者近期以報酬及免費高精度定位為誘因，招募台灣民眾在屋頂架設全球導航衛星系統基準站。（圖取自facebook.com/TaiwanADIZ）"></div><p align="center"><em>Taiwan ADIZ粉絲專頁發文指出，境外業者近期以報酬及免費高精度定位為誘因，招募台灣民眾在屋頂架設全球導航衛星系統基準站。（圖取自facebook.com/TaiwanADIZ）</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/1350x900_wmky_0_C20261216000073.jpg?w=1200&ssl=1&quality=75" alt="台股16日早盤一度大跌逾千點，跌破35000點關卡，盤中台積電等電子權值股跌幅收斂翻紅，帶動大盤指數上漲，呈現開低走高的趨勢。中央社記者王騰毅攝 115年12月16日"></div><p align="center"><em>台股16日早盤一度大跌逾千點，跌破35000點關卡，盤中台積電等電子權值股跌幅收斂翻紅，帶動大盤指數上漲，呈現開低走高的趨勢。中央社記者王騰毅攝 115年12月16日</em></p>
 
-（中央社記者 呂晏慈 台北16日電）境外業者近期以報酬及免費高精度定位為誘因，招募台灣民眾在屋頂架設全球導航衛星系統（GNSS）基準站；財政部關務署今天說明，目前海關並未查獲相關貨品，推測可能透過「化整為零」來台組裝，將加強邊境查緝。
+（中央社記者 鍾榮峰 台北16日電）台股今天巨幅震盪，早盤大跌逾1200點，摜破35000點關卡；盤中美股期指翻揚、日韓股市翻紅，買盤承接台積電等電子權值股，帶動台股拉抬2099點翻紅，最高至36947.41點，終場上漲764.46點，以36866.52點作收。
 
-根據安全單位統計，這套GNSS定位系統在全台已有47個基準站，分布在桃園、高雄、宜蘭等西部沿岸及東北部地區，顯示部署範圍初具規模。
+台指期今天結算，電子、金融開低走高，終場加權指數上漲764.46點，收36866.52點，漲幅2.12%，留下1028.04點長下影線，成交值新台幣8646.17億元；電子指數翻紅勁揚2.49%，金融指數翻紅漲0.3%，代表中小型股的櫃買OTC指數翻揚上漲3.62%。
 
-民進黨立委郭國文今天於立法院財政委員會質詢時關注，基準站等電信器材都是高度管制的用品，無論是安裝採購、進口販售都需要許可，近期海關是否有查獲類似貨品。
+權值股龍頭台積電早盤跌破2000元關卡，最低下探1960元，跌幅2%；盤中反彈翻紅，終場收在2020元，上漲20元，漲幅1%，市值回升至52.38兆元。
 
-財政部長莊翠雲說明，海關進行邊境管制，有些物品是不准進口，有些是須經目的事業主管機關許可。
+電子權值股聯發科翻揚收3510元，漲4.62%；鴻海收212元，漲2.91%；台達電收971元，漲5.66%；日月光投控收492元，漲1.97%；聯電收82.6元，漲3.64%。
 
-財政部關務署署長彭英偉表示，基準站的確是屬於電信管制射頻器材，必須經過國家通訊傳播委員會（NCC）核准才能夠進口，目前海關並未查獲相關貨品。
+記憶體族群南亞科收300元，漲7.72%，華邦電、晶豪科強攻漲停；被動元件大廠國巨收336.5元，漲1.97%；IC載板、印刷電路板、被動元件等電子族群包括南電、欣興、景碩、臻鼎、金像電、聯茂、華新科、禾伸堂等從底部翻揚收漲。
 
-至於在台基準站是如何進到台灣，彭英偉說，有可能是「化整為零」進來台灣組裝，海關將會加強邊境違規進口查緝。（編輯：張均懋）1151216
+股價超過千元的高價股回神，股王信驊和股后創意分別鎖漲停11660元和6605元，包括世芯-KY、鴻勁、嘉澤、群聯、緯穎、祥碩攻上漲停，千元高價股維持「31千金」。
+
+台新臺灣中小主動式ETF基金經理人沈建宏表示，AI融資疑慮與最新通膨數據升高市場對美國進一步升息憂慮，加上輝達（NVIDIA）跌破120美元股價腰斬，台股今天早盤重挫逾1200點，一度摜破35000點大關，之後買盤逢低進場，帶動台股谷底翻揚。
+
+摩爾投顧分析師林漢偉表示，市場視為國安基金防線的前波低點35442點跌破後，盤中可能有國家隊進場拉抬大型權值股，前波低點有強力支撐，帶動指數翻揚，留長下影線，為台股反彈奠定契機。
+
+展望後市，沈建宏指出，台股籌碼與槓桿已大幅修正，目前大盤融資餘額降至4200億元左右，較10月底減肥幅度超過3成，配合2027年企業獲利成長仍可期，以及年底行情展開，後市仍不看淡；後續關注美國國會對輝達調查進展、美國聯邦準備理事會（Fed）明年利率決策動向、以及美10年期公債殖利率和美元指數變化等。（編輯：張良知）1151216
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：加權指數、美國聯邦準備理事會、台積電、台股、輝達
+
+
+---
+### 首家影城申請登錄興櫃　秀泰搶攻粉絲經濟
+
+*2026-12-16 14:46｜更新：2026-12-16 15:01｜何秀玲*
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/1350x900_wmkn_0_C20261216000100.jpg?w=1200&ssl=1&quality=75" alt="秀泰影城送件申請登錄興櫃，有望成為台灣首家進軍資本市場的影城業者，圖為董事長廖偉銘。（秀泰影城提供）中央社記者何秀玲傳真 115年12月16日"></div><p align="center"><em>秀泰影城送件申請登錄興櫃，有望成為台灣首家進軍資本市場的影城業者，圖為董事長廖偉銘。（秀泰影城提供）中央社記者何秀玲傳真 115年12月16日</em></p>
+
+（中央社記者 何秀玲 台北16日電）秀泰影城已送件申請登錄興櫃，有望成為台灣首家進軍資本市場的影城業者；董事長廖偉銘表示，明年成長動能包括高雄新影城開幕、既有影城設備升級，以及演唱會電影與直播等粉絲經濟商機，涵蓋餐飲及周邊商品的販賣部營收占比，目前約17%至18%，明年力拚達20%。
+
+秀泰影城今天舉行IPO（首次公開募股）媒體交流會。廖偉銘表示，疫情前已有進軍資本市場的規劃，盼透過企業制度化，引進專業人才，推動家族企業轉型及傳承。目前全台有15座影城（含台東授權經營據點）、165座影廳，票房市占率近20%，居全台第2大影城。
+
+展望明年，廖偉銘指出，2023年好萊塢罷工影響電影供給，影響延續至去年第1季，電影產業今年才漸走出疫情陰霾，預期明年全台電影票房有望恢復至疫情前約9成水準；近年日本動漫、遊戲等IP改編電影，以及歌手的演唱會電影，將成為成長動能。
+
+廖偉銘觀察，疫情後部分消費者轉向串流影音平台，影城客群轉趨分眾，粉絲為特定偶像、動漫作品或球隊走進影城，不僅願意支付更高票價、購買周邊商品，更重視與其他粉絲交流的體驗。因此，秀泰新影城將增加社交空間及活動規劃，朝複合式娛樂場域發展。
+
+秀泰影城今年前3季演唱會直播共推出27檔，累計票房達新台幣1473萬元，為去年同期的4.5倍；演唱會電影平均票價694元，演唱會直播平均票價1378元，分別為整體平均票價的2.2倍及4.3倍。
+
+廖偉銘表示，目前秀泰營收以票房收入為大宗，演唱會、職業籃球等非傳統電影內容，票房貢獻已接近1成；販賣部除餐飲外，將擴大引進粉絲周邊商品，同時布局電影發行及製作，目前已有3部參與投資的電影規劃於2027年至2028年陸續上映。
+
+展店方面，秀泰已完成高雄義享商場影城簽約，力拚明年暑假前開幕，2028年將進軍台北南港。未來展店將以大型購物中心為主，並升級既有影城設備。
+
+此外，秀泰將陸續推出高端影廳服務，提供包場、餐飲、電玩及球賽觀賞等多功能空間，目標平均客單價達1200元至1500元（含電影票及餐飲）。
+
+秀泰影城今年前3季營收16.04億元，年增32.1%，已逼近去年全年營收16.63億元；毛利率43.1%，營業利益2.01億元，為去年同期約3倍，稅後淨利1.15億元，每股盈餘4.33元。（編輯：張均懋）1151216
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/1200x900_wmky_0_C20261216000101.jpg?w=1200&ssl=1&quality=75" alt="秀泰影城全台有15座影城，董事長廖偉銘16日表示，受惠高票價及販賣部銷售表現，大巨蛋影城目前營收居旗下各據點之冠。圖為台北大巨蛋秀泰影城外觀。中央社記者何秀玲攝 115年12月16日"></div><p align="center"><em>秀泰影城全台有15座影城，董事長廖偉銘16日表示，受惠高票價及販賣部銷售表現，大巨蛋影城目前營收居旗下各據點之冠。圖為台北大巨蛋秀泰影城外觀。中央社記者何秀玲攝 115年12月16日</em></p>
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：秀泰影城
+
+
+---
+### 12月台股期指漲842點
+
+*2026-12-16 14:02*
+
+（中央社台北16日電）台北股市今天終場漲764.46點，收36866.52點。12月台指期以36826點作收，上漲842點，與現貨相較，逆價差40.52點。
+
+台灣期貨交易所為近2個月指數期貨契約訂定開盤參考價為，12月期貨35984點、明年1月期貨36141點。
+
+台股今天終場漲764.46點，收36866.52點，成交金額新台幣8646.17億元。
+
+12月台指期貨以36826點作收，漲842點，成交3萬3584口；明年1月期貨以36915點作收，漲774點，成交7萬504口。實際收盤價格以期交所公告為準。1151216
+
+台股開低走高震盪2099點 台積電領軍收漲764點
+
+台股強拉近2100點 終場上漲764點收36866點
 
 ---
 
@@ -1984,7 +1938,81 @@ Semafor報導，這筆交易是在黃仁勳重新出任輝達執行長後敲定�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：國家通訊傳播委員會、財政部關務署
+標籤：台指期貨、台北股市、台灣期貨交易所
+
+
+---
+### 12月電子期金融期齊漲
+
+*2026-12-16 14:01*
+
+（中央社台北16日電）台北股市今天上漲764.46點，收36866.52點。12月電子期收2285點，上漲60.9點，逆價差4.16點；12月金融期收2920點，上漲35.8點，正價差8.12點。
+
+12月電子期以2285點作收，上漲60.9點，成交26口。明年1月電子期以2299點作收，上漲47.7點，成交98口。
+
+電子現貨以2289.16點作收，上漲55.63點；12月電子期貨與現貨相較，逆價差4.16點。
+
+12月金融期以2920點作收，上漲35.8點，成交49口。明年1月金融期以2929點作收，上漲22.4點，成交143口。
+
+金融現貨以2911.88點作收，上漲8.58點；12月金融期貨與現貨相較，正價差8.12點。實際收盤價以期交所公告為準。1151216
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：電子現貨、金融期貨、電子期貨、台北股市、期交所
+
+
+---
+### 台股漲764.46點
+
+*2026-12-16 13:54*
+
+（中央社台北16日電）台北股市今天開低走高，收盤漲764.46點，為36866.52點，漲幅2.12%，成交金額新台幣8646.17億元。
+
+加權指數開盤為35875.92點，盤中最高36947.41點，最低34847.88點；不含金融股指數32718.32點，漲735.48點。
+
+八大類股漲跌幅：泥窯股跌0.32%、食品股跌0.84%、塑化股漲2.61%、紡織股漲1.57%、機電股漲2.51%、造紙股漲0.04%、營建股跌0.24%、金融股漲0.3%。
+
+委買張數3002萬2777張，委賣張數1745萬7681張，成交張數1458萬3487張。
+
+收盤時上漲723家，下跌295家，持平90家。
+
+成交量前5名個股為主動中信台灣收益、群益臺灣加權正2、元大台灣50正2、元大台灣50反1、主動統一台股增長。
+
+漲幅前5名個股為麗臺、和椿、創意、東方風能、台汽電。
+
+跌幅前5名個股為正峰、遠雄來、奧義賽博-KY創、漢康-KY創、萬海。1151216
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：加權指數、台北股市、麗臺、萬海
 
 
 ---
@@ -2006,6 +2034,8 @@ Semafor報導，這筆交易是在黃仁勳重新出任輝達執行長後敲定�
 
 輝達股價續弱較10月高點腰斬 市值蒸發近2.9兆美元
 
+台股開低走高震盪2099點 台積電領軍收漲764點
+
 台股跌逾1200點後回升翻紅 電子權值股表態領軍
 
 台積電德州選址確定早盤挫 台股跌逾千點失守35000點
@@ -2025,37 +2055,3 @@ Semafor報導，這筆交易是在黃仁勳重新出任輝達執行長後敲定�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：台積電、台股、人工智慧
-
-
----
-### 12月台股期指漲842點
-
-*2026-12-16 14:02*
-
-（中央社台北16日電）台北股市今天終場漲764.46點，收36866.52點。12月台指期以36826點作收，上漲842點，與現貨相較，逆價差40.52點。
-
-台灣期貨交易所為近2個月指數期貨契約訂定開盤參考價為，12月期貨35984點、明年1月期貨36141點。
-
-台股今天終場漲764.46點，收36866.52點，成交金額新台幣8646.17億元。
-
-12月台指期貨以36826點作收，漲842點，成交3萬3584口；明年1月期貨以36915點作收，漲774點，成交7萬504口。實際收盤價格以期交所公告為準。1151216
-
-台股強拉近2100點 終場上漲764點收36866點
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：台指期貨、台北股市、台灣期貨交易所

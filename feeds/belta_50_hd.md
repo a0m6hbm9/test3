@@ -162,7 +162,7 @@ Wednesday, 16 December 2026
 
 2026 十二月 16, 09:37
 
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1797403090_50170_big.jpg?w=1200&ssl=1&quality=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
+<div align="center"><img src="https://chn.belta.by/images/storage/news/with_archive/2026/000022_1797403090_50170_big.jpg" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
 
 白通社明斯克 12 月 16 日电 白通社报道。白俄罗斯宪法法院法官亚历山大・卡拉瓦伊在向白通社记者评论时指出，全白俄罗斯人民大会不仅在法律地位上符合，而且在实质上也是全民的、人民的。
 
@@ -256,7 +256,7 @@ Wednesday, 16 December 2026
 
 2026 十二月 16, 09:00
 
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000019_1797399849_50166_big.jpg?w=1200&ssl=1&quality=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797399849_50166_big.jpg&q=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
 
 白通社明斯克12月16日电 白通社从白俄罗斯领导人新闻处获悉，白俄罗斯总统亚历山大·卢卡申科祝贺巴林国王谢赫哈马德·本·伊萨·阿勒哈利法和王储、武装部队最高副司令、巴林王国首相萨勒曼·本·哈马德·阿勒哈利法国庆节。
 
@@ -348,13 +348,13 @@ Wednesday, 16 December 2026
 
 2026 十二月 16, 08:55
 
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1797401976_50168_big.jpg?w=1200&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://chn.belta.by/images/storage/news/with_archive/2026/000020_1797401976_50168_big.jpg" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
 白通社戈梅利区 12 月 16 日电 白通社报道。俄罗斯与乌克兰之间规模最大的战俘交换第二阶段将于 12 月 16 日在戈梅利州进行。美国代表团已前往白俄罗斯观察此次交换。据白通社记者报道。
 
 在戈梅利机场和 "新古塔" 口岸检查站，白俄罗斯医务人员已做好准备，可在必要时提供多方面帮助，包括从咨询、心理支持、测量血压到实施复苏抢救。已为战俘准备热食和干粮包，大巴车队也已就绪。
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/ANSK1171_rezultat1171.jpg?w=1200&ssl=1&quality=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FANSK1171_rezultat1171.jpg&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
 美国总统特使贾里德・库什纳及其同事史蒂夫・威特科夫已前往白俄罗斯，观察俄乌之间的战俘交换。此外，美国特使约翰・科尔预计也将访问白俄罗斯。
 
@@ -362,7 +362,7 @@ Wednesday, 16 December 2026
 
 据白俄罗斯众议院劳动与社会问题常设委员会主席伊琳娜・科斯捷维奇表示，白俄罗斯的人道主义任务帮助人们重返正常生活。这位议员在最大规模交换首日还指出，此类活动期间解决的不只是人道主义问题。她说："俄罗斯和乌克兰的监察员坐到谈判桌前，就非常重要的问题达成一致 —— 既有关于后续交换的问题，也有关于推动和平的问题，以及为解决所有人都期待 的、极为复杂的实现和平问题还需要解决哪些问题。"
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/MVAS2950_rezultat2950.jpg?w=1200&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FMVAS2950_rezultat2950.jpg&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 联合国对俄乌启动换俘表示欢迎。联合国秘书长发言人斯特凡・杜加里克表示，希望此次交换能促成更多类似行动。
 
@@ -450,7 +450,7 @@ Wednesday, 16 December 2026
 
 2026 十二月 16, 08:47
 
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1797400093_50167_big.png?w=1200&ssl=1&quality=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797400093_50167_big.png&q=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
 
 白通社明斯克12月16日电 白通社报道，历史学家叶夫根尼·斯皮岑在白通社《主题》项目中表示，如果没有抹黑斯大林时代的意识形态纲领，苏联本可避免解体。
 
@@ -548,7 +548,7 @@ Tuesday, 15 December 2026
 
 <div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/ANSK0502_rezultat0502-1.jpg?w=1200&ssl=1&quality=75" alt="Image 17"></div><p align="center"><em>Image 17</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/ANSN1905_result.jpg?w=1200&ssl=1&quality=75" alt="Image 18"></div><p align="center"><em>Image 18</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FANSN1905_result.jpg&q=75" alt="Image 18"></div><p align="center"><em>Image 18</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2FANSN2001_result.jpg&q=75" alt="Image 19"></div><p align="center"><em>Image 19</em></p>
 
@@ -638,7 +638,7 @@ Wednesday, 16 December 2026
 
 2026 十二月 15, 22:00
 
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1797361826_50162_big.jpg?w=1200&ssl=1&quality=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797361826_50162_big.jpg&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
 
 白通社戈梅利区 12 月 15 日电 白通社报道.来自卡累利阿的俄罗斯军人弗拉基米尔参加了 12 月 15 日至 16 日在戈梅利州举行的俄乌大规模交换。他同记者交谈时坦言，踏上白俄罗斯土地时，以及明白家里有什么喜事等着自己时，他都感到了幸福的时刻。
 
@@ -648,7 +648,7 @@ Wednesday, 16 December 2026
 
 隔了很久的第一次通话让这名男子动了情：“你好，我亲爱的妻子。我已经在白俄罗斯了。一切都好，活着，身体也好，很快就到家了。我很爱你们。替我亲亲妈妈，也亲亲女儿。孙子出生了吗？还没有？那我能赶上他出生。”
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/Screenshot_3_result.png?w=1200&ssl=1&quality=75" alt="Image 15"></div><p align="center"><em>Image 15</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FScreenshot_3_result.png&q=75" alt="Image 15"></div><p align="center"><em>Image 15</em></p>
 
 能见到孙子、见到所有亲人，对他来说就是真正的幸福。弗拉基米尔强调：“所以今天这一天，简直是双份的礼物。说实话，心情太复杂了。”
 
@@ -658,19 +658,19 @@ Wednesday, 16 December 2026
 
 白俄罗斯始终坚持和平立场，奉行和平政策，开辟人道通道，积极参与谈判进程，协助家庭团聚、战俘交换、阵亡军人遗体交换等事务。白俄罗斯已举办约 80 场交换行动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FANSN2011_result.jpg&q=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
+<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/ANSN2011_result.jpg?w=1200&ssl=1&quality=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/ANSN1905_result.jpg?w=1200&ssl=1&quality=75" alt="Image 17"></div><p align="center"><em>Image 17</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FANSN1905_result.jpg&q=75" alt="Image 17"></div><p align="center"><em>Image 17</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/naznachenija/ANSN2001_result.jpg?w=1200&ssl=1&quality=75" alt="Image 18"></div><p align="center"><em>Image 18</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2FANSN2001_result.jpg&q=75" alt="Image 18"></div><p align="center"><em>Image 18</em></p>
 
 <div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/ANSN1846_result.jpg?w=1200&ssl=1&quality=75" alt="Image 19"></div><p align="center"><em>Image 19</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FMVAS4469_result_result.jpg&q=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
+<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/MVAS4469_result_result.jpg?w=1200&ssl=1&quality=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/MVAS4535_result_result.jpg?w=1200&ssl=1&quality=75" alt="Image 21"></div><p align="center"><em>Image 21</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FMVAS4535_result_result.jpg&q=75" alt="Image 21"></div><p align="center"><em>Image 21</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2FMVAS4550_result.jpg&q=75" alt="Image 22"></div><p align="center"><em>Image 22</em></p>
+<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/naznachenija/MVAS4550_result.jpg?w=1200&ssl=1&quality=75" alt="Image 22"></div><p align="center"><em>Image 22</em></p>
 
 订阅我们：
 
@@ -850,7 +850,7 @@ Tuesday, 15 December 2026
 
 2026 十二月 15, 21:10
 
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1797358528_50160_big.jpg?w=1200&ssl=1&quality=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1797358528_50160_big.jpg&q=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
 
 白通社明斯克 12 月 15 日电 白通社从国家出口支持中心新闻处报道。一个规模庞大的沙特阿拉伯商界代表团将于 12 月 21 日至 23 日访问白俄罗斯。他们将参加白俄罗斯 — 沙特商业论坛，同相关部门代表会面，并了解白俄罗斯企业的潜力。
 
@@ -962,7 +962,7 @@ Wednesday, 16 December 2026
 
 白俄罗斯始终坚持和平立场，奉行和平政策，开辟人道通道，积极参与谈判进程，协助家庭团聚、战俘交换、阵亡军人遗体交换等事务。白俄罗斯已举办约 80 场交换行动。
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/ANSN1905_result.jpg?w=1200&ssl=1&quality=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FANSN1905_result.jpg&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2FANSN2001_result.jpg&q=75" alt="Image 15"></div><p align="center"><em>Image 15</em></p>
 
@@ -1050,7 +1050,7 @@ Tuesday, 15 December 2026
 
 2026 十二月 15, 19:55
 
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1797354720_50158_big.jpg?w=1200&ssl=1&quality=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797354720_50158_big.jpg&q=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
 
 白通社莫斯科 12 月 15 日电 白通社从使馆新闻处报道。白俄罗斯驻俄罗斯大使尤里・谢利韦尔斯托夫在莫斯科会见克拉斯诺亚尔斯克边疆区州长米哈伊尔・科秋科夫。
 
@@ -1154,13 +1154,13 @@ Tuesday, 15 December 2026
 
 <div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/ANSN2011_result.jpg?w=1200&ssl=1&quality=75" alt="Image 15"></div><p align="center"><em>Image 15</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/ANSN1905_result.jpg?w=1200&ssl=1&quality=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FANSN1905_result.jpg&q=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
 
 <div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/ANSN1846_result.jpg?w=1200&ssl=1&quality=75" alt="Image 17"></div><p align="center"><em>Image 17</em></p>
 
 <div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/MVAS4469_result_result.jpg?w=1200&ssl=1&quality=75" alt="Image 18"></div><p align="center"><em>Image 18</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/MVAS4535_result_result.jpg?w=1200&ssl=1&quality=75" alt="Image 19"></div><p align="center"><em>Image 19</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FMVAS4535_result_result.jpg&q=75" alt="Image 19"></div><p align="center"><em>Image 19</em></p>
 
 <div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/naznachenija/MVAS4550_result.jpg?w=1200&ssl=1&quality=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
 
@@ -1242,7 +1242,7 @@ Tuesday, 15 December 2026
 
 2026 十二月 15, 19:34
 
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1797352549_50156_big.jpg?w=1200&ssl=1&quality=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797352549_50156_big.jpg&q=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
 
 白通社明斯克 12 月 15 日电 白通社从白俄罗斯外交部报道。12 月 15 日，白俄罗斯外交部与俄罗斯外交部就外交政策新闻宣介和媒体工作在新闻司副司长级别举行新一轮磋商。
 
@@ -1334,7 +1334,7 @@ Wednesday, 16 December 2026
 
 2026 十二月 15, 19:19
 
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1797364268_50164_big.jpg?w=1200&ssl=1&quality=75" alt="Image 6"></div><p align="center"><em>Image 6</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797364268_50164_big.jpg&q=75" alt="Image 6"></div><p align="center"><em>Image 6</em></p>
 
 白通社戈梅利 12 月 15 日电 白通社报道。俄乌两国人权专员在新古塔举行了谈判。俄罗斯联邦人权事务专员亚娜・兰特拉托娃向记者介绍了细节。
 
@@ -1432,7 +1432,7 @@ Wednesday, 16 December 2026
 
 2026 十二月 15, 19:00
 
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1797362625_50163_big.jpg?w=1200&ssl=1&quality=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797362625_50163_big.jpg&q=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
 
 白通社明斯克 12 月 15 日电 白通社报道。苏联解体后，后苏联空间出现的一切负面现象，都是背叛政策的直接后果。历史学家叶夫根尼・斯皮岑在白通社 “主题” 栏目中表达了这一看法。
 
@@ -1452,77 +1452,77 @@ Wednesday, 16 December 2026
 
 *2026-12-15 18:43*
 
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1797349591_50155_big.jpg?w=1200&ssl=1&quality=75" alt="Image 1"></div><p align="center"><em>Image 1</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797349591_50155_big.jpg&q=75" alt="Image 1"></div><p align="center"><em>Image 1</em></p>
 
 白通社戈梅利 12 月 15 日电 白通社报道。参加大规模交换首日活动的俄乌双方人员都对白俄罗斯表示感谢。
 
 据悉，交换于 12 月 15 日至 16 日在白俄罗斯总统亚历山大・卢卡申科的关照下进行，白方承担了各项必要事务的组织工作。整条后勤链条已经打通：从飞机在戈梅利机场降落，到大巴车队沿路线驶往 "新古塔" 口岸，交换手续就在那里直接办理。
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/MVAS3295_rezultat3295.jpg?w=1200&ssl=1&quality=75" alt="Image 2"></div><p align="center"><em>Image 2</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FMVAS3295_rezultat3295.jpg&q=75" alt="Image 2"></div><p align="center"><em>Image 2</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/ANSK0277_rezultat0277.jpg?w=1200&ssl=1&quality=75" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FANSK0277_rezultat0277.jpg&q=75" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/ANSK0260_rezultat0260.jpg?w=1200&ssl=1&quality=75" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FANSK0260_rezultat0260.jpg&q=75" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/MVAS3044_result.jpg?w=1200&ssl=1&quality=75" alt="Image 5"></div><p align="center"><em>Image 5</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FMVAS3044_result.jpg&q=75" alt="Image 5"></div><p align="center"><em>Image 5</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/ANSN0767_rezultat0767.jpg?w=1200&ssl=1&quality=75" alt="Image 6"></div><p align="center"><em>Image 6</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FANSN0767_rezultat0767.jpg&q=75" alt="Image 6"></div><p align="center"><em>Image 6</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/MVAS3403_rezultat3403.jpg?w=1200&ssl=1&quality=75" alt="Image 7"></div><p align="center"><em>Image 7</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FMVAS3403_rezultat3403.jpg&q=75" alt="Image 7"></div><p align="center"><em>Image 7</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/MVAS3270_rezultat3270.jpg?w=1200&ssl=1&quality=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FMVAS3270_rezultat3270.jpg&q=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/ANSK0132_rezultat0132.jpg?w=1200&ssl=1&quality=75" alt="Image 9"></div><p align="center"><em>Image 9</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FANSK0132_rezultat0132.jpg&q=75" alt="Image 9"></div><p align="center"><em>Image 9</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/ANSN0842_rezultat0842-1.jpg?w=1200&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FANSN0842_rezultat0842-1.jpg&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/ANSN0872_rezultat0872.jpg?w=1200&ssl=1&quality=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FANSN0872_rezultat0872.jpg&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/ANSN0930_rezultat0930.jpg?w=1200&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FANSN0930_rezultat0930.jpg&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/ANSN0904_rezultat0904.jpg?w=1200&ssl=1&quality=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FANSN0904_rezultat0904.jpg&q=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/ANSN1056_rezultat1056.jpg?w=1200&ssl=1&quality=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FANSN1056_rezultat1056.jpg&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/ANSN1281_rezultat1281_rezultat1281.jpg?w=1200&ssl=1&quality=75" alt="Image 15"></div><p align="center"><em>Image 15</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FANSN1281_rezultat1281_rezultat1281.jpg&q=75" alt="Image 15"></div><p align="center"><em>Image 15</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/MVAS3662_rezultat3662-1.jpg?w=1200&ssl=1&quality=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FMVAS3662_rezultat3662-1.jpg&q=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/ANSN1326_rezultat1326_rezultat1326.jpg?w=1200&ssl=1&quality=75" alt="Image 17"></div><p align="center"><em>Image 17</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FANSN1326_rezultat1326_rezultat1326.jpg&q=75" alt="Image 17"></div><p align="center"><em>Image 17</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/ANSK0463_rezultat0463.jpg?w=1200&ssl=1&quality=75" alt="Image 18"></div><p align="center"><em>Image 18</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FANSK0463_rezultat0463.jpg&q=75" alt="Image 18"></div><p align="center"><em>Image 18</em></p>
 
 除交通和护送外，双方人员都安排了热饭，并在必要时提供医疗救助。
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/ANSN1174_rezultat1174_rezultat1174.jpg?w=1200&ssl=1&quality=75" alt="Image 19"></div><p align="center"><em>Image 19</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FANSN1174_rezultat1174_rezultat1174.jpg&q=75" alt="Image 19"></div><p align="center"><em>Image 19</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/MVAS3492_rezultat3492.jpg?w=1200&ssl=1&quality=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FMVAS3492_rezultat3492.jpg&q=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/MVAS3509_rezultat3509.jpg?w=1200&ssl=1&quality=75" alt="Image 21"></div><p align="center"><em>Image 21</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FMVAS3509_rezultat3509.jpg&q=75" alt="Image 21"></div><p align="center"><em>Image 21</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/MVAS3544_rezultat3544.jpg?w=1200&ssl=1&quality=75" alt="Image 22"></div><p align="center"><em>Image 22</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FMVAS3544_rezultat3544.jpg&q=75" alt="Image 22"></div><p align="center"><em>Image 22</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/MVAS3522_rezultat3522.jpg?w=1200&ssl=1&quality=75" alt="Image 23"></div><p align="center"><em>Image 23</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FMVAS3522_rezultat3522.jpg&q=75" alt="Image 23"></div><p align="center"><em>Image 23</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/MVAS3528_rezultat3528.jpg?w=1200&ssl=1&quality=75" alt="Image 24"></div><p align="center"><em>Image 24</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FMVAS3528_rezultat3528.jpg&q=75" alt="Image 24"></div><p align="center"><em>Image 24</em></p>
 
 <div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/ANSN1294_rezultat1294_rezultat1294.jpg?w=1200&ssl=1&quality=75" alt="Image 25"></div><p align="center"><em>Image 25</em></p>
 
 <div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/ANSK0502_rezultat0502-1.jpg?w=1200&ssl=1&quality=75" alt="Image 26"></div><p align="center"><em>Image 26</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/ANSK0585_rezultat0585.jpg?w=1200&ssl=1&quality=75" alt="Image 27"></div><p align="center"><em>Image 27</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FANSK0585_rezultat0585.jpg&q=75" alt="Image 27"></div><p align="center"><em>Image 27</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/ANSN1405_rezultat1405-1.jpg?w=1200&ssl=1&quality=75" alt="Image 28"></div><p align="center"><em>Image 28</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FANSN1405_rezultat1405-1.jpg&q=75" alt="Image 28"></div><p align="center"><em>Image 28</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/MVAS3771_rezultat3771.jpg?w=1200&ssl=1&quality=75" alt="Image 29"></div><p align="center"><em>Image 29</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FMVAS3771_rezultat3771.jpg&q=75" alt="Image 29"></div><p align="center"><em>Image 29</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/MVAS3780_rezultat3780.jpg?w=1200&ssl=1&quality=75" alt="Image 30"></div><p align="center"><em>Image 30</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FMVAS3780_rezultat3780.jpg&q=75" alt="Image 30"></div><p align="center"><em>Image 30</em></p>
 
 俄罗斯人权事务专员亚娜・兰特拉托娃、乌克兰最高拉达人权事务专员德米特罗・卢比涅茨分别率代表团在白俄罗斯开展工作。代表院劳动和社会问题常设委员会主席伊琳娜・科斯捷维奇也参加了交换工作。
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/ANSN1516_rezultat1516.jpg?w=1200&ssl=1&quality=75" alt="Image 31"></div><p align="center"><em>Image 31</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FANSN1516_rezultat1516.jpg&q=75" alt="Image 31"></div><p align="center"><em>Image 31</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/MVAS3912_rezultat3912.jpg?w=1200&ssl=1&quality=75" alt="Image 32"></div><p align="center"><em>Image 32</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FMVAS3912_rezultat3912.jpg&q=75" alt="Image 32"></div><p align="center"><em>Image 32</em></p>
 
 白俄罗斯始终坚持和平立场，奉行和平政策，开辟人道通道，协助家庭团聚、战俘交换、阵亡军人遗体交换等事务。白俄罗斯已举办约 80 场交换行动。
 
@@ -1706,7 +1706,7 @@ Tuesday, 15 December 2026
 
 2026 十二月 15, 18:20
 
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000019_1797348937_50153_big.png?w=1200&ssl=1&quality=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797348937_50153_big.png&q=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
 
 白通社明斯克 12 月 15 日电 白通社从白俄罗斯领导人新闻处报道。白俄罗斯总统亚历山大・卢卡申科 12 月 15 日签署第 434 号《关于修改白俄罗斯共和国总统有关过境问题的总统令》总统令。
 
@@ -1796,7 +1796,7 @@ Tuesday, 15 December 2026
 
 2026 十二月 15, 18:16
 
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1797358661_50152_big.jpg?w=1200&ssl=1&quality=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1797358661_50152_big.jpg&q=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
 
 白通社明斯克 12 月 15 日电 白通社从农业和食品部新闻处报道。白俄罗斯农业和食品部副部长兼兽医和食品监督司司长伊万・斯米利金同纳米比亚共和国驻白俄罗斯特命全权大使莫妮卡・恩迪利阿维凯・纳尚迪举行首次工作会谈。双方商定就合作备忘录开展密切协作，该备忘录将成为扩大两国合作联系的法律基础。
 
@@ -1890,7 +1890,7 @@ Tuesday, 15 December 2026
 
 这位人权专员还同战俘进行了交谈。她感谢道："当告诉他们马上就能回家时，能看到他们眼里的笑意，这非常重要。谢谢。"
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/ANSN1744_result.jpg?w=1200&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FANSN1744_result.jpg&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
 亚娜・兰特拉托娃还感谢白方协助在奥列什基组织人道进程。
 
@@ -1899,6 +1899,302 @@ Tuesday, 15 December 2026
 订阅我们：
 
 很想再见到亲人：一名俄罗斯军人讲述是什么支撑他熬过被俘的日子
+
+
+---
+### 白俄罗斯亮相伊斯坦布尔国际食品与技术展览会
+
+*2026-12-15 17:30*
+
+Tuesday, 15 December 2026
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75" alt="Image 8: Flag"></div><p align="center"><em>Image 8: Flag</em></p>
+
+菜单
+
+显示更多
+
+22:54 库什纳和威特科夫将前往白俄罗斯观察战俘交换 政治
+
+22:00 能赶得上孙子出生，这是福气：一名俄罗斯军人谈交换后的最初感受 政治
+
+21:31 你们这儿真有人情味儿，真温暖。谢谢你，白俄罗斯！：一名俄罗斯军人谈白俄罗斯人的好客 政治
+
+21:10 沙特阿拉伯商界代表团将于 12 月 21 日至 23 日访问白俄罗斯 科技/经济
+
+20:28 白俄罗斯人这样关照，让人心里舒坦：一名交换人员感念邻国的细心 政治
+
+19:55 克拉斯诺亚尔斯克边疆区对白俄罗斯的客车、自卸车、农机、装载机和电梯感兴趣 政治
+
+19:54 很想再见到亲人：一名俄罗斯军人讲述是什么支撑他熬过被俘的日子 政治
+
+19:34 白俄罗斯与俄罗斯在明斯克举行外交部间磋商，讨论外交政策新闻宣介 政治
+
+19:19 俄乌人权专员在新古塔举行谈判，兰特拉托娃介绍细节 政治
+
+19:00 背叛政策的直接后果：历史学家谈苏联解体 社会/体育
+
+18:43 白俄罗斯完成俄乌大规模战俘交换首日工作 政治
+
+18:42 科西涅茨：全白俄罗斯人民大会本次会议一切准备就绪 社会/体育
+
+18:20 白俄罗斯签署总统令改善铁路货物过境条件 总统
+
+18:16 白俄罗斯与纳米比亚将发展农业合作 科技/经济
+
+18:04 谈判进程的形式非常得当：兰特拉托娃感谢白俄罗斯同行 政治
+
+17:51 白俄罗斯完成俄乌大规模战俘交换首日工作 社会/体育
+
+17:30 白俄罗斯亮相伊斯坦布尔国际食品与技术展览会 科技/经济
+
+17:06 兰特拉托娃介绍详情：俄乌人权专员在新古塔举行谈判 政治
+
+17:00 白俄罗斯林业、木材加工和纸浆造纸工业生产贸易集团新任董事长：需要打造高附加值产品 科技/经济
+
+16:35 十个月白俄罗斯对库尔斯克州食品出口增长两倍 科技/经济
+
+16:14 载有俄罗斯和乌克兰战俘的巴士抵达新古塔进行交换 政治
+
+16:00 兰特拉托娃感谢白俄罗斯协助人道任务 政治
+
+15:30 这并非偶然：卢卡申科解释为何任命军人出任白俄罗斯驻朝鲜大使 总统
+
+15:18 数着钟点盼与亲人相见：在白俄罗斯参加交换的乌克兰军人讲述期盼 政治
+
+14:51 好久没吃那么好吃的巧克力，挺想念这味道：乌克兰战俘称赞白俄罗斯巧克力 政治
+
+14:37 乌克兰军人感谢白俄罗斯：“井然有序且大规模的人道主义交换” 政治
+
+14:22“感谢白俄罗斯女医护人员的帮助”一名乌克兰战俘真诚地感谢戈梅利的医生。 政治
+
+14:20“愿上帝赐予我们和平！”乌克兰军人在交流期间分享内心感受 政治
+
+14:17 乌克兰战俘在白俄罗斯交换战俘期间给家里打电话：“喂！妈妈，你的儿子回来了。” 政治
+
+14:11 谢尔盖延科：加强技术主权是战略问题，谈电动交通领域发展 科技/经济
+
+2026 十二月 15, 17:30
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1797343088_50148_big.jpg?w=1200&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+
+白通社明斯克12月15日电 白俄罗斯“自然之味”展区正在伊斯坦布尔举行的第34届伊斯坦布尔世界食品展上展出。白俄罗斯工商会新闻处向白通社透露了这一消息。
+
+主办方指出，“伊斯坦布尔是拓展出口、推广白俄罗斯食品、建立商业伙伴关系以及与主要零售商和区域采购商代表开展贸易和经济联系的重要枢纽。”
+
+“自然之味”展区汇集了众多知名的白俄罗斯企业，充分考虑了市场需求和当前趋势。例如，东欧最大的食品生产商之一Santa Bremor展示了一系列冷藏产品：鲱鱼、涂抹酱、鱼糜和海藻沙拉。
+
+<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/2_2_rezultat2.jpg?w=1200&ssl=1&quality=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+
+普里米尔克是一家生产高品质乳清基产品和配料的制造商，产品应用广泛。此次展会，普里米尔克展出了软质奶酪、脱盐乳清粉和乳清脂肪浓缩物。
+
+斯卢茨克奶酪厂展示了半硬质和硬质奶酪、奶粉制品和黄油。此外，该厂还推出了新品，包括灵感源自迪拜巧克力的开心果夹心釉面凝乳奶酪条，以及20克装的全脂奶粉条。
+
+在伊斯坦布尔世界食品展期间，主办方为白俄罗斯参展商举办了B2B洽谈会。白俄罗斯驻土耳其大使阿纳托利·格拉兹、白俄罗斯驻伊斯坦布尔总领事叶夫根尼娅·博尔特克维奇以及当地企业和外国合作伙伴的代表出席了洽谈会。莫吉廖夫州代表团在正式访问期间参观了展会及相关活动，并与土耳其商界人士进行了会晤。
+
+<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/4_4_rezultat4-1.jpg?w=1200&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+
+伊斯坦布尔世界食品展是2027年迪拜海湾食品展的联络平台。白俄罗斯国际展览公司 目前正致力于为即将在阿联酋举办的展会招募一批白俄罗斯参展商。
+
+12 月 15 日至 18 日，伊斯坦布尔将迎来第 34 届国际食品展，届时将有来自 150 多个国家和地区的全球顶尖买家和食品行业领袖齐聚一堂。已有超过 15,000 名零售连锁企业和公司的代表注册参展，预计将有 75,000 名观众到场。
+
+订阅我们：
+
+
+---
+### 兰特拉托娃介绍详情：俄乌人权专员在新古塔举行谈判
+
+*2026-12-15 17:06*
+
+Tuesday, 15 December 2026
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75" alt="Image 7: Flag"></div><p align="center"><em>Image 7: Flag</em></p>
+
+菜单
+
+显示更多
+
+21:10 沙特阿拉伯商界代表团将于 12 月 21 日至 23 日访问白俄罗斯 科技/经济
+
+20:28 白俄罗斯人这样关照，让人心里舒坦：一名交换人员感念邻国的细心 政治
+
+19:55 克拉斯诺亚尔斯克边疆区对白俄罗斯的客车、自卸车、农机、装载机和电梯感兴趣 政治
+
+19:54 很想再见到亲人：一名俄罗斯军人讲述是什么支撑他熬过被俘的日子 政治
+
+19:34 白俄罗斯与俄罗斯在明斯克举行外交部间磋商，讨论外交政策新闻宣介 政治
+
+18:43 白俄罗斯完成俄乌大规模战俘交换首日工作 政治
+
+18:42 科西涅茨：全白俄罗斯人民大会本次会议一切准备就绪 社会/体育
+
+18:20 白俄罗斯签署总统令改善铁路货物过境条件 总统
+
+18:16 白俄罗斯与纳米比亚将发展农业合作 科技/经济
+
+18:04 谈判进程的形式非常得当：兰特拉托娃感谢白俄罗斯同行 政治
+
+17:51 白俄罗斯完成俄乌大规模战俘交换首日工作 社会/体育
+
+17:30 白俄罗斯亮相伊斯坦布尔国际食品与技术展览会 科技/经济
+
+17:06 兰特拉托娃介绍详情：俄乌人权专员在新古塔举行谈判 政治
+
+17:00 白俄罗斯林业、木材加工和纸浆造纸工业生产贸易集团新任董事长：需要打造高附加值产品 科技/经济
+
+16:35 十个月白俄罗斯对库尔斯克州食品出口增长两倍 科技/经济
+
+16:14 载有俄罗斯和乌克兰战俘的巴士抵达新古塔进行交换 政治
+
+16:00 兰特拉托娃感谢白俄罗斯协助人道任务 政治
+
+15:30 这并非偶然：卢卡申科解释为何任命军人出任白俄罗斯驻朝鲜大使 总统
+
+15:18 数着钟点盼与亲人相见：在白俄罗斯参加交换的乌克兰军人讲述期盼 政治
+
+14:51 好久没吃那么好吃的巧克力，挺想念这味道：乌克兰战俘称赞白俄罗斯巧克力 政治
+
+14:37 乌克兰军人感谢白俄罗斯：“井然有序且大规模的人道主义交换” 政治
+
+14:22“感谢白俄罗斯女医护人员的帮助”一名乌克兰战俘真诚地感谢戈梅利的医生。 政治
+
+14:20“愿上帝赐予我们和平！”乌克兰军人在交流期间分享内心感受 政治
+
+14:17 乌克兰战俘在白俄罗斯交换战俘期间给家里打电话：“喂！妈妈，你的儿子回来了。” 政治
+
+14:11 谢尔盖延科：加强技术主权是战略问题，谈电动交通领域发展 科技/经济
+
+13:55 乌克兰获释军人感谢白俄罗斯：“国家为交换提供了全方位保障” 政治
+
+13:45 卢卡申科指示总统事务管理局：布拉斯拉夫区旅游基础设施须加快建设 总统
+
+13:38 载有乌克兰战俘的车队从戈梅利机场驶往边境地区 政治
+
+13:23 克鲁托伊披露卢卡申科在全白俄罗斯人民大会上的咨文内容有哪些？ 社会/体育
+
+13:05 卢卡申科要求新任“白俄林纸工业”负责人把木材深加工列为重点督办事项 总统
+
+2026 十二月 15, 17:06
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797358413_50149_big.jpg&q=75" alt="Image 9"></div><p align="center"><em>Image 9</em></p>
+
+白通社戈梅利12月15日电 白通社记者报道，俄罗斯和乌克兰人权专员在新古塔举行谈判。俄罗斯联邦人权专员扬娜·兰特拉托娃向记者介绍了详情。
+
+“谈判进程正以非常恰当的方式进行。”兰特拉托娃对她的白俄罗斯同事表示感谢
+
+大规模交换俄罗斯和乌克兰战俘的第一天在“新古塔”检查站结束。
+
+扬娜·兰特拉托娃说：“今天开始了战俘交换进程，这归功于我们谈判小组达成的协议。交换将持续两天。我们总共交换了多少人，明天才能确切知道。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FANSK0984_1.JPG&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+
+白方承担了必要问题的组织工作。从戈梅利机场飞机降落地点到车队直接前往“新古塔”检查站进行交换程序，整个物流链条已经建立。还安排了热食，必要时提供医疗救助。
+
+此外，在白俄罗斯土地上，扬娜·兰特拉托娃与乌克兰最高拉达人权专员德米特里·卢比涅茨举行了谈判。她分享说：“我们讨论了当前工作的所有问题：核实失踪人员名单、共同探视战俘等问题。”
+
+这位人权专员强调：“此外，我和德米特里·瓦列里耶维奇现在正在筹备一场献给新年的大型活动。我们将向关押在俄罗斯联邦和乌克兰境内的所有战俘转交装有保暖衣物和食品的特别包裹。我们还转交亲属的信件。今天我们交换了名单和另一套文件。”
+
+扬娜·兰特拉托娃还介绍了所开展工作的其他方面。她强调：“由于俄罗斯和乌克兰之间没有任何关系，文件方面经常出现问题，例如一名战士牺牲了，而他的父母可能曾经生活在另一个国家。如果没有数据、档案证明、养老金文件，人们就会遇到困难。我们开通了统一沟通渠道，通过它互相转交此类文件。我已经转交了约124套文件。我们看到这项工作富有成效，人们的兴趣和诉求不断增加。因此所有这些问题都很重要，包括人道方面、向需要者转交人道主义援助。”
+
+白俄罗斯一贯秉持和平立场，展示维和政策，组织人道主义路线，协助家庭团聚、交换战俘和阵亡军人遗体。白俄罗斯已进行约80次交换行动。
+
+订阅我们：
+
+很想再见到亲人：一名俄罗斯军人讲述是什么支撑他熬过被俘的日子
+
+
+---
+### 白俄罗斯林业、木材加工和纸浆造纸工业生产贸易集团新任董事长：需要打造高附加值产品
+
+*2026-12-15 17:00*
+
+Tuesday, 15 December 2026
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75" alt="Image 8: Flag"></div><p align="center"><em>Image 8: Flag</em></p>
+
+菜单
+
+显示更多
+
+22:54 库什纳和威特科夫将前往白俄罗斯观察战俘交换 政治
+
+22:00 能赶得上孙子出生，这是福气：一名俄罗斯军人谈交换后的最初感受 政治
+
+21:31 你们这儿真有人情味儿，真温暖。谢谢你，白俄罗斯！：一名俄罗斯军人谈白俄罗斯人的好客 政治
+
+21:10 沙特阿拉伯商界代表团将于 12 月 21 日至 23 日访问白俄罗斯 科技/经济
+
+20:28 白俄罗斯人这样关照，让人心里舒坦：一名交换人员感念邻国的细心 政治
+
+19:55 克拉斯诺亚尔斯克边疆区对白俄罗斯的客车、自卸车、农机、装载机和电梯感兴趣 政治
+
+19:54 很想再见到亲人：一名俄罗斯军人讲述是什么支撑他熬过被俘的日子 政治
+
+19:34 白俄罗斯与俄罗斯在明斯克举行外交部间磋商，讨论外交政策新闻宣介 政治
+
+19:19 俄乌人权专员在新古塔举行谈判，兰特拉托娃介绍细节 政治
+
+19:00 背叛政策的直接后果：历史学家谈苏联解体 社会/体育
+
+18:43 白俄罗斯完成俄乌大规模战俘交换首日工作 政治
+
+18:42 科西涅茨：全白俄罗斯人民大会本次会议一切准备就绪 社会/体育
+
+18:20 白俄罗斯签署总统令改善铁路货物过境条件 总统
+
+18:16 白俄罗斯与纳米比亚将发展农业合作 科技/经济
+
+18:04 谈判进程的形式非常得当：兰特拉托娃感谢白俄罗斯同行 政治
+
+17:51 白俄罗斯完成俄乌大规模战俘交换首日工作 社会/体育
+
+17:30 白俄罗斯亮相伊斯坦布尔国际食品与技术展览会 科技/经济
+
+17:06 兰特拉托娃介绍详情：俄乌人权专员在新古塔举行谈判 政治
+
+17:00 白俄罗斯林业、木材加工和纸浆造纸工业生产贸易集团新任董事长：需要打造高附加值产品 科技/经济
+
+16:35 十个月白俄罗斯对库尔斯克州食品出口增长两倍 科技/经济
+
+16:14 载有俄罗斯和乌克兰战俘的巴士抵达新古塔进行交换 政治
+
+16:00 兰特拉托娃感谢白俄罗斯协助人道任务 政治
+
+15:30 这并非偶然：卢卡申科解释为何任命军人出任白俄罗斯驻朝鲜大使 总统
+
+15:18 数着钟点盼与亲人相见：在白俄罗斯参加交换的乌克兰军人讲述期盼 政治
+
+14:51 好久没吃那么好吃的巧克力，挺想念这味道：乌克兰战俘称赞白俄罗斯巧克力 政治
+
+14:37 乌克兰军人感谢白俄罗斯：“井然有序且大规模的人道主义交换” 政治
+
+14:22“感谢白俄罗斯女医护人员的帮助”一名乌克兰战俘真诚地感谢戈梅利的医生。 政治
+
+14:20“愿上帝赐予我们和平！”乌克兰军人在交流期间分享内心感受 政治
+
+14:17 乌克兰战俘在白俄罗斯交换战俘期间给家里打电话：“喂！妈妈，你的儿子回来了。” 政治
+
+14:11 谢尔盖延科：加强技术主权是战略问题，谈电动交通领域发展 科技/经济
+
+2026 十二月 15, 17:00
+
+<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1797342260_50147_big.jpg?w=1200&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+
+白通社明斯克12月15日电 白通社报道，瓦迪姆·肖洛尼克向记者介绍了该集团改进运营的计划。此前，国家元首已批准他出任白俄罗斯林业、木材加工和纸浆造纸工业生产贸易集团董事长。
+
+“总统说，资源必须谨慎管理，工作中不能有任何疏忽，”瓦迪姆·肖洛尼克指出。“首先，必须研究产品成本，以及它们在国内外市场上的竞争力。”
+
+<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/naznachenija/0914_result.jpg?w=1200&ssl=1&quality=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+
+他还谈到了先进木材加工技术的必要性，这一点也得到了国家元首的强调。瓦迪姆·肖洛尼克强调说：“纤维素是一种原材料。我们需要的是高附加值的高质量纸张，”
+
+其他领域包括家具和建筑材料生产。他补充道：“这在任何公寓、任何住宅中都始终有需求，”
+
+<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/naznachenija/GOR_5370_result-1-2.jpg?w=1200&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+
+谈到在制裁下开展工作，瓦迪姆·肖洛尼克指出，贝勒斯布姆普罗姆公司专注于近邻和远邻国家，包括总统在最近一次重要商务访问期间访问过的国家。
+
+订阅我们：
 
 
 ---
@@ -1996,6 +2292,114 @@ Tuesday, 15 December 2026
 
 
 ---
+### 载有俄罗斯和乌克兰战俘的巴士抵达新古塔进行交换
+
+*2026-12-15 16:14*
+
+Tuesday, 15 December 2026
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75" alt="Image 12: Flag"></div><p align="center"><em>Image 12: Flag</em></p>
+
+菜单
+
+显示更多
+
+21:10 沙特阿拉伯商界代表团将于 12 月 21 日至 23 日访问白俄罗斯 科技/经济
+
+20:28 白俄罗斯人这样关照，让人心里舒坦：一名交换人员感念邻国的细心 政治
+
+19:55 克拉斯诺亚尔斯克边疆区对白俄罗斯的客车、自卸车、农机、装载机和电梯感兴趣 政治
+
+19:54 很想再见到亲人：一名俄罗斯军人讲述是什么支撑他熬过被俘的日子 政治
+
+19:34 白俄罗斯与俄罗斯在明斯克举行外交部间磋商，讨论外交政策新闻宣介 政治
+
+18:43 白俄罗斯完成俄乌大规模战俘交换首日工作 政治
+
+18:42 科西涅茨：全白俄罗斯人民大会本次会议一切准备就绪 社会/体育
+
+18:20 白俄罗斯签署总统令改善铁路货物过境条件 总统
+
+18:16 白俄罗斯与纳米比亚将发展农业合作 科技/经济
+
+18:04 谈判进程的形式非常得当：兰特拉托娃感谢白俄罗斯同行 政治
+
+17:51 白俄罗斯完成俄乌大规模战俘交换首日工作 社会/体育
+
+17:30 白俄罗斯亮相伊斯坦布尔国际食品与技术展览会 科技/经济
+
+17:06 兰特拉托娃介绍详情：俄乌人权专员在新古塔举行谈判 政治
+
+17:00 白俄罗斯林业、木材加工和纸浆造纸工业生产贸易集团新任董事长：需要打造高附加值产品 科技/经济
+
+16:35 十个月白俄罗斯对库尔斯克州食品出口增长两倍 科技/经济
+
+16:14 载有俄罗斯和乌克兰战俘的巴士抵达新古塔进行交换 政治
+
+16:00 兰特拉托娃感谢白俄罗斯协助人道任务 政治
+
+15:30 这并非偶然：卢卡申科解释为何任命军人出任白俄罗斯驻朝鲜大使 总统
+
+15:18 数着钟点盼与亲人相见：在白俄罗斯参加交换的乌克兰军人讲述期盼 政治
+
+14:51 好久没吃那么好吃的巧克力，挺想念这味道：乌克兰战俘称赞白俄罗斯巧克力 政治
+
+14:37 乌克兰军人感谢白俄罗斯：“井然有序且大规模的人道主义交换” 政治
+
+14:22“感谢白俄罗斯女医护人员的帮助”一名乌克兰战俘真诚地感谢戈梅利的医生。 政治
+
+14:20“愿上帝赐予我们和平！”乌克兰军人在交流期间分享内心感受 政治
+
+14:17 乌克兰战俘在白俄罗斯交换战俘期间给家里打电话：“喂！妈妈，你的儿子回来了。” 政治
+
+14:11 谢尔盖延科：加强技术主权是战略问题，谈电动交通领域发展 科技/经济
+
+13:55 乌克兰获释军人感谢白俄罗斯：“国家为交换提供了全方位保障” 政治
+
+13:45 卢卡申科指示总统事务管理局：布拉斯拉夫区旅游基础设施须加快建设 总统
+
+13:38 载有乌克兰战俘的车队从戈梅利机场驶往边境地区 政治
+
+13:23 克鲁托伊披露卢卡申科在全白俄罗斯人民大会上的咨文内容有哪些？ 社会/体育
+
+13:05 卢卡申科要求新任“白俄林纸工业”负责人把木材深加工列为重点督办事项 总统
+
+2026 十二月 15, 16:14
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797342696_50146_big.jpg&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
+
+白通社戈梅利12月15电 白通社报道，载有俄罗斯和乌克兰战俘的巴士抵达戈梅利区新古塔检查站。
+
+据报道，三架载有乌克兰战俘的飞机于中午前后抵达戈梅利机场。一支由11辆巴士和十余辆救护车组成的车队将这些战俘送往新古塔，交换将在那里进行。
+
+<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/ANSK0502_rezultat0502-1.jpg?w=1200&ssl=1&quality=75" alt="Image 15"></div><p align="center"><em>Image 15</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FANSK0585_rezultat0585.jpg&q=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
+
+一支载有俄罗斯战俘的车队也抵达了该检查站。
+
+在白俄罗斯-乌克兰边境，俄罗斯联邦人权事务专员亚娜·兰特拉托娃、乌克兰最高拉达人权事务专员德米特罗·卢比涅茨、乌克兰总统办公厅副主任伊琳娜·韦列舒克以及乌克兰众议院劳动和社会问题常设委员会主席伊琳娜·科斯捷维奇举行了会晤。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FMVAS3771_rezultat3771.jpg&q=75" alt="Image 17"></div><p align="center"><em>Image 17</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FMVAS3780_rezultat3780.jpg&q=75" alt="Image 18"></div><p align="center"><em>Image 18</em></p>
+
+白俄罗斯方面已做好必要安排。从飞机降落在戈梅利机场到直接前往新古塔检查站（交换地点）的巴士车队，整个后勤保障链均已建立。如有需要，还将提供热餐和医疗援助。
+
+“此次交换是双方共同努力的成果。我感谢俄罗斯总统、俄罗斯国防部、所有相关部门、白俄罗斯共和国以及亚历山大·卢卡申科总统的协助，”俄罗斯联邦人权事务专员表示。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FANSN1516_rezultat1516.jpg&q=75" alt="Image 19"></div><p align="center"><em>Image 19</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FMVAS3912_rezultat3912.jpg&q=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
+
+此次交换是在亚历山大·卢卡申科的赞助下进行的。白俄罗斯一贯坚持和平立场，奉行维和政策，组织人道主义援助路线，并为家庭团聚、战俘交换和阵亡军人遗体交换提供援助。白俄罗斯已进行了约80次此类交换。
+
+订阅我们：
+
+很想再见到亲人：一名俄罗斯军人讲述是什么支撑他熬过被俘的日子
+
+
+---
 ### 兰特拉托娃感谢白俄罗斯协助人道任务
 
 *2026-12-15 16:00*
@@ -2070,7 +2474,7 @@ Tuesday, 15 December 2026
 
 2026 十二月 15, 16:00
 
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1797341312_50144_big.jpg?w=1200&ssl=1&quality=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797341312_50144_big.jpg&q=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
 
 白通社明斯克 12 月 15 日电 俄罗斯人权事务专员亚娜・兰特拉托娃表示，她正在白俄罗斯迎接从乌克兰被俘归来的俄罗斯军人。这是她在社交媒体上发布的消息。
 
@@ -2158,7 +2562,7 @@ Tuesday, 15 December 2026
 
 2026 十二月 15, 15:30
 
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000019_1797337919_50142_big.jpg?w=1200&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797337919_50142_big.jpg&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
 白通社明斯克 12 月 15 日电 白通社报道。白俄罗斯总统亚历山大・卢卡申科作出人事决定，任命维塔利・谢斯塔克为白俄罗斯共和国驻朝鲜民主主义人民共和国特命全权大使。国家元首向这位外交官提出了同该国建立良好关系的任务，并指明了白俄罗斯重点关注的领域。
 
@@ -2166,13 +2570,13 @@ Tuesday, 15 December 2026
 
 国家元首说："维塔利・伊万诺维奇，您别以为我们是把您打发到那儿去养老。我是特意吩咐挑选一名军人的。"
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/naznachenija/GOR_3957-kopija-1_result-1.jpg?w=1200&ssl=1&quality=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2FGOR_3957-kopija-1_result-1.jpg&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
 总统强调："我们对朝鲜民主主义人民共和国在军事方面的经验很感兴趣。首先是国防技术，如果他们能与我们分享的话。"
 
 白俄罗斯领导人说："他们在国防建设上取得的成就令人赞叹。也就是说，他们已经取得了非常长足的进展。"
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/naznachenija/GOR_4897_result-1.jpg?w=1200&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2FGOR_4897_result-1.jpg&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 亚历山大・卢卡申科说明，白俄罗斯有意借助朝鲜在蓬勃发展的军事领域的研发成果，推动本国军工综合体发展。
 
@@ -2354,7 +2758,7 @@ Tuesday, 15 December 2026
 
 2026 十二月 15, 14:51
 
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1797337563_50141_big.jpg?w=1200&ssl=1&quality=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797337563_50141_big.jpg&q=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
 
 白通社戈梅利区 12 月 15 日电 白通社报道。乌克兰战俘鲁斯兰在接受白通社记者采访时表示，白俄罗斯的饭菜很好吃，他尤其喜欢巧克力。鲁斯兰参加了 12 月 15 日至 16 日在戈梅利州举行的俄乌大规模战俘交换。
 
@@ -2448,29 +2852,29 @@ Tuesday, 15 December 2026
 
 2026 十二月 14, 14:05
 
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1797244297_50079_big.jpg?w=1200&ssl=1&quality=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1797244297_50079_big.jpg&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
 
 白通社明斯克12月14日电 白通社报道。白俄罗斯与俄罗斯库尔斯克州贸易额进一步增长具备充分理由。俄罗斯该地区州长亚历山大·欣施泰因在与白俄罗斯总统会晤后向记者作出上述表示。
 
 州长表示："我们的贸易额已达到6亿美元。过去四年这一数字增长了好几倍。因此我在总统会晤中（白通社注：在总统会晤中）谈到了前景，作为一个目标，它虽然雄心勃勃，但重要的是为自己设定并为之努力。需要朝着这一指标推进，我们有一切理由这样做。"
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/GOR_9625-kopija_result.jpg?w=1200&ssl=1&quality=75" alt="Image 15"></div><p align="center"><em>Image 15</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FGOR_9625-kopija_result.jpg&q=75" alt="Image 15"></div><p align="center"><em>Image 15</em></p>
 
 他指出，目前白俄罗斯与库尔斯克州在工业协作和农业方面正积极发展互动。库尔斯克州许多商界代表来到白俄罗斯，讨论进一步合作前景。
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/GOR_1270-kopija_result-1.jpg?w=1200&ssl=1&quality=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FGOR_1270-kopija_result-1.jpg&q=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/MGUK2158_result-1.jpg?w=1200&ssl=1&quality=75" alt="Image 17"></div><p align="center"><em>Image 17</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FMGUK2158_result-1.jpg&q=75" alt="Image 17"></div><p align="center"><em>Image 17</em></p>
 
 据亚历山大·欣施泰因介绍，有优先方向，其中之一是建筑领域。他补充说："我们将非常高兴白方扩大在库尔斯克州的参与。我们即将实施恢复被毁边境地区的大规模计划。但除此之外，今天已经有一些设施，我们很高兴在那里看到白俄罗斯朋友和伙伴。"
 
 例如，他提议白方考虑参与在库尔斯克建设新木偶剧院大楼的项目。建设用地已经选定，设计阶段即将开始。这位俄罗斯地区领导人表示："如果白俄罗斯兄弟参与这个项目，那对所有库尔斯克居民来说确实将非常具有标志性和纪念意义。"
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/GOR_3128_result-1.jpg?w=1200&ssl=1&quality=75" alt="Image 18"></div><p align="center"><em>Image 18</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FGOR_3128_result-1.jpg&q=75" alt="Image 18"></div><p align="center"><em>Image 18</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/GOR_3268_result-1-2.jpg?w=1200&ssl=1&quality=75" alt="Image 19"></div><p align="center"><em>Image 19</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FGOR_3268_result-1-2.jpg&q=75" alt="Image 19"></div><p align="center"><em>Image 19</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/MGUK3063-kopija_result.jpg?w=1200&ssl=1&quality=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FMGUK3063-kopija_result.jpg&q=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
 
 该州已通过气化规划，合作伙伴也看到这一领域有很大的合作潜力。
 
@@ -2558,13 +2962,13 @@ Tuesday, 15 December 2026
 
 2026 十二月 14, 14:33
 
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1797246382_50081_big.jpg?w=1200&ssl=1&quality=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1797246382_50081_big.jpg&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
 白通社明斯克12月14日电 白通社报道。白俄罗斯愿充分保障库尔斯克州对客运、市政、农业、应急救援和消防机械的供应。白俄罗斯副总理亚历山大·捷列霍夫在与俄罗斯库尔斯克州州长亚历山大·欣施泰因会晤时作出上述表示。
 
 亚历山大·捷列霍夫表示："库尔斯克州是白俄罗斯最重要的贸易经济伙伴。在我们互动中，特别关注的对象无疑是我分管的建筑领域以及住房和公共事业问题。我们愿继续根据库尔斯克地区的需求建设住房、基础设施和社会设施。我们真诚珍视该地区领导层和居民的高度信任。我们愿继续积极参与落实你们的规划。"
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/NPET8831_rezultat.jpg?w=1200&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FNPET8831_rezultat.jpg&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 同时，不仅项目设计和建筑组织的服务会有需求，白俄罗斯工业产品也会有需求。副总理指出："包括货运机械、专用电梯设备、电气设备。实际上，就是建设住房及任何其他设施所使用的全部产品品类。"
 
@@ -2572,7 +2976,7 @@ Tuesday, 15 December 2026
 
 农工综合体也是同样有前景的方向。亚历山大·捷列霍夫指出："库尔斯克州仍是白俄罗斯的油菜籽关键供应方。此外，2026年白俄罗斯大幅增加了库尔斯克葵花籽油和猪肉的进口量。反过来，白俄罗斯生产商愿满足库尔斯克农民对化肥、杀虫剂和除草剂，以及种子、兽药、饲料、畜牧用预混料等诸多产品的需求。"
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/NPET8711_rezultat.jpg?w=1200&ssl=1&quality=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FNPET8711_rezultat.jpg&q=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
 
 副总理补充说："发展住房和公共事业基础设施是另一个双方有巨大共同利益的领域。我们明确表示愿意讨论并让白俄罗斯专业组织参与库尔斯克州气化规划的实施以及排水和供水设施建设项目。我们积累了不错的项目储备，也应用了不错的技术，包括白俄罗斯自己培育的技术。"
 
@@ -2580,103 +2984,13 @@ Tuesday, 15 December 2026
 
 库尔斯克州州长则指出，与白俄罗斯的互动在各个方向都在发展。具体而言，俄罗斯该地区的儿童在白俄罗斯疗养院休养和治疗。贸易经济合作和扩大贸易额也是关注重点。
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/NPET8923_rezultat.jpg?w=1200&ssl=1&quality=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FNPET8923_rezultat.jpg&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
 
 据州长介绍，来到白俄罗斯的有该地区政府代表以及大型商界代表团，包括工业和农业最大企业的负责人。其中既有已经与白俄罗斯积极互动并希望扩大合作的企业，也有刚刚迈出第一步的企业。
 
 亚历山大·欣施泰因宣布："我们所谈的一切，我们都准备立即与所有官员、商界代表共同落实，他们将继续执行双方之间的协议和约定。顺便说一句，今天已经与维捷布斯克州、戈梅利州、格罗德诺州、莫吉廖夫州和明斯克签署了协议。访问期间计划与布列斯特州签署协议。"
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/NPET8533_1_rezultat.jpg?w=1200&ssl=1&quality=75" alt="Image 15"></div><p align="center"><em>Image 15</em></p>
-
-订阅我们：
-
-
----
-### 战略多元化：政治学家谈卢卡申科访问远弧国家的意义
-
-*2026-12-13 22:10*
-
-Tuesday, 15 December 2026
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75" alt="Image 6: Flag"></div><p align="center"><em>Image 6: Flag</em></p>
-
-菜单
-
-显示更多
-
-22:54 库什纳和威特科夫将前往白俄罗斯观察战俘交换 政治
-
-22:00 能赶得上孙子出生，这是福气：一名俄罗斯军人谈交换后的最初感受 政治
-
-21:31 你们这儿真有人情味儿，真温暖。谢谢你，白俄罗斯！：一名俄罗斯军人谈白俄罗斯人的好客 政治
-
-21:10 沙特阿拉伯商界代表团将于 12 月 21 日至 23 日访问白俄罗斯 科技/经济
-
-20:28 白俄罗斯人这样关照，让人心里舒坦：一名交换人员感念邻国的细心 政治
-
-19:55 克拉斯诺亚尔斯克边疆区对白俄罗斯的客车、自卸车、农机、装载机和电梯感兴趣 政治
-
-19:54 很想再见到亲人：一名俄罗斯军人讲述是什么支撑他熬过被俘的日子 政治
-
-19:34 白俄罗斯与俄罗斯在明斯克举行外交部间磋商，讨论外交政策新闻宣介 政治
-
-19:19 俄乌人权专员在新古塔举行谈判，兰特拉托娃介绍细节 政治
-
-19:00 背叛政策的直接后果：历史学家谈苏联解体 社会/体育
-
-18:43 白俄罗斯完成俄乌大规模战俘交换首日工作 政治
-
-18:42 科西涅茨：全白俄罗斯人民大会本次会议一切准备就绪 社会/体育
-
-18:20 白俄罗斯签署总统令改善铁路货物过境条件 总统
-
-18:16 白俄罗斯与纳米比亚将发展农业合作 科技/经济
-
-18:04 谈判进程的形式非常得当：兰特拉托娃感谢白俄罗斯同行 政治
-
-17:51 白俄罗斯完成俄乌大规模战俘交换首日工作 社会/体育
-
-17:30 白俄罗斯亮相伊斯坦布尔国际食品与技术展览会 科技/经济
-
-17:06 兰特拉托娃介绍详情：俄乌人权专员在新古塔举行谈判 政治
-
-17:00 白俄罗斯林业、木材加工和纸浆造纸工业生产贸易集团新任董事长：需要打造高附加值产品 科技/经济
-
-16:35 十个月白俄罗斯对库尔斯克州食品出口增长两倍 科技/经济
-
-16:14 载有俄罗斯和乌克兰战俘的巴士抵达新古塔进行交换 政治
-
-16:00 兰特拉托娃感谢白俄罗斯协助人道任务 政治
-
-15:30 这并非偶然：卢卡申科解释为何任命军人出任白俄罗斯驻朝鲜大使 总统
-
-15:18 数着钟点盼与亲人相见：在白俄罗斯参加交换的乌克兰军人讲述期盼 政治
-
-14:51 好久没吃那么好吃的巧克力，挺想念这味道：乌克兰战俘称赞白俄罗斯巧克力 政治
-
-14:37 乌克兰军人感谢白俄罗斯：“井然有序且大规模的人道主义交换” 政治
-
-14:22“感谢白俄罗斯女医护人员的帮助”一名乌克兰战俘真诚地感谢戈梅利的医生。 政治
-
-14:20“愿上帝赐予我们和平！”乌克兰军人在交流期间分享内心感受 政治
-
-14:17 乌克兰战俘在白俄罗斯交换战俘期间给家里打电话：“喂！妈妈，你的儿子回来了。” 政治
-
-14:11 谢尔盖延科：加强技术主权是战略问题，谈电动交通领域发展 科技/经济
-
-2026 十二月 13, 22:10
-
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1797188281_50058_big.jpg?w=1200&ssl=1&quality=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
-
-白通社明斯克12月13日电 白通社报道。白俄罗斯总统亚历山大·卢卡申科访问远弧国家，应被视为白俄罗斯外交政策战略性地理多元化、扩大其经济存在和构建长期国际伙伴关系的一部分。政治学家、中东问题专家（俄罗斯）德米特里·布里杰在"白俄罗斯一台"节目中作出上述表示。
-
-德米特里·布里杰表示："今天我们见证的不仅是国际舞台上力量平衡的变化，而是整个世界秩序架构的根本性转变。21世纪的世界已不能仅用华盛顿、布鲁塞尔、莫斯科或北京作出的决定来解释。今天，世界政治也在世界其他地区形成。我们看到多极世界正在形成。许多进程已不再只在一个首都或一个国家决定，不像以前那样，我们曾看到美国在某个时期向世界和其他国家发号施令。"
-
-这位政治学家指出："重要的是要明白，多极化首先是国际关系哲学本身的改变，是国家选择经济伙伴、组建战略联盟和实施自身国家发展计划的机会扩大。"
-
-德米特里·布里杰继续说："因此，亚历山大·卢卡申科访问阿曼、越南和阿拉伯联合酋长国，必须被视为白俄罗斯外交政策战略性地理多元化、扩大其经济存在和构建长期国际伙伴关系的一部分。"
-
-这位政治学家还表示，在阿拉伯世界，外交不仅是签署国际协议的艺术，更是建立信任、保持关系延续性和履行已达协议的艺术。德米特里·布里杰表示："对阿联酋、沙特阿拉伯王国、阿曼苏丹国和其他海湾国家领导层来说，这非常重要、优先。海湾国家领导人与其国际伙伴之间的个人接触对该地区国家确实意义重大。阿拉伯外交文化特别重视会晤的规律性、尊重民族传统、理解伙伴利益和互动的长期性。亚历山大·卢卡申科多年来一直与海湾国家领导人保持接触。这种延续性有助于保持稳定的外交渠道，并回到此前商定的经济倡议的讨论。"
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FNPET8533_1_rezultat.jpg&q=75" alt="Image 15"></div><p align="center"><em>Image 15</em></p>
 
 订阅我们：
 
@@ -2692,25 +3006,25 @@ Tuesday, 15 December 2026
 
 总统办公厅第一副主任还指出白俄罗斯妇女联盟在爱国主义教育、发展慈善事业和推广母性方面的贡献。他宣读了国家元首亚历山大·卢卡申科的贺信，并颁发了白俄罗斯总统办公厅荣誉证书。
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_2557_result-1.jpg?w=1200&ssl=1&quality=75" alt="Image 1"></div><p align="center"><em>Image 1</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_2557_result-1.jpg&q=75" alt="Image 1"></div><p align="center"><em>Image 1</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_1969_result-1.jpg?w=1200&ssl=1&quality=75" alt="Image 2"></div><p align="center"><em>Image 2</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_1969_result-1.jpg&q=75" alt="Image 2"></div><p align="center"><em>Image 2</em></p>
 
 共和国院主席娜塔莉亚·科恰诺娃也热烈祝贺联盟成立周年。她称白俄罗斯妇女联盟是由充满活力、积极主动、善良勇敢的女性组成的独特联合体，她们在主权白俄罗斯形成的所有岁月里作为一个团队工作。女性代表与各方密切协作，在困难时刻帮助人们，支持家庭和精神道德价值观。
 
 娜塔莉亚·科恰诺娃指出："我们的联合体有着光荣的根源和传统。那些在战争年代与男性并肩捍卫国家自由和独立的女性，以及那些从废墟中恢复国民经济的女性，联合在了一起。这是劳动女性、母亲女性，是用双肩承担所有艰难困苦的女性。光荣传统由此而来。正因如此，我们的联合体如此统一、团结和坚不可摧。我们必须在一起，支持和巩固我们的政权、我们的总统。"
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_4273_result.jpg?w=1200&ssl=1&quality=75" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_4273_result.jpg&q=75" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_2017_result-1.jpg?w=1200&ssl=1&quality=75" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_2017_result-1.jpg&q=75" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
 
 白俄罗斯总统新闻秘书娜塔莉亚·艾斯蒙特确信，白俄罗斯女性有一个共同的、虽然不成文的生活格言：什么都来得及，即确定优先事项的同时处理好所有事情。
 
 回忆与白俄罗斯妇女联盟有关的鲜明事件时，她讲述了2024年尼日利亚第一夫人奥卢雷米·蒂努布的访问。7月10日在独立宫与白俄罗斯总统工作会晤期间，客人分享了对国家的印象，首先提到了白俄罗斯妇女联盟。新闻秘书坦言："我们的客人说，这是一群令人敬畏的女性。她说这话如此真诚，而总统听后如此大声、发自内心地笑了。太棒了。"
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_9284_result-1.jpg?w=1200&ssl=1&quality=75" alt="Image 5"></div><p align="center"><em>Image 5</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_9284_result-1.jpg&q=75" alt="Image 5"></div><p align="center"><em>Image 5</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_2224_result.jpg?w=1200&ssl=1&quality=75" alt="Image 6"></div><p align="center"><em>Image 6</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_2224_result.jpg&q=75" alt="Image 6"></div><p align="center"><em>Image 6</em></p>
 
 此外，娜塔莉亚·艾斯蒙特提到白俄罗斯妇女联盟的"我们不同，但我们团结"项目。在参观独立宫期间，来自各州的代表团共同创作了一件独特的艺术装置"团结地图"。正是这些女性游览给她留下了特别深刻的记忆。
 
@@ -2718,139 +3032,43 @@ Tuesday, 15 December 2026
 
 白俄罗斯妇女联盟成立35年来，联合了20多万名女性代表。庆祝活动包括表彰积极分子、奖励组织杰出代表和节日音乐会。周年纪念成为总结联盟工作的契机，该联盟旨在保护妇女利益、支持家庭和加强社会伙伴关系。
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_1274_result.jpg?w=1200&ssl=1&quality=75" alt="Image 7"></div><p align="center"><em>Image 7</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_1274_result.jpg&q=75" alt="Image 7"></div><p align="center"><em>Image 7</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_4878_1_result.jpg?w=1200&ssl=1&quality=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_4878_1_result.jpg&q=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_0569_1_result.jpg?w=1200&ssl=1&quality=75" alt="Image 9"></div><p align="center"><em>Image 9</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_0569_1_result.jpg&q=75" alt="Image 9"></div><p align="center"><em>Image 9</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_3924_result.jpg?w=1200&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_3924_result.jpg&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_9491_result.jpg?w=1200&ssl=1&quality=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_9491_result.jpg&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_0986_1_result.jpg?w=1200&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_0986_1_result.jpg&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_7181_result.jpg?w=1200&ssl=1&quality=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_7181_result.jpg&q=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_8096_result.jpg?w=1200&ssl=1&quality=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_8096_result.jpg&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_5593_result.jpg?w=1200&ssl=1&quality=75" alt="Image 15"></div><p align="center"><em>Image 15</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_5593_result.jpg&q=75" alt="Image 15"></div><p align="center"><em>Image 15</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_0301_result.jpg?w=1200&ssl=1&quality=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_0301_result.jpg&q=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_0342_result.jpg?w=1200&ssl=1&quality=75" alt="Image 17"></div><p align="center"><em>Image 17</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_0342_result.jpg&q=75" alt="Image 17"></div><p align="center"><em>Image 17</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_0389_result.jpg?w=1200&ssl=1&quality=75" alt="Image 18"></div><p align="center"><em>Image 18</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_0389_result.jpg&q=75" alt="Image 18"></div><p align="center"><em>Image 18</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_0439_result.jpg?w=1200&ssl=1&quality=75" alt="Image 19"></div><p align="center"><em>Image 19</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_0439_result.jpg&q=75" alt="Image 19"></div><p align="center"><em>Image 19</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_0839_result.jpg?w=1200&ssl=1&quality=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_0839_result.jpg&q=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_0558_result.jpg?w=1200&ssl=1&quality=75" alt="Image 21"></div><p align="center"><em>Image 21</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_0558_result.jpg&q=75" alt="Image 21"></div><p align="center"><em>Image 21</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_0674_result.jpg?w=1200&ssl=1&quality=75" alt="Image 22"></div><p align="center"><em>Image 22</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_0674_result.jpg&q=75" alt="Image 22"></div><p align="center"><em>Image 22</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_0817_result.jpg?w=1200&ssl=1&quality=75" alt="Image 23"></div><p align="center"><em>Image 23</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_0817_result.jpg&q=75" alt="Image 23"></div><p align="center"><em>Image 23</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_0651_result.jpg?w=1200&ssl=1&quality=75" alt="Image 24"></div><p align="center"><em>Image 24</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_0651_result.jpg&q=75" alt="Image 24"></div><p align="center"><em>Image 24</em></p>
 
 订阅我们：
-
-
----
-### 卢卡申科：白俄罗斯提出的制定欧亚宪章构想正逐步具体化
-
-*2026-12-15 11:11*
-
-Tuesday, 15 December 2026
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75" alt="Image 9: Flag"></div><p align="center"><em>Image 9: Flag</em></p>
-
-菜单
-
-显示更多
-
-22:54 库什纳和威特科夫将前往白俄罗斯观察战俘交换 政治
-
-22:00 能赶得上孙子出生，这是福气：一名俄罗斯军人谈交换后的最初感受 政治
-
-21:31 你们这儿真有人情味儿，真温暖。谢谢你，白俄罗斯！：一名俄罗斯军人谈白俄罗斯人的好客 政治
-
-21:10 沙特阿拉伯商界代表团将于 12 月 21 日至 23 日访问白俄罗斯 科技/经济
-
-20:28 白俄罗斯人这样关照，让人心里舒坦：一名交换人员感念邻国的细心 政治
-
-19:55 克拉斯诺亚尔斯克边疆区对白俄罗斯的客车、自卸车、农机、装载机和电梯感兴趣 政治
-
-19:54 很想再见到亲人：一名俄罗斯军人讲述是什么支撑他熬过被俘的日子 政治
-
-19:34 白俄罗斯与俄罗斯在明斯克举行外交部间磋商，讨论外交政策新闻宣介 政治
-
-19:19 俄乌人权专员在新古塔举行谈判，兰特拉托娃介绍细节 政治
-
-19:00 背叛政策的直接后果：历史学家谈苏联解体 社会/体育
-
-18:43 白俄罗斯完成俄乌大规模战俘交换首日工作 政治
-
-18:42 科西涅茨：全白俄罗斯人民大会本次会议一切准备就绪 社会/体育
-
-18:20 白俄罗斯签署总统令改善铁路货物过境条件 总统
-
-18:16 白俄罗斯与纳米比亚将发展农业合作 科技/经济
-
-18:04 谈判进程的形式非常得当：兰特拉托娃感谢白俄罗斯同行 政治
-
-17:51 白俄罗斯完成俄乌大规模战俘交换首日工作 社会/体育
-
-17:30 白俄罗斯亮相伊斯坦布尔国际食品与技术展览会 科技/经济
-
-17:06 兰特拉托娃介绍详情：俄乌人权专员在新古塔举行谈判 政治
-
-17:00 白俄罗斯林业、木材加工和纸浆造纸工业生产贸易集团新任董事长：需要打造高附加值产品 科技/经济
-
-16:35 十个月白俄罗斯对库尔斯克州食品出口增长两倍 科技/经济
-
-16:14 载有俄罗斯和乌克兰战俘的巴士抵达新古塔进行交换 政治
-
-16:00 兰特拉托娃感谢白俄罗斯协助人道任务 政治
-
-15:30 这并非偶然：卢卡申科解释为何任命军人出任白俄罗斯驻朝鲜大使 总统
-
-15:18 数着钟点盼与亲人相见：在白俄罗斯参加交换的乌克兰军人讲述期盼 政治
-
-14:51 好久没吃那么好吃的巧克力，挺想念这味道：乌克兰战俘称赞白俄罗斯巧克力 政治
-
-14:37 乌克兰军人感谢白俄罗斯：“井然有序且大规模的人道主义交换” 政治
-
-14:22“感谢白俄罗斯女医护人员的帮助”一名乌克兰战俘真诚地感谢戈梅利的医生。 政治
-
-14:20“愿上帝赐予我们和平！”乌克兰军人在交流期间分享内心感受 政治
-
-14:17 乌克兰战俘在白俄罗斯交换战俘期间给家里打电话：“喂！妈妈，你的儿子回来了。” 政治
-
-14:11 谢尔盖延科：加强技术主权是战略问题，谈电动交通领域发展 科技/经济
-
-2026 十二月 15, 11:11
-
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000019_1797327104_50109_big.jpg?w=1200&ssl=1&quality=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
-
-白通社明斯克12月15日电 白通社报道。制定《二十一世纪欧亚多样性与多极化宪章》旨在欧亚大陆建立合作空间。白俄罗斯总统亚历山大·卢卡申科在接受外国大使递交国书时作出上述表示。
-
-国家元首指出，地球正陷入危及人类自身生存的冲突之中。他表示："我们政治家和外交官应当不负人民对安宁幸福生活、各国和平共处的期望。白俄罗斯的国际倡议正是为此。"
-
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/GOR_7946-kopija_rezultat7946.jpg?w=1200&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
-
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/GOR_8537_result-1.jpg?w=1200&ssl=1&quality=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
-
-白俄罗斯领导人表示："上周，明斯克承办了《二十一世纪欧亚多样性与多极化宪章》首轮谈判。白俄罗斯提出的制定宪章构想正逐步具体化。我们希望在欧亚建立合作空间，联合欧亚大陆各国，使其成为世界其他地区构建国家间关系的典范。"
-
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/GOR_8408_result.jpg?w=1200&ssl=1&quality=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
-
-亚历山大·卢卡申科指出，外交艺术在于通过对话和谈判达成目标、解决问题，即通过协调立场、说服和寻求妥协来实现。
-
-订阅我们：
-
-卢卡申科指示总统事务管理局：布拉斯拉夫区旅游基础设施须加快建设
 
 
 ---
@@ -2926,113 +3144,15 @@ Tuesday, 15 December 2026
 
 2026 十二月 15, 12:12
 
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000019_1797326918_50118_big.jpg?w=1200&ssl=1&quality=75" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797326918_50118_big.jpg&q=75" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
 
 白通社明斯克12月15日电 白通社报道。白俄罗斯总统亚历山大·卢卡申科任命费奥多尔·里马舍夫斯基为住房和公共事业部部长。
 
 此前，费奥多尔·里马舍夫斯基担任“明斯克自来水公司”市政单一制生产企业总经理。
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/naznachenija/GOR_1830_result.jpg?w=1200&ssl=1&quality=75" alt="Image 5"></div><p align="center"><em>Image 5</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2FGOR_1830_result.jpg&q=75" alt="Image 5"></div><p align="center"><em>Image 5</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/naznachenija/GOR_5378-kopija-1_result-1.jpg?w=1200&ssl=1&quality=75" alt="Image 6"></div><p align="center"><em>Image 6</em></p>
-
-订阅我们：
-
-卢卡申科指示总统事务管理局：布拉斯拉夫区旅游基础设施须加快建设
-
-
----
-### 卢卡申科感谢瑞士对白俄罗斯奉行“特殊政策”：“我们对此十分珍视”
-
-*2026-12-15 11:31*
-
-Tuesday, 15 December 2026
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75" alt="Image 8: Flag"></div><p align="center"><em>Image 8: Flag</em></p>
-
-菜单
-
-显示更多
-
-21:31 你们这儿真有人情味儿，真温暖。谢谢你，白俄罗斯！：一名俄罗斯军人谈白俄罗斯人的好客 政治
-
-21:10 沙特阿拉伯商界代表团将于 12 月 21 日至 23 日访问白俄罗斯 科技/经济
-
-20:28 白俄罗斯人这样关照，让人心里舒坦：一名交换人员感念邻国的细心 政治
-
-19:55 克拉斯诺亚尔斯克边疆区对白俄罗斯的客车、自卸车、农机、装载机和电梯感兴趣 政治
-
-19:54 很想再见到亲人：一名俄罗斯军人讲述是什么支撑他熬过被俘的日子 政治
-
-19:34 白俄罗斯与俄罗斯在明斯克举行外交部间磋商，讨论外交政策新闻宣介 政治
-
-18:43 白俄罗斯完成俄乌大规模战俘交换首日工作 政治
-
-18:42 科西涅茨：全白俄罗斯人民大会本次会议一切准备就绪 社会/体育
-
-18:20 白俄罗斯签署总统令改善铁路货物过境条件 总统
-
-18:16 白俄罗斯与纳米比亚将发展农业合作 科技/经济
-
-18:04 谈判进程的形式非常得当：兰特拉托娃感谢白俄罗斯同行 政治
-
-17:51 白俄罗斯完成俄乌大规模战俘交换首日工作 社会/体育
-
-17:30 白俄罗斯亮相伊斯坦布尔国际食品与技术展览会 科技/经济
-
-17:06 兰特拉托娃介绍详情：俄乌人权专员在新古塔举行谈判 政治
-
-17:00 白俄罗斯林业、木材加工和纸浆造纸工业生产贸易集团新任董事长：需要打造高附加值产品 科技/经济
-
-16:35 十个月白俄罗斯对库尔斯克州食品出口增长两倍 科技/经济
-
-16:14 载有俄罗斯和乌克兰战俘的巴士抵达新古塔进行交换 政治
-
-16:00 兰特拉托娃感谢白俄罗斯协助人道任务 政治
-
-15:30 这并非偶然：卢卡申科解释为何任命军人出任白俄罗斯驻朝鲜大使 总统
-
-15:18 数着钟点盼与亲人相见：在白俄罗斯参加交换的乌克兰军人讲述期盼 政治
-
-14:51 好久没吃那么好吃的巧克力，挺想念这味道：乌克兰战俘称赞白俄罗斯巧克力 政治
-
-14:37 乌克兰军人感谢白俄罗斯：“井然有序且大规模的人道主义交换” 政治
-
-14:22“感谢白俄罗斯女医护人员的帮助”一名乌克兰战俘真诚地感谢戈梅利的医生。 政治
-
-14:20“愿上帝赐予我们和平！”乌克兰军人在交流期间分享内心感受 政治
-
-14:17 乌克兰战俘在白俄罗斯交换战俘期间给家里打电话：“喂！妈妈，你的儿子回来了。” 政治
-
-14:11 谢尔盖延科：加强技术主权是战略问题，谈电动交通领域发展 科技/经济
-
-13:55 乌克兰获释军人感谢白俄罗斯：“国家为交换提供了全方位保障” 政治
-
-13:45 卢卡申科指示总统事务管理局：布拉斯拉夫区旅游基础设施须加快建设 总统
-
-13:38 载有乌克兰战俘的车队从戈梅利机场驶往边境地区 政治
-
-13:23 克鲁托伊披露卢卡申科在全白俄罗斯人民大会上的咨文内容有哪些？ 社会/体育
-
-2026 十二月 15, 11:31
-
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000019_1797323562_50111_big.jpg?w=1200&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
-
-白通社明斯克12月15日电 白通社记者报道，白俄罗斯总统亚历山大·卢卡申科在接受外国大使递交国书时指出，白俄罗斯和瑞士一致认为，地理不应成为政治施压的工具。
-
-总统说：“白俄罗斯和瑞士不仅人口数量相当。我们一致认为，地理不应通过关闭边界、空域或冻结基础设施协议而成为政治施压的工具。”
-
-卢卡申科向外国外交官推荐了解白俄罗斯的最佳信息来源
-
-卢卡申科：白俄罗斯提出的制定欧亚宪章构想正逐步具体化
-
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/naznachenija/7848-2_result.jpg?w=1200&ssl=1&quality=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
-
-亚历山大·卢卡申科感谢瑞士对白俄罗斯的特殊政策。国家元首强调：“我们感谢瑞士奉行特殊的独立政策，包括对白俄罗斯的政策。我们非常珍视这一点。”
-
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/GOR_6587-kopija-1_rezultat1.jpg?w=1200&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
-
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/GOR_1671_result.jpg?w=1200&ssl=1&quality=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2FGOR_5378-kopija-1_result-1.jpg&q=75" alt="Image 6"></div><p align="center"><em>Image 6</em></p>
 
 订阅我们：
 
@@ -3118,7 +3238,7 @@ Tuesday, 15 December 2026
 
 白通社明斯克12月15日电 白通社报道。全白俄罗斯人民大会会议对外国外交官来说可以成为了解白俄罗斯生活状况的最佳信息来源。国家元首亚历山大·卢卡申科在接受外国大使递交国书时作出上述表示。
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/0419-2_rezultat2.jpg?w=1200&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2F0419-2_rezultat2.jpg&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
 总统指出，国书递交仪式是在白俄罗斯社会政治生活中最重要事件，即全白俄罗斯人民大会前夕举行的。亚历山大·卢卡申科表示："这一最高人民权力机关成立30周年。在此期间，其代表已超过1万名国家公民。对你们来说，这一活动是了解白俄罗斯生活状况以及以何种姿态迈入2027年的最佳信息来源。我邀请你们所有人参加全白俄罗斯人民大会。"
 
@@ -3270,7 +3390,7 @@ Tuesday, 15 December 2026
 
 2026 十二月 15, 12:18
 
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000019_1797327473_50119_big.jpg?w=1200&ssl=1&quality=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797327473_50119_big.jpg&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
 
 白通社明斯克12月15日电 白通社记者报道，白俄罗斯总统亚历山大·卢卡申科同意地方执行和行政机关负责人的任命。
 
@@ -3278,31 +3398,31 @@ Tuesday, 15 December 2026
 
 鲁斯兰·阿布拉姆奇克将任格罗德诺州执行委员会主管社会领域事务副主席。此前他任格罗德诺州执行委员会教育局局长。
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/naznachenija/GOR_4886-kopija_result.jpg?w=1200&ssl=1&quality=75" alt="Image 15"></div><p align="center"><em>Image 15</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2FGOR_4886-kopija_result.jpg&q=75" alt="Image 15"></div><p align="center"><em>Image 15</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/naznachenija/GOR_3363_result-1-2.jpg?w=1200&ssl=1&quality=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2FGOR_3363_result-1-2.jpg&q=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
 
 利亚霍维奇区执行委员会由瓦西里·利特温克维奇领导。此前他任斯托林区执行委员会第一副主席兼农业和粮食管理局局长。
 
 谢尔盖·利佳戈获准任列佩利区执行委员会主席。此前他任“阿格罗阿达缅基”开放式股份公司经理。
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/naznachenija/GOR_1471_result-1.jpg?w=1200&ssl=1&quality=75" alt="Image 17"></div><p align="center"><em>Image 17</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2FGOR_1471_result-1.jpg&q=75" alt="Image 17"></div><p align="center"><em>Image 17</em></p>
 
 波斯塔维区执行委员会由安德烈·亚纽克领导。此前他任奥什米亚内区执行委员会第一副主席兼农业和粮食管理局局长。
 
 乌沙奇区执行委员会主席由杰尼斯·波列休克担任。此前他任“明斯克第一乳品厂”开放式股份公司主管农业和原料副总经理。
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/naznachenija/GOR_6497_result-1.jpg?w=1200&ssl=1&quality=75" alt="Image 18"></div><p align="center"><em>Image 18</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2FGOR_6497_result-1.jpg&q=75" alt="Image 18"></div><p align="center"><em>Image 18</em></p>
 
 安德烈·日德科获准任佳特洛沃区执行委员会主席。此前他任“乳品世界”开放式股份公司佳特洛沃分公司经理。
 
 莫斯特区执行委员会由谢尔盖·松奇克领导。此前他任格罗德诺州执行委员会农业和粮食委员会第一副主席。
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/naznachenija/MGUK1002_result.jpg?w=1200&ssl=1&quality=75" alt="Image 19"></div><p align="center"><em>Image 19</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2FMGUK1002_result.jpg&q=75" alt="Image 19"></div><p align="center"><em>Image 19</em></p>
 
 德米特里·萨哈列维奇将任斯托尔布齐区执行委员会主席。此前他任明斯克区执行委员会副主席兼农业和粮食管理局局长。
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/naznachenija/GOR_0325_result-1.jpg?w=1200&ssl=1&quality=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2FGOR_0325_result-1.jpg&q=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
 
 订阅我们：
 
@@ -3384,15 +3504,15 @@ Tuesday, 15 December 2026
 
 2026 十二月 15, 12:00
 
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1797325758_50115_big.jpg?w=1200&ssl=1&quality=75" alt="Image 9"></div><p align="center"><em>Image 9</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797325758_50115_big.jpg&q=75" alt="Image 9"></div><p align="center"><em>Image 9</em></p>
 
 白通社戈梅利区12月15日电 白通社记者报道，首架载有乌克兰战俘的飞机降落在戈梅利机场，这些战俘将参加在白俄罗斯境内举行的俄罗斯与乌克兰大规模交换。
 
 交换在白俄罗斯总统亚历山大·卢卡申科的庇护下进行。白方承担了必要问题的组织工作。
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/ANSK0277_rezultat0277.jpg?w=1200&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FANSK0277_rezultat0277.jpg&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/ANSK0260_rezultat0260.jpg?w=1200&ssl=1&quality=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FANSK0260_rezultat0260.jpg&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
 从咨询到复苏抢救：戈梅利医务人员准备好为俄乌战俘提供必要帮助
 
@@ -3484,7 +3604,7 @@ Wednesday, 16 December 2026
 
 2026 十二月 14, 18:07
 
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000019_1797260850_50092_big.jpg?w=1200&ssl=1&quality=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797260850_50092_big.jpg&q=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
 
 白通社明斯克12月14日电 白通社从白俄罗斯领导人新闻处获悉，白俄罗斯总统亚历山大·卢卡申科向白俄罗斯妇女联盟成立35周年庆祝活动参与者致贺。
 
@@ -3574,21 +3694,21 @@ Tuesday, 15 December 2026
 
 2026 十二月 14, 11:42
 
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000019_1797242098_50070_big.jpg?w=1200&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797242098_50070_big.jpg&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 白通社明斯克 12 月 14 日电 白通社报道。白俄罗斯总统亚历山大・卢卡申科在会见库尔斯克州州长安德烈・欣施泰因时表示，白俄罗斯愿意协助俄罗斯库尔斯克州落实区域气化规划。
 
 国家元首提及该州已出台的气化方案。总统评价道：“这个方向抓得很对，你们看准了这件大事。” 卢卡申科认为，俄罗斯天然气储量巨大，推进气化工作对该国而言极具现实意义。
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/GOR_0058-kopija_rezultat0058.jpg?w=1200&ssl=1&quality=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FGOR_0058-kopija_rezultat0058.jpg&q=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
 
 白俄罗斯领导人强调：“我们具备相关经验能力，能源部负责这类工作。如果你们有需求，我们愿意参与、提供协助。”
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/MGUK2162_rezultat2162.jpg?w=1200&ssl=1&quality=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FMGUK2162_rezultat2162.jpg&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/GOR_3128_rezultat3128.jpg?w=1200&ssl=1&quality=75" alt="Image 15"></div><p align="center"><em>Image 15</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FGOR_3128_rezultat3128.jpg&q=75" alt="Image 15"></div><p align="center"><em>Image 15</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/GOR_3268_rezultat3268.jpg?w=1200&ssl=1&quality=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FGOR_3268_rezultat3268.jpg&q=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
 
 会晤期间双方还探讨了其他领域的合作空间。其中一个合作范例是库尔斯克“电力机组” 企业与明斯克发动机厂的协作，双方已经研制出首批备用电源装置样机。
 
@@ -3672,7 +3792,7 @@ Tuesday, 15 December 2026
 
 2026 十二月 14, 19:00
 
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1797259639_50091_big.png?w=1200&ssl=1&quality=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797259639_50091_big.png&q=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
 
 白通社明斯克12月14日电 白通社记者报道，因欧洲对外行动署领导层一系列破坏性言论和行动，欧盟驻白俄罗斯临时代办斯滕·尼尔洛夫被召见至白俄罗斯外交部。白俄罗斯外交部发言人鲁斯兰·瓦兰科夫向记者通报了这一消息。
 

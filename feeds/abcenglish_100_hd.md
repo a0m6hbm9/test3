@@ -1,3 +1,43 @@
+### More US chips for China but little else on menu at Trump-Xi G20 dinner
+
+*2026-12-16 07:13｜Xiaoning Mo*
+
+The US and Chinese presidents wrap up a year of high-level meetings with a private dinner in Miami, with Donald Trump reportedly signalling a willingness to export more chips to China.
+
+標籤：World Politics
+
+
+---
+### Video of alleged assault in Bali goes viral
+
+*2026-12-16 07:05｜Tim Swanston*
+
+An Australian has been arrested in Bali following the alleged assault of a waiter.
+
+標籤：Crime、Travel and Tourism
+
+
+---
+### Vietnamese national arrested in bed in dramatic raid over grow houses
+
+*2026-12-16 06:59｜Lily Nothling*
+
+Officers say they were hunting the man for more than 18 months with Australian Border Force, ACT Policing and Victoria Police involved in the operation.
+
+標籤：Police
+
+
+---
+### Athletes say exclusion from 2032 Olympics could destroy kids' dreams
+
+*2026-12-16 06:55｜Liana Walker*
+
+Overnight the International Olympic Committee (IOC) announced the first 38 of 47 disciplines to be recommend for inclusion at the Brisbane Olympics leaving 18 sports in limbo for the next four months.
+
+標籤：Olympic Games、Sport、Sports Organisations、Equestrian
+
+
+---
 ### The photo Ryan Bayldon-Lumsden's defence used in their closing arguments
 
 *2026-12-16 06:41｜Nicholas McElroy*
@@ -14,6 +54,8 @@ This is the image Ryan Bayldon-Lumsden's defence team chose to show the jury to 
 
 Woolworths says its online shopping ‌services will not resume until the ‌new year following cyber attacks ‌in early ‌December.
 
+標籤：Cyber Security
+
 
 ---
 ### Former coach of alleged carjacker calls for more support for at-risk teens
@@ -26,7 +68,7 @@ The former basketball coach of alleged carjacker Elijah Guer says his former pla
 
 
 ---
-### PM's unapproved use of Temper Trap song sparks criticism
+### Anthony Albanese's use of Temper Trap song labelled 'tone deaf'
 
 *2026-12-16 06:23｜Ewa Staszewska*
 
@@ -36,7 +78,7 @@ Australian rock band Temper Trap did not give permission for their music to be u
 
 
 ---
-### Sick pig slaughter allegations erode confidence in Chinese food safety
+### Sick and dying pigs allegedly slaughtered and sold for meat in China
 
 *2026-12-16 06:23｜Jason Fang*
 
@@ -46,7 +88,7 @@ A rare investigative report by a Shanghai state media platform has renewed conce
 
 
 ---
-### Super industry's half-a-billion-dollar marketing spending spree
+### The superannuation funds spending the most on marketing
 
 *2026-12-16 06:22｜Jessica Irvine*
 
@@ -56,7 +98,7 @@ The annual listing showing how much members money superannuation funds outlay to
 
 
 ---
-### Christmas Day to deliver possible monsoon, heatwave and sunshine
+### Christmas Day weather forecast for each Australian city
 
 *2026-12-16 06:14｜Tom Saunders*
 
@@ -203,43 +245,3 @@ Jordan Patten pleads guilty to attempting to engage in a terrorist act after he 
 One Nation NSW leader Mike Newman says he called police after being woken by the sound of shattering glass.
 
 標籤：One Nation、Police
-
-
----
-### Sydney beach warning signs branded 'problematic' and 'draconian'
-
-*2026-12-16 03:06｜Isabella Ross*
-
-Waverley Council urges revellers not to have a mass Christmas Day gathering in Sydney's east, following antisocial behaviour in previous years.
-
-標籤：Christmas、Local Government
-
-
----
-### Melbourne's Eli Katoa cleared for return to contact training
-
-*2026-12-16 03:00*
-
-Eli Katoa's quest to return to rugby league has received a major boost, with the Storm forward cleared to return to contact training after concussions caused seizure activity and a bleed on the brain.
-
-標籤：NRL、Rugby League、Sport
-
-
----
-### How to watch and follow the second Australia-New Zealand Test
-
-*2026-12-16 02:41*
-
-Australia and New Zealand are off to Adelaide for the second Test of a four-game series. Here's everything you need to know before the first ball.
-
-標籤：Cricket、Sport
-
-
----
-### Pool shut after complaints of 'chemical burns' to kids and bleached swimmers
-
-*2026-12-16 02:29｜Sandy Powell*
-
-A Tasmanian council has temporarily closed a public pool after parents complained of children suffering rashes and sore eyes, with one mum posting a before-and-after image of a bathing suit she says has been bleached of colour.
-
-標籤：Public Health

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title><![CDATA[ABC News English（澳洲廣播公司英文）]]></title>
-  <updated>2026-12-16T06:41:14+00:00</updated>
+  <updated>2026-12-16T07:13:41+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,66 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-16/trump-says-us-willing-to-export-more-chips-to-china/107501932</id>
+    <title><![CDATA[More US chips for China but little else on menu at Trump-Xi G20 dinner]]></title>
+    <updated>2026-12-16T07:13:41+00:00</updated>
+    <author>
+      <name>Xiaoning Mo</name>
+    </author>
+    <content type="html"><![CDATA[<p>The US and Chinese presidents wrap up a year of high-level meetings with a private dinner in Miami, with Donald Trump reportedly signalling a willingness to export more chips to China.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-16/trump-says-us-willing-to-export-more-chips-to-china/107501932"/>
+    <summary><![CDATA[The US and Chinese presidents wrap up a year of high-level meetings with a private dinner in Miami, with Donald Trump reportedly signalling a willingness to export more chips to China.]]></summary>
+    <category term="World Politics"/>
+    <published>2026-12-16T07:13:41+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-16/australian-arrested-after-bali-alleged-attack/107508194</id>
+    <title><![CDATA[Video of alleged assault in Bali goes viral]]></title>
+    <updated>2026-12-16T07:05:19+00:00</updated>
+    <author>
+      <name>Tim Swanston</name>
+    </author>
+    <content type="html"><![CDATA[<p>An Australian has been arrested in Bali following the alleged assault of a waiter.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-16/australian-arrested-after-bali-alleged-attack/107508194"/>
+    <summary><![CDATA[An Australian has been arrested in Bali following the alleged assault of a waiter.]]></summary>
+    <category term="Crime"/>
+    <category term="Travel and Tourism"/>
+    <published>2026-12-16T07:05:19+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-16/vietnamese-national-charged-canberra-cannabis-raids/107508084</id>
+    <title><![CDATA[Vietnamese national arrested in bed in dramatic raid over grow houses]]></title>
+    <updated>2026-12-16T06:59:22+00:00</updated>
+    <author>
+      <name>Lily Nothling</name>
+    </author>
+    <content type="html"><![CDATA[<p>Officers say they were hunting the man for more than 18 months with Australian Border Force, ACT Policing and Victoria Police involved in the operation.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-16/vietnamese-national-charged-canberra-cannabis-raids/107508084"/>
+    <summary><![CDATA[Officers say they were hunting the man for more than 18 months with Australian Border Force, ACT Policing and Victoria Police involved in the operation.]]></summary>
+    <category term="Police"/>
+    <published>2026-12-16T06:59:22+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-16/sports-react-to-potential-cuts-from-brisbane-olympics/107507484</id>
+    <title><![CDATA[Athletes say exclusion from 2032 Olympics could destroy kids' dreams]]></title>
+    <updated>2026-12-16T06:55:30+00:00</updated>
+    <author>
+      <name>Liana Walker</name>
+    </author>
+    <content type="html"><![CDATA[<p>Overnight the International Olympic Committee (IOC) announced the first 38 of 47 disciplines to be recommend for inclusion at the Brisbane Olympics leaving 18 sports in limbo for the next four months.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-16/sports-react-to-potential-cuts-from-brisbane-olympics/107507484"/>
+    <summary><![CDATA[Overnight the International Olympic Committee (IOC) announced the first 38 of 47 disciplines to be recommend for inclusion at the Brisbane Olympics leaving 18 sports in limbo for the next four months.]]></summary>
+    <category term="Olympic Games"/>
+    <category term="Sport"/>
+    <category term="Sports Organisations"/>
+    <category term="Equestrian"/>
+    <published>2026-12-16T06:55:30+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-16/ryan-bayldon-lumsden-murder-trial-robert-closing-aguments/107506650</id>
     <title><![CDATA[The photo Ryan Bayldon-Lumsden's defence used in their closing arguments]]></title>
@@ -32,6 +92,7 @@
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-16/woolworths-delays-online-shopping-restart-until-2027/107501788"/>
     <summary><![CDATA[Woolworths says its online shopping ‌services will not resume until the ‌new year following cyber attacks ‌in early ‌December.]]></summary>
+    <category term="Cyber Security"/>
     <published>2026-12-16T06:35:13+00:00</published>
   </entry>
   <entry>
@@ -52,7 +113,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-16/pm-unapproved-temper-trap-song-sparks-criticism/107507740</id>
-    <title><![CDATA[PM's unapproved use of Temper Trap song sparks criticism]]></title>
+    <title><![CDATA[Anthony Albanese's use of Temper Trap song labelled 'tone deaf']]></title>
     <updated>2026-12-16T06:23:52+00:00</updated>
     <author>
       <name>Ewa Staszewska</name>
@@ -69,7 +130,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-16/alleged-sick-pig-slaughter-scandal-rocks-china/107506390</id>
-    <title><![CDATA[Sick pig slaughter allegations erode confidence in Chinese food safety]]></title>
+    <title><![CDATA[Sick and dying pigs allegedly slaughtered and sold for meat in China]]></title>
     <updated>2026-12-16T06:23:49+00:00</updated>
     <author>
       <name>Jason Fang</name>
@@ -85,7 +146,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-16/super-funds-marketing-spend/107507360</id>
-    <title><![CDATA[Super industry's half-a-billion-dollar marketing spending spree]]></title>
+    <title><![CDATA[The superannuation funds spending the most on marketing]]></title>
     <updated>2026-12-16T06:22:57+00:00</updated>
     <author>
       <name>Jessica Irvine</name>
@@ -102,7 +163,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-16/christmas-day-weather-forecast-predicts-monsoon-heatwave/107507856</id>
-    <title><![CDATA[Christmas Day to deliver possible monsoon, heatwave and sunshine]]></title>
+    <title><![CDATA[Christmas Day weather forecast for each Australian city]]></title>
     <updated>2026-12-16T06:14:37+00:00</updated>
     <author>
       <name>Tom Saunders</name>
@@ -321,59 +382,5 @@
     <category term="One Nation"/>
     <category term="Police"/>
     <published>2026-12-16T03:12:22+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-16/waverley-council-no-backpacker-christmas-day-party-bronte-beach/107506426</id>
-    <title><![CDATA[Sydney beach warning signs branded 'problematic' and 'draconian']]></title>
-    <updated>2026-12-16T03:06:41+00:00</updated>
-    <author>
-      <name>Isabella Ross</name>
-    </author>
-    <content type="html"><![CDATA[<p>Waverley Council urges revellers not to have a mass Christmas Day gathering in Sydney's east, following antisocial behaviour in previous years.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-16/waverley-council-no-backpacker-christmas-day-party-bronte-beach/107506426"/>
-    <summary><![CDATA[Waverley Council urges revellers not to have a mass Christmas Day gathering in Sydney's east, following antisocial behaviour in previous years.]]></summary>
-    <category term="Christmas"/>
-    <category term="Local Government"/>
-    <published>2026-12-16T03:06:41+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-16/eli-katoa-returns-to-melbourne-storm-training-after-concussions/107507066</id>
-    <title><![CDATA[Melbourne's Eli Katoa cleared for return to contact training]]></title>
-    <updated>2026-12-16T03:00:14+00:00</updated>
-    <content type="html"><![CDATA[<p>Eli Katoa's quest to return to rugby league has received a major boost, with the Storm forward cleared to return to contact training after concussions caused seizure activity and a bleed on the brain.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-16/eli-katoa-returns-to-melbourne-storm-training-after-concussions/107507066"/>
-    <summary><![CDATA[Eli Katoa's quest to return to rugby league has received a major boost, with the Storm forward cleared to return to contact training after concussions caused seizure activity and a bleed on the brain.]]></summary>
-    <category term="NRL"/>
-    <category term="Rugby League"/>
-    <category term="Sport"/>
-    <published>2026-12-16T03:00:14+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-16/australia-new-zealand-second-test-adelaide-when-how-to-watch/107506092</id>
-    <title><![CDATA[How to watch and follow the second Australia-New Zealand Test]]></title>
-    <updated>2026-12-16T02:41:30+00:00</updated>
-    <content type="html"><![CDATA[<p>Australia and New Zealand are off to Adelaide for the second Test of a four-game series. Here's everything you need to know before the first ball.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-16/australia-new-zealand-second-test-adelaide-when-how-to-watch/107506092"/>
-    <summary><![CDATA[Australia and New Zealand are off to Adelaide for the second Test of a four-game series. Here's everything you need to know before the first ball.]]></summary>
-    <category term="Cricket"/>
-    <category term="Sport"/>
-    <published>2026-12-16T02:41:30+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-16/zeehan-pool-closed-chlorine-burn-bathing-suit-bleaching/107506562</id>
-    <title><![CDATA[Pool shut after complaints of 'chemical burns' to kids and bleached swimmers]]></title>
-    <updated>2026-12-16T02:29:35+00:00</updated>
-    <author>
-      <name>Sandy Powell</name>
-    </author>
-    <content type="html"><![CDATA[<p>A Tasmanian council has temporarily closed a public pool after parents complained of children suffering rashes and sore eyes, with one mum posting a before-and-after image of a bathing suit she says has been bleached of colour.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-16/zeehan-pool-closed-chlorine-burn-bathing-suit-bleaching/107506562"/>
-    <summary><![CDATA[A Tasmanian council has temporarily closed a public pool after parents complained of children suffering rashes and sore eyes, with one mum posting a before-and-after image of a bathing suit she says has been bleached of colour.]]></summary>
-    <category term="Public Health"/>
-    <published>2026-12-16T02:29:35+00:00</published>
   </entry>
 </feed>

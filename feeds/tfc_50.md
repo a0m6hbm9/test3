@@ -60,7 +60,7 @@
 ---
 ### 移工政策傳言動態
 
-*2026-12-15 06:38｜更新：2026-12-16 06:15｜spring*
+*2026-12-15 06:38｜更新：2026-12-16 06:58｜spring*
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F157640_2.png&q=75"></div>
 
@@ -197,6 +197,10 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F4453-1.jpg&q=75"></div>
 
 移工獲永久居留有高門檻，即便取得也不能投票，網傳「洗人口」推論過於簡化
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F4456-1.jpg&q=75"></div>
+
+台灣照顧勞動產業工會12月20日將在北車周邊發動移工陳抗，並非網傳「癱瘓北車大廳」
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F08%2F4272-1.jpg&q=75"></div>
 

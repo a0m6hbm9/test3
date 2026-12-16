@@ -1114,6 +1114,8 @@ Jang建议保持过滤装置的清洁，清除棉絮和沙粒至关重要。无�
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--icGSVAAO--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDMRP8_Thomas_Lin_jpg?w=1200&ssl=1&quality=75" alt="Thomas Lin"></div><p align="center"><em>Thomas Lin</em></p>
+
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3162744
 
 

@@ -1,8 +1,8 @@
-### Koveve: Proud to be Jewish and Pasifika - 【SBS Examines】《Our Pacific》Koveve: 為身為猶太人與太平洋島民的身份而驕傲
+### Koveve: Proud to be Jewish and Pasifika - 【SBS Examines】《Our Pacific》Koveve 為身為猶太人與太平洋島民身份而驕傲
 
 *2026-12-16 16:37*
 
-Koveve and her daughter narrowly missed the moment gunfire shattered so many lives in the 2025 Bondi terror attack. Still haunted by the horror of that day, she draws strength and hope from her Jewish faith and Cook Islands heritage. - 在 2025 年邦迪恐襲中，Koveve 與女兒幸運地避過了那場摧毀無數人生命的槍擊悲劇。當日的恐怖經歷至今仍揮之不去，但她從猶太教信仰及庫克群島的文化根源中汲取力量，尋找希望。 #sbsaudiopodcast, #sbsexamines, #ourpacific - #sbsaudiopodcast #cantonese #sbscantonese #sbsexamines
+Koveve and her daughter narrowly missed the moment gunfire shattered so many lives in the 2025 Bondi terror attack. Still haunted by the horror of that day, she draws strength and hope from her Jewish faith and Cook Islands heritage. - 2025 年邦迪恐襲中，Koveve 與女兒幸運地避過那場摧毀無數人生命的槍擊悲劇。當日的恐怖經歷，至今仍揮之不去，但她從猶太教信仰及庫克群島文化根源中汲取力量，尋找希望。 #sbsaudiopodcast, #sbsexamines, #ourpacific - #sbsaudiopodcast #cantonese #sbscantonese #sbsexamines
 
 
 ---

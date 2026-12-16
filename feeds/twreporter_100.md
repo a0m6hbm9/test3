@@ -120,7 +120,7 @@
 
 「如果一棵樹在森林裡倒下，沒有人聽見的話，那它有發出聲音嗎？」近來北市砍樹風波不斷，護樹人士批評市府僅張貼一紙施工公告，缺乏資訊說明與公民參與。樹木倒伏將對人車造成威脅，但在移除之前，如何跟樹好好說再見？
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261213223817-933764161224f0c17d30ceb0754fb1a0-w400.jpg?w=800&ssl=1&quality=75" alt="前人種樹後人未必乘涼？都市造林如何避免種下未來風險"></div><p align="center"><em>前人種樹後人未必乘涼？都市造林如何避免種下未來風險</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261213223817-933764161224f0c17d30ceb0754fb1a0-w400.jpg&q=75" alt="前人種樹後人未必乘涼？都市造林如何避免種下未來風險"></div><p align="center"><em>前人種樹後人未必乘涼？都市造林如何避免種下未來風險</em></p>
 
 一棵樹死亡、倒下，是結果而不是原因。當政府提出「都市綠蔭倍增計畫」，專家提醒，若管理制度、專業人才、預算沒有跟上，種錯樹種、欠缺養護，都可能讓看似正常的都市樹木，在多年後成為安全風險。
 
@@ -588,7 +588,7 @@
 
 你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75" alt="有你才有報導者"></div><p align="center"><em>有你才有報導者</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/pencil.png?w=800&ssl=1&quality=75" alt="有你才有報導者"></div><p align="center"><em>有你才有報導者</em></p>
 
 這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
 
@@ -600,11 +600,11 @@
 
 衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75" alt="報導者學院"></div><p align="center"><em>報導者學院</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-desktop.png?w=800&ssl=1&quality=75" alt="報導者學院"></div><p align="center"><em>報導者學院</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-mobile.png?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/ciao.png?w=800&ssl=1&quality=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
 
 
 ---
@@ -782,11 +782,11 @@ VR看似取消了景框與距離，看似讓人擺脫取景、丈量、占有世
 
 記者隨著《矮人祭之歌》數位修復版放映，走進位於新竹縣五峰鄉原拍攝地的賽夏矮靈祭場。恰逢十年大祭，我們從祭典的準備期、河邊會議、練歌現場、祭場，最後隨著族人抵達溪邊完成河邊送靈儀式，感受到矮人與賽夏人的約定，百年來根深蒂固。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261210104200-d6a14c9b5ce48ecbae590e266b13d4f4-w400.jpg?w=800&ssl=1&quality=75" alt="40年後重返記錄現場──隨《矮人祭之歌》唱進賽夏文化"></div><p align="center"><em>40年後重返記錄現場──隨《矮人祭之歌》唱進賽夏文化</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210104200-d6a14c9b5ce48ecbae590e266b13d4f4-w400.jpg&q=75" alt="40年後重返記錄現場──隨《矮人祭之歌》唱進賽夏文化"></div><p align="center"><em>40年後重返記錄現場──隨《矮人祭之歌》唱進賽夏文化</em></p>
 
 今年適逢賽夏族矮靈祭十年大祭，影視聽中心帶著數位修復版的《矮人祭之歌》，回到當年拍攝地放映。40年後，群山環繞的祭場依然是北賽夏群的集會中心，看完紀錄片的耆老也激動地說：「40年後，我們還是唱一樣的歌、跳一樣的舞。」
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20230131144600-af3379e30de71062ab6252de3fad4d36-w400.jpg?w=800&ssl=1&quality=75" alt="重新伐下族人親手種的樹──賽夏族重返山林的漫漫回家路"></div><p align="center"><em>重新伐下族人親手種的樹──賽夏族重返山林的漫漫回家路</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20230131144600-af3379e30de71062ab6252de3fad4d36-w400.jpg&q=75" alt="重新伐下族人親手種的樹──賽夏族重返山林的漫漫回家路"></div><p align="center"><em>重新伐下族人親手種的樹──賽夏族重返山林的漫漫回家路</em></p>
 
 2022年，苗栗南庄首度出現賽夏族人組成的林業合作社，承包林務局伐木業務，寫下台灣林業史新頁──其中還包含曾參與盜伐的山老鼠。歷經近80年與林務局的對立、和解，原住民終以主角身分抬頭挺胸走進森林。
 
@@ -798,7 +798,7 @@ VR看似取消了景框與距離，看似讓人擺脫取景、丈量、占有世
 
 有別於許多地方導覽員都是地方耆老，土坂部落見學之旅團隊大膽讓部落高中生、大學生成為引路人，介紹偷跑去喝酒睡覺的小角落，分享自己的夢想、失落和驕傲。這樣的交流讓部落新生代能被看見、也看見更多未來可能⋯⋯
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20240813145910-855e7f89906c41d79ca1845d92d87869-w400.JPG?w=800&ssl=1&quality=75" alt="林潤華／重返人間的鬼魅──讀《噤聲之界：北臺灣客庄與原民的百年纏結和對話》"></div><p align="center"><em>林潤華／重返人間的鬼魅──讀《噤聲之界：北臺灣客庄與原民的百年纏結和對話》</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20240813145910-855e7f89906c41d79ca1845d92d87869-w400.JPG&q=75" alt="林潤華／重返人間的鬼魅──讀《噤聲之界：北臺灣客庄與原民的百年纏結和對話》"></div><p align="center"><em>林潤華／重返人間的鬼魅──讀《噤聲之界：北臺灣客庄與原民的百年纏結和對話》</em></p>
 
 《噤聲之界》作者梁廷毓梳理自身家族、乃至北台灣許多漢人／客家移民開墾史的佚失片段，其中，「無頭祖先」便是帶領讀者進入家族史乃至於族群衝突歷史的楔子，「靈異傳說」讓歷史小人物也能藉魂發聲⋯⋯
 
@@ -814,7 +814,7 @@ VR看似取消了景框與距離，看似讓人擺脫取景、丈量、占有世
 
 你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75" alt="有你才有報導者"></div><p align="center"><em>有你才有報導者</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/pencil.png?w=800&ssl=1&quality=75" alt="有你才有報導者"></div><p align="center"><em>有你才有報導者</em></p>
 
 這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
 
@@ -826,11 +826,11 @@ VR看似取消了景框與距離，看似讓人擺脫取景、丈量、占有世
 
 衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75" alt="報導者學院"></div><p align="center"><em>報導者學院</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-desktop.png?w=800&ssl=1&quality=75" alt="報導者學院"></div><p align="center"><em>報導者學院</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-mobile.png?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/ciao.png?w=800&ssl=1&quality=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
 
 
 ---
@@ -1102,7 +1102,7 @@ paSta'ay近乎肅穆低沉的氛圍，始終帶有獨樹一幟的神祕氣息。
 
 今年適逢賽夏族矮靈祭十年大祭，影視聽中心帶著數位修復版的《矮人祭之歌》，回到當年拍攝地放映。40年後，群山環繞的祭場依然是北賽夏群的集會中心，看完紀錄片的耆老也激動地說：「40年後，我們還是唱一樣的歌、跳一樣的舞。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210105734-f8d8d18d9b61d4333ae7503a3cdd5119-w400.jpg&q=75" alt="PaSta'ay十年大祭圖輯"></div><p align="center"><em>PaSta&#x27;ay十年大祭圖輯</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261210105734-f8d8d18d9b61d4333ae7503a3cdd5119-w400.jpg?w=800&ssl=1&quality=75" alt="PaSta'ay十年大祭圖輯"></div><p align="center"><em>PaSta&#x27;ay十年大祭圖輯</em></p>
 
 在尚未建立族語書寫系統、也沒有電子設備協助記錄的年代，賽夏族人仰賴口耳相傳與百年來的身體實踐，將paSta'ay的文化意涵傳承至今。在世代交替之際，青壯輩也努力在長輩的叮囑與指導下，摸索一條自己能穩穩踏上的路。
 
@@ -1386,7 +1386,7 @@ MOMO也來了，他掛心這些散落在海外的青年夥伴，因此若有機�
 
 你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75" alt="有你才有報導者"></div><p align="center"><em>有你才有報導者</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/pencil.png?w=800&ssl=1&quality=75" alt="有你才有報導者"></div><p align="center"><em>有你才有報導者</em></p>
 
 這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
 
@@ -1400,9 +1400,9 @@ MOMO也來了，他掛心這些散落在海外的青年夥伴，因此若有機�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75" alt="報導者學院"></div><p align="center"><em>報導者學院</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-mobile.png?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/ciao.png?w=800&ssl=1&quality=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
 
 
 ---
@@ -1460,7 +1460,7 @@ MOMO也來了，他掛心這些散落在海外的青年夥伴，因此若有機�
 
 你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75" alt="有你才有報導者"></div><p align="center"><em>有你才有報導者</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/pencil.png?w=800&ssl=1&quality=75" alt="有你才有報導者"></div><p align="center"><em>有你才有報導者</em></p>
 
 這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
 
@@ -1472,11 +1472,11 @@ MOMO也來了，他掛心這些散落在海外的青年夥伴，因此若有機�
 
 衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75" alt="報導者學院"></div><p align="center"><em>報導者學院</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-desktop.png?w=800&ssl=1&quality=75" alt="報導者學院"></div><p align="center"><em>報導者學院</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-mobile.png?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/ciao.png?w=800&ssl=1&quality=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
 
 
 ---
@@ -1544,7 +1544,7 @@ PETA議題活動專員林婷憶指出，從台灣的《動保法》角度思考�
 
 2024年參與偵辦新世紀鴿會案的台南市刑警大隊警務員黃俊璟表示，也因為這長期的地方生態，鴿會並不覺得自己在賭博。新世紀鴿會被鎖定，正因鴿會對外宣稱比賽公平、公正、公開，直接把賭客的參賽資料、鴿數、插組金額、獎金分配都在官網公告。「賭客也不認為這是賭，說這（以賭博罪偵辦賽鴿）是惡法，他們認為鴿子的天命就是比賽。」
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20241231161153-532476446f0b8c55efae633418581aab-mobile.jpg?w=800&ssl=1&quality=75" alt="2018年9月5日，林務局新竹林管處在苗栗通霄山區巡查，赫見國有林地內遭人架設大型鳥網，網上7隻賽鴿有的已經死亡。（攝影／余建勳／中央社傳真）"></div><p align="center"><em>2018年9月5日，林務局新竹林管處在苗栗通霄山區巡查，赫見國有林地內遭人架設大型鳥網，網上7隻賽鴿有的已經死亡。（攝影／余建勳／中央社傳真）</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20241231161153-532476446f0b8c55efae633418581aab-mobile.jpg?w=800&ssl=1&quality=70" alt="2018年9月5日，林務局新竹林管處在苗栗通霄山區巡查，赫見國有林地內遭人架設大型鳥網，網上7隻賽鴿有的已經死亡。（攝影／余建勳／中央社傳真）"></div><p align="center"><em>2018年9月5日，林務局新竹林管處在苗栗通霄山區巡查，赫見國有林地內遭人架設大型鳥網，網上7隻賽鴿有的已經死亡。（攝影／余建勳／中央社傳真）</em></p>
 
 30年前陸翔時期，從山頭到溪谷，賽鴿通過處都有鳥網埋伏。改為海翔後，擄鴿減少，卻不曾消失，每逢賽季，各地都有鴿會自組的「掃網大隊」上山掃網，此時警方亦微妙轉換角色，與鴿會站在同一陣線偵辦組織犯罪。
 
@@ -1688,7 +1688,7 @@ PETA議題活動專員林婷憶指出，從台灣的《動保法》角度思考�
 
 你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75" alt="有你才有報導者"></div><p align="center"><em>有你才有報導者</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/pencil.png?w=800&ssl=1&quality=75" alt="有你才有報導者"></div><p align="center"><em>有你才有報導者</em></p>
 
 這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
 
@@ -1700,11 +1700,11 @@ PETA議題活動專員林婷憶指出，從台灣的《動保法》角度思考�
 
 衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75" alt="報導者學院"></div><p align="center"><em>報導者學院</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-desktop.png?w=800&ssl=1&quality=75" alt="報導者學院"></div><p align="center"><em>報導者學院</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-mobile.png?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/ciao.png?w=800&ssl=1&quality=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
 
 
 ---
@@ -1876,7 +1876,7 @@ PETA議題活動專員林婷憶指出，從台灣的《動保法》角度思考�
 
 你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75" alt="有你才有報導者"></div><p align="center"><em>有你才有報導者</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/pencil.png?w=800&ssl=1&quality=75" alt="有你才有報導者"></div><p align="center"><em>有你才有報導者</em></p>
 
 這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
 
@@ -1888,11 +1888,11 @@ PETA議題活動專員林婷憶指出，從台灣的《動保法》角度思考�
 
 衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75" alt="報導者學院"></div><p align="center"><em>報導者學院</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-desktop.png?w=800&ssl=1&quality=75" alt="報導者學院"></div><p align="center"><em>報導者學院</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-mobile.png?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/ciao.png?w=800&ssl=1&quality=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
 
 
 ---
@@ -2112,7 +2112,7 @@ PETA議題活動專員林婷憶指出，從台灣的《動保法》角度思考�
 
 你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75" alt="有你才有報導者"></div><p align="center"><em>有你才有報導者</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/pencil.png?w=800&ssl=1&quality=75" alt="有你才有報導者"></div><p align="center"><em>有你才有報導者</em></p>
 
 這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
 
@@ -2124,11 +2124,11 @@ PETA議題活動專員林婷憶指出，從台灣的《動保法》角度思考�
 
 衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75" alt="報導者學院"></div><p align="center"><em>報導者學院</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-desktop.png?w=800&ssl=1&quality=75" alt="報導者學院"></div><p align="center"><em>報導者學院</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-mobile.png?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/ciao.png?w=800&ssl=1&quality=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
 
 
 ---
@@ -2262,7 +2262,7 @@ PETA議題活動專員林婷憶指出，從台灣的《動保法》角度思考�
 
 你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75" alt="有你才有報導者"></div><p align="center"><em>有你才有報導者</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/pencil.png?w=800&ssl=1&quality=75" alt="有你才有報導者"></div><p align="center"><em>有你才有報導者</em></p>
 
 這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
 
@@ -2274,11 +2274,11 @@ PETA議題活動專員林婷憶指出，從台灣的《動保法》角度思考�
 
 衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75" alt="報導者學院"></div><p align="center"><em>報導者學院</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-desktop.png?w=800&ssl=1&quality=75" alt="報導者學院"></div><p align="center"><em>報導者學院</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-mobile.png?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/ciao.png?w=800&ssl=1&quality=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
 
 
 ---
@@ -2424,7 +2424,7 @@ PETA議題活動專員林婷憶指出，從台灣的《動保法》角度思考�
 
 你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75" alt="有你才有報導者"></div><p align="center"><em>有你才有報導者</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/pencil.png?w=800&ssl=1&quality=75" alt="有你才有報導者"></div><p align="center"><em>有你才有報導者</em></p>
 
 這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
 
@@ -2436,11 +2436,11 @@ PETA議題活動專員林婷憶指出，從台灣的《動保法》角度思考�
 
 衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75" alt="報導者學院"></div><p align="center"><em>報導者學院</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-desktop.png?w=800&ssl=1&quality=75" alt="報導者學院"></div><p align="center"><em>報導者學院</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-mobile.png?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/ciao.png?w=800&ssl=1&quality=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
 
 
 ---
@@ -2512,7 +2512,7 @@ PETA議題活動專員林婷憶指出，從台灣的《動保法》角度思考�
 
 你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75" alt="有你才有報導者"></div><p align="center"><em>有你才有報導者</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/pencil.png?w=800&ssl=1&quality=75" alt="有你才有報導者"></div><p align="center"><em>有你才有報導者</em></p>
 
 這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
 
@@ -2524,11 +2524,11 @@ PETA議題活動專員林婷憶指出，從台灣的《動保法》角度思考�
 
 衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75" alt="報導者學院"></div><p align="center"><em>報導者學院</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-desktop.png?w=800&ssl=1&quality=75" alt="報導者學院"></div><p align="center"><em>報導者學院</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-mobile.png?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/ciao.png?w=800&ssl=1&quality=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
 
 
 ---
@@ -2620,7 +2620,7 @@ PETA議題活動專員林婷憶指出，從台灣的《動保法》角度思考�
 
 本書將東亞人民的實際經驗與集體記憶納入更廣大的敘述中，一方面讓日德義成為第二次「世界」大戰的共同主角，另方面則藉此呈現交戰雙方在軍事、經濟、戰略及道德層面上的考量、計算與失算，因此整體而言並不如戰勝國之後所宣稱的那樣為自由和民主而戰。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20210830170934-fe040619b37741c0240c0019b6960170-w400.jpg?w=800&ssl=1&quality=75" alt="陳昭如／這裡人人皆平等──戰爭下的美國「集中營」"></div><p align="center"><em>陳昭如／這裡人人皆平等──戰爭下的美國「集中營」</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20210830170934-fe040619b37741c0240c0019b6960170-w400.jpg&q=75" alt="陳昭如／這裡人人皆平等──戰爭下的美國「集中營」"></div><p align="center"><em>陳昭如／這裡人人皆平等──戰爭下的美國「集中營」</em></p>
 
 珍珠港事變後，美國裡超過11萬名日裔被視為國家之敵，被送到各地拘留營。移民第二代的是松豐三郎（Fred Korematsu）起身反抗，以他為名的判決，終成美國法律史上記錄種族壓迫的重要一頁。類似日裔移民的故事，由大塚茱麗（Julie Otsuka）寫為小說《天皇蒙塵》。
 
@@ -2648,7 +2648,7 @@ PETA議題活動專員林婷憶指出，從台灣的《動保法》角度思考�
 
 你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75" alt="有你才有報導者"></div><p align="center"><em>有你才有報導者</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/pencil.png?w=800&ssl=1&quality=75" alt="有你才有報導者"></div><p align="center"><em>有你才有報導者</em></p>
 
 這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
 
@@ -2660,11 +2660,11 @@ PETA議題活動專員林婷憶指出，從台灣的《動保法》角度思考�
 
 衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75" alt="報導者學院"></div><p align="center"><em>報導者學院</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-desktop.png?w=800&ssl=1&quality=75" alt="報導者學院"></div><p align="center"><em>報導者學院</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-mobile.png?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/ciao.png?w=800&ssl=1&quality=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
 
 
 ---
@@ -2752,11 +2752,11 @@ PETA議題活動專員林婷憶指出，從台灣的《動保法》角度思考�
 
 本書將東亞人民的實際經驗與集體記憶納入更廣大的敘述中，一方面讓日德義成為第二次「世界」大戰的共同主角，另方面則藉此呈現交戰雙方在軍事、經濟、戰略及道德層面上的考量、計算與失算，因此整體而言並不如戰勝國之後所宣稱的那樣為自由和民主而戰。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20210830170934-fe040619b37741c0240c0019b6960170-w400.jpg?w=800&ssl=1&quality=75" alt="陳昭如／這裡人人皆平等──戰爭下的美國「集中營」"></div><p align="center"><em>陳昭如／這裡人人皆平等──戰爭下的美國「集中營」</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20210830170934-fe040619b37741c0240c0019b6960170-w400.jpg&q=75" alt="陳昭如／這裡人人皆平等──戰爭下的美國「集中營」"></div><p align="center"><em>陳昭如／這裡人人皆平等──戰爭下的美國「集中營」</em></p>
 
 珍珠港事變後，美國裡超過11萬名日裔被視為國家之敵，被送到各地拘留營。移民第二代的是松豐三郎（Fred Korematsu）起身反抗，以他為名的判決，終成美國法律史上記錄種族壓迫的重要一頁。類似日裔移民的故事，由大塚茱麗（Julie Otsuka）寫為小說《天皇蒙塵》。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20231025152938-5be01baf3f8b3ea9c00954e69219d415-w400.jpg?w=800&ssl=1&quality=75" alt="沖繩戰役中最不忍直視的一頁：萬名「戰歿」的孩子們"></div><p align="center"><em>沖繩戰役中最不忍直視的一頁：萬名「戰歿」的孩子們</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20231025152938-5be01baf3f8b3ea9c00954e69219d415-w400.jpg&q=75" alt="沖繩戰役中最不忍直視的一頁：萬名「戰歿」的孩子們"></div><p align="center"><em>沖繩戰役中最不忍直視的一頁：萬名「戰歿」的孩子們</em></p>
 
 沖繩為紀念戰後50週年建立「和平之礎」，銘刻所有沖繩戰中死亡的人名，不因國籍、人種有別，也不區分敵我，旨在向世界傳達戰爭的悲慘和無意義。然而，究竟有多少孩子被捲入沖繩戰，在戰場上活下來或喪命？
 
@@ -2780,7 +2780,7 @@ PETA議題活動專員林婷憶指出，從台灣的《動保法》角度思考�
 
 你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75" alt="有你才有報導者"></div><p align="center"><em>有你才有報導者</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/pencil.png?w=800&ssl=1&quality=75" alt="有你才有報導者"></div><p align="center"><em>有你才有報導者</em></p>
 
 這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
 
@@ -2792,11 +2792,11 @@ PETA議題活動專員林婷憶指出，從台灣的《動保法》角度思考�
 
 衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75" alt="報導者學院"></div><p align="center"><em>報導者學院</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-desktop.png?w=800&ssl=1&quality=75" alt="報導者學院"></div><p align="center"><em>報導者學院</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-mobile.png?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/ciao.png?w=800&ssl=1&quality=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
 
 
 ---
@@ -2912,7 +2912,7 @@ PETA議題活動專員林婷憶指出，從台灣的《動保法》角度思考�
 
 你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75" alt="有你才有報導者"></div><p align="center"><em>有你才有報導者</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/pencil.png?w=800&ssl=1&quality=75" alt="有你才有報導者"></div><p align="center"><em>有你才有報導者</em></p>
 
 這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
 
@@ -2924,11 +2924,11 @@ PETA議題活動專員林婷憶指出，從台灣的《動保法》角度思考�
 
 衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75" alt="報導者學院"></div><p align="center"><em>報導者學院</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-desktop.png?w=800&ssl=1&quality=75" alt="報導者學院"></div><p align="center"><em>報導者學院</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-mobile.png?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/ciao.png?w=800&ssl=1&quality=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
 
 
 ---
@@ -3022,7 +3022,7 @@ PETA議題活動專員林婷憶指出，從台灣的《動保法》角度思考�
 
 你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75" alt="有你才有報導者"></div><p align="center"><em>有你才有報導者</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/pencil.png?w=800&ssl=1&quality=75" alt="有你才有報導者"></div><p align="center"><em>有你才有報導者</em></p>
 
 這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
 
@@ -3034,11 +3034,11 @@ PETA議題活動專員林婷憶指出，從台灣的《動保法》角度思考�
 
 衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75" alt="報導者學院"></div><p align="center"><em>報導者學院</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-desktop.png?w=800&ssl=1&quality=75" alt="報導者學院"></div><p align="center"><em>報導者學院</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-mobile.png?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/ciao.png?w=800&ssl=1&quality=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
 
 
 ---
@@ -3192,7 +3192,7 @@ PETA議題活動專員林婷憶指出，從台灣的《動保法》角度思考�
 
 你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75" alt="有你才有報導者"></div><p align="center"><em>有你才有報導者</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/pencil.png?w=800&ssl=1&quality=75" alt="有你才有報導者"></div><p align="center"><em>有你才有報導者</em></p>
 
 這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
 
@@ -3204,11 +3204,11 @@ PETA議題活動專員林婷憶指出，從台灣的《動保法》角度思考�
 
 衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75" alt="報導者學院"></div><p align="center"><em>報導者學院</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-desktop.png?w=800&ssl=1&quality=75" alt="報導者學院"></div><p align="center"><em>報導者學院</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-mobile.png?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/ciao.png?w=800&ssl=1&quality=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
 
 
 ---
@@ -3384,7 +3384,7 @@ PETA議題活動專員林婷憶指出，從台灣的《動保法》角度思考�
 
 你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75" alt="有你才有報導者"></div><p align="center"><em>有你才有報導者</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/pencil.png?w=800&ssl=1&quality=75" alt="有你才有報導者"></div><p align="center"><em>有你才有報導者</em></p>
 
 這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
 
@@ -3396,11 +3396,11 @@ PETA議題活動專員林婷憶指出，從台灣的《動保法》角度思考�
 
 衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75" alt="報導者學院"></div><p align="center"><em>報導者學院</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-desktop.png?w=800&ssl=1&quality=75" alt="報導者學院"></div><p align="center"><em>報導者學院</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-mobile.png?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/ciao.png?w=800&ssl=1&quality=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
 
 
 ---
@@ -3452,7 +3452,7 @@ EP11、EP12｜ 最熱門的蝸居、最奇葩的裝潢：台灣租屋市場的�
 
 《報導者》是一個什麼樣的媒體？營運經費來自哪裡？未來目標又是什麼？
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20200212172443-e31445bfccae7dd3bfec5cd3aebeec06-w400.jpg?w=800&ssl=1&quality=75" alt="五個方法掌握報導者"></div><p align="center"><em>五個方法掌握報導者</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20200212172443-e31445bfccae7dd3bfec5cd3aebeec06-w400.jpg&q=75" alt="五個方法掌握報導者"></div><p align="center"><em>五個方法掌握報導者</em></p>
 
 想知道《報導者》今天發布了什麼報導嗎？總是因各式演算法而漏接《報導者》的最新消息嗎？別擔心，我們整理支持方案、Web App與Podcast等訂閱方法，讓你成為第一時間掌握《報導者》的人！
 
@@ -3472,7 +3472,7 @@ EP11、EP12｜ 最熱門的蝸居、最奇葩的裝潢：台灣租屋市場的�
 
 你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75" alt="有你才有報導者"></div><p align="center"><em>有你才有報導者</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/pencil.png?w=800&ssl=1&quality=75" alt="有你才有報導者"></div><p align="center"><em>有你才有報導者</em></p>
 
 這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
 
@@ -3484,11 +3484,11 @@ EP11、EP12｜ 最熱門的蝸居、最奇葩的裝潢：台灣租屋市場的�
 
 衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75" alt="報導者學院"></div><p align="center"><em>報導者學院</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-desktop.png?w=800&ssl=1&quality=75" alt="報導者學院"></div><p align="center"><em>報導者學院</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-mobile.png?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/ciao.png?w=800&ssl=1&quality=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
 
 
 ---
@@ -3684,7 +3684,7 @@ Isabelle長期探索生命與檔案之間的交會點，培養皿一直是她創
 
 你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75" alt="有你才有報導者"></div><p align="center"><em>有你才有報導者</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/pencil.png?w=800&ssl=1&quality=75" alt="有你才有報導者"></div><p align="center"><em>有你才有報導者</em></p>
 
 這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
 
@@ -3696,11 +3696,11 @@ Isabelle長期探索生命與檔案之間的交會點，培養皿一直是她創
 
 衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75" alt="報導者學院"></div><p align="center"><em>報導者學院</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-desktop.png?w=800&ssl=1&quality=75" alt="報導者學院"></div><p align="center"><em>報導者學院</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-mobile.png?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/ciao.png?w=800&ssl=1&quality=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
 
 
 ---
@@ -3796,7 +3796,7 @@ Isabelle長期探索生命與檔案之間的交會點，培養皿一直是她創
 
 你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75" alt="有你才有報導者"></div><p align="center"><em>有你才有報導者</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/pencil.png?w=800&ssl=1&quality=75" alt="有你才有報導者"></div><p align="center"><em>有你才有報導者</em></p>
 
 這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
 
@@ -3808,11 +3808,11 @@ Isabelle長期探索生命與檔案之間的交會點，培養皿一直是她創
 
 衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75" alt="報導者學院"></div><p align="center"><em>報導者學院</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-desktop.png?w=800&ssl=1&quality=75" alt="報導者學院"></div><p align="center"><em>報導者學院</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-mobile.png?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/ciao.png?w=800&ssl=1&quality=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
 
 
 ---
@@ -3922,7 +3922,7 @@ Isabelle長期探索生命與檔案之間的交會點，培養皿一直是她創
 
 你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75" alt="有你才有報導者"></div><p align="center"><em>有你才有報導者</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/pencil.png?w=800&ssl=1&quality=75" alt="有你才有報導者"></div><p align="center"><em>有你才有報導者</em></p>
 
 這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
 
@@ -3934,11 +3934,11 @@ Isabelle長期探索生命與檔案之間的交會點，培養皿一直是她創
 
 衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75" alt="報導者學院"></div><p align="center"><em>報導者學院</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-desktop.png?w=800&ssl=1&quality=75" alt="報導者學院"></div><p align="center"><em>報導者學院</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-mobile.png?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/ciao.png?w=800&ssl=1&quality=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
 
 
 ---
@@ -3992,7 +3992,7 @@ Isabelle長期探索生命與檔案之間的交會點，培養皿一直是她創
 
 陽明交大土木工程學系副教授趙韋安解釋，當米克拉颱風可能帶來大雨讓堰塞湖溢流時間提前，應變團隊在極短時間內能做的只有撤離；但颱風帶來的預期雨量不如預期，溢流時間往後延，就有時間派出特遣隊，尋找更靠近堰塞湖的地點以及通訊良好的地方，後續才能在較近的位置使用無人機空中勘察並快速回傳影像，更精確掌握堰塞湖狀況，「有多少應變時間，規劃能做多少事。」
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20260722202445-c3907c9b2bdd39ddc90597c58e81f37b-mobile.png?w=800&ssl=1&quality=55"></div>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20260722202445-c3907c9b2bdd39ddc90597c58e81f37b-mobile.png?w=800&ssl=1&quality=45"></div>
 
 不過，6月25日的實際降雨量不如預期，堰塞湖的水位持續維持在3成左右，且中央氣象署預報雨量又下修，6月26日下午4點花蓮分署解除黃色警戒，預估不會在48小時內溢流，花蓮縣政府的災害應變中心降為常態開設，預警性疏散的居民也得以返家。
 
@@ -4064,7 +4064,7 @@ Isabelle長期探索生命與檔案之間的交會點，培養皿一直是她創
 
 你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75" alt="有你才有報導者"></div><p align="center"><em>有你才有報導者</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/pencil.png?w=800&ssl=1&quality=75" alt="有你才有報導者"></div><p align="center"><em>有你才有報導者</em></p>
 
 這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
 
@@ -4076,11 +4076,11 @@ Isabelle長期探索生命與檔案之間的交會點，培養皿一直是她創
 
 衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75" alt="報導者學院"></div><p align="center"><em>報導者學院</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-desktop.png?w=800&ssl=1&quality=75" alt="報導者學院"></div><p align="center"><em>報導者學院</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-mobile.png?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/ciao.png?w=800&ssl=1&quality=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
 
 
 ---
@@ -4196,7 +4196,7 @@ Isabelle長期探索生命與檔案之間的交會點，培養皿一直是她創
 
 《報導者》根據警政署開放資料，盤點發生在全台119個圓環的4,696筆不重複傷亡事故數據，並依照圓環的大小、車道配置、常發生的事故類型分析，整理出台灣大車流量圓環設計的三大潛在安全問題。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20251223213014-ea8a43ce6f6c0a33690e68ddb802f93e-w400.png?w=800&ssl=1&quality=75" alt="2025圓環體檢_設計_新"></div><p align="center"><em>2025圓環體檢_設計_新</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20251223213014-ea8a43ce6f6c0a33690e68ddb802f93e-w400.png?w=800&ssl=1&quality=70" alt="2025圓環體檢_設計_新"></div><p align="center"><em>2025圓環體檢_設計_新</em></p>
 
 翻開台灣圓環改造年表，從2022年台南歸仁圓環以來，全台共有11個新設置、或舊圓環大幅度更新標誌標線、或從正交改為圓環⋯⋯本文分析這些變革的成效，也作為其他路口改造的參考。
 
@@ -4216,7 +4216,7 @@ Isabelle長期探索生命與檔案之間的交會點，培養皿一直是她創
 
 你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75" alt="有你才有報導者"></div><p align="center"><em>有你才有報導者</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/pencil.png?w=800&ssl=1&quality=75" alt="有你才有報導者"></div><p align="center"><em>有你才有報導者</em></p>
 
 這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
 
@@ -4228,11 +4228,11 @@ Isabelle長期探索生命與檔案之間的交會點，培養皿一直是她創
 
 衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75" alt="報導者學院"></div><p align="center"><em>報導者學院</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-desktop.png?w=800&ssl=1&quality=75" alt="報導者學院"></div><p align="center"><em>報導者學院</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-mobile.png?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/ciao.png?w=800&ssl=1&quality=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
 
 
 ---
@@ -4340,7 +4340,7 @@ SoundOn｜ https://bit.ly/39XGpdy
 
 你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75" alt="有你才有報導者"></div><p align="center"><em>有你才有報導者</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/pencil.png?w=800&ssl=1&quality=75" alt="有你才有報導者"></div><p align="center"><em>有你才有報導者</em></p>
 
 這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
 
@@ -4352,11 +4352,11 @@ SoundOn｜ https://bit.ly/39XGpdy
 
 衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75" alt="報導者學院"></div><p align="center"><em>報導者學院</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-desktop.png?w=800&ssl=1&quality=75" alt="報導者學院"></div><p align="center"><em>報導者學院</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-mobile.png?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/ciao.png?w=800&ssl=1&quality=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
 
 
 ---
@@ -4372,7 +4372,7 @@ SoundOn｜ https://bit.ly/39XGpdy
 
 《報導者》能持續不受任何政治與廣告干預走到現在，仰賴所有捐款者的支持。我們深知自己還有許多不足之處，期待所有讀者、捐款者給予鞭策指教。希望每一筆捐款匯聚成持續改變的力量，與我們一起走更長遠的路。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20210208145233-fcf73a95c56d6ec43939c0408bbaf27c-mobile.JPG?w=800&ssl=1&quality=60" alt="2020影響力報告內頁圖"></div><p align="center"><em>2020影響力報告內頁圖</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20210208145233-fcf73a95c56d6ec43939c0408bbaf27c-mobile.JPG?w=800&ssl=1&quality=55" alt="2020影響力報告內頁圖"></div><p align="center"><em>2020影響力報告內頁圖</em></p>
 
 創立4年、獲得超過40座國內外專業新聞獎項之後，《報導者》第一份影響力報告出爐，完整呈現《報導者》走過的路。
 
@@ -4396,7 +4396,7 @@ SoundOn｜ https://bit.ly/39XGpdy
 
 想知道《報導者》今天發布了什麼報導嗎？總是因各式演算法而漏接《報導者》的最新消息嗎？別擔心，我們整理支持方案、Web App與Podcast等訂閱方法，讓你成為第一時間掌握《報導者》的人！
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20180813113921-290be71d8fc6e824646e5c9598c148ec-w400.png?w=800&ssl=1&quality=75" alt="常見問題"></div><p align="center"><em>常見問題</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20180813113921-290be71d8fc6e824646e5c9598c148ec-w400.png&q=75" alt="常見問題"></div><p align="center"><em>常見問題</em></p>
 
 《報導者》是一個什麼樣的媒體？營運經費來自哪裡？未來目標又是什麼？
 
@@ -4416,7 +4416,7 @@ SoundOn｜ https://bit.ly/39XGpdy
 
 你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75" alt="有你才有報導者"></div><p align="center"><em>有你才有報導者</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/pencil.png?w=800&ssl=1&quality=75" alt="有你才有報導者"></div><p align="center"><em>有你才有報導者</em></p>
 
 這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
 
@@ -4428,11 +4428,11 @@ SoundOn｜ https://bit.ly/39XGpdy
 
 衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75" alt="報導者學院"></div><p align="center"><em>報導者學院</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-desktop.png?w=800&ssl=1&quality=75" alt="報導者學院"></div><p align="center"><em>報導者學院</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-mobile.png?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/ciao.png?w=800&ssl=1&quality=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
 
 
 ---
@@ -4484,7 +4484,7 @@ SoundOn｜ https://bit.ly/39XGpdy
 
 你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75" alt="有你才有報導者"></div><p align="center"><em>有你才有報導者</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/pencil.png?w=800&ssl=1&quality=75" alt="有你才有報導者"></div><p align="center"><em>有你才有報導者</em></p>
 
 這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
 
@@ -4496,11 +4496,11 @@ SoundOn｜ https://bit.ly/39XGpdy
 
 衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75" alt="報導者學院"></div><p align="center"><em>報導者學院</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-desktop.png?w=800&ssl=1&quality=75" alt="報導者學院"></div><p align="center"><em>報導者學院</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-mobile.png?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/ciao.png?w=800&ssl=1&quality=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
 
 
 ---
@@ -4550,7 +4550,7 @@ SoundOn｜ https://bit.ly/39XGpdy
 
 你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75" alt="有你才有報導者"></div><p align="center"><em>有你才有報導者</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/pencil.png?w=800&ssl=1&quality=75" alt="有你才有報導者"></div><p align="center"><em>有你才有報導者</em></p>
 
 這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
 
@@ -4562,11 +4562,11 @@ SoundOn｜ https://bit.ly/39XGpdy
 
 衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75" alt="報導者學院"></div><p align="center"><em>報導者學院</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-desktop.png?w=800&ssl=1&quality=75" alt="報導者學院"></div><p align="center"><em>報導者學院</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-mobile.png?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/ciao.png?w=800&ssl=1&quality=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
 
 
 ---
@@ -4598,7 +4598,7 @@ SoundOn｜ https://bit.ly/39XGpdy
 
 你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75" alt="有你才有報導者"></div><p align="center"><em>有你才有報導者</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/pencil.png?w=800&ssl=1&quality=75" alt="有你才有報導者"></div><p align="center"><em>有你才有報導者</em></p>
 
 這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
 
@@ -4610,11 +4610,11 @@ SoundOn｜ https://bit.ly/39XGpdy
 
 衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75" alt="報導者學院"></div><p align="center"><em>報導者學院</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-desktop.png?w=800&ssl=1&quality=75" alt="報導者學院"></div><p align="center"><em>報導者學院</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-mobile.png?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/ciao.png?w=800&ssl=1&quality=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
 
 
 ---
@@ -4666,7 +4666,7 @@ SoundOn｜ https://bit.ly/39XGpdy
 
 你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75" alt="有你才有報導者"></div><p align="center"><em>有你才有報導者</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/pencil.png?w=800&ssl=1&quality=75" alt="有你才有報導者"></div><p align="center"><em>有你才有報導者</em></p>
 
 這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
 
@@ -4678,8 +4678,8 @@ SoundOn｜ https://bit.ly/39XGpdy
 
 衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75" alt="報導者學院"></div><p align="center"><em>報導者學院</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-desktop.png?w=800&ssl=1&quality=75" alt="報導者學院"></div><p align="center"><em>報導者學院</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-mobile.png?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/ciao.png?w=800&ssl=1&quality=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>

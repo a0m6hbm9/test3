@@ -1,11 +1,3 @@
-### Government to propose £150 fee on all households to fund
-
-*2026-12-16 05:59*
-
-The prime minister says "everybody will be asked to contribute" under the new model, which will see the licence fee cut from £180.
-
-
----
 ### Watch: Burnham on importance of BBC in 'an era of misinformation'
 
 *2026-12-16 06:05*
@@ -38,14 +30,6 @@ The two-day summit hosted at Trump's golf resort in Miami ends with the war in U
 
 
 ---
-### US immigration agent charged with murder over Alex Pretti shooting
-
-*2026-12-16 00:07*
-
-Border Patrol agent Jesus Ochoa faces two counts of murder over the killing of Pretti, a US citizen, whose death sparked nationwide protests.
-
-
----
 ### Harry and Meghan share Christmas card with Archie and Lilibet at their home
 
 *2026-12-15 22:01*
@@ -54,11 +38,11 @@ The couple's wedding photographer Chris Allerton took the Christmas picture at t
 
 
 ---
-### Unrest challenges Lebanese government's pledge to disarm Hezbollah
+### US immigration agent charged with murder over Alex Pretti shooting
 
-*2026-12-16 06:09*
+*2026-12-16 00:07*
 
-At the heart of the standoff is an issue that has long divided the country: Hezbollah's arsenal, and the question of who has the right to keep weapons.
+Border Patrol agent Jesus Ochoa faces two counts of murder over the killing of Pretti, a US citizen, whose death sparked nationwide protests.
 
 
 ---
@@ -67,6 +51,14 @@ At the heart of the standoff is an issue that has long divided the country: Hezb
 *2026-12-16 00:16*
 
 If the trial gets the go-ahead it could be an important step towards the wider use of drones for deliveries.
+
+
+---
+### Unrest challenges Lebanese government's pledge to disarm Hezbollah
+
+*2026-12-16 06:09*
+
+At the heart of the standoff is an issue that has long divided the country: Hezbollah's arsenal, and the question of who has the right to keep weapons.
 
 
 ---
@@ -206,6 +198,14 @@ After a spell on the sidelines, Rayan Cherki showcased his talent as holders Man
 
 
 ---
+### The visually impaired 'climbing nerd' whose summit keeps getting higher
+
+*2026-12-16 06:44*
+
+Abbie Robinson thought she had reached the summit of her sport, so quit. Then climbing was added to the Paralympics.
+
+
+---
 ### Teenager Self becomes second-youngest main-draw winner
 
 *2026-12-15 17:14*
@@ -235,11 +235,3 @@ England captain Joe Root says he is “incredibly grateful” for the influence 
 *2026-12-15 12:55*
 
 Former Manchester United forward Wayne Rooney says captain Bruno Fernandes, Marcus Rashford, Luke Shaw and Harry Maguire should not still be at the club.
-
-
----
-### Is Man City appeal the beginning of the end or just the end of the beginning?
-
-*2026-12-15 14:48*
-
-It is the story that seemingly has no definitive end point - but when will we finally find out what is going to happen to Man City?

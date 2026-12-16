@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.rfi.fr/cn/</id>
   <title><![CDATA[法廣 RFI 華語（France Médias Monde）]]></title>
-  <updated>2026-12-16T03:31:55+00:00</updated>
+  <updated>2026-12-16T06:03:54+00:00</updated>
   <author>
     <name>法廣 RFI 華語（France Médias Monde）</name>
   </author>
@@ -281,131 +281,173 @@
     <published>2026-12-15T18:48:22+00:00</published>
   </entry>
   <entry>
-    <id>https://www.rfi.fr/cn/%E8%B4%A2%E7%BB%8F%E5%BF%AB%E8%AE%AF/20261216-%E5%BE%B7%E5%B7%9E%E5%B7%9E%E9%95%BF%E5%AE%A3%E5%B8%83-%E5%8F%B0%E7%A7%AF%E7%94%B5%E5%B0%86%E7%A0%B8%E9%80%BE220%E4%BA%BF%E7%BE%8E%E5%85%83%E5%9C%A8%E5%BD%93%E5%9C%B0%E5%BB%BA%E6%99%B6%E7%89%87%E5%8E%82</id>
-    <title><![CDATA[德州州长宣布 台积电将砸逾220亿美元在当地建晶片厂]]></title>
-    <updated>2026-12-16T03:31:55+00:00</updated>
+    <id>https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85%E6%8A%A5%E9%81%93/20261216-%E5%B7%9D%E6%99%AE%E6%8E%A7%E5%91%8Abbc%E8%AF%BD%E8%B0%A4%E6%A1%88-%E9%A2%84%E5%AE%9A%E6%98%8E%E5%B9%B41%E6%9C%88%E6%8E%A5%E5%8F%97%E8%AF%81%E8%AF%8D%E8%AE%AF%E9%97%AE</id>
+    <title><![CDATA[川普控告BBC诽谤案　预定明年1月接受证词讯问]]></title>
+    <updated>2026-12-16T06:03:54+00:00</updated>
     <author>
       <name>RFI - 法国国际广播电台</name>
     </author>
     <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&amp;q=75"/>
 </p>
-<p>德州州长宣布 台积电将砸逾220亿美元在当地建晶片厂
+<p>（法新社华盛顿15日电）    美国总统川普针对英国广播公司（BBC）提出的数十亿美元诽谤诉讼，预定下个月接受证词讯问（deposition）。
 </p>
-<p>（法新社华盛顿15日电） 美国德州州长艾波特（Greg Abbott）今天宣布，台积电将投资超过220亿美元（约新台币7285亿元），在德州东南部兴建一座晶片厂。
+<p>发表时间： 16/12/2026 - 07:03
+</p>
+<p>法官康兹（Jeffrey Kuntz）今天批准双方律师拟定的安排，川普将于明年1月19日及20日接受讯问。两天讯问时间合计7小时，但具体地点尚未公布。
+</p>
+<p>川普指控BBC在一部纪录片中以误导性的剪辑手法，让观众以为他在2021年1月6日要求支持者前往美国国会大厦时，是在煽动暴力。
+</p>
+<p>当时，群众闯入国会大厦，试图阻止民主党籍总统当选人拜登的胜选结果获得正式认证。
+</p>
+<p>BBC已为相关剪辑方式道歉，此事导致多名高阶主管辞职，但BBC否认这些剪辑对川普造成任何实质损害。
+</p>
+<p>川普针对这项诽谤指控，以及另一项依据佛罗里达州消费者保护法提出的诉讼请求，各要求至少50亿美元赔偿。
+</p>
+<p>康兹已驳回BBC要求撤销诽谤诉讼的声请，但对川普依佛罗里达州消费者保护法提出的诉讼请求予以驳回。
+</p>
+<p>川普在两个总统任期内，将抨击媒体作为其政治风格的重要特色。他经常侮辱记者，也曾试图禁止刊播批评性报导的媒体进入白宫。（编译：徐睿承）
+</p>]]></content>
+    <link href="https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85%E6%8A%A5%E9%81%93/20261216-%E5%B7%9D%E6%99%AE%E6%8E%A7%E5%91%8Abbc%E8%AF%BD%E8%B0%A4%E6%A1%88-%E9%A2%84%E5%AE%9A%E6%98%8E%E5%B9%B41%E6%9C%88%E6%8E%A5%E5%8F%97%E8%AF%81%E8%AF%8D%E8%AE%AF%E9%97%AE"/>
+    <summary><![CDATA[（法新社华盛顿15日电）    美国总统川普针对英国广播公司（BBC）提出的数十亿美元诽谤诉讼，预定下个月接受证词讯问（deposition）。]]></summary>
+    <published>2026-12-16T06:03:54+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85%E6%8A%A5%E9%81%93/20261216-%E7%A7%91%E6%8A%80%E5%B7%A8%E5%A4%B4%E6%8F%AD%E4%BF%84%E4%BC%81%E6%BB%A5%E7%94%A8ai%E8%AE%BE%E9%99%B7%E9%98%B1-%E8%AF%B1%E9%AA%97%E5%B9%B4%E8%BD%BB%E7%94%B7%E6%80%A7%E8%B5%B4%E4%B9%8C%E5%8F%82%E6%88%98</id>
+    <title><![CDATA[科技巨头揭俄企滥用AI设陷阱　诱骗年轻男性赴乌参战]]></title>
+    <updated>2026-12-16T06:03:53+00:00</updated>
+    <author>
+      <name>RFI - 法国国际广播电台</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&amp;q=75"/>
+</p>
+<p>（法新社巴黎15日电）    科技巨头Meta、OpenAI和Anthropic今天表示，3家公司首度联手揭露一家俄罗斯公司利用人工智慧（AI）工具设下诈骗陷阱，诱骗年轻男性前往乌克兰参战。
+</p>
+<p>发表时间： 16/12/2026 - 07:03
+</p>
+<p>3家公司表示，这家位于莫斯科的企业锁定经济弱势、正在求职的辛巴威、刚果民主共和国和厄瓜多等20多国民众为目标。
+</p>
+<p>Anthropic指出，据信这项行动至少诱骗了15名外籍男性前往俄罗斯，他们可能在不知情或受到误导的情况下加入俄罗斯军队。
+</p>
+<p>Anthropic在声明中表示：「我们公开这起案件的相关细节，是希望协助其他平台辨识自家服务是否出现类似活动。」
+</p>
+<p>Anthropic还说，此举目的在于协助各界及早侦测并瓦解未来类似行动。
+</p>
+<p>Meta、OpenAI和Anthropic说，这是他们首度共同协调、公开揭露诈骗行动。
+</p>
+<p>OpenAI情报与调查团队（Intelligence and Investigations team）首席研究员尼莫（Ben Nimmo）告诉记者：「我们分享这些调查结果，是希望提醒那些可能成为目标的民众，注意这些诈骗手法和其对人身安全构成的风险。」
+</p>
+<p>随着俄乌战争即将迈入第5年，外界认为俄军已蒙受重大损失；近期屡传有招募人员开出数千美元高额奖金，诱骗年轻男子前往俄罗斯，应徵待遇优渥的民间工作，或在军中担任非战斗职务。
+</p>
+<p>据报这些男子抵达俄罗斯后，不仅拿不到承诺的报酬，还被迫前往乌克兰前线服役。
+</p>
+<p>Meta、OpenAI和Anthropic调查发现，总部位于莫斯科的SKALA科技公司（SKALA Technologies）利用AI工具，透过Meta旗下的社群平台脸书（Facebook）及通讯软体WhatsApp等管道，接触远比以往更多的潜在招募对象。
+</p>
+<p>OpenAI指出，这项行动透过假新闻网站、社群媒体行销，以及横跨60多个平台活动扩大影响力。
+</p>
+<p>OpenAI在报告中表示，这项行动涉及数十个不同平台，「是我们迄今发现诈骗行动中技术最复杂、跨越最多平台的一套运作架构」。
+</p>
+<p>OpenAI指出，SKALA声称其广告与社群媒体贴文吸引超过7万人回应，但根据该公司掌握的纪录，自2025年以来，SKALA实际招募人数可能仅约70人。
+</p>
+<p>Meta、OpenAI和Anthropic说，SKALA和其他类似组织使用大量不同的科技服务，使各界难以有效阻断其活动。
+</p>
+<p>Anthropic在声明中表示：「没有任何一家企业能掌握其整体行动全貌，单靠封锁个别帐号并不足以阻止这些网络运作。」
+</p>
+<p>Anthropic威胁情报部门主管克雷恩（Jacob Klein）表示，公司打算持续与其他AI实验室合作，「希望藉此提高整个产业在推动安全措施方面的标准」。
+</p>]]></content>
+    <link href="https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85%E6%8A%A5%E9%81%93/20261216-%E7%A7%91%E6%8A%80%E5%B7%A8%E5%A4%B4%E6%8F%AD%E4%BF%84%E4%BC%81%E6%BB%A5%E7%94%A8ai%E8%AE%BE%E9%99%B7%E9%98%B1-%E8%AF%B1%E9%AA%97%E5%B9%B4%E8%BD%BB%E7%94%B7%E6%80%A7%E8%B5%B4%E4%B9%8C%E5%8F%82%E6%88%98"/>
+    <summary><![CDATA[（法新社巴黎15日电）    科技巨头Meta、OpenAI和Anthropic今天表示，3家公司首度联手揭露一家俄罗斯公司利用人工智慧（AI）工具设下诈骗陷阱，诱骗年轻男性前往乌克兰参战。]]></summary>
+    <published>2026-12-16T06:03:53+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.rfi.fr/cn/%E7%A7%91%E5%AD%A6%E6%96%B0%E7%9F%A5/20261216-%E7%BE%8Efda%E6%A0%B8%E5%87%86%E8%A1%80%E6%B6%B2%E6%A3%80%E6%B5%8B%E4%BA%A7%E5%93%81galleri-%E4%B8%80%E6%AC%A1%E6%8A%BD%E8%A1%80%E7%AD%9B%E6%A3%80%E5%A4%9A%E7%A7%8D%E7%99%8C%E7%97%87</id>
+    <title><![CDATA[美FDA核准血液检测产品Galleri　一次抽血筛检多种癌症]]></title>
+    <updated>2026-12-16T06:03:53+00:00</updated>
+    <author>
+      <name>RFI - 法国国际广播电台</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&amp;q=75"/>
+</p>
+<p>（法新社华盛顿15日电）    美国食品暨药物管理局（FDA）今天核准一款处方血液检测产品，可透过一次抽血筛检多种癌症。
+</p>
+<p>发表时间： 16/12/2026 - 07:03
+</p>
+<p>这款名为Galleri的产品由生技公司Grail研发，获准用于50岁以上、目前未因疑似罹癌而接受进一步评估的成年人。
+</p>
+<p>FDA表示，这项核准是根据两项大型临床研究结果，其中一项在美国与加拿大涵盖3.5万名受试者，另一项则在英国招募14万名受试者。
+</p>
+<p>FDA医疗器材暨放射健康中心主任塔佛（Michelle Tarver）在声明中表示：「今天这项核准，对癌症筛检而言是重要里程碑。」
+</p>
+<p>「患者和医师首度拥有FDA核准的选项，可用于检测数十种癌症讯号，包括许多目前尚无建议筛检方式的癌症，若非透过此项检测，这些癌症可能被忽略而未能及时发现。」
+</p>
+<p>Grail执行长欧夫曼（Josh Ofman）也盛赞这是「癌症筛检及多癌症检测领域的关键时刻」。
+</p>
+<p>美国癌症学会（American Cancer Society）预估，2026年美国新增约210万癌症病例，有近63万人死于癌症，其中约58%的死亡病例属于目前没有指引建议筛检方式的癌症，因此确诊时往往已属晚期，例如胰脏癌、卵巢癌和肝癌。
+</p>
+<p>FDA表示，希望Galleri能在这些癌症仍有机会透过治疗治愈阶段将其侦测出来，对于已有建议筛检方式的癌症，这项检测也能发挥辅助作用，在常规筛检的间隔期间发现癌症。
+</p>
+<p>Galleri透过分析癌细胞释放至血液中的微量DNA片段，寻找癌症特有的讯号。癌细胞带有特定标记，称为甲基化模式（methylation patterns），与健康细胞不同。
+</p>
+<p>在北美与英国的临床试验中，针对未罹癌的受试者，这项检测正确呈现阴性结果的比率超过99%。在北美试验中，阳性预测值为77%，意味检测结果呈阳性的人当中，有77%确实罹患癌症。
+</p>
+<p>FDA先前将Galleri认定为突破性医疗器材，这次予以正式核准，可能有助扩大采用范围，并促使保险公司提供给付。
+</p>
+<p>Grail表示，这项检测的定价将立即从949美元（约新台币3万1430元）调降至799美元（约新台币2万6460元）。
+</p>]]></content>
+    <link href="https://www.rfi.fr/cn/%E7%A7%91%E5%AD%A6%E6%96%B0%E7%9F%A5/20261216-%E7%BE%8Efda%E6%A0%B8%E5%87%86%E8%A1%80%E6%B6%B2%E6%A3%80%E6%B5%8B%E4%BA%A7%E5%93%81galleri-%E4%B8%80%E6%AC%A1%E6%8A%BD%E8%A1%80%E7%AD%9B%E6%A3%80%E5%A4%9A%E7%A7%8D%E7%99%8C%E7%97%87"/>
+    <summary><![CDATA[（法新社华盛顿15日电）    美国食品暨药物管理局（FDA）今天核准一款处方血液检测产品，可透过一次抽血筛检多种癌症。]]></summary>
+    <published>2026-12-16T06:03:53+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85%E6%8A%A5%E9%81%93/20261216-%E7%94%98%E8%82%83%E5%9C%B0%E9%9C%87-%E6%97%A5%E7%9B%B8%E9%AB%98%E5%B8%82%E5%9C%A8g20%E5%90%91%E4%B9%A0%E8%BF%91%E5%B9%B3%E8%A1%A8%E8%BE%BE%E6%85%B0%E9%97%AE</id>
+    <title><![CDATA[甘肃地震 日相高市在G20向习近平表达慰问]]></title>
+    <updated>2026-12-16T05:31:50+00:00</updated>
+    <author>
+      <name>RFI - 法国国际广播电台</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&amp;q=75"/>
+</p>
+<p>甘肃地震 日相高市在G20向习近平表达慰问
+</p>
+<p>（法新社迈阿密15日电） 日相高市早苗这次出席美国G20期间，连续两天接触中国国家主席习近平。她表示，向习近平慰问甘肃省近期的地震灾情。
 </p>
 <p>将 RFI 添加到 Google 收藏夹中
 </p>
 <p>以便在搜索结果中优先显示 RFI 的内容。
 </p>
-<p>艾波特在新闻稿中表示，这项计画「将创造数千个德州工作机会，带来跨世代的深远影响」。
+<p>关于与习近平短暂交谈，高市今天表示，「昨天就再度见面寒暄的同时，也就中国发生地震表达慰问。今天上午也询问受灾后的情况，询问是否需要日本提供援助。而习主席就慰问表达谢意的同时，说明救灾情况。」
 </p>
-<p>他同时指出，这项投资也将透过强化关键的美国国内供应链来提升国家安全，并确保驱动未来的最先进晶片「是在我们伟大的德州制造」。
+<p>高市接着表示，「日中关系有长年的累积，将全面推动战略性互惠关系的同时，试图就共同的课题交换意见，推动对话以维护双方的国家利益，将持续构筑建设性且稳定的关系」。
+</p>
+<p>尽管双方短暂的交谈似乎聚焦在地震灾情，却仍是中日罕见的高层互动。因为中日关系因高市去年在国会有关「台湾有事」的发言，引发北京当局强烈不满，使两国关系近期恶化。
 </p>]]></content>
-    <link href="https://www.rfi.fr/cn/%E8%B4%A2%E7%BB%8F%E5%BF%AB%E8%AE%AF/20261216-%E5%BE%B7%E5%B7%9E%E5%B7%9E%E9%95%BF%E5%AE%A3%E5%B8%83-%E5%8F%B0%E7%A7%AF%E7%94%B5%E5%B0%86%E7%A0%B8%E9%80%BE220%E4%BA%BF%E7%BE%8E%E5%85%83%E5%9C%A8%E5%BD%93%E5%9C%B0%E5%BB%BA%E6%99%B6%E7%89%87%E5%8E%82"/>
-    <summary><![CDATA[（法新社华盛顿15日电）    美国德州州长艾波特（Greg Abbott）今天宣布，台积电将投资超过220亿美元（约新台币7285亿元），在德州东南部兴建一座晶片厂。]]></summary>
-    <published>2026-12-16T03:31:55+00:00</published>
+    <link href="https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85%E6%8A%A5%E9%81%93/20261216-%E7%94%98%E8%82%83%E5%9C%B0%E9%9C%87-%E6%97%A5%E7%9B%B8%E9%AB%98%E5%B8%82%E5%9C%A8g20%E5%90%91%E4%B9%A0%E8%BF%91%E5%B9%B3%E8%A1%A8%E8%BE%BE%E6%85%B0%E9%97%AE"/>
+    <summary><![CDATA[（法新社迈阿密15日电）    日相高市早苗这次出席美国G20期间，连续两天接触中国国家主席习近平。她表示，向习近平慰问甘肃省近期的地震灾情。]]></summary>
+    <published>2026-12-16T05:31:50+00:00</published>
   </entry>
   <entry>
-    <id>https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85%E6%8A%A5%E9%81%93/20261216-%E5%B7%9D%E6%99%AE%E4%B8%BA%E5%AF%B9%E4%BF%84%E7%AB%8B%E5%9C%BA%E8%BE%A9%E6%8A%A4%E7%A7%B0-%E7%9B%BC%E4%BF%84%E4%B9%8C%E8%BE%BE%E6%88%90%E5%92%8C%E5%B9%B3%E5%8D%8F%E8%AE%AE</id>
-    <title><![CDATA[川普为对俄立场辩护称　盼俄乌达成和平协议]]></title>
-    <updated>2026-12-16T01:31:51+00:00</updated>
+    <id>https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85%E6%8A%A5%E9%81%93/20261216-%E6%97%A5%E7%9B%B8%E9%AB%98%E5%B8%82-%E5%B7%9D%E6%99%AE%E6%89%BF%E8%AF%BA%E5%8D%8F%E5%8A%A9%E6%95%A6%E4%BF%83%E4%BF%84%E6%94%BE%E6%97%A5%E6%9C%AC%E8%AE%B0%E8%80%85</id>
+    <title><![CDATA[日相高市:川普承诺协助敦促俄放日本记者]]></title>
+    <updated>2026-12-16T05:31:49+00:00</updated>
     <author>
       <name>RFI - 法国国际广播电台</name>
     </author>
     <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&amp;q=75"/>
 </p>
-<p>川普为对俄立场辩护称 盼俄乌达成和平协议
-</p>
-<p>（法新社华盛顿15日电） 面对俄罗斯对乌克兰的战事，美国总统川普今天为自己对俄罗斯的立场辩护，表示他希望俄乌双方达成协议，并称自己与两国领导人都相处融洽。
+<p>（法新社迈阿密15日电） 日相高市早苗与美国总统川普今天在美国G20场边举行领袖会谈。高市表示，已经请美方协助日本记者被俄国拘留一事。
 </p>
 <p>将 RFI 添加到 Google 收藏夹中
 </p>
 <p>以便在搜索结果中优先显示 RFI 的内容。
 </p>
-<p>川普在他于迈阿密主办的20国集团（G20）峰会结束后的记者会上说：「我告诉你们，我来这里是为了促成和平。如果没有我，情况会比现在糟得多。」
+<p>日本「北海道新闻」记者今井裕纪被俄罗斯当局怀疑从事间谍活动，今年10月起持续被莫斯科当局拘留。
 </p>
-<p>川普还说，他与俄罗斯总统普丁（Vladimir Putin）的关系「是正面的，而不是负面的」。
+<p>高市表市，也在这场会谈请川普协助敦促俄国尽早释放今井裕纪。
+</p>
+<p>高市表示，川普回答「会妥善因应」。高市在之后的记者会表示，「我获得正面的答覆，对方确实愿意提供协助。」
 </p>]]></content>
-    <link href="https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85%E6%8A%A5%E9%81%93/20261216-%E5%B7%9D%E6%99%AE%E4%B8%BA%E5%AF%B9%E4%BF%84%E7%AB%8B%E5%9C%BA%E8%BE%A9%E6%8A%A4%E7%A7%B0-%E7%9B%BC%E4%BF%84%E4%B9%8C%E8%BE%BE%E6%88%90%E5%92%8C%E5%B9%B3%E5%8D%8F%E8%AE%AE"/>
-    <summary><![CDATA[（法新社华盛顿15日电）    面对俄罗斯对乌克兰的战事，美国总统川普今天为自己对俄罗斯的立场辩护，表示他希望俄乌双方达成协议，并称自己与两国领导人都相处融洽。]]></summary>
-    <published>2026-12-16T01:31:51+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85%E6%8A%A5%E9%81%93/20261216-%E5%B7%9D%E6%99%AE%E5%8A%A0%E6%B7%B1%E4%B8%8E%E6%B3%BD%E4%BC%A6%E6%96%AF%E5%9F%BA%E8%A3%82%E7%97%95-%E4%BF%84%E4%B9%8C%E6%88%98%E4%BA%89%E6%8A%A2%E5%8D%A0g20%E5%B3%B0%E4%BC%9A%E7%84%A6%E7%82%B9</id>
-    <title><![CDATA[川普加深与泽伦斯基裂痕　俄乌战争抢占G20峰会焦点]]></title>
-    <updated>2026-12-16T01:31:51+00:00</updated>
-    <author>
-      <name>RFI - 法国国际广播电台</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&amp;q=75"/>
-</p>
-<p>（法新社美国多罗15日电）    美国总统川普今天表示，他认为乌克兰总统泽伦斯基（Volodymyr Zelenskyy）并不想与俄罗斯达成和平协议，应该举行选举。这番言论加深外界对美欧领袖在20国集团（G20）峰会上出现重大分歧的忧虑。
-</p>
-<p>发表时间： 16/12/2026 - 02:31
-</p>
-<p>川普表示，他认为俄罗斯总统普丁（Vladimir Putin）已准备好达成协议，尽管俄军仍持续对乌克兰发动攻击。普丁昨天透过影片向峰会发表谈话，为俄罗斯入侵乌克兰的行动辩护。
-</p>
-<p>围绕乌克兰问题不断升高的紧张局势，打乱原本预定聚焦人工智慧（AI）与能源安全的峰会议程，也成为这场在川普佛州多罗（Doral）高尔夫球俱乐部举行、原本被视为重要外交盛会的焦点。
-</p>
-<p>川普在G20峰会后的记者会上表示：「我相信普丁想要达成协议。我不认为泽伦斯基想要达成协议。当然，我可能错了，但我就是不这么认为。」
-</p>
-<p>媒体询问，有报导指出，泽伦斯基曾表示，如果普丁同意结束战争，他就愿意下台，川普称「他应该这么做」，再次呼吁这位乌克兰领导人举行选举。
-</p>
-<p>川普表示，「我认为泽伦斯基应该举行选举」，并对人权团体及观察人士质疑俄罗斯选举公正性的说法不以为意。
-</p>
-<p>他说：「我们曾经历过多场战争，期间也举行过选举，我们并没有延后选举。」（编译：徐睿承）
-</p>]]></content>
-    <link href="https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85%E6%8A%A5%E9%81%93/20261216-%E5%B7%9D%E6%99%AE%E5%8A%A0%E6%B7%B1%E4%B8%8E%E6%B3%BD%E4%BC%A6%E6%96%AF%E5%9F%BA%E8%A3%82%E7%97%95-%E4%BF%84%E4%B9%8C%E6%88%98%E4%BA%89%E6%8A%A2%E5%8D%A0g20%E5%B3%B0%E4%BC%9A%E7%84%A6%E7%82%B9"/>
-    <summary><![CDATA[（法新社美国多罗15日电）    美国总统川普今天表示，他认为乌克兰总统泽伦斯基（Volodymyr Zelenskyy）并不想与俄罗斯达成和平协议，应该举行选举。这番言论加深外界对美欧领袖在20国集团（G20）峰会上出现重大分歧的忧虑。]]></summary>
-    <published>2026-12-16T01:31:51+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85%E6%8A%A5%E9%81%93/20261216-%E9%A9%AC%E5%85%8B%E5%AE%8F-%E5%85%A8%E7%90%83%E4%B8%8D%E5%BA%94%E7%AD%89%E5%88%B0%E7%81%BE%E9%9A%BE%E5%8F%91%E7%94%9F%E6%89%8D%E7%9D%80%E6%89%8B%E7%9B%91%E7%AE%A1ai</id>
-    <title><![CDATA[马克宏：全球不应等到灾难发生才着手监管AI]]></title>
-    <updated>2026-12-16T00:05:50+00:00</updated>
-    <author>
-      <name>RFI - 法国国际广播电台</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&amp;q=75"/>
-</p>
-<p>马克宏：全球不应等到灾难发生才着手监管AI
-</p>
-<p>（法新社迈阿密15日电） 人工智慧（AI）带来的资安风险引发国际关注，法国总统马克宏（Emmanuel Macron）今天呼吁加强AI监管。
-</p>
-<p>将 RFI 添加到 Google 收藏夹中
-</p>
-<p>以便在搜索结果中优先显示 RFI 的内容。
-</p>
-<p>马克宏在20国集团（G20）峰会结束后接受媒体访问时表示：「我们不应等到灾难发生了，才制定真正的监管措施。」
-</p>]]></content>
-    <link href="https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85%E6%8A%A5%E9%81%93/20261216-%E9%A9%AC%E5%85%8B%E5%AE%8F-%E5%85%A8%E7%90%83%E4%B8%8D%E5%BA%94%E7%AD%89%E5%88%B0%E7%81%BE%E9%9A%BE%E5%8F%91%E7%94%9F%E6%89%8D%E7%9D%80%E6%89%8B%E7%9B%91%E7%AE%A1ai"/>
-    <summary><![CDATA[（法新社迈阿密15日电）    人工智慧（AI）带来的资安风险引发国际关注，法国总统马克宏（Emmanuel Macron）今天呼吁加强AI监管。]]></summary>
-    <published>2026-12-16T00:05:50+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85%E6%8A%A5%E9%81%93/20261216-%E6%BE%B3%E6%B4%B2%E6%80%BB%E7%90%86-ai%E5%8A%A9%E9%95%BF%E7%BD%91%E6%94%BB%E6%88%90%E5%85%A8%E7%90%83%E9%97%AE%E9%A2%98-%E9%A1%BB%E8%AE%BE%E7%9B%91%E7%AE%A1%E6%8A%A4%E6%A0%8F</id>
-    <title><![CDATA[澳洲总理：AI助长网攻成全球问题　须设监管护栏]]></title>
-    <updated>2026-12-16T00:05:50+00:00</updated>
-    <author>
-      <name>RFI - 法国国际广播电台</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&amp;q=75"/>
-</p>
-<p>澳洲总理：AI助长网攻成全球问题 须设监管护栏
-</p>
-<p>（法新社迈阿密15日电） 澳洲总理艾班尼斯今天表示，人工智慧（AI）助长的网路攻击已成为全球性问题，有必要设立监管护栏。此前，澳洲一家大型超市及其他企业遭到骇客攻击。
-</p>
-<p>将 RFI 添加到 Google 收藏夹中
-</p>
-<p>以便在搜索结果中优先显示 RFI 的内容。
-</p>
-<p>艾班尼斯（Anthony Albanese）在20国集团（G20）峰会期间于迈阿密（Miami）接受媒体访问时表示，「澳洲发生的网路攻击事件已在世界各地重演…我们并非唯一遭到攻击的国家」。
-</p>
-<p>他强调，有必要透过「监管措施与护栏」，规范AI的使用。（编译：徐睿承）
-</p>]]></content>
-    <link href="https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85%E6%8A%A5%E9%81%93/20261216-%E6%BE%B3%E6%B4%B2%E6%80%BB%E7%90%86-ai%E5%8A%A9%E9%95%BF%E7%BD%91%E6%94%BB%E6%88%90%E5%85%A8%E7%90%83%E9%97%AE%E9%A2%98-%E9%A1%BB%E8%AE%BE%E7%9B%91%E7%AE%A1%E6%8A%A4%E6%A0%8F"/>
-    <summary><![CDATA[（法新社迈阿密15日电）    澳洲总理艾班尼斯今天表示，人工智慧（AI）助长的网路攻击已成为全球性问题，有必要设立监管护栏。此前，澳洲一家大型超市及其他企业遭到骇客攻击。]]></summary>
-    <published>2026-12-16T00:05:50+00:00</published>
+    <link href="https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85%E6%8A%A5%E9%81%93/20261216-%E6%97%A5%E7%9B%B8%E9%AB%98%E5%B8%82-%E5%B7%9D%E6%99%AE%E6%89%BF%E8%AF%BA%E5%8D%8F%E5%8A%A9%E6%95%A6%E4%BF%83%E4%BF%84%E6%94%BE%E6%97%A5%E6%9C%AC%E8%AE%B0%E8%80%85"/>
+    <summary><![CDATA[（法新社迈阿密15日电）    日相高市早苗与美国总统川普今天在美国G20场边举行领袖会谈。高市表示，已经请美方协助日本记者被俄国拘留一事。]]></summary>
+    <published>2026-12-16T05:31:49+00:00</published>
   </entry>
   <entry>
     <id>https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261215-%E5%8D%8E%E8%A3%94%E5%8E%A8%E5%B8%88%E6%A2%81%E6%9D%B0%E8%B4%A2%E5%91%BD%E6%A1%88-%E7%BA%BD%E7%BA%A6%E5%B7%9E%E6%8B%A83-5%E4%BA%BF%E7%BE%8E%E5%85%83%E5%8A%A0%E5%BC%BA%E5%9C%B0%E9%93%81%E5%AE%89%E5%85%A8</id>
@@ -958,7 +1000,7 @@
     <author>
       <name>RFI - 法国国际广播电台</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img alt="Image carrée" loading="lazy" src="https://i3.wp.com/s.rfi.fr/media/display/92c66816-7000-11ed-9f79-005056a97e36/w:480/p:1x1/carre-3000-%E7%AC%AC%E4%B8%80%E6%AC%A1%E6%92%AD%E9%9F%B3%20%E5%8C%97%E4%BA%AC%E6%97%B6%E9%97%B4-premierediffusion.jpg?w=800&amp;ssl=1&amp;quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img alt="Image carrée" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F92c66816-7000-11ed-9f79-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E7%25AC%25AC%25E4%25B8%2580%25E6%25AC%25A1%25E6%2592%25AD%25E9%259F%25B3%2520%25E5%258C%2597%25E4%25BA%25AC%25E6%2597%25B6%25E9%2597%25B4-premierediffusion.jpg&amp;q=75"/>
 </p>
 <p align="center"><em>Image carrée</em>
 </p>
@@ -966,7 +1008,7 @@
 </p>
 <p>法广2026年12月15日第一次播音北京时间6点至7点
 </p>
-<p align="center"><img alt="Podcast" loading="lazy" src="https://i3.wp.com/s.rfi.fr/media/display/26293c24-61e4-11ea-a991-005056a98db9/w:1024/p:16x9/WB161909-RFI-CN-20150122.png?w=800&amp;ssl=1&amp;quality=75"/>
+<p align="center"><img alt="Podcast" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F26293c24-61e4-11ea-a991-005056a98db9%2Fw%3A1024%2Fp%3A16x9%2FWB161909-RFI-CN-20150122.png&amp;q=75"/>
 </p>
 <p align="center"><em>Podcast</em>
 </p>
@@ -1998,7 +2040,7 @@
 </p>
 <p>发表时间： 14/12/2026 - 13:10
 </p>
-<p align="center"><img alt="资料照片。2024年3月11日，在中国北京人民大会堂举行的全国人民代表大会闭幕式上，时任上海市委书记陈吉宁从中国国家主席习近平身旁走过。（资料图片）" loading="lazy" src="https://i3.wp.com/s.rfi.fr/media/display/5508ebc6-eab2-11f1-bd22-77d069279b82/w:1024/p:16x9/2026-11-27T064049Z-1774773498-RC2JJ6AQ6YTD-RTRMADP-3-CHINA-POLITICS.jpg?w=800&amp;ssl=1&amp;quality=75"/>
+<p align="center"><img alt="资料照片。2024年3月11日，在中国北京人民大会堂举行的全国人民代表大会闭幕式上，时任上海市委书记陈吉宁从中国国家主席习近平身旁走过。（资料图片）" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F5508ebc6-eab2-11f1-bd22-77d069279b82%2Fw%3A1024%2Fp%3A16x9%2F2026-11-27T064049Z-1774773498-RC2JJ6AQ6YTD-RTRMADP-3-CHINA-POLITICS.jpg&amp;q=75"/>
 </p>
 <p align="center"><em>资料照片。2024年3月11日，在中国北京人民大会堂举行的全国人民代表大会闭幕式上，时任上海市委书记陈吉宁从中国国家主席习近平身旁走过。（资料图片）</em>
 </p>

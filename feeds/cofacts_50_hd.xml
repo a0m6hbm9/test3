@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title><![CDATA[Cofacts 真的假的]]></title>
-  <updated>2026-12-16T06:19:42.801000+00:00</updated>
+  <updated>2026-12-16T07:02:16.354000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,39 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/cofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/hk8x0q1qnkj</id>
+    <title><![CDATA[你好，我們發現你的 Apple ID 有一筆沒成功的付款紀錄，看起來像是未經授權的購買。]]></title>
+    <updated>2026-12-16T07:02:16.354000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>你好，我們發現你的 Apple ID 有一筆沒成功的付款紀錄，看起來像是未經授權的購買。
+</p>
+<p>交易明細請確認：
+</p>
+<p>日期：2026/12/16
+</p>
+<p>項目：Nintendo eShop 禮物卡 3000 元（30 張）
+</p>
+<p>金額：NT$ 90,000
+</p>
+<p>狀態：等待付款（交易已被系統攔截）
+</p>
+<p>因為這次交易跟你的消費習慣不同，且登入裝置有異常，為了防止帳號 ID 被鎖定或影響安全，請在 2026/12/16 23:59 前聯絡 Apple 支援中心處理。
+</p>
+<p>如果這筆購買是你本人操作的，請不要手動嘗試付款，系統會自動從綁定的信用卡／簽帳金融卡扣款並寄出禮物卡。
+</p>
+<p>如果你沒有授權這筆交易，表示你的 Apple ID 帳密可能外洩了，請立即聯絡 Apple 支援中心Line。
+</p>
+<p>https://line.me/ti/p/~@529yvghc
+</p>
+<p>支援中心Line ID：@529yvghc
+</p>]]></content>
+    <link href="https://cofacts.tw/article/hk8x0q1qnkj"/>
+    <summary><![CDATA[你好，我們發現你的 Apple ID 有一筆沒成功的付款紀錄，看起來像是未經授權的購買。]]></summary>
+    <published>2026-12-16T07:02:16.354000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/18la61575fe2q</id>
     <title><![CDATA[https://www.facebook.com/share/v/1N7U728eXJ/]]></title>
@@ -1028,67 +1061,5 @@
     <link href="https://cofacts.tw/article/LDkDeaIBEY7yIwhpkLEi"/>
     <summary><![CDATA[5:17]]></summary>
     <published>2026-12-15T09:23:26.359000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/KTkDeaIBEY7yIwhpjLHd</id>
-    <title><![CDATA[5:16]]></title>
-    <updated>2026-12-15T15:13:21.997834+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[
-<p>eldiar.kzz2010@icl... >
-</p>
-<p>今天下午5:16
-</p>
-<p>【蝦皮購物異常通知】帳號安
-</p>
-<p>全警訊:您的帳戶疑似遭盜
-</p>
-<p>刷,請立即核實
-</p>
-<p>經系統查驗,您的蝦皮帳號
-</p>
-<p>出現一筆未經授權的消費紀
-</p>
-<p>錄,登入設備與上網位置都
-</p>
-<p>與您日常的使用環境不同。
-</p>
-<p>為確保您的帳號及資金安
-</p>
-<p>全,請您儘快核實這筆異常
-</p>
-<p>交易,以免款項遭到扣款。
-</p>
-<p>2026/12/15,一筆訂單已
-</p>
-<p>送出並完成授權:
-</p>
-<p>品項:蝦皮購物卡
-</p>
-<p>NT$3,000,共30張,合
-</p>
-<p>計 NT$90,000
-</p>
-<p>現況:已授權,待出貨
-</p>
-<p>系統標記此筆交易的原因有
-</p>
-<p>兩項:其一,這筆高額消費
-</p>
-<p>與您以往的消費習慣差距甚
-</p>
-<p>大;其二,登入裝置為陌生
-</p>
-<p>十, iMessage,這筆款
-</p>
-<p>項將從您綁定的卡片完成扣
-</p>
-<p>95
-</p>]]></content>
-    <link href="https://cofacts.tw/article/KTkDeaIBEY7yIwhpjLHd"/>
-    <summary><![CDATA[5:16]]></summary>
-    <published>2026-12-15T09:23:25.502000+00:00</published>
   </entry>
 </feed>

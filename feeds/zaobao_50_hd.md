@@ -1,8 +1,74 @@
+### 女佣当“阿窿” 放贷收息20％
+
+*2026-12-16 15:09｜李耀文*
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/4976ce3e0f9e32bdaa399bb6342d1d4bb383a91f9b39d0f8da615c168cdc40aa?w=1200&ssl=1&quality=75" alt="被告是来自缅甸的瑞辛，案发时在本地当女佣，面对六项抵触放贷人法令的控状。控方以一项提控，余项交由法官下判时一并考虑。 （示意图）"></div><p align="center"><em>被告是来自缅甸的瑞辛，案发时在本地当女佣，面对六项抵触放贷人法令的控状。控方以一项提控，余项交由法官下判时一并考虑。 （示意图）</em></p>
+
+女佣当“ 阿窿 ”，向六人放贷共2万4200元，收取10%至20%的利息。她后来因恐吓其中一名欠债人，扬言在脸书公开照片，也将找上其雇主家，导致欠债人报警，非法放贷行为因此曝光。
+
+被告是来自缅甸的瑞辛（Shwe Xin，36岁），案发时在本地当 女佣 ，面对六项抵触《放贷人法令》的控状。控方以一项提控，余项交由法官下判时一并考虑。
+
+案情显示，被告自2020年起在新加坡工作，一名女友人于2022年间向被告借3000元。被告同意帮忙，但要收取每月10%利息。女友人接受被告定下的条件，最后连本带利偿还5000元给被告。
+
+被告之后继续放贷给这名女友人，分别于2024年3月和5月借她3000元，利息介于10%至15%。
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/9e5bfc772b09b66b7d16b06a1177eba00d758635aa12868ad24d70f7da4de1a1?w=1200&ssl=1&quality=75" alt="境外大耳窿盯上新加坡人 两新加坡男峇厘岛遣返抵境被捕"></div><p align="center"><em>境外大耳窿盯上新加坡人 两新加坡男峇厘岛遣返抵境被捕</em></p>
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/83a3008278814cc15444e368934c5d4e70f742e40bf980fba77be28647a40d90?w=1200&ssl=1&quality=75" alt="马国男涉来新当阿窿跑腿 单位外留字条撒冥纸"></div><p align="center"><em>马国男涉来新当阿窿跑腿 单位外留字条撒冥纸</em></p>
+
+女友人虽有支付利息，但渐感到吃力，由于急需钱支付母亲医药费，于是再向被告借了700元。
+
+女友人后来无法偿还债务，被告竟恐吓说要将女友人的照片上载到脸书上，还要到对方的雇主家找她。
+
+女友人走投无路，于2025年9月17日报警。
+
+调查揭露，女友人也介绍另五人当被告的“客户”，被告共借出1万4500元给他们，收取的利息介于10%至20%。
+
+標籤：民生民声、高利贷、女佣、阿窿
+
+
+---
+### 曾兄弟集团遇网安事故 约8万客户个资或外泄
+
+*2026-12-16 15:04｜安诗一*
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/9c08344c4eee056ef2641139c30b498d464ea801a7f70ae15d4a67499cfabd06?w=1200&ssl=1&quality=75" alt="曾兄弟旅行社星期三（12月16日）答复《联合早报》询问时说，公司于上星期四（10日）发现一起网络安全事故。涉事服务器由负责支援公司预订系统的第三方服务供应商运营，因遭未经授权者入侵，导致曾兄弟旅行社和曾兄弟世界旅游约8万名客户的个人资料遭窃取。 （示意图）"></div><p align="center"><em>曾兄弟旅行社星期三（12月16日）答复《联合早报》询问时说，公司于上星期四（10日）发现一起网络安全事故。涉事服务器由负责支援公司预订系统的第三方服务供应商运营，因遭未经授权者入侵，导致曾兄弟旅行社和曾兄弟世界旅游约8万名客户的个人资料遭窃取。 （示意图）</em></p>
+
+曾兄弟集团约8万名客户的个人资料可能在一起 网络安全 事故中外泄，涉及护照详情、电邮地址和联络号码。
+
+曾兄弟旅行社星期三（12月16日）答复《联合早报》询问时说，公司于上星期四（10日）发现一起网络安全事故。涉事服务器由负责支援公司预订系统的第三方服务供应商运营，因遭未经授权者入侵，导致曾兄弟旅行社和曾兄弟世界旅游约8万名客户的个人资料遭窃取。
+
+公司发言人指出，受影响客户中约95%持有新加坡护照，可能外泄的资料因客户而异，但不涉及信用卡资料或银行户头信息。
+
+公司已开始直接通知受影响客户，并向他们提供相关建议，提醒他们采取预防措施。公司也呼吁客户提高警惕，提防可疑电邮、信息或电话，包括声称来自曾兄弟旅行社或曾兄弟世界旅游的联络，并通过相关公司的官方渠道核实真实性。
+
+发言人说：“集团发现事故后，已立即采取措施遏制未经授权的活动，并加强保安措施。集团也已向相关当局通报事件，并聘请外部网络安全专家展开调查，评估资料外泄的范围。目前调查仍在进行中。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa8bec0f2e5d69c39fd7e12eff57429a93f0c27a2b070002b73a87c90dbab5958&q=75" alt="杨莉明：网安事故大增 加强防御刻不容缓"></div><p align="center"><em>杨莉明：网安事故大增 加强防御刻不容缓</em></p>
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/d57936596fc1cd0ee6c7b84b92ebe1b84f6c2d5817f512081f9ceddd1e3cfc00?w=1200&ssl=1&quality=75" alt="Parking.sg内部门户网站遭入侵 逾4万7000停车记录外泄"></div><p align="center"><em>Parking.sg内部门户网站遭入侵 逾4万7000停车记录外泄</em></p>
+
+个人资料保护委员会 发言人在答复《联合早报》询问时说，委员会已知悉这起事故，并正在调查中。
+
+曾兄弟旅行社也指出，公司持有“个人资料保护信誉标志”（Data Protection Trustmark）认证，以及网络安全局“网络安全基本能力标志”（Cyber Essentials）认证。公司将继续检讨和加强安全措施，以应对不断演变的网安威胁。
+
+公司强调，这起事故并未影响集团的旅游服务，并对事故可能引起的担忧深表歉意。
+
+与此同时，本地乐器行Swee Lee新加坡业务使用的系统也遭遇网络攻击，部分客户的个人资料遭泄露。
+
+Swee Lee说，公司于上星期五（11日）首次发现一家服务供应商的系统可能遭到未经授权的访问，之后确认新加坡客户的姓名、电子邮件地址、电话号码等数据已被非法下载，但目前尚无迹象表明客户的付款卡详情、银行资料或其他财务信息遭到泄露。
+
+公司指出，服务供应商已阻止了未经授权的访问，并在外部网络安全专家的协助下监控其系统。此外，他们还更换了系统的访问密钥，防止进一步的未经授权访问。
+
+標籤：网络攻击、网络安全、资料外泄、曾兄弟旅行社、个人资料、个人资料保护委员会
+
+
+---
 ### 妇猝逝遗爱人间 捐献肝肾救两人
 
 *2026-12-16 14:38｜李高乐*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/fe4b147301706d3d41baebb13ff1c134a44069e6b196382457608070d9e66079?w=1200&ssl=1&quality=75" alt="儿子在母亲离世一年后，讲述她遗爱人间的事迹。 （庄耿闻 摄影）"></div><p align="center"><em>儿子在母亲离世一年后，讲述她遗爱人间的事迹。 （庄耿闻 摄影）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/fe4b147301706d3d41baebb13ff1c134a44069e6b196382457608070d9e66079?w=1200&ssl=1&quality=75" alt="儿子在母亲离世一年后，讲述她遗爱人间的事迹。 （庄耿闻摄）"></div><p align="center"><em>儿子在母亲离世一年后，讲述她遗爱人间的事迹。 （庄耿闻摄）</em></p>
 
 六旬妇因动脉瘤突发昏迷，最终不幸脑死。家属悲恸之余，决定捐出肝脏、肾脏、眼角膜、心脏瓣膜、髂血管和皮肤，遗爱人间。近期，六旬妇的肾脏与肝脏已成功移植，挽救了他人生命，儿子倍感欣慰。
 
@@ -13,6 +79,10 @@
 “我和妹妹当时同意捐出母亲的器官。母亲生前没有任何病痛，平常也很照顾自己。”
 
 事后，在母亲的丧礼上，有一名医生还亲自将感谢状交到儿子手中。
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/ddb5bd0936393c03a8530dd1049545da7dd3ec65792b7548919454618ef7b93f?w=1200&ssl=1&quality=75" alt="本地首名活体子宫移植受赠者顺利产女"></div><p align="center"><em>本地首名活体子宫移植受赠者顺利产女</em></p>
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/30344cc764f967b98f80447a884954f16dc332b5db9fdfdcd699a1a9d81234f4?w=1200&ssl=1&quality=75" alt="24岁泰拳手赛后昏迷离世捐器官遗爱人间 父母盼悲剧不再重演"></div><p align="center"><em>24岁泰拳手赛后昏迷离世捐器官遗爱人间 父母盼悲剧不再重演</em></p>
 
 这张感谢状由全国器官移植组（NOTU）发出，感谢妇女于2025年11月26日捐赠器官和组织的慷慨行为。感谢状也提到，妇女捐赠了肝脏、肾脏、眼角膜、心脏瓣膜、髂血管和皮肤。
 
@@ -68,7 +138,7 @@
 
 被指存在鸟患问题的是邱德拔医院内，Kopitiam食阁的露天用餐区。
 
-一名黄姓公众向 STOMP 申诉，指自己至少三次目睹乌鸦啄食客的情况，其中一次有年长食客背部遭乌鸦啄击，只能拿起叉子驱赶。他多次通过OneService应用程序通报鸟患问题。
+一名黄姓公众向 Stomp 申诉，指自己至少三次目睹乌鸦啄食客的情况，其中一次有年长食客背部遭乌鸦啄击，只能拿起叉子驱赶。他多次通过OneService应用程序通报鸟患问题。
 
 《新明日报》记者星期二（12月15日）走访时发现，食阁的碗碟回收处虽未见乌鸦踪影，但地面沾有鸟粪。
 
@@ -90,7 +160,7 @@
 
 他指，食阁有七八名清洁工，有空时都会到户外用餐区清理桌子，室内用餐区则一般不会有鸟飞入。
 
-食品局称，当局于12月9日派员检查有关场所，并建议业者加强防鸟措施，同时保持良好的清洁及废弃物管理。
+食品局称，当局于12月9日派人检查有关场所，并建议业者加强防鸟措施，同时保持良好的清洁及废弃物管理。
 
 食品局指，业者随后已在碗碟回收处加装盖子，避免食物残渣及餐具暴露在外，吸引害虫及鸟类。
 
@@ -250,7 +320,7 @@
 
 <div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/389036b5873c5dae928f804035d2379ce6de370e3f8b9f5b47aa13f2ab7a4dd1?w=1200&ssl=1&quality=75" alt="黄循财总理美国G20发言：须加速用AI促增长 改善人民生活"></div><p align="center"><em>黄循财总理美国G20发言：须加速用AI促增长 改善人民生活</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1f90882ee0fb3ccdfd41f95601dd78a7b236e3c0cf0ab9f3b301c129c9677dfb&q=75" alt="G20“全家福”暗藏玄机 “特朗普光环”辉映会场"></div><p align="center"><em>G20“全家福”暗藏玄机 “特朗普光环”辉映会场</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/1f90882ee0fb3ccdfd41f95601dd78a7b236e3c0cf0ab9f3b301c129c9677dfb?w=1200&ssl=1&quality=75" alt="G20“全家福”暗藏玄机 “特朗普光环”辉映会场"></div><p align="center"><em>G20“全家福”暗藏玄机 “特朗普光环”辉映会场</em></p>
 
 谈到新德合作，黄总理指出，双方将按计划进一步深化防务、人工智能（AI）和新兴科技领域的合作。
 
@@ -292,79 +362,53 @@
 
 
 ---
-### 黄循财总理美国G20发言：须加速用AI促增长 改善人民生活
+### “母亲卖淫培养出三个硕博女儿”中国热传惟舆论撕裂
 
-*2026-12-16 10:30｜魏瑜嶙*
+*2026-12-16 15:13｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe849bb3f023989f7ef58e4958029f5000c8bcd81fcabb922ee1e9f9cc0f99f2b%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="黄循财总理（中）出席在美国迈阿密举行的二十国集团（G20）领导人峰会第二场全体会议，围绕能源与创新课题发言。右一为荷兰首相耶滕。 （数码发展及新闻部提供）"></div><p align="center"><em>黄循财总理（中）出席在美国迈阿密举行的二十国集团（G20）领导人峰会第二场全体会议，围绕能源与创新课题发言。右一为荷兰首相耶滕。 （数码发展及新闻部提供）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/eefdf118efc2c7974a95d6748d80ff42333376b9cc03ae15fa2e11e2c8a8c27c?w=1200&ssl=1&quality=75" alt="一篇关于“卖淫母亲被嫖客杀害，靠卖淫培养出三名高学历女儿”的争议报道，在中国热传引起舆论撕裂。有人借此案反思中国社会保障缺位的同时，也出现质疑报道将矛头对准女性的批评声音。 （示意图）"></div><p align="center"><em>一篇关于“卖淫母亲被嫖客杀害，靠卖淫培养出三名高学历女儿”的争议报道，在中国热传引起舆论撕裂。有人借此案反思中国社会保障缺位的同时，也出现质疑报道将矛头对准女性的批评声音。 （示意图）</em></p>
 
-尽管 人工智能 发展迅速，本地企业仍未充分利用这项科技来创造新商机和提高营收。 黄循财 总理强调，我国必须加速采用这项技术促进生产力与经济增长，进而改善人民生活。
+（北京综合讯）一篇关于“卖淫母亲被嫖客杀害，靠卖淫培养出三名高学历女儿”的争议报道，在中国热传引起舆论撕裂。有声音借此案反思中国社会保障缺位的同时，也出现质疑报道将矛头对准女性的批评。
 
-黄总理美东时间星期二（12月15日，新加坡时间16日）出席在美国迈阿密举行的 二十国集团 （G20）领导人峰会第二场全体会议，围绕能源与创新课题作出发言。
+《南方周末》星期一（12月14日）在官方微信公众号发布题为《百元命案：嫖客、母亲、高学历女儿们》的长篇报道，让“母亲卖淫培养出三个硕士博士女儿”等多个话题接连登上中国网络热搜，却也引发巨大争议，这篇报道目前已被删除。
 
-针对人工智能（AI），也就是美国所称的“超级智能”（superintelligence，简称SI），他说，大家谈得最多的是前沿AI技术和更强大AI系统可能带来的风险，以及人类会不会失去对这些系统的控制。
+报道称，一名年过五旬的单亲母亲长年从事性交易，去年因100元（人民币，下同，19新元）嫖资差价与嫖客起冲突后被对方杀害。她靠性交易养育出三名名校毕业的高学历女儿，死后留下近百万元存款。女儿们曾商量每人每月给母亲500元，但最终不了了之，在母亲遇害后深感自责。
 
-“但同样值得关注的是，现有AI技术的应用速度仍不够快，未能充分发挥AI创造价值、提升生产力、促进经济增长和改善人民生活的潜力。”
+搜狐新闻时评栏目“狐度”星期二（12月15日）发文称，相比嫖客的凶残，很多网民更愤怒于三名女儿多年的旁观。种种细节被翻出后，网民的追问也集中在高学历女儿们身上：她们是不是一直在“吸血”母亲？为何对母亲的遭遇如此麻木？读了那么多书，为何还是眼睁睁看着母亲身陷泥潭，而没能把她拉出来？
 
-谈到企业，黄总理指出，企业若能运用AI推动业务转型，将可以释放更大的潜力。这不仅是为了削减成本、精简人力，更是为了扩大营收规模、开辟新业务，以及增加收入。这也是政府正大力推动的方向。
+然而，微博大V“燃烧的雾港水手”星期二一则被广传的贴文却称，《百元命案》是一篇“低劣恶毒”的报道：“明明杀人的是客，缺席抚养义务的是父亲，失能的是社会保障结构，更应被社会广泛关注的是性暴力与底层女性生存之艰，整篇报道的重心却放在三个高学历女儿如何吸妈妈的血和孝道审判。”
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/76c3731744d8dc77dd8580a804fc521564d284ce6fe3e042620bfdcd77b4fa27?w=1200&ssl=1&quality=75" alt="黄循财总理在G20会见英德领导人"></div><p align="center"><em>黄循财总理在G20会见英德领导人</em></p>
+“燃烧的雾港水手”还发起“卖身托举硕博女儿命案真伪待证实”话题，指中国2006年曾发生过一起类似命案，掀起怀疑报道拿旧案“污名化女人”的质疑声音。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0ace9119a5b272af0e6490a2949a02195607b80b90339d9f4aa9093765ed2965&q=75" alt="G20峰会场边 黄循财总理与多名外国领导人展开双边会晤"></div><p align="center"><em>G20峰会场边 黄循财总理与多名外国领导人展开双边会晤</em></p>
+微博认证为写作者的博主“猫在写稿轻享版”则批评，“燃烧的雾港水手”没有证据的无端指责，是在引导全网对撰写报道女记者的网暴，并指评论区充满带着记者大名的诅咒和辱骂。
 
-人力部 今年4月公布的一项调查显示， 本地71.5％的企业仍未采用AI ；即使已采用AI的企业，也只有极少数把AI融入核心业务流程，多数还停留在策划或试行阶段。
+她写道：“这些口口声声说要看见具体受害者，关心案件中的母亲、女儿和受访者的网民，最终的行为导向却是对一个怀着善意奔赴现场的年轻女记者个人的无限审判和咒骂。互联网之虚伪丑恶不过如此。”
 
-至于政府对AI的运用，他说：“我们正探索如何在政府部门中更有效地运用AI，提供更高效、更及时的公共服务，以及提升我国抵御网络攻击的能力。”
+“狐度”文章认为，这起案件背后的深层因素不该被忽视。“母亲长期以这样的方式谋生，除了个人选择之外，是不是还有更多社会原因，比如底层人谋生手段的匮乏、救济制度的缺位等等，都是更值得思考的。”
 
-例如，在金融领域，AI可协助当局更有效地侦测和防范诈骗；在医疗领域，可提供更精准、更个人化的医疗服务；在物流领域，可提高机场和港口的运作效率；在先进制造业，则可更广泛运用工业AI、机器人和物理AI（Physical AI），提升生产力和竞争力。
-
-与此同时，黄总理指出，在推进AI的过程中，难免会犯错，而最宝贵的经验，不仅来自成功的案例，也来自犯过的错误。
-
-主持这场全体会议的美国总统 特朗普 ，在黄总理结束发言后说：“新加坡不会犯错。你刚才说，我们在推进过程中会犯错，这么说很好，但我不得不说，新加坡不会犯错。”
-
-黄总理也在峰会举行第二天会见德国总理 默茨 和英国首相伯纳姆，并已结束访美行程。
-
-他事后在脸书发文说：“作为一个小型开放的经济体，世界发生的事都会影响新加坡。我国长期受邀出席G20峰会，未来也会继续尽一分力，与各方寻求共识、应对共同挑战，加强国际合作。”
-
-標籤：二十国集团（G20）峰会、人工智能、黄循财、新加坡
+標籤：中国、中国网民、卖淫、性交易
 
 
 ---
-### 租车走私漏税烟和电子烟 21岁马国男子关卡被捕
+### 应对超强厄尔尼诺 中国2027年提升极端天气监测预警能力
 
-*2026-12-16 10:27｜黄宇璇*
+*2026-12-16 15:12｜联合早报*
 
-租车走私漏税烟和电子烟 21岁马国男子关卡被捕
+<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/_web2/assets/social-share.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F53b0052d5dc284ebd107d43b43808a3e8912add2f39cc04555c495422615c7c1%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="当局发布的照片显示，红色汽车的后车厢有两个箱子和多条香烟，备用轮胎隔层则塞满五颜六色的电子烟及相关配件。起获的物品摆放出来时，六张长桌摆满上述物品。 （新加坡移民与关卡局脸书）"></div>
+中国官方通报称，2027年将聚焦安全前沿，积极应对超强厄尔尼诺影响，提升极端天气监测预警能力，健全以气象预警为先导的应急联动机制，筑牢气象防灾减灾第一道防线。
 
-当局发布的照片显示，红色汽车的后车厢有两个箱子和多条香烟，备用轮胎隔层则塞满五颜六色的电子烟及相关配件。起获的物品摆放出来时，六张长桌摆满上述物品。 （新加坡移民与关卡局脸书）
+据新华社报道，全国气象工作会议星期三（12月16日）举行，中国气象局局长陈振林在会上介绍，2026年气象部门试点开展新一代短临预警业务体系建设，强对流、暴雨高级别预警信号提前量分别达68分钟和47分钟。各级气象部门发布预警46万8000条，联合相关部门发布风险预警1万8000条。
 
-六张长桌摆得满满当当，尽是五颜六色的电子烟和相关配件，以及一条条漏税香烟。驾驶租赁汽车试图载“货”入境，21岁马来西亚籍男子在兀兰关卡被捕。
+陈振林说：“气候变化背景下，极端天气多发重发，冰川垮塌、冰湖溃决、海水倒灌等新型灾害日益显现，多灾种集聚和灾害链特征愈加明显。”
 
-新加坡移民与关卡局星期三（12月16日），当局11月27日在兀兰关卡揭发一起走私漏税香烟及电子烟案件。
+他指出，这要求气象部门持续加强气象灾害监测预报和风险研判，避免因灾害耦合叠加、传导演化引发关联性、衍生性、系统性风险。
 
-关卡人员当时对一辆马来西亚注册的租赁汽车进行检查，结果在后车厢发现150条漏税香烟，并在备用轮胎隔层内查获超过800个电子烟及600多个相关配件。
+据介绍，2027年气象部门将滚动做好厄尔尼诺事件实况监测、趋势研判、影响分析，加强可能引发的极端暴雨、高温干旱、异常台风和低温雨雪冰冻等灾害预报预警。
 
-当局发布的照片显示，红色汽车的后车厢有两个箱子和多条香烟，备用轮胎隔层则塞满五颜六色的电子烟及相关配件。起获的物品摆放出来时，六张长桌摆满上述物品。
+当局明年还将提升极端降水预报能力，不断增加高级别预警的提前量，提高旱涝急转等转折性天气监测预测业务能力，加强海水倒灌、冰湖溃决等新型灾害气象监测预警。强化气象灾害预警服务部际协同，完善面向决策服务、公众服务、行业服务多场景应用的风险预警业务。
 
-驾驶汽车的21岁马来西亚籍男子当场被捕，起获的物品及嫌犯已移交新加坡关税局和卫生科学局进一步调查。
-
-试图走私1407克海洛英入境 24岁马国男子大士关卡被捕
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcd96e8763a8534867313103009d276e715c7a83c07883c58a839ba29d93e2750&q=75" alt="试图走私1407克海洛英入境 24岁马国男子大士关卡被捕"></div>
-
-包裹内软糖和电子烟弹疑含大麻 15岁和16岁外籍男学生被捕
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2b1e60800557568c06fcfbac7d4f76d5f29e24359620f23cc0a682f62c423ee8&q=75" alt="包裹内软糖和电子烟弹疑含大麻 15岁和16岁外籍男学生被捕"></div>
-
-移民与关卡局强调，当局将继续履行边境把关职责，在便利贸易与人员通行的同时，确保新加坡边境安全。
-
-聊天语气、表情包与平常无异 “弟弟”竟是骗子
-
-黄循财总理美国G20发言：须加速用AI促增长 改善人民生活
-
-標籤：民生民声、移民与关卡局、兀兰关卡、漏税烟、电子烟、走私、漏税香烟
+標籤：中国政府、极端气候、厄尔尼诺现象
 
 
 ---
@@ -372,7 +416,7 @@
 
 *2026-12-16 14:26｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/ab632ec7226ccfc296133fc03609a2736a326b700dc608d19f980121f49f46ab?w=1200&ssl=1&quality=75" alt="台积电首席执行官魏哲家（右二）与美国总统特朗普（左二），12月4日出席台积电位于亚利桑那州凤凰城的第五期工厂的动土仪式，挥动铁铲翻动泥土。 （法新社）"></div><p align="center"><em>台积电首席执行官魏哲家（右二）与美国总统特朗普（左二），12月4日出席台积电位于亚利桑那州凤凰城的第五期工厂的动土仪式，挥动铁铲翻动泥土。 （法新社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/636a4ef3fa75a455b23ff1def9d287bd0eb75b56389b2e91065987ca1a8960ca?w=1200&ssl=1&quality=75" alt="台积电是全球最大的晶圆代工企业，占全球晶圆代工市场逾七成份额，并在先进制程领域占据主导地位。图为12月3日摄于美国亚利桑那州凤凰城的台积电厂区。 （法新社）"></div><p align="center"><em>台积电是全球最大的晶圆代工企业，占全球晶圆代工市场逾七成份额，并在先进制程领域占据主导地位。图为12月3日摄于美国亚利桑那州凤凰城的台积电厂区。 （法新社）</em></p>
 
 美国得克萨斯州州长阿博特星期二（12月15日）宣布，台湾晶片制造商台积电已选择得州布拉佐斯县（Brazos County），作为其投资226亿元（美元，下同，294亿新元）的新半导体制造园区的选址。
 
@@ -414,7 +458,7 @@
 
 蒋万安称，无论未来四年的环境如何，双城论坛基本上将持续举行。他说：“这不仅是台北市民主流的认可，也是在波涛诡谲的两岸关系里，可以稳健前行的一叶扁舟。我们珍惜这份机缘，也会呵护这个机会。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fec363f472de9bf85d806b8638af077a599082b8b51f69bc55a86ad5f34f46de3&q=75" alt="双城论坛前夕 蒋万安称“双城好、两岸好” 卢山强调“两岸一家亲”"></div><p align="center"><em>双城论坛前夕 蒋万安称“双城好、两岸好” 卢山强调“两岸一家亲”</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/ec363f472de9bf85d806b8638af077a599082b8b51f69bc55a86ad5f34f46de3?w=1200&ssl=1&quality=75" alt="双城论坛前夕 蒋万安称“双城好、两岸好” 卢山强调“两岸一家亲”"></div><p align="center"><em>双城论坛前夕 蒋万安称“双城好、两岸好” 卢山强调“两岸一家亲”</em></p>
 
 <div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/f6bc00aed915e023724d00d29ada328c2e73aa249d79e403997ace86417d4878?w=1200&ssl=1&quality=75" alt="据报陶晶莹将主持双城论坛 开艺人主持先例"></div><p align="center"><em>据报陶晶莹将主持双城论坛 开艺人主持先例</em></p>
 
@@ -575,64 +619,6 @@
 【视频】北京称中美元首晚宴达成重要共识 习近平提台湾问题
 
 標籤：车祸、中国、江西
-
-
----
-### 特朗普警告勿将黄仁勋推向中国
-
-*2026-12-16 11:33｜联合早报*
-
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/0dfaa075d2d67e6a85e314c30c0deb89aafcd43981586bb9ca123c9e37d151ff?w=1200&ssl=1&quality=75" alt="美国总统特朗普当地时间星期二（12月15日）出席在佛罗里达州举行的二十国集团（G20）峰会闭幕新闻发布会。他身后是美国国务卿鲁比奥 （法新社）"></div><p align="center"><em>美国总统特朗普当地时间星期二（12月15日）出席在佛罗里达州举行的二十国集团（G20）峰会闭幕新闻发布会。他身后是美国国务卿鲁比奥 （法新社）</em></p>
-
-美国总统特朗普强调，在晶片研发方面，英伟达首席执行官黄仁勋领先任何竞争对手10年。他并警告称，如果不善待黄仁勋，就可能把他推向为中国工作。
-
-据彭博社报道，特朗普当地时间星期二（12月15日）在佛罗里达州举行的二十国集团（G20）峰会闭幕新闻发布会上说，黄仁勋拥有的知识比“任何其他人的头脑”都更有价值。
-
-特朗普将晶片比作“现代版机枪”，称其是“最强大的武器”。他并补充说，黄仁勋的公司即将开发出两款新晶片，将使目前的先进晶片Blackwell“看起来过时”。
-
-特朗普说：“他们说黄仁勋永远不会去中国工作。我的意思是，如果你把他逼得太狠，我想他也有权去中国工作，不是吗？我想，他可以去那里，把他头脑里的所有东西都带过去，他的头脑比任何人都聪明。”
-
-特朗普认为，中国非常希望得到像黄仁勋这样的人才，把他拉过去，给这位首席执行官提供数十亿美元资金（10亿美元相当于13亿新元），让他创办一家晶片制造竞争对手。特朗普此前曾将这场科技竞赛形容为美国必须胜出的一场较量。
-
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/4e7d0a48db4c546605ad727be0d97fbb9e1ec1f4137d563da7db0873722f31e3?w=1200&ssl=1&quality=75" alt="特朗普称与习近平谈及黄仁勋一事"></div><p align="center"><em>特朗普称与习近平谈及黄仁勋一事</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F51d11d3271928a5cb82a491f76f8231e0b65769f6ae20bf100c77bdec97bd687&q=75" alt="消息：黄仁勋受邀参加G20峰会晚宴 因在公司办公缺席"></div><p align="center"><em>消息：黄仁勋受邀参加G20峰会晚宴 因在公司办公缺席</em></p>
-
-特朗普说：“所以，你知道，这种事可能会发生。但如果能阻止这一切就太好了” ，“让他回去吧。我认为他已经吸取了一个非常深刻、非常惨痛的教训。让他回去继续做他的晶片，再创造5万亿美元的价值吧。”
-
-標籤：特朗普、英伟达、黄仁勋、晶片、中美科技战、二十国集团（G20）峰会
-
-
----
-### 濒死病猪宰销震惊中国引官媒四问 胡锡进：全国关切的恶性事件
-
-*2026-12-16 11:15｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe1f54c06b53183a54b7d10a0b5f820b7135e5f191839683c8a7fd60e4911591b%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="中国媒体澎湃新闻“影子调查队”曝光的黑龙江省会哈尔滨市宰销濒死猪肉丑闻震惊中国，江苏官媒《新华日报》星期二（12月15日）发布《四问“濒死病猪宰销”事件》文章，指官方通报远远堵不住公众疑问。 （互联网）"></div><p align="center"><em>中国媒体澎湃新闻“影子调查队”曝光的黑龙江省会哈尔滨市宰销濒死猪肉丑闻震惊中国，江苏官媒《新华日报》星期二（12月15日）发布《四问“濒死病猪宰销”事件》文章，指官方通报远远堵不住公众疑问。 （互联网）</em></p>
-
-黑龙江哈尔滨发生的宰销濒死猪肉丑闻震惊中国，江苏官媒发布四问文章，指官方通报堵不住公众疑问。中国媒体人胡锡进称，这起在中国产生全网冲击的恶性事件影响面大、全国公众关切深，要有一个完整交代。
-
-中共江苏省委机关报《新华日报》星期二（12月15日）发布题为《四问“濒死病猪宰销”事件》的评论文章。这篇文章目前已被删除。
-
-文章称，哈尔滨濒死病猪事件又一次刺痛公众神经。在澎湃新闻的暗访镜头里，濒死病猪被拖进定点屠宰企业，打上未激活的“假耳标”，摇身一变成为持证上市的“合格肉”。有的猪通体发红、长满红斑，甚至鼓出巨大肉瘤，画面令人极其不适。这些肉不仅流向当地，还跨省进入吉林、山东，甚至可能流向学校食堂。
-
-哈尔滨市联合调查组上周六（12月12日）通报称，已连夜开展调查取证，控制相关责任人，查封有关现场，案件正在深入调查。
-
-但文章指出，一纸通报远远堵不住公众心头的疑问：“能一路走到消费者的餐桌，这可不是普通的产品质量问题，而是直接触碰食品安全底线的恶性事件。这条黑色链条上，每一道本该亮红灯的关口，为什么全部亮了绿灯？”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4f928e07ea8dd107c6839cbe33860e02314245c7968c8f3884c80f8b8f4a423a&q=75" alt="下午察：中国食安问题连环爆"></div><p align="center"><em>下午察：中国食安问题连环爆</em></p>
-
-据报道，仅2026年8月18日至12月1日期间，涉事的福润食品向临沂宏康、日照福之源、临沂宝利这三家公司累计发出917.4吨猪胴体。早在2023年，已经有媒体披露过临沂宏康收购处理病死猪的问题，当地官员曾表态“会派人去现场调查”。此外，早在2013年，湖南、广西、广东、河南等11个中国省区就曾被曝光存在病死猪肉供应链，中国中央级官媒当年在报道时用了“震惊”二字。
-
-文章据此提出四问：濒死病猪为何能披上“合格证”的外衣？监管为何总在媒体曝光后“连夜行动”？917.4吨问题猪肉流向哪里？早就有人曝光，为什么没有查出问题？
-
-文章称：“人们想问的是，为什么每一次揭露，都只换来一次表态、一纸通报、一番查处，却没能变成一张清晰的责任清单、一道让后来者不敢越雷池半步的铁规矩？如果三年前真的‘派人调查’了，把该封的厂封了、该查的流向查清楚，今天这批病猪，就不会顺着同样的通道，流进学校食堂和千家万户的餐桌。如果13年前的‘震惊’能换来制度的加固，今天我们本不必再‘震惊’一遍。”
-
-中国官媒《环球时报》前总编辑胡锡进星期二晚在微信公众号发文称，哈尔滨定点屠宰企业屠宰、销售濒死病猪，是产生全网冲击的恶性事件。远在江苏的新华日报发表评论文章发出严厉的“四问”，“一家外地的省级党报如此发声并不多见，它折射了事情影响面之大、全国公众关切之深”。
-
-胡锡进说：“这篇评论代表了舆论的共同心声，也代表了广大公众的共同心声……事情要有一个完整交代。这次哈尔滨事件的处理，必须能够对冲事件造成的负面影响和冲击，恢复老百姓对食品安全监管体系的信心。”
-
-標籤：中国、哈尔滨、猪肉、食品安全
 
 
 ---
@@ -944,35 +930,73 @@ IMF指出，星期二的决定意味着约9亿美元可立即拨付，令这项�
 
 
 ---
+### Prime美国房地产投资信托 超7亿元贷款延长两个月到期
+
+*2026-12-16 15:03｜萧维旸*
+
+Prime美国房地产投资信托 超7亿元贷款延长两个月到期
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/642152552b4747005f00965904de078f4a8fb23dc0f46a7a799709ecbcd91ff1?w=1200&ssl=1&quality=75" alt="管理公司正与相关贷款方合作，为信托另一家独资子公司Prime US-Sorrento Towers的6695万美元贷款到期日，延长约60天。 （Prime美国房地产投资信托提供）"></div>
+
+管理公司正与相关贷款方合作，为信托另一家独资子公司Prime US-Sorrento Towers的6695万美元贷款到期日，延长约60天。 （Prime美国房地产投资信托提供）
+
+Prime美国房地产投资信托（Prime US REIT）独资子公司Prime US-Lower Tier所获5亿5000万美元（约7亿1600万新元）信贷融资到期日，已从今年的12月15日，延长至明年2月15日。
+
+信托管理人Prime US REIT管理公司星期三（12月16日）在新加坡交易所发文件指出，此次展期让管理公司有更多时间完成融资安排，并为现有融资进行再融资。
+
+管理公司也透露，目前正与贷款方，针对较长期融资安排进行深入磋商，并以在明年2月完成相关融资为目标。
+
+此外，管理公司也正与相关贷款方合作，为信托另一家独资子公司Prime US-Sorrento Towers的6695万美元贷款到期日，延长约60天，并预计在本周内拍板定案。这笔贷款原定在今年12月19日到期。
+
+截至星期三下午2时，信托单位价格下跌3.06%至9.5分。
+
+需求良好 Prime美国REIT第三季净房地产收入增24.4%
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c8044194fbb5289dad7c0b43b20d133457439783e154edce1ff0a7006417e830?w=1200&ssl=1&quality=75" alt="需求良好 Prime美国REIT第三季净房地产收入增24.4%"></div>
+
+Prime美国房地产投资信托 上半年每单位派息增至0.5美分
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/e0c6f8d399fba433960e874f45e6d86ca2fe4d2433a1c6c2dfeda39955e44a13?w=1200&ssl=1&quality=75" alt="Prime美国房地产投资信托 上半年每单位派息增至0.5美分"></div>
+
+星展：海指明年底可达5550点 明年股市崩盘概率达25%
+
+標籤：房地产投资信托、融资
+
+
+---
 ### 星展：海指明年底可达5550点 明年股市崩盘概率达25%
 
 *2026-12-16 14:44｜罗美琪*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2F_web2%2Fassets%2Fsocial-share.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/41a5b65954008470c9e13f9ede78f1979b08c8f91d0d128983e2aa57cc3a9b9b?w=1200&ssl=1&quality=75" alt="在星期三（12月16日）发布的报告中，星展指出，海指自9月的高峰下跌超过17%，于4700点水平会呈现买入契机。 （档案照片）"></div><p align="center"><em>在星期三（12月16日）发布的报告中，星展指出，海指自9月的高峰下跌超过17%，于4700点水平会呈现买入契机。 （档案照片）</em></p>
 
-星展集团 研究发布的2027年新加坡股市前瞻报告预测， 海峡时报指数 在今年第四季将达到低点，并预计海指明年年底有望达到5550点。
+星展集团 研究发布的2027年 新加坡股市 前瞻报告预测， 海峡时报指数 在今年第四季将达到低点，并预计海指明年年底有望达到5550点。
 
-在星期三（12月16日）发布的报告中，星展指出，海指自9月的高峰下跌超过17%，于4700点水平会呈现买入契机。在这个水平，海指将在接近未来12个月本益比（12-month forward PE）13.6倍交易，这也是海指的传统上的平均。
+在星期三（12月16日）发布的报告中，星展指出，海指自9月的高峰下跌超过17%，于4700点水平会呈现买入契机。在这个水平，海指将在接近未来12个月本益比（12-month forward PE）13.6倍交易，这也是海指传统上的平均均值。
 
 报告分析说，海指2027年底目标价达5550点的预测，是基于2028财年本益比达15.2倍（+1个标准差）的预估。这一目标价，得到整体有利的宏观环境支撑，广泛的盈利增长也为本益比的倍数扩张提供了支撑。
 
 星展宏观经济团队认为，2027年将是稳健的一年。新加坡的经济增长在连续取得超过5%的增长后，明年的增长率预计将在3.5%的水平；人工智能（AI）相关的投资与出口，将延续由科技股带动的需求。
 
-经济师也分析了三个可能出现的经济情况。一是经济增长速度有45%的概率放缓，但现代服务，既信息通信科技和专业服务，增长将保持韧性，这有助支撑UMS控股（UMS Integration）和福根集团（Frencken） 取得超越市场盈利的增长。
+经济师也分析了三个可能出现的经济情况。一是经济增长速度有45%的概率放缓，但现代服务，即信息通信科技和专业服务，增长将保持韧性，这有助支撑UMS控股（UMS Integration）和福根集团（Frencken）取得超越市场盈利的增长。
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/04583a3a8bfb9ea5013f869cae1dca17596afde4d18d28a8f3abd07cba6e0440?w=1200&ssl=1&quality=75" alt="美元走强消费低迷 星展分析师下调三零售股目标价"></div><p align="center"><em>美元走强消费低迷 星展分析师下调三零售股目标价</em></p>
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/1b61df293c68ce0207bdf6daf6b00318714cee03efea665a1c4a2309764a5ed7?w=1200&ssl=1&quality=75" alt="布局2027年 七招打造高韧性投资组合"></div><p align="center"><em>布局2027年 七招打造高韧性投资组合</em></p>
 
 明年出现股市崩盘的概率达25%，这对海指权重最大的银行股造成压力。信贷利差扩大和经济增长放缓推高了银行的信贷成本，而降息则压缩了利润率。
 
 报告也预计，高压经济可能出现的概率为三成。市场对人工智能（AI）的乐观情绪重燃，推动经济增长率和通货膨胀率双双升至3%以上，美联储把利率上调至5%，这可能为2028年的经济衰退埋下伏笔。
 
-此外，星展也预计，只要中东冲突能以某种形势解决，油价将回落到每桶82至87美元的水平。这波价格下跌大部分应该会在2027下半年出现，对新翔集团（SATS）、新航工程（SIA Engineering）和新加坡航空（SIA）减低成本压力有帮助。
+此外，星展也预计，只要中东冲突能以某种形式解决，油价将回落到每桶82至87美元的水平。这波价格下跌大部分应该会在2027下半年出现，对新翔集团（SATS）、新航工程（SIA Engineering）和新加坡航空（SIA）减低成本压力有帮助。
 
-在利率方面，星展经济师不会启动一轮可能引发经济衰退的加息潮，而是认为明年第一季加息25个基点后，联邦基金利率将在4.5%持稳。
+在利率方面，星展经济师预计美联储不会启动一轮可能引发经济衰退的加息潮，而是认为明年第一季加息25个基点后，联邦基金利率将在4.5%持稳。
 
 这个情况对凯德综合商业信托（CICT）、凯德腾飞房地产信托（CLAR）和华业集团（UOL Group）的解锁价值叙事有利。
 
 另一方面，报告也提到2027年将是选股更为关键的一年。虽然海指中权重银行股仍是核心持仓股票，但投资者也必须将目光投向有明确催化剂的收益机会。
 
-星展较看重的股票包括DFI零售集团、怡和控股（JMH）、扬子江海事（Yangzijiang Maritime）、胜捷住宿房地产投资信托（Centurion Accommodation REIT）、新电信（Singtel）以及城市发展（CDL）。
+星展较看好的股票包括DFI零售集团、怡和控股（JMH）、扬子江海事（Yangzijiang Maritime）、胜捷住宿房地产投资信托（Centurion Accommodation REIT）、新电信（Singtel）以及城市发展（CDL）。
 
 標籤：星展集团、海峡时报指数、新加坡股市
 
@@ -1056,7 +1080,7 @@ IMF指出，星期二的决定意味着约9亿美元可立即拨付，令这项�
 
 *2026-12-16 10:15｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/f27dfecd75c498bbf6b3e1c154f1a1fd417e97bf77fab1e471044c39d8e9f0d9?w=1200&ssl=1&quality=75" alt="自2023年以来，东南亚数据中心获得约480亿美元（约624亿新元）的银团贷款，其中约三分之一由东南亚贷款机构提供。图为马来西亚吉隆坡的一座数据中心内部。 （彭博社）"></div><p align="center"><em>自2023年以来，东南亚数据中心获得约480亿美元（约624亿新元）的银团贷款，其中约三分之一由东南亚贷款机构提供。图为马来西亚吉隆坡的一座数据中心内部。 （彭博社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff27dfecd75c498bbf6b3e1c154f1a1fd417e97bf77fab1e471044c39d8e9f0d9%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="自2023年以来，东南亚数据中心获得约480亿美元（约624亿新元）的银团贷款，其中约三分之一由东南亚贷款机构提供。图为马来西亚吉隆坡的一座数据中心内部。 （彭博社）"></div><p align="center"><em>自2023年以来，东南亚数据中心获得约480亿美元（约624亿新元）的银团贷款，其中约三分之一由东南亚贷款机构提供。图为马来西亚吉隆坡的一座数据中心内部。 （彭博社）</em></p>
 
 美国收紧先进晶片出口限制，冲击东南亚数据中心发展热潮。新加坡银行业明年的贷款增长和手续费收入恐受影响，银行业者也开始担忧交易减少和花红缩水。
 
@@ -1068,9 +1092,9 @@ IMF指出，星期二的决定意味着约9亿美元可立即拨付，令这项�
 
 多名银行业人士透露， 美国晶片出口限制 带来的不确定性，加上AI相关资产价格波动，预计加大明年争取融资交易和达到与花红挂钩的业绩目标的难度。不过，部分银行可能根据市场环境调整业绩目标。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/9ecd95afc2597a880f674f2c74c6558b56ba37e1a859574f4b7eb033a777f477?w=1200&ssl=1&quality=75" alt="算力电力与碳成本：新加坡数据中心布局的攻与守"></div><p align="center"><em>算力电力与碳成本：新加坡数据中心布局的攻与守</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9ecd95afc2597a880f674f2c74c6558b56ba37e1a859574f4b7eb033a777f477&q=75" alt="算力电力与碳成本：新加坡数据中心布局的攻与守"></div><p align="center"><em>算力电力与碳成本：新加坡数据中心布局的攻与守</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b950427ad566188081b460bc626976cbd67d7d2863b2d323ac6188a0e053ff29?w=1200&ssl=1&quality=75" alt="凯德投资启动日本大阪数据中心项目 2029年下半年竣工"></div><p align="center"><em>凯德投资启动日本大阪数据中心项目 2029年下半年竣工</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb950427ad566188081b460bc626976cbd67d7d2863b2d323ac6188a0e053ff29&q=75" alt="凯德投资启动日本大阪数据中心项目 2029年下半年竣工"></div><p align="center"><em>凯德投资启动日本大阪数据中心项目 2029年下半年竣工</em></p>
 
 据知情人士透露，一家新加坡银行在年终业绩检讨中发现，相当大一部分贷款手续费收入来自数据中心融资交易，引发内部讨论这类交易减少会如何影响未来的花红。
 
@@ -1094,7 +1118,7 @@ IMF指出，星期二的决定意味着约9亿美元可立即拨付，令这项�
 
 *2026-12-16 10:00｜李涛*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/519a5630f1b378086116d0ac465b88cfc275d1565d95c6b37d41f6833bf3b28d?w=1200&ssl=1&quality=75" alt="Radiant World创办人纳哈尔（Pinkesh Nahar，右）的代表律师星期二（12月15日）要求伦敦法院解除针对他的资产冻结令。 （彭博社）"></div><p align="center"><em>Radiant World创办人纳哈尔（Pinkesh Nahar，右）的代表律师星期二（12月15日）要求伦敦法院解除针对他的资产冻结令。 （彭博社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F519a5630f1b378086116d0ac465b88cfc275d1565d95c6b37d41f6833bf3b28d%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="Radiant World创办人纳哈尔（Pinkesh Nahar，右）的代表律师星期二（12月15日）要求伦敦法院解除针对他的资产冻结令。 （彭博社）"></div><p align="center"><em>Radiant World创办人纳哈尔（Pinkesh Nahar，右）的代表律师星期二（12月15日）要求伦敦法院解除针对他的资产冻结令。 （彭博社）</em></p>
 
 总部设在新加坡的铁矿石贸易商Radiant World，近期卷入的贸易融资欺诈案越滚越大。公司一名高管在提交给英国伦敦法院的证人陈述中承认，公司曾伪造贸易伙伴的电邮，并针对同一批货物制作两套交易文件。
 
@@ -1106,9 +1130,9 @@ IMF指出，星期二的决定意味着约9亿美元可立即拨付，令这项�
 
 Radiant World和Sapphire被指利用涉嫌虚假的发票，取得超过10亿美元的融资。这起案件是近年来金属贸易领域规模最大的涉嫌欺诈案之一。 新加坡警方此前也证实 ，正在调查Radiant World。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/9a88c08f5b7e2c84340e3a2b1d0df1290c2827a448aa5c78c91c91985c594acf?w=1200&ssl=1&quality=75" alt="嘉能可首席执行官：对铁矿石贸易商Radiant World审查仍在进行中"></div><p align="center"><em>嘉能可首席执行官：对铁矿石贸易商Radiant World审查仍在进行中</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9a88c08f5b7e2c84340e3a2b1d0df1290c2827a448aa5c78c91c91985c594acf&q=75" alt="嘉能可首席执行官：对铁矿石贸易商Radiant World审查仍在进行中"></div><p align="center"><em>嘉能可首席执行官：对铁矿石贸易商Radiant World审查仍在进行中</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/dcaa3ae18aaf9b77b72e1056c47fc5dea179dd567c5a4ddac7739c6ddee34eb0?w=1200&ssl=1&quality=75" alt="传Radiant World与合作方在新加坡起诉嘉能可 索20亿美元"></div><p align="center"><em>传Radiant World与合作方在新加坡起诉嘉能可 索20亿美元</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdcaa3ae18aaf9b77b72e1056c47fc5dea179dd567c5a4ddac7739c6ddee34eb0&q=75" alt="传Radiant World与合作方在新加坡起诉嘉能可 索20亿美元"></div><p align="center"><em>传Radiant World与合作方在新加坡起诉嘉能可 索20亿美元</em></p>
 
 Radiant World旗下公司负责营运和文件管理的高管瓦尔马（Harinakshi Varma）在证人陈述中说，她按照两家公司高层的指示，针对同一批货物制作两套交易文件。
 
@@ -1134,7 +1158,7 @@ Radiant World否认存在不当行为，并已在新加坡起诉嘉能可，索�
 
 *2026-12-16 09:22｜罗美琪*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/2524723bf9bcc244fb45f211e2290b68570c62967099d4af66b990b905c84174?w=1200&ssl=1&quality=75" alt="截至星期三（12月16日）早上9时零5分，海峡时报指数跌0.98%或46.5点，报4713.02点。 （档案照片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2524723bf9bcc244fb45f211e2290b68570c62967099d4af66b990b905c84174%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="截至星期三（12月16日）早上9时零5分，海峡时报指数跌0.98%或46.5点，报4713.02点。 （档案照片）"></div>
 
 截至星期三（12月16日）早上9时零5分，海峡时报指数跌0.98%或46.5点，报4713.02点。 （档案照片）
 
@@ -1146,11 +1170,11 @@ Radiant World否认存在不当行为，并已在新加坡起诉嘉能可，索�
 
 唯一的上升股是星狮地产信托（Frasers Centrepoint Trust），起0.48%。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/70ed42c16adcf70b6b7696b741d30ff64d5e926b9524c767b96c5b50497906c0?w=1200&ssl=1&quality=75" alt="星期三可关注股票"></div><p align="center"><em>星期三可关注股票</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F70ed42c16adcf70b6b7696b741d30ff64d5e926b9524c767b96c5b50497906c0&q=75" alt="星期三可关注股票"></div><p align="center"><em>星期三可关注股票</em></p>
 
 AI忧虑蔓延亚股集体下滑 海指周二跌1.29%至4759.52点
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/fc4c61d61280cac76e5f4841148f289c110b425598ab77bb83b1e845608acb97?w=1200&ssl=1&quality=75" alt="AI忧虑蔓延亚股集体下滑 海指周二跌1.29%至4759.52点"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffc4c61d61280cac76e5f4841148f289c110b425598ab77bb83b1e845608acb97&q=75" alt="AI忧虑蔓延亚股集体下滑 海指周二跌1.29%至4759.52点"></div>
 
 分析：美国收紧晶片出口 或影响新加坡银行数据中心融资业务
 
@@ -1162,7 +1186,7 @@ AI忧虑蔓延亚股集体下滑 海指周二跌1.29%至4759.52点
 
 *2026-12-16 08:59｜罗美琪*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/9e6c5ac288d3f1d46cb3e3555f4ea26a46d91ad689a8afdc9d25e79b1d60cb99?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9e6c5ac288d3f1d46cb3e3555f4ea26a46d91ad689a8afdc9d25e79b1d60cb99%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 美国隔夜股市在星期二（12月15日）回吐早盘的涨幅，三大股指都以跌盘收市。
 
@@ -1174,7 +1198,7 @@ AI忧虑蔓延亚股集体下滑 海指周二跌1.29%至4759.52点
 
 另一方面，美国上个月的生产者价格涨幅大，加强市场对美国联邦储备局再度加息的预期。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/fc4c61d61280cac76e5f4841148f289c110b425598ab77bb83b1e845608acb97?w=1200&ssl=1&quality=75" alt="AI忧虑蔓延亚股集体下滑 海指周二跌1.29%至4759.52点"></div><p align="center"><em>AI忧虑蔓延亚股集体下滑 海指周二跌1.29%至4759.52点</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffc4c61d61280cac76e5f4841148f289c110b425598ab77bb83b1e845608acb97&q=75" alt="AI忧虑蔓延亚股集体下滑 海指周二跌1.29%至4759.52点"></div><p align="center"><em>AI忧虑蔓延亚股集体下滑 海指周二跌1.29%至4759.52点</em></p>
 
 市场对人工智能的持续性疑虑，拖累亚太股市下跌。海峡时报指数星期二闭市下跌1.29%或62.32点， 报4759.52点 。
 
@@ -1202,7 +1226,7 @@ AI忧虑蔓延亚股集体下滑 海指周二跌1.29%至4759.52点
 
 *2026-12-15 23:27｜李蕙心*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/11aef9e222bf924b9e0303db41ccd1c4b5f69f1d066e04ac33a85c335ddb0768?w=1200&ssl=1&quality=75" alt="诉方指辩方隐瞒了Ampersand7与拥有Chagee品牌的中国公司终止特许经营协议的事实，而它们当时受到租约和已投入的装修成本“挟持”，而签署了Ampstea特许经营协议。 （档案照片）"></div><p align="center"><em>诉方指辩方隐瞒了Ampersand7与拥有Chagee品牌的中国公司终止特许经营协议的事实，而它们当时受到租约和已投入的装修成本“挟持”，而签署了Ampstea特许经营协议。 （档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F11aef9e222bf924b9e0303db41ccd1c4b5f69f1d066e04ac33a85c335ddb0768%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="诉方指辩方隐瞒了Ampersand7与拥有Chagee品牌的中国公司终止特许经营协议的事实，而它们当时受到租约和已投入的装修成本“挟持”，而签署了Ampstea特许经营协议。 （档案照片）"></div><p align="center"><em>诉方指辩方隐瞒了Ampersand7与拥有Chagee品牌的中国公司终止特许经营协议的事实，而它们当时受到租约和已投入的装修成本“挟持”，而签署了Ampstea特许经营协议。 （档案照片）</em></p>
 
 奶茶品牌霸王茶姬（Chagee）新加坡的前次级特许经营商起诉主要特许经营商Ampersand7，并指公司刻意隐瞒与中国品牌方终止合作的事，诱导它接受更换品牌的建议，以趁机推出自家品牌Ampstea。
 
@@ -1212,7 +1236,7 @@ AI忧虑蔓延亚股集体下滑 海指周二跌1.29%至4759.52点
 
 诉方指辩方隐瞒了Ampersand7与拥有Chagee品牌的中国公司终止许可协议的事实，而它们当时受到租约和已投入的装修成本“挟持”，而签署了Ampstea许可协议。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b4591f99b62881e51c1ff7aea4c93e0cfc462c2d31eb46536c2c3a027d61993c?w=1200&ssl=1&quality=75" alt="中国品牌为什么集体涌入新加坡？| 现在事"></div><p align="center"><em>中国品牌为什么集体涌入新加坡？| 现在事</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb4591f99b62881e51c1ff7aea4c93e0cfc462c2d31eb46536c2c3a027d61993c&q=75" alt="中国品牌为什么集体涌入新加坡？| 现在事"></div><p align="center"><em>中国品牌为什么集体涌入新加坡？| 现在事</em></p>
 
 针对这起由高庭审理的诉讼，辩方代表律师玛穆贾纳维（Mahmood Gaznavi）和利扎贾纳维（Rezza Gaznavi）申请暂停诉讼程序，并获得批准。
 
@@ -1254,7 +1278,7 @@ Ampersand7负责人钟志宏在2023年11月，告诉颜婉珊和Sole Relief的�
 
 *2026-12-15 22:50｜李蕙心*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/4964638efc323311e5260df2794cbca556860fded0d4c1b98eba6fbc47c6de4c?w=1200&ssl=1&quality=75" alt="KKR于2021年收购了泰莱学校的少数股权。报道还说，相关商议仍在进行中，无法保证KKR一定会推进这项计划。 （路透社）"></div><p align="center"><em>KKR于2021年收购了泰莱学校的少数股权。报道还说，相关商议仍在进行中，无法保证KKR一定会推进这项计划。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4964638efc323311e5260df2794cbca556860fded0d4c1b98eba6fbc47c6de4c%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="KKR于2021年收购了泰莱学校的少数股权。报道还说，相关商议仍在进行中，无法保证KKR一定会推进这项计划。 （路透社）"></div><p align="center"><em>KKR于2021年收购了泰莱学校的少数股权。报道还说，相关商议仍在进行中，无法保证KKR一定会推进这项计划。 （路透社）</em></p>
 
 美国私募股权投资巨头KKR据传正考虑脱售马来西亚国际学校泰莱学校（Taylor’s Schools）的少数股权，估值大约10亿美元（约13亿新元）。
 
@@ -1266,47 +1290,11 @@ Taylor’s Schools隶属于总部设在雪兰莪州的泰莱教育集团（Taylo
 
 泰莱学校在9月签署协议收购四所学校，正式进军泰国市场。公司旗下的学校总数因此增加到10所，学生人数约1万名。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/67d57097f670a039692366ec96869550d443ce8b1d3b2e1b83f0031160536095?w=1200&ssl=1&quality=75" alt="竞标兴趣降温 TPG传倾向推动亚洲一医疗在马上市"></div><p align="center"><em>竞标兴趣降温 TPG传倾向推动亚洲一医疗在马上市</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F67d57097f670a039692366ec96869550d443ce8b1d3b2e1b83f0031160536095&q=75" alt="竞标兴趣降温 TPG传倾向推动亚洲一医疗在马上市"></div><p align="center"><em>竞标兴趣降温 TPG传倾向推动亚洲一医疗在马上市</em></p>
 
 KKR于2021年收购了泰莱学校的少数股权。报道还说，相关商议仍在进行中，无法保证KKR一定会推进这项计划。
 
 標籤：学校、教育、马来西亚
-
-
----
-### 贝恩报告：今年全球并购额料达5.6万亿美元 有望创历史新高
-
-*2026-12-15 22:47｜王阳发*
-
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/77d228f7b075ab09dd3228d54819760932e1bbd93d43f019ba2ef9c8e4394227?w=1200&ssl=1&quality=75" alt="SpaceX和特斯拉在上星期终止合并谈判。两家公司都是市值万亿美元的大企业，如果交易成功，将是历史上规模最大的合并案。但估值和其他问题，使到交易无法谈成。 （路透社）"></div><p align="center"><em>SpaceX和特斯拉在上星期终止合并谈判。两家公司都是市值万亿美元的大企业，如果交易成功，将是历史上规模最大的合并案。但估值和其他问题，使到交易无法谈成。 （路透社）</em></p>
-
-即便 SpaceX 和 特斯拉 （Tesla）的合并计划告吹，2026年全球收购与合并（下称 并购 ）市场仍有望迎来丰收，交易总额预计达到5.6万亿美元，有望写下历来最高纪录。截至11月15日，全球并购交易额同比增长16%。
-
-SpaceX和特斯拉在上星期终止合并谈判。两家公司都是市值万亿美元的大企业，如果交易成功，将是历史上规模最大的合并案。但估值和其他问题，使到交易无法谈成。
-
-咨询公司贝恩（Bain & Company）星期二（12月15日）发布的报告指出，经历多年的动荡与变革浪潮，企业已认定，大胆开展并购是实现未来发展的最佳途径。
-
-2026年已披露的并购交易总额有望达到5.6万亿美元，成为有记录以来交易规模最高的年份之一，甚至可能超过2021年。2021年，受 冠病疫情 期间积压的需求推动，并购市场交易异常活跃，估值也处于高位。
-
-首席执行官在寻求增长目标的过程中，对各类交易展现出更坚定的信心。2026年，“业务拓展型”并购（scope deal）目前在战略性并购中占比已达67%。企业正通过收购来获取新市场、新产品或新技术能力，以此寻求增长。
-
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/2fdfd73a2d8dd8598002a179a9d5c457ad4c92cf5f5a3950eed76a2083c81c16?w=1200&ssl=1&quality=75" alt="特斯拉和SpaceX因估值僵局 突然终止巨额并购谈判"></div><p align="center"><em>特斯拉和SpaceX因估值僵局 突然终止巨额并购谈判</em></p>
-
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/ce8aac584613d9ce959e8a49535ab3714700b619d5c16e48fe892a973e347fb4?w=1200&ssl=1&quality=75" alt="3万亿美元世纪合并梦碎 特斯拉与SpaceX“分手”的背后"></div><p align="center"><em>3万亿美元世纪合并梦碎 特斯拉与SpaceX“分手”的背后</em></p>
-
-报告还指出，2026年，大量针对 人工智能 的资本投入涌入并购市场，这与20世纪90年代末互联网建设时期的交易潮遥相呼应。
-
-美国企业是这轮持续数年的战略性并购回暖背后的驱动力（并购金额达1.704万亿美元）。无论是作为买方还是卖方，它们贡献了2026年并购交易额增长的绝大部分份额。针对欧洲、中东和非洲地区企业的收购要约十分活跃，推动这一地区的并购交易额接近历史最高水平（达8570亿美元）。
-
-与此同时，亚太地区并购交易额同比下降16%，降至6280亿美元，主要因为中国和日本的大型企业整合活动已逐渐降温。
-
-自2025年起涌现的一系列价值超过100亿美元的超大型交易，在2026年上半年持续保持活跃。这些涵盖能源与天然资源、科技及工业领域的超大型交易，不仅推高了交易总额，也反映出企业为获取行业利润池而采取的全新战略。
-
-此外，人工智能是各类规模战略并购交易的重要驱动力。2026年，人工智能相关并购交易在科技领域交易中占比超过22%，在整体交易中占比达5%。在许多情况下，企业正通过并购来增强自身产品或服务中的人工智能能力。
-
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/5034b1ae987aa4df59940f1236ce79894674d15ee6f931b7a2db962036e0a51c?w=1200&ssl=1&quality=75"></div>
-
-標籤：并购、冠病疫情、人工智能
 
 
 ---
@@ -1354,11 +1342,7 @@ SpaceX和特斯拉在上星期终止合并谈判。两家公司都是市值万�
 
 *2026-12-16 14:20｜联合早报*
 
-近94%移民新加坡 马国近五年约5.8万人放弃国籍
-
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/573d77182d0a59c48281b27560c439ce83eceeab215884f597b9e6f8df345b63?w=1200&ssl=1&quality=75" alt="马国内政部长赛夫丁透露，2022年元旦至今年11月15日，共有5万8247人获准放弃马国国籍，其中5万4603人或近94%选择成为新加坡公民。（档案照片） （档案照片）"></div>
-
-马国内政部长赛夫丁透露，2022年元旦至今年11月15日，共有5万8247人获准放弃马国国籍，其中5万4603人或近94%选择成为新加坡公民。（档案照片） （档案照片）
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/573d77182d0a59c48281b27560c439ce83eceeab215884f597b9e6f8df345b63?w=1200&ssl=1&quality=75" alt="马国内政部长赛夫丁透露，2022年元旦至今年11月15日，共有5万8247人获准放弃马国国籍，其中5万4603人或近94%选择成为新加坡公民。 （档案照片）"></div><p align="center"><em>马国内政部长赛夫丁透露，2022年元旦至今年11月15日，共有5万8247人获准放弃马国国籍，其中5万4603人或近94%选择成为新加坡公民。 （档案照片）</em></p>
 
 马来西亚内政部数据显示，2022年元旦至今年11月15日，共有5万8247人获准放弃马来西亚国籍，其中5万4603人或近94%选择成为新加坡公民。其次为1122人选择的澳大利亚，以及857人选择的文莱。
 
@@ -1366,13 +1350,15 @@ SpaceX和特斯拉在上星期终止合并谈判。两家公司都是市值万�
 
 内政部长赛夫丁在国会上议院官网星期三（12月16日）发布的书面答复中说，这些放弃马国者过后选择移民到上述三国在内的40个国家。
 
-涉用网红招揽黄金投资诈骗 马国警方捣毁跨州团伙逮29人
+马国国民登记局总监巴德鲁希山今年1月告诉记者，“放弃马国国籍的决定，很大程度是因经济和家庭因素。以新加坡为例，很多马国民众到那里工作，新加坡的就业前景和收入水平让他们更容易入籍。”
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/665768f2ce481b4c7c7704f0b985f026114bb285a6ffdb85e5a8156a4c05e533?w=1200&ssl=1&quality=75" alt="涉用网红招揽黄金投资诈骗 马国警方捣毁跨州团伙逮29人"></div>
+他说，家庭因素则指马国民众与外国人结婚后移居海外，并最终选择取得配偶国籍。
 
-马国东铁逐步开通 沿线州属抢搭经济列车求发展
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/665768f2ce481b4c7c7704f0b985f026114bb285a6ffdb85e5a8156a4c05e533?w=1200&ssl=1&quality=75" alt="涉用网红招揽黄金投资诈骗 马国警方捣毁跨州团伙逮29人"></div><p align="center"><em>涉用网红招揽黄金投资诈骗 马国警方捣毁跨州团伙逮29人</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/a30dbea6aa2271c16188d6645f189b4fabef7724131c7ce4e6f3f02cfbcc968b?w=1200&ssl=1&quality=75" alt="马国东铁逐步开通 沿线州属抢搭经济列车求发展"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/a30dbea6aa2271c16188d6645f189b4fabef7724131c7ce4e6f3f02cfbcc968b?w=1200&ssl=1&quality=75" alt="马国东铁逐步开通 沿线州属抢搭经济列车求发展"></div><p align="center"><em>马国东铁逐步开通 沿线州属抢搭经济列车求发展</em></p>
+
+马国政府上述期间也曾撤销一些人的马国国籍，比如有马国公民取得外国国籍后，在外国行使投票等公民权利，但马国不承认双重国籍，当局因此撤销相关公民马国国籍。
 
 標籤：马来西亚、移民
 

@@ -72,7 +72,7 @@ Stocks open lower on renewed concerns about AI trade
 
 Hong Kong and mainland securities tracked opening losses in other Asian markets. File photo: RTHK
 
-Hong Kong and mainland markets opened lower on Wednesday, with the Hang Seng Index falling more than one percent at the start of the trading day. Mainland shares fared little better with the benchmark Shanghai Composite Index down 0.53 percent while the Shenzhen Component Index opened 0.72 percent lower. The opening losses in Hong Kong and mainland markets were matched in other parts of Asia where stocks slid sharply. Meanwhile, the US dollar marched higher as worries about the durability of the AI trade mounted and US data suggested interest rates are likely to stay higher for longer. MSCI's broadest index of Asia-Pacific shares fell 1.9 percent to its lowest since April. Japan's Nikkei and South Korea's Kospi fell over two percent. "I think we could be in for some more pain before we hit real Christmas markets and those waiting for a 'Santa Claus' rally might be bitterly disappointed this year," said Nick Twidale, chief market analyst at ATFX. Global stocks have been hit by bouts of selloffs in recent months due to rising doubts about the massive debt-funded spending on AI infrastructure and whether it can turn profitable quickly enough. The jitters have made investors increasingly seek safety in bonds and the US dollar. The Federal Reserve raised interest rates last week and projected at least two more in 2027, adding to the concerns over the cost of capital for the AI trade. "We've already seen signs of a peak in the capex cycle and potentially weaker monetisation," said Kyle Rodda, senior financial analyst at Capital.com. "Now we're also seeing evidence of tighter financing conditions... It's feared that a meaningful downturn in the AI boom could also spread across the economy and materially weaken economic activity." "While it's hardly assured that this outcome will materialise, the markets are pricing in the heightened risk that it does, leading investors to re-rate global equities," Rodda said. (Xinhua/Reuters)
+Hong Kong and mainland markets opened lower on Wednesday, with the Hang Seng Index falling below 22,000 at the start of the trading day. The index opened 318 points or 1.44 percent lower at 21,807. Mainland shares fared little better with the benchmark Shanghai Composite Index down 0.53 percent while the Shenzhen Component Index opened 0.72 percent lower. The opening losses in Hong Kong and mainland markets were matched in other parts of Asia where stocks slid sharply. Meanwhile, the US dollar marched higher as worries about the durability of the AI trade mounted and US data suggested interest rates are likely to stay higher for longer. MSCI's broadest index of Asia-Pacific shares fell 1.9 percent to its lowest since April. Japan's Nikkei and South Korea's Kospi fell over two percent. "I think we could be in for some more pain before we hit real Christmas markets and those waiting for a 'Santa Claus' rally might be bitterly disappointed this year," said Nick Twidale, chief market analyst at ATFX. Global stocks have been hit by bouts of selloffs in recent months due to rising doubts about the massive debt-funded spending on AI infrastructure and whether it can turn profitable quickly enough. The jitters have made investors increasingly seek safety in bonds and the US dollar. The Federal Reserve raised interest rates last week and projected at least two more in 2027, adding to the concerns over the cost of capital for the AI trade. "We've already seen signs of a peak in the capex cycle and potentially weaker monetisation," said Kyle Rodda, senior financial analyst at Capital.com. "Now we're also seeing evidence of tighter financing conditions... It's feared that a meaningful downturn in the AI boom could also spread across the economy and materially weaken economic activity." "While it's hardly assured that this outcome will materialise, the markets are pricing in the heightened risk that it does, leading investors to re-rate global equities," Rodda said. (Xinhua/Reuters)
 
 Edited by Tony Sabine
 
@@ -370,7 +370,7 @@ Regional media reps to get inside story on HK
 
 2026-12-15 HKT 18:25
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881634_1_20261215180123.jpg?w=800&ssl=1&quality=75" alt="John Tse, front centre, meets with the regional media representatives. Photo courtesy of Information Services Dept"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881634_1_20261215180123.jpg?w=800&ssl=1&quality=70" alt="John Tse, front centre, meets with the regional media representatives. Photo courtesy of Information Services Dept"></div>
 
 John Tse, front centre, meets with the regional media representatives. Photo courtesy of Information Services Dept
 
@@ -608,7 +608,7 @@ Cyberattack hits supply chain for Woolworths
 
 2026-12-15 HKT 13:10
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881591_1_20261215124958.jpg?w=800&ssl=1&quality=75" alt="Shelves that are usually laden with products are almost barren at a Woolworths supermarket in Melbourne. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881591_1_20261215124958.jpg?w=800&ssl=1&quality=70" alt="Shelves that are usually laden with products are almost barren at a Woolworths supermarket in Melbourne. Photo: Reuters"></div>
 
 Shelves that are usually laden with products are almost barren at a Woolworths supermarket in Melbourne. Photo: Reuters
 
@@ -1552,7 +1552,7 @@ Serbia tightens security as blast toll rises to 14
 
 2026-12-14 HKT 06:54
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881393_1_20261214065437.jpg?w=800&ssl=1&quality=70" alt="A satellite photo shows the ruins of the Prva Iskra ammunition factory and neighbouring houses following the explosion on Saturday. Photo: handout via AFP"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881393_1_20261214065437.jpg?w=800&ssl=1&quality=65" alt="A satellite photo shows the ruins of the Prva Iskra ammunition factory and neighbouring houses following the explosion on Saturday. Photo: handout via AFP"></div>
 
 A satellite photo shows the ruins of the Prva Iskra ammunition factory and neighbouring houses following the explosion on Saturday. Photo: handout via AFP
 

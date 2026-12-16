@@ -1,3 +1,13 @@
+### Europe, US and Australia increasingly buy cocaine from Latin America
+
+*2026-12-16 07:08*
+
+Never before has so much cocaine been produced, consumed and seized worldwide. Europe's major cities face rising trafficking and drug abuse on the streets. Policymakers are struggling to find solutions.
+
+標籤：World
+
+
+---
 ### US: ICE agent who killed Alex Pretti charged with murder
 
 *2026-12-16 05:47*
@@ -38,11 +48,11 @@ US President Donald Trump said Russia appeared more interested in a peace deal t
 
 
 ---
-### Germany: Success of AfD puts democracy to the test
+### Germany: Success of far-right AfD puts democracy to the test
 
 *2026-12-15 22:06*
 
-Questions on identity, migration and democratic values have turned into major talking points in Germany, as the stellar rise of the Alternative for Germany (AfD) party upends values previously thought to be unshakable.
+Questions of identity, migration and democratic values have turned into major talking points as the rise of the Alternative for Germany party marks a sharp turn from the postwar consensus.
 
 標籤：World
 
@@ -185,16 +195,6 @@ Flying comes with heavy climate costs. Yet airlines already have tools at their 
 How do Nvidia's advanced AI chips reach China despite US export controls? DW examines supply chain weaknesses, chip smuggling and Washington's efforts to restrict remote access.
 
 標籤：Business
-
-
----
-### Colombia cuts diplomatic ties with Cuba and Nicaragua
-
-*2026-12-15 10:16*
-
-President Abelardo de la Espriella had promised to sever ties with Cuba and Nicaragua during his presidential campaign. The Cuban government accused Bogota of "clear subordination" to US President Donald Trump
-
-標籤：News
 
 
 ---

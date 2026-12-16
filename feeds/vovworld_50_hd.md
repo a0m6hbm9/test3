@@ -26,6 +26,58 @@
 
 
 ---
+### 越美公平、对等和平衡贸易协定带来更多合作机会，提升出口价值
+
+*2026-12-16 04:59*
+
+星期三, 16/12/2026, 11:59
+
+[VOVWORLD] - 在美国迈阿密二十国集团（G20）峰会期间，越共中央总书记、国家主席苏林与美国总统唐纳德·特朗普签署联合声明，确认两国基本完成公平、对等和平衡贸易协定（ART）谈判。
+
+越南工贸部副部长梁黄泰就此接受本台记者采访时表示，这是稳定贸易关系和扩大越美经济合作的基础。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/bq_16.12_fms_3_0.jpg" alt="Image 31"></div><p align="center"><em>Image 31</em></p>
+
+越南工贸部副部长梁黄泰。
+
+梁黄泰强调，开放市场是谈判主要成果之一。越南承诺向美国全面开放市场，这符合两国全面战略伙伴关系精神。反过来，美国也作出承诺，确保越南进入美国市场的可能性保持稳定并相当于地区国家的水平。
+
+“协定将为双方创造新的贸易机会。越南很需要美国技术和产品，来服务我们国家今后的发展。我们也迈出大胆步伐，通过该协定推动达成商业合同和吸引美国投资。” - 梁黄泰表示。
+
+梁黄泰还表示，两国企业在能源、科技领域的合作空间依然广阔。市场稳定了，美国企业会安心投资越南，尤其是在研发和高科技领域。
+
+梁黄泰说：“从越南和美国的经济结构，可以看出互补性很高。当然，任何协定都会产生竞争，但我认为，与之而来的机会会更大，因为越美企业未来合作空间很大。”
+
+梁黄泰表示，期待越南在协定实施前制定总体行动计划，以更深入参与全球供应链。
+
+标签:VOV / VOVWORLD / 越美 / 公平 / 对等 / 平衡 / 贸易 / 协定 / 合作 / 机会 / 提升 / 出口 / 价值
+
+发表评论或提问 This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.
+
+您的评论将在审核后发布 发送评论
+
+
+---
+### 2026/12/15
+
+*2026-12-15 14:52*
+
+星期二, 15/12/2026, 21:52
+
+标签:VOV / VOVWORLD
+
+发表评论或提问 This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.
+
+您的评论将在审核后发布 发送评论
+
+<div align="center"><img src="https://vovworld.vn/_next/static/media/vov-default.7f4670ed.png" alt="Image 32: 2026/12/09"></div><p align="center"><em>Image 32: 2026/12/09</em></p>
+
+在线收听 VOV5
+
+1. 越美企业座谈：对接资本、技术和市场，促进共同繁荣 2. 俄乌启动大规模换俘行动，第一阶段双方各接收500人 3. 中国甘肃地震：严寒来临前紧急救援居民 4. G20峰会通过《多拉尔宣言》，强调合作促进全球经济增长 5. 2027亚太经合组织越南年：连接知识、共创未来的机会 6. 在黎氏莲公园又归集14具烈士遗骸 7. 越美公平、对等和平衡贸易协定带来更多合作机会，提升出口价值 8. 苏林圆满结束在美国的工作行程 9. 苏林在G20峰会期间会见各国领导人 10. 广宁文化产业开辟发展新机遇
+
+
+---
 ### 2026/12/14
 
 *2026-12-14 13:31*
@@ -128,6 +180,28 @@
 
 
 ---
+### 美国战略与国际问题研究中心评估在G20框架下推进美越贸易关系的前景
+
+*2026-12-08 08:54*
+
+星期二, 08/12/2026, 15:54
+
+[VOVWORLD] - 美国战略与国际问题研究中心评估在G20框架下推进美越贸易关系的前景
+
+美国专家认为，定于12月14日至15日在佛罗里达州迈阿密举行的二十国集团峰会将为越南和美国推进经贸合作提供重要契机，面向最终达成一项对等贸易协定。
+
+战略与国际问题研究中心东南亚项目主任格雷戈里·波林12月7日在华盛顿战略与国际问题研究中心举行的新闻发布会上指出，近期双边贸易谈判取得的进展，已为两国达成关税协定奠定了基础。此外，越共中央总书记、国家主席苏林出席在美国举行的20国集团峰会，将开启高层接触的契机，并为谈判进程注入新的动力。
+
+美国战略与国际问题研究中心的专家指出，两年来越南对美出口的强劲增长，凸显了越美两国经贸关系日益重要的地位。随着美国调整贸易政策并推动供应链重组，及时达成一项对等贸易协定，对于维护稳定的商业环境及确保越南的竞争力至关重要。专家们强调，在迈阿密举行的20国集团峰会，不仅为越南参与促进国际经济增长与合作提供了平台，也是进一步加强与包括美国在内的大伙伴关系的良机。
+
+标签:VOV / VOVWORLD / 美国 / 战略 / 国际 / 问题 / 研究 / 中心 / 评估 / G20 / 框架 / 推进 / 美越 / 贸易 / 关系 / 前景
+
+发表评论或提问 This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.
+
+您的评论将在审核后发布 发送评论
+
+
+---
 ### 2026年越南国际防务展开幕：和平、友谊、合作、共同发展
 
 *2026-12-10 11:38*
@@ -136,7 +210,7 @@ Thứ năm, 10/12/2026, 18:38
 
 [VOVWORLD] - 越共中央总书记、国家主席苏林同党、国家领导人以及来自44个国家的约80个代表团出席开幕式。
 
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/bq_10.12_tin_tieu_diem_anh_1.jpg?w=1200&ssl=1&quality=75" alt="Image 33"></div><p align="center"><em>Image 33</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq_10.12_tin_tieu_diem_anh_1.jpg&q=75" alt="Image 33"></div><p align="center"><em>Image 33</em></p>
 
 以“和平·友好·合作共促发展”为主题的2026年越南国际防务展12月10日上午在河内嘉林机场开幕。
 
@@ -178,7 +252,7 @@ Thứ năm, 10/12/2026, 18:38
 
 [VOVWORLD] - 越南音乐家协会与河内中国文化中心12月8日晚在河内妪姬剧院联合举办“声入人心•唱响中越情”的2026年中文歌曲大赛越南全国总决赛暨颁奖典礼。
 
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/09.12_fms_7.jpg?w=1200&ssl=1&quality=75" alt="Image 31: 越南文学艺术联合会主席杜红军、中国驻越南大使馆公使衔参赞刘云伟颁发二等奖。"></div><p align="center"><em>Image 31: 越南文学艺术联合会主席杜红军、中国驻越南大使馆公使衔参赞刘云伟颁发二等奖。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F09.12_fms_7.jpg&q=75" alt="Image 31: 越南文学艺术联合会主席杜红军、中国驻越南大使馆公使衔参赞刘云伟颁发二等奖。"></div><p align="center"><em>Image 31: 越南文学艺术联合会主席杜红军、中国驻越南大使馆公使衔参赞刘云伟颁发二等奖。</em></p>
 
 越南文学艺术联合会主席杜红军、中国驻越南大使馆公使衔参赞刘云伟颁发二等奖。
 
@@ -189,6 +263,50 @@ Thứ năm, 10/12/2026, 18:38
 2026年中文歌曲大赛吸引350多名选手参加。评委们从中选出17名选手进入总决赛。2026年比赛圆满落幕，为两国文化交流搭建了平台。从这个舞台脱颖而出的选手将继续成为“文化大使”，用歌声进一步加强越中友谊。
 
 标签:VOV / VOVWORLD / 声入人心 / 唱响 / 中越情” / 中文 / 歌曲 / 大赛 / 越南 / 全国 / 总决赛 / 颁奖 / 典礼
+
+发表评论或提问 This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.
+
+您的评论将在审核后发布 发送评论
+
+
+---
+### 2026年越南国际防务展揭幕
+
+*2026-12-10 03:43*
+
+Thứ năm, 10/12/2026, 10:43
+
+[VOVWORLD] - 2026年越南国际防务展揭幕
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-12/bq_10.12_fms_2.jpg" alt="Image 31"></div><p align="center"><em>Image 31</em></p>
+
+12月10日上午，2026年越南国际防务展在河内嘉林机场开幕。以“和平、友谊、合作促发展”为主题的本届展会是重要的防务外交活动，旨在彰显越南和平、以自卫为导向的国防政策，同时增进与国际伙伴之间的相互了解和信任。 2026年越南国际防务展总占地面积近12.4万平方米，较2024年增加约2.4万平方米。来自44个国家的80个国际代表团报名参会，其中包括9个由部长级官员率领的代表团。这是越南第三次举办国际防务展。越南人民军总政治局宣训局副局长阮春水少将表示：“本届展会在规模、内容及组织形式上均有诸多创新。除了展示越南及其他国家先进的国防技术与装备外，展会还将举办丰富多彩的活动，包括研讨会、专题讨论、实地演练、现场演示以及企业商务交流对接会。从而促进专业经验交流、深化合作、推动技术交流，并为国内外国防机构、相关单位及企业拓展合作伙伴关系创造机遇”。 2026年越南国际防务展于12月10日至13日在河内嘉林机场举行。其中，12月12日和13日将向公众开放。
+
+标签:VOV / VOVWORLD / 2026年 / 越南 / 国际 / 防务展 / 揭幕
+
+发表评论或提问 This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.
+
+您的评论将在审核后发布 发送评论
+
+
+---
+### 美国将延长美中贸易休战协议
+
+*2026-12-11 03:50*
+
+星期五, 11/12/2026, 10:50
+
+[VOVWORLD] - 美国总统特朗普12月10日强调，在美中两国正为即将在美国举行的20国集团峰会期间的高层会晤做准备的背景下，美国将延长两国贸易休战协议。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-12/11.12_fms_8.jpg" alt="Image 31: 美国总统特朗普10日在华盛顿会见记者。图片来源：Reuters/Elizabeth Frantz。"></div><p align="center"><em>Image 31: 美国总统特朗普10日在华盛顿会见记者。图片来源：Reuters/Elizabeth Frantz。</em></p>
+
+美国总统特朗普10日在华盛顿会见记者。图片来源：Reuters/Elizabeth Frantz。
+
+特朗普对媒体表示，美国将继续延长现行贸易休战协议，该协议预计于2027年1月10日到期。他还表示，希望中国增加进口美国大豆和其他商品。不过，他未提及延长期限及协议具体条款。
+
+即将在美国迈阿密举行的会晤预计将是美国总统特朗普与中国国家主席习近平今年第四次面对面会晤。当前，世界两大经济体之间的贸易紧张出现加剧迹象，原因涉及美国对先进人工智能芯片的出口管制和中国工业产能过剩问题。
+
+标签:VOV / VOVWORLD / 美国 / 延长 / 贸易 / 休战 / 协议 / 中国
 
 发表评论或提问 This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.
 
@@ -240,7 +358,7 @@ Thứ năm, 10/12/2026, 14:38
 
 以“和平·友好·合作共促发展”为主题，2026年越南国际防务展不仅展示军事成就，还为各伙伴对话和对接搭建平台。
 
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/10.12_tsct_am_anh_1.jpg?w=1200&ssl=1&quality=75" alt="Image 33: 2026年越南国际防务展开幕式。"></div><p align="center"><em>Image 33: 2026年越南国际防务展开幕式。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F10.12_tsct_am_anh_1.jpg&q=75" alt="Image 33: 2026年越南国际防务展开幕式。"></div><p align="center"><em>Image 33: 2026年越南国际防务展开幕式。</em></p>
 
 2026年越南国际防务展开幕式。
 
@@ -262,7 +380,7 @@ Thứ năm, 10/12/2026, 14:38
 
 经过三届举办，越南国际防务展逐步成为富有意义的国防对外活动，为越南在平等、互相尊重独立、主权和正当利益基础上扩大与各伙伴的关系并推动合作作出贡献。
 
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/bq_10.12_tsct_am_anh_3.jpg" alt="Image 35"></div><p align="center"><em>Image 35</em></p>
+<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/bq_10.12_tsct_am_anh_3.jpg?w=1200&ssl=1&quality=75" alt="Image 35"></div><p align="center"><em>Image 35</em></p>
 
 2026年越南国际防务展以“和平·友好·合作共促发展”为主题。
 
@@ -290,7 +408,7 @@ Thứ năm, 10/12/2026, 14:38
 
 [VOVWORLD] - 2026年，全球气候和环境指标持续恶化，屡创新低，人类也日益遭受极端天气现象带来的严重后果。
 
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/8.12_tsqt_am_anh_1_0.jpg?w=1200&ssl=1&quality=75" alt="Image 33: 2026年8月，尼泊尔发生山洪灾害，一处居民区被泥石流和瓦砾掩埋，房屋和基础设施损毁"></div><p align="center"><em>Image 33: 2026年8月，尼泊尔发生山洪灾害，一处居民区被泥石流和瓦砾掩埋，房屋和基础设施损毁</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F8.12_tsqt_am_anh_1_0.jpg&q=75" alt="Image 33: 2026年8月，尼泊尔发生山洪灾害，一处居民区被泥石流和瓦砾掩埋，房屋和基础设施损毁"></div><p align="center"><em>Image 33: 2026年8月，尼泊尔发生山洪灾害，一处居民区被泥石流和瓦砾掩埋，房屋和基础设施损毁</em></p>
 
 2026年8月，尼泊尔发生山洪灾害，一处居民区被泥石流和瓦砾掩埋，房屋和基础设施损毁
 
@@ -348,7 +466,7 @@ Thứ năm, 10/12/2026, 14:38
 
 在近三个月的筹备过程中，各单位、艺术家和官兵们认真开会、排练、调整队形，并确保音响系统在开幕当天准备就绪。来自军事技术学院的潘氏玉儿上士表示：“我很荣幸也很自豪能够成为2026年越南国际防务展艺术演出的礼仪队员。我们竭尽全力，不畏风吹雨打，刻苦训练。能向国际友人展现我国传统文化的魅力和风采，尤其是女兵的风采，我感到非常荣幸。”
 
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/bq_8.12_am_20_anh_2_0.jpg?w=1200&ssl=1&quality=75" alt="Image 34: 直升机欢迎飞行"></div><p align="center"><em>Image 34: 直升机欢迎飞行</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq_8.12_am_20_anh_2_0.jpg&q=75" alt="Image 34: 直升机欢迎飞行"></div><p align="center"><em>Image 34: 直升机欢迎飞行</em></p>
 
 直升机欢迎飞行
 
@@ -361,6 +479,56 @@ Thứ năm, 10/12/2026, 14:38
 以“和平、友好、合作共赢”为主题的2026年第三届越南国际防务展于12月10日至13日在河内嘉林机场举行。开幕式于12月10日上午举行，演出将十分精彩。（完）
 
 标签:VOV / VOVWORLD / 2026年 / 越南 / 国际 / 防务展 / 开幕式 / 第二次 / 彩排
+
+发表评论或提问 This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.
+
+您的评论将在审核后发布 发送评论
+
+
+---
+### 开辟越捷合作新空间
+
+*2026-12-07 08:14*
+
+星期一, 07/12/2026, 15:14
+
+海灯、英书
+
+[VOVWORLD] - 捷克总理安德烈·巴比什（Andrej Babiš）12月6日至9日对越南进行正式访问。此访在两国关系积极发展，尤其是在2025年1月提升为战略伙伴关系的背景下进行，不仅巩固两国76年的友好基础，还提供机会以挖掘新合作潜力，推动双边关系走向深入、务实和有效。
+
+巴比什总理的访问不仅旨在加强政治关系，还着眼于通过具体计划和项目扩大经济合作。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq_07.12_tsct_anh1.jpg&q=75" alt="Image 32"></div><p align="center"><em>Image 32</em></p>
+
+捷克总理安德烈·巴比什。
+
+开辟合作空间
+
+在访问框架内，推动经济、贸易和投资合作是重点内容之一。陪同巴比什总理访问越南的有约50家企业代表，从事国防工业、航空、采矿、医疗、交通和能源等领域。在河内和胡志明市举行的企业论坛为对接伙伴、寻找项目和具体化合作协议创造机会。
+
+访问前夕接受本台记者采访时，巴比什总理强调：“捷克在制造业、机械、能源、技术和制药方面具有优势；越南拥有广阔市场、充足劳动力和日益改善的投资环境以及东南亚重要地理位置。两国经济的互补性为两国企业扩大合作、更深入参与彼此供应链和市场创造条件。在亚洲市场中，越南目前是一个极其重要的市场，对我们来说也许是最重要的。”
+
+此外，有效利用《越欧自由贸易协定》（EVFTA）并推动《越欧投资保护协定》（EVIPA）生效将为双向贸易、投资增添便利。越南可以利用捷克的技术优势、管理经验和工业水平服务自身工业化、现代化、数字化转型和绿色转型进程。
+
+捷克驻越南大使卢卡什·考茨基（Lukáš Kaucký）认为：“除了工业领域的优势外，捷克还有领先的医疗机构和制药产业。在这些领域，双方合作潜力巨大。在农业和食品工业领域，两国仍有扩大贸易交流的空间，因为双方商品具有互补性，而不是直接竞争。在科学技术领域，越南正逐步成为软件开发的重要中心和信息技术外包服务提供方。这是捷克企业加强合作、提供网络安全、人工智能和智慧城市发展先进解决方案的机会。”
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-12/07.12_tsct_anh2.jpg" alt="Image 33: 捷克驻越南大使卢卡什·考茨基。"></div><p align="center"><em>Image 33: 捷克驻越南大使卢卡什·考茨基。</em></p>
+
+捷克驻越南大使卢卡什·考茨基。
+
+双边合作还扩展到教育、职业培训、科学技术和创新等领域。访问期间，巴比什总理预计参观兴安高科技园区和胡志明市孙德胜大学。这些都是双方可以加强知识交流、技术转让和高质量人力资源培训的领域。
+
+巴比什总理强调：“我们非常关心这些领域合作，其中包括学生交流。旅居捷克越南人是一个大社群，据我估计约7万至8万人。这个社群为越南作出了非常积极的贡献。越南人非常勤劳，许多人从事零售领域，这也是我们能保持紧密联系、合作的原因之一。”
+
+近10万旅捷越南人也是两国之间的重要桥梁。被承认为捷克第14个少数民族肯定了越南人社群的融入和积极贡献，同时有助于推动双方经济、文化合作和民间交流。
+
+推动战略伙伴关系深入发展
+
+在越南推动国际融入和对外关系多样化的背景下，加强与在欧洲有一定话语权的伙伴——捷克的合作将带来更多接触技术、资源和市场的机会。反过来，凭借在东盟日益提升的地位，越南也是捷克扩大与东南亚合作的桥梁。
+
+因此，捷克总理巴比什此访不仅巩固政治关系，还为推动具体合作计划、项目的达成和落实创造动力。在传统友谊、政治互信和两国经济互补性的基础上，越南和捷克有条件在传统领域和新技术产业扩大合作，从而推动战略伙伴关系更加务实、有效和可持续发展。
+
+标签:VOV / VOVWORLD / 开辟 / 越捷 / 合作 / 空间 / 捷克 / 总理 / 访问
 
 发表评论或提问 This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.
 
@@ -428,7 +596,7 @@ Thứ năm, 10/12/2026, 20:50
 
 展览介绍越南48种新器材，并首次为参观者设置国防、军事游戏体验区。摄影：志方。
 
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/bq_10.12_psa_qp_anh13.jpg?w=1200&ssl=1&quality=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq_10.12_psa_qp_anh13.jpg&q=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
 
 总面积约12万3800平方米，是三届中最大的一届，2026年越南国际防务展是介绍越南和世界国防工业成就的平台……
 
@@ -532,6 +700,54 @@ Thứ năm, 10/12/2026, 20:50
 
 
 ---
+### 全力以赴争取实现2026年目标
+
+*2026-12-09 09:25*
+
+星期三, 09/12/2026, 16:25
+
+红云、赖华
+
+[VOVWORLD] - 2026年12月，越南将全力以赴实现既定目标，其中核心任务是加快公共投资资金到位，刺激国内消费。在时间紧迫的情况下，各部委、行业和各地方政府正竭尽所能，挖掘一切机遇和发展潜力，以实现既定的增长目标。
+
+政府总理黎明兴要求重点促进那些仍有发展潜能或增长未达标的行业、领域和地区的增长；并具体化与资源有效调动、配置和利用相关的增长目标。
+
+重点任务
+
+公共投资是经济增长的关键驱动力。截至今年11月底，公共投资资金到位达年度计划的83.5%。在此背景下，政府要求各部委行业和地方政府努力实现公共投资资金100%到位，并坚决将资金从拨付缓慢的项目重新分配到拨付良好的项目。财政部副部长阮德芝就此表示：“我们向政府汇报，指示各部委行业和各地方政府努力在2026年实现公共投资按计划100%到位；消除项目实施中的一切障碍；对于无法充分利用已拨付资金的项目，考虑将这些资金转移到其他有能力在五年计划内利用投资资金的地方政府、部委、行业或项目。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F09.12_tsct_am_anh_1.jpg&q=75" alt="Image 33: 黎明兴总理主持2026年11月政府例行会议"></div><p align="center"><em>Image 33: 黎明兴总理主持2026年11月政府例行会议</em></p>
+
+黎明兴总理主持2026年11月政府例行会议
+
+为加速实现两位数增长目标，政府总理颁布了第40号指令，指示在2026年最后几个月和2027年春节期间实施刺激消费需求和发展国内市场的措施。据此，工贸部将指导和支持企业实施发展国内市场、对接供需、拓展市场和支持商品消费的各项计划；组织大规模的促销、展会、展览和贸易促进活动；并促进越南商品和“一乡一品”产品消费，尤其是在年末和春节期间。为降低生活成本，提高家庭消费能力，政府总理责成财政部合理管理税收和收费政策。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-12/09.12_tsct_am_anh_2.jpg" alt="Image 34: 财政部副部长阮德芝"></div><p align="center"><em>Image 34: 财政部副部长阮德芝</em></p>
+
+财政部副部长阮德芝
+
+关于货币政策管理，越南国家银行行长范德印表示：“越南国家银行将平衡并确定生产经营活动的需求，确保优先领域的信贷供应。在利率方面，国家银行将要求信贷机构降低成本，尤其是在资金筹集方面，避免竞争，从而创造有利的贷款利率条件。”
+
+为2027年积蓄动力
+
+这一终段突破的故事不仅在于实现2026年计划，更在于为2027年做好准备。黎明兴总理指示，必须积极主动制定2027年的关键任务和解决方案；重点在于提出重要且紧迫的任务、机制、政策和突破性解决方案，并将其纳入2027年政府第01号决议。关于2027年的重点工作，河内市人民委员会主席武大胜表示：“2027年，河内将致力于保持高增长率，同时提升增长质量和竞争力。其中集中于三大因素驱动：发展战略基础设施，特别是城市轨道交通；推进科技创新和数字化转型；改善投资和营商环境，有效调动社会资源。”
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-12/09.12_tsct_am_anh_3.jpg" alt="Image 35: 胡志明市人民委员会主席黎国峰在11月举行的例行政府会议上，通过视频连线汇报了该市过去11个月取得的成就"></div><p align="center"><em>Image 35: 胡志明市人民委员会主席黎国峰在11月举行的例行政府会议上，通过视频连线汇报了该市过去11个月取得的成就</em></p>
+
+胡志明市人民委员会主席黎国峰在11月举行的例行政府会议上，通过视频连线汇报了该市过去11个月取得的成就
+
+胡志明市人民委员会主席黎国峰表示：“胡志明市将着重制定早期发展规划，明确各行业的能力，分配具体职责，集中精力吸引私人资本和外国直接投资，筹备清洁工业用地基金，并实现公共投资100%到位。此外，还将重点制定刺激消费需求的政策，增加国际游客的消费，并组织各种活动和赛事来促进文化产业的发展。”
+
+12月——一场与时间赛跑、充满压力但也被寄予厚望的赛程。随着公共投资的释放、国内购买力的提升以及突破性机制的准备就绪，越南展现出积极主动的态度和实现增长目标的坚定决心。这为越南经济在2026年稳步实现既定目标奠定了至关重要的基础，并使其能够以更加强劲的增长势头自信地迈入2027年。（完）
+
+标签:VOV / VOVWORLD / 全力以赴 / 争取 / 实现 / 2026年 / 目标
+
+发表评论或提问 This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.
+
+您的评论将在审核后发布 发送评论
+
+
+---
 ### VOV5荣获第十二届全国对外新闻奖广播类别一等奖
 
 *2026-12-04 02:17*
@@ -574,7 +790,7 @@ VOV5、黎辉
 
 越共中央委员会委员、中央宣教部副部长、越南之声广播电台台长杜进士，外交部副部长黎氏秋姮，越南之声广播电台副台长吴明贤，对外部（VOV5）主任傅锦华与对外部获奖作者合影。
 
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/bq-thong_tin_doi_ngoai_7.png?w=1200&ssl=1&quality=75" alt="Image 43"></div><p align="center"><em>Image 43</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq-thong_tin_doi_ngoai_7.png&q=75" alt="Image 43"></div><p align="center"><em>Image 43</em></p>
 
 对外部领导和广播类别一等奖及倡议类别鼓励奖获奖作者合影。
 
@@ -600,7 +816,7 @@ VOV5、丽芝
 
 [VOVWORLD] - 2026年11月24日标志着越南文化日在全国范围内的首次举办。从大城市到各地方、各地区，多种文化、艺术、体育和展览活动纷纷举行，营造热烈气氛，吸引广大民众参加。这不仅是弘扬民族文化价值的契机，也是人们在当今生活中共同守护、创造和传播文化价值的机会。
 
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-11/bq-ngay_vh_1.jpg?w=1200&ssl=1&quality=75" alt="Image 1"></div><p align="center"><em>Image 1</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2Fbq-ngay_vh_1.jpg&q=75" alt="Image 1"></div><p align="center"><em>Image 1</em></p>
 
 2026年11月24日，越共中央总书记、国家主席苏林与党和国家现任及前任领导出席第一次全国文化大会召开80周年纪念典礼。摄影：越强。
 
@@ -668,7 +884,7 @@ VOV5、何芳
 
 [VOVWORLD] - “与鼓行画对话”展览于11月14日至28日在南香亭（河内市鼓行街75号）举行，为民间艺术与当代创意相遇开创一个空间。通过多种材质、形式的新表现，昔日升龙的传统画派以更亲切、更生动的方式，走近公众尤其是年轻一代。
 
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-11/bq-dinh_nam_huong_1.jpg?w=1200&ssl=1&quality=75" alt="Image 1"></div><p align="center"><em>Image 1</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2Fbq-dinh_nam_huong_1.jpg&q=75" alt="Image 1"></div><p align="center"><em>Image 1</em></p>
 
 在河内古街空间，南香亭成为传统艺术与当代创意的握手之地。“与鼓行画对话”展览是由艺术家阮世山开发的“街亭故事”项目的一项活动。该项目是2026年河内创意设计节“街道行业故事”系列活动的亮点。
 
@@ -729,6 +945,34 @@ VOV5、何芳
 发表评论或提问 This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.
 
 您的评论将在审核后发布
+
+
+---
+### 到谅山感受侬潘斯岭族传统服饰精华
+
+*2026-11-18 05:14*
+
+星期三, 18/11/2026, 12:14
+
+VOV5、志芳
+
+[VOVWORLD] - 在谅山省奇驴坊合新区，有一个手工艺村，连当地居民也不知它建于何时，只知道自己出生时祖父母、父母就从事刺绣行业了。它就是侬潘斯岭族传统手工刺绣村。
+
+标签:VOV / VOVWORLD / 谅山 / 感受 / 侬潘斯岭 / 传统 / 服饰 / 精华 / 少数民族
+
+发表评论或提问 This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.
+
+您的评论将在审核后发布 发送评论
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2Fvan_mieu_3.jpg&q=75" alt="Image 32: 文庙—国子监950年：继承越南民族好学传统"></div><p align="center"><em>Image 32: 文庙—国子监950年：继承越南民族好学传统</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2Fmua_vang_13_0.jpg&q=75" alt="Image 33: 嘉莱省诸登亚火山进入金色花季"></div><p align="center"><em>Image 33: 嘉莱省诸登亚火山进入金色花季</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-10%2Fbang_lang_3.jpg&q=75" alt="Image 34: 紫薇盛放，为嘉莱沿海山坡披上新装"></div><p align="center"><em>Image 34: 紫薇盛放，为嘉莱沿海山坡披上新装</em></p>
+
+在线收听 VOV5
+
+1. 越美企业座谈：对接资本、技术和市场，促进共同繁荣 2. 俄乌启动大规模换俘行动，第一阶段双方各接收500人 3. 中国甘肃地震：严寒来临前紧急救援居民 4. G20峰会通过《多拉尔宣言》，强调合作促进全球经济增长 5. 2027亚太经合组织越南年：连接知识、共创未来的机会 6. 在黎氏莲公园又归集14具烈士遗骸 7. 越美公平、对等和平衡贸易协定带来更多合作机会，提升出口价值 8. 苏林圆满结束在美国的工作行程 9. 苏林在G20峰会期间会见各国领导人 10. 广宁文化产业开辟发展新机遇
 
 
 ---
@@ -802,7 +1046,7 @@ VOV5、丽芝
 
 *2026-11-07*
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261110154008im_/https:/vovworld.vn/sites/default/files/2026-11/mua_vang_13_0.jpg?w=1200&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261110154008im_%2Fhttps%3A%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2Fmua_vang_13_0.jpg&q=75"></div>
 
 星期六, 22:37, 07/11/2026
 
@@ -894,7 +1138,7 @@ VOV Sonata - FM89旨在服务熟悉严肃音乐的听众和新公众。长期目
 
 *2026-10-21*
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261110153956im_/https:/vovworld.vn/sites/default/files/2026-10/CLIP%20THANG%20-%20ANH.jpg?w=1200&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261110153956im_%2Fhttps%3A%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-10%2FCLIP%2520THANG%2520-%2520ANH.jpg&q=75"></div>
 
 星期三, 10:05, 21/10/2026
 
@@ -942,7 +1186,7 @@ Thứ năm, 15/10/2026, 16:30
 
 然而，越南拥有超过1700万老年人口，预计到2036年，60岁及以上人口将占总人口的20%以上，这将使越南进入人口老龄化阶段，并对收入、医疗保健和长期护理产生迫切需求。自然灾害、流行病、自动化和劳动力市场波动也带来了新的脆弱性。为了保护民众免受上述风险的影响，国家必须制定正确的政策，并且社会保障体系必须具备预测、应对和及时提供支持的能力。
 
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-10/15.10-tsct-am-anh2.jpg?w=1200&ssl=1&quality=75" alt="Image 33: 西宁省宣平乡加荣村的范氏原居民（32岁）现在有了稳定的工作和收入，负担减轻了"></div><p align="center"><em>Image 33: 西宁省宣平乡加荣村的范氏原居民（32岁）现在有了稳定的工作和收入，负担减轻了</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-10%2F15.10-tsct-am-anh2.jpg&q=75" alt="Image 33: 西宁省宣平乡加荣村的范氏原居民（32岁）现在有了稳定的工作和收入，负担减轻了"></div><p align="center"><em>Image 33: 西宁省宣平乡加荣村的范氏原居民（32岁）现在有了稳定的工作和收入，负担减轻了</em></p>
 
 西宁省宣平乡加荣村的范氏原居民（32岁）现在有了稳定的工作和收入，负担减轻了
 
@@ -968,7 +1212,7 @@ Thứ năm, 17/09/2026, 19:15
 
 [VOVWORLD] - 越南共产党领导革命100年总结、未来100年国家发展领导方向暨社会主义过渡时期国家建设纲领40年实施总结指导委员会第二次会议，9月17日上午在河内举行。在党领导革命近100年的历程中，许多规律性经验得到总结，成为越南在新发展阶段的宝贵财富。
 
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-09/17.9-tsct%20am-anh%201.jpg?w=1200&ssl=1&quality=75" alt="Image 32: 越南共产党领导革命100年总结、未来100年国家发展领导方向暨社会主义过渡时期国家建设纲领40年实施总结指导委员会第二次会议举行。苏林总书记、国家主席主持会议并发表讲话。"></div><p align="center"><em>Image 32: 越南共产党领导革命100年总结、未来100年国家发展领导方向暨社会主义过渡时期国家建设纲领40年实施总结指导委员会第二次会议举行。苏林总书记、国家主席主持会议并发表讲话。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-09%2F17.9-tsct%2520am-anh%25201.jpg&q=75" alt="Image 32: 越南共产党领导革命100年总结、未来100年国家发展领导方向暨社会主义过渡时期国家建设纲领40年实施总结指导委员会第二次会议举行。苏林总书记、国家主席主持会议并发表讲话。"></div><p align="center"><em>Image 32: 越南共产党领导革命100年总结、未来100年国家发展领导方向暨社会主义过渡时期国家建设纲领40年实施总结指导委员会第二次会议举行。苏林总书记、国家主席主持会议并发表讲话。</em></p>
 
 越南共产党领导革命100年总结、未来100年国家发展领导方向暨社会主义过渡时期国家建设纲领40年实施总结指导委员会第二次会议举行。苏林总书记、国家主席主持会议并发表讲话。
 
@@ -1040,7 +1284,7 @@ Thứ năm, 22/10/2026, 16:41
 
 更重要的是，规划、土地价格、补偿和安置计划等信息的公开必须与接收和处理公民建议意见的机制相辅相成。当土地相关决策得到清晰解释、贯彻执行并落实问责时，社会共识才能得到加强。国会主席陈青敏强调完善法律草案的重要性，并指出：“土地法必须精心、全面地起草、讨论。鉴于《土地法》关系到整体经济和人民生活，我们必须在本次会议上优先完成并通过《土地法》。”
 
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-10/22.10-tsct_am-anh_3.jpg?w=1200&ssl=1&quality=75" alt="Image 35: 10月22日的延鸿会场 图自: quochoi.vn"></div><p align="center"><em>Image 35: 10月22日的延鸿会场 图自: quochoi.vn</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-10%2F22.10-tsct_am-anh_3.jpg&q=75" alt="Image 35: 10月22日的延鸿会场 图自: quochoi.vn"></div><p align="center"><em>Image 35: 10月22日的延鸿会场 图自: quochoi.vn</em></p>
 
 10月22日的延鸿会场 图自: quochoi.vn
 
@@ -1056,6 +1300,56 @@ Thứ năm, 22/10/2026, 16:41
 
 
 ---
+### 广宁省重塑工业空间，提升产业水平
+
+*2026-12-01 07:54*
+
+星期二, 01/12/2026, 14:54
+
+[VOVWORLD] - 广宁省近期启动了一系列总投资达数万亿越盾的工业园区和产业集群基础设施项目。值得注意的是，这些项目不仅投资额巨大，更着眼于构建一个全新的产业生态系统——绿色高科技产业，以此作为推动广宁省迈向新发展阶段的驱动力。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fqn1.jpg&q=75" alt="Image 33: 广宁省正在加快工业园区和产业集群基础设施的建设，以满足新的发展需求"></div><p align="center"><em>Image 33: 广宁省正在加快工业园区和产业集群基础设施的建设，以满足新的发展需求</em></p>
+
+广宁省正在加快工业园区和产业集群基础设施的建设，以满足新的发展需求
+
+2026年8月底，位于广安沿海经济区的白藤二期工业园区基础设施投资商业项目正式开工建设。该项目占地420多公顷，总投资达4.8万亿越盾（约合1.85亿美元）。
+
+白藤二期工业园区股份公司总经理阮氏花表示：“我们决心将白藤二期工业园打造成为广安沿海经济区的模范工业园，重点瞄准可持续发展，智能解决方案，为新广宁市注入新的活力。”
+
+同样位于广安沿海经济区的VB广安工业园基础设施建设及商业投资项目也已动工兴建，其53%的面积用于开发和仓储；超过21%的面积用于港口运营、港口服务和物流。这在目前的工业园中实属罕见，可停靠3万吨级船舶。这将形成从工厂到仓库、港口和市场的闭环运营链。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-12/qn2.jpg" alt="Image 34: 新形成的工业区可以在生产、物流、贸易和城市化生态系统中创造“联系”"></div><p align="center"><em>Image 34: 新形成的工业区可以在生产、物流、贸易和城市化生态系统中创造“联系”</em></p>
+
+新形成的工业区可以在生产、物流、贸易和城市化生态系统中创造“联系”
+
+项目投资方VB控股股份公司首席执行官杜文平表示：“这是我们首次在广宁省投资。鉴于目前越南全国正迎来投资热潮，而广宁省热度尤其高，作为投资者，我们也希望充分利用这一契机，加快项目实施。我们的项目实施期为48个月。”
+
+近期启动和落成的一系列工业园区和产业集群基础设施项目，符合调整后的广宁市2021-2030年规划和2050年愿景的方向。该规划旨在推动产业结构向现代化转型，优先发展基础产业、新兴产业、绿色清洁加工制造和高科技产业；目标是到2030年，加工制造产业占地区生产总值（GRDP）的比重达到18%左右。
+
+在广宁市西南部，毗邻海防市，一个以汽车零部件、电动汽车和可再生能源设备为核心的产业生态系统正在形成。越兴配套产业集群已经启动，重点发展汽车零部件和精密机械，以支持已在越兴工业园运营的成功集团汽车工厂。
+
+在东北地区，银光棉纺厂和花茂纺织厂项目相继落成，进一步完善了泰鸿海河工业园的纺织服装产业生态系统。这些项目按照功能空间安排，在现有生产链中构建了更多环节，而非建设独立的工业园区。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-12/qn3.jpg" alt="Image 35: 加工制造行业的多个项目已获得批准、启动和落成"></div><p align="center"><em>Image 35: 加工制造行业的多个项目已获得批准、启动和落成</em></p>
+
+加工制造行业的多个项目已获得批准、启动和落成
+
+升格为市后，广宁市进入了对经济空间组织和区域间联系要求更高的发展阶段。当地的解决方案是从基于行政边界的发展模式转向基于功能空间的发展模式，根据各区域的特色产业进行定位，从而形成与各区域优势相衔接的生产、物流、贸易和服务链。
+
+2020年，广宁市发布了关于发展加工制造业的第01号决议。过去五年，该行业年均增长率达22.6%，吸引了超过346万亿越盾（约合133亿美元）的投资。 2026年前八个月，加工制造业继续发挥主导作用，增长近32%。随着规模的扩大，对工业项目的要求也随之提高。
+
+广宁市经济区管理委员会副主任张孟雄表示：“今后，广宁省所有工业园区在招商时，必须是数字工业园区、绿色工业、生态工业，符合环保标准，循环利用自然资源，特别是要求使用一定比例的可再生能源。”
+
+因此，一系列新项目不仅扩大了工业用地储备，还为广宁省的生产、物流和供应链创造了额外的联系。这是当地发展模式从粗放型工业转向现代、绿色、高科技产业的基础。（完）
+
+标签:VOV / VOVWORLD / 广宁省 / 重塑 / 工业 / 空间 / 提升 / 产业 / 水平
+
+发表评论或提问 This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.
+
+您的评论将在审核后发布 发送评论
+
+
+---
 ### 兴安省新规划——未来蓝图
 
 *2026-11-28 04:30*
@@ -1064,7 +1358,7 @@ Thứ năm, 22/10/2026, 16:41
 
 [VOVWORLD] - 兴安省正开启发展新篇章，经济空间更加广阔，潜力无限，增长动力也焕然一新。调整后的《2021—2030年兴安省规划及展望至2050年》不仅调整了行政边界，更体现了在规划发展空间、提升竞争力以及巩固兴安省在红河平原乃至越南经济中的地位方面的战略思维。
 
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/23-29.11-kinh_te-anh_1.jpg?w=1200&ssl=1&quality=75" alt="Image 33: 2021—2030年兴安省规划及展望至2050年"></div><p align="center"><em>Image 33: 2021—2030年兴安省规划及展望至2050年</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F23-29.11-kinh_te-anh_1.jpg&q=75" alt="Image 33: 2021—2030年兴安省规划及展望至2050年"></div><p align="center"><em>Image 33: 2021—2030年兴安省规划及展望至2050年</em></p>
 
 2021—2030年兴安省规划及展望至2050年
 
@@ -1122,7 +1416,7 @@ Thứ năm, 22/10/2026, 16:41
 
 和发兴安工业园区基础设施发展有限公司经理陈建强表示：“我们与兴安省合作发展工业基础设施已有20年，目前已在兴安省建成两个工业园区，并计划开发更多园区。在此过程中，我们始终得到各部门、机构和省政府在项目实施方面给予的支持与合作。”
 
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/16-22.11-kinh_te-anh_2.jpg?w=1200&ssl=1&quality=75" alt="Image 34: 现有的莲河泰工业园已成功吸引了数百个投资、生产和商业项目"></div><p align="center"><em>Image 34: 现有的莲河泰工业园已成功吸引了数百个投资、生产和商业项目</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F16-22.11-kinh_te-anh_2.jpg&q=75" alt="Image 34: 现有的莲河泰工业园已成功吸引了数百个投资、生产和商业项目"></div><p align="center"><em>Image 34: 现有的莲河泰工业园已成功吸引了数百个投资、生产和商业项目</em></p>
 
 现有的莲河泰工业园已成功吸引了数百个投资、生产和商业项目
 
@@ -1160,7 +1454,7 @@ Thứ năm, 22/10/2026, 16:41
 
 [VOVWORLD] - 胡志明市正努力实现2026年经济增长超过10%的目标。尽管今年前9个月出现诸多积极迹象，但第四季度实现增长目标的压力依然巨大。为此，该市正着力发挥传统增长动力，释放投资资源，消除土地和信贷瓶颈，促进消费。这些措施能否见效，对实现年度增长目标、巩固胡志明市作为经济引擎的地位至关重要。
 
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-11/ho_1.jpg?w=1200&ssl=1&quality=75" alt="Image 33: 胡志明市经济正在积极复苏。"></div><p align="center"><em>Image 33: 胡志明市经济正在积极复苏。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2Fho_1.jpg&q=75" alt="Image 33: 胡志明市经济正在积极复苏。"></div><p align="center"><em>Image 33: 胡志明市经济正在积极复苏。</em></p>
 
 胡志明市经济正在积极复苏。
 
@@ -1196,6 +1490,52 @@ Thứ năm, 22/10/2026, 16:41
 
 
 ---
+### 兴安省向海洋拓展经济发展空间
+
+*2026-11-27 04:30*
+
+星期五, 27/11/2026, 11:30
+
+[VOVWORLD] - 兴安省地处红河平原中心地带，正逐步向海洋拓展发展空间，逐步形成产业、物流、城区、港口和供应链一体化的新型经济结构。兴安省不仅在地理边界上不断扩张，也利用海洋开辟新的发展机遇，为经济增长注入动力，并加强与区域和国际经济的联系。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2F9-15.11-kinh_te-anh_1_1.jpg&q=75" alt="Image 33: 兴安省致力于发展现代化海港和内河航道网络"></div><p align="center"><em>Image 33: 兴安省致力于发展现代化海港和内河航道网络</em></p>
+
+兴安省致力于发展现代化海港和内河航道网络
+
+合并后，兴安省拥有54公里海岸线，以及广阔的潮滩和沿海地区，这为其重新规划发展空间提供了更多优势。兴安省充分利用这一优势，将海洋经济确定为重要的发展驱动力之一，将产业、城区、服务业和物流业的发展与加强区域联系和国际互联互通相结合。到2030年，兴安省的目标是成为北部地区强大的海洋经济中心。
+
+经济学家武廷映说：“越南海岸线全长3200多公里，而兴安省有54公里，这使其具备显著的地理优势。这54公里海岸线如同一扇通往大海的门户。”
+
+为了将地理优势转化为发展的驱动力，兴安省正通过基础设施项目和新的经济区逐步落实其规划方向。根据《2021~2030年及远期展望至2050年兴安省规划》以及已获批准的兴安自由经济区项目，该省的目标是发展高科技产业、物流、能源和沿海服务业。这将构建一个连接内陆地区和沿海地区的网络，将生产中心与交通运输系统和消费市场连接起来。
+
+在此过程中，交通基础设施在促进投资和货物流动方面发挥着至关重要的作用。2025年10月通车的兴安省沿海公路是一项重大举措，有助于加强区域间互联互通，并为沿线地区开辟新的发展机遇。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-11/9-15.11-kinh_te-anh_2_1.jpg" alt="Image 34: 位于兴富乡的昆万生态旅游度假区在节假日总是游客熙攘"></div><p align="center"><em>Image 34: 位于兴富乡的昆万生态旅游度假区在节假日总是游客熙攘</em></p>
+
+位于兴富乡的昆万生态旅游度假区在节假日总是游客熙攘
+
+兴安省人民委员会副主席阮光兴表示：“沿海公路建设项目旨在助力兴安省及周边地区全面完善关键交通基础设施，开辟新的发展机遇，连接河内、海防、广宁等经济增长引擎区域，并与宁平省及其他南部省份相连。该项目将促进沿线工业区、服务区和旅游区的形成，并有效吸引投资资源。这是兴安省走向海洋、发展海洋经济、建设经济区的战略要道。”
+
+除了交通基础设施建设，功能区规划和吸引投资也被视为构建海洋经济生态系统的关键步骤。兴安省正着力完善沿海经济区、工业园区、城市服务度假区、物流中心、海港及相关基础设施项目规划。
+
+太平经济区管理委员会副主任范玉计表示：“目前，我们正集中精力完成沿海经济区总体规划的制定和调整。同时，我们也在着力完善经济区和工业园区内的分区规划和功能规划，以及沿海度假区、服务型城区、物流中心、机场和港口的功能规划。此外，我们还与相关部门、机构和地方政府协调合作，加快建设连接各区域的交通线路，积极招商引资，秉持主动出击的精神，而不是被动等待。”
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-11/9-15.11-kinh_te-anh_3_1.jpg" alt="Image 35: 兴安省依托自身潜力和优势，正在开发多项切实可行的方案，以发展其海洋经济"></div><p align="center"><em>Image 35: 兴安省依托自身潜力和优势，正在开发多项切实可行的方案，以发展其海洋经济</em></p>
+
+兴安省依托自身潜力和优势，正在开发多项切实可行的方案，以发展其海洋经济
+
+该省正从一个主要依靠内陆空间发展的地方，转变为一个能够按照越南共产党第十四届中央委员会第20号决议的精神，协调管理和开发陆地和海洋空间的地方。兴安省正逐步加强陆海联系、生产与商品流通联系以及本地资源与区域和国际经济流动联系。这一发展方向也要求同步发展、高效利用海洋资源、保护环境并提升增长质量，从而使沿海优势真正转化为长期经济价值。
+
+在这一新的发展空间内，兴安省正逐步构建具有广泛连通性的经济结构，提升竞争力，并在整个区域产生涟漪效应。当交通基础设施、规划和经济部门同步衔接时，海洋不仅开辟了新的发展机遇，也成为兴安省加强区域联系、连接国际市场、巩固其在北部海洋经济空间地位的驱动力。（完）
+
+标签:VOV / VOVWORLD / 兴安省 / 海洋 / 拓展 / 经济 / 发展 / 空间
+
+发表评论或提问 This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.
+
+您的评论将在审核后发布 发送评论
+
+
+---
 ### 胡志明主席纪念活动在中国举行
 
 *2026-11-30 14:04*
@@ -1206,7 +1546,7 @@ Thứ năm, 22/10/2026, 16:41
 
 这也是落实越共中央政治局关于“在新发展阶段推动学习、践行胡志明思想、道德、方法、作风”的第07号指示的活动之一。
 
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-11/30.11%20am%2018.png?w=1200&ssl=1&quality=75" alt="Image 31: 代表们参观越南青年革命同志会旧址。"></div><p align="center"><em>Image 31: 代表们参观越南青年革命同志会旧址。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2F30.11%2520am%252018.png&q=75" alt="Image 31: 代表们参观越南青年革命同志会旧址。"></div><p align="center"><em>Image 31: 代表们参观越南青年革命同志会旧址。</em></p>
 
 代表们参观越南青年革命同志会旧址。
 
@@ -1222,6 +1562,30 @@ Thứ năm, 22/10/2026, 16:41
 
 
 ---
+### 越中国际贸易旅游博览会开幕
+
+*2026-11-29 11:06*
+
+星期日, 29/11/2026, 18:06
+
+[VOVWORLD] - 越中国际贸易旅游博览会开幕
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2F29.11-am-5-khai_mac_hoi_cho.jpg&q=75" alt="Image 31"></div><p align="center"><em>Image 31</em></p>
+
+越中国际商品、旅游交易会11月28日晚在谅山开幕。交易会每两年举办一次，由越南谅山省与中国广西凭祥市轮流承办。
+
+主题为“谅山——越南、东盟与中国之间的贸易门户”的本届交易会于11月27日至12月3日在谅山贸易博览中心举行。交易会为企业和贸易商提供了交流对接、展示推广产品、进行商品交易及建立商业联系的平台。此外，它还旨在促进合资与合作，以拓展产品市场，并推动谅山省与国内外各类企业及地区在旅游领域的协同发展。
+
+谅山省与中国广西壮族自治区接壤，边界线长达231多公里。该省设有2个国际口岸、4条通关通道，其中包括友谊国际口岸的一条专用通道、1个国家级口岸以及5个辅助口岸。其中，友谊国际口岸是越中边境规模最大、最繁忙的口岸之一。2026年前11个月，经由友谊国际口岸进行的越中进出口贸易总额超过1165亿美元，较2025年同期增长39%。
+
+标签:VOV / VOVWORLD / 越中 / 国际 / 贸易 / 旅游 / 博览会 / 开幕
+
+发表评论或提问 This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.
+
+您的评论将在审核后发布 发送评论
+
+
+---
 ### 越方在北京开展推广活动 吸引中国游客
 
 *2026-11-26 03:24*
@@ -1230,7 +1594,7 @@ Thứ năm, 26/11/2026, 10:24
 
 [VOVWORLD] - 越方在北京开展推广活动 吸引中国游客
 
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-11/bq-26.11-fm%20sang-5-viet%20nam-anh%203.jpg?w=1200&ssl=1&quality=75" alt="Image 31"></div><p align="center"><em>Image 31</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2Fbq-26.11-fm%2520sang-5-viet%2520nam-anh%25203.jpg&q=75" alt="Image 31"></div><p align="center"><em>Image 31</em></p>
 
 11月25日，越南国家旅游局在中国北京举办越南旅游推介与商务对接活动。活动旨在介绍越南旅游目的地、产品及服务，同时在2026-2027越中旅游合作年框架下，促进两国企业合作。
 
@@ -1256,11 +1620,41 @@ Thứ năm, 26/11/2026, 10:24
 
 [VOVWORLD] - 越中两国青年将开启友谊新征程
 
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-11/bq%2020.11%20am%2016%20anh%201.jpg?w=1200&ssl=1&quality=75" alt="Image 31"></div><p align="center"><em>Image 31</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2Fbq%252020.11%2520am%252016%2520anh%25201.jpg&q=75" alt="Image 31"></div><p align="center"><em>Image 31</em></p>
 
 11月20日上午，在中国昆明，越共中央总书记、国家主席苏林会见正在中国云南省参加“青年红色研学之旅”活动的越中两国青年。此次活动是在苏林总书记、国家主席赴华出席亚太经合组织（APEC）第三十三次领导人非正式会议并开展一系列双边活动期间举行的。 “青年红色研学之旅”是一项重要活动，由习近平总书记、国家主席与苏林总书记、国家主席于2025年4月共同宣布启动。该活动旨在让两国年轻一代共同探寻双方共有的革命渊源，并传承两国之间深厚的友谊。 苏林在活动上致辞时强调，越南党、国家和人民一向将巩固和发展同中国的友好合作关系视为客观要求和战略选择，切合越南独立、自主、自强、全方位、多样化外交路线的头等优先方向。随着“红色之旅”活动在云南省圆满结束，苏林表示相信，参与活动的青年们将由此开启一段新的友谊之旅。 苏林还建议越南友好组织联合会与中国人民对外友好协会将工作重点从纯粹交流转向务实合作，形成具体产品和结果。
 
 标签:VOV / VOVWORLD / 越中 / 两国 / 青年 / 开启 / 友谊 / 新征程
+
+发表评论或提问 This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.
+
+您的评论将在审核后发布 发送评论
+
+
+---
+### 胡志明市拟建300公顷影视城，让电影走入1500多所学校：国际合作机会
+
+*2026-11-23 12:00*
+
+星期一, 23/11/2026, 19:00
+
+[VOVWORLD] - 越南之声对外部（VOV5）最近收到来自韩国首尔投资者朴智勋（Park Ji-hoon）的提问：“我正在了解越南文化产业投资合作机会。得知胡志明市有发展电影产业的宏大计划，如建设数百公顷的影视城和让电影走入校园。请帮我寻找更多相关信息！”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq_qb_tphcm_3_anh_1.jpg&q=75" alt="Image 32"></div><p align="center"><em>Image 32</em></p>
+
+11月19日举行的韩越经济合作论坛。
+
+感谢朴智勋先生关注并给我们来信！确实如此，在11月19日举行的韩越经济合作论坛上，胡志明市文化体育局副局长阮氏清翠介绍了多项战略举措，以建设规范的城市电影产业。据此，胡志明市主张研究建设达到国际标准的影视城，预计占地面积250至300公顷，对标印度著名影城罗摩吉（Ramoji），同时成立文化产业风险投资基金。
+
+关于国际合作，胡志明市也在推进越韩制片人对接，以推动联合制作、专家交流和扩大发行市场。从一线从业者角度，导演陈勇清辉分享说：“我认为，电影是向世界推广越南文化、人民、青年以及精华价值传播最快、最强有力的手段之一。电影越发展，文化走的越远。因此，如果想发展电影产业，就要确定投资电影是刀尖，其重点是投资于人、创意和智慧。这些因素对越南电影的发展具有特别重要的意义。”
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/bq_qb_tphcm_3_anh_2.jpg" alt="Image 33"></div><p align="center"><em>Image 33</em></p>
+
+电影《Ròm》的导演陈勇清辉。
+
+朴智勋先生和各位听众朋友！凭借活跃的生态系统、开放的投资促进政策，以及从基础设施到人的同步战略，胡志明市正逐步实现成为东南亚和亚洲电影中心的目标，为越南及国际电影人、企业和投资者开辟众多宝贵合作机会。
+
+标签:VOV / VOVWORLD / 胡志明市 / 拟建 / 影视城 / 电影 / 学校 / 国际 / 合作 / 机会
 
 发表评论或提问 This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.
 
@@ -1276,7 +1670,7 @@ Thứ năm, 26/11/2026, 10:24
 
 [VOVWORLD] - 越南之声对外部最近收到一位听众的来信提问，说：“我近日看到胡志明市被评为2026年世界最佳购物目的地之一的信息。你们能否更详细分享相关信息，以及国际游客在这座越南南部最大城市购物时的实际感受？”
 
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/bq_qb_tphcm_1_anh_1.jpg?w=1200&ssl=1&quality=75" alt="Image 32"></div><p align="center"><em>Image 32</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq_qb_tphcm_1_anh_1.jpg&q=75" alt="Image 32"></div><p align="center"><em>Image 32</em></p>
 
 胡志明市在2026年世界50个最佳旅游购物目的地中排名第16。
 
@@ -1310,7 +1704,7 @@ Thứ năm, 26/11/2026, 10:24
 
 [VOVWORLD] - 浙江省听众范红杰最近发来电子邮件说，前段时间，他在阅读中国《人民日报》时，看到一篇介绍越南推广绿色建筑提升城市品质的文章，让他对越南在城市建设方面的探索和成就有了新的认识。那么接下来，我们就和大家分享这篇文章的内容。
 
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-11/bk%20ttg.jpg?w=1200&ssl=1&quality=75" alt="Image 31"></div><p align="center"><em>Image 31</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2Fbk%2520ttg.jpg&q=75" alt="Image 31"></div><p align="center"><em>Image 31</em></p>
 
 黑龙江省听众韩春宇馈赠的明信片。
 
@@ -1350,7 +1744,7 @@ Thứ năm, 26/11/2026, 10:24
 
 最近，我们收到了江苏省听众李坤荣对11月14日和21日北京时间二十点到二十点半的节目收听报告。李坤荣，谢谢你告知收听效果，我们也将给你寄收听证明卡。
 
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-11/ttg_1.jpg?w=1200&ssl=1&quality=75" alt="Image 31"></div><p align="center"><em>Image 31</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2Fttg_1.jpg&q=75" alt="Image 31"></div><p align="center"><em>Image 31</em></p>
 
 我们寄给韩春宇的明信片。上面四种咖啡分别是：（从上往下，从左往右）冰奶咖啡、椰奶咖啡、酸奶咖啡和鸡蛋咖啡。
 
@@ -1384,6 +1778,30 @@ Thứ năm, 26/11/2026, 10:24
 
 
 ---
+### 黎氏莲公园再发现九具阵亡士兵遗骸
+
+*2026-12-15 09:35*
+
+星期二, 15/12/2026, 16:35
+
+[VOVWORLD] - 胡志明市司令部下属的烈士遗骸搜寻归集队（K74队）12月14日宣布，在黎氏莲公园又发现了九具烈士遗骸。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-12/15.12_fms_7_0.jpg" alt="Image 31: 截至目前，共在黎氏莲公园发现了1247具烈士遗骸"></div><p align="center"><em>Image 31: 截至目前，共在黎氏莲公园发现了1247具烈士遗骸</em></p>
+
+截至目前，共在黎氏莲公园发现了1247具烈士遗骸
+
+截至目前，在6月23日至12月14日的两个搜寻阶段中，共在黎氏莲公园发现了1247具烈士遗骸。仅在10月15日至12月14日的第二阶段，搜寻队就发现了516具烈士遗骸。目前，胡志明市正在筹备为在黎氏莲公园第二阶段发现和归集的烈士遗骸举行追悼会和安葬仪式。
+
+同日，在第五军区党委第四次会议上，第五军区政治委员梁廷钟少将表示，在“500昼夜行动”中，第五军区已完成5.73万多座烈士墓的挖掘和取样工作。明年，第五军区将努力超额完成“500昼夜行动”的目标，确保部队和人民能够安全、节约、高度战备地迎接2027丁未年。
+
+标签:VOV / VOVWORLD / 黎氏莲 / 公园 / 发现 / 九具 / 烈士 / 遗骸
+
+发表评论或提问 This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.
+
+您的评论将在审核后发布 发送评论
+
+
+---
 ### 黎氏莲公园发现1238具烈士遗骸
 
 *2026-12-12 06:41*
@@ -1392,7 +1810,7 @@ Thứ năm, 26/11/2026, 10:24
 
 [VOVWORLD] - 胡志明市司令部烈士遗骸归集队11日表示，当天各力量继续在黎氏莲公园开展搜寻、归集工作，又发现6具烈士遗骸。
 
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-12/12.12_fms_7.jpg" alt="Image 31: 在黎氏莲公园共找到1238具烈士遗骸"></div><p align="center"><em>Image 31: 在黎氏莲公园共找到1238具烈士遗骸</em></p>
+<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/12.12_fms_7.jpg?w=1200&ssl=1&quality=75" alt="Image 31: 在黎氏莲公园共找到1238具烈士遗骸"></div><p align="center"><em>Image 31: 在黎氏莲公园共找到1238具烈士遗骸</em></p>
 
 在黎氏莲公园共找到1238具烈士遗骸
 
@@ -1420,7 +1838,7 @@ Thứ năm, 26/11/2026, 10:24
 
 [VOVWORLD] - 截至目前，老街省共归集114具烈士遗骸
 
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/01.12-fms_7.jpg?w=1200&ssl=1&quality=75" alt="Image 31"></div><p align="center"><em>Image 31</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F01.12-fms_7.jpg&q=75" alt="Image 31"></div><p align="center"><em>Image 31</em></p>
 
 老街省烈士遗骸搜寻、归集与鉴定工作指导委员会表示，自今年3月中旬开展搜寻行动以来，已累计发现并归集114具烈士遗骸。由于老街省山高、林密、坡陡，加之降雨频繁，常引发山洪和山体滑坡，搜寻工作面临着巨大挑战。省军事指挥部副政委、省指导委员会副主任黄文全大校表示：“参与此次搜寻任务的每一位成员都深知，这不仅是一项职责，更是一份沉甸甸的责任，是发自内心的命令”。 在开展搜寻与归集工作的同时，该省已完成了对16处烈士陵园内遗骸的样本采集工作，共计820份。此外，老街省警方还采集了3655份烈士亲属的DNA样本，为逐步还原英烈的身份奠定了基础。
 
@@ -1513,444 +1931,6 @@ Thứ năm, 26/11/2026, 10:24
 广宁预计将建设手工艺村旅游识别系统、数字地图，并加强在线上平台、谷歌地图和电商平台的推广。同时，培训艺人、熟练工匠和当地民众的旅游服务技能，帮助从业者更好地介绍产品、分享行业故事和接待游客。
 
 标签:VOV / VOVWORLD / 广宁 / 手工艺 / 成为 / 文化 / 旅游 / 产品
-
-发表评论或提问 This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.
-
-您的评论将在审核后发布 发送评论
-
-
----
-### 当西贡人学会“数字化生活”
-
-*2026-11-15 04:05*
-
-星期日, 15/11/2026, 11:05
-
-[VOVWORLD] - 一系列与日常生活紧密相关的创新模式，例如：数字咖啡馆、数字公民站、市场4.0、移动社区数字技术团队以及儿童数字大使和数字女性陪伴项目正在胡志明市大力推广。数字化转型正在蓬勃推进，帮助每位市民成为积极主动的数字公民。
-
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/bq_7-13.12_vncds_anh_1_0.jpg?w=1200&ssl=1&quality=75" alt="Image 33: 老年人正在接受指导，学习如何使用“数字公民”和“越南身份证”（VneID）等应用程序"></div><p align="center"><em>Image 33: 老年人正在接受指导，学习如何使用“数字公民”和“越南身份证”（VneID）等应用程序</em></p>
-
-老年人正在接受指导，学习如何使用“数字公民”和“越南身份证”（VneID）等应用程序
-
-在胡志明市劳动联合会，武氏雪鸾说，她以前花费大量时间收集新闻和进行规划。参加“数字前线——数字普及教育”培训课程，并使用Gemini和笔记本（NotebookLM）等人工智能（AI）平台后，她的工作效率显著提高。
-
-她说：“一起事件发生期间，往往会有大量信息涌现，过去，收集整理这些信息非常困难。但现在，借助人工智能工具，我可以在最短的时间内完成信息收集整理。”
-
-“数字平民学务”运动目前已覆盖胡志明市全部168个乡、坊、镇。在龙山乡，社区数字技术团队不是开班讲授枯燥的理论，而是灵活采用“走遍每条巷、敲开每扇门、排查每座养殖排”的做法。
-
-龙山乡社区数字技术团队成员、第五村村长兼村委会秘书陈文信表示：“我们优先考虑为每户家庭提供1至2人的数字平民学务名额。村里还明确提出数字化转型目标，即努力促进和鼓励村民在整个过程中在线获取信息和提交申请。”
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-12/bq_7-13.12_vncds_anh_2_1.jpg" alt="Image 34: 在平利乡开展的数字技能普及试点课程"></div><p align="center"><em>Image 34: 在平利乡开展的数字技能普及试点课程</em></p>
-
-在平利乡开展的数字技能普及试点课程
-
-数字技术和人工智能（AI）不仅在办公和日常生活中应用，也在开发全新的教学方式。13岁的李太祖中学学生武氏庆蓝积极使用Canva和ChatGPT来辅助学习，同时保持独立思考。
-
-他说：“过度使用人工智能可能会导致过度依赖，但对我而言，如果我拥有扎实的知识，我会将人工智能作为寻求帮助的工具。”
-
-贯彻落实中央政治局关于科技、创新和数字化转型突破发展的第57号决议，及政府“第6号提案”的精神，公安部社会秩序行政管理局和胡志明市公安局联合部署了“数字市民服务站”系统。这是将现代科技便利直接带给民众的具体举措，该系统整合了六大类服务，包括：公共管理、数字医疗、安全保障、社会服务、交通违章查询以及银行金融。
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-12/bq_7-13.12_vncds_anh_3_1.jpg" alt="Image 35: 人们在“数字市民服务站”体验服务"></div><p align="center"><em>Image 35: 人们在“数字市民服务站”体验服务</em></p>
-
-人们在“数字市民服务站”体验服务
-
-胡志明市公安局“6号提案”实施负责人吴春寿大校说：“胡市公安局正与合作单位共同开发和扩建数字市民服务站，以更好地服务市民，将市民置于行政改革的核心。数字市民服务站提供诸多便利，即使没有智能手机或手机应用程序也能使用，从而获得各种服务。”
-
-胡志明市正逐步将每位居民打造成为自信、充满活力的“数字市民”，成为建设智慧、文明、可持续发展城市的核心力量。（完）
-
-标签:VOV / VOVWORLD / 西贡人 / 学会 / 数字化 / 生活
-
-发表评论或提问 This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.
-
-您的评论将在审核后发布 发送评论
-
-
----
-### 从训练场到国家舞台
-
-*2026-12-04 07:00*
-
-星期五, 04/12/2026, 14:00
-
-[VOVWORLD] - 连日来，在河内春梅乡的一处训练场上，战士们正热气腾腾的进行训练。每一个武术动作、每一套编排好的战术动作，以及每一项集体表演，都在精益求精的打磨。特种作战部队的干部战士正倾注全力，为将于12月10日至13日在河内嘉林机场举办的2026年越南国际防务展做准备。
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-12/BQ--28.11--PST7--Anh%201.jpg" alt="Image 34"></div><p align="center"><em>Image 34</em></p>
-
-晚上8点，尽管河内气温仅有17摄氏度，特种作战军官学校的训练场上依然回荡着清脆响亮的口令声。经过艰苦的白天，夜间的训练热情依然高昂。平日里习惯操纵枪械的战士们，此刻挥舞着旗帜，动作优雅自如；而女军人则比划着刚劲有力的武术招式。与日常的战备训练不同，大家正全力以赴，力求打造一场既深植于民族特色，又能给国际宾客留下深刻印象的开幕式表演。
-
-特种作战军官学校考核部门的阮氏秋霞表示：“训练期间，我们单位的所有人都竭尽全力，力求各场排练圆满完成。我们的目标是向国内外朋友分享并推广越南文化，包括传统武术和民间表演。”
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-11/bq-28.11-pst7-anh_2.jpg" alt="Image 35"></div><p align="center"><em>Image 35</em></p>
-
-开幕式，特种部队司令部投入超过2300名官兵，并以高度决心承担多项关键环节的任务。除了时长42分钟的欢迎演出外，战士们还将进行武术实战操练。
-
-越南传统武术的精髓通过多种形式展现出来，包括跨越障碍的特技动作、徒手拳术、器械技法、实战对抗，以及集体操练，如短刀格斗和长棍对战。每一项技艺都凝聚着坚韧不拔的意志，彰显特种部队的勇气与力量。
-
-特种作战军官学校一营营长范玉俊中校表示：“越南传统武术的精神跟特种部队的‘以小胜大’作战理念是一样的。我们单位确保全体干部和学员都能深刻领会自身使命，有强烈的责任感，并磨练出坚定不移的决心。通过这些展示，向国际友人彰显我们高度的承诺，同时也展现越南人民军队在新时代的实力。”
-
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-11/bq-28.11-pst7-anh_3.jpg?w=1200&ssl=1&quality=75" alt="Image 36"></div><p align="center"><em>Image 36</em></p>
-
-6月5日以来，特种部队的官兵们进行了系统化的训练。训练以增强体能持久度、单兵战术技能以及确保各环节无缝衔接为核心原则，并通过每日的演练与考核，对战士们的训练进展进行严格评估。除了为开幕式做准备外，这支部队还肩负着保障全面安全，以及为展会公众和访客组织一系列互动式体验活动的任务。
-
-特种作战军官学校武术与体能训练系主任阮文尹上校表示：“我们将此视为今年的重要政治任务。我们的选拔过程极为严格；入选的干部战士不仅要有坚定的政治信念、严守纪律，最重要的是，还必须拥有卓越的身体素质和极强的耐力。此外，他们还需具备武术天赋。”
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-11/bq-28.11-pst7-anh_4.jpg" alt="Image 37"></div><p align="center"><em>Image 37</em></p>
-
-以“腾飞越南”为主题的2026年越南国际防务展开幕式将呈现融合艺术与军事元素、蕴含浓郁民族特色的精彩盛会。宣训局副局长、本次展会宣传与传媒小组组长阮春水少将表示：“整场活动旨在传递一个信号：越南国防工业正朝着自主、自立、自强、军民通用以及现代化的方向不断演进。目前，各军区、各军兵种及各军团的特种部队、政治工作干部以及专业文艺团体，正积极投入到联合排练之中。我们对此深感自豪，并将全力以赴，确保开幕式及整个展会圆满成功。”
-
-特种部队的每一位干部、战士都全身心地投入到准备工作中，决心在2026年越南国际防务展上，向世界展示精锐、富有特色、不断发展壮大的越南人民军队形象。
-
-标签:VOV / VOVWORLD / 训练场 / 国家 / 舞台
-
-发表评论或提问 This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.
-
-您的评论将在审核后发布 发送评论
-
-
----
-### “士兵咖啡”走在征服国际市场的征程上
-
-*2026-11-26 17:00*
-
-星期五, 27/11/2026, 00:00
-
-[VOVWORLD] - 提到越南咖啡，许多人会立刻想到西原地区那一片片连绵的咖啡山、浓郁的香气和特有的醇厚味道。而正是在这片土地上，一个咖啡品牌正在讲述自己的故事——关于越南士兵不仅能在训练场上、风浪中屹立不倒，也能在劳动、生产和经济发展中坚韧不拔的故事。这就是“士兵咖啡”，一个与第五军区第15咖啡一个成员有限公司紧密相连的品牌。
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-11/31.10-pst7-anh_3.jpg" alt="Image 32: 图片来源：congtycaphe15.com"></div><p align="center"><em>Image 32: 图片来源：congtycaphe15.com</em></p>
-
-图片来源：congtycaphe15.com
-
-近日在柬埔寨首都金边举办的2026年越南—柬埔寨贸易对接与产品推广博览会（VIDEX Cambodia 2026）上，第15咖啡一个成员有限公司旗下“士兵咖啡”品牌接待了超过1000人次前来参观、了解产品，并有数十家企业希望对接合作。
-
-取得这一成绩，是30多年来第15咖啡公司的士兵们不懈努力、把军人精神融入西原地区越南咖啡生产、加工和品牌建设征程的结果。“士兵咖啡”不仅仅是产品的商标，其品牌背后是士兵们扎根地方、承担经济发展任务、为红土地上的千千万万户居民创造生计。
-
-居民陈文重说：“我们做咖啡也将近30年了。得到15公司的关心，生产取得了良好成果，非常振奋。我们始终遵守公司的流程，按流程进行管护。希望这个产品品牌能走得更远。”
-
-如果说在军队中，纪律、责任和克服困难的精神是重要的品质，那么在生产中，这也是打造产品质量和信誉的基础。从原料区管护到加工、完善产品并推向市场，所要求的不仅是做出一杯好味道的咖啡，还要逐步建立消费者对品牌的信任。因此，企业不断改进，推动深加工，投资现代化生产线和包装设备。
-
-第五军区第15咖啡一个成员有限公司董事长兼总经理黎忠成大校说：“当前阶段的企业治理有一种必然趋势，就是必须做深加工，重新定位所有价值链，有效开发每一条价值链。因为在每一条价值链中，都必须创造就业、为劳动者创造生计、为社会创造价值。”
-
-不仅满足原料投入的各项标准，公司产品还要经过多道控制工序，以保持质量和风味稳定。生产流程严格实施，以确保产品投放市场时的质量稳定。
-
-目前，公司的“士兵咖啡”品牌已获得四星级OCOP认证。此外，公司产品还同时获得了美国和欧盟的有机认证。
-
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-11/31.10-pst7-anh_2_0.jpg?w=1200&ssl=1&quality=75" alt="Image 33: 图片来源：congtycaphe15.com"></div><p align="center"><em>Image 33: 图片来源：congtycaphe15.com</em></p>
-
-这些认证以及区域贸易对接，正在为“士兵咖啡”品牌进入国际市场开辟更多机会。黎忠成大校说：“公司确定在这个阶段必须面向绿色经济、循环经济。这些认证就像是‘士兵咖啡’走向区域和国际市场的通行证。‘士兵咖啡’必须与西原战略地区的土地、种植区和人民紧密相连。因此，我们认为公司必须朝着生产清洁、高质量产品的方向发展。质量必须由士兵的纪律性创造，产品必须在区域层面确立品牌定位，并逐步走向世界。”
-
-一个品牌想要可持续发展，不能只依靠传统优势，重要的是把这种优势转化为具体的经济价值，从产品质量到客户信任以及立足市场的能力。对军队企业而言，这一征程还具有超越经营活动的更广泛意义。高效生产、创造就业、扎根地方并助力改善劳动者生活，这些价值需要与品牌发展任务并行。
-
-从西原土地出发，“士兵咖啡”正有机会讲述一个充满活力的越南的故事——懂得发扬传统，在市场经济中创造有价值的产品。这也是军人形象在和平时期得以延续的方式：不仅保卫祖国，还为经济建设出力、与民众同行，为国家发展作出贡献。
-
-标签:VOV / VOVWORLD / 士兵 / 咖啡 / 征服 / 国际 / 市场 / 征程
-
-发表评论或提问 This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.
-
-您的评论将在审核后发布 发送评论
-
-
----
-### 升龙皇城内的重要宫殿——敬天殿
-
-*2026-11-20 12:05*
-
-星期五, 20/11/2026, 19:05
-
-[VOVWORLD] - 经过对历史、考古、建筑和艺术领域长达15年的研究，并辅以国际咨询，位于升龙皇城内的敬天殿正作为体现昔日升龙禁城核心地位的空间得到复原。
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-10/kpvn-12.10-18.10-anh_1.jpg" alt="Image 33"></div><p align="center"><em>Image 33</em></p>
-
-敬天殿坐落于河内市中心，是升龙皇城内最重要的宫殿遗迹之一。它建在李朝和陈朝宫殿的地基之上，黎朝在此建造了一座新的主殿，命名为“敬天”。这里曾是皇帝的居所，也是举行国家最重要典礼的场所，包括皇帝登基大典、盛大的朝会，以及正式接待外国使节的场地等。
-
-越南历史科学协会副主席阮光玉表示：“1428年，黎太祖在围困东关城并促使守军投降后，进入了这座堡垒。正是在此地，他下令建造敬天殿。该殿作为王朝的主要礼仪大殿，直接承袭了自李太祖时代便矗立于此的核心宫殿。敬天殿位于天地交汇的中心点，既是国家的枢纽，也是越南历史与文化的最高象征”。
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-10/kpvn-12.10-18.10-anh_2.jpg" alt="Image 34"></div><p align="center"><em>Image 34</em></p>
-
-宫殿前方为大朝园，文武百官在此按品轶列队，参加朝廷大典。从端门出发，御道直通敬天殿，构成整个升龙皇城的中轴线。
-
-历经历史沧桑，敬天正殿如今仅存残迹，包括一座近3米高的石台基，以及被正式列为国宝的两组饰有精美龙纹雕刻的黎朝石阶。按联合国教科文组织的建议，考古学家曾于2011年、2023年、2025年及2026年对该遗址进行考古发掘，出土了大量重要的遗迹与文物。
-
-越南考古学协会主席宋忠信副教授、博士说：“敬天正殿的地基呈明显的长方形。其内划分为多间，以支撑整体建筑结构。根据所发现的柱础推断，该建筑采用九间设计，由10排构架组成，每排有6根立柱。这是越南建筑史上体量最大的建筑结构”。
-
-敬天殿的基座体现了越南传统皇家建筑的规范，也反映了儒家思想在建筑营造中的运用。其木构框架采用铁木建造，整套柱列结构均立于石质柱础之上。
-
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-10/kpvn-12.10-18.10-anh_3.jpeg?w=1200&ssl=1&quality=75" alt="Image 35"></div><p align="center"><em>Image 35</em></p>
-
-原京城研究院院长裴明智副教授指出：“我们对越南黎初时期的屋瓦类型与中国明朝初期的屋瓦进行了详尽的对比研究。证据清晰且令人信服：这些瓦片独一无二，仅见于越南，在东亚其他地区均未发现。这凸显了黎初升龙皇城内敬天殿屋顶结构的独特风貌与鲜明特征；它为越南宫殿建筑注入新的活力，使其达到了独树一帜的高度。”
-
-经过15年的研究与努力，并成功争取到联合国教科文组织的支持，敬天殿的保护、修复与复原投资项目已正式启动。升龙-河内遗产保护中心主任阮青光表示：“我们的策略是采取循序渐进的考古方式，逐步进行龙墀和丹墀庭院区域的功能性重建，其中包括恢复前人的传统仪式。此外，我们还在原有地基之上，逐步重现敬天殿本体的空间格局。目前，各项必要阶段的工作正在推进中；我们的目标是到2030年，在升龙皇城内全面建成敬天殿及其周边核心区域。这将成为向皇城访客解读该遗址最重要、最有效的方式。”
-
-通过现存的地基与遗迹，昔日升龙的历史得以与当下相连，并留存给后世。对敬天殿的保护、修复与复原，不仅是建筑结构的重建，更是基于河内首都总体规划百年愿景，实现到2035年重建升龙皇城中轴线愿景的第一步。
-
-标签:VOV / VOVWORLD / 升龙 / 皇城内 / 重要 / 敬天殿
-
-发表评论或提问 This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.
-
-您的评论将在审核后发布 发送评论
-
-
----
-### 高平：南当安置区的新生活
-
-*2026-11-13 12:51*
-
-星期五, 13/11/2026, 19:51
-
-[VOVWORLD] - 过去分散居住在易发生山体滑坡和山洪地区的高平省明开乡南当村的许多瑶族家庭，如今已搬迁至配套完善的安置区，这里不仅通了电、有了生活用水，交通也更加便利。这一转变的实现，得益于国家投入与当地居民共识的共同促成。
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-10/bq-17.10-pst7-anh%201.jpg" alt="Image 33"></div><p align="center"><em>Image 33</em></p>
-
-“过去生活非常艰苦；我们一家住在偏僻的山沟里，没有电，没有水，出趟门还得翻山越岭、跨过溪流。但这两年，我们开始种植肉桂，生活变得稳定多了。用电用水都有了。” 这是南当村居民赵文冯谈起新居时所说的话。 建安置区前，南当村的许多瑶族家庭散居在溪流沿岸和山坡上。复杂的地形，加上电力和生活用水的匮乏，给当地儿童上学、居民就医以及农产品运输带来巨大困难。每逢雨季，居住在山体滑坡和山洪高危地带的居民便终日忧心忡忡。2021年，为南当和波朗灾害高发区居民提供稳定住所的项目获得批准。该项目由中央政府预算及多项国家专项计划资助，旨在将居民从高风险地带迁出，帮助他们建立稳定的生活。
-
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-10/bq-17.10-pst7-anh_2_1.jpg?w=1200&ssl=1&quality=75" alt="Image 34"></div><p align="center"><em>Image 34</em></p>
-
-南当村原党委书记、原村长赵文山表示：“我们开展调查，征求当地居民的意见。我亲自请大家找空间充裕的区域，并鼓励大家捐出土地。大家一致认可了目前的选址，因为这是国家为造福居民而开展的项目。” 已有10多户人家自愿捐出土地，用于建设安置区。其中，赵文勇一家捐出了7000平方米此前一直用于耕种的土地。他说：“当时，村长向大家解释说，项目由国家支持、旨在造福社区。我跟妻子商量，决定捐出我们的一部分土地，让乡亲们也能从中受益。捐出土地能让村子变得更好、更安宁、更美丽。这是在支持我们自己的乡亲——确保他们能够安居乐业，出行更便利，生计更有保障，销售农产品也更加顺畅。” 2023年起，居民们开始入住南当安置区。该安置区划分为三个居住点，共46个地块。区内基础设施包括道路、电力和生活供水已建成完善，居民们现在也能使用电话和互联网服务。南当村村长赵文林表示：“与过去相比，居民们现在的生活更加便利。有了像样的道路，无论是经商、出行还是接送孩子上学，都顺顺当当，大家对此感到非常高兴。安置区内的各项基础设施,如电力、供水、移动通信和互联网都十分稳定、顺畅。”
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-10/bq-17.10-pst7-anh_3_1.jpg" alt="Image 35"></div><p align="center"><em>Image 35</em></p>
-
-除了获得新居外，长期以来主要依靠山林资源维持生计的当地农户，还得到了明开乡政府在种苗、牲畜、化肥及技术指导等方面的支持。明开乡人民委员会副主席农海雄表示：“以前，通过各类生产发展扶持项目，当地居民种植了超过80公顷的相思树和肉桂，并由此获得了稳定的收入。许多家庭的生活水平显著提高，不仅建起坚固耐用的房屋，还添置了各类生活设备，改善了日常生活条件。” 新的安置点不仅使这些家庭免受自然灾害的威胁，也为他们稳定生活创造了有利条件。通过居民自愿献地加上国家投资建设基础设施，该安置区正逐步满足当地社区在居住及长期可持续生活方面的需求。
-
-标签:VOV / VOVWORLD / 高平 / 南当 / 安置区 / 新生活
-
-发表评论或提问 This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.
-
-您的评论将在审核后发布 发送评论
-
-
----
-### 溪体村保护和弘扬塔克辛舞
-
-*2026-12-09 09:39*
-
-星期三, 09/12/2026, 16:39
-
-[VOVWORLD] - 鼓声、喇叭声以及竹筒的敲击声，共同构成了山泽族传统舞蹈-塔克辛舞独特的节奏。在太原省清盛乡溪体村，老人们正在向年轻一代传授舞步。通过传统艺术俱乐部的活动，这种一度濒临消失的舞蹈正在社区中逐渐恢复生机。
-
-对于山泽族人来说，塔克辛舞（múa Tắc Xình），又称丰收祈福舞，是他们文化和宗教生活中不可或缺的一部分。通过这种舞蹈，人们表达对祖先和神灵的感恩之情，并祈求来年风调雨顺、五谷丰登、村庄繁荣昌盛。
-
-塔克辛舞由九个基本动作组成，模拟山泽族人的劳动和日常生活，从“探路”、“建村”、“磨刀”、“开垦”到“播种”、“采摘”、“庆丰收”。塔克辛舞的名字来源于其独特的节奏。“塔克”声起，舞者抬起脚；“辛”声一响，舞者放下脚。这些动作，配以民间乐器的演奏，生动地再现了山泽族人的劳动和生活场景。
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/bq_7-13.12_smdt_anh_1.jpg" alt="Image 33"></div><p align="center"><em>Image 33</em></p>
-
-溪体村塔克辛舞蹈俱乐部揭幕仪式
-
-溪体村塔克辛舞蹈俱乐部成员黄明书表示：“我从13岁起就和比我大的学哥学姐一起练习，14岁，我就能唱交友歌和对歌了。这种活动以前非常盛行，但从1965年开始就逐渐衰落了。现在，年轻一代没有机会体验它，不了解它的意义，也不知道它是好还是不好，所以我希望能够传授给他们。”
-
-黄明书的愿望也是溪体村许多老人的心愿。2025年，村里成立了一个传统艺术俱乐部。这样，了解民族文化的人们将有更多机会相聚、练习，并将传统舞蹈和民歌传授给年轻一代。
-
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/bq_7-13.12_smdt_anh_2.jpg?w=1200&ssl=1&quality=75" alt="Image 34"></div><p align="center"><em>Image 34</em></p>
-
-溪体村塔克辛舞蹈俱乐部成员在全民族大团结日表演
-
-俱乐部最初只有11名成员。维持排练颇具挑战性。成员们需要安排好工作时间，准备服装和道具，并抽出时间练习。老人们耐心地指导每一个动作，并讲解每支舞蹈的含义。渐渐地，这些活动吸引了村里越来越多的年轻人参与。
-
-太原省溪体村塔克辛舞蹈俱乐部负责人武氏原表示：“2025年的时候，俱乐部只有11名成员，现在已经发展到24名。他们大多是年轻人，从长辈那里学习了塔克辛舞和山泽族的民歌。俱乐部现在非常活跃”。
-
-溪体村塔克辛舞蹈俱乐部新成员赵氏雪表示：“加入舞蹈队以来，我已经掌握了舞蹈动作和节奏。我热爱我们民族的塔克辛舞，希望能够传承和传播我们的民族文化。”
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/bq_7-13.12_smdt_anh_3.jpg" alt="Image 35"></div><p align="center"><em>Image 35</em></p>
-
-在溪体村，一代又一代的山泽族人通过每一个舞步和竹管的每一次敲击，共同守护着本民族的记忆
-
-从在村里练习开始，俱乐部成员们已经将塔克辛舞带到了当地的节日、演出和文化活动中。清盛乡文化社会事务局局长陈氏丽英表示：“未来，清盛乡将继续为艺术团队提供支持，提供资金和道具，让塔克辛舞走进本地学校，特别是少数民族寄宿学校。此外，地方上还将关注演艺活动，将其与社区旅游发展相结合，既能为当地居民创造额外收入，又能为文化遗产的可持续发展做出贡献。”
-
-塔克辛舞走进学校，能让山泽族儿童尽早接触传统文化。同时，发展社区旅游也能让人们有更多机会展示本民族的风俗、传统和文化生活之美。
-
-在溪体村，一代又一代的山泽族人通过每一个舞步和竹管的每一次敲击，共同守护着本民族的记忆。祖先传下来的塔克辛韵律，今天依然在回荡，承载着山泽族人对和平繁荣生活的期盼。（完）
-
-标签:VOV / VOVWORLD / 溪体村 / 保护 / 弘扬 / 塔克辛舞
-
-发表评论或提问 This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.
-
-您的评论将在审核后发布 发送评论
-
-
----
-### 纳悟边境村寨的识字之光
-
-*2026-11-25 08:49*
-
-星期三, 25/11/2026, 15:49
-
-[VOVWORLD] - 奠边省三门乡纳悟边境村的21名少数民族妇女，曾因不识字而胆怯、自卑，如今在老师和地方政府的坚持陪伴下，已经能读会写。这一成果不仅帮助她们逐步改变命运，也点亮了边境高山地区的文化之光。
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-11/bq-21.11-pst7-anh_1_0.jpg" alt="Image 33: 纳悟边境村参加扫盲班的少数民族妇女，如今已逐渐能读会写"></div><p align="center"><em>Image 33: 纳悟边境村参加扫盲班的少数民族妇女，如今已逐渐能读会写</em></p>
-
-纳悟边境村参加扫盲班的少数民族妇女，如今已逐渐能读会写
-
-每天夜幕降临，奠边省纳悟边境村家家户户亮起灯光时，也是妇女们放下生计重担、走进特殊课堂的时刻。不再有最初的胆怯和磕磕巴巴的拼读，如今笔记本上已呈现出工整、认真、排列整齐的字迹。
-
-悟村村民麻氏李说：“以前不识字，去哪里做什么都得问这个人、问那个人，自己为难自己，所以我才下决心上学识字。现在我去哪里都会写自己的名字了，不再为难自己了。”
-
-扫盲班学到的不只是文字，知识之光还点燃了人们对温暖幸福未来的信心。对于只习惯拿锄头、铁锹种地的人来说，会读会写是一个神奇的里程碑，改变了她们的生活。
-
-三门乡纳悟村的熊氏奏高兴地说：“以前不识字，手机里有信息也看不懂，什么信息都不知道，觉得很难。所以我下定决心，老了也要去上学。后来我觉得，不识字的话，生病住院时办住院手续都很困难。所以我想，虽然老了，也要努力上学识字，学会读、学会写。”
-
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-11/bq-21.11-pst7-anh_2_0.jpg?w=800&ssl=1&quality=75" alt="Image 34: 三门民族半寄宿小学的农氏茂老师教学员识字"></div><p align="center"><em>Image 34: 三门民族半寄宿小学的农氏茂老师教学员识字</em></p>
-
-三门民族半寄宿小学的农氏茂老师教学员识字
-
-讲台下的学员有的已过二十岁，有的甚至已当上了奶奶。三门民族半寄宿小学的老师农氏茂明白，这里的识字教学不仅要传授知识，还需要耐心和共情。她从最基础的内容教起，用关心和鼓励驱散学员的胆怯和自卑，耐心地为那些只习惯握锄头、拿砍刀进山的手，纠正每一个字母、每一个数字：
-
-“起初姐妹们都很生疏、胆怯，像孩子一样。但经过教学，并采用适合这里学员的多种方法后，现在我的学员可以说已经能读会写、会算数了，特别是还能非常自信地用普通话与班上其他学员交流。”
-
-由于以前三门乡民众生活困难，妇女大多没有条件上学，文盲率较高。针对这一实际，学校副校长阮氏娟挑选、指派有经验、热心、情怀的教师参与授课，并根据居民作息习惯安排上课时间：
-
-“学校也努力安排合适、灵活的上课时间，不影响学员的生活和劳动。我们安排有情怀、有责任心、在村民中有威望的教师授课。同时，在物质方面创造条件，提供充足的教科书、笔记本和笔，确保学员100%到校。”
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-11/bq-21.11-pst7-anh_3_0.jpg" alt="Image 35: 不只是文字，扫盲班的知识之光，还点燃了人们对温暖幸福未来的信心"></div><p align="center"><em>Image 35: 不只是文字，扫盲班的知识之光，还点燃了人们对温暖幸福未来的信心</em></p>
-
-不只是文字，扫盲班的知识之光，还点燃了人们对温暖幸福未来的信心
-
-纳悟地处边境，扫盲意义重大，不仅让乡亲们能读会写，更是帮助同胞脱贫致富、守护边疆的历程。三门乡人民委员会副主席黎玉环表示，将加强宣传动员，鼓励民众积极参加扫盲班：
-
-“我们已核查并部署，让有需求、想更新知识的民众能够参加，特别是扫盲工作，让乡亲们接触知识、学会普通话、识字，并在经济社会发展中相互交流、相互帮助。因此，边境地区的扫盲班也有很多叔叔伯伯报名参加。”
-
-从最初怯生生地走进教室，到亲手写下自己名字时眼中闪耀着光芒，这些母亲、姐妹们用文字书写了改变命运的美丽故事。这段旅程虽然起步较晚，但高山课堂的光芒已点燃信心，为祖国边疆的妇女们开启了自主的未来。
-
-标签:VOV / VOVWORLD / 纳悟 / 边境 / 村寨 / 识字 / 之光 / 民族
-
-发表评论或提问 This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.
-
-您的评论将在审核后发布 发送评论
-
-
----
-### 一组歌颂劳动者的时代金曲
-
-*2026-05-03 14:04*
-
-星期日, 03/05/2026, 21:04
-
-(VOVWORLD) - 劳动创造人类，劳动更创造未来。劳动者伟大、光荣，劳动者最值得歌颂。“五一”劳动节又到了，在今天的音乐节目里，请欣赏一组歌颂劳动者的不朽之歌。
-
-发表评论或提问 This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.
-
-您的评论将在审核后发布 发送评论
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2Fworld%2FUploaded%2Fbichthuan%2F2023_10_18%2Fsong-huong-1065822_DUMY.jpg&q=75" alt="Image 32: 歌颂顺化的抒情歌曲"></div><p align="center"><em>Image 32: 歌颂顺化的抒情歌曲</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2Fworld%2FUploaded%2Fbichthuan%2F2024_02_26%2Fanh-nang-cua-anh_QDYU.jpg&q=75" alt="Image 33: 阳光与爱情"></div><p align="center"><em>Image 33: 阳光与爱情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-08/images%20%289%29.jpg?w=1200&ssl=1&quality=75" alt="Image 34: 四月与季节更迭的旋律"></div><p align="center"><em>Image 34: 四月与季节更迭的旋律</em></p>
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_default/public/2026-08/images%20%288%29.jpg" alt="Image 35: 讲述爱情与青春故事的旋律"></div><p align="center"><em>Image 35: 讲述爱情与青春故事的旋律</em></p>
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_default/public/2026-08/Thanh%20xuan.jpg" alt="Image 36: 三月——永远的青春"></div><p align="center"><em>Image 36: 三月——永远的青春</em></p>
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_default/public/world/Uploaded/bichthuan/2025_03_04/1-8-thang-3-la-ngay-gi-va-co-y-nghia-nhu-the-nao_VCWS.jpg" alt="Image 37: 3.8妇女节送给心爱的女人的好歌"></div><p align="center"><em>Image 37: 3.8妇女节送给心爱的女人的好歌</em></p>
-
-在线收听 VOV5
-
-1. 越南西宁省第11区人民法院通知书 2. 2026/12/15 3. 促进越中两党合作和理论经验交流 4. 水产品出口预计达124亿美元，迈向新纪录 5. 2026年越南—欧盟日：发挥遗产价值促进可持续发展 6. 越美贸易协定：拓展合作机遇，提升价值链 7. 美国总统特朗普在G20峰会开幕致辞中强调贸易与和平 8. 黎氏莲公园再发现九具阵亡士兵遗骸 9. 推动社会主义学校模式切实有效实施 10. 黎明兴出席2050年岘港总体规划及2075年愿景公布大会
-
-
----
-### 歌颂顺化的抒情歌曲
-
-*2026-04-19 13:57*
-
-星期日, 19/04/2026, 20:57
-
-(VOVWORLD) - 顺化的美、顺化的诗意激发了全国各地音乐家乃至海外越南人的创造力，创作出柔情蜜意、充满诗意的歌曲，给人留下挥之不去的情感和怀旧的回味。
-
-美丽的香江、顺化古都的灵魂及其诗意的自然风光是音乐家和诗人无尽的灵感源泉。顺化的美、顺化的诗意激发了全国各地音乐家乃至海外越南人的创造力，创作出柔情蜜意、充满诗意的歌曲，给人留下挥之不去的情感和怀旧的回味。今天的音乐节目，我们一起欣赏关于顺化的抒情歌曲。首先请听男歌手光黎演唱音乐家明记创作的歌曲《顺化街上的雨》（Mưa trên phố Huế）。
-
-说起梦境诗意的顺化，不能不提到《谁去顺化》（Ai ra xứ Huế）这首歌。这是音乐家维庆的一首抒情歌曲。直到现在，这首歌仍然受到很多音乐爱好者的喜爱。接下来，我们一起欣赏歌手光黎和玉河演唱这首歌吧。
-
-歌曲《亲爱的顺化》（Huế thương）是一首由音乐家安栓创作的优美抒情的歌曲，讲述梦幻般的顺化之美。这首歌甜美而深沉的民谣旋律走进了许多音乐爱好者的心中。歌曲是一首历经岁月的音乐作品，尽管发行时间已久，但仍然获得听众的认可。这首歌讲述一位漂泊者回到故乡，回到心爱的古都顺化，见到了既熟悉又陌生的画面。让我们来听听歌手云庆演唱这首歌吧。
-
-音乐家青山以创作有关祖国家乡的歌曲闻名，他也受到梦幻般的顺化之美的启发而创作了多首有关这座古都的歌曲。《恋古都》（Thương về cố đô）是音乐家青山最好的歌曲之一。歌曲描绘一个远离家乡的人，怀念古都顺化，期盼早日回家的心情。深沉、抒情的旋律与意味深长的歌词有机结合，让听众也心有戚戚焉。（完）
-
-发表评论或提问 This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.
-
-您的评论将在审核后发布 发送评论
-
-
----
-### 阳光与爱情
-
-*2026-04-12 13:54*
-
-阳光与爱情
-
-星期日, 12/04/2026, 20:54
-
-(VOVWORLD) - 听众朋友，在雾雨蒙蒙的日子里，人们渴望一点清新、温和的阳光驱散乌云。而一些幸运的人，生命中总能接收到温暖的阳光，正如年轻音乐家克兴的歌词，“你是一缕温暖的阳光/是你来到我身边，缓解了昨天的忧虑”。今天的音乐节目，请和我们一起欣赏关于爱情的好歌。
-
-节目一开始，请欣赏唱作人德福演唱的音乐家克兴的歌曲《我的阳光》（Ánh nắng của anh）。这首歌是电影《等你到明天》的主题曲。
-
-生活中，有的人只是第一次见面，就一见钟情，坠入爱河，也有的人，绕地球一圈，又回到了前任身边。很多人都相信，人生的相遇是命中注定的。音乐家德智的歌曲《今天我来》（Hôm nay anh đến）向我们讲述了爱与命运的故事。请听歌手胡玉河演唱这首歌曲。 作曲家维英创作的歌曲《某天相约》（Hẹn một mai）是热恋中的情侣喜欢的浪漫、充满诗意的情歌。这是电影《四年，两个男人，一个爱情》中一首深受年轻观众喜爱和好评的爱情故事歌曲。年轻男歌手裴英俊以其低沉的嗓音为歌曲注入了灵魂，赢得了听众的心。 歌曲《爱情之梦》（Giấc Mơ Tình Yêu）由音乐人祥文创作，并因歌手美心的演唱而名声大噪。时至今日，这首歌依然留在几代听众的心中。它的歌词并不复杂，简短又简单，却能让听者心潮澎湃。这就像是女孩子恋爱时的告白，希望自己能像很多情侣一样拥有美好的爱情。（完）
-
-发表评论或提问 This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.
-
-您的评论将在审核后发布 发送评论
-
-
----
-### 四月与季节更迭的旋律
-
-*2026-04-05 13:00*
-
-星期日, 05/04/2026, 20:00
-
-[VOVWORLD] - 四月——春风渐息，初夏的阳光温柔普照。这是一个格外特别的时节，人们的情感变得更加内敛、深沉，有时甚至带着一丝难以言喻的淡淡忧伤。因此，四月的音乐也蕴含着丰富的层次：有怀旧，有爱，甚至还有那些未说出口的话语。在今天的节目中，我们将踏上一段四月旋律之旅——在那里，记忆与当下交织。
-
-音乐家杨树的歌曲《四月回来了》（Tháng Tư về）以优雅清晰、激情而又温柔的旋律和歌词，描绘了恋人眼中色彩丰富却又非常抒情、乐观的自然画面。在四月清新的早晨，听着歌手庆林清亮的歌声，我们感受到了心潮澎湃、无比兴奋。
-
-由音乐人范全胜作曲、歌手何英俊演唱的《四月是你的谎言》（Tháng Tư là lời nói dối của em）自推出以来就吸引了众多粉丝。通过何英俊的声音，这首歌唤起了许多情感：歌曲的开头美丽而欢乐，中间则悲伤哀怨，结尾却充满希望。这让听者随着歌曲的推进心潮起伏。
-
-同样怀着对四月的情感，公平创作了《四月》 （Tháng Tư），由男歌手忠军Idol演唱。有些恋人要等到四月才互相唱着换季之歌送给对方。爱情有时会因我们彼此思念、融入自然的时刻而产生共鸣。请欣赏这首歌。
-
-DaLab 的歌曲《放下你的烦恼》充满阳光和正能量，提醒我们要暂时放下生活的烦恼。欢快的旋律搭配贴近生活的歌词，营造出一种温柔而又振奋人心的能量。歌曲虽然没有直接提及四月，却清晰地表达了季节更迭的意涵。此时，正是我们以更加乐观的心态重新出发，迎接新事物的时刻。
-
-标签:VOV / VOVWORLD / 四月 / 季节 / 更迭 / 旋律
-
-发表评论或提问 This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.
-
-您的评论将在审核后发布 发送评论
-
-
----
-### 河内国际电影节：传播价值，推动电影产业发展
-
-*2026-12-03 07:47*
-
-Thứ năm, 03/12/2026, 14:47
-
-[VOVWORLD] - 河内国际电影节：传播价值，推动电影产业发展
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-12/bq-3.12-fm_sang-5-lien_hoan-anh_2_0.jpeg" alt="Image 31"></div><p align="center"><em>Image 31</em></p>
-
-第八届河内国际电影节12月2日晚在越南展览中心正式落下帷幕。
-
-本届电影节展映了来自41个国家和地区的124部长片及短片，不仅呈现优秀的电影作品，还为业界交流、合作以及电影产业的发展创造了契机。
-
-在闭幕式上，越南文化、体育与旅游部部长林氏芳清表示：“党和国家关于发展越南文化的主张，为电影在文化产业中发挥应有作用开辟了新机遇。发展电影产业并非以商业价值取代艺术价值，而是旨在为艺术赋能，为创作与传播拓展更广阔的空间，使艺术能够为生活做出有意义的贡献。越南文化、体育与旅游部将持续提供支持，营造有利于创作、投资、版权保护、人才培养及国际合作的环境，从而推动越南电影产业不断向前发展。”
-
-通过丰富多样的专业活动与交流，第八届河内国际电影节正不断拓展其功能，它不仅是表彰杰出电影作品的平台，更成为连接电影人、商业机构及国际合作伙伴的桥梁。
-
-标签:VOV / VOVWORLD / 河内 / 国际 / 电影节 / 传播 / 价值 / 推动 / 电影 / 产业 / 发展
-
-发表评论或提问 This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.
-
-您的评论将在审核后发布 发送评论
-
-
----
-### 2026年老街文化色彩节即将举行
-
-*2026-11-09 04:34*
-
-星期一, 09/11/2026, 11:34
-
-[VOVWORLD] - 2026年老街文化色彩节即将举行
-
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-11/09.11_am_06.jpg?w=1200&ssl=1&quality=75" alt="Image 37"></div><p align="center"><em>Image 37</em></p>
-
-适值越南文化日、全民族大团结节暨全国文化会议召开80周年纪念日，老街文化色彩节将于11月20日至24日举办。届时将举办一系列丰富多彩、独具特色的文化艺术活动。活动旨在推广老街风土人情、文化遗产、山茶、传统织锦及其他特色产品，从而将文化保护与旅游业、文化产业的发展以及当地社区民生改善紧密结合起来。 节日的一大亮点是主题为“追寻山茶足迹，触摸锦绣色彩”的2026年老街山茶与锦绣色彩展览。展览展示各类茶产品、传统服饰、手工艺品、以锦缎为特色的现代制品、“一乡一品”商品以及各类文化艺术品。活动期间还将举办茶艺冲泡与品鉴演示、专题研讨会及茶叶拍卖会，并展示传统工艺、民族服饰和民间艺术。
-
-标签:VOV / VOVWORLD / 2026年 / 老街 / 文化 / 色彩 / 即将 / 举行
 
 发表评论或提问 This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.
 

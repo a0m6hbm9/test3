@@ -1,33 +1,3 @@
-### eClass遭網攻 司警促各校審視使用情況
-
-*2026-12-16 06:03｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe686f01db34926b7881959197487ae3e.jpg&q=75"></div>
-
-(澳門電台消息) 司法警察局發出緊急提示，指出廣泛應用於中小學及幼稚園的校園綜合管理與電子學習平台“eClass”證實遭受惡意網絡攻擊，建議本澳各校立即審視校內系統使用情況。如正使用“eClass”系統，應即時暫停使用，直至系統開發商完成全面修復並確認安全後，才可重新啟用。同時校方應密切留意系統異常狀況，加強日常網絡安全防護。
-
-司警局將持續透過“學校安全聯絡網”與教育界保持緊密溝通與合作，共同維護校園及網絡安全的良好環境。倘若校方發現網絡系統異常、懷疑遭到網絡攻擊或需要技術支援，可致電報案熱線 993 或網絡安全事故預警及應急中心熱線 2833 9999 聯繫。 (鄭家賜 梁舒婷)
-
-
----
-### 陳子勁:三維度全面貫徹總體國家安全觀
-
-*2026-12-16 10:46｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6551441bc0a4a53888354d4e7d01d378.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb39ada64ef17eeba3a6e49c2c2921069.jpg&q=75"></div>
-
-(澳門電台消息) 保安司司長陳子勁表示，維護國家安全作為特區“三五”規劃的重要組成部分，是確保澳門未來發展的首要前提，明年 (2027年)保安範疇將從制度建設、執法能力加強和宣傳教育三個維度，全面貫徹總體國家安全觀。
-
-陳子勁接受澳廣視專訪時表示，國家安全是特區長治久安、居民安居樂業的根本保障，穩定的社會環境有利居民享有法定權利及充分行使相關自由。當局將與社會各界保持良好溝通，主動釋除公眾疑慮，並在執法和保障公眾權利之間取得適當平衡；在推動國家安全配套立法工作時，例如未來制定新反恐法，亦會廣泛公開諮詢，充分聽取社會各界意見。
-
-他又提到，紀律部隊會透過科技賦能、制度修訂和預防監管 3方面提升能力，並透過舉辦國家網絡安全宣傳周和實訓演練等，加強公眾的網安意識和應急處置水平。
-
-陳子勁指出，隨著澳門與內地往來越趨頻繁，將多考慮優化通關流程和硬體擴容。明年底前將大力推進在車道採用“人臉+虹膜”的非接觸式做法，讓司機免落車通關，提高通關速度。(李惠珊 黃翠婷)
-
-
----
 ### 陳子勁：三維度貫徹總體國家安全觀
 
 *2026-12-16 13:31｜澳廣視 TDM（澳門廣播電視）*
@@ -45,6 +15,50 @@
 保安司司長陳子勁：“2027年年底之前，我們亦會大力推進在車道方面‘人臉+虹膜’的新做法，務求讓司機可以免下車進行通關流程。這是一種非接觸式的做法，我相信亦會顯著地提高通關速度。此外，澳門加上橫琴，現在總數有6個口岸已經設有152條第二代虹膜自助通道，適用的對象不斷地擴展，現在已經發展到外地僱員以及學生都能夠使用。”
 
 對於如何防範新型犯罪和網絡安全等風險，陳子勁表示，紀律部隊會透過科技賦能、制度修訂和預防監管三方面提升能力，同時透過舉辦國家網絡安全宣傳周和實訓演練等，加強公眾的網安意識和應急處置水平。
+
+
+---
+### eClass遭網攻 司警促各校審視使用情況
+
+*2026-12-16 06:03｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e686f01db34926b7881959197487ae3e.jpg?w=800&ssl=1&quality=75"></div>
+
+(澳門電台消息) 司法警察局發出緊急提示，指出廣泛應用於中小學及幼稚園的校園綜合管理與電子學習平台“eClass”證實遭受惡意網絡攻擊，建議本澳各校立即審視校內系統使用情況。如正使用“eClass”系統，應即時暫停使用，直至系統開發商完成全面修復並確認安全後，才可重新啟用。同時校方應密切留意系統異常狀況，加強日常網絡安全防護。
+
+司警局將持續透過“學校安全聯絡網”與教育界保持緊密溝通與合作，共同維護校園及網絡安全的良好環境。倘若校方發現網絡系統異常、懷疑遭到網絡攻擊或需要技術支援，可致電報案熱線 993 或網絡安全事故預警及應急中心熱線 2833 9999 聯繫。 (鄭家賜 梁舒婷)
+
+
+---
+### 陳子勁:三維度全面貫徹總體國家安全觀
+
+*2026-12-16 10:46｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/6551441bc0a4a53888354d4e7d01d378.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b39ada64ef17eeba3a6e49c2c2921069.jpg?w=800&ssl=1&quality=75"></div>
+
+(澳門電台消息) 保安司司長陳子勁表示，維護國家安全作為特區“三五”規劃的重要組成部分，是確保澳門未來發展的首要前提，明年 (2027年)保安範疇將從制度建設、執法能力加強和宣傳教育三個維度，全面貫徹總體國家安全觀。
+
+陳子勁接受澳廣視專訪時表示，國家安全是特區長治久安、居民安居樂業的根本保障，穩定的社會環境有利居民享有法定權利及充分行使相關自由。當局將與社會各界保持良好溝通，主動釋除公眾疑慮，並在執法和保障公眾權利之間取得適當平衡；在推動國家安全配套立法工作時，例如未來制定新反恐法，亦會廣泛公開諮詢，充分聽取社會各界意見。
+
+他又提到，紀律部隊會透過科技賦能、制度修訂和預防監管 3方面提升能力，並透過舉辦國家網絡安全宣傳周和實訓演練等，加強公眾的網安意識和應急處置水平。
+
+陳子勁指出，隨著澳門與內地往來越趨頻繁，將多考慮優化通關流程和硬體擴容。明年底前將大力推進在車道採用“人臉+虹膜”的非接觸式做法，讓司機免落車通關，提高通關速度。(李惠珊 黃翠婷)
+
+
+---
+### 【eClass受網攻】教青局建議學校採取預防性措施
+
+*2026-12-16 11:03｜澳廣視 TDM（澳門廣播電視）*
+
+司法警察局昨晚發出緊急提示，指校園綜合管理與電子學習平台“eClass”證實遭受惡意網絡攻擊，教青局建議正使用相關系統的學校啟動應變機制。
+
+司法警察局表示，廣泛應用於中小學及幼稚園的校園綜合管理與電子學習平台“eClass”證實遭受惡意網絡攻擊，為保障學校系統及資料安全，周二全日暫停了雲端服務，具體恢復時間將視乎處理進度及保安評估結果而定。鑑於部分私立學校亦可能正使用該平台，為保障校園資訊安全及維護師生個人資料，司警局發出緊急提示，建議本澳各校立即審視校內系統使用情況，如正使用“eClass”系統，應即時暫停使用，直至系統開發商全面修復並確認安全後方可重新啟用；同時校方應密切留意系統異常狀況，加強日常網絡安全防護。
+
+教青局表示，知悉事件後已即時向服務供應商了解最新情況，並採取相應措施，同時與本澳非高等教育學校保持溝通，提醒各校留意有否異常登入、存取或操作情況，妥善保存相關記錄。此外，建議正使用相關系統的學校啟動應變機制，包括需採取預防性措施，採用其他途徑與家長保持聯繫和處理校務工作。如校方發現網絡系統異常、懷疑遭到網絡攻擊或需要技術支援，請即致電司法警察局24小時報案熱線993，或網絡安全事故預警及應急中心熱線88006600，或教青局支援電話聯絡。
+
+教青局呼籲家長和學生亦需提高警覺，如收到可疑電郵、短訊或超連結，切勿隨意點擊或提供個人資料。
 
 
 ---
@@ -76,25 +90,25 @@
 
 *2026-12-16 10:11｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f9fe0e94136ea14627b26bf02f86b429.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff9fe0e94136ea14627b26bf02f86b429.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/2366a0d16f07f642c3c84b3bf260d135.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F2366a0d16f07f642c3c84b3bf260d135.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/52b023290d437b57c2edb98c193a9041.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F52b023290d437b57c2edb98c193a9041.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/538a529c7043a9d8a5ffe35d69e81d93.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F538a529c7043a9d8a5ffe35d69e81d93.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/8bba4d4ded7f3cc48f04ac37ac133809.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F8bba4d4ded7f3cc48f04ac37ac133809.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/685fd5811c48e14cd809bf36d6219a4c.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F685fd5811c48e14cd809bf36d6219a4c.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/d0754420bc82075424382de6948ca3fe.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd0754420bc82075424382de6948ca3fe.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/dbf6a8931239d3504efe6fd01bfa9b04.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fdbf6a8931239d3504efe6fd01bfa9b04.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/5d7fd7cd58453c67a8b6eaffffd500e5.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F5d7fd7cd58453c67a8b6eaffffd500e5.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/578d6413745f05fab6509087245d3329.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F578d6413745f05fab6509087245d3329.jpg&q=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/713a35e2509522cc9960e18c21f41471.jpg?w=800&ssl=1&quality=75"></div>
 
@@ -120,17 +134,15 @@
 
 
 ---
-### 【eClass受網攻】教青局建議學校採取預防性措施
+### 氣象局料周末起降溫 下周一低見9℃
 
-*2026-12-16 11:03｜澳廣視 TDM（澳門廣播電視）*
+*2026-12-16 12:29｜澳廣視 TDM（澳門廣播電視）*
 
-司法警察局昨晚發出緊急提示，指校園綜合管理與電子學習平台“eClass”證實遭受惡意網絡攻擊，教青局建議正使用相關系統的學校啟動應變機制。
+氣象局預料，受東北季風補充影響，周末起降溫，下周一氣溫預料低至攝氏9度。
 
-司法警察局表示，廣泛應用於中小學及幼稚園的校園綜合管理與電子學習平台“eClass”證實遭受惡意網絡攻擊，為保障學校系統及資料安全，周二全日暫停了雲端服務，具體恢復時間將視乎處理進度及保安評估結果而定。鑑於部分私立學校亦可能正使用該平台，為保障校園資訊安全及維護師生個人資料，司警局發出緊急提示，建議本澳各校立即審視校內系統使用情況，如正使用“eClass”系統，應即時暫停使用，直至系統開發商全面修復並確認安全後方可重新啟用；同時校方應密切留意系統異常狀況，加強日常網絡安全防護。
+氣象局氣象高級技術員冼桓明：“預料受東北季風補充影響，本澳未來兩日以多雲為主，及間中有雨，早晚天氣清涼。展望一道冷鋒將於周末抵達華南沿岸，屆時本澳雨勢較為頻密，氣溫將顯著下降，下周初受冬季季風影響，本澳天氣寒冷，風勢頗大及天色好轉。”
 
-教青局表示，知悉事件後已即時向服務供應商了解最新情況，並採取相應措施，同時與本澳非高等教育學校保持溝通，提醒各校留意有否異常登入、存取或操作情況，妥善保存相關記錄。此外，建議正使用相關系統的學校啟動應變機制，包括需採取預防性措施，採用其他途徑與家長保持聯繫和處理校務工作。如校方發現網絡系統異常、懷疑遭到網絡攻擊或需要技術支援，請即致電司法警察局24小時報案熱線993，或網絡安全事故預警及應急中心熱線88006600，或教青局支援電話聯絡。
-
-教青局呼籲家長和學生亦需提高警覺，如收到可疑電郵、短訊或超連結，切勿隨意點擊或提供個人資料。
+根據氣象局預測，星期日澳門回歸紀念日最低溫將降至攝氏10度，下周一進一步降至最低攝氏9度，22號冬至日回升至最低攝氏12度。
 
 
 ---
@@ -271,18 +283,6 @@ NBA常規賽，聖安東尼奧馬刺作客 4分險勝克里夫蘭騎士，贏 11
 (澳門電台消息) 公共建設局表示，根據工程承攬規則規定，當人工和材料的成本出現一定增幅，並符合承攬規則相關條款規定時，可提出價格修訂申請，當局將持續與相關部門保持溝通，合理且審慎研究評估油價和其他外部因素對工程項目成本及造價的影響，在後續招標文件中探討是否有優化相關條款的可行性。
 
 議員梁鴻細提出書面質詢建議推出激勵減免計劃穩定航運服務。民航局表示，機場專營公司今年(2026年) 8月已推出專項計劃，緩解燃油成本上漲帶來的經營壓力，協助在澳營運的航空公司降低營運開支。(蔡宛凌 李芬艷)
-
-
----
-### 氣象局料周末起降溫 下周一低見9℃
-
-*2026-12-16 12:29｜澳廣視 TDM（澳門廣播電視）*
-
-氣象局預料，受東北季風補充影響，周末起降溫，下周一氣溫預料低至攝氏9度。
-
-氣象局氣象高級技術員冼桓明：“預料受東北季風補充影響，本澳未來兩日以多雲為主，及間中有雨，早晚天氣清涼。展望一道冷鋒將於周末抵達華南沿岸，屆時本澳雨勢較為頻密，氣溫將顯著下降，下周初受冬季季風影響，本澳天氣寒冷，風勢頗大及天色好轉。”
-
-根據氣象局預測，星期日澳門回歸紀念日最低溫將降至攝氏10度，下周一進一步降至最低攝氏9度，22號冬至日回升至最低攝氏12度。
 
 
 ---
