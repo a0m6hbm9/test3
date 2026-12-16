@@ -1,8 +1,84 @@
+### 男子骑车百日抵达葡萄牙 望能为老挝儿童筹款
+
+*2026-12-16 13:10｜黄诗雨*
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/7af36d512b6227381810c4b2826a9cb85f135dc61418facc949f61de04ecf48c?w=800&ssl=1&quality=75" alt="黄焰（32岁）为帮助贫困儿童，从新加坡出发骑行前往葡萄牙，这段路程是经陆地能抵达的最远距离。 （受访者提供）"></div><p align="center"><em>黄焰（32岁）为帮助贫困儿童，从新加坡出发骑行前往葡萄牙，这段路程是经陆地能抵达的最远距离。 （受访者提供）</em></p>
+
+为排解工作倦怠并挑战自我，32岁的地理信息系统专员黄焰今年骑上电单车，从新加坡出发，历时100天抵达葡萄牙。
+
+他5月1日从新加坡出发，在不搭乘飞机、轮船或火车的情况下，仅靠陆路连续骑行2万7166公里，于8月9日新加坡国庆日当天抵达葡萄牙西海岸。之后，葡萄牙西海岸经“新加坡纪录大全”认证为从新加坡经陆地抵达的最远目的地。
+
+对黄焰而言，这趟旅程不仅是一场突破极限的自我探索，同时也承载着明确的公益使命。
+
+作为每天与地图打交道的专业人士，他说：“我很好奇，从新加坡开车能够到达的最远目的地是哪里？”
+
+通过这次旅途，他确认葡萄牙西海岸是从新加坡出发、纯陆路行驶所能抵达的最远终点。
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/90debe717a37af59b496e07e8aeae6fba2e3ce220bdafc491d6a997a63a3fd3c?w=800&ssl=1&quality=75" alt="当记忆褪色 她用“红登记”助失智长者回溯旧时光"></div><p align="center"><em>当记忆褪色 她用“红登记”助失智长者回溯旧时光</em></p>
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/6886ab375fa8ff4f5b5f9b6cc2618331a6627ed8b136497176e0e161daedcd49?w=800&ssl=1&quality=75" alt="长者教踢毽子玩五石子 重温童年也传承童趣"></div><p align="center"><em>长者教踢毽子玩五石子 重温童年也传承童趣</em></p>
+
+他原本计划与世界自然基金会（WWF）合作发起慈善筹款，但因启程在即而未能落实。
+
+目睹老挝当地的贫困现况后，黄焰决定将受助对象定为老挝及湄公河流域的弱势儿童，希望通过资助教育，协助孩子们走出农村、改善生活。
+
+他为此立下“每骑行一公里筹款一元”的承诺，目标为2万7166元。
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/73727e8f83d580860f1a0d26730a18f5bb220fa0700c4ee5a9126cacf107dd19?w=800&ssl=1&quality=75" alt="黄焰100天内共骑行2万7166公里，并把目标筹款金额定为2万7166元。（受访者提供）"></div><p align="center"><em>黄焰100天内共骑行2万7166公里，并把目标筹款金额定为2万7166元。（受访者提供）</em></p>
+
+黄焰受访时坦言，目前仅筹得近3000元：“尽管这只达到目标金额的大约10%，但我还是抱有希望，因为我做这一切是为了给老挝的孩子们筹款。”
+
+虽然沿途历经老挝恶劣路况及俄罗斯过境等考验，但相比旅途艰辛，黄焰更看重这100天所带来的内心蜕变。
+
+从昔日宅在家中的“城市男孩”转变为行者，他指出，由于全程未乘飞机，自己并未感受到文化冲击，反而在国家之间的过渡中，看见各地文化的细微差异，并深刻体会到人类对归属感与被倾听的渴望其实别无二致。
+
+经历了逆境后，黄焰看淡了日常焦虑，认为只要不危及生死，一切都能应对。
+
+谈及如何坚持完成百日长征，他分享道：“如果有人给你一座大山般的任务，就把它拆解开来，就像我把2万7000多公里拆成每天三四百公里。这依然很辛苦，但只要坚持不懈，100天后回头看，就能创造某种奇迹。”
+
+他透露，未来仍计划继续骑行世界，在力所能及的范围内为更多有需要的人提供帮助。
+
+標籤：街访街坊、电单车、筹款、贫困国家、慈善
+
+
+---
+### 黄循财总理在G20会见英德领导人
+
+*2026-12-16 12:52｜魏瑜嶙*
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c444fabf5f3bffe65ecebe33d98f6886406e514bc6aeaf0b0133d861f46b72f2?w=800&ssl=1&quality=75" alt="黄循财总理（左）与英国首相伯纳姆（右）在二十国集团领导人峰会举行第二天会面。黄总理强调，我国重视英国持续参与东南亚事务。 （数码发展及新闻部提供）"></div><p align="center"><em>黄循财总理（左）与英国首相伯纳姆（右）在二十国集团领导人峰会举行第二天会面。黄总理强调，我国重视英国持续参与东南亚事务。 （数码发展及新闻部提供）</em></p>
+
+我国与英国明年将分别担任亚细安和 二十国集团 轮值主席国。 黄循财 总理认为，两国可借此契机紧密合作，共同维护多边主义、支持开放且以规则为基础的国际贸易体系，携手应对共同的全球挑战。
+
+黄总理于美东时间星期二（12月15日），在二十国集团（G20）领导人峰会举行的第二天会见英国首相伯纳姆。两位领导人讨论如何进一步深化双边伙伴关系，以及就区域和国际局势交换意见。
+
+黄总理随后在社交媒体上贴文说：“新加坡和英国长期保持深厚友谊，双方以战略伙伴关系和数十年来建立的互信为基础，在贸易与投资、国防与安全，以及科技与创新等多个领域保持密切合作。”
+
+他强调，我国重视英国持续参与东南亚事务，包括成为亚细安的对话伙伴，以及通过五国联防安排与区域保持接触。他期待与伯纳姆进一步深化新英关系，也欢迎他早日到访新加坡。
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b738f05fda919006e65f8411901a40638791ab4a1a9c83c04df728cc3c5b2b91?w=800&ssl=1&quality=75" alt="德国总理默茨（右二）曾于今年10月访问新加坡，这是他与黄循财总理（左三）时隔约两个月后再次会面。（数码发展及新闻部提供）"></div><p align="center"><em>德国总理默茨（右二）曾于今年10月访问新加坡，这是他与黄循财总理（左三）时隔约两个月后再次会面。（数码发展及新闻部提供）</em></p>
+
+黄总理同日也与德国总理 默茨 会面。新德于2024年建立战略伙伴关系，今年10月默茨访新期间，双方为推动这一关系， 推出新的联合宣言及更新版联合工作计划 。
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/389036b5873c5dae928f804035d2379ce6de370e3f8b9f5b47aa13f2ab7a4dd1?w=800&ssl=1&quality=75" alt="黄循财总理美国G20发言：须加速用AI促增长 改善人民生活"></div><p align="center"><em>黄循财总理美国G20发言：须加速用AI促增长 改善人民生活</em></p>
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/1f90882ee0fb3ccdfd41f95601dd78a7b236e3c0cf0ab9f3b301c129c9677dfb?w=800&ssl=1&quality=75" alt="G20“全家福”暗藏玄机 “特朗普光环”辉映会场"></div><p align="center"><em>G20“全家福”暗藏玄机 “特朗普光环”辉映会场</em></p>
+
+谈到新德合作，黄总理指出，双方将按计划进一步深化防务、人工智能（AI）和新兴科技领域的合作。
+
+“作为开放且面向世界的经济体，两国在维持全球市场开放、强化供应链韧性，以及维护以规则为基础的国际秩序上利益一致。我期待能在双边层面，及通过欧盟与德国建立更紧密的关系。”
+
+在美国迈阿密的四天行程中，黄总理共会晤10国领导人，除伯纳姆和默茨外，还包括印度尼西亚总统 普拉博沃 、日本首相 高市早苗 、法国总统 马克龙 与波兰总统纳夫罗茨基等，同时会见欧盟委员会主席 冯德莱恩 和欧洲理事会主席科斯塔。
+
+標籤：黄循财、英国首相、德国、默茨、二十国集团（G20）峰会
+
+
+---
 ### 寄养父母可用HealthHub为代养子女处理医疗 明年加入学校家长联通平台
 
 *2026-12-16 11:06｜胡洁梅*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8db197c3e7d62bd63544d568b0412daa3bd7bc566e0d5986d08d6f6a744d8f87%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="之前，只有亲生父母可通过HealthHub获取子女的医疗相关信息。 （陈斌勤摄）"></div><p align="center"><em>之前，只有亲生父母可通过HealthHub获取子女的医疗相关信息。 （陈斌勤摄）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/8db197c3e7d62bd63544d568b0412daa3bd7bc566e0d5986d08d6f6a744d8f87?w=800&ssl=1&quality=75" alt="之前，只有亲生父母可通过HealthHub获取子女的医疗相关信息。 （陈斌勤摄）"></div><p align="center"><em>之前，只有亲生父母可通过HealthHub获取子女的医疗相关信息。 （陈斌勤摄）</em></p>
 
 寄养父母如今可在保健资讯网（HealthHub）应用加入代养子女的档案，料明年第一季起也可加入 教育部 属下的家长联通平台（Parents Gateway），更方便直接地处理代养子女的医疗健康事项与学校的学习及活动信息。
 
@@ -14,9 +90,9 @@
 
 社会及家庭发展部也透露，正在与教育部协作，把寄养家长纳入家长联通平台，让寄养父母能即时接收代养孩子学校发布的通知，或获取家长资源，并更便于对是否同意代养孩子参加学校活动表态。这项安排料可在明年第一季落实。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1f19ab88e1d12ceed38e2af992990d9fbd29a08711e2f33c2dc14a38ff0594f8&q=75" alt="寄养计划成立70周年 逾6500儿童受惠 当局盼更多家庭加入"></div><p align="center"><em>寄养计划成立70周年 逾6500儿童受惠 当局盼更多家庭加入</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/1f19ab88e1d12ceed38e2af992990d9fbd29a08711e2f33c2dc14a38ff0594f8?w=800&ssl=1&quality=75" alt="寄养计划成立70周年 逾6500儿童受惠 当局盼更多家庭加入"></div><p align="center"><em>寄养计划成立70周年 逾6500儿童受惠 当局盼更多家庭加入</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Feb585e806336aa607351f8fd5a04d0d7db7b2c7c95a9be7154254304a5079e6f&q=75" alt="拟给寄养父母更多权利 通过数码平台获寄养孩子信息"></div><p align="center"><em>拟给寄养父母更多权利 通过数码平台获寄养孩子信息</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/eb585e806336aa607351f8fd5a04d0d7db7b2c7c95a9be7154254304a5079e6f?w=800&ssl=1&quality=75" alt="拟给寄养父母更多权利 通过数码平台获寄养孩子信息"></div><p align="center"><em>拟给寄养父母更多权利 通过数码平台获寄养孩子信息</em></p>
 
 内政部兼社会及家庭发展部高级政务部长 吴培铭 ，今年4月在国会回复 官委议员梁国民博士和后港区议员陈立峰有关提问 时，已透露当局有意做出调整。
 
@@ -32,7 +108,7 @@
 
 *2026-12-16 10:30｜魏瑜嶙*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe849bb3f023989f7ef58e4958029f5000c8bcd81fcabb922ee1e9f9cc0f99f2b%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="黄循财总理（中）出席在美国迈阿密举行的二十国集团（G20）领导人峰会第二场全体会议，围绕能源与创新课题发言。右一为荷兰首相耶滕。 （数码发展及新闻部提供）"></div><p align="center"><em>黄循财总理（中）出席在美国迈阿密举行的二十国集团（G20）领导人峰会第二场全体会议，围绕能源与创新课题发言。右一为荷兰首相耶滕。 （数码发展及新闻部提供）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/e849bb3f023989f7ef58e4958029f5000c8bcd81fcabb922ee1e9f9cc0f99f2b?w=800&ssl=1&quality=75" alt="黄循财总理（中）出席在美国迈阿密举行的二十国集团（G20）领导人峰会第二场全体会议，围绕能源与创新课题发言。右一为荷兰首相耶滕。 （数码发展及新闻部提供）"></div><p align="center"><em>黄循财总理（中）出席在美国迈阿密举行的二十国集团（G20）领导人峰会第二场全体会议，围绕能源与创新课题发言。右一为荷兰首相耶滕。 （数码发展及新闻部提供）</em></p>
 
 尽管 人工智能 发展迅速，本地企业仍未充分利用这项科技来创造新商机和提高营收。 黄循财 总理强调，我国必须加速采用这项技术促进生产力与经济增长，进而改善人民生活。
 
@@ -44,9 +120,9 @@
 
 谈到企业，黄总理指出，企业若能运用AI推动业务转型，将可以释放更大的潜力。这不仅是为了削减成本、精简人力，更是为了扩大营收规模、开辟新业务，以及增加收入。这也是政府正大力推动的方向。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0ace9119a5b272af0e6490a2949a02195607b80b90339d9f4aa9093765ed2965&q=75" alt="G20峰会场边 黄循财总理与多名外国领导人展开双边会晤"></div><p align="center"><em>G20峰会场边 黄循财总理与多名外国领导人展开双边会晤</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/76c3731744d8dc77dd8580a804fc521564d284ce6fe3e042620bfdcd77b4fa27?w=800&ssl=1&quality=75" alt="黄循财总理在G20会见英德领导人"></div><p align="center"><em>黄循财总理在G20会见英德领导人</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F84fd285f3a5e2f953061747e097880b48c7c13c977ab5e431361ae69c59854ed&q=75" alt="黄循财总理：各国须除障碍勿筑新墙 精简程序降低不必要成本"></div><p align="center"><em>黄循财总理：各国须除障碍勿筑新墙 精简程序降低不必要成本</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/0ace9119a5b272af0e6490a2949a02195607b80b90339d9f4aa9093765ed2965?w=800&ssl=1&quality=75" alt="G20峰会场边 黄循财总理与多名外国领导人展开双边会晤"></div><p align="center"><em>G20峰会场边 黄循财总理与多名外国领导人展开双边会晤</em></p>
 
 人力部 今年4月公布的一项调查显示， 本地71.5％的企业仍未采用AI ；即使已采用AI的企业，也只有极少数把AI融入核心业务流程，多数还停留在策划或试行阶段。
 
@@ -72,7 +148,7 @@
 
 租车走私漏税烟和电子烟 21岁马国男子关卡被捕
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F53b0052d5dc284ebd107d43b43808a3e8912add2f39cc04555c495422615c7c1%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="当局发布的照片显示，红色汽车的后车厢有两个箱子和多条香烟，备用轮胎隔层则塞满五颜六色的电子烟及相关配件。起获的物品摆放出来时，六张长桌摆满上述物品。 （新加坡移民与关卡局脸书）"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/53b0052d5dc284ebd107d43b43808a3e8912add2f39cc04555c495422615c7c1?w=800&ssl=1&quality=75" alt="当局发布的照片显示，红色汽车的后车厢有两个箱子和多条香烟，备用轮胎隔层则塞满五颜六色的电子烟及相关配件。起获的物品摆放出来时，六张长桌摆满上述物品。 （新加坡移民与关卡局脸书）"></div>
 
 当局发布的照片显示，红色汽车的后车厢有两个箱子和多条香烟，备用轮胎隔层则塞满五颜六色的电子烟及相关配件。起获的物品摆放出来时，六张长桌摆满上述物品。 （新加坡移民与关卡局脸书）
 
@@ -88,11 +164,11 @@
 
 试图走私1407克海洛英入境 24岁马国男子大士关卡被捕
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcd96e8763a8534867313103009d276e715c7a83c07883c58a839ba29d93e2750&q=75" alt="试图走私1407克海洛英入境 24岁马国男子大士关卡被捕"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/cd96e8763a8534867313103009d276e715c7a83c07883c58a839ba29d93e2750?w=800&ssl=1&quality=75" alt="试图走私1407克海洛英入境 24岁马国男子大士关卡被捕"></div>
 
 包裹内软糖和电子烟弹疑含大麻 15岁和16岁外籍男学生被捕
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2b1e60800557568c06fcfbac7d4f76d5f29e24359620f23cc0a682f62c423ee8&q=75" alt="包裹内软糖和电子烟弹疑含大麻 15岁和16岁外籍男学生被捕"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/2b1e60800557568c06fcfbac7d4f76d5f29e24359620f23cc0a682f62c423ee8?w=800&ssl=1&quality=75" alt="包裹内软糖和电子烟弹疑含大麻 15岁和16岁外籍男学生被捕"></div>
 
 移民与关卡局强调，当局将继续履行边境把关职责，在便利贸易与人员通行的同时，确保新加坡边境安全。
 
@@ -108,7 +184,7 @@
 
 *2026-12-16 08:38｜何家炜*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5f93bc20be3f5e31983cae6cae3022c637c11abcbaaf8034c30ef0612fb0e837%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="施谨婉（34岁）上星期六（12月12日）在社媒发文分享受骗经历，对方言行举止都与亲人十分接近，让她掉以轻心。 （受访者提供）"></div><p align="center"><em>施谨婉（34岁）上星期六（12月12日）在社媒发文分享受骗经历，对方言行举止都与亲人十分接近，让她掉以轻心。 （受访者提供）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/5f93bc20be3f5e31983cae6cae3022c637c11abcbaaf8034c30ef0612fb0e837?w=800&ssl=1&quality=75" alt="施谨婉（34岁）上星期六（12月12日）在社媒发文分享受骗经历，对方言行举止都与亲人十分接近，让她掉以轻心。 （受访者提供）"></div><p align="center"><em>施谨婉（34岁）上星期六（12月12日）在社媒发文分享受骗经历，对方言行举止都与亲人十分接近，让她掉以轻心。 （受访者提供）</em></p>
 
 “你为什么怀疑我？”一句反问，加上一张儿子的表情包，让女子放下戒心，替“哥哥”垫付308元“圣诞惊喜”费用；所幸银行先后拦截，才未蒙受更大损失。
 
@@ -118,13 +194,13 @@
 
 “哥哥”随后发来一个马来西亚DuitNow付款二维码。见妹妹有所疑虑，对方解释这是商家的收款账户，还发来一张印有PayNow标志的截图，声称自己的账户暂时无法付款。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff611a44046c9eb940b781a30330eec32f501fa9a4e1f400986ba6c2924560e71&q=75" alt="施谨婉起初怀疑，但对方不但使用外甥表情包，还出示PayNow无法使用的截图，让她渐渐放下戒心。（受访者提供）"></div><p align="center"><em>施谨婉起初怀疑，但对方不但使用外甥表情包，还出示PayNow无法使用的截图，让她渐渐放下戒心。（受访者提供）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/f611a44046c9eb940b781a30330eec32f501fa9a4e1f400986ba6c2924560e71?w=800&ssl=1&quality=75" alt="施谨婉起初怀疑，但对方不但使用外甥表情包，还出示PayNow无法使用的截图，让她渐渐放下戒心。（受访者提供）"></div><p align="center"><em>施谨婉起初怀疑，但对方不但使用外甥表情包，还出示PayNow无法使用的截图，让她渐渐放下戒心。（受访者提供）</em></p>
 
 “你为什么怀疑我？”对方一句反问，让施谨婉感到内疚。对方甚至用上以她儿子照片制成的表情包，这正是哥哥平时最爱用的表情包。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe5243ccc101ce17637aacbe715ed3d083e858666d43a30f51aea17a8dce95937&q=75" alt="冒充中国官员骗局升级 诱骗弃永久居民身份提公积金 受害者被卷走41万元"></div><p align="center"><em>冒充中国官员骗局升级 诱骗弃永久居民身份提公积金 受害者被卷走41万元</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/e5243ccc101ce17637aacbe715ed3d083e858666d43a30f51aea17a8dce95937?w=800&ssl=1&quality=75" alt="冒充中国官员骗局升级 诱骗弃永久居民身份提公积金 受害者被卷走41万元"></div><p align="center"><em>冒充中国官员骗局升级 诱骗弃永久居民身份提公积金 受害者被卷走41万元</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcedf42e61f3f26af7ca665edec94f774c9e11ff63e8b748f123daa7e7e98e0a5&q=75" alt="WhatsApp防止诈骗新功能 系统识别可疑信息会暂停对话发警示"></div><p align="center"><em>WhatsApp防止诈骗新功能 系统识别可疑信息会暂停对话发警示</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/cedf42e61f3f26af7ca665edec94f774c9e11ff63e8b748f123daa7e7e98e0a5?w=800&ssl=1&quality=75" alt="WhatsApp防止诈骗新功能 系统识别可疑信息会暂停对话发警示"></div><p align="center"><em>WhatsApp防止诈骗新功能 系统识别可疑信息会暂停对话发警示</em></p>
 
 施谨婉说：“骗子知道如何让我产生内疚感，说的话完全就是我哥哥平时会说的。”虽然对方有些措辞不太像哥哥，但她以为只是打错字，加上当时带着孩子旅游，注意力有所分散，没有进一步查证。
 
@@ -132,11 +208,11 @@
 
 仍蒙在鼓里的她甚至打趣地告诉“哥哥”：“可能银行以为我被骗了。”她随后改用储蓄银行户头两次尝试转账，但都未成功。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F124aca5247d8aa51be2ee2c3a973f8511acd8447367617c7058e8db20d0b615b&q=75" alt="转账遭银行制止后，施谨婉依旧对“哥哥”深信不疑，还开玩笑说银行觉得自己被诈骗了。（受访者提供）"></div><p align="center"><em>转账遭银行制止后，施谨婉依旧对“哥哥”深信不疑，还开玩笑说银行觉得自己被诈骗了。（受访者提供）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/124aca5247d8aa51be2ee2c3a973f8511acd8447367617c7058e8db20d0b615b?w=800&ssl=1&quality=75" alt="转账遭银行制止后，施谨婉依旧对“哥哥”深信不疑，还开玩笑说银行觉得自己被诈骗了。（受访者提供）"></div><p align="center"><em>转账遭银行制止后，施谨婉依旧对“哥哥”深信不疑，还开玩笑说银行觉得自己被诈骗了。（受访者提供）</em></p>
 
 当天晚上，华侨银行发电邮通知施谨婉，她的银行账户已被暂停使用。她随即向“哥哥”抱怨，岂料这回收到的却是哥哥本人一头雾水的回复：“转什么账？”直到哥哥打电话给她，她才惊觉自己竟与骗子聊了大半天。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F73d81ac211af8c2b249ba312067ebba4305c8e99999411bbd6f60552bfa43666&q=75" alt="直到哥哥询问自己关于转账的事情，施谨婉才意识到自己被骗。（受访者提供）"></div><p align="center"><em>直到哥哥询问自己关于转账的事情，施谨婉才意识到自己被骗。（受访者提供）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/73d81ac211af8c2b249ba312067ebba4305c8e99999411bbd6f60552bfa43666?w=800&ssl=1&quality=75" alt="直到哥哥询问自己关于转账的事情，施谨婉才意识到自己被骗。（受访者提供）"></div><p align="center"><em>直到哥哥询问自己关于转账的事情，施谨婉才意识到自己被骗。（受访者提供）</em></p>
 
 更令她不解的是，哥哥事发当天一直能正常使用WhatsApp，却对这段对话毫不知情。从哥哥手机里的聊天记录来看，兄妹俩最后一次联系还是在事发前一天。哥哥事后也没有发现任何关联设备，至今仍不清楚账号如何遭人入侵。
 
@@ -150,7 +226,7 @@
 
 *2026-12-15 23:35｜何家炜*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F55f72ffcc2f9563217f04e56ae3c227c42e77842b9e43ea829b72869e76e2d91%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="初步调查显示，男子早前曾从一名投资诈骗案受害者手中收取两根价值约3万1640元的金条，过后转交给诈骗团伙中身份不明的成员。 （档案照片）"></div><p align="center"><em>初步调查显示，男子早前曾从一名投资诈骗案受害者手中收取两根价值约3万1640元的金条，过后转交给诈骗团伙中身份不明的成员。 （档案照片）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/55f72ffcc2f9563217f04e56ae3c227c42e77842b9e43ea829b72869e76e2d91?w=800&ssl=1&quality=75" alt="初步调查显示，男子早前曾从一名投资诈骗案受害者手中收取两根价值约3万1640元的金条，过后转交给诈骗团伙中身份不明的成员。 （档案照片）"></div><p align="center"><em>初步调查显示，男子早前曾从一名投资诈骗案受害者手中收取两根价值约3万1640元的金条，过后转交给诈骗团伙中身份不明的成员。 （档案照片）</em></p>
 
 酒店住客形迹可疑，职员报警求助，警方一查男子手机，竟意外揭发一起涉及金条的投资诈骗案。这名37岁男子涉嫌充当诈骗团伙的跑腿，从受害者手中收取价值超过3万元的金条。他将于星期三（16日）被控上法庭。
 
@@ -164,7 +240,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe5243ccc101ce17637aacbe715ed3d083e858666d43a30f51aea17a8dce95937&q=75" alt="冒充中国官员骗局升级 诱骗弃永久居民身份提公积金 受害者被卷走41万元"></div><p align="center"><em>冒充中国官员骗局升级 诱骗弃永久居民身份提公积金 受害者被卷走41万元</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2daaa231b3e24c968911769f96cd3bb0426dee14ac338bb340e906bb2ccff2eb&q=75" alt="今年至今逾千起假冒政府官员骗局 聘钱骡收财物涉款至少8000万元"></div><p align="center"><em>今年至今逾千起假冒政府官员骗局 聘钱骡收财物涉款至少8000万元</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/2daaa231b3e24c968911769f96cd3bb0426dee14ac338bb340e906bb2ccff2eb?w=800&ssl=1&quality=75" alt="今年至今逾千起假冒政府官员骗局 聘钱骡收财物涉款至少8000万元"></div><p align="center"><em>今年至今逾千起假冒政府官员骗局 聘钱骡收财物涉款至少8000万元</em></p>
 
 警方强调，当局严正看待任何涉及诈骗活动的行为，违法者将受到法律制裁。
 
@@ -182,7 +258,7 @@
 
 *2026-12-15 23:22｜魏瑜嶙*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2734916be5481114850a51a95194db4ce174f4275bf2566a86c8aca4486e3042%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="黄循财总理（右二）出席在美国迈阿密举行的二十国集团领导人峰会。他在峰会期间会见了荷兰首相耶滕（右一），两位领导人随后发表了联合声明，同意加深在多个领域的合作。左二为芬兰总统斯图布。 （林明顺摄）"></div><p align="center"><em>黄循财总理（右二）出席在美国迈阿密举行的二十国集团领导人峰会。他在峰会期间会见了荷兰首相耶滕（右一），两位领导人随后发表了联合声明，同意加深在多个领域的合作。左二为芬兰总统斯图布。 （林明顺摄）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/2734916be5481114850a51a95194db4ce174f4275bf2566a86c8aca4486e3042?w=800&ssl=1&quality=75" alt="黄循财总理（右二）出席在美国迈阿密举行的二十国集团领导人峰会。他在峰会期间会见了荷兰首相耶滕（右一），两位领导人随后发表了联合声明，同意加深在多个领域的合作。左二为芬兰总统斯图布。 （林明顺摄）"></div><p align="center"><em>黄循财总理（右二）出席在美国迈阿密举行的二十国集团领导人峰会。他在峰会期间会见了荷兰首相耶滕（右一），两位领导人随后发表了联合声明，同意加深在多个领域的合作。左二为芬兰总统斯图布。 （林明顺摄）</em></p>
 
 新加坡与荷兰将持续深化在 半导体 及其他高科技产业的合作，范围涵盖 人工智能 、量子科技和农业食品创新等领域。
 
@@ -194,9 +270,9 @@
 
 新荷两国去年庆祝建交60周年时，宣布成立半导体双边工作组。我国是全球半导体枢纽，生产约全球一成的晶片和两成的半导体制造设备；荷兰则是高端晶片制造设备的重要供应国。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0ace9119a5b272af0e6490a2949a02195607b80b90339d9f4aa9093765ed2965&q=75" alt="G20峰会场边 黄循财总理与多名外国领导人展开双边会晤"></div><p align="center"><em>G20峰会场边 黄循财总理与多名外国领导人展开双边会晤</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/0ace9119a5b272af0e6490a2949a02195607b80b90339d9f4aa9093765ed2965?w=800&ssl=1&quality=75" alt="G20峰会场边 黄循财总理与多名外国领导人展开双边会晤"></div><p align="center"><em>G20峰会场边 黄循财总理与多名外国领导人展开双边会晤</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd1bfea7ec99ff7ce38b2f6a7561a17e135948f7231ab32856198a1f18bd0abb3&q=75" alt="特朗普：我拼命工作只赚一点钱 发明晶片却可赚数十亿"></div><p align="center"><em>特朗普：我拼命工作只赚一点钱 发明晶片却可赚数十亿</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/d1bfea7ec99ff7ce38b2f6a7561a17e135948f7231ab32856198a1f18bd0abb3?w=800&ssl=1&quality=75" alt="特朗普：我拼命工作只赚一点钱 发明晶片却可赚数十亿"></div><p align="center"><em>特朗普：我拼命工作只赚一点钱 发明晶片却可赚数十亿</em></p>
 
 根据声明，两国将通过这个工作组进一步深化半导体产业合作。在农业食品创新方面，双方则会携手推进种子研发和高科技农业。
 
@@ -220,7 +296,7 @@
 
 *2026-12-15 22:24｜李庚洧*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F582b0c3adce0291c8709da411a389a8877d2928c9fd4ba85888dac646069eea0%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="170名来自不同种族、信仰和背景的义工，星期二在裕廊贲耐弯一带的工厂集合，为4000名加沙平民和家庭打包2000张御寒毛毯和2000个可折叠储水罐。 （陈斌勤摄）"></div><p align="center"><em>170名来自不同种族、信仰和背景的义工，星期二在裕廊贲耐弯一带的工厂集合，为4000名加沙平民和家庭打包2000张御寒毛毯和2000个可折叠储水罐。 （陈斌勤摄）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/582b0c3adce0291c8709da411a389a8877d2928c9fd4ba85888dac646069eea0?w=800&ssl=1&quality=75" alt="170名来自不同种族、信仰和背景的义工，星期二在裕廊贲耐弯一带的工厂集合，为4000名加沙平民和家庭打包2000张御寒毛毯和2000个可折叠储水罐。 （陈斌勤摄）"></div><p align="center"><em>170名来自不同种族、信仰和背景的义工，星期二在裕廊贲耐弯一带的工厂集合，为4000名加沙平民和家庭打包2000张御寒毛毯和2000个可折叠储水罐。 （陈斌勤摄）</em></p>
 
 “新加坡人道援助行动”协调网络将拨款逾20万元，在新加坡和埃及采购过冬物资，帮助 加沙 居民抵御寒冬。
 
@@ -232,15 +308,15 @@
 
 这是“新加坡人道援助行动”（SG for Humanity）协调网络11月初成立以来，首次举办救援物资打包活动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F684d1cf5d31a4795284961a3f48ac30e854afbcf41220c399c6a3153ccdd94a1&q=70" alt="加沙暴雨强风致四人死亡 逾12万顶帐篷被淹或受损"></div><p align="center"><em>加沙暴雨强风致四人死亡 逾12万顶帐篷被淹或受损</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/684d1cf5d31a4795284961a3f48ac30e854afbcf41220c399c6a3153ccdd94a1?w=800&ssl=1&quality=70" alt="加沙暴雨强风致四人死亡 逾12万顶帐篷被淹或受损"></div><p align="center"><em>加沙暴雨强风致四人死亡 逾12万顶帐篷被淹或受损</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0dc3c18acc049ca3069ce9feb68ec4aef0d3c952b55906144a5d578483a65dc2&q=75" alt="我国招募百名义工打包救援物资 助加沙民众度寒冬"></div><p align="center"><em>我国招募百名义工打包救援物资 助加沙民众度寒冬</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/0dc3c18acc049ca3069ce9feb68ec4aef0d3c952b55906144a5d578483a65dc2?w=800&ssl=1&quality=75" alt="我国招募百名义工打包救援物资 助加沙民众度寒冬"></div><p align="center"><em>我国招募百名义工打包救援物资 助加沙民众度寒冬</em></p>
 
 协调网络集合政府、援助组织与社会各界的力量，为加沙民众提供援助，希望更有效地将救援物资送到难民手里。这个网络首轮的四个合作伙伴是：新加坡仁心组织（Humanity Matters）、慈援（Mercy Relief）、全福基金会（Rahmatan Lil Alamin Foundation），以及新加坡红十字会。
 
 扎吉哈在物资打包活动上致辞时指出，他上个月访问埃及时，见到许多人道救援人员，把政治考量放在一边，一心帮助有需要的人。他从本地义工身上也看到了同样的热忱，并感谢他们为加沙平民带来希望。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F752a559075e40a3c32482f484431f93ad548419ff63dde7972be57e139662b88&q=75" alt="主管回教事务代部长兼国防部高级政务部长扎吉哈（左），与援助组织“慈援”董事会成员、惹兰勿刹集选区议员文礼佳（右）一起打包御寒毛毯。这些毛毯可充当睡袋，质地轻便，裹在身上也能走动。（陈斌勤摄）"></div><p align="center"><em>主管回教事务代部长兼国防部高级政务部长扎吉哈（左），与援助组织“慈援”董事会成员、惹兰勿刹集选区议员文礼佳（右）一起打包御寒毛毯。这些毛毯可充当睡袋，质地轻便，裹在身上也能走动。（陈斌勤摄）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/752a559075e40a3c32482f484431f93ad548419ff63dde7972be57e139662b88?w=800&ssl=1&quality=75" alt="主管回教事务代部长兼国防部高级政务部长扎吉哈（左），与援助组织“慈援”董事会成员、惹兰勿刹集选区议员文礼佳（右）一起打包御寒毛毯。这些毛毯可充当睡袋，质地轻便，裹在身上也能走动。（陈斌勤摄）"></div><p align="center"><em>主管回教事务代部长兼国防部高级政务部长扎吉哈（左），与援助组织“慈援”董事会成员、惹兰勿刹集选区议员文礼佳（右）一起打包御寒毛毯。这些毛毯可充当睡袋，质地轻便，裹在身上也能走动。（陈斌勤摄）</em></p>
 
 周凯年接受媒体采访时指出，向加沙运送人道援助物资仍面临挑战，政府将继续与海外伙伴密切合作，确保物资送到有需要的人手中。下一阶段的援助正在筹划中，包括在斋戒月期间提供热餐。
 
@@ -268,7 +344,7 @@
 
 颜金勇赴泰 出席已故王太后诗丽吉皇家火葬仪式
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa9aa755ae57a2ef8d7360d57907616395293316235c6081c04504120aa93b654%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="诗丽吉是泰国已故国王蒲眉蓬的王后，也是泰王哇集拉隆功的母亲。她去年10月24日病逝，享年93岁。 （法新社）"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/a9aa755ae57a2ef8d7360d57907616395293316235c6081c04504120aa93b654?w=800&ssl=1&quality=75" alt="诗丽吉是泰国已故国王蒲眉蓬的王后，也是泰王哇集拉隆功的母亲。她去年10月24日病逝，享年93岁。 （法新社）"></div>
 
 诗丽吉是泰国已故国王蒲眉蓬的王后，也是泰王哇集拉隆功的母亲。她去年10月24日病逝，享年93岁。 （法新社）
 
@@ -280,11 +356,11 @@
 
 新泰非正式峰会推进多领域合作 同意携手为亚细安制定多年期议程
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0d4a4ad79671da6d7d3d2248c72b8e56603b238164c461853be5a27ed45625ad&q=75" alt="新泰非正式峰会推进多领域合作 同意携手为亚细安制定多年期议程"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/0d4a4ad79671da6d7d3d2248c72b8e56603b238164c461853be5a27ed45625ad?w=800&ssl=1&quality=75" alt="新泰非正式峰会推进多领域合作 同意携手为亚细安制定多年期议程"></div>
 
 王太后诗丽吉——泰国人民的母亲 全球最美的王后
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd5d083bb5041bf5e60203f4ee149a28210fdc936e34ca94888bb69e6aa372d14&q=75" alt="王太后诗丽吉——泰国人民的母亲 全球最美的王后"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/d5d083bb5041bf5e60203f4ee149a28210fdc936e34ca94888bb69e6aa372d14?w=800&ssl=1&quality=75" alt="王太后诗丽吉——泰国人民的母亲 全球最美的王后"></div>
 
 【红蚂蚁】5分钱硬币面值虽小 去留考量却“大过牛车轮”
 
@@ -294,101 +370,59 @@
 
 
 ---
-### 【红蚂蚁】5分钱硬币面值虽小 去留考量却“大过牛车轮”
+### 蒋万安：两岸飞机船舰对峙越少 和平对话越多
 
-*2026-12-15 20:29｜许耀泉*
+*2026-12-16 13:39｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8905ca981ed0694bc3f2dc3f0fb0d6458af168f8bd557fc24acb2d305e20eac2%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="1分钱硬币已经停止发行，5分钱硬币是否会步其后尘，恐怕只是时间和使用习惯的问题。但一枚硬币的去留，不只是发行成本或购买力的计算，还牵涉消费者利益、商家的经营成本，以及整个社会的支付习惯。 （档案照片）"></div><p align="center"><em>1分钱硬币已经停止发行，5分钱硬币是否会步其后尘，恐怕只是时间和使用习惯的问题。但一枚硬币的去留，不只是发行成本或购买力的计算，还牵涉消费者利益、商家的经营成本，以及整个社会的支付习惯。 （档案照片）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c7a88f5db170bd0857f3776554f93ae4f6e54991f882b2f83aad894da90226c4?w=800&ssl=1&quality=75" alt="台北上海双城论坛星期三（12月16日）上午登场，台北市长蒋万安称，两岸飞机船舰的呼啸与对峙越少，双城和平对话的共好与美好就会越多。 （彭博社）"></div><p align="center"><em>台北上海双城论坛星期三（12月16日）上午登场，台北市长蒋万安称，两岸飞机船舰的呼啸与对峙越少，双城和平对话的共好与美好就会越多。 （彭博社）</em></p>
 
-小时候偶尔听到长辈说“5分钱大过牛车轮”，总被其中的反差逗笑。
+台北上海双城论坛星期三（12月16日）登场，台北市长蒋万安形容，双城论坛是在波谲云诡的两岸关系中，可以稳健前行的一叶扁舟，并称两岸飞机船舰的呼啸与对峙越少，双城和平对话的共好与美好就会越多。
 
-在祖父母的年代，两三分钱就能买到一些东西，5分钱自然有分量；时至今日，5分钱可以买到什么，实在不好说。
+双城论坛星期三上午登场。据台北市政府官网发出的新闻稿，蒋万安在论坛上致词时说，首先要感谢上海与台北两座城市，能够捐弃许多横梗于两岸之间的障碍，以城市治理为优先，以市民福祉为核心，继续维持双城论坛的赓续，17年不变。
 
-因此，5分钱硬币是否还有存在的必要，最近在报章上引起一番讨论。
+蒋万安接着说：“这份绝对不会在两岸交流当中缺席的坚持与友谊，我真的非常感谢。”
 
-《海峡时报》 12月4日刊登一封读者来函，建议当局考虑让5分钱硬币退出流通。读者认为，几十年来通货膨胀已经大幅削弱5分钱的购买力，加上不少商家早已不接受这种硬币，继续发行的意义不大，即使取消后需要把价格四舍五入至最接近的1角钱，对消费者的影响应该也有限。
+台湾“九合一”地方选举上个月底落幕，蒋万安成功连任台北市长。他在致词时特别提到，自己能够赢得选举，关键在于过去四年的市政成绩获得大多数选民认可，其中也包括双城论坛取得的具体成果。
 
-不过， 新加坡金融管理局 在12月10日刊登的 回复 中，提出另一个值得留意的考量：5分钱硬币的使用率虽已下降，但仍有实际用途。例如，超市部分商品仍以5分钱为单位定价，商家也可能收取5分或1角钱的购物袋费用。如果取消5分钱硬币，商家可能需要调整价格，四舍五入后反而增加消费者的开销。
+蒋万安称，无论未来四年的环境如何，双城论坛基本上将持续举行。他说：“这不仅是台北市民主流的认可，也是在波涛诡谲的两岸关系里，可以稳健前行的一叶扁舟。我们珍惜这份机缘，也会呵护这个机会。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0671d33f75b61ec0fe13ca9f588996bc9ee5ef948cc473ececd721792987ee20&q=75" alt="5分硬币不会退出流通 金管局过去五年已不铸新钱"></div><p align="center"><em>5分硬币不会退出流通 金管局过去五年已不铸新钱</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/ec363f472de9bf85d806b8638af077a599082b8b51f69bc55a86ad5f34f46de3?w=800&ssl=1&quality=75" alt="双城论坛前夕 蒋万安称“双城好、两岸好” 卢山强调“两岸一家亲”"></div><p align="center"><em>双城论坛前夕 蒋万安称“双城好、两岸好” 卢山强调“两岸一家亲”</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F84353ef176ec58624af6bb11b9377dcaf0448418e4c16d2dd696a6247c0fe94b&q=75" alt="交流站：5分钱硬币仍有用途"></div><p align="center"><em>交流站：5分钱硬币仍有用途</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/f6bc00aed915e023724d00d29ada328c2e73aa249d79e403997ace86417d4878?w=800&ssl=1&quality=75" alt="据报陶晶莹将主持双城论坛 开艺人主持先例"></div><p align="center"><em>据报陶晶莹将主持双城论坛 开艺人主持先例</em></p>
 
-一枚小小的硬币，去留之间竟然还得考虑四舍五入，乍听之下或许有些小题大做，但仔细想想，倒也不无道理。
+蒋万安也期盼两岸能够珍惜台北与上海共同搭建的双城论坛。他说，双城论坛不唱高调、异中求同，从城市治理的角度出发，尊重专业、以人为本，从市民的衣食住行、教育娱乐到城市的长远规划，都是施政的重点。
 
-早在2002年，当局便停止发行1分钱硬币。当年的货币局在文告中指出，做出决定前，曾咨询新加坡零售商协会和消费者协会并获得其支持。当时的候任消协主席杨木光甚至呼吁零售业者四舍五入，以造福消费者。
+蒋万安还说，对话才能促进共好，和平才能追求美好。“在当下，两岸飞机船舰的呼啸与对峙越少，双城和平对话的共好与美好就会越多。”
 
-同样是取消小面额硬币，为什么24年后，四舍五入却成了金管局不愿轻易取消5分钱硬币的理由？
+台北与上海自2010年起每年轮流举办双城论坛，这是目前两岸层级最高的官方交流平台。上海此次派出百人代表团赴台，包括上海副市长卢山，但上海市台办主任及副主任的赴台申请都未获得台湾方面批准，这是双城论坛历来首次没有上海市台办领导层参与。
 
-两次情况其实有所不同。货币局当年在文告中指出，1分钱硬币已经不再广泛使用，虽然每年发行超过5000万枚1分钱硬币，但只有约300万枚退回给货币局。
-
-至于5分钱硬币，当局今年2月书面答复国会议员询问时透露， 过去五年没有铸造新的5分钱硬币 ，但超市和快餐店等业者的部分标价仍带有5分钱，一些店家也可能把塑料袋的价格定在5分钱或1角钱，因此5分钱硬币在市面上仍有需求。
-
-当然，即使取消5分钱硬币，也不代表四舍五入一定会让消费者吃亏。
-
-如果将来真的取消这种面值，商家可以考虑在整笔账单结算时，才把现金付款金额调整至最接近的十分位，而不是逐件商品分别调整。只要规则一致，未必会让消费者长期蒙受损失。
-
-不过，问题在于，四舍五入的规则由谁制定？商家是否必须遵守统一标准？如果不同商家各行其是，消费者又该如何判断自己有没有多付钱？
-
-除了四舍五入，5分钱硬币的实用性也必须纳入考量。
-
-随着电子支付越来越普及，5分钱硬币的必要性或许会进一步降低，但并非所有人都习惯无现金交易。对仍然依赖现金的年长者和部分小商家来说，5分钱仍然是日常交易的一部分。货币制度在追求效率之余，也不能忽略这些使用者的需要。
-
-然而，5分钱硬币购买力有限，放在钱包里说不定还有人嫌它占空间。
-
-更何况，根据《货币法令》，商家只要在交易前以书面通知顾客，例如在店里显眼处张贴告示，就可以拒绝接受某些面值的硬币或钞票，包括5分钱硬币。
-
-部分原因是，处理这些硬币对商家来说可能得不偿失。
-
-以邮政储蓄银行（POSB）的柜台存款收费为例，每100枚硬币或不足100枚，手续费为1元8角。若通过柜台存入200枚5分钱硬币，便得支付3元6角手续费，这意味着总值10元的存款会立即“缩水”，只剩下6元4角。
-
-虽然银行设有免费的硬币存款机，但仍须花时间清点、整理和运送硬币，不是每个小商家都有这样的条件。
-
-认清其购买力低，又不受商家青睐，便不难理解一些人为什么觉得5分钱硬币应该走入历史。
-
-1分钱硬币已经停止发行，5分钱硬币是否会步其后尘，恐怕只是时间和使用习惯的问题。但一枚硬币的去留，不只是发行成本或购买力的计算，还牵涉消费者利益、商家的经营成本，以及整个社会的支付习惯，说背后的考量“大过牛车轮”，或许也不为过。
-
-標籤：民生民声、红蚂蚁、电子支付、新加坡金融管理局、货币
+標籤：蒋万安、双城论坛
 
 
 ---
-### 减低碳足迹 跨岛线地铁站采用低碳混凝土和低碳钢建造
+### 张国清：要更好统筹发展和安全 强化金融监管和风险防控
 
-*2026-12-15 18:43｜李静仪*
+*2026-12-16 13:30｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6f81d389e2ac83c658ed4e4410fb244b2026c7f006d710ea24c3eaeff339005a%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="除了采用低碳混凝土，跨岛线第二阶段起兴建的地铁站也采用低碳钢，预计将把碳排放强度进一步削减多达40%。 （叶振忠摄）"></div><p align="center"><em>除了采用低碳混凝土，跨岛线第二阶段起兴建的地铁站也采用低碳钢，预计将把碳排放强度进一步削减多达40%。 （叶振忠摄）</em></p>
+中共上海市委书记张国清在调研时说，要更好统筹发展和安全，强化金融监管和风险防控，并在确保金融安全前提下，落实好改革开放和制度创新各项任务举措。
 
-陆路交通管理局 将在基础设施项目和维修工程中，采用更多低碳和再循环材料，以减少对环境的影响。
+据“上海发布”微信公众号消息，张国清星期二（12月15日）继续调研“五个中心”建设。他说，要把加快建设“五个中心”作为主攻方向，充分发挥全面从严治党的根本保障作用，扎实抓好各项战略举措和重大任务的落地落实，进一步强化全球资源配置功能、科技创新策源功能、高端产业引领功能、开放枢纽门户功能，推动“五个中心”建设不断提升能级、取得更大进展。
 
-以 跨岛线 （Cross Island Line）为例，第一阶段地铁站采用低碳混凝土兴建，碳排放强度平均减少20%；从第二阶段起建造的地铁站也同时采用低碳钢，预计碳强度可进一步削减多达40%。
+张国清当天上午先后到重要金融基础设施和金融业发展集聚区调研。他称，要牢牢把握增强竞争力和影响力要求，加强现代金融机构和金融基础设施建设，在确保金融安全前提下落实好改革开放和制度创新各项任务举措，加快建设人民币资产全球配置中心和风险管理中心，提升跨境贸易投资便利化水平。
 
-陆交局主席彭建强在本月初出炉的陆交局可持续发展报告中，透露上述数据。
+张国清要求，要加强“五个中心”建设协同联动，扎实做好科技金融、绿色金融、普惠金融、养老金融、数字金融“五篇大文章”，更好服务实体经济和科技创新。
 
-这份报告的内容涵盖了2025财政年（2025年4月1日至2026年3月31日），陆交局在公共交通、德士和私召车点对点行业、公路与电动车基础设施、活跃通勤等方面已落实的可持续措施和未来规划项目。
+张国清也提到，要更好统筹发展和安全，强化金融监管和风险防控。要以提高国际化为突破口，提升金融机构全球竞争力。要把加强党的领导贯穿于“五个中心”建设的全过程和各方面，以党建引领经济高质量发展，把党的政治优势、组织优势转化为发展优势、治理效能。
 
-陆路交通是我国第三大碳排放来源，仅次于能源和工业领域，排放量在2016年的峰值为852万公吨二氧化碳当量，2024年底降至670万公吨二氧化碳当量，与2023年持平；2022年则为720万公吨。我国的目标是到2040年，将排放量减至2016年峰值的一半以上。
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/0424b405f040cb30ff667a4f48326c3e238f250d9d0ecd766670c7411a3ea1b9?w=800&ssl=1&quality=75" alt="杨丹旭：张国清空降上海滩的“救火”任务"></div><p align="center"><em>杨丹旭：张国清空降上海滩的“救火”任务</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F57a31b444397ee96c63dac3ded8712f24583976606889b61db3978e15fe34957&q=75" alt="新加坡替代能源潜能有多大？有何局限？一文看懂替代能源选项"></div><p align="center"><em>新加坡替代能源潜能有多大？有何局限？一文看懂替代能源选项</em></p>
+当天下午，张国清也先后到上海亿通国际股份有限公司、大宗商品可信贸易综合服务管理平台，了解国际贸易“单一窗口”、跨境电子商务公共服务平台和大宗贸易供应链产业体系建设等情况。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F80606de8c9655ac471d1b3e1ada1638c661d4018912357baea870bc58c99b44d&q=75" alt="全政府太阳能聚合框架推出 历史建筑屋顶也可装太阳能板"></div><p align="center"><em>全政府太阳能聚合框架推出 历史建筑屋顶也可装太阳能板</em></p>
+张国清说，要聚焦国际贸易中心提质升级目标，持续强化贸易枢纽功能，深入实施自贸试验区提升战略，建好用好高能级开放平台。要积极引育高品质贸易主体，在发展服务贸易、数字贸易、离岸贸易、绿色贸易上下更大功夫，推动跨境电商高质量发展。
 
-随着公共交通网络持续扩大，公交系统及道路基础设施的占比在2024年的排放中，从前一年的17.5%增至18%。不过报告指出，整体陆路交通碳排放继续呈下降趋势。随着公交更加便捷、清洁能源车辆日益普及，加上出行模式和需求改变，越来越多乘客选择乘坐公交而非私家车。
+张国清也在调研期间说，要按照中央经济工作会议部署，把思想和干劲聚焦到高质量发展上来，更好为全国挑大梁、作贡献。
 
-包括私家车、轻型货车、电单车、德士和私召车在内的轻型车辆碳排放占比，从2023年的48.2%下降至47.5%；重型车辆则略增至34.5%。
-
-根据报告，除了基建，陆交局也通过系统更新和翻新，提高现有地铁线的能源效率；例如南北与东西线的列车信号提升工程，就通过优化列车的加速、滑行和刹车，使2025年的牵引能耗降低约10%。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Feb5fb710dfa0ff641a2bf20edc542722d7f19789216f66ec92fa0223249b2a8a&q=75" alt="安行街道的平均车速下降多达25%；95%的受访者反映步行体验改善，超过八成的人表示会多走路。（档案照片）"></div><p align="center"><em>安行街道的平均车速下降多达25%；95%的受访者反映步行体验改善，超过八成的人表示会多走路。（档案照片）</em></p>
-
-此外，陆交局在2025年4月至今年7月间，在武吉班让、白桥（Pek Kio）、三巴旺、中峇鲁—合乐完成了四个新的“安行街道”（Friendly Streets），使全岛的安行街道增至九个，居民在邻里出行更安全。
-
-这些安行街道的平均车速下降多达25%；95%的受访者反映步行体验改善，超过八成的人表示会多走路。
-
-当局也增建10公里的有盖走道，并扩大脚踏车道网络超过50公里；到2030年，全岛的有盖走道将增至350公里，脚踏车道则延长至1300公里。这些措施将让人们可更安全地在街道上骑行和步行。
-
-向清洁能源车辆转型的步伐也加快，在今年7月，电动车占了新车注册量的65%，全岛共有约3万3700个充电点；电动巴士车队也增至480辆，到明年底多660辆电动巴士也会陆续运抵。
-
-標籤：陆路交通管理局、可持续发展、碳排放、能源
+標籤：上海
 
 
 ---
@@ -428,7 +462,7 @@
 
 “70后”中共吉林省委常委、统战部部长邱江星期三（12月16日）被官宣任上落马。
 
-中共中纪委星期三通报称，邱江涉嫌严重违纪违法，目前正接受纪律审查和监察调查，由此成为今年第65名落马的中管干部。
+中纪委星期三通报称，邱江涉嫌严重违纪违法，目前正接受纪律审查和监察调查，由此成为今年第65名落马的中管干部。
 
 公开资料显示，邱江今年54岁，是一名仡佬族干部，来自贵州务川，硕士研究生学历。他早年曾在云南工作近30年，从省交通厅组织人事处干事做起，后曾在省航务管理局（澜沧江海事局）、云南中部的楚雄州、省公路开发投资公司、省交通投资建设集团、省交通运输厅等任职。
 
@@ -437,6 +471,8 @@
 邱江2022年出任中共云南省委秘书长，2025年7月仕途首次离开云南，调任吉林省委常委、省委统战部部长，直至此番落马。
 
 澳门特首：五中全会精神对澳门具有重要现实指导意义
+
+国民党台北市议员汪志冰涉诈领助理费 被声押禁见
 
 標籤：中共反腐、中国政坛人事、吉林
 
@@ -534,7 +570,7 @@
 
 <div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/4e7d0a48db4c546605ad727be0d97fbb9e1ec1f4137d563da7db0873722f31e3?w=800&ssl=1&quality=75" alt="特朗普称与习近平谈及黄仁勋一事"></div><p align="center"><em>特朗普称与习近平谈及黄仁勋一事</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/51d11d3271928a5cb82a491f76f8231e0b65769f6ae20bf100c77bdec97bd687?w=800&ssl=1&quality=75" alt="消息：黄仁勋受邀参加G20峰会晚宴 因在公司办公缺席"></div><p align="center"><em>消息：黄仁勋受邀参加G20峰会晚宴 因在公司办公缺席</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F51d11d3271928a5cb82a491f76f8231e0b65769f6ae20bf100c77bdec97bd687&q=75" alt="消息：黄仁勋受邀参加G20峰会晚宴 因在公司办公缺席"></div><p align="center"><em>消息：黄仁勋受邀参加G20峰会晚宴 因在公司办公缺席</em></p>
 
 特朗普说：“所以，你知道，这种事可能会发生。但如果能阻止这一切就太好了” ，“让他回去吧。我认为他已经吸取了一个非常深刻、非常惨痛的教训。让他回去继续做他的晶片，再创造5万亿美元的价值吧。”
 
@@ -600,73 +636,65 @@
 
 
 ---
-### 特朗普称将设法说服习近平 让中国再订购250架波音飞机
+### 特朗普：古巴未来两年将发生“非常积极”变化
 
-*2026-12-16 11:07｜联合早报*
+*2026-12-16 13:30｜联合早报*
 
-特朗普称将设法说服习近平 让中国再订购250架波音飞机
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/69cd4261d11c3cc683e1aaa0438927d9645dc00ba53bf8e48ef54caf72a8d092?w=800&ssl=1&quality=75" alt="图为9月24日，古巴哈瓦那的居民抬着一箱冷冻鸡肉沿街行走。 （路透社档案照片）"></div><p align="center"><em>图为9月24日，古巴哈瓦那的居民抬着一箱冷冻鸡肉沿街行走。 （路透社档案照片）</em></p>
 
-美国总统特朗普说，他将设法说服中国国家主席习近平，让中国再订购250架波音飞机。
+尽管之前曾提出过可能通过军事干预推翻古巴政权，美国总统特朗普在二十国集团（G20）峰会闭幕后说，预计古巴未来两年将发生“非常积极”的变化。
 
-路透社星期二（12月15日）晚报道这则消息。
+彭博社报道，特朗普星期二（12月15日）在新闻发布会上说：“我相信未来两年古巴会发生一些事情，而且对古巴人民来说将是非常积极的变化。”
 
-中国南方航空旗下的厦门航空此前同意购买50架波音737 MAX 8客机，按目录价格计算，总值约74亿美元（95亿新元）。这是波音近10年来获得的最大一笔中国飞机订单。
+特朗普在发表上述言论前，面对记者就古巴提出问题时，选择让国务卿鲁比奥作答。父母是古巴移民的鲁比奥说，古巴人民应有权自由选举自己的领导人，并经营自己的企业。
 
-据路透社报道，南航11月24日公告称，这批客机计划于2031年至2034年分批交付，交易仍须获得公司股东及中国相关政府部门批准。
+鲁比奥说：“那个政权的问题在于他们不知道如何管理经济，害怕开放经济，因为只想让民众有足够的钱，不至于饿死。但他们希望古巴人民拥有的一切都来自政府，想在经济上控制民众。”
 
-南航指出，此次采购将有助于厦航把握转场至新建厦门翔安国际机场的发展机遇，支持福建航空枢纽建设，并优化机队结构。
+鲁比奥说，古巴的变革将“是一个过程，而非单一事件”。
 
-厦航订购50架客机 波音获近10年来最大中国订单
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/28ec2b8e9f445de1b98319dcdb25b1c75d568a684c59ca249d9142bbb1d87ad8?w=800&ssl=1&quality=75" alt="哥伦比亚宣布与古巴和尼加拉瓜断交"></div><p align="center"><em>哥伦比亚宣布与古巴和尼加拉瓜断交</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/10429c57194a495b9442edfa3bb94938b457da464eec825b1e90069b79eb8cdd?w=800&ssl=1&quality=75" alt="厦航订购50架客机 波音获近10年来最大中国订单"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/71ccf4f20d3397f9a20f3a168f3a3dd61832f7c29bbb33d74a85d7dcb3b6d5dc?w=800&ssl=1&quality=75" alt="特朗普淡化近期对古巴动武传闻 古巴加强国防戒备"></div><p align="center"><em>特朗普淡化近期对古巴动武传闻 古巴加强国防戒备</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/cdacdaff54ab846f663519471a21d6ea322909733da3591330997c43172b5cf4?w=800&ssl=1&quality=75" alt="特朗普预计中国将添购250架波音飞机"></div><p align="center"><em>特朗普预计中国将添购250架波音飞机</em></p>
+报道指出，鲁比奥的讲话或表明，美国并没有准备对古巴采取类似今年1月对委内瑞拉总统马杜罗的突袭行动。
 
-自2017年以来，受中美贸易紧张局势影响，波音几乎无法从全球第二大航空市场中国获得新订单，但仍在交付此前订单中的飞机。
+马杜罗被捕后，古巴失去了主要支持者，以及重要的能源进口来源。美国一直对古巴施压，试图迫使古巴的共产党政权实施政治改革并开放经济。
 
-今年5月，特朗普与习近平在北京举行峰会期间，中国承诺购买200架波音客机。
-
-特朗普为习近平设私人晚宴 持续两个半小时后结束
-
-標籤：波音公司、中美关系
+標籤：古巴、特朗普、鲁比奥
 
 
 ---
-### 特朗普为习近平设私人晚宴 持续两个半小时后结束
+### 印度东部矿难已致18人遇难 约50人被困
 
-*2026-12-16 10:29｜联合早报*
+*2026-12-16 13:26｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/80a9d7122526439f5b00f4cb118fb596e06e1fd815603d45b7790bf3924712df?w=800&ssl=1&quality=75" alt="在美国迈阿密举行的二十国集团（G20）峰会结束后，美国总统特朗普当地时间星期二（12月15日）晚设私人晚宴款待中国国家主席习近平。习近平（左）抵达多拉尔度假村参加晚宴时，受到特朗普迎接。 （路透社）"></div><p align="center"><em>在美国迈阿密举行的二十国集团（G20）峰会结束后，美国总统特朗普当地时间星期二（12月15日）晚设私人晚宴款待中国国家主席习近平。习近平（左）抵达多拉尔度假村参加晚宴时，受到特朗普迎接。 （路透社）</em></p>
+印度东部矿难已致18人遇难 约50人被困
 
-在美国迈阿密举行的二十国集团（G20）峰会结束后，美国总统特朗普当地时间星期二（12月15日）晚设私人晚宴款待中国国家主席习近平。晚宴持续两个半小时后结束。
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/d6ab4e777c6a3fdcf2544c098dda4efff70965ecd347008bef64eb8c615a4114?w=800&ssl=1&quality=75" alt="12月15日，印度西孟加拉邦矿难搜救行动进行期间，搜救人员站在矿井入口外。 （路透社）"></div>
 
-据彭博社报道，当习近平抵达多拉尔度假村参加晚宴时，特朗普热情迎接习近平，拍了拍他的后背，并称他为“我的朋友”。
+12月15日，印度西孟加拉邦矿难搜救行动进行期间，搜救人员站在矿井入口外。 （路透社）
 
-一名白宫官员透露，两人共进晚餐两个半小时多一点，之后特朗普冒雨离开。目前尚无关于他们谈话内容的任何消息。
+印度东部西孟加拉邦发生煤矿爆炸事故，已造成至少18人遇难，仍有约50名矿工被困井下。
 
-此次G20峰会是两人今年的第四次双边会晤，如此频繁的高层外交接触，凸显特朗普及其幕僚如何将美中关系置于优先地位，这一点在他的出访日程中也有所体现。特朗普此前在5月对中国进行国事访问，并于9月在白宫接待习近平夫妇 。上个月，两人又在中国深圳再次会面。预计此次G20将是他们今年的最后一次会晤。
+综合路透社和印度媒体报道，西孟加拉邦阿散索尔附近一处印度东部煤田公司的煤矿上星期天（13日）发生爆炸，疑似爆炸地点于地下约340米处，至少50名工人被困矿井下。
 
-在G20峰会期间，习近平经常出现在特朗普身旁。星期一（12月14日）的集体合影中，习近平站在特朗普身侧；随后在峰会两天的全体会议上，他都坐在特朗普旁边。星期一的G20晚宴上，习近平也坐在特朗普身旁。
+截至星期三（12月16日），救援人员已从井下找到17具遇难者遗体，加上事发当晚送医后被确认死亡的一人，遇难人数已升至18人。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/1f90882ee0fb3ccdfd41f95601dd78a7b236e3c0cf0ab9f3b301c129c9677dfb?w=800&ssl=1&quality=75" alt="G20领导人大合影暗藏玄机 特朗普让习近平成全场焦点"></div><p align="center"><em>G20领导人大合影暗藏玄机 特朗普让习近平成全场焦点</em></p>
+爆炸导致矿井通风设施受损，井下有毒气体积聚，给救援带来困难。已有五名救援人员因吸入有毒气体失去意识，另有两名参与救援的印度东部煤田公司员工在井下摔伤。这七人均已撤出矿井接受救治。
 
-尽管两人都试图展现出融洽，但美中关系仍高度紧张，包括在贸易、台湾和人工智能（AI）等问题上。
+有匿名救援人员和官员告诉路透社，救出生还者的希望渺茫。
 
-美国晶片巨头英伟达首席执行官黄仁勋与一名据称是中国间谍的人士之间的关系，令外界更加关注美中两国之间的间谍活动，以及双方在AI和技术进步领域争夺主导地位的竞争。
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/a3f17e55fd1d9a593b6e498c3ae7d287db598bb32c56a94bfc17d4d1e5aae833?w=800&ssl=1&quality=75" alt="消息：印度和欧盟投资保护协定谈判陷僵局"></div><p align="center"><em>消息：印度和欧盟投资保护协定谈判陷僵局</em></p>
 
-特朗普在晚宴前称，他将与习近平讨论AI领域的潜在护栏措施，暗示希望任何新增安全保障措施都由双方共同实施。若采取此类措施，将标志着特朗普的立场发生重大转变，因为他长期以来一直反对对AI施加严格限制。
+美国与越南印度签署贸易相关协议 惟最终关税仍不明朗
 
-此次晚宴的另一大焦点是可能延长贸易休战协议，目前的协议将于1月10日到期。根据协议，美国暂停对中国加征超高额关税，在2025年双方针锋相对的贸易战引发市场动荡后，维持了局势稳定。如果北京同意延期，将继续暂停对稀土金属的出口管制，并增加农产品采购。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9ac381a3ed9fb51b3cacf140d35d13ecf6a0891caaac00a97b9c6e776ee2620e&q=75" alt="美国与越南印度签署贸易相关协议 惟最终关税仍不明朗"></div>
 
-特朗普上周称，贸易休战协议将延长，但未透露具体细节，但指中国将购买更多大豆以及此前承诺采购的其他产品。
+另据《印度斯坦时报》报道，警方已逮捕印度东部煤田公司的两名涉案人员，正在追查另外五名涉案人员。事故具体原因仍在调查中。
 
-星期一的G20峰会凸显了双方的贸易分歧。特朗普盛赞“关税及其他措施”对美国经济产生的积极影响。坐在他身旁的习近平发言时则说：“保护主义保护不出新产业、新就业，也保护不出竞争力。贸易畅通对全球经济‘肌体’健康至关重要。”
+特朗普：古巴未来两年将发生“非常积极”变化
 
-北京还威胁要对美国国会正在审议的法案进行报复。这项法案将对英伟达等公司实施新的出口管制，限制向中国出售人工智能晶片和设备。此外，两国在执行此前达成的稀土协议方面也存在分歧。
-
-不过，特朗普星期一还提出了一项可能的协议，允许美国向中国出口原油供其炼制。这项提议可能招致美国国会对华强硬派的反对。外界则怀疑，在乌克兰和伊朗战争导致燃料短缺的背景下，这一安排能否立即缓解市场压力。
-
-標籤：特朗普、习近平、二十国集团（G20）、二十国集团（G20）峰会、中美关系、美中关系、中国、美国
+標籤：印度、爆炸
 
 
 ---
@@ -732,7 +760,7 @@
 
 *2026-12-16 11:12｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/5a7b08a95bcbbf8ee70267de04bac58b6876413582efa12452fa05d404ffd44e?w=800&ssl=1&quality=75" alt="图为12月15日，布宜诺斯艾利斯的阿根廷国会大厦前的行人。 （法新社）"></div><p align="center"><em>图为12月15日，布宜诺斯艾利斯的阿根廷国会大厦前的行人。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5a7b08a95bcbbf8ee70267de04bac58b6876413582efa12452fa05d404ffd44e%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="图为12月15日，布宜诺斯艾利斯的阿根廷国会大厦前的行人。 （法新社）"></div><p align="center"><em>图为12月15日，布宜诺斯艾利斯的阿根廷国会大厦前的行人。 （法新社）</em></p>
 
 国际货币基金组织宣布，将根据现有融资协议，向阿根廷发放约9亿美元（约11.7亿新元）的贷款，并敦促阿根廷在条件允许时，尽快重返国际债券市场。
 
@@ -744,9 +772,9 @@ IMF将阿根廷恢复发行国际债务的预期时间从明年推迟至2028年�
 
 阿根廷明年面临300亿美元的外币债务偿还，其中约77亿美元须偿还给IMF，而IMF同期预计将向阿根廷提供17亿美元贷款。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/f45b99bb1322f30ac51beb996d6b56c4efea6ab5c899a33d662a30e7f5e7478b?w=800&ssl=1&quality=75" alt="国际特稿：特朗普掌舵G20 美国能否主导多边新秩序？"></div><p align="center"><em>国际特稿：特朗普掌舵G20 美国能否主导多边新秩序？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff45b99bb1322f30ac51beb996d6b56c4efea6ab5c899a33d662a30e7f5e7478b&q=75" alt="国际特稿：特朗普掌舵G20 美国能否主导多边新秩序？"></div><p align="center"><em>国际特稿：特朗普掌舵G20 美国能否主导多边新秩序？</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/f62ab4cec8ee3250469ada1b5f607f4884c16ac0820dac7eaf01b5a2116cc537?w=800&ssl=1&quality=75" alt="打破惯例 特朗普G20峰会未邀IMF与世行掌门人"></div><p align="center"><em>打破惯例 特朗普G20峰会未邀IMF与世行掌门人</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff62ab4cec8ee3250469ada1b5f607f4884c16ac0820dac7eaf01b5a2116cc537&q=75" alt="打破惯例 特朗普G20峰会未邀IMF与世行掌门人"></div><p align="center"><em>打破惯例 特朗普G20峰会未邀IMF与世行掌门人</em></p>
 
 IMF指出，星期二的决定意味着约9亿美元可立即拨付，令这项为期四年的中期贷款机制（Extended Fund Facility）累计拨款额增至约167亿美元。这个机制在2025年4月获批时总值约200亿美元，其中近60％资金已预先拨出。
 
@@ -764,7 +792,7 @@ IMF指出，星期二的决定意味着约9亿美元可立即拨付，令这项�
 
 *2026-12-16 09:44｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/da73dd61d12f63aaae42a2cc59a5857ea15478423c3cb976e11b714e4968931a?w=800&ssl=1&quality=75" alt="黄仁勋上星期四（12月10日）出席众议院情报委员会闭门听证会。 （路透社档案照片）"></div><p align="center"><em>黄仁勋上星期四（12月10日）出席众议院情报委员会闭门听证会。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fda73dd61d12f63aaae42a2cc59a5857ea15478423c3cb976e11b714e4968931a%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="黄仁勋上星期四（12月10日）出席众议院情报委员会闭门听证会。 （路透社档案照片）"></div><p align="center"><em>黄仁勋上星期四（12月10日）出席众议院情报委员会闭门听证会。 （路透社档案照片）</em></p>
 
 美国《纽约时报》报道，英伟达首席执行官黄仁勋在上星期的国会闭门听证会上承认，曾与除中国女商人黄乐之外的其他外国女性发生性关系，包括至少一名身在台湾的女性。这引发国会议员对国家安全风险，以及他是否向国会撒谎的担忧。
 
@@ -776,9 +804,9 @@ IMF指出，星期二的决定意味着约9亿美元可立即拨付，令这项�
 
 黄仁勋此前回应众议院外交事务委员会主席马斯特（Brian Mast）提问时，否认自2023年1月以来曾与除黄乐之外的外国公民有婚外情。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/51d11d3271928a5cb82a491f76f8231e0b65769f6ae20bf100c77bdec97bd687?w=800&ssl=1&quality=75" alt="消息：黄仁勋受邀参加G20峰会晚宴 因在公司办公缺席"></div><p align="center"><em>消息：黄仁勋受邀参加G20峰会晚宴 因在公司办公缺席</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F51d11d3271928a5cb82a491f76f8231e0b65769f6ae20bf100c77bdec97bd687&q=75" alt="消息：黄仁勋受邀参加G20峰会晚宴 因在公司办公缺席"></div><p align="center"><em>消息：黄仁勋受邀参加G20峰会晚宴 因在公司办公缺席</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/ef3d4d9af617f46c22bb7b7137f5c30a9a4b1f5931c93abc3eaf923f4ecc6304?w=800&ssl=1&quality=75" alt="黄仁勋承诺调整供货模式以防晶片流入中国 但被批为时已晚"></div><p align="center"><em>黄仁勋承诺调整供货模式以防晶片流入中国 但被批为时已晚</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fef3d4d9af617f46c22bb7b7137f5c30a9a4b1f5931c93abc3eaf923f4ecc6304&q=75" alt="黄仁勋承诺调整供货模式以防晶片流入中国 但被批为时已晚"></div><p align="center"><em>黄仁勋承诺调整供货模式以防晶片流入中国 但被批为时已晚</em></p>
 
 黄仁勋的发言人费舍尔（John Fisher）则辩称，他的证词前后一致，暗示其他关系发生在2023年之前。
 
@@ -794,7 +822,7 @@ IMF指出，星期二的决定意味着约9亿美元可立即拨付，令这项�
 
 *2026-12-16 09:18｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/e6011d76c33737637420e1624a5ae169e77a36a7a2fe14fdedc9171c5f7c31f9?w=800&ssl=1&quality=75" alt="纽约当局认为，与乘客能够钻过或跳过的现有旋转闸门相比，更现代化的检票闸门更难绕过。 （路透社）"></div><p align="center"><em>纽约当局认为，与乘客能够钻过或跳过的现有旋转闸门相比，更现代化的检票闸门更难绕过。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe6011d76c33737637420e1624a5ae169e77a36a7a2fe14fdedc9171c5f7c31f9%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="纽约当局认为，与乘客能够钻过或跳过的现有旋转闸门相比，更现代化的检票闸门更难绕过。 （路透社）"></div><p align="center"><em>纽约当局认为，与乘客能够钻过或跳过的现有旋转闸门相比，更现代化的检票闸门更难绕过。 （路透社）</em></p>
 
 华裔厨师梁杰财在纽约地铁站内遭殴打致死，引发公众对公共交通系统安全的忧虑。纽约官员宣布，将在全市更多地铁站安装新式检票闸门，减少逃票的情况，改善地铁系统整体安全环境。
 
@@ -806,9 +834,9 @@ IMF指出，星期二的决定意味着约9亿美元可立即拨付，令这项�
 
 当局长期以来将地铁逃票视为顽固问题，认为这在地铁系统内营造出一种“无法无天”的氛围。根据监控录像，梁杰财案的三名涉案青少年，最初在布鲁克林区乘车时就没有付费。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/d8aaf2c47ec5a9feef66d5753419af558fa3dac5b72b580a7167d75c0c9fdb5d?w=800&ssl=1&quality=75" alt="梁杰财遇袭案：17岁被告不认罪 律师称少年“闹着玩”"></div><p align="center"><em>梁杰财遇袭案：17岁被告不认罪 律师称少年“闹着玩”</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd8aaf2c47ec5a9feef66d5753419af558fa3dac5b72b580a7167d75c0c9fdb5d&q=75" alt="梁杰财遇袭案：17岁被告不认罪 律师称少年“闹着玩”"></div><p align="center"><em>梁杰财遇袭案：17岁被告不认罪 律师称少年“闹着玩”</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/00bca343a0936ba8bc0f9537b4ae5cb9424d8d29c2e428f3a066c809bdbfac03?w=800&ssl=1&quality=75" alt="全美举行逾百场集会 悼念遇害华裔厨师"></div><p align="center"><em>全美举行逾百场集会 悼念遇害华裔厨师</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F00bca343a0936ba8bc0f9537b4ae5cb9424d8d29c2e428f3a066c809bdbfac03&q=75" alt="全美举行逾百场集会 悼念遇害华裔厨师"></div><p align="center"><em>全美举行逾百场集会 悼念遇害华裔厨师</em></p>
 
 尽管城市统计数据显示，自冠病疫情最严重的时期以来，犯罪率已有所下降，霍楚尔在梁杰财命案发生后，仍在地铁系统部署了更多国民警卫队士兵，纽约市警察局也每天增派100名警员在公交系统巡逻，以缓解民众忧虑。
 
@@ -822,7 +850,7 @@ IMF指出，星期二的决定意味着约9亿美元可立即拨付，令这项�
 
 *2026-12-16 08:45｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/5144e87d40cafeeaa8c14d8e68c36788ff53cebb11064607f0bf83979cba6210?w=800&ssl=1&quality=75" alt="12月15日，悉尼一家沃尔沃斯（Woolworths）超市的空货架上，贴着有关网络攻击影响超市供应的告示。 （法新社）"></div><p align="center"><em>12月15日，悉尼一家沃尔沃斯（Woolworths）超市的空货架上，贴着有关网络攻击影响超市供应的告示。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5144e87d40cafeeaa8c14d8e68c36788ff53cebb11064607f0bf83979cba6210%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="12月15日，悉尼一家沃尔沃斯（Woolworths）超市的空货架上，贴着有关网络攻击影响超市供应的告示。 （法新社）"></div><p align="center"><em>12月15日，悉尼一家沃尔沃斯（Woolworths）超市的空货架上，贴着有关网络攻击影响超市供应的告示。 （法新社）</em></p>
 
 澳大利亚总理阿尔巴尼斯说，澳洲正在调查近期针对大型企业的一系列网络攻击是否由犯罪集团所为，同时强调有必要为人工智能（AI）设立强有力的安全保障。
 
@@ -834,7 +862,7 @@ IMF指出，星期二的决定意味着约9亿美元可立即拨付，令这项�
 
 此前有报道称，中国的开放权重人工智能模型可能被用于网络攻击。当被问及澳洲是否会向北京寻求安全保障时，阿尔巴尼斯说，区分中国政府与在中国开发的人工智能模型非常重要，“你必须区分已开发的系统以及谁在使用它们”。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/dd34e9c0161e00afde5b4f183cc2a885b83b5789ebda92846b81142d0a3ba6a5?w=800&ssl=1&quality=75" alt="AI技术加微软漏洞 美国至少80政府机构遭遇网攻"></div><p align="center"><em>AI技术加微软漏洞 美国至少80政府机构遭遇网攻</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdd34e9c0161e00afde5b4f183cc2a885b83b5789ebda92846b81142d0a3ba6a5&q=75" alt="AI技术加微软漏洞 美国至少80政府机构遭遇网攻"></div><p align="center"><em>AI技术加微软漏洞 美国至少80政府机构遭遇网攻</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5970ff66bd6e96bd41d36533b446785e4fadc25c53038cbd0fdcfedd9b6d72cb&q=75" alt="G20多国领袖吁监管AI 英国拟促中美达成安全协议"></div><p align="center"><em>G20多国领袖吁监管AI 英国拟促中美达成安全协议</em></p>
 
@@ -854,7 +882,7 @@ IMF指出，星期二的决定意味着约9亿美元可立即拨付，令这项�
 
 *2026-12-16 08:27｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/e04eacb1f5ec42984dac49b6e844fd4d13c9c46824fed40540f2f281399eeef9?w=800&ssl=1&quality=75" alt="美国加州警方在一辆被弃置的U-Haul租赁搬家卡车中，找到15具放置在殓尸箱内的遗体。 （彭博社档案照片）"></div><p align="center"><em>美国加州警方在一辆被弃置的U-Haul租赁搬家卡车中，找到15具放置在殓尸箱内的遗体。 （彭博社档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe04eacb1f5ec42984dac49b6e844fd4d13c9c46824fed40540f2f281399eeef9%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="美国加州警方在一辆被弃置的U-Haul租赁搬家卡车中，找到15具放置在殓尸箱内的遗体。 （彭博社档案照片）"></div><p align="center"><em>美国加州警方在一辆被弃置的U-Haul租赁搬家卡车中，找到15具放置在殓尸箱内的遗体。 （彭博社档案照片）</em></p>
 
 美国加利福尼亚州一辆失窃的租用卡车，在引擎未熄的情况下被弃置在小巷里，而车厢内竟发现15具遗体。警方正在调查这起离奇案件。
 
@@ -866,9 +894,9 @@ IMF指出，星期二的决定意味着约9亿美元可立即拨付，令这项�
 
 托伦斯警察局星期一在脸书专页发表声明说，托伦斯警察局正继续与洛杉矶县法医部门密切合作，积极进行调查。声明指出，法医部门正在努力确认这15名死者的身份并与家属取得联络。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/45bb399b065d6d3ef6476df5faed341c95fa271e0594502c78d59ef31120b962?w=800&ssl=1&quality=75" alt="女建筑师西班牙遇害案最终验尸报告：全身37处伤 死于低血容量性休克"></div><p align="center"><em>女建筑师西班牙遇害案最终验尸报告：全身37处伤 死于低血容量性休克</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F45bb399b065d6d3ef6476df5faed341c95fa271e0594502c78d59ef31120b962&q=75" alt="女建筑师西班牙遇害案最终验尸报告：全身37处伤 死于低血容量性休克"></div><p align="center"><em>女建筑师西班牙遇害案最终验尸报告：全身37处伤 死于低血容量性休克</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c18c2aff5e7a1458887811c356cc5e41d693f51e2ea96920b8e161ad6529418e?w=800&ssl=1&quality=75" alt="泰国芭堤雅少女遭杀害藏尸 父亲出庭求公道"></div><p align="center"><em>泰国芭堤雅少女遭杀害藏尸 父亲出庭求公道</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc18c2aff5e7a1458887811c356cc5e41d693f51e2ea96920b8e161ad6529418e&q=75" alt="泰国芭堤雅少女遭杀害藏尸 父亲出庭求公道"></div><p align="center"><em>泰国芭堤雅少女遭杀害藏尸 父亲出庭求公道</em></p>
 
 警方表示，现阶段没有迹象显示这些死亡涉及他杀。
 
@@ -888,7 +916,7 @@ IMF指出，星期二的决定意味着约9亿美元可立即拨付，令这项�
 
 *2026-12-16 08:06｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/052c614bb3f94af938b5e7861624269297e1ba0e4c26450c117214f8334db9f2?w=800&ssl=1&quality=75" alt="图为12月14日，美国总统特朗普（左）与贸易代表格里尔（右）在二十国集团（G20）领导人峰会期间，出席一场与印度签署贸易协议的双边会谈。 （法新社）"></div><p align="center"><em>图为12月14日，美国总统特朗普（左）与贸易代表格里尔（右）在二十国集团（G20）领导人峰会期间，出席一场与印度签署贸易协议的双边会谈。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F052c614bb3f94af938b5e7861624269297e1ba0e4c26450c117214f8334db9f2%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="图为12月14日，美国总统特朗普（左）与贸易代表格里尔（右）在二十国集团（G20）领导人峰会期间，出席一场与印度签署贸易协议的双边会谈。 （法新社）"></div><p align="center"><em>图为12月14日，美国总统特朗普（左）与贸易代表格里尔（右）在二十国集团（G20）领导人峰会期间，出席一场与印度签署贸易协议的双边会谈。 （法新社）</em></p>
 
 加拿大、墨西哥和巴西在贸易和关键矿产领域达成了新战略协议。美国贸易代表格里尔说，他对此并不担心，并称这类协议不会改变华盛顿以美国利益为先的贸易方针。
 
@@ -900,9 +928,9 @@ IMF指出，星期二的决定意味着约9亿美元可立即拨付，令这项�
 
 他补充说，美国对这三个国家都存在结构性贸易逆差，如果它们认为可以“互相消化商品”，华盛顿并不在意。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/53223c023b031a9014ad3bf018c675dfd11a4b335f65ec244603df5f8d287ca8?w=800&ssl=1&quality=75" alt="巴西加拿大墨西哥建立新伙伴关系 抗衡特朗普"></div><p align="center"><em>巴西加拿大墨西哥建立新伙伴关系 抗衡特朗普</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F53223c023b031a9014ad3bf018c675dfd11a4b335f65ec244603df5f8d287ca8&q=75" alt="巴西加拿大墨西哥建立新伙伴关系 抗衡特朗普"></div><p align="center"><em>巴西加拿大墨西哥建立新伙伴关系 抗衡特朗普</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/9ac381a3ed9fb51b3cacf140d35d13ecf6a0891caaac00a97b9c6e776ee2620e?w=800&ssl=1&quality=75" alt="美国与越南印度签署贸易相关协议 惟最终关税仍不明朗"></div><p align="center"><em>美国与越南印度签署贸易相关协议 惟最终关税仍不明朗</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9ac381a3ed9fb51b3cacf140d35d13ecf6a0891caaac00a97b9c6e776ee2620e&q=75" alt="美国与越南印度签署贸易相关协议 惟最终关税仍不明朗"></div><p align="center"><em>美国与越南印度签署贸易相关协议 惟最终关税仍不明朗</em></p>
 
 格里尔说：“当我们看到其他国家互相达成协议、互相销售商品时，这很好，国际贸易就是这样运作的。我完全不认为这对我们构成威胁，这也不会阻止我们与这些国家各自开展合作。”
 
@@ -913,88 +941,6 @@ IMF指出，星期二的决定意味着约9亿美元可立即拨付，令这项�
 他说：“我们的贸易政策不是针对任何国家，而是为了美国的。我们要保护这里的工人和资源供应链。如果其他国家想寻找替代与美国贸易的方法，我理解它们为什么这么做，但我们不这么看。这不会改变我们的方针。”
 
 標籤：美国、巴西、墨西哥、加拿大
-
-
----
-### 被拍到与俄外长交谈 鲁比奥捍卫美俄接触
-
-*2026-12-16 07:40｜联合早报*
-
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/731c65c60225371a5a3980544e9c63a87b28295c28776f839bdb88dc34f6fe22?w=800&ssl=1&quality=75" alt="俄罗斯外交部发言人12月15日在Telegram账号发布的照片显示，俄罗斯外长拉夫罗夫与美国国务卿鲁比奥、美国科技富豪马斯克和他的长期伴侣、Neuralink高管齐利斯，以及美国和平使命特使维特科夫，在佛罗里达州棕榈滩海湖庄园举行的G20招待会上交流。 （法新社）"></div><p align="center"><em>俄罗斯外交部发言人12月15日在Telegram账号发布的照片显示，俄罗斯外长拉夫罗夫与美国国务卿鲁比奥、美国科技富豪马斯克和他的长期伴侣、Neuralink高管齐利斯，以及美国和平使命特使维特科夫，在佛罗里达州棕榈滩海湖庄园举行的G20招待会上交流。 （法新社）</em></p>
-
-围绕乌克兰和平进程的外交角力在美国迈阿密举行的二十国集团（G20）领导人峰会期间持续升温。美国国务卿鲁比奥被拍到在招待会上与俄外长拉夫罗夫交谈后，称这仅属随意社交，并捍卫美国与俄罗斯的接触。
-
-而就在同一天，英国政府因一份泄露的外交密函展开调查，密函直指美国总统特朗普与俄罗斯总统普京的“友谊”，正阻碍俄乌战争的结束。
-
-俄罗斯官方媒体早前发布的照片显示，代表俄罗斯出席G20峰会的拉夫罗夫在海湖庄园举行的招待会上，与鲁比奥，以及美国副总统万斯、特使维特科夫和科技大亨马斯克交谈。
-
-路透社报道，由于 欧洲领导人在G20会谈期间就战争问题猛烈抨击普京， 这些照片引发广泛关注。鲁比奥星期二（12月15日）被问及此事时对记者说，他与拉夫罗夫的讨论“主要是随意的社交交谈”，并拒绝透露谈话内容。
-
-“我是美国国务卿，因此显然如果我们有机会与受邀前来的外国领导人互动，我们就会这么做。而且我显然不会分享任何此类对话的内容。”
-
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/9a3b4a62b82bfa1554512f480f501d561519eb99fa6ca59a143a1322550597c6?w=800&ssl=1&quality=75" alt="泽连斯基：若能结束俄乌战争 愿随时下台不再参选"></div><p align="center"><em>泽连斯基：若能结束俄乌战争 愿随时下台不再参选</em></p>
-
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/85ccfaaaeaa9141e182e8f0b2ab06d436ba1c9ac73b9765d3eee10e5694ea0a3?w=800&ssl=1&quality=75" alt="克宫：欧洲领导人在G20峰会批评普京“在预料之中”"></div><p align="center"><em>克宫：欧洲领导人在G20峰会批评普京“在预料之中”</em></p>
-
-他也强调，为了结束俄乌战争，美国必须同时与俄乌双方接触。“你必须让双方都达成一致，而我们是世界上唯一一个与双方接触的国家，或者至少是在这个层面上……希望我们能取得进展。这一直很困难。”
-
-美国并未邀请乌克兰总统泽连斯基出席此次G20峰会，但鲁比奥称美方也定期与乌方会面。上个星期，美国总统特朗普分别与俄罗斯总统普京和乌克兰总统泽连斯基通话后，宣布将在本月底至明年1月初的圣诞节、元旦和东正教圣诞节期间实施三段停火；俄乌双方也于星期二启动战俘交换， 各自释放500名战俘。
-
-在鲁比奥极力为美俄接触辩护之际，英国《泰晤士报》星期二也披露了英国驻美大使克里斯蒂安·特纳（Christian Turner）在G20峰会前，写给英国首相伯纳姆的密函。
-
-特纳在信中直言，特朗普对伊朗的个人敌意，以及他与普京的“友谊”，依然是寻找和平出路的阻碍。
-
-特纳也指出，鉴于伊朗和乌克兰问题陷入僵局，且特朗普争取政绩的压力，他的团队在上星期会面时“显得有些防御心态”，而这给了英方一定的筹码。
-
-特纳在密函中形容，在共和党上月中期选举惨败后，特朗普更像是一只“愤怒的小鸟”（angry bird），而非“跛脚鸭”（lame duck），预计白宫会“加倍下注，而不是退缩”。
-
-法新社报道指出，密函外泄引发英国政府高度关注。唐宁街首相府发言人在佛罗里达州对记者证实，当局已就泄密事件展开调查，并强调首相致力于与特朗普进行建设性合作，应对共同挑战。
-
-被问及伯纳姆是否认同“特普友谊阻碍和平”时，发言人避而不谈，仅重申首相的明确立场：“普京总统在这件事上的角色很简单。他是侵略者。如果他愿意，他明天就可以撤回坦克，结束这场冲突。”
-
-报道称，这次泄密风波令人联想到2019年的类似事件，当时时任英国驻美大使达罗克（Kim Darroch）因形容特朗普政府“无能”的密电外泄，最终引咎辞职。
-
-標籤：俄罗斯、美国、俄乌战争、特朗普、鲁比奥、英国
-
-
----
-### 泽连斯基：若能结束俄乌战争 愿随时下台不再参选
-
-*2026-12-16 07:07｜联合早报*
-
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/819d6025b594684101e895c6c45270f451e7f31e0c04e653bc4f9c24067c614f?w=800&ssl=1&quality=75" alt="乌克兰总统泽连斯基星期二（12月15日）在基辅接受路透社专访。 （路透社）"></div><p align="center"><em>乌克兰总统泽连斯基星期二（12月15日）在基辅接受路透社专访。 （路透社）</em></p>
-
-乌克兰总统泽连斯基说，如果有助于结束与俄罗斯的战争，他愿意下台且不寻求连任，但强调乌克兰需要美国支持的安全保障，以确保战火不会重燃。
-
-泽连斯基在星期二（12月15日）接受路透社专访时说，尽管在战时举行选举极为困难，但如果他的离任有助于结束战争，他已准备好立即离开。
-
-他直言：“如果代价是我，我昨天就已经准备好了。我会离任，并宣布我永远不会参加选举。”
-
-不过他强调，乌克兰需要美国支持的安全保障，以确保战火不会重燃，因为俄罗斯总统普京不会仅仅满足于夺取整个乌克兰东部的顿巴斯地区。他并指责普京把质疑他的合法性，作为回避和谈的借口。
-
-美国总统特朗普星期二被问及对泽连斯基上述发言的态度时说：“嗯，那他就应该这么做……就让他做吧，你知道的，他自己也谈到了这件事。”
-
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/d36290c05a724f7d5b31f2d73831eebe5e08a30801be8ce4b8855f21a1380ac7?w=800&ssl=1&quality=75" alt="泽连斯基促G20盟友施压美国 盼加快对乌交付拦截导弹"></div><p align="center"><em>泽连斯基促G20盟友施压美国 盼加快对乌交付拦截导弹</em></p>
-
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/e780c9025b5afe33a1ec132e6625bca5f9655b022a5e409ef334aa4f997c58b4?w=800&ssl=1&quality=75" alt="普京视讯参与G20峰会商讨俄乌局势 特朗普促泽连斯基赴莫斯科直接谈判"></div><p align="center"><em>普京视讯参与G20峰会商讨俄乌局势 特朗普促泽连斯基赴莫斯科直接谈判</em></p>
-
-普京星期一（14日）通过视频连线在迈阿密举行的二十国集团（G20）领导人峰会上发言时说，在签署任何和平协议以结束俄乌冲突之前，乌克兰需要一个合法政府。
-
-泽连斯基的五年任期已于2024年正式届满，但乌克兰的戒严令禁止在战时举行选举。民意调查显示，乌克兰民众也不希望在战时举行选举。
-
-由于乌克兰大片领土被占领，且民众流离失所，组织投票将极其困难。泽连斯基说，举行选举需要至少60天至90天的停火。
-
-泽连斯基也透露，特朗普上星期五（11日）在通话中敦促他前往莫斯科，与普京会面谈判以结束战争。他拒绝了这个要求，但也告诉特朗普，他愿意在任何中立国家与普京会面。
-
-连日来，特朗普一直敦促泽连斯基做出让步以达成和平协议，并在G20会议上说“跳探戈需要两个人”。
-
-泽连斯基对此已准备好做出妥协，以将冲突冻结在当前的前线，“我们已经准备好跳这支探戈了”。
-
-但他也批评，美国发现向乌克兰施压促其让步比向俄罗斯施压更容易，因为普京无意结束战争。“美国团队正试图在政治上保住他（普京）的面子，这已不是秘密。这是一个巨大的历史性错误。”
-
-泽连斯基说，乌克兰谈判代表将于星期三前往与白俄罗斯接壤的边境地区，以期与美国和平特使维特科夫（Steve Witkoff）和库什纳（Jared Kushner）举行会谈。届时他们将出席俄乌之间一项大规模战俘交换行动的第二天活动。
-
-標籤：俄乌战争、泽连斯基、普京、特朗普、二十国集团（G20）
 
 
 ---
@@ -1366,11 +1312,41 @@ SpaceX和特斯拉在上星期终止合并谈判。两家公司都是市值万�
 
 
 ---
+### 美印修订对等贸易协议 印尼力求不被征收更多关税
+
+*2026-12-16 13:30｜联合早报*
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b8605828648eafe5efabaf811b779866f340c6126b4ad52e1d609549ce8f6047?w=800&ssl=1&quality=75" alt="印度尼西亚经济事务统筹部长艾尔朗加（右）星期二与美国贸易代表格里尔（左）签署美印对等贸易协议的修订文件。 （印尼经济事务统筹部提供）"></div><p align="center"><em>印度尼西亚经济事务统筹部长艾尔朗加（右）星期二与美国贸易代表格里尔（左）签署美印对等贸易协议的修订文件。 （印尼经济事务统筹部提供）</em></p>
+
+印度尼西亚与美国修订对等贸易协议，希望避免美国对印尼出口征收更多关税。
+
+在美国迈阿密参加二十国集团（G20）峰会的印尼经济事务统筹部长艾尔朗加星期二（12月15日）与美国贸易代表格里尔签署美印对等贸易协议的修订文件。
+
+美国今年11月底依据《1974年贸易法》的301条款，对包括印尼在内的多个经济体展开调查。据印尼经济事务统筹部发出的文告，当局与美方进行磋商，“确保美国关税政策的调整与原先对等贸易协议中达成的各项约定保持一致”。
+
+双方并未公布新签订的内容，包括美国对印尼的关税税率是否调整，以及印尼商品是否免受拟议关税的影响。
+
+艾尔朗加在文告中说，对印尼政府而言，双方完成对对等贸易协议的修订具有战略意义，并将“在全球经济不确定性日渐增加的环境中加强贸易政策的确定性和可预见性”。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9ac381a3ed9fb51b3cacf140d35d13ecf6a0891caaac00a97b9c6e776ee2620e&q=75" alt="美国与越南印度签署贸易相关协议 惟最终关税仍不明朗"></div><p align="center"><em>美国与越南印度签署贸易相关协议 惟最终关税仍不明朗</em></p>
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/f9210a804ae36f1a9279f8fdb67714e6aa099e81bf703b7d29659915592e3236?w=800&ssl=1&quality=75" alt="美国完成产能过剩调查 拟对中欧等14经济体加征关税 新加坡不超过20%"></div><p align="center"><em>美国完成产能过剩调查 拟对中欧等14经济体加征关税 新加坡不超过20%</em></p>
+
+印尼经济事务统筹部指出，印尼政府希望通过修订文件，维持美印两国平衡的贸易伙伴关系，加强印尼出口的市场准入确定性，并降低印尼商品被征收额外关税、国内工业竞争力受到削弱的风险。
+
+印尼和美国今年2月签署对等贸易协议，把美国对印尼商品征收的对等关税税率从原本的32％下调至19％，并豁免棕榈油、橡胶、咖啡、可可等指定产品的关税。
+
+在301条款调查中，美国贸易代表办公室提议对所有印尼商品征收18％关税，只有指定产品豁免。美国若认为对方做出的承诺不足，税率还可能上调至25％。
+
+標籤：关税、贸易、美国、印度尼西亚、印尼经济
+
+
+---
 ### 提升能源安全保住影响力 日本拟向东南亚出租闲置储油库
 
 *2026-12-15 23:41｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc5ad5ce600cb817cf0395d8cb437556f35a23a264e775da9468ea399dd317ab7%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="位于东京以南川崎市京滨工业区的一家炼油厂。日本漫长海岸线有大批储油设施，由于用油需求下滑，储油设施出现严重过剩。 （路透社）"></div><p align="center"><em>位于东京以南川崎市京滨工业区的一家炼油厂。日本漫长海岸线有大批储油设施，由于用油需求下滑，储油设施出现严重过剩。 （路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c5ad5ce600cb817cf0395d8cb437556f35a23a264e775da9468ea399dd317ab7?w=800&ssl=1&quality=75" alt="位于东京以南川崎市京滨工业区的一家炼油厂。日本漫长海岸线有大批储油设施，由于用油需求下滑，储油设施出现严重过剩。 （路透社）"></div><p align="center"><em>位于东京以南川崎市京滨工业区的一家炼油厂。日本漫长海岸线有大批储油设施，由于用油需求下滑，储油设施出现严重过剩。 （路透社）</em></p>
 
 （东京彭博电） 日本 正提议向东南亚国家出租闲置的巨型储油库容量，借此协助亚细安提升能源安全，也稳住日本在东南亚日渐减弱的经济影响力。
 
@@ -1382,9 +1358,9 @@ SpaceX和特斯拉在上星期终止合并谈判。两家公司都是市值万�
 
 一名不愿具名的经济产业部官员透露，这项安排可动用日本国内炼油厂持有的库存，但所有权归属及运费分担等细节仍有待敲定。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F14898fe1de4be3535a83c1b20531374e9aff435b955230a6283bbe3637a6310f&q=75" alt="符祝慧：石油危机让日本成“节能优等生”"></div><p align="center"><em>符祝慧：石油危机让日本成“节能优等生”</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/14898fe1de4be3535a83c1b20531374e9aff435b955230a6283bbe3637a6310f?w=800&ssl=1&quality=75" alt="符祝慧：石油危机让日本成“节能优等生”"></div><p align="center"><em>符祝慧：石油危机让日本成“节能优等生”</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd6da90c8fe67ec758467359e317bda302f99f18a5020888b5555dacac45deb7a&q=75" alt="国际特稿：油将尽，灯欲枯？ 日本能源危机百日倒数"></div><p align="center"><em>国际特稿：油将尽，灯欲枯？ 日本能源危机百日倒数</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/d6da90c8fe67ec758467359e317bda302f99f18a5020888b5555dacac45deb7a?w=800&ssl=1&quality=75" alt="国际特稿：油将尽，灯欲枯？ 日本能源危机百日倒数"></div><p align="center"><em>国际特稿：油将尽，灯欲枯？ 日本能源危机百日倒数</em></p>
 
 为增强吸引力，东京也将财务支持与这项倡议挂钩，动用日本首相高市早苗今年4月宣布的“亚洲能源安全合作倡议”（POWERR Asia Initiative）的100亿美元（约130亿新元）资金，来加强区域供应链。日本已向孟加拉国、柬埔寨和菲律宾提供日元贷款，并为越南宜山炼油厂的原油采购提供政府担保。
 
@@ -1402,7 +1378,7 @@ SpaceX和特斯拉在上星期终止合并谈判。两家公司都是市值万�
 
 *2026-12-15 23:37｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0b44b6b5fba560e6a74638a5a0acca886f6e18f1fd6160cdb8cab241093f9bb0%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="菲律宾外交部长拉扎罗接受法新社采访时说，一名菲律宾特使最早将于星期二（12月15日）会见俄罗斯国防部长别洛乌索夫。 （法新社）"></div><p align="center"><em>菲律宾外交部长拉扎罗接受法新社采访时说，一名菲律宾特使最早将于星期二（12月15日）会见俄罗斯国防部长别洛乌索夫。 （法新社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/0b44b6b5fba560e6a74638a5a0acca886f6e18f1fd6160cdb8cab241093f9bb0?w=800&ssl=1&quality=75" alt="菲律宾外交部长拉扎罗接受法新社采访时说，一名菲律宾特使最早将于星期二（12月15日）会见俄罗斯国防部长别洛乌索夫。 （法新社）"></div><p align="center"><em>菲律宾外交部长拉扎罗接受法新社采访时说，一名菲律宾特使最早将于星期二（12月15日）会见俄罗斯国防部长别洛乌索夫。 （法新社）</em></p>
 
 菲律宾外交部长拉扎罗说，一名菲律宾特使将到莫斯科会见俄罗斯国防部长别洛乌索夫，商讨将面临被派往乌克兰前线的菲律宾人遣返回国的事宜。
 
@@ -1414,9 +1390,9 @@ SpaceX和特斯拉在上星期终止合并谈判。两家公司都是市值万�
 
 目前已有数百名东南亚人被证实在俄罗斯军队服役。他们在对自身职责所知甚少的情况下，被卷入乌克兰战事。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4bdfe6dcf6cfaddd94213af987da4406870c0af0217ce505eb94818e95169983&q=75" alt="菲逮捕涉人口贩运招募者 东南亚民众述赴俄经历"></div><p align="center"><em>菲逮捕涉人口贩运招募者 东南亚民众述赴俄经历</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/4bdfe6dcf6cfaddd94213af987da4406870c0af0217ce505eb94818e95169983?w=800&ssl=1&quality=75" alt="菲逮捕涉人口贩运招募者 东南亚民众述赴俄经历"></div><p align="center"><em>菲逮捕涉人口贩运招募者 东南亚民众述赴俄经历</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F31f3d25057414f563e4fa13a4e511f6e111d35c3106c675b65249d7221e55b95&q=75" alt="约30名菲律宾劳工疑被骗到俄参军 菲政府展开搜寻"></div><p align="center"><em>约30名菲律宾劳工疑被骗到俄参军 菲政府展开搜寻</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/31f3d25057414f563e4fa13a4e511f6e111d35c3106c675b65249d7221e55b95?w=800&ssl=1&quality=75" alt="约30名菲律宾劳工疑被骗到俄参军 菲政府展开搜寻"></div><p align="center"><em>约30名菲律宾劳工疑被骗到俄参军 菲政府展开搜寻</em></p>
 
 本周，一名应征者通过脸书向法新社展示一条据称来自指挥官的信息，警告他再过几天就要被派往乌克兰前线了。
 
@@ -1446,7 +1422,7 @@ SpaceX和特斯拉在上星期终止合并谈判。两家公司都是市值万�
 
 *2026-12-15 21:44｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0bb83babb0d9fa9947953df896075a3540998546b587d57def44a0c177359df2%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="印尼受补贴的90号汽油和柴油是最多消费者使用的燃油，分别占今年7月汽油和柴油总销量的逾80%和94%。 （路透社档案照片）"></div><p align="center"><em>印尼受补贴的90号汽油和柴油是最多消费者使用的燃油，分别占今年7月汽油和柴油总销量的逾80%和94%。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/0bb83babb0d9fa9947953df896075a3540998546b587d57def44a0c177359df2?w=800&ssl=1&quality=75" alt="印尼受补贴的90号汽油和柴油是最多消费者使用的燃油，分别占今年7月汽油和柴油总销量的逾80%和94%。 （路透社档案照片）"></div><p align="center"><em>印尼受补贴的90号汽油和柴油是最多消费者使用的燃油，分别占今年7月汽油和柴油总销量的逾80%和94%。 （路透社档案照片）</em></p>
 
 （雅加达路透电） 印度尼西亚 政府正考虑明年将燃油价格提高多达30%，以缓解日益沉重的财政补贴负担。
 
@@ -1458,9 +1434,9 @@ SpaceX和特斯拉在上星期终止合并谈判。两家公司都是市值万�
 
 燃油价格在印尼向来是高度敏感的政治课题，过去每次调涨往往引发抗议浪潮。受全球油价高企及 印尼盾贬值影响 ，印尼今年的能源补贴账单可能突破800万亿印尼盾（约565亿新元），促使政府考虑进行五年来的首次燃油价格上调。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F61d43436be346bd07fb56da5df20149e5092a32d26d98159152b8aff0bf4298d&q=75" alt="美国印尼G20峰会前 达成七项总额34亿美元战略合作协议"></div><p align="center"><em>美国印尼G20峰会前 达成七项总额34亿美元战略合作协议</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/61d43436be346bd07fb56da5df20149e5092a32d26d98159152b8aff0bf4298d?w=800&ssl=1&quality=75" alt="美国印尼G20峰会前 达成七项总额34亿美元战略合作协议"></div><p align="center"><em>美国印尼G20峰会前 达成七项总额34亿美元战略合作协议</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F885cdaf344403201516a177887bd52c473ee2364cd64c0afd7851df042338333&q=75" alt="印尼气象局料明年下半年迎“拉尼娜” 吁抓紧修复林火烧毁土地"></div><p align="center"><em>印尼气象局料明年下半年迎“拉尼娜” 吁抓紧修复林火烧毁土地</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/885cdaf344403201516a177887bd52c473ee2364cd64c0afd7851df042338333?w=800&ssl=1&quality=75" alt="印尼气象局料明年下半年迎“拉尼娜” 吁抓紧修复林火烧毁土地"></div><p align="center"><em>印尼气象局料明年下半年迎“拉尼娜” 吁抓紧修复林火烧毁土地</em></p>
 
 知情人士指出，当局正权衡此举对普拉博沃支持率及国有能源企业印尼国家石油公司财务状况的影响。民调显示，普拉博沃的支持率今年迅速下滑，主要原因是民众不满他处理经济问题的方式。
 
@@ -1476,7 +1452,7 @@ SpaceX和特斯拉在上星期终止合并谈判。两家公司都是市值万�
 
 *2026-12-15 21:30｜廖慧婷*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb42ac3051cf43a76bdae6d8c840bb8e3ace5d76025af3dd3208fe93f5f9ab322%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="中美科技竞争过去为东南亚带来投资转移机遇，但美国进一步收紧先进晶片出口限制，也可能削弱区域承接中国科技企业算力需求的优势。 （路透社）"></div><p align="center"><em>中美科技竞争过去为东南亚带来投资转移机遇，但美国进一步收紧先进晶片出口限制，也可能削弱区域承接中国科技企业算力需求的优势。 （路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b42ac3051cf43a76bdae6d8c840bb8e3ace5d76025af3dd3208fe93f5f9ab322?w=800&ssl=1&quality=75" alt="中美科技竞争过去为东南亚带来投资转移机遇，但美国进一步收紧先进晶片出口限制，也可能削弱区域承接中国科技企业算力需求的优势。 （路透社）"></div><p align="center"><em>中美科技竞争过去为东南亚带来投资转移机遇，但美国进一步收紧先进晶片出口限制，也可能削弱区域承接中国科技企业算力需求的优势。 （路透社）</em></p>
 
 东南亚 近年出现 数据中心 建设热潮，目前已有、在建以及规划中的数据中心逾500座，占亚太在建容量约一半。
 
@@ -1488,11 +1464,11 @@ SpaceX和特斯拉在上星期终止合并谈判。两家公司都是市值万�
 
 相比之下，新加坡在运营容量1068兆瓦，在建和已规划容量232兆瓦，总容量1300兆瓦。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb69126c93bb7cb694e45543cf0f5ce68fdd7de8d725c433801f9ed289abf5c88&q=75" alt="美收紧东南亚晶片管制 马来亚银行正检讨数据中心融资组合"></div><p align="center"><em>美收紧东南亚晶片管制 马来亚银行正检讨数据中心融资组合</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b69126c93bb7cb694e45543cf0f5ce68fdd7de8d725c433801f9ed289abf5c88?w=800&ssl=1&quality=75" alt="美收紧东南亚晶片管制 马来亚银行正检讨数据中心融资组合"></div><p align="center"><em>美收紧东南亚晶片管制 马来亚银行正检讨数据中心融资组合</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff19a4eb36d8bb9faa56a08f200281717863591b2e1e3599b6c2b9eda0fb76627&q=75" alt="联合国：人工智能数据中心加剧全球水资源压力"></div><p align="center"><em>联合国：人工智能数据中心加剧全球水资源压力</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/f19a4eb36d8bb9faa56a08f200281717863591b2e1e3599b6c2b9eda0fb76627?w=800&ssl=1&quality=75" alt="联合国：人工智能数据中心加剧全球水资源压力"></div><p align="center"><em>联合国：人工智能数据中心加剧全球水资源压力</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbd8af4a714451153897b8c06232e9ed823cb1406d74e801248f0dc4be1452cd8&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/bd8af4a714451153897b8c06232e9ed823cb1406d74e801248f0dc4be1452cd8?w=800&ssl=1&quality=75"></div>
 
 受访专家指出， 新加坡数据中心市场趋于饱和 ，马来西亚电力渐紧，泰国正收紧审批，而印尼凭借庞大市场与洁净电力潜力备受看好，越南则是新兴选择。不过，美国11月新规将晶片出口管制延伸至海外算力出租，将冲击泰国、印尼及马国等多项牵涉中资需求的项目。
 
@@ -1554,7 +1530,7 @@ SpaceX和特斯拉在上星期终止合并谈判。两家公司都是市值万�
 
 *2026-12-15 20:38｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fff7afe18c0306683ec4bb77a8ffa43c693705607cb248c9d29443e051c6ce8c7%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="2026年10月7日，印度尼西亚南苏门答腊省班尤阿辛县一个居民区附近发生野火。印尼智库研究指出，强劲厄尔尼诺、极端高温及毁林开垦等活动，共同加剧了今年的林火灾情。 （路透社档案照片）"></div><p align="center"><em>2026年10月7日，印度尼西亚南苏门答腊省班尤阿辛县一个居民区附近发生野火。印尼智库研究指出，强劲厄尔尼诺、极端高温及毁林开垦等活动，共同加剧了今年的林火灾情。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/ff7afe18c0306683ec4bb77a8ffa43c693705607cb248c9d29443e051c6ce8c7?w=800&ssl=1&quality=75" alt="2026年10月7日，印度尼西亚南苏门答腊省班尤阿辛县一个居民区附近发生野火。印尼智库研究指出，强劲厄尔尼诺、极端高温及毁林开垦等活动，共同加剧了今年的林火灾情。 （路透社档案照片）"></div><p align="center"><em>2026年10月7日，印度尼西亚南苏门答腊省班尤阿辛县一个居民区附近发生野火。印尼智库研究指出，强劲厄尔尼诺、极端高温及毁林开垦等活动，共同加剧了今年的林火灾情。 （路透社档案照片）</em></p>
 
 （雅加达综合电） 印度尼西亚 气象、气候和地球物理局（BMKG）预测，印尼可能在明年7月至9月迎来多雨的 拉尼娜现象 ，届时降雨增多可能加剧水文气象灾害的风险。
 
@@ -1566,9 +1542,9 @@ BMKG官员阿尔达塞纳在记者会上说，预计印尼大部分地区2027年
 
 针对农业生产部署，BMKG呼吁农业领域尤其是稻农，善用拉尼娜现象带来的湿润气候条件延长播种期，油棕种植业也应相应调整收割周期，咖啡和可可种植户则须注意在多雨季节加强防治虫害。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd9d85cb1829b8c5d0c30c46b6d743c5951bb5696ec7e9620860f5a7301b43c18&q=75" alt="林火碳排放占全球三分一 印尼恐无法实现2030年减排目标"></div><p align="center"><em>林火碳排放占全球三分一 印尼恐无法实现2030年减排目标</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/d9d85cb1829b8c5d0c30c46b6d743c5951bb5696ec7e9620860f5a7301b43c18?w=800&ssl=1&quality=75" alt="林火碳排放占全球三分一 印尼恐无法实现2030年减排目标"></div><p align="center"><em>林火碳排放占全球三分一 印尼恐无法实现2030年减排目标</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0678767399bdd3b4b5716c5b0d253fff6a0e89900bde6dc956bedd673a6c83e9&q=75" alt="印尼稻米自给自足 叫停毁林造田计划"></div><p align="center"><em>印尼稻米自给自足 叫停毁林造田计划</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/0678767399bdd3b4b5716c5b0d253fff6a0e89900bde6dc956bedd673a6c83e9?w=800&ssl=1&quality=75" alt="印尼稻米自给自足 叫停毁林造田计划"></div><p align="center"><em>印尼稻米自给自足 叫停毁林造田计划</em></p>
 
 此外，为保障即将到来的年终假期民众出行安全，BMKG已加强天气监测，并为陆路、海运及航空交通部署数码气象服务平台，同时持续监测地震和海啸，全力防范交通中断。
 
@@ -1580,7 +1556,7 @@ BMKG官员阿尔达塞纳在记者会上说，预计印尼大部分地区2027年
 
 *2026-12-15 17:59｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fec6385c6535bce0a409695ddd10a6071726165a90fe6ececb66ed2dca5bc1858%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="马国警方星期二（12月15日）将16名涉及斯里色曼丹黄金投资诈骗案的嫌犯，押送到商业罪案调查部录取口供。 （马新社）"></div><p align="center"><em>马国警方星期二（12月15日）将16名涉及斯里色曼丹黄金投资诈骗案的嫌犯，押送到商业罪案调查部录取口供。 （马新社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/ec6385c6535bce0a409695ddd10a6071726165a90fe6ececb66ed2dca5bc1858?w=800&ssl=1&quality=75" alt="马国警方星期二（12月15日）将16名涉及斯里色曼丹黄金投资诈骗案的嫌犯，押送到商业罪案调查部录取口供。 （马新社）"></div><p align="center"><em>马国警方星期二（12月15日）将16名涉及斯里色曼丹黄金投资诈骗案的嫌犯，押送到商业罪案调查部录取口供。 （马新社）</em></p>
 
 （吉隆坡综合讯） 马来西亚 警方侦破一起涉案金额约413万令吉（约129万新元）的黄金投资 诈骗案 ，在连日突击行动中累计逮捕29人，包括一名马来网红。
 
@@ -1592,9 +1568,9 @@ BMKG官员阿尔达塞纳在记者会上说，预计印尼大部分地区2027年
 
 在全国拥有29家分店的著名连锁金店斯里色曼丹（Kedai Emas Sri Semantan）涉嫌雇用网红招揽投资，部分投资者未能如期如数获得回酬，而在本月初向警方报案。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1f3ffd417718d8f3424275f8d1ee51f64fc86a89cf4925c34ce4a979e8cf373d&q=75" alt="马国投资诈骗持续恶化 去年损失近15亿令吉"></div><p align="center"><em>马国投资诈骗持续恶化 去年损失近15亿令吉</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/1f3ffd417718d8f3424275f8d1ee51f64fc86a89cf4925c34ce4a979e8cf373d?w=800&ssl=1&quality=75" alt="马国投资诈骗持续恶化 去年损失近15亿令吉"></div><p align="center"><em>马国投资诈骗持续恶化 去年损失近15亿令吉</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F97184f80938cae1faa4c1859bd49fb1efafeab76cf5c36438567f6a85da7a882&q=75" alt="拥29间分行马国连锁金店涉非法投资黄金 12人被捕"></div><p align="center"><em>拥29间分行马国连锁金店涉非法投资黄金 12人被捕</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/97184f80938cae1faa4c1859bd49fb1efafeab76cf5c36438567f6a85da7a882?w=800&ssl=1&quality=75" alt="拥29间分行马国连锁金店涉非法投资黄金 12人被捕"></div><p align="center"><em>拥29间分行马国连锁金店涉非法投资黄金 12人被捕</em></p>
 
 警方随即展开一系列逮捕行动，12月9日突击全国29个地点逮捕12人，12月13日至14日陆续逮捕另外17人。
 
@@ -1608,7 +1584,7 @@ BMKG官员阿尔达塞纳在记者会上说，预计印尼大部分地区2027年
 
 *2026-12-15 17:51｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9217961f7826398ce4093ef54384abaec2ed4e59d1e19f9351fceee54f215e05%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="东铁营运公司星期二（12月15日）说，一班列车星期一抵达瓜拉登嘉楼站时，车门故障没有开启，导致15名乘客无法下车，须在145公里外的终点站哥打峇鲁转乘另一列车折返。 （马新社）"></div><p align="center"><em>东铁营运公司星期二（12月15日）说，一班列车星期一抵达瓜拉登嘉楼站时，车门故障没有开启，导致15名乘客无法下车，须在145公里外的终点站哥打峇鲁转乘另一列车折返。 （马新社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/9217961f7826398ce4093ef54384abaec2ed4e59d1e19f9351fceee54f215e05?w=800&ssl=1&quality=75" alt="东铁营运公司星期二（12月15日）说，一班列车星期一抵达瓜拉登嘉楼站时，车门故障没有开启，导致15名乘客无法下车，须在145公里外的终点站哥打峇鲁转乘另一列车折返。 （马新社）"></div><p align="center"><em>东铁营运公司星期二（12月15日）说，一班列车星期一抵达瓜拉登嘉楼站时，车门故障没有开启，导致15名乘客无法下车，须在145公里外的终点站哥打峇鲁转乘另一列车折返。 （马新社）</em></p>
 
 （吉隆坡综合讯） 马来西亚 东海岸铁路 首阶段路线通车 仅三天，便传出首起运营故障。东铁营运公司证实，一班列车星期一抵达瓜拉登嘉楼站时，因个别车门故障未能开启，导致15名乘客无法下车，须随车抵达145公里外的终点站哥打峇鲁后，再转乘另一班列车折返。
 
@@ -1620,9 +1596,9 @@ BMKG官员阿尔达塞纳在记者会上说，预计印尼大部分地区2027年
 
 东铁全长约665公里，贯穿雪兰莪、彭亨、登嘉楼及吉兰丹四州，沿线共设20座车站。其中，连接雪州鹅唛与丹州哥打峇鲁、全长523公里的首阶段路线，刚在上星期六（12日）正式通车。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa30dbea6aa2271c16188d6645f189b4fabef7724131c7ce4e6f3f02cfbcc968b&q=75" alt="马国东铁逐步开通 沿线州属抢搭经济列车求发展"></div><p align="center"><em>马国东铁逐步开通 沿线州属抢搭经济列车求发展</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/a30dbea6aa2271c16188d6645f189b4fabef7724131c7ce4e6f3f02cfbcc968b?w=800&ssl=1&quality=75" alt="马国东铁逐步开通 沿线州属抢搭经济列车求发展"></div><p align="center"><em>马国东铁逐步开通 沿线州属抢搭经济列车求发展</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6e87ab3043e2715d642fa2f94885666e36e79eb4303ba5b8f923ab3d25534a68&q=75" alt="东海岸铁路12月12日通车 马国公民首月乘车折扣30%"></div><p align="center"><em>东海岸铁路12月12日通车 马国公民首月乘车折扣30%</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/6e87ab3043e2715d642fa2f94885666e36e79eb4303ba5b8f923ab3d25534a68?w=800&ssl=1&quality=75" alt="东海岸铁路12月12日通车 马国公民首月乘车折扣30%"></div><p align="center"><em>东海岸铁路12月12日通车 马国公民首月乘车折扣30%</em></p>
 
 標籤：东海岸铁路项目、东铁、马来西亚、铁路、交通
 
@@ -1632,7 +1608,7 @@ BMKG官员阿尔达塞纳在记者会上说，预计印尼大部分地区2027年
 
 *2026-12-15 17:13｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8a6f487eeb5223d9157596e3bf7c860418aa69739cfbde13ad8c8614c6920bc1%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="截至12月5日，泰国今年的外国游客入境人次同比减少4.3%，原因包括区域竞争加剧和中国游客需求减弱。 （档案照片）"></div><p align="center"><em>截至12月5日，泰国今年的外国游客入境人次同比减少4.3%，原因包括区域竞争加剧和中国游客需求减弱。 （档案照片）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/8a6f487eeb5223d9157596e3bf7c860418aa69739cfbde13ad8c8614c6920bc1?w=800&ssl=1&quality=75" alt="截至12月5日，泰国今年的外国游客入境人次同比减少4.3%，原因包括区域竞争加剧和中国游客需求减弱。 （档案照片）"></div><p align="center"><em>截至12月5日，泰国今年的外国游客入境人次同比减少4.3%，原因包括区域竞争加剧和中国游客需求减弱。 （档案照片）</em></p>
 
 尽管外国游客人数下滑，且面临区域旅游目的地日益激烈的竞争， 泰国 仍在推进向外国游客征收入境费的计划。
 
@@ -1644,9 +1620,9 @@ BMKG官员阿尔达塞纳在记者会上说，预计印尼大部分地区2027年
 
 这项决定出台之际，泰国旅游业正面临艰难时期。旅游业约占泰国经济总量的五分之一。外国游客人数预计将出现至少30年来首次连续两年下滑，不包括冠病疫情期间。与此同时，泰国政府的公共开支也面临越来越多限制。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc7428c5da2d950446927d51fc238ca20473de7593a00378c05e10deaa8888f8b&q=75" alt="泰国推出七项措施 加强外国游客安全保障"></div><p align="center"><em>泰国推出七项措施 加强外国游客安全保障</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c7428c5da2d950446927d51fc238ca20473de7593a00378c05e10deaa8888f8b?w=800&ssl=1&quality=75" alt="泰国推出七项措施 加强外国游客安全保障"></div><p align="center"><em>泰国推出七项措施 加强外国游客安全保障</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe3623d4e24c69620afe1c9fc44e0a6fa3fe7a6aff098ce1556b617198b904ba2&q=75" alt="中国游客赴泰人数下滑 泰国旅游业复苏恐受阻"></div><p align="center"><em>中国游客赴泰人数下滑 泰国旅游业复苏恐受阻</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/e3623d4e24c69620afe1c9fc44e0a6fa3fe7a6aff098ce1556b617198b904ba2?w=800&ssl=1&quality=75" alt="中国游客赴泰人数下滑 泰国旅游业复苏恐受阻"></div><p align="center"><em>中国游客赴泰人数下滑 泰国旅游业复苏恐受阻</em></p>
 
 根据政府数据，截至12月5日，今年外国游客入境人次同比减少4.3%，原因包括区域竞争加剧和中国游客需求减弱。外国游客的消费额也同比下降2.7%。
 
@@ -1660,7 +1636,7 @@ BMKG官员阿尔达塞纳在记者会上说，预计印尼大部分地区2027年
 
 *2026-12-15 17:00｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F73398bee4f419722a847f0a765c4abb3c6f12e1abae77748785c9ed63c319df4%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="马来西亚交通部长、民主行动党秘书长陆兆福，遵从国家元首谕令，恢复履行交长职务。 （东方日报）"></div><p align="center"><em>马来西亚交通部长、民主行动党秘书长陆兆福，遵从国家元首谕令，恢复履行交长职务。 （东方日报）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/73398bee4f419722a847f0a765c4abb3c6f12e1abae77748785c9ed63c319df4?w=800&ssl=1&quality=75" alt="马来西亚交通部长、民主行动党秘书长陆兆福，遵从国家元首谕令，恢复履行交长职务。 （东方日报）"></div><p align="center"><em>马来西亚交通部长、民主行动党秘书长陆兆福，遵从国家元首谕令，恢复履行交长职务。 （东方日报）</em></p>
 
 马来西亚交通部长、民主行动党秘书长 陆兆福 ， 辞职又复职 ，前后折腾了两个多月。9月底，他因为不满 前首相纳吉获准居家服刑 ，向首相安华 递交辞呈 ；11月10日，纳吉正式回家服刑，陆兆福宣布辞职生效，但安华一直不接受辞呈；12月2日，国家元首召见陆兆福，叫他回去上班；7日，民行党中央开会，议决让陆兆福复职；9日，陆兆福终于回到交通部上班。
 
@@ -1672,49 +1648,15 @@ BMKG官员阿尔达塞纳在记者会上说，预计印尼大部分地区2027年
 
 主持人吴汉钧： 你说陆兆福回来......是意料之内的必然，为什么说是必然？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6b9a85012349e4c55746bfb597a813420d6fb1495bf6b5bc372384444d7d0820&q=75" alt="陆兆福遵从国家元首谕令 恢复履行交长职务"></div><p align="center"><em>陆兆福遵从国家元首谕令 恢复履行交长职务</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/6b9a85012349e4c55746bfb597a813420d6fb1495bf6b5bc372384444d7d0820?w=800&ssl=1&quality=75" alt="陆兆福遵从国家元首谕令 恢复履行交长职务"></div><p align="center"><em>陆兆福遵从国家元首谕令 恢复履行交长职务</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe9d536ea77077a6b97f50601f32efb5f7c60344e35decb3df766fd20f59389f8&q=75" alt="陆兆福辞职事件逆转 马国元首谕令复职"></div><p align="center"><em>陆兆福辞职事件逆转 马国元首谕令复职</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/e9d536ea77077a6b97f50601f32efb5f7c60344e35decb3df766fd20f59389f8?w=800&ssl=1&quality=75" alt="陆兆福辞职事件逆转 马国元首谕令复职"></div><p align="center"><em>陆兆福辞职事件逆转 马国元首谕令复职</em></p>
 
 马来西亚时事评论员与媒体人蓝志锋： 因为从国家元首行使联邦宪法权力，特赦纳吉，让纳吉居家服刑，再到元首亲自劝谕陆兆福复职那一刻开始，这件事情就已经超越了陆兆福的个人意愿，它变成了一道政治生存题。当初陆兆福辞职是代表整个民主行动党表达该党反贪腐的立场，当时或许还带着某一股的道德理想，但是当陆兆福见了国家元首，国家元首亲自召见以及挽留之后，如果陆兆福再拒绝的话，在马来社会眼中，这就是公然的抗旨，而火箭民主行动党承担不起进一步得罪王室的代价，所以就由中委会来代陆兆福做这个决定，吞下这个苦果，也是一种务实的回头。
 
 纵观天下，监测中国心跳， 国际时事播客《东谈西论》 ，探讨国际热点话题，分析国际时政动态。每周二更新。
 
 標籤：东谈西论、早报播客、Podcast、马来西亚、陆兆福、马来西亚政治
-
-
----
-### 印尼新副总统阿姆兰走访巴布亚 开启首次正式工作访问
-
-*2026-12-14 23:23｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff1cc97c828f738ef4604d86dada0b6d1bea89ae4372f20a71605ce365bac9bb2%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="印度尼西亚农业部长阿姆兰上星期五（12月11日）获议会推举，成为新任副总统。 （路透社）"></div><p align="center"><em>印度尼西亚农业部长阿姆兰上星期五（12月11日）获议会推举，成为新任副总统。 （路透社）</em></p>
-
-（雅加达综合讯）印度尼西亚新任副总统阿姆兰前往本月初发生骚乱的巴布亚视察，开启他上任以来的首次正式工作访问。
-
-综合安塔拉通讯社和《雅加达环球报》报道，上星期五（12月11日）宣誓上任副总统的阿姆兰，星期一（14日）走访巴布亚省瓦梅纳（Wamena），实地了解当地发生骚乱后的情况。
-
-阿姆兰指出，政府已拨出3000亿印尼盾（约2110万新元），优先重建约578栋在骚乱中受损或被焚毁的房屋。
-
-他也承诺将致力于在三年内改善当地人民的生活。“实现和平后，我们必须关注人民的福祉。”
-
-他说，政府将采取全面措施推动巴布亚发展，兼顾安全、和平与民生改善。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3d13224f063d9eb59f0d96f811649b545b2126fa5640de0e784b3f68697cf95a&q=75" alt="蓝云舟：阿姆兰怎么做到的？"></div><p align="center"><em>蓝云舟：阿姆兰怎么做到的？</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F922fcc1f68962391397ba9c920430652fc4ed51fbb2a1320b867df26878945b2&q=65" alt="印尼巴布亚民众再上街示威要求撤军及公投"></div><p align="center"><em>印尼巴布亚民众再上街示威要求撤军及公投</em></p>
-
-其中，政府计划建立工厂和开发咖啡种植园，为居民提供稳定的收入和可持续的生计来源。
-
-阿姆兰在卸下农业部长职务并接过副总统棒子前，已下令拨款5万亿印尼盾（约3亿5100万新元），用于支持巴布亚地区的农业、种植业、园艺业及粮食发展。
-
-在基础设施方面，阿姆兰已要求尽快完成一条从查亚普拉（Jayapura）至瓦梅纳、全长60公里的道路工程。这条道路是当地货物运输及居民出行的重要通道。
-
-阿姆兰还敦促印尼国家警察采取果断措施，打击那些可能加剧紧张局势并破坏当地和平的虚假信息传播行为。他说：“眼下最重要的是让民众恢复平静、让孩子们重返校园、让居民重返工作岗位，所有这些指示都必须立即执行。”
-
-这起骚乱源于12月1日，一批巴布亚大学生在苏拉威西集会纪念巴布亚脱离荷兰殖民统治独立65周年时，与军警发生冲突。社媒随后流传有18名巴布亚学生遇害的假消息，结果引发严重骚乱，造成至少62人死亡，另有69人受伤和1万1111人流离失所。其中，瓦梅纳死亡人数最多，共39人。
-
-標籤：印尼、骚乱
 
 
 ---
@@ -2090,11 +2032,109 @@ The IOC Executive Board has decided on the first 38 disciplines to be recommende
 
 
 ---
+### 【红蚂蚁】5分钱硬币面值虽小 去留考量却“大过牛车轮”
+
+*2026-12-15 20:29｜许耀泉*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8905ca981ed0694bc3f2dc3f0fb0d6458af168f8bd557fc24acb2d305e20eac2%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="1分钱硬币已经停止发行，5分钱硬币是否会步其后尘，恐怕只是时间和使用习惯的问题。但一枚硬币的去留，不只是发行成本或购买力的计算，还牵涉消费者利益、商家的经营成本，以及整个社会的支付习惯。 （档案照片）"></div><p align="center"><em>1分钱硬币已经停止发行，5分钱硬币是否会步其后尘，恐怕只是时间和使用习惯的问题。但一枚硬币的去留，不只是发行成本或购买力的计算，还牵涉消费者利益、商家的经营成本，以及整个社会的支付习惯。 （档案照片）</em></p>
+
+小时候偶尔听到长辈说“5分钱大过牛车轮”，总被其中的反差逗笑。
+
+在祖父母的年代，两三分钱就能买到一些东西，5分钱自然有分量；时至今日，5分钱可以买到什么，实在不好说。
+
+因此，5分钱硬币是否还有存在的必要，最近在报章上引起一番讨论。
+
+《海峡时报》 12月4日刊登一封读者来函，建议当局考虑让5分钱硬币退出流通。读者认为，几十年来通货膨胀已经大幅削弱5分钱的购买力，加上不少商家早已不接受这种硬币，继续发行的意义不大，即使取消后需要把价格四舍五入至最接近的1角钱，对消费者的影响应该也有限。
+
+不过， 新加坡金融管理局 在12月10日刊登的 回复 中，提出另一个值得留意的考量：5分钱硬币的使用率虽已下降，但仍有实际用途。例如，超市部分商品仍以5分钱为单位定价，商家也可能收取5分或1角钱的购物袋费用。如果取消5分钱硬币，商家可能需要调整价格，四舍五入后反而增加消费者的开销。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0671d33f75b61ec0fe13ca9f588996bc9ee5ef948cc473ececd721792987ee20&q=75" alt="5分硬币不会退出流通 金管局过去五年已不铸新钱"></div><p align="center"><em>5分硬币不会退出流通 金管局过去五年已不铸新钱</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F84353ef176ec58624af6bb11b9377dcaf0448418e4c16d2dd696a6247c0fe94b&q=75" alt="交流站：5分钱硬币仍有用途"></div><p align="center"><em>交流站：5分钱硬币仍有用途</em></p>
+
+一枚小小的硬币，去留之间竟然还得考虑四舍五入，乍听之下或许有些小题大做，但仔细想想，倒也不无道理。
+
+早在2002年，当局便停止发行1分钱硬币。当年的货币局在文告中指出，做出决定前，曾咨询新加坡零售商协会和消费者协会并获得其支持。当时的候任消协主席杨木光甚至呼吁零售业者四舍五入，以造福消费者。
+
+同样是取消小面额硬币，为什么24年后，四舍五入却成了金管局不愿轻易取消5分钱硬币的理由？
+
+两次情况其实有所不同。货币局当年在文告中指出，1分钱硬币已经不再广泛使用，虽然每年发行超过5000万枚1分钱硬币，但只有约300万枚退回给货币局。
+
+至于5分钱硬币，当局今年2月书面答复国会议员询问时透露， 过去五年没有铸造新的5分钱硬币 ，但超市和快餐店等业者的部分标价仍带有5分钱，一些店家也可能把塑料袋的价格定在5分钱或1角钱，因此5分钱硬币在市面上仍有需求。
+
+当然，即使取消5分钱硬币，也不代表四舍五入一定会让消费者吃亏。
+
+如果将来真的取消这种面值，商家可以考虑在整笔账单结算时，才把现金付款金额调整至最接近的十分位，而不是逐件商品分别调整。只要规则一致，未必会让消费者长期蒙受损失。
+
+不过，问题在于，四舍五入的规则由谁制定？商家是否必须遵守统一标准？如果不同商家各行其是，消费者又该如何判断自己有没有多付钱？
+
+除了四舍五入，5分钱硬币的实用性也必须纳入考量。
+
+随着电子支付越来越普及，5分钱硬币的必要性或许会进一步降低，但并非所有人都习惯无现金交易。对仍然依赖现金的年长者和部分小商家来说，5分钱仍然是日常交易的一部分。货币制度在追求效率之余，也不能忽略这些使用者的需要。
+
+然而，5分钱硬币购买力有限，放在钱包里说不定还有人嫌它占空间。
+
+更何况，根据《货币法令》，商家只要在交易前以书面通知顾客，例如在店里显眼处张贴告示，就可以拒绝接受某些面值的硬币或钞票，包括5分钱硬币。
+
+部分原因是，处理这些硬币对商家来说可能得不偿失。
+
+以邮政储蓄银行（POSB）的柜台存款收费为例，每100枚硬币或不足100枚，手续费为1元8角。若通过柜台存入200枚5分钱硬币，便得支付3元6角手续费，这意味着总值10元的存款会立即“缩水”，只剩下6元4角。
+
+虽然银行设有免费的硬币存款机，但仍须花时间清点、整理和运送硬币，不是每个小商家都有这样的条件。
+
+认清其购买力低，又不受商家青睐，便不难理解一些人为什么觉得5分钱硬币应该走入历史。
+
+1分钱硬币已经停止发行，5分钱硬币是否会步其后尘，恐怕只是时间和使用习惯的问题。但一枚硬币的去留，不只是发行成本或购买力的计算，还牵涉消费者利益、商家的经营成本，以及整个社会的支付习惯，说背后的考量“大过牛车轮”，或许也不为过。
+
+標籤：民生民声、红蚂蚁、电子支付、新加坡金融管理局、货币
+
+
+---
+### 减低碳足迹 跨岛线地铁站采用低碳混凝土和低碳钢建造
+
+*2026-12-15 18:43｜李静仪*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6f81d389e2ac83c658ed4e4410fb244b2026c7f006d710ea24c3eaeff339005a%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="除了采用低碳混凝土，跨岛线第二阶段起兴建的地铁站也采用低碳钢，预计将把碳排放强度进一步削减多达40%。 （叶振忠摄）"></div><p align="center"><em>除了采用低碳混凝土，跨岛线第二阶段起兴建的地铁站也采用低碳钢，预计将把碳排放强度进一步削减多达40%。 （叶振忠摄）</em></p>
+
+陆路交通管理局 将在基础设施项目和维修工程中，采用更多低碳和再循环材料，以减少对环境的影响。
+
+以 跨岛线 （Cross Island Line）为例，第一阶段地铁站采用低碳混凝土兴建，碳排放强度平均减少20%；从第二阶段起建造的地铁站也同时采用低碳钢，预计碳强度可进一步削减多达40%。
+
+陆交局主席彭建强在本月初出炉的陆交局可持续发展报告中，透露上述数据。
+
+这份报告的内容涵盖了2025财政年（2025年4月1日至2026年3月31日），陆交局在公共交通、德士和私召车点对点行业、公路与电动车基础设施、活跃通勤等方面已落实的可持续措施和未来规划项目。
+
+陆路交通是我国第三大碳排放来源，仅次于能源和工业领域，排放量在2016年的峰值为852万公吨二氧化碳当量，2024年底降至670万公吨二氧化碳当量，与2023年持平；2022年则为720万公吨。我国的目标是到2040年，将排放量减至2016年峰值的一半以上。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F57a31b444397ee96c63dac3ded8712f24583976606889b61db3978e15fe34957&q=75" alt="新加坡替代能源潜能有多大？有何局限？一文看懂替代能源选项"></div><p align="center"><em>新加坡替代能源潜能有多大？有何局限？一文看懂替代能源选项</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F80606de8c9655ac471d1b3e1ada1638c661d4018912357baea870bc58c99b44d&q=75" alt="全政府太阳能聚合框架推出 历史建筑屋顶也可装太阳能板"></div><p align="center"><em>全政府太阳能聚合框架推出 历史建筑屋顶也可装太阳能板</em></p>
+
+随着公共交通网络持续扩大，公交系统及道路基础设施的占比在2024年的排放中，从前一年的17.5%增至18%。不过报告指出，整体陆路交通碳排放继续呈下降趋势。随着公交更加便捷、清洁能源车辆日益普及，加上出行模式和需求改变，越来越多乘客选择乘坐公交而非私家车。
+
+包括私家车、轻型货车、电单车、德士和私召车在内的轻型车辆碳排放占比，从2023年的48.2%下降至47.5%；重型车辆则略增至34.5%。
+
+根据报告，除了基建，陆交局也通过系统更新和翻新，提高现有地铁线的能源效率；例如南北与东西线的列车信号提升工程，就通过优化列车的加速、滑行和刹车，使2025年的牵引能耗降低约10%。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Feb5fb710dfa0ff641a2bf20edc542722d7f19789216f66ec92fa0223249b2a8a&q=75" alt="安行街道的平均车速下降多达25%；95%的受访者反映步行体验改善，超过八成的人表示会多走路。（档案照片）"></div><p align="center"><em>安行街道的平均车速下降多达25%；95%的受访者反映步行体验改善，超过八成的人表示会多走路。（档案照片）</em></p>
+
+此外，陆交局在2025年4月至今年7月间，在武吉班让、白桥（Pek Kio）、三巴旺、中峇鲁—合乐完成了四个新的“安行街道”（Friendly Streets），使全岛的安行街道增至九个，居民在邻里出行更安全。
+
+这些安行街道的平均车速下降多达25%；95%的受访者反映步行体验改善，超过八成的人表示会多走路。
+
+当局也增建10公里的有盖走道，并扩大脚踏车道网络超过50公里；到2030年，全岛的有盖走道将增至350公里，脚踏车道则延长至1300公里。这些措施将让人们可更安全地在街道上骑行和步行。
+
+向清洁能源车辆转型的步伐也加快，在今年7月，电动车占了新车注册量的65%，全岛共有约3万3700个充电点；电动巴士车队也增至480辆，到明年底多660辆电动巴士也会陆续运抵。
+
+標籤：陆路交通管理局、可持续发展、碳排放、能源
+
+
+---
 ### 新翔集团前副总裁涉受贿逾200万元 与另四人同被控
 
 *2026-12-15 18:22｜姚可嘉*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2a9de4066278f3c4561c7bc4c91d86c42e998b639b018334040a1d4b5ae0b99b%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="五名被告洪祯隆、苏锦和、梁迪皓、许为栋和邓伟堂，以及涉案公司EMS Global (HK) Ltd星期二（12月15日）在国家法院面控。 （档案照片）"></div><p align="center"><em>五名被告洪祯隆、苏锦和、梁迪皓、许为栋和邓伟堂，以及涉案公司EMS Global (HK) Ltd星期二（12月15日）在国家法院面控。 （档案照片）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/2a9de4066278f3c4561c7bc4c91d86c42e998b639b018334040a1d4b5ae0b99b?w=800&ssl=1&quality=75" alt="五名被告洪祯隆、苏锦和、梁迪皓、许为栋和邓伟堂，以及涉案公司EMS Global (HK) Ltd星期二（12月15日）在国家法院面控。 （档案照片）"></div><p align="center"><em>五名被告洪祯隆、苏锦和、梁迪皓、许为栋和邓伟堂，以及涉案公司EMS Global (HK) Ltd星期二（12月15日）在国家法院面控。 （档案照片）</em></p>
 
 新翔集团 一名前副总裁涉嫌受贿超过200万元，与涉案四人和一家公司一同被控，部分罪行涉及政府合约。
 
@@ -2106,9 +2146,9 @@ The IOC Executive Board has decided on the first 38 disciplines to be recommende
 
 2022年至2023年间，洪祯隆涉嫌多次向CF隐瞒自己有权分得EMS的一半利润，欺骗CF以至少1100万元出售冷冻食品给EMS，EMS再以至少2600万元转售这批食品。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe4644e1c69a830f6daa183be771fd57fe86e9d1fbb4364ac46190cb8ebeb6298&q=75" alt="向供应商索贿逾1万8000元 新翔前员工锒铛入狱"></div><p align="center"><em>向供应商索贿逾1万8000元 新翔前员工锒铛入狱</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/e4644e1c69a830f6daa183be771fd57fe86e9d1fbb4364ac46190cb8ebeb6298?w=800&ssl=1&quality=75" alt="向供应商索贿逾1万8000元 新翔前员工锒铛入狱"></div><p align="center"><em>向供应商索贿逾1万8000元 新翔前员工锒铛入狱</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8828c7805ae4a5f3dfaf66f4218684f8301be5811578db09923d365d9d55502b&q=75" alt="假贷款真行贿 公司董事贿赂新翔集团前职员被罚5000元"></div><p align="center"><em>假贷款真行贿 公司董事贿赂新翔集团前职员被罚5000元</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/8828c7805ae4a5f3dfaf66f4218684f8301be5811578db09923d365d9d55502b?w=800&ssl=1&quality=75" alt="假贷款真行贿 公司董事贿赂新翔集团前职员被罚5000元"></div><p align="center"><em>假贷款真行贿 公司董事贿赂新翔集团前职员被罚5000元</em></p>
 
 洪祯隆也涉嫌收受邓伟堂至少200万元现金的贿赂，以及EMS一半的利润。这些贿赂是洪祯隆在两家公司的交易中偏袒EMS的酬劳。邓伟堂被指与苏锦和、梁迪皓串谋行贿。
 
@@ -2140,7 +2180,7 @@ The IOC Executive Board has decided on the first 38 disciplines to be recommende
 
 *2026-12-15 17:17｜黄佩玲*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe8c6f912b778632292e5981738ba2d25b6aeca556b0cafd2b3dc6a6e0f8475d2%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="戴森在2023年1月前后，发现消费者对一款无线吸尘机电力故障的投诉出现“急剧且前所未有的增长”；戴森也陆续发现另外三个型号的吸尘机、与电力相关投诉也显著增加。 （曾坤顺摄）"></div><p align="center"><em>戴森在2023年1月前后，发现消费者对一款无线吸尘机电力故障的投诉出现“急剧且前所未有的增长”；戴森也陆续发现另外三个型号的吸尘机、与电力相关投诉也显著增加。 （曾坤顺摄）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/e8c6f912b778632292e5981738ba2d25b6aeca556b0cafd2b3dc6a6e0f8475d2?w=800&ssl=1&quality=75" alt="戴森在2023年1月前后，发现消费者对一款无线吸尘机电力故障的投诉出现“急剧且前所未有的增长”；戴森也陆续发现另外三个型号的吸尘机、与电力相关投诉也显著增加。 （曾坤顺摄）"></div><p align="center"><em>戴森在2023年1月前后，发现消费者对一款无线吸尘机电力故障的投诉出现“急剧且前所未有的增长”；戴森也陆续发现另外三个型号的吸尘机、与电力相关投诉也显著增加。 （曾坤顺摄）</em></p>
 
 为了节省成本和提高生产效率，新加坡供应商擅自更改电子零件生产工序，导致 戴森 （Dyson）旗下四款无线吸尘器的故障率显著攀升；戴森为此起诉供应商，获判约9500万英镑（约1亿6000万新元） 赔偿 。
 
@@ -2152,9 +2192,9 @@ The IOC Executive Board has decided on the first 38 disciplines to be recommende
 
 原来，供应商从2021年9月起更改电容器的生产工序，将清洗浸渍槽及更换槽内液体的频率，从每天一次改为每周一次，目的是为了降低成本、减少原材料浪费及提高生产效率。供应商是在2023年7月，才通知戴森有关更改工序一事。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F258472ae060aa139eff5ae1a0c403af336b297eec26c2aa5bc3b3a6ddde65d25&q=75" alt="指保险公司以隐藏条款拒赔 女子索偿逾12万元败诉"></div><p align="center"><em>指保险公司以隐藏条款拒赔 女子索偿逾12万元败诉</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/258472ae060aa139eff5ae1a0c403af336b297eec26c2aa5bc3b3a6ddde65d25?w=800&ssl=1&quality=75" alt="指保险公司以隐藏条款拒赔 女子索偿逾12万元败诉"></div><p align="center"><em>指保险公司以隐藏条款拒赔 女子索偿逾12万元败诉</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F263f4f299b897a708570ff172958aace56ac4a8a7ddff5a7e5fca92cdb6a082f&q=75" alt="车主诉：20万9000元新车 过去一年竟是展示车"></div><p align="center"><em>车主诉：20万9000元新车 过去一年竟是展示车</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/263f4f299b897a708570ff172958aace56ac4a8a7ddff5a7e5fca92cdb6a082f?w=800&ssl=1&quality=75" alt="车主诉：20万9000元新车 过去一年竟是展示车"></div><p align="center"><em>车主诉：20万9000元新车 过去一年竟是展示车</em></p>
 
 戴森通过追查和对比数据发现，使用供应商更改工序后所生产的电容器的四款吸尘机，在消费者购买后两年内，出现电力相关故障的比率显著增加；其中情况最严重的一款，故障率从1.82％增加16.64个百分点，飙升至18.46％，相当于原来的约10倍。
 
@@ -2178,7 +2218,7 @@ The IOC Executive Board has decided on the first 38 disciplines to be recommende
 
 *2026-12-15 17:16｜何家炜*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd44c97c5fd2f701194a7337baa0f37fed4cb1ba53347f05a86c87ab58122e8be%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="自2023年3月开始活跃以来，Akira已在全球勒索约3亿5500万欧元（约4亿9600万新元）；在超过1万2000家受害企业中，不到两成曾向警方报案。 （示意图）"></div><p align="center"><em>自2023年3月开始活跃以来，Akira已在全球勒索约3亿5500万欧元（约4亿9600万新元）；在超过1万2000家受害企业中，不到两成曾向警方报案。 （示意图）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/d44c97c5fd2f701194a7337baa0f37fed4cb1ba53347f05a86c87ab58122e8be?w=800&ssl=1&quality=75" alt="自2023年3月开始活跃以来，Akira已在全球勒索约3亿5500万欧元（约4亿9600万新元）；在超过1万2000家受害企业中，不到两成曾向警方报案。 （示意图）"></div><p align="center"><em>自2023年3月开始活跃以来，Akira已在全球勒索约3亿5500万欧元（约4亿9600万新元）；在超过1万2000家受害企业中，不到两成曾向警方报案。 （示意图）</em></p>
 
 短短三年多在全球勒索近5亿元，超过1万2000家企业受害；新加坡也有至少37起与它相关的案件。我国警方日前联手多国执法机构打击勒索软件团伙Akira，查封了设在本地、相信为团伙犯罪活动提供支持的网络基础设施。
 
@@ -2190,9 +2230,9 @@ The IOC Executive Board has decided on the first 38 disciplines to be recommende
 
 这次由欧洲刑警组织及欧洲检察署（Eurojust）协调的行动，共有13个国家参与，包括新加坡、美国、英国、日本、德国及法国等。各国执法人员共查封或阻断超过300个服务器和域名，并在罗马尼亚逮捕一名嫌犯。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa8bec0f2e5d69c39fd7e12eff57429a93f0c27a2b070002b73a87c90dbab5958&q=75" alt="杨莉明：网安事故大增 加强防御刻不容缓"></div><p align="center"><em>杨莉明：网安事故大增 加强防御刻不容缓</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/a8bec0f2e5d69c39fd7e12eff57429a93f0c27a2b070002b73a87c90dbab5958?w=800&ssl=1&quality=75" alt="杨莉明：网安事故大增 加强防御刻不容缓"></div><p align="center"><em>杨莉明：网安事故大增 加强防御刻不容缓</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9049921d08cd2407b7f06143ef3612ed08318b4576f68e5eb854d8cea5f02fef&q=75" alt="杨莉明：去年全球勒索软件个案增逾五成 AI加剧威胁"></div><p align="center"><em>杨莉明：去年全球勒索软件个案增逾五成 AI加剧威胁</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/9049921d08cd2407b7f06143ef3612ed08318b4576f68e5eb854d8cea5f02fef?w=800&ssl=1&quality=75" alt="杨莉明：去年全球勒索软件个案增逾五成 AI加剧威胁"></div><p align="center"><em>杨莉明：去年全球勒索软件个案增逾五成 AI加剧威胁</em></p>
 
 据网络安全新闻网站BleepingComputer报道，在罗马尼亚落网的是一名25岁乌克兰籍男子，他涉嫌为Akira及其他网络犯罪团伙提供网络托管服务，协助犯罪分子逃避执法机构追查。
 
@@ -2222,7 +2262,7 @@ Akira过去也曾在本地引起关注。2024年4月，本地律师事务所旭�
 
 *2026-12-15 16:48｜姚可嘉*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fee76d299e6fb19ef6e869768c7dc8ea5c7fe71ac7d5cf69e855827d692b7181c%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="被告莫哈默乌马在酒廊喝酒时，趁女服务员离开往酒里下药，他12月15日在国家法院被治罪。 （海峡时报）"></div><p align="center"><em>被告莫哈默乌马在酒廊喝酒时，趁女服务员离开往酒里下药，他12月15日在国家法院被治罪。 （海峡时报）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/ee76d299e6fb19ef6e869768c7dc8ea5c7fe71ac7d5cf69e855827d692b7181c?w=800&ssl=1&quality=75" alt="被告莫哈默乌马在酒廊喝酒时，趁女服务员离开往酒里下药，他12月15日在国家法院被治罪。 （海峡时报）"></div><p align="center"><em>被告莫哈默乌马在酒廊喝酒时，趁女服务员离开往酒里下药，他12月15日在国家法院被治罪。 （海峡时报）</em></p>
 
 一名警员到酒廊喝酒，竟趁女服务员离桌招待其他顾客时，往她的酒杯里下药。女服务员及时发现杯中掺了药丸，令警员阴谋败露，被判坐牢11个月。
 
@@ -2234,9 +2274,9 @@ Akira过去也曾在本地引起关注。2024年4月，本地律师事务所旭�
 
 两人晚上11时许抵达酒廊，被告点了一瓶威士忌，边喝边与友人聊天。这名女服务员负责招待被告这桌，不时与两人交谈并斟酒。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F22789308bcc5668cabe07617cd0cc9f08b26aea67e1259532abd2aa8b71e6252&q=75" alt="女子组屋附近遭陌生男非礼 警方凭电眼同日捕37岁男"></div><p align="center"><em>女子组屋附近遭陌生男非礼 警方凭电眼同日捕37岁男</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/22789308bcc5668cabe07617cd0cc9f08b26aea67e1259532abd2aa8b71e6252?w=800&ssl=1&quality=75" alt="女子组屋附近遭陌生男非礼 警方凭电眼同日捕37岁男"></div><p align="center"><em>女子组屋附近遭陌生男非礼 警方凭电眼同日捕37岁男</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fde02bf71a3eefd2e1b67843e85e735921e4212de9f31e1a5cc29bbbfe27954e8&q=75" alt="下午入境晚上破门 34岁中国籍男子押回现场重组"></div><p align="center"><em>下午入境晚上破门 34岁中国籍男子押回现场重组</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/de02bf71a3eefd2e1b67843e85e735921e4212de9f31e1a5cc29bbbfe27954e8?w=800&ssl=1&quality=75" alt="下午入境晚上破门 34岁中国籍男子押回现场重组"></div><p align="center"><em>下午入境晚上破门 34岁中国籍男子押回现场重组</em></p>
 
 两人在午夜过后离开酒廊，但被告在大约20分钟后独自返回，邀那名女服务员喝一杯。服务员征得经理同意后，趁招待其他顾客的间隙陪被告喝酒。期间，被告向她倾诉私事，并透露自己是警员。
 
@@ -2272,7 +2312,7 @@ Akira过去也曾在本地引起关注。2024年4月，本地律师事务所旭�
 
 陆交局上月查处184违规行为 整治青少年滋扰骑行
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff434a72f9bd1403da908e04ce82613aad7269822a26479fa587730b676704fff%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="陆路交通管理局执法人员11月在全岛展开执法行动，针对盛港和榜鹅等地频繁出现、造成滋扰的青少年骑行群体进行整治。 （取自陆交局脸书）"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/f434a72f9bd1403da908e04ce82613aad7269822a26479fa587730b676704fff?w=800&ssl=1&quality=75" alt="陆路交通管理局执法人员11月在全岛展开执法行动，针对盛港和榜鹅等地频繁出现、造成滋扰的青少年骑行群体进行整治。 （取自陆交局脸书）"></div>
 
 陆路交通管理局执法人员11月在全岛展开执法行动，针对盛港和榜鹅等地频繁出现、造成滋扰的青少年骑行群体进行整治。 （取自陆交局脸书）
 
@@ -2284,11 +2324,11 @@ Akira过去也曾在本地引起关注。2024年4月，本地律师事务所旭�
 
 逾50青少年夜骑占四车道 陆交局截查扣车引争议
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe39f2582afad742ea78372ed14f8389e4a9f9bbd942c17d3b1494d102a791c9c&q=75" alt="逾50青少年夜骑占四车道 陆交局截查扣车引争议"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/e39f2582afad742ea78372ed14f8389e4a9f9bbd942c17d3b1494d102a791c9c?w=800&ssl=1&quality=75" alt="逾50青少年夜骑占四车道 陆交局截查扣车引争议"></div>
 
 50名青少年深夜结伴骑行占据四车道 网民忧安全
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb23d6dcf895e56e417ca34eda37773794c96b05027d1319efa07d55fac442513&q=75" alt="50名青少年深夜结伴骑行占据四车道 网民忧安全"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b23d6dcf895e56e417ca34eda37773794c96b05027d1319efa07d55fac442513?w=800&ssl=1&quality=75" alt="50名青少年深夜结伴骑行占据四车道 网民忧安全"></div>
 
 趁女服务员离桌往酒杯下药 警员判监11个月
 
@@ -2300,7 +2340,7 @@ Akira过去也曾在本地引起关注。2024年4月，本地律师事务所旭�
 
 *2026-12-15 15:49｜曾薪机*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd64f937060149c79da2a9704386d02898222b8dcf1beecdefeb8b7be09ceb154%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="新捷运巴士疑自行打滑后撞上分界堤。 （取自Telegram）"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/d64f937060149c79da2a9704386d02898222b8dcf1beecdefeb8b7be09ceb154?w=800&ssl=1&quality=75" alt="新捷运巴士疑自行打滑后撞上分界堤。 （取自Telegram）"></div>
 
 新捷运巴士疑自行打滑后撞上分界堤。 （取自Telegram）
 
@@ -2314,9 +2354,9 @@ Akira过去也曾在本地引起关注。2024年4月，本地律师事务所旭�
 
 宏茂桥巴士疑打滑撞毁栏杆 冲草坪半车身陷沟渠
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F88bf18c6e729cc048e011e2806117d5e4e8310510cfcd7c6b9103a6a3e63e3dd&q=65" alt="宏茂桥巴士疑打滑撞毁栏杆 冲草坪半车身陷沟渠"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/88bf18c6e729cc048e011e2806117d5e4e8310510cfcd7c6b9103a6a3e63e3dd?w=800&ssl=1&quality=70" alt="宏茂桥巴士疑打滑撞毁栏杆 冲草坪半车身陷沟渠"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F74ec11a40cff7420074de649f5ff3a270e0d655caa8f620b5dfaaf3b92a58c06&q=75" alt="汽车疑打滑后冲上巴士站 男驾驶人助查"></div><p align="center"><em>汽车疑打滑后冲上巴士站 男驾驶人助查</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/74ec11a40cff7420074de649f5ff3a270e0d655caa8f620b5dfaaf3b92a58c06?w=800&ssl=1&quality=75" alt="汽车疑打滑后冲上巴士站 男驾驶人助查"></div><p align="center"><em>汽车疑打滑后冲上巴士站 男驾驶人助查</em></p>
 
 新捷运发言人吴秀贤回复《新明日报》询问时指出，车祸没有造成任何人受伤，新捷运对所有被影响的乘客和驾驶人士所造成的不便深表歉意。目前公司也正协助警方调查。
 
@@ -2330,7 +2370,7 @@ Akira过去也曾在本地引起关注。2024年4月，本地律师事务所旭�
 
 *2026-12-15 15:47｜王丝绮*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa51453cd17b9e0da9265243fc706844abf43b90c2eaedc357b01439a8f36b617%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="男骑士和女骑士在清醒状态下送院。 （读者提供）"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/a51453cd17b9e0da9265243fc706844abf43b90c2eaedc357b01439a8f36b617?w=800&ssl=1&quality=75" alt="男骑士和女骑士在清醒状态下送院。 （读者提供）"></div>
 
 男骑士和女骑士在清醒状态下送院。 （读者提供）
 
@@ -2344,11 +2384,11 @@ Akira过去也曾在本地引起关注。2024年4月，本地律师事务所旭�
 
 被车撞昏迷 醒来躺车内 妇女报警疑男驾驶“假好心”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2Ff0dbb4c4ee9732fbfb7487a78f56547f4fbb8dbebc2c98e9448426937f845f06&q=75" alt="被车撞昏迷 醒来躺车内 妇女报警疑男驾驶“假好心”"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/f0dbb4c4ee9732fbfb7487a78f56547f4fbb8dbebc2c98e9448426937f845f06?w=800&ssl=1&quality=75" alt="被车撞昏迷 醒来躺车内 妇女报警疑男驾驶“假好心”"></div>
 
 大白天冲路堤撞交通灯 男驾驶涉酒精或药物影响下开车被捕
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd4ca5debe19958ed3c566493af4907b552656f84d212dfb2ec2180fe6054d9ee&q=75" alt="大白天冲路堤撞交通灯 男驾驶涉酒精或药物影响下开车被捕"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/d4ca5debe19958ed3c566493af4907b552656f84d212dfb2ec2180fe6054d9ee?w=800&ssl=1&quality=75" alt="大白天冲路堤撞交通灯 男驾驶涉酒精或药物影响下开车被捕"></div>
 
 標籤：民生民声、车祸、电单车、连环车祸
 
@@ -2358,7 +2398,7 @@ Akira过去也曾在本地引起关注。2024年4月，本地律师事务所旭�
 
 *2026-12-15 15:34｜李高乐*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2Fbc95c24ae03eb4e8e1610c89573154fbab42eca0f910565858b25d58708a914e%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="女屋主囤积成瘾，家中几乎堆满杂物。 （曾美玲摄）"></div><p align="center"><em>女屋主囤积成瘾，家中几乎堆满杂物。 （曾美玲摄）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/bc95c24ae03eb4e8e1610c89573154fbab42eca0f910565858b25d58708a914e?w=800&ssl=1&quality=75" alt="女屋主囤积成瘾，家中几乎堆满杂物。 （曾美玲摄）"></div><p align="center"><em>女屋主囤积成瘾，家中几乎堆满杂物。 （曾美玲摄）</em></p>
 
 妹妹独居囤积成瘾，数十年来与垃圾共处一室，兄姐召来义工团协助，过程中又哄又骗，施障眼法、调虎离山之计，希望还原房子原貌，改变妹妹心态。
 
@@ -2370,9 +2410,9 @@ Akira过去也曾在本地引起关注。2024年4月，本地律师事务所旭�
 
 不愿透露姓名的哥哥说，原本一家人住在上述单位数十载，无奈妹妹变本加厉，将杂物堆满单位，导致其他家人必须搬走。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F7b4f46068c6809e8ff443da8b11062ce2e9fdb26757171de07117682eacb0830&q=75" alt="义工清理“垃圾屋”八小时 清出2000元现金"></div><p align="center"><em>义工清理“垃圾屋”八小时 清出2000元现金</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/7b4f46068c6809e8ff443da8b11062ce2e9fdb26757171de07117682eacb0830?w=800&ssl=1&quality=75" alt="义工清理“垃圾屋”八小时 清出2000元现金"></div><p align="center"><em>义工清理“垃圾屋”八小时 清出2000元现金</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F04a04a0e6de12160e032a69535970391a6704b41bbcbef49e586b0506b062672&q=75" alt="阿叔家变“垃圾屋”睡走廊楼梯口 邻居喊苦报警六次"></div><p align="center"><em>阿叔家变“垃圾屋”睡走廊楼梯口 邻居喊苦报警六次</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/04a04a0e6de12160e032a69535970391a6704b41bbcbef49e586b0506b062672?w=800&ssl=1&quality=75" alt="阿叔家变“垃圾屋”睡走廊楼梯口 邻居喊苦报警六次"></div><p align="center"><em>阿叔家变“垃圾屋”睡走廊楼梯口 邻居喊苦报警六次</em></p>
 
 “她喜欢收（旧货），但她很懒惰，东西只进不出。我们越爱她，她就越过分，身为家人，有这样的亲人真的是进退两难，对她真的很失望。”
 
@@ -2400,7 +2440,7 @@ Akira过去也曾在本地引起关注。2024年4月，本地律师事务所旭�
 
 *2026-12-15 15:25｜黄于殷*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F28a18535a31b081a5528ed9284c4706fc60eb2084f417bf76d60515725d1cfbe%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="印度靛蓝航空值机处显示“系统故障”。 （读者提供）"></div><p align="center"><em>印度靛蓝航空值机处显示“系统故障”。 （读者提供）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/28a18535a31b081a5528ed9284c4706fc60eb2084f417bf76d60515725d1cfbe?w=800&ssl=1&quality=75" alt="印度靛蓝航空值机处显示“系统故障”。 （读者提供）"></div><p align="center"><em>印度靛蓝航空值机处显示“系统故障”。 （读者提供）</em></p>
 
 印度靛蓝航空（IndiGo）因系统故障，不少航班受影响，现场人手不足，甚至需要手写登机证，有乘客凌晨2时抵达机场，岂料航班延迟五小时。
 
@@ -2412,9 +2452,9 @@ Akira过去也曾在本地引起关注。2024年4月，本地律师事务所旭�
 
 不过，由于现场仅有两三名工作人员，还必须以手写方式办理登机证及行李托运，令大家疲惫不堪。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa107672b606511551bcf017a255a419dd751b75baca3826f477696b8ca01de17&q=75" alt="全球系统故障使樟宜机场自助值机停摆近三小时 多个登机柜台排长龙"></div><p align="center"><em>全球系统故障使樟宜机场自助值机停摆近三小时 多个登机柜台排长龙</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/a107672b606511551bcf017a255a419dd751b75baca3826f477696b8ca01de17?w=800&ssl=1&quality=75" alt="全球系统故障使樟宜机场自助值机停摆近三小时 多个登机柜台排长龙"></div><p align="center"><em>全球系统故障使樟宜机场自助值机停摆近三小时 多个登机柜台排长龙</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa0d0613f0b000f4eafa3fd22b594c5abcaa2e1165943b2b5c6b31332e03e6ded&q=75" alt="英国空管系统故障致逾千航班取消或备降 新航四航班受影响"></div><p align="center"><em>英国空管系统故障致逾千航班取消或备降 新航四航班受影响</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/a0d0613f0b000f4eafa3fd22b594c5abcaa2e1165943b2b5c6b31332e03e6ded?w=800&ssl=1&quality=75" alt="英国空管系统故障致逾千航班取消或备降 新航四航班受影响"></div><p align="center"><em>英国空管系统故障致逾千航班取消或备降 新航四航班受影响</em></p>
 
 “航班有约160多名乘客，直到早上8点半，还有约40多人无法抵达登机口，大家都很累。”
 
@@ -2434,7 +2474,7 @@ Akira过去也曾在本地引起关注。2024年4月，本地律师事务所旭�
 
 *2026-12-15 15:22｜管雅凡*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F8b8e4f7003576903eb3fd53ad1101ffc3acd9542e01037e74e171fbcf4831641%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="根据案情，被告住在中部的一座组屋，与同层一户邻居有纠纷。图为被告到邻居单位外。 （受访者提供）"></div><p align="center"><em>根据案情，被告住在中部的一座组屋，与同层一户邻居有纠纷。图为被告到邻居单位外。 （受访者提供）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/8b8e4f7003576903eb3fd53ad1101ffc3acd9542e01037e74e171fbcf4831641?w=800&ssl=1&quality=75" alt="根据案情，被告住在中部的一座组屋，与同层一户邻居有纠纷。图为被告到邻居单位外。 （受访者提供）"></div><p align="center"><em>根据案情，被告住在中部的一座组屋，与同层一户邻居有纠纷。图为被告到邻居单位外。 （受访者提供）</em></p>
 
 68岁妇女与邻居发生纠纷，法庭发出保护令，禁止她拍摄邻居一家人的照片或视频。妇女不仅违反保护令偷拍邻居母女，还在警方上门调查时抢走警员手中的记忆卡、朝警员踢腿，甚至出言威胁，星期一（12月14日）判监九周。
 
@@ -2446,9 +2486,9 @@ Akira过去也曾在本地引起关注。2024年4月，本地律师事务所旭�
 
 法庭于今年1月20日发出加速保护令，禁止被告拍摄邻居一家三口的照片或视频。保护令有效至今年12月31日。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2Fd971787ad796d91732c69037bacb4c5983e1de78ef455d5767f24802273ae08a&q=75" alt="男子诉邻犬屡门前拉屎 忍两年投诉无果"></div><p align="center"><em>男子诉邻犬屡门前拉屎 忍两年投诉无果</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/d971787ad796d91732c69037bacb4c5983e1de78ef455d5767f24802273ae08a?w=800&ssl=1&quality=75" alt="男子诉邻犬屡门前拉屎 忍两年投诉无果"></div><p align="center"><em>男子诉邻犬屡门前拉屎 忍两年投诉无果</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F9b8fab8a57fab92ec27b6847a4eb1c1ca62630d7978ae2f9b2f786adec5db93e&q=75" alt="69岁伯违反保护令 敲罐唱歌扰邻罪成"></div><p align="center"><em>69岁伯违反保护令 敲罐唱歌扰邻罪成</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/9b8fab8a57fab92ec27b6847a4eb1c1ca62630d7978ae2f9b2f786adec5db93e?w=800&ssl=1&quality=75" alt="69岁伯违反保护令 敲罐唱歌扰邻罪成"></div><p align="center"><em>69岁伯违反保护令 敲罐唱歌扰邻罪成</em></p>
 
 今年3月13日下午，被告拨打999报警，称邻居安装摄像头偷拍她，还骂她“变态”，令她感到压力。警员到场后，被告透露自己当天曾拍下邻居妻子和女儿离开住家的画面。警员因此通知她，将取走她的手机及里面的记忆卡。
 
@@ -2468,7 +2508,7 @@ Akira过去也曾在本地引起关注。2024年4月，本地律师事务所旭�
 
 *2026-12-15 15:21｜李嘉敏*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb7aa98d9761b8abf02da03c20db534529eae1b4eec42530b76063aed68a733c5%3Fo%3Dzbimg%26oloc%3Dse&q=60" alt="新加坡科技设计大学气候适应研究中心希望收集到10公吨的贝壳，在海岸建造50米的活礁，以减弱海浪拍岸的冲击力，也为海洋生物提供栖息地。图为研究员将收到的贝壳洗净后放在阳光下曝晒。 （新加坡科技设计大学气候适应研究中心提供）"></div><p align="center"><em>新加坡科技设计大学气候适应研究中心希望收集到10公吨的贝壳，在海岸建造50米的活礁，以减弱海浪拍岸的冲击力，也为海洋生物提供栖息地。图为研究员将收到的贝壳洗净后放在阳光下曝晒。 （新加坡科技设计大学气候适应研究中心提供）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b7aa98d9761b8abf02da03c20db534529eae1b4eec42530b76063aed68a733c5?w=800&ssl=1&quality=70" alt="新加坡科技设计大学气候适应研究中心希望收集到10公吨的贝壳，在海岸建造50米的活礁，以减弱海浪拍岸的冲击力，也为海洋生物提供栖息地。图为研究员将收到的贝壳洗净后放在阳光下曝晒。 （新加坡科技设计大学气候适应研究中心提供）"></div><p align="center"><em>新加坡科技设计大学气候适应研究中心希望收集到10公吨的贝壳，在海岸建造50米的活礁，以减弱海浪拍岸的冲击力，也为海洋生物提供栖息地。图为研究员将收到的贝壳洗净后放在阳光下曝晒。 （新加坡科技设计大学气候适应研究中心提供）</em></p>
 
 贝类海鲜是本地人常吃的美食，餐后留下的贝壳如今有大用，可以成为保护我国海岸线的好东西。
 
@@ -2478,13 +2518,13 @@ Akira过去也曾在本地引起关注。2024年4月，本地律师事务所旭�
 
 研究团队会把收集到的贝壳清洗、晒干，再装入特制钢笼，沿着海岸部署，形成活体防波堤，以减弱海浪冲击力。由于贝壳富含碳酸钙，还可供牡蛎幼体和其他海洋生物附着，促进海洋生物繁衍生长。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fef3a4ccf06f1888a8eb2aa9776d811b7d829101cc19cf4bc86467a6c6b2d012b&q=75" alt="气候适应研究中心将收集到的贻贝壳洗净后铺开晒干。除了餐饮业者，公众、学校及社区团体都可报名成为志愿者，协助收集和处理贝壳。（新加坡科技设计大学气候适应研究中心提供）"></div><p align="center"><em>气候适应研究中心将收集到的贻贝壳洗净后铺开晒干。除了餐饮业者，公众、学校及社区团体都可报名成为志愿者，协助收集和处理贝壳。（新加坡科技设计大学气候适应研究中心提供）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/ef3a4ccf06f1888a8eb2aa9776d811b7d829101cc19cf4bc86467a6c6b2d012b?w=800&ssl=1&quality=75" alt="气候适应研究中心将收集到的贻贝壳洗净后铺开晒干。除了餐饮业者，公众、学校及社区团体都可报名成为志愿者，协助收集和处理贝壳。（新加坡科技设计大学气候适应研究中心提供）"></div><p align="center"><em>气候适应研究中心将收集到的贻贝壳洗净后铺开晒干。除了餐饮业者，公众、学校及社区团体都可报名成为志愿者，协助收集和处理贝壳。（新加坡科技设计大学气候适应研究中心提供）</em></p>
 
 文告指出，气候变化使海平面上升和海岸侵蚀加剧，新加坡等岛国首当其冲。目前，我国约70%的海岸线已有海堤和防波堤等设施保护，但仍须探索更多可兼顾海岸防护与海洋生态保育的方案，辅助现有设施。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe81d46458fc99e5bb628550dd2205a30763f38c0b6280f07e1b6c93a958dba21&q=75" alt="海洋环境变化难料 黄丹威：科研和人才培养不能停"></div><p align="center"><em>海洋环境变化难料 黄丹威：科研和人才培养不能停</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/e81d46458fc99e5bb628550dd2205a30763f38c0b6280f07e1b6c93a958dba21?w=800&ssl=1&quality=75" alt="海洋环境变化难料 黄丹威：科研和人才培养不能停"></div><p align="center"><em>海洋环境变化难料 黄丹威：科研和人才培养不能停</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdd8b51ec98f27b06f173356cf4410292e1909523f9ef792a2b25c3b8e5662899&q=75" alt="“西部岛屿”计划引环保忧虑 本地六成珊瑚礁或永久消失"></div><p align="center"><em>“西部岛屿”计划引环保忧虑 本地六成珊瑚礁或永久消失</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/dd8b51ec98f27b06f173356cf4410292e1909523f9ef792a2b25c3b8e5662899?w=800&ssl=1&quality=75" alt="“西部岛屿”计划引环保忧虑 本地六成珊瑚礁或永久消失"></div><p align="center"><em>“西部岛屿”计划引环保忧虑 本地六成珊瑚礁或永久消失</em></p>
 
 气候适应研究中心主任卡斯特罗（Eva Castro）教授指出，活礁与传统的海岸防护设施不同，它可随着海洋生物的附着和生长不断发展，有利于海岸防护与生态修复。
 
@@ -2504,7 +2544,7 @@ Avant Fine Foods大约一个半月前参与，每周捐赠30公斤至50公斤的
 
 *2026-12-15 14:27｜苏秉苓*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc088c96b09d779332f4103205c2f1a13990e888f40f3efe9e53242f528ccf170%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="作为防弹少年团演唱会宣传活动之一，新加坡国家博物馆的标志性建筑外墙从12月16日至23日亮起红灯。 （档案照片）"></div><p align="center"><em>作为防弹少年团演唱会宣传活动之一，新加坡国家博物馆的标志性建筑外墙从12月16日至23日亮起红灯。 （档案照片）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c088c96b09d779332f4103205c2f1a13990e888f40f3efe9e53242f528ccf170?w=800&ssl=1&quality=75" alt="作为防弹少年团演唱会宣传活动之一，新加坡国家博物馆的标志性建筑外墙从12月16日至23日亮起红灯。 （档案照片）"></div><p align="center"><em>作为防弹少年团演唱会宣传活动之一，新加坡国家博物馆的标志性建筑外墙从12月16日至23日亮起红灯。 （档案照片）</em></p>
 
 我国11月入境旅客人次同比减少7%，无法持续10月的上升趋势，再次出现跌势。
 
@@ -2516,9 +2556,9 @@ Avant Fine Foods大约一个半月前参与，每周捐赠30公斤至50公斤的
 
 旅游局指出，印度与马来西亚旅客增加，主要是受节庆家庭出游，以及 游轮 旅游所带动。屠妖节从去年10月移至今年11月，又遇上印马两地学校假期，方便旅客安排较长的海外家庭出游。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9404069b8741c72ba767184d8bc0e5faa0cac252432b673fda23d5ac0af979d6&q=75" alt="F1赛事带动 10月到访新加坡旅客同比增1%"></div><p align="center"><em>F1赛事带动 10月到访新加坡旅客同比增1%</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/9404069b8741c72ba767184d8bc0e5faa0cac252432b673fda23d5ac0af979d6?w=800&ssl=1&quality=75" alt="F1赛事带动 10月到访新加坡旅客同比增1%"></div><p align="center"><em>F1赛事带动 10月到访新加坡旅客同比增1%</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9a02cd7067a98b30387f15506cc519902bb2f7092a9f7130e45684eed5069225&q=70" alt="我国9月到访国际旅客同比减少2% 上半年旅游收益略减"></div><p align="center"><em>我国9月到访国际旅客同比减少2% 上半年旅游收益略减</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/9a02cd7067a98b30387f15506cc519902bb2f7092a9f7130e45684eed5069225?w=800&ssl=1&quality=75" alt="我国9月到访国际旅客同比减少2% 上半年旅游收益略减"></div><p align="center"><em>我国9月到访国际旅客同比减少2% 上半年旅游收益略减</em></p>
 
 此外，旅游业者适时与MakeMyTrip、靛蓝航空（IndiGo）和Cleartrip等主要旅游伙伴合作，配合节庆推动入境客流，进一步带动印度旅客的出行需求。
 
@@ -2536,99 +2576,73 @@ Avant Fine Foods大约一个半月前参与，每周捐赠30公斤至50公斤的
 
 
 ---
-### 潜餐馆撬保险箱不果 男子偷相机摄像机
+### 特朗普称将设法说服习近平 让中国再订购250架波音飞机
 
-*2026-12-15 14:25｜管雅凡*
+*2026-12-16 11:07｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2Fb3d581c137c49d8c39ccbd1fd4cd1c5e3263fd7898a76123f057524ec5a85d70%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="小偷试图撬开保险箱（左），后来拿着三个包包离开。 （受访者提供）"></div><p align="center"><em>小偷试图撬开保险箱（左），后来拿着三个包包离开。 （受访者提供）</em></p>
+特朗普称将设法说服习近平 让中国再订购250架波音飞机
 
-越南餐馆遭行窃，男子试图撬保险箱不果，偷走柜台价值约8000元的相机和摄像机，全程被电眼拍下。
+美国总统特朗普说，他将设法说服中国国家主席习近平，让中国再订购250架波音飞机。
 
-这起窃案于本月5日早上7时许发生，地点是阿裕尼地铁站附近的一家越南餐馆。
+路透社星期二（12月15日）晚报道这则消息。
 
-餐馆老板娘陈玉富（38岁）告诉《新明日报》记者，她四年前购买一套高级相机，平时用来为餐馆的食物拍照。
+中国南方航空旗下的厦门航空此前同意购买50架波音737 MAX 8客机，按目录价格计算，总值约74亿美元（95亿新元）。这是波音近10年来获得的最大一笔中国飞机订单。
 
-“我们也会举办晚宴等活动，因此我还有一台摄像机，可以帮顾客记录美好时光。这些器材平时都放在柜台旁的保险箱附近。”
+据路透社报道，南航11月24日公告称，这批客机计划于2031年至2034年分批交付，交易仍须获得公司股东及中国相关政府部门批准。
 
-她说，她星期一（12月14日）下午想用相机拍摄食物时，才发现相机和摄像机等器材不翼而飞。
+南航指出，此次采购将有助于厦航把握转场至新建厦门翔安国际机场的发展机遇，支持福建航空枢纽建设，并优化机队结构。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa76f8962cde7406f1ae6d9bff9bf6e6d2839a96396a99315810b641b4845a4ec&q=75" alt="偷电单车兜风被车主撞见 三少年落网最小15岁"></div><p align="center"><em>偷电单车兜风被车主撞见 三少年落网最小15岁</em></p>
+厦航订购50架客机 波音获近10年来最大中国订单
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa28fa0a66808e65fa702f49061f1376bad0856b4f177e093969ee41e026631c3&q=75" alt="餐饮业经理“到处偷” 偷百瓶酒转售盗刷老板信用卡"></div><p align="center"><em>餐饮业经理“到处偷” 偷百瓶酒转售盗刷老板信用卡</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/10429c57194a495b9442edfa3bb94938b457da464eec825b1e90069b79eb8cdd?w=800&ssl=1&quality=75" alt="厦航订购50架客机 波音获近10年来最大中国订单"></div>
 
-“我在员工群聊询问，大家都说没有注意到。后来我们翻看电眼画面，才发现一名男子在一个多星期前潜入店内偷东西。”
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/cdacdaff54ab846f663519471a21d6ea322909733da3591330997c43172b5cf4?w=800&ssl=1&quality=75" alt="特朗普预计中国将添购250架波音飞机"></div><p align="center"><em>特朗普预计中国将添购250架波音飞机</em></p>
 
-根据电眼画面，一名头戴帽子、背着斜挎包的男子从后门进入餐馆，随后径直走向柜台旁的保险箱，还试图将它打开。
+自2017年以来，受中美贸易紧张局势影响，波音几乎无法从全球第二大航空市场中国获得新订单，但仍在交付此前订单中的飞机。
 
-一般相信，男子无法撬开保险箱，最终拿走放在保险箱旁的三个包。
+今年5月，特朗普与习近平在北京举行峰会期间，中国承诺购买200架波音客机。
 
-陈玉富说，三个包内分别装着一套高级相机、一台摄像机和一个闪光灯，总值约8000元。
+特朗普为习近平设私人晚宴 持续两个半小时后结束
 
-“看了电眼画面后，我觉得很后怕。毕竟电眼画面只能保存一个月，幸好及时发现。”
-
-她也说，餐馆三年前在此处开业以来，从未发生过盗窃事件。
-
-“我们的营业时间是上午11时至凌晨5时，小偷选择早上7时来，而且看起来对店内环境很熟悉，感觉他应该事先观察过。”
-
-不过，员工们看过电眼画面后，无法认出男子的身份。
-
-完整报道，请翻阅2026年12月15日的《新明日报》。
-
-標籤：民生民声、餐馆、电眼、偷窃、阿裕尼
+標籤：波音公司、中美关系
 
 
 ---
-### G20峰会场边 黄循财总理与多名外国领导人展开双边会晤
+### 特朗普为习近平设私人晚宴 持续两个半小时后结束
 
-*2026-12-15 13:48｜陈可扬*
+*2026-12-16 10:29｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2ae4a3110c6a384d586d64fa739cdbc4d6aa604b58e48d1778ef894328c2fb44%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="今年有30多个国家的领导人或代表出席在美国佛罗里达州迈阿密举行的二十国集团领导人峰会，为各国领袖的场边外交创造条件。 （数码部提供）"></div><p align="center"><em>今年有30多个国家的领导人或代表出席在美国佛罗里达州迈阿密举行的二十国集团领导人峰会，为各国领袖的场边外交创造条件。 （数码部提供）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/80a9d7122526439f5b00f4cb118fb596e06e1fd815603d45b7790bf3924712df?w=800&ssl=1&quality=75" alt="在美国迈阿密举行的二十国集团（G20）峰会结束后，美国总统特朗普当地时间星期二（12月15日）晚设私人晚宴款待中国国家主席习近平。习近平（左）抵达多拉尔度假村参加晚宴时，受到特朗普迎接。 （路透社）"></div><p align="center"><em>在美国迈阿密举行的二十国集团（G20）峰会结束后，美国总统特朗普当地时间星期二（12月15日）晚设私人晚宴款待中国国家主席习近平。习近平（左）抵达多拉尔度假村参加晚宴时，受到特朗普迎接。 （路透社）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc799ca605f07991f973fca7ba1ccf05b9246948b3846828ac09f49caa453cfa4&q=75" alt="总理兼财政部长黄循财（右）美东时间星期一（12月14日）在二十国集团领导人峰会场边，同挪威首相斯特勒会面。（数码部提供）"></div><p align="center"><em>总理兼财政部长黄循财（右）美东时间星期一（12月14日）在二十国集团领导人峰会场边，同挪威首相斯特勒会面。（数码部提供）</em></p>
+在美国迈阿密举行的二十国集团（G20）峰会结束后，美国总统特朗普当地时间星期二（12月15日）晚设私人晚宴款待中国国家主席习近平。晚宴持续两个半小时后结束。
 
-新加坡与芬兰和挪威这两个北欧国家有着许多共同之处，包括对自由开放贸易和以规则为基础国际秩序的坚定承诺，以及对利用创新科技改善民生的共同信念。
+据彭博社报道，当习近平抵达多拉尔度假村参加晚宴时，特朗普热情迎接习近平，拍了拍他的后背，并称他为“我的朋友”。
 
-继前一天（12月13日）同芬兰总统斯图布（Alexander Stubb）会面后， 黄循财 总理在 二十国集团 领导人峰会首日，也在场边同挪威首相斯特勒（Jonas Gahr Støre）会面。黄总理在脸书发文说，我国和芬兰与挪威作为志同道合的伙伴，正在积极探索新的合作途径。
+一名白宫官员透露，两人共进晚餐两个半小时多一点，之后特朗普冒雨离开。目前尚无关于他们谈话内容的任何消息。
 
-他说：“新加坡很高兴能够支持芬兰与挪威联合发起的前沿人工智能模型管控倡议。我们在数码经济、清洁能源与经济韧性等领域也有广泛的合作空间。”
+此次G20峰会是两人今年的第四次双边会晤，如此频繁的高层外交接触，凸显特朗普及其幕僚如何将美中关系置于优先地位，这一点在他的出访日程中也有所体现。特朗普此前在5月对中国进行国事访问，并于9月在白宫接待习近平夫妇 。上个月，两人又在中国深圳再次会面。预计此次G20将是他们今年的最后一次会晤。
 
-黄总理还说，在推动落实亚细安电网的过程中，也可以借鉴北欧国家在电力市场互联互通的宝贵经验。“我期待进一步深化与芬兰和挪威的双边关系，并与更广泛的北欧地区，建立更紧密的伙伴关系。”
+在G20峰会期间，习近平经常出现在特朗普身旁。星期一（12月14日）的集体合影中，习近平站在特朗普身侧；随后在峰会两天的全体会议上，他都坐在特朗普旁边。星期一的G20晚宴上，习近平也坐在特朗普身旁。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4245dd088cdc623e2d2bd0523c5d1ae10e702444e2b696c851101d69d88da00a&q=75" alt="黄总理（左）和欧盟委员会主席冯德莱恩在二十国集团领导人峰会场边会晤，讨论双方如何加强合作。（外交部提供）"></div><p align="center"><em>黄总理（左）和欧盟委员会主席冯德莱恩在二十国集团领导人峰会场边会晤，讨论双方如何加强合作。（外交部提供）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/1f90882ee0fb3ccdfd41f95601dd78a7b236e3c0cf0ab9f3b301c129c9677dfb?w=800&ssl=1&quality=75" alt="G20领导人大合影暗藏玄机 特朗普让习近平成全场焦点"></div><p align="center"><em>G20领导人大合影暗藏玄机 特朗普让习近平成全场焦点</em></p>
 
-黄总理和欧盟委员会主席 冯德莱恩 已是旧识。黄总理在脸书发文说，他很高兴同对方叙旧交流，并讨论如何从双边层面和通过亚细安的渠道，进一步加强新加坡与欧盟的关系。
+尽管两人都试图展现出融洽，但美中关系仍高度紧张，包括在贸易、台湾和人工智能（AI）等问题上。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3ac889cfd59806af6465727ca4787d73b2ba3ed97e6fba93bd8b51a76c2376e7&q=75" alt="黄循财总理会晤芬兰总统斯图布 讨论经贸与人工智能课题"></div><p align="center"><em>黄循财总理会晤芬兰总统斯图布 讨论经贸与人工智能课题</em></p>
+美国晶片巨头英伟达首席执行官黄仁勋与一名据称是中国间谍的人士之间的关系，令外界更加关注美中两国之间的间谍活动，以及双方在AI和技术进步领域争夺主导地位的竞争。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F84fd285f3a5e2f953061747e097880b48c7c13c977ab5e431361ae69c59854ed&q=75" alt="黄循财总理：各国须除障碍勿筑新墙 精简程序降低不必要成本"></div><p align="center"><em>黄循财总理：各国须除障碍勿筑新墙 精简程序降低不必要成本</em></p>
+特朗普在晚宴前称，他将与习近平讨论AI领域的潜在护栏措施，暗示希望任何新增安全保障措施都由双方共同实施。若采取此类措施，将标志着特朗普的立场发生重大转变，因为他长期以来一直反对对AI施加严格限制。
 
-黄总理也指出，新加坡和欧盟的经济伙伴关系持续发展，自《新欧自由贸易协定》2019年生效以来，双方的货物与服务贸易额都出现明显增长，今年2月正式生效的《新欧数码贸易协定》，更是为双方开拓了新的机遇。
+此次晚宴的另一大焦点是可能延长贸易休战协议，目前的协议将于1月10日到期。根据协议，美国暂停对中国加征超高额关税，在2025年双方针锋相对的贸易战引发市场动荡后，维持了局势稳定。如果北京同意延期，将继续暂停对稀土金属的出口管制，并增加农产品采购。
 
-新加坡和欧盟同时也在不断深化经济韧性、新兴科技，以及海事安全等领域的合作。
+特朗普上周称，贸易休战协议将延长，但未透露具体细节，但指中国将购买更多大豆以及此前承诺采购的其他产品。
 
-黄总理指出，2027年是亚细安和欧盟建立对话伙伴关系50周年，而我国将在这一年接任亚细安轮值主席国。“我期待同冯德莱恩主席携手合作，推动两大区域走得更近。”
+星期一的G20峰会凸显了双方的贸易分歧。特朗普盛赞“关税及其他措施”对美国经济产生的积极影响。坐在他身旁的习近平发言时则说：“保护主义保护不出新产业、新就业，也保护不出竞争力。贸易畅通对全球经济‘肌体’健康至关重要。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb3efeb1cc3ab0e06afc3c14eaad9c9687a2c763ab3735eff434a049e46347e91&q=75" alt="黄总理（左）和法国总统马克龙在二十国集团领导人峰会场边会晤，黄总理在脸书发文说，他很高兴能够再次同马克龙会面交流。（林明顺摄）"></div><p align="center"><em>黄总理（左）和法国总统马克龙在二十国集团领导人峰会场边会晤，黄总理在脸书发文说，他很高兴能够再次同马克龙会面交流。（林明顺摄）</em></p>
+北京还威胁要对美国国会正在审议的法案进行报复。这项法案将对英伟达等公司实施新的出口管制，限制向中国出售人工智能晶片和设备。此外，两国在执行此前达成的稀土协议方面也存在分歧。
 
-黄总理在星期一（14日）也会见了法国总统 马克龙 。2025年是新法建交60周年，马克龙当时对我国展开国事访问，与黄总理一起宣布 将两国关系提升至全面战略伙伴关系层级 ，并在香格里拉对话会上发表主旨演讲。
+不过，特朗普星期一还提出了一项可能的协议，允许美国向中国出口原油供其炼制。这项提议可能招致美国国会对华强硬派的反对。外界则怀疑，在乌克兰和伊朗战争导致燃料短缺的背景下，这一安排能否立即缓解市场压力。
 
-黄总理在脸书发文说，很高兴再次与马克龙会面交流。“我们源远流长的友谊，植根于双方对多边主义、自由贸易，以及以规则为基础国际贸易的共同承诺。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe89e64e3a9eb94f43fdc40371809ba8b71d95f4550cc5576a8255f628c166c66&q=75" alt="黄总理（左二）在外交部长维文医生（左一）的陪同下，在二十国集团领导人峰会场边同乌兹别克斯坦总统米尔济约耶夫（右二）见面。这是两人第一次会晤。（林明顺摄）"></div><p align="center"><em>黄总理（左二）在外交部长维文医生（左一）的陪同下，在二十国集团领导人峰会场边同乌兹别克斯坦总统米尔济约耶夫（右二）见面。这是两人第一次会晤。（林明顺摄）</em></p>
-
-此外，黄总理也与乌兹别克斯坦总统米尔济约耶夫首次会面。
-
-黄总理在社媒发文指出，新乌两国将在2027年迎来建交30周年，而两国关系近年来在高层互访频密和经贸合作日益增强的推动下稳步发展。
-
-他也对两国致力于推进自由贸易协定谈判感到欣喜。“这将为两国企业和人民带来更多发展机遇。”
-
-黄总理也说，他和米尔济约耶夫也就如何通过加强贸易、投资与互联互通纽带，拉近东南亚和中亚之间的距离展开讨论。
-
-他说：“随着新加坡2027年出任亚细安轮值主席国，我们期待促成两大区域更紧密的联系。”
-
-黄总理也对乌兹别克斯坦明年接任不结盟运动主席国表示支持，并期待与米尔济约耶夫共同努力，推动双边关系迈上新台阶。
-
-標籤：黄循财、二十国集团（G20）峰会、外交、挪威、欧盟、法国、乌兹别克斯坦、二十国集团（G20）
+標籤：特朗普、习近平、二十国集团（G20）、二十国集团（G20）峰会、中美关系、美中关系、中国、美国
 
 
 ---
@@ -2874,7 +2888,7 @@ G20领导人迈阿密峰会第二阶段会议，当地时间星期二（12月15�
 
 消息：黄仁勋受邀参加G20峰会晚宴 因在公司办公缺席
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/51d11d3271928a5cb82a491f76f8231e0b65769f6ae20bf100c77bdec97bd687?w=800&ssl=1&quality=75" alt="消息：黄仁勋受邀参加G20峰会晚宴 因在公司办公缺席"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F51d11d3271928a5cb82a491f76f8231e0b65769f6ae20bf100c77bdec97bd687&q=75" alt="消息：黄仁勋受邀参加G20峰会晚宴 因在公司办公缺席"></div>
 
 英伟达晶片流向中国 卢特尼克将面对哪五大质问？
 
@@ -2960,7 +2974,7 @@ G20领导人迈阿密峰会第二阶段会议，当地时间星期二（12月15�
 
 <div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/ec363f472de9bf85d806b8638af077a599082b8b51f69bc55a86ad5f34f46de3?w=800&ssl=1&quality=75" alt="双城论坛前夕 蒋万安称“双城好、两岸好” 卢山强调“两岸一家亲”"></div><p align="center"><em>双城论坛前夕 蒋万安称“双城好、两岸好” 卢山强调“两岸一家亲”</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/2e7c40676417c6d2083c335e66cbf7c3e678b973989285696ac16a54be3d429a?w=800&ssl=1&quality=75" alt="台湾首禁上海台办主任赴台参加双城论坛"></div><p align="center"><em>台湾首禁上海台办主任赴台参加双城论坛</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2e7c40676417c6d2083c335e66cbf7c3e678b973989285696ac16a54be3d429a&q=75" alt="台湾首禁上海台办主任赴台参加双城论坛"></div><p align="center"><em>台湾首禁上海台办主任赴台参加双城论坛</em></p>
 
 台北与上海自2010年起每年轮流举办双城论坛，这是目前两岸层级最高的官方交流平台。上海此次派出百人代表团赴台，但上海市台办主任及副主任的赴台申请都未获得台湾方面批准，这是双城论坛历来首次没有上海市台办领导层参与。
 
@@ -2986,7 +3000,7 @@ G20领导人迈阿密峰会第二阶段会议，当地时间星期二（12月15�
 
 他感谢17年来两市历届市府团队开启这条对话之路，并承诺自己一定会坚定地走下去，也特别向“这一次没有办法前来，但一直始终做出贡献的朋友”致谢。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/2e7c40676417c6d2083c335e66cbf7c3e678b973989285696ac16a54be3d429a?w=800&ssl=1&quality=75" alt="台湾首禁上海台办主任赴台参加双城论坛"></div><p align="center"><em>台湾首禁上海台办主任赴台参加双城论坛</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2e7c40676417c6d2083c335e66cbf7c3e678b973989285696ac16a54be3d429a&q=75" alt="台湾首禁上海台办主任赴台参加双城论坛"></div><p align="center"><em>台湾首禁上海台办主任赴台参加双城论坛</em></p>
 
 <div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/1fd45674bdcc6a2d1dc253832848820aa86497acbae42e506c8375c725a51159?w=800&ssl=1&quality=75" alt="台湾政府同意上海团访台参加双城论坛"></div><p align="center"><em>台湾政府同意上海团访台参加双城论坛</em></p>
 
@@ -3012,79 +3026,85 @@ G20领导人迈阿密峰会第二阶段会议，当地时间星期二（12月15�
 
 
 ---
-### 习特G20峰会关税立场相左 分析：双方仍有动力维持密切互动
+### 被拍到与俄外长交谈 鲁比奥捍卫美俄接触
 
-*2026-12-15 21:45｜缪宗翰*
+*2026-12-16 07:40｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe6697c24ccdde4e70d1ccd5d908b7809a4a32803c31b908e9e72444f208e9d85%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="中国国家主席习近平（左）与美国总统特朗普，12月14日在佛罗里达州迈阿密郊区举行的二十国集团（G20）领导人峰会首次全体会议期间，握手致意。 （法新社）"></div><p align="center"><em>中国国家主席习近平（左）与美国总统特朗普，12月14日在佛罗里达州迈阿密郊区举行的二十国集团（G20）领导人峰会首次全体会议期间，握手致意。 （法新社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/731c65c60225371a5a3980544e9c63a87b28295c28776f839bdb88dc34f6fe22?w=800&ssl=1&quality=75" alt="俄罗斯外交部发言人12月15日在Telegram账号发布的照片显示，俄罗斯外长拉夫罗夫与美国国务卿鲁比奥、美国科技富豪马斯克和他的长期伴侣、Neuralink高管齐利斯，以及美国和平使命特使维特科夫，在佛罗里达州棕榈滩海湖庄园举行的G20招待会上交流。 （法新社）"></div><p align="center"><em>俄罗斯外交部发言人12月15日在Telegram账号发布的照片显示，俄罗斯外长拉夫罗夫与美国国务卿鲁比奥、美国科技富豪马斯克和他的长期伴侣、Neuralink高管齐利斯，以及美国和平使命特使维特科夫，在佛罗里达州棕榈滩海湖庄园举行的G20招待会上交流。 （法新社）</em></p>
 
-中美元首今年第四次会晤前夕，双方在二十国集团（G20）峰会上就关税政策针锋相对，但受访学者分析，美国总统特朗普面对日益加重的内政制约，可能转向外交寻求突破；中国国家主席习近平则力求在明年中共二十一大前稳住中美关系，双方都有动力维持密切互动。
+围绕乌克兰和平进程的外交角力在美国迈阿密举行的二十国集团（G20）领导人峰会期间持续升温。美国国务卿鲁比奥被拍到在招待会上与俄外长拉夫罗夫交谈后，称这仅属随意社交，并捍卫美国与俄罗斯的接触。
 
-为期两天的G20峰会星期一（12月14日）在美国佛罗里达州迈阿密西郊城市多拉尔开幕。
+而就在同一天，英国政府因一份泄露的外交密函展开调查，密函直指美国总统特朗普与俄罗斯总统普京的“友谊”，正阻碍俄乌战争的结束。
 
-据路透社报道， 特朗普致开幕词时说 ，减税、放宽监管和加征关税推动美国经济强劲增长。他以台积电在亚利桑那州兴建的晶片厂为例，列举美国吸引的数万亿美元新增制造业投资。
+俄罗斯官方媒体早前发布的照片显示，代表俄罗斯出席G20峰会的拉夫罗夫在海湖庄园举行的招待会上，与鲁比奥，以及美国副总统万斯、特使维特科夫和科技大亨马斯克交谈。
 
-特朗普说：“关税正在奖励企业，因为只要你在美国设厂，就没有关税。”
+路透社报道，由于 欧洲领导人在G20会谈期间就战争问题猛烈抨击普京， 这些照片引发广泛关注。鲁比奥星期二（12月15日）被问及此事时对记者说，他与拉夫罗夫的讨论“主要是随意的社交交谈”，并拒绝透露谈话内容。
 
-据新华社报道，紧接着发言的习近平虽未点名批评美国，但强调：“ 保护主义保护不出新产业、新就业，也保护不出竞争力。 ”
+“我是美国国务卿，因此显然如果我们有机会与受邀前来的外国领导人互动，我们就会这么做。而且我显然不会分享任何此类对话的内容。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F425cfcb12223654a239a945ec66f1acaf6ab17d38f271fbd6129c6268dbc06d0&q=75" alt="王毅鲁比奥G20峰会疑似零互动 相隔数米未见交谈"></div><p align="center"><em>王毅鲁比奥G20峰会疑似零互动 相隔数米未见交谈</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/9a3b4a62b82bfa1554512f480f501d561519eb99fa6ca59a143a1322550597c6?w=800&ssl=1&quality=75" alt="泽连斯基：若能结束俄乌战争 愿随时下台不再参选"></div><p align="center"><em>泽连斯基：若能结束俄乌战争 愿随时下台不再参选</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F00095fd87a2b1acaef1ea90c68a6487a9a038afef563952528ba7bce118c7f44&q=75" alt="迈阿密G20多名政要缺席 特朗普预期效应恐难实现"></div><p align="center"><em>迈阿密G20多名政要缺席 特朗普预期效应恐难实现</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/85ccfaaaeaa9141e182e8f0b2ab06d436ba1c9ac73b9765d3eee10e5694ea0a3?w=800&ssl=1&quality=75" alt="克宫：欧洲领导人在G20峰会批评普京“在预料之中”"></div><p align="center"><em>克宫：欧洲领导人在G20峰会批评普京“在预料之中”</em></p>
 
-他说：“处理贸易不平衡的正确办法不是人为限制贸易往来，而是扩大互利合作，推动贸易向上平衡、向优发展。”
+他也强调，为了结束俄乌战争，美国必须同时与俄乌双方接触。“你必须让双方都达成一致，而我们是世界上唯一一个与双方接触的国家，或者至少是在这个层面上……希望我们能取得进展。这一直很困难。”
 
-习近平也提到，中国致力于实现中华民族伟大复兴，特朗普致力于“让美国再次伟大”，其他G20成员也有各自的发展蓝图，“这些都可以相互对接、并行不悖，在互利共赢中共同成就”。
+美国并未邀请乌克兰总统泽连斯基出席此次G20峰会，但鲁比奥称美方也定期与乌方会面。上个星期，美国总统特朗普分别与俄罗斯总统普京和乌克兰总统泽连斯基通话后，宣布将在本月底至明年1月初的圣诞节、元旦和东正教圣诞节期间实施三段停火；俄乌双方也于星期二启动战俘交换， 各自释放500名战俘。
 
-特朗普在峰会上也向坐在身旁的习近平提出炼油合作构想。他说：“我们希望能与习主席达成协议，把石油运往中国提炼。”
+在鲁比奥极力为美俄接触辩护之际，英国《泰晤士报》星期二也披露了英国驻美大使克里斯蒂安·特纳（Christian Turner）在G20峰会前，写给英国首相伯纳姆的密函。
 
-中方尚未证实双方正就此磋商。据美国能源信息署数据，美国自2025年2月以来未再向中国出口原油。
+特纳在信中直言，特朗普对伊朗的个人敌意，以及他与普京的“友谊”，依然是寻找和平出路的阻碍。
 
-白宫早前宣布，特朗普将在当地时间星期二（15日）峰会结束后设小范围晚宴款待习近平，预计不会发布重大声明。
+特纳也指出，鉴于伊朗和乌克兰问题陷入僵局，且特朗普争取政绩的压力，他的团队在上星期会面时“显得有些防御心态”，而这给了英方一定的筹码。
 
-据路透社报道，两人可能讨论是否延长明年1月10日到期的贸易休战协议。这项协议把特朗普第二任期以来对华加征的关税限制在20%。
+特纳在密函中形容，在共和党上月中期选举惨败后，特朗普更像是一只“愤怒的小鸟”（angry bird），而非“跛脚鸭”（lame duck），预计白宫会“加倍下注，而不是退缩”。
 
-对此，复旦大学国际问题研究院院长、美国研究中心主任吴心伯接受《联合早报》采访时说：“我想双方都希望延期。问题是在于延长多久？”
+法新社报道指出，密函外泄引发英国政府高度关注。唐宁街首相府发言人在佛罗里达州对记者证实，当局已就泄密事件展开调查，并强调首相致力于与特朗普进行建设性合作，应对共同挑战。
 
-吴心伯分析，中方可能希望休战期越长越好，甚至延至特朗普第二任期结束；美方则可能希望以保留关税作为向中方施压的筹码，促使北京回应华盛顿的关切。
+被问及伯纳姆是否认同“特普友谊阻碍和平”时，发言人避而不谈，仅重申首相的明确立场：“普京总统在这件事上的角色很简单。他是侵略者。如果他愿意，他明天就可以撤回坦克，结束这场冲突。”
 
-他预计，双方也会讨论美国近期加强对华晶片和人工智能算力限制的问题。中方正评估相关措施的影响，也已准备好反制。
+报道称，这次泄密风波令人联想到2019年的类似事件，当时时任英国驻美大使达罗克（Kim Darroch）因形容特朗普政府“无能”的密电外泄，最终引咎辞职。
 
-台湾政治大学国际关系研究中心主任王信贤受访时进一步提到，中期选举后，特朗普在共和党内的影响力减弱，明年1月新一届国会就职后，施政也将面对更多制约，可能更需要习近平的配合，在延长关税休战等问题上争取外交成果。
-
-吴心伯则认为，美国总统在中期选举后仍有很大权力主导外交议程。特朗普若希望把稳定的中美关系作为政治遗产，应该会延续今年以来务实的对华政策，不至于在国会压力下大幅转向强硬。
-
-至于北京方面，王信贤研判，习近平要为明年召开的中共二十一大营造稳定的外部环境，元首会谈将是维持中美关系战略稳定最重要的机制。
-
-他说：“我觉得中方这一边现在是把握各种双方能够碰面的机会。”
-
-习特今年5月和9月先后在北京和华盛顿会晤，上月又在深圳亚太经合组织（APEC）会议期间见面。
-
-王信贤指出，单是商讨延长关税休战，未必需要双方时隔不到一个月再度碰面。明年中共二十一大召开前，双方缺少可顺势安排会晤的多边场合，如何创造机会让两人再见面，可能才是这次会谈的一大重点。
-
-標籤：二十国集团（G20）、习近平、特朗普、习特会、中美关系
+標籤：俄罗斯、美国、俄乌战争、特朗普、鲁比奥、英国
 
 
 ---
-### 下午察：“燕子”挂帅2028年挑战赖清德？
+### 泽连斯基：若能结束俄乌战争 愿随时下台不再参选
 
-*2026-12-15 21:29｜察客*
+*2026-12-16 07:07｜联合早报*
 
-下午察：“燕子”挂帅2028年挑战赖清德？
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/819d6025b594684101e895c6c45270f451e7f31e0c04e653bc4f9c24067c614f?w=800&ssl=1&quality=75" alt="乌克兰总统泽连斯基星期二（12月15日）在基辅接受路透社专访。 （路透社）"></div><p align="center"><em>乌克兰总统泽连斯基星期二（12月15日）在基辅接受路透社专访。 （路透社）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F534cdb26d3719e891c61a525abc69ba3d0a4f60a6403a6b0bbcf9fc7d637ed5a%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="“秃子”立法院长韩国瑜（左四）、“汉子”新北市长侯友宜（左一）、“燕子”台中市长卢秀燕（左三）今年首次同台，10月在台中为国民党籍的台中市长参选人江启臣（左二）站台。 （卢秀燕脸书）"></div>
+乌克兰总统泽连斯基说，如果有助于结束与俄罗斯的战争，他愿意下台且不寻求连任，但强调乌克兰需要美国支持的安全保障，以确保战火不会重燃。
 
-“秃子”立法院长韩国瑜（左四）、“汉子”新北市长侯友宜（左一）、“燕子”台中市长卢秀燕（左三）今年首次同台，10月在台中为国民党籍的台中市长参选人江启臣（左二）站台。 （卢秀燕脸书）
+泽连斯基在星期二（12月15日）接受路透社专访时说，尽管在战时举行选举极为困难，但如果他的离任有助于结束战争，他已准备好立即离开。
 
-距离2028年台湾总统选举仅剩短短13个月，上月底在“九合一”选举中丢失台中市等六个县市、在野的中国国民党，过去两周士气低迷并持续陷入检讨和“灵魂探寻”。
+他直言：“如果代价是我，我昨天就已经准备好了。我会离任，并宣布我永远不会参加选举。”
 
-蓝营内部目前弥漫着浓浓的焦虑感，担忧党内大佬不愿第一时间跳出来承担重任，正面挑战现任总统赖清德，阻止他寻求连任。惯性的“你看我我看你”、以拖待变，恐也将贻误选情布局和战机，影响国民党与民众党“蓝白合”的步调节奏。
+不过他强调，乌克兰需要美国支持的安全保障，以确保战火不会重燃，因为俄罗斯总统普京不会仅仅满足于夺取整个乌克兰东部的顿巴斯地区。他并指责普京把质疑他的合法性，作为回避和谈的借口。
 
-国民党现任台中市第六选举区立委罗廷玮上周末就公开喊话：“任何一个人要表态（代表国民党2028年参选台湾总统），都应该要越快越好，不要再像过往一样要等黄袍加身。”
+美国总统特朗普星期二被问及对泽连斯基上述发言的态度时说：“嗯，那他就应该这么做……就让他做吧，你知道的，他自己也谈到了这件事。”
 
-习特G20峰会关税立场相左 分析：双方仍有动力维持密切互动
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/d36290c05a724f7d5b31f2d73831eebe5e08a30801be8ce4b8855f21a1380ac7?w=800&ssl=1&quality=75" alt="泽连斯基促G20盟友施压美国 盼加快对乌交付拦截导弹"></div><p align="center"><em>泽连斯基促G20盟友施压美国 盼加快对乌交付拦截导弹</em></p>
 
-標籤：卢秀燕、国民党、台湾总统选举、赖清德、韩国瑜、侯友宜、郑丽文、两岸政策、台独、九二共识
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/e780c9025b5afe33a1ec132e6625bca5f9655b022a5e409ef334aa4f997c58b4?w=800&ssl=1&quality=75" alt="普京视讯参与G20峰会商讨俄乌局势 特朗普促泽连斯基赴莫斯科直接谈判"></div><p align="center"><em>普京视讯参与G20峰会商讨俄乌局势 特朗普促泽连斯基赴莫斯科直接谈判</em></p>
+
+普京星期一（14日）通过视频连线在迈阿密举行的二十国集团（G20）领导人峰会上发言时说，在签署任何和平协议以结束俄乌冲突之前，乌克兰需要一个合法政府。
+
+泽连斯基的五年任期已于2024年正式届满，但乌克兰的戒严令禁止在战时举行选举。民意调查显示，乌克兰民众也不希望在战时举行选举。
+
+由于乌克兰大片领土被占领，且民众流离失所，组织投票将极其困难。泽连斯基说，举行选举需要至少60天至90天的停火。
+
+泽连斯基也透露，特朗普上星期五（11日）在通话中敦促他前往莫斯科，与普京会面谈判以结束战争。他拒绝了这个要求，但也告诉特朗普，他愿意在任何中立国家与普京会面。
+
+连日来，特朗普一直敦促泽连斯基做出让步以达成和平协议，并在G20会议上说“跳探戈需要两个人”。
+
+泽连斯基对此已准备好做出妥协，以将冲突冻结在当前的前线，“我们已经准备好跳这支探戈了”。
+
+但他也批评，美国发现向乌克兰施压促其让步比向俄罗斯施压更容易，因为普京无意结束战争。“美国团队正试图在政治上保住他（普京）的面子，这已不是秘密。这是一个巨大的历史性错误。”
+
+泽连斯基说，乌克兰谈判代表将于星期三前往与白俄罗斯接壤的边境地区，以期与美国和平特使维特科夫（Steve Witkoff）和库什纳（Jared Kushner）举行会谈。届时他们将出席俄乌之间一项大规模战俘交换行动的第二天活动。
+
+標籤：俄乌战争、泽连斯基、普京、特朗普、二十国集团（G20）
 
 
 ---
@@ -3092,7 +3112,7 @@ G20领导人迈阿密峰会第二阶段会议，当地时间星期二（12月15�
 
 *2026-12-15 23:59｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9d8d3e0a3c1c68d4a4d2f6c359a1e88de138d7f7dd3879498f45e419e21bee3d%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="澳大利亚最大连锁超市之一的伍尔沃斯遭遇网络袭击，公司随即关闭包括配送管理系统在内的多个系统，导致商品供应延误，门店也出现部分食品供应短缺的情况。 （路透社）"></div><p align="center"><em>澳大利亚最大连锁超市之一的伍尔沃斯遭遇网络袭击，公司随即关闭包括配送管理系统在内的多个系统，导致商品供应延误，门店也出现部分食品供应短缺的情况。 （路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/9d8d3e0a3c1c68d4a4d2f6c359a1e88de138d7f7dd3879498f45e419e21bee3d?w=800&ssl=1&quality=75" alt="澳大利亚最大连锁超市之一的伍尔沃斯遭遇网络袭击，公司随即关闭包括配送管理系统在内的多个系统，导致商品供应延误，门店也出现部分食品供应短缺的情况。 （路透社）"></div><p align="center"><em>澳大利亚最大连锁超市之一的伍尔沃斯遭遇网络袭击，公司随即关闭包括配送管理系统在内的多个系统，导致商品供应延误，门店也出现部分食品供应短缺的情况。 （路透社）</em></p>
 
 继欧洲多个国家的超市接连遭遇网络攻击后 ， 澳大利亚 大型连锁超市伍尔沃斯（Woolworths）也遭黑客攻击，导致顾客资料外泄，并连带造成肉类、水果、蔬菜和牛奶等商品供应受阻。
 
@@ -3104,9 +3124,9 @@ G20领导人迈阿密峰会第二阶段会议，当地时间星期二（12月15�
 
 发言人说，昆士兰州和南部城市阿德莱德的门店受影响最严重。悉尼都会区和大墨尔本地区的水果、蔬菜和牛奶供应也出现短缺。“我们正努力将商品补上货架，但我们知道，未来几天顾客的购物体验可能会不稳定，部分商品供应也会时有时无。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F62d5251b89dad6ea241ca6be9b4c1623ed3250a0dfa8a13ac93de7abd2cf3bf9&q=75" alt="澳洲邮政遭黑客入侵 约500万客户资料外泄"></div><p align="center"><em>澳洲邮政遭黑客入侵 约500万客户资料外泄</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/62d5251b89dad6ea241ca6be9b4c1623ed3250a0dfa8a13ac93de7abd2cf3bf9?w=800&ssl=1&quality=75" alt="澳洲邮政遭黑客入侵 约500万客户资料外泄"></div><p align="center"><em>澳洲邮政遭黑客入侵 约500万客户资料外泄</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb2131d74bdd4f95195ea21ed2ebfebba57a1d8961d47d7080c289bb5ef1770ea&q=75" alt="美国联邦调查局遭黑客入侵 逾10万人敏感资料外泄"></div><p align="center"><em>美国联邦调查局遭黑客入侵 逾10万人敏感资料外泄</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b2131d74bdd4f95195ea21ed2ebfebba57a1d8961d47d7080c289bb5ef1770ea?w=800&ssl=1&quality=75" alt="美国联邦调查局遭黑客入侵 逾10万人敏感资料外泄"></div><p align="center"><em>美国联邦调查局遭黑客入侵 逾10万人敏感资料外泄</em></p>
 
 伍尔沃斯早前也说，肉类供应同样受到影响。
 
@@ -3136,7 +3156,7 @@ G20领导人迈阿密峰会第二阶段会议，当地时间星期二（12月15�
 
 *2026-12-15 23:52｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F64134bf751ff33a6741c8a631467c72fd3aec27a8700b6764960e23877733f69%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="二十国集团（G20）成员国与受邀国家的领导人，星期一（12月14日）在美国迈阿密的特朗普多拉尔国家高尔夫度假村拍摄“全家福”。东道主美国总统特朗普第一排居中，左右两侧分别是土耳其总统埃尔多安（右四）与中国国家主席习近平（左四）。下届轮值主席国英国首相伯纳姆（左二）和欧盟主席冯德莱恩（左一）与日本首相高市早苗（左三）站在最后一排。新加坡总理黄循财在冯德莱恩正前方（最后第二排左二）。 （法新社）"></div><p align="center"><em>二十国集团（G20）成员国与受邀国家的领导人，星期一（12月14日）在美国迈阿密的特朗普多拉尔国家高尔夫度假村拍摄“全家福”。东道主美国总统特朗普第一排居中，左右两侧分别是土耳其总统埃尔多安（右四）与中国国家主席习近平（左四）。下届轮值主席国英国首相伯纳姆（左二）和欧盟主席冯德莱恩（左一）与日本首相高市早苗（左三）站在最后一排。新加坡总理黄循财在冯德莱恩正前方（最后第二排左二）。 （法新社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/64134bf751ff33a6741c8a631467c72fd3aec27a8700b6764960e23877733f69?w=800&ssl=1&quality=75" alt="二十国集团（G20）成员国与受邀国家的领导人，星期一（12月14日）在美国迈阿密的特朗普多拉尔国家高尔夫度假村拍摄“全家福”。东道主美国总统特朗普第一排居中，左右两侧分别是土耳其总统埃尔多安（右四）与中国国家主席习近平（左四）。下届轮值主席国英国首相伯纳姆（左二）和欧盟主席冯德莱恩（左一）与日本首相高市早苗（左三）站在最后一排。新加坡总理黄循财在冯德莱恩正前方（最后第二排左二）。 （法新社）"></div><p align="center"><em>二十国集团（G20）成员国与受邀国家的领导人，星期一（12月14日）在美国迈阿密的特朗普多拉尔国家高尔夫度假村拍摄“全家福”。东道主美国总统特朗普第一排居中，左右两侧分别是土耳其总统埃尔多安（右四）与中国国家主席习近平（左四）。下届轮值主席国英国首相伯纳姆（左二）和欧盟主席冯德莱恩（左一）与日本首相高市早苗（左三）站在最后一排。新加坡总理黄循财在冯德莱恩正前方（最后第二排左二）。 （法新社）</em></p>
 
 （迈阿密综合电）由美国总统 特朗普 做东举办的 二十国集团（G20）领导人峰会 ，从打破传统的领导人“全家福”站位安排，到会场无处不在的“特朗普家族元素”，尽显主人家鲜明的个人喜好和风格，时刻提醒着与会各国嘉宾，这是谁的主场。
 
@@ -3150,7 +3170,7 @@ G20领导人迈阿密峰会第二阶段会议，当地时间星期二（12月15�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5970ff66bd6e96bd41d36533b446785e4fadc25c53038cbd0fdcfedd9b6d72cb&q=75" alt="G20多国领袖吁监管AI 英国拟促中美达成安全协议"></div><p align="center"><em>G20多国领袖吁监管AI 英国拟促中美达成安全协议</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fac074e850146580b5c45b441af170f5f1454ef24f25e0c06c8e7503469bb19fd&q=75" alt="G20公报草案脚注藏玄机 采用特朗普偏好的“超级智能”"></div><p align="center"><em>G20公报草案脚注藏玄机 采用特朗普偏好的“超级智能”</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/ac074e850146580b5c45b441af170f5f1454ef24f25e0c06c8e7503469bb19fd?w=800&ssl=1&quality=75" alt="G20公报草案脚注藏玄机 采用特朗普偏好的“超级智能”"></div><p align="center"><em>G20公报草案脚注藏玄机 采用特朗普偏好的“超级智能”</em></p>
 
 伯纳姆一再阻挡特朗普和普京所支持的阿联酋外交官拉娜·努赛贝（Lana Nusseibeh）竞选下一任联合国秘书长，可能引起了特朗普不悦，于是在合照中被赶到最后排，与他并肩同排的还有欧盟主席冯德莱恩，和日本首相高市早苗。
 
@@ -3178,7 +3198,7 @@ G20领导人迈阿密峰会第二阶段会议，当地时间星期二（12月15�
 
 *2026-12-15 23:34｜符祝慧*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b38b0dfd66faf5c87320258a14d42662df68c3885ad4b2c3eeccbdb9c6a88b6f?w=800&ssl=1&quality=75" alt="12月14日在G20会场，日本首相高市早苗在全体会议召开前，探身向中国国家主席习近平握手打招呼。据报道，她也就中国甘肃省刚发生地震造成多人遇难表达了慰问。 （法新社）"></div><p align="center"><em>12月14日在G20会场，日本首相高市早苗在全体会议召开前，探身向中国国家主席习近平握手打招呼。据报道，她也就中国甘肃省刚发生地震造成多人遇难表达了慰问。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb38b0dfd66faf5c87320258a14d42662df68c3885ad4b2c3eeccbdb9c6a88b6f%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="12月14日在G20会场，日本首相高市早苗在全体会议召开前，探身向中国国家主席习近平握手打招呼。据报道，她也就中国甘肃省刚发生地震造成多人遇难表达了慰问。 （法新社）"></div><p align="center"><em>12月14日在G20会场，日本首相高市早苗在全体会议召开前，探身向中国国家主席习近平握手打招呼。据报道，她也就中国甘肃省刚发生地震造成多人遇难表达了慰问。 （法新社）</em></p>
 
 日本首相 高市早苗 在美国迈阿密出席G20峰会时积极与各国首脑互动，包括同中国国家主席 习近平 握手问候，不过她在会上发言时，不点名对中国加强稀土对日本出口管制表达不满。
 
@@ -3190,7 +3210,7 @@ G20领导人迈阿密峰会第二阶段会议，当地时间星期二（12月15�
 
 谈到供应链问题时，高市强调，日本与美国和欧盟站在同一阵线。她接着说：“针对关键矿产随意实施的出口限制，导致对全球经济发展至关重要的供应链受到威胁。”
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/ef6a9a972eda273e5ea6fd7052900d791dff4473ea21d5d58d359b4694712632?w=800&ssl=1&quality=75" alt="高市早苗与习近平深圳短暂交谈 未举行正式会谈"></div><p align="center"><em>高市早苗与习近平深圳短暂交谈 未举行正式会谈</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fef6a9a972eda273e5ea6fd7052900d791dff4473ea21d5d58d359b4694712632&q=75" alt="高市早苗与习近平深圳短暂交谈 未举行正式会谈"></div><p align="center"><em>高市早苗与习近平深圳短暂交谈 未举行正式会谈</em></p>
 
 <div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/6cedd6776d7f26f11a79faeb893acfc71ada268fc283aa8f5dc1acdf62616314?w=800&ssl=1&quality=75" alt="高市早苗G20峰会期间主动跟习近平握手"></div><p align="center"><em>高市早苗G20峰会期间主动跟习近平握手</em></p>
 
@@ -3216,7 +3236,7 @@ G20领导人迈阿密峰会第二阶段会议，当地时间星期二（12月15�
 
 *2026-12-15 23:12｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/01dc7466cdb0d10f9b2c36e08a2cf678051437f372818701eae3f4173e664818?w=800&ssl=1&quality=75" alt="美国总统特朗普此前提议将“人工智能”改称为“超级智能”。 （路透社）"></div><p align="center"><em>美国总统特朗普此前提议将“人工智能”改称为“超级智能”。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F01dc7466cdb0d10f9b2c36e08a2cf678051437f372818701eae3f4173e664818%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="美国总统特朗普此前提议将“人工智能”改称为“超级智能”。 （路透社）"></div><p align="center"><em>美国总统特朗普此前提议将“人工智能”改称为“超级智能”。 （路透社）</em></p>
 
 二十国集团（G20） 公报中最引人注目的内容，藏在一则脚注里。脚注指出，出于“尊重美国担任主席国”，各国领导人同意采用美国总统 特朗普 偏好的说法，将人工智能（AI）称为“超级智能（Super Intelligence，简称SI）”。
 
@@ -3226,7 +3246,7 @@ G20领导人迈阿密峰会第二阶段会议，当地时间星期二（12月15�
 
 另外，草案对美国所倡导的“回归基础”（back-to-basics）方针表示欢迎，并强调减少繁文缛节、确保供应链正常运作，对于促进经济增长至关重要，尤其是在能源、粮食、化肥和关键矿产等领域。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/1d6457eb8567ac8c9d6afa1c3b0c47e686f11d4f21e8cf1a64d2c0f1d5b07616?w=800&ssl=1&quality=75" alt="特朗普：美国政府将正式把人工智能更名“超级智能”"></div><p align="center"><em>特朗普：美国政府将正式把人工智能更名“超级智能”</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1d6457eb8567ac8c9d6afa1c3b0c47e686f11d4f21e8cf1a64d2c0f1d5b07616&q=75" alt="特朗普：美国政府将正式把人工智能更名“超级智能”"></div><p align="center"><em>特朗普：美国政府将正式把人工智能更名“超级智能”</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5970ff66bd6e96bd41d36533b446785e4fadc25c53038cbd0fdcfedd9b6d72cb&q=75" alt="G20多国领袖吁监管AI 英国拟促中美达成安全协议"></div><p align="center"><em>G20多国领袖吁监管AI 英国拟促中美达成安全协议</em></p>
 
@@ -3238,7 +3258,7 @@ G20领导人迈阿密峰会第二阶段会议，当地时间星期二（12月15�
 
 *2026-12-15 22:57｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/6695ff2fbe6e434e23ef9542460e22e83d9c5f8d492638da314008a3427da888?w=800&ssl=1&quality=75" alt="《纽约时报》与谷歌扩大内容授权协议，并指出只有在相关合作符合报社的战略方向，并能体现新闻报道价值的情况下，公司才会参与。 （路透社档案照片）"></div><p align="center"><em>《纽约时报》与谷歌扩大内容授权协议，并指出只有在相关合作符合报社的战略方向，并能体现新闻报道价值的情况下，公司才会参与。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6695ff2fbe6e434e23ef9542460e22e83d9c5f8d492638da314008a3427da888%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="《纽约时报》与谷歌扩大内容授权协议，并指出只有在相关合作符合报社的战略方向，并能体现新闻报道价值的情况下，公司才会参与。 （路透社档案照片）"></div><p align="center"><em>《纽约时报》与谷歌扩大内容授权协议，并指出只有在相关合作符合报社的战略方向，并能体现新闻报道价值的情况下，公司才会参与。 （路透社档案照片）</em></p>
 
 《纽约时报》与 谷歌 扩大内容授权协议，将允许谷歌在 人工智能 （AI） 产品与服务中使用报社内容。这是AI开发商与新闻出版商近期达成的一系列协议之一，这些出版商正寻求就新闻内容的使用获得报酬。
 
@@ -3250,9 +3270,9 @@ G20领导人迈阿密峰会第二阶段会议，当地时间星期二（12月15�
 
 本月较早前，《纽约时报》起诉太空探索科技公司（SpaceX）子公司SpaceXSI，指控这家公司未经许可，擅自使用《纽约时报》数百万篇文章训练AI聊天机器人Grok。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/e8d7a029cc4e076425395db8cdf4623d4ea83899d44fb1a78b522a80ae579c36?w=800&ssl=1&quality=75" alt="马斯克：谷歌有意向SpaceX租用更多算力"></div><p align="center"><em>马斯克：谷歌有意向SpaceX租用更多算力</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe8d7a029cc4e076425395db8cdf4623d4ea83899d44fb1a78b522a80ae579c36&q=75" alt="马斯克：谷歌有意向SpaceX租用更多算力"></div><p align="center"><em>马斯克：谷歌有意向SpaceX租用更多算力</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/5ce58312eb18bf199b7499faa7bd12c3665f4a0f04b2955d7187b550456c4dea?w=800&ssl=1&quality=75" alt="谷歌推出Gemini AI代理 可处理电邮与代办事务"></div><p align="center"><em>谷歌推出Gemini AI代理 可处理电邮与代办事务</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5ce58312eb18bf199b7499faa7bd12c3665f4a0f04b2955d7187b550456c4dea&q=75" alt="谷歌推出Gemini AI代理 可处理电邮与代办事务"></div><p align="center"><em>谷歌推出Gemini AI代理 可处理电邮与代办事务</em></p>
 
 《纽约时报》也宣布，将关闭应用程序编程接口（API），以保护知识产权免遭未经授权的使用。
 
@@ -3266,7 +3286,7 @@ G20领导人迈阿密峰会第二阶段会议，当地时间星期二（12月15�
 
 *2026-12-15 22:34｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/82a062a5daa80b88e57ceea38abb3ad913be02a219d34127f6cb2a483ea4aab3?w=800&ssl=1&quality=75" alt="美国总统特朗普星期一（12月14日）晚间在自己的海湖庄园设宴款待G20领导人，他期间与美国国务卿鲁比奥（左）及谷歌首席执行官皮查伊（右）交谈。 （法新社）"></div><p align="center"><em>美国总统特朗普星期一（12月14日）晚间在自己的海湖庄园设宴款待G20领导人，他期间与美国国务卿鲁比奥（左）及谷歌首席执行官皮查伊（右）交谈。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F82a062a5daa80b88e57ceea38abb3ad913be02a219d34127f6cb2a483ea4aab3%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="美国总统特朗普星期一（12月14日）晚间在自己的海湖庄园设宴款待G20领导人，他期间与美国国务卿鲁比奥（左）及谷歌首席执行官皮查伊（右）交谈。 （法新社）"></div><p align="center"><em>美国总统特朗普星期一（12月14日）晚间在自己的海湖庄园设宴款待G20领导人，他期间与美国国务卿鲁比奥（左）及谷歌首席执行官皮查伊（右）交谈。 （法新社）</em></p>
 
 美国总统 特朗普 在招待二十国集团（G20）领导人的晚宴上说，他对在场的一些人没有丝毫尊重。
 
@@ -3278,9 +3298,9 @@ G20领导人迈阿密峰会第二阶段会议，当地时间星期二（12月15�
 
 特朗普开玩笑时，特别提到德国总理 默茨 。默茨早前在G20峰会上发表讲话时，严厉批评普京。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/501737d6342cedbe883cd5406b2a72692af977f79f59e359716308a132162f5e?w=800&ssl=1&quality=75" alt="俄乌领导人均未到场 G20峰会推动和谈难有突破"></div><p align="center"><em>俄乌领导人均未到场 G20峰会推动和谈难有突破</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F501737d6342cedbe883cd5406b2a72692af977f79f59e359716308a132162f5e&q=75" alt="俄乌领导人均未到场 G20峰会推动和谈难有突破"></div><p align="center"><em>俄乌领导人均未到场 G20峰会推动和谈难有突破</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/d84b1209093ccd6033e88970f2cdefed099506a108f590c66f989b7192c24ca5?w=800&ssl=1&quality=75" alt="特朗普盼G20领袖尊重视频参会的普京"></div><p align="center"><em>特朗普盼G20领袖尊重视频参会的普京</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd84b1209093ccd6033e88970f2cdefed099506a108f590c66f989b7192c24ca5&q=75" alt="特朗普盼G20领袖尊重视频参会的普京"></div><p align="center"><em>特朗普盼G20领袖尊重视频参会的普京</em></p>
 
 特朗普对默茨说：“德国的发言比其他任何国家都更强硬……哎呀，你今天可真是狠狠地批评了某个人，不是吗？”
 
@@ -3298,7 +3318,7 @@ G20领导人迈阿密峰会第二阶段会议，当地时间星期二（12月15�
 
 *2026-12-15 22:13｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/5347d8f7dea5a23dda013aa2ac1719763e4b6a7f4823d799a33739d4da884a1e?w=800&ssl=1&quality=75" alt="欧盟原本希望双方在星期三（12月16日）于布鲁塞尔签署贸易协定时，一并宣布完成投资保护协定的谈判，但谈判代表未能及时解决分歧。 （路透社档案照片）"></div><p align="center"><em>欧盟原本希望双方在星期三（12月16日）于布鲁塞尔签署贸易协定时，一并宣布完成投资保护协定的谈判，但谈判代表未能及时解决分歧。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5347d8f7dea5a23dda013aa2ac1719763e4b6a7f4823d799a33739d4da884a1e%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="欧盟原本希望双方在星期三（12月16日）于布鲁塞尔签署贸易协定时，一并宣布完成投资保护协定的谈判，但谈判代表未能及时解决分歧。 （路透社档案照片）"></div><p align="center"><em>欧盟原本希望双方在星期三（12月16日）于布鲁塞尔签署贸易协定时，一并宣布完成投资保护协定的谈判，但谈判代表未能及时解决分歧。 （路透社档案照片）</em></p>
 
 三名知情者透露，印度与欧盟未能就一项投资保护协定的关键条款达成一致，导致原计划于本周敲定的协议被迫推迟。
 
@@ -3310,9 +3330,9 @@ G20领导人迈阿密峰会第二阶段会议，当地时间星期二（12月15�
 
 其中两名知情者说，印度在税收和国际仲裁问题上不愿改变立场。此前，印度与英国之间的投资条约谈判也因印度类似的保留意见而陷入停滞。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b44f1c74951d64f0c6cc8810c99c6076670b2e4888093fb9f2e31ab492e33da6?w=800&ssl=1&quality=75" alt="加拿大印度达成贸易协议 逾95%双边贸易将减免关税"></div><p align="center"><em>加拿大印度达成贸易协议 逾95%双边贸易将减免关税</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb44f1c74951d64f0c6cc8810c99c6076670b2e4888093fb9f2e31ab492e33da6&q=75" alt="加拿大印度达成贸易协议 逾95%双边贸易将减免关税"></div><p align="center"><em>加拿大印度达成贸易协议 逾95%双边贸易将减免关税</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/9ac381a3ed9fb51b3cacf140d35d13ecf6a0891caaac00a97b9c6e776ee2620e?w=800&ssl=1&quality=75" alt="美国与越南印度签署贸易相关协议 惟最终关税仍不明朗"></div><p align="center"><em>美国与越南印度签署贸易相关协议 惟最终关税仍不明朗</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9ac381a3ed9fb51b3cacf140d35d13ecf6a0891caaac00a97b9c6e776ee2620e&q=75" alt="美国与越南印度签署贸易相关协议 惟最终关税仍不明朗"></div><p align="center"><em>美国与越南印度签署贸易相关协议 惟最终关税仍不明朗</em></p>
 
 负责欧盟27个成员国贸易政策的欧盟委员会拒绝就敲定这项协定的时间表置评，仅称双方目前正进行“密切磋商”。负责牵头谈判的印度财政部未对此作出回应。
 
@@ -3336,7 +3356,7 @@ G20领导人迈阿密峰会第二阶段会议，当地时间星期二（12月15�
 
 *2026-12-15 22:03｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/dcf283dc501c957a12c83ead4d92b90e9086061503758f3865ce45f9c4f11ccf?w=800&ssl=1&quality=75" alt="巴西、加拿大和墨西哥领导人都出席星期一和星期二（12月14日和15日）在美国佛罗里达州迈阿密举行的二十国集团（G20）峰会。 （林明顺摄）"></div><p align="center"><em>巴西、加拿大和墨西哥领导人都出席星期一和星期二（12月14日和15日）在美国佛罗里达州迈阿密举行的二十国集团（G20）峰会。 （林明顺摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdcf283dc501c957a12c83ead4d92b90e9086061503758f3865ce45f9c4f11ccf%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="巴西、加拿大和墨西哥领导人都出席星期一和星期二（12月14日和15日）在美国佛罗里达州迈阿密举行的二十国集团（G20）峰会。 （林明顺摄）"></div><p align="center"><em>巴西、加拿大和墨西哥领导人都出席星期一和星期二（12月14日和15日）在美国佛罗里达州迈阿密举行的二十国集团（G20）峰会。 （林明顺摄）</em></p>
 
 巴西、加拿大和墨西哥宣布建立新的合作伙伴关系，联手加强在贸易、关键矿产和气候领域的合作。
 
@@ -3348,9 +3368,9 @@ G20领导人迈阿密峰会第二阶段会议，当地时间星期二（12月15�
 
 另外，卡尼也说，他不会与美国签署一项只有利于美国汽车行业的协议。“我们不会为了避免美国汽车业面临更糟糕的局面，就签署一项不利的协议。”
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/86423cc0e659047d92aacaf102ba0784b42529b422f405f696f80ec5bfc466d2?w=800&ssl=1&quality=75" alt="分析：中期选举失利仍加码关税 特朗普图维持经济政策主导权"></div><p align="center"><em>分析：中期选举失利仍加码关税 特朗普图维持经济政策主导权</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F86423cc0e659047d92aacaf102ba0784b42529b422f405f696f80ec5bfc466d2&q=75" alt="分析：中期选举失利仍加码关税 特朗普图维持经济政策主导权"></div><p align="center"><em>分析：中期选举失利仍加码关税 特朗普图维持经济政策主导权</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/a87327c487d6a22835c18baafa2c56a73ef2091678b8d3fa254cbb73a5729edf?w=800&ssl=1&quality=75" alt="共和党中期选举失利 各国或更有底气抗衡特朗普贸易政策"></div><p align="center"><em>共和党中期选举失利 各国或更有底气抗衡特朗普贸易政策</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa87327c487d6a22835c18baafa2c56a73ef2091678b8d3fa254cbb73a5729edf&q=75" alt="共和党中期选举失利 各国或更有底气抗衡特朗普贸易政策"></div><p align="center"><em>共和党中期选举失利 各国或更有底气抗衡特朗普贸易政策</em></p>
 
 1991年，巴西与阿根廷、巴拉圭和乌拉圭共同创立南方共同市场，这是一个基本实现零关税的南美贸易区。此后，玻利维亚也加入这个组织。加拿大此前一直在与该组织整体进行贸易协定谈判，但谈判过程进展缓慢，久拖未决。
 
@@ -3376,7 +3396,7 @@ G20领导人迈阿密峰会第二阶段会议，当地时间星期二（12月15�
 
 *2026-12-15 21:50｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/63ce25a86270c1073a2d75837f8f3ffe17a9a9bca80e5ac171c9688f8c09a4f5?w=800&ssl=1&quality=75" alt="英国竞争与市场管理局（CMA）星期一（12月14日）发布临时指令，要求Meta允许竞争对手的人工智能代理继续在WhatsApp上运行。 （路透社档案照片）"></div><p align="center"><em>英国竞争与市场管理局（CMA）星期一（12月14日）发布临时指令，要求Meta允许竞争对手的人工智能代理继续在WhatsApp上运行。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F63ce25a86270c1073a2d75837f8f3ffe17a9a9bca80e5ac171c9688f8c09a4f5%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="英国竞争与市场管理局（CMA）星期一（12月14日）发布临时指令，要求Meta允许竞争对手的人工智能代理继续在WhatsApp上运行。 （路透社档案照片）"></div><p align="center"><em>英国竞争与市场管理局（CMA）星期一（12月14日）发布临时指令，要求Meta允许竞争对手的人工智能代理继续在WhatsApp上运行。 （路透社档案照片）</em></p>
 
 英国 竞争监管机构已发布一项临时指令，要求 Meta 允许竞争对手的人工智能（AI）代理继续在 WhatsApp 上运行。
 
@@ -3388,9 +3408,9 @@ CMA指出，Meta上个月在英国推出自有的AI代理“Muse”，能够直�
 
 CMA说，在调查期间，这些临时措施将持续有效，但并不代表监管机构已经认定Meta违反规定。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/82b674be55818f2adf6dbb59adf42d7c450a1335645e873678df04722514b791?w=800&ssl=1&quality=75" alt="DeepSeek扩大AI代理团队招聘 加速布局自动化办公"></div><p align="center"><em>DeepSeek扩大AI代理团队招聘 加速布局自动化办公</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F82b674be55818f2adf6dbb59adf42d7c450a1335645e873678df04722514b791&q=75" alt="DeepSeek扩大AI代理团队招聘 加速布局自动化办公"></div><p align="center"><em>DeepSeek扩大AI代理团队招聘 加速布局自动化办公</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/5ce58312eb18bf199b7499faa7bd12c3665f4a0f04b2955d7187b550456c4dea?w=800&ssl=1&quality=75" alt="谷歌推出Gemini AI代理 可处理电邮与代办事务"></div><p align="center"><em>谷歌推出Gemini AI代理 可处理电邮与代办事务</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5ce58312eb18bf199b7499faa7bd12c3665f4a0f04b2955d7187b550456c4dea&q=75" alt="谷歌推出Gemini AI代理 可处理电邮与代办事务"></div><p align="center"><em>谷歌推出Gemini AI代理 可处理电邮与代办事务</em></p>
 
 Meta则重申，CMA没有理由干预“WhatsApp商业API”（WhatsApp Business API）。这项接口让外部服务能够与WhatsApp连接和互动。
 
@@ -3414,7 +3434,7 @@ Meta认为，即使限制其他AI代理接入WhatsApp，也不代表用户无法
 
 *2026-12-15 21:36｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/778a2df6409e1abfc1bc28aa28ea4c5bec2134ed9d7efbdab2d4653f797751fe?w=800&ssl=1&quality=75" alt="英国首相伯纳姆指出，英国能源领域今年6月遭遇网络攻击，他将这次攻击归咎于俄罗斯联邦安全局第16中心。 （路透社档案照片）"></div><p align="center"><em>英国首相伯纳姆指出，英国能源领域今年6月遭遇网络攻击，他将这次攻击归咎于俄罗斯联邦安全局第16中心。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F778a2df6409e1abfc1bc28aa28ea4c5bec2134ed9d7efbdab2d4653f797751fe%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="英国首相伯纳姆指出，英国能源领域今年6月遭遇网络攻击，他将这次攻击归咎于俄罗斯联邦安全局第16中心。 （路透社档案照片）"></div><p align="center"><em>英国首相伯纳姆指出，英国能源领域今年6月遭遇网络攻击，他将这次攻击归咎于俄罗斯联邦安全局第16中心。 （路透社档案照片）</em></p>
 
 英国 首相伯纳姆说，俄罗斯联邦安全局今年较早时对英国能源领域发动 网络攻击 。这是英国首次将这类攻击归咎于克里姆林宫。
 
@@ -3426,9 +3446,9 @@ Meta认为，即使限制其他AI代理接入WhatsApp，也不代表用户无法
 
 英国政府星期一上午宣布，对俄罗斯联邦安全局第16中心实施制裁，但没有公布具体制裁细节。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/5452ed23a3e58cb010ffc449c1a56bb9c6b0db608971008941d653852d28401a?w=800&ssl=1&quality=75" alt="英国原子能管理局遇网络安全事件 员工多日无法使用微软电邮等服务"></div><p align="center"><em>英国原子能管理局遇网络安全事件 员工多日无法使用微软电邮等服务</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5452ed23a3e58cb010ffc449c1a56bb9c6b0db608971008941d653852d28401a&q=75" alt="英国原子能管理局遇网络安全事件 员工多日无法使用微软电邮等服务"></div><p align="center"><em>英国原子能管理局遇网络安全事件 员工多日无法使用微软电邮等服务</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/704d2167962cb5f24ba12ee0e52edc0cfe55372defe40b54a07d7171e2701b96?w=800&ssl=1&quality=75" alt="英国指伊朗或为全球工业设备遭网攻的幕后黑手"></div><p align="center"><em>英国指伊朗或为全球工业设备遭网攻的幕后黑手</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F704d2167962cb5f24ba12ee0e52edc0cfe55372defe40b54a07d7171e2701b96&q=75" alt="英国指伊朗或为全球工业设备遭网攻的幕后黑手"></div><p align="center"><em>英国指伊朗或为全球工业设备遭网攻的幕后黑手</em></p>
 
 唐宁街在声明中说，英国政府的网络制裁机制一般通过旅行禁令、冻结资产等措施施加压力。
 
@@ -3461,101 +3481,3 @@ Meta认为，即使限制其他AI代理接入WhatsApp，也不代表用户无法
 欧洲普遍认为，俄罗斯的混合战争策略往往涉及招募当地罪犯充当代理人执行行动。这被视为俄罗斯自大量情报人员遭欧洲驱逐后，行动能力有所削弱的迹象，但相关威胁仍在不断升级。
 
 標籤：英国、俄罗斯、袭击、网络攻击
-
-
----
-### 美国与越南印度签署贸易相关协议 惟最终关税仍不明朗
-
-*2026-12-15 21:13｜廖慧婷*
-
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/ba68208d115521d896f3375fcdbd1659380dc2692a14940a2590cc3b9cec0cb7?w=800&ssl=1&quality=75" alt="美国总统特朗普（右）星期一（12月14日）与越南国家主席苏林（左）在佛罗里达州G20领导人峰会期间，共同签署双边贸易协议联合声明。越南对几乎所有美国进口商品取消关税，承诺192亿美元商业协议与历来最大笔10亿美元军购订单，争取美国将关税上限下调至20%。 （法新社）"></div><p align="center"><em>美国总统特朗普（右）星期一（12月14日）与越南国家主席苏林（左）在佛罗里达州G20领导人峰会期间，共同签署双边贸易协议联合声明。越南对几乎所有美国进口商品取消关税，承诺192亿美元商业协议与历来最大笔10亿美元军购订单，争取美国将关税上限下调至20%。 （法新社）</em></p>
-
-（多拉尔综合电）美国总统 特朗普 宣布与越南和印度签署贸易相关协议，两国同意降低或取消对美国商品的关税，扩大采购美国商品和军备；至于美国对越印征收的最终关税税率，则仍未明朗。
-
-特朗普星期一（12月14日）在佛罗里达州迈阿密 二十国集团（G20）峰会 期间，与越南国家主席苏林签署联合声明，宣布双边互惠贸易协议谈判已实质完成，只待敲定最终细节。
-
-特朗普说，越南将对几乎所有美国进口商品取消关税，也将取消汽车、医疗器械、肉类、药品和能源等美国进口产品设置的其他非关税壁垒。
-
-白宫发布的资料显示，越南也同意接受根据美国安全和排放标准制造的汽车，并加强知识产权保护。
-
-白宫也透露，美越双方达成总值192亿美元（约250亿新元）的商业协议，包括越南太阳富国航空斥资132亿美元购买多达20架波音客机，以及价值26亿美元的美国农产品。
-
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/f065cad0b60584030a37bfcc9ea14455a38e852b2bd29f0a7f03be7039cf6223?w=800&ssl=1&quality=75" alt="特朗普：美印贸易协议谈判接近达成"></div><p align="center"><em>特朗普：美印贸易协议谈判接近达成</em></p>
-
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/a33c55dcae063aef272abe3d548286f21d5b1d2ee458b94df79e8fa6665fc5ff?w=800&ssl=1&quality=75" alt="美贸易代表：越南将对美工农产品实行零关税"></div><p align="center"><em>美贸易代表：越南将对美工农产品实行零关税</em></p>
-
-军购方面，越南同意购入价值约10亿美元的美国国防装备，包括总值6亿5000万美元的三架洛克希德·马丁C-130J“超级大力神”运输机，以及总值逾2亿6000万美元的三架西科斯基 S-92 直升机。这是越南历来最大一笔美国武器系统采购订单。
-
-两国也将在民用核能及人工智能领域加强合作。
-
-美越双方都未提及美国关税安排。华盛顿此前表明，若双方达成贸易协议缓解贸易逆差，美国对越南商品征收的关税税率上限可维持在20%，否则将上调至35%。
-
-苏林说：“贸易逆差将不再是越美双边关系的重大问题，我们预计双边贸易将在不久的未来实现平衡。”
-
-美国去年对越南的商品贸易逆差达1780亿美元，今年首10个月进一步扩大至2250亿美元。
-
-美越推进贸易谈判之际，特朗普家族企业在越南的业务也日益扩大。越南上周批准在首都河内兴建价值约9亿2000万美元、楼高86层的“特朗普大厦”，建成后将是河内最高大楼。特朗普否认存在利益冲突，称自己没参与这个项目。
-
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/6401cd6b9688f0351369b60353e6fc17c13a95b0bf91f9ddf4183a2ee7ba98d8?w=800&ssl=1&quality=75" alt="美国总统特朗普（右）星期一（12月14日）与印度总理莫迪（左）也在佛罗里达州G20领导人峰会场边举行双边会谈后签署临时贸易协议，两人共同宣布，这是美印历时近两年的贸易谈判取得的一次重大突破。（法新社）"></div><p align="center"><em>美国总统特朗普（右）星期一（12月14日）与印度总理莫迪（左）也在佛罗里达州G20领导人峰会场边举行双边会谈后签署临时贸易协议，两人共同宣布，这是美印历时近两年的贸易谈判取得的一次重大突破。（法新社）</em></p>
-
-特朗普星期一也与印度总理 莫迪 共同宣布，美印临时贸易协议谈判已实质性完成，历时近两年的谈判已取得重大突破。
-
-根据印度政府发布的协议摘要，双方力争到2030年将年度双边贸易额提高至5000亿美元（约6500亿新元），较目前增长一倍以上。不过，印度商品的最终关税税率等细节同样未有定案。
-
-美国贸易代表格里尔说，印度已承诺，取消或降低所有美国工业品及多种食品和农产品的进口关税，并有意在未来五年采购价值5000亿美元的美国商品，包括能源产品、飞机及零部件，以及图形处理器（GPU）、数据中心设备和焦煤等。
-
-不过，印度商业部长戈亚尔随后向记者澄清，5000亿美元的采购计划仅代表采购意向，并不具法律约束力，实际采购情况将完全取决于商业条款及供应情况。
-
-戈亚尔还说，价值18亿美元的印度农产品出口美国将享有优惠关税，涵盖香料、茶叶、咖啡、部分水果和加工食品。他也强调，转基因食品是谈判中的关键，但已被排除在协议之外。“我们确保所有转基因食品都严拒于印度门外，不会获准进入印度市场。”
-
-根据印度政府发布的协议摘要，乳制品、肉类、家禽、谷物、转基因食品等敏感农产品将继续受到保护。
-
-这项协议也为印度的劳动密集型产业提供了关税优惠，包括纺织、服装、皮革及珠宝等行业。印度仿制药和智能手机出口则将继续享有免税待遇。
-
-华盛顿上月提出，若双方达成协议，美国对印度商品的关税税率上限可从25%下调至17%。
-
-美国对越南和印度工业产能过剩问题展开的贸易调查，也将影响最终关税税率，预计相关税率最早要到明年初才能敲定。
-
-標籤：美国、越南、印度、特朗普、贸易协议
-
-
----
-### 以色列新政府上台 欧盟代表：双方有机会改善关系
-
-*2026-12-15 21:05｜联合早报*
-
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/f6a679db067a2fda582e44d1867865f2870861054fcbef7c6602edd190f9a955?w=800&ssl=1&quality=75" alt="欧盟外交与安全政策高级代表卡拉斯（左）星期二（12月15日）访问耶路撒冷，获得以色列新外交部长拉皮德（右）的欢迎。 （路透社）"></div><p align="center"><em>欧盟外交与安全政策高级代表卡拉斯（左）星期二（12月15日）访问耶路撒冷，获得以色列新外交部长拉皮德（右）的欢迎。 （路透社）</em></p>
-
-在以色列新政府成立几天后 ，欧盟外交与安全政策高级代表卡拉斯访问耶路撒冷，并称双方有机会改善双边关系。
-
-路透社报道，卡拉斯星期二（12月15日）访问耶路撒冷时，在与以色列新任外交部长拉皮德（Yair Lapid）共同举行的记者会上说：“现在有一个机会，可以让欧盟与以色列的关系建立在新的基础上。”
-
-她说：“我欢迎你们在上任后立即提出的施政重点，包括落实加沙和平计划、打击定居者暴力行为，以及恢复与部分欧盟成员国的外交关系。”
-
-她也说：“以色列新政府寻求变革，即改变前任政府所推行的极端政策。”
-
-与此同时，欧盟也重申以色列拥有自卫的权利。卡拉斯指出，她希望拉皮德能在明年1月访问布鲁塞尔，参加欧盟外交部长与来自中东和北非地区伙伴的会议。
-
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/31b3d457fa29823ffc729f5904677de819885399b4305d7590bdfbe9fed9c85b?w=800&ssl=1&quality=75" alt="多国祝贺艾森科特出任以色列总理 盼推动加沙和平"></div><p align="center"><em>多国祝贺艾森科特出任以色列总理 盼推动加沙和平</em></p>
-
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/dc6fab51f87aba46e56261813cc606343daa0e262c5ecd29efae6eca4bdbf525?w=800&ssl=1&quality=75" alt="以色列新政府加强遏制定居者暴力 欧盟期待改善关系"></div><p align="center"><em>以色列新政府加强遏制定居者暴力 欧盟期待改善关系</em></p>
-
-她指出，欧盟各国外长普遍支持就多项优先议题与以色列进行接触，这些议题包括落实加沙和平计划、应对定居者暴力行为，以及向巴勒斯坦移交税收收入。她也说，许多外长都强调让各类人道主义援助进入加沙的迫切需求。
-
-拉皮德欢迎卡拉斯到访时也说，双方拥有共同的价值观，国际社会批评定居者在约旦河西岸的暴力行为也是合理的。
-
-拉皮德也发声明说，尽管他和卡拉斯在某些问题上存在分歧，但以色列与欧盟的关系仍是他政府的优先事项。
-
-以色列新总理艾森科特及少数派联合政府于上周宣誓就职。这名前军队总参谋长接替长期执政的内坦亚胡。在内坦亚胡执政期间，以色列与欧盟的关系曾出现恶化。
-
-艾森科特说，他的政府将着手恢复以色列在欧洲的地位，并承诺打击定居者暴力行为，同时也支持扩大以色列定居点。此外，他也说，联合政府将致力于推进一项针对加沙地带的美国和平计划。
-
-欧盟27个成员国在如何对待以色列的问题上长期存在分歧，一些成员国持严厉批评态度，而另一些成员国则与以色列保持着密切联系。
-
-欧盟一直批评以色列扩大在约旦河西岸被占领土上的犹太人定居点。联合国机构、巴勒斯坦人及大多数国家认为，根据国际公约，这些定居点属于非法，但以色列对此持不同立场。欧盟也认为，定居点扩张阻碍和平进程及巴勒斯坦国的建立。
-
-此外，以色列在加沙战争中的行为也遭到欧盟的批评。
-
-欧盟是以色列最大的贸易伙伴，去年欧盟与以色列之间的货物贸易额占以色列货物贸易总额的近三分之一。此外，欧盟及成员国也是向巴勒斯坦提供援助的主要方之一。
-
-標籤：欧盟、以色列

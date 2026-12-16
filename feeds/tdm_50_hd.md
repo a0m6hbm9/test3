@@ -96,6 +96,8 @@
 
 <div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/578d6413745f05fab6509087245d3329.jpg?w=1200&ssl=1&quality=75"></div>
 
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/713a35e2509522cc9960e18c21f41471.jpg?w=1200&ssl=1&quality=75"></div>
+
 (澳門電台消息) 澳門及香港特區政府在內地設立第 2個“港澳青少年愛國主義教育基地”，在陝西省延安革命紀念館舉行揭牌儀式，澳門青年看祖國陝西省參訪研習團、香港青少年代表等共 100多人出席。
 
 澳門社會文化司司長柯嵐致辭表示，這個基地為愛國主義教育搭建起又一重要平台，將充分用好這一教育平台，組織更多澳門居民、特別是青少年，走進陝西、延安，重溫歷史、感悟精神力量，築牢愛國愛澳精神根基。她又稱，將進一步深化與內地及香港在愛國主義教育方面的交流合作，豐富載體、共享資源，引導廣大青少年堅定理想信念、勇擔時代使命，把個人追求融入國家發展大局，為強國建設、民族復興貢獻澳門力量。
@@ -204,6 +206,18 @@
 
 
 ---
+### 公建局稱審慎評估油價影響研優化招標條款
+
+*2026-12-16 13:05｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/d6ec2f54ad0b5df25355dbc12adcbda7.jpg?w=1200&ssl=1&quality=75"></div>
+
+(澳門電台消息) 公共建設局表示，根據工程承攬規則規定，當人工和材料的成本出現一定增幅，並符合承攬規則相關條款規定時，可提出價格修訂申請，當局將持續與相關部門保持溝通，合理且審慎研究評估油價和其他外部因素對工程項目成本及造價的影響，在後續招標文件中探討是否有優化相關條款的可行性。
+
+議員梁鴻細提出書面質詢建議推出激勵減免計劃穩定航運服務。民航局表示，機場專營公司今年(2026年) 8月已推出專項計劃，緩解燃油成本上漲帶來的經營壓力，協助在澳營運的航空公司降低營運開支。(蔡宛凌 李芬艷)
+
+
+---
 ### 氣象局料周末起降溫 下周一低見9℃
 
 *2026-12-16 12:29｜澳廣視 TDM（澳門廣播電視）*
@@ -231,6 +245,8 @@
 *2026-12-16 12:12｜澳廣視 TDM（澳門廣播電視）*
 
 <div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/aff142681bfdbd97d280949694ad8073.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/57d7e2c025fa7697b8c97f408f61ba63.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f9496f51c5eb971133029feffcf7d3e4.jpg?w=1200&ssl=1&quality=75"></div>
 
@@ -291,6 +307,8 @@
 ### 福隆新街片區活動帶動周邊消費增長逾7成
 
 *2026-12-16 11:36｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/fa32cde07868edf8b09dd171c3863593.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/2d333d3e82263a8fda496b722e264873.jpg?w=1200&ssl=1&quality=75"></div>
 
@@ -496,7 +514,7 @@
 
 *2026-12-16 09:58｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F555b84b880a99a722a6d8195e39050e5.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/555b84b880a99a722a6d8195e39050e5.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 本台時事節目《澳門講場》探討澳門特色夜經濟。出席的旅遊企業協會副理事長胡玉沛稱，要延長旅客留澳時間，將“過客”變成過夜客，現時很多境外旅行社仍將澳門包裝成訪港期間一天遊自費選項，有需要建立澳門夜間項目印象，令旅客主動留澳過夜。他亦建議在不擾民的情況下，研究規劃夜遊東望洋燈塔，從而帶動周邊地區夜間經濟。
 
@@ -512,7 +530,7 @@
 
 *2026-12-16 09:53｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F266e592c97d3f13d77def4dcd39a24c1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/266e592c97d3f13d77def4dcd39a24c1.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 烏克蘭總統澤連斯基稱，若有助於結束與俄羅斯的戰事，他願意下台且不再尋求連任。
 
@@ -526,9 +544,9 @@
 
 *2026-12-16 08:51｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fed0bbe91650047768d9062d2b0b5a42b.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/ed0bbe91650047768d9062d2b0b5a42b.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1291b59b1d06da601a3b0b7cb55f1f07.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/1291b59b1d06da601a3b0b7cb55f1f07.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 國家主席習近平在邁阿密出席 20國集團峰會期間會見巴西總統盧拉，稱中方願同巴方深化人工智能、關鍵礦產、衛星通信、金融等重點合作。
 
@@ -542,7 +560,7 @@
 
 *2026-12-16 08:48｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F40a8d302dab359e3333275759cc8363c.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/40a8d302dab359e3333275759cc8363c.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 行政長官批示，指定司法警察局局長薛仲明當然兼任維護國家安全委員會秘書處副秘書長，另以定期委任方式委任賴文威全職擔任國安委秘書處副秘書長，助理秘書長由保安司司長辦公室顧問許秋雲兼任，3人任期均自本月(12月) 20日起，而賴文威和許秋雲為期1年。
 
@@ -554,7 +572,7 @@
 
 *2026-12-16 07:50｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/04dee3c432d759e7f51f0807d3da3b61.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F04dee3c432d759e7f51f0807d3da3b61.jpg&q=75"></div>
 
 (澳門電台消息) 國家主席習近平在邁阿密同美國總統特朗普舉行會晤，是中美元首年內第 4次會晤。
 
@@ -566,9 +584,9 @@
 
 *2026-12-16 07:26｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/a8a9c7a7fde1c0941eeb867ca049a9a4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa8a9c7a7fde1c0941eeb867ca049a9a4.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/42792d039799d9f79353d6117fb09313.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F42792d039799d9f79353d6117fb09313.jpg&q=75"></div>
 
 (澳門電台消息) 一連 2天在美國邁阿密舉行的 20國集團(G20)峰會閉幕，英國正式接棒成為新任輪值主席國。會議發表巴西拒絕簽署的《多拉爾宣言》，內容涵蓋促進全球經濟增長、能源、創新及貿易。
 
@@ -582,7 +600,7 @@
 
 *2026-12-16 07:20｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/48a1a361ebb8ea36820b379040875994.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F48a1a361ebb8ea36820b379040875994.jpg&q=75"></div>
 
 (澳門電台消息) 中國常駐聯合國代表傅聰在紐約聯合國總部舉行的人工智能主題會議上代表“全球治理之友小組”作共同發言，建議構建負責任的人工智能治理體系。
 
@@ -616,7 +634,7 @@
 
 *2026-12-16 06:46｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/38774c1c785842ead30cf2ea040af31e.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F38774c1c785842ead30cf2ea040af31e.jpg&q=75"></div>
 
 (澳門電台消息) 在美國邁阿密舉行的 20國集團(G20)峰會閉幕。國家主席習近平在第 2天會議上，圍繞“能源富足”和“創新”議題發表重要講話。
 
@@ -630,7 +648,7 @@
 
 *2026-12-16 06:02｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/7565754fb0f5287d2101b3dc7ee69a89.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F7565754fb0f5287d2101b3dc7ee69a89.jpg&q=75"></div>
 
 (澳門電台消息) 羅理基博士大馬路近皇家金堡酒店有電單車懷疑自炒，消防稱，年約 30歲男駕駛者受傷，送院搶救。
 
@@ -642,7 +660,7 @@
 
 *2026-12-16 00:05｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/89061cb383c61926c0291dd858517eae.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F89061cb383c61926c0291dd858517eae.jpg&q=75"></div>
 
 (澳門電台消息) 央視報導，國家主席習近平在美國邁阿密，出席 20國集團 (G20)領導人第二十一次峰會第二階段會議。(黃彩嬋 林智文)
 
@@ -672,7 +690,7 @@
 
 *2026-12-15 23:47｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/888554c11d1c35560d6d5ac55759c720.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F888554c11d1c35560d6d5ac55759c720.jpg&q=75"></div>
 
 (澳門電台消息) 安徽省防災減災救災委員會週二 (15日)維持對全省 16個市的低溫雨雪冰凍災害四級響應，下撥省級禦寒物資 1.3萬件。各地提前轉移避險 700人，27個縣 (市、區)停課，累計投入鏟雪除冰人員 23.4萬人次、裝備 1.22萬台套，撒布融雪物資 9,492噸。
 
@@ -731,13 +749,3 @@
 蔣斌表示，長期以來民進黨當局違逆歷史大勢，頑固堅持“台獨”分裂立場，為謀取一己政治私利，甘願淪為“棋子”，以台灣民眾福祉換取虛無縹緲的“協防承諾”，是枉費心機。
 
 另一方面，上海副市長盧山等人率團，周二抵達台北松山機場，準備出席周三舉行的上海台北“雙城論壇”。台北市長蔣萬安晚上在圓山飯店，設宴款待，盧山表示，台北與上海有著類似地名，說明兩岸屬於共同文化，強調兩岸一家親。
-
-
----
-### 團體冀立足新起點把握機遇推婦幼工作
-
-*2026-12-15 23:43｜澳廣視 TDM（澳門廣播電視）*
-
-今年特區政府多項婦幼政策相繼落地，有團體稱將繼續支持特區政府依法施政，做好婦幼相關工作。
-
-婦聯舉辦慶澳門特區成立27周年聯歡餐會，會長劉金玲表示，隨著婦幼政策相繼落地，澳門婦女事業邁上新台階。婦聯將立足新起點，把握新機遇，以數智科技推動社團由“活動型”向“治理型”轉型，將一如既往團結廣大婦女，支持特區政府依法施政。

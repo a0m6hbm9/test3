@@ -108,7 +108,7 @@ lizhengyun@yna.co.kr
 
 韩联社迈阿密12月15日电 据韩国总统府青瓦台消息，韩国总统李在明15日在美国迈阿密出席二十国集团（G20）领导人峰会期间，同中国国家主席习近平单独会晤约16分钟，就韩中关系、韩半岛局势等交换意见。李在明呼吁中方继续为实现韩半岛和平共处与地区稳定发挥建设性作用。
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/16/ACK20261216000500881_01_i_P4.jpg?w=1200&ssl=1&quality=75" alt="当地时间12月15日，在美国迈阿密，韩国总统李在明（右）在出席二十国集团（G20）领导人峰会期间，同中国国家主席习近平举行会晤。 韩联社/联合采访团（图片严禁转载复制）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F16%2FACK20261216000500881_01_i_P4.jpg&q=75" alt="当地时间12月15日，在美国迈阿密，韩国总统李在明（右）在出席二十国集团（G20）领导人峰会期间，同中国国家主席习近平举行会晤。 韩联社/联合采访团（图片严禁转载复制）"></div>
 
 当地时间12月15日，在美国迈阿密，韩国总统李在明（右）在出席二十国集团（G20）领导人峰会期间，同中国国家主席习近平举行会晤。 韩联社/联合采访团（图片严禁转载复制）
 
@@ -118,13 +118,13 @@ lizhengyun@yna.co.kr
 
 双方一致同意以明年两国建交35周年为契机，进一步加强各领域交流，推动双边关系迈上新台阶。
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/16/ACK20261216000500881_02_i_P4.jpg?w=1200&ssl=1&quality=75" alt="当地时间12月15日，在美国迈阿密，韩国总统李在明（右三）在出席二十国集团（G20）领导人峰会期间，同中国国家主席习近平举行会晤。 韩联社/联合采访团（图片严禁转载复制）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F16%2FACK20261216000500881_02_i_P4.jpg&q=75" alt="当地时间12月15日，在美国迈阿密，韩国总统李在明（右三）在出席二十国集团（G20）领导人峰会期间，同中国国家主席习近平举行会晤。 韩联社/联合采访团（图片严禁转载复制）"></div>
 
 当地时间12月15日，在美国迈阿密，韩国总统李在明（右三）在出席二十国集团（G20）领导人峰会期间，同中国国家主席习近平举行会晤。 韩联社/联合采访团（图片严禁转载复制）
 
 就韩半岛问题，李在明强调，维护韩半岛及东北亚地区和平稳定对韩中关系持续发展至关重要，希望中方继续为实现半岛和平共处发挥建设性作用。习近平表示，面对变乱交织的国际形势，中方始终致力于维护地区和平稳定，愿同韩方保持密切沟通协调。
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121600470001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F16%2FPYH2026121600470001300_P4.jpg&q=75"></div>
 
 李在明会后在社交平台X发文称，当前韩半岛周边主要国家间对话日益活跃，正是推动半岛局势向好发展的良机。他还表示，韩中两国作为近邻，能够如此频繁会晤、坦诚交流，是两国关系全面恢复的重要成果。（完）
 
@@ -216,13 +216,13 @@ KOSDAQ开盘报731.76点，较前一交易日下跌8.76点。
 
 韩联社迈阿密12月15日电 据韩国总统府青瓦台消息，总统李在明15日在美国迈阿密出席二十国集团（G20）领导人峰会期间，同中国国家主席习近平单独会晤约16分钟。这是两国领导人继上月18日在深圳举行会谈后，时隔约一个月再次会面。
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/16/ACK20261216000200881_03_i_P4.jpg?w=1200&ssl=1&quality=75" alt="当地时间12月15日，在美国迈阿密，韩国总统李在明（右）在出席二十国集团（G20）领导人峰会期间，同中国国家主席习近平举行会晤。 韩联社/联合采访团（图片严禁转载复制）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F16%2FACK20261216000200881_03_i_P4.jpg&q=75" alt="当地时间12月15日，在美国迈阿密，韩国总统李在明（右）在出席二十国集团（G20）领导人峰会期间，同中国国家主席习近平举行会晤。 韩联社/联合采访团（图片严禁转载复制）"></div>
 
 当地时间12月15日，在美国迈阿密，韩国总统李在明（右）在出席二十国集团（G20）领导人峰会期间，同中国国家主席习近平举行会晤。 韩联社/联合采访团（图片严禁转载复制）
 
 李在明表示，维护韩半岛及东北亚和平稳定对韩中关系持续发展至关重要，并呼吁中方继续为实现韩半岛和平共处作出建设性努力。双方商定以明年韩中建交35周年为契机，加强各领域交流。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121600460001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F16%2FPYH2026121600460001300_P4.jpg&q=75"></div>
 
 lizhengyun@yna.co.kr
 
@@ -300,7 +300,7 @@ lizhengyun@yna.co.kr
 
 韩联社首尔12月15日电 韩国空军15日表示，C-390大型运输机首次列装空军。韩军计划以此次引进的1号机为起点，在2027年底前共引进3架C-390。
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/15/ACK20261215003600881_02_i_P4.jpg?w=1200&ssl=1&quality=75" alt="资料图片：C-390大型运输机 韩联社/空军供图（图片严禁转载复制）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F15%2FACK20261215003600881_02_i_P4.jpg&q=75" alt="资料图片：C-390大型运输机 韩联社/空军供图（图片严禁转载复制）"></div>
 
 资料图片：C-390大型运输机 韩联社/空军供图（图片严禁转载复制）
 
@@ -308,7 +308,7 @@ lizhengyun@yna.co.kr
 
 空军表示，C-390列装之后，可执行兵力、物资输送和支援海外派兵及救灾抢险等任务，进一步扩大运输战力运用范围。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121518520001300_P4.jpg?w=1200&ssl=1&quality=75" alt="12月15日，在城南基地，C-390大型运输机1号机接装仪式举行。图为空军参谋总长金俊昊发表致辞。 韩联社/空军供图（图片严禁转载复制）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F15%2FPYH2026121518520001300_P4.jpg&q=75" alt="12月15日，在城南基地，C-390大型运输机1号机接装仪式举行。图为空军参谋总长金俊昊发表致辞。 韩联社/空军供图（图片严禁转载复制）"></div>
 
 12月15日，在城南基地，C-390大型运输机1号机接装仪式举行。图为空军参谋总长金俊昊发表致辞。 韩联社/空军供图（图片严禁转载复制）
 
@@ -466,7 +466,9 @@ zhanglili456@yna.co.kr
 
 zhanglili456@yna.co.kr
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Ftemplate%2Fck%2F20261216%2Fck_339_20261216095635_P2.jpg&q=75" alt="韩美实施空中联演“双鹰”"></div><p align="center"><em>韩美实施空中联演“双鹰”</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121614060088100_P2.jpg?w=1200&ssl=1&quality=75" alt="缉毒犬查缉毒品演示"></div><p align="center"><em>缉毒犬查缉毒品演示</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121613480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="首尔宫阙陵庙接待游客破2000万"></div><p align="center"><em>首尔宫阙陵庙接待游客破2000万</em></p>
 
 李在明就中国甘肃地震向遇难者家属和受灾民众表慰问
 
@@ -494,7 +496,9 @@ zhanglili456@yna.co.kr
 
 韩国安高官魏圣洛：将力推韩美安全磋商获进展
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Ftemplate%2Fck%2F20261216%2Fck_339_20261216095635_P2.jpg&q=75" alt="韩美实施空中联演“双鹰”"></div><p align="center"><em>韩美实施空中联演“双鹰”</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121614060088100_P2.jpg?w=1200&ssl=1&quality=75" alt="缉毒犬查缉毒品演示"></div><p align="center"><em>缉毒犬查缉毒品演示</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121613480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="首尔宫阙陵庙接待游客破2000万"></div><p align="center"><em>首尔宫阙陵庙接待游客破2000万</em></p>
 
 韩联参议长人选：韩美移交战权条件已很成熟
 
@@ -515,6 +519,8 @@ zhanglili456@yna.co.kr
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F15%2FPYH2026121502190088100_P4.jpg&q=75" alt="当地时间12月14日，在美国迈阿密，韩国总统李在明（第一排居中）出席二十国集团（G20）领导人第二十一次峰会并发言。 韩联社/联合采访团（图片严禁转载复制）"></div>
 
 当地时间12月14日，在美国迈阿密，韩国总统李在明（第一排居中）出席二十国集团（G20）领导人第二十一次峰会并发言。 韩联社/联合采访团（图片严禁转载复制）
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121614060088100_P2.jpg?w=1200&ssl=1&quality=75" alt="缉毒犬查缉毒品演示"></div><p align="center"><em>缉毒犬查缉毒品演示</em></p>
 
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121613480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="首尔宫阙陵庙接待游客破2000万"></div><p align="center"><em>首尔宫阙陵庙接待游客破2000万</em></p>
 
@@ -539,6 +545,8 @@ zhanglili456@yna.co.kr
 韩文体部长官人选：将了解旅游业界对华业务需求
 
 韩文体部长官人选：“韩流”有望进一步拓展中国市场
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121614060088100_P2.jpg?w=1200&ssl=1&quality=75" alt="缉毒犬查缉毒品演示"></div><p align="center"><em>缉毒犬查缉毒品演示</em></p>
 
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121613480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="首尔宫阙陵庙接待游客破2000万"></div><p align="center"><em>首尔宫阙陵庙接待游客破2000万</em></p>
 
@@ -566,6 +574,8 @@ zhanglili456@yna.co.kr
 
 韩国情报首长人选：推动中方为缓和半岛紧张局势发挥作用
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121614060088100_P2.jpg?w=1200&ssl=1&quality=75" alt="缉毒犬查缉毒品演示"></div><p align="center"><em>缉毒犬查缉毒品演示</em></p>
+
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121613480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="首尔宫阙陵庙接待游客破2000万"></div><p align="center"><em>首尔宫阙陵庙接待游客破2000万</em></p>
 
 韩行安、文体两部部长人选听证报告获国会通过
@@ -587,6 +597,8 @@ zhanglili456@yna.co.kr
 资料图片：10月28日，在菲律宾宿务，韩国国防部长官姜信哲（右）同美国战争部长赫格塞思举行会晤。 韩联社/国防部供图（图片严禁转载复制）
 
 lizhengyun@yna.co.kr
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121614060088100_P2.jpg?w=1200&ssl=1&quality=75" alt="缉毒犬查缉毒品演示"></div><p align="center"><em>缉毒犬查缉毒品演示</em></p>
 
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121613480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="首尔宫阙陵庙接待游客破2000万"></div><p align="center"><em>首尔宫阙陵庙接待游客破2000万</em></p>
 
@@ -614,7 +626,9 @@ lizhengyun@yna.co.kr
 
 lizhengyun@yna.co.kr
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Ftemplate%2Fck%2F20261216%2Fck_339_20261216095635_P2.jpg&q=75" alt="韩美实施空中联演“双鹰”"></div><p align="center"><em>韩美实施空中联演“双鹰”</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121614060088100_P2.jpg?w=1200&ssl=1&quality=75" alt="缉毒犬查缉毒品演示"></div><p align="center"><em>缉毒犬查缉毒品演示</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121613480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="首尔宫阙陵庙接待游客破2000万"></div><p align="center"><em>首尔宫阙陵庙接待游客破2000万</em></p>
 
 
 ---
@@ -633,6 +647,8 @@ lizhengyun@yna.co.kr
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F10%2F13%2FPYH2026101312300001300_P4.jpg&q=75" alt="资料图片：法务部大楼 韩联社"></div><p align="center"><em>资料图片：法务部大楼 韩联社</em></p>
 
 详讯：韩国光复节特赦84万人 含革新党前党首曹国
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121614060088100_P2.jpg?w=1200&ssl=1&quality=75" alt="缉毒犬查缉毒品演示"></div><p align="center"><em>缉毒犬查缉毒品演示</em></p>
 
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121613480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="首尔宫阙陵庙接待游客破2000万"></div><p align="center"><em>首尔宫阙陵庙接待游客破2000万</em></p>
 
@@ -653,6 +669,8 @@ lizhengyun@yna.co.kr
 资料图片：7月24日，在首尔机场，李在明夫妇开启美国和南美之旅。 韩联社
 
 李在明13日起出访美国和秘鲁 将出席G20峰会
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121614060088100_P2.jpg?w=1200&ssl=1&quality=75" alt="缉毒犬查缉毒品演示"></div><p align="center"><em>缉毒犬查缉毒品演示</em></p>
 
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121613480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="首尔宫阙陵庙接待游客破2000万"></div><p align="center"><em>首尔宫阙陵庙接待游客破2000万</em></p>
 
@@ -676,6 +694,8 @@ lizhengyun@yna.co.kr
 
 康锦实还介绍，她曾在由美国政府成立、支持六二五战争（韩国战争）战后重建项目的“亚洲基金会”担任理事职务10年，近期还通过律所与战略咨询公司“亚洲集团”进行了交流。她解释称，自己身为律师开展了各种全球性活动，并非仅涉及中国。（完）
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121614060088100_P2.jpg?w=1200&ssl=1&quality=75" alt="缉毒犬查缉毒品演示"></div><p align="center"><em>缉毒犬查缉毒品演示</em></p>
+
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121613480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="首尔宫阙陵庙接待游客破2000万"></div><p align="center"><em>首尔宫阙陵庙接待游客破2000万</em></p>
 
 
@@ -696,7 +716,9 @@ lizhengyun@yna.co.kr
 
 韩捷领导人通话高度评价两国签署核电站建设项目合同
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Ftemplate%2Fck%2F20261216%2Fck_339_20261216095635_P2.jpg&q=75" alt="韩美实施空中联演“双鹰”"></div><p align="center"><em>韩美实施空中联演“双鹰”</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121614060088100_P2.jpg?w=1200&ssl=1&quality=75" alt="缉毒犬查缉毒品演示"></div><p align="center"><em>缉毒犬查缉毒品演示</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121613480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="首尔宫阙陵庙接待游客破2000万"></div><p align="center"><em>首尔宫阙陵庙接待游客破2000万</em></p>
 
 
 ---
@@ -718,6 +740,8 @@ lizhengyun@yna.co.kr
 
 当地时间12月10日，在美国华盛顿特区联合车站，魏圣洛回答韩媒记者提问。 韩联社
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121614060088100_P2.jpg?w=1200&ssl=1&quality=75" alt="缉毒犬查缉毒品演示"></div><p align="center"><em>缉毒犬查缉毒品演示</em></p>
+
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121613480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="首尔宫阙陵庙接待游客破2000万"></div><p align="center"><em>首尔宫阙陵庙接待游客破2000万</em></p>
 
 
@@ -737,6 +761,8 @@ lizhengyun@yna.co.kr
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2026%2F05%2F06%2F62%2FPCM20260506000062990_P4.jpg&q=75" alt="资料图片：青瓦台 韩联社"></div><p align="center"><em>资料图片：青瓦台 韩联社</em></p>
 
 详讯：韩国国会通过最高院院长曹喜大弹劾案
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121614060088100_P2.jpg?w=1200&ssl=1&quality=75" alt="缉毒犬查缉毒品演示"></div><p align="center"><em>缉毒犬查缉毒品演示</em></p>
 
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121613480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="首尔宫阙陵庙接待游客破2000万"></div><p align="center"><em>首尔宫阙陵庙接待游客破2000万</em></p>
 
@@ -760,7 +786,9 @@ lizhengyun@yna.co.kr
 
 韩美国防部门当地时间7日至8日在华盛顿举行核咨商小组第七次会议，重申实现朝鲜无核化是韩美坚定不移的共同目标。 朝鲜劳动党中央委员会总务部长金与正10日发表谈话 ，对该会议结果表示抗议，并主张朝鲜的拥核地位绝对不可侵犯。 朝鲜外务省11日发表声明 ，谴责韩美重申朝鲜无核化目标。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Ftemplate%2Fck%2F20261216%2Fck_339_20261216095635_P2.jpg&q=75" alt="韩美实施空中联演“双鹰”"></div><p align="center"><em>韩美实施空中联演“双鹰”</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121614060088100_P2.jpg?w=1200&ssl=1&quality=75" alt="缉毒犬查缉毒品演示"></div><p align="center"><em>缉毒犬查缉毒品演示</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121613480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="首尔宫阙陵庙接待游客破2000万"></div><p align="center"><em>首尔宫阙陵庙接待游客破2000万</em></p>
 
 
 ---
@@ -779,6 +807,8 @@ lizhengyun@yna.co.kr
 资料图片：金正恩 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
 
 金正恩向中国和尼泊尔领导人就山洪灾害致慰问电
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121614060088100_P2.jpg?w=1200&ssl=1&quality=75" alt="缉毒犬查缉毒品演示"></div><p align="center"><em>缉毒犬查缉毒品演示</em></p>
 
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121613480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="首尔宫阙陵庙接待游客破2000万"></div><p align="center"><em>首尔宫阙陵庙接待游客破2000万</em></p>
 
@@ -806,6 +836,8 @@ lizhengyun@yna.co.kr
 
 据朝中社5月27日报道，朝鲜导弹总局和国防科学院前一日进行了轻型多用途导弹发射系统和多管战术巡航导弹武器系统试验，国务委员会委员长金正恩到场观摩。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121614060088100_P2.jpg?w=1200&ssl=1&quality=75" alt="缉毒犬查缉毒品演示"></div><p align="center"><em>缉毒犬查缉毒品演示</em></p>
+
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121613480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="首尔宫阙陵庙接待游客破2000万"></div><p align="center"><em>首尔宫阙陵庙接待游客破2000万</em></p>
 
 
@@ -826,6 +858,8 @@ lizhengyun@yna.co.kr
 
 在全体工作岗位中，在同一岗位连续工作一年以上的占比78.6%，因退休、离职而出现人员更替的工作岗位占比11%，因企业业务拓展等新增的就业岗位占比10.4%，因企业倒闭或业务缩减等消失的岗位有256万个。（完）
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121614060088100_P2.jpg?w=1200&ssl=1&quality=75" alt="缉毒犬查缉毒品演示"></div><p align="center"><em>缉毒犬查缉毒品演示</em></p>
+
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121613480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="首尔宫阙陵庙接待游客破2000万"></div><p align="center"><em>首尔宫阙陵庙接待游客破2000万</em></p>
 
 
@@ -836,7 +870,9 @@ lizhengyun@yna.co.kr
 
 KOSDAQ收盘报740.52点，较前一交易日上升6.35点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Ftemplate%2Fck%2F20261216%2Fck_339_20261216095635_P2.jpg&q=75" alt="韩美实施空中联演“双鹰”"></div><p align="center"><em>韩美实施空中联演“双鹰”</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121614060088100_P2.jpg?w=1200&ssl=1&quality=75" alt="缉毒犬查缉毒品演示"></div><p align="center"><em>缉毒犬查缉毒品演示</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121613480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="首尔宫阙陵庙接待游客破2000万"></div><p align="center"><em>首尔宫阙陵庙接待游客破2000万</em></p>
 
 
 ---
@@ -846,7 +882,9 @@ KOSDAQ收盘报740.52点，较前一交易日上升6.35点。
 
 KOSPI收盘报5010.04点，较前一交易日下跌121.20点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Ftemplate%2Fck%2F20261216%2Fck_339_20261216095635_P2.jpg&q=75" alt="韩美实施空中联演“双鹰”"></div><p align="center"><em>韩美实施空中联演“双鹰”</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121614060088100_P2.jpg?w=1200&ssl=1&quality=75" alt="缉毒犬查缉毒品演示"></div><p align="center"><em>缉毒犬查缉毒品演示</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121613480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="首尔宫阙陵庙接待游客破2000万"></div><p align="center"><em>首尔宫阙陵庙接待游客破2000万</em></p>
 
 
 ---
@@ -855,6 +893,8 @@ KOSPI收盘报5010.04点，较前一交易日下跌121.20点。
 *2026-12-15 15:30｜中文新闻组*
 
 韩元对美元汇率报1344.4，较前一交易日下跌22.1韩元。
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121614060088100_P2.jpg?w=1200&ssl=1&quality=75" alt="缉毒犬查缉毒品演示"></div><p align="center"><em>缉毒犬查缉毒品演示</em></p>
 
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121613480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="首尔宫阙陵庙接待游客破2000万"></div><p align="center"><em>首尔宫阙陵庙接待游客破2000万</em></p>
 
@@ -868,7 +908,9 @@ KOSPI收盘报5010.04点，较前一交易日下跌121.20点。
 
 KOSPI开盘报5105.12点，较前一交易日下跌26.12点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Ftemplate%2Fck%2F20261216%2Fck_339_20261216095635_P2.jpg&q=75" alt="韩美实施空中联演“双鹰”"></div><p align="center"><em>韩美实施空中联演“双鹰”</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121614060088100_P2.jpg?w=1200&ssl=1&quality=75" alt="缉毒犬查缉毒品演示"></div><p align="center"><em>缉毒犬查缉毒品演示</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121613480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="首尔宫阙陵庙接待游客破2000万"></div><p align="center"><em>首尔宫阙陵庙接待游客破2000万</em></p>
 
 
 ---
@@ -878,7 +920,9 @@ KOSPI开盘报5105.12点，较前一交易日下跌26.12点。
 
 KOSDAQ开盘报735.38点，较前一交易日上升1.21点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Ftemplate%2Fck%2F20261216%2Fck_339_20261216095635_P2.jpg&q=75" alt="韩美实施空中联演“双鹰”"></div><p align="center"><em>韩美实施空中联演“双鹰”</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121614060088100_P2.jpg?w=1200&ssl=1&quality=75" alt="缉毒犬查缉毒品演示"></div><p align="center"><em>缉毒犬查缉毒品演示</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121613480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="首尔宫阙陵庙接待游客破2000万"></div><p align="center"><em>首尔宫阙陵庙接待游客破2000万</em></p>
 
 
 ---
@@ -903,6 +947,8 @@ KOSDAQ开盘报735.38点，较前一交易日上升1.21点。
 韩10月外储4432亿美元 时隔两个月增加
 
 韩11月外储4492.6亿美元 创近4年7个月新高
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121614060088100_P2.jpg?w=1200&ssl=1&quality=75" alt="缉毒犬查缉毒品演示"></div><p align="center"><em>缉毒犬查缉毒品演示</em></p>
 
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121613480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="首尔宫阙陵庙接待游客破2000万"></div><p align="center"><em>首尔宫阙陵庙接待游客破2000万</em></p>
 
@@ -930,6 +976,8 @@ KOSDAQ开盘报735.38点，较前一交易日上升1.21点。
 
 lizhengyun@yna.co.kr
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121614060088100_P2.jpg?w=1200&ssl=1&quality=75" alt="缉毒犬查缉毒品演示"></div><p align="center"><em>缉毒犬查缉毒品演示</em></p>
+
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121613480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="首尔宫阙陵庙接待游客破2000万"></div><p align="center"><em>首尔宫阙陵庙接待游客破2000万</em></p>
 
 
@@ -939,6 +987,8 @@ lizhengyun@yna.co.kr
 *2026-12-14 15:33｜中文新闻组*
 
 KOSDAQ收盘报734.17点，较前一交易日上升26.29点。
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121614060088100_P2.jpg?w=1200&ssl=1&quality=75" alt="缉毒犬查缉毒品演示"></div><p align="center"><em>缉毒犬查缉毒品演示</em></p>
 
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121613480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="首尔宫阙陵庙接待游客破2000万"></div><p align="center"><em>首尔宫阙陵庙接待游客破2000万</em></p>
 
@@ -950,6 +1000,8 @@ KOSDAQ收盘报734.17点，较前一交易日上升26.29点。
 
 KOSPI收盘报5131.24点，较前一交易日上升66.92点。
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121614060088100_P2.jpg?w=1200&ssl=1&quality=75" alt="缉毒犬查缉毒品演示"></div><p align="center"><em>缉毒犬查缉毒品演示</em></p>
+
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121613480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="首尔宫阙陵庙接待游客破2000万"></div><p align="center"><em>首尔宫阙陵庙接待游客破2000万</em></p>
 
 
@@ -959,6 +1011,8 @@ KOSPI收盘报5131.24点，较前一交易日上升66.92点。
 *2026-12-14 15:30｜中文新闻组*
 
 韩元对美元汇率报1322.3，较前一交易日上升5.4韩元。
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121614060088100_P2.jpg?w=1200&ssl=1&quality=75" alt="缉毒犬查缉毒品演示"></div><p align="center"><em>缉毒犬查缉毒品演示</em></p>
 
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121613480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="首尔宫阙陵庙接待游客破2000万"></div><p align="center"><em>首尔宫阙陵庙接待游客破2000万</em></p>
 
@@ -972,7 +1026,9 @@ KOSPI收盘报5131.24点，较前一交易日上升66.92点。
 
 KOSPI开盘报5163.16点，较前一交易日上升98.84点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Ftemplate%2Fck%2F20261216%2Fck_339_20261216095635_P2.jpg&q=75" alt="韩美实施空中联演“双鹰”"></div><p align="center"><em>韩美实施空中联演“双鹰”</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121614060088100_P2.jpg?w=1200&ssl=1&quality=75" alt="缉毒犬查缉毒品演示"></div><p align="center"><em>缉毒犬查缉毒品演示</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121613480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="首尔宫阙陵庙接待游客破2000万"></div><p align="center"><em>首尔宫阙陵庙接待游客破2000万</em></p>
 
 
 ---
@@ -981,6 +1037,8 @@ KOSPI开盘报5163.16点，较前一交易日上升98.84点。
 *2026-12-14 09:01｜中文新闻组*
 
 KOSDAQ开盘报722.30点，较前一交易日上升14.42点。
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121614060088100_P2.jpg?w=1200&ssl=1&quality=75" alt="缉毒犬查缉毒品演示"></div><p align="center"><em>缉毒犬查缉毒品演示</em></p>
 
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121613480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="首尔宫阙陵庙接待游客破2000万"></div><p align="center"><em>首尔宫阙陵庙接待游客破2000万</em></p>
 
@@ -1004,7 +1062,9 @@ SK海力士和三星电子HBM4 韩联社/SK海力士和三星电子供图（图�
 
 2025年第三季度到2026年第三季度全球HBM市场份额，橙色为SK海力士，蓝色为三星电子。 “对位研究”供图（图片严禁转载复制）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Ftemplate%2Fck%2F20261216%2Fck_339_20261216095635_P2.jpg&q=75" alt="韩美实施空中联演“双鹰”"></div><p align="center"><em>韩美实施空中联演“双鹰”</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121614060088100_P2.jpg?w=1200&ssl=1&quality=75" alt="缉毒犬查缉毒品演示"></div><p align="center"><em>缉毒犬查缉毒品演示</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121613480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="首尔宫阙陵庙接待游客破2000万"></div><p align="center"><em>首尔宫阙陵庙接待游客破2000万</em></p>
 
 
 ---
@@ -1022,7 +1082,9 @@ SK海力士和三星电子HBM4 韩联社/SK海力士和三星电子供图（图�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2019%2F08%2F22%2F77%2FPCM20190822000177990_P4.jpg&q=75" alt="资料图片 韩联社"></div><p align="center"><em>资料图片 韩联社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Ftemplate%2Fck%2F20261216%2Fck_339_20261216095635_P2.jpg&q=75" alt="韩美实施空中联演“双鹰”"></div><p align="center"><em>韩美实施空中联演“双鹰”</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121614060088100_P2.jpg?w=1200&ssl=1&quality=75" alt="缉毒犬查缉毒品演示"></div><p align="center"><em>缉毒犬查缉毒品演示</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121613480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="首尔宫阙陵庙接待游客破2000万"></div><p align="center"><em>首尔宫阙陵庙接待游客破2000万</em></p>
 
 
 ---
@@ -1039,6 +1101,8 @@ SK海力士和三星电子HBM4 韩联社/SK海力士和三星电子供图（图�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F11%2FPYH2026121112480001300_P4.jpg&q=75" alt="资料图片：首尔某加油站的油价牌，摄于12月11日。 韩联社"></div>
 
 资料图片：首尔某加油站的油价牌，摄于12月11日。 韩联社
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121614060088100_P2.jpg?w=1200&ssl=1&quality=75" alt="缉毒犬查缉毒品演示"></div><p align="center"><em>缉毒犬查缉毒品演示</em></p>
 
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121613480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="首尔宫阙陵庙接待游客破2000万"></div><p align="center"><em>首尔宫阙陵庙接待游客破2000万</em></p>
 
@@ -1057,6 +1121,8 @@ SK海力士和三星电子HBM4 韩联社/SK海力士和三星电子供图（图�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F11%2FACK20261211003400881_01_i_P4.jpg&q=75" alt="韩中数字广告数据可信度提升研讨会合照 韩国广播广告振兴公社供图"></div>
 
 韩中数字广告数据可信度提升研讨会合照 韩国广播广告振兴公社供图
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121614060088100_P2.jpg?w=1200&ssl=1&quality=75" alt="缉毒犬查缉毒品演示"></div><p align="center"><em>缉毒犬查缉毒品演示</em></p>
 
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121613480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="首尔宫阙陵庙接待游客破2000万"></div><p align="center"><em>首尔宫阙陵庙接待游客破2000万</em></p>
 
@@ -1083,6 +1149,8 @@ SK海力士和三星电子HBM4 韩联社/SK海力士和三星电子供图（图�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F01%2F15%2FPYH2026011511270088100_P4.jpg&q=75" alt="资料图片：1月15日，在京畿道龙仁市的爱宝乐园，“睿宝”和“辉宝”手捧竹笋大快朵颐，萌态可掬。 韩联社"></div>
 
 资料图片：1月15日，在京畿道龙仁市的爱宝乐园，“睿宝”和“辉宝”手捧竹笋大快朵颐，萌态可掬。 韩联社
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121614060088100_P2.jpg?w=1200&ssl=1&quality=75" alt="缉毒犬查缉毒品演示"></div><p align="center"><em>缉毒犬查缉毒品演示</em></p>
 
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121613480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="首尔宫阙陵庙接待游客破2000万"></div><p align="center"><em>首尔宫阙陵庙接待游客破2000万</em></p>
 
@@ -1112,7 +1180,9 @@ SK海力士和三星电子HBM4 韩联社/SK海力士和三星电子供图（图�
 
 2026年12月10日韩国主要报纸头条新闻
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Ftemplate%2Fck%2F20261216%2Fck_339_20261216095635_P2.jpg&q=75" alt="韩美实施空中联演“双鹰”"></div><p align="center"><em>韩美实施空中联演“双鹰”</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121614060088100_P2.jpg?w=1200&ssl=1&quality=75" alt="缉毒犬查缉毒品演示"></div><p align="center"><em>缉毒犬查缉毒品演示</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121613480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="首尔宫阙陵庙接待游客破2000万"></div><p align="center"><em>首尔宫阙陵庙接待游客破2000万</em></p>
 
 2026年12月15日韩国主要报纸头条新闻
 
@@ -1162,6 +1232,8 @@ SK海力士和三星电子HBM4 韩联社/SK海力士和三星电子供图（图�
 
 2025年 韩国负责调查前总统尹锡悦等人内乱叛国案的独立检察组公布侦查结果，历时180天共对27名涉案人员提起公诉，尹锡悦等3人被批捕。
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121614060088100_P2.jpg?w=1200&ssl=1&quality=75" alt="缉毒犬查缉毒品演示"></div><p align="center"><em>缉毒犬查缉毒品演示</em></p>
+
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121613480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="首尔宫阙陵庙接待游客破2000万"></div><p align="center"><em>首尔宫阙陵庙接待游客破2000万</em></p>
 
 
@@ -1181,6 +1253,8 @@ SK海力士和三星电子HBM4 韩联社/SK海力士和三星电子供图（图�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2026%2F12%2F14%2F32%2FPCM20261214000032990_P4.jpg&q=75" alt="资料图片：郑亨植（左）和郑桂先 韩联社"></div><p align="center"><em>资料图片：郑亨植（左）和郑桂先 韩联社</em></p>
 
 zhanglili456@yna.co.kr
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121614060088100_P2.jpg?w=1200&ssl=1&quality=75" alt="缉毒犬查缉毒品演示"></div><p align="center"><em>缉毒犬查缉毒品演示</em></p>
 
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121613480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="首尔宫阙陵庙接待游客破2000万"></div><p align="center"><em>首尔宫阙陵庙接待游客破2000万</em></p>
 
@@ -1208,6 +1282,8 @@ zhanglili456@yna.co.kr
 
 资料图片：当地时间9月22日，在纽约，韩国总统李在明（左）同美国总统特朗普举行会谈。 韩联社/联合采访团（图片严禁转载复制）
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121614060088100_P2.jpg?w=1200&ssl=1&quality=75" alt="缉毒犬查缉毒品演示"></div><p align="center"><em>缉毒犬查缉毒品演示</em></p>
+
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121613480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="首尔宫阙陵庙接待游客破2000万"></div><p align="center"><em>首尔宫阙陵庙接待游客破2000万</em></p>
 
 
@@ -1230,6 +1306,8 @@ zhanglili456@yna.co.kr
 
 zhanglili456@yna.co.kr
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121614060088100_P2.jpg?w=1200&ssl=1&quality=75" alt="缉毒犬查缉毒品演示"></div><p align="center"><em>缉毒犬查缉毒品演示</em></p>
+
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121613480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="首尔宫阙陵庙接待游客破2000万"></div><p align="center"><em>首尔宫阙陵庙接待游客破2000万</em></p>
 
 
@@ -1251,6 +1329,8 @@ zhanglili456@yna.co.kr
 资料图片：9月4日，在首尔中区的韩国新闻中心，裵庆勋出席全民AI服务项目方座谈会并发表讲话。 韩联社
 
 zhanglili456@yna.co.kr
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121614060088100_P2.jpg?w=1200&ssl=1&quality=75" alt="缉毒犬查缉毒品演示"></div><p align="center"><em>缉毒犬查缉毒品演示</em></p>
 
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121613480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="首尔宫阙陵庙接待游客破2000万"></div><p align="center"><em>首尔宫阙陵庙接待游客破2000万</em></p>
 
@@ -1284,7 +1364,9 @@ zhanglili456@yna.co.kr
 
 lizhengyun@yna.co.kr
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Ftemplate%2Fck%2F20261216%2Fck_339_20261216095635_P2.jpg&q=75" alt="韩美实施空中联演“双鹰”"></div><p align="center"><em>韩美实施空中联演“双鹰”</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121614060088100_P2.jpg?w=1200&ssl=1&quality=75" alt="缉毒犬查缉毒品演示"></div><p align="center"><em>缉毒犬查缉毒品演示</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121613480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="首尔宫阙陵庙接待游客破2000万"></div><p align="center"><em>首尔宫阙陵庙接待游客破2000万</em></p>
 
 
 ---
@@ -1308,6 +1390,8 @@ lizhengyun@yna.co.kr
 
 韩前行安部长官涉执行内乱重任案一审被判7年
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121614060088100_P2.jpg?w=1200&ssl=1&quality=75" alt="缉毒犬查缉毒品演示"></div><p align="center"><em>缉毒犬查缉毒品演示</em></p>
+
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121613480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="首尔宫阙陵庙接待游客破2000万"></div><p align="center"><em>首尔宫阙陵庙接待游客破2000万</em></p>
 
 
@@ -1325,6 +1409,8 @@ lizhengyun@yna.co.kr
 分析认为，中东战事持续不断，导致油价大涨、汇率下跌，更多游客选择短程旅游，这也带动韩中民航客运量大增。加上在中日关系持续恶化的背景下，中国赴日游需求下降，在一定程度上拉动韩中民航客运量增长。（完）
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2025%2F12%2F23%2FPYH2025122302790001300_P4.jpg&q=75" alt="资料图片：仁川国际机场 韩联社"></div><p align="center"><em>资料图片：仁川国际机场 韩联社</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121614060088100_P2.jpg?w=1200&ssl=1&quality=75" alt="缉毒犬查缉毒品演示"></div><p align="center"><em>缉毒犬查缉毒品演示</em></p>
 
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121613480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="首尔宫阙陵庙接待游客破2000万"></div><p align="center"><em>首尔宫阙陵庙接待游客破2000万</em></p>
 
@@ -1347,6 +1433,8 @@ lizhengyun@yna.co.kr
 两名涉嫌擅拍韩军设施和美航母中国人一审被判有罪
 
 涉嫌擅拍韩战机两名中国高中生被求判有期徒刑
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121614060088100_P2.jpg?w=1200&ssl=1&quality=75" alt="缉毒犬查缉毒品演示"></div><p align="center"><em>缉毒犬查缉毒品演示</em></p>
 
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121613480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="首尔宫阙陵庙接待游客破2000万"></div><p align="center"><em>首尔宫阙陵庙接待游客破2000万</em></p>
 
@@ -1379,6 +1467,8 @@ lizhengyun@yna.co.kr
 2026年12月8日韩国主要报纸头条新闻
 
 2026年12月7日韩国主要报纸头条新闻
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121614060088100_P2.jpg?w=1200&ssl=1&quality=75" alt="缉毒犬查缉毒品演示"></div><p align="center"><em>缉毒犬查缉毒品演示</em></p>
 
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121613480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="首尔宫阙陵庙接待游客破2000万"></div><p align="center"><em>首尔宫阙陵庙接待游客破2000万</em></p>
 
@@ -1423,5 +1513,7 @@ lizhengyun@yna.co.kr
 2021年 济州道西归浦市西南偏西方向41公里海域发生4.9级地震，震中位于北纬33.15度、东经126.24度，推测震源深度17千米。
 
 2024年 韩国国会表决通过总统尹锡悦的弹劾动议案。尹锡悦的总统职务随即停止。
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121614060088100_P2.jpg?w=1200&ssl=1&quality=75" alt="缉毒犬查缉毒品演示"></div><p align="center"><em>缉毒犬查缉毒品演示</em></p>
 
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121613480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="首尔宫阙陵庙接待游客破2000万"></div><p align="center"><em>首尔宫阙陵庙接待游客破2000万</em></p>

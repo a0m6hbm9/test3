@@ -748,7 +748,7 @@ Podcast © FMM
 
 法广2026年12月15日第一次播音北京时间6点至7点
 
-<div align="center"><img src="https://s.rfi.fr/media/display/26293c24-61e4-11ea-a991-005056a98db9/w:1024/p:16x9/WB161909-RFI-CN-20150122.png" alt="Podcast"></div><p align="center"><em>Podcast</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/26293c24-61e4-11ea-a991-005056a98db9/w:1024/p:16x9/WB161909-RFI-CN-20150122.png?w=800&ssl=1&quality=75" alt="Podcast"></div><p align="center"><em>Podcast</em></p>
 
 Podcast © FMM
 

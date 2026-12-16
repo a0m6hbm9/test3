@@ -1,10 +1,54 @@
+### 大马电动车市场持续升温 今年首9个月销量达5.35万辆
+
+*2026-12-16 05:47｜雪兰莪媒体团队*
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/09/0de14cb631aded5ddd6455682a76a0a7.jpg?w=800&ssl=1&quality=75" alt="大马电动车市场持续升温 今年首9个月销量达5.35万辆"></div><p align="center"><em>大马电动车市场持续升温 今年首9个月销量达5.35万辆</em></p>
+
+（莎阿南16日讯）截至2026年9月，大马电动车累计数量已达13万3115辆，今年首9个月共售出5万3537辆，显示国内电动车市场近年来显著增长。
+
+投资、贸易及工业部副部长沈志勤今日在国会上议院指出，2025年大马共售出4万1092辆电动车，相比之下，今年首9个月的销量已进一步攀升。
+
+他说，大马在2018年仅售出10辆电池电动车（BEV），2019年则增至44辆。
+
+不过，电动车市场从2023年开始明显起飞，当年销量达1万3257辆，2024年进一步增至2万1729辆。
+
+沈志勤是在回应海鲁阿米尔上议员有关本地供应商参与大马电动车电池回收行业的附加提问时，发表上述谈话。
+
+他指出，由于大马广泛采用电动车的趋势约从2023年才开始，因此国内电动车电池回收行业目前仍处于起步阶段。
+
+他说，电动车电池的预估使用寿命约为8年。
+
+目前，报废车辆及其电池的管理由环境局负责监管，依据持牌汽车处理设施（AATF）框架及指定废料管理规范执行。
+
+沈志勤指出，AATF在整个回收产业链中扮演关键角色，负责确保车辆拆解、高压系统断电，以及锂离子电池初步处理工作安全进行，之后才将电池送往原材料回收中心，或用于第二生命周期再利用项目。
+
+他说，电动车电池具有危险及易燃特性，因此必须经过专业处理。
+
+因此，报废电动车必须送往AATF进行拆解及安全管理。
+
+不过，目前大马AATF设施数量仍有限，部分设施集中在巴生谷，半岛北部及南部地区，以及沙巴和砂拉越，仍未设有类似设施。
+
+他说，相关领域具有相当大的发展潜力，不仅能解决电动车相关问题，也可满足更广泛汽车产业的需求。
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/aed19155b1b7c8cf62682ade8c30be3e.webp?w=800&ssl=1&quality=75" alt="雪州关税局破两起走私违规案 充公15辆电动车货柜总值634万"></div><p align="center"><em>雪州关税局破两起走私违规案 充公15辆电动车货柜总值634万</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/02/5c76f98b10588cb67ab8d270216ba08f.jpg?w=800&ssl=1&quality=75" alt="【雪州议会】电动车日益普及 黄思汉：雪州需增加充电设施"></div><p align="center"><em>【雪州议会】电动车日益普及 黄思汉：雪州需增加充电设施</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/08/5bdf2a3e8d7d700aa58d45f3c1ca9184.jpg?w=800&ssl=1&quality=75" alt="EV充电基础设施发展受关注 领充：技术转移须因地制宜"></div><p align="center"><em>EV充电基础设施发展受关注 领充：技术转移须因地制宜</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/c631c79899cce2d38c459a26db772edb.png?w=800&ssl=1&quality=75" alt="拟推住宅电动车充电安全指南 消拯局：过去3年录得25火灾案"></div><p align="center"><em>拟推住宅电动车充电安全指南 消拯局：过去3年录得25火灾案</em></p>
+
+標籤：电动车、沈志勤、电池
+
+
+---
 ### 老翁疑被儿子持铁棍殴打致死 男嫌延扣7天助查
 
 *2026-12-16 05:21｜雪兰莪媒体团队*
 
 一名60岁老翁昨晚在沓田仔街（Lebuh Carnarvon）一间住家内，疑遭亲生儿子持铁棍殴打致死，警方今日获准延扣30岁的男嫌犯为期7天，以协助调查。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F2cb75eefb65cdaa8fd36169ee3ea01e1.webp&q=75" alt="老翁疑被儿子持铁棍殴打致死 男嫌延扣7天助查"></div><p align="center"><em>老翁疑被儿子持铁棍殴打致死 男嫌延扣7天助查</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/2cb75eefb65cdaa8fd36169ee3ea01e1.webp?w=800&ssl=1&quality=75" alt="老翁疑被儿子持铁棍殴打致死 男嫌延扣7天助查"></div><p align="center"><em>老翁疑被儿子持铁棍殴打致死 男嫌延扣7天助查</em></p>
 
 （乔治市16日讯）一名60岁老翁昨晚在槟岛沓田仔街（Lebuh Carnarvon）一间住家内，疑遭亲生儿子持铁棍殴打致死，警方今日获准延扣30岁的男嫌犯为期7天，以协助调查。
 
@@ -26,7 +70,7 @@
 
 他透露，嫌犯此前从事操作机械的工作，负责维修及清理沟渠的工作。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F8554de01ca4b5b36708a1b0377c884a5.webp&q=75" alt="雪邦男子住家内遇害 警方捕6名熟人助查"></div><p align="center"><em>雪邦男子住家内遇害 警方捕6名熟人助查</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/8554de01ca4b5b36708a1b0377c884a5.webp?w=800&ssl=1&quality=75" alt="雪邦男子住家内遇害 警方捕6名熟人助查"></div><p align="center"><em>雪邦男子住家内遇害 警方捕6名熟人助查</em></p>
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/8c739e5e9b86fcf6429998873d2ace66.jpg?w=800&ssl=1&quality=75" alt="AKPS女官员命案 丈夫被控谋杀"></div><p align="center"><em>AKPS女官员命案 丈夫被控谋杀</em></p>
 
@@ -142,7 +186,7 @@
 
 人行天桥地板受损·屋顶漏水 安邦市会展开维修至月尾完工
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F03%2Fbf015fd6e7408fd5423b4f4f3a2e1716.webp&q=75" alt="人行天桥地板受损·屋顶漏水 安邦市会展开维修至月尾完工"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/03/bf015fd6e7408fd5423b4f4f3a2e1716.webp?w=800&ssl=1&quality=75" alt="人行天桥地板受损·屋顶漏水 安邦市会展开维修至月尾完工"></div>
 
 班登英达斥930万提升道路 冀舒缓居民塞车梦魇
 
@@ -274,9 +318,9 @@ NSRC成立于2022年10月，负责对网络金融诈骗协调迅速行动，包�
 
 卡立诺丁否认首艘LCS不具作战能力，称仍配备多种武器系统，阿特马卡反舰导弹整合成本与时间表尚未敲定。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2F5b4fb97dc631e9a8ca63fc1856cdcde4.jpg&q=75" alt="卡立诺丁否认艘LCS不具作战能力 称配备多种武器系统"></div><p align="center"><em>卡立诺丁否认艘LCS不具作战能力 称配备多种武器系统</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/5b4fb97dc631e9a8ca63fc1856cdcde4.jpg?w=800&ssl=1&quality=75" alt="卡立诺丁否认艘LCS不具作战能力 称配备多种武器系统"></div><p align="center"><em>卡立诺丁否认艘LCS不具作战能力 称配备多种武器系统</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2022%2F10%2F9f661f899651047c248996ed2edc5335.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2022/10/9f661f899651047c248996ed2edc5335.jpg?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡16日讯）国防部长拿督斯里卡立诺丁否认，预定于明年交付的首艘滨海战斗舰（LCS）将不具备作战能力。
 
@@ -478,9 +522,7 @@ NSRC成立于2022年10月，负责对网络金融诈骗协调迅速行动，包�
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/04/554925fd21e6cd55bba20eaac01740ff.png?w=800&ssl=1&quality=75" alt="马新社新华社探讨AI合作 聚焦新闻编采与联合培训"></div><p align="center"><em>马新社新华社探讨AI合作 聚焦新闻编采与联合培训</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/036c0c29415fdcb84b12d321fd42ae2d.png?w=800&ssl=1&quality=75" alt="雪州苏丹凝聚社会维护团结 黄振威：人民大小事都关心"></div><p align="center"><em>雪州苏丹凝聚社会维护团结 黄振威：人民大小事都关心</em></p>
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/09/b8203689dbf153da69c09040973d55f2.png?w=800&ssl=1&quality=75" alt="打击虚假信息须以公信为本 马新社吁建立跨国核查机制"></div><p align="center"><em>打击虚假信息须以公信为本 马新社吁建立跨国核查机制</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2F036c0c29415fdcb84b12d321fd42ae2d.png&q=75" alt="雪州苏丹凝聚社会维护团结 黄振威：人民大小事都关心"></div><p align="center"><em>雪州苏丹凝聚社会维护团结 黄振威：人民大小事都关心</em></p>
 
 標籤：马新社、总执行长、人事变动、法米
 
@@ -628,7 +670,7 @@ NSRC成立于2022年10月，负责对网络金融诈骗协调迅速行动，包�
 
 “接下来的挑战是，他们如何实现产品大规模生产，以及获得生产、营销和产品拓展所需的融资。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F4f4c07dfba74d15a6421dd9d47bfb919.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/4f4c07dfba74d15a6421dd9d47bfb919.jpg?w=800&ssl=1&quality=75"></div>
 
 他补充，这项奖项将成为年度活动，以便进一步推动雪州清真产业生态系统的发展。
 
@@ -722,7 +764,7 @@ NSRC成立于2022年10月，负责对网络金融诈骗协调迅速行动，包�
 
 “我们将在特别工作坊上讨论有关事项，并提呈作为雪州政策。”
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/4f305074e2e3fd4edee694f6e34bf0fa.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F4f305074e2e3fd4edee694f6e34bf0fa.jpg&q=75"></div>
 
 他昨日在雪州政府大厦出席防洪措施进展监督会议后，向媒体如上表示。
 
@@ -784,7 +826,7 @@ NSRC成立于2022年10月，负责对网络金融诈骗协调迅速行动，包�
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/e5ea1ded254c743258a848058d9b4147.jpg?w=800&ssl=1&quality=75" alt="梳邦马来甘榜水灾频传 雪州拟建微型隧道防河水倒灌"></div><p align="center"><em>梳邦马来甘榜水灾频传 雪州拟建微型隧道防河水倒灌</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/4f305074e2e3fd4edee694f6e34bf0fa.jpg?w=800&ssl=1&quality=75" alt="雪州明年1月办跨部门工作坊 探讨源头防洪新措施"></div><p align="center"><em>雪州明年1月办跨部门工作坊 探讨源头防洪新措施</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F4f305074e2e3fd4edee694f6e34bf0fa.jpg&q=75" alt="雪州明年1月办跨部门工作坊 探讨源头防洪新措施"></div><p align="center"><em>雪州明年1月办跨部门工作坊 探讨源头防洪新措施</em></p>
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/09/a4527f3b4a1ece34f673a7db183c1937.jpg?w=800&ssl=1&quality=75" alt="黄思汉率团访荷兰 探讨半导体及AI合作"></div><p align="center"><em>黄思汉率团访荷兰 探讨半导体及AI合作</em></p>
 
@@ -800,7 +842,7 @@ NSRC成立于2022年10月，负责对网络金融诈骗协调迅速行动，包�
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/7e55523a424761b372173a9f730ddd99.jpg?w=800&ssl=1&quality=75" alt="甲洞帝沙组屋斜坡侵蚀 MPS联手多机构商对策"></div><p align="center"><em>甲洞帝沙组屋斜坡侵蚀 MPS联手多机构商对策</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/661683bb6bb839aab56ea4ec00974560.jpg?w=800&ssl=1&quality=65"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/661683bb6bb839aab56ea4ec00974560.jpg?w=800&ssl=1&quality=70"></div>
 
 （莎阿南16日讯）士拉央市议会（MPS）联合相关政府机构，实地评估甲洞帝沙第一期组屋（Pangsapuri Kos Rendah Desa Satu）的斜坡侵蚀情况，并商讨应对措施，以保障居民安全。
 
@@ -825,62 +867,6 @@ NSRC成立于2022年10月，负责对网络金融诈骗协调迅速行动，包�
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/d1b693cc0f819dadab1b5c15a7f9a89e.jpg?w=800&ssl=1&quality=75" alt="持双巴冷刀袭警致断手 嫌犯遭警方击毙"></div><p align="center"><em>持双巴冷刀袭警致断手 嫌犯遭警方击毙</em></p>
 
 標籤：甲洞、士拉央市会
-
-
----
-### 鹅唛－乌冷地质公园保国家地位 朝2028年申遗迈进
-
-*2026-12-16 01:31｜雪兰莪媒体团队*
-
-鹅唛－乌鲁冷岳地质公园（GHL Geopark）于今年10月的重新评估中，取得令人鼓舞的成绩，成功保留国家地质公园的地位。
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/bb8fb5ec04eae3b5e590097a88e6cbb6.jpg?w=800&ssl=1&quality=75" alt="鹅唛－乌冷地质公园保国家地位 朝2028年申遗迈进"></div><p align="center"><em>鹅唛－乌冷地质公园保国家地位 朝2028年申遗迈进</em></p>
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/999589352e9a5506f3874492e5b320e8.png?w=800&ssl=1&quality=75"></div>
-
-（莎阿南16日讯）鹅唛－乌鲁冷岳地质公园（GHL Geopark）在今年10月的重新评估中取得令人鼓舞的成绩，成功保留国家地质公园的地位，为2028年申报联合国教科文组织世界地质公园（UNESCO Global Geopark）迈出重要一步。
-
-雪兰莪旅游局（Tourism Selangor）指出，这项成就证明雪州政府与技术机构、地方政府及当地社区，持续致力于确保地质公园的管理与保育工作，以可持续的方式落实。
-
-当局昨日发文告表示，作为 鹅唛－乌鲁冷岳地质公园 的管理机构，该局在协调地质公园发展、加强地质旅游产品，以及通过与各方建立策略合作关系，鼓励社区参与方面，扮演着重要角色。
-
-“成功保留绿卡地位，也是鹅唛－乌鲁冷岳地质公园朝向2028年，申报联合国教科文组织世界地质公园迈进的重要成就。”
-
-“有关努力将着重于加强治理、保护地质遗产与生物多样性、提升游客设施，以及发展以社区为基础的旅游产品，为当地居民创造经济效益。”
-
-雪州旅游局补充，该公园不仅是雪州珍贵的自然遗产，也具备进一步发展成为主要地质旅游目的地的潜力。
-
-当局解释，这是因为地质公园拥有约4亿年历史的独特地质景观、毗邻吉隆坡的优越地理位置，以及丰富多元的自然与文化体验。
-
-“我们希望这项成就，能进一步提高社会大众对保护地质遗产重要性的认识，同时巩固雪州作为具备可持续发展和竞争力的自然旅游目的地之地位。”
-
-“旅游局将继续加强与政府机构、研究机构、旅游业者及当地社区的合作，确保鹅唛－乌鲁冷岳地质公园的发展得以全面落实，并为雪州及社会带来长远利益。”
-
-较早前，今日召开的地质公园委员会会议上正式宣布，鹅唛－乌鲁冷岳地质公园成功保留绿卡地位，该会议由天然资源及环境永续部秘书长拿督斯里阿尼斯丽扎娜主持。
-
-根据记录，绿卡意味着有关地质公园在地质保育、生物多样性及可持续管理方面，符合未来4年的所有相关标准。
-
-此前，雪州大臣拿督斯里阿米鲁丁曾表示，鹅唛－乌鲁冷岳地质公园的重新评估，不仅是为了保留国家地质公园的地位，也提供机会检视过去的成就，并找出有待改善之处，进一步加强其未来发展方向。
-
-他解释，评估小组提出的意见、研究结果及建议，将成为重要参考，确保该公园持续朝向渐进、包容及可持续的方向发展。
-
-鹅唛－乌鲁冷岳地质公园于2022年获得国家地质公园的认证，占地面积超过11万2000公顷，涵盖两个县土地局的管辖范围、3个地方政府，以及20个主要地质景点。
-
-有关地区蕴藏丰富的地质资源、生物多样性、文化及历史遗产，具有重要的保育价值，值得妥善保护并传承予下一代。
-
-鹅唛－乌鲁冷岳地质公园的重新评估工作，于今年10月26日至30日进行。这项评估每4年定期展开一次，以确定该地质公园是否符合继续保留国家地质公园地位的资格。
-
-评估工作由荣休教授费利斯东古博士担任评估小组主席，并由玛德琳乔治保及弗雷多林贾维诺担任观察员。
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/d9c2512b70787df2a09a0a7ae272e5e2.jpg?w=800&ssl=1&quality=75" alt="鹅唛乌冷地质公园复审获“绿卡” 保持国家地质公园地位"></div><p align="center"><em>鹅唛乌冷地质公园复审获“绿卡” 保持国家地质公园地位</em></p>
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/4fddfbc9874bc6a4e5325922c145c5f9.jpg?w=800&ssl=1&quality=75" alt="黄瑞林：鹅唛-乌冷地质公园发展 兼顾保育与民生"></div><p align="center"><em>黄瑞林：鹅唛-乌冷地质公园发展 兼顾保育与民生</em></p>
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/7122eaae86abef600c02ec83d1264c80.jpg?w=800&ssl=1&quality=75" alt="鹅唛乌冷地质公园启动重新评估 雪州放眼迈向国际认可"></div><p align="center"><em>鹅唛乌冷地质公园启动重新评估 雪州放眼迈向国际认可</em></p>
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/5f19ebc9f36e68c007546031b6515319.jpg?w=800&ssl=1&quality=75" alt="大臣鼓励办更多本地活动 加强雪州经济和旅游业"></div><p align="center"><em>大臣鼓励办更多本地活动 加强雪州经济和旅游业</em></p>
-
-標籤：鹅唛-乌鲁冷岳地质公园、雪州旅游局、评估
 
 
 ---
@@ -1064,7 +1050,7 @@ KTMB自2022年推出特别列车及包车服务以来，已通过340趟服务载
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/05/9453b7df5fd3b708734ec55386c155cf.webp?w=800&ssl=1&quality=75" alt="槟州警方与教育局加强合作 共同打击校园霸凌"></div><p align="center"><em>槟州警方与教育局加强合作 共同打击校园霸凌</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F2cb75eefb65cdaa8fd36169ee3ea01e1.webp&q=75" alt="涉性骚扰男学生被捕 警延扣男教师助查"></div><p align="center"><em>涉性骚扰男学生被捕 警延扣男教师助查</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/2cb75eefb65cdaa8fd36169ee3ea01e1.webp?w=800&ssl=1&quality=75" alt="涉性骚扰男学生被捕 警延扣男教师助查"></div><p align="center"><em>涉性骚扰男学生被捕 警延扣男教师助查</em></p>
 
 標籤：槟城、行政议员、辞职
 
@@ -1108,7 +1094,7 @@ KTMB自2022年推出特别列车及包车服务以来，已通过340趟服务载
 
 *2026-12-15 08:23｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F02%2Fb32a7b107748f7437b5fc3f545934867.webp&q=75" alt="雷雨持续 雪隆与多州续有雨至7pm"></div><p align="center"><em>雷雨持续 雪隆与多州续有雨至7pm</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/02/b32a7b107748f7437b5fc3f545934867.webp?w=800&ssl=1&quality=75" alt="雷雨持续 雪隆与多州续有雨至7pm"></div><p align="center"><em>雷雨持续 雪隆与多州续有雨至7pm</em></p>
 
 （莎阿南15日讯）马来西亚气象局预测，我国多个州属包括雪兰莪、吉隆坡和布城，皆预计将持续迎来雷雨天气，直至晚上7时。
 
@@ -1124,11 +1110,11 @@ KTMB自2022年推出特别列车及包车服务以来，已通过340趟服务载
 
 雷雨持续至深夜！ 雪州与多州续有雨至10pm
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F04%2Ff8591c8524946708169c80662411bc96.webp&q=75" alt="雷雨持续至深夜！ 雪州与多州续有雨至10pm"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/04/f8591c8524946708169c80662411bc96.webp?w=800&ssl=1&quality=75" alt="雷雨持续至深夜！ 雪州与多州续有雨至10pm"></div>
 
 雷暴·豪雨持续至入夜 雪2区与多州有雨至9pm
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2Fd5a8bc8cd33a8a3fea09e7efcbf454c3.jpg&q=75" alt="雪州2区与6州属 料迎雷暴大雨至6pm"></div><p align="center"><em>雪州2区与6州属 料迎雷暴大雨至6pm</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/d5a8bc8cd33a8a3fea09e7efcbf454c3.jpg?w=800&ssl=1&quality=75" alt="雪州2区与6州属 料迎雷暴大雨至6pm"></div><p align="center"><em>雪州2区与6州属 料迎雷暴大雨至6pm</em></p>
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/9ce14779c0e1a36a8eefc170e79bae27.png?w=800&ssl=1&quality=75" alt="柔彭登料续迎雷雨至本周五"></div><p align="center"><em>柔彭登料续迎雷雨至本周五</em></p>
 
@@ -1260,31 +1246,59 @@ KTMB自2022年推出特别列车及包车服务以来，已通过340趟服务载
 
 
 ---
-### 雪州2区与6州属 料迎雷暴大雨至6pm
+### 鹅唛－乌冷地质公园保国家地位 朝2028年申遗迈进
 
-*2026-12-15 07:35｜雪兰莪媒体团队*
+*2026-12-16 01:31｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2Fd5a8bc8cd33a8a3fea09e7efcbf454c3.jpg&q=75" alt="雪州2区与6州属 料迎雷暴大雨至6pm"></div><p align="center"><em>雪州2区与6州属 料迎雷暴大雨至6pm</em></p>
+鹅唛－乌鲁冷岳地质公园（GHL Geopark）于今年10月的重新评估中，取得令人鼓舞的成绩，成功保留国家地质公园的地位。
 
-（莎阿南15日讯）马来西亚气象局预测，我国6个州属包括雪兰莪，预计将迎来雷雨天气，直至傍晚6时。
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/bb8fb5ec04eae3b5e590097a88e6cbb6.jpg?w=800&ssl=1&quality=75" alt="鹅唛－乌冷地质公园保国家地位 朝2028年申遗迈进"></div><p align="center"><em>鹅唛－乌冷地质公园保国家地位 朝2028年申遗迈进</em></p>
 
-气象局官方脸书于今午2时30分更新天气预告时表示，雪州受影响的地区包括乌鲁冷岳和鹅唛，整个玻璃市和马六甲，也预计天气同上。
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/999589352e9a5506f3874492e5b320e8.png?w=800&ssl=1&quality=75"></div>
 
-至于吉打、彭亨和森美兰，则是局部地区预计将迎来雷雨天气，直至傍晚6时。
+（莎阿南16日讯）鹅唛－乌鲁冷岳地质公园（GHL Geopark）在今年10月的重新评估中取得令人鼓舞的成绩，成功保留国家地质公园的地位，为2028年申报联合国教科文组织世界地质公园（UNESCO Global Geopark）迈出重要一步。
 
-当雷暴迹象及降雨量超过每小时20毫米（mm/小时），或预计超过一小时，当局就会发出警告。
+雪兰莪旅游局（Tourism Selangor）指出，这项成就证明雪州政府与技术机构、地方政府及当地社区，持续致力于确保地质公园的管理与保育工作，以可持续的方式落实。
 
-气象局提醒民众，可浏览、关注社交媒体，或下载myCuaca应用程式，以获取最新及准确的天气资讯。
+当局昨日发文告表示，作为 鹅唛－乌鲁冷岳地质公园 的管理机构，该局在协调地质公园发展、加强地质旅游产品，以及通过与各方建立策略合作关系，鼓励社区参与方面，扮演着重要角色。
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/aa8b58b48a934dbb1519820305df1e0a.jpg?w=800&ssl=1&quality=75"></div>
+“成功保留绿卡地位，也是鹅唛－乌鲁冷岳地质公园朝向2028年，申报联合国教科文组织世界地质公园迈进的重要成就。”
 
-雷暴·豪雨持续至入夜 雪2区与多州有雨至9pm
+“有关努力将着重于加强治理、保护地质遗产与生物多样性、提升游客设施，以及发展以社区为基础的旅游产品，为当地居民创造经济效益。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F04%2Ff8591c8524946708169c80662411bc96.webp&q=75" alt="雷暴·豪雨持续至入夜 雪2区与多州有雨至9pm"></div>
+雪州旅游局补充，该公园不仅是雪州珍贵的自然遗产，也具备进一步发展成为主要地质旅游目的地的潜力。
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2024/06/a775ce483e6b1705c6279d9be86db411.jpg?w=800&ssl=1&quality=75" alt="气象局发天气警报 8州多区料迎雷雨"></div><p align="center"><em>气象局发天气警报 8州多区料迎雷雨</em></p>
+当局解释，这是因为地质公园拥有约4亿年历史的独特地质景观、毗邻吉隆坡的优越地理位置，以及丰富多元的自然与文化体验。
 
-標籤：天气预报、气象局、雷雨
+“我们希望这项成就，能进一步提高社会大众对保护地质遗产重要性的认识，同时巩固雪州作为具备可持续发展和竞争力的自然旅游目的地之地位。”
+
+“旅游局将继续加强与政府机构、研究机构、旅游业者及当地社区的合作，确保鹅唛－乌鲁冷岳地质公园的发展得以全面落实，并为雪州及社会带来长远利益。”
+
+较早前，今日召开的地质公园委员会会议上正式宣布，鹅唛－乌鲁冷岳地质公园成功保留绿卡地位，该会议由天然资源及环境永续部秘书长拿督斯里阿尼斯丽扎娜主持。
+
+根据记录，绿卡意味着有关地质公园在地质保育、生物多样性及可持续管理方面，符合未来4年的所有相关标准。
+
+此前，雪州大臣拿督斯里阿米鲁丁曾表示，鹅唛－乌鲁冷岳地质公园的重新评估，不仅是为了保留国家地质公园的地位，也提供机会检视过去的成就，并找出有待改善之处，进一步加强其未来发展方向。
+
+他解释，评估小组提出的意见、研究结果及建议，将成为重要参考，确保该公园持续朝向渐进、包容及可持续的方向发展。
+
+鹅唛－乌鲁冷岳地质公园于2022年获得国家地质公园的认证，占地面积超过11万2000公顷，涵盖两个县土地局的管辖范围、3个地方政府，以及20个主要地质景点。
+
+有关地区蕴藏丰富的地质资源、生物多样性、文化及历史遗产，具有重要的保育价值，值得妥善保护并传承予下一代。
+
+鹅唛－乌鲁冷岳地质公园的重新评估工作，于今年10月26日至30日进行。这项评估每4年定期展开一次，以确定该地质公园是否符合继续保留国家地质公园地位的资格。
+
+评估工作由荣休教授费利斯东古博士担任评估小组主席，并由玛德琳乔治保及弗雷多林贾维诺担任观察员。
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/d9c2512b70787df2a09a0a7ae272e5e2.jpg?w=800&ssl=1&quality=75" alt="鹅唛乌冷地质公园复审获“绿卡” 保持国家地质公园地位"></div><p align="center"><em>鹅唛乌冷地质公园复审获“绿卡” 保持国家地质公园地位</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/4fddfbc9874bc6a4e5325922c145c5f9.jpg?w=800&ssl=1&quality=75" alt="黄瑞林：鹅唛-乌冷地质公园发展 兼顾保育与民生"></div><p align="center"><em>黄瑞林：鹅唛-乌冷地质公园发展 兼顾保育与民生</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/7122eaae86abef600c02ec83d1264c80.jpg?w=800&ssl=1&quality=75" alt="鹅唛乌冷地质公园启动重新评估 雪州放眼迈向国际认可"></div><p align="center"><em>鹅唛乌冷地质公园启动重新评估 雪州放眼迈向国际认可</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/5f19ebc9f36e68c007546031b6515319.jpg?w=800&ssl=1&quality=75" alt="大臣鼓励办更多本地活动 加强雪州经济和旅游业"></div><p align="center"><em>大臣鼓励办更多本地活动 加强雪州经济和旅游业</em></p>
+
+標籤：鹅唛-乌鲁冷岳地质公园、雪州旅游局、评估
 
 
 ---
@@ -1296,7 +1310,7 @@ KTMB自2022年推出特别列车及包车服务以来，已通过340趟服务载
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2021/05/692babeb54eb8584dd216886b8fc8ff1.jpg?w=800&ssl=1&quality=75" alt="梳邦机场噪音扰民20年 法米亚建议装声学传感器加强管制"></div><p align="center"><em>梳邦机场噪音扰民20年 法米亚建议装声学传感器加强管制</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F4f4c07dfba74d15a6421dd9d47bfb919.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/4f4c07dfba74d15a6421dd9d47bfb919.jpg?w=800&ssl=1&quality=75"></div>
 
 （莎阿南16日讯）雪兰莪伊斯兰及创新行政议员法米亚指出，安装声学传感器，并对飞机引擎测试实施更严格的管制机制，是解决梳邦机场周边噪音污染问题的建议方案之一。
 
@@ -1336,7 +1350,7 @@ KTMB自2022年推出特别列车及包车服务以来，已通过340趟服务载
 
 雪州政府明年1月办工作坊，研究强制新发展区建蓄水池、采石场设蓄水设施及扩大河流空间概念等防洪方案。
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/4f305074e2e3fd4edee694f6e34bf0fa.jpg?w=800&ssl=1&quality=75" alt="雪州明年1月办跨部门工作坊 探讨源头防洪新措施"></div><p align="center"><em>雪州明年1月办跨部门工作坊 探讨源头防洪新措施</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F4f305074e2e3fd4edee694f6e34bf0fa.jpg&q=75" alt="雪州明年1月办跨部门工作坊 探讨源头防洪新措施"></div><p align="center"><em>雪州明年1月办跨部门工作坊 探讨源头防洪新措施</em></p>
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/a5088190b8aff2e9d272a16f38ad1d00.jpg?w=800&ssl=1&quality=75"></div>
 
@@ -1530,7 +1544,7 @@ PKPS总执行长获国际奖项提名 角逐香港LET全球领导力大奖
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/aa5c6e7e7bfc9f357dbab7bddb75f590.webp?w=800&ssl=1&quality=75" alt="金店劫案掠走28万财物 3嫌犯落网延扣5天"></div><p align="center"><em>金店劫案掠走28万财物 3嫌犯落网延扣5天</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F2cb75eefb65cdaa8fd36169ee3ea01e1.webp&q=75" alt="芙蓉金店遭3蒙面匪持斧抢劫 匪徒两分钟内掠走珠宝"></div><p align="center"><em>芙蓉金店遭3蒙面匪持斧抢劫 匪徒两分钟内掠走珠宝</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/2cb75eefb65cdaa8fd36169ee3ea01e1.webp?w=800&ssl=1&quality=75" alt="芙蓉金店遭3蒙面匪持斧抢劫 匪徒两分钟内掠走珠宝"></div><p align="center"><em>芙蓉金店遭3蒙面匪持斧抢劫 匪徒两分钟内掠走珠宝</em></p>
 
 標籤：加影科技城、金店、持械抢劫
 
@@ -1580,7 +1594,7 @@ PKPS总执行长获国际奖项提名 角逐香港LET全球领导力大奖
 
 *2026-12-15 09:18｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F03%2Fbf015fd6e7408fd5423b4f4f3a2e1716.webp&q=75" alt="商铺失火波及毗邻民宅 MPAJ：若发现违例行为必对付"></div><p align="center"><em>商铺失火波及毗邻民宅 MPAJ：若发现违例行为必对付</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/03/bf015fd6e7408fd5423b4f4f3a2e1716.webp?w=800&ssl=1&quality=75" alt="商铺失火波及毗邻民宅 MPAJ：若发现违例行为必对付"></div><p align="center"><em>商铺失火波及毗邻民宅 MPAJ：若发现违例行为必对付</em></p>
 
 （吉隆坡15日讯）针对本月12日在甘榜班丹达南发生火灾，导致商铺和毗邻民宅受损的事故，安邦再也市议会（MPAJ）表示，若发现任何违反条例的行为，势必将采取适当的对付行动。
 

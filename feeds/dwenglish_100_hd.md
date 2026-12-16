@@ -1,3 +1,13 @@
+### India: Death toll in Asansol coal mine blast at 18, many still trapped
+
+*2026-12-16 05:22*
+
+The remains of 10 miners have been located inside the blast-struck mine in West Bengal. Seven "severely decomposed" bodies were recovered earlier in the morning. DW has the latest.
+
+標籤：News
+
+
+---
 ### Cuba to grant presidential pardon to more than 700 prisoners
 
 *2026-12-16 04:25*
@@ -985,13 +995,3 @@ Michael Caine, the British actor who rose to fame in Alfie and The Italian Job, 
 "Slopaganda," in its modern usage, marries the ideas of AI "slop" content and propaganda. Oxford University Press said the award didn't just reflect concerns about slopaganda, but also growing public awareness of it.
 
 標籤：News
-
-
----
-### US green energy booms, defying Trump rollbacks
-
-*2026-12-01 10:41*
-
-Despite the Trump administration's efforts to wind back solar and wind energy, an oil crisis and rush to cash in on tax credits have helped renewables outpace fossil fuels — for now.
-
-標籤：Environment

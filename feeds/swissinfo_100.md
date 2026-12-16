@@ -1,3 +1,67 @@
+### 甘肃地震 日相高市在G20向习近平表达慰问
+
+*2026-12-16 05:20｜更新：2026-12-16 05:36｜SWI swissinfo.ch*
+
+甘肃地震 日相高市在G20向习近平表达慰问
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92549560.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社迈阿密15日电） 日相高市早苗这次出席美国G20期间，连续两天接触中国国家主席习近平。她表示，向习近平慰问甘肃省近期的地震灾情。
+
+关于与习近平短暂交谈，高市今天表示，「昨天就再度见面寒暄的同时，也就中国发生地震表达慰问。今天上午也询问受灾后的情况，询问是否需要日本提供援助。而习主席就慰问表达谢意的同时，说明救灾情况。」
+
+高市接着表示，「日中关系有长年的累积，将全面推动战略性互惠关系的同时，试图就共同的课题交换意见，推动对话以维护双方的国家利益，将持续构筑建设性且稳定的关系」。
+
+尽管双方短暂的交谈似乎聚焦在地震灾情，却仍是中日罕见的高层互动。因为中日关系因高市去年在国会有关「台湾有事」的发言，引发北京当局强烈不满，使两国关系近期恶化。
+
+在 Google 上优先显示 Swissinfo
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。
+
+
+---
+### 「非核三原则」受瞩目　日本首相称坚持原则
+
+*2026-12-16 05:05｜更新：2026-12-16 05:35｜SWI swissinfo.ch*
+
+「非核三原则」受瞩目 日本首相称坚持原则
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92549532.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社迈阿密15日电） 日本首相高市早苗今天表示，「坚持非核三原则作为政策上的方针」。
+
+「非核三原则」是日本的基本核政策，即是「不拥有、不生产、不引进」核武。而日本预计本月修订的安保相关3文件也包含「非核三原则」。
+
+高市在美国迈阿密出席20国集团（G20）峰会后，召开记者会时被媒体问及修订安全保障相关3文件时，是否会例外记载「不引进」核武部分。
+
+高市回应，「坚持非核三原则作为政策上的方针」，也表示执政党内正在协调安保相关3文件，避免直接回答。
+
+在 Google 上优先显示 Swissinfo
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。
+
+
+---
+### 日相高市:川普承诺协助敦促俄放日本记者
+
+*2026-12-16 05:05｜更新：2026-12-16 05:36｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92549546.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社迈阿密15日电） 日相高市早苗与美国总统川普今天在美国G20场边举行领袖会谈。高市表示，已经请美方协助日本记者被俄国拘留一事。
+
+日本「北海道新闻」记者今井裕纪被俄罗斯当局怀疑从事间谍活动，今年10月起持续被莫斯科当局拘留。
+
+高市表市，也在这场会谈请川普协助敦促俄国尽早释放今井裕纪。
+
+高市表示，川普回答「会妥善因应」。高市在之后的记者会表示，「我获得正面的答覆，对方确实愿意提供协助。」
+
+在 Google 上优先显示 Swissinfo
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。
+
+
+---
 ### 川普加深与泽伦斯基裂痕　俄乌战争抢占G20峰会焦点
 
 *2026-12-16 01:20｜更新：2026-12-16 01:35｜SWI swissinfo.ch*
@@ -7,6 +71,8 @@
 （法新社美国多罗15日电） 美国总统川普今天表示，他认为乌克兰总统泽伦斯基（Volodymyr Zelenskyy）并不想与俄罗斯达成和平协议，应该举行选举。这番言论加深外界对美欧领袖在20国集团（G20）峰会上出现重大分歧的忧虑。
 
 川普表示，他认为俄罗斯总统普丁（Vladimir Putin）已准备好达成协议，尽管俄军仍持续对乌克兰发动攻击。普丁昨天透过影片向峰会发表谈话，为俄罗斯入侵乌克兰的行动辩护。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 围绕乌克兰问题不断升高的紧张局势，打乱原本预定聚焦人工智慧（AI）与能源安全的峰会议程，也成为这场在川普佛州多罗（Doral）高尔夫球俱乐部举行、原本被视为重要外交盛会的焦点。
 
@@ -33,6 +99,8 @@
 （法新社华盛顿15日电） 面对俄罗斯对乌克兰的战事，美国总统川普今天为自己对俄罗斯的立场辩护，表示他希望俄乌双方达成协议，并称自己与两国领导人都相处融洽。
 
 川普在他于迈阿密主办的20国集团（G20）峰会结束后的记者会上说：「我告诉你们，我来这里是为了促成和平。如果没有我，情况会比现在糟得多。」
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 川普还说，他与俄罗斯总统普丁（Vladimir Putin）的关系「是正面的，而不是负面的」。
 
@@ -90,6 +158,8 @@
 
 值此之际，美国国会将再度举行针对辉达相关丑闻的听证会。 华尔街股市早盘一度反弹，随后气势大减，主要是市场对AI基础设施的发展及利率走向感到不确定，从而压抑投资情绪。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
+
 财经频道CNBC报导，辉达昨天股价跌破该公司宣布黄仁勋回任前最后一个交易日、也就是11月20日的收盘价125.53美元。辉达11月23日宣布黄仁勋回任，当天股价暴涨31%。当时距离董事会接受黄仁勋的辞呈不到2周。
 
 金融服务公司StoneX分析师艾克里（Cody Acree）在11日发布的报告中，将辉达目标价从270美元下修至200美元，但维持「买进」评等。
@@ -136,6 +206,8 @@ Fed发布的预测也显示，官员预估2027年至少还会升息2次。
 
 川普（Donald Trump）在峰会中开启AI与能源议题的讨论时告诉各国领袖：「美国完全拒绝任何建立全球主义体制，以限制或过度监管『超级智慧』（SI）的企图。」
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
+
 川普倾向对他称为「超级智慧」的AI采取轻度监管。不过他的立场与G20其他经济体领袖及一般民众的疑虑产生冲突，外界忧心AI技术发展速度已超过人类能掌控的范围。
 
 川普今天告诉G20领袖：「我们可以各自采取行动，也可以集体行动。或者我们能和一、两个真正具备领导地位的国家合作。」
@@ -164,6 +236,8 @@ Fed发布的预测也显示，官员预估2027年至少还会升息2次。
 
 不过，法新社报导，尽管川普做出保证，这笔军售案仍须美国国会采取行动，才能排除障碍。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
+
 川普在佛罗里达州举行的20国集团（G20）峰会期间，与土耳其总统艾尔段（Recep Tayyip Erdogan）会面时表示：「大家都喜欢F-35。你们完全符合资格。这些战机很快就会抵达、完成交付。」
 
 2019年，美国因安卡拉当局两年前决定采购俄制S-400防空系统，而将土耳其踢出F-35计画。华府担忧，如果土耳其将S-400整合进其防空系统，F-35的敏感资料可能有外泄到俄罗斯的风险。
@@ -186,11 +260,13 @@ Fed发布的预测也显示，官员预估2027年至少还会升息2次。
 
 *2026-12-15 14:35｜更新：2026-12-15 15:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92546993.jpg%3Fver%3D1e525bb0&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92546993.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社耶路撒冷15日电） 以色列新政府今天欢迎欧盟外交政策最高代表来访，表示希望改善与欧盟恶化的关系，并对国际社会批评以色列屯垦者侵害巴勒斯坦人表达理解，并矢言采取行动遏止暴力。
 
 欧盟外交与安全政策高级代表卡拉斯（Kaja Kallas）是以色列总理艾森科特（Gadi Eisenkot）上周接替右翼前总理尼坦雅胡（Benjamin Netanyahu）后，首位访问以色列的外国政要。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 卡拉斯再次提起，以色列极端屯垦者在约旦河西岸（West Bank）频繁对巴勒斯坦人施暴的问题。以色列外交部长拉皮德（Yair Lapid）也承认，国际社会的相关批评具正当性。
 
@@ -212,11 +288,13 @@ Fed发布的预测也显示，官员预估2027年至少还会升息2次。
 
 纽约甘乃迪机场两架飞机停机坪碰撞 3名乘客轻伤
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92546156.jpg%3Fver%3D1f18e57c&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92546156.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 (法新社纽约15日电) 纽约甘乃迪国际机场今天凌晨发生两架飞机在停机坪碰撞的事故，导致3名乘客受到轻伤。 纽约与纽泽西港口事务管理局（Port Authority of New York and New Jersey）发布简短声明指出，今天凌晨零时11分许，两架飞机的机尾在甘乃迪国际机场（John F. Kennedy International Airport）航厦停机坪发生碰撞。
 
 纽约与纽泽西港口事务管理局表示，这起事故据通报有3人受伤，但均无生命危险。两架飞机上的乘客都已下机，并搭乘接驳巴士返回航厦。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 在 Google 上优先显示 Swissinfo
 
@@ -228,11 +306,13 @@ Fed发布的预测也显示，官员预估2027年至少还会升息2次。
 
 *2026-12-15 13:05｜更新：2026-12-15 13:46｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92546170.jpg%3Fver%3D83d07711&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92546170.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社布鲁塞尔15日电） 北大西洋公约组织（NATO）采购机构今天宣布，北约成员国德国、荷兰、西班牙及瑞典已向德国一家工厂下了新订单，采购价值26.7亿美元（约新台币884亿元）的爱国者（Patriot）防空拦截飞弹。
 
 北约支援采购署（NATO Support and Procurement Agency, NSPA）总经理佛克斯（Paula Folkes）表示：「这项最新采购案不仅代表北约防空与飞弹防御能力获得强化，也展现我们致力提升欧洲盟国工业产能的共同决心。」
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 北约支援采购署并未说明这批有助击落弹道飞弹的GEM-T型拦截飞弹何时交货，但这些订单可能需要数年才能全数交付。
 
@@ -248,11 +328,13 @@ Fed发布的预测也显示，官员预估2027年至少还会升息2次。
 
 *2026-12-15 11:20｜更新：2026-12-15 11:36｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92544971.jpg%3Fver%3D3091d0e5&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92544971.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社莫斯科15日电） 白俄罗斯国营通讯社报导，俄罗斯与乌克兰根据11月最新一轮直接谈判所达成协议，预计今明两天在白俄罗斯进行大规模换俘。
 
 白俄罗斯通讯社（Belta）今天在通讯软体Telegram表示：「俄罗斯与乌克兰之间最大规模换俘行动，将于12月15日及16日在白俄罗斯进行。」
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 该通讯社发布的影片显示，俄罗斯人权专员兰特拉托娃（Yana Lantratova）搭机抵达白俄东南部戈麦（Gomel）机场，准备执行换俘。
 
@@ -270,11 +352,13 @@ Fed发布的预测也显示，官员预估2027年至少还会升息2次。
 
 *2026-12-15 10:20｜更新：2026-12-15 10:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92544401.jpg%3Fver%3De0024c5c&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92544401.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社波哥大15日电） 哥伦比亚右翼总统艾思普雷雅宣布，哥伦比亚已与古巴及尼加拉瓜断交，并形容两国为「专制政权」。
 
 艾思普雷雅（Abelardo de la Espriella）今年8月接替左翼前总统裴卓（Gustavo Petro）上任，并在美国总统川普（Donald Trump）的大力支持下，重新调整哥伦比亚的外交盟友关系。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 艾思普雷雅在当地媒体播出的演说中，谴责古巴及尼加拉瓜这两个左派国家涉嫌侵犯人权。
 
@@ -294,7 +378,7 @@ Fed发布的预测也显示，官员预估2027年至少还会升息2次。
 
 *2026-12-15 09:20｜更新：2026-12-15 09:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92543830.jpg%3Fver%3D2dc14098&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92543830.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社东京15日电） 日本法院本月命令兵库县尼崎市受理一名日本人与其同性伴侣在法国的结婚证书。不过尼崎市不服，今天表示已向高等法院提出即时抗告。
 
@@ -326,7 +410,7 @@ Fed发布的预测也显示，官员预估2027年至少还会升息2次。
 
 英相柏南：中国总理访英期间 将获英王邀请访行宫
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92543554.jpg%3Fver%3Db8f2e131&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92543554.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社伦敦14日电） 英国首相柏南今天宣布，英王查尔斯三世（King Charles III）将于中国国务院总理李强下个月访问英国期间，邀请他前往位于苏格兰的王室行宫巴尔莫勒尔堡。
 
@@ -348,7 +432,7 @@ Fed发布的预测也显示，官员预估2027年至少还会升息2次。
 
 今年年初，Tarmed医疗计费费率体系被Tardoc医生门诊医疗服务及门诊定额计费系统取代。时近年底，据Helsana统计，截至目前，医生门诊 医疗服务成本 出现上涨，不过新收费系统的积极作用仍有体现。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2F57ba281c65492bf227221b5658937b30fe10f50c-92535980.jpg%3Fver%3De5b4cf3a&q=75" alt="瑞士医疗保险公司Helsana表示，医疗成本上涨超过8%。"></div><p align="center"><em>瑞士医疗保险公司Helsana表示，医疗成本上涨超过8%。</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/57ba281c65492bf227221b5658937b30fe10f50c-92535980.jpg?w=800&ssl=1&quality=75" alt="瑞士医疗保险公司Helsana表示，医疗成本上涨超过8%。"></div><p align="center"><em>瑞士医疗保险公司Helsana表示，医疗成本上涨超过8%。</em></p>
 
 瑞士医疗保险公司Helsana表示，医疗成本上涨超过8%。 Keystone-SDA
 
@@ -358,7 +442,7 @@ Fed发布的预测也显示，官员预估2027年至少还会升息2次。
 
 据松德雷格介绍，根据新的收费体系，全科医生和儿科医生的报酬应当提高，而专科医生的报酬则将相应减少。他表示，这一调整在前两类医生报酬方面取得了明显成效。根据Helsana的数据，儿科和青少年医学领域的医疗服务费用上涨了约16%，精神科上涨了9%，全科医生的诊疗费则上涨略低于5%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F09%2F7936aa664ca6a8deef157a8d6547978e42a304b6-92137842.jpg%3Fver%3D15b867bd&q=75" alt="2027年，健康保险费预计将平均上涨5%"></div><p align="center"><em>2027年，健康保险费预计将平均上涨5%</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/09/7936aa664ca6a8deef157a8d6547978e42a304b6-92137842.jpg?w=800&ssl=1&quality=75" alt="2027年，健康保险费预计将平均上涨5%"></div><p align="center"><em>2027年，健康保险费预计将平均上涨5%</em></p>
 
 此内容发布于 2026年09月30日 医疗保险保费预计将在2027年平均上涨5%。瑞士联邦公共卫生局9月底表示，平均每月保费将达到412瑞郎(约3300元人民币)，较上一年每月增加19.70瑞郎。
 
@@ -372,9 +456,7 @@ Fed发布的预测也显示，官员预估2027年至少还会升息2次。
 
 这一改革的主要变化体现在医疗服务的计费方式，而不是患者获得的治疗内容。医疗保险的保障范围、免赔额及自付比例等基本规定不因改革而改变。不过，部分医疗服务的收费可能发生变化，从而影响患者的实际自付金额。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Fjti-certification.png&q=75" alt="符合JTI标准"></div><p align="center"><em>符合JTI标准</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/chi/wp-content/themes/swissinfo-theme/assets/jti-certification.png?w=800&ssl=1&quality=75" alt="符合JTI标准"></div><p align="center"><em>符合JTI标准</em></p>
 
 相关内容: 瑞士资讯SWI swissinfo.ch得到新闻信任计划的认证
 
@@ -390,7 +472,7 @@ Fed发布的预测也显示，官员预估2027年至少还会升息2次。
 
 随着全球逐步迈入智能交通时代，自动驾驶已进入商业化加速落地的关键阶段。 瑞士 市场体量虽小，但在法规推进及公共交通落地上进展很快。瑞士再保险的研究发现，自动驾驶汽车保险理赔数量减少逾九成。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2F8d57c78d6be9ec42ba22146435abbe6bafe59e70-92523803.jpg%3Fver%3Df5fabb2b&q=75" alt="瑞士再保险公司：“自动驾驶汽车造成的事故减少了90%”"></div><p align="center"><em>瑞士再保险公司：“自动驾驶汽车造成的事故减少了90%”</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/8d57c78d6be9ec42ba22146435abbe6bafe59e70-92523803.jpg?w=800&ssl=1&quality=75" alt="瑞士再保险公司：“自动驾驶汽车造成的事故减少了90%”"></div><p align="center"><em>瑞士再保险公司：“自动驾驶汽车造成的事故减少了90%”</em></p>
 
 瑞士再保险：“与人类驾驶相比，自动驾驶汽车造成的交通事故减少了90%。” Keystone-SDA
 
@@ -400,7 +482,7 @@ Fed发布的预测也显示，官员预估2027年至少还会升息2次。
 
 分析结果显示，与普通驾驶员驾驶的汽车相比，自动驾驶汽车涉及承保财产损失的保险索赔数量减少了93.7%，人身伤害索赔数量则减少了95.2%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2025%2F05%2Floxo.jpg%3Fver%3D1a5b3307&q=75" alt="瑞士已经在实际道路环境中测试了大约30个自动驾驶项目。"></div><p align="center"><em>瑞士已经在实际道路环境中测试了大约30个自动驾驶项目。</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2025/05/loxo.jpg?w=800&ssl=1&quality=75" alt="瑞士已经在实际道路环境中测试了大约30个自动驾驶项目。"></div><p align="center"><em>瑞士已经在实际道路环境中测试了大约30个自动驾驶项目。</em></p>
 
 此内容发布于 2025年06月07日 瑞士则从十年前就开始进行无人驾驶车辆的受控测试。近期法律的变更使测试进入快车道，自动驾驶汽车和巴士在现实环境中投入运行的可能性正不断提升，预计大约三年内有望实现。
 
@@ -416,7 +498,7 @@ Fed发布的预测也显示，官员预估2027年至少还会升息2次。
 
 瑞士再保险指出，保险公司需要加深了解这些新技术及相关风险，并据此调整风险评估模型和承保政策。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2025%2F01%2Fpostauto.jpg%3Fver%3Dea6edf57&q=75" alt="邮政巴士公司于2016年在瑞士锡永测试了首辆自动驾驶巴士。"></div><p align="center"><em>邮政巴士公司于2016年在瑞士锡永测试了首辆自动驾驶巴士。</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2025/01/postauto.jpg?w=800&ssl=1&quality=75" alt="邮政巴士公司于2016年在瑞士锡永测试了首辆自动驾驶巴士。"></div><p align="center"><em>邮政巴士公司于2016年在瑞士锡永测试了首辆自动驾驶巴士。</em></p>
 
 此内容发布于 2025年01月17日 自动驾驶车辆由软件而非人类司机控制。2024年，由百度运营的500辆自动驾驶出租车穿行在武汉街头。从2025年3月起，瑞士也正式批准此类车辆在公路上行驶。此项新策将给瑞士带来怎样的影响呢？
 
@@ -438,7 +520,7 @@ Fed发布的预测也显示，官员预估2027年至少还会升息2次。
 
 双城论坛明天登场 上海副市长卢山率团抵台
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92543196.jpg%3Fver%3De2e19c31&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92543196.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社台北15日电） 台北市政府主办的「双城论坛」明天登场，上海市副市长卢山今天率团抵达松山机场，面对媒体询问均未回应，仅微笑挥手；而机场外有民众抗议。
 
@@ -458,13 +540,11 @@ Fed发布的预测也显示，官员预估2027年至少还会升息2次。
 
 *2026-12-15 06:35｜更新：2026-12-15 07:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92542644.jpg%3Fver%3D204afbcc&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92542644.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社佛州多罗14日电） 英国首相柏南今天表示，英国将把制定全球人工智慧（AI）规范列为「当务之急」；他并警告，世界「可能再过几周」就会发生AI引发的危险事故。
 
 柏南（Andy Burnham）在美国佛罗里达州举行的20国集团（G20）峰会上重申，英国明年接任G20轮值主席国并争取达成国际协议时，将把AI安全置于施政最优先重心。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 柏南今天在峰会场边告诉包括法新社在内的媒体：「我很高兴做了这个决定，因为这件事正变得日益迫切。」
 
@@ -490,13 +570,11 @@ Fed发布的预测也显示，官员预估2027年至少还会升息2次。
 
 *2026-12-15 06:20｜更新：2026-12-15 06:50｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92542586.jpg%3Fver%3D06e106c4&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92542586.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社佛州多罗14日电） 从闪闪发亮的金色雕像到印有川普品牌的瓶装水，美国总统川普今天在自家高尔夫度假村举办20国集团（G20）峰会，让各国领袖清楚知道该感谢谁的盛情款待。
 
 川普邀集来自世界各国的领袖齐聚他位于迈阿密、绿意盎然的「多罗高尔夫度假村」（Doral National golf resort），这是17年来首度在美国本土举行的G20峰会。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 川普在自家度假村举办峰会的安排面临愈来愈多批评，外界指控他持续模糊家族事业利益与美国总统职权之间的界线。
 
@@ -522,7 +600,7 @@ Fed发布的预测也显示，官员预估2027年至少还会升息2次。
 
 毕生捍卫亚马逊雨林 巴西原民领袖拉欧尼辞世享寿94岁
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92542600.jpg%3Fver%3Dae565a52&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92542600.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社圣保罗14日电） 巴西原住民领袖拉欧尼．梅图克蒂雷（Raoni Metuktire，当地多称他为拉欧尼）的孙子今天告诉记者，拉欧尼今天逝世，享寿94岁。
 
@@ -548,7 +626,7 @@ Fed发布的预测也显示，官员预估2027年至少还会升息2次。
 
 *2026-12-15 05:20｜更新：2026-12-15 05:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92542449.jpg%3Fver%3D274bbef7&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92542449.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社法国蒙圣艾尼昂14日电） 推着载满病历的手推车穿梭在法国北部一间医院的走廊上，医事行政人员布莱（Christelle Bouley）将人工智慧（AI）形容为「剧变」，担心这项技术会剥夺她热爱的工作内容。
 
@@ -586,7 +664,7 @@ Fed发布的预测也显示，官员预估2027年至少还会升息2次。
 
 *2026-12-15 04:50｜更新：2026-12-15 05:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92542406.jpg%3Fver%3D5926596d&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92542406.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社迈阿密15日电） 二十国集团（G20）领袖峰会今进入第二天、也是最后一天的议程，预计将共同应对人工智慧（AI）急速发展带来的潜在风险；东道主美国总统川普则将以和中国国家主席习近平的私人晚宴为峰会画下句点。
 
@@ -620,7 +698,7 @@ G20领袖14日晚间在川普的海湖庄园（Mar-a-Lago）出席晚宴，与�
 
 *2026-12-15 04:35｜更新：2026-12-15 05:06｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92542434.jpg%3Fver%3De5f194f1&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92542434.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社棕榈滩15日电） 美国总统川普（Donald Trump）今天在佛罗里达州的海湖俱乐部（Mar-a-Lago）度假庄园，举行20国集团（G20）峰会正式晚宴，款待中国国家主席习近平等各国领袖及多名美国科技业大老。
 
@@ -646,7 +724,7 @@ G20领袖14日晚间在川普的海湖庄园（Mar-a-Lago）出席晚宴，与�
 
 金正恩视察核武基地 北韩将调整核扩充规划
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92542420.jpg%3Fver%3Dab01beaf&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92542420.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社首尔15日电） 北韩中央通信社（KCNA）今天引述执政劳动党高阶官员报导，北韩将因应来自美国、南韩及日本日益升高的军事威胁，调整核扩充规划。
 
@@ -668,7 +746,7 @@ G20领袖14日晚间在川普的海湖庄园（Mar-a-Lago）出席晚宴，与�
 
 *2026-12-15 03:35｜更新：2026-12-15 04:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92542332.jpg%3Fver%3D06e8c1a1&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92542332.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社多伦多14日电） 加拿大今天推出人工智慧（AI）教育免费课程，以协助民众掌握这项快速发展科技的基本知识。
 
@@ -698,7 +776,7 @@ G20领袖14日晚间在川普的海湖庄园（Mar-a-Lago）出席晚宴，与�
 
 川普：美国对土耳其出售F-35战机之路已开
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92542221.jpg%3Fver%3D0dc1a96b&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92542221.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社佛罗里达州多罗14日电） 美国总统川普今天表示，土耳其已达成协议，将处置向俄罗斯购买的S-400防空飞弹系统，为美国可能对土耳其出售外界期待已久的F-35战机铺路。
 
@@ -720,7 +798,7 @@ G20领袖14日晚间在川普的海湖庄园（Mar-a-Lago）出席晚宴，与�
 
 *2026-12-14 22:35｜更新：2026-12-14 23:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92541991.jpg%3Fver%3Da38db3fd&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92541991.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社佛罗里达州多罗14日电） 美国与印度今天在20国集团（G20）领袖峰会场边签署贸易协议。美国总统称这是同类协议中「规模最大的协议之一」。
 
@@ -742,7 +820,7 @@ G20领袖14日晚间在川普的海湖庄园（Mar-a-Lago）出席晚宴，与�
 
 *2026-12-14 22:35｜更新：2026-12-14 23:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92541977.jpg%3Fver%3Dd92bb309&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92541977.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社佛罗里达州多罗14日电） 美国总统川普今天在20国集团（G20）领袖峰会场边与越南领导人签署贸易协议。
 
@@ -778,7 +856,7 @@ G20领袖14日晚间在川普的海湖庄园（Mar-a-Lago）出席晚宴，与�
 
 *2026-12-14 21:35｜更新：2026-12-14 22:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92541935.jpg%3Fver%3Ddeeccc8e&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92541935.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社基辅14日电） 俄罗斯总统普丁（Vladimir Putin）今天透过视讯向20国集团（G20）峰会发表谈话，乌克兰外交部长西比哈（Andriy Sybiga）随后抨击「荒谬连篇谎言」。
 
@@ -798,7 +876,7 @@ G20领袖14日晚间在川普的海湖庄园（Mar-a-Lago）出席晚宴，与�
 
 *2026-12-14 21:35｜更新：2026-12-14 22:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92541921.jpg%3Fver%3D90ff51e3&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92541921.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社莫斯科14日电） 俄罗斯总统普丁（Vladimir Putin）今天透过视讯向20国集团（G20）峰会发表谈话，坚称俄罗斯并未入侵乌克兰。
 
@@ -816,7 +894,7 @@ G20领袖14日晚间在川普的海湖庄园（Mar-a-Lago）出席晚宴，与�
 
 *2026-12-14 19:35｜更新：2026-12-14 20:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92541630.jpg%3Fver%3Dea8f4fba&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92541630.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社佛罗里达州多罗14日电） 美国总统川普今天表示，他相信俄罗斯和乌克兰都希望达成和平协议。
 
@@ -834,7 +912,7 @@ G20领袖14日晚间在川普的海湖庄园（Mar-a-Lago）出席晚宴，与�
 
 *2026-12-14 19:35｜更新：2026-12-14 20:06｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92541644.jpg%3Fver%3Dc67679f0&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92541644.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社佛罗里达州多罗14日电） 美国总统川普今天在佛罗里达州举行的20国集团（G20）峰会上表示，他希望与中国国家主席习近平达成炼油协议。
 
@@ -850,7 +928,7 @@ G20领袖14日晚间在川普的海湖庄园（Mar-a-Lago）出席晚宴，与�
 
 *2026-12-14 14:20｜更新：2026-12-14 14:36｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92539657.jpg%3Fver%3D95835245&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92539657.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社河内14日电） 在越南国家主席苏林预计今天将在20国集团（G20）峰会场边与美国签署贸易协议之前，越南的太阳富国航空公司和国航越南航空公司宣布合计与美国企业签下价值260多亿美元订单。
 
@@ -870,7 +948,7 @@ G20领袖14日晚间在川普的海湖庄园（Mar-a-Lago）出席晚宴，与�
 
 *2026-12-14 14:20｜更新：2026-12-14 14:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92539643.jpg%3Fver%3D65e9f356&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92539643.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社东京14日电） 日本法院今天判处一名犯罪集团首脑死刑。这名首脑从远端策划一连串暴力抢劫案，造成1人死亡。法院痛批他的罪行「极为卑劣」。
 
@@ -898,7 +976,7 @@ G20领袖14日晚间在川普的海湖庄园（Mar-a-Lago）出席晚宴，与�
 
 俄国军方证实 耶诞与新年假期将在乌克兰停火
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92539671.jpg%3Fver%3De9a8fb76&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92539671.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社莫斯科14日电） 俄罗斯军方今天证实，耶诞节及新年假期期间将在乌克兰停火。美国总统川普（Donald Trump）及克里姆林宫此前也已发出类似声明。
 
@@ -916,7 +994,7 @@ G20领袖14日晚间在川普的海湖庄园（Mar-a-Lago）出席晚宴，与�
 
 以色列内阁通过成立调查委员会 追查哈玛斯恐攻维安疏失
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92537729.jpg%3Fver%3Dfd578a53&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92537729.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社耶路撒冷14日电） 以色列新政府今天一致通过成立国家调查委员会，调查2023年10月7日巴勒斯坦伊斯兰主义组织哈玛斯（Hamas）对以色列发动攻击事件背后的维安疏失。
 
@@ -936,7 +1014,7 @@ G20领袖14日晚间在川普的海湖庄园（Mar-a-Lago）出席晚宴，与�
 
 是追逐热门景点，留下“人生照片”，还是换个城市逛老街小巷、体验当地人的日常？瑞士 年轻人眼中的假期究竟是什么样？旅游运营商Dertour Suisse近日的一项调查显示，他们更愿意故地重游。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fa6bf1906a63be218b3e1965a93bb63f96d05904f-92517531.jpg%3Fver%3D8fe446ba&q=75" alt="调查：瑞士年轻人更倾向于选择熟悉的度假目的地"></div><p align="center"><em>调查：瑞士年轻人更倾向于选择熟悉的度假目的地</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/a6bf1906a63be218b3e1965a93bb63f96d05904f-92517531.jpg?w=800&ssl=1&quality=75" alt="调查：瑞士年轻人更倾向于选择熟悉的度假目的地"></div><p align="center"><em>调查：瑞士年轻人更倾向于选择熟悉的度假目的地</em></p>
 
 调查表明，瑞士年轻人更愿意在熟悉的旅游地度过假期。 Keystone-SDA
 
@@ -946,7 +1024,7 @@ G20领袖14日晚间在川普的海湖庄园（Mar-a-Lago）出席晚宴，与�
 
 整体来看，39%的瑞士人经常重返到访过的旅游目的地，另有46%偶尔会故地重游。只有4%的人表示，通常不会选择去过的地方度假。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F09%2F60d13156b197d8e3c3221523f3bdfc7fc0e208e0-92134959.jpg%3Fver%3De39bee12&q=75" alt="假期预算往往会被超支。"></div><p align="center"><em>假期预算往往会被超支。</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/09/60d13156b197d8e3c3221523f3bdfc7fc0e208e0-92134959.jpg?w=800&ssl=1&quality=75" alt="假期预算往往会被超支。"></div><p align="center"><em>假期预算往往会被超支。</em></p>
 
 此内容发布于 2026年10月06日 很多人度假时的花费都会超出原先计划。根据瑞士Cler银行的一项调查，接近一半的受访者在假期中的实际开销超过了自己事先设定的预算。
 
@@ -958,7 +1036,7 @@ G20领袖14日晚间在川普的海湖庄园（Mar-a-Lago）出席晚宴，与�
 
 在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Fjti-certification.png&q=75" alt="符合JTI标准"></div><p align="center"><em>符合JTI标准</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/chi/wp-content/themes/swissinfo-theme/assets/jti-certification.png?w=800&ssl=1&quality=75" alt="符合JTI标准"></div><p align="center"><em>符合JTI标准</em></p>
 
 相关内容: 瑞士资讯SWI swissinfo.ch得到新闻信任计划的认证
 
@@ -974,7 +1052,7 @@ G20领袖14日晚间在川普的海湖庄园（Mar-a-Lago）出席晚宴，与�
 
 以色列新总理重申竞选承诺 一年半内消灭哈玛斯
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92537035.jpg%3Fver%3Dd28b32f3&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92537035.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社耶路撒冷14日电） 以色列新总理艾森科特今天重申竞选承诺，誓言将在一年半内消灭巴勒斯坦武装组织哈玛斯（Hamas）或使其解除武装。
 
@@ -994,7 +1072,7 @@ G20领袖14日晚间在川普的海湖庄园（Mar-a-Lago）出席晚宴，与�
 
 瑞士 楚格州 政府认为不必设立 弃婴窗 ，因陷入困境的母亲已有其他选择。目前瑞士共有八个弃婴窗，自2001年首个启用以来已接收逾30名 新生儿 。弃婴窗的法律地位及设立成本也是当地政府考虑的因素。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fc9eaae52a5ddd167bb2ea1f1acfa4648fe39a63a-92498304.jpg%3Fver%3D23b5858a&q=75" alt="楚格州政府认为没有必要在该州设立弃婴窗。"></div><p align="center"><em>楚格州政府认为没有必要在该州设立弃婴窗。</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/c9eaae52a5ddd167bb2ea1f1acfa4648fe39a63a-92498304.jpg?w=800&ssl=1&quality=75" alt="楚格州政府认为没有必要在该州设立弃婴窗。"></div><p align="center"><em>楚格州政府认为没有必要在该州设立弃婴窗。</em></p>
 
 楚格州政府认为没有必要在该州设立弃婴窗。 Keystone-SDA
 
@@ -1002,7 +1080,7 @@ G20领袖14日晚间在川普的海湖庄园（Mar-a-Lago）出席晚宴，与�
 
 州政府在回复中特别强调了“保密分娩”这一选择。弃婴窗处于法律灰色地带，婴儿被放入时没有医护人员在场，而保密分娩则允许女性使用化名，在医疗人员的照护下分娩。楚格州立医院和卢塞恩州立医院均提供这项服务。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F05%2F6539fa686fae05c3042d92ee4bb6891d7a021dcc-91391285.jpg%3Fver%3D825f7233&q=75" alt="瑞士首个弃婴窗口于2001年5月9日，在艾因西德伦(Einsiedeln)地区医院启用。"></div><p align="center"><em>瑞士首个弃婴窗口于2001年5月9日，在艾因西德伦(Einsiedeln)地区医院启用。</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/05/6539fa686fae05c3042d92ee4bb6891d7a021dcc-91391285.jpg?w=800&ssl=1&quality=75" alt="瑞士首个弃婴窗口于2001年5月9日，在艾因西德伦(Einsiedeln)地区医院启用。"></div><p align="center"><em>瑞士首个弃婴窗口于2001年5月9日，在艾因西德伦(Einsiedeln)地区医院启用。</em></p>
 
 此内容发布于 2026年05月11日 正是在25年前的一个周六，瑞士的首个弃婴窗口在施维茨州(Schwyz)的艾因西德伦(Einsiedeln)地区医院启用。瑞士母婴组织(Swiss Organisation for Mother and Child)表示，开设至今，瑞士境内的八个弃婴窗内共接收31名被匿名遗弃的新生儿。
 
@@ -1014,7 +1092,7 @@ G20领袖14日晚间在川普的海湖庄园（Mar-a-Lago）出席晚宴，与�
 
 自2011年起，中国多地陆续设立“婴儿安全岛”。截至2014年6月，全国已设立32个，累计接收约1400名弃婴。然而，这一措施也引发争议。2014年，广州的“婴儿安全岛”开放不到两个月便接收了262名弃婴，远超当地儿童福利机构的接收能力，不得不暂停试点。此后，多地的“婴儿安全岛”也因接收能力不足等问题关闭或暂停运行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Fjti-certification.png&q=75" alt="符合JTI标准"></div><p align="center"><em>符合JTI标准</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/chi/wp-content/themes/swissinfo-theme/assets/jti-certification.png?w=800&ssl=1&quality=75" alt="符合JTI标准"></div><p align="center"><em>符合JTI标准</em></p>
 
 相关内容: 瑞士资讯SWI swissinfo.ch得到新闻信任计划的认证
 
@@ -1028,7 +1106,7 @@ G20领袖14日晚间在川普的海湖庄园（Mar-a-Lago）出席晚宴，与�
 
 *2026-12-14 08:05｜更新：2026-12-14 08:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92536816.jpg%3Fver%3D78014415&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92536816.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社首尔14日电） 南韩总统李在明（Lee Jae Myung）今天任命新任内政部长韩俊镐（Han Jun-ho），尽管他过去曾称新加坡是全球「最肮脏种族居住地」，且他的个人履历也被质疑有不实之处。
 
@@ -1054,7 +1132,7 @@ G20领袖14日晚间在川普的海湖庄园（Mar-a-Lago）出席晚宴，与�
 
 *2026-12-14 07:20｜更新：2026-12-14 07:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92536431.jpg%3Fver%3D334f222e&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92536431.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社佛州多罗14日电） 美国总统川普今天将在迈阿密自家高尔夫俱乐部接待20国集团（G20）领袖，中国国家主席习近平将出席，俄罗斯总统普丁则预计透过视讯连线与会，引发部份欧洲国家不安。
 
@@ -1104,7 +1182,7 @@ G20领袖14日晚间在川普的海湖庄园（Mar-a-Lago）出席晚宴，与�
 
 *2026-12-14 07:20｜更新：2026-12-14 07:36｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92536459.jpg%3Fver%3D3efc9cab&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92536459.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社基多14日电） 厄瓜多政府今天宣布进入为期90天的全国紧急状态，让总统诺波亚（Daniel Noboa）可调度约9亿8000万美元资金，因应圣婴现象引发的豪雨及洪灾。
 
@@ -1132,7 +1210,7 @@ G20领袖14日晚间在川普的海湖庄园（Mar-a-Lago）出席晚宴，与�
 
 *2026-12-14 07:20｜更新：2026-12-14 07:36｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92536445.jpg%3Fver%3De191da3e&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92536445.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社迈阿密13日电） 英国首相柏南今天表示，不会对串流影音服务用户课徵所谓的「Netflix税」来资助英国广播公司（BBC）；英国政府正面临严峻成本压力，必须为BBC决定未来的财源模式。
 
@@ -1164,7 +1242,7 @@ BBC总裁布里廷（Matt Brittin）本月稍早曾表示，即使串流服务�
 
 日药厂员工在中国涉间谍案服刑 刑满获释返日
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92536473.jpg%3Fver%3Dc45734cb&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92536473.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社东京14日电） 日本外务省今天表示，一名自2023年遭中国拘押的日本公民已获释。媒体报导指出，这名男子是一家制药公司的员工，因间谍罪名入狱。
 
@@ -1188,7 +1266,7 @@ BBC总裁布里廷（Matt Brittin）本月稍早曾表示，即使串流服务�
 
 *2026-12-14 06:50｜更新：2026-12-14 07:10｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92536336.jpg%3Fver%3D7ab1133e&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92536336.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社北京14日电） 中国甘肃省白银市会宁县今早发生规模5.8地震，根据甘肃省会宁县、宁夏回族自治区西吉县官方消息，目前这场强震已导致甘肃境内59人罹难、116人受伤，现场搜救基本结束；宁夏境内也有2人遇难、5人受伤。总计61人遇难、121人受伤。
 
@@ -1206,7 +1284,7 @@ BBC总裁布里廷（Matt Brittin）本月稍早曾表示，即使串流服务�
 
 *2026-12-14 06:50｜更新：2026-12-14 07:10｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92536350.jpg%3Fver%3D5c10c1a8&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92536350.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社首尔14日电） 南韩大法院（最高法院）今天维持前行政安全部长官（内政部长）李祥敏的9年有期徒刑判决。李祥敏因参与前总统尹锡悦2024年12月实施的紧急戒严行动，被控涉及内乱。
 
@@ -1232,7 +1310,7 @@ BBC总裁布里廷（Matt Brittin）本月稍早曾表示，即使串流服务�
 
 *2026-12-14 06:35｜更新：2026-12-14 07:11｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92536378.jpg%3Fver%3D18e53d81&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92536378.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社美国多罗13日电） 美国总统川普抛出由女儿伊凡卡（Ivanka Trump）出任下一任驻联合国大使的构想，但伊凡卡今天迅速透过社群媒体婉拒这项提议。
 
@@ -1260,7 +1338,7 @@ BBC总裁布里廷（Matt Brittin）本月稍早曾表示，即使串流服务�
 
 *2026-12-14 06:20｜更新：2026-12-14 06:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92536228.jpg%3Fver%3D2e166ad7&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92536228.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社新德里14日电） 印度最大的靛蓝航空（IndiGo），今天因微软全球服务中断被迫取消逾250个航班。靛蓝在几个小时后表示，系统已逐步恢复正常。
 
@@ -1290,7 +1368,7 @@ BBC总裁布里廷（Matt Brittin）本月稍早曾表示，即使串流服务�
 
 甘肃会宁规模5.8地震波及宁夏 已知39死90伤
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92536101.jpg%3Fver%3D179e9afa&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92536101.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社北京14日电） 中国甘肃白银市会宁县今晨发生规模5.8地震，造成至少39人丧生、90人受伤。
 
@@ -1310,7 +1388,7 @@ BBC总裁布里廷（Matt Brittin）本月稍早曾表示，即使串流服务�
 
 *2026-12-14 05:50｜更新：2026-12-14 06:06｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92536115.jpg%3Fver%3D9b08afbc&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92536115.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社雪梨14日电） 澳洲代理总理今天表示，澳洲必须「根除」反犹太主义。去年光明节庆祝活动发生枪击案，成为澳洲数十年来最严重的大规模枪击事件。 现场降半旗致哀，救援人员齐聚知名景点邦代海滩（Bondi Beach），在黎明时分向这起攻击事件罹难者致意。这是自2023年10月7日巴勒斯坦伊斯兰主义组织哈玛斯（Hamas）在以色列发动攻击、造成多人丧生以来，全球犹太人遭遇的最严重攻击事件之一。
 
@@ -1329,37 +1407,5 @@ BBC总裁布里廷（Matt Brittin）本月稍早曾表示，即使串流服务�
 他接受澳洲广播公司（ABC）访问时表示：「这很重要，因为正如我所说，我们必须在权力范围内采取一切措施，根除完全令人无法接受的反犹太主义。」
 
 反对党领袖泰勒（Angus Taylor）表示，他担心这类攻击事件可能重演。他受访时表示：「我认为担心这种事件会再次发生是非常合理的。我们必须确保这种事不再发生。」
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-
----
-### G20峰会前夕 欧盟领袖会习近平促贸实质成果
-
-*2026-12-14 04:35｜更新：2026-12-14 05:05｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92536024.jpg%3Fver%3D1f2c94d8&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社多罗13日综合外电报导）欧盟领袖范德赖恩与柯斯塔今天在20国集团（G20）峰会前夕会晤中国国家主席习近平时，强调双方在贸易关切议题上，必须取得「具体且持久的成果」。
-
-欧洲许多人士指控中国采取不公平贸易手段，包括低价倾销、操纵汇率及以巨额补贴。官员认为，欧盟企业会因此受损并导致就业机会流失。
-
-G20主要经济体领袖目前齐聚迈阿密，参加美国总统川普于周一与周二主持的会谈，中国与欧盟官员也在出席之列。
-
-中国与欧洲领袖在G20峰会场边会谈之际，布鲁塞尔与北京之间正处于脆弱的贸易休战状态。
-
-根据一份联合声明，欧盟理事会主席柯斯塔（Antonio Costa）与欧洲联盟（EU）执行委员会主席范德赖恩（Ursula von der Leyen），对欧盟与中国贸易及投资谈判所取得的进展表示欢迎。
-
-声明也补充说，两人强调「迫切需要将这项进展转化为具体且持久的成果，特别是在市场准入、公平竞争环境，以及可靠的供应链方面」。
-
-欧盟致力于与北京维持「建设性」关系，敦促中国在乌克兰问题支持「可信任的和平途径」。双方还另就中东局势交换意见。
-
-欧盟贸易执委塞夫柯维奇（Maros Sefcovic）10月曾前往北京会谈，避免与中国爆发贸易大战。双方协议限制中国油电混合车输往欧盟的数量，欧盟将此结果盛赞为初步胜利。
-
-中国的让步缓解了双方陷入更大冲突，然而北京目前似乎不愿进一步妥协。
-
-欧盟越来越担忧来自中国的商品不断增加，正密切关注双方贸易逆差，这项数字去年已扩大至每天约10亿欧元。
-
-欧盟本月公布包括紧急进口限制在内的新反制工具，以备与中国发生贸易战时动用。
 
 在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多

@@ -138,6 +138,20 @@
 
 
 ---
+### 3D Mapping技术再现越南全民抗战历史
+
+*2026-12-16 12:48*
+
+据越通社报道，12月15日下午，“山河檄文·独立渴望——胡志明主席与《全民抗战号召书》”专题展览在河内胡志明博物馆开幕。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_15%2Fapec-2027-doi-ngu-tri-thuc-tre-tai-trung-quoc-mong-muon-dong-gop-tren-nhieu-phuong-dien-9217682-4752-5302.jpeg&q=75" alt="越南在华青年知识分子网络（VYSC）主席阮光辉。"></div><p align="center"><em>越南在华青年知识分子网络（VYSC）主席阮光辉。</em></p>
+
+2027 APEC “越南年” ：在华越南青年知识分子愿为会议成功举办贡献力量
+
+標籤：3D Mapping技术、专题展览、胡志明主席、全民抗战号召书、越南全国抗战、胡志明博物馆、文体与旅游部、历史资料、珍贵史料、互动式展映空间
+
+
+---
 ### 尼日利亚拉沙热疫情已致283人死亡
 
 *2026-12-16 10:00*
@@ -172,7 +186,7 @@
 
 12月16日，冷空气继续向南扩散，导致北部东区和清化省出现降雨、寒冷天气，部分高山区气温降至12摄氏度以下。河内天气寒冷，时有降雨。海上东北风增强，海浪高5米。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_15%2Fthoi-tiet-bb-5337-7786.jpeg&q=75" alt="预报12月15日河内有小雨，天气寒冷。图：福厚"></div><p align="center"><em>预报12月15日河内有小雨，天气寒冷。图：福厚</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/trncmxjwq/2026_12_15/thoi-tiet-bb-5337-7786.jpeg?w=800&ssl=1&quality=75" alt="预报12月15日河内有小雨，天气寒冷。图：福厚"></div><p align="center"><em>预报12月15日河内有小雨，天气寒冷。图：福厚</em></p>
 
 北部迎来本轮寒潮最冷时段，南部持续晴热，气温达35摄氏度
 
@@ -186,7 +200,7 @@
 
 电子商务正不断拓展消费空间，为越南商品突破地理限制、触达国内外广大消费者创造新机遇。同时也成为推动企业数字化转型、提升市场竞争力以及打响越南品牌的重要动力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_15%2Fpotal-phuc-hoi-va-phat-trien-kinh-te-xa-hoi-tang-truong-tin-dung-quy-i-o-muc-tich-cuc-6041901-7864-1632.jpg&q=75" alt="图自越通社"></div><p align="center"><em>图自越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/trncmxjwq/2026_12_15/potal-phuc-hoi-va-phat-trien-kinh-te-xa-hoi-tang-truong-tin-dung-quy-i-o-muc-tich-cuc-6041901-7864-1632.jpg?w=800&ssl=1&quality=75" alt="图自越通社"></div><p align="center"><em>图自越通社</em></p>
 
 胡志明市信贷余额逼近6000万亿越盾 出口贷款增长近九成
 
@@ -200,7 +214,7 @@
 
 马来西亚每年商品进口总额超过3000亿美元，而越南对该市场的出口额目前仅为50亿至60亿美元，预计2026年有望突破70亿美元。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/trncmxjwq/2026_12_15/potal-phuc-hoi-va-phat-trien-kinh-te-xa-hoi-tang-truong-tin-dung-quy-i-o-muc-tich-cuc-6041901-7864-1632.jpg?w=800&ssl=1&quality=75" alt="图自越通社"></div><p align="center"><em>图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_15%2Fpotal-phuc-hoi-va-phat-trien-kinh-te-xa-hoi-tang-truong-tin-dung-quy-i-o-muc-tich-cuc-6041901-7864-1632.jpg&q=75" alt="图自越通社"></div><p align="center"><em>图自越通社</em></p>
 
 胡志明市信贷余额逼近6000万亿越盾 出口贷款增长近九成
 
@@ -219,20 +233,6 @@
 胡志明市培德精舍(第廿六届) 2026年11月施棺善信芳名录 鸣谢启事
 
 標籤：社会慈善工作组、人人为大家、本报社会慈善工作、热心读者、捐赠善款、热心人士、慈善活动、大家为人人、捐款献爱心、西贡解放日报
-
-
----
-### 党中央总书记、国家主席苏林在G20峰会期间会见多国领导人
-
-*2026-12-16 06:50*
-
-当地时间12月15日，越南共产党中央总书记、国家主席苏林分别会见了中共中央总书记、国家主席习近平以及荷兰首相、印度总理、新加坡总理和俄罗斯外长。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_15%2Fapec-2027-doi-ngu-tri-thuc-tre-tai-trung-quoc-mong-muon-dong-gop-tren-nhieu-phuong-dien-9217682-4752-5302.jpeg&q=75" alt="越南在华青年知识分子网络（VYSC）主席阮光辉。"></div><p align="center"><em>越南在华青年知识分子网络（VYSC）主席阮光辉。</em></p>
-
-2027 APEC “越南年” ：在华越南青年知识分子愿为会议成功举办贡献力量
-
-標籤：G20、苏林、习近平、新加坡总理、荷兰首相、印度总理、俄罗斯外长、二十国集团、黄循财、越中
 
 
 ---
@@ -317,6 +317,20 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 胡志明市人民议会主席武文明：凝聚工人力量 巩固出租房区自管模式
 
 標籤：天气预报、北部寒冷、南部持续晴热、河内阴雨、河靖、顺化、胡志明市高温、东海南部海域强风大浪
+
+
+---
+### 党中央总书记、国家主席苏林在G20峰会期间会见多国领导人
+
+*2026-12-16 06:50*
+
+当地时间12月15日，越南共产党中央总书记、国家主席苏林分别会见了中共中央总书记、国家主席习近平以及荷兰首相、印度总理、新加坡总理和俄罗斯外长。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_15%2Fapec-2027-doi-ngu-tri-thuc-tre-tai-trung-quoc-mong-muon-dong-gop-tren-nhieu-phuong-dien-9217682-4752-5302.jpeg&q=75" alt="越南在华青年知识分子网络（VYSC）主席阮光辉。"></div><p align="center"><em>越南在华青年知识分子网络（VYSC）主席阮光辉。</em></p>
+
+2027 APEC “越南年” ：在华越南青年知识分子愿为会议成功举办贡献力量
+
+標籤：G20、苏林、习近平、新加坡总理、荷兰首相、印度总理、俄罗斯外长、二十国集团、黄循财、越中
 
 
 ---
@@ -415,20 +429,6 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 2027 APEC “越南年” ：在华越南青年知识分子愿为会议成功举办贡献力量
 
 標籤：新闻媒体机关、HMG、传媒集团、新闻媒体、西贡解放报、年轻人报、胡志明市广播电视台、数字平台、运行机制、社交网
-
-
----
-### 胡志明市创新民运工作，激发人民创造活力
-
-*2026-12-15 21:24｜文明*
-
-12月15日下午，胡志明市越南祖国阵线及各团体党委举行2026年工作总结暨2027年任务部署会议。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_15%2Fapec-2027-doi-ngu-tri-thuc-tre-tai-trung-quoc-mong-muon-dong-gop-tren-nhieu-phuong-dien-9217682-4752-5302.jpeg&q=75" alt="越南在华青年知识分子网络（VYSC）主席阮光辉。"></div><p align="center"><em>越南在华青年知识分子网络（VYSC）主席阮光辉。</em></p>
-
-2027 APEC “越南年” ：在华越南青年知识分子愿为会议成功举办贡献力量
-
-標籤：胡志明市、民运工作、胡志明市越南祖国阵线及各团体党委、阮福禄、胡志明市民运、阵线及各团体党委、民运巧手、全民大团结、西贡解放日报
 
 
 ---

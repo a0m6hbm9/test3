@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title><![CDATA[BBC News English（英國廣播公司英文）]]></title>
-  <updated>2026-12-16T04:49:00+00:00</updated>
+  <updated>2026-12-16T05:36:03+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -151,6 +151,16 @@
     <published>2026-12-16T00:23:55+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cvkg5k91lj10o?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Doomsday for Doomsday: Critics pan Marvel's Avengers reunion]]></title>
+    <updated>2026-12-16T04:54:22+00:00</updated>
+    <content type="html"><![CDATA[<p>Critics have questioned if Marvel's multiverse crossover blockbuster is the worst ever film from the franchise.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cvkg5k91lj10o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[Critics have questioned if Marvel's multiverse crossover blockbuster is the worst ever film from the franchise.]]></summary>
+    <published>2026-12-16T04:54:22+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cqvg25dxv73eo?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[Ballet helps children in Nairobi's biggest slum leap towards their dreams]]></title>
     <updated>2026-12-16T00:25:42+00:00</updated>
@@ -161,6 +171,26 @@
     <published>2026-12-16T00:25:42+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cmpdwg96043xo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[The Papers: 'Feathers fly at G20' and 'Plan to save the BBC']]></title>
+    <updated>2026-12-16T05:36:03+00:00</updated>
+    <content type="html"><![CDATA[<p>G20 tensions and BBC funding plans are the top stories in Wednesday's papers.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cmpdwg96043xo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[G20 tensions and BBC funding plans are the top stories in Wednesday's papers.]]></summary>
+    <published>2026-12-16T05:36:03+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c3ewve4eqdrdo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal]]></title>
+    <updated>2026-12-16T03:00:46+00:00</updated>
+    <content type="html"><![CDATA[<p>Lemme, co-founded by the reality star four years ago, produces wellness and dietary supplements for women.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c3ewve4eqdrdo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[Lemme, co-founded by the reality star four years ago, produces wellness and dietary supplements for women.]]></summary>
+    <published>2026-12-16T03:00:46+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cz9k27yy839o?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[How much is the BBC licence fee and how could it change?]]></title>
     <updated>2026-12-15T20:34:08+00:00</updated>
@@ -169,16 +199,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cz9k27yy839o?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[The corporation says it needs a new funding model to sustain its public service mission.]]></summary>
     <published>2026-12-15T20:34:08+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmpdwg96043xo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[The Papers: 'Feathers fly at G20' and 'Plan to save the BBC']]></title>
-    <updated>2026-12-15T23:26:41+00:00</updated>
-    <content type="html"><![CDATA[<p>G20 tensions and BBC funding plans are the top stories in Wednesday's papers.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmpdwg96043xo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[G20 tensions and BBC funding plans are the top stories in Wednesday's papers.]]></summary>
-    <published>2026-12-15T23:26:41+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqy4j3yvry3mo?at_medium=RSS&amp;at_campaign=rss</id>
@@ -219,26 +239,6 @@
     <link href="https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[An estimated 19 million complaints are affected with the average payout to drivers expected to be around £829 per mis-sold agreement.]]></summary>
     <published>2026-12-15T16:46:39+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c6wy4rxn0141o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Burnham insists UK stance on Russia over Ukraine unchanged after 'strategic defeat' row]]></title>
-    <updated>2026-12-15T17:00:53+00:00</updated>
-    <content type="html"><![CDATA[<p>Former PM Boris Johnson has criticised Burnham for saying Britain does not seek "the strategic defeat of Russia".
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6wy4rxn0141o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Former PM Boris Johnson has criticised Burnham for saying Britain does not seek "the strategic defeat of Russia".]]></summary>
-    <published>2026-12-15T17:00:53+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmy0erk5yw1eo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Channel 4 boss denies Huw Edwards film was dropped over 'reputational concerns']]></title>
-    <updated>2026-12-15T18:51:50+00:00</updated>
-    <content type="html"><![CDATA[<p>Channel 4 said it was "conscious of the potential impact" of the film on sexual abuse victims.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmy0erk5yw1eo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Channel 4 said it was "conscious of the potential impact" of the film on sexual abuse victims.]]></summary>
-    <published>2026-12-15T18:51:50+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmkg5kngejlwo?at_medium=RSS&amp;at_campaign=rss</id>

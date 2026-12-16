@@ -54,8 +54,6 @@
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4aefce4c89a28bdf42cb4d85fb269d3b6316fbc5223de-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F377c3474e7c61507af8e3739f346ca926b21ff5a3d714-medium&q=75"></div>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fcb41f3617c999f8a7a2698531e07310e6b2132ca152b6-medium&q=75"></div>
 
 標籤：阿鲁拉祖接任马新社总执行长·法米冀兼顾永续经营与公信力、news malaysia
@@ -162,8 +160,6 @@
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/bc523815d26beab38cd1c625e6c278506b220e2a4a04f-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F377c3474e7c61507af8e3739f346ca926b21ff5a3d714-medium&q=75"></div>
-
 標籤：结束41年新闻生涯·努鲁阿菲达今荣休、news malaysia
 
 
@@ -202,8 +198,6 @@
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/bc523815d26beab38cd1c625e6c278506b220e2a4a04f-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F377c3474e7c61507af8e3739f346ca926b21ff5a3d714-medium&q=75"></div>
-
 標籤：政府放眼明年完成4项治理改革·阿莎丽娜：成立特工队推进改革、news malaysia
 
 
@@ -235,8 +229,6 @@
 NSRC成立于2022年10月，负责对网络金融诈骗协调迅速行动，包括追踪及拦截受害者的资金流向，民众可通过24小时运作的997热线联络该中心。
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/bc523815d26beab38cd1c625e6c278506b220e2a4a04f-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F377c3474e7c61507af8e3739f346ca926b21ff5a3d714-medium&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fcb41f3617c999f8a7a2698531e07310e6b2132ca152b6-medium&q=75"></div>
 
@@ -270,8 +262,6 @@ NSRC成立于2022年10月，负责对网络金融诈骗协调迅速行动，包�
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/bc523815d26beab38cd1c625e6c278506b220e2a4a04f-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F377c3474e7c61507af8e3739f346ca926b21ff5a3d714-medium&q=75"></div>
-
 標籤：涉嫌呈虚假文件申领婚礼款项·雪州王室前秘书3勋衔被褫夺、news malaysia
 
 
@@ -301,8 +291,6 @@ NSRC成立于2022年10月，负责对网络金融诈骗协调迅速行动，包�
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4aefce4c89a28bdf42cb4d85fb269d3b6316fbc5223de-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/bc523815d26beab38cd1c625e6c278506b220e2a4a04f-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F377c3474e7c61507af8e3739f346ca926b21ff5a3d714-medium&q=75"></div>
 
 標籤：拉希迪月底辞槟行政议员职、news malaysia
 
@@ -337,8 +325,6 @@ NSRC成立于2022年10月，负责对网络金融诈骗协调迅速行动，包�
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4aefce4c89a28bdf42cb4d85fb269d3b6316fbc5223de-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/bc523815d26beab38cd1c625e6c278506b220e2a4a04f-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F377c3474e7c61507af8e3739f346ca926b21ff5a3d714-medium&q=75"></div>
 
 標籤：砂拉越新内阁仍在评估中· 料跨年庆典前两三天宣誓、news malaysia
 
@@ -378,8 +364,6 @@ NSRC成立于2022年10月，负责对网络金融诈骗协调迅速行动，包�
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/bc523815d26beab38cd1c625e6c278506b220e2a4a04f-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F377c3474e7c61507af8e3739f346ca926b21ff5a3d714-medium&q=75"></div>
-
 標籤：【黄金投资案】警方将传召公司最高管理层助查、news malaysia
 
 
@@ -418,8 +402,6 @@ NSRC成立于2022年10月，负责对网络金融诈骗协调迅速行动，包�
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/bc523815d26beab38cd1c625e6c278506b220e2a4a04f-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F377c3474e7c61507af8e3739f346ca926b21ff5a3d714-medium&q=75"></div>
-
 標籤：大马明年4月办耶路撒冷国际会议·外长：避免巴勒斯坦课题被遗忘、news malaysia
 
 
@@ -456,8 +438,6 @@ RelatedNews Recommended
 
 阿鲁拉祖接任马新社总执行长·法米冀兼顾永续经营与公信力
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F377c3474e7c61507af8e3739f346ca926b21ff5a3d714-medium&q=75"></div>
-
 阿鲁拉祖任马新社总执行长·哈丽娜明年元旦接任总编辑
 
 標籤：空军基地运毒案：主谋料明天押返大马、news malaysia
@@ -492,8 +472,6 @@ RelatedNews Recommended
 
 阿鲁拉祖接任马新社总执行长·法米冀兼顾永续经营与公信力
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F377c3474e7c61507af8e3739f346ca926b21ff5a3d714-medium&q=75"></div>
-
 阿鲁拉祖任马新社总执行长·哈丽娜明年元旦接任总编辑
 
 標籤：尤斯尼受委第20任海军司令 · 任期于明年1月18日生效、news malaysia
@@ -506,7 +484,7 @@ RelatedNews Recommended
 
 陆兆福：争取拨款购置列车 · 冀半年内改善电动火车服务
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/9a17d85e07549976e7060c11f5b8fc4263edeb87b0e02?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://web14.bernama.com/storage/photos/9a17d85e07549976e7060c11f5b8fc4263edeb87b0e02"></div>
 
 （吉隆坡14日马新社讯）交通部将争取额外拨款解决电动火车服务问题，放眼乘客可在3至6个月内感受到服务获改善。
 
@@ -529,8 +507,6 @@ RelatedNews Recommended
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/bc523815d26beab38cd1c625e6c278506b220e2a4a04f-medium?w=1200&ssl=1&quality=75"></div>
 
 阿鲁拉祖接任马新社总执行长·法米冀兼顾永续经营与公信力
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F377c3474e7c61507af8e3739f346ca926b21ff5a3d714-medium&q=75"></div>
 
 阿鲁拉祖任马新社总执行长·哈丽娜明年元旦接任总编辑
 
@@ -586,8 +562,6 @@ RelatedNews Recommended
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/bc523815d26beab38cd1c625e6c278506b220e2a4a04f-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F377c3474e7c61507af8e3739f346ca926b21ff5a3d714-medium&q=75"></div>
-
 標籤：印尼警方捣毁两大贩毒集团 · 大马男涉向东爪哇供应冰毒、news malaysia
 
 
@@ -620,8 +594,6 @@ RelatedNews Recommended
 
 阿鲁拉祖接任马新社总执行长·法米冀兼顾永续经营与公信力
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F377c3474e7c61507af8e3739f346ca926b21ff5a3d714-medium&q=75"></div>
-
 阿鲁拉祖任马新社总执行长·哈丽娜明年元旦接任总编辑
 
 標籤：加拿大前总理马丁逝世 · 安华缅怀挚友及其贡献、news malaysia
@@ -651,8 +623,6 @@ RelatedNews Recommended
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/bc523815d26beab38cd1c625e6c278506b220e2a4a04f-medium?w=1200&ssl=1&quality=75"></div>
 
 阿鲁拉祖接任马新社总执行长·法米冀兼顾永续经营与公信力
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F377c3474e7c61507af8e3739f346ca926b21ff5a3d714-medium&q=75"></div>
 
 阿鲁拉祖任马新社总执行长·哈丽娜明年元旦接任总编辑
 
@@ -692,8 +662,6 @@ RelatedNews Recommended
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/bc523815d26beab38cd1c625e6c278506b220e2a4a04f-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F377c3474e7c61507af8e3739f346ca926b21ff5a3d714-medium&q=75"></div>
-
 標籤：税收局：停用纸本CP55表格·明年7月起MyTax委税务代理、news malaysia
 
 
@@ -731,8 +699,6 @@ KTMB自2022年推出特别列车及包车服务以来，已通过340趟服务载
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4aefce4c89a28bdf42cb4d85fb269d3b6316fbc5223de-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/bc523815d26beab38cd1c625e6c278506b220e2a4a04f-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F377c3474e7c61507af8e3739f346ca926b21ff5a3d714-medium&q=75"></div>
 
 標籤：KTMB明年放眼110趟专列包车·跨境路线拟延至泰国素叻他尼、news malaysia
 
@@ -788,8 +754,6 @@ NetBox Labs 总部位于纽约市，已获得来自 Lead Edge Capital、Notable 
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/bc523815d26beab38cd1c625e6c278506b220e2a4a04f-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F377c3474e7c61507af8e3739f346ca926b21ff5a3d714-medium&q=75"></div>
-
 標籤：NetBox Labs 获得 8、500 万美元 C 轮融资、助力企业应对 Ai 发展带来的网络管理挑战、吸引了 Lead Edge Capital 等多家实力雄厚的战略投资者参与投资、news malaysia
 
 
@@ -831,8 +795,6 @@ NetBox Labs 总部位于纽约市，已获得来自 Lead Edge Capital、Notable 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4aefce4c89a28bdf42cb4d85fb269d3b6316fbc5223de-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/bc523815d26beab38cd1c625e6c278506b220e2a4a04f-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F377c3474e7c61507af8e3739f346ca926b21ff5a3d714-medium&q=75"></div>
 
 標籤：东铁扩大丹州中小企业商机 · 阿克玛：减少依赖当地市场、news malaysia
 
@@ -878,8 +840,6 @@ NetBox Labs 总部位于纽约市，已获得来自 Lead Edge Capital、Notable 
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/bc523815d26beab38cd1c625e6c278506b220e2a4a04f-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F377c3474e7c61507af8e3739f346ca926b21ff5a3d714-medium&q=75"></div>
-
 標籤：政府推“由大马制造” 议程·冀本地企业拥自主IP品牌、news malaysia
 
 
@@ -914,8 +874,6 @@ NetBox Labs 总部位于纽约市，已获得来自 Lead Edge Capital、Notable 
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/bc523815d26beab38cd1c625e6c278506b220e2a4a04f-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F377c3474e7c61507af8e3739f346ca926b21ff5a3d714-medium&q=75"></div>
-
 標籤：安华拉赫蒙敲定合作方向 · 冀明上半年落实议定事项、news malaysia
 
 
@@ -949,8 +907,6 @@ NetBox Labs 总部位于纽约市，已获得来自 Lead Edge Capital、Notable 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4aefce4c89a28bdf42cb4d85fb269d3b6316fbc5223de-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/bc523815d26beab38cd1c625e6c278506b220e2a4a04f-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F377c3474e7c61507af8e3739f346ca926b21ff5a3d714-medium&q=75"></div>
 
 標籤：安华与塔总统拉赫蒙四眼会谈 · 探讨能源矿产及数码领域合作、news malaysia
 
@@ -989,8 +945,6 @@ NetBox Labs 总部位于纽约市，已获得来自 Lead Edge Capital、Notable 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4aefce4c89a28bdf42cb4d85fb269d3b6316fbc5223de-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/bc523815d26beab38cd1c625e6c278506b220e2a4a04f-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F377c3474e7c61507af8e3739f346ca926b21ff5a3d714-medium&q=75"></div>
 
 標籤：政府研究开放亚罗士打周边土地 · 安华：外资对居林科技园兴趣浓、news malaysia
 
@@ -1040,8 +994,6 @@ NetBox Labs 总部位于纽约市，已获得来自 Lead Edge Capital、Notable 
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/bc523815d26beab38cd1c625e6c278506b220e2a4a04f-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F377c3474e7c61507af8e3739f346ca926b21ff5a3d714-medium&q=75"></div>
-
 標籤：阿克玛：不能安于下游优势 · 大马须推动自主研发晶片、news malaysia
 
 
@@ -1086,8 +1038,6 @@ NetBox Labs 总部位于纽约市，已获得来自 Lead Edge Capital、Notable 
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/bc523815d26beab38cd1c625e6c278506b220e2a4a04f-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F377c3474e7c61507af8e3739f346ca926b21ff5a3d714-medium&q=75"></div>
-
 標籤：第二财长：SJKP自2008年批近13万份申请、news malaysia
 
 
@@ -1121,8 +1071,6 @@ NetBox Labs 总部位于纽约市，已获得来自 Lead Edge Capital、Notable 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4aefce4c89a28bdf42cb4d85fb269d3b6316fbc5223de-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/bc523815d26beab38cd1c625e6c278506b220e2a4a04f-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F377c3474e7c61507af8e3739f346ca926b21ff5a3d714-medium&q=75"></div>
 
 標籤：拉赫蒙结束访问离马、news malaysia
 
@@ -1168,8 +1116,6 @@ NetBox Labs 总部位于纽约市，已获得来自 Lead Edge Capital、Notable 
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/bc523815d26beab38cd1c625e6c278506b220e2a4a04f-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F377c3474e7c61507af8e3739f346ca926b21ff5a3d714-medium&q=75"></div>
-
 標籤：安华：大马支持塔吉克提议·参与工业园及贸易物流枢纽、news malaysia
 
 
@@ -1199,8 +1145,6 @@ NetBox Labs 总部位于纽约市，已获得来自 Lead Edge Capital、Notable 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4aefce4c89a28bdf42cb4d85fb269d3b6316fbc5223de-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/bc523815d26beab38cd1c625e6c278506b220e2a4a04f-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F377c3474e7c61507af8e3739f346ca926b21ff5a3d714-medium&q=75"></div>
 
 標籤：马塔加强穆斯林世界合作 · 安华：齐推动阿富汗和平【视频】、news malaysia
 
@@ -1242,8 +1186,6 @@ NetBox Labs 总部位于纽约市，已获得来自 Lead Edge Capital、Notable 
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/bc523815d26beab38cd1c625e6c278506b220e2a4a04f-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F377c3474e7c61507af8e3739f346ca926b21ff5a3d714-medium&q=75"></div>
-
 標籤：安华应拉赫蒙邀请明年出访 · 成大马首位首相官访塔吉克、news malaysia
 
 
@@ -1275,8 +1217,6 @@ NetBox Labs 总部位于纽约市，已获得来自 Lead Edge Capital、Notable 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4aefce4c89a28bdf42cb4d85fb269d3b6316fbc5223de-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/bc523815d26beab38cd1c625e6c278506b220e2a4a04f-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F377c3474e7c61507af8e3739f346ca926b21ff5a3d714-medium&q=75"></div>
 
 標籤：7菲律宾持械分子闯入沙沿海 · 防长：武装部队加强巡逻管制、news malaysia
 
@@ -1311,8 +1251,6 @@ NetBox Labs 总部位于纽约市，已获得来自 Lead Edge Capital、Notable 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4aefce4c89a28bdf42cb4d85fb269d3b6316fbc5223de-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/bc523815d26beab38cd1c625e6c278506b220e2a4a04f-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F377c3474e7c61507af8e3739f346ca926b21ff5a3d714-medium&q=75"></div>
 
 標籤：马泰重申加强合作惠及人民 · 安华访问延续两国友谊互信、news malaysia
 
@@ -1364,8 +1302,6 @@ RelatedNews Recommended
 
 阿鲁拉祖接任马新社总执行长·法米冀兼顾永续经营与公信力
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F377c3474e7c61507af8e3739f346ca926b21ff5a3d714-medium&q=75"></div>
-
 阿鲁拉祖任马新社总执行长·哈丽娜明年元旦接任总编辑
 
 標籤：香港启德帝盛酒店荣获2025 香港环境卓越大奖铜奖、news malaysia
@@ -1412,8 +1348,6 @@ RelatedNews Recommended
 
 阿鲁拉祖接任马新社总执行长·法米冀兼顾永续经营与公信力
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F377c3474e7c61507af8e3739f346ca926b21ff5a3d714-medium&q=75"></div>
-
 阿鲁拉祖任马新社总执行长·哈丽娜明年元旦接任总编辑
 
 標籤：Space42 与 Viasat 携手成立 Equatys、news malaysia
@@ -1439,8 +1373,6 @@ RS Hyper 在高并发作业、路径密度、取货效率、运营安全和工�
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4aefce4c89a28bdf42cb4d85fb269d3b6316fbc5223de-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/bc523815d26beab38cd1c625e6c278506b220e2a4a04f-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F377c3474e7c61507af8e3739f346ca926b21ff5a3d714-medium&q=75"></div>
 
 標籤：彰显紧凑空间内的高吞吐能力、news malaysia
 
@@ -1471,8 +1403,6 @@ RelatedNews Recommended
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/bc523815d26beab38cd1c625e6c278506b220e2a4a04f-medium?w=1200&ssl=1&quality=75"></div>
 
 阿鲁拉祖接任马新社总执行长·法米冀兼顾永续经营与公信力
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F377c3474e7c61507af8e3739f346ca926b21ff5a3d714-medium&q=75"></div>
 
 阿鲁拉祖任马新社总执行长·哈丽娜明年元旦接任总编辑
 
@@ -1528,8 +1458,6 @@ SOURCE: Nearhuman Ltd
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/bc523815d26beab38cd1c625e6c278506b220e2a4a04f-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F377c3474e7c61507af8e3739f346ca926b21ff5a3d714-medium&q=75"></div>
-
 標籤：Nearhuman 推出 MDP、以便于 AI 智能体操控联网硬件、news malaysia
 
 
@@ -1564,8 +1492,6 @@ SOURCE: YYForce Inc.
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/bc523815d26beab38cd1c625e6c278506b220e2a4a04f-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F377c3474e7c61507af8e3739f346ca926b21ff5a3d714-medium&q=75"></div>
-
 標籤：news malaysia
 
 
@@ -1597,8 +1523,6 @@ SOURCE: YYForce Inc.
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4aefce4c89a28bdf42cb4d85fb269d3b6316fbc5223de-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/bc523815d26beab38cd1c625e6c278506b220e2a4a04f-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F377c3474e7c61507af8e3739f346ca926b21ff5a3d714-medium&q=75"></div>
 
 標籤：YYForce 力争 2027 年泰国业务营收突破 1 亿泰铢、news malaysia
 
@@ -1641,7 +1565,5 @@ Amazon Leo 是 Amazon 的低地球轨道卫星网络。其使命是为现有网�
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4aefce4c89a28bdf42cb4d85fb269d3b6316fbc5223de-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/bc523815d26beab38cd1c625e6c278506b220e2a4a04f-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F377c3474e7c61507af8e3739f346ca926b21ff5a3d714-medium&q=75"></div>
 
 標籤：SPACE42 与 Amazon Leo 在阿联酋推出低地球轨道宽带服务、news malaysia

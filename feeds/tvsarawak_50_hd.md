@@ -1,3 +1,79 @@
+### 疑因争执杀死父亲 男子获准延扣7天助查
+
+*2026-12-16 05:36｜Jeeridyne*
+
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-8-2.jpg?w=1200&ssl=1&quality=75"></div>
+
+（乔治市16日讯）一名30岁男子涉嫌与父亲发生争执后将其杀死，今日被警方押往推事庭申请延扣，并获准延扣7天，以协助调查。
+
+推事纳德拉顿今日批准警方的延扣申请，嫌犯将从即日起被扣留至本月22日。
+
+警方援引《刑事法典》第302条文（谋杀）调查此案。
+
+嫌犯于昨日事发后随即被警方逮捕。据悉，嫌犯拥有10项犯罪前科，其中5项涉及毒品罪案。
+
+这起命案于昨日发生在乔治市沓田仔街（Lebuh Carnarvon）一间住家，一名60岁男子疑与儿子发生争执后不幸身亡。
+
+东北县警区主任阿都罗扎助理总监指出，警方于昨晚约7时接获有关父子发生争执的投报，随即派员赶往现场。
+
+他说，警员抵达现场时，双方的争执已结束，并发现受害者身受伤势，倒卧在椅子附近。
+
+受害者经医护人员检查后，证实已当场身亡。警方目前仍在进一步调查案件，以厘清事发经过。
+
+
+---
+### PETROS董事局换帅 沙比尼接任主席
+
+*2026-12-16 05:20｜Siaw Yan*
+
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-16T101333.243.png?w=1200&ssl=1&quality=75"></div>
+
+（古晋16日讯）砂能源公司前集团首席执行员拿督沙比尼获委任为砂石油公司（PETROS）董事局主席，并于本月1日正式履新。
+
+砂石油公司周三发文告指出，沙比尼在能源领域拥有丰富的领导经验。他在掌舵砂能源公司期间，为塑造砂能源发展格局，以及推动砂实现能源发展愿景发挥了重要作用。
+
+沙比尼此前曾在蚬壳（SHELL）及国油公司（PETRONAS）担任多项高层职务，在国内外石油与天然气领域累积了丰富经验。
+
+“自砂石油公司于2017年成立以来，沙比尼一直担任董事局成员，并为公司的战略规划及业务发展作出贡献。”
+
+文告指出，凭借丰富的行业经验及对公司的深入了解，沙比尼将在引领公司迈向下一阶段发展中发挥重要作用，同时为砂创造更多价值。
+
+与此同时，砂石油公司也向卸任主席丹斯里拿督阿玛哈密布戈致谢，感谢他多年来的领导，以及为公司发展所作出的重大贡献。
+
+在哈密布戈的领导下，砂石油公司已发展成为大马石油与天然气领域的主要业者之一，同时也成为推动砂经济增长、能源及工业发展的重要力量。
+
+砂石油公司将继续在现有成就的基础上履行使命，强化在整个能源价值链中的角色，并为砂长远经济发展作出贡献。
+
+
+---
+### 砂大教学医院启用在望 近30年期盼终将实现
+
+*2026-12-16 05:14｜Jeeridyne*
+
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/ace3ded4-6caf-4719-b1e4-6e18165f2fe6.webp?w=1200&ssl=1&quality=75"></div>
+
+（哥打三马拉汉16日讯）砂大争取近30年的自设教学医院即将实现，预计有关设施将在2027年底或2028年初正式投入运作。
+
+砂大校长拿督阿末哈达教授指出，砂大是继马来亚大学、马来西亚国民大学及马来西亚理科大学之后，我国第四所设有医学院的大学。
+
+“砂大争取设立教学医院的过程历经多年，校方曾多次向政府反映相关需求，经过多番努力，最终才获得批准。”
+
+他表示，教学医院的设立将成为砂大加强临床培训，以及培育更多医疗专业人才的重要基础。
+
+阿末哈达今日在与媒体交流会上致词时指出，教学医院对于砂大医学院的全面发展至关重要，尤其能为医科学生提供更完善的临床培训环境。
+
+他说，过去砂大医科学生主要依靠砂中央医院进行临床实习，导致培训安排在一定程度上受到该医院设施及接收能力限制。
+
+阿末哈达续称，砂大也计划进一步扩大健康领域课程，包括在获得马来西亚学术资格鉴定机构（MQA）批准后，开办药剂学课程。
+
+此外，校方也计划增设牙医学课程，为更多砂子民提供修读医疗专业的机会，减少他们前往西马半岛高等学府升学的需要。
+
+另一方面，工程部长拿督斯里亚历山大于今年3月14日指出，砂大位于哥打三马拉汉的教学医院及Prima健康中心（PKP）工程，截至今年2月25日的实体进度已达75.65%。
+
+他说，有关工程由公共工程局（JKR）通过特别项目小组2负责执行，采用设计与建造模式，目前合约金额约为4亿8949万令吉。
+
+
+---
 ### 高额采购订单诱上钩 古晋男6次转账失12万
 
 *2026-12-16 04:50｜Jeeridyne*
@@ -44,74 +120,6 @@
 
 
 ---
-### 空军涉运毒案再揭内幕 警锁定沙巴2疑似主脑
-
-*2026-12-16 04:18｜Jeeridyne*
-
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/IMG_4254.jpg?w=1200&ssl=1&quality=75"></div>
-
-（雅加达16日讯）利用大马皇家空军资产走私毒品案再有新进展！大马皇家警察已锁定另两名身在沙巴的疑似幕后主脑，并发现涉案贩毒集团与印尼加里曼丹贩毒网络有所关联。
-
-武吉阿曼毒品罪案调查部总监拿督胡仙奥玛指出，警方调查发现，德维乌丁并非这起案件唯一疑似幕后主脑，另有两名身在沙巴的人士，涉嫌参与操控有关贩毒活动。
-
-他证实，在沙巴活动的贩毒集团，与印尼北加里曼丹的贩毒网络有所关联。警方相信，流入加里曼丹的毒品是来自沙巴贩毒集团。
-
-胡仙奥玛说，警方目前正与印尼警方加强情报交流，以进一步查明跨境贩毒网络运作模式，以及各涉案人员之间的联系与分工。
-
-“确实还有其他幕后主脑，我们已锁定两名身在沙巴的人士。目前我可以透露的是，在沙巴活动的贩毒集团与加里曼丹贩毒集团有所关联。我们相信，流入加里曼丹的毒品来自沙巴贩毒集团。”
-
-另一方面，德维乌丁于本月9日在印尼北加里曼丹省打拉根落网，随后被押往雅加达。
-
-这名被列为案件主要嫌犯的人士，涉嫌利用大马皇家空军资产走私毒品，预计于今日（16日）由印尼全国警察总长苏尤迪正式移交给大马警方。
-
-至于将嫌犯押返马来西亚的具体安排，目前仍由马印双方警方协调处理。
-
-双方也将继续加强情报合作，深入追查其他涉案人员及其在跨境贩毒网络中所扮演的角色，以进一步瓦解有关贩毒集团。
-
-
----
-### 安益有意会晤砂盟 阿邦佐持开放态度
-
-*2026-12-15 11:12｜Jeeridyne*
-
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-15-at-1.26.46-PM.jpeg?w=1200&ssl=1&quality=75"></div>
-
-（古晋15日讯）在本届砂选举中以独立候选人身份赢得牛麻议席的安益查纳，日前表达有意与砂盟会面的意愿，砂盟主席拿督巴丁宜丹斯里阿邦佐哈里表示，他对此持开放态度，也愿意听取对方想法。
-
-“我并不清楚。他想见面，那就见吧！我的大门始终敞开。至于他想说些什么，我也必须先了解。”
-
-阿邦佐哈里今日为国家人口及家庭发展局（LPPKN）家庭中心主持开幕仪式后，在记者会上这么表示。
-
-据了解，安益查纳原本是砂盟旗下砂人民党的牛麻区原任议员，但在本届砂选举中未获党内提名，随后宣布退出砂人民党，并以独立候选人身份上阵。
-
-他最终获得4796张选票，以610张多数票击败砂盟候选人亚历山大唐纳，以及砂达雅党候选人特德温，成功守住牛麻议席，也成为本届砂选举唯一胜出的独立候选人。
-
-安益查纳胜选后重申亲砂盟政治立场，并表达希望与砂盟最高领导层会面的意愿，以商讨未来政治方向及合作关系。
-
-
----
-### 砂盟赢77席肩负更大责任 阿邦佐放眼2030后发展
-
-*2026-12-15 11:06｜Jeeridyne*
-
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-15-at-1.26.50-PM.jpeg?w=1200&ssl=1&quality=75"></div>
-
-（古晋15日讯）刚落幕的第13届砂选举，砂盟赢得82个议席中的77席，较上届增加一席，继续以绝对多数掌握砂议会主导权。
-
-砂总理兼砂盟主席拿督巴丁宜丹斯里阿邦佐哈里指出，人民给予砂盟强大执政委托，也意味着砂盟肩负更重大责任，必须着眼长远，为2030年及之后发展做好规划。
-
-阿邦佐哈里感谢砂人民对砂盟信任与支持，让砂盟再次获得人民委托，继续领导砂政府。
-
-他说，面对新一届执政任期，砂盟除了关注2030年发展目标，也必须提前规划更长远发展方向，同时兼顾年轻一代潜力，以及年长一代所累积的经验。
-
-阿邦佐哈里今日为国家人口及家庭发展局（LPPKN）家庭中心主持开幕仪式后，在记者会上这么表示。
-
-“感谢人民对砂盟信任，让我们赢得77个议席，比上届76席多了一席。因此，我们肩负的责任也更大。这就是为何我并不急于作出决定（组内阁），因为我们必须考虑2030年之后的发展方向。“
-
-“到了2030年，我们当然要看看年轻一代和年长一代各自能发挥什么作用，以及他们所具备的经验。只要有经验，就没有问题。”
-
-
----
 ### Zetty mahu nama baik dipulihkan, bukan pampasan
 
 *2026-12-15 07:57｜Farah Elisabeth*
@@ -146,29 +154,23 @@ Sementara itu, Zetty berharap permohonan maaf berkenaan disiarkan menerusi media
 
 
 ---
-### Dewan Negara: Gaji minimum RM2,000 mulai Jun 2027, lebih 4 juta pekerja terima manfaat
+### 安益有意会晤砂盟 阿邦佐持开放态度
 
-*2026-12-15 05:20｜更新：2026-12-15 06:46｜Ali Toupan Rajalee*
+*2026-12-15 11:12｜Jeeridyne*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FDSC_1664-scaled-e1797311877974.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-15-at-1.26.46-PM.jpeg?w=1200&ssl=1&quality=75"></div>
 
-KUALA LUMPUR, 15 Dis: Kerajaan menjangkakan lebih empat juta pekerja mendapat manfaat menerusi kenaikan kadar gaji minimum daripada RM1,700 kepada RM2,000 sebulan yang akan berkuat kuasa mulai Jun 2027.
+（古晋15日讯）在本届砂选举中以独立候选人身份赢得牛麻议席的安益查纳，日前表达有意与砂盟会面的意愿，砂盟主席拿督巴丁宜丹斯里阿邦佐哈里表示，他对此持开放态度，也愿意听取对方想法。
 
-Timbalan Menteri Sumber Manusia, Datuk Khairul Firdaus Akbar Khan berkata, kajian semula Perintah Gaji Minimum (PGM) 2024 mendapati kos tiga keperluan asas utama isi rumah iaitu makanan, kediaman dan pengangkutan menunjukkan peningkatan.
+“我并不清楚。他想见面，那就见吧！我的大门始终敞开。至于他想说些什么，我也必须先了解。”
 
-“Kerajaan komited memperkukuh kuasa beli rakyat menerusi kenaikan gaji minimum ini sebagai langkah proaktif dalam mendepani cabaran kos sara hidup.
+阿邦佐哈里今日为国家人口及家庭发展局（LPPKN）家庭中心主持开幕仪式后，在记者会上这么表示。
 
-“Bagaimanapun, kenaikan harga barangan bukan disebabkan oleh kenaikan gaji semata-mata, sebaliknya turut dipengaruhi faktor global, geopolitik dunia serta nilai mata wang,” katanya di Dewan Negara, hari ini.
+据了解，安益查纳原本是砂盟旗下砂人民党的牛麻区原任议员，但在本届砂选举中未获党内提名，随后宣布退出砂人民党，并以独立候选人身份上阵。
 
-Beliau menjawab soalan Senator Datuk Seri Mohamad Zaini Salleh berkaitan keberkesanan pelaksanaan kadar gaji minimum dalam membantu pekerja menghadapi peningkatan kos sara hidup.
+他最终获得4796张选票，以610张多数票击败砂盟候选人亚历山大唐纳，以及砂达雅党候选人特德温，成功守住牛麻议席，也成为本届砂选举唯一胜出的独立候选人。
 
-Mengulas kebimbangan kenaikan gaji minimum menyebabkan lonjakan harga barang,Khairul Firdaus berkata dapatan kajian menunjukkan struktur makroekonomi negara kekal berdaya tahan dan stabil.
-
-Tambahnya, pelaksanaan Sistem Upah yang Dikaitkan dengan Produktiviti (PLWS) dan Dasar Gaji Progresif (DGP) turut berfungsi sebagai pelengkap kepada dasar gaji minimum sedia ada.
-
-Dalam aspek penguatkuasaan, beliau berkata Jabatan Tenaga Kerja (JTK) akan meneruskan pemeriksaan berkanun di premis pekerjaan.
-
-“Ini bagi memastikan pematuhan majikan, dengan kegagalan berbuat demikian boleh dikenakan denda sehingga RM10,000 bagi setiap pekerja,” katanya. – TVS
+安益查纳胜选后重申亲砂盟政治立场，并表达希望与砂盟最高领导层会面的意愿，以商讨未来政治方向及合作关系。
 
 
 ---
@@ -227,6 +229,78 @@ Beliau mengakui keadaan itu menyukarkan tugas kejurulatihan, khususnya dalam mer
 “Apa pun saya tetap percaya kepada pemain yang ada bersama pasukan ketika ini kerana mereka sudah bersedia dan kami akan memberikan yang terbaik untuk memastikan kedudukan dalam kumpulan terus terpelihara,” katanya.
 
 Justeru, Kuching City perlu memanfaatkan sepenuhnya kekuatan pemain sedia ada bagi menghadapi cabaran Ho Chi Minh City FC, dalam usaha membawa pulang keputusan positif dari bumi Vietnam. — TVS
+
+
+---
+### BN dan PH bermesyuarat serentak malam ini di tengah-tengah spekulasi pergeseran kerajaan
+
+*2026-12-15 13:35｜更新：2026-12-15 13:43｜Vivie Emirza*
+
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-15-at-21.33.08.jpeg?w=1200&ssl=1&quality=75"></div>
+
+KUALA LUMPUR, 15 Dis: Dua gabungan utama yang membentuk Kerajaan Perpaduan iaitu Pakatan Harapan (PH) dan Barisan Nasional (BN) mengadakan mesyuarat secara berasingan malam ini.
+
+Perkembangan itu berlaku susulan pergeseran politik yang membabitkan kedua-dua tonggak pentadbiran Kerajaan Persekutuan berkenaan sejak beberapa bulan lalu.
+
+Di Menara Dato’ Onn, Pusat Dagangan Dunia Kuala Lumpur (WTCKL) yang menempatkan ibu pejabat UMNO, tumpuan terarah kepada Mesyuarat Majlis Kerja Tertinggi (MKT) parti itu. Mesyuarat berkenaan dipengerusikan Presiden UMNO merangkap Pengerusi BN dan Timbalan Perdana Menteri, Datuk Seri Dr Ahmad Zahid Hamidi.
+
+Turut kelihatan tiba bagi menghadiri mesyuarat tersebut ialah Timbalan Presiden UMNO, Datuk Seri Mohamad Hasan; Naib Presiden UMNO, Datuk Seri Mohamed Khaled Nordin, Datuk Seri Johari Abdul Ghani dan Datuk Seri Wan Rosdy Wan Ismail; serta Setiausaha Agung UMNO, Datuk Dr Asyraf Wajdi Dusuki. Hadir sama Menteri di Jabatan Perdana Menteri (Undang-Undang dan Reformasi Institusi), Datuk Seri Azalina Othman Said; Pengerusi BN Melaka, Datuk Seri Ab Rauf Yusoh; serta Ahli MKT UMNO, Datuk Seri Dr Ahmad Maslan.
+
+Pemerhatian TVS di lokasi mendapati mesyuarat itu masih berlangsung setakat jam 9 malam ini, manakala pengamal media terus berkumpul di pekarangan bangunan bagi menantikan sebarang kenyataan rasmi.
+
+Terdahulu, tular di media sosial dakwaan kononnya kakitangan pejabat menteri daripada BN mula mengosongkan ruang kerja masing-masing sebagai persediaan melepaskan jawatan dalam Kabinet, namun kesahihan maklumat tersebut belum dapat dipastikan.
+
+Pada masa sama, kepimpinan PH turut dilaporkan mengadakan mesyuarat secara berasingan di Putrajaya malam ini.
+
+BERITA LANJUT MENYUSUL.-TVS
+
+
+---
+### 空军涉运毒案再揭内幕 警锁定沙巴2疑似主脑
+
+*2026-12-16 04:18｜Jeeridyne*
+
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/IMG_4254.jpg?w=1200&ssl=1&quality=75"></div>
+
+（雅加达16日讯）利用大马皇家空军资产走私毒品案再有新进展！大马皇家警察已锁定另两名身在沙巴的疑似幕后主脑，并发现涉案贩毒集团与印尼加里曼丹贩毒网络有所关联。
+
+武吉阿曼毒品罪案调查部总监拿督胡仙奥玛指出，警方调查发现，德维乌丁并非这起案件唯一疑似幕后主脑，另有两名身在沙巴的人士，涉嫌参与操控有关贩毒活动。
+
+他证实，在沙巴活动的贩毒集团，与印尼北加里曼丹的贩毒网络有所关联。警方相信，流入加里曼丹的毒品是来自沙巴贩毒集团。
+
+胡仙奥玛说，警方目前正与印尼警方加强情报交流，以进一步查明跨境贩毒网络运作模式，以及各涉案人员之间的联系与分工。
+
+“确实还有其他幕后主脑，我们已锁定两名身在沙巴的人士。目前我可以透露的是，在沙巴活动的贩毒集团与加里曼丹贩毒集团有所关联。我们相信，流入加里曼丹的毒品来自沙巴贩毒集团。”
+
+另一方面，德维乌丁于本月9日在印尼北加里曼丹省打拉根落网，随后被押往雅加达。
+
+这名被列为案件主要嫌犯的人士，涉嫌利用大马皇家空军资产走私毒品，预计于今日（16日）由印尼全国警察总长苏尤迪正式移交给大马警方。
+
+至于将嫌犯押返马来西亚的具体安排，目前仍由马印双方警方协调处理。
+
+双方也将继续加强情报合作，深入追查其他涉案人员及其在跨境贩毒网络中所扮演的角色，以进一步瓦解有关贩毒集团。
+
+
+---
+### 砂盟赢77席肩负更大责任 阿邦佐放眼2030后发展
+
+*2026-12-15 11:06｜Jeeridyne*
+
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-15-at-1.26.50-PM.jpeg?w=1200&ssl=1&quality=75"></div>
+
+（古晋15日讯）刚落幕的第13届砂选举，砂盟赢得82个议席中的77席，较上届增加一席，继续以绝对多数掌握砂议会主导权。
+
+砂总理兼砂盟主席拿督巴丁宜丹斯里阿邦佐哈里指出，人民给予砂盟强大执政委托，也意味着砂盟肩负更重大责任，必须着眼长远，为2030年及之后发展做好规划。
+
+阿邦佐哈里感谢砂人民对砂盟信任与支持，让砂盟再次获得人民委托，继续领导砂政府。
+
+他说，面对新一届执政任期，砂盟除了关注2030年发展目标，也必须提前规划更长远发展方向，同时兼顾年轻一代潜力，以及年长一代所累积的经验。
+
+阿邦佐哈里今日为国家人口及家庭发展局（LPPKN）家庭中心主持开幕仪式后，在记者会上这么表示。
+
+“感谢人民对砂盟信任，让我们赢得77个议席，比上届76席多了一席。因此，我们肩负的责任也更大。这就是为何我并不急于作出决定（组内阁），因为我们必须考虑2030年之后的发展方向。“
+
+“到了2030年，我们当然要看看年轻一代和年长一代各自能发挥什么作用，以及他们所具备的经验。只要有经验，就没有问题。”
 
 
 ---
@@ -397,85 +471,3 @@ Justeru, Kuching City perlu memanfaatkan sepenuhnya kekuatan pemain sedia ada ba
 “我仍记得去年12月29日、30日及31日，西连打必禄及伦乐的边境关卡连续三天出现拥堵情况，因为大批印尼游客准备入境砂。”
 
 “我们希望通过这项活动，吸引更多游客，尤其是邻国游客到访古晋，探索砂的旅游景点，同时感受我们丰富的文化、热情好客的民风及多元创意。”
-
-
----
-### 砂新内阁料跨年前宣誓就职
-
-*2026-12-15 08:28｜Siaw Yan*
-
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-11-4.png?w=1200&ssl=1&quality=75"></div>
-
-（古晋15日讯）随着砂总理目前正着手遴选新内阁成员，砂新内阁阵容预计将在本月31日前揭晓。
-
-砂盟宣传主任拿督斯里阿都卡林表示，新内阁成员宣誓就职仪式预计将在迎接2027年的跨年庆典前两至三天举行。
-
-“从12月12日至年底，据我所知，砂总理仍在斟酌新内阁人选。”
-
-“我了解到，部长宣誓就职仪式将在跨年倒数活动之前举行，我想应该是在前两至三天。”
-
-阿都卡林今日在古晋举行的2027年砂跨年庆典记者会上，如是表示。
-
-他指出，随着砂盟在本月12日举行的砂选举中取得压倒性胜利，今年的跨年庆典对砂人民而言也别具意义。
-
-“这确实是双喜临门。我们满怀新的希望、乐观与憧憬迎接2027年的到来，同时庆祝人民对砂盟领导层所给予的信心与信任，让砂盟继续引领砂迈向更大的进步与繁荣。”
-
-阿都卡林补充，来临12月31日举行的跨年庆典，也为砂人民提供机会，共同庆祝砂盟获得人民强大委托后，砂行政迈入新篇章。
-
-
----
-### 砂今年料迎480万游客 古晋跨年酒店订满
-
-*2026-12-15 08:17｜Siaw Yan*
-
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-14-2.png?w=1200&ssl=1&quality=75"></div>
-
-（古晋15日讯）受中东冲突及旅游成本上涨影响，砂拉越今年截至年底的游客入境人次预计介于470万至480万，略低于去年。
-
-砂旅游、创意产业及表演艺术部长拿督斯里阿都卡林表示，砂迄今已录得450万游客入境人次，但他对今年能否实现500万人次的目标持保留态度。
-
-“我不太确定今年能否达到500万游客人次的目标，但相信最终数字将介于470万至480万之间，略低于去年。”
-
-“这部分归因于年初的局势发展，包括中东冲突，以及旅游成本上涨，导致部分游客对出游有所顾虑。”
-
-他今日在古晋出席2027年砂跨年庆典记者会时，如是表示。
-
-不过，阿都卡林指出，尽管面对上述挑战，与许多其他旅游目的地相比，砂旅游业依然蓬勃发展。
-
-与此同时，他透露，随着2027年跨年庆典临近，古晋金三角地区及古晋河滨公园沿线的酒店，包括星级酒店及经济型酒店，据悉已全数订满。
-
-他说，每年举办的砂跨年庆典也吸引邻国游客到访，为本地旅游业带来经济溢出效益。
-
-“因此，我们每年在挑选跨年庆典表演艺人时都非常谨慎。除了砂本地艺人及国内歌手，我们也邀请邻国艺人参与演出，因为他们拥有庞大的粉丝群。”
-
-阿都卡林指出，邻国去年落实的节省开支措施，也促使当地部分具备经济能力的民众，选择到砂迎接新年的到来。
-
-“去年，我亲眼目睹许多游客专程前来庆祝跨年，从酒店的住宿情况及道路上的车辆数量便可见一斑。”
-
-
----
-### 安华吁人民巩固团结 珍视多元社会价值
-
-*2026-12-15 04:21｜Siaw Yan*
-
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-14-at-20.21.50.jpeg?w=1200&ssl=1&quality=75"></div>
-
-（八打灵再也15日讯）首相拿督斯里安华呼吁人民秉持相互理解及尊重的精神，尊重不同种族与宗教之间的差异，共同维护社会和谐。
-
-他指出，多元文化是大马的特色，更应被视为推动国家进步与团结的重要力量。
-
-“《可兰经》中的‘li ta’arafu’意指彼此认识，而非相互排斥，而是要认识、理解及珍视彼此之间的差异。”
-
-安华周一在八打灵再也出席《自我重塑：马来西亚首相安华思想自传》中文版新书推介礼暨签书会，在致词时如是表示。
-
-他说，社会中存在的差异是真主的安排，人民应以开放的心态接纳彼此的不同。
-
-他指出，人们无法选择自己的种族背景或肤色，因此，这些差异不应成为社会分裂的根源。
-
-安华也强调，狭隘的种族主义思想不仅会破坏各族之间的关系，也会削弱社会携手迈向进步的信心。
-
-“绝大多数人民都渴望和平、厌恶贪腐，并希望所有人都能过上更好的生活。”
-
-“那么，我们为何要向那些愚弄我们的少数群体低头？这是一个值得深思的问题。”
-
-为此，安华强调，年轻一代应积极发挥自身作用，推动社会变革，并确保团结始终是国家发展的力量之源。

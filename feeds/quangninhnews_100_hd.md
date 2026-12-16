@@ -1208,7 +1208,7 @@
 
 11月21日至28日，广宁迎来俄罗斯旅游考察团。考察团由41名代表组成，成员来自俄罗斯联邦各大旅游协会、旅行社及主流媒体机构，此行旨在实地考察广宁的旅游产品。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F3onda0qXLujhq17Hgbfd7_8uKLv5Y8k6kFVkxJ_3tMY9LwWPbHJWHy-U_M9rcNRi_DmFMrJffyJjhMBjh5Ls_jqMDWmhW5rAVql7GSGGg64S9uFHoin00mGFF4QimAQEQcKHm7zhFmq69t0uUYtog2a2s7R3DW1jN1UfyXXrz2nad1wJxYiSvpTS7iQpzIct6d-iy9Wvfb0QkLl8fghcO8riSwxvXUjJiPno70RqtV8%2F2520519-du-khach-nga-trai-nghiem-dich-vu-tren-tau-grand-pioneers-kham-pha-hanh-trinh-di-san-tren-vinh-ha-long-vinh-bai-tu-long-11302019.jpg.avif&q=75" alt="下龙入选2026年越南搜索热度增长最快的旅游目的地榜单"></div>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/3onda0qXLujhq17Hgbfd7_8uKLv5Y8k6kFVkxJ_3tMY9LwWPbHJWHy-U_M9rcNRi_DmFMrJffyJjhMBjh5Ls_jqMDWmhW5rAVql7GSGGg64S9uFHoin00mGFF4QimAQEQcKHm7zhFmq69t0uUYtog2a2s7R3DW1jN1UfyXXrz2nad1wJxYiSvpTS7iQpzIct6d-iy9Wvfb0QkLl8fghcO8riSwxvXUjJiPno70RqtV8/2520519-du-khach-nga-trai-nghiem-dich-vu-tren-tau-grand-pioneers-kham-pha-hanh-trinh-di-san-tren-vinh-ha-long-vinh-bai-tu-long-11302019.jpg.avif?w=1200&ssl=1&quality=75" alt="下龙入选2026年越南搜索热度增长最快的旅游目的地榜单"></div>
 
 下龙入选2026年越南搜索热度增长最快的旅游目的地榜单
 
@@ -1264,7 +1264,7 @@
 
 （本报讯）周末，比起前往人潮拥挤的游乐场，不少家庭更愿意走进田园、鱼塘，让孩子尽情探索，让大人在绿意盎然、宁静舒适的环境中放松身心。农场旅游正成为周末休闲、“换换环境”、放松心情的热门选择。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F3onda0qXLujhq17Hgbfd7_8uKLv5Y8k6kFVkxJ_3tMY9LwWPbHJWHy-U_M9rcNRi_DmFMrJffyJjhMBjh5Ls_jqMDWmhW5rAVql7GSGGg64S9uFHoin00mGFF4QimAQEQcKHm7zhFmq69t0uUYtog2a2s7R3DW1jN1UfyXXrz2nad1wJxYiSvpTS7iQpzIct6d-iy9Wvfb0QkLl8fghcO8riSwxvXUjJiPno70RqtV8%2F2520519-du-khach-nga-trai-nghiem-dich-vu-tren-tau-grand-pioneers-kham-pha-hanh-trinh-di-san-tren-vinh-ha-long-vinh-bai-tu-long-11302019.jpg.avif&q=75" alt="下龙入选2026年越南搜索热度增长最快的旅游目的地榜单"></div>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/3onda0qXLujhq17Hgbfd7_8uKLv5Y8k6kFVkxJ_3tMY9LwWPbHJWHy-U_M9rcNRi_DmFMrJffyJjhMBjh5Ls_jqMDWmhW5rAVql7GSGGg64S9uFHoin00mGFF4QimAQEQcKHm7zhFmq69t0uUYtog2a2s7R3DW1jN1UfyXXrz2nad1wJxYiSvpTS7iQpzIct6d-iy9Wvfb0QkLl8fghcO8riSwxvXUjJiPno70RqtV8/2520519-du-khach-nga-trai-nghiem-dich-vu-tren-tau-grand-pioneers-kham-pha-hanh-trinh-di-san-tren-vinh-ha-long-vinh-bai-tu-long-11302019.jpg.avif?w=1200&ssl=1&quality=75" alt="下龙入选2026年越南搜索热度增长最快的旅游目的地榜单"></div>
 
 下龙入选2026年越南搜索热度增长最快的旅游目的地榜单
 

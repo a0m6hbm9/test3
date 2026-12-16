@@ -1,8 +1,24 @@
+### Koveve: Proud to be Jewish and Pasifika - 【SBS Examines】《Our Pacific》Koveve: 為身為猶太人與太平洋島民的身份而驕傲
+
+*2026-12-16 16:37*
+
+Koveve and her daughter narrowly missed the moment gunfire shattered so many lives in the 2025 Bondi terror attack. Still haunted by the horror of that day, she draws strength and hope from her Jewish faith and Cook Islands heritage. - 在 2025 年邦迪恐襲中，Koveve 與女兒幸運地避過了那場摧毀無數人生命的槍擊悲劇。當日的恐怖經歷至今仍揮之不去，但她從猶太教信仰及庫克群島的文化根源中汲取力量，尋找希望。 #sbsaudiopodcast, #sbsexamines, #ourpacific - #sbsaudiopodcast #cantonese #sbscantonese #sbsexamines
+
+
+---
+### 【簡單煎出餐廳風味】黑椒紐約牛扒
+
+*2026-12-16 16:35*
+
+黑椒紐約牛扒以肉味濃郁的紐約客牛扒為主角，煎至表面焦香，鎖住肉汁，再配上香濃微辣的黑椒醬汁。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### 聖誕節暗藏危機 一不小心變寵物「受難日」
 
 *2026-12-16 15:45*
 
-聖誕節普天同慶，但原來對家中寵物而言，節日背後可能暗藏不少危機。 #sbsaudiopodcast #sbscantonese #cantonese
+聖誕節普天同慶，但對家中寵物而言，背後可能暗藏危機。 #sbsaudiopodcast #sbscantonese #cantonese
 
 
 ---
@@ -379,19 +395,3 @@ From food relief to trauma-informed support for children — Australia's communi
 *2026-12-11 10:08*
 
 有專家警告，澳洲企業將資訊科技及工程業務外判至海外，很有可能衍生出新的網絡和資訊安全風險。又認為外判承包商可能令本地資料防護網出現漏洞。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 【瀛寰搜奇】名曲Last Christmas太煩厭？有人發起眾籌冀令此曲成絕響
-
-*2026-12-11 10:00*
-
-一對來自瑞典的夫婦，因對英國樂隊 Wham! 聖誕歌曲《Last Christmas》深感厭惡，聲稱要發起眾籌購入版權，令這歌曲從此消失。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### SBS九點半新聞 (2026 年 12 月 11 日)
-
-*2026-12-11 09:33*
-
-2026 年 12 月 11 日 SBS 廣東話節目九點半新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese

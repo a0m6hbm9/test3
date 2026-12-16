@@ -110,6 +110,14 @@ Five young men have come forward with sexual assault allegations against the for
 
 
 ---
+### Doomsday for Doomsday: Critics pan Marvel's Avengers reunion
+
+*2026-12-16 04:54*
+
+Critics have questioned if Marvel's multiverse crossover blockbuster is the worst ever film from the franchise.
+
+
+---
 ### Ballet helps children in Nairobi's biggest slum leap towards their dreams
 
 *2026-12-16 00:25*
@@ -118,19 +126,27 @@ Crime, teenage pregnancy and a lack of safe spaces for children are among the ch
 
 
 ---
+### The Papers: 'Feathers fly at G20' and 'Plan to save the BBC'
+
+*2026-12-16 05:36*
+
+G20 tensions and BBC funding plans are the top stories in Wednesday's papers.
+
+
+---
+### Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal
+
+*2026-12-16 03:00*
+
+Lemme, co-founded by the reality star four years ago, produces wellness and dietary supplements for women.
+
+
+---
 ### How much is the BBC licence fee and how could it change?
 
 *2026-12-15 20:34*
 
 The corporation says it needs a new funding model to sustain its public service mission.
-
-
----
-### The Papers: 'Feathers fly at G20' and 'Plan to save the BBC'
-
-*2026-12-15 23:26*
-
-G20 tensions and BBC funding plans are the top stories in Wednesday's papers.
 
 
 ---
@@ -163,22 +179,6 @@ King Charles says too many people will feel isolated and lonely at Christmas.
 *2026-12-15 16:46*
 
 An estimated 19 million complaints are affected with the average payout to drivers expected to be around £829 per mis-sold agreement.
-
-
----
-### Burnham insists UK stance on Russia over Ukraine unchanged after 'strategic defeat' row
-
-*2026-12-15 17:00*
-
-Former PM Boris Johnson has criticised Burnham for saying Britain does not seek "the strategic defeat of Russia".
-
-
----
-### Channel 4 boss denies Huw Edwards film was dropped over 'reputational concerns'
-
-*2026-12-15 18:51*
-
-Channel 4 said it was "conscious of the potential impact" of the film on sexual abuse victims.
 
 
 ---

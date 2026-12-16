@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title><![CDATA[Cofacts 真的假的]]></title>
-  <updated>2026-12-16T05:04:18.356000+00:00</updated>
+  <updated>2026-12-16T05:41:36.883000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,19 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/cofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/1ry94lbfd5448</id>
+    <title><![CDATA[https://youtube.com/shorts/pVk6BMKVKMw?si=iSqRRPclsIciH3-X]]></title>
+    <updated>2026-12-16T05:41:36.883000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>https://youtube.com/shorts/pVk6BMKVKMw?si=iSqRRPclsIciH3-X
+</p>]]></content>
+    <link href="https://cofacts.tw/article/1ry94lbfd5448"/>
+    <summary><![CDATA[https://youtube.com/shorts/pVk6BMKVKMw?si=iSqRRPclsIciH3-X]]></summary>
+    <published>2026-12-16T05:41:36.883000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/1e1np8lsejpjt</id>
     <title><![CDATA[https://taonesgyr.com/products/16078276440211872838952145?from=google&utm_conten…]]></title>

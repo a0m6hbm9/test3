@@ -438,7 +438,7 @@ Skye
 
 《奈義町小日子》劇照
 
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55683380056_9ac263d7b1_b.jpg?w=800&ssl=1&quality=65"></div>
+<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55683380056_9ac263d7b1_b.jpg?w=800&ssl=1&quality=70"></div>
 
 以奈義町為藍本 描繪砲擊聲下的日常
 
@@ -514,7 +514,7 @@ Skye
 
 潘權輝
 
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55702443093_b34dbf8f49_b.jpg?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55702443093_b34dbf8f49_b.jpg?w=800&ssl=1&quality=75"></div>
 
 安記海味董事總經理潘權輝表示，本港市民的消費力在7月至8月較強，其後稍為回落，形容市民需要「唞一唞」，期望隨着年尾做冬及農曆新年等節日臨近，「消費力可再次釋放」。他表示，過往工展會購買海味的顧客以本港市民為主，內地旅客約佔一成，近年隨着有關自用合理數量的海味乾貨可合法攜帶入境內地的資訊加強宣傳，明顯有更多內地旅客專程攜帶手提箱到場選購海味。
 

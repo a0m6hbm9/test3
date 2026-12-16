@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title><![CDATA[Deutsche Welle English（德國之聲英文）]]></title>
-  <updated>2026-12-16T04:25:00+00:00</updated>
+  <updated>2026-12-16T05:22:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/india-death-toll-in-asansol-coal-mine-blast-at-18-many-still-trapped/live-80235556?maca=en-rss-en-all-1573-rdf</id>
+    <title><![CDATA[India: Death toll in Asansol coal mine blast at 18, many still trapped]]></title>
+    <updated>2026-12-16T05:22:00+00:00</updated>
+    <content type="html"><![CDATA[<p>The remains of 10 miners have been located inside the blast-struck mine in West Bengal. Seven "severely decomposed" bodies were recovered earlier in the morning. DW has the latest.
+</p>]]></content>
+    <link href="https://www.dw.com/en/india-death-toll-in-asansol-coal-mine-blast-at-18-many-still-trapped/live-80235556?maca=en-rss-en-all-1573-rdf"/>
+    <summary><![CDATA[The remains of 10 miners have been located inside the blast-struck mine in West Bengal. Seven "severely decomposed" bodies were recovered earlier in the morning. DW has the latest.]]></summary>
+    <category term="News"/>
+    <published>2026-12-16T05:22:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/cuba-to-grant-presidential-pardon-to-more-than-700-prisoners/a-80235558?maca=en-rss-en-all-1573-rdf</id>
     <title><![CDATA[Cuba to grant presidential pardon to more than 700 prisoners]]></title>
@@ -1098,16 +1109,5 @@
     <summary><![CDATA["Slopaganda," in its modern usage, marries the ideas of AI "slop" content and propaganda. Oxford University Press said the award didn't just reflect concerns about slopaganda, but also growing public awareness of it.]]></summary>
     <category term="News"/>
     <published>2026-12-01T17:04:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/us-green-energy-booms-defying-trump-rollbacks/a-79998622?maca=en-rss-en-all-1573-rdf</id>
-    <title><![CDATA[US green energy booms, defying Trump rollbacks]]></title>
-    <updated>2026-12-01T10:41:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Despite the Trump administration's efforts to wind back solar and wind energy, an oil crisis and rush to cash in on tax credits have helped renewables outpace fossil fuels — for now.
-</p>]]></content>
-    <link href="https://www.dw.com/en/us-green-energy-booms-defying-trump-rollbacks/a-79998622?maca=en-rss-en-all-1573-rdf"/>
-    <summary><![CDATA[Despite the Trump administration's efforts to wind back solar and wind energy, an oil crisis and rush to cash in on tax credits have helped renewables outpace fossil fuels — for now.]]></summary>
-    <category term="Environment"/>
-    <published>2026-12-01T10:41:00+00:00</published>
   </entry>
 </feed>

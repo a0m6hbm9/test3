@@ -1,8 +1,24 @@
+### Koveve: Proud to be Jewish and Pasifika - 【SBS Examines】《Our Pacific》Koveve: 為身為猶太人與太平洋島民的身份而驕傲
+
+*2026-12-16 16:37*
+
+Koveve and her daughter narrowly missed the moment gunfire shattered so many lives in the 2025 Bondi terror attack. Still haunted by the horror of that day, she draws strength and hope from her Jewish faith and Cook Islands heritage. - 在 2025 年邦迪恐襲中，Koveve 與女兒幸運地避過了那場摧毀無數人生命的槍擊悲劇。當日的恐怖經歷至今仍揮之不去，但她從猶太教信仰及庫克群島的文化根源中汲取力量，尋找希望。 #sbsaudiopodcast, #sbsexamines, #ourpacific - #sbsaudiopodcast #cantonese #sbscantonese #sbsexamines
+
+
+---
+### 【簡單煎出餐廳風味】黑椒紐約牛扒
+
+*2026-12-16 16:35*
+
+黑椒紐約牛扒以肉味濃郁的紐約客牛扒為主角，煎至表面焦香，鎖住肉汁，再配上香濃微辣的黑椒醬汁。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### 聖誕節暗藏危機 一不小心變寵物「受難日」
 
 *2026-12-16 15:45*
 
-聖誕節普天同慶，但原來對家中寵物而言，節日背後可能暗藏不少危機。 #sbsaudiopodcast #sbscantonese #cantonese
+聖誕節普天同慶，但對家中寵物而言，背後可能暗藏危機。 #sbsaudiopodcast #sbscantonese #cantonese
 
 
 ---
@@ -779,19 +795,3 @@ Museum of London 適逢五十周年慶祝，改名為 London Museum 外，亦搬
 *2026-12-04 16:43*
 
 相比以吸引遊客為主的斐濟，同屬太平洋島國的湯加 (Tonga) 向旅客展現截然不同的面貌，當地沒有大型酒店，連較合規的公共交通系統亦欠奉，但卻展示出濃濃的人情味。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 【昆州畢業狂歡釀悲劇】律師：青少年刑罰改革後未見罪案減少
-
-*2026-12-04 16:06*
-
-昆州政府近年針對青少年暴力罪行，推出「成人罪行，成人量刑」(Adult Crime, Adult Time) 法律改革，是否有助減低青少年犯罪比率？ #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 調查：澳洲人對美國信心下跌 對中國不信任
-
-*2026-12-04 14:10*
-
-有調查指，澳洲人對美國這盟友的信心正下跌。 #sbsaudiopodcast #sbscantonese #cantonese

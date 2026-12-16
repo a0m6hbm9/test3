@@ -1,3 +1,11 @@
+### https://youtube.com/shorts/pVk6BMKVKMw?si=iSqRRPclsIciH3-X
+
+*2026-12-16 05:41｜Cofacts 真的假的（社群查核資料）*
+
+https://youtube.com/shorts/pVk6BMKVKMw?si=iSqRRPclsIciH3-X
+
+
+---
 ### https://taonesgyr.com/products/16078276440211872838952145?from=google&utm_conten…
 
 *2026-12-16 05:04｜Cofacts 真的假的（社群查核資料）*

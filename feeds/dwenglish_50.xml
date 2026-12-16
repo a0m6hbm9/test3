@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title><![CDATA[Deutsche Welle English（德國之聲英文）]]></title>
-  <updated>2026-12-16T04:25:00+00:00</updated>
+  <updated>2026-12-16T05:22:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/india-death-toll-in-asansol-coal-mine-blast-at-18-many-still-trapped/live-80235556?maca=en-rss-en-all-1573-rdf</id>
+    <title><![CDATA[India: Death toll in Asansol coal mine blast at 18, many still trapped]]></title>
+    <updated>2026-12-16T05:22:00+00:00</updated>
+    <content type="html"><![CDATA[<p>The remains of 10 miners have been located inside the blast-struck mine in West Bengal. Seven "severely decomposed" bodies were recovered earlier in the morning. DW has the latest.
+</p>]]></content>
+    <link href="https://www.dw.com/en/india-death-toll-in-asansol-coal-mine-blast-at-18-many-still-trapped/live-80235556?maca=en-rss-en-all-1573-rdf"/>
+    <summary><![CDATA[The remains of 10 miners have been located inside the blast-struck mine in West Bengal. Seven "severely decomposed" bodies were recovered earlier in the morning. DW has the latest.]]></summary>
+    <category term="News"/>
+    <published>2026-12-16T05:22:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/cuba-to-grant-presidential-pardon-to-more-than-700-prisoners/a-80235558?maca=en-rss-en-all-1573-rdf</id>
     <title><![CDATA[Cuba to grant presidential pardon to more than 700 prisoners]]></title>
@@ -548,16 +559,5 @@
     <summary><![CDATA[Kaliningrad was long thought of as the most "European" part of Russia. But since Russia's full-scale invasion of Ukraine, it's become increasingly isolated. On social media, residents talk of fear and financial woes.]]></summary>
     <category term="World"/>
     <published>2026-12-10T05:46:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/azerbaijan-opposition-leader-karimli-sentenced-to-17-years-in-prison/a-80036095?maca=en-rss-en-all-1573-rdf</id>
-    <title><![CDATA[Azerbaijan opposition leader Karimli sentenced to 17 years in prison]]></title>
-    <updated>2026-12-09T18:00:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Azerbaijani president Ilham Aliyev's political opponent Karimli has been behind bars for more than a year. Now, a court in Baku sentenced him to 17 years in prison.
-</p>]]></content>
-    <link href="https://www.dw.com/en/azerbaijan-opposition-leader-karimli-sentenced-to-17-years-in-prison/a-80036095?maca=en-rss-en-all-1573-rdf"/>
-    <summary><![CDATA[Azerbaijani president Ilham Aliyev's political opponent Karimli has been behind bars for more than a year. Now, a court in Baku sentenced him to 17 years in prison.]]></summary>
-    <category term="World"/>
-    <published>2026-12-09T18:00:00+00:00</published>
   </entry>
 </feed>

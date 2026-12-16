@@ -1,3 +1,13 @@
+### India: Death toll in Asansol coal mine blast at 18, many still trapped
+
+*2026-12-16 05:22*
+
+The remains of 10 miners have been located inside the blast-struck mine in West Bengal. Seven "severely decomposed" bodies were recovered earlier in the morning. DW has the latest.
+
+標籤：News
+
+
+---
 ### Cuba to grant presidential pardon to more than 700 prisoners
 
 *2026-12-16 04:25*
@@ -483,15 +493,5 @@ State premiers, including the new far-right leader of Saxony-Anhalt, are to meet
 *2026-12-10 05:46*
 
 Kaliningrad was long thought of as the most "European" part of Russia. But since Russia's full-scale invasion of Ukraine, it's become increasingly isolated. On social media, residents talk of fear and financial woes.
-
-標籤：World
-
-
----
-### Azerbaijan opposition leader Karimli sentenced to 17 years in prison
-
-*2026-12-09 18:00*
-
-Azerbaijani president Ilham Aliyev's political opponent Karimli has been behind bars for more than a year. Now, a court in Baku sentenced him to 17 years in prison.
 
 標籤：World

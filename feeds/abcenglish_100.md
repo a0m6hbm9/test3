@@ -1,4 +1,34 @@
-### Alleged bikie boss accused of having phone in custody gets bail
+### Former Victorian police officer jailed for stalking dozens with AirTags
+
+*2026-12-16 05:24｜Jesse Thompson*
+
+Timothy Wilson pleaded guilty to stalking dozens of victims, including by placing tracking devices on their cars.
+
+標籤：Courts
+
+
+---
+### Plan to tackle health workforce shortages 'not worth the paper it's printed on'
+
+*2026-12-16 05:14｜Laura Lavelle*
+
+Queensland Health Minister Tim Nicholls has released a review into health workforce requirements after months of pressure, with the plan attracting criticism for its lack of detail.
+
+標籤：Health Policy、State and Territory Government
+
+
+---
+### Canberra's wealth and prosperity make it a target for cyber attacks
+
+*2026-12-16 05:07｜Annabel Whitehouse*
+
+As a range of recent high-profile organisations have suffered digital assaults, the ACT's chief information security officer says the territory is as well-placed as anyone to resist the cyber attacks.
+
+標籤：Cyber Security、Data Privacy、Cyber Crime
+
+
+---
+### Police say man referred to as 'old mate' is Canberra bikie boss who got bail
 
 *2026-12-16 05:04｜Harry Frost*
 
@@ -42,7 +72,7 @@ Christian Jack Joseph pleads not guilty to killing a 63-year-old man who he alle
 
 *2026-12-16 03:55｜Eva Blandis*
 
-Renowned Pitjantjatjara artist and traditional healer Kunmanara (Betty) Muffler (1944-2026), whose artwork was once featured in Vogue Australia, has died.
+Tributes are flowing for renowned Pitjantjatjara artist and traditional healer Kunmanara (Betty) Muffler (1944-2026), whose artwork was once featured in Vogue Australia.
 
 標籤：Indigenous Peoples、Art
 
@@ -215,33 +245,3 @@ Vietnamese authorities confirm they approved a Trump Tower on Friday, local time
 The fire has destroyed or damaged 25 structures since being started by a suspected lightning strike almost a month ago.
 
 標籤：Bushfires
-
-
----
-### Trump's team argues US 'totally vulnerable to attack' without giant arch
-
-*2026-12-16 00:47｜Annika Burgess*
-
-The US Justice Department asks a federal appeals court to let work begin on the president's proposed arch in Washington DC, arguing the capital is "vulnerable to attack" without it.
-
-標籤：World Politics
-
-
----
-### Shelves empty at some Woolworths but full at local independent grocers
-
-*2026-12-16 00:29｜Andrew Chounding and Rachel Jennings*
-
-Independent grocer advocates are renewing calls for Australia's supermarket duopoly to be dismantled
-
-標籤：Local Food Systems、Cyber Crime、Vegetable Growing、Fruit Growing、Retail Industry
-
-
----
-### Fossil found in Taiwan could be world's oldest saltwater crocodile
-
-*2026-12-16 00:08｜Peter de Kruijff*
-
-A fossilised lower jaw bone, suspected to be from a saltwater crocodile, is estimated to be between 800,000 and 400,000 years old.
-
-標籤：Fossils、Science and Technology、Environment、Reptiles、Evolution、Nature、Animals、Conservation、Science、Palaeontology

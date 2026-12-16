@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title><![CDATA[ABC News English（澳洲廣播公司英文）]]></title>
-  <updated>2026-12-16T05:04:52+00:00</updated>
+  <updated>2026-12-16T05:24:08+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -11,8 +11,53 @@
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
   <entry>
+    <id>https://www.abc.net.au/news/2026-12-16/former-police-officer-stalker-used-apple-airtags-sentence/107507640</id>
+    <title><![CDATA[Former Victorian police officer jailed for stalking dozens with AirTags]]></title>
+    <updated>2026-12-16T05:24:08+00:00</updated>
+    <author>
+      <name>Jesse Thompson</name>
+    </author>
+    <content type="html"><![CDATA[<p>Timothy Wilson pleaded guilty to stalking dozens of victims, including by placing tracking devices on their cars.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-16/former-police-officer-stalker-used-apple-airtags-sentence/107507640"/>
+    <summary><![CDATA[Timothy Wilson pleaded guilty to stalking dozens of victims, including by placing tracking devices on their cars.]]></summary>
+    <category term="Courts"/>
+    <published>2026-12-16T05:24:08+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-16/qld-health-workforce-shortages-plan-nicholls-criticised/107506732</id>
+    <title><![CDATA[Plan to tackle health workforce shortages 'not worth the paper it's printed on']]></title>
+    <updated>2026-12-16T05:14:38+00:00</updated>
+    <author>
+      <name>Laura Lavelle</name>
+    </author>
+    <content type="html"><![CDATA[<p>Queensland Health Minister Tim Nicholls has released a review into health workforce requirements after months of pressure, with the plan attracting criticism for its lack of detail.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-16/qld-health-workforce-shortages-plan-nicholls-criticised/107506732"/>
+    <summary><![CDATA[Queensland Health Minister Tim Nicholls has released a review into health workforce requirements after months of pressure, with the plan attracting criticism for its lack of detail.]]></summary>
+    <category term="Health Policy"/>
+    <category term="State and Territory Government"/>
+    <published>2026-12-16T05:14:38+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-16/canberra-government-security-amid-cyber-crime-spike/107504802</id>
+    <title><![CDATA[Canberra's wealth and prosperity make it a target for cyber attacks]]></title>
+    <updated>2026-12-16T05:07:35+00:00</updated>
+    <author>
+      <name>Annabel Whitehouse</name>
+    </author>
+    <content type="html"><![CDATA[<p>As a range of recent high-profile organisations have suffered digital assaults, the ACT's chief information security officer says the territory is as well-placed as anyone to resist the cyber attacks.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-16/canberra-government-security-amid-cyber-crime-spike/107504802"/>
+    <summary><![CDATA[As a range of recent high-profile organisations have suffered digital assaults, the ACT's chief information security officer says the territory is as well-placed as anyone to resist the cyber attacks.]]></summary>
+    <category term="Cyber Security"/>
+    <category term="Data Privacy"/>
+    <category term="Cyber Crime"/>
+    <published>2026-12-16T05:07:35+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.abc.net.au/news/2026-12-16/alleged-bandidos-boss-bailed-in-act-magistrates-court/107507596</id>
-    <title><![CDATA[Alleged bikie boss accused of having phone in custody gets bail]]></title>
+    <title><![CDATA[Police say man referred to as 'old mate' is Canberra bikie boss who got bail]]></title>
     <updated>2026-12-16T05:04:52+00:00</updated>
     <author>
       <name>Harry Frost</name>
@@ -73,10 +118,10 @@
     <author>
       <name>Eva Blandis</name>
     </author>
-    <content type="html"><![CDATA[<p>Renowned Pitjantjatjara artist and traditional healer Kunmanara (Betty) Muffler (1944-2026), whose artwork was once featured in Vogue Australia, has died.
+    <content type="html"><![CDATA[<p>Tributes are flowing for renowned Pitjantjatjara artist and traditional healer Kunmanara (Betty) Muffler (1944-2026), whose artwork was once featured in Vogue Australia.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-16/apy-lands-artist-kunmanara-betty-muffler-dies/107505472"/>
-    <summary><![CDATA[Renowned Pitjantjatjara artist and traditional healer Kunmanara (Betty) Muffler (1944-2026), whose artwork was once featured in Vogue Australia, has died.]]></summary>
+    <summary><![CDATA[Tributes are flowing for renowned Pitjantjatjara artist and traditional healer Kunmanara (Betty) Muffler (1944-2026), whose artwork was once featured in Vogue Australia.]]></summary>
     <category term="Indigenous Peoples"/>
     <category term="Art"/>
     <published>2026-12-16T03:55:26+00:00</published>
@@ -321,60 +366,5 @@
     <summary><![CDATA[The fire has destroyed or damaged 25 structures since being started by a suspected lightning strike almost a month ago.]]></summary>
     <category term="Bushfires"/>
     <published>2026-12-16T00:48:02+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-16/trump-washington-arch-appeal-security-claims/107501116</id>
-    <title><![CDATA[Trump's team argues US 'totally vulnerable to attack' without giant arch]]></title>
-    <updated>2026-12-16T00:47:02+00:00</updated>
-    <author>
-      <name>Annika Burgess</name>
-    </author>
-    <content type="html"><![CDATA[<p>The US Justice Department asks a federal appeals court to let work begin on the president's proposed arch in Washington DC, arguing the capital is "vulnerable to attack" without it.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-16/trump-washington-arch-appeal-security-claims/107501116"/>
-    <summary><![CDATA[The US Justice Department asks a federal appeals court to let work begin on the president's proposed arch in Washington DC, arguing the capital is "vulnerable to attack" without it.]]></summary>
-    <category term="World Politics"/>
-    <published>2026-12-16T00:47:02+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-16/call-to-break-up-supermarket-duopoly/107503388</id>
-    <title><![CDATA[Shelves empty at some Woolworths but full at local independent grocers]]></title>
-    <updated>2026-12-16T00:29:49+00:00</updated>
-    <author>
-      <name>Andrew Chounding and Rachel Jennings</name>
-    </author>
-    <content type="html"><![CDATA[<p>Independent grocer advocates are renewing calls for Australia's supermarket duopoly to be dismantled
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-16/call-to-break-up-supermarket-duopoly/107503388"/>
-    <summary><![CDATA[Independent grocer advocates are renewing calls for Australia's supermarket duopoly to be dismantled]]></summary>
-    <category term="Local Food Systems"/>
-    <category term="Cyber Crime"/>
-    <category term="Vegetable Growing"/>
-    <category term="Fruit Growing"/>
-    <category term="Retail Industry"/>
-    <published>2026-12-16T00:29:49+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/science/2026-12-16/suspected-saltwater-crocodile-fossil-found-in-taiwan/107497034</id>
-    <title><![CDATA[Fossil found in Taiwan could be world's oldest saltwater crocodile]]></title>
-    <updated>2026-12-16T00:08:56+00:00</updated>
-    <author>
-      <name>Peter de Kruijff</name>
-    </author>
-    <content type="html"><![CDATA[<p>A fossilised lower jaw bone, suspected to be from a saltwater crocodile, is estimated to be between 800,000 and 400,000 years old.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/science/2026-12-16/suspected-saltwater-crocodile-fossil-found-in-taiwan/107497034"/>
-    <summary><![CDATA[A fossilised lower jaw bone, suspected to be from a saltwater crocodile, is estimated to be between 800,000 and 400,000 years old.]]></summary>
-    <category term="Fossils"/>
-    <category term="Science and Technology"/>
-    <category term="Environment"/>
-    <category term="Reptiles"/>
-    <category term="Evolution"/>
-    <category term="Nature"/>
-    <category term="Animals"/>
-    <category term="Conservation"/>
-    <category term="Science"/>
-    <category term="Palaeontology"/>
-    <published>2026-12-16T00:08:56+00:00</published>
   </entry>
 </feed>

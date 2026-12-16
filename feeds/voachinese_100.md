@@ -318,7 +318,7 @@ CECC的报告指出，此次针对雅阳教会的打击行动，是在当局多�
 
 从芯片到稀土，美中为何都不愿贸易摩擦升级？
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261215150524im_/https:/gdb.voanews.com/01520157-f291-47ac-9a10-08df3efe2be5_tv_b1_w250_r1.jpg?w=800&quality=75" alt="从芯片到稀土，美中为何都不愿贸易摩擦升级？"></div>
+<div align="center"><img src="http://web.archive.org/web/20261215150524im_/https://gdb.voanews.com/01520157-f291-47ac-9a10-08df3efe2be5_tv_b1_w250_r1.jpg" alt="从芯片到稀土，美中为何都不愿贸易摩擦升级？"></div>
 
 美国掌握技术出口管制，中国掌握稀土供应。史汀生中心中国问题专家孔明尚在特习迈阿密会晤前接受美国之音采访时说，美中双方对彼此履行贸易承诺的情况都不太满意，但只要能防止摩擦进一步升级，就可以把这次会晤视为一种胜利。
 
@@ -361,6 +361,42 @@ G20承诺兑现率创新低！专家期待特朗普总统在迈阿密“让G20�
 纽约华裔厨师遇害案引发关注 特朗致电习近平协助家属赴美
 
 標籤：每日视频新闻、2026 G20 Miami Summit
+
+
+---
+### G20迈阿密峰会开幕，多个团体抗议习近平的到访
+
+*2026-12-15 00:50｜美国之音*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261215150642im_%2Fhttps%3A%2Fgdb.voanews.com%2F9d0aac44-19b3-4d3f-b5e7-cb0fdc1b927c_w250_r1_s.jpg&q=75" alt="在美国佛罗里达州多拉尔的特朗普国家多拉尔迈阿密高尔夫俱乐部举行的二十国集团(G20)领导人峰会首日，民众示威抗议中国国家主席习近平的到访。(2026年12月14日)"></div><p align="center"><em>在美国佛罗里达州多拉尔的特朗普国家多拉尔迈阿密高尔夫俱乐部举行的二十国集团(G20)领导人峰会首日，民众示威抗议中国国家主席习近平的到访。(2026年12月14日)</em></p>
+
+二十国集团(G20)领导人峰会星期一(12月14日)在迈阿密都会区开幕。包括藏人、法轮功学员以及中国异议人士在内的多个团体在会场附近集会，抗议中国国家主席习近平到访。他们有的高喊结束中国共产党的统治，有的呼吁与会领导人就西藏人权状况和法轮功学员在中国的处境向北京施压。
+
+美国总统唐纳德·特朗普(Donald Trump)在特朗普国家多拉尔高尔夫俱乐部主持为期两天的峰会。示威者聚集在距离会场近两英里(约3公里)的一处指定示威区。路透社拍摄的画面显示，有人举着批评中国共产党的标语，警方在场监看。
+
+现年59岁、居住在纽约市的藏人耶谢·曲丹(Yeshey Choden)对路透社说，各国领导人应把人权置于贸易议题之上。
+
+服务于南弗罗里达带去的地方新闻台WPLG地方10台(WPLG local 10) 拍摄的画面显示，抗议者们高呼：“西藏人权！”
+
+电视画面上还出现了几个身穿“小熊维尼”服饰的年轻华裔男子，他们也在高喊“自由”。“小熊维尼”在中国社交媒体上曾被用来代指习近平。 他们身边的标语牌上用中英文写着“世界需要一个民主中国”。
+
+WPLG地方10台当天的另一个报道拍到了法轮功学员在多拉尔举行抗议。抗议者举着中英文标语，要求“解体中共，停止迫害”法轮功。示威者Wang YoungWPLG说，法轮功学员在中国遭受迫害已有数十年。示威者说，有学员遭监禁和酷刑。他还指称，有学员被强制摘取器官。
+
+中国于1999年取缔法轮功。美国国际宗教自由委员会在2026年年度报告中说，据报道，数名年长的法轮功学员于2025年在狱中死亡。联合国人权专家2021年曾对有关中国境内被拘押人员遭强制摘取器官的指控表示关切，涉及的人员包括法轮功学员。北京否认这些指控。
+
+星期日，习近平抵达迈阿密国际机场后，藏人和维吾尔活动人士在其车队途经路段举行了另一场抗议。“自由西藏学生运动”(Students for a Free Tibet)12月14日在声明中说，支持中国共产党的人尾随并推搡抗议者，还把旗杆当作武器，警方随后介入。
+
+“自由西藏学生运动”执行主任丹增·明列克(Tenzin Myinlek)在一份声明中说，中国的寄宿学校和《民族团结进步促进法》威胁藏人的文化和身份认同。她说：“今天与习近平握手的世界领导人，如果保持沉默，就是抹去我们文化和身份认同的共谋。”
+
+峰会前，由140个藏人权益和社区团体组成的联盟呼吁G20领导人直接向北京提出这些关切。这些团体在12月8日发表的公开信中敦促各国领导人要求中国终止在西藏实行的寄宿学校制度，并反对北京主张有权决定下一任达赖喇嘛的人选。
+
+联合国一个委员会曾呼吁中国废除该委员会所称的强制藏族儿童就读的寄宿学校制度。北京否认强制同化的指控，称寄宿学校让偏远地区的儿童更容易获得教育，是否寄宿由学生和家长自行决定。
+
+另外，12月13日，X平台的多个华人账号贴出了旅美的中国民主党全国委员会成员在主席王军涛的带领下站在迈阿密街头，抗议习近平的到来。其中王军涛手持一面黑色五星旗，表达反对独裁统治、争取民主自由的诉求。
+
+习近平在星期一的峰会开幕会议上批评贸易保护主义，呼吁加强合作以解决贸易失衡。按照日程，特朗普将于星期二与习近平举行私人晚宴。
+
+標籤：美国、人权、G20峰会、每日要闻、2026 G20 Miami Summit
 
 
 ---
@@ -1060,13 +1096,15 @@ AIT指出，美台在开创性太空科技领域携手合作，是从1990年代�
 
 此图片内容敏感，有些人可能会觉得反感或不安。 点击显示
 
+美太平洋司令部：注意到朝鲜发射导弹，不会对美国或盟友“构成迫在眉睫的威胁”
+
+* 复制链接 * Facebook * Twitter * WhatsApp * WhatsApp * Telegram * Line * Line * Email
+
 * 斯洋
 
 2026年12月10日 05:28
 
-* 复制链接 * Facebook * Twitter * WhatsApp * WhatsApp * Telegram * Line * Line * Email
-
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/aca971da-8674-46c8-bbb3-4b20d58fe53f_w250_r1_s.jpg?w=800&ssl=1&quality=75" alt="Image 8: 韩国首尔，一名男子走过一台电视屏幕，屏幕上显示了朝鲜于2026年12月9日发射导弹。"></div><p align="center"><em>Image 8: 韩国首尔，一名男子走过一台电视屏幕，屏幕上显示了朝鲜于2026年12月9日发射导弹。</em></p>
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/aca971da-8674-46c8-bbb3-4b20d58fe53f_w1023_r1_s.jpg?w=800&ssl=1&quality=75" alt="Image 9: 韩国首尔，一名男子走过一台电视屏幕，屏幕上显示了朝鲜于2026年12月9日发射导弹。"></div><p align="center"><em>Image 9: 韩国首尔，一名男子走过一台电视屏幕，屏幕上显示了朝鲜于2026年12月9日发射导弹。</em></p>
 
 韩国首尔，一名男子走过一台电视屏幕，屏幕上显示了朝鲜于2026年12月9日发射导弹。
 
@@ -1240,15 +1278,15 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 ---
 ### 金正恩结束访华，中朝借此向美国传达什么信息？
 
-*2026-12-03 20:51｜吴心欣*
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261205164251im_/https:/gdb.voanews.com/1f5ded46-b0d7-4bcd-98dd-08df3efe2be5_cx0_cy9_cw0_w250_r1_s.jpg?w=800&quality=75" alt="北京的一个报刊亭展示着一份报纸，头版刊登了中国国家主席习近平在人民大会堂会见朝鲜领导人金正恩的照片。(2026年12月2日)"></div><p align="center"><em>北京的一个报刊亭展示着一份报纸，头版刊登了中国国家主席习近平在人民大会堂会见朝鲜领导人金正恩的照片。(2026年12月2日)</em></p>
+*2026-12-03 20:51*
 
 朝鲜领导人金正恩星期四(12月3日)结束对中国的首次国事访问。中国外交部表示金正恩的访华之行“圆满成功”。金正恩此行究竟从中国得到了什么？中朝两国是否借此向美国传达了什么信息？
 
 中国外交部发言人毛宁星期四在例行记者会上表示，金正恩此行取得了“圆满成功”。毛宁说，习近平和金正恩“进行了长时间的深入交流，共同为中朝关系作出了顶层设计和战略指引”。
 
 这是金正恩上台以来第七次访华，也是首次对中国进行国事访问。自1982年金正恩的祖父金日成访华以来，这是朝鲜领导人首次以国宾身份访华。
+
+中国给予金正恩盛大待遇
 
 金正恩12月1日抵达北京时，中国最高领导人习近平用天安门广场上的21响礼炮、仪仗队、红地毯以及列队欢呼的儿童来迎接他。这种盛大的礼遇是中国通常用来欢迎国际大国领导人的。
 
@@ -1260,6 +1298,8 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 康达认为，中国希望借此表达对金正恩本人的尊重，并体现出金正恩以及作为邻国和伙伴的朝鲜在中国眼中的重要性。康达认为，这对金正恩来说意义非同寻常。
 
+金正恩显著提升了国际地位
+
 观察人士普遍认为，这次访华对金正恩来说是一次巨大成功，因为他的国际地位已经得到了显著提升。
 
 华盛顿智库哈德逊研究所(Hudson Institute)中国中心主任余茂春在X上发文指出，北京在一场重大全球峰会前夕给予金正恩隆重接待，“正好给了金正恩梦寐以求的国际地位”。
@@ -1269,6 +1309,8 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 美国印太事务专家康达认为，金正恩把手中的牌打得非常出色；在很多方面，金正恩堪称乌克兰战争的最大受益者，因为他利用这场战争，彻底打破了此前所面临的国际孤立局面。
 
 康达告诉美国之音：“对他而言，最重要的两个邻国中俄几乎是在竞相争取他的青睐，这意义非同小可。这一切的根源在于：普京决定发动对乌克兰的战争，且俄军准备严重不足；结果，普京不得不转而向金正恩低头求援，甚至开出了极其丰厚的条件，以换取军事物资乃至兵力支持，这彻底改变了整个博弈的格局。”
+
+中朝两国对华盛顿传递了什么信息？
 
 余茂春曾在唐纳德·特朗普(Donald Trump)总统的第一任期内担任国务卿迈克·蓬佩奥(Mike Pompeo)的中国政策规划首席顾问。余茂春在X上发帖指出，朝鲜的核威胁与俄罗斯对乌克兰的战争，是美国最关切的两大国际安全问题，而朝鲜在这两者中都扮演着关键角色。
 
@@ -1291,10 +1333,6 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 斯奈德强调，金正恩目前对美国的期望值已经提高了，他已不再仅仅局限于解除制裁或获得某种默许的外交承认，而是更倾向于寻求一种全面的认可，即让美国默认朝鲜作为一个核国家的存在。
 
 对此，中国问题资深顾问康达告诉美国之音，金正恩对于美国采取的是“欲擒故纵”的手段，美国应该报以反“欲擒故纵”的手法，让金正恩清楚了解，美国对于他和朝鲜，并不是他们想象的那么有兴趣，美国不会任他拿捏。
-
-曹恩净是美国之音华盛顿特区总部韩语组主播兼记者。她是韩语组每周电视节目“华盛顿谈话”的第一位主持人。
-
-標籤：印太、美国、中国、朝鲜半岛局势、每日要闻
 
 
 ---
@@ -2442,13 +2480,15 @@ COP31联合国气候峰会结束，未能达成协议
 
 此图片内容敏感，有些人可能会觉得反感或不安。 点击显示
 
+联合国秘书长告诉VOA：如果美中俄能致力于实现无核化议程，那将是一项重大成就
+
+* 复制链接 * Facebook * Twitter * WhatsApp * WhatsApp * Telegram * Line * Line * Email
+
 * 利平 * 美国之音
 
 2026年11月17日 01:06
 
-* 复制链接 * Facebook * Twitter * WhatsApp * WhatsApp * Telegram * Line * Line * Email
-
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/ad8d9261-506b-40d7-c0c1-08df3efe370f_w250_r1_s.png?w=800&ssl=1&quality=75" alt="Image 8: 联合国秘书长安东尼奥·古特雷斯在菲律宾马尼拉出席东盟-联合国峰会，回答美国之音记者的提问。（美国之音记者利平拍摄）"></div><p align="center"><em>Image 8: 联合国秘书长安东尼奥·古特雷斯在菲律宾马尼拉出席东盟-联合国峰会，回答美国之音记者的提问。（美国之音记者利平拍摄）</em></p>
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/ad8d9261-506b-40d7-c0c1-08df3efe370f_w1023_r1_s.png?w=800&ssl=1&quality=1" alt="Image 9: 联合国秘书长安东尼奥·古特雷斯在菲律宾马尼拉出席东盟-联合国峰会，回答美国之音记者的提问。（美国之音记者利平拍摄）"></div><p align="center"><em>Image 9: 联合国秘书长安东尼奥·古特雷斯在菲律宾马尼拉出席东盟-联合国峰会，回答美国之音记者的提问。（美国之音记者利平拍摄）</em></p>
 
 联合国秘书长安东尼奥·古特雷斯在菲律宾马尼拉出席东盟-联合国峰会，回答美国之音记者的提问。（美国之音记者利平拍摄）
 
@@ -2495,8 +2535,6 @@ COP31联合国气候峰会结束，未能达成协议
 美国阐述其做法
 
 库什纳星期一在X平台上写道：“这个过程的重要部分是鼓励各方开始认真思考战争结束后的情况。”他说，俄罗斯和欧洲方面最终需要就影响他们的安全安排进行直接对话。
-
-> Statement on Meeting Between the United States, Ukraine, and European Partners: Ahead of the upcoming trilateral discussions with Russia, representatives of the United States, Ukraine, and European partners met to continue their close coordination on efforts to end the war in Ukraine and establish the conditions for a durable peace, including support for robust security guarantees as part of any settlement. Discussions took place collaboratively between the United States, Ukraine, and European partners, reflecting their shared objectives, ongoing consultations, and commitment to Euro-Atlantic security. Participants emphasized that any future arrangements must respect sovereignty, territorial integrity, independent decision-making, and provide credible security guarantees for Ukraine. The shared objective is to develop a practical and mutually reinforcing security framework that strengthens Ukraine’s long-term security and builds the confidence necessary to reach a negotiated settlement. Alongside a central focus on a lasting peace, the discussion covered how to build upon existing European security institutions and agreements following the conclusion of the war in Ukraine. Participants further recognized that addressing post-war security concerns and reducing the risk of conflict are essential. They discussed how to ensure strong mechanisms for managing risk and avoiding dangerous escalation. The participants reaffirmed their shared commitment to a strong post-war European security architecture and arrangements, and were clear that a strong NATO will remain central to Euro-Atlantic collective defense. The United States, Ukraine, and European partners will continue working in close partnership throughout the negotiating process, with the shared objective of moving toward broader multilateral discussions involving European partners and achieving a comprehensive and lasting peace. > > — Jared Kushner (@jaredkushner) November 10, 2026
 
 星期一在与记者的电话会议上，一名美国高级官员表示，华盛顿已要求莫斯科接受一项以北约共同防御承诺为模型的美国对乌克兰的安全保障。这位官员说，双方私下里对领土问题都有“一点灵活性”，但在了解战后安全状况之前，双方不太可能就边界问题达成共识。
 
@@ -2750,15 +2788,33 @@ G20由19个国家和两个区域组织组成。成员包括：阿根廷、澳大
 
 *2026-10-12 17:51*
 
-华盛顿 —
+下一页
 
-国际货币基金组织(IMF)总裁克里斯塔利娜·格奥尔基耶娃(Kristalina Georgeieva)星期一(10月12日)表示，对人工智能(AI，特朗普政府称超级智能)基础设施的强劲投资将使全球经济增长保持在3%左右，尤其惠及为其提供基础设施等相关硬件的亚洲。
+关闭 上一页 下一页
+
+此图片内容敏感，有些人可能会觉得反感或不安。 点击显示
+
+国际货币基金组织：AI给全球经济带来增长，也给就业市场带来巨大冲击
+
+* 复制链接 * Facebook * Twitter * WhatsApp * WhatsApp * Telegram * Line * Line * Email
+
+* 美国之音
+
+2026年10月13日 01:51
+
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/6c8fc2f4-2b9e-40fc-a75a-e426a36bb790_cx0_cy7_cw0_w1023_r1_s.jpg?w=800&ssl=1&quality=75" alt="Image 9: 2026年10月12日，在泰国曼谷举行的国际货币基金组织和世界银行2026年年会上，国际货币基金组织总裁格奥尔基耶娃，手持一台平板电脑，上面显示着“IMF关于参与公民社会的指导说明”。"></div><p align="center"><em>Image 9: 2026年10月12日，在泰国曼谷举行的国际货币基金组织和世界银行2026年年会上，国际货币基金组织总裁格奥尔基耶娃，手持一台平板电脑，上面显示着“IMF关于参与公民社会的指导说明”。</em></p>
+
+2026年10月12日，在泰国曼谷举行的国际货币基金组织和世界银行2026年年会上，国际货币基金组织总裁格奥尔基耶娃，手持一台平板电脑，上面显示着“IMF关于参与公民社会的指导说明”。
+
+华盛顿 — 国际货币基金组织(IMF)总裁克里斯塔利娜·格奥尔基耶娃(Kristalina Georgeieva)星期一(10月12日)表示，对人工智能(AI，特朗普政府称超级智能)基础设施的强劲投资将使全球经济增长保持在3%左右，尤其惠及为其提供基础设施等相关硬件的亚洲。
 
 但她同时表示，这也预示着一场“缓慢的海啸”(Slow-moving Tsunami)，可能会对劳动力市场、税收和教育造成巨大冲击。其中，年轻毕业生首当其冲，成为被淘汰的对象。
 
 促进经济增长
 
 格奥尔基耶娃表示，人工智能投资热潮已经带来了“需求冲击和投资冲击”，这可能使发达亚洲经济体的经济增长提高0.5到1个百分点，而新兴亚洲经济体的经济增长提高0.2到0.8个百分点。
+
+> 国际货币基金组织总裁克里斯塔利娜·格奥尔基耶娃10月12日在曼谷举行的国际货币基金组织与世界银行年会上表示，人工智能基础设施投资热潮支撑全球经济维持约3%的增长，尤其惠及提供相关硬件的亚洲经济体。但她警告，全球约40%的工作岗位可能受到影响。 https://t.co/wxvi3WEtfv > > — 美国之音中文网 (@VOAChinese) October 12, 2026
 
 “正是这种加速增长的趋势，使得世界经济在能源供应冲击的拖累下，仍能保持3%左右的增长。”她说。国际货币基金组织(IMF)7月份预测2026年全球经济增长率为3%。该组织将于星期二发布更新后的展望报告。
 
@@ -2791,6 +2847,8 @@ G20由19个国家和两个区域组织组成。成员包括：阿根廷、澳大
 世界银行行长阿贾伊·班加(Ajay Banga)一直将就业问题作为其任期内的核心议题。他告诉记者，他并不认为人工智能会摧毁入门级工作，而且大部分的冲击将发生在那些正在构建大型人工智能模型的发达经济体中。
 
 “在新兴市场，我们不搞大型语言模型。”他还说，世界银行专注于利用“小型人工智能”，这种人工智能不需要庞大的计算能力就能为农民、诊所和教师带来生产力提升。
+
+关闭
 
 
 ---
@@ -3612,8 +3670,6 @@ VOA： 议员先生，谢谢您。我们今天的访谈到这边就结束了。�
 
 美国国务卿马尔科·卢比奥(Marco Rubio)12月9日在国务院年终记者会上说，美国已与中国就超级智能问题进行了初步讨论，双方既有共同关切，也存在分歧。他预计，多国领导人将在即将举行的二十国集团峰会上提出超级智能议题，但未必会提出具体的解决方案。
 
-> 美国国务卿卢比奥12月9日在国务院举行的年终记者会上表示，美国已与中国就超级智能(SI)问题进行了初步讨论，双方既有共同关切，也存在分歧。他预计，多国领导人将在即将举行的二十国集团(G20)峰会上提出超级智能议题，但未必会提出具体的解决方案。 https://t.co/GC5mgEPcRV > > — 美国之音中文网 (@VOAChinese) December 10, 2026
-
 卢比奥对媒体说：“我认为讨论将会继续进行。但我不能告诉你，我们即将与中国取得某种有实质意义的成果，或就超级智能的具体问题达成协议。顺便说一句，这并不仅限于中国。我认为会有多国领导人在二十国集团峰会上提出超级智能的问题，但不一定会有具体的解决方案，因为我认为，部分原因在于，我们首先需要就究竟要解决什么问题达成共识，并对此展开讨论。”
 
 缺乏根本信任，共商AI监管难有进展
@@ -3627,8 +3683,6 @@ Anthropic首席执行官达里奥·阿莫迪(Dario Amodei)最近表示，只有�
 在美中谈判桌上，两国的科技竞争除了超级智能的发展和监管，芯片管控也是重中之重。
 
 卢比奥国务卿在12月9日的年终记者会上强调，美国必须保持在超级智能领域的全球领先地位，出口管制法律必须得到切实执行和遵守。
-
-> 【卢比奥：希望英伟达芯片外流中国一事得到全面而彻底的调查】 “如果我们以任何方式将技术转让给一个试图超越我们的国家，并允许他们在此基础上进一步发展，那将是愚蠢的，也不符合美国的国家利益，”美国国务卿卢比奥12月9日在年终记者会上回答有关英伟达超级智能芯片外流中国的提问时强调，美国必须保持在超级智能领域的全球领先地位，出口管制法律必须得到切实执行和遵守。卢比奥表示，希望对此事的调查时全面而彻底的，找出问题所在并加以修正，确保此类事件不再重演。 在记者会上，多名记者就英伟达及其CEO黄仁勋的相关问题向卢比奥提问，但卢比奥均未就具体问题作出回应。他强调，执法部门和国会都在对此事进行调查，他不希望在调查结果出炉前预先作出判断。 > > — 美国之音中文网 (@VOAChinese) December 9, 2026
 
 “如果我们以任何方式将技术转让给一个试图超越我们的国家，并允许他们在此基础上进一步发展，那将是愚蠢的，也不符合美国的国家利益。”卢比奥说。
 
