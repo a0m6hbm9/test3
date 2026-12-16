@@ -96,6 +96,44 @@ Déclaration conjointe de Downing Street et du Palais de l’Élysée.
 
 
 ---
+### 【易誤解】川普與習近平在G20期間談台灣？點名賴清德？混淆中方轉述與川普的公開發言
+
+*2026-12-16*
+
+三立新聞網標題稱川普在川習會「點名賴清德」。但這段說法來自新華社會後轉述，通稿只寫「台灣地區領導人」，未寫出賴清德姓名。不能據此說川普親口點名。
+
+原始新聞標題： 查證解釋： 資料來源： 新華社 - 美國白宮 - G20（白宮網站刊載） - 台灣外交部 -
+
+（1）新華社轉述川普談到「台灣地區領導人」，未寫出賴清德姓名。雖可理解所指對象為賴清德，但不能據此說川普親口點名。 （2）白宮發布的 G20 峰會成果總結與網站刊載的 G20《多拉爾宣言》，都未提及新華社轉述的這段對台談話。
+
+網傳報導標題稱川普在 G20 峰會「重申對台政策」、「點名賴清德」等說法。但相關內容僅來自新華社會後轉述，通稿使用的是「台灣地區領導人」，並未寫出賴清德姓名；這既無法證實川普曾親口點名，也不能將中方轉述直接等同於川普本人的發言，網傳新聞標題與社群簡述易造成誤解。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhoG9SfeZvgT2AovHhdk3PUwgSK9HOf_I21llxVUhG4EsiYH1NDslFStL56xiSmKu_co2fci9hvBzisOIfZt9W64xDuURLAiFO_4FoMuLxbrmw5LsTGDK9nLGj1NufFBDCtcWnxbsOiedIOwh28ERDUVSQmGkabsexDD_UmGIwLmxeuhksL2XC3CnhOEJE%2Fs1600%2Fsocial-cover-1797433082023.png&q=75"></div>
+
+川習四會談台灣！川普重申對台政策 點名賴清德：不支持他想法
+
+美國當地時間 2026 年 12 月 15 日晚間，川普與習近平在邁阿密 G20 峰會期間共進晚宴。稱，習近平闡述中方對台灣議題的立場，並轉述川普表示美方對台政策不變，「不支持台灣地區領導人的想法和舉動」。。 新華社使用的是「台灣地區領導人」這個稱呼，除了沒有寫出「賴清德」，也未交代所指的具體想法或舉動。把這個稱呼理解為指現任總統賴清德，是對通稿所指對象的辨識；。 截至台灣時間 12 月 16 日，實際查核比對白宮網站上的兩份公開文件：整理峰會成果、貿易協議與川普閉幕記者會的部分發言；則是多邊峰會的成果文件。。因此，這些公開文件無法證實新華社轉述的這段對台談話，更不能支持「川普親口點名賴清德」的說法。指中方說法扭曲外界對美國對台政策的認知，並稱台美保持緊密聯繫。 據，白宮副新聞秘書安娜・凱利（Anna Kelly）在會前向媒體表示，。這是美方對晚宴的會前預期，並非美中雙方承諾不會各自發布聲明。晚宴後，中方發布了會談通稿；則指出，。 這篇查核針對網傳報導標題的「點名」用語。新華社會後通稿轉述川普說法時，只寫「台灣地區領導人」，並未寫出賴清德姓名，不能據此說川普親口點名；此外，這些說法僅來自新華社，白宮發布的 G20 峰會成果總結與網站刊載的 G20《多拉爾宣言》都未提及這段對台談話，也不能直接視為川普本人的說法。報導標題將通稿指涉的對象寫成川普直接點名，容易讓讀者混淆中方轉述與川普的公開發言，網傳報導標題與社群簡述易造成誤解。
+
+這份通稿並非晚宴逐字紀錄，既無法證實川普曾親口點名賴清德，也不能將中方轉述直接等同於川普本人的發言
+
+網傳報導用「點名賴清德」當標題，則容易讓人以為川普在會中直接說出他的姓名，或已公開說過這番話
+
+白宮成果總結與 G20 宣言都未提及這段談話
+
+兩份文件都未提到台灣或賴清德，也都不是川習晚宴的談話紀錄
+
+這是一場小型雙邊晚宴，白宮不預期會有任何對外宣布
+
+澳洲廣播公司（ABC）12 月 16 日報導
+
+截至該報導刊出時，白宮未就晚宴發布正式聲明
+
+President Trump’s Blockbuster G20 Summit Delivers Historic Trade and Security Wins for America
+
+有關中國官媒於12月16日報導稱川普表示美方對台立場不變，不支持台灣領導人的想法和舉動事，外交部回應如下：
+
+
+---
 ### 【錯誤】網傳聖誕節、平安夜是八國聯軍攻入北京後所訂？資深謠言！混淆火燒圓明園與八國聯軍之役
 
 *2026-12-16*
@@ -2023,41 +2061,3 @@ Nvidia’s Jensen Huang says China ‘will win’ AI race with US
 （二）炸物會刺激讓痰變多 醫：愛克痰用來讓痰變稀、不是變少
 
 愛克痰是讓痰「變稀」，而不是讓痰「變少」
-
-
----
-### 【詐騙】收到Apple商店提醒禮品卡逾期自動扣款？釣魚簡訊！假訂單誘騙加不明LINE帳號
-
-*2026-11-17*
-
-詐騙簡訊版本：會收到類似的簡訊：或這個版本： 查證解釋：資料來源：Apple 台灣 - Apple 支援 - 警政署警察廣播電臺 - 延伸閱讀：
-
-收到 Apple 禮品卡未付款通知，別照簡訊指示加 LINE。請自行到 Apple 官網查單，並從銀行 App 確認是否真的扣款。
-
-近期有不肖人士冒用「Apple 商店」名義發送假簡訊，佯稱收件人有 13 萬元或 52 萬元的禮品卡未付款訂單，威脅逾期將自動扣款，藉此誘導加入「假 LINE 客服」。這是典型的釣魚詐騙手法，藉高額扣款製造恐慌以騙取個資或金融資訊，民眾收到類似訊息務必當心。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjsVZL-oCnLmUVz3znukcFwj-icp1Fy-mPPJ3mLZruHBx4favYm1sggiwhrbLu4MYBSAD5RlygZwnmT7q2HQ7BWSQLPEHmBBpxXfD7S0ftzszHcCOCrKt_REzfhPF6vVMvr4AJIzSNcfybHJTN-DsVr2TVNuTI2brbwr29-EmETm4pF7NuYPZexMW8JRhI%2Fs1600%2Fsocial-cover-1794874197179.png&q=75"></div>
-
-收到 Apple 禮品卡未付款簡訊，逾期會自動扣款嗎？
-
-【Apple 商店提醒】 感謝你在 Apple Store 購物。我們已收到你的致贈訂單，但目前尚未收到你的款項。我們將在確認收到全額款項後，立即開始處理你的訂單。您的 Apple 禮品卡，(透過電子郵件寄送)，致贈（面額 NT$ 65,000，数量2，應付总额NT$130,000)尚未付款。請於 2026/11/16 23:59 前完成結帳，逾期將依綁定簽帳金融卡自動扣款並寄出 Apple 禮品卡。如有疑問或不欲贈送，請於期限前聯絡 Apple 官方LINE 線上客服：[連結已移除]Apple官方LINE客服 ID：[帳號已遮蔽]
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhCC1_B59odrxf1i3puFWJg8XaLtk689UY9we3S-6asQtC4UHfJPn30yLYAiARWWfCHBoU94RDuysfZoz14ubnxC8v8DuiITBiO_FaBsFLyvM2F9lW806-oSocTuwEDOsqrSzm3Dd4ylK8PVS7TfpiinCbeubQtbNMl4Fs8HlFsdpMGu9AkRn2DMA-QwkQ%2Fs1600%2FmessageImage_1794810878737-side-stamped.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhgnjlAB3B1VQQ7PWr7PQF2M8qO1DjE67qIZwr4xmxsVpCslZiFkHZX-55e1hjODJ5nkDvzAVxRU2gYT9q5U8-Hk0eNOea0XJei__hf9gKAniKivdo77CvxZVaneUpjn76-fQM6q9aMEZETwC6vVX9i2KemUZ2IePPNdzHmTpmI-MEHRtifHuzDycas3eE%2Fs1600%2FmessageImage_1794819885788-down-stamped.png&q=75"></div>
-
-先說結論，。根據民眾回報給 MyGoPen 的案例中，有 13 萬元版本的 65,000 元的禮品卡，聲稱逾期就扣款，但不同版本留的 LINE 短網址與帳號並不相同。另外的版本是稱「預購申請通知」，把數量提高到 8 張、總額 52 萬元的禮品卡，聲稱訂單 24 小時內生效，金融卡餘額不足還會併入電信帳單代收。其中混用了繁體和簡體字，例如「数量」「总额」，若也同時出現說會高額扣款、限時處理，又要求加入不明 LINE 帳號，就要提高警覺，先從 Apple 官網查證。這些訊息用「逾期會自動扣款」催促收件人，誘導民眾加入簡訊指定的不明 LINE 帳號，讓人以為必須透過對方才能取消訂單。；請自行開啟 Apple 官網的「訂單狀態」，或致電 Apple Store 客服 0800-020-021 查證。 也檢查一下，這些訊息雖然列出金額和付款期限，。確實列有最高面額 65,000 元的 Apple Store 禮品卡，也提供電子郵件寄送方式。商品名稱、面額和寄送方式看起來合理，不代表這筆訂單真的存在。Apple 台灣官網列出的方式，是自行開啟「訂單狀態」來查詢或變更網路商店訂單，或撥打 Apple Store 客服 0800-020-021。沒有 Apple 帳號也可以用訂單編號及相關資料查詢。如果只收到陌生訊息，不要用裡面的連結登入或聯絡客服。先不要點連結、回覆或加 LINE，也不用依訊息指示付款或取消。自行打開 Apple 官網查訂單，再用銀行 App 核對有無實際扣款。不要交付卡號、簡訊驗證碼或禮品卡序號。如果已提供金融資料，或銀行 App 顯示不明扣款，請立刻透過銀行官方 App 或卡片背面的電話聯絡發卡銀行，請銀行協助處理；保留訊息及交易截圖，並撥打 165 反詐騙諮詢專線。
-
-Apple Store 客服不會要求你加入 LINE 帳號來查詢、變更或取消訂單
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgwZG_yVHU-iiGYhK4c76TAwbJi9Js7UM-KexBxGAiuXp2g8DOfGV5KEEeKibmj_m33hzPicCI_CIT4UbeV6fSu7RiiqzkMcOpubBbaWkb6JkainwskW5WRnt6zga9l_U1Ps01hAOHKXmHMIWgc53g5LBEiB7-d_9jf6u_0W9_bDqK2oWpckheG0uMmSwo%2Fs1600%2FmessageImage_1794810625474-stamped.png&q=75"></div>
-
-卻沒有提供可供核對的 Apple 訂單編號
-
-辨識及防範社交工程詐騙，包括網路釣魚訊息、假的支援電話和其他詐騙
-
-第三季詐騙高風險業者 刑事局：籲民眾慎防假客服
-
-【詐騙】收到Email自動續訂、定期購的電商平台通知？假客服騙加LINE！別急著取消扣款
-
-【詐騙】收到綠界科技、藍新金流的LINE扣款通知？點連結幫退款？當心假網站與假客服

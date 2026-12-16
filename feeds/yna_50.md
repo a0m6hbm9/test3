@@ -1,3 +1,47 @@
+### 2026年12月17日韩国历史上的今天
+
+*2026-12-17｜尹洪京*
+
+1949年 韩国国会批准《韩日通商协定》。1962年 韩国举行第五次修宪案公投。该法案以78.8%的赞成票获得通过，其重点内容是实施总统制和国会一院制。1963年 第三共和国成立，...
+
+1949年 韩国国会批准《韩日通商协定》。
+
+1962年 韩国举行第五次修宪案公投。该法案以78.8%的赞成票获得通过，其重点内容是实施总统制和国会一院制。
+
+1963年 第三共和国成立，朴正熙就任韩国第5届总统。
+
+1974年 韩国最高法院驳回杀害总统朴正熙夫人陆英修的罪犯文世光提出的上诉，维持二审判决，判处其死刑。
+
+1977年 庆尚道大邱至马山高速公路开通，总长84.2公里。
+
+1998年 现代集团荣誉会长郑周永结束为期三天的访朝日程，通过韩朝边境板门店返回。
+
+1998年 韩国首位女性律师、女性运动家李兑荣（1914—1998）去世。
+
+2002年 韩朝举行红十字会工作会谈，就组建“金刚山会面所建设促进团”、进行第6次韩朝离散家属团聚活动等事宜达成协议。
+
+2003年 韩国政府敲定向伊拉克额外派遣3000名官兵的派兵案。
+
+2004年 韩国与欧洲自由贸易联盟（EFTA）4个成员国举行贸易部长会谈，并宣布正式启动韩欧自由贸易协定（FTA）谈判。
+
+2004年 韩国总统卢武铉在日本九州鹿儿岛县会见日本首相小泉纯一郎。
+
+2009年 韩国总统李明博在青瓦台同中国国家副主席习近平举行早餐会，双方就加强两国合作和解决朝核问题交换意见。
+
+2011年 朝鲜国防委员长金正日去世，享年69岁。
+
+2015年 韩中签订有关建立韩中海警间热线的谅解备忘录。根据备忘录，两国海警热线即日起保持24小时畅通。
+
+2018年 韩国在《联合国气候变化框架公约》第二十四次缔约方大会（COP24）上首次当选绿色气候基金（GCF）理事国。
+
+2019年 驻韩美军基地内官兵宵禁正式解除。由于官兵性犯罪、饮酒事故等频发，驻韩美军从2011年12月起实施禁止官兵在凌晨1—5时外出的措施。
+
+2020年 韩国水原地方法院刑庭对“华城连环杀人案”第8起案件进行重审，判决因该案蒙冤入狱20年的尹成汝无罪。华城连环杀人案的第8起案件发生于1988年9月16日，一名13岁女初中生在京畿道华城市台安邑遭奸杀。警方于次年抓获尹成汝，认定其为凶手，法院对其判处无期徒刑。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F16%2FMYH20261216010900038_P1.jpg&q=75" alt="韩美防长在美举行会谈 强调推动同盟现代化"></div><p align="center"><em>韩美防长在美举行会谈 强调推动同盟现代化</em></p>
+
+
+---
 ### 详讯：朝鲜向西部海域发射近程弹道导弹
 
 *2026-12-16 19:02｜张黎莉*
@@ -10,7 +54,7 @@
 
 当天稍早前传出韩国总统李在明将同美国总统特朗普举行会谈的消息，因此朝鲜此次射弹引人关注。李在明将于当地时间18日在美国佛罗里达州海湖庄园同特朗普举行会谈，双方将就维护韩半岛和平与稳定的合作方案及安全事务等问题交换意见。此外，特朗普还借二十国集团（G20）领导人峰会同中国国家主席习近平举行了会谈，并商讨韩半岛问题。在此背景下，朝鲜射弹或旨在刷存在感，同时释放抗议和警告的信号。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F04%2FPYH2026110409050001300_P4.jpg&q=75" alt="资料图片：11月4日，在首尔站，旅客们收看朝鲜发射不明飞行器相关新闻报道。图片与新闻内容无关。 韩联社"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/11/04/PYH2026110409050001300_P4.jpg?w=800&ssl=1&quality=75" alt="资料图片：11月4日，在首尔站，旅客们收看朝鲜发射不明飞行器相关新闻报道。图片与新闻内容无关。 韩联社"></div>
 
 资料图片：11月4日，在首尔站，旅客们收看朝鲜发射不明飞行器相关新闻报道。图片与新闻内容无关。 韩联社
 
@@ -26,13 +70,13 @@ zhanglili456@yna.co.kr
 
 韩联社首尔12月16日电 韩国演员朴宝剑连续两年被评选为“2026年度最闪耀艺人”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F04%2F23%2FPYH2026042308030001300_P4.jpg&q=75" alt="资料图片：朴宝剑 韩联社"></div><p align="center"><em>资料图片：朴宝剑 韩联社</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/04/23/PYH2026042308030001300_P4.jpg?w=800&ssl=1&quality=75" alt="资料图片：朴宝剑 韩联社"></div><p align="center"><em>资料图片：朴宝剑 韩联社</em></p>
 
 韩国盖洛普自11月12日至12月2日，面向除济州外的全国1753名13周岁以上民众进行了关于“今年表现最活跃艺人”的问卷调查，并于16日公布调查结果。结果显示，选择朴宝剑的受访者最多，占11.6%。朴宝剑去年凭借奈飞（Netflix）剧集《苦尽柑来遇见你》获评第一，今年虽未推出新的影视作品，但仍成功守住榜首位置，连续两年成为最闪耀艺人。
 
 仅次于朴宝剑位居第二的是演员金智媛，她在SBS电视剧《Doctor X：白色黑手党时代》中表现活跃，金裕贞、边佑锡和IU分列第三至第五位。此外，苏志燮、申敏儿、朴志训、高胤祯和朱智勋也榜上有名，进入前十。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F04%2FPYH2026110410730001300_P4.jpg&q=75" alt="资料图片：金智媛 韩联社"></div><p align="center"><em>资料图片：金智媛 韩联社</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/11/04/PYH2026110410730001300_P4.jpg?w=800&ssl=1&quality=75" alt="资料图片：金智媛 韩联社"></div><p align="center"><em>资料图片：金智媛 韩联社</em></p>
 
 zhanglili456@yna.co.kr
 
@@ -54,7 +98,7 @@ zhanglili456@yna.co.kr
 
 本月10日，朝鲜从平壤一带向东部海域发射多枚短程弹道导弹，飞行距离超过900公里。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F04%2FPYH2026110409050001300_P4.jpg&q=75" alt="资料图片：11月4日，在首尔站，旅客们收看朝鲜发射不明飞行器相关新闻报道。 韩联社"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/11/04/PYH2026110409050001300_P4.jpg?w=800&ssl=1&quality=75" alt="资料图片：11月4日，在首尔站，旅客们收看朝鲜发射不明飞行器相关新闻报道。 韩联社"></div>
 
 资料图片：11月4日，在首尔站，旅客们收看朝鲜发射不明飞行器相关新闻报道。 韩联社
 
@@ -90,7 +134,7 @@ zhanglili456@yna.co.kr
 
 韩国政府正在研讨到2040年全面关闭燃煤电厂，但将仁川灵兴火电站5、6号机组等最多9台机组指定为安全保障能源，继续保留运行的方案。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F16%2FACK20261216003200881_01_i_P4.jpg&q=75" alt="当地时间12月15日，在美国迈阿密，韩国总统李在明（右三）同中国国家主席习近平（左三）举行会晤。 韩联社/联合采访团（图片严禁转载复制）"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/16/ACK20261216003200881_01_i_P4.jpg?w=800&ssl=1&quality=75" alt="当地时间12月15日，在美国迈阿密，韩国总统李在明（右三）同中国国家主席习近平（左三）举行会晤。 韩联社/联合采访团（图片严禁转载复制）"></div>
 
 当地时间12月15日，在美国迈阿密，韩国总统李在明（右三）同中国国家主席习近平（左三）举行会晤。 韩联社/联合采访团（图片严禁转载复制）
 
@@ -102,7 +146,7 @@ zhanglili456@yna.co.kr
 
 *2026-12-16 16:56｜边龙珠*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F04%2FPYH2026110409060001300_P4.jpg&q=75" alt="资料图片：11月4日，在首尔火车站候车室，市民收看有关朝鲜发射导弹的新闻报道。 韩联社"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/11/04/PYH2026110409060001300_P4.jpg?w=800&ssl=1&quality=75" alt="资料图片：11月4日，在首尔火车站候车室，市民收看有关朝鲜发射导弹的新闻报道。 韩联社"></div>
 
 资料图片：11月4日，在首尔火车站候车室，市民收看有关朝鲜发射导弹的新闻报道。 韩联社
 
@@ -122,7 +166,7 @@ zhanglili456@yna.co.kr
 
 忠清南道教育厅16日表示，得益于这笔捐款，其所属的教育爱心奖学基金会计划将明年从幼儿园到高中各学段的受助学生人数从今年的334人增至433人，增幅达29.6%。教育厅方面已致信智旻表示感谢。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F16%2FACK20261216003100881_02_i_P4.jpg&q=75" alt="BTS智旻 BIGHIT MUSIC、奈飞供图（图片严禁转载复制）"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/16/ACK20261216003100881_02_i_P4.jpg?w=800&ssl=1&quality=75" alt="BTS智旻 BIGHIT MUSIC、奈飞供图（图片严禁转载复制）"></div>
 
 BTS智旻 BIGHIT MUSIC、奈飞供图（图片严禁转载复制）
 
@@ -140,21 +184,21 @@ lizhengyun@yna.co.kr
 
 韩联社首尔12月16日电 韩国国家遗产厅宫陵遗址本部16日表示，截至前一天，今年以来参观景福宫、德寿宫、昌德宫、昌庆宫四大宫殿，以及宗庙和朝鲜王陵的游客累计超过2000万人次。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F16%2FPYH2026121610850001300_P4.jpg&q=75" alt="12月16日，游客游览景福宫。 韩联社"></div><p align="center"><em>12月16日，游客游览景福宫。 韩联社</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121610850001300_P4.jpg?w=800&ssl=1&quality=75" alt="12月16日，游客游览景福宫。 韩联社"></div><p align="center"><em>12月16日，游客游览景福宫。 韩联社</em></p>
 
 这是古宫和王陵遗址开放以来，年度访客规模首次超过2000万。去年该规模为1781万人次，鉴于即将到来的寒假和圣诞季，访客人数有望继续增加，年度参观人数将进一步刷新纪录。国家遗产厅当天在景福宫举行纪念活动，向游客们赠送了融入韩国传统文化元素的笔、徽章、钥匙扣等礼品。
 
 随着韩国古宫持续受到游客追捧，关于合理调整门票价格的讨论有望提上日程。古宫和王陵的年度访客2023年、2024年和2025年分别为1437.79万人次、1578.01万人次和1781.48万人次，连年创新高，但门票价格已连续20多年原地踏步。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F16%2FPYH2026121610700001300_P4.jpg&q=75" alt="12月16日，在景福宫，国家遗产厅举行活动，纪念今年访问古宫和王陵的游客突破2000万人次。图为国家遗产厅厅长许民（左二）与游客合影留念。 韩联社"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121610700001300_P4.jpg?w=800&ssl=1&quality=75" alt="12月16日，在景福宫，国家遗产厅举行活动，纪念今年访问古宫和王陵的游客突破2000万人次。图为国家遗产厅厅长许民（左二）与游客合影留念。 韩联社"></div>
 
 12月16日，在景福宫，国家遗产厅举行活动，纪念今年访问古宫和王陵的游客突破2000万人次。图为国家遗产厅厅长许民（左二）与游客合影留念。 韩联社
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F16%2FPYH2026121610710001300_P4.jpg&q=75" alt="12月16日，在景福宫，国家遗产厅举行活动，纪念今年访问古宫和王陵的游客突破2000万人次。图为国家遗产厅厅长许民与游客合影留念。 韩联社"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121610710001300_P4.jpg?w=800&ssl=1&quality=75" alt="12月16日，在景福宫，国家遗产厅举行活动，纪念今年访问古宫和王陵的游客突破2000万人次。图为国家遗产厅厅长许民与游客合影留念。 韩联社"></div>
 
 12月16日，在景福宫，国家遗产厅举行活动，纪念今年访问古宫和王陵的游客突破2000万人次。图为国家遗产厅厅长许民与游客合影留念。 韩联社
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F16%2FPYH2026121610690001300_P4.jpg&q=75" alt="12月16日，在景福宫，国家遗产厅举行活动，纪念今年访问古宫和王陵的游客突破2000万人次。图为国家遗产厅厅长许民（右）向游客赠送纪念品。 韩联社"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121610690001300_P4.jpg?w=800&ssl=1&quality=75" alt="12月16日，在景福宫，国家遗产厅举行活动，纪念今年访问古宫和王陵的游客突破2000万人次。图为国家遗产厅厅长许民（右）向游客赠送纪念品。 韩联社"></div>
 
 12月16日，在景福宫，国家遗产厅举行活动，纪念今年访问古宫和王陵的游客突破2000万人次。图为国家遗产厅厅长许民（右）向游客赠送纪念品。 韩联社
 
@@ -174,7 +218,7 @@ zhanglili456@yna.co.kr
 
 国会未能在原定期限15日之前通过上述三人的听证报告。根据韩国《人事听证会法》，总统可要求国会在10天内再次提交报告。若国会逾期仍未提交，总统可直接任命相关人选。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2026%2F12%2F16%2F33%2FPCM20261216000033990_P4.jpg&q=75" alt="左起依次是康锦实、任雄淳和洪翼杓。 韩联社"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/cms/2026/12/16/33/PCM20261216000033990_P4.jpg?w=800&ssl=1&quality=75" alt="左起依次是康锦实、任雄淳和洪翼杓。 韩联社"></div>
 
 左起依次是康锦实、任雄淳和洪翼杓。 韩联社
 
@@ -194,7 +238,7 @@ lizhengyun@yna.co.kr
 
 韩联社首尔12月16日电 据经纪公司YG娱乐16日消息，男团BIGBANG于13日至15日在日本东京巨蛋举办演唱会，共吸引16.5万人次捧场。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F16%2FACK20261216002200881_03_i_P4.jpg&q=75" alt="BIGBANG东京巨蛋演出现场 YG娱乐供图（图片严禁转载复制）"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/16/ACK20261216002200881_03_i_P4.jpg?w=800&ssl=1&quality=75" alt="BIGBANG东京巨蛋演出现场 YG娱乐供图（图片严禁转载复制）"></div>
 
 BIGBANG东京巨蛋演出现场 YG娱乐供图（图片严禁转载复制）
 
@@ -204,7 +248,7 @@ BIGBANG表示，“我们9年前许下一定会再来的承诺，而现在终于
 
 BIGBANG将通过此轮世巡在全球20座城市共举办41场演唱会。他们还将于本月26日至27日在瑞穗PayPay福冈巨蛋举行演唱会，为日本四大巨蛋演出画上句号。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F16%2FACK20261216002200881_02_i_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/16/ACK20261216002200881_02_i_P4.jpg?w=800&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F16%2FMYH20261216010900038_P1.jpg&q=75" alt="韩美防长在美举行会谈 强调推动同盟现代化"></div><p align="center"><em>韩美防长在美举行会谈 强调推动同盟现代化</em></p>
 
@@ -216,7 +260,7 @@ BIGBANG将通过此轮世巡在全球20座城市共举办41场演唱会。他们
 
 韩联社首尔12月16日电 韩国政府正在研讨到2040年全面关闭燃煤电厂，但将仁川灵兴火电站5、6号机组等最多9台机组指定为安全保障能源，继续保留运行的方案。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F16%2FACK20261216002100881_06_i_P4.jpg&q=75" alt="资料图片：仁川西区的西仁川综合火电站 韩联社"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/16/ACK20261216002100881_06_i_P4.jpg?w=800&ssl=1&quality=75" alt="资料图片：仁川西区的西仁川综合火电站 韩联社"></div>
 
 资料图片：仁川西区的西仁川综合火电站 韩联社
 
@@ -226,7 +270,7 @@ BIGBANG将通过此轮世巡在全球20座城市共举办41场演唱会。他们
 
 此外，对于配合“脱煤”政策推进的五家国有发电企业整合工作，政府计划于明年上半年确定整合后新公司的总部选址。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F16%2FACK20261216002100881_04_i_P4.jpg&q=75" alt="资料图片：2025年12月31日停运的忠清南道泰安火电站1号机组（最靠右） 韩联社/韩国西部发电供图（图片严禁转载复制）"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/16/ACK20261216002100881_04_i_P4.jpg?w=800&ssl=1&quality=75" alt="资料图片：2025年12月31日停运的忠清南道泰安火电站1号机组（最靠右） 韩联社/韩国西部发电供图（图片严禁转载复制）"></div>
 
 资料图片：2025年12月31日停运的忠清南道泰安火电站1号机组（最靠右） 韩联社/韩国西部发电供图（图片严禁转载复制）
 
@@ -280,7 +324,7 @@ KOSPI收盘报5039.69点，较前一交易日上升29.65点。
 
 韩联社迈阿密12月16日电 韩国国家安保室长魏圣洛15日在美国迈阿密举行记者会宣布，韩国总统李在明将于18日（韩国时间19日上午）在美国佛罗里达州海湖庄园同美国总统特朗普举行会谈。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F09%2F23%2FPYH2026092310060088100_P4.jpg&q=75" alt="资料图片：当地时间9月22日，在纽约，韩国总统李在明（左）同美国总统特朗普举行会谈。 韩联社/联合采访团（图片严禁转载复制）"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/09/23/PYH2026092310060088100_P4.jpg?w=800&ssl=1&quality=75" alt="资料图片：当地时间9月22日，在纽约，韩国总统李在明（左）同美国总统特朗普举行会谈。 韩联社/联合采访团（图片严禁转载复制）"></div>
 
 资料图片：当地时间9月22日，在纽约，韩国总统李在明（左）同美国总统特朗普举行会谈。 韩联社/联合采访团（图片严禁转载复制）
 
@@ -290,7 +334,7 @@ KOSPI收盘报5039.69点，较前一交易日上升29.65点。
 
 青瓦台高官表示，政府希望借此次会谈加快推进核动力潜艇建造、铀浓缩及乏燃料后处理权限等相关磋商，争取明年初重启工作层谈判。双方还可能谈及战时作战指挥权移交问题及朝美首脑会谈的可能性。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F19%2FPYH2026111910300088100_P4.jpg&q=75" alt="资料图片：当地时间11月19日，在深圳国际交流中心，韩国总统李在明（右）在亚太经合组织第三十三次领导人非正式会议合影环节与美国总统特朗普握手致意。 韩联社"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/11/19/PYH2026111910300088100_P4.jpg?w=800&ssl=1&quality=75" alt="资料图片：当地时间11月19日，在深圳国际交流中心，韩国总统李在明（右）在亚太经合组织第三十三次领导人非正式会议合影环节与美国总统特朗普握手致意。 韩联社"></div>
 
 资料图片：当地时间11月19日，在深圳国际交流中心，韩国总统李在明（右）在亚太经合组织第三十三次领导人非正式会议合影环节与美国总统特朗普握手致意。 韩联社
 
@@ -312,7 +356,7 @@ lizhengyun@yna.co.kr
 
 据空军介绍，“双鹰”联演始于1991年，在韩美两国空军基地轮流举行。今年起，演习计划由每年8次减至4次，但单次参演兵力规模和战机出动架次均有所增加。由于应美方要求取消了第三次演习，今年实际共举行3次。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F16%2FPYH2026121603580001300_P4.jpg&q=75" alt="韩军FA-50战机和美军F-16战机开展联合演练。 韩联社/空军供图（图片严禁转载复制）"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121603580001300_P4.jpg?w=800&ssl=1&quality=75" alt="韩军FA-50战机和美军F-16战机开展联合演练。 韩联社/空军供图（图片严禁转载复制）"></div>
 
 韩军FA-50战机和美军F-16战机开展联合演练。 韩联社/空军供图（图片严禁转载复制）
 
@@ -334,7 +378,7 @@ lizhengyun@yna.co.kr
 
 本届奥斯卡奖将于明年1月21日正式公布提名名单，并于3月14日在洛杉矶举行颁奖典礼。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F09%2F21%2FPYH2026092112780001300_P4.jpg&q=75" alt="资料图片：李沧东 韩联社（图片严禁转载复制）"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/09/21/PYH2026092112780001300_P4.jpg?w=800&ssl=1&quality=75" alt="资料图片：李沧东 韩联社（图片严禁转载复制）"></div>
 
 资料图片：李沧东 韩联社（图片严禁转载复制）
 
@@ -360,7 +404,7 @@ lizhengyun@yna.co.kr
 
 韩联社华盛顿12月15日电 韩国国防部长官姜信哲15日在美国五角大楼同美国防长赫格塞思举行会谈。双方在开场发言中重申韩美同盟牢不可破，强调将推动同盟现代化建设并保持高度战备态势。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F16%2FACK20261216001100881_05_i_P4.jpg&q=75" alt="当地时间12月15日，在美国五角大楼，韩国国防部长官姜信哲（左）同美国防长赫格塞思举行会谈。 韩联社/驻华盛顿韩国记者团（图片严禁转载复制）"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/16/ACK20261216001100881_05_i_P4.jpg?w=800&ssl=1&quality=75" alt="当地时间12月15日，在美国五角大楼，韩国国防部长官姜信哲（左）同美国防长赫格塞思举行会谈。 韩联社/驻华盛顿韩国记者团（图片严禁转载复制）"></div>
 
 当地时间12月15日，在美国五角大楼，韩国国防部长官姜信哲（左）同美国防长赫格塞思举行会谈。 韩联社/驻华盛顿韩国记者团（图片严禁转载复制）
 
@@ -370,7 +414,7 @@ lizhengyun@yna.co.kr
 
 赫格塞思还表示，美国国防部高度评价韩军的实力，将继续同韩方加强协作，确保韩美同盟保持高度战备态势与合理军事部署。他强调，推进韩美同盟现代化将使同盟关系空前强大且持久稳固。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F16%2FACK20261216001100881_03_i_P4.jpg&q=75" alt="当地时间12月15日，在美国五角大楼，韩国国防部长官姜信哲（左二）同美国防长赫格塞思（右三）举行会谈。 韩联社/驻华盛顿韩国记者团（图片严禁转载复制）"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/16/ACK20261216001100881_03_i_P4.jpg?w=800&ssl=1&quality=75" alt="当地时间12月15日，在美国五角大楼，韩国国防部长官姜信哲（左二）同美国防长赫格塞思（右三）举行会谈。 韩联社/驻华盛顿韩国记者团（图片严禁转载复制）"></div>
 
 当地时间12月15日，在美国五角大楼，韩国国防部长官姜信哲（左二）同美国防长赫格塞思（右三）举行会谈。 韩联社/驻华盛顿韩国记者团（图片严禁转载复制）
 
@@ -404,7 +448,7 @@ lizhengyun@yna.co.kr
 
 *2026-12-16 09:47｜边龙珠*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F19%2FPYH2026111910560001300_P4.jpg&q=75" alt="资料图片：李在明（右）和特朗普 韩联社"></div><p align="center"><em>资料图片：李在明（右）和特朗普 韩联社</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/11/19/PYH2026111910560001300_P4.jpg?w=800&ssl=1&quality=75" alt="资料图片：李在明（右）和特朗普 韩联社"></div><p align="center"><em>资料图片：李在明（右）和特朗普 韩联社</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F16%2FMYH20261216010900038_P1.jpg&q=75" alt="韩美防长在美举行会谈 强调推动同盟现代化"></div>
 
@@ -420,7 +464,7 @@ lizhengyun@yna.co.kr
 
 韩联社迈阿密12月15日电 据韩国总统府青瓦台消息，韩国总统李在明15日在美国迈阿密出席二十国集团（G20）领导人峰会期间，同中国国家主席习近平单独会晤约16分钟，就韩中关系、韩半岛局势等交换意见。李在明呼吁中方继续为实现韩半岛和平共处与地区稳定发挥建设性作用。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F16%2FACK20261216000500881_01_i_P4.jpg&q=75" alt="当地时间12月15日，在美国迈阿密，韩国总统李在明（右）在出席二十国集团（G20）领导人峰会期间，同中国国家主席习近平举行会晤。 韩联社/联合采访团（图片严禁转载复制）"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/16/ACK20261216000500881_01_i_P4.jpg?w=800&ssl=1&quality=75" alt="当地时间12月15日，在美国迈阿密，韩国总统李在明（右）在出席二十国集团（G20）领导人峰会期间，同中国国家主席习近平举行会晤。 韩联社/联合采访团（图片严禁转载复制）"></div>
 
 当地时间12月15日，在美国迈阿密，韩国总统李在明（右）在出席二十国集团（G20）领导人峰会期间，同中国国家主席习近平举行会晤。 韩联社/联合采访团（图片严禁转载复制）
 
@@ -430,19 +474,17 @@ lizhengyun@yna.co.kr
 
 双方一致同意以明年两国建交35周年为契机，进一步加强各领域交流，推动双边关系迈上新台阶。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F16%2FACK20261216000500881_02_i_P4.jpg&q=75" alt="当地时间12月15日，在美国迈阿密，韩国总统李在明（右三）在出席二十国集团（G20）领导人峰会期间，同中国国家主席习近平举行会晤。 韩联社/联合采访团（图片严禁转载复制）"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/16/ACK20261216000500881_02_i_P4.jpg?w=800&ssl=1&quality=75" alt="当地时间12月15日，在美国迈阿密，韩国总统李在明（右三）在出席二十国集团（G20）领导人峰会期间，同中国国家主席习近平举行会晤。 韩联社/联合采访团（图片严禁转载复制）"></div>
 
 当地时间12月15日，在美国迈阿密，韩国总统李在明（右三）在出席二十国集团（G20）领导人峰会期间，同中国国家主席习近平举行会晤。 韩联社/联合采访团（图片严禁转载复制）
 
 就韩半岛问题，李在明强调，维护韩半岛及东北亚地区和平稳定对韩中关系持续发展至关重要，希望中方继续为实现半岛和平共处发挥建设性作用。习近平表示，面对变乱交织的国际形势，中方始终致力于维护地区和平稳定，愿同韩方保持密切沟通协调。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F16%2FPYH2026121600470001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121600470001300_P4.jpg?w=800&ssl=1&quality=75"></div>
 
 李在明会后在社交平台X发文称，当前韩半岛周边主要国家间对话日益活跃，正是推动半岛局势向好发展的良机。他还表示，韩中两国作为近邻，能够如此频繁会晤、坦诚交流，是两国关系全面恢复的重要成果。（完）
 
 lizhengyun@yna.co.kr
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F16%2FMYH20261216010900038_P1.jpg&q=75" alt="韩美防长在美举行会谈 强调推动同盟现代化"></div><p align="center"><em>韩美防长在美举行会谈 强调推动同盟现代化</em></p>
 
 
 ---
@@ -620,7 +662,7 @@ lizhengyun@yna.co.kr
 
 韩联社华盛顿12月13日电 美国总统特朗普在二十国集团（G20）领导人峰会前夕表示，他将与韩国总统李在明会面。双方是否会借此次峰会之机另举行双边首脑会谈备受关注。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F09%2F23%2FPYH2026092310060088100_P4.jpg&q=75" alt="资料图片：当地时间9月22日，在纽约，韩国总统李在明（左）同美国总统特朗普举行会谈。 韩联社/联合采访团（图片严禁转载复制）"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/09/23/PYH2026092310060088100_P4.jpg?w=800&ssl=1&quality=75" alt="资料图片：当地时间9月22日，在纽约，韩国总统李在明（左）同美国总统特朗普举行会谈。 韩联社/联合采访团（图片严禁转载复制）"></div>
 
 资料图片：当地时间9月22日，在纽约，韩国总统李在明（左）同美国总统特朗普举行会谈。 韩联社/联合采访团（图片严禁转载复制）
 
@@ -630,7 +672,7 @@ lizhengyun@yna.co.kr
 
 若韩美首脑会谈得以举行，预计韩国建造核动力潜艇、扩大韩美核能合作等后续磋商将成为主要议题。双方可能就战时作战指挥权移交等韩美同盟议题，以及朝核问题、朝美对话等韩半岛局势相关事宜交换意见。经贸方面，双方或将讨论韩国对美投资计划等双边贸易协议的落实情况。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F19%2FPYH2026111910300088100_P4.jpg&q=75" alt="资料图片：当地时间11月19日，在深圳国际交流中心，韩国总统李在明（右）在亚太经合组织第三十三次领导人非正式会议合影环节与美国总统特朗普握手致意。 韩联社"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/11/19/PYH2026111910300088100_P4.jpg?w=800&ssl=1&quality=75" alt="资料图片：当地时间11月19日，在深圳国际交流中心，韩国总统李在明（右）在亚太经合组织第三十三次领导人非正式会议合影环节与美国总统特朗普握手致意。 韩联社"></div>
 
 资料图片：当地时间11月19日，在深圳国际交流中心，韩国总统李在明（右）在亚太经合组织第三十三次领导人非正式会议合影环节与美国总统特朗普握手致意。 韩联社
 
@@ -909,11 +951,3 @@ KOSPI收盘报5131.24点，较前一交易日上升66.92点。
 *2026-12-14 09:01｜中文新闻组*
 
 KOSPI开盘报5163.16点，较前一交易日上升98.84点。
-
-
----
-### 股市开盘：KOSDAQ▲14.42
-
-*2026-12-14 09:01｜中文新闻组*
-
-KOSDAQ开盘报722.30点，较前一交易日上升14.42点。

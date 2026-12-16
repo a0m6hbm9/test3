@@ -3206,7 +3206,7 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 【要聞中心／綜合報導】「面對一再想把我們推向孤立的北風，台灣人反而把自由與民主抱得更緊。」今（10）天迎來世界人權日，同時也是美麗島事件47週年，副總統蕭美琴以寓言故事《北風與太陽》比擬兩岸處境，她表示，相信凜冽的北風颳不掉我們的外衣，只有太陽的亮光能帶來溫暖。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-1.webp&q=75" alt="世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」"></div><p align="center"><em>世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-1.webp?w=1200&ssl=1&quality=75" alt="世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」"></div><p align="center"><em>世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」</em></p>
 
 蕭美琴於個人臉書上發文說，47年前，民主前輩在威權時代承受苦難，甚至失去自由，才為台灣撐開民主的天空。她並回憶，年輕時投入公共事務，身邊許多啟蒙我的前輩都走過那段歲月，他們即便受過傷，依然選擇用包容與善意，在黑暗中為後代點亮一條路。
 
@@ -3926,7 +3926,7 @@ BTS成員柾國、Jimin與J-Hope三人來到老江紅茶牛奶南台總店，點
 
 李沛姍表示，十多年前她結婚時，地方政府正在推廣種植可可樹，夫家農地上的檳榔樹正可提供適合幼苗生長的環境。李沛姍在第一線負責銷售，與從事栽植可可的夫家合作無間，除了開發消費者喜愛的風味巧克力外，為了穩定原物料的供應、管控加工品質，也透過合作社與30多位可可農契作。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-05-2026-1-1.webp&q=75" alt="鳳林芳草古樹民宿、屏東可可園區濃濃客家味 獲創意生活產業獎"></div><p align="center"><em>鳳林芳草古樹民宿、屏東可可園區濃濃客家味 獲創意生活產業獎</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-05-2026-1-1.webp?w=1200&ssl=1&quality=75" alt="鳳林芳草古樹民宿、屏東可可園區濃濃客家味 獲創意生活產業獎"></div><p align="center"><em>鳳林芳草古樹民宿、屏東可可園區濃濃客家味 獲創意生活產業獎</em></p>
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-06-mom04168.webp?w=1200&ssl=1&quality=75" alt="TC巧舖的李沛姍從事可可銷售十餘年。李宥妍攝"></div><p align="center"><em>TC巧舖的李沛姍從事可可銷售十餘年。李宥妍攝</em></p>
 
@@ -3952,7 +3952,7 @@ BTS成員柾國、Jimin與J-Hope三人來到老江紅茶牛奶南台總店，點
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-05-file-1793864382.webp?w=1200&ssl=1&quality=75" alt="屏東培育農村「績優股」 內埔黎明、萬巒硫黃擦亮社區品牌"></div><p align="center"><em>屏東培育農村「績優股」 內埔黎明、萬巒硫黃擦亮社區品牌</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-05-2026-1-1.webp&q=75" alt="鳳林芳草古樹民宿、屏東可可園區濃濃客家味 獲創意生活產業獎"></div><p align="center"><em>鳳林芳草古樹民宿、屏東可可園區濃濃客家味 獲創意生活產業獎</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-05-2026-1-1.webp?w=1200&ssl=1&quality=75" alt="鳳林芳草古樹民宿、屏東可可園區濃濃客家味 獲創意生活產業獎"></div><p align="center"><em>鳳林芳草古樹民宿、屏東可可園區濃濃客家味 獲創意生活產業獎</em></p>
 
 客家委員會此次以客家主題館參展，以「遊台灣。尞客庄」為題，展現「樟之細路」22條重要古道，與「水與客庄」自然風貌，同時與新竹縣、南投縣、高雄市及屏東縣等地方政府合作，並攜手21家業者在現場推出精彩豐富的客庄伴手禮；與可樂旅遊、淘寶國際旅行社合作出推出逾百條團體遊及自由行的客庄小旅行遊程。
 

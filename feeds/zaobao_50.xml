@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.zaobao.com.sg/</id>
   <title>聯合早報（新報業媒體信託 SPH Media）</title>
-  <updated>2026-12-16T22:31:34+08:00</updated>
+  <updated>2026-12-16T23:14:50+08:00</updated>
   <author>
     <name>聯合早報（新報業媒體信託 SPH Media）</name>
   </author>
@@ -11,9 +11,67 @@
   <icon>https://external-content.duckduckgo.com/ip3/www.zaobao.com.sg.ico</icon>
   <subtitle>聯合早報（新報業媒體信託 SPH Media） 自動轉載 ─ 授權：版權屬新報業媒體信託（SPH Media Trust）所有</subtitle>
   <entry>
+    <id>https://www.zaobao.com.sg/news/singapore/story20261216-10163371</id>
+    <title>本地30天内拦截2200万次网安威胁 制造业漏洞多成攻击目标</title>
+    <updated>2026-12-16T23:14:50+08:00</updated>
+    <author>
+      <name>周岳翔</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img alt="区域其他国家之中，马来西亚和印度尼西亚过去30天拦截的网络安全威胁更多，分别有4900万次和4800万次，泰国有2400万次。菲律宾（1800万次）和越南（850万次）的次数则少于新加坡。 （示意图）" loading="lazy" src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/ca0b8cae583a3bbd0b510c363c016cce0896ee721881b44c82c8931bfc77f4dc?w=800&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>区域其他国家之中，马来西亚和印度尼西亚过去30天拦截的网络安全威胁更多，分别有4900万次和4800万次，泰国有2400万次。菲律宾（1800万次）和越南（850万次）的次数则少于新加坡。 （示意图）</em>
+</p>
+<p>过去30天，新加坡共拦截2200万次网络安全威胁，平均每分钟阻拦的网络进攻达480次。制造业、银行金融业和电信业是最常遭受攻击的行业。
+</p>
+<p>美国网络安全公司Fortinet星期三（12月16日）在本地举行的媒体简报会上，披露上述数据。
+</p>
+<p>区域其他国家之中，马来西亚和印度尼西亚过去30天拦截的 网络安全 威胁更多，分别有4900万次和4800万次，泰国有2400万次。菲律宾（1800万次）和越南（850万次）的次数则少于新加坡。
+</p>
+<p>Fortinet亚太区安全情报高级总监弗劳尔（Scott Flower）接受《联合早报》采访时说，漏洞数量与攻击之间存在直接关系，哪个行业的漏洞多，攻击者就会被吸引，好像飞蛾扑火。
+</p>
+<p>他判断， 制造业 成为攻击目标，很可能是因为不法分子发现这个行业过去30天出现较多漏洞。不法分子一旦攻破系统，就能勒索制造企业，逼它们支付赎金或听从摆布。
+</p>
+<p align="center"><img alt="Parking.sg资料外泄前已发现相关漏洞 修复后未排查其他功能" loading="lazy" src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/a9c4b054d4726450c37a81bf433ba719396039a61093193562545568c892d3e9?w=800&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>Parking.sg资料外泄前已发现相关漏洞 修复后未排查其他功能</em>
+</p>
+<p align="center"><img alt="曾兄弟集团遇网安事故 约8万客户个资或外泄" loading="lazy" src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/6005e8cff79c0d78f5f12ee37efea37ec8b7dd628d45fadebd62524fef90ecc1?w=800&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>曾兄弟集团遇网安事故 约8万客户个资或外泄</em>
+</p>
+<p>弗劳尔指出，各行业今年遭受的攻击都比去年多， 人工智能 是推手之一。它不仅让人更快地发现新漏洞，也让不法分子能更快地写出利用漏洞的程序。
+</p>
+<p>问及发动攻击的究竟是犯罪集团还是个人时，弗劳尔相信两者皆有。在他看来，网络犯罪如今更像一条供应链：犯罪集团搭建并出租基础设施，专门的供应商出售窃取的登录凭证、网络访问权限和攻击工具，实际下手干案的往往是个人或小团伙。
+</p>
+<p>他说，许多在前线动手的人并非主谋，有些是受雇或受骗的；在东南亚部分地区的诈骗园区，有些人更是遭人口贩卖后被迫参与。
+</p>
+<p>弗劳尔指出，人工智能降低了入行门槛，技术能力有限的人也能以多种语言，大规模发动更逼真的钓鱼、冒充和 诈骗 活动。“网络犯罪正变得成本更低、速度更快、作案更产业化。”
+</p>
+<p>他强调，犯罪网络跨境运作，没有一家企业或一个国家能独力应对，业界、执法机构和政府必须共享情报，才能瓦解不法分子所依赖的基础设施和服务。
+</p>
+<p>Fortinet星期三发布2027年网络安全预测报告则警告，当机构授权人工智能代理检索信息、使用应用和执行任务时，也就赋予了它们某种访问权限，而这正是攻击者试图利用的目标。即使没有传统的软件漏洞，AI代理本身也可能成为攻击目标。
+</p>
+<p>Fortinet新加坡和文莱区主管黄晓慧说，机构的当务之急是对人工智能的实际使用设下明确管控，掌握内部用了哪些AI代理、它们能接触哪些数据和系统，以及获授权执行哪些操作。
+</p>
+<p>她指出，安全团队也须全面掌握网络、终端设备、云端和安全运营的情况，才能串联各种迹象、排定威胁的处理次序并迅速应对。“由于事故造成的干扰可能通过供应商和相互连接的业务扩散，机构应梳理本身的依赖关系，并测试如何维持关键服务。”
+</p>
+<p>网络安全事件近期呈大幅增加的趋势。 新加坡网络安全局 11月13日所披露的数据显示，9月以来接获通报的网安事件月均数目，是1月至8月的三倍。
+</p>
+<p>数码发展及新闻部长 杨莉明 12月11日在一场公开活动中表明，这些网袭似乎不是针对新加坡，而是全球出现一波随机性攻击浪潮，我国也卷入其中。政府已呼吁各方立即采取行动，并承诺与各界紧密合作，共同应对网安挑战。
+</p>]]></content>
+    <link href="https://www.zaobao.com.sg/news/singapore/story20261216-10163371"/>
+    <summary>过去30天，新加坡共拦截2200万次网络安全威胁，平均每分钟阻拦的网络进攻达480次。制造业、银行金融业和电信业是最常遭受攻击的行业。</summary>
+    <category term="网络安全"/>
+    <category term="企业"/>
+    <category term="网络攻击"/>
+    <category term="制造业"/>
+    <category term="新加坡网络安全局"/>
+    <published>2026-12-16T23:14:50+08:00</published>
+  </entry>
+  <entry>
     <id>https://www.zaobao.com.sg/news/singapore/story20261216-10164689</id>
     <title>Parking.sg资料外泄前已发现相关漏洞 修复后未排查其他功能</title>
-    <updated>2026-12-16T22:28:49+08:00</updated>
+    <updated>2026-12-16T14:28:49+00:00</updated>
     <author>
       <name>林煇智</name>
     </author>
@@ -477,11 +535,11 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/singapore/story20261216-10158125</id>
     <title>持螺丝起子捅79岁父致重伤 46岁儿被控上庭</title>
-    <updated>2026-12-16T13:56:39.253067+00:00</updated>
+    <updated>2026-12-16T15:21:14.617868+00:00</updated>
     <author>
       <name>董柏汝</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img alt="根据控状，46岁的儿子陈伟明使用一把螺丝起子，捅了79岁父亲陈国通数下，导致后者紧急送院。这起捅人案发生在武吉巴督附近竹林路（Chu Lin Road）的一间半独立式洋房。 （邬福梁摄）" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8e103232e1329e19bd033b9f2f60da6e9b6e8cf38bb62c3860f190f7dd5757f4%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img alt="根据控状，46岁的儿子陈伟明使用一把螺丝起子，捅了79岁父亲陈国通数下，导致后者紧急送院。这起捅人案发生在武吉巴督附近竹林路（Chu Lin Road）的一间半独立式洋房。 （邬福梁摄）" loading="lazy" src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/8e103232e1329e19bd033b9f2f60da6e9b6e8cf38bb62c3860f190f7dd5757f4?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>根据控状，46岁的儿子陈伟明使用一把螺丝起子，捅了79岁父亲陈国通数下，导致后者紧急送院。这起捅人案发生在武吉巴督附近竹林路（Chu Lin Road）的一间半独立式洋房。 （邬福梁摄）</em>
 </p>
@@ -495,11 +553,11 @@
 </p>
 <p>邻居林先生（70岁，永合租车公司老板）受访时说，事发当晚8时许，他看到三四辆警车停在涉事私宅门口，直至隔天凌晨3时仍未离开。林先生表示，他出于好奇出门查看，但由于案件发生在洋房内，他不清楚事情的导火索和经过。
 </p>
-<p align="center"><img alt="持剪刀捅室友致重伤 无业汉判监18个月" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff6cb9b6ea9474188844e5f74068c21df9c791f30f6d1006f93c7cdc5c99726d1&q=75"/>
+<p align="center"><img alt="持剪刀捅室友致重伤 无业汉判监18个月" loading="lazy" src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/f6cb9b6ea9474188844e5f74068c21df9c791f30f6d1006f93c7cdc5c99726d1?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>持剪刀捅室友致重伤 无业汉判监18个月</em>
 </p>
-<p align="center"><img alt="与兄弟吵架警上门 男子踢咬两警员监六月" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F599caaba3afb86735e7bf2879e46340bc9c7019a70fc23576c9111121e5defaf&q=75"/>
+<p align="center"><img alt="与兄弟吵架警上门 男子踢咬两警员监六月" loading="lazy" src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/599caaba3afb86735e7bf2879e46340bc9c7019a70fc23576c9111121e5defaf?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>与兄弟吵架警上门 男子踢咬两警员监六月</em>
 </p>
@@ -527,90 +585,41 @@
     <published>2026-12-16T18:32:15+08:00</published>
   </entry>
   <entry>
-    <id>https://www.zaobao.com.sg/news/singapore/story20261216-10163015</id>
-    <title>BTS重返狮城掀消费热潮 料吸引逾10万海外旅客</title>
-    <updated>2026-12-16T14:54:54.484527+00:00</updated>
+    <id>https://www.zaobao.com.sg/news/china/story20261216-10165511</id>
+    <title>国民党立院党团要求明年3月中前提名总统候选人</title>
+    <updated>2026-12-16T23:11:12+08:00</updated>
     <author>
-      <name>郭跃男</name>
+      <name>联合早报</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img alt="韩国男团BTS演唱会尚未开唱，全岛已掀起追星热潮，乌节中央城（Orchard Central）也推出BTS主题购物与打卡活动。 （陈渊庄摄）" loading="lazy" src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/52a40614372936b3423008a7c8e95a92193c193639da3277cd5106807921e879?w=800&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p>台湾在野的国民党在“九合一”地方选举中丢失六个县市后，其立法院党团发表声明，要求党中央在明年3月中旬前完成2028年总统选举参选人提名。
 </p>
-<p align="center"><em>韩国男团BTS演唱会尚未开唱，全岛已掀起追星热潮，乌节中央城（Orchard Central）也推出BTS主题购物与打卡活动。 （陈渊庄摄）</em>
+<p>综合台湾TVBS新闻网、Yahoo新闻等媒体报道，国民党立院党团星期三（12月16日）召开“九合一”选举后首次党团大会，会后发表“台湾必须赢”决议声明，强调政党必须轮替、蓝白（民众党）必须合作，共推最具胜选机会的正副总统参选人，避免重演2024年在野党的分裂。
 </p>
-<p>韩国男团 BTS 时隔七年以完整阵容重返新加坡，将在国家体育场举行四场演唱会，预计吸引超过10万名海外旅客。演唱会尚未开始，粉丝的追星热潮已席卷全岛，带动旅游、酒店及餐饮等行业的生意。
+<p>声明要求国民党中央明年3月中旬前推出总统候选人，且候选人要与党中央共同提名不分区候选人名单及辅选团队。
 </p>
-<p>新加坡旅游局 与BTS所属娱乐集团HYBE合作推出 “BTS The City Arirang Singapore” 大型全城粉丝体验活动，我国是这项计划在东南亚的首个也是唯一一站。活动涵盖粉丝村、快闪店、灯光装置和餐饮联名等，将持续至本月31日。
+<p>国民党团总召傅崐萁说，这次九合一选举是近20年来最艰困的选战，国民党没有原地踏步与沉浸忧伤的时间，必须深自检讨、即刻振作，尽快推进2028蓝白合与总统人选产生。
 </p>
-<p align="center"><img alt="不少粉丝经过推出BTS联名产品的商家时，纷纷驻足选购商品。（陈渊庄摄）" loading="lazy" src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/86a6729792ec21551da6b9110dda554d89c8b96584eecc577c8e700e5ae33bc8?w=800&ssl=1&quality=75"/>
+<p>被问及是否曾就明年3月中旬前完成总统候选人提名一事与国民党主席郑丽文讨论，傅崐萁说，这是“党团自主”，党团汇整各方意见后，将向党中央、有意参选者及全台人民报告。
 </p>
-<p align="center"><em>不少粉丝经过推出BTS联名产品的商家时，纷纷驻足选购商品。（陈渊庄摄）</em>
+<p align="center"><img alt="庄慧良：国民党败选后的双重团结难题" loading="lazy" src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/7b0c86c16100a90034216c2b85433f34aec3fa6622a91c2135c0f3e18ee23b10?w=800&ssl=1&quality=75"/>
 </p>
-<p>旅游局休闲旅游活动署长郭特伊答复《联合早报》询问时说，这是我国历来为单一歌手或演唱团体举办的最大规模全岛粉丝活动。旅游局支持的休闲活动，海外旅客一般占参与者总人数的25%至30%，而这次BTS演唱会的海外需求非常强劲，预计将吸引逾10万名海外旅客。
+<p align="center"><em>庄慧良：国民党败选后的双重团结难题</em>
 </p>
-<p>圣淘沙名胜世界 的BTS粉丝村星期三（12月16日）开幕。来自菲律宾的杰姆（45岁，行政专员）和廷（39岁，行政专员）告诉记者，她们早上约9时30分前来排队时，入口处已有大概100人等候入场购买周边商品。
+<p align="center"><img alt="下午察：“燕子”挂帅2028年挑战赖清德？" loading="lazy" src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/2502559c5fc7a6216488dba252475fe63ff0351d067114f2dc5e905c4b026b99?w=800&ssl=1&quality=75"/>
 </p>
-<p align="center"><img alt="圣淘沙名胜世界的BTS粉丝村星期三（12月16日）开幕，吸引不少粉丝提早到场排队购买周边商品。（陈渊庄摄）" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Faf7c4467c45cc3d11e197f3bcae39c361d00dbb64fb469d6def732aa078152f9&q=75"/>
-</p>
-<p align="center"><em>圣淘沙名胜世界的BTS粉丝村星期三（12月16日）开幕，吸引不少粉丝提早到场排队购买周边商品。（陈渊庄摄）</em>
-</p>
-<p>“我们15日刚落地新加坡，便直奔国家美术馆的快闪店抢购限量球衣，当时大部分商品已经断货，所以今天再来排队。”
-</p>
-<p align="center"><img alt="演唱会热潮带动经济 今年料为我国GDP贡献2.15亿元" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9187487ca112577709d21720c9ac3e51a3db62740379bb3e0a5c6656d46ae9a1&q=75"/>
-</p>
-<p align="center"><em>演唱会热潮带动经济 今年料为我国GDP贡献2.15亿元</em>
-</p>
-<p align="center"><img alt="BTS易通卡12月8日推出 地铁站现排队人龙" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2Fb4d8a706e71899c44a3c9de24a760dd33566fcb1e6eea419cb1c7ba551342fab&q=75"/>
-</p>
-<p align="center"><em>BTS易通卡12月8日推出 地铁站现排队人龙</em>
-</p>
-<p>杰姆说，在菲律宾，类似的活动通常集中在特定区域，但新加坡却是全城联动，让人忍不住买个不停：“这里简直就是ARMY（BTS粉丝的名称）的迪士尼乐园。”
-</p>
-<p>问及总共花了多少钱时，两人笑着摆手说：“千万别问，已经数不清也不敢算了。”
-</p>
-<p align="center"><img alt="BTS联名服饰虽有些要价上百元，但偶像的魅力仍吸引不少粉丝掏钱购买。（陈渊庄摄）" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb5fc9939e00900b3ed28c9266895af4d2fd9aa72c81799e1efbe36b86532226a&q=75"/>
-</p>
-<p align="center"><em>BTS联名服饰虽有些要价上百元，但偶像的魅力仍吸引不少粉丝掏钱购买。（陈渊庄摄）</em>
-</p>
-<p>艾莎（44岁，公务员）与丈夫及两名分别为14岁和11岁的孩子，取消了原定的学校假期出国计划，改为预订BTS联名酒店配套，在本地宅度假。
-</p>
-<p>“平时带孩子来圣淘沙玩一天会很累，住在这里不仅方便休息，配套还附赠孩子们喜欢的环球影城和海洋馆门票。房间也充满惊喜，不仅有定制的BTS房卡和门牌，还送了一套包含马克杯在内的四件式限定礼盒。”
-</p>
-<p>本地BTS粉丝社团The Bora Dot今年8月公布一项针对2484名粉丝的调查结果，其中35岁至44岁的粉丝占34.8%，是占比最高的年龄层。
-</p>
-<p>像艾莎这样带动全家一起消费的“妈妈粉”相当常见。35岁的全职妈妈黄嘉莹也带着13岁、9岁和7岁的三个孩子，与表亲及其孩子一同来到粉丝村。
-</p>
-<p>黄嘉莹说，这次的演唱会和周边商品是她目前最大的开销。另外，这段时间与BTS联名的餐饮产品她也几乎都会入手。她笑称：“如果不是BTS，我可能不会买。”
-</p>
-<p>参与“BTS The City Arirang Singapore”计划的场地伙伴包括滨海湾花园、星耀樟宜、万态野生动物世界、国家美术馆、国家博物馆、New Bahru、圣淘沙名胜世界、圣淘沙发展局、加冷汇（The Kallang）和Zouk。
-</p>
-<p>从酒店住宿配套、奶茶、面包到交通卡，各式各样的BTS联名产品为粉丝提供了更多消费选择。
-</p>
-<p>为了纪念偶像重返新加坡，许家怡（42岁，公务员）至今已在这轮BTS相关活动中花费至少1000元，还不包括演唱会门票。
-</p>
-<p>她这个月除了在国家美术馆的快闪店购买周边商品，也参加了粉丝自办的活动，并购买联名面包和奶茶等。她说自己主要是为了收藏产品附赠的BTS周边商品，不喜欢吃的食品会转送给别人。
-</p>
-<p>参与联名活动的面包物语和土司工坊发言人受询时说，BTS独家联名产品的市场反响非常热烈。
-</p>
-<p>“我们一直在探索如何通过美食连接不同文化和不同年龄层的人们。我们希望将新加坡本地的经典美食推荐给更广泛的受众，同时打造出能够彰显社群凝聚力、文化交融与情感联结的独特体验。”
-</p>
-<p>BTS将在12月17日、19日、20日和22日举行演唱会，四场门票已全部售罄。
+<p align="center"><em>下午察：“燕子”挂帅2028年挑战赖清德？</em>
 </p>]]></content>
-    <link href="https://www.zaobao.com.sg/news/singapore/story20261216-10163015"/>
-    <summary>韩国男团BTS时隔七年以完整阵容重返新加坡，将在国家体育场举行四场演唱会，预计吸引超过10万名海外旅客。演唱会尚未开始，粉丝的追星热潮已席卷全岛，带动旅游、酒店及餐饮等行业的生意。</summary>
-    <category term="演唱会"/>
-    <category term="BTS"/>
-    <category term="防弹少年团"/>
-    <category term="消费"/>
-    <category term="旅游"/>
-    <category term="新加坡旅游局"/>
-    <category term="圣淘沙"/>
-    <category term="圣淘沙名胜世界"/>
-    <published>2026-12-16T18:26:15+08:00</published>
+    <link href="https://www.zaobao.com.sg/news/china/story20261216-10165511"/>
+    <summary>台湾在野的国民党在“九合一”地方选举中丢失六个县市后，其立法院党团发表声明，要求党中央在明年3月中旬前完成2028年总统选举参选人提名。</summary>
+    <category term="国民党"/>
+    <category term="总统选举"/>
+    <category term="九合一选举"/>
+    <published>2026-12-16T23:11:12+08:00</published>
   </entry>
   <entry>
     <id>https://www.zaobao.com.sg/news/china/story20261216-10165054</id>
     <title>双城论坛落幕 蒋万安吁两岸减少军事对峙 卢山以三个“家”重申“两岸一家亲”</title>
-    <updated>2026-12-16T22:31:34+08:00</updated>
+    <updated>2026-12-16T14:31:34+00:00</updated>
     <author>
       <name>吕爱丽</name>
     </author>
@@ -782,7 +791,7 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/china/story20261216-10165138</id>
     <title>台日签署经济架构协议 加强半导体AI等领域合作</title>
-    <updated>2026-12-16T14:27:15.855368+00:00</updated>
+    <updated>2026-12-16T15:21:14.617868+00:00</updated>
     <author>
       <name>联合早报</name>
     </author>
@@ -796,7 +805,7 @@
 </p>
 <p>法新社引述台湾政府数据报道，台湾与日本2025年双边贸易额达849亿美元（1102亿新元），双向投资额则达30亿美元。台湾对日本出口的商品主要包括半导体、储存媒体和电脑；从日本进口的则包括半导体制造设备、电子产品所用化学品及汽车。
 </p>
-<p align="center"><img alt="中日领导人简短交谈 中国外交部未回应向高市传递什么信息" loading="lazy" src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c190ecf6b4e418adbd138c8c0ef91a9e6c51efeae3ce4b991ac9895993b3db15?w=800&ssl=1&quality=75"/>
+<p align="center"><img alt="中日领导人简短交谈 中国外交部未回应向高市传递什么信息" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc190ecf6b4e418adbd138c8c0ef91a9e6c51efeae3ce4b991ac9895993b3db15&q=75"/>
 </p>
 <p align="center"><em>中日领导人简短交谈 中国外交部未回应向高市传递什么信息</em>
 </p>
@@ -1000,33 +1009,6 @@
     <category term="中国"/>
     <category term="天气"/>
     <published>2026-12-16T17:16:06+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.zaobao.com.sg/news/china/story20261216-10163622</id>
-    <title>四川第18座民用机场 乐山机场正式通航</title>
-    <updated>2026-12-16T14:54:54.484527+00:00</updated>
-    <author>
-      <name>联合早报</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img alt="中国四川省的乐山机场星期三（12月16日）正式通航。图为乐山机场出发大厅（上）和到达大厅一角。 （中新社）" loading="lazy" src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c459aa28655d723c3424596c7a431869e4a19e6c43ed31be5953dac3271c88ba?w=800&ssl=1&quality=75"/>
-</p>
-<p align="center"><em>中国四川省的乐山机场星期三（12月16日）正式通航。图为乐山机场出发大厅（上）和到达大厅一角。 （中新社）</em>
-</p>
-<p>中国四川省的乐山机场星期三（12月16日）正式通航，由杭州萧山国际机场起飞的川航3U6237次航班当天上午平稳降落。乐山由此成为四川省第18座民用运输机场，也是成都平原经济区唯一具备“公铁水空”全方式联运条件的综合交通节点。
-</p>
-<p>据新华社报道，乐山机场2022年8月开工建设，占地7000亩（653个足球场大小）、航站楼面积3万平方米，距离乐山市中心直线距离约14公里，按2035年旅客吞吐量260万人次、货邮吞吐量1.6万吨远景目标规划建设。
-</p>
-<p>航站楼综合体以“远航的舟楫”为设计意象，深度融合“山水嘉州”“云海峨眉”地域文化符号，通过优化采光、通风、节水等设计，系统性降低机场运行能耗。
-</p>
-<p>乐山机场一名负责人介绍，星期三开通了乐山到浙江杭州、乐山到湖北武汉往返航线，12月31日将开通乐山到云南西双版纳、乐山到河南郑州往返航线。今后，还将持续新开、加密优质航线，不断完善航线网络布局，计划2027年通航10个城市，并同步畅通航空货运通道。
-</p>
-<p>随着乐山机场的通航，“一张登机牌畅游乐山”惠民活动也在当地同步展开。其中，峨眉山景区、乐山大佛景区等多家景区，推出进港登机牌畅享半价或免首道门票的优惠。
-</p>]]></content>
-    <link href="https://www.zaobao.com.sg/news/china/story20261216-10163622"/>
-    <summary>中国四川省的乐山机场星期三（12月16日）正式通航，由杭州萧山国际机场起飞的川航3U6237次航班当天上午平稳降落。乐山由此成为四川省第18座民用运输机场，也是成都平原经济区唯一具备“公铁水空”全方式联运条件的综合交通节点。</summary>
-    <category term="四川"/>
-    <category term="机场"/>
-    <published>2026-12-16T16:55:44+08:00</published>
   </entry>
   <entry>
     <id>https://www.zaobao.com.sg/news/world/story20261216-10165156</id>
@@ -1277,7 +1259,7 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/world/story20261216-10164474</id>
     <title>打破闭门传统全程直播 G20成外交真人秀</title>
-    <updated>2026-12-16T14:54:54.484527+00:00</updated>
+    <updated>2026-12-16T15:21:14.617868+00:00</updated>
     <author>
       <name>联合早报</name>
     </author>
@@ -1299,7 +1281,7 @@
 </p>
 <p align="center"><em>美国主场受冷落 G20领导人绕开特朗普</em>
 </p>
-<p align="center"><img alt="G20“全家福”暗藏玄机 “特朗普光环”辉映会场" loading="lazy" src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/1f90882ee0fb3ccdfd41f95601dd78a7b236e3c0cf0ab9f3b301c129c9677dfb?w=800&ssl=1&quality=75"/>
+<p align="center"><img alt="G20“全家福”暗藏玄机 “特朗普光环”辉映会场" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1f90882ee0fb3ccdfd41f95601dd78a7b236e3c0cf0ab9f3b301c129c9677dfb&q=75"/>
 </p>
 <p align="center"><em>G20“全家福”暗藏玄机 “特朗普光环”辉映会场</em>
 </p>
@@ -1371,7 +1353,7 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/world/story20261216-10163987</id>
     <title>英国首相伯纳姆改口：不确定是否重返欧盟</title>
-    <updated>2026-12-16T14:27:15.855368+00:00</updated>
+    <updated>2026-12-16T15:21:14.617868+00:00</updated>
     <author>
       <name>联合早报</name>
     </author>
@@ -1389,7 +1371,7 @@
 </p>
 <p>伯纳姆在美国迈阿密出席二十国集团（G20）峰会期间，接受英国新闻频道GB News采访时说：“我认为，我们必须务实看待这个问题。与欧洲建立更紧密的关系符合英国的长远利益。但我之所以有所保留，是因为我不知道2027年的欧洲会发生什么变化。”
 </p>
-<p align="center"><img alt="G20“全家福”暗藏玄机 “特朗普光环”辉映会场" loading="lazy" src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/1f90882ee0fb3ccdfd41f95601dd78a7b236e3c0cf0ab9f3b301c129c9677dfb?w=800&ssl=1&quality=75"/>
+<p align="center"><img alt="G20“全家福”暗藏玄机 “特朗普光环”辉映会场" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1f90882ee0fb3ccdfd41f95601dd78a7b236e3c0cf0ab9f3b301c129c9677dfb&q=75"/>
 </p>
 <p align="center"><em>G20“全家福”暗藏玄机 “特朗普光环”辉映会场</em>
 </p>

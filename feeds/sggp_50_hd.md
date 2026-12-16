@@ -334,6 +334,56 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 
 ---
+### 越美贸易：从谈判成果到真正的市场竞争力
+
+*2026-12-16 22:00*
+
+据越通社报道，越南党中央总书记、国家主席苏林代表团一行圆满结束应美国总统唐纳德·J·特朗普邀请于12月12日至15日赴美出席2026年二十国集团（G20）峰会并开展双边活动之旅。
+
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_16/potal-nam-2026-nganh-det-may-huong-toi-xuat-khau-dat-48-ty-usd-5006-6936.jpg?w=1200&ssl=1&quality=75" alt="在兴安省新顺乡Maxport Limited公司，工人正在为出口美国和欧盟市场的服装产品进行缝制。图：越通社"></div><p align="center"><em>在兴安省新顺乡Maxport Limited公司，工人正在为出口美国和欧盟市场的服装产品进行缝制。图：越通社</em></p>
+
+访问期间，越美签署关于结束《越美对等、公平和平衡贸易协定》（ART）谈判的联合声明，为拓展双边经贸合作、营造稳定可预期的贸易环境创造了条件，也为越美全面战略伙伴关系注入新动力。
+
+海外越南企业家和专家认为，协定谈判成果的意义不应仅从关税角度衡量，还应关注市场准入、投资环境、长期经营前景以及越南企业竞争力的提升。
+
+从打开市场到站稳脚跟 越南商品如何赢得美国消费者信赖
+
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_16/potal-viet-nam-va-hoa-ky-ky-tuyen-bo-chung-hoan-tat-dam-phan-hiep-dinh-thuong-mai-art-9411-1282.jpg?w=1200&ssl=1&quality=75" alt="potal-viet-nam-va-hoa-ky-ky-tuyen-bo-chung-hoan-tat-dam-phan-hiep-dinh-thuong-mai-art.jpg"></div><p align="center"><em>potal-viet-nam-va-hoa-ky-ky-tuyen-bo-chung-hoan-tat-dam-phan-hiep-dinh-thuong-mai-art.jpg</em></p>
+
+越南党中央总书记、国家主席苏林与美国总统唐纳德·特朗普签署关于完成越美《对等、公平和平衡贸易协定》（ART）谈判的联合声明。图：越通社
+
+LNS International Corporation总经理阮氏金玄（Jolie Nguyễn）接受越通社记者采访时表示，随着美国消费者购买力增强、亚洲饮食文化影响力扩大，越南商品正逐步走出越南裔和亚洲消费者市场，进入美国主流零售渠道。
+
+目前，K Coffee、Richy和Vinamilk三个品牌的10种产品已获准进入美国Fiesta Mart连锁超市，将在得克萨斯州48家门店销售。该零售系统主要服务美国拉丁裔消费者。通过产品推介和试吃活动，当地消费者对越南咖啡、椰子水及糖果糕点表现出积极兴趣。LNS US计划进一步引入Masan集团、中原（Trung Nguyên）和南阳（Nam Dương）的20种产品，使越南商品在该系统的上架数量增至30种。
+
+阮氏金玄总经理指出，关税直接影响商品价格和市场竞争力，但企业同样需要稳定、透明、可预期的贸易环境，以制定长期经营和投资计划。她期待两国加强技术合作与信息共享，提高食品安全、检验检疫、原产地追溯、标签及海关手续等方面的透明度，降低企业合规成本和贸易风险。
+
+她认为，ART协定还应推动越南供应链与美国零售分销体系对接，拓展长期投资合作，促进产品开发和品牌建设。
+
+谈及市场开拓，她强调，越南企业不能止步于产品出口，而应注重品牌建设和持续经营。美国零售商不仅看重产品质量、价格和安全标准，也重视稳定供货、仓储物流及市场营销等综合能力。
+
+“让越南商品登上美国超市货架是一项成就，但能否长期留在货架上，让消费者持续回购，真正成为美国家庭日常采购的一部分，才是检验竞争力的关键。”她表示。
+
+阮氏金玄总经理建议，建立由熟悉当地市场、具备进口和分销能力的海外越南企业家组成的合作网络，同时将产品引进零售渠道、拓展销售网点、提升销售额和保持品牌长期经营作为贸易促进的重要成效指标。
+
+越南祖国阵线中央委员会委员、越韩企业家与投资者协会主席、越韩专家与知识分子协会创始主席陈海灵认为，ART协定谈判结束不仅有助于推动越美贸易，也有望增强国际投资者信心，吸引更多资金流入越南。
+
+他指出，美国关税政策和贸易救济措施的不确定性，一直是跨国企业调整亚洲生产布局时考虑的重要因素。对于在越南设厂、向北美出口电子产品、纺织服装、皮革鞋类、家用电器及配套工业产品的韩国企业而言，稳定、透明的越美贸易框架有望降低经营风险，为未来5至10年的投资规划提供更明确的预期。
+
+越韩专家与知识分子协会创始主席陈海灵认为，越南、韩国和美国在资金、技术、市场及人力资源等方面具有互补优势，三方加强产业链和价值链合作潜力较大。韩国拥有资金、技术和研发优势，美国拥有庞大的消费市场和先进技术，越南则具备地理位置、人力资源及自由贸易协定网络等优势。
+
+在越南筹备2027年亚太经合组织（APEC）年之际，ART协定谈判的完成也为深化区域企业对接、投资和技术合作创造了新机遇。
+
+为将机遇转化为实际经济收益，越韩专家与知识分子协会创始主席陈海灵建议，越南继续完善体制机制，健全商品溯源体系，防范原产地欺诈；优化外资政策，更加注重技术转让、研发投入、人才培养以及外资企业与国内企业的联动发展。同时，加快发展配套工业，提升中小企业管理能力，完善清洁能源基础设施，培养高素质人才，满足高科技产业发展需求。
+
+海外越南企业家和专家也可发挥桥梁作用，通过引进投资、推动技术和知识转移、对接国际合作伙伴，帮助越南企业更深入地融入全球供应链。
+
+总体来看，ART协定谈判成果的价值，最终取决于正式承诺的落实以及越南将市场机遇转化为投资、出口和产业竞争力的能力。对其成效的评估，应立足越南国际经济一体化进程和长期发展目标，坚持客观、全面，避免脱离实际作出片面解读。
+
+標籤：越南、2027年亚太经合组织（APEC）年、越韩企业家与投资者协会、越韩专家与知识分子协会、美国、韩国、《越美对等、公平和平衡贸易协定》（ART）、党中央总书记、国家主席
+
+
+---
 ### 2027年邦美蜀咖啡节扩大体验空间
 
 *2026-12-16 21:06*
@@ -557,42 +607,6 @@ Vingroup集团善心基金会代表冯氏美丽在仪式上表达了对革命先
 此次河内与美国企业的系列交流，进一步拓展了双方在科技创新、产业投资和高质量服务等领域的合作空间。在越美全面战略伙伴关系持续深化的背景下，河内将继续积极融入国际社会，有选择地吸引优质投资，推动技术转让，加强与跨国企业合作，为科技创新驱动的新增长模式注入动力，进一步提升首都经济发展水平和国际竞争力。
 
 標籤：河内、美国、越美合作、高质量投资、科技创新、人工智能、半导体、生物医学、数字化转型、外商直接投资
-
-
----
-### 黎鸿峰高中专校STEM教育实习室正式落成
-
-*2026-12-16 18:00｜秋心*
-
-12月16日上午，胡志明市左关坊黎鸿峰高中专校举行了STEM教育实习室落成仪式。这是越南天然气总公司（PV GAS）向胡志明市多所高中学校赞助兴建的重点教育设施之一。
-
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_16/1-hoc-sinh-truong-thpt-chuyen-le-hong-phong-phuong-cho-quan-tphcm-hoc-tap-tai-phong-thuc-hanh-giao-duc-stem-3496-7195.jpg?w=1200&ssl=1&quality=75" alt="胡志明市左关坊黎鸿峰高中专校学生在STEM教育实习室内学习。"></div><p align="center"><em>胡志明市左关坊黎鸿峰高中专校学生在STEM教育实习室内学习。</em></p>
-
-黎鸿峰高中专校校长胡晋明在STEM教育实习室落成仪式上致辞时表示，历代黎鸿峰高中专校师生们始终高度重视科学精神，坚持学以致用、理论联系实际。在国家大力推进科学技术、革新创新和数字化转型的背景下，学校将STEM教育与科学研究确立为重点班人才培养的核心方向。
-
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_16/2-thay-ho-tan-minh-hieu-truong-truong-thpt-chuyen-le-hong-phong-phat-bieu-tai-le-khanh-thanh-phong-thuc-hanh-giao-duc-stem-5565-9433.jpg?w=1200&ssl=1&quality=75" alt="2-Thầy Hồ Tấn Minh, Hiệu trưởng Trường THPT chuyên Lê Hồng Phong phát biểu tại Lễ Khánh thành Phòng thực hành giáo dục STEM..jpg"></div><p align="center"><em>2-Thầy Hồ Tấn Minh, Hiệu trưởng Trường THPT chuyên Lê Hồng Phong phát biểu tại Lễ Khánh thành Phòng thực hành giáo dục STEM..jpg</em></p>
-
-﻿ 黎鸿峰高中专校校长胡晋明在STEM教育实习室落成仪式上致辞。
-
-围绕这一目标，STEM教育实习室精心规划并划分为多个功能实习区，配备了连接摄像头的细胞观察显微镜、结合植物矿质营养与都市农业的水培模型、VEX IQ机器人套件、搭载各类传感器的物联网（IoT）实验设备、3D打印机以及数控雕刻切割机（CNC）等现代化器材。
-
-胡晋明校长表示：“在STEM实习室里，学生可以完整经历科研工作者的全流程——从提出科学问题、方案设计、动手制作、实验测试直至产品迭代改进。然而，只有被高频次充分利用，实践室才能真正体现其价值。学校郑重承诺，实习室将全天候向学生开放，为同学们提供充足的体验与学习空间。”
-
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_16/3-dai-bieu-mo-bang-khanh-thanh-phong-thuc-hanh-giao-duc-stem-3928-240.jpg?w=1200&ssl=1&quality=75" alt="3-Đại biểu mở băng khánh thánh Phòng thực hành giáo dục STEM.jpg"></div><p align="center"><em>3-Đại biểu mở băng khánh thánh Phòng thực hành giáo dục STEM.jpg</em></p>
-
-﻿ 与会代表为STEM教育实习室落成揭幕。
-
-继该项目之后，黎鸿峰高中专校还将继续投入资金，为物理、化学和生物学科的6间实验室增配教学仪器设备，从而在全校范围内构建起高度协同的自然科学实验实习空间体系。
-
-胡志明市教育与培训厅厅长阮晋发副教授、博士指出，这座配备现代化器材、水平接近发达国家的STEM教育实习室，为学生开展科研探索与创新实践活动提供了优越的实验与体验条件，有助于激发科学热情，为他们日后进入大学开展深层次专业学习奠定坚实基础。他希望学校和学生能够高效利用这批设施，并每年持续提出新增设备配置建议，以满足学生日益多元化的学习需求。
-
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_16/4-hoc-sinh-gioi-thieu-voi-cac-dai-bieu-ve-hoat-dong-cua-phong-thuc-hanh-giao-duc-stem-2780-238.jpg?w=1200&ssl=1&quality=75" alt="4-Học sinh giới thiệu với các đại biểu về hoạt động của Phòng thực hành giáo dục STEM..jpg"></div><p align="center"><em>4-Học sinh giới thiệu với các đại biểu về hoạt động của Phòng thực hành giáo dục STEM..jpg</em></p>
-
-﻿学生向与会代表介绍STEM教育实习室的运行与学习情况。
-
-值此之际，越南天然气总公司与AIG公司共同向家境困难、勤奋好学的学生捐赠了1亿元奖学金，鼓励他们克服困难、奋发向上，创造更好的学习成才条件。
-
-標籤：胡志明市、STEM教育实习室、越南天然气总公司、AIG公司、市教育与培训厅、阮晋发、黎鸿峰高中专校、胡晋明、左关坊
 
 
 ---
@@ -936,13 +950,49 @@ T﻿胡志明市公安厅厅长梅煌中将在出征仪式上发表讲话。图�
 
 
 ---
+### 黎鸿峰高中专校STEM教育实习室正式落成
+
+*2026-12-16 18:00｜秋心*
+
+12月16日上午，胡志明市左关坊黎鸿峰高中专校举行了STEM教育实习室落成仪式。这是越南天然气总公司（PV GAS）向胡志明市多所高中学校赞助兴建的重点教育设施之一。
+
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_16/1-hoc-sinh-truong-thpt-chuyen-le-hong-phong-phuong-cho-quan-tphcm-hoc-tap-tai-phong-thuc-hanh-giao-duc-stem-3496-7195.jpg?w=1200&ssl=1&quality=75" alt="胡志明市左关坊黎鸿峰高中专校学生在STEM教育实习室内学习。"></div><p align="center"><em>胡志明市左关坊黎鸿峰高中专校学生在STEM教育实习室内学习。</em></p>
+
+黎鸿峰高中专校校长胡晋明在STEM教育实习室落成仪式上致辞时表示，历代黎鸿峰高中专校师生们始终高度重视科学精神，坚持学以致用、理论联系实际。在国家大力推进科学技术、革新创新和数字化转型的背景下，学校将STEM教育与科学研究确立为重点班人才培养的核心方向。
+
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_16/2-thay-ho-tan-minh-hieu-truong-truong-thpt-chuyen-le-hong-phong-phat-bieu-tai-le-khanh-thanh-phong-thuc-hanh-giao-duc-stem-5565-9433.jpg?w=1200&ssl=1&quality=75" alt="2-Thầy Hồ Tấn Minh, Hiệu trưởng Trường THPT chuyên Lê Hồng Phong phát biểu tại Lễ Khánh thành Phòng thực hành giáo dục STEM..jpg"></div><p align="center"><em>2-Thầy Hồ Tấn Minh, Hiệu trưởng Trường THPT chuyên Lê Hồng Phong phát biểu tại Lễ Khánh thành Phòng thực hành giáo dục STEM..jpg</em></p>
+
+﻿ 黎鸿峰高中专校校长胡晋明在STEM教育实习室落成仪式上致辞。
+
+围绕这一目标，STEM教育实习室精心规划并划分为多个功能实习区，配备了连接摄像头的细胞观察显微镜、结合植物矿质营养与都市农业的水培模型、VEX IQ机器人套件、搭载各类传感器的物联网（IoT）实验设备、3D打印机以及数控雕刻切割机（CNC）等现代化器材。
+
+胡晋明校长表示：“在STEM实习室里，学生可以完整经历科研工作者的全流程——从提出科学问题、方案设计、动手制作、实验测试直至产品迭代改进。然而，只有被高频次充分利用，实践室才能真正体现其价值。学校郑重承诺，实习室将全天候向学生开放，为同学们提供充足的体验与学习空间。”
+
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_16/3-dai-bieu-mo-bang-khanh-thanh-phong-thuc-hanh-giao-duc-stem-3928-240.jpg?w=1200&ssl=1&quality=75" alt="3-Đại biểu mở băng khánh thánh Phòng thực hành giáo dục STEM.jpg"></div><p align="center"><em>3-Đại biểu mở băng khánh thánh Phòng thực hành giáo dục STEM.jpg</em></p>
+
+﻿ 与会代表为STEM教育实习室落成揭幕。
+
+继该项目之后，黎鸿峰高中专校还将继续投入资金，为物理、化学和生物学科的6间实验室增配教学仪器设备，从而在全校范围内构建起高度协同的自然科学实验实习空间体系。
+
+胡志明市教育与培训厅厅长阮晋发副教授、博士指出，这座配备现代化器材、水平接近发达国家的STEM教育实习室，为学生开展科研探索与创新实践活动提供了优越的实验与体验条件，有助于激发科学热情，为他们日后进入大学开展深层次专业学习奠定坚实基础。他希望学校和学生能够高效利用这批设施，并每年持续提出新增设备配置建议，以满足学生日益多元化的学习需求。
+
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_16/4-hoc-sinh-gioi-thieu-voi-cac-dai-bieu-ve-hoat-dong-cua-phong-thuc-hanh-giao-duc-stem-2780-238.jpg?w=1200&ssl=1&quality=75" alt="4-Học sinh giới thiệu với các đại biểu về hoạt động của Phòng thực hành giáo dục STEM..jpg"></div><p align="center"><em>4-Học sinh giới thiệu với các đại biểu về hoạt động của Phòng thực hành giáo dục STEM..jpg</em></p>
+
+﻿学生向与会代表介绍STEM教育实习室的运行与学习情况。
+
+值此之际，越南天然气总公司与AIG公司共同向家境困难、勤奋好学的学生捐赠了1亿元奖学金，鼓励他们克服困难、奋发向上，创造更好的学习成才条件。
+
+標籤：胡志明市、STEM教育实习室、越南天然气总公司、AIG公司、市教育与培训厅、阮晋发、黎鸿峰高中专校、胡晋明、左关坊
+
+
+---
 ### 公安破获两个电缆盗窃团伙 抓获12人
 
 *2026-12-16 17:42｜阮新*
 
 胡志明市公安厅刑警科捣毁两个盗窃、销赃电缆团伙，涉案电缆总价值逾8亿7000万元。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_16%2Fcong-an-pha-2-nhom-trom-day-cap-dien-bat-12-nguoi-0110-5557-4820-7839-7416.jpg&q=75" alt="公安起诉并拘留12名涉案人员。图：胡志明市公安"></div><p align="center"><em>公安起诉并拘留12名涉案人员。图：胡志明市公安</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_16/cong-an-pha-2-nhom-trom-day-cap-dien-bat-12-nguoi-0110-5557-4820-7839-7416.jpg?w=1200&ssl=1&quality=75" alt="公安起诉并拘留12名涉案人员。图：胡志明市公安"></div><p align="center"><em>公安起诉并拘留12名涉案人员。图：胡志明市公安</em></p>
 
 12月16日，胡志明市公安厅刑警科表示，近日捣毁两个专门在施工工地及电力线路系统盗窃电缆的团伙，抓获12名涉案人员。经调查，公安查明13起盗窃案件，被盗财产总价值逾8亿7000万元。
 
@@ -952,11 +1002,11 @@ T﻿胡志明市公安厅厅长梅煌中将在出征仪式上发表讲话。图�
 
 其中，黎文明的团伙在油汀乡及平阳坊、富利坊实施了6起盗窃案，窃取财产价值逾5亿元。丁文智的团伙则在宝鹏乡和清安乡实施了7起盗窃案，涉案财产总价值逾3亿7000万元。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fapluahu%2F2026_12_16%2Fcong-an-pha-2-nhom-trom-day-cap-dien-bat-12-nguoi-5721-8456.jpg.webp&q=75" alt="盗窃电缆的团伙随后将赃物卖给废品回收商。图：胡志明市公安"></div><p align="center"><em>盗窃电缆的团伙随后将赃物卖给废品回收商。图：胡志明市公安</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/apluahu/2026_12_16/cong-an-pha-2-nhom-trom-day-cap-dien-bat-12-nguoi-5721-8456.jpg.webp?w=1200&ssl=1&quality=75" alt="盗窃电缆的团伙随后将赃物卖给废品回收商。图：胡志明市公安"></div><p align="center"><em>盗窃电缆的团伙随后将赃物卖给废品回收商。图：胡志明市公安</em></p>
 
 扩大调查范围后，公安以收购、销赃他人犯罪所得财物的行为逮捕阮英武。初步查明，他以每公斤15万元的价格收购电缆。截至目前，刑警科已查明13起盗窃案件，涉案财产总价值逾8亿7000万元。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fapluahu%2F2026_12_16%2Fcong-an-pha-2-nhom-trom-day-cap-dien-bat-12-nguoi-00-1058-5876.jpg.webp&q=75" alt="公安查获的赃物。图：胡志明市公安"></div><p align="center"><em>公安查获的赃物。图：胡志明市公安</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/apluahu/2026_12_16/cong-an-pha-2-nhom-trom-day-cap-dien-bat-12-nguoi-00-1058-5876.jpg.webp?w=1200&ssl=1&quality=75" alt="公安查获的赃物。图：胡志明市公安"></div><p align="center"><em>公安查获的赃物。图：胡志明市公安</em></p>
 
 標籤：胡志明市、公安厅、刑警科、电缆盗窃团伙、盗窃案件、丁未年春节、西贡解放日报
 
@@ -968,7 +1018,7 @@ T﻿胡志明市公安厅厅长梅煌中将在出征仪式上发表讲话。图�
 
 据越通社报道， 当地时间12月15日，在美国迈阿密市，值越南党中央总书记、国家主席苏林赴美工作访问并出席二十国集团（G20）领导人峰会之际，越南财政部长吴文俊主持题为“连接资金、技术和市场，促进共同繁荣”的越美企业座谈会。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_16/potal-toa-dam-doanh-nghiep-viet-hoa-ky-ket-noi-nguon-von-cong-nghe-va-thi-truong-vi-su-thinh-vuong-chung-8723-3337.jpg?w=1200&ssl=1&quality=75" alt="越美企业座谈会。图自越通社"></div><p align="center"><em>越美企业座谈会。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_16%2Fpotal-toa-dam-doanh-nghiep-viet-hoa-ky-ket-noi-nguon-von-cong-nghe-va-thi-truong-vi-su-thinh-vuong-chung-8723-3337.jpg&q=75" alt="越美企业座谈会。图自越通社"></div><p align="center"><em>越美企业座谈会。图自越通社</em></p>
 
 据越通社记者从迈阿密发回的报道，座谈会由越南财政部与国际谅解商业理事会（BCIU）、King & Spalding律师事务所和苹果集团联合举办，吸引多个部委、地方领导，越南典型企业，以及美国集团、金融机构、投资基金和投资贸易促进机构代表参加。
 
@@ -1022,13 +1072,13 @@ T﻿胡志明市公安厅厅长梅煌中将在出征仪式上发表讲话。图�
 
 12月16日，胡志明市越南祖国阵线委员会举行了2025—2030年任期第四次会议暨2026年阵线工作总结会议。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_16/1-pho-chu-tich-tong-thu-ky-uy-ban-trung-uong-mttq-viet-nam-ha-thi-nga-trao-huan-chuong-lao-dong-hang-nhat-den-nguyen-pho-chu-tich-uy-ban-mttq-viet-nam-tphcm-nguyen-thi-kim-thuy-5414-6119.jpg?w=1200&ssl=1&quality=75" alt="越南祖国阵线中央委员会副主席兼秘书长何氏娥向胡志明市越南祖国阵线委员会原副主席阮氏金翠颁发一等劳动勋章。图：越勇"></div><p align="center"><em>越南祖国阵线中央委员会副主席兼秘书长何氏娥向胡志明市越南祖国阵线委员会原副主席阮氏金翠颁发一等劳动勋章。图：越勇</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_16%2F1-pho-chu-tich-tong-thu-ky-uy-ban-trung-uong-mttq-viet-nam-ha-thi-nga-trao-huan-chuong-lao-dong-hang-nhat-den-nguyen-pho-chu-tich-uy-ban-mttq-viet-nam-tphcm-nguyen-thi-kim-thuy-5414-6119.jpg&q=75" alt="越南祖国阵线中央委员会副主席兼秘书长何氏娥向胡志明市越南祖国阵线委员会原副主席阮氏金翠颁发一等劳动勋章。图：越勇"></div><p align="center"><em>越南祖国阵线中央委员会副主席兼秘书长何氏娥向胡志明市越南祖国阵线委员会原副主席阮氏金翠颁发一等劳动勋章。图：越勇</em></p>
 
 党中央委员、越南祖国阵线中央委员会副主席兼秘书长何氏娥；党中央委员、胡志明市市委副书记、市人委会主席黎国峰；党中央委员、胡志明市市委副书记、市祖国阵线及各社政团体党委书记、市越南祖国阵线委员会主席阮福禄等出席会议。
 
 越南祖国阵线中央委员会副主席兼秘书长何氏娥在会上作指导讲话时，高度评价2026年胡志明市各级祖国阵线系统作出的积极努力，指出胡志明市取得的整体发展成就中，凝聚着市祖国阵线系统的重要贡献。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_16/3-dong-chi-nguyen-phuoc-loc-trao-bang-khen-cua-uy-ban-trung-uong-mttq-viet-nam-den-tap-the-ca-nhan-751-3198.jpg?w=1200&ssl=1&quality=75" alt="2-Đồng chí Lê Quốc Phong trao cờ thi đua của Ủy ban MTTQ Việt Nam TPHCM.jpg"></div><p align="center"><em>2-Đồng chí Lê Quốc Phong trao cờ thi đua của Ủy ban MTTQ Việt Nam TPHCM.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_16%2F3-dong-chi-nguyen-phuoc-loc-trao-bang-khen-cua-uy-ban-trung-uong-mttq-viet-nam-den-tap-the-ca-nhan-751-3198.jpg&q=75" alt="2-Đồng chí Lê Quốc Phong trao cờ thi đua của Ủy ban MTTQ Việt Nam TPHCM.jpg"></div><p align="center"><em>2-Đồng chí Lê Quốc Phong trao cờ thi đua của Ủy ban MTTQ Việt Nam TPHCM.jpg</em></p>
 
 ﻿黎国峰同志颁发胡志明市越南祖国阵线委员会的竞赛锦旗。图：越勇
 
@@ -1036,7 +1086,7 @@ T﻿胡志明市公安厅厅长梅煌中将在出征仪式上发表讲话。图�
 
 胡志明市市委副书记、市越南祖国阵线委员会主席阮福禄在认真吸纳上级指示精神时肯定，市越南祖国阵线委员会系统将继续提高社会监督与建言献策质量，将发扬民主与履行代表职能、依法维护人民群众合法正当权益紧密结合起来。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_16/3-dong-chi-nguyen-phuoc-loc-trao-bang-khen-cua-uy-ban-trung-uong-mttq-viet-nam-den-tap-the-ca-nhan-7211-6534.jpg?w=1200&ssl=1&quality=75" alt="3-Đồng chí Nguyễn Phước Lộc trao Bằng khen của Ủy ban Trung ương MTTQ Việt Nam đến tập thể, cá nhân.jpg"></div><p align="center"><em>3-Đồng chí Nguyễn Phước Lộc trao Bằng khen của Ủy ban Trung ương MTTQ Việt Nam đến tập thể, cá nhân.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_16%2F3-dong-chi-nguyen-phuoc-loc-trao-bang-khen-cua-uy-ban-trung-uong-mttq-viet-nam-den-tap-the-ca-nhan-7211-6534.jpg&q=75" alt="3-Đồng chí Nguyễn Phước Lộc trao Bằng khen của Ủy ban Trung ương MTTQ Việt Nam đến tập thể, cá nhân.jpg"></div><p align="center"><em>3-Đồng chí Nguyễn Phước Lộc trao Bằng khen của Ủy ban Trung ương MTTQ Việt Nam đến tập thể, cá nhân.jpg</em></p>
 
 ﻿阮福禄同志向先进集体和个人颁发越南祖国阵线中央委员会奖状。图：越勇
 
@@ -1046,7 +1096,7 @@ T﻿胡志明市公安厅厅长梅煌中将在出征仪式上发表讲话。图�
 
 坚持民主、纪律与法治相结合。不断扩大基层民主，积极促进社会对话，同时强化执行纪律、坚持法治至上并尊重合理差异。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_16/4-cac-tap-the-duoc-tang-co-thi-dua-7664-654.jpg?w=1200&ssl=1&quality=75" alt="4-Các tập thể được tặng cờ thi đua.jpg"></div><p align="center"><em>4-Các tập thể được tặng cờ thi đua.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_16%2F4-cac-tap-the-duoc-tang-co-thi-dua-7664-654.jpg&q=75" alt="4-Các tập thể được tặng cờ thi đua.jpg"></div><p align="center"><em>4-Các tập thể được tặng cờ thi đua.jpg</em></p>
 
 ﻿荣获竞赛锦旗的集体代表。图：越勇
 
@@ -1075,30 +1125,6 @@ T﻿胡志明市公安厅厅长梅煌中将在出征仪式上发表讲话。图�
 指委会还要求加强信息发布和宣传，向民众普及应对寒冷、严寒天气的技能，保持值班制度，并定期向国家民事防护指委会报告情况。
 
 標籤：北部各省市、严寒、极寒、冰冻、霜冻、冷空气、国家气象水文预报中心、清化省、国家民事防护指委会、西贡解放日报
-
-
----
-### 党中央总书记、国家主席苏林会见美国总统唐纳德·特朗普
-
-*2026-12-16 16:18*
-
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_16/potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-phien-thao-luan-so-2-hoi-nghi-thuong-dinh-g20-9222742-867-1430.jpg?w=1200&ssl=1&quality=75" alt="党中央总书记、国家主席苏林会见美国总统唐纳德·特朗普。图自越通社"></div><p align="center"><em>党中央总书记、国家主席苏林会见美国总统唐纳德·特朗普。图自越通社</em></p>
-
-据越通社特派记者报道，党中央总书记、国家主席苏林在美国佛罗里达州迈阿密市出席二十国集团（G20）领导人峰会期间，于当地时间12月15日会见了美国总统唐纳德·特朗普。
-
-党中央总书记、国家主席苏林感谢美国邀请越南出席2026年G20峰会，祝贺美国成功担任G20轮值主席国，高度评价美国在经济增长、创新和共同繁荣方面提出的倡议和优先事项，并强调越南愿为国际社会的共同努力作出积极、负责任的贡献。
-
-党中央总书记、国家主席苏林高度评价特朗普总统本人为两国关系发展所发挥的作用和作出的贡献，强调越南高度重视对美关系，希望继续推动两国全面战略伙伴关系不断向更深层次、更务实、更有效和可持续的方向发展。
-
-两国领导人一致认为，关于完成互惠、公平和平衡贸易协定（ART）谈判的联合声明是双边经贸关系中的重要里程碑；双方同意尽早完成签署和有效实施该协定所需的各项手续。
-
-特朗普总统对苏林总书记、国家主席出席G20峰会表示欢迎，表达了对越南国家和人民的喜爱，高度评价越南经济社会发展取得的成就以及国际地位的不断提升。
-
-特朗普总统高度评价越南为推动双边经贸关系发展所展现的诚意和作出的切实努力，欢迎两国企业达成大额合同和协议，并相信完成ART协定谈判将为双方开辟更多新的合作机遇。
-
-借此机会，苏林总书记、国家主席再次诚挚邀请特朗普总统及夫人访问越南，出席在富国举行的2027年亚太经合组织（APEC）领导人会议周，并希望美国支持越南成功举办2027 APEC“越南年”。特朗普总统感谢邀请，表示支持越南成功举办2027 APEC“越南年”，并希望早日再次访问越南。
-
-標籤：党中央总书记、国家主席、苏林、美国总统、唐纳德·特朗普、二十国集团（G20）领导人峰会、佛罗里达州迈阿密市、越美全面战略伙伴关系、2027 APEC“越南年”、富国
 
 
 ---

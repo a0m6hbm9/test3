@@ -146,67 +146,11 @@
 
 
 ---
-### The Cats turun tanpa lapan tonggak, Aidil tetap optimis
-
-*2026-12-15 15:13｜Shafik Ahmad*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FIMG_2975.JPG.jpeg&q=75"></div>
-
-HO CHI MINH, 15 Dis: Kuching City FC berdepan cabaran getir apabila terpaksa turun tanpa khidmat lapan pemain menjelang aksi menentang Ho Chi Minh City FC dalam saingan Kumpulan A ASEAN Shopee Cup di Vietnam.
-
-Ketua jurulatihnya Aidil Sharin Sahak, mengakui ketiadaan beberapa tonggak utama memberi cabaran besar kepada persiapan pasukan, terutama apabila beraksi di gelanggang lawan.
-
-Bagaimanapun, beliau menegaskan situasi itu bukan alasan untuk skuad The Cats memberikan persembahan kurang memberangsangkan, sebaliknya tetap yakin dengan kemampuan pemain yang tersedia.
-
-“Beraksi di tempat lawan sememangnya bukan sesuatu yang mudah kerana setiap pasukan mempunyai kekuatan tersendiri, lebih-lebih lagi apabila bermain di laman sendiri.
-
-“Kami tidak mempunyai semua pemain terbaik, tetapi itu bukan alasan. Saya percaya kepada pemain yang ada dan mereka yang diturunkan esok pasti akan memberikan komitmen 100 peratus serta persembahan terbaik,” katanya.
-
-Pengendali dari Singapura itu berkata demikian pada sidang media pra perlawanan di Ho Chi Minh pada Selasa.
-
-Menurut Aidil, lapan pemain tidak dapat diturunkan bagi perlawanan itu, termasuk dua pemain yang masih belum dapat menyertai pasukan di Vietnam meskipun urusan berkaitan kehadiran mereka sebelum ini dijangka diselesaikan.
-
-Beliau mengakui keadaan itu menyukarkan tugas kejurulatihan, khususnya dalam merancang persiapan apabila status ketersediaan pemain masih belum dapat dipastikan.
-
-“Sebagai jurulatih, bukan mudah untuk membuat persiapan apabila kita tidak mempunyai pemain yang diperlukan dan pada masa sama tidak mengetahui sama ada mereka boleh diturunkan atau sebaliknya.
-
-“Apa pun saya tetap percaya kepada pemain yang ada bersama pasukan ketika ini kerana mereka sudah bersedia dan kami akan memberikan yang terbaik untuk memastikan kedudukan dalam kumpulan terus terpelihara,” katanya.
-
-Justeru, Kuching City perlu memanfaatkan sepenuhnya kekuatan pemain sedia ada bagi menghadapi cabaran Ho Chi Minh City FC, dalam usaha membawa pulang keputusan positif dari bumi Vietnam. — TVS
-
-
----
-### Bapa maut dalam pertengkaran dengan anak
-
-*2026-12-15 14:40｜TVS*
-
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2021/06/logo-polis-pdrm.jpg?w=800&ssl=1&quality=75"></div>
-
-GEORGE TOWN, 15 Dis: Seorang lelaki maut dipercayai selepas terbabit dalam pertengkaran dengan anak lelakinya di sebuah rumah di Lebuh Carnarvon di sini hari ini.
-
-Dalam kejadian itu, mangsa berusia 60 tahun ditemukan mengalami kecederaan dan terbaring berhampiran sebuah kerusi ketika pasukan polis tiba selepas menerima panggilan kecemasan kira-kira pukul 7 malam.
-
-Ketua Polis Daerah Timur Laut, Asisten Komisioner (ACP) Abdul Rozak Muhammad berkata, pihaknya menerima maklumat berhubung insiden pergaduhan membabitkan mangsa dengan suspek berusia 30 tahun.
-
-“Semasa anggota polis tiba, pergaduhan itu sudah selesai.
-
-“Pemeriksaan lanjut oleh pihak hospital kemudian mengesahkan mangsa meninggal dunia di lokasi kejadian,” katanya kepada pemberita hari ini.
-
-Menurut Abdul Rozak, ahli keluarga lain termasuk abang dan adik suspek yang berada di rumah turut menyaksikan kejadian berkenaan.
-
-“Namun, setakat ini punca kejadian masih belum dikenal pasti dan berada dalam siasatan,” katanya.
-
-Beliau berkata, suspek yang mempunyai 10 rekod jenayah lampau termasuk lima rekod berkaitan dadah berjaya diberkas sejurus selepas kejadian.
-
-Kes disiasat mengikut Seksyen 302 Kanun Keseksaan kerana membunuh. – TVS
-
-
----
 ### Sharbini dilantik Pengerusi PETROS berkuat kuasa 1 Disember
 
 *2026-12-16 02:19｜Saibi Gi*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-16T101333.243.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-16T101333.243.png&q=75"></div>
 
 KUCHING, 16 Dis: Bekas Ketua Pegawai Eksekutif Kumpulan Sarawak Energy Berhad, Datuk Sharbini Suhaili dilantik sebagai Pengerusi Lembaga Pengarah Petroleum Sarawak Berhad (PETROS), berkuat kuasa 1 Disember 2026.
 
@@ -248,11 +192,35 @@ Pemeriksaan berkala terhadap komponen motosikal termasuk rantai, tayar, brek dan
 
 
 ---
+### 匿名专页涉嫌恶意诽谤 叶耀星报警捍卫名誉
+
+*2026-12-16 08:43｜Siaw Yan*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F11%2FWhatsApp-Image-2026-11-25-at-1.10.42-PM-1.jpeg&q=75"></div>
+
+（古晋16日讯）哥打圣淘沙区候任议员叶耀星针对一个匿名脸书专页发布涉嫌恶意诽谤的帖文向警方报案，并要求警方援引刑事法典第500条文（刑事诽谤）展开调查。
+
+叶耀星今日发文告指出，有关帖文含有不实指控，意图损害其个人诚信、名誉，以及作为哥打圣淘沙区民选代议士的公信力。
+
+除了报警，他也已向大马通讯及多媒体委员会（MCMC）正式投诉，要求查明有关脸书专页的拥有人、管理员及幕后操作者的身份，以便对相关责任人采取法律行动。
+
+他强调，绝不容忍卑劣的政治手段、恶意抹黑，以及蓄意在社交媒体散播不实信息的行为。
+
+“言论自由并不意味着任何人有权不负责任地发布损害他人名誉且毫无根据的指控。躲在匿名账号背后的人，不应以为自己可以逃避法律责任。”
+
+他表示，将毫不犹豫地对任何发布或进一步传播有关诽谤性内容的人士采取法律行动。
+
+此外，叶耀星指出，第13届砂选举已经落幕，人民也已赋予代议士明确的服务委托，如今应放下政治攻击，专注于接下来的工作。
+
+他强调，其首要任务始终是推动哥打圣淘沙区的发展、改善民众福祉，以及促进砂持续进步。
+
+
+---
 ### FAM teliti insiden di Kuching selepas Kongres ke-62
 
 *2026-12-15 23:08｜Bernama*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-6-4.png?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-6-4.png?w=800&ssl=1&quality=75"></div>
 
 KUALA LUMPUR, 16 Dis: Persatuan Bolasepak Malaysia (FAM) akan mengadakan mesyuarat Jawatankuasa Tatatertib bagi meneliti insiden kekecohan ketika aksi separuh akhir kedua Piala FA antara Kuching City FC dan Selangor FC di Stadium Taha Ariffin, Kuching, Sarawak pada 8 Nov lepas, sejurus selepas Kongres Tahunan FAM Ke-62 pada 29 Dis ini.
 
@@ -263,6 +231,30 @@ Untuk rekod, Mesyuarat Jawatankuasa Eksekutif FAM Keenam bagi baki Penggal 2025�
 Sehubungan dengan itu, notis mesyuarat telah dikeluarkan pada Rabu, 30 Sept tahun ini, iaitu 90 hari sebelum Kongres Tahunan FAM Ke-62 yang dijadualkan berlangsung pada 29 Dis ini.
 
 Justeru, sebaik sahaja pelantikan barisan ahli baharu Jawatankuasa Tatatertib FAM mendapat kelulusan kongres, jawatankuasa berkenaan akan mengadakan mesyuarat dalam kadar segera bagi meneliti laporan serta membincangkan insiden kekecohan yang berlaku di Kuching.-TVS
+
+
+---
+### Komitmen parti komponen kerajaan perpaduan terutama GPS, GRS terhadap kepimpinan PM Anwar kekal kukuh - Fahmi
+
+*2026-12-15 23:16｜更新：2026-12-15 23:18｜Bernama*
+
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/10/WATERMARK-TVS-DO-NOT-DELETE-2026-10-10T142204.104.jpg?w=800&ssl=1&quality=75"></div>
+
+PUTRAJAYA, 16 Dis: Komitmen parti komponen dalam Kerajaan Perpaduan terhadap kepimpinan Perdana Menteri Datuk Seri Anwar Ibrahim kekal kukuh tanpa sebarang perubahan pendirian setakat ini.
+
+Pengarah Komunikasi Pakatan Harapan (PH) Datuk Seri Fahmi Fadzil berkata ini termasuk Gabungan Parti Sarawak (GPS) dan Gabungan Rakyat Sabah (GRS).
+
+“Pada waktu ini, komitmen daripada parti-parti komponen, termasuk daripada GPS dan GRS, kepada Perdana Menteri Datuk Seri Anwar Ibrahim, itu sangat jelas dan sangat kukuh. Jadi tidak ada apa-apa perubahan dari segi itu,” katanya selepas mesyuarat Majlis Setiausaha PH di sini malam Selasa.
+
+Beliau berkata demikian kepada pemberita ketika ditanya tentang kestabilan Kerajaan Perpaduan.
+
+Ditanya mengenai pendirian UMNO terhadap kerajaan, Fahmi berkata setakat ini pihaknya tidak menerima sebarang maklumat berhubung perubahan pendirian parti itu.
+
+Sementara itu, Fahmi berkata mesyuarat malam Selasa merupakan pertemuan rutin mingguan dan bukannya mesyuarat luar biasa atau tergempar.
+
+Beliau berkata antara fokus perbincangan ialah pemantapan pentadbiran parti di peringkat pusat, negeri hingga peringkat Parlimen sebagai persiapan menghadapi Pilihan Raya Umum ke-16 (PRU16).
+
+“Kita juga membincangkan aspek-aspek seperti jentera, komunikasi dan persiapan secara umum menuju PRU16 yang dijangka, insya-Allah, mungkin hujung tahun depan,” katanya. -TVS
 
 
 ---
@@ -348,35 +340,11 @@ Corsair集团总部位于泰国曼谷，并在荷兰设有欧洲总部，目前�
 
 
 ---
-### 匿名专页涉嫌恶意诽谤 叶耀星报警捍卫名誉
-
-*2026-12-16 08:43｜Siaw Yan*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F11%2FWhatsApp-Image-2026-11-25-at-1.10.42-PM-1.jpeg&q=75"></div>
-
-（古晋16日讯）哥打圣淘沙区候任议员叶耀星针对一个匿名脸书专页发布涉嫌恶意诽谤的帖文向警方报案，并要求警方援引刑事法典第500条文（刑事诽谤）展开调查。
-
-叶耀星今日发文告指出，有关帖文含有不实指控，意图损害其个人诚信、名誉，以及作为哥打圣淘沙区民选代议士的公信力。
-
-除了报警，他也已向大马通讯及多媒体委员会（MCMC）正式投诉，要求查明有关脸书专页的拥有人、管理员及幕后操作者的身份，以便对相关责任人采取法律行动。
-
-他强调，绝不容忍卑劣的政治手段、恶意抹黑，以及蓄意在社交媒体散播不实信息的行为。
-
-“言论自由并不意味着任何人有权不负责任地发布损害他人名誉且毫无根据的指控。躲在匿名账号背后的人，不应以为自己可以逃避法律责任。”
-
-他表示，将毫不犹豫地对任何发布或进一步传播有关诽谤性内容的人士采取法律行动。
-
-此外，叶耀星指出，第13届砂选举已经落幕，人民也已赋予代议士明确的服务委托，如今应放下政治攻击，专注于接下来的工作。
-
-他强调，其首要任务始终是推动哥打圣淘沙区的发展、改善民众福祉，以及促进砂持续进步。
-
-
----
 ### 诗巫跨年倒数庆典 2000荧光棒点亮夜空
 
 *2026-12-16 08:37｜Siaw Yan*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-41-1.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-41-1.png?w=800&ssl=1&quality=75"></div>
 
 （诗巫16日讯）诗巫市议会将于本月31日举办2027年跨年倒数庆典，届时将派发2000支星形荧光棒予现场民众，为跨年活动增添欢乐气氛。
 
@@ -393,30 +361,6 @@ Corsair集团总部位于泰国曼谷，并在荷兰设有欧洲总部，目前�
 庆典的重头戏是午夜零时上演的音乐烟花秀，届时民众将伴随璀璨烟花与音乐，共同迎接2027年的到来。
 
 与此同时，刘芳菱指出，活动期间，布章苏东路将不会实施封路措施。她也呼吁民众提早抵达现场，以避开交通拥堵，并方便寻找停车位。
-
-
----
-### Polis kenal pasti dua lagi dalang sindiket dadah Devid Udin - JSJN
-
-*2026-12-15 14:34｜TVS*
-
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/IMG_1189.jpg?w=800&ssl=1&quality=75"></div>
-
-JAKARTA, 15 Dis: Polis Diraja Malaysia (PDRM) mengenal pasti dua lagi individu di Sabah yang dipercayai menjadi dalang utama sindiket penyeludupan dadah yang turut membabitkan suspek utama, Devid Udin.
-
-Pengarah Jabatan Siasatan Jenayah Narkotik (JSJN) Bukit Aman Datuk Hussein Omar Khan berkata, kedua-dua individu itu dipercayai merupakan dalang sebenar sindiket berkenaan, manakala Devid bukan individu utama yang mengendalikan operasi tersebut.
-
-Beliau berkata, maklumat lanjut mengenai identiti kedua-dua individu itu akan dikongsi pada sidang media selepas delegasi JSJN pulang ke Malaysia.
-
-“Memang ada ‘mastermind’ lain lagi yang telah kita kenal pasti, iaitu dua orang di Sabah sendiri. Perincian mengenai mereka akan kita kongsi pada sidang media apabila kita pulang nanti,” katanya selepas pertemuan dengan Badan Siasatan Jenayah Polis Indonesia (Bareskrim) di sini hari ini.
-
-Hussein berkata, siasatan turut mendapati sindiket dadah yang beroperasi di Sabah mempunyai kaitan dengan rangkaian sindiket dadah di Kalimantan Utara, Indonesia.
-
-Beliau berkata, perkongsian maklumat dan risikan antara PDRM dengan Polis Republik Indonesia (Polri) sedang dipergiat bagi mengenal pasti hubungan serta peranan individu yang terlibat dalam rangkaian penyeludupan dadah rentas sempadan itu.
-
-Katanya, siasatan lanjut diperlukan bagi mengukuhkan bukti berhubung hubungan antara sindiket di kedua-dua negara, termasuk mengenal pasti individu yang bertindak sebagai penghubung dalam rangkaian berkenaan.
-
-Hussein mengetuai delegasi JSJN Bukit Aman ke Jakarta bagi urusan penyerahan Devid oleh pihak Polis Indonesia yang dijadualkan berlangsung esok. -TVS
 
 
 ---
@@ -472,7 +416,7 @@ Hussein mengetuai delegasi JSJN Bukit Aman ke Jakarta bagi urusan penyerahan Dev
 
 *2026-12-16 05:20｜Siaw Yan*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-16T101333.243.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-16T101333.243.png&q=75"></div>
 
 （古晋16日讯）砂能源公司前集团首席执行员拿督沙比尼获委任为砂石油公司（PETROS）董事局主席，并于本月1日正式履新。
 
@@ -496,7 +440,7 @@ Hussein mengetuai delegasi JSJN Bukit Aman ke Jakarta bagi urusan penyerahan Dev
 
 *2026-12-16 05:14｜Jeeridyne*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/ace3ded4-6caf-4719-b1e4-6e18165f2fe6.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2Face3ded4-6caf-4719-b1e4-6e18165f2fe6.webp&q=75"></div>
 
 （哥打三马拉汉16日讯）砂大争取近30年的自设教学医院即将实现，预计有关设施将在2027年底或2028年初正式投入运作。
 
@@ -524,7 +468,7 @@ Hussein mengetuai delegasi JSJN Bukit Aman ke Jakarta bagi urusan penyerahan Dev
 
 *2026-12-16 04:50｜Jeeridyne*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2023/12/PIXX-20231222-ENVATO-SCAM.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2023%2F12%2FPIXX-20231222-ENVATO-SCAM.jpg&q=75"></div>
 
 （古晋16日讯）一名41岁男子坠入网上招标采购便携式储能电源的诈骗陷阱，先后进行6次银行转账，最终损失12万2000令吉。
 

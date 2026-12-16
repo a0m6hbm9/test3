@@ -1,3 +1,47 @@
+### 本地30天内拦截2200万次网安威胁 制造业漏洞多成攻击目标
+
+*2026-12-16 23:14｜周岳翔*
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/ca0b8cae583a3bbd0b510c363c016cce0896ee721881b44c82c8931bfc77f4dc?w=800&ssl=1&quality=75" alt="区域其他国家之中，马来西亚和印度尼西亚过去30天拦截的网络安全威胁更多，分别有4900万次和4800万次，泰国有2400万次。菲律宾（1800万次）和越南（850万次）的次数则少于新加坡。 （示意图）"></div><p align="center"><em>区域其他国家之中，马来西亚和印度尼西亚过去30天拦截的网络安全威胁更多，分别有4900万次和4800万次，泰国有2400万次。菲律宾（1800万次）和越南（850万次）的次数则少于新加坡。 （示意图）</em></p>
+
+过去30天，新加坡共拦截2200万次网络安全威胁，平均每分钟阻拦的网络进攻达480次。制造业、银行金融业和电信业是最常遭受攻击的行业。
+
+美国网络安全公司Fortinet星期三（12月16日）在本地举行的媒体简报会上，披露上述数据。
+
+区域其他国家之中，马来西亚和印度尼西亚过去30天拦截的 网络安全 威胁更多，分别有4900万次和4800万次，泰国有2400万次。菲律宾（1800万次）和越南（850万次）的次数则少于新加坡。
+
+Fortinet亚太区安全情报高级总监弗劳尔（Scott Flower）接受《联合早报》采访时说，漏洞数量与攻击之间存在直接关系，哪个行业的漏洞多，攻击者就会被吸引，好像飞蛾扑火。
+
+他判断， 制造业 成为攻击目标，很可能是因为不法分子发现这个行业过去30天出现较多漏洞。不法分子一旦攻破系统，就能勒索制造企业，逼它们支付赎金或听从摆布。
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/a9c4b054d4726450c37a81bf433ba719396039a61093193562545568c892d3e9?w=800&ssl=1&quality=75" alt="Parking.sg资料外泄前已发现相关漏洞 修复后未排查其他功能"></div><p align="center"><em>Parking.sg资料外泄前已发现相关漏洞 修复后未排查其他功能</em></p>
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/6005e8cff79c0d78f5f12ee37efea37ec8b7dd628d45fadebd62524fef90ecc1?w=800&ssl=1&quality=75" alt="曾兄弟集团遇网安事故 约8万客户个资或外泄"></div><p align="center"><em>曾兄弟集团遇网安事故 约8万客户个资或外泄</em></p>
+
+弗劳尔指出，各行业今年遭受的攻击都比去年多， 人工智能 是推手之一。它不仅让人更快地发现新漏洞，也让不法分子能更快地写出利用漏洞的程序。
+
+问及发动攻击的究竟是犯罪集团还是个人时，弗劳尔相信两者皆有。在他看来，网络犯罪如今更像一条供应链：犯罪集团搭建并出租基础设施，专门的供应商出售窃取的登录凭证、网络访问权限和攻击工具，实际下手干案的往往是个人或小团伙。
+
+他说，许多在前线动手的人并非主谋，有些是受雇或受骗的；在东南亚部分地区的诈骗园区，有些人更是遭人口贩卖后被迫参与。
+
+弗劳尔指出，人工智能降低了入行门槛，技术能力有限的人也能以多种语言，大规模发动更逼真的钓鱼、冒充和 诈骗 活动。“网络犯罪正变得成本更低、速度更快、作案更产业化。”
+
+他强调，犯罪网络跨境运作，没有一家企业或一个国家能独力应对，业界、执法机构和政府必须共享情报，才能瓦解不法分子所依赖的基础设施和服务。
+
+Fortinet星期三发布2027年网络安全预测报告则警告，当机构授权人工智能代理检索信息、使用应用和执行任务时，也就赋予了它们某种访问权限，而这正是攻击者试图利用的目标。即使没有传统的软件漏洞，AI代理本身也可能成为攻击目标。
+
+Fortinet新加坡和文莱区主管黄晓慧说，机构的当务之急是对人工智能的实际使用设下明确管控，掌握内部用了哪些AI代理、它们能接触哪些数据和系统，以及获授权执行哪些操作。
+
+她指出，安全团队也须全面掌握网络、终端设备、云端和安全运营的情况，才能串联各种迹象、排定威胁的处理次序并迅速应对。“由于事故造成的干扰可能通过供应商和相互连接的业务扩散，机构应梳理本身的依赖关系，并测试如何维持关键服务。”
+
+网络安全事件近期呈大幅增加的趋势。 新加坡网络安全局 11月13日所披露的数据显示，9月以来接获通报的网安事件月均数目，是1月至8月的三倍。
+
+数码发展及新闻部长 杨莉明 12月11日在一场公开活动中表明，这些网袭似乎不是针对新加坡，而是全球出现一波随机性攻击浪潮，我国也卷入其中。政府已呼吁各方立即采取行动，并承诺与各界紧密合作，共同应对网安挑战。
+
+標籤：网络安全、企业、网络攻击、制造业、新加坡网络安全局
+
+
+---
 ### Parking.sg资料外泄前已发现相关漏洞 修复后未排查其他功能
 
 *2026-12-16 22:28｜林煇智*
@@ -352,7 +396,7 @@ Meta早前也针对非洲西部的诈骗中心展开联合执法行动，封闭�
 
 *2026-12-16 18:32｜董柏汝*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8e103232e1329e19bd033b9f2f60da6e9b6e8cf38bb62c3860f190f7dd5757f4%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="根据控状，46岁的儿子陈伟明使用一把螺丝起子，捅了79岁父亲陈国通数下，导致后者紧急送院。这起捅人案发生在武吉巴督附近竹林路（Chu Lin Road）的一间半独立式洋房。 （邬福梁摄）"></div><p align="center"><em>根据控状，46岁的儿子陈伟明使用一把螺丝起子，捅了79岁父亲陈国通数下，导致后者紧急送院。这起捅人案发生在武吉巴督附近竹林路（Chu Lin Road）的一间半独立式洋房。 （邬福梁摄）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/8e103232e1329e19bd033b9f2f60da6e9b6e8cf38bb62c3860f190f7dd5757f4?w=800&ssl=1&quality=75" alt="根据控状，46岁的儿子陈伟明使用一把螺丝起子，捅了79岁父亲陈国通数下，导致后者紧急送院。这起捅人案发生在武吉巴督附近竹林路（Chu Lin Road）的一间半独立式洋房。 （邬福梁摄）"></div><p align="center"><em>根据控状，46岁的儿子陈伟明使用一把螺丝起子，捅了79岁父亲陈国通数下，导致后者紧急送院。这起捅人案发生在武吉巴督附近竹林路（Chu Lin Road）的一间半独立式洋房。 （邬福梁摄）</em></p>
 
 在洋房住家起冲突，46岁儿子用螺丝起子把79岁老父捅至重伤，老母疑为阻止儿子也当场挂彩，两老一同送院。儿子事后被捕，并已于星期一（12月14日）在持危险武器 蓄意伤人 的罪名下被控。
 
@@ -364,9 +408,9 @@ Meta早前也针对非洲西部的诈骗中心展开联合执法行动，封闭�
 
 邻居林先生（70岁，永合租车公司老板）受访时说，事发当晚8时许，他看到三四辆警车停在涉事私宅门口，直至隔天凌晨3时仍未离开。林先生表示，他出于好奇出门查看，但由于案件发生在洋房内，他不清楚事情的导火索和经过。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff6cb9b6ea9474188844e5f74068c21df9c791f30f6d1006f93c7cdc5c99726d1&q=75" alt="持剪刀捅室友致重伤 无业汉判监18个月"></div><p align="center"><em>持剪刀捅室友致重伤 无业汉判监18个月</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/f6cb9b6ea9474188844e5f74068c21df9c791f30f6d1006f93c7cdc5c99726d1?w=800&ssl=1&quality=75" alt="持剪刀捅室友致重伤 无业汉判监18个月"></div><p align="center"><em>持剪刀捅室友致重伤 无业汉判监18个月</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F599caaba3afb86735e7bf2879e46340bc9c7019a70fc23576c9111121e5defaf&q=75" alt="与兄弟吵架警上门 男子踢咬两警员监六月"></div><p align="center"><em>与兄弟吵架警上门 男子踢咬两警员监六月</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/599caaba3afb86735e7bf2879e46340bc9c7019a70fc23576c9111121e5defaf?w=800&ssl=1&quality=75" alt="与兄弟吵架警上门 男子踢咬两警员监六月"></div><p align="center"><em>与兄弟吵架警上门 男子踢咬两警员监六月</em></p>
 
 “我时常看到儿子进出洋房，相信是与父母同住。”
 
@@ -386,61 +430,25 @@ Meta早前也针对非洲西部的诈骗中心展开联合执法行动，封闭�
 
 
 ---
-### BTS重返狮城掀消费热潮 料吸引逾10万海外旅客
+### 国民党立院党团要求明年3月中前提名总统候选人
 
-*2026-12-16 18:26｜郭跃男*
+*2026-12-16 23:11｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/52a40614372936b3423008a7c8e95a92193c193639da3277cd5106807921e879?w=800&ssl=1&quality=75" alt="韩国男团BTS演唱会尚未开唱，全岛已掀起追星热潮，乌节中央城（Orchard Central）也推出BTS主题购物与打卡活动。 （陈渊庄摄）"></div><p align="center"><em>韩国男团BTS演唱会尚未开唱，全岛已掀起追星热潮，乌节中央城（Orchard Central）也推出BTS主题购物与打卡活动。 （陈渊庄摄）</em></p>
+台湾在野的国民党在“九合一”地方选举中丢失六个县市后，其立法院党团发表声明，要求党中央在明年3月中旬前完成2028年总统选举参选人提名。
 
-韩国男团 BTS 时隔七年以完整阵容重返新加坡，将在国家体育场举行四场演唱会，预计吸引超过10万名海外旅客。演唱会尚未开始，粉丝的追星热潮已席卷全岛，带动旅游、酒店及餐饮等行业的生意。
+综合台湾TVBS新闻网、Yahoo新闻等媒体报道，国民党立院党团星期三（12月16日）召开“九合一”选举后首次党团大会，会后发表“台湾必须赢”决议声明，强调政党必须轮替、蓝白（民众党）必须合作，共推最具胜选机会的正副总统参选人，避免重演2024年在野党的分裂。
 
-新加坡旅游局 与BTS所属娱乐集团HYBE合作推出 “BTS The City Arirang Singapore” 大型全城粉丝体验活动，我国是这项计划在东南亚的首个也是唯一一站。活动涵盖粉丝村、快闪店、灯光装置和餐饮联名等，将持续至本月31日。
+声明要求国民党中央明年3月中旬前推出总统候选人，且候选人要与党中央共同提名不分区候选人名单及辅选团队。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/86a6729792ec21551da6b9110dda554d89c8b96584eecc577c8e700e5ae33bc8?w=800&ssl=1&quality=75" alt="不少粉丝经过推出BTS联名产品的商家时，纷纷驻足选购商品。（陈渊庄摄）"></div><p align="center"><em>不少粉丝经过推出BTS联名产品的商家时，纷纷驻足选购商品。（陈渊庄摄）</em></p>
+国民党团总召傅崐萁说，这次九合一选举是近20年来最艰困的选战，国民党没有原地踏步与沉浸忧伤的时间，必须深自检讨、即刻振作，尽快推进2028蓝白合与总统人选产生。
 
-旅游局休闲旅游活动署长郭特伊答复《联合早报》询问时说，这是我国历来为单一歌手或演唱团体举办的最大规模全岛粉丝活动。旅游局支持的休闲活动，海外旅客一般占参与者总人数的25%至30%，而这次BTS演唱会的海外需求非常强劲，预计将吸引逾10万名海外旅客。
+被问及是否曾就明年3月中旬前完成总统候选人提名一事与国民党主席郑丽文讨论，傅崐萁说，这是“党团自主”，党团汇整各方意见后，将向党中央、有意参选者及全台人民报告。
 
-圣淘沙名胜世界 的BTS粉丝村星期三（12月16日）开幕。来自菲律宾的杰姆（45岁，行政专员）和廷（39岁，行政专员）告诉记者，她们早上约9时30分前来排队时，入口处已有大概100人等候入场购买周边商品。
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/7b0c86c16100a90034216c2b85433f34aec3fa6622a91c2135c0f3e18ee23b10?w=800&ssl=1&quality=75" alt="庄慧良：国民党败选后的双重团结难题"></div><p align="center"><em>庄慧良：国民党败选后的双重团结难题</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Faf7c4467c45cc3d11e197f3bcae39c361d00dbb64fb469d6def732aa078152f9&q=75" alt="圣淘沙名胜世界的BTS粉丝村星期三（12月16日）开幕，吸引不少粉丝提早到场排队购买周边商品。（陈渊庄摄）"></div><p align="center"><em>圣淘沙名胜世界的BTS粉丝村星期三（12月16日）开幕，吸引不少粉丝提早到场排队购买周边商品。（陈渊庄摄）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/2502559c5fc7a6216488dba252475fe63ff0351d067114f2dc5e905c4b026b99?w=800&ssl=1&quality=75" alt="下午察：“燕子”挂帅2028年挑战赖清德？"></div><p align="center"><em>下午察：“燕子”挂帅2028年挑战赖清德？</em></p>
 
-“我们15日刚落地新加坡，便直奔国家美术馆的快闪店抢购限量球衣，当时大部分商品已经断货，所以今天再来排队。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9187487ca112577709d21720c9ac3e51a3db62740379bb3e0a5c6656d46ae9a1&q=75" alt="演唱会热潮带动经济 今年料为我国GDP贡献2.15亿元"></div><p align="center"><em>演唱会热潮带动经济 今年料为我国GDP贡献2.15亿元</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2Fb4d8a706e71899c44a3c9de24a760dd33566fcb1e6eea419cb1c7ba551342fab&q=75" alt="BTS易通卡12月8日推出 地铁站现排队人龙"></div><p align="center"><em>BTS易通卡12月8日推出 地铁站现排队人龙</em></p>
-
-杰姆说，在菲律宾，类似的活动通常集中在特定区域，但新加坡却是全城联动，让人忍不住买个不停：“这里简直就是ARMY（BTS粉丝的名称）的迪士尼乐园。”
-
-问及总共花了多少钱时，两人笑着摆手说：“千万别问，已经数不清也不敢算了。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb5fc9939e00900b3ed28c9266895af4d2fd9aa72c81799e1efbe36b86532226a&q=75" alt="BTS联名服饰虽有些要价上百元，但偶像的魅力仍吸引不少粉丝掏钱购买。（陈渊庄摄）"></div><p align="center"><em>BTS联名服饰虽有些要价上百元，但偶像的魅力仍吸引不少粉丝掏钱购买。（陈渊庄摄）</em></p>
-
-艾莎（44岁，公务员）与丈夫及两名分别为14岁和11岁的孩子，取消了原定的学校假期出国计划，改为预订BTS联名酒店配套，在本地宅度假。
-
-“平时带孩子来圣淘沙玩一天会很累，住在这里不仅方便休息，配套还附赠孩子们喜欢的环球影城和海洋馆门票。房间也充满惊喜，不仅有定制的BTS房卡和门牌，还送了一套包含马克杯在内的四件式限定礼盒。”
-
-本地BTS粉丝社团The Bora Dot今年8月公布一项针对2484名粉丝的调查结果，其中35岁至44岁的粉丝占34.8%，是占比最高的年龄层。
-
-像艾莎这样带动全家一起消费的“妈妈粉”相当常见。35岁的全职妈妈黄嘉莹也带着13岁、9岁和7岁的三个孩子，与表亲及其孩子一同来到粉丝村。
-
-黄嘉莹说，这次的演唱会和周边商品是她目前最大的开销。另外，这段时间与BTS联名的餐饮产品她也几乎都会入手。她笑称：“如果不是BTS，我可能不会买。”
-
-参与“BTS The City Arirang Singapore”计划的场地伙伴包括滨海湾花园、星耀樟宜、万态野生动物世界、国家美术馆、国家博物馆、New Bahru、圣淘沙名胜世界、圣淘沙发展局、加冷汇（The Kallang）和Zouk。
-
-从酒店住宿配套、奶茶、面包到交通卡，各式各样的BTS联名产品为粉丝提供了更多消费选择。
-
-为了纪念偶像重返新加坡，许家怡（42岁，公务员）至今已在这轮BTS相关活动中花费至少1000元，还不包括演唱会门票。
-
-她这个月除了在国家美术馆的快闪店购买周边商品，也参加了粉丝自办的活动，并购买联名面包和奶茶等。她说自己主要是为了收藏产品附赠的BTS周边商品，不喜欢吃的食品会转送给别人。
-
-参与联名活动的面包物语和土司工坊发言人受询时说，BTS独家联名产品的市场反响非常热烈。
-
-“我们一直在探索如何通过美食连接不同文化和不同年龄层的人们。我们希望将新加坡本地的经典美食推荐给更广泛的受众，同时打造出能够彰显社群凝聚力、文化交融与情感联结的独特体验。”
-
-BTS将在12月17日、19日、20日和22日举行演唱会，四场门票已全部售罄。
-
-標籤：演唱会、BTS、防弹少年团、消费、旅游、新加坡旅游局、圣淘沙、圣淘沙名胜世界
+標籤：国民党、总统选举、九合一选举
 
 
 ---
@@ -590,7 +598,7 @@ BTS将在12月17日、19日、20日和22日举行演唱会，四场门票已全�
 
 法新社引述台湾政府数据报道，台湾与日本2025年双边贸易额达849亿美元（1102亿新元），双向投资额则达30亿美元。台湾对日本出口的商品主要包括半导体、储存媒体和电脑；从日本进口的则包括半导体制造设备、电子产品所用化学品及汽车。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c190ecf6b4e418adbd138c8c0ef91a9e6c51efeae3ce4b991ac9895993b3db15?w=800&ssl=1&quality=75" alt="中日领导人简短交谈 中国外交部未回应向高市传递什么信息"></div><p align="center"><em>中日领导人简短交谈 中国外交部未回应向高市传递什么信息</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc190ecf6b4e418adbd138c8c0ef91a9e6c51efeae3ce4b991ac9895993b3db15&q=75" alt="中日领导人简短交谈 中国外交部未回应向高市传递什么信息"></div><p align="center"><em>中日领导人简短交谈 中国外交部未回应向高市传递什么信息</em></p>
 
 <div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/a572d75cde0c95dd7ae21a98fe5b9abf68626394bfcce499cc333bd8f685e561?w=800&ssl=1&quality=75" alt="高市G20与习近平握手 但发言时对中方严控稀土出口暗表不满"></div><p align="center"><em>高市G20与习近平握手 但发言时对中方严控稀土出口暗表不满</em></p>
 
@@ -741,26 +749,6 @@ Aivres则曾向总部位于新加坡的云服务商超速国际（Megaspeed）�
 气象台也预报，星期四（12月17日）晚8时至星期五（12月18日）晚8时，西藏东南部、宁夏南部、陕西南部、河南中南部和西部、湖北北部、湖南北部、安徽、江苏、川西高原北部等地部分地区，有中到大雪或雨夹雪。其中，陕西南部、湖北中西部、重庆东北部、湖南北部等地部分地区有暴雪（10至15毫米）。
 
 標籤：武汉、湖北、中国、天气
-
-
----
-### 四川第18座民用机场 乐山机场正式通航
-
-*2026-12-16 16:55｜联合早报*
-
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c459aa28655d723c3424596c7a431869e4a19e6c43ed31be5953dac3271c88ba?w=800&ssl=1&quality=75" alt="中国四川省的乐山机场星期三（12月16日）正式通航。图为乐山机场出发大厅（上）和到达大厅一角。 （中新社）"></div><p align="center"><em>中国四川省的乐山机场星期三（12月16日）正式通航。图为乐山机场出发大厅（上）和到达大厅一角。 （中新社）</em></p>
-
-中国四川省的乐山机场星期三（12月16日）正式通航，由杭州萧山国际机场起飞的川航3U6237次航班当天上午平稳降落。乐山由此成为四川省第18座民用运输机场，也是成都平原经济区唯一具备“公铁水空”全方式联运条件的综合交通节点。
-
-据新华社报道，乐山机场2022年8月开工建设，占地7000亩（653个足球场大小）、航站楼面积3万平方米，距离乐山市中心直线距离约14公里，按2035年旅客吞吐量260万人次、货邮吞吐量1.6万吨远景目标规划建设。
-
-航站楼综合体以“远航的舟楫”为设计意象，深度融合“山水嘉州”“云海峨眉”地域文化符号，通过优化采光、通风、节水等设计，系统性降低机场运行能耗。
-
-乐山机场一名负责人介绍，星期三开通了乐山到浙江杭州、乐山到湖北武汉往返航线，12月31日将开通乐山到云南西双版纳、乐山到河南郑州往返航线。今后，还将持续新开、加密优质航线，不断完善航线网络布局，计划2027年通航10个城市，并同步畅通航空货运通道。
-
-随着乐山机场的通航，“一张登机牌畅游乐山”惠民活动也在当地同步展开。其中，峨眉山景区、乐山大佛景区等多家景区，推出进港登机牌畅享半价或免首道门票的优惠。
-
-標籤：四川、机场
 
 
 ---
@@ -966,7 +954,7 @@ Aivres则曾向总部位于新加坡的云服务商超速国际（Megaspeed）�
 
 <div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/57e66389aa12e8e1f2647edf0e418b76f33f0facd86f7812476193a28e4bffb0?w=800&ssl=1&quality=75" alt="美国主场受冷落 G20领导人绕开特朗普"></div><p align="center"><em>美国主场受冷落 G20领导人绕开特朗普</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/1f90882ee0fb3ccdfd41f95601dd78a7b236e3c0cf0ab9f3b301c129c9677dfb?w=800&ssl=1&quality=75" alt="G20“全家福”暗藏玄机 “特朗普光环”辉映会场"></div><p align="center"><em>G20“全家福”暗藏玄机 “特朗普光环”辉映会场</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1f90882ee0fb3ccdfd41f95601dd78a7b236e3c0cf0ab9f3b301c129c9677dfb&q=75" alt="G20“全家福”暗藏玄机 “特朗普光环”辉映会场"></div><p align="center"><em>G20“全家福”暗藏玄机 “特朗普光环”辉映会场</em></p>
 
 镜头还拍到不少有趣的花絮，如官员在讲话者滔滔不绝时低头刷手机、特朗普不时闭目养神，以及意大利总理梅洛尼把10岁女儿的手绘图送给韩国总统李在明。梅洛尼的女儿是韩国流行音乐（K-pop）迷，她在图画中画了李在明夫妇，并用韩文表达对韩国的喜爱，让李在明非常惊喜。
 
@@ -1036,7 +1024,7 @@ BBC总裁布里廷本月早些时候说，即使串流平台用户不收看BBC�
 
 伯纳姆在美国迈阿密出席二十国集团（G20）峰会期间，接受英国新闻频道GB News采访时说：“我认为，我们必须务实看待这个问题。与欧洲建立更紧密的关系符合英国的长远利益。但我之所以有所保留，是因为我不知道2027年的欧洲会发生什么变化。”
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/1f90882ee0fb3ccdfd41f95601dd78a7b236e3c0cf0ab9f3b301c129c9677dfb?w=800&ssl=1&quality=75" alt="G20“全家福”暗藏玄机 “特朗普光环”辉映会场"></div><p align="center"><em>G20“全家福”暗藏玄机 “特朗普光环”辉映会场</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1f90882ee0fb3ccdfd41f95601dd78a7b236e3c0cf0ab9f3b301c129c9677dfb&q=75" alt="G20“全家福”暗藏玄机 “特朗普光环”辉映会场"></div><p align="center"><em>G20“全家福”暗藏玄机 “特朗普光环”辉映会场</em></p>
 
 <div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/e12513f4b3e6b4075248c53c6726e027a008d284390794b5fc0b6775eea600e1?w=800&ssl=1&quality=75" alt="伯纳姆：英国重返欧盟必先公投 不应回避入盟讨论"></div><p align="center"><em>伯纳姆：英国重返欧盟必先公投 不应回避入盟讨论</em></p>
 
@@ -1778,6 +1766,40 @@ Silicon Box携手联华电子 推动PLP方案商业化
 
 
 ---
+### 纽卡斯尔董事会批准探讨兴建新球场 或搬离圣詹姆斯公园
+
+*2026-12-16 22:54｜联合早报*
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/7ed61fe852ea0de4e7011978b87ccaaf26a64a0720a804be98e8b6bb6660f818?w=800&ssl=1&quality=75" alt="纽卡斯尔董事会已批准探讨在现有主场圣詹姆斯公园（图）附近兴建新球场的计划，整个项目预计可为英国经济带来超过20亿英镑的收入。 （法新社）"></div><p align="center"><em>纽卡斯尔董事会已批准探讨在现有主场圣詹姆斯公园（图）附近兴建新球场的计划，整个项目预计可为英国经济带来超过20亿英镑的收入。 （法新社）</em></p>
+
+（纽卡斯尔路透电） 英超 球队 纽卡斯尔 （Newcastle）星期三（12月16日）宣布，董事会已批准探讨在现有主场圣詹姆斯公园（St James’ Park）附近兴建新球场的计划。
+
+纽卡斯尔自1892年成立以来，134年一直以圣詹姆斯公园为主场。
+
+经过超过两年的可行性研究，球队已将拟议中的市中心发展计划“圣詹姆斯区”（St James’ Quarter）列为首选地点。这一区将涵盖现有球场及其北面的土地。
+
+纽卡斯尔指出，整个项目预计可为英国经济带来超过20亿英镑（约33亿2700万新元）的收益，并创造超过2万6000个就业机会。
+
+接下来，纽卡斯尔将与地方政府合作制定总体规划，包括新球场的容量、选址及融资安排。
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/be37d5fecb591c2aeb84419735ff3c1c99d21f2ef84e9df16a0e1045f31163a5?w=800&ssl=1&quality=75" alt="威廉王子批英超财政规则“不合时宜” 吁改革助球队挑战豪门"></div><p align="center"><em>威廉王子批英超财政规则“不合时宜” 吁改革助球队挑战豪门</em></p>
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/803fca1b9e1b829828892e95018217f2250db54a08caff47aa8133f7f534e5b0?w=800&ssl=1&quality=75" alt="炮轰曼联球员像巨婴 鲁尼点名四球星该离队"></div><p align="center"><em>炮轰曼联球员像巨婴 鲁尼点名四球星该离队</em></p>
+
+纽卡斯尔首席执行官霍普金森（Hopkinson）说：“经过超过两年的严谨研究与深入评估，我们认为在市中心兴建一座世界级新球场是最合适的方向。
+
+“我们目前只是确定了首选方向，并非已经敲定最终计划。新主场必须符合俱乐部、球迷、城市，以及未来世世代代支持者的需求。”
+
+纽卡斯尔透露，兴建新球场将让俱乐部有机会扩大球场容量，同时在施工期间继续使用圣詹姆斯公园，不必暂停运作。
+
+不过，俱乐部强调，目前尚未作出最终决定。项目仍须经过进一步可行性评估、公众咨询，以及董事会正式批准。
+
+纽卡斯尔预计将在明年向球迷展开调查，并计划于明年1月公布更多项目进展。
+
+標籤：英超、足球、纽卡斯尔
+
+
+---
 ### 舍夫勒连续五个赛季当选高球美巡赛年度最佳球员 和伍兹并肩
 
 *2026-12-16 22:47｜联合早报*
@@ -1920,7 +1942,7 @@ FFE项目原计划引入私人投资者，成立一家新实体，负责管理�
 
 <div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/830d61108954f959a7bb309648aa3b1260759746e4d94024d856f98da73bdb7a?w=800&ssl=1&quality=75" alt="文班亚马末节狂轰15分 马刺险胜骑士豪取NBA五连胜"></div><p align="center"><em>文班亚马末节狂轰15分 马刺险胜骑士豪取NBA五连胜</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/1cb6989ca88d57e53b335a0f09e6e0a5ccea3bd540630cf87e60b1f70314ed87?w=800&ssl=1&quality=75" alt="明年NBA全明星赛 沿用美国队对世界队赛制"></div><p align="center"><em>明年NBA全明星赛 沿用美国队对世界队赛制</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1cb6989ca88d57e53b335a0f09e6e0a5ccea3bd540630cf87e60b1f70314ed87&q=75" alt="明年NBA全明星赛 沿用美国队对世界队赛制"></div><p align="center"><em>明年NBA全明星赛 沿用美国队对世界队赛制</em></p>
 
 利拉德说，上个月感觉小腿紧绷后，便主动要求接受检查。
 
@@ -1984,7 +2006,7 @@ FFE项目原计划引入私人投资者，成立一家新实体，负责管理�
 
 骑士近期状态低迷，过去八场比赛已输掉七场，他们原本希望借着这场比赛终止三连败。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/1cb6989ca88d57e53b335a0f09e6e0a5ccea3bd540630cf87e60b1f70314ed87?w=800&ssl=1&quality=75" alt="明年NBA全明星赛 沿用美国队对世界队赛制"></div><p align="center"><em>明年NBA全明星赛 沿用美国队对世界队赛制</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1cb6989ca88d57e53b335a0f09e6e0a5ccea3bd540630cf87e60b1f70314ed87&q=75" alt="明年NBA全明星赛 沿用美国队对世界队赛制"></div><p align="center"><em>明年NBA全明星赛 沿用美国队对世界队赛制</em></p>
 
 <div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/964109de83cfb7d8f0ee4e214aef55a965483ab04982986ce63ae1c9b35ee23b?w=800&ssl=1&quality=75" alt="球星云集仍不敌残阵魔术 76人吞NBA四连败丢东部榜首"></div><p align="center"><em>球星云集仍不敌残阵魔术 76人吞NBA四连败丢东部榜首</em></p>
 
@@ -2134,59 +2156,61 @@ NBA总裁萧华（Silver）早在11月前往迈阿密宣布迈阿密热浪（Mia
 
 
 ---
-### 高球水球马术地位受威胁 18项目争夺奥运席位
+### BTS重返狮城掀消费热潮 料吸引逾10万海外旅客
 
-*2026-12-16 10:17｜联合早报*
+*2026-12-16 18:26｜郭跃男*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/31ca8b90aa612184a23cfdf371e489761ddbc49e085aac4078fca06ceec41a9d?w=800&ssl=1&quality=75" alt="以主席柯丝蒂为首的国际奥委会认为，奥运项目要反映出年轻一代的价值观。 （路透社）"></div><p align="center"><em>以主席柯丝蒂为首的国际奥委会认为，奥运项目要反映出年轻一代的价值观。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F52a40614372936b3423008a7c8e95a92193c193639da3277cd5106807921e879%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="韩国男团BTS演唱会尚未开唱，全岛已掀起追星热潮，乌节中央城（Orchard Central）也推出BTS主题购物与打卡活动。 （陈渊庄摄）"></div><p align="center"><em>韩国男团BTS演唱会尚未开唱，全岛已掀起追星热潮，乌节中央城（Orchard Central）也推出BTS主题购物与打卡活动。 （陈渊庄摄）</em></p>
 
-（洛桑法新电）九个奥运分项星期三（12月16日）接获通知，它们在2032年布里斯班奥运会的席位面临威胁，并将与另外九个潜在新晋项目进行“综合比较”。
+韩国男团 BTS 时隔七年以完整阵容重返新加坡，将在国家体育场举行四场演唱会，预计吸引超过10万名海外旅客。演唱会尚未开始，粉丝的追星热潮已席卷全岛，带动旅游、酒店及餐饮等行业的生意。
 
-面临剔除风险的现有项目包括小轮车（BMX）竞速、马术的全部三个分项、高尔夫球、钩球、现代五项、公开水域游泳和水球。
+新加坡旅游局 与BTS所属娱乐集团HYBE合作推出 “BTS The City Arirang Singapore” 大型全城粉丝体验活动，我国是这项计划在东南亚的首个也是唯一一站。活动涵盖粉丝村、快闪店、灯光装置和餐饮联名等，将持续至本月31日。
 
-获列为候选的新增项目则包括曾登上奥运舞台的棒球、垒球、攀岩、板球、腰旗橄榄球、空手道、滑板公园赛与街式赛、冲浪，以及从未入选过奥运会的全新项目五人制足球（futsal）。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F86a6729792ec21551da6b9110dda554d89c8b96584eecc577c8e700e5ae33bc8&q=75" alt="不少粉丝经过推出BTS联名产品的商家时，纷纷驻足选购商品。（陈渊庄摄）"></div><p align="center"><em>不少粉丝经过推出BTS联名产品的商家时，纷纷驻足选购商品。（陈渊庄摄）</em></p>
 
-国际奥委会 主席柯丝蒂·考文垂（Kirsty Coventry）在洛桑举行的执委会会议上，讨论她推动的“面向未来”（Fit for the Future）改革计划。她在会后的记者会上说，入选评估标准包括“成本、复杂性、全球性与影响力”。
+旅游局休闲旅游活动署长郭特伊答复《联合早报》询问时说，这是我国历来为单一歌手或演唱团体举办的最大规模全岛粉丝活动。旅游局支持的休闲活动，海外旅客一般占参与者总人数的25%至30%，而这次BTS演唱会的海外需求非常强劲，预计将吸引逾10万名海外旅客。
 
-国际奥委会发表声明指出，评估过程侧重于全球吸引力，这项指标占每个分项总评分的60%；“成本与运作复杂性”以及“运动员参与度”则各占20%。
+圣淘沙名胜世界 的BTS粉丝村星期三（12月16日）开幕。来自菲律宾的杰姆（45岁，行政专员）和廷（39岁，行政专员）告诉记者，她们早上约9时30分前来排队时，入口处已有大概100人等候入场购买周边商品。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/68c798e6d2174083788d31b4b5842f14a5ffe3efd3d95d030d0b5fc1faae1e2d?w=800&ssl=1&quality=75" alt="欧盟对俄运动员实施制裁 加剧国际体育界危机"></div><p align="center"><em>欧盟对俄运动员实施制裁 加剧国际体育界危机</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Faf7c4467c45cc3d11e197f3bcae39c361d00dbb64fb469d6def732aa078152f9&q=75" alt="圣淘沙名胜世界的BTS粉丝村星期三（12月16日）开幕，吸引不少粉丝提早到场排队购买周边商品。（陈渊庄摄）"></div><p align="center"><em>圣淘沙名胜世界的BTS粉丝村星期三（12月16日）开幕，吸引不少粉丝提早到场排队购买周边商品。（陈渊庄摄）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/489ba2c8a8a0c44314fbea01e10a29eaaf8098717d00dd0c19367c1078c3fe58?w=800&ssl=1&quality=75" alt="洛杉矶奥运员工代表团赴瑞士会谈 促改善待遇并发罢工警告"></div><p align="center"><em>洛杉矶奥运员工代表团赴瑞士会谈 促改善待遇并发罢工警告</em></p>
+“我们15日刚落地新加坡，便直奔国家美术馆的快闪店抢购限量球衣，当时大部分商品已经断货，所以今天再来排队。”
 
-2032年布里斯班奥运会将设有47个大项（定义为需要专用场馆的项目），在 2028年洛杉矶奥运会 扩增至52项后，重新回到 2024年巴黎奥运会 的规模。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9187487ca112577709d21720c9ac3e51a3db62740379bb3e0a5c6656d46ae9a1&q=75" alt="演唱会热潮带动经济 今年料为我国GDP贡献2.15亿元"></div><p align="center"><em>演唱会热潮带动经济 今年料为我国GDP贡献2.15亿元</em></p>
 
-国际奥委会目前已确认38个项目，将在明年4月前完成“进一步评估”后再决定其余九个席位。此外，奥运东道主还可提议增设四个额外项目，但须获得国际奥委会批准。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2Fb4d8a706e71899c44a3c9de24a760dd33566fcb1e6eea419cb1c7ba551342fab&q=75" alt="BTS易通卡12月8日推出 地铁站现排队人龙"></div><p align="center"><em>BTS易通卡12月8日推出 地铁站现排队人龙</em></p>
 
-国际奥委会奥运会项目工作小组主席卡尔·斯托斯（Karl Stoss）在记者会上说：“作为国际奥委会，我们必须引领潮流。
+杰姆说，在菲律宾，类似的活动通常集中在特定区域，但新加坡却是全城联动，让人忍不住买个不停：“这里简直就是ARMY（BTS粉丝的名称）的迪士尼乐园。”
 
-“我们必须顺应全球趋势以及年轻一代的价值观。这就是我们的目标——在未来的赛事项目规划中，持续对年轻一代保持高度吸引力，并在历史传统与创新之间取得平衡。”
+问及总共花了多少钱时，两人笑着摆手说：“千万别问，已经数不清也不敢算了。”
 
-IOC President Kirsty Coventry explains the rationale behind the new approach to the Olympic Programme. More details: https://t.co/8cJ8ohIQFF pic.twitter.com/uXr79BsKpu
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb5fc9939e00900b3ed28c9266895af4d2fd9aa72c81799e1efbe36b86532226a&q=75" alt="BTS联名服饰虽有些要价上百元，但偶像的魅力仍吸引不少粉丝掏钱购买。（陈渊庄摄）"></div><p align="center"><em>BTS联名服饰虽有些要价上百元，但偶像的魅力仍吸引不少粉丝掏钱购买。（陈渊庄摄）</em></p>
 
-柯丝蒂说，对现有项目的评估首先基于它们在里约、东京和巴黎这过去三届奥运会上的表现。
+艾莎（44岁，公务员）与丈夫及两名分别为14岁和11岁的孩子，取消了原定的学校假期出国计划，改为预订BTS联名酒店配套，在本地宅度假。
 
-她随后特别点出曾在1900年和1904年进入奥运，随后被剔除直至2016年才重返奥运的高尔夫球，并说：“这绝不意味着这些分项没有价值。它们拥有非凡的价值。
+“平时带孩子来圣淘沙玩一天会很累，住在这里不仅方便休息，配套还附赠孩子们喜欢的环球影城和海洋馆门票。房间也充满惊喜，不仅有定制的BTS房卡和门牌，还送了一套包含马克杯在内的四件式限定礼盒。”
 
-“美国职业高尔夫球巡回赛（PGA Tour）和美国女子职业高尔夫球巡回赛（LPGA）都是非常精彩的赛事。这并不抹杀高尔夫球在我们日常生活中所具有的价值，但当我们把数据纳入考量，结合奥运会期间的赛事规划来看时，这九个现有大项或分项确实略显不足。”
+本地BTS粉丝社团The Bora Dot今年8月公布一项针对2484名粉丝的调查结果，其中35岁至44岁的粉丝占34.8%，是占比最高的年龄层。
 
-面对旗下两个项目地位受威胁的消息，世界泳联迅速发表强硬声明作出回应。世界泳联主席侯赛因·阿尔—穆萨拉姆（Husain Al Musallam）在声明中说：“我们永远不会停止为水球和公开水域游泳而战，我们决心捍卫它们的奥运未来。”
+像艾莎这样带动全家一起消费的“妈妈粉”相当常见。35岁的全职妈妈黄嘉莹也带着13岁、9岁和7岁的三个孩子，与表亲及其孩子一同来到粉丝村。
 
-声明也指出：“水球是奥运会历史上存在时间最长的团体项目，可追溯至1900年。”
+黄嘉莹说，这次的演唱会和周边商品是她目前最大的开销。另外，这段时间与BTS联名的餐饮产品她也几乎都会入手。她笑称：“如果不是BTS，我可能不会买。”
 
-至于公开水域游泳，虽然在2024年巴黎奥运会上呈现最具视觉美感的赛事画面之一，但塞纳河水质问题，也曾是巴黎奥运期间挥之不去的焦点隐忧。
+参与“BTS The City Arirang Singapore”计划的场地伙伴包括滨海湾花园、星耀樟宜、万态野生动物世界、国家美术馆、国家博物馆、New Bahru、圣淘沙名胜世界、圣淘沙发展局、加冷汇（The Kallang）和Zouk。
 
-另一方面，腰旗橄榄球作为东道主推荐项目，会在2028年洛杉矶奥运会迎来奥运首秀。国际美式橄榄球联合会（IFAF）主席皮埃尔·特罗谢（Pierre Trochet）在声明中说：“腰旗橄榄球是一股势不可挡的全球热潮，其参与人数正经历爆发式增长，主要由女童和女性带动。这项运动兼具速度、趣味与创造力，堪称专为下一代打造的精彩集锦制造机。”
+从酒店住宿配套、奶茶、面包到交通卡，各式各样的BTS联名产品为粉丝提供了更多消费选择。
 
-与此同时，成功保住席位的击剑项目则松了一口气。
+为了纪念偶像重返新加坡，许家怡（42岁，公务员）至今已在这轮BTS相关活动中花费至少1000元，还不包括演唱会门票。
 
-国际击剑联合会临时主席阿卜杜勒穆奈姆·侯赛尼（Abdelmoneim El Husseiny）说：“我感到非常自豪。击剑一直都是每一届现代奥运会的组成部分。”
+她这个月除了在国家美术馆的快闪店购买周边商品，也参加了粉丝自办的活动，并购买联名面包和奶茶等。她说自己主要是为了收藏产品附赠的BTS周边商品，不喜欢吃的食品会转送给别人。
 
-此外，柯丝蒂也透露，瑞士已与国际奥委会展开“针对性对话”，成为2038年冬季奥运会的唯一申办候选国，有望在明年4月正式取得其历史上第三次冬奥会主办权。
+参与联名活动的面包物语和土司工坊发言人受询时说，BTS独家联名产品的市场反响非常热烈。
 
-The IOC Executive Board has decided on the first 38 disciplines to be recommended to the IOC Session for inclusion in the @Brisbane_2032 sports programme. 9 incumbent and 9 candidate disciplines will undergo further assessment. Details: https://t.co/8cJ8ohIQFF pic.twitter.com/SsCdh8s36P
+“我们一直在探索如何通过美食连接不同文化和不同年龄层的人们。我们希望将新加坡本地的经典美食推荐给更广泛的受众，同时打造出能够彰显社群凝聚力、文化交融与情感联结的独特体验。”
 
-標籤：奥运会、国际奥委会、水球、高尔夫球
+BTS将在12月17日、19日、20日和22日举行演唱会，四场门票已全部售罄。
+
+標籤：演唱会、BTS、防弹少年团、消费、旅游、新加坡旅游局、圣淘沙、圣淘沙名胜世界
 
 
 ---
@@ -2194,7 +2218,7 @@ The IOC Executive Board has decided on the first 38 disciplines to be recommende
 
 *2026-12-16 18:00｜陈可扬*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/1c1750936e30846494fc376c38b1ea197d5e93ff254807a8dd0397d3e25e3270?w=800&ssl=1&quality=75" alt="也是财政部长的黄总理是在结束二十国集团（G20）领导人峰会的行程后，续程前往渥太华访问。 （林明顺摄）"></div><p align="center"><em>也是财政部长的黄总理是在结束二十国集团（G20）领导人峰会的行程后，续程前往渥太华访问。 （林明顺摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1c1750936e30846494fc376c38b1ea197d5e93ff254807a8dd0397d3e25e3270%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="也是财政部长的黄总理是在结束二十国集团（G20）领导人峰会的行程后，续程前往渥太华访问。 （林明顺摄）"></div><p align="center"><em>也是财政部长的黄总理是在结束二十国集团（G20）领导人峰会的行程后，续程前往渥太华访问。 （林明顺摄）</em></p>
 
 新加坡和加拿大共同为下一阶段的双边合作确定了方向，到加拿大访问的 黄循财 总理将和加拿大总理卡尼交换经济伙伴关系框架，并共同发表供应链韧性联合声明；两国也会交换可持续金融与量子技术领域合作协议。
 
@@ -2206,7 +2230,7 @@ The IOC Executive Board has decided on the first 38 disciplines to be recommende
 
 黄总理到访渥太华期间，也将同加拿大总督阿尔布尔会面，出席卡尼与夫人戴安娜为他所设的晚宴和“加新国会友好小组”主办的圆桌会议。黄总理和卡尼也将在星期四进行炉边对话。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/9366e6ca05d57727e8e93ebbff7ed8e543256bcd07ceb19f4e63f5b35fe97e6d?w=800&ssl=1&quality=75" alt="黄循财总理深圳会晤多位领导人 探讨AI合作与开拓新市场"></div><p align="center"><em>黄循财总理深圳会晤多位领导人 探讨AI合作与开拓新市场</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9366e6ca05d57727e8e93ebbff7ed8e543256bcd07ceb19f4e63f5b35fe97e6d&q=75" alt="黄循财总理深圳会晤多位领导人 探讨AI合作与开拓新市场"></div><p align="center"><em>黄循财总理深圳会晤多位领导人 探讨AI合作与开拓新市场</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F389036b5873c5dae928f804035d2379ce6de370e3f8b9f5b47aa13f2ab7a4dd1&q=75" alt="黄循财总理美国G20发言：须加速用AI促增长 改善人民生活"></div><p align="center"><em>黄循财总理美国G20发言：须加速用AI促增长 改善人民生活</em></p>
 
@@ -2324,7 +2348,7 @@ The IOC Executive Board has decided on the first 38 disciplines to be recommende
 
 <div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/af33a016f74d6836a075c82d3fe547448f402e8aef9f1fbb60a210e1c2a481f0?w=800&ssl=1&quality=75" alt="车祸逆驶撞栏杆 男子涉酒驾被捕"></div><p align="center"><em>车祸逆驶撞栏杆 男子涉酒驾被捕</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/ac5dd07b6fc3368c4e4d7bb15f223d8fe6a5a584e52e4816f5da2e9b7e3558e6?w=800&ssl=1&quality=75" alt="交警加强打击酒驾力度 明年3月起收紧酒测标准"></div><p align="center"><em>交警加强打击酒驾力度 明年3月起收紧酒测标准</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fac5dd07b6fc3368c4e4d7bb15f223d8fe6a5a584e52e4816f5da2e9b7e3558e6&q=75" alt="交警加强打击酒驾力度 明年3月起收紧酒测标准"></div><p align="center"><em>交警加强打击酒驾力度 明年3月起收紧酒测标准</em></p>
 
 警方也提醒公众，从2027年3月1日起，酒驾的法定酒精含量标准将收紧。每100毫升呼气中的酒精含量上限，将从35微克下调至15微克；每100毫升血液中的酒精含量上限，则从80毫克下调至30毫克。
 
@@ -2482,7 +2506,7 @@ Swee Lee说，公司于上星期五（11日）首次发现一家服务供应商�
 
 *2026-12-16 14:38｜李高乐*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2Ffe4b147301706d3d41baebb13ff1c134a44069e6b196382457608070d9e66079%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="儿子在母亲离世一年后，讲述她遗爱人间的事迹。 （庄耿闻摄）"></div><p align="center"><em>儿子在母亲离世一年后，讲述她遗爱人间的事迹。 （庄耿闻摄）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/fe4b147301706d3d41baebb13ff1c134a44069e6b196382457608070d9e66079?w=800&ssl=1&quality=75" alt="儿子在母亲离世一年后，讲述她遗爱人间的事迹。 （庄耿闻摄）"></div><p align="center"><em>儿子在母亲离世一年后，讲述她遗爱人间的事迹。 （庄耿闻摄）</em></p>
 
 六旬妇因动脉瘤突发昏迷，最终不幸脑死。家属悲恸之余，决定捐出肝脏、肾脏、眼角膜、心脏瓣膜、髂血管和皮肤，遗爱人间。近期，六旬妇的肾脏与肝脏已成功移植，挽救了他人生命，儿子倍感欣慰。
 
@@ -2494,9 +2518,9 @@ Swee Lee说，公司于上星期五（11日）首次发现一家服务供应商�
 
 事后，在母亲的丧礼上，有一名医生还亲自将感谢状交到儿子手中。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fddb5bd0936393c03a8530dd1049545da7dd3ec65792b7548919454618ef7b93f&q=75" alt="本地首名活体子宫移植受赠者顺利产女"></div><p align="center"><em>本地首名活体子宫移植受赠者顺利产女</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/ddb5bd0936393c03a8530dd1049545da7dd3ec65792b7548919454618ef7b93f?w=800&ssl=1&quality=75" alt="本地首名活体子宫移植受赠者顺利产女"></div><p align="center"><em>本地首名活体子宫移植受赠者顺利产女</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F30344cc764f967b98f80447a884954f16dc332b5db9fdfdcd699a1a9d81234f4&q=75" alt="24岁泰拳手赛后昏迷离世捐器官遗爱人间 父母盼悲剧不再重演"></div><p align="center"><em>24岁泰拳手赛后昏迷离世捐器官遗爱人间 父母盼悲剧不再重演</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/30344cc764f967b98f80447a884954f16dc332b5db9fdfdcd699a1a9d81234f4?w=800&ssl=1&quality=75" alt="24岁泰拳手赛后昏迷离世捐器官遗爱人间 父母盼悲剧不再重演"></div><p align="center"><em>24岁泰拳手赛后昏迷离世捐器官遗爱人间 父母盼悲剧不再重演</em></p>
 
 这张感谢状由全国器官移植组（NOTU）发出，感谢妇女于2025年11月26日捐赠器官和组织的慷慨行为。感谢状也提到，妇女捐赠了肝脏、肾脏、眼角膜、心脏瓣膜、髂血管和皮肤。
 
@@ -2520,7 +2544,7 @@ Swee Lee说，公司于上星期五（11日）首次发现一家服务供应商�
 
 确保沿路U转更安全 武吉知马路上段部分路段车速限制下调
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc34f8a83c33594f8100ec1f0409d760c9729fb852dcd362c856a9146cc3e50f6%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="荷兰—武吉知马集选区负责基层事务的议员沈颖（外交部兼内政部第二部长）说，相关机构后决定，12月17日起下调武吉知马路上段谦道地铁站驶向海希德路之间的路段车速，最高车速限制从原来的时速70公里下调至时速60公里。 （取自沈颖脸书）"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c34f8a83c33594f8100ec1f0409d760c9729fb852dcd362c856a9146cc3e50f6?w=800&ssl=1&quality=75" alt="荷兰—武吉知马集选区负责基层事务的议员沈颖（外交部兼内政部第二部长）说，相关机构后决定，12月17日起下调武吉知马路上段谦道地铁站驶向海希德路之间的路段车速，最高车速限制从原来的时速70公里下调至时速60公里。 （取自沈颖脸书）"></div>
 
 荷兰—武吉知马集选区负责基层事务的议员沈颖（外交部兼内政部第二部长）说，相关机构后决定，12月17日起下调武吉知马路上段谦道地铁站驶向海希德路之间的路段车速，最高车速限制从原来的时速70公里下调至时速60公里。 （取自沈颖脸书）
 
@@ -2532,11 +2556,11 @@ Swee Lee说，公司于上星期五（11日）首次发现一家服务供应商�
 
 降车速优化步行路线 裕廊东24街“安行街道” 料明年完工
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F51e8fbecaa2945a59dd02d7784874aaf0108f18440ab2c69d1da409d549268d8&q=75" alt="降车速优化步行路线 裕廊东24街“安行街道” 料明年完工"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/51e8fbecaa2945a59dd02d7784874aaf0108f18440ab2c69d1da409d549268d8?w=800&ssl=1&quality=75" alt="降车速优化步行路线 裕廊东24街“安行街道” 料明年完工"></div>
 
 交警加强打击酒驾力度 明年3月起收紧酒测标准
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/ac5dd07b6fc3368c4e4d7bb15f223d8fe6a5a584e52e4816f5da2e9b7e3558e6?w=800&ssl=1&quality=75" alt="交警加强打击酒驾力度 明年3月起收紧酒测标准"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fac5dd07b6fc3368c4e4d7bb15f223d8fe6a5a584e52e4816f5da2e9b7e3558e6&q=75" alt="交警加强打击酒驾力度 明年3月起收紧酒测标准"></div>
 
 標籤：公路安全、武吉知马、沈颖
 
@@ -2546,7 +2570,7 @@ Swee Lee说，公司于上星期五（11日）首次发现一家服务供应商�
 
 *2026-12-16 14:12｜吴依瑾*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F02d1f552e8c2e70174295cf4d50d5f057b3899a691d5cd8ce93a0d773ebd70de%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="乌鸦飞到未清掉的剩食旁。 （取自Stomp）"></div><p align="center"><em>乌鸦飞到未清掉的剩食旁。 （取自Stomp）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/02d1f552e8c2e70174295cf4d50d5f057b3899a691d5cd8ce93a0d773ebd70de?w=800&ssl=1&quality=75" alt="乌鸦飞到未清掉的剩食旁。 （取自Stomp）"></div><p align="center"><em>乌鸦飞到未清掉的剩食旁。 （取自Stomp）</em></p>
 
 公众诉 邱德拔医院 食阁出现鸟患问题， 乌鸦 频来觅食，不仅留下大量粪便，甚至会攻击食客，令人叫苦。
 
@@ -2558,9 +2582,9 @@ Swee Lee说，公司于上星期五（11日）首次发现一家服务供应商�
 
 清洁工陈女士（72岁）透露，曾有食客向她投诉，指自己只是短暂离开座位去拿调味料，回来时却发现盘中的鸡蛋被乌鸦叼走。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4b5554f0c3421fc6f5d5a65d4dec62480f89a50e39d3be3b8fecb6fa4a2ee401&q=75" alt="金沙商场外悍鸦追男孩绕圈跑 目击者：已非首次 疑专挑少年"></div><p align="center"><em>金沙商场外悍鸦追男孩绕圈跑 目击者：已非首次 疑专挑少年</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/4b5554f0c3421fc6f5d5a65d4dec62480f89a50e39d3be3b8fecb6fa4a2ee401?w=800&ssl=1&quality=75" alt="金沙商场外悍鸦追男孩绕圈跑 目击者：已非首次 疑专挑少年"></div><p align="center"><em>金沙商场外悍鸦追男孩绕圈跑 目击者：已非首次 疑专挑少年</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2Ffc191aaceb4b0e70c96004c30ff8baa280a366dff816ad2067cad321c011ac8a&q=75" alt="碧山乌鸦袭人 一小时六人遭殃"></div><p align="center"><em>碧山乌鸦袭人 一小时六人遭殃</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/fc191aaceb4b0e70c96004c30ff8baa280a366dff816ad2067cad321c011ac8a?w=800&ssl=1&quality=75" alt="碧山乌鸦袭人 一小时六人遭殃"></div><p align="center"><em>碧山乌鸦袭人 一小时六人遭殃</em></p>
 
 “我也曾亲眼目睹乌鸦攻击食客，也有人向我投诉说，背部被乌鸦啄。”
 
@@ -2594,7 +2618,7 @@ Swee Lee说，公司于上星期五（11日）首次发现一家服务供应商�
 
 *2026-12-16 14:04｜黄于殷*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F54ab53020f8de872d6265feef43fc96a9848f86270d12fa9c1b4cb83487d1083%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="石佩如是一名育儿频道内容创作者，她接受《新明日报》访问时说，今年6月透过妈妈聊天群认识一名女子，对方在群里很活跃，并宣称经营多家幼儿园、儿童托管中心和游乐场。 （庄耿闻摄）"></div><p align="center"><em>石佩如是一名育儿频道内容创作者，她接受《新明日报》访问时说，今年6月透过妈妈聊天群认识一名女子，对方在群里很活跃，并宣称经营多家幼儿园、儿童托管中心和游乐场。 （庄耿闻摄）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/54ab53020f8de872d6265feef43fc96a9848f86270d12fa9c1b4cb83487d1083?w=800&ssl=1&quality=75" alt="石佩如是一名育儿频道内容创作者，她接受《新明日报》访问时说，今年6月透过妈妈聊天群认识一名女子，对方在群里很活跃，并宣称经营多家幼儿园、儿童托管中心和游乐场。 （庄耿闻摄）"></div><p align="center"><em>石佩如是一名育儿频道内容创作者，她接受《新明日报》访问时说，今年6月透过妈妈聊天群认识一名女子，对方在群里很活跃，并宣称经营多家幼儿园、儿童托管中心和游乐场。 （庄耿闻摄）</em></p>
 
 苦主申诉，受女子邀约，投资幼儿园和游乐场，岂料投入数十万元却没赚头疑打水漂，至少六人报案。
 
@@ -2606,9 +2630,9 @@ Swee Lee说，公司于上星期五（11日）首次发现一家服务供应商�
 
 她指出，9月中入职后，不到一周就发现公司有欠债的情况，但女子当时声称是银行户头有问题。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F546c28ae02f6b47d6bd75f3e851c75a61a3ae16e3fc87e60e24fc20d9a364b0e&q=75" alt="骗子设78人群组教投资诈2万元 男子接警来电方知入局"></div><p align="center"><em>骗子设78人群组教投资诈2万元 男子接警来电方知入局</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/546c28ae02f6b47d6bd75f3e851c75a61a3ae16e3fc87e60e24fc20d9a364b0e?w=800&ssl=1&quality=75" alt="骗子设78人群组教投资诈2万元 男子接警来电方知入局"></div><p align="center"><em>骗子设78人群组教投资诈2万元 男子接警来电方知入局</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffa646d71ff8ca5a4fd96b2b063f3985a6e2f124a6ec30f11c6297ac086a51261&q=75" alt="投资房产为退休 七旬叔18万元血本无归"></div><p align="center"><em>投资房产为退休 七旬叔18万元血本无归</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/fa646d71ff8ca5a4fd96b2b063f3985a6e2f124a6ec30f11c6297ac086a51261?w=800&ssl=1&quality=75" alt="投资房产为退休 七旬叔18万元血本无归"></div><p align="center"><em>投资房产为退休 七旬叔18万元血本无归</em></p>
 
 后来，两个游乐场相继在11月尾和12月头疑因拖欠租金被业主驱逐，石佩如也在12月2日辞职。
 
@@ -2636,7 +2660,7 @@ Swee Lee说，公司于上星期五（11日）首次发现一家服务供应商�
 
 *2026-12-16 14:01｜曾薪机*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2Fb5ecc0bd0809ffa665f8d7b1301fcb2f7ef6f4708fd6837e22aca0bd2990f733%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="穿着长袖上衣和短裤的少女走下列车，右图为被指骂人的妇女。 （取自网络）"></div><p align="center"><em>穿着长袖上衣和短裤的少女走下列车，右图为被指骂人的妇女。 （取自网络）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/b5ecc0bd0809ffa665f8d7b1301fcb2f7ef6f4708fd6837e22aca0bd2990f733?w=800&ssl=1&quality=75" alt="穿着长袖上衣和短裤的少女走下列车，右图为被指骂人的妇女。 （取自网络）"></div><p align="center"><em>穿着长袖上衣和短裤的少女走下列车，右图为被指骂人的妇女。 （取自网络）</em></p>
 
 63岁妇女不满两名少女的衣着当众斥责，要赶对方下车，还按下地铁车厢内的紧急通话按钮，导致列车被耽误五分钟。妇女涉公共滋扰和蓄意骚扰被警方调查。
 
@@ -2648,9 +2672,9 @@ Swee Lee说，公司于上星期五（11日）首次发现一家服务供应商�
 
 根据视频，走下车的两名少女，当时分别穿着长袖上衣和短裤，以及短袖上衣和带网孔设计的长裤。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5bd3216371f39495a327431bcf9dd25345553bc0f43a971d42a45a5e55045be0&q=75" alt="妇带稚女搭地铁 竟在车厢剪指甲"></div><p align="center"><em>妇带稚女搭地铁 竟在车厢剪指甲</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/5bd3216371f39495a327431bcf9dd25345553bc0f43a971d42a45a5e55045be0?w=800&ssl=1&quality=75" alt="妇带稚女搭地铁 竟在车厢剪指甲"></div><p align="center"><em>妇带稚女搭地铁 竟在车厢剪指甲</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5a22afd21e73e1101d915808962f59ecac7d164ba98926bfcf24dd814bc45367&q=75" alt="女子地铁车厢热舞惹议"></div><p align="center"><em>女子地铁车厢热舞惹议</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/5a22afd21e73e1101d915808962f59ecac7d164ba98926bfcf24dd814bc45367?w=800&ssl=1&quality=75" alt="女子地铁车厢热舞惹议"></div><p align="center"><em>女子地铁车厢热舞惹议</em></p>
 
 肯尼受访时告诉《新明日报》，当时他正戴着耳机，听见妇女大喊后才转身查看，并不了解争执起因。
 
@@ -2670,47 +2694,23 @@ Swee Lee说，公司于上星期五（11日）首次发现一家服务供应商�
 
 
 ---
-### 男子骑车百日抵达葡萄牙 望能为老挝儿童筹款
+### 四川第18座民用机场 乐山机场正式通航
 
-*2026-12-16 13:10｜黄诗雨*
+*2026-12-16 16:55｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7af36d512b6227381810c4b2826a9cb85f135dc61418facc949f61de04ecf48c%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="黄焰（32岁）为帮助贫困儿童，从新加坡出发骑行前往葡萄牙，这段路程是经陆地能抵达的最远距离。 （受访者提供）"></div><p align="center"><em>黄焰（32岁）为帮助贫困儿童，从新加坡出发骑行前往葡萄牙，这段路程是经陆地能抵达的最远距离。 （受访者提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc459aa28655d723c3424596c7a431869e4a19e6c43ed31be5953dac3271c88ba%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="中国四川省的乐山机场星期三（12月16日）正式通航。图为乐山机场出发大厅（上）和到达大厅一角。 （中新社）"></div><p align="center"><em>中国四川省的乐山机场星期三（12月16日）正式通航。图为乐山机场出发大厅（上）和到达大厅一角。 （中新社）</em></p>
 
-为排解工作倦怠并挑战自我，32岁的地理信息系统专员黄焰今年骑上电单车，从新加坡出发，历时100天抵达葡萄牙。
+中国四川省的乐山机场星期三（12月16日）正式通航，由杭州萧山国际机场起飞的川航3U6237次航班当天上午平稳降落。乐山由此成为四川省第18座民用运输机场，也是成都平原经济区唯一具备“公铁水空”全方式联运条件的综合交通节点。
 
-他5月1日从新加坡出发，在不搭乘飞机、轮船或火车的情况下，仅靠陆路连续骑行2万7166公里，于8月9日新加坡国庆日当天抵达葡萄牙西海岸。之后，葡萄牙西海岸经“新加坡纪录大全”认证为从新加坡经陆地抵达的最远目的地。
+据新华社报道，乐山机场2022年8月开工建设，占地7000亩（653个足球场大小）、航站楼面积3万平方米，距离乐山市中心直线距离约14公里，按2035年旅客吞吐量260万人次、货邮吞吐量1.6万吨远景目标规划建设。
 
-对黄焰而言，这趟旅程不仅是一场突破极限的自我探索，同时也承载着明确的公益使命。
+航站楼综合体以“远航的舟楫”为设计意象，深度融合“山水嘉州”“云海峨眉”地域文化符号，通过优化采光、通风、节水等设计，系统性降低机场运行能耗。
 
-作为每天与地图打交道的专业人士，他说：“我很好奇，从新加坡开车能够到达的最远目的地是哪里？”
+乐山机场一名负责人介绍，星期三开通了乐山到浙江杭州、乐山到湖北武汉往返航线，12月31日将开通乐山到云南西双版纳、乐山到河南郑州往返航线。今后，还将持续新开、加密优质航线，不断完善航线网络布局，计划2027年通航10个城市，并同步畅通航空货运通道。
 
-通过这次旅途，他确认葡萄牙西海岸是从新加坡出发、纯陆路行驶所能抵达的最远终点。
+随着乐山机场的通航，“一张登机牌畅游乐山”惠民活动也在当地同步展开。其中，峨眉山景区、乐山大佛景区等多家景区，推出进港登机牌畅享半价或免首道门票的优惠。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F90debe717a37af59b496e07e8aeae6fba2e3ce220bdafc491d6a997a63a3fd3c&q=75" alt="当记忆褪色 她用“红登记”助失智长者回溯旧时光"></div><p align="center"><em>当记忆褪色 她用“红登记”助失智长者回溯旧时光</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6886ab375fa8ff4f5b5f9b6cc2618331a6627ed8b136497176e0e161daedcd49&q=75" alt="长者教踢毽子玩五石子 重温童年也传承童趣"></div><p align="center"><em>长者教踢毽子玩五石子 重温童年也传承童趣</em></p>
-
-他原本计划与世界自然基金会（WWF）合作发起慈善筹款，但因启程在即而未能落实。
-
-目睹老挝当地的贫困现况后，黄焰决定将受助对象定为老挝及湄公河流域的弱势儿童，希望通过资助教育，协助孩子们走出农村、改善生活。
-
-他为此立下“每骑行一公里筹款一元”的承诺，目标为2万7166元。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F73727e8f83d580860f1a0d26730a18f5bb220fa0700c4ee5a9126cacf107dd19&q=75" alt="黄焰100天内共骑行2万7166公里，并把目标筹款金额定为2万7166元。（受访者提供）"></div><p align="center"><em>黄焰100天内共骑行2万7166公里，并把目标筹款金额定为2万7166元。（受访者提供）</em></p>
-
-黄焰受访时坦言，目前仅筹得近3000元：“尽管这只达到目标金额的大约10%，但我还是抱有希望，因为我做这一切是为了给老挝的孩子们筹款。”
-
-虽然沿途历经老挝恶劣路况及俄罗斯过境等考验，但相比旅途艰辛，黄焰更看重这100天所带来的内心蜕变。
-
-从昔日宅在家中的“城市男孩”转变为行者，他指出，由于全程未乘飞机，自己并未感受到文化冲击，反而在国家之间的过渡中，看见各地文化的细微差异，并深刻体会到人类对归属感与被倾听的渴望其实别无二致。
-
-经历了逆境后，黄焰看淡了日常焦虑，认为只要不危及生死，一切都能应对。
-
-谈及如何坚持完成百日长征，他分享道：“如果有人给你一座大山般的任务，就把它拆解开来，就像我把2万7000多公里拆成每天三四百公里。这依然很辛苦，但只要坚持不懈，100天后回头看，就能创造某种奇迹。”
-
-他透露，未来仍计划继续骑行世界，在力所能及的范围内为更多有需要的人提供帮助。
-
-標籤：街访街坊、电单车、筹款、贫困国家、慈善
+標籤：四川、机场
 
 
 ---
@@ -2776,7 +2776,7 @@ CSET分析中国非涉密军事采购平台上的招标公告发现，自2023年
 
 *2026-12-16 16:09｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/acf8861e4bee88e6d47e5dcb72afaf8d138d75a12cc4b260b11da2f5626586c4?w=800&ssl=1&quality=75" alt="中国国家主席习近平（右一背对镜头者）和日本首相高市早苗（右二），当地时间星期二（12月15日）在二十国集团（G20）峰会间隙交谈了约90秒。这是去年11月高市发表“台湾有事论”、导致中日关系跌入低谷以来，两国领导人持续时间最长的一次公开交谈。右三是中国外长王毅。 （CNBC直播视频截图）"></div><p align="center"><em>中国国家主席习近平（右一背对镜头者）和日本首相高市早苗（右二），当地时间星期二（12月15日）在二十国集团（G20）峰会间隙交谈了约90秒。这是去年11月高市发表“台湾有事论”、导致中日关系跌入低谷以来，两国领导人持续时间最长的一次公开交谈。右三是中国外长王毅。 （CNBC直播视频截图）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Facf8861e4bee88e6d47e5dcb72afaf8d138d75a12cc4b260b11da2f5626586c4%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="中国国家主席习近平（右一背对镜头者）和日本首相高市早苗（右二），当地时间星期二（12月15日）在二十国集团（G20）峰会间隙交谈了约90秒。这是去年11月高市发表“台湾有事论”、导致中日关系跌入低谷以来，两国领导人持续时间最长的一次公开交谈。右三是中国外长王毅。 （CNBC直播视频截图）"></div><p align="center"><em>中国国家主席习近平（右一背对镜头者）和日本首相高市早苗（右二），当地时间星期二（12月15日）在二十国集团（G20）峰会间隙交谈了约90秒。这是去年11月高市发表“台湾有事论”、导致中日关系跌入低谷以来，两国领导人持续时间最长的一次公开交谈。右三是中国外长王毅。 （CNBC直播视频截图）</em></p>
 
 中国国家主席习近平和日本首相高市早苗，本周在二十国集团（G20）峰会间隙交谈了约90秒。对于中方向高市早苗传递了什么信息，中国外交部并未回应，仅称中方关于中日关系的立场是明确的。
 
@@ -2788,9 +2788,9 @@ G20领导人迈阿密峰会次日全体会议，当地时间星期二（12月15�
 
 共同社引述高市在迈阿密举行的、面向日本国内外记者的记者会上透露，她与习近平就中国甘肃省发生的地震进行了交谈。高市询问是否需要日本提供援助，习近平对日方的慰问表示感谢，并介绍了灾害应对情况。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/cfa9fc50f2656af995aa10a33b3dc8cc2183d4c88f70d9f2316270e80af7501c?w=800&ssl=1&quality=75" alt="交谈90秒 习近平与高市进行一年多来最长公开交谈"></div><p align="center"><em>交谈90秒 习近平与高市进行一年多来最长公开交谈</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcfa9fc50f2656af995aa10a33b3dc8cc2183d4c88f70d9f2316270e80af7501c&q=75" alt="交谈90秒 习近平与高市进行一年多来最长公开交谈"></div><p align="center"><em>交谈90秒 习近平与高市进行一年多来最长公开交谈</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/6cedd6776d7f26f11a79faeb893acfc71ada268fc283aa8f5dc1acdf62616314?w=800&ssl=1&quality=75" alt="高市早苗G20峰会期间主动跟习近平握手"></div><p align="center"><em>高市早苗G20峰会期间主动跟习近平握手</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6cedd6776d7f26f11a79faeb893acfc71ada268fc283aa8f5dc1acdf62616314&q=75" alt="高市早苗G20峰会期间主动跟习近平握手"></div><p align="center"><em>高市早苗G20峰会期间主动跟习近平握手</em></p>
 
 中国甘肃省会宁县星期一（14日）清晨发生5.8级地震，造成62人遇难。高市早苗说：“今天上午在全体会议开始前，我询问了地震救援工作的进展和当前灾情，并询问中方是否需要日本提供援助。”
 
@@ -2808,7 +2808,7 @@ G20领导人迈阿密峰会次日全体会议，当地时间星期二（12月15�
 
 *2026-12-16 16:00｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/4eefc89bc0327b784e9e582f564e9fab2961851867433727c893a995e567b921?w=800&ssl=1&quality=75" alt="台北市副市长林奕华（前右）与上海市副市长卢山（前左）星期三（12月16日）于双城论坛交流，双方中午出席上海市政府举办的答谢宴。 （自由时报）"></div><p align="center"><em>台北市副市长林奕华（前右）与上海市副市长卢山（前左）星期三（12月16日）于双城论坛交流，双方中午出席上海市政府举办的答谢宴。 （自由时报）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4eefc89bc0327b784e9e582f564e9fab2961851867433727c893a995e567b921%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="台北市副市长林奕华（前右）与上海市副市长卢山（前左）星期三（12月16日）于双城论坛交流，双方中午出席上海市政府举办的答谢宴。 （自由时报）"></div><p align="center"><em>台北市副市长林奕华（前右）与上海市副市长卢山（前左）星期三（12月16日）于双城论坛交流，双方中午出席上海市政府举办的答谢宴。 （自由时报）</em></p>
 
 台北上海双城论坛星期三（12月16日）上午举办后随即结束，上海副市长卢山当天中午在答谢宴上说，此次论坛筹备执行中出现不少“小插曲、小变故”，对各方表示感谢。他随后便搭机离台，在台时间仅约24小时。
 
@@ -2820,7 +2820,7 @@ G20领导人迈阿密峰会次日全体会议，当地时间星期二（12月15�
 
 林奕华称，这次双城论坛筹备期间，台北市刚经历激烈选举，筹办过程格外辛苦，她感谢台北和上海双方工作团队，称中间很多的艰辛有些是不足为外人道，也向幕后工作人员致上谢意。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/10bde2f785cc560f2e92e76576f3c805fbfd18007fe95fe52ede4df620100a1c?w=800&ssl=1&quality=75" alt="蒋万安：两岸飞机船舰对峙越少 和平对话越多"></div><p align="center"><em>蒋万安：两岸飞机船舰对峙越少 和平对话越多</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F10bde2f785cc560f2e92e76576f3c805fbfd18007fe95fe52ede4df620100a1c&q=75" alt="蒋万安：两岸飞机船舰对峙越少 和平对话越多"></div><p align="center"><em>蒋万安：两岸飞机船舰对峙越少 和平对话越多</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fec363f472de9bf85d806b8638af077a599082b8b51f69bc55a86ad5f34f46de3&q=75" alt="双城论坛前夕 蒋万安称“双城好、两岸好” 卢山强调“两岸一家亲”"></div><p align="center"><em>双城论坛前夕 蒋万安称“双城好、两岸好” 卢山强调“两岸一家亲”</em></p>
 
@@ -2838,7 +2838,7 @@ G20领导人迈阿密峰会次日全体会议，当地时间星期二（12月15�
 
 *2026-12-16 15:13｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/eefdf118efc2c7974a95d6748d80ff42333376b9cc03ae15fa2e11e2c8a8c27c?w=800&ssl=1&quality=75" alt="一篇关于“单亲母亲被嫖客杀害，靠卖身培养出三名高学历女儿”的报道，在中国网络热传并引起舆论撕裂。有网民借此案反思中国社会保障缺位，也有人质疑报道避重就轻、将矛头对准女性。 （示意图）"></div><p align="center"><em>一篇关于“单亲母亲被嫖客杀害，靠卖身培养出三名高学历女儿”的报道，在中国网络热传并引起舆论撕裂。有网民借此案反思中国社会保障缺位，也有人质疑报道避重就轻、将矛头对准女性。 （示意图）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Feefdf118efc2c7974a95d6748d80ff42333376b9cc03ae15fa2e11e2c8a8c27c%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="一篇关于“单亲母亲被嫖客杀害，靠卖身培养出三名高学历女儿”的报道，在中国网络热传并引起舆论撕裂。有网民借此案反思中国社会保障缺位，也有人质疑报道避重就轻、将矛头对准女性。 （示意图）"></div><p align="center"><em>一篇关于“单亲母亲被嫖客杀害，靠卖身培养出三名高学历女儿”的报道，在中国网络热传并引起舆论撕裂。有网民借此案反思中国社会保障缺位，也有人质疑报道避重就轻、将矛头对准女性。 （示意图）</em></p>
 
 （北京综合讯）一篇关于“单亲母亲被嫖客杀害，靠卖身培养出三名高学历女儿”的报道，在中国网络热传并引起舆论撕裂。有网民借此案反思中国社会保障缺位，也有人质疑报道避重就轻、将矛头对准女性。
 
@@ -2850,7 +2850,7 @@ G20领导人迈阿密峰会次日全体会议，当地时间星期二（12月15�
 
 微博大V“燃烧的雾港水手”同天则从另一角度解读，批评《百元命案》是一篇“低劣恶毒”的报道：“明明杀人的是客，缺席抚养义务的是父亲，失能的是社会保障结构，更应被社会广泛关注的是性暴力与底层女性生存之艰，整篇报道的重心却放在三个高学历女儿如何吸妈妈的血和孝道审判。”
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/e66920745939c455fd84e0d1c12cc23589270a93fbd65803df23913d40e80a18?w=800&ssl=1&quality=75" alt="中国官员提“个人是养老第一责任人” 引发民间社保缴费与未来养老焦虑"></div><p align="center"><em>中国官员提“个人是养老第一责任人” 引发民间社保缴费与未来养老焦虑</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe66920745939c455fd84e0d1c12cc23589270a93fbd65803df23913d40e80a18&q=75" alt="中国官员提“个人是养老第一责任人” 引发民间社保缴费与未来养老焦虑"></div><p align="center"><em>中国官员提“个人是养老第一责任人” 引发民间社保缴费与未来养老焦虑</em></p>
 
 这名博主还发起“卖身托举硕博女儿命案真伪待证实”话题，指裁判文书网上找不到相关案件详情，而中国2006年曾发生过一起类似命案，怀疑媒体拿旧案编新闻“污名化女人”。
 
@@ -3071,32 +3071,6 @@ G20领导人迈阿密峰会次日全体会议，当地时间星期二（12月15�
 两国元首还就日本、朝鲜半岛问题交换了意见。中共政治局常委蔡奇、中国外交部长王毅、中国副总理何立峰等参加上述活动。
 
 標籤：习近平、特朗普、中国、中美关系、美中关系、二十国集团（G20）、二十国集团（G20）峰会
-
-
----
-### 江西一面包车变道超车与对向重型半挂车相撞致六死
-
-*2026-12-16 11:53｜联合早报*
-
-江西一面包车变道超车与对向重型半挂车相撞致六死
-
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/cea89601f396e41581d7b5b1f640799a346a0f81ca7d7a3769537c2c2d8f6e62?w=800&ssl=1&quality=75" alt="中国江西省抚州市一处国道发生交通事故，警方通报称，一名男子驾驶面包车变道超车时，与对向重型半挂牵引车相撞，造成面包车上六人死亡。 （江西抚州南城县公安局）"></div>
-
-中国江西省抚州市一处国道发生交通事故，警方通报称，一名男子驾驶面包车变道超车时，与对向重型半挂牵引车相撞，造成面包车上六人死亡。 （江西抚州南城县公安局）
-
-中国江西省抚州市一处国道发生交通事故，警方通报称，一名男子驾驶面包车变道超车时，与对向重型半挂牵引车相撞，造成面包车上六人死亡。
-
-新华社星期三（12月16日）引述江西省公安厅交通管理局报道，江西省抚州市南城县G206国道发生一起交通事故，致六人死亡。
-
-江西抚州南城县公安局同日发布警情通报称，星期二（12月15日）傍晚6时12分许，206国道南城县里塔镇都军村路段发生一起交通事故。经调查核实，44岁的吴姓男子驾驶一辆面包车在事发路段变道超车时，与对向的重型半挂牵引车发生碰撞，造成面包车上六人死亡。
-
-警方通报称，事故发生后，公安、消防、卫健、应急等部门赶赴现场，开展伤员救治、善后处置。目前，已排除吴姓男子与重型半挂车驾驶员肖姓男子的酒驾、毒驾嫌疑，事故调查等工作正在进行中。
-
-警方同时提示，当地目前正值冰冻雨雪天气，驾驶员要特别注意安全行车，严格遵守道路通行规定，确保交通出行安全。
-
-【视频】北京称中美元首晚宴达成重要共识 习近平提台湾问题
-
-標籤：车祸、中国、江西
 
 
 ---
