@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title><![CDATA[BBC News English（英國廣播公司英文）]]></title>
-  <updated>2026-12-15T22:17:57+00:00</updated>
+  <updated>2026-12-16T00:07:01+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -59,6 +59,16 @@
     <link href="https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[Around 1,000 prisoners were exchanged on Tuesday, with more expected in coming days.]]></summary>
     <published>2026-12-15T17:42:03+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[US immigration agent charged with murder over Alex Pretti shooting]]></title>
+    <updated>2026-12-16T00:07:01+00:00</updated>
+    <content type="html"><![CDATA[<p>Border Patrol agent Jesus Ochoa faces two counts of murder over the killing of  Pretti, a US citizen, whose death sparked nationwide protests.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[Border Patrol agent Jesus Ochoa faces two counts of murder over the killing of  Pretti, a US citizen, whose death sparked nationwide protests.]]></summary>
+    <published>2026-12-16T00:07:01+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/ckregyn8eg7wo?at_medium=RSS&amp;at_campaign=rss</id>
@@ -141,14 +151,14 @@
     <published>2026-12-15T11:36:15+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cm174zrx7dweo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Meet the supermarket bargain hunters doing Christmas dinner for under £20]]></title>
-    <updated>2026-12-15T15:14:24+00:00</updated>
-    <content type="html"><![CDATA[<p>As shoppers try to drive down the cost of a Christmas dinner, some are turning to discounted yellow sticker items.
+    <id>https://www.bbc.co.uk/news/articles/cmpdwg96043xo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[The Papers: 'Feathers fly at G20' and 'Plan to save the BBC']]></title>
+    <updated>2026-12-15T23:26:41+00:00</updated>
+    <content type="html"><![CDATA[<p>G20 tensions and BBC funding plans are the top stories in Wednesday's papers.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cm174zrx7dweo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[As shoppers try to drive down the cost of a Christmas dinner, some are turning to discounted yellow sticker items.]]></summary>
-    <published>2026-12-15T15:14:24+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cmpdwg96043xo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[G20 tensions and BBC funding plans are the top stories in Wednesday's papers.]]></summary>
+    <published>2026-12-15T23:26:41+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cje396zeqydeo?at_medium=RSS&amp;at_campaign=rss</id>
@@ -251,6 +261,26 @@
     <published>2026-12-05T06:00:00+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/sport/football/articles/cqdj1vzym0rpo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Cherki's perfect response serves as reminder of magical talent]]></title>
+    <updated>2026-12-15T23:20:06+00:00</updated>
+    <content type="html"><![CDATA[<p>After a spell on the sidelines, Rayan Cherki showcased his talent as holders Manchester City swept Bradford City aside to reach the Carabao Cup semi-finals.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cqdj1vzym0rpo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[After a spell on the sidelines, Rayan Cherki showcased his talent as holders Manchester City swept Bradford City aside to reach the Carabao Cup semi-finals.]]></summary>
+    <published>2026-12-15T23:20:06+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/darts/articles/c65y1n08nz57o?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Teenager Self becomes second-youngest main-draw winner]]></title>
+    <updated>2026-12-15T17:14:45+00:00</updated>
+    <content type="html"><![CDATA[<p>Teenage sensation Archie Self becomes the second-youngest player to win in the main draw of the PDC World Championship with a sparkling display against Spain's Cristo Reyes.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/darts/articles/c65y1n08nz57o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[Teenage sensation Archie Self becomes the second-youngest player to win in the main draw of the PDC World Championship with a sparkling display against Spain's Cristo Reyes.]]></summary>
+    <published>2026-12-15T17:14:45+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/sport/cricket/articles/cmd71qg7yj8vo?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[Root 'grateful' for grandfather's influence]]></title>
     <updated>2026-12-15T17:43:09+00:00</updated>
@@ -269,16 +299,6 @@
     <link href="https://www.bbc.co.uk/sport/football/articles/cmn90r30nj5wo?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[Former Manchester United forward Wayne Rooney says captain Bruno Fernandes, Marcus Rashford, Luke Shaw and Harry Maguire should not still be at the club.]]></summary>
     <published>2026-12-15T12:55:52+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/darts/articles/c65y1n08nz57o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Fan favourite Hood books place in second round]]></title>
-    <updated>2026-12-15T17:14:45+00:00</updated>
-    <content type="html"><![CDATA[<p>Justin Hood starts his second PDC World Championship campaign with a comfortable 3-1 win over Sweden's Daniel Larsson.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/darts/articles/c65y1n08nz57o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Justin Hood starts his second PDC World Championship campaign with a comfortable 3-1 win over Sweden's Daniel Larsson.]]></summary>
-    <published>2026-12-15T17:14:45+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/cjr4gy66nn0eo?at_medium=RSS&amp;at_campaign=rss</id>

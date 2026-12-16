@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast/sbs-cantonese</id>
   <title><![CDATA[SBS Cantonese（澳洲特別廣播服務粵語頻道）]]></title>
-  <updated>2026-12-16T07:00:00+11:00</updated>
+  <updated>2026-12-16T10:53:00+11:00</updated>
   <author>
     <name>SBS Cantonese（澳洲特別廣播服務粵語頻道）</name>
   </author>
@@ -10,6 +10,36 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.sbs.com.au.ico</icon>
   <subtitle>SBS Cantonese（澳洲特別廣播服務粵語頻道） 自動轉載 ─ 授權：版權屬澳洲特別廣播服務公司（SBS）及公眾</subtitle>
+  <entry>
+    <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-news-16122026/of4i3d79a</id>
+    <title><![CDATA[SBS廣東話新聞 (2026 年 12 月 16 日)]]></title>
+    <updated>2026-12-16T10:53:00+11:00</updated>
+    <content type="html"><![CDATA[<p>2026 年 12 月 16 日 SBS 廣東話節目詳盡早晨新聞報道。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese
+</p>]]></content>
+    <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-news-16122026/of4i3d79a"/>
+    <summary><![CDATA[2026 年 12 月 16 日 SBS 廣東話節目詳盡早晨新聞報道。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
+    <published>2026-12-16T10:53:00+11:00</published>
+  </entry>
+  <entry>
+    <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/a-new-report-reveals-australias-housing-market-has-lost-about-500-billion-in-value-over-the-past-year/1uc9pxlf4</id>
+    <title><![CDATA[新數據顯示澳洲房地產市場過去一年價值蒸發約 5,000 億]]></title>
+    <updated>2026-12-16T10:02:00+11:00</updated>
+    <content type="html"><![CDATA[<p>據房地產研究機構 Cotality 的最新數據顯示，澳洲房地產市場在過去一年的價值蒸發約 5,000 億元。<br /><br />#sbsaudiopodcast
+</p>]]></content>
+    <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/a-new-report-reveals-australias-housing-market-has-lost-about-500-billion-in-value-over-the-past-year/1uc9pxlf4"/>
+    <summary><![CDATA[據房地產研究機構 Cotality 的最新數據顯示，澳洲房地產市場在過去一年的價值蒸發約 5,000 億元。<br /><br />#sbsaudiopodcast]]></summary>
+    <published>2026-12-16T10:02:00+11:00</published>
+  </entry>
+  <entry>
+    <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-930news-16122026/hhpkyyvci</id>
+    <title><![CDATA[SBS九點半新聞 (2026 年 12 月 16 日)]]></title>
+    <updated>2026-12-16T09:33:00+11:00</updated>
+    <content type="html"><![CDATA[<p>2026 年 12 月 16 日 SBS 廣東話節目九點半新聞報道。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese
+</p>]]></content>
+    <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-930news-16122026/hhpkyyvci"/>
+    <summary><![CDATA[2026 年 12 月 16 日 SBS 廣東話節目九點半新聞報道。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
+    <published>2026-12-16T09:33:00+11:00</published>
+  </entry>
   <entry>
     <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/125-returning-or-exchanging-an-item-med/ek48g5ag8</id>
     <title><![CDATA[#125 Returning or exchanging an item (Med) - 【SBS學英語】第 125 集：貨品唔啱心水點算好？]]></title>
@@ -479,35 +509,5 @@
     <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/bondi-7-minutes-that-changed-australia-cantonese/jn826ngfq"/>
     <summary><![CDATA[2025 年 12 月 14 日，雪梨猶太社群聚集在邦迪海灘 (Bondi Beach)，慶祝猶太教光明節 (Hanukkah) 期間發生恐怖襲擊，事件造成 15 人死亡，超過 40 人受傷，震撼全澳洲。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese #sbsondemand]]></summary>
     <published>2026-12-10T11:12:00+11:00</published>
-  </entry>
-  <entry>
-    <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-news-10122026/1f2ojblqt</id>
-    <title><![CDATA[SBS廣東話新聞 (2026 年 12 月 10 日)]]></title>
-    <updated>2026-12-10T10:56:00+11:00</updated>
-    <content type="html"><![CDATA[<p>2026 年 12 月 10 日 SBS 廣東話節目詳盡早晨新聞報道。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese
-</p>]]></content>
-    <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-news-10122026/1f2ojblqt"/>
-    <summary><![CDATA[2026 年 12 月 10 日 SBS 廣東話節目詳盡早晨新聞報道。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
-    <published>2026-12-10T10:56:00+11:00</published>
-  </entry>
-  <entry>
-    <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/third-major-cyberattack-in-two-days-nab-services-disrupted-as-experts-warn-more-to-come/bsle2ggbh</id>
-    <title><![CDATA[【兩日三宗大型網絡攻擊】NAB成新受害者 專家憂威脅陸續有來]]></title>
-    <updated>2026-12-10T10:10:00+11:00</updated>
-    <content type="html"><![CDATA[<p>澳洲國民銀行成為短短兩日內，第三間遭受網絡攻擊的澳洲大型企業。自今年 9 月以來，針對大型企業的網絡攻擊大幅增加，網絡安全專家警告，隨著人工智能技術被利用於網絡攻擊，情況可能進一步惡化。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese
-</p>]]></content>
-    <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/third-major-cyberattack-in-two-days-nab-services-disrupted-as-experts-warn-more-to-come/bsle2ggbh"/>
-    <summary><![CDATA[澳洲國民銀行成為短短兩日內，第三間遭受網絡攻擊的澳洲大型企業。自今年 9 月以來，針對大型企業的網絡攻擊大幅增加，網絡安全專家警告，隨著人工智能技術被利用於網絡攻擊，情況可能進一步惡化。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
-    <published>2026-12-10T10:10:00+11:00</published>
-  </entry>
-  <entry>
-    <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/canada-first-snow-delay/a8ktoiu0s</id>
-    <title><![CDATA[【環球薈報】加拿大多地12月仍未降初雪 原因為何？]]></title>
-    <updated>2026-12-10T10:00:00+11:00</updated>
-    <content type="html"><![CDATA[<p>加拿大冬天向來以冰天雪地見稱，今年踏入 12 月，多個地區仍未迎來初雪，降雪量亦較往年同期少。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese
-</p>]]></content>
-    <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/canada-first-snow-delay/a8ktoiu0s"/>
-    <summary><![CDATA[加拿大冬天向來以冰天雪地見稱，今年踏入 12 月，多個地區仍未迎來初雪，降雪量亦較往年同期少。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
-    <published>2026-12-10T10:00:00+11:00</published>
   </entry>
 </feed>

@@ -974,11 +974,11 @@ Rosoboronexport公司代表强调，俄方提议立足于本国国防工业的�
 
 为确保各项议程顺利完成，陈青敏要求进一步强化责任意识，特别是压实各机关主要负责人的责任，加强部门间协调配合，严格执行工作纪律。对于已明确完成时限的任务，必须按期落实，不得拖延，更不能临近截止日期才以困难为由申请延期或调整。同时，要加大信息技术应用和数字化转型力度，提高指挥调度、进度跟踪和工作处理效率，进一步提升提交国会及国会常务委员会审议事项的准备质量。 他要求各牵头机关提前做好第一季度相关工作的准备，预判可能出现的问题，坚决杜绝准备不充分的事项提交审议。他强调：“困难的事情要有解决办法，紧急的任务要有推进措施，但无论多么困难、多么紧急，都必须把质量放在首位。” 对于列入2027年立法计划的事项，陈青敏要求民族委员会和国会各委员会主动与政府及有关机关协调，及早启动准备工作，特别是做好政策制定和影响评估，广泛听取专家、科学家的意见，确保各项政策经过充分研究和审慎论证。 陈青敏强调，要明确每项工作的责任人，确保任务按期完成、取得实效，及时解决存在的问题，做到言必信、行必果，真抓实干，防止工作积压和久拖不决。他要求国会常务委员会委员认真研究会议议题，充分发扬民主，聚焦重点问题深入讨论，确保会议取得实实在在的成效。( 完)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F15%2F415-18-58-44.png&q=75" alt="黎明兴总理：岘港需集中落实三大战略转型"></div><p align="center"><em>黎明兴总理：岘港需集中落实三大战略转型</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/415-18-58-44.png?w=1200&ssl=1&quality=75" alt="黎明兴总理：岘港需集中落实三大战略转型"></div><p align="center"><em>黎明兴总理：岘港需集中落实三大战略转型</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F15%2F615-18-58-48.png&q=75" alt="加强越中党内检查合作 巩固两国政治互信"></div><p align="center"><em>加强越中党内检查合作 巩固两国政治互信</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/615-18-58-48.png?w=1200&ssl=1&quality=75" alt="加强越中党内检查合作 巩固两国政治互信"></div><p align="center"><em>加强越中党内检查合作 巩固两国政治互信</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F15%2F1015-18-58-54.png&q=75" alt="国际媒体积极评价越美经贸合作前景"></div><p align="center"><em>国际媒体积极评价越美经贸合作前景</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/1015-18-58-54.png?w=1200&ssl=1&quality=75" alt="国际媒体积极评价越美经贸合作前景"></div><p align="center"><em>国际媒体积极评价越美经贸合作前景</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F15%2F515-18-58-46.png&q=75" alt="2026年越南—欧盟日：弘扬遗产价值 促进可持续发展"></div><p align="center"><em>2026年越南—欧盟日：弘扬遗产价值 促进可持续发展</em></p>
 
@@ -2348,11 +2348,11 @@ Hiroumi Hamajima眼中的越南团队凝聚的力量
 
 明天（2026年10月7日），中央委员会将按照议程继续召开会议。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F15%2F415-18-58-44.png&q=75" alt="黎明兴总理：岘港需集中落实三大战略转型"></div><p align="center"><em>黎明兴总理：岘港需集中落实三大战略转型</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/415-18-58-44.png?w=1200&ssl=1&quality=75" alt="黎明兴总理：岘港需集中落实三大战略转型"></div><p align="center"><em>黎明兴总理：岘港需集中落实三大战略转型</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F15%2F615-18-58-48.png&q=75" alt="加强越中党内检查合作 巩固两国政治互信"></div><p align="center"><em>加强越中党内检查合作 巩固两国政治互信</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/615-18-58-48.png?w=1200&ssl=1&quality=75" alt="加强越中党内检查合作 巩固两国政治互信"></div><p align="center"><em>加强越中党内检查合作 巩固两国政治互信</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F15%2F1015-18-58-54.png&q=75" alt="国际媒体积极评价越美经贸合作前景"></div><p align="center"><em>国际媒体积极评价越美经贸合作前景</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/1015-18-58-54.png?w=1200&ssl=1&quality=75" alt="国际媒体积极评价越美经贸合作前景"></div><p align="center"><em>国际媒体积极评价越美经贸合作前景</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F15%2F515-18-58-46.png&q=75" alt="2026年越南—欧盟日：弘扬遗产价值 促进可持续发展"></div><p align="center"><em>2026年越南—欧盟日：弘扬遗产价值 促进可持续发展</em></p>
 
@@ -2412,9 +2412,9 @@ Hiroumi Hamajima眼中的越南团队凝聚的力量
 
 12月15日，越南政府总理黎明兴在岘港市行政中心出席《至2050年和展望至2075年岘港市总体规划》公布仪式暨2026年投资促进会议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F15%2F615-18-58-48.png&q=75" alt="加强越中党内检查合作 巩固两国政治互信"></div><p align="center"><em>加强越中党内检查合作 巩固两国政治互信</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/615-18-58-48.png?w=1200&ssl=1&quality=75" alt="加强越中党内检查合作 巩固两国政治互信"></div><p align="center"><em>加强越中党内检查合作 巩固两国政治互信</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F15%2F1015-18-58-54.png&q=75" alt="国际媒体积极评价越美经贸合作前景"></div><p align="center"><em>国际媒体积极评价越美经贸合作前景</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/1015-18-58-54.png?w=1200&ssl=1&quality=75" alt="国际媒体积极评价越美经贸合作前景"></div><p align="center"><em>国际媒体积极评价越美经贸合作前景</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F15%2F515-18-58-46.png&q=75" alt="2026年越南—欧盟日：弘扬遗产价值 促进可持续发展"></div><p align="center"><em>2026年越南—欧盟日：弘扬遗产价值 促进可持续发展</em></p>
 
@@ -2478,9 +2478,9 @@ Hiroumi Hamajima眼中的越南团队凝聚的力量
 
 12月15日，越南政府总理黎明兴在岘港市行政中心出席《至2050年和展望至2075年岘港市总体规划》公布仪式暨2026年投资促进会议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F15%2F615-18-58-48.png&q=75" alt="加强越中党内检查合作 巩固两国政治互信"></div><p align="center"><em>加强越中党内检查合作 巩固两国政治互信</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/615-18-58-48.png?w=1200&ssl=1&quality=75" alt="加强越中党内检查合作 巩固两国政治互信"></div><p align="center"><em>加强越中党内检查合作 巩固两国政治互信</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F15%2F1015-18-58-54.png&q=75" alt="国际媒体积极评价越美经贸合作前景"></div><p align="center"><em>国际媒体积极评价越美经贸合作前景</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/1015-18-58-54.png?w=1200&ssl=1&quality=75" alt="国际媒体积极评价越美经贸合作前景"></div><p align="center"><em>国际媒体积极评价越美经贸合作前景</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F15%2F515-18-58-46.png&q=75" alt="2026年越南—欧盟日：弘扬遗产价值 促进可持续发展"></div><p align="center"><em>2026年越南—欧盟日：弘扬遗产价值 促进可持续发展</em></p>
 

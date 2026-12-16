@@ -1,3 +1,27 @@
+### SBS廣東話新聞 (2026 年 12 月 16 日)
+
+*2026-12-16 10:53*
+
+2026 年 12 月 16 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
+### 新數據顯示澳洲房地產市場過去一年價值蒸發約 5,000 億
+
+*2026-12-16 10:02*
+
+據房地產研究機構 Cotality 的最新數據顯示，澳洲房地產市場在過去一年的價值蒸發約 5,000 億元。 #sbsaudiopodcast
+
+
+---
+### SBS九點半新聞 (2026 年 12 月 16 日)
+
+*2026-12-16 09:33*
+
+2026 年 12 月 16 日 SBS 廣東話節目九點半新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### #125 Returning or exchanging an item (Med) - 【SBS學英語】第 125 集：貨品唔啱心水點算好？
 
 *2026-12-16 07:00*
@@ -371,27 +395,3 @@ From food relief to trauma-informed support for children — Australia's communi
 *2026-12-10 11:12*
 
 2025 年 12 月 14 日，雪梨猶太社群聚集在邦迪海灘 (Bondi Beach)，慶祝猶太教光明節 (Hanukkah) 期間發生恐怖襲擊，事件造成 15 人死亡，超過 40 人受傷，震撼全澳洲。 #sbsaudiopodcast #sbscantonese #cantonese #sbsondemand
-
-
----
-### SBS廣東話新聞 (2026 年 12 月 10 日)
-
-*2026-12-10 10:56*
-
-2026 年 12 月 10 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 【兩日三宗大型網絡攻擊】NAB成新受害者 專家憂威脅陸續有來
-
-*2026-12-10 10:10*
-
-澳洲國民銀行成為短短兩日內，第三間遭受網絡攻擊的澳洲大型企業。自今年 9 月以來，針對大型企業的網絡攻擊大幅增加，網絡安全專家警告，隨著人工智能技術被利用於網絡攻擊，情況可能進一步惡化。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 【環球薈報】加拿大多地12月仍未降初雪 原因為何？
-
-*2026-12-10 10:00*
-
-加拿大冬天向來以冰天雪地見稱，今年踏入 12 月，多個地區仍未迎來初雪，降雪量亦較往年同期少。 #sbsaudiopodcast #sbscantonese #cantonese

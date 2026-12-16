@@ -1,3 +1,169 @@
+### City thrash Bradford to reach English League Cup semis
+
+*2026-12-16 07:34*
+
+added by RTHK
+
+City thrash Bradford to reach English League Cup semis
+
+2026-12-16 HKT 07:34
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881707_1_20261216070735.jpg&q=75" alt="City now await Thursday's semi-final draw following the rest of the competition's quarter-final ties. Photo: Reuters"></div>
+
+City now await Thursday's semi-final draw following the rest of the competition's quarter-final ties. Photo: Reuters
+
+Manchester City eased into the League Cup semi-finals with a 5-0 rout of 10-man Bradford on Tuesday as they won for the first time in four matches. Enzo Maresca's side ran riot in a quarter-final mismatch at the Etihad Stadium and remain on course to win the tournament for a record-equalling 10th time. Nico O'Reilly gave holders City an early lead before third-tier Bradford were forced to play for 83 minutes with 10 men after Matthew Pennington's dismissal. Rico Lewis doubled City's advantage in the first half and Rayan Aït-Nouri and Rayan Cherki netted after the interval before Macaulay Gillesphey's own goal. It was a welcome result for City, who had won just two of their 10 previous games in all competitions. They trail six points behind Premier League leaders Arsenal after a turbulent spell on the pitch that matched their off-field problems as they fight against a guilty verdict for breaches of top flight financial rules. City's appeal got underway on Monday, with a verdict set to be delivered in 2027. They deny any wrongdoing but if the club are unsuccessful in the appeal they are likely to be hit with a huge points deduction that could effectively condemn them to relegation. Asked to describe City's performance, Maresca said: "Professional, serious, it's what we need. "We said before the game being a City player is something special and you have to show that always." "It's what I want and they gave me that feeling that they are ready and waiting for the moment." Maresca made eight changes as Cherki, Phil Foden and Allan formed City's attacking trio, with Erling Haaland, Enzo Fernandez and Elliot Anderson among the stars given the night off. Praising Cherki and the rest of City's understudies for seizing their chance, Maresca said: "It's the right spirit that we need from Rayan, from all of them. "It's what I want and they gave me that feeling that they are ready and waiting for the moment." Bradford, currently fifth in League One, held little interest for many City fans judging by thousands of empty seats around the Etihad. The stayaway supporters offered a glimpse into what life could be like if City are forced into the second tier, but the absentees missed their team's biggest win since a 5-0 demolition of Norwich in September. City took the lead in the third minute when Cherki's corner was missed by Bradford goalkeeper Jon McCracken and O'Reilly headed in from close range. Bradford were reduced to 10 men in the seventh minute after Pennington hauled down Antoine Semenyo to deny the City forward a goal-scoring opportunity. Despite City's numerical advantage, Jake Beesley nearly snatched a shock equaliser when he glanced wide from a corner. But Lewis effectively killed off the Bantams in the 33rd minute. Antoine Semenyo picked out Cherki and his pass reached Lewis for a clinical finish into the far corner. Bradford were restricted to just 12 percent possession in a first half that resembled a training ground practice for City. Aït-Nouri scored City's third in the 47th minute, drilling low past McCracken from Cherki's clever short free-kick. Having provided three assists, Cherki got on the scoresheet himself with a superb curler into the top corner from the edge of the area in the 51st minute. City got a fifth two minutes later when Semenyo's shot deflected off Gillesphey and whistled past the wrong-footed McCracken. In Wednesday's quarter-finals, Liverpool host Bournemouth and Crystal Palace face Sunderland, while Everton travel to Fleetwood on Thursday. (AFP)
+
+Edited by Cecil Wong
+
+
+---
+### Messi named MLS Most Valuable Player for third time
+
+*2026-12-16 07:33*
+
+Lionel Messi was named Major League Soccer's Most Valuable Player on Tuesday, winning the award for a record-breaki...
+
+added by RTHK
+
+Messi named MLS Most Valuable Player for third time
+
+2026-12-16 HKT 07:33
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881674_1_20261215233803.jpg&q=75" alt="Messi led Inter Miami to the Leagues Cup in 2023, the Supporters Shield title in 2024 and the club's first MLS Cup crown in 2025. File photo: Reuters"></div>
+
+Messi led Inter Miami to the Leagues Cup in 2023, the Supporters Shield title in 2024 and the club's first MLS Cup crown in 2025. File photo: Reuters
+
+Lionel Messi was named Major League Soccer's Most Valuable Player on Tuesday, winning the award for a record-breaking third consecutive time. The Inter Miami star, who also captured this season's MLS Golden Boot award after scoring a league-leading 26 goals, is the first player to win a hat-trick of MVP honours. The 39-year-old Argentine icon received just over 79 percent of votes in a ballot split between MLS players, club staff and media members, an MLS statement said. Nashville's Hany Mukhtar was second with just under 11 percent of total votes, and FC Cincinnati's Evander third with two percent. Messi has had a transformative effect on MLS since joining Miami in 2023 following his stint at Paris Saint-Germain. Outgoing MLS commissioner Don Garber told ESPN in an interview on Monday that "without Messi, MLS wouldn't be the league that it is today and has the promise to be." Paying tribute to Messi's competitive spirit, Garber told ESPN: "I'm astounded by the fact that he plays every minute of every game he plays in and believes in Major League Soccer, is the most hard-nosed competitor that I've ever seen in any sport, and he's still got some time. "I don't think any of us fully realise and comprehend what it's like to have the best player who's ever played the sport to spend years in your league wearing one of your jerseys. It's remarkable." Over the last three MLS regular seasons, the former Argentina captain, who retired from international football after this year's World Cup, has scored 75 goals with 52 assists. Messi led Inter Miami to the Leagues Cup in 2023, the Supporters Shield title in 2024 and the club's first MLS Cup crown in 2025. Inter Miami were eliminated in the first round of this season's MLS play-offs. (AFP)
+
+Edited by Cecil Wong
+
+
+---
+### Russia, Ukraine swap 500 POWs in major exchange
+
+*2026-12-16 07:29*
+
+added by RTHK
+
+Russia, Ukraine swap 500 POWs in major exchange
+
+2026-12-16 HKT 07:29
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881673_2_20261216073220.jpg&q=75" alt="Ukraine's POW coordination centre described the agreed exchanges as the &quot;largest ever&quot;. Photo: Reuters"></div>
+
+Ukraine's POW coordination centre described the agreed exchanges as the "largest ever". Photo: Reuters
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881673_3_20261216073220.jpg&q=75" alt="Oleksandr Antonenko, a Ukrainian prisoner of war, kisses his daughter after he returned home. Photo: Reuters"></div>
+
+Oleksandr Antonenko, a Ukrainian prisoner of war, kisses his daughter after he returned home. Photo: Reuters
+
+Russia and Ukraine exchanged 500 prisoners of war each on Tuesday, both sides said, the first part of a major swap dubbed the "largest" of the almost five-year war. The prisoner swap, the first stage of which was due to take place over Tuesday and Wednesday, was brokered during direct negotiations between the warring sides in November. Russian human rights commissioner Yana Lantratova and Ukrainian counterpart Dmytro Lubinets greeted each other in Belarus ahead of the swap, video published by Russia's state TASS news agency showed. "500 Russian service members have been returned from territory controlled by the Kyiv regime," the Russian defence ministry said in a statement on the state-backed MAX social media platform. "In exchange, 500 Ukrainian Armed Forces prisoners of war were handed over." Ukrainian President Volodymyr Zelensky confirmed the swap, saying on social media that among the released were "people who are seriously ill or severely wounded. Some have been held in Russian captivity since 2022." Images he posted showed the released Ukrainians, many looking gaunt with their heads shaven and wrapped in the country's blue-and-yellow flags as they rejoiced. "The next stages should follow in the very near future," Zelensky added, thanking the United States "for its mediation". US President Donald Trump said on his Truth Social network that the exchanges would involve 1,702 prisoners from each side. Ukraine's POW coordination centre described the agreed exchanges as the "largest ever". Images published by Belarusian state media showed what appeared to be buses carrying Ukrainian POWs travelling towards the Belarusian-Ukrainian border, having been flown into Belarus earlier. The Kremlin said on Friday that Russian President Vladimir Putin proposed the pre-Christmas prisoner exchange in a phone call with Trump. The latest exchange came after Ukraine and Russia confirmed on Monday that their forces would observe a ceasefire over Christmas – both Catholic and Orthodox dates – and the New Year. AFP reporters in northern Ukraine saw families gathering in heated tents ahead of the exchange, braving cold weather, hoping to hear news about their relatives. Many had brought flags and placards featuring images of their loved ones and the dates and locations of when they went missing. Nadiia Ostapovych, a Ukrainian mother whose two sons went missing in combat, said she was holding out hope they would be returned. "They are alive. What does a mother feel? Every mother has a feeling. They are alive. We hope until the very end," she told AFP. She said she came to every prisoner swap between the two sides, in the hope she would be reunited with her sons. Since Russia launched a full-scale war against Ukraine in February 2022, the exchange of prisoners and the remains of fallen fighters have been one of the few areas of cooperation between the warring sides. Both Moscow and Kyiv have exchanged thousands of captive soldiers since the conflict began. US-led efforts to broker an end to the war, Europe's deadliest since World War II, remain deadlocked over multiple issues, including territory. Later on Tuesday a Russian ballistic missile attack on the Ukrainian capital killed at least seven people and caused heating outages, Kyiv Mayor Vitali Klitschko said. Another person was killed in a strike on the Ukrainian-held eastern city of Dnipro, the regional governor Oleksandr Ganja said. (AFP)
+
+Edited by Cecil Wong
+
+
+---
+### Rescuers find four bodies in Indian mine after blast
+
+*2026-12-16 07:21*
+
+added by RTHK
+
+Rescuers find four bodies in Indian mine after blast
+
+2026-12-16 HKT 07:21
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881675_1_20261215235243.jpg&q=75" alt="Relatives of some 50 miners who remain trapped underground have been awaiting news of their loved ones as rescue work continues. Photo: Reuters"></div>
+
+Relatives of some 50 miners who remain trapped underground have been awaiting news of their loved ones as rescue work continues. Photo: Reuters
+
+Rescuers have found four bodies in a coal mine in eastern India, where an explosion two days ago trapped at least 50 miners, an official said, taking the death toll to five in what could become one of the deadliest such incidents in recent years. Rescue efforts have been hampered by hazardous conditions underground, damaged ventilation infrastructure and difficulties clearing debris from the mine's roadways, the officials overseeing the operation said earlier on condition of anonymity. Some rescue workers have also fallen ill during the operation, adding to the difficulties faced by the teams trying to reach the trapped miners, they said. A team from the National Disaster Response Force found the four bodies inside the mine, Suvendu Adhikari, chief minister of the eastern Indian state of West Bengal, told reporters late on Tuesday. With the location of those bodies, the toll has gone up to five after Sunday's explosion, when one person was killed. The incident has renewed scrutiny of mine safety at a time when the industry is stepping up capacity. Mine deaths in India have almost doubled since 2022, prompting a union to call for an end to privately operated mines. An army team will join rescue operations at the coal mine in Asansol, while a team of mining experts from Australia was expected to arrive in Kathmandu, Nepal's capital, late on Tuesday before travelling to the site, Adhikari said. "The hazardous gas at the site makes the operation extremely dangerous," he said. The mine, Chinakuri No. 3, is in the Raniganj coalfield. India's east, where West Bengal state is situated, is known for its vast coal deposits. Earlier, Eastern Coalfields Ltd (ECL), a subsidiary of state-run Coal India Ltd, the world's biggest coal miner, said rescue teams had established ventilation down to the mine's 27th level out of 32, without disclosing the cause of the blast. Rescuers had advanced 1,190 metres along the mine's roadways, with the trapped miners likely to be about 3,000 metres from the entrance, the officials said earlier. The distance refers to the route inside the mine, not the depth. Outside, relatives gathered near the site, sitting in groups and making phone calls to update family members on the situation. "We have been sitting here for 36 hours, but nobody is telling us anything. We have had no news of him. I will sit here on a fast until death. I will not eat anything or drink water until we hear about him," said 47-year-old Harul Lal Das, whose 27-year-old son-in-law, Amit Kumar Das, is trapped in the mine. "He was our lifeline. If he dies, we will all die. We are lifeless now. Our only hope is that he comes back alive. Only then will we come back to life," Harul Lal Das said. "The reported carbon monoxide concentration exceeding 2,000 parts per million (in the mine), against the permissible limit of 50 ppm in mine roadways, indicates an extremely hazardous atmosphere," said Varun Adhikari, a principal geologist, who has provided technical assistance in tunnelling incidents. The Chinakuri mines have had deadlier accidents in the past. An explosion at Chinakuri No. 1 and No. 2 in 1958 killed 176 miners. "This (latest) disaster is not merely an accident, but the result of gross negligence of safety and practical neglect of appropriate monitoring systems," Colliery Mazdoor Sabha of India, a trade union representing coal mine workers, said in a statement. The union called for the government to remove private developers from coal mines and scrap the revenue-sharing model, and hand all mines that private companies run under these arrangements to Coal India and its subsidiaries. (Reuters)
+
+Edited by Cecil Wong
+
+
+---
+### US Border Patrol agent charged over protester's death
+
+*2026-12-16 07:09*
+
+added by RTHK
+
+US Border Patrol agent charged over protester's death
+
+2026-12-16 HKT 07:09
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881691_1_20261216045625.jpg&q=75" alt="Intensive care nurse Alex Pretti was shot in January while protesting against the Trump administration's immigration crackdown. File photo: Reuters"></div>
+
+Intensive care nurse Alex Pretti was shot in January while protesting against the Trump administration's immigration crackdown. File photo: Reuters
+
+A US Border Patrol agent was charged with murder on Tuesday over the shooting death in Minnesota of an American man who was protesting the Trump administration's immigration crackdown. Jesus Ochoa, 44, is facing two second-degree murder charges for the January 24 death of Alex Pretti, an intensive care nurse, each of which carry a maximum of 40 years in prison. A second federal agent allegedly involved in Pretti's shooting in Minneapolis has not been charged, but Hennepin County attorney Mary Moriarty did not rule out bringing charges against him in the future. Pretti, 37, was one of two American citizens killed by federal agents during the aggressive immigration crackdown in Minnesota in January. The charges against Ochoa, who lives in Texas, were brought by Minnesota state prosecutors and a state judge has issued a nationwide warrant for his arrest. It is unclear, however, if the case will ever come to trial because federal agents enjoy broad immunity from state charges and the Justice Department is traditionally responsible for prosecuting them, not state authorities. "Our hope is that he will turn himself in," Moriarty said of Ochoa. "If he does not turn himself in, he will be arrested and extradited back here to Minnesota." Pretti's parents, Michael and Susan, issued a statement in response to the charges, saying "the path to justice for Alex has been torturous and cruel for our family." "But the evidence put forward today confirms what our eyes saw in January: the execution of our son, whose last act was to help a fellow Minnesotan," they added. Another American 37-year-old, Renee Good, was killed in Minneapolis on January 7 when an Immigration and Customs Enforcement (ICE) agent fired three shots into her car. No charges have been filed in Good's case, and her family has filed lawsuits in federal court alleging wrongful death, negligence and other misconduct. Moriarty said an investigation into Good's death is ongoing. Pretti was armed with a legally owned handgun in a holster at the time of the street confrontation with federal agents but in videos he did not appear to have reached for the weapon at any point. According to the charging documents, Pretti was already disarmed and restrained when Ochoa, a Border Patrol agent since 2018, fired eight shots and the other agent fired two. Minnesota Attorney General Keith Ellison said the federal government has been obstructing the investigation into Pretti's death and lashed out at Trump. "But for the president sending thousands of masked agents into our state with little care or concern for the rule of law or for the people of Minnesota, Alex would be here," Ellison said at a press conference. "Unfortunately, the federal government didn't cooperate in the investigation," he said. "In fact, they did the opposite." Pretti's parents echoed that concern, calling on the federal government to turn over "all evidence." "It is difficult to face the haunting reality that one of Alex's shooters still walks free because the federal government continues to shield him by withholding evidence. American justice was built on the ideals of accountability and the rule of law," Pretti's parents said. Ochoa is not the first federal agent to face charges from the Minnesota authorities. An ICE agent was charged in May in connection with the January shooting of a Venezuelan migrant. Campaigning against illegal immigration helped Trump get elected in 2024, but the killings of the two Americans in Minneapolis, videos of masked agents snatching people off the streets, and reports of people being targeted on flimsy evidence, have contributed to a steep drop in his approval ratings. (AFP)
+
+Edited by Cecil Wong
+
+
+---
+### Canada, Brazil, Mexico to deepen trade ties after G20
+
+*2026-12-16 07:03*
+
+added by RTHK
+
+Canada, Brazil, Mexico to deepen trade ties after G20
+
+2026-12-16 HKT 07:03
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881685_2_20261216070346.jpg&q=75" alt="The three countries are to enhance cooperation on trade and critical minerals, though Mexican President Claudia Sheinbaum says the pact is not meant to oppose the US. File photo: Reuters"></div>
+
+The three countries are to enhance cooperation on trade and critical minerals, though Mexican President Claudia Sheinbaum says the pact is not meant to oppose the US. File photo: Reuters
+
+Brazil, Canada and Mexico agreed on Tuesday to deepen trade and investment ties and cooperate on critical minerals, as the three countries seek to diversify their economic relationships amid US President Donald Trump's sweeping tariffs. The three nations, all hit by Trump's trade measures, announced a new framework for cooperation following talks between Brazilian President Luiz Inacio Lula da Silva, Canadian Prime Minister Mark Carney and Mexican President Claudia Sheinbaum on the sidelines of a G20 summit hosted by the United States. In a joint statement, the leaders pledged to strengthen supply chains, expand investment and cooperate on food security, climate change and combating organised crime. The agreement underscores efforts by three of the Americas' largest economies to strengthen regional ties as Trump's tariffs and trade policies disrupt longstanding commercial relationships. "We will seek to expand trade and investment among us," Lula wrote on X, adding that the leaders planned to meet again in 2027. Sheinbaum told reporters the agreement was not intended to oppose Washington, stressing that Mexico's trade negotiations with the United States were continuing. "We are continuing the negotiation work," she said. US Trade Representative Jamieson Greer said Washington and Mexico had held constructive talks and he hoped to reach an agreement before year-end. Mexico is seeking relief from US tariffs on automobiles, steel and aluminum. Sheinbaum said on Monday that no interim agreement would be signed during the summit. Canada is also negotiating separately with Washington. Carney said ahead of the trilateral meeting that Ottawa would not accept a bad trade deal simply to help US automakers. Critical minerals emerged as a key area for cooperation, with the three countries pledging to develop more secure and diversified supply chains. "Brazil, Canada, and Mexico possess strengths that can contribute to secure, sustainable, and diversified critical mineral value chains throughout the Americas," the leaders said. They also pledged to expand domestic processing and industrial capacity, seeking to capture more of the economic benefits of mining rather than simply exporting raw materials. The initiative could provide another avenue for the three countries to develop mineral supply chains. The leaders also reaffirmed their support for a rules-based international trading system and stronger multilateral cooperation, without directly criticising the United States. "Together, Brazil, Canada, and Mexico will work to build a more resilient, competitive, sustainable, and prosperous inter-American region," they said. The leaders also confirmed that Mexico would hold the rotating G20 presidency in 2029, following Britain in 2027 and South Korea in 2028. (Reuters)
+
+Edited by Cecil Wong
+
+
+---
+### Wall Street closes lower as rally fizzles out
+
+*2026-12-16 06:46*
+
+added by RTHK
+
+Wall Street closes lower as rally fizzles out
+
+2026-12-16 HKT 06:46
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881694_1_20261216052118.jpg&q=75" alt="Oracle surged nearly 10 percent after reporting better-than-expected sales, but shares of Nvidia plunged 3.6 percent. File photo: Reuters"></div>
+
+Oracle surged nearly 10 percent after reporting better-than-expected sales, but shares of Nvidia plunged 3.6 percent. File photo: Reuters
+
+Wall Street stocks endured another ugly day on Tuesday after an early rally fizzled as uncertainty over the artificial intelligence buildout and interest rates led to more hefty losses. Major US indices had retreated more than one percent on Monday, part of a December pull-back that has prompted hopes that bargain hunting could lead the way to an end-of-year rally. The tech-heavy Nasdaq opened up nearly one percent but quickly gave up the gains, finishing down 0.9 percent after repeat efforts at a rally failed to take hold. Investors "can look at any number of indices, stocks, sectors, industries, and say that they're oversold and due for a bounce, but you're still not seeing it," said Briefing.com analyst Patrick O'Hare. "There's definitely a lack of buying interest here, there's just not a lot of conviction," O'Hare said. Shares of Nvidia plunged 3.6 percent, pushing the stock to less than half its peak level in early October. The company has lost nearly US$2.9 trillion in market value. But Tuesday's losses went well beyond tech and AI. All 30 companies in the Dow finished in the red along with each of the 11 sectors in the S&P 500. An exception was Oracle, which surged nearly 10 percent after reporting better than expected sales, with revenue from cloud infrastructure more than doubling. But the report did not dispel growing concerns about profitability and the rising costs of financing for data centres and other crucial AI infrastructure hounded stocks last week. The Dow Jones Industrial Average fell 786.04 points, or 1.6 percent, to 47,713.51, the S&P 500 lost 91.12 points, or 1.3 percent, to 6,893.46 and the Nasdaq Composite gave up 202.32 points, or 0.9 percent, to 23,106.43. The Dow recorded its fifth consecutive decline and closed down on a year-to-date basis for the first time in 2026. Monthly US producer prices eased in November, but an increase in the cost of services suggested inflation could stay elevated for a while, as consumer inflation data last week also indicated. In the 12 months through November, the PPI advanced 5.7 percent after rising 6.3 percent in October. New York Federal Reserve President John Williams said higher borrowing costs will likely be needed next year to get inflation back to desired levels. Expectations for a Fed hike of at least 25 basis points at its January meeting stand at 82.7 percent, according to CME FedWatch, up from roughly 67 percent a week ago. Some brokerages have recently turned cautious in their outlooks. JP Morgan lowered its S&P 500 target to 7,700, while Jefferies cut its target to 8,200 from 9,000 late on Monday, warning tighter financial conditions and AI investment uncertainty could pressure stocks. (Agencies)
+
+Edited by Cecil Wong
+
+
+---
+### Xi calls for people-centred AI development at G20
+
+*2026-12-16 06:34*
+
+added by RTHK
+
+Xi calls for people-centred AI development at G20
+
+2026-12-16 HKT 06:34
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881686_2_20261216063414.jpg&q=75" alt="President Xi Jinping called for a &quot;people-centred&quot; approach on AI development, saying the technology must be used for good. Photo: Xinhua"></div>
+
+President Xi Jinping called for a "people-centred" approach on AI development, saying the technology must be used for good. Photo: Xinhua
+
+President Xi Jinping on Tuesday told the G20 summit that the development of artificial intelligence should remain "people-centred". He also called for continued advances in the technology and said it must "be used for good", while US President Donald Trump rejected global regulation of AI. Xi pitched China as a partner on international AI governance and promoted a Beijing-led framework for cooperation. "China and the United States have established an AI dialogue, and China is prepared to have dialogue and cooperation with other countries in this field," Xi said. The president said China would establish a joint research centre on emerging technology governance and said it had established the World Artificial Intelligence Cooperation Organization, an intergovernmental body Beijing launched in July with 29 countries aimed at promoting international cooperation and global governance in AI. Xi invited G20 members to participate. "Be it artificial intelligence or superintelligence, it must remain people-centred, keep making advances, and be used for good," Xi said. Xi said that G20 members are responsible for guiding innovation toward the benefit of all humanity, calling on countries to adopt macroeconomic policies and international cooperation that are conducive to innovation. Trump, meanwhile, spoke out against imposing overly harsh barriers to the continued development of AI. "The United States totally rejects any attempt to construct a globalist regime to restrict or over-regulate super intelligence," Trump said, using his preferred term for AI. He also signalled that he was leaning towards having the world's two biggest economies, the United States and China, play a leading role. British Prime Minister Andy Burnham, whose country takes over the G20 presidency next year, said that the UK will make forging global rules on AI an urgent priority. But Trump told G20 leaders: "We can do it ourselves, or we can do it as a group. We can do it with one or two other countries that are really leaders." For a start, Trump said, he expected that it would be China and the United States "talking as to whether or not we want to put on some guardrails." Burnham warned that the world could potentially be "weeks away" from a dangerous incident involving AI. Other leaders echoed Burnham's views, with Brazilian President Luiz Inacio Lula da Silva cautioning that the current lack of regulation was a "recipe for disaster." French President Emmanuel Macron said it was important to have "a safe AI that we can trust," which calls for international regulatory standards. Italian Prime Minister Giorgia Meloni called for G20 governments and AI developers to agree on "verifiable commitments" in areas where humans risk losing control of the technology, citing the use and design of nuclear, biological and chemical weapons, cyberattacks on critical infrastructure, and systems able to improve themselves without human oversight. Finnish President Alexander Stubb said frontier AI models needed to be contained and that governments had to act together, comparing the stakes to climate change. "AI is going to destroy us and cause conflict if we don't do it together," Stubb said, adding that the European Union already has a regulatory framework in place through its AI Act and Chips Act. (Agencies)
+
+Edited by Cecil Wong
+
+
+---
 ### 'China will ensure safety of panda cubs born in ROK'
 
 *2026-12-15 22:30｜Aaron Tam*
@@ -813,165 +979,5 @@ UK accuses Russia of cyberattack on energy sector
 British PM Andy Burnham says his government was 'almost certain' Russia's security services launched cyber attacks on the UK energy sector. Photo: Reuters
 
 Britain on Monday accused Russia of being behind a cyberattack on Britain's energy sector in June, as it announced sanctions against Moscow's FSB security services. British Prime Minister Andy Burnham's office said in a statement the FSB "almost certainly carried out an offensive cyber-attack against a target in Britain's energy sector". The attack was "the first known of its kind by the Russian state against the UK", the statement said. The impact was "limited", it said, and at no point threatened the country's energy supply. London attributed the targeting of its energy sector to the the FSB's Centre 16. The same Russian unit was behind an offensive cyber operation against Poland's energy grid in December 2025, it added. "The UK has sanctioned FSB Centre 16 in response. The government also took immediate action following the attack, to brief energy sector CEOs on what they need to do to protect their systems," the statement said. According to the UK government Russia is continuing to target the UK, European partners and Nato allies who support Ukraine through "hybrid activity including cyber, sabotage, arson, information manipulation and targeted lethal operations". "Russian aggression doesn't stop at Ukraine's borders. This cyber-attack on our energy sector shows the lengths the Kremlin is willing to go to," Burnham said in the statement. "We will not tolerate state-backed attacks on our critical infrastructure or on our allies," he added. Moscow's embassy in London said Russia had "no plans, reasons or intentions to attack the UK". The allegations comes as warnings also grow worldwide about cybersecurity risks as advances in AI reveal vulnerabilities in online systems. (Agencies)
-
-Edited by Tony Sabine
-
-
----
-### Three injured in Tsuen Wan food facility blast
-
-*2026-12-14 16:44*
-
-added by RTHK
-
-Three injured in Tsuen Wan food facility blast
-
-2026-12-14 HKT 16:44
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881470_1_20261214163504.jpg&q=75" alt="Preliminary investigations suggest that someone was cooking on an induction cooker, which triggered the blaze. File photo: RTHK"></div>
-
-Preliminary investigations suggest that someone was cooking on an induction cooker, which triggered the blaze. File photo: RTHK
-
-Police said at least three people were taken to hospital after a suspected explosion at a food production facility in Tsuen Wan on Monday afternoon. At around 3pm, officers received reports of an explosion at 88 Kwok Shui Road. The building, Sun Fung Centre, is an industrial building that supports food production, processing and wholesale operations. Preliminary investigations suggest that someone was cooking on an induction cooker, which triggered the blaze. Three women working in the building were injured. Officers said a 42-year-old woman suffered severe burns all over her body, while a 52-year-old woman suffered burns to her leg. Both were unconscious when sent to Princess Margaret Hospital and were later transferred to Queen Mary Hospital. Meanwhile, a 63-year-old woman sprained her ankle and was conscious when she was sent to Yan Chai Hospital. Firefighters arrived at the scene and largely extinguished the blaze, though smoke could still be seen emerging from the building. A woman surnamed Cheng, who works in another unit on the same floor, said the explosion was very powerful. “Our door was completely destroyed. They are fire doors that fully comply with safety standards, yet even the door frames were wrecked,” she said. “Most of the doors on the eighth floor, where we are, were broken. The blast was so strong that even the windows and air conditioners were sent flying.” Another staff member from a different unit on the same floor, surnamed Ng, said he saw smoke billowing out. He added that one of the walls collapsed and that he saw people who had been injured. _____________________________
-
-Last updated: 2026-12-14 HKT 22:12
-
-Edited by Tony Sabine
-
-
----
-### National academy vows full support for HK's I&T push
-
-*2026-12-14 16:03*
-
-added by RTHK
-
-National academy vows full support for HK's I&T push
-
-2026-12-14 HKT 16:03
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881449_1_20261214133902.jpg&q=75" alt="Zhang Yuzhuo says seven Chinese Academy of Engineering academicians are already based in Hong Kong. Photo: RTHK"></div>
-
-Zhang Yuzhuo says seven Chinese Academy of Engineering academicians are already based in Hong Kong. Photo: RTHK
-
-The head of the Chinese Academy of Engineering, Zhang Yuzhuo, on Monday said the institution would fully support the SAR in developing into an international innovation and technology centre. Zhang is one of two members of the central government's publicity delegation who visited Hong Kong to speak at a seminar on the spirit of the fifth plenary session of the 20th Central Committee of the Communist Party of China. Speaking at the seminar held by the Hong Kong government, he said Hong Kong is a major hub for technological innovation and gathering of talent. "The national 15th Five-Year Plan explicitly supports Hong Kong and Macao in establishing a hub for high-end international talent – the one included in the ‘four centres and one hub’ proposed by Hong Kong," Zhang said. "So far, seven academics of the Chinese Academy of Engineering are based in Hong Kong, while another seven foreign members also work here. "The Chinese Academy of Engineering maintains close exchanges and cooperation with Hong Kong." He expressed the institution's full support for Hong Kong to develop into an international innovation and technology centre, which could further contribute to the SAR’s integration into national development. Zhang said the Party's leadership in state-owned enterprises ensured that these companies better served the overall work of the Party and the nation, as well as the high-quality development of the economy and society. He said by the end of 2025, 90 state-owned companies had set up more than 3,000 operating units in Hong Kong.
-
-Edited by Tony Sabine
-
-
----
-### Officials urged to think out of box to deliver for HK
-
-*2026-12-14 15:16*
-
-added by RTHK
-
-Officials urged to think out of box to deliver for HK
-
-2026-12-14 HKT 15:16
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881451_1_20261214151606.jpg&q=75" alt="John Lee says more than 1,000 civil servants attended the two-and-a-half-hour long seminar on Monday. Photo: RTHK"></div>
-
-John Lee says more than 1,000 civil servants attended the two-and-a-half-hour long seminar on Monday. Photo: RTHK
-
-Chief Executive John Lee on Monday called on Hong Kong officials to step out of their comfort zone and not shy away from difficulties. His remarks came at the conclusion of a seminar on promoting the spirit of the fifth plenary session of the 20th Communist Party of China Central Committee. Calling the two-and-a-half-hour-long seminar highly instructive and inspiring, Lee said SAR officials must not take words for deeds or accomplishments and plans for implementation. The SAR government, he added, must closely apply that spirit to the SAR’s actual circumstances to constantly innovate itself and better meet residents’ demands. Enhancing the level and effectiveness of governance to improve livelihoods is part of the spirit of the plenary session, Lee noted, pointing out that the SAR had been carrying out reforms to tackle long-standing, complex and difficult issues in recent years, including passing laws on ride-hailing services as well as basic housing units. He said these laws embodied executive-led governance, making use of policy formulation and legislative proposals to ensure enhanced governance effectiveness. He noted that reform is a continuous process with no end point. “For the first time, we have formulated Hong Kong’s first five-year plan that aligns with the nation’s 15th Five-Year Plan – shifting from the past mindset of positive non-interventionism to a better combination of effective market and capable government,” Lee said. “This itself is a self-innovation, showcasing Hong Kong’s determination to proactively knowing how to change, responding to change and pursuing change.” The governance team, Lee stressed, will transform the spirit into execution ability for continuous self-improvement, knowing how to change, responding to change as well as pursuing change to resolve deeply-rooted conflicts and issues in society and the economy. It will also think outside the box and deliver tangible outcomes across various fields through more proactive ownership to allow the public to enjoy development dividends, he added. More than 1,000 people attended the seminar, with some 600 SAR officials, Executive Council members and lawmakers present at the main venue at the central government offices in Tamar, while more than 400 senior civil servants joined via a satellite venue at Sheung Wan Civic Centre. Staff across departments also watched the broadcast live at their respective offices.
-
-
----
-### Meta hit by outage for WhatsApp, Facebook, Instagram
-
-*2026-12-14 14:56*
-
-added by RTHK
-
-Meta hit by outage for WhatsApp, Facebook, Instagram
-
-2026-12-14 HKT 14:56
-
-Lawmaker Duncan Chiu speaks to Hailey Yip
-
-Some global users of Instagram, WhatsApp and other platforms run by US tech giant Meta reported service outages on Monday. The DownDetector website, which tracks reports of outages, showed a surge in users unable to access Instagram from around noon Hong Kong time on Monday. More than 32,900 users had reported problems with Instagram as of 11.36pm Eastern time on Sunday, according to Downdetector, which tracks outages by collecting status reports from several sources, including user-submitted errors. DownDetector logs for WhatsApp, Facebook and AI agent tool Muse showed a similar pattern, although outage reports for those networks appeared to have peaked. The company's site that displays the status of Meta business products said three tools – WhatsApp Business Platform, Facebook Ads Manager and Marketing application programming interface – were experiencing "high disruptions" but all others had "no known issues". "We're working to get things back to normal as quickly as possible and we apologise for any inconvenience," a Meta spokesperson told BBC. (Agencies)
-
-Edited by Altis Wong
-
-
----
-### Two killed, 48 trapped in Indian coal mine blast
-
-*2026-12-14 13:40*
-
-added by RTHK
-
-Two killed, 48 trapped in Indian coal mine blast
-
-2026-12-14 HKT 13:40
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881448_1_20261214133005.jpg&q=75" alt="Relatives await news of their loved ones outside the Chinakuri No. 3 Colliery near Asansol in West Bengal. Photo: Reuters"></div>
-
-Relatives await news of their loved ones outside the Chinakuri No. 3 Colliery near Asansol in West Bengal. Photo: Reuters
-
-An explosion ripped through a coal mine in eastern India, killing at least two workers, with 48 feared trapped underground, officials said on Monday. The blast struck the Chinakuri coal mine in West Bengal state on Sunday, damaging a ventilation fan and hampering rescue efforts. "Out of the five rescued, two have died," state minister Ajay Poddar said. "We fear that 48 miners are still trapped inside the Chinakuri mine," he said. The mine, near the industrial city of Asansol, about 230 kilometres from state capital Kolkata, is owned by the state-run Eastern Coalfields, but operated by a private company. A preliminary investigation suggested the explosion may have been caused by a build-up of methane gas during coal extraction, Eastern Coalfields director Satish Jha said. "Rescue teams will have to climb down up to 32 pillars to reach the floor of the mine where miners are trapped," Jha said. Efforts were underway to restore ventilation inside the mine, state industry minister Tapas Roy said, adding that authorities were investigating the cause of the blast. An explosion at the same mine in 1958 killed at least 175 people. (AFP)
-
-Edited by Tony Sabine
-
-
----
-### Muslim-majority nations slam latest deadly Gaza strike
-
-*2026-12-14 13:32*
-
-added by RTHK
-
-Muslim-majority nations slam latest deadly Gaza strike
-
-2026-12-14 HKT 13:32
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881446_1_20261214130728.jpg&q=75" alt="A child mourns the killing of a local basketball player in an Israeli airstrike on the Maghazi refugee camp in Gaza Strip. Photo: Reuters"></div>
-
-A child mourns the killing of a local basketball player in an Israeli airstrike on the Maghazi refugee camp in Gaza Strip. Photo: Reuters
-
-Eight Muslim-majority nations condemned on Monday a fresh Israeli airstrike on Gaza, after emergency responders said seven people, including a young girl, were killed. In a joint statement, the foreign ministers of Indonesia, Egypt, Jordan, Pakistan, Qatar, Saudi Arabia, Türkiye and the United Arab Emirates expressed "grave concern that the strike reflects a persistent pattern of ceasefire violations that is deepening the humanitarian catastrophe in Gaza and fuelling instability". Gaza's civil defence agency, which operates under Hamas authority, reported several strikes throughout the territory on Sunday, saying "a girl aged seven was killed by [Israeli] forces to the east of Deir el-Balah". Another strike killed three Palestinians near facilities of the UN agency for Palestinian refugees, UNRWA, to the south of the same city. The Israeli military said the strike near the UNRWA facilities had targeted a "military operative", with more details to be released later. The ministers' statement, tweeted by the foreign ministry in Jakarta, urged Israel to "cease these attacks immediately, fully respect the ceasefire [and] comply with international law". It called on Israel to honour its commitments under international accords to end the conflict in Gaza, including a plan proposed by US President Donald Trump. The ministers said Israel should do more to protect civilians and ensure humanitarian aid can be distributed throughout Gaza. "They further call on Israel to halt its dangerous escalation in the occupied West Bank and put an end to its illegal practices and settler violence," the statement said. "They underscore that Israel must be held accountable for violations of international law." The eight countries are members of the Organisation of Islamic Cooperation, which supports Palestinian statehood. (AFP)
-
-Edited by Tony Sabine
-
-
----
-### Follow party lead on self-improvement, officials urged
-
-*2026-12-14 13:23*
-
-added by RTHK
-
-Follow party lead on self-improvement, officials urged
-
-2026-12-14 HKT 13:23
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881434_2_20261214112336.jpg&q=75" alt="Liaison office director Zhou Ji says the seminar shows Beijing's support and care for the SAR. Photo: RTHK"></div>
-
-Liaison office director Zhou Ji says the seminar shows Beijing's support and care for the SAR. Photo: RTHK
-
-Chief Executive John Lee stressed the importance of studying and implementing the spirit of the fifth plenary session of the 20th Communist Party of China Central Committee on Monday, saying it was crucial for Hong Kong’s development. In his opening speech at a seminar to promote the spirit of the plenary session, he said SAR officials should also be guided by that spirit into coming up with concrete action to help drive the city’s long term prosperity and stability, as well as contribute to the nation’s development. “We must deeply grasp the spirit of the plenary session, and transform it into the SAR governance team’s execution ability for continuous self-improvement, knowing how to change, responding to change as well as pursuing change,” he said. The plenary session emphasises continuous efforts to achieve the Party’s self-purification, self-improvement, self-innovation and self-enhancement, he pointed out, adding that implementing the SAR’s inaugural five-year plan and resolving the deep-rooted conflicts and issues in economic and social development also require the courage to improve and innovate. He thanked Beijing for approving members of the central government’s publicity delegation to host the seminar in the SAR. The director of Beijing’s liaison office in Hong Kong, Zhou Ji, said the Party’s continued strengthening and firm leadership is the foundation that keeps "One Country, Two Systems" advancing steadily. He said the seminar would allow Hong Kong’s governance team to grasp the essence and value of the session's spirit. “I believe everyone present can certainly take the lead to tell the good stories of the Communist Party of China, and the stories of the successful implementation of 'One Country, Two Systems' in Hong Kong, step up the cohesion and influence of patriotic groups dedicated to the nation and Hong Kong, fully implement the principle of patriots administering Hong Kong, better support the SAR government in administering according to the law, driving Hong Kong society to further boost confidence in development, and further step up the awareness and motivation to integrate into and serve the nation’s development,” he said. By holding the seminar at a time when the SAR had just launched its five-year blueprint and ahead of the 30th anniversary of the SAR's establishment, Zhou said it fully shows President Xi Jinping's and the central government’s care and support for Hongkongers and staunch support for the SAR's development. Senior government officials and people from various sectors of the community attended the seminar either at government headquarters or a satellite venue at Sheung Wan Civic Centre.
-
-Edited by Tony Sabine
-
-
----
-### Fifth Plenary Session of great significance: official
-
-*2026-12-14 12:35｜Wallis Wang*
-
-A member of the central government’s publicity delegation on Monday said the key to maintaining the long-term pros...
-
-added by RTHK
-
-Fifth Plenary Session of great significance: official
-
-2026-12-14 HKT 12:35
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881438_1_20261214115501.jpg&q=75" alt="Xie Chuntao highlighted the importance and urgency of full and rigorous Party self-governance. Photo: RTHK"></div>
-
-Xie Chuntao highlighted the importance and urgency of full and rigorous Party self-governance. Photo: RTHK
-
-A member of the central government’s publicity delegation on Monday said the key to maintaining the long-term prosperity and stability of Hong Kong and Macao lies with the Communist Party of China. Xie Chuntao, the executive vice president of the Party School of the CPC Central Committee (National Academy of Governance), made the remarks at a seminar held by the SAR government on promoting the spirit of the Fifth Plenary Session of 20th CPC Central Committee. “The Communist Party of China is the founder, leader, practitioner and defender of the cause of ‘One Country, Two Systems’,” he said. “The stronger, more progressive and purer the Party becomes, the steadier and further ‘One Country, Two Systems’ will go, and the more secure the prosperity and stability of Hong Kong and Macao will become. “Next year, the Party will convene its 21st National Congress, which is a major event for the Party and the nation. We believe that with the strong backing of the motherland, compatriots in Hong Kong and Macao, through joint efforts with people of the motherland, will create greater success, and the path of developing and prospering with the nation will grow broader.” Xie noted that the Fifth Plenary Session was a highly significant meeting held during a critical period for basically realising socialist modernisation. He said the most significant outcome of the session was the adoption of a resolution on persevering with full and rigorous Party self-governance. The resolution, he said, reviewed the Party’s major achievements since the 18th National Congress in 2012, while analysing the new conditions and tasks of the Party’s self-governance. Xie said the implementation of the resolution would have a long-term positive impact on the Party’s self-building and its mission to lead the great rejuvenation of the Chinese nation. The official went on to say that the Party faced a number of problems in 2012, such as the weakening of its leadership, a political faith crisis among some Party members, and corruption issues, which would damage the Party’s image. He said President Xi Jinping pointed out these problems after he was elected general secretary of the CPC Central Committee and pledged efforts to address these issues. The Party had since adopted effective measures and improved the situation, he said. Xie also highlighted the importance and urgency of full and rigorous Party self-governance. Despite the achievements that had been made, the Party should still enhance its awareness of potential risks, he said. Xie noted that the world was seeing continuous geopolitical conflicts, while the boost of artificial intelligence was reshaping economic and social development, bringing challenges to employment. He said such a situation had placed higher demands on the Party to coordinate development and security, as well as economic development and social governance.
 
 Edited by Tony Sabine

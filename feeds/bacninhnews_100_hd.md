@@ -1142,7 +1142,7 @@ BCI的优势之一在于其与70多家外商投资企业建立的合作关系网
 ---
 ### 数百名运动员报名参加2026年“两国一赛道”老街（越南）—河口（中国）国际自行车赛
 
-*2026-12-13*
+*2026-12-18*
 
 (北宁报网）老街省文化、体育和旅游厅10日表示，截至目前，已有400多名越南和中国运动员报名参加2026年“两国一赛道”老街（越南）—河口（中国）国际自行车赛。其中，越方有来自全国多个省市的23个代表团200多名运动员报名参赛。
 
@@ -2107,30 +2107,6 @@ SLP在北宁市开工建设一座占地12.7万平方米的双层厂房项目
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F09%2Fkt1.jpg&q=75"></div>
 
 標籤：海外越南人可通过税务部门官网查询暂缓出境信息
-
-
----
-### 北宁学生在2026年BRICS中荣获2个奖项
-
-*2026-12-09*
-
-（北宁报网）12月4日至8日，2026年金砖国家职业技能大赛（BRICS）国际总决赛在中国山东省济宁职业技术学院举行。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F09%2Ffirst-prize.jpg&q=75"></div>
-
-北宁学生在2026年BRICS中荣获2个奖项。
-
-这是一项面向学生、教师和青年的技能发展与技术创新竞赛。决赛汇聚了来自世界各国和地区的众多优秀参赛队。在此，各参赛队展示和介绍人工智能技术应用产品（涉及生活诸多领域，如：机器人与自动化、智能制造、数字技术、绿色技能、无人机、物联网和5G通信网络）的功能及实际应用能力。各队须综合运用人工智能（AI）、机器视觉、机器人编程、PLC、数据处理和智能系统集成等知识和技能。这些都是正在塑造智能制造和自动化未来的先进技术领域。
-
-北江越韩技术高等专科学校是越南参加此次竞赛的3所职业高等专科学校之一。该校参加决赛的2支队伍出色地获得了1个一等奖和1个三等奖。其中，学生郑文进勇和指导教师甲文俊获得一等奖；学生潘垂玲获得和指导教师阮茂德孟获得三等奖。（完）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F09%2Fxh1.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F09%2Fct1.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F09%2Fbi-thu-nguyen-hong-thai-tiep-chu-tich-singapo-7-chuan.jpg&q=75"></div>
-
-標籤：北宁学生在2026年BRICS中荣获2个奖项
 
 
 ---

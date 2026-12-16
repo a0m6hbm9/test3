@@ -1,3 +1,13 @@
+### Trump questions Zelenskyy's interest in peace deal with Russia
+
+*2026-12-15 23:41*
+
+US President Trump said Russia appeared more interested in a peace deal than Ukrainian President Zelenskyy. Meanwhile, Moscow and Kyiv held their biggest prisoner swap since the full-scale invasion in 2022.
+
+標籤：News
+
+
+---
 ### Germany: Success of AfD puts democracy to the test
 
 *2026-12-15 22:06*
@@ -165,16 +175,6 @@ President Abelardo de la Espriella had promised to sever ties with Cuba and Nica
 Just days after assuming control, the far-right Alternative for Germany government in Saxony-Anhalt has begun its long-cherished plan to cancel the state's contract with the regional public broadcaster.
 
 標籤：Germany
-
-
----
-### Russia and Ukraine stage largest prisoner exchange
-
-*2026-12-15 09:32*
-
-Russia and Ukraine are holding their biggest prisoner swap since the full-scale invasion in 2022. Elsewhere, Donald Trump has singled out Friedrich Merz's unusually direct rebuke of Russia at the G20.
-
-標籤：News
 
 
 ---

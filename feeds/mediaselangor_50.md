@@ -270,7 +270,7 @@ KTMB自2022年推出特别列车及包车服务以来，已通过340趟服务载
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F11%2F7fdf900bd069dd8bbd883bc33690cf45.jpg&q=75" alt="疑动物触电扯断电缆 ETS与KTM服务受阻"></div><p align="center"><em>疑动物触电扯断电缆 ETS与KTM服务受阻</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F06%2F68c3a3a835f7e99369fb57951c6b57c0.jpg&q=55" alt="明年预计120万人次 乘搭往返柔佛双轨电动火车"></div><p align="center"><em>明年预计120万人次 乘搭往返柔佛双轨电动火车</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F06%2F68c3a3a835f7e99369fb57951c6b57c0.jpg&q=50" alt="明年预计120万人次 乘搭往返柔佛双轨电动火车"></div><p align="center"><em>明年预计120万人次 乘搭往返柔佛双轨电动火车</em></p>
 
 標籤：KTM、泰国、包车
 
@@ -1360,7 +1360,7 @@ LCS改用土耳其Atmaca导弹 防长：须承担系统整合费用
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F0af2ffa6b775b3402f959aaff3157d84.jpg&q=75" alt="赛城工地食堂无牌营业 雪邦市议会开5张罚单"></div><p align="center"><em>赛城工地食堂无牌营业 雪邦市议会开5张罚单</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2Fd58f8ab90a814280cba0f91038b0c89e.jpg&q=65" alt="雪邦市会取缔赛城非法小贩 开5罚单充公22物"></div><p align="center"><em>雪邦市会取缔赛城非法小贩 开5罚单充公22物</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2Fd58f8ab90a814280cba0f91038b0c89e.jpg&q=70" alt="雪邦市会取缔赛城非法小贩 开5罚单充公22物"></div><p align="center"><em>雪邦市会取缔赛城非法小贩 开5罚单充公22物</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2Ffe2848d7fa317f5fde95e0aa1eea372e.jpg&q=75" alt="赛程建40公里长光纤网络 助90%数据中心向互联网连接"></div><p align="center"><em>赛程建40公里长光纤网络 助90%数据中心向互联网连接</em></p>
 

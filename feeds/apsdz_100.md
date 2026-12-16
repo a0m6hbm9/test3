@@ -44,6 +44,8 @@
 
 *2026-12-15*
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F47ab975f758b2e7524cb2f8dc6ec0d48.webp&q=75"></div>
+
 阿尔及利亚是萨赫勒地区安全与稳定的重要支柱
 
 2026年十二月15日 周二 18:43
@@ -55,6 +57,8 @@
 ### 阿尔及利亚为加强该机制的工作以及打击跨境犯罪所作出的努力获得赞扬
 
 *2026-12-15*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fcb4e33bce6bd758ae1c5f80b1bccb2e1.webp&q=75"></div>
 
 阿尔及利亚为加强该机制的工作以及打击跨境犯罪所作出的努力获得赞扬
 

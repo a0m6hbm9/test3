@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://voh.mnd.gov.tw/tw/News/ugC_News.aspx?CID=1</id>
   <title><![CDATA[漢聲廣播電臺 VOH（國防部）]]></title>
-  <updated>2026-12-15T00:00:00+00:00</updated>
+  <updated>2026-12-16T00:00:00+00:00</updated>
   <author>
     <name>漢聲廣播電臺 VOH（國防部）</name>
   </author>
@@ -10,6 +10,27 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/voh.mnd.gov.tw.ico</icon>
   <subtitle>漢聲廣播電臺 VOH（國防部） 自動轉載 ─ 授權：版權屬漢聲廣播電臺及公眾</subtitle>
+  <entry>
+    <id>https://audio.voh.com.tw/TW/News/ugC_News_Detail.aspx?CID=1&amp;ID=14848&amp;P=1</id>
+    <title><![CDATA[勞動部發布職場AI勞權保障指引　強調以人為決策與監督]]></title>
+    <updated>2026-12-16T00:00:00+00:00</updated>
+    <author>
+      <name>本網站由〔uGear 優吉兒網頁設計〕設計與製作</name>
+    </author>
+    <content type="html"><![CDATA[<p>為兼顧企業運用AI創新發展及勞工權益保障，勞動部日前公布「雇主運用人工智慧之勞動權益保障指引」，參考國際AI治理趨勢、國內外職場應用案例及專家學者意見，並透過與相關部會、工會、雇主及AI開發商等團體對話，針對就業歧視防範、隱私及個人資料保護、職業安全衛生，以及勞動契約成立或終止等四大面向，提出相關法令要求及風險因應措施。勞動部次長李健鴻表示，指引以現行勞動法令為基礎，並未限制企業運用AI，也未增加新的法定義務，而是協助企業辨識潛在風險，降低違反法令及衍生勞資爭議的可能性。勞動部強調，企業運用AI應遵循以人為決策與監督的原則，涉及勞工錄取、考核、陞遷及解僱等重要事項，最終仍宜由人員判斷及審核，並由雇主負起決策責任。指引也提供案例分析、檢核表及風險評估範本等工具，供企業及勞工代表參考。（訪音）勞動部指出，AI除了提升企業經營效率，也應協助勞工發揮專業能力，因此鼓勵企業將勞工技能提升及技能再造納入數位轉型規劃，並透過勞資溝通凝聚職場AI運用共識。未來也將持續與數位發展部等相關部會合作，促進職業訓練資源與產業AI人才需求接軌，並適時檢視及精進相關措施，協助企業與勞工因應AI帶來的職場變化。
+</p>]]></content>
+    <link href="https://audio.voh.com.tw/TW/News/ugC_News_Detail.aspx?CID=1&amp;ID=14848&amp;P=1"/>
+    <summary><![CDATA[為兼顧企業運用AI創新發展及勞工權益保障，勞動部日前公布「雇主運用人工智慧之勞動權益保障指引」，參考國際AI治理趨勢、國內外職場應用案例及專家學者意見，並透過與相關部會、工會、雇主及AI開發商等團體對話，針對就業歧視防範、隱私及個人資料保護、職業安全衛生，以及勞動契約成立或終止等四大面向，提出相關法令要求及風險因應措施。勞動部次長李健鴻表示，指引以現行勞動法令為基礎，並未限制企業運用AI，也未增加新的法定義務，而是協助企業辨識潛在風險，降低違反法令及衍生勞資爭議的可能性。勞動部強調，企業運用AI應遵循以人為決策與監督的原則，涉及勞工錄取、考核、陞遷及解僱等重要事項，最終仍宜由人員判斷及審核，並由雇主負起決策責任。指引也提供案例分析、檢核表及風險評估範本等工具，供企業及勞工代表參考。（訪音）勞動部指出，AI除了提升企業經營效率，也應協助勞工發揮專業能力，因此鼓勵企業將勞工技能提升及技能再造納入數位轉型規劃，並透過勞資溝通凝聚職場AI運用共識。未來也將持續與數位發展部等相關部會合作，促進職業訓練資源與產業AI人才需求接軌，並適時檢視及精進相關措施，協助企業與勞工因應AI帶來的職場變化。]]></summary>
+    <category term="漢聲廣播電臺"/>
+    <category term="漢聲"/>
+    <category term="電臺"/>
+    <category term="國防部新聞"/>
+    <category term="廣播"/>
+    <category term="臺灣國軍媒體"/>
+    <category term="臺灣"/>
+    <category term="經典回放"/>
+    <published>2026-12-16T00:00:00+00:00</published>
+  </entry>
   <entry>
     <id>https://audio.voh.com.tw/TW/News/ugC_News_Detail.aspx?CID=1&amp;ID=14847&amp;P=1</id>
     <title><![CDATA[教育部頒發第22屆技職之光 肯定學生專業技能與創新成果]]></title>
@@ -828,27 +849,6 @@
     <category term="臺灣"/>
     <category term="經典回放"/>
     <published>2026-12-10T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://voh.mnd.gov.tw/tw/News/ugC_News_Detail.aspx?CID=1&amp;ID=14797&amp;P=1</id>
-    <title><![CDATA[陸軍航特部空降訓練中心「愛心社」協助家扶中心歲末感恩會物資運送 愛心不落人後]]></title>
-    <updated>2026-12-09T00:00:00+00:00</updated>
-    <author>
-      <name>本網站由〔uGear 優吉兒網頁設計〕設計與製作</name>
-    </author>
-    <content type="html"><![CDATA[<p>（記者 黃畹棋/綜合報導） 為發揮軍愛民精神，實踐公益關懷行動，陸軍航特部空降訓練中心日前協助屏東家扶中心「歲末感恩會」活動，協助運送歲末物資，搬運白米、食用油、關廟麵等愛心物資，透過官兵實際參與物資搬運，以具體行動支持公益服務，將愛心化為助人的力量，展現國軍熱心公益、關懷社會的正面形象。 指揮官邱上校表示，國軍除了肩負保國衛民的使命，也應主動關懷地方、回饋社會，未來將持續結合愛心社及各項公益活動，鼓勵官兵踴躍參與社會服務，將軍愛民精神落實於日常生活中，以實際行動傳遞溫暖，建立良好軍民關係，讓愛心持續在社會各個角落傳遞。（供稿/陸軍航特部空降訓練中心）
-</p>]]></content>
-    <link href="https://voh.mnd.gov.tw/tw/News/ugC_News_Detail.aspx?CID=1&amp;ID=14797&amp;P=1"/>
-    <summary><![CDATA[（記者 黃畹棋/綜合報導） 為發揮軍愛民精神，實踐公益關懷行動，陸軍航特部空降訓練中心日前協助屏東家扶中心「歲末感恩會」活動，協助運送歲末物資，搬運白米、食用油、關廟麵等愛心物資，透過官兵實際參與物資搬運，以具體行動支持公益服務，將愛心化為助人的力量，展現國軍熱心公益、關懷社會的正面形象。 指揮官邱上校表示，國軍除了肩負保國衛民的使命，也應主動關懷地方、回饋社會，未來將持續結合愛心社及各項公益活動，鼓勵官兵踴躍參與社會服務，將軍愛民精神落實於日常生活中，以實際行動傳遞溫暖，建立良好軍民關係，讓愛心持續在社會各個角落傳遞。（供稿/陸軍航特部空降訓練中心）]]></summary>
-    <category term="漢聲廣播電臺"/>
-    <category term="漢聲"/>
-    <category term="電臺"/>
-    <category term="國防部新聞"/>
-    <category term="廣播"/>
-    <category term="臺灣國軍媒體"/>
-    <category term="臺灣"/>
-    <category term="經典回放"/>
-    <published>2026-12-09T00:00:00+00:00</published>
   </entry>
   <entry>
     <id>https://voh.mnd.gov.tw/tw/News/ugC_News_Detail.aspx?CID=3&amp;ID=14814&amp;P=1</id>

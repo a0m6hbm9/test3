@@ -46,7 +46,7 @@
 
 （本报讯）依托区位和旅游资源优势，芒街一坊正统筹推进多项举措，进一步挖掘边境旅游潜力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FfeE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRl24KpKJE0PMbIbw5qEEvq0HpOhTts-GPDU6SBffUxfbp7VkwHFTN54B3hbqz1fLgCNjHcwo4RKSAvlC5x8i3H%2F2383531-wtm-4f440de106955520279d3b9f75891a9a.jpg.avif&q=75" alt="《每日电讯报》将下龙湾推荐为2026年东南亚冬季度假的理想目的地之一"></div>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/feE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRl24KpKJE0PMbIbw5qEEvq0HpOhTts-GPDU6SBffUxfbp7VkwHFTN54B3hbqz1fLgCNjHcwo4RKSAvlC5x8i3H/2383531-wtm-4f440de106955520279d3b9f75891a9a.jpg.avif?w=1200&ssl=1&quality=75" alt="《每日电讯报》将下龙湾推荐为2026年东南亚冬季度假的理想目的地之一"></div>
 
 《每日电讯报》将下龙湾推荐为2026年东南亚冬季度假的理想目的地之一
 
@@ -102,7 +102,7 @@
 
 （本报讯）谷歌近日发布的《2026年度搜索报告》（Year in Search 2026）显示，在越南搜索热度增长最快的十大旅游目的地中，广宁市的下龙位居第二。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FfeE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRl24KpKJE0PMbIbw5qEEvq0HpOhTts-GPDU6SBffUxfbp7VkwHFTN54B3hbqz1fLgCNjHcwo4RKSAvlC5x8i3H%2F2383531-wtm-4f440de106955520279d3b9f75891a9a.jpg.avif&q=75" alt="《每日电讯报》将下龙湾推荐为2026年东南亚冬季度假的理想目的地之一"></div>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/feE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRl24KpKJE0PMbIbw5qEEvq0HpOhTts-GPDU6SBffUxfbp7VkwHFTN54B3hbqz1fLgCNjHcwo4RKSAvlC5x8i3H/2383531-wtm-4f440de106955520279d3b9f75891a9a.jpg.avif?w=1200&ssl=1&quality=75" alt="《每日电讯报》将下龙湾推荐为2026年东南亚冬季度假的理想目的地之一"></div>
 
 《每日电讯报》将下龙湾推荐为2026年东南亚冬季度假的理想目的地之一
 
@@ -284,7 +284,7 @@
 
 （本报讯）值此越南陈仁宗佛皇圆寂718周年纪念之际，为方便各地佛教信众和民众前往祖庭进香礼佛，卧云禅村推出免费乘坐缆车上山活动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FfeE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRl24KpKJE0PMbIbw5qEEvq0HpOhTts-GPDU6SBffUxfbp7VkwHFTN54B3hbqz1fLgCNjHcwo4RKSAvlC5x8i3H%2F2383531-wtm-4f440de106955520279d3b9f75891a9a.jpg.avif&q=75" alt="《每日电讯报》将下龙湾推荐为2026年东南亚冬季度假的理想目的地之一"></div>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/feE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRl24KpKJE0PMbIbw5qEEvq0HpOhTts-GPDU6SBffUxfbp7VkwHFTN54B3hbqz1fLgCNjHcwo4RKSAvlC5x8i3H/2383531-wtm-4f440de106955520279d3b9f75891a9a.jpg.avif?w=1200&ssl=1&quality=75" alt="《每日电讯报》将下龙湾推荐为2026年东南亚冬季度假的理想目的地之一"></div>
 
 《每日电讯报》将下龙湾推荐为2026年东南亚冬季度假的理想目的地之一
 
@@ -410,7 +410,7 @@
 
 今年由于晴朗干燥天气持续时间较长，广宁市东五乡的稻谷似乎比往年成熟得更加饱满均匀，色泽也愈发金黄耀眼。每逢稻熟时节，村里的男女老少便纷纷走出家门，齐聚田间争相收割，互助换工、欢声笑语，洋溢着热闹温馨的乡情村谊。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FfeE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRl24KpKJE0PMbIbw5qEEvq0HpOhTts-GPDU6SBffUxfbp7VkwHFTN54B3hbqz1fLgCNjHcwo4RKSAvlC5x8i3H%2F2383531-wtm-4f440de106955520279d3b9f75891a9a.jpg.avif&q=75" alt="《每日电讯报》将下龙湾推荐为2026年东南亚冬季度假的理想目的地之一"></div>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/feE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRl24KpKJE0PMbIbw5qEEvq0HpOhTts-GPDU6SBffUxfbp7VkwHFTN54B3hbqz1fLgCNjHcwo4RKSAvlC5x8i3H/2383531-wtm-4f440de106955520279d3b9f75891a9a.jpg.avif?w=1200&ssl=1&quality=75" alt="《每日电讯报》将下龙湾推荐为2026年东南亚冬季度假的理想目的地之一"></div>
 
 《每日电讯报》将下龙湾推荐为2026年东南亚冬季度假的理想目的地之一
 

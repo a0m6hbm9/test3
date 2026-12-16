@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title><![CDATA[ABC News English（澳洲廣播公司英文）]]></title>
-  <updated>2026-12-15T22:25:41+00:00</updated>
+  <updated>2026-12-16T00:08:56+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,161 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/science/2026-12-16/suspected-saltwater-crocodile-fossil-found-in-taiwan/107497034</id>
+    <title><![CDATA[Fossil found in Taiwan could be world's oldest saltwater crocodile]]></title>
+    <updated>2026-12-16T00:08:56+00:00</updated>
+    <author>
+      <name>Peter de Kruijff</name>
+    </author>
+    <content type="html"><![CDATA[<p>A fossilised lower jaw bone, suspected to be from a saltwater crocodile, is estimated to be between 800,000 and 400,000 years old.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/science/2026-12-16/suspected-saltwater-crocodile-fossil-found-in-taiwan/107497034"/>
+    <summary><![CDATA[A fossilised lower jaw bone, suspected to be from a saltwater crocodile, is estimated to be between 800,000 and 400,000 years old.]]></summary>
+    <category term="Fossils"/>
+    <category term="Science and Technology"/>
+    <category term="Environment"/>
+    <category term="Reptiles"/>
+    <category term="Evolution"/>
+    <category term="Nature"/>
+    <category term="Animals"/>
+    <category term="Conservation"/>
+    <category term="Science"/>
+    <category term="Palaeontology"/>
+    <published>2026-12-16T00:08:56+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-16/ai-guardrails-trump-xi-albanese-g20/107504860</id>
+    <title><![CDATA[PM hopeful of AI guardrails as Trump and Xi meet]]></title>
+    <updated>2026-12-16T00:08:53+00:00</updated>
+    <author>
+      <name>Jane Norman</name>
+    </author>
+    <content type="html"><![CDATA[<p>US President Donald Trump says he is open to AI guardrails, provided Chinese President Xi Jinping agrees to them too.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-16/ai-guardrails-trump-xi-albanese-g20/107504860"/>
+    <summary><![CDATA[US President Donald Trump says he is open to AI guardrails, provided Chinese President Xi Jinping agrees to them too.]]></summary>
+    <category term="World Politics"/>
+    <category term="AI"/>
+    <published>2026-12-16T00:08:53+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-16/tas-fishermen-winched-to-safety-after-boat-strikes-rocks/107505430</id>
+    <title><![CDATA[Fishermen winched to safety after boat ends up wedged in cliff cave]]></title>
+    <updated>2026-12-16T00:04:31+00:00</updated>
+    <author>
+      <name>Monty Jacka</name>
+    </author>
+    <content type="html"><![CDATA[<p>Two commercial cray fishermen are airlifted to hospital after their boat suffers mechanical problems and is dashed against a cliff.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-16/tas-fishermen-winched-to-safety-after-boat-strikes-rocks/107505430"/>
+    <summary><![CDATA[Two commercial cray fishermen are airlifted to hospital after their boat suffers mechanical problems and is dashed against a cliff.]]></summary>
+    <category term="Marine Incidents"/>
+    <published>2026-12-16T00:04:31+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-16/vlodymyr-zelenskyy-willing-to-step-down/107505300</id>
+    <title><![CDATA[Vlodymyr Zelenskyy says he is willing to step down if it would help end war]]></title>
+    <updated>2026-12-15T23:58:17+00:00</updated>
+    <content type="html"><![CDATA[<p>Donald Trump said Vlodymyr Zelenskyy should step down, adding, "Let him do it."
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-16/vlodymyr-zelenskyy-willing-to-step-down/107505300"/>
+    <summary><![CDATA[Donald Trump said Vlodymyr Zelenskyy should step down, adding, "Let him do it."]]></summary>
+    <category term="Unrest, Conflict and War"/>
+    <category term="World Politics"/>
+    <category term="Government and Politics"/>
+    <published>2026-12-15T23:58:17+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-16/pat-cummins-injured-second-test-adelaide/107505522</id>
+    <title><![CDATA[Cummins to miss Adelaide Test with shoulder injury]]></title>
+    <updated>2026-12-15T23:45:21+00:00</updated>
+    <content type="html"><![CDATA[<p>Australia's Test captain Pat Cummins will miss the second Test against New Zealand in Adelaide with a shoulder injury.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-16/pat-cummins-injured-second-test-adelaide/107505522"/>
+    <summary><![CDATA[Australia's Test captain Pat Cummins will miss the second Test against New Zealand in Adelaide with a shoulder injury.]]></summary>
+    <category term="Cricket"/>
+    <category term="Sport"/>
+    <published>2026-12-15T23:45:21+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-16/victorian-farmers-on-track-for-record-harvest/107501358</id>
+    <title><![CDATA[Victorian farmers on track to harvest their biggest crop on record]]></title>
+    <updated>2026-12-15T23:40:17+00:00</updated>
+    <author>
+      <name>Petra Oates and Annie Brown</name>
+    </author>
+    <content type="html"><![CDATA[<p>Victorian farmers are on track to achieve the state's biggest winter grain harvest on record this year, with one report predicting winter crop production could reach 14 million tonnes.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-16/victorian-farmers-on-track-for-record-harvest/107501358"/>
+    <summary><![CDATA[Victorian farmers are on track to achieve the state's biggest winter grain harvest on record this year, with one report predicting winter crop production could reach 14 million tonnes.]]></summary>
+    <category term="Grain Growing"/>
+    <category term="Agricultural Crops"/>
+    <category term="Crop Harvesting"/>
+    <published>2026-12-15T23:40:17+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-16/queensland-great-grandmother-oldest-woman-everest-base-camp-hike/107486962</id>
+    <title><![CDATA[Qld great-grandmother may be oldest woman to reach Everest Base Camp]]></title>
+    <updated>2026-12-15T23:38:36+00:00</updated>
+    <author>
+      <name>Sharnie Kim, Juanita Soper, and Rosanne Maloney</name>
+    </author>
+    <content type="html"><![CDATA[<p>An 81-year-old great-grandmother has spent two years hiking the hills around Cairns to train for a gruelling two-week trek to Everest Base Camp.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-16/queensland-great-grandmother-oldest-woman-everest-base-camp-hike/107486962"/>
+    <summary><![CDATA[An 81-year-old great-grandmother has spent two years hiking the hills around Cairns to train for a gruelling two-week trek to Everest Base Camp.]]></summary>
+    <category term="Hiking"/>
+    <category term="Older People"/>
+    <published>2026-12-15T23:38:36+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-16/anglo-australian-telescope-coonabarabran-funding/107484680</id>
+    <title><![CDATA[Fight to secure the future of Australia's largest optical telescope]]></title>
+    <updated>2026-12-15T23:32:21+00:00</updated>
+    <author>
+      <name>Zaarkacha Marlan</name>
+    </author>
+    <content type="html"><![CDATA[<p>For more than 50 years the Anglo-Australian Telescope has helped scientists unravel the mysteries of the universe, but now astronomers and tourism operators fear for its future.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-16/anglo-australian-telescope-coonabarabran-funding/107484680"/>
+    <summary><![CDATA[For more than 50 years the Anglo-Australian Telescope has helped scientists unravel the mysteries of the universe, but now astronomers and tourism operators fear for its future.]]></summary>
+    <category term="Space"/>
+    <category term="Tourism and Leisure Industry"/>
+    <category term="Regional Communities"/>
+    <published>2026-12-15T23:32:21+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-16/gidgee-healing-to-close-normanton-recovery-centre/107500916</id>
+    <title><![CDATA[Gulf recovery centre to close months after $6.3m grant]]></title>
+    <updated>2026-12-15T23:25:28+00:00</updated>
+    <author>
+      <name>Tim Little</name>
+    </author>
+    <content type="html"><![CDATA[<p>Gulf residents face a more than 500km trek to access drug and alcohol treatment as the only recovery facility between Mount Isa and Mareeba prepares to shut its doors.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-16/gidgee-healing-to-close-normanton-recovery-centre/107500916"/>
+    <summary><![CDATA[Gulf residents face a more than 500km trek to access drug and alcohol treatment as the only recovery facility between Mount Isa and Mareeba prepares to shut its doors.]]></summary>
+    <category term="Healthcare Facilities"/>
+    <category term="Indigenous Policy"/>
+    <published>2026-12-15T23:25:28+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-16/women-woodworkers-thrive-at-queensland-club/107323324</id>
+    <title><![CDATA[Women build confidence and resilience as they turn their hands to woodworking]]></title>
+    <updated>2026-12-15T23:00:00+00:00</updated>
+    <author>
+      <name>Jessica Ross</name>
+    </author>
+    <content type="html"><![CDATA[<p>Many of the female members of this club had never picked up a drill or saw before they joined. Now there is no stopping them.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-16/women-woodworkers-thrive-at-queensland-club/107323324"/>
+    <summary><![CDATA[Many of the female members of this club had never picked up a drill or saw before they joined. Now there is no stopping them.]]></summary>
+    <category term="Woodworking"/>
+    <category term="Community Organisations"/>
+    <category term="Women"/>
+    <published>2026-12-15T23:00:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-16/planes-clip-tails-new-york-jfk-airport-on-ground/107504658</id>
     <title><![CDATA[Two planes clip tails on the ground at New York Airport]]></title>
@@ -23,7 +178,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-16/vic-protesters-block-west-gate-bridge/107504968</id>
-    <title><![CDATA[Pro-Palestinian protesters block exit ramp of Melbourne's West Gate]]></title>
+    <title><![CDATA[Person arrested after pro-Palestinian protesters block Melbourne road]]></title>
     <updated>2026-12-15T22:13:23+00:00</updated>
     <content type="html"><![CDATA[<p>One person glued themselves to the roof of a truck which blocked the Montague Street exit ramp, leading to delays and detours for commuters.
 </p>]]></content>
@@ -78,7 +233,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-16/calls-for-more-clarity-data-centre-after-new-wa-guidance/107501536</id>
-    <title><![CDATA[Calls for more clarity on data centres as WA government releases new guidance]]></title>
+    <title><![CDATA[Minister says new data centres will get priority if they meet 'expectations']]></title>
     <updated>2026-12-15T21:19:44+00:00</updated>
     <author>
       <name>Keane Bourke</name>
@@ -98,10 +253,10 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-16/brisbane-2032-olympic-games-sport-inclusion-list/107504718</id>
-    <title><![CDATA[No automatic inclusion for hockey, equestrian at Brisbane Olympics]]></title>
+    <title><![CDATA[Popular Olympics events could be dropped for Brisbane games under new framework]]></title>
     <updated>2026-12-15T21:08:37+00:00</updated>
     <author>
-      <name>Georgie Hewson</name>
+      <name>Georgie Hewson and Jessica Black</name>
     </author>
     <content type="html"><![CDATA[<p>The first 38 of 47 IOC-proposed disciplines are being recommended to the IOC Session for inclusion in the Brisbane 2032 Olympic program. Here's the list.
 </p>]]></content>
@@ -133,25 +288,25 @@
     <author>
       <name>Natarsha Kallios</name>
     </author>
-    <content type="html"><![CDATA[<p>South Australian hospitals has seen almost doubled the number of patients struck down by heat in recent weeks as parts of the state continues to swelter through a severe heatwave.
+    <content type="html"><![CDATA[<p>South Australian hospitals have seen almost double the number of patients struck down by heat in recent weeks as parts of the state continue to swelter through a severe heatwave.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-16/heatwave-warning-northern-parts-of-sa/107501048"/>
-    <summary><![CDATA[South Australian hospitals has seen almost doubled the number of patients struck down by heat in recent weeks as parts of the state continues to swelter through a severe heatwave.]]></summary>
+    <summary><![CDATA[South Australian hospitals have seen almost double the number of patients struck down by heat in recent weeks as parts of the state continue to swelter through a severe heatwave.]]></summary>
     <category term="Heatwaves"/>
     <category term="Weather"/>
     <published>2026-12-15T20:32:17+00:00</published>
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-16/asx-markets-business-live/107504176</id>
-    <title><![CDATA[Live: Wall Street worries drive another losing session, ASX set to fall again]]></title>
+    <title><![CDATA[Live: ASX opens sharply lower, Wall Street worries drive another losing session]]></title>
     <updated>2026-12-15T20:19:46+00:00</updated>
     <author>
       <name>Stephen Letts</name>
     </author>
-    <content type="html"><![CDATA[<p>The ASX is set for its fourth losing session as the selling continues on Wall Street. Follow the day's events and insights from our business reporters on our live blog.
+    <content type="html"><![CDATA[<p>The ASX has opened sharply lower and is set for its fourth losing session as the selling continues on Wall Street. Follow the day's events and insights from our business reporters on our live blog.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-16/asx-markets-business-live/107504176"/>
-    <summary><![CDATA[The ASX is set for its fourth losing session as the selling continues on Wall Street. Follow the day's events and insights from our business reporters on our live blog.]]></summary>
+    <summary><![CDATA[The ASX has opened sharply lower and is set for its fourth losing session as the selling continues on Wall Street. Follow the day's events and insights from our business reporters on our live blog.]]></summary>
     <category term="Stock Market"/>
     <category term="Financial Markets"/>
     <category term="Currency"/>
@@ -174,15 +329,15 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-16/federal-politics-live-blog-albanese-g20/107502198</id>
-    <title><![CDATA[Live: US will introduce AI guardrails if China does, Trump says]]></title>
+    <title><![CDATA[Live: World can't flick the switch to stop AI, PM says at G20]]></title>
     <updated>2026-12-15T20:06:44+00:00</updated>
     <author>
-      <name>Joshua Boscaini</name>
+      <name>Joshua Boscaini and Elissa Fitzgerald</name>
     </author>
-    <content type="html"><![CDATA[<p>Donald Trump tells the G20 ahead of a dinner with Xi Jinping that if China implements AI guardrails, the US will as well. Follow live.
+    <content type="html"><![CDATA[<p>Anthony Albanese says switching off artificial intelligence is not a practical outcome and Australia needs to deal with the risks of the technology. Follow live.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-16/federal-politics-live-blog-albanese-g20/107502198"/>
-    <summary><![CDATA[Donald Trump tells the G20 ahead of a dinner with Xi Jinping that if China implements AI guardrails, the US will as well. Follow live.]]></summary>
+    <summary><![CDATA[Anthony Albanese says switching off artificial intelligence is not a practical outcome and Australia needs to deal with the risks of the technology. Follow live.]]></summary>
     <category term="Government and Politics"/>
     <category term="Federal Government"/>
     <category term="Parliament"/>
@@ -235,161 +390,5 @@
     <category term="Traffic Offences"/>
     <category term="Road Transport Industry"/>
     <published>2026-12-15T19:39:31+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-16/cricket-australia-defeats-sri-lanka-odi-tahlia-mcgrath/107504634</id>
-    <title><![CDATA[McGrath stars in Aussie ODI win over Sri Lanka]]></title>
-    <updated>2026-12-15T19:33:58+00:00</updated>
-    <content type="html"><![CDATA[<p>Tahlia McGrath claims her first international five-wicket haul, spearheading Australia's dominant ODI win over Sri Lanka.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-16/cricket-australia-defeats-sri-lanka-odi-tahlia-mcgrath/107504634"/>
-    <summary><![CDATA[Tahlia McGrath claims her first international five-wicket haul, spearheading Australia's dominant ODI win over Sri Lanka.]]></summary>
-    <category term="Cricket"/>
-    <category term="Sport"/>
-    <published>2026-12-15T19:33:58+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-16/victoria-big-build-royal-commission-major-moments/107502574</id>
-    <title><![CDATA[Bikies, bracelets and a $20k souvlaki order: Big Build inquiry over for 2026]]></title>
-    <updated>2026-12-15T19:33:36+00:00</updated>
-    <author>
-      <name>Judd Boaz, Antonia O'Flaherty, and Costa Haritos</name>
-    </author>
-    <content type="html"><![CDATA[<p>The final Big Build royal commission hearings of 2026 have now been held, bringing weeks of testimony and revelations to a close.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-16/victoria-big-build-royal-commission-major-moments/107502574"/>
-    <summary><![CDATA[The final Big Build royal commission hearings of 2026 have now been held, bringing weeks of testimony and revelations to a close.]]></summary>
-    <category term="Royal Commissions"/>
-    <category term="Corruption"/>
-    <category term="Construction and Real Estate Industry"/>
-    <published>2026-12-15T19:33:36+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-16/first-in-course-student-recipients-honoured-in-nsw-hsc-2026/107501824</id>
-    <title><![CDATA[Father surprises his son with flowers after first in course HSC result]]></title>
-    <updated>2026-12-15T19:31:22+00:00</updated>
-    <author>
-      <name>Shannon Corvo and Nandini Dhir</name>
-    </author>
-    <content type="html"><![CDATA[<p>City and regional students, including one who dedicated her Textiles and Design project to environmental activism, have been celebrated for their first in course HSC results at a ceremony in Sydney.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-16/first-in-course-student-recipients-honoured-in-nsw-hsc-2026/107501824"/>
-    <summary><![CDATA[City and regional students, including one who dedicated her Textiles and Design project to environmental activism, have been celebrated for their first in course HSC results at a ceremony in Sydney.]]></summary>
-    <category term="Secondary Education"/>
-    <category term="Awards and Prizes"/>
-    <published>2026-12-15T19:31:22+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-16/uk-ambassador-trump-memo-leak-andy-burnham/107504594</id>
-    <title><![CDATA[UK ambassador called Trump 'more angry bird than lame duck' in memo to PM]]></title>
-    <updated>2026-12-15T19:30:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Downing Street launches an inquiry into the leaking of Christian Turner's briefing note for UK PM Andy Burnham.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-16/uk-ambassador-trump-memo-leak-andy-burnham/107504594"/>
-    <summary><![CDATA[Downing Street launches an inquiry into the leaking of Christian Turner's briefing note for UK PM Andy Burnham.]]></summary>
-    <published>2026-12-15T19:30:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-16/population-growth-causes-traffic-issues-in-warragul-drouin/107479252</id>
-    <title><![CDATA[Regional centre in Victoria booms but residents are feeling the squeeze]]></title>
-    <updated>2026-12-15T19:26:22+00:00</updated>
-    <author>
-      <name>Danielle Kutchel</name>
-    </author>
-    <content type="html"><![CDATA[<p>The regional Victorian shire of Baw Baw is growing significantly, but residents say the roads are not keeping up.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-16/population-growth-causes-traffic-issues-in-warragul-drouin/107479252"/>
-    <summary><![CDATA[The regional Victorian shire of Baw Baw is growing significantly, but residents say the roads are not keeping up.]]></summary>
-    <category term="Regional Development and Planning"/>
-    <category term="Regional Communities"/>
-    <category term="Local Government"/>
-    <published>2026-12-15T19:26:22+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-16/the-most-complained-about-ads-for-2026/107492376</id>
-    <title><![CDATA[Lyka and Dettol ads top complaints list for 2026]]></title>
-    <updated>2026-12-15T19:23:17+00:00</updated>
-    <author>
-      <name>Liana Walker</name>
-    </author>
-    <content type="html"><![CDATA[<p>A "disgusting" ad about cleaning up messy dog poo was the most complained-about ad this year, with viewers questioning why they had to see dog poo at dinner time.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-16/the-most-complained-about-ads-for-2026/107492376"/>
-    <summary><![CDATA[A "disgusting" ad about cleaning up messy dog poo was the most complained-about ad this year, with viewers questioning why they had to see dog poo at dinner time.]]></summary>
-    <category term="Advertising"/>
-    <category term="Social Media"/>
-    <category term="Information and Communication"/>
-    <category term="Consumer Protection"/>
-    <published>2026-12-15T19:23:17+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-16/red-tape-and-consumer-thrift-challenge-sa-small-business/107502974</id>
-    <title><![CDATA['Handwashing videos' example of red tape burden, publican says]]></title>
-    <updated>2026-12-15T19:08:54+00:00</updated>
-    <author>
-      <name>Leah MacLennan</name>
-    </author>
-    <content type="html"><![CDATA[<p>Small South Australian business owners say they are under increasing pressure to save every dollar they can with people spending less and a "mountain of red tape" to deal with.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-16/red-tape-and-consumer-thrift-challenge-sa-small-business/107502974"/>
-    <summary><![CDATA[Small South Australian business owners say they are under increasing pressure to save every dollar they can with people spending less and a "mountain of red tape" to deal with.]]></summary>
-    <category term="Economic Trends and Indicators"/>
-    <category term="Small Businesses"/>
-    <category term="Business, Economics and Finance"/>
-    <category term="Employment Statistics"/>
-    <published>2026-12-15T19:08:54+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-16/sheikh-hasina-vow-to-return-from-exile-bangladesh-death-penalty/107500134</id>
-    <title><![CDATA[Why Sheikh Hasina is risking execution to return to Bangladesh]]></title>
-    <updated>2026-12-15T18:56:42+00:00</updated>
-    <author>
-      <name>Erin Handley and Rachel Clayton</name>
-    </author>
-    <content type="html"><![CDATA[<p>The former leader of Bangladesh has vowed to return from exile. But will she?
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-16/sheikh-hasina-vow-to-return-from-exile-bangladesh-death-penalty/107500134"/>
-    <summary><![CDATA[The former leader of Bangladesh has vowed to return from exile. But will she?]]></summary>
-    <category term="World Politics"/>
-    <category term="Unrest, Conflict and War"/>
-    <category term="Human Rights"/>
-    <category term="Law, Crime and Justice"/>
-    <category term="Foreign Affairs"/>
-    <published>2026-12-15T18:56:42+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-16/bom-adds-temperature-scale-for-tas-marine-warming-forecast/107503570</id>
-    <title><![CDATA[Tasmania's ocean heat forecast outgrows BOM's colour scale]]></title>
-    <updated>2026-12-15T18:30:42+00:00</updated>
-    <author>
-      <name>Monty Jacka</name>
-    </author>
-    <content type="html"><![CDATA[<p>The Bureau of Meteorology had to extend the upper limit of one of its scales from 4 degrees to 7 degrees Celsius in a bid to capture the full extent of how much the water off Tasmania's east coast is forecast to rise this summer.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-16/bom-adds-temperature-scale-for-tas-marine-warming-forecast/107503570"/>
-    <summary><![CDATA[The Bureau of Meteorology had to extend the upper limit of one of its scales from 4 degrees to 7 degrees Celsius in a bid to capture the full extent of how much the water off Tasmania's east coast is forecast to rise this summer.]]></summary>
-    <category term="Climate Change"/>
-    <category term="Weather Forecasts"/>
-    <category term="Heatwaves"/>
-    <published>2026-12-15T18:30:42+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-16/best-books-2026-half-his-age-jennette-mccurdy-kin-tayari-jones/107442950</id>
-    <title><![CDATA[The 11 books our critics couldn't put down in 2026]]></title>
-    <updated>2026-12-15T18:30:00+00:00</updated>
-    <author>
-      <name>Claire Nichols, Kate Evans, Nicola Heath, Rosie Ofori Ward, Ying-Di Yin, Declan Fry, Daniel Herborn, Rosie Ofori Ward, Katherine Smyrk, and Yasmin Jeffery</name>
-    </author>
-    <content type="html"><![CDATA[<p>ABC Arts critics share their favourite reads of the year, including the latest releases from Jennette McCurdy, Tayari Jones and Ben Lerner.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-16/best-books-2026-half-his-age-jennette-mccurdy-kin-tayari-jones/107442950"/>
-    <summary><![CDATA[ABC Arts critics share their favourite reads of the year, including the latest releases from Jennette McCurdy, Tayari Jones and Ben Lerner.]]></summary>
-    <category term="Books"/>
-    <category term="Arts, Culture and Entertainment"/>
-    <category term="Authors"/>
-    <category term="Novels"/>
-    <category term="Fiction"/>
-    <category term="Non Fiction"/>
-    <published>2026-12-15T18:30:00+00:00</published>
   </entry>
 </feed>

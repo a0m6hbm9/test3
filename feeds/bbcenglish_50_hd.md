@@ -38,6 +38,14 @@ Around 1,000 prisoners were exchanged on Tuesday, with more expected in coming d
 
 
 ---
+### US immigration agent charged with murder over Alex Pretti shooting
+
+*2026-12-16 00:07*
+
+Border Patrol agent Jesus Ochoa faces two counts of murder over the killing of Pretti, a US citizen, whose death sparked nationwide protests.
+
+
+---
 ### Windsor Castle hosts silent disco as King seeks 'hand of friendship' for the lonely
 
 *2026-12-15 19:11*
@@ -102,11 +110,11 @@ Delia McInerney knew George Gordon for two decades before he murdered her and st
 
 
 ---
-### Meet the supermarket bargain hunters doing Christmas dinner for under £20
+### The Papers: 'Feathers fly at G20' and 'Plan to save the BBC'
 
-*2026-12-15 15:14*
+*2026-12-15 23:26*
 
-As shoppers try to drive down the cost of a Christmas dinner, some are turning to discounted yellow sticker items.
+G20 tensions and BBC funding plans are the top stories in Wednesday's papers.
 
 
 ---
@@ -190,6 +198,22 @@ How did poison get into the drinks of a couple killed in Vietnam? Sian Eleri inv
 
 
 ---
+### Cherki's perfect response serves as reminder of magical talent
+
+*2026-12-15 23:20*
+
+After a spell on the sidelines, Rayan Cherki showcased his talent as holders Manchester City swept Bradford City aside to reach the Carabao Cup semi-finals.
+
+
+---
+### Teenager Self becomes second-youngest main-draw winner
+
+*2026-12-15 17:14*
+
+Teenage sensation Archie Self becomes the second-youngest player to win in the main draw of the PDC World Championship with a sparkling display against Spain's Cristo Reyes.
+
+
+---
 ### Root 'grateful' for grandfather's influence
 
 *2026-12-15 17:43*
@@ -203,14 +227,6 @@ England captain Joe Root says he is “incredibly grateful” for the influence 
 *2026-12-15 12:55*
 
 Former Manchester United forward Wayne Rooney says captain Bruno Fernandes, Marcus Rashford, Luke Shaw and Harry Maguire should not still be at the club.
-
-
----
-### Fan favourite Hood books place in second round
-
-*2026-12-15 17:14*
-
-Justin Hood starts his second PDC World Championship campaign with a comfortable 3-1 win over Sweden's Daniel Larsson.
 
 
 ---

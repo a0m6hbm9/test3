@@ -1,3 +1,35 @@
+### https://www.facebook.com/share/v/19nhEgfngK/
+
+*2026-12-15 23:48｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/v/19nhEgfngK/
+
+
+---
+### https://youtube.com/shorts/LtXe6WJDpCs?si=GzICSiv905iWKgs0
+
+*2026-12-15 23:41｜Cofacts 真的假的（社群查核資料）*
+
+https://youtube.com/shorts/LtXe6WJDpCs?si=GzICSiv905iWKgs0
+
+
+---
+### https://youtube.com/shorts/0g48IFOqqnw?si=v2iMlaZsijjQITZ7
+
+*2026-12-15 22:45｜Cofacts 真的假的（社群查核資料）*
+
+https://youtube.com/shorts/0g48IFOqqnw?si=v2iMlaZsijjQITZ7
+
+
+---
+### https://www.facebook.com/share/r/1EZCnEtca1/?mibextid=wwXIfr
+
+*2026-12-15 22:27｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/r/1EZCnEtca1/?mibextid=wwXIfr
+
+
+---
 ### https://youtu.be/Akk_GZfBsOE?si=XpVRKgxdrAw7XIeS
 
 *2026-12-15 22:12｜Cofacts 真的假的（社群查核資料）*
@@ -1439,83 +1471,3 @@ https://youtube.com/shorts/hee_ofja7Qw?si=7z6oN30VrU4LqbV9
 若戰時北斗衛星遭電子干擾而失效，這些散布在台灣的地面站台就能直接構成「局部導航備援網」
 
 此裝置連上台灣的網路傳送資料時，會成為駭客入侵並竊取機密的中繼站
-
-
----
-### https://youtube.com/shorts/44NScMzu7QY?si=Y6pf9RXFCtPqQuHf
-
-*2026-12-14 22:28｜Cofacts 真的假的（社群查核資料）*
-
-https://youtube.com/shorts/44NScMzu7QY?si=Y6pf9RXFCtPqQuHf
-
-
----
-### That shit happens! Real life, I’ll stomp you fuck out!
-
-*2026-12-14 21:29｜Cofacts 真的假的（社群查核資料）*
-
-That shit happens! Real life, I’ll stomp you fuck out!
-
-Keep talking, keep talking!
-
-Real life, real life.
-
-Keep talking, I'm telling you, if you don't back the fuck up away from me, I'm telling you, I'm telling you, you're gonna have a problem. I'm telling you back the fuck up away from me.
-
-You see that, I don't give a fuck about none of that. You're gonna back the fuck up away from me, you understand that? You're gonna back the fuck up.
-
-Check. 注意安全。注意安全。我已经录了，我已经录了，我已经录了。
-
-I bet you to fuck you well.
-
-Bitch back the fuck up.
-
-The fuck wrong, motherfucker? That’s why y'all get stomped the fuck up.
-
-Wow, what a great example for your kids. What a great example for your kids, for your little one. What a great example. What a great example. Hey, look at your Open the poster, open the poster. You remember your friend?
-
-Keep talking.
-
-
----
-### 向凌云 ·追蹤
-
-*2026-12-14 21:29｜Cofacts 真的假的（社群查核資料）*
-
-向凌云 ·追蹤
-
-9小時·日
-
-昨晚和平集會後,我們在地鐵紅線(Metro Red
-
-Line)上遭到威脅和嘲笑——兩個年輕孩子面前。
-
-當我們選擇退後並緩和局勢時,攻擊者把我們的
-
-手機打開並反覆嘲笑我們:「這就是你們被踩踏的
-
-原因。」
-
-克制不是軟弱。對致命暴力和威脅和平通勤者的
-
-受害者進行嘲笑,在我們的城市沒有任何地方。
-
-分享這個訊息,鼓勵大家保持警覺,互相保護,
-
-並堅定地對抗仇恨和交通暴力。
-
-\#StopAsianHate #PublicSafety
-
-\#TransitSafety #StandAgainstHate
-
-\#EndViolence #CommunityUnity
-
-☆為此翻譯評分
-
-
----
-### 關於梁傑財事件，這就是某些黑人的水準！😱😱😱
-
-*2026-12-14 21:29｜Cofacts 真的假的（社群查核資料）*
-
-關於梁傑財事件，這就是某些黑人的水準！😱😱😱

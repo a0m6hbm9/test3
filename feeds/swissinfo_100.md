@@ -1,3 +1,61 @@
+### 澳洲总理：AI助长网攻成全球问题　须设监管护栏
+
+*2026-12-15 23:35｜更新：2026-12-16 00:05｜SWI swissinfo.ch*
+
+澳洲总理：AI助长网攻成全球问题 须设监管护栏
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92549143.jpg%3Fver%3Dc0fc57b5&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社迈阿密15日电） 澳洲总理艾班尼斯今天表示，人工智慧（AI）助长的网路攻击已成为全球性问题，有必要设立监管护栏。此前，澳洲一家大型超市及其他企业遭到骇客攻击。
+
+艾班尼斯（Anthony Albanese）在20国集团（G20）峰会期间于迈阿密（Miami）接受媒体访问时表示，「澳洲发生的网路攻击事件已在世界各地重演…我们并非唯一遭到攻击的国家」。
+
+他强调，有必要透过「监管措施与护栏」，规范AI的使用。（编译：徐睿承）
+
+在 Google 上优先显示 Swissinfo
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。
+
+
+---
+### 马克宏：全球不应等到灾难发生才着手监管AI
+
+*2026-12-15 23:35｜更新：2026-12-16 00:06｜SWI swissinfo.ch*
+
+马克宏：全球不应等到灾难发生才着手监管AI
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92549158.jpg%3Fver%3D580ec7e3&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社迈阿密15日电） 人工智慧（AI）带来的资安风险引发国际关注，法国总统马克宏（Emmanuel Macron）今天呼吁加强AI监管。
+
+马克宏在20国集团（G20）峰会结束后接受媒体访问时表示：「我们不应等到灾难发生了，才制定真正的监管措施。」
+
+在 Google 上优先显示 Swissinfo
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。
+
+
+---
+### 辉达股价自10月高点腰斩　市值蒸发近2.9兆美元
+
+*2026-12-15 22:35｜更新：2026-12-15 23:05｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92549081.jpg%3Fver%3Dc3eed7cf&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社纽约15日电） 人工智慧（AI）晶片巨头辉达（NVIDIA）今天股价收盘下挫3.56%，收在119.22美元，较10月6日触及的高点下杀50%，市值蒸发近2.9兆美元（约新台币96兆元）。
+
+值此之际，美国国会将再度举行针对辉达相关丑闻的听证会。 华尔街股市早盘一度反弹，随后气势大减，主要是市场对AI基础设施的发展及利率走向感到不确定，从而压抑投资情绪。
+
+财经频道CNBC报导，辉达昨天股价跌破该公司宣布黄仁勋回任前最后一个交易日、也就是11月20日的收盘价125.53美元。辉达11月23日宣布黄仁勋回任，当天股价暴涨31%。当时距离董事会接受黄仁勋的辞呈不到2周。
+
+金融服务公司StoneX分析师艾克里（Cody Acree）在11日发布的报告中，将辉达目标价从270美元下修至200美元，但维持「买进」评等。
+
+根据伦敦证券交易所集团（LSEG）追踪的分析师评等，52位分析师给予辉达「买进」或「强力买进」评等，10位给予「持有」，另有2位给予「卖出」或「强力卖出」；目标价中位数为230美元。
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+
+---
 ### Fed官员估2027年将再次升息
 
 *2026-12-15 21:05｜更新：2026-12-15 21:35｜SWI swissinfo.ch*
@@ -1409,29 +1467,3 @@ Realmeter还表示，李在明提名国会议员韩俊镐（Han Jun-ho）出任�
 在 Google 上优先显示 Swissinfo
 
 在 Google 搜索结果中查看更多 Swissinfo 报道。
-
-
----
-### 否认退出OPEC传言　伊拉克称正协商增产以抵销中东战争冲击
-
-*2026-12-14 00:05｜更新：2026-12-14 00:35｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92535737.jpg%3Fver%3D86998952&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社巴格达13日电） 伊拉克石油部长今天表示，巴格达当局无意退出石油输出国组织（OPEC），并指出，伊拉克正持续协商提高石油产量，以因应中东战争对该国造成的重大冲击。
-
-2月底战争爆发前，伊拉克每天产油量约400万桶，每月出口约1亿500万桶，其中大部分经由荷莫兹海峡（Strait of Hormuz）附近的巴斯拉港（Basra）出口。
-
-然而，伊朗封锁这条重要航道，导致伊拉克在战争爆发后最初几周的石油出口大幅下滑，重创伊拉克经济。伊拉克原油出口占国家总收入逾9成。
-
-伊拉克是OPEC创始成员国，近日要求提高石油生产配额，以抵销战争带来的冲击。
-
-伊拉克石油部长库代尔（Bassem Mohammed Khudair）今天向官方媒体伊拉克通讯社（Iraq News Agency）表示：「有关退出OPEC的传言毫无根据，这个组织符合我国利益，我们将继续留在这个组织的架构下。」
-
-经过上个月密集协商后，OPEC以中东与乌克兰战争引发市场不确定性为由，决定暂缓敲定产量基准。
-
-库代尔还说：「我们目前正与OPEC官员持续协商，以提高伊拉克的产油量与出口率。」
-
-伊拉克总理柴迪（Ali al-Zaidi）多次表示，政府正努力在2030年前将石油日产量提高至1000万桶。
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多

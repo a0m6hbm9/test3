@@ -1,54 +1,42 @@
-### 【維州選舉】綠黨再下一城 19歲大學生創澳洲政壇紀錄
+### 新州多個公共機構遭網絡攻擊 涉警方及TAFE
 
-*2026-12-14 11:10*
+*2026-12-16 09:46*
 
-維州選舉創下歷史，一名年僅 19 歲大學生成功當選，成為澳洲聯邦或州議員中，歷來最年輕，亦標誌綠黨勢力進一步擴展至工薪階層聚居的地區。
+新州多個公共機構接連遭網絡攻擊，涉及新州警方一間相關服務供應商，以及一個法律援助機構。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F01%2F7b%2F395d40864e7d8f1778d729fff2a8%2F20261213186313748642-original.jpg&q=75" alt="A woman wearing a pink headscarf speaks to the media. There are two women in the background."></div><p align="center"><em>A woman wearing a pink headscarf speaks to the media. There are two women in the background.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F47%2Fec%2Fa08fbf53409f9692abef9de3e5c4%2F20150904001173338224-original.jpg&q=75" alt="A close up of a NSW Police uniform with the badge."></div><p align="center"><em>A close up of a NSW Police uniform with the badge.</em></p>
 
-綠黨的納西姆 (Maryam Nasim) 贏得 Broadmeadows 選區議席，成為澳洲聯邦或州議員中歷來最年輕。 Source: AAP / Jay Kogler
+再有多個公共機構遭網絡攻擊，最新受影響機構涉及新州警方。 Source: AAP / AAPIMAGE
 
-Published 14 December 2026 11:10 am
+Published 16 December 2026 9:46 am
 
-19 歲納西姆 (Maryam Nasim)，在計算撥票後，與自由黨候選人進入最終對決，並取得超過五成半得票率，擊敗對手，贏得維州下議院 Broadmeadows 選區議席。
+Updated 1 hr ago, 10:11 am
 
-維州綠黨黨領袖桑德爾 (Ellen Sandell) 形容今次選舉結果是重要里程碑，指這墨爾本選區自六十年代起一直由工黨掌控，今次勝出標誌著綠黨成功打破局面，在內城區外贏得議席。
+調查人員周二證實，正調查一宗涉及與警方有關連服務機構的資料外洩事件，以及新州法律援助中心 (Legal Aid NSW) 另一宗資料外洩事件。
 
-桑德爾星期日 (12 月 13 日) 在納西姆父母經營的薄餅店外向記者表示，這是非常具歷史意義的一天，不但對維州綠黨和州議會意義重大，亦代表 Broadmeadows 社區首次選出綠黨議員，象徵維州政治和綠黨發展進入新時代。
+較早前亦有報道披露，新州職業教育與培訓機構 (TAFE) 學生及職員資料被未經授權取用。
 
-納西姆修讀法律及犯罪學，積極參與社區事務。她在巴基斯坦出生，嬰兒時期隨家人移居澳洲。
+警方網絡罪案調查人員周日接報，指一間與新州警隊網站有關連的服務供應商，懷疑遭黑客入侵。警方發言人表示，正就事件展開調查。
 
-她表示自己已準備好代表一個長期被工黨忽視的多元文化社區發聲。又說自己來自移民家庭，父母一直非常努力工作，為澳洲社會作出貢獻。
+發言人周二表示：「調查仍在進行，初步調查顯示，被存取的資料與保險事務有關。」
 
-納西姆當選後，打破自由國家黨前議員羅伊 (Wyatt Roy) 紀錄，羅伊 2010 年當選聯邦國會議員時，年僅 20 歲。
+新州網絡罪案調查組 (Cybercrime Squad) 已就新州法律援助署涉嫌資料外洩事件展開調查。
 
-納西姆表示，希望自己的經歷，可以鼓勵更多年輕人參政，以及明白自己有權參與政治，尤其在影響自身未來的決策對事務，不應該保持沉默，在暗處被動等待。
+警方發言人表示：「探員已展開調查，正與新州法律援助中心及新州網絡安全局 (Cyber Security NSW) 密切合作。」
 
-在 Broadmeadows 長大的綠黨上議院議員格雷-巴貝里奧 (Anasina Gray-Barberio) 表示，納西姆創下的歷史勝利，反映多元文化社區的力量。
+新州法律援助中心由政府撥款資助，主要為司法制度中的弱勢人士提供法律服務。州政府發言人表示，首席網絡安全官已將中心資料外洩事件列為「重大事故」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Faa%2F29%2Feba0442e4199a5b4f430f3becdd2%2F20261213181987408592-original.jpg&q=75" alt="A woman in a pink headscarf speaks to the media at a press conference on a suburban street."></div><p align="center"><em>A woman in a pink headscarf speaks to the media at a press conference on a suburban street.</em></p>
+近期澳洲多間大型零售商、政府部門及數十個知名企業品牌相繼發生網絡安全事故。
 
-納西姆 (Maryam Nasim) 表示，今次勝選向與她背景相似的年輕人證明，他們「理應在政壇佔一席位」。 Source: AAP / Jay Kogler
+過去兩周，網絡攻擊事件顯著增加，黑客取得包括姓名、出生日期及聯絡方式等個人資料。
 
-她說，今次結果向與她背景相似的少數族裔年輕人證明，他們的社群不會再被輕視，理應有發聲的權利，不會再遭冷落。
+Bunnings、澳洲國民銀行 (National Australia Bank)、澳洲郵政 (Australia Post)，以及聯邦政府、昆州和塔州多個政府部門，12 月初陸續通報資料外洩事件。
 
-納西姆當選後，綠黨在維州下議院的議席增至 9 席，進一步鞏固該黨地位。早前選舉結果已確認，綠黨成為州議會主要在野黨。
+有專家指出，人工智能 (AI) 可能進一步提升網絡罪犯的攻擊能力。
 
-至於曾長期主導維州政壇的工黨，在 11 月選舉中遭遇重大挫敗，在州下議院保住 3 席。
+有意見質疑，企業如無法妥善保障消費者，是否仍應收集如此大量個人資料；亦有人指出，私營企業在資訊科技防禦及管治存在不足。
 
-兩黨聯盟以 74 席大比數過半優勢，結束工黨長達 12 年執政，重新掌權。
-
-另外，一國黨巴林傑 (Paul Ballinger) 在計算撥票後，與綠黨候選人進入最終對決，並取得超過五成七得票率，擊敗對手，贏得維州西部 Eureka 選區，為該黨奪得第二個議席。
-
-維州議會將於八日後重新召開會議。兩黨聯盟承諾利用這次特別議會會期，改革保釋法例，擴大「成年人犯罪，成年人受刑」政策的適用範圍。
-
-維州新任律政廳長紐伯里 (James Newbury) 表示，已與各政黨，包括綠黨，討論自由黨提出的立法計劃。
-
-他說已向各黨派提供未來一星期審議草案時間表，而各黨派都對安排表示滿意。
-
-綠黨領袖桑德爾反駁指，這種說法不正確，綠黨根本未有收到任何有關修例建議的簡報。
-
-她表示對於如此重大的法例，在維州居民甚至未有機會了解具體內容前，議會急於推動議會通過，綠黨對此無法接受。
+當局提醒澳洲民眾保持警覺，小心提防詐騙電話、可疑短訊、來歷不明連結，以及其他企圖套取更多個人資料的手法。
 
 瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
 
@@ -58,7 +46,7 @@ Published 14 December 2026 11:10 am
 
 Share this with family and friends
 
-SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
+SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
 
 
 ---
@@ -317,6 +305,70 @@ Source : AFP, Reuters
 巴菲特今年 9 月致股東信中曾表示，時間終究會戰勝每一個人，但時間對他已相當慷慨。
 
 據悉，巴菲特生前累積約 1,600 億美元，早在 2006 年承諾將 99% 個人財富捐作慈善用途。
+
+瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+Share this with family and friends
+
+SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
+
+
+---
+### 【維州選舉】綠黨再下一城 19歲大學生創澳洲政壇紀錄
+
+*2026-12-14 11:10*
+
+維州選舉創下歷史，一名年僅 19 歲大學生成功當選，成為澳洲聯邦或州議員中，歷來最年輕，亦標誌綠黨勢力進一步擴展至工薪階層聚居的地區。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F01%2F7b%2F395d40864e7d8f1778d729fff2a8%2F20261213186313748642-original.jpg&q=75" alt="A woman wearing a pink headscarf speaks to the media. There are two women in the background."></div><p align="center"><em>A woman wearing a pink headscarf speaks to the media. There are two women in the background.</em></p>
+
+綠黨的納西姆 (Maryam Nasim) 贏得 Broadmeadows 選區議席，成為澳洲聯邦或州議員中歷來最年輕。 Source: AAP / Jay Kogler
+
+Published 14 December 2026 11:10 am
+
+19 歲納西姆 (Maryam Nasim)，在計算撥票後，與自由黨候選人進入最終對決，並取得超過五成半得票率，擊敗對手，贏得維州下議院 Broadmeadows 選區議席。
+
+維州綠黨黨領袖桑德爾 (Ellen Sandell) 形容今次選舉結果是重要里程碑，指這墨爾本選區自六十年代起一直由工黨掌控，今次勝出標誌著綠黨成功打破局面，在內城區外贏得議席。
+
+桑德爾星期日 (12 月 13 日) 在納西姆父母經營的薄餅店外向記者表示，這是非常具歷史意義的一天，不但對維州綠黨和州議會意義重大，亦代表 Broadmeadows 社區首次選出綠黨議員，象徵維州政治和綠黨發展進入新時代。
+
+納西姆修讀法律及犯罪學，積極參與社區事務。她在巴基斯坦出生，嬰兒時期隨家人移居澳洲。
+
+她表示自己已準備好代表一個長期被工黨忽視的多元文化社區發聲。又說自己來自移民家庭，父母一直非常努力工作，為澳洲社會作出貢獻。
+
+納西姆當選後，打破自由國家黨前議員羅伊 (Wyatt Roy) 紀錄，羅伊 2010 年當選聯邦國會議員時，年僅 20 歲。
+
+納西姆表示，希望自己的經歷，可以鼓勵更多年輕人參政，以及明白自己有權參與政治，尤其在影響自身未來的決策對事務，不應該保持沉默，在暗處被動等待。
+
+在 Broadmeadows 長大的綠黨上議院議員格雷-巴貝里奧 (Anasina Gray-Barberio) 表示，納西姆創下的歷史勝利，反映多元文化社區的力量。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Faa%2F29%2Feba0442e4199a5b4f430f3becdd2%2F20261213181987408592-original.jpg&q=75" alt="A woman in a pink headscarf speaks to the media at a press conference on a suburban street."></div><p align="center"><em>A woman in a pink headscarf speaks to the media at a press conference on a suburban street.</em></p>
+
+納西姆 (Maryam Nasim) 表示，今次勝選向與她背景相似的年輕人證明，他們「理應在政壇佔一席位」。 Source: AAP / Jay Kogler
+
+她說，今次結果向與她背景相似的少數族裔年輕人證明，他們的社群不會再被輕視，理應有發聲的權利，不會再遭冷落。
+
+納西姆當選後，綠黨在維州下議院的議席增至 9 席，進一步鞏固該黨地位。早前選舉結果已確認，綠黨成為州議會主要在野黨。
+
+至於曾長期主導維州政壇的工黨，在 11 月選舉中遭遇重大挫敗，在州下議院保住 3 席。
+
+兩黨聯盟以 74 席大比數過半優勢，結束工黨長達 12 年執政，重新掌權。
+
+另外，一國黨巴林傑 (Paul Ballinger) 在計算撥票後，與綠黨候選人進入最終對決，並取得超過五成七得票率，擊敗對手，贏得維州西部 Eureka 選區，為該黨奪得第二個議席。
+
+維州議會將於八日後重新召開會議。兩黨聯盟承諾利用這次特別議會會期，改革保釋法例，擴大「成年人犯罪，成年人受刑」政策的適用範圍。
+
+維州新任律政廳長紐伯里 (James Newbury) 表示，已與各政黨，包括綠黨，討論自由黨提出的立法計劃。
+
+他說已向各黨派提供未來一星期審議草案時間表，而各黨派都對安排表示滿意。
+
+綠黨領袖桑德爾反駁指，這種說法不正確，綠黨根本未有收到任何有關修例建議的簡報。
+
+她表示對於如此重大的法例，在維州居民甚至未有機會了解具體內容前，議會急於推動議會通過，綠黨對此無法接受。
 
 瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
 

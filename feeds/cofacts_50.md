@@ -1,3 +1,35 @@
+### https://www.facebook.com/share/v/19nhEgfngK/
+
+*2026-12-15 23:48｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/v/19nhEgfngK/
+
+
+---
+### https://youtube.com/shorts/LtXe6WJDpCs?si=GzICSiv905iWKgs0
+
+*2026-12-15 23:41｜Cofacts 真的假的（社群查核資料）*
+
+https://youtube.com/shorts/LtXe6WJDpCs?si=GzICSiv905iWKgs0
+
+
+---
+### https://youtube.com/shorts/0g48IFOqqnw?si=v2iMlaZsijjQITZ7
+
+*2026-12-15 22:45｜Cofacts 真的假的（社群查核資料）*
+
+https://youtube.com/shorts/0g48IFOqqnw?si=v2iMlaZsijjQITZ7
+
+
+---
+### https://www.facebook.com/share/r/1EZCnEtca1/?mibextid=wwXIfr
+
+*2026-12-15 22:27｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/r/1EZCnEtca1/?mibextid=wwXIfr
+
+
+---
 ### https://youtu.be/Akk_GZfBsOE?si=XpVRKgxdrAw7XIeS
 
 *2026-12-15 22:12｜Cofacts 真的假的（社群查核資料）*
@@ -937,59 +969,3 @@ ID:@481aprlb
 *2026-12-15 07:33｜Cofacts 真的假的（社群查核資料）*
 
 https://vt.tiktok.com/ZSGyYAdEr/
-
-
----
-### https://www.facebook.com/share/r/1AD753pqFq/
-
-*2026-12-15 07:26｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/r/1AD753pqFq/
-
-
----
-### https://youtu.be/wDFJxELaZ6M?si=wAA7AGhaoPKAipJI
-
-*2026-12-15 07:21｜Cofacts 真的假的（社群查核資料）*
-
-https://youtu.be/wDFJxELaZ6M?si=wAA7AGhaoPKAipJI
-
-
----
-### 😊 麻煩您協助填寫以下資料，方便我們安排活動場次及後續聯絡，也方便活動當天核對資料，謝謝您！
-
-*2026-12-15 06:53｜Cofacts 真的假的（社群查核資料）*
-
-😊 麻煩您協助填寫以下資料，方便我們安排活動場次及後續聯絡，也方便活動當天核對資料，謝謝您！
-
-📋 基本資料
-
-姓名：
-
-年齡：
-
-目前職業：
-
-居住地區：
-
-聯絡電話：
-
-LINE ID：
-
-📍 活動安排
-
-應徵職缺：活動助理
-
-配合場次：01/18，01/29【下午場】
-
-活動地點：新北市板橋區民生路2段臨56之4號
-
-資料填寫完成後，再麻煩您回覆給我們喔！感謝您的配合❤️
-
-
----
-### https://www.facebook.com/share/r/1EGQHFbTkJ/
-
-*2026-12-15 06:35｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/r/1EGQHFbTkJ/

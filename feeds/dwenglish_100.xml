@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title><![CDATA[Deutsche Welle English（德國之聲英文）]]></title>
-  <updated>2026-12-15T22:06:00+00:00</updated>
+  <updated>2026-12-15T23:41:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/trump-questions-zelenskyy-s-interest-in-peace-deal-with-russia/live-80226795?maca=en-rss-en-all-1573-rdf</id>
+    <title><![CDATA[Trump questions Zelenskyy's interest in peace deal with Russia]]></title>
+    <updated>2026-12-15T23:41:00+00:00</updated>
+    <content type="html"><![CDATA[<p>US President Trump said Russia appeared more interested in a peace deal than Ukrainian President Zelenskyy. Meanwhile, Moscow and Kyiv held their biggest prisoner swap since the full-scale invasion in 2022.
+</p>]]></content>
+    <link href="https://www.dw.com/en/trump-questions-zelenskyy-s-interest-in-peace-deal-with-russia/live-80226795?maca=en-rss-en-all-1573-rdf"/>
+    <summary><![CDATA[US President Trump said Russia appeared more interested in a peace deal than Ukrainian President Zelenskyy. Meanwhile, Moscow and Kyiv held their biggest prisoner swap since the full-scale invasion in 2022.]]></summary>
+    <category term="News"/>
+    <published>2026-12-15T23:41:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/germany-success-of-afd-puts-democracy-to-the-test/a-80229498?maca=en-rss-en-all-1573-rdf</id>
     <title><![CDATA[Germany: Success of AfD puts democracy to the test]]></title>
@@ -196,17 +207,6 @@
     <summary><![CDATA[Just days after assuming control, the far-right Alternative for Germany government in Saxony-Anhalt has begun its long-cherished plan to cancel the state's contract with the regional public broadcaster.]]></summary>
     <category term="Germany"/>
     <published>2026-12-15T09:34:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/russia-and-ukraine-stage-largest-prisoner-exchange/live-80226795?maca=en-rss-en-all-1573-rdf</id>
-    <title><![CDATA[Russia and Ukraine stage largest prisoner exchange]]></title>
-    <updated>2026-12-15T09:32:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Russia and Ukraine are holding their biggest prisoner swap since the full-scale invasion in 2022. Elsewhere, Donald Trump has singled out Friedrich Merz's unusually direct rebuke of Russia at the G20.
-</p>]]></content>
-    <link href="https://www.dw.com/en/russia-and-ukraine-stage-largest-prisoner-exchange/live-80226795?maca=en-rss-en-all-1573-rdf"/>
-    <summary><![CDATA[Russia and Ukraine are holding their biggest prisoner swap since the full-scale invasion in 2022. Elsewhere, Donald Trump has singled out Friedrich Merz's unusually direct rebuke of Russia at the G20.]]></summary>
-    <category term="News"/>
-    <published>2026-12-15T09:32:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/frozen-dreams-walt-disney-myths-and-the-science-of-cryonics/a-80121374?maca=en-rss-en-all-1573-rdf</id>

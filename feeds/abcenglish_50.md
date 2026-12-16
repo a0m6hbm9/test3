@@ -1,3 +1,103 @@
+### Fossil found in Taiwan could be world's oldest saltwater crocodile
+
+*2026-12-16 00:08｜Peter de Kruijff*
+
+A fossilised lower jaw bone, suspected to be from a saltwater crocodile, is estimated to be between 800,000 and 400,000 years old.
+
+標籤：Fossils、Science and Technology、Environment、Reptiles、Evolution、Nature、Animals、Conservation、Science、Palaeontology
+
+
+---
+### PM hopeful of AI guardrails as Trump and Xi meet
+
+*2026-12-16 00:08｜Jane Norman*
+
+US President Donald Trump says he is open to AI guardrails, provided Chinese President Xi Jinping agrees to them too.
+
+標籤：World Politics、AI
+
+
+---
+### Fishermen winched to safety after boat ends up wedged in cliff cave
+
+*2026-12-16 00:04｜Monty Jacka*
+
+Two commercial cray fishermen are airlifted to hospital after their boat suffers mechanical problems and is dashed against a cliff.
+
+標籤：Marine Incidents
+
+
+---
+### Vlodymyr Zelenskyy says he is willing to step down if it would help end war
+
+*2026-12-15 23:58*
+
+Donald Trump said Vlodymyr Zelenskyy should step down, adding, "Let him do it."
+
+標籤：Unrest, Conflict and War、World Politics、Government and Politics
+
+
+---
+### Cummins to miss Adelaide Test with shoulder injury
+
+*2026-12-15 23:45*
+
+Australia's Test captain Pat Cummins will miss the second Test against New Zealand in Adelaide with a shoulder injury.
+
+標籤：Cricket、Sport
+
+
+---
+### Victorian farmers on track to harvest their biggest crop on record
+
+*2026-12-15 23:40｜Petra Oates and Annie Brown*
+
+Victorian farmers are on track to achieve the state's biggest winter grain harvest on record this year, with one report predicting winter crop production could reach 14 million tonnes.
+
+標籤：Grain Growing、Agricultural Crops、Crop Harvesting
+
+
+---
+### Qld great-grandmother may be oldest woman to reach Everest Base Camp
+
+*2026-12-15 23:38｜Sharnie Kim, Juanita Soper, and Rosanne Maloney*
+
+An 81-year-old great-grandmother has spent two years hiking the hills around Cairns to train for a gruelling two-week trek to Everest Base Camp.
+
+標籤：Hiking、Older People
+
+
+---
+### Fight to secure the future of Australia's largest optical telescope
+
+*2026-12-15 23:32｜Zaarkacha Marlan*
+
+For more than 50 years the Anglo-Australian Telescope has helped scientists unravel the mysteries of the universe, but now astronomers and tourism operators fear for its future.
+
+標籤：Space、Tourism and Leisure Industry、Regional Communities
+
+
+---
+### Gulf recovery centre to close months after $6.3m grant
+
+*2026-12-15 23:25｜Tim Little*
+
+Gulf residents face a more than 500km trek to access drug and alcohol treatment as the only recovery facility between Mount Isa and Mareeba prepares to shut its doors.
+
+標籤：Healthcare Facilities、Indigenous Policy
+
+
+---
+### Women build confidence and resilience as they turn their hands to woodworking
+
+*2026-12-15 23:00｜Jessica Ross*
+
+Many of the female members of this club had never picked up a drill or saw before they joined. Now there is no stopping them.
+
+標籤：Woodworking、Community Organisations、Women
+
+
+---
 ### Two planes clip tails on the ground at New York Airport
 
 *2026-12-15 22:25*
@@ -8,7 +108,7 @@ The Federal Aviation Authority is investigating if misty and rainy weather was a
 
 
 ---
-### Pro-Palestinian protesters block exit ramp of Melbourne's West Gate
+### Person arrested after pro-Palestinian protesters block Melbourne road
 
 *2026-12-15 22:13*
 
@@ -48,7 +148,7 @@ The completion of a $2.2 billion project makes Coffs Harbour the final place bet
 
 
 ---
-### Calls for more clarity on data centres as WA government releases new guidance
+### Minister says new data centres will get priority if they meet 'expectations'
 
 *2026-12-15 21:19｜Keane Bourke*
 
@@ -58,9 +158,9 @@ The data centre industry and its opponents are demanding more clarity after the 
 
 
 ---
-### No automatic inclusion for hockey, equestrian at Brisbane Olympics
+### Popular Olympics events could be dropped for Brisbane games under new framework
 
-*2026-12-15 21:08｜Georgie Hewson*
+*2026-12-15 21:08｜Georgie Hewson and Jessica Black*
 
 The first 38 of 47 IOC-proposed disciplines are being recommended to the IOC Session for inclusion in the Brisbane 2032 Olympic program. Here's the list.
 
@@ -82,17 +182,17 @@ Australia's National Indigenous Children's Commissioner is among leading experts
 
 *2026-12-15 20:32｜Natarsha Kallios*
 
-South Australian hospitals has seen almost doubled the number of patients struck down by heat in recent weeks as parts of the state continues to swelter through a severe heatwave.
+South Australian hospitals have seen almost double the number of patients struck down by heat in recent weeks as parts of the state continue to swelter through a severe heatwave.
 
 標籤：Heatwaves、Weather
 
 
 ---
-### Live: Wall Street worries drive another losing session, ASX set to fall again
+### Live: ASX opens sharply lower, Wall Street worries drive another losing session
 
 *2026-12-15 20:19｜Stephen Letts*
 
-The ASX is set for its fourth losing session as the selling continues on Wall Street. Follow the day's events and insights from our business reporters on our live blog.
+The ASX has opened sharply lower and is set for its fourth losing session as the selling continues on Wall Street. Follow the day's events and insights from our business reporters on our live blog.
 
 標籤：Stock Market、Financial Markets、Currency、Cryptocurrency、Economy、Company News
 
@@ -108,11 +208,11 @@ It took two days, but the WSL confirms Mary Fowler's goal drought is officially 
 
 
 ---
-### Live: US will introduce AI guardrails if China does, Trump says
+### Live: World can't flick the switch to stop AI, PM says at G20
 
-*2026-12-15 20:06｜Joshua Boscaini*
+*2026-12-15 20:06｜Joshua Boscaini and Elissa Fitzgerald*
 
-Donald Trump tells the G20 ahead of a dinner with Xi Jinping that if China implements AI guardrails, the US will as well. Follow live.
+Anthony Albanese says switching off artificial intelligence is not a practical outcome and Australia needs to deal with the risks of the technology. Follow live.
 
 標籤：Government and Politics、Federal Government、Parliament
 
@@ -145,101 +245,3 @@ From next year, the ACT's portable long service leave scheme, which allows worke
 One camera was responsible for more than 20,000 speeding fines in the state.
 
 標籤：Traffic Offences、Road Transport Industry
-
-
----
-### McGrath stars in Aussie ODI win over Sri Lanka
-
-*2026-12-15 19:33*
-
-Tahlia McGrath claims her first international five-wicket haul, spearheading Australia's dominant ODI win over Sri Lanka.
-
-標籤：Cricket、Sport
-
-
----
-### Bikies, bracelets and a $20k souvlaki order: Big Build inquiry over for 2026
-
-*2026-12-15 19:33｜Judd Boaz, Antonia O'Flaherty, and Costa Haritos*
-
-The final Big Build royal commission hearings of 2026 have now been held, bringing weeks of testimony and revelations to a close.
-
-標籤：Royal Commissions、Corruption、Construction and Real Estate Industry
-
-
----
-### Father surprises his son with flowers after first in course HSC result
-
-*2026-12-15 19:31｜Shannon Corvo and Nandini Dhir*
-
-City and regional students, including one who dedicated her Textiles and Design project to environmental activism, have been celebrated for their first in course HSC results at a ceremony in Sydney.
-
-標籤：Secondary Education、Awards and Prizes
-
-
----
-### UK ambassador called Trump 'more angry bird than lame duck' in memo to PM
-
-*2026-12-15 19:30*
-
-Downing Street launches an inquiry into the leaking of Christian Turner's briefing note for UK PM Andy Burnham.
-
-
----
-### Regional centre in Victoria booms but residents are feeling the squeeze
-
-*2026-12-15 19:26｜Danielle Kutchel*
-
-The regional Victorian shire of Baw Baw is growing significantly, but residents say the roads are not keeping up.
-
-標籤：Regional Development and Planning、Regional Communities、Local Government
-
-
----
-### Lyka and Dettol ads top complaints list for 2026
-
-*2026-12-15 19:23｜Liana Walker*
-
-A "disgusting" ad about cleaning up messy dog poo was the most complained-about ad this year, with viewers questioning why they had to see dog poo at dinner time.
-
-標籤：Advertising、Social Media、Information and Communication、Consumer Protection
-
-
----
-### 'Handwashing videos' example of red tape burden, publican says
-
-*2026-12-15 19:08｜Leah MacLennan*
-
-Small South Australian business owners say they are under increasing pressure to save every dollar they can with people spending less and a "mountain of red tape" to deal with.
-
-標籤：Economic Trends and Indicators、Small Businesses、Business, Economics and Finance、Employment Statistics
-
-
----
-### Why Sheikh Hasina is risking execution to return to Bangladesh
-
-*2026-12-15 18:56｜Erin Handley and Rachel Clayton*
-
-The former leader of Bangladesh has vowed to return from exile. But will she?
-
-標籤：World Politics、Unrest, Conflict and War、Human Rights、Law, Crime and Justice、Foreign Affairs
-
-
----
-### Tasmania's ocean heat forecast outgrows BOM's colour scale
-
-*2026-12-15 18:30｜Monty Jacka*
-
-The Bureau of Meteorology had to extend the upper limit of one of its scales from 4 degrees to 7 degrees Celsius in a bid to capture the full extent of how much the water off Tasmania's east coast is forecast to rise this summer.
-
-標籤：Climate Change、Weather Forecasts、Heatwaves
-
-
----
-### The 11 books our critics couldn't put down in 2026
-
-*2026-12-15 18:30｜Claire Nichols, Kate Evans, Nicola Heath, Rosie Ofori Ward, Ying-Di Yin, Declan Fry, Daniel Herborn, Rosie Ofori Ward, Katherine Smyrk, and Yasmin Jeffery*
-
-ABC Arts critics share their favourite reads of the year, including the latest releases from Jennette McCurdy, Tayari Jones and Ben Lerner.
-
-標籤：Books、Arts, Culture and Entertainment、Authors、Novels、Fiction、Non Fiction
