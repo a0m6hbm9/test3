@@ -1,3 +1,23 @@
+### Lawmakers propose superyacht marina at West Kowloon
+
+*2026-12-16 15:17*
+
+added by RTHK
+
+Lawmakers propose superyacht marina at West Kowloon
+
+2026-12-16 HKT 15:17
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881756_1_20261216151721.jpg&q=75" alt="The G19 bloc of lawmakers has proposed building a yacht marina along the Tsim Sha Tsui and West Kowloon waterfront. Photo: RTHK"></div>
+
+The G19 bloc of lawmakers has proposed building a yacht marina along the Tsim Sha Tsui and West Kowloon waterfront. Photo: RTHK
+
+The G19 bloc of Legislative Council members, a group comprising independently aligned lawmakers, has proposed converting surplus ferry berths at the China Ferry Terminal into yacht berths. The plan is part of a broader proposal to build a superyacht marina capable of accommodating more than 200 vessels along the Tsim Sha Tsui and West Kowloon waterfront. They estimate the proposed marina could be operational within five years, adding that the site would sit near the West Kowloon Cultural District, where infrastructure work is already underway, to minimise disruption to nearby residents. The bloc said the number of berthing spaces in Hong Kong is insufficient, particularly for superyachts measuring 30 to 120 metres in length. It said while there are around 12,000 licensed yachts in the city, only about 4,300 standard berths are available. While the government has proposed building extra yacht berthing spaces, the bloc said the numbers remain limited and the sites are located in outlying areas. ​The underutilised China Ferry Terminal, the bloc said, is an ideal place to convert into yacht berthing spaces. Lawmaker Lothair Lam, who is also licensed to captain a boat, explained that passenger throughput at the cross-boundary ferry terminal stood at just 840,000 in 2025, marking a 90 percent drop from its peak. He warned that the terminal faces heavy maintenance expenses if it remains restricted to a single function as a ferry terminal. The bloc's convener, Kenneth Fok, said the terminal's existing berthing and customs clearance infrastructure could be converted for yacht use quickly and at minimal cost. “We don't need to invest a lot of money. There are already buildings next to it. There's already a breakwater. There are already customs and immigration and also quarantine facilities and also existing parking spaces. So actually, it makes sense from a financial point of view, it could pick up and go straight away,” he said. The water depth of up to seven metres, he said, could also accommodate superyachts that are more than 100 metres in length. The lawmaker stressed that the entire area around the proposed marina would benefit from the boost in high-end tourism. The bloc also suggested upgrading the Tsim Sha Tsui and West Kowloon waterfront promenades to complement the marina development.
+
+Edited by Tony Sabine
+
+
+---
 ### Lai Chi Chong emergency alert test on Jan 6
 
 *2026-12-16 13:55*
@@ -8,7 +28,7 @@ Lai Chi Chong emergency alert test on Jan 6
 
 2026-12-16 HKT 13:55
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881746_1_20261216134813.jpg?w=1200&ssl=1&quality=75" alt="Authorities said the test location was chosen in the relatively remote Lai Chi Chong area to minimise the impact on the general public while still achieving publicity awareness. Photo: RTHK"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881746_1_20261216134813.jpg&q=75" alt="Authorities said the test location was chosen in the relatively remote Lai Chi Chong area to minimise the impact on the general public while still achieving publicity awareness. Photo: RTHK"></div>
 
 Authorities said the test location was chosen in the relatively remote Lai Chi Chong area to minimise the impact on the general public while still achieving publicity awareness. Photo: RTHK
 
@@ -28,7 +48,7 @@ Maintain strategic stability in US-China ties: Xi
 
 2026-12-16 HKT 12:57
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881740_1_20261216124849.jpg?w=1200&ssl=1&quality=75" alt="President Xi Jinping and US President Donald Trump pose for photos as they arrive for a dinner at the conclusion of the G20 summit. Photo: Reuters"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881740_1_20261216124849.jpg&q=75" alt="President Xi Jinping and US President Donald Trump pose for photos as they arrive for a dinner at the conclusion of the G20 summit. Photo: Reuters"></div>
 
 President Xi Jinping and US President Donald Trump pose for photos as they arrive for a dinner at the conclusion of the G20 summit. Photo: Reuters
 
@@ -48,7 +68,7 @@ Thailand bids grand farewell to late queen mother
 
 2026-12-16 HKT 11:52
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881736_1_20261216115213.jpg?w=1200&ssl=1&quality=75" alt="The Great Victory Chariot during the Royal Cremation Ceremony for Thailand’s Queen Sirikit, The Queen Mother, in Bangkok. Photo: Reuters"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881736_1_20261216115213.jpg&q=75" alt="The Great Victory Chariot during the Royal Cremation Ceremony for Thailand’s Queen Sirikit, The Queen Mother, in Bangkok. Photo: Reuters"></div>
 
 The Great Victory Chariot during the Royal Cremation Ceremony for Thailand’s Queen Sirikit, The Queen Mother, in Bangkok. Photo: Reuters
 
@@ -68,7 +88,7 @@ Stocks open lower on renewed concerns about AI trade
 
 2026-12-16 HKT 11:11
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881731_1_20261216111210.jpg?w=1200&ssl=1&quality=75" alt="Hong Kong and mainland securities tracked opening losses in other Asian markets. File photo: RTHK"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881731_1_20261216111210.jpg&q=75" alt="Hong Kong and mainland securities tracked opening losses in other Asian markets. File photo: RTHK"></div>
 
 Hong Kong and mainland securities tracked opening losses in other Asian markets. File photo: RTHK
 
@@ -88,7 +108,7 @@ eClass to resume services on Friday
 
 2026-12-16 HKT 10:57
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881730_1_20261216105738.jpg?w=1200&ssl=1&quality=75" alt="The cyberattack on eClass has affected home-school communication, with notices being issued on paper rather than over the platform. Image courtesy of eClass' website"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881730_1_20261216105738.jpg&q=75" alt="The cyberattack on eClass has affected home-school communication, with notices being issued on paper rather than over the platform. Image courtesy of eClass' website"></div>
 
 The cyberattack on eClass has affected home-school communication, with notices being issued on paper rather than over the platform. Image courtesy of eClass' website
 
@@ -106,11 +126,11 @@ Xi willing to deepen ties with Brazil on AI, minerals
 
 2026-12-16 HKT 10:13
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881722_1_20261216092045.jpg?w=1200&ssl=1&quality=75" alt="President Xi Jinping speaks at the G20 Leaders' Summit in Miami, Florida. Photo: Reuters"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881722_1_20261216092045.jpg&q=75" alt="President Xi Jinping speaks at the G20 Leaders' Summit in Miami, Florida. Photo: Reuters"></div>
 
 President Xi Jinping speaks at the G20 Leaders' Summit in Miami, Florida. Photo: Reuters
 
-President Xi Jinping said on Tuesday that China is willing to deepen cooperation with Brazil in artificial intelligence (AI), critical minerals, satellite communications and finance. Xi made the remarks while meeting with Brazilian President Luiz Inacio Lula da Silva on the sidelines of the 21st G20 Summit held in Miami, the United States. He congratulated Lula again on his re-election as Brazilian president. China-Brazil relations have made leapfrog progress in recent years, evolving from a comprehensive strategic partnership to a community with a shared future, Xi said. Political mutual trust between the two countries has grown stronger, mutually beneficial cooperation has yielded more fruitful results, and the two sides have worked closely together on major issues concerning world peace and stability, he said. Consolidating and developing China-Brazil relations is the aspiration of the two peoples, a necessity for their respective development, and a shared expectation of the Global South, Xi said. The two sides should promote the building of a China-Brazil community with a shared future to new heights and open up broader prospects for all-round strategic cooperation between the two countries, he added. China stands ready to work with Brazil to continue leveraging the roles of the China-Brazil high-level coordination and cooperation commission and the synergy mechanism between the two countries' development strategies, jointly advance the implementation of a batch of long-term and directional institutional arrangements, and deepen cooperation in key areas such as AI, critical minerals, satellite communications and finance, Xi said. Noting that China-Brazil ties carry global, strategic and long-term significance, he urged both sides to continue standing firmly on the right side of history, jointly practice true multilateralism, play a greater role in safeguarding the common interests of all developing countries, and promote the development of a more just and equitable global governance system. For his part, Lula said that Brazil-China relations have made significant progress through the joint efforts of both sides. Lula said that during his new term, he is committed to further consolidating bilateral relations, strengthening cooperation in trade, finance, science and technology, AI and health, deepening people-to-people exchanges, and giving full play to the role of the Brazil-China high-level coordination and cooperation commission. Lula congratulated Xi on successfully chairing the China-Russia-US summit in Shenzhen, during which important consensus was reached on promoting sound interactions between major countries. The Brazilian side supports China in hosting the BRICS "China Year" next year and stands ready to strengthen coordination and cooperation with China at the United Nations and the World Artificial Intelligence Cooperation Organization, Lula said. (Xinhua)
+President Xi Jinping said on Tuesday that China is willing to deepen cooperation with Brazil in artificial intelligence (AI), critical minerals, satellite communications and finance. Xi made the remarks while meeting with Brazilian President Luiz Inacio Lula da Silva on the sidelines of the 21st G20 Summit held in Miami, the United States. He congratulated Lula again on his re-election as Brazilian president. China-Brazil relations have made leapfrog progress in recent years, evolving from a comprehensive strategic partnership to a community with a shared future, Xi said. Political mutual trust between the two countries has grown stronger, mutually beneficial cooperation has yielded more fruitful results, and the two sides have worked closely together on major issues concerning world peace and stability, he said. Consolidating and developing China-Brazil relations is the aspiration of the two peoples, a necessity for their respective development, and a shared expectation of the Global South, Xi said. The two sides should promote the building of a China-Brazil community with a shared future to new heights and open up broader prospects for all-round strategic cooperation between the two countries, he added. China stands ready to work with Brazil to continue leveraging the roles of the China-Brazil high-level coordination and cooperation commission and the synergy mechanism between the two countries' development strategies, jointly advance the implementation of a batch of long-term and directional institutional arrangements, and deepen cooperation in key areas such as AI, critical minerals, satellite communications and finance, Xi said. Noting that China-Brazil ties carry global, strategic and long-term significance, he urged both sides to continue standing firmly on the right side of history, jointly practice true multilateralism, play a greater role in safeguarding the common interests of all developing countries, and promote the development of a more just and equitable global governance system. For his part, Lula said that Brazil-China relations have made significant progress through the joint efforts of both sides. Lula said that during his new term, he is committed to further consolidating bilateral relations, strengthening cooperation in trade, finance, science and technology, AI and health, deepening people-to-people exchanges, and giving full play to the role of the Brazil-China high-level coordination and cooperation commission. Lula congratulated Xi on successfully chairing the China-Russia-US summit in Shenzhen, during which important consensus was reached on promoting sound interactions between major countries. The Brazilian side supports China in hosting the Brics "China Year" next year and stands ready to strengthen coordination and cooperation with China at the United Nations and the World Artificial Intelligence Cooperation Organization, Lula said. (Xinhua)
 
 Edited by Altis Wong
 
@@ -126,7 +146,7 @@ City thrash Bradford to reach English League Cup semis
 
 2026-12-16 HKT 07:34
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881707_1_20261216070735.jpg?w=1200&ssl=1&quality=75" alt="City now await Thursday's semi-final draw following the rest of the competition's quarter-final ties. Photo: Reuters"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881707_1_20261216070735.jpg&q=75" alt="City now await Thursday's semi-final draw following the rest of the competition's quarter-final ties. Photo: Reuters"></div>
 
 City now await Thursday's semi-final draw following the rest of the competition's quarter-final ties. Photo: Reuters
 
@@ -148,7 +168,7 @@ Messi named MLS Most Valuable Player for third time
 
 2026-12-16 HKT 07:33
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881674_1_20261215233803.jpg?w=1200&ssl=1&quality=75" alt="Messi led Inter Miami to the Leagues Cup in 2023, the Supporters Shield title in 2024 and the club's first MLS Cup crown in 2025. File photo: Reuters"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881674_1_20261215233803.jpg&q=75" alt="Messi led Inter Miami to the Leagues Cup in 2023, the Supporters Shield title in 2024 and the club's first MLS Cup crown in 2025. File photo: Reuters"></div>
 
 Messi led Inter Miami to the Leagues Cup in 2023, the Supporters Shield title in 2024 and the club's first MLS Cup crown in 2025. File photo: Reuters
 
@@ -168,11 +188,11 @@ Russia, Ukraine swap 500 POWs in major exchange
 
 2026-12-16 HKT 07:29
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881673_2_20261216073220.jpg?w=1200&ssl=1&quality=75" alt="Ukraine's POW coordination centre described the agreed exchanges as the &quot;largest ever&quot;. Photo: Reuters"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881673_2_20261216073220.jpg&q=75" alt="Ukraine's POW coordination centre described the agreed exchanges as the &quot;largest ever&quot;. Photo: Reuters"></div>
 
 Ukraine's POW coordination centre described the agreed exchanges as the "largest ever". Photo: Reuters
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881673_3_20261216073220.jpg?w=1200&ssl=1&quality=75" alt="Oleksandr Antonenko, a Ukrainian prisoner of war, kisses his daughter after he returned home. Photo: Reuters"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881673_3_20261216073220.jpg&q=75" alt="Oleksandr Antonenko, a Ukrainian prisoner of war, kisses his daughter after he returned home. Photo: Reuters"></div>
 
 Oleksandr Antonenko, a Ukrainian prisoner of war, kisses his daughter after he returned home. Photo: Reuters
 
@@ -194,7 +214,7 @@ Death toll in Indian mine disaster rises to 18
 
 2026-12-16 HKT 07:21
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881675_1_20261215235243.jpg?w=1200&ssl=1&quality=75" alt="Relatives of some of the miners who remain trapped underground have been awaiting news of their loved ones as rescue work continues. Photo: Reuters"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881675_1_20261215235243.jpg&q=75" alt="Relatives of some of the miners who remain trapped underground have been awaiting news of their loved ones as rescue work continues. Photo: Reuters"></div>
 
 Relatives of some of the miners who remain trapped underground have been awaiting news of their loved ones as rescue work continues. Photo: Reuters
 
@@ -216,11 +236,11 @@ US Border Patrol agent charged over protester's death
 
 2026-12-16 HKT 07:09
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881691_1_20261216045625.jpg?w=1200&ssl=1&quality=75" alt="Intensive care nurse Alex Pretti was shot in January while protesting against the Trump administration's immigration crackdown. File photo: Reuters"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881691_1_20261216045625.jpg&q=75" alt="Intensive care nurse Alex Pretti was shot in January while protesting against the Trump administration's immigration crackdown. File photo: Reuters"></div>
 
 Intensive care nurse Alex Pretti was shot in January while protesting against the Trump administration's immigration crackdown. File photo: Reuters
 
-A US Border Patrol agent was charged with murder on Tuesday over the shooting death in Minnesota of an American man who was protesting the Trump administration's immigration crackdown. Jesus Ochoa, 44, is facing two second-degree murder charges for the January 24 death of Alex Pretti, an intensive care nurse, each of which carry a maximum of 40 years in prison. A second federal agent allegedly involved in Pretti's shooting in Minneapolis has not been charged, but Hennepin County attorney Mary Moriarty did not rule out bringing charges against him in the future. Pretti, 37, was one of two American citizens killed by federal agents during the aggressive immigration crackdown in Minnesota in January. The charges against Ochoa, who lives in Texas, were brought by Minnesota state prosecutors and a state judge has issued a nationwide warrant for his arrest. It is unclear, however, if the case will ever come to trial because federal agents enjoy broad immunity from state charges and the Justice Department is traditionally responsible for prosecuting them, not state authorities. "Our hope is that he will turn himself in," Moriarty said of Ochoa. "If he does not turn himself in, he will be arrested and extradited back here to Minnesota." Pretti's parents, Michael and Susan, issued a statement in response to the charges, saying "the path to justice for Alex has been torturous and cruel for our family." "But the evidence put forward today confirms what our eyes saw in January: the execution of our son, whose last act was to help a fellow Minnesotan," they added. Another American 37-year-old, Renee Good, was killed in Minneapolis on January 7 when an Immigration and Customs Enforcement (ICE) agent fired three shots into her car. No charges have been filed in Good's case, and her family has filed lawsuits in federal court alleging wrongful death, negligence and other misconduct. Moriarty said an investigation into Good's death is ongoing. Pretti was armed with a legally owned handgun in a holster at the time of the street confrontation with federal agents but in videos he did not appear to have reached for the weapon at any point. According to the charging documents, Pretti was already disarmed and restrained when Ochoa, a Border Patrol agent since 2018, fired eight shots and the other agent fired two. Minnesota Attorney General Keith Ellison said the federal government has been obstructing the investigation into Pretti's death and lashed out at Trump. "But for the president sending thousands of masked agents into our state with little care or concern for the rule of law or for the people of Minnesota, Alex would be here," Ellison said at a press conference. "Unfortunately, the federal government didn't cooperate in the investigation," he said. "In fact, they did the opposite." Pretti's parents echoed that concern, calling on the federal government to turn over "all evidence." "It is difficult to face the haunting reality that one of Alex's shooters still walks free because the federal government continues to shield him by withholding evidence. American justice was built on the ideals of accountability and the rule of law," Pretti's parents said. Ochoa is not the first federal agent to face charges from the Minnesota authorities. An ICE agent was charged in May in connection with the January shooting of a Venezuelan migrant. Campaigning against illegal immigration helped Trump get elected in 2024, but the killings of the two Americans in Minneapolis, videos of masked agents snatching people off the streets, and reports of people being targeted on flimsy evidence, have contributed to a steep drop in his approval ratings. (AFP)
+A US Border Patrol agent was charged with murder on Tuesday over the shooting death in Minnesota of an American man who was protesting the Trump administration's immigration crackdown. Jesus Ochoa, 44, is facing two second-degree murder charges for the January 24 death of Alex Pretti, an intensive care nurse, each of which carry a maximum of 40 years in prison. A second federal agent allegedly involved in Pretti's shooting in Minneapolis has not been charged, but Hennepin County attorney Mary Moriarty did not rule out bringing charges against him in the future. Pretti, 37, was one of two American citizens killed by federal agents during the aggressive immigration crackdown in Minnesota in January. The charges against Ochoa, who lives in Texas, were brought by Minnesota state prosecutors and a state judge has issued a nationwide warrant for his arrest. It is unclear, however, if the case will ever come to trial because federal agents enjoy broad immunity from state charges and the Justice Department is traditionally responsible for prosecuting them, not state authorities. "Our hope is that he will turn himself in," Moriarty said of Ochoa. "If he does not turn himself in, he will be arrested and extradited back here to Minnesota." Pretti's parents, Michael and Susan, issued a statement in response to the charges, saying "the path to justice for Alex has been torturous and cruel for our family." "But the evidence put forward today confirms what our eyes saw in January: the execution of our son, whose last act was to help a fellow Minnesotan," they added. Another American 37-year-old, Renee Good, was killed in Minneapolis on January 7 when an Immigration and Customs Enforcement (ICE) agent fired three shots into her car. No charges have been filed in Good's case, and her family has filed lawsuits in federal court alleging wrongful death, negligence and other misconduct. Moriarty said an investigation into Good's death is ongoing. Pretti was armed with a legally owned handgun in a holster at the time of the street confrontation with federal agents but in videos he did not appear to have reached for the weapon at any point. According to the charging documents, Pretti was already disarmed and restrained when Ochoa, a Border Patrol agent since 2018, fired eight shots and the other agent fired two. Minnesota Attorney General Keith Ellison said the federal government has been obstructing the investigation into Pretti's death and lashed out at US President Donald Trump. "But for the president sending thousands of masked agents into our state with little care or concern for the rule of law or for the people of Minnesota, Alex would be here," Ellison said at a press conference. "Unfortunately, the federal government didn't cooperate in the investigation," he said. "In fact, they did the opposite." Pretti's parents echoed that concern, calling on the federal government to turn over "all evidence." "It is difficult to face the haunting reality that one of Alex's shooters still walks free because the federal government continues to shield him by withholding evidence. American justice was built on the ideals of accountability and the rule of law," Pretti's parents said. Ochoa is not the first federal agent to face charges from the Minnesota authorities. An ICE agent was charged in May in connection with the January shooting of a Venezuelan migrant. Campaigning against illegal immigration helped Trump get elected in 2024, but the killings of the two Americans in Minneapolis, videos of masked agents snatching people off the streets, and reports of people being targeted on flimsy evidence, have contributed to a steep drop in his approval ratings. (AFP)
 
 Edited by Cecil Wong
 
@@ -236,11 +256,11 @@ Canada, Brazil, Mexico to deepen trade ties after G20
 
 2026-12-16 HKT 07:03
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881685_2_20261216070346.jpg?w=1200&ssl=1&quality=75" alt="The three countries are to enhance cooperation on trade and critical minerals, though Mexican President Claudia Sheinbaum says the pact is not meant to oppose the US. File photo: Reuters"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881685_2_20261216070346.jpg&q=75" alt="The three countries are to enhance cooperation on trade and critical minerals, though Mexican President Claudia Sheinbaum says the pact is not meant to oppose the US. File photo: Reuters"></div>
 
 The three countries are to enhance cooperation on trade and critical minerals, though Mexican President Claudia Sheinbaum says the pact is not meant to oppose the US. File photo: Reuters
 
-Brazil, Canada and Mexico agreed on Tuesday to deepen trade and investment ties and cooperate on critical minerals, as the three countries seek to diversify their economic relationships amid US President Donald Trump's sweeping tariffs. The three nations, all hit by Trump's trade measures, announced a new framework for cooperation following talks between Brazilian President Luiz Inacio Lula da Silva, Canadian Prime Minister Mark Carney and Mexican President Claudia Sheinbaum on the sidelines of a G20 summit hosted by the United States. In a joint statement, the leaders pledged to strengthen supply chains, expand investment and cooperate on food security, climate change and combating organised crime. The agreement underscores efforts by three of the Americas' largest economies to strengthen regional ties as Trump's tariffs and trade policies disrupt longstanding commercial relationships. "We will seek to expand trade and investment among us," Lula wrote on X, adding that the leaders planned to meet again in 2027. Sheinbaum told reporters the agreement was not intended to oppose Washington, stressing that Mexico's trade negotiations with the United States were continuing. "We are continuing the negotiation work," she said. US Trade Representative Jamieson Greer said Washington and Mexico had held constructive talks and he hoped to reach an agreement before year-end. Mexico is seeking relief from US tariffs on automobiles, steel and aluminum. Sheinbaum said on Monday that no interim agreement would be signed during the summit. Canada is also negotiating separately with Washington. Carney said ahead of the trilateral meeting that Ottawa would not accept a bad trade deal simply to help US automakers. Critical minerals emerged as a key area for cooperation, with the three countries pledging to develop more secure and diversified supply chains. "Brazil, Canada, and Mexico possess strengths that can contribute to secure, sustainable, and diversified critical mineral value chains throughout the Americas," the leaders said. They also pledged to expand domestic processing and industrial capacity, seeking to capture more of the economic benefits of mining rather than simply exporting raw materials. The initiative could provide another avenue for the three countries to develop mineral supply chains. The leaders also reaffirmed their support for a rules-based international trading system and stronger multilateral cooperation, without directly criticising the United States. "Together, Brazil, Canada, and Mexico will work to build a more resilient, competitive, sustainable, and prosperous inter-American region," they said. The leaders also confirmed that Mexico would hold the rotating G20 presidency in 2029, following Britain in 2027 and South Korea in 2028. (Reuters)
+Brazil, Canada and Mexico agreed on Tuesday to deepen trade and investment ties and cooperate on critical minerals, as the three countries seek to diversify their economic relationships amid US President Donald Trump's sweeping tariffs. The three nations, all hit by Trump's trade measures, announced a new framework for cooperation following talks between Brazilian President Luiz Inacio Lula da Silva, Canadian Prime Minister Mark Carney and Mexican President Claudia Sheinbaum on the sidelines of a G20 summit hosted by the United States. In a joint statement, the leaders pledged to strengthen supply chains, expand investment and cooperate on food security, climate change and combating organised crime. The agreement underscores efforts by three of the Americas' largest economies to strengthen regional ties as Trump's tariffs and trade policies disrupt longstanding commercial relationships. "We will seek to expand trade and investment among us," Lula wrote on X, adding that the leaders planned to meet again in 2027. Sheinbaum told reporters the agreement was not intended to oppose Washington, stressing that Mexico's trade negotiations with the United States were continuing. "We are continuing the negotiation work," she said. US Trade Representative Jamieson Greer said Washington and Mexico had held constructive talks and he hoped to reach an agreement before year-end. Mexico is seeking relief from US tariffs on automobiles, steel and aluminium. Sheinbaum said on Monday that no interim agreement would be signed during the summit. Canada is also negotiating separately with Washington. Carney said ahead of the trilateral meeting that Ottawa would not accept a bad trade deal simply to help US automakers. Critical minerals emerged as a key area for cooperation, with the three countries pledging to develop more secure and diversified supply chains. "Brazil, Canada, and Mexico possess strengths that can contribute to secure, sustainable, and diversified critical mineral value chains throughout the Americas," the leaders said. They also pledged to expand domestic processing and industrial capacity, seeking to capture more of the economic benefits of mining rather than simply exporting raw materials. The initiative could provide another avenue for the three countries to develop mineral supply chains. The leaders also reaffirmed their support for a rules-based international trading system and stronger multilateral cooperation, without directly criticising the United States. "Together, Brazil, Canada, and Mexico will work to build a more resilient, competitive, sustainable, and prosperous inter-American region," they said. The leaders also confirmed that Mexico would hold the rotating G20 presidency in 2029, following Britain in 2027 and South Korea in 2028. (Reuters)
 
 Edited by Cecil Wong
 
@@ -256,7 +276,7 @@ Wall Street closes lower as rally fizzles out
 
 2026-12-16 HKT 06:46
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881694_1_20261216052118.jpg?w=1200&ssl=1&quality=75" alt="Oracle surged nearly 10 percent after reporting better-than-expected sales, but shares of Nvidia plunged 3.6 percent. File photo: Reuters"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881694_1_20261216052118.jpg&q=75" alt="Oracle surged nearly 10 percent after reporting better-than-expected sales, but shares of Nvidia plunged 3.6 percent. File photo: Reuters"></div>
 
 Oracle surged nearly 10 percent after reporting better-than-expected sales, but shares of Nvidia plunged 3.6 percent. File photo: Reuters
 
@@ -276,7 +296,7 @@ Xi calls for people-centred AI development at G20
 
 2026-12-16 HKT 06:34
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881686_2_20261216063414.jpg?w=1200&ssl=1&quality=75" alt="President Xi Jinping called for a &quot;people-centred&quot; approach on AI development, saying the technology must be used for good. Photo: Xinhua"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881686_2_20261216063414.jpg&q=75" alt="President Xi Jinping called for a &quot;people-centred&quot; approach on AI development, saying the technology must be used for good. Photo: Xinhua"></div>
 
 President Xi Jinping called for a "people-centred" approach on AI development, saying the technology must be used for good. Photo: Xinhua
 
@@ -298,7 +318,7 @@ added by RTHK
 
 2026-12-15 HKT 22:30
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881666_1_20261215223018.jpg?w=1200&ssl=1&quality=75" alt="The Everland Resort recently held a farewell ceremony for the giant panda twins Rui Bao and Hui Bao. Photo: Xinhua"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881666_1_20261215223018.jpg&q=75" alt="The Everland Resort recently held a farewell ceremony for the giant panda twins Rui Bao and Hui Bao. Photo: Xinhua"></div>
 
 The Everland Resort recently held a farewell ceremony for the giant panda twins Rui Bao and Hui Bao. Photo: Xinhua
 
@@ -334,7 +354,7 @@ US, India sign trade deal on G20 summit sidelines
 
 2026-12-15 HKT 21:04
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881655_1_20261215210420.jpg?w=1200&ssl=1&quality=75" alt="The agreement could help repair ties between the strategic partners following months of tensions over the US president's sweeping tariffs. Photo: Reuters"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881655_1_20261215210420.jpg&q=75" alt="The agreement could help repair ties between the strategic partners following months of tensions over the US president's sweeping tariffs. Photo: Reuters"></div>
 
 The agreement could help repair ties between the strategic partners following months of tensions over the US president's sweeping tariffs. Photo: Reuters
 
@@ -352,7 +372,7 @@ Tsz Wan Shan gas leak prompts evacuation
 
 2026-12-15 HKT 18:46
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881639_1_20261215182446.jpg?w=1200&ssl=1&quality=75" alt="Police say preliminary findings show there was no actual explosion, only a gas leak. File photo: RTHK"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881639_1_20261215182446.jpg&q=75" alt="Police say preliminary findings show there was no actual explosion, only a gas leak. File photo: RTHK"></div>
 
 Police say preliminary findings show there was no actual explosion, only a gas leak. File photo: RTHK
 
@@ -370,7 +390,7 @@ Regional media reps to get inside story on HK
 
 2026-12-15 HKT 18:25
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881634_1_20261215180123.jpg?w=1200&ssl=1&quality=75" alt="John Tse, front centre, meets with the regional media representatives. Photo courtesy of Information Services Dept"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881634_1_20261215180123.jpg&q=75" alt="John Tse, front centre, meets with the regional media representatives. Photo courtesy of Information Services Dept"></div>
 
 John Tse, front centre, meets with the regional media representatives. Photo courtesy of Information Services Dept
 
@@ -390,7 +410,7 @@ HK, mainland slip amid soft domestic demand, AI fears
 
 2026-12-15 HKT 17:07
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881623_1_20261215164944.jpg?w=1200&ssl=1&quality=75" alt="The Hang Seng Index ended 206 points, or 0.9 percent, lower at 22,126 in Hong Kong on Tuesday. File photo: RTHK"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881623_1_20261215164944.jpg&q=75" alt="The Hang Seng Index ended 206 points, or 0.9 percent, lower at 22,126 in Hong Kong on Tuesday. File photo: RTHK"></div>
 
 The Hang Seng Index ended 206 points, or 0.9 percent, lower at 22,126 in Hong Kong on Tuesday. File photo: RTHK
 
@@ -410,7 +430,7 @@ added by RTHK
 
 2026-12-15 HKT 16:58
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881618_1_20261215165846.jpg?w=1200&ssl=1&quality=75" alt="Employers have been urged to pay their workers more to match rising costs. Photo: RTHK"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881618_1_20261215165846.jpg&q=75" alt="Employers have been urged to pay their workers more to match rising costs. Photo: RTHK"></div>
 
 Employers have been urged to pay their workers more to match rising costs. Photo: RTHK
 
@@ -432,7 +452,7 @@ Kwong Kau appeals against murder conviction
 
 2026-12-15 HKT 16:45
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881617_1_20261215162400.jpg?w=1200&ssl=1&quality=75" alt="The High Court sentenced the trio to life imprisonment earlier this month for the murder of Abby Choi. File photo: RTHK"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881617_1_20261215162400.jpg&q=75" alt="The High Court sentenced the trio to life imprisonment earlier this month for the murder of Abby Choi. File photo: RTHK"></div>
 
 The High Court sentenced the trio to life imprisonment earlier this month for the murder of Abby Choi. File photo: RTHK
 
@@ -454,7 +474,7 @@ International commerce chamber set on HK finance hub
 
 2026-12-15 HKT 16:33
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881616_1_20261215163338.jpg?w=1200&ssl=1&quality=75" alt="Eddie Yue and ICC secretary-general John Denton (right) hold up copies of the agreement. Photo: RTHK"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881616_1_20261215163338.jpg&q=75" alt="Eddie Yue and ICC secretary-general John Denton (right) hold up copies of the agreement. Photo: RTHK"></div>
 
 Eddie Yue and ICC secretary-general John Denton (right) hold up copies of the agreement. Photo: RTHK
 
@@ -474,7 +494,7 @@ Warner Cheuk calls for better cybersecurity awareness
 
 2026-12-15 HKT 16:32
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881615_1_20261215161700.jpg?w=1200&ssl=1&quality=75" alt="Warner Cheuk says authorities had received over 650 applications for AI-powered cybersecurity scans. File photo: RTHK"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881615_1_20261215161700.jpg&q=75" alt="Warner Cheuk says authorities had received over 650 applications for AI-powered cybersecurity scans. File photo: RTHK"></div>
 
 Warner Cheuk says authorities had received over 650 applications for AI-powered cybersecurity scans. File photo: RTHK
 
@@ -508,7 +528,7 @@ Hundreds of flights axed as winter bites in China
 
 2026-12-15 HKT 15:50
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881609_1_20261215153935.jpg?w=1200&ssl=1&quality=75" alt="A boy gets a kick out of snowy conditions in Beijing. File photo: Reuters"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881609_1_20261215153935.jpg&q=75" alt="A boy gets a kick out of snowy conditions in Beijing. File photo: Reuters"></div>
 
 A boy gets a kick out of snowy conditions in Beijing. File photo: Reuters
 
@@ -528,7 +548,7 @@ added by RTHK
 
 2026-12-15 HKT 15:24
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881599_1_20261215152431.jpg?w=1200&ssl=1&quality=75" alt="John Denholm (third left) says the Strait of Hormuz has become more dangerous than it was during the summer. Photo: RTHK"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881599_1_20261215152431.jpg&q=75" alt="John Denholm (third left) says the Strait of Hormuz has become more dangerous than it was during the summer. Photo: RTHK"></div>
 
 John Denholm (third left) says the Strait of Hormuz has become more dangerous than it was during the summer. Photo: RTHK
 
@@ -548,7 +568,7 @@ eClass system goes offline after 'malicious attack'
 
 2026-12-15 HKT 13:47
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881586_1_20261215121544.jpg?w=1200&ssl=1&quality=75" alt="An online photo shows a school laying out in a message to readers the reasons the eClass system is unavailable."></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881586_1_20261215121544.jpg&q=75" alt="An online photo shows a school laying out in a message to readers the reasons the eClass system is unavailable."></div>
 
 An online photo shows a school laying out in a message to readers the reasons the eClass system is unavailable.
 
@@ -568,7 +588,7 @@ Xi meets leaders of UK, France on G20 sidelines
 
 2026-12-15 HKT 13:27
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881594_1_20261215132725.jpg?w=1200&ssl=1&quality=75" alt="President Xi Jinping told UK Prime Minister Andy Burnham that China and Britain should enhance strategic communication on major issues concerning world peace and stability. Photo: Reuters"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881594_1_20261215132725.jpg&q=75" alt="President Xi Jinping told UK Prime Minister Andy Burnham that China and Britain should enhance strategic communication on major issues concerning world peace and stability. Photo: Reuters"></div>
 
 President Xi Jinping told UK Prime Minister Andy Burnham that China and Britain should enhance strategic communication on major issues concerning world peace and stability. Photo: Reuters
 
@@ -588,7 +608,7 @@ Parents urged to set clear screen-time limits for kids
 
 2026-12-15 HKT 13:20
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881590_1_20261215124708.jpg?w=1200&ssl=1&quality=75" alt="Around 80 percent of secondary students and 40 percent of primary pupils have been found to spend over two hours a day on electronic devices. Photo: RTHK"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881590_1_20261215124708.jpg&q=75" alt="Around 80 percent of secondary students and 40 percent of primary pupils have been found to spend over two hours a day on electronic devices. Photo: RTHK"></div>
 
 Around 80 percent of secondary students and 40 percent of primary pupils have been found to spend over two hours a day on electronic devices. Photo: RTHK
 
@@ -608,7 +628,7 @@ Cyberattack hits supply chain for Woolworths
 
 2026-12-15 HKT 13:10
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881591_1_20261215124958.jpg?w=1200&ssl=1&quality=75" alt="Shelves that are usually laden with products are almost barren at a Woolworths supermarket in Melbourne. Photo: Reuters"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881591_1_20261215124958.jpg&q=75" alt="Shelves that are usually laden with products are almost barren at a Woolworths supermarket in Melbourne. Photo: Reuters"></div>
 
 Shelves that are usually laden with products are almost barren at a Woolworths supermarket in Melbourne. Photo: Reuters
 
@@ -628,7 +648,7 @@ Trump hosts G20, tech leaders at Mar-a-Lago dinner
 
 2026-12-15 HKT 12:31
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881585_1_20261215121239.jpg?w=1200&ssl=1&quality=75" alt="Donald Trump, Xi Jinping, and other G20 leaders gather for a group photo before dinner at Mar-a-Lago in Florida. Photo: Reuters"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881585_1_20261215121239.jpg&q=75" alt="Donald Trump, Xi Jinping, and other G20 leaders gather for a group photo before dinner at Mar-a-Lago in Florida. Photo: Reuters"></div>
 
 Donald Trump, Xi Jinping, and other G20 leaders gather for a group photo before dinner at Mar-a-Lago in Florida. Photo: Reuters
 
@@ -664,7 +684,7 @@ Psych help 'key to cutting inmates' reoffending rates'
 
 2026-12-15 HKT 12:22
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881575_1_20261215114634.jpg?w=1200&ssl=1&quality=75" alt="Chris Tang says the recidivism rate has dropped from 37 percent for those discharged in 2003 to 22 percent in 2023. Photo: RTHK"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881575_1_20261215114634.jpg&q=75" alt="Chris Tang says the recidivism rate has dropped from 37 percent for those discharged in 2003 to 22 percent in 2023. Photo: RTHK"></div>
 
 Chris Tang says the recidivism rate has dropped from 37 percent for those discharged in 2003 to 22 percent in 2023. Photo: RTHK
 
@@ -720,7 +740,7 @@ HK and regional markets see red in Oracle reading
 
 2026-12-15 HKT 11:01
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881568_1_20261215104007.jpg?w=1200&ssl=1&quality=75" alt="The Hang Seng Index opened down 282 points, or 1.26 percent, at 22,050 in Hong Kong on Tuesday. File photo: Reuters"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881568_1_20261215104007.jpg&q=75" alt="The Hang Seng Index opened down 282 points, or 1.26 percent, at 22,050 in Hong Kong on Tuesday. File photo: Reuters"></div>
 
 The Hang Seng Index opened down 282 points, or 1.26 percent, at 22,050 in Hong Kong on Tuesday. File photo: Reuters
 
@@ -740,7 +760,7 @@ Man dies in head-on crash and fire on Tai Po Road
 
 2026-12-15 HKT 09:06
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881551_2_20261215123418.jpg?w=1200&ssl=1&quality=75" alt="The accident left one person dead, with the driver of the car being investigated for dangerous driving."></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881551_2_20261215123418.jpg&q=75" alt="The accident left one person dead, with the driver of the car being investigated for dangerous driving."></div>
 
 The accident left one person dead, with the driver of the car being investigated for dangerous driving.
 
@@ -760,7 +780,7 @@ Brazil mourns 'giant' Amazon activist Chief Raoni
 
 2026-12-15 HKT 08:13
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881548_1_20261215081325.jpg?w=1200&ssl=1&quality=75" alt="Raoni Metuktire was presented with France’s highest order of merit by French President Emmanuel Macron and Brazil's President Luiz Inacio Lula da Silva in 2024. File photo: Reuters"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881548_1_20261215081325.jpg&q=75" alt="Raoni Metuktire was presented with France’s highest order of merit by French President Emmanuel Macron and Brazil's President Luiz Inacio Lula da Silva in 2024. File photo: Reuters"></div>
 
 Raoni Metuktire was presented with France’s highest order of merit by French President Emmanuel Macron and Brazil's President Luiz Inacio Lula da Silva in 2024. File photo: Reuters
 
@@ -780,7 +800,7 @@ Belgian police hunt partner of clothes-swap escapee
 
 2026-12-15 HKT 08:06
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881521_1_20261215011625.jpg?w=1200&ssl=1&quality=75" alt="Convicted murderer Jessica Lancini escaped during an unsupervised family visit, after swapping clothes with her eldest daughter. File photo: Reuters"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881521_1_20261215011625.jpg&q=75" alt="Convicted murderer Jessica Lancini escaped during an unsupervised family visit, after swapping clothes with her eldest daughter. File photo: Reuters"></div>
 
 Convicted murderer Jessica Lancini escaped during an unsupervised family visit, after swapping clothes with her eldest daughter. File photo: Reuters
 
@@ -800,7 +820,7 @@ US judge dismisses case against James Comey
 
 2026-12-15 HKT 08:03
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881545_1_20261215080332.jpg?w=1200&ssl=1&quality=75" alt="A US federal judge dismissed the US Justice Department's case accusing former FBI director James Comey of leaking classified information in 2016. File photo: Reuters"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881545_1_20261215080332.jpg&q=75" alt="A US federal judge dismissed the US Justice Department's case accusing former FBI director James Comey of leaking classified information in 2016. File photo: Reuters"></div>
 
 A US federal judge dismissed the US Justice Department's case accusing former FBI director James Comey of leaking classified information in 2016. File photo: Reuters
 
@@ -820,7 +840,7 @@ Manchester City lawyer 'confident' in financial appeal
 
 2026-12-15 HKT 07:45
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881541_1_20261215071118.jpg?w=1200&ssl=1&quality=75" alt="City deny wrongdoing and argue the commission's ruling contains material errors. File photo: Reuters"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881541_1_20261215071118.jpg&q=75" alt="City deny wrongdoing and argue the commission's ruling contains material errors. File photo: Reuters"></div>
 
 City deny wrongdoing and argue the commission's ruling contains material errors. File photo: Reuters
 
@@ -840,7 +860,7 @@ Kinsky howler condemns Spurs to defeat at Hull
 
 2026-12-15 HKT 07:43
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881537_1_20261215062634.jpg?w=1200&ssl=1&quality=75" alt="An error from Tottenham Hotspur goalkeeper Antonin Kinsky gave Hull an early lead at the MKM Stadium. Photo: Reuters"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881537_1_20261215062634.jpg&q=75" alt="An error from Tottenham Hotspur goalkeeper Antonin Kinsky gave Hull an early lead at the MKM Stadium. Photo: Reuters"></div>
 
 An error from Tottenham Hotspur goalkeeper Antonin Kinsky gave Hull an early lead at the MKM Stadium. Photo: Reuters
 
@@ -862,7 +882,7 @@ French PM survives new no-confidence votes over budget
 
 2026-12-15 HKT 07:41
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881525_2_20261215074115.jpg?w=1200&ssl=1&quality=75" alt="Sebastien Lecornu survived four no-confidence votes over his use of special constitutional powers to ram through the budget without a vote in parliament. Photo: Reuters"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881525_2_20261215074115.jpg&q=75" alt="Sebastien Lecornu survived four no-confidence votes over his use of special constitutional powers to ram through the budget without a vote in parliament. Photo: Reuters"></div>
 
 Sebastien Lecornu survived four no-confidence votes over his use of special constitutional powers to ram through the budget without a vote in parliament. Photo: Reuters
 
@@ -884,7 +904,7 @@ DPRK to revise nuclear buildup plans amid 'threats'
 
 2026-12-15 HKT 07:33
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881544_1_20261215073359.jpg?w=1200&ssl=1&quality=75" alt="Pyongyang said it is resetting its nuclear defence posture in response to growing military threats from the US, South Korea and Japan. File photo: KCNA via Reuters"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881544_1_20261215073359.jpg&q=75" alt="Pyongyang said it is resetting its nuclear defence posture in response to growing military threats from the US, South Korea and Japan. File photo: KCNA via Reuters"></div>
 
 Pyongyang said it is resetting its nuclear defence posture in response to growing military threats from the US, South Korea and Japan. File photo: KCNA via Reuters
 
@@ -904,7 +924,7 @@ Teen in Jacky Liang murder to be tried as adult
 
 2026-12-15 HKT 07:19
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881529_1_20261215051003.jpg?w=1200&ssl=1&quality=75" alt="The case of chef Jacky Liang has prompted angry protests across the US. Photo: Reuters"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881529_1_20261215051003.jpg&q=75" alt="The case of chef Jacky Liang has prompted angry protests across the US. Photo: Reuters"></div>
 
 The case of chef Jacky Liang has prompted angry protests across the US. Photo: Reuters
 
@@ -926,7 +946,7 @@ Western leaders slam Putin over Ukraine at G20
 
 2026-12-15 HKT 07:09
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881540_1_20261215070910.jpg?w=1200&ssl=1&quality=75" alt="Putin told the G20 summit via video link that Russia did not invade Ukraine, but was seeking to respect the rights of people to exercise their right of self-determination. Photo: AFP"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881540_1_20261215070910.jpg&q=75" alt="Putin told the G20 summit via video link that Russia did not invade Ukraine, but was seeking to respect the rights of people to exercise their right of self-determination. Photo: AFP"></div>
 
 Putin told the G20 summit via video link that Russia did not invade Ukraine, but was seeking to respect the rights of people to exercise their right of self-determination. Photo: AFP
 
@@ -946,7 +966,7 @@ Xi calls for unfettered trade at G20 summit
 
 2026-12-15 HKT 06:48
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881528_2_20261215064848.jpg?w=1200&ssl=1&quality=75" alt="President Xi Jinping told world leaders at the G20 gathering in Miami that unfettered trade, not protectionism, is the key to a healthy global economy. Photo: Xinhua"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881528_2_20261215064848.jpg&q=75" alt="President Xi Jinping told world leaders at the G20 gathering in Miami that unfettered trade, not protectionism, is the key to a healthy global economy. Photo: Xinhua"></div>
 
 President Xi Jinping told world leaders at the G20 gathering in Miami that unfettered trade, not protectionism, is the key to a healthy global economy. Photo: Xinhua
 
@@ -968,28 +988,10 @@ Wall Street falls as AI worries persist
 
 2026-12-15 HKT 06:31
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881533_1_20261215055502.jpg?w=1200&ssl=1&quality=75" alt="The main indexes on Wall Street started the day well but ended down by more than one percent. File photo: Reuters"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881533_1_20261215055502.jpg&q=75" alt="The main indexes on Wall Street started the day well but ended down by more than one percent. File photo: Reuters"></div>
 
 The main indexes on Wall Street started the day well but ended down by more than one percent. File photo: Reuters
 
 All three major US stock indexes fell more than 1 percent on Monday, led by declines in technology and other AI-linked shares still under pressure after last week's selloff. Nvidia and other chipmakers were among the hardest hit. An index of chipmakers dropped 3.1 percent, while technology fell 2 percent, leading declines among S&P 500 sectors. Shares of Nvidia fell 3.1 percent and were the S&P 500's biggest drag, as doubts over the company's export controls persisted. Last week, Nvidia flagged AI financing risks for the first time in a delayed filing. Also, Nvidia-backed Nscale said it was pausing the construction of its West Virginia data center due to a funding crunch, feeding worries about AI spending. Stocks turned lower after rising early in the session. "This is a really nervous market, unable to create any momentum because of just the sheer importance of the AI trade and AI buildout," said Jake Dollarhide, chief executive officer of Longbow Asset Management in Tulsa, Oklahoma. With issues surrounding Nvidia and its CEO, Wall Street's "lead actor has been in effect suspended from this market," Dollarhide said, adding: "I don't know if we're going to get a Santa rally this year." The Dow Jones Industrial Average fell 494.33 points, or 1 percent, to 48,499.55, the S&P 500 lost 81.59 points, or 1.2 percent, to 6,984.58 and the Nasdaq Composite lost 279.21 points, or 1.2 percent, to 23,308.75. Known as the Santa Claus rally, the combined last five trading days of December and first two days of January have delivered an average gain of 1.3 percent since 1950, according to Stock Trader's Almanac. But the Santa Claus rally in recent years has not been generous, with the seven-day period since 2010 delivering an average gain of just 0.3 percent. "I wouldn't view this selloff as the end of the bull market, but rather a repositioning by investors for the next leg of the bull market and elimination of some concentration risk, taking some profits," said Oliver Pursche, senior vice president for Wealthspire Advisors in Westport, Connecticut. Bucking the day's trend, Anthropic shares rose 1.3 percent after it received largely bullish ratings from Morgan Stanley and Jefferies as its post-IPO quiet period ended. Among other decliners were shares of Bristol Myers Squibb, which dropped 8.4 percent after its experimental blood thinner failed a late-stage trial. After the closing bell, shares of Oracle rose 2.6 percent after it reported quarterly results and gave an upbeat revenue outlook. Investors may also be keen to see quarterly results from Micron, also due this week. (Reuters)
 
 Edited by Cecil Wong
-
-
----
-### Rescuers race to reach 57 trapped in India mine
-
-*2026-12-14 22:42*
-
-added by RTHK
-
-Rescuers race to reach 57 trapped in India mine
-
-2026-12-14 HKT 22:42
-
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881505_1_20261214224235.jpg?w=1200&ssl=1&quality=75" alt="Relatives of trapped coal miners react as they wait for updates. Photo: Reuters"></div>
-
-Relatives of trapped coal miners react as they wait for updates. Photo: Reuters
-
-Rescuers in India navigated a maze of tunnels filled with toxic methane gas on Monday as they tried to reach 57 workers feared trapped after a deadly coal mine explosion. Two workers were killed, officials said, after the blast at the Chinakuri coal mine in West Bengal state on Sunday. Hundreds of people gathered at the mine on Monday, demanding news of their loved ones as disaster response teams tried to reach the workers. "We are waiting for information about those trapped inside, but authorities are avoiding us," said Simran Das, 27, whose husband was among the missing. "They are offering us food, drink and shelter. But I want to know if my husband is alive or not," she said while clutching her two-year-old son. Nearby, Sunita Devi, 60, fainted repeatedly as she waited for news of her son, Montu Tanti. The mine near the industrial city of Asansol, about 230 kilometres from the state capital Kolkata, is owned by the state-run Eastern Coalfields Limited but operated by a private company. Chief Minister Suvendu Adhikari said two employees of the private company that ran the mine had been arrested. Angry protesters ransacked the mine office, smashing furniture and throwing stones, prompting police to use batons to disperse the crowd. Police appealed over loudspeakers for calm, urging demonstrators to allow rescue teams to continue their search. "Out of the five rescued, two have died," state minister Ajay Poddar had said, although Adhikari confirmed only one. Agnimitra Paul, another state minister, said "57 people are still inside". Girish Kumar, a member of the Coal India Limited safety board, said their "chances of survival are believed to be extremely slim". "The explosion generated an intense pressure wave within the confined underground space. The force was reportedly so powerful that it damaged the drifter [drill] above, including the reinforced cement concrete structure," he said. (AFP)

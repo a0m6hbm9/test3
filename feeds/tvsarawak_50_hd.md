@@ -1,8 +1,32 @@
+### SARA援金月底到期 刘镇东：130万人未动用
+
+*2026-12-16 07:37｜Jeeridyne*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-16T125710.650.png&q=75"></div>
+
+（吉隆坡16日讯）财政部副部长刘镇东指出，全国已有94%受惠者使用慈悯基本援助金（SARA），其余6%或约130万人仍未动用这笔援助金。
+
+他代表政府呼吁所有受惠者，务必在今年12月31日前使用这笔援助金。
+
+刘镇东今日在国会上议院回答上议员拉里阿萨的提问时，如是指出。
+
+有关提问涉及如何在全国216个由联邦农业销售局（FAMA）管理的农夫市集及传统市集落实SARA援助金支付机制，以惠及小贩和小商家。
+
+刘镇东早前指出，政府已同意从2027年起扩大SARA援助金使用范围，允许受惠者在上述216个市集购买湿货及新鲜食材，以满足家庭日常生活需求。
+
+他说，有关市集将采用无现金支付机制，受惠者可通过大马卡（MyKad）使用援助金进行消费。
+
+“在初步落实阶段，砂将有12个农夫市集或传统市集提供相关支付便利，让受惠者能使用SARA援助金购买湿货及新鲜食材。”
+
+他补充，政府将逐步增加参与计划的市集数量，让受惠者更便利地使用援助金，并将在近期与砂政府展开交流及协调，进一步扩大计划覆盖范围。
+
+
+---
 ### 疑因争执杀死父亲 男子获准延扣7天助查
 
 *2026-12-16 05:36｜Jeeridyne*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-8-2.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-8-2.jpg&q=75"></div>
 
 （乔治市16日讯）一名30岁男子涉嫌与父亲发生争执后将其杀死，今日被警方押往推事庭申请延扣，并获准延扣7天，以协助调查。
 
@@ -26,7 +50,7 @@
 
 *2026-12-16 05:20｜Siaw Yan*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-16T101333.243.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-16T101333.243.png&q=75"></div>
 
 （古晋16日讯）砂能源公司前集团首席执行员拿督沙比尼获委任为砂石油公司（PETROS）董事局主席，并于本月1日正式履新。
 
@@ -50,7 +74,7 @@
 
 *2026-12-16 05:14｜Jeeridyne*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/ace3ded4-6caf-4719-b1e4-6e18165f2fe6.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2Face3ded4-6caf-4719-b1e4-6e18165f2fe6.webp&q=75"></div>
 
 （哥打三马拉汉16日讯）砂大争取近30年的自设教学医院即将实现，预计有关设施将在2027年底或2028年初正式投入运作。
 
@@ -78,7 +102,7 @@
 
 *2026-12-16 04:50｜Jeeridyne*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2023/12/PIXX-20231222-ENVATO-SCAM.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2023%2F12%2FPIXX-20231222-ENVATO-SCAM.jpg&q=75"></div>
 
 （古晋16日讯）一名41岁男子坠入网上招标采购便携式储能电源的诈骗陷阱，先后进行6次银行转账，最终损失12万2000令吉。
 
@@ -95,28 +119,6 @@
 他说，这起诈骗案导致受害者蒙受12万2000令吉损失。
 
 警方目前援引刑事法典第420条文（欺诈）调查此案。
-
-
----
-### 网络攻击威胁加剧 加拿大强化全民应变
-
-*2026-12-16 04:30｜Jeeridyne*
-
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2024/03/cyber-security-e1711534512510.jpg?w=1200&ssl=1&quality=75"></div>
-
-（加拿大16日讯）随着网络安全威胁持续升高，加拿大政府近期也遭遇网络攻击，部分政府系统受到影响。为降低网络攻击及数码服务中断对日常生活造成的冲击，当局发布最新应急指南，呼吁民众提前做好防范与应对准备。
-
-根据指南，民众受促预先制定家庭应急计划，以便在通讯或互联网服务中断时，能妥善安排家人联络及应对措施。
-
-当局也建议民众准备少量小面额现金，并备妥足以维持至少3天的应急物资，以应付突发情况。
-
-加拿大紧急事务管理与社区韧性部长埃莉诺奥尔谢夫斯基表示，这项措施旨在确保民众能及时获取可靠资讯，并掌握实用网络安全知识与应对方法，进一步提升家庭及社区应变能力。
-
-同时，加拿大政府也推出国家网络安全行动计划，以强化国家网络防御能力，包括提升网络系统安全，以及加强能源、通讯、交通和金融等关键基础设施防护。
-
-这项行动是在加拿大政府近期遭遇疑似利用人工智能技术辅助发动的网络攻击后推出。有关事件影响部分政府系统，也进一步凸显人工智能技术发展所带来的网络安全风险。
-
-加拿大总理马克卡尼也发出警告，过去几个月，全球网络攻击整体规模可能已扩大至原来10倍，并呼吁国际社会加强合作，共同应对日益严峻的网络安全挑战。
 
 
 ---
@@ -158,7 +160,7 @@ Sementara itu, Zetty berharap permohonan maaf berkenaan disiarkan menerusi media
 
 *2026-12-15 11:12｜Jeeridyne*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-15-at-1.26.46-PM.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-15-at-1.26.46-PM.jpeg&q=75"></div>
 
 （古晋15日讯）在本届砂选举中以独立候选人身份赢得牛麻议席的安益查纳，日前表达有意与砂盟会面的意愿，砂盟主席拿督巴丁宜丹斯里阿邦佐哈里表示，他对此持开放态度，也愿意听取对方想法。
 
@@ -178,7 +180,7 @@ Sementara itu, Zetty berharap permohonan maaf berkenaan disiarkan menerusi media
 
 *2026-12-15 10:52｜Jeeridyne*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-15-at-5.40.35-PM.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-15-at-5.40.35-PM.jpeg&q=75"></div>
 
 （古晋15日讯）明代医药学家李时珍耗时27年编纂的《本草纲目》，不仅是中国传统本草学的重要典籍，也在2011年被列入联合国教科文组织《世界记忆名录》，成为具有国际影响力的医学文献。
 
@@ -206,7 +208,7 @@ Sementara itu, Zetty berharap permohonan maaf berkenaan disiarkan menerusi media
 
 *2026-12-15 15:13｜Shafik Ahmad*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/IMG_2975.JPG.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FIMG_2975.JPG.jpeg&q=75"></div>
 
 HO CHI MINH, 15 Dis: Kuching City FC berdepan cabaran getir apabila terpaksa turun tanpa khidmat lapan pemain menjelang aksi menentang Ho Chi Minh City FC dalam saingan Kumpulan A ASEAN Shopee Cup di Vietnam.
 
@@ -236,7 +238,7 @@ Justeru, Kuching City perlu memanfaatkan sepenuhnya kekuatan pemain sedia ada ba
 
 *2026-12-15 13:35｜更新：2026-12-15 13:43｜Vivie Emirza*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-15-at-21.33.08.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-15-at-21.33.08.jpeg&q=75"></div>
 
 KUALA LUMPUR, 15 Dis: Dua gabungan utama yang membentuk Kerajaan Perpaduan iaitu Pakatan Harapan (PH) dan Barisan Nasional (BN) mengadakan mesyuarat secara berasingan malam ini.
 
@@ -256,11 +258,33 @@ BERITA LANJUT MENYUSUL.-TVS
 
 
 ---
+### 网络攻击威胁加剧 加拿大强化全民应变
+
+*2026-12-16 04:30｜Jeeridyne*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2024%2F03%2Fcyber-security-e1711534512510.jpg&q=75"></div>
+
+（加拿大16日讯）随着网络安全威胁持续升高，加拿大政府近期也遭遇网络攻击，部分政府系统受到影响。为降低网络攻击及数码服务中断对日常生活造成的冲击，当局发布最新应急指南，呼吁民众提前做好防范与应对准备。
+
+根据指南，民众受促预先制定家庭应急计划，以便在通讯或互联网服务中断时，能妥善安排家人联络及应对措施。
+
+当局也建议民众准备少量小面额现金，并备妥足以维持至少3天的应急物资，以应付突发情况。
+
+加拿大紧急事务管理与社区韧性部长埃莉诺奥尔谢夫斯基表示，这项措施旨在确保民众能及时获取可靠资讯，并掌握实用网络安全知识与应对方法，进一步提升家庭及社区应变能力。
+
+同时，加拿大政府也推出国家网络安全行动计划，以强化国家网络防御能力，包括提升网络系统安全，以及加强能源、通讯、交通和金融等关键基础设施防护。
+
+这项行动是在加拿大政府近期遭遇疑似利用人工智能技术辅助发动的网络攻击后推出。有关事件影响部分政府系统，也进一步凸显人工智能技术发展所带来的网络安全风险。
+
+加拿大总理马克卡尼也发出警告，过去几个月，全球网络攻击整体规模可能已扩大至原来10倍，并呼吁国际社会加强合作，共同应对日益严峻的网络安全挑战。
+
+
+---
 ### 空军涉运毒案再揭内幕 警锁定沙巴2疑似主脑
 
 *2026-12-16 04:18｜Jeeridyne*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/IMG_4254.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FIMG_4254.jpg&q=75"></div>
 
 （雅加达16日讯）利用大马皇家空军资产走私毒品案再有新进展！大马皇家警察已锁定另两名身在沙巴的疑似幕后主脑，并发现涉案贩毒集团与印尼加里曼丹贩毒网络有所关联。
 
@@ -286,7 +310,7 @@ BERITA LANJUT MENYUSUL.-TVS
 
 *2026-12-15 11:06｜Jeeridyne*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-15-at-1.26.50-PM.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-15-at-1.26.50-PM.jpeg&q=75"></div>
 
 （古晋15日讯）刚落幕的第13届砂选举，砂盟赢得82个议席中的77席，较上届增加一席，继续以绝对多数掌握砂议会主导权。
 
@@ -308,7 +332,7 @@ BERITA LANJUT MENYUSUL.-TVS
 
 *2026-12-15 10:42｜Jeeridyne*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-15T142737.436.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-15T142737.436.png&q=75"></div>
 
 （古晋15日讯）砂放眼将人口增加至500万人，以充分发挥砂经济增长潜力，同时加强人才培育及提升家庭福祉。
 
@@ -340,7 +364,7 @@ BERITA LANJUT MENYUSUL.-TVS
 
 *2026-12-15 10:33｜Jeeridyne*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-15-at-1.26.47-PM.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-15-at-1.26.47-PM.jpeg&q=75"></div>
 
 （古晋15日讯）砂计划在未来五年推动经济发展模式转型，将市场重心进一步拓展至国际市场，减少对国内经济活动的依赖，积极迈向“外向型”经济发展。
 
@@ -366,7 +390,7 @@ BERITA LANJUT MENYUSUL.-TVS
 
 *2026-12-15 09:15｜Dawson*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/DSC_1752-scaled-e1797321284588.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FDSC_1752-scaled-e1797321284588.jpg&q=75"></div>
 
 （布城15日讯）卫生部放眼在2028年之前，全面落实在基层医疗诊所及牙科诊所的数码化，而医院则定于2030年全面数码化。
 
@@ -390,7 +414,7 @@ BERITA LANJUT MENYUSUL.-TVS
 
 *2026-12-15 09:12｜Dawson*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PUDIN.UDIN_.JPG-e1797317023450.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPUDIN.UDIN_.JPG-e1797317023450.jpeg&q=75"></div>
 
 （吉隆坡15日讯）武吉阿曼毒品罪案调查组团队，目前已抵达印尼，以敲定将涉嫌利用军事资产走私毒品集团主谋德维乌丁带回国程序。
 
@@ -418,7 +442,7 @@ BERITA LANJUT MENYUSUL.-TVS
 
 （古晋15日讯）砂拉越在2025年马来西亚家庭幸福指数中，以满分10分获得9.57分，成为全国排名第一邦区，在全国家庭幸福评估中位居榜首。
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-16-3.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-16-3.png&q=75"></div>
 
 （古晋15日讯）砂拉越在2025年全马家庭幸福指数中，以满分10分获得9.57分，成为全国排名第一邦区，在全国家庭幸福评估中位居榜首。
 
@@ -437,37 +461,3 @@ BERITA LANJUT MENYUSUL.-TVS
 有鉴于此，砂国家人口及家庭发展局家庭中心将进一步强化，成为一站式服务中心，提供多元化家庭发展及生殖健康服务。
 
 这所耗资1千870万令吉提升设施中心，也设有次生育专科诊所及诊断实验室，协助面对生育问题夫妇，同时提供辅导服务及家庭冲突干预措施。
-
-
----
-### 砂跨年庆典10分钟烟花耀夜空
-
-*2026-12-15 09:07｜Siaw Yan*
-
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-12-4.png?w=1200&ssl=1&quality=75"></div>
-
-（古晋15日讯）2027年砂跨年庆典将于本月31日在古晋河滨公园盛大举行，届时将在午夜12时呈献长达10分钟的烟花秀及无人机表演，陪伴民众迎接新年的到来。
-
-印尼人气歌手Andmesh Kamaleng也将登台献唱，成为今年跨年庆典的亮点之一，民众可免费观赏演出。
-
-砂旅游、创意产业及表演艺术部长拿督斯里阿都卡林表示，再度邀请Andmesh到砂演出，主要是考虑到他在本地拥有极高人气，以及早前举办的演唱会反应热烈。
-
-阿都卡林今日主持2027年砂跨年庆典记者会时，如是表示。
-
-除了Andmesh，本次以“Let’s Celebrate”（一起欢庆）为主题的跨年庆典，也将邀请国内知名歌手Hael Husaini、Adira及Noh Salleh登台演出。
-
-砂本地艺人也将有机会同台献艺，并由砂交响乐团（SONS）旗下Big Band伴奏。
-
-庆典也将安排砂艺术理事会艺术指导班及Junior SONS的年轻学员参与演出，作为培育砂创意产业新生代人才的一环。
-
-阿都卡林透露，活动将从当天下午3时持续至翌日凌晨1时30分，分为暖场表演、正式庆典及午夜后演出三个环节。
-
-正式庆典将于晚上10时拉开序幕，除了特别开幕表演，也将播放由砂公关单位（UKAS）制作的影片，并于午夜12时以烟花秀及无人机表演将庆典推向高潮。
-
-砂元首敦旺朱乃迪及砂总理拿督巴丁宜丹斯里阿邦佐哈里也预计出席庆典。
-
-阿都卡林指出，希望这项年度盛事能够吸引更多邻国游客，尤其是印尼游客到访砂，进一步带动本地旅游业发展。
-
-“我仍记得去年12月29日、30日及31日，西连打必禄及伦乐的边境关卡连续三天出现拥堵情况，因为大批印尼游客准备入境砂。”
-
-“我们希望通过这项活动，吸引更多游客，尤其是邻国游客到访古晋，探索砂的旅游景点，同时感受我们丰富的文化、热情好客的民风及多元创意。”

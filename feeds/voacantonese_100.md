@@ -4,13 +4,11 @@
 
 This image contains sensitive content which some people may find offensive or disturbing. Click to reveal
 
-G7外長聲明涉台措辭不再提 “一個中國” 中方批評干涉內政
-
 * 美國之音
 
 2025年3月15日
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F0ac2973a-4180-4a3f-bdb7-a87072a16380_w1023_r1_s.jpg&q=75" alt="Image 8: G7外長星期五發表聯合聲明，增加了有關台灣的措辭，並刪除了過去聲明中 “一個中國”政策的言論。(路透社：2025年3月14日)"></div><p align="center"><em>Image 8: G7外長星期五發表聯合聲明，增加了有關台灣的措辭，並刪除了過去聲明中 “一個中國”政策的言論。(路透社：2025年3月14日)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F0ac2973a-4180-4a3f-bdb7-a87072a16380_w250_r1_s.jpg&q=75" alt="Image 8: G7外長星期五發表聯合聲明，增加了有關台灣的措辭，並刪除了過去聲明中 “一個中國”政策的言論。(路透社：2025年3月14日)"></div><p align="center"><em>Image 8: G7外長星期五發表聯合聲明，增加了有關台灣的措辭，並刪除了過去聲明中 “一個中國”政策的言論。(路透社：2025年3月14日)</em></p>
 
 G7外長星期五發表聯合聲明，增加了有關台灣的措辭，並刪除了過去聲明中 “一個中國”政策的言論。(路透社：2025年3月14日)
 
@@ -150,13 +148,11 @@ G7外長星期五發表聯合聲明，增加了有關台灣的措辭，並刪除
 
 This image contains sensitive content which some people may find offensive or disturbing. Click to reveal
 
-為維護國家安全 特朗普政府考慮對40多國實施簽證禁限制措施
-
 * 美國之音
 
 2025年3月15日
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/597CAD29-E1CA-4855-B805-69E437D28B51_w1023_r1_s.jpg?w=800&ssl=1&quality=75" alt="Image 8: 美國國務院(資料圖片)"></div><p align="center"><em>Image 8: 美國國務院(資料圖片)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F597CAD29-E1CA-4855-B805-69E437D28B51_w250_r1_s.jpg&q=75" alt="Image 8: 美國國務院(資料圖片)"></div><p align="center"><em>Image 8: 美國國務院(資料圖片)</em></p>
 
 美國國務院(資料圖片)
 
@@ -344,13 +340,11 @@ AIT官網上已經移除了武安妮的個人簡歷頁面；至截稿前AIT未�
 
 This image contains sensitive content which some people may find offensive or disturbing. Click to reveal
 
-克里姆林宮：有理由對停火協議感到樂觀
-
 * 美國之音
 
 2025年3月15日
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/4db52748-a7a7-49aa-8f44-f2e30ba596b8_w1023_r1_s.jpg?w=800&ssl=1&quality=75" alt="Image 8: 烏克蘭國家緊急服務局在第聶伯羅彼得羅夫斯克州的新聞社發布的照片顯示，在克里維里赫一處俄羅斯導彈襲擊現場，救援人員治療一名受傷的居民。(2025年3月14日)"></div><p align="center"><em>Image 8: 烏克蘭國家緊急服務局在第聶伯羅彼得羅夫斯克州的新聞社發布的照片顯示，在克里維里赫一處俄羅斯導彈襲擊現場，救援人員治療一名受傷的居民。(2025年3月14日)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4db52748-a7a7-49aa-8f44-f2e30ba596b8_w250_r1_s.jpg&q=75" alt="Image 8: 烏克蘭國家緊急服務局在第聶伯羅彼得羅夫斯克州的新聞社發布的照片顯示，在克里維里赫一處俄羅斯導彈襲擊現場，救援人員治療一名受傷的居民。(2025年3月14日)"></div><p align="center"><em>Image 8: 烏克蘭國家緊急服務局在第聶伯羅彼得羅夫斯克州的新聞社發布的照片顯示，在克里維里赫一處俄羅斯導彈襲擊現場，救援人員治療一名受傷的居民。(2025年3月14日)</em></p>
 
 烏克蘭國家緊急服務局在第聶伯羅彼得羅夫斯克州的新聞社發布的照片顯示，在克里維里赫一處俄羅斯導彈襲擊現場，救援人員治療一名受傷的居民。(2025年3月14日)
 
@@ -1236,13 +1230,13 @@ This image contains sensitive content which some people may find offensive or di
 
 2025年3月12日
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/ae9285fd-eba3-4525-8026-55c6cbfaef94_w1023_r1_s.jpg?w=800&ssl=1&quality=75" alt="Image 8: 印尼首都雅加達丹戎不碌港貨櫃碼頭。"></div><p align="center"><em>Image 8: 印尼首都雅加達丹戎不碌港貨櫃碼頭。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fae9285fd-eba3-4525-8026-55c6cbfaef94_w1023_r1_s.jpg&q=75" alt="Image 8: 印尼首都雅加達丹戎不碌港貨櫃碼頭。"></div><p align="center"><em>Image 8: 印尼首都雅加達丹戎不碌港貨櫃碼頭。</em></p>
 
 印尼首都雅加達丹戎不碌港貨櫃碼頭。
 
 印尼財政部星期三(3月12日)發佈，印尼將自3月25日起對從中國、泰國和台灣進口的聚醯胺薄膜(Nylon Film，另譯尼龍薄膜)徵收反傾銷進口稅。
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/ae9285fd-eba3-4525-8026-55c6cbfaef94_w250_r1.jpg?w=800&ssl=1&quality=75" alt="Image 9: 印尼將對中、泰、台的聚醯胺薄膜徵收反傾銷進口稅"></div><p align="center"><em>Image 9: 印尼將對中、泰、台的聚醯胺薄膜徵收反傾銷進口稅</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fae9285fd-eba3-4525-8026-55c6cbfaef94_w250_r1.jpg&q=75" alt="Image 9: 印尼將對中、泰、台的聚醯胺薄膜徵收反傾銷進口稅"></div><p align="center"><em>Image 9: 印尼將對中、泰、台的聚醯胺薄膜徵收反傾銷進口稅</em></p>
 
 by 美國之音
 
@@ -1502,9 +1496,9 @@ This image contains sensitive content which some people may find offensive or di
 
 2025年3月14日
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/BA98694B-BDC5-4596-B5E2-E43A95E5038C_w1023_r1_s.jpg?w=800&ssl=1&quality=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2FBA98694B-BDC5-4596-B5E2-E43A95E5038C_w1023_r1_s.jpg&q=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/BA98694B-BDC5-4596-B5E2-E43A95E5038C_w250_r1.jpg?w=800&ssl=1&quality=75" alt="Image 9: 美駐日大使提名人：將確保日本繼續加大對印太防務與美軍的支持"></div><p align="center"><em>Image 9: 美駐日大使提名人：將確保日本繼續加大對印太防務與美軍的支持</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2FBA98694B-BDC5-4596-B5E2-E43A95E5038C_w250_r1.jpg&q=75" alt="Image 9: 美駐日大使提名人：將確保日本繼續加大對印太防務與美軍的支持"></div><p align="center"><em>Image 9: 美駐日大使提名人：將確保日本繼續加大對印太防務與美軍的支持</em></p>
 
 by 美國之音
 
@@ -1634,9 +1628,9 @@ This image contains sensitive content which some people may find offensive or di
 
 2025年3月14日
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/6914beaa-7531-4d80-af24-818445725097_cx0_cy5_cw84_w1023_r1_s.png?w=800&ssl=1&quality=1" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F6914beaa-7531-4d80-af24-818445725097_cx0_cy5_cw84_w1023_r1_s.png&q=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/6914beaa-7531-4d80-af24-818445725097_w250_r1.png?w=800&ssl=1&quality=75" alt="Image 9: 特朗普實施“極限施壓”後中國與俄羅斯、伊朗進行三方會談"></div><p align="center"><em>Image 9: 特朗普實施“極限施壓”後中國與俄羅斯、伊朗進行三方會談</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F6914beaa-7531-4d80-af24-818445725097_w250_r1.png&q=75" alt="Image 9: 特朗普實施“極限施壓”後中國與俄羅斯、伊朗進行三方會談"></div><p align="center"><em>Image 9: 特朗普實施“極限施壓”後中國與俄羅斯、伊朗進行三方會談</em></p>
 
 by 美國之音
 
@@ -1710,7 +1704,7 @@ by 美國之音
 
 巴拿馬運河自1914年通航，作為連接大西洋與太平洋的重要水道，長期以來在全球經濟和軍事領域中佔據舉足輕重的地位。
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/3057ca31-7f18-47d2-bd51-aca9083e395d_w250_r0_s.jpg?w=800&ssl=1&quality=75" alt="Image 1: 從紐約到舊金山(三藩市)的航線在巴拿馬運河建造後大大縮短"></div><p align="center"><em>Image 1: 從紐約到舊金山(三藩市)的航線在巴拿馬運河建造後大大縮短</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F3057ca31-7f18-47d2-bd51-aca9083e395d_w250_r0_s.jpg&q=75" alt="Image 1: 從紐約到舊金山(三藩市)的航線在巴拿馬運河建造後大大縮短"></div><p align="center"><em>Image 1: 從紐約到舊金山(三藩市)的航線在巴拿馬運河建造後大大縮短</em></p>
 
 從紐約到舊金山(三藩市)的航線在巴拿馬運河建造後大大縮短
 
@@ -2034,11 +2028,13 @@ by 美國之音
 ---
 ### 賴清德定義中國為"境外敵對勢力"台灣恢復軍審制度嚴懲共諜
 
-*2025-03-13 17:11｜楊安*
+*2025-03-13 17:11*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260516114536im_%2Fhttps%3A%2Fgdb.voanews.com%2F1580a28b-4349-44d5-3423-08dd5c897904_w250_r1_s.jpg&q=75" alt="台灣總統賴清德2025年3月13日在台北就中國對台灣的滲透發表演說。 （照片來源：台灣總統府/法新社）"></div><p align="center"><em>台灣總統賴清德2025年3月13日在台北就中國對台灣的滲透發表演說。 （照片來源：台灣總統府/法新社）</em></p>
+台北 —
 
 面對中共對台灣軍隊日益加劇的滲透威脅，台灣總統賴清德3月13日召開國安高層會議，正式宣布恢復軍事審判制度，專責處理現役軍人涉叛亂、洩密、利敵等重大案件。同時，他也首次在官方場合明確將中國定義為“境外敵對勢力”，強調中共正透過各種手段削弱台灣國防安全，甚至在台發展武裝組織，引發廣泛關注。分析家指出，此舉不僅是對近年共諜案激增的回應，也顯示台灣政府正採取更強硬的國安策略，以反制中共的"認知戰"與"法律戰"。
+
+賴清德：共諜案三年增三倍
 
 賴清德在會議中引述台灣國安局最新報告，指出台灣軍方中共滲透的情況已達前所未有的嚴重程度。他表示，2024年因共諜案起訴人數共64人，是2021年的三倍之多；其中統促黨、復康聯盟黨、台灣軍政府等為中國發展叛國組織，佈建武裝力量的案例，在民主自由社會令人匪夷所思，但卻真真實實存在當前台灣社會。
 
@@ -2052,6 +2048,8 @@ by 美國之音
 
 台灣陸軍步兵訓練指揮部作戰研究發展室時任上校主任研究官向德恩，遭到退役同袍邵維強吸收，簽下向北京投降承諾書，此後亦以「老張」的化名刺探國軍的軍情。
 
+台灣復設軍事審判強化懲治
+
 為因應中國對台灣軍隊的滲透及間諜活動之威脅，賴清德表示，將全面檢討修正《軍事審判法》，恢復軍事審判制度，讓軍法官回到第一線，與檢調司法機關共同協力，處理現役軍人涉犯叛亂、利敵、洩密、廢弛職務、抗命等軍事犯罪之刑事案件。未來現役軍人觸犯《陸海空軍刑法》之軍事犯罪案例，將交由軍事法院審判。
 
 另外，針對現役及退役軍人發表"效忠敵人"等各種嚴重打擊士氣的爭議言行，將修法增訂處罰，以有效維護軍隊的紀律。
@@ -2059,6 +2057,8 @@ by 美國之音
 2013年，一名即將退伍的陸軍下士洪仲丘在部隊中遭受凌虐致死，引發台灣公民社會對軍審制度的不滿，在經過立法院快速修法之後，軍人在非戰爭時期的犯罪案，不再由軍法機關處理，而是交由一般司法機關審理和起訴；惟戰爭時現役軍人犯法仍受軍事審判。
 
 然而軍審制度退場不久後，台灣軍方發現“名存實亡”的軍法難以管教部隊，尤其軍人涉犯國安的案件被輕判更打擊軍心，因此不少專家學者也支持恢復軍審制度。
+
+共諜輕判軍法官重新上陣
 
 台灣國防大學政戰學院前院長餘宗基接受美國之音採訪時表示，軍法官由軍事學院養成訓練，又長期身在軍中，對於機密案件的敏感度遠勝過民間法官。過去一些民間法官在審理共諜案時竟然只判處“貪污”罪，現在恢復軍事審判制度，讓軍法官回到第一線，主要就是杜絕輕判共諜的案例。
 
@@ -2074,6 +2074,8 @@ by 美國之音
 
 盧德允向美國之音表示：“前面已經搞了一堆間諜了，你到後面才要想辦法處理，這叫治標沒有治本嘛！”
 
+中國全方面滲透
+
 賴清德另外提到，中國企圖讓台灣人民混淆自己的國家認同；將兩岸交流視為對台統戰的管道，在台灣內部區隔敵我，削弱敵我意識；要求、脅迫台商擴大在中國的投資，利誘台灣青年赴中國發展，且不擇手段覬覦台灣人才、竊取關鍵技術，影響台灣的經濟安全。諸多手段已是台灣“逆滲透法”所定義的“境外敵對勢力”。
 
 由於賴清德明確將中國定義為“境外敵對勢力”，而軍事審判制度當初設下“戰時”回歸的前提，台灣社會因此瀰漫是否將開戰的不安感。
@@ -2084,13 +2086,13 @@ by 美國之音
 
 沈世偉強調，未來現役軍人平時觸犯如違反效忠國家職責等罪，將受軍事審判；軍人所犯的若是一般犯罪案件，規劃仍由司法機關辦理。
 
+在野黨批賴清德“準戒嚴”
+
 馬英九基金會執行長蕭旭岑則說，當賴清德稱“中國”為“境外敵對勢力”，兩岸恐將陷入萬劫不復的境地。這代表賴清德在法制上全面將大陸當成敵國，意圖模仿俄烏戰爭模式，藉由引戰、衝突取得通往台獨的路徑。
 
 蕭旭岑表示，當年“洪仲丘事件”後，馬英九前總統推動軍事審判回歸普通司法體系的改革，如今賴清德走回頭路，更讓人質疑政府是否一步步推動恢復叛亂時期的軍法統治。至於行政部門可能的濫權，未來一步一步走向戒嚴或準戒嚴的方向，國人應該感到戒慎恐懼。
 
 民眾黨則批評賴清德一聲令下要恢復軍事審判制度，面對重大的政策變革，缺乏社會討論。政府有責任也有義務，用更清楚的輪廓回應台灣社會對國家安全的期望。
-
-標籤：台灣、編輯推薦、中國、中共、共諜、台灣總統賴清德
 
 
 ---
@@ -2596,7 +2598,7 @@ This image contains sensitive content which some people may find offensive or di
 
 2025年2月26日
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/93a93d71-b948-4a64-b53f-cbde5750bf45_cx0_cy9_cw0_w1023_r1_s.jpg?w=800&ssl=1&quality=75" alt="Image 8: 總部設在台灣新竹的台積電總部。 （2024年11月21日）"></div><p align="center"><em>Image 8: 總部設在台灣新竹的台積電總部。 （2024年11月21日）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F93a93d71-b948-4a64-b53f-cbde5750bf45_cx0_cy9_cw0_w1023_r1_s.jpg&q=75" alt="Image 8: 總部設在台灣新竹的台積電總部。 （2024年11月21日）"></div><p align="center"><em>Image 8: 總部設在台灣新竹的台積電總部。 （2024年11月21日）</em></p>
 
 總部設在台灣新竹的台積電總部。 （2024年11月21日）
 
@@ -2816,24 +2818,6 @@ This image contains sensitive content which some people may find offensive or di
 
 
 ---
-### 賴清德會見美前副國安顧問博明：盼加強與美國關係打造“非紅供應鏈”
-
-*2025-02-19 10:33｜鍾辰芳*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20250417205631im_%2Fhttps%3A%2Fgdb.voanews.com%2Fdc0a06d2-65bf-43c7-87c8-08dd4a843460_cx0_cy8_cw0_w250_r1_s.jpg&q=75" alt="台灣總統賴清德(左三）在台北的總統府會見前美國副國家安全顧問博明(左二）及退役海軍少將馬克·蒙哥馬利(左一）。 （2025年2月17日，台灣總統府提供)"></div><p align="center"><em>台灣總統賴清德(左三）在台北的總統府會見前美國副國家安全顧問博明(左二）及退役海軍少將馬克·蒙哥馬利(左一）。 （2025年2月17日，台灣總統府提供)</em></p>
-
-美國台灣總統賴清德星期一(2月17日)在台北會見前美國國安顧問博明(Matt Pottinger)時表示，台灣將持續強化自我防衛能力，期盼與美國加強安全、經貿與能源等領域的伙伴關係，共同打造“非紅供應鏈”以確保全球民主保持科技領先優勢。 曾在美國總統特朗普(Donald Trump)第一個任期內任擔任副國家安全顧問的博明是史丹佛大學胡佛研究所訪問學者，也是華盛頓跨黨派智庫保衛民主基金會(FDD)中國項目主席。他和該智庫網絡與技術創新中心主任、退役海軍少將馬克·蒙哥馬利(RADM ret. Mark Montgomery)一同訪台，星期一在總統府先後與賴清德及副總統蕭美琴會面。 賴清德提到，去年6月博明也曾和前國安會官員簡以榮(Ivan Kanapathy)訪問台灣，參加兩人及其他學者合著的新書《沸騰的護城河》(The Boiling Moat: Urgent Steps to Defendend Taiwan)新書發表會，當時他曾在總統府與兩人會面，就美台關係進入白宮的書已很高興；在台灣發行，他相信這本提供美國專家對美中台關係精闢看法、並對台灣國防安全提出建言的的書將使台灣讀者獲益良多。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20250417205631im_%2Fhttps%3A%2Fgdb.voanews.com%2F01000000-0aff-0242-ce46-08dc8bc7f23d_w250_r1_s.jpg&q=75" alt="前美國副國家安全顧問博明(Matthew Pottinger 中)、簡以榮(左)以及壯闊台灣聯盟理事長吳怡農(右)在台北出席新書發表會，呼籲建構強大威懾能力以嚇阻習近平可能的侵台戰爭。 (美國之音特約記者李昕儒攝影)"></div><p align="center"><em>前美國副國家安全顧問博明(Matthew Pottinger 中)、簡以榮(左)以及壯闊台灣聯盟理事長吳怡農(右)在台北出席新書發表會，呼籲建構強大威懾能力以嚇阻習近平可能的侵台戰爭。 (美國之音特約記者李昕儒攝影)</em></p>
-
-《沸騰的護城河》一書呼籲自由民主國家必須立刻行動，以嚇阻中國武力犯台，此書共同作者之一簡以榮也曾在特朗普總統第一任內在白宮國安會負責中國、台灣及蒙古事務，不久前才被特朗普任命為國安會亞洲事務資深主任。 “面對威權主義國家之間彼此強化合作，為地緣政治、區域安全都帶風險和挑戰，我們都有共同信念，就是靠實力來達到和平。也惟有強化國防力量、打造堅固的'金城湯池'，才能夠發揮嚇阻的力量，維持台海及世界的和平穩定，”賴清德說。 他說，未來台灣會持續提升自我防衛的力量，也期盼跟美國在安全、經貿、能源等領域進一步強化夥伴關係，並且加強在關鍵及創新科技的合作，一起打造安全與堅韌的“非紅供應鏈”，確保台灣、美國與全球民主夥伴持續保有科技優勢。 根據台灣總統府的中文新聞稿，博明在發言時除了祝賀賴清德當選總統一周年以來台灣經濟的“亮眼表現”外，還提到賴清德近日宣示要讓台灣國防預算達到GDP 3%以上，他認為這個目標“與美國國防預算的比例相當接近，對於台美兩國增加阻力阻力是量很好的開端。” 以實力求和平為美台正確方向 博明還說，賴清德在演講中提到“靠實力達到和平”，這是當前獨裁、侵略性政府逐漸崛起之際美國和台灣的正確方向，他以美國第一任總統喬治·華盛頓(George Washington)在首次就職演說中說過，維持和平最好的方式就是隨時準備應戰表示，這正是“靠實力達到和平”的含義。 台灣副總統蕭美琴也在會見博明和蒙哥馬利少將時表示，台灣正面臨非常複雜的安全挑戰，近期台灣的海底電纜遭到破壞和乾擾，就是“灰色地帶侵擾的具體例證”，為了確保電信通訊及其他攸關社會穩定和繁榮基礎設施的韌性，台灣需要共同參與強化各種挑戰的社會防衛韌性。 保衛民主基金會執行長馬克‧杜博韋茲(Mark Dubowitz)在社群媒體平台X發帖，感謝賴清德與他的兩位同仁見面，並表示該智庫堅定捍衛民主台灣。 “中國共產黨在威脅美國與我們的民主盟友台灣。保衛民主基金會堅定捍衛那些處境困難的民主體制，”他說。 美國支持烏克蘭可對北京發訊號 保衛民主基金會上星期五發表的一篇政策分析指出，美國國防部長皮特·海格塞斯(Pete Hegseth)在歐洲告訴盟友，美國不能再“只注重歐洲的安全”是因為自印太地區發出的威脅，他也要求北大西洋公約組織(NATO)成員將防衛開支提高到至少GDP的5%。 分析指出，美國對北約的承諾是對抗咄咄逼人行動和保護美國利益的有力遏阻，“美國對烏克蘭的支持對正在思考對台灣採取咄咄逼人行動的北京發出重要的遏阻訊號”，如果無法繼續對烏克蘭提供相對小且可持續的投資，將提高美國在一個可避免的未來衝突中必須付出的更大代價。
-
-2023年是習近平提出的“一帶一路”倡議10週年。中國已投入萬億美元，在世界各地建設基礎設施項目。 自倡議首次提出以來，習近平進一步擴大“一帶一路”項目的範圍，以覆蓋醫療、教育和技術等領域。
-
-標籤：中國、國際、美國、台灣、美中台關係、編輯推薦
-
-
----
 ### 消息人士：台灣考慮從美國購買數十億美元的武器
 
 *2025-02-18 12:40*
@@ -2924,7 +2908,7 @@ _(本文依據了路透社的報導。)_
 
 *2025-02-26*
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-0a00-0242-9ad8-08dbf7383e2c_w144_r5.png?w=800&ssl=1&quality=75" alt="Image 7: 海外港人"></div><p align="center"><em>Image 7: 海外港人</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-9ad8-08dbf7383e2c_w144_r5.png&q=75" alt="Image 7: 海外港人"></div><p align="center"><em>Image 7: 海外港人</em></p>
 
 2025年2月26日
 
@@ -2934,15 +2918,15 @@ _(本文依據了路透社的報導。)_
 
 * 2025年2月26日 海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第一集) * 2025年1月5日 海外港人： 英國港人老師使用粵語幫助新來學子打破隔膜 (第二集) * 2025年1月5日 海外港人： 英國港人老師使用粵語幫助新來學子打破隔膜 (第一集) * 2025年1月5日 海外港人：回港藝術家創作荒誕P圖 學習委內瑞拉人幽默感 (第二集) * 2025年1月5日 海外港人：回港藝術家創作荒誕P圖 學習委內瑞拉人幽默感 (第一集) * 2024年11月28日 海外港人：移英港人推動粵語文化創新 (第二集)
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/bcd6e209-b9b7-413b-b515-fadb11973273_w256_r1.jpg?w=800&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fbcd6e209-b9b7-413b-b515-fadb11973273_w256_r1.jpg&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-0aff-0242-a75c-08db603cd307_w256_r1.png?w=800&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0aff-0242-a75c-08db603cd307_w256_r1.png&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-0a00-0242-c0d0-08db6b5222b4_w256_r1.png?w=800&ssl=1&quality=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-c0d0-08db6b5222b4_w256_r1.png&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-0a00-0242-50b3-08db644707b0_w256_r1.png?w=800&ssl=1&quality=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-50b3-08db644707b0_w256_r1.png&q=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-c0a8-0242-020c-08db64463592_w256_r1.png?w=800&ssl=1&quality=75" alt="Image 18"></div><p align="center"><em>Image 18</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-c0a8-0242-020c-08db64463592_w256_r1.png&q=75" alt="Image 18"></div><p align="center"><em>Image 18</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-c0a8-0242-eba5-08dbbfb69313_w256_r1.png&q=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
 
@@ -3008,7 +2992,7 @@ _(本文依據了路透社的報導。)_
 
 *2025-01-05*
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-0a00-0242-9ad8-08dbf7383e2c_w144_r5.png?w=800&ssl=1&quality=75" alt="Image 7: 海外港人"></div><p align="center"><em>Image 7: 海外港人</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-9ad8-08dbf7383e2c_w144_r5.png&q=75" alt="Image 7: 海外港人"></div><p align="center"><em>Image 7: 海外港人</em></p>
 
 2025年1月5日
 
@@ -3018,13 +3002,13 @@ _(本文依據了路透社的報導。)_
 
 * 2025年2月26日 海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第二集) * 2025年2月26日 海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第一集) * 2025年1月5日 海外港人： 英國港人老師使用粵語幫助新來學子打破隔膜 (第二集) * 2025年1月5日 海外港人：回港藝術家創作荒誕P圖 學習委內瑞拉人幽默感 (第二集) * 2025年1月5日 海外港人：回港藝術家創作荒誕P圖 學習委內瑞拉人幽默感 (第一集) * 2024年11月28日 海外港人：移英港人推動粵語文化創新 (第二集)
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-0aff-0242-53ad-08db5ab31f4d_w256_r1.png?w=800&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0aff-0242-53ad-08db5ab31f4d_w256_r1.png&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/bcd6e209-b9b7-413b-b515-fadb11973273_w256_r1.jpg?w=800&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fbcd6e209-b9b7-413b-b515-fadb11973273_w256_r1.jpg&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-0aff-0242-a75c-08db603cd307_w256_r1.png?w=800&ssl=1&quality=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0aff-0242-a75c-08db603cd307_w256_r1.png&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-0a00-0242-50b3-08db644707b0_w256_r1.png?w=800&ssl=1&quality=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-50b3-08db644707b0_w256_r1.png&q=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-c0a8-0242-020c-08db64463592_w256_r1.png&q=75" alt="Image 18"></div><p align="center"><em>Image 18</em></p>
 
@@ -3036,7 +3020,7 @@ _(本文依據了路透社的報導。)_
 
 *2025-01-05*
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-0a00-0242-9ad8-08dbf7383e2c_w144_r5.png?w=800&ssl=1&quality=75" alt="Image 7: 海外港人"></div><p align="center"><em>Image 7: 海外港人</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-9ad8-08dbf7383e2c_w144_r5.png&q=75" alt="Image 7: 海外港人"></div><p align="center"><em>Image 7: 海外港人</em></p>
 
 2025年1月5日
 
@@ -3046,15 +3030,15 @@ _(本文依據了路透社的報導。)_
 
 * 2025年2月26日 海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第二集) * 2025年2月26日 海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第一集) * 2025年1月5日 海外港人： 英國港人老師使用粵語幫助新來學子打破隔膜 (第二集) * 2025年1月5日 海外港人： 英國港人老師使用粵語幫助新來學子打破隔膜 (第一集) * 2025年1月5日 海外港人：回港藝術家創作荒誕P圖 學習委內瑞拉人幽默感 (第一集) * 2024年11月28日 海外港人：移英港人推動粵語文化創新 (第二集)
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-0aff-0242-53ad-08db5ab31f4d_w256_r1.png?w=800&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0aff-0242-53ad-08db5ab31f4d_w256_r1.png&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/bcd6e209-b9b7-413b-b515-fadb11973273_w256_r1.jpg?w=800&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fbcd6e209-b9b7-413b-b515-fadb11973273_w256_r1.jpg&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-0aff-0242-a75c-08db603cd307_w256_r1.png?w=800&ssl=1&quality=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0aff-0242-a75c-08db603cd307_w256_r1.png&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-0a00-0242-c0d0-08db6b5222b4_w256_r1.png?w=800&ssl=1&quality=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-c0d0-08db6b5222b4_w256_r1.png&q=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-c0a8-0242-020c-08db64463592_w256_r1.png?w=800&ssl=1&quality=75" alt="Image 18"></div><p align="center"><em>Image 18</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-c0a8-0242-020c-08db64463592_w256_r1.png&q=75" alt="Image 18"></div><p align="center"><em>Image 18</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-c0a8-0242-eba5-08dbbfb69313_w256_r1.png&q=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
 
@@ -3064,7 +3048,7 @@ _(本文依據了路透社的報導。)_
 
 *2025-01-05*
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-0a00-0242-9ad8-08dbf7383e2c_w144_r5.png?w=800&ssl=1&quality=75" alt="Image 7: 海外港人"></div><p align="center"><em>Image 7: 海外港人</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-9ad8-08dbf7383e2c_w144_r5.png&q=75" alt="Image 7: 海外港人"></div><p align="center"><em>Image 7: 海外港人</em></p>
 
 2025年1月5日
 
@@ -3074,45 +3058,17 @@ _(本文依據了路透社的報導。)_
 
 * 2025年2月26日 海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第二集) * 2025年2月26日 海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第一集) * 2025年1月5日 海外港人： 英國港人老師使用粵語幫助新來學子打破隔膜 (第二集) * 2025年1月5日 海外港人： 英國港人老師使用粵語幫助新來學子打破隔膜 (第一集) * 2025年1月5日 海外港人：回港藝術家創作荒誕P圖 學習委內瑞拉人幽默感 (第二集) * 2024年11月28日 海外港人：移英港人推動粵語文化創新 (第二集)
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-0aff-0242-53ad-08db5ab31f4d_w256_r1.png?w=800&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0aff-0242-53ad-08db5ab31f4d_w256_r1.png&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/bcd6e209-b9b7-413b-b515-fadb11973273_w256_r1.jpg?w=800&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fbcd6e209-b9b7-413b-b515-fadb11973273_w256_r1.jpg&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-0aff-0242-a75c-08db603cd307_w256_r1.png?w=800&ssl=1&quality=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0aff-0242-a75c-08db603cd307_w256_r1.png&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-0a00-0242-c0d0-08db6b5222b4_w256_r1.png?w=800&ssl=1&quality=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-c0d0-08db6b5222b4_w256_r1.png&q=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-0a00-0242-50b3-08db644707b0_w256_r1.png?w=800&ssl=1&quality=75" alt="Image 18"></div><p align="center"><em>Image 18</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-50b3-08db644707b0_w256_r1.png&q=75" alt="Image 18"></div><p align="center"><em>Image 18</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-c0a8-0242-eba5-08dbbfb69313_w256_r1.png&q=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
-
-
----
-### 海外港人：流亡美國香港少年開始就讀大學 沒帶仇怨誓要活好每一天 (第二集)
-
-*2024-09-27 01:29*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20251217034951%2Fhttps%3A%2Fgdb.voanews.com%2F01000000-0a00-0242-9ad8-08dbf7383e2c_w50_r5.png&q=75" alt="海外港人"></div><p align="center"><em>海外港人</em></p>
-
-海外港人：流亡美國香港少年開始就讀大學 沒帶仇怨誓要活好每一天 (第二集)
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20251217034951im_%2Fhttps%3A%2Fgdb.voanews.com%2F071c5255-6736-4e91-8498-19669f818fb4_w250_r1.jpg&q=75" alt="易碎君在香港英皇書院時。（圖片來源：被訪者提供）"></div><p align="center"><em>易碎君在香港英皇書院時。（圖片來源：被訪者提供）</em></p>
-
-易碎君近日接受美國之音中文部的視頻訪問時，回顧了當時這種僥倖心態未免有點過於樂觀，同時也詳細談及了他被國安警察調查半年後來到美國，在美國公立高中學習，再到兩年後今天正式就讀大學，展開人生新一頁過程中的種種辛酸。
-
-海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第二集)
-
-海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第一集)
-
-海外港人： 英國港人老師使用粵語幫助新來學子打破隔膜 (第二集)
-
-海外港人： 英國港人老師使用粵語幫助新來學子打破隔膜 (第一集)
-
-海外港人：回港藝術家創作荒誕P圖 學習委內瑞拉人幽默感 (第二集)
-
-海外港人：回港藝術家創作荒誕P圖 學習委內瑞拉人幽默感 (第一集)
-
-標籤：海外港人
 
 
 ---

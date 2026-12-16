@@ -1,10 +1,26 @@
+### 新税收政策为民营经济实现突破创造动力
+
+*2026-12-16 09:30｜更新：2026-12-16 09:41｜Vietnam+ (VietnamPlus)*
+
+专家们指出，越南近期修改、补充的税收优惠政策正朝着同步、务实的方向推进，为民营经济实现突破、推动完成既定经济增长目标创造动力。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxkzlutkjcs5lc-INuXOaPM8l-ARqcKlcCEWcgjWYXAmh3j2-Dv-DyWEzXTw1EwSIJdlSTR4o7gPC-GeybqvnSvBPFRYFyC7X08JWAL6lw00raQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_potal-lien-chieu-mo-cua-ngo-logistics-moi-cho-da-nang-8965355.jpg.avif&q=75" alt="莲沼港一期工程全景：港区内部集疏运道路系统逐步成型，为港口与后方交通网络衔接奠定基础。图：越通社"></div><p align="center"><em>莲沼港一期工程全景：港区内部集疏运道路系统逐步成型，为港口与后方交通网络衔接奠定基础。图：越通社</em></p>
+
+岘港拓展发展空间、联通全球：整合资源提升国际竞争力
+
+《岘港市至2050年总体规划（展望2075年）》为城市未来发展描绘了新的蓝图，不仅拓展了城市发展空间，也明确了新的经济增长方向，目标是将岘港建设成为区域性经济、金融、科技、物流和旅游中心。凭借优越的地理位置、丰富的文化遗产和多样的自然资源，岘港正迎来新的发展机遇。如何有效筹集和配置资源，在推动经济增长的同时改善民生，是城市迈向国际化必须解决的重要课题。
+
+標籤：税收政策、民营经济、私营部门、第68号决议、Kinh tế tư nhân、NQ 68
+
+
+---
 ### 富国岛喜迎APEC 2027：领略“玉岛”的醉美夕阳
 
 *2026-12-16 08:00｜Vietnam+ (VietnamPlus)*
 
 当夕阳余晖将吻桥畔的天际线染成一片绯红，素有“玉岛”美誉的富国岛不仅展现出世界知名度假天堂的迷人魅力，更彰显其作为国际交流与融合重要平台的独特地位。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/MLEOCBr0H1YaveOAgSgFD2Ws3yKCuqxARsp9PhPMoeSFwzcRdfRneYq4azs67TjVQnaehN9CZr5BgkPTyGZZwQ/vnanet_01-isom-apec.jpg.avif?w=800&ssl=1&quality=75" alt="2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FMLEOCBr0H1YaveOAgSgFD2Ws3yKCuqxARsp9PhPMoeSFwzcRdfRneYq4azs67TjVQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_01-isom-apec.jpg.avif&q=75" alt="2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕"></div>
 
 2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕
 
@@ -18,7 +34,7 @@
 
 2026年前11个月越南吸引外资注册总额达 581.1 亿美元，其中实际到位资金预计达268亿美元，同比增长13.6%。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/3gKAfAVw-DtKLT3vQZxV-cHtbPmcuLmZaSzd8Eur1XjlGTLs4XmXrk5rZShaUEyuTm4PQUknumJGTy224W4iKyX9UiQNnoPaT6DNl2bXk-tutivicRVDk3mVIirxi-5PaNM6gI7GOlfbpmcszzPFQw/90a0-nbae18dt-top-10-91ibbc4e1bfn-lbd-tb0bbe1a5t-thbae19bi-dbbc3c3c4e19bi.png.avif?w=800&ssl=1&quality=75" alt="岘港入选全球十大圣诞与新年理想旅游目的地"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F3gKAfAVw-DtKLT3vQZxV-cHtbPmcuLmZaSzd8Eur1XjlGTLs4XmXrk5rZShaUEyuTm4PQUknumJGTy224W4iKyX9UiQNnoPaT6DNl2bXk-tutivicRVDk3mVIirxi-5PaNM6gI7GOlfbpmcszzPFQw%2F90a0-nbae18dt-top-10-91ibbc4e1bfn-lbd-tb0bbe1a5t-thbae19bi-dbbc3c3c4e19bi.png.avif&q=75" alt="岘港入选全球十大圣诞与新年理想旅游目的地"></div>
 
 岘港入选全球十大圣诞与新年理想旅游目的地
 
@@ -28,11 +44,27 @@
 
 
 ---
-### 越共中央总书记、国家主席苏林圆满结束赴美出席G20峰会及开展双边活动行程
+### 美国—东盟商务理事会欢迎越美贸易谈判取得进展
 
-*2026-12-16 05:12｜更新：2026-12-16 05:16｜Vietnam+ (VietnamPlus)*
+*2026-12-16 14:27｜更新：2026-12-16 14:32｜Vietnam+ (VietnamPlus)*
 
-当地时间12月15日下午，越共中央总书记、国家主席苏林率越南高级代表团离开美国迈阿密市，圆满结束应美利坚合众国总统唐纳德·特朗普（Donald J. Trump）邀请，于12月12日至15日赴美出席2026年二十国集团（G20）峰会并在美国开展双边活动的行程。
+美国—东盟商务理事会（USABC）15日发表声明，欢迎越南和美国签署关于基本完成《互惠、公平与平衡贸易协定》（ART）谈判的联合声明，肯定这是两国经济、贸易关系中的重要里程碑。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxkzlutkjcs5lc-INuXOaPM8l-ARqcKlcCEWcgjWYXAmh3j2-Dv-DyWEzXTw1EwSIJdlSTR4o7gPC-GeybqvnSvBPFRYFyC7X08JWAL6lw00raQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_potal-lien-chieu-mo-cua-ngo-logistics-moi-cho-da-nang-8965355.jpg.avif&q=75" alt="莲沼港一期工程全景：港区内部集疏运道路系统逐步成型，为港口与后方交通网络衔接奠定基础。图：越通社"></div><p align="center"><em>莲沼港一期工程全景：港区内部集疏运道路系统逐步成型，为港口与后方交通网络衔接奠定基础。图：越通社</em></p>
+
+岘港拓展发展空间、联通全球：整合资源提升国际竞争力
+
+《岘港市至2050年总体规划（展望2075年）》为城市未来发展描绘了新的蓝图，不仅拓展了城市发展空间，也明确了新的经济增长方向，目标是将岘港建设成为区域性经济、金融、科技、物流和旅游中心。凭借优越的地理位置、丰富的文化遗产和多样的自然资源，岘港正迎来新的发展机遇。如何有效筹集和配置资源，在推动经济增长的同时改善民生，是城市迈向国际化必须解决的重要课题。
+
+標籤：美国—东盟商务理事会、越美、贸易谈判、CPTPP、NQ 59、HNNG 33_2、NQ10
+
+
+---
+### 越美贸易协定：拓展合作机遇 提升价值链地位
+
+*2026-12-15 18:55｜更新：2026-12-15 19:31｜Vietnam+ (VietnamPlus)*
+
+越共中央总书记、国家主席苏林在出席于美国佛罗里达州迈阿密举行的二十国集团（G20）领导人峰会期间，于当地时间12月14日下午（越南时间12月15日上午）与美国总统唐纳德·特朗普（Donald Trump）共同签署了《越南与美国关于结束公平、对等和平衡贸易协定（ART）谈判的联合声明》。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FEUwR4K9eClbgpgCMxr7bPoFwmWH3s9uGHElW-DlHsUTSa9flYgXgf1STHO9Uf3w3KTbITqmKXExxKpeEuwW799AfCY75aQTjfLlxvKNPSBBVVdtUWVAZD1aQK7tVnwFZ885Uzy_Fu9NhpxCObh7-__k6zmAtDpliLcoPTYYTu3TTkjN-ItNS8CCUhFN4BeyvQeJ2AXtlXJmG29AFarFa8A%2Fvnanet_potal-tong-bi-thu-chu-tich-nuoc-thi-sat-kiem-tra-mot-so-cong-trinh-phuc-vu-apec-2027-tai-phu-quoc-9186718.jpg.avif&q=75" alt="2027年亚太经合组织（APEC）会议中心。图自越通社"></div><p align="center"><em>2027年亚太经合组织（APEC）会议中心。图自越通社</em></p>
 
@@ -40,7 +72,23 @@ APEC 2027：汇聚知识、共创未来的机遇
 
 2027年将是越南第三次担任亚太经合组织（APEC）东道主，重点活动是预计于2027年11月在富国举行的APEC领导人会议周。越通社驻独联体记者采访了哈萨克斯坦越南知识分子协会创始主席、哈萨克斯坦纳扎尔巴耶夫大学计算机科学与人工智能学院教授杜德尊博士。他认为，这是一个值得自豪的里程碑，也是越南展示活力、融入国际社会并主动参与制定区域合作议程的机遇。
 
-標籤：G20峰会、多拉尔宣言、越美结束ART谈判、全球科技论坛、商业合同、融入国际社会、越共中央总书记、国家主席苏林、唐纳德·特朗普总统、CPTPP
+標籤：越美贸易协定、合作机遇、价值链地位、越美、CPTPP、NQ 59、HNNG 33_2、NQ10
+
+
+---
+### 越南与美国推动签署修订《避免双重征税协定》的议定书
+
+*2026-12-15 17:48｜更新：2026-12-15 19:31｜Vietnam+ (VietnamPlus)*
+
+12月14日，在美国迈阿密举行的二十国集团（G20）峰会系列活动框架内，推动签署《越美避免双重征税协定》，并使其尽早生效的问题继续受到美国企业界的高度关注，充分彰显了双边税收合作框架对于促进两国经贸和投资关系的重要意义。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxkzlutkjcs5lc-INuXOaPM8l-ARqcKlcCEWcgjWYXAmh3j2-Dv-DyWEzXTw1EwSIJdlSTR4o7gPC-GeybqvnSvBPFRYFyC7X08JWAL6lw00raQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_potal-lien-chieu-mo-cua-ngo-logistics-moi-cho-da-nang-8965355.jpg.avif&q=75" alt="莲沼港一期工程全景：港区内部集疏运道路系统逐步成型，为港口与后方交通网络衔接奠定基础。图：越通社"></div><p align="center"><em>莲沼港一期工程全景：港区内部集疏运道路系统逐步成型，为港口与后方交通网络衔接奠定基础。图：越通社</em></p>
+
+岘港拓展发展空间、联通全球：整合资源提升国际竞争力
+
+《岘港市至2050年总体规划（展望2075年）》为城市未来发展描绘了新的蓝图，不仅拓展了城市发展空间，也明确了新的经济增长方向，目标是将岘港建设成为区域性经济、金融、科技、物流和旅游中心。凭借优越的地理位置、丰富的文化遗产和多样的自然资源，岘港正迎来新的发展机遇。如何有效筹集和配置资源，在推动经济增长的同时改善民生，是城市迈向国际化必须解决的重要课题。
+
+標籤：越南、美国、避免双重征税协定、CPTPP、NQ 59、HNNG 33_2、NQ10
 
 
 ---
@@ -60,36 +108,6 @@ APEC 2027：汇聚知识、共创未来的机遇
 
 
 ---
-### 为2027年文化产业与旅游业发展注入强劲动力
-
-*2026-12-10 09:25｜更新：2026-12-10 09:31｜Vietnam+ (VietnamPlus)*
-
-越南文化、体育与旅游部设定目标：到2027年，文化产业增加值增速达到12%及以上；旅游业接待国际游客2800万至2900万人次，其中国内游客1.55亿人次；旅游总收入突破1230万亿越盾。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk5aOhwcc-YxexEJHTLtYroEtnLqMlXOt3nCJxwap00DiW0yjEfWlS154b2-EO71sXCQpBn6zaaGqmxQXQlimiNrSHccrq6vRJ_28eT_fz6UkCwHRMxqqq5erfuIip9vZptD8MBYza-D4PtEr-LFxPY4%2Fvnanet_potal-quang-tri-tour-kham-pha-du-lich-mao-hiem-hang-son-doong-hut-khach-8468898.jpg.avif&q=75" alt="韩松洞内部广阔的空间。图：越通社"></div><p align="center"><em>韩松洞内部广阔的空间。图：越通社</em></p>
-
-12月4日，Oxalis Adventure探险旅游有限责任公司总经理阮洲亚透露，广治省人民委员会已批准该公司试运营“探索韩松洞奇观”旅游线路，行程为洞内2天1夜。新线路拟于2027年1月起全年运营，每年接待游客约1000人次，有望丰富当地旅游产品供给、稳定居民就业，并为2027年国家旅游年增添亮点。
-
-標籤：越南文化旅游目标、关键年、国际游客、文化产业增加值、范氏青茶副总理、2027年APEC契机、夜间经济与会奖旅游、CPTPP、NQ 59、HNNG 33_2
-
-
----
-### 📝时评：真相——社交媒体用户的文化标尺
-
-*2026-12-10 11:07｜更新：2026-12-10 11:16｜Vietnam+ (VietnamPlus)*
-
-在社交媒体蓬勃发展的背景下，任何人只需在手机上进行简单操作，就能轻松分享信息。然而，这种便利却被部分人利用，通过编造、剪辑、拼接和传播虚假信息来博取流量、增加互动或谋取私利。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FEUwR4K9eClbgpgCMxr7bPoFwmWH3s9uGHElW-DlHsUTSa9flYgXgf1STHO9Uf3w3KTbITqmKXExxKpeEuwW799AfCY75aQTjfLlxvKNPSBBVVdtUWVAZD1aQK7tVnwFZ885Uzy_Fu9NhpxCObh7-__k6zmAtDpliLcoPTYYTu3TTkjN-ItNS8CCUhFN4BeyvQeJ2AXtlXJmG29AFarFa8A%2Fvnanet_potal-tong-bi-thu-chu-tich-nuoc-thi-sat-kiem-tra-mot-so-cong-trinh-phuc-vu-apec-2027-tai-phu-quoc-9186718.jpg.avif&q=75" alt="2027年亚太经合组织（APEC）会议中心。图自越通社"></div><p align="center"><em>2027年亚太经合组织（APEC）会议中心。图自越通社</em></p>
-
-APEC 2027：汇聚知识、共创未来的机遇
-
-2027年将是越南第三次担任亚太经合组织（APEC）东道主，重点活动是预计于2027年11月在富国举行的APEC领导人会议周。越通社驻独联体记者采访了哈萨克斯坦越南知识分子协会创始主席、哈萨克斯坦纳扎尔巴耶夫大学计算机科学与人工智能学院教授杜德尊博士。他认为，这是一个值得自豪的里程碑，也是越南展示活力、融入国际社会并主动参与制定区域合作议程的机遇。
-
-標籤：社交媒体用户、网络安全、数字安全、第57号决议、法律、非传统安全、ANPTT
-
-
----
 ### 3D Mapping技术再现越南全民抗战历史
 
 *2026-12-16 09:32｜更新：2026-12-16 09:42｜Vietnam+ (VietnamPlus)*
@@ -106,19 +124,17 @@ APEC 2027：汇聚知识、共创未来的机遇
 
 
 ---
-### 新税收政策为民营经济实现突破创造动力
+### 2027年邦美蜀咖啡节扩大体验空间
 
-*2026-12-16 09:30｜更新：2026-12-16 09:41｜Vietnam+ (VietnamPlus)*
+*2026-12-16 14:37｜更新：2026-12-16 14:43｜Vietnam+ (VietnamPlus)*
 
-专家们指出，越南近期修改、补充的税收优惠政策正朝着同步、务实的方向推进，为民营经济实现突破、推动完成既定经济增长目标创造动力。
+2027年第十届邦美蜀咖啡节将在更广阔空间举办，连接各原料区、村寨、高原旅游点与沿海地区。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/bKB08O_S664AscxONkJxkzlutkjcs5lc-INuXOaPM8l-ARqcKlcCEWcgjWYXAmh3j2-Dv-DyWEzXTw1EwSIJdlSTR4o7gPC-GeybqvnSvBPFRYFyC7X08JWAL6lw00raQnaehN9CZr5BgkPTyGZZwQ/vnanet_potal-lien-chieu-mo-cua-ngo-logistics-moi-cho-da-nang-8965355.jpg.avif?w=800&ssl=1&quality=75" alt="莲沼港一期工程全景：港区内部集疏运道路系统逐步成型，为港口与后方交通网络衔接奠定基础。图：越通社"></div><p align="center"><em>莲沼港一期工程全景：港区内部集疏运道路系统逐步成型，为港口与后方交通网络衔接奠定基础。图：越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk5aOhwcc-YxexEJHTLtYroEtnLqMlXOt3nCJxwap00DiW0yjEfWlS154b2-EO71sXCQpBn6zaaGqmxQXQlimiNrSHccrq6vRJ_28eT_fz6UkCwHRMxqqq5erfuIip9vZptD8MBYza-D4PtEr-LFxPY4%2Fvnanet_potal-quang-tri-tour-kham-pha-du-lich-mao-hiem-hang-son-doong-hut-khach-8468898.jpg.avif&q=75" alt="韩松洞内部广阔的空间。图：越通社"></div><p align="center"><em>韩松洞内部广阔的空间。图：越通社</em></p>
 
-岘港拓展发展空间、联通全球：整合资源提升国际竞争力
+12月4日，Oxalis Adventure探险旅游有限责任公司总经理阮洲亚透露，广治省人民委员会已批准该公司试运营“探索韩松洞奇观”旅游线路，行程为洞内2天1夜。新线路拟于2027年1月起全年运营，每年接待游客约1000人次，有望丰富当地旅游产品供给、稳定居民就业，并为2027年国家旅游年增添亮点。
 
-《岘港市至2050年总体规划（展望2075年）》为城市未来发展描绘了新的蓝图，不仅拓展了城市发展空间，也明确了新的经济增长方向，目标是将岘港建设成为区域性经济、金融、科技、物流和旅游中心。凭借优越的地理位置、丰富的文化遗产和多样的自然资源，岘港正迎来新的发展机遇。如何有效筹集和配置资源，在推动经济增长的同时改善民生，是城市迈向国际化必须解决的重要课题。
-
-標籤：税收政策、民营经济、私营部门、第68号决议、Kinh tế tư nhân、NQ 68
+標籤：2027年邦美蜀咖啡节、邦美蜀、咖啡节、Kinh tế tư nhân、NQ 68
 
 
 ---
@@ -186,22 +202,6 @@ APEC 2027：汇聚知识、共创未来的机遇
 
 
 ---
-### ☀️ 越通社早安咖啡（2026.12.16）
-
-*2026-12-16 09:08｜更新：2026-12-16 09:25｜Vietnam+ (VietnamPlus)*
-
-越通社早安咖啡为您梳理昨晚今晨主要资讯，几分钟了解天下事！
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FEUwR4K9eClbgpgCMxr7bPoFwmWH3s9uGHElW-DlHsUTSa9flYgXgf1STHO9Uf3w3KTbITqmKXExxKpeEuwW799AfCY75aQTjfLlxvKNPSBBVVdtUWVAZD1aQK7tVnwFZ885Uzy_Fu9NhpxCObh7-__k6zmAtDpliLcoPTYYTu3TTkjN-ItNS8CCUhFN4BeyvQeJ2AXtlXJmG29AFarFa8A%2Fvnanet_potal-tong-bi-thu-chu-tich-nuoc-thi-sat-kiem-tra-mot-so-cong-trinh-phuc-vu-apec-2027-tai-phu-quoc-9186718.jpg.avif&q=75" alt="2027年亚太经合组织（APEC）会议中心。图自越通社"></div><p align="center"><em>2027年亚太经合组织（APEC）会议中心。图自越通社</em></p>
-
-APEC 2027：汇聚知识、共创未来的机遇
-
-2027年将是越南第三次担任亚太经合组织（APEC）东道主，重点活动是预计于2027年11月在富国举行的APEC领导人会议周。越通社驻独联体记者采访了哈萨克斯坦越南知识分子协会创始主席、哈萨克斯坦纳扎尔巴耶夫大学计算机科学与人工智能学院教授杜德尊博士。他认为，这是一个值得自豪的里程碑，也是越南展示活力、融入国际社会并主动参与制定区域合作议程的机遇。
-
-標籤：越通社、简讯、CPTPP、NQ 59、HNNG 33_2、NQ10
-
-
----
 ### 📝时评 越共十四届四中全会：吸引人才战略——大格局中的专项战略
 
 *2026-10-14 09:20｜更新：2026-10-14 09:35｜Vietnam+ (VietnamPlus)*
@@ -248,6 +248,22 @@ APEC 2027：汇聚知识、共创未来的机遇
 
 
 ---
+### ☀️ 越通社早安咖啡（2026.12.16）
+
+*2026-12-16 09:08｜更新：2026-12-16 09:25｜Vietnam+ (VietnamPlus)*
+
+越通社早安咖啡为您梳理昨晚今晨主要资讯，几分钟了解天下事！
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FEUwR4K9eClbgpgCMxr7bPoFwmWH3s9uGHElW-DlHsUTSa9flYgXgf1STHO9Uf3w3KTbITqmKXExxKpeEuwW799AfCY75aQTjfLlxvKNPSBBVVdtUWVAZD1aQK7tVnwFZ885Uzy_Fu9NhpxCObh7-__k6zmAtDpliLcoPTYYTu3TTkjN-ItNS8CCUhFN4BeyvQeJ2AXtlXJmG29AFarFa8A%2Fvnanet_potal-tong-bi-thu-chu-tich-nuoc-thi-sat-kiem-tra-mot-so-cong-trinh-phuc-vu-apec-2027-tai-phu-quoc-9186718.jpg.avif&q=75" alt="2027年亚太经合组织（APEC）会议中心。图自越通社"></div><p align="center"><em>2027年亚太经合组织（APEC）会议中心。图自越通社</em></p>
+
+APEC 2027：汇聚知识、共创未来的机遇
+
+2027年将是越南第三次担任亚太经合组织（APEC）东道主，重点活动是预计于2027年11月在富国举行的APEC领导人会议周。越通社驻独联体记者采访了哈萨克斯坦越南知识分子协会创始主席、哈萨克斯坦纳扎尔巴耶夫大学计算机科学与人工智能学院教授杜德尊博士。他认为，这是一个值得自豪的里程碑，也是越南展示活力、融入国际社会并主动参与制定区域合作议程的机遇。
+
+標籤：越通社、简讯、CPTPP、NQ 59、HNNG 33_2、NQ10
+
+
+---
 ### 大华银行：越南消费者乐观度居东盟之首，但消费趋于审慎
 
 *2026-11-19 11:05｜更新：2026-12-16 03:36｜Vietnam+ (VietnamPlus)*
@@ -286,7 +302,7 @@ APEC 2027：汇聚知识、共创未来的机遇
 
 当地时间12月14日下午，在美国迈阿密举行的二十国集团（G20）峰会间隙，越共中央总书记、国家主席苏林会见了法国总统埃马纽埃尔·马克龙（Emmanuel Macron）。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/qJNpX8zmUfo1R6S6HYqiM3la0L1RO1fpxW9akzGdw5M27hkpBmMxV8KzIMenBAdg7WOxQNJIz01EYxyXQqSObX_gDfX8SnkxxzpBlYnpzjyKYvTFlcVlpxMi1JtvNebS/vna-potal-can-tho-lung-linh-cho-noi-cai-rang-8679405.jpg.avif?w=800&ssl=1&quality=75" alt="芹苴市挖掘本土文化价值 激发旅游发展新动能"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FqJNpX8zmUfo1R6S6HYqiM3la0L1RO1fpxW9akzGdw5M27hkpBmMxV8KzIMenBAdg7WOxQNJIz01EYxyXQqSObX_gDfX8SnkxxzpBlYnpzjyKYvTFlcVlpxMi1JtvNebS%2Fvna-potal-can-tho-lung-linh-cho-noi-cai-rang-8679405.jpg.avif&q=75" alt="芹苴市挖掘本土文化价值 激发旅游发展新动能"></div>
 
 芹苴市挖掘本土文化价值 激发旅游发展新动能
 
@@ -302,45 +318,13 @@ APEC 2027：汇聚知识、共创未来的机遇
 
 12月15日上午在党中央总部，越共中央政治局委员、中央书记处书记、中央检查委员会主任陈士清会见了中国驻越南大使何炜。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/qJNpX8zmUfo1R6S6HYqiM3la0L1RO1fpxW9akzGdw5M27hkpBmMxV8KzIMenBAdg7WOxQNJIz01EYxyXQqSObX_gDfX8SnkxxzpBlYnpzjyKYvTFlcVlpxMi1JtvNebS/vna-potal-can-tho-lung-linh-cho-noi-cai-rang-8679405.jpg.avif?w=800&ssl=1&quality=75" alt="芹苴市挖掘本土文化价值 激发旅游发展新动能"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FqJNpX8zmUfo1R6S6HYqiM3la0L1RO1fpxW9akzGdw5M27hkpBmMxV8KzIMenBAdg7WOxQNJIz01EYxyXQqSObX_gDfX8SnkxxzpBlYnpzjyKYvTFlcVlpxMi1JtvNebS%2Fvna-potal-can-tho-lung-linh-cho-noi-cai-rang-8679405.jpg.avif&q=75" alt="芹苴市挖掘本土文化价值 激发旅游发展新动能"></div>
 
 芹苴市挖掘本土文化价值 激发旅游发展新动能
 
 天刚破晓，丐冷水上集市便热闹起来。来自各地的满载各类商品的船只纷纷汇聚于此。马达声、此起彼伏的招呼声和讨价还价声交织在一起，勾勒出一幅独具特色的水乡生活图景。如今，水上集市不仅是商品交易场所，更成为深受游客青睐的旅游目的地。游客可以乘船品尝咖啡、享用早餐，亲身体验这一延续数代的独特水上贸易文化。
 
 標籤：中央检查委员会、陈士清、中国驻越南大使、何炜
-
-
----
-### 越美贸易协定：拓展合作机遇 提升价值链地位
-
-*2026-12-15 18:55｜更新：2026-12-15 19:31｜Vietnam+ (VietnamPlus)*
-
-越共中央总书记、国家主席苏林在出席于美国佛罗里达州迈阿密举行的二十国集团（G20）领导人峰会期间，于当地时间12月14日下午（越南时间12月15日上午）与美国总统唐纳德·特朗普（Donald Trump）共同签署了《越南与美国关于结束公平、对等和平衡贸易协定（ART）谈判的联合声明》。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FEUwR4K9eClbgpgCMxr7bPoFwmWH3s9uGHElW-DlHsUTSa9flYgXgf1STHO9Uf3w3KTbITqmKXExxKpeEuwW799AfCY75aQTjfLlxvKNPSBBVVdtUWVAZD1aQK7tVnwFZ885Uzy_Fu9NhpxCObh7-__k6zmAtDpliLcoPTYYTu3TTkjN-ItNS8CCUhFN4BeyvQeJ2AXtlXJmG29AFarFa8A%2Fvnanet_potal-tong-bi-thu-chu-tich-nuoc-thi-sat-kiem-tra-mot-so-cong-trinh-phuc-vu-apec-2027-tai-phu-quoc-9186718.jpg.avif&q=75" alt="2027年亚太经合组织（APEC）会议中心。图自越通社"></div><p align="center"><em>2027年亚太经合组织（APEC）会议中心。图自越通社</em></p>
-
-APEC 2027：汇聚知识、共创未来的机遇
-
-2027年将是越南第三次担任亚太经合组织（APEC）东道主，重点活动是预计于2027年11月在富国举行的APEC领导人会议周。越通社驻独联体记者采访了哈萨克斯坦越南知识分子协会创始主席、哈萨克斯坦纳扎尔巴耶夫大学计算机科学与人工智能学院教授杜德尊博士。他认为，这是一个值得自豪的里程碑，也是越南展示活力、融入国际社会并主动参与制定区域合作议程的机遇。
-
-標籤：越美贸易协定、合作机遇、价值链地位、越美、CPTPP、NQ 59、HNNG 33_2、NQ10
-
-
----
-### 越南与美国推动签署修订《避免双重征税协定》的议定书
-
-*2026-12-15 17:48｜更新：2026-12-15 19:31｜Vietnam+ (VietnamPlus)*
-
-12月14日，在美国迈阿密举行的二十国集团（G20）峰会系列活动框架内，推动签署《越美避免双重征税协定》，并使其尽早生效的问题继续受到美国企业界的高度关注，充分彰显了双边税收合作框架对于促进两国经贸和投资关系的重要意义。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxkzlutkjcs5lc-INuXOaPM8l-ARqcKlcCEWcgjWYXAmh3j2-Dv-DyWEzXTw1EwSIJdlSTR4o7gPC-GeybqvnSvBPFRYFyC7X08JWAL6lw00raQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_potal-lien-chieu-mo-cua-ngo-logistics-moi-cho-da-nang-8965355.jpg.avif&q=75" alt="莲沼港一期工程全景：港区内部集疏运道路系统逐步成型，为港口与后方交通网络衔接奠定基础。图：越通社"></div><p align="center"><em>莲沼港一期工程全景：港区内部集疏运道路系统逐步成型，为港口与后方交通网络衔接奠定基础。图：越通社</em></p>
-
-岘港拓展发展空间、联通全球：整合资源提升国际竞争力
-
-《岘港市至2050年总体规划（展望2075年）》为城市未来发展描绘了新的蓝图，不仅拓展了城市发展空间，也明确了新的经济增长方向，目标是将岘港建设成为区域性经济、金融、科技、物流和旅游中心。凭借优越的地理位置、丰富的文化遗产和多样的自然资源，岘港正迎来新的发展机遇。如何有效筹集和配置资源，在推动经济增长的同时改善民生，是城市迈向国际化必须解决的重要课题。
-
-標籤：越南、美国、避免双重征税协定、CPTPP、NQ 59、HNNG 33_2、NQ10
 
 
 ---
@@ -357,22 +341,6 @@ APEC 2027：汇聚知识、共创未来的机遇
 2027年将是越南第三次担任亚太经合组织（APEC）东道主，重点活动是预计于2027年11月在富国举行的APEC领导人会议周。越通社驻独联体记者采访了哈萨克斯坦越南知识分子协会创始主席、哈萨克斯坦纳扎尔巴耶夫大学计算机科学与人工智能学院教授杜德尊博士。他认为，这是一个值得自豪的里程碑，也是越南展示活力、融入国际社会并主动参与制定区域合作议程的机遇。
 
 標籤：陈士青、何炜、越中关系、中央检查委员会、中央纪律检查委员会、越中党内检查、DHD
-
-
----
-### 促进越南与美国在资本市场和信贷领域的合作
-
-*2026-12-15 17:40｜更新：2026-12-15 17:52｜Vietnam+ (VietnamPlus)*
-
-越南财政部长吴文俊在二十国集团领导人第二十一次峰会期间开展的双边活动框架下，于当地时间12月14日与花旗集团（Citigroup）和美国进出口银行（US Eximbank）领导代表举行工作会谈，就资本市场、信用评级和出口信贷领域的合作方向交换意见。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FEUwR4K9eClbgpgCMxr7bPoFwmWH3s9uGHElW-DlHsUTSa9flYgXgf1STHO9Uf3w3KTbITqmKXExxKpeEuwW799AfCY75aQTjfLlxvKNPSBBVVdtUWVAZD1aQK7tVnwFZ885Uzy_Fu9NhpxCObh7-__k6zmAtDpliLcoPTYYTu3TTkjN-ItNS8CCUhFN4BeyvQeJ2AXtlXJmG29AFarFa8A%2Fvnanet_potal-tong-bi-thu-chu-tich-nuoc-thi-sat-kiem-tra-mot-so-cong-trinh-phuc-vu-apec-2027-tai-phu-quoc-9186718.jpg.avif&q=75" alt="2027年亚太经合组织（APEC）会议中心。图自越通社"></div><p align="center"><em>2027年亚太经合组织（APEC）会议中心。图自越通社</em></p>
-
-APEC 2027：汇聚知识、共创未来的机遇
-
-2027年将是越南第三次担任亚太经合组织（APEC）东道主，重点活动是预计于2027年11月在富国举行的APEC领导人会议周。越通社驻独联体记者采访了哈萨克斯坦越南知识分子协会创始主席、哈萨克斯坦纳扎尔巴耶夫大学计算机科学与人工智能学院教授杜德尊博士。他认为，这是一个值得自豪的里程碑，也是越南展示活力、融入国际社会并主动参与制定区域合作议程的机遇。
-
-標籤：越南财政部长吴文俊、二十国集团领导人第二十一次峰会、G20、花旗集团、Citigroup、美国进出口银行、US Eximbank、资本市场信用评级、出口信贷领域、CPTPP
 
 
 ---
@@ -412,7 +380,7 @@ APEC 2027：汇聚知识、共创未来的机遇
 
 2026年11月19日，越共中央总书记、国家主席苏林出席2026年亚太经合组织第33次领导人非正式会议并接任2027年东道主职责。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/MLEOCBr0H1YaveOAgSgFD2Ws3yKCuqxARsp9PhPMoeSFwzcRdfRneYq4azs67TjVQnaehN9CZr5BgkPTyGZZwQ/vnanet_01-isom-apec.jpg.avif?w=800&ssl=1&quality=75" alt="2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FMLEOCBr0H1YaveOAgSgFD2Ws3yKCuqxARsp9PhPMoeSFwzcRdfRneYq4azs67TjVQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_01-isom-apec.jpg.avif&q=75" alt="2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕"></div>
 
 2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕
 
@@ -544,19 +512,19 @@ APEC 2027：汇聚知识、共创未来的机遇
 
 
 ---
-### 胡志明市在吸引外商直接投资方面实现突破
+### 促进越南与美国在资本市场和信贷领域的合作
 
-*2026-12-16 01:23｜Vietnam+ (VietnamPlus)*
+*2026-12-15 17:40｜更新：2026-12-15 17:52｜Vietnam+ (VietnamPlus)*
 
-2026年全年注册外资总额预计达220亿美元，为原定计划的两倍，胡志明市继续在全国吸引外商直接投资（FDI）方面保持领跑地位。外资流向主要集中在海港基础设施、半导体、数据中心及国际金融等关键领域。
+越南财政部长吴文俊在二十国集团领导人第二十一次峰会期间开展的双边活动框架下，于当地时间12月14日与花旗集团（Citigroup）和美国进出口银行（US Eximbank）领导代表举行工作会谈，就资本市场、信用评级和出口信贷领域的合作方向交换意见。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxkzlutkjcs5lc-INuXOaPM8l-ARqcKlcCEWcgjWYXAmh3j2-Dv-DyWEzXTw1EwSIJdlSTR4o7gPC-GeybqvnSvBPFRYFyC7X08JWAL6lw00raQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_potal-lien-chieu-mo-cua-ngo-logistics-moi-cho-da-nang-8965355.jpg.avif&q=75" alt="莲沼港一期工程全景：港区内部集疏运道路系统逐步成型，为港口与后方交通网络衔接奠定基础。图：越通社"></div><p align="center"><em>莲沼港一期工程全景：港区内部集疏运道路系统逐步成型，为港口与后方交通网络衔接奠定基础。图：越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FEUwR4K9eClbgpgCMxr7bPoFwmWH3s9uGHElW-DlHsUTSa9flYgXgf1STHO9Uf3w3KTbITqmKXExxKpeEuwW799AfCY75aQTjfLlxvKNPSBBVVdtUWVAZD1aQK7tVnwFZ885Uzy_Fu9NhpxCObh7-__k6zmAtDpliLcoPTYYTu3TTkjN-ItNS8CCUhFN4BeyvQeJ2AXtlXJmG29AFarFa8A%2Fvnanet_potal-tong-bi-thu-chu-tich-nuoc-thi-sat-kiem-tra-mot-so-cong-trinh-phuc-vu-apec-2027-tai-phu-quoc-9186718.jpg.avif&q=75" alt="2027年亚太经合组织（APEC）会议中心。图自越通社"></div><p align="center"><em>2027年亚太经合组织（APEC）会议中心。图自越通社</em></p>
 
-岘港拓展发展空间、联通全球：整合资源提升国际竞争力
+APEC 2027：汇聚知识、共创未来的机遇
 
-《岘港市至2050年总体规划（展望2075年）》为城市未来发展描绘了新的蓝图，不仅拓展了城市发展空间，也明确了新的经济增长方向，目标是将岘港建设成为区域性经济、金融、科技、物流和旅游中心。凭借优越的地理位置、丰富的文化遗产和多样的自然资源，岘港正迎来新的发展机遇。如何有效筹集和配置资源，在推动经济增长的同时改善民生，是城市迈向国际化必须解决的重要课题。
+2027年将是越南第三次担任亚太经合组织（APEC）东道主，重点活动是预计于2027年11月在富国举行的APEC领导人会议周。越通社驻独联体记者采访了哈萨克斯坦越南知识分子协会创始主席、哈萨克斯坦纳扎尔巴耶夫大学计算机科学与人工智能学院教授杜德尊博士。他认为，这是一个值得自豪的里程碑，也是越南展示活力、融入国际社会并主动参与制定区域合作议程的机遇。
 
-標籤：外商直接投资、胡志明市、半导体、数据中心、国际金融、关键领域、CPTPP、NQ 59、HNNG 33_2、NQ10
+標籤：越南财政部长吴文俊、二十国集团领导人第二十一次峰会、G20、花旗集团、Citigroup、美国进出口银行、US Eximbank、资本市场信用评级、出口信贷领域、CPTPP
 
 
 ---
@@ -566,7 +534,7 @@ APEC 2027：汇聚知识、共创未来的机遇
 
 同塔梅生态保护区保存着独具特色的湿地生态系统，栖息着数十种动植物，为保护生物多样性、推动可持续发展奠定了基础。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/MLEOCBr0H1YaveOAgSgFD2Ws3yKCuqxARsp9PhPMoeSFwzcRdfRneYq4azs67TjVQnaehN9CZr5BgkPTyGZZwQ/vnanet_01-isom-apec.jpg.avif?w=800&ssl=1&quality=75" alt="2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FMLEOCBr0H1YaveOAgSgFD2Ws3yKCuqxARsp9PhPMoeSFwzcRdfRneYq4azs67TjVQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_01-isom-apec.jpg.avif&q=75" alt="2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕"></div>
 
 2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕
 
@@ -580,7 +548,7 @@ APEC 2027：汇聚知识、共创未来的机遇
 
 当地时间2026年12月14日上午（河内时间当晚），第二十一届二十国集团（G20）领导人峰会在美国佛罗里达州迈阿密市开幕。越共中央总书记、国家主席苏林以受邀嘉宾身份出席峰会。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/MLEOCBr0H1YaveOAgSgFD2Ws3yKCuqxARsp9PhPMoeSFwzcRdfRneYq4azs67TjVQnaehN9CZr5BgkPTyGZZwQ/vnanet_01-isom-apec.jpg.avif?w=800&ssl=1&quality=75" alt="2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FMLEOCBr0H1YaveOAgSgFD2Ws3yKCuqxARsp9PhPMoeSFwzcRdfRneYq4azs67TjVQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_01-isom-apec.jpg.avif&q=75" alt="2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕"></div>
 
 2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕
 
@@ -594,7 +562,7 @@ APEC 2027：汇聚知识、共创未来的机遇
 
 由LOALOA Show与升龙—河内遗产保护中心联合推出的创新旅游项目“舞宴升龙”（Vũ Yến Thăng Long），正受到越来越多游客的关注。该项目将传统艺术展演与美食、民族服饰体验有机结合，以丰富多元、富有感染力的形式，让游客近距离感受越南传统文化遗产的独特魅力。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/MLEOCBr0H1YaveOAgSgFD2Ws3yKCuqxARsp9PhPMoeSFwzcRdfRneYq4azs67TjVQnaehN9CZr5BgkPTyGZZwQ/vnanet_01-isom-apec.jpg.avif?w=800&ssl=1&quality=75" alt="2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FMLEOCBr0H1YaveOAgSgFD2Ws3yKCuqxARsp9PhPMoeSFwzcRdfRneYq4azs67TjVQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_01-isom-apec.jpg.avif&q=75" alt="2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕"></div>
 
 2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕
 
@@ -659,20 +627,6 @@ APEC 2027：汇聚知识、共创未来的机遇
 12月4日，Oxalis Adventure探险旅游有限责任公司总经理阮洲亚透露，广治省人民委员会已批准该公司试运营“探索韩松洞奇观”旅游线路，行程为洞内2天1夜。新线路拟于2027年1月起全年运营，每年接待游客约1000人次，有望丰富当地旅游产品供给、稳定居民就业，并为2027年国家旅游年增添亮点。
 
 標籤：老街省、旅游、独特魅力、对外关系
-
-
----
-### 在数字空间推广旅游 塑造旅游目的地形象
-
-*2026-12-12 14:00｜Vietnam+ (VietnamPlus)*
-
-凭借独特的洞穴资源、自然景观和当地文化特色，广治省山区金富乡正积极应用数字技术推广旅游目的地、吸引游客并吸引投资。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F3PDnhs7iydJ9piojA2UN1ZaOhwcc-YxexEJHTLtYroEtnLqMlXOt3nCJxwap00DiW0yjEfWlS154b2-EO71sXCQpBn6zaaGqmxQXQlimiNrSHccrq6vRJ_28eT_fz6UkCwHRMxqqq5erfuIip9vZptD8MBYza-D4PtEr-LFxPY4%2Fvnanet_potal-quang-tri-tour-kham-pha-du-lich-mao-hiem-hang-son-doong-hut-khach-8468898.jpg.avif&q=75" alt="韩松洞内部广阔的空间。图：越通社"></div><p align="center"><em>韩松洞内部广阔的空间。图：越通社</em></p>
-
-12月4日，Oxalis Adventure探险旅游有限责任公司总经理阮洲亚透露，广治省人民委员会已批准该公司试运营“探索韩松洞奇观”旅游线路，行程为洞内2天1夜。新线路拟于2027年1月起全年运营，每年接待游客约1000人次，有望丰富当地旅游产品供给、稳定居民就业，并为2027年国家旅游年增添亮点。
-
-標籤：洞穴、自然景观、文化特色、广治省、金富乡、数字技术、旅游目的地、游客、人工智能、双语旅游网站
 
 
 ---
@@ -742,7 +696,7 @@ APEC 2027：汇聚知识、共创未来的机遇
 
 国际足联（FIFA）主席吉安尼·因凡蒂诺（Gianni Infantino）重申将继续陪伴并支持越南足球发展，同时同意研究关于在越南南部地区投资建设一座青少年足球学院的提议。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/bKB08O_S664AscxONkJxk6ZuQtDC9Q657oTsbj7_iGAe6Sl7e4c0WfSE7OwK21JvRAQdtrbHnurakv7CYaJl9fEfr-jc2tr0_VEjhidRuR2tkEmT-WK66rqnYDthdp55eDHSMeDpXpsxW3-yYcx2_u6vNLBU-MNcK2mRjJTOO0I/vnanet_potal-vo-co-truyen-viet-nam-nhip-cau-ket-noi-van-hoa-viet-nam-va-algeria-9124664-1.jpg.avif?w=800&ssl=1&quality=75" alt="越南传统武术不仅是一项体育赛事，更展现了越南文化在数千公里之外的阿尔及利亚所焕发的生命力和传播力 图自越通社"></div><p align="center"><em>越南传统武术不仅是一项体育赛事，更展现了越南文化在数千公里之外的阿尔及利亚所焕发的生命力和传播力 图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk6ZuQtDC9Q657oTsbj7_iGAe6Sl7e4c0WfSE7OwK21JvRAQdtrbHnurakv7CYaJl9fEfr-jc2tr0_VEjhidRuR2tkEmT-WK66rqnYDthdp55eDHSMeDpXpsxW3-yYcx2_u6vNLBU-MNcK2mRjJTOO0I%2Fvnanet_potal-vo-co-truyen-viet-nam-nhip-cau-ket-noi-van-hoa-viet-nam-va-algeria-9124664-1.jpg.avif&q=75" alt="越南传统武术不仅是一项体育赛事，更展现了越南文化在数千公里之外的阿尔及利亚所焕发的生命力和传播力 图自越通社"></div><p align="center"><em>越南传统武术不仅是一项体育赛事，更展现了越南文化在数千公里之外的阿尔及利亚所焕发的生命力和传播力 图自越通社</em></p>
 
 10月30日至11月1日，在阿尔及利亚学习越南传统武术的学员参加了在布迈尔代斯省举行的比赛，角逐国家队入选资格。这不仅是一项体育赛事，更展现了越南文化在数千公里之外的阿尔及利亚所焕发的生命力和传播力。在这个越南侨民人数不多的国家，越南文化价值依然受到当地民众的欢迎和珍视，并得到传承。
 
@@ -763,3 +717,51 @@ APEC 2027：汇聚知识、共创未来的机遇
 从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情。2026年越南河粉日不仅将为胡志明市带来一场美食盛宴，也将成为向世界推介越南特色美食、提升越南河粉国际影响力的重要契机。
 
 標籤：文体旅十大新闻、越南文化体育与旅游部、文化报、第80-NQ/TW号决议、第26-NQ/TW号决议、候选事件、Văn hóa soi đường、NQ 80、Hệ giá trị Việt_ 1
+
+
+---
+### 2026年“越南—欧盟日”：弘扬遗产价值 促进可持续发展
+
+*2026-12-15 16:49｜更新：2026-12-15 16:52｜Vietnam+ (VietnamPlus)*
+
+12月15日，越南外交部同欧盟驻越南代表团在河内共同举办题为“弘扬遗产价值 促进可持续发展”的2026年“越南—欧盟日”活动。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg%2Fvnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif&q=75" alt="在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社"></div><p align="center"><em>在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社</em></p>
+
+国际合作在顺化遗产保护工作中发挥重要作用
+
+历经战争、自然灾害和岁月变迁，顺化古都的遗产体系一度面临严重损毁和消失的风险。从1981年国际社会发出拯救遗产的呼吁，到1993年顺化古都遗迹群被联合国教科文组织列入《世界遗产名录》，遗产重生之路始终离不开国际社会的重要支持。三十多年来，遗产保护取得的成果也对进一步发挥联合国教科文组织的作用，提升管理能力以及推动遗产保护与可持续发展相结合提出了新的要求。
+
+標籤：黎氏秋姮副部长、钵场民间艺人、陶瓷制品、欧盟、遗产价值、可持续发展、CPTPP、NQ 59、HNNG 33_2、NQ10
+
+
+---
+### 《至2035年、展望2045年文化外交战略》获批
+
+*2026-12-15 01:00｜Vietnam+ (VietnamPlus)*
+
+越南政府副总理范氏清茶于2026年12月11日签发关于批准《至2035年、展望2045年文化外交战略》的第2429/QĐ-TTg号决定。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk2vFEvKvxp5DhCyU419m-NagwIp0NbP7jwZ4O1D66bCF%2Fngay-cua-pho.jpg.avif&q=75" alt="从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情 图自越通社"></div><p align="center"><em>从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情 图自越通社</em></p>
+
+越南河粉荟萃 南北风味开启香飘世界新征程
+
+从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情。2026年越南河粉日不仅将为胡志明市带来一场美食盛宴，也将成为向世界推介越南特色美食、提升越南河粉国际影响力的重要契机。
+
+標籤：文化外交战略、国家软实力、范氏清茶副总理、文化产业合作协定、文化遗产保护、联合国教科文组织、全球软实力前30强、Văn hóa soi đường、NQ 80、Hệ giá trị Việt_ 1
+
+
+---
+### 越南河粉荟萃 南北风味开启香飘世界新征程
+
+*2026-12-12 22:00｜更新：2026-12-13 06:15｜Vietnam+ (VietnamPlus)*
+
+从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情。2026年越南河粉日不仅将为胡志明市带来一场美食盛宴，也将成为向世界推介越南特色美食、提升越南河粉国际影响力的重要契机。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg%2Fvnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif&q=75" alt="在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社"></div><p align="center"><em>在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社</em></p>
+
+国际合作在顺化遗产保护工作中发挥重要作用
+
+历经战争、自然灾害和岁月变迁，顺化古都的遗产体系一度面临严重损毁和消失的风险。从1981年国际社会发出拯救遗产的呼吁，到1993年顺化古都遗迹群被联合国教科文组织列入《世界遗产名录》，遗产重生之路始终离不开国际社会的重要支持。三十多年来，遗产保护取得的成果也对进一步发挥联合国教科文组织的作用，提升管理能力以及推动遗产保护与可持续发展相结合提出了新的要求。
+
+標籤：越南河粉、2026年越南河粉日、胡志明市、越南美食、河粉文化、全球河粉地图、数字化转型、美食旅游、百万碗河粉、越南文化

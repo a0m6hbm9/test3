@@ -176,11 +176,11 @@
 
 越共中央总书记、国家主席苏林圆满结束赴美出席G20峰会及开展双边活动行程
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F15%2F415-18-58-44.png&q=75" alt="黎明兴总理：岘港需集中落实三大战略转型"></div><p align="center"><em>黎明兴总理：岘港需集中落实三大战略转型</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/415-18-58-44.png?w=1200&ssl=1&quality=75" alt="黎明兴总理：岘港需集中落实三大战略转型"></div><p align="center"><em>黎明兴总理：岘港需集中落实三大战略转型</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F15%2F615-18-58-48.png&q=75" alt="加强越中党内检查合作 巩固两国政治互信"></div><p align="center"><em>加强越中党内检查合作 巩固两国政治互信</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/615-18-58-48.png?w=1200&ssl=1&quality=75" alt="加强越中党内检查合作 巩固两国政治互信"></div><p align="center"><em>加强越中党内检查合作 巩固两国政治互信</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F15%2F1015-18-58-54.png&q=75" alt="国际媒体积极评价越美经贸合作前景"></div><p align="center"><em>国际媒体积极评价越美经贸合作前景</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/1015-18-58-54.png?w=1200&ssl=1&quality=75" alt="国际媒体积极评价越美经贸合作前景"></div><p align="center"><em>国际媒体积极评价越美经贸合作前景</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
@@ -414,11 +414,11 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F16%2F116-7-38-6.png&q=75" alt="越共中央总书记、国家主席苏林圆满结束赴美出席G20峰会及开展双边活动行程"></div><p align="center"><em>越共中央总书记、国家主席苏林圆满结束赴美出席G20峰会及开展双边活动行程</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F15%2F415-18-58-44.png&q=75" alt="黎明兴总理：岘港需集中落实三大战略转型"></div><p align="center"><em>黎明兴总理：岘港需集中落实三大战略转型</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/415-18-58-44.png?w=1200&ssl=1&quality=75" alt="黎明兴总理：岘港需集中落实三大战略转型"></div><p align="center"><em>黎明兴总理：岘港需集中落实三大战略转型</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F15%2F615-18-58-48.png&q=75" alt="加强越中党内检查合作 巩固两国政治互信"></div><p align="center"><em>加强越中党内检查合作 巩固两国政治互信</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/615-18-58-48.png?w=1200&ssl=1&quality=75" alt="加强越中党内检查合作 巩固两国政治互信"></div><p align="center"><em>加强越中党内检查合作 巩固两国政治互信</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F15%2F1015-18-58-54.png&q=75" alt="国际媒体积极评价越美经贸合作前景"></div><p align="center"><em>国际媒体积极评价越美经贸合作前景</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/1015-18-58-54.png?w=1200&ssl=1&quality=75" alt="国际媒体积极评价越美经贸合作前景"></div><p align="center"><em>国际媒体积极评价越美经贸合作前景</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
@@ -922,9 +922,9 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F16%2F116-7-38-6.png&q=75" alt="越共中央总书记、国家主席苏林圆满结束赴美出席G20峰会及开展双边活动行程"></div><p align="center"><em>越共中央总书记、国家主席苏林圆满结束赴美出席G20峰会及开展双边活动行程</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F15%2F615-18-58-48.png&q=75" alt="加强越中党内检查合作 巩固两国政治互信"></div><p align="center"><em>加强越中党内检查合作 巩固两国政治互信</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/615-18-58-48.png?w=1200&ssl=1&quality=75" alt="加强越中党内检查合作 巩固两国政治互信"></div><p align="center"><em>加强越中党内检查合作 巩固两国政治互信</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F15%2F1015-18-58-54.png&q=75" alt="国际媒体积极评价越美经贸合作前景"></div><p align="center"><em>国际媒体积极评价越美经贸合作前景</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/1015-18-58-54.png?w=1200&ssl=1&quality=75" alt="国际媒体积极评价越美经贸合作前景"></div><p align="center"><em>国际媒体积极评价越美经贸合作前景</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F15%2F515-18-58-46.png&q=75" alt="2026年越南—欧盟日：弘扬遗产价值 促进可持续发展"></div><p align="center"><em>2026年越南—欧盟日：弘扬遗产价值 促进可持续发展</em></p>
 
@@ -964,9 +964,9 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F16%2F116-7-38-6.png&q=75" alt="越共中央总书记、国家主席苏林圆满结束赴美出席G20峰会及开展双边活动行程"></div><p align="center"><em>越共中央总书记、国家主席苏林圆满结束赴美出席G20峰会及开展双边活动行程</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F15%2F415-18-58-44.png&q=75" alt="黎明兴总理：岘港需集中落实三大战略转型"></div><p align="center"><em>黎明兴总理：岘港需集中落实三大战略转型</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/415-18-58-44.png?w=1200&ssl=1&quality=75" alt="黎明兴总理：岘港需集中落实三大战略转型"></div><p align="center"><em>黎明兴总理：岘港需集中落实三大战略转型</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F15%2F1015-18-58-54.png&q=75" alt="国际媒体积极评价越美经贸合作前景"></div><p align="center"><em>国际媒体积极评价越美经贸合作前景</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/1015-18-58-54.png?w=1200&ssl=1&quality=75" alt="国际媒体积极评价越美经贸合作前景"></div><p align="center"><em>国际媒体积极评价越美经贸合作前景</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F15%2F515-18-58-46.png&q=75" alt="2026年越南—欧盟日：弘扬遗产价值 促进可持续发展"></div><p align="center"><em>2026年越南—欧盟日：弘扬遗产价值 促进可持续发展</em></p>
 
@@ -1008,9 +1008,9 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F16%2F116-7-38-6.png&q=75" alt="越共中央总书记、国家主席苏林圆满结束赴美出席G20峰会及开展双边活动行程"></div><p align="center"><em>越共中央总书记、国家主席苏林圆满结束赴美出席G20峰会及开展双边活动行程</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F15%2F415-18-58-44.png&q=75" alt="黎明兴总理：岘港需集中落实三大战略转型"></div><p align="center"><em>黎明兴总理：岘港需集中落实三大战略转型</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/415-18-58-44.png?w=1200&ssl=1&quality=75" alt="黎明兴总理：岘港需集中落实三大战略转型"></div><p align="center"><em>黎明兴总理：岘港需集中落实三大战略转型</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F15%2F615-18-58-48.png&q=75" alt="加强越中党内检查合作 巩固两国政治互信"></div><p align="center"><em>加强越中党内检查合作 巩固两国政治互信</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/615-18-58-48.png?w=1200&ssl=1&quality=75" alt="加强越中党内检查合作 巩固两国政治互信"></div><p align="center"><em>加强越中党内检查合作 巩固两国政治互信</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F15%2F515-18-58-46.png&q=75" alt="2026年越南—欧盟日：弘扬遗产价值 促进可持续发展"></div><p align="center"><em>2026年越南—欧盟日：弘扬遗产价值 促进可持续发展</em></p>
 
@@ -1056,11 +1056,11 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F16%2F116-7-38-6.png&q=75" alt="越共中央总书记、国家主席苏林圆满结束赴美出席G20峰会及开展双边活动行程"></div><p align="center"><em>越共中央总书记、国家主席苏林圆满结束赴美出席G20峰会及开展双边活动行程</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F15%2F415-18-58-44.png&q=75" alt="黎明兴总理：岘港需集中落实三大战略转型"></div><p align="center"><em>黎明兴总理：岘港需集中落实三大战略转型</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/415-18-58-44.png?w=1200&ssl=1&quality=75" alt="黎明兴总理：岘港需集中落实三大战略转型"></div><p align="center"><em>黎明兴总理：岘港需集中落实三大战略转型</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F15%2F615-18-58-48.png&q=75" alt="加强越中党内检查合作 巩固两国政治互信"></div><p align="center"><em>加强越中党内检查合作 巩固两国政治互信</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/615-18-58-48.png?w=1200&ssl=1&quality=75" alt="加强越中党内检查合作 巩固两国政治互信"></div><p align="center"><em>加强越中党内检查合作 巩固两国政治互信</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F15%2F1015-18-58-54.png&q=75" alt="国际媒体积极评价越美经贸合作前景"></div><p align="center"><em>国际媒体积极评价越美经贸合作前景</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/1015-18-58-54.png?w=1200&ssl=1&quality=75" alt="国际媒体积极评价越美经贸合作前景"></div><p align="center"><em>国际媒体积极评价越美经贸合作前景</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
@@ -1106,11 +1106,11 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F16%2F116-7-38-6.png&q=75" alt="越共中央总书记、国家主席苏林圆满结束赴美出席G20峰会及开展双边活动行程"></div><p align="center"><em>越共中央总书记、国家主席苏林圆满结束赴美出席G20峰会及开展双边活动行程</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F15%2F415-18-58-44.png&q=75" alt="黎明兴总理：岘港需集中落实三大战略转型"></div><p align="center"><em>黎明兴总理：岘港需集中落实三大战略转型</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/415-18-58-44.png?w=1200&ssl=1&quality=75" alt="黎明兴总理：岘港需集中落实三大战略转型"></div><p align="center"><em>黎明兴总理：岘港需集中落实三大战略转型</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F15%2F615-18-58-48.png&q=75" alt="加强越中党内检查合作 巩固两国政治互信"></div><p align="center"><em>加强越中党内检查合作 巩固两国政治互信</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/615-18-58-48.png?w=1200&ssl=1&quality=75" alt="加强越中党内检查合作 巩固两国政治互信"></div><p align="center"><em>加强越中党内检查合作 巩固两国政治互信</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F15%2F1015-18-58-54.png&q=75" alt="国际媒体积极评价越美经贸合作前景"></div><p align="center"><em>国际媒体积极评价越美经贸合作前景</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/1015-18-58-54.png?w=1200&ssl=1&quality=75" alt="国际媒体积极评价越美经贸合作前景"></div><p align="center"><em>国际媒体积极评价越美经贸合作前景</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
@@ -1152,11 +1152,11 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F16%2F116-7-38-6.png&q=75" alt="越共中央总书记、国家主席苏林圆满结束赴美出席G20峰会及开展双边活动行程"></div><p align="center"><em>越共中央总书记、国家主席苏林圆满结束赴美出席G20峰会及开展双边活动行程</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F15%2F415-18-58-44.png&q=75" alt="黎明兴总理：岘港需集中落实三大战略转型"></div><p align="center"><em>黎明兴总理：岘港需集中落实三大战略转型</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/415-18-58-44.png?w=1200&ssl=1&quality=75" alt="黎明兴总理：岘港需集中落实三大战略转型"></div><p align="center"><em>黎明兴总理：岘港需集中落实三大战略转型</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F15%2F615-18-58-48.png&q=75" alt="加强越中党内检查合作 巩固两国政治互信"></div><p align="center"><em>加强越中党内检查合作 巩固两国政治互信</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/615-18-58-48.png?w=1200&ssl=1&quality=75" alt="加强越中党内检查合作 巩固两国政治互信"></div><p align="center"><em>加强越中党内检查合作 巩固两国政治互信</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F15%2F1015-18-58-54.png&q=75" alt="国际媒体积极评价越美经贸合作前景"></div><p align="center"><em>国际媒体积极评价越美经贸合作前景</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/1015-18-58-54.png?w=1200&ssl=1&quality=75" alt="国际媒体积极评价越美经贸合作前景"></div><p align="center"><em>国际媒体积极评价越美经贸合作前景</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
@@ -1200,11 +1200,11 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F16%2F116-7-38-6.png&q=75" alt="越共中央总书记、国家主席苏林圆满结束赴美出席G20峰会及开展双边活动行程"></div><p align="center"><em>越共中央总书记、国家主席苏林圆满结束赴美出席G20峰会及开展双边活动行程</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F15%2F415-18-58-44.png&q=75" alt="黎明兴总理：岘港需集中落实三大战略转型"></div><p align="center"><em>黎明兴总理：岘港需集中落实三大战略转型</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/415-18-58-44.png?w=1200&ssl=1&quality=75" alt="黎明兴总理：岘港需集中落实三大战略转型"></div><p align="center"><em>黎明兴总理：岘港需集中落实三大战略转型</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F15%2F615-18-58-48.png&q=75" alt="加强越中党内检查合作 巩固两国政治互信"></div><p align="center"><em>加强越中党内检查合作 巩固两国政治互信</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/615-18-58-48.png?w=1200&ssl=1&quality=75" alt="加强越中党内检查合作 巩固两国政治互信"></div><p align="center"><em>加强越中党内检查合作 巩固两国政治互信</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F15%2F1015-18-58-54.png&q=75" alt="国际媒体积极评价越美经贸合作前景"></div><p align="center"><em>国际媒体积极评价越美经贸合作前景</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/1015-18-58-54.png?w=1200&ssl=1&quality=75" alt="国际媒体积极评价越美经贸合作前景"></div><p align="center"><em>国际媒体积极评价越美经贸合作前景</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
@@ -1246,11 +1246,11 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F16%2F116-7-38-6.png&q=75" alt="越共中央总书记、国家主席苏林圆满结束赴美出席G20峰会及开展双边活动行程"></div><p align="center"><em>越共中央总书记、国家主席苏林圆满结束赴美出席G20峰会及开展双边活动行程</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F15%2F415-18-58-44.png&q=75" alt="黎明兴总理：岘港需集中落实三大战略转型"></div><p align="center"><em>黎明兴总理：岘港需集中落实三大战略转型</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/415-18-58-44.png?w=1200&ssl=1&quality=75" alt="黎明兴总理：岘港需集中落实三大战略转型"></div><p align="center"><em>黎明兴总理：岘港需集中落实三大战略转型</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F15%2F615-18-58-48.png&q=75" alt="加强越中党内检查合作 巩固两国政治互信"></div><p align="center"><em>加强越中党内检查合作 巩固两国政治互信</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/615-18-58-48.png?w=1200&ssl=1&quality=75" alt="加强越中党内检查合作 巩固两国政治互信"></div><p align="center"><em>加强越中党内检查合作 巩固两国政治互信</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F15%2F1015-18-58-54.png&q=75" alt="国际媒体积极评价越美经贸合作前景"></div><p align="center"><em>国际媒体积极评价越美经贸合作前景</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/1015-18-58-54.png?w=1200&ssl=1&quality=75" alt="国际媒体积极评价越美经贸合作前景"></div><p align="center"><em>国际媒体积极评价越美经贸合作前景</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
@@ -1322,11 +1322,11 @@
 
 越共中央总书记、国家主席苏林圆满结束赴美出席G20峰会及开展双边活动行程
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F15%2F415-18-58-44.png&q=75" alt="黎明兴总理：岘港需集中落实三大战略转型"></div><p align="center"><em>黎明兴总理：岘港需集中落实三大战略转型</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/415-18-58-44.png?w=1200&ssl=1&quality=75" alt="黎明兴总理：岘港需集中落实三大战略转型"></div><p align="center"><em>黎明兴总理：岘港需集中落实三大战略转型</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F15%2F615-18-58-48.png&q=75" alt="加强越中党内检查合作 巩固两国政治互信"></div><p align="center"><em>加强越中党内检查合作 巩固两国政治互信</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/615-18-58-48.png?w=1200&ssl=1&quality=75" alt="加强越中党内检查合作 巩固两国政治互信"></div><p align="center"><em>加强越中党内检查合作 巩固两国政治互信</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F15%2F1015-18-58-54.png&q=75" alt="国际媒体积极评价越美经贸合作前景"></div><p align="center"><em>国际媒体积极评价越美经贸合作前景</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/1015-18-58-54.png?w=1200&ssl=1&quality=75" alt="国际媒体积极评价越美经贸合作前景"></div><p align="center"><em>国际媒体积极评价越美经贸合作前景</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
@@ -1692,7 +1692,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F24%2Ftbt24-15-39-53.jpg&q=75" alt="越南文化日：构筑越南价值"></div><p align="center"><em>越南文化日：构筑越南价值</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F10%2F29%2F1429-15-29-13.jpg&q=75" alt="南部高棉族的史诗舞蹈与神话面具"></div><p align="center"><em>南部高棉族的史诗舞蹈与神话面具</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/10/29/1429-15-29-13.jpg?w=1200&ssl=1&quality=75" alt="南部高棉族的史诗舞蹈与神话面具"></div><p align="center"><em>南部高棉族的史诗舞蹈与神话面具</em></p>
 
 標籤：传统武术——连接越南与世界的新桥梁
 
@@ -2066,13 +2066,13 @@
 
 2026年越南OCOP产品节吸引逾30万人次 成交额近4000亿越盾
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F07%2F117-8-0-16.png&q=75" alt="越南老街推动与中国云南之间的跨境经济和物流合作"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/07/117-8-0-16.png?w=1200&ssl=1&quality=75" alt="越南老街推动与中国云南之间的跨境经济和物流合作"></div>
 
 越南老街推动与中国云南之间的跨境经济和物流合作
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F06%2F36-9-1-35.png&q=75" alt="河内发挥老年人资源优势 发展银发经济"></div><p align="center"><em>河内发挥老年人资源优势 发展银发经济</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/06/36-9-1-35.png?w=1200&ssl=1&quality=75" alt="河内发挥老年人资源优势 发展银发经济"></div><p align="center"><em>河内发挥老年人资源优势 发展银发经济</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F04%2F94-0-6-26.jpg&q=75" alt="2026年越南一乡一品节首次在胡志明市举办"></div><p align="center"><em>2026年越南一乡一品节首次在胡志明市举办</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/04/94-0-6-26.jpg?w=1200&ssl=1&quality=75" alt="2026年越南一乡一品节首次在胡志明市举办"></div><p align="center"><em>2026年越南一乡一品节首次在胡志明市举办</em></p>
 
 2026年越南“一乡一品”节首次在胡志明市举办
 
@@ -2106,7 +2106,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F06%2F36-9-1-35.png&q=75" alt="河内发挥老年人资源优势 发展银发经济"></div><p align="center"><em>河内发挥老年人资源优势 发展银发经济</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F04%2F94-0-6-26.jpg&q=75" alt="2026年越南一乡一品节首次在胡志明市举办"></div><p align="center"><em>2026年越南一乡一品节首次在胡志明市举办</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/04/94-0-6-26.jpg?w=1200&ssl=1&quality=75" alt="2026年越南一乡一品节首次在胡志明市举办"></div><p align="center"><em>2026年越南一乡一品节首次在胡志明市举办</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F03%2F93-0-26-40.png&q=75" alt="真云-陵姑经济区吸引多个工业和港口基础设施大型项目"></div><p align="center"><em>真云-陵姑经济区吸引多个工业和港口基础设施大型项目</em></p>
 
@@ -2182,11 +2182,11 @@ Saigon Co.op 副总经理阮玉胜表示，企业应将礼品市场作为提升�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F113-13-8-18.png&q=75" alt="越南年货礼品市场提前升温"></div><p align="center"><em>越南年货礼品市场提前升温</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F07%2F117-8-0-16.png&q=75" alt="越南老街推动与中国云南之间的跨境经济和物流合作"></div><p align="center"><em>越南老街推动与中国云南之间的跨境经济和物流合作</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/07/117-8-0-16.png?w=1200&ssl=1&quality=75" alt="越南老街推动与中国云南之间的跨境经济和物流合作"></div><p align="center"><em>越南老街推动与中国云南之间的跨境经济和物流合作</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F06%2F36-9-1-35.png&q=75" alt="河内发挥老年人资源优势 发展银发经济"></div><p align="center"><em>河内发挥老年人资源优势 发展银发经济</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/06/36-9-1-35.png?w=1200&ssl=1&quality=75" alt="河内发挥老年人资源优势 发展银发经济"></div><p align="center"><em>河内发挥老年人资源优势 发展银发经济</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F04%2F94-0-6-26.jpg&q=75" alt="2026年越南一乡一品节首次在胡志明市举办"></div><p align="center"><em>2026年越南一乡一品节首次在胡志明市举办</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/04/94-0-6-26.jpg?w=1200&ssl=1&quality=75" alt="2026年越南一乡一品节首次在胡志明市举办"></div><p align="center"><em>2026年越南一乡一品节首次在胡志明市举办</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F03%2F93-0-26-40.png&q=75" alt="真云-陵姑经济区吸引多个工业和港口基础设施大型项目"></div><p align="center"><em>真云-陵姑经济区吸引多个工业和港口基础设施大型项目</em></p>
 
@@ -2440,11 +2440,11 @@ Hiroumi Hamajima眼中的越南团队凝聚的力量
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F16%2F116-7-38-6.png&q=75" alt="越共中央总书记、国家主席苏林圆满结束赴美出席G20峰会及开展双边活动行程"></div><p align="center"><em>越共中央总书记、国家主席苏林圆满结束赴美出席G20峰会及开展双边活动行程</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F15%2F415-18-58-44.png&q=75" alt="黎明兴总理：岘港需集中落实三大战略转型"></div><p align="center"><em>黎明兴总理：岘港需集中落实三大战略转型</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/415-18-58-44.png?w=1200&ssl=1&quality=75" alt="黎明兴总理：岘港需集中落实三大战略转型"></div><p align="center"><em>黎明兴总理：岘港需集中落实三大战略转型</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F15%2F615-18-58-48.png&q=75" alt="加强越中党内检查合作 巩固两国政治互信"></div><p align="center"><em>加强越中党内检查合作 巩固两国政治互信</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/615-18-58-48.png?w=1200&ssl=1&quality=75" alt="加强越中党内检查合作 巩固两国政治互信"></div><p align="center"><em>加强越中党内检查合作 巩固两国政治互信</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F15%2F1015-18-58-54.png&q=75" alt="国际媒体积极评价越美经贸合作前景"></div><p align="center"><em>国际媒体积极评价越美经贸合作前景</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/1015-18-58-54.png?w=1200&ssl=1&quality=75" alt="国际媒体积极评价越美经贸合作前景"></div><p align="center"><em>国际媒体积极评价越美经贸合作前景</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
@@ -2510,11 +2510,11 @@ Hiroumi Hamajima眼中的越南团队凝聚的力量
 
 越共中央总书记、国家主席苏林圆满结束赴美出席G20峰会及开展双边活动行程
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F15%2F415-18-58-44.png&q=75" alt="黎明兴总理：岘港需集中落实三大战略转型"></div><p align="center"><em>黎明兴总理：岘港需集中落实三大战略转型</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/415-18-58-44.png?w=1200&ssl=1&quality=75" alt="黎明兴总理：岘港需集中落实三大战略转型"></div><p align="center"><em>黎明兴总理：岘港需集中落实三大战略转型</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F15%2F615-18-58-48.png&q=75" alt="加强越中党内检查合作 巩固两国政治互信"></div><p align="center"><em>加强越中党内检查合作 巩固两国政治互信</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/615-18-58-48.png?w=1200&ssl=1&quality=75" alt="加强越中党内检查合作 巩固两国政治互信"></div><p align="center"><em>加强越中党内检查合作 巩固两国政治互信</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F15%2F1015-18-58-54.png&q=75" alt="国际媒体积极评价越美经贸合作前景"></div><p align="center"><em>国际媒体积极评价越美经贸合作前景</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/1015-18-58-54.png?w=1200&ssl=1&quality=75" alt="国际媒体积极评价越美经贸合作前景"></div><p align="center"><em>国际媒体积极评价越美经贸合作前景</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
@@ -2576,11 +2576,11 @@ Hiroumi Hamajima眼中的越南团队凝聚的力量
 
 越共中央总书记、国家主席苏林圆满结束赴美出席G20峰会及开展双边活动行程
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F15%2F415-18-58-44.png&q=75" alt="黎明兴总理：岘港需集中落实三大战略转型"></div><p align="center"><em>黎明兴总理：岘港需集中落实三大战略转型</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/415-18-58-44.png?w=1200&ssl=1&quality=75" alt="黎明兴总理：岘港需集中落实三大战略转型"></div><p align="center"><em>黎明兴总理：岘港需集中落实三大战略转型</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F15%2F615-18-58-48.png&q=75" alt="加强越中党内检查合作 巩固两国政治互信"></div><p align="center"><em>加强越中党内检查合作 巩固两国政治互信</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/615-18-58-48.png?w=1200&ssl=1&quality=75" alt="加强越中党内检查合作 巩固两国政治互信"></div><p align="center"><em>加强越中党内检查合作 巩固两国政治互信</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F15%2F1015-18-58-54.png&q=75" alt="国际媒体积极评价越美经贸合作前景"></div><p align="center"><em>国际媒体积极评价越美经贸合作前景</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/1015-18-58-54.png?w=1200&ssl=1&quality=75" alt="国际媒体积极评价越美经贸合作前景"></div><p align="center"><em>国际媒体积极评价越美经贸合作前景</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
@@ -2724,11 +2724,11 @@ IMD世界竞争力中心主任阿图罗·布里斯(Arturo Bris)教授指出，�
 
 越共中央总书记、国家主席苏林圆满结束赴美出席G20峰会及开展双边活动行程
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F15%2F415-18-58-44.png&q=75" alt="黎明兴总理：岘港需集中落实三大战略转型"></div><p align="center"><em>黎明兴总理：岘港需集中落实三大战略转型</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/415-18-58-44.png?w=1200&ssl=1&quality=75" alt="黎明兴总理：岘港需集中落实三大战略转型"></div><p align="center"><em>黎明兴总理：岘港需集中落实三大战略转型</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F15%2F615-18-58-48.png&q=75" alt="加强越中党内检查合作 巩固两国政治互信"></div><p align="center"><em>加强越中党内检查合作 巩固两国政治互信</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/615-18-58-48.png?w=1200&ssl=1&quality=75" alt="加强越中党内检查合作 巩固两国政治互信"></div><p align="center"><em>加强越中党内检查合作 巩固两国政治互信</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F15%2F1015-18-58-54.png&q=75" alt="国际媒体积极评价越美经贸合作前景"></div><p align="center"><em>国际媒体积极评价越美经贸合作前景</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/1015-18-58-54.png?w=1200&ssl=1&quality=75" alt="国际媒体积极评价越美经贸合作前景"></div><p align="center"><em>国际媒体积极评价越美经贸合作前景</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 

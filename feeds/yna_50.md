@@ -1,3 +1,53 @@
+### BTS智旻向韩国地方教育厅捐款1亿韩元
+
+*2026-12-16 16:27*
+
+韩联社洪城12月16日电 韩国男团防弹少年团（BTS）成员智旻（朴智旻）向忠清南道教育厅捐赠1亿韩元（约合人民币50万元）奖学金，用于资助当地经济困难的学生。
+
+忠清南道教育厅16日表示，得益于这笔捐款，其所属的教育爱心奖学基金会计划将明年从幼儿园到高中各学段的受助学生人数从今年的334人增至433人，增幅达29.6%。教育厅方面已致信智旻表示感谢。（完）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F16%2FACK20261216003100881_02_i_P4.jpg&q=75" alt="BTS智旻 BIGHIT MUSIC、奈飞供图（图片严禁转载复制）"></div>
+
+BTS智旻 BIGHIT MUSIC、奈飞供图（图片严禁转载复制）
+
+lizhengyun@yna.co.kr
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F16%2FMYH20261216007100038_P1.jpg&q=75" alt="韩11月同比新增就业9.4万人 失业率2%"></div>
+
+韩11月同比新增就业9.4万人 失业率2%
+
+
+---
+### 韩国四大古宫和朝鲜王陵遗址年度访客首破2000万人次
+
+*2026-12-16 16:23｜张黎莉*
+
+韩联社首尔12月16日电 韩国国家遗产厅宫陵遗址本部16日表示，截至前一天，今年以来参观景福宫、德寿宫、昌德宫、昌庆宫四大宫殿，以及宗庙和朝鲜王陵的游客累计超过2000万人次。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F16%2FPYH2026121610850001300_P4.jpg&q=75" alt="12月16日，游客游览景福宫。 韩联社"></div><p align="center"><em>12月16日，游客游览景福宫。 韩联社</em></p>
+
+这是古宫和王陵遗址开放以来，年度访客规模首次超过2000万。去年该规模为1781万人次，鉴于即将到来的寒假和圣诞季，访客人数有望继续增加，年度参观人数将进一步刷新纪录。国家遗产厅当天在景福宫举行纪念活动，向游客们赠送了融入韩国传统文化元素的笔、徽章、钥匙扣等礼品。
+
+随着韩国古宫持续受到游客追捧，关于合理调整门票价格的讨论有望提上日程。古宫和王陵的年度访客2023年、2024年和2025年分别为1437.79万人次、1578.01万人次和1781.48万人次，连年创新高，但门票价格已连续20多年原地踏步。（完）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F16%2FPYH2026121610700001300_P4.jpg&q=75" alt="12月16日，在景福宫，国家遗产厅举行活动，纪念今年访问古宫和王陵的游客突破2000万人次。图为国家遗产厅厅长许民（左二）与游客合影留念。 韩联社"></div>
+
+12月16日，在景福宫，国家遗产厅举行活动，纪念今年访问古宫和王陵的游客突破2000万人次。图为国家遗产厅厅长许民（左二）与游客合影留念。 韩联社
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F16%2FPYH2026121610710001300_P4.jpg&q=75" alt="12月16日，在景福宫，国家遗产厅举行活动，纪念今年访问古宫和王陵的游客突破2000万人次。图为国家遗产厅厅长许民与游客合影留念。 韩联社"></div>
+
+12月16日，在景福宫，国家遗产厅举行活动，纪念今年访问古宫和王陵的游客突破2000万人次。图为国家遗产厅厅长许民与游客合影留念。 韩联社
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F16%2FPYH2026121610690001300_P4.jpg&q=75" alt="12月16日，在景福宫，国家遗产厅举行活动，纪念今年访问古宫和王陵的游客突破2000万人次。图为国家遗产厅厅长许民（右）向游客赠送纪念品。 韩联社"></div>
+
+12月16日，在景福宫，国家遗产厅举行活动，纪念今年访问古宫和王陵的游客突破2000万人次。图为国家遗产厅厅长许民（右）向游客赠送纪念品。 韩联社
+
+zhanglili456@yna.co.kr
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F16%2FMYH20261216007100038_P1.jpg&q=75" alt="韩11月同比新增就业9.4万人 失业率2%"></div><p align="center"><em>韩11月同比新增就业9.4万人 失业率2%</em></p>
+
+
+---
 ### 李在明再次要求国会提交外长等三名人选听证报告
 
 *2026-12-16 16:01｜李政芸*
@@ -8,13 +58,13 @@
 
 国会未能在原定期限15日之前通过上述三人的听证报告。根据韩国《人事听证会法》，总统可要求国会在10天内再次提交报告。若国会逾期仍未提交，总统可直接任命相关人选。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/cms/2026/12/16/33/PCM20261216000033990_P4.jpg?w=800&ssl=1&quality=75" alt="左起依次是康锦实、任雄淳和洪翼杓。 韩联社"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2026%2F12%2F16%2F33%2FPCM20261216000033990_P4.jpg&q=75" alt="左起依次是康锦实、任雄淳和洪翼杓。 韩联社"></div>
 
 左起依次是康锦实、任雄淳和洪翼杓。 韩联社
 
 lizhengyun@yna.co.kr
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/16/MYH20261216007100038_P1.jpg?w=800&ssl=1&quality=75" alt="韩11月同比新增就业9.4万人 失业率2%"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F16%2FMYH20261216007100038_P1.jpg&q=75" alt="韩11月同比新增就业9.4万人 失业率2%"></div>
 
 韩11月同比新增就业9.4万人 失业率2%
 
@@ -28,7 +78,7 @@ lizhengyun@yna.co.kr
 
 韩联社首尔12月16日电 据经纪公司YG娱乐16日消息，男团BIGBANG于13日至15日在日本东京巨蛋举办演唱会，共吸引16.5万人次捧场。
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/16/ACK20261216002200881_03_i_P4.jpg?w=800&ssl=1&quality=75" alt="BIGBANG东京巨蛋演出现场 YG娱乐供图（图片严禁转载复制）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F16%2FACK20261216002200881_03_i_P4.jpg&q=75" alt="BIGBANG东京巨蛋演出现场 YG娱乐供图（图片严禁转载复制）"></div>
 
 BIGBANG东京巨蛋演出现场 YG娱乐供图（图片严禁转载复制）
 
@@ -38,9 +88,9 @@ BIGBANG表示，“我们9年前许下一定会再来的承诺，而现在终于
 
 BIGBANG将通过此轮世巡在全球20座城市共举办41场演唱会。他们还将于本月26日至27日在瑞穗PayPay福冈巨蛋举行演唱会，为日本四大巨蛋演出画上句号。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/16/ACK20261216002200881_02_i_P4.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F16%2FACK20261216002200881_02_i_P4.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/16/MYH20261216007100038_P1.jpg?w=800&ssl=1&quality=75" alt="韩11月同比新增就业9.4万人 失业率2%"></div><p align="center"><em>韩11月同比新增就业9.4万人 失业率2%</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F16%2FMYH20261216007100038_P1.jpg&q=75" alt="韩11月同比新增就业9.4万人 失业率2%"></div><p align="center"><em>韩11月同比新增就业9.4万人 失业率2%</em></p>
 
 
 ---
@@ -50,7 +100,7 @@ BIGBANG将通过此轮世巡在全球20座城市共举办41场演唱会。他们
 
 韩联社首尔12月16日电 韩国政府正在研讨到2040年全面关闭燃煤电厂，但将仁川灵兴火电站5、6号机组等最多9台机组指定为安全保障能源，继续保留运行的方案。
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/16/ACK20261216002100881_06_i_P4.jpg?w=800&ssl=1&quality=75" alt="资料图片：仁川西区的西仁川综合火电站 韩联社"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F16%2FACK20261216002100881_06_i_P4.jpg&q=75" alt="资料图片：仁川西区的西仁川综合火电站 韩联社"></div>
 
 资料图片：仁川西区的西仁川综合火电站 韩联社
 
@@ -60,13 +110,13 @@ BIGBANG将通过此轮世巡在全球20座城市共举办41场演唱会。他们
 
 此外，对于配合“脱煤”政策推进的五家国有发电企业整合工作，政府计划于明年上半年确定整合后新公司的总部选址。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/16/ACK20261216002100881_04_i_P4.jpg?w=800&ssl=1&quality=75" alt="资料图片：2025年12月31日停运的忠清南道泰安火电站1号机组（最靠右） 韩联社/韩国西部发电供图（图片严禁转载复制）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F16%2FACK20261216002100881_04_i_P4.jpg&q=75" alt="资料图片：2025年12月31日停运的忠清南道泰安火电站1号机组（最靠右） 韩联社/韩国西部发电供图（图片严禁转载复制）"></div>
 
 资料图片：2025年12月31日停运的忠清南道泰安火电站1号机组（最靠右） 韩联社/韩国西部发电供图（图片严禁转载复制）
 
 zhanglili456@yna.co.kr
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/16/MYH20261216007100038_P1.jpg?w=800&ssl=1&quality=75" alt="韩11月同比新增就业9.4万人 失业率2%"></div><p align="center"><em>韩11月同比新增就业9.4万人 失业率2%</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F16%2FMYH20261216007100038_P1.jpg&q=75" alt="韩11月同比新增就业9.4万人 失业率2%"></div><p align="center"><em>韩11月同比新增就业9.4万人 失业率2%</em></p>
 
 
 ---
@@ -76,7 +126,7 @@ zhanglili456@yna.co.kr
 
 KOSDAQ收盘报732.52点，较前一交易日下跌8.00点。
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/16/MYH20261216007100038_P1.jpg?w=800&ssl=1&quality=75" alt="韩11月同比新增就业9.4万人 失业率2%"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F16%2FMYH20261216007100038_P1.jpg&q=75" alt="韩11月同比新增就业9.4万人 失业率2%"></div>
 
 韩11月同比新增就业9.4万人 失业率2%
 
@@ -88,7 +138,7 @@ KOSDAQ收盘报732.52点，较前一交易日下跌8.00点。
 
 KOSPI收盘报5039.69点，较前一交易日上升29.65点。
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/16/MYH20261216007100038_P1.jpg?w=800&ssl=1&quality=75" alt="韩11月同比新增就业9.4万人 失业率2%"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F16%2FMYH20261216007100038_P1.jpg&q=75" alt="韩11月同比新增就业9.4万人 失业率2%"></div>
 
 韩11月同比新增就业9.4万人 失业率2%
 
@@ -100,7 +150,7 @@ KOSPI收盘报5039.69点，较前一交易日上升29.65点。
 
 韩元对美元汇率报1350.0，较前一交易日下跌5.6韩元。
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/16/MYH20261216007100038_P1.jpg?w=800&ssl=1&quality=75" alt="韩11月同比新增就业9.4万人 失业率2%"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F16%2FMYH20261216007100038_P1.jpg&q=75" alt="韩11月同比新增就业9.4万人 失业率2%"></div>
 
 韩11月同比新增就业9.4万人 失业率2%
 
@@ -114,7 +164,7 @@ KOSPI收盘报5039.69点，较前一交易日上升29.65点。
 
 韩联社迈阿密12月16日电 韩国国家安保室长魏圣洛15日在美国迈阿密举行记者会宣布，韩国总统李在明将于18日（韩国时间19日上午）在美国佛罗里达州海湖庄园同美国总统特朗普举行会谈。
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/09/23/PYH2026092310060088100_P4.jpg?w=800&ssl=1&quality=75" alt="资料图片：当地时间9月22日，在纽约，韩国总统李在明（左）同美国总统特朗普举行会谈。 韩联社/联合采访团（图片严禁转载复制）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F09%2F23%2FPYH2026092310060088100_P4.jpg&q=75" alt="资料图片：当地时间9月22日，在纽约，韩国总统李在明（左）同美国总统特朗普举行会谈。 韩联社/联合采访团（图片严禁转载复制）"></div>
 
 资料图片：当地时间9月22日，在纽约，韩国总统李在明（左）同美国总统特朗普举行会谈。 韩联社/联合采访团（图片严禁转载复制）
 
@@ -124,7 +174,7 @@ KOSPI收盘报5039.69点，较前一交易日上升29.65点。
 
 青瓦台高官表示，政府希望借此次会谈加快推进核动力潜艇建造、铀浓缩及乏燃料后处理权限等相关磋商，争取明年初重启工作层谈判。双方还可能谈及战时作战指挥权移交问题及朝美首脑会谈的可能性。
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/11/19/PYH2026111910300088100_P4.jpg?w=800&ssl=1&quality=75" alt="资料图片：当地时间11月19日，在深圳国际交流中心，韩国总统李在明（右）在亚太经合组织第三十三次领导人非正式会议合影环节与美国总统特朗普握手致意。 韩联社"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F19%2FPYH2026111910300088100_P4.jpg&q=75" alt="资料图片：当地时间11月19日，在深圳国际交流中心，韩国总统李在明（右）在亚太经合组织第三十三次领导人非正式会议合影环节与美国总统特朗普握手致意。 韩联社"></div>
 
 资料图片：当地时间11月19日，在深圳国际交流中心，韩国总统李在明（右）在亚太经合组织第三十三次领导人非正式会议合影环节与美国总统特朗普握手致意。 韩联社
 
@@ -132,7 +182,7 @@ KOSPI收盘报5039.69点，较前一交易日上升29.65点。
 
 lizhengyun@yna.co.kr
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/16/MYH20261216007100038_P1.jpg?w=800&ssl=1&quality=75" alt="韩11月同比新增就业9.4万人 失业率2%"></div><p align="center"><em>韩11月同比新增就业9.4万人 失业率2%</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F16%2FMYH20261216007100038_P1.jpg&q=75" alt="韩11月同比新增就业9.4万人 失业率2%"></div><p align="center"><em>韩11月同比新增就业9.4万人 失业率2%</em></p>
 
 
 ---
@@ -146,13 +196,13 @@ lizhengyun@yna.co.kr
 
 据空军介绍，“双鹰”联演始于1991年，在韩美两国空军基地轮流举行。今年起，演习计划由每年8次减至4次，但单次参演兵力规模和战机出动架次均有所增加。由于应美方要求取消了第三次演习，今年实际共举行3次。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121603580001300_P4.jpg?w=800&ssl=1&quality=75" alt="韩军FA-50战机和美军F-16战机开展联合演练。 韩联社/空军供图（图片严禁转载复制）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F16%2FPYH2026121603580001300_P4.jpg&q=75" alt="韩军FA-50战机和美军F-16战机开展联合演练。 韩联社/空军供图（图片严禁转载复制）"></div>
 
 韩军FA-50战机和美军F-16战机开展联合演练。 韩联社/空军供图（图片严禁转载复制）
 
 lizhengyun@yna.co.kr
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/16/MYH20261216007100038_P1.jpg?w=800&ssl=1&quality=75" alt="韩11月同比新增就业9.4万人 失业率2%"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F16%2FMYH20261216007100038_P1.jpg&q=75" alt="韩11月同比新增就业9.4万人 失业率2%"></div>
 
 韩11月同比新增就业9.4万人 失业率2%
 
@@ -168,7 +218,7 @@ lizhengyun@yna.co.kr
 
 本届奥斯卡奖将于明年1月21日正式公布提名名单，并于3月14日在洛杉矶举行颁奖典礼。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/09/21/PYH2026092112780001300_P4.jpg?w=800&ssl=1&quality=75" alt="资料图片：李沧东 韩联社（图片严禁转载复制）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F09%2F21%2FPYH2026092112780001300_P4.jpg&q=75" alt="资料图片：李沧东 韩联社（图片严禁转载复制）"></div>
 
 资料图片：李沧东 韩联社（图片严禁转载复制）
 
@@ -180,7 +230,7 @@ lizhengyun@yna.co.kr
 
 详讯：韩片《可能的爱》荣膺洛杉矶影评人协会奖三冠王
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/16/MYH20261216007100038_P1.jpg?w=800&ssl=1&quality=75" alt="韩11月同比新增就业9.4万人 失业率2%"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F16%2FMYH20261216007100038_P1.jpg&q=75" alt="韩11月同比新增就业9.4万人 失业率2%"></div>
 
 韩11月同比新增就业9.4万人 失业率2%
 
@@ -194,7 +244,7 @@ lizhengyun@yna.co.kr
 
 韩联社华盛顿12月15日电 韩国国防部长官姜信哲15日在美国五角大楼同美国防长赫格塞思举行会谈。双方在开场发言中重申韩美同盟牢不可破，强调将推动同盟现代化建设并保持高度战备态势。
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/16/ACK20261216001100881_05_i_P4.jpg?w=800&ssl=1&quality=75" alt="当地时间12月15日，在美国五角大楼，韩国国防部长官姜信哲（左）同美国防长赫格塞思举行会谈。 韩联社/驻华盛顿韩国记者团（图片严禁转载复制）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F16%2FACK20261216001100881_05_i_P4.jpg&q=75" alt="当地时间12月15日，在美国五角大楼，韩国国防部长官姜信哲（左）同美国防长赫格塞思举行会谈。 韩联社/驻华盛顿韩国记者团（图片严禁转载复制）"></div>
 
 当地时间12月15日，在美国五角大楼，韩国国防部长官姜信哲（左）同美国防长赫格塞思举行会谈。 韩联社/驻华盛顿韩国记者团（图片严禁转载复制）
 
@@ -204,13 +254,13 @@ lizhengyun@yna.co.kr
 
 赫格塞思还表示，美国国防部高度评价韩军的实力，将继续同韩方加强协作，确保韩美同盟保持高度战备态势与合理军事部署。他强调，推进韩美同盟现代化将使同盟关系空前强大且持久稳固。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/16/ACK20261216001100881_03_i_P4.jpg?w=800&ssl=1&quality=75" alt="当地时间12月15日，在美国五角大楼，韩国国防部长官姜信哲（左二）同美国防长赫格塞思（右三）举行会谈。 韩联社/驻华盛顿韩国记者团（图片严禁转载复制）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F16%2FACK20261216001100881_03_i_P4.jpg&q=75" alt="当地时间12月15日，在美国五角大楼，韩国国防部长官姜信哲（左二）同美国防长赫格塞思（右三）举行会谈。 韩联社/驻华盛顿韩国记者团（图片严禁转载复制）"></div>
 
 当地时间12月15日，在美国五角大楼，韩国国防部长官姜信哲（左二）同美国防长赫格塞思（右三）举行会谈。 韩联社/驻华盛顿韩国记者团（图片严禁转载复制）
 
 lizhengyun@yna.co.kr
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/16/MYH20261216007100038_P1.jpg?w=800&ssl=1&quality=75" alt="韩11月同比新增就业9.4万人 失业率2%"></div><p align="center"><em>韩11月同比新增就业9.4万人 失业率2%</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F16%2FMYH20261216007100038_P1.jpg&q=75" alt="韩11月同比新增就业9.4万人 失业率2%"></div><p align="center"><em>韩11月同比新增就业9.4万人 失业率2%</em></p>
 
 
 ---
@@ -224,9 +274,9 @@ lizhengyun@yna.co.kr
 
 魏圣洛表示，韩美两国领导人将以此前积累的合作成果为基础，推动韩美同盟朝着更加坚实、互惠的方向发展，同时讨论如何在经济、安全等各领域进一步取得两国民众能够切实感受到的实际成果。双方还将就维护韩半岛和平稳定的合作方案交换意见。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/11/19/PYH2026111910560001300_P4.jpg?w=800&ssl=1&quality=75" alt="资料图片：李在明（右）和特朗普 韩联社"></div><p align="center"><em>资料图片：李在明（右）和特朗普 韩联社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F19%2FPYH2026111910560001300_P4.jpg&q=75" alt="资料图片：李在明（右）和特朗普 韩联社"></div><p align="center"><em>资料图片：李在明（右）和特朗普 韩联社</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/16/MYH20261216007100038_P1.jpg?w=800&ssl=1&quality=75" alt="韩11月同比新增就业9.4万人 失业率2%"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F16%2FMYH20261216007100038_P1.jpg&q=75" alt="韩11月同比新增就业9.4万人 失业率2%"></div>
 
 韩11月同比新增就业9.4万人 失业率2%
 
@@ -240,7 +290,7 @@ lizhengyun@yna.co.kr
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F19%2FPYH2026111910560001300_P4.jpg&q=75" alt="资料图片：李在明（右）和特朗普 韩联社"></div><p align="center"><em>资料图片：李在明（右）和特朗普 韩联社</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/16/MYH20261216007100038_P1.jpg?w=800&ssl=1&quality=75" alt="韩11月同比新增就业9.4万人 失业率2%"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F16%2FMYH20261216007100038_P1.jpg&q=75" alt="韩11月同比新增就业9.4万人 失业率2%"></div>
 
 韩11月同比新增就业9.4万人 失业率2%
 
@@ -254,7 +304,7 @@ lizhengyun@yna.co.kr
 
 韩联社迈阿密12月15日电 据韩国总统府青瓦台消息，韩国总统李在明15日在美国迈阿密出席二十国集团（G20）领导人峰会期间，同中国国家主席习近平单独会晤约16分钟，就韩中关系、韩半岛局势等交换意见。李在明呼吁中方继续为实现韩半岛和平共处与地区稳定发挥建设性作用。
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/16/ACK20261216000500881_01_i_P4.jpg?w=800&ssl=1&quality=75" alt="当地时间12月15日，在美国迈阿密，韩国总统李在明（右）在出席二十国集团（G20）领导人峰会期间，同中国国家主席习近平举行会晤。 韩联社/联合采访团（图片严禁转载复制）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F16%2FACK20261216000500881_01_i_P4.jpg&q=75" alt="当地时间12月15日，在美国迈阿密，韩国总统李在明（右）在出席二十国集团（G20）领导人峰会期间，同中国国家主席习近平举行会晤。 韩联社/联合采访团（图片严禁转载复制）"></div>
 
 当地时间12月15日，在美国迈阿密，韩国总统李在明（右）在出席二十国集团（G20）领导人峰会期间，同中国国家主席习近平举行会晤。 韩联社/联合采访团（图片严禁转载复制）
 
@@ -264,19 +314,19 @@ lizhengyun@yna.co.kr
 
 双方一致同意以明年两国建交35周年为契机，进一步加强各领域交流，推动双边关系迈上新台阶。
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/16/ACK20261216000500881_02_i_P4.jpg?w=800&ssl=1&quality=75" alt="当地时间12月15日，在美国迈阿密，韩国总统李在明（右三）在出席二十国集团（G20）领导人峰会期间，同中国国家主席习近平举行会晤。 韩联社/联合采访团（图片严禁转载复制）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F16%2FACK20261216000500881_02_i_P4.jpg&q=75" alt="当地时间12月15日，在美国迈阿密，韩国总统李在明（右三）在出席二十国集团（G20）领导人峰会期间，同中国国家主席习近平举行会晤。 韩联社/联合采访团（图片严禁转载复制）"></div>
 
 当地时间12月15日，在美国迈阿密，韩国总统李在明（右三）在出席二十国集团（G20）领导人峰会期间，同中国国家主席习近平举行会晤。 韩联社/联合采访团（图片严禁转载复制）
 
 就韩半岛问题，李在明强调，维护韩半岛及东北亚地区和平稳定对韩中关系持续发展至关重要，希望中方继续为实现半岛和平共处发挥建设性作用。习近平表示，面对变乱交织的国际形势，中方始终致力于维护地区和平稳定，愿同韩方保持密切沟通协调。
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121600470001300_P4.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F16%2FPYH2026121600470001300_P4.jpg&q=75"></div>
 
 李在明会后在社交平台X发文称，当前韩半岛周边主要国家间对话日益活跃，正是推动半岛局势向好发展的良机。他还表示，韩中两国作为近邻，能够如此频繁会晤、坦诚交流，是两国关系全面恢复的重要成果。（完）
 
 lizhengyun@yna.co.kr
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/16/MYH20261216007100038_P1.jpg?w=800&ssl=1&quality=75" alt="韩11月同比新增就业9.4万人 失业率2%"></div><p align="center"><em>韩11月同比新增就业9.4万人 失业率2%</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F16%2FMYH20261216007100038_P1.jpg&q=75" alt="韩11月同比新增就业9.4万人 失业率2%"></div><p align="center"><em>韩11月同比新增就业9.4万人 失业率2%</em></p>
 
 
 ---
@@ -286,7 +336,7 @@ lizhengyun@yna.co.kr
 
 KOSPI开盘报4883.31点，较前一交易日下跌126.73点。
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/16/MYH20261216007100038_P1.jpg?w=800&ssl=1&quality=75" alt="韩11月同比新增就业9.4万人 失业率2%"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F16%2FMYH20261216007100038_P1.jpg&q=75" alt="韩11月同比新增就业9.4万人 失业率2%"></div>
 
 韩11月同比新增就业9.4万人 失业率2%
 
@@ -298,7 +348,7 @@ KOSPI开盘报4883.31点，较前一交易日下跌126.73点。
 
 KOSDAQ开盘报731.76点，较前一交易日下跌8.76点。
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/16/MYH20261216007100038_P1.jpg?w=800&ssl=1&quality=75" alt="韩11月同比新增就业9.4万人 失业率2%"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F16%2FMYH20261216007100038_P1.jpg&q=75" alt="韩11月同比新增就业9.4万人 失业率2%"></div>
 
 韩11月同比新增就业9.4万人 失业率2%
 
@@ -322,7 +372,7 @@ KOSDAQ开盘报731.76点，较前一交易日下跌8.76点。
 
 资料图片：首尔一所大学的招聘信息公告栏 韩联社
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/16/MYH20261216005500038_P1.jpg?w=800&ssl=1&quality=75" alt="李在明19日将在迈阿密与特朗普举行会谈"></div><p align="center"><em>李在明19日将在迈阿密与特朗普举行会谈</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F16%2FMYH20261216007100038_P1.jpg&q=75" alt="韩11月同比新增就业9.4万人 失业率2%"></div><p align="center"><em>韩11月同比新增就业9.4万人 失业率2%</em></p>
 
 
 ---
@@ -354,7 +404,7 @@ KOSDAQ开盘报731.76点，较前一交易日下跌8.76点。
 
 2026年12月9日韩国主要报纸头条新闻
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/16/MYH20261216007100038_P1.jpg?w=800&ssl=1&quality=75" alt="韩11月同比新增就业9.4万人 失业率2%"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F16%2FMYH20261216007100038_P1.jpg&q=75" alt="韩11月同比新增就业9.4万人 失业率2%"></div>
 
 韩11月同比新增就业9.4万人 失业率2%
 
@@ -368,83 +418,17 @@ KOSDAQ开盘报731.76点，较前一交易日下跌8.76点。
 
 韩联社迈阿密12月15日电 据韩国总统府青瓦台消息，总统李在明15日在美国迈阿密出席二十国集团（G20）领导人峰会期间，同中国国家主席习近平单独会晤约16分钟。这是两国领导人继上月18日在深圳举行会谈后，时隔约一个月再次会面。
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/16/ACK20261216000200881_03_i_P4.jpg?w=800&ssl=1&quality=75" alt="当地时间12月15日，在美国迈阿密，韩国总统李在明（右）在出席二十国集团（G20）领导人峰会期间，同中国国家主席习近平举行会晤。 韩联社/联合采访团（图片严禁转载复制）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F16%2FACK20261216000200881_03_i_P4.jpg&q=75" alt="当地时间12月15日，在美国迈阿密，韩国总统李在明（右）在出席二十国集团（G20）领导人峰会期间，同中国国家主席习近平举行会晤。 韩联社/联合采访团（图片严禁转载复制）"></div>
 
 当地时间12月15日，在美国迈阿密，韩国总统李在明（右）在出席二十国集团（G20）领导人峰会期间，同中国国家主席习近平举行会晤。 韩联社/联合采访团（图片严禁转载复制）
 
 李在明表示，维护韩半岛及东北亚和平稳定对韩中关系持续发展至关重要，并呼吁中方继续为实现韩半岛和平共处作出建设性努力。双方商定以明年韩中建交35周年为契机，加强各领域交流。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121600460001300_P4.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F16%2FPYH2026121600460001300_P4.jpg&q=75"></div>
 
 lizhengyun@yna.co.kr
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/16/MYH20261216007100038_P1.jpg?w=800&ssl=1&quality=75" alt="韩11月同比新增就业9.4万人 失业率2%"></div><p align="center"><em>韩11月同比新增就业9.4万人 失业率2%</em></p>
-
-
----
-### 快讯：韩11月同比新增就业9.4万人
-
-*2026-12-16 08:00｜边龙珠*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F11%2FPYH2026111113540001300_P4.jpg&q=75" alt="资料图片：首尔一所大学的招聘信息公告栏 韩联社"></div>
-
-资料图片：首尔一所大学的招聘信息公告栏 韩联社
-
-详讯：韩10月同比新增就业13.9万人 失业率2%
-
-详讯：韩9月同比新增就业11.3万人 失业率2%
-
-详讯：韩8月同比新增就业18.4万人 失业率2%
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/16/MYH20261216007100038_P1.jpg?w=800&ssl=1&quality=75" alt="韩11月同比新增就业9.4万人 失业率2%"></div>
-
-韩11月同比新增就业9.4万人 失业率2%
-
-
----
-### 2026年12月16日韩国历史上的今天
-
-*2026-12-16 00:00｜尹洪京*
-
-1950年 韩国国会通过《关于组建国民防卫军的法令》。1959年 韩国女性团体协议会成立。1977年 韩国国会表决通过《12海里领海法》，规定韩国领海宽度为12海里。1982年 韩...
-
-1950年 韩国国会通过《关于组建国民防卫军的法令》。
-
-1977年 韩国国会表决通过《12海里领海法》，规定韩国领海宽度为12海里。
-
-1982年 韩国政府将被关押在监狱的政治家金大中移送到国立汉城大学医院（现首尔大学医院），并允许其赴美接受治疗。
-
-1987年 民正党总统候选人卢泰愚当选韩国第13届总统。
-
-1994年 国会表决通过有关韩国加入世界贸易组织（WTO）的议案。
-
-1996年 首尔高等法院在“双十二军事政变”和“五一八民主化运动”案件二审中分别判处前总统全斗焕和卢泰愚无期徒刑和有期徒刑17年。
-
-1997年 韩国政府废除韩元汇率浮动幅度限制法令。
-
-1997年 慰安妇受害人金学顺去世。金学顺在沉默近50年后公开了自己被迫在中国做日军慰安妇的亲身经历，成为第一个出面揭露日军慰安妇制度暴行的女性。
-
-2002年 全南大学研究组全球首次破译弧菌基因。
-
-2003年 韩国总统卢武铉任命律师金镇兴为负责调查总统亲信腐败案的独立检察官。
-
-2005年 韩朝结束第17次部长级会谈的总结会议并发表包含9项协议的联合新闻公报。
-
-2007年 韩国率先实现商用化的地面波数字多媒体广播（T-DMB）被采纳为国际电信联盟（ITU）的标准。
-
-2010年 韩中日正式签署《韩中日政府关于建立三国合作秘书处的协议》，商定于2011年成立三国合作秘书处。
-
-2014年 韩国国会议员和金大中和平中心相关人士等7名韩方人士访问朝鲜，向朝方转交花圈，纪念金正日去世三周年。
-
-2016年 韩美日三国在首尔举行第8次安全会议，就加强三边合作应对朝鲜核导问题进行讨论。
-
-2016年 韩日根据《军事情报保护协定》（GSOMIA）首次共享朝鲜核导情报。
-
-2017年 韩国总统文在寅在重庆同重庆市委书记陈敏尔共进午餐，双方就韩国与重庆两地合作等共同关心的问题交换意见。
-
-2020年 韩国佛教庆典活动“燃灯会”（Lantern Lighting Festival in the Republic of Korea）被列入联合国教科文组织《人类非物质文化遗产代表作名录》。联合国教科文组织非物质文化遗产保护政府间委员会在线举行第15次会议，并通过了有关将“燃灯会”入遗的申请。委员会评价称，燃灯会文化传统代代相传并与时俱进，展现出以包容性超越国籍、种族、宗教、残疾界限的文化多元性，并在困难时期为团结社会、攻克难关发挥重要作用。
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/16/MYH20261216007100038_P1.jpg?w=800&ssl=1&quality=75" alt="韩11月同比新增就业9.4万人 失业率2%"></div><p align="center"><em>韩11月同比新增就业9.4万人 失业率2%</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F16%2FMYH20261216007100038_P1.jpg&q=75" alt="韩11月同比新增就业9.4万人 失业率2%"></div><p align="center"><em>韩11月同比新增就业9.4万人 失业率2%</em></p>
 
 
 ---
@@ -454,7 +438,7 @@ lizhengyun@yna.co.kr
 
 韩联社首尔12月15日电 韩国空军15日表示，C-390大型运输机首次列装空军。韩军计划以此次引进的1号机为起点，在2027年底前共引进3架C-390。
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/15/ACK20261215003600881_02_i_P4.jpg?w=800&ssl=1&quality=75" alt="资料图片：C-390大型运输机 韩联社/空军供图（图片严禁转载复制）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F15%2FACK20261215003600881_02_i_P4.jpg&q=75" alt="资料图片：C-390大型运输机 韩联社/空军供图（图片严禁转载复制）"></div>
 
 资料图片：C-390大型运输机 韩联社/空军供图（图片严禁转载复制）
 
@@ -462,7 +446,7 @@ lizhengyun@yna.co.kr
 
 空军表示，C-390列装之后，可执行兵力、物资输送和支援海外派兵及救灾抢险等任务，进一步扩大运输战力运用范围。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121518520001300_P4.jpg?w=800&ssl=1&quality=75" alt="12月15日，在城南基地，C-390大型运输机1号机接装仪式举行。图为空军参谋总长金俊昊发表致辞。 韩联社/空军供图（图片严禁转载复制）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F15%2FPYH2026121518520001300_P4.jpg&q=75" alt="12月15日，在城南基地，C-390大型运输机1号机接装仪式举行。图为空军参谋总长金俊昊发表致辞。 韩联社/空军供图（图片严禁转载复制）"></div>
 
 12月15日，在城南基地，C-390大型运输机1号机接装仪式举行。图为空军参谋总长金俊昊发表致辞。 韩联社/空军供图（图片严禁转载复制）
 
@@ -480,7 +464,7 @@ zhanglili456@yna.co.kr
 
 据中国地震台网中心当天消息，甘肃省前一天上午发生5.8级地震，造成至少62人死亡、142人受伤，6000多间房屋受损。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121500630001300_P4.jpg?w=800&ssl=1&quality=75" alt="资料图片：李在明（中） 韩联社"></div><p align="center"><em>资料图片：李在明（中） 韩联社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F15%2FPYH2026121500630001300_P4.jpg&q=75" alt="资料图片：李在明（中） 韩联社"></div><p align="center"><em>资料图片：李在明（中） 韩联社</em></p>
 
 zhanglili456@yna.co.kr
 
@@ -500,7 +484,7 @@ zhanglili456@yna.co.kr
 
 对于“是否认为韩美随时都可移交战权”的提问，金圭河表示，将推动韩美朝着加强同盟与联合防卫态势的方向适时移交战权。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/04/PYH2026120402450001300_P4.jpg?w=800&ssl=1&quality=75" alt="资料图片：12月4日，金圭河到首尔龙山区国防部大楼的听证筹备办公室上班。 韩联社"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F04%2FPYH2026120402450001300_P4.jpg&q=75" alt="资料图片：12月4日，金圭河到首尔龙山区国防部大楼的听证筹备办公室上班。 韩联社"></div>
 
 资料图片：12月4日，金圭河到首尔龙山区国防部大楼的听证筹备办公室上班。 韩联社
 
@@ -526,7 +510,7 @@ zhanglili456@yna.co.kr
 
 至于“机会”，李在明表示，共享发展机会能为取得更大发展提供动力，这乃是韩国“全民发展”愿景的关键所在，并介绍了与此相关的韩国创业、AI政策。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121502190088100_P4.jpg?w=800&ssl=1&quality=75" alt="当地时间12月14日，在美国迈阿密，韩国总统李在明（第一排居中）出席二十国集团（G20）领导人第二十一次峰会并发言。 韩联社/联合采访团（图片严禁转载复制）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F15%2FPYH2026121502190088100_P4.jpg&q=75" alt="当地时间12月14日，在美国迈阿密，韩国总统李在明（第一排居中）出席二十国集团（G20）领导人第二十一次峰会并发言。 韩联社/联合采访团（图片严禁转载复制）"></div>
 
 当地时间12月14日，在美国迈阿密，韩国总统李在明（第一排居中）出席二十国集团（G20）领导人第二十一次峰会并发言。 韩联社/联合采访团（图片严禁转载复制）
 
@@ -542,7 +526,7 @@ zhanglili456@yna.co.kr
 
 当天上午，国会行政安全委员会和文化体育观光委员会在执政党共同民主党的主导下表决通过针对两人的人事听证报告，最大在野党国民力量所属议员集体离场表示抗议。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/14/ACK20261214001800881_01_i_P4.jpg?w=800&ssl=1&quality=75" alt="资料图片：韩俊镐（左）和姜由桢 韩联社"></div><p align="center"><em>资料图片：韩俊镐（左）和姜由桢 韩联社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F14%2FACK20261214001800881_01_i_P4.jpg&q=75" alt="资料图片：韩俊镐（左）和姜由桢 韩联社"></div><p align="center"><em>资料图片：韩俊镐（左）和姜由桢 韩联社</em></p>
 
 韩行安、文体两部部长人选听证报告获国会通过
 
@@ -564,7 +548,7 @@ zhanglili456@yna.co.kr
 
 在韩国，长官级（部长级）官员被提名人须经国会人事听证会，但获得任命并不需要国会同意，听证会被认为是“走形式”。须获国会同意的内阁成员只有国务总理一职。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/14/PYH2026121405110001300_P4.jpg?w=800&ssl=1&quality=75" alt="12月14日，国会行政安全委员会召开全会，表决通过韩俊镐人事听证报告。国民力量议员们离开会场，以示反对。 韩联社"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121405110001300_P4.jpg&q=75" alt="12月14日，国会行政安全委员会召开全会，表决通过韩俊镐人事听证报告。国民力量议员们离开会场，以示反对。 韩联社"></div>
 
 12月14日，国会行政安全委员会召开全会，表决通过韩俊镐人事听证报告。国民力量议员们离开会场，以示反对。 韩联社
 
@@ -590,7 +574,7 @@ zhanglili456@yna.co.kr
 
 双方此前商定于12月在华盛顿举行双边会谈，并在此基础上于明年初举行第58次韩美安保会议（SCM）。预计双方此次将着力缩小在战时作战指挥权移交问题上的分歧，为明年初的安保会议取得实质性成果铺路。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/10/28/PYH2026102812350001300_P4.jpg?w=800&ssl=1&quality=75" alt="资料图片：10月28日，在菲律宾宿务，韩国国防部长官姜信哲（右）同美国战争部长赫格塞思举行会晤。 韩联社/国防部供图（图片严禁转载复制）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F10%2F28%2FPYH2026102812350001300_P4.jpg&q=75" alt="资料图片：10月28日，在菲律宾宿务，韩国国防部长官姜信哲（右）同美国战争部长赫格塞思举行会晤。 韩联社/国防部供图（图片严禁转载复制）"></div>
 
 资料图片：10月28日，在菲律宾宿务，韩国国防部长官姜信哲（右）同美国战争部长赫格塞思举行会晤。 韩联社/国防部供图（图片严禁转载复制）
 
@@ -604,7 +588,7 @@ lizhengyun@yna.co.kr
 
 韩联社华盛顿12月13日电 美国总统特朗普在二十国集团（G20）领导人峰会前夕表示，他将与韩国总统李在明会面。双方是否会借此次峰会之机另举行双边首脑会谈备受关注。
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/09/23/PYH2026092310060088100_P4.jpg?w=800&ssl=1&quality=75" alt="资料图片：当地时间9月22日，在纽约，韩国总统李在明（左）同美国总统特朗普举行会谈。 韩联社/联合采访团（图片严禁转载复制）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F09%2F23%2FPYH2026092310060088100_P4.jpg&q=75" alt="资料图片：当地时间9月22日，在纽约，韩国总统李在明（左）同美国总统特朗普举行会谈。 韩联社/联合采访团（图片严禁转载复制）"></div>
 
 资料图片：当地时间9月22日，在纽约，韩国总统李在明（左）同美国总统特朗普举行会谈。 韩联社/联合采访团（图片严禁转载复制）
 
@@ -614,7 +598,7 @@ lizhengyun@yna.co.kr
 
 若韩美首脑会谈得以举行，预计韩国建造核动力潜艇、扩大韩美核能合作等后续磋商将成为主要议题。双方可能就战时作战指挥权移交等韩美同盟议题，以及朝核问题、朝美对话等韩半岛局势相关事宜交换意见。经贸方面，双方或将讨论韩国对美投资计划等双边贸易协议的落实情况。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/11/19/PYH2026111910300088100_P4.jpg?w=800&ssl=1&quality=75" alt="资料图片：当地时间11月19日，在深圳国际交流中心，韩国总统李在明（右）在亚太经合组织第三十三次领导人非正式会议合影环节与美国总统特朗普握手致意。 韩联社"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F19%2FPYH2026111910300088100_P4.jpg&q=75" alt="资料图片：当地时间11月19日，在深圳国际交流中心，韩国总统李在明（右）在亚太经合组织第三十三次领导人非正式会议合影环节与美国总统特朗普握手致意。 韩联社"></div>
 
 资料图片：当地时间11月19日，在深圳国际交流中心，韩国总统李在明（右）在亚太经合组织第三十三次领导人非正式会议合影环节与美国总统特朗普握手致意。 韩联社
 
@@ -634,7 +618,7 @@ lizhengyun@yna.co.kr
 
 另外，法务部将于15日前后召开假释审查委员会会议，敲定圣诞节假释对象。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/10/13/PYH2026101312300001300_P4.jpg?w=800&ssl=1&quality=75" alt="资料图片：法务部大楼 韩联社"></div><p align="center"><em>资料图片：法务部大楼 韩联社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F10%2F13%2FPYH2026101312300001300_P4.jpg&q=75" alt="资料图片：法务部大楼 韩联社"></div><p align="center"><em>资料图片：法务部大楼 韩联社</em></p>
 
 详讯：韩国光复节特赦84万人 含革新党前党首曹国
 
@@ -650,7 +634,7 @@ lizhengyun@yna.co.kr
 
 总统府青瓦台高级人士最近在记者会上表示，正在推进李在明借G20之机同主要国家领导人举行会谈。李在明是否将同特朗普举行会谈备受关注。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/07/24/PYH2026072408310001300_P4.jpg?w=800&ssl=1&quality=75" alt="资料图片：7月24日，在首尔机场，李在明夫妇开启美国和南美之旅。 韩联社"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F07%2F24%2FPYH2026072408310001300_P4.jpg&q=75" alt="资料图片：7月24日，在首尔机场，李在明夫妇开启美国和南美之旅。 韩联社"></div>
 
 资料图片：7月24日，在首尔机场，李在明夫妇开启美国和南美之旅。 韩联社
 
@@ -664,19 +648,17 @@ lizhengyun@yna.co.kr
 
 韩联社首尔12月11日电 韩国国家情报院（国情院）院长被提名人康锦实11日就在野党方面质疑其“亲华倾向”一事回应称，除中国外，她还与美国进行了不少交流。
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/11/PYH2026121107580001300_P4.jpg?w=800&ssl=1&quality=75" alt="12月11日，在国会，康锦实出席国会情报委员会的人事听证会。 韩联社"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F11%2FPYH2026121107580001300_P4.jpg&q=75" alt="12月11日，在国会，康锦实出席国会情报委员会的人事听证会。 韩联社"></div>
 
 12月11日，在国会，康锦实出席国会情报委员会的人事听证会。 韩联社
 
 康锦实当天在国会情报委员会人事听证会上表述如上。她表示，自己曾受聘为中国地方政府特别顾问的2013年和2014年，恰好是不少韩国律所和企业积极进军中国的时期。特别顾问一职是无薪名誉职务，主要负责开展招商引资活动。
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/11/PYH2026121105080001300_P4.jpg?w=800&ssl=1&quality=75" alt="12月11日，在国会，康锦实（左）在国会情报委员会人事听证会上递交宣誓书。 韩联社"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F11%2FPYH2026121105080001300_P4.jpg&q=75" alt="12月11日，在国会，康锦实（左）在国会情报委员会人事听证会上递交宣誓书。 韩联社"></div>
 
 12月11日，在国会，康锦实（左）在国会情报委员会人事听证会上递交宣誓书。 韩联社
 
 康锦实还介绍，她曾在由美国政府成立、支持六二五战争（韩国战争）战后重建项目的“亚洲基金会”担任理事职务10年，近期还通过律所与战略咨询公司“亚洲集团”进行了交流。她解释称，自己身为律师开展了各种全球性活动，并非仅涉及中国。（完）
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121614060088100_P2.jpg?w=800&ssl=1&quality=75" alt="缉毒犬查缉毒品演示"></div><p align="center"><em>缉毒犬查缉毒品演示</em></p>
 
 
 ---
@@ -690,13 +672,11 @@ lizhengyun@yna.co.kr
 
 去年6月，韩国水电与核电公司同捷克电力公司所属的杜库凡尼二期电厂公司签署了，合同金额为26万亿韩元（约合人民币1302亿元）。据此，韩企将在杜库凡尼地区修建两座装机容量1吉瓦（GW）级的反应堆。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/11/PYH2026121106700088100_P4.jpg?w=800&ssl=1&quality=75" alt="12月11日，在韩国总统府青瓦台，总统李在明（右）接见捷克副总理兼工贸部长卡雷尔·哈夫利切克。 韩联社"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F11%2FPYH2026121106700088100_P4.jpg&q=75" alt="12月11日，在韩国总统府青瓦台，总统李在明（右）接见捷克副总理兼工贸部长卡雷尔·哈夫利切克。 韩联社"></div>
 
 12月11日，在韩国总统府青瓦台，总统李在明（右）接见捷克副总理兼工贸部长卡雷尔·哈夫利切克。 韩联社
 
 韩捷领导人通话高度评价两国签署核电站建设项目合同
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121614060088100_P2.jpg?w=800&ssl=1&quality=75" alt="缉毒犬查缉毒品演示"></div><p align="center"><em>缉毒犬查缉毒品演示</em></p>
 
 
 ---
@@ -762,6 +742,22 @@ lizhengyun@yna.co.kr
 
 
 ---
+### 快讯：韩11月同比新增就业9.4万人
+
+*2026-12-16 08:00｜边龙珠*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F11%2FPYH2026111113540001300_P4.jpg&q=75" alt="资料图片：首尔一所大学的招聘信息公告栏 韩联社"></div>
+
+资料图片：首尔一所大学的招聘信息公告栏 韩联社
+
+详讯：韩10月同比新增就业13.9万人 失业率2%
+
+详讯：韩9月同比新增就业11.3万人 失业率2%
+
+详讯：韩8月同比新增就业18.4万人 失业率2%
+
+
+---
 ### 股市收盘:KOSDAQ▲6.35
 
 *2026-12-15 15:33｜中文新闻组*
@@ -814,7 +810,7 @@ KOSDAQ开盘报735.38点，较前一交易日上升1.21点。
 
 央行表示，除通过既有国际黄金市场收购黄金之外，此次措施有效实现了黄金收购渠道多元化，持续购入国产黄金是央行的基本方针。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/cms/2021/12/24/17/PCM20211224000017990_P4.jpg?w=800&ssl=1&quality=75" alt="资料图片：韩国银行办公楼 韩联社"></div><p align="center"><em>资料图片：韩国银行办公楼 韩联社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2021%2F12%2F24%2F17%2FPCM20211224000017990_P4.jpg&q=75" alt="资料图片：韩国银行办公楼 韩联社"></div><p align="center"><em>资料图片：韩国银行办公楼 韩联社</em></p>
 
 韩7月外储4279.5亿美元 环比增5.9亿美元
 
@@ -834,7 +830,7 @@ KOSDAQ开盘报735.38点，较前一交易日上升1.21点。
 
 韩联社济州12月14日电 韩国济州国际自由城市开发中心（JDC）14日表示，该中心11日在上海与中国绿地集团总部签署加强济州医疗城投资合作的谅解备忘录（MOU），推动长期停滞的项目重回正轨。
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2022/01/20/PYH2022012013040005600_P4.jpg?w=800&ssl=1&quality=75" alt="资料图片：济州国际自由城市开发中心医疗服务中心 韩联社"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2022%2F01%2F20%2FPYH2022012013040005600_P4.jpg&q=75" alt="资料图片：济州国际自由城市开发中心医疗服务中心 韩联社"></div>
 
 资料图片：济州国际自由城市开发中心医疗服务中心 韩联社
 
@@ -844,7 +840,7 @@ KOSDAQ开盘报735.38点，较前一交易日上升1.21点。
 
 济州医疗城位于济州道西归浦市，占地约154万平方米，是集医疗、休养等功能于一体的综合医疗园区。绿地济州自2017年起推动开设外资营利性医院，在韩国引发广泛争议。2019年，济州道撤销医院开设许可，项目此后长期陷入停滞。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/14/ACK20261214002400881_01_i_P4.jpg?w=800&ssl=1&quality=75" alt="12月11日，在上海，韩国济州国际自由城市开发中心与中国绿地集团总部签署加强济州医疗城投资合作的谅解备忘录。 济州国际自由城市开发中心供图（图片严禁转载复制）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F14%2FACK20261214002400881_01_i_P4.jpg&q=75" alt="12月11日，在上海，韩国济州国际自由城市开发中心与中国绿地集团总部签署加强济州医疗城投资合作的谅解备忘录。 济州国际自由城市开发中心供图（图片严禁转载复制）"></div>
 
 12月11日，在上海，韩国济州国际自由城市开发中心与中国绿地集团总部签署加强济州医疗城投资合作的谅解备忘录。 济州国际自由城市开发中心供图（图片严禁转载复制）
 
@@ -904,56 +900,54 @@ KOSDAQ开盘报722.30点，较前一交易日上升14.42点。
 
 “对位研究”预测，明年两家公司竞争将更为白热化。从明年起，HBM4在各家公司销售额中占比有望达到两位数，随着HBM4出货量增加，三星电子在全球市场所占比重有望持续升高。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/cms/2026/06/24/85/PCM20260624000085990_P4.jpg?w=800&ssl=1&quality=75" alt="SK海力士和三星电子HBM4 韩联社/SK海力士和三星电子供图（图片严禁转载复制）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2026%2F06%2F24%2F85%2FPCM20260624000085990_P4.jpg&q=75" alt="SK海力士和三星电子HBM4 韩联社/SK海力士和三星电子供图（图片严禁转载复制）"></div>
 
 SK海力士和三星电子HBM4 韩联社/SK海力士和三星电子供图（图片严禁转载复制）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/13/ACK20261213000700881_01_i_P4.jpg?w=800&ssl=1&quality=75" alt="2025年第三季度到2026年第三季度全球HBM市场份额，橙色为SK海力士，蓝色为三星电子。 “对位研究”供图（图片严禁转载复制）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F13%2FACK20261213000700881_01_i_P4.jpg&q=75" alt="2025年第三季度到2026年第三季度全球HBM市场份额，橙色为SK海力士，蓝色为三星电子。 “对位研究”供图（图片严禁转载复制）"></div>
 
 2025年第三季度到2026年第三季度全球HBM市场份额，橙色为SK海力士，蓝色为三星电子。 “对位研究”供图（图片严禁转载复制）
 
 
 ---
-### 尹锡悦涉嫌违法接受民调案下周终审宣判
+### 2026年12月16日韩国历史上的今天
 
-*2026-12-15 18:30｜朴慧润*
+*2026-12-16 00:00｜尹洪京*
 
-韩联社首尔12月15日电 据韩国法律界15日消息，韩国大法院（最高法院）将于24日对前总统尹锡悦涉嫌违法接受民调服务案作出终审判决。
+1950年 韩国国会通过《关于组建国民防卫军的法令》。1959年 韩国女性团体协议会成立。1977年 韩国国会表决通过《12海里领海法》，规定韩国领海宽度为12海里。1982年 韩...
 
-独立检察组（独检组）指控，尹锡悦涉嫌与夫人金建希合谋，于2021年6月至2022年3月免费接受政治掮客明泰均提供的58次民调服务，价值相当于2.7亿韩元（约合人民币134.9万元），被指控违反《政治资金法》。一审法院于今年7月宣判，判处尹锡悦有期徒刑2年、明泰均有期徒刑1年6个月。法院当时认定，明泰均向尹锡悦夫妇提供相当于14次民调服务费用的2792万韩元，该款项属于政治资金。
+1950年 韩国国会通过《关于组建国民防卫军的法令》。
 
-但 二审法院10月推翻一审判决，判处尹锡悦无罪 。二审法院认定，难以将明泰均向尹锡悦夫妇提供的利益视为财产利益。考虑到“政治基金捐赠行为”的前提条件是受贿方取得财产利益，因此不能将明泰均相关行为视为政治资金捐赠。独检组就此不服提起抗诉。（完）
+1977年 韩国国会表决通过《12海里领海法》，规定韩国领海宽度为12海里。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2026%2F10%2F07%2F27%2FPCM20261007000127990_P4.jpg&q=75" alt="资料图片：尹锡悦（左二）和明泰均（右一） 韩联社"></div>
+1982年 韩国政府将被关押在监狱的政治家金大中移送到国立汉城大学医院（现首尔大学医院），并允许其赴美接受治疗。
 
-资料图片：尹锡悦（左二）和明泰均（右一） 韩联社
+1987年 民正党总统候选人卢泰愚当选韩国第13届总统。
 
+1994年 国会表决通过有关韩国加入世界贸易组织（WTO）的议案。
 
----
-### 2026年12月15日韩联社要闻简报
+1996年 首尔高等法院在“双十二军事政变”和“五一八民主化运动”案件二审中分别判处前总统全斗焕和卢泰愚无期徒刑和有期徒刑17年。
 
-*2026-12-15 17:00｜朴慧润*
+1997年 韩国政府废除韩元汇率浮动幅度限制法令。
 
-▲李在明G20讲话：以创新与挑战摆脱低增长韩国总统李在明当地时间14日在美国迈阿密出席二十国集团（G20）领导人第二十一次峰会，并发表讲话强调应通过投资创新、鼓励挑战、共享机遇来摆...
+1997年 慰安妇受害人金学顺去世。金学顺在沉默近50年后公开了自己被迫在中国做日军慰安妇的亲身经历，成为第一个出面揭露日军慰安妇制度暴行的女性。
 
-▲李在明G20讲话：以创新与挑战摆脱低增长
+2002年 全南大学研究组全球首次破译弧菌基因。
 
-韩国总统李在明当地时间14日在美国迈阿密出席二十国集团（G20）领导人第二十一次峰会，并发表讲话强调应通过投资创新、鼓励挑战、共享机遇来摆脱低增长局面。
+2003年 韩国总统卢武铉任命律师金镇兴为负责调查总统亲信腐败案的独立检察官。
 
-▲朝鲜谈及韩美涉核磋商 称将增强核武力量
+2005年 韩朝结束第17次部长级会谈的总结会议并发表包含9项协议的联合新闻公报。
 
-朝鲜15日再次提及韩美核咨商小组会议重申“朝鲜无核化”目标一事，声称将持续增强核武力量，并在年底举行的劳动党中央委员会全体会议上具体讨论相关事宜。
+2007年 韩国率先实现商用化的地面波数字多媒体广播（T-DMB）被采纳为国际电信联盟（ITU）的标准。
 
-▲李在明就中国甘肃地震向遇难者家属和受灾民众表慰问
+2010年 韩中日正式签署《韩中日政府关于建立三国合作秘书处的协议》，商定于2011年成立三国合作秘书处。
 
-李在明15日在社交平台X（原推特）发文称，惊悉中国甘肃省发生地震，造成重大人员伤亡，我对此深感痛惜。我谨代表大韩民国政府和国民，向地震遇难者表示深切哀悼，向遇难者家属和受灾居民致以诚挚的慰问。
+2014年 韩国国会议员和金大中和平中心相关人士等7名韩方人士访问朝鲜，向朝方转交花圈，纪念金正日去世三周年。
 
-▲韩联参议长人选：韩美移交战权条件已很成熟
+2016年 韩美日三国在首尔举行第8次安全会议，就加强三边合作应对朝鲜核导问题进行讨论。
 
-韩国联合参谋本部议长被提名人金圭河15日表示，韩方从美方收回战时作战指挥权（战权）的条件已经很成熟。他表示，韩军一直以来为具备主导执行韩半岛防卫任务的能力而竭尽全力。
+2016年 韩日根据《军事情报保护协定》（GSOMIA）首次共享朝鲜核导情报。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F15%2FPYH2026121500950001300_P4.jpg&q=75" alt="当地时间12月14日，在美国迈阿密特朗普国家多拉尔度假村，李在明（居中）出席G20峰会。 韩联社/联合采访团"></div>
+2017年 韩国总统文在寅在重庆同重庆市委书记陈敏尔共进午餐，双方就韩国与重庆两地合作等共同关心的问题交换意见。
 
-当地时间12月14日，在美国迈阿密特朗普国家多拉尔度假村，李在明（居中）出席G20峰会。 韩联社/联合采访团
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121614060088100_P2.jpg?w=800&ssl=1&quality=75" alt="缉毒犬查缉毒品演示"></div><p align="center"><em>缉毒犬查缉毒品演示</em></p>
+2020年 韩国佛教庆典活动“燃灯会”（Lantern Lighting Festival in the Republic of Korea）被列入联合国教科文组织《人类非物质文化遗产代表作名录》。联合国教科文组织非物质文化遗产保护政府间委员会在线举行第15次会议，并通过了有关将“燃灯会”入遗的申请。委员会评价称，燃灯会文化传统代代相传并与时俱进，展现出以包容性超越国籍、种族、宗教、残疾界限的文化多元性，并在困难时期为团结社会、攻克难关发挥重要作用。

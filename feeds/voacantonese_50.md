@@ -4,13 +4,11 @@
 
 This image contains sensitive content which some people may find offensive or disturbing. Click to reveal
 
-G7外長聲明涉台措辭不再提 “一個中國” 中方批評干涉內政
-
 * 美國之音
 
 2025年3月15日
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F0ac2973a-4180-4a3f-bdb7-a87072a16380_w1023_r1_s.jpg&q=75" alt="Image 8: G7外長星期五發表聯合聲明，增加了有關台灣的措辭，並刪除了過去聲明中 “一個中國”政策的言論。(路透社：2025年3月14日)"></div><p align="center"><em>Image 8: G7外長星期五發表聯合聲明，增加了有關台灣的措辭，並刪除了過去聲明中 “一個中國”政策的言論。(路透社：2025年3月14日)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F0ac2973a-4180-4a3f-bdb7-a87072a16380_w250_r1_s.jpg&q=75" alt="Image 8: G7外長星期五發表聯合聲明，增加了有關台灣的措辭，並刪除了過去聲明中 “一個中國”政策的言論。(路透社：2025年3月14日)"></div><p align="center"><em>Image 8: G7外長星期五發表聯合聲明，增加了有關台灣的措辭，並刪除了過去聲明中 “一個中國”政策的言論。(路透社：2025年3月14日)</em></p>
 
 G7外長星期五發表聯合聲明，增加了有關台灣的措辭，並刪除了過去聲明中 “一個中國”政策的言論。(路透社：2025年3月14日)
 
@@ -150,13 +148,11 @@ G7外長星期五發表聯合聲明，增加了有關台灣的措辭，並刪除
 
 This image contains sensitive content which some people may find offensive or disturbing. Click to reveal
 
-為維護國家安全 特朗普政府考慮對40多國實施簽證禁限制措施
-
 * 美國之音
 
 2025年3月15日
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/597CAD29-E1CA-4855-B805-69E437D28B51_w1023_r1_s.jpg?w=800&ssl=1&quality=75" alt="Image 8: 美國國務院(資料圖片)"></div><p align="center"><em>Image 8: 美國國務院(資料圖片)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F597CAD29-E1CA-4855-B805-69E437D28B51_w250_r1_s.jpg&q=75" alt="Image 8: 美國國務院(資料圖片)"></div><p align="center"><em>Image 8: 美國國務院(資料圖片)</em></p>
 
 美國國務院(資料圖片)
 
@@ -344,13 +340,11 @@ AIT官網上已經移除了武安妮的個人簡歷頁面；至截稿前AIT未�
 
 This image contains sensitive content which some people may find offensive or disturbing. Click to reveal
 
-克里姆林宮：有理由對停火協議感到樂觀
-
 * 美國之音
 
 2025年3月15日
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/4db52748-a7a7-49aa-8f44-f2e30ba596b8_w1023_r1_s.jpg?w=800&ssl=1&quality=75" alt="Image 8: 烏克蘭國家緊急服務局在第聶伯羅彼得羅夫斯克州的新聞社發布的照片顯示，在克里維里赫一處俄羅斯導彈襲擊現場，救援人員治療一名受傷的居民。(2025年3月14日)"></div><p align="center"><em>Image 8: 烏克蘭國家緊急服務局在第聶伯羅彼得羅夫斯克州的新聞社發布的照片顯示，在克里維里赫一處俄羅斯導彈襲擊現場，救援人員治療一名受傷的居民。(2025年3月14日)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4db52748-a7a7-49aa-8f44-f2e30ba596b8_w250_r1_s.jpg&q=75" alt="Image 8: 烏克蘭國家緊急服務局在第聶伯羅彼得羅夫斯克州的新聞社發布的照片顯示，在克里維里赫一處俄羅斯導彈襲擊現場，救援人員治療一名受傷的居民。(2025年3月14日)"></div><p align="center"><em>Image 8: 烏克蘭國家緊急服務局在第聶伯羅彼得羅夫斯克州的新聞社發布的照片顯示，在克里維里赫一處俄羅斯導彈襲擊現場，救援人員治療一名受傷的居民。(2025年3月14日)</em></p>
 
 烏克蘭國家緊急服務局在第聶伯羅彼得羅夫斯克州的新聞社發布的照片顯示，在克里維里赫一處俄羅斯導彈襲擊現場，救援人員治療一名受傷的居民。(2025年3月14日)
 
@@ -1236,13 +1230,13 @@ This image contains sensitive content which some people may find offensive or di
 
 2025年3月12日
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/ae9285fd-eba3-4525-8026-55c6cbfaef94_w1023_r1_s.jpg?w=800&ssl=1&quality=75" alt="Image 8: 印尼首都雅加達丹戎不碌港貨櫃碼頭。"></div><p align="center"><em>Image 8: 印尼首都雅加達丹戎不碌港貨櫃碼頭。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fae9285fd-eba3-4525-8026-55c6cbfaef94_w1023_r1_s.jpg&q=75" alt="Image 8: 印尼首都雅加達丹戎不碌港貨櫃碼頭。"></div><p align="center"><em>Image 8: 印尼首都雅加達丹戎不碌港貨櫃碼頭。</em></p>
 
 印尼首都雅加達丹戎不碌港貨櫃碼頭。
 
 印尼財政部星期三(3月12日)發佈，印尼將自3月25日起對從中國、泰國和台灣進口的聚醯胺薄膜(Nylon Film，另譯尼龍薄膜)徵收反傾銷進口稅。
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/ae9285fd-eba3-4525-8026-55c6cbfaef94_w250_r1.jpg?w=800&ssl=1&quality=75" alt="Image 9: 印尼將對中、泰、台的聚醯胺薄膜徵收反傾銷進口稅"></div><p align="center"><em>Image 9: 印尼將對中、泰、台的聚醯胺薄膜徵收反傾銷進口稅</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fae9285fd-eba3-4525-8026-55c6cbfaef94_w250_r1.jpg&q=75" alt="Image 9: 印尼將對中、泰、台的聚醯胺薄膜徵收反傾銷進口稅"></div><p align="center"><em>Image 9: 印尼將對中、泰、台的聚醯胺薄膜徵收反傾銷進口稅</em></p>
 
 by 美國之音
 
@@ -1502,9 +1496,9 @@ This image contains sensitive content which some people may find offensive or di
 
 2025年3月14日
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/BA98694B-BDC5-4596-B5E2-E43A95E5038C_w1023_r1_s.jpg?w=800&ssl=1&quality=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2FBA98694B-BDC5-4596-B5E2-E43A95E5038C_w1023_r1_s.jpg&q=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/BA98694B-BDC5-4596-B5E2-E43A95E5038C_w250_r1.jpg?w=800&ssl=1&quality=75" alt="Image 9: 美駐日大使提名人：將確保日本繼續加大對印太防務與美軍的支持"></div><p align="center"><em>Image 9: 美駐日大使提名人：將確保日本繼續加大對印太防務與美軍的支持</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2FBA98694B-BDC5-4596-B5E2-E43A95E5038C_w250_r1.jpg&q=75" alt="Image 9: 美駐日大使提名人：將確保日本繼續加大對印太防務與美軍的支持"></div><p align="center"><em>Image 9: 美駐日大使提名人：將確保日本繼續加大對印太防務與美軍的支持</em></p>
 
 by 美國之音
 
@@ -1634,9 +1628,9 @@ This image contains sensitive content which some people may find offensive or di
 
 2025年3月14日
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/6914beaa-7531-4d80-af24-818445725097_cx0_cy5_cw84_w1023_r1_s.png?w=800&ssl=1&quality=1" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F6914beaa-7531-4d80-af24-818445725097_cx0_cy5_cw84_w1023_r1_s.png&q=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/6914beaa-7531-4d80-af24-818445725097_w250_r1.png?w=800&ssl=1&quality=75" alt="Image 9: 特朗普實施“極限施壓”後中國與俄羅斯、伊朗進行三方會談"></div><p align="center"><em>Image 9: 特朗普實施“極限施壓”後中國與俄羅斯、伊朗進行三方會談</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F6914beaa-7531-4d80-af24-818445725097_w250_r1.png&q=75" alt="Image 9: 特朗普實施“極限施壓”後中國與俄羅斯、伊朗進行三方會談"></div><p align="center"><em>Image 9: 特朗普實施“極限施壓”後中國與俄羅斯、伊朗進行三方會談</em></p>
 
 by 美國之音
 
@@ -1710,7 +1704,7 @@ by 美國之音
 
 巴拿馬運河自1914年通航，作為連接大西洋與太平洋的重要水道，長期以來在全球經濟和軍事領域中佔據舉足輕重的地位。
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/3057ca31-7f18-47d2-bd51-aca9083e395d_w250_r0_s.jpg?w=800&ssl=1&quality=75" alt="Image 1: 從紐約到舊金山(三藩市)的航線在巴拿馬運河建造後大大縮短"></div><p align="center"><em>Image 1: 從紐約到舊金山(三藩市)的航線在巴拿馬運河建造後大大縮短</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F3057ca31-7f18-47d2-bd51-aca9083e395d_w250_r0_s.jpg&q=75" alt="Image 1: 從紐約到舊金山(三藩市)的航線在巴拿馬運河建造後大大縮短"></div><p align="center"><em>Image 1: 從紐約到舊金山(三藩市)的航線在巴拿馬運河建造後大大縮短</em></p>
 
 從紐約到舊金山(三藩市)的航線在巴拿馬運河建造後大大縮短
 
@@ -2034,11 +2028,13 @@ by 美國之音
 ---
 ### 賴清德定義中國為"境外敵對勢力"台灣恢復軍審制度嚴懲共諜
 
-*2025-03-13 17:11｜楊安*
+*2025-03-13 17:11*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260516114536im_%2Fhttps%3A%2Fgdb.voanews.com%2F1580a28b-4349-44d5-3423-08dd5c897904_w250_r1_s.jpg&q=75" alt="台灣總統賴清德2025年3月13日在台北就中國對台灣的滲透發表演說。 （照片來源：台灣總統府/法新社）"></div><p align="center"><em>台灣總統賴清德2025年3月13日在台北就中國對台灣的滲透發表演說。 （照片來源：台灣總統府/法新社）</em></p>
+台北 —
 
 面對中共對台灣軍隊日益加劇的滲透威脅，台灣總統賴清德3月13日召開國安高層會議，正式宣布恢復軍事審判制度，專責處理現役軍人涉叛亂、洩密、利敵等重大案件。同時，他也首次在官方場合明確將中國定義為“境外敵對勢力”，強調中共正透過各種手段削弱台灣國防安全，甚至在台發展武裝組織，引發廣泛關注。分析家指出，此舉不僅是對近年共諜案激增的回應，也顯示台灣政府正採取更強硬的國安策略，以反制中共的"認知戰"與"法律戰"。
+
+賴清德：共諜案三年增三倍
 
 賴清德在會議中引述台灣國安局最新報告，指出台灣軍方中共滲透的情況已達前所未有的嚴重程度。他表示，2024年因共諜案起訴人數共64人，是2021年的三倍之多；其中統促黨、復康聯盟黨、台灣軍政府等為中國發展叛國組織，佈建武裝力量的案例，在民主自由社會令人匪夷所思，但卻真真實實存在當前台灣社會。
 
@@ -2052,6 +2048,8 @@ by 美國之音
 
 台灣陸軍步兵訓練指揮部作戰研究發展室時任上校主任研究官向德恩，遭到退役同袍邵維強吸收，簽下向北京投降承諾書，此後亦以「老張」的化名刺探國軍的軍情。
 
+台灣復設軍事審判強化懲治
+
 為因應中國對台灣軍隊的滲透及間諜活動之威脅，賴清德表示，將全面檢討修正《軍事審判法》，恢復軍事審判制度，讓軍法官回到第一線，與檢調司法機關共同協力，處理現役軍人涉犯叛亂、利敵、洩密、廢弛職務、抗命等軍事犯罪之刑事案件。未來現役軍人觸犯《陸海空軍刑法》之軍事犯罪案例，將交由軍事法院審判。
 
 另外，針對現役及退役軍人發表"效忠敵人"等各種嚴重打擊士氣的爭議言行，將修法增訂處罰，以有效維護軍隊的紀律。
@@ -2059,6 +2057,8 @@ by 美國之音
 2013年，一名即將退伍的陸軍下士洪仲丘在部隊中遭受凌虐致死，引發台灣公民社會對軍審制度的不滿，在經過立法院快速修法之後，軍人在非戰爭時期的犯罪案，不再由軍法機關處理，而是交由一般司法機關審理和起訴；惟戰爭時現役軍人犯法仍受軍事審判。
 
 然而軍審制度退場不久後，台灣軍方發現“名存實亡”的軍法難以管教部隊，尤其軍人涉犯國安的案件被輕判更打擊軍心，因此不少專家學者也支持恢復軍審制度。
+
+共諜輕判軍法官重新上陣
 
 台灣國防大學政戰學院前院長餘宗基接受美國之音採訪時表示，軍法官由軍事學院養成訓練，又長期身在軍中，對於機密案件的敏感度遠勝過民間法官。過去一些民間法官在審理共諜案時竟然只判處“貪污”罪，現在恢復軍事審判制度，讓軍法官回到第一線，主要就是杜絕輕判共諜的案例。
 
@@ -2074,6 +2074,8 @@ by 美國之音
 
 盧德允向美國之音表示：“前面已經搞了一堆間諜了，你到後面才要想辦法處理，這叫治標沒有治本嘛！”
 
+中國全方面滲透
+
 賴清德另外提到，中國企圖讓台灣人民混淆自己的國家認同；將兩岸交流視為對台統戰的管道，在台灣內部區隔敵我，削弱敵我意識；要求、脅迫台商擴大在中國的投資，利誘台灣青年赴中國發展，且不擇手段覬覦台灣人才、竊取關鍵技術，影響台灣的經濟安全。諸多手段已是台灣“逆滲透法”所定義的“境外敵對勢力”。
 
 由於賴清德明確將中國定義為“境外敵對勢力”，而軍事審判制度當初設下“戰時”回歸的前提，台灣社會因此瀰漫是否將開戰的不安感。
@@ -2084,13 +2086,13 @@ by 美國之音
 
 沈世偉強調，未來現役軍人平時觸犯如違反效忠國家職責等罪，將受軍事審判；軍人所犯的若是一般犯罪案件，規劃仍由司法機關辦理。
 
+在野黨批賴清德“準戒嚴”
+
 馬英九基金會執行長蕭旭岑則說，當賴清德稱“中國”為“境外敵對勢力”，兩岸恐將陷入萬劫不復的境地。這代表賴清德在法制上全面將大陸當成敵國，意圖模仿俄烏戰爭模式，藉由引戰、衝突取得通往台獨的路徑。
 
 蕭旭岑表示，當年“洪仲丘事件”後，馬英九前總統推動軍事審判回歸普通司法體系的改革，如今賴清德走回頭路，更讓人質疑政府是否一步步推動恢復叛亂時期的軍法統治。至於行政部門可能的濫權，未來一步一步走向戒嚴或準戒嚴的方向，國人應該感到戒慎恐懼。
 
 民眾黨則批評賴清德一聲令下要恢復軍事審判制度，面對重大的政策變革，缺乏社會討論。政府有責任也有義務，用更清楚的輪廓回應台灣社會對國家安全的期望。
-
-標籤：台灣、編輯推薦、中國、中共、共諜、台灣總統賴清德
 
 
 ---

@@ -96,6 +96,44 @@ Déclaration conjointe de Downing Street et du Palais de l’Élysée.
 
 
 ---
+### 【錯誤】網傳聖誕節、平安夜是八國聯軍攻入北京後所訂？資深謠言！混淆火燒圓明園與八國聯軍之役
+
+*2026-12-16*
+
+網傳平安夜、聖誕節和「狂歡夜」是八國聯軍攻入北京後所訂定。實際上，傳言將兩場歷史戰事混為一談：英法聯軍火燒圓明園發生在 1860 年 10 月，八國聯軍攻入北京則是 1900 年 8 月，兩者相隔 40 年，且時間點皆不在 12 月。此外，聖誕節早在西元 4 世紀就已有慶祝紀錄，12 月 26 日在
+
+原始謠傳版本： 並在社群平台流傳： 查證解釋： 資料來源：英國國家陸軍博物館 - 日本外務省 - 梵蒂岡新聞網 - 美國國會圖書館 - 英國王室 -
+
+（1）1860 年 10 月火燒圓明園，與 1900 年 8 月八國聯軍攻入北京，是相隔 40 年的兩件事。（2）聖誕節的慶祝紀錄早在西元 4 世紀就已出現，平安夜也不是聯軍為進攻北京而訂定的。
+
+網傳平安夜、聖誕節和「狂歡夜」是八國聯軍攻入北京後所訂定的訊息。實際上，傳言將兩場歷史戰事混為一談：英法聯軍火燒圓明園發生在 1860 年 10 月，八國聯軍攻入北京則是 1900 年 8 月，兩者相隔 40 年，且時間點皆不在 12 月。此外，聖誕節早在西元 4 世紀就已有慶祝紀錄，12 月 26 日在英國則稱為「節禮日（Boxing Day）」，這些節日均與侵華戰事無關，傳言為錯誤資訊。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjw2MDgt8fPb001Mo4KkX8gX96zDbAdjWXXaDcVKKQfNYUAkFGdPUX7KzFvbcmYN_VlCjRxPq8Q1Yw1X4tAlYt_Slnr2Jeh5WwLiOTBAICTwhOeok8-DuLpwu_FagtLt-Qj5yxxNV2pOKgGsfS-1LF-oZua9NLBXLq7DKV_vzMZMSeJDcvtVecnTePKpYY%2Fs1600%2Fsocial-cover-1797405243451.png&q=75"></div>
+
+聖誕節是八國聯軍為了慶祝攻入北京而訂的嗎？
+
+了解一下歷史知識： 八國聯軍是哪八國? 日本軍8000人； 德國軍7000人； 沙俄軍4800人； 英國軍3000人； 美國軍2100人； 法國軍800人； 奥匈帝國軍580人； 義大利軍530人； 總共侵華八國聯軍合計26810人。 再了解一下"聖誕節": 1860年12月24日(平安夜)，這一天是八國聯軍準備進攻北京之夜，被八國聯軍確定為（平安夜）； 1860年12月25日(聖誕節)，英法等八國聯軍攻進北京城，用火燒毀了圓明園，這一天被八國聯軍確定為(聖誕節)； 1860年12月26號（狂歡夜），這一天英法等八國聯軍為進攻北京獲得勝利而狂歡，因此被八國聯軍稱之為(狂歡夜)。 24號“平安夜”、 25號“聖誕節”、 26號“狂歡夜” 知道了這些，做為中國人的你，還過這個"節"嗎？ 你還祝這個"節"快樂嗎？？？ 請轉發，讓更多人看到！
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjob77nP1oL2cy-bp-ctSbX32xFHAAk8__kYcGK-m45M8lHlPgq7VPktvgBg5sCJkMqLUEJYDIwDpm2NEGDjPXyvr96eJ4nfLhBFa1Fm7OIZ1yF5uqLKuGI4tRfeh1f6FWkpKEJ_j_a8i_-VII9VrSKdv8nwKONe-11vPWE-K6nuuSWlrmiS2GpEv42oO8%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-12-16%2520%25E4%25B8%258B%25E5%258D%25883.17.56-stamped.png&q=75"></div>
+
+這是舊謠言再次流傳。就目前查到的 Cofacts 公開紀錄，把 1860 年火燒圓明園與聖誕節連在一起的版本，。根據，1860 年 10 月，第二次鴉片戰爭期間，英、法軍隊劫掠圓明園。10 月 18 日，英方在額爾金下令後焚燒圓明園。英法軍隊同年 11 月已離開北京，並非到了 12 月 25 日才攻城、焚園。指出，八國聯軍是在 1900 年 8 月 14 日攻入北京。，月份也寫錯。指出，慶祝耶穌誕生的紀錄可追溯到西元 336 年；12 月 25 日是聖誕節，前一晚就是平安夜。早在 1843 年，英國作家狄更斯的《聖誕頌歌》就已出版，初版在當年的平安夜前售罄。保存並介紹這本書的早期版本。至於 12 月 26 日，說明，這天是聖斯德望日，在英國也稱為 Boxing Day。網傳「狂歡夜」是聯軍攻下北京後的慶功日，與史料記載不符。網傳說法把 1860 年 10 月英法聯軍之役的火燒圓明園，與 1900 年 8 月八國聯軍攻入北京混為一談。聖誕節的慶祝紀錄早在西元 4 世紀就已出現；。這是再次流傳的舊謠言，為錯誤資訊。
+
+火燒圓明園與八國聯軍攻入北京，相隔 40 年
+
+傳言把 1860 年英法聯軍之役與 1900 年八國聯軍之役混成同一場戰事
+
+平安夜、聖誕節和英國的節禮日，都不是為紀念八國聯軍攻入北京而訂定
+
+Japan-China Joint History Research Report（近現代史卷）
+
+Solemnity of the Nativity of Our Lord or Christmas
+
+Highlighting the Holidays: A Tale of Two Publishings
+
+A History of Royal Christmases
+
+
+---
 ### 【錯誤】網傳幫幼兒打疫苗醫師可賺8萬美元獎金？去脈絡化！曲解預防醫學獎勵機制
 
 *2026-12-16*
@@ -4035,51 +4073,3 @@ Flight history for Aeroflot flight SU273
 В Шереметьево подтвердили, что в рейсах из Таиланда измеряют температуру
 
 Шереметьево подтвердило измерение температуры у пассажиров из Таиланда
-
-
----
-### 【誤導】網傳法國學生上街的影片？根本原因是大量伊斯蘭難民湧入？挪用無關畫面且說法無根據
-
-*2026-10-09*
-
-原始謠傳版本： 並在社群平台流傳： 查證解釋： 資料來源：Erem News - إرم نيوز YouTube -FRANCE 24 -Le Parisien - Le Monde -Sortiraparis - RFI - BBC - The New York Times -
-
-（1）網路上主要流傳兩則影片，其中一則是音樂節活動畫面，與學生抗議無關。 （2）法國學生近期確實發起大規模示威，主因是不滿教育資源不足、校舍破舊及師資短缺等問題，並非傳言宣稱的「伊斯蘭難民湧入」。
-
-網傳「法國大騷亂，表面是學生不滿教育政策而上街鬧事」、「其實根本原因是大量伊斯蘭難民湧入」的訊息和影片。經查證，網傳影片混合了無關畫面，其中一則為 2025 年 6 月法國「世界音樂節」活動畫面，並非近期法國學生抗議的相關影像；自 2026 年 9 月中旬開始，法國學生發起大規模示威，訴求為不滿教育預算與師資不足、校舍環境惡劣等問題，與難民、宗教等議題無關。網傳訊息挪用過去的影片，且說法缺乏事實根據，為誤導訊息。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEh2iCA5dj_tdI2qaVHKGbnxpz7Wi6AwbTjsT_L5Jf7YGNCc9i0okrJAgMOgmUCh7dCn3qfdtsDx4bxJb0LmXBzAs-2_UouDBkF3vsdx-k_Fc_b_181tbUBa1VCkXoRuad9ucT7CgMzGbnKBihzdVcEmX0Uk5fa52wvTDQ2dFJpvErPYzqJApZhBGhJRLT8%2Fs1600%2Fsocial-cover-1791507142754.png&q=75"></div>
-
-法國大騷亂，表面是學生不滿教育政策而上街鬧事，其實根本原因是大量伊斯蘭難民湧入，左派馬克龍們縱容甚至歡迎（爲政治正確和選票），是法國正變成「法蘭西斯坦」的冰山一角。真正底座是，第一：伊斯蘭化。1970年法國僅有8座清真寺，現2600座，增加了300多倍！ 第二，走向共產主義（國營化，大鍋飯，高稅收，低效率，官僚橫行，窒息市場經濟等）。 不僅法國，整個歐洲都在「法國化」。馬克龍真是龍頭老大，帶來歐洲邁向災難、自宮、自取滅亡！
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgb-yYZ6dPelFGmS7ug5up78fJQm8xCjsYZYLoKxrEdcfm_VNA-tTBpuhmGnhwd_-amKyMSf1UYLSO095C73em79rEOJPlUuqmCBzWH1lydT8ZAMf2xFho-Q2fLgTJbG1FkA_PcXoEefkIce-RwiGHxWYZBEwZn9iNapoZCGUxwDHrlYle1g4r6WuKuMMQ%2Fs1600%2Fimage.png&q=75"></div>
-
-網路上主要流傳兩則影片，一個是有一大群人在圍欄外跳躍的直式影片，另一個則是《Fox News》在巴黎的直播連線報導；查核記者透過影片反搜工具 InVID 分析這兩則影片的關鍵畫面，並進行搜尋。（一）以 Google 反搜，查找到相同的畫面最早至少在 就已經出現在 YouTube 上，是阿拉伯媒體《Erem News》在報導法國某音樂節的一則新聞，標題和影片資訊欄指出，該音樂節發生神秘攻擊事件。《Erem News》的新聞取用了許多不同的影片，和網傳版本相符的片段被標註為 X 帳號「RadioGenoa」發布；以此為線索進一步搜尋，。以關鍵字搜尋 2025 年 6 月法國音樂節的相關新聞，綜合、（Le Parisien）、（Le Monde）等法國媒體報導，法國文化部在每年的 6 月 21 日都會舉辦（Fête de la Musique）活動，歷史悠久，可追溯至 1982 年。而 2025 年的音樂節上，至少有 2 名男子因持械行兇及投毒被逮捕拘留，導致至少 16 人受害；社群媒體上出現要在音樂節攻擊女性的貼文後，至少接獲法國和外國共 145 名受害者向警方報案。整場音樂節活動總共有超過 300 人因各種違法行為被拘留。（二）檢視網傳影片畫面，可以在看到後面建築物有「BOULINIER」字樣的招牌，經搜尋可知，其為位於的一間二手書店。法國旅遊網站2025 年發布的世界音樂節資訊指出，位於聖米歇爾大道盡頭的聖米歇爾廣場有舉辦音樂節相關表演活動；綜合以上，。（一）以 Google 反搜，查找到《Fox News》官方 YouTube 頻道在 2026 年 10 月 7 日發布有相同畫面的，全長接近 10 分鐘，以「法國騷亂愈演愈烈，左翼勢力趁機作亂」為標題。（二）綜合（RFI）、、（The New York Times）等媒體報導，自 2026 年 9 月中旬以來，法國各地的學生持續舉辦抗議活動，根據法國內政部統計，目前全法約有 30 場示威，超過 26 萬人參加，包括高中生、大學生、教師、家長及工會成員。學生主要抗議政府的教育經費不足，校舍破舊、衛生狀況惡劣，師資短缺無人代課，上學時間過長等等，但部分遊行的衝突升高，局勢緊張，演變成暴力事件，數百名學生、教師和警察受傷；數千人被捕，其中包括數量不明的外部滋事分子。網傳影片包含無關片段，其中一則為 2025 年 6 月法國「世界音樂節」的活動，和 2026 年的學生示威無關；法國自 2026 年 9 月爆發大規模的學生示威抗議，主因為教育資源與經費不足、師資短缺等問題，由於參與抗議的人數眾多，部分活動有演變為暴力事件的問題，但傳言宣稱和難民、宗教有關是沒有根據的說法，為誤導訊息。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhpfew8Fu-RMh4JQBocGG4O1_hOnnAC9TlMehxI8hdP6C9Bi6C6_FwDbSAFsEuhTadseZO768cau-vDUNlpX7b_xtZrQjoMGN77UP9zLCJla8YVu2HwEOSKi11xCAh_tIbV5xIH36kDP4Oyz5Wg6g26LyEveGTRMfWLN1P3Lhj_h6ACzKfOK4OTCaSEeAw%2Fs1600%2Fimage.png&q=75"></div>
-
-查找到在 2025 年 6 月 25 日曾發布相同影片，但推文中僅稱這是法國的音樂節，並沒有提到發生神秘攻擊
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEi6UJEiWN4fOuc8GDhzeap0mlXdcCW4V_IPQfrxRZ2Zn4Ztxh0asiJFr5WEyV7oZRVKJG7HRXJLVWZ985itpbFRNLtROzFp_7Au6hw0TooFenfufbfS6oOm0fLHy3awjPamoJIOEk3QZeSSce5WffcXpQlEXG3JtgSsSEX8v5lqLw9qX-4y7rZw3fCD7ss%2Fs1600%2Fimage.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgL4whnp4sEAkSvvVACvXpJXpQqmnitM45-JJPuw8BLFLE8hjec4ODun21ao75Bnxq69Vdfq_HtTZk9ZOCET4DaaN2qlve_fhQwyimAOQbFqXzkyXggKLh_0ej4kMp9eWZHfJNP3FzalGOFfSQXAfBTD0zL1NHt-a96HUbAxNiXguE55mvfCsM3C7t_fYU%2Fs1600%2Fimage.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhGVautco2HrDqEm1NYCJS8vaJNLPzatW7-Pp_Rw2H89vOccv76Z74pXoht5-0Yf39-mad0asqumsz7oz8K1HaCHZtlTvOzbPLGlPXfTSfOuyUTpP83my2nxtM4lc-Q1sOfnfMmrKil9Jfn-3OPD5Lt3kqiOwb0u7hFdsecSda7ZZcH-5m46J-dws39zhQ%2Fs1600%2Fimage.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgmoa4URicwrMLj823QURTAdkqUSU3zTHQK4_lf9eBKL1_r_eX4P54wtEQbM7NvqWqkbcchKk3uxLyb8C4tgvch79pxgCHbaKjhrG5cN_pUdt8l6M1QLvUinsEOIMwwERmBTSwOgL3ZmNO3sIaTu7h2jNgwOqZqmDpMwv9qYoWTc6yK0VV5GkD6BAW6UTk%2Fs1600%2Fimage.png&q=75"></div>
-
-"حقن في الزحام".. هجمات غامضة تربك مهرجان الموسيقى الفرنسي
-
-Bilan de la Fête de la musique : des piqûres et 300 gardes à vue
-
-Fête de la musique : six personnes poignardées à Paris, 24 femmes dénoncent des piqûres en Île-de-France
-
-Fête de la musique : 145 victimes de piqûres se signalent aux autorités, 12 suspects interpellés
-
-Fête de la Musique 2025: rock and metal on Place Saint-Michel in Paris
-
-法國數十萬人示威 學生誓言繼續抗議 馬克龍召集部長會議
-
-France's school protests: What lies behind the anger
-
-Live Updates: Students Rally in France for Second Day of Mass Protests in a Week

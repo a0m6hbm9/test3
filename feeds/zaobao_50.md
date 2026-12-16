@@ -1,8 +1,86 @@
+### 因病痛离职 收碗嫂被发现倒毙家中成腐尸
+
+*2026-12-16 15:47｜黄于殷*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3e934ac7c6f218ede526badfd8d5e71c7147340b6e9c2e491e196de37481f4ca%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="记者走访时，在涉事单位门口已能闻到些许异味，警方已在场展开调查。 （纪允贤摄）"></div><p align="center"><em>记者走访时，在涉事单位门口已能闻到些许异味，警方已在场展开调查。 （纪允贤摄）</em></p>
+
+七旬收碗嫂因病痛离职一年后，星期二（12月15日）被揭独自在家去世成腐尸。
+
+这起腐尸案在星期二傍晚6时左右被揭发，地点是盛港西路第458C座组屋四楼的一间单位。
+
+记者走访时，在涉事单位门口已能闻到些许异味，警方已在场展开调查。
+
+80岁邻居廖女士受访时透露，涉事单位住着一名身材娇小的老妇，她上一次见到对方是约一周前。两人认识约五年，平时也会互相打招呼、聊天。
+
+“她一个人住，性格安静内向，听说和儿子感情疏离，偶尔只见到有一两个朋友上门找她。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5065740a293a59cd53b854ca120cdad4bb2b2cc2a694483d0ff99c5e8253b465&q=75" alt="生前称身体不适 24岁独居女成腐尸"></div><p align="center"><em>生前称身体不适 24岁独居女成腐尸</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa577b2cafe9696d387eb0a25bc64db63c2a454b7d44ef5322537f444840e3db9&q=75" alt="独居父成腐尸 女儿愧疚道歉"></div><p align="center"><em>独居父成腐尸 女儿愧疚道歉</em></p>
+
+廖女士也说，星期一（14日）有朋友到她家时，曾提起在门口闻到异味，但她当时误以为是楼下邻居煮饭的味道。
+
+“她以前有在咖啡店收碗盘，差不多年初离职了就一直待在家里，也很少出来。”
+
+记者走访附近咖啡店时，一名72岁咖啡店员工王先生说，老妇之前曾说自己在家被东西打到头，因此请了一段时间的病假，过后不知为何就离职了。
+
+据他所知，老妇之前曾在附近另一家咖啡店收碗盘，之后才转到这里工作。老妇离职后，偶尔还是会看到她来咖啡店吃东西。
+
+“我们也不是很了解她，只知道她住在附近，上次见到她也快超过两个月了，会发生这种事也是可怜啊。”
+
+警方受询时证实，事发当日下午5时50分左右接获通报，警方抵达现场时，一名76岁妇女被发现倒卧在住家单位，医护人员当场宣告她死亡。
+
+经初步调查，警方排除涉及他杀，调查进行中。
+
+標籤：民生民声、独居老人
+
+
+---
+### 父多次酒后非礼10岁亲女 教师揭发报警
+
+*2026-12-16 15:17｜杨量而*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0aa90f224237af63d5b07093939b3656b714bf74a32678a60c4444e67a716b0f%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="被告和妻子在2015年离婚，女儿由妻子抚养，但女儿每个周末和假期都会到被告家，有时也会过夜。 （示意图）"></div><p align="center"><em>被告和妻子在2015年离婚，女儿由妻子抚养，但女儿每个周末和假期都会到被告家，有时也会过夜。 （示意图）</em></p>
+
+父亲多次酒后“性起”，对10岁亲生女儿伸出魔爪，不仅叫女儿为其手淫，还非礼其私处，星期三（12月16日）早上认罪。
+
+被告是一名49岁男子，他承认两项抵触儿童与青少年法令（简称CYPA）和一项非礼的控状，另一项侮辱女儿的罪行，由法官下判时一并考虑在内。
+
+根据案情，受害者是被告的亲生女儿，事发时年龄介于10岁至13岁。
+
+被告和妻子在2015年离婚，女儿由妻子抚养，但女儿每个周末和假期都会到被告家，有时也会过夜。
+
+2022年，被告有次喝醉酒躺在床上，受害者跑到被告床上拥抱他时，被告突然“性起”，竟在受害者面前脱下裤子，还引导对方为自己手淫。虽然受害者尝试把手抽走，但被告不仅拉着她的手，甚至还伸手非礼对方的私处。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe3a25dcccffff9d5510ce1721ee493b7676cc360a7aa7b532f8b5ab39e069521&q=75" alt="出狱两月性侵14岁少女还逼卖淫 男子一再重犯判12年预防性监禁"></div><p align="center"><em>出狱两月性侵14岁少女还逼卖淫 男子一再重犯判12年预防性监禁</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb3def564681ba483a9cb1222805337e9ef6985990064d60c62928138488ecc0b&q=75" alt="17年来性侵四名亲生女儿和继女 男子监16年半鞭22下"></div><p align="center"><em>17年来性侵四名亲生女儿和继女 男子监16年半鞭22下</em></p>
+
+2022年到2024年，被告有次宿醉回到房里，又对受害者伸出魔爪。
+
+2023年到2024年，被告同样在醉酒情况下，让受害者为其手淫，还进一步要求口交，受害者拒绝时，被告还叫她不要害羞。受害者站起来离开。
+
+控方指出，被告那些变态且自我满足的行为，给受害者造成严重的心理创伤。尽管距离被告上一次犯罪已过去两年，但受害者至今仍深受被告性虐待所带来的痛苦。
+
+控方因此要求60至71个月的监禁刑罚，并且要求被告赔偿2万零266元7角4分，用于支付受害者过去的伤痛、精神治疗费用和未来的治疗费用。
+
+去年3月4日，当时14岁的受害者在学校日记写作里，提及被告。教师因担心而找受害者交谈。
+
+其中一名教师在3月7日向警方报案。被告过后于3月10日被逮捕，于3月12日获准保释。
+
+受害者的母亲指出，受害者的行为去年发生明显变化，今年开始接受心理治疗。
+
+受害者今年因出现自杀和自残行为，已经五次被送到心理卫生学院急诊室，今年已经三次入院。
+
+標籤：民生民声、非礼、未成年少女、法庭新闻
+
+
+---
 ### 女佣当“阿窿” 放贷收息20％
 
 *2026-12-16 15:09｜李耀文*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/4976ce3e0f9e32bdaa399bb6342d1d4bb383a91f9b39d0f8da615c168cdc40aa?w=800&ssl=1&quality=75" alt="被告是来自缅甸的瑞辛，案发时在本地当女佣，面对六项抵触放贷人法令的控状。控方以一项提控，余项交由法官下判时一并考虑。 （示意图）"></div><p align="center"><em>被告是来自缅甸的瑞辛，案发时在本地当女佣，面对六项抵触放贷人法令的控状。控方以一项提控，余项交由法官下判时一并考虑。 （示意图）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4976ce3e0f9e32bdaa399bb6342d1d4bb383a91f9b39d0f8da615c168cdc40aa%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="被告是来自缅甸的瑞辛，案发时在本地当女佣，面对六项抵触放贷人法令的控状。控方以一项提控，余项交由法官下判时一并考虑。 （示意图）"></div><p align="center"><em>被告是来自缅甸的瑞辛，案发时在本地当女佣，面对六项抵触放贷人法令的控状。控方以一项提控，余项交由法官下判时一并考虑。 （示意图）</em></p>
 
 女佣当“ 阿窿 ”，向六人放贷共2万4200元，收取10%至20%的利息。她后来因恐吓其中一名欠债人，扬言在脸书公开照片，也将找上其雇主家，导致欠债人报警，非法放贷行为因此曝光。
 
@@ -12,11 +90,11 @@
 
 被告之后继续放贷给这名女友人，分别于2024年3月和5月借她3000元，利息介于10%至15%。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/9e5bfc772b09b66b7d16b06a1177eba00d758635aa12868ad24d70f7da4de1a1?w=800&ssl=1&quality=75" alt="境外大耳窿盯上新加坡人 两新加坡男峇厘岛遣返抵境被捕"></div><p align="center"><em>境外大耳窿盯上新加坡人 两新加坡男峇厘岛遣返抵境被捕</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9e5bfc772b09b66b7d16b06a1177eba00d758635aa12868ad24d70f7da4de1a1&q=75" alt="境外大耳窿盯上新加坡人 两新加坡男峇厘岛遣返抵境被捕"></div><p align="center"><em>境外大耳窿盯上新加坡人 两新加坡男峇厘岛遣返抵境被捕</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/83a3008278814cc15444e368934c5d4e70f742e40bf980fba77be28647a40d90?w=800&ssl=1&quality=75" alt="马国男涉来新当阿窿跑腿 单位外留字条撒冥纸"></div><p align="center"><em>马国男涉来新当阿窿跑腿 单位外留字条撒冥纸</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F83a3008278814cc15444e368934c5d4e70f742e40bf980fba77be28647a40d90&q=75" alt="马国男涉来新当阿窿跑腿 单位外留字条撒冥纸"></div><p align="center"><em>马国男涉来新当阿窿跑腿 单位外留字条撒冥纸</em></p>
 
-女友人虽有支付利息，但渐感到吃力，由于急需钱支付母亲医药费，于是再向被告借了700元。
+女友人虽有支付利息，但渐感吃力，由于急需钱支付母亲的医药费，于是再向被告借了700元。
 
 女友人后来无法偿还债务，被告竟恐吓说要将女友人的照片上载到脸书上，还要到对方的雇主家找她。
 
@@ -32,7 +110,7 @@
 
 *2026-12-16 15:04｜安诗一*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/9c08344c4eee056ef2641139c30b498d464ea801a7f70ae15d4a67499cfabd06?w=800&ssl=1&quality=75" alt="曾兄弟旅行社星期三（12月16日）答复《联合早报》询问时说，公司于上星期四（10日）发现一起网络安全事故。涉事服务器由负责支援公司预订系统的第三方服务供应商运营，因遭未经授权者入侵，导致曾兄弟旅行社和曾兄弟世界旅游约8万名客户的个人资料遭窃取。 （示意图）"></div><p align="center"><em>曾兄弟旅行社星期三（12月16日）答复《联合早报》询问时说，公司于上星期四（10日）发现一起网络安全事故。涉事服务器由负责支援公司预订系统的第三方服务供应商运营，因遭未经授权者入侵，导致曾兄弟旅行社和曾兄弟世界旅游约8万名客户的个人资料遭窃取。 （示意图）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9c08344c4eee056ef2641139c30b498d464ea801a7f70ae15d4a67499cfabd06%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="曾兄弟旅行社星期三（12月16日）答复《联合早报》询问时说，公司于上星期四（10日）发现一起网络安全事故。涉事服务器由负责支援公司预订系统的第三方服务供应商运营，因遭未经授权者入侵，导致曾兄弟旅行社和曾兄弟世界旅游约8万名客户的个人资料遭窃取。 （示意图）"></div><p align="center"><em>曾兄弟旅行社星期三（12月16日）答复《联合早报》询问时说，公司于上星期四（10日）发现一起网络安全事故。涉事服务器由负责支援公司预订系统的第三方服务供应商运营，因遭未经授权者入侵，导致曾兄弟旅行社和曾兄弟世界旅游约8万名客户的个人资料遭窃取。 （示意图）</em></p>
 
 曾兄弟集团约8万名客户的个人资料可能在一起 网络安全 事故中外泄，涉及护照详情、电邮地址和联络号码。
 
@@ -46,7 +124,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa8bec0f2e5d69c39fd7e12eff57429a93f0c27a2b070002b73a87c90dbab5958&q=75" alt="杨莉明：网安事故大增 加强防御刻不容缓"></div><p align="center"><em>杨莉明：网安事故大增 加强防御刻不容缓</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/d57936596fc1cd0ee6c7b84b92ebe1b84f6c2d5817f512081f9ceddd1e3cfc00?w=800&ssl=1&quality=75" alt="Parking.sg内部门户网站遭入侵 逾4万7000停车记录外泄"></div><p align="center"><em>Parking.sg内部门户网站遭入侵 逾4万7000停车记录外泄</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd57936596fc1cd0ee6c7b84b92ebe1b84f6c2d5817f512081f9ceddd1e3cfc00&q=75" alt="Parking.sg内部门户网站遭入侵 逾4万7000停车记录外泄"></div><p align="center"><em>Parking.sg内部门户网站遭入侵 逾4万7000停车记录外泄</em></p>
 
 个人资料保护委员会 发言人在答复《联合早报》询问时说，委员会已知悉这起事故，并正在调查中。
 
@@ -58,7 +136,7 @@
 
 Swee Lee说，公司于上星期五（11日）首次发现一家服务供应商的系统可能遭到未经授权的访问，之后确认新加坡客户的姓名、电子邮件地址、电话号码等数据已被非法下载，但目前尚无迹象表明客户的付款卡详情、银行资料或其他财务信息遭到泄露。
 
-公司指出，服务供应商已阻止了未经授权的访问，并在外部网络安全专家的协助下监控其系统。此外，他们还更换了系统的访问密钥，防止进一步的未经授权访问。
+公司指出，服务供应商已阻止未经授权的访问，并在外部网络安全专家的协助下监控其系统。此外，他们还更换系统的访问密钥，防止进一步的未经授权访问。
 
 標籤：网络攻击、网络安全、资料外泄、曾兄弟旅行社、个人资料、个人资料保护委员会
 
@@ -68,7 +146,7 @@ Swee Lee说，公司于上星期五（11日）首次发现一家服务供应商�
 
 *2026-12-16 14:38｜李高乐*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/fe4b147301706d3d41baebb13ff1c134a44069e6b196382457608070d9e66079?w=800&ssl=1&quality=75" alt="儿子在母亲离世一年后，讲述她遗爱人间的事迹。 （庄耿闻摄）"></div><p align="center"><em>儿子在母亲离世一年后，讲述她遗爱人间的事迹。 （庄耿闻摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2Ffe4b147301706d3d41baebb13ff1c134a44069e6b196382457608070d9e66079%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="儿子在母亲离世一年后，讲述她遗爱人间的事迹。 （庄耿闻摄）"></div><p align="center"><em>儿子在母亲离世一年后，讲述她遗爱人间的事迹。 （庄耿闻摄）</em></p>
 
 六旬妇因动脉瘤突发昏迷，最终不幸脑死。家属悲恸之余，决定捐出肝脏、肾脏、眼角膜、心脏瓣膜、髂血管和皮肤，遗爱人间。近期，六旬妇的肾脏与肝脏已成功移植，挽救了他人生命，儿子倍感欣慰。
 
@@ -80,9 +158,9 @@ Swee Lee说，公司于上星期五（11日）首次发现一家服务供应商�
 
 事后，在母亲的丧礼上，有一名医生还亲自将感谢状交到儿子手中。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/ddb5bd0936393c03a8530dd1049545da7dd3ec65792b7548919454618ef7b93f?w=800&ssl=1&quality=75" alt="本地首名活体子宫移植受赠者顺利产女"></div><p align="center"><em>本地首名活体子宫移植受赠者顺利产女</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fddb5bd0936393c03a8530dd1049545da7dd3ec65792b7548919454618ef7b93f&q=75" alt="本地首名活体子宫移植受赠者顺利产女"></div><p align="center"><em>本地首名活体子宫移植受赠者顺利产女</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/30344cc764f967b98f80447a884954f16dc332b5db9fdfdcd699a1a9d81234f4?w=800&ssl=1&quality=75" alt="24岁泰拳手赛后昏迷离世捐器官遗爱人间 父母盼悲剧不再重演"></div><p align="center"><em>24岁泰拳手赛后昏迷离世捐器官遗爱人间 父母盼悲剧不再重演</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F30344cc764f967b98f80447a884954f16dc332b5db9fdfdcd699a1a9d81234f4&q=75" alt="24岁泰拳手赛后昏迷离世捐器官遗爱人间 父母盼悲剧不再重演"></div><p align="center"><em>24岁泰拳手赛后昏迷离世捐器官遗爱人间 父母盼悲剧不再重演</em></p>
 
 这张感谢状由全国器官移植组（NOTU）发出，感谢妇女于2025年11月26日捐赠器官和组织的慷慨行为。感谢状也提到，妇女捐赠了肝脏、肾脏、眼角膜、心脏瓣膜、髂血管和皮肤。
 
@@ -106,7 +184,7 @@ Swee Lee说，公司于上星期五（11日）首次发现一家服务供应商�
 
 武吉知马路上段部分路段车速限制将下调 加强公路安全
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c34f8a83c33594f8100ec1f0409d760c9729fb852dcd362c856a9146cc3e50f6?w=800&ssl=1&quality=75" alt="负责荷兰—武吉知马集选区基层事务的外交部兼内政部第二部长沈颖说，相关机构研究后，决定从12月17日起把武吉知马路上段这一路段的车速限制下调至每小时60公里。目前的车速限制是每小时70公里。 （取自沈颖脸书）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc34f8a83c33594f8100ec1f0409d760c9729fb852dcd362c856a9146cc3e50f6%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="负责荷兰—武吉知马集选区基层事务的外交部兼内政部第二部长沈颖说，相关机构研究后，决定从12月17日起把武吉知马路上段这一路段的车速限制下调至每小时60公里。目前的车速限制是每小时70公里。 （取自沈颖脸书）"></div>
 
 负责荷兰—武吉知马集选区基层事务的外交部兼内政部第二部长沈颖说，相关机构研究后，决定从12月17日起把武吉知马路上段这一路段的车速限制下调至每小时60公里。目前的车速限制是每小时70公里。 （取自沈颖脸书）
 
@@ -118,11 +196,11 @@ Swee Lee说，公司于上星期五（11日）首次发现一家服务供应商�
 
 降车速优化步行路线 裕廊东24街“安行街道” 料明年完工
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/51e8fbecaa2945a59dd02d7784874aaf0108f18440ab2c69d1da409d549268d8?w=800&ssl=1&quality=75" alt="降车速优化步行路线 裕廊东24街“安行街道” 料明年完工"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F51e8fbecaa2945a59dd02d7784874aaf0108f18440ab2c69d1da409d549268d8&q=75" alt="降车速优化步行路线 裕廊东24街“安行街道” 料明年完工"></div>
 
 交警加强打击酒驾力度 明年3月起收紧酒测标准
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/ac5dd07b6fc3368c4e4d7bb15f223d8fe6a5a584e52e4816f5da2e9b7e3558e6?w=800&ssl=1&quality=75" alt="交警加强打击酒驾力度 明年3月起收紧酒测标准"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fac5dd07b6fc3368c4e4d7bb15f223d8fe6a5a584e52e4816f5da2e9b7e3558e6&q=75" alt="交警加强打击酒驾力度 明年3月起收紧酒测标准"></div>
 
 標籤：公路安全、武吉知马、沈颖
 
@@ -132,7 +210,7 @@ Swee Lee说，公司于上星期五（11日）首次发现一家服务供应商�
 
 *2026-12-16 14:12｜吴依瑾*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/02d1f552e8c2e70174295cf4d50d5f057b3899a691d5cd8ce93a0d773ebd70de?w=800&ssl=1&quality=75" alt="乌鸦飞到未清掉的剩食旁。 （取自Stomp）"></div><p align="center"><em>乌鸦飞到未清掉的剩食旁。 （取自Stomp）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F02d1f552e8c2e70174295cf4d50d5f057b3899a691d5cd8ce93a0d773ebd70de%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="乌鸦飞到未清掉的剩食旁。 （取自Stomp）"></div><p align="center"><em>乌鸦飞到未清掉的剩食旁。 （取自Stomp）</em></p>
 
 公众诉 邱德拔医院 食阁出现鸟患问题， 乌鸦 频来觅食，不仅留下大量粪便，甚至会攻击食客，令人叫苦。
 
@@ -144,9 +222,9 @@ Swee Lee说，公司于上星期五（11日）首次发现一家服务供应商�
 
 清洁工陈女士（72岁）透露，曾有食客向她投诉，指自己只是短暂离开座位去拿调味料，回来时却发现盘中的鸡蛋被乌鸦叼走。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/4b5554f0c3421fc6f5d5a65d4dec62480f89a50e39d3be3b8fecb6fa4a2ee401?w=800&ssl=1&quality=75" alt="金沙商场外悍鸦追男孩绕圈跑 目击者：已非首次 疑专挑少年"></div><p align="center"><em>金沙商场外悍鸦追男孩绕圈跑 目击者：已非首次 疑专挑少年</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4b5554f0c3421fc6f5d5a65d4dec62480f89a50e39d3be3b8fecb6fa4a2ee401&q=75" alt="金沙商场外悍鸦追男孩绕圈跑 目击者：已非首次 疑专挑少年"></div><p align="center"><em>金沙商场外悍鸦追男孩绕圈跑 目击者：已非首次 疑专挑少年</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/fc191aaceb4b0e70c96004c30ff8baa280a366dff816ad2067cad321c011ac8a?w=800&ssl=1&quality=75" alt="碧山乌鸦袭人 一小时六人遭殃"></div><p align="center"><em>碧山乌鸦袭人 一小时六人遭殃</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2Ffc191aaceb4b0e70c96004c30ff8baa280a366dff816ad2067cad321c011ac8a&q=75" alt="碧山乌鸦袭人 一小时六人遭殃"></div><p align="center"><em>碧山乌鸦袭人 一小时六人遭殃</em></p>
 
 “我也曾亲眼目睹乌鸦攻击食客，也有人向我投诉说，背部被乌鸦啄。”
 
@@ -180,7 +258,7 @@ Swee Lee说，公司于上星期五（11日）首次发现一家服务供应商�
 
 *2026-12-16 14:04｜黄于殷*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/54ab53020f8de872d6265feef43fc96a9848f86270d12fa9c1b4cb83487d1083?w=800&ssl=1&quality=75" alt="石佩如是一名育儿频道内容创作者，她接受《新明日报》访问时说，今年6月透过妈妈聊天群认识一名女子，对方在群里很活跃，并宣称经营多家幼儿园、儿童托管中心和游乐场。 （庄耿闻摄）"></div><p align="center"><em>石佩如是一名育儿频道内容创作者，她接受《新明日报》访问时说，今年6月透过妈妈聊天群认识一名女子，对方在群里很活跃，并宣称经营多家幼儿园、儿童托管中心和游乐场。 （庄耿闻摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F54ab53020f8de872d6265feef43fc96a9848f86270d12fa9c1b4cb83487d1083%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="石佩如是一名育儿频道内容创作者，她接受《新明日报》访问时说，今年6月透过妈妈聊天群认识一名女子，对方在群里很活跃，并宣称经营多家幼儿园、儿童托管中心和游乐场。 （庄耿闻摄）"></div><p align="center"><em>石佩如是一名育儿频道内容创作者，她接受《新明日报》访问时说，今年6月透过妈妈聊天群认识一名女子，对方在群里很活跃，并宣称经营多家幼儿园、儿童托管中心和游乐场。 （庄耿闻摄）</em></p>
 
 苦主申诉，受女子邀约，投资幼儿园和游乐场，岂料投入数十万元却没赚头疑打水漂，至少六人报案。
 
@@ -192,9 +270,9 @@ Swee Lee说，公司于上星期五（11日）首次发现一家服务供应商�
 
 她指出，9月中入职后，不到一周就发现公司有欠债的情况，但女子当时声称是银行户头有问题。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/546c28ae02f6b47d6bd75f3e851c75a61a3ae16e3fc87e60e24fc20d9a364b0e?w=800&ssl=1&quality=75" alt="骗子设78人群组教投资诈2万元 男子接警来电方知入局"></div><p align="center"><em>骗子设78人群组教投资诈2万元 男子接警来电方知入局</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F546c28ae02f6b47d6bd75f3e851c75a61a3ae16e3fc87e60e24fc20d9a364b0e&q=75" alt="骗子设78人群组教投资诈2万元 男子接警来电方知入局"></div><p align="center"><em>骗子设78人群组教投资诈2万元 男子接警来电方知入局</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/fa646d71ff8ca5a4fd96b2b063f3985a6e2f124a6ec30f11c6297ac086a51261?w=800&ssl=1&quality=75" alt="投资房产为退休 七旬叔18万元血本无归"></div><p align="center"><em>投资房产为退休 七旬叔18万元血本无归</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffa646d71ff8ca5a4fd96b2b063f3985a6e2f124a6ec30f11c6297ac086a51261&q=75" alt="投资房产为退休 七旬叔18万元血本无归"></div><p align="center"><em>投资房产为退休 七旬叔18万元血本无归</em></p>
 
 后来，两个游乐场相继在11月尾和12月头疑因拖欠租金被业主驱逐，石佩如也在12月2日辞职。
 
@@ -222,7 +300,7 @@ Swee Lee说，公司于上星期五（11日）首次发现一家服务供应商�
 
 *2026-12-16 14:01｜曾薪机*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/b5ecc0bd0809ffa665f8d7b1301fcb2f7ef6f4708fd6837e22aca0bd2990f733?w=800&ssl=1&quality=75" alt="穿着长袖上衣和短裤的少女走下列车，右图为被指骂人的妇女。 （取自网络）"></div><p align="center"><em>穿着长袖上衣和短裤的少女走下列车，右图为被指骂人的妇女。 （取自网络）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2Fb5ecc0bd0809ffa665f8d7b1301fcb2f7ef6f4708fd6837e22aca0bd2990f733%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="穿着长袖上衣和短裤的少女走下列车，右图为被指骂人的妇女。 （取自网络）"></div><p align="center"><em>穿着长袖上衣和短裤的少女走下列车，右图为被指骂人的妇女。 （取自网络）</em></p>
 
 63岁妇女不满两名少女的衣着当众斥责，要赶对方下车，还按下地铁车厢内的紧急通话按钮，导致列车被耽误五分钟。妇女涉公共滋扰和蓄意骚扰被警方调查。
 
@@ -234,9 +312,9 @@ Swee Lee说，公司于上星期五（11日）首次发现一家服务供应商�
 
 根据视频，走下车的两名少女，当时分别穿着长袖上衣和短裤，以及短袖上衣和带网孔设计的长裤。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/5bd3216371f39495a327431bcf9dd25345553bc0f43a971d42a45a5e55045be0?w=800&ssl=1&quality=75" alt="妇带稚女搭地铁 竟在车厢剪指甲"></div><p align="center"><em>妇带稚女搭地铁 竟在车厢剪指甲</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5bd3216371f39495a327431bcf9dd25345553bc0f43a971d42a45a5e55045be0&q=75" alt="妇带稚女搭地铁 竟在车厢剪指甲"></div><p align="center"><em>妇带稚女搭地铁 竟在车厢剪指甲</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/5a22afd21e73e1101d915808962f59ecac7d164ba98926bfcf24dd814bc45367?w=800&ssl=1&quality=75" alt="女子地铁车厢热舞惹议"></div><p align="center"><em>女子地铁车厢热舞惹议</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5a22afd21e73e1101d915808962f59ecac7d164ba98926bfcf24dd814bc45367&q=75" alt="女子地铁车厢热舞惹议"></div><p align="center"><em>女子地铁车厢热舞惹议</em></p>
 
 肯尼受访时告诉《新明日报》，当时他正戴着耳机，听见妇女大喊后才转身查看，并不了解争执起因。
 
@@ -260,7 +338,7 @@ Swee Lee说，公司于上星期五（11日）首次发现一家服务供应商�
 
 *2026-12-16 13:10｜黄诗雨*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/7af36d512b6227381810c4b2826a9cb85f135dc61418facc949f61de04ecf48c?w=800&ssl=1&quality=75" alt="黄焰（32岁）为帮助贫困儿童，从新加坡出发骑行前往葡萄牙，这段路程是经陆地能抵达的最远距离。 （受访者提供）"></div><p align="center"><em>黄焰（32岁）为帮助贫困儿童，从新加坡出发骑行前往葡萄牙，这段路程是经陆地能抵达的最远距离。 （受访者提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7af36d512b6227381810c4b2826a9cb85f135dc61418facc949f61de04ecf48c%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="黄焰（32岁）为帮助贫困儿童，从新加坡出发骑行前往葡萄牙，这段路程是经陆地能抵达的最远距离。 （受访者提供）"></div><p align="center"><em>黄焰（32岁）为帮助贫困儿童，从新加坡出发骑行前往葡萄牙，这段路程是经陆地能抵达的最远距离。 （受访者提供）</em></p>
 
 为排解工作倦怠并挑战自我，32岁的地理信息系统专员黄焰今年骑上电单车，从新加坡出发，历时100天抵达葡萄牙。
 
@@ -272,9 +350,9 @@ Swee Lee说，公司于上星期五（11日）首次发现一家服务供应商�
 
 通过这次旅途，他确认葡萄牙西海岸是从新加坡出发、纯陆路行驶所能抵达的最远终点。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/90debe717a37af59b496e07e8aeae6fba2e3ce220bdafc491d6a997a63a3fd3c?w=800&ssl=1&quality=75" alt="当记忆褪色 她用“红登记”助失智长者回溯旧时光"></div><p align="center"><em>当记忆褪色 她用“红登记”助失智长者回溯旧时光</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F90debe717a37af59b496e07e8aeae6fba2e3ce220bdafc491d6a997a63a3fd3c&q=75" alt="当记忆褪色 她用“红登记”助失智长者回溯旧时光"></div><p align="center"><em>当记忆褪色 她用“红登记”助失智长者回溯旧时光</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/6886ab375fa8ff4f5b5f9b6cc2618331a6627ed8b136497176e0e161daedcd49?w=800&ssl=1&quality=75" alt="长者教踢毽子玩五石子 重温童年也传承童趣"></div><p align="center"><em>长者教踢毽子玩五石子 重温童年也传承童趣</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6886ab375fa8ff4f5b5f9b6cc2618331a6627ed8b136497176e0e161daedcd49&q=75" alt="长者教踢毽子玩五石子 重温童年也传承童趣"></div><p align="center"><em>长者教踢毽子玩五石子 重温童年也传承童趣</em></p>
 
 他原本计划与世界自然基金会（WWF）合作发起慈善筹款，但因启程在即而未能落实。
 
@@ -282,7 +360,7 @@ Swee Lee说，公司于上星期五（11日）首次发现一家服务供应商�
 
 他为此立下“每骑行一公里筹款一元”的承诺，目标为2万7166元。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/73727e8f83d580860f1a0d26730a18f5bb220fa0700c4ee5a9126cacf107dd19?w=800&ssl=1&quality=75" alt="黄焰100天内共骑行2万7166公里，并把目标筹款金额定为2万7166元。（受访者提供）"></div><p align="center"><em>黄焰100天内共骑行2万7166公里，并把目标筹款金额定为2万7166元。（受访者提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F73727e8f83d580860f1a0d26730a18f5bb220fa0700c4ee5a9126cacf107dd19&q=75" alt="黄焰100天内共骑行2万7166公里，并把目标筹款金额定为2万7166元。（受访者提供）"></div><p align="center"><em>黄焰100天内共骑行2万7166公里，并把目标筹款金额定为2万7166元。（受访者提供）</em></p>
 
 黄焰受访时坦言，目前仅筹得近3000元：“尽管这只达到目标金额的大约10%，但我还是抱有希望，因为我做这一切是为了给老挝的孩子们筹款。”
 
@@ -300,73 +378,11 @@ Swee Lee说，公司于上星期五（11日）首次发现一家服务供应商�
 
 
 ---
-### 黄循财总理在G20会见英德领导人
-
-*2026-12-16 12:52｜魏瑜嶙*
-
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c444fabf5f3bffe65ecebe33d98f6886406e514bc6aeaf0b0133d861f46b72f2?w=800&ssl=1&quality=75" alt="黄循财总理（左）与英国首相伯纳姆（右）在二十国集团领导人峰会举行第二天会面。黄总理强调，我国重视英国持续参与东南亚事务。 （数码发展及新闻部提供）"></div><p align="center"><em>黄循财总理（左）与英国首相伯纳姆（右）在二十国集团领导人峰会举行第二天会面。黄总理强调，我国重视英国持续参与东南亚事务。 （数码发展及新闻部提供）</em></p>
-
-我国与英国明年将分别担任亚细安和 二十国集团 轮值主席国。 黄循财 总理认为，两国可借此契机紧密合作，共同维护多边主义、支持开放且以规则为基础的国际贸易体系，携手应对共同的全球挑战。
-
-黄总理于美东时间星期二（12月15日），在二十国集团（G20）领导人峰会举行的第二天会见英国首相伯纳姆。两位领导人讨论如何进一步深化双边伙伴关系，以及就区域和国际局势交换意见。
-
-黄总理随后在社交媒体上贴文说：“新加坡和英国长期保持深厚友谊，双方以战略伙伴关系和数十年来建立的互信为基础，在贸易与投资、国防与安全，以及科技与创新等多个领域保持密切合作。”
-
-他强调，我国重视英国持续参与东南亚事务，包括成为亚细安的对话伙伴，以及通过五国联防安排与区域保持接触。他期待与伯纳姆进一步深化新英关系，也欢迎他早日到访新加坡。
-
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b738f05fda919006e65f8411901a40638791ab4a1a9c83c04df728cc3c5b2b91?w=800&ssl=1&quality=75" alt="德国总理默茨（右二）曾于今年10月访问新加坡，这是他与黄循财总理（左三）时隔约两个月后再次会面。（数码发展及新闻部提供）"></div><p align="center"><em>德国总理默茨（右二）曾于今年10月访问新加坡，这是他与黄循财总理（左三）时隔约两个月后再次会面。（数码发展及新闻部提供）</em></p>
-
-黄总理同日也与德国总理 默茨 会面。新德于2024年建立战略伙伴关系，今年10月默茨访新期间，双方为推动这一关系， 推出新的联合宣言及更新版联合工作计划 。
-
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/389036b5873c5dae928f804035d2379ce6de370e3f8b9f5b47aa13f2ab7a4dd1?w=800&ssl=1&quality=75" alt="黄循财总理美国G20发言：须加速用AI促增长 改善人民生活"></div><p align="center"><em>黄循财总理美国G20发言：须加速用AI促增长 改善人民生活</em></p>
-
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/1f90882ee0fb3ccdfd41f95601dd78a7b236e3c0cf0ab9f3b301c129c9677dfb?w=800&ssl=1&quality=75" alt="G20“全家福”暗藏玄机 “特朗普光环”辉映会场"></div><p align="center"><em>G20“全家福”暗藏玄机 “特朗普光环”辉映会场</em></p>
-
-谈到新德合作，黄总理指出，双方将按计划进一步深化防务、人工智能（AI）和新兴科技领域的合作。
-
-“作为开放且面向世界的经济体，两国在维持全球市场开放、强化供应链韧性，以及维护以规则为基础的国际秩序上利益一致。我期待能在双边层面，及通过欧盟与德国建立更紧密的关系。”
-
-在美国迈阿密的四天行程中，黄总理共会晤10国领导人，除伯纳姆和默茨外，还包括印度尼西亚总统 普拉博沃 、日本首相 高市早苗 、法国总统 马克龙 与波兰总统纳夫罗茨基等，同时会见欧盟委员会主席 冯德莱恩 和欧洲理事会主席科斯塔。
-
-標籤：黄循财、英国首相、德国、默茨、二十国集团（G20）峰会
-
-
----
-### 寄养父母可用HealthHub为代养子女处理医疗 明年加入学校家长联通平台
-
-*2026-12-16 11:06｜胡洁梅*
-
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/8db197c3e7d62bd63544d568b0412daa3bd7bc566e0d5986d08d6f6a744d8f87?w=800&ssl=1&quality=75" alt="之前，只有亲生父母可通过HealthHub获取子女的医疗相关信息。 （陈斌勤摄）"></div><p align="center"><em>之前，只有亲生父母可通过HealthHub获取子女的医疗相关信息。 （陈斌勤摄）</em></p>
-
-寄养父母如今可在保健资讯网（HealthHub）应用加入代养子女的档案，料明年第一季起也可加入 教育部 属下的家长联通平台（Parents Gateway），更方便直接地处理代养子女的医疗健康事项与学校的学习及活动信息。
-
-之前，只有亲生父母可通过 HealthHub 获取子女的医疗相关信息。一些寄养父母反映，为代养子女预约求诊时因无法使用HealthHub应用而出现不少问题，例如要改期得亲自致电医疗机构，又或者当医疗机构要更改预约，家长却因为没有收到HealthHub发送的通知而错过信息。
-
-社会及家庭发展部 星期二（12月15日）受询时确认，从今年10月7日起，HealthHub应用也开放让寄养家长把代养子女的档案加入自己的账号，让寄养家长也像一般父母一样，可通过这个应用处理代养子女的各种医疗护理事项，如与综合诊疗所或医院预约求诊，后续改期，续补药物，以及申请病假单或医疗报告等。
-
-这项安排面向所有目前正在代养小孩且同意共享必要数据的寄养父母。这项改变不会影响亲生父母通过HealthHub对子女原有的管护权限。寄养期结束后，寄养父母获取代养子女相关医疗记录的权限也随之终止。
-
-社会及家庭发展部也透露，正在与教育部协作，把寄养家长纳入家长联通平台，让寄养父母能即时接收代养孩子学校发布的通知，或获取家长资源，并更便于对是否同意代养孩子参加学校活动表态。这项安排料可在明年第一季落实。
-
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/1f19ab88e1d12ceed38e2af992990d9fbd29a08711e2f33c2dc14a38ff0594f8?w=800&ssl=1&quality=75" alt="寄养计划成立70周年 逾6500儿童受惠 当局盼更多家庭加入"></div><p align="center"><em>寄养计划成立70周年 逾6500儿童受惠 当局盼更多家庭加入</em></p>
-
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/eb585e806336aa607351f8fd5a04d0d7db7b2c7c95a9be7154254304a5079e6f?w=800&ssl=1&quality=75" alt="拟给寄养父母更多权利 通过数码平台获寄养孩子信息"></div><p align="center"><em>拟给寄养父母更多权利 通过数码平台获寄养孩子信息</em></p>
-
-内政部兼社会及家庭发展部高级政务部长 吴培铭 ，今年4月在国会回复 官委议员梁国民博士和后港区议员陈立峰有关提问 时，已透露当局有意做出调整。
-
-他当时说，现有情况下，寄养父母需凭着社会及家庭发展部信函，证明自己是孩童的寄养父母和指定看护者，以方便与医疗人员和学校沟通。但随着政府部门服务日渐数码化，不少寄养父母希望能获得代养子女的数码信息，以方便为孩子处理医疗教育等各种事务。
-
-当局因此探讨给予寄养家长更多权限，让他们通过HealthHub和家长联通等政府数码平台，获取代养子女的信息，以便更好地履行看护责任。
-
-標籤：社会及家庭发展部、教育部、HealthHub、家长、孩子、学校
-
-
----
 ### “母亲卖淫培养出三个硕博女儿”中国热传惟舆论撕裂
 
 *2026-12-16 15:13｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/eefdf118efc2c7974a95d6748d80ff42333376b9cc03ae15fa2e11e2c8a8c27c?w=800&ssl=1&quality=75" alt="一篇关于“卖淫母亲被嫖客杀害，靠卖淫培养出三名高学历女儿”的争议报道，在中国热传引起舆论撕裂。有人借此案反思中国社会保障缺位的同时，也出现质疑报道将矛头对准女性的批评声音。 （示意图）"></div><p align="center"><em>一篇关于“卖淫母亲被嫖客杀害，靠卖淫培养出三名高学历女儿”的争议报道，在中国热传引起舆论撕裂。有人借此案反思中国社会保障缺位的同时，也出现质疑报道将矛头对准女性的批评声音。 （示意图）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Feefdf118efc2c7974a95d6748d80ff42333376b9cc03ae15fa2e11e2c8a8c27c%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="一篇关于“卖淫母亲被嫖客杀害，靠卖淫培养出三名高学历女儿”的争议报道，在中国热传引起舆论撕裂。有人借此案反思中国社会保障缺位的同时，也出现质疑报道将矛头对准女性的批评声音。 （示意图）"></div><p align="center"><em>一篇关于“卖淫母亲被嫖客杀害，靠卖淫培养出三名高学历女儿”的争议报道，在中国热传引起舆论撕裂。有人借此案反思中国社会保障缺位的同时，也出现质疑报道将矛头对准女性的批评声音。 （示意图）</em></p>
 
 （北京综合讯）一篇关于“卖淫母亲被嫖客杀害，靠卖淫培养出三名高学历女儿”的争议报道，在中国热传引起舆论撕裂。有声音借此案反思中国社会保障缺位的同时，也出现质疑报道将矛头对准女性的批评。
 
@@ -394,7 +410,7 @@ Swee Lee说，公司于上星期五（11日）首次发现一家服务供应商�
 
 *2026-12-16 15:12｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/www.zaobao.com.sg/_web2/assets/social-share.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F099bf577c6e938ca0493811cb655cb3128bbe3f107a43a79e2f4b4551040fa27%3Fo%3Dzbimg%26oloc%3Dse&q=60" alt="尽管冬天已经到来，但中国南方多地天气本月初仍明显回暖，大部地区偏高6摄氏度或以上。图为上海市民12月1日在长宁区黄金城道银杏树下拍照。 （中新社）"></div><p align="center"><em>尽管冬天已经到来，但中国南方多地天气本月初仍明显回暖，大部地区偏高6摄氏度或以上。图为上海市民12月1日在长宁区黄金城道银杏树下拍照。 （中新社）</em></p>
 
 中国官方通报称，2027年将聚焦安全前沿，积极应对超强厄尔尼诺影响，提升极端天气监测预警能力，健全以气象预警为先导的应急联动机制，筑牢气象防灾减灾第一道防线。
 
@@ -416,7 +432,7 @@ Swee Lee说，公司于上星期五（11日）首次发现一家服务供应商�
 
 *2026-12-16 14:26｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/636a4ef3fa75a455b23ff1def9d287bd0eb75b56389b2e91065987ca1a8960ca?w=800&ssl=1&quality=75" alt="台积电是全球最大的晶圆代工企业，占全球晶圆代工市场逾七成份额，并在先进制程领域占据主导地位。图为12月3日摄于美国亚利桑那州凤凰城的台积电厂区。 （法新社）"></div><p align="center"><em>台积电是全球最大的晶圆代工企业，占全球晶圆代工市场逾七成份额，并在先进制程领域占据主导地位。图为12月3日摄于美国亚利桑那州凤凰城的台积电厂区。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F636a4ef3fa75a455b23ff1def9d287bd0eb75b56389b2e91065987ca1a8960ca%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="台积电是全球最大的晶圆代工企业，占全球晶圆代工市场逾七成份额，并在先进制程领域占据主导地位。图为12月3日摄于美国亚利桑那州凤凰城的台积电厂区。 （法新社）"></div><p align="center"><em>台积电是全球最大的晶圆代工企业，占全球晶圆代工市场逾七成份额，并在先进制程领域占据主导地位。图为12月3日摄于美国亚利桑那州凤凰城的台积电厂区。 （法新社）</em></p>
 
 美国得克萨斯州州长阿博特星期二（12月15日）宣布，台湾晶片制造商台积电已选择得州布拉佐斯县（Brazos County），作为其投资226亿元（美元，下同，294亿新元）的新半导体制造园区的选址。
 
@@ -428,9 +444,9 @@ Swee Lee说，公司于上星期五（11日）首次发现一家服务供应商�
 
 本月早些时候，美国总统特朗普曾透露，台积电可能会在得州建设设施。随后，在该公司亚利桑那州晶片制造园区第五期工程的仪式上，首席执行官魏哲家宣布计划在美国追加投资1000亿元。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/1e7d18d9d34c0fad84f57e56f34cc02fe6446f160d1bed22cad915c24d24b571?w=800&ssl=1&quality=75" alt="张忠谋不认同“矽盾”论 怀疑北京高层也不这么看"></div><p align="center"><em>张忠谋不认同“矽盾”论 怀疑北京高层也不这么看</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1e7d18d9d34c0fad84f57e56f34cc02fe6446f160d1bed22cad915c24d24b571&q=75" alt="张忠谋不认同“矽盾”论 怀疑北京高层也不这么看"></div><p align="center"><em>张忠谋不认同“矽盾”论 怀疑北京高层也不这么看</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/edec9689e0050a82e01145201728b34c0c9ad16930e722d191fe5409329815e7?w=800&ssl=1&quality=75" alt="台积电11月营收同比增63.5% 首11个月突破5万亿新台币"></div><p align="center"><em>台积电11月营收同比增63.5% 首11个月突破5万亿新台币</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fedec9689e0050a82e01145201728b34c0c9ad16930e722d191fe5409329815e7&q=75" alt="台积电11月营收同比增63.5% 首11个月突破5万亿新台币"></div><p align="center"><em>台积电11月营收同比增63.5% 首11个月突破5万亿新台币</em></p>
 
 在美国主要客户要求扩大本土产能后，台积电一直在评估亚利桑那州以外的扩张机会，并最终锁定得克萨斯州。
 
@@ -446,7 +462,7 @@ Swee Lee说，公司于上星期五（11日）首次发现一家服务供应商�
 
 *2026-12-16 13:39｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c7a88f5db170bd0857f3776554f93ae4f6e54991f882b2f83aad894da90226c4?w=800&ssl=1&quality=75" alt="台北上海双城论坛星期三（12月16日）上午登场，台北市长蒋万安称，两岸飞机船舰的呼啸与对峙越少，双城和平对话的共好与美好就会越多。 （彭博社）"></div><p align="center"><em>台北上海双城论坛星期三（12月16日）上午登场，台北市长蒋万安称，两岸飞机船舰的呼啸与对峙越少，双城和平对话的共好与美好就会越多。 （彭博社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc7a88f5db170bd0857f3776554f93ae4f6e54991f882b2f83aad894da90226c4%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="台北上海双城论坛星期三（12月16日）上午登场，台北市长蒋万安称，两岸飞机船舰的呼啸与对峙越少，双城和平对话的共好与美好就会越多。 （彭博社）"></div><p align="center"><em>台北上海双城论坛星期三（12月16日）上午登场，台北市长蒋万安称，两岸飞机船舰的呼啸与对峙越少，双城和平对话的共好与美好就会越多。 （彭博社）</em></p>
 
 台北上海双城论坛星期三（12月16日）登场，台北市长蒋万安形容，双城论坛是在波谲云诡的两岸关系中，可以稳健前行的一叶扁舟，并称两岸飞机船舰的呼啸与对峙越少，双城和平对话的共好与美好就会越多。
 
@@ -458,9 +474,9 @@ Swee Lee说，公司于上星期五（11日）首次发现一家服务供应商�
 
 蒋万安称，无论未来四年的环境如何，双城论坛基本上将持续举行。他说：“这不仅是台北市民主流的认可，也是在波涛诡谲的两岸关系里，可以稳健前行的一叶扁舟。我们珍惜这份机缘，也会呵护这个机会。”
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/ec363f472de9bf85d806b8638af077a599082b8b51f69bc55a86ad5f34f46de3?w=800&ssl=1&quality=75" alt="双城论坛前夕 蒋万安称“双城好、两岸好” 卢山强调“两岸一家亲”"></div><p align="center"><em>双城论坛前夕 蒋万安称“双城好、两岸好” 卢山强调“两岸一家亲”</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fec363f472de9bf85d806b8638af077a599082b8b51f69bc55a86ad5f34f46de3&q=75" alt="双城论坛前夕 蒋万安称“双城好、两岸好” 卢山强调“两岸一家亲”"></div><p align="center"><em>双城论坛前夕 蒋万安称“双城好、两岸好” 卢山强调“两岸一家亲”</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/f6bc00aed915e023724d00d29ada328c2e73aa249d79e403997ace86417d4878?w=800&ssl=1&quality=75" alt="据报陶晶莹将主持双城论坛 开艺人主持先例"></div><p align="center"><em>据报陶晶莹将主持双城论坛 开艺人主持先例</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff6bc00aed915e023724d00d29ada328c2e73aa249d79e403997ace86417d4878&q=75" alt="据报陶晶莹将主持双城论坛 开艺人主持先例"></div><p align="center"><em>据报陶晶莹将主持双城论坛 开艺人主持先例</em></p>
 
 蒋万安也期盼两岸能够珍惜台北与上海共同搭建的双城论坛。他说，双城论坛不唱高调、异中求同，从城市治理的角度出发，尊重专业、以人为本，从市民的衣食住行、教育娱乐到城市的长远规划，都是施政的重点。
 
@@ -486,7 +502,7 @@ Swee Lee说，公司于上星期五（11日）首次发现一家服务供应商�
 
 张国清也提到，要更好统筹发展和安全，强化金融监管和风险防控。要以提高国际化为突破口，提升金融机构全球竞争力。要把加强党的领导贯穿于“五个中心”建设的全过程和各方面，以党建引领经济高质量发展，把党的政治优势、组织优势转化为发展优势、治理效能。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/0424b405f040cb30ff667a4f48326c3e238f250d9d0ecd766670c7411a3ea1b9?w=800&ssl=1&quality=75" alt="杨丹旭：张国清空降上海滩的“救火”任务"></div><p align="center"><em>杨丹旭：张国清空降上海滩的“救火”任务</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0424b405f040cb30ff667a4f48326c3e238f250d9d0ecd766670c7411a3ea1b9&q=75" alt="杨丹旭：张国清空降上海滩的“救火”任务"></div><p align="center"><em>杨丹旭：张国清空降上海滩的“救火”任务</em></p>
 
 当天下午，张国清也先后到上海亿通国际股份有限公司、大宗商品可信贸易综合服务管理平台，了解国际贸易“单一窗口”、跨境电子商务公共服务平台和大宗贸易供应链产业体系建设等情况。
 
@@ -512,7 +528,7 @@ Swee Lee说，公司于上星期五（11日）首次发现一家服务供应商�
 
 经检方连夜侦讯，汪志冰的大哥和二哥分别以10万元和15万元交保，其他涉案人员则分别以5万至20万元交保。汪志冰的特别助理谢秀玲也被当庭逮捕，与汪志冰同遭声押禁见。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/51fc05915b454d075b6c4439062e0242e96a74be7bba5e385354b06685082782?w=800&ssl=1&quality=75" alt="新闻人间：国民党火有了，锅呢？"></div><p align="center"><em>新闻人间：国民党火有了，锅呢？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F51fc05915b454d075b6c4439062e0242e96a74be7bba5e385354b06685082782&q=75" alt="新闻人间：国民党火有了，锅呢？"></div><p align="center"><em>新闻人间：国民党火有了，锅呢？</em></p>
 
 汪志冰在今年“九合一”地方选举中顺利连任，原定12月25日宣誓就职，如今因涉贪被声押，能否亲自到场宣誓仍存在变数。
 
@@ -528,7 +544,7 @@ Swee Lee说，公司于上星期五（11日）首次发现一家服务供应商�
 
 “70后”吉林副省级高官邱江落马 今年第65名被查中管干部
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/f754f6a7fb5501a82f7cfeb69d2906ef51ae56a766e1abace85f7955430fc00e?w=800&ssl=1&quality=75" alt="“70后”中共吉林省委常委、统战部部长邱江星期三（12月16日）被官宣任上落马，由此成为今年第65名落马的中管干部。 （互联网）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff754f6a7fb5501a82f7cfeb69d2906ef51ae56a766e1abace85f7955430fc00e%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="“70后”中共吉林省委常委、统战部部长邱江星期三（12月16日）被官宣任上落马，由此成为今年第65名落马的中管干部。 （互联网）"></div>
 
 “70后”中共吉林省委常委、统战部部长邱江星期三（12月16日）被官宣任上落马，由此成为今年第65名落马的中管干部。 （互联网）
 
@@ -554,7 +570,7 @@ Swee Lee说，公司于上星期五（11日）首次发现一家服务供应商�
 
 *2026-12-16 12:38｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/93f7f68b0600ca15f0fe4aaf619223decaff9d89e61267b75110ede263898ab9?w=800&ssl=1&quality=75" alt="澳门行政长官岑浩辉星期二（12月15日）说，中共二十届五中全会强调的“自我革命精神”“严明纪律作风”“狠抓工作落实”及“提升治理效能”，对澳门具有重要的现实指导意义。 （澳门特区政府网站）"></div><p align="center"><em>澳门行政长官岑浩辉星期二（12月15日）说，中共二十届五中全会强调的“自我革命精神”“严明纪律作风”“狠抓工作落实”及“提升治理效能”，对澳门具有重要的现实指导意义。 （澳门特区政府网站）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F93f7f68b0600ca15f0fe4aaf619223decaff9d89e61267b75110ede263898ab9%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="澳门行政长官岑浩辉星期二（12月15日）说，中共二十届五中全会强调的“自我革命精神”“严明纪律作风”“狠抓工作落实”及“提升治理效能”，对澳门具有重要的现实指导意义。 （澳门特区政府网站）"></div><p align="center"><em>澳门行政长官岑浩辉星期二（12月15日）说，中共二十届五中全会强调的“自我革命精神”“严明纪律作风”“狠抓工作落实”及“提升治理效能”，对澳门具有重要的现实指导意义。 （澳门特区政府网站）</em></p>
 
 澳门行政长官岑浩辉说，中共二十届五中全会强调的“自我革命精神”“严明纪律作风”“狠抓工作落实”及“提升治理效能”，对澳门具有重要的现实指导意义。
 
@@ -566,7 +582,7 @@ Swee Lee说，公司于上星期五（11日）首次发现一家服务供应商�
 
 其他三个方向是主动把握发展机遇，推动经济适度多元可持续发展；以市民福祉为中心，加强精细化治理；彰显澳门所长，更好融入和服务国家发展大局。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/507136a5c9264fc4066ab4e4ab4ed4651e4f347ca89d6e77fd12d3915cba07f6?w=800&ssl=1&quality=75" alt="中共中央党校副校长赴港宣讲五中全会精神 分析：对港府换届有启示作用"></div><p align="center"><em>中共中央党校副校长赴港宣讲五中全会精神 分析：对港府换届有启示作用</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F507136a5c9264fc4066ab4e4ab4ed4651e4f347ca89d6e77fd12d3915cba07f6&q=75" alt="中共中央党校副校长赴港宣讲五中全会精神 分析：对港府换届有启示作用"></div><p align="center"><em>中共中央党校副校长赴港宣讲五中全会精神 分析：对港府换届有启示作用</em></p>
 
 此前，香港特区政府也在星期一（14日）面向港府官员及各界人士举行五中全会精神宣讲会。出席宣讲会的中共中央党校副校长谢春涛强调，港澳长期繁荣稳定的关键在于中共，中共越是坚强有力、先进纯洁，“一国两制”就越能行稳致远。
 
@@ -588,7 +604,7 @@ Swee Lee说，公司于上星期五（11日）首次发现一家服务供应商�
 
 习近平还阐述了关于台湾问题的立场。中方新闻稿称：“特朗普表示美方对台政策不变，不支持台湾地区领导人的想法和举动。特朗普表示美国愿向中国出口更多芯片（晶片）。双方同意在芯片领域开展合作，实现互利共赢。”
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/0150e5e1db3bedeff890cb4feeb8e381be8befdf49e7f7034408197d7139ccd2?w=800&ssl=1&quality=75" alt="特朗普为习近平设私人晚宴 持续两个半小时后结束"></div><p align="center"><em>特朗普为习近平设私人晚宴 持续两个半小时后结束</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0150e5e1db3bedeff890cb4feeb8e381be8befdf49e7f7034408197d7139ccd2&q=75" alt="特朗普为习近平设私人晚宴 持续两个半小时后结束"></div><p align="center"><em>特朗普为习近平设私人晚宴 持续两个半小时后结束</em></p>
 
 两国元首还就日本、朝鲜半岛问题交换了意见。中共政治局常委蔡奇、中国外交部长王毅、中国副总理何立峰等参加上述活动。
 
@@ -602,7 +618,7 @@ Swee Lee说，公司于上星期五（11日）首次发现一家服务供应商�
 
 江西一面包车变道超车与对向重型半挂车相撞致六死
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/cea89601f396e41581d7b5b1f640799a346a0f81ca7d7a3769537c2c2d8f6e62?w=800&ssl=1&quality=75" alt="中国江西省抚州市一处国道发生交通事故，警方通报称，一名男子驾驶面包车变道超车时，与对向重型半挂牵引车相撞，造成面包车上六人死亡。 （江西抚州南城县公安局）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcea89601f396e41581d7b5b1f640799a346a0f81ca7d7a3769537c2c2d8f6e62%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="中国江西省抚州市一处国道发生交通事故，警方通报称，一名男子驾驶面包车变道超车时，与对向重型半挂牵引车相撞，造成面包车上六人死亡。 （江西抚州南城县公安局）"></div>
 
 中国江西省抚州市一处国道发生交通事故，警方通报称，一名男子驾驶面包车变道超车时，与对向重型半挂牵引车相撞，造成面包车上六人死亡。 （江西抚州南城县公安局）
 
@@ -622,11 +638,45 @@ Swee Lee说，公司于上星期五（11日）首次发现一家服务供应商�
 
 
 ---
+### 涉2010年新西兰矿难 男子落网面对29项误杀控状
+
+*2026-12-16 15:27｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb85a94cae067f1365c8ca12043cea2f932e211b13c417fcd31a5c482d192b163%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="2010年11月19日，位于新西兰西海岸的派克河煤矿发生一系列由甲烷气体引发的爆炸，直到11月30日，通风井末端仍在冒出火焰。 （路透社档案照片）"></div><p align="center"><em>2010年11月19日，位于新西兰西海岸的派克河煤矿发生一系列由甲烷气体引发的爆炸，直到11月30日，通风井末端仍在冒出火焰。 （路透社档案照片）</em></p>
+
+新西兰2010年发生导致29人丧生的煤矿爆炸事件，是当地史上最严重工业灾难之一。一名涉案的男子今年刚刚在海外被捕，如今面临29项误杀控状。
+
+路透社报道，新西兰警方星期三（12月16日）说，这名涉案男子星期二（15日）在海外被捕，目前正等待引渡回新西兰。
+
+警方因临时发布的禁言令未公布男子的姓名，也没有透露他是在哪里落网。
+
+新西兰警察总长钱伯斯（Richard Chambers）说，当年这起爆炸案是新西兰史上最复杂、最具挑战性的案件之一，并指出矿难最终引发刑事提控的情况实属罕见。
+
+2010年11月，位于新西兰南岛西海岸的派克河（Pike River）煤矿发生一系列由甲烷气体引发的爆炸，导致29名矿工丧生，另有两人设法逃生。这座由派克河煤炭公司（Pike River Coal）运营的煤矿随后被关闭，并因安全考量多年来禁止人员进入。在遇难者家属的呼吁下，调查人员最终于2019年获准进入矿井。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F033303226e7ec3c990045a5fa16f52290d87bc7b23fa167d063a57e572a58692&q=75" alt="新西兰执政联盟差一席过半 华裔领导机遇党成造王者"></div><p align="center"><em>新西兰执政联盟差一席过半 华裔领导机遇党成造王者</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe5d0cdcb0885e7c353e95e5720e5e373b94176db24d7b4547c63c190d1d3b51c&q=75" alt="新西兰两大阵营争夺执政权 中间派小党或成造王者"></div><p align="center"><em>新西兰两大阵营争夺执政权 中间派小党或成造王者</em></p>
+
+一项高层政府调查随后发现，派克河煤炭公司的健康与安全措施不足，且多次对潜在灾难的警告置若罔闻。
+
+钱伯斯说，当局重启调查并在矿井钻探后，发现了与爆炸原因相关的证据，警方才得以提出控状。“这项调查为我们提供了新证据，并查明了矿井及爆炸的起因，这是提出误杀控状的关键要素。”
+
+其中一名遇难者米尔顿（Milton）的遗孀奥斯本（Anna Osborne）为正义抗争了16年，在得知涉案男子落网的消息后，她表示感到“非常、非常高兴”。
+
+她说：“终于有人为我们29人的死亡承担责任了。这在新西兰现在是一起罪案。这不是悲剧，也不是灾难，而是一起罪案，并将被当作罪案来处理。
+
+新西兰代总理卢克森说：“对于在派克河失去亲人的人来说，今天是重要的一天，我的心与他们同在。我与他们一同感谢警方多年来所做的工作。”
+
+標籤：新西兰
+
+
+---
 ### 特朗普：古巴未来两年将发生“非常积极”变化
 
 *2026-12-16 13:30｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/69cd4261d11c3cc683e1aaa0438927d9645dc00ba53bf8e48ef54caf72a8d092?w=800&ssl=1&quality=75" alt="图为9月24日，古巴哈瓦那的居民抬着一箱冷冻鸡肉沿街行走。 （路透社档案照片）"></div><p align="center"><em>图为9月24日，古巴哈瓦那的居民抬着一箱冷冻鸡肉沿街行走。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F69cd4261d11c3cc683e1aaa0438927d9645dc00ba53bf8e48ef54caf72a8d092%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="图为9月24日，古巴哈瓦那的居民抬着一箱冷冻鸡肉沿街行走。 （路透社档案照片）"></div><p align="center"><em>图为9月24日，古巴哈瓦那的居民抬着一箱冷冻鸡肉沿街行走。 （路透社档案照片）</em></p>
 
 尽管之前曾提出过可能通过军事干预推翻古巴政权，美国总统特朗普在二十国集团（G20）峰会闭幕后说，预计古巴未来两年将发生“非常积极”的变化。
 
@@ -638,9 +688,9 @@ Swee Lee说，公司于上星期五（11日）首次发现一家服务供应商�
 
 鲁比奥说，古巴的变革将“是一个过程，而非单一事件”。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/28ec2b8e9f445de1b98319dcdb25b1c75d568a684c59ca249d9142bbb1d87ad8?w=800&ssl=1&quality=75" alt="哥伦比亚宣布与古巴和尼加拉瓜断交"></div><p align="center"><em>哥伦比亚宣布与古巴和尼加拉瓜断交</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F28ec2b8e9f445de1b98319dcdb25b1c75d568a684c59ca249d9142bbb1d87ad8&q=75" alt="哥伦比亚宣布与古巴和尼加拉瓜断交"></div><p align="center"><em>哥伦比亚宣布与古巴和尼加拉瓜断交</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/71ccf4f20d3397f9a20f3a168f3a3dd61832f7c29bbb33d74a85d7dcb3b6d5dc?w=800&ssl=1&quality=75" alt="特朗普淡化近期对古巴动武传闻 古巴加强国防戒备"></div><p align="center"><em>特朗普淡化近期对古巴动武传闻 古巴加强国防戒备</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F71ccf4f20d3397f9a20f3a168f3a3dd61832f7c29bbb33d74a85d7dcb3b6d5dc&q=75" alt="特朗普淡化近期对古巴动武传闻 古巴加强国防戒备"></div><p align="center"><em>特朗普淡化近期对古巴动武传闻 古巴加强国防戒备</em></p>
 
 报道指出，鲁比奥的讲话或表明，美国并没有准备对古巴采取类似今年1月对委内瑞拉总统马杜罗的突袭行动。
 
@@ -656,7 +706,7 @@ Swee Lee说，公司于上星期五（11日）首次发现一家服务供应商�
 
 印度东部矿难已致18人遇难 约50人被困
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/d6ab4e777c6a3fdcf2544c098dda4efff70965ecd347008bef64eb8c615a4114?w=800&ssl=1&quality=75" alt="12月15日，印度西孟加拉邦矿难搜救行动进行期间，搜救人员站在矿井入口外。 （路透社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd6ab4e777c6a3fdcf2544c098dda4efff70965ecd347008bef64eb8c615a4114%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="12月15日，印度西孟加拉邦矿难搜救行动进行期间，搜救人员站在矿井入口外。 （路透社）"></div>
 
 12月15日，印度西孟加拉邦矿难搜救行动进行期间，搜救人员站在矿井入口外。 （路透社）
 
@@ -670,7 +720,7 @@ Swee Lee说，公司于上星期五（11日）首次发现一家服务供应商�
 
 有匿名救援人员和官员告诉路透社，救出生还者的希望渺茫。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/a3f17e55fd1d9a593b6e498c3ae7d287db598bb32c56a94bfc17d4d1e5aae833?w=800&ssl=1&quality=75" alt="消息：印度和欧盟投资保护协定谈判陷僵局"></div><p align="center"><em>消息：印度和欧盟投资保护协定谈判陷僵局</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa3f17e55fd1d9a593b6e498c3ae7d287db598bb32c56a94bfc17d4d1e5aae833&q=75" alt="消息：印度和欧盟投资保护协定谈判陷僵局"></div><p align="center"><em>消息：印度和欧盟投资保护协定谈判陷僵局</em></p>
 
 美国与越南印度签署贸易相关协议 惟最终关税仍不明朗
 
@@ -688,7 +738,7 @@ Swee Lee说，公司于上星期五（11日）首次发现一家服务供应商�
 
 *2026-12-16 12:25｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/8fbb870aa077b7d45d61debb523bcb85abf520d70fa2c1b1dfdc5e3f92858dcf?w=800&ssl=1&quality=75" alt="加州警方在两辆被盗卡车内，发现价值超2亿美元的英伟达晶片。 （路透社示意图）"></div><p align="center"><em>加州警方在两辆被盗卡车内，发现价值超2亿美元的英伟达晶片。 （路透社示意图）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8fbb870aa077b7d45d61debb523bcb85abf520d70fa2c1b1dfdc5e3f92858dcf%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="加州警方在两辆被盗卡车内，发现价值超2亿美元的英伟达晶片。 （路透社示意图）"></div><p align="center"><em>加州警方在两辆被盗卡车内，发现价值超2亿美元的英伟达晶片。 （路透社示意图）</em></p>
 
 美国加利福尼亚州警方在两辆失窃的大型半挂卡车中，寻获总值超过2亿美元（约2.6亿新元）的英伟达晶片。
 
@@ -700,9 +750,9 @@ Swee Lee说，公司于上星期五（11日）首次发现一家服务供应商�
 
 丰塔纳警方说，这两辆卡车内装有估计总零售价超过2亿美元的英伟达晶片，但未透露进一步细节。警方仍在继续调查，追查其他涉案嫌疑人。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b231e94dc9059301c6bf2280e067d65b3c68e2bf71243191ea1d596a04a3fad4?w=800&ssl=1&quality=75" alt="纽时：闭门听证会上 黄仁勋承认曾与多名外籍女子有染"></div><p align="center"><em>纽时：闭门听证会上 黄仁勋承认曾与多名外籍女子有染</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb231e94dc9059301c6bf2280e067d65b3c68e2bf71243191ea1d596a04a3fad4&q=75" alt="纽时：闭门听证会上 黄仁勋承认曾与多名外籍女子有染"></div><p align="center"><em>纽时：闭门听证会上 黄仁勋承认曾与多名外籍女子有染</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/93f6328066f05a89be43fbf3540d4accac8017a6e6c94a901026a551959d736f?w=800&ssl=1&quality=75" alt="涉英伟达晶片非法转运 中国商人邵树伟辞任公司董事长"></div><p align="center"><em>涉英伟达晶片非法转运 中国商人邵树伟辞任公司董事长</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F93f6328066f05a89be43fbf3540d4accac8017a6e6c94a901026a551959d736f&q=75" alt="涉英伟达晶片非法转运 中国商人邵树伟辞任公司董事长"></div><p align="center"><em>涉英伟达晶片非法转运 中国商人邵树伟辞任公司董事长</em></p>
 
 英伟达目前正因晶片可能被走私至中国而受到严格审查，不过目前没有迹象显示在加州寻获的这批晶片与这有关。
 
@@ -714,7 +764,7 @@ Swee Lee说，公司于上星期五（11日）首次发现一家服务供应商�
 
 *2026-12-16 11:39｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/ee1b931ccbb3663113e8dd63d16d200ea279cc3db3211b00796e528853318def?w=800&ssl=1&quality=75" alt="图为11月19日，在中国深圳举行的亚太经济合作组织（APEC）峰会期间，美国总统特朗普（前排左）与韩国总统李在明（前排右）握手。他们身后是加拿大总理卡尼（左）和澳大利亚总理阿尔巴尼斯。 （路透社档案照）"></div><p align="center"><em>图为11月19日，在中国深圳举行的亚太经济合作组织（APEC）峰会期间，美国总统特朗普（前排左）与韩国总统李在明（前排右）握手。他们身后是加拿大总理卡尼（左）和澳大利亚总理阿尔巴尼斯。 （路透社档案照）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fee1b931ccbb3663113e8dd63d16d200ea279cc3db3211b00796e528853318def%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="图为11月19日，在中国深圳举行的亚太经济合作组织（APEC）峰会期间，美国总统特朗普（前排左）与韩国总统李在明（前排右）握手。他们身后是加拿大总理卡尼（左）和澳大利亚总理阿尔巴尼斯。 （路透社档案照）"></div><p align="center"><em>图为11月19日，在中国深圳举行的亚太经济合作组织（APEC）峰会期间，美国总统特朗普（前排左）与韩国总统李在明（前排右）握手。他们身后是加拿大总理卡尼（左）和澳大利亚总理阿尔巴尼斯。 （路透社档案照）</em></p>
 
 正在出席二十国集团（G20）领导人峰会的韩国总统李在明，将在访问秘鲁后，星期五重返佛罗里达州迈阿密，与美国总统特朗普举行会谈。
 
@@ -726,9 +776,9 @@ Swee Lee说，公司于上星期五（11日）首次发现一家服务供应商�
 
 首尔预计将在这次会晤中，敦促美国加快推进建造核动力潜艇的计划；2025年11月发布的联合情况说明书显示，华盛顿已批准韩国建造核动力潜艇的计划。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c9672a85dc00209599f6f796753177cfc3507f0736535d1adb7b6060cbc1ebd4?w=800&ssl=1&quality=75" alt="李在明提议停止核开发 朝鲜宣布加快扩核酝酿重大举措"></div><p align="center"><em>李在明提议停止核开发 朝鲜宣布加快扩核酝酿重大举措</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc9672a85dc00209599f6f796753177cfc3507f0736535d1adb7b6060cbc1ebd4&q=75" alt="李在明提议停止核开发 朝鲜宣布加快扩核酝酿重大举措"></div><p align="center"><em>李在明提议停止核开发 朝鲜宣布加快扩核酝酿重大举措</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/013abd868acfc51c3fb80bc8fc752b7550d71423b4e374df3ba81f27b3fe246e?w=800&ssl=1&quality=75" alt="曾贬低新加坡韩俊镐任部长 争议人事任命与司法弹劾令李在明支持率创新低"></div><p align="center"><em>曾贬低新加坡韩俊镐任部长 争议人事任命与司法弹劾令李在明支持率创新低</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F013abd868acfc51c3fb80bc8fc752b7550d71423b4e374df3ba81f27b3fe246e&q=75" alt="曾贬低新加坡韩俊镐任部长 争议人事任命与司法弹劾令李在明支持率创新低"></div><p align="center"><em>曾贬低新加坡韩俊镐任部长 争议人事任命与司法弹劾令李在明支持率创新低</em></p>
 
 魏圣洛上星期说，双方已同意重启关于潜艇以及铀浓缩和后处理的谈判。李在明在接受CNBC采访时也说，尽管谈判停滞了数月，但他预计会谈将“很快”得出结果。
 
@@ -898,45 +948,13 @@ IMF指出，星期二的决定意味着约9亿美元可立即拨付，令这项�
 
 
 ---
-### 巴加墨达成合作协议 格里尔：不动摇美护己贸易方针
-
-*2026-12-16 08:06｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F052c614bb3f94af938b5e7861624269297e1ba0e4c26450c117214f8334db9f2%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="图为12月14日，美国总统特朗普（左）与贸易代表格里尔（右）在二十国集团（G20）领导人峰会期间，出席一场与印度签署贸易协议的双边会谈。 （法新社）"></div><p align="center"><em>图为12月14日，美国总统特朗普（左）与贸易代表格里尔（右）在二十国集团（G20）领导人峰会期间，出席一场与印度签署贸易协议的双边会谈。 （法新社）</em></p>
-
-加拿大、墨西哥和巴西在贸易和关键矿产领域达成了新战略协议。美国贸易代表格里尔说，他对此并不担心，并称这类协议不会改变华盛顿以美国利益为先的贸易方针。
-
-巴西、加拿大和墨西哥领导人本周在美国佛罗里达州迈阿密举行的二十国集团（G20）领导人峰会期间举行会晤后，就新的合作框架发表了联合声明。
-
-巴西总统卢拉说，这三个出口均受到美国高额关税冲击的国家，也将在关键矿产、粮食安全、应对气候变化和打击有组织犯罪方面展开合作。
-
-格里尔星期二（12月15日）在接受路透社专访时指出，美国与墨西哥和加拿大关系良好，并提及美国在巴西的关键矿产领域拥有重大投资，且目前业务未见任何中断。
-
-他补充说，美国对这三个国家都存在结构性贸易逆差，如果它们认为可以“互相消化商品”，华盛顿并不在意。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F53223c023b031a9014ad3bf018c675dfd11a4b335f65ec244603df5f8d287ca8&q=75" alt="巴西加拿大墨西哥建立新伙伴关系 抗衡特朗普"></div><p align="center"><em>巴西加拿大墨西哥建立新伙伴关系 抗衡特朗普</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9ac381a3ed9fb51b3cacf140d35d13ecf6a0891caaac00a97b9c6e776ee2620e&q=75" alt="美国与越南印度签署贸易相关协议 惟最终关税仍不明朗"></div><p align="center"><em>美国与越南印度签署贸易相关协议 惟最终关税仍不明朗</em></p>
-
-格里尔说：“当我们看到其他国家互相达成协议、互相销售商品时，这很好，国际贸易就是这样运作的。我完全不认为这对我们构成威胁，这也不会阻止我们与这些国家各自开展合作。”
-
-他也说，谈判代表将继续与加拿大和墨西哥进行磋商，但预计在G20峰会最后一天不会公布任何贸易协议。不过，美国将在本周晚些时候宣布与哥伦比亚达成协议。
-
-格里尔指出，美国出口正在增加，更多制造业正回流美国。特朗普政府已与20个国家签署了贸易协议，包括星期一与印度和越南签署的协议。
-
-他说：“我们的贸易政策不是针对任何国家，而是为了美国的。我们要保护这里的工人和资源供应链。如果其他国家想寻找替代与美国贸易的方法，我理解它们为什么这么做，但我们不这么看。这不会改变我们的方针。”
-
-標籤：美国、巴西、墨西哥、加拿大
-
-
----
 ### Prime美国房地产投资信托 超7亿元贷款延长两个月到期
 
 *2026-12-16 15:03｜萧维旸*
 
 Prime美国房地产投资信托 超7亿元贷款延长两个月到期
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/642152552b4747005f00965904de078f4a8fb23dc0f46a7a799709ecbcd91ff1?w=800&ssl=1&quality=75" alt="管理公司正与相关贷款方合作，为信托另一家独资子公司Prime US-Sorrento Towers的6695万美元贷款到期日，延长约60天。 （Prime美国房地产投资信托提供）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F642152552b4747005f00965904de078f4a8fb23dc0f46a7a799709ecbcd91ff1%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="管理公司正与相关贷款方合作，为信托另一家独资子公司Prime US-Sorrento Towers的6695万美元贷款到期日，延长约60天。 （Prime美国房地产投资信托提供）"></div>
 
 管理公司正与相关贷款方合作，为信托另一家独资子公司Prime US-Sorrento Towers的6695万美元贷款到期日，延长约60天。 （Prime美国房地产投资信托提供）
 
@@ -952,11 +970,11 @@ Prime美国房地产投资信托（Prime US REIT）独资子公司Prime US-Lower
 
 需求良好 Prime美国REIT第三季净房地产收入增24.4%
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c8044194fbb5289dad7c0b43b20d133457439783e154edce1ff0a7006417e830?w=800&ssl=1&quality=65" alt="需求良好 Prime美国REIT第三季净房地产收入增24.4%"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc8044194fbb5289dad7c0b43b20d133457439783e154edce1ff0a7006417e830&q=55" alt="需求良好 Prime美国REIT第三季净房地产收入增24.4%"></div>
 
 Prime美国房地产投资信托 上半年每单位派息增至0.5美分
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/e0c6f8d399fba433960e874f45e6d86ca2fe4d2433a1c6c2dfeda39955e44a13?w=800&ssl=1&quality=75" alt="Prime美国房地产投资信托 上半年每单位派息增至0.5美分"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe0c6f8d399fba433960e874f45e6d86ca2fe4d2433a1c6c2dfeda39955e44a13&q=75" alt="Prime美国房地产投资信托 上半年每单位派息增至0.5美分"></div>
 
 星展：海指明年底可达5550点 明年股市崩盘概率达25%
 
@@ -968,7 +986,7 @@ Prime美国房地产投资信托 上半年每单位派息增至0.5美分
 
 *2026-12-16 14:44｜罗美琪*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/41a5b65954008470c9e13f9ede78f1979b08c8f91d0d128983e2aa57cc3a9b9b?w=800&ssl=1&quality=75" alt="在星期三（12月16日）发布的报告中，星展指出，海指自9月的高峰下跌超过17%，于4700点水平会呈现买入契机。 （档案照片）"></div><p align="center"><em>在星期三（12月16日）发布的报告中，星展指出，海指自9月的高峰下跌超过17%，于4700点水平会呈现买入契机。 （档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F41a5b65954008470c9e13f9ede78f1979b08c8f91d0d128983e2aa57cc3a9b9b%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="在星期三（12月16日）发布的报告中，星展指出，海指自9月的高峰下跌超过17%，于4700点水平会呈现买入契机。 （档案照片）"></div><p align="center"><em>在星期三（12月16日）发布的报告中，星展指出，海指自9月的高峰下跌超过17%，于4700点水平会呈现买入契机。 （档案照片）</em></p>
 
 星展集团 研究发布的2027年 新加坡股市 前瞻报告预测， 海峡时报指数 在今年第四季将达到低点，并预计海指明年年底有望达到5550点。
 
@@ -980,9 +998,9 @@ Prime美国房地产投资信托 上半年每单位派息增至0.5美分
 
 经济师也分析了三个可能出现的经济情况。一是经济增长速度有45%的概率放缓，但现代服务，即信息通信科技和专业服务，增长将保持韧性，这有助支撑UMS控股（UMS Integration）和福根集团（Frencken）取得超越市场盈利的增长。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/04583a3a8bfb9ea5013f869cae1dca17596afde4d18d28a8f3abd07cba6e0440?w=800&ssl=1&quality=75" alt="美元走强消费低迷 星展分析师下调三零售股目标价"></div><p align="center"><em>美元走强消费低迷 星展分析师下调三零售股目标价</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F04583a3a8bfb9ea5013f869cae1dca17596afde4d18d28a8f3abd07cba6e0440&q=75" alt="美元走强消费低迷 星展分析师下调三零售股目标价"></div><p align="center"><em>美元走强消费低迷 星展分析师下调三零售股目标价</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/1b61df293c68ce0207bdf6daf6b00318714cee03efea665a1c4a2309764a5ed7?w=800&ssl=1&quality=75" alt="布局2027年 七招打造高韧性投资组合"></div><p align="center"><em>布局2027年 七招打造高韧性投资组合</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1b61df293c68ce0207bdf6daf6b00318714cee03efea665a1c4a2309764a5ed7&q=75" alt="布局2027年 七招打造高韧性投资组合"></div><p align="center"><em>布局2027年 七招打造高韧性投资组合</em></p>
 
 明年出现股市崩盘的概率达25%，这对海指权重最大的银行股造成压力。信贷利差扩大和经济增长放缓推高了银行的信贷成本，而降息则压缩了利润率。
 
@@ -1006,7 +1024,7 @@ Prime美国房地产投资信托 上半年每单位派息增至0.5美分
 
 *2026-12-16 12:26｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/65bc4ed576704c40405508f6b4aa64e8b1a07a1c7b69b2c93cd20e8272eb0752?w=800&ssl=1&quality=75" alt="摩根大通策略师团队将标普500指数明年底目标位从8200点下调至7700点，已低于美国银行的7800点目标位。 （路透社）"></div><p align="center"><em>摩根大通策略师团队将标普500指数明年底目标位从8200点下调至7700点，已低于美国银行的7800点目标位。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F65bc4ed576704c40405508f6b4aa64e8b1a07a1c7b69b2c93cd20e8272eb0752%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="摩根大通策略师团队将标普500指数明年底目标位从8200点下调至7700点，已低于美国银行的7800点目标位。 （路透社）"></div><p align="center"><em>摩根大通策略师团队将标普500指数明年底目标位从8200点下调至7700点，已低于美国银行的7800点目标位。 （路透社）</em></p>
 
 鉴于金融条件收紧以及人工智能（AI）周期风险，更多策略师大幅下调美国股市2027年底目标位。
 
@@ -1018,9 +1036,9 @@ Prime美国房地产投资信托 上半年每单位派息增至0.5美分
 
 富国银行首席股票策略师公布标普500指数新的交易区间，建议在指数处于7000点时买入股票，在7500点时卖出。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/1c30ad2b7175c71b6bc097ae20fb16bf9b0eb07c67d02370fba8f955d9e50ec1?w=800&ssl=1&quality=75" alt="淡马锡视近期AI股抛售为加仓良机 拟扩大相关投资"></div><p align="center"><em>淡马锡视近期AI股抛售为加仓良机 拟扩大相关投资</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1c30ad2b7175c71b6bc097ae20fb16bf9b0eb07c67d02370fba8f955d9e50ec1&q=75" alt="淡马锡视近期AI股抛售为加仓良机 拟扩大相关投资"></div><p align="center"><em>淡马锡视近期AI股抛售为加仓良机 拟扩大相关投资</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/6f6087695de6585b6aee2785c953e3ec3ff95fce605067882fe2afec68fef938?w=800&ssl=1&quality=75" alt="美国就业数据疲弱 AI投资忧虑加剧 美股重挫"></div><p align="center"><em>美国就业数据疲弱 AI投资忧虑加剧 美股重挫</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6f6087695de6585b6aee2785c953e3ec3ff95fce605067882fe2afec68fef938&q=75" alt="美国就业数据疲弱 AI投资忧虑加剧 美股重挫"></div><p align="center"><em>美国就业数据疲弱 AI投资忧虑加剧 美股重挫</em></p>
 
 巴克莱、高盛和摩根士丹利对明年年末标普500指数的目标位预测则较高，是8700点。
 
@@ -1044,7 +1062,7 @@ Prime美国房地产投资信托 上半年每单位派息增至0.5美分
 
 *2026-12-16 11:40｜罗美琪*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/f5ab5e9f831485a3c1596bed25d2c5dc9dcde6e4d98b9989d4793781f117ff36?w=800&ssl=1&quality=75" alt="截至星期三早上11时25分，新交所的股价起0.10%，报19.94元。 （档案照片）"></div><p align="center"><em>截至星期三早上11时25分，新交所的股价起0.10%，报19.94元。 （档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff5ab5e9f831485a3c1596bed25d2c5dc9dcde6e4d98b9989d4793781f117ff36%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="截至星期三早上11时25分，新交所的股价起0.10%，报19.94元。 （档案照片）"></div><p align="center"><em>截至星期三早上11时25分，新交所的股价起0.10%，报19.94元。 （档案照片）</em></p>
 
 新加坡交易所（SGX） 旗下的波罗的海航运交易所（The Baltic Exchange）与瑞士大宗商品贸易商摩科瑞能源贸易（Mercuria Energy Trading），就涉及油轮定价数据准确性的诉讼中，获法庭裁定胜诉。
 
@@ -1056,7 +1074,7 @@ Prime美国房地产投资信托 上半年每单位派息增至0.5美分
 
 根据彭博社报道，法官贝克（Andrew Baker）说，摩科瑞能源未能证明，它在审讯中提出的诉讼请求成立，因此驳回摩科瑞能源的诉讼请求。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/d4bc7ab4681c9604da4e7b3b592f4613680f18190d8225488c96c90f1458c1db?w=800&ssl=1&quality=75" alt="新交所：摩科瑞对海航运交易所违反合约指控不属实"></div><p align="center"><em>新交所：摩科瑞对海航运交易所违反合约指控不属实</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd4bc7ab4681c9604da4e7b3b592f4613680f18190d8225488c96c90f1458c1db&q=75" alt="新交所：摩科瑞对海航运交易所违反合约指控不属实"></div><p align="center"><em>新交所：摩科瑞对海航运交易所违反合约指控不属实</em></p>
 
 判决结论认为，摩科瑞能源未能证明截至2026年7月3日，波罗的海航运交易所已超过采取行动的合理期限。
 
@@ -1302,7 +1320,7 @@ KKR于2021年收购了泰莱学校的少数股权。报道还说，相关商议�
 
 *2026-12-16 14:46｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/42ca958359f10d367dcc23bff7151fd86dfe1e3286273fcd22054ed28ac97e43?w=800&ssl=1&quality=75" alt="图为菲律宾副总统莎拉12月4日在弹劾案审讯中出庭作证后对媒体发言。 （路透社档案照片）"></div><p align="center"><em>图为菲律宾副总统莎拉12月4日在弹劾案审讯中出庭作证后对媒体发言。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F42ca958359f10d367dcc23bff7151fd86dfe1e3286273fcd22054ed28ac97e43%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="图为菲律宾副总统莎拉12月4日在弹劾案审讯中出庭作证后对媒体发言。 （路透社档案照片）"></div><p align="center"><em>图为菲律宾副总统莎拉12月4日在弹劾案审讯中出庭作证后对媒体发言。 （路透社档案照片）</em></p>
 
 菲律宾副总统莎拉弹劾案裁决在即，莎拉的发言人说，莎拉相信自己已尽一切努力证明清白，并祈祷能获判无罪，但也接受裁决结果已超出自身控制范围。
 
@@ -1314,9 +1332,9 @@ KKR于2021年收购了泰莱学校的少数股权。报道还说，相关商议�
 
 他补充道：“她已经做了所有能做的事，包括出庭作证……但她明白，最终能否获判无罪并不由她掌控。她心境平和，承认裁决结果已超出自己的控制。她将一切交托给上帝，祈祷明天能获判无罪。”
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/0963d46333a5016c7129481b7f45cc57975de7ae51c6f6dd5d3f8a52fde41a44?w=800&ssl=1&quality=75" alt="菲法院下令逮捕涉贪参议员 或影响莎拉弹劾案表决"></div><p align="center"><em>菲法院下令逮捕涉贪参议员 或影响莎拉弹劾案表决</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0963d46333a5016c7129481b7f45cc57975de7ae51c6f6dd5d3f8a52fde41a44&q=75" alt="菲法院下令逮捕涉贪参议员 或影响莎拉弹劾案表决"></div><p align="center"><em>菲法院下令逮捕涉贪参议员 或影响莎拉弹劾案表决</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/51e15b3e72d17404a0ff14d999ebdd9f61fe206655c5d7484e898e92dc828f56?w=800&ssl=1&quality=75" alt="莎拉首次出庭作证 抨击弹劾审讯沦为政治斗争"></div><p align="center"><em>莎拉首次出庭作证 抨击弹劾审讯沦为政治斗争</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F51e15b3e72d17404a0ff14d999ebdd9f61fe206655c5d7484e898e92dc828f56&q=75" alt="莎拉首次出庭作证 抨击弹劾审讯沦为政治斗争"></div><p align="center"><em>莎拉首次出庭作证 抨击弹劾审讯沦为政治斗争</em></p>
 
 对于已宣布有意参加2028年总统选举的莎拉而言，这场裁决的政治风险极高。一旦罪名成立，她可能被革职并被剥夺未来担任公职的资格。
 
@@ -1342,7 +1360,7 @@ KKR于2021年收购了泰莱学校的少数股权。报道还说，相关商议�
 
 *2026-12-16 14:20｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/573d77182d0a59c48281b27560c439ce83eceeab215884f597b9e6f8df345b63?w=800&ssl=1&quality=75" alt="马国内政部长赛夫丁透露，2022年元旦至今年11月15日，共有5万8247人获准放弃马国国籍，其中5万4603人或近94%选择成为新加坡公民。 （档案照片）"></div><p align="center"><em>马国内政部长赛夫丁透露，2022年元旦至今年11月15日，共有5万8247人获准放弃马国国籍，其中5万4603人或近94%选择成为新加坡公民。 （档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F573d77182d0a59c48281b27560c439ce83eceeab215884f597b9e6f8df345b63%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="马国内政部长赛夫丁透露，2022年元旦至今年11月15日，共有5万8247人获准放弃马国国籍，其中5万4603人或近94%选择成为新加坡公民。 （档案照片）"></div><p align="center"><em>马国内政部长赛夫丁透露，2022年元旦至今年11月15日，共有5万8247人获准放弃马国国籍，其中5万4603人或近94%选择成为新加坡公民。 （档案照片）</em></p>
 
 马来西亚内政部数据显示，2022年元旦至今年11月15日，共有5万8247人获准放弃马来西亚国籍，其中5万4603人或近94%选择成为新加坡公民。其次为1122人选择的澳大利亚，以及857人选择的文莱。
 
@@ -1354,9 +1372,9 @@ KKR于2021年收购了泰莱学校的少数股权。报道还说，相关商议�
 
 他说，家庭因素则指马国民众与外国人结婚后移居海外，并最终选择取得配偶国籍。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/665768f2ce481b4c7c7704f0b985f026114bb285a6ffdb85e5a8156a4c05e533?w=800&ssl=1&quality=75" alt="涉用网红招揽黄金投资诈骗 马国警方捣毁跨州团伙逮29人"></div><p align="center"><em>涉用网红招揽黄金投资诈骗 马国警方捣毁跨州团伙逮29人</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F665768f2ce481b4c7c7704f0b985f026114bb285a6ffdb85e5a8156a4c05e533&q=75" alt="涉用网红招揽黄金投资诈骗 马国警方捣毁跨州团伙逮29人"></div><p align="center"><em>涉用网红招揽黄金投资诈骗 马国警方捣毁跨州团伙逮29人</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/a30dbea6aa2271c16188d6645f189b4fabef7724131c7ce4e6f3f02cfbcc968b?w=800&ssl=1&quality=75" alt="马国东铁逐步开通 沿线州属抢搭经济列车求发展"></div><p align="center"><em>马国东铁逐步开通 沿线州属抢搭经济列车求发展</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa30dbea6aa2271c16188d6645f189b4fabef7724131c7ce4e6f3f02cfbcc968b&q=75" alt="马国东铁逐步开通 沿线州属抢搭经济列车求发展"></div><p align="center"><em>马国东铁逐步开通 沿线州属抢搭经济列车求发展</em></p>
 
 马国政府上述期间也曾撤销一些人的马国国籍，比如有马国公民取得外国国籍后，在外国行使投票等公民权利，但马国不承认双重国籍，当局因此撤销相关公民马国国籍。
 
@@ -1368,7 +1386,7 @@ KKR于2021年收购了泰莱学校的少数股权。报道还说，相关商议�
 
 *2026-12-16 14:03｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/ccf2aa5be1bbb8834c40866dec7994766bbcf94b5390a56b7514d03b95fbb480?w=800&ssl=1&quality=75" alt="哀悼者手捧已故泰国王太后诗丽吉的照片，星期三（12月16日）清晨聚集在曼谷大皇宫附近，参加她的葬礼游行。 （法新社）"></div><p align="center"><em>哀悼者手捧已故泰国王太后诗丽吉的照片，星期三（12月16日）清晨聚集在曼谷大皇宫附近，参加她的葬礼游行。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fccf2aa5be1bbb8834c40866dec7994766bbcf94b5390a56b7514d03b95fbb480%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="哀悼者手捧已故泰国王太后诗丽吉的照片，星期三（12月16日）清晨聚集在曼谷大皇宫附近，参加她的葬礼游行。 （法新社）"></div><p align="center"><em>哀悼者手捧已故泰国王太后诗丽吉的照片，星期三（12月16日）清晨聚集在曼谷大皇宫附近，参加她的葬礼游行。 （法新社）</em></p>
 
 数千名身穿黑衣的泰国民众齐聚曼谷，参加已故王太后诗丽吉的火化葬礼。在这个王室广受尊崇的国家，这是一场延续数百年传统的隆重仪式。
 
@@ -1380,7 +1398,7 @@ KKR于2021年收购了泰莱学校的少数股权。报道还说，相关商议�
 
 游行首先将象征诗丽吉的王室骨灰瓮移至镀金轿辇上，在整个仪式中，骨灰瓮将从王室轿辇移至“大胜利战车”，再移至王室炮车上。骨灰瓮抵达后，现场将每分钟鸣放一次礼炮，直至骨灰瓮安放进火化亭。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c92a7adbfad0485157e184353090c6c538ad3ad8a9bb79f7440560891e2e9a98?w=800&ssl=1&quality=75" alt="颜金勇赴泰 出席已故王太后诗丽吉皇家火葬仪式"></div><p align="center"><em>颜金勇赴泰 出席已故王太后诗丽吉皇家火葬仪式</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc92a7adbfad0485157e184353090c6c538ad3ad8a9bb79f7440560891e2e9a98&q=75" alt="颜金勇赴泰 出席已故王太后诗丽吉皇家火葬仪式"></div><p align="center"><em>颜金勇赴泰 出席已故王太后诗丽吉皇家火葬仪式</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd5d083bb5041bf5e60203f4ee149a28210fdc936e34ca94888bb69e6aa372d14&q=75" alt="王太后诗丽吉——泰国人民的母亲 全球最美的王后"></div><p align="center"><em>王太后诗丽吉——泰国人民的母亲 全球最美的王后</em></p>
 
@@ -1410,7 +1428,7 @@ KKR于2021年收购了泰莱学校的少数股权。报道还说，相关商议�
 
 *2026-12-16 13:30｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b8605828648eafe5efabaf811b779866f340c6126b4ad52e1d609549ce8f6047?w=800&ssl=1&quality=75" alt="印度尼西亚经济事务统筹部长艾尔朗加（右）星期二与美国贸易代表格里尔（左）签署美印对等贸易协议的修订文件。 （印尼经济事务统筹部提供）"></div><p align="center"><em>印度尼西亚经济事务统筹部长艾尔朗加（右）星期二与美国贸易代表格里尔（左）签署美印对等贸易协议的修订文件。 （印尼经济事务统筹部提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb8605828648eafe5efabaf811b779866f340c6126b4ad52e1d609549ce8f6047%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="印度尼西亚经济事务统筹部长艾尔朗加（右）星期二与美国贸易代表格里尔（左）签署美印对等贸易协议的修订文件。 （印尼经济事务统筹部提供）"></div><p align="center"><em>印度尼西亚经济事务统筹部长艾尔朗加（右）星期二与美国贸易代表格里尔（左）签署美印对等贸易协议的修订文件。 （印尼经济事务统筹部提供）</em></p>
 
 印度尼西亚与美国修订对等贸易协议，希望避免美国对印尼出口征收更多关税。
 
@@ -1424,7 +1442,7 @@ KKR于2021年收购了泰莱学校的少数股权。报道还说，相关商议�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9ac381a3ed9fb51b3cacf140d35d13ecf6a0891caaac00a97b9c6e776ee2620e&q=75" alt="美国与越南印度签署贸易相关协议 惟最终关税仍不明朗"></div><p align="center"><em>美国与越南印度签署贸易相关协议 惟最终关税仍不明朗</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/f9210a804ae36f1a9279f8fdb67714e6aa099e81bf703b7d29659915592e3236?w=800&ssl=1&quality=75" alt="美国完成产能过剩调查 拟对中欧等14经济体加征关税 新加坡不超过20%"></div><p align="center"><em>美国完成产能过剩调查 拟对中欧等14经济体加征关税 新加坡不超过20%</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff9210a804ae36f1a9279f8fdb67714e6aa099e81bf703b7d29659915592e3236&q=75" alt="美国完成产能过剩调查 拟对中欧等14经济体加征关税 新加坡不超过20%"></div><p align="center"><em>美国完成产能过剩调查 拟对中欧等14经济体加征关税 新加坡不超过20%</em></p>
 
 印尼经济事务统筹部指出，印尼政府希望通过修订文件，维持美印两国平衡的贸易伙伴关系，加强印尼出口的市场准入确定性，并降低印尼商品被征收额外关税、国内工业竞争力受到削弱的风险。
 

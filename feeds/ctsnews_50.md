@@ -1,3 +1,23 @@
+### 武嶺及合歡山停車場　元旦起單日收費上限調至900元 - 生活
+
+*2026-12-16 15:26｜華視新聞網*
+
+武嶺及合歡山停車場 元旦起單日收費上限調至900元
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/ac/44/d3/03/ac44d30307a9c26b292c3afbddb1709b.webp" alt="資料照"></div><p align="center"><em>資料照</em></p>
+
+農業部林業及自然保育署南投分署今（16）日表示，為有效改善合歡山核心區域停車位長時間停留、紓解尖峰時段台14甲線車流回堵瓶頸，將自民國116年1月1日起實施單日收費最高上限調整方案：核心區「武嶺停車場」與「合歡山停車場」調高至新台幣900元；外圍「昆陽停車場」則維持300元不變。期透過差別化費率引導長時及過夜車輛外移，加速核心區車位周轉，維護高山交通順暢與整體遊憩品質。
+
+南投分署表示，武嶺停車場位處台14甲線交通樞紐，空間極為有限；合歡山停車場腹地則兼具車輛迴轉與接駁之關鍵功能。近年觀察發現部分車輛跨夜停放，致使臨停賞景遊客一位難求，嚴重影響高山交通安全。經嚴謹評估，分署依《停車場法》相關規定調整單日收費上限，藉由價差降低長時停放誘因，建立「核心高周轉、外圍長停」之管理秩序。
+
+南投分署強調，公有停車場重在發揮公共服務效益，本次調整係以提升公共資源周轉率與公平性為目的。分署呼籲前往合歡山之民眾提前規劃行程，並配合停車規範順暢停放，共同維護高山順暢優質之旅遊環境。
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611063098055.jpg"></div>
+
+標籤：合歡山、武嶺、停車場
+
+
+---
 ### 神？！　高雄岳武宮千斤廟門倒塌　志工被壓「毫髮無傷」 - 綜合
 
 *2026-12-16 13:15｜華視新聞網*
@@ -18,11 +38,11 @@
 
 供奉了22年的家神，到神壇到宮廟，「岳府九千歲」，幫人辦事收驚，建廟兩年多來，已有不少信眾，這次的廟門倒塌事件，讓廟方人員聯想是神蹟，經擲筊請示後，將在近日舉辦請火儀式，為岳府九千歲「招兵買馬」，提升神格。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610143089860.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610143089860.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612063109065.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612063109065.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610013085173.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610013085173.jpg"></div>
 
 標籤：神明、高雄、廟門、倒塌、宮廟
 
@@ -62,7 +82,7 @@
 
 今雨緩天氣穩定 北台氣溫回升高溫上看30度
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112471.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612163112471.jpg"></div>
 
 雲林斗六市長僅差27票！ 今估驗完5.9萬票
 
@@ -102,7 +122,7 @@
 
 由於之前已經有，雲林縣長驗票的經驗，法官人員對於計票的程序跟流程都很熟悉，預計一天就能驗完。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112470.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612163112470.jpg"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112457.jpg&q=75"></div>
 
@@ -136,11 +156,11 @@
 
 基層護理人員呼籲，最根本還是得改善待遇，改善現有的勞動環境，勞資雙方才有望達成共識。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112457.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612163112457.jpg"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112456.jpg&q=1"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112445.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612163112445.jpg"></div>
 
 標籤：護理師、爭議、騙局、違約金、醫療院
 
@@ -170,7 +190,7 @@ CNN主播 Kaitlan Collins說：「因為這裡幾乎所有東西都印有川普�
 
 他在IG上除了PO出與川普自拍的鏡頭，也開箱下榻的川普飯店，介紹能遠眺俱樂部的草皮陽台，亞美尼亞這次也在川普見證下，與亞塞拜然、哈薩克、烏茲別克及土耳其領袖，共同簽署「川普國際和平與繁榮路線」協定宣言。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112456.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612163112456.jpg"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112302.jpg&q=75"></div>
 
@@ -206,7 +226,7 @@ G20「川習4會登場」 川普稱與習近平談「AI護欄」
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112302.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112143.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112143.jpg"></div>
 
 標籤：AI、習近平、G20、川普
 
@@ -232,9 +252,9 @@ G20「川習4會登場」 川普稱與習近平談「AI護欄」
 
 女兒說，爸爸個性樂觀，自己創業開公司，也喜歡騎重機環島，兩年前因罕見疾病開刀後行動不便，需要坐電動代步車，但仍努力復健，原本還跟爸媽約好，兩人退休後要一起環遊世界，如今卻被酒駕僑生，毀了一家人的甜蜜生活。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fimages%2F1d%2F4d%2F9a%2F2b%2F1d4d9a2bc2c99fa228bf849c2aa208aa.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/1d/4d/9a/2b/1d4d9a2bc2c99fa228bf849c2aa208aa.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112443.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612163112443.jpg"></div>
 
 標籤：酒駕、僑生、無照、網紅
 
@@ -266,11 +286,11 @@ G20「川習4會登場」 川普稱與習近平談「AI護欄」
 
 盧山跟蔣萬安在主論壇內交流不多，結束論壇後蔣萬安與盧山分頭視察後續的分論壇，中午的午宴則由林奕華出席接待，為這屆的雙城論壇畫下句點。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fimages%2F4a%2F70%2Fd9%2F75%2F4a70d97561a700ed8105ce52e5128070.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/4a/70/d9/75/4a70d97561a700ed8105ce52e5128070.webp"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112361.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112444.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612163112444.jpg"></div>
 
 標籤：主持人、陶晶瑩、論壇、雙城
 
@@ -298,7 +318,7 @@ G20「川習4會登場」 川普稱與習近平談「AI護欄」
 
 開槍的嫌犯是誰，總共有幾人犯案警方目前還在追查，黃姓男子是否因為過去，涉入山老鼠案件是否有利益分贓不均的情況，或是目前從事的整地工作引起恩怨，導致這起槍擊案發生，案發原因警方都在釐清。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112443.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612163112443.jpg"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F84%2F72%2F19%2F8d%2F8472198de72629e0d48c85adb324583f.webp&q=75"></div>
 
@@ -336,7 +356,7 @@ G20「川習4會登場」 川普稱與習近平談「AI護欄」
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112442.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F22%2F70%2Fc0%2F86%2F2270c086252ae28fc10e210e57b7251a.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/22/70/c0/86/2270c086252ae28fc10e210e57b7251a.webp"></div>
 
 標籤：國民黨、財務危機、鄭麗文
 
@@ -360,11 +380,11 @@ G20「川習4會登場」 川普稱與習近平談「AI護欄」
 
 展現滿滿服務熱忱，不論颳風下雨，都親自巡視鄰里間的狀況，連任成功不到2周就要就職新一屆里長，如今成為檢調偵辦對象，選民都還在等她給個交代。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112333.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612163112333.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202609%2F202609253083034.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202609/202609253083034.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202609%2F202609243082465.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202609/202609243082465.jpg"></div>
 
 標籤：賄選、里長、詐領、彭瑀筑
 
@@ -376,7 +396,7 @@ G20「川習4會登場」 川普稱與習近平談「AI護欄」
 
 高雄街頭驚傳隨機砍人！騎士停紅燈突遭「斧頭+鐮刀」狂砍 警火速逮凶嫌
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F69%2F53%2Feb%2Fcf%2F6953ebcf4cde28b632d69192152c0b9e.webp&q=75" alt="(圖/翻攝自 @mm542306 Threads)"></div><p align="center"><em>(圖/翻攝自 @mm542306 Threads)</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/69/53/eb/cf/6953ebcf4cde28b632d69192152c0b9e.webp" alt="(圖/翻攝自 @mm542306 Threads)"></div><p align="center"><em>(圖/翻攝自 @mm542306 Threads)</em></p>
 
 高雄鳳山昨(14)日晚間10時許發生街頭隨機砍人案！一名45歲張姓男子騎車於鳳山區中山西路與中泰街口停等紅燈時，突然遭陌生男子持斧頭、鐮刀從後方狂砍後騎車逃逸，造成張男臉部、手臂多處受傷，當場血流如注，所幸送醫沒有生命危險。警方案發後不到2小時在楠梓區逮到47歲張姓凶嫌，依殺人未遂罪偵辦中。
 
@@ -388,9 +408,9 @@ G20「川習4會登場」 川普稱與習近平談「AI護欄」
 
 警方表示，張嫌過去曾有酒駕前科，被逮後不肯供出殺人動機，且語無倫次，詳細犯案動機仍待進一步調查釐清，全案朝向殺人未遂罪嫌偵辦。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112149.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112149.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112389.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612163112389.jpg"></div>
 
 標籤：高雄、斧頭、砍人、隨機
 
@@ -400,7 +420,7 @@ G20「川習4會登場」 川普稱與習近平談「AI護欄」
 
 *2026-12-14 17:01｜華視新聞網*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fac%2F86%2Fe8%2F78%2Fac86e878d093b4c737c5eb19c2761ff6.webp&q=1" alt="蔡依林演唱會開搶爆災情 主辦公布重新釋票時間"></div><p align="center"><em>蔡依林演唱會開搶爆災情 主辦公布重新釋票時間</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/ac/86/e8/78/ac86e878d093b4c737c5eb19c2761ff6.webp" alt="蔡依林演唱會開搶爆災情 主辦公布重新釋票時間"></div><p align="center"><em>蔡依林演唱會開搶爆災情 主辦公布重新釋票時間</em></p>
 
 天后Jolin蔡依林日前宣布明年農曆年前，將在台北大巨蛋嗨唱六場，演唱會門票於今（14）日在 Ticket Plus 遠大售票系統全面開賣，而門票一開賣就傳出不少異常災情。對此，遠大售票也在社群平台上發文表示，部分訂單未順利完成付款，付款期限延長至今日18:00。而主辦單位也公布重新釋票時間。
 
@@ -410,95 +430,47 @@ G20「川習4會登場」 川普稱與習近平談「AI護欄」
 
 而主辦單位稍早也在社群平台發文，今日全面啟售門票現已售罄。售票系統將整理未完成結帳及退票票券，於12月18日(五） 19:00 重新釋票。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611203103340.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611203103340.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F84%2Fa4%2F64%2F9a%2F84a4649a2a519814ce58cf030f197623.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/84/a4/64/9a/84a4649a2a519814ce58cf030f197623.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112316.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112316.jpg"></div>
 
 標籤：蔡依林、演唱會、搶票
 
 
 ---
-### 綠營轟盧將10名首長轉任「卡位」　人事處：均依法辦理 - 政治
+### 涉詐助理費！　汪志冰辦公室遭搜　檢調帶回12人 - 政治
 
-*2026-12-14 19:50｜華視新聞網*
+*2026-12-15 18:00｜華視新聞網*
 
-綠營轟盧將10名首長轉任「卡位」 人事處：均依法辦理
+涉詐助理費！ 汪志冰辦公室遭搜 檢調帶回12人
 
-台中市政府即將要進行政權交接，不過民進黨市議員抨擊，現任市長盧秀燕卸任前，將10位一級主管轉任參事和參議等職務，再代理局處首長，質疑是提前替卸任首長卡位，對此台中市人事處強調，首長職務調整與人事任用都依相關法規辦理，而市長當選人何欣純則說，會來和10位一級主管詳談，了解他們能為市政提供的專長，希望適材適用。
+國民黨台北市「七連霸」議員汪志冰，今(15)日驚傳遭檢方搜索！士林地檢署表示，因為汪志冰涉嫌詐領助理費，檢調兵分10路前往搜索她的住宅和辦公室等地點，並約談包含汪志冰的9名被告和3名證人；來看到議會現場，汪志冰本人並未現身，但有兩名助理被帶走調查，面對媒體追問，其中一人也回應，她什麼都不知道。
 
-穿著白上衣黑色裙子，走在台中市長盧秀燕後面的，是現在擔任參議的前秘書處長顏迺倫，綠營抨擊盧秀燕卸任前，將10位市府一級主管轉任參事及參議再代理局處首長，除了跟著盧秀燕入府顏迺倫現在擔任參議，因為非洲豬瘟下台的前環保局長陳宏益擔任技監，經發局長張峯源出任顧問。
+記者VS.汪志冰助理說：「(想問一下可以講一下目前狀況嗎)。」戴著口罩始終保持沉默，跟在抱著牛皮紙袋的檢調人員後方走進電梯，她是國民黨台北市議員汪志冰的議會助理，15日下午遭檢方帶回調查。
 
-另外還有，運動局長游志祥，都發局長李正偉，農業局長李逸安，文化局長陳佳君，和原民會主委楊馨怡都出任參事，水利局長范世億出任顧問，還有建設局長陳大田出任技監。
+記者VS.汪志冰助理說：「(會覺得有點委屈還是怎麼樣)，我什麼都不知道，(不曉得是不是)，嗯。」另一名助理同樣戴著口罩頭壓得很低，還用手遮住臉試圖躲避媒體拍攝，面對記者追問只低聲喊出什麼都不知道，隨後也被帶離現場。
 
-綠營抨擊，這10位一級主管，轉任參事或參議還是以代理的方式，卡首長職務，卸任首長後他們在市府裡還是有幕僚職位，台中市議員(民)周永鴻說：「(這些局處首長)要知所進退，卡了人家的位子，領了那樣的薪水，用了那樣的特支費，然後還要繼續卡在那樣的位置。」
+經過將近四個小時，在議會現場有兩名助理被帶回調查，檢方還帶走了一個行李箱和三大箱資料，隨後辦公室就熄燈大門緊閉。
 
-綠營批盧秀燕把市府人事，卡好卡滿，對此人事處說，人事任用和職務調整都依相關法令辦理，台中市長當選人(民)何欣純說：「會一一的跟他們詳談，可以提供他們過去的專長也好，或者是他們未來的展望。」
+記者VS.台北市議員(國)秦慧珠說：「(人走了，人空了)，對。」25日就要舉行新一屆議員就職典禮，七度連任的資深議員汪志冰，這回因為涉嫌詐領助理費。
 
-何欣純即將上任，強調適才適用，首波小內閣名單也出爐，兩位副市長分別由，教育部政務次長張廖萬堅，以及前行政院國土安全辦公室主任林傑出任，中華職棒副秘書長蔡克斯接掌運動局，曾擔任何欣純競總發言人的林俊裕出任新聞局長，年僅28歲是這波名單中最年輕首長，另外現任地方稅務局沈政安則是獲得留任。
+士林地檢署指揮調查局北機站，15日上午8點50分左右兵分10路，前往搜索她的住處服務處辦公室等地點，並約談包含汪志冰等9名被告和3名證人。
 
-台中市長當選人(民)何欣純說：「我說我要組成最強的台中隊，延攬的還有不分黨派的人才。」何欣純首波小內閣，跨縣市攬才也啟用年輕世代，她也預告第二波局處名單，將在下週陸續公布。
+除此之外國民黨議員秦慧珠，也來到汪志冰辦公室關心，推門想詢問汪志冰本人有沒有在現場，卻因為搜索還在進行中，只能留在門外守候。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202611%2F202611283106363.jpg&q=75"></div>
+台北市議員(國)秦慧珠說：「剛剛那個白頭髮的那個助理呢，就是她比較信賴的資深的助理，(有聯繫上汪志冰議員嗎)，我還沒打電話給她，不可能在選後十幾天再把資料蒐集完成，所以可能在選前他們就關心到一些案子，選後才開始行動。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112326.jpg&q=75"></div>
+秦慧珠認為檢察官已掌握一定證據，為了避免影響選舉才在選後啟動，但檢方也強調案情仍在釐清當中，汪志冰25日是否能順利出席就職典禮，引發關注。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112324.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112299.jpg"></div>
 
-標籤：台中、民進黨、盧秀燕、卸任
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112292.jpg"></div>
 
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112284.jpg"></div>
 
----
-### 2027台中最強跨年夜20組卡司嗨唱　1,888發馬卡龍煙火迎新年 - 生活
-
-*2026-12-16 14:45｜華視新聞網*
-
-2027台中最強跨年夜20組卡司嗨唱 1,888發馬卡龍煙火迎新年
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fa1%2F97%2F10%2F49%2Fa19710493dbfdaa45b0d5df703a54e0a.webp&q=75" alt="(圖/台中市政府 提供)"></div><p align="center"><em>(圖/台中市政府 提供)</em></p>
-
-台中市政府今(16)日舉辦「2027台中最強跨年夜」記者會，正式宣布跨年晚會將於12月31日在水湳中央公園盛大登場。今年跨年夜由全能潮流天王周湯豪領軍，集結20組重量級卡司輪番開唱。倒數時刻特別安排長達180秒、1,888發的「馬卡龍色調」璀璨煙火秀，陪伴全國民眾迎接2027年。
-
-新聞局長欒治誼表示，今年煙火特別以浪漫可愛的「馬卡龍色調」為主題，施放象徵「一路發發發」的1,888發煙火，是台中市長盧秀燕特別送給大家的禮物，祝大家2027年賺大錢，也誠摯邀請大家齊聚水湳中央公園，共度精彩難忘的跨年夜。
-
-新聞局指出，今年台中跨年獨家邀請入圍金曲獎最佳男歌手與編曲人的「全能潮流天王」周湯豪擔任倒數前壓軸，以炸裂視聽舞台陪大家倒數；開場則由睽違7年重返台中跨年的超人氣療癒樂團「理想混蛋」以溫暖又熱血的歌聲揭開序幕；倒數後更由大勢樂團「美秀集團」將2027年第一唱留給台中，接力引爆全場搖滾能量。
-
-另外還有台語天后孫淑媚、金曲樂團TRASH、icyball冰球樂團、公館青少年等超人氣樂團，以及國際級人氣女團GENBLUE幻藍小熊、偶像男團ARKis等20組重量級卡司輪番開唱。主持人部分則由最熟悉的班底阿Ken、蔡尚樺再度擔綱，陪伴大家從晚間6時一路嗨到凌晨1時。
-
-交通局補充說明，水湳經貿園區周邊將於活動期間執行嚴格車輛管制，建議民眾採取「捷運＋步行」或「免費接駁專車」。搭乘捷運綠線者，可於「文心櫻花站」或「文華高中站」出站，順著甘肅路專屬行人徒步廊道即可直達會場。
-
-接駁車服務部分，市府除延續「市政府線」、「松竹線」串聯捷運與台鐵旅運系統外，因應水湳轉運中心開幕，特別加開「轉運中心線」共3條免費接駁路線，下午5時起採「坐滿即開」模式密集發車；晚間10時至翌日凌晨1時30分的散場尖峰時段，則維持10至15分鐘一班車的高頻率疏運，同時配合捷運綠線加密班距與延長收班時間，確保歌迷聽完壓軸演出也能安心返家。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fimages%2F41%2Fea%2F2c%2F46%2F41ea2c4696752c5571a2a1825cb42e88.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612163112506.jpg&q=1"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112482.jpg&q=75"></div>
-
-標籤：台中、煙火秀、跨年、水湳、周湯豪
-
-
----
-### 蔣萬安雙城論壇籲「減少機艦對峙」 　國台辦：對蔣先生的講話不做評論 - 政治
-
-*2026-12-16 14:21｜華視新聞網*
-
-蔣萬安雙城論壇籲「減少機艦對峙」 國台辦：對蔣先生的講話不做評論
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fimages%2F41%2Fea%2F2c%2F46%2F41ea2c4696752c5571a2a1825cb42e88.webp&q=75" alt="圖/資料照"></div><p align="center"><em>圖/資料照</em></p>
-
-台北上海雙城論壇今（16）日正式登場，台北市長蔣萬安在開幕致詞時提到，對話才能促進共好、和平才能追求美好，更喊話兩岸飛機船艦的呼嘯與對峙越少，雙城和平對話的共好與美好就會越多。對此，中國國台辦則冷淡回應「對蔣先生的講話不做評論」，強調一貫支持兩岸城市在各領域交流合作。
-
-國台辦今舉辦例行記者會，被問及此事，發言人陳斌華回應稱不做評論，但強調要和平、發展、交流、合作是兩岸同胞的共同願望，也是台灣社會主流民意。雙城論壇是上海市與台北市之間重要的機制化交流平台，為促進兩岸交流合作，發揮積極作用。
-
-陳斌華強調，中國方面一貫支持兩岸城市在各領域交流合作，希望增進兩岸同胞利益福祉，促進兩岸同胞心靈契合，共同守護中華民族共同家園。
-
-媒體再追問，今年雙城論壇的籌辦過程波折重重，中國方面對台北市政府的籌備與接待有何評價？以及明年論壇回到上海舉辦，國台辦又有何期待？陳斌華表示，圍繞舉辦今年論壇，台北上海一直保持密切溝通，持續克服人為製造的困難和干擾，努力推進籌備工作，最終於今天舉辦。隨後更指出，刁難、阻撓論壇舉辦，違背島內（台灣）主流民意，不得人心、必將反對。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Ff9%2Fc5%2F73%2F8e%2Ff9c5738e41fec2e79c41336f6c7f7f68.webp&q=1"></div>
-
-標籤：台北、上海、國台辦、蔣萬安、雙城論壇
+標籤：台北市、國民黨、議員、汪志冰、涉嫌
 
 
 ---
@@ -524,9 +496,9 @@ G20「川習4會登場」 川普稱與習近平談「AI護欄」
 
 分局強調執勤全程依法合規，而一般盤查SOP會先詢問用路人狀況並詢問是否接受酒精感知檢測，除非很明確違規行為，才會強制酒測，若狀況正常則會直接放行，警民對於盤查標準看法不一，尺度如何拿捏引發討論。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112480.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612163112480.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112474.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612163112474.jpg"></div>
 
 標籤：民眾、警察、控訴
 
@@ -538,23 +510,23 @@ G20「川習4會登場」 川普稱與習近平談「AI護欄」
 
 臺灣農產週12月11日登場 在美國加州推廣臺灣漁產
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F0e%2Faa%2Fc7%2F5c%2F0eaac75c965437e6fe0b789bef0b959a.webp&q=75" alt="臺灣農產週透過門市展售在美國加州五店推廣臺灣漁產"></div><p align="center"><em>臺灣農產週透過門市展售在美國加州五店推廣臺灣漁產</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/0e/aa/c7/5c/0eaac75c965437e6fe0b789bef0b959a.webp" alt="臺灣農產週透過門市展售在美國加州五店推廣臺灣漁產"></div><p align="center"><em>臺灣農產週透過門市展售在美國加州五店推廣臺灣漁產</em></p>
 
 【加州訊】在臺灣農業部補助下，財團法人台灣優良農產品發展協會攜手iTaiwan Foods，將於2026年12月11日至18日在美國加州五家門市舉辦「臺灣農產週」（Taste Taiwan: Farm Produce Week）。協會透過門市展售、中英文商品資訊及週末免費試吃，讓當地消費者認識來自臺灣的特色漁產，也能把喜歡的海味帶回家料理。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F40%2F5d%2Fed%2F1c%2F405ded1c8dbd173ba3e9ea7fcc20264c.webp&q=65" alt="本次活動主打虱目魚肚、金目鱸魚及小卷"></div><p align="center"><em>本次活動主打虱目魚肚、金目鱸魚及小卷</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/40/5d/ed/1c/405ded1c8dbd173ba3e9ea7fcc20264c.webp" alt="本次活動主打虱目魚肚、金目鱸魚及小卷"></div><p align="center"><em>本次活動主打虱目魚肚、金目鱸魚及小卷</em></p>
 
 本次活動主打虱目魚肚、金目鱸魚及小卷，活動期間指定海味商品享75折優惠。12月12日及13日週末，各門市將提供薑絲虱目魚肚湯、藥膳鱸魚湯及海味小卷米粉三道料理供民眾免費試吃。想在家做出同樣臺灣家鄉滋味的民眾，也可在門市索取料理卡。
 
 各門市將提供薑絲虱目魚肚湯、藥膳鱸魚湯及海味小卷米粉三道料理供民眾免費試吃
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fa5%2Fb0%2Fbb%2F97%2Fa5b0bb9740288bfd3f5e21cd1184e670.webp&q=75" alt="各門市將提供薑絲虱目魚肚湯、藥膳鱸魚湯及海味小卷米粉三道料理供民眾免費試吃"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/a5/b0/bb/97/a5b0bb9740288bfd3f5e21cd1184e670.webp" alt="各門市將提供薑絲虱目魚肚湯、藥膳鱸魚湯及海味小卷米粉三道料理供民眾免費試吃"></div>
 
 台灣優良農產品發展協會希望藉由與美國在地零售通路合作，讓臺灣漁產走進更多美國家庭。活動期間的銷售情形與試吃回饋，也將作為協會了解當地消費者偏好、規劃後續推廣品項及拓展通路合作的參考。
 
 台灣優良農產品發展協會希望藉由與美國在地零售通路合作，讓臺灣漁產走進更多美國家庭
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F32%2F17%2Fe1%2Fa2%2F3217e1a245f2c3f5501aa1b91d3cb007.webp&q=60" alt="台灣優良農產品發展協會希望藉由與美國在地零售通路合作，讓臺灣漁產走進更多美國家庭"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/32/17/e1/a2/3217e1a245f2c3f5501aa1b91d3cb007.webp" alt="台灣優良農產品發展協會希望藉由與美國在地零售通路合作，讓臺灣漁產走進更多美國家庭"></div>
 
 * 展售日期｜2026年12月11日（五）至12月18日（五）
 
@@ -564,9 +536,9 @@ G20「川習4會登場」 川普稱與習近平談「AI護欄」
 
 * 北加州門市｜San Jose、Cupertino
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202609%2F202609203081361.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202609/202609203081361.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F49%2Fb6%2Fce%2Fca%2F49b6cecab6b413cec4537bd0b786d990.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/49/b6/ce/ca/49b6cecab6b413cec4537bd0b786d990.webp"></div>
 
 標籤：農產
 
@@ -594,9 +566,9 @@ G20「川習4會登場」 川普稱與習近平談「AI護欄」
 
 從萬人空巷的曼哈頓街道，就能看出Jalen Brunson，人氣有多高。他率領尼克隊，奪下1973年以來的首座冠軍，拿到18票、擠下9票的梅西，成為第6位拿到這個獎項的NBA球員。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611293106555.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611293106555.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112481.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612163112481.jpg"></div>
 
 標籤：美國、職業、足球、大聯盟、梅西
 
@@ -622,7 +594,7 @@ G20「川習4會登場」 川普稱與習近平談「AI護欄」
 
 學生說：「有些材料的話可以和家人一起學，比較傳統希望它能傳承下去。」憑著這股堅持與巧思，將傳統春仔花加入創新，更透過校園傳承，讓這門指尖上的老工藝，繼續綻放新生命。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112284.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112284.jpg"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112283.jpg&q=75"></div>
 
@@ -636,23 +608,23 @@ G20「川習4會登場」 川普稱與習近平談「AI護欄」
 
 *2026-09-04 16:57｜華視新聞網*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fb3%2F74%2F04%2F9c%2Fb374049c4ee736dd81b9972ea131efa3.webp&q=75" alt="放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法"></div><p align="center"><em>放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/b3/74/04/9c/b374049c4ee736dd81b9972ea131efa3.webp" alt="放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法"></div><p align="center"><em>放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法</em></p>
 
 電源雙雄台達電和光寶科，近期股價表現兩樣情！台達電漲幅壓抑，光寶科卻逆勢大漲，半年來漲幅將近一倍，讓不少台達電投資人感到無奈。資深分析師蔡明翰分析，不同屬性的投資人，就會做出不一樣的選擇，以目前盤勢來看，光寶科適合短線操作，長線還是選擇台達電。
 
 蔡明翰比對台達電和光寶科優勢並指出，台達電是AI電力基礎建設龍頭，台達電護城河較深且廣，盈餘能見度高；光寶科集中於特定強勢產品，盈餘快速改善但波動較大。他進一步解釋，光寶科因為現在基期低，所以相對比較有成長空間，但波動也會因此變大。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F56%2Fc9%2Fa7%2Ff7%2F56c9a7f7eb6f129b5b88145d3ae7c7ec.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/56/c9/a7/f7/56c9a7f7eb6f129b5b88145d3ae7c7ec.webp"></div>
 
 從未來預估獲利成長幅度來看，資料顯示，台達電去年EPS成長幅度是70%，2026年再成長77%，甚至到2027年還有58.5%的成長幅度；光寶科2025年EPS成長幅度是27%，2026年成長52%，2027年成長13.5%。以目前的預估來看，長線來看，台達電是較有成長潛力，光寶科則是反映今年營收的成長。
 
 蔡明翰建議，剛進買進台達電的投資人，若是閒錢這筆資金最好抱到年底，相對來說風險會比較低，如果只是1-2週的時間，短線較難獲利。總結而言，短線可考慮光寶科，長線則建議選擇市占率高且技術層次較佳的台達電。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F9c%2Fdd%2Fbd%2Fbd%2F9cddbdbd22b3b6add211a92a895eb033.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/9c/dd/bd/bd/9cddbdbd22b3b6add211a92a895eb033.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F08%2F43%2Fd8%2Fd7%2F0843d8d77eac5b29a7a20afbc211919d.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/08/43/d8/d7/0843d8d77eac5b29a7a20afbc211919d.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F4a%2Fbc%2F7d%2F19%2F4abc7d19a49365468cb4b9555476a3d6.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/4a/bc/7d/19/4abc7d19a49365468cb4b9555476a3d6.webp"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112326.jpg&q=75"></div>
 
@@ -702,9 +674,9 @@ G20「川習4會登場」 川普稱與習近平談「AI護欄」
 
 從曾經的影子歌后，到如今唱出屬於自己的名字，歲月更迭歌聲依舊，林淑容始終懷抱對音樂的熱愛，唱著屬於自己的故事。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112389.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612163112389.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F66%2F3b%2F57%2F2a%2F663b572a4738849d1f2faa9598d559b2.webp&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/66/3b/57/2a/663b572a4738849d1f2faa9598d559b2.webp"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fimages%2F47%2F46%2Fab%2F57%2F4746ab57ce0b774379457c8fcfc65ddf.webp&q=75"></div>
 
@@ -726,11 +698,11 @@ G20「川習4會登場」 川普稱與習近平談「AI護欄」
 
 主辦單位設置了18個永續展區，要寓教於樂，傳達環境永續、愛護自然生態的理念，現場還有親子設施可以讓家長和小朋友一起同樂，希望能讓大小朋友，在探索萬物同時，一起為環境永續盡一份心力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202602%2F20260228-1266964.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202602/20260228-1266964.jpg"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112326.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112325.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112325.jpg"></div>
 
 標籤：宜蘭、環境、博覽會、永續
 
@@ -772,15 +744,15 @@ G20「川習4會登場」 川普稱與習近平談「AI護欄」
 
 傳魏平政空降參選 謝衣鳯等3人籲中央擇1人徵召
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202607%2F202607083053289.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202607/202607083053289.jpg"></div>
 
 藍白推經部主責「無人機」遭綠批 藍委：國防部仍監督機密
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fac%2Fec%2F8c%2Faf%2Facec8caf5fcbfb87fb794643f8d80fae.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/ac/ec/8c/af/acec8caf5fcbfb87fb794643f8d80fae.webp"></div>
 
 痛批翁曉玲「一稿13用」亂砍13部會預算 吳思瑤：無差別預算恐攻
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202606%2F202606163044611.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202606/202606163044611.jpg"></div>
 
 會期中！ 立委現身印尼台商晚宴 政院籲速審預算
 
@@ -802,10 +774,10 @@ G20「川習4會登場」 川普稱與習近平談「AI護欄」
 
 只是tripleS有兩名成員，疑似因為護照問題，無法如期抵達，臨時取消今日的登台，粉絲說：「主辦單位跟相關售票單位應該要有一些補償的措施，不然對歌迷來說，真的是還滿傷心的，如果可以退的話，可能會退啦。」，粉絲難免失望，還有人喊退票，不過大部分的還是期待，她們第二場的精彩表演。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F78%2F1f%2F58%2F5c%2F781f585ce3351b3e886ae8e4ac097362.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/78/1f/58/5c/781f585ce3351b3e886ae8e4ac097362.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112482.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612163112482.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112481.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612163112481.jpg"></div>
 
 標籤：高雄、音樂、亞洲明星盛典AAA

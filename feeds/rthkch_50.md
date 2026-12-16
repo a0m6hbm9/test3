@@ -1,3 +1,85 @@
+### 泰國為詩麗吉王太后舉行葬禮
+
+*2026-12-16 15:41*
+
+added by RTHK
+
+2026-12-16 HKT 15:41
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881759_1_20261216154149.jpg&q=75" alt="泰王哇集拉隆功出席葬禮。（路透社）"></div><p align="center"><em>泰王哇集拉隆功出席葬禮。（路透社）</em></p>
+
+泰國為詩麗吉王太后舉行葬禮，泰國王室成員及多國王室成員和政要出席。 在儀仗隊護送下，詩麗吉的靈柩上午從曼谷大王宮，運送至王家田廣場的王家火化亭。儀仗隊鳴禮炮致意。泰王哇集拉隆功等王室成員，以及總理阿努廷等一路護送，沿途大批民眾送別。 詩麗吉是泰國先王普密蓬的王后，現任國王哇集拉隆功的母親，生於1932年，去年10月24日晚逝世，享年93歲。 編輯：許敬軒
+
+
+---
+### 共同社：高市早苗在G20會場與習近平交談數分鐘
+
+*2026-12-16 15:35*
+
+added by RTHK
+
+共同社：高市早苗在G20會場與習近平交談數分鐘
+
+2026-12-16 HKT 15:35
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881758_1_20261216153532.jpg&q=75" alt="習近平與高市在翻譯的協助下交談。（法新社）"></div>
+
+習近平與高市在翻譯的協助下交談。（法新社）
+
+共同社報道，日本首相高市早苗星期二在邁阿密出席二十國集團領導人會議期間，在會場內與中國國家主席習近平交談幾分鐘。 直播畫面顯示，在討論開始前，習近平與德國總理默茨等與會人士交談，高市其後加入。之後見到習近平與高市在翻譯的協助下交談。 高市在記者會透露，雙方就中國甘肅省地震交談，高市詢問是否需要日本提供援助。報道說，習近平對日方的慰問表示感謝，並介紹了災害應對情況。 對於日中關係，高市表示，希望在全面推進戰略互惠關係的同時，就共同的課題進行溝通，為維護彼此國家利益推進對話，構築建設性而穩定的關係。 編輯：許敬軒
+
+
+---
+### 五旬男子一度失蹤現已尋回　頭及手腳擦傷在醫院治療
+
+*2026-12-16 15:15*
+
+added by RTHK
+
+五旬男子一度失蹤現已尋回 頭及手腳擦傷在醫院治療
+
+2026-12-16 HKT 15:15
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881755_1_20261216153131.jpg&q=75" alt="男子在明愛醫院被尋回，頭部、手部及腳部擦傷。（港台圖片）"></div>
+
+男子在明愛醫院被尋回，頭部、手部及腳部擦傷。（港台圖片）
+
+一名在荃灣失蹤的54歲男子已被尋回，警方指案件沒有可疑。 該名男子前日在西樓角路最後露面後失蹤，家人之後報案。他今日在明愛醫院被尋回，頭部、手部及腳部擦傷。 編輯：譚佩貞
+
+
+---
+### 滬股反覆偏軟　創業板指數高收逾1%
+
+*2026-12-16 15:13*
+
+added by RTHK
+
+2026-12-16 HKT 15:13
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881753_1_20261216150830.jpg&q=75" alt="上證指數反覆偏軟，收報3622點，跌5點，跌幅0.15%。（港台圖片）"></div>
+
+上證指數反覆偏軟，收報3622點，跌5點，跌幅0.15%。（港台圖片）
+
+內地股市個別發展。自動化設備、人形機器人、通信設備等股份上升；旅遊及酒店、零售、影視院線等股份向下。 上證指數反覆偏軟，收報3622點，跌5點，跌幅0.15%。 深證成份指數報10806點，升34點，升幅0.32%。 創業板指數報2359點，升30點，升幅1.29%。 編輯：宋家樑
+
+
+---
+### 韓股收市升近0.6%
+
+*2026-12-16 15:09*
+
+added by RTHK
+
+2026-12-16 HKT 15:09
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881752_1_20261216150307.jpg&q=75" alt="首爾綜合指數曾跌近3%，收報5039點，升29點，升幅0.59%。（法新社資料圖片）"></div>
+
+首爾綜合指數曾跌近3%，收報5039點，升29點，升幅0.59%。（法新社資料圖片）
+
+韓股低開高走。首爾綜合指數曾跌近3%，低見4862點，收市重上5000點大關，報5039點，升29點，升幅0.59%。 編輯：宋家樑
+
+
+---
 ### 日股收市跌近0.3%
 
 *2026-12-16 14:57*
@@ -6,7 +88,7 @@ added by RTHK
 
 2026-12-16 HKT 14:57
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881751_1_20261216145328.jpg?w=800&ssl=1&quality=75" alt="日經指數最多跌近1400點，午後曾經倒升，收市報58033點，跌165點。（交易所圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881751_1_20261216145328.jpg&q=75" alt="日經指數最多跌近1400點，午後曾經倒升，收市報58033點，跌165點。（交易所圖片）"></div>
 
 日經指數最多跌近1400點，午後曾經倒升，收市報58033點，跌165點。（交易所圖片）
 
@@ -22,11 +104,11 @@ added by RTHK
 
 2026-12-16 HKT 14:47
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881750_1_20261216144723.jpg?w=800&ssl=1&quality=75" alt="台灣加權指數收市報36866點，升764點，升幅2.12%。（港台圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881750_1_20261216144723.jpg&q=75" alt="台灣加權指數收市報36866點，升764點，升幅2.12%。（港台圖片）"></div>
 
 台灣加權指數收市報36866點，升764點，升幅2.12%。（港台圖片）
 
-台灣股市先跌後升。加權指數收市報36866點，升764點，升幅2.12%。 編輯：宋家樑
+台灣股市先跌後升。加權指數最多跌逾3%，收市報36866點，升764點，升幅2.12%。 編輯：宋家樑
 
 
 ---
@@ -40,7 +122,7 @@ added by RTHK
 
 2026-12-16 HKT 14:36
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881749_1_20261216145509.jpg?w=800&ssl=1&quality=75" alt="政府將積極推動自動車分階段商業化營運，在確保安全和合法合規前提下，有序推動自動駕駛發展，同時增加市民的信心。（港台圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881749_1_20261216145509.jpg&q=75" alt="政府將積極推動自動車分階段商業化營運，在確保安全和合法合規前提下，有序推動自動駕駛發展，同時增加市民的信心。（港台圖片）"></div>
 
 政府將積極推動自動車分階段商業化營運，在確保安全和合法合規前提下，有序推動自動駕駛發展，同時增加市民的信心。（港台圖片）
 
@@ -58,7 +140,7 @@ added by RTHK
 
 2026-12-16 HKT 14:28
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881748_1_20261216145200.jpg?w=800&ssl=1&quality=75" alt="政府向立法會提交的文件指出，今年截至11月底，個人資料私隱專員公署接獲345宗資料外洩事故通報，較去年同期增加逾五成。（港台圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881748_1_20261216145200.jpg&q=75" alt="政府向立法會提交的文件指出，今年截至11月底，個人資料私隱專員公署接獲345宗資料外洩事故通報，較去年同期增加逾五成。（港台圖片）"></div>
 
 政府向立法會提交的文件指出，今年截至11月底，個人資料私隱專員公署接獲345宗資料外洩事故通報，較去年同期增加逾五成。（港台圖片）
 
@@ -76,6 +158,10 @@ added by RTHK
 
 2026-12-16 HKT 14:10
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881747_2_20261216153807.jpg&q=75" alt="鄭子豐相信內地及香港AI股明年首季維持波動，具自主研發能力的AI股有機會跑贏。（趙嘉駿攝）"></div>
+
+鄭子豐相信內地及香港AI股明年首季維持波動，具自主研發能力的AI股有機會跑贏。（趙嘉駿攝）
+
 渣打下調明年恒指目標價至24600點。北亞區投資總監鄭子豐指，下調原因在於美元指數升幅遠超預期，資金較關注非亞洲市場；同時國債收益率高於預期，資金流向更偏好債券。他說，明年若環球股市進一步回落，在內地政策支持下，內地及香港股市會較具韌性。 他提到，渣打對中國股市持「中性」觀點，指出內地企業整體盈利未見底，需要進一步財政政策、國家隊入市等措施支持，預期A股將領跑港股，他偏好較具防守性的高息金融股，尤其是內銀股。 他相信，內地及香港AI股明年首季維持波動，具自主研發能力的AI股有機會跑贏，傳統科網股未必真正投入到自主研發或AI晶片業務，未來12個月大型平台股表現會更分化。 鄭子豐提到，即使美國明年民主黨上場亦不會取消數據中心建設，因為需要考慮 AI長遠發展策略，認為是吸引時機分散部署美國科技股。他強調，未來5-10年AI仍是推動全球經濟增長主要動力。 至於數字資產市場，鄭子豐指出，AI在缺乏足夠監管保障下，或令數字貨幣底層網絡面臨破壞風險，影響投資者信心；高息環境亦對數字貨幣需求造成壓力。他較看好黃金中長線表現，認為黃金在避險方面的功能地位暫時難被取代。 各地交易所已落實或研究延長交易時段。鄭子豐相信，交易時段延長對整體成交量或市場氣氛未必有正面作用，核心仍看基本面的支持。 編輯：宋家樑
 
 
@@ -90,7 +176,7 @@ added by RTHK
 
 2026-12-16 HKT 13:43
 
-陝西延安革命紀念館設立第二個港澳青少年愛國主義教育基地，政務司司長陳國基出席掛牌儀式。 陳國基表示，去年8月在北京的中國人民抗日戰爭紀念館掛牌設立第一個港澳青少年愛國主義教育基地。在中央政府大力支持及協助下，今日在延安革命紀念館設立第二個同類教育基地，推動更多學生和青年前往參觀及研習，希望他們親身感受中共中央如何在艱苦困難下，推進黨及國家的事業，將這段歷史轉化為自身成長的動力，日後為國家的發展及香港的繁榮，作出更大貢獻。 他表示，愛國主義教育對年輕人非常重要，有正確的愛國情懷就是國家全最好的屏障。 他又說，今次活動有40名中學生參與一連四日的交流團，除了今日的掛牌儀式，參觀延安革命紀念館，到楊家嶺革命舊址和西安事變紀念館考察，亦會欣賞陝西省戲曲，體驗當地文化，加深他們對中華文明的源流和國家發展歷程的認識，進一步深化民族和國家認同。 編輯：黃佩珊
+陝西延安革命紀念館設立第二個港澳青少年愛國主義教育基地，政務司司長陳國基出席掛牌儀式。 陳國基表示，去年8月在北京的中國人民抗日戰爭紀念館掛牌設立第一個港澳青少年愛國主義教育基地。在中央政府大力支持及協助下，今日在延安革命紀念館設立第二個同類教育基地，推動更多學生和青年前往參觀及研習，希望他們親身感受中共中央如何在艱苦困難下，推進黨及國家的事業，將這段歷史轉化為自身成長的動力，日後為國家的發展及香港的繁榮，作出更大貢獻。 他表示，愛國主義教育對年輕人非常重要，有正確的愛國主義情懷就是國家全最好的屏障。 他又說，今次活動有40名中學生參與一連四日的交流團，除了今日的掛牌儀式，參觀延安革命紀念館，到楊家嶺革命舊址和西安事變紀念館考察，亦會欣賞陝西省戲曲，體驗當地文化，加深他們對中華文明的源流和國家發展歷程的認識，進一步深化民族和國家認同。 編輯：黃佩珊
 
 
 ---
@@ -102,7 +188,7 @@ added by RTHK
 
 2026-12-16 HKT 13:13
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881744_1_20261216131909.jpg?w=800&ssl=1&quality=75" alt="恒指下午跌幅收窄，較早時報21971點，跌154點，跌幅0.7%。（港台圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881744_1_20261216131909.jpg&q=75" alt="恒指下午跌幅收窄，較早時報21971點，跌154點，跌幅0.7%。（港台圖片）"></div>
 
 恒指下午跌幅收窄，較早時報21971點，跌154點，跌幅0.7%。（港台圖片）
 
@@ -120,7 +206,7 @@ added by RTHK
 
 2026-12-16 HKT 13:09
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881743_1_20261216131640.jpg?w=800&ssl=1&quality=75" alt="大埔太和路與翠樂街交界路口的對角行人過路處已經啓用。（政府新聞處）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881743_1_20261216131640.jpg&q=75" alt="大埔太和路與翠樂街交界路口的對角行人過路處已經啓用。（政府新聞處）"></div>
 
 大埔太和路與翠樂街交界路口的對角行人過路處已經啓用。（政府新聞處）
 
@@ -136,7 +222,7 @@ added by RTHK
 
 2026-12-16 HKT 12:57
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881742_1_20261216130620.jpg?w=800&ssl=1&quality=75" alt="一項調查發現，45%本港投資者今年在股票市場失利，26.8%投資者獲利。（港台圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881742_1_20261216130620.jpg&q=75" alt="一項調查發現，45%本港投資者今年在股票市場失利，26.8%投資者獲利。（港台圖片）"></div>
 
 一項調查發現，45%本港投資者今年在股票市場失利，26.8%投資者獲利。（港台圖片）
 
@@ -154,7 +240,7 @@ added by RTHK
 
 2026-12-16 HKT 12:53
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881741_1_20261216131411.jpg?w=800&ssl=1&quality=75" alt="港燈強調致力保障超過60萬名客戶的個人資料，防止未經授權的存取或外洩。（港台圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881741_1_20261216131411.jpg&q=75" alt="港燈強調致力保障超過60萬名客戶的個人資料，防止未經授權的存取或外洩。（港台圖片）"></div>
 
 港燈強調致力保障超過60萬名客戶的個人資料，防止未經授權的存取或外洩。（港台圖片）
 
@@ -184,7 +270,7 @@ added by RTHK
 
 2026-12-16 HKT 12:24
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881738_1_20261216123324.jpg?w=800&ssl=1&quality=75" alt="兩位領袖在晚宴前合照。（路透社）"></div><p align="center"><em>兩位領袖在晚宴前合照。（路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881738_1_20261216123324.jpg&q=75" alt="兩位領袖在晚宴前合照。（路透社）"></div><p align="center"><em>兩位領袖在晚宴前合照。（路透社）</em></p>
 
 美國邁阿密舉行的二十國集團領導人峰會閉幕。新華社報道，國家主席習近平應邀出席美國總統特朗普舉行的晚宴，兩國元首就中美關係及共同關心的問題深入交換意見，達成重要共識。習近平闡述關於台灣問題的立場，特朗普表示，美方對台政策不變，不支持台灣地區領導人的想法和舉動。特朗普又說，美國願向中國出口更多晶片，雙方同意在晶片領域開展合作，實現互利共贏。報道提到，兩國元首還就日本、朝鮮半島問題交換了意見。 習近平指出，感謝特朗普熱情友好接待，祝賀二十國集團峰會取得成功。他說，今年是中美關係歷史性、標誌性的一年，他與特朗普4次會晤，共同引領雙方積極探索中美兩個大國正確相處之道，確立了基於尊重、公平、對等的建設性戰略穩定關係新定位，造福兩國、惠及世界。雙方要堅持建設性戰略穩定關係定位不動搖，尊重彼此核心利益和重大關切，繼續把穩中美關係這艘大船的航向。 報道說，特朗普感謝習近平對此次二十國集團峰會成功舉行作出的重大貢獻，表示習近平是偉大的領導人，很尊重習近平，他們相互理解、相互尊重。特朗普願同習近平保持密切交往，就美中關係重大問題坦誠深入溝通，促進兩國戰略穩定關係不斷發展。 編輯：譚佩貞
 
@@ -198,7 +284,7 @@ added by RTHK
 
 2026-12-16 HKT 12:17
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881737_1_20261216121723.jpg?w=800&ssl=1&quality=75" alt="恒指觸及21714點，跌逾410點，中午收市報21943點，跌182點，跌幅0.83%。（港台圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881737_1_20261216121723.jpg&q=75" alt="恒指觸及21714點，跌逾410點，中午收市報21943點，跌182點，跌幅0.83%。（港台圖片）"></div>
 
 恒指觸及21714點，跌逾410點，中午收市報21943點，跌182點，跌幅0.83%。（港台圖片）
 
@@ -214,7 +300,7 @@ added by RTHK
 
 2026-12-16 HKT 11:41
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881735_1_20261216113501.jpg?w=800&ssl=1&quality=75" alt="上證指數半日收報3632點，升4點，升幅0.13%。（港台圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881735_1_20261216113501.jpg&q=75" alt="上證指數半日收報3632點，升4點，升幅0.13%。（港台圖片）"></div>
 
 上證指數半日收報3632點，升4點，升幅0.13%。（港台圖片）
 
@@ -246,7 +332,7 @@ added by RTHK
 
 2026-12-16 HKT 11:28
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881733_1_20261216113225.jpg?w=800&ssl=1&quality=75" alt="渣打指出，明年經濟「軟著陸」仍是主旋律。（港台圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881733_1_20261216113225.jpg&q=75" alt="渣打指出，明年經濟「軟著陸」仍是主旋律。（港台圖片）"></div>
 
 渣打指出，明年經濟「軟著陸」仍是主旋律。（港台圖片）
 
@@ -276,7 +362,7 @@ added by RTHK
 
 2026-12-16 HKT 10:44
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881729_1_20261216104418.jpg?w=800&ssl=1&quality=75" alt="日經指數曾跌近1400點，半日報57484點，跌713點。（交易所圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881729_1_20261216104418.jpg&q=75" alt="日經指數曾跌近1400點，半日報57484點，跌713點。（交易所圖片）"></div>
 
 日經指數曾跌近1400點，半日報57484點，跌713點。（交易所圖片）
 
@@ -308,7 +394,7 @@ added by RTHK
 
 2026-12-16 HKT 10:32
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881727_1_20261216143805.jpg?w=800&ssl=1&quality=75" alt="陳國基說，特區政府會通過高中公民與社會發展科內地考察、學生及青年內地交流計劃等，推動更多學生和青年到訪基地研習。（政府新聞處）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881727_1_20261216143805.jpg&q=75" alt="陳國基說，特區政府會通過高中公民與社會發展科內地考察、學生及青年內地交流計劃等，推動更多學生和青年到訪基地研習。（政府新聞處）"></div>
 
 陳國基說，特區政府會通過高中公民與社會發展科內地考察、學生及青年內地交流計劃等，推動更多學生和青年到訪基地研習。（政府新聞處）
 
@@ -326,7 +412,7 @@ added by RTHK
 
 2026-12-16 HKT 10:17
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881726_1_20261216103343.jpg?w=800&ssl=1&quality=75" alt="邱達根認為，政府保護好核心系統的敏感數據，需要做一些滲透測試，檢視有否漏洞並且填補。（港台圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881726_1_20261216103343.jpg&q=75" alt="邱達根認為，政府保護好核心系統的敏感數據，需要做一些滲透測試，檢視有否漏洞並且填補。（港台圖片）"></div>
 
 邱達根認為，政府保護好核心系統的敏感數據，需要做一些滲透測試，檢視有否漏洞並且填補。（港台圖片）
 
@@ -342,7 +428,7 @@ added by RTHK
 
 2026-12-16 HKT 10:11
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881724_1_20261216093406.jpg?w=800&ssl=1&quality=75" alt="人行進行535億元人民幣隔夜逆回購。（港台圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881724_1_20261216093406.jpg&q=75" alt="人行進行535億元人民幣隔夜逆回購。（港台圖片）"></div>
 
 人行進行535億元人民幣隔夜逆回購。（港台圖片）
 
@@ -358,7 +444,7 @@ added by RTHK
 
 2026-12-16 HKT 09:40
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881725_1_20261216093941.jpg?w=800&ssl=1&quality=75" alt="上證指數較早時報3614點，跌13點，跌幅0.36%。（港台圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881725_1_20261216093941.jpg&q=75" alt="上證指數較早時報3614點，跌13點，跌幅0.36%。（港台圖片）"></div>
 
 上證指數較早時報3614點，跌13點，跌幅0.36%。（港台圖片）
 
@@ -404,7 +490,7 @@ added by RTHK
 
 2026-12-16 HKT 09:29
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881723_1_20261216092717.jpg?w=800&ssl=1&quality=40" alt="恒指競價時段報21807點，創今年新低，跌318點。（港台圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881723_1_20261216092717.jpg&q=30" alt="恒指競價時段報21807點，創今年新低，跌318點。（港台圖片）"></div>
 
 恒指競價時段報21807點，創今年新低，跌318點。（港台圖片）
 
@@ -422,7 +508,7 @@ added by RTHK
 
 2026-12-16 HKT 09:19
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881721_1_20261216095034.jpg?w=800&ssl=1&quality=75" alt="二十國集團峰會閉幕，美國白宮發表《多拉爾宣言》。（路透社資料圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881721_1_20261216095034.jpg&q=75" alt="二十國集團峰會閉幕，美國白宮發表《多拉爾宣言》。（路透社資料圖片）"></div>
 
 二十國集團峰會閉幕，美國白宮發表《多拉爾宣言》。（路透社資料圖片）
 
@@ -438,7 +524,7 @@ added by RTHK
 
 2026-12-16 HKT 09:19
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881720_1_20261216091756.jpg?w=800&ssl=1&quality=75" alt="人民幣中間價報6.7061兌1美元，較上日中間價上調5點子。（港台圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881720_1_20261216091756.jpg&q=75" alt="人民幣中間價報6.7061兌1美元，較上日中間價上調5點子。（港台圖片）"></div>
 
 人民幣中間價報6.7061兌1美元，較上日中間價上調5點子。（港台圖片）
 
@@ -454,7 +540,7 @@ added by RTHK
 
 2026-12-16 HKT 09:18
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881715_1_20261216082949.jpg?w=800&ssl=1&quality=75" alt="日本11月出口按年增長11.5%，連升15個月。（法新社資料圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881715_1_20261216082949.jpg&q=75" alt="日本11月出口按年增長11.5%，連升15個月。（法新社資料圖片）"></div>
 
 日本11月出口按年增長11.5%，連升15個月。（法新社資料圖片）
 
@@ -470,7 +556,7 @@ added by RTHK
 
 2026-12-16 HKT 09:13
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881716_1_20261216082847.jpg?w=800&ssl=1&quality=75" alt="日本10月核心機械訂單按月增加0.5%，按年增加6.6%，兩者都差過預期。（新華社資料圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881716_1_20261216082847.jpg&q=75" alt="日本10月核心機械訂單按月增加0.5%，按年增加6.6%，兩者都差過預期。（新華社資料圖片）"></div>
 
 日本10月核心機械訂單按月增加0.5%，按年增加6.6%，兩者都差過預期。（新華社資料圖片）
 
@@ -486,7 +572,7 @@ added by RTHK
 
 2026-12-16 HKT 09:10
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881718_1_20261216090627.jpg?w=800&ssl=1&quality=75" alt="台灣加權指數較早時報35281點，跌820點，跌幅2.27%。（港台圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881718_1_20261216090627.jpg&q=75" alt="台灣加權指數較早時報35281點，跌820點，跌幅2.27%。（港台圖片）"></div>
 
 台灣加權指數較早時報35281點，跌820點，跌幅2.27%。（港台圖片）
 
@@ -502,7 +588,7 @@ added by RTHK
 
 2026-12-16 HKT 08:19
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881714_1_20261216081341.jpg?w=800&ssl=1&quality=75" alt="首爾綜合指數較早時報4868點，跌141點，跌幅2.82%。（法新社資料圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881714_1_20261216081341.jpg&q=75" alt="首爾綜合指數較早時報4868點，跌141點，跌幅2.82%。（法新社資料圖片）"></div>
 
 首爾綜合指數較早時報4868點，跌141點，跌幅2.82%。（法新社資料圖片）
 
@@ -518,7 +604,7 @@ added by RTHK
 
 2026-12-16 HKT 08:13
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881711_1_20261216080914.jpg?w=800&ssl=1&quality=75" alt="日經指數較早時報56969點，跌1228點，跌幅2.11%。（日本交易所圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881711_1_20261216080914.jpg&q=75" alt="日經指數較早時報56969點，跌1228點，跌幅2.11%。（日本交易所圖片）"></div>
 
 日經指數較早時報56969點，跌1228點，跌幅2.11%。（日本交易所圖片）
 
@@ -536,7 +622,7 @@ added by RTHK
 
 2026-12-16 HKT 08:11
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881713_2_20261216084933.jpg?w=800&ssl=1&quality=75" alt="張復熾：廣華及聖母醫院完成重建後 九龍中聯網將增加1千病床"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881713_2_20261216084933.jpg&q=75" alt="張復熾：廣華及聖母醫院完成重建後 九龍中聯網將增加1千病床"></div>
 
 九龍中醫院聯網總監、啟德醫院行政總監張復熾表示，九龍中聯網除了啟德醫院，還有廣華醫院和聖母醫院兩個重建計劃，未來數年會陸續上馬，完成後預計整個九龍中聯網的病床數目會增加1000張，屆時聯網內各間醫院的病床流轉可以加快。 啟德醫院將來的急症室，面積會較舊院大三倍，將發展為重大創傷中心，應付嚴重意外事故。張復熾相信，急症室投入服務後，可以跟位處急症大樓對面的兒童醫院產生協同效應，服務更完善。他解釋說，兒童醫院現時沒有急症服務，當啟德醫院急症室投入運作後，兩間醫院的服務便可融合，兒童醫院將來亦可以應付急症室的需求。 門診方面，聖母醫院重建後的專科門診數量，會由現時大約每年6萬，增至大約13萬。啟德醫院的專科門診服務量，在醫院全面投入運作後，每年最高可以增至約140萬。 編輯：潘潔平
 
@@ -552,7 +638,7 @@ added by RTHK
 
 2026-12-16 HKT 08:10
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881712_1_20261216082633.jpg?w=800&ssl=1&quality=75" alt="張復熾表示，率先投入運作的家庭醫學綜合中心，現時每日名額350個，基本上每日都用盡，明年會增加服務量。（鍾家銘攝）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881712_1_20261216082633.jpg&q=75" alt="張復熾表示，率先投入運作的家庭醫學綜合中心，現時每日名額350個，基本上每日都用盡，明年會增加服務量。（鍾家銘攝）"></div>
 
 張復熾表示，率先投入運作的家庭醫學綜合中心，現時每日名額350個，基本上每日都用盡，明年會增加服務量。（鍾家銘攝）
 
@@ -568,7 +654,7 @@ added by RTHK
 
 2026-12-16 HKT 07:56
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881710_1_20261216075604.jpg?w=800&ssl=1&quality=75" alt="外國投資者持有的美國國債規模由9月的9.241萬億美元，增至9.326萬億美元。（新華社資料圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881710_1_20261216075604.jpg&q=75" alt="外國投資者持有的美國國債規模由9月的9.241萬億美元，增至9.326萬億美元。（新華社資料圖片）"></div>
 
 外國投資者持有的美國國債規模由9月的9.241萬億美元，增至9.326萬億美元。（新華社資料圖片）
 
@@ -584,7 +670,7 @@ added by RTHK
 
 2026-12-16 HKT 07:27
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881709_1_20261216074141.jpg?w=800&ssl=1&quality=75" alt="特朗普設晚宴招待習近平。(路透社)"></div><p align="center"><em>特朗普設晚宴招待習近平。(路透社)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881709_1_20261216074141.jpg&q=75" alt="特朗普設晚宴招待習近平。(路透社)"></div><p align="center"><em>特朗普設晚宴招待習近平。(路透社)</em></p>
 
 美國總統特朗普設私人晚宴，款待中國國家主席習近平。 當地時間星期二晚，特朗普與第一夫人梅拉尼婭，在二十國集團邁阿密峰會舉行的場地、他名下的多拉爾度假村，迎接習近平。 新華社說，習近平同美國總統特朗普會晤。 今次是兩國元首今年第四度會晤，路透社引述美方官員表示，預計重點議題包括人工智能、經濟、以及地緣政治，不過白宮早前表示，預計今次會面不會有任何重大公布。 編輯：羅宇光
 
@@ -600,7 +686,7 @@ added by RTHK
 
 2026-12-16 HKT 07:24
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881706_1_20261216071443.jpg?w=800&ssl=1&quality=75" alt="國家主席習近平，今年11月在深圳APEC領導人非正式會議期間，同韓國總統李在明舉行雙邊會談。（路透社資料圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881706_1_20261216071443.jpg&q=75" alt="國家主席習近平，今年11月在深圳APEC領導人非正式會議期間，同韓國總統李在明舉行雙邊會談。（路透社資料圖片）"></div>
 
 國家主席習近平，今年11月在深圳APEC領導人非正式會議期間，同韓國總統李在明舉行雙邊會談。（路透社資料圖片）
 
@@ -616,7 +702,7 @@ added by RTHK
 
 2026-12-16 HKT 07:21
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881708_1_20261216072358.jpg?w=800&ssl=1&quality=75" alt="曼城5:0輕取巴拉福特晉英聯盃四強。（路透社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881708_1_20261216072358.jpg&q=75" alt="曼城5:0輕取巴拉福特晉英聯盃四強。（路透社）"></div>
 
 曼城5:0輕取巴拉福特晉英聯盃四強。（路透社）
 
@@ -632,7 +718,7 @@ added by RTHK
 
 2026-12-16 HKT 07:06
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881705_1_20261216070524.jpg?w=800&ssl=1&quality=75" alt="港股ADR普遍向下，滙控較本港昨日收市價跌逾3%。（港台圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881705_1_20261216070524.jpg&q=75" alt="港股ADR普遍向下，滙控較本港昨日收市價跌逾3%。（港台圖片）"></div>
 
 港股ADR普遍向下，滙控較本港昨日收市價跌逾3%。（港台圖片）
 
@@ -650,7 +736,7 @@ added by RTHK
 
 2026-12-16 HKT 07:00
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881704_1_20261216070729.jpg?w=800&ssl=1&quality=75" alt="習近平再次祝賀盧拉當選連任巴西總統，指鞏固好發展好中巴關係，是兩國人民所盼、各自發展所需、全球南方所願。（新華社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881704_1_20261216070729.jpg&q=75" alt="習近平再次祝賀盧拉當選連任巴西總統，指鞏固好發展好中巴關係，是兩國人民所盼、各自發展所需、全球南方所願。（新華社）"></div>
 
 習近平再次祝賀盧拉當選連任巴西總統，指鞏固好發展好中巴關係，是兩國人民所盼、各自發展所需、全球南方所願。（新華社）
 
@@ -668,7 +754,7 @@ added by RTHK
 
 2026-12-16 HKT 06:44
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881703_1_20261216065552.jpg?w=800&ssl=1&quality=75" alt="特朗普說今次峰會觸及一般國際峰會少有討論的範疇，包括打擊販毒及貿易逆差等。（路透社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881703_1_20261216065552.jpg&q=75" alt="特朗普說今次峰會觸及一般國際峰會少有討論的範疇，包括打擊販毒及貿易逆差等。（路透社）"></div>
 
 特朗普說今次峰會觸及一般國際峰會少有討論的範疇，包括打擊販毒及貿易逆差等。（路透社）
 
@@ -684,7 +770,7 @@ added by RTHK
 
 2026-12-16 HKT 06:28
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881702_1_20261216065643.jpg?w=800&ssl=1&quality=65" alt="日圓兌美元一度跌穿162日圓，較早時報161.775日圓。（港台圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881702_1_20261216065643.jpg&q=65" alt="日圓兌美元一度跌穿162日圓，較早時報161.775日圓。（港台圖片）"></div>
 
 日圓兌美元一度跌穿162日圓，較早時報161.775日圓。（港台圖片）
 
@@ -700,7 +786,7 @@ added by RTHK
 
 2026-12-16 HKT 06:23
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881701_1_20261216062038.jpg?w=800&ssl=1&quality=75" alt="現貨金較早時變動不大，期金高收逾1%。（法新社資料圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881701_1_20261216062038.jpg&q=75" alt="現貨金較早時變動不大，期金高收逾1%。（法新社資料圖片）"></div>
 
 現貨金較早時變動不大，期金高收逾1%。（法新社資料圖片）
 
@@ -718,92 +804,8 @@ added by RTHK
 
 2026-12-16 HKT 06:13
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881700_1_20261216061249.jpg?w=800&ssl=1&quality=75" alt="道指挫786點收市，Nvidia股價繼續受壓。（法新社資料圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881700_1_20261216061249.jpg&q=75" alt="道指挫786點收市，Nvidia股價繼續受壓。（法新社資料圖片）"></div>
 
 道指挫786點收市，Nvidia股價繼續受壓。（法新社資料圖片）
 
 美股先升後回，尾市跌幅再度擴大，3大指數跌近0.9%至逾1.6%，道指表現較差。雖然甲骨文業績好過預期，但Nvidia繼續受壓，加上油價下跌拖累能源股，都影響大市表現。 道瓊斯指數早段曾升逾210點，不過之後轉跌，尾市跌幅進一步擴大，報47713點，跌786點，跌幅1.62%，連跌5個交易日。 納斯達克指數收報23106點，跌202點，跌幅0.87%。 標準普爾500指數收報6893點，跌91點，跌幅1.3%。標普11個主要板塊全線下挫，能源股板塊跌2.4%，表現最差。 科技股個別發展，甲骨文公布業績後急升近10%，是標指表現最好的成份股，並創11月23日以來最大單日升幅。 Nvidia股價低收近3.6%，由10月初的收市紀錄高位累跌逾50%。 編輯：李意琴
-
-
----
-### 特朗普總結二十國集團邁阿密峰會　稱具歷史意義及成功
-
-*2026-12-16 06:11*
-
-added by RTHK
-
-特朗普總結二十國集團邁阿密峰會 稱具歷史意義及成功
-
-2026-12-16 HKT 06:11
-
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881699_1_20261216062158.jpg?w=800&ssl=1&quality=75" alt="特朗普舉行總結記者會。（路透社）"></div><p align="center"><em>特朗普舉行總結記者會。（路透社）</em></p>
-
-二十國集團領導人邁阿密峰會閉幕，東道主、美國總統特朗普舉行總結記者會。 特朗普說各國領袖完成一場具歷史意義及成功的二十國集團峰會，除了20個主要大國外，亦有16個獲邀國家出席，形容這場峰會最終會具有非常深遠的影響。 特朗普又說很明顯美國重新獲得尊重，兩年前美國被人取笑，現在備受尊重。 編輯：羅宇光
-
-
----
-### 油價跌近2%　布蘭特期油跌穿84美元
-
-*2026-12-16 05:55*
-
-added by RTHK
-
-2026-12-16 HKT 05:55
-
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881698_1_20261216055108.jpg?w=800&ssl=1&quality=75" alt="油價跌至逾4個月收市低位。（法新社資料圖片）"></div>
-
-油價跌至逾4個月收市低位。（法新社資料圖片）
-
-油價下跌近2%，跌至逾4個月收市低位。因為市場擔心全球經濟增長放緩及能源需求減弱，暫時抵銷中東局勢帶來的影響。 倫敦布蘭特期油2月合約收報每桶83.17美元，跌1.61美元，跌幅1.9%。 紐約期油1月合約收報每桶76.08美元，跌1.44美元，跌幅1.86%。 編輯：李意琴
-
-
----
-### 習近平稱二十國集團應多措並舉合力實現全球能源共享富足美好願景
-
-*2026-12-16 05:45*
-
-added by RTHK
-
-習近平稱二十國集團應多措並舉合力實現全球能源共享富足美好願景
-
-2026-12-16 HKT 05:45
-
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881697_1_20261216054945.jpg?w=800&ssl=1&quality=75" alt="習近平說中方願與各方持續加強全球能源合作，共創清潔美麗的世界。（法新社）"></div>
-
-習近平說中方願與各方持續加強全球能源合作，共創清潔美麗的世界。（法新社）
-
-國家主席習近平出席二十國集團領導人邁阿密峰會第二階段會議，就能源富足議題發表講話，題為「加強全球能源合作 共創清潔美麗世界」。 習近平表示，當前國際能源格局深度調整，機遇和挑戰交織疊加，二十國集團應該堅持多措並舉，合力實現全球能源共享富足的美好願景。中方願意提出4點主張，包括大力提高能源可及性、切實維護能源安全、穩步推進能源轉型，以及積極開展礦產合作。 習近平強調，中國已經建成全球最大可再生能源體系和最完整清潔能源產業鏈，為各國獲得清潔、可靠、可負擔的能源提供有力支撐，中方願與各方持續加強全球能源合作，共創清潔美麗的世界。 編輯：羅宇光
-
-
----
-### 英法德股市低收近0.9%至1%以上
-
-*2026-12-16 05:44*
-
-added by RTHK
-
-2026-12-16 HKT 05:44
-
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881696_1_20261216054204.jpg?w=800&ssl=1&quality=75" alt="德國DAX指數收報25141點，跌216點，跌幅0.85%。（法新社資料圖片）"></div>
-
-德國DAX指數收報25141點，跌216點，跌幅0.85%。（法新社資料圖片）
-
-歐洲主要股市下跌。 英國富時100指數連跌4個交易日，收報10604點，跌152點，跌幅1.42%。 德國DAX指數收報25141點，跌216點，跌幅0.85%。 法國CAC指數收報8124點，跌92點，跌幅1.12%。 編輯：李意琴
-
-
----
-### 二十國集團領導人邁阿密峰會閉幕　英國接棒成為新一任輪值主席國
-
-*2026-12-16 05:28*
-
-added by RTHK
-
-二十國集團領導人邁阿密峰會閉幕 英國接棒成為新一任輪值主席國
-
-2026-12-16 HKT 05:28
-
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881695_1_20261216054027.jpg?w=800&ssl=1&quality=75" alt="第二日會議聚焦人工智能及能源供應等議題。（路透社）"></div>
-
-第二日會議聚焦人工智能及能源供應等議題。（路透社）
-
-在美國邁阿密舉行的二十國集團領導人第二十一次峰會閉幕，第二日會議聚焦人工智能及能源供應等議題。 國家主席習近平發言時表示，智能技術發展為世界提供機遇，也帶來挑戰，中美兩國已建立人工智能對話機制，中國亦願意與其他國家對話合作。 東道主、美國總統特朗普就說，美中兩國在人工智能領域遙遙領先，美國將與中國等多國探討有無必要設置安全護欄，反對任何試圖建立全球體制來限制或過度監管人工智能。 峰會閉幕後，英國正式接棒成為二十國集團新一任輪值主席國。 編輯：羅宇光

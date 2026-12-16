@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title><![CDATA[Cofacts 真的假的]]></title>
-  <updated>2026-12-16T07:02:16.354000+00:00</updated>
+  <updated>2026-12-16T07:42:50.824000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,19 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/cofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/2bh9c3bxv7j38</id>
+    <title><![CDATA[https://www.facebook.com/share/v/1NEacrPfXg/]]></title>
+    <updated>2026-12-16T07:42:50.824000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>https://www.facebook.com/share/v/1NEacrPfXg/
+</p>]]></content>
+    <link href="https://cofacts.tw/article/2bh9c3bxv7j38"/>
+    <summary><![CDATA[https://www.facebook.com/share/v/1NEacrPfXg/]]></summary>
+    <published>2026-12-16T07:42:50.824000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/hk8x0q1qnkj</id>
     <title><![CDATA[你好，我們發現你的 Apple ID 有一筆沒成功的付款紀錄，看起來像是未經授權的購買。]]></title>
@@ -1840,18 +1853,5 @@
     <link href="https://cofacts.tw/article/3yv0v7hyzhpx"/>
     <summary><![CDATA[https://youtu.be/fVAmJZJnhi8?si=RHnEZ4K_fW93UiPC]]></summary>
     <published>2026-12-15T03:04:16.137000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/3hmh6p5pw0ocw</id>
-    <title><![CDATA[https://www.threads.com/share/BAY-pZz7tn]]></title>
-    <updated>2026-12-15T02:36:30.657000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>https://www.threads.com/share/BAY-pZz7tn
-</p>]]></content>
-    <link href="https://cofacts.tw/article/3hmh6p5pw0ocw"/>
-    <summary><![CDATA[https://www.threads.com/share/BAY-pZz7tn]]></summary>
-    <published>2026-12-15T02:36:30.657000+00:00</published>
   </entry>
 </feed>

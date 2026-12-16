@@ -1,3 +1,139 @@
+### 前律师涉挪用及骗取客户近17万元 今天面对12项控状
+
+*2026-12-16 14:30｜8world*
+
+摘要：一名前律师涉嫌挪用和骗取客户近17万元的款项，以及在被吊销律师资格后继续提供法律服务，今天（16日）被控上法庭，面对12项控状。
+
+被告涉嫌在2019年11月至2023年5月期间，挪用七名客户委托他保管的超过15万3800元款项，以及欺骗另外两名客户向他支付共1万5000元。
+
+警方提醒公众，只应向注册律师事务所和持有有效执业证书的律师寻求法律服务。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2023%2F12%2F08%2Fscreenshot_2023-12-08_at_7.33.28_am.png%3Fitok%3D4daYj7MV&q=75" alt="警察广东民大厦。（图：谷歌地图）"></div><p align="center"><em>警察广东民大厦。（图：谷歌地图）</em></p>
+
+一名前律师涉嫌挪用和骗取客户总额近17万元的款项，以及在被吊销律师资格后继续提供法律服务。他今天（16日）被控上法庭，面对12项控状。 警方今天(16日）发文告表示，被告库马尔（Udeh Kumar S/O Sethuraju，又名S K Kumar）是一名前律师。他因作出虚假陈述误导法庭，以及涉及其他专业失当行为，在2017年3月22日被吊销律师执业资格。 调查显示，被告涉嫌在2019年11月23日到2023年5月23日期间，挪用S K Kumar Law Practice LLP律师事务所七名客户委托他保管的款项，金额超过15万3800元。 调查也显示，被告涉嫌在2023年4月3日到5月18日期间，欺骗律师事务所的两名客户，诱使他们向他支付总额达1万5000元的款项。 针对上述行为，库马尔面对七项刑事失信罪名以及两项欺骗罪名。 此外，他也涉嫌在没有有效执业证书的情况下，为律师事务所的客户草拟法律文件和提供法律意见。库马尔因此也面对三项未经授权辩护律师或事务律师身份执业的罪名。 如果罪名成立，每项刑事失信罪名最高可被判七年监禁、罚款，或两者兼施；每项欺骗罪名最高可被判十年监禁，并须面对罚款；每项未经授权以律师身份执业的罪名则最高可被判六个月监禁、2万5000元罚款，或两者兼施。 警方提醒公众，只应向注册律师事务所和持有有效执业证书的律师寻求法律服务。若有疑问，公众可到 法律服务管制局 （Legal Services Regulatory Authority）网站查询，以确认律师或律师事务所是否已正式注册或获得执业授权。
+
+標籤：新加坡警察部队、前律师、律师、吊销执照、欺骗、律师事务所
+
+
+---
+### 美国警方从被盗卡车寻获逾2亿美元英伟达晶片 两人被捕
+
+*2026-12-16 13:31｜8world*
+
+摘要：美国加州警方破获大型货物盗窃案，寻获两辆被盗卡车内总值逾2亿美元的Nvidia晶片。
+
+警方逮捕2名男子，并追回两批失窃货物、阻止第三批货物被盗，仍在追查其他涉案者。
+
+警方相信案件涉及组织严密犯罪集团；因晶片价值和敏感性，联邦调查人员可能介入。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fus.jpg%3Fitok%3D1VKhw9z7&q=75" alt="美国警方从失窃卡车寻获逾2亿6000万新元英伟达晶片 。（图：ABC7)"></div>
+
+美国警方从失窃卡车寻获逾2亿6000万新元英伟达晶片 。（图：ABC7)
+
+美国加利福尼亚州警方破获一起大型货物盗窃案，从两辆被盗的拖挂卡车中，寻获总值逾2亿美元（约2亿6000万新元）的英伟达（Nvidia）晶片。警方逮捕了两名男子，并成功阻止第三批货物被盗。
+
+美国媒体《ABC7》报道，加州丰塔纳（Fontana）警方星期二（15日）在社交媒体发文透露，南加州内陆帝国（Inland Empire）地区多个执法机构联手侦破此案。
+
+报道称，安大略市（Ontario）警方是在本月9日，接获一辆卡车被盗的报案后展开调查，随后发现另有一辆卡车也被盗。
+
+警方较后在洛杉矶县北部，寻获两辆被盗卡车，并逮捕两名男子。
+
+落网的两名男子分别是阿姆林德星（Amrinder Singh）和帕塔普·拉纳·巴努（Partap Rana Bhanu），目前均被收押在拘留中心。
+
+警方从这两辆卡车中，寻获英伟达晶片，估计总值超过2亿美元（约2亿6000万新元）。
+
+丰塔纳警长魏斯克（Nathan Weiske）指出，涉案人员采用监视、反监视和车辆跟踪等手段，警方相信案件涉及组织严密的犯罪集团。
+
+警方循线追回两批失窃货物，并阻止第三批货物被盗，目前仍在追查其他涉案者。
+
+当地因货物盗窃案频发而成立专案组，此次是专案组历来破获金额最大的货物盗窃案。
+
+由于电脑晶片在美国境外售价更高，日益成为窃贼的目标，也引发外界对运输安全及先进硬件流入黑市威胁国安的担忧。
+
+丰塔纳警方表示，鉴于这批晶片的价值和敏感性，联邦调查人员可能介入调查。
+
+执法部门消息人士透露，洛杉矶近期针对数据中心高价值科技设备的盗窃案也有所增加。
+
+標籤：美国、NVIDIA、chip、盗窃、被捕
+
+
+---
+### 河川生态园14岁小熊猫Karma健康恶化 以人道方式进行安乐死
+
+*2026-12-16 15:13｜8world*
+
+摘要：万态野生动物世界旗下河川生态园一只14岁小熊猫Karma，上星期因健康状况显著恶化，在兽医及动物护理团队评估后接受人道安乐死。
+
+园方表示，Karma晚年患上视网膜退化症并失去视力，近期食欲和行动能力也明显下降。它生前十分黏人、充满好奇心，尤其喜欢吃葡萄。
+
+园方指出，Karma过去12年来一直由同一护理团队照顾。随着它离世，河川生态园目前有两只小熊猫，分别是今年从台北市立动物园引进的可玥（Ke Yue）和Yaffa。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fscreenshot_2026-12-16_151420.png%3Fitok%3D0FQBghW0&q=75" alt="小熊猫Karma上星期因健康状况显著恶化，在兽医及动物护理团队评估后，以人道方式为它实施安乐死。（图：Instagram/mandaiwildlifereserve）"></div>
+
+小熊猫Karma上星期因健康状况显著恶化，在兽医及动物护理团队评估后，以人道方式为它实施安乐死。（图：Instagram/mandaiwildlifereserve）
+
+万态野生动物世界旗下河川生态园一只14岁的小熊猫Karma，上星期因健康状况显著恶化，在兽医及动物护理团队评估后，以人道方式为它实施安乐死。
+
+万态野生动物世界昨天（15日）在Instagram发文宣布Karma离世的消息，并分享团队与它相处多年的点滴。
+
+园方透露，Karma晚年被诊断患有视网膜退化症，最终失去视力。为了让它保持舒适，护理团队一直尽量它所维持熟悉的生活环境和日常作息。然而，Karma近期健康状况明显恶化，食欲和行动能力都受到影响。
+
+经过兽医及动物护理团队仔细评估后，园方认为Karma已无法继续享有良好的生活品质，因此作出艰难决定，以人道方式为它实施安乐死。
+
+园方也分享Karma生前的性格与习惯，指它年幼时十分黏人，长大后依然充满好奇心。它尤其喜欢吃葡萄，甚至学会先从食物中挑出葡萄来吃。
+
+园方说，Karma在接受日常护理时，总是跟在饲养员身边，好奇地观察他们的工作。尽管晚年失去视力，Karma仍继续探索周围的环境，尽可能维持正常生活。园方形容，它展现出的韧性让护理团队深受启发，并表示Karma是一只特别的小熊猫，在团队心中留下深刻印象。
+
+园方指出，Karma离世对照顾它的团队而言尤其难过。团队过去12年来一直负责照料它，会怀念它温顺、信任人的性格，以及彼此相处的点滴。
+
+虽然Karma离开了河川生态园的大家庭，但《8视界新闻网》早前报道，河川生态园今年迎来两只小熊猫，分别是可玥（Ke Yue）和Yaffa，它们都是来自台北市立动物园。
+
+標籤：新加坡、Singapore、熊猫、karma、河川生态园
+
+
+---
+### 伍尔沃斯网络攻击后仍未完全恢复 澳洲再有多家机构遇袭
+
+*2026-12-16 15:11｜8world*
+
+摘要：澳大利亚多家公司和机构近期接连遭网络攻击，伍尔沃斯遇袭近两周后仍未完全恢复。
+
+NIB、Origin、新南威尔士州TAFE NSW及两家零售商均披露资料外泄，涉及客户、学生和教职人员个人资料。
+
+西太平洋银行已通知客户加强安全检查，作为预防措施。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fscreenshot_2026-12-07_150806.png%3Fitok%3DEkKLFJg8&q=75" alt="澳洲连锁超市巨头伍尔沃斯集团。（图：ABC News ）"></div>
+
+澳洲连锁超市巨头伍尔沃斯集团。（图：ABC News ）
+
+澳大利亚大型连锁超市伍尔沃斯（Woolworths）遭网络攻击近两个星期后仍未完全恢复，多家澳洲公司和机构又陆续面对新一轮的袭击。
+
+保险公司NIB表示，为World Nomads旅游保险提供的一项网络服务被入侵，客户姓名、出生日期和电邮地址等个人资料被窃取。电力供应商Origin则披露，公司三天内第二次遭到网络攻击，有个人资料外泄。
+
+新南威尔士州政府也通报，职业教育机构TAFE NSW的系统遭到入侵，学生和教职人员的资料被黑客盗取。另外，有两家零售商资料外泄。
+
+由于被黑客攻击的公司不断增加，澳洲西太平洋银行（Westpac）本周通知客户，银行正加强安全检查，作为预防措施。
+
+標籤：Woolworths、伍尔沃斯、澳大利亚、Australia
+
+
+---
 ### 防弹少年团粉丝村登场 从互动游戏到美食美妆体验
 
 *2026-12-16 13:07｜黄韵霓*
@@ -12,7 +148,7 @@
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/ezgif.com-gif-maker_3.gif?w=1200&ssl=1&quality=75" alt="防弹少年团官方粉丝村。（图：吕思娴、黄韵霓）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fezgif.com-gif-maker_3.gif%3Fitok%3DwNyLFyAr&q=75" alt="防弹少年团官方粉丝村。（图：吕思娴、黄韵霓）"></div>
 
 防弹少年团官方粉丝村。（图：吕思娴、黄韵霓）
 
@@ -30,15 +166,15 @@
 
 他说，防弹少年团的粉丝遍布全球，主办方希望通过活动，让来自不同国家、使用不同语言的粉丝聚在一起交流，留下难忘回忆。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/whatsapp_image_2026-12-16_at_12.53.46_pm_8.jpeg?w=1200&ssl=1&quality=75" alt="（图：黄韵霓）"></div><p align="center"><em>（图：黄韵霓）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fwhatsapp_image_2026-12-16_at_12.53.46_pm_8.jpeg%3Fitok%3D0cUElZ4X&q=75" alt="（图：黄韵霓）"></div><p align="center"><em>（图：黄韵霓）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/whatsapp_image_2026-12-16_at_1.10.09_pm_0.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fwhatsapp_image_2026-12-16_at_1.10.09_pm_0.jpeg%3Fitok%3DhQDPrWiT&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/whatsapp_image_2026-12-16_at_12.53.46_pm_10.jpeg?w=1200&ssl=1&quality=75" alt="互动游戏环节。（图：黄韵霓）"></div><p align="center"><em>互动游戏环节。（图：黄韵霓）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fwhatsapp_image_2026-12-16_at_12.53.46_pm_10.jpeg%3Fitok%3DoP5uQB7K&q=75" alt="互动游戏环节。（图：黄韵霓）"></div><p align="center"><em>互动游戏环节。（图：黄韵霓）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/hero_image_-_2026-12-16t130448.440.jpg?w=1200&ssl=1&quality=75" alt="互动游戏环节。（图：吕思娴）"></div><p align="center"><em>互动游戏环节。（图：吕思娴）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fhero_image_-_2026-12-16t130448.440.jpg%3Fitok%3D12nQ8pOr&q=75" alt="互动游戏环节。（图：吕思娴）"></div><p align="center"><em>互动游戏环节。（图：吕思娴）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/whatsapp_image_2026-12-16_at_12.53.46_pm_11.jpeg?w=1200&ssl=1&quality=75" alt="互动游戏环节之默契大考验。（图：黄韵霓）"></div><p align="center"><em>互动游戏环节之默契大考验。（图：黄韵霓）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fwhatsapp_image_2026-12-16_at_12.53.46_pm_11.jpeg%3Fitok%3DRRrfhBbt&q=75" alt="互动游戏环节之默契大考验。（图：黄韵霓）"></div><p align="center"><em>互动游戏环节之默契大考验。（图：黄韵霓）</em></p>
 
 粉丝村开放首日就吸引不少本地及海外粉丝到场。不少粉丝对整体体验表示满意，但也有人认为额外付费项目太多，花费不菲。 来自菲律宾的Jovelyn和母亲一同前来体验粉丝村。她表示，现场环境舒适，也方便粉丝集中选购官方周边商品。
 
@@ -47,26 +183,6 @@
 不过，来自香港的粉丝杨舒婷指出，虽然已经支付入场费，但大部分体验项目仍须另外付费。她认为，如果收费能降低，整体体验会更好。
 
 粉丝村的普通入场费为10元，通过官网购票可获得10元消费券。组队互动游戏的现场收费为每人35元。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/whatsapp_image_2026-12-16_at_12.53.46_pm_3.jpeg?w=1200&ssl=1&quality=75" alt="粉丝村还未开放，门外就已聚集大批粉丝排队等候进场。（图：吕思娴）"></div>
-
-粉丝村还未开放，门外就已聚集大批粉丝排队等候进场。（图：吕思娴）
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/whatsapp_image_2026-12-16_at_12.53.46_pm_4.jpeg?w=1200&ssl=1&quality=75" alt="休闲娱乐区。（图：黄韵霓）"></div><p align="center"><em>休闲娱乐区。（图：黄韵霓）</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww16.mediacorp.sg%2F8world%2Fstatic%2Ffifa-images%2F240510-know-it-more-banner.png&q=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/screenshot_2026-12-16_140848.png?w=1200&ssl=1&quality=75" alt="曾兄弟旅游集团发生资料外泄事件 约8万名顾客受影响"></div><p align="center"><em>曾兄弟旅游集团发生资料外泄事件 约8万名顾客受影响</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
 
 標籤：BTS、防弹少年团、粉丝村、Fan village
 
@@ -86,7 +202,7 @@
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/screenshot_2026-12-16_140848.png?w=1200&ssl=1&quality=75" alt="曾兄弟。（图：谷歌街景）"></div><p align="center"><em>曾兄弟。（图：谷歌街景）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fscreenshot_2026-12-16_140848.png%3Fitok%3Da0y3DXc6&q=75" alt="曾兄弟。（图：谷歌街景）"></div><p align="center"><em>曾兄弟。（图：谷歌街景）</em></p>
 
 曾兄弟旅游集团的第三方服务供应商发生网络安全事故，约8万名顾客的个人资料遭窃取，可能外泄的资料包括护照资料、电邮地址和联络号码。
 
@@ -107,20 +223,6 @@
 个人数据保护委员会答复《8视界新闻网》询问时表示，委员会已知晓这起网安事故，并且正在调查中。
 
 网络安全局也表示已知晓事件，并已联系曾兄弟就应对措施提出建议。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww16.mediacorp.sg%2F8world%2Fstatic%2Ffifa-images%2F240510-know-it-more-banner.png&q=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/ezgif.com-gif-maker_3.gif?w=1200&ssl=1&quality=75" alt="防弹少年团粉丝村登场 从互动游戏到美食美妆体验"></div><p align="center"><em>防弹少年团粉丝村登场 从互动游戏到美食美妆体验</em></p>
 
 標籤：曾兄弟旅行社、Chan Brothers Travel、网安事件、资料外泄、data breach
 
@@ -146,16 +248,6 @@
 
 这名司机坦言目前辛苦了一天，可能也赚不了多少钱，如今无人驾驶汽车开始试行，可能会进一步加重他们的经济负担。首尔市政府计划在明年第一季，将无人驾驶德士增加到三辆，并争取在2028年，将服务扩展到江南等主要地区，到时将撤走车内安全员，并开始向乘客收费。市政府的目标是到了2030年时，能透过这项试点计划，累计收集1亿公里的自动驾驶学习数据，以帮助韩国企业，缩小同美国和中国等竞争对手的差距。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww16.mediacorp.sg%2F8world%2Fstatic%2Ffifa-images%2F240510-know-it-more-banner.png&q=75"></div>
-
 標籤：韩国、South Korea、无人驾驶、driverless car
 
 
@@ -180,16 +272,6 @@
 
 这名男子说受困的女婿是家中支柱，如果女婿无法平安归来，两个家庭都会支离破碎。初步调查显示，爆炸可能是在开采煤炭时，因甲烷气体积聚而引发，导致矿井的通风系统受损。有矿工指在事发前曾反映上述问题，但管理层无视警告。另一名矿工也声称主管要求他保持沉默，继续钻孔放置炸药。印度煤矿工人协会发声明指，这起意外是一场严重忽视安全，以及缺乏适当监督机制造成的结果。西孟加拉邦首席部长表示，公司管理层在事故后逃离现场，还切断矿井电源。当局目前已经逮捕一名公司董事，以及另一名员工。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww16.mediacorp.sg%2F8world%2Fstatic%2Ffifa-images%2F240510-know-it-more-banner.png&q=75"></div>
-
 標籤：印度、India、煤矿场、爆炸、blast、coal mine
 
 
@@ -208,7 +290,7 @@
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/01/istock-458309911.jpg?w=1200&ssl=1&quality=75" alt="新加坡航空客机。（图：iStock）"></div><p align="center"><em>新加坡航空客机。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F01%2Fistock-458309911.jpg%3Fitok%3DdIihhnBn&q=75" alt="新加坡航空客机。（图：iStock）"></div><p align="center"><em>新加坡航空客机。（图：iStock）</em></p>
 
 新航集团11月份的载客量同比增加2%，达到约360万人次。不过，集团的载客率（passenger load factor）同比下滑了两个百分点，至85.3%。
 
@@ -230,16 +312,6 @@
 
 截至今年11月底，新航集团的客运网络已覆盖35个国家和地区的139个目的地，货运网络则涵盖36个国家和地区的142个目的地。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww16.mediacorp.sg%2F8world%2Fstatic%2Ffifa-images%2F240510-know-it-more-banner.png&q=75"></div>
-
 標籤：新航、Singapore Airlines、营运数据
 
 
@@ -258,7 +330,7 @@
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/03/img_2091.jpg?w=1200&ssl=1&quality=75" alt="新加坡反疫苗组织创始人许晓沛。（图：CNA/Ili Mansor）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F03%2Fimg_2091.jpg%3Fitok%3DI38sg8uX&q=75" alt="新加坡反疫苗组织创始人许晓沛。（图：CNA/Ili Mansor）"></div>
 
 新加坡反疫苗组织创始人许晓沛。（图：CNA/Ili Mansor）
 
@@ -282,16 +354,6 @@
 
 法官因此驳回诉讼，并谕令原告支付1万6000元堂费和956.20元的相关开支，另加适用的消费税。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww16.mediacorp.sg%2F8world%2Fstatic%2Ffifa-images%2F240510-know-it-more-banner.png&q=75"></div>
-
 標籤：许晓沛、Iris Koh、Telegram、诽谤、defamation
 
 
@@ -310,7 +372,7 @@
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/11/11/istock-1370248524.jpg?w=1200&ssl=1&quality=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F11%2F11%2Fistock-1370248524.jpg%3Fitok%3D-0u8l0uS&q=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 本地一项最新研究发现，通过结合基因信息、临床风险因素和乳房影像检查结果，评估个人罹患乳癌的风险，并制定个性化筛查方案，有望让近九成40岁到49岁的女性减少乳房X光（mammogram）检查次数，或延后接受筛查。
 
@@ -336,16 +398,6 @@
 
 研究结果目前已发表在医学期刊《BMC Medicine》。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww16.mediacorp.sg%2F8world%2Fstatic%2Ffifa-images%2F240510-know-it-more-banner.png&q=75"></div>
-
 標籤：乳房X光检查、mammogram、乳癌、breast cancer、新加坡科技研究局、A*star
 
 
@@ -364,7 +416,7 @@
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/music_retailer_swee_lee.png?w=1200&ssl=1&quality=75" alt="Swee Lee在克拉码头的零售店。（图：Instagram/sweeleemusic）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fmusic_retailer_swee_lee.png%3Fitok%3DsiGvya9A&q=75" alt="Swee Lee在克拉码头的零售店。（图：Instagram/sweeleemusic）"></div>
 
 Swee Lee在克拉码头的零售店。（图：Instagram/sweeleemusic）
 
@@ -390,195 +442,7 @@ Swee Lee表示，公司已审查服务供应商提交的报告，并就事件通
 
 个人资料保护委员会在回应CNA询问时表示，已获悉这起事件，并正联系相关方面，以获取更多资料。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww16.mediacorp.sg%2F8world%2Fstatic%2Ffifa-images%2F240510-know-it-more-banner.png&q=75"></div>
-
 標籤：Swee Lee、资料外泄、data breach、个人资料
-
-
----
-### 习近平与特朗普交换意见 为多项议题达成共识
-
-*2026-12-16 12:58｜8world*
-
-摘要：特朗普表示，美国愿向中国出口更多晶片，双方同意在晶片领域合作、互利共赢。
-
-习近平在迈阿密出席特朗普晚宴，两国元首就中美关系及共同关心问题交换意见，并达成重要共识。
-
-特朗普称美国对台政策不变，不支持台湾地区领导人的想法和举动；双方也谈及日本和朝鲜半岛问题。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-据报道，美国总统特朗普表示，美国愿意向中国出口更多晶片，双方同意在晶片领域开展合作，实现互利共赢。
-
-《新华社》报道，习近平在迈阿密应邀出席特朗普举行的晚宴，两国元首就中美关系及共同关心的问题深入交换意见，达成重要共识。
-
-在台湾问题方面，特朗普表示美方对台政策不变，不支持台湾地区领导人的想法和举动。
-
-两国元首还就日本、朝鲜半岛问题交换了意见。
-
-报道说，习近平感谢特朗普的热情友好接待。他指出，今年是中美关系历史性、标志性的一年。他同特朗普四次会晤，共同引领双方积极探索中美两个大国正确相处之道，确立了基于尊重、公平、对等的建设性战略稳定关系新定位。
-
-习近平说，双方要坚持建设性战略稳定关系定位不动摇，尊重彼此核心利益和重大关切，继续把稳中美关系这艘大船的航向。
-
-特朗普则形容习近平是伟大的领导人，并表示，两人相互理解、相互尊重。他愿意同习近平保持密切交往，就美中关系重大问题坦诚深入沟通，促进两国战略稳定关系不断发展。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww16.mediacorp.sg%2F8world%2Fstatic%2Ffifa-images%2F240510-know-it-more-banner.png&q=75"></div>
-
-標籤：特朗普、习近平、Donald Trump、xijinping、America、China
-
-
----
-### 近五年逾5.8万人放弃马国公民权 超九成入籍新加坡
-
-*2026-12-16 11:58｜8world*
-
-近五年来，马来西亚有超过5万8000人放弃公民权，其中超过九成选择入籍新加坡。马国媒体《东方日报》报道，马国内政部长赛夫丁纳苏申在马国国会上议院的书面答复中，作出上述回答。他表示，从2022年1月1日至今年11月15日，共有5万8247人获准放弃马国公民权，分别选择入籍40个国家。报道说，其中选择入籍新加坡的人数最多，共有5万4603人，占总人数的93.7%。其次是澳大利亚和文莱，分别有1122人和857人。
-
-摘要：马来西亚近五年有5万8247人获准放弃公民权。
-
-其中5万4603人选择入籍新加坡，占93.7%，为最多。
-
-澳大利亚和文莱居次，分别有1122人和857人。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/malaysia.jpg?w=1200&ssl=1&quality=75" alt="马国内政部长赛夫丁纳苏申表示，在过去五年有超过5万8000人放弃马国公民权 。（图: 东方日报）"></div>
-
-马国内政部长赛夫丁纳苏申表示，在过去五年有超过5万8000人放弃马国公民权 。（图: 东方日报）
-
-近五年来，马来西亚有超过5万8000人放弃公民权，其中超过九成选择入籍新加坡。
-
-马国媒体《东方日报》报道，马国内政部长赛夫丁纳苏申在马国国会上议院的书面答复中，作出上述回答。
-
-他表示，从2022年1月1日至今年11月15日，共有5万8247人获准放弃马国公民权，分别选择入籍40个国家。
-
-报道说，其中选择入籍新加坡的人数最多，共有5万4603人，占总人数的93.7%。
-
-其次是澳大利亚和文莱，分别有1122人和857人。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww16.mediacorp.sg%2F8world%2Fstatic%2Ffifa-images%2F240510-know-it-more-banner.png&q=75"></div>
-
-標籤：马来西亚、Malaysia、放弃国籍、新加坡、最多
-
-
----
-### 美国收紧先进晶片出口 东南亚数据中心融资放缓
-
-*2026-12-16 12:48｜8world*
-
-摘要：美国收紧对东南亚先进晶片出口，令银行担忧区域数据中心融资交易放缓。
-
-彭博社指星展、大华和华侨银行是东南亚数据中心首选融资银行；CreditSights预计新加坡银行明年贷款增长放缓至单位数。
-
-三大银行称相关风险有限，强调融资对象多为传统云、欧美客户或美国大型云服务商。
-
-分析师认为系统性风险有限，但银行可能面对交易减少、手续费收入下滑及数据中心闲置损失。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/istock-chips.jpg?w=1200&ssl=1&quality=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
-
-据报道，美国收紧对东南亚地区的先进晶片出口，使得从本区域数据中心兴建热潮中获益的银行业者，开始担忧融资交易将放缓。
-
-根据《彭博社》的分析报道，本地三大银行星展、大华和华侨银行集团是东南亚数据中心的首选融资银行。自2023年以来，由这三家银行零头的数据中心相关银团贷款（syndicated loans）最多。它们也协助为字节跳动、阿里巴巴和腾讯等中资企业服务的公司，取得了大笔融资。
-
-但是，随着美国政府收紧出口限制，从人工智能热潮中收益的开发商和银行将受影响。全球独立信贷研究机构 CreditSights的分析就指出，新加坡银行的贷款增长率，将在明年放缓到单位数。
-
-不过，星展发言人表示，集团主要为传统云计算容量提供融资支持，预计即将开展的融资交易不会受到显著影响。
-
-大华银行则说，数据中心贷款在集团整体贷款组合的占比不到百分之2，而且客户主要来自西方国家。
-
-华侨银行发言人表示，集团绝大部分的数据中心风险敞口都来自美国的超大规模云服务供应商。
-
-法国外贸银行（Natixis）亚太及中东地区首席经济师加西亚-埃雷罗（Alicia Garcia-Herrero）认为，贷款机构面对的最大风险，在于数据中心闲置将导致他们必须承担损失。
-
-她指出，系统性风险可能有限，但银行将面临融资交易减少及手续费收入下滑的冲击，而数据中心业务对业绩的巨大贡献，短期内恐怕难以完全由其他业务填补。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww16.mediacorp.sg%2F8world%2Fstatic%2Ffifa-images%2F240510-know-it-more-banner.png&q=75"></div>
-
-標籤：华侨银行、星展银行、大华银行、晶片出口
-
-
----
-### 曼谷数千黑衣民众 送别诗丽吉王太后
-
-*2026-12-16 12:40｜8world*
-
-摘要：泰国16日为已故王太后诗丽吉举行皇家火化仪式，数千名黑衣民众在曼谷送别。
-
-泰王哇集拉隆功在大皇宫主持佛教仪式；送葬队伍上午9点半左右开始，军人、学生和僧侣参与。
-
-来自15国贵宾出席，包括我国副总理颜金勇；诗丽吉骨灰将安放在大皇宫和两座皇家寺庙。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-泰国今天（16日）为已故王太后诗丽吉举行皇家火化仪式，数千名身穿黑衣的民众聚集在首都曼谷，送别王太后。
-
-《法新社》报道，泰王哇集拉隆功在大皇宫主持佛教仪式，悼念母亲。诗丽吉是已故泰王蒲眉蓬的妻子，去年10月逝世，享年93岁。
-
-不少民众昨天（15日）下午就到场等候，许多人手持王太后的肖像，沿送葬队伍经过的街道等候。
-
-送葬仪式在当地时间今天（16日）上午9点半左右开始，有数千人参与，包括军人、学生和佛教僧侣。
-
-数百名工人耗时数月，在大皇宫附近的皇家田广场搭建了一座金碧辉煌、高超过40米的皇家火葬亭。
-
-诗丽吉的遗体抵达后，每分钟将鸣放一响礼炮，直到遗体被送入火化炉；火化仪式定今天稍晚进行。
-
-来自15个国家的贵宾出席了仪式，包括我国副总理颜金勇、不丹国王和王后等。
-
-诗丽吉的骨灰将同丈夫的一样，分别安放在大皇宫和两座皇家寺庙。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww16.mediacorp.sg%2F8world%2Fstatic%2Ffifa-images%2F240510-know-it-more-banner.png&q=75"></div>
-
-標籤：泰国、王太后诗丽吉、火化、国葬
 
 
 ---
@@ -596,21 +460,11 @@ Swee Lee表示，公司已审查服务供应商提交的报告，并就事件通
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/two%20teenage%20cyclists%20injured.png?w=1200&ssl=1&quality=75" alt="事故发生后一名15岁少年倒地不起，另一人则是手肘和膝盖受伤。（图：Tiktok/SWIMWITHUS）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Ftwo%2520teenage%2520cyclists%2520injured.png%3Fitok%3DqsZi8crz&q=75" alt="事故发生后一名15岁少年倒地不起，另一人则是手肘和膝盖受伤。（图：Tiktok/SWIMWITHUS）"></div>
 
 事故发生后一名15岁少年倒地不起，另一人则是手肘和膝盖受伤。（图：Tiktok/SWIMWITHUS）
 
 一群少年夜间在西海岸大路（West Coast Highway）上骑行时，与一辆摩托车发生碰撞，其中两名15岁骑士受伤送院。 这起事故发生在前天（14日）晚上8点40分左右，地点是朝惹兰布罗（Jalan Buroh）方向的西海岸大路。 根据Tiktok用户SWIMWITHUS上载的视频画面，一名穿着黑衣的少年倒在路旁，表情痛苦，旁边有一辆前轮已经毁坏的脚踏车。另有一名站在旁边的少年自称是倒地少年的朋友，他的右手肘受伤流血，左脚膝盖处也贴着贴布。 除了两人之外，另有至少四名少年出现在现场，路边也停着多辆脚车。 视频是由一名驾车路过现场并提供救援的男子拍下。该男子从车里的急救箱中取出贴布为受伤的少年贴上，并向少年解释在路上骑行时应该如何注意安全。 不久后，救护人员来到现场，在检查了倒地少年的伤势后，用担架将他送上救护车。 警方受询时表示，这起事故涉及一辆摩托车和两辆脚车。两名脚车骑士皆为15岁，他们在清醒状态下被送往医院，目前正在协助警方调查，相关事故的调查正在进行中。 民防部队受询时则表示，救护人员将两人送到了国大医院。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww16.mediacorp.sg%2F8world%2Fstatic%2Ffifa-images%2F240510-know-it-more-banner.png&q=75"></div>
 
 標籤：西海岸大路、夜间骑行活动、公路安全、脚踏车意外
 
@@ -630,21 +484,11 @@ Swee Lee表示，公司已审查服务供应商提交的报告，并就事件通
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/screenshot_2026-12-16_105603.png?w=1200&ssl=1&quality=75" alt="马国方向车辆回堵导致兀兰关卡出境交通今早一度出现拥堵。（图：Checkpoint.sg）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fscreenshot_2026-12-16_105603.png%3Fitok%3DkScYuAhU&q=75" alt="马国方向车辆回堵导致兀兰关卡出境交通今早一度出现拥堵。（图：Checkpoint.sg）"></div>
 
 马国方向车辆回堵导致兀兰关卡出境交通今早一度出现拥堵。（图：Checkpoint.sg）
 
 兀兰关卡今早出境交通拥堵，前往马来西亚新山的通关时间一度超过两个小时。移民与关卡局今早（16日）9点55分在Facebook发文说，由于马来西亚方面的车龙回堵，导致兀兰关卡出境交通繁忙，预计通关将出现延误。根据手机应用Checkpoint.sg，早上10点51分左右，通过兀兰关卡前往新山，通关时间约需85分钟到130分钟。若通过兀兰关卡从新山入境我国，也需55至80分钟。在大士关卡方面，出境预计需时50至75分钟，入境则需25至35分钟。移民与关卡局建议旅客在出发前先查看交通状况，并关注当局的Facebook专页，以获取最新消息。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww16.mediacorp.sg%2F8world%2Fstatic%2Ffifa-images%2F240510-know-it-more-banner.png&q=75"></div>
 
 標籤：兀兰关卡、大士关卡、ica、移民与关卡局、陆交局
 
@@ -680,7 +524,7 @@ Swee Lee表示，公司已审查服务供应商提交的报告，并就事件通
 
 55岁的林玉淮则从去年起就开始使用ActiveSG积分，近期退休后，有了更多时间运动，使用积分的次数也随之增加。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/whatsapp_image_2026-12-15_at_11.07.49_pm.jpeg?w=1200&ssl=1&quality=75" alt="ActiveSG榜鹅体育中心游泳池。（图：CNA/Alyssa Tan）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fwhatsapp_image_2026-12-15_at_11.07.49_pm.jpeg%3Fitok%3DcPNzZO8Q&q=75" alt="ActiveSG榜鹅体育中心游泳池。（图：CNA/Alyssa Tan）"></div>
 
 ActiveSG榜鹅体育中心游泳池。（图：CNA/Alyssa Tan）
 
@@ -692,7 +536,7 @@ ActiveSG会员可使用积分全额支付健身房及游泳池通行证、体育
 
 在体育设施方面，羽毛球场和乒乓球台最受欢迎，两者合计占预订总次数的逾七成。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/hero_image_-_2026-12-16t010132.925.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fhero_image_-_2026-12-16t010132.925.jpg%3Fitok%3DOO8aqEnd&q=75"></div>
 
 体育理事会提醒，会员无需赶在年底前用完所有积分，只须在今年12月31日前完成至少一笔符合条件的交易，即可将剩余积分的有效期延长至2027年12月31日。
 
@@ -701,16 +545,6 @@ ActiveSG会员可使用积分全额支付健身房及游泳池通行证、体育
 若会员今年内未完成任何符合条件的交易，剩余积分将在年底失效。
 
 会员可登录MyActiveSG+，查询积分余额、使用积分，以及查看可使用积分的体育活动和课程。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww16.mediacorp.sg%2F8world%2Fstatic%2Ffifa-images%2F240510-know-it-more-banner.png&q=75"></div>
 
 標籤：SG60 ActiveSG积分、ActiveSG、新加坡体育理事会、SportSG
 
@@ -762,121 +596,75 @@ ActiveSG会员可使用积分全额支付健身房及游泳池通行证、体育
 
 警方也提醒驾驶者，如果打算饮酒，就不应开车，而应选择乘搭德士、私召车或公共交通工具，另外也可使用代客驾驶服务，或安排没有饮酒的人开车送自己回家。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww16.mediacorp.sg%2F8world%2Fstatic%2Ffifa-images%2F240510-know-it-more-banner.png&q=75"></div>
-
 標籤：酒后驾驶、drink driving、疏忽驾驶
 
 
 ---
-### 武吉巴督三只乌鸦雏鸟被丢进垃圾桶 市镇会：将向承包商发正式警告
+### 近五年逾5.8万人放弃马国公民权 超九成入籍新加坡
 
-*2026-12-16 09:50｜8world*
+*2026-12-16 11:58｜8world*
 
-摘要：有网民在Facebook群组Singapore Wildlife Sightings发文说，武吉巴督第138座组屋附近的一个乌鸦巢连同三只雏鸟，疑在树木修剪工程期间被工人丢进垃圾桶。所幸有热心公众发现后将雏鸟救出。
+近五年来，马来西亚有超过5万8000人放弃公民权，其中超过九成选择入籍新加坡。马国媒体《东方日报》报道，马国内政部长赛夫丁纳苏申在马国国会上议院的书面答复中，作出上述回答。他表示，从2022年1月1日至今年11月15日，共有5万8247人获准放弃马国公民权，分别选择入籍40个国家。报道说，其中选择入籍新加坡的人数最多，共有5万4603人，占总人数的93.7%。其次是澳大利亚和文莱，分别有1122人和857人。
 
-裕廊—金文泰—武吉巴督市镇会表示，当局当时因接获乌鸦攻击公众的反馈而安排移除鸟巢，但承包商没有按照规定，在发现雏鸟时通知市镇会或国家公园局。当局将向承包商发出正式警告，并重申相关处理程序。
+摘要：马来西亚近五年有5万8247人获准放弃公民权。
 
-国家公园局证实已知悉事件，目前仍在调查，并提醒公众切勿自行处理受伤的野生动物。如发现需要紧急救援的野生动物，可拨打24小时动物应对中心热线1800-476-1600。
+其中5万4603人选择入籍新加坡，占93.7%，为最多。
 
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/925804525_10238144033120588_4985701373793190213_n.jpg?w=1200&ssl=1&quality=75" alt="有网民在武吉巴督第138座组屋附近的垃圾桶中发现一个乌鸦巢和三只雏鸟。（图：Facebook/Singapore Wildlife Sightings）"></div>
-
-有网民在武吉巴督第138座组屋附近的垃圾桶中发现一个乌鸦巢和三只雏鸟。（图：Facebook/Singapore Wildlife Sightings）
-
-有网民在武吉巴督第138座组屋附近的垃圾桶中发现一个乌鸦巢和三只雏鸟，怀疑是在树木修剪工程期间，被工人丢进绿色垃圾桶。有热心公众发现后，将雏鸟救出。
-
-一名网民上个星期五（11日）在Facebook群组Singapore Wildlife Sightings发文说，一名热心女子发现三只乌鸦雏鸟被丢进垃圾桶内，随后将它们救出。
-
-网民透露，工人当时正在附近修剪树木和树枝，乌鸦巢连同雏鸟疑似被一并丢弃。网民指出，三只雏鸟获救时情况良好，能够拍动翅膀。由于母乌鸦就在附近，公众于是将雏鸟放进一个纸箱内，希望母鸟能够继续照顾它们。
-
-网民也提到，公众也联系了关爱动物研究协会寻求协助，据称获建议将雏鸟安置在屋外的纸箱内。
-
-针对事件，裕廊-金文泰-武吉巴督市镇会证实，当局知悉上述地点发生涉及乌鸦巢及雏鸟处理不当的事件，并对公众关注雏鸟福利表示理解，强调当局严肃看待这起事件。
-
-市镇会表示，当局当时是因为接获有关乌鸦攻击公众的反馈，才安排移除乌鸦巢的工作。不过，相关工作必须以负责任的方式进行，并充分顾及动物福利。
-
-市镇会指出，受委任的园艺承包商必须在发现雏鸟时，通知市镇会或国家公园局，以便当局作出适当安排。市镇会认为，承包商没有遵守这项规定，是不可接受的，因此将向有关承包商发出正式警告，并向该承包商及所有受委任的园艺承包商，重申既定的通报和处理程序，以防类似事件再次发生。
-
-当局承诺在保障居民安全的同时，会确保野生动物获得适当的照顾和尊重。
-
-国家公园局执法与调查高级署长郭瑞菁答复《8视界新闻网》询问时也表示，当局已知悉这起事件，目前仍在调查事件。
-
-国家公园局提醒公众，切勿自行处理受伤的野生动物。如发现需要紧急救援的野生动物，可拨打国家公园局24小时动物应对中心热线1800-476-1600求助。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww16.mediacorp.sg%2F8world%2Fstatic%2Ffifa-images%2F240510-know-it-more-banner.png&q=75"></div>
-
-標籤：新加坡、Singapore、乌鸦、国家公园局、市镇会、武吉巴督
-
-
----
-### 黄循财在G20峰会场边会晤德英领导人 期待加强双边合作
-
-*2026-12-16 08:05｜8world*
-
-摘要：黄循财总理在二十国集团（G20）峰会期间，分别同德国总理默茨和英国首相伯纳姆会面，并表示期待同两国加强合作。
-
-黄总理表示，我国和德国正以更新后的战略伙伴关系为基础，加强在国防、人工智能和新兴科技等领域的合作。两国在维持全球市场开放、加强供应链韧性及维护以规则为基础的国际秩序方面拥有共同利益。
-
-随着我国和英国明年分别担任亚细安和二十国集团轮值主席国，黄总理表示，两国迎来加强合作的良好契机，共同维护多边主义、支持开放和以规则为基础的国际贸易体系，以及应对全球挑战。
+澳大利亚和文莱居次，分别有1122人和857人。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-黄循财总理在美国迈阿密出席二十国集团（G20）峰会期间，分别会见德国总理默茨以及英国首相伯纳姆，并表示期待同两国加强合作。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fmalaysia.jpg%3Fitok%3DutrncvDP&q=75" alt="马国内政部长赛夫丁纳苏申表示，在过去五年有超过5万8000人放弃马国公民权 。（图: 东方日报）"></div>
 
-总理在社媒平台X发文表示，继默茨最近访问我国后，很高兴再次同他会面交流。总理表示，新德两国正以更新后的战略伙伴关系为基础，加强在国防、人工智能和新兴科技等领域的合作。
+马国内政部长赛夫丁纳苏申表示，在过去五年有超过5万8000人放弃马国公民权 。（图: 东方日报）
 
-黄总理说，作为开放和外向型经济体，两国在维持全球市场开放、加强供应链韧性，以及维护以规则为基础的国际秩序方面拥有共同利益。
+近五年来，马来西亚有超过5万8000人放弃公民权，其中超过九成选择入籍新加坡。
 
-“我期待同德国在双边层面，以及通过欧盟展开更紧密的合作。”
+马国媒体《东方日报》报道，马国内政部长赛夫丁纳苏申在马国国会上议院的书面答复中，作出上述回答。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/lawrence_wong_uk_burnham.jpeg?w=1200&ssl=1&quality=75" alt="黄循财总理在二十国集团峰会场边会见英国首相伯纳姆。（图：数码发展及新闻部）"></div>
+他表示，从2022年1月1日至今年11月15日，共有5万8247人获准放弃马国公民权，分别选择入籍40个国家。
 
-黄循财总理在二十国集团峰会场边会见英国首相伯纳姆。（图：数码发展及新闻部）
+报道说，其中选择入籍新加坡的人数最多，共有5万4603人，占总人数的93.7%。
 
-另外，黄总理也在Facebook发文表示，很高兴在峰会场边，同英国首相伯纳姆会面。
+其次是澳大利亚和文莱，分别有1122人和857人。
 
-总理表示，新英两国一直保持密切而持久的友好关系，这建立在两国战略伙伴关系和数十年来相互信任的基础上。两国的合作涵盖贸易与投资、国防与安全，以及科学、科技与创新等领域。
+標籤：马来西亚、Malaysia、放弃国籍、新加坡、最多
 
-“我们就如何进一步加强双边伙伴关系进行了良好的讨论，并就区域和国际局势的发展交换意见。”
 
-总理说，我国重视英国持续参与东南亚事务，包括以亚细安对话伙伴的身份，以及通过五国联防安排参与区域事务。
+---
+### 曼谷数千黑衣民众 送别诗丽吉王太后
 
-随着我国和英国明年分别担任亚细安轮值主席国和二十国集团轮值主席国，黄总理指出，两国迎来加强合作的良好契机，共同维护多边主义、支持开放和以规则为基础的国际贸易体系，以及应对共同面对的全球挑战。
+*2026-12-16 12:40｜8world*
 
-“我期待同伯纳姆首相携手合作，推动新英关系迈向新高峰，也希望不久后能迎接他到访新加坡！”
+摘要：泰国16日为已故王太后诗丽吉举行皇家火化仪式，数千名黑衣民众在曼谷送别。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
+泰王哇集拉隆功在大皇宫主持佛教仪式；送葬队伍上午9点半左右开始，军人、学生和僧侣参与。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
+来自15国贵宾出席，包括我国副总理颜金勇；诗丽吉骨灰将安放在大皇宫和两座皇家寺庙。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
+本摘要由AI辅助生成，仅供参考
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
+---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww16.mediacorp.sg%2F8world%2Fstatic%2Ffifa-images%2F240510-know-it-more-banner.png&q=75"></div>
+泰国今天（16日）为已故王太后诗丽吉举行皇家火化仪式，数千名身穿黑衣的民众聚集在首都曼谷，送别王太后。
 
-標籤：黄循财、二十国集团峰会、G20、德国、默茨、英国、伯纳姆、双边关系
+《法新社》报道，泰王哇集拉隆功在大皇宫主持佛教仪式，悼念母亲。诗丽吉是已故泰王蒲眉蓬的妻子，去年10月逝世，享年93岁。
+
+不少民众昨天（15日）下午就到场等候，许多人手持王太后的肖像，沿送葬队伍经过的街道等候。
+
+送葬仪式在当地时间今天（16日）上午9点半左右开始，有数千人参与，包括军人、学生和佛教僧侣。
+
+数百名工人耗时数月，在大皇宫附近的皇家田广场搭建了一座金碧辉煌、高超过40米的皇家火葬亭。
+
+诗丽吉的遗体抵达后，每分钟将鸣放一响礼炮，直到遗体被送入火化炉；火化仪式定今天稍晚进行。
+
+来自15个国家的贵宾出席了仪式，包括我国副总理颜金勇、不丹国王和王后等。
+
+诗丽吉的骨灰将同丈夫的一样，分别安放在大皇宫和两座皇家寺庙。
+
+標籤：泰国、王太后诗丽吉、火化、国葬
 
 
 ---
@@ -894,7 +682,7 @@ ActiveSG会员可使用积分全额支付健身房及游泳池通行证、体育
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/gamble.jpg?w=1200&ssl=1&quality=75" alt="印度尼西亚很多丈夫沉迷网络赌博。（图: CNA)"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fgamble.jpg%3Fitok%3DTQ893PxW&q=75" alt="印度尼西亚很多丈夫沉迷网络赌博。（图: CNA)"></div>
 
 印度尼西亚很多丈夫沉迷网络赌博。（图: CNA)
 
@@ -924,16 +712,6 @@ ActiveSG会员可使用积分全额支付健身房及游泳池通行证、体育
 
 印尼全国妇女反暴力委员会（Indonesia's National Commission on Violence Against Women ）委员松当（Sondang）警告，网贷和网络赌博不仅仅让家庭承受经济压力，还会助长其他形式的暴力，包括身体和心理虐待，甚至杀害女性，酿成命案。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww16.mediacorp.sg%2F8world%2Fstatic%2Ffifa-images%2F240510-know-it-more-banner.png&q=75"></div>
-
 標籤：Indonesia、印尼、丈夫、网上赌博、离婚
 
 
@@ -952,7 +730,7 @@ ActiveSG会员可使用积分全额支付健身房及游泳池通行证、体育
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/jessica_lacini_eu_most_wanted_facebook.png?w=1200&ssl=1&quality=75" alt="44岁的兰奇尼（Jessica Lancini）。（图：Facebook/EU Most Wanted）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fjessica_lacini_eu_most_wanted_facebook.png%3Fitok%3D9sc5RXnl&q=75" alt="44岁的兰奇尼（Jessica Lancini）。（图：Facebook/EU Most Wanted）"></div>
 
 44岁的兰奇尼（Jessica Lancini）。（图：Facebook/EU Most Wanted）
 
@@ -978,16 +756,6 @@ ActiveSG会员可使用积分全额支付健身房及游泳池通行证、体育
 
 比利时警方目前正追查兰奇尼的下落，并已将她列入比利时及欧洲头号通缉犯名单。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww16.mediacorp.sg%2F8world%2Fstatic%2Ffifa-images%2F240510-know-it-more-banner.png&q=75"></div>
-
 標籤：泰国、Thailand、女囚犯、逃狱
 
 
@@ -1006,7 +774,7 @@ ActiveSG会员可使用积分全额支付健身房及游泳池通行证、体育
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/umno.jpg?w=1200&ssl=1&quality=75" alt="巫统最高理事会昨晚（15日）召开会议后，临时取消原定举行的记者会。（图：东方日报）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fumno.jpg%3Fitok%3DAyj1n_hW&q=75" alt="巫统最高理事会昨晚（15日）召开会议后，临时取消原定举行的记者会。（图：东方日报）"></div>
 
 巫统最高理事会昨晚（15日）召开会议后，临时取消原定举行的记者会。（图：东方日报）
 
@@ -1023,16 +791,6 @@ ActiveSG会员可使用积分全额支付健身房及游泳池通行证、体育
 不过，巫统领导层至今仍未就有关传闻作出正式回应，会议讨论的议题，以及是否作出任何重大政治决定，目前仍不得而知。
 
 马国团结政府主要由首相安华领导的希望联盟（希盟）、巫统主导的国民阵线（国阵）、砂拉越政党联盟（砂盟）和沙巴人民联盟（沙盟）组成。巫统主席兼国阵主席阿末扎希出任副首相。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww16.mediacorp.sg%2F8world%2Fstatic%2Ffifa-images%2F240510-know-it-more-banner.png&q=75"></div>
 
 標籤：马来西亚、Umno、巫统、团结政府、开会
 
@@ -1052,7 +810,7 @@ ActiveSG会员可使用积分全额支付健身房及游泳池通行证、体育
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/indonesia_police.jpg?w=1200&ssl=1&quality=75" alt="前国家警察总长里斯提约（Listyo）正坐在拘留设施内的牢房里。（图：雅加达环球报）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Findonesia_police.jpg%3Fitok%3DQnIZN4-R&q=75" alt="前国家警察总长里斯提约（Listyo）正坐在拘留设施内的牢房里。（图：雅加达环球报）"></div>
 
 前国家警察总长里斯提约（Listyo）正坐在拘留设施内的牢房里。（图：雅加达环球报）
 
@@ -1065,16 +823,6 @@ ActiveSG会员可使用积分全额支付健身房及游泳池通行证、体育
 较早前，调查人员指里斯提约曾在今年7月，委托进行民意调查，探讨假设普拉博沃逝世或遭弹劾后，举行总统选举的情况，并把民调列为调查的一部分。
 
 普拉博沃 Prabowo Subianto
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww16.mediacorp.sg%2F8world%2Fstatic%2Ffifa-images%2F240510-know-it-more-banner.png&q=75"></div>
 
 標籤：印度尼西亚、Indonesia、普拉博沃、普拉博沃 Prabowo Subianto
 
@@ -1094,7 +842,7 @@ ActiveSG会员可使用积分全额支付健身房及游泳池通行证、体育
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/web_4.png?w=1200&ssl=1&quality=75" alt="马国茶餐室选择恢复现金交易。（图：星洲日报）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fweb_4.png%3Fitok%3DfO9BpJJe&q=75" alt="马国茶餐室选择恢复现金交易。（图：星洲日报）"></div>
 
 马国茶餐室选择恢复现金交易。（图：星洲日报）
 
@@ -1111,16 +859,6 @@ ActiveSG会员可使用积分全额支付健身房及游泳池通行证、体育
 根据新收费机制，每月累计收款额超过 4000 令吉（约 1244 新元）的商家，须为当月所有符合资格的交易缴付 0.5% 的手续费。
 
 据报道，每月累计收款额不超过 4000 令吉的商家则可获得全额手续费回扣。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww16.mediacorp.sg%2F8world%2Fstatic%2Ffifa-images%2F240510-know-it-more-banner.png&q=75"></div>
 
 標籤：马来西亚、Malaysia、一触即通、TNG、电子钱包、e-wallet、手续费、茶餐室、现金付款、cash payment
 
@@ -1140,7 +878,7 @@ ActiveSG会员可使用积分全额支付健身房及游泳池通行证、体育
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/image-5bf7d386.jpg?w=1200&ssl=1&quality=75" alt="峇淡中心国际渡轮码头。（图：安塔拉通讯社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fimage-5bf7d386.jpg%3Fitok%3D3GKrHFkb&q=75" alt="峇淡中心国际渡轮码头。（图：安塔拉通讯社）"></div>
 
 峇淡中心国际渡轮码头。（图：安塔拉通讯社）
 
@@ -1157,16 +895,6 @@ ActiveSG会员可使用积分全额支付健身房及游泳池通行证、体育
 码头也将进一步推广网上订票和自助购票机，并在登船时扫描船票，让旅客通行更加顺畅。
 
 当局表示，希望通过提升码头设施和服务，加强峇淡岛作为国际海上交通枢纽和旅游门户的地位。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww16.mediacorp.sg%2F8world%2Fstatic%2Ffifa-images%2F240510-know-it-more-banner.png&q=75"></div>
 
 標籤：峇淡岛、扩建、渡轮码头、batam、expand、ferry
 
@@ -1188,7 +916,7 @@ ActiveSG会员可使用积分全额支付健身房及游泳池通行证、体育
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/09/whatsapp-image-2026-11-09-at-10.21.25-pm.jpeg?w=1200&ssl=1&quality=75" alt="新柔长堤。（图：叶衍娴）"></div><p align="center"><em>新柔长堤。（图：叶衍娴）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F09%2Fwhatsapp-image-2026-11-09-at-10.21.25-pm.jpeg%3Fitok%3Dn_WVtQht&q=75" alt="新柔长堤。（图：叶衍娴）"></div><p align="center"><em>新柔长堤。（图：叶衍娴）</em></p>
 
 万名在新加坡工作的马国人，通过自愿缴纳公积金的方式，持续累积退休储蓄。
 
@@ -1199,16 +927,6 @@ ActiveSG会员可使用积分全额支付健身房及游泳池通行证、体育
 这场交流会由大马驻新加坡最高专员拿汀巴杜卡阿妮占开幕，他也在会上向参与者介绍雇员公积金局的产品、福利及服务，并安排现场咨询服务。
 
 据报道，雇员公积金局将继续与在海外工作的马国人交流，鼓励他们做好退休规划。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww16.mediacorp.sg%2F8world%2Fstatic%2Ffifa-images%2F240510-know-it-more-banner.png&q=75"></div>
 
 標籤：马来西亚、Malaysia、雇员公积金局、EPF、越堤族、退休储蓄、Retirement Savings
 
@@ -1228,7 +946,7 @@ ActiveSG会员可使用积分全额支付健身房及游泳池通行证、体育
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/27/2025-10-27_15h21_25.png?w=1200&ssl=1&quality=75" alt="泰国王太后诗丽吉逝世。（图：法新社）"></div><p align="center"><em>泰国王太后诗丽吉逝世。（图：法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F27%2F2025-10-27_15h21_25.png%3Fitok%3DWhLASisL&q=75" alt="泰国王太后诗丽吉逝世。（图：法新社）"></div><p align="center"><em>泰国王太后诗丽吉逝世。（图：法新社）</em></p>
 
 泰国已故王太后诗丽吉的火葬典礼明天（16日）在曼谷举行，来自15个国家的王室成员和政府高官将出席，包括我国副总理颜金勇。
 
@@ -1241,16 +959,6 @@ ActiveSG会员可使用积分全额支付健身房及游泳池通行证、体育
 为了方便民众参与，曼谷的地铁将提供免费乘车服务。
 
 泰国王太后诗丽吉是在去年10月24日逝世，享年93岁。泰国随后展开一年的哀悼期。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww16.mediacorp.sg%2F8world%2Fstatic%2Ffifa-images%2F240510-know-it-more-banner.png&q=75"></div>
 
 標籤：王太后诗丽吉、火葬、颜金勇、Queen Sirikit、cremation
 
@@ -1272,7 +980,7 @@ ActiveSG会员可使用积分全额支付健身房及游泳池通行证、体育
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/fdalybinbbnifn3tn5d25p2bpi.jpg?w=1200&ssl=1&quality=75" alt="泰国。（图：路透社）"></div><p align="center"><em>泰国。（图：路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Ffdalybinbbnifn3tn5d25p2bpi.jpg%3Fitok%3DYLsScAWB&q=75" alt="泰国。（图：路透社）"></div><p align="center"><em>泰国。（图：路透社）</em></p>
 
 泰国政府批准向外国游客征收450泰铢，约相等于17新元的入境费。
 
@@ -1283,16 +991,6 @@ ActiveSG会员可使用积分全额支付健身房及游泳池通行证、体育
 持有工作准证的外国人、过境旅客，以及两岁或以下的儿童则将豁免。
 
 预计，这项收费每年可为泰国带来149亿泰铢，约相等于4亿3900万美元的收入，用于改善旅游基础设施，并为外国游客提供保险保障，同时减轻政府的财政负担。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww16.mediacorp.sg%2F8world%2Fstatic%2Ffifa-images%2F240510-know-it-more-banner.png&q=75"></div>
 
 標籤：入境费、entry fee、泰国、外国游客、foreign tourists、Thailand
 
@@ -1312,7 +1010,7 @@ ActiveSG会员可使用积分全额支付健身房及游泳池通行证、体育
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/dcwp3bddnflv5pnno22fkq6mpa.jpg?w=1200&ssl=1&quality=75" alt="泰国机场。（图：路透社）"></div><p align="center"><em>泰国机场。（图：路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fdcwp3bddnflv5pnno22fkq6mpa.jpg%3Fitok%3DDOBUmH7n&q=75" alt="泰国机场。（图：路透社）"></div><p align="center"><em>泰国机场。（图：路透社）</em></p>
 
 泰国交通部长披帕表示，泰国必须提升机场设施和服务水平，才能同新加坡竞争航空枢纽的地位。
 
@@ -1328,17 +1026,39 @@ ActiveSG会员可使用积分全额支付健身房及游泳池通行证、体育
 
 此外，廊曼国际机场也有必要展开第三阶段扩建工程，以满足每年额外1000万人次游客的需求。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww16.mediacorp.sg%2F8world%2Fstatic%2Ffifa-images%2F240510-know-it-more-banner.png&q=75"></div>
-
 標籤：机场、航空枢纽、机场旅客服务费、泰国、airport、Thailand
+
+
+---
+### 习近平与特朗普交换意见 为多项议题达成共识
+
+*2026-12-16 12:58｜8world*
+
+摘要：特朗普表示，美国愿向中国出口更多晶片，双方同意在晶片领域合作、互利共赢。
+
+习近平在迈阿密出席特朗普晚宴，两国元首就中美关系及共同关心问题交换意见，并达成重要共识。
+
+特朗普称美国对台政策不变，不支持台湾地区领导人的想法和举动；双方也谈及日本和朝鲜半岛问题。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+据报道，美国总统特朗普表示，美国愿意向中国出口更多晶片，双方同意在晶片领域开展合作，实现互利共赢。
+
+《新华社》报道，习近平在迈阿密应邀出席特朗普举行的晚宴，两国元首就中美关系及共同关心的问题深入交换意见，达成重要共识。
+
+在台湾问题方面，特朗普表示美方对台政策不变，不支持台湾地区领导人的想法和举动。
+
+两国元首还就日本、朝鲜半岛问题交换了意见。
+
+报道说，习近平感谢特朗普的热情友好接待。他指出，今年是中美关系历史性、标志性的一年。他同特朗普四次会晤，共同引领双方积极探索中美两个大国正确相处之道，确立了基于尊重、公平、对等的建设性战略稳定关系新定位。
+
+习近平说，双方要坚持建设性战略稳定关系定位不动摇，尊重彼此核心利益和重大关切，继续把稳中美关系这艘大船的航向。
+
+特朗普则形容习近平是伟大的领导人，并表示，两人相互理解、相互尊重。他愿意同习近平保持密切交往，就美中关系重大问题坦诚深入沟通，促进两国战略稳定关系不断发展。
+
+標籤：特朗普、习近平、Donald Trump、xijinping、America、China
 
 
 ---
@@ -1356,7 +1076,7 @@ ActiveSG会员可使用积分全额支付健身房及游泳池通行证、体育
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="98岁的科伯每天坚持做40个俯卧撑，成为全球连续完成25个俯卧撑的最年长者。（图：BBC）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fuk.jpg%3Fitok%3Dvs8n52P1&q=75" alt="98岁的科伯每天坚持做40个俯卧撑，成为全球连续完成25个俯卧撑的最年长者。（图：BBC）"></div>
 
 98岁的科伯每天坚持做40个俯卧撑，成为全球连续完成25个俯卧撑的最年长者。（图：BBC）
 
@@ -1377,14 +1097,6 @@ ActiveSG会员可使用积分全额支付健身房及游泳池通行证、体育
 这名将在2028年6月迎来百岁生日的老翁，还有不少心愿有待实现。
 
 家人透露，他还想尝试在飞行中的飞机机翼上行走，以及挑战高空跳伞。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww16.mediacorp.sg%2F8world%2Fstatic%2Ffifa-images%2F240510-know-it-more-banner.png&q=75"></div>
 
 標籤：英国、United Kingdom、老翁、俯卧撑、世界纪录
 
@@ -1414,16 +1126,6 @@ ActiveSG会员可使用积分全额支付健身房及游泳池通行证、体育
 
 两人在二十国集团峰会结束后，在当地时间星期二傍晚6点24分共进晚宴，直到晚上9点。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww16.mediacorp.sg%2F8world%2Fstatic%2Ffifa-images%2F240510-know-it-more-banner.png&q=75"></div>
-
 標籤：特朗普、Donald Trump、习近平、Xi Jinping
 
 
@@ -1444,7 +1146,7 @@ ActiveSG会员可使用积分全额支付健身房及游泳池通行证、体育
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/2026-12-16t015129z_4_lynxnpembf01u_rtroptp_4_nvidia-ceo.jpg?w=1200&ssl=1&quality=75" alt="2026年12月10日，英伟达首席执行官黄仁勋在美国华盛顿国会山出席众议院情报委员会闭门听证会后离开。（图：路透社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F2026-12-16t015129z_4_lynxnpembf01u_rtroptp_4_nvidia-ceo.jpg%3Fitok%3DihGs6yjM&q=75" alt="2026年12月10日，英伟达首席执行官黄仁勋在美国华盛顿国会山出席众议院情报委员会闭门听证会后离开。（图：路透社）"></div>
 
 2026年12月10日，英伟达首席执行官黄仁勋在美国华盛顿国会山出席众议院情报委员会闭门听证会后离开。（图：路透社）
 
@@ -1457,16 +1159,6 @@ ActiveSG会员可使用积分全额支付健身房及游泳池通行证、体育
 报道说，虽然目前没有迹象显示，除了中国女商人黄乐，其他女子同外国情报机构存在联系，但这些关系同样令人担忧，因为企业高管可能因此面临勒索或外部施压的风险。
 
 较早前，黄仁勋在参议院银行委员会的公开听证会上承认，曾同黄乐和公司一名下属，发生婚外情。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww16.mediacorp.sg%2F8world%2Fstatic%2Ffifa-images%2F240510-know-it-more-banner.png&q=75"></div>
 
 標籤：黄仁勋、Jensen Huang、英伟达、NVIDIA
 
@@ -1486,7 +1178,7 @@ ActiveSG会员可使用积分全额支付健身房及游泳池通行证、体育
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/2026-12-15T185957Z_611509301_RC2E8PA7RF1T_RTRMADP_3_USA-CRIME-NEW-YORK.JPG?w=1200&ssl=1&quality=75" alt="2026年12月15日，美国纽约市一座地铁站安装了新型闸门系统。图为纽约州州长霍楚尔和大都会运输署主席兼首席执行官利伯宣布地铁安全措施前拍摄的画面。（图：路透社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F2026-12-15T185957Z_611509301_RC2E8PA7RF1T_RTRMADP_3_USA-CRIME-NEW-YORK.JPG%3Fitok%3DyU_Yym0M&q=75" alt="2026年12月15日，美国纽约市一座地铁站安装了新型闸门系统。图为纽约州州长霍楚尔和大都会运输署主席兼首席执行官利伯宣布地铁安全措施前拍摄的画面。（图：路透社）"></div>
 
 2026年12月15日，美国纽约市一座地铁站安装了新型闸门系统。图为纽约州州长霍楚尔和大都会运输署主席兼首席执行官利伯宣布地铁安全措施前拍摄的画面。（图：路透社）
 
@@ -1499,16 +1191,6 @@ ActiveSG会员可使用积分全额支付健身房及游泳池通行证、体育
 梁杰财上个月25日遇袭，送院抢救九天后，在本月4日伤重不治。事件引发大规模示威，民众要求为死者讨回公道。
 
 较早前，霍楚尔宣布，增派国民警卫队人员在地铁系统巡逻；纽约市警方则每天额外增派100名警员执勤。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww16.mediacorp.sg%2F8world%2Fstatic%2Ffifa-images%2F240510-know-it-more-banner.png&q=75"></div>
 
 標籤：New York、纽约、subway、纽约地铁、New York subway、华裔厨师遇袭
 
@@ -1546,16 +1228,6 @@ ActiveSG会员可使用积分全额支付健身房及游泳池通行证、体育
 
 警方表示，目前没有迹象显示这些死亡事件涉及他杀。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww16.mediacorp.sg%2F8world%2Fstatic%2Ffifa-images%2F240510-know-it-more-banner.png&q=75"></div>
-
 標籤：美国、America、卡车、遗体
 
 
@@ -1584,16 +1256,6 @@ ActiveSG会员可使用积分全额支付健身房及游泳池通行证、体育
 
 英国的玛莎百货（Marks & Spencer）去年4月也曾遭到网袭，导致网上销售业务瘫痪，损失约3亿英镑或大约3亿8500万美元的利润。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww16.mediacorp.sg%2F8world%2Fstatic%2Ffifa-images%2F240510-know-it-more-banner.png&q=75"></div>
-
 標籤：英国、UK、连锁超市、网袭、cyberattack
 
 
@@ -1618,101 +1280,7 @@ ActiveSG会员可使用积分全额支付健身房及游泳池通行证、体育
 
 俄罗斯和乌克兰启动开战以来最大规模的战俘交换行动。根据双方上个月达成的协议，第一阶段的交换行动在昨天和今天（15日-16日）进行，双方各移交500名战俘。乌克兰总统泽连斯基在社交媒体发文说，获释的包括身患重病或身受重伤的战俘，其中一些人从2022年起就被俄方关押。他透露，下一阶段的交换行动很快就会展开，并感谢美国从中斡旋。在交换战俘前，俄乌双方已确认，将在圣诞节和新年期间停火。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww16.mediacorp.sg%2F8world%2Fstatic%2Ffifa-images%2F240510-know-it-more-banner.png&q=75"></div>
-
 標籤：俄罗斯、Russia、乌克兰、Ukraine、乌克兰危机、战俘、战俘交换、prisoners of war
-
-
----
-### 中美元首今年内第四次会晤 共进晚宴
-
-*2026-12-16 07:55｜8world*
-
-中国和美国元首举行今年内的第四次会晤。美国总统特朗普和中国国家主席习近平在二十国集团峰会结束后，共进晚宴。《美国有线电视新闻网》（CNN）报道，习近平已抵达会场。较早前，特朗普在峰会结束后的记者会上表示，只有在中国采取类似措施，他才会支持针对人工智能制定新的安全监管措施。
-
-摘要：中国国家主席习近平和美国总统特朗普在二十国集团峰会后共进晚宴，是两人今年第四次会晤。
-
-CNN报道，习近平已抵达会场。
-
-特朗普较早前说，只有中国采取类似措施，他才会支持针对AI制定新安全监管措施。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fdownload-179737890610070144602091026928482310078634.jpg%3Fitok%3DdwsNQ_0i&q=75" alt="2026年12月15日，中国国家主席习近平与美国总统特朗普抵达位于佛罗里达州多拉尔（Doral）的特朗普多拉尔国家高尔夫俱乐部（Trump National Doral Miami），出席2026年二十国集团（G20）领导人峰会闭幕后的双边晚宴。（图：Anna Moneymaker/Getty Images/法新社）"></div>
-
-2026年12月15日，中国国家主席习近平与美国总统特朗普抵达位于佛罗里达州多拉尔（Doral）的特朗普多拉尔国家高尔夫俱乐部（Trump National Doral Miami），出席2026年二十国集团（G20）领导人峰会闭幕后的双边晚宴。（图：Anna Moneymaker/Getty Images/法新社）
-
-美国总统特朗普和中国国家主席习近平在二十国集团峰会结束后，共进晚宴。
-
-《美国有线电视新闻网》（CNN）报道，习近平已抵达会场。
-
-较早前，特朗普在峰会结束后的记者会上表示，只有在中国采取类似措施，他才会支持针对人工智能制定新的安全监管措施。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww16.mediacorp.sg%2F8world%2Fstatic%2Ffifa-images%2F240510-know-it-more-banner.png&q=75"></div>
-
-標籤：G20、习近平、特朗普、xijingpin、Donald Trump
-
-
----
-### 特朗普挺黄仁勋复职 称为保股市稳经济
-
-*2026-12-16 07:48｜8world*
-
-摘要：特朗普说支持黄仁勋复任英伟达首席执行官，是为保护股市，并把英伟达动荡同2008年金融危机相提并论。
-
-特朗普称英伟达情况已冲击经济，并曾就此同中国国家主席习近平交谈。
-
-黄仁勋早前因婚外情曝光辞职，后在特朗普介入下复职；特朗普称最终决定来自英伟达董事会。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fdownload-1797378346859171732676249297784402026-12-15t220714z_2004121093_rc2m8pazp76e_rtrmadp_5_g20-summit.jpg%3Fitok%3DFUKj4KHM&q=75" alt="2026年12月15日，美国总统特朗普在佛罗里达州迈阿密多拉尔特朗普国家高尔夫俱乐部举行的二十国集团（G20）峰会期间召开记者会。（图：路透社）"></div>
-
-2026年12月15日，美国总统特朗普在佛罗里达州迈阿密多拉尔特朗普国家高尔夫俱乐部举行的二十国集团（G20）峰会期间召开记者会。（图：路透社）
-
-美国总统特朗普表示，支持晶片巨头英伟达首席执行官黄仁勋复职，是为了保护股市，并把英伟达面临的动荡，同2008年金融危机和投资银行雷曼兄弟倒闭事件相提并论。
-
-特朗普在二十国集团峰会结束后的记者会上说，英伟达的情况已对经济造成冲击。他也曾就此事，同中国国家主席习近平交谈。
-
-特朗普坚称，黄仁勋的技术才能，比外界对他涉及国家安全疑虑的私人事务的担忧，更加重要。
-
-特朗普形容黄仁勋在晶片领域是个天才。如果被英伟达解雇，他可能会把自己的专业知识带到中国。
-
-黄仁勋早前因婚外情曝光，辞去英伟达首席执行官职务，过后在特朗普的介入下复职。
-
-特朗普说，是英伟达董事会而不是他决定让黄仁勋复职。他认为，董事会做了正确的决定。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww16.mediacorp.sg%2F8world%2Fstatic%2Ffifa-images%2F240510-know-it-more-banner.png&q=75"></div>
-
-標籤：特朗普、英伟达、NVIDIA、黄仁勋、Jensen Huang
 
 
 ---
@@ -1752,16 +1320,6 @@ CNN报道，习近平已抵达会场。
 
 李祥兵目前已抵达泰国寻人，并准备向中国驻泰国大使馆寻求协助。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww16.mediacorp.sg%2F8world%2Fstatic%2Ffifa-images%2F240510-know-it-more-banner.png&q=75"></div>
-
 標籤：河北、中国、China、Hebei
 
 
@@ -1780,7 +1338,7 @@ CNN报道，习近平已抵达会场。
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/p2iq6wu73rp2dnq6wrc2bg6gxe.jpg?w=1200&ssl=1&quality=75" alt="示意图。（图：路透社）"></div><p align="center"><em>示意图。（图：路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fp2iq6wu73rp2dnq6wrc2bg6gxe.jpg%3Fitok%3DLWbvKeLS&q=75" alt="示意图。（图：路透社）"></div><p align="center"><em>示意图。（图：路透社）</em></p>
 
 香港黄金交易所计划在荃湾设立容量达500吨的黄金仓库，并建议政府在北部都会区发展黄金产业园区，提升竞争力。
 
@@ -1791,16 +1349,6 @@ CNN报道，习近平已抵达会场。
 另外，黄金交易所正研究如何以更低成本、更短时间，将黄金运往中国大陆提炼和提纯，再运回香港出售。
 
 张德熙也建议政府兴建大型黄金储存设施，让更多黄金资产留在香港，进一步提升香港作为国际黄金交易中心的地位。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww16.mediacorp.sg%2F8world%2Fstatic%2Ffifa-images%2F240510-know-it-more-banner.png&q=75"></div>
 
 標籤：黄金、Gold、Hong Kong、香港
 
@@ -1820,7 +1368,7 @@ CNN报道，习近平已抵达会场。
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/web_2.png?w=1200&ssl=1&quality=75" alt="上海副市长卢山及其他中国大陆官员罕见访问台湾。（图：法新社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fweb_2.png%3Fitok%3DlOBc7tRH&q=75" alt="上海副市长卢山及其他中国大陆官员罕见访问台湾。（图：法新社）"></div>
 
 上海副市长卢山及其他中国大陆官员罕见访问台湾。（图：法新社）
 
@@ -1850,16 +1398,6 @@ CNN报道，习近平已抵达会场。
 
 双方明天（ 16 日）将举行一日城市论坛，预计签署协议，推动时尚行业及交通领域的合作。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww16.mediacorp.sg%2F8world%2Fstatic%2Ffifa-images%2F240510-know-it-more-banner.png&q=75"></div>
-
 標籤：中国、China、台湾、Taiwan、上海、Shanghai、论坛、forum
 
 
@@ -1878,7 +1416,7 @@ CNN报道，习近平已抵达会场。
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/image-3c77fe7e.jpg?w=1200&ssl=1&quality=75" alt="台湾国民党党主席郑丽文。（图：TVBS新闻）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fimage-3c77fe7e.jpg%3Fitok%3DrsHIx0Xx&q=75" alt="台湾国民党党主席郑丽文。（图：TVBS新闻）"></div>
 
 台湾国民党党主席郑丽文。（图：TVBS新闻）
 
@@ -1893,16 +1431,6 @@ CNN报道，习近平已抵达会场。
 国民党一名党务人士今天（15日）证实，郑丽文计划以个人房产作为抵押向银行贷款，目前已向银行询问相关事宜。
 
 这名人士坦言，选举结束后，国民党的资金几乎已经耗尽。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww16.mediacorp.sg%2F8world%2Fstatic%2Ffifa-images%2F240510-know-it-more-banner.png&q=75"></div>
 
 標籤：国民党、财务困境、薪水、郑丽文
 
@@ -1922,7 +1450,7 @@ CNN报道，习近平已抵达会场。
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/screenshot_2026-12-15_144225.png?w=1200&ssl=1&quality=75" alt="被判谋杀罪成、终身监禁的蔡天凤前家翁邝球（中）不服裁决，已提出上诉。（图：星岛头条）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fscreenshot_2026-12-15_144225.png%3Fitok%3Dc3NEQhaT&q=75" alt="被判谋杀罪成、终身监禁的蔡天凤前家翁邝球（中）不服裁决，已提出上诉。（图：星岛头条）"></div>
 
 被判谋杀罪成、终身监禁的蔡天凤前家翁邝球（中）不服裁决，已提出上诉。（图：星岛头条）
 
@@ -1935,16 +1463,6 @@ CNN报道，习近平已抵达会场。
 案件经过52天审讯后，陪审团一致裁定邝球和蔡天凤的前大伯邝港杰，并以七比一的多数票，裁定前夫邝港智罪成。
 
 法官随后判处三人终身监禁。三人也承认阻止合法埋葬尸体罪，分别被判监禁三年九个月到七年。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww16.mediacorp.sg%2F8world%2Fstatic%2Ffifa-images%2F240510-know-it-more-banner.png&q=75"></div>
 
 標籤：名媛蔡天凤碎尸案、谋杀罪、Murder、上诉、香港
 
@@ -1964,7 +1482,7 @@ CNN报道，习近平已抵达会场。
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/yellow_syringe_and_play_button_centered.png?w=1200&ssl=1&quality=75" alt="中国一名体重不到50公斤的女子向朋友购买 “减肥针“，自行加倍剂量注射。（图：潇湘晨报）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fyellow_syringe_and_play_button_centered.png%3Fitok%3DtAFwZsnv&q=75" alt="中国一名体重不到50公斤的女子向朋友购买 “减肥针“，自行加倍剂量注射。（图：潇湘晨报）"></div>
 
 中国一名体重不到50公斤的女子向朋友购买 “减肥针“，自行加倍剂量注射。（图：潇湘晨报）
 
@@ -1987,16 +1505,6 @@ CNN报道，习近平已抵达会场。
 酮症酸中毒是一种可能危及生命的代谢性急症。当身体无法获得足够的葡萄糖作为能量，或无法有效利用葡萄糖时，便可能转而分解脂肪供能，过程中产生大量酮体。
 
 当酮体在血液中大量积聚，导致血液酸性增加，就可能引发酮症酸中毒。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww16.mediacorp.sg%2F8world%2Fstatic%2Ffifa-images%2F240510-know-it-more-banner.png&q=75"></div>
 
 標籤：中国、china、女子、减肥、注射、中毒
 
@@ -2028,24 +1536,6 @@ CNN报道，习近平已抵达会场。
 
 正在美国出席二十集团峰会的中国国家主席习近平发出指示，要求各方全力做好人员搜救、伤员救治等工作，最大限度减少人员伤亡。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/936173074_3502660273240081_1973695950093093616_n.jpeg?w=1200&ssl=1&quality=75" alt="中国甘肃5.8级地震死亡人数增至61人"></div><p align="center"><em>中国甘肃5.8级地震死亡人数增至61人</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_103341.png?w=1200&ssl=1&quality=75" alt="中国甘肃5.8级地震死亡人数增至39人"></div><p align="center"><em>中国甘肃5.8级地震死亡人数增至39人</em></p>
-
-中国甘肃发生5.8级地震 习近平指示全力搜救伤员
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_105158.png?w=1200&ssl=1&quality=75" alt="中国甘肃发生5.8级地震 习近平指示全力搜救伤员"></div>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww16.mediacorp.sg%2F8world%2Fstatic%2Ffifa-images%2F240510-know-it-more-banner.png&q=75"></div>
-
 標籤：地震、Earthquake、GanSu、甘肃、中国
 
 
@@ -2064,21 +1554,11 @@ CNN报道，习近平已抵达会场。
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/1412hk.jpeg?w=1200&ssl=1&quality=75" alt="爆炸发生后，工厦严重受损，其中一名女伤者被送院抢救。（图：香港01）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F1412hk.jpeg%3Fitok%3DnegbyaaH&q=75" alt="爆炸发生后，工厦严重受损，其中一名女伤者被送院抢救。（图：香港01）"></div>
 
 爆炸发生后，工厦严重受损，其中一名女伤者被送院抢救。（图：香港01）
 
 香港葵涌一座工业大厦内的食品工场疑发生炉具爆炸，造成三名女子受伤，其中两人严重烧伤，昏迷送院抢救。 爆炸威力强大，导致大厦多扇玻璃窗爆裂，有冷气机因爆炸而松脱，悬挂在大厦外墙。 《香港01》报道，事故于今天（14日）下午约3点14分，发生在葵涌国瑞路新丰中心一家食品工场。 两名昏迷女伤者分别有88%及14%的皮肤烧伤，面部及四肢多处受伤，伤口以敷料覆盖后送往玛嘉烈医院抢救；另一名女子则脚部受伤，意识清醒，被送往仁济医院治理。 事发时，一辆行驶中的汽车行车记录仪拍下爆炸一刻。画面显示，大厦中层单位突然喷出巨大火球，大量白烟涌出，玻璃碎片及水花随即从高处洒落。 现场照片也显示，事发单位外墙的冷气机疑受爆炸冲击后松脱，悬挂半空；大厦部分玻璃窗、假天花及电梯门也受损。 初步调查怀疑，事发时工场正在煮食，期间电磁炉发生爆炸。煤气公司随后派员到场检测，证实事故不涉及气体泄漏。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww16.mediacorp.sg%2F8world%2Fstatic%2Ffifa-images%2F240510-know-it-more-banner.png&q=75"></div>
 
 標籤：爆炸、严重烧伤、送院抢救、昏迷、香港葵涌
 
@@ -2098,7 +1578,7 @@ CNN报道，习近平已抵达会场。
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/1c886d13-1224-443c-beef-d688ee916b48.png?w=1200&ssl=1&quality=75" alt="（示意图：iStock)"></div><p align="center"><em>（示意图：iStock)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F1c886d13-1224-443c-beef-d688ee916b48.png%3Fitok%3DHKRY5r2x&q=75" alt="（示意图：iStock)"></div><p align="center"><em>（示意图：iStock)</em></p>
 
 中国一名男子年轻时入狱，出狱后与妻子离婚，三十多年来未抚养子女，如今中风瘫痪，起诉三名子女要求支付赡养费，法院最终判每人每月支付800元人民币（约148新元）。
 
@@ -2111,16 +1591,6 @@ CNN报道，习近平已抵达会场。
 法院审理后认为，毛某中风瘫痪，无法自理，并获评肢体二级残疾，属于缺乏劳动能力、生活困难的情况，有权依法要求成年子女赡养。
 
 法院不采纳长子的抗辩，最终裁定三名子女在每月25日前，各支付800元人民币（约148新元）赡养费。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww16.mediacorp.sg%2F8world%2Fstatic%2Ffifa-images%2F240510-know-it-more-banner.png&q=75"></div>
 
 標籤：中国男子、入狱、离婚、中风瘫痪、赡养费、起诉、抗辩
 
@@ -2140,7 +1610,7 @@ CNN报道，习近平已抵达会场。
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/image_20261214171315_306_2.jpg?w=1200&ssl=1&quality=75" alt="中国富裕消费者已逐渐减少购买欧洲奢侈品牌。（图：iStock）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fimage_20261214171315_306_2.jpg%3Fitok%3DJMrrzWDc&q=75" alt="中国富裕消费者已逐渐减少购买欧洲奢侈品牌。（图：iStock）"></div>
 
 中国富裕消费者已逐渐减少购买欧洲奢侈品牌。（图：iStock）
 
@@ -2166,16 +1636,6 @@ CNN报道，习近平已抵达会场。
 
 报道指出，中国奢侈品市场第三季整体销售额估计下跌约一成。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww16.mediacorp.sg%2F8world%2Fstatic%2Ffifa-images%2F240510-know-it-more-banner.png&q=75"></div>
-
 標籤：欧洲奢侈品牌、Gucci、路易威登、迪奥、财富管理、销售下跌
 
 
@@ -2196,7 +1656,7 @@ CNN报道，习近平已抵达会场。
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/image-c2a760df.jpg?w=1200&ssl=1&quality=75" alt="日本安斯泰来制药公司。（图：朝日新闻）"></div><p align="center"><em>日本安斯泰来制药公司。（图：朝日新闻）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fimage-c2a760df.jpg%3Fitok%3D6Po8x74c&q=75" alt="日本安斯泰来制药公司。（图：朝日新闻）"></div><p align="center"><em>日本安斯泰来制药公司。（图：朝日新闻）</em></p>
 
 中国释放一名被指在当地从事间谍活动的日本公民。
 
@@ -2207,16 +1667,6 @@ CNN报道，习近平已抵达会场。
 《日本放送协会NHK》报道，日本驻华大使金杉宪治（Kenji Kanasugi）对这名日本公民被长期置于“严酷的环境”中表示遗憾。
 
 《法新社》报道，根据日本政府的数据，自中国在2014年实施《反间谍法》以来，已有17名日本公民在中国被拘留，其中四人目前仍在狱中。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww16.mediacorp.sg%2F8world%2Fstatic%2Ffifa-images%2F240510-know-it-more-banner.png&q=75"></div>
 
 標籤：中国、日本、spy 间谍、中日关系
 
@@ -2236,7 +1686,7 @@ CNN报道，习近平已抵达会场。
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/china.jpg?w=1200&ssl=1&quality=75" alt="东莞市东部中心医院开具的诊断证明显示，张女士患有急性肠炎和急性胃炎。（图：潇湘晨报）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fchina.jpg%3Fitok%3Dfod2Ja8E&q=75" alt="东莞市东部中心医院开具的诊断证明显示，张女士患有急性肠炎和急性胃炎。（图：潇湘晨报）"></div>
 
 东莞市东部中心医院开具的诊断证明显示，张女士患有急性肠炎和急性胃炎。（图：潇湘晨报）
 
@@ -2266,17 +1716,45 @@ CNN报道，习近平已抵达会场。
 
 张女士则称，由于无力支付剩余住院费用，截至今天（14日）仍未出院。她希望店家结清医疗费，并赔偿误工费，但双方尚未达成共识。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww16.mediacorp.sg%2F8world%2Fstatic%2Ffifa-images%2F240510-know-it-more-banner.png&q=75"></div>
-
 標籤：中国、Guangdong、女子、野菌菇、幻觉
+
+
+---
+### 美国收紧先进晶片出口 东南亚数据中心融资放缓
+
+*2026-12-16 12:48｜8world*
+
+摘要：美国收紧对东南亚先进晶片出口，令银行担忧区域数据中心融资交易放缓。
+
+彭博社指星展、大华和华侨银行是东南亚数据中心首选融资银行；CreditSights预计新加坡银行明年贷款增长放缓至单位数。
+
+三大银行称相关风险有限，强调融资对象多为传统云、欧美客户或美国大型云服务商。
+
+分析师认为系统性风险有限，但银行可能面对交易减少、手续费收入下滑及数据中心闲置损失。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fistock-chips.jpg%3Fitok%3DpwZu900j&q=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+
+据报道，美国收紧对东南亚地区的先进晶片出口，使得从本区域数据中心兴建热潮中获益的银行业者，开始担忧融资交易将放缓。
+
+根据《彭博社》的分析报道，本地三大银行星展、大华和华侨银行集团是东南亚数据中心的首选融资银行。自2023年以来，由这三家银行零头的数据中心相关银团贷款（syndicated loans）最多。它们也协助为字节跳动、阿里巴巴和腾讯等中资企业服务的公司，取得了大笔融资。
+
+但是，随着美国政府收紧出口限制，从人工智能热潮中收益的开发商和银行将受影响。全球独立信贷研究机构 CreditSights的分析就指出，新加坡银行的贷款增长率，将在明年放缓到单位数。
+
+不过，星展发言人表示，集团主要为传统云计算容量提供融资支持，预计即将开展的融资交易不会受到显著影响。
+
+大华银行则说，数据中心贷款在集团整体贷款组合的占比不到百分之2，而且客户主要来自西方国家。
+
+华侨银行发言人表示，集团绝大部分的数据中心风险敞口都来自美国的超大规模云服务供应商。
+
+法国外贸银行（Natixis）亚太及中东地区首席经济师加西亚-埃雷罗（Alicia Garcia-Herrero）认为，贷款机构面对的最大风险，在于数据中心闲置将导致他们必须承担损失。
+
+她指出，系统性风险可能有限，但银行将面临融资交易减少及手续费收入下滑的冲击，而数据中心业务对业绩的巨大贡献，短期内恐怕难以完全由其他业务填补。
+
+標籤：华侨银行、星展银行、大华银行、晶片出口
 
 
 ---
@@ -2294,7 +1772,7 @@ CNN报道，习近平已抵达会场。
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/02/2026-11-30t120005z_1481051699_rc2guoay3swr_rtrmadp_3_nvidia-ceo-compliance.jpg?w=1200&ssl=1&quality=75" alt="美国科技公司英伟达。（图：路透社）"></div><p align="center"><em>美国科技公司英伟达。（图：路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F02%2F2026-11-30t120005z_1481051699_rc2guoay3swr_rtrmadp_3_nvidia-ceo-compliance.jpg%3Fitok%3DW0ODCY3s&q=75" alt="美国科技公司英伟达。（图：路透社）"></div><p align="center"><em>美国科技公司英伟达。（图：路透社）</em></p>
 
 自首席执行官黄仁勋卷入婚外情和疑似间谍风波以来，晶片巨头英伟达的股价已从历史高峰，累计下跌超过一半。
 
@@ -2303,15 +1781,5 @@ CNN报道，习近平已抵达会场。
 《纽约时报》引述知情人士的消息说，黄仁勋在上一轮的闭门听证会上承认，同更多外籍女子有染，其中包括一名台湾人。不过，《路透社》报道，目前还无法证实这个消息。
 
 有分析师认为，黄仁勋继续担任英伟达首席执行官的可能性正日益降低。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww16.mediacorp.sg%2F8world%2Fstatic%2Ffifa-images%2F240510-know-it-more-banner.png&q=75"></div>
 
 標籤：英伟达、NVIDIA、股价、shares

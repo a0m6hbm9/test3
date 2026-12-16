@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title><![CDATA[Cofacts 真的假的]]></title>
-  <updated>2026-12-16T07:02:16.354000+00:00</updated>
+  <updated>2026-12-16T07:42:50.824000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,19 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/cofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/2bh9c3bxv7j38</id>
+    <title><![CDATA[https://www.facebook.com/share/v/1NEacrPfXg/]]></title>
+    <updated>2026-12-16T07:42:50.824000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>https://www.facebook.com/share/v/1NEacrPfXg/
+</p>]]></content>
+    <link href="https://cofacts.tw/article/2bh9c3bxv7j38"/>
+    <summary><![CDATA[https://www.facebook.com/share/v/1NEacrPfXg/]]></summary>
+    <published>2026-12-16T07:42:50.824000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/hk8x0q1qnkj</id>
     <title><![CDATA[你好，我們發現你的 Apple ID 有一筆沒成功的付款紀錄，看起來像是未經授權的購買。]]></title>
@@ -995,71 +1008,5 @@
     <link href="https://cofacts.tw/article/3b9urvi1hbl74"/>
     <summary><![CDATA[https://www.facebook.com/share/v/1Gc2WBd9D3/]]></summary>
     <published>2026-12-15T10:13:14.357000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/LDkDeaIBEY7yIwhpkLEi</id>
-    <title><![CDATA[5:17]]></title>
-    <updated>2026-12-15T15:13:21.997834+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[
-<p><6000 #
-</p>
-<p>合
-</p>
-<p>現況:eldiar.kzz2010@icl... 》
-</p>
-<p>系統標記此筆交易的原因有
-</p>
-<p>兩項:其一,這筆高額消費
-</p>
-<p>與您以往的消費習慣差距甚
-</p>
-<p>大;其二,登入裝置為陌生
-</p>
-<p>設備,並非您平時使用的手
-</p>
-<p>機。若未即時處理,這筆款
-</p>
-<p>項將從您綁定的卡片完成扣
-</p>
-<p>款,帳戶也可能被凍結,請
-</p>
-<p>於期限內聯絡蝦皮支援中心
-</p>
-<p>客服。
-</p>
-<p>截止時間:2026/12/15
-</p>
-<p>23:59 前
-</p>
-<p>請依您的實際情形因應:
-</p>
-<p>若這筆是您本人消費,不需
-</p>
-<p>另外操作,系統會依流程正
-</p>
-<p>常出貨。
-</p>
-<p>若此筆交易不是您本人授
-</p>
-<p>權,代表帳號可能已經被盜
-</p>
-<p>用,請立刻聯絡蝦皮支援中
-</p>
-<p>心申請止付、攔截訂單,並
-</p>
-<p>盡快更改密碼、檢查綁定的
-</p>
-<p>付款卡。
-</p>
-<p>+ iMessage
-</p>
-<p>95
-</p>]]></content>
-    <link href="https://cofacts.tw/article/LDkDeaIBEY7yIwhpkLEi"/>
-    <summary><![CDATA[5:17]]></summary>
-    <published>2026-12-15T09:23:26.359000+00:00</published>
   </entry>
 </feed>

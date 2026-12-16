@@ -68,6 +68,20 @@
 
 
 ---
+### 阮仲义大将：以实际成效和人民参与作为衡量准绳
+
+*2026-12-16 14:48｜秋怀－孟胜*
+
+12月16日上午，胡志明市人委会举行“全民建设强大、现代化国防”运动启动仪式。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_15%2Fapec-2027-doi-ngu-tri-thuc-tre-tai-trung-quoc-mong-muon-dong-gop-tren-nhieu-phuong-dien-9217682-4752-5302.jpeg&q=75" alt="越南在华青年知识分子网络（VYSC）主席阮光辉。"></div><p align="center"><em>越南在华青年知识分子网络（VYSC）主席阮光辉。</em></p>
+
+2027 APEC “越南年” ：在华越南青年知识分子愿为会议成功举办贡献力量
+
+標籤：全民国防、现代国防、武装力量、国防事业、安全事业、全民运动、民心阵势、越南祖国阵线、政治社会组织、民运工作
+
+
+---
 ### 武克泰同志担任胡志明市越南祖国阵线委员会副主席职务
 
 *2026-12-16 11:46｜文明*
@@ -124,20 +138,6 @@
 
 
 ---
-### 确保2027年春节假期和年初节庆活动期间交通秩序与安全
-
-*2026-12-16 09:44｜林原*
-
-12月15日，政府常务副总理范家足签发政府总理关于确保2027年元旦、丁未年春节假期及年初各项节庆活动期间的交通秩序与安全的第79号《电文》。
-
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_04/ql22-3901-5979-8559-799.jpg?w=1200&ssl=1&quality=75" alt="胡志明市拟斥资逾11万3700亿元扩建22号国道至10条车道 中央预留6米地铁走廊"></div>
-
-胡志明市拟斥资逾11万3700亿元扩建22号国道至10条车道 中央预留6米地铁走廊
-
-標籤：交通事故、交通拥堵、酒驾、毒驾、超速行驶、交通枢纽、交通秩序与安全、第79号《电文》、违法行为
-
-
----
 ### 五秩梨园薪火传 粤韵悠扬谱新篇
 
 *2026-12-16 08:36｜更新：2026-12-16 10:12｜仁建*
@@ -177,6 +177,20 @@
 越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙
 
 標籤：尼日利亚、拉沙热疫情、疾病预防控制中心、确诊病例、病死率、翁多州、包奇州、塔拉巴州、埃多州、贝努埃州
+
+
+---
+### 确保2027年春节假期和年初节庆活动期间交通秩序与安全
+
+*2026-12-16 09:44｜林原*
+
+12月15日，政府常务副总理范家足签发政府总理关于确保2027年元旦、丁未年春节假期及年初各项节庆活动期间的交通秩序与安全的第79号《电文》。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_04%2Fql22-3901-5979-8559-799.jpg&q=75" alt="胡志明市拟斥资逾11万3700亿元扩建22号国道至10条车道 中央预留6米地铁走廊"></div>
+
+胡志明市拟斥资逾11万3700亿元扩建22号国道至10条车道 中央预留6米地铁走廊
+
+標籤：交通事故、交通拥堵、酒驾、毒驾、超速行驶、交通枢纽、交通秩序与安全、第79号《电文》、违法行为
 
 
 ---
@@ -222,17 +236,17 @@
 
 
 ---
-### 拓展越南商品对马来西亚出口空间
+### 胡志明市在吸引外商直接投资方面实现突破
 
-*2026-12-16 07:48*
+*2026-12-15 22:12｜更新：2026-12-16 14:48*
 
-马来西亚每年商品进口总额超过3000亿美元，而越南对该市场的出口额目前仅为50亿至60亿美元，预计2026年有望突破70亿美元。
+2026年全年注册外资总额预计达220亿美元，为原定计划的两倍，胡志明市继续在全国吸引外商直接投资（FDI）方面保持领跑地位。外资流向主要集中在海港基础设施、半导体、数据中心及国际金融等关键领域。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_15%2Fpotal-phuc-hoi-va-phat-trien-kinh-te-xa-hoi-tang-truong-tin-dung-quy-i-o-muc-tich-cuc-6041901-7864-1632.jpg&q=75" alt="图自越通社"></div><p align="center"><em>图自越通社</em></p>
 
 胡志明市信贷余额逼近6000万亿越盾 出口贷款增长近九成
 
-標籤：马来西亚市场、越南商品出口、越南驻马来西亚大使馆、冯文成、清真产品、第1276号议定、工业品、消费品、伊斯兰国家市场
+標籤：胡志明市、外商直接投资、FDI、芹耶国际中转港、半导体、数据中心、国际金融中心、自由贸易区、西贡解放日报
 
 
 ---
@@ -264,20 +278,6 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 
 ---
-### 126家模范工业、贸易与服务业企业获表彰
-
-*2026-12-15 09:31｜更新：2026-12-15 16:35｜福文*
-
-12月14日晚上，工商部在河内隆重举行2026年“越南工业、贸易与服务”奖表彰暨颁奖仪式，对在生产经营活动中取得突出成绩的126家模范企业予以表彰。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_15%2Fpotal-phuc-hoi-va-phat-trien-kinh-te-xa-hoi-tang-truong-tin-dung-quy-i-o-muc-tich-cuc-6041901-7864-1632.jpg&q=75" alt="图自越通社"></div><p align="center"><em>图自越通社</em></p>
-
-胡志明市信贷余额逼近6000万亿越盾 出口贷款增长近九成
-
-標籤：越南、工商部、潘氏胜、河內、2026年“越南工业、贸易与服务”奖表彰暨颁奖仪式、模范企业、卓越企业榜（TOP优秀）、模范企业榜（TOP模范）、自由贸易协定（FTA）
-
-
----
 ### 胡志明市公安厅启动春节打击镇压罪犯高峰行动
 
 *2026-12-15 11:12｜更新：2026-12-15 14:23｜阮新*
@@ -306,17 +306,31 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 
 ---
-### 北部迎来本轮寒潮最冷时段，南部持续晴热，气温达35摄氏度
+### 126家模范工业、贸易与服务业企业获表彰
 
-*2026-12-15 08:37｜更新：2026-12-15 09:52｜福文*
+*2026-12-15 09:31｜更新：2026-12-15 16:35｜福文*
 
-12月15日上午，冷空气继续增强，导致北部多地气温较前一日同时段下降2至6摄氏度。与此同时，南部持续晴朗，局部地区气温高达35摄氏度。
+12月14日晚上，工商部在河内隆重举行2026年“越南工业、贸易与服务”奖表彰暨颁奖仪式，对在生产经营活动中取得突出成绩的126家模范企业予以表彰。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cqjwqcadl/2026_11_14/ngay-hoi-dai-doan-ket-phuong-linh-xuan-1-2519-6131-2015-9039.jpg?w=1200&ssl=1&quality=75" alt="胡志明市人民议会主席武文明向第十六街区赠送绿树表示祝贺。图：越勇"></div><p align="center"><em>胡志明市人民议会主席武文明向第十六街区赠送绿树表示祝贺。图：越勇</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_15%2Fpotal-phuc-hoi-va-phat-trien-kinh-te-xa-hoi-tang-truong-tin-dung-quy-i-o-muc-tich-cuc-6041901-7864-1632.jpg&q=75" alt="图自越通社"></div><p align="center"><em>图自越通社</em></p>
 
-胡志明市人民议会主席武文明：凝聚工人力量 巩固出租房区自管模式
+胡志明市信贷余额逼近6000万亿越盾 出口贷款增长近九成
 
-標籤：天气预报、北部寒冷、南部持续晴热、河内阴雨、河靖、顺化、胡志明市高温、东海南部海域强风大浪
+標籤：越南、工商部、潘氏胜、河內、2026年“越南工业、贸易与服务”奖表彰暨颁奖仪式、模范企业、卓越企业榜（TOP优秀）、模范企业榜（TOP模范）、自由贸易协定（FTA）
+
+
+---
+### 拓展越南商品对马来西亚出口空间
+
+*2026-12-16 07:48*
+
+马来西亚每年商品进口总额超过3000亿美元，而越南对该市场的出口额目前仅为50亿至60亿美元，预计2026年有望突破70亿美元。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_15%2Fpotal-phuc-hoi-va-phat-trien-kinh-te-xa-hoi-tang-truong-tin-dung-quy-i-o-muc-tich-cuc-6041901-7864-1632.jpg&q=75" alt="图自越通社"></div><p align="center"><em>图自越通社</em></p>
+
+胡志明市信贷余额逼近6000万亿越盾 出口贷款增长近九成
+
+標籤：马来西亚市场、越南商品出口、越南驻马来西亚大使馆、冯文成、清真产品、第1276号议定、工业品、消费品、伊斯兰国家市场
 
 
 ---
@@ -368,7 +382,7 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 陈美珍（证件姓名：Trần Mỹ Trân），37岁，与父母在胡志明市芽皮乡第八邑陶师绩街296号租房居住，每月房租及水电费约250万元。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/zdjwptrnw/2026_11_10/img-2288-2149-3478.jpeg?w=1200&ssl=1&quality=75" alt="阮氏金菊在医院照料患了癌症的幼儿阮宝日明。求助者供图"></div><p align="center"><em>阮氏金菊在医院照料患了癌症的幼儿阮宝日明。求助者供图</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fzdjwptrnw%2F2026_11_10%2Fimg-2288-2149-3478.jpeg&q=75" alt="阮氏金菊在医院照料患了癌症的幼儿阮宝日明。求助者供图"></div><p align="center"><em>阮氏金菊在医院照料患了癌症的幼儿阮宝日明。求助者供图</em></p>
 
 罹患恶瘤两度手术后瘫痪 男童盼社会善心人士伸援手
 
@@ -382,7 +396,7 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 据越通社报道，2027年，越南将第三次举行亚太经合组织（APEC）会议，主题为“携手开创更具韧性、创新和共同繁荣的新时代”。在华越南青年知识分子期待发挥自身专长和优势，为APEC 2027年各项活动的顺利开展贡献力量。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_15/potal-apec-2027-viet-nam-co-nhieu-loi-the-thuc-day-hop-tac-va-lien-ket-kinh-te-chau-a-thai-binh-duong-9220613-2348-625.jpg?w=1200&ssl=1&quality=75" alt="中国云南农业大学副教授、博士刘莹。图自越通社"></div><p align="center"><em>中国云南农业大学副教授、博士刘莹。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_15%2Fpotal-apec-2027-viet-nam-co-nhieu-loi-the-thuc-day-hop-tac-va-lien-ket-kinh-te-chau-a-thai-binh-duong-9220613-2348-625.jpg&q=75" alt="中国云南农业大学副教授、博士刘莹。图自越通社"></div><p align="center"><em>中国云南农业大学副教授、博士刘莹。图自越通社</em></p>
 
 2027 APEC “越南年”：越南具备推动亚太经济合作与区域联动的多重优势
 
@@ -410,25 +424,11 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 12月14日，在美国迈阿密举行的二十国集团（G20）峰会系列活动框架内，推动签署《越美避免双重征税协定》，并使其尽早生效的问题继续受到美国企业界的高度关注，充分彰显了双边税收合作框架对于促进两国经贸和投资关系的重要意义。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/trncmxjwq/2026_12_15/potal-phuc-hoi-va-phat-trien-kinh-te-xa-hoi-tang-truong-tin-dung-quy-i-o-muc-tich-cuc-6041901-7864-1632.jpg?w=1200&ssl=1&quality=75" alt="图自越通社"></div><p align="center"><em>图自越通社</em></p>
-
-胡志明市信贷余额逼近6000万亿越盾 出口贷款增长近九成
-
-標籤：越美关系、避免双重征税协定、美国企业界、双边税收合作、经贸关系、投资营商环境、双重征税、跨境投资、苹果公司、美国参议院
-
-
----
-### 胡志明市在吸引外商直接投资方面实现突破
-
-*2026-12-15 22:12*
-
-2026年全年注册外资总额预计达220亿美元，为原定计划的两倍，胡志明市继续在全国吸引外商直接投资（FDI）方面保持领跑地位。外资流向主要集中在海港基础设施、半导体、数据中心及国际金融等关键领域。
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_15%2Fpotal-phuc-hoi-va-phat-trien-kinh-te-xa-hoi-tang-truong-tin-dung-quy-i-o-muc-tich-cuc-6041901-7864-1632.jpg&q=75" alt="图自越通社"></div><p align="center"><em>图自越通社</em></p>
 
 胡志明市信贷余额逼近6000万亿越盾 出口贷款增长近九成
 
-標籤：胡志明市、外商直接投资、FDI、芹耶国际中转港、半导体、数据中心、国际金融中心、自由贸易区、西贡解放日报
+標籤：越美关系、避免双重征税协定、美国企业界、双边税收合作、经贸关系、投资营商环境、双重征税、跨境投资、苹果公司、美国参议院
 
 
 ---

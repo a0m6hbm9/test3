@@ -1,3 +1,11 @@
+### SBS晚間新聞 (2026 年 12 月 16 日)
+
+*2026-12-16 18:30*
+
+請收聽本台為大家準備的每日重點新聞簡報。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### Koveve: Proud to be Jewish and Pasifika - 【SBS Examines】《Our Pacific》Koveve 為身為猶太人與太平洋島民身份而驕傲
 
 *2026-12-16 16:37*
@@ -387,11 +395,3 @@ From food relief to trauma-informed support for children — Australia's communi
 *2026-12-11 11:07*
 
 2026 年 12 月 11 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 澳洲接連有公司資料外洩 保安專家指可能與外判工作有關
-
-*2026-12-11 10:08*
-
-有專家警告，澳洲企業將資訊科技及工程業務外判至海外，很有可能衍生出新的網絡和資訊安全風險。又認為外判承包商可能令本地資料防護網出現漏洞。 #sbsaudiopodcast #sbscantonese #cantonese

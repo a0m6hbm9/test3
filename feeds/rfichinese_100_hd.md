@@ -1,3 +1,39 @@
+### 网络攻击急增 香港每秒拦网攻17次 多台湾4次 AI助理成漏洞
+
+*2026-12-16 07:36｜香港特约记者 麦燕庭*
+
+一间网络资讯安全公司报告指出，亚洲是网络攻击的重灾区，在过去三十日，香港和台湾每秒分别拦截到17次和13次的网攻。报告预计，AI代理程式丶犯罪服务及针对可信存取的攻击将在未来12至18个月升温，企业授予AI代理的存取权限尤其值得警惕，因为攻击者将更频繁地锁定AI代理，企图以合法权限取得敏感资料。
+
+发表时间： 16/12/2026 - 08:36
+
+<div align="center"><img src="https://s.rfi.fr/media/display/68a07760-f923-11f1-9b4c-dda51d11c6f2/w:1024/p:16x9/16-12-%E8%B5%84%E5%AE%89%E5%85%AC%E5%8F%B8%E6%8C%87%E5%87%BA-%E9%A6%99%E6%B8%AF%E5%9C%A8%E8%BF%87%E5%8E%BB%E4%B8%89%E5%8D%81%E6%97%A5-%E6%AF%8F%E7%A7%92%E9%81%AD%E5%8F%9717%E6%AC%A1%E7%BD%91%E7%BB%9C%E6%94%BB%E5%87%BB-%E9%9A%8F%E7%9D%80AI%E5%8F%91%E5%B1%95-%E7%BD%91%E6%94%BB%E5%91%A8%E6%9C%9F%E4%BC%9A%E8%BF%9B%E4%B8%80%E6%AD%A5%E7%BC%A9%E7%9F%AD-Fortinet%E6%8A%A5%E5%91%8A%E5%B0%81%E9%9D%A2%E6%88%AA%E5%9B%BE-%E5%B0%8F%E5%9B%BE%E4%B8%BA%E5%86%AF%E5%AE%B6%E5%81%A5.jpg" alt="资安公司指出，香港在过去三十日，每秒遭受17次网络攻击，随着AI发展，网攻周期会进一步缩短。"></div><p align="center"><em>资安公司指出，香港在过去三十日，每秒遭受17次网络攻击，随着AI发展，网攻周期会进一步缩短。</em></p>
+
+资安公司指出，香港在过去三十日，每秒遭受17次网络攻击，随着AI发展，网攻周期会进一步缩短。 © Fortinet报告封面截图，小图为冯家健。
+
+台湾网攻最烈是科技业 香港首数银行金融业
+
+资安公司Fortinet昨(15日)发表今年的网络安全报告和明年的预测报告，指根据FortiGuard Labs数据，在过去30日，在亚洲区拦截的威胁总数达到 7.37亿次；当中，在台湾共拦截约3300万次网攻，平均每秒受到 13次攻击。以行业分，科技业受网攻的次数最多，教育机构居次，制造业与政府机关则分居第三和第四位。
+
+在香港，网攻被截次数达到4500万次，平均每秒发生17次攻击。而受到最多攻击的行业是「银行丶金融或保险」，次数达880万次，占总数近两成。报告又指出，23%香港企业在过去十二个月内曾发生五次或以上的资料外泄事故；70%网络攻击涉及恶意软件丶网络钓鱼及网页攻击。同时，有54%受访企业表示，从网络攻击中恢复，需时超过一个月，网络安全形势严峻。另外，46%受访企业报称事故成本超过 100万美元，比32國平均30%企業損失100萬美元為高。
+
+「eClass」成新例 50学校受停用影响
+
+除了企业，过去一个月受到网攻的，还有医院丶大学丶政府的康体通丶八达通等机构，公司或组织，受影响人次累计超过600万人次。最新例子是网上教育平台「eClass」系统周一(14日)受到恶意网络攻击，资料遭未经授权存取，影响约50间学校，平台周二公布事件後，停止云端服务，暂定周五(18日)恢复服务。由於「eClass」除了提供网上教学之外，还有行政及通讯等功能，在暂停服务期间，学校须通知家长暂停缴费和以人手操作。
+
+翻查资料，警务处曾公布，单是 10月和 11月，当局录得 68宗系统入侵或勒索软件攻击，几乎等於今年首九个月的总和；另外，私隐专员公署亦通报，今年头十一个月，署方共接获 171宗黑客入侵造成的资料外泄事故，按年倍增；当中尤以 10月和11月的个案更是急增，单是这两个月便有77宗黑客入侵的资料外泄个案。
+
+资安问题日益严重，与AI有关。Fortinet香港及蒙古区总经理冯家健在传媒聚会上表示，在AI 协助下，漏洞攻击套件的制作与发动周期已从过往的数月丶数周，缩短至数日甚至是24小时之内。
+
+至於香港资安事件频生，冯家健相信，与第三方供应商有关。相较於其他市场，香港企业普遍倾向将网站及应用程式开发外判予第三方服务商，而非建立内部技术团队，但外判商往往侧重介面设计与业务功能，忽视了底层的安全架构与程式码审查，当缺乏严格资安检测与防护管控，外判系统便成为黑客入侵企业数据库的突破口。
+
+他又说，黑客的重心已逐渐转向偷取个人丶甚至是AI的身份，针对可信存取作出攻击，并且以程式码与应用程式介面(API，Application Programming Interface)入侵企业，他敦促企业增加存取资料限制，让第三方无法轻易取得公司数据资产。
+
+展望未来一年，Fortinet北亚区首席信息安全官邝伟基建议，防护重点在於身份识别与企业营运就绪程度(面对突发AI攻击并维持正常运作)，在後者，香港企业营运在应用AI方面仍未准备就绪，呼吁各公司应该重新设计应变与修复执行手册，以压缩资安事件的处理时间。
+
+標籤：台湾、香港、网络袭击、港台
+
+
+---
 ### 黄仁勋缺席特朗普晚宴，美议员促收紧对华AI芯片出口管制
 
 *2026-12-15 20:50｜华盛顿特约记者 陈米亚*
@@ -6,7 +42,7 @@
 
 发表时间： 15/12/2026 - 21:50
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6ea12d04-edce-11f1-8554-7f8fe5b7a3f8%2Fw%3A1024%2Fp%3A16x9%2F2026-11-23T141712Z-473099447-RC27ZNA7H9F2-RTRMADP-3-NVIDIA-CEO.jpg&q=75" alt="特朗普和黄仁勋"></div><p align="center"><em>特朗普和黄仁勋</em></p>
+<div align="center"><img src="https://s.rfi.fr/media/display/6ea12d04-edce-11f1-8554-7f8fe5b7a3f8/w:1024/p:16x9/2026-11-23T141712Z-473099447-RC27ZNA7H9F2-RTRMADP-3-NVIDIA-CEO.jpg" alt="特朗普和黄仁勋"></div><p align="center"><em>特朗普和黄仁勋</em></p>
 
 特朗普和黄仁勋 REUTERS - Evan Vucci
 
@@ -40,13 +76,13 @@
 
 *2026-12-15 23:45｜阿曼亭*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1b72e81a-7001-11ed-8e4b-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E5%2588%2586%25E6%259E%2590-analysedelactualite.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/1b72e81a-7001-11ed-8e4b-005056bfb2b6/w:480/p:1x1/carre-3000-%E8%A6%81%E9%97%BB%E5%88%86%E6%9E%90-analysedelactualite.jpg?w=1200&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 16/12/2026 - 00:45
 
 欢迎收听要闻分析节目，本次节目的主题是看G20峰会期间，中国国家主席习近平先后会见欧盟委员会主席冯德莱恩、欧洲理事会主席科斯塔和法国总统马克龙。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F5b6563da-0db7-11ea-999e-005056bfe576%2Fw%3A1024%2Fp%3A16x9%2Fyao_wen_fen_xi_wb161920-rfi-cn-20150123_news-politics_cartouche.jpg&q=75" alt="要闻分析"></div><p align="center"><em>要闻分析</em></p>
+<div align="center"><img src="https://s.rfi.fr/media/display/5b6563da-0db7-11ea-999e-005056bfe576/w:1024/p:16x9/yao_wen_fen_xi_wb161920-rfi-cn-20150123_news-politics_cartouche.jpg" alt="要闻分析"></div><p align="center"><em>要闻分析</em></p>
 
 要闻分析 RFI
 
@@ -92,7 +128,7 @@
 
 发表时间： 15/12/2026 - 21:15 更改时间： 15/12/2026 - 21:18
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F3602c8c2-f8b9-11f1-afe2-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2FAP26349674296453.jpg&q=75" alt="2026年12月15日星期二，在迈阿密举行的二十国集团（G20）峰会结束后，俄罗斯外交部长谢尔盖·拉夫罗夫向记者发表讲话。"></div><p align="center"><em>2026年12月15日星期二，在迈阿密举行的二十国集团（G20）峰会结束后，俄罗斯外交部长谢尔盖·拉夫罗夫向记者发表讲话。</em></p>
+<div align="center"><img src="https://s.rfi.fr/media/display/3602c8c2-f8b9-11f1-afe2-b345180e84f4/w:1024/p:16x9/AP26349674296453.jpg" alt="2026年12月15日星期二，在迈阿密举行的二十国集团（G20）峰会结束后，俄罗斯外交部长谢尔盖·拉夫罗夫向记者发表讲话。"></div><p align="center"><em>2026年12月15日星期二，在迈阿密举行的二十国集团（G20）峰会结束后，俄罗斯外交部长谢尔盖·拉夫罗夫向记者发表讲话。</em></p>
 
 2026年12月15日星期二，在迈阿密举行的二十国集团（G20）峰会结束后，俄罗斯外交部长谢尔盖·拉夫罗夫向记者发表讲话。 © AP Photo/Rebecca Blackwell - Rebecca Blackwell
 
@@ -116,7 +152,7 @@
 
 发表时间： 15/12/2026 - 21:12 更改时间： 15/12/2026 - 21:17
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F2dccd1dc-f4ba-11f1-874d-efe0e62d6892%2Fw%3A1024%2Fp%3A16x9%2FAP-Markus-Schreiber-1.jpg&q=75" alt="2026年12月10日星期四，德国东部萨克森-安哈尔特州新当选州长、极右翼政党“德国选择党”（AfD）成员乌尔里希·齐格蒙德抵达德国联邦议院上院（联邦参议院），参加在柏林举行的联邦州长会议，并在抵达时接受媒体采访。"></div><p align="center"><em>2026年12月10日星期四，德国东部萨克森-安哈尔特州新当选州长、极右翼政党“德国选择党”（AfD）成员乌尔里希·齐格蒙德抵达德国联邦议院上院（联邦参议院），参加在柏林举行的联邦州长会议，并在抵达时接受媒体采访。</em></p>
+<div align="center"><img src="https://s.rfi.fr/media/display/2dccd1dc-f4ba-11f1-874d-efe0e62d6892/w:1024/p:16x9/AP-Markus-Schreiber-1.jpg" alt="2026年12月10日星期四，德国东部萨克森-安哈尔特州新当选州长、极右翼政党“德国选择党”（AfD）成员乌尔里希·齐格蒙德抵达德国联邦议院上院（联邦参议院），参加在柏林举行的联邦州长会议，并在抵达时接受媒体采访。"></div><p align="center"><em>2026年12月10日星期四，德国东部萨克森-安哈尔特州新当选州长、极右翼政党“德国选择党”（AfD）成员乌尔里希·齐格蒙德抵达德国联邦议院上院（联邦参议院），参加在柏林举行的联邦州长会议，并在抵达时接受媒体采访。</em></p>
 
 2026年12月10日星期四，德国东部萨克森-安哈尔特州新当选州长、极右翼政党“德国选择党”（AfD）成员乌尔里希·齐格蒙德抵达德国联邦议院上院（联邦参议院），参加在柏林举行的联邦州长会议，并在抵达时接受媒体采访。 AP Photo/Markus Schreiber - Markus Schreiber
 
@@ -138,7 +174,7 @@
 
 发表时间： 15/12/2026 - 20:58 更改时间： 16/12/2026 - 00:43
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F85f71d62-b5e1-11f1-a6b1-4d220c210a04%2Fw%3A1024%2Fp%3A16x9%2FAP26146481253686.jpg&q=75" alt="新生儿，示意图"></div><p align="center"><em>新生儿，示意图</em></p>
+<div align="center"><img src="https://s.rfi.fr/media/display/85f71d62-b5e1-11f1-a6b1-4d220c210a04/w:1024/p:16x9/AP26146481253686.jpg" alt="新生儿，示意图"></div><p align="center"><em>新生儿，示意图</em></p>
 
 新生儿，示意图 AP Photo/Evgeniy Maloletka - Evgeniy Maloletka
 
@@ -168,7 +204,7 @@
 
 发表时间： 15/12/2026 - 20:06 更改时间： 15/12/2026 - 20:07
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fc0dd42b8-ef33-11f1-bf25-bb901a9e300d%2Fw%3A1024%2Fp%3A16x9%2FCPI-IMG-E3561.jpg&q=75" alt="2026年11月23日，国际刑事法院的主入口。"></div><p align="center"><em>2026年11月23日，国际刑事法院的主入口。</em></p>
+<div align="center"><img src="https://s.rfi.fr/media/display/c0dd42b8-ef33-11f1-bf25-bb901a9e300d/w:1024/p:16x9/CPI-IMG-E3561.jpg" alt="2026年11月23日，国际刑事法院的主入口。"></div><p align="center"><em>2026年11月23日，国际刑事法院的主入口。</em></p>
 
 2026年11月23日，国际刑事法院的主入口。 © Stéphanie Maupas/RFI
 
@@ -184,29 +220,63 @@
 
 
 ---
-### 欧盟批准特斯拉辅助驾驶系统 全面开放27国使用
+### 印度东部煤矿爆炸　罹难人数增至18死
 
-*2026-12-15 18:48｜娜塔莎*
+*2026-12-16 07:31｜RFI - 法国国际广播电台*
 
-欧盟成员国星期二表决通过，批准特斯拉在欧盟27个成员国推出辅助驾驶系统，为公司拓展欧洲市场铺路。法新社报道，在多数成员国支持下，欧盟委员会预计将于短期内完成正式授权。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
 
-发表时间： 15/12/2026 - 19:48
+（法新社印度阿散索尔16日电） 印度东部一处煤矿日前发生爆炸，当局表示，随着搜救人员寻获更多遗体，死亡人数今天攀升至18人，目前仍有数十名矿工受困地下、下落不明。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1446a81c-f8b8-11f1-9563-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F2026-12-01T084521Z-2086495261-RC2F4EAIVKF6-RTRMADP-3-EUROPE-AUTOS-SALES-TESLA.jpg&q=75" alt="资料图片：2025年4月24日，在法国巴黎附近的瓦朗顿，特斯拉电动汽车陈列在该公司的一处交付中心内。"></div><p align="center"><em>资料图片：2025年4月24日，在法国巴黎附近的瓦朗顿，特斯拉电动汽车陈列在该公司的一处交付中心内。</em></p>
+发表时间： 16/12/2026 - 08:31
 
-资料图片：2025年4月24日，在法国巴黎附近的瓦朗顿，特斯拉电动汽车陈列在该公司的一处交付中心内。 © Benoit Tessier, Reuters
+根据矿场业者说法，西孟加拉邦（West Bengal）奇纳库里（Chinakuri）煤矿13日深夜在开采过程中，甲烷气体累积引发爆炸，58名矿工因此受困地下。
 
-特斯拉随后在社交平台X表示，软件已经准备就绪，只待欧盟正式公布批准后，即可陆续在欧洲推出。
+法新社记者在现场目击，死者遗体被装入白色尸袋，随后送往附近的医疗机构。
 
-这套名为“Tesla Assisted Driving”的系统，可协助车辆完成转向、刹车、路线导航及停车等操作，但驾驶人必须全程保持注意，并随时准备接管车辆，因此并非完全自动驾驶。
+焦急等待亲人消息的家属悲痛表示，当局不允许他们查看遗体。
 
-此前，荷兰、意大利、比利时、芬兰等十多个欧盟国家已分别批准相关技术，如今获欧盟层级放行后，可扩展至整个欧盟市场。
+拥有这处煤矿的国营企业东方煤田有限公司（Eastern Coalfields Limited）表示，搜救人员今天再寻获10具遗体。这处煤矿位于工业城市阿散索尔（Asansol）附近。
 
-据法新社报道，这项服务需额外付费，例如在意大利，每月订阅费用为99欧元。系统利用人工智能分析全球超过600万辆特斯拉车辆的数据进行持续学习，目前已在美国、加拿大、澳洲及韩国等多个国家使用。
+东方煤田在声明中说：「（搜救人员）又在矿坑内发现10具遗体，罹难人数目前累计18人。」
 
-分析认为，这次批准将为自动驾驶技术在欧洲树立新标准，也可能让其他车厂未来申请类似技术时更加顺利。特斯拉执行长马斯克过去曾多次批评欧盟监管过于严格，认为阻碍新科技发展。
+东方煤田表示，事故发生时共有58名工人在矿坑内，修正先前估计的57人，意味仍有40人下落不明。
 
-標籤：汽车、欧洲联盟、欧洲
+公司指出，目前已将8具遗体移出矿坑，搜救人员正设法将另外10具遗体运至地面。
+
+由于矿坑内温度极高且充斥有毒气体，包括军方人员在内的搜救团队难以接近受困矿工。
+
+西孟加拉邦官员艾德希卡里（Suvendu Adhikari）说，负责营运这座煤矿的私人公司有一名主管和一名员工被捕。
+
+自2022年以来，印度各地已发生144起采矿事故，造成至少172人死亡。
+
+奇纳库里煤矿过去也曾发生印度史上最严重的矿灾之一，1958年的一场爆炸造成至少175人罹难。
+
+
+---
+### 俄乌启动最大规模换俘 俄军仍飞弹袭基辅酿7死
+
+*2026-12-16 07:01｜RFI - 法国国际广播电台*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+
+俄乌启动最大规模换俘 俄军仍飞弹袭基辅酿7死
+
+（法新社基辅15日电） 俄罗斯飞弹攻击造成乌克兰首都基辅至少7人丧生之际，交战双方也在邻国白俄罗斯展开大规模战俘交换，美国特使预计明天造访白俄罗斯。
+
+将 RFI 添加到 Google 收藏夹中
+
+以便在搜索结果中优先显示 RFI 的内容。
+
+基辅市长表示，今晚的弹道飞弹密集攻击还造成12人受伤，并导致基辅部分地区供暖中断，而当时气温已降至摄氏零度以下。
+
+这起攻击发生在两国爆发全面冲突5年以来、规模最大的一场换俘行动首日。
+
+根据俄罗斯国防部，交战双方各自交换500名战俘。
+
+乌克兰总统泽伦斯基（Volodymyr Zelenskyy）也证实获释返国的乌克兰战俘中，有些人自2022年俄罗斯发动全面入侵以来便一直遭到监禁。
+
+美国特使魏科夫（Steve Witkoff）与库许纳（Jared Kushner）表示，他们明天将前往白俄罗斯监督这次换俘行动。川普的女婿库许纳说，他们希望最终能促成3400名战俘获释。
 
 
 ---
@@ -312,45 +382,29 @@ Grail表示，这项检测的定价将立即从949美元（约新台币3万1430�
 
 
 ---
-### 甘肃地震 日相高市在G20向习近平表达慰问
+### 欧盟批准特斯拉辅助驾驶系统 全面开放27国使用
 
-*2026-12-16 05:31｜RFI - 法国国际广播电台*
+*2026-12-15 18:48｜娜塔莎*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+欧盟成员国星期二表决通过，批准特斯拉在欧盟27个成员国推出辅助驾驶系统，为公司拓展欧洲市场铺路。法新社报道，在多数成员国支持下，欧盟委员会预计将于短期内完成正式授权。
 
-甘肃地震 日相高市在G20向习近平表达慰问
+发表时间： 15/12/2026 - 19:48
 
-（法新社迈阿密15日电） 日相高市早苗这次出席美国G20期间，连续两天接触中国国家主席习近平。她表示，向习近平慰问甘肃省近期的地震灾情。
+<div align="center"><img src="https://s.rfi.fr/media/display/1446a81c-f8b8-11f1-9563-93f4f5b28d02/w:1024/p:16x9/2026-12-01T084521Z-2086495261-RC2F4EAIVKF6-RTRMADP-3-EUROPE-AUTOS-SALES-TESLA.jpg" alt="资料图片：2025年4月24日，在法国巴黎附近的瓦朗顿，特斯拉电动汽车陈列在该公司的一处交付中心内。"></div><p align="center"><em>资料图片：2025年4月24日，在法国巴黎附近的瓦朗顿，特斯拉电动汽车陈列在该公司的一处交付中心内。</em></p>
 
-将 RFI 添加到 Google 收藏夹中
+资料图片：2025年4月24日，在法国巴黎附近的瓦朗顿，特斯拉电动汽车陈列在该公司的一处交付中心内。 © Benoit Tessier, Reuters
 
-以便在搜索结果中优先显示 RFI 的内容。
+特斯拉随后在社交平台X表示，软件已经准备就绪，只待欧盟正式公布批准后，即可陆续在欧洲推出。
 
-关于与习近平短暂交谈，高市今天表示，「昨天就再度见面寒暄的同时，也就中国发生地震表达慰问。今天上午也询问受灾后的情况，询问是否需要日本提供援助。而习主席就慰问表达谢意的同时，说明救灾情况。」
+这套名为“Tesla Assisted Driving”的系统，可协助车辆完成转向、刹车、路线导航及停车等操作，但驾驶人必须全程保持注意，并随时准备接管车辆，因此并非完全自动驾驶。
 
-高市接着表示，「日中关系有长年的累积，将全面推动战略性互惠关系的同时，试图就共同的课题交换意见，推动对话以维护双方的国家利益，将持续构筑建设性且稳定的关系」。
+此前，荷兰、意大利、比利时、芬兰等十多个欧盟国家已分别批准相关技术，如今获欧盟层级放行后，可扩展至整个欧盟市场。
 
-尽管双方短暂的交谈似乎聚焦在地震灾情，却仍是中日罕见的高层互动。因为中日关系因高市去年在国会有关「台湾有事」的发言，引发北京当局强烈不满，使两国关系近期恶化。
+据法新社报道，这项服务需额外付费，例如在意大利，每月订阅费用为99欧元。系统利用人工智能分析全球超过600万辆特斯拉车辆的数据进行持续学习，目前已在美国、加拿大、澳洲及韩国等多个国家使用。
 
+分析认为，这次批准将为自动驾驶技术在欧洲树立新标准，也可能让其他车厂未来申请类似技术时更加顺利。特斯拉执行长马斯克过去曾多次批评欧盟监管过于严格，认为阻碍新科技发展。
 
----
-### 日相高市:川普承诺协助敦促俄放日本记者
-
-*2026-12-16 05:31｜RFI - 法国国际广播电台*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
-
-（法新社迈阿密15日电） 日相高市早苗与美国总统川普今天在美国G20场边举行领袖会谈。高市表示，已经请美方协助日本记者被俄国拘留一事。
-
-将 RFI 添加到 Google 收藏夹中
-
-以便在搜索结果中优先显示 RFI 的内容。
-
-日本「北海道新闻」记者今井裕纪被俄罗斯当局怀疑从事间谍活动，今年10月起持续被莫斯科当局拘留。
-
-高市表市，也在这场会谈请川普协助敦促俄国尽早释放今井裕纪。
-
-高市表示，川普回答「会妥善因应」。高市在之后的记者会表示，「我获得正面的答覆，对方确实愿意提供协助。」
+標籤：汽车、欧洲联盟、欧洲
 
 
 ---
@@ -362,7 +416,7 @@ Grail表示，这项检测的定价将立即从949美元（约新台币3万1430�
 
 发表时间： 15/12/2026 - 19:41 更改时间： 15/12/2026 - 19:44
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F69a9fde4-f6c5-11f1-b646-2733bb4eb9ba%2Fw%3A1024%2Fp%3A16x9%2FAFP-20261212-AA-13122026-3084624-v1-MidRes-MemorialSetUpForJackyLiangAtFortHami.jpg&q=75" alt="2026年12月12日，一名女子在纽约布鲁克林汉密尔顿堡公园大道地铁站献花，悼念华裔主厨梁杰基——他于12月4日因在该站遭遇袭击而身亡。"></div><p align="center"><em>2026年12月12日，一名女子在纽约布鲁克林汉密尔顿堡公园大道地铁站献花，悼念华裔主厨梁杰基——他于12月4日因在该站遭遇袭击而身亡。</em></p>
+<div align="center"><img src="https://s.rfi.fr/media/display/69a9fde4-f6c5-11f1-b646-2733bb4eb9ba/w:1024/p:16x9/AFP-20261212-AA-13122026-3084624-v1-MidRes-MemorialSetUpForJackyLiangAtFortHami.jpg" alt="2026年12月12日，一名女子在纽约布鲁克林汉密尔顿堡公园大道地铁站献花，悼念华裔主厨梁杰基——他于12月4日因在该站遭遇袭击而身亡。"></div><p align="center"><em>2026年12月12日，一名女子在纽约布鲁克林汉密尔顿堡公园大道地铁站献花，悼念华裔主厨梁杰基——他于12月4日因在该站遭遇袭击而身亡。</em></p>
 
 2026年12月12日，一名女子在纽约布鲁克林汉密尔顿堡公园大道地铁站献花，悼念华裔主厨梁杰基——他于12月4日因在该站遭遇袭击而身亡。 © OLGA FEDOROVA / Anadolu via AFP
 
@@ -384,7 +438,7 @@ Grail表示，这项检测的定价将立即从949美元（约新台币3万1430�
 
 发表时间： 15/12/2026 - 19:22
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F78777662-f8b4-11f1-9ebb-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2F2026-12-12T100005Z-777923509-RC2NFGAQZQCD-RTRMADP-3-NVIDIA-CEO-ALICE.jpg&q=75" alt="资料图片：在这张摄于2025年8月27日的插图中，可见英伟达（Nvidia）的标志、计算机芯片以及一个3D打印的机器人手模型。"></div><p align="center"><em>资料图片：在这张摄于2025年8月27日的插图中，可见英伟达（Nvidia）的标志、计算机芯片以及一个3D打印的机器人手模型。</em></p>
+<div align="center"><img src="https://s.rfi.fr/media/display/78777662-f8b4-11f1-9ebb-dda51d11c6f2/w:1024/p:16x9/2026-12-12T100005Z-777923509-RC2NFGAQZQCD-RTRMADP-3-NVIDIA-CEO-ALICE.jpg" alt="资料图片：在这张摄于2025年8月27日的插图中，可见英伟达（Nvidia）的标志、计算机芯片以及一个3D打印的机器人手模型。"></div><p align="center"><em>资料图片：在这张摄于2025年8月27日的插图中，可见英伟达（Nvidia）的标志、计算机芯片以及一个3D打印的机器人手模型。</em></p>
 
 资料图片：在这张摄于2025年8月27日的插图中，可见英伟达（Nvidia）的标志、计算机芯片以及一个3D打印的机器人手模型。 © Dado Ruvic, Reuters
 
@@ -410,7 +464,7 @@ CBS News报道，这些晶片据称用于多个国防项目，包括核武研发
 
 发表时间： 15/12/2026 - 18:57 更改时间： 15/12/2026 - 18:59
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fe90f3f0a-f8ae-11f1-8081-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2026-12-15T173711Z-1136099216-RC2H8PAV90MF-RTRMADP-3-G20-SUMMIT.jpg&q=75" alt="12月15日，在二十国集团领导人峰会期间，美国总统特朗普与中国外交部长王毅在以能源领域为议题的第二次全体会议上，于中国国家主席习近平身旁进行交谈。"></div><p align="center"><em>12月15日，在二十国集团领导人峰会期间，美国总统特朗普与中国外交部长王毅在以能源领域为议题的第二次全体会议上，于中国国家主席习近平身旁进行交谈。</em></p>
+<div align="center"><img src="https://s.rfi.fr/media/display/e90f3f0a-f8ae-11f1-8081-216aed18483f/w:1024/p:16x9/2026-12-15T173711Z-1136099216-RC2H8PAV90MF-RTRMADP-3-G20-SUMMIT.jpg" alt="12月15日，在二十国集团领导人峰会期间，美国总统特朗普与中国外交部长王毅在以能源领域为议题的第二次全体会议上，于中国国家主席习近平身旁进行交谈。"></div><p align="center"><em>12月15日，在二十国集团领导人峰会期间，美国总统特朗普与中国外交部长王毅在以能源领域为议题的第二次全体会议上，于中国国家主席习近平身旁进行交谈。</em></p>
 
 12月15日，在二十国集团领导人峰会期间，美国总统特朗普与中国外交部长王毅在以能源领域为议题的第二次全体会议上，于中国国家主席习近平身旁进行交谈。 © 路透社图片
 
@@ -442,7 +496,7 @@ CBS News报道，这些晶片据称用于多个国防项目，包括核武研发
 
 发表时间： 15/12/2026 - 19:03
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fd7efbf12-f8b1-11f1-b132-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F2026-12-15T160403Z-1528250884-RC2E8PA8YCWU-RTRMADP-3-UKRAINE-CRISIS-PRISONERS-EXCHANGE.jpg&q=75" alt="2026年12月15日，在乌克兰某未公开地点，一群裹着国旗的乌克兰战俘在交换后一同归来。"></div><p align="center"><em>2026年12月15日，在乌克兰某未公开地点，一群裹着国旗的乌克兰战俘在交换后一同归来。</em></p>
+<div align="center"><img src="https://s.rfi.fr/media/display/d7efbf12-f8b1-11f1-b132-93f4f5b28d02/w:1024/p:16x9/2026-12-15T160403Z-1528250884-RC2E8PA8YCWU-RTRMADP-3-UKRAINE-CRISIS-PRISONERS-EXCHANGE.jpg" alt="2026年12月15日，在乌克兰某未公开地点，一群裹着国旗的乌克兰战俘在交换后一同归来。"></div><p align="center"><em>2026年12月15日，在乌克兰某未公开地点，一群裹着国旗的乌克兰战俘在交换后一同归来。</em></p>
 
 2026年12月15日，在乌克兰某未公开地点，一群裹着国旗的乌克兰战俘在交换后一同归来。 © Alina Smutko, Reuters
 
@@ -468,7 +522,7 @@ CBS News报道，这些晶片据称用于多个国防项目，包括核武研发
 
 以便在搜索结果中优先显示 RFI 的内容。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fefd1cb04-f8aa-11f1-83c2-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2FCapture-3833.jpg&q=75" alt="日本首相高市早苗于15日在二十国集团峰会会场内，与中国国家主席习近平进行了交谈。"></div><p align="center"><em>日本首相高市早苗于15日在二十国集团峰会会场内，与中国国家主席习近平进行了交谈。</em></p>
+<div align="center"><img src="https://s.rfi.fr/media/display/efd1cb04-f8aa-11f1-83c2-93f4f5b28d02/w:1024/p:16x9/Capture-3833.jpg" alt="日本首相高市早苗于15日在二十国集团峰会会场内，与中国国家主席习近平进行了交谈。"></div><p align="center"><em>日本首相高市早苗于15日在二十国集团峰会会场内，与中国国家主席习近平进行了交谈。</em></p>
 
 日本首相高市早苗于15日在二十国集团峰会会场内，与中国国家主席习近平进行了交谈。 © 网络图片
 
@@ -488,7 +542,7 @@ CBS News报道，这些晶片据称用于多个国防项目，包括核武研发
 
 发表时间： 15/12/2026 - 17:54 更改时间： 15/12/2026 - 18:00
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa5a3288a-f89f-11f1-a5e7-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2FAP26349548224103.jpg&q=75" alt="12月15日，美国总统特朗普在迈阿密举行的二十国集团峰会期间，在一次签字仪式上发表讲话。"></div><p align="center"><em>12月15日，美国总统特朗普在迈阿密举行的二十国集团峰会期间，在一次签字仪式上发表讲话。</em></p>
+<div align="center"><img src="https://s.rfi.fr/media/display/a5a3288a-f89f-11f1-a5e7-93f4f5b28d02/w:1024/p:16x9/AP26349548224103.jpg" alt="12月15日，美国总统特朗普在迈阿密举行的二十国集团峰会期间，在一次签字仪式上发表讲话。"></div><p align="center"><em>12月15日，美国总统特朗普在迈阿密举行的二十国集团峰会期间，在一次签字仪式上发表讲话。</em></p>
 
 12月15日，美国总统特朗普在迈阿密举行的二十国集团峰会期间，在一次签字仪式上发表讲话。 © 美联社图片
 
@@ -512,6 +566,60 @@ CBS News报道，这些晶片据称用于多个国防项目，包括核武研发
 
 
 ---
+### 法国报纸摘要 - G20中国对欧盟态度忽冷忽热！习近平告诉马克龙：在这“关键时刻”做出“正确选择”
+
+*2026-12-15 14:43｜夏榕*
+
+<div align="center"><img src="https://s.rfi.fr/media/display/031d3934-6fff-11ed-95d1-005056a97e36/w:480/p:1x1/carre-3000-%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81-revuedepressefrancaise.jpg" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+
+发表时间： 15/12/2026 - 15:43
+
+周二12月15日出刊的法国主要日报头版关注国内新闻，例如《解放报》推出明年法国总统大选专题。与此同时，各报国际版面持续解析G20迈阿密峰会，《回声报》的迈阿密特派记者发回报道指出，G20峰会间隙，中国对欧盟态度忽冷忽热！
+
+<div align="center"><img src="https://s.rfi.fr/media/display/a68c990c-f87c-11f1-99fd-2f75c4d19738/w:1024/p:16x9/2026-12-15T032723Z-1661940229-RC228PA1PG2C-RTRMADP-3-G20-SUMMIT.jpg" alt="US President Donald Trump, China's President Xi Jinping and French President Emmanuel Macron gather for a family photo session with G20 leaders and their spouses before dinner, on the first day of the G20 Leaders' Summit, at Mar-a-Lago Club in Palm Beach, Florida, US, December 14, 2026."></div><p align="center"><em>US President Donald Trump, China&#x27;s President Xi Jinping and French President Emmanuel Macron gather for a family photo session with G20 leaders and their spouses before dinner, on the first day of the G20 Leaders&#x27; Summit, at Mar-a-Lago Club in Palm Beach, Florida, US, December 14, 2026.</em></p>
+
+US President Donald Trump, China's President Xi Jinping and French President Emmanuel Macron gather for a family photo session with G20 leaders and their spouses before dinner, on the first day of the G20 Leaders' Summit, at Mar-a-Lago Club in Palm Beach, Florida, US, December 14, 2026. REUTERS - Jonathan Ernst
+
+据《回声报》报道，习近平刚抵达迈阿密出席G20峰会，便会见了欧盟领导人，这是双方自2025年以来的首次会晤。中国国家主席表示，中国并非欧盟“问题的根源”，但也承认贸易不平衡的存在。
+
+重启与中国的最高层级对话，以避免G20沦为“G2”——即沦为单纯的中美双边对垒。上周日，在世界二十个最发达经济体于迈阿密举行会议之际，欧盟领导人与习近平的这场会晤可谓押上了重注。
+
+自2025年7月中欧峰会以来，欧盟委员会主席冯德莱恩与欧洲理事会主席科斯塔一直未能与习近平交流，而那次在北京举行的峰会气氛冰冷。一年半过去，紧张气氛依然存在，尽管中方在形式上作出了一些让步，但在立场上寸步不让。
+
+“中国不是欧洲面临的问题的根源，而是可以帮助欧洲解决这些问题的同行伙伴”，中国国家主席对两位欧洲领导人如此表示。言下之意就是：如果欧洲想缩减对华创纪录的贸易逆差，那应该由欧洲自己提升竞争力，而不是像布鲁塞尔数月来一直敦促的那样，要求中国改变其经济模式。
+
+习近平还发出另一警告：“欧盟的‘去风险’战略不应削弱合作，多元化也不应意味着把中国排除在外。”
+
+贸易不平衡，对北京而言只是“暂时的困难”
+
+《回声报》报道强调出，不过，中国最高领导人出现了一个重大转变：他首次使用了“贸易不平衡”一词。这一措辞上的变化并非无足轻重，因为直到此前，中国一直官方否认工业产能过剩的存在。
+
+为解决这一问题，习近平敦促中欧双方共同努力，实现“更高水平、更高质量的平衡”，同时对前景表示乐观。“暂时的困难和问题不会阻碍中欧关系向前发展”，习近平进一步说。
+
+报道指出，这次中欧领导人会晤备受期待，因为它距布鲁塞尔推出新举措仅不到一周，该举措旨在限制欧盟对中国的战略依赖，包括“DiversifyEU”（多元化欧盟）和“ReadyEU”（就绪欧盟）两大方案。这两项新举措本身则是布鲁塞尔与北京达成的一项协议的后续：中国同意减少对欧盟的混合动力汽车出口，这标志着欧盟取得首场胜利。
+
+欧盟方面则表示，建立更加平衡的伙伴关系对“欧中关系的长期稳固至关重要”。在肯定与北京的贸易磋商取得进展的同时，欧洲人要求这些讨论转化为更好的市场准入、公平的竞争条件以及更可靠的供应链。
+
+此外，报道注意到在与德国总理默茨的另一次单独会晤中，习近平表示希望柏林能鼓励欧盟向中国迈出一步。近几个月来，曾经对华相对温和的德国已转向法国的立场，也开始主张贸易再平衡。
+
+为展现善意，北京宣布已将一家德国企业Sindlhauser Materials从其出口管制清单中移除。该企业自去年7月24日起与其他13家欧洲公司一同被列入该清单。对此《回声报》援引一些观察人士和分析人士认为，这一移除决定相当罕见；按中国商务部官方说法，其原因是该企业“已采取主动措施……作出并履行了所要求的承诺”。
+
+习近平告诉马克龙，中国和欧盟必须在这个“关键时刻”做出“正确的选择”
+
+另据《费加罗报》引述法新社报道称，习近平告诉马克龙，中国和欧盟必须在这个“关键时刻”做出“正确的选择”。
+
+这篇报道称，习近平周一在美国举行的二十国集团峰会间隙对法国总统马克龙表示“中欧关系正处于关键时刻，能否做出正确的选择，一个符合当前趋势、符合中欧两国人民利益的选择，将考验双方的战略眼光。”
+
+一个建立在“平等与秩序”基础上的多极世界
+
+法中两位领导人会晤之际，欧盟与中国之间的贸易紧张局势持续升级。自去年以来，贸易逆差已达到每天约10亿欧元，这令欧洲人感到担忧，并对其工业和就业造成了毁灭性打击。
+
+布鲁塞尔与北京就解决中欧关系不平衡问题进行了数月的谈判，同时保留采取行动的权利。双方于10月就中国混合动力汽车进口欧洲达成协议。对此，据中国官媒央视报道，习近平主席表示：“发展中欧健康关系，不仅有利于双方，而且对于构建平等有序的多极世界、维护世界和平稳定也具有重要意义。”
+
+標籤：中国、欧洲联盟、习近平、法国报纸摘要
+
+
+---
 ### 涉受限芯片 阿里合伙人持股公司据报是被美起诉的邵树伟关联公司算力客户
 
 *2026-12-15 14:29｜更新：2026-12-15 15:32｜弗林*
@@ -520,7 +628,7 @@ CBS News报道，这些晶片据称用于多个国防项目，包括核武研发
 
 发表时间： 15/12/2026 - 15:29 更改时间： 15/12/2026 - 16:32
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F9210ed34-e0f3-11f1-87de-f71d22e7fea9%2Fw%3A1024%2Fp%3A16x9%2F2026-11-15T112742Z-1126522605-RC2138A6839V-RTRMADP-3-NVIDIA-CEO.jpg&q=75" alt="2024年6月2日，在2024年台北国际电脑展上，英伟达首席执行官黄仁勋在发表主题演讲后，与中国女商人黄乐打招呼。"></div><p align="center"><em>2024年6月2日，在2024年台北国际电脑展上，英伟达首席执行官黄仁勋在发表主题演讲后，与中国女商人黄乐打招呼。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/9210ed34-e0f3-11f1-87de-f71d22e7fea9/w:1024/p:16x9/2026-11-15T112742Z-1126522605-RC2138A6839V-RTRMADP-3-NVIDIA-CEO.jpg?w=1200&ssl=1&quality=75" alt="2024年6月2日，在2024年台北国际电脑展上，英伟达首席执行官黄仁勋在发表主题演讲后，与中国女商人黄乐打招呼。"></div><p align="center"><em>2024年6月2日，在2024年台北国际电脑展上，英伟达首席执行官黄仁勋在发表主题演讲后，与中国女商人黄乐打招呼。</em></p>
 
 2024年6月2日，在2024年台北国际电脑展上，英伟达首席执行官黄仁勋在发表主题演讲后，与中国女商人黄乐打招呼。 © 路透社图片
 
@@ -586,7 +694,7 @@ CBS News报道，这些晶片据称用于多个国防项目，包括核武研发
 
 发表时间： 15/12/2026 - 16:29 更改时间： 15/12/2026 - 16:30
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Ff1295a72-80ef-11f1-8428-005056a97e36%2Fw%3A1024%2Fp%3A16x9%2F2026-07-16T040506Z-41808582-RC28HKAUMDGD-RTRMADP-3-USA-TRUMP-BRAZIL-TARIFFS.jpg&q=75" alt="美国贸易代表格里尔资料图片"></div><p align="center"><em>美国贸易代表格里尔资料图片</em></p>
+<div align="center"><img src="https://s.rfi.fr/media/display/f1295a72-80ef-11f1-8428-005056a97e36/w:1024/p:16x9/2026-07-16T040506Z-41808582-RC28HKAUMDGD-RTRMADP-3-USA-TRUMP-BRAZIL-TARIFFS.jpg" alt="美国贸易代表格里尔资料图片"></div><p align="center"><em>美国贸易代表格里尔资料图片</em></p>
 
 美国贸易代表格里尔资料图片 © 路透社图片
 
@@ -612,13 +720,13 @@ CBS News报道，这些晶片据称用于多个国防项目，包括核武研发
 
 *2026-12-15 15:23｜林兰*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F34ff26ea-7001-11ed-93fb-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E8%25A7%25A3%25E8%25AF%25B4-nouvellesimportantes.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/34ff26ea-7001-11ed-93fb-005056a90284/w:480/p:1x1/carre-3000-%E8%A6%81%E9%97%BB%E8%A7%A3%E8%AF%B4-nouvellesimportantes.jpg?w=1200&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 15/12/2026 - 16:23
 
 迈阿密20国集团峰会第二天，能源和人工智能成为会议两大重点，这是东道主美国为此次峰会所设立的核心议题。特朗普将呼吁各主要经济体增加能源生产，加强AI创新领域的合作，借此推动全球经济增长。而在峰会接近尾声之际，外界尤其关注中美领导人今天的会晤，在这一两人今年的第四次会晤中，能否就延长即将在1月10日到期的中美贸易休战备受关注。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F4a6630f6-f89b-11f1-ac1f-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2026-12-15T025424Z-853425879-RC218PAN10VN-RTRMADP-3-G20-SUMMIT.jpg&q=75" alt="2026年12月14日，二十国集团（G20）领导人峰会上，美国总统特朗普迎接中国国家主席习近平出席晚宴。"></div><p align="center"><em>2026年12月14日，二十国集团（G20）领导人峰会上，美国总统特朗普迎接中国国家主席习近平出席晚宴。</em></p>
+<div align="center"><img src="https://s.rfi.fr/media/display/4a6630f6-f89b-11f1-ac1f-216aed18483f/w:1024/p:16x9/2026-12-15T025424Z-853425879-RC218PAN10VN-RTRMADP-3-G20-SUMMIT.jpg" alt="2026年12月14日，二十国集团（G20）领导人峰会上，美国总统特朗普迎接中国国家主席习近平出席晚宴。"></div><p align="center"><em>2026年12月14日，二十国集团（G20）领导人峰会上，美国总统特朗普迎接中国国家主席习近平出席晚宴。</em></p>
 
 2026年12月14日，二十国集团（G20）领导人峰会上，美国总统特朗普迎接中国国家主席习近平出席晚宴。 REUTERS - Jonathan Ernst
 
@@ -645,84 +753,6 @@ CBS News报道，这些晶片据称用于多个国防项目，包括核武研发
 除了与习近平的会谈外，周二特朗普还将与亚美尼亚、阿塞拜疆、哈萨克斯坦和乌兹别克斯坦领导人举行联合会晤。此前报道说，他将与这些领导人元首签署宣言，并进一步推进特朗普在白宫主持召开的2025年亚美尼亚-阿塞拜疆和平峰会上，达成“特朗普国际和平与繁荣之路”的区域贸易和运输路线计划。在最近被问及该路线何时完工以及谁将为此出资时，特朗普曾微笑表示说：“我不知道。我只知道他们以我的名字命名它。那是我唯一在乎的事”。
 
 標籤：20国集团、中美关系、特朗普、习近平、国际、要闻解说
-
-
----
-### 法国报纸摘要 - G20中国对欧盟态度忽冷忽热！习近平告诉马克龙：在这个“关键时刻”做出“正确的选择”
-
-*2026-12-15 14:43｜夏榕*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F031d3934-6fff-11ed-95d1-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%25B3%2595%25E5%259B%25BD%25E6%258A%25A5%25E7%25BA%25B8%25E6%2591%2598%25E8%25A6%2581-revuedepressefrancaise.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
-
-发表时间： 15/12/2026 - 15:43
-
-周二12月15日出刊的法国主要日报头版关注国内新闻，例如《解放报》推出明年法国总统大选专题。与此同时，各报国际版面持续解析G20迈阿密峰会，《回声报》的迈阿密特派记者发回报道指出，G20峰会间隙，中国对欧盟态度忽冷忽热！
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa68c990c-f87c-11f1-99fd-2f75c4d19738%2Fw%3A1024%2Fp%3A16x9%2F2026-12-15T032723Z-1661940229-RC228PA1PG2C-RTRMADP-3-G20-SUMMIT.jpg&q=75" alt="US President Donald Trump, China's President Xi Jinping and French President Emmanuel Macron gather for a family photo session with G20 leaders and their spouses before dinner, on the first day of the G20 Leaders' Summit, at Mar-a-Lago Club in Palm Beach, Florida, US, December 14, 2026."></div><p align="center"><em>US President Donald Trump, China&#x27;s President Xi Jinping and French President Emmanuel Macron gather for a family photo session with G20 leaders and their spouses before dinner, on the first day of the G20 Leaders&#x27; Summit, at Mar-a-Lago Club in Palm Beach, Florida, US, December 14, 2026.</em></p>
-
-US President Donald Trump, China's President Xi Jinping and French President Emmanuel Macron gather for a family photo session with G20 leaders and their spouses before dinner, on the first day of the G20 Leaders' Summit, at Mar-a-Lago Club in Palm Beach, Florida, US, December 14, 2026. REUTERS - Jonathan Ernst
-
-据《回声报》报道，习近平刚抵达迈阿密出席G20峰会，便会见了欧盟领导人，这是双方自2025年以来的首次会晤。中国国家主席表示，中国并非欧盟“问题的根源”，但也承认贸易不平衡的存在。
-
-重启与中国的最高层级对话，以避免G20沦为“G2”——即沦为单纯的中美双边对垒。上周日，在世界二十个最发达经济体于迈阿密举行会议之际，欧盟领导人与习近平的这场会晤可谓押上了重注。
-
-自2025年7月中欧峰会以来，欧盟委员会主席冯德莱恩与欧洲理事会主席科斯塔一直未能与习近平交流，而那次在北京举行的峰会气氛冰冷。一年半过去，紧张气氛依然存在，尽管中方在形式上作出了一些让步，但在立场上寸步不让。
-
-“中国不是欧洲面临的问题的根源，而是可以帮助欧洲解决这些问题的同行伙伴”，中国国家主席对两位欧洲领导人如此表示。言下之意就是：如果欧洲想缩减对华创纪录的贸易逆差，那应该由欧洲自己提升竞争力，而不是像布鲁塞尔数月来一直敦促的那样，要求中国改变其经济模式。
-
-习近平还发出另一警告：“欧盟的‘去风险’战略不应削弱合作，多元化也不应意味着把中国排除在外。”
-
-贸易不平衡，对北京而言只是“暂时的困难”
-
-《回声报》报道强调出，不过，中国最高领导人出现了一个重大转变：他首次使用了“贸易不平衡”一词。这一措辞上的变化并非无足轻重，因为直到此前，中国一直官方否认工业产能过剩的存在。
-
-为解决这一问题，习近平敦促中欧双方共同努力，实现“更高水平、更高质量的平衡”，同时对前景表示乐观。“暂时的困难和问题不会阻碍中欧关系向前发展”，习近平进一步说。
-
-报道指出，这次中欧领导人会晤备受期待，因为它距布鲁塞尔推出新举措仅不到一周，该举措旨在限制欧盟对中国的战略依赖，包括“DiversifyEU”（多元化欧盟）和“ReadyEU”（就绪欧盟）两大方案。这两项新举措本身则是布鲁塞尔与北京达成的一项协议的后续：中国同意减少对欧盟的混合动力汽车出口，这标志着欧盟取得首场胜利。
-
-欧盟方面则表示，建立更加平衡的伙伴关系对“欧中关系的长期稳固至关重要”。在肯定与北京的贸易磋商取得进展的同时，欧洲人要求这些讨论转化为更好的市场准入、公平的竞争条件以及更可靠的供应链。
-
-此外，报道注意到在与德国总理默茨的另一次单独会晤中，习近平表示希望柏林能鼓励欧盟向中国迈出一步。近几个月来，曾经对华相对温和的德国已转向法国的立场，也开始主张贸易再平衡。
-
-为展现善意，北京宣布已将一家德国企业Sindlhauser Materials从其出口管制清单中移除。该企业自去年7月24日起与其他13家欧洲公司一同被列入该清单。对此《回声报》援引一些观察人士和分析人士认为，这一移除决定相当罕见；按中国商务部官方说法，其原因是该企业“已采取主动措施……作出并履行了所要求的承诺”。
-
-习近平告诉马克龙，中国和欧盟必须在这个“关键时刻”做出“正确的选择”
-
-另据《费加罗报》引述法新社报道称，习近平告诉马克龙，中国和欧盟必须在这个“关键时刻”做出“正确的选择”。
-
-这篇报道称，习近平周一在美国举行的二十国集团峰会间隙对法国总统马克龙表示“中欧关系正处于关键时刻，能否做出正确的选择，一个符合当前趋势、符合中欧两国人民利益的选择，将考验双方的战略眼光。”
-
-一个建立在“平等与秩序”基础上的多极世界
-
-法中两位领导人会晤之际，欧盟与中国之间的贸易紧张局势持续升级。自去年以来，贸易逆差已达到每天约10亿欧元，这令欧洲人感到担忧，并对其工业和就业造成了毁灭性打击。
-
-布鲁塞尔与北京就解决中欧关系不平衡问题进行了数月的谈判，同时保留采取行动的权利。双方于10月就中国混合动力汽车进口欧洲达成协议。对此，据中国官媒央视报道，习近平主席表示：“发展中欧健康关系，不仅有利于双方，而且对于构建平等有序的多极世界、维护世界和平稳定也具有重要意义。”
-
-標籤：中国、欧洲联盟、习近平、法国报纸摘要
-
-
----
-### 不畏中国报复威胁 欧洲议会议员支持“欧洲制造”等相关规定
-
-*2026-12-15 10:30｜罗拉*
-
-欧盟扩大了欧洲制造”规则的适用范围，允许来自日本和韩国的产品有资格参与欧洲的公共采购并获得各类支持，但在其它战略性领域，只有在欧盟、英国及欧洲自由贸易联盟国家生产的商品，才会被视为“欧洲制造”。
-
-发表时间： 15/12/2026 - 11:30
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Ff057b4d8-d6d9-11f0-b73f-005056bfb2b6%2Fw%3A1024%2Fp%3A16x9%2FUne-rangee-de-sanctions-menace-laccord-dinvestissement-UE-Chine-1-1.png&q=75" alt="欧洲议会议员支持“欧洲制造”等相关规定"></div><p align="center"><em>欧洲议会议员支持“欧洲制造”等相关规定</em></p>
-
-欧洲议会议员支持“欧洲制造”等相关规定 © REUTERS - POOL
-
-欧洲议会议员们周一投票支持了一项旨在限制非欧洲生产的汽车参与欧盟公共采购及获取补贴的计划，尽管面临来自中国的报复威胁，欧盟仍在继续推进其“欧洲制造”法案。
-
-欧洲议会工业、贸易及内部市场委员会通过了相关投票 ，欧盟委员会曾于3月提出一项方案，旨在让欧洲制造商在战略性行业中能更优先地获得公共合同及财政支持。这项立法被称为《工业加速法案》，应对来自中国的竞争，特别是欧洲经济支柱的多个行业受到威胁，预计未来几年仅汽车行业就可能出现数以千计的岗位流失。
-
-欧盟该法案已经引起了北京方面的不满，中方曾威胁称，如果欧盟委员会不撤回该计划，中方将采取报复措施。尽管如此，欧盟的共同立法机构，欧洲议会和欧盟理事会并未受此影响，而是继续推进了该法案的立法工作。
-
-“欧洲制造”法案还针对清洁能源以及铝、钢铁和水泥等高能耗行业等战略性领域，在这些领域，欧洲议会议员决定，初期仅有来自欧盟27个成员国及欧洲自由贸易联盟4个成员国的产品，可被认定为“欧洲制造”。
-
-標籤：中国、欧洲联盟
 
 
 ---
@@ -808,6 +838,30 @@ Podcast © FMM
 
 
 ---
+### 不畏中国报复威胁 欧洲议会议员支持“欧洲制造”等相关规定
+
+*2026-12-15 10:30｜罗拉*
+
+欧盟扩大了欧洲制造”规则的适用范围，允许来自日本和韩国的产品有资格参与欧洲的公共采购并获得各类支持，但在其它战略性领域，只有在欧盟、英国及欧洲自由贸易联盟国家生产的商品，才会被视为“欧洲制造”。
+
+发表时间： 15/12/2026 - 11:30
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Ff057b4d8-d6d9-11f0-b73f-005056bfb2b6%2Fw%3A1024%2Fp%3A16x9%2FUne-rangee-de-sanctions-menace-laccord-dinvestissement-UE-Chine-1-1.png&q=75" alt="欧洲议会议员支持“欧洲制造”等相关规定"></div><p align="center"><em>欧洲议会议员支持“欧洲制造”等相关规定</em></p>
+
+欧洲议会议员支持“欧洲制造”等相关规定 © REUTERS - POOL
+
+欧洲议会议员们周一投票支持了一项旨在限制非欧洲生产的汽车参与欧盟公共采购及获取补贴的计划，尽管面临来自中国的报复威胁，欧盟仍在继续推进其“欧洲制造”法案。
+
+欧洲议会工业、贸易及内部市场委员会通过了相关投票 ，欧盟委员会曾于3月提出一项方案，旨在让欧洲制造商在战略性行业中能更优先地获得公共合同及财政支持。这项立法被称为《工业加速法案》，应对来自中国的竞争，特别是欧洲经济支柱的多个行业受到威胁，预计未来几年仅汽车行业就可能出现数以千计的岗位流失。
+
+欧盟该法案已经引起了北京方面的不满，中方曾威胁称，如果欧盟委员会不撤回该计划，中方将采取报复措施。尽管如此，欧盟的共同立法机构，欧洲议会和欧盟理事会并未受此影响，而是继续推进了该法案的立法工作。
+
+“欧洲制造”法案还针对清洁能源以及铝、钢铁和水泥等高能耗行业等战略性领域，在这些领域，欧洲议会议员决定，初期仅有来自欧盟27个成员国及欧洲自由贸易联盟4个成员国的产品，可被认定为“欧洲制造”。
+
+標籤：中国、欧洲联盟
+
+
+---
 ### 涉转运英伟达芯片 被美起诉商人邵树伟辞去利通电子董事长等职务
 
 *2026-12-15 10:43｜更新：2026-12-15 12:28｜弗林*
@@ -816,7 +870,7 @@ Podcast © FMM
 
 发表时间： 15/12/2026 - 11:43 更改时间： 15/12/2026 - 13:28
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1bcb27f0-f874-11f1-9e71-833189f0ed14%2Fw%3A1024%2Fp%3A16x9%2FCapture-3832.jpg&q=75" alt="美国司法部公布的邵树伟和廖益贤资料图片"></div><p align="center"><em>美国司法部公布的邵树伟和廖益贤资料图片</em></p>
+<div align="center"><img src="https://s.rfi.fr/media/display/1bcb27f0-f874-11f1-9e71-833189f0ed14/w:1024/p:16x9/Capture-3832.jpg" alt="美国司法部公布的邵树伟和廖益贤资料图片"></div><p align="center"><em>美国司法部公布的邵树伟和廖益贤资料图片</em></p>
 
 美国司法部公布的邵树伟和廖益贤资料图片 © 网络图片
 
@@ -852,13 +906,13 @@ Megaspeed曾于上月表示，英伟达首席执行官黄仁勋的婚外情对�
 
 *2026-12-15 14:31｜加拿大特约记者 温晓平*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F99d32f62-6fe8-11ed-9481-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E5%258C%2597%25E7%25BE%258E%25E6%259D%25A5%25E9%25B8%25BF-ameriquedunordord.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://s.rfi.fr/media/display/99d32f62-6fe8-11ed-9481-005056bfb2b6/w:480/p:1x1/carre-3000-%E5%8C%97%E7%BE%8E%E6%9D%A5%E9%B8%BF-ameriquedunordord.jpg" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 15/12/2026 - 15:31
 
 美加贸易战持续近两年，特朗普政府反复加征的关税与主权威胁言论，正从根本上改写北美数十年来高度一体化的消费模式。最新民调与海关数据揭示了一个极具讽刺意味的转折：当华盛顿试图以高墙围堵中国供应链之际，加拿大消费者却用实际行动抛弃美国品牌，当中最大得益者是中国。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F304a57e6-f568-11f1-8370-af8654021c81%2Fw%3A1024%2Fp%3A16x9%2FAP26344573752711.jpg&q=75" alt="2026年12月10日，加拿大总理马克-卡尼与加拿大安全情报局局长丹尼尔·罗杰斯（Daniel Rogers，左）及公共安全部长加里·阿南达桑加里（Gary Anandasangaree）一同出席在渥太华加拿大安全情报局（CSIS）总部举行的新闻发布会。"></div><p align="center"><em>2026年12月10日，加拿大总理马克-卡尼与加拿大安全情报局局长丹尼尔·罗杰斯（Daniel Rogers，左）及公共安全部长加里·阿南达桑加里（Gary Anandasangaree）一同出席在渥太华加拿大安全情报局（CSIS）总部举行的新闻发布会。</em></p>
+<div align="center"><img src="https://s.rfi.fr/media/display/304a57e6-f568-11f1-8370-af8654021c81/w:1024/p:16x9/AP26344573752711.jpg" alt="2026年12月10日，加拿大总理马克-卡尼与加拿大安全情报局局长丹尼尔·罗杰斯（Daniel Rogers，左）及公共安全部长加里·阿南达桑加里（Gary Anandasangaree）一同出席在渥太华加拿大安全情报局（CSIS）总部举行的新闻发布会。"></div><p align="center"><em>2026年12月10日，加拿大总理马克-卡尼与加拿大安全情报局局长丹尼尔·罗杰斯（Daniel Rogers，左）及公共安全部长加里·阿南达桑加里（Gary Anandasangaree）一同出席在渥太华加拿大安全情报局（CSIS）总部举行的新闻发布会。</em></p>
 
 2026年12月10日，加拿大总理马克-卡尼与加拿大安全情报局局长丹尼尔·罗杰斯（Daniel Rogers，左）及公共安全部长加里·阿南达桑加里（Gary Anandasangaree）一同出席在渥太华加拿大安全情报局（CSIS）总部举行的新闻发布会。 Justin Tang/The Canadian Press v - Justin Tang
 
@@ -918,7 +972,7 @@ Megaspeed曾于上月表示，英伟达首席执行官黄仁勋的婚外情对�
 
 发表时间： 15/12/2026 - 11:18 更改时间： 15/12/2026 - 11:19
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6c5c7ea2-f870-11f1-8444-85715af6f68d%2Fw%3A1024%2Fp%3A16x9%2F2026-12-14T171524Z-984914927-RC2T7PA2ST23-RTRMADP-3-G20-SUMMIT-1.jpg&q=75" alt="12月14日，在佛罗里达州多拉尔的特朗普国家多拉尔度假村举行的二十国集团领导人峰会首次全体会议上，俄罗斯总统普京通过远程方式发表讲话，其画面出现在屏幕上；欧盟委员会主席冯德莱恩在一旁注视。"></div><p align="center"><em>12月14日，在佛罗里达州多拉尔的特朗普国家多拉尔度假村举行的二十国集团领导人峰会首次全体会议上，俄罗斯总统普京通过远程方式发表讲话，其画面出现在屏幕上；欧盟委员会主席冯德莱恩在一旁注视。</em></p>
+<div align="center"><img src="https://s.rfi.fr/media/display/6c5c7ea2-f870-11f1-8444-85715af6f68d/w:1024/p:16x9/2026-12-14T171524Z-984914927-RC2T7PA2ST23-RTRMADP-3-G20-SUMMIT-1.jpg" alt="12月14日，在佛罗里达州多拉尔的特朗普国家多拉尔度假村举行的二十国集团领导人峰会首次全体会议上，俄罗斯总统普京通过远程方式发表讲话，其画面出现在屏幕上；欧盟委员会主席冯德莱恩在一旁注视。"></div><p align="center"><em>12月14日，在佛罗里达州多拉尔的特朗普国家多拉尔度假村举行的二十国集团领导人峰会首次全体会议上，俄罗斯总统普京通过远程方式发表讲话，其画面出现在屏幕上；欧盟委员会主席冯德莱恩在一旁注视。</em></p>
 
 12月14日，在佛罗里达州多拉尔的特朗普国家多拉尔度假村举行的二十国集团领导人峰会首次全体会议上，俄罗斯总统普京通过远程方式发表讲话，其画面出现在屏幕上；欧盟委员会主席冯德莱恩在一旁注视。 © 路透社图片
 
@@ -978,7 +1032,7 @@ Megaspeed曾于上月表示，英伟达首席执行官黄仁勋的婚外情对�
 
 发表时间： 15/12/2026 - 09:50
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Ffa0a8592-ecdb-11f0-b49c-005056bf30b7%2Fw%3A1024%2Fp%3A16x9%2F2025-12-31T011553Z-827378250-RC2NFGAYZT27-RTRMADP-3-BYTEDANCE-NVIDIA-CHIPS.jpg&q=75" alt="Illustration shows Nvidia logo and Chinese flag"></div><p align="center"><em>Illustration shows Nvidia logo and Chinese flag</em></p>
+<div align="center"><img src="https://s.rfi.fr/media/display/fa0a8592-ecdb-11f0-b49c-005056bf30b7/w:1024/p:16x9/2025-12-31T011553Z-827378250-RC2NFGAYZT27-RTRMADP-3-BYTEDANCE-NVIDIA-CHIPS.jpg" alt="Illustration shows Nvidia logo and Chinese flag"></div><p align="center"><em>Illustration shows Nvidia logo and Chinese flag</em></p>
 
 Illustration shows Nvidia logo and Chinese flag REUTERS - Dado Ruvic
 
@@ -1008,7 +1062,7 @@ Illustration shows Nvidia logo and Chinese flag REUTERS - Dado Ruvic
 
 发表时间： 15/12/2026 - 08:41
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Ff503d702-f85a-11f1-854a-69cf48cc74da%2Fw%3A1024%2Fp%3A16x9%2F2026-12-14T162046Z-280028481-RC2S7PAHMV88-RTRMADP-3-G20-SUMMIT.jpg&q=75" alt="Japan's Prime Minister Sanae Takaichi, British Prime Minister Andy Burnham, China's President Xi Jinping, and US President Donald Trump attend the first plenary session at the G20 Leaders' Summit at Trump National Doral resort in Doral, Florida, a suburb of Miami, on December 14, 2026."></div><p align="center"><em>Japan&#x27;s Prime Minister Sanae Takaichi, British Prime Minister Andy Burnham, China&#x27;s President Xi Jinping, and US President Donald Trump attend the first plenary session at the G20 Leaders&#x27; Summit at Trump National Doral resort in Doral, Florida, a suburb of Miami, on December 14, 2026.</em></p>
+<div align="center"><img src="https://s.rfi.fr/media/display/f503d702-f85a-11f1-854a-69cf48cc74da/w:1024/p:16x9/2026-12-14T162046Z-280028481-RC2S7PAHMV88-RTRMADP-3-G20-SUMMIT.jpg" alt="Japan's Prime Minister Sanae Takaichi, British Prime Minister Andy Burnham, China's President Xi Jinping, and US President Donald Trump attend the first plenary session at the G20 Leaders' Summit at Trump National Doral resort in Doral, Florida, a suburb of Miami, on December 14, 2026."></div><p align="center"><em>Japan&#x27;s Prime Minister Sanae Takaichi, British Prime Minister Andy Burnham, China&#x27;s President Xi Jinping, and US President Donald Trump attend the first plenary session at the G20 Leaders&#x27; Summit at Trump National Doral resort in Doral, Florida, a suburb of Miami, on December 14, 2026.</em></p>
 
 Japan's Prime Minister Sanae Takaichi, British Prime Minister Andy Burnham, China's President Xi Jinping, and US President Donald Trump attend the first plenary session at the G20 Leaders' Summit at Trump National Doral resort in Doral, Florida, a suburb of Miami, on December 14, 2026. via REUTERS - OLI SCARFF
 
@@ -1033,40 +1087,6 @@ Japan's Prime Minister Sanae Takaichi, British Prime Minister Andy Burnham, Chin
 日本外相茂木敏充也向中国外交部长王毅致慰问函。
 
 標籤：高市早苗、亚洲
-
-
----
-### 德国外长：“欧洲人应敦促中国利用其对莫斯科的影响力”
-
-*2026-12-15 08:43｜柏林特约记者 丹兰*
-
-据德国《时代周报》和《世界报》报道，德国外长约翰·瓦德富尔欧洲要求欧洲各国共同敦促中国对莫斯科施加影响，以结束乌克兰战争。他还呼吁欧洲各国继续团结一致，坚定支持乌克兰。
-
-发表时间： 15/12/2026 - 09:43
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Ff17a5ff4-f0dd-11f1-9bee-bb901a9e300d%2Fw%3A1024%2Fp%3A16x9%2F2026-12-03T164614Z-148962279-RC2G0PAE1985-RTRMADP-3-EUROPE-SECURITY-GERMANY-BRITAIN.jpg&q=75" alt="2026年12月3日，德国外交部长约翰·瓦德富尔在柏林举行的新闻发布会上发言。"></div><p align="center"><em>2026年12月3日，德国外交部长约翰·瓦德富尔在柏林举行的新闻发布会上发言。</em></p>
-
-2026年12月3日，德国外交部长约翰·瓦德富尔在柏林举行的新闻发布会上发言。 © 路透社图片
-
-在欧盟各国外长于布鲁塞尔举行磋商之前，瓦德富尔警告：乌克兰和俄罗斯军队都将面临“一个艰难的冬天，也将是一个伤亡惨重的冬天。”他还说：“俄罗斯军队不断向乌克兰发起进攻，但却没有取得真正的战果。继续这场战争毫无意义。对侵略者采取绥靖政策，从来都不会带来好结果。因此，我们在这个问题上的立场非常明确。我认为，我们欧洲各国应该共同呼吁中国，切实运用自身的国际地位和影响力，向莫斯科施加影响。”
-
-瓦德富尔在接受德国《明镜周刊》采访时表示，普京拒绝参加未来几周举行的二十国集团（G20）峰会，在他看来，这意味着“普京目前并没有谈判的意愿”。他说：“参加这一峰会本来会迫使普京表明自己的立场，并对开启谈判持开放态度。”因此，潜在的和平进程将会持续更长时间。瓦德富尔警告说，这将导致更多本来可以避免的人员伤亡。他说：“这个冬天对乌克兰来说将十分艰难，对俄罗斯军队来说也一样。他们的损失极其惨重：目前每个月有7万名年轻人被打死或重伤。”
-
-尽管如此，瓦德富尔仍然坚持继续推进由美国谈判代表史蒂夫·威特科夫（Steve Witkoff）和贾里德·库什纳（Jared Kushner）斡旋的谈判。他说：“外交努力从来不是毫无意义的。它并不总能立即取得成功。与乌克兰和美国的会谈已经取得了一些成果。对于如何与莫斯科展开谈判，我们已经形成了共同的设想。”
-
-为了确保乌克兰能够熬过这个冬天，瓦德富尔表示：“我们必须竭尽全力保障当地民众的日常生活：提供住所、集装箱式临时住房、电力、供水和供暖。凡是我们能够提供的物资，我们都会尽力提供。”他指出，11月底在柏林举行的“意愿联盟”（Coalition of the Willing）会议对此具有重要意义。
-
-瓦德富尔还强调，武器援助仍然不可或缺。他说：“我们与欧盟委员会以及其他国家一道，继续帮助乌克兰维持防御能力，并确保其有能力为此提供资金。普京不可能通过军事手段改善自己在谈判中的地位。”
-
-瓦德富尔要求中国对普京施加更大压力。在瓦德富尔看来，中国在推动结束乌克兰战争的努力中具有特殊的重要性。他说：“中国影响俄罗斯的手段比其他任何国家都多。”他在访华期间的会谈中也明确表达了这一观点。上周一，瓦德富尔在北京会见了中国外长王毅、商务部长王文涛，以及中共中央对外联络部部长刘海星。
-
-瓦德富尔表示：“中国有理由期待我们以建设性的方式发展与中华人民共和国的关系。我们对此持开放态度，包括在贸易政策方面。但这种关系不能是一条单行道。”他接着说：“中国必须考虑我们的核心利益。其中就包括要求俄罗斯结束这场战争。我们期待北京终于能够向普京发出一个明确的信息。”
-
-在谈到向俄罗斯武器系统提供零部件的中国企业时，瓦德富尔表示，与中国保持对话的一个优势在于，“双方都能够非常坦诚地进行交流”。他说：“我不会回避任何议题。最有效的方式是以保密的形式进行这类谈话。但有一点是明确的：这些供应行为与我们的利益相悖。”欧盟已经对那些助长俄罗斯侵略战争的企业实施了制裁，而且不论这些企业注册在哪个国家，都不会例外。
-
-瓦德富尔表示，他仍然希望以建设性的方式与中国讨论这一问题。他说：“我们无意让局势进一步升级。但是，现在已经是战争的第五年了，而我看不出我们的核心利益得到了尊重。对此，我们过去不会视而不见，今后也绝不会视而不见。”
-
-標籤：德国、中国、俄罗斯、国际
 
 
 ---
@@ -1304,6 +1324,40 @@ printed miniature model of US President Donald Trump, the Vietnam flag and the w
 
 
 ---
+### 德国外长：“欧洲人应敦促中国利用其对莫斯科的影响力”
+
+*2026-12-15 08:43｜柏林特约记者 丹兰*
+
+据德国《时代周报》和《世界报》报道，德国外长约翰·瓦德富尔欧洲要求欧洲各国共同敦促中国对莫斯科施加影响，以结束乌克兰战争。他还呼吁欧洲各国继续团结一致，坚定支持乌克兰。
+
+发表时间： 15/12/2026 - 09:43
+
+<div align="center"><img src="https://s.rfi.fr/media/display/f17a5ff4-f0dd-11f1-9bee-bb901a9e300d/w:1024/p:16x9/2026-12-03T164614Z-148962279-RC2G0PAE1985-RTRMADP-3-EUROPE-SECURITY-GERMANY-BRITAIN.jpg" alt="2026年12月3日，德国外交部长约翰·瓦德富尔在柏林举行的新闻发布会上发言。"></div><p align="center"><em>2026年12月3日，德国外交部长约翰·瓦德富尔在柏林举行的新闻发布会上发言。</em></p>
+
+2026年12月3日，德国外交部长约翰·瓦德富尔在柏林举行的新闻发布会上发言。 © 路透社图片
+
+在欧盟各国外长于布鲁塞尔举行磋商之前，瓦德富尔警告：乌克兰和俄罗斯军队都将面临“一个艰难的冬天，也将是一个伤亡惨重的冬天。”他还说：“俄罗斯军队不断向乌克兰发起进攻，但却没有取得真正的战果。继续这场战争毫无意义。对侵略者采取绥靖政策，从来都不会带来好结果。因此，我们在这个问题上的立场非常明确。我认为，我们欧洲各国应该共同呼吁中国，切实运用自身的国际地位和影响力，向莫斯科施加影响。”
+
+瓦德富尔在接受德国《明镜周刊》采访时表示，普京拒绝参加未来几周举行的二十国集团（G20）峰会，在他看来，这意味着“普京目前并没有谈判的意愿”。他说：“参加这一峰会本来会迫使普京表明自己的立场，并对开启谈判持开放态度。”因此，潜在的和平进程将会持续更长时间。瓦德富尔警告说，这将导致更多本来可以避免的人员伤亡。他说：“这个冬天对乌克兰来说将十分艰难，对俄罗斯军队来说也一样。他们的损失极其惨重：目前每个月有7万名年轻人被打死或重伤。”
+
+尽管如此，瓦德富尔仍然坚持继续推进由美国谈判代表史蒂夫·威特科夫（Steve Witkoff）和贾里德·库什纳（Jared Kushner）斡旋的谈判。他说：“外交努力从来不是毫无意义的。它并不总能立即取得成功。与乌克兰和美国的会谈已经取得了一些成果。对于如何与莫斯科展开谈判，我们已经形成了共同的设想。”
+
+为了确保乌克兰能够熬过这个冬天，瓦德富尔表示：“我们必须竭尽全力保障当地民众的日常生活：提供住所、集装箱式临时住房、电力、供水和供暖。凡是我们能够提供的物资，我们都会尽力提供。”他指出，11月底在柏林举行的“意愿联盟”（Coalition of the Willing）会议对此具有重要意义。
+
+瓦德富尔还强调，武器援助仍然不可或缺。他说：“我们与欧盟委员会以及其他国家一道，继续帮助乌克兰维持防御能力，并确保其有能力为此提供资金。普京不可能通过军事手段改善自己在谈判中的地位。”
+
+瓦德富尔要求中国对普京施加更大压力。在瓦德富尔看来，中国在推动结束乌克兰战争的努力中具有特殊的重要性。他说：“中国影响俄罗斯的手段比其他任何国家都多。”他在访华期间的会谈中也明确表达了这一观点。上周一，瓦德富尔在北京会见了中国外长王毅、商务部长王文涛，以及中共中央对外联络部部长刘海星。
+
+瓦德富尔表示：“中国有理由期待我们以建设性的方式发展与中华人民共和国的关系。我们对此持开放态度，包括在贸易政策方面。但这种关系不能是一条单行道。”他接着说：“中国必须考虑我们的核心利益。其中就包括要求俄罗斯结束这场战争。我们期待北京终于能够向普京发出一个明确的信息。”
+
+在谈到向俄罗斯武器系统提供零部件的中国企业时，瓦德富尔表示，与中国保持对话的一个优势在于，“双方都能够非常坦诚地进行交流”。他说：“我不会回避任何议题。最有效的方式是以保密的形式进行这类谈话。但有一点是明确的：这些供应行为与我们的利益相悖。”欧盟已经对那些助长俄罗斯侵略战争的企业实施了制裁，而且不论这些企业注册在哪个国家，都不会例外。
+
+瓦德富尔表示，他仍然希望以建设性的方式与中国讨论这一问题。他说：“我们无意让局势进一步升级。但是，现在已经是战争的第五年了，而我看不出我们的核心利益得到了尊重。对此，我们过去不会视而不见，今后也绝不会视而不见。”
+
+標籤：德国、中国、俄罗斯、国际
+
+
+---
 ### 特习四次会晤 美料中美贸易休战协议可延长 分析料不延风险上升
 
 *2026-12-15 07:20｜更新：2026-12-15 08:12｜香港特约记者 麦燕庭*
@@ -1312,7 +1366,7 @@ printed miniature model of US President Donald Trump, the Vietnam flag and the w
 
 发表时间： 15/12/2026 - 08:20 更改时间： 15/12/2026 - 09:12
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Ff9a0e0ca-f7dd-11f1-a5b2-af8654021c81%2Fw%3A1024%2Fp%3A16x9%2FAP26348596603417.jpg&q=75" alt="12月14日，在迈阿密特朗普国家多拉尔度假村举行的二十国集团峰会全体会议上，美国总统特朗普在与中国国家主席习近平并肩而坐时发言；他们的对面是加拿大总理卡尼。"></div><p align="center"><em>12月14日，在迈阿密特朗普国家多拉尔度假村举行的二十国集团峰会全体会议上，美国总统特朗普在与中国国家主席习近平并肩而坐时发言；他们的对面是加拿大总理卡尼。</em></p>
+<div align="center"><img src="https://s.rfi.fr/media/display/f9a0e0ca-f7dd-11f1-a5b2-af8654021c81/w:1024/p:16x9/AP26348596603417.jpg" alt="12月14日，在迈阿密特朗普国家多拉尔度假村举行的二十国集团峰会全体会议上，美国总统特朗普在与中国国家主席习近平并肩而坐时发言；他们的对面是加拿大总理卡尼。"></div><p align="center"><em>12月14日，在迈阿密特朗普国家多拉尔度假村举行的二十国集团峰会全体会议上，美国总统特朗普在与中国国家主席习近平并肩而坐时发言；他们的对面是加拿大总理卡尼。</em></p>
 
 12月14日，在迈阿密特朗普国家多拉尔度假村举行的二十国集团峰会全体会议上，美国总统特朗普在与中国国家主席习近平并肩而坐时发言；他们的对面是加拿大总理卡尼。 © 美联社图片
 
@@ -1340,7 +1394,7 @@ printed miniature model of US President Donald Trump, the Vietnam flag and the w
 
 发表时间： 15/12/2026 - 08:15
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F33377c44-f857-11f1-a93f-81092073cb3d%2Fw%3A1024%2Fp%3A16x9%2F15-12-%25E9%25A9%25BB%25E6%25B8%25AF%25E5%2585%25AC%25E5%258F%25B8%25E6%2595%25B0%25E7%259B%25AE%25E8%25BF%259E%25E7%25BB%25AD%25E4%25B8%2589%25E5%25B9%25B4%25E5%2588%259B%25E6%2596%25B0%25E9%25AB%2598-%25E8%2581%2598%25E7%2594%25A8%25E4%25BA%25BA%25E6%2595%25B0%25E5%25A2%259E%25E5%25B9%2585%25E5%2588%2599%25E4%25B8%258D%25E5%258F%258A%25E4%25BC%2581%25E4%25B8%259A%25E6%2595%25B0%25E7%259B%25AE%25E5%25A2%259E%25E5%25B9%2585-%25E7%25BD%2591%25E4%25B8%258A%25E8%25B5%2584%25E6%2596%2599%25E5%259B%25BE%25E7%2589%2587.jpg&q=75" alt="驻港公司数目连续三年创新高，聘用人数增幅则不及企业数目增幅。"></div><p align="center"><em>驻港公司数目连续三年创新高，聘用人数增幅则不及企业数目增幅。</em></p>
+<div align="center"><img src="https://s.rfi.fr/media/display/33377c44-f857-11f1-a93f-81092073cb3d/w:1024/p:16x9/15-12-%E9%A9%BB%E6%B8%AF%E5%85%AC%E5%8F%B8%E6%95%B0%E7%9B%AE%E8%BF%9E%E7%BB%AD%E4%B8%89%E5%B9%B4%E5%88%9B%E6%96%B0%E9%AB%98-%E8%81%98%E7%94%A8%E4%BA%BA%E6%95%B0%E5%A2%9E%E5%B9%85%E5%88%99%E4%B8%8D%E5%8F%8A%E4%BC%81%E4%B8%9A%E6%95%B0%E7%9B%AE%E5%A2%9E%E5%B9%85-%E7%BD%91%E4%B8%8A%E8%B5%84%E6%96%99%E5%9B%BE%E7%89%87.jpg" alt="驻港公司数目连续三年创新高，聘用人数增幅则不及企业数目增幅。"></div><p align="center"><em>驻港公司数目连续三年创新高，聘用人数增幅则不及企业数目增幅。</em></p>
 
 驻港公司数目连续三年创新高，聘用人数增幅则不及企业数目增幅。 © 网上资料图片
 
@@ -1362,13 +1416,13 @@ printed miniature model of US President Donald Trump, the Vietnam flag and the w
 
 *2026-12-15 00:11｜阿曼亭*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1b72e81a-7001-11ed-8e4b-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E5%2588%2586%25E6%259E%2590-analysedelactualite.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/1b72e81a-7001-11ed-8e4b-005056bfb2b6/w:480/p:1x1/carre-3000-%E8%A6%81%E9%97%BB%E5%88%86%E6%9E%90-analysedelactualite.jpg?w=1200&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 15/12/2026 - 01:11
 
 俄罗斯总统普京通过视频方式远程参加G20峰会，欧洲各国领导人团结一致，纷纷呼吁普京结束乌克兰战争。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F0c6066c4-4505-11ea-93b3-005056bf87d6%2Fw%3A1024%2Fp%3A16x9%2Fyao_wen_fen_xi_wb161920-rfi-cn-20150123_news-politics_cartouche.jpg&q=75" alt="要闻分析"></div><p align="center"><em>要闻分析</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/0c6066c4-4505-11ea-93b3-005056bf87d6/w:1024/p:16x9/yao_wen_fen_xi_wb161920-rfi-cn-20150123_news-politics_cartouche.jpg?w=1200&ssl=1&quality=75" alt="要闻分析"></div><p align="center"><em>要闻分析</em></p>
 
 要闻分析 RFI
 
@@ -1422,7 +1476,7 @@ printed miniature model of US President Donald Trump, the Vietnam flag and the w
 
 发表时间： 14/12/2026 - 23:45 更改时间： 15/12/2026 - 00:26
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F0f68f040-f79e-11f1-9318-79671445f994%2Fw%3A1024%2Fp%3A16x9%2FAP26348146042603.jpg&q=75" alt="甘肃会宁县地震已造成6４人死亡。"></div><p align="center"><em>甘肃会宁县地震已造成6４人死亡。</em></p>
+<div align="center"><img src="https://s.rfi.fr/media/display/0f68f040-f79e-11f1-9318-79671445f994/w:1024/p:16x9/AP26348146042603.jpg" alt="甘肃会宁县地震已造成6４人死亡。"></div><p align="center"><em>甘肃会宁县地震已造成6４人死亡。</em></p>
 
 甘肃会宁县地震已造成6４人死亡。 Anonymous/Xinhua via AP - Anonymous
 
@@ -1458,7 +1512,7 @@ printed miniature model of US President Donald Trump, the Vietnam flag and the w
 
 发表时间： 14/12/2026 - 21:48
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fb2d2907c-f7ff-11f1-b828-51ed6efca356%2Fw%3A1024%2Fp%3A16x9%2FAP23198721856298-1.jpg&q=75" alt="资料图片——2021年8月11日，摩洛哥拉巴特外交部大楼内悬挂着摩洛哥国旗和以色列国旗。"></div><p align="center"><em>资料图片——2021年8月11日，摩洛哥拉巴特外交部大楼内悬挂着摩洛哥国旗和以色列国旗。</em></p>
+<div align="center"><img src="https://s.rfi.fr/media/display/b2d2907c-f7ff-11f1-b828-51ed6efca356/w:1024/p:16x9/AP23198721856298-1.jpg" alt="资料图片——2021年8月11日，摩洛哥拉巴特外交部大楼内悬挂着摩洛哥国旗和以色列国旗。"></div><p align="center"><em>资料图片——2021年8月11日，摩洛哥拉巴特外交部大楼内悬挂着摩洛哥国旗和以色列国旗。</em></p>
 
 资料图片——2021年8月11日，摩洛哥拉巴特外交部大楼内悬挂着摩洛哥国旗和以色列国旗。 © Mosa'ab Elshamy, AP
 
@@ -1480,7 +1534,7 @@ printed miniature model of US President Donald Trump, the Vietnam flag and the w
 
 发表时间： 14/12/2026 - 21:30
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fe990679c-f6c4-11f1-acd2-efe0e62d6892%2Fw%3A1024%2Fp%3A16x9%2FAFP-20261213-MEI-USA-WDIM-NYJLD-20261212-001-v1-MidRes-NewYorkJackieLiangDemons.jpg&q=75" alt="美国纽约华裔厨师梁杰财遭三名未成年人在地铁站围殴致死。"></div><p align="center"><em>美国纽约华裔厨师梁杰财遭三名未成年人在地铁站围殴致死。</em></p>
+<div align="center"><img src="https://s.rfi.fr/media/display/e990679c-f6c4-11f1-acd2-efe0e62d6892/w:1024/p:16x9/AFP-20261213-MEI-USA-WDIM-NYJLD-20261212-001-v1-MidRes-NewYorkJackieLiangDemons.jpg" alt="美国纽约华裔厨师梁杰财遭三名未成年人在地铁站围殴致死。"></div><p align="center"><em>美国纽约华裔厨师梁杰财遭三名未成年人在地铁站围殴致死。</em></p>
 
 美国纽约华裔厨师梁杰财遭三名未成年人在地铁站围殴致死。 © WALID IBRAHIM / Middle East Images via AFP
 
@@ -1536,7 +1590,7 @@ printed miniature model of US President Donald Trump, the Vietnam flag and the w
 
 发表时间： 14/12/2026 - 20:22
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fb09dadac-f7f3-11f1-b5b8-2dd007c79b74%2Fw%3A1024%2Fp%3A16x9%2F2026-12-14T183923Z-893429012-RC21H2AWB3Q8-RTRMADP-3-PEOPLE-RAONI-METUKTIRE.jpg&q=75" alt="资料图片：2023年8月4日，巴西原住民首领拉奥尼·梅图库蒂雷。"></div><p align="center"><em>资料图片：2023年8月4日，巴西原住民首领拉奥尼·梅图库蒂雷。</em></p>
+<div align="center"><img src="https://s.rfi.fr/media/display/b09dadac-f7f3-11f1-b5b8-2dd007c79b74/w:1024/p:16x9/2026-12-14T183923Z-893429012-RC21H2AWB3Q8-RTRMADP-3-PEOPLE-RAONI-METUKTIRE.jpg" alt="资料图片：2023年8月4日，巴西原住民首领拉奥尼·梅图库蒂雷。"></div><p align="center"><em>资料图片：2023年8月4日，巴西原住民首领拉奥尼·梅图库蒂雷。</em></p>
 
 资料图片：2023年8月4日，巴西原住民首领拉奥尼·梅图库蒂雷。 REUTERS - Ueslei Marcelino
 
@@ -1550,41 +1604,11 @@ printed miniature model of US President Donald Trump, the Vietnam flag and the w
 
 
 ---
-### G20峰会：默茨呼吁习近平向俄施压 同时强调中德经贸合作
-
-*2026-12-14 19:19｜更新：2026-12-14 19:40｜艾娃*
-
-二十国集团（G20）峰会周一在美国迈阿密举行。借此机会，德国总理默茨分别与中国国家主席习近平和印度总理莫迪讨论乌克兰战争，呼吁两国利用对俄罗斯的影响力，推动战争结束。与此同时，经贸合作也是本届峰会的重要议题。
-
-发表时间： 14/12/2026 - 20:19 更改时间： 14/12/2026 - 20:40
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F05782cb4-f7d9-11f1-bac2-af8654021c81%2Fw%3A1024%2Fp%3A16x9%2F2026-12-14T155939Z-1595292631-RC2R7PAZEY3Y-RTRMADP-3-G20-SUMMIT.jpg&q=75" alt="Sans le Russe Sergueï Lavrov, le président américain Donald Trump et d'autres dirigeants du G20 posent pour une photo de groupe lors de la première journée du sommet des dirigeants du G20, au club de golf Trump National Doral Miami, à Doral, en Floride (États-Unis), le 14 décembre 2026."></div><p align="center"><em>Sans le Russe Sergueï Lavrov, le président américain Donald Trump et d&#x27;autres dirigeants du G20 posent pour une photo de groupe lors de la première journée du sommet des dirigeants du G20, au club de golf Trump National Doral Miami, à Doral, en Floride (États-Unis), le 14 décembre 2026.</em></p>
-
-Sans le Russe Sergueï Lavrov, le président américain Donald Trump et d'autres dirigeants du G20 posent pour une photo de groupe lors de la première journée du sommet des dirigeants du G20, au club de golf Trump National Doral Miami, à Doral, en Floride (États-Unis), le 14 décembre 2026. © Jonathan Ernst / Reuters
-
-据德国政府消息人士透露，在与习近平会谈时，默茨指出俄罗斯在乌克兰的战争已经没有出路，并请求习近平发挥影响力，推动莫斯科结束战争。随后他在印度总理莫迪会面时，双方都认为，俄罗斯必须同意与乌克兰展开真正的和平谈判。
-
-英国首相安迪·伯纳姆也表示，欧洲领导人应当利用与俄罗斯总统普京的视频连线机会，明确谴责俄罗斯对乌克兰的军事入侵，并要求立即停火。
-
-不过，乌克兰总统泽连斯基并未获邀出席本次峰会。俄罗斯派遣外长拉夫罗夫出席了会议，普京则通过视频方式参加。
-
-除了乌克兰战争，经济增长和国际贸易也是本届峰会的重点。德国政府主张维护自由贸易和公平竞争，反对扭曲市场的贸易做法，并强调建立以规则为基础的国际贸易秩序。
-
-在与习近平的会谈中，默茨还讨论了中德经贸关系，强调双方应通过可靠的供应链、公平竞争和开放市场，进一步发展经济合作。他表示，德国和中国都希望建立公平、互利的经贸关系。
-
-峰会期间，默茨还与美国企业代表举行商业圆桌会议，进行交流、讨论国际合作带来的经济增长机会和投资前景。
-
-本届二十国集团峰会由美国总统特朗普主持，为期两天，议题包括经济增长、能源和创新。面对国际局势的不确定性，德国希望一方面推动乌克兰和平谈判，另一方面维护全球贸易开放与经济稳定。
-
-標籤：德国、中国、国际
-
-
----
 ### 法国报纸摘要 - G20迈阿密峰会 习近平特朗普正努力维持脆弱的缓和关系
 
 *2026-12-14 12:11｜罗拉*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F031d3934-6fff-11ed-95d1-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%25B3%2595%25E5%259B%25BD%25E6%258A%25A5%25E7%25BA%25B8%25E6%2591%2598%25E8%25A6%2581-revuedepressefrancaise.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://s.rfi.fr/media/display/031d3934-6fff-11ed-95d1-005056a97e36/w:480/p:1x1/carre-3000-%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81-revuedepressefrancaise.jpg" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 14/12/2026 - 13:11
 
@@ -1720,13 +1744,13 @@ Le président Donald Trump participe à une réunion avec le ministre saoudien d
 
 *2026-12-12 23:36｜安东尼*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1b72e81a-7001-11ed-8e4b-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E5%2588%2586%25E6%259E%2590-analysedelactualite.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/1b72e81a-7001-11ed-8e4b-005056bfb2b6/w:480/p:1x1/carre-3000-%E8%A6%81%E9%97%BB%E5%88%86%E6%9E%90-analysedelactualite.jpg?w=1200&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 13/12/2026 - 00:36
 
 美国白宫表示，美国总统特朗普将于周二在G20峰会结束后，于迈阿密设晚宴款待中国国家主席习近平，但预计这次会晤不会有重大声明发布。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F0c6066c4-4505-11ea-93b3-005056bf87d6%2Fw%3A1024%2Fp%3A16x9%2Fyao_wen_fen_xi_wb161920-rfi-cn-20150123_news-politics_cartouche.jpg&q=75" alt="要闻分析"></div><p align="center"><em>要闻分析</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/0c6066c4-4505-11ea-93b3-005056bf87d6/w:1024/p:16x9/yao_wen_fen_xi_wb161920-rfi-cn-20150123_news-politics_cartouche.jpg?w=1200&ssl=1&quality=75" alt="要闻分析"></div><p align="center"><em>要闻分析</em></p>
 
 要闻分析 RFI
 
@@ -1854,7 +1878,7 @@ Le président Donald Trump participe à une réunion avec le ministre saoudien d
 
 *2026-12-12 13:41｜艾娃*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F031d3934-6fff-11ed-95d1-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%25B3%2595%25E5%259B%25BD%25E6%258A%25A5%25E7%25BA%25B8%25E6%2591%2598%25E8%25A6%2581-revuedepressefrancaise.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://s.rfi.fr/media/display/031d3934-6fff-11ed-95d1-005056a97e36/w:480/p:1x1/carre-3000-%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81-revuedepressefrancaise.jpg" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 12/12/2026 - 14:41
 
@@ -2530,7 +2554,7 @@ G7 foreign ministers summit at the Quai d'Orsay in Paris via REUTERS - KENZO TRI
 
 *2026-12-08 23:25｜安德烈*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1b72e81a-7001-11ed-8e4b-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E5%2588%2586%25E6%259E%2590-analysedelactualite.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/1b72e81a-7001-11ed-8e4b-005056bfb2b6/w:480/p:1x1/carre-3000-%E8%A6%81%E9%97%BB%E5%88%86%E6%9E%90-analysedelactualite.jpg?w=1200&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 09/12/2026 - 00:25
 
@@ -3170,7 +3194,7 @@ Le secrétaire général de la Défense et la sécurité nationale (SGDSN) Nicol
 
 *2026-12-06 22:30｜更新：2026-12-07 00:47｜娜塔莎*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1b72e81a-7001-11ed-8e4b-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E5%2588%2586%25E6%259E%2590-analysedelactualite.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/1b72e81a-7001-11ed-8e4b-005056bfb2b6/w:480/p:1x1/carre-3000-%E8%A6%81%E9%97%BB%E5%88%86%E6%9E%90-analysedelactualite.jpg?w=1200&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 06/12/2026 - 23:30
 
@@ -3298,7 +3322,7 @@ Le Français Léon Marchand a remporté l'or ce samedi 5 décembre 2026 sur le 4
 
 *2026-12-04 22:30｜娜塔莎*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1b72e81a-7001-11ed-8e4b-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E5%2588%2586%25E6%259E%2590-analysedelactualite.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/1b72e81a-7001-11ed-8e4b-005056bfb2b6/w:480/p:1x1/carre-3000-%E8%A6%81%E9%97%BB%E5%88%86%E6%9E%90-analysedelactualite.jpg?w=1200&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 04/12/2026 - 23:30
 
@@ -3408,7 +3432,7 @@ CNews否认相关指控，表示市长的言论属于诽谤，损害频道记者
 
 *2026-12-04 12:37｜瑞迪*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F031d3934-6fff-11ed-95d1-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%25B3%2595%25E5%259B%25BD%25E6%258A%25A5%25E7%25BA%25B8%25E6%2591%2598%25E8%25A6%2581-revuedepressefrancaise.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://s.rfi.fr/media/display/031d3934-6fff-11ed-95d1-005056a97e36/w:480/p:1x1/carre-3000-%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81-revuedepressefrancaise.jpg" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 04/12/2026 - 13:37
 
@@ -3546,7 +3570,7 @@ SpF在其最新的虫媒病毒周报中指出：“随着冬季环境条件的�
 
 *2026-12-01 12:58｜呢喃*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F34ff26ea-7001-11ed-93fb-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E8%25A7%25A3%25E8%25AF%25B4-nouvellesimportantes.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/34ff26ea-7001-11ed-93fb-005056a90284/w:480/p:1x1/carre-3000-%E8%A6%81%E9%97%BB%E8%A7%A3%E8%AF%B4-nouvellesimportantes.jpg?w=1200&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 01/12/2026 - 13:58
 
@@ -3638,7 +3662,7 @@ SpF在其最新的虫媒病毒周报中指出：“随着冬季环境条件的�
 
 *2026-11-30 11:14｜艾娃*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F031d3934-6fff-11ed-95d1-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%25B3%2595%25E5%259B%25BD%25E6%258A%25A5%25E7%25BA%25B8%25E6%2591%2598%25E8%25A6%2581-revuedepressefrancaise.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://s.rfi.fr/media/display/031d3934-6fff-11ed-95d1-005056a97e36/w:480/p:1x1/carre-3000-%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81-revuedepressefrancaise.jpg" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 30/11/2026 - 12:14
 

@@ -48,7 +48,7 @@ Border Patrol agent Jesus Ochoa faces two counts of murder over the killing of P
 ---
 ### Tesco plans grocery deliveries by drone
 
-*2026-12-16 00:16*
+*2026-12-16 07:44*
 
 If the trial gets the go-ahead it could be an important step towards the wider use of drones for deliveries.
 
@@ -94,19 +94,19 @@ The BBC's Sarah Smith highlights key moments from the summit - and the disagreem
 
 
 ---
-### Divisions over Ukraine overshadow Trump's G20 summit
-
-*2026-12-16 02:02*
-
-Instead of global economic growth, Trump's G20 in Miami was largely marked by divisions over Russia's war in Ukraine, writes BBC's North America editor Sarah Smith.
-
-
----
 ### They built a $200m migrant bail empire - now they face disturbing allegations of abuse
 
 *2026-12-16 00:23*
 
 Five young men have come forward with sexual assault allegations against the former owners of a major US immigration business.
+
+
+---
+### Ballet helps children in Nairobi's biggest slum leap towards their dreams
+
+*2026-12-16 00:25*
+
+Crime, teenage pregnancy and a lack of safe spaces for children are among the challenges facing families in Kibera slum.
 
 
 ---
@@ -118,11 +118,11 @@ G20 tensions and BBC funding plans are the top stories in Wednesday's papers.
 
 
 ---
-### Ballet helps children in Nairobi's biggest slum leap towards their dreams
+### Should women have their own court?
 
-*2026-12-16 00:25*
+*2026-12-16 06:24*
 
-Crime, teenage pregnancy and a lack of safe spaces for children are among the challenges facing families in Kibera slum.
+Every Thursday afternoon in Bristol a court sits with a female judge, a female defendant and female counsel.
 
 
 ---
@@ -142,11 +142,11 @@ Kiran Kaur, the mother of Vickrum Digwa, has been told she will be deported on 9
 
 
 ---
-### Trump agrees to answer questions under oath in BBC defamation lawsuit
+### Single-digit temperatures to return as wind and rain sweep across UK
 
-*2026-12-15 18:22*
+*2026-12-16 07:18*
 
-The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday.
+Warm air has lifted temperatures to 15C in parts of the UK but slightly chillier conditions are on the way, along with spells of wind and rain.
 
 
 ---
@@ -190,6 +190,14 @@ How did poison get into the drinks of a couple killed in Vietnam? Sian Eleri inv
 
 
 ---
+### From Man Utd exit to a 'good moment' - what Amorim did next
+
+*2026-12-16 07:28*
+
+Almost a year after being sacked by Manchester United, BBC Sport looks at the challenge Ruben Amorim faces reviving the fortunes of AC Milan.
+
+
+---
 ### Cherki's perfect response serves as reminder of magical talent
 
 *2026-12-15 23:20*
@@ -206,6 +214,14 @@ Abbie Robinson thought she had reached the summit of her sport, so quit. Then cl
 
 
 ---
+### 'I suffered a lot' - Khelif wins on boxing return
+
+*2026-12-16 07:29*
+
+Imane Khelif says she is "only looking at the positive" after winning her first professional bout since claiming Olympic gold in 2024.
+
+
+---
 ### Teenager Self becomes second-youngest main-draw winner
 
 *2026-12-15 17:14*
@@ -214,24 +230,8 @@ Teenage sensation Archie Self becomes the second-youngest player to win in the m
 
 
 ---
-### Former tennis chief banned for 18 years for match-fixing
+### Hockey and equestrian miss out on automatic 2032 Olympics spots
 
-*2026-12-16 06:02*
+*2026-12-15 20:03*
 
-A former Croatian tennis chief helped a criminal network manipulate matches by allocating wildcards and arranging tournament schedules.
-
-
----
-### Root 'grateful' for grandfather's influence
-
-*2026-12-15 17:43*
-
-England captain Joe Root says he is “incredibly grateful” for the influence his grandfather Don had on his career, following his death earlier this week.
-
-
----
-### 'Liability' Fernandes among those who should not be at Man Utd - Rooney
-
-*2026-12-15 12:55*
-
-Former Manchester United forward Wayne Rooney says captain Bruno Fernandes, Marcus Rashford, Luke Shaw and Harry Maguire should not still be at the club.
+Hockey, golf and all three equestrian events miss out on automatic inclusion for the 2032 Brisbane Olympics.

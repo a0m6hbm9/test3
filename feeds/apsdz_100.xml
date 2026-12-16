@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.aps.dz/cn</id>
   <title><![CDATA[阿爾及利亞新聞社中文 APS（Algérie Presse Service）]]></title>
-  <updated>2026-12-15T00:00:00+00:00</updated>
+  <updated>2026-12-16T00:00:00+00:00</updated>
   <author>
     <name>阿爾及利亞新聞社中文 APS（Algérie Presse Service）</name>
   </author>
@@ -10,6 +10,20 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.aps.dz.ico</icon>
   <subtitle>阿爾及利亞新聞社中文 APS（Algérie Presse Service） 自動轉載 ─ 授權：版權屬阿爾及利亞新聞社（APS）所有</subtitle>
+  <entry>
+    <id>https://www.aps.dz/cn/presidence-news/mxpt6zjx-共和国总统祝贺拳击手伊曼-哈利夫在首场职业比赛中获胜</id>
+    <title><![CDATA[共和国总统祝贺拳击手伊曼·哈利夫在首场职业比赛中获胜]]></title>
+    <updated>2026-12-16T00:00:00+00:00</updated>
+    <content type="html"><![CDATA[<p>共和国总统祝贺拳击手伊曼·哈利夫在首场职业比赛中获胜
+</p>
+<p>2026年十二月16日 周三 08:44
+</p>
+<p>阿尔及尔 —— 共和国总统阿卜杜勒马吉德·特本先生周三向阿尔及利亚奥运拳击冠军伊曼·哈利夫表示祝贺，祝贺她在首场职业比赛中取得胜利。
+</p>]]></content>
+    <link href="https://www.aps.dz/cn/presidence-news/mxpt6zjx-共和国总统祝贺拳击手伊曼-哈利夫在首场职业比赛中获胜"/>
+    <summary><![CDATA[<p>阿尔及尔 —— 共和国总统阿卜杜勒马吉德·特本先生周三向阿尔及利亚奥运拳击冠军伊曼·哈利夫表示祝贺，祝贺她在首场职业比赛中取得胜利。</p>]]></summary>
+    <published>2026-12-16T00:00:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.aps.dz/cn/presidence-news/mxng8exe-共和国总统就中国西北部发生强烈地震-向中国国家主席习近平致以慰问</id>
     <title><![CDATA[共和国总统就中国西北部发生强烈地震，向中国国家主席习近平致以慰问]]></title>
@@ -41,22 +55,6 @@
     <link href="https://www.aps.dz/cn/presidence-news/mxnfykc3-共和国总统会见中国全国人民代表大会常务委员会委员长"/>
     <summary><![CDATA[<p>阿尔及尔——共和国总统阿卜杜勒马吉德·特本先生于本周一会见了中国全国人民代表大会常务委员会委员长赵乐际先生及其随行代表团。</p>]]></summary>
     <published>2026-12-14T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.aps.dz/cn/presidence-news/mxhpem4u-1960年12月11日示威游行-对殖民者荒谬论调的有力回击</id>
-    <title><![CDATA[1960年12月11日示威游行：对殖民者荒谬论调的有力回击]]></title>
-    <updated>2026-12-16T02:34:19.974825+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F6097b8ad0421fa3ac4cb3ffca61c7b96.webp&amp;q=75"/>
-</p>
-<p>1960年12月11日示威游行：对殖民者荒谬论调的有力回击
-</p>
-<p>2026年十二月10日 周四 16:20
-</p>
-<p>阿尔及尔——共和国总统阿卜杜勒马吉德·特本周四强调，1960年12月11日示威游行是对殖民者荒谬论调的有力回击，当时殖民者已预感到“法属阿尔及利亚”美梦的不可避免的终结。
-</p>]]></content>
-    <link href="https://www.aps.dz/cn/presidence-news/mxhpem4u-1960年12月11日示威游行-对殖民者荒谬论调的有力回击"/>
-    <summary><![CDATA[<p>阿尔及尔——共和国总统阿卜杜勒马吉德·特本周四强调，1960年12月11日示威游行是对殖民者荒谬论调的有力回击，当时殖民者已预感到“法属阿尔及利亚”美梦的不可避免的终结。</p>]]></summary>
-    <published>2026-12-10T00:00:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.aps.dz/cn/algerie/actualite-nationale/mxoz3qvc-阿尔及利亚是萨赫勒地区安全与稳定的重要支柱</id>
@@ -183,6 +181,22 @@
     <published>2026-12-12T00:00:00+00:00</published>
   </entry>
   <entry>
+    <id>https://www.aps.dz/cn/presidence-news/mxhpem4u-1960年12月11日示威游行-对殖民者荒谬论调的有力回击</id>
+    <title><![CDATA[1960年12月11日示威游行：对殖民者荒谬论调的有力回击]]></title>
+    <updated>2026-12-16T02:34:19.974825+00:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F6097b8ad0421fa3ac4cb3ffca61c7b96.webp&amp;q=75"/>
+</p>
+<p>1960年12月11日示威游行：对殖民者荒谬论调的有力回击
+</p>
+<p>2026年十二月10日 周四 16:20
+</p>
+<p>阿尔及尔——共和国总统阿卜杜勒马吉德·特本周四强调，1960年12月11日示威游行是对殖民者荒谬论调的有力回击，当时殖民者已预感到“法属阿尔及利亚”美梦的不可避免的终结。
+</p>]]></content>
+    <link href="https://www.aps.dz/cn/presidence-news/mxhpem4u-1960年12月11日示威游行-对殖民者荒谬论调的有力回击"/>
+    <summary><![CDATA[<p>阿尔及尔——共和国总统阿卜杜勒马吉德·特本周四强调，1960年12月11日示威游行是对殖民者荒谬论调的有力回击，当时殖民者已预感到“法属阿尔及利亚”美梦的不可避免的终结。</p>]]></summary>
+    <published>2026-12-10T00:00:00+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.aps.dz/cn/presidence-news/mxho5kcu-共和国总统纪念1960年12月11日示威游行66周年致辞</id>
     <title><![CDATA[共和国总统纪念1960年12月11日示威游行66周年致辞]]></title>
     <updated>2026-12-16T02:34:19.974825+00:00</updated>
@@ -276,20 +290,6 @@
 </p>]]></content>
     <link href="https://www.aps.dz/cn/presidence-news/mxd2mft9-共和国总统下令成立一个国家委员会-负责提出地方管理改革方案"/>
     <summary><![CDATA[<p>阿尔及尔——共和国总统阿卜杜勒马吉德·特本先生在其于星期日主持召开的部长会议上，下令成立一个国家委员会，负责提出地方管理改革方案。</p>]]></summary>
-    <published>2026-12-07T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.aps.dz/cn/presidence-news/mxd1qlh3-共和国总统委托文化艺术部长-向所有为泽利吉以阿尔及利亚名义成功列入联合国教科文组织名录作出贡献的人员转达感谢</id>
-    <title><![CDATA[共和国总统委托文化艺术部长，向所有为泽利吉以阿尔及利亚名义成功列入联合国教科文组织名录作出贡献的人员转达感谢]]></title>
-    <updated>2026-12-16T02:34:19.974825+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F3ebf90f9203176ee4b19f3ae3563bfec.webp&amp;q=75"/>
-</p>
-<p>共和国总统委托文化艺术部长，向所有为泽利吉以阿尔及利亚名义成功列入联合国教科文组织名录作出贡献的人员转达感谢
-</p>
-<p>阿尔及尔——共和国总统阿卜杜勒马吉德·特本先生在其于星期日主持召开的部长会议上，祝贺文化艺术部长马利卡·本杜达（Malika Bendouda）女士，祝贺阿尔及利亚以国家名义成功将泽利吉（Zellidje）建筑装饰艺术，即釉面陶瓷装饰艺术，列入联合国教育、科学及文化组织（UNESCO）人类非物质文化遗产代表作名录。
-</p>]]></content>
-    <link href="https://www.aps.dz/cn/presidence-news/mxd1qlh3-共和国总统委托文化艺术部长-向所有为泽利吉以阿尔及利亚名义成功列入联合国教科文组织名录作出贡献的人员转达感谢"/>
-    <summary><![CDATA[<p>阿尔及尔——共和国总统阿卜杜勒马吉德·特本先生在其于星期日主持召开的部长会议上，祝贺文化艺术部长马利卡·本杜达（Malika Bendouda）女士，祝贺阿尔及利亚以国家名义成功将泽利吉（Zellidje）建筑装饰艺术，即釉面陶瓷装饰艺术，列入联合国教育、科学及文化组织（UNESCO）人类非物质文化遗产代表作名录。</p>]]></summary>
     <published>2026-12-07T00:00:00+00:00</published>
   </entry>
 </feed>

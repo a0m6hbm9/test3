@@ -194,11 +194,9 @@
 ---
 ### 台南試辦微電車校安教育認證 讓學生在校筆試、路考
 
-*2026-12-16 14:11｜溫正衡*
+*2026-12-16 14:11｜更新：2026-12-16 15:22｜溫正衡*
 
 微型電動二輪車年滿14歲就能騎乘，但道安統計數字顯示，今（2026）年1至9月，未滿18歲族群就發生4583起事故，件數約為成年人及65歲以上年長者的2倍。台南市試辦校園安全教育認證，首批挑選8所國高中，讓學生在學校進行筆試和路考，扎實檢驗學生的防禦駕駛觀念。
-
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305056/conversions/i2KUWDM7BzYTOTmt8zC8BQ9WIqrzB955FgY208lB-cover_lg.webp?w=800&ssl=1&quality=75"></div>
 
 微型電動二輪車深夜奔馳在馬路上，後座乘客卻是反方向乘坐，危險行徑不僅危及自身安全，也影響其他用路人行車安全。對此，高雄警方立即追查，確認駕駛是一名16歲少年，將依《道路交通管理處罰條例》舉發。
 
@@ -218,11 +216,9 @@
 ---
 ### 日籍人士台北過馬路遭撞 涉肇逃駕駛稱誤以為撞分隔島
 
-*2026-12-16 12:34｜更新：2026-12-16 14:32｜吳嘉堡*
+*2026-12-16 12:34｜更新：2026-12-16 15:21｜吳嘉堡*
 
 國內昨（15）日接連發生2起路口未停讓事故，一名日本籍女子行經台北中山區，走在行穿線上遭撞擊，頭部擦挫傷送醫，肇事駕駛卻直接開離現場，後續經警方通知到案，未涉及酒毒駕。她供稱平時開車常撞分隔島，誤以為這次狀況也一樣，才沒停車。新北也有駕駛撞上綠燈過馬路的行人，造成對方腿部受傷。
-
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305057/conversions/e1fXHmrdfbpWwSii7COmnnAw81JjV1GOzxA38yXo-cover_lg.webp?w=800&ssl=1&quality=75"></div>
 
 行人走上斑馬線，才剛踏出沒幾步，左轉休旅車在路口沒停下，當場撞到人，被撞的37歲女子腿部受到擦挫傷。
 
@@ -244,11 +240,9 @@
 ---
 ### 宜蘭漁民指鰻苗捕撈量銳減 縣府：盼氣溫下降改善
 
-*2026-12-16 14:28｜林敬倫*
+*2026-12-16 14:28｜更新：2026-12-16 15:20｜林敬倫*
 
 每年11月至隔年2月底是開放捕鰻苗的季節，但今（2026）年疑似受暖冬影響，宜蘭縣苗況不佳，加上坊間傳出鰻苗價格恐跟去年一樣，每尾僅5元，導致過往沙灘上布滿蒙古包、搶賺「黑金」的盛況不再，漁民不願再下海賺取年終獎金。
-
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305067/conversions/tbbOrHzbvGww19E4BsVP7Ep5FXwKs4s4QGDl4Pzb-cover_lg.webp?w=800&ssl=1&quality=75"></div>
 
 宜蘭蘭陽溪出海口旁的海灘，每年捕鰻苗季都會布滿蒙古包，許多漁民等著在春節前搶賺年終獎金。
 
@@ -274,7 +268,7 @@
 
 美國德州州長艾博特15日宣布，已批准超過2.61億美元（約台幣86.5億元）補助，讓台積電在德州布拉索斯郡興建半導體製造園區，台積電預計投資226億美元，第一階段將創造超過2000個工作機會，未來「德州製造」將是一個強而有力的全球品牌。
 
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305046/conversions/rOWlnvUZfXOww0O9ybEIpyIuj4MHugxGZlqkLJZJ-cover_lg.webp?w=800&ssl=1&quality=75" alt="台積電砸226億美元赴德州設廠。（圖／資料照）"></div><p align="center"><em>台積電砸226億美元赴德州設廠。（圖／資料照）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305046%2Fconversions%2FrOWlnvUZfXOww0O9ybEIpyIuj4MHugxGZlqkLJZJ-cover_lg.webp&q=75" alt="台積電砸226億美元赴德州設廠。（圖／資料照）"></div><p align="center"><em>台積電砸226億美元赴德州設廠。（圖／資料照）</em></p>
 
 美國德州州長艾博特（Greg Abbott）15日宣布， 將提供台積電超過2.61億美元補助 ，約相當於台幣86.5億元，在布拉索斯郡（Brazos County）興建半導體製造園區，整體投資金額將達226億美元（約新台幣7000億元），第一階段預計可創造2099個工作機會。
 
@@ -296,7 +290,7 @@
 
 台大研究團隊近期在台南發現距今40萬至80萬年前、更新世時期的鹹水鱷下顎化石，除可能是全球已知最古老的鹹水鱷化石紀錄外，更是首次證實台灣曾有「鱷科」分布，相關研究成果已於今（16）日發表於國際期刊。
 
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305044/conversions/f3KIEd4xuaDUItltWohMUtcD8yR9ECMxVK2c5EHX-cover_lg.webp?w=800&ssl=1&quality=75" alt="台大團隊在台南發現距今40萬至80萬年前的鹹水鱷下顎化石（標本A），可能是全球最古老紀錄。（圖／取自《皇家學會開放科學》）"></div><p align="center"><em>台大團隊在台南發現距今40萬至80萬年前的鹹水鱷下顎化石（標本A），可能是全球最古老紀錄。（圖／取自《皇家學會開放科學》）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305044%2Fconversions%2Ff3KIEd4xuaDUItltWohMUtcD8yR9ECMxVK2c5EHX-cover_lg.webp&q=75" alt="台大團隊在台南發現距今40萬至80萬年前的鹹水鱷下顎化石（標本A），可能是全球最古老紀錄。（圖／取自《皇家學會開放科學》）"></div><p align="center"><em>台大團隊在台南發現距今40萬至80萬年前的鹹水鱷下顎化石（標本A），可能是全球最古老紀錄。（圖／取自《皇家學會開放科學》）</em></p>
 
 國際期刊英國《皇家學會開放科學》（Royal Society Open Science）16日發表 台灣大學最新研究 ，團隊在台南發現距今40萬至80萬年前（更新世時期）的 鹹水鱷 下顎化石，可能是全球已知最古老的鹹水鱷化石，更首次證實台灣曾有「鱷科（Crocodylidae）」成員及分布。
 
@@ -308,21 +302,21 @@
 
 蔡政修與自然科學博物館研究員張鈞翔均指出，最古老化石的發現地，並不等同於物種起源地，未來仍須結合更多印太地區的化石證據及分子演化研究，才能進一步釐清鹹水鱷的起源與擴散路徑。不過此次發現已顯示，早期鹹水鱷的分布範圍可能比過去認知更廣。
 
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305045/conversions/01M9YDZR4ZH87M1XYB741HC6S8-webp.webp?w=800&ssl=1&quality=75" alt="A為現存鹹水鱷頭骨，圈起來處為標本ZFP-HO-11保存部位。（圖／取自《皇家學會開放科學》）"></div><p align="center"><em>A為現存鹹水鱷頭骨，圈起來處為標本ZFP-HO-11保存部位。（圖／取自《皇家學會開放科學》）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305045%2Fconversions%2F01M9YDZR4ZH87M1XYB741HC6S8-webp.webp&q=75" alt="A為現存鹹水鱷頭骨，圈起來處為標本ZFP-HO-11保存部位。（圖／取自《皇家學會開放科學》）"></div><p align="center"><em>A為現存鹹水鱷頭骨，圈起來處為標本ZFP-HO-11保存部位。（圖／取自《皇家學會開放科學》）</em></p>
 
 
 ---
 ### 涉詐助理費近2千萬 北市資深議員汪志冰遭聲押
 
-*2026-12-16 10:59｜更新：2026-12-16 10:59｜洪詩宸*
+*2026-12-16 10:59｜更新：2026-12-16 15:41｜洪詩宸*
 
 涉詐助理費近2千萬 北市資深議員汪志冰遭聲押
 
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305043/conversions/kd8rbZWSOQcjAuPu4TGmVf46nXDpP6iJcJONqfl7-cover_lg.webp?w=800&ssl=1&quality=75" alt="北市資深議員汪志冰，因涉嫌詐領助理費近2000萬元，遭檢調搜索約談。（圖／資料照）"></div><p align="center"><em>北市資深議員汪志冰，因涉嫌詐領助理費近2000萬元，遭檢調搜索約談。（圖／資料照）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305043%2Fconversions%2Fkd8rbZWSOQcjAuPu4TGmVf46nXDpP6iJcJONqfl7-cover_lg.webp&q=75" alt="北市資深議員汪志冰，因涉嫌詐領助理費近2000萬元，遭檢調搜索約談。（圖／資料照）"></div><p align="center"><em>北市資深議員汪志冰，因涉嫌詐領助理費近2000萬元，遭檢調搜索約談。（圖／資料照）</em></p>
 
 剛在此次選戰連任成功的國民黨台北市資深議員汪志冰，因涉嫌詐領助理費近2000萬元，昨（15）日遭檢調搜索約談。檢方在經過漏夜偵訊後，認定汪志冰與謝姓特助涉貪情節重大，且有串證滅證之虞，今（16）日凌晨向法院聲押兩人，汪志冰2名胞兄與其餘涉案者則分別以3至20萬元不等金額交保。
 
-剛在此次九合一大選拿下7連霸的國民黨籍台北市議員汪志冰，在就職前夕遭檢舉涉嫌以人頭詐領助理費近2000萬元，士林地檢署15日指揮調查局對汪志冰的議會研究室、服務處以及住家等10處發動搜索，並帶回汪志冰等9名被告與3名證人進行約談。
+剛在此次九合一大選中成功連任的國民黨籍台北市資深議員汪志冰，在就職前夕遭檢舉涉嫌以人頭詐領助理費近2000萬元，士林地檢署15日指揮調查局對汪志冰的議會研究室、服務處以及住家等10處發動搜索，並帶回汪志冰等9名被告與3名證人進行約談。
 
 在經過漏夜偵訊，檢方認定汪志冰與其謝姓特助涉貪情節重大，且有串證滅證之虞，今日凌晨向法院聲押兩人。
 
@@ -390,7 +384,7 @@
 
 高為元續任清大校長再赴美覓職 調查：全校逾6成認校譽受損
 
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305040/conversions/m6I3PpHWjUTxBxufb6kE5hyDYUrjF4rUi37SjASl-cover_lg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305040%2Fconversions%2Fm6I3PpHWjUTxBxufb6kE5hyDYUrjF4rUi37SjASl-cover_lg.webp&q=75"></div>
 
 清華大學校長高為元，在今（2026）年5月獲得續任校長後的第3天，就動身赴美、參加他校校長遴選，引發「騎驢找馬」爭議。一份針對全校教職員生的調查也在昨（15）日出爐，超過6成3的人認為，高為元這樣的舉動，對校譽造成傷害。
 
@@ -408,7 +402,7 @@
 
 多數歹徒會避免在犯罪時留下線索，更不要說被拍下影像，但是在暴力猖獗的墨西哥卻多次發生直播間謀殺案。這週又有一名網紅正在直播賣帽子的時候，被槍手在鏡頭前殺害。警方正在追查嫌犯是否跟黑幫有關。
 
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305030/conversions/ZN6gVsvpK5LGDGZqltRmquYEaIeGj6P5kcspHJ4E-cover_lg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305030%2Fconversions%2FZN6gVsvpK5LGDGZqltRmquYEaIeGj6P5kcspHJ4E-cover_lg.webp&q=75"></div>
 
 這是墨西哥網紅阿吉拉爾生前，為自家商店直播推銷棒球帽的最後身影，沒想到後來歹徒突然持槍闖入，他中了好幾槍倒下身亡，在他身旁有另一名男子也遭到波及受傷，
 
@@ -462,7 +456,7 @@
 
 從現金支付到近年的行動支付，現在各國有部分業者開始引進刷臉支付系統。日本有百貨公司和企業員工餐廳也正在計畫採用，但是多數民眾還是很不放心，擔憂自己的臉部資料會被盜用。
 
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305033/conversions/h5NQ8mwOJnpltPmuDXLsy73D41aZ07KFwi6oePP4-cover_lg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305033%2Fconversions%2Fh5NQ8mwOJnpltPmuDXLsy73D41aZ07KFwi6oePP4-cover_lg.webp&q=75"></div>
 
 把臉靠近攝影機就出現綠色勾勾，代表支付成功，從頭到尾不需要錢包或手機，日本這家公司的員工餐廳，從今（2026）年開始進行刷臉試驗。
 
@@ -900,7 +894,7 @@ LEAD科技學院總裁劉哲涵博士質疑，「從商業模式本身來看的�
 
 日本熊害問題持續，據《讀賣新聞》等日媒報導，東京都今（2026）年累積已捕獲23頭熊，創下自2008年以來新高。學者指出，相關情形難以單以橡實的收成情形解釋，並示警熊的活動範圍正逐漸與人類生活圈重疊，提醒民眾妥善處理不需要的柿子樹及廚餘等，避免熊接近人類生活圈。
 
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304993/conversions/XN0bYrnayFAP4PpDtVbUoJmPxqRi0b7UODWrtXNd-cover_lg.webp?w=800&ssl=1&quality=75" alt="東京都今年度熊捕獲數創下2008年以來新高。（資料照／美聯社）"></div><p align="center"><em>東京都今年度熊捕獲數創下2008年以來新高。（資料照／美聯社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304993%2Fconversions%2FXN0bYrnayFAP4PpDtVbUoJmPxqRi0b7UODWrtXNd-cover_lg.webp&q=75" alt="東京都今年度熊捕獲數創下2008年以來新高。（資料照／美聯社）"></div><p align="center"><em>東京都今年度熊捕獲數創下2008年以來新高。（資料照／美聯社）</em></p>
 
 日本熊害問題持續，《讀賣新聞》報導， 東京都內今年已捕獲23頭熊，創下自2008年環境省公布統計以來的新高 ，且今年秋天東京都內的熊出沒情形也比去（2025）年增加。
 
@@ -926,7 +920,7 @@ LEAD科技學院總裁劉哲涵博士質疑，「從商業模式本身來看的�
 
 紐約華裔廚師梁傑財於搭地鐵時，遭3名未成年嫌犯攻擊導致傷重不治，3名兇嫌中年紀最大、17歲的加迪斯特（Naizaya Gaddist）週一出庭時，對二級謀殺與過失殺人兩項指控矢口否認，檢方則在庭上首次公開事發當時的監視器畫面，並指控加迪斯特是這起命案的主導者；承審法官則裁定，加迪斯特須以成人身分受審。
 
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304992/conversions/YkQZkhKePyA8qp3GOJWkbnS1SBA6TzssMsP1RAwU-cover_lg.webp?w=800&ssl=1&quality=75" alt="梁傑財案中的17歲嫌犯加迪斯特，週一出庭時對二級謀殺與過失殺人兩項指控矢口否認。（圖／美聯社）"></div><p align="center"><em>梁傑財案中的17歲嫌犯加迪斯特，週一出庭時對二級謀殺與過失殺人兩項指控矢口否認。（圖／美聯社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304992%2Fconversions%2FYkQZkhKePyA8qp3GOJWkbnS1SBA6TzssMsP1RAwU-cover_lg.webp&q=75" alt="梁傑財案中的17歲嫌犯加迪斯特，週一出庭時對二級謀殺與過失殺人兩項指控矢口否認。（圖／美聯社）"></div><p align="center"><em>梁傑財案中的17歲嫌犯加迪斯特，週一出庭時對二級謀殺與過失殺人兩項指控矢口否認。（圖／美聯社）</em></p>
 
 紐約華裔廚師梁傑財於搭地鐵時，遭3名未成年挑釁攻擊後傷重不治，年紀最大的17歲兇嫌加迪斯特於14日出庭，他的律師雖然試圖讓案件移送到量刑較輕的家事法庭，但法官仍裁定，加迪斯特需以成人身分受審；至於另外兩名13歲與15歲的嫌犯，則因年齡關係皆被送往家事法庭受審，且未公開姓名。
 
@@ -974,7 +968,7 @@ Lực lượng cứu hỏa khuyến cáo, khi lắp khung sắt bảo vệ cho n
 
 Tối qua, một vụ tấn công ngẫu nhiên xảy ra ngay trên đường phố khu Fengshan, thành phố Cao Hùng. Một người đi xe máy đang dừng chờ đèn đỏ thì bất ngờ bị một người đàn ông cầm rìu và lưỡi liềm liên tiếp tấn công, khiến vùng mặt và tay bị thương, rất may nạn nhân không nguy hiểm đến tính mạng. Cảnh sát nhanh chóng bắt giữ nghi phạm, điều tra với cáo buộc giết người không thành.
 
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304990/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304990%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
 
 Người đàn ông đi xe máy tắp vào lề đường dừng lại, sau đó cầm rìu tiến về phía giao lộ, tấn công một người đi xe máy đang dừng chờ đèn đỏ, người đi đường xung quanh hoảng sợ vội vàng né tránh.Vụ việc xảy ra vào hơn 10 giờ đêm ngày 14 tại khu Fengshan, thành phố Cao Hùng. Nghi phạm họ Trương sử dụng rìu và liềm liên tục tấn công cùng một nạn nhân, sau đó bỏ trốn. Nạn nhân bị thương ở mặt và tay, được đưa đến bệnh viện cấp cứu, rất may không nguy hiểm đến tính mạng.
 
@@ -988,7 +982,7 @@ Cảnh sát nhanh chóng bắt giữ nghi phạm họ Trương. Tại hiện tr�
 
 Cục Y tế huyện Chương Hóa vừa công bố kết quả kiểm tra các cửa hàng bán đồ uống pha chế, phát hiện gần 90% cửa hàng ghi nhãn hàm lượng đường không đúng với thực tế. Thậm chí một số loại đồ uống được ghi là 50% đường nhưng hàm lượng đường thực lên đến 95%, gần bằng với loại 100% đường. Chuyên gia dinh dưỡng cảnh báo, việc hấp tụ quá nhiều đường trong thời gian dài có thể làm tăng nguy cơ béo phì và mắc các bệnh mãn tính.
 
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304989/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304989%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
 
 Thói quen gọi trà sữa với mức 50% đường để bảo vệ sức khỏe của nhiều tín đồ mê trà sữa hóa ra chỉ là sự "tự trấn an" về mặt tâm lý. Kết quả đợt kiểm tra ngẫu nhiên đầu tiên do Cục Y tế huyện Chương Hóa vừa công bố cho thấy, gần 90% sản phẩm được giới thiệu là "50% đường" đều có hàm lượng đường thực tế sai lệch so với công bố, thậm chí có mẫu đồ uống có độ ngọt thực tế lên tới 95% so với mức đường tiêu chuẩn 100%.
 
@@ -1008,7 +1002,7 @@ Chuyên gia khuyến cáo, việc hấp thụ quá nhiều đường trong thờ
 
 Trước thềm Tết Nguyên đán đang đến gần, nhiều kiều bào Việt tại Đài Loan chuẩn bị về nước sum họp gia đình, dịp này cũng khiến quy định tạm hoãn xuất cảnh do nợ thuế tại Việt Nam đang trở thành tâm điểm chú ý. Kể từ khi Nghị định 252 hướng dẫn Luật Quản lý thuế có hiệu lực, tính đến ngày 31/10, đã ghi nhận hơn 250.000 thông báo tạm hoãn xuất cảnh vì nợ thuế, đặc biệt là trường hợp của 52 công dân Singapore, càng khiến dư luận quan tâm hơn, nhất là khi đông đảo kiều bào đang lên kế hoạch về quê đón Tết.
 
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304988/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304988%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
 
 Trong văn bản gửi Đại sứ quán Singapore tại Việt Nam ngày 8/12, Cục Thuế Việt Nam xác nhận có 52 công dân Singapore thuộc diện tạm hoãn xuất cảnh do liên quan đến nghĩa vụ thuế. Trước đó, vào tháng 11, Tổng Lãnh sự quán Singapore tại TP.HCM cũng đã đưa ra khuyến cáo cho công dân nước mình. Diễn biến này tiếp tục đưa vấn đề nghĩa vụ thuế trở thành tâm điểm chú ý của dư luận.
 
@@ -1026,7 +1020,7 @@ Trước tình trạng này, ngành thuế đang phối hợp với lực lượ
 
 Một vụ nổ mỏ than nghiêm trọng xảy ra hôm kia tại bang Tây Bengal, miền Đông Ấn Độ, khiến ít nhất 2 người thiệt mạng, trong khi còn hơn 50 công nhân vẫn mắc kẹt sâu dưới lòng đất. Đáng lo ngại, bên trong hầm mỏ sâu tương đương 32 tầng đang tồn tại nồng độ khí độc carbon monoxide và methane rất cao, khiến công tác cứu hộ gặp nhiều khó khăn.
 
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304987/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304987%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
 
 Người thân lo lắng túc trực đợi bên ngoài khu mỏ mong sớm nhận được tin báo người của người nhà. Vào chiều tối ngày 13 giờ địa phương bang Tây Bengal miền Đông Ấn Độ, một vụ nổ mỏ than nghiêm trọng đã xảy ra tại khu vực, khi đó có ít nhất 58 công nhân đang làm việc dưới hầm mỏ. Theo điều tra ban đầu, khí methane tích tụ trong quá trình khai thác than được cho là nguyên nhân gây ra vụ nổ. Trong số 5 người được giải cứu, có 2 người không qua khỏi. Hiện vẫn còn hơn 50 công nhân mắc kẹt bên dưới mỏ than. Khu mỏ này từng xảy ra một vụ nổ lớn vào năm 1958, khiến ít nhất 175 người thiệt mạng, không ngờ đến nay thảm kịch một lần nữa tái diễn. Đương cục Ấn Độ cho biết sẽ điều tra toàn diện, làm rõ liệu có sai sót của con người hay không và truy cứu trách nhiệm liên quan.
 
@@ -1060,7 +1054,7 @@ Người thân lo lắng túc trực đợi bên ngoài khu mỏ mong sớm nh�
 
 เมื่อคืนที่ผ่านมา เกิดเหตุทำร้ายคนไม่เลือกหน้า ที่เขตเฟิ่งซาน นครเกาสง ขณะที่ผู้ขับขี่รถจักรยานยนต์รายหนึ่งกำลังจอดรอสัญญาณไฟแดงอยู่บริเวณสี่แยก ถูกชายรายหนึ่งใช้ขวานและเคียวทำร้ายหลายครั้ง จนได้รับบาดเจ็บที่ใบหน้าและมือ และถูกนำตัวส่งโรงพยาบาล เคราะห์ดีไม่เป็นอันตรายถึงชีวิต เจ้าหน้าที่ตำรวจตามจับกุมผู้ก่อเหตุที่หลบหนีไปได้ในเวลาต่อมา ขณะนี้ได้ส่งตัวให้อัยการดำเนินคดีในข้อหาพยายามฆ่าแล้ว
 
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304985/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304985%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
 
 ชายรายหนึ่งขี่รถจักรยานยนต์มาจอดริมทาง ก่อนถือขวานเข้าฟันผู้ขับขี่รถจักรยานยนต์ที่กำลังจอดติดไฟแดงอยู่ ผู้ขับขี่คันอื่นต้องรีบขี่รถหนีกันจ้าละหวั่น เหตุการณ์ดังกล่าวเกิดขึ้นเมื่อวันที่ 14 ธันวาคม เวลาประมาณ 22.00 น. ที่เขตเฟิ่งซาน นครเกาสง นายจางผู้ก่อเหตุใช้ขวานและเคียวฟันเหยื่อรายเดิมซ้ำหลายครั้งก่อนซิ่งรถหลบหนีไป ด้านผู้บาดเจ็บถูกนำตัวส่งโรงพยาบาล เนื่องจากมีบาดแผลที่ใบหน้าและมือ เคราะห์ดีไม่เป็นอันตรายถึงชีวิต
 
@@ -1074,7 +1068,7 @@ Người thân lo lắng túc trực đợi bên ngoài khu mỏ mong sớm nh�
 
 สัปดาห์นี้มีมวลอากาศเย็นหลายระลอกเคลื่อนตัวลงมา ช่วงวันที่ 20–21 ธันวาคม อากาศจะเย็นลงอย่างชัดเจน กรมอุตุนิยมวิทยาไต้หวันคาดการณ์ว่าภาคกลาง ภาคเหนือ และอี๋หลาน อุณหภูมิต่ำสุดอาจลดแตะ 12–15 องศาเซลเซียส ขณะที่ยอดเขาสูงกว่า 3,500 เมตรมีโอกาสเกิดหิมะตกหรือน้ำค้างแข็ง
 
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304984/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304984%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
 
 เช้าวันนี้ (15 ธ.ค. 69) ลมหนาวและฝนที่ตกโปรยปรายทำให้สัมผัสได้ถึงอุณหภูมิที่ลดลงอย่างชัดเจน อิทธิพลของมรสุมตะวันออกเฉียงเหนือส่งผลให้พื้นที่ตั้งแต่เถาหยวนขึ้นไปทางภาคเหนือและภาคตะวันออกมีฝนตกประปราย ส่วนพื้นที่อื่นๆมีเมฆมากถึงท้องฟ้าแจ่มใส สัปดาห์นี้มวลอากาศเย็นจะแผ่ลงมาอย่างต่อเนื่อง โดยวันพฤหัสบดีนี้ ลมมรสุมจะทวีกำลังแรงขึ้น ชายฝั่งตอนเหนือของจีหลงและอี๋หลานให้ระวังฝนตกหนักในบางพื้นที่ โดยอุณหภูมิจะลดลงอย่างชัดเจนในวันที่ 20 ธันวาคม หลังมวลอากาศเย็นกำลังแรงแผ่ลงมาปกคลุม
 
@@ -1094,7 +1088,7 @@ Người thân lo lắng túc trực đợi bên ngoài khu mỏ mong sớm nh�
 
 กองสาธารณสุขเมืองจางฮั่วเผยผลตรวจเครื่องดื่มชงสดชุดแรก พบเกือบ 90% ของร้านค้าแจ้งปริมาณน้ำตาลไม่ตรงตามจริง บางเมนูสั่งหวาน 50% แต่มีน้ำตาลจริงสูงถึง 95% แทบไม่ต่างจากหวานปกติ นักโภชนาการเตือนว่า หากบริโภคน้ำตาลมากเกินไปเป็นเวลานาน เสี่ยงโรคอ้วนและโรคเรื้อรังตามมาได้
 
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304983/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304983%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
 
 หลายคนชอบดื่มเครื่องดื่มมือเขย่าหรือชงสด โดยเลือกสั่งหวาน 50% เพราะคิดว่าดีต่อสุขภาพ แต่ระวังจะเป็นเพียงแค่การปลอบใจตัวเองเท่านั้น เพราะล่าสุดกองอนามัยจางฮว่าเผยผลการสุ่มตรวจปริมาณน้ำตาลในเครื่องดื่มมือเขย่าลอตแรก พบว่าเกือบร้อยละ 90 ของเครื่องดื่มที่ระบุว่าหวาน 50% มีปริมาณน้ำตาลไม่ตรงตามที่ระบุไว้ บางแก้วมีน้ำตาลสูงถึง 95% ของสูตรหวานปกติ
 

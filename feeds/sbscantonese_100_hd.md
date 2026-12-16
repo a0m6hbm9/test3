@@ -1,3 +1,11 @@
+### SBS晚間新聞 (2026 年 12 月 16 日)
+
+*2026-12-16 18:30*
+
+請收聽本台為大家準備的每日重點新聞簡報。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### Koveve: Proud to be Jewish and Pasifika - 【SBS Examines】《Our Pacific》Koveve 為身為猶太人與太平洋島民身份而驕傲
 
 *2026-12-16 16:37*
@@ -787,11 +795,3 @@ Museum of London 適逢五十周年慶祝，改名為 London Museum 外，亦搬
 *2026-12-04 19:00*
 
 請收聽本台為大家準備的每日重點新聞簡報。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 【最有人情味島國湯加】周日全民返教會 遊客搵食點算好？
-
-*2026-12-04 16:43*
-
-相比以吸引遊客為主的斐濟，同屬太平洋島國的湯加 (Tonga) 向旅客展現截然不同的面貌，當地沒有大型酒店，連較合規的公共交通系統亦欠奉，但卻展示出濃濃的人情味。 #sbsaudiopodcast #sbscantonese #cantonese

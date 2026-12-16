@@ -4,7 +4,7 @@
 
 傳統織布不只是工藝技術，也承載著布農族的生活記憶與文化智慧。南投縣信義鄉原住民文化館今年開設四大文化課程，邀請在地講師帶領族人學習傳統技藝，並透過《布齊而遇》的成果聯展，呈現布農族傳統地織技術文化傳承的學習成果。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/bVXAzcbGL0k/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FbVXAzcbGL0k%2Fhqdefault.jpg&q=75"></div>
 
 經緯線交錯，透過雙手一點一滴編織的織文，呈現布農族傳統服飾的工藝特色。對布農族而言，織布不只是生活技術，也蘊含家族記憶與圖騰象徵。南投縣信義鄉原住民文化館透過傳統技藝課程，讓族人重新接觸工藝，認識其中的文化意涵。
 
@@ -32,7 +32,7 @@
 
 115年度全國原住民族文化館績優表揚12/10登場，各地人員齊聚。原民會及原民文化發展中心指出，未來將持續文物返還、交流等計畫，持續促進文化傳承。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/WdLEsVil5T0/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FWdLEsVil5T0%2Fhqdefault.jpg&q=75"></div>
 
 新北烏來泰雅民族博物館獲得115年度原文館考評特優金賞館肯定，回顧這年克服館藏有限等限制，也遠赴歐洲考察並簽署MOU，逐漸找回族人對文物歷史的詮釋權，同時對傳統物件展開多方討論。
 
@@ -60,7 +60,7 @@
 
 HBL男子組12強複賽，能仁家商延續前一戰氣勢，面對南湖高中展現強烈進攻火力，首節就取得雙位數領先。儘管南湖下半場一度將分差追近到8分，能仁仍穩住陣腳，靠著團隊防守與謝瑋恩單場27分的表現，終場以91比74收下二連勝。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/9Qh6dTGFyI0/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F9Qh6dTGFyI0%2Fhqdefault.jpg&q=75"></div>
 
 一開賽，能仁家商延續前一戰的氣勢，進攻端火力全開，第一節就打出28比15的攻勢，迅速拉開比分差距 。即使南湖高中試圖透過換人調整節奏，能仁仍掌握比賽主導權，上半場結束以54比36取得領先 。
 
@@ -86,7 +86,7 @@ HBL男子組12強複賽，能仁家商延續前一戰氣勢，面對南湖高中
 
 新竹尖石鄉秀巒村是知名賞楓勝地，不過今年受到氣溫偏暖影響，楓葉遲遲沒有轉紅，連帶衝擊上山人潮與周邊商機。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/b9DrNnEeyJc/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fb9DrNnEeyJc%2Fhqdefault.jpg&q=75"></div>
 
 記者 Sayun（黃容媞）：「記者現在所在的位置，在新竹尖石鄉的秀巒村，往年秋冬之際，許多遊客都會上山賞楓旅遊，不過今年因為氣候偏暖的影響，楓紅的時間比較晚，也連帶著影響到部落的觀光旺季，也跟著延後。」
 
@@ -314,7 +314,7 @@ HBL複賽第二天，高苑工商對上彰化成功高中。高苑開賽時，�
 
 內政部警政署刑事局12/11推出了三部防詐微電影，改編自常見的詐騙手法，邀請演員鄭人碩、于子育領銜主演，希望透過戲劇情境讓民眾提高警覺、守住荷包。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/XzEySJv6lJo/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FXzEySJv6lJo%2Fhqdefault.jpg&q=75"></div>
 
 刑事局12/11舉辦全新防詐騙影展首映會，打破過去政令宣導形式，將假交友投資、假檢警與二次詐騙手法，分別改編為愛情、諜報與科幻駭客題材短片。
 

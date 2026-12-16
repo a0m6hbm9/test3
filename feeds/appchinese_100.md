@@ -46,10 +46,6 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 他以农业为例，指出如果没有合适的土壤、水分、有利的条件和稳定的环境，种子就无法发芽结果。
 
-<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/thumbs_b_c_123376ab1a662169157a77e02c004d15.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/10/APP26-011026PM-Islamabad-e1791267739179-768x558-1.jpg?w=800&ssl=1&quality=75"></div>
-
 
 ---
 ### 总理对海尔布尔警察局爆炸案遇难者表示哀悼并下令展开调查

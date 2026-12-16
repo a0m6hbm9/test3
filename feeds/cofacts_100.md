@@ -1,3 +1,11 @@
+### https://www.facebook.com/share/v/1NEacrPfXg/
+
+*2026-12-16 07:42｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/v/1NEacrPfXg/
+
+
+---
 ### 你好，我們發現你的 Apple ID 有一筆沒成功的付款紀錄，看起來像是未經授權的購買。
 
 *2026-12-16 07:02｜Cofacts 真的假的（社群查核資料）*
@@ -1407,11 +1415,3 @@ https://www.facebook.com/share/v/1BHbbHMV4u/
 *2026-12-15 03:04｜Cofacts 真的假的（社群查核資料）*
 
 https://youtu.be/fVAmJZJnhi8?si=RHnEZ4K_fW93UiPC
-
-
----
-### https://www.threads.com/share/BAY-pZz7tn
-
-*2026-12-15 02:36｜Cofacts 真的假的（社群查核資料）*
-
-https://www.threads.com/share/BAY-pZz7tn

@@ -1,3 +1,33 @@
+### CFS rescue newborn dachshund puppies from pile of sticks
+
+*2026-12-16 07:38｜Eva Blandis*
+
+An Adelaide Hills family feared the worst when their pregnant dachshund went missing from their property. This morning, she and her puppies were rescued from a pile of sticks.
+
+標籤：Dogs、Pets
+
+
+---
+### Beneath Fremantle's new $596m bridge, marine life is reforming
+
+*2026-12-16 07:20｜Pip Waller*
+
+Thousands of native sea sponges are returned to the water under Fremantle's Walyalup bridge in a trial aimed at protecting the marine environment for 100 years.
+
+標籤：Marine Biology、Conservation、Infrastructure、Rivers
+
+
+---
+### MP's lawyers to cross-examine administrator as assault case adjourned to 2027
+
+*2026-12-16 07:19｜Olivana Lathouris*
+
+Lawyers for Darwin-based federal MP Luke Gosling will be able to cross-examine the NT administrator in court in November after assault charges against him were adjourned for almost a year.
+
+標籤：Courts、Government and Politics
+
+
+---
 ### More US chips for China but little else on menu at Trump-Xi G20 dinner
 
 *2026-12-16 07:13｜Xiaoning Mo*
@@ -48,7 +78,7 @@ This is the image Ryan Bayldon-Lumsden's defence team chose to show the jury to 
 
 
 ---
-### Breaking: Woolworths delays online shopping restart until 2027
+### Woolworths delays online shopping restart until 2027
 
 *2026-12-16 06:35*
 
@@ -215,33 +245,3 @@ This week's G20 meeting reveals the stark differences between US President Donal
 Christian Jack Joseph pleads not guilty to killing a 63-year-old man who he allegedly pinned to the ground and placed in a chokehold after a night out in Fremantle.
 
 標籤：Crime
-
-
----
-### Award-winning Pitjantjatjara artist dies aged 82
-
-*2026-12-16 03:55｜Eva Blandis*
-
-Tributes are flowing for renowned Pitjantjatjara artist and traditional healer Kunmanara (Betty) Muffler (1944-2026), whose artwork was once featured in Vogue Australia.
-
-標籤：Indigenous Peoples、Art
-
-
----
-### Man pleads guilty to attempted terror act targeting NSW Labor MP
-
-*2026-12-16 03:41｜Giselle Wakatama*
-
-Jordan Patten pleads guilty to attempting to engage in a terrorist act after he walked into the office of Newcastle MP Tim Crakanthorp in 2024 carrying a hammer and a knife.
-
-標籤：Terrorism、Police
-
-
----
-### Police investigate broken glass door at One Nation NSW leader's home
-
-*2026-12-16 03:12｜Carly Cook*
-
-One Nation NSW leader Mike Newman says he called police after being woken by the sound of shattering glass.
-
-標籤：One Nation、Police

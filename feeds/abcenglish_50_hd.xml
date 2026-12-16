@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title><![CDATA[ABC News English（澳洲廣播公司英文）]]></title>
-  <updated>2026-12-16T07:13:41+00:00</updated>
+  <updated>2026-12-16T07:38:55+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,53 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-16/sa-dachshund-adelaide-hills-missing-pile-of-sticks-with-puppies/107507794</id>
+    <title><![CDATA[CFS rescue newborn dachshund puppies from pile of sticks]]></title>
+    <updated>2026-12-16T07:38:55+00:00</updated>
+    <author>
+      <name>Eva Blandis</name>
+    </author>
+    <content type="html"><![CDATA[<p>An Adelaide Hills family feared the worst when their pregnant dachshund went missing from their property. This morning, she and her puppies were rescued from a pile of sticks.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-16/sa-dachshund-adelaide-hills-missing-pile-of-sticks-with-puppies/107507794"/>
+    <summary><![CDATA[An Adelaide Hills family feared the worst when their pregnant dachshund went missing from their property. This morning, she and her puppies were rescued from a pile of sticks.]]></summary>
+    <category term="Dogs"/>
+    <category term="Pets"/>
+    <published>2026-12-16T07:38:55+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-16/sea-sponge-mats-project-fremantle-walyalup-bridge/107507428</id>
+    <title><![CDATA[Beneath Fremantle's new $596m bridge, marine life is reforming]]></title>
+    <updated>2026-12-16T07:20:48+00:00</updated>
+    <author>
+      <name>Pip Waller</name>
+    </author>
+    <content type="html"><![CDATA[<p>Thousands of native sea sponges are returned to the water under Fremantle's Walyalup bridge in a trial aimed at protecting the marine environment for 100 years.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-16/sea-sponge-mats-project-fremantle-walyalup-bridge/107507428"/>
+    <summary><![CDATA[Thousands of native sea sponges are returned to the water under Fremantle's Walyalup bridge in a trial aimed at protecting the marine environment for 100 years.]]></summary>
+    <category term="Marine Biology"/>
+    <category term="Conservation"/>
+    <category term="Infrastructure"/>
+    <category term="Rivers"/>
+    <published>2026-12-16T07:20:48+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-16/luke-gosling-david-connolly-assault-case-cross-examination-2027/107507372</id>
+    <title><![CDATA[MP's lawyers to cross-examine administrator as assault case adjourned to 2027]]></title>
+    <updated>2026-12-16T07:19:15+00:00</updated>
+    <author>
+      <name>Olivana Lathouris</name>
+    </author>
+    <content type="html"><![CDATA[<p>Lawyers for Darwin-based federal MP Luke Gosling will be able to cross-examine the NT administrator in court in November after assault charges against him were adjourned for almost a year.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-16/luke-gosling-david-connolly-assault-case-cross-examination-2027/107507372"/>
+    <summary><![CDATA[Lawyers for Darwin-based federal MP Luke Gosling will be able to cross-examine the NT administrator in court in November after assault charges against him were adjourned for almost a year.]]></summary>
+    <category term="Courts"/>
+    <category term="Government and Politics"/>
+    <published>2026-12-16T07:19:15+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-16/trump-says-us-willing-to-export-more-chips-to-china/107501932</id>
     <title><![CDATA[More US chips for China but little else on menu at Trump-Xi G20 dinner]]></title>
@@ -86,7 +133,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-16/woolworths-delays-online-shopping-restart-until-2027/107501788</id>
-    <title><![CDATA[Breaking: Woolworths delays online shopping restart until 2027]]></title>
+    <title><![CDATA[Woolworths delays online shopping restart until 2027]]></title>
     <updated>2026-12-16T06:35:13+00:00</updated>
     <content type="html"><![CDATA[<p>Woolworths says its online shopping ‌services will not resume until the ‌new year following cyber attacks ‌in early ‌December.
 </p>]]></content>
@@ -337,50 +384,5 @@
     <summary><![CDATA[Christian Jack Joseph pleads not guilty to killing a 63-year-old man who he allegedly pinned to the ground and placed in a chokehold after a night out in Fremantle.]]></summary>
     <category term="Crime"/>
     <published>2026-12-16T04:00:08+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-16/apy-lands-artist-kunmanara-betty-muffler-dies/107505472</id>
-    <title><![CDATA[Award-winning Pitjantjatjara artist dies aged 82]]></title>
-    <updated>2026-12-16T03:55:26+00:00</updated>
-    <author>
-      <name>Eva Blandis</name>
-    </author>
-    <content type="html"><![CDATA[<p>Tributes are flowing for renowned Pitjantjatjara artist and traditional healer Kunmanara (Betty) Muffler (1944-2026), whose artwork was once featured in Vogue Australia.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-16/apy-lands-artist-kunmanara-betty-muffler-dies/107505472"/>
-    <summary><![CDATA[Tributes are flowing for renowned Pitjantjatjara artist and traditional healer Kunmanara (Betty) Muffler (1944-2026), whose artwork was once featured in Vogue Australia.]]></summary>
-    <category term="Indigenous Peoples"/>
-    <category term="Art"/>
-    <published>2026-12-16T03:55:26+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-16/man-pleads-guilty-to-mp-terror-charge/107351248</id>
-    <title><![CDATA[Man pleads guilty to attempted terror act targeting NSW Labor MP]]></title>
-    <updated>2026-12-16T03:41:29+00:00</updated>
-    <author>
-      <name>Giselle Wakatama</name>
-    </author>
-    <content type="html"><![CDATA[<p>Jordan Patten pleads guilty to attempting to engage in a terrorist act after he walked into the office of Newcastle MP Tim Crakanthorp in 2024 carrying a hammer and a knife.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-16/man-pleads-guilty-to-mp-terror-charge/107351248"/>
-    <summary><![CDATA[Jordan Patten pleads guilty to attempting to engage in a terrorist act after he walked into the office of Newcastle MP Tim Crakanthorp in 2024 carrying a hammer and a knife.]]></summary>
-    <category term="Terrorism"/>
-    <category term="Police"/>
-    <published>2026-12-16T03:41:29+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-16/mike-newman-police-investigate-broken-glass-door/107506610</id>
-    <title><![CDATA[Police investigate broken glass door at One Nation NSW leader's home]]></title>
-    <updated>2026-12-16T03:12:22+00:00</updated>
-    <author>
-      <name>Carly Cook</name>
-    </author>
-    <content type="html"><![CDATA[<p>One Nation NSW leader Mike Newman says he called police after being woken by the sound of shattering glass.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-16/mike-newman-police-investigate-broken-glass-door/107506610"/>
-    <summary><![CDATA[One Nation NSW leader Mike Newman says he called police after being woken by the sound of shattering glass.]]></summary>
-    <category term="One Nation"/>
-    <category term="Police"/>
-    <published>2026-12-16T03:12:22+00:00</published>
   </entry>
 </feed>

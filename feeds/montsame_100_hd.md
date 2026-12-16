@@ -2,7 +2,7 @@
 
 *2026-12-15 03:40｜Myagmardulam S*
 
-<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FfIurynk5XCVJfe2O9IP8aeeeee.png&q=75"></div>
 
 蒙通社乌兰巴托12月15日电， 蒙韩联合考古队日前在蒙古国东北部肯特省的杜尔利格纳尔斯遗址发现了一座距今约2000年的匈奴贵族墓葬，并出土了413件文物。
 
@@ -24,7 +24,7 @@
 
 蒙通社乌兰巴托12月14日电，蒙古国总理尼·乌其日勒会见了新加坡交易所外汇业务部门（SGX FX）负责人。
 
-<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FTwoOdTTbdmKutb2KW83TR%E6%80%BB%E7%90%86.png&q=75"></div>
 
 蒙古国总理尼·乌其日勒会见了新加坡交易所外汇业务部门（SGX FX）负责人。
 
@@ -56,31 +56,11 @@
 
 
 ---
-### 国家大呼拉尔副主席会见俄罗斯联邦能源部长
-
-*2026-12-16 07:11｜lkhavgadulam*
-
-<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
-
-蒙通社乌兰巴托12月16日电， 蒙古国国家大呼拉尔副主席巴·普日布道尔吉今日会见了俄罗斯联邦能源部长谢尔盖·叶夫根尼耶维奇·齐维廖夫。
-
-国家大呼拉尔副主席巴·普日布道尔吉表示，蒙古国与俄罗斯不仅保持着传统友好关系，两国人民之间的交往也十分密切。他回顾了两国于2014年9月签署的关于两国公民互免签证的协议。
-
-今年正值蒙古国接入俄罗斯能源系统50周年。俄罗斯联邦能源部长谢尔盖·叶夫根尼耶维奇·齐维廖夫此次专程来蒙古国出席相关纪念活动。对此，国家大呼拉尔副主席向俄方表示祝贺，并指出，国家大呼拉尔高度评价俄罗斯长期以来在保障蒙古国燃料和能源需求稳定、可靠供应方面所给予的支持与合作。
-
-此外，巴·普日布道尔吉对俄罗斯驻蒙古国大使馆以及有关机构和企业负责人为推动两国合作关系发展所作出的积极努力表示感谢。双方就扩大燃料及石油产品供应、提高储油设施容量、阿斯嘎特银矿项目、额金河水电站项目，以及铁路和天然气管道领域的合作等问题交换了意见。
-
-俄罗斯能源部长谢尔盖·叶夫根尼耶维奇·齐维廖夫介绍称，目前俄罗斯已对燃料及石油产品出口实施限制，并且历史上首次开始从国外进口相关产品。他明确表示，不会因此减少对蒙古国的燃料供应量。为确保供应充足，俄方愿与蒙古国合作扩大储油设施容量。同时，他指出，有必要加快“西伯利亚力量-2”天然气管道项目框架下在蒙古国境内开展的设计工作，以及乌兰巴托市热电厂现代化改造项目的设计工作。此外，他还介绍了双方在燃气和可再生能源领域开展务实合作的潜力，并简要介绍了此次访蒙期间围绕燃料和能源问题举行的一系列富有成效、务实的会谈。
-
-据了解，蒙古国能源部和工业与矿产资源部国务秘书嘎·恩赫图布辛、巴·达希普日布，以及俄罗斯驻蒙古国大使叶夫西科夫等官员出席了此次会晤。
-
-
----
 ### 证券市场交易额达到2万亿图格里克
 
 *2026-12-16 03:33｜lkhavgadulam*
 
-<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FMN9s5HY1rXlVtaZn7yTLode867b492983d3102204c02c9b19d7f5.jpg&q=75"></div>
 
 蒙通社乌兰巴托12月16日电， 据国家统计总局消息，2026年1月至11月，蒙古国证券市场累计交易额达到2.0万亿图格里克，同比增加1.1万亿图格里克，增长至原来的2.3倍。
 
@@ -104,7 +84,7 @@
 
 蒙通社乌兰巴托12月16日电，据蒙古国国防部新闻办消息，蒙韩两国国防部间第14次磋商会议于本月15日在韩国举行。
 
-<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FwvNUqJZWzo2e6JR5zNflV%E5%A5%A5.png&q=75"></div>
 
 据蒙古国国防部新闻办消息，蒙韩两国国防部间第14次磋商会议于本月15日在韩国举行。蒙古国国防部行政管理局局长米·巴特呼亚格率团以及韩国国防部国际政策局副局长柳润相（音译）率团共同出席本次磋商会议。
 
@@ -118,7 +98,7 @@
 
 *2026-12-15 09:45｜Munkhtuul Banzragch*
 
-<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FfIurynk5XCVJfe2O9IP8aeeeee.png&q=75"></div>
 
 蒙通社乌兰巴托12月15日电， 国际劳工组织负责蒙古国和中国事务的局长米哈伊尔·普什金于12月15日向蒙古国外长巴·巴特策策格递交国书，并正式履新。
 
@@ -136,7 +116,7 @@
 
 *2026-12-15 09:27｜Myagmardulam S*
 
-<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FdiuKcaQaQh6GNLijomJUfUntitled.png&q=75"></div>
 
 蒙通社乌兰巴托12月15日电， 蒙古国总理尼·乌其日勒于本月15日会见了即将离任的日本驻蒙古国大使井川原贤。
 
@@ -178,7 +158,7 @@
 
 *2026-12-15 06:20｜lkhavgadulam*
 
-<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FTwoOdTTbdmKutb2KW83TR%E6%80%BB%E7%90%86.png&q=75"></div>
 
 蒙通社乌兰巴托12月15日电， 根据今年前11个月的初步执行数据，蒙古国统一预算收入及援助总额达到33.2万亿图格里克，同比增长20.3%，增幅5.6万亿图格里克。其中，平衡预算收入及援助总额达到28.8万亿图格里克，同比增长12.6%，增幅3.2万亿图格里克。
 
@@ -238,7 +218,7 @@
 
 蒙通社乌兰巴托12月15日电，在卡塔尔首都多哈举行的亚洲举重联合会代表大会上，蒙古国举重联合会秘书长、国际举重裁判员鲁·奥德格日勒当选亚洲举重联合会执委会11名委员之一。 在执委会委员选举投票中，共...
 
-<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FEuBj3HQJBk4nqRRMWDRVwmedia.jpg&q=75"></div>
 
 在卡塔尔首都多哈举行的亚洲举重联合会代表大会上，蒙古国举重联合会秘书长、国际举重裁判员鲁·奥德格日勒当选亚洲举重联合会执委会11名委员之一。
 
@@ -254,7 +234,7 @@
 
 蒙通社乌兰巴托12月15日电，蒙古国国家大呼拉尔蒙古人民党党团在本月14日举行的会议上，审议了关于向民众分配蒙古方从奥尤陶勒盖矿床2027年应获得的收益的法律草案，并支持将该法案列为紧急议案提交国家大呼拉尔审议。 与此同时，负责研究国有企业治理、改革及所有权政策相关问题的工作组公布了其研究意见。议员们听取了工作组的报告并发表意见，随后支持对相关法律草案进行审议。
 
-<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FwvNUqJZWzo2e6JR5zNflV%E5%A5%A5.png&q=75"></div>
 
 支持关于向民众分配奥尤陶勒盖矿床2027年收益的法案
 
@@ -272,7 +252,7 @@
 
 *2026-12-14 11:26｜lkhavgadulam*
 
-<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FEuBj3HQJBk4nqRRMWDRVwmedia.jpg&q=75"></div>
 
 蒙通社乌兰巴托12月14日电， 世界记忆力运动理事会于12月11日至13日在越南胡志明市举办了第35届世界锦标赛，蒙古国国家队夺得66枚奖牌和4座奖杯，并以团体总成绩荣获冠军。
 
@@ -288,7 +268,7 @@
 
 *2026-12-14 10:22｜Myagmardulam S*
 
-<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2F0LqwVpl5xhQdOYNuHhpPIUntitled.png&q=75"></div>
 
 蒙通社乌兰巴托12月14日电， 据蒙古国海关总署消息，蒙古国已将公民从自由贸易区免税购买酒精饮料并携带入境的频次，从每月5次调整为每月1次。此举旨在遏制酒精饮料的倒卖行为和非法经营活动。此外，相关部门提议，应在相关法律修正案中明确规定，今后禁止在自由贸易区销售酒精饮料。
 
@@ -302,11 +282,29 @@
 
 
 ---
+### 东方省：蒙古国第一条宽轨铁路
+
+*2026-12-14 10:12｜Myagmardulam S*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FwvNUqJZWzo2e6JR5zNflV%E5%A5%A5.png&q=75"></div>
+
+蒙通社乌兰巴托12月14日电， 蒙古国第一条宽轨铁路于1940年在东方省开工建设。在诺门罕战役以及解放战争期间，即1939年至1945年间，这条铁路在保卫蒙古国独立和领土完整方面发挥了重要的战略性作用。
+
+根据蒙古国与苏联政府于1956年签署的协议，将巴彦图门—额仁察布—索洛维约夫斯克方向全长238公里的宽轨铁路，以及克鲁伦河—塔木察格布拉格方向全长380公里的窄轨铁路，正式移交给蒙古国铁路部门管理。位于东方省、距离首都乌兰巴托680公里的该铁路被命名为蒙古铁路巴彦图门铁路段。
+
+从乔巴山站至塔木察格布拉格建设的窄轨铁路成为蒙古国第二条窄轨铁路，并被载入蒙古铁路史册。
+
+当时名为巴彦图门的现今乔巴山市，是保卫蒙古国国家独立和领土完整的重要战略据点。蒙古人民革命军第二骑兵军司令部、第五骑兵部队及其所属部队，以及苏联红军第17集团军司令部和部分所属部队均驻扎于该市。
+
+此外，该市还集中设有机场、军医院、武器及军事装备仓库等重要战略设施。自1939年起，索洛维约夫斯克—巴彦图门宽轨铁路与巴彦图门—塔木察格窄轨铁路在此交汇，是进一步提升该市的军事和战略地位。因此，巴彦图门在当时引起了日本人的极大兴趣。
+
+
+---
 ### 蒙古国迎来第100万名外国游客
 
 *2026-12-09 07:20｜Myagmardulam S*
 
-<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FMN9s5HY1rXlVtaZn7yTLode867b492983d3102204c02c9b19d7f5.jpg&q=75"></div>
 
 蒙通社乌兰巴托12月9日电， 蒙古国首次实现了一年内接待100万名外国游客的目标。12月8日，蒙古国迎来了来自韩国的金苏众（音译），他成为蒙古国2026年度第100万名外国游客。
 
@@ -344,7 +342,7 @@
 
 *2026-12-01 12:12｜Munkhtuul Banzragch*
 
-<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FMN9s5HY1rXlVtaZn7yTLode867b492983d3102204c02c9b19d7f5.jpg&q=75"></div>
 
 蒙通社乌兰巴托12月1日电， 蒙古国科学院中国研究中心揭牌仪式今日在该科学院所属研究机构新综合大楼举行。
 
@@ -408,7 +406,7 @@
 
 蒙通社乌兰巴托12月7日电，据蒙古国总统2026年1月24日签署的《关于发展和推广蒙古骆驼文化》的第11号命令，冬季骆驼文化遗产节暨第六届全国牧驼人大会将于2027年1月24日至25日在南戈壁省达兰扎德嘎德县举行。上述活动筹备工作组于12月2日在国家宫召开了会议。
 
-<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FMN9s5HY1rXlVtaZn7yTLode867b492983d3102204c02c9b19d7f5.jpg&q=75"></div>
 
 冬季骆驼文化遗产节暨第六届全国牧驼人大会将在南戈壁省举行
 
@@ -424,7 +422,7 @@
 
 *2026-12-05 06:21｜Munkhtuul Banzragch*
 
-<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FMN9s5HY1rXlVtaZn7yTLode867b492983d3102204c02c9b19d7f5.jpg&q=75"></div>
 
 蒙通社乌兰巴托12月5日电 ，为庆祝中国传统饮食文化列入联合国教科文组织人类非物质文化遗产代表作名录，12月5日，乌兰巴托中国文化中心与中国中央广播电视总台乌兰巴托记者站联合举办“中国味道”美食活动。
 
@@ -1168,24 +1166,6 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 
 
 ---
-### 东方省：蒙古国第一条宽轨铁路
-
-*2026-12-14 10:12｜Myagmardulam S*
-
-<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
-
-蒙通社乌兰巴托12月14日电， 蒙古国第一条宽轨铁路于1940年在东方省开工建设。在诺门罕战役以及解放战争期间，即1939年至1945年间，这条铁路在保卫蒙古国独立和领土完整方面发挥了重要的战略性作用。
-
-根据蒙古国与苏联政府于1956年签署的协议，将巴彦图门—额仁察布—索洛维约夫斯克方向全长238公里的宽轨铁路，以及克鲁伦河—塔木察格布拉格方向全长380公里的窄轨铁路，正式移交给蒙古国铁路部门管理。位于东方省、距离首都乌兰巴托680公里的该铁路被命名为蒙古铁路巴彦图门铁路段。
-
-从乔巴山站至塔木察格布拉格建设的窄轨铁路成为蒙古国第二条窄轨铁路，并被载入蒙古铁路史册。
-
-当时名为巴彦图门的现今乔巴山市，是保卫蒙古国国家独立和领土完整的重要战略据点。蒙古人民革命军第二骑兵军司令部、第五骑兵部队及其所属部队，以及苏联红军第17集团军司令部和部分所属部队均驻扎于该市。
-
-此外，该市还集中设有机场、军医院、武器及军事装备仓库等重要战略设施。自1939年起，索洛维约夫斯克—巴彦图门宽轨铁路与巴彦图门—塔木察格窄轨铁路在此交汇，是进一步提升该市的军事和战略地位。因此，巴彦图门在当时引起了日本人的极大兴趣。
-
-
----
 ### 总理下达在72小时内检查自由贸易区销售的全部酒类产品指示
 
 *2026-12-14 10:10｜lkhavgadulam*
@@ -1209,6 +1189,22 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 <div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
 
 蒙古国代表团出席联合国国际移民组织第117届理事会会议
+
+
+---
+### 总理视察达尔汗和苏赫巴托尔热电站
+
+*2026-12-14 05:35｜lkhavgadulam*
+
+<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
+
+蒙通社乌兰巴托12月14日电，蒙古国总理尼·乌其日勒于12月13日前往“达尔汗热电站”国有股份有限公司进行视察。
+
+为做好能源行业冬季供暖保障工作，蒙古国政府从春季开始部署相关准备工作，并决定拨款89亿图格里克，用于该电厂的维修和设备升级。这是近年来达尔汗热电站获得的一项重大投资。
+
+达尔汗热电站于1965年投入运营，是蒙古国中央电力系统的重要能源供应设施之一，主要负责向达尔汗—色楞格地区供应电力，并为达尔汗市提供热力。
+
+本月，蒙古国政府出台第163号决议，批准拨款54亿图格里克，用于各发电站的维修和设备升级。其中，达尔汗热电站利用该笔资金，对2号辅助锅炉的黄铜管进行了全面更换，并于11月24日完成工程，正式通过国家验收。该厂执行董事米·扎尔嘎勒赛汗介绍说，此次改造使设备热效率从67%提高至94%，对提升供热系统运行的可靠性发挥了重要作用。
 
 
 ---
@@ -1237,6 +1233,26 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 *2026-09-28 09:16*
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F6ab9bfac9a609.jpeg&q=75" alt="6ab9bfac9a609.jpeg"></div><p align="center"><em>6ab9bfac9a609.jpeg</em></p>
+
+
+---
+### 国家大呼拉尔副主席会见俄罗斯联邦能源部长
+
+*2026-12-16 07:11｜lkhavgadulam*
+
+<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
+
+蒙通社乌兰巴托12月16日电， 蒙古国国家大呼拉尔副主席巴·普日布道尔吉今日会见了俄罗斯联邦能源部长谢尔盖·叶夫根尼耶维奇·齐维廖夫。
+
+国家大呼拉尔副主席巴·普日布道尔吉表示，蒙古国与俄罗斯不仅保持着传统友好关系，两国人民之间的交往也十分密切。他回顾了两国于2014年9月签署的关于两国公民互免签证的协议。
+
+今年正值蒙古国接入俄罗斯能源系统50周年。俄罗斯联邦能源部长谢尔盖·叶夫根尼耶维奇·齐维廖夫此次专程来蒙古国出席相关纪念活动。对此，国家大呼拉尔副主席向俄方表示祝贺，并指出，国家大呼拉尔高度评价俄罗斯长期以来在保障蒙古国燃料和能源需求稳定、可靠供应方面所给予的支持与合作。
+
+此外，巴·普日布道尔吉对俄罗斯驻蒙古国大使馆以及有关机构和企业负责人为推动两国合作关系发展所作出的积极努力表示感谢。双方就扩大燃料及石油产品供应、提高储油设施容量、阿斯嘎特银矿项目、额金河水电站项目，以及铁路和天然气管道领域的合作等问题交换了意见。
+
+俄罗斯能源部长谢尔盖·叶夫根尼耶维奇·齐维廖夫介绍称，目前俄罗斯已对燃料及石油产品出口实施限制，并且历史上首次开始从国外进口相关产品。他明确表示，不会因此减少对蒙古国的燃料供应量。为确保供应充足，俄方愿与蒙古国合作扩大储油设施容量。同时，他指出，有必要加快“西伯利亚力量-2”天然气管道项目框架下在蒙古国境内开展的设计工作，以及乌兰巴托市热电厂现代化改造项目的设计工作。此外，他还介绍了双方在燃气和可再生能源领域开展务实合作的潜力，并简要介绍了此次访蒙期间围绕燃料和能源问题举行的一系列富有成效、务实的会谈。
+
+据了解，蒙古国能源部和工业与矿产资源部国务秘书嘎·恩赫图布辛、巴·达希普日布，以及俄罗斯驻蒙古国大使叶夫西科夫等官员出席了此次会晤。
 
 
 ---
@@ -1533,26 +1549,6 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 来自欧安组织57个成员国及合作伙伴国的代表出席了此次会议，并就当前地区安全形势、面临的挑战与困难、该组织未来行动及合作优先方向等议题交换了意见。
 
 据悉，欧安组织是地区安全领域规模最大的国际组织。蒙古国曾于2012年加入欧安组织，成为该组织第57个成员国。目前，蒙古国正积极与该组织开展合作，合作领域包括网络安全、反腐败、加强经济互联互通、巩固民主制度以及保护人权等。
-
-
----
-### 蒙古国与意大利将进一步扩大执法机构合作
-
-*2026-12-04 10:25｜lkhavgadulam*
-
-<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
-
-蒙通社乌兰巴托12月4日电 ，蒙古国法律与内务部部长贡·特木林于11月30日至12月1日对意大利进行了工作访问。
-
-访问期间，贡·特木伦部长分别会见了意大利内政部长马泰奥·皮安泰多西、司法部长卡洛·诺尔迪奥、意大利众议院议员兼意大利—蒙古国议会友好小组主席尼古拉·卡雷，以及意大利警察总局局长、公共安全总局局长维托里奥·皮萨尼，双方就扩大两国执法机构合作交换了意见。
-
-会谈重点围绕打击跨境犯罪、毒品非法交易和网络犯罪，以及警务人员培训、专业经验交流等领域展开。双方还就与意大利内政部签署警务合作协议达成一致。
-
-此外，贡·特木伦部长还会见了国际统一私法协会秘书长伊尼亚齐奥·蒂拉多，双方就完善蒙古国法律制度、培养青年专业人才，以及开展联合培训和研讨会等方面的合作可能性交换了意见。
-
-与此同时，贡·特木伦部长在罗马出席了以“建设一个没有死刑的世界”为主题的第十六届司法与内务部长大会，并就废除死刑和保障人权等议题阐述了蒙古国的立场，在全体会议上发表讲话。他强调，蒙古国成为全球第105个废除死刑的国家，这不仅体现了国家尊重人权与自由的政策方向，也充分表明蒙古国正在履行对国际社会作出的承诺和承担的义务。
-
-此次访问对于推动蒙古国与意大利在司法和内务领域的合作迈上新台阶、加强打击犯罪方面的经验交流，以及深化人权保护领域的国际合作具有重要意义。
 
 
 ---

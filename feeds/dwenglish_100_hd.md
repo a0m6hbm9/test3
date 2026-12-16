@@ -1,3 +1,13 @@
+### Germany news: AfD proposals for Saxony-Anhalt prompt mass critique
+
+*2026-12-16 07:45*
+
+German political parties have come down hard on the AfD's plan to establish a "remigration" office. Elsewhere, a man suspected of planning an attack on a high speed train is due to be sentenced. DW has more.
+
+標籤：News
+
+
+---
 ### Europe, US and Australia increasingly buy cocaine from Latin America
 
 *2026-12-16 07:08*
@@ -185,16 +195,6 @@ EU sanctions appear to rule out Russia's participation in the Men’s Ice Hockey
 Flying comes with heavy climate costs. Yet airlines already have tools at their disposal to cut emissions and reduce climate damage, from smarter routing to cleaner fuels.
 
 標籤：Environment
-
-
----
-### Can the US stop Nvidia's AI chips reaching China?
-
-*2026-12-15 10:43*
-
-How do Nvidia's advanced AI chips reach China despite US export controls? DW examines supply chain weaknesses, chip smuggling and Washington's efforts to restrict remote access.
-
-標籤：Business
 
 
 ---

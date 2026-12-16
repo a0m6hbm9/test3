@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title><![CDATA[BBC News English（英國廣播公司英文）]]></title>
-  <updated>2026-12-16T06:44:15+00:00</updated>
+  <updated>2026-12-16T07:44:32+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -73,12 +73,12 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[Tesco plans grocery deliveries by drone]]></title>
-    <updated>2026-12-16T00:16:03+00:00</updated>
+    <updated>2026-12-16T07:44:32+00:00</updated>
     <content type="html"><![CDATA[<p>If the trial gets the go-ahead it could be an important step towards the wider use of drones for deliveries.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[If the trial gets the go-ahead it could be an important step towards the wider use of drones for deliveries.]]></summary>
-    <published>2026-12-16T00:16:03+00:00</published>
+    <published>2026-12-16T07:44:32+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c3rrgyz9gj4qo?at_medium=RSS&amp;at_campaign=rss</id>
@@ -131,16 +131,6 @@
     <published>2026-12-16T01:44:27+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmn80wx6p4x6o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Divisions over Ukraine overshadow Trump's G20 summit]]></title>
-    <updated>2026-12-16T02:02:13+00:00</updated>
-    <content type="html"><![CDATA[<p>Instead of global economic growth, Trump's G20 in Miami was largely marked by divisions over Russia's war in Ukraine, writes BBC's North America editor Sarah Smith.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmn80wx6p4x6o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Instead of global economic growth, Trump's G20 in Miami was largely marked by divisions over Russia's war in Ukraine, writes BBC's North America editor Sarah Smith.]]></summary>
-    <published>2026-12-16T02:02:13+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/c84gnvkrqzkqo?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[They built a $200m migrant bail empire - now they face disturbing allegations of abuse]]></title>
     <updated>2026-12-16T00:23:55+00:00</updated>
@@ -149,6 +139,16 @@
     <link href="https://www.bbc.co.uk/news/articles/c84gnvkrqzkqo?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[Five young men have come forward with sexual assault allegations against the former owners of a major US immigration business.]]></summary>
     <published>2026-12-16T00:23:55+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cqvg25dxv73eo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Ballet helps children in Nairobi's biggest slum leap towards their dreams]]></title>
+    <updated>2026-12-16T00:25:42+00:00</updated>
+    <content type="html"><![CDATA[<p>Crime, teenage pregnancy and a lack of safe spaces for children are among the challenges facing families in Kibera slum.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cqvg25dxv73eo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[Crime, teenage pregnancy and a lack of safe spaces for children are among the challenges facing families in Kibera slum.]]></summary>
+    <published>2026-12-16T00:25:42+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmpdwg96043xo?at_medium=RSS&amp;at_campaign=rss</id>
@@ -161,14 +161,14 @@
     <published>2026-12-16T05:36:03+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cqvg25dxv73eo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Ballet helps children in Nairobi's biggest slum leap towards their dreams]]></title>
-    <updated>2026-12-16T00:25:42+00:00</updated>
-    <content type="html"><![CDATA[<p>Crime, teenage pregnancy and a lack of safe spaces for children are among the challenges facing families in Kibera slum.
+    <id>https://www.bbc.co.uk/news/articles/cm3wg289d97yo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Should women have their own court?]]></title>
+    <updated>2026-12-16T06:24:35+00:00</updated>
+    <content type="html"><![CDATA[<p>Every Thursday afternoon in Bristol a court sits with a female judge, a female defendant and female counsel.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cqvg25dxv73eo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Crime, teenage pregnancy and a lack of safe spaces for children are among the challenges facing families in Kibera slum.]]></summary>
-    <published>2026-12-16T00:25:42+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cm3wg289d97yo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[Every Thursday afternoon in Bristol a court sits with a female judge, a female defendant and female counsel.]]></summary>
+    <published>2026-12-16T06:24:35+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&amp;at_campaign=rss</id>
@@ -191,14 +191,14 @@
     <published>2026-12-15T17:34:50+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Trump agrees to answer questions under oath in BBC defamation lawsuit]]></title>
-    <updated>2026-12-15T18:22:58+00:00</updated>
-    <content type="html"><![CDATA[<p>The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday.
+    <id>https://www.bbc.co.uk/weather/articles/cm5y1nxvxdzno?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Single-digit temperatures to return as wind and rain sweep across UK]]></title>
+    <updated>2026-12-16T07:18:59+00:00</updated>
+    <content type="html"><![CDATA[<p>Warm air has lifted temperatures to 15C in parts of the UK but slightly chillier conditions are on the way, along with spells of wind and rain.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday.]]></summary>
-    <published>2026-12-15T18:22:58+00:00</published>
+    <link href="https://www.bbc.co.uk/weather/articles/cm5y1nxvxdzno?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[Warm air has lifted temperatures to 15C in parts of the UK but slightly chillier conditions are on the way, along with spells of wind and rain.]]></summary>
+    <published>2026-12-16T07:18:59+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&amp;at_campaign=rss</id>
@@ -251,6 +251,16 @@
     <published>2026-12-05T06:00:00+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/sport/football/articles/cqkg7v19w9jeo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[From Man Utd exit to a 'good moment' - what Amorim did next]]></title>
+    <updated>2026-12-16T07:28:27+00:00</updated>
+    <content type="html"><![CDATA[<p>Almost a year after being sacked by Manchester United, BBC Sport looks at the challenge Ruben Amorim faces reviving the fortunes of AC Milan.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cqkg7v19w9jeo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[Almost a year after being sacked by Manchester United, BBC Sport looks at the challenge Ruben Amorim faces reviving the fortunes of AC Milan.]]></summary>
+    <published>2026-12-16T07:28:27+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/cqdj1vzym0rpo?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[Cherki's perfect response serves as reminder of magical talent]]></title>
     <updated>2026-12-15T23:20:06+00:00</updated>
@@ -271,6 +281,16 @@
     <published>2026-12-16T06:44:15+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/sport/boxing/articles/ck1l039m2l3ro?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA['I suffered a lot' - Khelif wins on boxing return]]></title>
+    <updated>2026-12-16T07:29:09+00:00</updated>
+    <content type="html"><![CDATA[<p>Imane Khelif says she is "only looking at the positive" after winning her first professional bout since claiming Olympic gold in 2024.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/boxing/articles/ck1l039m2l3ro?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[Imane Khelif says she is "only looking at the positive" after winning her first professional bout since claiming Olympic gold in 2024.]]></summary>
+    <published>2026-12-16T07:29:09+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/sport/darts/articles/c65y1n08nz57o?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[Teenager Self becomes second-youngest main-draw winner]]></title>
     <updated>2026-12-15T17:14:45+00:00</updated>
@@ -281,33 +301,13 @@
     <published>2026-12-15T17:14:45+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/tennis/articles/cwkgmj42dzp7o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Former tennis chief banned for 18 years for match-fixing]]></title>
-    <updated>2026-12-16T06:02:35+00:00</updated>
-    <content type="html"><![CDATA[<p>A former Croatian tennis chief helped a criminal network manipulate matches by allocating wildcards and arranging tournament schedules.
+    <id>https://www.bbc.co.uk/sport/olympics/articles/cqgm30wx9gzno?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Hockey and equestrian miss out on automatic 2032 Olympics spots]]></title>
+    <updated>2026-12-15T20:03:29+00:00</updated>
+    <content type="html"><![CDATA[<p>Hockey, golf and all three equestrian events miss out on automatic inclusion for the 2032 Brisbane Olympics.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/tennis/articles/cwkgmj42dzp7o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[A former Croatian tennis chief helped a criminal network manipulate matches by allocating wildcards and arranging tournament schedules.]]></summary>
-    <published>2026-12-16T06:02:35+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/cricket/articles/cmd71qg7yj8vo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Root 'grateful' for grandfather's influence]]></title>
-    <updated>2026-12-15T17:43:09+00:00</updated>
-    <content type="html"><![CDATA[<p>England captain Joe Root says he is “incredibly grateful” for the influence his grandfather Don had on his career, following his death earlier this week.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/cricket/articles/cmd71qg7yj8vo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[England captain Joe Root says he is “incredibly grateful” for the influence his grandfather Don had on his career, following his death earlier this week.]]></summary>
-    <published>2026-12-15T17:43:09+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/cmn90r30nj5wo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA['Liability' Fernandes among those who should not be at Man Utd - Rooney]]></title>
-    <updated>2026-12-15T12:55:52+00:00</updated>
-    <content type="html"><![CDATA[<p>Former Manchester United forward Wayne Rooney says captain Bruno Fernandes, Marcus Rashford, Luke Shaw and Harry Maguire should not still be at the club.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/cmn90r30nj5wo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Former Manchester United forward Wayne Rooney says captain Bruno Fernandes, Marcus Rashford, Luke Shaw and Harry Maguire should not still be at the club.]]></summary>
-    <published>2026-12-15T12:55:52+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/olympics/articles/cqgm30wx9gzno?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[Hockey, golf and all three equestrian events miss out on automatic inclusion for the 2032 Brisbane Olympics.]]></summary>
+    <published>2026-12-15T20:03:29+00:00</published>
   </entry>
 </feed>
