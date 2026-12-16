@@ -676,7 +676,7 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 经过3天的活动，为创新创业界举办了多项务实活动的2026年越南国家创新创业节（TECHFEST）于12月13日圆满落幕。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/yqdxlbjwq/2026_12_05/a0c68e1e008080ded991-4282-5714-340-8962.jpg?w=800&ssl=1&quality=75" alt="党中央总书记、国家主席苏林与2026年VinFuture奖领奖者合影。"></div><p align="center"><em>党中央总书记、国家主席苏林与2026年VinFuture奖领奖者合影。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fyqdxlbjwq%2F2026_12_05%2Fa0c68e1e008080ded991-4282-5714-340-8962.jpg&q=75" alt="党中央总书记、国家主席苏林与2026年VinFuture奖领奖者合影。"></div><p align="center"><em>党中央总书记、国家主席苏林与2026年VinFuture奖领奖者合影。</em></p>
 
 党中央总书记、国家主席苏林出席2026年VinFuture全球科技奖颁奖典礼
 

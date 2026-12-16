@@ -1186,11 +1186,11 @@ APEC 2027：汇聚知识、共创未来的机遇
 
 在对哈萨克斯坦共和国进行正式访问期间，越南国会主席陈青敏及夫人与越南高级代表团于当地时间9日上午参观了哈萨克斯坦国家博物馆。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg%2Fvnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif&q=75" alt="在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社"></div><p align="center"><em>在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk2vFEvKvxp5DhCyU419m-NagwIp0NbP7jwZ4O1D66bCF%2Fngay-cua-pho.jpg.avif&q=75" alt="从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情 图自越通社"></div><p align="center"><em>从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情 图自越通社</em></p>
 
-国际合作在顺化遗产保护工作中发挥重要作用
+越南河粉荟萃 南北风味开启香飘世界新征程
 
-历经战争、自然灾害和岁月变迁，顺化古都的遗产体系一度面临严重损毁和消失的风险。从1981年国际社会发出拯救遗产的呼吁，到1993年顺化古都遗迹群被联合国教科文组织列入《世界遗产名录》，遗产重生之路始终离不开国际社会的重要支持。三十多年来，遗产保护取得的成果也对进一步发挥联合国教科文组织的作用，提升管理能力以及推动遗产保护与可持续发展相结合提出了新的要求。
+从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情。2026年越南河粉日不仅将为胡志明市带来一场美食盛宴，也将成为向世界推介越南特色美食、提升越南河粉国际影响力的重要契机。
 
 標籤：陈青敏、哈萨克斯坦国家博物馆、努尔兰·别克纳扎罗夫、阿斯塔纳、战略伙伴关系、Văn hóa soi đường、NQ 80、Hệ giá trị Việt_ 1
 

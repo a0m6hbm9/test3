@@ -1,3 +1,61 @@
+### The photo Ryan Bayldon-Lumsden's defence used in their closing arguments
+
+*2026-12-16 06:41｜Nicholas McElroy*
+
+This is the image Ryan Bayldon-Lumsden's defence team chose to show the jury to launch their closing arguments in his murder trial.
+
+標籤：Courts
+
+
+---
+### Breaking: Woolworths delays online shopping restart until 2027
+
+*2026-12-16 06:35*
+
+Woolworths says its online shopping ‌services will not resume until the ‌new year following cyber attacks ‌in early ‌December.
+
+
+---
+### Former coach of alleged carjacker calls for more support for at-risk teens
+
+*2026-12-16 06:33｜Rosie Barnett*
+
+The former basketball coach of alleged carjacker Elijah Guer says his former player had struggled mentally in the 12 months before his arrest.
+
+標籤：Courts、Crime、Youth Crime
+
+
+---
+### PM's unapproved use of Temper Trap song sparks criticism
+
+*2026-12-16 06:23｜Ewa Staszewska*
+
+Australian rock band Temper Trap did not give permission for their music to be used to promote Anthony Albanese's meeting about AI.
+
+標籤：Federal Government、AI、Government and Politics、Music Industry
+
+
+---
+### Sick pig slaughter allegations erode confidence in Chinese food safety
+
+*2026-12-16 06:23｜Jason Fang*
+
+A rare investigative report by a Shanghai state media platform has renewed concerns about pork safety in China.
+
+標籤：Food Safety、Animal Diseases、Biosecurity
+
+
+---
+### Super industry's half-a-billion-dollar marketing spending spree
+
+*2026-12-16 06:22｜Jessica Irvine*
+
+The annual listing showing how much members money superannuation funds outlay to spruik their schemes.
+
+標籤：Superannuation、Advertising and Marketing Industry、Ethical Investment、Economic Trends and Indicators
+
+
+---
 ### Christmas Day to deliver possible monsoon, heatwave and sunshine
 
 *2026-12-16 06:14｜Tom Saunders*
@@ -185,63 +243,3 @@ Australia and New Zealand are off to Adelaide for the second Test of a four-game
 A Tasmanian council has temporarily closed a public pool after parents complained of children suffering rashes and sore eyes, with one mum posting a before-and-after image of a bathing suit she says has been bleached of colour.
 
 標籤：Public Health
-
-
----
-### New charges laid over boat crash that killed wife, AFL player's mother
-
-*2026-12-16 02:16*
-
-A man who allegedly skippered a boat that crashed and killed his wife and her friend, the mother of a West Coast Eagles footballer, is re-arrested and charged with manslaughter two years after his trial was abandoned.
-
-標籤：Crime、Accidents and Emergency Incidents、Marine Incidents
-
-
----
-### Former AFL player Nicky Winmar found guilty of strangling ex-girlfriend
-
-*2026-12-16 02:07｜Olivia Jenkins*
-
-Disgraced AFL great Nicky Winmar has been found guilty of strangling his ex-girlfriend during a drunken rage in a Docklands hotel last year.
-
-標籤：Courts、Assault、Domestic Violence、AFL
-
-
----
-### Paula Duncan shares the year that changed the course of her life
-
-*2026-12-16 02:00｜Adelaide Miller*
-
-The Australian TV star, who won seven Logies for her role in Cop Shop, reflects on how profound heartbreak and grief invited forgiveness into her life and marriage.
-
-標籤：Family and Relationships
-
-
----
-### Man to face manslaughter charges over one of NZ's worst industrial disasters
-
-*2026-12-16 01:47*
-
-The man, who has not been named, was arrested overseas on Tuesday and is awaiting extradition to New Zealand, police say.
-
-標籤：Law, Crime and Justice、Workplace Accidents and Incidents
-
-
----
-### Tassal leaves salmon pens empty at Okehampton Bay due to warming waters
-
-*2026-12-16 01:45｜Jano Gibson*
-
-Tassal confirms it will not farm fish at its salmon pens at Okehampton Bay on Tasmania's east coast this summer due to fish health risks caused by warmer waters.
-
-標籤：Fishing and Aquaculture Industry、Climate Change
-
-
----
-### SA government commits $103m loan to complete golf course upgrade
-
-*2026-12-16 01:43｜Shannon Pearce*
-
-Adelaide Oval will take over management of the North Adelaide Golf Course, a move Adelaide's Lord Mayor says is "bitterly disappointing" and turns the space into a "profit-driven enterprise".
-
-標籤：Urban Development and Planning、Golf、State and Territory Government

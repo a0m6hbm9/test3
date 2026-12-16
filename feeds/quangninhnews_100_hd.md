@@ -928,7 +928,7 @@
 
 (本报讯）煤炭行业机械制造业的发展，正通过满足国外合作伙伴需求的产品逐步展现出来。在越南煤炭矿产工业集团机械制造股份公司，来自日本的订单以及与挪威合作伙伴开展的合作项目，正助力企业开拓新的市场，逐步彰显其制造能力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FfeE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKR8Qg2k_U7_8Da2feQuRHAW%2Focop.jpg.avif&q=75" alt="2026广宁秋色“一乡一品” （OCOP）产品暨各地特产展销会将于11月10日至15日举行"></div>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/feE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKR8Qg2k_U7_8Da2feQuRHAW/ocop.jpg.avif?w=1200&ssl=1&quality=75" alt="2026广宁秋色“一乡一品” （OCOP）产品暨各地特产展销会将于11月10日至15日举行"></div>
 
 2026广宁秋色“一乡一品” （OCOP）产品暨各地特产展销会将于11月10日至15日举行
 
@@ -984,7 +984,7 @@
 
 （本报讯）姑苏已在居民和游客较为集中的两处区域建成免费无线网络，共安装5台无线接入设备，可同时满足约1000台终端设备的上网需求。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FfeE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKR8Qg2k_U7_8Da2feQuRHAW%2Focop.jpg.avif&q=75" alt="2026广宁秋色“一乡一品” （OCOP）产品暨各地特产展销会将于11月10日至15日举行"></div>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/feE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKR8Qg2k_U7_8Da2feQuRHAW/ocop.jpg.avif?w=1200&ssl=1&quality=75" alt="2026广宁秋色“一乡一品” （OCOP）产品暨各地特产展销会将于11月10日至15日举行"></div>
 
 2026广宁秋色“一乡一品” （OCOP）产品暨各地特产展销会将于11月10日至15日举行
 
@@ -1012,7 +1012,7 @@
 
 （本报讯）2026年10月31日至11月1日，以“Sail into Exceptional”（驶向非凡）为主题的Athena Premium Cruise盛大开业庆典在广宁市下龙国际客运港举行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FfeE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKR8Qg2k_U7_8Da2feQuRHAW%2Focop.jpg.avif&q=75" alt="2026广宁秋色“一乡一品” （OCOP）产品暨各地特产展销会将于11月10日至15日举行"></div>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/feE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKR8Qg2k_U7_8Da2feQuRHAW/ocop.jpg.avif?w=1200&ssl=1&quality=75" alt="2026广宁秋色“一乡一品” （OCOP）产品暨各地特产展销会将于11月10日至15日举行"></div>
 
 2026广宁秋色“一乡一品” （OCOP）产品暨各地特产展销会将于11月10日至15日举行
 
@@ -1054,7 +1054,7 @@
 
 10月28日上午，广宁市科学技术应用与创新中心联合ATIN科技创新股份公司、罗宾盛旺有限责任公司，共同举行人工智能研究与应用合作中心暨绿色科技—数字能源产品展示区启用仪式。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FfeE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKR8Qg2k_U7_8Da2feQuRHAW%2Focop.jpg.avif&q=75" alt="2026广宁秋色“一乡一品” （OCOP）产品暨各地特产展销会将于11月10日至15日举行"></div>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/feE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKR8Qg2k_U7_8Da2feQuRHAW/ocop.jpg.avif?w=1200&ssl=1&quality=75" alt="2026广宁秋色“一乡一品” （OCOP）产品暨各地特产展销会将于11月10日至15日举行"></div>
 
 2026广宁秋色“一乡一品” （OCOP）产品暨各地特产展销会将于11月10日至15日举行
 
@@ -1152,7 +1152,7 @@
 
 12月6日，广宁市安子坊将在安子历史遗迹及名胜区举办“铜寺之巅迎曙光”活动，届时将开展越南吉尼斯纪录认证活动，预计参与人数超过1万人。值此之际，松林发展股份公司推出索道票价五折优惠，为民众和游客参与活动提供便利。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F3onda0qXLujhq17Hgbfd7_8uKLv5Y8k6kFVkxJ_3tMY9LwWPbHJWHy-U_M9rcNRi_DmFMrJffyJjhMBjh5Ls_jqMDWmhW5rAVql7GSGGg64S9uFHoin00mGFF4QimAQEQcKHm7zhFmq69t0uUYtog2a2s7R3DW1jN1UfyXXrz2nad1wJxYiSvpTS7iQpzIct6d-iy9Wvfb0QkLl8fghcO8riSwxvXUjJiPno70RqtV8%2F2520519-du-khach-nga-trai-nghiem-dich-vu-tren-tau-grand-pioneers-kham-pha-hanh-trinh-di-san-tren-vinh-ha-long-vinh-bai-tu-long-11302019.jpg.avif&q=75" alt="下龙入选2026年越南搜索热度增长最快的旅游目的地榜单"></div>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/3onda0qXLujhq17Hgbfd7_8uKLv5Y8k6kFVkxJ_3tMY9LwWPbHJWHy-U_M9rcNRi_DmFMrJffyJjhMBjh5Ls_jqMDWmhW5rAVql7GSGGg64S9uFHoin00mGFF4QimAQEQcKHm7zhFmq69t0uUYtog2a2s7R3DW1jN1UfyXXrz2nad1wJxYiSvpTS7iQpzIct6d-iy9Wvfb0QkLl8fghcO8riSwxvXUjJiPno70RqtV8/2520519-du-khach-nga-trai-nghiem-dich-vu-tren-tau-grand-pioneers-kham-pha-hanh-trinh-di-san-tren-vinh-ha-long-vinh-bai-tu-long-11302019.jpg.avif?w=1200&ssl=1&quality=75" alt="下龙入选2026年越南搜索热度增长最快的旅游目的地榜单"></div>
 
 下龙入选2026年越南搜索热度增长最快的旅游目的地榜单
 
@@ -1208,7 +1208,7 @@
 
 11月21日至28日，广宁迎来俄罗斯旅游考察团。考察团由41名代表组成，成员来自俄罗斯联邦各大旅游协会、旅行社及主流媒体机构，此行旨在实地考察广宁的旅游产品。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F3onda0qXLujhq17Hgbfd7_8uKLv5Y8k6kFVkxJ_3tMY9LwWPbHJWHy-U_M9rcNRi_DmFMrJffyJjhMBjh5Ls_jqMDWmhW5rAVql7GSGGg64S9uFHoin00mGFF4QimAQEQcKHm7zhFmq69t0uUYtog2a2s7R3DW1jN1UfyXXrz2nad1wJxYiSvpTS7iQpzIct6d-iy9Wvfb0QkLl8fghcO8riSwxvXUjJiPno70RqtV8%2F2520519-du-khach-nga-trai-nghiem-dich-vu-tren-tau-grand-pioneers-kham-pha-hanh-trinh-di-san-tren-vinh-ha-long-vinh-bai-tu-long-11302019.jpg.avif&q=75" alt="下龙入选2026年越南搜索热度增长最快的旅游目的地榜单"></div>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/3onda0qXLujhq17Hgbfd7_8uKLv5Y8k6kFVkxJ_3tMY9LwWPbHJWHy-U_M9rcNRi_DmFMrJffyJjhMBjh5Ls_jqMDWmhW5rAVql7GSGGg64S9uFHoin00mGFF4QimAQEQcKHm7zhFmq69t0uUYtog2a2s7R3DW1jN1UfyXXrz2nad1wJxYiSvpTS7iQpzIct6d-iy9Wvfb0QkLl8fghcO8riSwxvXUjJiPno70RqtV8/2520519-du-khach-nga-trai-nghiem-dich-vu-tren-tau-grand-pioneers-kham-pha-hanh-trinh-di-san-tren-vinh-ha-long-vinh-bai-tu-long-11302019.jpg.avif?w=1200&ssl=1&quality=75" alt="下龙入选2026年越南搜索热度增长最快的旅游目的地榜单"></div>
 
 下龙入选2026年越南搜索热度增长最快的旅游目的地榜单
 
@@ -1250,7 +1250,7 @@
 
 (本报讯）英国知名报纸《每日电讯报》（The Telegraph）近日将越南广宁市下龙湾推荐为2026年东南亚冬季度假的理想目的地之一。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F3onda0qXLujhq17Hgbfd7_8uKLv5Y8k6kFVkxJ_3tMY9LwWPbHJWHy-U_M9rcNRi_DmFMrJffyJjhMBjh5Ls_jqMDWmhW5rAVql7GSGGg64S9uFHoin00mGFF4QimAQEQcKHm7zhFmq69t0uUYtog2a2s7R3DW1jN1UfyXXrz2nad1wJxYiSvpTS7iQpzIct6d-iy9Wvfb0QkLl8fghcO8riSwxvXUjJiPno70RqtV8%2F2520519-du-khach-nga-trai-nghiem-dich-vu-tren-tau-grand-pioneers-kham-pha-hanh-trinh-di-san-tren-vinh-ha-long-vinh-bai-tu-long-11302019.jpg.avif&q=75" alt="下龙入选2026年越南搜索热度增长最快的旅游目的地榜单"></div>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/3onda0qXLujhq17Hgbfd7_8uKLv5Y8k6kFVkxJ_3tMY9LwWPbHJWHy-U_M9rcNRi_DmFMrJffyJjhMBjh5Ls_jqMDWmhW5rAVql7GSGGg64S9uFHoin00mGFF4QimAQEQcKHm7zhFmq69t0uUYtog2a2s7R3DW1jN1UfyXXrz2nad1wJxYiSvpTS7iQpzIct6d-iy9Wvfb0QkLl8fghcO8riSwxvXUjJiPno70RqtV8/2520519-du-khach-nga-trai-nghiem-dich-vu-tren-tau-grand-pioneers-kham-pha-hanh-trinh-di-san-tren-vinh-ha-long-vinh-bai-tu-long-11302019.jpg.avif?w=1200&ssl=1&quality=75" alt="下龙入选2026年越南搜索热度增长最快的旅游目的地榜单"></div>
 
 下龙入选2026年越南搜索热度增长最快的旅游目的地榜单
 

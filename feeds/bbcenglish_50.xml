@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title><![CDATA[BBC News English（英國廣播公司英文）]]></title>
-  <updated>2026-12-16T06:09:13+00:00</updated>
+  <updated>2026-12-16T06:21:05+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -12,7 +12,7 @@
   <subtitle>BBC News English（英國廣播公司英文） 自動轉載 ─ 授權：版權屬英國廣播公司（BBC）及公眾</subtitle>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqgklvze1lp2o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Government to propose mandatory £150 fee on all households to fund]]></title>
+    <title><![CDATA[Government to propose £150 fee on all households to fund]]></title>
     <updated>2026-12-16T05:59:53+00:00</updated>
     <content type="html"><![CDATA[<p>The prime minister says "everybody will be asked to contribute" under the new model, which will see the licence fee cut from £180.
 </p>]]></content>
@@ -61,16 +61,6 @@
     <published>2026-12-16T05:53:15+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c3rrgyz9gj4qo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Unrest challenges Lebanese government's pledge to disarm Hezbollah]]></title>
-    <updated>2026-12-16T06:09:13+00:00</updated>
-    <content type="html"><![CDATA[<p>At the heart of the standoff is an issue that has long divided the country: Hezbollah's arsenal, and the question of who has the right to keep weapons.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c3rrgyz9gj4qo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[At the heart of the standoff is an issue that has long divided the country: Hezbollah's arsenal, and the question of who has the right to keep weapons.]]></summary>
-    <published>2026-12-16T06:09:13+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[US immigration agent charged with murder over Alex Pretti shooting]]></title>
     <updated>2026-12-16T00:07:01+00:00</updated>
@@ -79,16 +69,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[Border Patrol agent Jesus Ochoa faces two counts of murder over the killing of  Pretti, a US citizen, whose death sparked nationwide protests.]]></summary>
     <published>2026-12-16T00:07:01+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Tesco plans grocery deliveries by drone]]></title>
-    <updated>2026-12-16T00:16:03+00:00</updated>
-    <content type="html"><![CDATA[<p>If the trial gets the go-ahead it could be an important step towards the wider use of drones for deliveries.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[If the trial gets the go-ahead it could be an important step towards the wider use of drones for deliveries.]]></summary>
-    <published>2026-12-16T00:16:03+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmzx9l1l6191o?at_medium=RSS&amp;at_campaign=rss</id>
@@ -101,6 +81,26 @@
     <published>2026-12-15T22:01:19+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/c3rrgyz9gj4qo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Unrest challenges Lebanese government's pledge to disarm Hezbollah]]></title>
+    <updated>2026-12-16T06:09:13+00:00</updated>
+    <content type="html"><![CDATA[<p>At the heart of the standoff is an issue that has long divided the country: Hezbollah's arsenal, and the question of who has the right to keep weapons.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c3rrgyz9gj4qo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[At the heart of the standoff is an issue that has long divided the country: Hezbollah's arsenal, and the question of who has the right to keep weapons.]]></summary>
+    <published>2026-12-16T06:09:13+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Tesco plans grocery deliveries by drone]]></title>
+    <updated>2026-12-16T00:16:03+00:00</updated>
+    <content type="html"><![CDATA[<p>If the trial gets the go-ahead it could be an important step towards the wider use of drones for deliveries.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[If the trial gets the go-ahead it could be an important step towards the wider use of drones for deliveries.]]></summary>
+    <published>2026-12-16T00:16:03+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[Point at which humans can no longer keep pace with AI has begun, Anthropic says]]></title>
     <updated>2026-12-15T18:02:43+00:00</updated>
@@ -111,24 +111,14 @@
     <published>2026-12-15T18:02:43+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cm9w9zgzqlreo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Mother of Henry Nowak's killer to be deported on 9 January]]></title>
-    <updated>2026-12-15T17:34:50+00:00</updated>
-    <content type="html"><![CDATA[<p>Kiran Kaur, the mother of Vickrum Digwa, has been told she will be deported on 9 January.
+    <id>https://www.bbc.co.uk/news/articles/cvkg5k91lj10o?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Doomsday for Doomsday: Critics pan Marvel's Avengers reunion]]></title>
+    <updated>2026-12-16T04:54:22+00:00</updated>
+    <content type="html"><![CDATA[<p>Critics have questioned if Marvel's multiverse crossover blockbuster is the worst ever film from the franchise.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cm9w9zgzqlreo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Kiran Kaur, the mother of Vickrum Digwa, has been told she will be deported on 9 January.]]></summary>
-    <published>2026-12-15T17:34:50+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Trump agrees to answer questions under oath in BBC defamation lawsuit]]></title>
-    <updated>2026-12-15T18:22:58+00:00</updated>
-    <content type="html"><![CDATA[<p>The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday.]]></summary>
-    <published>2026-12-15T18:22:58+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cvkg5k91lj10o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[Critics have questioned if Marvel's multiverse crossover blockbuster is the worst ever film from the franchise.]]></summary>
+    <published>2026-12-16T04:54:22+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cr5y1vn46476o?at_medium=RSS&amp;at_campaign=rss</id>
@@ -139,6 +129,16 @@
     <link href="https://www.bbc.co.uk/news/articles/cr5y1vn46476o?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[Without food cravings, many say their focus shifts to family but others admit a Christmas with no indulgence can feel odd.]]></summary>
     <published>2026-12-16T05:56:05+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[G20 exposes rifts between Trump and allies on Russia]]></title>
+    <updated>2026-12-16T01:44:27+00:00</updated>
+    <content type="html"><![CDATA[<p>The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.]]></summary>
+    <published>2026-12-16T01:44:27+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmn80wx6p4x6o?at_medium=RSS&amp;at_campaign=rss</id>
@@ -161,16 +161,6 @@
     <published>2026-12-16T00:23:55+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cqvg25dxv73eo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Ballet helps children in Nairobi's biggest slum leap towards their dreams]]></title>
-    <updated>2026-12-16T00:25:42+00:00</updated>
-    <content type="html"><![CDATA[<p>Crime, teenage pregnancy and a lack of safe spaces for children are among the challenges facing families in Kibera slum.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cqvg25dxv73eo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Crime, teenage pregnancy and a lack of safe spaces for children are among the challenges facing families in Kibera slum.]]></summary>
-    <published>2026-12-16T00:25:42+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/cmpdwg96043xo?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[The Papers: 'Feathers fly at G20' and 'Plan to save the BBC']]></title>
     <updated>2026-12-16T05:36:03+00:00</updated>
@@ -181,24 +171,44 @@
     <published>2026-12-16T05:36:03+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cvkg5k91lj10o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Doomsday for Doomsday: Critics pan Marvel's Avengers reunion]]></title>
-    <updated>2026-12-16T04:54:22+00:00</updated>
-    <content type="html"><![CDATA[<p>Critics have questioned if Marvel's multiverse crossover blockbuster is the worst ever film from the franchise.
+    <id>https://www.bbc.co.uk/news/articles/cqvg25dxv73eo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Ballet helps children in Nairobi's biggest slum leap towards their dreams]]></title>
+    <updated>2026-12-16T00:25:42+00:00</updated>
+    <content type="html"><![CDATA[<p>Crime, teenage pregnancy and a lack of safe spaces for children are among the challenges facing families in Kibera slum.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cvkg5k91lj10o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Critics have questioned if Marvel's multiverse crossover blockbuster is the worst ever film from the franchise.]]></summary>
-    <published>2026-12-16T04:54:22+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cqvg25dxv73eo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[Crime, teenage pregnancy and a lack of safe spaces for children are among the challenges facing families in Kibera slum.]]></summary>
+    <published>2026-12-16T00:25:42+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cm0rkl178540o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Grooming gang victim 'prosecuted rather than protected', inquiry hears]]></title>
-    <updated>2026-12-15T17:24:07+00:00</updated>
-    <content type="html"><![CDATA[<p>A grooming gang victim says she was "raped more times than she can count"
+    <id>https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA['Deepfake' among 100 new AI terms developed for BSL users]]></title>
+    <updated>2026-12-16T06:21:05+00:00</updated>
+    <content type="html"><![CDATA[<p>New dedicated signs have been developed for 100 artificial intelligence terms in British Sign Language (BSL).
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cm0rkl178540o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[A grooming gang victim says she was "raped more times than she can count"]]></summary>
-    <published>2026-12-15T17:24:07+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[New dedicated signs have been developed for 100 artificial intelligence terms in British Sign Language (BSL).]]></summary>
+    <published>2026-12-16T06:21:05+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cm9w9zgzqlreo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Mother of Henry Nowak's killer to be deported on 9 January]]></title>
+    <updated>2026-12-15T17:34:50+00:00</updated>
+    <content type="html"><![CDATA[<p>Kiran Kaur, the mother of Vickrum Digwa, has been told she will be deported on 9 January.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cm9w9zgzqlreo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[Kiran Kaur, the mother of Vickrum Digwa, has been told she will be deported on 9 January.]]></summary>
+    <published>2026-12-15T17:34:50+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Trump agrees to answer questions under oath in BBC defamation lawsuit]]></title>
+    <updated>2026-12-15T18:22:58+00:00</updated>
+    <content type="html"><![CDATA[<p>The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday.]]></summary>
+    <published>2026-12-15T18:22:58+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&amp;at_campaign=rss</id>
@@ -221,16 +231,6 @@
     <published>2026-12-16T03:00:46+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cz9k27yy839o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[How much is the BBC licence fee and how could it change?]]></title>
-    <updated>2026-12-15T20:34:08+00:00</updated>
-    <content type="html"><![CDATA[<p>The corporation says it needs a new funding model to sustain its public service mission.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cz9k27yy839o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[The corporation says it needs a new funding model to sustain its public service mission.]]></summary>
-    <published>2026-12-15T20:34:08+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/ckregyn8eg7wo?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[Windsor Castle hosts silent disco as King seeks 'hand of friendship' for the lonely]]></title>
     <updated>2026-12-15T19:11:15+00:00</updated>
@@ -239,16 +239,6 @@
     <link href="https://www.bbc.co.uk/news/articles/ckregyn8eg7wo?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[King Charles says too many people will feel isolated and lonely at Christmas.]]></summary>
     <published>2026-12-15T19:11:15+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmkg5kngejlwo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Clare Balding named as new Desert Island Discs presenter]]></title>
-    <updated>2026-12-15T13:04:13+00:00</updated>
-    <content type="html"><![CDATA[<p>The presenter will take over from Lauren Laverne, who recently stepped down, in the new year.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmkg5kngejlwo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[The presenter will take over from Lauren Laverne, who recently stepped down, in the new year.]]></summary>
-    <published>2026-12-15T13:04:13+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c32l4j47275eo?at_medium=RSS&amp;at_campaign=rss</id>

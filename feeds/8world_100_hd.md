@@ -1,3 +1,131 @@
+### 防弹少年团粉丝村登场 从互动游戏到美食美妆体验
+
+*2026-12-16 13:07｜黄韵霓*
+
+摘要：韩国人气男团防弹少年团（BTS）的官方粉丝村今天（16日）在圣淘沙名胜世界会议中心登场，吸引本地和海外粉丝到场，活动将持续到22日。
+
+粉丝村设有游乐、美食和美妆三大主题区，包括旋转木马主题装置、拍照专区和官方周边商品快闪店。粉丝也可付费参与组队挑战，结识其他粉丝。
+
+有粉丝对现场体验表示满意，也有人认为额外付费项目太多。粉丝村普通入场费为10元，通过官网购票可获得10元消费券，组队互动游戏现场收费为每人35元。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/ezgif.com-gif-maker_3.gif?w=1200&ssl=1&quality=75" alt="防弹少年团官方粉丝村。（图：吕思娴、黄韵霓）"></div>
+
+防弹少年团官方粉丝村。（图：吕思娴、黄韵霓）
+
+韩国人气男团防弹少年团（BTS）的官方粉丝村今天（16日）在圣淘沙名胜世界会议中心登场，吸引本地和海外粉丝到场。有粉丝对活动体验表示满意，也有人认为额外付费的项目太多。
+
+防弹少年团将在本月17日、19日、20日和22日，在我国国家体育场举行四场演唱会，门票已售罄。
+
+新加坡是防弹少年团主题活动BTS THE CITY ARIRANG在东南亚的首站，也是今年在东南亚的唯一一站。官方粉丝村是系列活动之一，将开放到下星期二（22日）。
+
+走进粉丝村，首先映入眼帘的是迎宾隧道。现场设有旋转木马主题装置和拍照专区，旋转木马也会在特定时段呈现灯光秀。
+
+粉丝可额外付费参与互动游戏，组队完成四项挑战，考验团队的默契和合作能力，并在过程中结识其他粉丝。
+
+圣淘沙名胜世界一站式活动商务拓展高级总监黄佳伟表示，粉丝村的设计理念是促进人与人之间的交流。
+
+他说，防弹少年团的粉丝遍布全球，主办方希望通过活动，让来自不同国家、使用不同语言的粉丝聚在一起交流，留下难忘回忆。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/whatsapp_image_2026-12-16_at_12.53.46_pm_8.jpeg?w=1200&ssl=1&quality=75" alt="（图：黄韵霓）"></div><p align="center"><em>（图：黄韵霓）</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/whatsapp_image_2026-12-16_at_1.10.09_pm_0.jpeg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/whatsapp_image_2026-12-16_at_12.53.46_pm_10.jpeg?w=1200&ssl=1&quality=75" alt="互动游戏环节。（图：黄韵霓）"></div><p align="center"><em>互动游戏环节。（图：黄韵霓）</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/hero_image_-_2026-12-16t130448.440.jpg?w=1200&ssl=1&quality=75" alt="互动游戏环节。（图：吕思娴）"></div><p align="center"><em>互动游戏环节。（图：吕思娴）</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/whatsapp_image_2026-12-16_at_12.53.46_pm_11.jpeg?w=1200&ssl=1&quality=75" alt="互动游戏环节之默契大考验。（图：黄韵霓）"></div><p align="center"><em>互动游戏环节之默契大考验。（图：黄韵霓）</em></p>
+
+粉丝村开放首日就吸引不少本地及海外粉丝到场。不少粉丝对整体体验表示满意，但也有人认为额外付费项目太多，花费不菲。 来自菲律宾的Jovelyn和母亲一同前来体验粉丝村。她表示，现场环境舒适，也方便粉丝集中选购官方周边商品。
+
+本地粉丝Alia则和朋友一起来到粉丝村。她认为，现场空间宽敞，相比她曾在国外到访的粉丝村，这里的整体氛围更好。
+
+不过，来自香港的粉丝杨舒婷指出，虽然已经支付入场费，但大部分体验项目仍须另外付费。她认为，如果收费能降低，整体体验会更好。
+
+粉丝村的普通入场费为10元，通过官网购票可获得10元消费券。组队互动游戏的现场收费为每人35元。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/whatsapp_image_2026-12-16_at_12.53.46_pm_3.jpeg?w=1200&ssl=1&quality=75" alt="粉丝村还未开放，门外就已聚集大批粉丝排队等候进场。（图：吕思娴）"></div>
+
+粉丝村还未开放，门外就已聚集大批粉丝排队等候进场。（图：吕思娴）
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/whatsapp_image_2026-12-16_at_12.53.46_pm_4.jpeg?w=1200&ssl=1&quality=75" alt="休闲娱乐区。（图：黄韵霓）"></div><p align="center"><em>休闲娱乐区。（图：黄韵霓）</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/screenshot_2026-12-16_140848.png?w=1200&ssl=1&quality=75" alt="曾兄弟旅游集团发生资料外泄事件 约8万名顾客受影响"></div><p align="center"><em>曾兄弟旅游集团发生资料外泄事件 约8万名顾客受影响</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
+
+標籤：BTS、防弹少年团、粉丝村、Fan village
+
+
+---
+### 曾兄弟旅游集团发生资料外泄事件 约8万名顾客受影响
+
+*2026-12-16 13:54｜8world*
+
+摘要：曾兄弟旅游集团发生网络安全事故，约8万名顾客个人资料遭窃取。
+
+可能外泄资料包括护照资料、电邮地址和联络号码，不涉及信用卡或银行户头资料。
+
+集团已通知受影响顾客并通报当局；个人数据保护委员会正在调查。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/screenshot_2026-12-16_140848.png?w=1200&ssl=1&quality=75" alt="曾兄弟。（图：谷歌街景）"></div><p align="center"><em>曾兄弟。（图：谷歌街景）</em></p>
+
+曾兄弟旅游集团的第三方服务供应商发生网络安全事故，约8万名顾客的个人资料遭窃取，可能外泄的资料包括护照资料、电邮地址和联络号码。
+
+曾兄弟集团今天（16日）表示，集团在12月10日发现，支援旅游预订系统的一个服务器遭未经授权的访问，事故涉及一家第三方服务供应商。
+
+受影响的是曾兄弟旅行社（Chan Brothers Travel）和Chan’s World Holidays的顾客，其中约5%持有外国护照。
+
+每名顾客可能外泄的个人资料不尽相同，但不涉及信用卡或银行户头资料。
+
+集团已开始直接通知受影响的顾客，并向他们提供防范措施方面的建议。
+
+集团也呼吁顾客提高警惕，提防可疑电邮、短信或来电，尤其是声称来自这两家旅行社的通讯，并通过官方渠道核实真伪。
+
+集团已向有关当局通报这起事故，并聘请外部网络安全专家展开调查，评估资料外泄的范围。
+
+集团也就事件引起顾客担忧致歉，并表示旗下旅游服务不受影响。
+
+个人数据保护委员会答复《8视界新闻网》询问时表示，委员会已知晓这起网安事故，并且正在调查中。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fthumbnail.png%3Fitok%3DrOAwrZQw&q=75" alt="20261215 plane"></div><p align="center"><em>20261215 plane</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797336009-image.jpg%3Fitok%3DW_F7hc4j&q=75" alt="20261215_TR_Leadup_ThemeSong"></div><p align="center"><em>20261215_TR_Leadup_ThemeSong</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F36_yzh_effie_lo_thumbnail_short_2_with_title.jpg%3Fitok%3DSz8k5OKB&q=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
+
+標籤：曾兄弟旅行社、Chan Brothers Travel、网安事件、资料外泄、data breach
+
+
+---
 ### 韩国首辆无人驾驶德士在首尔试行 计划2028年扩大服务
 
 *2026-12-16 13:53｜8world*
@@ -18,6 +146,10 @@
 
 这名司机坦言目前辛苦了一天，可能也赚不了多少钱，如今无人驾驶汽车开始试行，可能会进一步加重他们的经济负担。首尔市政府计划在明年第一季，将无人驾驶德士增加到三辆，并争取在2028年，将服务扩展到江南等主要地区，到时将撤走车内安全员，并开始向乘客收费。市政府的目标是到了2030年时，能透过这项试点计划，累计收集1亿公里的自动驾驶学习数据，以帮助韩国企业，缩小同美国和中国等竞争对手的差距。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
+
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
@@ -25,10 +157,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/parking-sg-app.png?w=1200&ssl=1&quality=75" alt="Parking.sg网安事故 黑客尝试入侵多达254次"></div><p align="center"><em>Parking.sg网安事故 黑客尝试入侵多达254次</em></p>
 
 標籤：韩国、South Korea、无人驾驶、driverless car
 
@@ -54,6 +182,10 @@
 
 这名男子说受困的女婿是家中支柱，如果女婿无法平安归来，两个家庭都会支离破碎。初步调查显示，爆炸可能是在开采煤炭时，因甲烷气体积聚而引发，导致矿井的通风系统受损。有矿工指在事发前曾反映上述问题，但管理层无视警告。另一名矿工也声称主管要求他保持沉默，继续钻孔放置炸药。印度煤矿工人协会发声明指，这起意外是一场严重忽视安全，以及缺乏适当监督机制造成的结果。西孟加拉邦首席部长表示，公司管理层在事故后逃离现场，还切断矿井电源。当局目前已经逮捕一名公司董事，以及另一名员工。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
+
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
@@ -61,10 +193,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fparking-sg-app.png%3Fitok%3DzoepH6Op&q=75" alt="Parking.sg网安事故 黑客尝试入侵多达254次"></div><p align="center"><em>Parking.sg网安事故 黑客尝试入侵多达254次</em></p>
 
 標籤：印度、India、煤矿场、爆炸、blast、coal mine
 
@@ -106,6 +234,10 @@
 
 截至今年11月底，新航集团的客运网络已覆盖35个国家和地区的139个目的地，货运网络则涵盖36个国家和地区的142个目的地。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
+
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
@@ -113,10 +245,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/parking-sg-app.png?w=1200&ssl=1&quality=75" alt="Parking.sg网安事故 黑客尝试入侵多达254次"></div><p align="center"><em>Parking.sg网安事故 黑客尝试入侵多达254次</em></p>
 
 標籤：新航、Singapore Airlines、营运数据
 
@@ -160,6 +288,10 @@
 
 法官因此驳回诉讼，并谕令原告支付1万6000元堂费和956.20元的相关开支，另加适用的消费税。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
+
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
@@ -167,10 +299,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/parking-sg-app.png?w=1200&ssl=1&quality=75" alt="Parking.sg网安事故 黑客尝试入侵多达254次"></div><p align="center"><em>Parking.sg网安事故 黑客尝试入侵多达254次</em></p>
 
 標籤：许晓沛、Iris Koh、Telegram、诽谤、defamation
 
@@ -218,15 +346,17 @@
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fthumbnail.png%3Fitok%3DrOAwrZQw&q=75" alt="20261215 plane"></div><p align="center"><em>20261215 plane</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797336009-image.jpg%3Fitok%3DW_F7hc4j&q=75" alt="20261215_TR_Leadup_ThemeSong"></div><p align="center"><em>20261215_TR_Leadup_ThemeSong</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F36_yzh_effie_lo_thumbnail_short_2_with_title.jpg%3Fitok%3DSz8k5OKB&q=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/parking-sg-app.png?w=1200&ssl=1&quality=75" alt="Parking.sg网安事故 黑客尝试入侵多达254次"></div><p align="center"><em>Parking.sg网安事故 黑客尝试入侵多达254次</em></p>
 
 標籤：乳房X光检查、mammogram、乳癌、breast cancer、新加坡科技研究局、A*star
 
@@ -274,15 +404,17 @@ Swee Lee表示，公司已审查服务供应商提交的报告，并就事件通
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fthumbnail.png%3Fitok%3DrOAwrZQw&q=75" alt="20261215 plane"></div><p align="center"><em>20261215 plane</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797336009-image.jpg%3Fitok%3DW_F7hc4j&q=75" alt="20261215_TR_Leadup_ThemeSong"></div><p align="center"><em>20261215_TR_Leadup_ThemeSong</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F36_yzh_effie_lo_thumbnail_short_2_with_title.jpg%3Fitok%3DSz8k5OKB&q=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fparking-sg-app.png%3Fitok%3DzoepH6Op&q=75" alt="Parking.sg网安事故 黑客尝试入侵多达254次"></div><p align="center"><em>Parking.sg网安事故 黑客尝试入侵多达254次</em></p>
 
 標籤：Swee Lee、资料外泄、data breach、个人资料
 
@@ -316,6 +448,10 @@ Swee Lee表示，公司已审查服务供应商提交的报告，并就事件通
 
 特朗普则形容习近平是伟大的领导人，并表示，两人相互理解、相互尊重。他愿意同习近平保持密切交往，就美中关系重大问题坦诚深入沟通，促进两国战略稳定关系不断发展。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
+
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
@@ -323,10 +459,6 @@ Swee Lee表示，公司已审查服务供应商提交的报告，并就事件通
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/parking-sg-app.png?w=1200&ssl=1&quality=75" alt="Parking.sg网安事故 黑客尝试入侵多达254次"></div><p align="center"><em>Parking.sg网安事故 黑客尝试入侵多达254次</em></p>
 
 標籤：特朗普、习近平、Donald Trump、xijinping、America、China
 
@@ -362,6 +494,10 @@ Swee Lee表示，公司已审查服务供应商提交的报告，并就事件通
 
 其次是澳大利亚和文莱，分别有1122人和857人。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
+
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
@@ -369,10 +505,6 @@ Swee Lee表示，公司已审查服务供应商提交的报告，并就事件通
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/parking-sg-app.png?w=1200&ssl=1&quality=75" alt="Parking.sg网安事故 黑客尝试入侵多达254次"></div><p align="center"><em>Parking.sg网安事故 黑客尝试入侵多达254次</em></p>
 
 標籤：马来西亚、Malaysia、放弃国籍、新加坡、最多
 
@@ -412,6 +544,10 @@ Swee Lee表示，公司已审查服务供应商提交的报告，并就事件通
 
 她指出，系统性风险可能有限，但银行将面临融资交易减少及手续费收入下滑的冲击，而数据中心业务对业绩的巨大贡献，短期内恐怕难以完全由其他业务填补。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
+
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
@@ -419,10 +555,6 @@ Swee Lee表示，公司已审查服务供应商提交的报告，并就事件通
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/parking-sg-app.png?w=1200&ssl=1&quality=75" alt="Parking.sg网安事故 黑客尝试入侵多达254次"></div><p align="center"><em>Parking.sg网安事故 黑客尝试入侵多达254次</em></p>
 
 標籤：华侨银行、星展银行、大华银行、晶片出口
 
@@ -458,6 +590,10 @@ Swee Lee表示，公司已审查服务供应商提交的报告，并就事件通
 
 诗丽吉的骨灰将同丈夫的一样，分别安放在大皇宫和两座皇家寺庙。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
+
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
@@ -465,10 +601,6 @@ Swee Lee表示，公司已审查服务供应商提交的报告，并就事件通
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fparking-sg-app.png%3Fitok%3DzoepH6Op&q=75" alt="Parking.sg网安事故 黑客尝试入侵多达254次"></div><p align="center"><em>Parking.sg网安事故 黑客尝试入侵多达254次</em></p>
 
 標籤：泰国、王太后诗丽吉、火化、国葬
 
@@ -494,6 +626,10 @@ Swee Lee表示，公司已审查服务供应商提交的报告，并就事件通
 
 一群少年夜间在西海岸大路（West Coast Highway）上骑行时，与一辆摩托车发生碰撞，其中两名15岁骑士受伤送院。 这起事故发生在前天（14日）晚上8点40分左右，地点是朝惹兰布罗（Jalan Buroh）方向的西海岸大路。 根据Tiktok用户SWIMWITHUS上载的视频画面，一名穿着黑衣的少年倒在路旁，表情痛苦，旁边有一辆前轮已经毁坏的脚踏车。另有一名站在旁边的少年自称是倒地少年的朋友，他的右手肘受伤流血，左脚膝盖处也贴着贴布。 除了两人之外，另有至少四名少年出现在现场，路边也停着多辆脚车。 视频是由一名驾车路过现场并提供救援的男子拍下。该男子从车里的急救箱中取出贴布为受伤的少年贴上，并向少年解释在路上骑行时应该如何注意安全。 不久后，救护人员来到现场，在检查了倒地少年的伤势后，用担架将他送上救护车。 警方受询时表示，这起事故涉及一辆摩托车和两辆脚车。两名脚车骑士皆为15岁，他们在清醒状态下被送往医院，目前正在协助警方调查，相关事故的调查正在进行中。 民防部队受询时则表示，救护人员将两人送到了国大医院。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
+
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
@@ -501,64 +637,8 @@ Swee Lee表示，公司已审查服务供应商提交的报告，并就事件通
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/parking-sg-app.png?w=1200&ssl=1&quality=75" alt="Parking.sg网安事故 黑客尝试入侵多达254次"></div><p align="center"><em>Parking.sg网安事故 黑客尝试入侵多达254次</em></p>
 
 標籤：西海岸大路、夜间骑行活动、公路安全、脚踏车意外
-
-
----
-### 连续完成25个俯卧撑 英国98岁翁创吉尼斯世界纪录
-
-*2026-12-16 11:28｜8world*
-
-摘要：英国98岁退休工程师比尔·科伯连续完成25个俯卧撑，获吉尼斯认证为全球最年长纪录保持者。
-
-科伯每天早晚各做20个俯卧撑；6月健身视频在社媒走红后受邀挑战纪录。
-
-他仍活跃于木片镶嵌义工制作，并笑言想在99岁打破自己的纪录。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="98岁的科伯每天坚持做40个俯卧撑，成为全球连续完成25个俯卧撑的最年长者。（图：BBC）"></div>
-
-98岁的科伯每天坚持做40个俯卧撑，成为全球连续完成25个俯卧撑的最年长者。（图：BBC）
-
-英国一名98岁老翁，坚持每天做40个俯卧撑（press-ups），因健身视频在社交媒体上走红，如今更成为全球连续完成25个俯卧撑的最年长者，创下吉尼斯世界纪录。
-
-英国广播公司（BBC）报道，来自英国萨福克郡伍德布里奇（Woodbridge, Suffolk）的退休工程师比尔·科伯（Bill Kober），每天早晚他都会各做20个俯卧撑。
-
-今年6月，科伯邀请BBC到住家拍摄他日常锻炼的过程，相关视频随后在社交媒体上获得数百万次观看，也让他受邀挑战世界纪录。
-
-科伯上个月在马特勒舍姆休闲中心（Martlesham Leisure），在众人的加油打气声中，一口气完成25个俯卧撑，当时他已年届98岁又165天。
-
-除了热爱运动，科伯也钻研木片镶嵌工艺长达30年，至今仍为他担任义工的慈善机构制作木制国际象棋棋盘和书签。
-
-科伯坦言自己非常爱吃甜食，偶尔也会小酌一杯葡萄酒，并将自己的好体魄归功于良好的基因。
-
-尽管已获颁吉尼斯世界纪录证书，科伯仍有意挑战自我，甚至笑言要在99岁时打破自己创下的纪录。
-
-这名将在2028年6月迎来百岁生日的老翁，还有不少心愿有待实现。
-
-家人透露，他还想尝试在飞行中的飞机机翼上行走，以及挑战高空跳伞。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/parking-sg-app.png?w=1200&ssl=1&quality=75" alt="Parking.sg网安事故 黑客尝试入侵多达254次"></div><p align="center"><em>Parking.sg网安事故 黑客尝试入侵多达254次</em></p>
-
-標籤：英国、United Kingdom、老翁、俯卧撑、世界纪录
 
 
 ---
@@ -582,6 +662,10 @@ Swee Lee表示，公司已审查服务供应商提交的报告，并就事件通
 
 兀兰关卡今早出境交通拥堵，前往马来西亚新山的通关时间一度超过两个小时。移民与关卡局今早（16日）9点55分在Facebook发文说，由于马来西亚方面的车龙回堵，导致兀兰关卡出境交通繁忙，预计通关将出现延误。根据手机应用Checkpoint.sg，早上10点51分左右，通过兀兰关卡前往新山，通关时间约需85分钟到130分钟。若通过兀兰关卡从新山入境我国，也需55至80分钟。在大士关卡方面，出境预计需时50至75分钟，入境则需25至35分钟。移民与关卡局建议旅客在出发前先查看交通状况，并关注当局的Facebook专页，以获取最新消息。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
+
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
@@ -589,10 +673,6 @@ Swee Lee表示，公司已审查服务供应商提交的报告，并就事件通
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/parking-sg-app.png?w=1200&ssl=1&quality=75" alt="Parking.sg网安事故 黑客尝试入侵多达254次"></div><p align="center"><em>Parking.sg网安事故 黑客尝试入侵多达254次</em></p>
 
 標籤：兀兰关卡、大士关卡、ica、移民与关卡局、陆交局
 
@@ -650,6 +730,10 @@ ActiveSG会员可使用积分全额支付健身房及游泳池通行证、体育
 
 会员可登录MyActiveSG+，查询积分余额、使用积分，以及查看可使用积分的体育活动和课程。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
+
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
@@ -657,10 +741,6 @@ ActiveSG会员可使用积分全额支付健身房及游泳池通行证、体育
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fparking-sg-app.png%3Fitok%3DzoepH6Op&q=75" alt="Parking.sg网安事故 黑客尝试入侵多达254次"></div><p align="center"><em>Parking.sg网安事故 黑客尝试入侵多达254次</em></p>
 
 標籤：SG60 ActiveSG积分、ActiveSG、新加坡体育理事会、SportSG
 
@@ -680,7 +760,7 @@ ActiveSG会员可使用积分全额支付健身房及游泳池通行证、体育
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/screenshot_2026-12-16_100608.png?w=1200&ssl=1&quality=75" alt="一名46岁男驾驶员被指于9月17日在兀兰路行驶时失控，车冲上路缘，撞上道路中央的护栏，导致九段护栏脱落。（图：新加坡警察部队）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fscreenshot_2026-12-16_100608.png%3Fitok%3DBZmfFwCT&q=75" alt="一名46岁男驾驶员被指于9月17日在兀兰路行驶时失控，车冲上路缘，撞上道路中央的护栏，导致九段护栏脱落。（图：新加坡警察部队）"></div>
 
 一名46岁男驾驶员被指于9月17日在兀兰路行驶时失控，车冲上路缘，撞上道路中央的护栏，导致九段护栏脱落。（图：新加坡警察部队）
 
@@ -712,6 +792,10 @@ ActiveSG会员可使用积分全额支付健身房及游泳池通行证、体育
 
 警方也提醒驾驶者，如果打算饮酒，就不应开车，而应选择乘搭德士、私召车或公共交通工具，另外也可使用代客驾驶服务，或安排没有饮酒的人开车送自己回家。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
+
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
@@ -719,10 +803,6 @@ ActiveSG会员可使用积分全额支付健身房及游泳池通行证、体育
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/parking-sg-app.png?w=1200&ssl=1&quality=75" alt="Parking.sg网安事故 黑客尝试入侵多达254次"></div><p align="center"><em>Parking.sg网安事故 黑客尝试入侵多达254次</em></p>
 
 標籤：酒后驾驶、drink driving、疏忽驾驶
 
@@ -768,15 +848,17 @@ ActiveSG会员可使用积分全额支付健身房及游泳池通行证、体育
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fthumbnail.png%3Fitok%3DrOAwrZQw&q=75" alt="20261215 plane"></div><p align="center"><em>20261215 plane</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797336009-image.jpg%3Fitok%3DW_F7hc4j&q=75" alt="20261215_TR_Leadup_ThemeSong"></div><p align="center"><em>20261215_TR_Leadup_ThemeSong</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F36_yzh_effie_lo_thumbnail_short_2_with_title.jpg%3Fitok%3DSz8k5OKB&q=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/parking-sg-app.png?w=1200&ssl=1&quality=75" alt="Parking.sg网安事故 黑客尝试入侵多达254次"></div><p align="center"><em>Parking.sg网安事故 黑客尝试入侵多达254次</em></p>
 
 標籤：新加坡、Singapore、乌鸦、国家公园局、市镇会、武吉巴督
 
@@ -820,6 +902,10 @@ ActiveSG会员可使用积分全额支付健身房及游泳池通行证、体育
 
 “我期待同伯纳姆首相携手合作，推动新英关系迈向新高峰，也希望不久后能迎接他到访新加坡！”
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
+
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
@@ -827,130 +913,8 @@ ActiveSG会员可使用积分全额支付健身房及游泳池通行证、体育
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/parking-sg-app.png?w=1200&ssl=1&quality=75" alt="Parking.sg网安事故 黑客尝试入侵多达254次"></div><p align="center"><em>Parking.sg网安事故 黑客尝试入侵多达254次</em></p>
 
 標籤：黄循财、二十国集团峰会、G20、德国、默茨、英国、伯纳姆、双边关系
-
-
----
-### 黄循财总理二十国集团峰会发言 关注能否及时应用AI造福人民
-
-*2026-12-16 07:52｜洪宝玲*
-
-摘要：黄循财总理在二十国集团峰会上表示，各国除了关注人工智能失控的风险，也应及时把握发展机遇，善用人工智能推动经济增长、创造更高薪的工作岗位及提高人民生活水平。
-
-我国目前不到一半的企业采用人工智能，多数仍停留在较表层的应用。黄总理强调，企业应利用人工智能推动业务转型、开拓新业务和增加营收，而非仅削减成本和人力。
-
-能源方面，我国正认真研究发展核能的可能性，包括小型模块化核反应堆和核聚变技术，并欢迎美国、中国及其他二十国集团伙伴参与亚细安能源发展，推动区域电网建设。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i3.wp.com/www.omnycontent.com/d/clips/7740012e-e1bd-4f85-81c4-a7f50047134a/e8f12ed4-5e65-4c37-9e86-a8400057488f/532dd607-a9c8-4c72-bc32-b52200177bb6/image.jpg?w=1200&ssl=1&quality=75"></div>
-
-出席二十国集团峰会的黄循财总理表示，各国除了关注人工智能失控的风险，也应该同样关注是否能及时把握人工智能带来的机遇，推动经济增长，改善人民生活。 他强调关键不只是研发最强大的人工智能系统和制定安全规范，而是如何善用人工智能技术让人民获益。
-
-出席二十国集团峰会的黄循财总理表示，各国除了关注人工智能失控的风险，也应该同样关注是否能及时把握人工智能带来的机遇，推动经济增长，改善人民生活。他强调关键不只是研发最强大的人工智能系统和制定安全规范，而是如何善用人工智能技术让人民获益。 黄总理当地时间星期二在主题为“能源充裕与创新”的会议上发表讲话时指出，目前我国不到一半的企业采用人工智能，当中大多数也只停留在聊天机器人等较表层的应用。 他认为，企业应该利用人工智能推动业务转型，不只是削减成本和人力，更要开拓新业务、增加营收。 总理指出，我国正按行业系统性地推动人工智能的应用，包括提高公共服务效率、加强网络安全，以及在金融领域更有效地侦测和防范诈骗。人工智能也能协助医疗领域提供更精准和个人化的治疗，提高机场和港口的运作效率，以及推动先进制造业采用机器人技术。 总理说，各国可通过二十国集团平台分享经验，包括如何应对人工智能对各行各业带来的冲击。 总理也表示：“ 在这个过程中，我相信我们难免会犯一些错误。有时最值得分享的不只是成功的经验，也包括我们从错误中汲取的教训。在这个过程中，我们也在学习如何应对各种担忧，包括不同工作岗位受到冲击、可能出现的新岗位，以及如何更好地为员工提供再培训，让他们掌握新技能，胜任新的工作岗位。” 总理强调，发展人工智能也是为了人民。 “最终我认为关键不只是研发最强大的人工智能系统，并为这些系统制定安全规范，也在于如何善用现有的人工智能技术，为人民创造薪酬更高的工作岗位，提高人民的生活水平。” 在能源方面，总理指出，我国正认真研究发展核能的可能性，包括小型模块化核反应堆，以及从长远探讨核聚变技术。 新加坡也欢迎美国、中国和其他二十国集团伙伴参与亚细安能源发展，推动区域电网建设。 二十国集团峰会是讨论如何加强经济领域合作的全球首要国际经济论坛。为期两天的二十国集团峰会今天结束。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/parking-sg-app.png?w=1200&ssl=1&quality=75" alt="Parking.sg网安事故 黑客尝试入侵多达254次"></div><p align="center"><em>Parking.sg网安事故 黑客尝试入侵多达254次</em></p>
-
-標籤：黄循财总理、二十国集团峰会
-
-
----
-### Parking.sg网安事故 黑客尝试入侵多达254次
-
-*2026-12-16 00:31｜8world*
-
-摘要：Parking.sg后台管理平台12日遭入侵，4万7820条停车记录外泄，涉及3万8679个车牌号码。
-
-外泄资料包括停车地点、时间和费用；姓名、联络资料、身份证资料、信用卡和付款凭证未受影响。
-
-政府开源科技部称事故源于三项错误假设，将改用政府身份认证系统，并以AI工具定期做渗透测试。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/parking-sg-app.png?w=1200&ssl=1&quality=75" alt="Parking.sg应用程序。（图：通讯及新闻部）"></div>
-
-Parking.sg应用程序。（图：通讯及新闻部）
-
-停车应用程序Parking.sg发生网络安全事故，导致与停车有关的资料外泄。政府科技局旗下开源科技部（Open Government Products）今天（15日）为事件致歉，并表示将吸取教训，进一步加强网络安全防护措施。
-
-新传媒亚洲新闻台CNA报道，黑客利用两个安全漏洞，在未经授权的情况下获取4万7820条停车记录，涉及3万8679个车牌号码。
-
-外泄的资料也包括车辆停放的地点、时间及停车费。
-
-不过，政府开源科技部强调，用户的姓名、电话号码、电邮地址、身份证号码及外国人身份证号码等其他个人资料均未外泄，信用卡资料及付款凭证也未受影响。
-
-政府开源科技部也指出，政府人员的账户并没有遭到未经授权访问，账户密码及登录会话等资料均未受到影响。
-
-遭入侵的是供政府机构人员使用的Parking.sg后台管理平台，与驾车人士使用的Parking.sg应用程序分开运作。
-
-使用这个后台管理平台的政府机构包括市区重建局、建屋发展局及裕廊集团（JTC Corporation）。
-
-政府开源科技部表示，团队上星期六（12日）中午12点41分发现，有人通过同一个互联网协议（IP）地址，向Parking.sg系统发出254次未经授权的请求。
-
-团队随后拦截有关请求，期间对方仅获取了公开资料。
-
-不过，黑客当天晚上7点47分成功入侵后台管理平台，获取4万7820条停车记录，涉及3万8679个车牌号码。
-
-黑客也获取了其中一辆车的完整停车历史记录。不过，团队认为，这似乎是探索性的行为，而不是针对特定车辆。这是因为有关车牌号码是被获取记录清单上的第一个号码。
-
-团队在晚上8点07分封锁黑客的IP地址，并在8点17分将事件列为最高级别的网络安全事故，调动更多工程师应对。不过，黑客的访问令牌仍然有效，随后又通过另外三个IP地址尝试入侵系统。
-
-团队最终在当天晚上8点53分通过紧急安全修复措施，成功控制事态。
-
-政府开源科技部在事发当天晚上也发布声明通报资料外泄事故，并通过应用程序通知用户是否受到影响。
-
-《8视界新闻网》早前 报道 ，受影响的用户打开应用程序时，会看到黄色横幅通知；不受影响的用户则会看到蓝色横幅通知。
-
-政府开源科技部星期二（15日）进一步解释，这起网络安全事故源于团队对Parking.sg后台管理平台的运作及使用方式作出的三项假设。这些假设当时看来合理，事后却证明有误。
-
-团队原以为平台上的所有账户均由内部团队创建，因此认为用户无须获得明确授权，也能查看部分资料。
-
-团队也以为，没有显示在登录页面上的登录方式无法使用。
-
-然而，一项未被使用的登录功能因设置不当，允许任何人注册账户，让黑客有机可乘。
-
-政府开源科技部表示，公开这些细节是为了提高透明度，让公众了解团队如何处理隐私及网络安全问题。
-
-政府开源科技部接下来计划改用政府身份认证系统，取代Parking.sg现有的第三方登录服务，确保只有经过身份验证的政府人员才能开设账户。
-
-团队也检查了政府开源科技部旗下所有其他产品，未发现遭同一名黑客入侵的迹象。
-
-为了加强网络安全，团队也将定期利用人工智能工具对旗下产品进行渗透测试。
-
-“我们的目标是在漏洞出现后的数小时内，而不是数天内完成修复，包括产品所使用的软件组件最新公布的安全漏洞。”
-
-“我们会将这次吸取的教训运用到所有由我们开发和营运的产品，而不仅仅是Parking.sg。”
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-標籤：Parking.sg、停车、网络安全、data breach、车牌
 
 
 ---
@@ -998,6 +962,10 @@ Parking.sg应用程序。（图：通讯及新闻部）
 
 印尼全国妇女反暴力委员会（Indonesia's National Commission on Violence Against Women ）委员松当（Sondang）警告，网贷和网络赌博不仅仅让家庭承受经济压力，还会助长其他形式的暴力，包括身体和心理虐待，甚至杀害女性，酿成命案。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
+
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
@@ -1005,10 +973,6 @@ Parking.sg应用程序。（图：通讯及新闻部）
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/parking-sg-app.png?w=1200&ssl=1&quality=75" alt="Parking.sg网安事故 黑客尝试入侵多达254次"></div><p align="center"><em>Parking.sg网安事故 黑客尝试入侵多达254次</em></p>
 
 標籤：Indonesia、印尼、丈夫、网上赌博、离婚
 
@@ -1028,7 +992,7 @@ Parking.sg应用程序。（图：通讯及新闻部）
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fjessica_lacini_eu_most_wanted_facebook.png%3Fitok%3D9sc5RXnl&q=75" alt="44岁的兰奇尼（Jessica Lancini）。（图：Facebook/EU Most Wanted）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/jessica_lacini_eu_most_wanted_facebook.png?w=1200&ssl=1&quality=75" alt="44岁的兰奇尼（Jessica Lancini）。（图：Facebook/EU Most Wanted）"></div>
 
 44岁的兰奇尼（Jessica Lancini）。（图：Facebook/EU Most Wanted）
 
@@ -1054,6 +1018,10 @@ Parking.sg应用程序。（图：通讯及新闻部）
 
 比利时警方目前正追查兰奇尼的下落，并已将她列入比利时及欧洲头号通缉犯名单。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
+
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
@@ -1061,10 +1029,6 @@ Parking.sg应用程序。（图：通讯及新闻部）
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/parking-sg-app.png?w=1200&ssl=1&quality=75" alt="Parking.sg网安事故 黑客尝试入侵多达254次"></div><p align="center"><em>Parking.sg网安事故 黑客尝试入侵多达254次</em></p>
 
 標籤：泰国、Thailand、女囚犯、逃狱
 
@@ -1102,6 +1066,10 @@ Parking.sg应用程序。（图：通讯及新闻部）
 
 马国团结政府主要由首相安华领导的希望联盟（希盟）、巫统主导的国民阵线（国阵）、砂拉越政党联盟（砂盟）和沙巴人民联盟（沙盟）组成。巫统主席兼国阵主席阿末扎希出任副首相。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
+
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
@@ -1109,10 +1077,6 @@ Parking.sg应用程序。（图：通讯及新闻部）
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/parking-sg-app.png?w=1200&ssl=1&quality=75" alt="Parking.sg网安事故 黑客尝试入侵多达254次"></div><p align="center"><em>Parking.sg网安事故 黑客尝试入侵多达254次</em></p>
 
 標籤：马来西亚、Umno、巫统、团结政府、开会
 
@@ -1146,6 +1110,10 @@ Parking.sg应用程序。（图：通讯及新闻部）
 
 普拉博沃 Prabowo Subianto
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
+
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
@@ -1153,10 +1121,6 @@ Parking.sg应用程序。（图：通讯及新闻部）
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/parking-sg-app.png?w=1200&ssl=1&quality=75" alt="Parking.sg网安事故 黑客尝试入侵多达254次"></div><p align="center"><em>Parking.sg网安事故 黑客尝试入侵多达254次</em></p>
 
 標籤：印度尼西亚、Indonesia、普拉博沃、普拉博沃 Prabowo Subianto
 
@@ -1194,6 +1158,10 @@ Parking.sg应用程序。（图：通讯及新闻部）
 
 据报道，每月累计收款额不超过 4000 令吉的商家则可获得全额手续费回扣。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
+
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
@@ -1201,10 +1169,6 @@ Parking.sg应用程序。（图：通讯及新闻部）
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/parking-sg-app.png?w=1200&ssl=1&quality=75" alt="Parking.sg网安事故 黑客尝试入侵多达254次"></div><p align="center"><em>Parking.sg网安事故 黑客尝试入侵多达254次</em></p>
 
 標籤：马来西亚、Malaysia、一触即通、TNG、电子钱包、e-wallet、手续费、茶餐室、现金付款、cash payment
 
@@ -1242,6 +1206,10 @@ Parking.sg应用程序。（图：通讯及新闻部）
 
 当局表示，希望通过提升码头设施和服务，加强峇淡岛作为国际海上交通枢纽和旅游门户的地位。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
+
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
@@ -1249,10 +1217,6 @@ Parking.sg应用程序。（图：通讯及新闻部）
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/parking-sg-app.png?w=1200&ssl=1&quality=75" alt="Parking.sg网安事故 黑客尝试入侵多达254次"></div><p align="center"><em>Parking.sg网安事故 黑客尝试入侵多达254次</em></p>
 
 標籤：峇淡岛、扩建、渡轮码头、batam、expand、ferry
 
@@ -1286,6 +1250,10 @@ Parking.sg应用程序。（图：通讯及新闻部）
 
 据报道，雇员公积金局将继续与在海外工作的马国人交流，鼓励他们做好退休规划。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
+
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
@@ -1293,10 +1261,6 @@ Parking.sg应用程序。（图：通讯及新闻部）
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/parking-sg-app.png?w=1200&ssl=1&quality=75" alt="Parking.sg网安事故 黑客尝试入侵多达254次"></div><p align="center"><em>Parking.sg网安事故 黑客尝试入侵多达254次</em></p>
 
 標籤：马来西亚、Malaysia、雇员公积金局、EPF、越堤族、退休储蓄、Retirement Savings
 
@@ -1330,6 +1294,10 @@ Parking.sg应用程序。（图：通讯及新闻部）
 
 泰国王太后诗丽吉是在去年10月24日逝世，享年93岁。泰国随后展开一年的哀悼期。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
+
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
@@ -1337,10 +1305,6 @@ Parking.sg应用程序。（图：通讯及新闻部）
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/parking-sg-app.png?w=1200&ssl=1&quality=75" alt="Parking.sg网安事故 黑客尝试入侵多达254次"></div><p align="center"><em>Parking.sg网安事故 黑客尝试入侵多达254次</em></p>
 
 標籤：王太后诗丽吉、火葬、颜金勇、Queen Sirikit、cremation
 
@@ -1374,6 +1338,10 @@ Parking.sg应用程序。（图：通讯及新闻部）
 
 预计，这项收费每年可为泰国带来149亿泰铢，约相等于4亿3900万美元的收入，用于改善旅游基础设施，并为外国游客提供保险保障，同时减轻政府的财政负担。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
+
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
@@ -1381,10 +1349,6 @@ Parking.sg应用程序。（图：通讯及新闻部）
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/parking-sg-app.png?w=1200&ssl=1&quality=75" alt="Parking.sg网安事故 黑客尝试入侵多达254次"></div><p align="center"><em>Parking.sg网安事故 黑客尝试入侵多达254次</em></p>
 
 標籤：入境费、entry fee、泰国、外国游客、foreign tourists、Thailand
 
@@ -1420,6 +1384,10 @@ Parking.sg应用程序。（图：通讯及新闻部）
 
 此外，廊曼国际机场也有必要展开第三阶段扩建工程，以满足每年额外1000万人次游客的需求。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
+
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
@@ -1428,11 +1396,57 @@ Parking.sg应用程序。（图：通讯及新闻部）
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/parking-sg-app.png?w=1200&ssl=1&quality=75" alt="Parking.sg网安事故 黑客尝试入侵多达254次"></div><p align="center"><em>Parking.sg网安事故 黑客尝试入侵多达254次</em></p>
-
 標籤：机场、航空枢纽、机场旅客服务费、泰国、airport、Thailand
+
+
+---
+### 连续完成25个俯卧撑 英国98岁翁创吉尼斯世界纪录
+
+*2026-12-16 11:28｜8world*
+
+摘要：英国98岁退休工程师比尔·科伯连续完成25个俯卧撑，获吉尼斯认证为全球最年长纪录保持者。
+
+科伯每天早晚各做20个俯卧撑；6月健身视频在社媒走红后受邀挑战纪录。
+
+他仍活跃于木片镶嵌义工制作，并笑言想在99岁打破自己的纪录。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="98岁的科伯每天坚持做40个俯卧撑，成为全球连续完成25个俯卧撑的最年长者。（图：BBC）"></div>
+
+98岁的科伯每天坚持做40个俯卧撑，成为全球连续完成25个俯卧撑的最年长者。（图：BBC）
+
+英国一名98岁老翁，坚持每天做40个俯卧撑（press-ups），因健身视频在社交媒体上走红，如今更成为全球连续完成25个俯卧撑的最年长者，创下吉尼斯世界纪录。
+
+英国广播公司（BBC）报道，来自英国萨福克郡伍德布里奇（Woodbridge, Suffolk）的退休工程师比尔·科伯（Bill Kober），每天早晚他都会各做20个俯卧撑。
+
+今年6月，科伯邀请BBC到住家拍摄他日常锻炼的过程，相关视频随后在社交媒体上获得数百万次观看，也让他受邀挑战世界纪录。
+
+科伯上个月在马特勒舍姆休闲中心（Martlesham Leisure），在众人的加油打气声中，一口气完成25个俯卧撑，当时他已年届98岁又165天。
+
+除了热爱运动，科伯也钻研木片镶嵌工艺长达30年，至今仍为他担任义工的慈善机构制作木制国际象棋棋盘和书签。
+
+科伯坦言自己非常爱吃甜食，偶尔也会小酌一杯葡萄酒，并将自己的好体魄归功于良好的基因。
+
+尽管已获颁吉尼斯世界纪录证书，科伯仍有意挑战自我，甚至笑言要在99岁时打破自己创下的纪录。
+
+这名将在2028年6月迎来百岁生日的老翁，还有不少心愿有待实现。
+
+家人透露，他还想尝试在飞行中的飞机机翼上行走，以及挑战高空跳伞。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
+
+標籤：英国、United Kingdom、老翁、俯卧撑、世界纪录
 
 
 ---
@@ -1460,6 +1474,10 @@ Parking.sg应用程序。（图：通讯及新闻部）
 
 两人在二十国集团峰会结束后，在当地时间星期二傍晚6点24分共进晚宴，直到晚上9点。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
+
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
@@ -1467,10 +1485,6 @@ Parking.sg应用程序。（图：通讯及新闻部）
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/parking-sg-app.png?w=1200&ssl=1&quality=75" alt="Parking.sg网安事故 黑客尝试入侵多达254次"></div><p align="center"><em>Parking.sg网安事故 黑客尝试入侵多达254次</em></p>
 
 標籤：特朗普、Donald Trump、习近平、Xi Jinping
 
@@ -1506,6 +1520,10 @@ Parking.sg应用程序。（图：通讯及新闻部）
 
 较早前，黄仁勋在参议院银行委员会的公开听证会上承认，曾同黄乐和公司一名下属，发生婚外情。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
+
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
@@ -1513,10 +1531,6 @@ Parking.sg应用程序。（图：通讯及新闻部）
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/parking-sg-app.png?w=1200&ssl=1&quality=75" alt="Parking.sg网安事故 黑客尝试入侵多达254次"></div><p align="center"><em>Parking.sg网安事故 黑客尝试入侵多达254次</em></p>
 
 標籤：黄仁勋、Jensen Huang、英伟达、NVIDIA
 
@@ -1550,6 +1564,10 @@ Parking.sg应用程序。（图：通讯及新闻部）
 
 较早前，霍楚尔宣布，增派国民警卫队人员在地铁系统巡逻；纽约市警方则每天额外增派100名警员执勤。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
+
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
@@ -1558,11 +1576,7 @@ Parking.sg应用程序。（图：通讯及新闻部）
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/parking-sg-app.png?w=1200&ssl=1&quality=75" alt="Parking.sg网安事故 黑客尝试入侵多达254次"></div><p align="center"><em>Parking.sg网安事故 黑客尝试入侵多达254次</em></p>
-
-標籤：New York、纽约、subway、纽约地铁、New York subway
+標籤：New York、纽约、subway、纽约地铁、New York subway、华裔厨师遇袭
 
 
 ---
@@ -1598,6 +1612,10 @@ Parking.sg应用程序。（图：通讯及新闻部）
 
 警方表示，目前没有迹象显示这些死亡事件涉及他杀。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
+
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
@@ -1605,10 +1623,6 @@ Parking.sg应用程序。（图：通讯及新闻部）
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/parking-sg-app.png?w=1200&ssl=1&quality=75" alt="Parking.sg网安事故 黑客尝试入侵多达254次"></div><p align="center"><em>Parking.sg网安事故 黑客尝试入侵多达254次</em></p>
 
 標籤：美国、America、卡车、遗体
 
@@ -1638,6 +1652,10 @@ Parking.sg应用程序。（图：通讯及新闻部）
 
 英国的玛莎百货（Marks & Spencer）去年4月也曾遭到网袭，导致网上销售业务瘫痪，损失约3亿英镑或大约3亿8500万美元的利润。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
+
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
@@ -1645,10 +1663,6 @@ Parking.sg应用程序。（图：通讯及新闻部）
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/parking-sg-app.png?w=1200&ssl=1&quality=75" alt="Parking.sg网安事故 黑客尝试入侵多达254次"></div><p align="center"><em>Parking.sg网安事故 黑客尝试入侵多达254次</em></p>
 
 標籤：英国、UK、连锁超市、网袭、cyberattack
 
@@ -1674,6 +1688,10 @@ Parking.sg应用程序。（图：通讯及新闻部）
 
 俄罗斯和乌克兰启动开战以来最大规模的战俘交换行动。根据双方上个月达成的协议，第一阶段的交换行动在昨天和今天（15日-16日）进行，双方各移交500名战俘。乌克兰总统泽连斯基在社交媒体发文说，获释的包括身患重病或身受重伤的战俘，其中一些人从2022年起就被俄方关押。他透露，下一阶段的交换行动很快就会展开，并感谢美国从中斡旋。在交换战俘前，俄乌双方已确认，将在圣诞节和新年期间停火。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
+
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
@@ -1681,10 +1699,6 @@ Parking.sg应用程序。（图：通讯及新闻部）
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/parking-sg-app.png?w=1200&ssl=1&quality=75" alt="Parking.sg网安事故 黑客尝试入侵多达254次"></div><p align="center"><em>Parking.sg网安事故 黑客尝试入侵多达254次</em></p>
 
 標籤：俄罗斯、Russia、乌克兰、Ukraine、乌克兰危机、战俘、战俘交换、prisoners of war
 
@@ -1718,15 +1732,17 @@ CNN报道，习近平已抵达会场。
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fthumbnail.png%3Fitok%3DrOAwrZQw&q=75" alt="20261215 plane"></div><p align="center"><em>20261215 plane</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797336009-image.jpg%3Fitok%3DW_F7hc4j&q=75" alt="20261215_TR_Leadup_ThemeSong"></div><p align="center"><em>20261215_TR_Leadup_ThemeSong</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F36_yzh_effie_lo_thumbnail_short_2_with_title.jpg%3Fitok%3DSz8k5OKB&q=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/parking-sg-app.png?w=1200&ssl=1&quality=75" alt="Parking.sg网安事故 黑客尝试入侵多达254次"></div><p align="center"><em>Parking.sg网安事故 黑客尝试入侵多达254次</em></p>
 
 標籤：G20、习近平、特朗普、xijingpin、Donald Trump
 
@@ -1762,6 +1778,10 @@ CNN报道，习近平已抵达会场。
 
 特朗普说，是英伟达董事会而不是他决定让黄仁勋复职。他认为，董事会做了正确的决定。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
+
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
@@ -1769,10 +1789,6 @@ CNN报道，习近平已抵达会场。
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/parking-sg-app.png?w=1200&ssl=1&quality=75" alt="Parking.sg网安事故 黑客尝试入侵多达254次"></div><p align="center"><em>Parking.sg网安事故 黑客尝试入侵多达254次</em></p>
 
 標籤：特朗普、英伟达、NVIDIA、黄仁勋、Jensen Huang
 
@@ -1814,6 +1830,10 @@ CNN报道，习近平已抵达会场。
 
 李祥兵目前已抵达泰国寻人，并准备向中国驻泰国大使馆寻求协助。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
+
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
@@ -1821,10 +1841,6 @@ CNN报道，习近平已抵达会场。
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/parking-sg-app.png?w=1200&ssl=1&quality=75" alt="Parking.sg网安事故 黑客尝试入侵多达254次"></div><p align="center"><em>Parking.sg网安事故 黑客尝试入侵多达254次</em></p>
 
 標籤：河北、中国、China、Hebei
 
@@ -1856,6 +1872,10 @@ CNN报道，习近平已抵达会场。
 
 张德熙也建议政府兴建大型黄金储存设施，让更多黄金资产留在香港，进一步提升香港作为国际黄金交易中心的地位。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
+
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
@@ -1863,10 +1883,6 @@ CNN报道，习近平已抵达会场。
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/parking-sg-app.png?w=1200&ssl=1&quality=75" alt="Parking.sg网安事故 黑客尝试入侵多达254次"></div><p align="center"><em>Parking.sg网安事故 黑客尝试入侵多达254次</em></p>
 
 標籤：黄金、Gold、Hong Kong、香港
 
@@ -1916,6 +1932,10 @@ CNN报道，习近平已抵达会场。
 
 双方明天（ 16 日）将举行一日城市论坛，预计签署协议，推动时尚行业及交通领域的合作。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
+
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
@@ -1923,10 +1943,6 @@ CNN报道，习近平已抵达会场。
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/parking-sg-app.png?w=1200&ssl=1&quality=75" alt="Parking.sg网安事故 黑客尝试入侵多达254次"></div><p align="center"><em>Parking.sg网安事故 黑客尝试入侵多达254次</em></p>
 
 標籤：中国、China、台湾、Taiwan、上海、Shanghai、论坛、forum
 
@@ -1962,6 +1978,10 @@ CNN报道，习近平已抵达会场。
 
 这名人士坦言，选举结束后，国民党的资金几乎已经耗尽。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
+
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
@@ -1969,10 +1989,6 @@ CNN报道，习近平已抵达会场。
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/parking-sg-app.png?w=1200&ssl=1&quality=75" alt="Parking.sg网安事故 黑客尝试入侵多达254次"></div><p align="center"><em>Parking.sg网安事故 黑客尝试入侵多达254次</em></p>
 
 標籤：国民党、财务困境、薪水、郑丽文
 
@@ -2006,6 +2022,10 @@ CNN报道，习近平已抵达会场。
 
 法官随后判处三人终身监禁。三人也承认阻止合法埋葬尸体罪，分别被判监禁三年九个月到七年。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
+
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
@@ -2013,10 +2033,6 @@ CNN报道，习近平已抵达会场。
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/parking-sg-app.png?w=1200&ssl=1&quality=75" alt="Parking.sg网安事故 黑客尝试入侵多达254次"></div><p align="center"><em>Parking.sg网安事故 黑客尝试入侵多达254次</em></p>
 
 標籤：名媛蔡天凤碎尸案、谋杀罪、Murder、上诉、香港
 
@@ -2060,6 +2076,10 @@ CNN报道，习近平已抵达会场。
 
 当酮体在血液中大量积聚，导致血液酸性增加，就可能引发酮症酸中毒。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
+
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
@@ -2067,10 +2087,6 @@ CNN报道，习近平已抵达会场。
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/parking-sg-app.png?w=1200&ssl=1&quality=75" alt="Parking.sg网安事故 黑客尝试入侵多达254次"></div><p align="center"><em>Parking.sg网安事故 黑客尝试入侵多达254次</em></p>
 
 標籤：中国、china、女子、减肥、注射、中毒
 
@@ -2110,6 +2126,10 @@ CNN报道，习近平已抵达会场。
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_105158.png?w=1200&ssl=1&quality=75" alt="中国甘肃发生5.8级地震 习近平指示全力搜救伤员"></div>
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
+
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
@@ -2117,10 +2137,6 @@ CNN报道，习近平已抵达会场。
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/parking-sg-app.png?w=1200&ssl=1&quality=75" alt="Parking.sg网安事故 黑客尝试入侵多达254次"></div><p align="center"><em>Parking.sg网安事故 黑客尝试入侵多达254次</em></p>
 
 標籤：地震、Earthquake、GanSu、甘肃、中国
 
@@ -2146,6 +2162,10 @@ CNN报道，习近平已抵达会场。
 
 香港葵涌一座工业大厦内的食品工场疑发生炉具爆炸，造成三名女子受伤，其中两人严重烧伤，昏迷送院抢救。 爆炸威力强大，导致大厦多扇玻璃窗爆裂，有冷气机因爆炸而松脱，悬挂在大厦外墙。 《香港01》报道，事故于今天（14日）下午约3点14分，发生在葵涌国瑞路新丰中心一家食品工场。 两名昏迷女伤者分别有88%及14%的皮肤烧伤，面部及四肢多处受伤，伤口以敷料覆盖后送往玛嘉烈医院抢救；另一名女子则脚部受伤，意识清醒，被送往仁济医院治理。 事发时，一辆行驶中的汽车行车记录仪拍下爆炸一刻。画面显示，大厦中层单位突然喷出巨大火球，大量白烟涌出，玻璃碎片及水花随即从高处洒落。 现场照片也显示，事发单位外墙的冷气机疑受爆炸冲击后松脱，悬挂半空；大厦部分玻璃窗、假天花及电梯门也受损。 初步调查怀疑，事发时工场正在煮食，期间电磁炉发生爆炸。煤气公司随后派员到场检测，证实事故不涉及气体泄漏。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
+
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
@@ -2153,10 +2173,6 @@ CNN报道，习近平已抵达会场。
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/parking-sg-app.png?w=1200&ssl=1&quality=75" alt="Parking.sg网安事故 黑客尝试入侵多达254次"></div><p align="center"><em>Parking.sg网安事故 黑客尝试入侵多达254次</em></p>
 
 標籤：爆炸、严重烧伤、送院抢救、昏迷、香港葵涌
 
@@ -2190,6 +2206,10 @@ CNN报道，习近平已抵达会场。
 
 法院不采纳长子的抗辩，最终裁定三名子女在每月25日前，各支付800元人民币（约148新元）赡养费。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
+
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
@@ -2197,10 +2217,6 @@ CNN报道，习近平已抵达会场。
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/parking-sg-app.png?w=1200&ssl=1&quality=75" alt="Parking.sg网安事故 黑客尝试入侵多达254次"></div><p align="center"><em>Parking.sg网安事故 黑客尝试入侵多达254次</em></p>
 
 標籤：中国男子、入狱、离婚、中风瘫痪、赡养费、起诉、抗辩
 
@@ -2246,6 +2262,10 @@ CNN报道，习近平已抵达会场。
 
 报道指出，中国奢侈品市场第三季整体销售额估计下跌约一成。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
+
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
@@ -2253,10 +2273,6 @@ CNN报道，习近平已抵达会场。
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/parking-sg-app.png?w=1200&ssl=1&quality=75" alt="Parking.sg网安事故 黑客尝试入侵多达254次"></div><p align="center"><em>Parking.sg网安事故 黑客尝试入侵多达254次</em></p>
 
 標籤：欧洲奢侈品牌、Gucci、路易威登、迪奥、财富管理、销售下跌
 
@@ -2290,6 +2306,10 @@ CNN报道，习近平已抵达会场。
 
 《法新社》报道，根据日本政府的数据，自中国在2014年实施《反间谍法》以来，已有17名日本公民在中国被拘留，其中四人目前仍在狱中。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
+
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
@@ -2297,10 +2317,6 @@ CNN报道，习近平已抵达会场。
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/parking-sg-app.png?w=1200&ssl=1&quality=75" alt="Parking.sg网安事故 黑客尝试入侵多达254次"></div><p align="center"><em>Parking.sg网安事故 黑客尝试入侵多达254次</em></p>
 
 標籤：中国、日本、spy 间谍、中日关系
 
@@ -2350,6 +2366,10 @@ CNN报道，习近平已抵达会场。
 
 张女士则称，由于无力支付剩余住院费用，截至今天（14日）仍未出院。她希望店家结清医疗费，并赔偿误工费，但双方尚未达成共识。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
+
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
@@ -2357,10 +2377,6 @@ CNN报道，习近平已抵达会场。
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/parking-sg-app.png?w=1200&ssl=1&quality=75" alt="Parking.sg网安事故 黑客尝试入侵多达254次"></div><p align="center"><em>Parking.sg网安事故 黑客尝试入侵多达254次</em></p>
 
 標籤：中国、Guangdong、女子、野菌菇、幻觉
 
@@ -2390,6 +2406,10 @@ CNN报道，习近平已抵达会场。
 
 有分析师认为，黄仁勋继续担任英伟达首席执行官的可能性正日益降低。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
+
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
@@ -2397,10 +2417,6 @@ CNN报道，习近平已抵达会场。
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/parking-sg-app.png?w=1200&ssl=1&quality=75" alt="Parking.sg网安事故 黑客尝试入侵多达254次"></div><p align="center"><em>Parking.sg网安事故 黑客尝试入侵多达254次</em></p>
 
 標籤：英伟达、NVIDIA、股价、shares
 
@@ -2432,6 +2448,10 @@ CNN报道，习近平已抵达会场。
 
 交易员说，市场对经济增长放缓和能源需求下降的担忧，抵消了中东航运面临的威胁，导致油价下跌。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
+
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
@@ -2439,10 +2459,6 @@ CNN报道，习近平已抵达会场。
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/parking-sg-app.png?w=1200&ssl=1&quality=75" alt="Parking.sg网安事故 黑客尝试入侵多达254次"></div><p align="center"><em>Parking.sg网安事故 黑客尝试入侵多达254次</em></p>
 
 標籤：油价、原油价格、oil prices
 
@@ -2470,6 +2486,10 @@ CNN报道，习近平已抵达会场。
 
 此外，云端服务供应商甲骨文（Oracle）的收入预测超越预期，促使公司股价猛涨将近10%，未能带动受挫科技股的买盘，加上市场对人工智能投资回报的广泛担忧依然存在，使股市面对下行压力。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
+
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
@@ -2477,10 +2497,6 @@ CNN报道，习近平已抵达会场。
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/parking-sg-app.png?w=1200&ssl=1&quality=75" alt="Parking.sg网安事故 黑客尝试入侵多达254次"></div><p align="center"><em>Parking.sg网安事故 黑客尝试入侵多达254次</em></p>
 
 標籤：stock market、全球股市、华尔街股市、美国
 
@@ -2512,6 +2528,10 @@ CNN报道，习近平已抵达会场。
 
 Producer Price Index
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
+
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
@@ -2519,10 +2539,6 @@ Producer Price Index
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/parking-sg-app.png?w=1200&ssl=1&quality=75" alt="Parking.sg网安事故 黑客尝试入侵多达254次"></div><p align="center"><em>Parking.sg网安事故 黑客尝试入侵多达254次</em></p>
 
 標籤：美国、生产物价、United States、Producer Price Index
 
@@ -2550,6 +2566,10 @@ Producer Price Index
 
 交易员说，晶片和人工智能相关类股上星期遭遇抛售后，仍面临下行压力；市场对人工智能投资热潮的担忧，以及联邦储备局加息的预期，也使市场处于守势，影响了股市的表现。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
+
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
@@ -2557,10 +2577,6 @@ Producer Price Index
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/parking-sg-app.png?w=1200&ssl=1&quality=75" alt="Parking.sg网安事故 黑客尝试入侵多达254次"></div><p align="center"><em>Parking.sg网安事故 黑客尝试入侵多达254次</em></p>
 
 標籤：stock market、全球股市、华尔街股市、美国
 
@@ -2610,6 +2626,10 @@ Producer Price Index
 
 他预计，澳洲央行将在较长一段时间内维持利率不变，直到明年第四季才会启动降息。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
+
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
@@ -2617,10 +2637,6 @@ Producer Price Index
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/parking-sg-app.png?w=1200&ssl=1&quality=75" alt="Parking.sg网安事故 黑客尝试入侵多达254次"></div><p align="center"><em>Parking.sg网安事故 黑客尝试入侵多达254次</em></p>
 
 標籤：新元、澳元、澳大利亚、SGD、AUD、Australia
 
@@ -2650,6 +2666,10 @@ Nscale暂停西弗吉尼亚州数据中心计划、美国议员调查英伟达�
 
 另外，获得英伟达支持的人工智能云端服务公司Nscale较早前宣布，暂停在美国西弗吉尼亚州兴建数据中心的计划，引发市场对人工智能项目债务融资的进一步担忧。美国国会议员也正在调查英伟达是否遵守出口管制规定，加剧了市场的不安情绪。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
+
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
@@ -2657,10 +2677,6 @@ Nscale暂停西弗吉尼亚州数据中心计划、美国议员调查英伟达�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/parking-sg-app.png?w=1200&ssl=1&quality=75" alt="Parking.sg网安事故 黑客尝试入侵多达254次"></div><p align="center"><em>Parking.sg网安事故 黑客尝试入侵多达254次</em></p>
 
 標籤：华尔街股市
 
@@ -2686,6 +2702,10 @@ Nscale暂停西弗吉尼亚州数据中心计划、美国议员调查英伟达�
 
 我国海峡时报指数下滑2.57%，闭市报4783点。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
+
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
@@ -2693,10 +2713,6 @@ Nscale暂停西弗吉尼亚州数据中心计划、美国议员调查英伟达�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/parking-sg-app.png?w=1200&ssl=1&quality=75" alt="Parking.sg网安事故 黑客尝试入侵多达254次"></div><p align="center"><em>Parking.sg网安事故 黑客尝试入侵多达254次</em></p>
 
 標籤：美国华尔街股市、亚洲股市、东京日经指数、韩国综合股价指数、台湾加权指数、海峡时报指数、asia stock market
 
@@ -2722,6 +2738,10 @@ Nscale暂停西弗吉尼亚州数据中心计划、美国议员调查英伟达�
 
 国际货币基金组织认为，美国联邦储备局正“恰当地”处于紧缩周期，并支持作为全球中央银行龙头的联储局，把焦点放在稳定价格上。组织表示，这将对全球经济有利。针对联储局早前宣布加息25个基点，并预料明年将再加息至少50个基点，组织发言人科扎克（Julie Kozack）答复媒体询问时说，组织完全支持联储局关注价格稳定和按需要采取行动降低通胀。她说，组织认为，联储局实现最大就业和稳定物价的双重使命，除了对美国经济有利，也惠及全球。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
+
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
@@ -2729,10 +2749,6 @@ Nscale暂停西弗吉尼亚州数据中心计划、美国议员调查英伟达�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/parking-sg-app.png?w=1200&ssl=1&quality=75" alt="Parking.sg网安事故 黑客尝试入侵多达254次"></div><p align="center"><em>Parking.sg网安事故 黑客尝试入侵多达254次</em></p>
 
 標籤：国际货币基金组织、IMF、美国联邦储备局、Fed
 
@@ -2744,6 +2760,10 @@ Nscale暂停西弗吉尼亚州数据中心计划、美国议员调查英伟达�
 
 美国华尔街股市全面下滑，三大股指跌幅约3%。道琼斯工商指数狂跌1587点，跌破五万点关口，报4万9149点，创下一个多月来的最大单日跌幅；标准与普尔500指数下滑212点，报7047点，是近三个星期来的最大单日跌幅；反映科技股走势的纳斯达克指数也下挫729点，报2万3334点。交易员说，美国联邦储备局早前暗示，可能进一步加息，以及最新公布的通货膨胀数据加剧了市场的担忧，导致投资人士纷纷抛售人工智能相关科技类股，拖累美股走低。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
+
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
@@ -2751,10 +2771,6 @@ Nscale暂停西弗吉尼亚州数据中心计划、美国议员调查英伟达�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/parking-sg-app.png?w=1200&ssl=1&quality=75" alt="Parking.sg网安事故 黑客尝试入侵多达254次"></div><p align="center"><em>Parking.sg网安事故 黑客尝试入侵多达254次</em></p>
 
 標籤：美国华尔街股市、道琼斯工商指数、标准与普尔500指数、纳斯达克指数、US stock market
 
@@ -2768,6 +2784,10 @@ Nscale暂停西弗吉尼亚州数据中心计划、美国议员调查英伟达�
 
 虽然汽油价格下跌，略微缓解了通货膨胀压力，但美国的通胀率持续偏高，劳动市场则保持稳定。美国劳工部公布，上个月的消费物价指数按月微跌0.1%、年比升高3.7%，符合市场预期。不包括食品和能源在内的核心指数则按月上升0.2%、年比升高2.9%。与此同时，劳工部公布，上星期有19万3000人首次领取失业救济金，比前个星期多1万2000人。持续申领人数则减少5万1000个，到166万1000人，处于与低失业率相符的水平。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
+
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
@@ -2775,10 +2795,6 @@ Nscale暂停西弗吉尼亚州数据中心计划、美国议员调查英伟达�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/parking-sg-app.png?w=1200&ssl=1&quality=75" alt="Parking.sg网安事故 黑客尝试入侵多达254次"></div><p align="center"><em>Parking.sg网安事故 黑客尝试入侵多达254次</em></p>
 
 標籤：美国、消费物价指数、United States、US economy、Consumer Prices
 
@@ -2794,6 +2810,10 @@ Nscale暂停西弗吉尼亚州数据中心计划、美国议员调查英伟达�
 
 西班牙甲组足球联赛消息：西班牙人和塞尔塔以1比1，打成平手。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
+
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
@@ -2801,10 +2821,6 @@ Nscale暂停西弗吉尼亚州数据中心计划、美国议员调查英伟达�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/parking-sg-app.png?w=1200&ssl=1&quality=75" alt="Parking.sg网安事故 黑客尝试入侵多达254次"></div><p align="center"><em>Parking.sg网安事故 黑客尝试入侵多达254次</em></p>
 
 標籤：西班牙甲组足球联赛、Spanish La Liga、Espanyol
 
@@ -2820,6 +2836,10 @@ Nscale暂停西弗吉尼亚州数据中心计划、美国议员调查英伟达�
 
 亚特兰大以3比0，轻取热那亚。（图：Instagram/atalantabc）
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
+
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
@@ -2827,10 +2847,6 @@ Nscale暂停西弗吉尼亚州数据中心计划、美国议员调查英伟达�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/parking-sg-app.png?w=1200&ssl=1&quality=75" alt="Parking.sg网安事故 黑客尝试入侵多达254次"></div><p align="center"><em>Parking.sg网安事故 黑客尝试入侵多达254次</em></p>
 
 標籤：Atalanta、意大利甲组足球联赛、Italian Serie A
 
@@ -2848,6 +2864,10 @@ Nscale暂停西弗吉尼亚州数据中心计划、美国议员调查英伟达�
 
 English Premier League
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
+
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
@@ -2855,10 +2875,6 @@ English Premier League
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/parking-sg-app.png?w=1200&ssl=1&quality=75" alt="Parking.sg网安事故 黑客尝试入侵多达254次"></div><p align="center"><em>Parking.sg网安事故 黑客尝试入侵多达254次</em></p>
 
 標籤：英超、英格兰超级足球联赛、English Premier League、Hull City、Tottenham
 
@@ -2874,6 +2890,10 @@ English Premier League
 
 西班牙甲组足球联赛消息：马德里竞技队遭巴伦西亚以2比2逼和。拉科鲁尼亚以1比1，踢和毕尔巴鄂。皇家社会以2比0，击败赫塔费。皇家马德里队以5比0，轻取奥萨苏纳。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
+
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
@@ -2881,10 +2901,6 @@ English Premier League
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/parking-sg-app.png?w=1200&ssl=1&quality=75" alt="Parking.sg网安事故 黑客尝试入侵多达254次"></div><p align="center"><em>Parking.sg网安事故 黑客尝试入侵多达254次</em></p>
 
 標籤：西班牙甲组足球联赛、La Liga、西班牙马德里竞技队、巴伦西亚、Atlético Madrid、Valencia
 
@@ -2900,6 +2916,10 @@ English Premier League
 
 意大利甲组足球联赛消息：拉齐奥以2比1，击败罗马。国际米兰遭都灵以3比3逼和。帕尔马以1比0，击退菲奥伦蒂那。那波利和体育米兰以1比1，打成平手。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
+
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
@@ -2907,10 +2927,6 @@ English Premier League
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/parking-sg-app.png?w=1200&ssl=1&quality=75" alt="Parking.sg网安事故 黑客尝试入侵多达254次"></div><p align="center"><em>Parking.sg网安事故 黑客尝试入侵多达254次</em></p>
 
 標籤：意大利甲组足球联赛、拉齐奥、Lazio、罗马、Roma
 
@@ -2926,6 +2942,10 @@ English Premier League
 
 德国甲组足球联赛消息：拜仁慕尼黑在客场以1比3，败给霍芬海姆，遭遇本赛季德甲联赛首场败仗，在积分榜上的排名滑落到第四。美因茨以1比4，惨败给弗赖堡。不来梅以0比3，输给莱沃库森。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
+
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
@@ -2933,10 +2953,6 @@ English Premier League
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/parking-sg-app.png?w=1200&ssl=1&quality=75" alt="Parking.sg网安事故 黑客尝试入侵多达254次"></div><p align="center"><em>Parking.sg网安事故 黑客尝试入侵多达254次</em></p>
 
 標籤：德国甲组足球联赛、拜仁慕尼黑、霍芬海姆、Bayern Munich、Bundesliga、Hoffenheim
 
@@ -2954,6 +2970,10 @@ English Premier League
 
 English Premier League
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
+
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
@@ -2961,10 +2981,6 @@ English Premier League
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/parking-sg-app.png?w=1200&ssl=1&quality=75" alt="Parking.sg网安事故 黑客尝试入侵多达254次"></div><p align="center"><em>Parking.sg网安事故 黑客尝试入侵多达254次</em></p>
 
 標籤：英格兰超级足球联赛、English Premier League、EPL、阿申纳、伯恩茅斯
 
@@ -2982,6 +2998,10 @@ English Premier League
 
 English Premier League
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
+
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
@@ -2989,10 +3009,6 @@ English Premier League
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/parking-sg-app.png?w=1200&ssl=1&quality=75" alt="Parking.sg网安事故 黑客尝试入侵多达254次"></div><p align="center"><em>Parking.sg网安事故 黑客尝试入侵多达254次</em></p>
 
 標籤：英格兰超级足球联赛、EPL、English Premier League
 
@@ -3034,6 +3050,10 @@ English Premier League
 
 另外，马来西亚羽毛球总会长扎富睿也呼吁外界尊重苏伟译的隐私，避免过多追问细节。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
+
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
@@ -3041,10 +3061,6 @@ English Premier League
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/parking-sg-app.png?w=1200&ssl=1&quality=75" alt="Parking.sg网安事故 黑客尝试入侵多达254次"></div><p align="center"><em>Parking.sg网安事故 黑客尝试入侵多达254次</em></p>
 
 標籤：Soh Wooi Yik、苏伟译、退役、羽球、马来西亚、Malaysia
 
@@ -3070,6 +3086,10 @@ English Premier League
 
 欧洲杯足球联赛消息：英格兰伯恩茅斯在第六轮比赛中爆冷，以2比3败给捷克比尔森胜利队，终结五连胜，从积分榜榜首滑落到第四位。客场作战的意大利尤文图斯则以5比1，狂胜以色列贝尔谢巴工人队，跃升榜首。德国莱沃库森以4比0，气走土耳其贝西克塔斯。葡萄牙本菲卡以6比1，轻取希腊OFI克里特。意大利体育米兰以3比0，击败英格兰桑德兰。比利时安德莱赫特以1比4，不敌德国霍芬海姆。波兰比亚韦斯托克雅盖隆队以2比2，同英格兰水晶宫打成平手。法国马赛也以1比1，同西班牙塞尔塔握手言和。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
+
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
@@ -3077,10 +3097,6 @@ English Premier League
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/parking-sg-app.png?w=1200&ssl=1&quality=75" alt="Parking.sg网安事故 黑客尝试入侵多达254次"></div><p align="center"><em>Parking.sg网安事故 黑客尝试入侵多达254次</em></p>
 
 標籤：欧洲杯足球联赛、UEFA Europa League、伯恩茅斯、比尔森胜利
 
@@ -3110,6 +3126,10 @@ English Premier League
 
 女子单打方面，赛会头号种子、日本的山口茜以21比17、21比12，直落两局战胜印度的前世界冠军辛德胡，和同样取得二连胜的中国选手陈雨菲一起提前出线，两人明天将争夺小组盟主资格。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
+
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
@@ -3117,10 +3137,6 @@ English Premier League
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/parking-sg-app.png?w=1200&ssl=1&quality=75" alt="Parking.sg网安事故 黑客尝试入侵多达254次"></div><p align="center"><em>Parking.sg网安事故 黑客尝试入侵多达254次</em></p>
 
 標籤：世界羽毛球联合会年终总决赛、叻斯亚·森、安东森、Lakshya Sen
 
@@ -3154,6 +3170,10 @@ A组中国的陈雨菲也取得小组赛二连胜，她以21比9、21比19，轻
 
 男子单打方面，印度尼西亚的法尔汉以21比12、21比16，直落两局打败中华台北的周天成，两人同样是二战一胜一负。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797403217-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_News_PMonAItrump"></div><p align="center"><em>20261216_News_PMonAItrump</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=1200&ssl=1&quality=75" alt="20261216_old_man_pushup_vod_01"></div><p align="center"><em>20261216_old_man_pushup_vod_01</em></p>
+
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797397825-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_trump_xi_vod_01"></div><p align="center"><em>20261216_trump_xi_vod_01</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
@@ -3161,10 +3181,6 @@ A组中国的陈雨菲也取得小组赛二连胜，她以21比9、21比19，轻
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/parking-sg-app.png?w=1200&ssl=1&quality=75" alt="Parking.sg网安事故 黑客尝试入侵多达254次"></div><p align="center"><em>Parking.sg网安事故 黑客尝试入侵多达254次</em></p>
 
 標籤：世界羽毛球联合会年终总决赛、安洗莹、陈雨菲、BWF
 
@@ -3219,6 +3235,12 @@ A组中国的陈雨菲也取得小组赛二连胜，她以21比9、21比19，轻
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/18/20261018_ent_zhao-lusi_01.jpg?w=1200&ssl=1&quality=75" alt="人海中一眼认出白血病粉丝！赵露思暖心合影"></div><p align="center"><em>人海中一眼认出白血病粉丝！赵露思暖心合影</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797396016-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_ent_BTS_cityarirangfanvillage"></div><p align="center"><em>20261216_ent_BTS_cityarirangfanvillage</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_12-best-christmas-markets-and-festive-attractions-in-singapore-2026-1.gif?w=1200&ssl=1&quality=75" alt="2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！"></div><p align="center"><em>2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！</em></p>
 
 ---
 
@@ -3342,6 +3364,12 @@ A组中国的陈雨菲也取得小组赛二连胜，她以21比9、21比19，轻
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797396016-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_ent_BTS_cityarirangfanvillage"></div><p align="center"><em>20261216_ent_BTS_cityarirangfanvillage</em></p>
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_12-best-christmas-markets-and-festive-attractions-in-singapore-2026-1.gif?w=1200&ssl=1&quality=75" alt="2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！"></div><p align="center"><em>2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！</em></p>
+
 ---
 
 ---
@@ -3401,6 +3429,12 @@ J.Sheon于2017年推出首张个人专辑《街巷》，凭借融合R&B、嘻哈
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/12/02/20251202_ent_huayi2026.jpg?w=1200&ssl=1&quality=75" alt="华艺节2026公布节目内容，插班生、黄宣、Crispy脆乐团、惘闻乐队轮番开唱！"></div><p align="center"><em>华艺节2026公布节目内容，插班生、黄宣、Crispy脆乐团、惘闻乐队轮番开唱！</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797396016-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_ent_BTS_cityarirangfanvillage"></div><p align="center"><em>20261216_ent_BTS_cityarirangfanvillage</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_12-best-christmas-markets-and-festive-attractions-in-singapore-2026-1.gif?w=1200&ssl=1&quality=75" alt="2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！"></div><p align="center"><em>2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！</em></p>
 
 ---
 
@@ -3522,6 +3556,12 @@ Shaw Theatres将于12月31日跨年夜，在Shaw Theatres Lido推出仅此一晚
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797396016-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_ent_BTS_cityarirangfanvillage"></div><p align="center"><em>20261216_ent_BTS_cityarirangfanvillage</em></p>
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_12-best-christmas-markets-and-festive-attractions-in-singapore-2026-1.gif?w=1200&ssl=1&quality=75" alt="2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！"></div><p align="center"><em>2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！</em></p>
+
 ---
 
 ---
@@ -3582,6 +3622,12 @@ Shaw Theatres将于12月31日跨年夜，在Shaw Theatres Lido推出仅此一晚
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797396016-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_ent_BTS_cityarirangfanvillage"></div><p align="center"><em>20261216_ent_BTS_cityarirangfanvillage</em></p>
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_12-best-christmas-markets-and-festive-attractions-in-singapore-2026-1.gif?w=1200&ssl=1&quality=75" alt="2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！"></div><p align="center"><em>2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！</em></p>
+
 ---
 
 ---
@@ -3595,6 +3641,90 @@ Shaw Theatres将于12月31日跨年夜，在Shaw Theatres Lido推出仅此一晚
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：张奕恺、洪凌、Nick Teo、Hong Ling
+
+
+---
+### Lisa家人遭人身攻击，公司强硬出手采取法律行动
+
+*2026-12-16 14:26｜vibes by 8world*
+
+摘要：BLACKPINK成员Lisa出道多年人气高，却频遭网络恶意攻击，连家人也受牵连；相关内容包括人身攻击、带有性羞辱意味的言论，以及不实消息散布。
+
+LLOUD于15日发声明表示，已委托法律代理人处理相关案件，并强调将持续在法律允许的最大范围内追究责任，要求相关人士立即停止侵权行为。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+泪诉10个月停工低潮，赵露思曾以为自己要被迫转行
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ent_zhaolusi.jpeg?w=1200&ssl=1&quality=75" alt="泪诉10个月停工低潮，赵露思曾以为自己要被迫转行"></div>
+
+“Avengers: Doomsday” 毁灭是为了新的开始
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_avengers-doomsday_16.jpg%3Fitok%3DVFyqXnhY&q=75" alt="“Avengers: Doomsday” 毁灭是为了新的开始"></div>
+
+华艺节2027音乐阵容再升级，J.Sheon首办狮城大型个人专场
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_jsheon_01.jpg%3Fitok%3DTviTEyeY&q=75" alt="华艺节2027音乐阵容再升级，J.Sheon首办狮城大型个人专场"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ent_lisa.jpg?w=1200&ssl=1&quality=75" alt="（图：Lisa IG）"></div><p align="center"><em>（图：Lisa IG）</em></p>
+
+（综合讯）韩国超人气女团BLACKPINK成员Lisa出道多年，拥有大批粉丝支持，却也屡屡成为网络恶意言论攻击的对象，甚至连家人都受到波及。
+
+对此，所属经纪公司LLOUD于昨天（15日）发布声明，指出近期持续出现针对Lisa及其家人的人身攻击、带有性羞辱意味的言论，以及散布不实消息等行为，目前已透过法律代理人采取相关措施，未来也将持续追究侵害权益者的法律责任。
+
+为了避免不实消息进一步扩散，LLOUD表示，不会针对目前正在处理的所有案件逐一公开说明，但已委托法律代理人采取行动，以保障Lisa的合法权益，未来也将持续针对侵害Lisa及其家人权益的人士，采取一切适当的法律措施。
+
+经纪公司更强硬表态：“本公司的立场非常明确，对于制作或散布针对Lisa及其家人之非法内容的人士，我们将在法律允许的最大范围内追究责任。”
+
+经纪公司同时要求相关人士立即停止上述行为，展现维护艺人及其家人权益的决心。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261226_ent_lisa_01.png?w=1200&ssl=1&quality=75" alt="（图：LLOUD IG）"></div><p align="center"><em>（图：LLOUD IG）</em></p>
+
+Lisa惊喜现身BTS曼谷演唱会！台下害羞捂脸，后台惊喜同框J-Hope、柾国
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_lisa_j_hope_jungkok_01.jpg%3Fitok%3D9xN9e1yF&q=75" alt="Lisa惊喜现身BTS曼谷演唱会！台下害羞捂脸，后台惊喜同框J-Hope、柾国"></div>
+
+BLACKPINK Lisa新MV取景地！曼谷文青新地图，从艺术馆玩到创意园区
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/05/20261205_ls_bkk-main.jpg?w=1200&ssl=1&quality=75" alt="BLACKPINK Lisa新MV取景地！曼谷文青新地图，从艺术馆玩到创意园区"></div>
+
+BLACKPINK Lisa赌城开唱疑遭男舞者“拍臀”！网友掀两极评价
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/01/20261201_ent_blackpink-lisa_01.jpg?w=1200&ssl=1&quality=75" alt="BLACKPINK Lisa赌城开唱疑遭男舞者“拍臀”！网友掀两极评价"></div>
+
+“泰国车银优”Blue亲自澄清与BLACKPINK Lisa绯闻 认了只是“同圈好友”，强调目前单身
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/04/20261104_ent_blue-pongtiwat-tangwancharoen-blackpink-lisa-1.jpg?w=1200&ssl=1&quality=75" alt="“泰国车银优”Blue亲自澄清与BLACKPINK Lisa绯闻 认了只是“同圈好友”，强调目前单身"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797396016-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_ent_BTS_cityarirangfanvillage"></div><p align="center"><em>20261216_ent_BTS_cityarirangfanvillage</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75"></div>
+
+2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_12-best-christmas-markets-and-festive-attractions-in-singapore-2026-1.gif?w=1200&ssl=1&quality=75" alt="2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！"></div>
+
+Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神助攻！
+
+圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+標籤：Blackpink Lisa、Lisa
 
 
 ---
@@ -3639,6 +3769,12 @@ Shaw Theatres将于12月31日跨年夜，在Shaw Theatres Lido推出仅此一晚
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/03/26/20240326_ent_mariacordero.jpg?w=1200&ssl=1&quality=75" alt="吴镇宇、梁家辉担任导师 肥妈拍视频进行点评"></div><p align="center"><em>吴镇宇、梁家辉担任导师 肥妈拍视频进行点评</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797396016-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_ent_BTS_cityarirangfanvillage"></div><p align="center"><em>20261216_ent_BTS_cityarirangfanvillage</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_12-best-christmas-markets-and-festive-attractions-in-singapore-2026-1.gif?w=1200&ssl=1&quality=75" alt="2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！"></div><p align="center"><em>2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！</em></p>
 
 ---
 
@@ -3705,6 +3841,12 @@ Russo兄弟在公开的信件中，首先回顾了7年前“ Avengers: Endgame�
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/30/20261030_ent_patrick-stewart.jpeg?w=1200&ssl=1&quality=75" alt="永别了“X教授”！ 英国演员Patrick Stewart病逝，“Avengers: Doomsday”成遗作"></div><p align="center"><em>永别了“X教授”！ 英国演员Patrick Stewart病逝，“Avengers: Doomsday”成遗作</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797396016-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_ent_BTS_cityarirangfanvillage"></div><p align="center"><em>20261216_ent_BTS_cityarirangfanvillage</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_12-best-christmas-markets-and-festive-attractions-in-singapore-2026-1.gif?w=1200&ssl=1&quality=75" alt="2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！"></div><p align="center"><em>2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！</em></p>
 
 ---
 
@@ -3776,7 +3918,13 @@ Lucas挑选头盔的照片，让人联想到去年Lucas与父亲谢霆锋一同�
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797396016-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_ent_BTS_cityarirangfanvillage"></div><p align="center"><em>20261216_ent_BTS_cityarirangfanvillage</em></p>
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75"></div>
+
 2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_12-best-christmas-markets-and-festive-attractions-in-singapore-2026-1.gif?w=1200&ssl=1&quality=75" alt="2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！"></div>
 
 Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神助攻！
 
@@ -3824,7 +3972,7 @@ Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_jsheon_01.jpg%3Fitok%3DTviTEyeY&q=75" alt="华艺节2027音乐阵容再升级，J.Sheon首办狮城大型个人专场"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ent_nickywu.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_nickywu.jpg%3Fitok%3D23ATJYUj&q=75"></div>
 
 （综合讯）长年定居上海的吴奇隆，近日分享深夜煮泡面的“秘密橱柜”，一打开全都是台湾古早味泡面！
 
@@ -3838,23 +3986,29 @@ Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神�
 
 吴奇隆时隔33年香港献唱！梁咏琪秒变迷妹撒娇求抱抱，直呼美梦成真
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/30/20261130_ent_gigi-leung-nicky-wu.png?w=1200&ssl=1&quality=75" alt="吴奇隆时隔33年香港献唱！梁咏琪秒变迷妹撒娇求抱抱，直呼美梦成真"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F30%2F20261130_ent_gigi-leung-nicky-wu.png%3Fitok%3DZ3NTbB45&q=75" alt="吴奇隆时隔33年香港献唱！梁咏琪秒变迷妹撒娇求抱抱，直呼美梦成真"></div>
 
 吴奇隆56岁生日感动落泪！镜头外传女性笑声意外引话题
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/03/20261103_ent_nicky-wu.jpg?w=1200&ssl=1&quality=75" alt="吴奇隆56岁生日感动落泪！镜头外传女性笑声意外引话题"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F03%2F20261103_ent_nicky-wu.jpg%3Fitok%3D-qOf9pfQ&q=75" alt="吴奇隆56岁生日感动落泪！镜头外传女性笑声意外引话题"></div>
 
 吴奇隆突曝“不拍戏了”！亲揭近年重心转移，全放在这些事
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/05/20261005_ent_nicky-wu.jpg?w=1200&ssl=1&quality=75" alt="吴奇隆突曝“不拍戏了”！亲揭近年重心转移，全放在这些事"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F05%2F20261005_ent_nicky-wu.jpg%3Fitok%3DYPqkqcvF&q=75" alt="吴奇隆突曝“不拍戏了”！亲揭近年重心转移，全放在这些事"></div>
 
 曾是亚运储备跆拳道选手，吴奇隆曾夺23冠135面奖牌！
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/01/20261001_ent_nickywu.jpeg?w=1200&ssl=1&quality=75" alt="曾是亚运储备跆拳道选手，吴奇隆曾夺23冠135面奖牌！"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F01%2F20261001_ent_nickywu.jpeg%3Fitok%3Dfa0L7jm6&q=75" alt="曾是亚运储备跆拳道选手，吴奇隆曾夺23冠135面奖牌！"></div>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797396016-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_ent_BTS_cityarirangfanvillage"></div><p align="center"><em>20261216_ent_BTS_cityarirangfanvillage</em></p>
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75"></div>
+
 2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_12-best-christmas-markets-and-festive-attractions-in-singapore-2026-1.gif?w=1200&ssl=1&quality=75" alt="2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！"></div>
 
 Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神助攻！
 
@@ -3873,86 +4027,6 @@ Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：吴奇隆、Nicky Wu
-
-
----
-### 周海媚离世3周年，黄日华回忆昔日合作点滴难掩思念
-
-*2026-12-16 09:11｜vibes by 8world*
-
-摘要：周海媚于2023年12月11日因病离世，终年57岁。适逢逝世3周年，黄日华受访时再度忆起这位故友，坦言至今仍十分想念。
-
-黄日华与周海媚因《杨家将》相识，合作《义不容情》后交情更深，并与温兆伦结为契兄妹，周海媚私下常称黄日华“阿哥”。
-
-黄日华形容周海媚率直真诚、个性鲜明，演绎柔弱角色尤其动人；他重看两人旧作仍觉惋惜，也呼吁大家珍惜身边人、保持健康。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-泪诉10个月停工低潮，赵露思曾以为自己要被迫转行
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ent_zhaolusi.jpeg?w=1200&ssl=1&quality=75" alt="泪诉10个月停工低潮，赵露思曾以为自己要被迫转行"></div>
-
-“Avengers: Doomsday” 毁灭是为了新的开始
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_avengers-doomsday_16.jpg%3Fitok%3DVFyqXnhY&q=75" alt="“Avengers: Doomsday” 毁灭是为了新的开始"></div>
-
-华艺节2027音乐阵容再升级，J.Sheon首办狮城大型个人专场
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_jsheon_01.jpg%3Fitok%3DTviTEyeY&q=75" alt="华艺节2027音乐阵容再升级，J.Sheon首办狮城大型个人专场"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_kathychow.jpg%3Fitok%3Dw6chEvwF&q=75"></div>
-
-（综合讯）香港女星周海媚于2023年12月11日因病离世，终年57岁。日前适逢她逝世3周年，黄日华接受访问时，回忆起与这位故友合作的点滴，言语间流露出不舍与怀念。
-
-黄日华与周海媚早年因拍摄《杨家将》结缘，初次接触时，他印象中的周海媚相当文静。后来，两人拍完《义不容情》后，更与温兆伦结为契兄妹，周海媚私下也亲切地称他一声“阿哥”，可见彼此交情深厚。
-
-黄日华过去受访时，曾大赞周海媚个性鲜明，爱恨分明，做事敢作敢为，并形容她：“她为人率直、真诚，演起楚楚可怜的角色时，更是入木三分。”
-
-与周海媚合作的种种回忆涌上心头，黄日感性道：“好快3年了，好想念她”。
-
-他表示，每次重看两人合作的经典剧集片段，心中依然难掩难过，对故友突然离世更是始终无法释怀，直言：“好可惜。”
-
-此外，黄日华也借此呼吁大家珍惜身边人，平日应多做运动，保持健康强健的体魄。
-
-周海媚离世近3年 李勤勤晒两只爱犬近况：一日三餐细心陪伴，是承诺也是托付
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_ent_kathy-chow-li-qinqin-1.jpg%3Fitok%3D5MjJ4BsA&q=75" alt="周海媚离世近3年 李勤勤晒两只爱犬近况：一日三餐细心陪伴，是承诺也是托付"></div>
-
-曾担任周海媚经纪人、促港日经典电影合作，香港资深监制郑振邦惊传离世
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F04%2F13%2F20260413_ent_paul-cheng_01.jpg%3Fitok%3Dn82mSdnt&q=75" alt="曾担任周海媚经纪人、促港日经典电影合作，香港资深监制郑振邦惊传离世"></div>
-
-周海媚离世1周年！墓园现花海，“儿子们”都来拜祭
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F12%2F11%2F20241211_ent_cathy-chow.jpg%3Fitok%3DND2cIeg8&q=75" alt="周海媚离世1周年！墓园现花海，“儿子们”都来拜祭"></div>
-
-周海媚长眠地地点曝光 墓碑上刻着“周芷若”画像
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F04%2F23%2F20240423_ent_kathy-chow-1.jpg%3Fitok%3Des-AkEmh&q=75" alt="周海媚长眠地地点曝光 墓碑上刻着“周芷若”画像"></div>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797396016-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_ent_BTS_cityarirangfanvillage"></div><p align="center"><em>20261216_ent_BTS_cityarirangfanvillage</em></p>
-
-2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！
-
-Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神助攻！
-
-圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
-
-標籤：周海媚、Kathy Chow、周海媚逝世、黄日华、Felix Wong
 
 
 ---
@@ -4007,6 +4081,12 @@ ARMY看过来！韩国天团BTS即将在新加坡演出4晚，你的应援装备
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts_02_0.jpg%3Fitok%3DbCp45H9j&q=75" alt="圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空"></div><p align="center"><em>圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797396016-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_ent_BTS_cityarirangfanvillage"></div><p align="center"><em>20261216_ent_BTS_cityarirangfanvillage</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_12-best-christmas-markets-and-festive-attractions-in-singapore-2026-1.gif?w=1200&ssl=1&quality=75" alt="2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！"></div><p align="center"><em>2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！</em></p>
 
 ---
 
@@ -4088,7 +4168,7 @@ Stadium Riverside Walk开放“The Kallang Feel Alive Zone”，设有应援练�
 
 “The Kallang Feel Alive Zone”及限定贴纸兑换活动将持续至12月22日，地点为Stadium Riverside Walk（1 Stadium Drive）。更多活动详情可浏览The Kallang官方网站或下载The Kallang App。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/20261207_ent_lisa_j_hope_jungkok_01.jpg?w=1200&ssl=1&quality=75" alt="Lisa惊喜现身BTS曼谷演唱会！台下害羞捂脸，后台惊喜同框J-Hope、柾国"></div><p align="center"><em>Lisa惊喜现身BTS曼谷演唱会！台下害羞捂脸，后台惊喜同框J-Hope、柾国</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_lisa_j_hope_jungkok_01.jpg%3Fitok%3D9xN9e1yF&q=75" alt="Lisa惊喜现身BTS曼谷演唱会！台下害羞捂脸，后台惊喜同框J-Hope、柾国"></div><p align="center"><em>Lisa惊喜现身BTS曼谷演唱会！台下害羞捂脸，后台惊喜同框J-Hope、柾国</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts_02_0.jpg%3Fitok%3DbCp45H9j&q=75" alt="圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空"></div><p align="center"><em>圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空</em></p>
 
@@ -4097,6 +4177,12 @@ Stadium Riverside Walk开放“The Kallang Feel Alive Zone”，设有应援练�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F24%2F20261124_ls_travel_bts_arirang_mandai.jpg%3Fitok%3DnAm3J7Xp&q=75" alt="BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食"></div><p align="center"><em>BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797396016-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_ent_BTS_cityarirangfanvillage"></div><p align="center"><em>20261216_ent_BTS_cityarirangfanvillage</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_12-best-christmas-markets-and-festive-attractions-in-singapore-2026-1.gif?w=1200&ssl=1&quality=75" alt="2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！"></div><p align="center"><em>2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！</em></p>
 
 ---
 
@@ -4170,6 +4256,12 @@ ARMY最关注的官方应援棒当然也没有缺席！现场售卖BTS第4代官
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797396016-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_ent_BTS_cityarirangfanvillage"></div><p align="center"><em>20261216_ent_BTS_cityarirangfanvillage</em></p>
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_12-best-christmas-markets-and-festive-attractions-in-singapore-2026-1.gif?w=1200&ssl=1&quality=75" alt="2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！"></div><p align="center"><em>2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！</em></p>
+
 ---
 
 ---
@@ -4236,6 +4328,12 @@ WeTV今年累计上线超过400部华语内容，涵盖剧集、综艺、纪录�
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797396016-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_ent_BTS_cityarirangfanvillage"></div><p align="center"><em>20261216_ent_BTS_cityarirangfanvillage</em></p>
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_12-best-christmas-markets-and-festive-attractions-in-singapore-2026-1.gif?w=1200&ssl=1&quality=75" alt="2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！"></div><p align="center"><em>2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！</em></p>
+
 ---
 
 ---
@@ -4293,6 +4391,12 @@ WeTV今年累计上线超过400部华语内容，涵盖剧集、综艺、纪录�
 除了推动作品在区域市场播出，此次合作也体现新传媒致力于发展原创知识产权（IP），让本地原创内容跨越不同平台、媒介形式及市场，触及更广泛的观众群。
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797396016-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_ent_BTS_cityarirangfanvillage"></div><p align="center"><em>20261216_ent_BTS_cityarirangfanvillage</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_12-best-christmas-markets-and-festive-attractions-in-singapore-2026-1.gif?w=1200&ssl=1&quality=75" alt="2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！"></div><p align="center"><em>2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！</em></p>
 
 ---
 
@@ -4376,6 +4480,12 @@ MBTI 中的 “F” 人阿哲选了新专辑中的《相似形》： “ 我们�
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797396016-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_ent_BTS_cityarirangfanvillage"></div><p align="center"><em>20261216_ent_BTS_cityarirangfanvillage</em></p>
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_12-best-christmas-markets-and-festive-attractions-in-singapore-2026-1.gif?w=1200&ssl=1&quality=75" alt="2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！"></div><p align="center"><em>2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！</em></p>
+
 ---
 
 ---
@@ -4453,6 +4563,12 @@ MBTI 中的 “F” 人阿哲选了新专辑中的《相似形》： “ 我们�
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/04/20261104_ent_music_they-sing-perfectly-like-listenting-to-cd.jpeg?w=1200&ssl=1&quality=75" alt="单靠一副好嗓子还不够！这些歌手如何练成“行走的CD”？"></div><p align="center"><em>单靠一副好嗓子还不够！这些歌手如何练成“行走的CD”？</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797396016-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_ent_BTS_cityarirangfanvillage"></div><p align="center"><em>20261216_ent_BTS_cityarirangfanvillage</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_12-best-christmas-markets-and-festive-attractions-in-singapore-2026-1.gif?w=1200&ssl=1&quality=75" alt="2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！"></div><p align="center"><em>2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！</em></p>
 
 ---
 
@@ -4544,6 +4660,12 @@ MBTI 中的 “F” 人阿哲选了新专辑中的《相似形》： “ 我们�
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797396016-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_ent_BTS_cityarirangfanvillage"></div><p align="center"><em>20261216_ent_BTS_cityarirangfanvillage</em></p>
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_12-best-christmas-markets-and-festive-attractions-in-singapore-2026-1.gif?w=1200&ssl=1&quality=75" alt="2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！"></div><p align="center"><em>2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！</em></p>
+
 ---
 
 ---
@@ -4595,6 +4717,12 @@ MBTI 中的 “F” 人阿哲选了新专辑中的《相似形》： “ 我们�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F07%2F20250707-_ls_food_meat-ball-recipe.jpg%3Fitok%3DhHb1E4sn&q=75" alt="食谱：苏打饼炸肉丸"></div><p align="center"><em>食谱：苏打饼炸肉丸</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797396016-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_ent_BTS_cityarirangfanvillage"></div><p align="center"><em>20261216_ent_BTS_cityarirangfanvillage</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_12-best-christmas-markets-and-festive-attractions-in-singapore-2026-1.gif?w=1200&ssl=1&quality=75" alt="2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！"></div><p align="center"><em>2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！</em></p>
 
 ---
 
@@ -4675,6 +4803,12 @@ Tenderfresh所有餐点均获halal认证。以上所列价格全为净价。
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/27/20261127_ls_tablescape-festive-celebration-set.jpg?w=1200&ssl=1&quality=75" alt="圣诞大餐不必自己煮！Tablescape豪华烤火鸡、威灵顿三文鱼组丰盛套餐，在家轻松招待亲友"></div><p align="center"><em>圣诞大餐不必自己煮！Tablescape豪华烤火鸡、威灵顿三文鱼组丰盛套餐，在家轻松招待亲友</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797396016-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_ent_BTS_cityarirangfanvillage"></div><p align="center"><em>20261216_ent_BTS_cityarirangfanvillage</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_12-best-christmas-markets-and-festive-attractions-in-singapore-2026-1.gif?w=1200&ssl=1&quality=75" alt="2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！"></div><p align="center"><em>2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！</em></p>
 
 ---
 
@@ -4780,6 +4914,12 @@ Pacific Emporium佳节下午茶（图：Pan Pacific Singapore）
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797396016-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_ent_BTS_cityarirangfanvillage"></div><p align="center"><em>20261216_ent_BTS_cityarirangfanvillage</em></p>
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_12-best-christmas-markets-and-festive-attractions-in-singapore-2026-1.gif?w=1200&ssl=1&quality=75" alt="2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！"></div><p align="center"><em>2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！</em></p>
+
 ---
 
 ---
@@ -4870,6 +5010,12 @@ A. 迫不及待先夹鸡肉，先尝最精华的部分，再吃鸡饭 B. 先扒�
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797396016-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_ent_BTS_cityarirangfanvillage"></div><p align="center"><em>20261216_ent_BTS_cityarirangfanvillage</em></p>
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_12-best-christmas-markets-and-festive-attractions-in-singapore-2026-1.gif?w=1200&ssl=1&quality=75" alt="2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！"></div><p align="center"><em>2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！</em></p>
+
 ---
 
 ---
@@ -4950,6 +5096,12 @@ A. 迫不及待先夹鸡肉，先尝最精华的部分，再吃鸡饭 B. 先扒�
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797396016-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_ent_BTS_cityarirangfanvillage"></div><p align="center"><em>20261216_ent_BTS_cityarirangfanvillage</em></p>
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_12-best-christmas-markets-and-festive-attractions-in-singapore-2026-1.gif?w=1200&ssl=1&quality=75" alt="2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！"></div><p align="center"><em>2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！</em></p>
+
 ---
 
 ---
@@ -5016,6 +5168,12 @@ A. 迫不及待先夹鸡肉，先尝最精华的部分，再吃鸡饭 B. 先扒�
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797396016-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_ent_BTS_cityarirangfanvillage"></div><p align="center"><em>20261216_ent_BTS_cityarirangfanvillage</em></p>
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_12-best-christmas-markets-and-festive-attractions-in-singapore-2026-1.gif?w=1200&ssl=1&quality=75" alt="2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！"></div><p align="center"><em>2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！</em></p>
+
 ---
 
 ---
@@ -5076,6 +5234,12 @@ ARTBOX也邀10名创意及表演艺术工作者参与，带来现场演出、开
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797396016-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_ent_BTS_cityarirangfanvillage"></div><p align="center"><em>20261216_ent_BTS_cityarirangfanvillage</em></p>
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_12-best-christmas-markets-and-festive-attractions-in-singapore-2026-1.gif?w=1200&ssl=1&quality=75" alt="2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！"></div><p align="center"><em>2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！</em></p>
+
 ---
 
 ---
@@ -5113,6 +5277,8 @@ ARTBOX也邀10名创意及表演艺术工作者参与，带来现场演出、开
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_jsheon_01.jpg%3Fitok%3DTviTEyeY&q=75" alt="华艺节2027音乐阵容再升级，J.Sheon首办狮城大型个人专场"></div><p align="center"><em>华艺节2027音乐阵容再升级，J.Sheon首办狮城大型个人专场</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_sh.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_12-best-christmas-markets-and-festive-attractions-in-singapore-2026-1.gif?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div><p align="center"><em>（图：主办方提供）</em></p>
 
 圣诞节即将来临，新加坡各大商场和热门景点纷纷换上节日新装！无论你喜欢逛圣诞市集、寻找独特礼物，还是想和家人朋友欣赏璀璨灯饰、拍下美美的圣诞照片，今年都有不少精彩活动值得探索。
 
@@ -5528,6 +5694,10 @@ VivoCity今年推出 “Super Mario Holiday Power-Up” ，将经典电玩世界
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797396016-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_ent_BTS_cityarirangfanvillage"></div><p align="center"><em>20261216_ent_BTS_cityarirangfanvillage</em></p>
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75"></div>
+
 ---
 
 ---
@@ -5607,6 +5777,12 @@ Bic Camera优惠券： https://livejapan.com/public/operation/coupon/biccamera/e
 今年1月起，东京迪士尼也将这项服务扩大至“Beauty and the Beast”、“Frozen”、“Peter Pan”等3大热门设施。只要愿意跟同伴分开坐，就有机会免费缩短排队时间。不过单人通道不一定全天开放，建议先向现场工作人员查询，再决定要不要买快速通关票，把钱花在刀口上。
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797396016-image.jpg?w=1200&ssl=1&quality=75" alt="20261216_ent_BTS_cityarirangfanvillage"></div><p align="center"><em>20261216_ent_BTS_cityarirangfanvillage</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_12-best-christmas-markets-and-festive-attractions-in-singapore-2026-1.gif?w=1200&ssl=1&quality=75" alt="2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！"></div><p align="center"><em>2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！</em></p>
 
 ---
 

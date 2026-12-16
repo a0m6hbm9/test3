@@ -274,7 +274,7 @@ Loblaws及其名下零售店之多，在加拿大為人所知。
 
 Radio-Canada sport et CBC Sports, adaptation en chinois par Donna Chan.
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/a-girl-w-sign.jpg?w=1200&ssl=1&quality=75" alt="sign"></div><p align="center"><em>sign</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fa-girl-w-sign.jpg&q=75" alt="sign"></div><p align="center"><em>sign</em></p>
 
 ”我相信，亞裔與非裔社區有共同的目標，在反對暴力、維護治安、及反對族群撕裂上達成了共識，但如何達到這個目標，方式各有不同“
 

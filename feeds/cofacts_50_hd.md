@@ -1,3 +1,11 @@
+### https://www.facebook.com/share/v/1N7U728eXJ/
+
+*2026-12-16 06:19｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/v/1N7U728eXJ/
+
+
+---
 ### https://youtube.com/shorts/h6mnI_oZdbE?si=lhKMCf-yEqR4GwAH
 
 *2026-12-16 06:09｜Cofacts 真的假的（社群查核資料）*
@@ -815,17 +823,3 @@ NT$3,000,共30張,合
 項將從您綁定的卡片完成扣
 
 95
-
-
----
-### 活動專員：徐惠如 (如如
-
-*2026-12-15 09:13｜Cofacts 真的假的（社群查核資料）*
-
-活動專員：徐惠如 (如如
-
-📲活動專員 LINE ID :lulutzu0613
-
-📲活動專員 LINE 連結 : https://line.me/ti/p/-vz-74xrya
-
-加入後，記得傳個貼圖打聲招呼，並告訴專員您的臉書名稱，方便為您核對資料❤️

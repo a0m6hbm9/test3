@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title><![CDATA[ABC News English（澳洲廣播公司英文）]]></title>
-  <updated>2026-12-16T06:14:37+00:00</updated>
+  <updated>2026-12-16T06:41:14+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,96 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-16/ryan-bayldon-lumsden-murder-trial-robert-closing-aguments/107506650</id>
+    <title><![CDATA[The photo Ryan Bayldon-Lumsden's defence used in their closing arguments]]></title>
+    <updated>2026-12-16T06:41:14+00:00</updated>
+    <author>
+      <name>Nicholas McElroy</name>
+    </author>
+    <content type="html"><![CDATA[<p>This is the image Ryan Bayldon-Lumsden's defence team chose to show the jury to launch their closing arguments in his murder trial.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-16/ryan-bayldon-lumsden-murder-trial-robert-closing-aguments/107506650"/>
+    <summary><![CDATA[This is the image Ryan Bayldon-Lumsden's defence team chose to show the jury to launch their closing arguments in his murder trial.]]></summary>
+    <category term="Courts"/>
+    <published>2026-12-16T06:41:14+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-16/woolworths-delays-online-shopping-restart-until-2027/107501788</id>
+    <title><![CDATA[Breaking: Woolworths delays online shopping restart until 2027]]></title>
+    <updated>2026-12-16T06:35:13+00:00</updated>
+    <content type="html"><![CDATA[<p>Woolworths says its online shopping ‌services will not resume until the ‌new year following cyber attacks ‌in early ‌December.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-16/woolworths-delays-online-shopping-restart-until-2027/107501788"/>
+    <summary><![CDATA[Woolworths says its online shopping ‌services will not resume until the ‌new year following cyber attacks ‌in early ‌December.]]></summary>
+    <published>2026-12-16T06:35:13+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-16/elijah-guer-youth-crime-court-alleged-carjacking/107507678</id>
+    <title><![CDATA[Former coach of alleged carjacker calls for more support for at-risk teens]]></title>
+    <updated>2026-12-16T06:33:01+00:00</updated>
+    <author>
+      <name>Rosie Barnett</name>
+    </author>
+    <content type="html"><![CDATA[<p>The former basketball coach of alleged carjacker Elijah Guer says his former player had struggled mentally in the 12 months before his arrest.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-16/elijah-guer-youth-crime-court-alleged-carjacking/107507678"/>
+    <summary><![CDATA[The former basketball coach of alleged carjacker Elijah Guer says his former player had struggled mentally in the 12 months before his arrest.]]></summary>
+    <category term="Courts"/>
+    <category term="Crime"/>
+    <category term="Youth Crime"/>
+    <published>2026-12-16T06:33:01+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-16/pm-unapproved-temper-trap-song-sparks-criticism/107507740</id>
+    <title><![CDATA[PM's unapproved use of Temper Trap song sparks criticism]]></title>
+    <updated>2026-12-16T06:23:52+00:00</updated>
+    <author>
+      <name>Ewa Staszewska</name>
+    </author>
+    <content type="html"><![CDATA[<p>Australian rock band Temper Trap did not give permission for their music to be used to promote Anthony Albanese's meeting about AI.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-16/pm-unapproved-temper-trap-song-sparks-criticism/107507740"/>
+    <summary><![CDATA[Australian rock band Temper Trap did not give permission for their music to be used to promote Anthony Albanese's meeting about AI.]]></summary>
+    <category term="Federal Government"/>
+    <category term="AI"/>
+    <category term="Government and Politics"/>
+    <category term="Music Industry"/>
+    <published>2026-12-16T06:23:52+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-16/alleged-sick-pig-slaughter-scandal-rocks-china/107506390</id>
+    <title><![CDATA[Sick pig slaughter allegations erode confidence in Chinese food safety]]></title>
+    <updated>2026-12-16T06:23:49+00:00</updated>
+    <author>
+      <name>Jason Fang</name>
+    </author>
+    <content type="html"><![CDATA[<p>A rare investigative report by a Shanghai state media platform has renewed concerns about pork safety in China.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-16/alleged-sick-pig-slaughter-scandal-rocks-china/107506390"/>
+    <summary><![CDATA[A rare investigative report by a Shanghai state media platform has renewed concerns about pork safety in China.]]></summary>
+    <category term="Food Safety"/>
+    <category term="Animal Diseases"/>
+    <category term="Biosecurity"/>
+    <published>2026-12-16T06:23:49+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-16/super-funds-marketing-spend/107507360</id>
+    <title><![CDATA[Super industry's half-a-billion-dollar marketing spending spree]]></title>
+    <updated>2026-12-16T06:22:57+00:00</updated>
+    <author>
+      <name>Jessica Irvine</name>
+    </author>
+    <content type="html"><![CDATA[<p>The annual listing showing how much members money superannuation funds outlay to spruik their schemes.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-16/super-funds-marketing-spend/107507360"/>
+    <summary><![CDATA[The annual listing showing how much members money superannuation funds outlay to spruik their schemes.]]></summary>
+    <category term="Superannuation"/>
+    <category term="Advertising and Marketing Industry"/>
+    <category term="Ethical Investment"/>
+    <category term="Economic Trends and Indicators"/>
+    <published>2026-12-16T06:22:57+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-16/christmas-day-weather-forecast-predicts-monsoon-heatwave/107507856</id>
     <title><![CDATA[Christmas Day to deliver possible monsoon, heatwave and sunshine]]></title>
@@ -285,92 +375,5 @@
     <summary><![CDATA[A Tasmanian council has temporarily closed a public pool after parents complained of children suffering rashes and sore eyes, with one mum posting a before-and-after image of a bathing suit she says has been bleached of colour.]]></summary>
     <category term="Public Health"/>
     <published>2026-12-16T02:29:35+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-16/john-burdon-debbie-burdon-kylie-bazzo-fatal-mandurah-boat-crash/107506692</id>
-    <title><![CDATA[New charges laid over boat crash that killed wife, AFL player's mother]]></title>
-    <updated>2026-12-16T02:16:45+00:00</updated>
-    <content type="html"><![CDATA[<p>A man who allegedly skippered a boat that crashed and killed his wife and her friend, the mother of a West Coast Eagles footballer, is re-arrested and charged with manslaughter two years after his trial was abandoned.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-16/john-burdon-debbie-burdon-kylie-bazzo-fatal-mandurah-boat-crash/107506692"/>
-    <summary><![CDATA[A man who allegedly skippered a boat that crashed and killed his wife and her friend, the mother of a West Coast Eagles footballer, is re-arrested and charged with manslaughter two years after his trial was abandoned.]]></summary>
-    <category term="Crime"/>
-    <category term="Accidents and Emergency Incidents"/>
-    <category term="Marine Incidents"/>
-    <published>2026-12-16T02:16:45+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-16/nicky-winmar-guilty-strangling-ex-melbourne-court-vic/107506654</id>
-    <title><![CDATA[Former AFL player Nicky Winmar found guilty of strangling ex-girlfriend]]></title>
-    <updated>2026-12-16T02:07:07+00:00</updated>
-    <author>
-      <name>Olivia Jenkins</name>
-    </author>
-    <content type="html"><![CDATA[<p>Disgraced AFL great Nicky Winmar has been found guilty of strangling his ex-girlfriend during a drunken rage in a Docklands hotel last year.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-16/nicky-winmar-guilty-strangling-ex-melbourne-court-vic/107506654"/>
-    <summary><![CDATA[Disgraced AFL great Nicky Winmar has been found guilty of strangling his ex-girlfriend during a drunken rage in a Docklands hotel last year.]]></summary>
-    <category term="Courts"/>
-    <category term="Assault"/>
-    <category term="Domestic Violence"/>
-    <category term="AFL"/>
-    <published>2026-12-16T02:07:07+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-16/paula-duncan-profile-losing-her-mum-and-husband-in-a-week/107480742</id>
-    <title><![CDATA[Paula Duncan shares the year that changed the course of her life]]></title>
-    <updated>2026-12-16T02:00:00+00:00</updated>
-    <author>
-      <name>Adelaide Miller</name>
-    </author>
-    <content type="html"><![CDATA[<p>The Australian TV star, who won seven Logies for her role in Cop Shop, reflects on how profound heartbreak and grief invited forgiveness into her life and marriage.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-16/paula-duncan-profile-losing-her-mum-and-husband-in-a-week/107480742"/>
-    <summary><![CDATA[The Australian TV star, who won seven Logies for her role in Cop Shop, reflects on how profound heartbreak and grief invited forgiveness into her life and marriage.]]></summary>
-    <category term="Family and Relationships"/>
-    <published>2026-12-16T02:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-16/manslaughter-charges-new-zealand-pike-river-mining-disaster/107506394</id>
-    <title><![CDATA[Man to face manslaughter charges over one of NZ's worst industrial disasters]]></title>
-    <updated>2026-12-16T01:47:14+00:00</updated>
-    <content type="html"><![CDATA[<p>The man, who has not been named, was arrested overseas on Tuesday and is awaiting extradition to New Zealand, police say.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-16/manslaughter-charges-new-zealand-pike-river-mining-disaster/107506394"/>
-    <summary><![CDATA[The man, who has not been named, was arrested overseas on Tuesday and is awaiting extradition to New Zealand, police say.]]></summary>
-    <category term="Law, Crime and Justice"/>
-    <category term="Workplace Accidents and Incidents"/>
-    <published>2026-12-16T01:47:14+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-16/tas-salmon-company-tassal-to-leave-okehampton-bay-pens-unstocked/107505510</id>
-    <title><![CDATA[Tassal leaves salmon pens empty at Okehampton Bay due to warming waters]]></title>
-    <updated>2026-12-16T01:45:55+00:00</updated>
-    <author>
-      <name>Jano Gibson</name>
-    </author>
-    <content type="html"><![CDATA[<p>Tassal confirms it will not farm fish at its salmon pens at Okehampton Bay on Tasmania's east coast this summer due to fish health risks caused by warmer waters.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-16/tas-salmon-company-tassal-to-leave-okehampton-bay-pens-unstocked/107505510"/>
-    <summary><![CDATA[Tassal confirms it will not farm fish at its salmon pens at Okehampton Bay on Tasmania's east coast this summer due to fish health risks caused by warmer waters.]]></summary>
-    <category term="Fishing and Aquaculture Industry"/>
-    <category term="Climate Change"/>
-    <published>2026-12-16T01:45:55+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-16/north-adelaide-golf-course-million-dollar-loan/107505396</id>
-    <title><![CDATA[SA government commits $103m loan to complete golf course upgrade]]></title>
-    <updated>2026-12-16T01:43:11+00:00</updated>
-    <author>
-      <name>Shannon Pearce</name>
-    </author>
-    <content type="html"><![CDATA[<p>Adelaide Oval will take over management of the North Adelaide Golf Course, a move Adelaide's Lord Mayor says is "bitterly disappointing" and turns the space into a "profit-driven enterprise".
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-16/north-adelaide-golf-course-million-dollar-loan/107505396"/>
-    <summary><![CDATA[Adelaide Oval will take over management of the North Adelaide Golf Course, a move Adelaide's Lord Mayor says is "bitterly disappointing" and turns the space into a "profit-driven enterprise".]]></summary>
-    <category term="Urban Development and Planning"/>
-    <category term="Golf"/>
-    <category term="State and Territory Government"/>
-    <published>2026-12-16T01:43:11+00:00</published>
   </entry>
 </feed>

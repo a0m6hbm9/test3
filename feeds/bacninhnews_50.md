@@ -1604,7 +1604,7 @@ MViSTA是一套连接越南、泰国、马来西亚和新加坡的国际海底�
 
 (北宁报网）2026年越南电子商务规模估计将突破370亿美元、增速超过20%，不断彰显其作为越南经济实现两位数增长目标重要引擎的作用。
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/09/kt1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F09%2Fkt1.jpg&q=75"></div>
 
 2026年越南电子商务规模估计将突破370亿美元、增速超过20%，不断彰显其作为越南经济实现两位数增长目标重要引擎的作用。
 

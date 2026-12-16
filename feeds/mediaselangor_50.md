@@ -1,3 +1,51 @@
+### 卫生部明年元旦起禁售瓶装烟油 防电子烟被滥用吸食违禁物质
+
+*2026-12-16 06:30｜马新社*
+
+卫生部2027年1月1日起禁售瓶装电子烟油，防被改装掺入毒品及违禁物质，尼古丁再豁免列入毒药法令附表。
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/07/d2df2983e8dfd001d800efa08a6979f5.webp?w=800&ssl=1&quality=75" alt="卫生部明年元旦起禁售瓶装烟油 防电子烟被滥用吸食违禁物质"></div><p align="center"><em>卫生部明年元旦起禁售瓶装烟油 防电子烟被滥用吸食违禁物质</em></p>
+
+（莎阿南16日讯）卫生部将从2027年1月1日起，禁止售卖瓶装电子烟油。
+
+卫生部今日发文告说，这是政府加强管制瓶装电子烟油销售的举措之一，从而应对通过电子烟装置滥用毒品及违禁物质的风险。
+
+“市售的瓶装补充烟油，有极高风险被改装或掺入毒品及违禁物质。”
+
+“因此，这项禁令旨在限制获取瓶装补充烟油的途径，降低电子烟被滥用于非法活动的风险，进而保障公共卫生，尤其是儿童及青少年的健康。”
+
+电子烟所使用的液态或凝胶状尼古丁，再次豁免列入1952年毒药法令（366号法令）第一附表的毒药清单，以便它继续受到2024年公共卫生烟草与吸烟产品管制法令（852号法令）的监管。
+
+这项措施是基于高庭的裁决已致使电子烟所使用的液态或凝胶状尼古丁重新受制于366号法令，进而引发法律上的不确定性，可能影响执法成效。
+
+为消除上述不确定性及厘清适用的法律框架，电子烟所用的尼古丁再次豁免列入366号法令第一附表，以确保法律依据明确。
+
+在852号法令下，包括电子烟在内的吸烟产品，须遵守注册、包装、标签及销售管制的规定。
+
+该法令也禁止向未成年人售卖吸烟产品，以及禁止吸烟产品的广告、促销及赞助活动。
+
+卫生部强调，尼古丁再次获豁免，并不意味着放宽电子烟管制或允许毫无限制的使用电子烟。
+
+它说，该物质豁免列入366号法令第一附表，也不能被解读为当局认可电子烟产品安全或无害健康。
+
+“尼古丁始终是令人上瘾且可能损害健康的物质，而使用电子烟产品也引发公共卫生疑虑，尤其是当中涉及儿童、青少年及从未吸烟者。”
+
+卫生部呼吁家长、教育机构、社区、医疗从业员、业界，以及所有执法机构各司其职防范电子烟的使用，尤其需关注年轻一代，并举报任何违法销售或促销活动。
+
+该部指出，该部将继续加强852号法令的执法力度及跨机构合作，以确保有效管制吸烟产品，保障公共卫生、防止尼古丁成瘾及遏制电子烟装置遭滥用。
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/02/d3582346d93992d5e0b07c10555c4c1b.jpg?w=800&ssl=1&quality=75" alt="警捣破电子烟液藏毒集团 起获毒品及资产值119万"></div><p align="center"><em>警捣破电子烟液藏毒集团 起获毒品及资产值119万</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2023/12/c8c84760ade0f66e9b2c721c4f34ac39.jpg?w=800&ssl=1&quality=75" alt="为减压尝试含毒电子烟 警方促家长关注孩子动向"></div><p align="center"><em>为减压尝试含毒电子烟 警方促家长关注孩子动向</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/05/c140ce96787ce7e1d7848e16956de384.jpg?w=800&ssl=1&quality=75" alt="毒贩网上兜售“飘飘”电子烟 快递送货甚至瞄准学生"></div><p align="center"><em>毒贩网上兜售“飘飘”电子烟 快递送货甚至瞄准学生</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/5538018ac4f6c56930a5d7ef1794f3dc.webp?w=800&ssl=1&quality=75" alt="中学生吸食含毒电子烟 警逮2少年追查幕后供应商"></div><p align="center"><em>中学生吸食含毒电子烟 警逮2少年追查幕后供应商</em></p>
+
+標籤：电子烟、卫生部、烟油
+
+
+---
 ### 网民促地方政府主动处理投诉 勿等大臣亲自介入才行动
 
 *2026-12-16 06:22｜雪兰莪媒体团队*
@@ -134,7 +182,7 @@ SARA全民援助金是一项一次性100令吉援助，款项已存入所有符�
 
 一名60岁老翁昨晚在沓田仔街（Lebuh Carnarvon）一间住家内，疑遭亲生儿子持铁棍殴打致死，警方今日获准延扣30岁的男嫌犯为期7天，以协助调查。
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/2cb75eefb65cdaa8fd36169ee3ea01e1.webp?w=800&ssl=1&quality=75" alt="老翁疑被儿子持铁棍殴打致死 男嫌延扣7天助查"></div><p align="center"><em>老翁疑被儿子持铁棍殴打致死 男嫌延扣7天助查</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F2cb75eefb65cdaa8fd36169ee3ea01e1.webp&q=75" alt="老翁疑被儿子持铁棍殴打致死 男嫌延扣7天助查"></div><p align="center"><em>老翁疑被儿子持铁棍殴打致死 男嫌延扣7天助查</em></p>
 
 （乔治市16日讯）一名60岁老翁昨晚在槟岛沓田仔街（Lebuh Carnarvon）一间住家内，疑遭亲生儿子持铁棍殴打致死，警方今日获准延扣30岁的男嫌犯为期7天，以协助调查。
 
@@ -156,7 +204,7 @@ SARA全民援助金是一项一次性100令吉援助，款项已存入所有符�
 
 他透露，嫌犯此前从事操作机械的工作，负责维修及清理沟渠的工作。
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/8554de01ca4b5b36708a1b0377c884a5.webp?w=800&ssl=1&quality=75" alt="雪邦男子住家内遇害 警方捕6名熟人助查"></div><p align="center"><em>雪邦男子住家内遇害 警方捕6名熟人助查</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F8554de01ca4b5b36708a1b0377c884a5.webp&q=75" alt="雪邦男子住家内遇害 警方捕6名熟人助查"></div><p align="center"><em>雪邦男子住家内遇害 警方捕6名熟人助查</em></p>
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/8c739e5e9b86fcf6429998873d2ace66.jpg?w=800&ssl=1&quality=75" alt="AKPS女官员命案 丈夫被控谋杀"></div><p align="center"><em>AKPS女官员命案 丈夫被控谋杀</em></p>
 
@@ -272,7 +320,7 @@ SARA全民援助金是一项一次性100令吉援助，款项已存入所有符�
 
 人行天桥地板受损·屋顶漏水 安邦市会展开维修至月尾完工
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/03/bf015fd6e7408fd5423b4f4f3a2e1716.webp?w=800&ssl=1&quality=75" alt="人行天桥地板受损·屋顶漏水 安邦市会展开维修至月尾完工"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F03%2Fbf015fd6e7408fd5423b4f4f3a2e1716.webp&q=75" alt="人行天桥地板受损·屋顶漏水 安邦市会展开维修至月尾完工"></div>
 
 班登英达斥930万提升道路 冀舒缓居民塞车梦魇
 
@@ -404,9 +452,9 @@ NSRC成立于2022年10月，负责对网络金融诈骗协调迅速行动，包�
 
 卡立诺丁否认首艘LCS不具作战能力，称仍配备多种武器系统，阿特马卡反舰导弹整合成本与时间表尚未敲定。
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/5b4fb97dc631e9a8ca63fc1856cdcde4.jpg?w=800&ssl=1&quality=75" alt="卡立诺丁否认艘LCS不具作战能力 称配备多种武器系统"></div><p align="center"><em>卡立诺丁否认艘LCS不具作战能力 称配备多种武器系统</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2F5b4fb97dc631e9a8ca63fc1856cdcde4.jpg&q=75" alt="卡立诺丁否认艘LCS不具作战能力 称配备多种武器系统"></div><p align="center"><em>卡立诺丁否认艘LCS不具作战能力 称配备多种武器系统</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2022/10/9f661f899651047c248996ed2edc5335.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2022%2F10%2F9f661f899651047c248996ed2edc5335.jpg&q=75"></div>
 
 （吉隆坡16日讯）国防部长拿督斯里卡立诺丁否认，预定于明年交付的首艘滨海战斗舰（LCS）将不具备作战能力。
 
@@ -620,7 +668,7 @@ NSRC成立于2022年10月，负责对网络金融诈骗协调迅速行动，包�
 
 7岁女童本月11日在峇六拜酒店泳池溺水，抢救4天后于昨日不治，警方援引儿童法令调查。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2F924dd65f9376e09ac65a64869d724225.webp&q=75" alt="7岁女童酒店泳池溺水 抢救4天后不治"></div><p align="center"><em>7岁女童酒店泳池溺水 抢救4天后不治</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/06/924dd65f9376e09ac65a64869d724225.webp?w=800&ssl=1&quality=75" alt="7岁女童酒店泳池溺水 抢救4天后不治"></div><p align="center"><em>7岁女童酒店泳池溺水 抢救4天后不治</em></p>
 
 （乔治市16日讯）一名7岁女童于本月11日在峇六拜一家酒店的游泳池溺水，随即被送往槟城中央医院接受抢救，惟经过4天与死神搏斗后，最终仍于昨日（15日）不幸身亡。
 
@@ -688,7 +736,7 @@ NSRC成立于2022年10月，负责对网络金融诈骗协调迅速行动，包�
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/d25229bbff4e8ce2281a317725a38ae4.jpg?w=800&ssl=1&quality=75" alt="截至今午1时 梳邦水灾接91宗报案"></div><p align="center"><em>截至今午1时 梳邦水灾接91宗报案</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fa5088190b8aff2e9d272a16f38ad1d00.jpg&q=75" alt="雪州借鉴荷兰“还地于河”概念 降低低洼区水灾风险"></div><p align="center"><em>雪州借鉴荷兰“还地于河”概念 降低低洼区水灾风险</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/a5088190b8aff2e9d272a16f38ad1d00.jpg?w=800&ssl=1&quality=75" alt="雪州借鉴荷兰“还地于河”概念 降低低洼区水灾风险"></div><p align="center"><em>雪州借鉴荷兰“还地于河”概念 降低低洼区水灾风险</em></p>
 
 標籤：梳邦马来甘榜、水灾、依兹汉、微型隧道
 
@@ -698,7 +746,7 @@ NSRC成立于2022年10月，负责对网络金融诈骗协调迅速行动，包�
 
 *2026-12-16 02:43｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/8554de01ca4b5b36708a1b0377c884a5.webp?w=800&ssl=1&quality=75" alt="公路鲁莽驾驶霸凌女司机 警方追查涉案男子下落"></div><p align="center"><em>公路鲁莽驾驶霸凌女司机 警方追查涉案男子下落</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F8554de01ca4b5b36708a1b0377c884a5.webp&q=75" alt="公路鲁莽驾驶霸凌女司机 警方追查涉案男子下落"></div><p align="center"><em>公路鲁莽驾驶霸凌女司机 警方追查涉案男子下落</em></p>
 
 （莎阿南16日讯）一名男子涉嫌前日（14日）在加影2区附近的加影外环大道（SILK），公路霸凌一名女司机，导致后者驾车多处受损，目前警方正积极追查涉案者的下落。
 
@@ -716,7 +764,7 @@ NSRC成立于2022年10月，负责对网络金融诈骗协调迅速行动，包�
 
 民众也可拨打011-26370845，联系加影警区总部交通调查及执法组（BSPT）助理查案官莫哈末法立，以提供相关情报。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2F50257d9416435fa15b784166b8a09507.png&q=75" alt="玻总警长明年亲访校园 加强防范霸凌性骚扰"></div><p align="center"><em>玻总警长明年亲访校园 加强防范霸凌性骚扰</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/50257d9416435fa15b784166b8a09507.png?w=800&ssl=1&quality=75" alt="玻总警长明年亲访校园 加强防范霸凌性骚扰"></div><p align="center"><em>玻总警长明年亲访校园 加强防范霸凌性骚扰</em></p>
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/10d25e516860d9ef1cdd0929e4778f72.webp?w=800&ssl=1&quality=75" alt="涉嫌在电箱上喷宗教字眼 女子被扣查"></div><p align="center"><em>涉嫌在电箱上喷宗教字眼 女子被扣查</em></p>
 
@@ -756,7 +804,7 @@ NSRC成立于2022年10月，负责对网络金融诈骗协调迅速行动，包�
 
 “接下来的挑战是，他们如何实现产品大规模生产，以及获得生产、营销和产品拓展所需的融资。”
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/4f4c07dfba74d15a6421dd9d47bfb919.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F4f4c07dfba74d15a6421dd9d47bfb919.jpg&q=75"></div>
 
 他补充，这项奖项将成为年度活动，以便进一步推动雪州清真产业生态系统的发展。
 
@@ -825,54 +873,6 @@ NSRC成立于2022年10月，负责对网络金融诈骗协调迅速行动，包�
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/0c724364a8fe9c040d751c054f985e8d.jpg?w=800&ssl=1&quality=75" alt="不只收垃圾发执照 巴生皇城市厅让学生提早认识PBT"></div><p align="center"><em>不只收垃圾发执照 巴生皇城市厅让学生提早认识PBT</em></p>
 
 標籤：巴生柏兰镇、巴生皇城市政厅、住宅项目
-
-
----
-### 雪州探讨海绵城市概念 拟强制新发展区采石场设蓄水池
-
-*2026-12-16 02:10｜Nadhirah Fattah*
-
-雪州研究强制新发展项目及采石场设蓄水池，借鉴中国“海绵城市”概念从源头管理雨水，降低闪电水灾风险。
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/819b9318deedc1c8737c4acbee17db75.png?w=800&ssl=1&quality=75" alt="雪州探讨海绵城市概念 拟强制新发展区采石场设蓄水池"></div><p align="center"><em>雪州探讨海绵城市概念 拟强制新发展区采石场设蓄水池</em></p>
-
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/wp-content/uploads/2014/06/kuari1.jpg?w=800&quality=75"></div>
-
-（莎阿南16日讯）雪兰莪州政府正研究一项建议，即强制新发展项目及采石场设置蓄水池，致力降低雪州发生闪电水灾的风险。
-
-雪州基础设施及农业行政议员拿督 依兹汉 指出，这项措施是透过从源头管理雨水，将雨水汇入排水系统的额外方案之一。
-
-他解释，有关措施借鉴中国推行的“海绵城市”（Sponge City）概念，以控制雨水径流。
-
-“第三项措施是‘从源头管理水源’（tackling water at source），如中国采用的海绵城市概念。我们希望从源头管理雨水。”
-
-“例如，住家可落实雨水收集系统，或在住宅区设置蓄水池，避免雨水同时排出。”
-
-“我们将在特别工作坊上讨论有关事项，并提呈作为雪州政策。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F4f305074e2e3fd4edee694f6e34bf0fa.jpg&q=75"></div>
-
-他昨日在雪州政府大厦出席防洪措施进展监督会议后，向媒体如上表示。
-
-他说，上述措施旨在确保雨水能被暂时储存，避免大量雨水同时排出而加重排水系统的储水负担。
-
-“这也是雪州政府计划于下月举行的特别工作坊上，将进一步研究和完善的额外防洪措施之一。”
-
-依兹汉表示，除了海绵城市概念外，州政府也正研究强制新发展项目设置蓄水池的必要性，皆因现有规定仅要求设置泥沙截流设施（silt trap）。
-
-此外，州政府也建议强制采石场设置蓄水设施，因为该场所也是造成水灾问题的因素之一。
-
-他说，雪州政府向来积极寻求可落实的新方案，以协助解决与尽量减轻水灾问题，尤其是闪电水灾。
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/b30bb19747a291fe6c7dbad049430c1e.jpg?w=800&ssl=1&quality=75" alt="雪州拨1300万提升莎阿南两蓄水池 依兹汉：降低武吉拉惹水灾风险"></div><p align="center"><em>雪州拨1300万提升莎阿南两蓄水池 依兹汉：降低武吉拉惹水灾风险</em></p>
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/172e0cf42ea9c742ce7aebab8a242478.jpg?w=800&ssl=1&quality=35" alt="休闲湖变蓄洪池 莎阿南第7区率先落实"></div><p align="center"><em>休闲湖变蓄洪池 莎阿南第7区率先落实</em></p>
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/e218c137e55ad1e6e6dfd34883d40d44.png?w=800&ssl=1&quality=75" alt="雪州政府新规定 任何发展项目须先建蓄水池"></div><p align="center"><em>雪州政府新规定 任何发展项目须先建蓄水池</em></p>
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/06/924dd65f9376e09ac65a64869d724225.webp?w=800&ssl=1&quality=75" alt="疑从船上滑落蓄水池 10岁哥哥施救不果5岁男童溺毙"></div><p align="center"><em>疑从船上滑落蓄水池 10岁哥哥施救不果5岁男童溺毙</em></p>
-
-標籤：蓄水池、闪电水灾、采石场、依兹汉、海绵城市
 
 
 ---
@@ -1056,7 +1056,7 @@ KTMB自2022年推出特别列车及包车服务以来，已通过340趟服务载
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/05/9453b7df5fd3b708734ec55386c155cf.webp?w=800&ssl=1&quality=75" alt="槟州警方与教育局加强合作 共同打击校园霸凌"></div><p align="center"><em>槟州警方与教育局加强合作 共同打击校园霸凌</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/2cb75eefb65cdaa8fd36169ee3ea01e1.webp?w=800&ssl=1&quality=75" alt="涉性骚扰男学生被捕 警延扣男教师助查"></div><p align="center"><em>涉性骚扰男学生被捕 警延扣男教师助查</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F2cb75eefb65cdaa8fd36169ee3ea01e1.webp&q=75" alt="涉性骚扰男学生被捕 警延扣男教师助查"></div><p align="center"><em>涉性骚扰男学生被捕 警延扣男教师助查</em></p>
 
 標籤：槟城、行政议员、辞职
 
@@ -1100,7 +1100,7 @@ KTMB自2022年推出特别列车及包车服务以来，已通过340趟服务载
 
 *2026-12-15 08:23｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F02%2Fb32a7b107748f7437b5fc3f545934867.webp&q=75" alt="雷雨持续 雪隆与多州续有雨至7pm"></div><p align="center"><em>雷雨持续 雪隆与多州续有雨至7pm</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/02/b32a7b107748f7437b5fc3f545934867.webp?w=800&ssl=1&quality=75" alt="雷雨持续 雪隆与多州续有雨至7pm"></div><p align="center"><em>雷雨持续 雪隆与多州续有雨至7pm</em></p>
 
 （莎阿南15日讯）马来西亚气象局预测，我国多个州属包括雪兰莪、吉隆坡和布城，皆预计将持续迎来雷雨天气，直至晚上7时。
 
@@ -1116,11 +1116,11 @@ KTMB自2022年推出特别列车及包车服务以来，已通过340趟服务载
 
 雷雨持续至深夜！ 雪州与多州续有雨至10pm
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F04%2Ff8591c8524946708169c80662411bc96.webp&q=75" alt="雷雨持续至深夜！ 雪州与多州续有雨至10pm"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/04/f8591c8524946708169c80662411bc96.webp?w=800&ssl=1&quality=75" alt="雷雨持续至深夜！ 雪州与多州续有雨至10pm"></div>
 
 雷暴·豪雨持续至入夜 雪2区与多州有雨至9pm
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2Fd5a8bc8cd33a8a3fea09e7efcbf454c3.jpg&q=75" alt="雪州2区与6州属 料迎雷暴大雨至6pm"></div><p align="center"><em>雪州2区与6州属 料迎雷暴大雨至6pm</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/d5a8bc8cd33a8a3fea09e7efcbf454c3.jpg?w=800&ssl=1&quality=75" alt="雪州2区与6州属 料迎雷暴大雨至6pm"></div><p align="center"><em>雪州2区与6州属 料迎雷暴大雨至6pm</em></p>
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/9ce14779c0e1a36a8eefc170e79bae27.png?w=800&ssl=1&quality=75" alt="柔彭登料续迎雷雨至本周五"></div><p align="center"><em>柔彭登料续迎雷雨至本周五</em></p>
 
@@ -1166,47 +1166,51 @@ KTMB自2022年推出特别列车及包车服务以来，已通过340趟服务载
 
 
 ---
-### 政府放眼2027年次季国会前 完成4项治理改革议程
+### 雪州探讨海绵城市概念 拟强制新发展区采石场设蓄水池
 
-*2026-12-15 07:55｜马新社*
+*2026-12-16 02:10｜Nadhirah Fattah*
 
-政府放眼2027年次季国会前完成4项治理改革，包括首相任期限制10年。
+雪州研究强制新发展项目及采石场设蓄水池，借鉴中国“海绵城市”概念从源头管理雨水，降低闪电水灾风险。
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/05/0bd2f13e6db08a5bf9e5221b6e5698f6.png?w=800&ssl=1&quality=75" alt="政府放眼2027年次季国会前 完成4项治理改革议程"></div><p align="center"><em>政府放眼2027年次季国会前 完成4项治理改革议程</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/819b9318deedc1c8737c4acbee17db75.png?w=800&ssl=1&quality=75" alt="雪州探讨海绵城市概念 拟强制新发展区采石场设蓄水池"></div><p align="center"><em>雪州探讨海绵城市概念 拟强制新发展区采石场设蓄水池</em></p>
 
-（布城15日讯）政府放眼最迟在2027年第2次国会会议前，完成4项治理改革议程，包括将首相任期限制在10年，以及律政司与检控官职能分离。
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/wp-content/uploads/2014/06/kuari1.jpg?w=800&quality=75"></div>
 
-首相署（法律及体制改革）部长拿督斯里阿莎丽娜指出，另外两项议程是制定资讯自由法案（FOI），以及成立马来西亚监察专员署。
+（莎阿南16日讯）雪兰莪州政府正研究一项建议，即强制新发展项目及采石场设置蓄水池，致力降低雪州发生闪电水灾的风险。
 
-她说，为确保改革议程能按照优先次序落实，政府将成立法律与体制改革落实特工队，并由她担任主席。
+雪州基础设施及农业行政议员拿督 依兹汉 指出，这项措施是透过从源头管理雨水，将雨水汇入排水系统的额外方案之一。
 
-“在成立特工队方面，发现的不足之处不仅涉及政策层面，以及与公民社会组织（CSO）和非政府组织（NGO）的交流，也包括关注落实改革所需的时间。”
+他解释，有关措施借鉴中国推行的“海绵城市”（Sponge City）概念，以控制雨水径流。
 
-“至于煽动法令修正案，内阁已指示我领导修订工作，并与数个相关机构展开协作，此事被列为优先事项。”
+“第三项措施是‘从源头管理水源’（tackling water at source），如中国采用的海绵城市概念。我们希望从源头管理雨水。”
 
-她今日出席法律援助与公共辩护法令生效暨2023至2026年国家法律与体制改革议程推介礼后，在记者会上这么表示。
+“例如，住家可落实雨水收集系统，或在住宅区设置蓄水池，避免雨水同时排出。”
 
-阿莎丽娜解释，成立特别工作队旨在加快法律改革进程，避免耗时过长，同时确保各项改革按照优先次序落实。
+“我们将在特别工作坊上讨论有关事项，并提呈作为雪州政策。”
 
-“我们的重点是检视各项倡议、监督及汇报。我们发现，有时法律部门要推行新的措施，都需要先举行交流会。”
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/4f305074e2e3fd4edee694f6e34bf0fa.jpg?w=800&ssl=1&quality=75"></div>
 
-她说，特工队也将鉴定一些可立即落实的倡议，确保人民无需等待整个立法程序完成，就能感受到改革带来的益处。
+他昨日在雪州政府大厦出席防洪措施进展监督会议后，向媒体如上表示。
 
-“人民通常希望我们宣布后，措施就能立即实施。他们常以为隔天就能到位，却没意识到有时需要很长的时间。因此我们要重点关注那些可较快取得成果的事项，以及能够通过较深入的程序立即落实的措施。”
+他说，上述措施旨在确保雨水能被暂时储存，避免大量雨水同时排出而加重排水系统的储水负担。
 
-阿莎丽娜指出，展望明年，政府已为国会会议制定7项优先事项，包括修订1950年合约法令、提呈2027年第三方合约法案，以及修订马来西亚人权委员会法令，以加强儿童事务专员办公室的职能。
+“这也是雪州政府计划于下月举行的特别工作坊上，将进一步研究和完善的额外防洪措施之一。”
 
-其他优先事项包括涉及高教机构的第二阶段反霸凌法令修正案、2027年验尸官法案、煽动法令相关的法律倡议，以及2027年法律改革委员会法案。
+依兹汉表示，除了海绵城市概念外，州政府也正研究强制新发展项目设置蓄水池的必要性，皆因现有规定仅要求设置泥沙截流设施（silt trap）。
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/07/d5fe5114181040e6d77f2d3c5bd18655.webp?w=800&ssl=1&quality=75" alt="阿莎丽娜：限首相任期法案备妥 安华决定是否即临国会提呈二读"></div><p align="center"><em>阿莎丽娜：限首相任期法案备妥 安华决定是否即临国会提呈二读</em></p>
+此外，州政府也建议强制采石场设置蓄水设施，因为该场所也是造成水灾问题的因素之一。
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/05/dcb328e6affe43331a911876fa5b7e31.jpg?w=800&ssl=1&quality=75" alt="民调88.4%支持立政治献金法 首相署征询朝野立场后呈内阁"></div><p align="center"><em>民调88.4%支持立政治献金法 首相署征询朝野立场后呈内阁</em></p>
+他说，雪州政府向来积极寻求可落实的新方案，以协助解决与尽量减轻水灾问题，尤其是闪电水灾。
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/feb5443f5594ddc1fe0b091c7a1facb3.png?w=800&ssl=1&quality=75" alt="刑事法典等列入改革议程 政府按优先次序推进修法"></div><p align="center"><em>刑事法典等列入改革议程 政府按优先次序推进修法</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/b30bb19747a291fe6c7dbad049430c1e.jpg?w=800&ssl=1&quality=75" alt="雪州拨1300万提升莎阿南两蓄水池 依兹汉：降低武吉拉惹水灾风险"></div><p align="center"><em>雪州拨1300万提升莎阿南两蓄水池 依兹汉：降低武吉拉惹水灾风险</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/08/45495bad66187b780b6d21b0113e2a6d.jpg?w=800&ssl=1&quality=75" alt="阿莎丽娜：律检分权修宪建议 已呈马来统治者理事会"></div><p align="center"><em>阿莎丽娜：律检分权修宪建议 已呈马来统治者理事会</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/172e0cf42ea9c742ce7aebab8a242478.jpg?w=800&ssl=1&quality=35" alt="休闲湖变蓄洪池 莎阿南第7区率先落实"></div><p align="center"><em>休闲湖变蓄洪池 莎阿南第7区率先落实</em></p>
 
-標籤：阿莎丽娜、治理改革、首相任期
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/e218c137e55ad1e6e6dfd34883d40d44.png?w=800&ssl=1&quality=75" alt="雪州政府新规定 任何发展项目须先建蓄水池"></div><p align="center"><em>雪州政府新规定 任何发展项目须先建蓄水池</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/06/924dd65f9376e09ac65a64869d724225.webp?w=800&ssl=1&quality=75" alt="疑从船上滑落蓄水池 10岁哥哥施救不果5岁男童溺毙"></div><p align="center"><em>疑从船上滑落蓄水池 10岁哥哥施救不果5岁男童溺毙</em></p>
+
+標籤：蓄水池、闪电水灾、采石场、依兹汉、海绵城市
 
 
 ---
@@ -1214,7 +1218,7 @@ KTMB自2022年推出特别列车及包车服务以来，已通过340趟服务载
 
 *2026-12-16 01:50｜Nadhirah Fattah*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fa5088190b8aff2e9d272a16f38ad1d00.jpg&q=75" alt="雪州借鉴荷兰“还地于河”概念 降低低洼区水灾风险"></div><p align="center"><em>雪州借鉴荷兰“还地于河”概念 降低低洼区水灾风险</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/a5088190b8aff2e9d272a16f38ad1d00.jpg?w=800&ssl=1&quality=75" alt="雪州借鉴荷兰“还地于河”概念 降低低洼区水灾风险"></div><p align="center"><em>雪州借鉴荷兰“还地于河”概念 降低低洼区水灾风险</em></p>
 
 （莎阿南16日讯）雪兰莪州政府将引进源自荷兰的“还地于河”（Room for Rivers，也可称河流空间）治水概念，以降低水灾，尤其是低洼地区的水灾发生风险。
 
@@ -1246,7 +1250,7 @@ KTMB自2022年推出特别列车及包车服务以来，已通过340趟服务载
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/e5ea1ded254c743258a848058d9b4147.jpg?w=800&ssl=1&quality=75" alt="梳邦马来甘榜水灾频传 雪州拟建微型隧道防河水倒灌"></div><p align="center"><em>梳邦马来甘榜水灾频传 雪州拟建微型隧道防河水倒灌</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F4f305074e2e3fd4edee694f6e34bf0fa.jpg&q=75" alt="雪州明年1月办跨部门工作坊 探讨源头防洪新措施"></div><p align="center"><em>雪州明年1月办跨部门工作坊 探讨源头防洪新措施</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/4f305074e2e3fd4edee694f6e34bf0fa.jpg?w=800&ssl=1&quality=75" alt="雪州明年1月办跨部门工作坊 探讨源头防洪新措施"></div><p align="center"><em>雪州明年1月办跨部门工作坊 探讨源头防洪新措施</em></p>
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/09/a4527f3b4a1ece34f673a7db183c1937.jpg?w=800&ssl=1&quality=75" alt="黄思汉率团访荷兰 探讨半导体及AI合作"></div><p align="center"><em>黄思汉率团访荷兰 探讨半导体及AI合作</em></p>
 
@@ -1354,7 +1358,7 @@ KTMB自2022年推出特别列车及包车服务以来，已通过340趟服务载
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2021/05/692babeb54eb8584dd216886b8fc8ff1.jpg?w=800&ssl=1&quality=75" alt="梳邦机场噪音扰民20年 法米亚建议装声学传感器加强管制"></div><p align="center"><em>梳邦机场噪音扰民20年 法米亚建议装声学传感器加强管制</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/4f4c07dfba74d15a6421dd9d47bfb919.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F4f4c07dfba74d15a6421dd9d47bfb919.jpg&q=75"></div>
 
 （莎阿南16日讯）雪兰莪伊斯兰及创新行政议员法米亚指出，安装声学传感器，并对飞机引擎测试实施更严格的管制机制，是解决梳邦机场周边噪音污染问题的建议方案之一。
 
@@ -1394,9 +1398,9 @@ KTMB自2022年推出特别列车及包车服务以来，已通过340趟服务载
 
 雪州政府明年1月办工作坊，研究强制新发展区建蓄水池、采石场设蓄水设施及扩大河流空间概念等防洪方案。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F4f305074e2e3fd4edee694f6e34bf0fa.jpg&q=75" alt="雪州明年1月办跨部门工作坊 探讨源头防洪新措施"></div><p align="center"><em>雪州明年1月办跨部门工作坊 探讨源头防洪新措施</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/4f305074e2e3fd4edee694f6e34bf0fa.jpg?w=800&ssl=1&quality=75" alt="雪州明年1月办跨部门工作坊 探讨源头防洪新措施"></div><p align="center"><em>雪州明年1月办跨部门工作坊 探讨源头防洪新措施</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fa5088190b8aff2e9d272a16f38ad1d00.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/a5088190b8aff2e9d272a16f38ad1d00.jpg?w=800&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/4cf349198c3aa50e5275e2d22a85a905.jpg?w=800&ssl=1&quality=75"></div>
 
@@ -1584,11 +1588,11 @@ PKPS总执行长获国际奖项提名 角逐香港LET全球领导力大奖
 
 加影警区主任拿督纳兹隆阿都尤索当时指出，警方起获多件相信与案件有关的物品，包括两辆摩托车、一辆日产Teana轿车、13条金黄色项链，以及典当收据和购车收据。
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/8554de01ca4b5b36708a1b0377c884a5.webp?w=800&ssl=1&quality=75" alt="持巴冷刀铁锤抢劫加影金店 警方追缉三匪下落"></div><p align="center"><em>持巴冷刀铁锤抢劫加影金店 警方追缉三匪下落</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F8554de01ca4b5b36708a1b0377c884a5.webp&q=75" alt="持巴冷刀铁锤抢劫加影金店 警方追缉三匪下落"></div><p align="center"><em>持巴冷刀铁锤抢劫加影金店 警方追缉三匪下落</em></p>
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/aa5c6e7e7bfc9f357dbab7bddb75f590.webp?w=800&ssl=1&quality=75" alt="金店劫案掠走28万财物 3嫌犯落网延扣5天"></div><p align="center"><em>金店劫案掠走28万财物 3嫌犯落网延扣5天</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/2cb75eefb65cdaa8fd36169ee3ea01e1.webp?w=800&ssl=1&quality=75" alt="芙蓉金店遭3蒙面匪持斧抢劫 匪徒两分钟内掠走珠宝"></div><p align="center"><em>芙蓉金店遭3蒙面匪持斧抢劫 匪徒两分钟内掠走珠宝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F2cb75eefb65cdaa8fd36169ee3ea01e1.webp&q=75" alt="芙蓉金店遭3蒙面匪持斧抢劫 匪徒两分钟内掠走珠宝"></div><p align="center"><em>芙蓉金店遭3蒙面匪持斧抢劫 匪徒两分钟内掠走珠宝</em></p>
 
 標籤：加影科技城、金店、持械抢劫
 
@@ -1638,7 +1642,7 @@ PKPS总执行长获国际奖项提名 角逐香港LET全球领导力大奖
 
 *2026-12-15 09:18｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/03/bf015fd6e7408fd5423b4f4f3a2e1716.webp?w=800&ssl=1&quality=75" alt="商铺失火波及毗邻民宅 MPAJ：若发现违例行为必对付"></div><p align="center"><em>商铺失火波及毗邻民宅 MPAJ：若发现违例行为必对付</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F03%2Fbf015fd6e7408fd5423b4f4f3a2e1716.webp&q=75" alt="商铺失火波及毗邻民宅 MPAJ：若发现违例行为必对付"></div><p align="center"><em>商铺失火波及毗邻民宅 MPAJ：若发现违例行为必对付</em></p>
 
 （吉隆坡15日讯）针对本月12日在甘榜班丹达南发生火灾，导致商铺和毗邻民宅受损的事故，安邦再也市议会（MPAJ）表示，若发现任何违反条例的行为，势必将采取适当的对付行动。
 

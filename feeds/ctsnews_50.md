@@ -1,3 +1,25 @@
+### 蔣萬安雙城論壇籲「減少機艦對峙」 　國台辦：對蔣先生的講話不做評論 - 政治
+
+*2026-12-16 14:21｜華視新聞網*
+
+蔣萬安雙城論壇籲「減少機艦對峙」 國台辦：對蔣先生的講話不做評論
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/41/ea/2c/46/41ea2c4696752c5571a2a1825cb42e88.webp" alt="圖/資料照"></div><p align="center"><em>圖/資料照</em></p>
+
+台北上海雙城論壇今（16）日正式登場，台北市長蔣萬安在開幕致詞時提到，對話才能促進共好、和平才能追求美好，更喊話兩岸飛機船艦的呼嘯與對峙越少，雙城和平對話的共好與美好就會越多。對此，中國國台辦則冷淡回應「對蔣先生的講話不做評論」，強調一貫支持兩岸城市在各領域交流合作。
+
+國台辦今舉辦例行記者會，被問及此事，發言人陳斌華回應稱不做評論，但強調要和平、發展、交流、合作是兩岸同胞的共同願望，也是台灣社會主流民意。雙城論壇是上海市與台北市之間重要的機制化交流平台，為促進兩岸交流合作，發揮積極作用。
+
+陳斌華強調，中國方面一貫支持兩岸城市在各領域交流合作，希望增進兩岸同胞利益福祉，促進兩岸同胞心靈契合，共同守護中華民族共同家園。
+
+媒體再追問，今年雙城論壇的籌辦過程波折重重，中國方面對台北市政府的籌備與接待有何評價？以及明年論壇回到上海舉辦，國台辦又有何期待？陳斌華表示，圍繞舉辦今年論壇，台北上海一直保持密切溝通，持續克服人為製造的困難和干擾，努力推進籌備工作，最終於今天舉辦。隨後更指出，刁難、阻撓論壇舉辦，違背島內（台灣）主流民意，不得人心、必將反對。
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/f9/c5/73/8e/f9c5738e41fec2e79c41336f6c7f7f68.webp"></div>
+
+標籤：台北、上海、國台辦、蔣萬安、雙城論壇
+
+
+---
 ### 海豹寶寶萌翻天！　德國節目直播海豹育兒實況 - 國際
 
 *2026-12-16 14:15｜華視新聞網*
@@ -260,7 +282,7 @@ CNN主播 Kaitlan Collins說：「因為這裡幾乎所有東西都印有川普�
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612163112456.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112302.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112302.jpg"></div>
 
 標籤：商品、雕像、LOGO、G20、川普
 
@@ -292,7 +314,7 @@ G20「川習4會登場」 川普稱與習近平談「AI護欄」
 
 而紐約時報昨(15)日又報導，稱黃仁勳在國會閉門聽證會，承認和更多外籍人士有染，包括至少一名在台灣的女性。G20峰會閉幕，輝達風波卻仍是未完待續。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112302.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112302.jpg"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112143.jpg"></div>
 
@@ -356,7 +378,7 @@ G20「川習4會登場」 川普稱與習近平談「AI護欄」
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/4a/70/d9/75/4a70d97561a700ed8105ce52e5128070.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112361.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112361.jpg"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612163112444.jpg"></div>
 
@@ -448,7 +470,7 @@ G20「川習4會登場」 川普稱與習近平談「AI護欄」
 
 展現滿滿服務熱忱，不論颳風下雨，都親自巡視鄰里間的狀況，連任成功不到2周就要就職新一屆里長，如今成為檢調偵辦對象，選民都還在等她給個交代。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612163112333.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112333.jpg&q=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202609/202609253083034.jpg"></div>
 
@@ -532,39 +554,39 @@ G20「川習4會登場」 川普稱與習近平談「AI護欄」
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112326.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112324.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112324.jpg"></div>
 
 標籤：台中、民進黨、盧秀燕、卸任
 
 
 ---
-### 再創傳奇！　Messi奪美足聯MVP　三連霸史上首見 - 運動
+### 2027台中最強跨年夜20組卡司嗨唱　1,888發馬卡龍煙火迎新年 - 生活
 
-*2026-12-16 13:45｜華視新聞網*
+*2026-12-16 14:45｜華視新聞網*
 
-再創傳奇！ Messi奪美足聯MVP 三連霸史上首見
+2027台中最強跨年夜20組卡司嗨唱 1,888發馬卡龍煙火迎新年
 
-39歲的足球巨星梅西(Lionel Messi)，生涯成就再添一筆！今(16)日美國職業足球大聯盟，公布年度最有價值球員，效力邁阿密國際的梅西，連續第3年得到肯定，成為聯盟歷史上，第一位MVP三連霸的球星。他說，雖然很可惜球隊沒能衛冕，但還是很感激能拿到這個獎。
+<div align="center"><img src="https://www.cts.com.tw/data/images/a1/97/10/49/a19710493dbfdaa45b0d5df703a54e0a.webp" alt="(圖/台中市政府 提供)"></div><p align="center"><em>(圖/台中市政府 提供)</em></p>
 
-拿著獎盃現身，充滿王者霸氣，阿根廷球王Lionel Messi，又創下另一項歷史首見紀錄。獎盃上刻的MLS，代表美國職業足球大聯盟。39歲的梅西，完成年度MVP三連霸，是史上第一人。
+台中市政府今(16)日舉辦「2027台中最強跨年夜」記者會，正式宣布跨年晚會將於12月31日在水湳中央公園盛大登場。今年跨年夜由全能潮流天王周湯豪領軍，集結20組重量級卡司輪番開唱。倒數時刻特別安排長達180秒、1,888發的「馬卡龍色調」璀璨煙火秀，陪伴全國民眾迎接2027年。
 
-邁阿密國際前鋒/MLS最有價值球員Lionel Messi說：「我希望能像去年一樣贏得MLS冠軍，我總是說團隊比個人獎項更重要，但我也不想錯過感謝每位投票給我，認為我該拿MVP的人。」
+新聞局長欒治誼表示，今年煙火特別以浪漫可愛的「馬卡龍色調」為主題，施放象徵「一路發發發」的1,888發煙火，是台中市長盧秀燕特別送給大家的禮物，祝大家2027年賺大錢，也誠摯邀請大家齊聚水湳中央公園，共度精彩難忘的跨年夜。
 
-賽事主播(2026.8.30)說：「又是一個機會， Messi，球進了，Lionel MessiI帽子戲法，為今晚寫下驚嘆號。」
+新聞局指出，今年台中跨年獨家邀請入圍金曲獎最佳男歌手與編曲人的「全能潮流天王」周湯豪擔任倒數前壓軸，以炸裂視聽舞台陪大家倒數；開場則由睽違7年重返台中跨年的超人氣療癒樂團「理想混蛋」以溫暖又熱血的歌聲揭開序幕；倒數後更由大勢樂團「美秀集團」將2027年第一唱留給台中，接力引爆全場搖滾能量。
 
-即便已經從國家隊退役，但梅西寶刀未老，本季在MLS例行賽31場，踢進26球，連兩年奪下金靴獎。另外還送出17次助攻，只可惜球隊在季後賽，第一輪止步，衛冕失敗。
+另外還有台語天后孫淑媚、金曲樂團TRASH、icyball冰球樂團、公館青少年等超人氣樂團，以及國際級人氣女團GENBLUE幻藍小熊、偶像男團ARKis等20組重量級卡司輪番開唱。主持人部分則由最熟悉的班底阿Ken、蔡尚樺再度擔綱，陪伴大家從晚間6時一路嗨到凌晨1時。
 
-邁阿密國際前鋒/MLS最有價值球員Lionel Messi說：「今年球隊表現起伏不定，希望明年能有更好表現，達成我們的目標。」
+交通局補充說明，水湳經貿園區周邊將於活動期間執行嚴格車輛管制，建議民眾採取「捷運＋步行」或「免費接駁專車」。搭乘捷運綠線者，可於「文心櫻花站」或「文華高中站」出站，順著甘肅路專屬行人徒步廊道即可直達會場。
 
-值得一提的是，梅西以將近8成的超高得票率，拿到這座MVP。但在美聯社，年度最佳男運動員的票選中，卻輸給了「紐約之王」。
+接駁車服務部分，市府除延續「市政府線」、「松竹線」串聯捷運與台鐵旅運系統外，因應水湳轉運中心開幕，特別加開「轉運中心線」共3條免費接駁路線，下午5時起採「坐滿即開」模式密集發車；晚間10時至翌日凌晨1時30分的散場尖峰時段，則維持10至15分鐘一班車的高頻率疏運，同時配合捷運綠線加密班距與延長收班時間，確保歌迷聽完壓軸演出也能安心返家。
 
-從萬人空巷的曼哈頓街道，就能看出Jalen Brunson，人氣有多高。他率領尼克隊，奪下1973年以來的首座冠軍，拿到18票、擠下9票的梅西，成為第6位拿到這個獎項的NBA球員。
+<div align="center"><img src="https://www.cts.com.tw/data/images/41/ea/2c/46/41ea2c4696752c5571a2a1825cb42e88.webp"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611293106555.jpg"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612163112506.jpg"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612163112481.jpg"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612163112482.jpg"></div>
 
-標籤：美國、職業、足球、大聯盟、梅西
+標籤：台中、煙火秀、跨年、水湳、周湯豪
 
 
 ---
@@ -604,23 +626,23 @@ G20「川習4會登場」 川普稱與習近平談「AI護欄」
 
 臺灣農產週12月11日登場 在美國加州推廣臺灣漁產
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/0e/aa/c7/5c/0eaac75c965437e6fe0b789bef0b959a.webp" alt="臺灣農產週透過門市展售在美國加州五店推廣臺灣漁產"></div><p align="center"><em>臺灣農產週透過門市展售在美國加州五店推廣臺灣漁產</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F0e%2Faa%2Fc7%2F5c%2F0eaac75c965437e6fe0b789bef0b959a.webp&q=75" alt="臺灣農產週透過門市展售在美國加州五店推廣臺灣漁產"></div><p align="center"><em>臺灣農產週透過門市展售在美國加州五店推廣臺灣漁產</em></p>
 
 【加州訊】在臺灣農業部補助下，財團法人台灣優良農產品發展協會攜手iTaiwan Foods，將於2026年12月11日至18日在美國加州五家門市舉辦「臺灣農產週」（Taste Taiwan: Farm Produce Week）。協會透過門市展售、中英文商品資訊及週末免費試吃，讓當地消費者認識來自臺灣的特色漁產，也能把喜歡的海味帶回家料理。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/40/5d/ed/1c/405ded1c8dbd173ba3e9ea7fcc20264c.webp" alt="本次活動主打虱目魚肚、金目鱸魚及小卷"></div><p align="center"><em>本次活動主打虱目魚肚、金目鱸魚及小卷</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F40%2F5d%2Fed%2F1c%2F405ded1c8dbd173ba3e9ea7fcc20264c.webp&q=65" alt="本次活動主打虱目魚肚、金目鱸魚及小卷"></div><p align="center"><em>本次活動主打虱目魚肚、金目鱸魚及小卷</em></p>
 
 本次活動主打虱目魚肚、金目鱸魚及小卷，活動期間指定海味商品享75折優惠。12月12日及13日週末，各門市將提供薑絲虱目魚肚湯、藥膳鱸魚湯及海味小卷米粉三道料理供民眾免費試吃。想在家做出同樣臺灣家鄉滋味的民眾，也可在門市索取料理卡。
 
 各門市將提供薑絲虱目魚肚湯、藥膳鱸魚湯及海味小卷米粉三道料理供民眾免費試吃
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/a5/b0/bb/97/a5b0bb9740288bfd3f5e21cd1184e670.webp" alt="各門市將提供薑絲虱目魚肚湯、藥膳鱸魚湯及海味小卷米粉三道料理供民眾免費試吃"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fa5%2Fb0%2Fbb%2F97%2Fa5b0bb9740288bfd3f5e21cd1184e670.webp&q=75" alt="各門市將提供薑絲虱目魚肚湯、藥膳鱸魚湯及海味小卷米粉三道料理供民眾免費試吃"></div>
 
 台灣優良農產品發展協會希望藉由與美國在地零售通路合作，讓臺灣漁產走進更多美國家庭。活動期間的銷售情形與試吃回饋，也將作為協會了解當地消費者偏好、規劃後續推廣品項及拓展通路合作的參考。
 
 台灣優良農產品發展協會希望藉由與美國在地零售通路合作，讓臺灣漁產走進更多美國家庭
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/32/17/e1/a2/3217e1a245f2c3f5501aa1b91d3cb007.webp" alt="台灣優良農產品發展協會希望藉由與美國在地零售通路合作，讓臺灣漁產走進更多美國家庭"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F32%2F17%2Fe1%2Fa2%2F3217e1a245f2c3f5501aa1b91d3cb007.webp&q=60" alt="台灣優良農產品發展協會希望藉由與美國在地零售通路合作，讓臺灣漁產走進更多美國家庭"></div>
 
 * 展售日期｜2026年12月11日（五）至12月18日（五）
 
@@ -630,11 +652,41 @@ G20「川習4會登場」 川普稱與習近平談「AI護欄」
 
 * 北加州門市｜San Jose、Cupertino
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202609/202609203081361.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202609%2F202609203081361.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/49/b6/ce/ca/49b6cecab6b413cec4537bd0b786d990.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F49%2Fb6%2Fce%2Fca%2F49b6cecab6b413cec4537bd0b786d990.webp&q=75"></div>
 
 標籤：農產
+
+
+---
+### 再創傳奇！　Messi奪美足聯MVP　三連霸史上首見 - 運動
+
+*2026-12-16 13:45｜華視新聞網*
+
+再創傳奇！ Messi奪美足聯MVP 三連霸史上首見
+
+39歲的足球巨星梅西(Lionel Messi)，生涯成就再添一筆！今(16)日美國職業足球大聯盟，公布年度最有價值球員，效力邁阿密國際的梅西，連續第3年得到肯定，成為聯盟歷史上，第一位MVP三連霸的球星。他說，雖然很可惜球隊沒能衛冕，但還是很感激能拿到這個獎。
+
+拿著獎盃現身，充滿王者霸氣，阿根廷球王Lionel Messi，又創下另一項歷史首見紀錄。獎盃上刻的MLS，代表美國職業足球大聯盟。39歲的梅西，完成年度MVP三連霸，是史上第一人。
+
+邁阿密國際前鋒/MLS最有價值球員Lionel Messi說：「我希望能像去年一樣贏得MLS冠軍，我總是說團隊比個人獎項更重要，但我也不想錯過感謝每位投票給我，認為我該拿MVP的人。」
+
+賽事主播(2026.8.30)說：「又是一個機會， Messi，球進了，Lionel MessiI帽子戲法，為今晚寫下驚嘆號。」
+
+即便已經從國家隊退役，但梅西寶刀未老，本季在MLS例行賽31場，踢進26球，連兩年奪下金靴獎。另外還送出17次助攻，只可惜球隊在季後賽，第一輪止步，衛冕失敗。
+
+邁阿密國際前鋒/MLS最有價值球員Lionel Messi說：「今年球隊表現起伏不定，希望明年能有更好表現，達成我們的目標。」
+
+值得一提的是，梅西以將近8成的超高得票率，拿到這座MVP。但在美聯社，年度最佳男運動員的票選中，卻輸給了「紐約之王」。
+
+從萬人空巷的曼哈頓街道，就能看出Jalen Brunson，人氣有多高。他率領尼克隊，奪下1973年以來的首座冠軍，拿到18票、擠下9票的梅西，成為第6位拿到這個獎項的NBA球員。
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611293106555.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612163112481.jpg"></div>
+
+標籤：美國、職業、足球、大聯盟、梅西
 
 
 ---
@@ -658,57 +710,13 @@ G20「川習4會登場」 川普稱與習近平談「AI護欄」
 
 學生說：「有些材料的話可以和家人一起學，比較傳統希望它能傳承下去。」憑著這股堅持與巧思，將傳統春仔花加入創新，更透過校園傳承，讓這門指尖上的老工藝，繼續綻放新生命。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112284.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112284.jpg&q=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112283.jpg"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612153112274.jpg"></div>
 
 標籤：彰化、傳承、手藝、傳統工藝、花
-
-
----
-### MLB封館後首次談判　「薪資上限」未達成共識 - 運動
-
-*2026-12-11 15:00｜華視新聞網*
-
-MLB封館後首次談判 「薪資上限」未達成共識
-
-持續更新，暫時封館的美國職棒大聯盟，勞資雙方的談判進度。今(11)日聯盟跟球員工會，首度在封館後進行談判，但針對薪資上限，仍然沒有進展。
-
-而球員工會，也拒絕了大聯盟先前提出，縮短例行賽、擴大季後賽規模的方案，整個會議不到一小時就結束。以結果來看，有部分細項獲得共識，但幾個比較重大的議題都還有待協商，目前雙方已經敲定，下週四再次進行談判。
-
-[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
-
-3屆救援王Clase涉打假球 4罪成立最重可判65年
-
-鈴木誠也披教士新戰袍 學長達比修有親眼見證
-
-昔學員今大聯盟球星！ 李灝宇化身青棒教練傳承
-
-封館風波蔓延 老大哥Scherzer嗆資方只想賺錢
-
-破冰會談！ MLB.球員工會封館後「首次談判」
-
-悍將證實曾峻岳加盟大都會 中職入札旅美第1人
-
-中職入札美職第一人！曾峻岳加盟大都會 富邦悍將祝福：早日登上大聯盟舞台
-
-新勞資協議談不攏 大聯盟宣布12/2下午正式封館
-
-陳柏毓花一個球季養好身體 繼續瞄準大聯盟
-
-一年內5度遭DFA 鄭宗哲談整年「跌谷底又爬上高峰」
-
-Skubal正式降臨紐約 霸氣喊話「在大都會退休」
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612093110004.jpg"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112302.jpg&q=75"></div>
-
-川普G20盛讚關稅成效 習近平當面反批保護主義
-
-標籤：薪資、談判、大聯盟、美國職棒、MLB
 
 
 ---
@@ -810,7 +818,7 @@ Skubal正式降臨紐約 霸氣喊話「在大都會退休」
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112326.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112325.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112325.jpg"></div>
 
 標籤：宜蘭、環境、博覽會、永續
 

@@ -1,3 +1,11 @@
+### https://www.facebook.com/share/v/1N7U728eXJ/
+
+*2026-12-16 06:19｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/v/1N7U728eXJ/
+
+
+---
 ### https://youtube.com/shorts/h6mnI_oZdbE?si=lhKMCf-yEqR4GwAH
 
 *2026-12-16 06:09｜Cofacts 真的假的（社群查核資料）*
@@ -1387,11 +1395,3 @@ https://www.threads.com/share/BAY-pZz7tn
 *2026-12-15 02:24｜Cofacts 真的假的（社群查核資料）*
 
 https://youtube.com/shorts/YTS8uLqShH8?si=m3uzVua5LMgpcq4O
-
-
----
-### https://www.threads.com/share/BAeSbetRiG
-
-*2026-12-15 02:20｜Cofacts 真的假的（社群查核資料）*
-
-https://www.threads.com/share/BAeSbetRiG

@@ -1,3 +1,107 @@
+### 防弹少年团粉丝村登场 从互动游戏到美食美妆体验
+
+*2026-12-16 13:07｜黄韵霓*
+
+摘要：韩国人气男团防弹少年团（BTS）的官方粉丝村今天（16日）在圣淘沙名胜世界会议中心登场，吸引本地和海外粉丝到场，活动将持续到22日。
+
+粉丝村设有游乐、美食和美妆三大主题区，包括旋转木马主题装置、拍照专区和官方周边商品快闪店。粉丝也可付费参与组队挑战，结识其他粉丝。
+
+有粉丝对现场体验表示满意，也有人认为额外付费项目太多。粉丝村普通入场费为10元，通过官网购票可获得10元消费券，组队互动游戏现场收费为每人35元。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+防弹少年团官方粉丝村。（图：吕思娴、黄韵霓）
+
+韩国人气男团防弹少年团（BTS）的官方粉丝村今天（16日）在圣淘沙名胜世界会议中心登场，吸引本地和海外粉丝到场。有粉丝对活动体验表示满意，也有人认为额外付费的项目太多。
+
+防弹少年团将在本月17日、19日、20日和22日，在我国国家体育场举行四场演唱会，门票已售罄。
+
+新加坡是防弹少年团主题活动BTS THE CITY ARIRANG在东南亚的首站，也是今年在东南亚的唯一一站。官方粉丝村是系列活动之一，将开放到下星期二（22日）。
+
+走进粉丝村，首先映入眼帘的是迎宾隧道。现场设有旋转木马主题装置和拍照专区，旋转木马也会在特定时段呈现灯光秀。
+
+粉丝可额外付费参与互动游戏，组队完成四项挑战，考验团队的默契和合作能力，并在过程中结识其他粉丝。
+
+圣淘沙名胜世界一站式活动商务拓展高级总监黄佳伟表示，粉丝村的设计理念是促进人与人之间的交流。
+
+他说，防弹少年团的粉丝遍布全球，主办方希望通过活动，让来自不同国家、使用不同语言的粉丝聚在一起交流，留下难忘回忆。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/whatsapp_image_2026-12-16_at_12.53.46_pm_8.jpeg?w=800&ssl=1&quality=75" alt="（图：黄韵霓）"></div><p align="center"><em>（图：黄韵霓）</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/whatsapp_image_2026-12-16_at_1.10.09_pm_0.jpeg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/whatsapp_image_2026-12-16_at_12.53.46_pm_10.jpeg?w=800&ssl=1&quality=75" alt="互动游戏环节。（图：黄韵霓）"></div><p align="center"><em>互动游戏环节。（图：黄韵霓）</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/hero_image_-_2026-12-16t130448.440.jpg?w=800&ssl=1&quality=75" alt="互动游戏环节。（图：吕思娴）"></div><p align="center"><em>互动游戏环节。（图：吕思娴）</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/whatsapp_image_2026-12-16_at_12.53.46_pm_11.jpeg?w=800&ssl=1&quality=75" alt="互动游戏环节之默契大考验。（图：黄韵霓）"></div><p align="center"><em>互动游戏环节之默契大考验。（图：黄韵霓）</em></p>
+
+粉丝村开放首日就吸引不少本地及海外粉丝到场。不少粉丝对整体体验表示满意，但也有人认为额外付费项目太多，花费不菲。 来自菲律宾的Jovelyn和母亲一同前来体验粉丝村。她表示，现场环境舒适，也方便粉丝集中选购官方周边商品。
+
+本地粉丝Alia则和朋友一起来到粉丝村。她认为，现场空间宽敞，相比她曾在国外到访的粉丝村，这里的整体氛围更好。
+
+不过，来自香港的粉丝杨舒婷指出，虽然已经支付入场费，但大部分体验项目仍须另外付费。她认为，如果收费能降低，整体体验会更好。
+
+粉丝村的普通入场费为10元，通过官网购票可获得10元消费券。组队互动游戏的现场收费为每人35元。
+
+標籤：BTS、防弹少年团、粉丝村、Fan village
+
+
+---
+### 曾兄弟旅游集团发生资料外泄事件 约8万名顾客受影响
+
+*2026-12-16 13:54｜8world*
+
+摘要：曾兄弟旅游集团发生网络安全事故，约8万名顾客个人资料遭窃取。
+
+可能外泄资料包括护照资料、电邮地址和联络号码，不涉及信用卡或银行户头资料。
+
+集团已通知受影响顾客并通报当局；个人数据保护委员会正在调查。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+曾兄弟旅游集团的第三方服务供应商发生网络安全事故，约8万名顾客的个人资料遭窃取，可能外泄的资料包括护照资料、电邮地址和联络号码。
+
+曾兄弟集团今天（16日）表示，集团在12月10日发现，支援旅游预订系统的一个服务器遭未经授权的访问，事故涉及一家第三方服务供应商。
+
+受影响的是曾兄弟旅行社（Chan Brothers Travel）和Chan’s World Holidays的顾客，其中约5%持有外国护照。
+
+每名顾客可能外泄的个人资料不尽相同，但不涉及信用卡或银行户头资料。
+
+集团已开始直接通知受影响的顾客，并向他们提供防范措施方面的建议。
+
+集团也呼吁顾客提高警惕，提防可疑电邮、短信或来电，尤其是声称来自这两家旅行社的通讯，并通过官方渠道核实真伪。
+
+集团已向有关当局通报这起事故，并聘请外部网络安全专家展开调查，评估资料外泄的范围。
+
+集团也就事件引起顾客担忧致歉，并表示旗下旅游服务不受影响。
+
+个人数据保护委员会答复《8视界新闻网》询问时表示，委员会已知晓这起网安事故，并且正在调查中。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fthumbnail.png%3Fitok%3DrOAwrZQw&q=75" alt="20261215 plane"></div><p align="center"><em>20261215 plane</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797336009-image.jpg%3Fitok%3DW_F7hc4j&q=75" alt="20261215_TR_Leadup_ThemeSong"></div><p align="center"><em>20261215_TR_Leadup_ThemeSong</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F36_yzh_effie_lo_thumbnail_short_2_with_title.jpg%3Fitok%3DSz8k5OKB&q=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Funtitled_design_1.jpg%3Fitok%3DEHGXJDYx&q=75" alt="地铁上大骂女生衣着不当 警方：63岁妇女涉扰乱公共秩序助查"></div><p align="center"><em>地铁上大骂女生衣着不当 警方：63岁妇女涉扰乱公共秩序助查</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fparking-sg-app.png%3Fitok%3DzoepH6Op&q=75" alt="Parking.sg网安事故 黑客尝试入侵多达254次"></div><p align="center"><em>Parking.sg网安事故 黑客尝试入侵多达254次</em></p>
+
+標籤：曾兄弟旅行社、Chan Brothers Travel、网安事件、资料外泄、data breach
+
+
+---
 ### 韩国首辆无人驾驶德士在首尔试行 计划2028年扩大服务
 
 *2026-12-16 13:53｜8world*
@@ -18,11 +122,11 @@
 
 这名司机坦言目前辛苦了一天，可能也赚不了多少钱，如今无人驾驶汽车开始试行，可能会进一步加重他们的经济负担。首尔市政府计划在明年第一季，将无人驾驶德士增加到三辆，并争取在2028年，将服务扩展到江南等主要地区，到时将撤走车内安全员，并开始向乘客收费。市政府的目标是到了2030年时，能透过这项试点计划，累计收集1亿公里的自动驾驶学习数据，以帮助韩国企业，缩小同美国和中国等竞争对手的差距。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fparking-sg-app.png%3Fitok%3DzoepH6Op&q=75" alt="Parking.sg网安事故 黑客尝试入侵多达254次"></div><p align="center"><em>Parking.sg网安事故 黑客尝试入侵多达254次</em></p>
 
 標籤：韩国、South Korea、无人驾驶、driverless car
 
@@ -50,11 +154,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fparking-sg-app.png%3Fitok%3DzoepH6Op&q=75" alt="Parking.sg网安事故 黑客尝试入侵多达254次"></div><p align="center"><em>Parking.sg网安事故 黑客尝试入侵多达254次</em></p>
 
 標籤：印度、India、煤矿场、爆炸、blast、coal mine
 
@@ -146,7 +246,9 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fparking-sg-app.png%3Fitok%3DzoepH6Op&q=75" alt="Parking.sg网安事故 黑客尝试入侵多达254次"></div><p align="center"><em>Parking.sg网安事故 黑客尝试入侵多达254次</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
 
 標籤：许晓沛、Iris Koh、Telegram、诽谤、defamation
 
@@ -192,11 +294,21 @@
 
 研究结果目前已发表在医学期刊《BMC Medicine》。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fthumbnail.png%3Fitok%3DrOAwrZQw&q=75" alt="20261215 plane"></div><p align="center"><em>20261215 plane</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797336009-image.jpg%3Fitok%3DW_F7hc4j&q=75" alt="20261215_TR_Leadup_ThemeSong"></div><p align="center"><em>20261215_TR_Leadup_ThemeSong</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F36_yzh_effie_lo_thumbnail_short_2_with_title.jpg%3Fitok%3DSz8k5OKB&q=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fparking-sg-app.png%3Fitok%3DzoepH6Op&q=75" alt="Parking.sg网安事故 黑客尝试入侵多达254次"></div><p align="center"><em>Parking.sg网安事故 黑客尝试入侵多达254次</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Funtitled_design_1.jpg%3Fitok%3DEHGXJDYx&q=75" alt="地铁上大骂女生衣着不当 警方：63岁妇女涉扰乱公共秩序助查"></div><p align="center"><em>地铁上大骂女生衣着不当 警方：63岁妇女涉扰乱公共秩序助查</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/parking-sg-app.png?w=800&ssl=1&quality=75" alt="Parking.sg网安事故 黑客尝试入侵多达254次"></div><p align="center"><em>Parking.sg网安事故 黑客尝试入侵多达254次</em></p>
 
 標籤：乳房X光检查、mammogram、乳癌、breast cancer、新加坡科技研究局、A*star
 
@@ -242,11 +354,15 @@ Swee Lee表示，公司已审查服务供应商提交的报告，并就事件通
 
 个人资料保护委员会在回应CNA询问时表示，已获悉这起事件，并正联系相关方面，以获取更多资料。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fthumbnail.png%3Fitok%3DrOAwrZQw&q=75" alt="20261215 plane"></div><p align="center"><em>20261215 plane</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797336009-image.jpg%3Fitok%3DW_F7hc4j&q=75" alt="20261215_TR_Leadup_ThemeSong"></div><p align="center"><em>20261215_TR_Leadup_ThemeSong</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F36_yzh_effie_lo_thumbnail_short_2_with_title.jpg%3Fitok%3DSz8k5OKB&q=75" alt="20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02"></div><p align="center"><em>20261214_news_看见主播_50+开启如歌岁月 作家罗伊菲的华丽转身vod_02</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Funtitled_design_1.jpg%3Fitok%3DEHGXJDYx&q=75" alt="地铁上大骂女生衣着不当 警方：63岁妇女涉扰乱公共秩序助查"></div><p align="center"><em>地铁上大骂女生衣着不当 警方：63岁妇女涉扰乱公共秩序助查</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fparking-sg-app.png%3Fitok%3DzoepH6Op&q=75" alt="Parking.sg网安事故 黑客尝试入侵多达254次"></div><p align="center"><em>Parking.sg网安事故 黑客尝试入侵多达254次</em></p>
 
@@ -282,13 +398,9 @@ Swee Lee表示，公司已审查服务供应商提交的报告，并就事件通
 
 特朗普则形容习近平是伟大的领导人，并表示，两人相互理解、相互尊重。他愿意同习近平保持密切交往，就美中关系重大问题坦诚深入沟通，促进两国战略稳定关系不断发展。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fparking-sg-app.png%3Fitok%3DzoepH6Op&q=75" alt="Parking.sg网安事故 黑客尝试入侵多达254次"></div><p align="center"><em>Parking.sg网安事故 黑客尝试入侵多达254次</em></p>
 
 標籤：特朗普、习近平、Donald Trump、xijinping、America、China
 
@@ -326,7 +438,9 @@ Swee Lee表示，公司已审查服务供应商提交的报告，并就事件通
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fparking-sg-app.png%3Fitok%3DzoepH6Op&q=75" alt="Parking.sg网安事故 黑客尝试入侵多达254次"></div><p align="center"><em>Parking.sg网安事故 黑客尝试入侵多达254次</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
 
 標籤：马来西亚、Malaysia、放弃国籍、新加坡、最多
 
@@ -366,11 +480,11 @@ Swee Lee表示，公司已审查服务供应商提交的报告，并就事件通
 
 她指出，系统性风险可能有限，但银行将面临融资交易减少及手续费收入下滑的冲击，而数据中心业务对业绩的巨大贡献，短期内恐怕难以完全由其他业务填补。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fparking-sg-app.png%3Fitok%3DzoepH6Op&q=75" alt="Parking.sg网安事故 黑客尝试入侵多达254次"></div><p align="center"><em>Parking.sg网安事故 黑客尝试入侵多达254次</em></p>
 
 標籤：华侨银行、星展银行、大华银行、晶片出口
 
@@ -408,11 +522,7 @@ Swee Lee表示，公司已审查服务供应商提交的报告，并就事件通
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fparking-sg-app.png%3Fitok%3DzoepH6Op&q=75" alt="Parking.sg网安事故 黑客尝试入侵多达254次"></div><p align="center"><em>Parking.sg网安事故 黑客尝试入侵多达254次</em></p>
 
 標籤：泰国、王太后诗丽吉、火化、国葬
 
@@ -444,53 +554,7 @@ Swee Lee表示，公司已审查服务供应商提交的报告，并就事件通
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fparking-sg-app.png%3Fitok%3DzoepH6Op&q=75" alt="Parking.sg网安事故 黑客尝试入侵多达254次"></div><p align="center"><em>Parking.sg网安事故 黑客尝试入侵多达254次</em></p>
-
 標籤：西海岸大路、夜间骑行活动、公路安全、脚踏车意外
-
-
----
-### 连续完成25个俯卧撑 英国98岁翁创吉尼斯世界纪录
-
-*2026-12-16 11:28｜8world*
-
-摘要：英国98岁退休工程师比尔·科伯连续完成25个俯卧撑，获吉尼斯认证为全球最年长纪录保持者。
-
-科伯每天早晚各做20个俯卧撑；6月健身视频在社媒走红后受邀挑战纪录。
-
-他仍活跃于木片镶嵌义工制作，并笑言想在99岁打破自己的纪录。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=800&ssl=1&quality=75" alt="98岁的科伯每天坚持做40个俯卧撑，成为全球连续完成25个俯卧撑的最年长者。（图：BBC）"></div>
-
-98岁的科伯每天坚持做40个俯卧撑，成为全球连续完成25个俯卧撑的最年长者。（图：BBC）
-
-英国一名98岁老翁，坚持每天做40个俯卧撑（press-ups），因健身视频在社交媒体上走红，如今更成为全球连续完成25个俯卧撑的最年长者，创下吉尼斯世界纪录。
-
-英国广播公司（BBC）报道，来自英国萨福克郡伍德布里奇（Woodbridge, Suffolk）的退休工程师比尔·科伯（Bill Kober），每天早晚他都会各做20个俯卧撑。
-
-今年6月，科伯邀请BBC到住家拍摄他日常锻炼的过程，相关视频随后在社交媒体上获得数百万次观看，也让他受邀挑战世界纪录。
-
-科伯上个月在马特勒舍姆休闲中心（Martlesham Leisure），在众人的加油打气声中，一口气完成25个俯卧撑，当时他已年届98岁又165天。
-
-除了热爱运动，科伯也钻研木片镶嵌工艺长达30年，至今仍为他担任义工的慈善机构制作木制国际象棋棋盘和书签。
-
-科伯坦言自己非常爱吃甜食，偶尔也会小酌一杯葡萄酒，并将自己的好体魄归功于良好的基因。
-
-尽管已获颁吉尼斯世界纪录证书，科伯仍有意挑战自我，甚至笑言要在99岁时打破自己创下的纪录。
-
-这名将在2028年6月迎来百岁生日的老翁，还有不少心愿有待实现。
-
-家人透露，他还想尝试在飞行中的飞机机翼上行走，以及挑战高空跳伞。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fparking-sg-app.png%3Fitok%3DzoepH6Op&q=75" alt="Parking.sg网安事故 黑客尝试入侵多达254次"></div><p align="center"><em>Parking.sg网安事故 黑客尝试入侵多达254次</em></p>
-
-標籤：英国、United Kingdom、老翁、俯卧撑、世界纪录
 
 
 ---
@@ -514,11 +578,11 @@ Swee Lee表示，公司已审查服务供应商提交的报告，并就事件通
 
 兀兰关卡今早出境交通拥堵，前往马来西亚新山的通关时间一度超过两个小时。移民与关卡局今早（16日）9点55分在Facebook发文说，由于马来西亚方面的车龙回堵，导致兀兰关卡出境交通繁忙，预计通关将出现延误。根据手机应用Checkpoint.sg，早上10点51分左右，通过兀兰关卡前往新山，通关时间约需85分钟到130分钟。若通过兀兰关卡从新山入境我国，也需55至80分钟。在大士关卡方面，出境预计需时50至75分钟，入境则需25至35分钟。移民与关卡局建议旅客在出发前先查看交通状况，并关注当局的Facebook专页，以获取最新消息。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fparking-sg-app.png%3Fitok%3DzoepH6Op&q=75" alt="Parking.sg网安事故 黑客尝试入侵多达254次"></div><p align="center"><em>Parking.sg网安事故 黑客尝试入侵多达254次</em></p>
 
 標籤：兀兰关卡、大士关卡、ica、移民与关卡局、陆交局
 
@@ -582,8 +646,6 @@ ActiveSG会员可使用积分全额支付健身房及游泳池通行证、体育
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fparking-sg-app.png%3Fitok%3DzoepH6Op&q=75" alt="Parking.sg网安事故 黑客尝试入侵多达254次"></div><p align="center"><em>Parking.sg网安事故 黑客尝试入侵多达254次</em></p>
-
 標籤：SG60 ActiveSG积分、ActiveSG、新加坡体育理事会、SportSG
 
 
@@ -602,7 +664,7 @@ ActiveSG会员可使用积分全额支付健身房及游泳池通行证、体育
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/screenshot_2026-12-16_100608.png?w=800&ssl=1&quality=75" alt="一名46岁男驾驶员被指于9月17日在兀兰路行驶时失控，车冲上路缘，撞上道路中央的护栏，导致九段护栏脱落。（图：新加坡警察部队）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fscreenshot_2026-12-16_100608.png%3Fitok%3DBZmfFwCT&q=75" alt="一名46岁男驾驶员被指于9月17日在兀兰路行驶时失控，车冲上路缘，撞上道路中央的护栏，导致九段护栏脱落。（图：新加坡警察部队）"></div>
 
 一名46岁男驾驶员被指于9月17日在兀兰路行驶时失控，车冲上路缘，撞上道路中央的护栏，导致九段护栏脱落。（图：新加坡警察部队）
 
@@ -636,11 +698,7 @@ ActiveSG会员可使用积分全额支付健身房及游泳池通行证、体育
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fparking-sg-app.png%3Fitok%3DzoepH6Op&q=75" alt="Parking.sg网安事故 黑客尝试入侵多达254次"></div><p align="center"><em>Parking.sg网安事故 黑客尝试入侵多达254次</em></p>
 
 標籤：酒后驾驶、drink driving、疏忽驾驶
 
@@ -683,10 +741,6 @@ ActiveSG会员可使用积分全额支付健身房及游泳池通行证、体育
 国家公园局执法与调查高级署长郭瑞菁答复《8视界新闻网》询问时也表示，当局已知悉这起事件，目前仍在调查事件。
 
 国家公园局提醒公众，切勿自行处理受伤的野生动物。如发现需要紧急救援的野生动物，可拨打国家公园局24小时动物应对中心热线1800-476-1600求助。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fparking-sg-app.png%3Fitok%3DzoepH6Op&q=75" alt="Parking.sg网安事故 黑客尝试入侵多达254次"></div><p align="center"><em>Parking.sg网安事故 黑客尝试入侵多达254次</em></p>
 
 標籤：新加坡、Singapore、乌鸦、国家公园局、市镇会、武吉巴督
 
@@ -731,100 +785,6 @@ ActiveSG会员可使用积分全额支付健身房及游泳池通行证、体育
 “我期待同伯纳姆首相携手合作，推动新英关系迈向新高峰，也希望不久后能迎接他到访新加坡！”
 
 標籤：黄循财、二十国集团峰会、G20、德国、默茨、英国、伯纳姆、双边关系
-
-
----
-### 黄循财总理二十国集团峰会发言 关注能否及时应用AI造福人民
-
-*2026-12-16 07:52｜洪宝玲*
-
-摘要：黄循财总理在二十国集团峰会上表示，各国除了关注人工智能失控的风险，也应及时把握发展机遇，善用人工智能推动经济增长、创造更高薪的工作岗位及提高人民生活水平。
-
-我国目前不到一半的企业采用人工智能，多数仍停留在较表层的应用。黄总理强调，企业应利用人工智能推动业务转型、开拓新业务和增加营收，而非仅削减成本和人力。
-
-能源方面，我国正认真研究发展核能的可能性，包括小型模块化核反应堆和核聚变技术，并欢迎美国、中国及其他二十国集团伙伴参与亚细安能源发展，推动区域电网建设。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i3.wp.com/www.omnycontent.com/d/clips/7740012e-e1bd-4f85-81c4-a7f50047134a/e8f12ed4-5e65-4c37-9e86-a8400057488f/532dd607-a9c8-4c72-bc32-b52200177bb6/image.jpg?w=800&ssl=1&quality=75"></div>
-
-出席二十国集团峰会的黄循财总理表示，各国除了关注人工智能失控的风险，也应该同样关注是否能及时把握人工智能带来的机遇，推动经济增长，改善人民生活。 他强调关键不只是研发最强大的人工智能系统和制定安全规范，而是如何善用人工智能技术让人民获益。
-
-出席二十国集团峰会的黄循财总理表示，各国除了关注人工智能失控的风险，也应该同样关注是否能及时把握人工智能带来的机遇，推动经济增长，改善人民生活。他强调关键不只是研发最强大的人工智能系统和制定安全规范，而是如何善用人工智能技术让人民获益。 黄总理当地时间星期二在主题为“能源充裕与创新”的会议上发表讲话时指出，目前我国不到一半的企业采用人工智能，当中大多数也只停留在聊天机器人等较表层的应用。 他认为，企业应该利用人工智能推动业务转型，不只是削减成本和人力，更要开拓新业务、增加营收。 总理指出，我国正按行业系统性地推动人工智能的应用，包括提高公共服务效率、加强网络安全，以及在金融领域更有效地侦测和防范诈骗。人工智能也能协助医疗领域提供更精准和个人化的治疗，提高机场和港口的运作效率，以及推动先进制造业采用机器人技术。 总理说，各国可通过二十国集团平台分享经验，包括如何应对人工智能对各行各业带来的冲击。 总理也表示：“ 在这个过程中，我相信我们难免会犯一些错误。有时最值得分享的不只是成功的经验，也包括我们从错误中汲取的教训。在这个过程中，我们也在学习如何应对各种担忧，包括不同工作岗位受到冲击、可能出现的新岗位，以及如何更好地为员工提供再培训，让他们掌握新技能，胜任新的工作岗位。” 总理强调，发展人工智能也是为了人民。 “最终我认为关键不只是研发最强大的人工智能系统，并为这些系统制定安全规范，也在于如何善用现有的人工智能技术，为人民创造薪酬更高的工作岗位，提高人民的生活水平。” 在能源方面，总理指出，我国正认真研究发展核能的可能性，包括小型模块化核反应堆，以及从长远探讨核聚变技术。 新加坡也欢迎美国、中国和其他二十国集团伙伴参与亚细安能源发展，推动区域电网建设。 二十国集团峰会是讨论如何加强经济领域合作的全球首要国际经济论坛。为期两天的二十国集团峰会今天结束。
-
-標籤：黄循财总理、二十国集团峰会
-
-
----
-### Parking.sg网安事故 黑客尝试入侵多达254次
-
-*2026-12-16 00:31｜8world*
-
-摘要：Parking.sg后台管理平台12日遭入侵，4万7820条停车记录外泄，涉及3万8679个车牌号码。
-
-外泄资料包括停车地点、时间和费用；姓名、联络资料、身份证资料、信用卡和付款凭证未受影响。
-
-政府开源科技部称事故源于三项错误假设，将改用政府身份认证系统，并以AI工具定期做渗透测试。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-Parking.sg应用程序。（图：通讯及新闻部）
-
-停车应用程序Parking.sg发生网络安全事故，导致与停车有关的资料外泄。政府科技局旗下开源科技部（Open Government Products）今天（15日）为事件致歉，并表示将吸取教训，进一步加强网络安全防护措施。
-
-新传媒亚洲新闻台CNA报道，黑客利用两个安全漏洞，在未经授权的情况下获取4万7820条停车记录，涉及3万8679个车牌号码。
-
-外泄的资料也包括车辆停放的地点、时间及停车费。
-
-不过，政府开源科技部强调，用户的姓名、电话号码、电邮地址、身份证号码及外国人身份证号码等其他个人资料均未外泄，信用卡资料及付款凭证也未受影响。
-
-政府开源科技部也指出，政府人员的账户并没有遭到未经授权访问，账户密码及登录会话等资料均未受到影响。
-
-遭入侵的是供政府机构人员使用的Parking.sg后台管理平台，与驾车人士使用的Parking.sg应用程序分开运作。
-
-使用这个后台管理平台的政府机构包括市区重建局、建屋发展局及裕廊集团（JTC Corporation）。
-
-政府开源科技部表示，团队上星期六（12日）中午12点41分发现，有人通过同一个互联网协议（IP）地址，向Parking.sg系统发出254次未经授权的请求。
-
-团队随后拦截有关请求，期间对方仅获取了公开资料。
-
-不过，黑客当天晚上7点47分成功入侵后台管理平台，获取4万7820条停车记录，涉及3万8679个车牌号码。
-
-黑客也获取了其中一辆车的完整停车历史记录。不过，团队认为，这似乎是探索性的行为，而不是针对特定车辆。这是因为有关车牌号码是被获取记录清单上的第一个号码。
-
-团队在晚上8点07分封锁黑客的IP地址，并在8点17分将事件列为最高级别的网络安全事故，调动更多工程师应对。不过，黑客的访问令牌仍然有效，随后又通过另外三个IP地址尝试入侵系统。
-
-团队最终在当天晚上8点53分通过紧急安全修复措施，成功控制事态。
-
-政府开源科技部在事发当天晚上也发布声明通报资料外泄事故，并通过应用程序通知用户是否受到影响。
-
-《8视界新闻网》早前 报道 ，受影响的用户打开应用程序时，会看到黄色横幅通知；不受影响的用户则会看到蓝色横幅通知。
-
-政府开源科技部星期二（15日）进一步解释，这起网络安全事故源于团队对Parking.sg后台管理平台的运作及使用方式作出的三项假设。这些假设当时看来合理，事后却证明有误。
-
-团队原以为平台上的所有账户均由内部团队创建，因此认为用户无须获得明确授权，也能查看部分资料。
-
-团队也以为，没有显示在登录页面上的登录方式无法使用。
-
-然而，一项未被使用的登录功能因设置不当，允许任何人注册账户，让黑客有机可乘。
-
-政府开源科技部表示，公开这些细节是为了提高透明度，让公众了解团队如何处理隐私及网络安全问题。
-
-政府开源科技部接下来计划改用政府身份认证系统，取代Parking.sg现有的第三方登录服务，确保只有经过身份验证的政府人员才能开设账户。
-
-团队也检查了政府开源科技部旗下所有其他产品，未发现遭同一名黑客入侵的迹象。
-
-为了加强网络安全，团队也将定期利用人工智能工具对旗下产品进行渗透测试。
-
-“我们的目标是在漏洞出现后的数小时内，而不是数天内完成修复，包括产品所使用的软件组件最新公布的安全漏洞。”
-
-“我们会将这次吸取的教训运用到所有由我们开发和营运的产品，而不仅仅是Parking.sg。”
-
-標籤：Parking.sg、停车、网络安全、data breach、车牌
 
 
 ---
@@ -890,7 +850,7 @@ Parking.sg应用程序。（图：通讯及新闻部）
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fjessica_lacini_eu_most_wanted_facebook.png%3Fitok%3D9sc5RXnl&q=75" alt="44岁的兰奇尼（Jessica Lancini）。（图：Facebook/EU Most Wanted）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/jessica_lacini_eu_most_wanted_facebook.png?w=800&ssl=1&quality=75" alt="44岁的兰奇尼（Jessica Lancini）。（图：Facebook/EU Most Wanted）"></div>
 
 44岁的兰奇尼（Jessica Lancini）。（图：Facebook/EU Most Wanted）
 
@@ -1190,6 +1150,44 @@ Parking.sg应用程序。（图：通讯及新闻部）
 
 
 ---
+### 连续完成25个俯卧撑 英国98岁翁创吉尼斯世界纪录
+
+*2026-12-16 11:28｜8world*
+
+摘要：英国98岁退休工程师比尔·科伯连续完成25个俯卧撑，获吉尼斯认证为全球最年长纪录保持者。
+
+科伯每天早晚各做20个俯卧撑；6月健身视频在社媒走红后受邀挑战纪录。
+
+他仍活跃于木片镶嵌义工制作，并笑言想在99岁打破自己的纪录。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+98岁的科伯每天坚持做40个俯卧撑，成为全球连续完成25个俯卧撑的最年长者。（图：BBC）
+
+英国一名98岁老翁，坚持每天做40个俯卧撑（press-ups），因健身视频在社交媒体上走红，如今更成为全球连续完成25个俯卧撑的最年长者，创下吉尼斯世界纪录。
+
+英国广播公司（BBC）报道，来自英国萨福克郡伍德布里奇（Woodbridge, Suffolk）的退休工程师比尔·科伯（Bill Kober），每天早晚他都会各做20个俯卧撑。
+
+今年6月，科伯邀请BBC到住家拍摄他日常锻炼的过程，相关视频随后在社交媒体上获得数百万次观看，也让他受邀挑战世界纪录。
+
+科伯上个月在马特勒舍姆休闲中心（Martlesham Leisure），在众人的加油打气声中，一口气完成25个俯卧撑，当时他已年届98岁又165天。
+
+除了热爱运动，科伯也钻研木片镶嵌工艺长达30年，至今仍为他担任义工的慈善机构制作木制国际象棋棋盘和书签。
+
+科伯坦言自己非常爱吃甜食，偶尔也会小酌一杯葡萄酒，并将自己的好体魄归功于良好的基因。
+
+尽管已获颁吉尼斯世界纪录证书，科伯仍有意挑战自我，甚至笑言要在99岁时打破自己创下的纪录。
+
+这名将在2028年6月迎来百岁生日的老翁，还有不少心愿有待实现。
+
+家人透露，他还想尝试在飞行中的飞机机翼上行走，以及挑战高空跳伞。
+
+標籤：英国、United Kingdom、老翁、俯卧撑、世界纪录
+
+
+---
 ### 特朗普同习近平共进晚宴约两个半小时 今年第四次会晤
 
 *2026-12-16 11:15｜8world*
@@ -1280,7 +1278,7 @@ Parking.sg应用程序。（图：通讯及新闻部）
 
 较早前，霍楚尔宣布，增派国民警卫队人员在地铁系统巡逻；纽约市警方则每天额外增派100名警员执勤。
 
-標籤：New York、纽约、subway、纽约地铁、New York subway
+標籤：New York、纽约、subway、纽约地铁、New York subway、华裔厨师遇袭
 
 
 ---
@@ -2410,10 +2408,6 @@ A组中国的陈雨菲也取得小组赛二连胜，她以21比9、21比19，轻
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_avengers-doomsday_16.jpg%3Fitok%3DVFyqXnhY&q=75" alt="“Avengers: Doomsday” 毁灭是为了新的开始"></div><p align="center"><em>“Avengers: Doomsday” 毁灭是为了新的开始</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_jsheon_01.jpg%3Fitok%3DTviTEyeY&q=75" alt="华艺节2027音乐阵容再升级，J.Sheon首办狮城大型个人专场"></div><p align="center"><em>华艺节2027音乐阵容再升级，J.Sheon首办狮城大型个人专场</em></p>
-
 （综合讯）中国女星赵露思昨天（15日）出席腾讯 aTALK 创作者演讲，首度公开谈及近一年因身体原因停工的低潮，讲到伤心处忍不住哽咽落泪。
 
 赵露思说，因为身体原因，她已经在家待了近10个月。那段时间“其他剧组陆续开拍，大家都在工作”，只有她像被按下暂停键，“一直在原地”，状态越陷越深。
@@ -2469,10 +2463,6 @@ A组中国的陈雨菲也取得小组赛二连胜，她以21比9、21比19，轻
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_avengers-doomsday_16.jpg%3Fitok%3DVFyqXnhY&q=75" alt="“Avengers: Doomsday” 毁灭是为了新的开始"></div><p align="center"><em>“Avengers: Doomsday” 毁灭是为了新的开始</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_jsheon_01.jpg%3Fitok%3DTviTEyeY&q=75" alt="华艺节2027音乐阵容再升级，J.Sheon首办狮城大型个人专场"></div><p align="center"><em>华艺节2027音乐阵容再升级，J.Sheon首办狮城大型个人专场</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_yj.jpg?w=800&ssl=1&quality=75"></div>
 
@@ -2744,10 +2734,6 @@ Shaw Theatres将于12月31日跨年夜，在Shaw Theatres Lido推出仅此一晚
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_avengers-doomsday_16.jpg%3Fitok%3DVFyqXnhY&q=75" alt="“Avengers: Doomsday” 毁灭是为了新的开始"></div><p align="center"><em>“Avengers: Doomsday” 毁灭是为了新的开始</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_jsheon_01.jpg%3Fitok%3DTviTEyeY&q=75" alt="华艺节2027音乐阵容再升级，J.Sheon首办狮城大型个人专场"></div><p align="center"><em>华艺节2027音乐阵容再升级，J.Sheon首办狮城大型个人专场</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jt.jpg%3Fitok%3Dl5UKt6rn&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ent_nick-teo-hong-ling_01.jpg%3Fitok%3DeEL2jtsB&q=75" alt="（图：张奕恺 IG）"></div><p align="center"><em>（图：张奕恺 IG）</em></p>
@@ -2783,6 +2769,78 @@ Shaw Theatres将于12月31日跨年夜，在Shaw Theatres Lido推出仅此一晚
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：张奕恺、洪凌、Nick Teo、Hong Ling
+
+
+---
+### Lisa家人遭人身攻击，公司强硬出手采取法律行动
+
+*2026-12-16 14:26｜vibes by 8world*
+
+摘要：BLACKPINK成员Lisa出道多年人气高，却频遭网络恶意攻击，连家人也受牵连；相关内容包括人身攻击、带有性羞辱意味的言论，以及不实消息散布。
+
+LLOUD于15日发声明表示，已委托法律代理人处理相关案件，并强调将持续在法律允许的最大范围内追究责任，要求相关人士立即停止侵权行为。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+泪诉10个月停工低潮，赵露思曾以为自己要被迫转行
+
+“Avengers: Doomsday” 毁灭是为了新的开始
+
+华艺节2027音乐阵容再升级，J.Sheon首办狮城大型个人专场
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_jsheon_01.jpg%3Fitok%3DTviTEyeY&q=75" alt="华艺节2027音乐阵容再升级，J.Sheon首办狮城大型个人专场"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ent_lisa.jpg?w=800&ssl=1&quality=75" alt="（图：Lisa IG）"></div><p align="center"><em>（图：Lisa IG）</em></p>
+
+（综合讯）韩国超人气女团BLACKPINK成员Lisa出道多年，拥有大批粉丝支持，却也屡屡成为网络恶意言论攻击的对象，甚至连家人都受到波及。
+
+对此，所属经纪公司LLOUD于昨天（15日）发布声明，指出近期持续出现针对Lisa及其家人的人身攻击、带有性羞辱意味的言论，以及散布不实消息等行为，目前已透过法律代理人采取相关措施，未来也将持续追究侵害权益者的法律责任。
+
+为了避免不实消息进一步扩散，LLOUD表示，不会针对目前正在处理的所有案件逐一公开说明，但已委托法律代理人采取行动，以保障Lisa的合法权益，未来也将持续针对侵害Lisa及其家人权益的人士，采取一切适当的法律措施。
+
+经纪公司更强硬表态：“本公司的立场非常明确，对于制作或散布针对Lisa及其家人之非法内容的人士，我们将在法律允许的最大范围内追究责任。”
+
+经纪公司同时要求相关人士立即停止上述行为，展现维护艺人及其家人权益的决心。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261226_ent_lisa_01.png?w=800&ssl=1&quality=75" alt="（图：LLOUD IG）"></div><p align="center"><em>（图：LLOUD IG）</em></p>
+
+Lisa惊喜现身BTS曼谷演唱会！台下害羞捂脸，后台惊喜同框J-Hope、柾国
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_lisa_j_hope_jungkok_01.jpg%3Fitok%3D9xN9e1yF&q=75" alt="Lisa惊喜现身BTS曼谷演唱会！台下害羞捂脸，后台惊喜同框J-Hope、柾国"></div>
+
+BLACKPINK Lisa新MV取景地！曼谷文青新地图，从艺术馆玩到创意园区
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/05/20261205_ls_bkk-main.jpg?w=800&ssl=1&quality=75" alt="BLACKPINK Lisa新MV取景地！曼谷文青新地图，从艺术馆玩到创意园区"></div>
+
+BLACKPINK Lisa赌城开唱疑遭男舞者“拍臀”！网友掀两极评价
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/01/20261201_ent_blackpink-lisa_01.jpg?w=800&ssl=1&quality=75" alt="BLACKPINK Lisa赌城开唱疑遭男舞者“拍臀”！网友掀两极评价"></div>
+
+“泰国车银优”Blue亲自澄清与BLACKPINK Lisa绯闻 认了只是“同圈好友”，强调目前单身
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/04/20261104_ent_blue-pongtiwat-tangwancharoen-blackpink-lisa-1.jpg?w=800&ssl=1&quality=75" alt="“泰国车银优”Blue亲自澄清与BLACKPINK Lisa绯闻 认了只是“同圈好友”，强调目前单身"></div>
+
+2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！
+
+Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神助攻！
+
+圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+標籤：Blackpink Lisa、Lisa
 
 
 ---
@@ -2849,6 +2907,10 @@ Russo兄弟透露，“Avengers: Doomsday”部分重要桥段已保密多年，
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_avengers-doomsday_16.jpg%3Fitok%3DVFyqXnhY&q=75" alt="“Avengers: Doomsday” 毁灭是为了新的开始"></div><p align="center"><em>“Avengers: Doomsday” 毁灭是为了新的开始</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_jsheon_01.jpg%3Fitok%3DTviTEyeY&q=75" alt="华艺节2027音乐阵容再升级，J.Sheon首办狮城大型个人专场"></div><p align="center"><em>华艺节2027音乐阵容再升级，J.Sheon首办狮城大型个人专场</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ent_therussobrothers.jpg?w=800&ssl=1&quality=75" alt="（图：The Russo Brothers IG）"></div>
 
@@ -2982,7 +3044,7 @@ Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神�
 
 华艺节2027音乐阵容再升级，J.Sheon首办狮城大型个人专场
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ent_nickywu.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_nickywu.jpg%3Fitok%3D23ATJYUj&q=75"></div>
 
 （综合讯）长年定居上海的吴奇隆，近日分享深夜煮泡面的“秘密橱柜”，一打开全都是台湾古早味泡面！
 
@@ -2996,19 +3058,19 @@ Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神�
 
 吴奇隆时隔33年香港献唱！梁咏琪秒变迷妹撒娇求抱抱，直呼美梦成真
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/30/20261130_ent_gigi-leung-nicky-wu.png?w=800&ssl=1&quality=75" alt="吴奇隆时隔33年香港献唱！梁咏琪秒变迷妹撒娇求抱抱，直呼美梦成真"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F30%2F20261130_ent_gigi-leung-nicky-wu.png%3Fitok%3DZ3NTbB45&q=75" alt="吴奇隆时隔33年香港献唱！梁咏琪秒变迷妹撒娇求抱抱，直呼美梦成真"></div>
 
 吴奇隆56岁生日感动落泪！镜头外传女性笑声意外引话题
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/03/20261103_ent_nicky-wu.jpg?w=800&ssl=1&quality=75" alt="吴奇隆56岁生日感动落泪！镜头外传女性笑声意外引话题"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F03%2F20261103_ent_nicky-wu.jpg%3Fitok%3D-qOf9pfQ&q=75" alt="吴奇隆56岁生日感动落泪！镜头外传女性笑声意外引话题"></div>
 
 吴奇隆突曝“不拍戏了”！亲揭近年重心转移，全放在这些事
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/05/20261005_ent_nicky-wu.jpg?w=800&ssl=1&quality=65" alt="吴奇隆突曝“不拍戏了”！亲揭近年重心转移，全放在这些事"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F05%2F20261005_ent_nicky-wu.jpg%3Fitok%3DYPqkqcvF&q=75" alt="吴奇隆突曝“不拍戏了”！亲揭近年重心转移，全放在这些事"></div>
 
 曾是亚运储备跆拳道选手，吴奇隆曾夺23冠135面奖牌！
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/01/20261001_ent_nickywu.jpeg?w=800&ssl=1&quality=75" alt="曾是亚运储备跆拳道选手，吴奇隆曾夺23冠135面奖牌！"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F01%2F20261001_ent_nickywu.jpeg%3Fitok%3Dfa0L7jm6&q=75" alt="曾是亚运储备跆拳道选手，吴奇隆曾夺23冠135面奖牌！"></div>
 
 2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！
 
@@ -3029,78 +3091,6 @@ Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：吴奇隆、Nicky Wu
-
-
----
-### 周海媚离世3周年，黄日华回忆昔日合作点滴难掩思念
-
-*2026-12-16 09:11｜vibes by 8world*
-
-摘要：周海媚于2023年12月11日因病离世，终年57岁。适逢逝世3周年，黄日华受访时再度忆起这位故友，坦言至今仍十分想念。
-
-黄日华与周海媚因《杨家将》相识，合作《义不容情》后交情更深，并与温兆伦结为契兄妹，周海媚私下常称黄日华“阿哥”。
-
-黄日华形容周海媚率直真诚、个性鲜明，演绎柔弱角色尤其动人；他重看两人旧作仍觉惋惜，也呼吁大家珍惜身边人、保持健康。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-泪诉10个月停工低潮，赵露思曾以为自己要被迫转行
-
-“Avengers: Doomsday” 毁灭是为了新的开始
-
-华艺节2027音乐阵容再升级，J.Sheon首办狮城大型个人专场
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_kathychow.jpg%3Fitok%3Dw6chEvwF&q=75"></div>
-
-（综合讯）香港女星周海媚于2023年12月11日因病离世，终年57岁。日前适逢她逝世3周年，黄日华接受访问时，回忆起与这位故友合作的点滴，言语间流露出不舍与怀念。
-
-黄日华与周海媚早年因拍摄《杨家将》结缘，初次接触时，他印象中的周海媚相当文静。后来，两人拍完《义不容情》后，更与温兆伦结为契兄妹，周海媚私下也亲切地称他一声“阿哥”，可见彼此交情深厚。
-
-黄日华过去受访时，曾大赞周海媚个性鲜明，爱恨分明，做事敢作敢为，并形容她：“她为人率直、真诚，演起楚楚可怜的角色时，更是入木三分。”
-
-与周海媚合作的种种回忆涌上心头，黄日感性道：“好快3年了，好想念她”。
-
-他表示，每次重看两人合作的经典剧集片段，心中依然难掩难过，对故友突然离世更是始终无法释怀，直言：“好可惜。”
-
-此外，黄日华也借此呼吁大家珍惜身边人，平日应多做运动，保持健康强健的体魄。
-
-周海媚离世近3年 李勤勤晒两只爱犬近况：一日三餐细心陪伴，是承诺也是托付
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_ent_kathy-chow-li-qinqin-1.jpg%3Fitok%3D5MjJ4BsA&q=75" alt="周海媚离世近3年 李勤勤晒两只爱犬近况：一日三餐细心陪伴，是承诺也是托付"></div>
-
-曾担任周海媚经纪人、促港日经典电影合作，香港资深监制郑振邦惊传离世
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F04%2F13%2F20260413_ent_paul-cheng_01.jpg%3Fitok%3Dn82mSdnt&q=75" alt="曾担任周海媚经纪人、促港日经典电影合作，香港资深监制郑振邦惊传离世"></div>
-
-周海媚离世1周年！墓园现花海，“儿子们”都来拜祭
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F12%2F11%2F20241211_ent_cathy-chow.jpg%3Fitok%3DND2cIeg8&q=75" alt="周海媚离世1周年！墓园现花海，“儿子们”都来拜祭"></div>
-
-周海媚长眠地地点曝光 墓碑上刻着“周芷若”画像
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F04%2F23%2F20240423_ent_kathy-chow-1.jpg%3Fitok%3Des-AkEmh&q=75" alt="周海媚长眠地地点曝光 墓碑上刻着“周芷若”画像"></div>
-
-2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！
-
-Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神助攻！
-
-圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
-
-標籤：周海媚、Kathy Chow、周海媚逝世、黄日华、Felix Wong
 
 
 ---
@@ -3222,7 +3212,7 @@ Stadium Riverside Walk开放“The Kallang Feel Alive Zone”，设有应援练�
 
 “The Kallang Feel Alive Zone”及限定贴纸兑换活动将持续至12月22日，地点为Stadium Riverside Walk（1 Stadium Drive）。更多活动详情可浏览The Kallang官方网站或下载The Kallang App。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/20261207_ent_lisa_j_hope_jungkok_01.jpg?w=800&ssl=1&quality=75" alt="Lisa惊喜现身BTS曼谷演唱会！台下害羞捂脸，后台惊喜同框J-Hope、柾国"></div><p align="center"><em>Lisa惊喜现身BTS曼谷演唱会！台下害羞捂脸，后台惊喜同框J-Hope、柾国</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_lisa_j_hope_jungkok_01.jpg%3Fitok%3D9xN9e1yF&q=75" alt="Lisa惊喜现身BTS曼谷演唱会！台下害羞捂脸，后台惊喜同框J-Hope、柾国"></div><p align="center"><em>Lisa惊喜现身BTS曼谷演唱会！台下害羞捂脸，后台惊喜同框J-Hope、柾国</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts_02_0.jpg%3Fitok%3DbCp45H9j&q=75" alt="圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空"></div><p align="center"><em>圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空</em></p>
 

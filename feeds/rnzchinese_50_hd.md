@@ -152,6 +152,8 @@ Photo credit: RNZ / Quin Tauetau
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--icGSVAAO--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDMRP8_Thomas_Lin_jpg?w=1200&ssl=1&quality=75" alt="Thomas Lin"></div><p align="center"><em>Thomas Lin</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--ND-rbK5j--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4KWXSM9_AI_robot_jpg&q=75" alt="3D robot rendering, sleek and minimalist style"></div><p align="center"><em>3D robot rendering, sleek and minimalist style</em></p>
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3232147
@@ -482,6 +484,8 @@ Holden法官在权衡双方利益以及可能带来的潜在影响后，驳回�
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--icGSVAAO--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDMRP8_Thomas_Lin_jpg?w=1200&ssl=1&quality=75" alt="Thomas Lin"></div><p align="center"><em>Thomas Lin</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--ND-rbK5j--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4KWXSM9_AI_robot_jpg&q=75" alt="3D robot rendering, sleek and minimalist style"></div><p align="center"><em>3D robot rendering, sleek and minimalist style</em></p>
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3223376
@@ -519,6 +523,8 @@ Caption: 新西兰车主很快将不再需要张贴纸质路税标签。 Photo c
 目前，汽油车的路税标准为每12个月181.45纽元，柴油车、电动车为每12个月241.59纽元。
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
+
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--icGSVAAO--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDMRP8_Thomas_Lin_jpg?w=1200&ssl=1&quality=75" alt="Thomas Lin"></div><p align="center"><em>Thomas Lin</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--ND-rbK5j--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4KWXSM9_AI_robot_jpg&q=75" alt="3D robot rendering, sleek and minimalist style"></div><p align="center"><em>3D robot rendering, sleek and minimalist style</em></p>
 
@@ -1292,6 +1298,8 @@ Qi在中文社交媒体平台小红书上分享了自己的经历后，一些网
 
 Beaumont鼓励消费者浏览新西兰银行业协会的网站，了解更多银行安全 建议 。
 
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--icGSVAAO--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDMRP8_Thomas_Lin_jpg?w=1200&ssl=1&quality=75" alt="Thomas Lin"></div><p align="center"><em>Thomas Lin</em></p>
+
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3137826%2F5000
 
 
@@ -1383,6 +1391,8 @@ For online shopping fraud, a hacker might have accessed a retailer's online cust
 "Check the security of the website. Before you provide personal information, make sure they will protect that information."
 
 Consumers were encouraged to check the association's website for more tips on banking safety, Beaumont said.
+
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--icGSVAAO--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDMRP8_Thomas_Lin_jpg?w=1200&ssl=1&quality=75" alt="Thomas Lin"></div><p align="center"><em>Thomas Lin</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--OD0MzJum--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JDW455_c3d483b557f5d808553356f2ac28f93e_avif&q=75" alt="Shen Yixin is charged with intentional foreign interference and knowingly supporting a foreign intelligence agency. (LinkedIn: Yixin Shen)"></div><p align="center"><em>Shen Yixin is charged with intentional foreign interference and knowingly supporting a foreign intelligence agency. (LinkedIn: Yixin Shen)</em></p>
 
@@ -1598,6 +1608,8 @@ Deputy Commissioner Sirec suggested Shen was acting as a lone wolf rather than o
 
 * This article first appeared in the ABC .
 
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--icGSVAAO--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDMRP8_Thomas_Lin_jpg?w=1200&ssl=1&quality=75" alt="Thomas Lin"></div><p align="center"><em>Thomas Lin</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs---tmT7lJJ--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NMTL7M_image_crop_67792&q=75" alt="Credit card payment EFTPOS"></div><p align="center"><em>Credit card payment EFTPOS</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--s6dHURS3--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NJA642_gallery_image_55531&q=75"></div>
@@ -1643,6 +1655,8 @@ RNZ已向外交部求证该案中是否有身在澳大利亚或新西兰本土�
 不过正如此前新西兰情报部门NZSIS发布的年度国家安全报告中所强调的一样，发言人再次提醒，新西兰人有可能成为外国干预行动的目标，并且"如果不加以防范，可能会瓦解我们的民主制度"。
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
+
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--icGSVAAO--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDMRP8_Thomas_Lin_jpg?w=1200&ssl=1&quality=75" alt="Thomas Lin"></div><p align="center"><em>Thomas Lin</em></p>
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3114760
 
@@ -1782,6 +1796,8 @@ Ricky对RNZ表示，他的父母善良体贴、广受欢迎，他希望人们记
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--icGSVAAO--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDMRP8_Thomas_Lin_jpg?w=1200&ssl=1&quality=75" alt="Thomas Lin"></div><p align="center"><em>Thomas Lin</em></p>
+
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3114284%2Fellerslie-26
 
 
@@ -1879,6 +1895,8 @@ PCMSS是代表在当地商业改善区内经营的企业的商业协会组织。
 Lim曾在2022年11月至2025年10月间担任奥克兰Ōtara-Papatoetoe地方委员会委员。今年4月，他曾以独立候选人身份竞选Ōtara-Papatoetoe地方委员会Papatoetoe选区的议席，但未能当选。
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
+
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--icGSVAAO--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDMRP8_Thomas_Lin_jpg?w=1200&ssl=1&quality=75" alt="Thomas Lin"></div><p align="center"><em>Thomas Lin</em></p>
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3093471
 
@@ -1996,7 +2014,9 @@ Lim is a former member of Auckland’s Ōtara-Papatoetoe Local Board, serving fr
 
 He unsuccessfully contested the Papatoetoe subdivision election for the Ōtara-Papatoetoe Local Board under the Independently Papatoetoe ticket in April.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs---tmT7lJJ--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NMTL7M_image_crop_67792&q=75" alt="Credit card payment EFTPOS"></div><p align="center"><em>Credit card payment EFTPOS</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--icGSVAAO--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDMRP8_Thomas_Lin_jpg?w=1200&ssl=1&quality=75" alt="Thomas Lin"></div><p align="center"><em>Thomas Lin</em></p>
+
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s---tmT7lJJ--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4NMTL7M_image_crop_67792?w=1200&ssl=1&quality=75" alt="Credit card payment EFTPOS"></div><p align="center"><em>Credit card payment EFTPOS</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--OD0MzJum--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JDW455_c3d483b557f5d808553356f2ac28f93e_avif&q=75" alt="Shen Yixin is charged with intentional foreign interference and knowingly supporting a foreign intelligence agency. (LinkedIn: Yixin Shen)"></div><p align="center"><em>Shen Yixin is charged with intentional foreign interference and knowingly supporting a foreign intelligence agency. (LinkedIn: Yixin Shen)</em></p>
 
@@ -2065,6 +2085,8 @@ Westland 纪念日：11月29日周一；
 第四学期假期（暑假）最迟不晚于10月18日开始，从学校放假日开始算起直至2027年开学，总时长5周到6周不等。
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
+
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--icGSVAAO--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDMRP8_Thomas_Lin_jpg?w=1200&ssl=1&quality=75" alt="Thomas Lin"></div><p align="center"><em>Thomas Lin</em></p>
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3062377%2F2027
 
@@ -2159,6 +2181,8 @@ Cooper介绍，他们公司每周都会收到一些希望移民新西兰的高�
 政府还引入了一个通过管理基金统筹的租转售房产开发政策，该政策于12月7日生效。
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
+
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--icGSVAAO--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDMRP8_Thomas_Lin_jpg?w=1200&ssl=1&quality=75" alt="Thomas Lin"></div><p align="center"><em>Thomas Lin</em></p>
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3067742
 
@@ -2261,6 +2285,8 @@ Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh
 如果你认为相关罚单有误，最好按照相应的申诉程序提出异议，而不是置之不理。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2F4MAX985_copyright_image_262909&q=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--icGSVAAO--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDMRP8_Thomas_Lin_jpg?w=1200&ssl=1&quality=75" alt="Thomas Lin"></div><p align="center"><em>Thomas Lin</em></p>
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2981881
 
@@ -2410,6 +2436,8 @@ Wong表示，自己在竞选期间与多个华人团体进行过接触，以深�
 
 "在我呼吁构建一个更具包容性、生产力和可持续性的经济体系--让所有人都能从中受益--的过程中，这些都将是我重点考量的事项。"Wong说，"更重要的是，我将倡导多元文化与多元视角所带来的益处--正是这些元素构成了现代新西兰。我相信，这是我们国家最伟大的优势之一。"
 
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--icGSVAAO--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDMRP8_Thomas_Lin_jpg?w=1200&ssl=1&quality=75" alt="Thomas Lin"></div><p align="center"><em>Thomas Lin</em></p>
+
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3006322
 
 
@@ -2493,6 +2521,8 @@ Bridget说，高中老师很少能受到礼物跟卡片，因为他们每周要�
 "我想很多人会觉得这是一个强制性的事情，但其实并不是。"
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
+
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--icGSVAAO--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDMRP8_Thomas_Lin_jpg?w=1200&ssl=1&quality=75" alt="Thomas Lin"></div><p align="center"><em>Thomas Lin</em></p>
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2979416
 
@@ -2606,6 +2636,8 @@ Luxon热衷于公共部门改革，并且不太可能遭到优先党的反对（
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--icGSVAAO--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDMRP8_Thomas_Lin_jpg?w=1200&ssl=1&quality=75" alt="Thomas Lin"></div><p align="center"><em>Thomas Lin</em></p>
+
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2941576
 
 
@@ -2667,6 +2699,8 @@ Luxon办公室表示，总理有意将相关职务交由现任其他部长担任
 2023年大选时，最终结果公布后又花了三周时间才达成联合执政协议。不过今年由于有机遇党的加入，四个党派的谈判可能会耗时更久。
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
+
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--icGSVAAO--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDMRP8_Thomas_Lin_jpg?w=1200&ssl=1&quality=75" alt="Thomas Lin"></div><p align="center"><em>Thomas Lin</em></p>
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2922848
 
@@ -2768,6 +2802,8 @@ Peters应该会很想看到自己这两位执政联盟搭档如何回应部落�
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--icGSVAAO--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDMRP8_Thomas_Lin_jpg?w=1200&ssl=1&quality=75" alt="Thomas Lin"></div><p align="center"><em>Thomas Lin</em></p>
+
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2926869%2Fluxon-seymour
 
 
@@ -2817,6 +2853,8 @@ RNZ进一步解释称："RNZ提议不再继续提供常规的新闻报道翻译�
 "这项提案一方面平衡了RNZ削减成本的需要，一方面继续专注于为亚裔社区提供原创英文新闻报道，这体现了对这些社群对奥克兰乃至整个新西兰的重要性的认可。"
 
 您对我们的翻译满意吗？如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz。谢谢！
+
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--icGSVAAO--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDMRP8_Thomas_Lin_jpg?w=1200&ssl=1&quality=75" alt="Thomas Lin"></div><p align="center"><em>Thomas Lin</em></p>
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2816188%2Frnz-asia
 
@@ -2916,6 +2954,8 @@ Lai还表示，由于费用问题，小企业往往会放弃商标争议。
 
 “法律费用可能相当高昂，尤其是对小型企业而言，而且任何形式的法律程序都可能带来很大压力。”她说。
 
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--icGSVAAO--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDMRP8_Thomas_Lin_jpg?w=1200&ssl=1&quality=75" alt="Thomas Lin"></div><p align="center"><em>Thomas Lin</em></p>
+
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2814442%2Fyfc
 
 
@@ -2987,6 +3027,8 @@ RNZ / Samuel Rillstone
 漫长的计票流程终于结束，但接下来数周的日日夜夜里，各党派之间反复周旋、议价、让步和还价的工作才刚刚开始。
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
+
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--icGSVAAO--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDMRP8_Thomas_Lin_jpg?w=1200&ssl=1&quality=75" alt="Thomas Lin"></div><p align="center"><em>Thomas Lin</em></p>
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2835604%2Fluxon
 
@@ -3138,6 +3180,8 @@ Dudgeon表示，自2025年初以来，已有超过1000名65岁及以上的华人
 
 华人长者在奥克兰北岸Browns Bay的老年活动中心内上英文课。
 
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--icGSVAAO--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDMRP8_Thomas_Lin_jpg?w=1200&ssl=1&quality=75" alt="Thomas Lin"></div><p align="center"><em>Thomas Lin</em></p>
+
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2799403
 
 
@@ -3173,6 +3217,8 @@ Shane Jones表示，作为一项广泛的宣传活动的一部分，渔政部门
 不过他强调，任何计划赶海的人都应该熟悉相关规定，包括任何现有的特定区域规定。
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
+
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--icGSVAAO--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDMRP8_Thomas_Lin_jpg?w=1200&ssl=1&quality=75" alt="Thomas Lin"></div><p align="center"><em>Thomas Lin</em></p>
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2791365%2F250
 
@@ -3235,6 +3281,8 @@ Murray表示，他们希望在完成博物馆主楼的重建后将展览带回�
 她表示，即使整个国际展览不能回到新西兰，展览中的绿玉也将成为坎特伯雷博物馆全新绿玉体验的一部分。
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
+
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--icGSVAAO--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDMRP8_Thomas_Lin_jpg?w=1200&ssl=1&quality=75" alt="Thomas Lin"></div><p align="center"><em>Thomas Lin</em></p>
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2814085
 
@@ -3404,6 +3452,8 @@ Tawhai认为，红蓝两党支持率下跌的主要原因在于短时思维和"�
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--icGSVAAO--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDMRP8_Thomas_Lin_jpg?w=1200&ssl=1&quality=75" alt="Thomas Lin"></div><p align="center"><em>Thomas Lin</em></p>
+
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2772524
 
 
@@ -3519,5 +3569,7 @@ Walsh表示，儿童及青少年的安全与福祉是首要考虑因素。任何
 【教育与培训法】及教师委员会相关规则，也对严重不当行为作出了界定。
 
 Walsh说："教师委员会及其纪律机构审理的所有案件，都会根据行为准则以及严重不当行为的认定标准进行评估。"
+
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--icGSVAAO--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDMRP8_Thomas_Lin_jpg?w=1200&ssl=1&quality=75" alt="Thomas Lin"></div><p align="center"><em>Thomas Lin</em></p>
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2748471

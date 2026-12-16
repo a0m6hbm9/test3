@@ -26,9 +26,15 @@ html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-ht
 
 境外業者「GEODNET」刊廣告，講一冬付民眾500箍美金，予業者佇民眾的厝頂設tshuā路衛星的基準站，閣配免費的定位服務；結果今煞煏出這款服務會當予中國射飛彈射愈準，消息一出來，業者隨共臺灣的機台攏關掉。國安局長蔡明彥表示，已經掌握全臺47个機台的位置，判斷有國安的疑慮。
 
+<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/gnZehvQKbqKhL5xeaM6H-small.png?w=800&ssl=1&quality=75" alt="靜宜大學海報設計賽 若像有AI作品著獎惹議"></div>
+
 靜宜大學海報設計賽 若像有AI作品著獎惹議
 
+<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/YgM9Sz2gZ4ofzOiE3PJ8-small.png?w=800&ssl=1&quality=75" alt="臺南高雄出現「火燒雲」 專家：反射日頭光所致"></div>
+
 臺南高雄出現「火燒雲」 專家：反射日頭光所致
+
+<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/GTKzaX1R8M8bFO22NB1T-small.png?w=800&ssl=1&quality=75" alt="84歲小妹刣死91歲阿姊 臺南國民法官判4年"></div>
 
 84歲小妹刣死91歲阿姊 臺南國民法官判4年
 
@@ -98,9 +104,15 @@ html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-ht
 
 臺北上海雙城論壇，今仔日欲佇臺北晶華酒店舉辦，昨暗有先佇咧臺北圓山大飯店舉辦暗會，臺北市長蔣萬安致詞，是講希望會當互相體諒理解，抑若上海副市長盧山，是講期待上海臺北愈行愈倚。
 
+<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/gnZehvQKbqKhL5xeaM6H-small.png?w=800&ssl=1&quality=75" alt="靜宜大學海報設計賽 若像有AI作品著獎惹議"></div>
+
 靜宜大學海報設計賽 若像有AI作品著獎惹議
 
+<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/YgM9Sz2gZ4ofzOiE3PJ8-small.png?w=800&ssl=1&quality=75" alt="臺南高雄出現「火燒雲」 專家：反射日頭光所致"></div>
+
 臺南高雄出現「火燒雲」 專家：反射日頭光所致
+
+<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/GTKzaX1R8M8bFO22NB1T-small.png?w=800&ssl=1&quality=75" alt="84歲小妹刣死91歲阿姊 臺南國民法官判4年"></div>
 
 84歲小妹刣死91歲阿姊 臺南國民法官判4年
 

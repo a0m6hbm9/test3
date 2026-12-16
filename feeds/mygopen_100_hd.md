@@ -3418,7 +3418,7 @@ Trump Speaks at U.N.
 
 網傳「五角大廈已在全美軍範圍內禁止採購和接種莫德納 Moderna 的 mRNA 流感疫苗」的訊息與影片。經查證，後續已遭疾管署公開闢謠澄清，傳言出處為國際知名的疫苗陰謀論者，已遭國際查核組織、專家團體闢謠是「操弄數據」。疾管署呼籲民眾，符合流感及新冠疫苗公費接種資格的民眾儘早接種，增加保護力、還可獲得健康幣。
 
-<div align="center"><img src="https://i3.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh0fNb_Z5xW2a9GN1SeII1krtrlryFuYSaB-LG1RgjloQnd7JJryoVX-xyzl5BJ-GdLhGh8avMQMdoq4JVcW4L5QhO_kHCvWcCXXaGa1mgiK4FTA0PebGrrIK3Jqgig5Z32UOOYdNa8AS6QO6D_TQPb0YwDKGaWHuQ5YvKbduPHaMwg6zDJyY-pDBZny40/s1600/social-cover-1792546779779.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEh0fNb_Z5xW2a9GN1SeII1krtrlryFuYSaB-LG1RgjloQnd7JJryoVX-xyzl5BJ-GdLhGh8avMQMdoq4JVcW4L5QhO_kHCvWcCXXaGa1mgiK4FTA0PebGrrIK3Jqgig5Z32UOOYdNa8AS6QO6D_TQPb0YwDKGaWHuQ5YvKbduPHaMwg6zDJyY-pDBZny40%2Fs1600%2Fsocial-cover-1792546779779.png&q=75"></div>
 
 流感疫苗接種可能致死 已經多次提醒過了，中老年人士流感疫苗不能打，很多人打疫苗後很快就死亡的案例到處可見，但醫療界絕口否認與疫苗有關，都一口同聲把責任推到病人身上，讓病人和家屬自行處理後事。 目前美國軍方已於今年八月公開承認流感疫苗的危險性，會大幅提升死亡率。 美國五角大廈已在全美軍範圍內禁止採購和接種莫德納 Moderna 的 mRNA 流感疫苗, 目前CDC 並未通過建議使用流感疫苗，FDA也沒有批准。 病毒學教 Nicolas Hulscher 等人提交給美國衛服部長 RKK Jr. 的同行評審的研究發現接種 mFLUSIVA 的人群面臨的不明原因死亡風險高出 155%, 導致致殘性反應的風險則高出 515%。 這些都沒有批准的疫苗，醫療界卻已經開始在各球注射接種，太可怕了！ 到時候可能又造成遍地傷殘及死亡，這些又會大幅增加醫療界的客源（目前全美國醫院已經因Covid 疫苗在大幅擴建！醫學越進步，怎麼醫院卻越多越大，其謀財害命可見一般）。 以下是醫療界的媒體＂假訊息＇報導，鼓吹民眾都施打疫苗： ＂莫德納（Moderna）首款以信使核糖核酸（mRNA）技術製成的流感疫苗「mFlusiva」已於2025/2026年間獲美國食品藥物管理局（FDA）批准上市，並在全美連鎖藥局（如 CVS、Walgreens 等）鋪貨開打。＂ 附美國戰爭卻2026年8月26日公佈文件，禁止美國海陸空三軍施打流感疫苗。 https://www.youtube.com/watch?v=7rfOwWGmtig
 
@@ -3960,7 +3960,7 @@ UK police make further arrest over suspected Fairford airbase plot
 
 俄羅斯的鼠疫疫情有點紙里包不住火了，民航客機已開始測體溫。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEha3o6lLFWb-jy1iF_10Cy9mIkXYcDeWRiklrHERr-AJiTHAhQChZhDqCinbea481abDM3lNVL9UgjwN676v6EBFDvxdULJNqv1QmAWzFSwdaW2rNY9ukpOgRWgMl-RQ-OfJZuqu4kbuCoRHben4NJy3H-ybVcPTmPWqdBZJI0vjgMTMsyWWckCCWlvjpw%2Fs1600%2Fimage%2520%25281%2529-stamped.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEha3o6lLFWb-jy1iF_10Cy9mIkXYcDeWRiklrHERr-AJiTHAhQChZhDqCinbea481abDM3lNVL9UgjwN676v6EBFDvxdULJNqv1QmAWzFSwdaW2rNY9ukpOgRWgMl-RQ-OfJZuqu4kbuCoRHben4NJy3H-ybVcPTmPWqdBZJI0vjgMTMsyWWckCCWlvjpw/s1600/image%20%281%29-stamped.png?w=1200&ssl=1&quality=75"></div>
 
 根據於 2026 年 10 月 7 日的報導，俄羅斯一座鼠疫實驗室月初發生 1 名工作人員不明肺炎死亡，俄國隔離約 200 名密切接觸者，其後又傳出有第 2 名實驗室員工同樣罹患不明肺炎。世界衛生組織（WHO）6日已向俄國當局要求提供相關資訊，社群平台則流傳俄國擔心肺炎已經擴散，開始對班機乘客量測體溫。MyGoPen 將網傳影片擷圖，利用圖片反搜工具「Google Lens」進行搜索，可以找到 Facebook 粉專「」於 2026 年 10 月 7 日發布的貼文，經檢視後，確認與網傳畫面相同。該則貼文提到，位於俄羅斯莫斯科的謝列梅捷沃國際機場（Sheremetyevo Airport），有民眾拍到衛生檢疫人員持熱像儀上機，直接在機艙內檢視是否有發燒的乘客，不過貼文。檢視清楚版本的影片畫面，發現座位螢幕上有顯示航班資訊「BKK → SVO」，SVO 是謝列梅捷沃國際機場的簡寫，BKK 則是泰國曼谷機場；另一個螢幕有出現待機畫面，經反搜後，確認是（Aeroflot）的班機，透過航班追蹤網站 Flightradar 24 進一步搜尋，可以確認影片中的班機是俄航「」（AFL273）。上述可知，。以「From Russia with Love」發布的影片進一步反搜，可以找到 Instagram 用戶「」於 10 月 5 日的影片，而檢視他過去發布的貼文，會發現在 10 月 5 日前，貼文內容與地點都是在泰國。而在他發布網傳影片後，另一則提到他們在機上滯留 10 分鐘，所幸沒人被帶到隔離區，可以得知「romchik0101」即為網傳影片原始作者。根據、、 等俄國當地媒體報導，泰國自 2026 年初以來，新冠肺炎確診案例近 14 萬例，謝列梅捷沃國際機場近期開始針對自泰國抵達的旅客進行體溫篩檢，機場新聞處向媒體透露，這項工作由羅斯聯邦消費者權益保護和福利監督局（Rospotrebnadzor）管轄。總結來說，俄羅斯近期確實出現 1 例不明肺炎死亡案例，現有公開證據還無法確認是否與鼠疫有關，而網傳影片是泰國飛抵俄羅斯的班機，機上篩檢的原因是新冠肺炎，沒有直接證據顯示兩起事件有關聯，網傳訊息容易造成民眾誤解。
 
@@ -4012,7 +4012,7 @@ Flight history for Aeroflot flight SU273
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgL4whnp4sEAkSvvVACvXpJXpQqmnitM45-JJPuw8BLFLE8hjec4ODun21ao75Bnxq69Vdfq_HtTZk9ZOCET4DaaN2qlve_fhQwyimAOQbFqXzkyXggKLh_0ej4kMp9eWZHfJNP3FzalGOFfSQXAfBTD0zL1NHt-a96HUbAxNiXguE55mvfCsM3C7t_fYU%2Fs1600%2Fimage.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhGVautco2HrDqEm1NYCJS8vaJNLPzatW7-Pp_Rw2H89vOccv76Z74pXoht5-0Yf39-mad0asqumsz7oz8K1HaCHZtlTvOzbPLGlPXfTSfOuyUTpP83my2nxtM4lc-Q1sOfnfMmrKil9Jfn-3OPD5Lt3kqiOwb0u7hFdsecSda7ZZcH-5m46J-dws39zhQ%2Fs1600%2Fimage.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhGVautco2HrDqEm1NYCJS8vaJNLPzatW7-Pp_Rw2H89vOccv76Z74pXoht5-0Yf39-mad0asqumsz7oz8K1HaCHZtlTvOzbPLGlPXfTSfOuyUTpP83my2nxtM4lc-Q1sOfnfMmrKil9Jfn-3OPD5Lt3kqiOwb0u7hFdsecSda7ZZcH-5m46J-dws39zhQ%2Fs1600%2Fimage.png&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgmoa4URicwrMLj823QURTAdkqUSU3zTHQK4_lf9eBKL1_r_eX4P54wtEQbM7NvqWqkbcchKk3uxLyb8C4tgvch79pxgCHbaKjhrG5cN_pUdt8l6M1QLvUinsEOIMwwERmBTSwOgL3ZmNO3sIaTu7h2jNgwOqZqmDpMwv9qYoWTc6yK0VV5GkD6BAW6UTk%2Fs1600%2Fimage.png&q=75"></div>
 

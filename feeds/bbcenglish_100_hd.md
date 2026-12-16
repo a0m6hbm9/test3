@@ -1,4 +1,4 @@
-### Government to propose mandatory £150 fee on all households to fund
+### Government to propose £150 fee on all households to fund
 
 *2026-12-16 05:59*
 
@@ -38,27 +38,11 @@ The two-day summit hosted at Trump's golf resort in Miami ends with the war in U
 
 
 ---
-### Unrest challenges Lebanese government's pledge to disarm Hezbollah
-
-*2026-12-16 06:09*
-
-At the heart of the standoff is an issue that has long divided the country: Hezbollah's arsenal, and the question of who has the right to keep weapons.
-
-
----
 ### US immigration agent charged with murder over Alex Pretti shooting
 
 *2026-12-16 00:07*
 
 Border Patrol agent Jesus Ochoa faces two counts of murder over the killing of Pretti, a US citizen, whose death sparked nationwide protests.
-
-
----
-### Tesco plans grocery deliveries by drone
-
-*2026-12-16 00:16*
-
-If the trial gets the go-ahead it could be an important step towards the wider use of drones for deliveries.
 
 
 ---
@@ -70,6 +54,22 @@ The couple's wedding photographer Chris Allerton took the Christmas picture at t
 
 
 ---
+### Unrest challenges Lebanese government's pledge to disarm Hezbollah
+
+*2026-12-16 06:09*
+
+At the heart of the standoff is an issue that has long divided the country: Hezbollah's arsenal, and the question of who has the right to keep weapons.
+
+
+---
+### Tesco plans grocery deliveries by drone
+
+*2026-12-16 00:16*
+
+If the trial gets the go-ahead it could be an important step towards the wider use of drones for deliveries.
+
+
+---
 ### Point at which humans can no longer keep pace with AI has begun, Anthropic says
 
 *2026-12-15 18:02*
@@ -78,19 +78,11 @@ Co-founder Jack Clark says the so-called "singularity" - which has long been pre
 
 
 ---
-### Mother of Henry Nowak's killer to be deported on 9 January
+### Doomsday for Doomsday: Critics pan Marvel's Avengers reunion
 
-*2026-12-15 17:34*
+*2026-12-16 04:54*
 
-Kiran Kaur, the mother of Vickrum Digwa, has been told she will be deported on 9 January.
-
-
----
-### Trump agrees to answer questions under oath in BBC defamation lawsuit
-
-*2026-12-15 18:22*
-
-The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday.
+Critics have questioned if Marvel's multiverse crossover blockbuster is the worst ever film from the franchise.
 
 
 ---
@@ -99,6 +91,14 @@ The US president is expected to sit for his deposition from 19 January after law
 *2026-12-16 05:56*
 
 Without food cravings, many say their focus shifts to family but others admit a Christmas with no indulgence can feel odd.
+
+
+---
+### G20 exposes rifts between Trump and allies on Russia
+
+*2026-12-16 01:44*
+
+The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.
 
 
 ---
@@ -118,14 +118,6 @@ Five young men have come forward with sexual assault allegations against the for
 
 
 ---
-### Ballet helps children in Nairobi's biggest slum leap towards their dreams
-
-*2026-12-16 00:25*
-
-Crime, teenage pregnancy and a lack of safe spaces for children are among the challenges facing families in Kibera slum.
-
-
----
 ### The Papers: 'Feathers fly at G20' and 'Plan to save the BBC'
 
 *2026-12-16 05:36*
@@ -134,19 +126,35 @@ G20 tensions and BBC funding plans are the top stories in Wednesday's papers.
 
 
 ---
-### Doomsday for Doomsday: Critics pan Marvel's Avengers reunion
+### Ballet helps children in Nairobi's biggest slum leap towards their dreams
 
-*2026-12-16 04:54*
+*2026-12-16 00:25*
 
-Critics have questioned if Marvel's multiverse crossover blockbuster is the worst ever film from the franchise.
+Crime, teenage pregnancy and a lack of safe spaces for children are among the challenges facing families in Kibera slum.
 
 
 ---
-### Grooming gang victim 'prosecuted rather than protected', inquiry hears
+### 'Deepfake' among 100 new AI terms developed for BSL users
 
-*2026-12-15 17:24*
+*2026-12-16 06:21*
 
-A grooming gang victim says she was "raped more times than she can count"
+New dedicated signs have been developed for 100 artificial intelligence terms in British Sign Language (BSL).
+
+
+---
+### Mother of Henry Nowak's killer to be deported on 9 January
+
+*2026-12-15 17:34*
+
+Kiran Kaur, the mother of Vickrum Digwa, has been told she will be deported on 9 January.
+
+
+---
+### Trump agrees to answer questions under oath in BBC defamation lawsuit
+
+*2026-12-15 18:22*
+
+The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday.
 
 
 ---
@@ -166,27 +174,11 @@ Lemme, co-founded by the reality star four years ago, produces wellness and diet
 
 
 ---
-### How much is the BBC licence fee and how could it change?
-
-*2026-12-15 20:34*
-
-The corporation says it needs a new funding model to sustain its public service mission.
-
-
----
 ### Windsor Castle hosts silent disco as King seeks 'hand of friendship' for the lonely
 
 *2026-12-15 19:11*
 
 King Charles says too many people will feel isolated and lonely at Christmas.
-
-
----
-### Clare Balding named as new Desert Island Discs presenter
-
-*2026-12-15 13:04*
-
-The presenter will take over from Lauren Laverne, who recently stepped down, in the new year.
 
 
 ---

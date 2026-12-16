@@ -1,3 +1,61 @@
+### 韩政府计划到2040年淘汰燃煤发电 最多保留9台机组
+
+*2026-12-16 15:35｜张黎莉*
+
+韩联社首尔12月16日电 韩国政府正在研讨到2040年全面关闭燃煤电厂，但将仁川灵兴火电站5、6号机组等最多9台机组指定为安全保障能源，继续保留运行的方案。
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/16/ACK20261216002100881_06_i_P4.jpg?w=1200&ssl=1&quality=75" alt="资料图片：仁川西区的西仁川综合火电站 韩联社"></div>
+
+资料图片：仁川西区的西仁川综合火电站 韩联社
+
+韩国政府16日在首尔麻浦区韩国中部发电公司首尔发电总部举行“煤电退出支援临时委员会会议”，并公布“煤电退出及支援路线图”。根据路线图，政府研讨上述方案。对于2033至2037年设计寿命期满的燃煤机组，政府计划将其中4至6台改建为液化天然气（LNG）发电机组，以满足半导体产业等领域不断增长的电力需求。其中至少4台将坐落于日后兴建半导体集群的首都圈和全罗道地区。
+
+路线图还提出，将采取措施为因燃煤机组关停而可能受到经济冲击的地区培育新的增长动力。政府将优先考虑发展能够利用既有发电站基础设施的能源产业作为替代产业，同时结合当地实际条件和居民接受程度，考虑引进其他产业。对于因煤电机组关停而面临失业风险的劳动者，政府将优先支持其在能源产业内部转岗就业。目前，燃煤电站从业人员约有1.5万人，关停机组并改建为LNG发电机组后，所需人员仅为该规模的38%，因此政府将在最大限度内为这些人员提供支持和保障。
+
+此外，对于配合“脱煤”政策推进的五家国有发电企业整合工作，政府计划于明年上半年确定整合后新公司的总部选址。（完）
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/16/ACK20261216002100881_04_i_P4.jpg?w=1200&ssl=1&quality=75" alt="资料图片：2025年12月31日停运的忠清南道泰安火电站1号机组（最靠右） 韩联社/韩国西部发电供图（图片严禁转载复制）"></div>
+
+资料图片：2025年12月31日停运的忠清南道泰安火电站1号机组（最靠右） 韩联社/韩国西部发电供图（图片严禁转载复制）
+
+zhanglili456@yna.co.kr
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/16/MYH20261216005500038_P1.jpg?w=1200&ssl=1&quality=75" alt="李在明19日将在迈阿密与特朗普举行会谈"></div><p align="center"><em>李在明19日将在迈阿密与特朗普举行会谈</em></p>
+
+
+---
+### 股市收盘:KOSDAQ▼8.00
+
+*2026-12-16 15:33｜中文新闻组*
+
+KOSDAQ收盘报732.52点，较前一交易日下跌8.00点。
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/16/MYH20261216005500038_P1.jpg?w=1200&ssl=1&quality=75" alt="李在明19日将在迈阿密与特朗普举行会谈"></div><p align="center"><em>李在明19日将在迈阿密与特朗普举行会谈</em></p>
+
+
+---
+### 股市收盘:KOSPI▲29.65
+
+*2026-12-16 15:31｜中文新闻组*
+
+KOSPI收盘报5039.69点，较前一交易日上升29.65点。
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/16/MYH20261216005500038_P1.jpg?w=1200&ssl=1&quality=75" alt="李在明19日将在迈阿密与特朗普举行会谈"></div><p align="center"><em>李在明19日将在迈阿密与特朗普举行会谈</em></p>
+
+
+---
+### 15：30外汇汇率:1美元=1350.0韩元
+
+*2026-12-16 15:31｜中文新闻组*
+
+韩元对美元汇率报1350.0，较前一交易日下跌5.6韩元。
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/16/MYH20261216005500038_P1.jpg?w=1200&ssl=1&quality=75" alt="李在明19日将在迈阿密与特朗普举行会谈"></div><p align="center"><em>李在明19日将在迈阿密与特朗普举行会谈</em></p>
+
+15：30外汇汇率:1美元=1350.0韩元
+
+
+---
 ### 详讯：李在明将赴海湖庄园会晤特朗普
 
 *2026-12-16 14:54｜李政芸*
@@ -122,7 +180,7 @@ lizhengyun@yna.co.kr
 
 *2026-12-16 09:47｜边龙珠*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F19%2FPYH2026111910560001300_P4.jpg&q=75" alt="资料图片：李在明（右）和特朗普 韩联社"></div><p align="center"><em>资料图片：李在明（右）和特朗普 韩联社</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/11/19/PYH2026111910560001300_P4.jpg?w=1200&ssl=1&quality=75" alt="资料图片：李在明（右）和特朗普 韩联社"></div><p align="center"><em>资料图片：李在明（右）和特朗普 韩联社</em></p>
 
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/16/MYH20261216005500038_P1.jpg?w=1200&ssl=1&quality=75" alt="李在明19日将在迈阿密与特朗普举行会谈"></div><p align="center"><em>李在明19日将在迈阿密与特朗普举行会谈</em></p>
 
@@ -196,7 +254,7 @@ KOSDAQ开盘报731.76点，较前一交易日下跌8.76点。
 
 当月失业人数60.7万人，同比减少5.4万人；失业率为2%，同比下降0.2个百分点。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F11%2FPYH2026111113540001300_P4.jpg&q=75" alt="资料图片：首尔一所大学的招聘信息公告栏 韩联社"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/11/11/PYH2026111113540001300_P4.jpg?w=1200&ssl=1&quality=75" alt="资料图片：首尔一所大学的招聘信息公告栏 韩联社"></div>
 
 资料图片：首尔一所大学的招聘信息公告栏 韩联社
 
@@ -262,7 +320,7 @@ lizhengyun@yna.co.kr
 
 *2026-12-16 08:00｜边龙珠*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F11%2FPYH2026111113540001300_P4.jpg&q=75" alt="资料图片：首尔一所大学的招聘信息公告栏 韩联社"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/11/11/PYH2026111113540001300_P4.jpg?w=1200&ssl=1&quality=75" alt="资料图片：首尔一所大学的招聘信息公告栏 韩联社"></div>
 
 资料图片：首尔一所大学的招聘信息公告栏 韩联社
 
@@ -364,104 +422,6 @@ zhanglili456@yna.co.kr
 
 
 ---
-### 2026年12月15日韩联社要闻简报
-
-*2026-12-15 17:00｜朴慧润*
-
-▲李在明G20讲话：以创新与挑战摆脱低增长韩国总统李在明当地时间14日在美国迈阿密出席二十国集团（G20）领导人第二十一次峰会，并发表讲话强调应通过投资创新、鼓励挑战、共享机遇来摆...
-
-▲李在明G20讲话：以创新与挑战摆脱低增长
-
-韩国总统李在明当地时间14日在美国迈阿密出席二十国集团（G20）领导人第二十一次峰会，并发表讲话强调应通过投资创新、鼓励挑战、共享机遇来摆脱低增长局面。
-
-▲朝鲜谈及韩美涉核磋商 称将增强核武力量
-
-朝鲜15日再次提及韩美核咨商小组会议重申“朝鲜无核化”目标一事，声称将持续增强核武力量，并在年底举行的劳动党中央委员会全体会议上具体讨论相关事宜。
-
-▲李在明就中国甘肃地震向遇难者家属和受灾民众表慰问
-
-李在明15日在社交平台X（原推特）发文称，惊悉中国甘肃省发生地震，造成重大人员伤亡，我对此深感痛惜。我谨代表大韩民国政府和国民，向地震遇难者表示深切哀悼，向遇难者家属和受灾居民致以诚挚的慰问。
-
-▲韩联参议长人选：韩美移交战权条件已很成熟
-
-韩国联合参谋本部议长被提名人金圭河15日表示，韩方从美方收回战时作战指挥权（战权）的条件已经很成熟。他表示，韩军一直以来为具备主导执行韩半岛防卫任务的能力而竭尽全力。
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121500950001300_P4.jpg?w=1200&ssl=1&quality=75" alt="当地时间12月14日，在美国迈阿密特朗普国家多拉尔度假村，李在明（居中）出席G20峰会。 韩联社/联合采访团"></div>
-
-当地时间12月14日，在美国迈阿密特朗普国家多拉尔度假村，李在明（居中）出席G20峰会。 韩联社/联合采访团
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/16/MYH20261216005500038_P1.jpg?w=1200&ssl=1&quality=75" alt="李在明19日将在迈阿密与特朗普举行会谈"></div><p align="center"><em>李在明19日将在迈阿密与特朗普举行会谈</em></p>
-
-
----
-### 旅德韩国青年勇救坠轨男子 获当地警方感谢信
-
-*2026-12-15 16:33｜全寅庆*
-
-韩联社布鲁塞尔12月15日电 正在德国留学的一名韩国青年日前救出坠入铁轨的一名乘客，当地警方向其致函表示感谢。
-
-崔龙贤（音，27岁）正在柏林一所大学攻读声乐硕士。上月30日，他在柏林中央火车站发现一名男子坠入火车轨道后，立即跳下站台实施救援，并将其成功救出。
-
-德国联邦警察局日前向崔龙贤致函，高度赞赏其奋不顾身救出遇险人员，并表示由衷感谢。（完）
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/15/ACK20261215002900881_03_i_P4.jpg?w=1200&ssl=1&quality=75" alt="崔龙贤 崔龙贤社交平台截图（图片严禁转载复制）"></div>
-
-崔龙贤 崔龙贤社交平台截图（图片严禁转载复制）
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/15/ACK20261215002900881_02_i_P4.jpg?w=1200&ssl=1&quality=75" alt="德国联邦警察局致函感谢崔龙贤。 崔龙贤社交平台截图（图片严禁转载复制）"></div>
-
-德国联邦警察局致函感谢崔龙贤。 崔龙贤社交平台截图（图片严禁转载复制）
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/16/MYH20261216005500038_P1.jpg?w=1200&ssl=1&quality=75" alt="李在明19日将在迈阿密与特朗普举行会谈"></div><p align="center"><em>李在明19日将在迈阿密与特朗普举行会谈</em></p>
-
-旅德韩国青年勇救坠轨男子 获当地警方感谢信
-
-
----
-### 韩片《可能的爱》荣膺纽约在线影评人协会奖三冠王
-
-*2026-12-15 16:23｜朴慧润*
-
-韩联社洛杉矶12月14日电 韩国导演李沧东执导的新片《可能的爱》14日荣膺纽约在线影评人协会奖（NYFCO）三冠王。
-
-综合当地媒体报道，《可能的爱》荣获NYFCO最佳剧本奖和最佳国际影片奖，领衔主演全度妍获得最佳女主角奖。这是全度妍继获得纽约影评人协会奖和洛杉矶影评人协会奖后，再次摘得影评人协会颁发的表演类奖项。此外，美国南东影评人协会（SEFCA）同一天公布年度十佳影片榜，《可能的爱》位列第九。
-
-《可能的爱》最近广受国际影评界好评。美国电影媒体网站IndieWire面向17个国家和地区的94名影评人进行调查后发布的榜单显示，《可能的爱》在年度最佳影片榜上排名第二，在2026年度最佳导演和最佳剧本评选中位列第一，全度妍则领跑2026年度最佳演技榜。（完）
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/08/25/PYH2026082507970001300_P4.jpg?w=1200&ssl=1&quality=75" alt="资料图片：李沧东（左）和全度妍 韩联社"></div><p align="center"><em>资料图片：李沧东（左）和全度妍 韩联社</em></p>
-
-详讯：韩片《可能的爱》荣膺洛杉矶影评人协会奖三冠王
-
-韩片《可能的爱》获波士顿影评人协会外语片奖
-
-韩片《可能的爱》跻身《卫报》年度最佳电影榜单前五
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/16/MYH20261216005500038_P1.jpg?w=1200&ssl=1&quality=75" alt="李在明19日将在迈阿密与特朗普举行会谈"></div><p align="center"><em>李在明19日将在迈阿密与特朗普举行会谈</em></p>
-
-韩片《可能的爱》荣膺纽约在线影评人协会奖三冠王
-
-
----
-### 韩国全民AI服务启用 平台故障频出
-
-*2026-12-15 16:01｜全寅庆*
-
-韩联社首尔12月15日电 韩国政府携手民企推出的全民人工智能（AI）服务“大家的AI”启用首日便出现故障。
-
-“大家的AI”由政府携手电信运营商SK电讯、韩国电信（KT）以及IT巨头Kakao联合推出，15日上午10时正式上线。三家公司提供该服务的平台当天均一度出现故障，故障类型包括答案生成有误、信息搜索功能失灵、访问不畅、卡顿等。
-
-当天，社交平台上出现多条反映使用不便、性能欠佳的帖文。有网友还指出，与现有海外AI服务相比，该服务的搜索功能并不具备竞争优势，与其他服务的兼容性也不足。但也有用户给出积极反馈，称不需另行安装专门程序，通过现有平台即可使用。
-
-“大家的AI” 是依托本土AI技术力量，由民企主导研发、政府提供支持的AI服务项目，旨在让AI更便捷地融入全民日常生活。用户可通过手机应用程序、电话、短信、电视等多种方式使用该服务，无论是搜索信息，还是预约、申办公共服务等，都可得到AI的帮助。（完）
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/15/ACK20261215002100881_04_i_P4.jpg?w=1200&ssl=1&quality=75" alt="资料图片：12月14日，韩国政企携手推出的全民人工智能（AI）服务平台——“大家的AI”上线庆祝活动在首尔广津区举行。 韩联社/联合采访团"></div>
-
-资料图片：12月14日，韩国政企携手推出的全民人工智能（AI）服务平台——“大家的AI”上线庆祝活动在首尔广津区举行。 韩联社/联合采访团
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/16/MYH20261216005500038_P1.jpg?w=1200&ssl=1&quality=75" alt="李在明19日将在迈阿密与特朗普举行会谈"></div><p align="center"><em>李在明19日将在迈阿密与特朗普举行会谈</em></p>
-
-
----
 ### 李在明就中国甘肃地震向遇难者家属和受灾民众表慰问
 
 *2026-12-15 15:16｜张黎莉*
@@ -476,9 +436,11 @@ zhanglili456@yna.co.kr
 
 zhanglili456@yna.co.kr
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121614060088100_P2.jpg?w=1200&ssl=1&quality=75" alt="缉毒犬查缉毒品演示"></div><p align="center"><em>缉毒犬查缉毒品演示</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216151133_P2.jpg?w=1200&ssl=1&quality=75" alt="水族馆圣诞主题活动"></div><p align="center"><em>水族馆圣诞主题活动</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121613480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="首尔宫阙陵庙接待游客破2000万"></div><p align="center"><em>首尔宫阙陵庙接待游客破2000万</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216151055_P2.jpg?w=1200&ssl=1&quality=75" alt="首尔宫阙陵庙接待游客破2000万"></div><p align="center"><em>首尔宫阙陵庙接待游客破2000万</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121614060088100_P2.jpg?w=1200&ssl=1&quality=75" alt="缉毒犬查缉毒品演示"></div><p align="center"><em>缉毒犬查缉毒品演示</em></p>
 
 李在明就中国甘肃地震向遇难者家属和受灾民众表慰问
 
@@ -506,9 +468,11 @@ zhanglili456@yna.co.kr
 
 韩国安高官魏圣洛：将力推韩美安全磋商获进展
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121614060088100_P2.jpg?w=1200&ssl=1&quality=75" alt="缉毒犬查缉毒品演示"></div><p align="center"><em>缉毒犬查缉毒品演示</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216151133_P2.jpg?w=1200&ssl=1&quality=75" alt="水族馆圣诞主题活动"></div><p align="center"><em>水族馆圣诞主题活动</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121613480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="首尔宫阙陵庙接待游客破2000万"></div><p align="center"><em>首尔宫阙陵庙接待游客破2000万</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216151055_P2.jpg?w=1200&ssl=1&quality=75" alt="首尔宫阙陵庙接待游客破2000万"></div><p align="center"><em>首尔宫阙陵庙接待游客破2000万</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121614060088100_P2.jpg?w=1200&ssl=1&quality=75" alt="缉毒犬查缉毒品演示"></div><p align="center"><em>缉毒犬查缉毒品演示</em></p>
 
 韩联参议长人选：韩美移交战权条件已很成熟
 
@@ -530,9 +494,11 @@ zhanglili456@yna.co.kr
 
 当地时间12月14日，在美国迈阿密，韩国总统李在明（第一排居中）出席二十国集团（G20）领导人第二十一次峰会并发言。 韩联社/联合采访团（图片严禁转载复制）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121614060088100_P2.jpg?w=1200&ssl=1&quality=75" alt="缉毒犬查缉毒品演示"></div><p align="center"><em>缉毒犬查缉毒品演示</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216151133_P2.jpg?w=1200&ssl=1&quality=75" alt="水族馆圣诞主题活动"></div><p align="center"><em>水族馆圣诞主题活动</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121613480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="首尔宫阙陵庙接待游客破2000万"></div><p align="center"><em>首尔宫阙陵庙接待游客破2000万</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216151055_P2.jpg?w=1200&ssl=1&quality=75" alt="首尔宫阙陵庙接待游客破2000万"></div><p align="center"><em>首尔宫阙陵庙接待游客破2000万</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121614060088100_P2.jpg?w=1200&ssl=1&quality=75" alt="缉毒犬查缉毒品演示"></div><p align="center"><em>缉毒犬查缉毒品演示</em></p>
 
 
 ---
@@ -586,9 +552,11 @@ zhanglili456@yna.co.kr
 
 韩国情报首长人选：推动中方为缓和半岛紧张局势发挥作用
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121614060088100_P2.jpg?w=1200&ssl=1&quality=75" alt="缉毒犬查缉毒品演示"></div><p align="center"><em>缉毒犬查缉毒品演示</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216151133_P2.jpg?w=1200&ssl=1&quality=75" alt="水族馆圣诞主题活动"></div><p align="center"><em>水族馆圣诞主题活动</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121613480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="首尔宫阙陵庙接待游客破2000万"></div><p align="center"><em>首尔宫阙陵庙接待游客破2000万</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216151055_P2.jpg?w=1200&ssl=1&quality=75" alt="首尔宫阙陵庙接待游客破2000万"></div><p align="center"><em>首尔宫阙陵庙接待游客破2000万</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121614060088100_P2.jpg?w=1200&ssl=1&quality=75" alt="缉毒犬查缉毒品演示"></div><p align="center"><em>缉毒犬查缉毒品演示</em></p>
 
 韩行安、文体两部部长人选听证报告获国会通过
 
@@ -640,9 +608,11 @@ lizhengyun@yna.co.kr
 
 lizhengyun@yna.co.kr
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121614060088100_P2.jpg?w=1200&ssl=1&quality=75" alt="缉毒犬查缉毒品演示"></div><p align="center"><em>缉毒犬查缉毒品演示</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216151133_P2.jpg?w=1200&ssl=1&quality=75" alt="水族馆圣诞主题活动"></div><p align="center"><em>水族馆圣诞主题活动</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121613480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="首尔宫阙陵庙接待游客破2000万"></div><p align="center"><em>首尔宫阙陵庙接待游客破2000万</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216151055_P2.jpg?w=1200&ssl=1&quality=75" alt="首尔宫阙陵庙接待游客破2000万"></div><p align="center"><em>首尔宫阙陵庙接待游客破2000万</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121614060088100_P2.jpg?w=1200&ssl=1&quality=75" alt="缉毒犬查缉毒品演示"></div><p align="center"><em>缉毒犬查缉毒品演示</em></p>
 
 
 ---
@@ -736,9 +706,11 @@ lizhengyun@yna.co.kr
 
 韩捷领导人通话高度评价两国签署核电站建设项目合同
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121614060088100_P2.jpg?w=1200&ssl=1&quality=75" alt="缉毒犬查缉毒品演示"></div><p align="center"><em>缉毒犬查缉毒品演示</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216151133_P2.jpg?w=1200&ssl=1&quality=75" alt="水族馆圣诞主题活动"></div><p align="center"><em>水族馆圣诞主题活动</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121613480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="首尔宫阙陵庙接待游客破2000万"></div><p align="center"><em>首尔宫阙陵庙接待游客破2000万</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216151055_P2.jpg?w=1200&ssl=1&quality=75" alt="首尔宫阙陵庙接待游客破2000万"></div><p align="center"><em>首尔宫阙陵庙接待游客破2000万</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121614060088100_P2.jpg?w=1200&ssl=1&quality=75" alt="缉毒犬查缉毒品演示"></div><p align="center"><em>缉毒犬查缉毒品演示</em></p>
 
 
 ---
@@ -786,9 +758,11 @@ lizhengyun@yna.co.kr
 
 韩美国防部门当地时间7日至8日在华盛顿举行核咨商小组第七次会议，重申实现朝鲜无核化是韩美坚定不移的共同目标。 朝鲜劳动党中央委员会总务部长金与正10日发表谈话 ，对该会议结果表示抗议，并主张朝鲜的拥核地位绝对不可侵犯。 朝鲜外务省11日发表声明 ，谴责韩美重申朝鲜无核化目标。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121614060088100_P2.jpg?w=1200&ssl=1&quality=75" alt="缉毒犬查缉毒品演示"></div><p align="center"><em>缉毒犬查缉毒品演示</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216151133_P2.jpg?w=1200&ssl=1&quality=75" alt="水族馆圣诞主题活动"></div><p align="center"><em>水族馆圣诞主题活动</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121613480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="首尔宫阙陵庙接待游客破2000万"></div><p align="center"><em>首尔宫阙陵庙接待游客破2000万</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216151055_P2.jpg?w=1200&ssl=1&quality=75" alt="首尔宫阙陵庙接待游客破2000万"></div><p align="center"><em>首尔宫阙陵庙接待游客破2000万</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121614060088100_P2.jpg?w=1200&ssl=1&quality=75" alt="缉毒犬查缉毒品演示"></div><p align="center"><em>缉毒犬查缉毒品演示</em></p>
 
 
 ---
@@ -808,9 +782,11 @@ lizhengyun@yna.co.kr
 
 金正恩向中国和尼泊尔领导人就山洪灾害致慰问电
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121614060088100_P2.jpg?w=1200&ssl=1&quality=75" alt="缉毒犬查缉毒品演示"></div><p align="center"><em>缉毒犬查缉毒品演示</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216151133_P2.jpg?w=1200&ssl=1&quality=75" alt="水族馆圣诞主题活动"></div><p align="center"><em>水族馆圣诞主题活动</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121613480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="首尔宫阙陵庙接待游客破2000万"></div><p align="center"><em>首尔宫阙陵庙接待游客破2000万</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216151055_P2.jpg?w=1200&ssl=1&quality=75" alt="首尔宫阙陵庙接待游客破2000万"></div><p align="center"><em>首尔宫阙陵庙接待游客破2000万</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121614060088100_P2.jpg?w=1200&ssl=1&quality=75" alt="缉毒犬查缉毒品演示"></div><p align="center"><em>缉毒犬查缉毒品演示</em></p>
 
 
 ---
@@ -836,9 +812,11 @@ lizhengyun@yna.co.kr
 
 据朝中社5月27日报道，朝鲜导弹总局和国防科学院前一日进行了轻型多用途导弹发射系统和多管战术巡航导弹武器系统试验，国务委员会委员长金正恩到场观摩。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121614060088100_P2.jpg?w=1200&ssl=1&quality=75" alt="缉毒犬查缉毒品演示"></div><p align="center"><em>缉毒犬查缉毒品演示</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216151133_P2.jpg?w=1200&ssl=1&quality=75" alt="水族馆圣诞主题活动"></div><p align="center"><em>水族馆圣诞主题活动</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121613480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="首尔宫阙陵庙接待游客破2000万"></div><p align="center"><em>首尔宫阙陵庙接待游客破2000万</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216151055_P2.jpg?w=1200&ssl=1&quality=75" alt="首尔宫阙陵庙接待游客破2000万"></div><p align="center"><em>首尔宫阙陵庙接待游客破2000万</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121614060088100_P2.jpg?w=1200&ssl=1&quality=75" alt="缉毒犬查缉毒品演示"></div><p align="center"><em>缉毒犬查缉毒品演示</em></p>
 
 
 ---
@@ -948,7 +926,7 @@ KOSDAQ开盘报735.38点，较前一交易日上升1.21点。
 
 央行表示，除通过既有国际黄金市场收购黄金之外，此次措施有效实现了黄金收购渠道多元化，持续购入国产黄金是央行的基本方针。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2021%2F12%2F24%2F17%2FPCM20211224000017990_P4.jpg&q=75" alt="资料图片：韩国银行办公楼 韩联社"></div><p align="center"><em>资料图片：韩国银行办公楼 韩联社</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/cms/2021/12/24/17/PCM20211224000017990_P4.jpg?w=1200&ssl=1&quality=75" alt="资料图片：韩国银行办公楼 韩联社"></div><p align="center"><em>资料图片：韩国银行办公楼 韩联社</em></p>
 
 韩7月外储4279.5亿美元 环比增5.9亿美元
 
@@ -974,7 +952,7 @@ KOSDAQ开盘报735.38点，较前一交易日上升1.21点。
 
 韩联社济州12月14日电 韩国济州国际自由城市开发中心（JDC）14日表示，该中心11日在上海与中国绿地集团总部签署加强济州医疗城投资合作的谅解备忘录（MOU），推动长期停滞的项目重回正轨。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2022%2F01%2F20%2FPYH2022012013040005600_P4.jpg&q=75" alt="资料图片：济州国际自由城市开发中心医疗服务中心 韩联社"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2022/01/20/PYH2022012013040005600_P4.jpg?w=1200&ssl=1&quality=75" alt="资料图片：济州国际自由城市开发中心医疗服务中心 韩联社"></div>
 
 资料图片：济州国际自由城市开发中心医疗服务中心 韩联社
 
@@ -984,7 +962,7 @@ KOSDAQ开盘报735.38点，较前一交易日上升1.21点。
 
 济州医疗城位于济州道西归浦市，占地约154万平方米，是集医疗、休养等功能于一体的综合医疗园区。绿地济州自2017年起推动开设外资营利性医院，在韩国引发广泛争议。2019年，济州道撤销医院开设许可，项目此后长期陷入停滞。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F14%2FACK20261214002400881_01_i_P4.jpg&q=75" alt="12月11日，在上海，韩国济州国际自由城市开发中心与中国绿地集团总部签署加强济州医疗城投资合作的谅解备忘录。 济州国际自由城市开发中心供图（图片严禁转载复制）"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/14/ACK20261214002400881_01_i_P4.jpg?w=1200&ssl=1&quality=75" alt="12月11日，在上海，韩国济州国际自由城市开发中心与中国绿地集团总部签署加强济州医疗城投资合作的谅解备忘录。 济州国际自由城市开发中心供图（图片严禁转载复制）"></div>
 
 12月11日，在上海，韩国济州国际自由城市开发中心与中国绿地集团总部签署加强济州医疗城投资合作的谅解备忘录。 济州国际自由城市开发中心供图（图片严禁转载复制）
 
@@ -1004,9 +982,11 @@ lizhengyun@yna.co.kr
 
 KOSDAQ收盘报734.17点，较前一交易日上升26.29点。
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121614060088100_P2.jpg?w=1200&ssl=1&quality=75" alt="缉毒犬查缉毒品演示"></div><p align="center"><em>缉毒犬查缉毒品演示</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216151133_P2.jpg?w=1200&ssl=1&quality=75" alt="水族馆圣诞主题活动"></div><p align="center"><em>水族馆圣诞主题活动</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121613480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="首尔宫阙陵庙接待游客破2000万"></div><p align="center"><em>首尔宫阙陵庙接待游客破2000万</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216151055_P2.jpg?w=1200&ssl=1&quality=75" alt="首尔宫阙陵庙接待游客破2000万"></div><p align="center"><em>首尔宫阙陵庙接待游客破2000万</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121614060088100_P2.jpg?w=1200&ssl=1&quality=75" alt="缉毒犬查缉毒品演示"></div><p align="center"><em>缉毒犬查缉毒品演示</em></p>
 
 
 ---
@@ -1060,9 +1040,11 @@ KOSPI开盘报5163.16点，较前一交易日上升98.84点。
 
 KOSDAQ开盘报722.30点，较前一交易日上升14.42点。
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121614060088100_P2.jpg?w=1200&ssl=1&quality=75" alt="缉毒犬查缉毒品演示"></div><p align="center"><em>缉毒犬查缉毒品演示</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216151133_P2.jpg?w=1200&ssl=1&quality=75" alt="水族馆圣诞主题活动"></div><p align="center"><em>水族馆圣诞主题活动</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121613480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="首尔宫阙陵庙接待游客破2000万"></div><p align="center"><em>首尔宫阙陵庙接待游客破2000万</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216151055_P2.jpg?w=1200&ssl=1&quality=75" alt="首尔宫阙陵庙接待游客破2000万"></div><p align="center"><em>首尔宫阙陵庙接待游客破2000万</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121614060088100_P2.jpg?w=1200&ssl=1&quality=75" alt="缉毒犬查缉毒品演示"></div><p align="center"><em>缉毒犬查缉毒品演示</em></p>
 
 
 ---
@@ -1076,11 +1058,11 @@ KOSDAQ开盘报722.30点，较前一交易日上升14.42点。
 
 “对位研究”预测，明年两家公司竞争将更为白热化。从明年起，HBM4在各家公司销售额中占比有望达到两位数，随着HBM4出货量增加，三星电子在全球市场所占比重有望持续升高。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2026%2F06%2F24%2F85%2FPCM20260624000085990_P4.jpg&q=75" alt="SK海力士和三星电子HBM4 韩联社/SK海力士和三星电子供图（图片严禁转载复制）"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/cms/2026/06/24/85/PCM20260624000085990_P4.jpg?w=1200&ssl=1&quality=75" alt="SK海力士和三星电子HBM4 韩联社/SK海力士和三星电子供图（图片严禁转载复制）"></div>
 
 SK海力士和三星电子HBM4 韩联社/SK海力士和三星电子供图（图片严禁转载复制）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F13%2FACK20261213000700881_01_i_P4.jpg&q=75" alt="2025年第三季度到2026年第三季度全球HBM市场份额，橙色为SK海力士，蓝色为三星电子。 “对位研究”供图（图片严禁转载复制）"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/13/ACK20261213000700881_01_i_P4.jpg?w=1200&ssl=1&quality=75" alt="2025年第三季度到2026年第三季度全球HBM市场份额，橙色为SK海力士，蓝色为三星电子。 “对位研究”供图（图片严禁转载复制）"></div>
 
 2025年第三季度到2026年第三季度全球HBM市场份额，橙色为SK海力士，蓝色为三星电子。 “对位研究”供图（图片严禁转载复制）
 
@@ -1092,19 +1074,31 @@ SK海力士和三星电子HBM4 韩联社/SK海力士和三星电子供图（图�
 
 
 ---
-### 韩贫富差距加剧 上游两成家庭拥有超六成净资产
+### 2026年12月15日韩联社要闻简报
 
-*2026-12-13 15:02｜边龙珠*
+*2026-12-15 17:00｜朴慧润*
 
-韩联社世宗12月13日电 韩国国家数据处13日发布的一份调查结果显示，韩国净资产位居前20%的家庭占整体家庭净资产的65.5%。这显示了财富进一步向高资产群体集中。
+▲李在明G20讲话：以创新与挑战摆脱低增长韩国总统李在明当地时间14日在美国迈阿密出席二十国集团（G20）领导人第二十一次峰会，并发表讲话强调应通过投资创新、鼓励挑战、共享机遇来摆...
 
-据调查，今年（以下均以调查年份为准）净资产（资产减负债）上游20%家庭（五分位）平均净资产为16.2914亿韩元（约合人民币820万元），从2017年至今年的年均增幅达到6.2%，较整体平均增幅（5.2%）高出1个百分点，在五个收入分级中最大。收入上游21%~40%家庭（四分位）的净资产年均增幅为4%，收入下游20%家庭（一分位）为3.4%，收入上游41~60%（三分位）为2.9%，收入下游21~40%（二分位）为2.6%。
+▲李在明G20讲话：以创新与挑战摆脱低增长
 
-同期，五分位的净资产在整体家庭净资产中比重从60%扩大到65.5%。相反，二分位占比从5.3%下降至4.3%，三分位占比从12%下降至9.9%，四分位占比从22.1%下滑至19.9%，一分位占比从0.6%略降至0.5%。
+韩国总统李在明当地时间14日在美国迈阿密出席二十国集团（G20）领导人第二十一次峰会，并发表讲话强调应通过投资创新、鼓励挑战、共享机遇来摆脱低增长局面。
 
-值得一提的是五分位拥有的房地产资产年均增幅6.3%，在五个分位中居首。相反，一、二分位的房地产资产增幅几乎为零。由此推测，房产价格上升对净资产差距扩大产生较大影响。（完）
+▲朝鲜谈及韩美涉核磋商 称将增强核武力量
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2019%2F08%2F22%2F77%2FPCM20190822000177990_P4.jpg&q=75" alt="资料图片 韩联社"></div><p align="center"><em>资料图片 韩联社</em></p>
+朝鲜15日再次提及韩美核咨商小组会议重申“朝鲜无核化”目标一事，声称将持续增强核武力量，并在年底举行的劳动党中央委员会全体会议上具体讨论相关事宜。
+
+▲李在明就中国甘肃地震向遇难者家属和受灾民众表慰问
+
+李在明15日在社交平台X（原推特）发文称，惊悉中国甘肃省发生地震，造成重大人员伤亡，我对此深感痛惜。我谨代表大韩民国政府和国民，向地震遇难者表示深切哀悼，向遇难者家属和受灾居民致以诚挚的慰问。
+
+▲韩联参议长人选：韩美移交战权条件已很成熟
+
+韩国联合参谋本部议长被提名人金圭河15日表示，韩方从美方收回战时作战指挥权（战权）的条件已经很成熟。他表示，韩军一直以来为具备主导执行韩半岛防卫任务的能力而竭尽全力。
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121500950001300_P4.jpg?w=1200&ssl=1&quality=75" alt="当地时间12月14日，在美国迈阿密特朗普国家多拉尔度假村，李在明（居中）出席G20峰会。 韩联社/联合采访团"></div>
+
+当地时间12月14日，在美国迈阿密特朗普国家多拉尔度假村，李在明（居中）出席G20峰会。 韩联社/联合采访团
 
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216151133_P2.jpg?w=1200&ssl=1&quality=75" alt="水族馆圣诞主题活动"></div><p align="center"><em>水族馆圣诞主题活动</em></p>
 

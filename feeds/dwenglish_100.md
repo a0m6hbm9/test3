@@ -2,7 +2,7 @@
 
 *2026-12-16 05:47*
 
-Pretti's killing prompted a nationwide outcry. He was one of several US citizens killed by border patrol agents during President Trump's "Operation Metro Surge."
+Pretti's killing prompted a nationwide outcry. He was one of several people killed by immigration and border patrol agents during President Trump's "Operation Metro Surge."
 
 標籤：News
 
@@ -22,7 +22,7 @@ The remains of 10 miners have been located inside the blast-struck mine in West 
 
 *2026-12-16 04:25*
 
-The Cuban government has not specified if political prisoners are among those who will be allowed out of prison early.
+The Cuban government has not specified if political prisoners are among the people who will be released early.
 
 標籤：News
 
@@ -32,7 +32,7 @@ The Cuban government has not specified if political prisoners are among those wh
 
 *2026-12-15 23:41*
 
-US President Trump said Russia appeared more interested in a peace deal than Ukrainian President Zelenskyy. Meanwhile, Moscow and Kyiv held their biggest prisoner swap since the full-scale invasion in 2022.
+US President Donald Trump said Russia appeared more interested in a peace deal than Ukrainian President Zelenskyy. Meanwhile, Russia and Ukraine held their biggest prisoner swap since the full-scale invasion in 2022.
 
 標籤：News
 
@@ -72,7 +72,7 @@ Each year, tens of thousands of young people in Germany participate in voluntary
 
 *2026-12-15 17:59*
 
-The partial clearance is the upshot of a legal battle lasting years. Authorities deem the Rigaer Strasse 94 squat as a hub for the city's extreme left anarchist scene. More than 50 people were detained in the operation.
+The partial clearance comes after a legal battle that lasted years. Authorities deem the Rigaer Strasse 94 squat as a hub for the city's extreme-left anarchist scene. More than 50 people were detained in the operation.
 
 標籤：News
 
@@ -82,7 +82,7 @@ The partial clearance is the upshot of a legal battle lasting years. Authorities
 
 *2026-12-15 17:16*
 
-The White House has posted a 'Doral Declaration' as the G20 summit winds down in Miami, with much of it focusing on the potential of artificial intelligence, referred in the text as "Super Intelligence." DW has more.
+The White House has posted a "Doral Declaration" as the G20 summit coincluded in Miami, with much of it focusing on the potential of artificial intelligence, referred in the text as "Super Intelligence." DW has more.
 
 標籤：News
 

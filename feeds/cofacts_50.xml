@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title><![CDATA[Cofacts 真的假的]]></title>
-  <updated>2026-12-16T06:09:50.476000+00:00</updated>
+  <updated>2026-12-16T06:19:42.801000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,19 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/cofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/18la61575fe2q</id>
+    <title><![CDATA[https://www.facebook.com/share/v/1N7U728eXJ/]]></title>
+    <updated>2026-12-16T06:19:42.801000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>https://www.facebook.com/share/v/1N7U728eXJ/
+</p>]]></content>
+    <link href="https://cofacts.tw/article/18la61575fe2q"/>
+    <summary><![CDATA[https://www.facebook.com/share/v/1N7U728eXJ/]]></summary>
+    <published>2026-12-16T06:19:42.801000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/1vajag8in675r</id>
     <title><![CDATA[https://youtube.com/shorts/h6mnI_oZdbE?si=lhKMCf-yEqR4GwAH]]></title>
@@ -1077,24 +1090,5 @@
     <link href="https://cofacts.tw/article/KTkDeaIBEY7yIwhpjLHd"/>
     <summary><![CDATA[5:16]]></summary>
     <published>2026-12-15T09:23:25.502000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/33a7d8lbd9y9l</id>
-    <title><![CDATA[活動專員：徐惠如 (如如]]></title>
-    <updated>2026-12-15T09:13:53.036000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>活動專員：徐惠如 (如如
-</p>
-<p>📲活動專員 LINE ID :lulutzu0613
-</p>
-<p>📲活動專員 LINE 連結 : https://line.me/ti/p/-vz-74xrya
-</p>
-<p>加入後，記得傳個貼圖打聲招呼，並告訴專員您的臉書名稱，方便為您核對資料❤️
-</p>]]></content>
-    <link href="https://cofacts.tw/article/33a7d8lbd9y9l"/>
-    <summary><![CDATA[活動專員：徐惠如 (如如]]></summary>
-    <published>2026-12-15T09:13:53.036000+00:00</published>
   </entry>
 </feed>
