@@ -15,7 +15,9 @@ import xml.etree.ElementTree as ET
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from feed_clean import (  # noqa: E402
+    atom_cdata_normalize,
     atomic_write_text,
+    plaintext_html,
     CROSSDUP_MIN_COUNT,
     CROSSDUP_MIN_RATIO,
     CROSSDUP_SLUGS,
@@ -296,7 +298,9 @@ def _clean_article_lines(slug, lines, drop_srcs, drop_texts=frozenset()):
     # 用戶定版（2026-12-14）：頁尾署名行唔再保留，遷移時直接剔走（新生成器唔再 append）；
     # 廣告段喺正文 body 入面（AD_DIVIDER 之前）唔受影響，照保留
     tail = [l for l in tail if not ATTR_LINE_RE.match(l)]
-    return result + tail
+    # plaintext 化（用戶 2026-12-16 要求）：MD 行內嘅 &quot; &#x27; &amp; 同 URL query 還原原文，
+    # 只留 HTML 合法性必需嘅轉義
+    return [plaintext_html(l) for l in result + tail]
 
 
 def _article_link(lines):
@@ -489,7 +493,7 @@ def _clean_rss(slug, path):
 
     def _put(m):
         idx = int(m.group(1))
-        cleaned = clean_article_html(slug, items_html[idx], drop_srcs=drop_srcs, drop_texts=drop_texts)
+        cleaned = plaintext_html(clean_article_html(slug, items_html[idx], drop_srcs=drop_srcs, drop_texts=drop_texts))
         if items_cdata[idx]:
             # Atom CDATA 內容寫返 CDATA（唔好 escape 做 &lt;，同生成器 _atom_cdata 一致；
             # 2026-12-14 全量遷移實測揪出：escaped 輸出會令 raw XML 變爛＋&amp; 雙重編碼）
@@ -516,6 +520,7 @@ def _clean_rss(slug, path):
     raw = re.sub(r"(<description>)(.*?)(</description>)", _clean_desc, raw, flags=re.S)
     if "<content:encoded>" in raw:
         raw = unescape_feed_xml(raw)
+    raw = atom_cdata_normalize(raw)
     raw = raw.replace("\ufffd", "")
     ET.fromstring(raw)
     atomic_write_text(path, raw)

@@ -983,6 +983,93 @@ def _trim_trailing_headlines(body):
     return body[:cut].rstrip(), removed
 
 
+_HTML5_ENTITY_NAMES = frozenset(k.rstrip(";").casefold() for k in html_mod.entities.html5)
+_ATTR_PAIR_RE = re.compile(r"""([a-zA-Z_:][-a-zA-Z0-9_:.]*)(\s*=\s*)("([^"]*)"|'([^']*)')""")
+_TAG_SPLIT_RE = re.compile(r"(<[^>]*>)")
+
+
+def _amp_is_ambiguous(s, i):
+    """s[i] == '&'：解碼後呢個 & 會唔會俾瀏覽器當 character reference？
+    係就保留 &amp;（HTML 合法性必需），否則出返裸 &（用戶 2026-12-16 要求：可讀原文）。"""
+    n = len(s)
+    j = i + 1
+    if j >= n:
+        return False
+    if s[j] == "#":
+        return True
+    k = j
+    while k < n and s[k].isalnum():
+        k += 1
+    if k == j:
+        return False
+    name = s[j:k].casefold()
+    # legacy 實體可以無分號（&copy &amp 等），任何前綴中招都保守 escape
+    for end in range(1, len(name) + 1):
+        if name[:end] in _HTML5_ENTITY_NAMES:
+            return True
+    return False
+
+
+def _plaintext_amp(s):
+    if "&" not in s:
+        return s
+    out = []
+    last = 0
+    for i, ch in enumerate(s):
+        if ch == "&" and _amp_is_ambiguous(s, i):
+            out.append(s[last:i])
+            out.append("&amp;")
+            last = i + 1
+    if not last:
+        return s
+    out.append(s[last:])
+    return "".join(out)
+
+
+def plaintext_text(text):
+    """文字節點 plaintext 化：解晒 HTML 實體（&quot; &#x27; &amp; 等），
+    只保留 HTML 合法性必需嘅 <（同睇落似實體嘅 &）轉義。"""
+    s = html_mod.unescape(text or "")
+    s = _plaintext_amp(s)
+    # 最後先轉義裸 <（HTML 必需）；排喺 & 處理之後，避免啱啱加嘅 &lt; 俾人再 escape 一次
+    if "<" in s:
+        s = s.replace("<", "&lt;")
+    return s
+
+
+def _plaintext_attr(raw):
+    return _plaintext_amp(html_mod.unescape(raw or ""))
+
+
+def _rewrite_attr_pair(m):
+    name, eq = m.group(1), m.group(2)
+    raw = m.group(4) if m.group(4) is not None else m.group(5)
+    v = _plaintext_attr(raw)
+    if '"' not in v:
+        return name + eq + '"' + v + '"'
+    if "'" not in v:
+        return name + eq + "'" + v + "'"
+    return name + eq + '"' + v.replace('"', "&quot;") + '"'
+
+
+def plaintext_html(html_text):
+    """成段 HTML fragment plaintext 化：文字節點、屬性值、圖片 URL 全部還原做原文，
+    只保留 HTML 合法性必需嘅轉義（文字 <、屬性引號、似實體嘅 &）。
+    feed 標題／內文／圖說／圖片 URL 喺輸出前全部經呢度（用戶 2026-12-16 要求）。"""
+    if not html_text:
+        return html_text
+    parts = _TAG_SPLIT_RE.split(html_text)
+    out = []
+    for idx, part in enumerate(parts):
+        if idx % 2 == 0:
+            out.append(plaintext_text(part))
+        elif part.startswith("</") or part.startswith("<!") or part.startswith("<?"):
+            out.append(part)
+        else:
+            out.append(_ATTR_PAIR_RE.sub(_rewrite_attr_pair, part))
+    return "".join(out)
+
+
 _ALT_ATTR_RE = re.compile(r"\s+alt\s*=\s*(\"[^\"]*\"|'[^']*'|[^\s>]+)", re.I)
 _IMG_TAG_RE = re.compile(r"<img\b[^>]*/?>", re.I)
 _CAPTION_PARA_RE = re.compile(r"<p\b[^>]*>\s*<em>([^<]+)</em>\s*</p\s*>", re.I)
@@ -1385,6 +1472,25 @@ def unescape_feed_xml(xml_text):
         return "<" + tag + ">" + unescaped + "</" + tag + ">"
 
     return _CDATA_TARGETS_RE.sub(_conv, xml_text)
+
+
+_ATOM_TEXT_ELEM_RE2 = re.compile(r"<(content|summary|title|id|name|subtitle)(\b[^>]*)?>(.*?)</\1>", re.S)
+
+
+def atom_cdata_normalize(xml_text):
+    """Atom 文字元素 plaintext／CDATA 化（用戶 2026-12-16 要求）：
+    title／subtitle／id／name／summary／content 有實體轉義嘅，還原做原文再包 CDATA；
+    已經係 CDATA 嘅元素原封不動（避免二次解碼）。feedgen 輸出同舊檔遷移共用呢一份。"""
+    def _repl(m):
+        inner = m.group(3)
+        if inner.lstrip().startswith("<![CDATA["):
+            return m.group(0)
+        if not _ENTITY_RE.search(inner):
+            return m.group(0)
+        payload = html_mod.unescape(inner).replace("]]>", "]]]]><![CDATA[>")
+        return "<" + m.group(1) + (m.group(2) or "") + "><![CDATA[" + payload + "]]></" + m.group(1) + ">"
+
+    return _ATOM_TEXT_ELEM_RE2.sub(_repl, xml_text)
 
 
 def atomic_write_text(path, text):

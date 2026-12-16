@@ -23,10 +23,10 @@ from urllib.parse import quote as urlquote, urljoin, urlsplit
 from bs4 import BeautifulSoup
 from feedgen.feed import FeedGenerator
 
-from feed_clean import (absolutize_url, atomic_write_text, clean_article_html, clean_text_line,
-                        clean_title, dedup_items, dedupe_by_link, dedupe_by_title_date, filter_substance,
-                        img_identity, md_url_encode, og_text, parse_date,
-                        unescape_text_deep)
+from feed_clean import (absolutize_url, atom_cdata_normalize, atomic_write_text, clean_article_html,
+                        clean_text_line, clean_title, dedup_items, dedupe_by_link, dedupe_by_title_date,
+                        filter_substance, img_identity, md_url_encode, og_text, parse_date,
+                        plaintext_html, plaintext_text, unescape_text_deep)
 from rss_imageopt import (favicon_url, normalize_original_url, optimize_image_quality,
                           wsrv_base_url, wsrv_base_url_raw)
 from _concurrency import detect_cpu_cores, worker_count
@@ -1258,18 +1258,12 @@ def _escape_alt_attr(s):
     return html_mod.escape(s, quote=True).replace("&#x27;", "'")
 
 
-_ATOM_TEXT_ELEM_RE = re.compile(r"<(content|summary|title)(\b[^>]*)?>(.*?)</\1>", re.S)
+_ATOM_TEXT_ELEM_RE = re.compile(r"<(content|summary|title|id|name|subtitle)(\b[^>]*)?>(.*?)</\1>", re.S)
 
 
 def _atom_cdata(xml_text):
-    # feedgen 預設將 content/title/summary 轉義做 &lt;p&gt; 咁，raw XML 入面中文要撳大先睇得明；
-    # 轉做 CDATA（還原一次轉義）之後 raw 檔直接讀到 HTML＋中文，reader 解析結果完全一樣。
-    # payload 入面嘅 ]]> 要拆段（]]]]><![CDATA[>）先唔會穿爆 CDATA。
-    def _repl(m):
-        payload = html_mod.unescape(m.group(3)).replace("]]>", "]]]]><![CDATA[>")
-        return "<" + m.group(1) + (m.group(2) or "") + "><![CDATA[" + payload + "]]></" + m.group(1) + ">"
-
-    return _ATOM_TEXT_ELEM_RE.sub(_repl, xml_text)
+    # 共用 feed_clean.atom_cdata_normalize（clean_feeds 遷移用同一份，避免兩套邏輯）
+    return atom_cdata_normalize(xml_text)
 
 
 _BLOCK_EXPAND_RE = re.compile(r"(</?(?:p|div|hr|ul|ol|li|blockquote|h[1-6]|table|thead|tbody|tr|td|th|figure|figcaption|section|article|pre)\b[^>]*>)", re.I)
@@ -1392,7 +1386,9 @@ def build_feed(ctx, items, hd=False):
             body = "<p>請到原文閱讀全文。</p>"
         # 用戶定版（2026-12-14）：唔再 append 頁尾署名段落入文章；來源廣告（AD_DIVIDER 段）
         # 係正文一部分保留喺文末，授權資料只留喺 feed 級 description 同 README 索引
-        fe.content(_expand_html_blocks(_xml_img_captions(body)), type="html")
+        # plaintext 化：內容入面嘅 &quot; &#x27; &amp;（尤其圖片 URL query）還原做原文，
+        # 只留 HTML 合法性必需嘅轉義（用戶 2026-12-16 要求）
+        fe.content(_expand_html_blocks(plaintext_html(_xml_img_captions(body))), type="html")
         if it["summary"]:
             fe.summary(it["summary"])
     return fg
@@ -1419,8 +1415,8 @@ def build_markdown(ctx, items, hd=False):
             else:
                 meta.append("更新：" + _src_upd.strftime("%Y-%m-%d"))
         if it["author"]:
-            meta.append(it["author"])
-        lines.append("### " + it["title"])
+            meta.append(plaintext_text(it["author"]))
+        lines.append("### " + plaintext_text(it["title"]))
         if meta:
             lines.append("")
             lines.append("*" + "｜".join(meta) + "*")
@@ -1454,11 +1450,11 @@ def build_markdown(ctx, items, hd=False):
                             if alt_txt not in _seen_caption_alts and alt_txt not in _body_para_texts:
                                 _seen_caption_alts.add(alt_txt)
                                 _img_html += '<p align="center"><em>' + html_mod.escape(alt_txt) + "</em></p>"
-                            lines.append(_img_html)
+                            lines.append(plaintext_html(_img_html))
                         else:
                             # 冇 alt 就唔好加字：用同一跨平台 HTML 置中出圖（唔加 alt 屬性、
                             # 唔加圖說），唔好 invent「圖片」呢類假替代文字（I2，2026-12-14）
-                            lines.append('<div align="center"><img src="' + md_url_encode(img_src) + '"></div>')
+                            lines.append(plaintext_html('<div align="center"><img src="' + md_url_encode(img_src) + '"></div>'))
                 else:
                     text = clean_text_line(el.get_text(" ", strip=True))
                     if text and not is_junk_text(text):
@@ -1475,7 +1471,7 @@ def build_markdown(ctx, items, hd=False):
         if it.get("tags"):
             # 標籤放文章尾（頁尾行之前），唔再喺頂部 meta
             lines.append("")
-            lines.append("標籤：" + "、".join(it["tags"]))
+            lines.append("標籤：" + "、".join(plaintext_text(t) for t in it["tags"]))
         # 用戶定版（2026-12-14）：MD 唔再 append 頁尾署名行；廣告段保留喺正文末，標籤行係最後一行
         lines.append("")
     return "\n".join(lines)

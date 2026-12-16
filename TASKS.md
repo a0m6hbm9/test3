@@ -378,3 +378,12 @@
 - unnews 影片頁實證：JW 播放器控制字逐段入正文（Video 3／4、Seek 10 seconds backwards／forward、00:00 / 39:08、Mute、Volume control、Settings、Turn on Picture in picture、Show Full screen、Play video、Share、Loading），另有「下載適用於您的 iOS 或 Android 設備的聯合國新聞應用程序」（`<a>` 令文字化後多空格，舊規則失效）同 Jina 將站頭導航＋標題＋播放器撈入同一 `<p>` 嘅個案（「跳至主要內容/導航 … 訂閱 … Play video」）。
 - 修復：全域 `_GLOBAL_JUNK_TEXT_RE` 加播放器控制字（只 match 整段完全相符，內文提到 Video 3／share 唔受影響）；unnews JUNK_TEXT 加分享列（Weibo Twitter 打印 電子郵件）、日期＋欄目行、音頻播放器行、`下載適用於您的…聯合國新聞應用程序` 寬鬆前綴、`播放 video` 字樣；`clean_article_html` 對 unnews 加站頭前綴剝除。
 - 模擬 100 篇 unnews：播放器／站頭殘留 100→0。211 測試 OK（新增 PlayerUiJunkTests、UnnewsHeaderGlueTests 5 個）。
+
+### 第十二輪（2026-12-16）：feeds 全面去 HTML 轉義（CDATA／plaintext 化）
+
+- 用戶新要求：XML／Atom／Markdown feeds 嘅（feed＋圖片）（標題／內文／上下文／URL）都唔可以有 HTML 轉義或其他編碼，要 CDATA 化／plaintext 化。
+- 現狀審計（328 XML＋328 MD）：entry 標題已 0 實體；CDATA 內容仍有 304,076 個實體（`&amp;` 303,696——主要係 wsrv 圖片 URL query；`&gt;` 316、`&quot;` 48、`&lt;` 16）；MD 有 788 個（`&quot;` 348、`&#x27;` 320、`&amp;` 120，全部喺 alt／圖說 HTML）；CDATA 外 3,292 個 `&amp;` 喺 `<id>`／`<link href>`。
+- 新增 `feed_clean.plaintext_html()`：文字節點＋屬性值＋URL 全部 `html.unescape` 還原做原文，只保留 **HTML 合法性必需** 嘅轉義——文字 `<`、屬性引號（有 `"` 冇 `'` 就自動改用單引號包）、同「解碼後會變 character reference」嘅 `&`（用 `html.entities.html5` 全表＋legacy 無分號前綴判斷，`AT&T`、`?w=800&ssl=1` 呢類保持裸 `&`）。裸 `<`／`>` 文字、`&quot;`、`&#x27;`、`&gt;` 全部唔再出實體。
+- 接線：`_engine.build_feed` 內容（連 `_xml_img_captions` 圖說）同 `build_markdown` 標題／meta／作者／圖片行／圖說／標籤全部經 plaintext；`clean_feeds._clean_article_lines` MD 行同步。
+- `_atom_cdata` 升級做 `feed_clean.atom_cdata_normalize()`（跳過已 CDATA 元素、避免二次解碼），覆蓋元素擴至 `content|summary|title|id|name|subtitle`；`_engine` delegate、`clean_feeds` XML 遷移路徑共用同一份。`<id>` 有 `&` 都 CDATA 化。淨低 `<link href>`／`<category term>` 呢類 **XML 屬性** 必須用 `&amp;`（XML 規格唔准 CDATA／裸 `&` 落屬性），reader 會自動解碼。
+- 實測 cna（MAX_ITEMS=3）＋8world legacy 遷移：XML CDATA 內外 0 實體、MD／HD 0 實體、圖片 URL 全部裸 `&`（`wsrv.nl/?n=-1&we&w=800&output=webp...`）、id／name／subtitle CDATA。214 測試 OK（新增 PlaintextOutputTests 3 個）。

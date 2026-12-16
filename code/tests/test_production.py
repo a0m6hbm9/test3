@@ -3690,3 +3690,70 @@ class UnnewsHeaderGlueTests(unittest.TestCase):
         for junk in ("Weibo", "2026年12月15日 经济发展", "下载适用于您的"):
             self.assertNotIn(junk, out)
         self.assertIn("正文內容", out)
+
+
+class PlaintextOutputTests(unittest.TestCase):
+    def _ctx(self):
+        import _engine
+        return _engine.Ctx(slug="demo", source="示範媒體", site_name="示範", source_url="https://e.com",
+                           license="CC", log_fn=lambda i, m: None)
+
+    def test_atom_cdata_covers_id_name_subtitle(self):
+        try:
+            import _engine
+        except Exception:
+            self.skipTest("_engine deps not installed")
+        xml = ('<feed><subtitle>A &amp; B</subtitle>'
+               '<id>https://e.com/?a=1&amp;b=2</id>'
+               '<author><name>A &amp; B</name></author>'
+               "<title><![CDATA[X]]></title></feed>")
+        out = _engine._atom_cdata(xml)
+        self.assertIn("<subtitle><![CDATA[A & B]]></subtitle>", out)
+        self.assertIn("<id><![CDATA[https://e.com/?a=1&b=2]]></id>", out)
+        self.assertIn("<name><![CDATA[A & B]]></name>", out)
+
+    def _item(self, ctx):
+        from datetime import datetime, timezone
+        import _engine
+        return _engine.make_item(
+            ctx, '標題 &quot;Q&quot;', "https://e.com/1?a=1&b=2",
+            published=datetime(2026, 12, 16, tzinfo=timezone.utc),
+            author="作者&#x27;s",
+            content_html=('<p>He said &quot;hi&quot; &amp; left &#x27;now&#x27;.</p>'
+                          '<p><img src="https://e.com/a.jpg?w=800&amp;ssl=1" '
+                          'alt="He said &quot;hi&quot; &amp; left"></p>'
+                          "<p>正文內容，講述今日發生嘅新聞事件，長度足夠二十個字以上。</p>"),
+            summary="", tags=("C&amp;D",))
+
+    def test_build_feed_plaintext_content_and_urls(self):
+        try:
+            import re
+            import _engine
+        except Exception:
+            self.skipTest("_engine deps not installed")
+        ctx = self._ctx()
+        it = self._item(ctx)
+        xml = _engine._atom_cdata(_engine.build_feed(ctx, [it]).atom_str(pretty=True).decode("utf-8"))
+        cd = re.search(r"<content[^>]*><!\[CDATA\[(.*?)\]\]></content>", xml, re.S).group(1)
+        self.assertNotIn("&quot;", cd)
+        self.assertNotIn("&#x27;", cd)
+        self.assertNotIn("&amp;", cd.replace("&amp;copy;", ""))
+        self.assertIn('He said "hi" & left \'now\'.', cd)
+        self.assertIn("https://e.com/a.jpg?w=800&ssl=1", cd)
+        # entry id 有 & 都要 CDATA 化
+        self.assertIn("<id><![CDATA[https://e.com/1?a=1&b=2]]></id>", xml)
+
+    def test_build_markdown_plaintext_alt_and_url(self):
+        try:
+            import _engine
+        except Exception:
+            self.skipTest("_engine deps not installed")
+        ctx = self._ctx()
+        it = self._item(ctx)
+        md = _engine.build_markdown(ctx, [it])
+        self.assertNotIn("&quot;", md)
+        self.assertNotIn("&#x27;", md)
+        self.assertNotIn("&amp;", md.replace("&amp;copy;", ""))
+        self.assertIn("src=\"https://e.com/a.jpg?w=800&ssl=1\"", md)
+        self.assertIn("""alt='He said "hi" & left'""", md)
+        self.assertIn('### 標題 "Q"', md)
