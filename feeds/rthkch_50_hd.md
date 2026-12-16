@@ -1,3 +1,21 @@
+### 俄烏互換俘虜第二日各交換502人　威特科夫及庫什納到場監督
+
+*2026-12-17 04:18*
+
+added by RTHK
+
+俄烏互換俘虜第二日各交換502人 威特科夫及庫什納到場監督
+
+2026-12-17 HKT 04:18
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881819_1_20261217014834.jpg?w=1200&ssl=1&quality=75" alt="烏克蘭方面證實，在為期兩天的行動中，共有1002名烏方被俘虜人員返回烏克蘭。（路透社）"></div>
+
+烏克蘭方面證實，在為期兩天的行動中，共有1002名烏方被俘虜人員返回烏克蘭。（路透社）
+
+俄羅斯和烏克蘭互換俘虜行動進入第二日，雙方各交換502人。 俄羅斯國防部表示，502名俄羅斯被俘虜軍人，昨日獲釋並從烏克蘭控制區返回，同時有502名烏方被俘虜人員移交給烏方。 烏克蘭人民公僕黨議會黨團主席阿拉哈米亞亦表示，在為期兩天的行動中，共有1002名烏方被俘虜人員返回烏克蘭。他又透露，雙方已就今年年底前再次各向對方移交約700人初步達成共識。 互換俘虜行動，在白俄羅斯戈梅利州的新古塔檢查站進行，美國總統特朗普的特使威特科夫、女婿庫什納，到場監督。白俄羅斯、俄羅斯、烏克蘭和美國，亦在檢查站舉行四方會談。 編輯：盧曉珊
+
+
+---
 ### 外交部副部長華春瑩將再度出任新聞發言人
 
 *2026-12-17 03:16*
@@ -6,7 +24,7 @@ added by RTHK
 
 2026-12-17 HKT 03:16
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881822_1_20261217025134.jpg&q=75" alt="國務院新聞辦公室的中央國家機關和地方2027年新聞發言人名錄，外交部副部長華春瑩將再度出任新聞發言人。（港台圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881822_1_20261217025134.jpg?w=1200&ssl=1&quality=75" alt="國務院新聞辦公室的中央國家機關和地方2027年新聞發言人名錄，外交部副部長華春瑩將再度出任新聞發言人。（港台圖片）"></div>
 
 國務院新聞辦公室的中央國家機關和地方2027年新聞發言人名錄，外交部副部長華春瑩將再度出任新聞發言人。（港台圖片）
 
@@ -24,7 +42,7 @@ added by RTHK
 
 2026-12-17 HKT 02:08
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881818_1_20261217014655.jpg&q=75" alt="以色列國防軍的聲明說，對事件表示遺憾，會立即調查，並向聯合國提出協助救治和轉移傷者。（路透社）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881818_1_20261217014655.jpg?w=1200&ssl=1&quality=75" alt="以色列國防軍的聲明說，對事件表示遺憾，會立即調查，並向聯合國提出協助救治和轉移傷者。（路透社）"></div>
 
 以色列國防軍的聲明說，對事件表示遺憾，會立即調查，並向聯合國提出協助救治和轉移傷者。（路透社）
 
@@ -42,7 +60,7 @@ added by RTHK
 
 2026-12-17 HKT 01:09
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881815_1_20261217010922.jpg&q=75" alt="會寧縣已接收帳篷、暖爐、棉被、折疊床等19000多件物資。（新華社資料圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881815_1_20261217010922.jpg?w=1200&ssl=1&quality=75" alt="會寧縣已接收帳篷、暖爐、棉被、折疊床等19000多件物資。（新華社資料圖片）"></div>
 
 會寧縣已接收帳篷、暖爐、棉被、折疊床等19000多件物資。（新華社資料圖片）
 
@@ -60,7 +78,7 @@ added by RTHK
 
 2026-12-17 HKT 00:48
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881814_1_20261217004841.jpg&q=75" alt="港鐵說，黃大仙站職員亦曾接到乘客報告，指事發時見到一個充電池冒煙，會詳細調查有關情況。（港台圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881814_1_20261217004841.jpg?w=1200&ssl=1&quality=75" alt="港鐵說，黃大仙站職員亦曾接到乘客報告，指事發時見到一個充電池冒煙，會詳細調查有關情況。（港台圖片）"></div>
 
 港鐵說，黃大仙站職員亦曾接到乘客報告，指事發時見到一個充電池冒煙，會詳細調查有關情況。（港台圖片）
 
@@ -78,7 +96,7 @@ added by RTHK
 
 2026-12-17 HKT 00:28
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881813_1_20261217002844.jpg&q=75" alt="泰國為詩麗吉王太后舉行葬禮，泰國王室成員及多國王室成員和政要出席。（新華社）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881813_1_20261217002844.jpg?w=1200&ssl=1&quality=75" alt="泰國為詩麗吉王太后舉行葬禮，泰國王室成員及多國王室成員和政要出席。（新華社）"></div>
 
 泰國為詩麗吉王太后舉行葬禮，泰國王室成員及多國王室成員和政要出席。（新華社）
 
@@ -96,7 +114,7 @@ added by RTHK
 
 2026-12-16 HKT 23:36
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881810_1_20261216233429.jpg&q=75" alt="標普全球公布，美國12月綜合PMI初值跌至51.3，反映商業活動擴張步伐減慢。（法新社資料圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881810_1_20261216233429.jpg?w=1200&ssl=1&quality=75" alt="標普全球公布，美國12月綜合PMI初值跌至51.3，反映商業活動擴張步伐減慢。（法新社資料圖片）"></div>
 
 標普全球公布，美國12月綜合PMI初值跌至51.3，反映商業活動擴張步伐減慢。（法新社資料圖片）
 
@@ -114,7 +132,7 @@ added by RTHK
 
 2026-12-16 HKT 23:25
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881809_1_20261216232437.jpg&q=75" alt="美國11月工業生產按月跌0.1%，跌幅比10月收窄0.3個百分點，但市場原先估計升0.1%。（法新社資料圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881809_1_20261216232437.jpg?w=1200&ssl=1&quality=75" alt="美國11月工業生產按月跌0.1%，跌幅比10月收窄0.3個百分點，但市場原先估計升0.1%。（法新社資料圖片）"></div>
 
 美國11月工業生產按月跌0.1%，跌幅比10月收窄0.3個百分點，但市場原先估計升0.1%。（法新社資料圖片）
 
@@ -132,7 +150,7 @@ added by RTHK
 
 2026-12-16 HKT 23:14
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881808_1_20261216231443.jpg&q=75" alt="習近平星期二晚與美國總統特朗普會談和晚宴。（路透社）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881808_1_20261216231443.jpg?w=1200&ssl=1&quality=75" alt="習近平星期二晚與美國總統特朗普會談和晚宴。（路透社）"></div>
 
 習近平星期二晚與美國總統特朗普會談和晚宴。（路透社）
 
@@ -150,7 +168,7 @@ added by RTHK
 
 2026-12-16 HKT 23:12
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881807_1_20261216231207.jpg&q=75" alt="11月訪日外國遊客較去年同期增長3% 內地旅客連跌十二個月"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881807_1_20261216231207.jpg?w=1200&ssl=1&quality=75" alt="11月訪日外國遊客較去年同期增長3% 內地旅客連跌十二個月"></div>
 
 日本政府公布，11月訪日外國遊客數目較去年同期增長3%，達到大約362萬人次，創11月新高。 日本國家旅遊局指出，正值秋季賞楓旺季，11月來自中國以外多個地區的訪日遊客數目依然強勁，按國家或地區劃分，韓國錄得96萬7700人次，按年增長超過一成七，台灣旅客以60萬700人次排第二，增長近一成一，內地旅客按年跌近四成，只有34萬400人次，連跌十二個月。 日本政府的目標在2030年前，把全年外國遊客數目增至6000萬人次。 編輯：許敬軒
 
@@ -166,7 +184,7 @@ added by RTHK
 
 2026-12-16 HKT 22:47
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881806_1_20261216225705.jpg&q=75" alt="立法會議員參觀騰雲香港科創集群加速器和國家（中關村）火炬科創學院香港分院，並與初創企業代表交流。（政府新聞處）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881806_1_20261216225705.jpg?w=1200&ssl=1&quality=75" alt="立法會議員參觀騰雲香港科創集群加速器和國家（中關村）火炬科創學院香港分院，並與初創企業代表交流。（政府新聞處）"></div>
 
 立法會議員參觀騰雲香港科創集群加速器和國家（中關村）火炬科創學院香港分院，並與初創企業代表交流。（政府新聞處）
 
@@ -184,7 +202,7 @@ added by RTHK
 
 2026-12-16 HKT 22:45
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881805_1_20261216225522.jpg&q=75" alt="盧寵茂視察瑪麗醫院新大樓臨床設施準備工作。（政府新聞處）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881805_1_20261216225522.jpg?w=1200&ssl=1&quality=75" alt="盧寵茂視察瑪麗醫院新大樓臨床設施準備工作。（政府新聞處）"></div>
 
 盧寵茂視察瑪麗醫院新大樓臨床設施準備工作。（政府新聞處）
 
@@ -202,7 +220,7 @@ added by RTHK
 
 2026-12-16 HKT 22:43
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881804_1_20261216230111.jpg&q=75" alt="香港日本語教育研究會於網頁上作出告。（研究會網頁）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881804_1_20261216230111.jpg?w=1200&ssl=1&quality=75" alt="香港日本語教育研究會於網頁上作出告。（研究會網頁）"></div>
 
 香港日本語教育研究會於網頁上作出告。（研究會網頁）
 
@@ -220,7 +238,7 @@ added by RTHK
 
 2026-12-16 HKT 22:42
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881803_1_20261216230209.jpg&q=75" alt="基金在研究後提出一系列建議。（港台圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881803_1_20261216230209.jpg?w=1200&ssl=1&quality=75" alt="基金在研究後提出一系列建議。（港台圖片）"></div>
 
 基金在研究後提出一系列建議。（港台圖片）
 
@@ -835,19 +853,3 @@ added by RTHK
 男子在明愛醫院被尋回，頭部、手部及腳部擦傷。（港台圖片）
 
 一名在荃灣失蹤的54歲男子已被尋回，警方指案件沒有可疑。 該名男子前日在西樓角路最後露面後失蹤，家人之後報案。他今日在明愛醫院被尋回，頭部、手部及腳部擦傷。 編輯：譚佩貞
-
-
----
-### 滬股反覆偏軟　創業板指數高收逾1%
-
-*2026-12-16 15:13*
-
-added by RTHK
-
-2026-12-16 HKT 15:13
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881753_1_20261216150830.jpg&q=75" alt="上證指數反覆偏軟，收報3622點，跌5點，跌幅0.15%。（港台圖片）"></div>
-
-上證指數反覆偏軟，收報3622點，跌5點，跌幅0.15%。（港台圖片）
-
-內地股市個別發展。自動化設備、人形機器人、通信設備等股份上升；旅遊及酒店、零售、影視院線等股份向下。 上證指數反覆偏軟，收報3622點，跌5點，跌幅0.15%。 深證成份指數報10806點，升34點，升幅0.32%。 創業板指數報2359點，升30點，升幅1.29%。 編輯：宋家樑

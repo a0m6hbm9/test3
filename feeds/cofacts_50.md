@@ -1,3 +1,11 @@
+### 賴清德涉嫌賭博、博壞博、詐欺罪＇、流氓黑道
+
+*2026-12-16 20:27｜Cofacts 真的假的（社群查核資料）*
+
+賴清德涉嫌賭博、博壞博、詐欺罪＇、流氓黑道
+
+
+---
 ### https://www.facebook.com/share/r/1KSi3wDBks/?mibextid=wwXIfr
 
 *2026-12-16 18:51｜Cofacts 真的假的（社群查核資料）*
@@ -861,11 +869,3 @@ https://youtube.com/shorts/szSSjN-Pfa4?si=-2So1BIDLDc7BufP
 *2026-12-16 00:04｜Cofacts 真的假的（社群查核資料）*
 
 黃Ｏ耘您好，玉山人壽保單號碼1778****0133之保險費通知單，請詳https://esunlife.co/ncsr/a/k08diq
-
-
----
-### https://www.facebook.com/share/v/19nhEgfngK/
-
-*2026-12-15 23:48｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/v/19nhEgfngK/

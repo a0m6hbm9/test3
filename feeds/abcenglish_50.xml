@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-16T19:53:23+00:00</updated>
+  <updated>2026-12-16T20:32:18+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,50 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-17/supreme-court-to-hear-trump-appeal-of-e-jean-carroll-verdict/107509762</id>
+    <title>Supreme Court to hear Trump's appeal of $129m verdict won by E Jean Carroll</title>
+    <updated>2026-12-16T20:32:18+00:00</updated>
+    <content type="html"><![CDATA[<p>The US Supreme Court has agreed to review a US$83 million ($129 million) verdict against Donald Trump after a jury concluded that he defamed the writer E Jean Carroll.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-17/supreme-court-to-hear-trump-appeal-of-e-jean-carroll-verdict/107509762"/>
+    <summary>The US Supreme Court has agreed to review a US$83 million ($129 million) verdict against Donald Trump after a jury concluded that he defamed the writer E Jean Carroll.</summary>
+    <category term="Law, Crime and Justice"/>
+    <category term="World Politics"/>
+    <published>2026-12-16T20:32:18+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-17/feral-pigs-eating-baby-turtles-and-pelicans-nt-islands/107417082</id>
+    <title>Race to save endangered turtles from hungry feral pigs</title>
+    <updated>2026-12-16T20:32:01+00:00</updated>
+    <author>
+      <name>Matt Brann</name>
+    </author>
+    <content type="html"><![CDATA[<p>Indigenous ranger groups are battling to save remote populations of turtles and pelicans from large mobs of feral pigs.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-17/feral-pigs-eating-baby-turtles-and-pelicans-nt-islands/107417082"/>
+    <summary>Indigenous ranger groups are battling to save remote populations of turtles and pelicans from large mobs of feral pigs.</summary>
+    <category term="Pests"/>
+    <category term="Agricultural Pest Control"/>
+    <category term="Indigenous Peoples"/>
+    <category term="Endangered and Protected Species"/>
+    <published>2026-12-16T20:32:01+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-17/jobs-report-test-asx-woolworths-boss-speaks/107509740</id>
+    <title>Live: Jobs test for ASX, Woolworths boss to speak</title>
+    <updated>2026-12-16T20:07:26+00:00</updated>
+    <content type="html"><![CDATA[<p>Australia's cooling jobs market is set to test investor confidence when official figures are released today. Follow live.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-17/jobs-report-test-asx-woolworths-boss-speaks/107509740"/>
+    <summary>Australia's cooling jobs market is set to test investor confidence when official figures are released today. Follow live.</summary>
+    <category term="Stock Market"/>
+    <category term="Economic Trends and Indicators"/>
+    <category term="Personal Finance"/>
+    <category term="Cost of Living"/>
+    <category term="Interest Rates"/>
+    <published>2026-12-16T20:07:26+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-17/diphtheria-outbreak-qld-gulf-of-carpentaria/107507330</id>
     <title>Diphtheria outbreak spreads to Gulf of Carpentaria communities</title>
@@ -39,7 +83,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-17/qld-byron-haddow-death-inquest-bali-pool/107503346</id>
-    <title>Family 'none the wiser' about son's Bali death after three-day inquest</title>
+    <title>Family's search for answers after 23yo's body returned from Bali without heart</title>
     <updated>2026-12-16T19:36:26+00:00</updated>
     <author>
       <name>Jordan Bissell, Claudia Williams, and Lottie Twyford</name>
@@ -322,7 +366,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-17/israel-hits-un-building-in-syria/107509646</id>
-    <title>Israeli strike on UN facility in Syria kills two peacekeepers</title>
+    <title>Israeli strike on UN facility in Syria kills four peacekeepers</title>
     <updated>2026-12-16T17:24:39+00:00</updated>
     <author>
       <name>Matthew Doran and Caitlin Kelly</name>
@@ -349,42 +393,5 @@
     <category term="Computer Science"/>
     <category term="Foreign Affairs"/>
     <published>2026-12-16T16:08:26+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-17/russia-ukraine-prisoner-swap-kushner-witkoff-trump/107509572</id>
-    <title>Trump envoys visit latest POW swap between Russia and Ukraine</title>
-    <updated>2026-12-16T15:30:33+00:00</updated>
-    <content type="html"><![CDATA[<p>Roughly 2,000 prisoners of war are exchanged between the warring sides, as Donald Trump's son-in-law refuses to say Russia is responsible for the fighting.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-17/russia-ukraine-prisoner-swap-kushner-witkoff-trump/107509572"/>
-    <summary>Roughly 2,000 prisoners of war are exchanged between the warring sides, as Donald Trump's son-in-law refuses to say Russia is responsible for the fighting.</summary>
-    <category term="World Politics"/>
-    <category term="Unrest, Conflict and War"/>
-    <category term="Territorial Disputes"/>
-    <published>2026-12-16T15:30:33+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-17/militants-kill-civilians-in-pakistan-military-says/107509552</id>
-    <title>Militants launch deadly attack in Pakistan days after killing an Australian</title>
-    <updated>2026-12-16T14:46:23+00:00</updated>
-    <content type="html"><![CDATA[<p>The same separatist militant group which struck the Barrick project site earlier this month has claimed responsibility for the latest attack which Pakistan's army says killed 10 civilians.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-17/militants-kill-civilians-in-pakistan-military-says/107509552"/>
-    <summary>The same separatist militant group which struck the Barrick project site earlier this month has claimed responsibility for the latest attack which Pakistan's army says killed 10 civilians.</summary>
-    <category term="Terrorist Attacks"/>
-    <published>2026-12-16T14:46:23+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-17/tommy-robinson-sentenced-harassing-journalists/107509304</id>
-    <title>Far-right British activist avoids jail for harassing journalists</title>
-    <updated>2026-12-16T13:40:23+00:00</updated>
-    <content type="html"><![CDATA[<p>The anti-immigration activist known as Tommy Robinson, whose real name Stephen Yaxley-Lennon, was found guilty in October.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-17/tommy-robinson-sentenced-harassing-journalists/107509304"/>
-    <summary>The anti-immigration activist known as Tommy Robinson, whose real name Stephen Yaxley-Lennon, was found guilty in October.</summary>
-    <category term="Courts"/>
-    <category term="Print Media"/>
-    <category term="Journalism"/>
-    <published>2026-12-16T13:40:23+00:00</published>
   </entry>
 </feed>

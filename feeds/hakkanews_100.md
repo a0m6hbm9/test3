@@ -2910,7 +2910,7 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/07/2026-07-24-2026-1-1.webp?w=800&ssl=1&quality=55" alt="首度！《客新聞》校園特派員招募中 超狂夢幻導師親授、最高月領萬元稿費"></div><p align="center"><em>首度！《客新聞》校園特派員招募中 超狂夢幻導師親授、最高月領萬元稿費</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/08/2026-08-17-20264-1.webp?w=800&ssl=1&quality=75" alt="倒數4天！《客新聞》校園特派培訓台北場將額滿 高雄、台中、新竹仍有名額"></div><p align="center"><em>倒數4天！《客新聞》校園特派培訓台北場將額滿 高雄、台中、新竹仍有名額</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F08%2F2026-08-17-20264-1.webp&q=75" alt="倒數4天！《客新聞》校園特派培訓台北場將額滿 高雄、台中、新竹仍有名額"></div><p align="center"><em>倒數4天！《客新聞》校園特派培訓台北場將額滿 高雄、台中、新竹仍有名額</em></p>
 
 前來觀賞的萬能科技大學教授蔡元謙透露，他是前幾屆藝術節的場勘領路人，非常肯定本屆的作品創作，但景點間距離太長，民眾可能也沒辦法看完。他也認為，掏空並不影響觀賞，仍是目前為止最精彩的作品，最好看的角度就是落日時，鏡頭從背後望向海拍攝的畫面。
 

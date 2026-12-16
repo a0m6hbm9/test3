@@ -1198,15 +1198,45 @@ by 美國之音
 ---
 ### 印尼將對中、泰、台的聚醯胺薄膜徵收反傾銷進口稅
 
-*2025-03-12 10:15｜美國之音*
+*2025-03-12 10:15*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20260209075830im_%2Fhttps%3A%2Fgdb.voanews.com%2Fae9285fd-eba3-4525-8026-55c6cbfaef94_w250_r1_s.jpg&q=75" alt="印尼首都雅加達丹戎不碌港貨櫃碼頭。"></div><p align="center"><em>印尼首都雅加達丹戎不碌港貨櫃碼頭。</em></p>
+印尼將對中、泰、台的聚醯胺薄膜徵收反傾銷進口稅
+
+* 美國之音
+
+2025年3月12日
+
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/ae9285fd-eba3-4525-8026-55c6cbfaef94_w1023_r1_s.jpg?w=1200&ssl=1&quality=75" alt="Image 8: 印尼首都雅加達丹戎不碌港貨櫃碼頭。"></div><p align="center"><em>Image 8: 印尼首都雅加達丹戎不碌港貨櫃碼頭。</em></p>
+
+印尼首都雅加達丹戎不碌港貨櫃碼頭。
 
 印尼財政部星期三(3月12日)發佈，印尼將自3月25日起對從中國、泰國和台灣進口的聚醯胺薄膜(Nylon Film，另譯尼龍薄膜)徵收反傾銷進口稅。
 
-根據印尼財政部公告，這項規定有效期為四年。 印尼財政部在公告中列出將被徵收進口稅的中國、泰國和台灣企業，稅率從每公斤1,254印尼盾到31,510印尼盾(約合0.076至1.92美元)不等。 被點名的企業包括中國的崑山運城塑業、運城其龍新材料、鶴山運城新材料、曉星化學纖維、廈門長塑實業有限公司及泰國的AJ Plast等兩國多家企業。 公告指出，台灣的所有企業均適用該稅。 此項關稅推出前，印尼反傾銷委員會於2023年3月28日發佈公告稱，應印尼企業PT. Emblem Asia和PT. Kolon Ina.申請，對原產於中國、泰國和台灣的聚醯胺薄膜啟動反傾銷調查。涉案產品的印尼稅號為3920.92.10和3920.92.99。 印尼反傾銷委員會星期三表示，根據調查結果，有證據發現原產於中國、泰國和台灣的進口聚醯胺薄膜產品存在傾銷現象，使其國內產業造成損失，而且傾銷與國內產業損失之間存在因果關係。根據相關規定，有必要制定反傾銷進口稅。 此次反傾銷稅針對的聚醯胺薄膜，具有很高的抗拉強度、耐穿刺且耐磨損，應用層面十分廣泛，例如用於食品和工業包裝、製藥、電子和紡織等領域。 中國是印尼最大的貿易夥伴，也是印尼第二大外資來源國，印尼則是中國在東協第二大投資目的地。 上個月，印尼也曾宣佈對中國進口產品課稅的決定。 根據公告，印尼自今年2月20日起繼續對原產於中國、新加坡和烏克蘭的熱軋鋼板(Hot Rolled Plate)徵收反傾銷稅，有效期為五年。涉案產品為寬度不低於600毫米、厚度超過10毫米以及寬度不低於600毫米、厚度介於4.75毫米至10毫米，未經塗鍍，除熱軋外未經進一步加工的鐵或非合金鋼板材。 (本文參考了路透社的報導。)
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/ae9285fd-eba3-4525-8026-55c6cbfaef94_w250_r1.jpg?w=1200&ssl=1&quality=75" alt="Image 9: 印尼將對中、泰、台的聚醯胺薄膜徵收反傾銷進口稅"></div><p align="center"><em>Image 9: 印尼將對中、泰、台的聚醯胺薄膜徵收反傾銷進口稅</em></p>
 
-標籤：中國、國際、經貿、台灣、編輯推薦
+by 美國之音
+
+根據印尼財政部公告，這項規定有效期為四年。
+
+印尼財政部在公告中列出將被徵收進口稅的中國、泰國和台灣企業，稅率從每公斤1,254印尼盾到31,510印尼盾(約合0.076至1.92美元)不等。
+
+被點名的企業包括中國的崑山運城塑業、運城其龍新材料、鶴山運城新材料、曉星化學纖維、廈門長塑實業有限公司及泰國的AJ Plast等兩國多家企業。
+
+公告指出，台灣的所有企業均適用該稅。
+
+此項關稅推出前，印尼反傾銷委員會於2023年3月28日發佈公告稱，應印尼企業PT. Emblem Asia和PT. Kolon Ina.申請，對原產於中國、泰國和台灣的聚醯胺薄膜啟動反傾銷調查。涉案產品的印尼稅號為3920.92.10和3920.92.99。
+
+印尼反傾銷委員會星期三表示，根據調查結果，有證據發現原產於中國、泰國和台灣的進口聚醯胺薄膜產品存在傾銷現象，使其國內產業造成損失，而且傾銷與國內產業損失之間存在因果關係。根據相關規定，有必要制定反傾銷進口稅。
+
+此次反傾銷稅針對的聚醯胺薄膜，具有很高的抗拉強度、耐穿刺且耐磨損，應用層面十分廣泛，例如用於食品和工業包裝、製藥、電子和紡織等領域。
+
+中國是印尼最大的貿易夥伴，也是印尼第二大外資來源國，印尼則是中國在東協第二大投資目的地。
+
+上個月，印尼也曾宣佈對中國進口產品課稅的決定。
+
+根據公告，印尼自今年2月20日起繼續對原產於中國、新加坡和烏克蘭的熱軋鋼板(Hot Rolled Plate)徵收反傾銷稅，有效期為五年。涉案產品為寬度不低於600毫米、厚度超過10毫米以及寬度不低於600毫米、厚度介於4.75毫米至10毫米，未經塗鍍，除熱軋外未經進一步加工的鐵或非合金鋼板材。
+
+(本文參考了路透社的報導。)
 
 
 ---
@@ -2906,7 +2936,7 @@ _(本文依據了路透社的報導。)_
 
 *2025-02-26*
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-0a00-0242-9ad8-08dbf7383e2c_w144_r5.png?w=1200&ssl=1&quality=75" alt="Image 7: 海外港人"></div><p align="center"><em>Image 7: 海外港人</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-9ad8-08dbf7383e2c_w144_r5.png&q=75" alt="Image 7: 海外港人"></div><p align="center"><em>Image 7: 海外港人</em></p>
 
 2025年2月26日
 
@@ -2916,17 +2946,17 @@ _(本文依據了路透社的報導。)_
 
 * 2025年2月26日 海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第一集) * 2025年1月5日 海外港人： 英國港人老師使用粵語幫助新來學子打破隔膜 (第二集) * 2025年1月5日 海外港人： 英國港人老師使用粵語幫助新來學子打破隔膜 (第一集) * 2025年1月5日 海外港人：回港藝術家創作荒誕P圖 學習委內瑞拉人幽默感 (第二集) * 2025年1月5日 海外港人：回港藝術家創作荒誕P圖 學習委內瑞拉人幽默感 (第一集) * 2024年11月28日 海外港人：移英港人推動粵語文化創新 (第二集)
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/bcd6e209-b9b7-413b-b515-fadb11973273_w256_r1.jpg?w=1200&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fbcd6e209-b9b7-413b-b515-fadb11973273_w256_r1.jpg&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-0aff-0242-a75c-08db603cd307_w256_r1.png?w=1200&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0aff-0242-a75c-08db603cd307_w256_r1.png&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-0a00-0242-c0d0-08db6b5222b4_w256_r1.png?w=1200&ssl=1&quality=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-c0d0-08db6b5222b4_w256_r1.png&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-0a00-0242-50b3-08db644707b0_w256_r1.png?w=1200&ssl=1&quality=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-50b3-08db644707b0_w256_r1.png&q=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-c0a8-0242-020c-08db64463592_w256_r1.png&q=75" alt="Image 18"></div><p align="center"><em>Image 18</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-c0a8-0242-eba5-08dbbfb69313_w256_r1.png?w=1200&ssl=1&quality=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-c0a8-0242-eba5-08dbbfb69313_w256_r1.png&q=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
 
 
 ---
@@ -2934,7 +2964,7 @@ _(本文依據了路透社的報導。)_
 
 *2025-02-26*
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-0a00-0242-9ad8-08dbf7383e2c_w144_r5.png?w=1200&ssl=1&quality=75" alt="Image 7: 海外港人"></div><p align="center"><em>Image 7: 海外港人</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-9ad8-08dbf7383e2c_w144_r5.png&q=75" alt="Image 7: 海外港人"></div><p align="center"><em>Image 7: 海外港人</em></p>
 
 2025年2月26日
 
@@ -2944,17 +2974,17 @@ _(本文依據了路透社的報導。)_
 
 * 2025年2月26日 海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第二集) * 2025年1月5日 海外港人： 英國港人老師使用粵語幫助新來學子打破隔膜 (第二集) * 2025年1月5日 海外港人： 英國港人老師使用粵語幫助新來學子打破隔膜 (第一集) * 2025年1月5日 海外港人：回港藝術家創作荒誕P圖 學習委內瑞拉人幽默感 (第二集) * 2025年1月5日 海外港人：回港藝術家創作荒誕P圖 學習委內瑞拉人幽默感 (第一集) * 2024年11月28日 海外港人：移英港人推動粵語文化創新 (第二集)
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-0aff-0242-53ad-08db5ab31f4d_w256_r1.png?w=1200&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0aff-0242-53ad-08db5ab31f4d_w256_r1.png&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-0aff-0242-a75c-08db603cd307_w256_r1.png?w=1200&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0aff-0242-a75c-08db603cd307_w256_r1.png&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-0a00-0242-c0d0-08db6b5222b4_w256_r1.png?w=1200&ssl=1&quality=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-c0d0-08db6b5222b4_w256_r1.png&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-0a00-0242-50b3-08db644707b0_w256_r1.png?w=1200&ssl=1&quality=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-50b3-08db644707b0_w256_r1.png&q=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-c0a8-0242-020c-08db64463592_w256_r1.png&q=75" alt="Image 18"></div><p align="center"><em>Image 18</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-c0a8-0242-eba5-08dbbfb69313_w256_r1.png?w=1200&ssl=1&quality=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-c0a8-0242-eba5-08dbbfb69313_w256_r1.png&q=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
 
 
 ---
@@ -2962,7 +2992,7 @@ _(本文依據了路透社的報導。)_
 
 *2025-01-05*
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-0a00-0242-9ad8-08dbf7383e2c_w144_r5.png?w=1200&ssl=1&quality=75" alt="Image 7: 海外港人"></div><p align="center"><em>Image 7: 海外港人</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-9ad8-08dbf7383e2c_w144_r5.png&q=75" alt="Image 7: 海外港人"></div><p align="center"><em>Image 7: 海外港人</em></p>
 
 2025年1月5日
 
@@ -2972,17 +3002,17 @@ _(本文依據了路透社的報導。)_
 
 * 2025年2月26日 海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第二集) * 2025年2月26日 海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第一集) * 2025年1月5日 海外港人： 英國港人老師使用粵語幫助新來學子打破隔膜 (第一集) * 2025年1月5日 海外港人：回港藝術家創作荒誕P圖 學習委內瑞拉人幽默感 (第二集) * 2025年1月5日 海外港人：回港藝術家創作荒誕P圖 學習委內瑞拉人幽默感 (第一集) * 2024年11月28日 海外港人：移英港人推動粵語文化創新 (第二集)
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-0aff-0242-53ad-08db5ab31f4d_w256_r1.png?w=1200&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0aff-0242-53ad-08db5ab31f4d_w256_r1.png&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/bcd6e209-b9b7-413b-b515-fadb11973273_w256_r1.jpg?w=1200&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fbcd6e209-b9b7-413b-b515-fadb11973273_w256_r1.jpg&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-0a00-0242-c0d0-08db6b5222b4_w256_r1.png?w=1200&ssl=1&quality=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-c0d0-08db6b5222b4_w256_r1.png&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-0a00-0242-50b3-08db644707b0_w256_r1.png?w=1200&ssl=1&quality=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-50b3-08db644707b0_w256_r1.png&q=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-c0a8-0242-020c-08db64463592_w256_r1.png&q=75" alt="Image 18"></div><p align="center"><em>Image 18</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-c0a8-0242-eba5-08dbbfb69313_w256_r1.png?w=1200&ssl=1&quality=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-c0a8-0242-eba5-08dbbfb69313_w256_r1.png&q=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
 
 
 ---
@@ -2990,7 +3020,7 @@ _(本文依據了路透社的報導。)_
 
 *2025-01-05*
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-0a00-0242-9ad8-08dbf7383e2c_w144_r5.png?w=1200&ssl=1&quality=75" alt="Image 7: 海外港人"></div><p align="center"><em>Image 7: 海外港人</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-9ad8-08dbf7383e2c_w144_r5.png&q=75" alt="Image 7: 海外港人"></div><p align="center"><em>Image 7: 海外港人</em></p>
 
 2025年1月5日
 
@@ -3000,17 +3030,17 @@ _(本文依據了路透社的報導。)_
 
 * 2025年2月26日 海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第二集) * 2025年2月26日 海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第一集) * 2025年1月5日 海外港人： 英國港人老師使用粵語幫助新來學子打破隔膜 (第二集) * 2025年1月5日 海外港人：回港藝術家創作荒誕P圖 學習委內瑞拉人幽默感 (第二集) * 2025年1月5日 海外港人：回港藝術家創作荒誕P圖 學習委內瑞拉人幽默感 (第一集) * 2024年11月28日 海外港人：移英港人推動粵語文化創新 (第二集)
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-0aff-0242-53ad-08db5ab31f4d_w256_r1.png?w=1200&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0aff-0242-53ad-08db5ab31f4d_w256_r1.png&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/bcd6e209-b9b7-413b-b515-fadb11973273_w256_r1.jpg?w=1200&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fbcd6e209-b9b7-413b-b515-fadb11973273_w256_r1.jpg&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-0aff-0242-a75c-08db603cd307_w256_r1.png?w=1200&ssl=1&quality=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0aff-0242-a75c-08db603cd307_w256_r1.png&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-0a00-0242-50b3-08db644707b0_w256_r1.png?w=1200&ssl=1&quality=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-50b3-08db644707b0_w256_r1.png&q=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-c0a8-0242-020c-08db64463592_w256_r1.png&q=75" alt="Image 18"></div><p align="center"><em>Image 18</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-c0a8-0242-eba5-08dbbfb69313_w256_r1.png?w=1200&ssl=1&quality=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-c0a8-0242-eba5-08dbbfb69313_w256_r1.png&q=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
 
 
 ---
@@ -3018,7 +3048,7 @@ _(本文依據了路透社的報導。)_
 
 *2025-01-05*
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-0a00-0242-9ad8-08dbf7383e2c_w144_r5.png?w=1200&ssl=1&quality=75" alt="Image 7: 海外港人"></div><p align="center"><em>Image 7: 海外港人</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-9ad8-08dbf7383e2c_w144_r5.png&q=75" alt="Image 7: 海外港人"></div><p align="center"><em>Image 7: 海外港人</em></p>
 
 2025年1月5日
 
@@ -3028,17 +3058,17 @@ _(本文依據了路透社的報導。)_
 
 * 2025年2月26日 海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第二集) * 2025年2月26日 海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第一集) * 2025年1月5日 海外港人： 英國港人老師使用粵語幫助新來學子打破隔膜 (第二集) * 2025年1月5日 海外港人： 英國港人老師使用粵語幫助新來學子打破隔膜 (第一集) * 2025年1月5日 海外港人：回港藝術家創作荒誕P圖 學習委內瑞拉人幽默感 (第一集) * 2024年11月28日 海外港人：移英港人推動粵語文化創新 (第二集)
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-0aff-0242-53ad-08db5ab31f4d_w256_r1.png?w=1200&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0aff-0242-53ad-08db5ab31f4d_w256_r1.png&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/bcd6e209-b9b7-413b-b515-fadb11973273_w256_r1.jpg?w=1200&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fbcd6e209-b9b7-413b-b515-fadb11973273_w256_r1.jpg&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-0aff-0242-a75c-08db603cd307_w256_r1.png?w=1200&ssl=1&quality=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0aff-0242-a75c-08db603cd307_w256_r1.png&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-0a00-0242-c0d0-08db6b5222b4_w256_r1.png?w=1200&ssl=1&quality=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-c0d0-08db6b5222b4_w256_r1.png&q=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-c0a8-0242-020c-08db64463592_w256_r1.png&q=75" alt="Image 18"></div><p align="center"><em>Image 18</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-c0a8-0242-eba5-08dbbfb69313_w256_r1.png?w=1200&ssl=1&quality=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-c0a8-0242-eba5-08dbbfb69313_w256_r1.png&q=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
 
 
 ---
@@ -3046,7 +3076,7 @@ _(本文依據了路透社的報導。)_
 
 *2025-01-05*
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-0a00-0242-9ad8-08dbf7383e2c_w144_r5.png?w=1200&ssl=1&quality=75" alt="Image 7: 海外港人"></div><p align="center"><em>Image 7: 海外港人</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-9ad8-08dbf7383e2c_w144_r5.png&q=75" alt="Image 7: 海外港人"></div><p align="center"><em>Image 7: 海外港人</em></p>
 
 2025年1月5日
 
@@ -3056,17 +3086,17 @@ _(本文依據了路透社的報導。)_
 
 * 2025年2月26日 海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第二集) * 2025年2月26日 海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第一集) * 2025年1月5日 海外港人： 英國港人老師使用粵語幫助新來學子打破隔膜 (第二集) * 2025年1月5日 海外港人： 英國港人老師使用粵語幫助新來學子打破隔膜 (第一集) * 2025年1月5日 海外港人：回港藝術家創作荒誕P圖 學習委內瑞拉人幽默感 (第二集) * 2024年11月28日 海外港人：移英港人推動粵語文化創新 (第二集)
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-0aff-0242-53ad-08db5ab31f4d_w256_r1.png?w=1200&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0aff-0242-53ad-08db5ab31f4d_w256_r1.png&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/bcd6e209-b9b7-413b-b515-fadb11973273_w256_r1.jpg?w=1200&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fbcd6e209-b9b7-413b-b515-fadb11973273_w256_r1.jpg&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-0aff-0242-a75c-08db603cd307_w256_r1.png?w=1200&ssl=1&quality=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0aff-0242-a75c-08db603cd307_w256_r1.png&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-0a00-0242-c0d0-08db6b5222b4_w256_r1.png?w=1200&ssl=1&quality=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-c0d0-08db6b5222b4_w256_r1.png&q=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-0a00-0242-50b3-08db644707b0_w256_r1.png?w=1200&ssl=1&quality=75" alt="Image 18"></div><p align="center"><em>Image 18</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-50b3-08db644707b0_w256_r1.png&q=75" alt="Image 18"></div><p align="center"><em>Image 18</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-c0a8-0242-eba5-08dbbfb69313_w256_r1.png?w=1200&ssl=1&quality=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-c0a8-0242-eba5-08dbbfb69313_w256_r1.png&q=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
 
 
 ---

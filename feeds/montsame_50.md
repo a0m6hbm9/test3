@@ -80,7 +80,7 @@
 
 蒙通社乌兰巴托12月16日电，据政府新闻办消息，蒙古国总理尼·乌其日勒会见了俄罗斯联邦能源部长谢尔盖·叶夫根耶维奇·齐维廖夫。 会见中，蒙古国总理尼·乌其日勒指出，蒙俄能源合作为蒙古国能源产业发展作...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FsnG6X5sfvs3Pqw2VVN2vGNOb2RTGLSoQZM3M8I7qH.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FG60B6l713nI1lm54tarSA%E5%B0%94%E6%B1%97.png&q=75"></div>
 
 据政府新闻办消息，蒙古国总理尼·乌其日勒会见了俄罗斯联邦能源部长谢尔盖·叶夫根耶维奇·齐维廖夫。
 
@@ -98,7 +98,7 @@
 
 *2026-12-16 08:31｜lkhavgadulam*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FJL6k1xGdVEYSITs4btRZC939709677_10163670386203366_4966973974514178906_n.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2F1FMf36F4wUTXztXht1vzGimage-d3d486ed-e7fe-45e6-910b-5de1f2f7d2d8.jpeg&q=75"></div>
 
 蒙通社乌兰巴托12月16日电， 据工业和矿产资源部消息，工业和矿产资源部部长贡·达木丁尼玛今日会见了俄罗斯联邦能源部长谢尔盖·叶夫根尼耶维奇·齐维列夫，双方就扩大两国石油领域合作、保障燃油供应及供应稳定性等问题交换了意见，并达成原则性共识。
 
@@ -122,7 +122,7 @@
 
 蒙通社乌兰巴托12月16日电，据能源部消息，蒙古国能源部长巴·奈达拉于今日会见了俄罗斯联邦能源部长谢尔盖·叶夫根耶维奇·齐维廖夫率领的代表团，双方就扩大两国能源领域合作、加快推进具有战略意义的重点项目...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FSidxpajuIpegmyF0UoFJ8new_3c581f126fa3d18124ab7342875956b5802ebb55.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2Fme4xRNCHYKpWzZ6omfzsR11111.jpg&q=75"></div>
 
 蒙古国能源系统与俄罗斯联邦能源系统并网运行迎来50周年
 
@@ -158,7 +158,7 @@
 
 *2026-12-16 03:33｜lkhavgadulam*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FMN9s5HY1rXlVtaZn7yTLode867b492983d3102204c02c9b19d7f5.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FfIurynk5XCVJfe2O9IP8aeeeee.png&q=75"></div>
 
 蒙通社乌兰巴托12月16日电， 据国家统计总局消息，2026年1月至11月，蒙古国证券市场累计交易额达到2.0万亿图格里克，同比增加1.1万亿图格里克，增长至原来的2.3倍。
 
@@ -214,7 +214,7 @@
 
 *2026-12-15 09:27｜Myagmardulam S*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FdiuKcaQaQh6GNLijomJUfUntitled.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FW12lUbhWZK82Qmm7at3MkScreenshot%2B2026-12-15%2B161526.png&q=75"></div>
 
 蒙通社乌兰巴托12月15日电， 蒙古国总理尼·乌其日勒于本月15日会见了即将离任的日本驻蒙古国大使井川原贤。
 
@@ -278,7 +278,7 @@
 
 蒙通社乌兰巴托12月15日电，j据自然环境与气候变化部消息，为了将蒙古国气象与环境监测局所属环境监测实验室纳入统一认可体系，扩大检测分析范围，增加检测指标数量，相关部门对实验室开展了认可评审工作。经此次评估，实验室认可范围内的指标数量增加了30%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FG7GX1TFJNm81RFgjXPqPOUntitled.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FW12lUbhWZK82Qmm7at3MkScreenshot%2B2026-12-15%2B161526.png&q=75"></div>
 
 据自然环境与气候变化部消息，为了将蒙古国气象与环境监测局所属环境监测实验室纳入统一认可体系，扩大检测分析范围，增加检测指标数量，相关部门对实验室开展了认可评审工作。经此次评估，实验室认可范围内的指标数量增加了30%。
 

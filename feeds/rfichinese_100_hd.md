@@ -356,7 +356,7 @@ ILO的研究估计，女性占多数的工作中，有28%受到AI革命威胁，
 
 *2026-12-16 14:34｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/020b8dae-e6c1-11ee-a196-005056bfb2b6/w:1280/p:16x9/img-default-RFI.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
 
 （法新社台北16日电） 台日双边经贸合作取得新进展，台湾日本关系协会会长谢长廷与日本台湾交流协会会长隅修三，今天下午在东京签署台日经济架构协议（EFA），确立经济韧性与创新、数位贸易等5大优先合作领域，双方同意加强半导体、AI等领域合作。
 

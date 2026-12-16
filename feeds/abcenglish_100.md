@@ -1,3 +1,33 @@
+### Supreme Court to hear Trump's appeal of $129m verdict won by E Jean Carroll
+
+*2026-12-16 20:32*
+
+The US Supreme Court has agreed to review a US$83 million ($129 million) verdict against Donald Trump after a jury concluded that he defamed the writer E Jean Carroll.
+
+標籤：Law, Crime and Justice、World Politics
+
+
+---
+### Race to save endangered turtles from hungry feral pigs
+
+*2026-12-16 20:32｜Matt Brann*
+
+Indigenous ranger groups are battling to save remote populations of turtles and pelicans from large mobs of feral pigs.
+
+標籤：Pests、Agricultural Pest Control、Indigenous Peoples、Endangered and Protected Species
+
+
+---
+### Live: Jobs test for ASX, Woolworths boss to speak
+
+*2026-12-16 20:07*
+
+Australia's cooling jobs market is set to test investor confidence when official figures are released today. Follow live.
+
+標籤：Stock Market、Economic Trends and Indicators、Personal Finance、Cost of Living、Interest Rates
+
+
+---
 ### Diphtheria outbreak spreads to Gulf of Carpentaria communities
 
 *2026-12-16 19:53｜Abbey Halter*
@@ -18,7 +48,7 @@ Mahli Beardman scoops a handsome payday after the promising young Australian qui
 
 
 ---
-### Family 'none the wiser' about son's Bali death after three-day inquest
+### Family's search for answers after 23yo's body returned from Bali without heart
 
 *2026-12-16 19:36｜Jordan Bissell, Claudia Williams, and Lottie Twyford*
 
@@ -198,7 +228,7 @@ The attorneys-general of Rhode Island, Kentucky, New Hampshire and New Mexico ar
 
 
 ---
-### Israeli strike on UN facility in Syria kills two peacekeepers
+### Israeli strike on UN facility in Syria kills four peacekeepers
 
 *2026-12-16 17:24｜Matthew Doran and Caitlin Kelly*
 
@@ -215,33 +245,3 @@ New Israeli PM Gadi Eisenkot has ordered an investigation after the military "in
 The reinstated head of Nvidia is reported to have told a classified congressional hearing he had affairs with multiple women, in a move that could intensify pressure on him.
 
 標籤：World Politics、Security Intelligence、Cyber Crime、Computer Science、Foreign Affairs
-
-
----
-### Trump envoys visit latest POW swap between Russia and Ukraine
-
-*2026-12-16 15:30*
-
-Roughly 2,000 prisoners of war are exchanged between the warring sides, as Donald Trump's son-in-law refuses to say Russia is responsible for the fighting.
-
-標籤：World Politics、Unrest, Conflict and War、Territorial Disputes
-
-
----
-### Militants launch deadly attack in Pakistan days after killing an Australian
-
-*2026-12-16 14:46*
-
-The same separatist militant group which struck the Barrick project site earlier this month has claimed responsibility for the latest attack which Pakistan's army says killed 10 civilians.
-
-標籤：Terrorist Attacks
-
-
----
-### Far-right British activist avoids jail for harassing journalists
-
-*2026-12-16 13:40*
-
-The anti-immigration activist known as Tommy Robinson, whose real name Stephen Yaxley-Lennon, was found guilty in October.
-
-標籤：Courts、Print Media、Journalism

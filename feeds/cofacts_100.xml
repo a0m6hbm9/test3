@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title>Cofacts 真的假的</title>
-  <updated>2026-12-16T18:51:58.604000+00:00</updated>
+  <updated>2026-12-16T20:27:48.680000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,19 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/cofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/2wdtjwxbwnxjw</id>
+    <title>賴清德涉嫌賭博、博壞博、詐欺罪＇、流氓黑道</title>
+    <updated>2026-12-16T20:27:48.680000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>賴清德涉嫌賭博、博壞博、詐欺罪＇、流氓黑道
+</p>]]></content>
+    <link href="https://cofacts.tw/article/2wdtjwxbwnxjw"/>
+    <summary>賴清德涉嫌賭博、博壞博、詐欺罪＇、流氓黑道</summary>
+    <published>2026-12-16T20:27:48.680000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/255nvxixb4z97</id>
     <title>https://www.facebook.com/share/r/1KSi3wDBks/?mibextid=wwXIfr</title>

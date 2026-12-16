@@ -1,3 +1,13 @@
+### Ukraine wants to boost mobilization despite war fatigue
+
+*2026-12-16 20:36*
+
+So far, many Ukrainians with jobs were able to able to obtain military deferments but the government is now tightening the criteria. Tens of thousands of men are likely to be affected.
+
+標籤：World
+
+
+---
 ### US Supreme Court to hear Trump appeal in E. Jean Carroll case
 
 *2026-12-16 19:34*
@@ -52,7 +62,7 @@ Israel's military confirmed that an artillery shell hit a UN facility in souther
 
 *2026-12-16 16:12*
 
-The agreement signed between India and the EU will regulate free trade among approximately 2 billion people, accounting for about 25% of the global GDP. DW has the latest.
+The agreement signed between India and the EU will regulate free trade among approximately 2 billion people, accounting for about 25% of the global GDP.
 
 標籤：News
 
@@ -183,16 +193,6 @@ Pretti's killing prompted a nationwide outcry. He was one of several people kill
 *2026-12-16 04:25*
 
 The Cuban government has not specified if political prisoners are among the people who will be released early.
-
-標籤：News
-
-
----
-### Ukraine: Trump questions Zelenskyy's interest in Russia peace deal
-
-*2026-12-15 23:41*
-
-US President Donald Trump said Russia appeared more interested in a peace deal than Ukrainian President Zelenskyy. Meanwhile, Russia and Ukraine held their biggest prisoner swap since the full-scale invasion in 2022.
 
 標籤：News
 

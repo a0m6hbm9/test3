@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title>Cofacts 真的假的</title>
-  <updated>2026-12-16T18:51:58.604000+00:00</updated>
+  <updated>2026-12-16T20:27:48.680000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,19 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/cofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/2wdtjwxbwnxjw</id>
+    <title>賴清德涉嫌賭博、博壞博、詐欺罪＇、流氓黑道</title>
+    <updated>2026-12-16T20:27:48.680000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>賴清德涉嫌賭博、博壞博、詐欺罪＇、流氓黑道
+</p>]]></content>
+    <link href="https://cofacts.tw/article/2wdtjwxbwnxjw"/>
+    <summary>賴清德涉嫌賭博、博壞博、詐欺罪＇、流氓黑道</summary>
+    <published>2026-12-16T20:27:48.680000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/255nvxixb4z97</id>
     <title>https://www.facebook.com/share/r/1KSi3wDBks/?mibextid=wwXIfr</title>
@@ -1121,18 +1134,5 @@
     <link href="https://cofacts.tw/article/1f6cuk4c9l4pq"/>
     <summary>黃Ｏ耘您好，玉山人壽保單號碼1778****0133之保險費通知單，請詳https://esunlife.co/ncsr/a/k08diq</summary>
     <published>2026-12-16T00:04:07.655000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/48f75lq886ae</id>
-    <title>https://www.facebook.com/share/v/19nhEgfngK/</title>
-    <updated>2026-12-16T10:50:01.538146+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>https://www.facebook.com/share/v/19nhEgfngK/
-</p>]]></content>
-    <link href="https://cofacts.tw/article/48f75lq886ae"/>
-    <summary>https://www.facebook.com/share/v/19nhEgfngK/</summary>
-    <published>2026-12-15T23:48:01.891000+00:00</published>
   </entry>
 </feed>

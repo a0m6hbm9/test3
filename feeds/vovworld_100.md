@@ -542,6 +542,36 @@ B俄罗斯联邦人权事务专员亚娜·兰特拉托娃图片来源： TASS。
 
 
 ---
+### 伊朗愿重新开放霍尔木兹海峡
+
+*2026-12-08 04:38*
+
+星期二, 08/12/2026, 11:38
+
+[VOVWORLD] - 伊朗愿重新开放霍尔木兹海峡
+
+12月7日，伊朗外长阿巴斯·阿拉格奇在接受美国媒体人士塔克·卡尔森采访时表示，如果美国采取双方在6月份达成的一项初步协议中所商定的步骤，伊朗将立即重新开放霍尔木兹海峡，并恢复旨在达成最终协议的谈判。此外，德黑兰方面还可能考虑恢复与负责监督伊朗核活动的机构——国际原子能机构合作。 然而，伊朗原子能组织负责人穆罕默德·埃斯拉米在当天发表的另一项重要声明中指出，伊朗最高领袖阿亚图拉阿里·哈梅内伊尚未授权就核问题与美国进行谈判；而华盛顿方面则坚决主张，核问题必须被纳入任何谈判议程之中。
+
+标签:VOV / VOVWORLD / 伊朗 / 重新 / 开放 / 霍尔木兹 / 海峡
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_default_watermark/public/2026-12/bq_16.12_fms_3_0.jpg" alt="Image 30: bq_16.12_fms_3"></div><p align="center"><em>Image 30: bq_16.12_fms_3</em></p>
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_default/public/2026-12/16.12_am_19_0.jpg" alt="Image 31: 16.12_am_19"></div><p align="center"><em>Image 31: 16.12_am_19</em></p>
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_default/public/2026-12/16.12-am-14.jpg" alt="Image 32: 越南祖国阵线中央委员会主席就中国地震致慰问信"></div><p align="center"><em>Image 32: 越南祖国阵线中央委员会主席就中国地震致慰问信</em></p>
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_default/public/2026-12/bq-16.12-am-23-anh-2.jpg" alt="Image 33: 政府总理呼吁以科技为驱动力 力争到2027年实现农林渔业出口额达800亿美元"></div><p align="center"><em>Image 33: 政府总理呼吁以科技为驱动力 力争到2027年实现农林渔业出口额达800亿美元</em></p>
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_default_watermark/public/2026-12/bq_16.12_tsct_fm_anh_2_0.jpeg" alt="Image 34: bq_16.12_tsct_fm_anh_2"></div><p align="center"><em>Image 34: bq_16.12_tsct_fm_anh_2</em></p>
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_default/public/2026-12/16.12_fms_10_anh_1_0.jpg" alt="Image 35: 16.12_fms_10_anh_1"></div><p align="center"><em>Image 35: 16.12_fms_10_anh_1</em></p>
+
+在线收听 VOV5
+
+1. 越南西宁省第11区人民法院通知书 2. 2026/12/16 3. 促进越韩务实合作 4. 美国-东盟商务理事会欢迎越美贸易谈判取得进展 5. 越南祖国阵线中央委员会主席就中国地震致慰问信 6. 政府总理呼吁以科技为驱动力 力争到2027年实现农林渔业出口额达800亿美元 7. 二十国集团峰会优先考虑能源和技术 8. 150多件历史实物再现全国抗战豪气 9. 越美企业座谈：对接资本、技术和市场，促进共同繁荣 10. 俄乌启动大规模换俘行动，第一阶段双方各接收500人
+
+
+---
 ### 2026年越南国际防务展开幕：和平、友谊、合作、共同发展
 
 *2026-12-10 11:38*
