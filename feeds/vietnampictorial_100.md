@@ -102,19 +102,19 @@
 
 * 新加坡总理黄循财与越共中央总书记、国家主席苏林会晤中分享了日前访问越南、出席两国总理年度会晤以及参加越新工业园区（VSIP）成立30周年纪念仪式的丰硕成果；高度评价两国在战略思维与战略愿景方面拥有诸多契合点；同时表示希望在2027年两国分别担任亚太经合组织（APEC）和东盟（ASEAN）轮值主席国期间加强密切协调与配合。 两国领导人重申，下定决心继续保持双边关系的强劲发展势头，持续维护两国高层之间的经常性接触，以便及时就推动双边关系的举措深入交换意见，推动越南与新加坡全面战略伙伴关系日益走深走实，成为助力两国在新阶段成功实现各自发展目标的重要动力。 * 同俄罗斯外交部长谢尔盖·维克托罗维奇·拉夫罗夫（Sergey Viktorovich Lavrov）交谈时，越共中央总书记、国家主席苏林高度评价双方在不断推动越俄全面战略伙伴关系发展方面取得的丰硕成果。俄外长拉夫罗夫强调，苏林总书记、国家主席于2026年9月对俄罗斯联邦进行的国事访问，是越俄传统友谊与全面战略伙伴关系的新里程碑；并重申越南始终是俄罗斯联邦在亚太地区政策中值得信赖的优先伙伴。 在各场会见中，各国领导人均对越南成功签署关于结束越南与美国对等、公平与平衡贸易协定（ART）谈判的联合声明感到高兴并致以热烈祝贺。（完）
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/416-7-39-45.png?w=800&ssl=1&quality=75" alt="越南国会常务委员会第九次会议：确保各项决策得到认真、统一、有效落实"></div><p align="center"><em>越南国会常务委员会第九次会议：确保各项决策得到认真、统一、有效落实</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/416-19-36-3.png?w=800&ssl=1&quality=75" alt="外交部长黎怀忠：越南重申主动、积极全面深入融入国际社会的方针"></div><p align="center"><em>外交部长黎怀忠：越南重申主动、积极全面深入融入国际社会的方针</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/316-7-39-43.png?w=800&ssl=1&quality=75" alt="越南与美国推动签署修订《避免双重征税协定》的议定书"></div><p align="center"><em>越南与美国推动签署修订《避免双重征税协定》的议定书</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/316-19-36-1.png?w=800&ssl=1&quality=1" alt="越南内务部与国际伙伴举行政策对话"></div><p align="center"><em>越南内务部与国际伙伴举行政策对话</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/116-7-38-6.png?w=800&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林圆满结束赴美出席G20峰会及开展双边活动行程"></div><p align="center"><em>越共中央总书记、国家主席苏林圆满结束赴美出席G20峰会及开展双边活动行程</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/516-19-36-5.png?w=800&ssl=1&quality=1" alt="越美企业座谈会：连接资金、技术和市场，促进共同繁荣"></div><p align="center"><em>越美企业座谈会：连接资金、技术和市场，促进共同繁荣</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/415-18-58-44.png?w=800&ssl=1&quality=75" alt="黎明兴总理：岘港需集中落实三大战略转型"></div><p align="center"><em>黎明兴总理：岘港需集中落实三大战略转型</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/716-19-36-9.png?w=800&ssl=1&quality=1" alt="越南祖国阵线中央委员会主席致信慰问中国地震灾区受影响家庭"></div><p align="center"><em>越南祖国阵线中央委员会主席致信慰问中国地震灾区受影响家庭</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/615-18-58-48.png?w=800&ssl=1&quality=1" alt="加强越中党内检查合作 巩固两国政治互信"></div><p align="center"><em>加强越中党内检查合作 巩固两国政治互信</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/116-19-35-57.png?w=800&ssl=1&quality=1" alt="美国—东盟商务理事会欢迎越美贸易谈判取得进展"></div><p align="center"><em>美国—东盟商务理事会欢迎越美贸易谈判取得进展</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/1015-18-58-54.png?w=800&ssl=1&quality=1" alt="国际媒体积极评价越美经贸合作前景"></div><p align="center"><em>国际媒体积极评价越美经贸合作前景</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/616-19-36-7.png?w=800&ssl=1&quality=1" alt="越共中央总书记、国家主席苏林会见美国总统唐纳德·特朗普"></div><p align="center"><em>越共中央总书记、国家主席苏林会见美国总统唐纳德·特朗普</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/515-18-58-46.png?w=800&ssl=1&quality=1" alt="2026年越南—欧盟日：弘扬遗产价值 促进可持续发展"></div><p align="center"><em>2026年越南—欧盟日：弘扬遗产价值 促进可持续发展</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/816-19-36-11.png?w=800&ssl=1&quality=70" alt="2027年邦美蜀咖啡节扩大体验空间"></div><p align="center"><em>2027年邦美蜀咖啡节扩大体验空间</em></p>
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2022/04/15/vna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg?w=800&ssl=1&quality=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
@@ -158,29 +158,31 @@
 
 值此机会，苏林总书记、国家主席诚挚邀请特朗普总统对越南进行国事访问并出席2027年亚太经合组织（APEC）领导人会议，同时欢迎美国企业赴越考察，积极寻找投资经营合作机遇。（完）
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/216-7-38-10.jpg?w=800&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林在G20峰会期间会见多国领导人"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/416-19-36-3.png?w=800&ssl=1&quality=75" alt="外交部长黎怀忠：越南重申主动、积极全面深入融入国际社会的方针"></div>
 
-越共中央总书记、国家主席苏林在G20峰会期间会见多国领导人
+外交部长黎怀忠：越南重申主动、积极全面深入融入国际社会的方针
 
-在美国迈阿密出席二十国集团（G20）峰会期间，当地时间12月15日，越共中央总书记、国家主席苏林分别会见了中共中央总书记、国家主席习近平以及荷兰首相、印度总理、新加坡总理和俄罗斯外长。
+应美国总统唐纳德·特朗普（Donald Trump）邀请，越共中央总书记、国家主席苏林率越南高级代表团于12月12日至15日赴美国出席二十国集团（G20）峰会并开展双边活动的行程已圆满结束。值此机会，越共中央政治局委员、外交部长黎怀忠就此次工作访问成果接受了媒体记者采访。
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/416-7-39-45.png?w=800&ssl=1&quality=75" alt="越南国会常务委员会第九次会议：确保各项决策得到认真、统一、有效落实"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/316-19-36-1.png?w=800&ssl=1&quality=1" alt="越南内务部与国际伙伴举行政策对话"></div><p align="center"><em>越南内务部与国际伙伴举行政策对话</em></p>
 
-越南国会常务委员会第九次会议：确保各项决策得到认真、统一、有效落实
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/516-19-36-5.png?w=800&ssl=1&quality=1" alt="越美企业座谈会：连接资金、技术和市场，促进共同繁荣"></div>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/316-7-39-43.png?w=800&ssl=1&quality=75" alt="越南与美国推动签署修订《避免双重征税协定》的议定书"></div>
+越美企业座谈会：连接资金、技术和市场，促进共同繁荣
 
-越南与美国推动签署修订《避免双重征税协定》的议定书
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/716-19-36-9.png?w=800&ssl=1&quality=1" alt="越南祖国阵线中央委员会主席致信慰问中国地震灾区受影响家庭"></div>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/116-7-38-6.png?w=800&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林圆满结束赴美出席G20峰会及开展双边活动行程"></div>
+越南祖国阵线中央委员会主席致信慰问中国地震灾区受影响家庭
 
-越共中央总书记、国家主席苏林圆满结束赴美出席G20峰会及开展双边活动行程
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/116-19-35-57.png?w=800&ssl=1&quality=1" alt="美国—东盟商务理事会欢迎越美贸易谈判取得进展"></div>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/415-18-58-44.png?w=800&ssl=1&quality=75" alt="黎明兴总理：岘港需集中落实三大战略转型"></div><p align="center"><em>黎明兴总理：岘港需集中落实三大战略转型</em></p>
+美国—东盟商务理事会欢迎越美贸易谈判取得进展
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/615-18-58-48.png?w=800&ssl=1&quality=1" alt="加强越中党内检查合作 巩固两国政治互信"></div><p align="center"><em>加强越中党内检查合作 巩固两国政治互信</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/616-19-36-7.png?w=800&ssl=1&quality=1" alt="越共中央总书记、国家主席苏林会见美国总统唐纳德·特朗普"></div>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/1015-18-58-54.png?w=800&ssl=1&quality=1" alt="国际媒体积极评价越美经贸合作前景"></div><p align="center"><em>国际媒体积极评价越美经贸合作前景</em></p>
+越共中央总书记、国家主席苏林会见美国总统唐纳德·特朗普
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/816-19-36-11.png?w=800&ssl=1&quality=70" alt="2027年邦美蜀咖啡节扩大体验空间"></div><p align="center"><em>2027年邦美蜀咖啡节扩大体验空间</em></p>
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2022/04/15/vna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg?w=800&ssl=1&quality=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
@@ -222,7 +224,7 @@
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/13/0313-11-29-52.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/13/613-11-31-23.jpg?w=800&ssl=1&quality=40"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/13/613-11-31-23.jpg?w=800&ssl=1&quality=35"></div>
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/13/913-11-31-25.jpg?w=800&ssl=1&quality=75"></div>
 
@@ -300,7 +302,7 @@
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/17/717-9-34-32.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/17/817-9-36-44.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/17/817-9-36-44.jpg?w=800&ssl=1&quality=70"></div>
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/17/917-9-37-50.jpg?w=800&ssl=1&quality=75"></div>
 
@@ -406,19 +408,19 @@
 
 会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德（Alexander Rasnavad）时，苏林高度评价该公司在国际航空金融领域积累的丰富经验，特别是在融资渠道对接、航空资产管理以及为航空公司提供灵活融资方案等方面的专业优势。 亚历山大·拉斯纳瓦德介绍，越南是Carlyle Aviation Partners的重要市场。该公司已成为Sovico集团旗下Vietjet航空公司的航空金融合作伙伴。此前，双方借越南高层领导人互访之机公布了多项合作文件，旨在为Vietjet机队扩充和现代化建设提供融资支持。 Carlyle Aviation Partners希望进一步探索在越南拓展航空金融产品和业务的机会，包括参与越南国际金融中心建设。 苏林总书记、国家主席指出，越南高度重视吸引资金实力雄厚、管理经验丰富、具有长期合作意愿的投资者，并将航空、物流、金融等现代服务业及相关基础设施列为重点发展领域。随着越南不断加大航空基础设施建设投入，航空机队扩充与现代化、航空发动机、技术服务以及航空产业生态系统建设对长期资金和多元化融资方案的需求也日益增加。 苏林建议Carlyle Aviation Partners与Vietjet进一步加强协作，推动已签署的合作协议落地见效，并及时向越方通报协议执行进展、实施过程中遇到的困难及相应解决方案。他强调，双方合作不能停留在签署文件层面，而应切实转化为具体成果，为航空机队发展、运营能力提升和经营效益改善提供有力支持。 苏林重申，越南欢迎符合越南法律规定、契合市场需求、有助于发展本国金融市场的各类投资合作模式。越南始终重视与能够在越南稳定、长期开展业务的国际投资者合作，并致力于营造便利、透明的营商环境。苏林希望Carlyle Aviation Partners继续深入了解越南市场，积极拓展在越业务，与越南企业建立长期、稳定、可持续的合作关系。（完）
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/216-7-38-10.jpg?w=800&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林在G20峰会期间会见多国领导人"></div><p align="center"><em>越共中央总书记、国家主席苏林在G20峰会期间会见多国领导人</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/416-19-36-3.png?w=800&ssl=1&quality=75" alt="外交部长黎怀忠：越南重申主动、积极全面深入融入国际社会的方针"></div><p align="center"><em>外交部长黎怀忠：越南重申主动、积极全面深入融入国际社会的方针</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/416-7-39-45.png?w=800&ssl=1&quality=75" alt="越南国会常务委员会第九次会议：确保各项决策得到认真、统一、有效落实"></div><p align="center"><em>越南国会常务委员会第九次会议：确保各项决策得到认真、统一、有效落实</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/316-19-36-1.png?w=800&ssl=1&quality=1" alt="越南内务部与国际伙伴举行政策对话"></div><p align="center"><em>越南内务部与国际伙伴举行政策对话</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/316-7-39-43.png?w=800&ssl=1&quality=75" alt="越南与美国推动签署修订《避免双重征税协定》的议定书"></div><p align="center"><em>越南与美国推动签署修订《避免双重征税协定》的议定书</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/516-19-36-5.png?w=800&ssl=1&quality=1" alt="越美企业座谈会：连接资金、技术和市场，促进共同繁荣"></div><p align="center"><em>越美企业座谈会：连接资金、技术和市场，促进共同繁荣</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/116-7-38-6.png?w=800&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林圆满结束赴美出席G20峰会及开展双边活动行程"></div><p align="center"><em>越共中央总书记、国家主席苏林圆满结束赴美出席G20峰会及开展双边活动行程</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/716-19-36-9.png?w=800&ssl=1&quality=1" alt="越南祖国阵线中央委员会主席致信慰问中国地震灾区受影响家庭"></div><p align="center"><em>越南祖国阵线中央委员会主席致信慰问中国地震灾区受影响家庭</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/415-18-58-44.png?w=800&ssl=1&quality=75" alt="黎明兴总理：岘港需集中落实三大战略转型"></div><p align="center"><em>黎明兴总理：岘港需集中落实三大战略转型</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/116-19-35-57.png?w=800&ssl=1&quality=1" alt="美国—东盟商务理事会欢迎越美贸易谈判取得进展"></div><p align="center"><em>美国—东盟商务理事会欢迎越美贸易谈判取得进展</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/615-18-58-48.png?w=800&ssl=1&quality=1" alt="加强越中党内检查合作 巩固两国政治互信"></div><p align="center"><em>加强越中党内检查合作 巩固两国政治互信</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/616-19-36-7.png?w=800&ssl=1&quality=1" alt="越共中央总书记、国家主席苏林会见美国总统唐纳德·特朗普"></div><p align="center"><em>越共中央总书记、国家主席苏林会见美国总统唐纳德·特朗普</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/1015-18-58-54.png?w=800&ssl=1&quality=1" alt="国际媒体积极评价越美经贸合作前景"></div><p align="center"><em>国际媒体积极评价越美经贸合作前景</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/816-19-36-11.png?w=800&ssl=1&quality=70" alt="2027年邦美蜀咖啡节扩大体验空间"></div><p align="center"><em>2027年邦美蜀咖啡节扩大体验空间</em></p>
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2022/04/15/vna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg?w=800&ssl=1&quality=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
@@ -508,29 +510,31 @@
 
 越共中央总书记、国家主席苏林率领越南高级代表团出席由全球规模最大的20个经济体组成的合作机制——二十国集团（G20）峰会，是越南在新的发展阶段贯彻落实对外路线的重要举措，旨在进一步发挥国家作用、提升国际地位，并为解决国际社会共同关切的问题作出积极、负责任的贡献。（完）
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/216-7-38-10.jpg?w=800&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林在G20峰会期间会见多国领导人"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/416-19-36-3.png?w=800&ssl=1&quality=75" alt="外交部长黎怀忠：越南重申主动、积极全面深入融入国际社会的方针"></div>
 
-越共中央总书记、国家主席苏林在G20峰会期间会见多国领导人
+外交部长黎怀忠：越南重申主动、积极全面深入融入国际社会的方针
 
-在美国迈阿密出席二十国集团（G20）峰会期间，当地时间12月15日，越共中央总书记、国家主席苏林分别会见了中共中央总书记、国家主席习近平以及荷兰首相、印度总理、新加坡总理和俄罗斯外长。
+应美国总统唐纳德·特朗普（Donald Trump）邀请，越共中央总书记、国家主席苏林率越南高级代表团于12月12日至15日赴美国出席二十国集团（G20）峰会并开展双边活动的行程已圆满结束。值此机会，越共中央政治局委员、外交部长黎怀忠就此次工作访问成果接受了媒体记者采访。
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/416-7-39-45.png?w=800&ssl=1&quality=75" alt="越南国会常务委员会第九次会议：确保各项决策得到认真、统一、有效落实"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/316-19-36-1.png?w=800&ssl=1&quality=1" alt="越南内务部与国际伙伴举行政策对话"></div><p align="center"><em>越南内务部与国际伙伴举行政策对话</em></p>
 
-越南国会常务委员会第九次会议：确保各项决策得到认真、统一、有效落实
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/516-19-36-5.png?w=800&ssl=1&quality=1" alt="越美企业座谈会：连接资金、技术和市场，促进共同繁荣"></div>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/316-7-39-43.png?w=800&ssl=1&quality=75" alt="越南与美国推动签署修订《避免双重征税协定》的议定书"></div>
+越美企业座谈会：连接资金、技术和市场，促进共同繁荣
 
-越南与美国推动签署修订《避免双重征税协定》的议定书
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/716-19-36-9.png?w=800&ssl=1&quality=1" alt="越南祖国阵线中央委员会主席致信慰问中国地震灾区受影响家庭"></div>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/116-7-38-6.png?w=800&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林圆满结束赴美出席G20峰会及开展双边活动行程"></div>
+越南祖国阵线中央委员会主席致信慰问中国地震灾区受影响家庭
 
-越共中央总书记、国家主席苏林圆满结束赴美出席G20峰会及开展双边活动行程
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/116-19-35-57.png?w=800&ssl=1&quality=1" alt="美国—东盟商务理事会欢迎越美贸易谈判取得进展"></div>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/415-18-58-44.png?w=800&ssl=1&quality=75" alt="黎明兴总理：岘港需集中落实三大战略转型"></div><p align="center"><em>黎明兴总理：岘港需集中落实三大战略转型</em></p>
+美国—东盟商务理事会欢迎越美贸易谈判取得进展
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/615-18-58-48.png?w=800&ssl=1&quality=1" alt="加强越中党内检查合作 巩固两国政治互信"></div><p align="center"><em>加强越中党内检查合作 巩固两国政治互信</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/616-19-36-7.png?w=800&ssl=1&quality=1" alt="越共中央总书记、国家主席苏林会见美国总统唐纳德·特朗普"></div>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/1015-18-58-54.png?w=800&ssl=1&quality=1" alt="国际媒体积极评价越美经贸合作前景"></div><p align="center"><em>国际媒体积极评价越美经贸合作前景</em></p>
+越共中央总书记、国家主席苏林会见美国总统唐纳德·特朗普
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/816-19-36-11.png?w=800&ssl=1&quality=70" alt="2027年邦美蜀咖啡节扩大体验空间"></div><p align="center"><em>2027年邦美蜀咖啡节扩大体验空间</em></p>
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2022/04/15/vna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg?w=800&ssl=1&quality=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
@@ -688,6 +692,508 @@
 
 
 ---
+### 外交部长黎怀忠：越南重申主动、积极全面深入融入国际社会的方针
+
+*2026-12-16 07:39｜vietnam.vnanet.vn*
+
+外交部长黎怀忠：越南重申主动、积极全面深入融入国际社会的方针
+
+应美国总统唐纳德·特朗普（Donald Trump）邀请，越共中央总书记、国家主席苏林率越南高级代表团于12月12日至15日赴美国出席二十国集团（G20）峰会并开展双边活动的行程已圆满结束。值此机会，越共中央政治局委员、外交部长黎怀忠就此次工作访问成果接受了媒体记者采访。
+
+黎怀忠表示，本届二十国集团峰会在世界局势快速、复杂且难以预料地演变，全球经济面临诸多挑战的同时也涌现出新机遇与新增长动力的背景下举行。峰会已取得了一系列重要成果，旨在寻求疏通资源渠道、提高生产率以及增强世界经济应对快速复杂变化适应能力的解决方案。
+
+越共中央总书记、国家主席苏林在峰会上发表了重要讲话并获得各方高度评价，特别是关于新阶段G20合作的战略方向。这涉及增长与体制改革、创新相结合的问题，其中他阐述了越南对当前全球经济增长重大议题的方向、思路和观点。在增长问题上，越共中央总书记、国家主席苏林明确指出，实现增长需要具备体制、创新、科学技术、国际合作等多项关键要素，因此G20的作用在于如何加强协调，为这些要素创造最佳条件。他还重申了越南的承诺：作为2027年亚太经合组织（APEC）领导人会议东道主，越南愿同G20各成员及国际社会一道推动对话、加强合作，积极参与共同努力，为所有经济体、民众和企业的切实利益培育新动力、开启新增长周期。
+
+会上，越共中央总书记、国家主席苏林及越南高级代表团分享了越南近年来在经济社会发展和国际经济一体化方面取得显著成就，特别是今年经济增速有望突破10%的看法与经验。各国不仅高度评价越南通过具体数据体现的发展成果，更对越南的路线和方针给予高度评价。
+
+在双边层面，越共中央总书记、国家主席苏林与特朗普总统共同签署了越南与美国关于结束公平、对等和平衡贸易协定（ART）谈判的联合声明，为越美经济关系开辟了新的发展空间。今年适逢越美首份贸易协定《越美双边贸易协定》（BTA）生效25周年。在融入国际经济进程中，《越美双边贸易协定》以及越南与各伙伴签署的双边、多边贸易协定为越南经济一体化创造了十分有利的条件。签署结束谈判联合声明，为推动越美全面战略伙伴关系发展创造了条件。
+
+访问期间，越共中央总书记、国家主席苏林会见了30余家正计划或已经同越南开展贸易、投资、科技合作的美国大型领军企业，为将双边关系转化为服务经济社会发展的实质性资源创造了新条件，而会见活动恰逢两国宣布结束ART协定谈判之际进行，更显重要意义。
+
+借此机会，越共中央总书记、国家主席苏林还会见了出席二十国集团领导人峰会的各国代表团团长，就双边合作方向以及为包括G20在内的多边机制运作作出贡献进行了交流。本届G20峰会的主题与越南提出的2027 APEC“越南年”主题——“共建自立自强、创新创意与共同繁荣的新纪元”高度契合。因此，这也成为推动G20相关活动与2027 APEC“越南年”重要议程相衔接的重要筹备步骤。
+
+越共中央总书记、国家主席苏林出席2026年二十国集团峰会，进一步重申了越南主动、积极全面深入融入国际社会的方针；展现了越南在多边机制中的作用、责任与积极贡献，从而有助于推动对话、加强国际合作并携手应对全球经济挑战。在对美关系方面，越共中央总书记、国家主席此次在美国开展双边活动取得了多项突出成果，为在新发展阶段确立里程碑并为越美关系注入新动力作出了贡献。
+
+黎怀忠表示，今后越南将在各方面做好充分准备，在越美互利共赢的基础上认真落实该协定。越南将继续落实越美两国地方和企业之间已有的项目与协议，不仅推动经济领域的合作，还进一步巩固政治互信与国际合作，以造福两国人民，并为地区的和平、合作与发展做出贡献。
+
+越南将认真落实苏林在本届二十国集团峰会各场会晤中同各国国家元首和政府首脑达成的协议与承诺，以及各部委负责人同各国相关机构及部委领导人达成的共识，充分发挥越南所参与的各项合作机制以及G20经验对越南发展进程的积极作用。特别是在筹备和有效发挥2027 APEC“越南年”东道主作用的过程中，越南需要争取包括G20在内的多边机制及国际伙伴对越南的重视，并充分利用彼此之间的共同点。（完）
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/316-19-36-1.png?w=800&ssl=1&quality=1" alt="越南内务部与国际伙伴举行政策对话"></div><p align="center"><em>越南内务部与国际伙伴举行政策对话</em></p>
+
+以“加强国际合作，推动数字时代现代治理、高效劳动力市场和包容性发展”为主题的2026年越南内务部与国际伙伴政策对话会于16日上午举行。
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/516-19-36-5.png?w=800&ssl=1&quality=1" alt="越美企业座谈会：连接资金、技术和市场，促进共同繁荣"></div>
+
+越美企业座谈会：连接资金、技术和市场，促进共同繁荣
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/716-19-36-9.png?w=800&ssl=1&quality=1" alt="越南祖国阵线中央委员会主席致信慰问中国地震灾区受影响家庭"></div>
+
+越南祖国阵线中央委员会主席致信慰问中国地震灾区受影响家庭
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/116-19-35-57.png?w=800&ssl=1&quality=1" alt="美国—东盟商务理事会欢迎越美贸易谈判取得进展"></div>
+
+美国—东盟商务理事会欢迎越美贸易谈判取得进展
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/616-19-36-7.png?w=800&ssl=1&quality=1" alt="越共中央总书记、国家主席苏林会见美国总统唐纳德·特朗普"></div>
+
+越共中央总书记、国家主席苏林会见美国总统唐纳德·特朗普
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/816-19-36-11.png?w=800&ssl=1&quality=70" alt="2027年邦美蜀咖啡节扩大体验空间"></div><p align="center"><em>2027年邦美蜀咖啡节扩大体验空间</em></p>
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/216-19-36-0.png?w=800&ssl=1&quality=1" alt="《互惠、公平和平衡贸易协定》：保持出口市场份额 促进体制改革"></div>
+
+《互惠、公平和平衡贸易协定》：保持出口市场份额 促进体制改革
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2022/04/15/vna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg?w=800&ssl=1&quality=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
+
+<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/Images/no-zh-cn.jpg?w=800&ssl=1&quality=75" alt="促进创新教育 建设人力资源服务可持续发展"></div>
+
+促进创新教育 建设人力资源服务可持续发展
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2024/10/25/1-25-23-11-9.png?w=800&ssl=1&quality=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div>
+
+越南国家主席梁强会见中共中央军委副主席张又侠
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2025/08/19/5q8a376719-14-58-0.jpg?w=800&ssl=1&quality=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
+
+<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/27.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/28.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/JP.jpg?w=800&ssl=1&quality=70"></div>
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Adv/2021/11/16/adv-2.jpg?w=800&ssl=1&quality=75"></div>
+
+標籤：外交部长黎怀忠：越南重申主动、积极全面深入融入国际社会的方针
+
+
+---
+### 越南内务部与国际伙伴举行政策对话
+
+*2026-12-16 07:39｜vietnam.vnanet.vn*
+
+以“加强国际合作，推动数字时代现代治理、高效劳动力市场和包容性发展”为主题的2026年越南内务部与国际伙伴政策对话会于16日上午举行。
+
+会议由内务部副部长武战胜主持，联合国常驻越南协调员波琳·塔梅西斯(Pauline Tamesis)及国内外100余名代表通过线上线下方式参会。 此次对话旨在加强内务部与国际组织、发展伙伴、外交机构、企业协会及国际专家的政策交流，推动越南内务领域改革发展重点与国际经验、专业知识及资源有效对接，探索新阶段务实合作机遇。 武战胜表示，2026年是越南落实越共十四大决议和2026—2030年经济社会发展五年规划的开局之年。新发展阶段对完善体制、深化机构改革、创新国家治理方式，以及推动科技创新和数字化转型提出了更高要求。 他指出，随着机构调整、治理方式改革、进一步下放管理权限和两级地方政府模式的实施，国家行政体系正经历深刻变化。在劳动就业领域，提高就业质量、劳动生产率和劳动者技能，增强其适应能力等十分重要。为此，越南需要完善制度和政策执行机制，建设专业化、现代化、廉洁高效、服务人民和企业的公务体系，同时培养适应市场变化的高素质人才。 在科技、人工智能和数字化转型加速发展的背景下，借鉴国际先进治理经验并结合越南实际加以运用，将有助于提高政策质量和国家治理效能。 联合国驻越南协调员宝琳·塔梅西斯表示，多年来，联合国系统一直在行政改革、公共服务改善和地方治理现代化；促进体面就业和包容性劳动力市场，涵盖技能培训、市场信息、社会保险及安全、公平的劳务移民；推动性别平等和青年发展，鼓励妇女和青年积极参与改革进程等三个领域支持越南内务部工作。 她高度评价越南内务部积极借鉴国际经验、结合本国实际推进改革的做法，并指出，2027—2031年新一轮合作框架将重点关注建设现代化、数字化、值得信赖的治理体系；打造适应人工智能时代的劳动力市场；促进包容性发展三个方向。
+
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/O5BReVH7NCsaZPGDEgQwp32xabtTbDtnp9ERgt4NBLCNbk1oEieB5oJxiRdEPvuQ23w-h6Ms6OmHzl-3nIfiHtIhX0CADBy9UM4s_nxmKMMnyfeP2Kc93Fk_PQcjesTpNYpr1noK_cwJBAyfjcvznA/vnanet_potal-bo-noi-vu-doi-thoai-voi-cac-doi-tac-quoc-te-nam-2026-9223482.jpg.avif?w=800&ssl=1&quality=75" alt="vnanet_potal-bo-noi-vu-doi-thoai-voi-cac-doi-tac-quoc-te-nam-2026-9223482.jpg"></div><p align="center"><em>vnanet_potal-bo-noi-vu-doi-thoai-voi-cac-doi-tac-quoc-te-nam-2026-9223482.jpg</em></p>
+
+内务部副部长武战胜主持，联合国常驻越南协调员波琳·塔梅西斯(Pauline Tamesis) 主持会议 图自越通社
+
+她强调，数字化转型应使公共服务更加便捷、高效，惠及包括偏远地区在内的所有民众，同时保障个人数据和公民权利。目前，越南仍有63%的劳动者 属非正规就业 。加强技能培训、社会保障和劳动力市场数据建设，将有助于提高劳动生产率，推动越南实现2045年成为高收入国家的目标。 会上，内务部介绍了2026年重点工作成果及2027—2030年发展方向，并通报了国际合作与国际融入情况。各发展伙伴则围绕联合国驻越南机构2027—2031年合作方向、劳动领域制度建设、国际融入、移民治理、人类发展、性别平等以及妇女和青年经济赋权等议题交换意见。 与会各方还讨论了越澳双边发展合作、技能培训、气候变化适应及2027年亚太经合组织（APEC）会议相关合作倡议，探讨如何将越南发展需求与各伙伴的优势和支持能力相结合，推动务实合作项目落地。 会议期间举行了两场专题讨论，分别聚焦数字化转型和机构改革背景下的公共治理效能提升以及可持续、包容性劳动力市场建设。 与会代表围绕公共治理现代化、行政改革和服务效能提升交流经验，探讨推动治理方式从注重程序转向更加注重实际成效和服务质量。同时，会议重点讨论了人工智能对劳动力市场的影响及其带来的机遇与挑战，以及如何通过政策创新、人才培养和提高劳动生产率，增强劳动者适应技术变革的能力。(完)
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/416-19-36-3.png?w=800&ssl=1&quality=75" alt="外交部长黎怀忠：越南重申主动、积极全面深入融入国际社会的方针"></div><p align="center"><em>外交部长黎怀忠：越南重申主动、积极全面深入融入国际社会的方针</em></p>
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/516-19-36-5.png?w=800&ssl=1&quality=1" alt="越美企业座谈会：连接资金、技术和市场，促进共同繁荣"></div><p align="center"><em>越美企业座谈会：连接资金、技术和市场，促进共同繁荣</em></p>
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/716-19-36-9.png?w=800&ssl=1&quality=1" alt="越南祖国阵线中央委员会主席致信慰问中国地震灾区受影响家庭"></div><p align="center"><em>越南祖国阵线中央委员会主席致信慰问中国地震灾区受影响家庭</em></p>
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/116-19-35-57.png?w=800&ssl=1&quality=1" alt="美国—东盟商务理事会欢迎越美贸易谈判取得进展"></div><p align="center"><em>美国—东盟商务理事会欢迎越美贸易谈判取得进展</em></p>
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/616-19-36-7.png?w=800&ssl=1&quality=1" alt="越共中央总书记、国家主席苏林会见美国总统唐纳德·特朗普"></div><p align="center"><em>越共中央总书记、国家主席苏林会见美国总统唐纳德·特朗普</em></p>
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/816-19-36-11.png?w=800&ssl=1&quality=70" alt="2027年邦美蜀咖啡节扩大体验空间"></div><p align="center"><em>2027年邦美蜀咖啡节扩大体验空间</em></p>
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/216-19-36-0.png?w=800&ssl=1&quality=1" alt="《互惠、公平和平衡贸易协定》：保持出口市场份额 促进体制改革"></div><p align="center"><em>《互惠、公平和平衡贸易协定》：保持出口市场份额 促进体制改革</em></p>
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2022/04/15/vna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg?w=800&ssl=1&quality=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
+
+<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/Images/no-zh-cn.jpg?w=800&ssl=1&quality=75" alt="促进创新教育 建设人力资源服务可持续发展"></div><p align="center"><em>促进创新教育 建设人力资源服务可持续发展</em></p>
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2024/10/25/1-25-23-11-9.png?w=800&ssl=1&quality=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div><p align="center"><em>越南国家主席梁强会见中共中央军委副主席张又侠</em></p>
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2025/08/19/5q8a376719-14-58-0.jpg?w=800&ssl=1&quality=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
+
+<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/27.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/28.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/JP.jpg?w=800&ssl=1&quality=70"></div>
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Adv/2021/11/16/adv-2.jpg?w=800&ssl=1&quality=75"></div>
+
+標籤：越南内务部与国际伙伴举行政策对话
+
+
+---
+### 越美企业座谈会：连接资金、技术和市场，促进共同繁荣
+
+*2026-12-16 07:39｜vietnam.vnanet.vn*
+
+越美企业座谈会：连接资金、技术和市场，促进共同繁荣
+
+当地时间12月15日，在美国迈阿密，值此越共中央总书记、国家主席苏林赴美工作访问并出席二十国集团（G20）领导人峰会之际，越南财政部长吴文俊主持题为“连接资金、技术和市场，促进共同繁荣”的越美企业座谈会。
+
+据越通社记者从迈阿密发回的报道，座谈会由越南财政部与国际谅解商业理事会（BCIU）、King & Spalding律师事务所和苹果集团联合举办，吸引多个部委、地方领导，越南典型企业，以及美国集团、金融机构、投资基金和投资贸易促进机构代表参加。
+
+吴文俊在开幕致辞中表示，越美全面战略伙伴关系正为促进经济、贸易和投资合作务实、平衡、可持续和互利发展创造有利基础。2026年前11个月，双边贸易额突破2000亿美元。越南吸引FDI 资金581.1亿美元，同比增长72.5%。面向2045年成为高收入发达国家目标，越南积极推进体制革新、发展战略基础设施、提高人力资源质量并推动科学技术、创新创意、数字化转型。
+
+吴文俊期待美国企业不仅扩大在越生产经营，还参与创建新经济产业、新价值链和长期增长动力，聚焦双向金融与投资；高科技与创新创意；基础设施、能源和物流，将技术与长期资金动员和风险管理解决方案相结合。
+
+苹果集团代表在座谈会上发言，祝贺越南经济贸易取得的突出成就，欢迎两国签署对等税收协定，为投资、贸易合作增添动力。此外，苹果高度评价越南在税收、海关、风险控制和改善营商环境方面的改革努力，肯定越南已成为全球生产中心，同时表示愿扩大投资、推动绿色清洁生产，并在全球供应链中与越南科技企业界开展更紧密的合作。
+
+讨论环节中，代表们深入交流新合作机会和模式、解决投资障碍以及从2027年开展具体计划、项目的可能性。许多意见集中于巨大能源需求和美国的支持潜力（包括可再生能源与和平利用核能），建议支持Meta技术项目、海关改革—数字化、财政政策、修改《投资法》和承包商税务制度，以及迈阿密和佛罗里达州在吸引三方投资和拓展拉美、加勒比市场中的桥梁作用。
+
+关于今后路线图，吴文俊建议加强两国企业与佛罗里达、迈阿密和美洲伙伴对接，研究连接美国投资者与国家创新中心（NIC）、国际金融中心和越南科技社群的计划。
+
+吴文俊还建议利用2027 APEC“越南年”、世界贸易中心协会全球商业论坛（预计2027年4月在越南举行）以及佛罗里达企业代表团预计2028年初访越，推动可行项目。
+
+此前，吴文俊与苹果集团亚太区执行总监迈克·奥吉尔和代表卡罗琳·吴举行工作会谈。双方就苹果在越南活动情况、为投资、经营、进出口创造便利的解决方案以及扩大研发合作、提高供应链能力方向交换了意见。（完）
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/416-19-36-3.png?w=800&ssl=1&quality=75" alt="外交部长黎怀忠：越南重申主动、积极全面深入融入国际社会的方针"></div>
+
+外交部长黎怀忠：越南重申主动、积极全面深入融入国际社会的方针
+
+应美国总统唐纳德·特朗普（Donald Trump）邀请，越共中央总书记、国家主席苏林率越南高级代表团于12月12日至15日赴美国出席二十国集团（G20）峰会并开展双边活动的行程已圆满结束。值此机会，越共中央政治局委员、外交部长黎怀忠就此次工作访问成果接受了媒体记者采访。
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/316-19-36-1.png?w=800&ssl=1&quality=1" alt="越南内务部与国际伙伴举行政策对话"></div><p align="center"><em>越南内务部与国际伙伴举行政策对话</em></p>
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/716-19-36-9.png?w=800&ssl=1&quality=1" alt="越南祖国阵线中央委员会主席致信慰问中国地震灾区受影响家庭"></div>
+
+越南祖国阵线中央委员会主席致信慰问中国地震灾区受影响家庭
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/116-19-35-57.png?w=800&ssl=1&quality=1" alt="美国—东盟商务理事会欢迎越美贸易谈判取得进展"></div>
+
+美国—东盟商务理事会欢迎越美贸易谈判取得进展
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/616-19-36-7.png?w=800&ssl=1&quality=1" alt="越共中央总书记、国家主席苏林会见美国总统唐纳德·特朗普"></div>
+
+越共中央总书记、国家主席苏林会见美国总统唐纳德·特朗普
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/816-19-36-11.png?w=800&ssl=1&quality=70" alt="2027年邦美蜀咖啡节扩大体验空间"></div><p align="center"><em>2027年邦美蜀咖啡节扩大体验空间</em></p>
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/216-19-36-0.png?w=800&ssl=1&quality=1" alt="《互惠、公平和平衡贸易协定》：保持出口市场份额 促进体制改革"></div>
+
+《互惠、公平和平衡贸易协定》：保持出口市场份额 促进体制改革
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2022/04/15/vna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg?w=800&ssl=1&quality=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
+
+<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/Images/no-zh-cn.jpg?w=800&ssl=1&quality=75" alt="促进创新教育 建设人力资源服务可持续发展"></div>
+
+促进创新教育 建设人力资源服务可持续发展
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2024/10/25/1-25-23-11-9.png?w=800&ssl=1&quality=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div>
+
+越南国家主席梁强会见中共中央军委副主席张又侠
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2025/08/19/5q8a376719-14-58-0.jpg?w=800&ssl=1&quality=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
+
+<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/27.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/28.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/JP.jpg?w=800&ssl=1&quality=70"></div>
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Adv/2021/11/16/adv-2.jpg?w=800&ssl=1&quality=75"></div>
+
+標籤：越美企业座谈会：连接资金、技术和市场、促进共同繁荣
+
+
+---
+### 越南祖国阵线中央委员会主席致信慰问中国地震灾区受影响家庭
+
+*2026-12-16 07:39｜vietnam.vnanet.vn*
+
+越南祖国阵线中央委员会主席致信慰问中国地震灾区受影响家庭
+
+获悉2026年12月14日中国甘肃省白银市会宁县发生严重地震，造成人员伤亡和财产重大损失，越共中央政治局委员、中央书记处书记、越南祖国阵线中央委员会主席裴氏明怀代表越南祖国阵线中央委员会致信中共中央政治局常委、全国政协主席王沪宁表示慰问。
+
+慰问信中写道：“我谨代表越南祖国阵线中央委员会并以个人名义，向您并通过您向中国全国政协、遇难者和伤者家属以及受灾地区人民转达诚挚的慰问和深切的哀悼。”
+
+裴氏明怀指出，发扬越中两国的优良友好传统以及越南祖国阵线与中国全国政协之间的密切合作关系，越南人民始终关心、同情并分担中国人民正在经历的困难和损失。
+
+她表示，相信在中共中央总书记、国家主席习近平的英明领导下，在中国政府及时有效的指导和管理下，在中国人民齐心协力以及中国全国政协积极参与下，受灾地区人民一定能够克服困难，开展震后恢复重建工作，逐步恢复生产，早日恢复正常生活。（完）
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/416-19-36-3.png?w=800&ssl=1&quality=75" alt="外交部长黎怀忠：越南重申主动、积极全面深入融入国际社会的方针"></div>
+
+外交部长黎怀忠：越南重申主动、积极全面深入融入国际社会的方针
+
+应美国总统唐纳德·特朗普（Donald Trump）邀请，越共中央总书记、国家主席苏林率越南高级代表团于12月12日至15日赴美国出席二十国集团（G20）峰会并开展双边活动的行程已圆满结束。值此机会，越共中央政治局委员、外交部长黎怀忠就此次工作访问成果接受了媒体记者采访。
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/316-19-36-1.png?w=800&ssl=1&quality=1" alt="越南内务部与国际伙伴举行政策对话"></div><p align="center"><em>越南内务部与国际伙伴举行政策对话</em></p>
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/516-19-36-5.png?w=800&ssl=1&quality=1" alt="越美企业座谈会：连接资金、技术和市场，促进共同繁荣"></div>
+
+越美企业座谈会：连接资金、技术和市场，促进共同繁荣
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/116-19-35-57.png?w=800&ssl=1&quality=1" alt="美国—东盟商务理事会欢迎越美贸易谈判取得进展"></div>
+
+美国—东盟商务理事会欢迎越美贸易谈判取得进展
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/616-19-36-7.png?w=800&ssl=1&quality=1" alt="越共中央总书记、国家主席苏林会见美国总统唐纳德·特朗普"></div>
+
+越共中央总书记、国家主席苏林会见美国总统唐纳德·特朗普
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/816-19-36-11.png?w=800&ssl=1&quality=70" alt="2027年邦美蜀咖啡节扩大体验空间"></div><p align="center"><em>2027年邦美蜀咖啡节扩大体验空间</em></p>
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/216-19-36-0.png?w=800&ssl=1&quality=1" alt="《互惠、公平和平衡贸易协定》：保持出口市场份额 促进体制改革"></div>
+
+《互惠、公平和平衡贸易协定》：保持出口市场份额 促进体制改革
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2022/04/15/vna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg?w=800&ssl=1&quality=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
+
+<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/Images/no-zh-cn.jpg?w=800&ssl=1&quality=75" alt="促进创新教育 建设人力资源服务可持续发展"></div>
+
+促进创新教育 建设人力资源服务可持续发展
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2024/10/25/1-25-23-11-9.png?w=800&ssl=1&quality=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div>
+
+越南国家主席梁强会见中共中央军委副主席张又侠
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2025/08/19/5q8a376719-14-58-0.jpg?w=800&ssl=1&quality=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
+
+<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/27.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/28.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/JP.jpg?w=800&ssl=1&quality=70"></div>
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Adv/2021/11/16/adv-2.jpg?w=800&ssl=1&quality=75"></div>
+
+標籤：越南祖国阵线中央委员会主席致信慰问中国地震灾区受影响家庭
+
+
+---
+### 美国—东盟商务理事会欢迎越美贸易谈判取得进展
+
+*2026-12-16 07:39｜vietnam.vnanet.vn*
+
+美国—东盟商务理事会欢迎越美贸易谈判取得进展
+
+美国—东盟商务理事会（USABC）15日发表声明，欢迎越南和美国签署关于基本完成《互惠、公平与平衡贸易协定》（ART）谈判的联合声明，肯定这是两国经济、贸易关系中的重要里程碑。
+
+USABC表示，美越经济关系是美国私营部门增长最快的贸易伙伴关系之一。目前，越南位列美国全球前五大双向贸易伙伴。更重要的是，这一关系有助于美国消费者和企业以更实惠成本获得商品，同时增强美国多个领域全球供应链的抗风险能力。
+
+USABC董事会主席、华平（Warburg Pincus）投资集团首席执行官杰弗里·珀尔曼（Jeffrey Perlman）评价，美国总统唐纳德·特朗普与越共中央总书记、国家主席苏林签署联合声明，发出关于越美经济关系长期战略和商业重要性的强烈信号。他表示希望继续与两国伙伴合作，扩大贸易和投资。
+
+USABC总裁兼首席执行官布莱恩·麦克菲特斯（Brian McFeeters）强调，鉴于越南明年将位列世界增长最快经济体组的前景，完成对等贸易协定继续是成员企业的头等优先。美国企业界期待该协定将扩大市场准入，为企业、农民和美国劳动者增添经营机会，同时充分发挥双边经济关系潜力。
+
+USABC肯定将继续与两国政府密切配合，推动协定完成和成功实施，从而为两国共同利益巩固双边经济关系。
+
+USABC成立于1984年，目前有180多家成员企业，总营收近7万亿美元，在全球雇用超过1450万名劳动者。（完）
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/416-19-36-3.png?w=800&ssl=1&quality=75" alt="外交部长黎怀忠：越南重申主动、积极全面深入融入国际社会的方针"></div>
+
+外交部长黎怀忠：越南重申主动、积极全面深入融入国际社会的方针
+
+应美国总统唐纳德·特朗普（Donald Trump）邀请，越共中央总书记、国家主席苏林率越南高级代表团于12月12日至15日赴美国出席二十国集团（G20）峰会并开展双边活动的行程已圆满结束。值此机会，越共中央政治局委员、外交部长黎怀忠就此次工作访问成果接受了媒体记者采访。
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/316-19-36-1.png?w=800&ssl=1&quality=1" alt="越南内务部与国际伙伴举行政策对话"></div><p align="center"><em>越南内务部与国际伙伴举行政策对话</em></p>
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/516-19-36-5.png?w=800&ssl=1&quality=1" alt="越美企业座谈会：连接资金、技术和市场，促进共同繁荣"></div>
+
+越美企业座谈会：连接资金、技术和市场，促进共同繁荣
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/716-19-36-9.png?w=800&ssl=1&quality=1" alt="越南祖国阵线中央委员会主席致信慰问中国地震灾区受影响家庭"></div>
+
+越南祖国阵线中央委员会主席致信慰问中国地震灾区受影响家庭
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/616-19-36-7.png?w=800&ssl=1&quality=1" alt="越共中央总书记、国家主席苏林会见美国总统唐纳德·特朗普"></div>
+
+越共中央总书记、国家主席苏林会见美国总统唐纳德·特朗普
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/816-19-36-11.png?w=800&ssl=1&quality=70" alt="2027年邦美蜀咖啡节扩大体验空间"></div><p align="center"><em>2027年邦美蜀咖啡节扩大体验空间</em></p>
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/216-19-36-0.png?w=800&ssl=1&quality=1" alt="《互惠、公平和平衡贸易协定》：保持出口市场份额 促进体制改革"></div>
+
+《互惠、公平和平衡贸易协定》：保持出口市场份额 促进体制改革
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2022/04/15/vna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg?w=800&ssl=1&quality=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
+
+<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/Images/no-zh-cn.jpg?w=800&ssl=1&quality=75" alt="促进创新教育 建设人力资源服务可持续发展"></div>
+
+促进创新教育 建设人力资源服务可持续发展
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2024/10/25/1-25-23-11-9.png?w=800&ssl=1&quality=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div>
+
+越南国家主席梁强会见中共中央军委副主席张又侠
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2025/08/19/5q8a376719-14-58-0.jpg?w=800&ssl=1&quality=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
+
+<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/27.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/28.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/JP.jpg?w=800&ssl=1&quality=70"></div>
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Adv/2021/11/16/adv-2.jpg?w=800&ssl=1&quality=75"></div>
+
+標籤：美国—东盟商务理事会欢迎越美贸易谈判取得进展
+
+
+---
+### 越共中央总书记、国家主席苏林会见美国总统唐纳德·特朗普
+
+*2026-12-16 07:39｜vietnam.vnanet.vn*
+
+据越通社特派记者报道，越共中央总书记、国家主席苏林在美国佛罗里达州迈阿密市出席二十国集团（G20）领导人峰会期间，于当地时间12月15日会见了美国总统唐纳德·特朗普。
+
+越共中央总书记、国家主席苏林感谢美国邀请越南出席2026年G20峰会，祝贺美国成功担任G20轮值主席国，高度评价美国在经济增长、创新和共同繁荣方面提出的倡议和优先事项，并强调越南愿为国际社会的共同努力作出积极、负责任的贡献。 越共中央总书记、国家主席苏林高度评价特朗普总统本人为两国关系发展所发挥的作用和作出的贡献，强调越南高度重视对美关系，希望继续推动两国全面战略伙伴关系不断向更深层次、更务实、更有效和可持续的方向发展。
+
+两国领导人一致认为，关于完成互惠、公平和平衡贸易协定（ART）谈判的联合声明是双边经贸关系中的重要里程碑；双方同意尽早完成签署和有效实施该协定所需的各项手续。 特朗普总统对苏林总书记、国家主席出席G20峰会表示欢迎，表达了对越南国家和人民的喜爱，高度评价越南经济社会发展取得的成就以及国际地位的不断提升。 特朗普总统高度评价越南为推动双边经贸关系发展所展现的诚意和作出的切实努力，欢迎两国企业达成大额合同和协议，并相信完成ART协定谈判将为双方开辟更多新的合作机遇。 借此机会，苏林总书记、国家主席再次诚挚邀请特朗普总统及夫人访问越南，出席在富国举行的2027年亚太经合组织（APEC）领导人会议周，并希望美国支持越南成功举办2027 APEC“越南年”。特朗普总统感谢邀请，表示支持越南成功举办2027 APEC“越南年”，并希望早日再次访问越南。（完）
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/416-19-36-3.png?w=800&ssl=1&quality=75" alt="外交部长黎怀忠：越南重申主动、积极全面深入融入国际社会的方针"></div><p align="center"><em>外交部长黎怀忠：越南重申主动、积极全面深入融入国际社会的方针</em></p>
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/316-19-36-1.png?w=800&ssl=1&quality=1" alt="越南内务部与国际伙伴举行政策对话"></div><p align="center"><em>越南内务部与国际伙伴举行政策对话</em></p>
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/516-19-36-5.png?w=800&ssl=1&quality=1" alt="越美企业座谈会：连接资金、技术和市场，促进共同繁荣"></div><p align="center"><em>越美企业座谈会：连接资金、技术和市场，促进共同繁荣</em></p>
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/716-19-36-9.png?w=800&ssl=1&quality=1" alt="越南祖国阵线中央委员会主席致信慰问中国地震灾区受影响家庭"></div><p align="center"><em>越南祖国阵线中央委员会主席致信慰问中国地震灾区受影响家庭</em></p>
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/116-19-35-57.png?w=800&ssl=1&quality=1" alt="美国—东盟商务理事会欢迎越美贸易谈判取得进展"></div><p align="center"><em>美国—东盟商务理事会欢迎越美贸易谈判取得进展</em></p>
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/816-19-36-11.png?w=800&ssl=1&quality=70" alt="2027年邦美蜀咖啡节扩大体验空间"></div><p align="center"><em>2027年邦美蜀咖啡节扩大体验空间</em></p>
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/216-19-36-0.png?w=800&ssl=1&quality=1" alt="《互惠、公平和平衡贸易协定》：保持出口市场份额 促进体制改革"></div><p align="center"><em>《互惠、公平和平衡贸易协定》：保持出口市场份额 促进体制改革</em></p>
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2022/04/15/vna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg?w=800&ssl=1&quality=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
+
+<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/Images/no-zh-cn.jpg?w=800&ssl=1&quality=75" alt="促进创新教育 建设人力资源服务可持续发展"></div><p align="center"><em>促进创新教育 建设人力资源服务可持续发展</em></p>
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2024/10/25/1-25-23-11-9.png?w=800&ssl=1&quality=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div><p align="center"><em>越南国家主席梁强会见中共中央军委副主席张又侠</em></p>
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2025/08/19/5q8a376719-14-58-0.jpg?w=800&ssl=1&quality=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
+
+<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/27.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/28.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/JP.jpg?w=800&ssl=1&quality=70"></div>
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Adv/2021/11/16/adv-2.jpg?w=800&ssl=1&quality=75"></div>
+
+標籤：越共中央总书记、国家主席苏林会见美国总统唐纳德·特朗普
+
+
+---
+### 2027年邦美蜀咖啡节扩大体验空间
+
+*2026-12-16 07:39｜vietnam.vnanet.vn*
+
+2027年第十届邦美蜀咖啡节将在更广阔空间举办，连接各原料区、村寨、高原旅游点与沿海地区。
+
+今年咖啡节以“邦美蜀——世界罗布斯塔咖啡之都”为主题，预计吸引游客130万人次。 得乐省文化、体育和旅游厅厅长、咖啡节组委会常务委员陈鸿进在15日于胡志明市举行的第十届邦美蜀咖啡节宣传活动上表示，该活动旨在宣传邦美蜀咖啡品牌、发展精品咖啡、促进咖啡和农产品加工投资；致敬咖啡种植者、加工者和经营者，介绍各民族文化和刺激旅游需求。 今年咖啡节还与纪念邦美蜀胜利52周年（1975年3月10日—2027年3月10日）和富安解放52周年（1975年4月1日—2027年4月1日）活动相结合。约25项活动按三大内容组展开，包括宣传推广、咖啡节后留下的工程项目和产品以及系列相关活动和响应计划。
+
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/xX4FBcBlAcyvhgPS0_UDaeUupy9Oi8jWjT8_Eui17a7Y4Jh9U6ZbK8aKJx26NkPVx3ydfi0RiCOYjABFemz3p5e01kh15lUDpF0mn4wTXW8199ZSVPz_Gk3TXHw4JL2omUS_GgDS-QJbF1RI1k7dVB1pavkZgrXXEM-LQk8KToxbulznWIKrMqcDTL__OdVB05CJ2AGcdqDPQna1yBWqjg/vnanet_potal-tp-ho-chi-minh-chuoi-su-kien-quang-ba-va-cong-bo-chu-de-le-hoi-ca-phe-buon-ma-thuot-lan-thu-10-nam-2027-9222187-2.jpg.avif?w=800&ssl=1&quality=75" alt="vnanet_potal-tp-ho-chi-minh-chuoi-su-kien-quang-ba-va-cong-bo-chu-de-le-hoi-ca-phe-buon-ma-thuot-lan-thu-10-nam-2027-9222187-2.jpg"></div><p align="center"><em>vnanet_potal-tp-ho-chi-minh-chuoi-su-kien-quang-ba-va-cong-bo-chu-de-le-hoi-ca-phe-buon-ma-thuot-lan-thu-10-nam-2027-9222187-2.jpg</em></p>
+
+第十届邦美蜀咖啡节宣传活动期间举行的产品展示活动。图自越通社
+
+活动于2027年3月6日至4月4日进入高峰期。新看点是首次在合并后的全省范围内扩大节庆空间。 得乐省人民委员会副主席、咖啡节组委会副主任Y Nhuân Byă表示，今年咖啡节新看点是以邦美蜀为中心，连接原料区、村寨、湖泊、森林和沿海地区。每个地方选择符合优势的活动，同时建设连接体验线路。咖啡节有烘焙、冲泡、品尝咖啡、农场体验、美食和社区文化等实践活动。创新创造、智慧咖啡种植、溯源、绿色生产和深加工等主题活动也将举行。 游客服务工作将大力应用数字技术，包括统一识别系统、活动日程、数字地图、旅游线路信息、二维码、AI聊天机器人和“得乐咖啡护照”等。组委会将公开日程、服务价格、承载量和联系单位，便于游客选择体验。 咖啡节期间还举办专业的贸易投资促进活动，以提高咖啡价值、扩大国际合作，其中最突出的是“邦美蜀——世界罗布斯塔之都”国际会议及咖啡深加工投资促进会、咖啡专业展销会、咖啡行业创新创意空间、越南精品咖啡周和罗布斯塔咖啡师比赛等。（完）
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/416-19-36-3.png?w=800&ssl=1&quality=75" alt="外交部长黎怀忠：越南重申主动、积极全面深入融入国际社会的方针"></div><p align="center"><em>外交部长黎怀忠：越南重申主动、积极全面深入融入国际社会的方针</em></p>
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/316-19-36-1.png?w=800&ssl=1&quality=1" alt="越南内务部与国际伙伴举行政策对话"></div><p align="center"><em>越南内务部与国际伙伴举行政策对话</em></p>
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/516-19-36-5.png?w=800&ssl=1&quality=1" alt="越美企业座谈会：连接资金、技术和市场，促进共同繁荣"></div><p align="center"><em>越美企业座谈会：连接资金、技术和市场，促进共同繁荣</em></p>
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/716-19-36-9.png?w=800&ssl=1&quality=1" alt="越南祖国阵线中央委员会主席致信慰问中国地震灾区受影响家庭"></div><p align="center"><em>越南祖国阵线中央委员会主席致信慰问中国地震灾区受影响家庭</em></p>
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/116-19-35-57.png?w=800&ssl=1&quality=1" alt="美国—东盟商务理事会欢迎越美贸易谈判取得进展"></div><p align="center"><em>美国—东盟商务理事会欢迎越美贸易谈判取得进展</em></p>
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/616-19-36-7.png?w=800&ssl=1&quality=1" alt="越共中央总书记、国家主席苏林会见美国总统唐纳德·特朗普"></div><p align="center"><em>越共中央总书记、国家主席苏林会见美国总统唐纳德·特朗普</em></p>
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/216-19-36-0.png?w=800&ssl=1&quality=1" alt="《互惠、公平和平衡贸易协定》：保持出口市场份额 促进体制改革"></div><p align="center"><em>《互惠、公平和平衡贸易协定》：保持出口市场份额 促进体制改革</em></p>
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2022/04/15/vna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg?w=800&ssl=1&quality=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
+
+<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/Images/no-zh-cn.jpg?w=800&ssl=1&quality=75" alt="促进创新教育 建设人力资源服务可持续发展"></div><p align="center"><em>促进创新教育 建设人力资源服务可持续发展</em></p>
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2024/10/25/1-25-23-11-9.png?w=800&ssl=1&quality=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div><p align="center"><em>越南国家主席梁强会见中共中央军委副主席张又侠</em></p>
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2025/08/19/5q8a376719-14-58-0.jpg?w=800&ssl=1&quality=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
+
+<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/27.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/28.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/JP.jpg?w=800&ssl=1&quality=70"></div>
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Adv/2021/11/16/adv-2.jpg?w=800&ssl=1&quality=75"></div>
+
+標籤：2027年邦美蜀咖啡节扩大体验空间
+
+
+---
+### 《互惠、公平和平衡贸易协定》：保持出口市场份额 促进体制改革
+
+*2026-12-16 07:39｜vietnam.vnanet.vn*
+
+《互惠、公平和平衡贸易协定》：保持出口市场份额 促进体制改革
+
+在全球贸易依然充满不确定性的背景下，越南与美国结束《互惠、公平和平衡贸易协定》（ART）谈判的意义已超越一份双边贸易协定的范畴。这一成果不仅有助于巩固两国经贸关系、为越南商品继续进入美国市场、保持市场存在提供更多基础，同时也提出了平衡贸易利益、改善营商环境以及提升越南在全球供应链中地位的要求。
+
+河内国家大学下属经济大学专家黎光明博士认为，如果说提升为全面战略伙伴关系构建了政治与外交框架，那么ART正是从经济层面将这一框架落到实处的体制支柱。
+
+《越美双边贸易协定》（BTA）实施25年来，两国贸易规模仅在2026年前11个月便已突破2000亿美元，亟需一套更加现代和相匹配的新“规则”。ART的核心作用在于推动越美经贸关系从规模扩张型增长转向更加稳定、平衡和可持续的发展。该协定不仅有助于破解结构性问题、降低关税政策的不确定性，还为数字贸易、知识产权和经济安全等新兴领域提供了明确的法律框架，为两国企业安心开展长期合作、将政治承诺转化为实质性贸易与投资奠定坚实基础。
+
+与全球最大经济体达成一项具有平衡性的贸易协定释放出三点鲜明信号。首先，在国际地位方面，越南彰显了自身作为战略伙伴、负责任的国家以及全球供应链中值得信赖的一环的地位，具备在平等互利基础上开展对话的实力。其次，谈及谈判能力方面，在国际贸易环境复杂多变的背景下，完成一项全面协定谈判充分展现了越南的实力、主动精神以及日益专业的对外开放与融合水平。
+
+此外，对投资界而言，ART释放出越南营商环境透明、日益贴近最高国际标准的积极信号。随着关税风险逐步化解，结合越南担任2027年APEC东道主带来的吸引力，高质量外商直接投资（FDI）将获得充足催化剂，加快到位进度并扩大生产规模。
+
+越南工贸部工业和贸易信息中心原副主任黎国方认为，结束ART谈判为越南与这一最重要、规模最大的出口市场维持经贸关系提供了有力支撑。
+
+目前，美国在越南出口总额中占据重要比重。另一方面，ART也有望通过扩大自美商品进口活动，为改善双边贸易平衡注入新动力。特别是在越共中央总书记、国家主席苏林赴美出席二十国集团（G20）领导人峰会期间，越南与美国合作伙伴签署了多项商业合同。
+
+不仅局限于进出口关系，履行ART中的各项承诺还将成为推动体制改革、改善营商环境和完善透明化法律体系的重要动力，助力企业提升合规能力、增强贸易活动透明度，从而更好满足国际市场的标准和要求。
+
+另一大机遇在于有望提升越南在全球供应链中的位次，为企业加大投资力度、提高生产能力并更深入融入全球价值链创造有利条件。
+
+黎国方强调，在众多国家均希望与美国开展贸易谈判的背景下，越南正积极发挥主动性与桥梁连接作用，有力推动谈判进程。
+
+除技术层级和部长级谈判外，越南工贸部还同外交部及相关部门紧密配合，开展高层外交与沟通协调，共同促进谈判进程。
+
+从与美国开展谈判的实践中，越南得出的更深层次启示在于必须坚定不移实施进出口市场多元化战略。特别是企业界必须成为这一进程中的先锋力量，灵活适应全球贸易格局的各类变化。（完）
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/416-19-36-3.png?w=800&ssl=1&quality=75" alt="外交部长黎怀忠：越南重申主动、积极全面深入融入国际社会的方针"></div>
+
+外交部长黎怀忠：越南重申主动、积极全面深入融入国际社会的方针
+
+应美国总统唐纳德·特朗普（Donald Trump）邀请，越共中央总书记、国家主席苏林率越南高级代表团于12月12日至15日赴美国出席二十国集团（G20）峰会并开展双边活动的行程已圆满结束。值此机会，越共中央政治局委员、外交部长黎怀忠就此次工作访问成果接受了媒体记者采访。
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/316-19-36-1.png?w=800&ssl=1&quality=1" alt="越南内务部与国际伙伴举行政策对话"></div><p align="center"><em>越南内务部与国际伙伴举行政策对话</em></p>
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/516-19-36-5.png?w=800&ssl=1&quality=1" alt="越美企业座谈会：连接资金、技术和市场，促进共同繁荣"></div>
+
+越美企业座谈会：连接资金、技术和市场，促进共同繁荣
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/716-19-36-9.png?w=800&ssl=1&quality=1" alt="越南祖国阵线中央委员会主席致信慰问中国地震灾区受影响家庭"></div>
+
+越南祖国阵线中央委员会主席致信慰问中国地震灾区受影响家庭
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/116-19-35-57.png?w=800&ssl=1&quality=1" alt="美国—东盟商务理事会欢迎越美贸易谈判取得进展"></div>
+
+美国—东盟商务理事会欢迎越美贸易谈判取得进展
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/616-19-36-7.png?w=800&ssl=1&quality=1" alt="越共中央总书记、国家主席苏林会见美国总统唐纳德·特朗普"></div>
+
+越共中央总书记、国家主席苏林会见美国总统唐纳德·特朗普
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/816-19-36-11.png?w=800&ssl=1&quality=70" alt="2027年邦美蜀咖啡节扩大体验空间"></div><p align="center"><em>2027年邦美蜀咖啡节扩大体验空间</em></p>
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2022/04/15/vna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg?w=800&ssl=1&quality=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
+
+<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/Images/no-zh-cn.jpg?w=800&ssl=1&quality=75" alt="促进创新教育 建设人力资源服务可持续发展"></div>
+
+促进创新教育 建设人力资源服务可持续发展
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2024/10/25/1-25-23-11-9.png?w=800&ssl=1&quality=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div>
+
+越南国家主席梁强会见中共中央军委副主席张又侠
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2025/08/19/5q8a376719-14-58-0.jpg?w=800&ssl=1&quality=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
+
+<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/27.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/28.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/JP.jpg?w=800&ssl=1&quality=70"></div>
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Adv/2021/11/16/adv-2.jpg?w=800&ssl=1&quality=75"></div>
+
+標籤：《互惠、公平和平衡贸易协定》：保持出口市场份额 促进体制改革
+
+
+---
 ### 越南国会常务委员会第九次会议：确保各项决策得到认真、统一、有效落实
 
 *2026-12-16 07:40｜vietnam.vnanet.vn*
@@ -724,29 +1230,31 @@
 
 特别是在年末、迎接新年和农历新年之际，国会主席陈青敏要求各机关绝不能松懈，不能让工作出现中断。所有任务都必须持续、顺畅地处理，确保按进度完成；不得出现积压、拖延现象，尤其是对于已经制定计划并明确完成期限的工作。（完）
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/216-7-38-10.jpg?w=800&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林在G20峰会期间会见多国领导人"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/416-19-36-3.png?w=800&ssl=1&quality=75" alt="外交部长黎怀忠：越南重申主动、积极全面深入融入国际社会的方针"></div>
 
-越共中央总书记、国家主席苏林在G20峰会期间会见多国领导人
+外交部长黎怀忠：越南重申主动、积极全面深入融入国际社会的方针
 
-在美国迈阿密出席二十国集团（G20）峰会期间，当地时间12月15日，越共中央总书记、国家主席苏林分别会见了中共中央总书记、国家主席习近平以及荷兰首相、印度总理、新加坡总理和俄罗斯外长。
+应美国总统唐纳德·特朗普（Donald Trump）邀请，越共中央总书记、国家主席苏林率越南高级代表团于12月12日至15日赴美国出席二十国集团（G20）峰会并开展双边活动的行程已圆满结束。值此机会，越共中央政治局委员、外交部长黎怀忠就此次工作访问成果接受了媒体记者采访。
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/316-7-39-43.png?w=800&ssl=1&quality=75" alt="越南与美国推动签署修订《避免双重征税协定》的议定书"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/316-19-36-1.png?w=800&ssl=1&quality=1" alt="越南内务部与国际伙伴举行政策对话"></div><p align="center"><em>越南内务部与国际伙伴举行政策对话</em></p>
 
-越南与美国推动签署修订《避免双重征税协定》的议定书
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/516-19-36-5.png?w=800&ssl=1&quality=1" alt="越美企业座谈会：连接资金、技术和市场，促进共同繁荣"></div>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/116-7-38-6.png?w=800&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林圆满结束赴美出席G20峰会及开展双边活动行程"></div>
+越美企业座谈会：连接资金、技术和市场，促进共同繁荣
 
-越共中央总书记、国家主席苏林圆满结束赴美出席G20峰会及开展双边活动行程
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/716-19-36-9.png?w=800&ssl=1&quality=1" alt="越南祖国阵线中央委员会主席致信慰问中国地震灾区受影响家庭"></div>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/415-18-58-44.png?w=800&ssl=1&quality=75" alt="黎明兴总理：岘港需集中落实三大战略转型"></div><p align="center"><em>黎明兴总理：岘港需集中落实三大战略转型</em></p>
+越南祖国阵线中央委员会主席致信慰问中国地震灾区受影响家庭
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/615-18-58-48.png?w=800&ssl=1&quality=1" alt="加强越中党内检查合作 巩固两国政治互信"></div><p align="center"><em>加强越中党内检查合作 巩固两国政治互信</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/116-19-35-57.png?w=800&ssl=1&quality=1" alt="美国—东盟商务理事会欢迎越美贸易谈判取得进展"></div>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/1015-18-58-54.png?w=800&ssl=1&quality=1" alt="国际媒体积极评价越美经贸合作前景"></div><p align="center"><em>国际媒体积极评价越美经贸合作前景</em></p>
+美国—东盟商务理事会欢迎越美贸易谈判取得进展
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/515-18-58-46.png?w=800&ssl=1&quality=1" alt="2026年越南—欧盟日：弘扬遗产价值 促进可持续发展"></div><p align="center"><em>2026年越南—欧盟日：弘扬遗产价值 促进可持续发展</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/616-19-36-7.png?w=800&ssl=1&quality=1" alt="越共中央总书记、国家主席苏林会见美国总统唐纳德·特朗普"></div>
 
-2026年“越南—欧盟日”：弘扬遗产价值 促进可持续发展
+越共中央总书记、国家主席苏林会见美国总统唐纳德·特朗普
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/816-19-36-11.png?w=800&ssl=1&quality=70" alt="2027年邦美蜀咖啡节扩大体验空间"></div><p align="center"><em>2027年邦美蜀咖啡节扩大体验空间</em></p>
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2022/04/15/vna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg?w=800&ssl=1&quality=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
@@ -792,29 +1300,31 @@
 
 推动签署修订议定书并尽早完成批准程序，使《越美避免双重征税协定》正式生效是巩固企业界信心、提升投资营商环境透明度与可预期性的重要举措之一，为促进双向投资流动、技术转让、贸易发展以及拓展越美经济合作注入强劲动力。（完）
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/216-7-38-10.jpg?w=800&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林在G20峰会期间会见多国领导人"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/416-19-36-3.png?w=800&ssl=1&quality=75" alt="外交部长黎怀忠：越南重申主动、积极全面深入融入国际社会的方针"></div>
 
-越共中央总书记、国家主席苏林在G20峰会期间会见多国领导人
+外交部长黎怀忠：越南重申主动、积极全面深入融入国际社会的方针
 
-在美国迈阿密出席二十国集团（G20）峰会期间，当地时间12月15日，越共中央总书记、国家主席苏林分别会见了中共中央总书记、国家主席习近平以及荷兰首相、印度总理、新加坡总理和俄罗斯外长。
+应美国总统唐纳德·特朗普（Donald Trump）邀请，越共中央总书记、国家主席苏林率越南高级代表团于12月12日至15日赴美国出席二十国集团（G20）峰会并开展双边活动的行程已圆满结束。值此机会，越共中央政治局委员、外交部长黎怀忠就此次工作访问成果接受了媒体记者采访。
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/416-7-39-45.png?w=800&ssl=1&quality=75" alt="越南国会常务委员会第九次会议：确保各项决策得到认真、统一、有效落实"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/316-19-36-1.png?w=800&ssl=1&quality=1" alt="越南内务部与国际伙伴举行政策对话"></div><p align="center"><em>越南内务部与国际伙伴举行政策对话</em></p>
 
-越南国会常务委员会第九次会议：确保各项决策得到认真、统一、有效落实
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/516-19-36-5.png?w=800&ssl=1&quality=1" alt="越美企业座谈会：连接资金、技术和市场，促进共同繁荣"></div>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/116-7-38-6.png?w=800&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林圆满结束赴美出席G20峰会及开展双边活动行程"></div>
+越美企业座谈会：连接资金、技术和市场，促进共同繁荣
 
-越共中央总书记、国家主席苏林圆满结束赴美出席G20峰会及开展双边活动行程
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/716-19-36-9.png?w=800&ssl=1&quality=1" alt="越南祖国阵线中央委员会主席致信慰问中国地震灾区受影响家庭"></div>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/415-18-58-44.png?w=800&ssl=1&quality=75" alt="黎明兴总理：岘港需集中落实三大战略转型"></div><p align="center"><em>黎明兴总理：岘港需集中落实三大战略转型</em></p>
+越南祖国阵线中央委员会主席致信慰问中国地震灾区受影响家庭
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/615-18-58-48.png?w=800&ssl=1&quality=1" alt="加强越中党内检查合作 巩固两国政治互信"></div><p align="center"><em>加强越中党内检查合作 巩固两国政治互信</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/116-19-35-57.png?w=800&ssl=1&quality=1" alt="美国—东盟商务理事会欢迎越美贸易谈判取得进展"></div>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/1015-18-58-54.png?w=800&ssl=1&quality=1" alt="国际媒体积极评价越美经贸合作前景"></div><p align="center"><em>国际媒体积极评价越美经贸合作前景</em></p>
+美国—东盟商务理事会欢迎越美贸易谈判取得进展
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/515-18-58-46.png?w=800&ssl=1&quality=1" alt="2026年越南—欧盟日：弘扬遗产价值 促进可持续发展"></div><p align="center"><em>2026年越南—欧盟日：弘扬遗产价值 促进可持续发展</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/616-19-36-7.png?w=800&ssl=1&quality=1" alt="越共中央总书记、国家主席苏林会见美国总统唐纳德·特朗普"></div>
 
-2026年“越南—欧盟日”：弘扬遗产价值 促进可持续发展
+越共中央总书记、国家主席苏林会见美国总统唐纳德·特朗普
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/816-19-36-11.png?w=800&ssl=1&quality=70" alt="2027年邦美蜀咖啡节扩大体验空间"></div><p align="center"><em>2027年邦美蜀咖啡节扩大体验空间</em></p>
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2022/04/15/vna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg?w=800&ssl=1&quality=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
@@ -860,19 +1370,19 @@
 
 在汇聚全球领导人、代表性企业以及专家学者共同探讨人工智能（AI）、能源、数字资产及前沿科技规则制定等议题的全球科技论坛上发言时，越共中央总书记、国家主席苏林重申，越南珍视外国企业和投资者在越南国家发展进程中作出的积极贡献。越南希望进一步提升合作水平：不仅限于吸引资金，更要携手开展技术研发、培育新兴产业、创造可持续附加值，大力弘扬“共同创新”精神，从产品研发的最初环节深度参与其中，共同打造具有全球竞争力的科技产品。 此外，越共中央总书记、国家主席苏林还同各国领导人、代表团团长以及多家跨国集团、投资基金和国际合作伙伴进行了广泛接触；会见了20多位大型企业负责人；重申越南将继续为美国企业赴越投资兴业创造便利条件，将构想转化为切实造福两国企业和人民的合作项目。 在越共中央总书记、国家主席苏林及越南高级代表团和美方代表的共同见证下，双方在航空与物流、高新技术、医疗卫生与创新、能源、基础设施、金融及旅游等领域交换了多项高价值合作文件及商业合同。 越共中央总书记、国家主席苏林圆满结束出席G20领导人峰会及在美开展双边活动行程，持续彰显了越南在新的发展纪元中坚定奉行独立、自主、自强、全方位、多样化以及主动、积极推进全面、深入、高效融入国际社会的外交路线。（完）
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/216-7-38-10.jpg?w=800&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林在G20峰会期间会见多国领导人"></div><p align="center"><em>越共中央总书记、国家主席苏林在G20峰会期间会见多国领导人</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/416-19-36-3.png?w=800&ssl=1&quality=75" alt="外交部长黎怀忠：越南重申主动、积极全面深入融入国际社会的方针"></div><p align="center"><em>外交部长黎怀忠：越南重申主动、积极全面深入融入国际社会的方针</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/416-7-39-45.png?w=800&ssl=1&quality=75" alt="越南国会常务委员会第九次会议：确保各项决策得到认真、统一、有效落实"></div><p align="center"><em>越南国会常务委员会第九次会议：确保各项决策得到认真、统一、有效落实</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/316-19-36-1.png?w=800&ssl=1&quality=1" alt="越南内务部与国际伙伴举行政策对话"></div><p align="center"><em>越南内务部与国际伙伴举行政策对话</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/316-7-39-43.png?w=800&ssl=1&quality=75" alt="越南与美国推动签署修订《避免双重征税协定》的议定书"></div><p align="center"><em>越南与美国推动签署修订《避免双重征税协定》的议定书</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/516-19-36-5.png?w=800&ssl=1&quality=1" alt="越美企业座谈会：连接资金、技术和市场，促进共同繁荣"></div><p align="center"><em>越美企业座谈会：连接资金、技术和市场，促进共同繁荣</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/415-18-58-44.png?w=800&ssl=1&quality=75" alt="黎明兴总理：岘港需集中落实三大战略转型"></div><p align="center"><em>黎明兴总理：岘港需集中落实三大战略转型</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/716-19-36-9.png?w=800&ssl=1&quality=1" alt="越南祖国阵线中央委员会主席致信慰问中国地震灾区受影响家庭"></div><p align="center"><em>越南祖国阵线中央委员会主席致信慰问中国地震灾区受影响家庭</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/615-18-58-48.png?w=800&ssl=1&quality=1" alt="加强越中党内检查合作 巩固两国政治互信"></div><p align="center"><em>加强越中党内检查合作 巩固两国政治互信</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/116-19-35-57.png?w=800&ssl=1&quality=1" alt="美国—东盟商务理事会欢迎越美贸易谈判取得进展"></div><p align="center"><em>美国—东盟商务理事会欢迎越美贸易谈判取得进展</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/1015-18-58-54.png?w=800&ssl=1&quality=1" alt="国际媒体积极评价越美经贸合作前景"></div><p align="center"><em>国际媒体积极评价越美经贸合作前景</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/616-19-36-7.png?w=800&ssl=1&quality=1" alt="越共中央总书记、国家主席苏林会见美国总统唐纳德·特朗普"></div><p align="center"><em>越共中央总书记、国家主席苏林会见美国总统唐纳德·特朗普</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/515-18-58-46.png?w=800&ssl=1&quality=1" alt="2026年越南—欧盟日：弘扬遗产价值 促进可持续发展"></div><p align="center"><em>2026年越南—欧盟日：弘扬遗产价值 促进可持续发展</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/816-19-36-11.png?w=800&ssl=1&quality=70" alt="2027年邦美蜀咖啡节扩大体验空间"></div><p align="center"><em>2027年邦美蜀咖啡节扩大体验空间</em></p>
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2022/04/15/vna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg?w=800&ssl=1&quality=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
@@ -891,384 +1401,6 @@
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Adv/2021/11/16/adv-2.jpg?w=800&ssl=1&quality=75"></div>
 
 標籤：越共中央总书记、国家主席苏林圆满结束赴美出席G20峰会及开展双边活动行程
-
-
----
-### 黎明兴总理：岘港需集中落实三大战略转型
-
-*2026-12-15 07:03｜vietnam.vnanet.vn*
-
-12月15日，越南政府总理黎明兴在岘港市行政中心出席《至2050年和展望至2075年岘港市总体规划》公布仪式暨2026年投资促进会议。
-
-会议上，黎明兴总理向岘港市颁发了已获批准的岘港市总体规划决定书。据此，规划覆盖全市行政边界，包括黄沙特区和法律规定管理范围内的海域空间，自然面积约11870平方公里，这是行政单位调整后统一组织发展空间的重要基础。 总体规划提出目标是到2050年，岘港市成为生态、现代、智慧、富有特色、安全、宜居、具有吸引力和国际地位的海滨城市，是国家重要增长极；展望至2075年，岘港连接全球，跻身亚洲领先特色城市组，并逐步满足特殊城市标准。 黎明兴总理在讲话中指出，岘港具有经济、社会、国防、安全战略位置，是中部—西原地区大城市、发展动力和中心，是东西经济走廊的东部门户。岘港在自然、文化历史传统和人民方面拥有许多潜力和优势，基础设施系统得到同步、现代投资发展，具有高度连接性。
-
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/xX4FBcBlAcyvhgPS0_UDaa5VR2J_DqIUybLcd0rPwBqvBs1ulzcsN8KYwtvQkF3KFW0N_kqc2orVVeixNRkn9_kqBzKCx-1qIiWD319HUUFBoegyZK6M6GAaRv5uuJ9BRKKMrtDYhi4vAV3OSi_bKbi2o_9WACfTaBlrH6tZ_Ws/vnanet_potal-thu-tuong-le-minh-hung-du-hoi-nghi-cong-bo-quy-hoach-chung-thanh-pho-da-nang-9221122.jpg.avif?w=800&ssl=1&quality=75" alt="vnanet_potal-thu-tuong-le-minh-hung-du-hoi-nghi-cong-bo-quy-hoach-chung-thanh-pho-da-nang-9221122.jpg"></div><p align="center"><em>vnanet_potal-thu-tuong-le-minh-hung-du-hoi-nghi-cong-bo-quy-hoach-chung-thanh-pho-da-nang-9221122.jpg</em></p>
-
-黎明兴总理向岘港市颁发该市总体规划决定书。图自越通社
-
-黎明兴总理对城市总体规划采用多极、多中心、多层级、多层次的都市链模式，结构为“3区—3极—2轴—4走廊”等给予高度评价。为有效落实至2050年城市规划和展望至2075年，黎明兴总理建议岘港市集中落实好三大战略转型：从扩大空间转向提高空间组织效率；从主要依靠开发基于自然优势的增长转向基于生产率、技术、创新创意和人力资源质量的增长；从区域发展中心转变为具有连接国内和国际市场、供应链能力的重要增长极。 关于今后重点任务和措施，黎明兴总理要求该市抓紧将规划具体化为各项计划、方案，按“明确人、明确事、明确责任、明确进度、明确结果”精神分配资源；整合、连接各发展空间；明确每个区域、每个中心和经济增长走廊的作用和职能。 黎明兴总理建议岘港集中实现战略基础设施和区域连接突破，推进工业园区、经济区、城市中心、生产服务中心与高速公路系统、海港和大型交通枢纽连接。 黎明兴总理还指出，必须强力改革投资环境，解决瓶颈并提高执行责任；继续按权限审查、简化行政手续，推进数字化转型，降低民众、企业合规成本；集中处理土地、征地拆迁、投资审批流程中遇到的困难，加强中央和地方之间的密切配合。
-
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/xX4FBcBlAcyvhgPS0_UDaa5VR2J_DqIUybLcd0rPwBqvBs1ulzcsN8KYwtvQkF3KFW0N_kqc2orVVeixNRkn9_kqBzKCx-1qIiWD319HUUFBoegyZK6M6GAaRv5uuJ9BRKKMrtDYhi4vAV3OSi_bKabcNCoZ7bedTYgLdCEuSG4/vnanet_potal-thu-tuong-le-minh-hung-du-hoi-nghi-cong-bo-quy-hoach-chung-thanh-pho-da-nang-9221073.jpg.avif?w=800&ssl=1&quality=75" alt="vnanet_potal-thu-tuong-le-minh-hung-du-hoi-nghi-cong-bo-quy-hoach-chung-thanh-pho-da-nang-9221073.jpg"></div><p align="center"><em>vnanet_potal-thu-tuong-le-minh-hung-du-hoi-nghi-cong-bo-quy-hoach-chung-thanh-pho-da-nang-9221073.jpg</em></p>
-
-黎明兴总理参观岘港市规划沙盘模型。图自越通社
-
-黎明兴总理肯定，今天公布的规划不仅为岘港、中部—西原地区和全国开辟新发展空间，还为该市迎接高质量、长期投资流创造条件。岘港需集中吸引四个具有引领性领域的投资。 值此机会，黎明兴总理代表政府感谢投资者、企业和国际组织信任选择岘港乃至越南投资、合作。相信，岘港将把规划愿景转化为有效项目，把投资信心转化为实质增长资源，把增长成果转化为民众日益美好的生活。 值此机会，岘港市还颁发13个项目投资批准决定、投资登记证和投资者选择结果批准决定，总投资超过136万亿越盾。会议还举行与国内外伙伴7份谅解备忘录、合作协议交接仪式，集中于该市有潜力和发展方向的领域，如可再生能源、农业、旅游、文化产业、国际金融、绿色金融、数字金融和碳信用市场。（完）
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/216-7-38-10.jpg?w=800&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林在G20峰会期间会见多国领导人"></div><p align="center"><em>越共中央总书记、国家主席苏林在G20峰会期间会见多国领导人</em></p>
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/416-7-39-45.png?w=800&ssl=1&quality=75" alt="越南国会常务委员会第九次会议：确保各项决策得到认真、统一、有效落实"></div><p align="center"><em>越南国会常务委员会第九次会议：确保各项决策得到认真、统一、有效落实</em></p>
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/316-7-39-43.png?w=800&ssl=1&quality=75" alt="越南与美国推动签署修订《避免双重征税协定》的议定书"></div><p align="center"><em>越南与美国推动签署修订《避免双重征税协定》的议定书</em></p>
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/116-7-38-6.png?w=800&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林圆满结束赴美出席G20峰会及开展双边活动行程"></div><p align="center"><em>越共中央总书记、国家主席苏林圆满结束赴美出席G20峰会及开展双边活动行程</em></p>
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/615-18-58-48.png?w=800&ssl=1&quality=1" alt="加强越中党内检查合作 巩固两国政治互信"></div><p align="center"><em>加强越中党内检查合作 巩固两国政治互信</em></p>
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/1015-18-58-54.png?w=800&ssl=1&quality=1" alt="国际媒体积极评价越美经贸合作前景"></div><p align="center"><em>国际媒体积极评价越美经贸合作前景</em></p>
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/515-18-58-46.png?w=800&ssl=1&quality=1" alt="2026年越南—欧盟日：弘扬遗产价值 促进可持续发展"></div><p align="center"><em>2026年越南—欧盟日：弘扬遗产价值 促进可持续发展</em></p>
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2022/04/15/vna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg?w=800&ssl=1&quality=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
-
-<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/Images/no-zh-cn.jpg?w=800&ssl=1&quality=75" alt="促进创新教育 建设人力资源服务可持续发展"></div><p align="center"><em>促进创新教育 建设人力资源服务可持续发展</em></p>
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2024/10/25/1-25-23-11-9.png?w=800&ssl=1&quality=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div><p align="center"><em>越南国家主席梁强会见中共中央军委副主席张又侠</em></p>
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2025/08/19/5q8a376719-14-58-0.jpg?w=800&ssl=1&quality=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
-
-<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/27.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/28.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/JP.jpg?w=800&ssl=1&quality=70"></div>
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Adv/2021/11/16/adv-2.jpg?w=800&ssl=1&quality=75"></div>
-
-標籤：黎明兴总理：岘港需集中落实三大战略转型
-
-
----
-### 加强越中党内检查合作 巩固两国政治互信
-
-*2026-12-15 07:03｜vietnam.vnanet.vn*
-
-12月15日上午，越共中央政治局委员、中央书记处书记、中央检查委员会主任陈士青在河内会见了中国驻越南特命全权大使何炜。
-
-越共中央检查委员会主任陈士青在会见中祝贺中国近期取得的重大发展成就，特别是在实施第十五个五年经济社会发展规划（2026—2030年）的第一年所取得的成就；对中国共产党第二十届中央委员会第五次全体会议就继续完善全面从严治党、长期坚持和持之以恒的管党治党制度作出了多项重要决策给予高度评价。 陈士青强调，越南党和国家始终将发展对华关系置于优先位置，决心同中国一道努力落实两党两国高层重要共识，推动越中关系迈上新台阶，造福两国人民，为维护地区和世界和平、稳定与发展作出贡献。 在谈及落实两党两国最高领导人重要共识的措施时，陈士青建议中国驻越南大使馆发挥桥梁作用，继续同越方配合，保持经常性高层交往与接触，进一步巩固两党、两国之间的政治互信；继续加强两党合作机制，尤其是进一步加强越南共产党中央检查委员会与中国共产党中央纪律检查委员会及中国有关机构之间的合作，及时交流经验，围绕专业领域及双方共同关心的问题开展干部培训合作。 陈士青希望双方进一步深化各领域务实合作，扩大投资，推动贸易均衡、可持续发展，提升科技合作水平，扩大两国人民之间的交流。 何炜大使祝贺越南近期取得的重要成就，特别是2026年取得的成就。2026年是越南共产党第十四次全国代表大会决议在以越共中央总书记、国家主席苏林为首的越南共产党中央委员会领导下实施的第一年。 何炜表示赞赏并赞同越共中央检查委员会主任提出的指导性意见，大使强调，中国始终高度重视并优先发展对越合作关系，愿同越南有关机构，包括中央检查委员会，保持密切配合，有效落实两党两国高层重要共识，推动两党加强交往、合作以及理论和实践经验交流，促进两国各领域合作更加高效、务实、可持续地发展，为两国人民带来切实利益。 值此机会，中央检查委员会主任陈士青向甘肃省会宁县严重地震灾害中的受灾群众转达问候。（完）
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/216-7-38-10.jpg?w=800&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林在G20峰会期间会见多国领导人"></div><p align="center"><em>越共中央总书记、国家主席苏林在G20峰会期间会见多国领导人</em></p>
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/416-7-39-45.png?w=800&ssl=1&quality=75" alt="越南国会常务委员会第九次会议：确保各项决策得到认真、统一、有效落实"></div><p align="center"><em>越南国会常务委员会第九次会议：确保各项决策得到认真、统一、有效落实</em></p>
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/316-7-39-43.png?w=800&ssl=1&quality=75" alt="越南与美国推动签署修订《避免双重征税协定》的议定书"></div><p align="center"><em>越南与美国推动签署修订《避免双重征税协定》的议定书</em></p>
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/116-7-38-6.png?w=800&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林圆满结束赴美出席G20峰会及开展双边活动行程"></div><p align="center"><em>越共中央总书记、国家主席苏林圆满结束赴美出席G20峰会及开展双边活动行程</em></p>
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/415-18-58-44.png?w=800&ssl=1&quality=75" alt="黎明兴总理：岘港需集中落实三大战略转型"></div><p align="center"><em>黎明兴总理：岘港需集中落实三大战略转型</em></p>
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/1015-18-58-54.png?w=800&ssl=1&quality=1" alt="国际媒体积极评价越美经贸合作前景"></div><p align="center"><em>国际媒体积极评价越美经贸合作前景</em></p>
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/515-18-58-46.png?w=800&ssl=1&quality=1" alt="2026年越南—欧盟日：弘扬遗产价值 促进可持续发展"></div><p align="center"><em>2026年越南—欧盟日：弘扬遗产价值 促进可持续发展</em></p>
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2022/04/15/vna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg?w=800&ssl=1&quality=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
-
-<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/Images/no-zh-cn.jpg?w=800&ssl=1&quality=75" alt="促进创新教育 建设人力资源服务可持续发展"></div><p align="center"><em>促进创新教育 建设人力资源服务可持续发展</em></p>
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2024/10/25/1-25-23-11-9.png?w=800&ssl=1&quality=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div><p align="center"><em>越南国家主席梁强会见中共中央军委副主席张又侠</em></p>
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2025/08/19/5q8a376719-14-58-0.jpg?w=800&ssl=1&quality=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
-
-<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/27.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/28.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/JP.jpg?w=800&ssl=1&quality=70"></div>
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Adv/2021/11/16/adv-2.jpg?w=800&ssl=1&quality=75"></div>
-
-標籤：加强越中党内检查合作 巩固两国政治互信
-
-
----
-### 国际媒体积极评价越美经贸合作前景
-
-*2026-12-15 07:03｜vietnam.vnanet.vn*
-
-多家国际通讯社及主流媒体于12月15日纷纷报道，当地时间12月14日，值此二十国集团（G20）峰会在美国佛罗里达州迈阿密举行之际，越共中央总书记、国家主席苏林与美国总统唐纳德·特朗普共同签署了关于结束《越南与美国对等、公平与平衡贸易协定》（ART）谈判的联合声明。
-
-总体来看，外国媒体普遍评价这一成果是越美经贸关系迈出的重要一步，为进一步推动双边贸易、投资及多领域合作开辟了广阔前景，同时也充分肯定了越南在区域乃至全球供应链中日益凸显的重要作用。 美联社（AP）、法新社（AFP）等国际通讯社以及《海峡时报》（The Straits Times）、《日经亚洲》（Nikkei Asia）、《福布斯》（Forbes）和印度财经日报《商业标准报》（Business Standard）等国际主流媒体均对这一事件进行了重点报道。相关报道认为，两国领导人签署确认结束ART谈判的联合声明，标志着越美经贸关系迈出了重要一步。
-
-各家媒体特别关注白宫发布的消息，即两国领导人共同宣布了总价值逾190亿美元的一系列商业协议。其中尤为引人注目的是波音公司向越南太阳富国航空公司（Sun PhuQuoc Airways）出售逾20架波音777客机的合同，总额高达132亿美元。据白宫公布的信息，该笔交易预计将为美国制造业领域提供超过5.1万个就业岗位。 法新社同样认为上述事件有助于推动双边贸易关系发展，并特别关注越南向美国商品开放市场、加强知识产权保护，以及促进两国在航空、防务、能源和科技等领域的合作内容。该通讯社同时指出，在国际企业推进供应链多元化的背景下，越南已崛起为一个重要的制造中心。 与此同时，部分区域媒体则重点关注双方仍在继续完善的各项细节内容，以及谈判结束后各项贸易承诺的落实前景。新加坡《海峡时报》（The Straits Times）在12月15日的报道中，聚焦了美国对越南输美商品的关税政策以及最终完成协定签署的后续步骤。由此可见，区域媒体高度关注美方对越贸易政策的稳定性与可预期性，以及各项经贸承诺的实际履约能力。 多家媒体援引越共中央总书记、国家主席苏林的话报道称，越南将继续为美国企业在越长期投资兴业创造便利条件，同时与美方密切配合，推动双边经贸关系朝着平衡、和谐、互利的方向发展。据国际媒体报道，美国总统唐纳德·特朗普表示，双方将抓紧完成剩余各项工作，力争早日正式签署协定，并坚信这将成为两国友好合作关系迈入新发展阶段的重要起点。 总体而言，国际舆论普遍认为，越美结束《对等、公平与平衡贸易协定》（ART）谈判是一项积极进展，有助于进一步具体落实越美全面战略伙伴关系框架，并为推动双边经贸合作注入新的强劲动力。（完）
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/216-7-38-10.jpg?w=800&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林在G20峰会期间会见多国领导人"></div><p align="center"><em>越共中央总书记、国家主席苏林在G20峰会期间会见多国领导人</em></p>
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/416-7-39-45.png?w=800&ssl=1&quality=75" alt="越南国会常务委员会第九次会议：确保各项决策得到认真、统一、有效落实"></div><p align="center"><em>越南国会常务委员会第九次会议：确保各项决策得到认真、统一、有效落实</em></p>
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/316-7-39-43.png?w=800&ssl=1&quality=75" alt="越南与美国推动签署修订《避免双重征税协定》的议定书"></div><p align="center"><em>越南与美国推动签署修订《避免双重征税协定》的议定书</em></p>
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/116-7-38-6.png?w=800&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林圆满结束赴美出席G20峰会及开展双边活动行程"></div><p align="center"><em>越共中央总书记、国家主席苏林圆满结束赴美出席G20峰会及开展双边活动行程</em></p>
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/415-18-58-44.png?w=800&ssl=1&quality=75" alt="黎明兴总理：岘港需集中落实三大战略转型"></div><p align="center"><em>黎明兴总理：岘港需集中落实三大战略转型</em></p>
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/615-18-58-48.png?w=800&ssl=1&quality=1" alt="加强越中党内检查合作 巩固两国政治互信"></div><p align="center"><em>加强越中党内检查合作 巩固两国政治互信</em></p>
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/515-18-58-46.png?w=800&ssl=1&quality=1" alt="2026年越南—欧盟日：弘扬遗产价值 促进可持续发展"></div><p align="center"><em>2026年越南—欧盟日：弘扬遗产价值 促进可持续发展</em></p>
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2022/04/15/vna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg?w=800&ssl=1&quality=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
-
-<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/Images/no-zh-cn.jpg?w=800&ssl=1&quality=75" alt="促进创新教育 建设人力资源服务可持续发展"></div><p align="center"><em>促进创新教育 建设人力资源服务可持续发展</em></p>
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2024/10/25/1-25-23-11-9.png?w=800&ssl=1&quality=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div><p align="center"><em>越南国家主席梁强会见中共中央军委副主席张又侠</em></p>
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2025/08/19/5q8a376719-14-58-0.jpg?w=800&ssl=1&quality=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
-
-<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/27.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/28.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/JP.jpg?w=800&ssl=1&quality=70"></div>
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Adv/2021/11/16/adv-2.jpg?w=800&ssl=1&quality=75"></div>
-
-標籤：国际媒体积极评价越美经贸合作前景
-
-
----
-### 2026年“越南—欧盟日”：弘扬遗产价值 促进可持续发展
-
-*2026-12-15 07:03｜vietnam.vnanet.vn*
-
-12月15日，越南外交部同欧盟驻越南代表团在河内共同举办题为“弘扬遗产价值 促进可持续发展”的2026年“越南—欧盟日”活动。
-
-继2024年在下龙举办的“越南—欧盟日：携手共建清洁环境”以及2025年在安子举办的“越南—欧盟日：通向可持续未来的文化桥梁”取得圆满成功后，今年的活动选址在拥有悠久手工制陶传统的钵场陶瓷村举行。 越南外交部副部长黎氏秋姮在开幕式致辞中强调，2026年是具有特殊意义的一年，标志着越南与欧盟关系实现了突破性发展——双方已于2026年1月正式将双边关系提升为全面战略伙伴关系。欧洲理事会主席安东尼奥·科斯塔（António Costa）今年对越南的访问，以及越共中央总书记、国家主席苏林对欧盟的访问，为双边关系注入了强劲动力，进一步巩固了政治基础，并明确了双方在新阶段的战略合作方向。 黎氏秋姮副部长指出，文化在这一进程中始终占据着特殊地位，是增进双方民众深入了解彼此历史、民族特色、传统价值及人文风貌的重要桥梁。围绕今年活动的主题，“越南—欧盟日”再次彰显了双方的共同认知，即保护和弘扬文化遗产必须与经济发展、环境保护及提升人民生活质量置于和谐统一的关系之中加以统筹推进。 黎氏秋姮副部长强调，保护和弘扬遗产不仅在于留存过去的珍贵价值，更是一项肩负使命、面向未来创造新价值的时代机遇。遗产保护也是越南与欧洲开展合作的潜在领域，双方可进一步加强经验交流，在遗产保护、可持续旅游发展、文化产业、绿色转型以及科技赋能遗产管理与推广等方面推动更多务实倡议落地见效。
-
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/POP_JT9s5vqeMU5RDjAR5gaIqUjVDbaIra8wi08ulhMF5XrYFUr8oOtNalyQjxSQQK8iNlIKJQRlTW74ixlEOyLM71L2kvG-z5v2YcmLrqf3p-nphg3KadLnUkmMuMquyHmuXYXfnEPeQcuNVe60I_c1To_0Yfy2BZx2qRX5alU/vnanet_potal-ngay-viet-nam-e28093-eu-2026-phat-huy-gia-tri-di-san-vi-phat-trien-ben-vung-9222065.jpg.avif?w=800&ssl=1&quality=75" alt="vnanet_potal-ngay-viet-nam-e28093-eu-2026-phat-huy-gia-tri-di-san-vi-phat-trien-ben-vung-9222065.jpg"></div><p align="center"><em>vnanet_potal-ngay-viet-nam-e28093-eu-2026-phat-huy-gia-tri-di-san-vi-phat-trien-ben-vung-9222065.jpg</em></p>
-
-黎氏秋姮副部长与各位代表体验陶瓷制品的拉坯成型工序。图自越通社
-
-活动期间，黎氏秋姮副部长与各位代表在钵场民间艺人的指导下，亲身体验了陶瓷制品的拉坯成型工序。通过每一道细致入微的操作，代表们切身感受到传统手工艺的精巧匠心与深厚功力，更加深刻地领悟到历代手工艺人薪火相传、精心守护的文化价值。此次活动有力促进了民间交流与民心相通，进一步增进了越南与欧盟各成员国之间的相互理解与传统友谊。 欧盟驻越南代表团临时代办拉斐尔·布斯塔曼特（Rafael Bustamante）表示，此次活动是代表团深入了解钵场古村的绝佳契机，不仅能领略当地的传统手工艺与制陶艺术，还能体验独具特色的文化底蕴与传统美食。在他看来，这也是民间交流的重要组成部分。欧盟驻越代表团临时代办对越南政府举办这一富有意义的活动表示衷心感谢，并认为活动为越南与欧洲未来的合作开拓了诸多新思路。 黎氏秋姮副部长认为，遗产唯有在当代得到社区的珍视、守护、创新与持续弘扬，才能真正焕发出勃勃生机；而民间艺人、能工巧匠以及当地社区民众就是这些宝贵价值的直接传承者。 黎氏秋姮副部长指出，保护遗产不仅是对历史和先辈肩负的责任，更是一项面向未来的长远投资，能够有效创造生计、促进旅游业繁荣、推动文化产业发展，并为实现可持续发展目标作出积极贡献。（完）
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/216-7-38-10.jpg?w=800&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林在G20峰会期间会见多国领导人"></div><p align="center"><em>越共中央总书记、国家主席苏林在G20峰会期间会见多国领导人</em></p>
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/416-7-39-45.png?w=800&ssl=1&quality=75" alt="越南国会常务委员会第九次会议：确保各项决策得到认真、统一、有效落实"></div><p align="center"><em>越南国会常务委员会第九次会议：确保各项决策得到认真、统一、有效落实</em></p>
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/316-7-39-43.png?w=800&ssl=1&quality=75" alt="越南与美国推动签署修订《避免双重征税协定》的议定书"></div><p align="center"><em>越南与美国推动签署修订《避免双重征税协定》的议定书</em></p>
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/116-7-38-6.png?w=800&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林圆满结束赴美出席G20峰会及开展双边活动行程"></div><p align="center"><em>越共中央总书记、国家主席苏林圆满结束赴美出席G20峰会及开展双边活动行程</em></p>
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/415-18-58-44.png?w=800&ssl=1&quality=75" alt="黎明兴总理：岘港需集中落实三大战略转型"></div><p align="center"><em>黎明兴总理：岘港需集中落实三大战略转型</em></p>
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/615-18-58-48.png?w=800&ssl=1&quality=1" alt="加强越中党内检查合作 巩固两国政治互信"></div><p align="center"><em>加强越中党内检查合作 巩固两国政治互信</em></p>
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/1015-18-58-54.png?w=800&ssl=1&quality=1" alt="国际媒体积极评价越美经贸合作前景"></div><p align="center"><em>国际媒体积极评价越美经贸合作前景</em></p>
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2022/04/15/vna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg?w=800&ssl=1&quality=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
-
-<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/Images/no-zh-cn.jpg?w=800&ssl=1&quality=75" alt="促进创新教育 建设人力资源服务可持续发展"></div><p align="center"><em>促进创新教育 建设人力资源服务可持续发展</em></p>
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2024/10/25/1-25-23-11-9.png?w=800&ssl=1&quality=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div><p align="center"><em>越南国家主席梁强会见中共中央军委副主席张又侠</em></p>
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2025/08/19/5q8a376719-14-58-0.jpg?w=800&ssl=1&quality=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
-
-<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/27.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/28.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/JP.jpg?w=800&ssl=1&quality=70"></div>
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Adv/2021/11/16/adv-2.jpg?w=800&ssl=1&quality=75"></div>
-
-標籤：2026年“越南—欧盟日”：弘扬遗产价值 促进可持续发展
-
-
----
-### 越南国会主席陈青敏：弘扬全国抗战精神 建设和平、独立、富强的国家
-
-*2026-12-15 07:03｜vietnam.vnanet.vn*
-
-12月15日上午，越共中央政治局委员、国会主席陈青敏在河内出席纪念全国抗战80周年（1946年12月19日—2026年12月19日）的党和国家领导人与革命老干部、有功人员及历史见证人代表座谈会并发表讲话。
-
-捍卫和平，须有意志、胆识与实力 80年前的12月19日，越南人民以“决死为祖国决生”的坚定信念，奋起开展全国抗战。此前，胡志明主席、党中央和政府坚持通过外交途径争取和平，在坚守原则的同时作出必要让步，以争取时间巩固政权、发展力量，为长期抗战做好准备。 然而，1946年12月18日，法国殖民者不断挑衅并发出最后通牒，彻底暴露其侵略野心。胡志明主席明确指出：“我们越是忍让，法国殖民者就越是得寸进尺。”面对这一局势，党中央常务委员会和胡志明主席决定发动全国抗战，号召全国人民“宁愿牺牲一切，决不亡国，决不做亡国奴”，奋起保卫祖国。 陈青敏代表党和国家领导人，向胡志明主席致以崇高敬意，深切缅怀为祖国独立、自由和统一英勇战斗、壮烈牺牲的英雄烈士、同胞和同志，并向革命老干部、各位将领、英雄母亲及革命有功人员家属表示崇高敬意和衷心感谢。 他表示，座谈会不仅是重温民族难忘的历史岁月，也是倾听老同志和英雄母亲心声、汲取宝贵经验，进一步增强各代人建设和捍卫祖国责任感的重要契机。 历史昭示我们，越是珍视和平，越要具备捍卫和平的意志、胆识和实力；面对复杂多变的形势，越要坚定目标、主动谋划、灵活应对，绝不能让国家陷入被动。 人民是革命力量的源泉，是革命的主体，也是决定革命胜利的关键。党的各项主张和国家的政策、法律必须始终以人民为中心，充分体现人民的愿望和合法权益，将保障人权、公民权利以及增进人民福祉作为工作的出发点和落脚点。 陈青敏指出，每一场民族胜利的背后，都凝聚着无数家庭的牺牲与付出。许多父母送别子女后再未能相见，许多妻子苦等丈夫多年，许多孩子在缺少父亲陪伴的环境中长大，伤残军人则终身承受战争留下的伤痛。时至今日，仍有烈士长眠在昔日战场，许多烈士的遗骸尚未找到、身份尚未确认，不少家庭仍在等待亲人归来。历史见证人身上的勋章和珍贵记忆，时刻提醒后人珍惜今天来之不易的和平生活。 全面、及时落实革命有功人员优抚政策
-
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/O5BReVH7NCsaZPGDEgQwp7DoYgqfcBQAonoh-hckuPuX7SlX4nVs1usiwDP-orfeahtXGTWjyaZDt-Ch-uAaeT06JDScU7A2ayA0ANHTxfVBZdMe1t-DSM3a98Vw8YFJoBnnYeo_uBk041UPd34zCZVWEKRlkH-9hZUumfIdIGzl3aJb8Dab782lykS7OfxL/vnanet_potal-chu-tich-quoc-hoi-du-hoi-nghi-gap-mat-ky-niem-80-nam-ngay-toan-quoc-khang-chien-9221121.jpg.avif?w=800&ssl=1&quality=75" alt="vnanet_potal-chu-tich-quoc-hoi-du-hoi-nghi-gap-mat-ky-niem-80-nam-ngay-toan-quoc-khang-chien-9221121.jpg"></div><p align="center"><em>vnanet_potal-chu-tich-quoc-hoi-du-hoi-nghi-gap-mat-ky-niem-80-nam-ngay-toan-quoc-khang-chien-9221121.jpg</em></p>
-
-国会主席陈青敏向与会代表赠送礼品。图：越通社
-
-陈青敏强调，关怀革命有功人员是越南民族的优良传统，也是党、国家和全社会的共同责任。各级部门和地方要继续梳理、完善并全面落实各项优抚政策，进一步改善越南英雄母亲、伤残军人、患病军人、烈士家属、革命老干部和历史见证人的医疗、住房及生活条件，特别要关注年高体弱、生活困难和居住在偏远地区的人员。 同时，要加大烈士遗骸搜寻、归集和身份确认力度，力争完成为纪念越南伤残军人与烈士日80周年而开展的“500个昼夜行动”。 加快收集、录音、录像、数字化和保存历史资料、实物及回忆录，修缮保护抗战遗迹和红色教育基地，为年轻一代创造更多机会，聆听历史见证人讲述亲身经历。 对于年轻一代，陈青敏希望他们深刻认识独立、自由与和平的珍贵价值，铭记历史、感恩前辈，不断锤炼意志、品德和纪律意识，努力学习、掌握科学技术，充分发挥智慧与创造力，勇于担当，出色完成各项任务。 他同时希望老同志、英雄母亲和历史见证人在身体条件允许的情况下，继续为党和国家建言献策，向后代传承真实的历史记忆，讲述民族艰苦卓绝、英勇奋斗的光辉历程。 谈及国家发展形势，陈青敏指出，2026年是落实越共十四大决议和2026—2030年经济社会发展计划的开局之年。面对复杂多变的国际形势，全党、全民、全军团结努力，取得一系列重要成果：宏观经济基本稳定，通胀得到控制，经济保持较高增长；体制建设、机构精简、两级地方政府运行和行政改革持续推进；反腐败、反浪费、反消极工作不断加强；科学技术、创新、数字化转型、文化、教育、医疗和环境保护得到进一步重视；国防、安全和对外工作不断加强，民生保障和革命有功人员优抚工作取得积极进展。 在政策保障方面，2026年7月8日，国会常务委员会颁布第05号法令，对《革命有功人员优待法令》的若干条款作出修改和补充；政府随后颁布第321号议定书，进一步完善相关优抚政策。 陈青敏强调，2027年将是加快发展、实现突破的重要一年，为完成越共十四大确定的各项目标创造有利条件。今后，全党、全民、全军将继续弘扬全国抗战的宝贵经验，努力建设和平、独立、富强、繁荣、文明、幸福的越南，坚定迈入新时代。 坚持党对革命事业和武装力量的领导
-
-座谈会上，革命老干部、有功人员和历史见证人代表分享了亲身经历和感悟，并对党和国家举办此次活动表示感谢。 原第二军区副司令兼参谋长、渭川战场参谋长、人民武装力量英雄阮德辉少将表示，全国抗战日不仅是越南民族历史上的光辉里程碑，也是自己青春岁月和军旅生涯中难以磨灭的记忆。 结合在多个战场作战和指挥的经历，阮德辉认为，全国抗战精神至今仍具有重要现实意义，主要体现在三个方面：一是始终坚持党对革命事业和武装力量的绝对、直接、全面领导，以党的路线和胡志明思想为指引；二是提高革命警惕性，主动掌握形势，维护国家政治稳定和和平发展环境；三是加强人民武装力量建设，推动人民军和首都武装力量朝着革命化、正规化、精锐化、现代化方向发展，不断提升战备能力和现代军事科技应用水平。 他指出，维护和平、推动国家发展需要坚定的意志和高度的责任感。年轻一代，特别是军队年轻干部和战士，要铭记前辈功绩，把“决死为祖国决生”的精神转化为锤炼意志、勇于创新、掌握科学技术的实际行动，坚定捍卫党的思想基础，为建设繁荣、文明、幸福的国家贡献力量。(完)
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/216-7-38-10.jpg?w=800&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林在G20峰会期间会见多国领导人"></div><p align="center"><em>越共中央总书记、国家主席苏林在G20峰会期间会见多国领导人</em></p>
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/416-7-39-45.png?w=800&ssl=1&quality=75" alt="越南国会常务委员会第九次会议：确保各项决策得到认真、统一、有效落实"></div><p align="center"><em>越南国会常务委员会第九次会议：确保各项决策得到认真、统一、有效落实</em></p>
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/316-7-39-43.png?w=800&ssl=1&quality=75" alt="越南与美国推动签署修订《避免双重征税协定》的议定书"></div><p align="center"><em>越南与美国推动签署修订《避免双重征税协定》的议定书</em></p>
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/116-7-38-6.png?w=800&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林圆满结束赴美出席G20峰会及开展双边活动行程"></div><p align="center"><em>越共中央总书记、国家主席苏林圆满结束赴美出席G20峰会及开展双边活动行程</em></p>
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/415-18-58-44.png?w=800&ssl=1&quality=75" alt="黎明兴总理：岘港需集中落实三大战略转型"></div><p align="center"><em>黎明兴总理：岘港需集中落实三大战略转型</em></p>
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/615-18-58-48.png?w=800&ssl=1&quality=1" alt="加强越中党内检查合作 巩固两国政治互信"></div><p align="center"><em>加强越中党内检查合作 巩固两国政治互信</em></p>
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/1015-18-58-54.png?w=800&ssl=1&quality=1" alt="国际媒体积极评价越美经贸合作前景"></div><p align="center"><em>国际媒体积极评价越美经贸合作前景</em></p>
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2022/04/15/vna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg?w=800&ssl=1&quality=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
-
-<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/Images/no-zh-cn.jpg?w=800&ssl=1&quality=75" alt="促进创新教育 建设人力资源服务可持续发展"></div><p align="center"><em>促进创新教育 建设人力资源服务可持续发展</em></p>
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2024/10/25/1-25-23-11-9.png?w=800&ssl=1&quality=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div><p align="center"><em>越南国家主席梁强会见中共中央军委副主席张又侠</em></p>
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2025/08/19/5q8a376719-14-58-0.jpg?w=800&ssl=1&quality=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
-
-<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/27.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/28.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/JP.jpg?w=800&ssl=1&quality=70"></div>
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Adv/2021/11/16/adv-2.jpg?w=800&ssl=1&quality=75"></div>
-
-標籤：越南国会主席陈青敏：弘扬全国抗战精神 建设和平、独立、富强的国家
-
-
----
-### 全国抗战日80周年：从外交斡旋到救国号召
-
-*2026-12-15 07:03｜vietnam.vnanet.vn*
-
-值此全国抗战日80周年（1946年12月19日—2026年12月19日）之际，加拿大专门研究胡志明主席的学者阮台庄博士认为，回顾1946年越南在外交方面所付出的努力，有助于加拿大读者更清晰地理解越南为何最终作出全面抗战的抉择。
-
-在发表《全国抗战号召书》之前的数月里，胡志明主席始终坚持寻求和平解决方案，同时坚定捍卫国家的独立与统一目标。 加拿大约克大学亚洲研究中心学者阮台庄博士在接受越通社驻加拿大记者采访时，回顾了1945年赢得独立后越南民主共和国所处的严峻局势。新成立政府一方面要巩固国家机器、在饥荒过后稳定民众生活，另一方面还要应对来自外部的巨大压力。在她所形容的“千钧一发”的危急关头，保持与法国的对话，正是为了捍卫刚刚赢得的独立成果所作出的重要努力。 据阮台庄博士介绍，从1946年3月至9月胡志明主席采取的一系列举措中，可以充分地看到这种不懈努力。1946年3月6日，胡志明主席在河内与法方代表让·圣特尼（Jean Sainteny）签署了《初步协定》，为双方继续进行谈判奠定了基础。在3月10日致南部同胞、前线将士以及南部行政委员会的信中，胡志明主席阐明了签署该协定的缘由，并号召全体军民团结一致、尊重并执行协定。这封信件已被收录在胡志明博物馆的生平编年史中。 阮台庄博士指出：“胡志明主席始终寻求通过谈判避免战争，致力于兼顾各方利益，但从未改变对越南独立与统一的坚定诉求。”
-
-《9·14临时协定》中的各项约定并未得到法方的尊重。据阮台庄博士援引越南报刊发表的史料显示，1946年12月18日，法军发出最后通牒，要求接管河内市的治安维持工作。12月19日，法方进一步要求停止一切抗战活动并缴械投降。面对这一严峻局势，胡志明主席发表了《全国抗战号召书》，开篇便郑重宣告：“我们希望和平”。
-
-阮台庄博士认为，12月19日之前发生的一系列历史事件，帮助读者更加全面、深刻地理解那句开篇宣言。越方此前已坚持进行了长达数月的和平谈判，但当和平之路已无果可求时，捍卫民族独立与国家主权便成为不容放弃的必然要求。 这份号召书面向全国同胞发出。将这一救国号召与1946年全年艰苦卓绝的外交谈判努力对照来看，读者便能清晰地看到促使越南作出抗战决定的历史背景，以及为何保卫新生的国家独立会成为全体人民的共同责任。 阮台庄博士希望年轻一代能够进一步深入了解前辈们曾经面临的艰难抉择。她认为，重温《全国抗战号召书》以及1946年相关历史文献与故事，有助于年轻一代更加深刻铭记民族根脉，并充分理解越南民主共和国成立初期，国家为捍卫新生独立所付出的巨大努力。（完）
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/216-7-38-10.jpg?w=800&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林在G20峰会期间会见多国领导人"></div><p align="center"><em>越共中央总书记、国家主席苏林在G20峰会期间会见多国领导人</em></p>
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/416-7-39-45.png?w=800&ssl=1&quality=75" alt="越南国会常务委员会第九次会议：确保各项决策得到认真、统一、有效落实"></div><p align="center"><em>越南国会常务委员会第九次会议：确保各项决策得到认真、统一、有效落实</em></p>
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/316-7-39-43.png?w=800&ssl=1&quality=75" alt="越南与美国推动签署修订《避免双重征税协定》的议定书"></div><p align="center"><em>越南与美国推动签署修订《避免双重征税协定》的议定书</em></p>
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/116-7-38-6.png?w=800&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林圆满结束赴美出席G20峰会及开展双边活动行程"></div><p align="center"><em>越共中央总书记、国家主席苏林圆满结束赴美出席G20峰会及开展双边活动行程</em></p>
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/415-18-58-44.png?w=800&ssl=1&quality=75" alt="黎明兴总理：岘港需集中落实三大战略转型"></div><p align="center"><em>黎明兴总理：岘港需集中落实三大战略转型</em></p>
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/615-18-58-48.png?w=800&ssl=1&quality=1" alt="加强越中党内检查合作 巩固两国政治互信"></div><p align="center"><em>加强越中党内检查合作 巩固两国政治互信</em></p>
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/1015-18-58-54.png?w=800&ssl=1&quality=1" alt="国际媒体积极评价越美经贸合作前景"></div><p align="center"><em>国际媒体积极评价越美经贸合作前景</em></p>
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2022/04/15/vna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg?w=800&ssl=1&quality=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
-
-<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/Images/no-zh-cn.jpg?w=800&ssl=1&quality=75" alt="促进创新教育 建设人力资源服务可持续发展"></div><p align="center"><em>促进创新教育 建设人力资源服务可持续发展</em></p>
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2024/10/25/1-25-23-11-9.png?w=800&ssl=1&quality=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div><p align="center"><em>越南国家主席梁强会见中共中央军委副主席张又侠</em></p>
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2025/08/19/5q8a376719-14-58-0.jpg?w=800&ssl=1&quality=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
-
-<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/27.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/28.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/JP.jpg?w=800&ssl=1&quality=70"></div>
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Adv/2021/11/16/adv-2.jpg?w=800&ssl=1&quality=75"></div>
-
-標籤：全国抗战日80周年：从外交斡旋到救国号召
-
-
----
-### 越南政府总理黎明兴视察14B国道与岘港—广义高速公路互通立交项目施工进度
-
-*2026-12-15 07:03｜vietnam.vnanet.vn*
-
-在岘港市开展调研工作期间，12月15日上午，越南政府总理黎明兴前往现场进行实地视察了14B国道与岘港—广义高速公路互通立交项目的施工情况。
-
-在施工现场，建设部部长陈鸿明向黎明兴总理详细介绍了项目建设规模、投资目标、推进情况及施工进度，并汇报了已取得的阶段性成果、正在施工的各项工程内容，以及为确保工程如期完工需集中精力解决的困难与堵点。该项目于2025年12月19日正式开工，总投资额逾5376亿越盾，由岘港市交通与农业工程投资建设项目管理委员会任业主。工程按照立体互通式立交桥标准投资建设，旨在加强14B国道与岘港—广义高速公路之间的互联互通，进一步完善岘港市西部地区的交通网络体系。 在听取工作汇报并实地考察施工现场后，黎明兴总理与正在一线施工作业的干部、工程师和工人们亲切交谈，详细询问他们的工作状况与生活情况，并对全体施工人员展现出的拼搏精神与高度责任感予以充分肯定，特别是在施工条件艰苦、工期压力繁重的背景下仍坚守岗位。 黎明兴总理勉励广大干部、工程师和施工人员继续发扬高度负责、团结协作的精神，克服重重困难，全力以赴圆满完成既定任务，推动工程早日建成通车，为促进经济社会发展、便利群众出行作出积极贡献。 该互通立交项目的投资建设对于加强区域交通互联互通具有重要意义，将为岘港市西部地区与市中心、周边各省市以及国家公路网之间的货物运输与人员往来创造更加便利条件。
-
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/POP_JT9s5vqeMU5RDjAR5gaIqUjVDbaIra8wi08ulhNP8f9sG5ouRyWOCe65FqCWzlVGInndWoPES8pQUByi2rq4cvs0B3MwoF1_IRZuglqxVk0ufCwiLKwx2mFEC-eE2oeRH3JTLBBD7sx-ueSm6eVRqt8Suw1xOJMgcXjJehk/vnanet_potal-thu-tuong-le-minh-hung-kiem-tra-du-an-giao-thong-trong-diem-tai-da-nang-9221512-1.jpg.avif?w=800&ssl=1&quality=75" alt="vnanet_potal-thu-tuong-le-minh-hung-kiem-tra-du-an-giao-thong-trong-diem-tai-da-nang-9221512-1.jpg"></div><p align="center"><em>vnanet_potal-thu-tuong-le-minh-hung-kiem-tra-du-an-giao-thong-trong-diem-tai-da-nang-9221512-1.jpg</em></p>
-
-黎明兴总理向正在一线施工作业的干部、工程师和工人们赠送慰问品。图自越通社
-
-同日上午，黎明兴总理及工作代表团前往岘港市黄江乡，走访慰问了当地优抚家庭、革命有功人员、威望人士及贫困户并向他们赠送了慰问品。 黎明兴总理一行先后走访了越南英雄母亲段氏论（1993年逝世）家属、老一辈革命家伊功（Y Kông，2025年逝世）家属，以及正在供奉烈士的贫困户阮文权一家。 黎明兴总理亲切询问了他们的生活情况，对前辈们在民族解放、国家建设和保卫祖国事业中作出的巨大贡献与牺牲表达深切感恩，并勉励各家庭继续发扬革命传统，努力改善生活、奋发向上。 随后，黎明兴总理出席了向黄江乡150名革命有功人员、威望人士及贫困户发放慰问品的活动。黎明兴总理一行亲手将慰问品送到群众手中，充分体现了党和国家领导人对优抚家庭、为社区作出积极贡献人士以及困难群众的深切关怀与真挚情谊。 值此之际，越南农业与农村发展银行（Agribank）向黄江乡捐赠了一座价值300亿越盾的文化馆工程，助力当地打造公共文化活动空间，保护并弘扬各民族同胞的传统文化特色。（完）
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/216-7-38-10.jpg?w=800&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林在G20峰会期间会见多国领导人"></div><p align="center"><em>越共中央总书记、国家主席苏林在G20峰会期间会见多国领导人</em></p>
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/416-7-39-45.png?w=800&ssl=1&quality=75" alt="越南国会常务委员会第九次会议：确保各项决策得到认真、统一、有效落实"></div><p align="center"><em>越南国会常务委员会第九次会议：确保各项决策得到认真、统一、有效落实</em></p>
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/316-7-39-43.png?w=800&ssl=1&quality=75" alt="越南与美国推动签署修订《避免双重征税协定》的议定书"></div><p align="center"><em>越南与美国推动签署修订《避免双重征税协定》的议定书</em></p>
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/116-7-38-6.png?w=800&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林圆满结束赴美出席G20峰会及开展双边活动行程"></div><p align="center"><em>越共中央总书记、国家主席苏林圆满结束赴美出席G20峰会及开展双边活动行程</em></p>
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/415-18-58-44.png?w=800&ssl=1&quality=75" alt="黎明兴总理：岘港需集中落实三大战略转型"></div><p align="center"><em>黎明兴总理：岘港需集中落实三大战略转型</em></p>
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/615-18-58-48.png?w=800&ssl=1&quality=1" alt="加强越中党内检查合作 巩固两国政治互信"></div><p align="center"><em>加强越中党内检查合作 巩固两国政治互信</em></p>
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/1015-18-58-54.png?w=800&ssl=1&quality=1" alt="国际媒体积极评价越美经贸合作前景"></div><p align="center"><em>国际媒体积极评价越美经贸合作前景</em></p>
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2022/04/15/vna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg?w=800&ssl=1&quality=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
-
-<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/Images/no-zh-cn.jpg?w=800&ssl=1&quality=75" alt="促进创新教育 建设人力资源服务可持续发展"></div><p align="center"><em>促进创新教育 建设人力资源服务可持续发展</em></p>
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2024/10/25/1-25-23-11-9.png?w=800&ssl=1&quality=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div><p align="center"><em>越南国家主席梁强会见中共中央军委副主席张又侠</em></p>
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2025/08/19/5q8a376719-14-58-0.jpg?w=800&ssl=1&quality=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
-
-<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/27.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/28.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/JP.jpg?w=800&ssl=1&quality=70"></div>
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Adv/2021/11/16/adv-2.jpg?w=800&ssl=1&quality=75"></div>
-
-標籤：越南政府总理黎明兴视察14B国道与岘港—广义高速公路互通立交项目施工进度
-
-
----
-### 越南国会常务委员会第九次会议开幕
-
-*2026-12-15 07:03｜vietnam.vnanet.vn*
-
-12月15日下午，越南国会常务委员会第九次会议在国会大厦开幕。这是2026年最后一次例行会议，将审议多项重要议题。国会主席陈青敏主持会议并致开幕词。
-
-陈青敏指出，尽管年末工作任务繁重，国会各机关和有关单位仍积极配合，在抓紧开展年度工作总结和评估的同时，加快梳理、完善岗位设置，按要求完成提交国会常务委员会审议的各项报告和相关材料。
-
-本次会议将总结第十六届国会第二次会议情况，并初步讨论第三次会议的筹备工作；审议通过国会常务委员会2027年工作计划和对外活动计划以及民族委员会、国会各委员会、友好议员小组、国会办公厅和国家审计署2027年对外活动及国际合作计划。此外，会议还将审议11月份民愿工作报告，其中包括10月份民愿工作情况。
-
-为确保各项议程顺利完成，陈青敏要求进一步强化责任意识，特别是压实各机关主要负责人的责任，加强部门间协调配合，严格执行工作纪律。对于已明确完成时限的任务，必须按期落实，不得拖延，更不能临近截止日期才以困难为由申请延期或调整。同时，要加大信息技术应用和数字化转型力度，提高指挥调度、进度跟踪和工作处理效率，进一步提升提交国会及国会常务委员会审议事项的准备质量。 他要求各牵头机关提前做好第一季度相关工作的准备，预判可能出现的问题，坚决杜绝准备不充分的事项提交审议。他强调：“困难的事情要有解决办法，紧急的任务要有推进措施，但无论多么困难、多么紧急，都必须把质量放在首位。” 对于列入2027年立法计划的事项，陈青敏要求民族委员会和国会各委员会主动与政府及有关机关协调，及早启动准备工作，特别是做好政策制定和影响评估，广泛听取专家、科学家的意见，确保各项政策经过充分研究和审慎论证。 陈青敏强调，要明确每项工作的责任人，确保任务按期完成、取得实效，及时解决存在的问题，做到言必信、行必果，真抓实干，防止工作积压和久拖不决。他要求国会常务委员会委员认真研究会议议题，充分发扬民主，聚焦重点问题深入讨论，确保会议取得实实在在的成效。( 完)
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/216-7-38-10.jpg?w=800&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林在G20峰会期间会见多国领导人"></div><p align="center"><em>越共中央总书记、国家主席苏林在G20峰会期间会见多国领导人</em></p>
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/416-7-39-45.png?w=800&ssl=1&quality=75" alt="越南国会常务委员会第九次会议：确保各项决策得到认真、统一、有效落实"></div><p align="center"><em>越南国会常务委员会第九次会议：确保各项决策得到认真、统一、有效落实</em></p>
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/316-7-39-43.png?w=800&ssl=1&quality=75" alt="越南与美国推动签署修订《避免双重征税协定》的议定书"></div><p align="center"><em>越南与美国推动签署修订《避免双重征税协定》的议定书</em></p>
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/116-7-38-6.png?w=800&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林圆满结束赴美出席G20峰会及开展双边活动行程"></div><p align="center"><em>越共中央总书记、国家主席苏林圆满结束赴美出席G20峰会及开展双边活动行程</em></p>
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/415-18-58-44.png?w=800&ssl=1&quality=75" alt="黎明兴总理：岘港需集中落实三大战略转型"></div><p align="center"><em>黎明兴总理：岘港需集中落实三大战略转型</em></p>
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/615-18-58-48.png?w=800&ssl=1&quality=1" alt="加强越中党内检查合作 巩固两国政治互信"></div><p align="center"><em>加强越中党内检查合作 巩固两国政治互信</em></p>
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/1015-18-58-54.png?w=800&ssl=1&quality=1" alt="国际媒体积极评价越美经贸合作前景"></div><p align="center"><em>国际媒体积极评价越美经贸合作前景</em></p>
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2022/04/15/vna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg?w=800&ssl=1&quality=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
-
-<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/Images/no-zh-cn.jpg?w=800&ssl=1&quality=75" alt="促进创新教育 建设人力资源服务可持续发展"></div><p align="center"><em>促进创新教育 建设人力资源服务可持续发展</em></p>
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2024/10/25/1-25-23-11-9.png?w=800&ssl=1&quality=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div><p align="center"><em>越南国家主席梁强会见中共中央军委副主席张又侠</em></p>
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2025/08/19/5q8a376719-14-58-0.jpg?w=800&ssl=1&quality=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
-
-<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/27.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/28.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/JP.jpg?w=800&ssl=1&quality=70"></div>
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Adv/2021/11/16/adv-2.jpg?w=800&ssl=1&quality=75"></div>
-
-標籤：越南国会常务委员会第九次会议开幕
 
 
 ---
@@ -1304,29 +1436,31 @@
 
 对于出境前检测结果未呈阴性的人员：从入境口岸到居住地的过程中，尽可能减少沿途停车；避免与周围的人密切接触。
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/216-7-38-10.jpg?w=800&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林在G20峰会期间会见多国领导人"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/416-19-36-3.png?w=800&ssl=1&quality=75" alt="外交部长黎怀忠：越南重申主动、积极全面深入融入国际社会的方针"></div>
 
-越共中央总书记、国家主席苏林在G20峰会期间会见多国领导人
+外交部长黎怀忠：越南重申主动、积极全面深入融入国际社会的方针
 
-在美国迈阿密出席二十国集团（G20）峰会期间，当地时间12月15日，越共中央总书记、国家主席苏林分别会见了中共中央总书记、国家主席习近平以及荷兰首相、印度总理、新加坡总理和俄罗斯外长。
+应美国总统唐纳德·特朗普（Donald Trump）邀请，越共中央总书记、国家主席苏林率越南高级代表团于12月12日至15日赴美国出席二十国集团（G20）峰会并开展双边活动的行程已圆满结束。值此机会，越共中央政治局委员、外交部长黎怀忠就此次工作访问成果接受了媒体记者采访。
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/416-7-39-45.png?w=800&ssl=1&quality=75" alt="越南国会常务委员会第九次会议：确保各项决策得到认真、统一、有效落实"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/316-19-36-1.png?w=800&ssl=1&quality=1" alt="越南内务部与国际伙伴举行政策对话"></div><p align="center"><em>越南内务部与国际伙伴举行政策对话</em></p>
 
-越南国会常务委员会第九次会议：确保各项决策得到认真、统一、有效落实
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/516-19-36-5.png?w=800&ssl=1&quality=1" alt="越美企业座谈会：连接资金、技术和市场，促进共同繁荣"></div>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/316-7-39-43.png?w=800&ssl=1&quality=75" alt="越南与美国推动签署修订《避免双重征税协定》的议定书"></div>
+越美企业座谈会：连接资金、技术和市场，促进共同繁荣
 
-越南与美国推动签署修订《避免双重征税协定》的议定书
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/716-19-36-9.png?w=800&ssl=1&quality=1" alt="越南祖国阵线中央委员会主席致信慰问中国地震灾区受影响家庭"></div>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/116-7-38-6.png?w=800&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林圆满结束赴美出席G20峰会及开展双边活动行程"></div>
+越南祖国阵线中央委员会主席致信慰问中国地震灾区受影响家庭
 
-越共中央总书记、国家主席苏林圆满结束赴美出席G20峰会及开展双边活动行程
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/116-19-35-57.png?w=800&ssl=1&quality=1" alt="美国—东盟商务理事会欢迎越美贸易谈判取得进展"></div>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/415-18-58-44.png?w=800&ssl=1&quality=75" alt="黎明兴总理：岘港需集中落实三大战略转型"></div><p align="center"><em>黎明兴总理：岘港需集中落实三大战略转型</em></p>
+美国—东盟商务理事会欢迎越美贸易谈判取得进展
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/615-18-58-48.png?w=800&ssl=1&quality=1" alt="加强越中党内检查合作 巩固两国政治互信"></div><p align="center"><em>加强越中党内检查合作 巩固两国政治互信</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/616-19-36-7.png?w=800&ssl=1&quality=1" alt="越共中央总书记、国家主席苏林会见美国总统唐纳德·特朗普"></div>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/1015-18-58-54.png?w=800&ssl=1&quality=1" alt="国际媒体积极评价越美经贸合作前景"></div><p align="center"><em>国际媒体积极评价越美经贸合作前景</em></p>
+越共中央总书记、国家主席苏林会见美国总统唐纳德·特朗普
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/816-19-36-11.png?w=800&ssl=1&quality=70" alt="2027年邦美蜀咖啡节扩大体验空间"></div><p align="center"><em>2027年邦美蜀咖啡节扩大体验空间</em></p>
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2022/04/15/vna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg?w=800&ssl=1&quality=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
@@ -1406,7 +1540,7 @@
 
 除了参观手工艺村，游客还可漫步村寨，欣赏赫蒙族传统民居，领略独具特色的石山风光。每年9月至次年4月，通常是到当地参观游览、体验民俗文化的适宜时节。
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/17/1817-14-48-20.jpg?w=800&ssl=1&quality=30"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/17/1817-14-48-20.jpg?w=800&ssl=1&quality=25"></div>
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/17/1617-14-48-10.jpg?w=800&ssl=1&quality=70"></div>
 
@@ -2432,19 +2566,19 @@ Hiroumi Hamajima眼中的越南团队凝聚的力量
 
 明天（2026年10月7日），中央委员会将按照议程继续召开会议。（完）
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/216-7-38-10.jpg?w=800&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林在G20峰会期间会见多国领导人"></div><p align="center"><em>越共中央总书记、国家主席苏林在G20峰会期间会见多国领导人</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/416-19-36-3.png?w=800&ssl=1&quality=75" alt="外交部长黎怀忠：越南重申主动、积极全面深入融入国际社会的方针"></div><p align="center"><em>外交部长黎怀忠：越南重申主动、积极全面深入融入国际社会的方针</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/416-7-39-45.png?w=800&ssl=1&quality=75" alt="越南国会常务委员会第九次会议：确保各项决策得到认真、统一、有效落实"></div><p align="center"><em>越南国会常务委员会第九次会议：确保各项决策得到认真、统一、有效落实</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/316-19-36-1.png?w=800&ssl=1&quality=1" alt="越南内务部与国际伙伴举行政策对话"></div><p align="center"><em>越南内务部与国际伙伴举行政策对话</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/316-7-39-43.png?w=800&ssl=1&quality=75" alt="越南与美国推动签署修订《避免双重征税协定》的议定书"></div><p align="center"><em>越南与美国推动签署修订《避免双重征税协定》的议定书</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/516-19-36-5.png?w=800&ssl=1&quality=1" alt="越美企业座谈会：连接资金、技术和市场，促进共同繁荣"></div><p align="center"><em>越美企业座谈会：连接资金、技术和市场，促进共同繁荣</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/116-7-38-6.png?w=800&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林圆满结束赴美出席G20峰会及开展双边活动行程"></div><p align="center"><em>越共中央总书记、国家主席苏林圆满结束赴美出席G20峰会及开展双边活动行程</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/716-19-36-9.png?w=800&ssl=1&quality=1" alt="越南祖国阵线中央委员会主席致信慰问中国地震灾区受影响家庭"></div><p align="center"><em>越南祖国阵线中央委员会主席致信慰问中国地震灾区受影响家庭</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/415-18-58-44.png?w=800&ssl=1&quality=75" alt="黎明兴总理：岘港需集中落实三大战略转型"></div><p align="center"><em>黎明兴总理：岘港需集中落实三大战略转型</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/116-19-35-57.png?w=800&ssl=1&quality=1" alt="美国—东盟商务理事会欢迎越美贸易谈判取得进展"></div><p align="center"><em>美国—东盟商务理事会欢迎越美贸易谈判取得进展</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/615-18-58-48.png?w=800&ssl=1&quality=1" alt="加强越中党内检查合作 巩固两国政治互信"></div><p align="center"><em>加强越中党内检查合作 巩固两国政治互信</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/616-19-36-7.png?w=800&ssl=1&quality=1" alt="越共中央总书记、国家主席苏林会见美国总统唐纳德·特朗普"></div><p align="center"><em>越共中央总书记、国家主席苏林会见美国总统唐纳德·特朗普</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/1015-18-58-54.png?w=800&ssl=1&quality=1" alt="国际媒体积极评价越美经贸合作前景"></div><p align="center"><em>国际媒体积极评价越美经贸合作前景</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/816-19-36-11.png?w=800&ssl=1&quality=70" alt="2027年邦美蜀咖啡节扩大体验空间"></div><p align="center"><em>2027年邦美蜀咖啡节扩大体验空间</em></p>
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2022/04/15/vna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg?w=800&ssl=1&quality=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
@@ -2492,29 +2626,31 @@ Hiroumi Hamajima眼中的越南团队凝聚的力量
 
 文章强调，越南在多边论坛特别是APEC框架内组织筹办、积极参与和提出倡议是老挝推进区域一体化进程和拓展对外关系的宝贵经验教训。（完）
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/216-7-38-10.jpg?w=800&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林在G20峰会期间会见多国领导人"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/416-19-36-3.png?w=800&ssl=1&quality=75" alt="外交部长黎怀忠：越南重申主动、积极全面深入融入国际社会的方针"></div>
 
-越共中央总书记、国家主席苏林在G20峰会期间会见多国领导人
+外交部长黎怀忠：越南重申主动、积极全面深入融入国际社会的方针
 
-在美国迈阿密出席二十国集团（G20）峰会期间，当地时间12月15日，越共中央总书记、国家主席苏林分别会见了中共中央总书记、国家主席习近平以及荷兰首相、印度总理、新加坡总理和俄罗斯外长。
+应美国总统唐纳德·特朗普（Donald Trump）邀请，越共中央总书记、国家主席苏林率越南高级代表团于12月12日至15日赴美国出席二十国集团（G20）峰会并开展双边活动的行程已圆满结束。值此机会，越共中央政治局委员、外交部长黎怀忠就此次工作访问成果接受了媒体记者采访。
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/416-7-39-45.png?w=800&ssl=1&quality=75" alt="越南国会常务委员会第九次会议：确保各项决策得到认真、统一、有效落实"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/316-19-36-1.png?w=800&ssl=1&quality=1" alt="越南内务部与国际伙伴举行政策对话"></div><p align="center"><em>越南内务部与国际伙伴举行政策对话</em></p>
 
-越南国会常务委员会第九次会议：确保各项决策得到认真、统一、有效落实
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/516-19-36-5.png?w=800&ssl=1&quality=1" alt="越美企业座谈会：连接资金、技术和市场，促进共同繁荣"></div>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/316-7-39-43.png?w=800&ssl=1&quality=75" alt="越南与美国推动签署修订《避免双重征税协定》的议定书"></div>
+越美企业座谈会：连接资金、技术和市场，促进共同繁荣
 
-越南与美国推动签署修订《避免双重征税协定》的议定书
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/716-19-36-9.png?w=800&ssl=1&quality=1" alt="越南祖国阵线中央委员会主席致信慰问中国地震灾区受影响家庭"></div>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/116-7-38-6.png?w=800&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林圆满结束赴美出席G20峰会及开展双边活动行程"></div>
+越南祖国阵线中央委员会主席致信慰问中国地震灾区受影响家庭
 
-越共中央总书记、国家主席苏林圆满结束赴美出席G20峰会及开展双边活动行程
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/116-19-35-57.png?w=800&ssl=1&quality=1" alt="美国—东盟商务理事会欢迎越美贸易谈判取得进展"></div>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/415-18-58-44.png?w=800&ssl=1&quality=75" alt="黎明兴总理：岘港需集中落实三大战略转型"></div><p align="center"><em>黎明兴总理：岘港需集中落实三大战略转型</em></p>
+美国—东盟商务理事会欢迎越美贸易谈判取得进展
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/615-18-58-48.png?w=800&ssl=1&quality=1" alt="加强越中党内检查合作 巩固两国政治互信"></div><p align="center"><em>加强越中党内检查合作 巩固两国政治互信</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/616-19-36-7.png?w=800&ssl=1&quality=1" alt="越共中央总书记、国家主席苏林会见美国总统唐纳德·特朗普"></div>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/1015-18-58-54.png?w=800&ssl=1&quality=1" alt="国际媒体积极评价越美经贸合作前景"></div><p align="center"><em>国际媒体积极评价越美经贸合作前景</em></p>
+越共中央总书记、国家主席苏林会见美国总统唐纳德·特朗普
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/816-19-36-11.png?w=800&ssl=1&quality=70" alt="2027年邦美蜀咖啡节扩大体验空间"></div><p align="center"><em>2027年邦美蜀咖啡节扩大体验空间</em></p>
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2022/04/15/vna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg?w=800&ssl=1&quality=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
@@ -2558,29 +2694,31 @@ Hiroumi Hamajima眼中的越南团队凝聚的力量
 
 论坛还围绕完善政策和数字基础设施、发展战略技术、应用人工智能、保障能源安全及推动电子商务绿色可持续发展等议题展开讨论，提出支持中小企业和地方特色产品拓展数字市场、破解数字化转型瓶颈等建议。（完）
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/216-7-38-10.jpg?w=800&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林在G20峰会期间会见多国领导人"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/416-19-36-3.png?w=800&ssl=1&quality=75" alt="外交部长黎怀忠：越南重申主动、积极全面深入融入国际社会的方针"></div>
 
-越共中央总书记、国家主席苏林在G20峰会期间会见多国领导人
+外交部长黎怀忠：越南重申主动、积极全面深入融入国际社会的方针
 
-在美国迈阿密出席二十国集团（G20）峰会期间，当地时间12月15日，越共中央总书记、国家主席苏林分别会见了中共中央总书记、国家主席习近平以及荷兰首相、印度总理、新加坡总理和俄罗斯外长。
+应美国总统唐纳德·特朗普（Donald Trump）邀请，越共中央总书记、国家主席苏林率越南高级代表团于12月12日至15日赴美国出席二十国集团（G20）峰会并开展双边活动的行程已圆满结束。值此机会，越共中央政治局委员、外交部长黎怀忠就此次工作访问成果接受了媒体记者采访。
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/416-7-39-45.png?w=800&ssl=1&quality=75" alt="越南国会常务委员会第九次会议：确保各项决策得到认真、统一、有效落实"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/316-19-36-1.png?w=800&ssl=1&quality=1" alt="越南内务部与国际伙伴举行政策对话"></div><p align="center"><em>越南内务部与国际伙伴举行政策对话</em></p>
 
-越南国会常务委员会第九次会议：确保各项决策得到认真、统一、有效落实
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/516-19-36-5.png?w=800&ssl=1&quality=1" alt="越美企业座谈会：连接资金、技术和市场，促进共同繁荣"></div>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/316-7-39-43.png?w=800&ssl=1&quality=75" alt="越南与美国推动签署修订《避免双重征税协定》的议定书"></div>
+越美企业座谈会：连接资金、技术和市场，促进共同繁荣
 
-越南与美国推动签署修订《避免双重征税协定》的议定书
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/716-19-36-9.png?w=800&ssl=1&quality=1" alt="越南祖国阵线中央委员会主席致信慰问中国地震灾区受影响家庭"></div>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/116-7-38-6.png?w=800&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林圆满结束赴美出席G20峰会及开展双边活动行程"></div>
+越南祖国阵线中央委员会主席致信慰问中国地震灾区受影响家庭
 
-越共中央总书记、国家主席苏林圆满结束赴美出席G20峰会及开展双边活动行程
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/116-19-35-57.png?w=800&ssl=1&quality=1" alt="美国—东盟商务理事会欢迎越美贸易谈判取得进展"></div>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/415-18-58-44.png?w=800&ssl=1&quality=75" alt="黎明兴总理：岘港需集中落实三大战略转型"></div><p align="center"><em>黎明兴总理：岘港需集中落实三大战略转型</em></p>
+美国—东盟商务理事会欢迎越美贸易谈判取得进展
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/615-18-58-48.png?w=800&ssl=1&quality=1" alt="加强越中党内检查合作 巩固两国政治互信"></div><p align="center"><em>加强越中党内检查合作 巩固两国政治互信</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/616-19-36-7.png?w=800&ssl=1&quality=1" alt="越共中央总书记、国家主席苏林会见美国总统唐纳德·特朗普"></div>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/1015-18-58-54.png?w=800&ssl=1&quality=1" alt="国际媒体积极评价越美经贸合作前景"></div><p align="center"><em>国际媒体积极评价越美经贸合作前景</em></p>
+越共中央总书记、国家主席苏林会见美国总统唐纳德·特朗普
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/816-19-36-11.png?w=800&ssl=1&quality=70" alt="2027年邦美蜀咖啡节扩大体验空间"></div><p align="center"><em>2027年邦美蜀咖啡节扩大体验空间</em></p>
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2022/04/15/vna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg?w=800&ssl=1&quality=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
@@ -2706,29 +2844,31 @@ IMD世界竞争力中心主任阿图罗·布里斯(Arturo Bris)教授指出，�
 
 截至目前，同奈市指导委员会已完成将国内及柬埔寨境内搜寻与归集的全部烈士遗骸运送至烈士陵园的工作。各力量正继续完成安葬仪式的各项准备工作。（完）
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/216-7-38-10.jpg?w=800&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林在G20峰会期间会见多国领导人"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/416-19-36-3.png?w=800&ssl=1&quality=75" alt="外交部长黎怀忠：越南重申主动、积极全面深入融入国际社会的方针"></div>
 
-越共中央总书记、国家主席苏林在G20峰会期间会见多国领导人
+外交部长黎怀忠：越南重申主动、积极全面深入融入国际社会的方针
 
-在美国迈阿密出席二十国集团（G20）峰会期间，当地时间12月15日，越共中央总书记、国家主席苏林分别会见了中共中央总书记、国家主席习近平以及荷兰首相、印度总理、新加坡总理和俄罗斯外长。
+应美国总统唐纳德·特朗普（Donald Trump）邀请，越共中央总书记、国家主席苏林率越南高级代表团于12月12日至15日赴美国出席二十国集团（G20）峰会并开展双边活动的行程已圆满结束。值此机会，越共中央政治局委员、外交部长黎怀忠就此次工作访问成果接受了媒体记者采访。
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/416-7-39-45.png?w=800&ssl=1&quality=75" alt="越南国会常务委员会第九次会议：确保各项决策得到认真、统一、有效落实"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/316-19-36-1.png?w=800&ssl=1&quality=1" alt="越南内务部与国际伙伴举行政策对话"></div><p align="center"><em>越南内务部与国际伙伴举行政策对话</em></p>
 
-越南国会常务委员会第九次会议：确保各项决策得到认真、统一、有效落实
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/516-19-36-5.png?w=800&ssl=1&quality=1" alt="越美企业座谈会：连接资金、技术和市场，促进共同繁荣"></div>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/316-7-39-43.png?w=800&ssl=1&quality=75" alt="越南与美国推动签署修订《避免双重征税协定》的议定书"></div>
+越美企业座谈会：连接资金、技术和市场，促进共同繁荣
 
-越南与美国推动签署修订《避免双重征税协定》的议定书
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/716-19-36-9.png?w=800&ssl=1&quality=1" alt="越南祖国阵线中央委员会主席致信慰问中国地震灾区受影响家庭"></div>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/116-7-38-6.png?w=800&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林圆满结束赴美出席G20峰会及开展双边活动行程"></div>
+越南祖国阵线中央委员会主席致信慰问中国地震灾区受影响家庭
 
-越共中央总书记、国家主席苏林圆满结束赴美出席G20峰会及开展双边活动行程
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/116-19-35-57.png?w=800&ssl=1&quality=1" alt="美国—东盟商务理事会欢迎越美贸易谈判取得进展"></div>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/415-18-58-44.png?w=800&ssl=1&quality=75" alt="黎明兴总理：岘港需集中落实三大战略转型"></div><p align="center"><em>黎明兴总理：岘港需集中落实三大战略转型</em></p>
+美国—东盟商务理事会欢迎越美贸易谈判取得进展
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/615-18-58-48.png?w=800&ssl=1&quality=1" alt="加强越中党内检查合作 巩固两国政治互信"></div><p align="center"><em>加强越中党内检查合作 巩固两国政治互信</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/616-19-36-7.png?w=800&ssl=1&quality=1" alt="越共中央总书记、国家主席苏林会见美国总统唐纳德·特朗普"></div>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/1015-18-58-54.png?w=800&ssl=1&quality=1" alt="国际媒体积极评价越美经贸合作前景"></div><p align="center"><em>国际媒体积极评价越美经贸合作前景</em></p>
+越共中央总书记、国家主席苏林会见美国总统唐纳德·特朗普
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/816-19-36-11.png?w=800&ssl=1&quality=70" alt="2027年邦美蜀咖啡节扩大体验空间"></div><p align="center"><em>2027年邦美蜀咖啡节扩大体验空间</em></p>
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2022/04/15/vna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg?w=800&ssl=1&quality=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
@@ -2858,29 +2998,31 @@ TTU–VWAI代表向515国家指导委员会代表团移交了与烈士埋葬地�
 
 关于创新教育和建设人力资源服务可持续发展的亚欧会议3月30日和31日在顺化市举行。本次会议是由越南倡议，芬兰、印度、印度尼西亚、日本、韩国共同协办。建设服务可持续发展的人力资源是越南经济社会发展战略的重点内容之一。通过倡议举办本次会议，越南希望交流两大洲的经验和实践，服务融入国际与可持续发展目标。 这是在亚欧会议框架内、越南今年承办的最重要跨地区会议，以落实各国政府总理在第11届亚欧首脑会议上通过的倡议，该倡议也是亚欧会议有关第3个十年教育和人力资源开发的首个倡议。 会议是在各国推动创新教育，发展21世纪技能，以建设高质量人力资源，满足第四次工业革命新需求的背景下召开的。会议有助于推动亚欧合作解决教育、劳动、就业等有关问题，提出亚欧会议教育和人力资源开发愿景、亚欧会议新技能计划，为2030年可持续发展议程的开展做出有效贡献。 教育和人力资源在数字和信息技术纪元发挥的作用 越南融入国际进程正深广推进并取得无可置疑的巨大成就。在教育培训领域，除了帮助越南新科技和先进管理技能，融入国际进程还有助于越南培训专业和管理技能兼备的高水平人才队伍。 但融入国际也给教育带来巨大压力，即不断提高培训质量，以建设具有强大竞争力的人力资源。在培训标准符合国际和地区共同标准的背景下，接受培训的越南劳动力不仅能参与国外劳动市场竞争，也能参与国内竞争。 原越南教育培训部副部长陈文绒表示：“在融入国际的目前背景下，全球公民需要两个技能，即英语和信息技术。这是时代性工具。信息技术融入了我国社会生活的方方面面。尽管越南平均收入不高，但目前计算机的普及、应用和一些公司着手开发并向国外销售软件是可喜迹象”。 认识到这一点，近年来，越南出台了多项涉及提高人力资源质量，满足融入国际要求的政策。 越南教育科学院高等与职业教育研究中心主任黎东方强调：“政府颁布了全国和各部门、各地方人力资源开发规划。上述规划的目的是如何使我国教育培训系统与新阶段人力需求相适应。此外，教育培训部也积极向政府制定教育发展战略提出建议。国会也颁布《高等教育法》，其中强调要投资、提高教育培训质量，达到国际标准”。 加强人力资源开发国际合作 参考并借鉴亚洲和欧洲发达国家及亚欧两大洲在推动创新教育和发展高质量人力资源，特别是在信息技术应用领域的合作典范的实践经验、跨国教育、职业培训、高校自主办学等成为越南的优先方向，以服务提高人力资源质量目标。因此，通过承办本次会议，越南希望传递关于主动、积极融入国际，参与制定亚欧会议在教育和发展人力资源方面的合作方向，同时争取成员国的支持和协助，推动实施越南关心的革新、创新、教育与发展人力资源等领域主张的信息。（来源：越南之声）
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/216-7-38-10.jpg?w=800&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林在G20峰会期间会见多国领导人"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/416-19-36-3.png?w=800&ssl=1&quality=75" alt="外交部长黎怀忠：越南重申主动、积极全面深入融入国际社会的方针"></div>
 
-越共中央总书记、国家主席苏林在G20峰会期间会见多国领导人
+外交部长黎怀忠：越南重申主动、积极全面深入融入国际社会的方针
 
-在美国迈阿密出席二十国集团（G20）峰会期间，当地时间12月15日，越共中央总书记、国家主席苏林分别会见了中共中央总书记、国家主席习近平以及荷兰首相、印度总理、新加坡总理和俄罗斯外长。
+应美国总统唐纳德·特朗普（Donald Trump）邀请，越共中央总书记、国家主席苏林率越南高级代表团于12月12日至15日赴美国出席二十国集团（G20）峰会并开展双边活动的行程已圆满结束。值此机会，越共中央政治局委员、外交部长黎怀忠就此次工作访问成果接受了媒体记者采访。
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/416-7-39-45.png?w=800&ssl=1&quality=75" alt="越南国会常务委员会第九次会议：确保各项决策得到认真、统一、有效落实"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/316-19-36-1.png?w=800&ssl=1&quality=1" alt="越南内务部与国际伙伴举行政策对话"></div><p align="center"><em>越南内务部与国际伙伴举行政策对话</em></p>
 
-越南国会常务委员会第九次会议：确保各项决策得到认真、统一、有效落实
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/516-19-36-5.png?w=800&ssl=1&quality=1" alt="越美企业座谈会：连接资金、技术和市场，促进共同繁荣"></div>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/316-7-39-43.png?w=800&ssl=1&quality=75" alt="越南与美国推动签署修订《避免双重征税协定》的议定书"></div>
+越美企业座谈会：连接资金、技术和市场，促进共同繁荣
 
-越南与美国推动签署修订《避免双重征税协定》的议定书
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/716-19-36-9.png?w=800&ssl=1&quality=1" alt="越南祖国阵线中央委员会主席致信慰问中国地震灾区受影响家庭"></div>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/116-7-38-6.png?w=800&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林圆满结束赴美出席G20峰会及开展双边活动行程"></div>
+越南祖国阵线中央委员会主席致信慰问中国地震灾区受影响家庭
 
-越共中央总书记、国家主席苏林圆满结束赴美出席G20峰会及开展双边活动行程
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/116-19-35-57.png?w=800&ssl=1&quality=1" alt="美国—东盟商务理事会欢迎越美贸易谈判取得进展"></div>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/415-18-58-44.png?w=800&ssl=1&quality=75" alt="黎明兴总理：岘港需集中落实三大战略转型"></div><p align="center"><em>黎明兴总理：岘港需集中落实三大战略转型</em></p>
+美国—东盟商务理事会欢迎越美贸易谈判取得进展
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/615-18-58-48.png?w=800&ssl=1&quality=1" alt="加强越中党内检查合作 巩固两国政治互信"></div><p align="center"><em>加强越中党内检查合作 巩固两国政治互信</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/616-19-36-7.png?w=800&ssl=1&quality=1" alt="越共中央总书记、国家主席苏林会见美国总统唐纳德·特朗普"></div>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/1015-18-58-54.png?w=800&ssl=1&quality=1" alt="国际媒体积极评价越美经贸合作前景"></div><p align="center"><em>国际媒体积极评价越美经贸合作前景</em></p>
+越共中央总书记、国家主席苏林会见美国总统唐纳德·特朗普
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/816-19-36-11.png?w=800&ssl=1&quality=70" alt="2027年邦美蜀咖啡节扩大体验空间"></div><p align="center"><em>2027年邦美蜀咖啡节扩大体验空间</em></p>
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2022/04/15/vna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg?w=800&ssl=1&quality=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
@@ -2922,29 +3064,31 @@ TTU–VWAI代表向515国家指导委员会代表团移交了与烈士埋葬地�
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/Upload/2019/5/15/15052019104921971-24xichlodl.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/216-7-38-10.jpg?w=800&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林在G20峰会期间会见多国领导人"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/416-19-36-3.png?w=800&ssl=1&quality=75" alt="外交部长黎怀忠：越南重申主动、积极全面深入融入国际社会的方针"></div>
 
-越共中央总书记、国家主席苏林在G20峰会期间会见多国领导人
+外交部长黎怀忠：越南重申主动、积极全面深入融入国际社会的方针
 
-在美国迈阿密出席二十国集团（G20）峰会期间，当地时间12月15日，越共中央总书记、国家主席苏林分别会见了中共中央总书记、国家主席习近平以及荷兰首相、印度总理、新加坡总理和俄罗斯外长。
+应美国总统唐纳德·特朗普（Donald Trump）邀请，越共中央总书记、国家主席苏林率越南高级代表团于12月12日至15日赴美国出席二十国集团（G20）峰会并开展双边活动的行程已圆满结束。值此机会，越共中央政治局委员、外交部长黎怀忠就此次工作访问成果接受了媒体记者采访。
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/416-7-39-45.png?w=800&ssl=1&quality=75" alt="越南国会常务委员会第九次会议：确保各项决策得到认真、统一、有效落实"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/316-19-36-1.png?w=800&ssl=1&quality=1" alt="越南内务部与国际伙伴举行政策对话"></div><p align="center"><em>越南内务部与国际伙伴举行政策对话</em></p>
 
-越南国会常务委员会第九次会议：确保各项决策得到认真、统一、有效落实
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/516-19-36-5.png?w=800&ssl=1&quality=1" alt="越美企业座谈会：连接资金、技术和市场，促进共同繁荣"></div>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/316-7-39-43.png?w=800&ssl=1&quality=75" alt="越南与美国推动签署修订《避免双重征税协定》的议定书"></div>
+越美企业座谈会：连接资金、技术和市场，促进共同繁荣
 
-越南与美国推动签署修订《避免双重征税协定》的议定书
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/716-19-36-9.png?w=800&ssl=1&quality=1" alt="越南祖国阵线中央委员会主席致信慰问中国地震灾区受影响家庭"></div>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/116-7-38-6.png?w=800&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林圆满结束赴美出席G20峰会及开展双边活动行程"></div>
+越南祖国阵线中央委员会主席致信慰问中国地震灾区受影响家庭
 
-越共中央总书记、国家主席苏林圆满结束赴美出席G20峰会及开展双边活动行程
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/116-19-35-57.png?w=800&ssl=1&quality=1" alt="美国—东盟商务理事会欢迎越美贸易谈判取得进展"></div>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/415-18-58-44.png?w=800&ssl=1&quality=75" alt="黎明兴总理：岘港需集中落实三大战略转型"></div><p align="center"><em>黎明兴总理：岘港需集中落实三大战略转型</em></p>
+美国—东盟商务理事会欢迎越美贸易谈判取得进展
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/615-18-58-48.png?w=800&ssl=1&quality=1" alt="加强越中党内检查合作 巩固两国政治互信"></div><p align="center"><em>加强越中党内检查合作 巩固两国政治互信</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/616-19-36-7.png?w=800&ssl=1&quality=1" alt="越共中央总书记、国家主席苏林会见美国总统唐纳德·特朗普"></div>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/1015-18-58-54.png?w=800&ssl=1&quality=1" alt="国际媒体积极评价越美经贸合作前景"></div><p align="center"><em>国际媒体积极评价越美经贸合作前景</em></p>
+越共中央总书记、国家主席苏林会见美国总统唐纳德·特朗普
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/816-19-36-11.png?w=800&ssl=1&quality=70" alt="2027年邦美蜀咖啡节扩大体验空间"></div><p align="center"><em>2027年邦美蜀咖啡节扩大体验空间</em></p>
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2022/04/15/vna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg?w=800&ssl=1&quality=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
@@ -2994,29 +3138,31 @@ TTU–VWAI代表向515国家指导委员会代表团移交了与烈士埋葬地�
 
 张又侠强调，双方继续坚定不移走着两党、两国高层领导人已确立的道路，同时加强在各领域的合作，旨在建设具有战略意义的命运共同体，为两国人民带来利益。（完）
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/216-7-38-10.jpg?w=800&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林在G20峰会期间会见多国领导人"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/416-19-36-3.png?w=800&ssl=1&quality=75" alt="外交部长黎怀忠：越南重申主动、积极全面深入融入国际社会的方针"></div>
 
-越共中央总书记、国家主席苏林在G20峰会期间会见多国领导人
+外交部长黎怀忠：越南重申主动、积极全面深入融入国际社会的方针
 
-在美国迈阿密出席二十国集团（G20）峰会期间，当地时间12月15日，越共中央总书记、国家主席苏林分别会见了中共中央总书记、国家主席习近平以及荷兰首相、印度总理、新加坡总理和俄罗斯外长。
+应美国总统唐纳德·特朗普（Donald Trump）邀请，越共中央总书记、国家主席苏林率越南高级代表团于12月12日至15日赴美国出席二十国集团（G20）峰会并开展双边活动的行程已圆满结束。值此机会，越共中央政治局委员、外交部长黎怀忠就此次工作访问成果接受了媒体记者采访。
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/416-7-39-45.png?w=800&ssl=1&quality=75" alt="越南国会常务委员会第九次会议：确保各项决策得到认真、统一、有效落实"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/316-19-36-1.png?w=800&ssl=1&quality=1" alt="越南内务部与国际伙伴举行政策对话"></div><p align="center"><em>越南内务部与国际伙伴举行政策对话</em></p>
 
-越南国会常务委员会第九次会议：确保各项决策得到认真、统一、有效落实
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/516-19-36-5.png?w=800&ssl=1&quality=1" alt="越美企业座谈会：连接资金、技术和市场，促进共同繁荣"></div>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/316-7-39-43.png?w=800&ssl=1&quality=75" alt="越南与美国推动签署修订《避免双重征税协定》的议定书"></div>
+越美企业座谈会：连接资金、技术和市场，促进共同繁荣
 
-越南与美国推动签署修订《避免双重征税协定》的议定书
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/716-19-36-9.png?w=800&ssl=1&quality=1" alt="越南祖国阵线中央委员会主席致信慰问中国地震灾区受影响家庭"></div>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/116-7-38-6.png?w=800&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林圆满结束赴美出席G20峰会及开展双边活动行程"></div>
+越南祖国阵线中央委员会主席致信慰问中国地震灾区受影响家庭
 
-越共中央总书记、国家主席苏林圆满结束赴美出席G20峰会及开展双边活动行程
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/116-19-35-57.png?w=800&ssl=1&quality=1" alt="美国—东盟商务理事会欢迎越美贸易谈判取得进展"></div>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/415-18-58-44.png?w=800&ssl=1&quality=75" alt="黎明兴总理：岘港需集中落实三大战略转型"></div><p align="center"><em>黎明兴总理：岘港需集中落实三大战略转型</em></p>
+美国—东盟商务理事会欢迎越美贸易谈判取得进展
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/615-18-58-48.png?w=800&ssl=1&quality=1" alt="加强越中党内检查合作 巩固两国政治互信"></div><p align="center"><em>加强越中党内检查合作 巩固两国政治互信</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/616-19-36-7.png?w=800&ssl=1&quality=1" alt="越共中央总书记、国家主席苏林会见美国总统唐纳德·特朗普"></div>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/1015-18-58-54.png?w=800&ssl=1&quality=1" alt="国际媒体积极评价越美经贸合作前景"></div><p align="center"><em>国际媒体积极评价越美经贸合作前景</em></p>
+越共中央总书记、国家主席苏林会见美国总统唐纳德·特朗普
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/816-19-36-11.png?w=800&ssl=1&quality=70" alt="2027年邦美蜀咖啡节扩大体验空间"></div><p align="center"><em>2027年邦美蜀咖啡节扩大体验空间</em></p>
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2022/04/15/vna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg?w=800&ssl=1&quality=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
@@ -3048,29 +3194,31 @@ TTU–VWAI代表向515国家指导委员会代表团移交了与烈士埋葬地�
 
 这几天，河内首都大街小巷张灯结彩，庆祝八月革命胜利（1945.8.19~2025.8.19）和九·二国庆80周年（1945.9.2~2025.9.2）。市民沉浸在喜悦和兴奋之中，喜迎这个盛大节日。
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/216-7-38-10.jpg?w=800&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林在G20峰会期间会见多国领导人"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/416-19-36-3.png?w=800&ssl=1&quality=75" alt="外交部长黎怀忠：越南重申主动、积极全面深入融入国际社会的方针"></div>
 
-越共中央总书记、国家主席苏林在G20峰会期间会见多国领导人
+外交部长黎怀忠：越南重申主动、积极全面深入融入国际社会的方针
 
-在美国迈阿密出席二十国集团（G20）峰会期间，当地时间12月15日，越共中央总书记、国家主席苏林分别会见了中共中央总书记、国家主席习近平以及荷兰首相、印度总理、新加坡总理和俄罗斯外长。
+应美国总统唐纳德·特朗普（Donald Trump）邀请，越共中央总书记、国家主席苏林率越南高级代表团于12月12日至15日赴美国出席二十国集团（G20）峰会并开展双边活动的行程已圆满结束。值此机会，越共中央政治局委员、外交部长黎怀忠就此次工作访问成果接受了媒体记者采访。
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/416-7-39-45.png?w=800&ssl=1&quality=75" alt="越南国会常务委员会第九次会议：确保各项决策得到认真、统一、有效落实"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/316-19-36-1.png?w=800&ssl=1&quality=1" alt="越南内务部与国际伙伴举行政策对话"></div><p align="center"><em>越南内务部与国际伙伴举行政策对话</em></p>
 
-越南国会常务委员会第九次会议：确保各项决策得到认真、统一、有效落实
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/516-19-36-5.png?w=800&ssl=1&quality=1" alt="越美企业座谈会：连接资金、技术和市场，促进共同繁荣"></div>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/316-7-39-43.png?w=800&ssl=1&quality=75" alt="越南与美国推动签署修订《避免双重征税协定》的议定书"></div>
+越美企业座谈会：连接资金、技术和市场，促进共同繁荣
 
-越南与美国推动签署修订《避免双重征税协定》的议定书
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/716-19-36-9.png?w=800&ssl=1&quality=1" alt="越南祖国阵线中央委员会主席致信慰问中国地震灾区受影响家庭"></div>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/116-7-38-6.png?w=800&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林圆满结束赴美出席G20峰会及开展双边活动行程"></div>
+越南祖国阵线中央委员会主席致信慰问中国地震灾区受影响家庭
 
-越共中央总书记、国家主席苏林圆满结束赴美出席G20峰会及开展双边活动行程
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/116-19-35-57.png?w=800&ssl=1&quality=1" alt="美国—东盟商务理事会欢迎越美贸易谈判取得进展"></div>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/415-18-58-44.png?w=800&ssl=1&quality=75" alt="黎明兴总理：岘港需集中落实三大战略转型"></div><p align="center"><em>黎明兴总理：岘港需集中落实三大战略转型</em></p>
+美国—东盟商务理事会欢迎越美贸易谈判取得进展
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/615-18-58-48.png?w=800&ssl=1&quality=1" alt="加强越中党内检查合作 巩固两国政治互信"></div><p align="center"><em>加强越中党内检查合作 巩固两国政治互信</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/616-19-36-7.png?w=800&ssl=1&quality=1" alt="越共中央总书记、国家主席苏林会见美国总统唐纳德·特朗普"></div>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/15/1015-18-58-54.png?w=800&ssl=1&quality=1" alt="国际媒体积极评价越美经贸合作前景"></div><p align="center"><em>国际媒体积极评价越美经贸合作前景</em></p>
+越共中央总书记、国家主席苏林会见美国总统唐纳德·特朗普
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/816-19-36-11.png?w=800&ssl=1&quality=70" alt="2027年邦美蜀咖啡节扩大体验空间"></div><p align="center"><em>2027年邦美蜀咖啡节扩大体验空间</em></p>
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2022/04/15/vna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg?w=800&ssl=1&quality=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 

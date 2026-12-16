@@ -758,6 +758,8 @@
 
 “Agro Expo 2025”国际农业展览于本月4-6日在“Buyant Ukhaa”体育馆举行。
 
+“Agro Expo 2025”展展示农业先进技术 | 蒙通社
+
 “Agro Expo 2025”展展示农业先进技术
 
 <div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/files/67f39ba82d730.jpeg?w=1200&ssl=1&quality=75"></div>
@@ -811,6 +813,8 @@
 *2025-03-10 17:08*
 
 截至目前巴嘎诺尔电池储能站向中央系统共供应17692.9兆瓦能源，对中央地区尤其对乌兰巴托市能源系统做出较大贡献。
+
+巴嘎诺尔电池储能站向中央系统共供应17692.9兆瓦能源 | 蒙通社
 
 巴嘎诺尔电池储能站向中央系统共供应17692.9兆瓦能源
 
@@ -881,6 +885,8 @@
 *2023-09-13 13:07*
 
 蒙古国西伯库伦-策克基础设施建设、桥梁管道、货运转站区工程、能源供应等建设工程正进行中。
+
+蒙古国正加大跨境口岸铁路建设工程 | 蒙通社
 
 <div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/files/6501438e7affc.jpeg?w=1200&ssl=1&quality=75"></div>
 
@@ -964,6 +970,8 @@
 
 <div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
 
+“草原之少女”舞蹈团第三次夺得世界冠军 | 蒙通社
+
 “草原之少女”舞蹈团第三次夺得世界冠军
 
 “Ji Yu”舞蹈俱乐部“草原之少女”舞蹈团在国际舞蹈赛事中再创佳绩，夺得世界冠军金牌。
@@ -986,6 +994,8 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 
 <div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
 
+“Royal Dance”舞团在世界拉丁编排舞锦标赛中夺冠 | 蒙通社
+
 “Royal Dance”舞团在世界拉丁编排舞锦标赛中夺冠
 
 蒙古国“Royal Dance”舞团在2026年世界拉丁编排舞锦标赛中夺冠，再次荣获冠军奖杯。此次夺冠巩固了去年的优异成绩，成为两届世界冠军，提升了蒙古国在国际舞蹈体育舞台上的声誉。
@@ -1001,6 +1011,8 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 *2026-11-12 12:05*
 
 蒙通社乌布苏省11月12 日电，近年来，乌布苏省三县境内的狩猎保护区内的盘羊数量持续增长。
+
+乌布苏省狩猎区盘羊数量增至1960只 | 蒙通社
 
 <div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/files/6af53b161face.png?w=1200&ssl=1&quality=75"></div>
 
@@ -1025,6 +1037,8 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 ### 彭·莫伦成为首位夺得拉力赛世界冠军的蒙古运动员
 
 *2026-10-09 16:56*
+
+彭·莫伦成为首位夺得拉力赛世界冠军的蒙古运动员 | 蒙通社
 
 彭·莫伦成为首位夺得拉力赛世界冠军的蒙古运动员
 
@@ -1142,6 +1156,8 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 
 *2026-08-17 19:26*
 
+来自各国的牧民在蒙古国欢聚一堂 | 蒙通社
+
 <div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/files/6a82efe8bf985.jpeg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/fa1baedc4f4a690f75edd108d595b3cc.png?w=1200&ssl=1&quality=75"></div>
@@ -1250,6 +1266,8 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 
 *2026-11-06 17:10*
 
+芭蕾舞剧《罗密欧与朱丽叶》将在蒙古国再度上演 | 蒙通社
+
 芭蕾舞剧《罗密欧与朱丽叶》将在蒙古国再度上演
 
 <div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/files/6aed8f6a467f0.jpeg?w=1200&ssl=1&quality=75" alt="6aed8f6a467f0.jpeg"></div><p align="center"><em>6aed8f6a467f0.jpeg</em></p>
@@ -1269,6 +1287,8 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 ### 蒙古国记者团参访中国四川之行
 
 *2026-09-28 09:16*
+
+蒙古国记者团参访中国四川之行 | 蒙通社
 
 <div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/files/6ab9bfac9a609.jpeg?w=1200&ssl=1&quality=75" alt="6ab9bfac9a609.jpeg"></div><p align="center"><em>6ab9bfac9a609.jpeg</em></p>
 
@@ -1570,6 +1590,8 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 
 <div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
 
+第一副总理兼经济与发展部长会见日本驻蒙大使率团 | 蒙通社
+
 第一副总理兼经济与发展部长会见日本驻蒙大使率团
 
 蒙古国第一副总理兼经济与发展部长扎·恩赫巴雅尔于12月1日会见了由日本驻蒙古国大使井川原贤率领的代表团。
@@ -1585,6 +1607,8 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 ### 投资方案制定培训及投资者座谈会举办
 
 *2025-11-28 19:25*
+
+投资方案制定培训及投资者座谈会举办 | 蒙通社
 
 <div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/files/6929868b66a70.jpeg?w=1200&ssl=1&quality=75"></div>
 
@@ -1624,6 +1648,8 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 
 据外交部新闻办消息，蒙古国外交部长巴·巴特策策格日前以视频方式出席第五届中国国际进口博览会开幕式。
 
+蒙古国外交部长以视频方式出席中国国际进口博览会开幕式 | 蒙通社
+
 蒙古国外交部长以视频方式出席中国国际进口博览会开幕式
 
 <div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/files/636dbfd437694.jpeg?w=1200&ssl=1&quality=75"></div>
@@ -1638,6 +1664,8 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 
 *2022-05-02 09:28*
 
+向“总统奖学金-2100”计划奖学金获得者授予信件 | 蒙通社
+
 向“总统奖学金-2100”计划奖学金获得者授予信件
 
 <div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/files/63d396678aaa1.gif?w=1200&ssl=1&quality=75"></div>
@@ -1649,6 +1677,8 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 *2022-04-05 15:30*
 
 蒙通社讯，4月5日蒙古国总理鲁·奥云额尔登拜会国家大呼拉尔主席贡·赞丹沙塔尔，递交一份《关于解决因国际危机引发的大宗商品供应短缺问题和降低其负面影响的法律草案》，提请国家大呼拉尔讨论通过。
+
+拟采取特殊手段保持国家经济平稳运行 | 蒙通社
 
 <div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/files/624bef7cd80e1.jpeg?w=1200&ssl=1&quality=75"></div>
 
@@ -1691,6 +1721,8 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 *2021-11-02 13:10*
 
 据美国驻蒙古国大使馆消息，美国政 府9月13日宣布，将再向蒙古国政府提供 价值370万美元（约合105亿图格里克） 的紧急援助，以帮助抗击新冠疫情。
+
+美国宣布向蒙古国提供105亿图格里克的援助 | 蒙通社
 
 美国宣布向蒙古国提供105亿图格里克的援助
 
@@ -1792,6 +1824,8 @@ Vmine.io体积估算：可以加入日常在矿山作业中使用的无人机测
 
 据蒙央行消息，蒙央行已向符合《国 家支付系统法》要求的金融科技公司颁 发了支付服务许可证。 向“MPSC” 非银行金融机构公司、“ 投资者钱包” 非银行金融机构公司发行 电子货币的许可，向“Ashid Capital” 非银行金融机构公司发行和接收支付 卡的许可，向“ M”公司和“ G e r e g e Systems”公司发行支付卡处理器的许 可。 发放许可证仪式上，蒙央行副行长 格·恩赫泰温强调金融科技公司依法经 营、推出符合消费者利益的支付服务、确 保保密和安全、快速可靠运行的重要性.
 
+蒙央行向金融科技公司发放支付服务许可证 | 蒙通社
+
 <div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/files/61357840ebcb0.jpeg?w=1200&ssl=1&quality=75"></div>
 
 ，蒙央行已向符合《国 家支付系统法》要求的金融科技公司颁发了支付服务许可证。向“MPSC” 非银行金融机构公司、“ 投资者钱包” 非银行金融机构公司发行电子货币的许可，向“Ashid Capital” 非银行金融机构公司发行和接收支付卡的许可，向“ M”公司和“ G e r e g e Systems”公司发行支付卡处理器的许可。
@@ -1824,6 +1858,8 @@ Vmine.io体积估算：可以加入日常在矿山作业中使用的无人机测
 
 *2021-08-06 12:16*
 
+从中国进口的98号和95号汽油已运抵边境口岸 | 蒙通社
+
 从中国进口的98号和95号汽油已运抵边境口岸
 
 <div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/files/610cb7a9f1824.jpeg?w=1200&ssl=1&quality=75"></div>
@@ -1855,6 +1891,8 @@ Vmine.io体积估算：可以加入日常在矿山作业中使用的无人机测
 ### RE/MAX MONGOLIA公司销售额增至740亿图格里克
 
 *2021-04-26 09:51*
+
+RE/MAX MONGOLIA公司销售额增至740亿图格里克 | 蒙通社
 
 RE/MAX MONGOLIA公司销售额增至740亿图格里克
 
@@ -1893,6 +1931,8 @@ RE/MAX Mongolia公司3月份销售额达到740亿图格里克，同比增长两�
 ### 开发银行将筹集塔旺陶拉盖发电站70%的投资
 
 *2020-11-17 13:07*
+
+开发银行将筹集塔旺陶拉盖发电站70%的投资 | 蒙通社
 
 开发银行将筹集塔旺陶拉盖发电站70%的投资
 
@@ -1968,6 +2008,8 @@ RE/MAX Mongolia公司3月份销售额达到740亿图格里克，同比增长两�
 
 <div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
 
+丹巴达尔扎热电站建设工程已完成82% | 蒙通社
+
 首都行政长官兼乌兰巴托市市长必·普日布达格瓦于本月12日考察了丹巴达尔扎热电站建筑工程施工现场。他向相关部门下达了指示，全力加快工程进度，并及时解决所面临的问题。
 
 目前，63兆瓦热电站建筑安装工程已完成82%。承建方表示，该电站原计划于12月份投入运营，但由于设备采购进度缓慢，导致项目投运时间有所推迟。
@@ -1999,6 +2041,8 @@ RE/MAX Mongolia公司3月份销售额达到740亿图格里克，同比增长两�
 蒙通社乌兰巴托12月11日电，国际组织“开放数据观察”（Open Data Watch）每两年对全球197个国家统计机构的信息开放度和可及性进行评估。
 
 <div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
+
+蒙古国信息开放度和可及性排名升至全球第九 | 蒙通社
 
 蒙古国信息开放度和可及性排名升至全球第九
 

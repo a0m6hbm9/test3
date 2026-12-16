@@ -1174,7 +1174,7 @@ Tết Đoan Ngọ ngày nay của Việt Nam đã được truyền lại qua m�
 
 广宁地处国际贸易通道，拥有250多公里海岸线、约6100平方公里海域和数千座岛屿，具有得天独厚的地缘经济优势。这片海域不仅将广宁与越南北部重点经济区紧密相连，也为广宁加强与区域及世界各地的联系创造了有利条件。海港、公路、内河航道、国际机场和口岸等基础设施，为构建大规模供应链、服务网络和贸易网络奠定了坚实基础。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXfHOfu2H9_zryYkipRy8Jtu6QUyHmDtQPXvuylpQXpxWLDLQBJwkwAxuhtx4FXqNartD0Ijfvyy7hBEbs77KO1o/boc-xep-hang-hoa-tai-cang-cai-lan-11zon.jpg.avif?w=800&ssl=1&quality=75" alt="boc-xep-hang-hoa-tai-cang-cai-lan-11zon.jpg"></div><p align="center"><em>boc-xep-hang-hoa-tai-cang-cai-lan-11zon.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXfHOfu2H9_zryYkipRy8Jtu6QUyHmDtQPXvuylpQXpxWLDLQBJwkwAxuhtx4FXqNartD0Ijfvyy7hBEbs77KO1o/boc-xep-hang-hoa-tai-cang-cai-lan-11zon.jpg.avif?w=800&ssl=1&quality=70" alt="boc-xep-hang-hoa-tai-cang-cai-lan-11zon.jpg"></div><p align="center"><em>boc-xep-hang-hoa-tai-cang-cai-lan-11zon.jpg</em></p>
 
 钙麟国际集装箱码头一角。
 
@@ -2398,7 +2398,7 @@ ITM旅游集团代表亚历山大•舒什科夫分享道：“我的内心充�
 
 上午10时，游客仍排着长队等候乘坐索道。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-8UTO8y6JqxHMbwkDXnkG7X/yt3.jpg.avif?w=800&ssl=1&quality=75" alt="yt3.jpg"></div><p align="center"><em>yt3.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-8UTO8y6JqxHMbwkDXnkG7X/yt3.jpg.avif?w=800&ssl=1&quality=65" alt="yt3.jpg"></div><p align="center"><em>yt3.jpg</em></p>
 
 游客在安子山花安寺礼佛。
 
@@ -2596,7 +2596,7 @@ Sun Travel首席执行官Kim Heon Joong表示，除了自然风光和住宿设�
 
 凭借亲近自然、适合不同年龄段游客的体验活动，农场旅游日益受到青睐，推动多种新业态不断涌现，旅游体验项目也日益丰富。这股吸引力甚至延伸至居民区周边，一片片绿色空间正成为人们周末休闲的好去处。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXRwntefVEpjc5BGvxg9wyo1GVn26eAmPMeaEhVexyaG_/56.jpg.avif?w=800&ssl=1&quality=70" alt="56.jpg"></div><p align="center"><em>56.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXRwntefVEpjc5BGvxg9wyo1GVn26eAmPMeaEhVexyaG_/56.jpg.avif?w=800&ssl=1&quality=65" alt="56.jpg"></div><p align="center"><em>56.jpg</em></p>
 
 Đòng Đòng Farmstay及其他农场绿意盎然、宁静宜人的环境，正成为众多游客青睐的休闲选择。
 
@@ -2616,7 +2616,7 @@ Sun Travel首席执行官Kim Heon Joong表示，除了自然风光和住宿设�
 
 大人可以在绿树环绕的环境中放松身心，孩子则能亲手接触泥土，了解瓜果的生长过程以及食物的生产方式。在日常生活日益离不开电子屏幕的背景下，人们对户外活动和面对面交流的需求，也让农场旅游更具吸引力。因此，这类旅程的价值更多体现在真实的体验和亲情互动上，而不只是拍照打卡。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXRwntefVEpjc5BGvxg9wyo2vDnYBUrfGuEcdWa_OPaCG/58.jpg.avif?w=800&ssl=1&quality=70" alt="58.jpg"></div><p align="center"><em>58.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXRwntefVEpjc5BGvxg9wyo2vDnYBUrfGuEcdWa_OPaCG/58.jpg.avif?w=800&ssl=1&quality=65" alt="58.jpg"></div><p align="center"><em>58.jpg</em></p>
 
 游客在梅溪农场兴致勃勃地参观、拍照打卡，并亲手采摘火龙果。
 

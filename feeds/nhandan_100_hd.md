@@ -572,28 +572,6 @@ USABC成立于1984年，目前有180多家成员企业，总营收近7万亿美�
 
 
 ---
-### 2027年APEC会议为富国岛房地产市场带来新机遇【视频】
-
-*2026-12-16 09:17｜Nhan Dan Online*
-
-以“加强互联互通，建设包容且具有韧性的经济体”为主题的2027年亚太经合组织（APEC）领导人会议周将于富国岛举行。这一盛会有望提升富国旅游目的地地位，为当地旅游业和房地产市场发展带来新机遇。
-
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtanFkMSfHI6Q8e3cGSwXsU_X_eTabJ8YMJqpI5oIXinTN/1080.jpg.avif?w=1200&ssl=1&quality=75"></div>
-
-2017年APEC会议在岘港举行期间，当年前9个月，岘港接待游客515万人次，同比增长22.7%；外国直接投资增长近两倍，沿海地区房地产价格普遍上涨20%至30%。
-
-专家认为，APEC会议是举办城市的投资机遇，有助于拉动经济增长、推动项目建设以及改善城市面貌。
-
-目前，富国岛正加快推进机场、交通、会议中心、供水及废弃物处理等重点基础设施项目。专家认为，APEC会议不仅有助于提升富国岛的知名度，也将推动当地基础设施进一步完善。随着富国岛拓展会议、企业和商务客源，住宿市场也有望在传统休闲度假客源之外获得新的增长空间。
-
-据第一太平戴维斯预测，2027年至2030年，富国将新增约1.1万间高端酒店客房，大部分将于2027年至2028年投入市场。届时，四至五星级酒店客房供应量有望接近目前的两倍。然而，供应快速增长也对服务质量、入住率和运营效益提出了更高要求。
-
-随着市场逐步走向优胜劣汰，项目的竞争优势不仅取决于地理位置，还取决于基础设施配套、产品差异化、资金实力和专业化运营能力。（完）
-
-標籤：APEC 2027、富国岛、房地产、经济增长、'APEC 2027、经济增长'
-
-
----
 ### G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
 *2026-12-15 14:21｜Nhan Dan Online*
@@ -613,6 +591,28 @@ USABC成立于1984年，目前有180多家成员企业，总营收近7万亿美�
 阿联酋王储哈立德·本·穆罕默德·阿勒纳哈扬表示，越南是阿联酋在东南亚重要的贸易和投资伙伴。阿联酋始终重视发展与越南的全面合作关系。双方一致认为，应尽早推动两国关系提升到新高度，为加强各领域特别是能源、科学技术、人工智能、贸易和投资领域的合作奠定基础。（完）
 
 標籤：G20峰会、越共中央总书记、国家主席苏林、各国领导人、'G20峰会、'
+
+
+---
+### 2027年APEC会议为富国岛房地产市场带来新机遇【视频】
+
+*2026-12-16 09:17｜Nhan Dan Online*
+
+以“加强互联互通，建设包容且具有韧性的经济体”为主题的2027年亚太经合组织（APEC）领导人会议周将于富国岛举行。这一盛会有望提升富国旅游目的地地位，为当地旅游业和房地产市场发展带来新机遇。
+
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtanFkMSfHI6Q8e3cGSwXsU_X_eTabJ8YMJqpI5oIXinTN/1080.jpg.avif?w=1200&ssl=1&quality=75"></div>
+
+2017年APEC会议在岘港举行期间，当年前9个月，岘港接待游客515万人次，同比增长22.7%；外国直接投资增长近两倍，沿海地区房地产价格普遍上涨20%至30%。
+
+专家认为，APEC会议是举办城市的投资机遇，有助于拉动经济增长、推动项目建设以及改善城市面貌。
+
+目前，富国岛正加快推进机场、交通、会议中心、供水及废弃物处理等重点基础设施项目。专家认为，APEC会议不仅有助于提升富国岛的知名度，也将推动当地基础设施进一步完善。随着富国岛拓展会议、企业和商务客源，住宿市场也有望在传统休闲度假客源之外获得新的增长空间。
+
+据第一太平戴维斯预测，2027年至2030年，富国将新增约1.1万间高端酒店客房，大部分将于2027年至2028年投入市场。届时，四至五星级酒店客房供应量有望接近目前的两倍。然而，供应快速增长也对服务质量、入住率和运营效益提出了更高要求。
+
+随着市场逐步走向优胜劣汰，项目的竞争优势不仅取决于地理位置，还取决于基础设施配套、产品差异化、资金实力和专业化运营能力。（完）
+
+標籤：APEC 2027、富国岛、房地产、经济增长、'APEC 2027、经济增长'
 
 
 ---
@@ -2302,69 +2302,13 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 
 ---
-### 越共中央总书记、国家主席苏林在2026年全球技术论坛上的讲话（全文）
-
-*2026-12-14 11:08｜更新：2026-12-14 11:19｜Nhan Dan Online*
-
-当地时间12月13日中午，出席二十国集团（G20）峰会并对美国开展双边活动期间，越共中央总书记、国家主席苏林在2026年全球技术论坛上发表重要讲话。
-
-越通社谨向读者介绍苏林总书记、国家主席讲话全文：
-
-尊敬的各位部长、各国政府和国际组织代表：
-
-尊敬的各位企业领袖、投资者、科学家和技术专家：
-
-我非常高兴在各国领导人、企业界及国际组织代表齐聚一堂、共迎2026年二十国集团（G20）峰会之际，出席在迈阿密举行的全球技术论坛。我高度评价本次论坛为政策制定者、科学界、科技企业及投资者搭建了深入交流的平台，共同探讨正在塑造世界未来的核心驱动力。
-
-人工智能、半导体、数据及各项科学突破正深刻改变着生产、经营与治理方式。科技为经济增长开辟了巨大机遇，但同时也带来了关于安全、信任以及发展鸿沟的严峻挑战。关键不仅在于我们在科技领域能走多远，更在于如何让这些科技成就真正为人类带来繁荣与更加美好的生活。
-
-越南将科学、技术、创新与数字化转型确定为发展的主要动力，对创新增长模式、提高劳动生产率与国家竞争力以及实现到2045年成为高收入发达国家的愿景具有决定性意义。
-
-我们正在大力推进体制机制创新、基础设施建设、高素质人才培养，并鼓励企业加大对研发与创新的投入。越南正选择从以技术引进和应用为主，向逐步掌握核心技术、共同研发、设计和创造具有国际竞争力的科技产品转变。我们高度重视发挥内生动力，同时在互信、平等、互利共赢的基础上积极开展国际合作。
-
-基于这一发展方向，今天论坛所探讨的议题也正是越南的重大优先事项，包括人工智能、科技基础设施、数字资产、投资资本流动以及新的增长动力。
-
-越南集中力量发展战略性技术，特别是人工智能和半导体产业；加强数字基础设施、数据基础设施、能源设施以及创新生态系统建设。我们希望更深入地融入全球科技价值链，不仅局限于生产制造环节，更延伸至产品研发与设计领域。
-
-凭借超过1亿人口的市场规模以及快速发展的数字经济，越南具备为企业测试、完善和推广技术应用提供有利条件的优势。预计2026年越南数字经济各领域商品交易总额（GMV）将达到约490亿美元，同比增长20%。我们希望将市场优势与创新能力相结合，使越南成为研发具有全球竞争力科技产品和解决方案的重要基地。
-
-与此同时，越南高度重视发展现代金融体系，并在胡志明市和岘港市两地布局建设越南国际金融中心，为将长期资本与科技、基础设施及绿色增长项目有效对接创造便利条件。在金融科技与数字资产领域，我们主张在加强风险治理、确保安全与维护市场信心的基础上鼓励创新发展。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmacFi9PdlyBGAoeFAuW7dfrOq8QhIS6bQ-9fmyiJMmct4EJGKgfneQw0A7vPw6my6UlVig1WjQBbxp5oZ966IOOd0uEqZqCRyV3FV8SkaEodfSUSWdFL0y7ZixVmYsQJIcNlVftHY_WK-1Wa3_L2zM-kD4vlHmZ7spX7OVANlg22%2Fvnanet-potal-tong-bi-thu-chu-tich-nuoc-to-lam-phat-bieu-tai-hoi-nghi-thuong-dinh-cong-nghe-toan-cau-3777.jpg.avif&q=75" alt="与会代表。"></div><p align="center"><em>与会代表。</em></p>
-
-一枚芯片可能在一个国家设计、在另一个国家制造，并最终应用于全球各地。人工智能的各项突破，也正是汇聚多方知识、人才与资源的结晶。这充分表明，国家科技能力的提升始终与国际合作密不可分。越南高度珍视外国企业和投资者为越南国家发展所作出的积极贡献。迈入新发展阶段，我们希望进一步提升合作层次：不仅局限于吸引资金，更要共同研发技术、培育新兴产业并创造可持续附加值，大力弘扬“共同创造”（Co-creation）精神，从产品研发的最初环节便携手参与，共同打造具有全球竞争力的科技产品。
-
-第一，共同研究、设计与开发技术。越南欢迎跨国集团扩大研发活动、设立创新中心，并与越南高校、科研院所及企业开展合作，特别是在人工智能、半导体和数字技术领域。目前美国多家领先科技企业在越南推进的研发（R&D）合作，充分展现了将这一方向变为现实的巨大潜力。
-
-第二，共同投资新的增长基础。我们鼓励长期投资资本、先进管理经验及前沿技术积极参与数字基础设施、数据中心、能源、高科技产业及绿色项目建设；进一步加强金融机构、投资基金与越南创新项目及创新型企业之间的对接。
-
-第三，共同建设以企业为中心的创新生态系统。我们鼓励跨国集团与越南企业加强对接，开展科研委托、扶持初创企业，并推动科研成果转化为实际生产与经营活动；为越南企业更深度融入全球科技价值链创造更多机遇，从而让科技产品更广泛、更优质、更完善地服务于人类。
-
-第四，共同培养数字时代人力资源，弘扬为人类作出突出贡献的杰出科学家精神。越南希望进一步拓展工程师和技术专家培养、人才交流以及国际科研网络对接等领域的合作，为年轻一代积极参与科技发展创造更多机会。
-
-自2021年创办以来，越南VinFuture科技奖已连续6届成功举办，发展成为汇聚全球数千名顶尖杰出科学家积极参与和奉献的重要科技论坛。众多VinFuture奖获奖者的科技成果与突破性发明，已为全球数百万人的生活带来了积极而深远的影响。越南正逐步成长为在地区乃至全球范围内具有重要地位的科学交流中心。
-
-越南承诺继续完善体制机制、改善投资营商环境、加强基础设施与人力资源建设，并切实保护投资者的合法正当权益。我们希望各合作伙伴不仅将越南作为投资和生产基地，更将其视为共同开展研发、创新以及致力于人类长远发展的热土。 特别的是，在越美全面战略伙伴关系的基础上，我相信两国在科学、技术、创新与投资领域的合作将继续取得强劲发展，为两国人民和企业带来实实在在的利益。
-
-科技赋予我们巨大的力量，但这种力量必须以责任为导向。人工智能需要在安全、透明的原则上进行研发与应用；金融和数字基础设施的进步必须拓宽普惠包容的准入机会；创新成果应当为缩小发展鸿沟作出贡献。科技必须服务于人类，不让任何人掉队。
-
-越南坚定奉行独立、自主、多边化、多样化的对外路线，愿做国际社会可信赖的积极、负责任合作伙伴。2027年，作为亚太经合组织（APEC）东道主，围绕“共建自立自强、创新创意与共同繁荣的新纪元”这一主题，越南愿同各成员经济体和工商界一道，推动务实合作倡议，为经济增长与可持续发展注入新动力。
-
-越南下定决心依靠知识与创新实现发展，主动提升科技实力，同时不断扩大与世界各国的合作。我们愿同各方合作伙伴携手共创科技服务人类、创新驱动增长、合作开辟共同繁荣的美好未来。
-
-我诚挚邀请各位嘉宾在2027APEC年期间到访越南。期待我们在2027年APEC领导人会议举办地——“珍珠岛”富国再次相聚时，能够共同分享今天在迈阿密发起的各项理念与倡议所取得的首批合作成果。
-
-標籤：越共中央总书记、国家主席苏林、2026年全球技术论坛、VinFuture、二十国集团、G20峰会、'越共中央总书记、G20峰会'
-
-
----
 ### 越南国会常务委员会第九次会议：确保各项决策得到认真、统一、有效落实
 
 *2026-12-16 00:21｜Nhan Dan Online*
 
 在第九次会议框架下，越南国会常务委员会于12月15日下午就第十六届国会第二次会议总结报告以及第三次会议的初步筹备工作提出意见。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw4FOUKNPcrkaMs84Y8D23yCjVy-rS42qywf7SckwNEoMw/261215a16.png.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw4FOUKNPcrkaMs84Y8D23yCjVy-rS42qywf7SckwNEoMw%2F261215a16.png.webp&q=75"></div>
 
 在会议上发表讲话时，国会主席陈青敏强调，第十六届国会第二次会议圆满成功，继续将党的主张和路线具体化，及时审议并决定实践中提出的重大、紧迫问题，满足国家新阶段的发展要求。
 
@@ -2404,7 +2348,7 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 12月15日上午，越南政府总理黎明兴在岘港市出席了半导体集成电路先进封装技术生产实验室项目（VSAP Lab）一期工程竣工剪彩仪式。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7hbU_LXjBjqoP8IolsjjBVy8XG8fCSmVKghKMP9LMzuzQ/1512hung.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7hbU_LXjBjqoP8IolsjjBVy8XG8fCSmVKghKMP9LMzuzQ%2F1512hung.jpg.webp&q=75"></div>
 
 据越通社报道，该项目由VSAP Lab股份公司投资建设，总投资额达1.8万亿越盾，设计年产能为1000万件产品。项目占地面积2288平方米，总建筑面积超过5700平方米，旨在打造集研发与试生产于一体的先进芯片封装及集成技术基地。
 
@@ -2432,7 +2376,7 @@ VSAP Lab一期工程的正式投运，有效填补了越南在先进半导体封
 
 越南国会常务委员会第九次会议12月15日下午在国会大厦开幕。这是2026年最后一次例行会议，将审议多项重要议题。国会主席陈青敏主持会议并致开幕辞。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw4FOUKNPcrkaMs84Y8D23yCgjHYHa0bC8sj-7C5xFxpVw/261215a07.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw4FOUKNPcrkaMs84Y8D23yCgjHYHa0bC8sj-7C5xFxpVw%2F261215a07.jpg.webp&q=75"></div>
 
 国会主席陈青敏指出，尽管年末工作任务繁重，国会各机关和有关单位仍积极配合，在抓紧开展年度工作总结和评估的同时，加快梳理、完善岗位设置，按要求完成提交国会常务委员会审议的各项报告和相关材料。
 
@@ -2844,7 +2788,7 @@ VSAP Lab一期工程的正式投运，有效填补了越南在先进半导体封
 
 在朗松小修院，各位代表听取了有关这座具有东西方文化交融特色的建筑工程形成与发展历程的介绍，同时了解了朗松印刷厂所发挥的作用。通过展出的图片、文献资料、早期印刷书籍及各类出版物，代表们有机会进一步了解一个多世纪前这片土地上的印刷、出版和知识传播活动。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/B0XykLHbGRDSW7rD2aHIKNdsuLEp5BHtuc3cw6LWU5QszGkh3P1ZOBH5CQVSyAHH/1512gl2.jpg.avif?w=1200&ssl=1&quality=75" alt="1512gl2.jpg"></div><p align="center"><em>1512gl2.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FB0XykLHbGRDSW7rD2aHIKNdsuLEp5BHtuc3cw6LWU5QszGkh3P1ZOBH5CQVSyAHH%2F1512gl2.jpg.avif&q=75" alt="1512gl2.jpg"></div><p align="center"><em>1512gl2.jpg</em></p>
 
 各位代表在银塔合影。
 
@@ -2852,17 +2796,17 @@ VSAP Lab一期工程的正式投运，有效填补了越南在先进半导体封
 
 此次参观行程的一大亮点是传统艺术体验与交流活动。各位代表了解了传统戏剧的化妆艺术，亲身体验绘制戏剧脸谱，并欣赏了具有代表性的传统戏剧选段。融合唱腔、表演、舞蹈和传统武术的精彩演出，展现了昔日武术之乡平定传统戏剧艺术的魅力。 e
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/B0XykLHbGRDSW7rD2aHIKNdsuLEp5BHtuc3cw6LWU5TaMm9-8MFuLmCZwH9gdRjx/1512gl3.jpg.avif?w=1200&ssl=1&quality=75" alt="1512gl3.jpg"></div><p align="center"><em>1512gl3.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FB0XykLHbGRDSW7rD2aHIKNdsuLEp5BHtuc3cw6LWU5TaMm9-8MFuLmCZwH9gdRjx%2F1512gl3.jpg.avif&q=75" alt="1512gl3.jpg"></div><p align="center"><em>1512gl3.jpg</em></p>
 
 各位代表参观文化名人陶晋祠。
 
 通过此次参观体验活动，嘉莱省不仅向国际友人推介了富有历史文化价值的景点，还促进了当地文化遗产、文化特色和传统的传播。这也是2027年APEC非正式高官会系列配套活动中的一项务实举措，有助于宣传嘉莱省的地方风貌与人民形象，给国际代表留下美好印象。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/B0XykLHbGRDSW7rD2aHIKNdsuLEp5BHtuc3cw6LWU5QBBCasF4fwy0nfB1ijLuep/1512gl4.jpg.avif?w=1200&ssl=1&quality=75" alt="1512gl4.jpg"></div><p align="center"><em>1512gl4.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FB0XykLHbGRDSW7rD2aHIKNdsuLEp5BHtuc3cw6LWU5QBBCasF4fwy0nfB1ijLuep%2F1512gl4.jpg.avif&q=75" alt="1512gl4.jpg"></div><p align="center"><em>1512gl4.jpg</em></p>
 
 众多代表参与体验活动。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/B0XykLHbGRDSW7rD2aHIKNdsuLEp5BHtuc3cw6LWU5SbcGounOVHEoWx-93QfOyb/1512gl5.jpg.avif?w=1200&ssl=1&quality=75" alt="1512gl5.jpg"></div><p align="center"><em>1512gl5.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FB0XykLHbGRDSW7rD2aHIKNdsuLEp5BHtuc3cw6LWU5SbcGounOVHEoWx-93QfOyb%2F1512gl5.jpg.avif&q=75" alt="1512gl5.jpg"></div><p align="center"><em>1512gl5.jpg</em></p>
 
 各位代表欣赏传统戏剧表演。
 
@@ -2884,7 +2828,7 @@ VSAP Lab一期工程的正式投运，有效填补了越南在先进半导体封
 
 在多边层面上，越南设定了推动至少3项文化倡议和决议获得通过的目标；充分发挥“文化促进可持续发展国际十年”倡议国的引领作用，并主动参加联合国教科文组织（UNESCO）各执行机构席位竞选。与此同时，扩大打击非法贩运、追索原属越南文化财产的国际合作，并为发展中国家提供文化遗产保护技术援助。 拓展国际合作伙伴，携手宣传推广越南国家形象与风土人情
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmacFi9PdlyBGAoeFAuW7dfrvg70ct2ZDDBYFiPU_Mdt1F5Vt_gGgpLLjnVNxn-ReEogO--ddBdcm5F0xpDbU9HE/vnanet-potal-le-hoi-viet-nam-tai-nhat-ban.jpg.avif?w=1200&ssl=1&quality=75" alt="2026年日本“越南节”开幕式上的欢迎文艺演出。"></div><p align="center"><em>2026年日本“越南节”开幕式上的欢迎文艺演出。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmacFi9PdlyBGAoeFAuW7dfrvg70ct2ZDDBYFiPU_Mdt1F5Vt_gGgpLLjnVNxn-ReEogO--ddBdcm5F0xpDbU9HE%2Fvnanet-potal-le-hoi-viet-nam-tai-nhat-ban.jpg.avif&q=75" alt="2026年日本“越南节”开幕式上的欢迎文艺演出。"></div><p align="center"><em>2026年日本“越南节”开幕式上的欢迎文艺演出。</em></p>
 
 到2035年，该战略提出的目标是：与每一个全面战略伙伴和战略伙伴至少建立1项长期文化合作项目，实现常态化实施并拥有共同合作成果及具体协调机制；在至少50个重点地区维持常态化联络枢纽；新签或升级至少10项文化产业合作协定与协议，以助力国内企业和组织拓展国际市场。
 
@@ -2904,7 +2848,7 @@ VSAP Lab一期工程的正式投运，有效填补了越南在先进半导体封
 
 *2026-12-13 12:54｜Nhan Dan Online*
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAEIRXErE73JS2OgleRz5aDccovp3sF27imNpbl8pag1wOn8FAKJemmlmE25rRH_ht0eQ7eLTZ5qgOcH71XJjh1u/2aoborincfyswlz2zcrj0k0liihcq2mfmdmhwyr2.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAEIRXErE73JS2OgleRz5aDccovp3sF27imNpbl8pag1wOn8FAKJemmlmE25rRH_ht0eQ7eLTZ5qgOcH71XJjh1u%2F2aoborincfyswlz2zcrj0k0liihcq2mfmdmhwyr2.jpg.webp&q=75"></div>
 
 12月11日下午，在河内市吴权街16号展览馆举行的“V2纯净之美” 画展上，画家阮氏金德向到访越南并与越南佛教教会进行工作交流的韩国圆佛教宗法师Jwasan Sangsa大德赠送了《未来之壳》画作印刷版。
 
@@ -2936,7 +2880,7 @@ VSAP Lab一期工程的正式投运，有效填补了越南在先进半导体封
 
 美食体验之外，活动还设有农产品、食品、OCOP“一乡一品”产品、“绿色认证”产品、旅游服务及数字支付解决方案展示区，进一步推动美食文化与生产、消费及旅游服务相融合。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmenmtzmZtsuJu2G0h3kaRyBmVK3F0k94a6i7g8i8euP38XG8fCSmVKghKMP9LMzuzQ/ngay-cua-pho.jpg.avif?w=1200&ssl=1&quality=75" alt="2026年越南河粉节不仅是一场美食盛会，也是越南借助数字技术推广传统美食的一次创新实践 。（图片来源：越通社）"></div><p align="center"><em>2026年越南河粉节不仅是一场美食盛会，也是越南借助数字技术推广传统美食的一次创新实践 。（图片来源：越通社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmenmtzmZtsuJu2G0h3kaRyBmVK3F0k94a6i7g8i8euP38XG8fCSmVKghKMP9LMzuzQ%2Fngay-cua-pho.jpg.avif&q=75" alt="2026年越南河粉节不仅是一场美食盛会，也是越南借助数字技术推广传统美食的一次创新实践 。（图片来源：越通社）"></div><p align="center"><em>2026年越南河粉节不仅是一场美食盛会，也是越南借助数字技术推广传统美食的一次创新实践 。（图片来源：越通社）</em></p>
 
 2026年越南河粉节不仅是一场美食盛会，也是越南借助数字技术推广传统美食的一次创新实践。其中，全球河粉地图的建设尤为引人关注，旨在汇集越南及世界各地的河粉店铺信息，为全球食客开启便捷的寻味之旅。
 
@@ -2968,7 +2912,7 @@ VSAP Lab一期工程的正式投运，有效填补了越南在先进半导体封
 
 12月10日，越南文化、体育与旅游部颁布第3471/QĐ-BVHTTDL号决定，正式公布2026年新闻媒体数字化转型成熟度评估结果。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnSbVMgebNFKrTwq_X63rf0F2AYEr15lVDrhd-c2aBEFSg/baonhandan.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnSbVMgebNFKrTwq_X63rf0F2AYEr15lVDrhd-c2aBEFSg%2Fbaonhandan.jpg.webp&q=75"></div>
 
 根据公布的结果，在中央和地方新闻机构组别中，共有15家新闻机构获评优秀等级，其中《人民报》排名第一。这一成绩体现了《人民报》持续推进数字化转型取得的成效。近年来，《人民报》不断推动组织模式、采编业务流程以及内容生产与分发技术应用等方面的创新。
 
@@ -2990,7 +2934,7 @@ VSAP Lab一期工程的正式投运，有效填补了越南在先进半导体封
 
 *2026-12-12 12:26｜更新：2026-12-12 18:25｜Nhan Dan Online*
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhYckmAIMSIRhNCnlil_4SlkE84k5sq5Uzl7VyJAv1C01UhXVuM1VPS_0LxTPnfSiq0xs3vgLmppNnLE3rgI6Iakro15zBNkTUiJtUygTyGcO37sTbPn-rWVlOxDYAhFYg/potal-gieo-mam-tinh-yeu-nghe-thuat-truyen-thong-tu-moi-truong-hoc-9188716.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhYckmAIMSIRhNCnlil_4SlkE84k5sq5Uzl7VyJAv1C01UhXVuM1VPS_0LxTPnfSiq0xs3vgLmppNnLE3rgI6Iakro15zBNkTUiJtUygTyGcO37sTbPn-rWVlOxDYAhFYg%2Fpotal-gieo-mam-tinh-yeu-nghe-thuat-truyen-thong-tu-moi-truong-hoc-9188716.jpg.webp&q=75"></div>
 
 为让越南文化更加贴近年轻一代，兴安省各幼儿园积极将嘲剧、民歌等传统艺术形式融入教育活动。这一做法不仅为孩子们创造了有益的活动空间，而且从幼儿时期开启了文化教育的新途径，为保护和弘扬地方文化特色作出贡献。
 
@@ -3028,7 +2972,7 @@ VSAP Lab一期工程的正式投运，有效填补了越南在先进半导体封
 
 在越南，马戏剧目《我的村庄》（Làng tôi）堪称新马戏发展的一座里程碑。该剧源于21世纪00年代中期的艺术探索，巧妙运用竹子既作为攀爬、翻腾的杂技道具，又搭建出越南北部乡村的舞台意境；在舞台之上，杂技动作与音乐水乳交融，生动再现了当地民众的劳作与生活节奏。这一编排理念随后在《À Ố秀》（À Ố show）和《Teh Dar》（格贺族语意为“围成圆圈”）中得到进一步延续与升华——前者展现越南南部从乡村到都市的变迁律动，后者则将高空杂技与传统民族乐器演奏相结合，勾勒出西原地区独特的文化。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/dKaI-aTn3OQ-53S3BhdByf3znJBlmtN5fM7zCO_6YkTBGgTzdr6aYi23K9yeGnVQ/xiec-tre.jpg.avif?w=1200&ssl=1&quality=75" alt="xiec-tre.jpg"></div><p align="center"><em>xiec-tre.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FdKaI-aTn3OQ-53S3BhdByf3znJBlmtN5fM7zCO_6YkTBGgTzdr6aYi23K9yeGnVQ%2Fxiec-tre.jpg.avif&q=75" alt="xiec-tre.jpg"></div><p align="center"><em>xiec-tre.jpg</em></p>
 
 马戏剧目《我的村庄》源于21世纪00年代中期的艺术探索，巧妙运用竹子既作为攀爬、翻腾的杂技道具，又搭建出越南北部乡村的舞台意境。（图片来源：越通社）
 
@@ -3046,7 +2990,7 @@ VSAP Lab一期工程的正式投运，有效填补了越南在先进半导体封
 
 在全球国际旅游业预计增长1%至2%的背景下，越南旅游业仍保持积极增长势头，2026年前11月接待国际游客达2160万人次。在此基础上，越南旅游业力争2027年实现新突破，着力提升旅游产品质量、行业竞争力和国际地位。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLHirTU9JYAxKQRe-zYqN4YJ88-sVADYVdgBD8Pl_I97qV0Dv1LyoFovyegD6CHAJW_FxvHwkplSoISjD_SzM7s0/dulich-224.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLHirTU9JYAxKQRe-zYqN4YJ88-sVADYVdgBD8Pl_I97qV0Dv1LyoFovyegD6CHAJW_FxvHwkplSoISjD_SzM7s0%2Fdulich-224.jpg.webp&q=75"></div>
 
 据越南文化体育与旅游部报告，2026年前11月，越南接待国际游客约达2160万人次，同比增长12.5%，完成全年目标的86.4%；国内游客1.42亿人次，增长8.8%，完成计划的94.6%。旅游总收入预计超过1万亿越盾，同比增长11%，完成既定目标的91.2%。
 
@@ -3074,7 +3018,7 @@ VSAP Lab一期工程的正式投运，有效填补了越南在先进半导体封
 
 *2026-12-11 18:26｜Nhan Dan Online*
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAENLQfdqn6dLDdJgLILaHiTTv7jcM_goL-l-i0ixLcC3gfMFiFnQHRCViOLD4qrhWttcfulH5QxIOWrig9NSu78pQ8L1NYltQ6DcQlbeXzIKSf6gkNFrwMQ2nFOuM-Bz7o/vnanet-potal-tra-viet-nam-cau-noi-van-hoa-tai-ngay-tra-quoc-te-o-unesco.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAENLQfdqn6dLDdJgLILaHiTTv7jcM_goL-l-i0ixLcC3gfMFiFnQHRCViOLD4qrhWttcfulH5QxIOWrig9NSu78pQ8L1NYltQ6DcQlbeXzIKSf6gkNFrwMQ2nFOuM-Bz7o%2Fvnanet-potal-tra-viet-nam-cau-noi-van-hoa-tai-ngay-tra-quoc-te-o-unesco.jpg.webp&q=75"></div>
 
 越通社驻巴黎记者报道，第五届国际茶日近日在法国巴黎联合国教育、科学及文化组织（UNESCO）总部举行，来自多个国家的外交代表、生产者和茶爱好者参加。
 
@@ -3106,7 +3050,7 @@ VSAP Lab一期工程的正式投运，有效填补了越南在先进半导体封
 
 今年，越共中央政治局2026年1月7日颁布关于发展越南文化的第80-NQ/TW号决议，强调文化和人的发展是国家发展的基础和重要内生资源，是推动国家实现快速、可持续发展的强大动力。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/J9VsVgwRvkDDy9TaCL49HHIPxW12OtarCnRcSuWLxqcpg5bP9Kt7jUBHHNo7ZjyJ/img.jpg.avif?w=1200&ssl=1&quality=75" alt="越南外交部海外越南人国家委员会副主任阮琼梅发表讲话。"></div><p align="center"><em>越南外交部海外越南人国家委员会副主任阮琼梅发表讲话。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FJ9VsVgwRvkDDy9TaCL49HHIPxW12OtarCnRcSuWLxqcpg5bP9Kt7jUBHHNo7ZjyJ%2Fimg.jpg.avif&q=75" alt="越南外交部海外越南人国家委员会副主任阮琼梅发表讲话。"></div><p align="center"><em>越南外交部海外越南人国家委员会副主任阮琼梅发表讲话。</em></p>
 
 在开幕致辞中，越南外交部海外越南人国家委员会副主任阮琼梅女士强调：“两项决议传递了一个共同的核心信息：文化是民族的软实力，而遍布130多个国家和地区的650多万海外越南人社群，则是向世界传播这一力量的重要特殊力量。第80-NQ/TW号决议提出力争实现让越南跻身东盟国家软实力指数前三名和全球前30名的目标。为实现这一目标，遍布各大洲的数百万越南“大使”的贡献是不可或缺的。
 
@@ -3126,7 +3070,7 @@ VSAP Lab一期工程的正式投运，有效填补了越南在先进半导体封
 
 越南文化、体育与旅游部设定目标：到2027年，文化产业增加值增长12%以上；旅游业接待国际游客2800万至2900万人次、国内游客1.55亿人次；旅游总收入突破1230万亿越盾。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7jaUVfLoENaMQbwswL5tuUJHkO3i02eaoDnB-9VyY4dbg/1112vanhoa.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7jaUVfLoENaMQbwswL5tuUJHkO3i02eaoDnB-9VyY4dbg%2F1112vanhoa.jpg.webp&q=75"></div>
 
 12月7日，越共中央书记处书记、政府副总理范氏清茶在2026年文化产业与旅游业发展情况总结暨2027年任务部署会议上作总结讲话时强调，必须将2027年确定为贯彻落实越共中央政治局第80号决议、第26号决议以及国会各项决议、实现显著转变的关键之年。
 
@@ -3160,7 +3104,7 @@ VSAP Lab一期工程的正式投运，有效填补了越南在先进半导体封
 
 12月6日至7日，越南驻匈牙利兼驻克罗地亚大使馆在两国主办了多项文化外交和慈善活动，为宣传越南形象，同时在国际社会传播友爱、团结与互助精神作出了贡献。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnT-vu1uMzFaE7POIhQIPU51x-dazIJWSrTyBAFfvOT3wg/vanhoa.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnT-vu1uMzFaE7POIhQIPU51x-dazIJWSrTyBAFfvOT3wg%2Fvanhoa.jpg.webp&q=75"></div>
 
 据越通社报道，12月6日，越南大使馆在克罗地亚举办“越南文化日”活动，通过图片展览、视频展播以及展示独特文化生活习俗等方式，全面介绍越南的风土人情与民族文化底蕴。活动向克罗地亚友人及国际来宾展现了越南历史传统、文化多元、名胜古迹与特色遗产丰富，且正蓬勃发展、深度融入国际的生动形象。
 
@@ -3173,3 +3117,39 @@ VSAP Lab一期工程的正式投运，有效填补了越南在先进半导体封
 为响应这一善举，越南大使馆会同东盟各国外交机构为约300名儿童筹备并赠送了节日礼物。该活动不仅在圣诞和新年到来之际为孩子们带来了欢乐，也充分彰显了东盟外交使团团结协作的精神与社会责任感，进一步密切了与当地组织及民众的联系。（完）
 
 標籤：越南、匈牙利、克罗地亚、文化外交、慈善活动、越南形象、融入国际、'越南、融入国际'
+
+
+---
+### 巨型灯笼上的500张竹根雕刻人脸
+
+*2026-12-09 21:00｜Nhan Dan Online*
+
+由艺人黄方红制作的高4米、重近800公斤的巨型灯笼以500张由竹根手工雕刻而成的人脸这一独特之处吸引许多游客驻足观赏并给他们留下深刻的印象。每张人脸都呈现出独特的表情，生动展现了会安人淳朴、善良的特质。
+
+12月初，会安古镇（岘港市会安坊）正在紧锣密鼓地完成各项筹备工作，迎接将于淮河广场举行的2026年首届会安国际灯笼节。
+
+在色彩缤纷的灯笼群中，艺人黄方红的作品格外引人注目。数百张竹根雕刻的人脸交错排列，构成一个生动的人物世界。这盏灯笼直径3米、高4米、重近800公斤，以铁架为主体结构，外部覆盖经过处理的竹片。
+
+最引人注目的是，500张人脸均由竹根纯手工雕刻而成。每张人脸都有独特的神态，有的面带和善的微笑，有的神情沉思、惊讶或诙谐，没有一张面孔完全相同。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmbLyArDVBCh1c_r8tkAcB5_wuU0HYxcJ7cd8Jt8FsiWg%2Fden-long1.jpg.avif&q=75" alt="这盏巨型灯笼高达4米，重量近800公斤，给游客留下深刻的印象。（图片来源：青年报）"></div><p align="center"><em>这盏巨型灯笼高达4米，重量近800公斤，给游客留下深刻的印象。（图片来源：青年报）</em></p>
+
+拥有40年竹根雕刻经验的艺人黄方红表示，创作这些造型不仅需要精湛的技艺，还需要对材料有敏锐、细致的感知。艺人必须巧妙利用竹根天然的曲线、竹节和纹理，寻找合适的造型，为每一张人脸赋予灵魂。
+
+黄方红女士分享道：“这些人脸全部由手工雕刻而成。每张脸都有自己的笑容和神态，淳朴、善良，就像会安人一样。”
+
+他介绍，从构思到完成作品，他与团队成员共花费15天时间。通过这盏灯笼，他希望向各地游客展现会安人民淳厚、热情好客的形象。
+
+从质朴的竹根到会安古城的文化故事 这盏灯笼很快吸引了淮河广场游客的目光。许多游客驻足观赏，仔细欣赏每块竹根上雕刻出的独特表情，并在作品旁拍照留念。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmbLyArDVBCh1c_r8tkAcB5_6FOGLoEoILxODH4M1Umpw%2Fden-long.jpg.avif&q=75" alt="框架制作完成后，工匠们依次将竹片覆盖在框架上，逐步塑造作品的整体造型。（图片来源：青年报）"></div><p align="center"><em>框架制作完成后，工匠们依次将竹片覆盖在框架上，逐步塑造作品的整体造型。（图片来源：青年报）</em></p>
+
+来自胡志明市的游客阮怀安女士表示，这盏灯笼的庞大尺寸和精湛工艺给她留下了深刻印象。
+
+阮怀安女士分享道：“这是我第一次看到如此大型、制作如此精巧，而且拥有这么多不同表情的灯笼。每张人脸都有自己的神态，给人一种质朴、亲切的感觉，就像会安人一样。”
+
+她认为，利用传统材料进行艺术创作，不仅有助于美化古城空间，也能让游客更加了解当地艺人的精湛技艺和匠心精神。
+
+除了艺人黄方红的作品外，会安的许多艺人和工匠也正在加紧完成各组灯笼的制作，为节日活动做好准备。从传统灯笼到大型艺术作品，绚丽的灯光色彩正逐渐点缀古城各条街道，为这座文化遗产之城营造独具特色的节日氛围。（完）
+
+標籤：艺人、黄方红、巨型灯笼、竹根手工雕刻而成的人脸、游客、会安、灯笼、'艺人、灯笼'

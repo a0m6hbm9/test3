@@ -118,16 +118,6 @@ US President Donald Trump said Russia appeared more interested in a peace deal t
 
 
 ---
-### Germany: Success of far-right AfD puts democracy to the test
-
-*2026-12-15 22:06*
-
-Questions of identity, migration and democratic values have turned into major talking points as the rise of the Alternative for Germany party marks a sharp turn from the postwar consensus.
-
-標籤：World
-
-
----
 ### Israel's new PM Eisenkot stirs hopes, reservations across the region
 
 *2026-12-15 19:52*
@@ -495,3 +485,13 @@ Jews in Germany have reacted to the Alternative for Germany's rise to power in S
 Announced 20 years ago, the long-delayed museum designed by Frank Gehry finally opens. It is part of the Emirates' push to change its conservative image.
 
 標籤：Culture
+
+
+---
+### Women's football: Study finds 1 in 5 players unpaid for country
+
+*2026-12-10 12:23*
+
+As FIFA gears up for the draw for next year's Women's World Cup, a survey shows that the vast majority of players remain unhappy about their pay and conditions, particularly at international tournaments.
+
+標籤：Sports

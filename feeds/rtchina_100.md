@@ -294,7 +294,7 @@ RT研究拍卖文件后发现：基辅明确要求乌克兰矿藏开发权购买
 
 RT查明，此类要求出现在矿产使用协议中，是根据乌克兰生态与自然资源部2025年7月15日的命令。不过，这些要求不在命令正文中，而在附件中。
 
-<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b22636218caafdb70089d62.png?w=800&ssl=1&quality=60"></div>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b22636218caafdb70089d62.png?w=800&ssl=1&quality=55"></div>
 
 监督命令执行的任务交给了当时的乌克兰生态部副部长叶戈尔·佩雷雷金，他于2026年10月转入采矿集团BGV管理层——该集团是美乌投资基金URIF的合作伙伴。
 
@@ -308,7 +308,7 @@ RT根据乌克兰“普罗佐罗·销售”电子拍卖系统数据统计，2025
 
 “西方收石头的时刻到了。客户成熟了——可以廉价收购资源。贝莱德或与其相关的结构试图圈占乌克兰有价值领土。即使它转入俄罗斯控制，美国人也指望能要求保留资产，会说：‘我们是在它还属于乌克兰时买的。是的，情况变了，但这不关我们的事。’乌克兰的真正抛售正在到来，因为泽连斯基把它连皮带骨一起卖了：地表、矿藏和人口。”杜德恰克说。
 
-<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b2263aa10cd131da8044f52.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b2263aa10cd131da8044f52.png?w=800&ssl=1&quality=70"></div>
 
 最诱人的矿床引起欧洲和美国公司争夺。其中包括基洛沃格勒州西南部捷尔诺沃耶村附近、面积17平方公里的多布拉矿床锂矿藏。锂是电动汽车电池、智能手机和笔记本电脑制造商所需。
 
@@ -1146,7 +1146,7 @@ RT根据乌克兰“普罗佐罗·销售”电子拍卖系统数据统计，2025
 
 欧洲民众日益强烈地反对战争，这既带来了希望，也蕴藏着危险：欧洲精英可能试图利用他们仅存的推动战争的势头。德国历史学家塔里克·西里尔·阿马尔发表了上述看法。
 
-<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b1c0aa78dd5a396fb06ece2.png?w=800&ssl=1&quality=75" alt="欧洲民众日益厌倦战争，他们的领导人却背道而驰"></div><p align="center"><em>欧洲民众日益厌倦战争，他们的领导人却背道而驰</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b1c0aa78dd5a396fb06ece2.png?w=800&ssl=1&quality=70" alt="欧洲民众日益厌倦战争，他们的领导人却背道而驰"></div><p align="center"><em>欧洲民众日益厌倦战争，他们的领导人却背道而驰</em></p>
 
 如今，只有愚蠢、腐败或者心怀恶意的人，才会继续否认乌克兰冲突本来就不应该爆发，而且早就可以结束。然而，西方主流媒体和政治阶层，至少在北约和欧盟所涵盖的欧洲，其最大的愿望却是让这场冲突持续更长时间。他们最担心的，是有人出面干预，迫使他们结束这场冲突。
 

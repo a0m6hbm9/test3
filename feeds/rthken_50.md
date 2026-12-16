@@ -1,3 +1,43 @@
+### All UK families to pay BBC levy, replacing licence fee
+
+*2026-12-16 21:01*
+
+added by RTHK
+
+All UK families to pay BBC levy, replacing licence fee
+
+2026-12-16 HKT 21:01
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881795_1_20261216210158.jpg?w=800&ssl=1&quality=75"></div>
+
+Prime Minister Andy Burnham describes the move to impose a £150 annual levy on every household as a "difficult decision" but says it's necessary to protect a British institution vital to the national interest. File photo: Reuters
+
+Prime Minister Andy Burnham describes the move to impose a £150 annual levy on every household as a "difficult decision" but says it's necessary to protect a British institution vital to the national interest. File photo: Reuters
+
+Britain will replace the BBC television licence fee with a £150 annual levy on every household from 2028, Culture Secretary Lisa Nandy said on Wednesday, in a move the government said would secure a more sustainable funding for the public broadcaster. The levy will replace the current £180 annual licence fee, which is required of households watching live television on any channel or using the BBC iPlayer streaming service. The new charge will apply regardless of whether households use BBC services. Prime Minister Andy Burnham described the move as a "difficult decision" but said it was necessary to protect a British institution vital to the national interest. He has said the change would mean more people contributing to the cost of the BBC, allowing the current annual charge for those who pay the licence to be reduced. Nandy told parliament under the new scheme, all households would be asked to contribute to the BBC, albeit at a lower cost than before. It will be collected by the existing TV licensing authority. The government has faced criticism over the proposal, with opponents arguing that households should not be forced to pay for a broadcaster they may not use. Conservative leader Kemi Badenoch has called it a "TV poll tax on every family", saying it breaches Labour's 2024 manifesto promise not to raise taxes on working people. The BBC, which reaches about 94 percent of UK adults each month, has faced pressure on its funding model as audiences shift towards streaming services and social media. About 80 percent of households currently pay the licence fee, according to figures cited by Burnham. (Reuters)
+
+Edited by Edmond Fong
+
+
+---
+### Evening News on TV32 - Dec 16
+
+*2026-12-16 20:48*
+
+Top stories for Wednesday, Dec 16, 2026 ...
+
+added by RTHK
+
+Evening News on TV32 - Dec 16
+
+2026-12-16 HKT 20:48
+
+- President Xi Jinping hails 2026 as a "historic and landmark year" in China-US relations. - Online school platform eClass says it will resume services on Friday after a cyberattack that affected dozens of schools. - Russia and Ukraine have exchanged 1,000 prisoners of war.
+
+Top stories for Wednesday, Dec 16, 2026
+
+
+---
 ### HK$3.3b Kai Tak transit system tender awarded
 
 *2026-12-16 19:22*
@@ -552,7 +592,7 @@ Regional media reps to get inside story on HK
 
 2026-12-15 HKT 18:25
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881634_1_20261215180123.jpg?w=800&ssl=1&quality=75" alt="John Tse, front centre, meets with the regional media representatives. Photo courtesy of Information Services Dept"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881634_1_20261215180123.jpg?w=800&ssl=1&quality=70" alt="John Tse, front centre, meets with the regional media representatives. Photo courtesy of Information Services Dept"></div>
 
 John Tse, front centre, meets with the regional media representatives. Photo courtesy of Information Services Dept
 
@@ -790,7 +830,7 @@ Cyberattack hits supply chain for Woolworths
 
 2026-12-15 HKT 13:10
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881591_1_20261215124958.jpg?w=800&ssl=1&quality=75" alt="Shelves that are usually laden with products are almost barren at a Woolworths supermarket in Melbourne. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881591_1_20261215124958.jpg?w=800&ssl=1&quality=70" alt="Shelves that are usually laden with products are almost barren at a Woolworths supermarket in Melbourne. Photo: Reuters"></div>
 
 Shelves that are usually laden with products are almost barren at a Woolworths supermarket in Melbourne. Photo: Reuters
 
@@ -947,45 +987,5 @@ Brazil mourns 'giant' Amazon activist Chief Raoni
 Raoni Metuktire was presented with France’s highest order of merit by French President Emmanuel Macron and Brazil's President Luiz Inacio Lula da Silva in 2024. File photo: Reuters
 
 Brazilian President Luiz Inacio Lula da Silva announced three days of national mourning for Brazilian chief Raoni, an iconic and tireless defender of the Amazon rainforest who died on Monday at the age of 94. The leader of the Kayapo people, recognisable by his large wooden lip plate and feather headdress, had suffered from various health problems in recent months. Raoni Metuktire led a half-century battle against the illegal miners and loggers hacking away at the world's biggest rainforest. He was diagnosed with digestive cancer in September. He had been receiving palliative care at his home in the west-central city of Peixoto de Azevedo, near the Amazon village where he lived for decades. On Saturday, he was admitted to the hospital in serious condition, suffering from a lung infection and kidney failure. Writing on X, Lula eulogized Raoni as a "giant" whose "courageous and unwavering spirit lives on." "It lives in the forests that bring life to our planet. In the people who resist the threats of those who seek only profit. And in the struggles of all who care for our future," Lula added, ending the post: "Goodbye, my friend. Goodbye, warrior." Raoni rose to prominence in the 1970s, when he campaigned against a trans-Amazonian highway during Brazil's military dictatorship. He went on to travel the world with British activist-rock star Sting to press for Indigenous rights, securing audiences with presidents, popes and royals. "The world has lost a great defender of the Amazon. I have lost a friend," French President Emmanuel Macron wrote on X, alongside a picture of him embracing the elderly activist. Even as Raoni's health failed in the past year, he continued to speak out on threats to the Amazon. "You non-Indigenous people harbour this destructive mindset of destroying nature and polluting rivers, which is what causes this climate crisis," he said at a gathering of Indigenous people in Brasilia in April. Born in the village of Kapot, in Mato Grosso, Raoni grew up and lived in Metuktire, a remote village where some 400 people now live on protected Indigenous land. He saw a white man for the first time when he was around 20 years old. In 2023, leftist President Luiz Inacio Lula da Silva invited Raoni to join him as he was inaugurated for a third term. The pair ascended the ramp of the presidential palace together. He supported Lula this year in his successful campaign for a fourth term but was critical of Lula's support for a mega oil project near the mouth of the Amazon River. Lula visited the bedridden leader in November, shortly after his election victory. "There is no Brazilian more authentic than our comrade Raoni. He represents the past, he represents the present, and his ideas represent the future of Indigenous peoples in this country," Lula said. In the wake of the meeting, Brazil recognised Raoni's ancestral land, which covers an area almost twice the size of Greater London, as protected Indigenous territory. (AFP)
-
-Edited by Cecil Wong
-
-
----
-### Belgian police hunt partner of clothes-swap escapee
-
-*2026-12-15 08:06*
-
-added by RTHK
-
-Belgian police hunt partner of clothes-swap escapee
-
-2026-12-15 HKT 08:06
-
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881521_1_20261215011625.jpg?w=800&ssl=1&quality=75" alt="Convicted murderer Jessica Lancini escaped during an unsupervised family visit, after swapping clothes with her eldest daughter. File photo: Reuters"></div>
-
-Convicted murderer Jessica Lancini escaped during an unsupervised family visit, after swapping clothes with her eldest daughter. File photo: Reuters
-
-Belgian police on Monday issued a wanted notice with photographs for the partner of a woman who escaped prison by swapping clothes with her teenage daughter. Jessica Lancini, serving a 30-year sentence for killing her ex-husband, made her dramatic getaway from Haren prison in Brussels on December 6. Several dozen tips have been received since an initial international wanted notice was issued on December 7 for the 44-year-old. Police have now named her partner whom she is suspected of fleeing with as 37-year-old Bilel El Arrass, described as having "short greying hair, a slightly receding hairline and a beard." Investigators also released photos of him wearing trainers, khaki trousers and a black jacket. Lancini escaped during an unsupervised family visit, swapping clothes with her eldest daughter before leaving the prison as if she were a visitor. Her partner, who was taking part in the visit, fled with her in an SUV, a Dacia Duster, found later that day in Couvin, southern Belgium. Police suspect the couple fled abroad. In March, Lancini was sentenced by a Belgian court to 30 years in prison for the 2019 murder of her ex-husband, whom she was in the process of divorcing. The conviction became final on December 2 when her appeal to the Court of Cassation was rejected. (AFP)
-
-Edited by Cecil Wong
-
-
----
-### US judge dismisses case against James Comey
-
-*2026-12-15 08:03*
-
-added by RTHK
-
-US judge dismisses case against James Comey
-
-2026-12-15 HKT 08:03
-
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881545_1_20261215080332.jpg?w=800&ssl=1&quality=75" alt="A US federal judge dismissed the US Justice Department's case accusing former FBI director James Comey of leaking classified information in 2016. File photo: Reuters"></div>
-
-A US federal judge dismissed the US Justice Department's case accusing former FBI director James Comey of leaking classified information in 2016. File photo: Reuters
-
-A US judge on Monday dismissed charges against former FBI director James Comey for allegedly disclosing classified information, the second criminal case brought against the outspoken critic of President Donald Trump to be tossed out. District Judge Trevor McFadden said federal prosecutors had failed to secure a grand jury indictment of Comey on the charges within the required 10-year statute of limitations. Comey was accused of communicating national defence information in October 2016, when he was the head of the Federal Bureau of Investigation, to a "person not entitled to receive it." The dismissal of the charges is the second failed attempt by the Trump Justice Department to bring Comey to trial. Comey was charged in September 2025 with making false statements to Congress and obstructing a congressional proceeding in what was widely seen as retribution by the Republican president against a political foe. A federal judge threw out the case on the grounds that the US attorney handpicked by Trump who brought the charges had been unlawfully appointed. Comey was indicted again in April of this year, this time for allegedly threatening Trump's life in an Instagram post that showed the numbers "86 47" spelled out in sea shells. The Trump administration's Justice Department has claimed that "86 47" constitutes a threat to the president, "86" meaning to kill and "47" a reference to Trump being the 47th president. Comey has denied threatening the president's life. In his opinion dismissing the case, McFadden, a Trump appointee, said "the executive does not wield unbridled power to prosecute and punish as it pleases." "Criminal law operates against background limits on state action, due process protections for those facing the state's punitive wrath," he said. "They act as a check on executive overreach." However he did not close the door on the government pursuing Comey. "Today's ruling does not bar a grand jury from investigating Comey or a timely indictment against him," the judge said. "The Court simply holds that the current information is a legal nullity and cannot serve as a basis for prosecuting Comey." Since returning to the White House, Trump has taken a number of punitive measures against his perceived enemies, purging government officials deemed to be disloyal, targeting law firms involved in past cases against him and pulling federal funding from universities. (AFP)
 
 Edited by Cecil Wong

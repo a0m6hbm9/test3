@@ -3866,7 +3866,7 @@ Today they destroyed the building of the main department of the State Emergency 
 
 亞塞拜然媒體Report News Agency在2022年五月份的 報導 指出，過去四年來，亞美尼亞因為疫情及戰爭（2020年七月再燃至今與亞塞拜然的 領土爭端 、2022年烏俄戰爭），國家負債攀升37.6%，達到25.8億美元，光是2022年第一季就已暴增2.22億美元。多數舉債都是用於穩定該國物價，緩解通膨衝擊。
 
-<div align="center"><img src="https://i3.wp.com/globalvoices.org/wp-content/uploads/2020/04/gv-covid-600.png?w=800&ssl=1&quality=75" alt="COVID-19"></div><p align="center"><em>COVID-19</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2020%2F04%2Fgv-covid-600.png&q=75" alt="COVID-19"></div><p align="center"><em>COVID-19</em></p>
 
 This story is part of Global Voices’ special coverage of COVID-19 and offers a view on the pandemic from the perspective of our global community of contributors. 所有文章
 

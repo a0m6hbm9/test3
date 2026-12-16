@@ -758,6 +758,8 @@
 
 “Agro Expo 2025”国际农业展览于本月4-6日在“Buyant Ukhaa”体育馆举行。
 
+“Agro Expo 2025”展展示农业先进技术 | 蒙通社
+
 “Agro Expo 2025”展展示农业先进技术
 
 <div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/files/67f39ba82d730.jpeg?w=1200&ssl=1&quality=75"></div>
@@ -811,6 +813,8 @@
 *2025-03-10 17:08*
 
 截至目前巴嘎诺尔电池储能站向中央系统共供应17692.9兆瓦能源，对中央地区尤其对乌兰巴托市能源系统做出较大贡献。
+
+巴嘎诺尔电池储能站向中央系统共供应17692.9兆瓦能源 | 蒙通社
 
 巴嘎诺尔电池储能站向中央系统共供应17692.9兆瓦能源
 
@@ -881,6 +885,8 @@
 *2023-09-13 13:07*
 
 蒙古国西伯库伦-策克基础设施建设、桥梁管道、货运转站区工程、能源供应等建设工程正进行中。
+
+蒙古国正加大跨境口岸铁路建设工程 | 蒙通社
 
 <div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/files/6501438e7affc.jpeg?w=1200&ssl=1&quality=75"></div>
 
@@ -964,6 +970,8 @@
 
 <div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
 
+“草原之少女”舞蹈团第三次夺得世界冠军 | 蒙通社
+
 “草原之少女”舞蹈团第三次夺得世界冠军
 
 “Ji Yu”舞蹈俱乐部“草原之少女”舞蹈团在国际舞蹈赛事中再创佳绩，夺得世界冠军金牌。
@@ -986,6 +994,8 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 
 <div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
 
+“Royal Dance”舞团在世界拉丁编排舞锦标赛中夺冠 | 蒙通社
+
 “Royal Dance”舞团在世界拉丁编排舞锦标赛中夺冠
 
 蒙古国“Royal Dance”舞团在2026年世界拉丁编排舞锦标赛中夺冠，再次荣获冠军奖杯。此次夺冠巩固了去年的优异成绩，成为两届世界冠军，提升了蒙古国在国际舞蹈体育舞台上的声誉。
@@ -1001,6 +1011,8 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 *2026-11-12 12:05*
 
 蒙通社乌布苏省11月12 日电，近年来，乌布苏省三县境内的狩猎保护区内的盘羊数量持续增长。
+
+乌布苏省狩猎区盘羊数量增至1960只 | 蒙通社
 
 <div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/files/6af53b161face.png?w=1200&ssl=1&quality=75"></div>
 
@@ -1025,6 +1037,8 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 ### 彭·莫伦成为首位夺得拉力赛世界冠军的蒙古运动员
 
 *2026-10-09 16:56*
+
+彭·莫伦成为首位夺得拉力赛世界冠军的蒙古运动员 | 蒙通社
 
 彭·莫伦成为首位夺得拉力赛世界冠军的蒙古运动员
 
@@ -1141,6 +1155,8 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 ### 来自各国的牧民在蒙古国欢聚一堂
 
 *2026-08-17 19:26*
+
+来自各国的牧民在蒙古国欢聚一堂 | 蒙通社
 
 <div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/files/6a82efe8bf985.jpeg?w=1200&ssl=1&quality=75"></div>
 

@@ -1,3 +1,43 @@
+### All UK families to pay BBC levy, replacing licence fee
+
+*2026-12-16 21:01*
+
+added by RTHK
+
+All UK families to pay BBC levy, replacing licence fee
+
+2026-12-16 HKT 21:01
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881795_1_20261216210158.jpg?w=800&ssl=1&quality=75"></div>
+
+Prime Minister Andy Burnham describes the move to impose a £150 annual levy on every household as a "difficult decision" but says it's necessary to protect a British institution vital to the national interest. File photo: Reuters
+
+Prime Minister Andy Burnham describes the move to impose a £150 annual levy on every household as a "difficult decision" but says it's necessary to protect a British institution vital to the national interest. File photo: Reuters
+
+Britain will replace the BBC television licence fee with a £150 annual levy on every household from 2028, Culture Secretary Lisa Nandy said on Wednesday, in a move the government said would secure a more sustainable funding for the public broadcaster. The levy will replace the current £180 annual licence fee, which is required of households watching live television on any channel or using the BBC iPlayer streaming service. The new charge will apply regardless of whether households use BBC services. Prime Minister Andy Burnham described the move as a "difficult decision" but said it was necessary to protect a British institution vital to the national interest. He has said the change would mean more people contributing to the cost of the BBC, allowing the current annual charge for those who pay the licence to be reduced. Nandy told parliament under the new scheme, all households would be asked to contribute to the BBC, albeit at a lower cost than before. It will be collected by the existing TV licensing authority. The government has faced criticism over the proposal, with opponents arguing that households should not be forced to pay for a broadcaster they may not use. Conservative leader Kemi Badenoch has called it a "TV poll tax on every family", saying it breaches Labour's 2024 manifesto promise not to raise taxes on working people. The BBC, which reaches about 94 percent of UK adults each month, has faced pressure on its funding model as audiences shift towards streaming services and social media. About 80 percent of households currently pay the licence fee, according to figures cited by Burnham. (Reuters)
+
+Edited by Edmond Fong
+
+
+---
+### Evening News on TV32 - Dec 16
+
+*2026-12-16 20:48*
+
+Top stories for Wednesday, Dec 16, 2026 ...
+
+added by RTHK
+
+Evening News on TV32 - Dec 16
+
+2026-12-16 HKT 20:48
+
+- President Xi Jinping hails 2026 as a "historic and landmark year" in China-US relations. - Online school platform eClass says it will resume services on Friday after a cyberattack that affected dozens of schools. - Russia and Ukraine have exchanged 1,000 prisoners of war.
+
+Top stories for Wednesday, Dec 16, 2026
+
+
+---
 ### HK$3.3b Kai Tak transit system tender awarded
 
 *2026-12-16 19:22*
@@ -552,7 +592,7 @@ Regional media reps to get inside story on HK
 
 2026-12-15 HKT 18:25
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881634_1_20261215180123.jpg?w=800&ssl=1&quality=75" alt="John Tse, front centre, meets with the regional media representatives. Photo courtesy of Information Services Dept"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881634_1_20261215180123.jpg?w=800&ssl=1&quality=70" alt="John Tse, front centre, meets with the regional media representatives. Photo courtesy of Information Services Dept"></div>
 
 John Tse, front centre, meets with the regional media representatives. Photo courtesy of Information Services Dept
 
@@ -790,7 +830,7 @@ Cyberattack hits supply chain for Woolworths
 
 2026-12-15 HKT 13:10
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881591_1_20261215124958.jpg?w=800&ssl=1&quality=75" alt="Shelves that are usually laden with products are almost barren at a Woolworths supermarket in Melbourne. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881591_1_20261215124958.jpg?w=800&ssl=1&quality=70" alt="Shelves that are usually laden with products are almost barren at a Woolworths supermarket in Melbourne. Photo: Reuters"></div>
 
 Shelves that are usually laden with products are almost barren at a Woolworths supermarket in Melbourne. Photo: Reuters
 
@@ -1736,7 +1776,7 @@ Serbia tightens security as blast toll rises to 14
 
 2026-12-14 HKT 06:54
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881393_1_20261214065437.jpg?w=800&ssl=1&quality=70" alt="A satellite photo shows the ruins of the Prva Iskra ammunition factory and neighbouring houses following the explosion on Saturday. Photo: handout via AFP"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881393_1_20261214065437.jpg?w=800&ssl=1&quality=65" alt="A satellite photo shows the ruins of the Prva Iskra ammunition factory and neighbouring houses following the explosion on Saturday. Photo: handout via AFP"></div>
 
 A satellite photo shows the ruins of the Prva Iskra ammunition factory and neighbouring houses following the explosion on Saturday. Photo: handout via AFP
 
@@ -1947,45 +1987,5 @@ Vance declares 'era of globalisation is over'
 In a speech to US executives from some of America's biggest companies, JD Vance said the era of unfettered global trade was drawing to a close. Photo: Reuters
 
 US Vice President JD Vance proclaimed the end of globalism in an address to American industry executives in Florida on Saturday ahead of next week's G20 leaders summit, and said companies needed to better reward employees or face revolt. Vance, 42, who has sought to position himself as US President Donald Trump's successor, emphasised the need for a new brand of economic populism, urging companies to offer workers perks such as stock ownership as artificial intelligence encroaches on jobs. "So let me say it loud and clear today: The era of globalism is over," Vance told the G20 Business Roundtable event on the sidelines of a meeting of leaders from the world's biggest economies. Vance this month offered his clearest vision yet for a possible 2028 presidential campaign, while saying the Republican Party and administration have not done enough to address voters' economic frustrations, corporations also must do more on that front, he said on Saturday. "Either industry leaders, like all of you, will allow your countrymen to share in the prosperity they helped you create, or we're going to get socialism," Vance said. "I think that is really the path before us ... make sure the economy produces enough good jobs, enough steady hours, enough good benefits, and enough pay increases so that every American who works hard and plays by the rules can support a family." He urged executives to give employees a stake in their companies' success by offering them equity. "Make sure the executives aren't the only ones getting stock," he said. "Give ownership to the workers on the line, at the counter, to the guys driving the trucks." The Business Roundtable did not respond to a request for comment. During remarks at the event at Trump's golf club near Miami, Vance invoked former US president Ronald Reagan, whom Republicans revere for his stance against big government and espousal of conservative values, while drawing a line to Trump and himself. Even Democrats have moved closer to Reagan's vision, Vance said, citing former president Bill Clinton's 1996 statement that "the era of big government is over." The vice president pointed to some Democrats' support for moves to bring manufacturing back to the US. "And virtually no member of Congress will stand up and celebrate an offshored factory as the efficient relocation of capital that benefits us all," he said, adding that Trump's "Make America Great Again" initiatives have won the day. Immediately after last month's midterm elections in which Democrats made big gains, Vance identified war with Iran as the main cause of Republican losses. He has since shifted his messaging to focus on economic issues behind voter discontent. Vance has not said he will run for president in 2028, but polls indicate he is a frontrunner among possible Republican candidates, along with Secretary of State Marco Rubio, a Florida native who has strong support among Latinos. In recent remarks, and again on Saturday, Vance has seized on concern about unregulated AI and high healthcare costs. As technology continues to improve companies' output, employees must not be left behind, he said. "If that boom in productivity isn't accompanied by an increase in workers' wages, then we will have built the most productive economy in the history of the world, and the angriest population in the world to go along with it," he said. "That is a dangerous combination, my friends." (Reuters)
-
-Edited by Tony Sabine
-
-
----
-### Canada, India agree to slash or eliminate most tariffs
-
-*2026-12-13 11:22*
-
-added by RTHK
-
-Canada, India agree to slash or eliminate most tariffs
-
-2026-12-13 HKT 11:22
-
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881331_1_20261213112240.jpg?w=800&ssl=1&quality=75" alt="Canadian Prime Minister Mark Carney hailed the agreement with India as one of the most significant ever for Canada. Photo: Reuters"></div>
-
-Canadian Prime Minister Mark Carney hailed the agreement with India as one of the most significant ever for Canada. Photo: Reuters
-
-India has agreed to buy Canadian crops like lentils and yellow peas up to a certain volume without imposing tariffs, Canada's international trade minister said on Saturday, as the countries wrapped up talks on a major trade deal that would allow Ottawa to diversify away from the US. The deal, which must go through a legal review and be debated in Parliament before being ratified, will also include Canadian pension fund investments into Indian projects, Maninder Sidhu said in an interview. Earlier in the day, Prime Minister Mark Carney said the two sides have completed negotiations on the Comprehensive Economic Partnership Agreement that will eliminate or reduce tariffs on 95 percent of bilateral trade. Carney made the announcement as he hosted Indian Prime Minister Narendra Modi in Ottawa. "It will be among the most important agreements to Canada’s ambitious strategy to diversify our partners," he said. Canada has been trying to diversify away from its biggest trading partner, the US, after President Donald Trump's administration imposed tariffs on Canadian goods, hitting Canada's exports and slowing its economy. Indian High Commissioner Dinesh Patnaik told Reuters this week that India wanted Canada to commit to long-term investment potentially worth more than US$100 billion in return for greater access to its agriculture market. Sidhu did not confirm that amount but said: "There is an appetite to do more from our pension funds." He said the funds are keen to invest in India's nuclear sector and airports. He said the talks also involved bringing Indian investments into Canadian supply lines. "This will enable hundreds of billions of dollars of more investments both ways," he said. Carney said Canada has secured supply agreements with India on agricultural products. "What my farmers wanted was certainty, and we've got them certainty," he said, adding that India has promised tariff rate quotas, which allow a set volume of imports at no duty, for Canadian pulse crops. He declined to specify the volumes under the quota. Sidhu said tariffs on several other agricultural products have been reduced to zero as have tariffs on aerospace exports, which could benefit Canadian companies such as Bombardier and CAE. The two countries also signed 11 agreements on areas including skills, food safety, defence cooperation and civil aviation. The deal with India caps a tumultuous year in which Carney failed to secure a trade deal with the US, but improved diplomatic relations and struck deeper trading partnerships with China and India. Carney has vowed to double Canada's non-US exports by 2035, and has criss-crossed the world this year to boost trade and court billions in investments from Southeast Asia to Japan and the Middle East to Europe. "India believes that in the world of today we do not need new blocs, but new partnerships," Modi said, delivering his remarks in Hindi. He called the finalisation of the comprehensive trade deal a milestone in Canada-India relations. The agreement also marks a repair in ties that frayed in 2023, when then-Prime Minister Justin Trudeau said Canada was investigating credible allegations linking Indian government agents to the killing of Sikh separatist Hardeep Singh Nijjar in British Columbia. India denied the allegation. (Reuters)
-
-Edited by Tony Sabine
-
-
----
-### Thousands rally against AfD party's rise to power
-
-*2026-12-13 09:11*
-
-added by RTHK
-
-Thousands rally against AfD party's rise to power
-
-2026-12-13 HKT 09:11
-
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881320_1_20261213091200.jpg?w=800&ssl=1&quality=75" alt="Demonstrators at Brandenburg Gate in Berlin protest against the Alternative for Germany party. Photo: Reuters"></div>
-
-Demonstrators at Brandenburg Gate in Berlin protest against the Alternative for Germany party. Photo: Reuters
-
-Tens of thousands of Germans protested nationwide on Saturday against the far right, days after it took power for the first time since World War II by winning control of the Saxony-Anhalt state government. The anti-immigration Alternative for Germany (AfD) took charge on Tuesday in the small eastern state, with its rising star Ulrich Siegmund securing the premiership three months after the party won regional elections. At the Brandenburg Gate in Berlin, protester Anna-Katharina Heuschen said she had cried for her one-year-old son's future when Siegmund clinched power for the AfD by winning a state parliament vote to become premier. Her son "is going to grow up in this society... and I want him to have a future worth living", Heuschen told AFP. The far-right victory deals a blow to conservative Chancellor Friedrich Merz, and is a political earthquake for a country that has long sought to atone for the atrocities of the Nazi era. "Germany was never fully de-Nazified," Heuschen said. "Fascism remains deeply embedded in some people's minds." Police said more than 20,000 people had protested in Hamburg and 8,000 in Berlin. Organisers said 130,000 people had joined protests in more than 40 cities across the country, including massive demonstrations in Munich, Duesseldorf and Leipzig. Siegmund has vowed to wage a "remigration offensive", launch "citizen patrols" to back the police, revise the school history curriculum to de-emphasise the Third Reich era and end funding for public media. Protester Martina Gaffron, whose grandfather was sent to a concentration camp during the war, said she was "nauseated" by Siegmund's win. Clutching a poster with a quote from Hannah Arendt — the German-born philosopher who fled the Nazis and later analysed the workings of totalitarianism — demonstrator Martin Hanke called the political situation "very dangerous" and said he was "sad" there were not more protesters in Berlin. Protest organisers called on the government to ban the AfD. But Merz has voiced scepticism about such a measure, saying he is waiting for the outcome of an AfD court case challenging the domestic intelligence service's designation of the party in Saxony-Anhalt as a "right-wing extremist" organisation. (AFP)
 
 Edited by Tony Sabine

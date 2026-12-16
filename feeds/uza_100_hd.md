@@ -68,6 +68,54 @@
 
 
 ---
+### 世界市场油价小幅上涨
+
+*2026-12-16 17:57｜Sherzod Isayev*
+
+12月16日，由于美国原油库存意外下降以及中东供应中断持续，世界市场油价小幅上涨。不过，对需求疲软和供应过剩的担忧使油价维持在近四个月最低水平附近。
+
+<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/2026/04/07/21/03/AsI8bIJ4hWLNWlGJQj1whezhVKWdwynJ_low.jpg?w=1200&ssl=1&quality=75" alt="世界金融市场上的石油价格超过了110美元"></div>
+
+世界金融市场上的石油价格超过了110美元
+
+
+---
+### 乌兹别克斯坦—塔吉克斯坦：合作在战略伙伴与同盟精神下持续发展
+
+*2026-12-16 17:55｜Sherzod Isayev*
+
+最高会议参议院主席坦齐拉·纳尔巴耶娃会见了塔吉克斯坦最高会议代表院副主席马夫苏玛·穆伊尼，后者访问我国是为了参加区域会议以及中亚国家和阿塞拜疆女性领导人对话会议。
+
+<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/2026/02/20/14/25/ywNGABgRVdwiaWkE3avDQyNY1kRk9VKL_low.jpg?w=1200&ssl=1&quality=75" alt="塔吉克斯坦大使：“乌兹别克斯坦的理性政策有助于加强地区稳定”"></div>
+
+塔吉克斯坦大使：“乌兹别克斯坦的理性政策有助于加强地区稳定”
+
+
+---
+### 乌兹别克斯坦主持女性领导人对话，并为其注入务实内容
+
+*2026-12-16 17:36｜Sherzod Isayev*
+
+在塔什干市举行了中亚国家和阿塞拜疆女性领导人对话的例行会议。
+
+<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/2026/09/25/09/11/KSkCGJ7WFgIGlZxCpijC6typbwAwyIky_low.jpg?w=1200&ssl=1&quality=75" alt="联合国妇女署驻乌兹别克斯坦办事处的设立，将国际合作提升到了一个新的水平"></div>
+
+联合国妇女署驻乌兹别克斯坦办事处的设立，将国际合作提升到了一个新的水平
+
+
+---
+### 乌兹别克斯坦与欧盟的关系被认定提升到了一个新的质量阶段
+
+*2026-12-16 16:00｜Sherzod Isayev*
+
+最高会议参议院主席坦齐拉·纳尔巴耶娃会见了欧盟中亚事务特别代表爱德华·斯蒂普赖斯。
+
+<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/2025/01/23/19/17/v0mKUqgWTB8OYkg695Bsf7WpYBRKrCqW_low.jpg?w=1200&ssl=1&quality=75" alt="乌兹别克斯坦总统与欧洲委员会主席讨论了进一步扩大多边合作的问题"></div>
+
+乌兹别克斯坦总统与欧洲委员会主席讨论了进一步扩大多边合作的问题
+
+
+---
 ### 乌兹别克斯坦及世界足球的重要新闻
 
 *2026-12-16 15:00｜Sherzod Isayev*
@@ -87,6 +135,18 @@
 <div align="center"><img src="https://i3.wp.com/cdn.uza.uz/2026/10/28/15/49/q7Dcea2gPCzLojIqNDfairwER9BTdBpd_low.jpg?w=1200&ssl=1&quality=75" alt="柔道：迪约拉·凯尔迪约罗娃 将参加阿布扎比锦标赛"></div>
 
 柔道：迪约拉·凯尔迪约罗娃 将参加阿布扎比锦标赛
+
+
+---
+### 乌兹别克斯坦青年队将通过对阵日本的比赛备战亚洲杯
+
+*2026-12-16 09:18｜Sherzod Isayev*
+
+U-20亚洲杯将于2027年3月24日至4月10日在中国杭州举行。由贾莫利丁·拉赫马图拉耶夫率领的乌兹别克斯坦青年国家队被分在“B”组。我国同胞将在小组赛阶段与沙特阿拉伯、印度尼西亚和黎巴嫩代表较量。
+
+<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/2026/05/19/10/45/nTPUL6emN1G4WOUSLDOpRgkhtTVYWssq_low.jpg?w=1200&ssl=1&quality=75" alt="我们的足球队员将在今天决赛前夕与日本队进行比赛"></div>
+
+我们的足球队员将在今天决赛前夕与日本队进行比赛
 
 
 ---
@@ -184,35 +244,13 @@
 
 
 ---
-### 乌兹别克斯坦可能引入西班牙的模块化农业技术
-
-*2026-12-14 18:13｜Sherzod Isayev*
-
-今天，在农业中合理利用水和自然资源、提高产量和生产效率、广泛引入现代技术已成为优先任务之一。特别是能够在受控人工环境中种植作物的创新解决方案，为农业发展开辟了新机遇。
-
-<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/2026/06/13/10/00/9PBtaJuGJfdLJEkUZokGCjPssxlw9iRl_low.jpg?w=1200&ssl=1&quality=75" alt="乌兹别克斯坦和马来西亚将在农业领域开展合作"></div>
-
-乌兹别克斯坦和马来西亚将在农业领域开展合作
-
-
----
-### 中国地震造成至少61人死亡
-
-*2026-12-14 14:24｜Sherzod Isayev*
-
-中国西北部发生5.8级地震，造成至少61人死亡。这场自然灾害对甘肃省居民点造成了严重破坏。
-
-<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/2020/10/05/07/29/ka3556cKr7SzGTjeBGx3tTykoOQuojZM_low.jpg?w=1200&ssl=1&quality=75" alt="在中国地震造成63人受伤"></div><p align="center"><em>在中国地震造成63人受伤</em></p>
-
-
----
 ### 乌兹别克斯坦特级大师贾沃希尔·辛达罗夫的历史性胜利——美国主流媒体如是看
 
 *2026-12-12 10:44｜Sherzod Isayev*
 
 乌兹别克斯坦国际特级大师贾沃希尔·辛达罗夫夺得古典国际象棋世界王冠，在国际媒体空间引起巨大关注。特别是美国CNN、NBC News和《华尔街日报》等主流媒体，纷纷发表了关于我国同胞这一历史性壮举的分析文章。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F10%2Fd70e53d487a5b31e09985f8e184bbe48_low.jpg&q=75" alt="贾沃希尔·辛达罗夫夺得国际象棋王冠，成为第19位世界冠军"></div>
+<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/files/2026/12/10/d70e53d487a5b31e09985f8e184bbe48_low.jpg?w=1200&ssl=1&quality=75" alt="贾沃希尔·辛达罗夫夺得国际象棋王冠，成为第19位世界冠军"></div>
 
 贾沃希尔·辛达罗夫夺得国际象棋王冠，成为第19位世界冠军
 
@@ -224,7 +262,7 @@
 
 在瑞士日内瓦联合国万国宫，2026年国际象棋世界冠军头衔争夺战中，我国同胞贾沃希尔·辛多罗夫与现任世界冠军古克什·多马拉朱之间这场历史性比赛的第8轮对局已载入史册。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F06%2Fb02433dd483b3c96e94efa4dcd994929_low.jpg&q=75" alt="辛多罗夫—古克什：在复杂对局中以一场相当于胜利的和棋收场"></div>
+<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/files/2026/12/06/b02433dd483b3c96e94efa4dcd994929_low.jpg?w=1200&ssl=1&quality=75" alt="辛多罗夫—古克什：在复杂对局中以一场相当于胜利的和棋收场"></div>
 
 辛多罗夫—古克什：在复杂对局中以一场相当于胜利的和棋收场
 
@@ -248,7 +286,7 @@
 
 哈萨克斯坦共和国驻乌兹别克斯坦特命全权大使叶拉利·图格扎诺夫访问了最高会议参议院。
 
-<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/2026/10/19/16/23/nc2l2BZ7m2y9PGu2slOaa9JgZTRefgHc_low.jpg?w=1200&ssl=1&quality=75" alt="乌兹别克斯坦总统强调了进一步扩大与哈萨克斯坦多方面合作的重要性"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F10%2F19%2F16%2F23%2Fnc2l2BZ7m2y9PGu2slOaa9JgZTRefgHc_low.jpg&q=75" alt="乌兹别克斯坦总统强调了进一步扩大与哈萨克斯坦多方面合作的重要性"></div>
 
 乌兹别克斯坦总统强调了进一步扩大与哈萨克斯坦多方面合作的重要性
 
@@ -260,7 +298,7 @@
 
 众所周知，今年12月4日，企业家和实业家运动——乌兹别克斯坦自由民主党第二次代表大会上提出了将党更名为“新乌兹别克斯坦”的建议，该建议获得支持。
 
-<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/2022/06/05/08/53/OeAsB4X5jB87E1EQEOyzv2DJkTeDZdkS_low.jpg?w=1200&ssl=1&quality=75" alt="在乌兹别克斯坦自由民主党（UzLiDeP）结构中组织了 400 多场致力于宪法改革的活动"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2022%2F06%2F05%2F08%2F53%2FOeAsB4X5jB87E1EQEOyzv2DJkTeDZdkS_low.jpg&q=75" alt="在乌兹别克斯坦自由民主党（UzLiDeP）结构中组织了 400 多场致力于宪法改革的活动"></div>
 
 在乌兹别克斯坦自由民主党（UzLiDeP）结构中组织了 400 多场致力于宪法改革的活动
 
@@ -272,19 +310,7 @@
 
 据BBC报道，政府宣布自2027年5月26日起，禁止16岁以下儿童使用社交网络。
 
-<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/files/2026/12/04/7fb4e8b8a407169d6c6d8265d807dafb_low.jpg?w=1200&ssl=1&quality=75" alt="英国呼吁企业转向新的网络防护系统"></div><p align="center"><em>英国呼吁企业转向新的网络防护系统</em></p>
-
-
----
-### 乌兹别克斯坦代表团参加了第七届世界跨文化对话论坛
-
-*2026-10-31 19:05｜Sherzod Isayev*
-
-世界跨文化对话论坛是一个旨在加强不同文化和宗教代表之间的相互尊重、信任与合作，并在共同价值观的基础上建设和平稳定未来的国际对话论坛。
-
-<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/2026/08/26/08/30/1MxToWyAmvv1BMYQsEBFfaiYyPBDel7u_low.jpg?w=1200&ssl=1&quality=75" alt="乌兹别克斯坦和阿塞拜疆——两个因共同历史和价值观而团结在一起的民族"></div>
-
-乌兹别克斯坦和阿塞拜疆——两个因共同历史和价值观而团结在一起的民族
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F04%2F7fb4e8b8a407169d6c6d8265d807dafb_low.jpg&q=75" alt="英国呼吁企业转向新的网络防护系统"></div><p align="center"><em>英国呼吁企业转向新的网络防护系统</em></p>
 
 
 ---
@@ -364,7 +390,7 @@
 
 沙夫卡特·米尔济约耶夫总统今天夜间与国际象棋世界冠军、我国同胞贾沃希尔·辛达罗夫进行了电话交谈。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F10%2Fd70e53d487a5b31e09985f8e184bbe48_low.jpg&q=75" alt="贾沃希尔·辛达罗夫夺得国际象棋王冠，成为第19位世界冠军"></div>
+<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/files/2026/12/10/d70e53d487a5b31e09985f8e184bbe48_low.jpg?w=1200&ssl=1&quality=75" alt="贾沃希尔·辛达罗夫夺得国际象棋王冠，成为第19位世界冠军"></div>
 
 贾沃希尔·辛达罗夫夺得国际象棋王冠，成为第19位世界冠军
 
@@ -515,18 +541,6 @@
 <div align="center"><img src="https://i3.wp.com/cdn.uza.uz/2026/07/24/17/18/78zNS8orZQhWvoRPcuCf1Vk1ee2vuoRd_low.jpg?w=1200&ssl=1&quality=75" alt="哈萨克斯坦首任总统祝贺乌兹别克斯坦领导人生日快乐"></div>
 
 哈萨克斯坦首任总统祝贺乌兹别克斯坦领导人生日快乐
-
-
----
-### 乌兹别克斯坦总统授予苏曼特拉·查克拉巴蒂“劳动光荣”勋章
-
-*2026-12-11 11:55｜Sherzod Isayev*
-
-沙夫卡特·米尔济约耶夫总统于12月11日会见了经济可持续发展、有效治理和国际合作问题顾问苏曼特拉·查克拉巴蒂，就其任期结束表示会见。
-
-<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/files/2026/12/11/eb960ee3205e48e78ab9578d30fec050_normal.jpg?w=1200&ssl=1&quality=75"></div>
-
-总统授予Suma Chakrabarti勋章
 
 
 ---
@@ -1141,13 +1155,3 @@ FlyArystan将开通阿拉木图至乌尔根奇的直飞航班
 <div align="center"><img src="https://i3.wp.com/cdn.uza.uz/2026/11/11/13/22/fPLGOKZnaRVxXWTCU1ybkQ8akQUUIqBb_low.jpg?w=1200&ssl=1&quality=75" alt="乌兹别克斯坦与韩国：议会将助力扩大数字经济和先进技术合作"></div>
 
 乌兹别克斯坦与韩国：议会将助力扩大数字经济和先进技术合作
-
-
----
-### 乌兹别克斯坦扩大全球数字化转型合作
-
-*2026-05-04 20:50｜Sherzod Isayev*
-
-在亚洲开发银行理事会第 59 届年会期间，数字技术部长谢尔佐德·谢尔马托夫参加了题为“连接亚太：实现包容性和可信赖增长的数字高速公路”的会议。
-
-<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/2026/05/06/16/40/iFmUUqDINys0PmtQNfQ8AXEZXHOLKyZp_low.jpg?w=1200&ssl=1&quality=75" alt="乌兹别克斯坦在日本展示其信息技术改革"></div><p align="center"><em>乌兹别克斯坦在日本展示其信息技术改革</em></p>

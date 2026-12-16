@@ -352,7 +352,7 @@
 
 「如果一棵樹在森林裡倒下，沒有人聽見的話，那它有發出聲音嗎？」近來北市砍樹風波不斷，護樹人士批評市府僅張貼一紙施工公告，缺乏資訊說明與公民參與。樹木倒伏將對人車造成威脅，但在移除之前，如何跟樹好好說再見？
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261214202446-f65306a2139f01b1cae44d29fef1f745-w400.png?w=1200&ssl=1&quality=75" alt="都市樹蔭"></div><p align="center"><em>都市樹蔭</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261214202446-f65306a2139f01b1cae44d29fef1f745-w400.png&q=75" alt="都市樹蔭"></div><p align="center"><em>都市樹蔭</em></p>
 
 《報導者》分析衛星雲圖資料，粗略計算台北市、台中市區、高雄市區的都市綠蔭狀況，發現台北市的樹冠覆蓋率達到27.5%最高，而高雄市區僅有11.8%、台中市區更只有10.5%，且三大都會區的樹冠覆蓋率近年都有衰退情況。
 
@@ -534,7 +534,7 @@
 
 一棵樹死亡、倒下，是結果而不是原因。當政府提出「都市綠蔭倍增計畫」，專家提醒，若管理制度、專業人才、預算沒有跟上，種錯樹種、欠缺養護，都可能讓看似正常的都市樹木，在多年後成為安全風險。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261214202446-f65306a2139f01b1cae44d29fef1f745-w400.png?w=1200&ssl=1&quality=75" alt="都市樹蔭"></div><p align="center"><em>都市樹蔭</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261214202446-f65306a2139f01b1cae44d29fef1f745-w400.png&q=75" alt="都市樹蔭"></div><p align="center"><em>都市樹蔭</em></p>
 
 《報導者》分析衛星雲圖資料，粗略計算台北市、台中市區、高雄市區的都市綠蔭狀況，發現台北市的樹冠覆蓋率達到27.5%最高，而高雄市區僅有11.8%、台中市區更只有10.5%，且三大都會區的樹冠覆蓋率近年都有衰退情況。
 
@@ -1362,7 +1362,7 @@ MOMO也來了，他掛心這些散落在海外的青年夥伴，因此若有機�
 
 梁傑財地鐵遇襲案也讓亞裔社群聯想到一連串過往的類似悲劇，例如2021年 亞特蘭大按摩館槍擊案 、舊金山街頭被人故意推倒的 泰國籍老人維查（ Vicha Ratanapakdee）之死 ，以及2022年在紐約地鐵無端遭陌生人推落月台而被列車輾斃的 高慧民（Michelle Go）謀殺案 。
 
-自從COVID-19疫情爆發以來，美國亞裔社群就一直受到相當大的歧視壓力，除了種族騷擾與仇恨歧視的通報量大增之外，像是維查與高慧民一樣無緣無故在街上被陌生人殺死的隨機性攻擊事件，更被亞裔社群視作「針對亞裔的仇恨犯罪」。
+自從COVID-19疫情爆發以來，美國亞裔社群就一直受到相當大的歧視壓力，除了種族騷擾與仇恨歧視的通報量大增之外，像是維查與高慧民一樣無緣無故在街上被陌生人殺死的隨機攻擊事件，更被亞裔社群視作「針對亞裔的仇恨犯罪」。
 
 根據美國聯邦調查局（FBI）的 定義 ，美國的「仇恨犯罪」（hate crime）指的是加害者出於對種族、膚色、信仰、國籍、性別、身心障礙或性取向的偏見，而對受害人實施犯罪之行為。在梁傑財、維查與高慧民案中，主張這些案件涉及仇恨犯罪的論點，大多認為行凶者可能是基於亞裔較為怯懦、通常不會反擊的刻板印象，才刻意挑選亞裔下手；但這樣的論證在法庭攻防中卻很難站得住腳，因此在上述幾起亞裔受害案件裡，檢方大多以「難以舉證」為由，放棄以可加重被告量刑標準的仇恨犯罪起訴。
 
@@ -1380,7 +1380,7 @@ MOMO也來了，他掛心這些散落在海外的青年夥伴，因此若有機�
 
 對於保守派陣營來講，梁傑財案是轉移 美國期中選舉右翼大敗 情緒的一個突然機會，因為本案所牽涉到的青少年犯罪問題、公共空間的失序，不只正中美國保守派素來提倡嚴刑峻法、強化 「法律與秩序」（law and order） 的核心政見，紐約市府在處理本案時的進退失據，也讓身為紐約市長的民主黨進步派明星 曼達尼（Zohran Mamdani） 遭逢相當大的市民壓力。
 
-批評者指出，在梁傑財遇襲重傷住院期間，身為市長的曼達尼竟然遲遲沒有反應。他不僅沒有慰問家屬，就連在平日極為活躍的社群平台上，也直到案發8天後、也就是梁傑財過世的前一晚，才就此案公開發言。這樣慢半拍的態度不僅讓紐約華裔選民失望，也讓共和黨人抓住機會，諷刺曼達尼在族群正義的尺度上，似乎有著雙重標準。
+批評者指出，在梁傑財遇襲重傷住院期間，身為市長的曼達尼竟然遲遲沒有反應。他不僅沒有慰問家屬，就連在平日極為活躍的社群平台上，也直到案發8天後、梁傑財過世的前一晚，才就此案公開發言。這樣慢半拍的態度不僅讓紐約華裔選民失望，也讓共和黨人抓住機會，諷刺曼達尼在族群正義的尺度上，似乎有著雙重標準。
 
 除了曼達尼在安撫亞裔社群上的消極態度引發不滿，梁傑財案也讓許多非亞裔的紐約市民感到驚懼：一來是擔憂紐約市日漸惡化的青少年犯罪問題，二來則是對作為市民主要交通工具的紐約地鐵，竟已淪為暴力事件溫床而感到絕望。
 
@@ -1514,7 +1514,7 @@ MOMO也來了，他掛心這些散落在海外的青年夥伴，因此若有機�
 
 台灣以最密集、最嚴苛的海上賽鴿競翔聞名，卻沒有主管機關與法律規範。動保團體的抗議與賽鴿團體的沉默，多年來如平行線。禁止海上賽鴿公投2024年底被中選會駁回後，此事能有更多對話空間嗎？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-header-white.release.svg&q=75" alt="The Reporter Logo"></div><p align="center"><em>The Reporter Logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-header-white.release.svg&q=75" alt="The Reporter Logo"></div><p align="center"><em>The Reporter Logo</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20241231160921-a89c80eaec2f5373e9afaf65fac156b9-mobile.jpg&q=75"></div>
 
@@ -2478,7 +2478,7 @@ PETA議題活動專員林婷憶指出，從台灣的《動保法》角度思考�
 
 《報導者》使用3D取景技術，重建小學通學區場景，希望讀者能透過小學生POV，體驗到全台各地通學路上潛藏哪些各種道路工程不足造成的車禍風險？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-header-white.release.svg&q=75" alt="The Reporter Logo"></div><p align="center"><em>The Reporter Logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-header-white.release.svg&q=75" alt="The Reporter Logo"></div><p align="center"><em>The Reporter Logo</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261006155957-dab79c983f8438f3d0789642bcb57e75-mobile.jpg&q=75"></div>
 
@@ -2776,7 +2776,7 @@ PETA議題活動專員林婷憶指出，從台灣的《動保法》角度思考�
 
 華瑟在書中援引大量歷史事件，以及決策者、軍官、士兵和受害者的親身陳述，證明：人們即使在戰爭中違反道德規範，也往往必須提出理由、辯解或藉口；而遲疑、罪惡感、懊悔乃至事後的重新評價，更反過來顯示那些規範並未因戰爭爆發而消失。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20240820152223-6e2058776eb6633c0eb3eb35c3089447-w400.jpg?w=1200&ssl=1&quality=75" alt="葉浩／調整二戰敘事下歐亞時差的巨著──導讀《二戰》"></div><p align="center"><em>葉浩／調整二戰敘事下歐亞時差的巨著──導讀《二戰》</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20240820152223-6e2058776eb6633c0eb3eb35c3089447-w400.jpg&q=75" alt="葉浩／調整二戰敘事下歐亞時差的巨著──導讀《二戰》"></div><p align="center"><em>葉浩／調整二戰敘事下歐亞時差的巨著──導讀《二戰》</em></p>
 
 本書將東亞人民的實際經驗與集體記憶納入更廣大的敘述中，一方面讓日德義成為第二次「世界」大戰的共同主角，另方面則藉此呈現交戰雙方在軍事、經濟、戰略及道德層面上的考量、計算與失算，因此整體而言並不如戰勝國之後所宣稱的那樣為自由和民主而戰。
 
@@ -2784,15 +2784,15 @@ PETA議題活動專員林婷憶指出，從台灣的《動保法》角度思考�
 
 珍珠港事變後，美國裡超過11萬名日裔被視為國家之敵，被送到各地拘留營。移民第二代的是松豐三郎（Fred Korematsu）起身反抗，以他為名的判決，終成美國法律史上記錄種族壓迫的重要一頁。類似日裔移民的故事，由大塚茱麗（Julie Otsuka）寫為小說《天皇蒙塵》。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20231025152938-5be01baf3f8b3ea9c00954e69219d415-w400.jpg?w=1200&ssl=1&quality=75" alt="沖繩戰役中最不忍直視的一頁：萬名「戰歿」的孩子們"></div><p align="center"><em>沖繩戰役中最不忍直視的一頁：萬名「戰歿」的孩子們</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20231025152938-5be01baf3f8b3ea9c00954e69219d415-w400.jpg&q=75" alt="沖繩戰役中最不忍直視的一頁：萬名「戰歿」的孩子們"></div><p align="center"><em>沖繩戰役中最不忍直視的一頁：萬名「戰歿」的孩子們</em></p>
 
 沖繩為紀念戰後50週年建立「和平之礎」，銘刻所有沖繩戰中死亡的人名，不因國籍、人種有別，也不區分敵我，旨在向世界傳達戰爭的悲慘和無意義。然而，究竟有多少孩子被捲入沖繩戰，在戰場上活下來或喪命？
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20221109145244-6edefdf47ea410f9a25902dfb7ca0b39-w400.jpg?w=1200&ssl=1&quality=75" alt="歷史學家對大屠殺的靈魂拷問：普通人一對一殺戮普通人，如何可能？"></div><p align="center"><em>歷史學家對大屠殺的靈魂拷問：普通人一對一殺戮普通人，如何可能？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20221109145244-6edefdf47ea410f9a25902dfb7ca0b39-w400.jpg&q=75" alt="歷史學家對大屠殺的靈魂拷問：普通人一對一殺戮普通人，如何可能？"></div><p align="center"><em>歷史學家對大屠殺的靈魂拷問：普通人一對一殺戮普通人，如何可能？</em></p>
 
 大屠殺令人心驚，是因為讓一位位普通人變成劊子手的因素與情境，未必那麼罕見。以《普通人》書中研究的第101後備警察營來說，執行納粹命令的第一線劊子手，就是普通的中年男子們⋯⋯
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20230331204702-7df3e10a26e6fe8f13314d3180405fc3-w400.JPG?w=1200&ssl=1&quality=75" alt="葉浩／從英國到世界，立憲為何成為潮流？《槍炮、船艦與筆墨》裡的另類憲法史觀"></div><p align="center"><em>葉浩／從英國到世界，立憲為何成為潮流？《槍炮、船艦與筆墨》裡的另類憲法史觀</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20230331204702-7df3e10a26e6fe8f13314d3180405fc3-w400.JPG&q=75" alt="葉浩／從英國到世界，立憲為何成為潮流？《槍炮、船艦與筆墨》裡的另類憲法史觀"></div><p align="center"><em>葉浩／從英國到世界，立憲為何成為潮流？《槍炮、船艦與筆墨》裡的另類憲法史觀</em></p>
 
 18世紀前，全世界沒有一個國家擁有憲法，為何今日成為現代文明與普世價值不可或缺的一部分？葉浩導讀《槍炮、船艦與筆墨》，從哲學思想辯證到遍地開花的社會實踐，思考憲法為何成為潮流？以及落地生根適用的根本要件。
 
@@ -3526,7 +3526,7 @@ EP11、EP12｜ 最熱門的蝸居、最奇葩的裝潢：台灣租屋市場的�
 
 拆開相機，破壞感光元件，把底片放進食物裡燉煮與發酵，讓葉片承接人的面容，也讓河流與微生物在影像中留下痕跡。這些不僅是為了證明影像能多奇異，更是提醒觀者：影像不只是被取得的結果，也可以是一段仍在發生的過程。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-header-white.release.svg&q=75" alt="The Reporter Logo"></div><p align="center"><em>The Reporter Logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-header-white.release.svg&q=75" alt="The Reporter Logo"></div><p align="center"><em>The Reporter Logo</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261111111937-2a92eda24aa1b1e5c44b636ceac47ad4-mobile.jpg&q=75" alt="阿根廷藝術家Kümei Kirschmann的《Family Glitch》系列作品局部。透過在掃描家庭老照片時刻意移動影像，產生錯位、扭曲與色彩分離的效果，探索家庭記憶在保存與重新觀看過程中的變化。（攝影／鄭宇辰）"></div><p align="center"><em>阿根廷藝術家Kümei Kirschmann的《Family Glitch》系列作品局部。透過在掃描家庭老照片時刻意移動影像，產生錯位、扭曲與色彩分離的效果，探索家庭記憶在保存與重新觀看過程中的變化。（攝影／鄭宇辰）</em></p>
 
@@ -3738,7 +3738,7 @@ Isabelle長期探索生命與檔案之間的交會點，培養皿一直是她創
 
 資深演員、導演張艾嘉所帶領的評審團，選出一份分布平均的得獎名單。不過，無論星光大道、頒獎舞台，融匯華語、粵語、英語、韓語、日語，還有來自馬來西亞、新加坡的聲音，金馬獎匯集各方能量。來自多元背景的電影工作者，將「華語」電影拓展成海納百川的一方江湖。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-header-white.release.svg&q=75" alt="The Reporter Logo"></div><p align="center"><em>The Reporter Logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-header-white.release.svg&q=75" alt="The Reporter Logo"></div><p align="center"><em>The Reporter Logo</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261123011031-ccde8fa367d4c0ef190404c53d287ba3-mobile.jpg&q=75"></div>
 

@@ -1,3 +1,185 @@
+### 新元兑人民币跌至近四年新低 兑美元也走软
+
+*2026-12-16 18:39｜8world*
+
+摘要：新元兑人民币汇率一度低见约5.136，处于2023年3月以来的低位。
+
+新元兑美元汇率跌至0.768左右，处于去年11月以来的低位。
+
+新元兑令吉汇率有所回升，本月4日升至3.23，创今年新高。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2023/09/28/istock-514727623.jpg?w=800&ssl=1&quality=75" alt="新元。（图：iStock）"></div><p align="center"><em>新元。（图：iStock）</em></p>
+
+新元兑人民币汇率跌至近四年来的低位，一度跌至1新元兑5.136人民币。至于兑美元汇率也跌到超过一年的低位，1新元兑大约0.768美元。
+
+根据汇率网站XE的数据，新元兑人民币汇率昨天（15日）一度下跌至5.136人民币，写下自2023年3月底以来的新低。
+
+目前新元兑人民币是徘徊在5.15人民币左右。
+
+在这同时，新元兑美元同样走弱，今天（16日）跌至1新元兑0.768美元左右，处于去年11月以来的低位。
+
+另一方面，新元兑令吉的汇率，也从12月初的3.235令吉高位回落，目前徘徊在3.20令吉左右。
+
+《8视界新闻网》早前报道，新元兑令吉本月再次走高，一度创下逾一年来的新高。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
+
+標籤：新币、SGD、人民币、Renminbi、USD、美元、ringgit、马币
+
+
+---
+### 黄仁勋国会闭门听证再爆料 承认与斯洛文尼亚籍女子有染
+
+*2026-12-16 20:49｜8world*
+
+摘要：据报，英伟达CEO黄仁勋10日在美国众议院情报委员会闭门听证会上，承认曾与一名斯洛文尼亚籍女子发生性关系。
+
+此前报道指，他在同场听证会也承认曾与一名在台湾的女子及至少另一名外国女子发生性关系。
+
+最新披露或加剧国会议员对其证词是否矛盾的质疑；英伟达称他2023年后未与其他外国籍人士发生婚外情的说法准确。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1612jensen.jpeg?w=800&ssl=1&quality=75" alt="12月3日，黄仁勋在美国华盛顿国会山的迪克森参议院办公大楼，出席参议院银行、住房与城市事务委员会听证会后离开会场。（图：CNBC）"></div>
+
+12月3日，黄仁勋在美国华盛顿国会山的迪克森参议院办公大楼，出席参议院银行、住房与城市事务委员会听证会后离开会场。（图：CNBC）
+
+英伟达（Nvidia）首席执行官黄仁勋据报在美国国会闭门听证会上，进一步承认曾与一名斯洛文尼亚籍女子发生性关系。
+
+美国消费者新闻与商业频道（CNBC）报道，多名知情人士透露，黄仁勋上星期四（10日）在美国众议院情报委员会闭门听证会上，向议员披露上述关系。
+
+由于听证会不公开进行，且涉及敏感证词，消息人士要求匿名。其中三名知情人士透露了相关女性的国籍。
+
+黄仁勋曾与斯洛文尼亚籍女子发生性关系的消息，此前未曾曝光。
+
+美国《纽约时报》星期二（15日）则报道，黄仁勋在同一场听证会上承认，曾与一名在台湾的女子，以及至少另一名外国女子发生性关系。
+
+消息人士说，黄仁勋没有透露这些女性的身份，以及双方关系维持了多长时间，但给人的印象是，这些关系并未持续很久。
+
+此前，黄仁勋也曾在参议院银行委员会的公开听证会上，承认曾与中国籍女商人黄乐，以及公司一名下属发生婚外情。
+
+这项最新披露预计将进一步引起国会议员关注，并可能成为国会调查的一部分。相关调查预计将持续至明年。
+
+黄仁勋本月1日曾在众议院外交事务委员会及众议院中国共产党特别委员会领导人面前接受闭门问询。
+
+根据两个委员会公布的访谈记录，部分议员认为，黄仁勋当时回避回应有关婚外情的问题。
+
+当时，众议院外交事务委员会主席马斯特（Brian Mast）多次追问黄仁勋，从2023年至今，除了被指与中国籍女子、超速国际（Megaspeed）公司高管黄乐发生婚外情外，是否还涉及其他外国籍或美国籍人士。
+
+根据公布的记录，黄仁勋多次回答：“我不这么认为。”
+
+这也引起议员质疑，他在不同国会委员会作证时，证词是否存在矛盾。
+
+英伟达发言人约翰·里佐（John Rizzo）发表声明说，黄仁勋在众议院外交事务委员会作证时表示，2023年之后没有与其他外国籍人士发生婚外情，这项说法是准确的，所有国会证词之间也不存在矛盾。
+
+此外，民主党籍众议员希姆斯（Jim Himes）受询时，拒绝评论黄仁勋在闭门听证会上披露的其他关系。
+
+希姆斯说，情报委员会的会议属于闭门执行会议，委员不得对外透露会议内容。他也表示，自己即将出任委员会主席，不会违反相关规定。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/2026-12-16t015129z_4_lynxnpembf01u_rtroptp_4_nvidia-ceo.jpg?w=800&ssl=1&quality=75" alt="据报黄仁勋承认更多婚外情 涉及至少两名外国女子"></div><p align="center"><em>据报黄仁勋承认更多婚外情 涉及至少两名外国女子</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/download-1797378346859171732676249297784402026-12-15t220714z_2004121093_rc2m8pazp76e_rtrmadp_5_g20-summit.jpg?w=800&ssl=1&quality=75" alt="特朗普挺黄仁勋复职 称为保股市稳经济"></div><p align="center"><em>特朗普挺黄仁勋复职 称为保股市稳经济</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/1212huang.jpeg?w=800&ssl=1&quality=75" alt="美媒：黄乐辞职后仍通过上海关联企业遥控超速国际"></div><p align="center"><em>美媒：黄乐辞职后仍通过上海关联企业遥控超速国际</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
+
+標籤：黄仁勋婚外情、黄仁勋、黄乐、Alice Huang、NVIDIA
+
+
+---
+### 监管员工不力累客户失逾22万 30年资深律师遭律师公会除名
+
+*2026-12-16 18:12｜8world*
+
+摘要：本地一名执业30年的资深律师因没有妥善监督员工，导致客户用来办理房产过户的22万5000元疑遭员工挪用。。
+
+涉事律师没有妥善监督员工，在出现利益冲突后仍继续代表客户，并试图将责任全推给经理。
+
+三司特别庭下令将这名执业30年的律师除名。女子虽已提出民事诉讼，但即使胜诉，也可能无法追回款项。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2022/09/12/high-court-supreme-court-03-data.jpg?w=800&ssl=1&quality=75" alt="新加坡高等法院。（图：CNA）"></div><p align="center"><em>新加坡高等法院。（图：CNA）</em></p>
+
+本地一名执业30年的资深律师因没有妥善监督员工，导致客户用来办理房产过户的22万5000元疑遭员工挪用，加上在出现利益冲突后仍继续代表客户，最终被吊销律师资格。
+
+根据亚洲新闻台CNA报道，三司特别庭（Court of Three Judges）昨天（15日）发表判词，下令将律师Jason Peter Dendroff从律师名册中除名，并须支付律师公会约1万6300元的讼费。
+
+Dendroff经营自己的律师事务所J P Dendroff & Co。2017年4月，女子Anyzarina Yustajudin委托这家律师事务所处理离婚事宜。
+
+同年8月，回教法庭（Syariah Court）上诉委员会裁定，女子须将22万5000元退还到丈夫的公积金户头，之后两人共同拥有的房子就可过户到女子名下。
+
+然而，女子2019年10月去世，生前未支付这笔款项，也未完成过户手续。
+
+由于两人以联权共有方式持有房产，根据生存者取得权原则，前夫在女子去世后成为房子的唯一登记屋主。
+
+死者的女儿Nurul Hafizah Jufri和她的阿姨随后成为遗产代表，并委托律师事务所向回教法庭申请修改过户庭令，以便将房子转入死者的遗产名下，而非母亲个人名下。
+
+2019年11月底，律师事务所高级经理Mohamad Jamalludin Mohamed Shariff据称以办理房产过户为由，要求女儿支付22万5000元，声称款项将由律师事务所保管。
+
+女儿交钱后收到印有律师事务所抬头的信函。她也另外支付了1万8000元律师费和2414元代垫费用。
+
+女儿直到2022年5月才发现房子仍未过户，并多次尝试联系律师不果，直到隔年1月才见到对方。律师当时表示对这笔款项毫不知情。
+
+经理随后签署债务确认书，承诺归还22万5000元，律师则以见证人身份签名。不过，截至今年10月，这笔钱仍未追回，房子也未能转入母亲的遗产。
+
+纪律审裁庭发现，Dendroff完全放任经理处理客户事务，没有监督员工收取款项及使用律师事务所印章，导致款项疑遭挪用超过三年仍未被发现。
+
+此外，律师明知自己或律师事务所可能因此遭客户索偿，却没有告知客户双方存在利益冲突，也没有建议客户寻求独立法律意见，反而试图通过债务确认书，将责任全推给经理。
+
+经理没有履行还款承诺后，律师也没有采取行动协助客户，并继续聘用这名经理。
+
+三司特别庭指出，律师提供不实证词、推卸责任，并将自身利益凌驾于客户利益，导致客户蒙受严重经济损失。他的深厚执业背景也是加重处分的因素。
+
+女儿已对律师提出民事诉讼。由于律师未及时通知保险公司，保险公司拒绝为这起索偿提供保险保障，即使女儿最终胜诉，也可能无法追回款项。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
+
+標籤：被取消律师资格、三司特别庭、lawyer、struck off
+
+
+---
+### 调查：近半本地受访企业 曾遭网络攻击或网安事故
+
+*2026-12-16 20:17｜8world*
+
+摘要：一项调查显示，近半数受访本地企业高管表示，所属企业过去一年曾遭遇网络攻击或发生网络安全事故。
+
+只有38%的本地受访者表示，所属企业为所有已识别的高风险岗位和业务职能提供针对性的网络安全培训，比率在六个受访市场中是最低的。
+
+负责调查的机构认为，这反映我国最需要对网络威胁保持警惕的专业人员，其网络安全意识与其他发达市场相比仍然偏低。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/26/istock-177836560.jpg?w=800&ssl=1&quality=75" alt="新加坡民众。（图：iStock）"></div><p align="center"><em>新加坡民众。（图：iStock）</em></p>
+
+一项调查显示，近半数受访本地企业高管表示，所属企业过去一年曾遭遇网络攻击或发生网络安全事故。 不过，尽管人工智能使网络攻击手法更难识别，但只有不到四成本地受访者表示，所属企业已为所有已识别的高风险岗位和业务职能提供针对性网安培训。 保险集团QBE昨天（15日）公布的调查结果显示，49%的本地受访企业高管表示，所属企业过去12个月曾遭遇网络攻击或网络安全事件。当中，八成认为自己所属的部门或业务职能曾成为直接攻击的目标。 在所属部门或业务职能遭到攻击的受访者当中，半数从事资讯科技、科技及网络安全相关工作，两成是企业高层或董事会成员，16%从事财务、会计及薪资管理工作。 这项由市场研究机构Opinium Research展开的调查，共访问新加坡、澳大利亚、加拿大、瑞典、英国和美国六个市场的2500名企业决策者，其中250人来自新加坡。 认为特定部门或业务职能是主要攻击目标的本地受访者中，42%认为不法分子试图通过这些部门或业务职能获取客户资料。同样比例的受访者认为，不法分子企图获取财务资料，并通过付款、发票及财务审批流程骗取钱财。 另有36%怀疑不法分子企图获取员工的敏感资料，29%认为不法分子试图借此入侵企业其他部门。
+
+本地受访者指出，过去一年变得更常见的网络攻击手法包括网络钓鱼电邮和简讯（58%）、恶意软件（46%）、利用人工智能生成或高仿语音进行诈骗（40%），以及勒索软件（30%）。 四成受访者认为，人工智能使网络钓鱼攻击更难识别，另有37%认为，人工智能也使辨识伪造视频和语音通话的难度有所增加。 尽管企业面对网络安全的风险，但只有48%的本地受访者表示，所属企业已正式记录哪些岗位、业务职能或部门最容易成为不法分子入侵企业系统的突破口。澳大利亚和美国在这方面的比率则分别是54%和53%。 此外，只有38%的本地受访者表示，所属企业为所有已识别的高风险岗位和业务职能提供针对性的网络安全培训，比率在六个受访市场中是最低的。 QBE指出，这反映我国最需要对网络威胁保持警惕的专业人员，其网络安全意识与其他发达市场相比仍然偏低。 QBE亚洲区域网络安全负责人萨姆·罗素维克（Sam Russell-Vick）指出，不法分子利用人工智能技术，只需短短几秒就能策划针对企业内部安全漏洞的攻击。而企业网络安全意识不足，会进一步增加遭受攻击的风险。 他说，调查结果为在这方面表现落后的企业敲响警钟，这些企业必须立即采取多项措施加强网络安全防御，包括购买网络安全保险。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
+
+標籤：网络安全事故、cyber security、QBE、保险集团、网络攻击
+
+
+---
 ### 马国空军运毒案主嫌落网 印尼警方移交大卫乌丁给马国警方
 
 *2026-12-16 19:49｜8world*
@@ -68,6 +250,22 @@
 
 美国国家运输安全委员会仍在调查这起事故。
 
+美国纽约机场客机撞地面车辆 机长和副机长遇难数十人伤
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/23/2026-03-23_18h02_48.png?w=800&ssl=1&quality=75" alt="美国纽约机场客机撞地面车辆 机长和副机长遇难数十人伤"></div>
+
+客机撞消防车酿两死 两空管员被指提前离岗
+
+加航客机撞消防车事故 机场防撞追踪科技未发挥作用
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/25/ezgif.com-webp-to-jpg-converter_7.jpg?w=800&ssl=1&quality=75" alt="加航客机撞消防车事故 机场防撞追踪科技未发挥作用"></div>
+
+加航客机撞消防车酿两死多伤 空乘被甩出奇迹生还
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/24/web_1.png?w=800&ssl=1&quality=75" alt="加航客机撞消防车酿两死多伤 空乘被甩出奇迹生还"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
+
 標籤：加拿大快运航空、消防车、相撞、Air Canada
 
 
@@ -131,8 +329,6 @@ Meta在为期三天的行动中，从Facebook和Instagram移除超过24万5000�
 新加坡警察部队提供的情报，协助Meta移除超过2万1700个涉及投资诈骗及恶意软件诈骗的账户。这也是一项更大规模的国际联合行动的一部分。行动主要针对以缅甸为基地的犯罪诈骗网络，以及支持这些网络运作的基础设施。 Meta今天（16日）发文告表示，为期三天的联合行动从12月2日开始，由泰国皇家警察反网络诈骗中心主导，Meta和美国联邦调查局（FBI）合作展开。 Meta在这次联合行动中，从Facebook和Instagram移除超过24万5000个与犯罪诈骗中心有关的账户。行动也切断超过1万8000个IP地址的未经授权互联网连接，阻断泰国与缅甸边境地区的部分通信能力。 执法机构也识别出422个与犯罪诈骗集团有关的数码钱包，并冻结总值约2亿3100万泰铢（约680万美元）的数码资产。 另外，当局还共享了涉及40个诈骗中心的线索，并逮捕与36起网络骗局相关的50名嫌犯，进一步调查仍在进行中。 文告指出，联合行动期间共享的情报，不但为进一步深入调查创造新机会，还有助数码平台扩大识别犯罪网络的能力，并加强针对犯罪集团的执法及打击行动。 我国警察部队在这次联合行动中提供的情报，协助Meta调查人员识别与诈骗有关的内容，并采取相应行动。这项成果显示，与新加坡执法机构合作，能够让打击行动超越个别诈骗举报，进一步瓦解相互关联的犯罪网络。 新加坡警察部队网络指挥处副司令江雨阳副助理警察总监说：“执法机构与业界合作伙伴之间的有效合作，对于让诈骗集团承担违法后果至关重要。新加坡警察部队期待继续与业界合作，识别并瓦解诈骗集团的运作，同时将诈骗分子绳之以法。” Meta副总裁兼副总法律顾问Chris Sonderby则说：“过去一年，我们总共移除了超过1770万个与犯罪诈骗中心有关的账户。我们将继续与执法机构及业界合作，无论诈骗分子在哪里运作，都将持续追查和打击他们。” 这次的联合行动汇集了泰国网络服务供应商、国际执法机构，以及科技业合作伙伴，共同打击主要在缅甸运作的诈骗网络。这些诈骗网络以多个国家及地区的民众为目标，包括新加坡、美国、泰国、印度尼西亚等。
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/07/10/screenshot_2026-07-10_223954.png?w=800&ssl=1&quality=75" alt="Meta与警方加强情报共享 7月删除逾364万个涉诈“空壳页面”"></div><p align="center"><em>Meta与警方加强情报共享 7月删除逾364万个涉诈“空壳页面”</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
 
@@ -320,7 +516,7 @@ Meta在为期三天的行动中，从Facebook和Instagram移除超过24万5000�
 
 美国政府也批评这项措施，认为这将损害美国串流媒体业巨头的利益。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
 
 標籤：英国广播公司、BBC、财务压力、运营成本、households
 
@@ -337,10 +533,6 @@ Meta在为期三天的行动中，从Facebook和Instagram移除超过24万5000�
 黄循财总理今明两天访问加拿大首都渥太华。这是我国在任总理时隔31年再次到加拿大进行双边访问。两国将建立经济伙伴关系框架，为下一阶段的双边合作制定方向。 总理公署发文告表示，总理兼财政部长黄循财的这次访问，重申了新加坡和加拿大长期友好的关系，也体现两国深化双边合作的承诺。
 
 黄循财总理今明两天访问加拿大首都渥太华。这是我国在任总理时隔31年再次到加拿大进行双边访问。两国将建立经济伙伴关系框架，为下一阶段的双边合作制定方向。 总理公署发文告表示，总理兼财政部长黄循财的这次访问，重申了新加坡和加拿大长期友好的关系，也体现两国深化双边合作的承诺。 这次访问也将为两国提供机会，加强经济联系，并就区域和国际局势的发展交换意见。 黄总理将在当地时间16日会见加拿大总理卡尼。两人将交换加拿大-新加坡经济伙伴关系框架文件，并发表有关供应链韧性的联合声明。两国也将交换可持续金融和量子科技领域的合作协议。 卡尼总理夫妇也将设晚宴招待黄总理。 当地时间17日，黄总理将会晤加拿大总督阿尔伯，同卡尼总理参加一场炉边对话，并出席加拿大-新加坡国会友好小组的圆桌会议。 陪同黄总理出访的包括总理夫人、外交部长维文医生，以及能源、贸易及工业部长（能源与工业）陈诗龙医生。 黄总理结束加拿大访问后，将从12月18日休假到22日。 黄总理出访和休假期间，国务资政兼国家安全统筹部长及内政部长尚穆根将在16日担任代总理。副总理兼能源、贸易及工业部长（贸易）颜金勇则将在17日到22日担任代总理。 这是黄循财出任总理后首次访问加拿大。我国上一次有在任总理到渥太华进行双边访问是在1995年，当时的总理是吴作栋。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
 
 標籤：黄循财、Lawrence Wong、加拿大、Canada
 
@@ -412,6 +604,122 @@ Healthhub应用程序。（图：保健卫生部）
 
 
 ---
+### 涉在警队服役期间集体霸凌室友 三男子被判短期拘留及社区服务
+
+*2026-12-16 17:20｜8world*
+
+摘要：三名男子在警察部队服役期间集体霸凌室友，还轮流用下体碰触受害者身体，各被判短期拘留14天，同时须完成社区服务。
+
+短期拘留令属于社区刑罚的一种，最长为14天，目的是让罪犯体验狱中生活，起到阻吓作用，但不会留下犯罪记录。
+
+《8视界新闻网》早前曾报道，警方受询时表示，事发后已展开调查，并立即将三名被告调往行政岗位。三人目前已完成全职国民服役，警方会对他们采取内部处分。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F09%2Fscreenshot_2025-10-09_at_4.03.28_pm.png%3Fitok%3DXmb4KOLK&q=75" alt="国家法院。（图：CNA/Koh Wan Ting）"></div>
+
+国家法院。（图：CNA/Koh Wan Ting）
+
+三名男子在警察部队服役期间集体霸凌室友，还轮流用下体碰触受害者身体，各被判短期拘留（Short Detention Order）14天，同时须完成社区服务。
+
+亚洲新闻台CNA报道，三名现年24岁、25岁及26岁的被告，被指在2023年将一名当时21岁的受害者按住，然后轮流用下体碰触受害者身体。
+
+由于法庭颁布禁令，禁止公开被告及受害者的身份及案发地点，因此三名被告的姓名不得公开。
+
+针对按住受害者，三名被告承认一项使用刑事暴力的控状。其中年龄最大的被告，还承认另外几项涉及第二名受害者的类似控状。
+
+根据法庭文件，三人在2023年11月案发时，都是警队的全职国民服役人员，担任实地训练教官。具体地点在法庭文件中已被隐去。
+
+第一名受害者是一名21岁的新加坡永久居民，在2023年4月到11月期间，与三名被告同住一间宿舍。
+
+事发时，受害者正躺在床上玩手机游戏，三人上前按住他的手脚，轮流用私处拍打他的前臂和腿部，让他感到羞耻和恶心。
+
+法庭获悉，三名被告都适合接受短期拘留令。被告代表律师表示，三名男子都对自己的行为感到懊悔，并已深刻反省。
+
+控方则指出，考虑到三名被告当时是警察部队的全职国民服役人员，理应以最高的行为标准及荣誉感履行职责，因此他们所犯的罪行具有一定严重性。
+
+但控方也考虑到三人犯案时的年龄、悔意，以及配合调查的态度，因此三人各被判短期拘留14天。
+
+其中面对较多控状的26岁被告，须在一年内完成80小时的社区服务。另外两人则须在同一期限内各完成60小时的社区服务。
+
+《8视界新闻网》早前曾报道 ，警方受询时表示，事发后已展开调查，并立即将三人调往行政岗位。
+
+三人如今已完成全职国民服役，警方会对他们采取内部处分。
+
+根据我国法律，对他人使用刑事暴力一旦罪成，可被判坐牢最长三个月、罚款最高1500元，或两者兼施。
+
+標籤：国民服役、national service、National Service Men、霸凌、短期拘留
+
+
+---
+### 经济韧性委员会探讨助马来回教社群拓展就业机会 料未来数月敲定建议
+
+*2026-12-16 15:07｜8world*
+
+摘要：经济韧性委员会正探讨如何协助本地马来回教社群进入增长型行业、提升技能及取得职业晋升，预计未来几个月敲定相关建议。
+
+主管回教事务代部长扎吉哈表示，委员会将结合工会及社区机构的资源，为年轻毕业生和较年长群体提供更多就业和职业发展支持。
+
+除了就业和技能提升，支持孩童也是另一大工作重点，包括鼓励孩童尽早接受学前教育，并确保他们定期上学。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+由惹兰勿刹集选区议员文礼佳和碧山-大巴窑集选区议员安迪领导的经济韧性委员会正探讨如何协助本地马来回教社群进入增长型行业,提升技能，并取得职业晋升。主管回教事务代部长扎吉哈透露，委员会预计将在未来几个月敲定相关建议。接管回教事务近五个月的扎吉哈在接受媒体专访时表示，本地马来回教社群在教育和就业等领域已取得长足进步，但还有更多新机遇能够拓展。扎吉哈说：“议员安迪和文礼佳正着手推进这项工作，工会也积极参与其中。他们将根据相关建议调配资源，探讨如何协助年轻毕业生和较年长群体，以及如何让各个机构，无论是回教社会发展理事会，还是回教专业人士协会或其他机构，能提供更多帮助。”扎吉哈也指出，除了就业和提升技能，另一大工作要务是支持孩童。其中一个重点领域包括鼓励孩童尽早接受学前教育，并确保他们定期上学。
+
+標籤：扎吉哈、主管回教事务代部长
+
+
+---
+### 12月下半月续迎多雨天气 多数日子午后会有雷阵雨
+
+*2026-12-16 16:57｜8world*
+
+摘要：我国12月下半月多数日子的午后预计会下雷阵雨，部分日子的降雨将持续到傍晚，雨天最低气温可降至23摄氏度左右。
+
+气温方面，多数日子的最高气温预计介于32至34摄氏度之间，有几天可达35摄氏度左右。部分雨天的最低气温则可降至23摄氏度左右。
+
+除了其中一天，其余日子的最高气温都超过34摄氏度，当中有十天超过35摄氏度。巴耶利峇在12月11日录得35.8摄氏度，是这段期间的最高气温。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/01/17/2025-01-17_20h02_44.png?w=800&ssl=1&quality=75" alt="雨天。（图：CNA）"></div><p align="center"><em>雨天。（图：CNA）</em></p>
+
+我国12月下半月多数日子的午后预计会下雷阵雨，部分日子的降雨将持续到傍晚，最低气温可降至23摄氏度左右。 新加坡气象署今天（16日）发布文告说，东北季候风情况预计将在12月下半月持续，风向主要来自西北方或东北方。 今年剩余的日子里，有几天可能出现大范围强雷阵雨。全岛大部分地区在12月下半月的总降雨量预计接近长期平均水平。 气温方面，多数日子的最高气温预计介于32至34摄氏度之间，有几天可达35摄氏度左右。部分雨天的最低气温则可降至23摄氏度左右。
+
+气象署回顾过去两周的天气情况时指出，尽管12月上半月多数日子的午后都有雷阵雨，但整体天气仍然炎热，部分原因是降雨主要集中在局部地区。 除了其中一天，其余日子的最高气温都超过34摄氏度，当中有十天更是超过35摄氏度。 巴耶利峇在12月11日录得35.8摄氏度，是这段期间录得的最高气温。 本月5日午后，全岛多个地区下起强雷阵雨，盛港芬维尔巷（Fernvale Lane）当天录得94.4毫米的降雨量，是12月上半月录得的最高单日降雨量。 12月上半月，全岛约三分之二地区的降雨量低于平均水平。其中，榜鹅一带的降雨量比平均水平低74%，南洋道（Nanyang Avenue）一带的降雨量则比平均水平高69%。
+
+標籤：雷阵雨、thundery showers、气温、rainy weather
+
+
+---
+### 前律师涉挪用及骗取客户近17万元 今天面对12项控状
+
+*2026-12-16 14:30｜8world*
+
+摘要：一名前律师涉嫌挪用和骗取客户近17万元的款项，以及在被吊销律师资格后继续提供法律服务，今天（16日）被控上法庭，面对12项控状。
+
+被告涉嫌在2019年11月至2023年5月期间，挪用七名客户委托他保管的超过15万3800元款项，以及欺骗另外两名客户向他支付共1万5000元。
+
+警方提醒公众，只应向注册律师事务所和持有有效执业证书的律师寻求法律服务。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2023/12/08/screenshot_2023-12-08_at_7.33.28_am.png?w=800&ssl=1&quality=75" alt="警察广东民大厦。（图：谷歌地图）"></div><p align="center"><em>警察广东民大厦。（图：谷歌地图）</em></p>
+
+一名前律师涉嫌挪用和骗取客户总额近17万元的款项，以及在被吊销律师资格后继续提供法律服务。他今天（16日）被控上法庭，面对12项控状。 警方今天(16日）发文告表示，被告库马尔（Udeh Kumar S/O Sethuraju，又名S K Kumar）是一名前律师。他因作出虚假陈述误导法庭，以及涉及其他专业失当行为，在2017年3月22日被吊销律师执业资格。 调查显示，被告涉嫌在2019年11月23日到2023年5月23日期间，挪用S K Kumar Law Practice LLP律师事务所七名客户委托他保管的款项，金额超过15万3800元。 调查也显示，被告涉嫌在2023年4月3日到5月18日期间，欺骗律师事务所的两名客户，诱使他们向他支付总额达1万5000元的款项。 针对上述行为，库马尔面对七项刑事失信罪名以及两项欺骗罪名。 此外，他也涉嫌在没有有效执业证书的情况下，为律师事务所的客户草拟法律文件和提供法律意见。库马尔因此也面对三项未经授权辩护律师或事务律师身份执业的罪名。 如果罪名成立，每项刑事失信罪名最高可被判七年监禁、罚款，或两者兼施；每项欺骗罪名最高可被判十年监禁，并须面对罚款；每项未经授权以律师身份执业的罪名则最高可被判六个月监禁、2万5000元罚款，或两者兼施。 警方提醒公众，只应向注册律师事务所和持有有效执业证书的律师寻求法律服务。若有疑问，公众可到 法律服务管制局 （Legal Services Regulatory Authority）网站查询，以确认律师或律师事务所是否已正式注册或获得执业授权。
+
+標籤：新加坡警察部队、前律师、律师、吊销执照、欺骗、律师事务所
+
+
+---
 ### 调高外国车入境费 狮城驻新山总领事：缩小新马车辆成本差距
 
 *2026-12-16 16:14｜8world*
@@ -444,235 +752,7 @@ Healthhub应用程序。（图：保健卫生部）
 
 此外，外国注册货车的货车准证月费将从目前的40元调高至70元。货运业者仍可在新收费生效前，以现有价格购买准证。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
 標籤：马来西亚、VEP、调高、GVP、成本
-
-
----
-### 涉在警队服役期间集体霸凌室友 三男子被判短期拘留及社区服务
-
-*2026-12-16 17:20｜8world*
-
-摘要：三名男子在警察部队服役期间集体霸凌室友，还轮流用下体碰触受害者身体，各被判短期拘留14天，同时须完成社区服务。
-
-短期拘留令属于社区刑罚的一种，最长为14天，目的是让罪犯体验狱中生活，起到阻吓作用，但不会留下犯罪记录。
-
-《8视界新闻网》早前曾报道，警方受询时表示，事发后已展开调查，并立即将三名被告调往行政岗位。三人目前已完成全职国民服役，警方会对他们采取内部处分。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/09/screenshot_2025-10-09_at_4.03.28_pm.png?w=800&ssl=1&quality=75" alt="国家法院。（图：CNA/Koh Wan Ting）"></div>
-
-国家法院。（图：CNA/Koh Wan Ting）
-
-三名男子在警察部队服役期间集体霸凌室友，还轮流用下体碰触受害者身体，各被判短期拘留（Short Detention Order）14天，同时须完成社区服务。
-
-亚洲新闻台CNA报道，三名现年24岁、25岁及26岁的被告，被指在2023年将一名当时21岁的受害者按住，然后轮流用下体碰触受害者身体。
-
-由于法庭颁布禁令，禁止公开被告及受害者的身份及案发地点，因此三名被告的姓名不得公开。
-
-针对按住受害者，三名被告承认一项使用刑事暴力的控状。其中年龄最大的被告，还承认另外几项涉及第二名受害者的类似控状。
-
-根据法庭文件，三人在2023年11月案发时，都是警队的全职国民服役人员，担任实地训练教官。具体地点在法庭文件中已被隐去。
-
-第一名受害者是一名21岁的新加坡永久居民，在2023年4月到11月期间，与三名被告同住一间宿舍。
-
-事发时，受害者正躺在床上玩手机游戏，三人上前按住他的手脚，轮流用私处拍打他的前臂和腿部，让他感到羞耻和恶心。
-
-法庭获悉，三名被告都适合接受短期拘留令。被告代表律师表示，三名男子都对自己的行为感到懊悔，并已深刻反省。
-
-控方则指出，考虑到三名被告当时是警察部队的全职国民服役人员，理应以最高的行为标准及荣誉感履行职责，因此他们所犯的罪行具有一定严重性。
-
-但控方也考虑到三人犯案时的年龄、悔意，以及配合调查的态度，因此三人各被判短期拘留14天。
-
-其中面对较多控状的26岁被告，须在一年内完成80小时的社区服务。另外两人则须在同一期限内各完成60小时的社区服务。
-
-《8视界新闻网》早前曾报道 ，警方受询时表示，事发后已展开调查，并立即将三人调往行政岗位。
-
-三人如今已完成全职国民服役，警方会对他们采取内部处分。
-
-根据我国法律，对他人使用刑事暴力一旦罪成，可被判坐牢最长三个月、罚款最高1500元，或两者兼施。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/10/whatsapp_image_2026-09-10_at_23.56.35.jpeg?w=800&ssl=1&quality=75" alt="三名男子服役期间霸凌室友 警方：将采取内部处分"></div><p align="center"><em>三名男子服役期间霸凌室友 警方：将采取内部处分</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2023/05/26/state_courts.jpg?w=800&ssl=1&quality=75" alt="三名男子服役期间霸凌室友 将受害者按床上用下体碰触"></div><p align="center"><em>三名男子服役期间霸凌室友 将受害者按床上用下体碰触</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-標籤：国民服役、national service、National Service Men、霸凌、短期拘留
-
-
----
-### 经济韧性委员会探讨助马来回教社群拓展就业机会 料未来数月敲定建议
-
-*2026-12-16 15:07｜8world*
-
-摘要：经济韧性委员会正探讨如何协助本地马来回教社群进入增长型行业、提升技能及取得职业晋升，预计未来几个月敲定相关建议。
-
-主管回教事务代部长扎吉哈表示，委员会将结合工会及社区机构的资源，为年轻毕业生和较年长群体提供更多就业和职业发展支持。
-
-除了就业和技能提升，支持孩童也是另一大工作重点，包括鼓励孩童尽早接受学前教育，并确保他们定期上学。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-由惹兰勿刹集选区议员文礼佳和碧山-大巴窑集选区议员安迪领导的经济韧性委员会正探讨如何协助本地马来回教社群进入增长型行业,提升技能，并取得职业晋升。主管回教事务代部长扎吉哈透露，委员会预计将在未来几个月敲定相关建议。接管回教事务近五个月的扎吉哈在接受媒体专访时表示，本地马来回教社群在教育和就业等领域已取得长足进步，但还有更多新机遇能够拓展。扎吉哈说：“议员安迪和文礼佳正着手推进这项工作，工会也积极参与其中。他们将根据相关建议调配资源，探讨如何协助年轻毕业生和较年长群体，以及如何让各个机构，无论是回教社会发展理事会，还是回教专业人士协会或其他机构，能提供更多帮助。”扎吉哈也指出，除了就业和提升技能，另一大工作要务是支持孩童。其中一个重点领域包括鼓励孩童尽早接受学前教育，并确保他们定期上学。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-標籤：扎吉哈、主管回教事务代部长
-
-
----
-### 12月下半月续迎多雨天气 多数日子午后会有雷阵雨
-
-*2026-12-16 16:57｜8world*
-
-摘要：我国12月下半月多数日子的午后预计会下雷阵雨，部分日子的降雨将持续到傍晚，雨天最低气温可降至23摄氏度左右。
-
-气温方面，多数日子的最高气温预计介于32至34摄氏度之间，有几天可达35摄氏度左右。部分雨天的最低气温则可降至23摄氏度左右。
-
-除了其中一天，其余日子的最高气温都超过34摄氏度，当中有十天超过35摄氏度。巴耶利峇在12月11日录得35.8摄氏度，是这段期间的最高气温。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/01/17/2025-01-17_20h02_44.png?w=800&ssl=1&quality=75" alt="雨天。（图：CNA）"></div><p align="center"><em>雨天。（图：CNA）</em></p>
-
-我国12月下半月多数日子的午后预计会下雷阵雨，部分日子的降雨将持续到傍晚，最低气温可降至23摄氏度左右。 新加坡气象署今天（16日）发布文告说，东北季候风情况预计将在12月下半月持续，风向主要来自西北方或东北方。 今年剩余的日子里，有几天可能出现大范围强雷阵雨。全岛大部分地区在12月下半月的总降雨量预计接近长期平均水平。 气温方面，多数日子的最高气温预计介于32至34摄氏度之间，有几天可达35摄氏度左右。部分雨天的最低气温则可降至23摄氏度左右。
-
-气象署回顾过去两周的天气情况时指出，尽管12月上半月多数日子的午后都有雷阵雨，但整体天气仍然炎热，部分原因是降雨主要集中在局部地区。 除了其中一天，其余日子的最高气温都超过34摄氏度，当中有十天更是超过35摄氏度。 巴耶利峇在12月11日录得35.8摄氏度，是这段期间录得的最高气温。 本月5日午后，全岛多个地区下起强雷阵雨，盛港芬维尔巷（Fernvale Lane）当天录得94.4毫米的降雨量，是12月上半月录得的最高单日降雨量。 12月上半月，全岛约三分之二地区的降雨量低于平均水平。其中，榜鹅一带的降雨量比平均水平低74%，南洋道（Nanyang Avenue）一带的降雨量则比平均水平高69%。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
-標籤：雷阵雨、thundery showers、气温、rainy weather
-
-
----
-### 前律师涉挪用及骗取客户近17万元 今天面对12项控状
-
-*2026-12-16 14:30｜8world*
-
-摘要：一名前律师涉嫌挪用和骗取客户近17万元的款项，以及在被吊销律师资格后继续提供法律服务，今天（16日）被控上法庭，面对12项控状。
-
-被告涉嫌在2019年11月至2023年5月期间，挪用七名客户委托他保管的超过15万3800元款项，以及欺骗另外两名客户向他支付共1万5000元。
-
-警方提醒公众，只应向注册律师事务所和持有有效执业证书的律师寻求法律服务。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2023/12/08/screenshot_2023-12-08_at_7.33.28_am.png?w=800&ssl=1&quality=75" alt="警察广东民大厦。（图：谷歌地图）"></div><p align="center"><em>警察广东民大厦。（图：谷歌地图）</em></p>
-
-一名前律师涉嫌挪用和骗取客户总额近17万元的款项，以及在被吊销律师资格后继续提供法律服务。他今天（16日）被控上法庭，面对12项控状。 警方今天(16日）发文告表示，被告库马尔（Udeh Kumar S/O Sethuraju，又名S K Kumar）是一名前律师。他因作出虚假陈述误导法庭，以及涉及其他专业失当行为，在2017年3月22日被吊销律师执业资格。 调查显示，被告涉嫌在2019年11月23日到2023年5月23日期间，挪用S K Kumar Law Practice LLP律师事务所七名客户委托他保管的款项，金额超过15万3800元。 调查也显示，被告涉嫌在2023年4月3日到5月18日期间，欺骗律师事务所的两名客户，诱使他们向他支付总额达1万5000元的款项。 针对上述行为，库马尔面对七项刑事失信罪名以及两项欺骗罪名。 此外，他也涉嫌在没有有效执业证书的情况下，为律师事务所的客户草拟法律文件和提供法律意见。库马尔因此也面对三项未经授权辩护律师或事务律师身份执业的罪名。 如果罪名成立，每项刑事失信罪名最高可被判七年监禁、罚款，或两者兼施；每项欺骗罪名最高可被判十年监禁，并须面对罚款；每项未经授权以律师身份执业的罪名则最高可被判六个月监禁、2万5000元罚款，或两者兼施。 警方提醒公众，只应向注册律师事务所和持有有效执业证书的律师寻求法律服务。若有疑问，公众可到 法律服务管制局 （Legal Services Regulatory Authority）网站查询，以确认律师或律师事务所是否已正式注册或获得执业授权。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-標籤：新加坡警察部队、前律师、律师、吊销执照、欺骗、律师事务所
-
-
----
-### 河川生态园14岁小熊猫Karma健康恶化 以人道方式进行安乐死
-
-*2026-12-16 15:13｜8world*
-
-摘要：万态野生动物世界旗下河川生态园一只14岁小熊猫Karma，上星期因健康状况显著恶化，在兽医及动物护理团队评估后接受人道安乐死。
-
-园方表示，Karma晚年患上视网膜退化症并失去视力，近期食欲和行动能力也明显下降。它生前十分黏人、充满好奇心，尤其喜欢吃葡萄。
-
-园方指出，Karma过去12年来一直由同一护理团队照顾。随着它离世，河川生态园目前有两只小熊猫，分别是今年从台北市立动物园引进的可玥（Ke Yue）和Yaffa。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/screenshot_2026-12-16_151420.png?w=800&ssl=1&quality=75" alt="小熊猫Karma上星期因健康状况显著恶化，在兽医及动物护理团队评估后，以人道方式为它实施安乐死。（图：Instagram/mandaiwildlifereserve）"></div>
-
-小熊猫Karma上星期因健康状况显著恶化，在兽医及动物护理团队评估后，以人道方式为它实施安乐死。（图：Instagram/mandaiwildlifereserve）
-
-万态野生动物世界旗下河川生态园一只14岁的小熊猫Karma，上星期因健康状况显著恶化，在兽医及动物护理团队评估后，以人道方式为它实施安乐死。
-
-万态野生动物世界昨天（15日）在Instagram发文宣布Karma离世的消息，并分享团队与它相处多年的点滴。
-
-园方透露，Karma晚年被诊断患有视网膜退化症，最终失去视力。为了让它保持舒适，护理团队一直尽量它所维持熟悉的生活环境和日常作息。然而，Karma近期健康状况明显恶化，食欲和行动能力都受到影响。
-
-经过兽医及动物护理团队仔细评估后，园方认为Karma已无法继续享有良好的生活品质，因此作出艰难决定，以人道方式为它实施安乐死。
-
-园方也分享Karma生前的性格与习惯，指它年幼时十分黏人，长大后依然充满好奇心。它尤其喜欢吃葡萄，甚至学会先从食物中挑出葡萄来吃。
-
-园方说，Karma在接受日常护理时，总是跟在饲养员身边，好奇地观察他们的工作。尽管晚年失去视力，Karma仍继续探索周围的环境，尽可能维持正常生活。园方形容，它展现出的韧性让护理团队深受启发，并表示Karma是一只特别的小熊猫，在团队心中留下深刻印象。
-
-园方指出，Karma离世对照顾它的团队而言尤其难过。团队过去12年来一直负责照料它，会怀念它温顺、信任人的性格，以及彼此相处的点滴。
-
-虽然Karma离开了河川生态园的大家庭，但《8视界新闻网》早前报道，河川生态园今年迎来两只小熊猫，分别是可玥（Ke Yue）和Yaffa，它们都是来自台北市立动物园。
-
-標籤：新加坡、Singapore、熊猫、karma、河川生态园
-
-
----
-### 防弹少年团粉丝村登场 从互动游戏到美食美妆体验
-
-*2026-12-16 13:07｜黄韵霓*
-
-摘要：韩国人气男团防弹少年团（BTS）的官方粉丝村今天（16日）在圣淘沙名胜世界会议中心登场，吸引本地和海外粉丝到场，活动将持续到22日。
-
-粉丝村设有游乐、美食和美妆三大主题区，包括旋转木马主题装置、拍照专区和官方周边商品快闪店。粉丝也可付费参与组队挑战，结识其他粉丝。
-
-有粉丝对现场体验表示满意，也有人认为额外付费项目太多。粉丝村普通入场费为10元，通过官网购票可获得10元消费券，组队互动游戏现场收费为每人35元。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/ezgif.com-gif-maker_3.gif?w=800&ssl=1&quality=1" alt="防弹少年团官方粉丝村。（图：吕思娴、黄韵霓）"></div>
-
-防弹少年团官方粉丝村。（图：吕思娴、黄韵霓）
-
-韩国人气男团防弹少年团（BTS）的官方粉丝村今天（16日）在圣淘沙名胜世界会议中心登场，吸引本地和海外粉丝到场。有粉丝对活动体验表示满意，也有人认为额外付费的项目太多。
-
-防弹少年团将在本月17日、19日、20日和22日，在我国国家体育场举行四场演唱会，门票已售罄。
-
-新加坡是防弹少年团主题活动BTS THE CITY ARIRANG在东南亚的首站，也是今年在东南亚的唯一一站。官方粉丝村是系列活动之一，将开放到下星期二（22日）。
-
-走进粉丝村，首先映入眼帘的是迎宾隧道。现场设有旋转木马主题装置和拍照专区，旋转木马也会在特定时段呈现灯光秀。
-
-粉丝可额外付费参与互动游戏，组队完成四项挑战，考验团队的默契和合作能力，并在过程中结识其他粉丝。
-
-圣淘沙名胜世界一站式活动商务拓展高级总监黄佳伟表示，粉丝村的设计理念是促进人与人之间的交流。
-
-他说，防弹少年团的粉丝遍布全球，主办方希望通过活动，让来自不同国家、使用不同语言的粉丝聚在一起交流，留下难忘回忆。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/whatsapp_image_2026-12-16_at_12.53.46_pm_8.jpeg?w=800&ssl=1&quality=75" alt="（图：黄韵霓）"></div><p align="center"><em>（图：黄韵霓）</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/whatsapp_image_2026-12-16_at_1.10.09_pm_0.jpeg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/whatsapp_image_2026-12-16_at_12.53.46_pm_10.jpeg?w=800&ssl=1&quality=75" alt="互动游戏环节。（图：黄韵霓）"></div><p align="center"><em>互动游戏环节。（图：黄韵霓）</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/hero_image_-_2026-12-16t130448.440.jpg?w=800&ssl=1&quality=75" alt="互动游戏环节。（图：吕思娴）"></div><p align="center"><em>互动游戏环节。（图：吕思娴）</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/whatsapp_image_2026-12-16_at_12.53.46_pm_11.jpeg?w=800&ssl=1&quality=75" alt="互动游戏环节之默契大考验。（图：黄韵霓）"></div><p align="center"><em>互动游戏环节之默契大考验。（图：黄韵霓）</em></p>
-
-粉丝村开放首日就吸引不少本地及海外粉丝到场。不少粉丝对整体体验表示满意，但也有人认为额外付费项目太多，花费不菲。 来自菲律宾的Jovelyn和母亲一同前来体验粉丝村。她表示，现场环境舒适，也方便粉丝集中选购官方周边商品。
-
-本地粉丝Alia则和朋友一起来到粉丝村。她认为，现场空间宽敞，相比她曾在国外到访的粉丝村，这里的整体氛围更好。
-
-不过，来自香港的粉丝杨舒婷指出，虽然已经支付入场费，但大部分体验项目仍须另外付费。她认为，如果收费能降低，整体体验会更好。
-
-粉丝村的普通入场费为10元，通过官网购票可获得10元消费券。组队互动游戏的现场收费为每人35元。
-
-標籤：BTS、防弹少年团、粉丝村、Fan village
 
 
 ---
@@ -692,7 +772,7 @@ Healthhub应用程序。（图：保健卫生部）
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fmalaysia.jpg%3Fitok%3DutrncvDP&q=75" alt="马国内政部长赛夫丁纳苏申表示，在过去五年有超过5万8000人放弃马国公民权 。（图: 东方日报）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/malaysia.jpg?w=800&ssl=1&quality=75" alt="马国内政部长赛夫丁纳苏申表示，在过去五年有超过5万8000人放弃马国公民权 。（图: 东方日报）"></div>
 
 马国内政部长赛夫丁纳苏申表示，在过去五年有超过5万8000人放弃马国公民权 。（图: 东方日报）
 
@@ -734,7 +814,7 @@ Healthhub应用程序。（图：保健卫生部）
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fgamble.jpg%3Fitok%3DTQ893PxW&q=75" alt="印度尼西亚很多丈夫沉迷网络赌博。（图: CNA)"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/gamble.jpg?w=800&ssl=1&quality=75" alt="印度尼西亚很多丈夫沉迷网络赌博。（图: CNA)"></div>
 
 印度尼西亚很多丈夫沉迷网络赌博。（图: CNA)
 
@@ -782,7 +862,7 @@ Healthhub应用程序。（图：保健卫生部）
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fjessica_lacini_eu_most_wanted_facebook.png%3Fitok%3D9sc5RXnl&q=75" alt="44岁的兰奇尼（Jessica Lancini）。（图：Facebook/EU Most Wanted）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/jessica_lacini_eu_most_wanted_facebook.png?w=800&ssl=1&quality=75" alt="44岁的兰奇尼（Jessica Lancini）。（图：Facebook/EU Most Wanted）"></div>
 
 44岁的兰奇尼（Jessica Lancini）。（图：Facebook/EU Most Wanted）
 
@@ -826,7 +906,7 @@ Healthhub应用程序。（图：保健卫生部）
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fumno.jpg%3Fitok%3DAyj1n_hW&q=75" alt="巫统最高理事会昨晚（15日）召开会议后，临时取消原定举行的记者会。（图：东方日报）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/umno.jpg?w=800&ssl=1&quality=75" alt="巫统最高理事会昨晚（15日）召开会议后，临时取消原定举行的记者会。（图：东方日报）"></div>
 
 巫统最高理事会昨晚（15日）召开会议后，临时取消原定举行的记者会。（图：东方日报）
 
@@ -862,7 +942,7 @@ Healthhub应用程序。（图：保健卫生部）
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Findonesia_police.jpg%3Fitok%3DQnIZN4-R&q=75" alt="前国家警察总长里斯提约（Listyo）正坐在拘留设施内的牢房里。（图：雅加达环球报）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/indonesia_police.jpg?w=800&ssl=1&quality=75" alt="前国家警察总长里斯提约（Listyo）正坐在拘留设施内的牢房里。（图：雅加达环球报）"></div>
 
 前国家警察总长里斯提约（Listyo）正坐在拘留设施内的牢房里。（图：雅加达环球报）
 
@@ -894,7 +974,7 @@ Healthhub应用程序。（图：保健卫生部）
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fweb_4.png%3Fitok%3DfO9BpJJe&q=75" alt="马国茶餐室选择恢复现金交易。（图：星洲日报）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/web_4.png?w=800&ssl=1&quality=75" alt="马国茶餐室选择恢复现金交易。（图：星洲日报）"></div>
 
 马国茶餐室选择恢复现金交易。（图：星洲日报）
 
@@ -930,7 +1010,7 @@ Healthhub应用程序。（图：保健卫生部）
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fimage-5bf7d386.jpg%3Fitok%3D3GKrHFkb&q=75" alt="峇淡中心国际渡轮码头。（图：安塔拉通讯社）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/image-5bf7d386.jpg?w=800&ssl=1&quality=75" alt="峇淡中心国际渡轮码头。（图：安塔拉通讯社）"></div>
 
 峇淡中心国际渡轮码头。（图：安塔拉通讯社）
 
@@ -968,7 +1048,7 @@ Healthhub应用程序。（图：保健卫生部）
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F09%2Fwhatsapp-image-2026-11-09-at-10.21.25-pm.jpeg%3Fitok%3Dn_WVtQht&q=75" alt="新柔长堤。（图：叶衍娴）"></div><p align="center"><em>新柔长堤。（图：叶衍娴）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/09/whatsapp-image-2026-11-09-at-10.21.25-pm.jpeg?w=800&ssl=1&quality=75" alt="新柔长堤。（图：叶衍娴）"></div><p align="center"><em>新柔长堤。（图：叶衍娴）</em></p>
 
 万名在新加坡工作的马国人，通过自愿缴纳公积金的方式，持续累积退休储蓄。
 
@@ -998,7 +1078,7 @@ Healthhub应用程序。（图：保健卫生部）
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F27%2F2025-10-27_15h21_25.png%3Fitok%3DWhLASisL&q=75" alt="泰国王太后诗丽吉逝世。（图：法新社）"></div><p align="center"><em>泰国王太后诗丽吉逝世。（图：法新社）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/27/2025-10-27_15h21_25.png?w=800&ssl=1&quality=75" alt="泰国王太后诗丽吉逝世。（图：法新社）"></div><p align="center"><em>泰国王太后诗丽吉逝世。（图：法新社）</em></p>
 
 泰国已故王太后诗丽吉的火葬典礼明天（16日）在曼谷举行，来自15个国家的王室成员和政府高官将出席，包括我国副总理颜金勇。
 
@@ -1088,7 +1168,7 @@ Healthhub应用程序。（图：保健卫生部）
 
 美国也已推出与之竞争的倡议。路透社今年8月曾报道，特朗普政府正准备告知各国，不得同时参与美中两国主导的倡议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1612g20b.jpg%3Fitok%3D0kLa8eUt&q=75" alt="在二十国集团领导人峰会首日晚宴上，特朗普、习近平和德国总理默茨在波切利表演结束后鼓掌致意。（图：路透社）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1612g20b.jpg?w=800&ssl=1&quality=75" alt="在二十国集团领导人峰会首日晚宴上，特朗普、习近平和德国总理默茨在波切利表演结束后鼓掌致意。（图：路透社）"></div>
 
 在二十国集团领导人峰会首日晚宴上，特朗普、习近平和德国总理默茨在波切利表演结束后鼓掌致意。（图：路透社）
 
@@ -1144,7 +1224,7 @@ Healthhub应用程序。（图：保健卫生部）
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fscreenshot_2026-12-16_165044.png%3Fitok%3Dj5bGRJJo&q=75" alt="朝鲜发射不明飞行物的相关新闻。（图：法新社）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/screenshot_2026-12-16_165044.png?w=800&ssl=1&quality=75" alt="朝鲜发射不明飞行物的相关新闻。（图：法新社）"></div>
 
 朝鲜发射不明飞行物的相关新闻。（图：法新社）
 
@@ -1322,16 +1402,6 @@ NIB、Origin、新南威尔士州TAFE NSW及两家零售商均披露资料外泄
 
 
 ---
-### 习近平与特朗普交换意见 为多项议题达成共识
-
-*2026-12-16 12:58｜8world*
-
-据报道，美国总统特朗普表示，美国愿意向中国出口更多晶片，双方同意在晶片领域开展合作，实现互利共赢。《新华社》报道，习近平在迈阿密应邀出席特朗普举行的晚宴，两国元首就中美关系及共同关心的问题深入交换意见，达成重要共识。在台湾问题方面，特朗普表示美方对台政策不变，不支持台湾地区领导人的想法和举动。两国元首还就日本、朝鲜半岛问题交换了意见。报道说，习近平感谢特朗普的热情友好接待。他指出，今年是中美关系历史性、标志性的一年。他同特朗普四次会晤，共同引领双方积极探索中美两个大国正确相处之道，确立了基于尊重、公平、对等的建设性战略稳定关系新定位。习近平说，双方要坚持建设性战略稳定关系定位不动摇，尊重彼此核心利益和重大关切，继续把稳中美关系这艘大船的航向。特朗普则形容习近平是伟大的领导人，并表示，两人相互理解、相互尊重。他愿意同习近平保持密切交往，就美中关系重大问题坦诚深入沟通，促进两国战略稳定关系不断发展。
-
-標籤：特朗普、习近平、Donald Trump、xijinping、America、China
-
-
----
 ### 涉通过新加坡公司掩饰陆资经营电商平台 台检起诉两人三公司
 
 *2026-12-16 15:55｜8world*
@@ -1346,7 +1416,7 @@ NIB、Origin、新南威尔士州TAFE NSW及两家零售商均披露资料外泄
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/taiwan.jpg?w=800&ssl=1&quality=75" alt="台湾商线科技前总经理叶力维涉嫌违反《两岸人民关系条例》案遭起诉。（图：ETtoday新闻云）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Ftaiwan.jpg%3Fitok%3D-_5QsNbH&q=75" alt="台湾商线科技前总经理叶力维涉嫌违反《两岸人民关系条例》案遭起诉。（图：ETtoday新闻云）"></div>
 
 台湾商线科技前总经理叶力维涉嫌违反《两岸人民关系条例》案遭起诉。（图：ETtoday新闻云）
 
@@ -1384,7 +1454,7 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fimage.png%3Fitok%3Diput5b4Q&q=75" alt="中国河北一名35岁男子赴泰国洽谈业务后失联半个月，至今下落不明。（图：香港01）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/image.png?w=800&ssl=1&quality=75" alt="中国河北一名35岁男子赴泰国洽谈业务后失联半个月，至今下落不明。（图：香港01）"></div>
 
 中国河北一名35岁男子赴泰国洽谈业务后失联半个月，至今下落不明。（图：香港01）
 
@@ -1424,7 +1494,7 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fp2iq6wu73rp2dnq6wrc2bg6gxe.jpg%3Fitok%3DLWbvKeLS&q=75" alt="示意图。（图：路透社）"></div><p align="center"><em>示意图。（图：路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/p2iq6wu73rp2dnq6wrc2bg6gxe.jpg?w=800&ssl=1&quality=75" alt="示意图。（图：路透社）"></div><p align="center"><em>示意图。（图：路透社）</em></p>
 
 香港黄金交易所计划在荃湾设立容量达500吨的黄金仓库，并建议政府在北部都会区发展黄金产业园区，提升竞争力。
 
@@ -1454,7 +1524,7 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fweb_2.png%3Fitok%3DlOBc7tRH&q=75" alt="上海副市长卢山及其他中国大陆官员罕见访问台湾。（图：法新社）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/web_2.png?w=800&ssl=1&quality=75" alt="上海副市长卢山及其他中国大陆官员罕见访问台湾。（图：法新社）"></div>
 
 上海副市长卢山及其他中国大陆官员罕见访问台湾。（图：法新社）
 
@@ -1502,7 +1572,7 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fimage-3c77fe7e.jpg%3Fitok%3DrsHIx0Xx&q=75" alt="台湾国民党党主席郑丽文。（图：TVBS新闻）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/image-3c77fe7e.jpg?w=800&ssl=1&quality=75" alt="台湾国民党党主席郑丽文。（图：TVBS新闻）"></div>
 
 台湾国民党党主席郑丽文。（图：TVBS新闻）
 
@@ -1536,7 +1606,7 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fscreenshot_2026-12-15_144225.png%3Fitok%3Dc3NEQhaT&q=75" alt="被判谋杀罪成、终身监禁的蔡天凤前家翁邝球（中）不服裁决，已提出上诉。（图：星岛头条）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/screenshot_2026-12-15_144225.png?w=800&ssl=1&quality=75" alt="被判谋杀罪成、终身监禁的蔡天凤前家翁邝球（中）不服裁决，已提出上诉。（图：星岛头条）"></div>
 
 被判谋杀罪成、终身监禁的蔡天凤前家翁邝球（中）不服裁决，已提出上诉。（图：星岛头条）
 
@@ -1568,7 +1638,7 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fyellow_syringe_and_play_button_centered.png%3Fitok%3DtAFwZsnv&q=75" alt="中国一名体重不到50公斤的女子向朋友购买 “减肥针“，自行加倍剂量注射。（图：潇湘晨报）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/yellow_syringe_and_play_button_centered.png?w=800&ssl=1&quality=75" alt="中国一名体重不到50公斤的女子向朋友购买 “减肥针“，自行加倍剂量注射。（图：潇湘晨报）"></div>
 
 中国一名体重不到50公斤的女子向朋友购买 “减肥针“，自行加倍剂量注射。（图：潇湘晨报）
 
@@ -1620,7 +1690,7 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F1412hk.jpeg%3Fitok%3DnegbyaaH&q=75" alt="爆炸发生后，工厦严重受损，其中一名女伤者被送院抢救。（图：香港01）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/1412hk.jpeg?w=800&ssl=1&quality=75" alt="爆炸发生后，工厦严重受损，其中一名女伤者被送院抢救。（图：香港01）"></div>
 
 爆炸发生后，工厦严重受损，其中一名女伤者被送院抢救。（图：香港01）
 
@@ -1644,7 +1714,7 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F1c886d13-1224-443c-beef-d688ee916b48.png%3Fitok%3DHKRY5r2x&q=75" alt="（示意图：iStock)"></div><p align="center"><em>（示意图：iStock)</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/1c886d13-1224-443c-beef-d688ee916b48.png?w=800&ssl=1&quality=75" alt="（示意图：iStock)"></div><p align="center"><em>（示意图：iStock)</em></p>
 
 中国一名男子年轻时入狱，出狱后与妻子离婚，三十多年来未抚养子女，如今中风瘫痪，起诉三名子女要求支付赡养费，法院最终判每人每月支付800元人民币（约148新元）。
 
@@ -1676,7 +1746,7 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fimage_20261214171315_306_2.jpg%3Fitok%3DJMrrzWDc&q=75" alt="中国富裕消费者已逐渐减少购买欧洲奢侈品牌。（图：iStock）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/image_20261214171315_306_2.jpg?w=800&ssl=1&quality=75" alt="中国富裕消费者已逐渐减少购买欧洲奢侈品牌。（图：iStock）"></div>
 
 中国富裕消费者已逐渐减少购买欧洲奢侈品牌。（图：iStock）
 
@@ -1722,7 +1792,7 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fistock-chips.jpg%3Fitok%3DpwZu900j&q=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/istock-chips.jpg?w=800&ssl=1&quality=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 据报道，美国收紧对东南亚地区的先进晶片出口，使得从本区域数据中心兴建热潮中获益的银行业者，开始担忧融资交易将放缓。
 
@@ -1741,31 +1811,3 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 她指出，系统性风险可能有限，但银行将面临融资交易减少及手续费收入下滑的冲击，而数据中心业务对业绩的巨大贡献，短期内恐怕难以完全由其他业务填补。
 
 標籤：华侨银行、星展银行、大华银行、晶片出口
-
-
----
-### 英伟达股价报119.18美元 较历史高峰跌逾半
-
-*2026-12-16 09:18｜8world*
-
-摘要：英伟达股价15日收报119.18美元，已较10月初高点累计下跌逾半，市值缩水近2万9000亿美元。
-
-跌势发生在首席执行官黄仁勋卷入婚外情和疑似间谍风波后，他将面对新一轮国会听证会。
-
-《纽约时报》称黄仁勋在闭门听证会承认与更多外籍女子有染；路透社称暂无法证实，分析师认为他续任可能性降低。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F02%2F2026-11-30t120005z_1481051699_rc2guoay3swr_rtrmadp_3_nvidia-ceo-compliance.jpg%3Fitok%3DW0ODCY3s&q=75" alt="美国科技公司英伟达。（图：路透社）"></div><p align="center"><em>美国科技公司英伟达。（图：路透社）</em></p>
-
-自首席执行官黄仁勋卷入婚外情和疑似间谍风波以来，晶片巨头英伟达的股价已从历史高峰，累计下跌超过一半。
-
-华尔街股市昨天（15日）闭市时，英伟达股价报119.18美元，已不足10月初达到的高峰的一半，市值累计缩水了近2万9000亿美元。
-
-《纽约时报》引述知情人士的消息说，黄仁勋在上一轮的闭门听证会上承认，同更多外籍女子有染，其中包括一名台湾人。不过，《路透社》报道，目前还无法证实这个消息。
-
-有分析师认为，黄仁勋继续担任英伟达首席执行官的可能性正日益降低。
-
-標籤：英伟达、NVIDIA、股价、shares

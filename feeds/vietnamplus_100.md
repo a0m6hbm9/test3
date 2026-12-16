@@ -1,8 +1,36 @@
+### 《互惠、公平和平衡贸易协定》：保持出口市场份额 促进体制改革
+
+*2026-12-16 15:55｜更新：2026-12-16 16:43｜Vietnam+ (VietnamPlus)*
+
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt_-jk0GQ6uFaonke8dpd0JnNGAPrOPMuHxEaeNJoW5amvz5ZMtFikYpkj3lXtTXe15ovRMW8GGyoA3-gJ8bvOSQXCIsQAGnJLJ5QbdLo6UbCBnwWPAuDp_W7zGc2oaAIZBVQdemaG1Kt3_OwcpKXJNvLS7_-msyf3I078w632Fe0oXBcGclguDNzam-04wfvJw/vnanet_potal-viet-nam-hoa-ky-30-nam-vuot-qua-khac-biet-cung-co-quan-he-doi-tac-chien-luoc-toan-dien-8134901.jpg.webp?w=800&ssl=1&quality=75"></div>
+
+越通社河内——在全球贸易依然充满不确定性的背景下，越南与美国结束《互惠、公平和平衡贸易协定》（ART）谈判的意义已超越一份双边贸易协定的范畴。这一成果不仅有助于巩固两国经贸关系、为越南商品继续进入美国市场、保持市场存在提供更多基础，同时也提出了平衡贸易利益、改善营商环境以及提升越南在全球供应链中地位的要求。 河内国家大学下属经济大学专家黎光明博士认为，如果说提升为全面战略伙伴关系构建了政治与外交框架，那么ART正是从经济层面将这一框架落到实处的体制支柱。 《越美双边贸易协定》（BTA）实施25年来，两国贸易规模仅在2026年前11个月便已突破2000亿美元，亟需一套更加现代和相匹配的新“规则”。ART的核心作用在于推动越美经贸关系从规模扩张型增长转向更加稳定、平衡和可持续的发展。该协定不仅有助于破解结构性问题、降低关税政策的不确定性，还为数字贸易、知识产权和经济安全等新兴领域提供了明确的法律框架，为两国企业安心开展长期合作、将政治承诺转化为实质性贸易与投资奠定坚实基础。 与全球最大经济体达成一项具有平衡性的贸易协定释放出三点鲜明信号。首先，在国际地位方面，越南彰显了自身作为战略伙伴、负责任的国家以及全球供应链中值得信赖的一环的地位，具备在平等互利基础上开展对话的实力。其次，谈及谈判能力方面，在国际贸易环境复杂多变的背景下，完成一项全面协定谈判充分展现了越南的实力、主动精神以及日益专业的对外开放与融合水平。 此外，对投资界而言，ART释放出越南营商环境透明、日益贴近最高国际标准的积极信号。随着关税风险逐步化解，结合越南担任2027年APEC东道主带来的吸引力，高质量外商直接投资（FDI）将获得充足催化剂，加快到位进度并扩大生产规模。 越南工贸部工业和贸易信息中心原副主任黎国方认为，结束ART谈判为越南与这一最重要、规模最大的出口市场维持经贸关系提供了有力支撑。 目前，美国在越南出口总额中占据重要比重。另一方面，ART也有望通过扩大自美商品进口活动，为改善双边贸易平衡注入新动力。特别是在越共中央总书记、国家主席苏林赴美出席二十国集团（G20）领导人峰会期间，越南与美国合作伙伴签署了多项商业合同。 不仅局限于进出口关系，履行ART中的各项承诺还将成为推动体制改革、改善营商环境和完善透明化法律体系的重要动力，助力企业提升合规能力、增强贸易活动透明度，从而更好满足国际市场的标准和要求。 另一大机遇在于有望提升越南在全球供应链中的位次，为企业加大投资力度、提高生产能力并更深入融入全球价值链创造有利条件。 黎国方强调，在众多国家均希望与美国开展贸易谈判的背景下，越南正积极发挥主动性与桥梁连接作用，有力推动谈判进程。 除技术层级和部长级谈判外，越南工贸部还同外交部及相关部门紧密配合，开展高层外交与沟通协调，共同促进谈判进程。 从与美国开展谈判的实践中，越南得出的更深层次启示在于必须坚定不移实施进出口市场多元化战略。特别是企业界必须成为这一进程中的先锋力量，灵活适应全球贸易格局的各类变化。（完）
+
+標籤：互惠、公平和平衡贸易协定、出口市场、体制改革、越美、融入国际、民营经济、美国、CPTPP、NQ 59
+
+
+---
+### 越南内务部与国际伙伴举行政策对话
+
+*2026-12-16 15:20｜更新：2026-12-16 16:08｜Vietnam+ (VietnamPlus)*
+
+越通社河内——以“加强国际合作，推动数字时代现代治理、高效劳动力市场和包容性发展”为主题的2026年越南内务部与国际伙伴政策对话会于16日上午举行。 会议由内务部副部长武战胜主持，联合国常驻越南协调员波琳·塔梅西斯(Pauline Tamesis)及国内外100余名代表通过线上线下方式参会。 此次对话旨在加强内务部与国际组织、发展伙伴、外交机构、企业协会及国际专家的政策交流，推动越南内务领域改革发展重点与国际经验、专业知识及资源有效对接，探索新阶段务实合作机遇。 武战胜表示，2026年是越南落实越共十四大决议和2026—2030年经济社会发展五年规划的开局之年。新发展阶段对完善体制、深化机构改革、创新国家治理方式，以及推动科技创新和数字化转型提出了更高要求。 他指出，随着机构调整、治理方式改革、进一步下放管理权限和两级地方政府模式的实施，国家行政体系正经历深刻变化。在劳动就业领域，提高就业质量、劳动生产率和劳动者技能，增强其适应能力等十分重要。为此，越南需要完善制度和政策执行机制，建设专业化、现代化、廉洁高效、服务人民和企业的公务体系，同时培养适应市场变化的高素质人才。 在科技、人工智能和数字化转型加速发展的背景下，借鉴国际先进治理经验并结合越南实际加以运用，将有助于提高政策质量和国家治理效能。 联合国驻越南协调员宝琳·塔梅西斯表示，多年来，联合国系统一直在行政改革、公共服务改善和地方治理现代化；促进体面就业和包容性劳动力市场，涵盖技能培训、市场信息、社会保险及安全、公平的劳务移民；推动性别平等和青年发展，鼓励妇女和青年积极参与改革进程等三个领域支持越南内务部工作。 她高度评价越南内务部积极借鉴国际经验、结合本国实际推进改革的做法，并指出，2027—2031年新一轮合作框架将重点关注建设现代化、数字化、值得信赖的治理体系；打造适应人工智能时代的劳动力市场；促进包容性发展三个方向。
+
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/O5BReVH7NCsaZPGDEgQwp32xabtTbDtnp9ERgt4NBLCNbk1oEieB5oJxiRdEPvuQ23w-h6Ms6OmHzl-3nIfiHtIhX0CADBy9UM4s_nxmKMMnyfeP2Kc93Fk_PQcjesTpNYpr1noK_cwJBAyfjcvznA/vnanet_potal-bo-noi-vu-doi-thoai-voi-cac-doi-tac-quoc-te-nam-2026-9223482.jpg.avif?w=800&ssl=1&quality=75" alt="vnanet_potal-bo-noi-vu-doi-thoai-voi-cac-doi-tac-quoc-te-nam-2026-9223482.jpg"></div><p align="center"><em>vnanet_potal-bo-noi-vu-doi-thoai-voi-cac-doi-tac-quoc-te-nam-2026-9223482.jpg</em></p>
+
+内务部副部长武战胜主持，联合国常驻越南协调员波琳·塔梅西斯(Pauline Tamesis) 主持会议 图自越通社
+
+她强调，数字化转型应使公共服务更加便捷、高效，惠及包括偏远地区在内的所有民众，同时保障个人数据和公民权利。目前，越南仍有63%的劳动者 属非正规就业 。加强技能培训、社会保障和劳动力市场数据建设，将有助于提高劳动生产率，推动越南实现2045年成为高收入国家的目标。 会上，内务部介绍了2026年重点工作成果及2027—2030年发展方向，并通报了国际合作与国际融入情况。各发展伙伴则围绕联合国驻越南机构2027—2031年合作方向、劳动领域制度建设、国际融入、移民治理、人类发展、性别平等以及妇女和青年经济赋权等议题交换意见。 与会各方还讨论了越澳双边发展合作、技能培训、气候变化适应及2027年亚太经合组织（APEC）会议相关合作倡议，探讨如何将越南发展需求与各伙伴的优势和支持能力相结合，推动务实合作项目落地。 会议期间举行了两场专题讨论，分别聚焦数字化转型和机构改革背景下的公共治理效能提升以及可持续、包容性劳动力市场建设。 与会代表围绕公共治理现代化、行政改革和服务效能提升交流经验，探讨推动治理方式从注重程序转向更加注重实际成效和服务质量。同时，会议重点讨论了人工智能对劳动力市场的影响及其带来的机遇与挑战，以及如何通过政策创新、人才培养和提高劳动生产率，增强劳动者适应技术变革的能力。(完)
+
+標籤：越南、国际合作、内务部、政策对话、数字化转型、公共治理、行政改革、劳动力市场、包容性发展、人工智能
+
+
+---
 ### 2026年越南农林水产品出口超额完成目标达750亿美元
 
 *2026-12-16 15:31｜更新：2026-12-16 15:43｜Vietnam+ (VietnamPlus)*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt8uCNQyXpkTywpoO_vmzOn2OVnMfaweImXjMHgPhPGhtrRceJ1b9h2HHIKMur8cYiSO6G2YEHLYVKIG4ZDdLsHRM8Z3cBPNHVDF5HkhhwET-HaWR0mdM56FSCNfQk_BN3oqWJMSNG1AudrJgg1ldZSE%2Fvnanet_potal-buoi-da-xanh-xuat-khau-chinh-ngach-vao-thi-truong-australia-8699769.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt8uCNQyXpkTywpoO_vmzOn2OVnMfaweImXjMHgPhPGhtrRceJ1b9h2HHIKMur8cYiSO6G2YEHLYVKIG4ZDdLsHRM8Z3cBPNHVDF5HkhhwET-HaWR0mdM56FSCNfQk_BN3oqWJMSNG1AudrJgg1ldZSE/vnanet_potal-buoi-da-xanh-xuat-khau-chinh-ngach-vao-thi-truong-australia-8699769.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 越通社河内——据越南农业与环境部消息，2026年越南农林水产品出口额预计达750亿美元，超过742亿美元的既定目标；贸易顺差超过210亿美元。多个农林水产品行业出口额创新高，超额完成既定目标，体现出越南农业生产和市场应对国际贸易波动的适应能力。
 
@@ -12,31 +40,69 @@
 
 
 ---
-### 推动文化产业和旅游业发展的数字平台与创新举措
+### 越南评估报告股份公司公布2026年全国最具大型企业吸引力十个省市榜单
 
-*2026-12-16 15:25｜Vietnam+ (VietnamPlus)*
+*2026-12-16 20:02｜更新：2026-12-16 20:22｜Vietnam+ (VietnamPlus)*
 
-数字平台与创新举措的发布，旨在推动文化产业和旅游业数字生态系统建设，拓展市场空间，提升产业价值，宣传推广越南国家形象和越南人民风貌。
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8hkH-WqTljTBnnWk8Ci4gfjX4MmamxtE720uQJ1IEL57w/vnanet_cai-mep.jpg.webp?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F3gKAfAVw-DtKLT3vQZxV-cHtbPmcuLmZaSzd8Eur1XjlGTLs4XmXrk5rZShaUEyuTm4PQUknumJGTy224W4iKyX9UiQNnoPaT6DNl2bXk-tutivicRVDk3mVIirxi-5PaNM6gI7GOlfbpmcszzPFQw%2F90a0-nbae18dt-top-10-91ibbc4e1bfn-lbd-tb0bbe1a5t-thbae19bi-dbbc3c3c4e19bi.png.avif&q=75" alt="岘港入选全球十大圣诞与新年理想旅游目的地"></div>
+越通社河内——越南评估报告股份公司（Vietnam Report）12月16日公布2026年全国最具大型企业吸引力十个省市榜单，包括富寿、广宁、河内、海防、兴安、宁平、岘港、同奈、西宁和胡志明市。这10个地方的2026年地区生产总值（GRDP）增速预计均达两位数，前11个月新批和增资外商直接投资（FDI）注册总额约达316亿美元。 该研究基于三大类标准：2022—2026年期间入选越南最大企业500强榜单（VNR500）企业的集聚程度；2026年投资环境及吸引外资能力；对国家经济增长的贡献度。 据越南评估报告股份公司报告，2026年是2026—2030年经济社会发展阶段的开局之年，年均国内生产总值（GDP）增长目标设定为10%以上。世界银行预测，2026年越南GDP增速有望达9.2%，创近三十年来新高。2026年前9个月，外资企业出口额增长29.3%，而国内企业仅增长7.3%。这一差距凸显出激发内生动力的迫切要求，其中大型企业在培育供应商网络和推动创新方面发挥核心引领作用。 越南评估报告股份公司总经理武登荣表示，集聚在上述10个地方的VNR500企业占比已从2007年的82.4%升至2026年的87.8%。 胡志明市和河内继续发挥双引擎作用。胡志明市共有252家企业入选VNR500，前11个月吸引外资161.2亿美元，全年GRDP预计增长10.12%。河内共有221家企业入选VNR500，GRDP预计增长10.26%，连续第四年位居全国地方创新指数（PII）榜首。 随着行政机构不断完善，战略交通基础设施、国际金融中心及自由贸易区正重塑各地方的优势格局。广宁以13.19%的GRDP预计增速领跑。海防增长12.48%、兴安增长11.56%、宁平增长11.40%、岘港增长11.29%、同奈增长11.13%、西宁增长10.62%、富寿增长10.14%等。 报告同时指出，富寿、广宁、海防和岘港跻身省级竞争力指数（PCI）2.0经济治理质量最佳前五名。为实现2026—2030年阶段两位数增长目标，各地方需缩短从投资承诺到实际投产的周期，疏通行政审批、能源、基础设施和人力资源瓶颈，并推动大型企业与本土供应商建立深度联结。（完）
+
+標籤：越南评估报告股份公司、大型企业、吸引力、十个省市、外商直接投资、Kinh tế tư nhân、NQ 68
+
+
+---
+### 2026年前11个月越南吸引外资注册总额达 581.1 亿美元
+
+*2026-12-16 07:30｜Vietnam+ (VietnamPlus)*
+
+2026年前11个月越南吸引外资注册总额达 581.1 亿美元，其中实际到位资金预计达268亿美元，同比增长13.6%。
+
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/3gKAfAVw-DtKLT3vQZxV-cHtbPmcuLmZaSzd8Eur1XjlGTLs4XmXrk5rZShaUEyuTm4PQUknumJGTy224W4iKyX9UiQNnoPaT6DNl2bXk-tutivicRVDk3mVIirxi-5PaNM6gI7GOlfbpmcszzPFQw/90a0-nbae18dt-top-10-91ibbc4e1bfn-lbd-tb0bbe1a5t-thbae19bi-dbbc3c3c4e19bi.png.avif?w=800&ssl=1&quality=75" alt="岘港入选全球十大圣诞与新年理想旅游目的地"></div>
 
 岘港入选全球十大圣诞与新年理想旅游目的地
 
 国际旅游杂志《孤独星球》（Lonely Planet）将岘港列为圣诞至新年前夕期间全球十大最佳旅游目的地之一，排名第四。该市凭借其海滨风光与山地景观的和谐交融、地道美食，以及邻近多处联合国教科文组织世界遗产的地理优势而备受推崇。岘港跻身《孤独星球》年终假期推荐目的地榜单第四位，进一步彰显了这座城市在国际旅游版图上日益增长的吸引力。
 
-標籤：数字化转型、旅游
+標籤：吸引外资、FDI
 
 
 ---
-### 美国—东盟商务理事会欢迎越美贸易谈判取得进展
+### 胡志明市在吸引外商直接投资方面实现突破
 
-*2026-12-16 14:27｜更新：2026-12-16 14:32｜Vietnam+ (VietnamPlus)*
+*2026-12-16 01:23｜Vietnam+ (VietnamPlus)*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt_y8E0NUSUXz_ea2tXmFSjTwrUaLlRU94GNZu9DejXJGcvzYM1h6uBEwuPsR_7hfhZyl54hEChufyaMU7aeXklsMGhkVWBd9BeN1_4uu9E4tCS71VazmNc5Ujmyv-ECX_GBXUlanH5THGPslfffWSoQYaasko347BLNBeMnxbpmv%2Fvnanet_potal-viet-nam-va-hoa-ky-ky-tuyen-bo-chung-hoan-tat-dam-phan-hiep-dinh-thuong-mai-art-9220478.jpg.webp&q=75"></div>
+越通社河内——2026年全年注册外资总额预计达220亿美元，为原定计划的两倍，胡志明市继续在全国吸引外商直接投资（FDI）方面保持领跑地位。外资流向主要集中在海港基础设施、半导体、数据中心及国际金融等关键领域。 外资向战略基础设施和高新技术领域加速转移 根据胡志明市人民委员会在刚刚举行的第十一届市人民议会第八次会议上所作的报告，2026年全年全市吸引外资总额预计达220亿美元，达到年初设定110亿美元计划目标的两倍。这一亮眼成绩有力推动了胡志明市2026年地区生产总值（GRDP）增速预计达到10.12%。 越南财政部统计局公布的数据显示，2026年前11个月，全国注册外商直接投资（FDI）总额达581.1亿美元，较2025年同期增长72.5%。其中，胡志明市吸引外资205.2亿美元，占全国总量的35.3%。 从引资结构来看，胡志明市的新批项目与增资扩产项目均实现双增长。前11个月，该市新批外资达103.6亿美元，占全国的32.8%；增资（调整投资）资金达57.6亿美元，占比近31.9%。 资金流向不仅持续扩大规模，更集中投向战略性基础设施和高新技术项目。值得注意的是，在海运基础设施领域，总投资额近129万亿越盾（约合49.23亿美元）的芹椰（Cần Giờ）国际中转港项目正受到特别关注。该项目由越南航海总公司（VIMC）、西贡港股份公司与瑞士地中海航运公司（MSC）旗下码头投资有限公司（Terminal Investment Limited Holding S.A，持股49%）组成的合资企业合作投资建设。 在高新技术与数据中心领域，经济合作与发展组织（OECD）发布关于越南半导体生态系统的报告显示，截至2025年底，胡志明市以54个半导体外商直接投资（FDI）项目领跑全国，总投资额超过51亿美元。
 
-越通社河内 ——美国—东盟商务理事会（USABC）15日发表声明，欢迎越南和美国签署关于基本完成《互惠、公平与平衡贸易协定》（ART）谈判的联合声明，肯定这是两国经济、贸易关系中的重要里程碑。 USABC表示，美越经济关系是美国私营部门增长最快的贸易伙伴关系之一。目前，越南位列美国全球前五大双向贸易伙伴。更重要的是，这一关系有助于美国消费者和企业以更实惠成本获得商品，同时增强美国多个领域全球供应链的抗风险能力。 USABC董事会主席、华平（Warburg Pincus）投资集团首席执行官杰弗里·珀尔曼（Jeffrey Perlman）评价，美国总统唐纳德·特朗普与越共中央总书记、国家主席苏林签署联合声明，发出关于越美经济关系长期战略和商业重要性的强烈信号。他表示希望继续与两国伙伴合作，扩大贸易和投资。 USABC总裁兼首席执行官布莱恩·麦克菲特斯（Brian McFeeters）强调，鉴于越南明年将位列世界增长最快经济体组的前景，完成对等贸易协定继续是成员企业的头等优先。美国企业界期待该协定将扩大市场准入，为企业、农民和美国劳动者增添经营机会，同时充分发挥双边经济关系潜力。 USABC肯定将继续与两国政府密切配合，推动协定完成和成功实施，从而为两国共同利益巩固双边经济关系。 USABC成立于1984年，目前有180多家成员企业，总营收近7万亿美元，在全球雇用超过1450万名劳动者。（完）
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/POP_JT9s5vqeMU5RDjAR5gaIqUjVDbaIra8wi08ulhOiFDrsfs52g0v4JU5uJDf3KMnHBW_G2KEdNtB7KIa9JjXY-vRDa6AIvpJDSBD-_zErVvG0HZWWVFZyDF1WyBS0EY5B9fEPgryH5mh1mCXL1g/vnanet_potal-tp-ho-chi-minh-chu-dong-don-dong-von-fdi-chien-luoc-9168974-1.jpg.avif?w=800&ssl=1&quality=75" alt="vnanet_potal-tp-ho-chi-minh-chu-dong-don-dong-von-fdi-chien-luoc-9168974-1.jpg"></div><p align="center"><em>vnanet_potal-tp-ho-chi-minh-chu-dong-don-dong-von-fdi-chien-luoc-9168974-1.jpg</em></p>
 
-標籤：美国—东盟商务理事会、越美、贸易谈判、CPTPP、NQ 59、HNNG 33_2、NQ10
+胡志明市在吸引外商直接投资方面实现突破。图自越通社
+
+2026年，胡志明市批准了位于新富中工业园区（古芝）、总投资达21亿美元的“AI工厂”（AI Factory）数据中心项目。12月3日，位于胡志明市高科技园区的Starmason数据中心综合体正式破土动工，该项目总投资逾4.8亿美元，由新加坡胜科城镇发展有限公司（Sembcorp Development，持股49%）与越南BB Holding（持股51%）合资建设。 各大国际投资者持续扩大在胡志明市的业务布局。12月1日，已在越南累计投放逾15亿新元的新加坡淡马锡控股（Temasek Holdings）董事会代表与胡志明市领导举行工作会谈，探讨追加投资大型数据中心项目，以及推动胡志明市与新加坡银行体系之间的金融互联互通。 疏通审批堵点，释放增长新动能 据胡志明市财政局局长黄武坦介绍，市各厅局以及各工业园区、高科技园区管委会正按周跟踪各个项目的审批材料进度与资金到位情况，明确界定经办机构和办结时限；与此同时，提前筹备好在规划、用地和基础设施方面均已具备条件的高质量“净地”项目清单。 迈入被确定为“加速发展之年”的2027年，胡志明市正根据市委常委会关于贯彻落实越共中央政治局第10-NQ/TW号决议的第34-CTrHĐ/TU号行动计划，大力推动外商直接投资向高质量方向转型升级；同时，将其与越南国际金融中心（胡志明市）的正式运营、设立与盖梅下（Cái Mép Hạ）海港联动的自由贸易区，以及实施2025—2050年阶段总体规划紧密结合。 胡志明市人民委员会副主席阮公荣强调，除充分用好《城市发展法》赋予的特殊机制及发挥传统增长动能外，本市还将全力促进来自国际金融中心、自由贸易区、海港、物流、科技创新和数字化转型等领域的新动能；同时，不断提升两级地方政府的运行效能，持续扩大招商引资，推动经济社会实现可持续发展。（完）
+
+標籤：外商直接投资、胡志明市、半导体、数据中心、国际金融、关键领域、CPTPP、NQ 59、HNNG 33_2、NQ10
+
+
+---
+### 越美结束《对等、公平与平衡贸易协定》谈判：新机遇伴随着提升内生动力新要求
+
+*2026-12-16 19:53｜更新：2026-12-16 20:10｜Vietnam+ (VietnamPlus)*
+
+越通社河内——美国时间12月14日下午（即越南时间12月15日凌晨），越共中央总书记、国家主席苏林同美国总统唐纳德·特朗普在迈阿密共同签署了《关于结束越南与美国对等、公平与平衡贸易协定（ART）谈判的联合声明》，开启了两国经贸关系发展新阶段。 趁此机会，越通社记者采访了澳大利亚学者卡尔·塞耶（Carl Thayer）、中国专家张建平以及在越经商的俄罗斯企业家安东·谢尔盖耶维奇（Anton Sergeyevich），听取他们对该协定所带来机遇与挑战的看法。 澳大利亚新南威尔士大学澳大利亚国防学院教授卡尔·塞耶表示，美越宣布基本完成《对等、公平与平衡贸易协定》谈判，是双边关系发展进程中的重要一步，表明两国政府能够通过谈判解决棘手的经济问题并取得务实成果。 该协定有望为贸易和投资构建更加清晰的框架，涵盖市场准入、数字贸易及供应链合作等领域，从而惠及越南出口企业、吸引美国投资，同时为美国企业促进在越发展开辟新机遇。所获得的利益将取决于协定的最终文本内容及具体落实方式。 《对等、公平与平衡贸易协定》还有助于巩固两国互信。当双方切实履行承诺、保持坦诚沟通并通过磋商解决分歧时，互信便会不断深化。若能做到这一点，该协定将有助于构建更加稳定的经济关系，并进一步巩固越美全面战略伙伴关系。 然而，ART并非两国伙伴关系的全部内涵。该协定的长远价值，将取决于经济合作能否与科技、教育、医疗卫生以及地区和全球性议题等领域的持续深入合作齐头并进。 宣布基本完成谈判是一个重要的开端，而接下来的挑战在于如何将这一成果转化为切实高效的合作，为双方带来实实在在的利益。
+
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/POP_JT9s5vqeMU5RDjAR5klVA5twSN1OG6C3VX3Nt3Bg6OHSmX0nd-VHUpb-TnyZRhytWMHDzrSIZHKJlHe3hNv_tnRG_6ed_Bxz-uG_IoA/2aoborjtqjy3dd1ogxhne9i4qhedzw6ztv1ai4c8.jpg.avif?w=800&ssl=1&quality=75" alt="2aoborjtqjy3dd1ogxhne9i4qhedzw6ztv1ai4c8.jpg"></div><p align="center"><em>2aoborjtqjy3dd1ogxhne9i4qhedzw6ztv1ai4c8.jpg</em></p>
+
+中国社会经济系统分析研究会常务理事张建平。受访者供图
+
+中国社会经济系统分析研究会常务理事张建平指出，越南正加快推进工业化进程，并拥有劳动力方面的较大优势。凭借约1亿人口的市场规模、约5000美元的人均国内生产总值（GDP）以及正处于增长阶段的经济体量，越南在拓展国际经贸合作方面仍拥有广阔空间。在此背景下，对美贸易关系具有尤为重要的意义。 此次达成的谈判成果对越南具有积极意义，有助于减少不确定性、稳市场稳预期，为企业更加主动地制定规划及预测对美出口业务创造有利条件。该协议还将进一步巩固越美全面战略伙伴关系，为推动双方经贸合作注入新的动力。 值得注意的是，越南正逐步推动工业化模式转型，从传统加工制造向附加值更高的生产领域迈进。加强与美国的合作将有力助推这一进程，帮助越南实现从低成本组装基地向全球供应链和价值链中高端环节的跃升。 越南目前是美国第七大贸易伙伴。更深层次地融入高科技和电子产业价值链，将为越南提升国际贸易谈判能力、巩固并提高在区域经济中的地位创造更多有利契机。 然而，这一转型过程并非易事。作为一个发展中经济体，越南依然面临诸多巨大压力与挑战，尤其是在人力资源素质、营商环境以及内生创新能力等方面的短板与局限。因此，能否把握住机遇并提升在全球价值链中的地位，不仅取决于国际合作，更有赖于越南自身深化改革、增强内生动力以及推动可持续发展的切实努力。
+
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/POP_JT9s5vqeMU5RDjAR5ttKg88Uzk8W7zsaxc1CxJXfycUt43qHAdIgflLaMnur9e3-tk8b_huvw4iM0ZypfUHidgF7ZVyZhtvQBWqxWvA/9d32ba8e-b301-4cc7-aaf7-f58312a69979.jpg.avif?w=800&ssl=1&quality=75" alt="9d32ba8e-b301-4cc7-aaf7-f58312a69979.jpg"></div><p align="center"><em>9d32ba8e-b301-4cc7-aaf7-f58312a69979.jpg</em></p>
+
+俄罗斯Lao Viet Foods有限责任公司营销发展总监安东·谢尔盖耶维奇。受访者供图
+
+俄罗斯Lao Viet Foods有限责任公司营销发展总监安东·谢尔盖耶维奇（Anton Sergeyevich）认为，《对等、公平与平衡贸易协定》（ART）不仅能为美国企业开辟新机遇，也惠及在越运营的广大国际工商界。越南扩大市场准入、对美国绝大多数工业品和农产品削减关税，以及破除部分非关税壁垒等举措，将有力促进贸易往来、增强市场活力并注入新的增长动力。随着贸易程序更加透明便捷、物流基础设施不断完善以及管理标准持续提升，其他外资企业同样能够从中受益。 然而，也应理清越南给予美国商品的关税优惠并不会自动适用于俄罗斯或其他国家的企业。企业仍须主动提升自身竞争力、改善产品质量、满足国际标准并积极适应贸易政策的变化。 谢尔盖耶维奇强调，俄罗斯企业将在越南发展商品生产、加工并向国际市场出口迎来巨大机遇，原因是越南拥有优越的地理位置、广泛的自由贸易协定（FTA）网络，以及日益壮大的劳动力队伍和不断提升的生产能力。 然而，他也指出，自2026年7月底以来，绝大多数输美越南商品需依据“301条款”缴纳12.5%的附加关税，而《对等、公平与平衡贸易协定》（ART）框架下的最终税率尚未公布，这使得出口商难以精确核算来年的合同成本。 谢尔盖耶维奇认为，越南拓展与美国及其他伙伴的经济合作，将有助于巩固其在全球供应链中的地位。对俄罗斯而言，越南不仅是一个消费市场，更是开展生产投资、加工制造及拓展出口业务的重要基地。（完）
+
+標籤：越美结束ART谈判、国际专家学者、卡尔·塞耶、越美经贸合作、供应链、数字贸易、战略互信、协定落实、新挑战、CPTPP
 
 
 ---
@@ -56,43 +122,15 @@
 
 
 ---
-### 越美企业座谈会：连接资金、技术和市场，促进共同繁荣
+### 柬埔寨亚洲航空开通暹粒至富国直飞航线
 
-*2026-12-16 16:50｜更新：2026-12-16 16:52｜Vietnam+ (VietnamPlus)*
+*2026-12-16 18:16｜更新：2026-12-16 20:12｜Vietnam+ (VietnamPlus)*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt_y8E0NUSUXz_ea2tXmFSjSM85NoOq4z2y52TMdofIE88OQOZbqskLK2yd_h4xAkCN6HZjWLp_GuBJ-7fshcebmiiqSSO5dvbmKkcNyZD_HUbsRI3hmO7o6CMzeVHhMxMcUh0NK7NBBtdQnBsusmhrWnJKswFxIe9fJPfGy_VPuTOdIe6AyZNiZoqAJy03r10w%2Fvnanet_potal-toa-dam-doanh-nghiep-viet-hoa-ky-ket-noi-nguon-von-cong-nghe-va-thi-truong-vi-su-thinh-vuong-chung-9222920.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt-FhXHXstNnxdL4AeFGPMIbSrqNZkR282-pAvthwRe2jMnqKBvjuFdSet5vCUuAT8Q/air-asia-cambodia.jpg.webp?w=800&ssl=1&quality=75"></div>
 
-越通社河内 ——当地时间12月15日，在美国迈阿密，值此越共中央总书记、国家主席苏林赴美工作访问并出席二十国集团（G20）领导人峰会之际，越南财政部长吴文俊主持题为“连接资金、技术和市场，促进共同繁荣”的越美企业座谈会。 据越通社记者从迈阿密发回的报道，座谈会由越南财政部与国际谅解商业理事会（BCIU）、King & Spalding律师事务所和苹果集团联合举办，吸引多个部委、地方领导，越南典型企业，以及美国集团、金融机构、投资基金和投资贸易促进机构代表参加。 吴文俊在开幕致辞中表示，越美全面战略伙伴关系正为促进经济、贸易和投资合作务实、平衡、可持续和互利发展创造有利基础。2026年前11个月，双边贸易额突破2000亿美元。越南吸引FDI 资金581.1亿美元，同比增长72.5%。面向2045年成为高收入发达国家目标，越南积极推进体制革新、发展战略基础设施、提高人力资源质量并推动科学技术、创新创意、数字化转型。 吴文俊期待美国企业不仅扩大在越生产经营，还参与创建新经济产业、新价值链和长期增长动力，聚焦双向金融与投资；高科技与创新创意；基础设施、能源和物流，将技术与长期资金动员和风险管理解决方案相结合。 苹果集团代表在座谈会上发言，祝贺越南经济贸易取得的突出成就，欢迎两国签署对等税收协定，为投资、贸易合作增添动力。此外，苹果高度评价越南在税收、海关、风险控制和改善营商环境方面的改革努力，肯定越南已成为全球生产中心，同时表示愿扩大投资、推动绿色清洁生产，并在全球供应链中与越南科技企业界开展更紧密的合作。 讨论环节中，代表们深入交流新合作机会和模式、解决投资障碍以及从2027年开展具体计划、项目的可能性。许多意见集中于巨大能源需求和美国的支持潜力（包括可再生能源与和平利用核能），建议支持Meta技术项目、海关改革—数字化、财政政策、修改《投资法》和承包商税务制度，以及迈阿密和佛罗里达州在吸引三方投资和拓展拉美、加勒比市场中的桥梁作用。 关于今后路线图，吴文俊建议加强两国企业与佛罗里达、迈阿密和美洲伙伴对接，研究连接美国投资者与国家创新中心（NIC）、国际金融中心和越南科技社群的计划。 吴文俊还建议利用2027 APEC“越南年”、世界贸易中心协会全球商业论坛（预计2027年4月在越南举行）以及佛罗里达企业代表团预计2028年初访越，推动可行项目。 此前，吴文俊与苹果集团亚太区执行总监迈克·奥吉尔和代表卡罗琳·吴举行工作会谈。双方就苹果在越南活动情况、为投资、经营、进出口创造便利的解决方案以及扩大研发合作、提高供应链能力方向交换了意见。（完）
+越通社河内——据越通社驻柬埔寨记者报道，12月16日，柬埔寨亚洲航空公司（AirAsia Cambodia）正式重启暹粒至富国的直飞航线，将柬埔寨“古迹之都”与越南顶尖海岛度假胜地之一紧密相连，单程飞行时间仅约1小时。 该航线每周执飞3班，班期为每周三、周五和周日，将持续运营至2027年3月26日。 该航线为游客提供了将吴哥文化观光与富国岛海滨度假相结合的绝佳机会；与此同时，身处富国岛的游客也能快捷前往东南亚最负盛名的世界遗产地之一。航线的恢复将柬埔寨的文化中心与越南顶尖的度假海岛紧密相连，打造出暹粒与富国岛之间顺畅便捷的“一程多站”旅游线路。 该直飞航线面向区域及国际游客设计，免去了多段中转的不便，让旅客能够实现“上午探访吴哥古迹、下午畅享富国岛海滩”的同日无缝衔接体验，从而有力推动两国旅游业协同发展。 为庆祝该航线重启，单程含税票价起价为96美元，适用于2026年12月16日至2027年3月26日的整个运营周期。 目前，该航线机票已在亚航官网（airasia.com）、AirAsia MOVE应用程序全面开售，旅客亦可致电柬埔寨亚洲航空售票热线（089 583 168、081 583 168或060 583 168）咨询购票。（完）
 
-標籤：越美企业座谈会、越美、美国企业、Kinh tế tư nhân、NQ 68
-
-
----
-### 《互惠、公平和平衡贸易协定》：保持出口市场份额 促进体制改革
-
-*2026-12-16 15:55｜更新：2026-12-16 16:43｜Vietnam+ (VietnamPlus)*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt_-jk0GQ6uFaonke8dpd0JnNGAPrOPMuHxEaeNJoW5amvz5ZMtFikYpkj3lXtTXe15ovRMW8GGyoA3-gJ8bvOSQXCIsQAGnJLJ5QbdLo6UbCBnwWPAuDp_W7zGc2oaAIZBVQdemaG1Kt3_OwcpKXJNvLS7_-msyf3I078w632Fe0oXBcGclguDNzam-04wfvJw%2Fvnanet_potal-viet-nam-hoa-ky-30-nam-vuot-qua-khac-biet-cung-co-quan-he-doi-tac-chien-luoc-toan-dien-8134901.jpg.webp&q=75"></div>
-
-越通社河内——在全球贸易依然充满不确定性的背景下，越南与美国结束《互惠、公平和平衡贸易协定》（ART）谈判的意义已超越一份双边贸易协定的范畴。这一成果不仅有助于巩固两国经贸关系、为越南商品继续进入美国市场、保持市场存在提供更多基础，同时也提出了平衡贸易利益、改善营商环境以及提升越南在全球供应链中地位的要求。 河内国家大学下属经济大学专家黎光明博士认为，如果说提升为全面战略伙伴关系构建了政治与外交框架，那么ART正是从经济层面将这一框架落到实处的体制支柱。 《越美双边贸易协定》（BTA）实施25年来，两国贸易规模仅在2026年前11个月便已突破2000亿美元，亟需一套更加现代和相匹配的新“规则”。ART的核心作用在于推动越美经贸关系从规模扩张型增长转向更加稳定、平衡和可持续的发展。该协定不仅有助于破解结构性问题、降低关税政策的不确定性，还为数字贸易、知识产权和经济安全等新兴领域提供了明确的法律框架，为两国企业安心开展长期合作、将政治承诺转化为实质性贸易与投资奠定坚实基础。 与全球最大经济体达成一项具有平衡性的贸易协定释放出三点鲜明信号。首先，在国际地位方面，越南彰显了自身作为战略伙伴、负责任的国家以及全球供应链中值得信赖的一环的地位，具备在平等互利基础上开展对话的实力。其次，谈及谈判能力方面，在国际贸易环境复杂多变的背景下，完成一项全面协定谈判充分展现了越南的实力、主动精神以及日益专业的对外开放与融合水平。 此外，对投资界而言，ART释放出越南营商环境透明、日益贴近最高国际标准的积极信号。随着关税风险逐步化解，结合越南担任2027年APEC东道主带来的吸引力，高质量外商直接投资（FDI）将获得充足催化剂，加快到位进度并扩大生产规模。 越南工贸部工业和贸易信息中心原副主任黎国方认为，结束ART谈判为越南与这一最重要、规模最大的出口市场维持经贸关系提供了有力支撑。 目前，美国在越南出口总额中占据重要比重。另一方面，ART也有望通过扩大自美商品进口活动，为改善双边贸易平衡注入新动力。特别是在越共中央总书记、国家主席苏林赴美出席二十国集团（G20）领导人峰会期间，越南与美国合作伙伴签署了多项商业合同。 不仅局限于进出口关系，履行ART中的各项承诺还将成为推动体制改革、改善营商环境和完善透明化法律体系的重要动力，助力企业提升合规能力、增强贸易活动透明度，从而更好满足国际市场的标准和要求。 另一大机遇在于有望提升越南在全球供应链中的位次，为企业加大投资力度、提高生产能力并更深入融入全球价值链创造有利条件。 黎国方强调，在众多国家均希望与美国开展贸易谈判的背景下，越南正积极发挥主动性与桥梁连接作用，有力推动谈判进程。 除技术层级和部长级谈判外，越南工贸部还同外交部及相关部门紧密配合，开展高层外交与沟通协调，共同促进谈判进程。 从与美国开展谈判的实践中，越南得出的更深层次启示在于必须坚定不移实施进出口市场多元化战略。特别是企业界必须成为这一进程中的先锋力量，灵活适应全球贸易格局的各类变化。（完）
-
-標籤：互惠、公平和平衡贸易协定、出口市场、体制改革、越美、融入国际、民营经济、美国、CPTPP、NQ 59
-
-
----
-### 越南内务部与国际伙伴举行政策对话
-
-*2026-12-16 15:20｜更新：2026-12-16 16:08｜Vietnam+ (VietnamPlus)*
-
-越通社河内——以“加强国际合作，推动数字时代现代治理、高效劳动力市场和包容性发展”为主题的2026年越南内务部与国际伙伴政策对话会于16日上午举行。 会议由内务部副部长武战胜主持，联合国常驻越南协调员波琳·塔梅西斯(Pauline Tamesis)及国内外100余名代表通过线上线下方式参会。 此次对话旨在加强内务部与国际组织、发展伙伴、外交机构、企业协会及国际专家的政策交流，推动越南内务领域改革发展重点与国际经验、专业知识及资源有效对接，探索新阶段务实合作机遇。 武战胜表示，2026年是越南落实越共十四大决议和2026—2030年经济社会发展五年规划的开局之年。新发展阶段对完善体制、深化机构改革、创新国家治理方式，以及推动科技创新和数字化转型提出了更高要求。 他指出，随着机构调整、治理方式改革、进一步下放管理权限和两级地方政府模式的实施，国家行政体系正经历深刻变化。在劳动就业领域，提高就业质量、劳动生产率和劳动者技能，增强其适应能力等十分重要。为此，越南需要完善制度和政策执行机制，建设专业化、现代化、廉洁高效、服务人民和企业的公务体系，同时培养适应市场变化的高素质人才。 在科技、人工智能和数字化转型加速发展的背景下，借鉴国际先进治理经验并结合越南实际加以运用，将有助于提高政策质量和国家治理效能。 联合国驻越南协调员宝琳·塔梅西斯表示，多年来，联合国系统一直在行政改革、公共服务改善和地方治理现代化；促进体面就业和包容性劳动力市场，涵盖技能培训、市场信息、社会保险及安全、公平的劳务移民；推动性别平等和青年发展，鼓励妇女和青年积极参与改革进程等三个领域支持越南内务部工作。 她高度评价越南内务部积极借鉴国际经验、结合本国实际推进改革的做法，并指出，2027—2031年新一轮合作框架将重点关注建设现代化、数字化、值得信赖的治理体系；打造适应人工智能时代的劳动力市场；促进包容性发展三个方向。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FO5BReVH7NCsaZPGDEgQwp32xabtTbDtnp9ERgt4NBLCNbk1oEieB5oJxiRdEPvuQ23w-h6Ms6OmHzl-3nIfiHtIhX0CADBy9UM4s_nxmKMMnyfeP2Kc93Fk_PQcjesTpNYpr1noK_cwJBAyfjcvznA%2Fvnanet_potal-bo-noi-vu-doi-thoai-voi-cac-doi-tac-quoc-te-nam-2026-9223482.jpg.avif&q=75" alt="vnanet_potal-bo-noi-vu-doi-thoai-voi-cac-doi-tac-quoc-te-nam-2026-9223482.jpg"></div><p align="center"><em>vnanet_potal-bo-noi-vu-doi-thoai-voi-cac-doi-tac-quoc-te-nam-2026-9223482.jpg</em></p>
-
-内务部副部长武战胜主持，联合国常驻越南协调员波琳·塔梅西斯(Pauline Tamesis) 主持会议 图自越通社
-
-她强调，数字化转型应使公共服务更加便捷、高效，惠及包括偏远地区在内的所有民众，同时保障个人数据和公民权利。目前，越南仍有63%的劳动者 属非正规就业 。加强技能培训、社会保障和劳动力市场数据建设，将有助于提高劳动生产率，推动越南实现2045年成为高收入国家的目标。 会上，内务部介绍了2026年重点工作成果及2027—2030年发展方向，并通报了国际合作与国际融入情况。各发展伙伴则围绕联合国驻越南机构2027—2031年合作方向、劳动领域制度建设、国际融入、移民治理、人类发展、性别平等以及妇女和青年经济赋权等议题交换意见。 与会各方还讨论了越澳双边发展合作、技能培训、气候变化适应及2027年亚太经合组织（APEC）会议相关合作倡议，探讨如何将越南发展需求与各伙伴的优势和支持能力相结合，推动务实合作项目落地。 会议期间举行了两场专题讨论，分别聚焦数字化转型和机构改革背景下的公共治理效能提升以及可持续、包容性劳动力市场建设。 与会代表围绕公共治理现代化、行政改革和服务效能提升交流经验，探讨推动治理方式从注重程序转向更加注重实际成效和服务质量。同时，会议重点讨论了人工智能对劳动力市场的影响及其带来的机遇与挑战，以及如何通过政策创新、人才培养和提高劳动生产率，增强劳动者适应技术变革的能力。(完)
-
-標籤：越南、国际合作、内务部、政策对话、数字化转型、公共治理、行政改革、劳动力市场、包容性发展、人工智能
+標籤：航线、航空、直飞、越柬关系、CPTPP、NQ 59、HNNG 33_2、NQ10
 
 
 ---
@@ -126,7 +164,7 @@
 
 越通社广治——12月16日，越南在南泽乡巴坡（Ba Dốc）烈士陵园隆重举行36具烈士遗骸悼念暨安葬仪式，向为祖国独立和自由英勇献身的烈士致以深切哀悼。 与会代表在仪式上肃立默哀、敬献鲜花和花圈，表达对英雄烈士的崇敬和深切感恩之情，缅怀他们为民族解放和保卫祖国事业献出青春、鲜血乃至生命的崇高牺牲。 广治省人民委员会副主席黎文宝在致悼词时强调，在抗美救国战争时期，长山山脉以及以胡志明主席命名的战略运输线具有极其重要的地位，连接着北方大后方与南方前线。越南军民顽强坚守，确保交通大动脉畅通无阻，为解放南方、统一国家作出了重要贡献。世世代代干部、战士和人民在长山路上的英勇牺牲将被祖国和人民永远铭记。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/bm_Gc5-34oNJAjY-Fe6D23HWshsfPEkJZpPiEsq1pg5l8RU_HdmrKujqXaK2WDQNl3MfgJI2n01erWtWvJuBCDLygJkO4QuMr-e7TqLGnizF7qRTgHdzqvENK5Mi8VYRPfvKvdALUAkHIkD6gygw3A/vnanet_potal-quang-tri-to-chuc-le-truy-dieu-an-tang-36-hai-cot-liet-si-9223646.jpg.avif?w=800&ssl=1&quality=75" alt="vnanet_potal-quang-tri-to-chuc-le-truy-dieu-an-tang-36-hai-cot-liet-si-9223646.jpg"></div><p align="center"><em>vnanet_potal-quang-tri-to-chuc-le-truy-dieu-an-tang-36-hai-cot-liet-si-9223646.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/bm_Gc5-34oNJAjY-Fe6D23HWshsfPEkJZpPiEsq1pg5l8RU_HdmrKujqXaK2WDQNl3MfgJI2n01erWtWvJuBCDLygJkO4QuMr-e7TqLGnizF7qRTgHdzqvENK5Mi8VYRPfvKvdALUAkHIkD6gygw3A/vnanet_potal-quang-tri-to-chuc-le-truy-dieu-an-tang-36-hai-cot-liet-si-9223646.jpg.avif?w=800&ssl=1&quality=70" alt="vnanet_potal-quang-tri-to-chuc-le-truy-dieu-an-tang-36-hai-cot-liet-si-9223646.jpg"></div><p align="center"><em>vnanet_potal-quang-tri-to-chuc-le-truy-dieu-an-tang-36-hai-cot-liet-si-9223646.jpg</em></p>
 
 越南广治省隆重举行36具烈士遗骸悼念暨安葬仪式。图自越通社
 
@@ -170,7 +208,7 @@
 
 越通社河内——弘扬遗产价值、推动文化产业发展、拓展创意空间以及加强国际交流，正为越南文化发展注入新的动力。近年来的一系列重大方针与亮眼活动体现了越南努力将文化转化为内生资源，使其为经济增长作出贡献，同时提升国家吸引力和地位的努力。 文化提升国家软实力 越南政府副总理范氏清茶于12月7日在2026年文化产业和旅游业发展情况总结暨2027年任务部署会议上发言强调，必须实现强有力转变，将这两大领域培育成为各地乃至全国的新增长引擎。2026年，越南在体制机制建设方面取得积极进展，文化产业初步实现将文化资源转化为经济价值，旅游业实现强劲增长，越南作为旅游目的地的竞争力和地位得到提升。然而，当前发展规模仍与巨大潜力不相匹配，产品与品牌竞争力有待增强，价值链联动尚不够紧密，资源投入与基础设施建设仍存在一定局限。 2027年被确立为贯彻落实越共中央关于文化发展的第80-NQ/TW号决议和关于旅游业发展的第26-NQ/TW号决议的突破之年。据此，越南文化产业力争实现12%以上的增长，全面完成国家级遗产和国家级特别遗产的数字化工作；旅游业设定接待国际游客2800万至2900万人次、国内游客1.55亿人次的目标。到2030年，文化产业对国内生产总值（GDP）的贡献率力争达到7%。尤为重要的是，2027 APEC“越南年”被确定为宣传国家形象、吸引投资、开发特色产品以及提升越南旅游国际地位的重大契机。会议还强调，要着力构建高附加值产品链条，推动文化产业与旅游业、遗产保护以及科技应用和数字化转型深度融合。 在充分挖掘国内文化资源的同时，扩大国际合作、使文化成为服务国家发展的桥梁与重要资源同样是一项战略导向。12月11日，范氏清茶签署第2429/QĐ-TTg号决定，正式批准《至2035年文化外交战略及2045年愿景》，取代2021年颁布的旧版战略。新战略旨在构建专业化、重点突出、务实高效的文化外交体系；发挥越南文化和越南人民的力量，增进相互了解、巩固互信、拓展国际友人和合作伙伴网络，进而全面提升国家软实力、国际地位与声誉。 值得关注的是，新时期文化外交不仅聚焦于宣传国家形象，更直接服务于经济社会发展大局。通过对外交往活动，越南将积极促进本土企业、艺术家及各类创意主体与国际伙伴对接，拓宽海外市场，为文化产业各领域吸引资金、知识、技术和人力资源。同时，越南也高度重视遗产保护与价值弘扬领域的国际合作，将其与教育、可持续旅游和社区生计相结合。 到2045年，越南力争在国家软实力指数排名中跻身东盟前三强及全球前30强行列。大力发展文化产业与旅游业、全面推进文化外交这两大战略方向，充分彰显了越南将文化培育成内生资源的坚定决心，既为经济增长作出直接贡献，又塑造独特的国家魅力并不断提升国家在国际舞台上的地位。 文化朝着创新、数字化与国际融合方向迈进 2026年是文化艺术活动丰富多彩的一年，举办了多项规模较大、影响广泛、意义突出的活动，反映了文化生活的变化，以及越南弘扬传统价值、推动创新和融入国际社会所作出的努力。回顾一年来的文化艺术活动，12月11日，越南文化、体育与旅游部公布了《2026年文化、体育和旅游十大代表性事件》。这些事件从15项候选事件中产生，评选依据包括新闻媒体代表现场投票和公众网络投票。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2Fbm_Gc5-34oNJAjY-Fe6D23HWshsfPEkJZpPiEsq1pg53Us7ri442OVsyE7wy9pfzQXWSm1o6mVYtbwPPkQ93t5hkDNkJlGtE7wO97OL1l7tNTqjS4GcNVlvYfc7UDKzO5d2iW_A2m-_NpcpEuzn8Sw%2Fvnanet_vna-potal-sac-mau-nam-chau-hoi-tu-ben-ho-hoan-kiem-9064792.jpg.avif&q=75" alt="vnanet_vna-potal-sac-mau-nam-chau-hoi-tu-ben-ho-hoan-kiem-9064792.jpg"></div><p align="center"><em>vnanet_vna-potal-sac-mau-nam-chau-hoi-tu-ben-ho-hoan-kiem-9064792.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/bm_Gc5-34oNJAjY-Fe6D23HWshsfPEkJZpPiEsq1pg53Us7ri442OVsyE7wy9pfzQXWSm1o6mVYtbwPPkQ93t5hkDNkJlGtE7wO97OL1l7tNTqjS4GcNVlvYfc7UDKzO5d2iW_A2m-_NpcpEuzn8Sw/vnanet_vna-potal-sac-mau-nam-chau-hoi-tu-ben-ho-hoan-kiem-9064792.jpg.avif?w=800&ssl=1&quality=75" alt="vnanet_vna-potal-sac-mau-nam-chau-hoi-tu-ben-ho-hoan-kiem-9064792.jpg"></div><p align="center"><em>vnanet_vna-potal-sac-mau-nam-chau-hoi-tu-ben-ho-hoan-kiem-9064792.jpg</em></p>
 
 展示灵感源自越南传统美术和纹样的奥黛设计作品。图自越通社
 
@@ -180,13 +218,29 @@
 
 
 ---
+### 推动文化产业和旅游业发展的数字平台与创新举措
+
+*2026-12-16 15:25｜Vietnam+ (VietnamPlus)*
+
+数字平台与创新举措的发布，旨在推动文化产业和旅游业数字生态系统建设，拓展市场空间，提升产业价值，宣传推广越南国家形象和越南人民风貌。
+
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/3gKAfAVw-DtKLT3vQZxV-cHtbPmcuLmZaSzd8Eur1XjlGTLs4XmXrk5rZShaUEyuTm4PQUknumJGTy224W4iKyX9UiQNnoPaT6DNl2bXk-tutivicRVDk3mVIirxi-5PaNM6gI7GOlfbpmcszzPFQw/90a0-nbae18dt-top-10-91ibbc4e1bfn-lbd-tb0bbe1a5t-thbae19bi-dbbc3c3c4e19bi.png.avif?w=800&ssl=1&quality=75" alt="岘港入选全球十大圣诞与新年理想旅游目的地"></div>
+
+岘港入选全球十大圣诞与新年理想旅游目的地
+
+国际旅游杂志《孤独星球》（Lonely Planet）将岘港列为圣诞至新年前夕期间全球十大最佳旅游目的地之一，排名第四。该市凭借其海滨风光与山地景观的和谐交融、地道美食，以及邻近多处联合国教科文组织世界遗产的地理优势而备受推崇。岘港跻身《孤独星球》年终假期推荐目的地榜单第四位，进一步彰显了这座城市在国际旅游版图上日益增长的吸引力。
+
+標籤：数字化转型、旅游
+
+
+---
 ### 越南与2027年APEC的新纪元连接使命
 
 *2026-12-14 06:00｜Vietnam+ (VietnamPlus)*
 
 第33届APEC领导人会议周落下帷幕，亚太经合组织的协调火炬正式移交给越南。这不仅是越南第三次承担这一重大使命，更标志着经过近三十年融入国际社会后，越南对外地位实现强劲转变。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FaKHCXZ2q30qCZSQEcXpLdZaodBfqOoiGwKErx-Rj3gOFKg7vo885sJZ3EX0NJqis%2Fapec-ava.jpg.avif&q=75" alt="一周要闻: 越共中央总书记、国家主席苏林率团赴华出席APEC会议"></div>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/aKHCXZ2q30qCZSQEcXpLdZaodBfqOoiGwKErx-Rj3gOFKg7vo885sJZ3EX0NJqis/apec-ava.jpg.avif?w=800&ssl=1&quality=75" alt="一周要闻: 越共中央总书记、国家主席苏林率团赴华出席APEC会议"></div>
 
 一周要闻: 越共中央总书记、国家主席苏林率团赴华出席APEC会议
 
@@ -202,11 +256,23 @@
 
 本周，2026年第三届越南国际防务展在河内嘉林机场举行，吸引众多企业、组织和国际军事代表团参加。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FhsBD5bBjuqtEspIxhI-wzy-wTSIQRm1YHADwooHqIUeehAktCbdpOaoFFTd5Iyhy%2Fimages.jpg.avif&q=75" alt="富国岛：从“玉岛”到国际盛会举办地"></div><p align="center"><em>富国岛：从“玉岛”到国际盛会举办地</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/hsBD5bBjuqtEspIxhI-wzy-wTSIQRm1YHADwooHqIUeehAktCbdpOaoFFTd5Iyhy/images.jpg.avif?w=800&ssl=1&quality=75" alt="富国岛：从“玉岛”到国际盛会举办地"></div><p align="center"><em>富国岛：从“玉岛”到国际盛会举办地</em></p>
 
 在越南西南部海域，有一座风光旖旎的岛屿。这里碧海蓝天，白沙绵延，热带风光令人流连忘返。它曾以理想度假胜地的形象为人熟知，如今，正朝着更广阔的国际舞台迈进。这就是被誉为越南“珍珠岛”的富国岛。从一个备受游客青睐的海滨度假胜地，到各国领导人和国际宾客汇聚的盛会举办地，富国岛正在经历怎样的转变？2027年APEC又将为这座“珍珠岛”带来哪些新的发展机遇？
 
 標籤：越南国际防务展、新型装备、国际军事代表团、一周要闻
+
+
+---
+### 越美企业座谈会：连接资金、技术和市场，促进共同繁荣
+
+*2026-12-16 16:50｜更新：2026-12-16 16:52｜Vietnam+ (VietnamPlus)*
+
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt_y8E0NUSUXz_ea2tXmFSjSM85NoOq4z2y52TMdofIE88OQOZbqskLK2yd_h4xAkCN6HZjWLp_GuBJ-7fshcebmiiqSSO5dvbmKkcNyZD_HUbsRI3hmO7o6CMzeVHhMxMcUh0NK7NBBtdQnBsusmhrWnJKswFxIe9fJPfGy_VPuTOdIe6AyZNiZoqAJy03r10w/vnanet_potal-toa-dam-doanh-nghiep-viet-hoa-ky-ket-noi-nguon-von-cong-nghe-va-thi-truong-vi-su-thinh-vuong-chung-9222920.jpg.webp?w=800&ssl=1&quality=75"></div>
+
+越通社河内 ——当地时间12月15日，在美国迈阿密，值此越共中央总书记、国家主席苏林赴美工作访问并出席二十国集团（G20）领导人峰会之际，越南财政部长吴文俊主持题为“连接资金、技术和市场，促进共同繁荣”的越美企业座谈会。 据越通社记者从迈阿密发回的报道，座谈会由越南财政部与国际谅解商业理事会（BCIU）、King & Spalding律师事务所和苹果集团联合举办，吸引多个部委、地方领导，越南典型企业，以及美国集团、金融机构、投资基金和投资贸易促进机构代表参加。 吴文俊在开幕致辞中表示，越美全面战略伙伴关系正为促进经济、贸易和投资合作务实、平衡、可持续和互利发展创造有利基础。2026年前11个月，双边贸易额突破2000亿美元。越南吸引FDI 资金581.1亿美元，同比增长72.5%。面向2045年成为高收入发达国家目标，越南积极推进体制革新、发展战略基础设施、提高人力资源质量并推动科学技术、创新创意、数字化转型。 吴文俊期待美国企业不仅扩大在越生产经营，还参与创建新经济产业、新价值链和长期增长动力，聚焦双向金融与投资；高科技与创新创意；基础设施、能源和物流，将技术与长期资金动员和风险管理解决方案相结合。 苹果集团代表在座谈会上发言，祝贺越南经济贸易取得的突出成就，欢迎两国签署对等税收协定，为投资、贸易合作增添动力。此外，苹果高度评价越南在税收、海关、风险控制和改善营商环境方面的改革努力，肯定越南已成为全球生产中心，同时表示愿扩大投资、推动绿色清洁生产，并在全球供应链中与越南科技企业界开展更紧密的合作。 讨论环节中，代表们深入交流新合作机会和模式、解决投资障碍以及从2027年开展具体计划、项目的可能性。许多意见集中于巨大能源需求和美国的支持潜力（包括可再生能源与和平利用核能），建议支持Meta技术项目、海关改革—数字化、财政政策、修改《投资法》和承包商税务制度，以及迈阿密和佛罗里达州在吸引三方投资和拓展拉美、加勒比市场中的桥梁作用。 关于今后路线图，吴文俊建议加强两国企业与佛罗里达、迈阿密和美洲伙伴对接，研究连接美国投资者与国家创新中心（NIC）、国际金融中心和越南科技社群的计划。 吴文俊还建议利用2027 APEC“越南年”、世界贸易中心协会全球商业论坛（预计2027年4月在越南举行）以及佛罗里达企业代表团预计2028年初访越，推动可行项目。 此前，吴文俊与苹果集团亚太区执行总监迈克·奥吉尔和代表卡罗琳·吴举行工作会谈。双方就苹果在越南活动情况、为投资、经营、进出口创造便利的解决方案以及扩大研发合作、提高供应链能力方向交换了意见。（完）
+
+標籤：越美企业座谈会、越美、美国企业、Kinh tế tư nhân、NQ 68
 
 
 ---
@@ -332,29 +398,11 @@
 
 
 ---
-### APEC 2027：越南以外交合作拓展发展新空间
-
-*2026-12-16 15:06｜更新：2026-12-16 15:17｜Vietnam+ (VietnamPlus)*
-
-越通社河内——2026年是越南对外关系取得积极进展的一年。越南不仅持续巩固和深化国际关系，还着力将政治互信转化为经济、科技合作成果。意大利欧亚及地中海研究中心（CeSEM）分析师朱利奥·基纳皮（Giulio Chinappi）在接受越通社驻意大利记者采访时作出上述评价。 基纳皮认为，越南外交的重要成果不仅在于拓展国际伙伴网络，更在于将外交关系转化为推动经济和科技发展的实际动力。这体现了越南共产党第十四次全国代表大会确定的对外政策方向。 2026年，越南持续深化与欧洲重要伙伴的关系。越共中央总书记、国家主席苏林访问丹麦、比利时及欧洲机构、俄罗斯和法国，彰显越南加强与世界重要经济体和政治力量合作的决心。与此同时，越日两国11月通过共同战略愿景声明，越南与中国、俄罗斯、白俄罗斯等伙伴的合作也不断深化，进一步拓展至基础设施、能源、半导体、人工智能和人才培养等领域。 基纳皮指出，这些举措体现了越南坚持独立自主、推动外交关系多边化、多样化的方针。越南不仅积极参与国际事务，还主动提出倡议、推动确定合作重点，逐步成为促进各方对话与合作的重要桥梁。 在地缘政治紧张、全球供应链加速调整的背景下，越南积极提升在东盟的作用，参与多边机制并承担2027年亚太经合组织（APEC）会议东道主职责，体现了其外交政策的成熟，也凸显了外交对国家现代化发展的重要作用。 维护东盟中心地位 深化区域合作
-
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/Rk-N8DMe4JOoALYpj1MVQ-Uupy9Oi8jWjT8_Eui17a4Swsq7skmGLVY8S2wQK3_fQLLI52Tu3m2mDTQCvdGW3IpIxLKJBzQQ4rnaF6vQu-tHY6wAgxr3iiJcJNgkFO0xTkr40NWPEMPQufxfT_zFOGUk2qth-IUQYLn3Tklf_G65HseRoEUjCa2s_s_Ch0ktX6hp2H3ICR50JADfNilRT0J2noTfQma-QYJD08hmWcE/vnanet_potal-chuyen-tham-nga-va-phap-cua-tong-bi-thu-chu-tich-nuoc-to-lam-minh-chung-cho-tam-nhin-phat-trien-but-pha-cua-viet-nam-9017237.jpg.avif?w=800&ssl=1&quality=75" alt="vnanet_potal-chuyen-tham-nga-va-phap-cua-tong-bi-thu-chu-tich-nuoc-to-lam-minh-chung-cho-tam-nhin-phat-trien-but-pha-cua-viet-nam-9017237.jpg"></div><p align="center"><em>vnanet_potal-chuyen-tham-nga-va-phap-cua-tong-bi-thu-chu-tich-nuoc-to-lam-minh-chung-cho-tam-nhin-phat-trien-but-pha-cua-viet-nam-9017237.jpg</em></p>
-
-意大利欧亚及地中海研究中心（CeSEM）分析师朱利奥·基纳皮 图自越通社
-
-基纳皮高度评价越南为维护东盟中心地位所作的努力。他认为，越南始终支持以东盟团结、尊重国家主权、对话协商和寻求共识为基础的合作模式。维护东盟中心地位不仅是外交原则，也有助于增强东南亚国家的自主性，避免本地区沦为域外大国战略竞争的场所。 在2026年11月于马尼拉举行的第49届东盟峰会上，越南政府总理黎明兴提出三项战略方向：维护和平稳定的发展环境；推动共同增长、创新和可持续发展；增强东盟共同体的认同感与凝聚力。 在议会外交方面，越南代表团向第47届东盟各国议会联盟大会（AIPA）提交的4项决议均获通过，涉及互联互通风险治理、包容性增长、民间交流以及妇女参与负责任人工智能治理等内容，体现了议会外交在推动区域共识转化为政策实践方面的作用。 此外，基纳皮还肯定越南在柬埔寨、老挝、缅甸、越南合作机制（CLMV）和大湄公河次区域合作中的积极作用。2026年11月在河内举行的相关峰会聚焦基础设施互联互通、区域生产链建设和湄公河流域资源可持续管理，为深化次区域经济合作创造了条件。 谈及2027年APEC会议，基纳皮指出，越共中央总书记、国家主席苏林出席2026年在深圳举行的APEC领导人会议，体现了越南对开放、创新和区域合作的重视。APEC东道主职责由中国移交越南，也为延续区域合作倡议创造了条件。 他认为，越南的重要作用在于将东盟合作重点与亚太地区更广泛的发展议程相衔接，让发展中经济体的需求得到更多关注。 这是越南继2006年和2017年之后第三次举办APEC会议。与前两次相比，越南在经济现代化、工业化、国际贸易融入和区域供应链中的地位均有显著提升。 凭借地处东南亚中心地带的区位优势、广泛的自由贸易协定网络以及独立自主、多边化、多样化的外交政策，越南有条件在区域合作中发挥桥梁作用。 基纳皮认为，尽管越南经济仍面临国际形势波动、保护主义和贸易紧张等挑战，APEC 2027仍将为越南拓展市场、吸引投资和扩大资金来源提供重要机遇，并推动区域合作与越南科技创新和数字化转型战略相衔接。 选择富国岛作为2027年11月APEC领导人会议周举办地，也将为越南吸引投资、完善基础设施和展示发展成就创造机会。但会议成效最终取决于能否将外交共识转化为具有长远价值的经济和科技合作项目。
-
-围绕2027年APEC会议“共建自立自强、创新创意与共同繁荣的新纪元”主题，基纳皮提出三项合作建议。 一是推动科技创新、数字化转型和包容性人工智能发展，通过技术转让、人才培养、联合研究以及高校、公共部门和企业合作，降低先进技术应用成本，帮助中小企业和技术资源相对匮乏的经济体共享数字化转型成果。 二是深化区域互联互通，促进贸易便利化。各经济体应简化海关手续，完善一体化物流基础设施，加强贸易数字系统衔接，降低交易成本，推动新兴经济体更深度融入区域价值链。 三是加快能源转型，促进环境可持续发展。各方应加强能源安全，发展可再生能源，提升应对气候变化和可持续管理水资源的能力。越南在九龙江三角洲应对气候变化和推进能源现代化方面的实践，可为区域合作提供有益借鉴。 基纳皮表示，希望越南继续维护开放、包容、以规则为基础的区域贸易体系，积极应对全球经济碎片化风险，推动不同经济体开展建设性对话。APEC坚持协商一致和自愿参与原则，其价值在于促进政策协调、分享经验和推动共同倡议。 对越南而言，APEC 2027不仅是深化国际融入、拓展贸易投资、基础设施和先进技术合作的重要契机，也是展示经济活力和可靠合作伙伴形象的重要平台。越南能否进一步提升国际影响力，关键在于持续落实各方共识，推动合作倡议落地，取得超越会议周期的长远成果。 基纳皮最后强调，战略自主与国际合作相辅相成。越南的实践表明，一个国家既可以坚持符合自身国情的发展道路，也可以积极参与区域合作，为构建开放、包容、共同繁荣的区域秩序作出贡献。（完）
-
-標籤：APEC 2027、越南外交、区域合作、东盟中心地位、国际融入、经济合作、科技创新、数字化转型、供应链、富国岛
-
-
----
 ### 第十六届国会第二次会议：正式新增两个法定带薪节假日
 
 *2026-11-21 15:39｜更新：2026-11-21 15:55｜Vietnam+ (VietnamPlus)*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQtwkk8GTlXL6zWOfHhNfWAE12jcrnvufodXMAPZIpQX1-XZSPF9_pc9K3EhvkDWOoPeshd4qoPt2ko9r2R_I4K__VytE84E_WgiXpWUDpdR5T8_JkaxOT15vxSfsjPQgLiaFwXBnJYLgzc2pvtOMH7yc%2Fvnanet_potal-quoc-hoi-bieu-quyet-thong-qua-mot-so-luat-va-nghi-quyet-9169851.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQtwkk8GTlXL6zWOfHhNfWAE12jcrnvufodXMAPZIpQX1-XZSPF9_pc9K3EhvkDWOoPeshd4qoPt2ko9r2R_I4K__VytE84E_WgiXpWUDpdR5T8_JkaxOT15vxSfsjPQgLiaFwXBnJYLgzc2pvtOMH7yc/vnanet_potal-quoc-hoi-bieu-quyet-thong-qua-mot-so-luat-va-nghi-quyet-9169851.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 越通社河内——在越南第十六届国会第二次会议框架下，11月21日上午，国会以出席会议的463名代表中的461名代表投赞成票的结果，通过了《〈劳动法〉、〈档案法〉、〈性别平等法〉、〈红十字会活动法〉和〈就业法〉若干条款修改补充法》。该法共6条，自2027年3月1日起生效。 值得注意的是，该法新增7月27日（即祖国感恩日——荣军烈士节）和11月24日（越南文化日）为劳动者带薪休假日。 表决前，国会听取内政部长阮进海受政府总理委托作关于该法案说明、意见采纳和梳理报告。该法重点完善组织实施规定，明确国家管理权限划分，并解决实践中出现的一些问题。 该法对劳务派遣、集体协商、劳动管理和罢工等规定进行修改和补充，进一步简化手续办理流程，强化企业保护劳动者合法权益的责任。同时，完善档案管理、性别平等、红十字会活动和就业服务等方面的规定，以提高国家管理效能，适应实际发展需求。 *在参加表决的468名国会代表中，468人投赞成票，通过了《〈劳动安全卫生法〉若干条款修改补充法》。该法共两条，自2027年3月1日起生效。 在表决前，国会听取内政部长阮进海受政府总理委托作关于该法案说明、意见采纳和梳理报告。阮进海表示，法案的意见采纳和完善工作始终坚持加强对劳动者的保护，主动预防劳动事故，同时推动国家管理方式转变，简化经营条件等。 该法新增劳动者有权直接向主管机关或工会组织报告劳动事故的规定；明确工会组织在保护劳动者权益方面的责任。同时完善对非劳动合同用工人员和数字平台劳动者劳动事故的调查规定，保障劳动者合法权益等。 *国会以100%在场代表的投赞成票结果，通过了《〈社会保险法〉若干条款修改补充法》。值得注意的是，该法暂未扩大社会保险和补充养老保险的参保对象，同时补充了社会保险基金投资活动中保本、透明和风险管控等原则。 此前，内政部长阮进海受政府总理委托作关于该法案说明、意见采纳和梳理报告。他指出，政府已采纳多名国会代表的意见及国会常务委员会的结论，补充社会保险基金投资活动中的保本和透明原则。（完）
 
@@ -368,7 +416,7 @@
 
 2026年11月17日上午，在赴中国出席第三十三届亚太经合组织（APEC）领导人会议周并开展双边活动期间，越共中央总书记、国家主席苏林在深圳市与中共中央总书记、国家主席习近平举行会谈。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F7_b_A2A-7C7DBYWDqXzOSgKMo7wloVZAr6oYlXInC0nyiw6-8f7wXCpisBagXStR4Juu7ZxBtERL6A6Hx6xKqARsAho7h67AikLyaYvFl3ZR6GS-g4SxqT7SvVDyAGYllurd_TrMvkId8s9_HtPIuwpLWPVisrsQ468aCQNtUFdCdp6E30JmvkGCQ9PIZlnB%2Fvnanet_vnannet-potal-tong-bi-thu-chu-tich-nuoc-to-lam-len-duong-du-tuan-le-cap-cao-apec-33-9158876.jpg.avif&q=75" alt="越共中央总书记、国家主席苏林启程出席2026年APEC领导人会议周并在中国开展双边活动"></div>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/7_b_A2A-7C7DBYWDqXzOSgKMo7wloVZAr6oYlXInC0nyiw6-8f7wXCpisBagXStR4Juu7ZxBtERL6A6Hx6xKqARsAho7h67AikLyaYvFl3ZR6GS-g4SxqT7SvVDyAGYllurd_TrMvkId8s9_HtPIuwpLWPVisrsQ468aCQNtUFdCdp6E30JmvkGCQ9PIZlnB/vnanet_vnannet-potal-tong-bi-thu-chu-tich-nuoc-to-lam-len-duong-du-tuan-le-cap-cao-apec-33-9158876.jpg.avif?w=800&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林启程出席2026年APEC领导人会议周并在中国开展双边活动"></div>
 
 越共中央总书记、国家主席苏林启程出席2026年APEC领导人会议周并在中国开展双边活动
 
@@ -382,7 +430,7 @@
 
 2026年11月19日，越共中央总书记、国家主席苏林出席2026年亚太经合组织第33次领导人非正式会议并接任2027年东道主职责。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FMLEOCBr0H1YaveOAgSgFD2Ws3yKCuqxARsp9PhPMoeSFwzcRdfRneYq4azs67TjVQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_01-isom-apec.jpg.avif&q=75" alt="2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕"></div>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/MLEOCBr0H1YaveOAgSgFD2Ws3yKCuqxARsp9PhPMoeSFwzcRdfRneYq4azs67TjVQnaehN9CZr5BgkPTyGZZwQ/vnanet_01-isom-apec.jpg.avif?w=800&ssl=1&quality=75" alt="2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕"></div>
 
 2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕
 
@@ -394,7 +442,7 @@
 
 *2026-12-15 06:18｜更新：2026-12-15 06:27｜Vietnam+ (VietnamPlus)*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt6oU7Slm_qX8nHJkvxFi6qGll0Z0YKwb0umd2hnA3F8ChF066XrFl3bEf9mQIBDk-64ybevV7tfV-7nHzLC7SI2cpKFQCvRoKo1QGWq_aDsSwqPW_HBbHNC8_Gfc2as235kRUfJ6oUcBwxasN6386o1sCVmaRQlM-k7sIp9iq0oa%2Fvnanet_potal-viet-nam-va-hoa-ky-ky-tuyen-bo-chung-hoan-tat-dam-phan-hiep-dinh-thuong-mai-art-9220436.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt6oU7Slm_qX8nHJkvxFi6qGll0Z0YKwb0umd2hnA3F8ChF066XrFl3bEf9mQIBDk-64ybevV7tfV-7nHzLC7SI2cpKFQCvRoKo1QGWq_aDsSwqPW_HBbHNC8_Gfc2as235kRUfJ6oUcBwxasN6386o1sCVmaRQlM-k7sIp9iq0oa/vnanet_potal-viet-nam-va-hoa-ky-ky-tuyen-bo-chung-hoan-tat-dam-phan-hiep-dinh-thuong-mai-art-9220436.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 越通社河内——据越通社特派记者报道，当地时间12月14日下午，值此二十国集团（G20）峰会在美国佛罗里达州迈阿密举行之际，越共中央总书记、国家主席苏林与美国总统唐纳德·特朗普共同签署《越南与美国关于结束公平、对等和平衡贸易协定（ART）谈判的联合声明》。双方将继续推进后续工作，争取尽早正式签署协定。 在签署仪式上发表讲话时，特朗普总统高度评价苏林总书记、国家主席的领导力，并强调两国领导人之间的相互理解。特朗普指出，越南是美国第七大贸易伙伴，两国经贸合作给双方人民带来了巨大福祉。 特朗普表示，该协定具有历史性和突破性意义，有助于解决双边贸易关系中的结构性问题，推动建立更加稳固、可持续的经济伙伴关系。他说，这是一项对越南和美国而言均堪称“黄金标准”的贸易协议，标志着两国关系开启新的篇章。 他还强调，双方已就市场开放、消除贸易壁垒和加强知识产权保护等达成共识，并介绍了双边合作取得的具体成果，包括越南企业采购美国农产品和波音飞机以及双方在越南开展飞机发动机维修合作等。此外，两国在民用核能和超级智能领域的合作也取得新进展。特朗普表示，双方将加快完成剩余工作，推动协定尽早正式签署，并相信这将成为两国友好合作关系迈向新发展阶段的重要起点。 苏林总书记、国家主席指出，联合声明的签署是越美关系发展进程中的重要历史里程碑，不仅为双方拓展合作空间创造了新的机遇，也为推动两国经贸关系稳定、务实、高效和可持续发展奠定了基础，将为两国人民和企业带来切实利益，并助力落实越美全面战略伙伴关系框架。此次签署恰逢《越美双边贸易协定》（BTA）生效25周年，更具特殊意义。 苏林表示，越南拥有超过1亿人口的市场，对美国投资以及高科技、高附加值产品有着巨大需求。目前，越南企业已与美国合作伙伴签署总额近1400亿美元的商业合同，其中采购和租赁波音飞机的合同总额近1000亿美元。 苏林总书记、国家主席强调，越南将继续为美国企业在越南长期投资经营创造有利条件，并与美国密切合作，推动双边贸易朝着平衡、协调、互利共赢的方向发展。 值此机会，苏林总书记、国家主席诚挚邀请特朗普总统对越南进行国事访问并出席2027年亚太经合组织（APEC）领导人会议，同时欢迎美国企业赴越考察，积极寻找投资经营合作机遇。（完）
 
@@ -412,7 +460,7 @@
 
 苏林总书记、国家主席强调，越南始终相信APEC所选择的价值和道路，并坚信凭借政治决心和21个成员经济体携手同心，APEC将不断壮大，克服新时代一切挑战，继续引领地区进入更加突破和辉煌的新纪元。本着这一精神和愿望，苏林总书记、国家主席介绍了2027年APEC会议主题“共建自立自强、创新创意与共同繁荣的新纪元”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FxX4FBcBlAcyvhgPS0_UDaQJom-5jNsJbr5mWAdiAuMCIg330png4n6B6ZKYyoF35%2Fvnanet-logo-apec.png.avif&q=75" alt="vnanet-logo-apec.png"></div><p align="center"><em>vnanet-logo-apec.png</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/xX4FBcBlAcyvhgPS0_UDaQJom-5jNsJbr5mWAdiAuMCIg330png4n6B6ZKYyoF35/vnanet-logo-apec.png.avif?w=800&ssl=1&quality=75" alt="vnanet-logo-apec.png"></div><p align="center"><em>vnanet-logo-apec.png</em></p>
 
 苏林总书记、国家主席强调，越南以巨大荣誉和对地区共同未来的深刻责任意识，承接2027年APEC东道主重任。越南将与各成员密切配合，使2027年APEC会议既继承、发扬论坛价值和成果，又开辟新方向，帮助各经济体保持快速可持续发展，巩固自强能力，激发经济中所有主体的潜力和创造力。 为落实2027年APEC会议主题，在密切磋商并获得各成员经济体广泛共识基础上，越南提出2027年APEC会议三大优先，即提高经济生产率、推动地区贸易和投资、提高经济韧性和活跃度以及民众生活质量。 苏林总书记、国家主席强调，第三次担任APEC东道主标志着越南一体化进程迈出的重要一步。越南承诺做用心倾听以巩固共识、促进对接以扩大合作的东道主，与各成员共同创造具有长远价值的成果。2027年APEC之旅将走过越南各地方，有各企业和各阶层人民的参与，并汇聚在珍珠岛富国——2027年APEC领导人会议周举办地。 苏林总书记、国家主席郑重邀请各位领导人、代表、企业界和国际友人2027年来到越南参与会议周，共同交流战略方向，为地区未来作出重要决策，同时探索一个美丽、富有特色、活跃、创新、开放和好客的越南。 2027 APEC越南年开启论坛合作新征程，各成员经济体和国际社会高度关注并期待越南为亚太地区共同发展和繁荣未来作出贡献。（完）
 
@@ -438,7 +486,7 @@
 
 越通社河内——12月14日上午，越南政府副总理胡国勇在政府总部主持召开关于山区与少数民族地区住房用地、生产用地及生活用水供水等问题的会议。会上，胡国勇要求，将解决上述问题确定为重点、紧迫和经常性任务，优先安排资源予以落实，力争到2030年基本解决少数民族群众住房用地、生产用地和生活用水短缺等问题。 援助需求仍然较大 会上，民族与宗教部副部长伊荣托尔表示，2021-2025年期间，中央财政已为《山区与少数民族地区经济社会发展国家目标计划》中的项目1拨款7.029万亿越盾。2021-2026年期间，用于住房用地、生产用地和生活用水三项援助内容的总经费为6.477万亿越盾。 截至目前，各地方已为5569户家庭提供住房用地，面积超过90公顷；为19225户家庭提供生产用地，面积近667公顷，分别完成既定目标的32%和近41%。超过25.5万户家庭获得分散式生活供水援助；552个供水工程得到维修，996个集中供水工程建成并投入使用，惠及22.2万户家庭。 目前面临的主要困难是缺乏符合条件、可分配给群众的土地；土地平整和工程施工成本较高，超出地方和群众的配套资金能力。此外，统计数据尚未明确区分实际获得土地、已完成法律手续以及仅获得资金援助的家庭数量。 2026-2030年期间，各地方建议为37667户家庭提供住房用地，为27656户家庭直接提供生产用地，为45247户家庭开展职业培训和职业转型援助；为近17.4万户家庭提供分散式生活供水援助，维修1483个供水工程，新建1896个集中供水工程。建议所需经费总额约为20.54万亿越盾；另有超过16.9万户家庭有贷款需求，贷款总额约为11.62万亿越盾。 各部委、部门建议审查资金拨付缓慢的原因，主动整合国家目标计划、公共投资计划及其他合法资金来源。国防部代表还建议，将住房用地、生产用地和生活用水援助与居民安置、经济社会发展以及国防安全巩固相结合，优先支持边境地区和经常遭受自然灾害影响的地区。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/thxHeyXF0d0SHGLmA0ewc8vi5_8gFvUHMksCshISMhRpxOnZ9IqLMiS5cOVpXEOlMJEnq71QV7d6UtLpcnOc6Be922k3wB4qUwPknCWxGyK2C36G7Lkfn9wJgyXs468pegYEXBMIkLUBm_8YCDWrI_ODHKcfPB5p3fvuNNyUgsI7JO1lw7yXIdxc0BUApezR1b7GojcBLkP74LRWqLwz8Q/vnanet_potal-pho-thu-tuong-ho-quoc-dung-hop-ve-cac-van-de-thiet-yeu-cho-vung-dong-bao-dan-toc-thieu-so-va-mien-nui-9218748.jpg.avif?w=800&ssl=1&quality=75" alt="vnanet_potal-pho-thu-tuong-ho-quoc-dung-hop-ve-cac-van-de-thiet-yeu-cho-vung-dong-bao-dan-toc-thieu-so-va-mien-nui-9218748.jpg"></div><p align="center"><em>vnanet_potal-pho-thu-tuong-ho-quoc-dung-hop-ve-cac-van-de-thiet-yeu-cho-vung-dong-bao-dan-toc-thieu-so-va-mien-nui-9218748.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FthxHeyXF0d0SHGLmA0ewc8vi5_8gFvUHMksCshISMhRpxOnZ9IqLMiS5cOVpXEOlMJEnq71QV7d6UtLpcnOc6Be922k3wB4qUwPknCWxGyK2C36G7Lkfn9wJgyXs468pegYEXBMIkLUBm_8YCDWrI_ODHKcfPB5p3fvuNNyUgsI7JO1lw7yXIdxc0BUApezR1b7GojcBLkP74LRWqLwz8Q%2Fvnanet_potal-pho-thu-tuong-ho-quoc-dung-hop-ve-cac-van-de-thiet-yeu-cho-vung-dong-bao-dan-toc-thieu-so-va-mien-nui-9218748.jpg.avif&q=75" alt="vnanet_potal-pho-thu-tuong-ho-quoc-dung-hop-ve-cac-van-de-thiet-yeu-cho-vung-dong-bao-dan-toc-thieu-so-va-mien-nui-9218748.jpg"></div><p align="center"><em>vnanet_potal-pho-thu-tuong-ho-quoc-dung-hop-ve-cac-van-de-thiet-yeu-cho-vung-dong-bao-dan-toc-thieu-so-va-mien-nui-9218748.jpg</em></p>
 
 会议场景。图片：越通社
 
@@ -452,7 +500,7 @@
 
 *2026-12-13 17:17｜更新：2026-12-13 17:44｜Vietnam+ (VietnamPlus)*
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt8uCNQyXpkTywpoO_vmzOn2EbzOs4osxN0qk7iwf75zYpdMFKR-0L2CDEO2hejOZMw/vnanet-ha-noi2.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt8uCNQyXpkTywpoO_vmzOn2EbzOs4osxN0qk7iwf75zYpdMFKR-0L2CDEO2hejOZMw%2Fvnanet-ha-noi2.jpg.webp&q=75"></div>
 
 越通社河内——12月12日晚，在河内创新倡议计划框架下，为响应2026年越南国家创新创业节（TECHFEST Vietnam 2026）、迎接2027 APEC越南年，河内市正式启动河内市科学技术与创新发展基金（HANSTIF），同时推出超级应用iHanoi（SuperApp iHanoi）和科学技术、创新与数字化转型政策支持门户HanoiNext两大数字平台。 河内市科学技术与创新发展基金是专门性金融机构，定位为动员和疏通各类资源、服务于首都科学技术、创新和数字化转型的重要工具。 通过资助、项目委托和扶持等形式，HANSTIF重点推动科学研究、技术应用转让与创新，支持科研成果商业化转化，培育发展科技型企业和创新创业企业。该基金同时为科学技术、创新与数字化转型基础设施建设提供资金及贷款贴息支持；助力知识产权保护、管理、开发及商业化运营；提升科技实力；构建创新创业生态系统；推进监管沙盒试点及研究生培养工作。 此前，12月10日，HANSTIF与国家技术创新基金（NATIF）签署了全面合作谅解备忘录，开辟了国家级科技金融机构与河内市之间的协调联动与资源对接机制。同时，该基金还加强与国家科学技术发展基金（NAFOSTED）的合作，推动在资助、项目委托及支持技术创新方面的经验共享与资源整合。 在补充金融资源的同时，河内市推出的超级应用iHanoi致力于打造统一数字平台，全面连接全市行政、经济、社会及民生各项活动，助力市民和企业只需使用一个账号，即可在同一平台上便捷获取全市多项政务服务、便民功能及资讯信息。 与iHanoi同步推出的HanoiNext科学技术、创新与数字化转型政策支持门户，旨在为企业获取河内市各项扶持政策提供便利。通过该平台，企业能够及时查询全市各类扶持计划、政策机制与资源信息，在线申请并办理科学技术、创新及数字化转型领域的政策享受手续。 越南科技部副部长黄明在活动上发表讲话时评价称，近年来，河内市充分彰显了全国创新领头羊的作用。2026年，河内市继续在地方创新指数排名中位居全国首位；构建起连接科研院所、高等院校、企业与投资者的创新生态系统；依据《首都法》主动实施监管沙盒机制；按企业化模式运营河内创新中心，设立并投入运行风险投资基金，同时出台了多项支持创新创业的专项政策。 黄明表示，凭借特殊的地位与巨大潜力，河内市在下一阶段需树立更高目标，努力跃升为具有区域和国际竞争力的创新中心，同时发挥好连接与引领国家创新生态系统的排头兵作用。 为实现这一目标，黄明建议河内市聚焦四大重点方向：一是培育具有国际竞争力的创新生态系统；二是充分发挥中央机构、科研院所、高等院校及高素质人才集聚优势，同时用好用足《首都法》赋予的特殊机制，优先发展人工智能、半导体、量子技术等战略性技术。 第三，河内应率先开展新机制、新政策和新创新模式试点；充分释放《首都法》特殊机制效能，在监管沙盒（sandbox）领域走在前列，试点范围不仅涵盖新技术，还要延伸至新商业模式、新管理方式及新合作机制。 此外，河内市还要充分发挥联动全国各创新生态系统的领头羊作用，主动加强与胡志明市、岘港市、海防市及其他地方的协同配合，实现数据、专家人才、投资机构、基础设施及高效模式的互联互通与共建共享。借此发挥各地独特优势，凝聚成国家创新生态系统的强大合力。（完）
 
@@ -464,7 +512,7 @@
 
 *2026-12-15 20:57｜更新：2026-12-16 03:36｜Vietnam+ (VietnamPlus)*
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt8uCNQyXpkTywpoO_vmzOn1ZXVZfzcJkhnxdoS45Ad5y-m2BiO6FRIjyjr2tnAPJnApPyC9Zp4j3y-RRiLlDi8lRNHjg45vUTylZa1tg5DRefSaScru0VUdaTljHUDff2umvuKBxsHTwSfiMWhzED-OmevdIXqssrhCb9th907eOqvDrSpSLD9a4R3qtSgucwg/vnanet_potal-giam-doc-hoc-vien-chinh-tri-quoc-gia-ho-chi-minh-tiep-dieu-phoi-vien-thuong-tru-lhq-tai-viet-nam-9222237.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt8uCNQyXpkTywpoO_vmzOn1ZXVZfzcJkhnxdoS45Ad5y-m2BiO6FRIjyjr2tnAPJnApPyC9Zp4j3y-RRiLlDi8lRNHjg45vUTylZa1tg5DRefSaScru0VUdaTljHUDff2umvuKBxsHTwSfiMWhzED-OmevdIXqssrhCb9th907eOqvDrSpSLD9a4R3qtSgucwg%2Fvnanet_potal-giam-doc-hoc-vien-chinh-tri-quoc-gia-ho-chi-minh-tiep-dieu-phoi-vien-thuong-tru-lhq-tai-viet-nam-9222237.jpg.webp&q=75"></div>
 
 越通社河内——12月15日下午，越共中央政治局委员、胡志明国家政治学院院长段明训副教授在胡志明国家政治学院会见了即将结束驻越任期前来辞行的联合国常驻越南协调员宝琳·塔梅西斯（Pauline Tamesis）。 会见时，段明训高度评价胡志明国家政治学院与联合国开发计划署（UNDP）及联合国驻越各机构在政策咨询、公共治理与行政管理、促进性别平等、增强女性领导力、发展绿色经济、干部教育培训及学术交流等诸多领域取得的丰硕合作成果。 段明训希望，宝琳·塔梅西斯今后无论担任何种职务，都能继续分享经验，为胡志明国家政治学院与联合国各合作伙伴之间的合作顺利延续作出贡献。 宝琳·塔梅西斯表示，联合国与胡志明国家政治学院之间的伙伴关系是双方多年来持续发展关系、建立互信和开展合作的成果。她指出，联合国工作的重点是坚持以人为中心的发展理念；胡志明国家政治学院在基于证据的反馈机制中发挥着重要作用，有助于衡量领导干部队伍、国家机关以及包括联合国在内的各合作伙伴履行问责责任的情况。 宝琳·塔梅西斯认为，在保持经济高速增长的同时推进绿色转型，是一项不易实现的平衡任务，需要采取特别措施，运用数据和衡量指标，确保不让任何人掉队。 宝琳·塔梅西斯强调，联合国将继续推动合作，落实《2027—2031年越南—联合国合作框架》，各项优先事项将紧密契合越南共产党第十四次全国代表大会确立的发展方向，涵盖全面开发人力资本、依托数字化转型推动经济转型、保护环境以及适应和减缓气候变化、完善国家治理与法治建设等领域。 段明训对宝琳·塔梅西斯的上述观点表示赞同，并强调在国家发展进程中可持续增长的根本动力正是在于妥善解决好社会民生、人的发展、生态环境与绿色转型问题，并将文化保护转化为推动经济社会发展的内生资源。（完）
 
@@ -478,7 +526,7 @@
 
 越通社胡志明市 ——胡志明市人民委员会14日颁布第8320号决定，将昆岛特区军民医学中心并入胡志明市卫生局下属115人民医院。这是提高昆岛特区诊疗质量、确保民众公平获得医疗服务的一项措施。 根据决定，自2027年1月1日起，115人民医院将接收昆岛特区军民医学中心。合并后，115人民医院按照“一个机构、两个院区”模式运行，其中第二院区设在昆岛特区。 胡志明市人民委员会责成卫生局指导115人民医院在昆岛院区组织活动，确保诊疗活动的稳定性和连续性，加强人力资源轮换和培训，开展技术转让和提供符合实际需求的专业支持。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/xX4FBcBlAcyvhgPS0_UDaVzOWdG86F2IUf3kFR1JrWBCLZ-YqHR2J9G11KbkZ0woX3Jw2W7hZlm0La4KXvN-TsqWNoFelEJnBdHpHXxuopYvQjgA7O0c6NgM5RaBX6hA/phau-thuat-thanh-cong-ca-noi-soi-dau-tien-tai-dac-khu-con-dao.jpg.avif?w=800&ssl=1&quality=75" alt="phau-thuat-thanh-cong-ca-noi-soi-dau-tien-tai-dac-khu-con-dao.jpg"></div><p align="center"><em>phau-thuat-thanh-cong-ca-noi-soi-dau-tien-tai-dac-khu-con-dao.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FxX4FBcBlAcyvhgPS0_UDaVzOWdG86F2IUf3kFR1JrWBCLZ-YqHR2J9G11KbkZ0woX3Jw2W7hZlm0La4KXvN-TsqWNoFelEJnBdHpHXxuopYvQjgA7O0c6NgM5RaBX6hA%2Fphau-thuat-thanh-cong-ca-noi-soi-dau-tien-tai-dac-khu-con-dao.jpg.avif&q=75" alt="phau-thuat-thanh-cong-ca-noi-soi-dau-tien-tai-dac-khu-con-dao.jpg"></div><p align="center"><em>phau-thuat-thanh-cong-ca-noi-soi-dau-tien-tai-dac-khu-con-dao.jpg</em></p>
 
 昆岛军民医学中心一个急性阑尾炎腹腔镜手术。图自越通社
 
@@ -550,7 +598,7 @@
 
 越通社胡志明市 ——2027年第十届邦美蜀咖啡节将在更广阔空间举办，连接各原料区、村寨、高原旅游点与沿海地区。 今年咖啡节以“邦美蜀——世界罗布斯塔咖啡之都”为主题，预计吸引游客130万人次。 得乐省文化、体育和旅游厅厅长、咖啡节组委会常务委员陈鸿进在15日于胡志明市举行的第十届邦美蜀咖啡节宣传活动上表示，该活动旨在宣传邦美蜀咖啡品牌、发展精品咖啡、促进咖啡和农产品加工投资；致敬咖啡种植者、加工者和经营者，介绍各民族文化和刺激旅游需求。 今年咖啡节还与纪念邦美蜀胜利52周年（1975年3月10日—2027年3月10日）和富安解放52周年（1975年4月1日—2027年4月1日）活动相结合。约25项活动按三大内容组展开，包括宣传推广、咖啡节后留下的工程项目和产品以及系列相关活动和响应计划。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/xX4FBcBlAcyvhgPS0_UDaeUupy9Oi8jWjT8_Eui17a7Y4Jh9U6ZbK8aKJx26NkPVx3ydfi0RiCOYjABFemz3p5e01kh15lUDpF0mn4wTXW8199ZSVPz_Gk3TXHw4JL2omUS_GgDS-QJbF1RI1k7dVB1pavkZgrXXEM-LQk8KToxbulznWIKrMqcDTL__OdVB05CJ2AGcdqDPQna1yBWqjg/vnanet_potal-tp-ho-chi-minh-chuoi-su-kien-quang-ba-va-cong-bo-chu-de-le-hoi-ca-phe-buon-ma-thuot-lan-thu-10-nam-2027-9222187-2.jpg.avif?w=800&ssl=1&quality=75" alt="vnanet_potal-tp-ho-chi-minh-chuoi-su-kien-quang-ba-va-cong-bo-chu-de-le-hoi-ca-phe-buon-ma-thuot-lan-thu-10-nam-2027-9222187-2.jpg"></div><p align="center"><em>vnanet_potal-tp-ho-chi-minh-chuoi-su-kien-quang-ba-va-cong-bo-chu-de-le-hoi-ca-phe-buon-ma-thuot-lan-thu-10-nam-2027-9222187-2.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FxX4FBcBlAcyvhgPS0_UDaeUupy9Oi8jWjT8_Eui17a7Y4Jh9U6ZbK8aKJx26NkPVx3ydfi0RiCOYjABFemz3p5e01kh15lUDpF0mn4wTXW8199ZSVPz_Gk3TXHw4JL2omUS_GgDS-QJbF1RI1k7dVB1pavkZgrXXEM-LQk8KToxbulznWIKrMqcDTL__OdVB05CJ2AGcdqDPQna1yBWqjg%2Fvnanet_potal-tp-ho-chi-minh-chuoi-su-kien-quang-ba-va-cong-bo-chu-de-le-hoi-ca-phe-buon-ma-thuot-lan-thu-10-nam-2027-9222187-2.jpg.avif&q=75" alt="vnanet_potal-tp-ho-chi-minh-chuoi-su-kien-quang-ba-va-cong-bo-chu-de-le-hoi-ca-phe-buon-ma-thuot-lan-thu-10-nam-2027-9222187-2.jpg"></div><p align="center"><em>vnanet_potal-tp-ho-chi-minh-chuoi-su-kien-quang-ba-va-cong-bo-chu-de-le-hoi-ca-phe-buon-ma-thuot-lan-thu-10-nam-2027-9222187-2.jpg</em></p>
 
 第十届邦美蜀咖啡节宣传活动期间举行的产品展示活动。图自越通社
 
@@ -566,7 +614,7 @@
 
 越通社广宁 ——绿色旅游发展不再是一项鼓励性选择，而已成为生存要求和新的增长动力，帮助这个“无烟产业”提高竞争力、保护自然资源并为社区创造可持续生计。这是2026年第二届全国绿色旅游年度论坛上强调的核心信息。该论坛由文化、体育和旅游部责成越南国家旅游局、《前锋报》和广宁市近日在下龙坊联合举办，约200名国内外代表参加。 2026年标志着越南旅游机制体制的转折点。越共中央政治局2026年8月22日颁布了关于“在新纪元将越南旅游发展成为经济支柱产业”的第26-NQ/TW号决议，为破解瓶颈、推动旅游业可持续增长开辟了新机遇。 2026年前11个月，越南全国接待国际游客2160万人次，国内游客1.42亿人次。这一强劲增长对保护自然和文化资源提出了紧迫要求。 尽管减少塑料垃圾、使用电动车或无碳旅游等许多模式已在姑苏、会安、昆岛、吉婆、永隆初步见效，但绿色转型进程仍因缺乏统一国家标准体系、绿色信贷资金有限、环境基础设施压力和价值链联结松散等。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/xX4FBcBlAcyvhgPS0_UDaa5VR2J_DqIUybLcd0rPwBoLT_MvAXy7NSFdTiQJ_NajO9aIqOp-K3fSSiUaxA12NEz4iMlfiWZx0FJznYzJb30Hog8D4R0_4gWHaUTY7KdDsov1M5AZlAR9txyTIb2bMg/vnanet_potal-thuc-day-chuyen-doi-xanh-thuc-chat-cho-du-lich-viet-nam-9214580-2.jpg.avif?w=800&ssl=1&quality=75" alt="vnanet_potal-thuc-day-chuyen-doi-xanh-thuc-chat-cho-du-lich-viet-nam-9214580-2.jpg"></div><p align="center"><em>vnanet_potal-thuc-day-chuyen-doi-xanh-thuc-chat-cho-du-lich-viet-nam-9214580-2.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FxX4FBcBlAcyvhgPS0_UDaa5VR2J_DqIUybLcd0rPwBoLT_MvAXy7NSFdTiQJ_NajO9aIqOp-K3fSSiUaxA12NEz4iMlfiWZx0FJznYzJb30Hog8D4R0_4gWHaUTY7KdDsov1M5AZlAR9txyTIb2bMg%2Fvnanet_potal-thuc-day-chuyen-doi-xanh-thuc-chat-cho-du-lich-viet-nam-9214580-2.jpg.avif&q=75" alt="vnanet_potal-thuc-day-chuyen-doi-xanh-thuc-chat-cho-du-lich-viet-nam-9214580-2.jpg"></div><p align="center"><em>vnanet_potal-thuc-day-chuyen-doi-xanh-thuc-chat-cho-du-lich-viet-nam-9214580-2.jpg</em></p>
 
 宣光省陇句乡倮倮寨村村长辛夷盖在论坛上发表讲话。图自越通社
 
@@ -582,13 +630,13 @@
 
 越通社河内——2026年机队扩充竞赛、多条新航线密集开通以及航空港基础设施投资提速，正为越南航空业带来前所未有的发展机遇。高空经济有望为2027年国内生产总值（GDP）增长注入强劲动力，并在未来数十年间开辟全新的发展空间。 购买飞机与拓展航线竞赛如火如荼 2026年标志着越南航空业迎来具有里程碑意义的转型阶段，商业航空运输能力在机队规模和航线网络密度两方面均实现强劲突破。 据国际航空运输协会（IATA）最新发布的展望报告，受地缘政治冲突导致航空燃油价格飙升的压力影响，2026年全球航空客运量预计仅微增0.7%（预计2027年将达到2.2%）。 与全球市场的低迷态势形成鲜明对比，越南航空市场却录得了令人瞩目的两位数增长。2026年前11个月，全国各航空港旅客吞吐量已达1.216亿人次，同比增长10.8%；其中国际旅客达4740万人次，同比增长11.6%；货物吞吐量达180万吨，同比增长10.5%。这一强劲增长势头推动整个行业逼近2026年全年目标，即创纪录地实现客运量9400万人次（增长13%）和货运量160万吨（增长9.3%），从而为2027年实现国际旅客接待量2800万至2900万人次、服务国内旅客1.55亿人次的目标奠定了坚实基础。 据英国航空数据分析机构OAG发布的数据，河内至胡志明市航线在2026年继续位列全球最繁忙国内航线前五强，全年运送旅客1160万人次，充分证明了越南航空市场在全球航空版图上的“热度”。该航线日均提供约2.5万个座位，越南国家航空公司（Vietnam Airlines）、越捷航空公司（Vietjet Air）、太阳富国航空公司（Sun PhuQuoc Airways）、越旅航空公司（Vietravel Airlines）以及越竹航空公司（Bamboo Airways）等5家本土航司进行了激烈而活跃的市场竞争。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/POP_JT9s5vqeMU5RDjAR5mGgq_irzh6e81FCtTWR7NRJEPBLVdLyYlRw-a6QyoBi/a2-online.jpg.avif?w=800&ssl=1&quality=75" alt="a2-online.jpg"></div><p align="center"><em>a2-online.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FPOP_JT9s5vqeMU5RDjAR5mGgq_irzh6e81FCtTWR7NRJEPBLVdLyYlRw-a6QyoBi%2Fa2-online.jpg.avif&q=75" alt="a2-online.jpg"></div><p align="center"><em>a2-online.jpg</em></p>
 
 隆城国际航空港效果图
 
 推动这一跨越式发展的直接动力，源自国内各家航空公司扩充机队的激烈角逐。截至10月中旬，越南登记在册飞机总数已达261架，创历史新高，较2025年增加了26架。 得益于充裕的机队资源和快速的现代化进程，越南天空的互联互通图景呈现出前所未有的活跃态势。在2026年冬春航季航班计划中，越南航空市场汇聚了多达83家国内外航空公司，共运营276条国际航线，直通全球各大经济与旅游中心。 11月初，空中客车集团（Airbus）国际业务执行副总裁沃特·范·维尔施（Wouter van Wersch）在新闻发布会上表示，未来20年越南航空客运量年均增速预计将达7.7%，是全球平均水平的两倍。据空客预测，未来20年越南将需要新增多达1000架新飞机，以满足这一爆发式增长需求，从而使越南市场成为全球航空业最具活力的增长中心之一。 超级基础设施项目搭建高空经济腾飞新跳板 在地面端，秉持“基础设施先行、为增长铺路”的战略思维，2026年越南航空基础设施投资浪潮同样呈现出前所未有的“热度”。 新山一、内排等重点航空港不断优化运行流程、提升时刻协调参数，并按照国际航空运输协会（IATA）最新标准规范地面服务流程，以有效缓解超负荷运行压力。 在祖国最南端，金瓯航空港升级改造项目已于12月初圆满完成校飞验证，准备在2027年春节客运高峰前夕正式恢复运营，为从金瓯角直通各大经济中心开辟了全新的航空互联空间。 值得一提的是，2026年资金流向和施工进度的核心全面聚焦于具有区域影响力的超级航空港项目。隆城国际航空港（一期工程）大型工地迈入技术收尾和联调联试阶段，规划到2030年年旅客吞吐量达3000万人次的北宁嘉平国际航空港正在获政府指示采用特殊机制，以加快征地拆迁进度并开工建设连接首都河内的交通大动脉。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/POP_JT9s5vqeMU5RDjAR5poxR90Huq32VQquGq_2N61JEPBLVdLyYlRw-a6QyoBi/a3-online.jpg.avif?w=800&ssl=1&quality=75" alt="a3-online.jpg"></div><p align="center"><em>a3-online.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FPOP_JT9s5vqeMU5RDjAR5poxR90Huq32VQquGq_2N61JEPBLVdLyYlRw-a6QyoBi%2Fa3-online.jpg.avif&q=75" alt="a3-online.jpg"></div><p align="center"><em>a3-online.jpg</em></p>
 
 富国国际航空港效果图
 
@@ -612,7 +660,7 @@
 
 贯彻落实越南共产党第十四次全国代表大会文件精神以及中央政治局2026年1月7日颁布的关于发展越南文化的第80-NQ/TW号决议，广宁将文化产业确定为重要增长动力，着力从单纯开发资源转向建设创意生态体系。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/thxHeyXF0d0SHGLmA0ewc60U_gOMxLzgTZxTA3BWK303GtBRFQTyLpsNx9zEsPuh5d2iW_A2m-_NpcpEuzn8Sw/vnanet-quang-ninh2.jpg.avif?w=800&ssl=1&quality=75" alt="vnanet-quang-ninh2.jpg"></div><p align="center"><em>vnanet-quang-ninh2.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FthxHeyXF0d0SHGLmA0ewc60U_gOMxLzgTZxTA3BWK303GtBRFQTyLpsNx9zEsPuh5d2iW_A2m-_NpcpEuzn8Sw%2Fvnanet-quang-ninh2.jpg.avif&q=75" alt="vnanet-quang-ninh2.jpg"></div><p align="center"><em>vnanet-quang-ninh2.jpg</em></p>
 
 龙血树花在陡峭的山崖旁绽放。图片：越通社
 
@@ -627,44 +675,6 @@
 凭借丰富的遗产资源和持续增长的旅游市场，广宁有望将文化与自然资源转化为具有较高附加值的特色旅游产品。统筹推进遗产保护、创新发展和社区参与，将为当地提升竞争力、实现旅游业可持续发展奠定基础，同时向国际社会宣传广宁乃至越南的形象。（完）
 
 標籤：第80-NQ/TW号决议、广宁市、世界自然遗产、下龙湾、名胜古迹群、文化遗产资源、文化旅游
-
-
----
-### 边境旅游的独特魅力
-
-*2026-12-13 09:00｜Vietnam+ (VietnamPlus)*
-
-越通社老街省——老街省边境旅游不仅有助于增进民间友好交流、巩固对外关系，还能有效挖掘边境地区旅游潜力，推动当地经济社会高质量发展。
-
-长期以来，老街火车站一直被视为河内—老街铁路线的终点站，也是游客前往沙坝、伊子、北河或经河口口岸前往中国的主要中转门户。如今，拥有百年历史铁路线的老街火车站，正凭借丰富多彩的文化活动、主题展览以及特色旅游专列，蜕变为极具吸引力的全新体验式旅游目的地。
-
-据悉，11月24日上午，老街省文化、体育与旅游厅在老街火车站举行欢迎仪式，迎接搭乘“沙坝—东京遗产号”（Chapa-Tonkin Heritage Express）旅游专列从河内抵达老街的游客团。该趟列车于11月23日21时45分从河内火车站发车，搭载着来自印度、韩国、新加坡等多个国家的160名游客，于11月24日凌晨5时20分顺利抵达老街站。该专列按照高端旅游标准设计打造，车厢空间充满浓郁的越南文化印记，为游客探索越南西北地区的旅程增添了别具一格的全新体验。
-
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/POP_JT9s5vqeMU5RDjAR5jQ8r8CuKRUxrAAAsWZbbckaXi94YTLGtCYSQsMlUZj17m8uOg4C80L4M2oU2o_Vkxw-4NOtb7m6OGTfzeNY2ddNwDOcACeY8LP0D0X0q673lRJXSLzlXzFpB7DjzDSFq59cE9RzkbdPlH4ZnLjbuqk/vnanet_potal-lao-cai-phan-dau-don-tren-85-trieu-luot-du-khach-trong-nam-2024-7283298-2.jpg.avif?w=800&ssl=1&quality=75" alt="vnanet_potal-lao-cai-phan-dau-don-tren-85-trieu-luot-du-khach-trong-nam-2024-7283298-2.jpg"></div><p align="center"><em>vnanet_potal-lao-cai-phan-dau-don-tren-85-trieu-luot-du-khach-trong-nam-2024-7283298-2.jpg</em></p>
-
-老街省旅游的独特魅力。图自越通社
-
-乘火车前往老街旅游不仅是一种便捷、安全的出行方式，更为广大游客尤其是外国游客带来了诸多独特而有趣的体验。据相关职能部门统计，2026年初至11月底，经老街火车站抵达的国际游客总量约达45万人次，同比增长28%。
-
-老街边境地区的旅游吸引力还源于当地多彩的边境文化交融、便捷高效的出入境手续，以及从一日游到深度探索中国云南省等多样化的旅游线路衔接。2026年初至第三季度末，经老街国际口岸出入境的人员总量已接近420万人次。庞大的出入境客流量充分反映出边境商贸与跨境旅游需求的持续升温，为当地商贸及服务业的蓬勃发展注入了强劲动力。
-
-老街—阿姆松（A Mú Sung）—伊子边境旅游线路正日益成为众多游客的热门目的地。这条线路将繁华热闹的边贸城镇与原生态的自然风光、深厚的历史底蕴以及海拔2000多米以上浓郁的哈尼族传统文化融为一体。
-
-这条线路上极具意义的地标是位于阿姆松乡的国家边境主权的庄严象征——龙坡旗台（Lũng Pô），铭记着边防官兵的牺牲奉献。从31.43米高的旗台上俯瞰，游客可将92号界碑周边尽收眼底，那里正是龙坡溪汇入红河之处，是红河流入越南国土的第一站。
-
-阿姆松边防屯政治委员裴忠成中校表示，这里已成为激发广大民众、团员青年和学生民族自豪感的常见目的地。
-
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/POP_JT9s5vqeMU5RDjAR5jQ8r8CuKRUxrAAAsWZbbckaXi94YTLGtCYSQsMlUZj17m8uOg4C80L4M2oU2o_Vkxw-4NOtb7m6OGTfzeNY2ddNwDOcACeY8LP0D0X0q673hbKUdSev2YmcljX7dH3CeJ9cE9RzkbdPlH4ZnLjbuqk/vnanet_potal-lao-cai-phan-dau-don-tren-85-trieu-luot-du-khach-trong-nam-2024-7283298-3.jpg.avif?w=800&ssl=1&quality=75" alt="vnanet_potal-lao-cai-phan-dau-don-tren-85-trieu-luot-du-khach-trong-nam-2024-7283298-3.jpg"></div><p align="center"><em>vnanet_potal-lao-cai-phan-dau-don-tren-85-trieu-luot-du-khach-trong-nam-2024-7283298-3.jpg</em></p>
-
-老街省旅游的独特魅力。图自越通社
-
-距离阿姆松60多公里的伊子，则以其雄浑壮美的风光、缥缈翻涌的云海以及哈尼族同胞的传统文化空间吸引着四方游客。目前，当地共有21家住宿设施，基本能够满足国内外游客的观光与体验需求，特色亮点包括古老的夯土墙民居、色彩绚丽的周六集市传统织锦，以及连接越中两国的世界上最短的桥梁——天生桥。
-
-凭借历史遗迹、文化底蕴和口岸经济基础设施等优势，边境旅游正为老街省旅游业增长作出重要贡献。2026年前11个月，该省接待游客达1183万人次（超额完成年度计划5.26%），旅游总收入预计达49.126万亿越盾。
-
-老街省文化、体育与旅游厅副厅长陈山平表示，当地将继续着力深度挖掘边境文化与历史价值，力争到2030年接待游客1700万人次，旅游收入达到约80万亿越盾。（完）
-
-標籤：老街省、旅游、独特魅力、对外关系
 
 
 ---
@@ -1376,11 +1386,29 @@ Tasco Auto公司增长总监武世英指出，绿色交通不仅是以电动机�
 
 
 ---
+### APEC 2027：越南以外交合作拓展发展新空间
+
+*2026-12-16 15:06｜更新：2026-12-16 15:17｜Vietnam+ (VietnamPlus)*
+
+越通社河内——2026年是越南对外关系取得积极进展的一年。越南不仅持续巩固和深化国际关系，还着力将政治互信转化为经济、科技合作成果。意大利欧亚及地中海研究中心（CeSEM）分析师朱利奥·基纳皮（Giulio Chinappi）在接受越通社驻意大利记者采访时作出上述评价。 基纳皮认为，越南外交的重要成果不仅在于拓展国际伙伴网络，更在于将外交关系转化为推动经济和科技发展的实际动力。这体现了越南共产党第十四次全国代表大会确定的对外政策方向。 2026年，越南持续深化与欧洲重要伙伴的关系。越共中央总书记、国家主席苏林访问丹麦、比利时及欧洲机构、俄罗斯和法国，彰显越南加强与世界重要经济体和政治力量合作的决心。与此同时，越日两国11月通过共同战略愿景声明，越南与中国、俄罗斯、白俄罗斯等伙伴的合作也不断深化，进一步拓展至基础设施、能源、半导体、人工智能和人才培养等领域。 基纳皮指出，这些举措体现了越南坚持独立自主、推动外交关系多边化、多样化的方针。越南不仅积极参与国际事务，还主动提出倡议、推动确定合作重点，逐步成为促进各方对话与合作的重要桥梁。 在地缘政治紧张、全球供应链加速调整的背景下，越南积极提升在东盟的作用，参与多边机制并承担2027年亚太经合组织（APEC）会议东道主职责，体现了其外交政策的成熟，也凸显了外交对国家现代化发展的重要作用。 维护东盟中心地位 深化区域合作
+
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/Rk-N8DMe4JOoALYpj1MVQ-Uupy9Oi8jWjT8_Eui17a4Swsq7skmGLVY8S2wQK3_fQLLI52Tu3m2mDTQCvdGW3IpIxLKJBzQQ4rnaF6vQu-tHY6wAgxr3iiJcJNgkFO0xTkr40NWPEMPQufxfT_zFOGUk2qth-IUQYLn3Tklf_G65HseRoEUjCa2s_s_Ch0ktX6hp2H3ICR50JADfNilRT0J2noTfQma-QYJD08hmWcE/vnanet_potal-chuyen-tham-nga-va-phap-cua-tong-bi-thu-chu-tich-nuoc-to-lam-minh-chung-cho-tam-nhin-phat-trien-but-pha-cua-viet-nam-9017237.jpg.avif?w=800&ssl=1&quality=75" alt="vnanet_potal-chuyen-tham-nga-va-phap-cua-tong-bi-thu-chu-tich-nuoc-to-lam-minh-chung-cho-tam-nhin-phat-trien-but-pha-cua-viet-nam-9017237.jpg"></div><p align="center"><em>vnanet_potal-chuyen-tham-nga-va-phap-cua-tong-bi-thu-chu-tich-nuoc-to-lam-minh-chung-cho-tam-nhin-phat-trien-but-pha-cua-viet-nam-9017237.jpg</em></p>
+
+意大利欧亚及地中海研究中心（CeSEM）分析师朱利奥·基纳皮 图自越通社
+
+基纳皮高度评价越南为维护东盟中心地位所作的努力。他认为，越南始终支持以东盟团结、尊重国家主权、对话协商和寻求共识为基础的合作模式。维护东盟中心地位不仅是外交原则，也有助于增强东南亚国家的自主性，避免本地区沦为域外大国战略竞争的场所。 在2026年11月于马尼拉举行的第49届东盟峰会上，越南政府总理黎明兴提出三项战略方向：维护和平稳定的发展环境；推动共同增长、创新和可持续发展；增强东盟共同体的认同感与凝聚力。 在议会外交方面，越南代表团向第47届东盟各国议会联盟大会（AIPA）提交的4项决议均获通过，涉及互联互通风险治理、包容性增长、民间交流以及妇女参与负责任人工智能治理等内容，体现了议会外交在推动区域共识转化为政策实践方面的作用。 此外，基纳皮还肯定越南在柬埔寨、老挝、缅甸、越南合作机制（CLMV）和大湄公河次区域合作中的积极作用。2026年11月在河内举行的相关峰会聚焦基础设施互联互通、区域生产链建设和湄公河流域资源可持续管理，为深化次区域经济合作创造了条件。 谈及2027年APEC会议，基纳皮指出，越共中央总书记、国家主席苏林出席2026年在深圳举行的APEC领导人会议，体现了越南对开放、创新和区域合作的重视。APEC东道主职责由中国移交越南，也为延续区域合作倡议创造了条件。 他认为，越南的重要作用在于将东盟合作重点与亚太地区更广泛的发展议程相衔接，让发展中经济体的需求得到更多关注。 这是越南继2006年和2017年之后第三次举办APEC会议。与前两次相比，越南在经济现代化、工业化、国际贸易融入和区域供应链中的地位均有显著提升。 凭借地处东南亚中心地带的区位优势、广泛的自由贸易协定网络以及独立自主、多边化、多样化的外交政策，越南有条件在区域合作中发挥桥梁作用。 基纳皮认为，尽管越南经济仍面临国际形势波动、保护主义和贸易紧张等挑战，APEC 2027仍将为越南拓展市场、吸引投资和扩大资金来源提供重要机遇，并推动区域合作与越南科技创新和数字化转型战略相衔接。 选择富国岛作为2027年11月APEC领导人会议周举办地，也将为越南吸引投资、完善基础设施和展示发展成就创造机会。但会议成效最终取决于能否将外交共识转化为具有长远价值的经济和科技合作项目。
+
+围绕2027年APEC会议“共建自立自强、创新创意与共同繁荣的新纪元”主题，基纳皮提出三项合作建议。 一是推动科技创新、数字化转型和包容性人工智能发展，通过技术转让、人才培养、联合研究以及高校、公共部门和企业合作，降低先进技术应用成本，帮助中小企业和技术资源相对匮乏的经济体共享数字化转型成果。 二是深化区域互联互通，促进贸易便利化。各经济体应简化海关手续，完善一体化物流基础设施，加强贸易数字系统衔接，降低交易成本，推动新兴经济体更深度融入区域价值链。 三是加快能源转型，促进环境可持续发展。各方应加强能源安全，发展可再生能源，提升应对气候变化和可持续管理水资源的能力。越南在九龙江三角洲应对气候变化和推进能源现代化方面的实践，可为区域合作提供有益借鉴。 基纳皮表示，希望越南继续维护开放、包容、以规则为基础的区域贸易体系，积极应对全球经济碎片化风险，推动不同经济体开展建设性对话。APEC坚持协商一致和自愿参与原则，其价值在于促进政策协调、分享经验和推动共同倡议。 对越南而言，APEC 2027不仅是深化国际融入、拓展贸易投资、基础设施和先进技术合作的重要契机，也是展示经济活力和可靠合作伙伴形象的重要平台。越南能否进一步提升国际影响力，关键在于持续落实各方共识，推动合作倡议落地，取得超越会议周期的长远成果。 基纳皮最后强调，战略自主与国际合作相辅相成。越南的实践表明，一个国家既可以坚持符合自身国情的发展道路，也可以积极参与区域合作，为构建开放、包容、共同繁荣的区域秩序作出贡献。（完）
+
+標籤：APEC 2027、越南外交、区域合作、东盟中心地位、国际融入、经济合作、科技创新、数字化转型、供应链、富国岛
+
+
+---
 ### 越南祖国阵线中央委员会主席致信慰问中国地震灾区受影响家庭
 
 *2026-12-16 14:48｜更新：2026-12-16 14:51｜Vietnam+ (VietnamPlus)*
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQty4hwU6bJxWz-IHlElZErYHNGAPrOPMuHxEaeNJoW5am3Xop95ezOnVnyOwZpPCWi78hkUQ5n6KA3Org3r2X2WIp09Gssu3h3KBHpLN_tDTjaGi4iJOCOfnGxEEGNfXTmqE-AzhMZNFC_3RrKfNU2WCKYvTFlcVlpxMi1JtvNebS/vnanet_potal-dong-dat-tai-trung-quoc-61-nguoi-thiet-mang-hang-nghin-ngoi-nha-bi-hu-hai-9219375.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQty4hwU6bJxWz-IHlElZErYHNGAPrOPMuHxEaeNJoW5am3Xop95ezOnVnyOwZpPCWi78hkUQ5n6KA3Org3r2X2WIp09Gssu3h3KBHpLN_tDTjaGi4iJOCOfnGxEEGNfXTmqE-AzhMZNFC_3RrKfNU2WCKYvTFlcVlpxMi1JtvNebS%2Fvnanet_potal-dong-dat-tai-trung-quoc-61-nguoi-thiet-mang-hang-nghin-ngoi-nha-bi-hu-hai-9219375.jpg.webp&q=75"></div>
 
 越通社河内——获悉2026年12月14日中国甘肃省白银市会宁县发生严重地震，造成人员伤亡和财产重大损失，越共中央政治局委员、中央书记处书记、越南祖国阵线中央委员会主席裴氏明怀代表越南祖国阵线中央委员会致信中共中央政治局常委、全国政协主席王沪宁表示慰问。 慰问信中写道：“我谨代表越南祖国阵线中央委员会并以个人名义，向您并通过您向中国全国政协、遇难者和伤者家属以及受灾地区人民转达诚挚的慰问和深切的哀悼。” 裴氏明怀指出，发扬越中两国的优良友好传统以及越南祖国阵线与中国全国政协之间的密切合作关系，越南人民始终关心、同情并分担中国人民正在经历的困难和损失。 她表示，相信在中共中央总书记、国家主席习近平的英明领导下，在中国政府及时有效的指导和管理下，在中国人民齐心协力以及中国全国政协积极参与下，受灾地区人民一定能够克服困难，开展震后恢复重建工作，逐步恢复生产，早日恢复正常生活。（完）
 
@@ -1392,7 +1420,7 @@ Tasco Auto公司增长总监武世英指出，绿色交通不仅是以电动机�
 
 *2026-12-16 10:10｜更新：2026-12-16 10:24｜Vietnam+ (VietnamPlus)*
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt_-jk0GQ6uFaonke8dpd0JnNGAPrOPMuHxEaeNJoW5amqw8yZnBWf6Q0gPxsGtI2m1Re6tF0bcZpyMb2CT7ZS3jcGAQKFhrttSzPTklGGQlmsXwePvzxGXpJll8_F63gWMP8QA6GVmb3vm3cbRylpCw/vnanet_potal-chuyen-gia-malaysia-de-cao-vai-tro-cua-viet-nam-trong-khu-vuc-8799316.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt_-jk0GQ6uFaonke8dpd0JnNGAPrOPMuHxEaeNJoW5amqw8yZnBWf6Q0gPxsGtI2m1Re6tF0bcZpyMb2CT7ZS3jcGAQKFhrttSzPTklGGQlmsXwePvzxGXpJll8_F63gWMP8QA6GVmb3vm3cbRylpCw%2Fvnanet_potal-chuyen-gia-malaysia-de-cao-vai-tro-cua-viet-nam-trong-khu-vuc-8799316.jpg.webp&q=75"></div>
 
 越通社河内——主办2027年亚太经合组织（APEC）领导人会议为越南继续彰显其国际地位开辟重要机遇，从积极参与区域经济一体化的成员国转向积极塑造区域议程、促进区域合作的国家。
 
@@ -1420,7 +1448,7 @@ Tasco Auto公司增长总监武世英指出，绿色交通不仅是以电动机�
 
 *2026-12-16 08:59｜更新：2026-12-16 10:04｜Vietnam+ (VietnamPlus)*
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt8uCNQyXpkTywpoO_vmzOn2OVnMfaweImXjMHgPhPGhttscvWhnMCu6Zn0ittaghq0iCEw8AgQag40VK32r46iwMD-5r3Ksgg_RCUXS-ub8Zrg-OPp_vhRnks6AYwd0JqVMR9rqfQbOJHhrlMHWnZtubOtCgSusQXrUiXJPGPFxPCWfYKnoB36BHbxZvx86aOw/vnanet_potal-viet-nam-va-hungary-thuc-day-hop-tac-thuong-mai-dau-tu-giua-cong-dong-doanh-nghiep-hai-nuoc-9222376.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt8uCNQyXpkTywpoO_vmzOn2OVnMfaweImXjMHgPhPGhttscvWhnMCu6Zn0ittaghq0iCEw8AgQag40VK32r46iwMD-5r3Ksgg_RCUXS-ub8Zrg-OPp_vhRnks6AYwd0JqVMR9rqfQbOJHhrlMHWnZtubOtCgSusQXrUiXJPGPFxPCWfYKnoB36BHbxZvx86aOw%2Fvnanet_potal-viet-nam-va-hungary-thuc-day-hop-tac-thuong-mai-dau-tu-giua-cong-dong-doanh-nghiep-hai-nuoc-9222376.jpg.webp&q=75"></div>
 
 越通社河内——据越通社驻东欧记者报道，12月14日，匈牙利越南企业协会与越南军队企业协会在匈牙利首都布达佩斯联合举办贸易与投资促进会议，旨在加强两国企业间的联系，寻找合作伙伴，拓展商业合作。 越南驻匈牙利大使裴黎泰在会上发表讲话时强调，两国逾76年的传统友好关系、2018年建立的全面伙伴关系框架以及《越南与欧盟自由贸易协定》（EVFTA），为双方加强经贸与投资合作奠定了坚实基础。2026年前10个月，双边贸易额已突破17亿美元，预计全年将达到20亿美元。 裴黎泰指出，在越南确立两位数增长目标、大力推进以科学技术、创新与数字化转型为驱动的发展模式革新背景下，两国合作空间依然十分广阔，双方企业界应发挥先行引领作用，主动挖掘合作潜力。军队企业不仅肩负国防使命，还积极为国家经济发展作出贡献。凭借在国际合作方面的经验、能力和优势，越南军队企业可以成为匈牙利企业值得信赖的长期合作伙伴。 裴黎泰认为，匈牙利可以成为助力越南企业更深入开拓欧洲市场的重要桥梁，而越南则是匈牙利企业扩大在东南亚地区经贸投资业务的重要门户。他建议双方工商界继续保持密切沟通，主动深入了解彼此需求与优势，积极制定切实可行的合作方案。越南驻匈牙利大使馆及商务处将继续为两国企业建立伙伴关系创造有利条件。 会议期间，越南军队企业和匈牙利企业分别介绍了各自的实力、优势、产品和服务，并就市场需求、建立合作伙伴关系的可能性以及双方共同关注领域的合作机遇进行了交流。值此机会，匈牙利越南企业协会与越南军队企业协会签署了合作谅解备忘录。 此次会议是越南军队企业协会代表团12月12日至14日赴匈牙利开展贸易与投资促进活动的核心活动之一，有助于进一步拓展多元合作渠道、密切两国工商界联系并不断深化越匈全面伙伴关系。（完）
 
@@ -1434,7 +1462,7 @@ Tasco Auto公司增长总监武世英指出，绿色交通不仅是以电动机�
 
 天刚破晓，丐冷水上集市便热闹起来。来自各地的满载各类商品的船只纷纷汇聚于此。马达声、此起彼伏的招呼声和讨价还价声交织在一起，勾勒出一幅独具特色的水乡生活图景。如今，水上集市不仅是商品交易场所，更成为深受游客青睐的旅游目的地。游客可以乘船品尝咖啡、享用早餐，亲身体验这一延续数代的独特水上贸易文化。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/fyzgFVKJ5so/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FfyzgFVKJ5so%2Fhqdefault.jpg&q=75"></div>
 
 外国游客：这是一次非常棒的湄公河三角洲之旅。当地居民乘坐小船运送蔬菜、食品和水果，这让我感到十分新奇。这里人们的生活方式非常有趣。
 
@@ -1449,40 +1477,6 @@ Tasco Auto公司增长总监武世英指出，绿色交通不仅是以电动机�
 从保护文化遗产到开发高附加值旅游产品，芹苴市正逐步将文化资源转化为经济增长动力。通过加快数字技术在文化遗产保护和宣传推广中的应用，发展智慧旅游，深入挖掘节庆活动、传统艺术和夜间经济等领域的潜力，芹苴市将进一步提升旅游目的地的竞争力。这不仅有助于保护和传承水乡文化特色，也将为当地居民创造更多可持续的就业和增收机会，推动芹苴市逐步发展成为具有区域辐射带动作用的湄公河三角洲旅游中心。（完）
 
 標籤：芹苴市、水上集市
-
-
----
-### APEC 2027：汇聚知识、共创未来的机遇
-
-*2026-12-16 09:37｜更新：2026-12-16 09:43｜Vietnam+ (VietnamPlus)*
-
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQty4hwU6bJxWz-IHlElZErYHNGAPrOPMuHxEaeNJoW5amikjEsokHNBDiudoXq9C76yU8fyDEu91eS6gXWTVpSvOdDFr66j2oulxIGaexUFexsEPJ8O8XLw9g3TXqHrInYxDPOC0pX19RvbJAT-PXvNnJPzdeNDYbDL_i3OZVMlmQBKsyJf8NGrAxyjWKA2ntOw/vnanet_potal-tong-bi-thu-chu-tich-nuoc-thi-sat-kiem-tra-mot-so-cong-trinh-phuc-vu-apec-2027-tai-phu-quoc-9186718.jpg.webp?w=800&ssl=1&quality=75"></div>
-
-越通社河内——2027年将是越南第三次担任亚太经合组织（APEC）东道主，重点活动是预计于2027年11月在富国举行的APEC领导人会议周。越通社驻独联体记者采访了哈萨克斯坦越南知识分子协会创始主席、哈萨克斯坦纳扎尔巴耶夫大学计算机科学与人工智能学院教授杜德尊博士。他认为，这是一个值得自豪的里程碑，也是越南展示活力、融入国际社会并主动参与制定区域合作议程的机遇。 杜德尊博士认为，2027年APEC“共建自立自强、创新创意与共同繁荣的新纪元”这一主题为人工智能（AI）时代提出了新的发展方向。自强并不意味着事事都要依靠自身完成，而是指在国际合作基础上具备选择、吸收、发展和掌握技术的能力。从科技角度看，越南面临的最大机遇是从主要吸引资本、技术和生产活动，转向发展自身的研究、设计和技术创造能力。APEC可以为高校、研究院所、企业和投资者搭建联系平台，推动人工智能、自动化、半导体、清洁能源和高素质人才培养等领域的合作。衡量2027年APEC是否成功，应看会议结束后是否形成务实项目、开发出相关技术，以及培养出一代又一代人才。 2025年5月，越南与哈萨克斯坦将双边关系提升为战略伙伴关系，为双方合作开辟了新的空间。哈萨克斯坦在资源、能源以及亚欧大陆互联互通方面具有潜力；越南则在生产制造、经济融入和不断发展的技术生态系统方面拥有优势。尽管哈萨克斯坦不是APEC成员经济体，杜德尊博士认为，2027年APEC仍是推动越哈双边对接、通过越南扩大中亚与亚太地区联系的有利契机。 首先，在绿色能源转型方面，两国都需要发展可再生能源、提高电力使用效率并保障能源安全。双方研究团队可以在利用人工智能预测风电和太阳能发电、能源储存以及智能电网运行等方面开展合作。这也是杜德尊教授在纳扎尔巴耶夫大学领导的研究团队正在开展研究的领域。 第二个支柱是人工智能、数字化转型和自动化。他认为，两国可以共同开发服务于工业生产、物流、农业和基础设施管理的应用，同时分享数据治理、安全保障以及负责任地使用人工智能方面的经验。重要的是，双方不能仅仅购买和使用现成解决方案，还应共同建设研究与开发能力。 第三个支柱是高等教育和人才培养。根据在哈萨克斯坦工作的经验，杜德尊教授指出，两国高校在联合指导博士研究生、教师和学生交流、组建联合研究团队以及共同寻求国际资助等方面具有广阔合作空间。 哈萨克斯坦越南知识分子协会于2024年成立，旨在联络在哈萨克斯坦从事研究和工作的越南科学家，同时搭建他们与祖国之间的桥梁。面向2027年APEC，该协会可以推动哈萨克斯坦专家、高校和企业与越南合作伙伴建立联系；围绕人工智能、绿色能源、创新和人才培养举办专业研讨会；推动联合项目提案、学术交流计划以及技术转让合作。 建立更加常态化的联系机制，加强海外越南知识分子协会与国内各部委、行业、地方、高校和企业之间的对接，是海外越南科学家的共同愿望。这一机制将有助于提出越南亟待解决的实际问题，同时动员海外知识分子群体提出解决方案并参与实施。 特别是在谈到2027年APEC主题中的“共建”一词时，杜德尊表示，他比以往任何时候都更加真切地感受到，祖国期待海外游子直接参与共创未来。作出贡献并不一定要回国，无论身处何地、在哪里工作，联结知识、人才和机遇，同样是一种有效、务实和可持续的贡献。杜德尊相信，2027年APEC将成为推动这些联系转化为越南祖国具体而长远价值的动力。（完）
-
-標籤：亚太经合组织、APE、富国、APEC领导人会议周、哈萨克斯坦纳扎尔巴耶夫大学、计算机科学与人工智能学院教授杜德尊、DLVN
-
-
----
-### ☀️ 越通社早安咖啡（2026.12.16）
-
-*2026-12-16 09:08｜更新：2026-12-16 09:25｜Vietnam+ (VietnamPlus)*
-
-越通社早安咖啡为您梳理昨晚今晨主要资讯，几分钟了解天下事！
-
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/POP_JT9s5vqeMU5RDjAR5oXEEQYQf3wV3eOX2sYxzJYn95vlFEx9uZrms4UvDdiduwT6JwMA0_AwgKIa3PlMzbQhE5IOjSPGqrjBbCupBctEM7JEZf5MgL3_FwRjkQkzlLkM-IK_JLQCx_bXZC_pDGq4KjaJDBzjPCZjKJQe-LW0NSX91iuIvIyC0HXqZQfs/vnanet_potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-phien-thao-luan-so-2-hoi-nghi-thuong-dinh-g20-9222744-1.jpg.avif?w=800&ssl=1&quality=75" alt="vnanet_potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-phien-thao-luan-so-2-hoi-nghi-thuong-dinh-g20-9222744-1.jpg"></div><p align="center"><em>vnanet_potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-phien-thao-luan-so-2-hoi-nghi-thuong-dinh-g20-9222744-1.jpg</em></p>
-
-越共中央总书记、国家主席苏林出席二十国集团峰会第二阶段全体会议。图自越通社
-
-越通社河内——·越通社特派记者报道，当地时间12月15日下午，越共中央总书记、国家主席苏林率越南高级代表团离开美国迈阿密市，圆满结束应美利坚合众国总统唐纳德·特朗普（Donald J. Trump）邀请，于12月12日至15日赴美出席2026年二十国集团（G20）领导人峰会并在美国开展双边活动的行程。 更多 ·在美国迈阿密出席二十国集团（G20）峰会期间，当地时间12月15日，越共中央总书记、国家主席苏林分别会见了中共中央总书记、国家主席习近平以及荷兰首相、印度总理、新加坡总理和俄罗斯外长。 更多 ·越南财政部长吴文俊在二十国集团领导人第二十一次峰会期间开展的双边活动框架下，于当地时间12月14日与花旗集团（Citigroup）和美国进出口银行（US Eximbank）领导代表举行工作会谈，就资本市场、信用评级和出口信贷领域的合作方向交换意见。 更多 ·12月14日，在美国迈阿密举行的二十国集团（G20）峰会系列活动框架内，推动签署《越美避免双重征税协定》，并使其尽早生效的问题继续受到美国企业界的高度关注，充分彰显了双边税收合作框架对于促进两国经贸和投资关系的重要意义。 更多 ·越共中央总书记、国家主席苏林在出席G20领导人峰会期间与美国总统唐纳德·特朗普签署了《越南与美国关于结束公平、对等和平衡贸易协定（ART）谈判的联合声明》。越南工贸部副部长梁黄泰在迈阿密接受越通社记者采访时表示，此次签署联合声明之际，恰逢《越美双边贸易协定》（BTA）生效25周年，也是越美双方就越南加入世界贸易组织（WTO）达成协议20周年。自那时以来，双方经贸关系取得了跨越式发展。尤为重要的是，双方的地位均发生了显著变化，两国在美方支持越南成为一个强大、繁荣、自强国家的基础上建立了全面战略伙伴关系。 更多 ·12月15日上午，越共中央政治局委员、中央书记处书记、中央检查委员会主任陈士青在河内会见了中国驻越南特命全权大使何炜。 更多
-
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/CEvIRO8lzPgZ-v2DwJwbagaIqUjVDbaIra8wi08ulhMRSf18GPXyZz__ZjwtMuEj/vnanet_man.jpg.avif?w=800&ssl=1&quality=75" alt="vnanet_man.jpg"></div><p align="center"><em>vnanet_man.jpg</em></p>
-
-越南国会主席陈青敏在越南国会常务委员会第九次会议上发表讲话。图自越通社
-
-·在第九次会议框架下，越南国会常务委员会于12月15日下午就第十六届国会第二次会议总结报告以及第三次会议的初步筹备工作提出意见。 更多 ·12月15日下午，越共中央政治局委员、胡志明国家政治学院院长段明训副教授在胡志明国家政治学院会见了即将结束驻越任期前来辞行的联合国常驻越南协调员宝琳·塔梅西斯（Pauline Tamesis）。 更多 ·2027年将是越南第三次担任亚太经合组织（APEC）东道主，重点活动是预计于2027年11月在富国举行的APEC领导人会议周。越通社驻独联体记者采访了哈萨克斯坦越南知识分子协会创始主席、哈萨克斯坦纳扎尔巴耶夫大学计算机科学与人工智能学院教授杜德尊博士。他认为，这是一个值得自豪的里程碑，也是越南展示活力、融入国际社会并主动参与制定区域合作议程的机遇。 ·专家指出，近期修改、补充的税收优惠政策正朝着同步、务实的方向推进，为民营经济实现突破、推动完成既定经济增长目标创造动力。2026年，税收政策将继续得到同步完善，为民营企业依靠自身内力发展营造环境。 ·据越通社驻东欧记者报道，12月14日，匈牙利越南企业协会与越南军队企业协会在匈牙利首都布达佩斯联合举办贸易与投资促进会议，旨在加强两国企业间的联系，寻找合作伙伴，拓展商业合作。（完）
-
-標籤：越通社、简讯、CPTPP、NQ 59、HNNG 33_2、NQ10
 
 
 ---
@@ -1616,24 +1610,38 @@ Tasco Auto公司增长总监武世英指出，绿色交通不仅是以电动机�
 
 
 ---
-### 外交部例行记者会：优先配置资源支持海外越南人履行纳税义务
+### 边境旅游的独特魅力
 
-*2026-12-10 23:00｜更新：2026-12-10 23:30｜Vietnam+ (VietnamPlus)*
+*2026-12-13 09:00｜Vietnam+ (VietnamPlus)*
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt8uCNQyXpkTywpoO_vmzOn2l2Xr6Y2TH7wJTCyyj7DNv17qbRCSYlamF3rC0ZFf2tApgRuqftBZxOqCI2v0eyESO6H7GPAEkniZuzZd8vXmHciuQLeqe__6EuAEjCyI4Cg_Car5RKedac-h3H8HsXTMqPqDaWtF_W-nMIKZ9Baqd/vnanet_potal-san-bay-tan-son-nhat-phuc-vu-hon-121000-luot-khach-trong-ngay-truoc-ky-nghi-le-29-8990031.jpg.webp?w=800&ssl=1&quality=75"></div>
+越通社老街省——老街省边境旅游不仅有助于增进民间友好交流、巩固对外关系，还能有效挖掘边境地区旅游潜力，推动当地经济社会高质量发展。
 
-越通社河内——针对记者就部分侨胞担忧在回国欢度2027年春节时可能因欠税被暂缓出境一事的提问，12月10日下午，越南外交部发言人范秋姮在外交部例行记者会上表示，外交部理解部分海外越南同胞对该问题的关切与担忧，同时指出国家正在实施多项政策以处理积欠税款问题，减轻财务负担并为纳税人提供便利。这些政策统一适用，一视同仁。 范秋姮介绍，连日来，越南有关部门已就相关政策和事项作出解答并提供指导，优先配置资源，支持国内民众和海外侨胞顺利履行纳税义务及办理相关手续。 针对定居海外越南人，为避免产生不必要的困扰，外交部建议侨胞在回国前主动查询个人税务信息，特别是曾在越南创办企业、登记个体工商户或担任企业法定代表人的人士。 范秋姮表示，税务部门已研究并建立了面向侨胞的优先支持机制，设立专门受理窗口，指导快速处理有关纳税义务及税号手续方面的问题，同时加强与公安机关和出入境管理机构协调配合，及时解决突发情况。信息技术应用以及通过电子平台实现暂缓出境信息互联互通与预警工作也在大力推进之中。所有税务问题均有按规定进行核查、比对和处理的机制。 范秋姮强调，外交部将会同各职能部门继续协同做好支持与服务工作，为侨胞提供便利，切实保障公民的合法权益，为侨胞回国探亲访友创造良好条件，特别是在春节日益临近之际。 *在记者会上，针对记者关于对包括伊朗在内的中东地区越南公民开展领事保护工作及出行提醒的提问，范秋姮表示，越南外交部已多次发布提醒，建议越南公民慎重考虑，切勿前往存在遭受袭击风险或正在发生冲突的危险地区。相关安全提醒均已发布在外交部、领事局门户网站以及各大新闻媒体上。在当地的越南公民需密切关注并严格遵守驻在国政府的规定与指引，同时与越南驻当地代表机构保持紧密联系，以便在紧急情况下及时获得协助。（完）
+长期以来，老街火车站一直被视为河内—老街铁路线的终点站，也是游客前往沙坝、伊子、北河或经河口口岸前往中国的主要中转门户。如今，拥有百年历史铁路线的老街火车站，正凭借丰富多彩的文化活动、主题展览以及特色旅游专列，蜕变为极具吸引力的全新体验式旅游目的地。
 
-標籤：外交部例行记者会、海外越南人、纳税义务、CPTPP、NQ 59、HNNG 33_2、NQ10
+据悉，11月24日上午，老街省文化、体育与旅游厅在老街火车站举行欢迎仪式，迎接搭乘“沙坝—东京遗产号”（Chapa-Tonkin Heritage Express）旅游专列从河内抵达老街的游客团。该趟列车于11月23日21时45分从河内火车站发车，搭载着来自印度、韩国、新加坡等多个国家的160名游客，于11月24日凌晨5时20分顺利抵达老街站。该专列按照高端旅游标准设计打造，车厢空间充满浓郁的越南文化印记，为游客探索越南西北地区的旅程增添了别具一格的全新体验。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FPOP_JT9s5vqeMU5RDjAR5jQ8r8CuKRUxrAAAsWZbbckaXi94YTLGtCYSQsMlUZj17m8uOg4C80L4M2oU2o_Vkxw-4NOtb7m6OGTfzeNY2ddNwDOcACeY8LP0D0X0q673lRJXSLzlXzFpB7DjzDSFq59cE9RzkbdPlH4ZnLjbuqk%2Fvnanet_potal-lao-cai-phan-dau-don-tren-85-trieu-luot-du-khach-trong-nam-2024-7283298-2.jpg.avif&q=75" alt="vnanet_potal-lao-cai-phan-dau-don-tren-85-trieu-luot-du-khach-trong-nam-2024-7283298-2.jpg"></div><p align="center"><em>vnanet_potal-lao-cai-phan-dau-don-tren-85-trieu-luot-du-khach-trong-nam-2024-7283298-2.jpg</em></p>
 
----
-### 2026年越南近9000万人接受健康检查
+老街省旅游的独特魅力。图自越通社
 
-*2026-12-10 14:36｜更新：2026-12-10 14:45｜Vietnam+ (VietnamPlus)*
+乘火车前往老街旅游不仅是一种便捷、安全的出行方式，更为广大游客尤其是外国游客带来了诸多独特而有趣的体验。据相关职能部门统计，2026年初至11月底，经老街火车站抵达的国际游客总量约达45万人次，同比增长28%。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt5Kr59HGDpUCbVjqfCRzTpTJ7Y8G_bYF9sQqCm3CgyQ-Ykiqj4BcA4WBX6YPw56y8Uy00-GZHBCEzTUic9a8SaLKx0mc78yw69zkdTokFUlad3Qq2nYnA-xdt_aHx0QmnhL_WWxEUyn2XJb1dSgBvzmbhAO2-X0JQ1CCCUGHrZq9oXBcGclguDNzam-04wfvJw/vnanet_potal-da-nang-day-nhanh-chien-dich-kham-suc-khoe-toan-dan-mien-phi-trong-nhung-thang-cuoi-nam-9180043.jpg.webp?w=800&ssl=1&quality=75"></div>
+老街边境地区的旅游吸引力还源于当地多彩的边境文化交融、便捷高效的出入境手续，以及从一日游到深度探索中国云南省等多样化的旅游线路衔接。2026年初至第三季度末，经老街国际口岸出入境的人员总量已接近420万人次。庞大的出入境客流量充分反映出边境商贸与跨境旅游需求的持续升温，为当地商贸及服务业的蓬勃发展注入了强劲动力。
 
-越通社河内——2026年，全国约有8930万人接受定期体检或疾病筛查，占人口总数的87%。2027年，卫生部门力争将这一比例提升至95%以上。 据越南卫生部常务副部长武孟河9日下午公布的消息，卫生部门设定了2027年人均预期寿命达75岁、医保参保率达96.86%、每万人口拥有15.5名医生、95%以上的民众每年接受健康检查等目标。 上述目标旨在将越共中央政治局关于采取一系列突破性措施，加强保护、关怀和改善人民群众健康水平的第72-NQ/TW号决议进一步实化细化。卫生部门将加快转变工作思路，从以疾病诊疗为主转向主动预防疾病，提供全生命周期健康照护服务，以人民为中心。 据武孟河介绍，2026年，卫生部门完成了国会和政府交付的3项主要经济社会指标。医疗保险参保率达95.5%，每万人口拥有医生15.3人、病床35.7张。在11项具体指标中10项完成或超额完成计划。 值得关注的是，为民众进行免费定期体检和疾病筛查计划得到广泛实施并取得显著成效。截至11月23日，全国约有8930万人接受了健康检查，占人口总数的87%。检查结果归集至电子健康档案中，有助于及早发现疾病及相关风险因素，从而及时提供咨询、健康管理和治疗。 通过应用机器人手术、人工智能辅助诊断和治疗、基因技术及细胞疗法等先进医疗技术，诊疗质量不断提高。值得注意的是，胡志明市慈育医院与第一儿童医院合作，成功为一名新加坡孕妇的22周龄胎儿实施了先天性心脏缺陷的干预手术。卫生部还颁布了医院高质量标准，将评估重点转向患者安全和实际治疗效果。 下一阶段，卫生部将全力做好春节期间医疗救治准备，确保药品、血液、医疗物资和人员配备充足，筑牢冬春季传染病防控和食品安全防线。 同时，卫生部将制定相关试点机制，支持医保参保人员降低个人自付费用，优先惠及贫困和相对贫困群体；制定提高医保待遇水平路线图、医保待遇范围内基本医疗费用免除方案，增加国家扩大免疫规划中疫苗种类，守护集体食堂和学校食品安全等。（完）
+老街—阿姆松（A Mú Sung）—伊子边境旅游线路正日益成为众多游客的热门目的地。这条线路将繁华热闹的边贸城镇与原生态的自然风光、深厚的历史底蕴以及海拔2000多米以上浓郁的哈尼族传统文化融为一体。
 
-標籤：2026年、越南、健康检查、疾病筛查、Nghị quyết 72、Sức khỏe、NQ 72
+这条线路上极具意义的地标是位于阿姆松乡的国家边境主权的庄严象征——龙坡旗台（Lũng Pô），铭记着边防官兵的牺牲奉献。从31.43米高的旗台上俯瞰，游客可将92号界碑周边尽收眼底，那里正是龙坡溪汇入红河之处，是红河流入越南国土的第一站。
+
+阿姆松边防屯政治委员裴忠成中校表示，这里已成为激发广大民众、团员青年和学生民族自豪感的常见目的地。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FPOP_JT9s5vqeMU5RDjAR5jQ8r8CuKRUxrAAAsWZbbckaXi94YTLGtCYSQsMlUZj17m8uOg4C80L4M2oU2o_Vkxw-4NOtb7m6OGTfzeNY2ddNwDOcACeY8LP0D0X0q673hbKUdSev2YmcljX7dH3CeJ9cE9RzkbdPlH4ZnLjbuqk%2Fvnanet_potal-lao-cai-phan-dau-don-tren-85-trieu-luot-du-khach-trong-nam-2024-7283298-3.jpg.avif&q=75" alt="vnanet_potal-lao-cai-phan-dau-don-tren-85-trieu-luot-du-khach-trong-nam-2024-7283298-3.jpg"></div><p align="center"><em>vnanet_potal-lao-cai-phan-dau-don-tren-85-trieu-luot-du-khach-trong-nam-2024-7283298-3.jpg</em></p>
+
+老街省旅游的独特魅力。图自越通社
+
+距离阿姆松60多公里的伊子，则以其雄浑壮美的风光、缥缈翻涌的云海以及哈尼族同胞的传统文化空间吸引着四方游客。目前，当地共有21家住宿设施，基本能够满足国内外游客的观光与体验需求，特色亮点包括古老的夯土墙民居、色彩绚丽的周六集市传统织锦，以及连接越中两国的世界上最短的桥梁——天生桥。
+
+凭借历史遗迹、文化底蕴和口岸经济基础设施等优势，边境旅游正为老街省旅游业增长作出重要贡献。2026年前11个月，该省接待游客达1183万人次（超额完成年度计划5.26%），旅游总收入预计达49.126万亿越盾。
+
+老街省文化、体育与旅游厅副厅长陈山平表示，当地将继续着力深度挖掘边境文化与历史价值，力争到2030年接待游客1700万人次，旅游收入达到约80万亿越盾。（完）
+
+標籤：老街省、旅游、独特魅力、对外关系

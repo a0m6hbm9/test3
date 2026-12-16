@@ -2,7 +2,7 @@
 
 *2026-12-16 12:08｜Annabel Bowles*
 
-New Zealanders have also been encouraged to have at least two bank accounts following a spike in cyber crime across the globe.
+New Zealanders have also been encouraged to have at least two bank different accounts following a spike in cyber crime across the globe.
 
 標籤：Cyber Security、Cyber Crime
 

@@ -143,17 +143,6 @@
     <published>2026-12-15T23:41:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.dw.com/en/germany-success-of-far-right-afd-puts-democracy-to-the-test/a-80229498?maca=en-rss-en-all-1573-rdf</id>
-    <title>Germany: Success of far-right AfD puts democracy to the test</title>
-    <updated>2026-12-15T22:06:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Questions of identity, migration and democratic values have turned into major talking points as the rise of the Alternative for Germany party marks a sharp turn from the postwar consensus.
-</p>]]></content>
-    <link href="https://www.dw.com/en/germany-success-of-far-right-afd-puts-democracy-to-the-test/a-80229498?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Questions of identity, migration and democratic values have turned into major talking points as the rise of the Alternative for Germany party marks a sharp turn from the postwar consensus.</summary>
-    <category term="World"/>
-    <published>2026-12-15T22:06:00+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.dw.com/en/israel-s-new-pm-eisenkot-stirs-hopes-reservations-across-the-region/a-80231995?maca=en-rss-en-all-1573-rdf</id>
     <title>Israel's new PM Eisenkot stirs hopes, reservations across the region</title>
     <updated>2026-12-15T19:52:00+00:00</updated>
@@ -559,5 +548,16 @@
     <summary>Announced 20 years ago, the long-delayed museum designed by Frank Gehry finally opens. It is part of the Emirates' push to change its conservative image.</summary>
     <category term="Culture"/>
     <published>2026-12-10T13:41:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.dw.com/en/women-s-football-study-finds-1-in-5-players-unpaid-for-country/a-80188745?maca=en-rss-en-all-1573-rdf</id>
+    <title>Women's football: Study finds 1 in 5 players unpaid for country</title>
+    <updated>2026-12-10T12:23:00+00:00</updated>
+    <content type="html"><![CDATA[<p>As FIFA gears up for the draw for next year's Women's World Cup, a survey shows that the vast majority of players remain unhappy about their pay and conditions, particularly at international tournaments.
+</p>]]></content>
+    <link href="https://www.dw.com/en/women-s-football-study-finds-1-in-5-players-unpaid-for-country/a-80188745?maca=en-rss-en-all-1573-rdf"/>
+    <summary>As FIFA gears up for the draw for next year's Women's World Cup, a survey shows that the vast majority of players remain unhappy about their pay and conditions, particularly at international tournaments.</summary>
+    <category term="Sports"/>
+    <published>2026-12-10T12:23:00+00:00</published>
   </entry>
 </feed>

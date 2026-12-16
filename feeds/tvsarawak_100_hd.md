@@ -226,26 +226,6 @@ Kes disiasat mengikut Seksyen 302 Kanun Keseksaan kerana membunuh. – TVS
 
 
 ---
-### ADUN Muara Tuang bertemu 47 Ketua Ranting PBB
-
-*2026-12-15 13:16｜TVS*
-
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-15-at-6.37.44-PM.jpeg?w=1200&ssl=1&quality=75"></div>
-
-KOTA SAMARAHAN, 15 Dis: Ahli Dewan Undangan Negeri (ADUN) Muara Tuang, Dr Dayang Nurfizawati Abang Abdul Karim mengadakan pertemuan bersama 47 Ketua Ranting Parti Pesaka Bumiputera Bersatu (PBB) DUN Muara Tuang di Dewan Suarah Kota Samarahan hari ini.
-
-Pertemuan itu turut melibatkan wakil Wanita dan Pemuda Ranting bagi membincangkan pelbagai perkara berkaitan kepentingan serta keperluan masyarakat di kawasan berkenaan.
-
-Dayang Nurfizawati berkata, pertemuan sedemikian memberi ruang kepada semua pihak untuk bertukar pandangan, mendengar suara akar umbi dan mengenal pasti perkara yang perlu diberi perhatian.
-
-“Saya merakamkan penghargaan kepada semua Ketua Ranting serta wakil Wanita dan Pemuda Ranting yang hadir dan meluangkan masa menjayakan pertemuan itu.
-
-“Komitmen serta sokongan semua pihak amat dihargai dalam memastikan hubungan dan kerjasama yang terjalin terus diperkukuh,” katanya.
-
-Beliau berharap pertemuan seumpama itu dapat diteruskan sebagai platform komunikasi dan perkongsian pandangan antara kepimpinan kawasan dengan barisan kepimpinan ranting demi kepentingan bersama.-TVS
-
-
----
 ### Polis kenal pasti dua lagi dalang sindiket dadah Devid Udin - JSJN
 
 *2026-12-15 14:34｜TVS*
@@ -267,6 +247,30 @@ Beliau berkata, perkongsian maklumat dan risikan antara PDRM dengan Polis Republ
 Katanya, siasatan lanjut diperlukan bagi mengukuhkan bukti berhubung hubungan antara sindiket di kedua-dua negara, termasuk mengenal pasti individu yang bertindak sebagai penghubung dalam rangkaian berkenaan.
 
 Hussein mengetuai delegasi JSJN Bukit Aman ke Jakarta bagi urusan penyerahan Devid oleh pihak Polis Indonesia yang dijadualkan berlangsung esok. -TVS
+
+
+---
+### Sharbini dilantik Pengerusi PETROS berkuat kuasa 1 Disember
+
+*2026-12-16 02:19｜Saibi Gi*
+
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-16T101333.243.png?w=1200&ssl=1&quality=75"></div>
+
+KUCHING, 16 Dis: Bekas Ketua Pegawai Eksekutif Kumpulan Sarawak Energy Berhad, Datuk Sharbini Suhaili dilantik sebagai Pengerusi Lembaga Pengarah Petroleum Sarawak Berhad (PETROS), berkuat kuasa 1 Disember 2026.
+
+PETROS memaklumkan Sharbini mempunyai pengalaman luas dalam kepimpinan sektor tenaga, termasuk memainkan peranan penting dalam membentuk landskap tenaga Sarawak serta menyokong aspirasi negeri dalam sektor berkenaan ketika menerajui Sarawak Energy.
+
+“Sebelum ini, beliau memegang pelbagai jawatan kanan di Shell dan PETRONAS, sekali gus memperoleh pengalaman berharga dalam industri minyak dan gas di peringkat nasional serta antarabangsa.
+
+“Sebagai ahli Lembaga Pengarah PETROS sejak penubuhannya pada 2017, beliau turut menyumbang kepada hala tuju strategik dan pembangunan syarikat sepanjang tempoh berkenaan,” menurut PETROS dalam kenyataan hari ini.
+
+PETROS berkata, pengalaman dalam industri serta pengetahuan mendalam Sharbini mengenai syarikat itu akan memainkan peranan penting dalam menerajui fasa pertumbuhan seterusnya, sekali gus memberikan nilai tambah kepada Sarawak.
+
+Dalam pada itu, PETROS turut merakamkan penghargaan kepada bekas Pengerusi PETROS, Tan Sri Datuk Amar Dr Hamid Bugo atas kepimpinan dan sumbangan besarnya kepada pembangunan syarikat berkenaan.
+
+Menurut kenyataan itu, di bawah kepimpinan Hamid, PETROS berkembang menjadi antara pemain utama industri minyak dan gas di Malaysia, selain berperanan sebagai pemacu pertumbuhan ekonomi serta pembangunan sektor tenaga dan perindustrian Sarawak.
+
+“Berlandaskan pencapaian ini, PETROS kekal komited dalam melaksanakan mandatnya, memperkukuh peranan dalam keseluruhan rantaian nilai tenaga serta menyumbang kepada pembangunan ekonomi jangka panjang Sarawak,” menurut kenyataan itu.
 
 
 ---
