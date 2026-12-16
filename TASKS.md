@@ -372,3 +372,9 @@
 - 短正文掃描揪到 cofacts **40** 篇標題＋正文淨係 Facebook／YouTube 分享連結（無查核內容）：`has_substance` 加「正文淨係一條 URL 且無圖＝空殼」守衛（原文單一 token 先算，避免誤殺以 URL 開頭嘅正常長文——shihang 實證初版守衛誤剔 6 篇，已修正並加回歸測試）。
 - DW 服務頁假文章 2 篇：「時事通訊登記」（a-15718269）、「Legal notice」（legal-notice/a-66186090）——`dwchinese` exclude_keywords 加入，regen 82 檔（`git diff --stat` 確認只 dwchinese.py 2 行變）。
 - 207 測試 OK（新增 UrlOnlySubstanceTests、UrlOnlyGuardPrecisionTests 共 4 個）。
+
+### 第十一輪（2026-12-16）：UN News 播放器／站頭殘留
+
+- unnews 影片頁實證：JW 播放器控制字逐段入正文（Video 3／4、Seek 10 seconds backwards／forward、00:00 / 39:08、Mute、Volume control、Settings、Turn on Picture in picture、Show Full screen、Play video、Share、Loading），另有「下載適用於您的 iOS 或 Android 設備的聯合國新聞應用程序」（`<a>` 令文字化後多空格，舊規則失效）同 Jina 將站頭導航＋標題＋播放器撈入同一 `<p>` 嘅個案（「跳至主要內容/導航 … 訂閱 … Play video」）。
+- 修復：全域 `_GLOBAL_JUNK_TEXT_RE` 加播放器控制字（只 match 整段完全相符，內文提到 Video 3／share 唔受影響）；unnews JUNK_TEXT 加分享列（Weibo Twitter 打印 電子郵件）、日期＋欄目行、音頻播放器行、`下載適用於您的…聯合國新聞應用程序` 寬鬆前綴、`播放 video` 字樣；`clean_article_html` 對 unnews 加站頭前綴剝除。
+- 模擬 100 篇 unnews：播放器／站頭殘留 100→0。211 測試 OK（新增 PlayerUiJunkTests、UnnewsHeaderGlueTests 5 個）。

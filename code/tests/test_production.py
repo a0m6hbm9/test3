@@ -3640,3 +3640,53 @@ class UrlOnlyGuardPrecisionTests(unittest.TestCase):
               "content_html": "<p>https://www.shihang.org/ https://www.shihang.org/ext/zh/news 2026年10月28日，华盛顿：世界银行集团今天发布最新展望。</p>",
               "summary": ""}
         self.assertTrue(has_substance(it, "shihang"))
+
+
+class PlayerUiJunkTests(unittest.TestCase):
+    def test_unnews_player_ui_paras_removed(self):
+        from feed_clean import clean_article_html
+        html = ('<p>Video 3</p><p>Seek 10 seconds backwards</p><p>Seek 10 seconds forward</p>'
+                '<p>00:00 / 39:08</p><p>Mute</p><p>Volume control</p><p>Settings</p>'
+                '<p>Turn on Picture in picture</p><p>Show Full screen</p><p>Play video</p>'
+                '<p>Share</p><p>Loading</p>'
+                '<p>下载适用于您的<a href="https://e.com/ios">iOS</a>或<a href="https://e.com/a">Android</a>设备的联合国新闻应用程序</p>'
+                "<p>正文內容，講述今日發生嘅新聞事件，長度足夠二十個字以上。</p>")
+        out = clean_article_html("unnews", html)
+        for junk in ("Video 3", "Seek 10 seconds", "00:00 /", "Mute", "Volume control",
+                     "Settings", "Picture in picture", "Full screen", "Play video", "Share",
+                     "Loading", "下载适用于您的"):
+            self.assertNotIn(junk, out)
+        self.assertIn("正文內容", out)
+
+    def test_player_junk_does_not_eat_real_text(self):
+        from feed_clean import clean_article_html
+        html = ("<p>她說：「Video 3 係我哋嘅新項目。」</p>"
+                "<p>佢哋會 share 呢條新聞俾朋友，之後再討論。</p>"
+                "<p>正文內容，講述今日發生嘅新聞事件，長度足夠二十個字以上。</p>")
+        out = clean_article_html("demo", html)
+        self.assertIn("Video 3", out)
+        self.assertIn("share 呢條新聞", out)
+
+
+class UnnewsHeaderGlueTests(unittest.TestCase):
+    def test_unnews_site_header_prefix_stripped(self):
+        from feed_clean import clean_article_html
+        html = ('<p>跳至主要内容/导航 欢迎来到联合国，您的世界！ LANGUAGE العربية 中文 English '
+                '联合国新闻 全球视野, 常人故事 搜索 主页 全球议题 深度报道 秘书长 新闻媒体 '
+                'AUDIO AND SUBSCRIPTION 音频站 订阅 【专题报道】标题 Play video © Adobe Stock/Name 人工智能涵盖多种方法。</p>'
+                "<p>正文內容，講述今日發生嘅新聞事件，長度足夠二十個字以上。</p>")
+        out = clean_article_html("unnews", html)
+        self.assertNotIn("跳至主要内容", out)
+        self.assertNotIn("Play video", out)
+        self.assertIn("人工智能涵盖多种方法", out)
+
+    def test_unnews_share_row_and_date_line_removed(self):
+        from feed_clean import clean_article_html
+        html = ("<p>Weibo Twitter 打印 电子邮件</p>"
+                "<p>2026年12月15日 经济发展</p>"
+                "<p>下载适用于您的或设备的联合国新闻应用程序</p>"
+                "<p>正文內容，講述今日發生嘅新聞事件，長度足夠二十個字以上。</p>")
+        out = clean_article_html("unnews", html)
+        for junk in ("Weibo", "2026年12月15日 经济发展", "下载适用于您的"):
+            self.assertNotIn(junk, out)
+        self.assertIn("正文內容", out)

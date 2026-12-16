@@ -372,7 +372,14 @@ JUNK_TEXT = {
         r"^(?:搜索|语言|菜单)$",
         r"^Audio and Subscription$",
         r"^直接通过您的邮箱接收每日更新",
-        r"^下载适用于您的iOS或Android设备",
+        # 段落內有 <a> 標籤，文字化後會變「下載適用於您的 iOS 或 Android 設備」；
+        # 另有連結文字缺失變體「下载适用于您的或设备的联合国新闻应用程序」，一律按前綴剔
+        r"^下载适用于您的.*联合国新闻应用程序$",
+        r"^(?:Weibo|Twitter|Facebook)\b.*\b(?:电子邮件|打印|列印)$",
+        r"^\d{4}年\d{1,2}月\d{1,2}日\s+\S{2,12}$",
+        r"^收听音频$",
+        r"正在播放\s*当前正在播放的音频项目$",
+        r"^本节目音频不得用于人工智能训练和应用。$",
     ),
 }
 
@@ -761,6 +768,22 @@ _GLOBAL_JUNK_TEXT_RE = tuple(re.compile(pat, re.I) for pat in (
     r"^Chapters$",
     r"^\* Chapters",
     r"^Descriptions$",
+    # JW／HTML5 播放器控制字（UN News 影片頁實證：Video 3/4、Mute、Settings 等逐段出現）
+    r"^Video \d+$",
+    r"^Share$",
+    r"^Loading(?:\.\.\.)?$",
+    r"^Seek 10 seconds backwards$",
+    r"^Seek 10 seconds forward$",
+    r"^\d{1,2}:\d{2} / \d{1,2}:\d{2}$",
+    r"^Mute$",
+    r"^Unmute$",
+    r"^Volume control$",
+    r"^Press TAB to open volume control\b",
+    r"^Settings$",
+    r"^Turn on Picture in picture$",
+    r"^Show Full screen$",
+    r"^Play video$",
+    r"^Pause video$",
     r"^\* descriptions off\b",
     r"^\* subtitles settings\b",
     r"^\* subtitles off\b",
@@ -1029,6 +1052,11 @@ def clean_article_html(slug, html_text, drop_srcs=frozenset(), drop_texts=frozen
     """清理單篇文章 HTML：<p>／<img> 逐塊分類；廣告搬文末；雜訊剔除。"""
     if not html_text:
         return html_text
+    if slug == "unnews":
+        # 影片頁經 Jina 轉換會將站頭導航＋標題＋播放器掣撈入同一 <p>（實證）：
+        # 剝走「跳至主要內容/導航 … 訂閱」前綴同殘留 Play video 字樣
+        html_text = re.sub(r"(?is)<p\b[^>]*>\s*跳至主要内容/导航.*?订阅\s*", "<p>", html_text)
+        html_text = re.sub(r"\s*Play video\s*", " ", html_text)
     footer = ""
     # 只將「署名尾註」嗰個 <hr/> 當文末分界；正文中間嘅 <hr> 唔好誤判（生成時未加尾註就唔分）
     # 新頁尾（無 emoji）同舊頁尾（📄 開頭）都認得，遷移期兩種檔都啱
