@@ -353,3 +353,9 @@
 - 最新樹（`612bb2b4`）全量驗證：328 XML validator ALL OK、parity 82/82、wrapper 0、頁尾 0、廣告保留 422 篇；belta 已恢復（42 篇）但剩 1 篇 md-link 殘留。
 - 根因：Jina 來源段落喺連結 title 引號未閉合時截斷，strict regex 要求閉合 `")` 而漏轉。`_sanitize_body` 加寬鬆後備 `_MD_LINK_OPEN_RE`（食到下一個標籤之前）；「所有新聞／熱門新聞」獨立 block 入 `_RELATED_TAIL_MARKERS` 切尾。
 - 197 測試 OK（新增 UnclosedMdLinkTests）；clean 模擬全樹 md-link 清零，待下輪 CI 生成驗證。
+
+### 第八輪追加八（2026-12-16）：VOA 已刪頁假文章＋alt 覆蓋審計
+
+- 短正文掃描揪到 VOA 14 篇「此頁已不存在」／「此页没有内容。」刪除頁混入 feeds（Wayback 快照到站方已刪通知，正文只有「網頁地址不存在 Please use Search...」）：`_looks_like_block_page` 加 VOA 已刪頁標題＋「网页地址不存在／網頁地址不存在」偵測，直連／Jina／Wayback 三路一致。
+- alt 覆蓋審計：akp／bacninhnews／bernama／deutschland／fhbs／kabar／kinmennews／nhkenglish／tdm／titv 係 0%——抽查證實來源本身冇 alt（bacninhnews 提取 13 篇圖全部 bare src；tdm API 圖冇 alt 欄位；其餘為站徽／播放器圖），提取忠實、唔 invent，唔係 bug。
+- 199 測試 OK（新增 VoaGonePageTests 2 個）。

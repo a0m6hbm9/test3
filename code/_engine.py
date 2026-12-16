@@ -646,6 +646,11 @@ def _looks_like_block_page(title, body):
     # Jina 將 403 頁轉做「## 403 ERROR」短 markdown；正常文章唔會咁短又成篇 403
     if "403 error" in b and len(re.sub(r"<[^>]+>", " ", b).strip()) < 800:
         return True
+    # VOA 已刪除頁（Wayback 快照實證 14 篇入 feed）：標題係站方「冇內容」通知
+    if (title or "").strip() in ("此页没有内容。", "此页没有内容", "此頁已不存在", "此页已不存在", "此頁沒有內容"):
+        return True
+    if "网页地址不存在" in b or "網頁地址不存在" in b:
+        return True
     return False
 
 

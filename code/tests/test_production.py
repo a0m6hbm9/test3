@@ -3529,3 +3529,31 @@ class UnclosedMdLinkTests(unittest.TestCase):
         self.assertIn('href="https://chn.belta.by/politics/view/-50149-2026/"', out)
         self.assertNotIn("所有新聞", out)
         self.assertNotIn("站尾列表連結", out)
+
+
+class VoaGonePageTests(unittest.TestCase):
+    def test_voa_deleted_page_detected(self):
+        # VOA Wayback 已刪頁實證 14 篇（標題「此頁已不存在」＋「網頁地址不存在」）
+        try:
+            import _engine
+        except Exception:
+            self.skipTest("_engine deps not installed")
+        self.assertTrue(_engine._looks_like_block_page(
+            "此頁已不存在", "<p>此頁已不存在 網頁地址不存在 Please use Search above</p>"))
+        self.assertTrue(_engine._looks_like_block_page("此页没有内容。", "<p>此页没有内容。</p>"))
+        self.assertFalse(_engine._looks_like_block_page(
+            "正常新聞標題", "<p>呢篇係正常文章內容，講述今日發生嘅新聞事件。</p>"))
+
+    def test_parse_article_soup_rejects_voa_gone_page(self):
+        try:
+            import _engine
+            from bs4 import BeautifulSoup
+        except Exception:
+            self.skipTest("_engine deps not installed")
+        html = ("<html><head><title>此頁已不存在</title>"
+                '<meta property="og:title" content="此頁已不存在"/></head>'
+                "<body><p>此頁已不存在 網頁地址不存在 Please use Search above to see if you can find it elsewhere</p></body></html>")
+        ctx = _engine.Ctx(slug="voacantonese", source="S", site_name="", source_url="https://e.com",
+                          license="x", log_fn=lambda i, m: None)
+        item = _engine._parse_article_soup(ctx, BeautifulSoup(html, "lxml"), "https://e.com/a")
+        self.assertEqual(item["content_html"], "")
