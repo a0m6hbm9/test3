@@ -24,7 +24,7 @@
 
 蒙通社乌兰巴托12月14日电，蒙古国总理尼·乌其日勒会见了新加坡交易所外汇业务部门（SGX FX）负责人。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FTwoOdTTbdmKutb2KW83TR%E6%80%BB%E7%90%86.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FdiuKcaQaQh6GNLijomJUfUntitled.png&q=75"></div>
 
 蒙古国总理尼·乌其日勒会见了新加坡交易所外汇业务部门（SGX FX）负责人。
 
@@ -40,7 +40,7 @@
 
 *2026-12-16 02:58｜Myagmardulam S*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FDny7wzMmQlwV0QuhxbuRe122.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FtaeqOCa1McJ82P4vIxeO4media.jpg&q=75"></div>
 
 蒙通社乌兰巴托12月16日电， 随着施工人员将最后一对25米长钢轨平稳铺设就位，蒙中两国第二条跨境铁路——嘎顺苏海图至甘其毛都铁路铺轨全部完成，为全线2027年按期开通运营奠定了坚实基础。
 
@@ -138,7 +138,7 @@
 
 *2026-12-16 07:11｜lkhavgadulam*
 
-<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FG60B6l713nI1lm54tarSA%E5%B0%94%E6%B1%97.png&q=75"></div>
 
 蒙通社乌兰巴托12月16日电， 蒙古国国家大呼拉尔副主席巴·普日布道尔吉今日会见了俄罗斯联邦能源部长谢尔盖·叶夫根尼耶维奇·齐维廖夫。
 
@@ -182,7 +182,7 @@
 
 蒙通社乌兰巴托12月16日电，据蒙古国国防部新闻办消息，蒙韩两国国防部间第14次磋商会议于本月15日在韩国举行。
 
-<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2F1FMf36F4wUTXztXht1vzGimage-d3d486ed-e7fe-45e6-910b-5de1f2f7d2d8.jpeg&q=75"></div>
 
 据蒙古国国防部新闻办消息，蒙韩两国国防部间第14次磋商会议于本月15日在韩国举行。蒙古国国防部行政管理局局长米·巴特呼亚格率团以及韩国国防部国际政策局副局长柳润相（音译）率团共同出席本次磋商会议。
 
@@ -196,7 +196,7 @@
 
 *2026-12-15 09:45｜Munkhtuul Banzragch*
 
-<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FdiuKcaQaQh6GNLijomJUfUntitled.png&q=75"></div>
 
 蒙通社乌兰巴托12月15日电， 国际劳工组织负责蒙古国和中国事务的局长米哈伊尔·普什金于12月15日向蒙古国外长巴·巴特策策格递交国书，并正式履新。
 
@@ -214,7 +214,7 @@
 
 *2026-12-15 09:27｜Myagmardulam S*
 
-<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FdiuKcaQaQh6GNLijomJUfUntitled.png&q=75"></div>
 
 蒙通社乌兰巴托12月15日电， 蒙古国总理尼·乌其日勒于本月15日会见了即将离任的日本驻蒙古国大使井川原贤。
 
@@ -278,7 +278,7 @@
 
 蒙通社乌兰巴托12月15日电，j据自然环境与气候变化部消息，为了将蒙古国气象与环境监测局所属环境监测实验室纳入统一认可体系，扩大检测分析范围，增加检测指标数量，相关部门对实验室开展了认可评审工作。经此次评估，实验室认可范围内的指标数量增加了30%。
 
-<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FG7GX1TFJNm81RFgjXPqPOUntitled.png&q=75"></div>
 
 据自然环境与气候变化部消息，为了将蒙古国气象与环境监测局所属环境监测实验室纳入统一认可体系，扩大检测分析范围，增加检测指标数量，相关部门对实验室开展了认可评审工作。经此次评估，实验室认可范围内的指标数量增加了30%。
 
@@ -464,7 +464,7 @@
 
 *2026-12-14 11:26｜lkhavgadulam*
 
-<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FG60B6l713nI1lm54tarSA%E5%B0%94%E6%B1%97.png&q=75"></div>
 
 蒙通社乌兰巴托12月14日电， 世界记忆力运动理事会于12月11日至13日在越南胡志明市举办了第35届世界锦标赛，蒙古国国家队夺得66枚奖牌和4座奖杯，并以团体总成绩荣获冠军。
 
@@ -586,7 +586,7 @@
 
 *2026-12-11 09:53｜lkhavgadulam*
 
-<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FG60B6l713nI1lm54tarSA%E5%B0%94%E6%B1%97.png&q=75"></div>
 
 我从事自然保护和旅游业工作已有20多年。在这段时间里，通过自身的工作经历，我深刻认识到自然保护工作的价值，以及将自然资源和生物多样性遗产传承给子孙后代的重要性。我所负责的主要工作是推动乌布苏湖盆地国家特别保护区的旅游业朝着生态友好、负责任的方向发展。为此，我一直致力于规划旅游线路、完善露营点布局、提高周边地区居民参与自然保护工作的积极性，以及通过旅游活动宣传和普及自然保护的重要意义。
 
@@ -628,7 +628,7 @@
 
 *2026-12-01 07:11｜Myagmardulam S*
 
-<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FG60B6l713nI1lm54tarSA%E5%B0%94%E6%B1%97.png&q=75"></div>
 
 蒙通社乌兰巴托12月1日电， 有时候，人们会对自己选择的道路产生怀疑。我也曾一度怀疑，自己是否选择了正确的职业。然而，在世界热点地区——南苏丹执行联合国维和行动期间，担任维和部队新闻代表这一职务时，我重新意识到了自己所选择职业的价值，也再次明白了自己当初为何想成为一名记者。
 
@@ -648,7 +648,7 @@
 
 *2026-11-30 10:55｜lkhavgadulam*
 
-<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FG60B6l713nI1lm54tarSA%E5%B0%94%E6%B1%97.png&q=75"></div>
 
 蒙通社乌兰巴托11月30日电， 蒙古国冒险摩托车俱乐部的五名成员近日结束了一场为期一个月的中国骑行之旅，累计行驶约14,500公里。以下为本社对该俱乐部成员、旅行家兼数学家达·乌勒吉额尔登的专访。
 

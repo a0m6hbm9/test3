@@ -1924,17 +1924,17 @@ quangcaohoavan09@gmail.com;
 
 越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-sggp.png&q=75" alt="SGGP Online"></div><p align="center"><em>SGGP Online</em></p>
+<div align="center"><img src="https://i3.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-sggp.png?w=1200&ssl=1&quality=75" alt="SGGP Online"></div><p align="center"><em>SGGP Online</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-dttc.png&q=75" alt="SGGP Đầu tư Tài chính"></div>
+<div align="center"><img src="https://i3.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-dttc.png?w=1200&ssl=1&quality=75" alt="SGGP Đầu tư Tài chính"></div>
 
 SGGP Đầu tư Tài chính
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-thethao.png&q=75" alt="SGGP Thể Thao"></div><p align="center"><em>SGGP Thể Thao</em></p>
+<div align="center"><img src="https://i3.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-thethao.png?w=1200&ssl=1&quality=75" alt="SGGP Thể Thao"></div><p align="center"><em>SGGP Thể Thao</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-sg-news.png&q=75" alt="English Edition"></div><p align="center"><em>English Edition</em></p>
+<div align="center"><img src="https://i3.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-sg-news.png?w=1200&ssl=1&quality=75" alt="English Edition"></div><p align="center"><em>English Edition</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-epaper.jpg&q=75" alt="SGGP Epaper"></div><p align="center"><em>SGGP Epaper</em></p>
+<div align="center"><img src="https://i3.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-epaper.jpg?w=1200&ssl=1&quality=75" alt="SGGP Epaper"></div><p align="center"><em>SGGP Epaper</em></p>
 
 : 阮玉英、范文长、裴氏红霜、张德义、范氏云英、杨文光、阮德显、阮克强、陈嘉宝
 
@@ -1972,15 +1972,15 @@ quangcaohoavan09@gmail.com;
 
 越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-sggp.png&q=75" alt="SGGP Online"></div><p align="center"><em>SGGP Online</em></p>
+<div align="center"><img src="https://i3.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-sggp.png?w=1200&ssl=1&quality=75" alt="SGGP Online"></div><p align="center"><em>SGGP Online</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-dttc.png&q=75" alt="SGGP Đầu tư Tài chính"></div>
+<div align="center"><img src="https://i3.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-dttc.png?w=1200&ssl=1&quality=75" alt="SGGP Đầu tư Tài chính"></div>
 
 SGGP Đầu tư Tài chính
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-thethao.png&q=75" alt="SGGP Thể Thao"></div><p align="center"><em>SGGP Thể Thao</em></p>
+<div align="center"><img src="https://i3.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-thethao.png?w=1200&ssl=1&quality=75" alt="SGGP Thể Thao"></div><p align="center"><em>SGGP Thể Thao</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-sg-news.png&q=75" alt="English Edition"></div><p align="center"><em>English Edition</em></p>
+<div align="center"><img src="https://i3.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-sg-news.png?w=1200&ssl=1&quality=75" alt="English Edition"></div><p align="center"><em>English Edition</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-epaper.jpg&q=75" alt="SGGP Epaper"></div><p align="center"><em>SGGP Epaper</em></p>
 
@@ -2306,7 +2306,7 @@ quangcaohoavan09@gmail.com;
 
 据新华社报道，乌克兰总统泽连斯基12月11日晚说，他与美国总统特朗普进行了一次“重要通话”，乌方支持特朗普提出的“节日停火”，同时敦促美方持续对乌提供援助，尤其是“爱国者”防空系统。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_11_26%2Fscreenshot-2026-08-27-142833-9605-876-1775-8998.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/aoboplu/2026_11_26/screenshot-2026-08-27-142833-9605-876-1775-8998.png?w=1200&ssl=1&quality=75"></div>
 
 泽连斯基在社交媒体发文说，双方通话超过50分钟，乌克兰对外情报局局长乌梅罗夫以及美国国务卿鲁比奥、总统特使威特科夫、特朗普的女婿库什纳等也参与通话。
 
@@ -2332,7 +2332,7 @@ quangcaohoavan09@gmail.com;
 
 据新华社报道，美国多个州的政府网站近期遭到网络攻击，美国马里兰州州长韦斯·穆尔12月11日宣布该州进入紧急状态。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_11_26%2Fscreenshot-2026-08-27-142833-9605-876-1775-8998.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/aoboplu/2026_11_26/screenshot-2026-08-27-142833-9605-876-1775-8998.png?w=1200&ssl=1&quality=75"></div>
 
 穆尔当天在社交媒体上发文说，在遭到网络攻击后，马里兰州临时关停了失业救济网站，以保护民众的数据安全；他已签署紧急状态令，以便该州能够迅速调整相关规定、调动州内资源并启动各机构的应急预案。
 

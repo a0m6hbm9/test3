@@ -218,30 +218,6 @@ He says the government should support municipalities in order to promote their c
 
 
 ---
-### Russia announces Christmas, New Year truces with Ukraine
-
-*2026-12-15 22:26*
-
-Russia's defense ministry has announced it will pause fighting with Ukraine over the upcoming Christmas and New Year holidays.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261215de92013_E0000276627_L.jpg&q=75"></div>
-
-It said on Monday that a ceasefire will be observed over three 48-hour windows, beginning on December 24 for Catholic Christmas, December 31 to mark the New Year, and January 6 for Orthodox Christmas.
-
-The ministry said all three will start at one minute past midnight Moscow time, and will involve a complete halt to artillery, missile and drone attacks in Ukraine.
-
-It urged Ukraine to ensure that civilians living in combat areas can attend religious services during the periods.
-
-It also warned of countermeasures to any truce violations by Ukraine such as attempts to launch strikes.
-
-The temporary pauses to hostilities are the result of an agreement reached by US President Donald Trump and Russian President Vladimir Putin over the phone last week. Ukraine's President Volodymyr Zelenskyy also signaled his approval.
-
-Zelenskyy said in a video address on Monday that "it is very important that all of this works out." He also said, "We would like to avoid having to return to war after this ceasefire," but that "Russia must have the same desire."
-
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
-
-
----
 ### Takaichi, von der Leyen aim for 'Trusted Partnership'
 
 *2026-12-15 20:29*
@@ -262,25 +238,25 @@ The Japanese government is seeking equal treatment for vehicles assembled in Jap
 
 
 ---
-### Trump, Xi conclude 4th summit of the year
+### Russia announces Christmas, New Year truces with Ukraine
 
-*2026-12-16 16:21*
+*2026-12-15 22:26*
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261216de92211_E0000280761_L.jpg?w=800&ssl=1&quality=75"></div>
+Russia's defense ministry has announced it will pause fighting with Ukraine over the upcoming Christmas and New Year holidays.
 
-US President Donald Trump and Chinese President Xi Jinping have wrapped up their summit in the southern state of Florida.
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261215de92013_E0000276627_L.jpg&q=75"></div>
 
-The fourth in-person meeting between the two leaders this year, an unusual frequency, was held on Tuesday at Trump's golf resort in Miami, where the Group of 20 summit took place earlier in the day.
+It said on Monday that a ceasefire will be observed over three 48-hour windows, beginning on December 24 for Catholic Christmas, December 31 to mark the New Year, and January 6 for Orthodox Christmas.
 
-At the entrance of the facility, Trump welcomed Xi with a smile, shook hands with him, and the two posed for a photo before entering the venue.
+The ministry said all three will start at one minute past midnight Moscow time, and will involve a complete halt to artillery, missile and drone attacks in Ukraine.
 
-The two met over dinner. The White House said the talks lasted for around 2.5 hours and ended at about 9 p.m.
+It urged Ukraine to ensure that civilians living in combat areas can attend religious services during the periods.
 
-While details have yet to be made public, Trump told reporters ahead of the talks that he will discuss possible guardrails on the development of artificial intelligence with Xi. He added that the matter might be "the most important topic."
+It also warned of countermeasures to any truce violations by Ukraine such as attempts to launch strikes.
 
-Another possible topic was whether to extend a trade truce between the two countries. The measure is set to expire in January.
+The temporary pauses to hostilities are the result of an agreement reached by US President Donald Trump and Russian President Vladimir Putin over the phone last week. Ukraine's President Volodymyr Zelenskyy also signaled his approval.
 
-As the two nations seek to stabilize their relations, attention is focused on how much in-depth discussions were held on the economy, security and AI.
+Zelenskyy said in a video address on Monday that "it is very important that all of this works out." He also said, "We would like to avoid having to return to war after this ceasefire," but that "Russia must have the same desire."
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
@@ -312,23 +288,43 @@ In their social media posts, they said they will continue to dedicate themselves
 
 
 ---
-### 'Storm' chosen as Japan's kanji of the year
+### Trump, Xi conclude 4th summit of the year
 
-*2026-12-15 07:53*
+*2026-12-16 16:21*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261215de91567_E0000275005_L.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261216de92211_E0000280761_L.jpg?w=800&ssl=1&quality=75"></div>
 
-People in Japan have chosen the Chinese character for "storm" as the kanji that best represents 2026.
+US President Donald Trump and Chinese President Xi Jinping have wrapped up their summit in the southern state of Florida.
 
-An association promoting the use of kanji announced the results of its annual poll on Monday with a calligraphy event at Kiyomizu-dera Temple in the city of Kyoto.
+The fourth in-person meeting between the two leaders this year, an unusual frequency, was held on Tuesday at Trump's golf resort in Miami, where the Group of 20 summit took place earlier in the day.
 
-The temple's chief priest, Mori Seihan, used a large brush and sheet of paper to write the character, pronounced "arashi."
+At the entrance of the facility, Trump welcomed Xi with a smile, shook hands with him, and the two posed for a photo before entering the venue.
 
-The poll received 218,570 votes between October 15 and December 9. "Arashi" garnered 45,473 votes, marking the first time the character has been chosen to represent the year.
+The two met over dinner. The White House said the talks lasted for around 2.5 hours and ended at about 9 p.m.
 
-The association cited both literal and figurative storms as reasons for the selection. It pointed to typhoons and other natural disasters, as well as social challenges such as rising food prices and cyberattacks.
+While details have yet to be made public, Trump told reporters ahead of the talks that he will discuss possible guardrails on the development of artificial intelligence with Xi. He added that the matter might be "the most important topic."
 
-It also referenced the pop group Arashi, which brought its activities to a close this year.
+Another possible topic was whether to extend a trade truce between the two countries. The measure is set to expire in January.
+
+As the two nations seek to stabilize their relations, attention is focused on how much in-depth discussions were held on the economy, security and AI.
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
+
+---
+### Second SDF member also injured after 'private training'
+
+*2026-12-16 15:40*
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261216de92227_E0000279668_L.jpg?w=800&ssl=1&quality=75"></div>
+
+Investigative sources say numerous wounds were also found on another Japan Self-Defense Forces member who took part in what was described as a "private training" along with the person who died.
+
+The defense ministry and police are investigating the training session in September on a mountain in Matsumoto City in Nagano Prefecture, central Japan. The 25-year-old male second lieutenant who died had numerous wounds apparently from being beaten with a bamboo sword and being whipped.
+
+Investigators are said to have found apparent whipping scars also on the body of the other trainee. He told the defense ministry that he had never met the deceased lieutenant before the training. The person reportedly said, "I feel sorry for the family of the deceased personnel."
+
+The training was organized by a company president who is a former Self-Defense Forces member. Four active SDF personnel took part as "instructors." Investigators are looking into more details of the incident, including interviewing the trainee.
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 

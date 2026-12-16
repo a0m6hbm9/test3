@@ -1,3 +1,161 @@
+### 商店大意把锁匙留门孔 32岁男涉擅闯店铺被捕
+
+*2026-12-16 23:51｜8world*
+
+摘要：一名32岁男子涉嫌利用遗留在店铺门锁锁孔内的钥匙，擅自闯入店铺，被警方逮捕。
+
+警方今天（16日）发文告说，本月9日傍晚约7点接获通报，指文礼坊（Boon Lay Place）的一个商业单位发生破门行窃案。
+
+男子将在明天（17日）被控上法庭，面对破门闯入以干下可判监禁罪行的控状。一旦罪成，可被判监最长十年及罚款。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/03/20/istock-1081354714.jpg?w=800&ssl=1&quality=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+
+一名32岁男子涉嫌利用遗留在店铺门锁锁孔内的钥匙，擅自闯入店铺，被警方逮捕。警方今天（16日）发文告说，本月9日傍晚约7点接获通报，指文礼坊（Boon Lay Place）的一个商业单位发生破门行窃案。初步调查显示，涉案男子发现店铺的钥匙遗留在门锁的锁孔内，随后闯入店铺。裕廊警署警员在公共交通保安指挥处警员的协助下，展开广泛的实地调查，并借助闭路电视和警方电眼拍摄的画面，确认男子的身份，并于昨天（15日）将他逮捕。男子将在明天（17日）被控上法庭，面对破门闯入以干下可判监禁罪行的控状。一旦罪成，可被判监最长十年及罚款。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1797420019-image.jpg%3Fitok%3DwgAX2Aea&q=75" alt="20261216_BTS_Fanvillage"></div><p align="center"><em>20261216_BTS_Fanvillage</em></p>
+
+標籤：housebreaking、破门进入、破门、商店、文礼坊、boon lay place
+
+
+---
+### 哪个更环保？专家：棉布袋须用至少50次 才抵得上塑料袋
+
+*2026-12-16 18:58｜8world*
+
+摘要：生产购物袋所需的资源因材料而异，以每公斤纤维计算，棉布袋的耗水量约为一次性塑料袋的680倍，纸袋则为九倍。
+
+要达到与一次性塑料袋相近的单次使用碳足迹，可重复使用的塑料袋、纸袋和棉布袋分别至少需要使用四次、六次和50次。
+
+专家建议养成重复使用购物袋的习惯，尽可能减少资源消耗和环境负担。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/istock-1253261400.jpg?w=800&ssl=1&quality=75" alt="购物袋。（图：iStock）"></div><p align="center"><em>购物袋。（图：iStock）</em></p>
+
+纸袋、棉布袋和塑料袋，究竟哪一种购物袋更环保？专家指出，购物袋对环境造成的影响，不仅取决于制作材料，也取决于使用次数和丢弃后的处理方式。
+
+不少人认为，使用纸袋或棉布袋取代一次性塑料袋，就能为环保出一份力，但事实未必如此。
+
+亚洲新闻台邀请南洋理工大学土木与环境工程学院教授Grzegorz Lisak，分析本地四种常见购物袋对环境造成的影响，分别是一次性塑料袋、可重复使用塑料袋、纸袋和棉布袋。
+
+虽然塑料袋以化石燃料为原料，但在生产过程中，所消耗的水和能源一般却比生产纸袋和棉布袋来得少。
+
+以生产每公斤纤维所需的水量来计算，棉布袋的耗水量约为一次性塑料袋的680倍，纸袋则是九倍，而可重复使用的塑料袋仅为1.34倍。
+
+由于棉花种植需要消耗大量的水和肥料，因此棉布袋在生产阶段对环境造成的负担较大。
+
+不过，生产过程只是衡量购物袋是否环保的其中一个因素。
+
+购物袋从生产、运输到废弃处理的整个生命周期都会产生碳排放，使用次数越多，平均每次使用的碳足迹就越低。
+
+根据Grzegorz Lisak教授的分析，要达到与一次性塑料袋相近的单次使用碳足迹，可重复使用塑料袋至少需要使用四次。
+
+至于纸袋与棉布袋，则分别至少需要使用六次和50次。
+
+在新加坡，大部分未被回收的垃圾都会被送往焚化厂焚化，焚化后的灰烬则被送往实马高垃圾埋置场。
+
+亚洲新闻台进行的一项实验发现，相同重量的四种购物袋经焚烧后，一次性塑料袋产生的灰烬最多，其次是可重复使用的塑料袋和纸袋，棉布袋产生的灰烬则最少。
+
+教授指出，与其纠结应该使用哪一种购物袋，不如养成重复使用购物袋的习惯。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1797420019-image.jpg%3Fitok%3DwgAX2Aea&q=75" alt="20261216_BTS_Fanvillage"></div><p align="center"><em>20261216_BTS_Fanvillage</em></p>
+
+標籤：一次性塑料袋、重复使用塑料袋、纸袋、棉布袋
+
+
+---
+### BTS狮城演唱会门票诈骗案 警接至少188起报案涉17.5万元
+
+*2026-12-16 23:32｜8world*
+
+摘要：警方自6月1日起，至少接获188起与韩国天团防弹少年团（BTS）演唱会相关诈骗案，涉及金额至少17万5000元。
+
+文告说，在近期的案件中，受害者通过Telegram、Threads和X等网络及社交媒体平台，看到出售BTS世界巡回演唱会“ARIRANG”门票的广告或帖文。
+
+警方强烈劝请公众，无论卖家开出的价格如何，都不要向未经核实的卖家购买门票。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_bts_concert_ticket_scam.jpg?w=800&ssl=1&quality=75" alt="BTS狮城演唱会门票诈骗案。（图：警方提供）"></div>
+
+BTS狮城演唱会门票诈骗案。（图：警方提供）
+
+警方自6月1日起，至少接获188起与韩国天团防弹少年团（BTS）演唱会相关诈骗案，涉及金额至少17万5000元。 警方今天（16日）发文告说，在近期的案件中，受害者往往是通过Telegram、Threads和X等网络及社交媒体平台，看到出售BTS世界巡回演唱会“ARIRANG”门票的广告或帖文。 受害者信以为真，联系卖家并付款购买门票。骗子收到首笔款项后，再以行政费或其他费用为由，要求受害者支付更多款项。 受害者直到没有收到门票、收到无效门票，或无法再联系上卖家时，才发现受骗。 警方正同电商平台Carousell密切合作，移除涉及转售BTS演唱会门票的诈骗账户和帖文。 根据Meta的商业政策，Facebook Marketplace禁止发布宣传购买、出售或交换活动门票的内容。TikTok Shop的政策也不允许出售演唱会门票。 警方提醒公众，只通过授权售票平台Ticketmaster购买演唱会门票。 根据Ticketmaster的条款和条件，门票不得转售。任何被发现持有转售门票入场者，将被拒绝入场，也不会获得退款。 警方强烈劝请公众，无论卖家开出的价格如何，都不要向未经核实的卖家购买门票。 公众也受促下载ScamShield应用程序，并为银行账户启用双重或多重身份验证功能、设定网上银行交易限额，以及使用资金锁定功能，进一步保护银行存款。 公众如果不确定自己是否遇到诈骗，可拨打24小时ScamShield反诈骗热线1799查询，也可通过ScamShield应用程序查证可疑电话号码、信息和网站链接。 警方也呼吁公众向有关当局、家人和朋友通报诈骗事件，并向社交媒体和电商平台举报诈骗广告。 公众可浏览ScamShield网站，了解更多反诈骗资讯。
+
+標籤：BTS、防弹少年团、演唱会门票、诈骗
+
+
+---
+### 尼泊尔泥石流罹难人数攀升至4027人 包括623名外国人
+
+*2026-12-16 23:27｜8world*
+
+摘要：尼泊尔减灾风险管理局证实，8月严重泥石流灾难死亡人数达4027人。
+
+死者包括112具已确认身份遗体，以及12月初被正式宣告死亡的3915名原失踪者，其中623人为外国人。
+
+另有600人仍列失踪，九成正处于被宣告死亡程序；中国区域43人死亡、519人失踪。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+尼泊尔减灾风险管理局证实，当地今年8月严重泥石流灾难的死亡人数达到4027人，当中包括112具身份已获得确认的遗体，以及之前被列为失踪，但在12月初正式被宣告死亡的3915人，包括623名外国人。
+
+另外还有600人被列为失踪，其中九成处于被宣告死亡的过程中。
+
+標籤：尼泊尔洪灾、Nepal flash flood
+
+
+---
+### 日本螃蟹料理餐馆贴告示 拒接新加坡等四地食客惹议
+
+*2026-12-16 23:17｜8world*
+
+摘要：日本熊本市一家螃蟹料理餐馆发帖称，拒绝接待新加坡、马来西亚、中国大陆及台湾顾客，引发热议。
+
+店主称，部分顾客曾有打嗝、乱放牙线棒、要求装热水、自行定规则等行为。
+
+新加坡顾客被列入名单，源于4人预约后临时取消；网民质疑是否应因个别行为拒绝整个地区顾客。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1612japan.jpg?w=800&ssl=1&quality=75" alt="店主在网上发布告示，拒绝招到包括新加坡等四个国家及地区的顾客。（图：Instagram/ @matsuba60）"></div>
+
+店主在网上发布告示，拒绝招到包括新加坡等四个国家及地区的顾客。（图：Instagram/ @matsuba60）
+
+日本九州熊本市一家螃蟹料理餐馆近日在社交媒体发帖称，拒绝接待来自新加坡、马来西亚、中国大陆及台湾等四个地区的顾客，引发网民热议。
+
+餐馆店主星期一（14日）在Instagram账号发布手写告示，并在帖文中说明拒绝接待的理由。
+
+店主声称，曾有中国大陆顾客在用餐期间不断打嗝，影响其他食客。
+
+他也遇到了台湾顾客将使用过的牙线棒留在盘子上，和被要求将热水装进保温瓶的情况。
+
+而马来西亚顾客到店后自行制定规则，也令他感到不满。
+
+新加坡顾客则是后来才被加入拒绝接待名单。
+
+店主表示，曾有四名新加坡顾客预约晚上7点，却在一小时之前临时取消，因此决定不再接待新加坡顾客。
+
+不过，店主也提到，之前曾有六名新加坡顾客没有预约便到店用餐，但由于他们举止有礼，也遵守店内规则，因此仍获准入座。
+
+有关帖文引发网民热烈讨论。有人认同店主有权要求顾客遵守餐馆礼仪，也有人质疑，店主是否应该因为个别顾客的不当行为，就将整个国家或地区的食客拒之门外。
+
+標籤：拒绝招待、食客、熊本市、Kumamoto、新加坡、日本
+
+
+---
 ### 市镇会要求移除组屋公共空间擅自栽种的植物 居民看法不一
 
 *2026-12-16 22:57｜8world*
@@ -19,34 +177,6 @@
 这名居民说：“亮一点,会有风，蚊子有啊，我睡觉的时候，它就嗡嗡叫，嗡到我都睡不下去，我每天用扇子来扇”。在阿裕尼,这名居民两周前接到通知，要在本月底前移除多年悉心栽种的植物。“我是认为可以保留是最好，因为大家都已经习惯了，这个环境是这样，而且我种的地方都不会影响到任何人。”马林百列-布莱德岭市镇会说，在最近的个案中发现了两处蚊虫滋生处，希望通过沟通来妥善解决擅自种植的问题。
 
 议员早前也说市镇会可酌情处理，视个别情况作决定。
-
-我国警方提供情报助Meta 移除逾2万1700个诈骗账户
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fgfx_spf_meta.jpeg%3Fitok%3DIQD6KdeP&q=75" alt="我国警方提供情报助Meta 移除逾2万1700个诈骗账户"></div>
-
-黄总理首访加拿大 两国将建立经济伙伴关系框架
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F06%2F20%2F000_47vk2kw.jpg%3Fitok%3DwVJ51BDS&q=75" alt="黄总理首访加拿大 两国将建立经济伙伴关系框架"></div>
-
-个资委：未妥善保护个资机构 将面对更严厉执法行动
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F02%2F17%2Fistock-2035601113.jpg%3Fitok%3DkXE52X0R&q=75" alt="个资委：未妥善保护个资机构 将面对更严厉执法行动"></div>
-
-前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797330325-image.jpg%3Fitok%3Do9nBEBSR&q=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div>
-
-新元兑人民币跌至近四年新低 兑美元也走软
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2023%2F09%2F28%2Fistock-514727623.jpg%3Fitok%3DTv8QBoIh&q=75" alt="新元兑人民币跌至近四年新低 兑美元也走软"></div>
-
-载装甲车罗厘闯红灯惹议 武装部队证实承包商涉事
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fhock_lai_seng_saf_hunter_afv_runs_red_light_roadssg_20261212.jpg%3Fitok%3DFphdq59o&q=75" alt="载装甲车罗厘闯红灯惹议 武装部队证实承包商涉事"></div>
-
-狮城有约 | 门票售罄也难回本 百万资助能帮剧团走多远？
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_HS_Seg1_Thumb.jpg%3Fitok%3DmO_PmVY2&q=75" alt="狮城有约 | 门票售罄也难回本 百万资助能帮剧团走多远？"></div>
 
 標籤：市镇会、植物、illegal、未经批准、蚊虫
 
@@ -82,20 +212,6 @@
 
 随着明年迎来更多大型活动和旅游新体验，我国旅游业有望延续今年的增长势头。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fgfx_spf_meta.jpeg%3Fitok%3DIQD6KdeP&q=75" alt="我国警方提供情报助Meta 移除逾2万1700个诈骗账户"></div><p align="center"><em>我国警方提供情报助Meta 移除逾2万1700个诈骗账户</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F06%2F20%2F000_47vk2kw.jpg%3Fitok%3DwVJ51BDS&q=75" alt="黄总理首访加拿大 两国将建立经济伙伴关系框架"></div><p align="center"><em>黄总理首访加拿大 两国将建立经济伙伴关系框架</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F02%2F17%2Fistock-2035601113.jpg%3Fitok%3DkXE52X0R&q=75" alt="个资委：未妥善保护个资机构 将面对更严厉执法行动"></div><p align="center"><em>个资委：未妥善保护个资机构 将面对更严厉执法行动</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797330325-image.jpg%3Fitok%3Do9nBEBSR&q=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2023%2F09%2F28%2Fistock-514727623.jpg%3Fitok%3DTv8QBoIh&q=75" alt="新元兑人民币跌至近四年新低 兑美元也走软"></div><p align="center"><em>新元兑人民币跌至近四年新低 兑美元也走软</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fhock_lai_seng_saf_hunter_afv_runs_red_light_roadssg_20261212.jpg%3Fitok%3DFphdq59o&q=75" alt="载装甲车罗厘闯红灯惹议 武装部队证实承包商涉事"></div><p align="center"><em>载装甲车罗厘闯红灯惹议 武装部队证实承包商涉事</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_HS_Seg1_Thumb.jpg%3Fitok%3DmO_PmVY2&q=75" alt="狮城有约 | 门票售罄也难回本 百万资助能帮剧团走多远？"></div><p align="center"><em>狮城有约 | 门票售罄也难回本 百万资助能帮剧团走多远？</em></p>
-
 標籤：旅游业、Singapore Tourism board、新加坡旅游局、大型活动
 
 
@@ -121,26 +237,6 @@
 颜金勇也祝愿阿姆兰履新顺利，并欢迎他在方便时尽早访问新加坡。
 
 《8视界新闻网》早前报道 ，阿姆兰在本月11日宣誓就任印尼副总统，并承诺维护宪法和法律，竭尽所能为国家和人民服务。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/image-4dae7d95-ezgif.com-webp-to-jpg-converter.jpg?w=800&ssl=1&quality=75" alt="印尼副总统阿姆兰宣誓就职 承诺为国家和人民服务"></div><p align="center"><em>印尼副总统阿姆兰宣誓就职 承诺为国家和人民服务</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/12/screenshot_2026-11-12_150812.png?w=800&ssl=1&quality=75" alt="印尼副总统吉布兰正式递交辞呈"></div><p align="center"><em>印尼副总统吉布兰正式递交辞呈</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/10/screenshot_2026-11-10_173710.png?w=800&ssl=1&quality=75" alt="因学历文件争议面临调查 印尼副总统表明辞职意愿"></div><p align="center"><em>因学历文件争议面临调查 印尼副总统表明辞职意愿</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fgfx_spf_meta.jpeg%3Fitok%3DIQD6KdeP&q=75" alt="我国警方提供情报助Meta 移除逾2万1700个诈骗账户"></div><p align="center"><em>我国警方提供情报助Meta 移除逾2万1700个诈骗账户</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F06%2F20%2F000_47vk2kw.jpg%3Fitok%3DwVJ51BDS&q=75" alt="黄总理首访加拿大 两国将建立经济伙伴关系框架"></div><p align="center"><em>黄总理首访加拿大 两国将建立经济伙伴关系框架</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F02%2F17%2Fistock-2035601113.jpg%3Fitok%3DkXE52X0R&q=75" alt="个资委：未妥善保护个资机构 将面对更严厉执法行动"></div><p align="center"><em>个资委：未妥善保护个资机构 将面对更严厉执法行动</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797330325-image.jpg%3Fitok%3Do9nBEBSR&q=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2023%2F09%2F28%2Fistock-514727623.jpg%3Fitok%3DTv8QBoIh&q=75" alt="新元兑人民币跌至近四年新低 兑美元也走软"></div><p align="center"><em>新元兑人民币跌至近四年新低 兑美元也走软</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fhock_lai_seng_saf_hunter_afv_runs_red_light_roadssg_20261212.jpg%3Fitok%3DFphdq59o&q=75" alt="载装甲车罗厘闯红灯惹议 武装部队证实承包商涉事"></div><p align="center"><em>载装甲车罗厘闯红灯惹议 武装部队证实承包商涉事</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_HS_Seg1_Thumb.jpg%3Fitok%3DmO_PmVY2&q=75" alt="狮城有约 | 门票售罄也难回本 百万资助能帮剧团走多远？"></div><p align="center"><em>狮城有约 | 门票售罄也难回本 百万资助能帮剧团走多远？</em></p>
 
 標籤：颜金勇、印度尼西亚、副总统、阿姆兰、DPM、Indonesia、Amran Sulaiman
 
@@ -272,107 +368,7 @@
 
 巫统最高理事莫哈末沙卡（Mohd Sharkar Shamsudin）也澄清，会议并没有讨论撤回对团结政府的支持。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fgfx_spf_meta.jpeg%3Fitok%3DIQD6KdeP&q=75" alt="我国警方提供情报助Meta 移除逾2万1700个诈骗账户"></div><p align="center"><em>我国警方提供情报助Meta 移除逾2万1700个诈骗账户</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F06%2F20%2F000_47vk2kw.jpg%3Fitok%3DwVJ51BDS&q=75" alt="黄总理首访加拿大 两国将建立经济伙伴关系框架"></div><p align="center"><em>黄总理首访加拿大 两国将建立经济伙伴关系框架</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F02%2F17%2Fistock-2035601113.jpg%3Fitok%3DkXE52X0R&q=75" alt="个资委：未妥善保护个资机构 将面对更严厉执法行动"></div><p align="center"><em>个资委：未妥善保护个资机构 将面对更严厉执法行动</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797330325-image.jpg%3Fitok%3Do9nBEBSR&q=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2023%2F09%2F28%2Fistock-514727623.jpg%3Fitok%3DTv8QBoIh&q=75" alt="新元兑人民币跌至近四年新低 兑美元也走软"></div><p align="center"><em>新元兑人民币跌至近四年新低 兑美元也走软</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fhock_lai_seng_saf_hunter_afv_runs_red_light_roadssg_20261212.jpg%3Fitok%3DFphdq59o&q=75" alt="载装甲车罗厘闯红灯惹议 武装部队证实承包商涉事"></div><p align="center"><em>载装甲车罗厘闯红灯惹议 武装部队证实承包商涉事</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_HS_Seg1_Thumb.jpg%3Fitok%3DmO_PmVY2&q=75" alt="狮城有约 | 门票售罄也难回本 百万资助能帮剧团走多远？"></div><p align="center"><em>狮城有约 | 门票售罄也难回本 百万资助能帮剧团走多远？</em></p>
-
 標籤：安华、Anwar Ibrahim、苏丹依布拉欣、国家元首
-
-
----
-### 新元兑人民币跌至近四年新低 兑美元也走软
-
-*2026-12-16 18:39｜8world*
-
-摘要：新元兑人民币汇率一度低见约5.136，处于2023年3月以来的低位。
-
-新元兑美元汇率跌至0.768左右，处于去年11月以来的低位。
-
-新元兑令吉汇率有所回升，本月4日升至3.23，创今年新高。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2023/09/28/istock-514727623.jpg?w=800&ssl=1&quality=75" alt="新元。（图：iStock）"></div><p align="center"><em>新元。（图：iStock）</em></p>
-
-新元兑人民币汇率跌至近四年来的低位，一度跌至1新元兑5.136人民币。至于兑美元汇率也跌到超过一年的低位，1新元兑大约0.768美元。
-
-根据汇率网站XE的数据，新元兑人民币汇率昨天（15日）一度下跌至5.136人民币，写下自2023年3月底以来的新低。
-
-目前新元兑人民币是徘徊在5.15人民币左右。
-
-在这同时，新元兑美元同样走弱，今天（16日）跌至1新元兑0.768美元左右，处于去年11月以来的低位。
-
-另一方面，新元兑令吉的汇率，也从12月初的3.235令吉高位回落，目前徘徊在3.20令吉左右。
-
-，新元兑令吉本月再次走高，一度创下逾一年来的新高。
-
-標籤：新币、SGD、人民币、Renminbi、USD、美元、ringgit、马币
-
-
----
-### 黄仁勋国会闭门听证再爆料 承认与斯洛文尼亚籍女子有染
-
-*2026-12-16 20:49｜8world*
-
-摘要：据报，英伟达CEO黄仁勋10日在美国众议院情报委员会闭门听证会上，承认曾与一名斯洛文尼亚籍女子发生性关系。
-
-此前报道指，他在同场听证会也承认曾与一名在台湾的女子及至少另一名外国女子发生性关系。
-
-最新披露或加剧国会议员对其证词是否矛盾的质疑；英伟达称他2023年后未与其他外国籍人士发生婚外情的说法准确。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1612jensen.jpeg?w=800&ssl=1&quality=75" alt="12月3日，黄仁勋在美国华盛顿国会山的迪克森参议院办公大楼，出席参议院银行、住房与城市事务委员会听证会后离开会场。（图：CNBC）"></div>
-
-12月3日，黄仁勋在美国华盛顿国会山的迪克森参议院办公大楼，出席参议院银行、住房与城市事务委员会听证会后离开会场。（图：CNBC）
-
-英伟达（Nvidia）首席执行官黄仁勋据报在美国国会闭门听证会上，进一步承认曾与一名斯洛文尼亚籍女子发生性关系。
-
-美国消费者新闻与商业频道（CNBC）报道，多名知情人士透露，黄仁勋上星期四（10日）在美国众议院情报委员会闭门听证会上，向议员披露上述关系。
-
-由于听证会不公开进行，且涉及敏感证词，消息人士要求匿名。其中三名知情人士透露了相关女性的国籍。
-
-黄仁勋曾与斯洛文尼亚籍女子发生性关系的消息，此前未曾曝光。
-
-美国《纽约时报》星期二（15日）则报道，黄仁勋在同一场听证会上承认，曾与一名在台湾的女子，以及至少另一名外国女子发生性关系。
-
-消息人士说，黄仁勋没有透露这些女性的身份，以及双方关系维持了多长时间，但给人的印象是，这些关系并未持续很久。
-
-此前，黄仁勋也曾在参议院银行委员会的公开听证会上，承认曾与中国籍女商人黄乐，以及公司一名下属发生婚外情。
-
-这项最新披露预计将进一步引起国会议员关注，并可能成为国会调查的一部分。相关调查预计将持续至明年。
-
-黄仁勋本月1日曾在众议院外交事务委员会及众议院中国共产党特别委员会领导人面前接受闭门问询。
-
-根据两个委员会公布的访谈记录，部分议员认为，黄仁勋当时回避回应有关婚外情的问题。
-
-当时，众议院外交事务委员会主席马斯特（Brian Mast）多次追问黄仁勋，从2023年至今，除了被指与中国籍女子、超速国际（Megaspeed）公司高管黄乐发生婚外情外，是否还涉及其他外国籍或美国籍人士。
-
-根据公布的记录，黄仁勋多次回答：“我不这么认为。”
-
-这也引起议员质疑，他在不同国会委员会作证时，证词是否存在矛盾。
-
-英伟达发言人约翰·里佐（John Rizzo）发表声明说，黄仁勋在众议院外交事务委员会作证时表示，2023年之后没有与其他外国籍人士发生婚外情，这项说法是准确的，所有国会证词之间也不存在矛盾。
-
-此外，民主党籍众议员希姆斯（Jim Himes）受询时，拒绝评论黄仁勋在闭门听证会上披露的其他关系。
-
-希姆斯说，情报委员会的会议属于闭门执行会议，委员不得对外透露会议内容。他也表示，自己即将出任委员会主席，不会违反相关规定。
-
-標籤：黄仁勋婚外情、黄仁勋、黄乐、Alice Huang、NVIDIA
 
 
 ---
@@ -448,77 +444,15 @@ Dendroff经营自己的律师事务所J P Dendroff & Co。2017年4月，女子An
 
 本地受访者指出，过去一年变得更常见的网络攻击手法包括网络钓鱼电邮和简讯（58%）、恶意软件（46%）、利用人工智能生成或高仿语音进行诈骗（40%），以及勒索软件（30%）。 四成受访者认为，人工智能使网络钓鱼攻击更难识别，另有37%认为，人工智能也使辨识伪造视频和语音通话的难度有所增加。 尽管企业面对网络安全的风险，但只有48%的本地受访者表示，所属企业已正式记录哪些岗位、业务职能或部门最容易成为不法分子入侵企业系统的突破口。澳大利亚和美国在这方面的比率则分别是54%和53%。 此外，只有38%的本地受访者表示，所属企业为所有已识别的高风险岗位和业务职能提供针对性的网络安全培训，比率在六个受访市场中是最低的。 QBE指出，这反映我国最需要对网络威胁保持警惕的专业人员，其网络安全意识与其他发达市场相比仍然偏低。 QBE亚洲区域网络安全负责人萨姆·罗素维克（Sam Russell-Vick）指出，不法分子利用人工智能技术，只需短短几秒就能策划针对企业内部安全漏洞的攻击。而企业网络安全意识不足，会进一步增加遭受攻击的风险。 他说，调查结果为在这方面表现落后的企业敲响警钟，这些企业必须立即采取多项措施加强网络安全防御，包括购买网络安全保险。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/parking-sg-app.png?w=800&ssl=1&quality=75" alt="Parking.sg网安事故 黑客尝试入侵多达254次"></div><p align="center"><em>Parking.sg网安事故 黑客尝试入侵多达254次</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/01/2026-11-30t224205z_3_lynxmpemat1w3_rtroptp_4_ai-safety.jpg?w=800&ssl=1&quality=75" alt="【一文看懂】全球网安事故频发 人工智能是否成了黑客的帮凶？"></div><p align="center"><em>【一文看懂】全球网安事故频发 人工智能是否成了黑客的帮凶？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/ai_cyber_security.png?w=800&ssl=1&quality=75" alt="网络安全事故大增 网安局设沙盒环境借助AI加强防御"></div><p align="center"><em>网络安全事故大增 网安局设沙盒环境借助AI加强防御</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2022/12/06/istock-1312488680_0_1.jpg?w=800&ssl=1&quality=75" alt="近两个月内六机构爆网安危机 专家：医疗资料是黑客“金矿”"></div><p align="center"><em>近两个月内六机构爆网安危机 专家：医疗资料是黑客“金矿”</em></p>
+
 標籤：网络安全事故、cyber security、QBE、保险集团、网络攻击
-
-
----
-### 马国空军运毒案主嫌落网 印尼警方移交大卫乌丁给马国警方
-
-*2026-12-16 19:49｜8world*
-
-印度尼西亚警方今天将马来西亚空军运毒案主嫌犯大卫乌丁移交给马国警方。《马新社》报道，移交仪式于印尼时间下午2点30分，在印尼国家警察总部举行。报道说，预料马国警方会在今天乘搭航班将大卫乌丁押送回国，随后马国警方预计在今晚10点30分，在吉隆坡国际机场召开新闻发布会。47岁的大卫乌丁是沙巴商人和《巫统》前基层领袖。他在马印两国警方共享情报后，在北加里曼丹省打拉根（Tarakan）落网。马国警方早前联合武装部队，捣毁了利用空军资源运毒的犯罪团伙，并锁定了三名嫌犯，包括大卫乌丁。另外两名嫌犯仍然在逃，据了解相信也是潜逃到印尼。截至目前，警方共逮捕26人，包括九名空军人员、两名监狱局官员、一名关税局官员等，警方也在行动中起获重达1136公斤、总值5688万令吉的毒品。
-
-摘要：印尼警方今天把马来西亚空军运毒案主嫌大卫乌丁移交马国警方。
-
-大卫乌丁是沙巴商人和巫统前基层领袖，在马印警方共享情报后于北加里曼丹落网。
-
-马国警方已逮捕26人，起获1136公斤、值5688万令吉毒品；另2名嫌犯仍在逃。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/screenshot_2026-12-16_194934.png?w=800&ssl=1&quality=75" alt="大卫乌丁。（图：马国警方）"></div><p align="center"><em>大卫乌丁。（图：马国警方）</em></p>
-
-印度尼西亚警方今天将马来西亚空军运毒案主嫌犯大卫乌丁移交给马国警方。
-
-《马新社》报道，移交仪式于印尼时间下午2点30分，在印尼国家警察总部举行。
-
-报道说，预料马国警方会在今天乘搭航班将大卫乌丁押送回国，随后马国警方预计在今晚10点30分，在吉隆坡国际机场召开新闻发布会。
-
-47岁的大卫乌丁是沙巴商人和《巫统》前基层领袖。他在马印两国警方共享情报后，在北加里曼丹省打拉根（Tarakan）落网。
-
-马国警方早前联合武装部队，捣毁了利用空军资源运毒的犯罪团伙，并锁定了三名嫌犯，包括大卫乌丁。
-
-另外两名嫌犯仍然在逃，据了解相信也是潜逃到印尼。
-
-截至目前，警方共逮捕26人，包括九名空军人员、两名监狱局官员、一名关税局官员等，警方也在行动中起获重达1136公斤、总值5688万令吉的毒品。
-
-標籤：空军运毒、大卫乌丁、马国警方
-
-
----
-### 美国纽约机场客机撞消防车事故 两名提前离岗空管员被解雇
-
-*2026-12-16 19:30｜8world*
-
-摘要：加拿大航空3月在纽约拉瓜迪亚机场与消防车相撞，两名提前离岗的空管员已被解雇。
-
-事故造成两名飞行员死亡、数十人受伤，是该机场自1992年以来首起致命事故。
-
-监察备忘录显示，事发时控制塔应有4名空管员值班，却只有2人在岗；事故仍在调查。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/28/web-2.png?w=800&ssl=1&quality=75" alt="加拿大航空快运客机在拉瓜迪亚机场降落时，与一辆消防车相撞，造成两名飞行员死亡，数十人受伤。（图：路透社）"></div>
-
-加拿大航空快运客机在拉瓜迪亚机场降落时，与一辆消防车相撞，造成两名飞行员死亡，数十人受伤。（图：路透社）
-
-美国当局表示，今年3月加拿大航空公司（Air Canada）一架客机在纽约拉瓜迪亚机场（LaGuardia Airport）和消防车相撞，，已被解雇。
-
-，是拉瓜迪亚机场自1992年以来首起致命事故。
-
-《法新社》报道，美国交通部监察长办公室星期二（15日）公布的备忘录显示，事发时机场控制塔原本应该有4名航空交通管制员值班，却只有两人在岗位上。
-
-《华尔街日报》今年8月曾报道，两名空管员在原定下班时间前约一小时就离开岗位，导致机场控制塔在人手不足的情况下运作。
-
-监控录像显示，事发时，当值的一名空管员曾紧急要求横越跑道的消防车停下，但已无法阻止相撞事故发生。
-
-美国国家运输安全委员会仍在调查这起事故。
-
-標籤：加拿大快运航空、消防车、相撞、Air Canada
 
 
 ---
@@ -584,7 +518,7 @@ Meta在为期三天的行动中，从Facebook和Instagram移除超过24万5000�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fwhatsapp_image_2026-12-16_at_6.09.12_pm.jpeg%3Fitok%3DsZF1y9Rj&q=75" alt="大士南发生一起涉及罗厘和迷你巴士等四辆交通工具的交通事故，造成11人送院。（图：Facebook/LeanGlow Studio）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/whatsapp_image_2026-12-16_at_6.09.12_pm.jpeg?w=800&ssl=1&quality=75" alt="大士南发生一起涉及罗厘和迷你巴士等四辆交通工具的交通事故，造成11人送院。（图：Facebook/LeanGlow Studio）"></div>
 
 大士南发生一起涉及罗厘和迷你巴士等四辆交通工具的交通事故，造成11人送院。（图：Facebook/LeanGlow Studio）
 
@@ -604,71 +538,41 @@ Meta在为期三天的行动中，从Facebook和Instagram移除超过24万5000�
 
 
 ---
-### 黄总理首访加拿大 两国将建立经济伙伴关系框架
+### 马国空军运毒案主嫌落网 印尼警方移交大卫乌丁给马国警方
 
-*2026-12-16 15:49｜洪宝玲*
+*2026-12-16 19:49｜8world*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.omnycontent.com%2Fd%2Fclips%2F7740012e-e1bd-4f85-81c4-a7f50047134a%2Fe8f12ed4-5e65-4c37-9e86-a8400057488f%2F9d190554-6d9e-4948-ab15-b522008a70fc%2Fimage.jpg%3Fsize%3DMedium&q=75"></div>
+印度尼西亚警方将马来西亚空军运毒案主嫌犯大卫乌丁移交给马国警方。《马新社》报道，移交仪式于印尼时间今天（16日）下午2点30分，在印尼国家警察总部举行。另外，马国警方表示，原定今天乘搭航班将大卫乌丁押送回国，不过，今晚的航班已经取消，返马的行程将推迟到明天早上。报道说，预料马国警方会在今天乘搭航班将大卫乌丁押送回国，随后马国警方预计在今晚10点30分，在吉隆坡国际机场召开新闻发布会。47岁的大卫乌丁是沙巴商人和《巫统》前基层领袖。他在马印两国警方共享情报后，在北加里曼丹省打拉根（Tarakan）落网。马国警方早前联合武装部队，捣毁了利用空军资源运毒的犯罪团伙，并锁定了三名嫌犯，包括大卫乌丁。另外两名嫌犯仍然在逃，据了解相信也是潜逃到印尼。截至目前，警方共逮捕26人，包括九名空军人员、两名监狱局官员、一名关税局官员等，警方也在行动中起获重达1136公斤、总值5688万令吉的毒品。
 
-黄循财总理今明两天访问加拿大首都渥太华。这是我国在任总理时隔31年再次到加拿大进行双边访问。两国将建立经济伙伴关系框架，为下一阶段的双边合作制定方向。 总理公署发文告表示，总理兼财政部长黄循财的这次访问，重申了新加坡和加拿大长期友好的关系，也体现两国深化双边合作的承诺。
+摘要：印尼警方今天把马来西亚空军运毒案主嫌大卫乌丁移交马国警方。
 
-黄循财总理今明两天访问加拿大首都渥太华。这是我国在任总理时隔31年再次到加拿大进行双边访问。两国将建立经济伙伴关系框架，为下一阶段的双边合作制定方向。 总理公署发文告表示，总理兼财政部长黄循财的这次访问，重申了新加坡和加拿大长期友好的关系，也体现两国深化双边合作的承诺。 这次访问也将为两国提供机会，加强经济联系，并就区域和国际局势的发展交换意见。 黄总理将在当地时间16日会见加拿大总理卡尼。两人将交换加拿大-新加坡经济伙伴关系框架文件，并发表有关供应链韧性的联合声明。两国也将交换可持续金融和量子科技领域的合作协议。 卡尼总理夫妇也将设晚宴招待黄总理。 当地时间17日，黄总理将会晤加拿大总督阿尔伯，同卡尼总理参加一场炉边对话，并出席加拿大-新加坡国会友好小组的圆桌会议。 陪同黄总理出访的包括总理夫人、外交部长维文医生，以及能源、贸易及工业部长（能源与工业）陈诗龙医生。 黄总理结束加拿大访问后，将从12月18日休假到22日。 黄总理出访和休假期间，国务资政兼国家安全统筹部长及内政部长尚穆根将在16日担任代总理。副总理兼能源、贸易及工业部长（贸易）颜金勇则将在17日到22日担任代总理。 这是黄循财出任总理后首次访问加拿大。我国上一次有在任总理到渥太华进行双边访问是在1995年，当时的总理是吴作栋。
+大卫乌丁是沙巴商人和巫统前基层领袖，在马印警方共享情报后于北加里曼丹落网。
 
-標籤：黄循财、Lawrence Wong、加拿大、Canada
-
-
----
-### 寄养父母可使用更多政府平台 替寄养子女约诊及获取学校信息
-
-*2026-12-16 15:10｜8world*
-
-摘要：社会及家庭发展部表示，寄养父母从今年10月7日开始已经可以通过HealthHub平台，管理寄养子女的医疗预约。
-
-预计从明年第一季起，寄养父母也将能通过家长联通平台（Parents Gateway）获取与寄养孩童学校相关的信息。
-
-社会及家庭发展部今天（16日）答复亚洲新闻台CNA询问时表示，这些措施将让寄养父母更方便地使用寄养子女所需的数码服务。
+马国警方已逮捕26人，起获1136公斤、值5688万令吉毒品；另2名嫌犯仍在逃。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fscreenshot_2026-12-16_150502.png%3Fitok%3DUOZgCoEz&q=75" alt="Healthhub应用程序。（图：保健卫生部）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fscreenshot_2026-12-16_194934.png%3Fitok%3DXIs2uKVz&q=75" alt="大卫乌丁。（图：马国警方）"></div><p align="center"><em>大卫乌丁。（图：马国警方）</em></p>
 
-Healthhub应用程序。（图：保健卫生部）
+印度尼西亚警方将马来西亚空军运毒案主嫌犯大卫乌丁移交给马国警方。
 
-社会及家庭发展部表示，寄养父母现在已经可以通过HealthHub平台管理寄养子女的医疗预约。预计从明年第一季起，寄养父母也将能通过家长联通平台（Parents Gateway）获取与寄养孩童学校相关的信息。 社会及家庭发展部今天（16日）答复亚洲新闻台CNA询问时表示，这些措施将让寄养父母更方便地使用寄养子女所需的数码服务。 社会及家庭发展部发言人说：“寄养父母在为寄养子女提供安全及充满关爱的家庭环境方面，扮演重要角色。由于他们负责寄养孩童的日常照料，因此可能需要代表孩子获取必要的医疗保健及学校相关信息与服务。” 社会及家庭发展部也表示，一直与保健卫生部及教育部合作，为寄养父母提供这些服务的使用权限。 从今年10月7日开始，所有目前承担寄养职责且同意数据共享的寄养父母，都已获得HealthHub平台的访问权限。 他们在完成系统验证流程后，就可以将寄养子女的个人档案添加到自己的HealthHub账户中。这意味着寄养父母能够为寄养子女预约及管理医疗看诊，也可申请补充药物、索取病假单或医疗报告。 社会及家庭发展部指出，孩子的亲生父母仍可继续通过Healthhub访问子女的账户。寄养父母对寄养子女账户的访问权限，则会在寄养关系结束后随之终止。 社会及家庭发展部也说，正与教育部合作，让寄养父母能够通过家长联通平台，接收寄养子女学校的通知及公告、对子女参加学校活动给予同意，同时获取育儿资源。预计相关安排将在明年第一季推出。 CNA曾在今年5月报道，部分寄养父母在安排寄养子女的医疗预约，以及获取他们的医疗保健资料方面面对困难。 这一问题也曾在国会上提出。官委议员梁国民（Neo Kok Beng）博士今年4月指出，寄养父母无法在线预约医疗服务。部分寄养父母也无法获取寄养子女的其他资料，例如孩子的教育相关信息。
+《马新社》报道，移交仪式于印尼时间今天（16日）下午2点30分，在印尼国家警察总部举行。
 
-標籤：healthhub、寄养父母、家长平台、MSF、社会及家庭发展部
+另外，马国警方表示，原定今天乘搭航班将大卫乌丁押送回国，不过，今晚的航班已经取消，返马的行程将推迟到明天早上。
 
+报道说，预料马国警方会在今天乘搭航班将大卫乌丁押送回国，随后马国警方预计在今晚10点30分，在吉隆坡国际机场召开新闻发布会。
 
----
-### 12月上半月天气炎热 冷饮销量增约两成
+47岁的大卫乌丁是沙巴商人和《巫统》前基层领袖。他在马印两国警方共享情报后，在北加里曼丹省打拉根（Tarakan）落网。
 
-*2026-12-16 17:34｜8world*
+马国警方早前联合武装部队，捣毁了利用空军资源运毒的犯罪团伙，并锁定了三名嫌犯，包括大卫乌丁。
 
-摘要：今年12月首两个星期，本地平均气温达到29.1摄氏度，创下历来同期最高纪录。
+另外两名嫌犯仍然在逃，据了解相信也是潜逃到印尼。
 
-受访专家指出，随着全球气候暖化，未来我国即使在传统雨季，出现异常高温的情况也可能越来越频繁。
+截至目前，警方共逮捕26人，包括九名空军人员、两名监狱局官员、一名关税局官员等，警方也在行动中起获重达1136公斤、总值5688万令吉的毒品。
 
-近期的炎热天气也带动了冷饮和冰淇淋销量，有咖啡店的冷饮销量增加约两成。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-今年12月首两个星期，本地平均气温达到29.1摄氏度，创下历来同期最高纪录。受访专家指出，随着全球气候暖化，未来我国即使在传统雨季，出现异常高温的情况也可能越来越频繁。专家也说，整体偏热天气可能持续至明年初。 近期的炎热天气也带动了冷饮和冰淇淋销量，有咖啡店的冷饮销量增加约两成。 咖啡店老板洪宝兴接受《8视界新闻网》访问时表示，近期冷饮销量增加约两成，一些原本习惯喝热饮的年轻顾客也改喝冰饮。 他指出，凉茶尤其受欢迎，不少顾客认为喝菊花茶有助于消暑。随着需求增加，业者也相应增加进货量，目前供应并没有面对问题。 也是福州咖啡酒餐商公会主席的洪宝兴预计，随着年底佳节临近，如果天气持续炎热，冷饮销量有望进一步增加。
-
-冰淇淋摊贩苏友义则说，近期冰淇淋销量虽然有所增加，但增幅不大，生意主要还是取决于人潮。 “很热也是这样，要看有没有人潮，没有人潮哪里有生意。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fimage_-_2026-12-16t173433.363.jpeg%3Fitok%3DS-0MH3Im&q=75" alt="有冰淇淋摊贩说，销量增幅不大。（图：曾琬瑜）"></div>
-
-有冰淇淋摊贩说，销量增幅不大。（图：曾琬瑜）
-
-面对炎热天气，受访公众通过不同方式消暑。 公众陈先生表示，最近天气炎热，每次回家都要冲凉，一天至少冲凉三到四次。 另一名公众陈先生则说，近期天气比较闷热，因此选择喝凉茶消暑。 公众倪女士说，除了多喝水和冷饮，也希望有机会到气候较冷的国家旅游，避开本地的炎热天气。 11岁的余韦宏则说，因为天气实在太热，经过冰淇淋店时便购买饮料解暑。 公众Deepak也表示，近期天气闷热，他会尽量多喝水，并选择吃冰凉的甜品和沙拉等食物。
-
-南洋理工大学国立教育学院助理教授王靖宇接受《8视界新闻网》访问时说，近期异常高温的主因是季候风间歇性减弱，以及降雨量显著减少。 降雨减少导致云层遮挡减少，地面受到阳光直射的时间延长，进一步推高白天气温。 他也指出，目前全球正经历厄尔尼诺现象，但根据过去的研究，厄尔尼诺现象对新加坡12月份气温的影响相对较弱，全球气候暖化才是整体气温逐渐升高的根本原因。 王靖宇预计，未来两周即使迎来更多降雨，降温效果也相当有限，整体偏热的天气可能持续至明年初。 他解释：“下雨的时候，下雨过程和下雨结束，只要有云，我们就会感觉到温度会显著降低，但是如果说我们放到一天的尺度、放到一个星期的尺度，这个降温的效果是有限的。” 他预计，明年1月的气温仍可能高于往年，2月的偏暖趋势则更为明显。到了明年3月至5月，随着厄尔尼诺现象对本地降雨量的影响增强，出现极端高温、干旱甚至烟霾的风险也可能增加。 王靖宇建议公众密切关注气象预报和热应激指数，多喝水、适当休息，并尽量避免在中午12点至下午4点进行户外活动，同时多留意年长者和孩童的身体状况。
-
-標籤：hot weather、热天气、厄尔尼诺现象、el nino、全球暖化
+標籤：空军运毒、大卫乌丁、马国警方
 
 
 ---
@@ -688,7 +592,7 @@ Healthhub应用程序。（图：保健卫生部）
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fjb.jpg%3Fitok%3DH-Q73_0C&q=75" alt="我国明年1月1日起调高外国车辆入境准证（VEP）和货车准证（GVP）费用。（图：马新社）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/jb.jpg?w=800&ssl=1&quality=75" alt="我国明年1月1日起调高外国车辆入境准证（VEP）和货车准证（GVP）费用。（图：马新社）"></div>
 
 我国明年1月1日起调高外国车辆入境准证（VEP）和货车准证（GVP）费用。（图：马新社）
 
@@ -724,7 +628,7 @@ Healthhub应用程序。（图：保健卫生部）
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/malaysia.jpg?w=800&ssl=1&quality=75" alt="马国内政部长赛夫丁纳苏申表示，在过去五年有超过5万8000人放弃马国公民权 。（图: 东方日报）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fmalaysia.jpg%3Fitok%3DutrncvDP&q=75" alt="马国内政部长赛夫丁纳苏申表示，在过去五年有超过5万8000人放弃马国公民权 。（图: 东方日报）"></div>
 
 马国内政部长赛夫丁纳苏申表示，在过去五年有超过5万8000人放弃马国公民权 。（图: 东方日报）
 
@@ -790,7 +694,7 @@ Healthhub应用程序。（图：保健卫生部）
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/gamble.jpg?w=800&ssl=1&quality=75" alt="印度尼西亚很多丈夫沉迷网络赌博。（图: CNA)"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fgamble.jpg%3Fitok%3DTQ893PxW&q=75" alt="印度尼西亚很多丈夫沉迷网络赌博。（图: CNA)"></div>
 
 印度尼西亚很多丈夫沉迷网络赌博。（图: CNA)
 
@@ -838,7 +742,7 @@ Healthhub应用程序。（图：保健卫生部）
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/jessica_lacini_eu_most_wanted_facebook.png?w=800&ssl=1&quality=75" alt="44岁的兰奇尼（Jessica Lancini）。（图：Facebook/EU Most Wanted）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fjessica_lacini_eu_most_wanted_facebook.png%3Fitok%3D9sc5RXnl&q=75" alt="44岁的兰奇尼（Jessica Lancini）。（图：Facebook/EU Most Wanted）"></div>
 
 44岁的兰奇尼（Jessica Lancini）。（图：Facebook/EU Most Wanted）
 
@@ -864,20 +768,6 @@ Healthhub应用程序。（图：保健卫生部）
 
 比利时警方目前正追查兰奇尼的下落，并已将她列入比利时及欧洲头号通缉犯名单。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fgfx_spf_meta.jpeg%3Fitok%3DIQD6KdeP&q=75" alt="我国警方提供情报助Meta 移除逾2万1700个诈骗账户"></div><p align="center"><em>我国警方提供情报助Meta 移除逾2万1700个诈骗账户</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F06%2F20%2F000_47vk2kw.jpg%3Fitok%3DwVJ51BDS&q=75" alt="黄总理首访加拿大 两国将建立经济伙伴关系框架"></div><p align="center"><em>黄总理首访加拿大 两国将建立经济伙伴关系框架</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F02%2F17%2Fistock-2035601113.jpg%3Fitok%3DkXE52X0R&q=75" alt="个资委：未妥善保护个资机构 将面对更严厉执法行动"></div><p align="center"><em>个资委：未妥善保护个资机构 将面对更严厉执法行动</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797330325-image.jpg%3Fitok%3Do9nBEBSR&q=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2023%2F09%2F28%2Fistock-514727623.jpg%3Fitok%3DTv8QBoIh&q=75" alt="新元兑人民币跌至近四年新低 兑美元也走软"></div><p align="center"><em>新元兑人民币跌至近四年新低 兑美元也走软</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fhock_lai_seng_saf_hunter_afv_runs_red_light_roadssg_20261212.jpg%3Fitok%3DFphdq59o&q=75" alt="载装甲车罗厘闯红灯惹议 武装部队证实承包商涉事"></div><p align="center"><em>载装甲车罗厘闯红灯惹议 武装部队证实承包商涉事</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_HS_Seg1_Thumb.jpg%3Fitok%3DmO_PmVY2&q=75" alt="狮城有约 | 门票售罄也难回本 百万资助能帮剧团走多远？"></div><p align="center"><em>狮城有约 | 门票售罄也难回本 百万资助能帮剧团走多远？</em></p>
-
 標籤：泰国、Thailand、女囚犯、逃狱
 
 
@@ -896,7 +786,7 @@ Healthhub应用程序。（图：保健卫生部）
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/umno.jpg?w=800&ssl=1&quality=75" alt="巫统最高理事会昨晚（15日）召开会议后，临时取消原定举行的记者会。（图：东方日报）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fumno.jpg%3Fitok%3DAyj1n_hW&q=75" alt="巫统最高理事会昨晚（15日）召开会议后，临时取消原定举行的记者会。（图：东方日报）"></div>
 
 巫统最高理事会昨晚（15日）召开会议后，临时取消原定举行的记者会。（图：东方日报）
 
@@ -932,7 +822,7 @@ Healthhub应用程序。（图：保健卫生部）
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/indonesia_police.jpg?w=800&ssl=1&quality=75" alt="前国家警察总长里斯提约（Listyo）正坐在拘留设施内的牢房里。（图：雅加达环球报）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Findonesia_police.jpg%3Fitok%3DQnIZN4-R&q=75" alt="前国家警察总长里斯提约（Listyo）正坐在拘留设施内的牢房里。（图：雅加达环球报）"></div>
 
 前国家警察总长里斯提约（Listyo）正坐在拘留设施内的牢房里。（图：雅加达环球报）
 
@@ -964,7 +854,7 @@ Healthhub应用程序。（图：保健卫生部）
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/web_4.png?w=800&ssl=1&quality=75" alt="马国茶餐室选择恢复现金交易。（图：星洲日报）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fweb_4.png%3Fitok%3DfO9BpJJe&q=75" alt="马国茶餐室选择恢复现金交易。（图：星洲日报）"></div>
 
 马国茶餐室选择恢复现金交易。（图：星洲日报）
 
@@ -1000,7 +890,7 @@ Healthhub应用程序。（图：保健卫生部）
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/image-5bf7d386.jpg?w=800&ssl=1&quality=75" alt="峇淡中心国际渡轮码头。（图：安塔拉通讯社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fimage-5bf7d386.jpg%3Fitok%3D3GKrHFkb&q=75" alt="峇淡中心国际渡轮码头。（图：安塔拉通讯社）"></div>
 
 峇淡中心国际渡轮码头。（图：安塔拉通讯社）
 
@@ -1038,7 +928,7 @@ Healthhub应用程序。（图：保健卫生部）
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/09/whatsapp-image-2026-11-09-at-10.21.25-pm.jpeg?w=800&ssl=1&quality=75" alt="新柔长堤。（图：叶衍娴）"></div><p align="center"><em>新柔长堤。（图：叶衍娴）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F09%2Fwhatsapp-image-2026-11-09-at-10.21.25-pm.jpeg%3Fitok%3Dn_WVtQht&q=75" alt="新柔长堤。（图：叶衍娴）"></div><p align="center"><em>新柔长堤。（图：叶衍娴）</em></p>
 
 万名在新加坡工作的马国人，通过自愿缴纳公积金的方式，持续累积退休储蓄。
 
@@ -1051,6 +941,94 @@ Healthhub应用程序。（图：保健卫生部）
 据报道，雇员公积金局将继续与在海外工作的马国人交流，鼓励他们做好退休规划。
 
 標籤：马来西亚、Malaysia、雇员公积金局、EPF、越堤族、退休储蓄、Retirement Savings
+
+
+---
+### 黄仁勋国会闭门听证再爆料 承认与斯洛文尼亚籍女子有染
+
+*2026-12-16 20:49｜8world*
+
+摘要：据报，英伟达CEO黄仁勋10日在美国众议院情报委员会闭门听证会上，承认曾与一名斯洛文尼亚籍女子发生性关系。
+
+此前报道指，他在同场听证会也承认曾与一名在台湾的女子及至少另一名外国女子发生性关系。
+
+最新披露或加剧国会议员对其证词是否矛盾的质疑；英伟达称他2023年后未与其他外国籍人士发生婚外情的说法准确。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1612jensen.jpeg?w=800&ssl=1&quality=75" alt="12月3日，黄仁勋在美国华盛顿国会山的迪克森参议院办公大楼，出席参议院银行、住房与城市事务委员会听证会后离开会场。（图：CNBC）"></div>
+
+12月3日，黄仁勋在美国华盛顿国会山的迪克森参议院办公大楼，出席参议院银行、住房与城市事务委员会听证会后离开会场。（图：CNBC）
+
+英伟达（Nvidia）首席执行官黄仁勋据报在美国国会闭门听证会上，进一步承认曾与一名斯洛文尼亚籍女子发生性关系。
+
+美国消费者新闻与商业频道（CNBC）报道，多名知情人士透露，黄仁勋上星期四（10日）在美国众议院情报委员会闭门听证会上，向议员披露上述关系。
+
+由于听证会不公开进行，且涉及敏感证词，消息人士要求匿名。其中三名知情人士透露了相关女性的国籍。
+
+黄仁勋曾与斯洛文尼亚籍女子发生性关系的消息，此前未曾曝光。
+
+美国《纽约时报》星期二（15日）则报道，黄仁勋在同一场听证会上承认，曾与一名在台湾的女子，以及至少另一名外国女子发生性关系。
+
+消息人士说，黄仁勋没有透露这些女性的身份，以及双方关系维持了多长时间，但给人的印象是，这些关系并未持续很久。
+
+此前，黄仁勋也曾在参议院银行委员会的公开听证会上，承认曾与中国籍女商人黄乐，以及公司一名下属发生婚外情。
+
+这项最新披露预计将进一步引起国会议员关注，并可能成为国会调查的一部分。相关调查预计将持续至明年。
+
+黄仁勋本月1日曾在众议院外交事务委员会及众议院中国共产党特别委员会领导人面前接受闭门问询。
+
+根据两个委员会公布的访谈记录，部分议员认为，黄仁勋当时回避回应有关婚外情的问题。
+
+当时，众议院外交事务委员会主席马斯特（Brian Mast）多次追问黄仁勋，从2023年至今，除了被指与中国籍女子、超速国际（Megaspeed）公司高管黄乐发生婚外情外，是否还涉及其他外国籍或美国籍人士。
+
+根据公布的记录，黄仁勋多次回答：“我不这么认为。”
+
+这也引起议员质疑，他在不同国会委员会作证时，证词是否存在矛盾。
+
+英伟达发言人约翰·里佐（John Rizzo）发表声明说，黄仁勋在众议院外交事务委员会作证时表示，2023年之后没有与其他外国籍人士发生婚外情，这项说法是准确的，所有国会证词之间也不存在矛盾。
+
+此外，民主党籍众议员希姆斯（Jim Himes）受询时，拒绝评论黄仁勋在闭门听证会上披露的其他关系。
+
+希姆斯说，情报委员会的会议属于闭门执行会议，委员不得对外透露会议内容。他也表示，自己即将出任委员会主席，不会违反相关规定。
+
+標籤：黄仁勋婚外情、黄仁勋、黄乐、Alice Huang、NVIDIA
+
+
+---
+### 美国纽约机场客机撞消防车事故 两名提前离岗空管员被解雇
+
+*2026-12-16 19:30｜8world*
+
+摘要：加拿大航空3月在纽约拉瓜迪亚机场与消防车相撞，两名提前离岗的空管员已被解雇。
+
+事故造成两名飞行员死亡、数十人受伤，是该机场自1992年以来首起致命事故。
+
+监察备忘录显示，事发时控制塔应有4名空管员值班，却只有2人在岗；事故仍在调查。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/28/web-2.png?w=800&ssl=1&quality=75" alt="加拿大航空快运客机在拉瓜迪亚机场降落时，与一辆消防车相撞，造成两名飞行员死亡，数十人受伤。（图：路透社）"></div>
+
+加拿大航空快运客机在拉瓜迪亚机场降落时，与一辆消防车相撞，造成两名飞行员死亡，数十人受伤。（图：路透社）
+
+美国当局表示，今年3月加拿大航空公司（Air Canada）一架客机在纽约拉瓜迪亚机场（LaGuardia Airport）和消防车相撞，，已被解雇。
+
+，是拉瓜迪亚机场自1992年以来首起致命事故。
+
+《法新社》报道，美国交通部监察长办公室星期二（15日）公布的备忘录显示，事发时机场控制塔原本应该有4名航空交通管制员值班，却只有两人在岗位上。
+
+《华尔街日报》今年8月曾报道，两名空管员在原定下班时间前约一小时就离开岗位，导致机场控制塔在人手不足的情况下运作。
+
+监控录像显示，事发时，当值的一名空管员曾紧急要求横越跑道的消防车停下，但已无法阻止相撞事故发生。
+
+美国国家运输安全委员会仍在调查这起事故。
+
+標籤：加拿大快运航空、消防车、相撞、Air Canada
 
 
 ---
@@ -1192,7 +1170,7 @@ Healthhub应用程序。（图：保健卫生部）
 
 美国也已推出与之竞争的倡议。路透社今年8月曾报道，特朗普政府正准备告知各国，不得同时参与美中两国主导的倡议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1612g20b.jpg%3Fitok%3D0kLa8eUt&q=75" alt="在二十国集团领导人峰会首日晚宴上，特朗普、习近平和德国总理默茨在波切利表演结束后鼓掌致意。（图：路透社）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1612g20b.jpg?w=800&ssl=1&quality=75" alt="在二十国集团领导人峰会首日晚宴上，特朗普、习近平和德国总理默茨在波切利表演结束后鼓掌致意。（图：路透社）"></div>
 
 在二十国集团领导人峰会首日晚宴上，特朗普、习近平和德国总理默茨在波切利表演结束后鼓掌致意。（图：路透社）
 
@@ -1224,10 +1202,6 @@ Healthhub应用程序。（图：保健卫生部）
 
 此外，巴西总统卢拉也拒绝签署G20领导人联合宣言，使特朗普未能如愿取得一份各方达成共识的声明。
 
-卢拉也没有出席特朗普在海湖庄园举办的盛大晚宴。他向记者开玩笑说：“我不喜欢打领结。”
-
-卢拉说，自己选择准备G20峰会发言稿，并提早休息。他还表示：“完全没有任何问题。”
-
 標籤：二十国集团峰会、G20 summit、特朗普、习近平、普京、俄罗斯
 
 
@@ -1248,7 +1222,7 @@ Healthhub应用程序。（图：保健卫生部）
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fscreenshot_2026-12-16_165044.png%3Fitok%3Dj5bGRJJo&q=75" alt="朝鲜发射不明飞行物的相关新闻。（图：法新社）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/screenshot_2026-12-16_165044.png?w=800&ssl=1&quality=75" alt="朝鲜发射不明飞行物的相关新闻。（图：法新社）"></div>
 
 朝鲜发射不明飞行物的相关新闻。（图：法新社）
 
@@ -1263,6 +1237,8 @@ Healthhub应用程序。（图：保健卫生部）
 朝鲜上个星期四（10日），从平壤一带向东部海域发射多枚短程弹道导弹，飞行距离超过900公里。
 
 朝鲜昨天（15日）才表示，计划重新调整扩充核武器的目标，以应对美国、韩国和日本日益加剧的军事威胁。不过，朝鲜并没有公布具体调整措施。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1797420019-image.jpg%3Fitok%3DwgAX2Aea&q=75" alt="20261216_BTS_Fanvillage"></div><p align="center"><em>20261216_BTS_Fanvillage</em></p>
 
 標籤：韩国军方、不明飞行物
 
@@ -1295,6 +1271,8 @@ Healthhub应用程序。（图：保健卫生部）
 印尼今年的野火排放量仅次于同样出现厄尔尼诺现象的2015年和2006年。野火引发的烟霾也波及邻国新加坡和马来西亚。
 
 研究人员指出，厄尔尼诺现象自7月底以来，明显加剧了印尼的野火排放和烟霾情况，预计明年还会进一步影响其他地区的野火排放量。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1797420019-image.jpg%3Fitok%3DwgAX2Aea&q=75" alt="20261216_BTS_Fanvillage"></div><p align="center"><em>20261216_BTS_Fanvillage</em></p>
 
 標籤：野火、wildfire、碳排放量
 
@@ -1377,56 +1355,6 @@ Healthhub应用程序。（图：保健卫生部）
 执法部门消息人士透露，洛杉矶近期针对数据中心高价值科技设备的盗窃案也有所增加。
 
 標籤：美国、NVIDIA、chip、盗窃、被捕
-
-
----
-### 伍尔沃斯网络攻击后仍未完全恢复 澳洲再有多家机构遇袭
-
-*2026-12-16 15:11｜8world*
-
-摘要：澳大利亚多家公司和机构近期接连遭网络攻击，伍尔沃斯遇袭近两周后仍未完全恢复。
-
-NIB、Origin、新南威尔士州TAFE NSW及两家零售商均披露资料外泄，涉及客户、学生和教职人员个人资料。
-
-西太平洋银行已通知客户加强安全检查，作为预防措施。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-澳大利亚大型连锁超市伍尔沃斯（Woolworths）遭网络攻击近两个星期后仍未完全恢复，多家澳洲公司和机构又陆续面对新一轮的袭击。
-
-保险公司NIB表示，为World Nomads旅游保险提供的一项网络服务被入侵，客户姓名、出生日期和电邮地址等个人资料被窃取。电力供应商Origin则披露，公司三天内第二次遭到网络攻击，有个人资料外泄。
-
-新南威尔士州政府也通报，职业教育机构TAFE NSW的系统遭到入侵，学生和教职人员的资料被黑客盗取。另外，有两家零售商资料外泄。
-
-由于被黑客攻击的公司不断增加，澳洲西太平洋银行（Westpac）本周通知客户，银行正加强安全检查，作为预防措施。
-
-標籤：Woolworths、伍尔沃斯、澳大利亚、Australia
-
-
----
-### 韩国首辆无人驾驶德士在首尔试行 计划2028年扩大服务
-
-*2026-12-16 13:53｜8world*
-
-摘要：韩国首辆无人驾驶德士在首尔正式试行，平日白天在上岩数码媒体城一带免费载客。
-
-乘客可通过手机应用预约；现阶段车内仍有安全人员随行，控制中心也实时远程监控。
-
-首尔市计划明年第一季增至3辆，2028年扩展到江南等主要地区并收费、撤走安全员。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-韩国首辆无人驾驶德士在首都正式试行。首尔市政府计划从明年起逐步增加车辆，并在2028年将这项服务，扩大到包括江南区在内的主要区域。
-
-驾驶座上空无一人，德士却在首尔街头行驶自如。这辆由韩国初创公司改装的现代汽车，配备自主研发的自动驾驶系统，自星期二起每周一到周五，早上10点到下午5点，在首尔上岩数码媒体城一带提供服务。乘客可以通过手机应用程序预约，试运行期间可免费搭乘。不过为了安全起见，车内目前仍有安全人员随行，控制中心也会进行实时远程监控。不过随着无人驾驶德士投入服务，部分传统德士司机担忧生计受到威胁。
-
-这名司机坦言目前辛苦了一天，可能也赚不了多少钱，如今无人驾驶汽车开始试行，可能会进一步加重他们的经济负担。首尔市政府计划在明年第一季，将无人驾驶德士增加到三辆，并争取在2028年，将服务扩展到江南等主要地区，到时将撤走车内安全员，并开始向乘客收费。市政府的目标是到了2030年时，能透过这项试点计划，累计收集1亿公里的自动驾驶学习数据，以帮助韩国企业，缩小同美国和中国等竞争对手的差距。
-
-標籤：韩国、South Korea、无人驾驶、driverless car
 
 
 ---
@@ -1524,7 +1452,7 @@ NIB、Origin、新南威尔士州TAFE NSW及两家零售商均披露资料外泄
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Ftaiwan.jpg%3Fitok%3D-_5QsNbH&q=75" alt="台湾商线科技前总经理叶力维涉嫌违反《两岸人民关系条例》案遭起诉。（图：ETtoday新闻云）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/taiwan.jpg?w=800&ssl=1&quality=75" alt="台湾商线科技前总经理叶力维涉嫌违反《两岸人民关系条例》案遭起诉。（图：ETtoday新闻云）"></div>
 
 台湾商线科技前总经理叶力维涉嫌违反《两岸人民关系条例》案遭起诉。（图：ETtoday新闻云）
 
@@ -1901,6 +1829,38 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 报道指出，中国奢侈品市场第三季整体销售额估计下跌约一成。
 
 標籤：欧洲奢侈品牌、Gucci、路易威登、迪奥、财富管理、销售下跌
+
+
+---
+### 新元兑人民币跌至近四年新低 兑美元也走软
+
+*2026-12-16 18:39｜8world*
+
+摘要：新元兑人民币汇率一度低见约5.136，处于2023年3月以来的低位。
+
+新元兑美元汇率跌至0.768左右，处于去年11月以来的低位。
+
+新元兑令吉汇率有所回升，本月4日升至3.23，创今年新高。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2023%2F09%2F28%2Fistock-514727623.jpg%3Fitok%3D4whlTwNr&q=75" alt="新元。（图：iStock）"></div><p align="center"><em>新元。（图：iStock）</em></p>
+
+新元兑人民币汇率跌至近四年来的低位，一度跌至1新元兑5.136人民币。至于兑美元汇率也跌到超过一年的低位，1新元兑大约0.768美元。
+
+根据汇率网站XE的数据，新元兑人民币汇率昨天（15日）一度下跌至5.136人民币，写下自2023年3月底以来的新低。
+
+目前新元兑人民币是徘徊在5.15人民币左右。
+
+在这同时，新元兑美元同样走弱，今天（16日）跌至1新元兑0.768美元左右，处于去年11月以来的低位。
+
+另一方面，新元兑令吉的汇率，也从12月初的3.235令吉高位回落，目前徘徊在3.20令吉左右。
+
+，新元兑令吉本月再次走高，一度创下逾一年来的新高。
+
+標籤：新币、SGD、人民币、Renminbi、USD、美元、ringgit、马币
 
 
 ---
@@ -2468,7 +2428,7 @@ A组中国的陈雨菲也取得小组赛二连胜，她以21比9、21比19，轻
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_christmas-kid-friendly-activities-cover.gif%3Fitok%3DLIRHhVlS&q=10" alt="圣诞长周末带孩子去哪玩？19大亲子好去处：看圣诞老人飞天潜水、体验飘雪、寻宝搭火车！"></div><p align="center"><em>圣诞长周末带孩子去哪玩？19大亲子好去处：看圣诞老人飞天潜水、体验飘雪、寻宝搭火车！</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2023/02/02/wanjianxinwen_updated_logo.png?w=800&ssl=1&quality=70" alt="《晚间新闻》12月16日"></div><p align="center"><em>《晚间新闻》12月16日</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sy.jpg%3Fitok%3D-6vOxwr7&q=75"></div>
 
@@ -2814,8 +2774,6 @@ orchardgateway今年推出“Buttery Christmas with Butterbear”圣诞主题活
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797431718-image.jpg?w=800&ssl=1&quality=75" alt="本地12月上半月平均气温创同期新高 专家料偏热天气持续至明年初"></div><p align="center"><em>本地12月上半月平均气温创同期新高 专家料偏热天气持续至明年初</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
 
 香港艺人杨明在马来西亚开设的烧腊店“丰六道”，继雪兰莪州及沙巴州之后，如今进军柔佛州，今天（16日）正式在新山开卖！
@@ -2870,7 +2828,7 @@ Vicky早已在英国置产，也筹划未来在当地开店发展事业。针对
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797431718-image.jpg?w=800&ssl=1&quality=75" alt="本地12月上半月平均气温创同期新高 专家料偏热天气持续至明年初"></div><p align="center"><em>本地12月上半月平均气温创同期新高 专家料偏热天气持续至明年初</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2023/02/02/wanjianxinwen_updated_logo.png?w=800&ssl=1&quality=70" alt="《晚间新闻》12月16日"></div><p align="center"><em>《晚间新闻》12月16日</em></p>
 
 （综合讯）台湾天团五月天贝斯手玛莎的老婆Vicky（谢苇怡）今天（16日）透过小红书直播透露，明年将带着孩子赴英国念书，最快2月底出发，甚至直言“就定居英国了”。由于先前传出她已在伦敦置产，玛莎是否也将跟进移民？所属相信音乐回应了！
 
@@ -2917,8 +2875,6 @@ Russo兄弟透露，“Avengers: Doomsday”部分重要桥段已保密多年，
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797431718-image.jpg?w=800&ssl=1&quality=75" alt="本地12月上半月平均气温创同期新高 专家料偏热天气持续至明年初"></div><p align="center"><em>本地12月上半月平均气温创同期新高 专家料偏热天气持续至明年初</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_therussobrothers.jpg%3Fitok%3DGhRbYh-Q&q=75" alt="（图：The Russo Brothers IG）"></div>
 
@@ -2978,13 +2934,11 @@ LLOUD于15日发声明表示，已委托法律代理人处理相关案件，并�
 
 ---
 
+圣诞长周末带孩子去哪玩？19大亲子好去处：看圣诞老人飞天潜水、体验飘雪、寻宝搭火车！
+
 杨明烧腊生意版图再扩大，“丰六道”正式登陆新山！
 
 妻子直播亲曝定居计划，五月天玛莎也将移居英国？
-
-本地12月上半月平均气温创同期新高 专家料偏热天气持续至明年初
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797431718-image.jpg?w=800&ssl=1&quality=75" alt="本地12月上半月平均气温创同期新高 专家料偏热天气持续至明年初"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_lisa.jpg%3Fitok%3Do7ftMM5x&q=75" alt="（图：Lisa IG）"></div><p align="center"><em>（图：Lisa IG）</em></p>
 
@@ -3015,8 +2969,6 @@ BLACKPINK Lisa赌城开唱疑遭男舞者“拍臀”！网友掀两极评价
 “泰国车银优”Blue亲自澄清与BLACKPINK Lisa绯闻 认了只是“同圈好友”，强调目前单身
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F04%2F20261104_ent_blue-pongtiwat-tangwancharoen-blackpink-lisa-1.jpg%3Fitok%3DAiAGf0mb&q=75" alt="“泰国车银优”Blue亲自澄清与BLACKPINK Lisa绯闻 认了只是“同圈好友”，强调目前单身"></div>
-
-圣诞长周末带孩子去哪玩？19大亲子好去处：看圣诞老人飞天潜水、体验飘雪、寻宝搭火车！
 
 2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！
 
@@ -3054,8 +3006,6 @@ Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797431718-image.jpg?w=800&ssl=1&quality=75" alt="本地12月上半月平均气温创同期新高 专家料偏热天气持续至明年初"></div><p align="center"><em>本地12月上半月平均气温创同期新高 专家料偏热天气持续至明年初</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_mariacordero.jpg%3Fitok%3DQ00uJNST&q=75"></div>
 
 （综合讯）从美国三藩市工作返回香港的肥妈（Maria Cordero）日前出席活动，被问到在当地有否跟进中国厨师梁杰财在美国遇袭身亡事件时，她透露感恩节前夕在当地听到不少讨论，直斥部分当地人因妒忌华人靠刻苦打拼致富而施袭。
@@ -3090,6 +3040,112 @@ Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神�
 
 
 ---
+### 2027年，中国“劣迹艺人”翻身有望？
+
+*2026-12-16 23:14｜高明*
+
+“劣迹艺人”并非单一标签。不同性质的争议，决定了艺人截然不同的事业出路。触犯法律、偷逃税款、言行失当，乃至引发重大舆论风波，在监管层面与市场容忍度上都有着本质区别。根据中国演出行业协会2021年发布的《演出行业演艺人员从业自律管理办法》，行业自律管理设有不同期限，包括1年、3年、5年及永久等不同处理方式，期满后也设有申请与评议程序。但行业自律期满，不等于平台自动解禁。在广电监管要求严格把关、压实平台与资本责任的环境下，制作方与广告商对风险的规避，远比大众想象中谨慎。因此，讨论“劣迹艺人”在2027年的复出前景，必须把“中国以外市场活动”与“重返中国大陆主流荧幕”彻底分开来看。
+
+摘要：“劣迹艺人”涉及违法、税务或舆论争议，处理方式与市场容忍度各异；行业自律期满，也不等于平台会自动解禁。
+
+范冰冰、张哲瀚近年主要转向海外或港台发展，仍有活动空间，但这不代表已获中国大陆主流娱乐市场重新认可。
+
+赵薇虽出现旧作上映等试探性信号，但是否真正回归仍待观察；郑爽、李易峰、邓伦因违法或失德事件，重返中国主流演艺圈空间有限。
+
+判断艺人是否复出，应看正式项目是否落地、主流平台与品牌态度，以及处罚、自律评议和合规程序是否完成。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ent_e-news_can-banned-celebrities-return-in-2027_01.jpeg?w=800&ssl=1&quality=75" alt="范冰冰（右）借道海外，赵薇处境微妙。（图：互联网）"></div>
+
+范冰冰（右）借道海外，赵薇处境微妙。（图：互联网）
+
+“劣迹艺人”并非单一标签。不同性质的争议，决定了艺人截然不同的事业出路。
+
+触犯法律、偷逃税款、言行失当，乃至引发重大舆论风波，在监管层面与市场容忍度上都有着本质区别。
+
+根据中国演出行业协会2021年发布的《演出行业演艺人员从业自律管理办法》，行业自律管理设有不同期限，包括1年、3年、5年及永久等不同处理方式，期满后也设有申请与评议程序。
+
+在广电监管要求严格把关、压实平台与资本责任的环境下，制作方与广告商对风险的规避，远比大众想象中谨慎。因此，讨论“劣迹艺人”在2027年的复出前景，必须把“中国以外市场活动”与“重返中国大陆主流荧幕”彻底分开来看。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ent_e-news_can-banned-celebrities-return-in-2027_02.jpeg?w=800&ssl=1&quality=75" alt="张哲瀚转攻海外音乐市场。（图：互联网）"></div><p align="center"><em>张哲瀚转攻海外音乐市场。（图：互联网）</em></p>
+
+如果把“翻身”定义为重新接戏、发歌、办演唱会，部分艺人其实早已跳出中国市场，在海外或港台地区寻找新的发展空间。
+
+范冰冰 于2018年因“阴阳合同”及偷逃税款问题，被中国税务机关追缴税款、滞纳金并处罚款，演艺事业因此受到重大影响。沉寂多年后，她逐渐将事业重心转向海外电影圈，继续参与国际影视项目。2026年7月，她携《地母》亮相韩国富川国际奇幻电影节，并在之前凭同部电影在第62届金马奖勇夺影后殊荣，显示她仍有机会在海外市场寻找发展空间。
+
+展望2027年，她在海外影坛仍有拓展机会，但距离重回中国主流影视及综艺市场，仍有相当大的距离。
+
+张哲瀚 于2021年因参观靖国神社及相关历史问题引发巨大舆论争议，随后遭中国演出行业协会发布抵制公告，演艺事业受到严重冲击。近年，他转向海外音乐市场，以个人音乐作品及海外活动维持曝光度，也逐渐建立中国以外的粉丝市场。
+
+不过，即使海外演艺活动持续进行，也不代表他已经获得中国大陆主流娱乐市场的认可。2027年能否进一步拓展事业，仍有待观察。
+
+相比转战海外的艺人，部分仍受到中国娱乐市场关注的艺人，近年动向则显得格外微妙。
+
+赵薇 近年来的演艺事业受到明显限制。2021年，她参与的部分影视作品在中国网络平台遭到下架或移除相关信息，但至今并没有公开明确的官方处罚决定将其定性为劣迹艺人。
+
+2026年3月，她早年参与执导的电影《没有别的爱》更名为《蜂蜜的针》在中国上映，宣传物料中未保留她的导演署名，而她本人低调现身放映活动，也引发外界揣测。不过，旧作能够通过审核并上映，并不代表本人已经重新获得执导、演出或商业合作许可。
+
+2027年她能否真正回归，仍需观察是否有正式的新项目落地，以及相关平台和制作方的态度。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ent_e-news_can-banned-celebrities-return-in-2027_03.jpeg?w=800&ssl=1&quality=75" alt="郑爽先是因偷逃税款，被税务机关追缴税款、加收滞纳金并处罚款。同年，她又因代孕及相关家庭争议引发巨大舆论风波，演艺事业尽毁。（图：互联网）"></div>
+
+郑爽先是因偷逃税款，被税务机关追缴税款、加收滞纳金并处罚款。同年，她又因代孕及相关家庭争议引发巨大舆论风波，演艺事业尽毁。（图：互联网）
+
+对于已有明确行政处罚或税务违法记录的艺人而言，2027年想要重回中国主流演艺圈，现实空间相对有限。
+
+郑爽 于2021年因偷逃税款，被税务机关追缴税款、加收滞纳金并处罚款。同年，她也因代孕及相关家庭争议引发巨大舆论风波，公众形象和商业价值受到严重冲击。2026年10月，她因现身台湾夜市再次引发关注，但私人生活近况曝光，并不代表演艺事业重新启动。
+
+目前，她要重返中国主流影视及综艺市场，仍面临相当大的现实阻力。
+
+李易峰 于2022年因多次嫖娼被北京警方依法行政拘留，相关事件曝光后，演艺活动及商业合作迅速受到冲击。其主演作品、品牌代言及原有演艺资源也受到不同程度影响。
+
+即使网上偶尔出现有关他的讨论，目前也看不到重返中国主流荧幕的实质性迹象。
+
+邓伦 于2022年因偷逃税款，被税务机关追缴税款、加收滞纳金并处罚款。事件曝光后，他的多个商业合作受到影响，原有演艺事业也遭受重大打击。与李易峰因治安违法受到处理的情况不同，邓伦的问题属于税务违法，但两人的演艺事业都因此受到严重冲击。
+
+进入2027年，与其听信网上的粉丝喊话或小道消息，不如从以下3个现实标准来判断艺人是否真正复出。
+
+社交账号恢复更新、现身街头、参加私人聚会，甚至与圈内好友互动，都不代表正式复出。
+
+真正值得关注的是，是否有正式备案的影视剧、大型商业演出、综艺节目或主流品牌代言落地。
+
+海外演出、独立工作室出品或港台地区的影视活动，只能证明艺人仍有一定的市场活动空间。
+
+只有获得中国主流视频平台、卫视、院线及商业品牌的认可，才比较能说明其重新进入主流娱乐产业。
+
+涉及税务与法律问题的艺人，必须依法履行相关处罚及法律义务；涉及行业协会自律抵制的，则需要按照相应程序申请评议。
+
+单靠“时间可以冲淡一切”，并不足以成为复出的理由。
+
+说到底，艺人能否翻身，不只是看粉丝是否还在支持，更要看相关问题是否得到妥善处理，以及市场是否愿意重新接纳。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/14/20260914_ent_e-news_why-are-celebrities-so-determined-to-keep-their-kids-out-of-the-spotlight_01.jpg?w=800&ssl=1&quality=75" alt="坚决不让孩子露脸 明星们到底在怕些什么？"></div><p align="center"><em>坚决不让孩子露脸 明星们到底在怕些什么？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/01/06/20260106_ent_e-nerws_fan-bing-bing_01.jpg?w=800&ssl=1&quality=75" alt="顶流环伺，舞台早已换装 范冰冰还有机会“回归”主流娱乐圈吗？"></div><p align="center"><em>顶流环伺，舞台早已换装 范冰冰还有机会“回归”主流娱乐圈吗？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/06/24/20260624_ent_e-news_in-a-stars-shadow-shortcut_-or-shackles_01.jpeg?w=800&ssl=1&quality=75" alt="从“小巩俐”到“小周迅”，与巨星沾上边的新人，到底是捷径还是枷锁？"></div><p align="center"><em>从“小巩俐”到“小周迅”，与巨星沾上边的新人，到底是捷径还是枷锁？</em></p>
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+標籤：中国娱乐圈、内娱、劣迹艺人
+
+
+---
 ### Popu Lady庆14周年5人合体，宝儿紧抱洪诗激动落泪！
 
 *2026-12-16 20:13｜vibes by 8world*
@@ -3106,15 +3162,13 @@ Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神�
 
 ---
 
+圣诞长周末带孩子去哪玩？19大亲子好去处：看圣诞老人飞天潜水、体验飘雪、寻宝搭火车！
+
 杨明烧腊生意版图再扩大，“丰六道”正式登陆新山！
 
 妻子直播亲曝定居计划，五月天玛莎也将移居英国？
 
-本地12月上半月平均气温创同期新高 专家料偏热天气持续至明年初
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797431718-image.jpg?w=800&ssl=1&quality=75" alt="本地12月上半月平均气温创同期新高 专家料偏热天气持续至明年初"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_populady.jpeg%3Fitok%3DL8XLHd-3&q=75" alt="（图：洪诗FB）"></div><p align="center"><em>（图：洪诗FB）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ent_populady.jpeg?w=800&ssl=1&quality=70" alt="（图：洪诗FB）"></div><p align="center"><em>（图：洪诗FB）</em></p>
 
 （综合讯）台湾女子团体Popu Lady由洪诗、大元、宝儿、庭瑄、宇珊组成，在2012年正式出道。虽然团员在2019年起陆续结束与经纪公司华研的合约，维持“单飞不解散”的状态，但私底下团员感情依旧亲密。
 
@@ -3124,11 +3178,9 @@ Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神�
 
 事后宝儿也转发大元的该则限时动态，亲自解释当时情绪激动的原因，感性表示“我最爱的洪，在人生转弯处救赎我的她，一直这么温暖”，更在文中喊话宣布洪诗就是世界上最美好的女子，并甜喊自己一定是她的礼物，展现团内成员的绝佳交情。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_populady_01.png%3Fitok%3D_PEHI_iM&q=75" alt="（图：宝儿IG截图）"></div><p align="center"><em>（图：宝儿IG截图）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ent_populady_01.png?w=800&ssl=1&quality=75" alt="（图：宝儿IG截图）"></div><p align="center"><em>（图：宝儿IG截图）</em></p>
 
 View this post on Instagram
-
-圣诞长周末带孩子去哪玩？19大亲子好去处：看圣诞老人飞天潜水、体验飘雪、寻宝搭火车！
 
 2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！
 
@@ -3164,11 +3216,9 @@ Denis Villeneuve延续系列震撼影像风格，沙漠战争与沙虫场面仍�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_christmas-kid-friendly-activities-cover.gif%3Fitok%3DLIRHhVlS&q=10" alt="圣诞长周末带孩子去哪玩？19大亲子好去处：看圣诞老人飞天潜水、体验飘雪、寻宝搭火车！"></div><p align="center"><em>圣诞长周末带孩子去哪玩？19大亲子好去处：看圣诞老人飞天潜水、体验飘雪、寻宝搭火车！</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_dunepart3_01.jpg%3Fitok%3DOGP_Oind&q=75" alt="20261216 ent dunepart3 01"></div><p align="center"><em>20261216 ent dunepart3 01</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ent_dunepart3_01.jpg?w=800&ssl=1&quality=75" alt="20261216 ent dunepart3 01"></div><p align="center"><em>20261216 ent dunepart3 01</em></p>
 
 （图：Warner Bros.）
 
@@ -3184,19 +3234,19 @@ Zendaya则赋予“Chani”更多坚毅与决绝，在爱情与信念之间展�
 
 “Paul”和“Chani”明明深爱彼此，却因各自的坚持而渐行渐远，这段无法善终的爱情，也为电影增添了几分苍凉与悲怆。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_dunepart3_05.jpg%3Fitok%3DZTpvxqj7&q=75" alt="（图：Warner Bros.）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ent_dunepart3_05.jpg?w=800&ssl=1&quality=75" alt="（图：Warner Bros.）"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_dunepart3_07.jpg%3Fitok%3DHlC_-KWZ&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ent_dunepart3_07.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_dunepart3_08.jpg%3Fitok%3D1_VjfXnC&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ent_dunepart3_08.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_dunepart3_06.jpg%3Fitok%3DjG22HZnW&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ent_dunepart3_06.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_dunepart3_03.jpg%3Fitok%3DwOr-nHYU&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ent_dunepart3_03.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_dunepart3_04.jpg%3Fitok%3Dp4DoVQOp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ent_dunepart3_04.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_dunepart3_02.jpg%3Fitok%3DQmk2-0ut&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ent_dunepart3_02.jpg?w=800&ssl=1&quality=75"></div>
 
 导演Denis Villeneuve的影像掌控力依旧令人折服。从浩瀚无垠的沙漠、气势磅礴的军团交锋，到飞行舰队与沙虫冲锋，搭配极具压迫感的配乐，每一帧都彰显大银幕电影的独特魅力。
 
@@ -3208,11 +3258,11 @@ Zendaya则赋予“Chani”更多坚毅与决绝，在爱情与信念之间展�
 
 尽管如此，这依然是一部值得走进IMAX影厅欣赏的科幻巨制。或许，当银幕上再次出现一望无际的荒芜沙丘，我们才恍然明白，那不仅是沙漠行星的风景，更是男主角“Paul”内心世界的写照。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_dunepart3.jpg%3Fitok%3Dt066pmNm&q=65"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ent_dunepart3.jpg?w=800&ssl=1&quality=55"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_ent_dune_01.jpg%3Fitok%3DIt_y4gZR&q=75" alt="“Dune”迎最终章！Timothée Chalamet拍告别戏感触多、Zendaya沙漠跳舞吃尽苦头"></div><p align="center"><em>“Dune”迎最终章！Timothée Chalamet拍告别戏感触多、Zendaya沙漠跳舞吃尽苦头</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_ent_dune_01.jpg?w=800&ssl=1&quality=75" alt="“Dune”迎最终章！Timothée Chalamet拍告别戏感触多、Zendaya沙漠跳舞吃尽苦头"></div><p align="center"><em>“Dune”迎最终章！Timothée Chalamet拍告别戏感触多、Zendaya沙漠跳舞吃尽苦头</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F04%2F20%2F20240420_ent_dune2_10.jpeg%3Fitok%3DZSU6mTC0&q=75" alt="【满城三带黄金甲】“Dune: Part Two”：非原著党的观影如是说"></div><p align="center"><em>【满城三带黄金甲】“Dune: Part Two”：非原著党的观影如是说</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/04/20/20240420_ent_dune2_10.jpeg?w=800&ssl=1&quality=75" alt="【满城三带黄金甲】“Dune: Part Two”：非原著党的观影如是说"></div><p align="center"><em>【满城三带黄金甲】“Dune: Part Two”：非原著党的观影如是说</em></p>
 
 ---
 
@@ -3246,17 +3296,15 @@ Zendaya则赋予“Chani”更多坚毅与决绝，在爱情与信念之间展�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797431718-image.jpg?w=800&ssl=1&quality=75" alt="本地12月上半月平均气温创同期新高 专家料偏热天气持续至明年初"></div><p align="center"><em>本地12月上半月平均气温创同期新高 专家料偏热天气持续至明年初</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_lifetips_5-signs-you-are-getting-older-mentally_01.jpg%3Fitok%3D4Rfx-SYi&q=75" alt="（图：Pexels）"></div><p align="center"><em>（图：Pexels）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ls_lifetips_5-signs-you-are-getting-older-mentally_01.jpg?w=800&ssl=1&quality=75" alt="（图：Pexels）"></div><p align="center"><em>（图：Pexels）</em></p>
 
 嘴上总说“年龄只是一个数字”，但真正让人意识到自己不再年轻的，往往不是眼角的皱纹或头上的白发，而是心态在不知不觉中转了弯。
 
 当你开始出现以下5种心理变化，或许代表你正在告别年轻时的心境：
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_lifetips_5-signs-you-are-getting-older-mentally_02.jpg%3Fitok%3DqWqWJK0P&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ls_lifetips_5-signs-you-are-getting-older-mentally_02.jpg?w=800&ssl=1&quality=75"></div>
 
 年轻时看到新科技、新潮流，总想第一时间尝鲜；如今却常下意识地想：“又要重新学？旧的方式不是挺好的吗？”这并非丧失了学习能力，而是意识到改变需要成本。比起追赶每一波浪潮，你更倾向于守住熟悉、省心的舒适圈。
 
@@ -3274,13 +3322,13 @@ Zendaya则赋予“Chani”更多坚毅与决绝，在爱情与信念之间展�
 
 这何尝不是一种经历沉淀后的通透与成熟？毕竟，岁月带走的只是胶原蛋白，留下的却是把日子过得更从容的底气。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F17%2F20261117_ls_bodysos_science-explains-4-key-reasons-why-are-men-more_-age-resistant-than-women_01.jpg%3Fitok%3DaetfhTbN&q=75" alt="男人真的比女人更“耐老”？从科学角度看，关键在这4点！"></div><p align="center"><em>男人真的比女人更“耐老”？从科学角度看，关键在这4点！</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/17/20261117_ls_bodysos_science-explains-4-key-reasons-why-are-men-more_-age-resistant-than-women_01.jpg?w=800&ssl=1&quality=75" alt="男人真的比女人更“耐老”？从科学角度看，关键在这4点！"></div><p align="center"><em>男人真的比女人更“耐老”？从科学角度看，关键在这4点！</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F10%2F20260911_ls_bodysos_why-do-some-people-already-look-old-at-60_01.jpg%3Fitok%3DTTu6qblK&q=75" alt="60岁不能算“老” 为何有些人却已难掩老态？"></div><p align="center"><em>60岁不能算“老” 为何有些人却已难掩老态？</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/10/20260911_ls_bodysos_why-do-some-people-already-look-old-at-60_01.jpg?w=800&ssl=1&quality=75" alt="60岁不能算“老” 为何有些人却已难掩老态？"></div><p align="center"><em>60岁不能算“老” 为何有些人却已难掩老态？</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F24%2F20260824_ls_lifetips_4-ways-to-be-younger-with-age_01.jpg%3Fitok%3D8wpuwRHO&q=75" alt="活得有质感 4个方法让你“越老越好看”"></div><p align="center"><em>活得有质感 4个方法让你“越老越好看”</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/24/20260824_ls_lifetips_4-ways-to-be-younger-with-age_01.jpg?w=800&ssl=1&quality=75" alt="活得有质感 4个方法让你“越老越好看”"></div><p align="center"><em>活得有质感 4个方法让你“越老越好看”</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F28%2F20260528_ls_lifetips_i-am-not-the-only-one-who-has-aged_01.jpg%3Fitok%3D4PBNVD6j&q=75" alt="原来不只是我变老！经历了这一层心理变化，你终于释然了……"></div><p align="center"><em>原来不只是我变老！经历了这一层心理变化，你终于释然了……</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/05/28/20260528_ls_lifetips_i-am-not-the-only-one-who-has-aged_01.jpg?w=800&ssl=1&quality=75" alt="原来不只是我变老！经历了这一层心理变化，你终于释然了……"></div><p align="center"><em>原来不只是我变老！经历了这一层心理变化，你终于释然了……</em></p>
 
 ---
 
@@ -3314,9 +3362,9 @@ Zendaya则赋予“Chani”更多坚毅与决绝，在爱情与信念之间展�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_christmas-kid-friendly-activities-cover.gif%3Fitok%3DLIRHhVlS&q=10" alt="圣诞长周末带孩子去哪玩？19大亲子好去处：看圣诞老人飞天潜水、体验飘雪、寻宝搭火车！"></div><p align="center"><em>圣诞长周末带孩子去哪玩？19大亲子好去处：看圣诞老人飞天潜水、体验飘雪、寻宝搭火车！</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2023/02/02/wanjianxinwen_updated_logo.png?w=800&ssl=1&quality=70" alt="《晚间新闻》12月16日"></div><p align="center"><em>《晚间新闻》12月16日</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_wongjing.jpg%3Fitok%3D0ky9CJUW&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ent_wongjing.jpg?w=800&ssl=1&quality=75"></div>
 
 （综合讯）香港名导王晶于抖音帐号“晶哥大讲堂－电影文化”发布一段访谈短片，他在配文写道：“如果能力很好，但是工作态度不行，我是不会合作的。”
 
@@ -3336,13 +3384,13 @@ Zendaya则赋予“Chani”更多坚毅与决绝，在爱情与信念之间展�
 
 至1999年筹备《千王之王2000》时，王晶原计划由张家辉挑大梁，并以天价片酬重金力邀周星驰客串7天带动声势。然而，据指出，当时片场气氛降至冰点，双方在演绎方式与节奏上各有坚持，周星驰在现场的冷淡反应令王晶大感不快，终在第7天引爆片场摊牌。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F14%2F20261114_ent_queen-of-mahjong.png%3Fitok%3DxykVBu9S&q=75" alt="《麻将女王》中国大陆上映8天，票房惨收900元！王晶感性回应外界热议"></div><p align="center"><em>《麻将女王》中国大陆上映8天，票房惨收900元！王晶感性回应外界热议</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/14/20261114_ent_queen-of-mahjong.png?w=800&ssl=1&quality=75" alt="《麻将女王》中国大陆上映8天，票房惨收900元！王晶感性回应外界热议"></div><p align="center"><em>《麻将女王》中国大陆上映8天，票房惨收900元！王晶感性回应外界热议</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F07%2F20260907_ent_danny-chan-1.jpg%3Fitok%3DMoRhPocr&q=75" alt="陈百强68岁冥诞，歌迷深情悼念“岁月流年仍怀念” 王晶忆1985年爱滋谣言打击大"></div><p align="center"><em>陈百强68岁冥诞，歌迷深情悼念“岁月流年仍怀念” 王晶忆1985年爱滋谣言打击大</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/07/20260907_ent_danny-chan-1.jpg?w=800&ssl=1&quality=75" alt="陈百强68岁冥诞，歌迷深情悼念“岁月流年仍怀念” 王晶忆1985年爱滋谣言打击大"></div><p align="center"><em>陈百强68岁冥诞，歌迷深情悼念“岁月流年仍怀念” 王晶忆1985年爱滋谣言打击大</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F31%2F20260831_ent_wong-jing-1.jpg%3Fitok%3DoXtcmItz&q=75" alt="“主角扛流量、配角扛演技”王晶炮轰顶流没演技 反被酸：你也没少用流量"></div><p align="center"><em>“主角扛流量、配角扛演技”王晶炮轰顶流没演技 反被酸：你也没少用流量</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/31/20260831_ent_wong-jing-1.jpg?w=800&ssl=1&quality=75" alt="“主角扛流量、配角扛演技”王晶炮轰顶流没演技 反被酸：你也没少用流量"></div><p align="center"><em>“主角扛流量、配角扛演技”王晶炮轰顶流没演技 反被酸：你也没少用流量</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F26%2F20260826_eent_e-nerws_wong-jing-recent-photo-reveal-a-_noticeable-change-in_-his-physique.jpg%3Fitok%3DBMOP7pbw&q=75" alt="王晶频繁眨眼引“中风”疑云 最新全家福曝光，招牌大肚腩明显消失！"></div><p align="center"><em>王晶频繁眨眼引“中风”疑云 最新全家福曝光，招牌大肚腩明显消失！</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/26/20260826_eent_e-nerws_wong-jing-recent-photo-reveal-a-_noticeable-change-in_-his-physique.jpg?w=800&ssl=1&quality=75" alt="王晶频繁眨眼引“中风”疑云 最新全家福曝光，招牌大肚腩明显消失！"></div><p align="center"><em>王晶频繁眨眼引“中风”疑云 最新全家福曝光，招牌大肚腩明显消失！</em></p>
 
 ---
 
@@ -3364,17 +3412,15 @@ Zendaya则赋予“Chani”更多坚毅与决绝，在爱情与信念之间展�
 
 *2026-12-16 17:22｜vibes by 8world*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_christmas-kid-friendly-activities-cover.gif%3Fitok%3DLIRHhVlS&q=10" alt="圣诞长周末带孩子去哪玩？19大亲子好去处：看圣诞老人飞天潜水、体验飘雪、寻宝搭火车！"></div><p align="center"><em>圣诞长周末带孩子去哪玩？19大亲子好去处：看圣诞老人飞天潜水、体验飘雪、寻宝搭火车！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_bodysos_carbonated-drinks-are-more-than-just-a-treat_01.jpg%3Fitok%3DUXKPGpul&q=75" alt="（图：Pexels）"></div><p align="center"><em>（图：Pexels）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ls_bodysos_carbonated-drinks-are-more-than-just-a-treat_01.jpg?w=800&ssl=1&quality=75" alt="（图：Pexels）"></div><p align="center"><em>（图：Pexels）</em></p>
 
 在许多人眼中，碳酸饮料几乎与“不健康”画上等号。长期狂喝含糖汽水确实会带来肥胖与蛀牙风险，但碳酸饮料并非全是甜汽水，其中也包括无糖气泡水、苏打水、以及气泡茶或咖啡。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_bodysos_carbonated-drinks-are-more-than-just-a-treat_04.jpg%3Fitok%3DEbMycNja&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ls_bodysos_carbonated-drinks-are-more-than-just-a-treat_04.jpg?w=800&ssl=1&quality=75"></div>
 
 我们常把碳酸饮料和甜味汽水混为一谈，实际上前者泛指所有含二氧化碳的气泡饮品，成分大不相同。无糖气泡水仅含水与二氧化碳，零糖零热量；苏打水含有碳酸氢钠，部分带微咸味；而甜味汽水则加入了大量糖分、代糖与酸味剂。选购时别只看瓶身的“清爽”字眼，翻看营养标签上的糖分、热量与钠含量才是关键。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_bodysos_carbonated-drinks-are-more-than-just-a-treat_02.jpg%3Fitok%3D4uEj8fXz&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ls_bodysos_carbonated-drinks-are-more-than-just-a-treat_02.jpg?w=800&ssl=1&quality=75"></div>
 
 碳酸饮料绝非保健品，但只要分清种类、喝对时机，它们在特定场景下也能发挥实际作用。
 
@@ -3384,15 +3430,15 @@ Zendaya则赋予“Chani”更多坚毅与决绝，在爱情与信念之间展�
 
 更冷门的是，医学上甚至曾利用可乐的酸性特性，配合内窥镜辅助溶解因空腹吃大量柿子等形成的“植物性胃结石”，但这属于严格评估下的临床手段，绝不代表日常喝可乐能“刮油”或助消化，肠胃不适切勿自行模仿。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_bodysos_carbonated-drinks-are-more-than-just-a-treat_03.jpg%3Fitok%3DVuhTnzKC&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ls_bodysos_carbonated-drinks-are-more-than-just-a-treat_03.jpg?w=800&ssl=1&quality=75"></div>
 
 碳酸饮料再有特殊用途，也并非人人适合。容易胃胀气或胃酸反流的人喝了会增加胃内压力，加重打嗝与烧心；控糖与糖尿病患者日常应严格避开含糖汽水；牙齿敏感或易蛀牙者需警惕汽水中的酸味剂与糖分酸蚀牙釉质；而腹泻或脱水时，汽水的高糖与低电解质比例会加重肠胃负担，此时应饮用口服补液盐（ORS），切勿用汽水替代。
 
 碳酸饮料并非洪水猛兽，关键在于分清成分、量力而行。日常想过气泡瘾，优先挑选配料表只有“水与二氧化碳”的无糖气泡水，偶尔用含糖汽水调节心情也无妨，但千万别把汽水当水喝，更不要拿来治小病。若想真正维持健康，一杯平淡的白开水永远是最可靠的首选。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F27%2F20260727_ls_bodysos_is-coke-really-harmful.png%3Fitok%3DG-PykqP8&q=75" alt="可乐虽说“不健康”，但喝对了也能发挥效益！"></div><p align="center"><em>可乐虽说“不健康”，但喝对了也能发挥效益！</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/07/27/20260727_ls_bodysos_is-coke-really-harmful.png?w=800&ssl=1&quality=75" alt="可乐虽说“不健康”，但喝对了也能发挥效益！"></div><p align="center"><em>可乐虽说“不健康”，但喝对了也能发挥效益！</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F10%2F01%2F20241001_ls_bodysos_dirty-soda_01.jpg%3Fitok%3DFSDLmPyh&q=75" alt="Dirty Soda有多“脏”？美国人都为之风靡"></div><p align="center"><em>Dirty Soda有多“脏”？美国人都为之风靡</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/10/01/20241001_ls_bodysos_dirty-soda_01.jpg?w=800&ssl=1&quality=75" alt="Dirty Soda有多“脏”？美国人都为之风靡"></div><p align="center"><em>Dirty Soda有多“脏”？美国人都为之风靡</em></p>
 
 ---
 
@@ -3407,52 +3453,6 @@ Zendaya则赋予“Chani”更多坚毅与决绝，在爱情与信念之间展�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：碳酸饮料、汽水、气泡水、苏打水、饮品、饮料、饮食健康、不健康食物
-
-
----
-### 荣姓男星遭爆在北京涉聚众淫乱被捕，网民疯猜是“他”！
-
-*2026-12-16 16:59｜vibes by 8world*
-
-摘要：中国八卦媒体微博帐号“顶流克星张姐”、“会拍摄的百晓生”爆料，一名荣姓童星男艺人在北京涉嫌聚众淫乱并传播不雅视频，目前已被刑事拘留。
-
-网友根据“荣姓、童星、北京”等线索，联想到荣梓杉；他曾出演《隐秘的角落》等作品，现就读于中央戏剧学院。
-
-爆料称同伙已认罪，涉案男星疑似已被拘留半个多月；荣梓杉自11月16日后停更，至截稿前未作回应。
-
-另外，文中提到，警方曾在2025年10月接获通报，指荣梓杉与一名女性疑因感情纠纷发生口角及肢体冲突。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797431718-image.jpg?w=800&ssl=1&quality=75" alt="本地12月上半月平均气温创同期新高 专家料偏热天气持续至明年初"></div><p align="center"><em>本地12月上半月平均气温创同期新高 专家料偏热天气持续至明年初</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_rongzishan.jpeg%3Fitok%3DWBg3RNn_&q=75" alt="（图：荣梓杉微博）"></div><p align="center"><em>（图：荣梓杉微博）</em></p>
-
-（综合讯）中国的八卦媒体微博帐号“顶流克星张姐”、“会拍摄的百晓生”今天（16日）爆料一名荣姓男星在北京聚众淫乱，还拍摄不雅视频到处传，受害者女性报警，目前男星已遭刑事拘留，网友根据这些线索疯猜是20岁男星荣梓杉！
-
-爆料的内容指出荣姓男星是童星出道，因此网友根据童星、北京、荣姓这三个关键线索，纷纷猜是荣梓杉高度吻合，他小时候因为拍摄速食店广告而踏入演艺圈，9岁时演出电影《山河故人》，之后陆续参与演出《西小河的夏天》、《秘密访客》、《再见吧！少年》等电影，另外还有在电视剧《隐秘的角落》，他还凭此剧获釜山国际电影节亚洲内容大奖“最佳新人男演员奖”，目前就读于中央戏剧学院。
-
-爆料者还透露该案件的同伙已经认罪，值得注意的是，消息指出涉案男星疑似已经遭到拘留半个多月，而荣梓杉最近一次贴文落在11月16日，停更时间点刚好符合，让更多人将矛头指向他，舆论发酵至今，荣梓杉到截稿前都没有出面回应。
-
-另外，在2025年10月警方曾接获通报，荣梓杉曾与一名女性疑因感情纠纷发生口角及肢体冲突。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F17%2F20251017_ent_rong-zishan-5.jpg%3Fitok%3DWfFv9ThS&q=75" alt="《隐秘的角落》荣梓杉遭控劈腿施暴 与前女友现身警局"></div><p align="center"><em>《隐秘的角落》荣梓杉遭控劈腿施暴 与前女友现身警局</em></p>
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
-
-標籤：荣梓杉、Rong Zishan
 
 
 ---
@@ -3471,8 +3471,6 @@ Zendaya则赋予“Chani”更多坚毅与决绝，在爱情与信念之间展�
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797431718-image.jpg?w=800&ssl=1&quality=75" alt="本地12月上半月平均气温创同期新高 专家料偏热天气持续至明年初"></div><p align="center"><em>本地12月上半月平均气温创同期新高 专家料偏热天气持续至明年初</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ent_bts-official-lightsticks.png%3Fitok%3DAtH-sDVJ&q=75"></div>
 
@@ -3496,11 +3494,11 @@ ARMY看过来！韩国天团BTS即将在新加坡演出4晚，你的应援装备
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F10%2F20261110_ls_bts-the-city-arirang-singapore_0.jpg%3Fitok%3D3AH1fshs&q=75" alt="BTS旋风12月席卷狮城！无人机派对、烟花秀……全岛主题活动一次看"></div><p align="center"><em>BTS旋风12月席卷狮城！无人机派对、烟花秀……全岛主题活动一次看</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/24/20261124_ls_travel_bts_arirang_mandai.jpg?w=800&ssl=1&quality=75" alt="BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食"></div><p align="center"><em>BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F24%2F20261124_ls_travel_bts_arirang_mandai.jpg%3Fitok%3DnAm3J7Xp&q=75" alt="BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食"></div><p align="center"><em>BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts.jpeg%3Fitok%3DKcHaPb3w&q=75" alt="BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有"></div><p align="center"><em>BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/05/20261205_ent_bts_02_0.jpg?w=800&ssl=1&quality=75" alt="圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空"></div><p align="center"><em>圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts_02_0.jpg%3Fitok%3DbCp45H9j&q=75" alt="圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空"></div><p align="center"><em>圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空</em></p>
 
 ---
 
@@ -3533,8 +3531,6 @@ Stadium Riverside Walk开放“The Kallang Feel Alive Zone”，设有应援练�
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797431718-image.jpg?w=800&ssl=1&quality=75" alt="本地12月上半月平均气温创同期新高 专家料偏热天气持续至明年初"></div><p align="center"><em>本地12月上半月平均气温创同期新高 专家料偏热天气持续至明年初</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
 
@@ -3580,11 +3576,11 @@ Stadium Riverside Walk开放“The Kallang Feel Alive Zone”，设有应援练�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_lisa_j_hope_jungkok_01.jpg%3Fitok%3D9xN9e1yF&q=75" alt="Lisa惊喜现身BTS曼谷演唱会！台下害羞捂脸，后台惊喜同框J-Hope、柾国"></div><p align="center"><em>Lisa惊喜现身BTS曼谷演唱会！台下害羞捂脸，后台惊喜同框J-Hope、柾国</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/05/20261205_ent_bts_02_0.jpg?w=800&ssl=1&quality=75" alt="圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空"></div><p align="center"><em>圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts_02_0.jpg%3Fitok%3DbCp45H9j&q=75" alt="圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空"></div><p align="center"><em>圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts.jpeg%3Fitok%3DKcHaPb3w&q=75" alt="BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有"></div><p align="center"><em>BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/24/20261124_ls_travel_bts_arirang_mandai.jpg?w=800&ssl=1&quality=75" alt="BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食"></div><p align="center"><em>BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F24%2F20261124_ls_travel_bts_arirang_mandai.jpg%3Fitok%3DnAm3J7Xp&q=75" alt="BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食"></div><p align="center"><em>BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食</em></p>
 
 ---
 
@@ -3616,8 +3612,6 @@ Stadium Riverside Walk开放“The Kallang Feel Alive Zone”，设有应援练�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797431718-image.jpg?w=800&ssl=1&quality=75" alt="本地12月上半月平均气温创同期新高 专家料偏热天气持续至明年初"></div><p align="center"><em>本地12月上半月平均气温创同期新高 专家料偏热天气持续至明年初</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts.jpeg%3Fitok%3DnjJnjpaE&q=75" alt="（摄影：林家豪）"></div><p align="center"><em>（摄影：林家豪）</em></p>
@@ -3642,9 +3636,9 @@ ARMY最关注的官方应援棒当然也没有缺席！现场售卖BTS第4代官
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts_02.jpeg%3Fitok%3DbRrkT0pl&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/24/20261124_ls_travel_bts_arirang_mandai.jpg?w=800&ssl=1&quality=75" alt="BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食"></div><p align="center"><em>BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F24%2F20261124_ls_travel_bts_arirang_mandai.jpg%3Fitok%3DnAm3J7Xp&q=75" alt="BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食"></div><p align="center"><em>BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/05/20261205_ent_bts_02_0.jpg?w=800&ssl=1&quality=75" alt="圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空"></div><p align="center"><em>圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts_02_0.jpg%3Fitok%3DbCp45H9j&q=75" alt="圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空"></div><p align="center"><em>圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F10%2F20261110_ls_bts-the-city-arirang-singapore_0.jpg%3Fitok%3D3AH1fshs&q=75" alt="BTS旋风12月席卷狮城！无人机派对、烟花秀……全岛主题活动一次看"></div><p align="center"><em>BTS旋风12月席卷狮城！无人机派对、烟花秀……全岛主题活动一次看</em></p>
 
@@ -3681,8 +3675,6 @@ ARMY最关注的官方应援棒当然也没有缺席！现场售卖BTS第4代官
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_christmas-kid-friendly-activities-cover.gif%3Fitok%3DLIRHhVlS&q=10" alt="圣诞长周末带孩子去哪玩？19大亲子好去处：看圣诞老人飞天潜水、体验飘雪、寻宝搭火车！"></div><p align="center"><em>圣诞长周末带孩子去哪玩？19大亲子好去处：看圣诞老人飞天潜水、体验飘雪、寻宝搭火车！</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F17%2F20260917_ent_onceuponatimeinthemiddleeast_03.jpg%3Fitok%3DzMYBf1vw&q=75" alt="20260917 ent onceuponatimeinthemiddleeast 03"></div><p align="center"><em>20260917 ent onceuponatimeinthemiddleeast 03</em></p>
 
@@ -3734,7 +3726,7 @@ ARMY最关注的官方应援棒当然也没有缺席！现场售卖BTS第4代官
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_christmas-kid-friendly-activities-cover.gif%3Fitok%3DLIRHhVlS&q=10" alt="圣诞长周末带孩子去哪玩？19大亲子好去处：看圣诞老人飞天潜水、体验飘雪、寻宝搭火车！"></div><p align="center"><em>圣诞长周末带孩子去哪玩？19大亲子好去处：看圣诞老人飞天潜水、体验飘雪、寻宝搭火车！</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2023/02/02/wanjianxinwen_updated_logo.png?w=800&ssl=1&quality=70" alt="《晚间新闻》12月16日"></div><p align="center"><em>《晚间新闻》12月16日</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_yj.jpg%3Fitok%3DaQzFomOd&q=75"></div>
 
@@ -3852,8 +3844,6 @@ J.Sheon自2017年凭《街巷》崭露头角，随后以《巷子内》《结果
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_christmas-kid-friendly-activities-cover.gif%3Fitok%3DLIRHhVlS&q=10" alt="圣诞长周末带孩子去哪玩？19大亲子好去处：看圣诞老人飞天潜水、体验飘雪、寻宝搭火车！"></div><p align="center"><em>圣诞长周末带孩子去哪玩？19大亲子好去处：看圣诞老人飞天潜水、体验飘雪、寻宝搭火车！</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_jsheon_01.jpg%3Fitok%3DpfnGlSF_&q=75" alt="（图：J.Sheon IG）"></div><p align="center"><em>（图：J.Sheon IG）</em></p>
 
 由滨海艺术中心呈献的第25届华艺节，将于2027年2月19日至28日登场，以10天的精彩节目欢庆农历新年。适逢火羊年，华艺节2027汇聚多位堪称华人艺术界“历代翘楚”（Greatest Of All Time，简称G.O.A.T.）的艺术家，既有观众熟悉的老朋友，也有首次亮相的新面孔，带来戏剧、音乐、舞蹈及传统艺术等多元节目。
@@ -3906,7 +3896,7 @@ J.Sheon于2017年推出首张个人专辑《街巷》，凭借融合R&B、嘻哈
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_christmas-kid-friendly-activities-cover.gif%3Fitok%3DLIRHhVlS&q=10" alt="圣诞长周末带孩子去哪玩？19大亲子好去处：看圣诞老人飞天潜水、体验飘雪、寻宝搭火车！"></div><p align="center"><em>圣诞长周末带孩子去哪玩？19大亲子好去处：看圣诞老人飞天潜水、体验飘雪、寻宝搭火车！</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2023/02/02/wanjianxinwen_updated_logo.png?w=800&ssl=1&quality=70" alt="《晚间新闻》12月16日"></div><p align="center"><em>《晚间新闻》12月16日</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_cam.jpg%3Fitok%3Dgf-3M9Ar&q=75"></div>
 
@@ -3984,7 +3974,7 @@ MBTI 中的 “F” 人阿哲选了新专辑中的《相似形》： “ 我们�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_christmas-kid-friendly-activities-cover.gif%3Fitok%3DLIRHhVlS&q=10" alt="圣诞长周末带孩子去哪玩？19大亲子好去处：看圣诞老人飞天潜水、体验飘雪、寻宝搭火车！"></div><p align="center"><em>圣诞长周末带孩子去哪玩？19大亲子好去处：看圣诞老人飞天潜水、体验飘雪、寻宝搭火车！</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2023/02/02/wanjianxinwen_updated_logo.png?w=800&ssl=1&quality=70" alt="《晚间新闻》12月16日"></div><p align="center"><em>《晚间新闻》12月16日</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
@@ -4044,8 +4034,6 @@ MBTI 中的 “F” 人阿哲选了新专辑中的《相似形》： “ 我们�
 
 材料：五花肉（选用肥瘦相间的部位）/1kg花雕酒/20g生抽//30g老抽/20g蚝油/60g椰糖/200g蒜头（拍碎）/100g清水/少许做法：1. 将五花肉清洗干净，沥干水分，切成4cm长条状。2. 准备一个大碗，加入花雕酒、生抽、老抽、蚝油和椰糖，再放入拍碎的蒜头。3. 将五花肉放入腌料中，充分翻拌，让每一面都均匀裹上酱汁。盖好,放入冰箱冷藏腌制4小时。4. 取出五花肉，稍微沥去表面多余腌料。锅中不需放油，直接放入五花肉，以中小火慢慢煎香至肉块两面呈现微微金黄色。5. 倒入剩余的腌料，再加入少许清水。盖上锅盖，以小火焖煮约40分钟，期间偶尔翻动肉块。6. 待五花肉熟透后，打开锅盖，转中小火慢慢收汁。不断翻动肉块至酱汁呈现浓稠、油亮的状态，即可关火。7. 将叉烧稍微放凉，再切成适当厚度的片状，摆入盘中。最后淋上锅里剩余的浓郁椰糖酱汁，即成。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_christmas-kid-friendly-activities-cover.gif%3Fitok%3DLIRHhVlS&q=10" alt="圣诞长周末带孩子去哪玩？19大亲子好去处：看圣诞老人飞天潜水、体验飘雪、寻宝搭火车！"></div><p align="center"><em>圣诞长周末带孩子去哪玩？19大亲子好去处：看圣诞老人飞天潜水、体验飘雪、寻宝搭火车！</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_food_palm-sugar-char-siew-recipe.jpeg%3Fitok%3D_x7jyE7R&q=75" alt="（食谱、图：Mr. Peter Cooking Show FB）"></div>
 
 （食谱、图：Mr. Peter Cooking Show FB）
@@ -4079,8 +4067,6 @@ MBTI 中的 “F” 人阿哲选了新专辑中的《相似形》： “ 我们�
 *2026-12-15 10:50｜vibes by 8world*
 
 材料：方形鱼鳔/1大块鸡上汤A/1杯盐A（煨鱼鳔用）/少许盐B（备用调味）/半茶匙粟粉A（上浆用）/1汤匙粟粉B（拌汁用）/2汤匙清水/2汤匙鱼胶/250g肉碎/250g马蹄（去皮剁碎）/5个鱼露/2汤匙胡椒粉/半茶匙麻油A/半茶匙西兰花/150g食油/半汤匙鸡上汤B/¾杯粟粉C（加水调成粟粉水，用于勾芡）/2茶匙麻油B/半茶匙做法：1. 将方形鱼鳔放入平底锅，加入鸡上汤A及盐A，以中火慢煮至鱼鳔变柔软，汤汁逐渐收干。关火后取出放凉，切成12块大小均匀的小方块备用。2. 准备一个大碗，加入鱼胶、肉碎、马蹄碎、鱼露、胡椒粉及麻油A。用筷子朝同一个方向持续搅拌，直到所有材料充分混合，肉馅出现黏性。将肉馅拿起，反复摔打数次，让鱼胶与肉碎充分融合，增加肉馅的黏性与弹性。最后将肉馅平均分成12份备用。3. 将切好的鱼鳔块平放在工作台上，表面轻轻抹上一层薄薄的粟粉。取一份肉馅放在鱼鳔上，用手轻轻压实，让肉馅与鱼鳔紧密贴合。再用少许粟粉水轻轻刷在肉馅表面，使表面更加平滑。依次完成12件，整齐排列在蒸盘中。4. 蒸锅预先烧滚水，将酿好的鱼鳔放入蒸锅。盖上锅盖，以大火蒸约15分钟，确保肉馅中心完全熟透后，取出备用。5. 西兰花切成小朵，放入滚水中焯烫至熟。捞起后沥干水分，整齐摆放在盘子四周，作为配菜及装饰。6. 锅中加入食油，倒入鸡上汤B。加入预先调匀的粟粉水及麻油B，以中小火不断搅拌，煮至芡汁滚起，呈现透明、滑顺且略带浓稠的状态即可。7. 将蒸好的酿鱼鳔整齐排入盘中，周围摆上烫熟的西兰花。最后把刚煮好的鸡汤芡汁均匀淋在酿鱼鳔上，即成。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_christmas-kid-friendly-activities-cover.gif%3Fitok%3DLIRHhVlS&q=10" alt="圣诞长周末带孩子去哪玩？19大亲子好去处：看圣诞老人飞天潜水、体验飘雪、寻宝搭火车！"></div><p align="center"><em>圣诞长周末带孩子去哪玩？19大亲子好去处：看圣诞老人飞天潜水、体验飘雪、寻宝搭火车！</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261216_ls_food_fish-maw-with-meatballs-recipe.jpeg%3Fitok%3DQfVcLa1h&q=75" alt="（食谱、图：Mr. Peter Cooking Show FB）"></div>
 
@@ -4135,8 +4121,6 @@ Tenderfresh也提供居家圣诞大餐预订，备有5款烤肉与分享配菜�
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797431718-image.jpg?w=800&ssl=1&quality=75" alt="本地12月上半月平均气温创同期新高 专家料偏热天气持续至明年初"></div><p align="center"><em>本地12月上半月平均气温创同期新高 专家料偏热天气持续至明年初</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
@@ -4207,8 +4191,6 @@ Tenderfresh所有餐点均获halal认证。以上所列价格全为净价。
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797431718-image.jpg?w=800&ssl=1&quality=75" alt="本地12月上半月平均气温创同期新高 专家料偏热天气持续至明年初"></div><p align="center"><em>本地12月上半月平均气温创同期新高 专家料偏热天气持续至明年初</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
@@ -4294,8 +4276,6 @@ ARTBOX也邀10名创意及表演艺术工作者参与，带来现场演出、开
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797431718-image.jpg?w=800&ssl=1&quality=75" alt="本地12月上半月平均气温创同期新高 专家料偏热天气持续至明年初"></div><p align="center"><em>本地12月上半月平均气温创同期新高 专家料偏热天气持续至明年初</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_artbox_01.jpg%3Fitok%3DiRyaqGoC&q=75" alt="（图：ARTBOX）"></div><p align="center"><em>（图：ARTBOX）</em></p>
 
 东南亚大型创意生活节ARTBOX明年迎来登陆新加坡10周年，将以“Homecoming”（归家）为主题盛大回归，汇聚区域创意人才、独立品牌、美食商家及表演艺术工作者，邀公众一同感受艺术、娱乐与生活文化交融的魅力。
@@ -4345,8 +4325,6 @@ ARTBOX也邀10名创意及表演艺术工作者参与，带来现场演出、开
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797431718-image.jpg?w=800&ssl=1&quality=75" alt="本地12月上半月平均气温创同期新高 专家料偏热天气持续至明年初"></div><p align="center"><em>本地12月上半月平均气温创同期新高 专家料偏热天气持续至明年初</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
 
@@ -4794,8 +4772,6 @@ VivoCity今年推出 “Super Mario Holiday Power-Up” ，将经典电玩世界
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1797431718-image.jpg?w=800&ssl=1&quality=75" alt="本地12月上半月平均气温创同期新高 专家料偏热天气持续至明年初"></div><p align="center"><em>本地12月上半月平均气温创同期新高 专家料偏热天气持续至明年初</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ls_japan_01.jpg%3Fitok%3DfMPMAXQi&q=60" alt="（图：Pexels）"></div><p align="center"><em>（图：Pexels）</em></p>
 
 日本好买好逛好玩，但钱包也特别容易失守。从买错交通Pass，到药妆店漏领优惠券，有些钱花得冤自己还蒙在鼓里。这9招帮你守住荷包，把旅费花在真正值得的地方！
@@ -4868,7 +4844,7 @@ Akairi鼓励想尝试的人“Just do it”，可先从喜欢的角色和基础�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_christmas-kid-friendly-activities-cover.gif%3Fitok%3DLIRHhVlS&q=10" alt="圣诞长周末带孩子去哪玩？19大亲子好去处：看圣诞老人飞天潜水、体验飘雪、寻宝搭火车！"></div><p align="center"><em>圣诞长周末带孩子去哪玩？19大亲子好去处：看圣诞老人飞天潜水、体验飘雪、寻宝搭火车！</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2023/02/02/wanjianxinwen_updated_logo.png?w=800&ssl=1&quality=70" alt="《晚间新闻》12月16日"></div><p align="center"><em>《晚间新闻》12月16日</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jt.jpg%3Fitok%3Dl5UKt6rn&q=75"></div>
 

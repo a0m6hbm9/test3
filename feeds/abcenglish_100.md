@@ -1,3 +1,23 @@
+### Nvidia CEO Jensen Huang 'acknowledged more affairs with foreigners'
+
+*2026-12-16 16:08*
+
+The reinstated head of Nvidia is reported to have told a classified congressional hearing he had affairs with multiple women, in a move that could intensify pressure on him.
+
+標籤：World Politics、Security Intelligence、Cyber Crime、Computer Science、Foreign Affairs
+
+
+---
+### Trump envoys visit latest POW swap between Russia and Ukraine
+
+*2026-12-16 15:30*
+
+Roughly 2,000 prisoners of war are exchanged between the warring sides, as Donald Trump's son-in-law refuses to say Russia is responsible for the fighting.
+
+標籤：World Politics、Unrest, Conflict and War、Territorial Disputes
+
+
+---
 ### Militants launch deadly attack in Pakistan days after killing an Australian
 
 *2026-12-16 14:46*
@@ -225,23 +245,3 @@ The former basketball coach of alleged carjacker Elijah Guer says his former pla
 Australian rock band Temper Trap did not give permission for their music to be used to promote Anthony Albanese's meeting about AI.
 
 標籤：Federal Government、AI、Government and Politics、Music Industry
-
-
----
-### Sick and dying pigs allegedly slaughtered and sold for meat in China
-
-*2026-12-16 06:23｜Jason Fang*
-
-A rare investigative report by a Shanghai state media platform has renewed concerns about pork safety in China.
-
-標籤：Food Safety、Animal Diseases、Biosecurity
-
-
----
-### The superannuation funds spending the most on marketing
-
-*2026-12-16 06:22｜Jessica Irvine*
-
-The annual listing showing how much members money superannuation funds outlay to spruik their schemes.
-
-標籤：Superannuation、Advertising and Marketing Industry、Ethical Investment、Economic Trends and Indicators

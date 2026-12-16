@@ -434,7 +434,7 @@ lizhengyun@yna.co.kr
 
 魏圣洛表示，韩美两国领导人将以此前积累的合作成果为基础，推动韩美同盟朝着更加坚实、互惠的方向发展，同时讨论如何在经济、安全等各领域进一步取得两国民众能够切实感受到的实际成果。双方还将就维护韩半岛和平稳定的合作方案交换意见。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F19%2FPYH2026111910560001300_P4.jpg&q=75" alt="资料图片：李在明（右）和特朗普 韩联社"></div><p align="center"><em>资料图片：李在明（右）和特朗普 韩联社</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/11/19/PYH2026111910560001300_P4.jpg?w=800&ssl=1&quality=75" alt="资料图片：李在明（右）和特朗普 韩联社"></div><p align="center"><em>资料图片：李在明（右）和特朗普 韩联社</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F16%2FMYH20261216010900038_P1.jpg&q=75" alt="韩美防长在美举行会谈 强调推动同盟现代化"></div>
 

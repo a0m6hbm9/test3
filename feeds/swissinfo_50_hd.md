@@ -678,8 +678,6 @@ Fed发布的预测也显示，官员预估2027年至少还会升息2次。
 
 纽约与纽泽西港口事务管理局表示，这起事故据通报有3人受伤，但均无生命危险。两架飞机上的乘客都已下机，并搭乘接驳巴士返回航厦。
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
-
 在 Google 上优先显示 Swissinfo
 
 在 Google 搜索结果中查看更多 Swissinfo 报道。

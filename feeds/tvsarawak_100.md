@@ -220,7 +220,7 @@ Pemeriksaan berkala terhadap komponen motosikal termasuk rantai, tayar, brek dan
 
 *2026-12-15 23:08｜Bernama*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-6-4.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-6-4.png?w=800&ssl=1&quality=70"></div>
 
 KUALA LUMPUR, 16 Dis: Persatuan Bolasepak Malaysia (FAM) akan mengadakan mesyuarat Jawatankuasa Tatatertib bagi meneliti insiden kekecohan ketika aksi separuh akhir kedua Piala FA antara Kuching City FC dan Selangor FC di Stadium Taha Ariffin, Kuching, Sarawak pada 8 Nov lepas, sejurus selepas Kongres Tahunan FAM Ke-62 pada 29 Dis ini.
 
@@ -234,27 +234,27 @@ Justeru, sebaik sahaja pelantikan barisan ahli baharu Jawatankuasa Tatatertib FA
 
 
 ---
-### Komitmen parti komponen kerajaan perpaduan terutama GPS, GRS terhadap kepimpinan PM Anwar kekal kukuh - Fahmi
+### Lelaki rugi RM122,000 jadi mangsa penipuan tawaran tender
 
-*2026-12-15 23:16｜更新：2026-12-15 23:18｜Bernama*
+*2026-12-16 00:31｜TVS*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/10/WATERMARK-TVS-DO-NOT-DELETE-2026-10-10T142204.104.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2023/10/PIXX-20231010-ENVATO-SCAM.jpg?w=800&ssl=1&quality=75"></div>
 
-PUTRAJAYA, 16 Dis: Komitmen parti komponen dalam Kerajaan Perpaduan terhadap kepimpinan Perdana Menteri Datuk Seri Anwar Ibrahim kekal kukuh tanpa sebarang perubahan pendirian setakat ini.
+KUCHING, 16 Dis: Seorang lelaki berusia 41 tahun mengalami kerugian RM122,000 selepas menjadi mangsa penipuan tawaran tender membekalkan barangan portable power station secara dalam talian.
 
-Pengarah Komunikasi Pakatan Harapan (PH) Datuk Seri Fahmi Fadzil berkata ini termasuk Gabungan Parti Sarawak (GPS) dan Gabungan Rakyat Sabah (GRS).
+Ketua Polis Daerah Kuching, ACP Alexson Naga Chabu berkata, mangsa pada mulanya dihubungi individu tidak dikenali pada 3 Disember lalu yang menawarkan pembelian beberapa jenis barangan Anker Solix F3800 Portable Power Station.
 
-“Pada waktu ini, komitmen daripada parti-parti komponen, termasuk daripada GPS dan GRS, kepada Perdana Menteri Datuk Seri Anwar Ibrahim, itu sangat jelas dan sangat kukuh. Jadi tidak ada apa-apa perubahan dari segi itu,” katanya selepas mesyuarat Majlis Setiausaha PH di sini malam Selasa.
+Menurutnya, tawaran tersebut melibatkan nilai sebut harga sebanyak RM1,667,880 bagi tujuan penghantaran ke beberapa kawasan di sekitar Sarawak.
 
-Beliau berkata demikian kepada pemberita ketika ditanya tentang kestabilan Kerajaan Perpaduan.
+“Mangsa kemudiannya diberikan nombor telefon pembekal barangan berkenaan bagi memudahkan urusan tempahan dilakukan.
 
-Ditanya mengenai pendirian UMNO terhadap kerajaan, Fahmi berkata setakat ini pihaknya tidak menerima sebarang maklumat berhubung perubahan pendirian parti itu.
+“Mangsa telah membuat enam transaksi pemindahan wang ke dalam dua akaun bank berbeza bermula 9 hingga 14 Disember 2026,” katanya dalam kenyataan hari ini.
 
-Sementara itu, Fahmi berkata mesyuarat malam Selasa merupakan pertemuan rutin mingguan dan bukannya mesyuarat luar biasa atau tergempar.
+Bagaimanapun, katanya, mangsa mula menyedari dirinya ditipu selepas mendapati gambar yang diterima daripada syarikat pembekal berkenaan dipercayai dihasilkan atau diubah suai menggunakan teknologi kecerdasan buatan (AI).
 
-Beliau berkata antara fokus perbincangan ialah pemantapan pentadbiran parti di peringkat pusat, negeri hingga peringkat Parlimen sebagai persiapan menghadapi Pilihan Raya Umum ke-16 (PRU16).
+“Akibat kejadian itu, mangsa mengalami kerugian keseluruhan sebanyak RM122,000.
 
-“Kita juga membincangkan aspek-aspek seperti jentera, komunikasi dan persiapan secara umum menuju PRU16 yang dijangka, insya-Allah, mungkin hujung tahun depan,” katanya. -TVS
+“Kes berkenaan disiasat mengikut Seksyen 420 Kanun Keseksaan kerana menipu,” tegasnya.-TVS
 
 
 ---

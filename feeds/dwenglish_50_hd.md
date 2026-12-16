@@ -88,11 +88,11 @@ Indigenous communities in Brazil's Amazon fear their lands are being polluted by
 
 
 ---
-### Germany news: Parties criticize AfD's Saxony-Anhalt 'remigration' plan
+### Germany news: AfD, Saxony-Anhalt votes to scrap public broadcast deal
 
 *2026-12-16 07:45*
 
-The governing coalition is criticizing Alternative for Germany's plan to establish a "remigration" office. Elsewhere, a man suspected of planning an attack on a high-speed train is set to be sentenced. DW has more.
+The new AfD government in Saxony-Anhalt has got its first vote through the state parliament. It plans to scrap the state's contracts with the public broadcast system when they expire at the end of 2029. DW has more.
 
 標籤：News
 

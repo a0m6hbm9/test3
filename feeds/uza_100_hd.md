@@ -632,7 +632,7 @@ U-20亚洲杯将于2027年3月24日至4月10日在中国杭州举行。由贾莫
 
 在第三届乌兹别克斯坦—俄罗斯媒体论坛上，俄罗斯塔斯社社长安德烈·孔德拉绍夫谈到了大众媒体在加强两国合作中的作用、现代媒体面临的任务以及联合项目前景。
 
-<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/2026/11/09/13/00/H6mazx1OOUU4a4Re6Vt0P5u2L8z3MXVl_low.jpg?w=1200&ssl=1&quality=75" alt="乌兹别克斯坦与俄罗斯媒体合作：新项目、共同目标和可信信息空间"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F11%2F09%2F13%2F00%2FH6mazx1OOUU4a4Re6Vt0P5u2L8z3MXVl_low.jpg&q=75" alt="乌兹别克斯坦与俄罗斯媒体合作：新项目、共同目标和可信信息空间"></div>
 
 乌兹别克斯坦与俄罗斯媒体合作：新项目、共同目标和可信信息空间
 

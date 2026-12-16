@@ -1,3 +1,161 @@
+### 商店大意把锁匙留门孔 32岁男涉擅闯店铺被捕
+
+*2026-12-16 23:51｜8world*
+
+摘要：一名32岁男子涉嫌利用遗留在店铺门锁锁孔内的钥匙，擅自闯入店铺，被警方逮捕。
+
+警方今天（16日）发文告说，本月9日傍晚约7点接获通报，指文礼坊（Boon Lay Place）的一个商业单位发生破门行窃案。
+
+男子将在明天（17日）被控上法庭，面对破门闯入以干下可判监禁罪行的控状。一旦罪成，可被判监最长十年及罚款。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/03/20/istock-1081354714.jpg?w=800&ssl=1&quality=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+
+一名32岁男子涉嫌利用遗留在店铺门锁锁孔内的钥匙，擅自闯入店铺，被警方逮捕。警方今天（16日）发文告说，本月9日傍晚约7点接获通报，指文礼坊（Boon Lay Place）的一个商业单位发生破门行窃案。初步调查显示，涉案男子发现店铺的钥匙遗留在门锁的锁孔内，随后闯入店铺。裕廊警署警员在公共交通保安指挥处警员的协助下，展开广泛的实地调查，并借助闭路电视和警方电眼拍摄的画面，确认男子的身份，并于昨天（15日）将他逮捕。男子将在明天（17日）被控上法庭，面对破门闯入以干下可判监禁罪行的控状。一旦罪成，可被判监最长十年及罚款。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1797420019-image.jpg%3Fitok%3DwgAX2Aea&q=75" alt="20261216_BTS_Fanvillage"></div><p align="center"><em>20261216_BTS_Fanvillage</em></p>
+
+標籤：housebreaking、破门进入、破门、商店、文礼坊、boon lay place
+
+
+---
+### 哪个更环保？专家：棉布袋须用至少50次 才抵得上塑料袋
+
+*2026-12-16 18:58｜8world*
+
+摘要：生产购物袋所需的资源因材料而异，以每公斤纤维计算，棉布袋的耗水量约为一次性塑料袋的680倍，纸袋则为九倍。
+
+要达到与一次性塑料袋相近的单次使用碳足迹，可重复使用的塑料袋、纸袋和棉布袋分别至少需要使用四次、六次和50次。
+
+专家建议养成重复使用购物袋的习惯，尽可能减少资源消耗和环境负担。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/istock-1253261400.jpg?w=800&ssl=1&quality=75" alt="购物袋。（图：iStock）"></div><p align="center"><em>购物袋。（图：iStock）</em></p>
+
+纸袋、棉布袋和塑料袋，究竟哪一种购物袋更环保？专家指出，购物袋对环境造成的影响，不仅取决于制作材料，也取决于使用次数和丢弃后的处理方式。
+
+不少人认为，使用纸袋或棉布袋取代一次性塑料袋，就能为环保出一份力，但事实未必如此。
+
+亚洲新闻台邀请南洋理工大学土木与环境工程学院教授Grzegorz Lisak，分析本地四种常见购物袋对环境造成的影响，分别是一次性塑料袋、可重复使用塑料袋、纸袋和棉布袋。
+
+虽然塑料袋以化石燃料为原料，但在生产过程中，所消耗的水和能源一般却比生产纸袋和棉布袋来得少。
+
+以生产每公斤纤维所需的水量来计算，棉布袋的耗水量约为一次性塑料袋的680倍，纸袋则是九倍，而可重复使用的塑料袋仅为1.34倍。
+
+由于棉花种植需要消耗大量的水和肥料，因此棉布袋在生产阶段对环境造成的负担较大。
+
+不过，生产过程只是衡量购物袋是否环保的其中一个因素。
+
+购物袋从生产、运输到废弃处理的整个生命周期都会产生碳排放，使用次数越多，平均每次使用的碳足迹就越低。
+
+根据Grzegorz Lisak教授的分析，要达到与一次性塑料袋相近的单次使用碳足迹，可重复使用塑料袋至少需要使用四次。
+
+至于纸袋与棉布袋，则分别至少需要使用六次和50次。
+
+在新加坡，大部分未被回收的垃圾都会被送往焚化厂焚化，焚化后的灰烬则被送往实马高垃圾埋置场。
+
+亚洲新闻台进行的一项实验发现，相同重量的四种购物袋经焚烧后，一次性塑料袋产生的灰烬最多，其次是可重复使用的塑料袋和纸袋，棉布袋产生的灰烬则最少。
+
+教授指出，与其纠结应该使用哪一种购物袋，不如养成重复使用购物袋的习惯。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1797420019-image.jpg%3Fitok%3DwgAX2Aea&q=75" alt="20261216_BTS_Fanvillage"></div><p align="center"><em>20261216_BTS_Fanvillage</em></p>
+
+標籤：一次性塑料袋、重复使用塑料袋、纸袋、棉布袋
+
+
+---
+### BTS狮城演唱会门票诈骗案 警接至少188起报案涉17.5万元
+
+*2026-12-16 23:32｜8world*
+
+摘要：警方自6月1日起，至少接获188起与韩国天团防弹少年团（BTS）演唱会相关诈骗案，涉及金额至少17万5000元。
+
+文告说，在近期的案件中，受害者通过Telegram、Threads和X等网络及社交媒体平台，看到出售BTS世界巡回演唱会“ARIRANG”门票的广告或帖文。
+
+警方强烈劝请公众，无论卖家开出的价格如何，都不要向未经核实的卖家购买门票。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_bts_concert_ticket_scam.jpg?w=800&ssl=1&quality=75" alt="BTS狮城演唱会门票诈骗案。（图：警方提供）"></div>
+
+BTS狮城演唱会门票诈骗案。（图：警方提供）
+
+警方自6月1日起，至少接获188起与韩国天团防弹少年团（BTS）演唱会相关诈骗案，涉及金额至少17万5000元。 警方今天（16日）发文告说，在近期的案件中，受害者往往是通过Telegram、Threads和X等网络及社交媒体平台，看到出售BTS世界巡回演唱会“ARIRANG”门票的广告或帖文。 受害者信以为真，联系卖家并付款购买门票。骗子收到首笔款项后，再以行政费或其他费用为由，要求受害者支付更多款项。 受害者直到没有收到门票、收到无效门票，或无法再联系上卖家时，才发现受骗。 警方正同电商平台Carousell密切合作，移除涉及转售BTS演唱会门票的诈骗账户和帖文。 根据Meta的商业政策，Facebook Marketplace禁止发布宣传购买、出售或交换活动门票的内容。TikTok Shop的政策也不允许出售演唱会门票。 警方提醒公众，只通过授权售票平台Ticketmaster购买演唱会门票。 根据Ticketmaster的条款和条件，门票不得转售。任何被发现持有转售门票入场者，将被拒绝入场，也不会获得退款。 警方强烈劝请公众，无论卖家开出的价格如何，都不要向未经核实的卖家购买门票。 公众也受促下载ScamShield应用程序，并为银行账户启用双重或多重身份验证功能、设定网上银行交易限额，以及使用资金锁定功能，进一步保护银行存款。 公众如果不确定自己是否遇到诈骗，可拨打24小时ScamShield反诈骗热线1799查询，也可通过ScamShield应用程序查证可疑电话号码、信息和网站链接。 警方也呼吁公众向有关当局、家人和朋友通报诈骗事件，并向社交媒体和电商平台举报诈骗广告。 公众可浏览ScamShield网站，了解更多反诈骗资讯。
+
+標籤：BTS、防弹少年团、演唱会门票、诈骗
+
+
+---
+### 尼泊尔泥石流罹难人数攀升至4027人 包括623名外国人
+
+*2026-12-16 23:27｜8world*
+
+摘要：尼泊尔减灾风险管理局证实，8月严重泥石流灾难死亡人数达4027人。
+
+死者包括112具已确认身份遗体，以及12月初被正式宣告死亡的3915名原失踪者，其中623人为外国人。
+
+另有600人仍列失踪，九成正处于被宣告死亡程序；中国区域43人死亡、519人失踪。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+尼泊尔减灾风险管理局证实，当地今年8月严重泥石流灾难的死亡人数达到4027人，当中包括112具身份已获得确认的遗体，以及之前被列为失踪，但在12月初正式被宣告死亡的3915人，包括623名外国人。
+
+另外还有600人被列为失踪，其中九成处于被宣告死亡的过程中。
+
+標籤：尼泊尔洪灾、Nepal flash flood
+
+
+---
+### 日本螃蟹料理餐馆贴告示 拒接新加坡等四地食客惹议
+
+*2026-12-16 23:17｜8world*
+
+摘要：日本熊本市一家螃蟹料理餐馆发帖称，拒绝接待新加坡、马来西亚、中国大陆及台湾顾客，引发热议。
+
+店主称，部分顾客曾有打嗝、乱放牙线棒、要求装热水、自行定规则等行为。
+
+新加坡顾客被列入名单，源于4人预约后临时取消；网民质疑是否应因个别行为拒绝整个地区顾客。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1612japan.jpg?w=800&ssl=1&quality=75" alt="店主在网上发布告示，拒绝招到包括新加坡等四个国家及地区的顾客。（图：Instagram/ @matsuba60）"></div>
+
+店主在网上发布告示，拒绝招到包括新加坡等四个国家及地区的顾客。（图：Instagram/ @matsuba60）
+
+日本九州熊本市一家螃蟹料理餐馆近日在社交媒体发帖称，拒绝接待来自新加坡、马来西亚、中国大陆及台湾等四个地区的顾客，引发网民热议。
+
+餐馆店主星期一（14日）在Instagram账号发布手写告示，并在帖文中说明拒绝接待的理由。
+
+店主声称，曾有中国大陆顾客在用餐期间不断打嗝，影响其他食客。
+
+他也遇到了台湾顾客将使用过的牙线棒留在盘子上，和被要求将热水装进保温瓶的情况。
+
+而马来西亚顾客到店后自行制定规则，也令他感到不满。
+
+新加坡顾客则是后来才被加入拒绝接待名单。
+
+店主表示，曾有四名新加坡顾客预约晚上7点，却在一小时之前临时取消，因此决定不再接待新加坡顾客。
+
+不过，店主也提到，之前曾有六名新加坡顾客没有预约便到店用餐，但由于他们举止有礼，也遵守店内规则，因此仍获准入座。
+
+有关帖文引发网民热烈讨论。有人认同店主有权要求顾客遵守餐馆礼仪，也有人质疑，店主是否应该因为个别顾客的不当行为，就将整个国家或地区的食客拒之门外。
+
+標籤：拒绝招待、食客、熊本市、Kumamoto、新加坡、日本
+
+
+---
 ### 市镇会要求移除组屋公共空间擅自栽种的植物 居民看法不一
 
 *2026-12-16 22:57｜8world*
@@ -19,34 +177,6 @@
 这名居民说：“亮一点,会有风，蚊子有啊，我睡觉的时候，它就嗡嗡叫，嗡到我都睡不下去，我每天用扇子来扇”。在阿裕尼,这名居民两周前接到通知，要在本月底前移除多年悉心栽种的植物。“我是认为可以保留是最好，因为大家都已经习惯了，这个环境是这样，而且我种的地方都不会影响到任何人。”马林百列-布莱德岭市镇会说，在最近的个案中发现了两处蚊虫滋生处，希望通过沟通来妥善解决擅自种植的问题。
 
 议员早前也说市镇会可酌情处理，视个别情况作决定。
-
-我国警方提供情报助Meta 移除逾2万1700个诈骗账户
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fgfx_spf_meta.jpeg%3Fitok%3DIQD6KdeP&q=75" alt="我国警方提供情报助Meta 移除逾2万1700个诈骗账户"></div>
-
-黄总理首访加拿大 两国将建立经济伙伴关系框架
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F06%2F20%2F000_47vk2kw.jpg%3Fitok%3DwVJ51BDS&q=75" alt="黄总理首访加拿大 两国将建立经济伙伴关系框架"></div>
-
-个资委：未妥善保护个资机构 将面对更严厉执法行动
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F02%2F17%2Fistock-2035601113.jpg%3Fitok%3DkXE52X0R&q=75" alt="个资委：未妥善保护个资机构 将面对更严厉执法行动"></div>
-
-前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797330325-image.jpg%3Fitok%3Do9nBEBSR&q=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div>
-
-新元兑人民币跌至近四年新低 兑美元也走软
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2023%2F09%2F28%2Fistock-514727623.jpg%3Fitok%3DTv8QBoIh&q=75" alt="新元兑人民币跌至近四年新低 兑美元也走软"></div>
-
-载装甲车罗厘闯红灯惹议 武装部队证实承包商涉事
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fhock_lai_seng_saf_hunter_afv_runs_red_light_roadssg_20261212.jpg%3Fitok%3DFphdq59o&q=75" alt="载装甲车罗厘闯红灯惹议 武装部队证实承包商涉事"></div>
-
-狮城有约 | 门票售罄也难回本 百万资助能帮剧团走多远？
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_HS_Seg1_Thumb.jpg%3Fitok%3DmO_PmVY2&q=75" alt="狮城有约 | 门票售罄也难回本 百万资助能帮剧团走多远？"></div>
 
 標籤：市镇会、植物、illegal、未经批准、蚊虫
 
@@ -82,20 +212,6 @@
 
 随着明年迎来更多大型活动和旅游新体验，我国旅游业有望延续今年的增长势头。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fgfx_spf_meta.jpeg%3Fitok%3DIQD6KdeP&q=75" alt="我国警方提供情报助Meta 移除逾2万1700个诈骗账户"></div><p align="center"><em>我国警方提供情报助Meta 移除逾2万1700个诈骗账户</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F06%2F20%2F000_47vk2kw.jpg%3Fitok%3DwVJ51BDS&q=75" alt="黄总理首访加拿大 两国将建立经济伙伴关系框架"></div><p align="center"><em>黄总理首访加拿大 两国将建立经济伙伴关系框架</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F02%2F17%2Fistock-2035601113.jpg%3Fitok%3DkXE52X0R&q=75" alt="个资委：未妥善保护个资机构 将面对更严厉执法行动"></div><p align="center"><em>个资委：未妥善保护个资机构 将面对更严厉执法行动</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797330325-image.jpg%3Fitok%3Do9nBEBSR&q=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2023%2F09%2F28%2Fistock-514727623.jpg%3Fitok%3DTv8QBoIh&q=75" alt="新元兑人民币跌至近四年新低 兑美元也走软"></div><p align="center"><em>新元兑人民币跌至近四年新低 兑美元也走软</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fhock_lai_seng_saf_hunter_afv_runs_red_light_roadssg_20261212.jpg%3Fitok%3DFphdq59o&q=75" alt="载装甲车罗厘闯红灯惹议 武装部队证实承包商涉事"></div><p align="center"><em>载装甲车罗厘闯红灯惹议 武装部队证实承包商涉事</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_HS_Seg1_Thumb.jpg%3Fitok%3DmO_PmVY2&q=75" alt="狮城有约 | 门票售罄也难回本 百万资助能帮剧团走多远？"></div><p align="center"><em>狮城有约 | 门票售罄也难回本 百万资助能帮剧团走多远？</em></p>
-
 標籤：旅游业、Singapore Tourism board、新加坡旅游局、大型活动
 
 
@@ -121,26 +237,6 @@
 颜金勇也祝愿阿姆兰履新顺利，并欢迎他在方便时尽早访问新加坡。
 
 《8视界新闻网》早前报道 ，阿姆兰在本月11日宣誓就任印尼副总统，并承诺维护宪法和法律，竭尽所能为国家和人民服务。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/image-4dae7d95-ezgif.com-webp-to-jpg-converter.jpg?w=800&ssl=1&quality=75" alt="印尼副总统阿姆兰宣誓就职 承诺为国家和人民服务"></div><p align="center"><em>印尼副总统阿姆兰宣誓就职 承诺为国家和人民服务</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/12/screenshot_2026-11-12_150812.png?w=800&ssl=1&quality=75" alt="印尼副总统吉布兰正式递交辞呈"></div><p align="center"><em>印尼副总统吉布兰正式递交辞呈</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/10/screenshot_2026-11-10_173710.png?w=800&ssl=1&quality=75" alt="因学历文件争议面临调查 印尼副总统表明辞职意愿"></div><p align="center"><em>因学历文件争议面临调查 印尼副总统表明辞职意愿</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fgfx_spf_meta.jpeg%3Fitok%3DIQD6KdeP&q=75" alt="我国警方提供情报助Meta 移除逾2万1700个诈骗账户"></div><p align="center"><em>我国警方提供情报助Meta 移除逾2万1700个诈骗账户</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F06%2F20%2F000_47vk2kw.jpg%3Fitok%3DwVJ51BDS&q=75" alt="黄总理首访加拿大 两国将建立经济伙伴关系框架"></div><p align="center"><em>黄总理首访加拿大 两国将建立经济伙伴关系框架</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F02%2F17%2Fistock-2035601113.jpg%3Fitok%3DkXE52X0R&q=75" alt="个资委：未妥善保护个资机构 将面对更严厉执法行动"></div><p align="center"><em>个资委：未妥善保护个资机构 将面对更严厉执法行动</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797330325-image.jpg%3Fitok%3Do9nBEBSR&q=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2023%2F09%2F28%2Fistock-514727623.jpg%3Fitok%3DTv8QBoIh&q=75" alt="新元兑人民币跌至近四年新低 兑美元也走软"></div><p align="center"><em>新元兑人民币跌至近四年新低 兑美元也走软</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fhock_lai_seng_saf_hunter_afv_runs_red_light_roadssg_20261212.jpg%3Fitok%3DFphdq59o&q=75" alt="载装甲车罗厘闯红灯惹议 武装部队证实承包商涉事"></div><p align="center"><em>载装甲车罗厘闯红灯惹议 武装部队证实承包商涉事</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_HS_Seg1_Thumb.jpg%3Fitok%3DmO_PmVY2&q=75" alt="狮城有约 | 门票售罄也难回本 百万资助能帮剧团走多远？"></div><p align="center"><em>狮城有约 | 门票售罄也难回本 百万资助能帮剧团走多远？</em></p>
 
 標籤：颜金勇、印度尼西亚、副总统、阿姆兰、DPM、Indonesia、Amran Sulaiman
 
@@ -272,107 +368,7 @@
 
 巫统最高理事莫哈末沙卡（Mohd Sharkar Shamsudin）也澄清，会议并没有讨论撤回对团结政府的支持。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fgfx_spf_meta.jpeg%3Fitok%3DIQD6KdeP&q=75" alt="我国警方提供情报助Meta 移除逾2万1700个诈骗账户"></div><p align="center"><em>我国警方提供情报助Meta 移除逾2万1700个诈骗账户</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F06%2F20%2F000_47vk2kw.jpg%3Fitok%3DwVJ51BDS&q=75" alt="黄总理首访加拿大 两国将建立经济伙伴关系框架"></div><p align="center"><em>黄总理首访加拿大 两国将建立经济伙伴关系框架</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F02%2F17%2Fistock-2035601113.jpg%3Fitok%3DkXE52X0R&q=75" alt="个资委：未妥善保护个资机构 将面对更严厉执法行动"></div><p align="center"><em>个资委：未妥善保护个资机构 将面对更严厉执法行动</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797330325-image.jpg%3Fitok%3Do9nBEBSR&q=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2023%2F09%2F28%2Fistock-514727623.jpg%3Fitok%3DTv8QBoIh&q=75" alt="新元兑人民币跌至近四年新低 兑美元也走软"></div><p align="center"><em>新元兑人民币跌至近四年新低 兑美元也走软</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fhock_lai_seng_saf_hunter_afv_runs_red_light_roadssg_20261212.jpg%3Fitok%3DFphdq59o&q=75" alt="载装甲车罗厘闯红灯惹议 武装部队证实承包商涉事"></div><p align="center"><em>载装甲车罗厘闯红灯惹议 武装部队证实承包商涉事</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_HS_Seg1_Thumb.jpg%3Fitok%3DmO_PmVY2&q=75" alt="狮城有约 | 门票售罄也难回本 百万资助能帮剧团走多远？"></div><p align="center"><em>狮城有约 | 门票售罄也难回本 百万资助能帮剧团走多远？</em></p>
-
 標籤：安华、Anwar Ibrahim、苏丹依布拉欣、国家元首
-
-
----
-### 新元兑人民币跌至近四年新低 兑美元也走软
-
-*2026-12-16 18:39｜8world*
-
-摘要：新元兑人民币汇率一度低见约5.136，处于2023年3月以来的低位。
-
-新元兑美元汇率跌至0.768左右，处于去年11月以来的低位。
-
-新元兑令吉汇率有所回升，本月4日升至3.23，创今年新高。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2023/09/28/istock-514727623.jpg?w=800&ssl=1&quality=75" alt="新元。（图：iStock）"></div><p align="center"><em>新元。（图：iStock）</em></p>
-
-新元兑人民币汇率跌至近四年来的低位，一度跌至1新元兑5.136人民币。至于兑美元汇率也跌到超过一年的低位，1新元兑大约0.768美元。
-
-根据汇率网站XE的数据，新元兑人民币汇率昨天（15日）一度下跌至5.136人民币，写下自2023年3月底以来的新低。
-
-目前新元兑人民币是徘徊在5.15人民币左右。
-
-在这同时，新元兑美元同样走弱，今天（16日）跌至1新元兑0.768美元左右，处于去年11月以来的低位。
-
-另一方面，新元兑令吉的汇率，也从12月初的3.235令吉高位回落，目前徘徊在3.20令吉左右。
-
-，新元兑令吉本月再次走高，一度创下逾一年来的新高。
-
-標籤：新币、SGD、人民币、Renminbi、USD、美元、ringgit、马币
-
-
----
-### 黄仁勋国会闭门听证再爆料 承认与斯洛文尼亚籍女子有染
-
-*2026-12-16 20:49｜8world*
-
-摘要：据报，英伟达CEO黄仁勋10日在美国众议院情报委员会闭门听证会上，承认曾与一名斯洛文尼亚籍女子发生性关系。
-
-此前报道指，他在同场听证会也承认曾与一名在台湾的女子及至少另一名外国女子发生性关系。
-
-最新披露或加剧国会议员对其证词是否矛盾的质疑；英伟达称他2023年后未与其他外国籍人士发生婚外情的说法准确。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1612jensen.jpeg?w=800&ssl=1&quality=75" alt="12月3日，黄仁勋在美国华盛顿国会山的迪克森参议院办公大楼，出席参议院银行、住房与城市事务委员会听证会后离开会场。（图：CNBC）"></div>
-
-12月3日，黄仁勋在美国华盛顿国会山的迪克森参议院办公大楼，出席参议院银行、住房与城市事务委员会听证会后离开会场。（图：CNBC）
-
-英伟达（Nvidia）首席执行官黄仁勋据报在美国国会闭门听证会上，进一步承认曾与一名斯洛文尼亚籍女子发生性关系。
-
-美国消费者新闻与商业频道（CNBC）报道，多名知情人士透露，黄仁勋上星期四（10日）在美国众议院情报委员会闭门听证会上，向议员披露上述关系。
-
-由于听证会不公开进行，且涉及敏感证词，消息人士要求匿名。其中三名知情人士透露了相关女性的国籍。
-
-黄仁勋曾与斯洛文尼亚籍女子发生性关系的消息，此前未曾曝光。
-
-美国《纽约时报》星期二（15日）则报道，黄仁勋在同一场听证会上承认，曾与一名在台湾的女子，以及至少另一名外国女子发生性关系。
-
-消息人士说，黄仁勋没有透露这些女性的身份，以及双方关系维持了多长时间，但给人的印象是，这些关系并未持续很久。
-
-此前，黄仁勋也曾在参议院银行委员会的公开听证会上，承认曾与中国籍女商人黄乐，以及公司一名下属发生婚外情。
-
-这项最新披露预计将进一步引起国会议员关注，并可能成为国会调查的一部分。相关调查预计将持续至明年。
-
-黄仁勋本月1日曾在众议院外交事务委员会及众议院中国共产党特别委员会领导人面前接受闭门问询。
-
-根据两个委员会公布的访谈记录，部分议员认为，黄仁勋当时回避回应有关婚外情的问题。
-
-当时，众议院外交事务委员会主席马斯特（Brian Mast）多次追问黄仁勋，从2023年至今，除了被指与中国籍女子、超速国际（Megaspeed）公司高管黄乐发生婚外情外，是否还涉及其他外国籍或美国籍人士。
-
-根据公布的记录，黄仁勋多次回答：“我不这么认为。”
-
-这也引起议员质疑，他在不同国会委员会作证时，证词是否存在矛盾。
-
-英伟达发言人约翰·里佐（John Rizzo）发表声明说，黄仁勋在众议院外交事务委员会作证时表示，2023年之后没有与其他外国籍人士发生婚外情，这项说法是准确的，所有国会证词之间也不存在矛盾。
-
-此外，民主党籍众议员希姆斯（Jim Himes）受询时，拒绝评论黄仁勋在闭门听证会上披露的其他关系。
-
-希姆斯说，情报委员会的会议属于闭门执行会议，委员不得对外透露会议内容。他也表示，自己即将出任委员会主席，不会违反相关规定。
-
-標籤：黄仁勋婚外情、黄仁勋、黄乐、Alice Huang、NVIDIA
 
 
 ---
@@ -448,77 +444,15 @@ Dendroff经营自己的律师事务所J P Dendroff & Co。2017年4月，女子An
 
 本地受访者指出，过去一年变得更常见的网络攻击手法包括网络钓鱼电邮和简讯（58%）、恶意软件（46%）、利用人工智能生成或高仿语音进行诈骗（40%），以及勒索软件（30%）。 四成受访者认为，人工智能使网络钓鱼攻击更难识别，另有37%认为，人工智能也使辨识伪造视频和语音通话的难度有所增加。 尽管企业面对网络安全的风险，但只有48%的本地受访者表示，所属企业已正式记录哪些岗位、业务职能或部门最容易成为不法分子入侵企业系统的突破口。澳大利亚和美国在这方面的比率则分别是54%和53%。 此外，只有38%的本地受访者表示，所属企业为所有已识别的高风险岗位和业务职能提供针对性的网络安全培训，比率在六个受访市场中是最低的。 QBE指出，这反映我国最需要对网络威胁保持警惕的专业人员，其网络安全意识与其他发达市场相比仍然偏低。 QBE亚洲区域网络安全负责人萨姆·罗素维克（Sam Russell-Vick）指出，不法分子利用人工智能技术，只需短短几秒就能策划针对企业内部安全漏洞的攻击。而企业网络安全意识不足，会进一步增加遭受攻击的风险。 他说，调查结果为在这方面表现落后的企业敲响警钟，这些企业必须立即采取多项措施加强网络安全防御，包括购买网络安全保险。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/parking-sg-app.png?w=800&ssl=1&quality=75" alt="Parking.sg网安事故 黑客尝试入侵多达254次"></div><p align="center"><em>Parking.sg网安事故 黑客尝试入侵多达254次</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/01/2026-11-30t224205z_3_lynxmpemat1w3_rtroptp_4_ai-safety.jpg?w=800&ssl=1&quality=75" alt="【一文看懂】全球网安事故频发 人工智能是否成了黑客的帮凶？"></div><p align="center"><em>【一文看懂】全球网安事故频发 人工智能是否成了黑客的帮凶？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/ai_cyber_security.png?w=800&ssl=1&quality=75" alt="网络安全事故大增 网安局设沙盒环境借助AI加强防御"></div><p align="center"><em>网络安全事故大增 网安局设沙盒环境借助AI加强防御</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2022/12/06/istock-1312488680_0_1.jpg?w=800&ssl=1&quality=75" alt="近两个月内六机构爆网安危机 专家：医疗资料是黑客“金矿”"></div><p align="center"><em>近两个月内六机构爆网安危机 专家：医疗资料是黑客“金矿”</em></p>
+
 標籤：网络安全事故、cyber security、QBE、保险集团、网络攻击
-
-
----
-### 马国空军运毒案主嫌落网 印尼警方移交大卫乌丁给马国警方
-
-*2026-12-16 19:49｜8world*
-
-印度尼西亚警方今天将马来西亚空军运毒案主嫌犯大卫乌丁移交给马国警方。《马新社》报道，移交仪式于印尼时间下午2点30分，在印尼国家警察总部举行。报道说，预料马国警方会在今天乘搭航班将大卫乌丁押送回国，随后马国警方预计在今晚10点30分，在吉隆坡国际机场召开新闻发布会。47岁的大卫乌丁是沙巴商人和《巫统》前基层领袖。他在马印两国警方共享情报后，在北加里曼丹省打拉根（Tarakan）落网。马国警方早前联合武装部队，捣毁了利用空军资源运毒的犯罪团伙，并锁定了三名嫌犯，包括大卫乌丁。另外两名嫌犯仍然在逃，据了解相信也是潜逃到印尼。截至目前，警方共逮捕26人，包括九名空军人员、两名监狱局官员、一名关税局官员等，警方也在行动中起获重达1136公斤、总值5688万令吉的毒品。
-
-摘要：印尼警方今天把马来西亚空军运毒案主嫌大卫乌丁移交马国警方。
-
-大卫乌丁是沙巴商人和巫统前基层领袖，在马印警方共享情报后于北加里曼丹落网。
-
-马国警方已逮捕26人，起获1136公斤、值5688万令吉毒品；另2名嫌犯仍在逃。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/screenshot_2026-12-16_194934.png?w=800&ssl=1&quality=75" alt="大卫乌丁。（图：马国警方）"></div><p align="center"><em>大卫乌丁。（图：马国警方）</em></p>
-
-印度尼西亚警方今天将马来西亚空军运毒案主嫌犯大卫乌丁移交给马国警方。
-
-《马新社》报道，移交仪式于印尼时间下午2点30分，在印尼国家警察总部举行。
-
-报道说，预料马国警方会在今天乘搭航班将大卫乌丁押送回国，随后马国警方预计在今晚10点30分，在吉隆坡国际机场召开新闻发布会。
-
-47岁的大卫乌丁是沙巴商人和《巫统》前基层领袖。他在马印两国警方共享情报后，在北加里曼丹省打拉根（Tarakan）落网。
-
-马国警方早前联合武装部队，捣毁了利用空军资源运毒的犯罪团伙，并锁定了三名嫌犯，包括大卫乌丁。
-
-另外两名嫌犯仍然在逃，据了解相信也是潜逃到印尼。
-
-截至目前，警方共逮捕26人，包括九名空军人员、两名监狱局官员、一名关税局官员等，警方也在行动中起获重达1136公斤、总值5688万令吉的毒品。
-
-標籤：空军运毒、大卫乌丁、马国警方
-
-
----
-### 美国纽约机场客机撞消防车事故 两名提前离岗空管员被解雇
-
-*2026-12-16 19:30｜8world*
-
-摘要：加拿大航空3月在纽约拉瓜迪亚机场与消防车相撞，两名提前离岗的空管员已被解雇。
-
-事故造成两名飞行员死亡、数十人受伤，是该机场自1992年以来首起致命事故。
-
-监察备忘录显示，事发时控制塔应有4名空管员值班，却只有2人在岗；事故仍在调查。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/28/web-2.png?w=800&ssl=1&quality=75" alt="加拿大航空快运客机在拉瓜迪亚机场降落时，与一辆消防车相撞，造成两名飞行员死亡，数十人受伤。（图：路透社）"></div>
-
-加拿大航空快运客机在拉瓜迪亚机场降落时，与一辆消防车相撞，造成两名飞行员死亡，数十人受伤。（图：路透社）
-
-美国当局表示，今年3月加拿大航空公司（Air Canada）一架客机在纽约拉瓜迪亚机场（LaGuardia Airport）和消防车相撞，，已被解雇。
-
-，是拉瓜迪亚机场自1992年以来首起致命事故。
-
-《法新社》报道，美国交通部监察长办公室星期二（15日）公布的备忘录显示，事发时机场控制塔原本应该有4名航空交通管制员值班，却只有两人在岗位上。
-
-《华尔街日报》今年8月曾报道，两名空管员在原定下班时间前约一小时就离开岗位，导致机场控制塔在人手不足的情况下运作。
-
-监控录像显示，事发时，当值的一名空管员曾紧急要求横越跑道的消防车停下，但已无法阻止相撞事故发生。
-
-美国国家运输安全委员会仍在调查这起事故。
-
-標籤：加拿大快运航空、消防车、相撞、Air Canada
 
 
 ---
@@ -584,7 +518,7 @@ Meta在为期三天的行动中，从Facebook和Instagram移除超过24万5000�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fwhatsapp_image_2026-12-16_at_6.09.12_pm.jpeg%3Fitok%3DsZF1y9Rj&q=75" alt="大士南发生一起涉及罗厘和迷你巴士等四辆交通工具的交通事故，造成11人送院。（图：Facebook/LeanGlow Studio）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/whatsapp_image_2026-12-16_at_6.09.12_pm.jpeg?w=800&ssl=1&quality=75" alt="大士南发生一起涉及罗厘和迷你巴士等四辆交通工具的交通事故，造成11人送院。（图：Facebook/LeanGlow Studio）"></div>
 
 大士南发生一起涉及罗厘和迷你巴士等四辆交通工具的交通事故，造成11人送院。（图：Facebook/LeanGlow Studio）
 
@@ -604,71 +538,41 @@ Meta在为期三天的行动中，从Facebook和Instagram移除超过24万5000�
 
 
 ---
-### 黄总理首访加拿大 两国将建立经济伙伴关系框架
+### 马国空军运毒案主嫌落网 印尼警方移交大卫乌丁给马国警方
 
-*2026-12-16 15:49｜洪宝玲*
+*2026-12-16 19:49｜8world*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.omnycontent.com%2Fd%2Fclips%2F7740012e-e1bd-4f85-81c4-a7f50047134a%2Fe8f12ed4-5e65-4c37-9e86-a8400057488f%2F9d190554-6d9e-4948-ab15-b522008a70fc%2Fimage.jpg%3Fsize%3DMedium&q=75"></div>
+印度尼西亚警方将马来西亚空军运毒案主嫌犯大卫乌丁移交给马国警方。《马新社》报道，移交仪式于印尼时间今天（16日）下午2点30分，在印尼国家警察总部举行。另外，马国警方表示，原定今天乘搭航班将大卫乌丁押送回国，不过，今晚的航班已经取消，返马的行程将推迟到明天早上。报道说，预料马国警方会在今天乘搭航班将大卫乌丁押送回国，随后马国警方预计在今晚10点30分，在吉隆坡国际机场召开新闻发布会。47岁的大卫乌丁是沙巴商人和《巫统》前基层领袖。他在马印两国警方共享情报后，在北加里曼丹省打拉根（Tarakan）落网。马国警方早前联合武装部队，捣毁了利用空军资源运毒的犯罪团伙，并锁定了三名嫌犯，包括大卫乌丁。另外两名嫌犯仍然在逃，据了解相信也是潜逃到印尼。截至目前，警方共逮捕26人，包括九名空军人员、两名监狱局官员、一名关税局官员等，警方也在行动中起获重达1136公斤、总值5688万令吉的毒品。
 
-黄循财总理今明两天访问加拿大首都渥太华。这是我国在任总理时隔31年再次到加拿大进行双边访问。两国将建立经济伙伴关系框架，为下一阶段的双边合作制定方向。 总理公署发文告表示，总理兼财政部长黄循财的这次访问，重申了新加坡和加拿大长期友好的关系，也体现两国深化双边合作的承诺。
+摘要：印尼警方今天把马来西亚空军运毒案主嫌大卫乌丁移交马国警方。
 
-黄循财总理今明两天访问加拿大首都渥太华。这是我国在任总理时隔31年再次到加拿大进行双边访问。两国将建立经济伙伴关系框架，为下一阶段的双边合作制定方向。 总理公署发文告表示，总理兼财政部长黄循财的这次访问，重申了新加坡和加拿大长期友好的关系，也体现两国深化双边合作的承诺。 这次访问也将为两国提供机会，加强经济联系，并就区域和国际局势的发展交换意见。 黄总理将在当地时间16日会见加拿大总理卡尼。两人将交换加拿大-新加坡经济伙伴关系框架文件，并发表有关供应链韧性的联合声明。两国也将交换可持续金融和量子科技领域的合作协议。 卡尼总理夫妇也将设晚宴招待黄总理。 当地时间17日，黄总理将会晤加拿大总督阿尔伯，同卡尼总理参加一场炉边对话，并出席加拿大-新加坡国会友好小组的圆桌会议。 陪同黄总理出访的包括总理夫人、外交部长维文医生，以及能源、贸易及工业部长（能源与工业）陈诗龙医生。 黄总理结束加拿大访问后，将从12月18日休假到22日。 黄总理出访和休假期间，国务资政兼国家安全统筹部长及内政部长尚穆根将在16日担任代总理。副总理兼能源、贸易及工业部长（贸易）颜金勇则将在17日到22日担任代总理。 这是黄循财出任总理后首次访问加拿大。我国上一次有在任总理到渥太华进行双边访问是在1995年，当时的总理是吴作栋。
+大卫乌丁是沙巴商人和巫统前基层领袖，在马印警方共享情报后于北加里曼丹落网。
 
-標籤：黄循财、Lawrence Wong、加拿大、Canada
-
-
----
-### 寄养父母可使用更多政府平台 替寄养子女约诊及获取学校信息
-
-*2026-12-16 15:10｜8world*
-
-摘要：社会及家庭发展部表示，寄养父母从今年10月7日开始已经可以通过HealthHub平台，管理寄养子女的医疗预约。
-
-预计从明年第一季起，寄养父母也将能通过家长联通平台（Parents Gateway）获取与寄养孩童学校相关的信息。
-
-社会及家庭发展部今天（16日）答复亚洲新闻台CNA询问时表示，这些措施将让寄养父母更方便地使用寄养子女所需的数码服务。
+马国警方已逮捕26人，起获1136公斤、值5688万令吉毒品；另2名嫌犯仍在逃。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fscreenshot_2026-12-16_150502.png%3Fitok%3DUOZgCoEz&q=75" alt="Healthhub应用程序。（图：保健卫生部）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fscreenshot_2026-12-16_194934.png%3Fitok%3DXIs2uKVz&q=75" alt="大卫乌丁。（图：马国警方）"></div><p align="center"><em>大卫乌丁。（图：马国警方）</em></p>
 
-Healthhub应用程序。（图：保健卫生部）
+印度尼西亚警方将马来西亚空军运毒案主嫌犯大卫乌丁移交给马国警方。
 
-社会及家庭发展部表示，寄养父母现在已经可以通过HealthHub平台管理寄养子女的医疗预约。预计从明年第一季起，寄养父母也将能通过家长联通平台（Parents Gateway）获取与寄养孩童学校相关的信息。 社会及家庭发展部今天（16日）答复亚洲新闻台CNA询问时表示，这些措施将让寄养父母更方便地使用寄养子女所需的数码服务。 社会及家庭发展部发言人说：“寄养父母在为寄养子女提供安全及充满关爱的家庭环境方面，扮演重要角色。由于他们负责寄养孩童的日常照料，因此可能需要代表孩子获取必要的医疗保健及学校相关信息与服务。” 社会及家庭发展部也表示，一直与保健卫生部及教育部合作，为寄养父母提供这些服务的使用权限。 从今年10月7日开始，所有目前承担寄养职责且同意数据共享的寄养父母，都已获得HealthHub平台的访问权限。 他们在完成系统验证流程后，就可以将寄养子女的个人档案添加到自己的HealthHub账户中。这意味着寄养父母能够为寄养子女预约及管理医疗看诊，也可申请补充药物、索取病假单或医疗报告。 社会及家庭发展部指出，孩子的亲生父母仍可继续通过Healthhub访问子女的账户。寄养父母对寄养子女账户的访问权限，则会在寄养关系结束后随之终止。 社会及家庭发展部也说，正与教育部合作，让寄养父母能够通过家长联通平台，接收寄养子女学校的通知及公告、对子女参加学校活动给予同意，同时获取育儿资源。预计相关安排将在明年第一季推出。 CNA曾在今年5月报道，部分寄养父母在安排寄养子女的医疗预约，以及获取他们的医疗保健资料方面面对困难。 这一问题也曾在国会上提出。官委议员梁国民（Neo Kok Beng）博士今年4月指出，寄养父母无法在线预约医疗服务。部分寄养父母也无法获取寄养子女的其他资料，例如孩子的教育相关信息。
+《马新社》报道，移交仪式于印尼时间今天（16日）下午2点30分，在印尼国家警察总部举行。
 
-標籤：healthhub、寄养父母、家长平台、MSF、社会及家庭发展部
+另外，马国警方表示，原定今天乘搭航班将大卫乌丁押送回国，不过，今晚的航班已经取消，返马的行程将推迟到明天早上。
 
+报道说，预料马国警方会在今天乘搭航班将大卫乌丁押送回国，随后马国警方预计在今晚10点30分，在吉隆坡国际机场召开新闻发布会。
 
----
-### 12月上半月天气炎热 冷饮销量增约两成
+47岁的大卫乌丁是沙巴商人和《巫统》前基层领袖。他在马印两国警方共享情报后，在北加里曼丹省打拉根（Tarakan）落网。
 
-*2026-12-16 17:34｜8world*
+马国警方早前联合武装部队，捣毁了利用空军资源运毒的犯罪团伙，并锁定了三名嫌犯，包括大卫乌丁。
 
-摘要：今年12月首两个星期，本地平均气温达到29.1摄氏度，创下历来同期最高纪录。
+另外两名嫌犯仍然在逃，据了解相信也是潜逃到印尼。
 
-受访专家指出，随着全球气候暖化，未来我国即使在传统雨季，出现异常高温的情况也可能越来越频繁。
+截至目前，警方共逮捕26人，包括九名空军人员、两名监狱局官员、一名关税局官员等，警方也在行动中起获重达1136公斤、总值5688万令吉的毒品。
 
-近期的炎热天气也带动了冷饮和冰淇淋销量，有咖啡店的冷饮销量增加约两成。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-今年12月首两个星期，本地平均气温达到29.1摄氏度，创下历来同期最高纪录。受访专家指出，随着全球气候暖化，未来我国即使在传统雨季，出现异常高温的情况也可能越来越频繁。专家也说，整体偏热天气可能持续至明年初。 近期的炎热天气也带动了冷饮和冰淇淋销量，有咖啡店的冷饮销量增加约两成。 咖啡店老板洪宝兴接受《8视界新闻网》访问时表示，近期冷饮销量增加约两成，一些原本习惯喝热饮的年轻顾客也改喝冰饮。 他指出，凉茶尤其受欢迎，不少顾客认为喝菊花茶有助于消暑。随着需求增加，业者也相应增加进货量，目前供应并没有面对问题。 也是福州咖啡酒餐商公会主席的洪宝兴预计，随着年底佳节临近，如果天气持续炎热，冷饮销量有望进一步增加。
-
-冰淇淋摊贩苏友义则说，近期冰淇淋销量虽然有所增加，但增幅不大，生意主要还是取决于人潮。 “很热也是这样，要看有没有人潮，没有人潮哪里有生意。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fimage_-_2026-12-16t173433.363.jpeg%3Fitok%3DS-0MH3Im&q=75" alt="有冰淇淋摊贩说，销量增幅不大。（图：曾琬瑜）"></div>
-
-有冰淇淋摊贩说，销量增幅不大。（图：曾琬瑜）
-
-面对炎热天气，受访公众通过不同方式消暑。 公众陈先生表示，最近天气炎热，每次回家都要冲凉，一天至少冲凉三到四次。 另一名公众陈先生则说，近期天气比较闷热，因此选择喝凉茶消暑。 公众倪女士说，除了多喝水和冷饮，也希望有机会到气候较冷的国家旅游，避开本地的炎热天气。 11岁的余韦宏则说，因为天气实在太热，经过冰淇淋店时便购买饮料解暑。 公众Deepak也表示，近期天气闷热，他会尽量多喝水，并选择吃冰凉的甜品和沙拉等食物。
-
-南洋理工大学国立教育学院助理教授王靖宇接受《8视界新闻网》访问时说，近期异常高温的主因是季候风间歇性减弱，以及降雨量显著减少。 降雨减少导致云层遮挡减少，地面受到阳光直射的时间延长，进一步推高白天气温。 他也指出，目前全球正经历厄尔尼诺现象，但根据过去的研究，厄尔尼诺现象对新加坡12月份气温的影响相对较弱，全球气候暖化才是整体气温逐渐升高的根本原因。 王靖宇预计，未来两周即使迎来更多降雨，降温效果也相当有限，整体偏热的天气可能持续至明年初。 他解释：“下雨的时候，下雨过程和下雨结束，只要有云，我们就会感觉到温度会显著降低，但是如果说我们放到一天的尺度、放到一个星期的尺度，这个降温的效果是有限的。” 他预计，明年1月的气温仍可能高于往年，2月的偏暖趋势则更为明显。到了明年3月至5月，随着厄尔尼诺现象对本地降雨量的影响增强，出现极端高温、干旱甚至烟霾的风险也可能增加。 王靖宇建议公众密切关注气象预报和热应激指数，多喝水、适当休息，并尽量避免在中午12点至下午4点进行户外活动，同时多留意年长者和孩童的身体状况。
-
-標籤：hot weather、热天气、厄尔尼诺现象、el nino、全球暖化
+標籤：空军运毒、大卫乌丁、马国警方
 
 
 ---
@@ -688,7 +592,7 @@ Healthhub应用程序。（图：保健卫生部）
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fjb.jpg%3Fitok%3DH-Q73_0C&q=75" alt="我国明年1月1日起调高外国车辆入境准证（VEP）和货车准证（GVP）费用。（图：马新社）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/jb.jpg?w=800&ssl=1&quality=75" alt="我国明年1月1日起调高外国车辆入境准证（VEP）和货车准证（GVP）费用。（图：马新社）"></div>
 
 我国明年1月1日起调高外国车辆入境准证（VEP）和货车准证（GVP）费用。（图：马新社）
 
@@ -724,7 +628,7 @@ Healthhub应用程序。（图：保健卫生部）
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/malaysia.jpg?w=800&ssl=1&quality=75" alt="马国内政部长赛夫丁纳苏申表示，在过去五年有超过5万8000人放弃马国公民权 。（图: 东方日报）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fmalaysia.jpg%3Fitok%3DutrncvDP&q=75" alt="马国内政部长赛夫丁纳苏申表示，在过去五年有超过5万8000人放弃马国公民权 。（图: 东方日报）"></div>
 
 马国内政部长赛夫丁纳苏申表示，在过去五年有超过5万8000人放弃马国公民权 。（图: 东方日报）
 
@@ -790,7 +694,7 @@ Healthhub应用程序。（图：保健卫生部）
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/gamble.jpg?w=800&ssl=1&quality=75" alt="印度尼西亚很多丈夫沉迷网络赌博。（图: CNA)"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fgamble.jpg%3Fitok%3DTQ893PxW&q=75" alt="印度尼西亚很多丈夫沉迷网络赌博。（图: CNA)"></div>
 
 印度尼西亚很多丈夫沉迷网络赌博。（图: CNA)
 
@@ -838,7 +742,7 @@ Healthhub应用程序。（图：保健卫生部）
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/jessica_lacini_eu_most_wanted_facebook.png?w=800&ssl=1&quality=75" alt="44岁的兰奇尼（Jessica Lancini）。（图：Facebook/EU Most Wanted）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fjessica_lacini_eu_most_wanted_facebook.png%3Fitok%3D9sc5RXnl&q=75" alt="44岁的兰奇尼（Jessica Lancini）。（图：Facebook/EU Most Wanted）"></div>
 
 44岁的兰奇尼（Jessica Lancini）。（图：Facebook/EU Most Wanted）
 
@@ -864,20 +768,6 @@ Healthhub应用程序。（图：保健卫生部）
 
 比利时警方目前正追查兰奇尼的下落，并已将她列入比利时及欧洲头号通缉犯名单。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fgfx_spf_meta.jpeg%3Fitok%3DIQD6KdeP&q=75" alt="我国警方提供情报助Meta 移除逾2万1700个诈骗账户"></div><p align="center"><em>我国警方提供情报助Meta 移除逾2万1700个诈骗账户</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F06%2F20%2F000_47vk2kw.jpg%3Fitok%3DwVJ51BDS&q=75" alt="黄总理首访加拿大 两国将建立经济伙伴关系框架"></div><p align="center"><em>黄总理首访加拿大 两国将建立经济伙伴关系框架</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F02%2F17%2Fistock-2035601113.jpg%3Fitok%3DkXE52X0R&q=75" alt="个资委：未妥善保护个资机构 将面对更严厉执法行动"></div><p align="center"><em>个资委：未妥善保护个资机构 将面对更严厉执法行动</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797330325-image.jpg%3Fitok%3Do9nBEBSR&q=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2023%2F09%2F28%2Fistock-514727623.jpg%3Fitok%3DTv8QBoIh&q=75" alt="新元兑人民币跌至近四年新低 兑美元也走软"></div><p align="center"><em>新元兑人民币跌至近四年新低 兑美元也走软</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fhock_lai_seng_saf_hunter_afv_runs_red_light_roadssg_20261212.jpg%3Fitok%3DFphdq59o&q=75" alt="载装甲车罗厘闯红灯惹议 武装部队证实承包商涉事"></div><p align="center"><em>载装甲车罗厘闯红灯惹议 武装部队证实承包商涉事</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_HS_Seg1_Thumb.jpg%3Fitok%3DmO_PmVY2&q=75" alt="狮城有约 | 门票售罄也难回本 百万资助能帮剧团走多远？"></div><p align="center"><em>狮城有约 | 门票售罄也难回本 百万资助能帮剧团走多远？</em></p>
-
 標籤：泰国、Thailand、女囚犯、逃狱
 
 
@@ -896,7 +786,7 @@ Healthhub应用程序。（图：保健卫生部）
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/umno.jpg?w=800&ssl=1&quality=75" alt="巫统最高理事会昨晚（15日）召开会议后，临时取消原定举行的记者会。（图：东方日报）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fumno.jpg%3Fitok%3DAyj1n_hW&q=75" alt="巫统最高理事会昨晚（15日）召开会议后，临时取消原定举行的记者会。（图：东方日报）"></div>
 
 巫统最高理事会昨晚（15日）召开会议后，临时取消原定举行的记者会。（图：东方日报）
 
@@ -932,7 +822,7 @@ Healthhub应用程序。（图：保健卫生部）
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/indonesia_police.jpg?w=800&ssl=1&quality=75" alt="前国家警察总长里斯提约（Listyo）正坐在拘留设施内的牢房里。（图：雅加达环球报）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Findonesia_police.jpg%3Fitok%3DQnIZN4-R&q=75" alt="前国家警察总长里斯提约（Listyo）正坐在拘留设施内的牢房里。（图：雅加达环球报）"></div>
 
 前国家警察总长里斯提约（Listyo）正坐在拘留设施内的牢房里。（图：雅加达环球报）
 
@@ -964,7 +854,7 @@ Healthhub应用程序。（图：保健卫生部）
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/web_4.png?w=800&ssl=1&quality=75" alt="马国茶餐室选择恢复现金交易。（图：星洲日报）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fweb_4.png%3Fitok%3DfO9BpJJe&q=75" alt="马国茶餐室选择恢复现金交易。（图：星洲日报）"></div>
 
 马国茶餐室选择恢复现金交易。（图：星洲日报）
 
@@ -1000,7 +890,7 @@ Healthhub应用程序。（图：保健卫生部）
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/image-5bf7d386.jpg?w=800&ssl=1&quality=75" alt="峇淡中心国际渡轮码头。（图：安塔拉通讯社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fimage-5bf7d386.jpg%3Fitok%3D3GKrHFkb&q=75" alt="峇淡中心国际渡轮码头。（图：安塔拉通讯社）"></div>
 
 峇淡中心国际渡轮码头。（图：安塔拉通讯社）
 
@@ -1038,7 +928,7 @@ Healthhub应用程序。（图：保健卫生部）
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/09/whatsapp-image-2026-11-09-at-10.21.25-pm.jpeg?w=800&ssl=1&quality=75" alt="新柔长堤。（图：叶衍娴）"></div><p align="center"><em>新柔长堤。（图：叶衍娴）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F09%2Fwhatsapp-image-2026-11-09-at-10.21.25-pm.jpeg%3Fitok%3Dn_WVtQht&q=75" alt="新柔长堤。（图：叶衍娴）"></div><p align="center"><em>新柔长堤。（图：叶衍娴）</em></p>
 
 万名在新加坡工作的马国人，通过自愿缴纳公积金的方式，持续累积退休储蓄。
 
@@ -1051,6 +941,94 @@ Healthhub应用程序。（图：保健卫生部）
 据报道，雇员公积金局将继续与在海外工作的马国人交流，鼓励他们做好退休规划。
 
 標籤：马来西亚、Malaysia、雇员公积金局、EPF、越堤族、退休储蓄、Retirement Savings
+
+
+---
+### 黄仁勋国会闭门听证再爆料 承认与斯洛文尼亚籍女子有染
+
+*2026-12-16 20:49｜8world*
+
+摘要：据报，英伟达CEO黄仁勋10日在美国众议院情报委员会闭门听证会上，承认曾与一名斯洛文尼亚籍女子发生性关系。
+
+此前报道指，他在同场听证会也承认曾与一名在台湾的女子及至少另一名外国女子发生性关系。
+
+最新披露或加剧国会议员对其证词是否矛盾的质疑；英伟达称他2023年后未与其他外国籍人士发生婚外情的说法准确。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1612jensen.jpeg?w=800&ssl=1&quality=75" alt="12月3日，黄仁勋在美国华盛顿国会山的迪克森参议院办公大楼，出席参议院银行、住房与城市事务委员会听证会后离开会场。（图：CNBC）"></div>
+
+12月3日，黄仁勋在美国华盛顿国会山的迪克森参议院办公大楼，出席参议院银行、住房与城市事务委员会听证会后离开会场。（图：CNBC）
+
+英伟达（Nvidia）首席执行官黄仁勋据报在美国国会闭门听证会上，进一步承认曾与一名斯洛文尼亚籍女子发生性关系。
+
+美国消费者新闻与商业频道（CNBC）报道，多名知情人士透露，黄仁勋上星期四（10日）在美国众议院情报委员会闭门听证会上，向议员披露上述关系。
+
+由于听证会不公开进行，且涉及敏感证词，消息人士要求匿名。其中三名知情人士透露了相关女性的国籍。
+
+黄仁勋曾与斯洛文尼亚籍女子发生性关系的消息，此前未曾曝光。
+
+美国《纽约时报》星期二（15日）则报道，黄仁勋在同一场听证会上承认，曾与一名在台湾的女子，以及至少另一名外国女子发生性关系。
+
+消息人士说，黄仁勋没有透露这些女性的身份，以及双方关系维持了多长时间，但给人的印象是，这些关系并未持续很久。
+
+此前，黄仁勋也曾在参议院银行委员会的公开听证会上，承认曾与中国籍女商人黄乐，以及公司一名下属发生婚外情。
+
+这项最新披露预计将进一步引起国会议员关注，并可能成为国会调查的一部分。相关调查预计将持续至明年。
+
+黄仁勋本月1日曾在众议院外交事务委员会及众议院中国共产党特别委员会领导人面前接受闭门问询。
+
+根据两个委员会公布的访谈记录，部分议员认为，黄仁勋当时回避回应有关婚外情的问题。
+
+当时，众议院外交事务委员会主席马斯特（Brian Mast）多次追问黄仁勋，从2023年至今，除了被指与中国籍女子、超速国际（Megaspeed）公司高管黄乐发生婚外情外，是否还涉及其他外国籍或美国籍人士。
+
+根据公布的记录，黄仁勋多次回答：“我不这么认为。”
+
+这也引起议员质疑，他在不同国会委员会作证时，证词是否存在矛盾。
+
+英伟达发言人约翰·里佐（John Rizzo）发表声明说，黄仁勋在众议院外交事务委员会作证时表示，2023年之后没有与其他外国籍人士发生婚外情，这项说法是准确的，所有国会证词之间也不存在矛盾。
+
+此外，民主党籍众议员希姆斯（Jim Himes）受询时，拒绝评论黄仁勋在闭门听证会上披露的其他关系。
+
+希姆斯说，情报委员会的会议属于闭门执行会议，委员不得对外透露会议内容。他也表示，自己即将出任委员会主席，不会违反相关规定。
+
+標籤：黄仁勋婚外情、黄仁勋、黄乐、Alice Huang、NVIDIA
+
+
+---
+### 美国纽约机场客机撞消防车事故 两名提前离岗空管员被解雇
+
+*2026-12-16 19:30｜8world*
+
+摘要：加拿大航空3月在纽约拉瓜迪亚机场与消防车相撞，两名提前离岗的空管员已被解雇。
+
+事故造成两名飞行员死亡、数十人受伤，是该机场自1992年以来首起致命事故。
+
+监察备忘录显示，事发时控制塔应有4名空管员值班，却只有2人在岗；事故仍在调查。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/28/web-2.png?w=800&ssl=1&quality=75" alt="加拿大航空快运客机在拉瓜迪亚机场降落时，与一辆消防车相撞，造成两名飞行员死亡，数十人受伤。（图：路透社）"></div>
+
+加拿大航空快运客机在拉瓜迪亚机场降落时，与一辆消防车相撞，造成两名飞行员死亡，数十人受伤。（图：路透社）
+
+美国当局表示，今年3月加拿大航空公司（Air Canada）一架客机在纽约拉瓜迪亚机场（LaGuardia Airport）和消防车相撞，，已被解雇。
+
+，是拉瓜迪亚机场自1992年以来首起致命事故。
+
+《法新社》报道，美国交通部监察长办公室星期二（15日）公布的备忘录显示，事发时机场控制塔原本应该有4名航空交通管制员值班，却只有两人在岗位上。
+
+《华尔街日报》今年8月曾报道，两名空管员在原定下班时间前约一小时就离开岗位，导致机场控制塔在人手不足的情况下运作。
+
+监控录像显示，事发时，当值的一名空管员曾紧急要求横越跑道的消防车停下，但已无法阻止相撞事故发生。
+
+美国国家运输安全委员会仍在调查这起事故。
+
+標籤：加拿大快运航空、消防车、相撞、Air Canada
 
 
 ---
@@ -1192,7 +1170,7 @@ Healthhub应用程序。（图：保健卫生部）
 
 美国也已推出与之竞争的倡议。路透社今年8月曾报道，特朗普政府正准备告知各国，不得同时参与美中两国主导的倡议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1612g20b.jpg%3Fitok%3D0kLa8eUt&q=75" alt="在二十国集团领导人峰会首日晚宴上，特朗普、习近平和德国总理默茨在波切利表演结束后鼓掌致意。（图：路透社）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1612g20b.jpg?w=800&ssl=1&quality=75" alt="在二十国集团领导人峰会首日晚宴上，特朗普、习近平和德国总理默茨在波切利表演结束后鼓掌致意。（图：路透社）"></div>
 
 在二十国集团领导人峰会首日晚宴上，特朗普、习近平和德国总理默茨在波切利表演结束后鼓掌致意。（图：路透社）
 
@@ -1224,10 +1202,6 @@ Healthhub应用程序。（图：保健卫生部）
 
 此外，巴西总统卢拉也拒绝签署G20领导人联合宣言，使特朗普未能如愿取得一份各方达成共识的声明。
 
-卢拉也没有出席特朗普在海湖庄园举办的盛大晚宴。他向记者开玩笑说：“我不喜欢打领结。”
-
-卢拉说，自己选择准备G20峰会发言稿，并提早休息。他还表示：“完全没有任何问题。”
-
 標籤：二十国集团峰会、G20 summit、特朗普、习近平、普京、俄罗斯
 
 
@@ -1248,7 +1222,7 @@ Healthhub应用程序。（图：保健卫生部）
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fscreenshot_2026-12-16_165044.png%3Fitok%3Dj5bGRJJo&q=75" alt="朝鲜发射不明飞行物的相关新闻。（图：法新社）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/screenshot_2026-12-16_165044.png?w=800&ssl=1&quality=75" alt="朝鲜发射不明飞行物的相关新闻。（图：法新社）"></div>
 
 朝鲜发射不明飞行物的相关新闻。（图：法新社）
 
@@ -1263,6 +1237,8 @@ Healthhub应用程序。（图：保健卫生部）
 朝鲜上个星期四（10日），从平壤一带向东部海域发射多枚短程弹道导弹，飞行距离超过900公里。
 
 朝鲜昨天（15日）才表示，计划重新调整扩充核武器的目标，以应对美国、韩国和日本日益加剧的军事威胁。不过，朝鲜并没有公布具体调整措施。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1797420019-image.jpg%3Fitok%3DwgAX2Aea&q=75" alt="20261216_BTS_Fanvillage"></div><p align="center"><em>20261216_BTS_Fanvillage</em></p>
 
 標籤：韩国军方、不明飞行物
 
@@ -1295,6 +1271,8 @@ Healthhub应用程序。（图：保健卫生部）
 印尼今年的野火排放量仅次于同样出现厄尔尼诺现象的2015年和2006年。野火引发的烟霾也波及邻国新加坡和马来西亚。
 
 研究人员指出，厄尔尼诺现象自7月底以来，明显加剧了印尼的野火排放和烟霾情况，预计明年还会进一步影响其他地区的野火排放量。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1797420019-image.jpg%3Fitok%3DwgAX2Aea&q=75" alt="20261216_BTS_Fanvillage"></div><p align="center"><em>20261216_BTS_Fanvillage</em></p>
 
 標籤：野火、wildfire、碳排放量
 
@@ -1377,56 +1355,6 @@ Healthhub应用程序。（图：保健卫生部）
 执法部门消息人士透露，洛杉矶近期针对数据中心高价值科技设备的盗窃案也有所增加。
 
 標籤：美国、NVIDIA、chip、盗窃、被捕
-
-
----
-### 伍尔沃斯网络攻击后仍未完全恢复 澳洲再有多家机构遇袭
-
-*2026-12-16 15:11｜8world*
-
-摘要：澳大利亚多家公司和机构近期接连遭网络攻击，伍尔沃斯遇袭近两周后仍未完全恢复。
-
-NIB、Origin、新南威尔士州TAFE NSW及两家零售商均披露资料外泄，涉及客户、学生和教职人员个人资料。
-
-西太平洋银行已通知客户加强安全检查，作为预防措施。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-澳大利亚大型连锁超市伍尔沃斯（Woolworths）遭网络攻击近两个星期后仍未完全恢复，多家澳洲公司和机构又陆续面对新一轮的袭击。
-
-保险公司NIB表示，为World Nomads旅游保险提供的一项网络服务被入侵，客户姓名、出生日期和电邮地址等个人资料被窃取。电力供应商Origin则披露，公司三天内第二次遭到网络攻击，有个人资料外泄。
-
-新南威尔士州政府也通报，职业教育机构TAFE NSW的系统遭到入侵，学生和教职人员的资料被黑客盗取。另外，有两家零售商资料外泄。
-
-由于被黑客攻击的公司不断增加，澳洲西太平洋银行（Westpac）本周通知客户，银行正加强安全检查，作为预防措施。
-
-標籤：Woolworths、伍尔沃斯、澳大利亚、Australia
-
-
----
-### 韩国首辆无人驾驶德士在首尔试行 计划2028年扩大服务
-
-*2026-12-16 13:53｜8world*
-
-摘要：韩国首辆无人驾驶德士在首尔正式试行，平日白天在上岩数码媒体城一带免费载客。
-
-乘客可通过手机应用预约；现阶段车内仍有安全人员随行，控制中心也实时远程监控。
-
-首尔市计划明年第一季增至3辆，2028年扩展到江南等主要地区并收费、撤走安全员。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-韩国首辆无人驾驶德士在首都正式试行。首尔市政府计划从明年起逐步增加车辆，并在2028年将这项服务，扩大到包括江南区在内的主要区域。
-
-驾驶座上空无一人，德士却在首尔街头行驶自如。这辆由韩国初创公司改装的现代汽车，配备自主研发的自动驾驶系统，自星期二起每周一到周五，早上10点到下午5点，在首尔上岩数码媒体城一带提供服务。乘客可以通过手机应用程序预约，试运行期间可免费搭乘。不过为了安全起见，车内目前仍有安全人员随行，控制中心也会进行实时远程监控。不过随着无人驾驶德士投入服务，部分传统德士司机担忧生计受到威胁。
-
-这名司机坦言目前辛苦了一天，可能也赚不了多少钱，如今无人驾驶汽车开始试行，可能会进一步加重他们的经济负担。首尔市政府计划在明年第一季，将无人驾驶德士增加到三辆，并争取在2028年，将服务扩展到江南等主要地区，到时将撤走车内安全员，并开始向乘客收费。市政府的目标是到了2030年时，能透过这项试点计划，累计收集1亿公里的自动驾驶学习数据，以帮助韩国企业，缩小同美国和中国等竞争对手的差距。
-
-標籤：韩国、South Korea、无人驾驶、driverless car
 
 
 ---
@@ -1524,7 +1452,7 @@ NIB、Origin、新南威尔士州TAFE NSW及两家零售商均披露资料外泄
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Ftaiwan.jpg%3Fitok%3D-_5QsNbH&q=75" alt="台湾商线科技前总经理叶力维涉嫌违反《两岸人民关系条例》案遭起诉。（图：ETtoday新闻云）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/taiwan.jpg?w=800&ssl=1&quality=75" alt="台湾商线科技前总经理叶力维涉嫌违反《两岸人民关系条例》案遭起诉。（图：ETtoday新闻云）"></div>
 
 台湾商线科技前总经理叶力维涉嫌违反《两岸人民关系条例》案遭起诉。（图：ETtoday新闻云）
 
@@ -1901,6 +1829,38 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 报道指出，中国奢侈品市场第三季整体销售额估计下跌约一成。
 
 標籤：欧洲奢侈品牌、Gucci、路易威登、迪奥、财富管理、销售下跌
+
+
+---
+### 新元兑人民币跌至近四年新低 兑美元也走软
+
+*2026-12-16 18:39｜8world*
+
+摘要：新元兑人民币汇率一度低见约5.136，处于2023年3月以来的低位。
+
+新元兑美元汇率跌至0.768左右，处于去年11月以来的低位。
+
+新元兑令吉汇率有所回升，本月4日升至3.23，创今年新高。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2023%2F09%2F28%2Fistock-514727623.jpg%3Fitok%3D4whlTwNr&q=75" alt="新元。（图：iStock）"></div><p align="center"><em>新元。（图：iStock）</em></p>
+
+新元兑人民币汇率跌至近四年来的低位，一度跌至1新元兑5.136人民币。至于兑美元汇率也跌到超过一年的低位，1新元兑大约0.768美元。
+
+根据汇率网站XE的数据，新元兑人民币汇率昨天（15日）一度下跌至5.136人民币，写下自2023年3月底以来的新低。
+
+目前新元兑人民币是徘徊在5.15人民币左右。
+
+在这同时，新元兑美元同样走弱，今天（16日）跌至1新元兑0.768美元左右，处于去年11月以来的低位。
+
+另一方面，新元兑令吉的汇率，也从12月初的3.235令吉高位回落，目前徘徊在3.20令吉左右。
+
+，新元兑令吉本月再次走高，一度创下逾一年来的新高。
+
+標籤：新币、SGD、人民币、Renminbi、USD、美元、ringgit、马币
 
 
 ---

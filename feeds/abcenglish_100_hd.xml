@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-16T14:46:23+00:00</updated>
+  <updated>2026-12-16T16:08:26+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,34 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-17/jensen-huang-multiple-affairs-nvidia/107509628</id>
+    <title>Nvidia CEO Jensen Huang 'acknowledged more affairs with foreigners'</title>
+    <updated>2026-12-16T16:08:26+00:00</updated>
+    <content type="html"><![CDATA[<p>The reinstated head of Nvidia is reported to have told a classified congressional hearing he had affairs with multiple women, in a move that could intensify pressure on him.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-17/jensen-huang-multiple-affairs-nvidia/107509628"/>
+    <summary>The reinstated head of Nvidia is reported to have told a classified congressional hearing he had affairs with multiple women, in a move that could intensify pressure on him.</summary>
+    <category term="World Politics"/>
+    <category term="Security Intelligence"/>
+    <category term="Cyber Crime"/>
+    <category term="Computer Science"/>
+    <category term="Foreign Affairs"/>
+    <published>2026-12-16T16:08:26+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-17/russia-ukraine-prisoner-swap-kushner-witkoff-trump/107509572</id>
+    <title>Trump envoys visit latest POW swap between Russia and Ukraine</title>
+    <updated>2026-12-16T15:30:33+00:00</updated>
+    <content type="html"><![CDATA[<p>Roughly 2,000 prisoners of war are exchanged between the warring sides, as Donald Trump's son-in-law refuses to say Russia is responsible for the fighting.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-17/russia-ukraine-prisoner-swap-kushner-witkoff-trump/107509572"/>
+    <summary>Roughly 2,000 prisoners of war are exchanged between the warring sides, as Donald Trump's son-in-law refuses to say Russia is responsible for the fighting.</summary>
+    <category term="World Politics"/>
+    <category term="Unrest, Conflict and War"/>
+    <category term="Territorial Disputes"/>
+    <published>2026-12-16T15:30:33+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-17/militants-kill-civilians-in-pakistan-military-says/107509552</id>
     <title>Militants launch deadly attack in Pakistan days after killing an Australian</title>
@@ -349,38 +377,5 @@
     <category term="Government and Politics"/>
     <category term="Music Industry"/>
     <published>2026-12-16T06:23:52+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-16/alleged-sick-pig-slaughter-scandal-rocks-china/107506390</id>
-    <title>Sick and dying pigs allegedly slaughtered and sold for meat in China</title>
-    <updated>2026-12-16T06:23:49+00:00</updated>
-    <author>
-      <name>Jason Fang</name>
-    </author>
-    <content type="html"><![CDATA[<p>A rare investigative report by a Shanghai state media platform has renewed concerns about pork safety in China.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-16/alleged-sick-pig-slaughter-scandal-rocks-china/107506390"/>
-    <summary>A rare investigative report by a Shanghai state media platform has renewed concerns about pork safety in China.</summary>
-    <category term="Food Safety"/>
-    <category term="Animal Diseases"/>
-    <category term="Biosecurity"/>
-    <published>2026-12-16T06:23:49+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-16/super-funds-marketing-spend/107507360</id>
-    <title>The superannuation funds spending the most on marketing</title>
-    <updated>2026-12-16T06:22:57+00:00</updated>
-    <author>
-      <name>Jessica Irvine</name>
-    </author>
-    <content type="html"><![CDATA[<p>The annual listing showing how much members money superannuation funds outlay to spruik their schemes.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-16/super-funds-marketing-spend/107507360"/>
-    <summary>The annual listing showing how much members money superannuation funds outlay to spruik their schemes.</summary>
-    <category term="Superannuation"/>
-    <category term="Advertising and Marketing Industry"/>
-    <category term="Ethical Investment"/>
-    <category term="Economic Trends and Indicators"/>
-    <published>2026-12-16T06:22:57+00:00</published>
   </entry>
 </feed>

@@ -5054,7 +5054,7 @@ GV：你認為孟加拉獨立電影人當下面對的挑戰為何？
 
 ZM：我認為要說挑戰的話，著重在個人層面比起專注於整體產業來說要公平的多。一個好故事或想法/題材的呈現方式為何？拍攝的風格要如何選擇？這些都是每個電影人獨有的課題。我想我們需要更深入的檢視我們需要報導些什麼，又想要如何描繪這些內容，這些是非常重要的。另外，資金問題一直在那；這也仍舊是一大挑戰。關於這點我也不用說些甚麼。
 
-<div align="center"><img src="https://i3.wp.com/globalvoices.org/wp-content/uploads/2020/04/gv-covid-600.png?w=800&ssl=1&quality=75" alt="COVID-19"></div><p align="center"><em>COVID-19</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2020%2F04%2Fgv-covid-600.png&q=75" alt="COVID-19"></div><p align="center"><em>COVID-19</em></p>
 
 This story is part of Global Voices’ special coverage of COVID-19 and offers a view on the pandemic from the perspective of our global community of contributors. 所有文章
 
@@ -5634,7 +5634,7 @@ Izoizolyatsiya臉書社團發起名畫再創作的挑戰，變成一股舉國狂
 
 2、原文為 Amateur Models ，指被隔離在家的俄國民眾，由於他們出現於再創作的藝術作品中，因此以業餘模特兒比喻。
 
-<div align="center"><img src="https://i3.wp.com/globalvoices.org/wp-content/uploads/2020/04/gv-covid-600.png?w=800&ssl=1&quality=75" alt="COVID-19"></div><p align="center"><em>COVID-19</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2020%2F04%2Fgv-covid-600.png&q=75" alt="COVID-19"></div><p align="center"><em>COVID-19</em></p>
 
 This story is part of Global Voices’ special coverage of COVID-19 and offers a view on the pandemic from the perspective of our global community of contributors. 所有文章
 
@@ -5750,7 +5750,7 @@ Con himno y tutti #SuenaUru guay #uruguay #montevideo #cacerolazo pic.twitter.co
 
 正當全球民眾為了對抗新冠肺炎的這場戰役而聯合，現在要發動街頭抗爭幾乎是不可能的事情，但透過敲擊鍋碗瓢盆的抗議手段，也讓他們得以團結在一起。
 
-<div align="center"><img src="https://i3.wp.com/globalvoices.org/wp-content/uploads/2020/04/gv-covid-600.png?w=800&ssl=1&quality=75" alt="COVID-19"></div><p align="center"><em>COVID-19</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2020%2F04%2Fgv-covid-600.png&q=75" alt="COVID-19"></div><p align="center"><em>COVID-19</em></p>
 
 This story is part of Global Voices’ special coverage of COVID-19 and offers a view on the pandemic from the perspective of our global community of contributors. 所有文章
 
@@ -6030,7 +6030,7 @@ A post shared by Maca Torres – ilustración (@macattorres)
 
 我們雖在隔離，但我們並不非孤單無助。我們以加入 #RUIDAZO 的行動，訴求 #一個都不能少(#NiUnaMenos)、 #建立居家隔離的安全聯絡網路( #AislamientoEnRed ) 、 #緊密的團結在一起( #EstamosCerca )。
 
-<div align="center"><img src="https://i3.wp.com/globalvoices.org/wp-content/uploads/2020/04/gv-covid-600.png?w=800&ssl=1&quality=75" alt="COVID-19"></div><p align="center"><em>COVID-19</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2020%2F04%2Fgv-covid-600.png&q=75" alt="COVID-19"></div><p align="center"><em>COVID-19</em></p>
 
 This story is part of Global Voices’ special coverage of COVID-19 and offers a view on the pandemic from the perspective of our global community of contributors. 所有文章
 
@@ -6188,7 +6188,7 @@ Repeal/amend laws that arbitrarily stifle speech!
 
 本文來自全球之聲倡議計畫 Advox ，以捍衛言論自由與對抗網路審查為宗旨。 所有文章
 
-<div align="center"><img src="https://i3.wp.com/globalvoices.org/wp-content/uploads/2020/04/gv-covid-600.png?w=800&ssl=1&quality=75" alt="COVID-19"></div><p align="center"><em>COVID-19</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2020%2F04%2Fgv-covid-600.png&q=75" alt="COVID-19"></div><p align="center"><em>COVID-19</em></p>
 
 This story is part of Global Voices’ special coverage of COVID-19 and offers a view on the pandemic from the perspective of our global community of contributors. 所有文章
 

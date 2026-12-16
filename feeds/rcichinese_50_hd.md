@@ -86,17 +86,65 @@
 
 【報道】蒙特利爾華裔聲援梁杰財大游行：人人都有安全回家的權利
 
-族裔聯手更加 梁杰財案的審理目前才剛剛開始，隨著案件審理進程，肯定還會有不同的焦點議題引發持續討論。
+族裔聯手更加強大 梁杰財案的審理目前才剛剛開始，隨著案件審理進程，肯定還會有不同的焦點議題引發持續討論。
 
-夏明表示，如果把事件看作是一個治安事件，承認它涉及對青少年的教育引導等議題，再有紐約地鐵站內許多隨即暴力是因為無家可歸者、癮君子、以及精神疾病困擾人群 —— 這更需要政府社區協調綜合治理。
+夏明表示，如果把事件看作是一個治安事件，承認它涉及對青少年的教育引導等議題，再有紐約地鐵站內許多隨機暴力是因為無家可歸者、癮君子、以及精神疾病困擾人群 —— 這更需要政府社區協調綜合治理。
 
 夏明形容，華裔在多數時候埋頭做自己的事情，吃苦耐勞，但除了唐人街和自己的活動范圍，其他就覺得和他無關了，有一種局外人的感覺。
 
-他認為，這次事件中很多華人站出來是一間好事，說明梁杰財的命運引起了大家的共鳴，希望能夠繼續和其他族裔聯手，共同面對和解決社區的困難。
+他認為，這次事件中很多華人參與進來是一間好事，說明梁杰財的命運引起了大家的共鳴，希望能夠繼續和其他族裔聯手，共同面對和解決社區的困難。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/assets/16x9/lula-carney-sheinbaum-reunion-g20-florida.JPG?w=1200&ssl=1&quality=75" alt="總理卡尼與巴西總統盧拉（Luiz Inácio Lula da Silva）聆聽墨西哥總統希恩鮑姆（Claudia Sheinbaum）發言。"></div><p align="center"><em>總理卡尼與巴西總統盧拉（Luiz Inácio Lula da Silva）聆聽墨西哥總統希恩鮑姆（Claudia Sheinbaum）發言。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/jensen-huang-temoingage-congres-etats-unis-26165.JPG?w=1200&ssl=1&quality=75" alt="黃仁勛。"></div><p align="center"><em>黃仁勛。</em></p>
 
-梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
+部分城市的銷量跌幅更為顯著。與去年同期相比，蒙特利爾的房屋銷量下跌16.6%，卡爾加里下跌12.4%。
+
+
+---
+### 兩加籍機師死亡事故，紐約機場兩空中交通管制員被解雇
+
+*2026-12-16 15:29*
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/air-canada-laguardia.JPG?w=1200&ssl=1&quality=75" alt="調查人員在檢查與地面車輛相撞的客機。"></div><p align="center"><em>調查人員在檢查與地面車輛相撞的客機。</em></p>
+
+2026年3月23日，美國調查人員在紐約拉瓜迪亞機場（LaGuardia Airport）檢查與地面車輛相撞的加拿大航空快運（Air Canada Express）客機。 照片：Reuters / Shannon Stapleton
+
+2026年3月23日，美國調查人員在紐約拉瓜迪亞機場（LaGuardia Airport）檢查與地面車輛相撞的加拿大航空快運（Air Canada Express）客機。
+
+照片：Reuters / Shannon Stapleton
+
+今年三月紐約拉瓜迪亞機場（LaGuardia Airport）發生的加航客機撞上正穿越跑道的消防車，導致機上兩名飛行員遇難的事故，兩名空中交通管制員因在事故當晚提前一小時離開塔臺而被解雇。
+
+今年三月在拉瓜迪亞機場發生的34年來首宗致命墜機事故，一班載有72名乘客和4名機組人員的加航班機，在 降落機場時撞上跑道上一輛消防車 。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/camion-pompiers-accident-avion-air-canada-laguardia.jpg?w=1200&ssl=1&quality=75" alt="與飛機相撞的消防車。"></div><p align="center"><em>與飛機相撞的消防車。</em></p>
+
+與飛機相撞的消防車，當時正前去救援另一架報告出現“異味”的客機。 照片：Getty Images / AFP / TIMOTHY A. CLARY
+
+與飛機相撞的消防車，當時正前去救援另一架報告出現“異味”的客機。
+
+照片：Getty Images / AFP / TIMOTHY A. CLARY
+
+喪生的加拿大航空飛行員為來自魁北克的福雷斯特（Antoine Forest）和來自安大略的副駕駛岡瑟（Mackenzie Gunther）。
+
+美國交通部監察長辦公室周二在一份備忘錄中宣布了解雇決定，稱這兩名沒有被公開身份的管制員，在3月22日 未等到規定班次結束便提前離開了工作設施，在事故發生時不在現場 。
+
+備忘錄稱，針對考勤卡欺詐的整體調查，另有四名工作人員也被解雇。官方未說明這四人的工作地點。
+
+美國交通部將于下月啟動對考勤卡政策的審計。
+
+這架從蒙特利爾起飛的加拿大航空CRJ900支線客機當時載有76人。事故造成39人被送往醫院，其中6人傷勢嚴重。
+
+美國國家運輸安全委員會（U.S. National Transportation Safety Board）仍在對相撞事故進行調查。除了塔臺人員配置問題外，也發現了其他幾個可能導致事故的因素。
+
+根據該委員會四月發布的初步報告顯示，與客機相撞的消防車上的消防員曾聽到空中交通管制員喊道 停下，停下，停下 ，但最初并不清楚警告是發給誰的。
+
+就在聽到 停下 的幾秒鐘前，一名管制員曾批準消防車穿越跑道，但消防車在相當于橫向交通停車標志的警示燈仍亮著時，便開始行駛。
+
+初步報告又指出，由于該消防車未安裝應答器，控制塔臺的地面監控系統無法可靠地確定其位置， 未能預測到 其與正在降落的客機之間 可能發生的沖突 ，也未發出聲音或視覺警報。
+
+根據航空分析公司 Cirium 的數據，事故發生當晚，拉瓜迪亞機場比平時更加繁忙，因為天氣原因造成的航班延誤，使晚上十時后的起降架次增加到原定計劃的兩倍多。
+
+The Associated Press, adaptation en chinois par Donna Chan.
 
 
 ---
@@ -304,6 +352,8 @@ Abby Hughes de CBC News, adaptation en chinois par Donna Chan.
 
 照片：(Yves Herman/Reuters)
 
+在美國佛羅里達州多拉爾（Doral）高爾夫俱樂部舉行的二十國集團峰會開幕式上，俄羅斯總統普京透過視頻向與會多國領導人表示，俄羅斯對烏克蘭發動的戰爭“并非入侵”。
+
 普京的回應出現在首先發言的英國首相貝安德 （亦稱伯納姆，Andy Burnham）之后。貝安德表示： 只有一個人能夠立即結束流血沖突并實現永久停火，那就是普京總統。
 
 俄羅斯總統普京回應時，援引了《聯合國憲章》第一條，稱： 這不是俄羅斯軍隊入侵烏克蘭，而是出于尊重各民族行使自決權這合法權利的需要 ，暗示莫斯科希望 解放 的烏克蘭俄語群體。
@@ -407,66 +457,6 @@ Mike Crawley de CBC News et Sophie-Hélène Lebeuf de Radio-Canada. Adaptation e
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
 The Associated Press, adaptation en chinois par Donna Chan.
-
-
----
-### 加印完成貿易協定談判，預計95%兩國商品關稅將獲削減或取消
-
-*2026-12-14 16:19*
-
-卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
-
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/mark-carney-narendra-modi-ottawa-inde-69545.JPG?w=1200&ssl=1&quality=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
-
-總理卡尼與印度總理莫迪就全面自由貿易協定完成談判，協議有待眾議院表決通過。 照片：La Presse canadienne / Adrian Wyld
-
-總理卡尼與印度總理莫迪就全面自由貿易協定完成談判，協議有待眾議院表決通過。
-
-照片：La Presse canadienne / Adrian Wyld
-
-總理卡尼與印度總理莫迪上周六就全面自由貿易協定完成談判，希望在一年內削減或取消兩國95%貿易商品的關稅。
-
-協議仍需最終敲定，目前正在進行 法律審核 ，并將需要提交眾議院表決才會通過。
-
-總理辦公室表示，兩國還就聯合安全特別工作組、防務合作及信息安全作出了相關安排。聯合安全特別工作組將 加強在跨國犯罪和網絡威脅等共同安全威脅方面的合作，同時繼續開展對話，以應對并解決敏感領域的問題 。
-
-卡尼周六重點介紹了幾項關鍵協議內容，例如將鉀肥生產商的關稅從 8%以上降至零 ，農業設備制造商也將獲得印度市場的 免關稅準入 。
-
-國際貿易部長西杜（Maninder Sidhu）表示，該協定將藍莓關稅降至 基本為零 ，并大幅削減海產品出口關稅。
-
-西杜還表示，印度承諾為加拿大豆類作物設立關稅配額——即允許一定數量的進口商品免征關稅——但他尚未透露配額的具體數量。
-
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/piyush-goyal-inde-maninder-sidhu-canada-rencontre-delhi.jpg?w=1200&ssl=1&quality=75" alt="加拿大國際貿易部長西杜（Maninder Sidhu，右）及印度商業部長戈亞爾（Piyush Goyal）。"></div>
-
-加拿大國際貿易部長西杜（Maninder Sidhu，右）及印度商業部長戈亞爾（Piyush Goyal）。 照片：X / Maninder Sidhu
-
-加拿大國際貿易部長西杜（Maninder Sidhu，右）及印度商業部長戈亞爾（Piyush Goyal）。
-
-照片：X / Maninder Sidhu
-
-印度商業部長戈亞爾（Piyush Goyal）周六表示，協議將取消印度皮革及鞋類、玩具和家具產品的關稅。 此外，印度將在航空航天與防務零部件、藥品、化學品及機械等產品上獲得加拿大市場的 零關稅優惠準入 。
-
-盡管莫迪周五到達多倫多， 受到海量支持者歡迎，但也在渥太華引發了抗議活動 。部分錫克教僑民特別要求卡尼敦促莫迪承認印度在針對加拿大錫克教社區鎮壓活動中所扮演的角色。
-
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/rassemblement-toronto-narendra-modi-31856.JPG?w=1200&ssl=1&quality=75" alt="一名抗議人士撕毀一面印度國旗。"></div><p align="center"><em>一名抗議人士撕毀一面印度國旗。</em></p>
-
-2026年12月11日印度總理莫迪訪問加拿大，一名支持在印度建立“卡利斯坦”（Khalistan）獨立國家的錫克教抗議人士撕毀一面印度國旗。 照片：Radio-Canada / Evan Mitsui
-
-2026年12月11日印度總理莫迪訪問加拿大，一名支持在印度建立“卡利斯坦”（Khalistan）獨立國家的錫克教抗議人士撕毀一面印度國旗。
-
-照片：Radio-Canada / Evan Mitsui
-
-2023年，加拿大指控印度特工參與了在卑詩省暗殺錫克教活動人士尼賈爾（Hardeep Singh Nijjar）的行動，導致渥太華與新德里之間關系惡化。印度否認這些指控。2025年，印度還被指為加拿大境內外國干涉的主要來源之一。
-
-加拿大世界錫克教組織（World Sikh Organization of Canada）對莫迪訪加表示 深度關切 ，稱卡尼并未公開要求印度政府對其涉嫌參與 在加拿大領土上實施的謀殺、敲詐勒索及其他暴力行為 承擔責任，也未從莫迪處獲得此類涉嫌活動將會停止的保證。
-
-印度駐加拿大高級專員帕特奈克（Dinesh Patnaik）堅稱，有關印度特工的指控依然 荒謬 ，并強調印度 仍在等待對方提供任何證據 。
-
-外交部長阿南德（Anita Anand）認為，加拿大必須采取務實態度以實現經濟伙伴多元化，同時又不放棄自身原則。她表示： 為了增強國內韌性，我們必須務實，但與此同時，我們也有自己的價值觀。
-
-她指加拿大與印度的關系設有 護欄 ： 我們正在最高層面上，就公共安全、國防以及國家安全等問題傳達加拿大民眾的關切。
-
-Radio-Canada et Benjamin Lopez Steven de CBC News, adaptation en chinois par Donna Chan.
 
 
 ---
@@ -3184,6 +3174,8 @@ Camille Lee最后表示，她更希望大家在游行結束之后，能夠重新
 
 <div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/a-girl-w-sign.jpg?w=1200&ssl=1&quality=75"></div>
 
+部分城市的銷量跌幅更為顯著。與去年同期相比，蒙特利爾的房屋銷量下跌16.6%，卡爾加里下跌12.4%。
+
 
 ---
 ### 【報道】聲援梁杰財：加拿大多個城市本周六舉行悼念集會
@@ -3274,6 +3266,10 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 
 <div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/a-girl-w-sign.jpg?w=1200&ssl=1&quality=75" alt="sign"></div><p align="center"><em>sign</em></p>
 
+部分城市的銷量跌幅更為顯著。與去年同期相比，蒙特利爾的房屋銷量下跌16.6%，卡爾加里下跌12.4%。
+
+在美國佛羅里達州多拉爾（Doral）高爾夫俱樂部舉行的二十國集團峰會開幕式上，俄羅斯總統普京透過視頻向與會多國領導人表示，俄羅斯對烏克蘭發動的戰爭“并非入侵”。
+
 
 ---
 ### 【報道】經濟下行，加拿大藝術家如何面對沖擊？
@@ -3351,6 +3347,10 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 他希望，未來五年，自己的畫廊可以保持 小而精 的狀態，不盲目擴張，繼續踏實做有意義的展覽。
 
 <div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/a-girl-w-sign.jpg?w=1200&ssl=1&quality=75" alt="sign"></div><p align="center"><em>sign</em></p>
+
+部分城市的銷量跌幅更為顯著。與去年同期相比，蒙特利爾的房屋銷量下跌16.6%，卡爾加里下跌12.4%。
+
+在美國佛羅里達州多拉爾（Doral）高爾夫俱樂部舉行的二十國集團峰會開幕式上，俄羅斯總統普京透過視頻向與會多國領導人表示，俄羅斯對烏克蘭發動的戰爭“并非入侵”。
 
 
 ---
@@ -3476,6 +3476,10 @@ Guillaume Côté是 Ensemble pour les sans-abris 組織的發起人，過去三�
 
 <div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/a-girl-w-sign.jpg?w=1200&ssl=1&quality=75" alt="sign"></div><p align="center"><em>sign</em></p>
 
+部分城市的銷量跌幅更為顯著。與去年同期相比，蒙特利爾的房屋銷量下跌16.6%，卡爾加里下跌12.4%。
+
+在美國佛羅里達州多拉爾（Doral）高爾夫俱樂部舉行的二十國集團峰會開幕式上，俄羅斯總統普京透過視頻向與會多國領導人表示，俄羅斯對烏克蘭發動的戰爭“并非入侵”。
+
 
 ---
 ### 【評論】傳染病學家王培忠：對錯誤及虛假信息要始終保持警惕
@@ -3568,6 +3572,10 @@ Dr. Yoo表示，二十年前，人們對健康有任何疑問，會去咨詢醫�
 
 <div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/a-girl-w-sign.jpg?w=1200&ssl=1&quality=75" alt="sign"></div><p align="center"><em>sign</em></p>
 
+部分城市的銷量跌幅更為顯著。與去年同期相比，蒙特利爾的房屋銷量下跌16.6%，卡爾加里下跌12.4%。
+
+在美國佛羅里達州多拉爾（Doral）高爾夫俱樂部舉行的二十國集團峰會開幕式上，俄羅斯總統普京透過視頻向與會多國領導人表示，俄羅斯對烏克蘭發動的戰爭“并非入侵”。
+
 
 ---
 ### 卡尼著作再版軟化對華措辭、淡化氣候議題
@@ -3656,53 +3664,63 @@ Kate McKenna de CBC News, adaptation en chinois par Donna Chan.
 
 
 ---
-### 斯泰蘭蒂斯與工會及兩級政府簽署三年協議，重建布蘭普頓汽車廠
+### 加印完成貿易協定談判，預計95%兩國商品關稅將獲削減或取消
 
-*2026-12-11 15:21*
+*2026-12-14 16:19*
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/stellantis-brampton-chrysler-34732.JPG?w=1200&ssl=1&quality=75" alt="斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。"></div>
+卡尼表示："作為我們雄心勃勃的多元化戰略的一部分，這將是加拿大最重要的協議之一。"
 
-斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。 照片：Radio-Canada / Patrick Morrell
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/mark-carney-narendra-modi-ottawa-inde-69545.JPG?w=1200&ssl=1&quality=75" alt="總理卡尼與印度總理莫迪。"></div><p align="center"><em>總理卡尼與印度總理莫迪。</em></p>
 
-斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。
+總理卡尼與印度總理莫迪就全面自由貿易協定完成談判，協議有待眾議院表決通過。 照片：La Presse canadienne / Adrian Wyld
 
-照片：Radio-Canada / Patrick Morrell
+總理卡尼與印度總理莫迪就全面自由貿易協定完成談判，協議有待眾議院表決通過。
 
-汽車制造商斯泰蘭蒂斯（Stellantis）已與聯合工人工會（Unifor）、安大略省（Ontario）政府及加拿大聯邦政府攜手簽署一項為期三年的協議，將位于安省布蘭普頓（Brampton）的汽車裝配廠重建為一個多功能工業園區。
+照片：La Presse canadienne / Adrian Wyld
 
-聯邦工業部長喬美蘭（Mélanie Joly）周五發聲明表示，協議 為斯泰蘭蒂斯指明了前路 ，讓員工感到安心。
+總理卡尼與印度總理莫迪上周六就全面自由貿易協定完成談判，希望在一年內削減或取消兩國95%貿易商品的關稅。
 
-安省政府表示，正為該廠址探索“新的合作伙伴，使該廠可用于電動汽車、國防相關領域、車輛拆解與回收以及先進制造業。
+協議仍需最終敲定，目前正在進行 法律審核 ，并將需要提交眾議院表決才會通過。
 
-參與談判的消息人士周四向加拿大廣播公司新聞部（CBC News）證實，聯邦和省政府一直努力使該廠繼續留在斯泰蘭蒂斯手中，并叫停此前宣布的向裝甲車制造商羅謝爾（Roshel）出售工廠的計劃。
+總理辦公室表示，兩國還就聯合安全特別工作組、防務合作及信息安全作出了相關安排。聯合安全特別工作組將 加強在跨國犯罪和網絡威脅等共同安全威脅方面的合作，同時繼續開展對話，以應對并解決敏感領域的問題 。
 
-2023年，布蘭普頓工廠因要改建，以生產吉普指南者（Jeep Compass）車型而停產，當時裁員超過2000人。
+卡尼周六重點介紹了幾項關鍵協議內容，例如將鉀肥生產商的關稅從 8%以上降至零 ，農業設備制造商也將獲得印度市場的 免關稅準入 。
 
-但斯泰蘭蒂斯在2025年初又暫停了改造計劃，布蘭普頓工廠的未來一直懸而未決，直到上月，斯泰蘭蒂斯表示將把該設施出售給羅謝爾。
+國際貿易部長西杜（Maninder Sidhu）表示，該協定將藍莓關稅降至 基本為零 ，并大幅削減海產品出口關稅。
 
-斯泰蘭蒂斯發言人戈瑟蘭（Louann Gosselin）表示，該設施作為多功能工業和汽車園區， 將為先進制造業、電動汽車、國防相關領域以及車輛拆解與回收等領域的工人創造機會 。
+西杜還表示，印度承諾為加拿大豆類作物設立關稅配額——即允許一定數量的進口商品免征關稅——但他尚未透露配額的具體數量。
 
-戈瑟蘭表示，安省和聯邦政府已同意每年提供高達1.59億元（三年總計4.77億元），以支持工人度過過渡期。其中約三分之一的資金將來自安省，其余三分之二由聯邦政府提供，未來還可能追加額外資金。
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/piyush-goyal-inde-maninder-sidhu-canada-rencontre-delhi.jpg?w=1200&ssl=1&quality=75" alt="加拿大國際貿易部長西杜（Maninder Sidhu，右）及印度商業部長戈亞爾（Piyush Goyal）。"></div>
 
-布蘭普頓市長布朗（Patrick Brown）形容消息為 布蘭普頓汽車工人的好日子 。
+加拿大國際貿易部長西杜（Maninder Sidhu，右）及印度商業部長戈亞爾（Piyush Goyal）。 照片：X / Maninder Sidhu
 
-布朗說： 我贊揚喬美蘭部長和省長福特堅定立場并促成了今天的宣布。我也感謝聯合工人工會1285地方分會（Unifor Local 1285）的斡旋 。
+加拿大國際貿易部長西杜（Maninder Sidhu，右）及印度商業部長戈亞爾（Piyush Goyal）。
 
-聯合工人工會全國主席佩恩（Lana Payne）表示，取消出售計劃是向前邁出的重要一步，并 證明抗爭能夠帶來改變 。
+照片：X / Maninder Sidhu
 
-數周以來，渥太華方面一直試圖阻止這筆交易，喬美蘭曾表示，如果斯泰蘭蒂斯一意孤行，將面臨 數億元 的賠付責任。
+印度商業部長戈亞爾（Piyush Goyal）周六表示，協議將取消印度皮革及鞋類、玩具和家具產品的關稅。 此外，印度將在航空航天與防務零部件、藥品、化學品及機械等產品上獲得加拿大市場的 零關稅優惠準入 。
 
-11月9日，斯泰蘭蒂斯宣布將工廠出售給羅謝爾時，佩恩指責斯泰蘭蒂斯背叛了工會成員。
+盡管莫迪周五到達多倫多， 受到海量支持者歡迎，但也在渥太華引發了抗議活動 。部分錫克教僑民特別要求卡尼敦促莫迪承認印度在針對加拿大錫克教社區鎮壓活動中所扮演的角色。
 
-聯邦政府此前表示，出售將違反斯泰蘭蒂斯與渥太華簽署的資助協議，該汽車制造商將因此承擔8.31億元的賠付責任。
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/rassemblement-toronto-narendra-modi-31856.JPG?w=1200&ssl=1&quality=75" alt="一名抗議人士撕毀一面印度國旗。"></div><p align="center"><em>一名抗議人士撕毀一面印度國旗。</em></p>
 
-斯泰蘭蒂斯方面否認違反了資助協議，只愿意償還2400萬元當年設廠所獲的資助金額。
+2026年12月11日印度總理莫迪訪問加拿大，一名支持在印度建立“卡利斯坦”（Khalistan）獨立國家的錫克教抗議人士撕毀一面印度國旗。 照片：Radio-Canada / Evan Mitsui
 
-盡管工廠出售計劃獲得了三年的暫緩期，但喬美蘭警告稱，加拿大經濟仍面臨特朗普政府的威脅。
+2026年12月11日印度總理莫迪訪問加拿大，一名支持在印度建立“卡利斯坦”（Khalistan）獨立國家的錫克教抗議人士撕毀一面印度國旗。
 
-她說： 前方仍有工作要做。關稅繼續威脅著加拿大各行業，現在必須為布蘭普頓落實新的愿景。
+照片：Radio-Canada / Evan Mitsui
 
-Peter Zimonjic de CBC News, adaptation en chinois par Donna Chan.
+2023年，加拿大指控印度特工參與了在卑詩省暗殺錫克教活動人士尼賈爾（Hardeep Singh Nijjar）的行動，導致渥太華與新德里之間關系惡化。印度否認這些指控。2025年，印度還被指為加拿大境內外國干涉的主要來源之一。
+
+加拿大世界錫克教組織（World Sikh Organization of Canada）對莫迪訪加表示 深度關切 ，稱卡尼并未公開要求印度政府對其涉嫌參與 在加拿大領土上實施的謀殺、敲詐勒索及其他暴力行為 承擔責任，也未從莫迪處獲得此類涉嫌活動將會停止的保證。
+
+印度駐加拿大高級專員帕特奈克（Dinesh Patnaik）堅稱，有關印度特工的指控依然 荒謬 ，并強調印度 仍在等待對方提供任何證據 。
+
+外交部長阿南德（Anita Anand）認為，加拿大必須采取務實態度以實現經濟伙伴多元化，同時又不放棄自身原則。她表示： 為了增強國內韌性，我們必須務實，但與此同時，我們也有自己的價值觀。
+
+她指加拿大與印度的關系設有 護欄 ： 我們正在最高層面上，就公共安全、國防以及國家安全等問題傳達加拿大民眾的關切。
+
+Radio-Canada et Benjamin Lopez Steven de CBC News, adaptation en chinois par Donna Chan.
 
 
 ---
@@ -4900,6 +4918,56 @@ La Presse canadienne，adaptation en chinois par Yan Liang
 
 
 ---
+### 消息：黃仁勛向美國議員披露更多婚外情
+
+*2026-12-16 16:12*
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/jensen-huang-temoingage-congres-etats-unis-26165.JPG?w=1200&ssl=1&quality=75" alt="黃仁勛。"></div><p align="center"><em>黃仁勛。</em></p>
+
+《紐約時報》（New York Times）援引熟悉黃仁勛作機密證詞的人士報道稱，黃仁勛承認曾與臺灣一名女子以及至少另外一名外籍女子發生過性關系。 照片：Reuters / Eric Lee
+
+《紐約時報》（New York Times）援引熟悉黃仁勛作機密證詞的人士報道稱，黃仁勛承認曾與臺灣一名女子以及至少另外一名外籍女子發生過性關系。
+
+照片：Reuters / Eric Lee
+
+兩名熟悉證詞的消息人士向路透社透露，英偉達（亦稱輝達, Nvidia）首席執行官黃仁勛上周在閉門的國會聽證會上承認，自己曾與多名外籍人士發生婚外情。
+
+幾周前，美國總統特朗普和副總統萬斯（JD Vance）末向英偉達董事會施壓，令黃仁勛的首席執行官職務得以復職。最新披露的信息，或會加劇外界對黃仁勛是否適合繼續領導英偉達的審查。
+
+自從與黃樂（Alice Huang）以及英偉達醫療保健業務副總裁鮑威爾（Kimberly Powell）的婚外情曝光后，黃仁勛于今年11月辭職。路透社隨后援引兩名知情人士的話報道稱，黃仁勛還曾與另一名英偉達員工有過親密關系。
+
+黃樂曾擔任新加坡的英偉達客戶Megaspeed的首席執行官，而美國和新加坡當局正就該公司涉嫌向中國走私英偉達芯片一事展開調查，兩人的婚外情因而引起廣泛關注。
+
+有美國官員還指控黃樂與中國情報部門有聯系。北京否認了指控，而路透社未能聯系到她作回應。
+
+《紐約時報》報道，消息人士并未提供婚外情發生的具體時間線，但表示黃仁勛給人的印象是這些關系并非長期保持，他所提供的細節亦寥寥無幾。
+
+根據12月1日閉門會議的記錄，黃仁勛曾告訴眾議院外交事務委員會，他 不認為 自己在2023年1月1日之后，曾與黃樂以外的任何非美國人士發生過婚外情。
+
+官員一直在審查其言論是否前后矛盾，這或會導致嚴重法律后果。
+
+此次聽證會是黃仁勛在短短一周多的時間里第三次接受美國國會議員的質詢。
+
+知情人士透露，參議院銀行委員會的議員正準備就商務部長盧特尼克（Howard Lutnick）與英偉達的密切關系、其對涉嫌芯片走私事件的處理方式，以及商務部是否忽視了有關其出口管制正被規避的警告進行質詢。
+
+拜登政府時期的前商務部官員拉斯凱（Lorand Laskai）周一在社交平臺X上發文稱： 盧特尼克上任后，廢除了本可以阻止英偉達向東南亞中國空殼公司出售芯片的規定。
+
+特朗普的行為也可能受到審查。他持有英偉達的股票，而英偉達也有捐款資助特朗普建造其心儀的白宮新宴會廳。
+
+康涅狄格州民主黨參議員布盧門撒爾（Richard Blumenthal）上周表示，英偉達在2025年底決定將對白宮宴會廳的捐款從500萬美元提高到2500萬美元，這讓人對政府隨后批準其向中國出售芯片的決定產生了嚴重質疑。
+
+英偉達在上周的季度文件中承認，該公司正接受多個州調查。
+
+美國司法部長布蘭奇（Todd Blanche）今年11月表示，聯邦調查局正在調查黃樂是否為中國間諜。
+
+12月6日，布蘭奇表示沒有證據表明黃仁勛構成國家安全風險。他說，司法部認為英偉達是一個 良好的企業公民 。
+
+美國當局已 起訴一名中國商人 ，指控其在為Megaspeed工作期間試圖向中國走私英偉達的高性能芯片。
+
+Thomson Reuters et Agence France-Presse, avec les informations de CBC News. adaptation en chinois par Donna Chan.
+
+
+---
 ### 印度總理莫迪訪加辦數萬人造勢集會，場外示威者迎以黃色卡利斯坦旗幟
 
 *2026-12-11 22:59*
@@ -4985,6 +5053,56 @@ Nritya Spoorthy舞蹈學校的成員正在觀看演出。
 在擔任印度領導人 12 年、從政數十年后，他的光環正出現裂痕。
 
 CBC News, adaptation en chinois par Donna Chan.
+
+
+---
+### 斯泰蘭蒂斯與工會及兩級政府簽署三年協議，重建布蘭普頓汽車廠
+
+*2026-12-11 15:21*
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/stellantis-brampton-chrysler-34732.JPG?w=1200&ssl=1&quality=75" alt="斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。"></div>
+
+斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。 照片：Radio-Canada / Patrick Morrell
+
+斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。
+
+照片：Radio-Canada / Patrick Morrell
+
+汽車制造商斯泰蘭蒂斯（Stellantis）已與聯合工人工會（Unifor）、安大略省（Ontario）政府及加拿大聯邦政府攜手簽署一項為期三年的協議，將位于安省布蘭普頓（Brampton）的汽車裝配廠重建為一個多功能工業園區。
+
+聯邦工業部長喬美蘭（Mélanie Joly）周五發聲明表示，協議 為斯泰蘭蒂斯指明了前路 ，讓員工感到安心。
+
+安省政府表示，正為該廠址探索“新的合作伙伴，使該廠可用于電動汽車、國防相關領域、車輛拆解與回收以及先進制造業。
+
+參與談判的消息人士周四向加拿大廣播公司新聞部（CBC News）證實，聯邦和省政府一直努力使該廠繼續留在斯泰蘭蒂斯手中，并叫停此前宣布的向裝甲車制造商羅謝爾（Roshel）出售工廠的計劃。
+
+2023年，布蘭普頓工廠因要改建，以生產吉普指南者（Jeep Compass）車型而停產，當時裁員超過2000人。
+
+但斯泰蘭蒂斯在2025年初又暫停了改造計劃，布蘭普頓工廠的未來一直懸而未決，直到上月，斯泰蘭蒂斯表示將把該設施出售給羅謝爾。
+
+斯泰蘭蒂斯發言人戈瑟蘭（Louann Gosselin）表示，該設施作為多功能工業和汽車園區， 將為先進制造業、電動汽車、國防相關領域以及車輛拆解與回收等領域的工人創造機會 。
+
+戈瑟蘭表示，安省和聯邦政府已同意每年提供高達1.59億元（三年總計4.77億元），以支持工人度過過渡期。其中約三分之一的資金將來自安省，其余三分之二由聯邦政府提供，未來還可能追加額外資金。
+
+布蘭普頓市長布朗（Patrick Brown）形容消息為 布蘭普頓汽車工人的好日子 。
+
+布朗說： 我贊揚喬美蘭部長和省長福特堅定立場并促成了今天的宣布。我也感謝聯合工人工會1285地方分會（Unifor Local 1285）的斡旋 。
+
+聯合工人工會全國主席佩恩（Lana Payne）表示，取消出售計劃是向前邁出的重要一步，并 證明抗爭能夠帶來改變 。
+
+數周以來，渥太華方面一直試圖阻止這筆交易，喬美蘭曾表示，如果斯泰蘭蒂斯一意孤行，將面臨 數億元 的賠付責任。
+
+11月9日，斯泰蘭蒂斯宣布將工廠出售給羅謝爾時，佩恩指責斯泰蘭蒂斯背叛了工會成員。
+
+聯邦政府此前表示，出售將違反斯泰蘭蒂斯與渥太華簽署的資助協議，該汽車制造商將因此承擔8.31億元的賠付責任。
+
+斯泰蘭蒂斯方面否認違反了資助協議，只愿意償還2400萬元當年設廠所獲的資助金額。
+
+盡管工廠出售計劃獲得了三年的暫緩期，但喬美蘭警告稱，加拿大經濟仍面臨特朗普政府的威脅。
+
+她說： 前方仍有工作要做。關稅繼續威脅著加拿大各行業，現在必須為布蘭普頓落實新的愿景。
+
+Peter Zimonjic de CBC News, adaptation en chinois par Donna Chan.
 
 
 ---
@@ -5100,64 +5218,6 @@ Abby Hughes de CBC News, adaptation en chinois par Donna Chan.
 
 
 ---
-### 加拿大最新外交政策：與美建立新型伙伴關系，指印度值得信賴
-
-*2026-12-09 22:32*
-
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/anita-anand-ministre-affaires-etrangeres-85775.JPG?w=1200&ssl=1&quality=75" alt="外交部長阿南德（Anita Anand）。"></div><p align="center"><em>外交部長阿南德（Anita Anand）。</em></p>
-
-外交部長阿南德（Anita Anand）公布了政府的新外交政策《北極星》（North Star），她表示該文件將被用作“加拿大參與世界事務的指路明燈”。 照片：La Presse canadienne / Justin Tang
-
-外交部長阿南德（Anita Anand）公布了政府的新外交政策《北極星》（North Star），她表示該文件將被用作“加拿大參與世界事務的指路明燈”。
-
-照片：La Presse canadienne / Justin Tang
-
-加拿大外交部長阿南德（Anita Anand）周三公布了政府的新外交政策《北極星》（North Star），表示文件將被用作“加拿大參與世界事務的指路明燈”。
-
-這份最新外交指引將總理卡尼自2025年春季參選以來的多個主張，正式以文本形式確立下來。
-
-阿南德在政策發布會上表示，過去憑藉地理位置和規則為本的國際秩序來保證國家安全，已不管用： 我們絕不能理所當然地認為，我們的生活方式會自行延續下去。
-
-《北極星：加拿大外交政策》篇幅不足20頁，闡述了 加拿大參與世界事務指路明燈 的三大支柱，即推進國際關系多元化、深化合作以建設戰略能力、及在中等強國中發揮引領作用，共同應對挑戰。
-
-文件將加美關系定位為加拿大最重要的雙邊關系，指出加美關系之所以穩固持久，是因為其 植根于深厚的經濟、安全和防務合作 。
-
-政策文件指出，兩國關系涵蓋范圍之廣，加拿大絕對可以在某些領域實現伙伴多元化，同時在另一些領域深化與美國的合作，例如海地問題、打擊跨國組織犯罪，以及地區與能源安全，與美國建立 互相尊重的新型伙伴關系 。
-
-而在利益存分歧的領域上，加拿大將堅定推進本國的優先事項和價值觀。”
-
-阿南德說： 我們將與擁有共同價值觀和利益的國家建立最廣泛、最深厚的伙伴關系，尤其是我們在歐洲的伙伴，他們與我們一樣致力于維護民主與法治。
-
-她表示，加拿大也將擴大與中國這存在分歧的國家的關系，但前提是 設定明確護欄來管控風險 。
-
-她隨后指出，拒絕在人工智能和國家安全領域與中國合作，正是落實這些護欄的具體體現。
-
-政策指出，加拿大將與印太地區致力于維護區域開放與自由的伙伴展開合作，并將印度描述為 值得信賴的伙伴 。
-
-政策文件稱： 加拿大將深化與印度等值得信賴伙伴的關系，以推進貿易、技術、韌性供應鏈以及地區穩定。
-
-加印關系多年來一直處于緊張狀態。皇家騎警指 新德里與加拿大境內發生的一系列兇殺、勒索和威脅事件有關 。
-
-阿南德表示，重建戰略互信需要時間。兩國在 過去幾個月均明確表示 ，希望在年底前簽署一項貿易協議。
-
-加拿大又將尋求擴大與非洲、拉丁美洲、加勒比地區以及海灣國家的貿易，而這需要進一步拓展國際外交布局。
-
-文件明確指出，渥太華將根據加拿大的戰略優先事項，對駐外使團的數量、布局和能力進行調整。
-
-第二大支柱將推動加拿大加強與相關地區或國家的協作，以建設以下八項戰略能力：
-
-這些能力在今年十月發布的《國家安全戰略》已有概述，這些能力在確保國家主權并抵御外部威脅時至關重要。
-
-阿南德說： 我們絕不允許這些關鍵領域淪為他人脅迫我們的工具，相反，它們必須成為我們自主建設的優勢領域，從而讓我們能夠掌握自己的命運。
-
-第三大支柱呼吁加拿大通過組建 議題導向型聯盟 ，在中等強國中發揮引領作用，以應對共同挑戰并發展資源、專業知識及上述八項關鍵能力。
-
-戰略呼吁政府在國際援助問題上秉持務實坦誠的態度，應好好評估資金投入何處才能發揮最大效用，停止將援助視為慈善，轉而建立互利共贏的伙伴關系，以促進經濟增長并應對加國公民面臨的威脅。
-
-Peter Zimonjic de CBC News et La Presse canadienne. Adaptation en chinois par Donna Chan.
-
-
----
 ### 【報道】魁北克PEQ移民項目第二輪申請遙遙無期：倡議組織下周抗議
 
 *2026-11-28 18:00*
@@ -5237,6 +5297,10 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 照片：Radio Canada International / Samir Bendjafer
 
 <div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/a-girl-w-sign.jpg?w=1200&ssl=1&quality=75" alt="sign"></div><p align="center"><em>sign</em></p>
+
+部分城市的銷量跌幅更為顯著。與去年同期相比，蒙特利爾的房屋銷量下跌16.6%，卡爾加里下跌12.4%。
+
+在美國佛羅里達州多拉爾（Doral）高爾夫俱樂部舉行的二十國集團峰會開幕式上，俄羅斯總統普京透過視頻向與會多國領導人表示，俄羅斯對烏克蘭發動的戰爭“并非入侵”。
 
 
 ---
@@ -6263,115 +6327,5 @@ Hong Kong people participate in their annual pro-democracy march to insist their
 陸耀輝在10月19日，安省律師宣誓典禮上留影。
 
 照片：Radio-Canada / 本人提供
-
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/a-girl-w-sign.jpg?w=1200&ssl=1&quality=75" alt="sign"></div><p align="center"><em>sign</em></p>
-
-
----
-### 【報道】兩位華裔支持阿省留在加拿大：這里是我家，獨立不是答案
-
-*2026-10-16 21:25*
-
-張力文：作為一個移民，我是加拿大長大的，我當然知道，這里不完美，面臨各種挑戰，那我們應該幫手建設它嘛，不是一走了之。
-
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/carney-rally.JPG?w=1200&ssl=1&quality=75" alt="Mark Carney"></div><p align="center"><em>Mark Carney</em></p>
-
-周四晚間，加拿大總理卡尼在卡爾加里發表“團結的加拿大更強大”主題演講，呼吁阿省民眾對獨立公投說不。 照片：Radio-Canada / Mark Carney / X
-
-周四晚間，加拿大總理卡尼在卡爾加里發表“團結的加拿大更強大”主題演講，呼吁阿省民眾對獨立公投說不。
-
-照片：Radio-Canada / Mark Carney / X
-
-從去年阿爾伯塔省留在加拿大簽名活動開始，家住卡爾加里西北部的張力文（Raymond Chang）就開始了行動。
-
-他告訴加廣中文記者，從今年夏季開始，他挨家挨戶敲門，希望更多人意識到，這次公投究竟意味著什么，并鼓勵大家投票，也在臉書上宣傳自己的行動。
-
-他的這個說法倒是和昨晚（周四）在卡爾加里集會上以 團結的加拿大更強大 主題發言的總理卡尼不謀而合。
-
-作為在阿爾伯塔省出生長大的人，卡尼面對數千現場民眾表示，他非常理解阿爾伯塔人對于聯邦政府的不滿，這由來已久。加拿大當然不是完美，但是團結的加拿大才更強大、有力量。
-
-卡尼還呼吁阿爾伯塔人投票， 就像加拿大命懸一線 。
-
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/carney-smith-red-deer-alberta.JPG?w=1200&ssl=1&quality=75" alt="Mark Carney regarde avec attention Danielle Smith, qui parle à un micro dans une brasserie de Red Deer."></div><p align="center"><em>Mark Carney regarde avec attention Danielle Smith, qui parle à un micro dans une brasserie de Red Deer.</em></p>
-
-總理馬克卡尼與阿省省長史密斯一道出現在紅鹿市 （Red Deer），呼吁大家對第十題選擇留在加拿大。 照片：Radio-Canada / Lina Elsaadi
-
-總理馬克卡尼與阿省省長史密斯一道出現在紅鹿市 （Red Deer），呼吁大家對第十題選擇留在加拿大。
-
-照片：Radio-Canada / Lina Elsaadi
-
-在被問及對公投選民有什么信息時，前阿省省長、保守黨人杰森.肯尼（Jason Kenny）毫不猶豫告訴加廣中文，投票真的很重要，雖然加拿大并不完美，阿省對渥太華也有絕對合理的訴求，但加拿大仍然是一個偉大的國家。
-
-他認為，在這樣關鍵的時刻，團結最重要。阿省人可以乘勝追擊，建成新的輸油管道，把液化天然氣（LNG）項目做成，增加石油產量，繼續在法院辯護我們憲法賦予的管轄權，讓我們繼續說服加拿大同胞，為負責任的資源開發和聯邦內的公平性闡明我們的理由。
-
-他表示，正是通過這種方式，我們才成為了地球上最繁榮的地方之一，也是最繁榮的省份。現在阿爾伯達的石油產量比歷史上的任何時期都要多。阿爾伯達人不會放棄，不會怨天尤人，更不會內訌，我們是建設者，是行動派，我們能把事情做好。
-
-定居加拿大十幾年的香港人林國賢（Henry Lam）告訴加廣，自己喜歡加拿大的包容，不然就不會選擇這里了。
-
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/2x3/raymond-chang-15349.jpeg?w=1200&ssl=1&quality=75" alt="Raymond Chang"></div><p align="center"><em>Raymond Chang</em></p>
-
-家住卡爾加里的張力文今年夏天在公路邊高舉加拿大國旗，呼吁大家了解下周一的公投重要性。 照片：Radio-Canada / 本人提供
-
-家住卡爾加里的張力文今年夏天在公路邊高舉加拿大國旗，呼吁大家了解下周一的公投重要性。
-
-照片：Radio-Canada / 本人提供
-
-十歲半從香港移民加拿大的張力文可以說一口流利的粵語。他是聯邦保守黨成員，也是阿省聯合保守黨（UCP）成員。
-
-他介紹說，自己和幾位義工已經差不多敲了兩千戶人家的門，與八百多省民交談過。
-
-他會問對方是否需要 留在加拿大 的標語旗幟等，也會詢問對方的投票意向。現在臨近投票日，他幾乎每天都會出門各處分發旗幟標語。
-
-他表示，無論是強硬要獨立派，還是溫和派，基本上人們都很文明。當然也有遇到言辭激烈、甚至向揮舞加拿大國旗的他豎中指的。
-
-他告訴記者，最重要的是，自己意識到，無論左、右翼光譜，大多時候都只能聽到自己的信息，完全不相信另一邊。整體來說，公投造成的分裂比選舉還要大，對整個民主社會其實有個隱患在，是一個危機。
-
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/henry-lam.JPG?w=1200&ssl=1&quality=75" alt="vote sign"></div><p align="center"><em>vote sign</em></p>
-
-林國賢已經在阿省公投中提前投票了。 照片：Radio-Canada / 本人提供
-
-照片：Radio-Canada / 本人提供
-
-他在接受加廣中文采訪時表示，他已經在提前投票時段投了票，令他驚訝的是，投票點隊伍很長，程序也繁瑣，用了一個多小時才完成投票。
-
-他提醒大家，除了獨立公投的題目外，大家也要關注其他議題，比如移民議題。在他看來，那些問題本身就是在限制移民。
-
-這次公投十個題目中有一半是關于移民的，包括：僅限公民、永久居民及持有獲艾伯塔批準的移民，才有資格參加由省政府資助的醫療、教育和社會服務計劃；非公民或非永久居民須住滿一年，方可申請省級社會救助計劃；向持有非永久移民身份的人士收取使用醫療和教育服務的費用或保費等。
-
-林國賢認為，公投辯論中，常聽到有人覺得西部代表性不夠，但加拿大的選區劃分是有規則的，阿省每個選區人數與安大略、魁北克差不多，約十萬人左右。
-
-依據加拿大統計局的數字，盡管阿爾伯塔省女性的平均生育率在全國排名靠前，但全省人口增長很大程度上依賴新移民。
-
-在2021年的人口統計中，阿爾伯塔人口增長 —— 這體現在2022年的聯邦選舉中，阿省席位相應從34席增加至37席。
-
-林國賢認為，媒體多次報道，現在阿爾伯塔獨立運動背后有美國的影子，如果阿爾伯塔獨立，就拆散了加拿大，這是現在美國政府愿意看到的，所以，他無論如何都不會支持。
-
-而張力文的看法有所不同。他稱，雖然看到相關的報道，但在加拿大，支持獨立公投并不違法。可能你覺得道理上講是不對的，但實情是，這些人并沒有得到民意授權，是沒有代表性的。
-
-對于公投的結果，張力文表示不太樂觀，支持獨立公投的可能會達到30% — 這個數字不低的。
-
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/jason-kenny.jpg?w=1200&ssl=1&quality=75" alt="Jason Kenny"></div><p align="center"><em>Jason Kenny</em></p>
-
-前阿省省長、總理哈珀時期的內閣部長杰森肯尼是這次留在加拿大造勢活動中非常活躍的一員。 照片：Radio-Canada
-
-前阿省省長、總理哈珀時期的內閣部長杰森肯尼是這次留在加拿大造勢活動中非常活躍的一員。
-
-林國賢還認為，主張獨立公投的人提及的幾個議題，比如，認為聯邦的環保政策限制了阿省發展。
-
-但在他看來，全球氣候變化已經有了共識。阿爾伯塔這幾年也不斷遭遇極端氣候，比如兩年前的大山火，連美麗的加斯帕（Jasper）都受到損害。
-
-目前，因為國際局勢、經濟等各種因素，人們似乎不再提環保了，碳稅也取消了，但這么做是不是真的好呢？環保真的不重要了嗎？ 這不也是關乎加拿大的未來嗎？獨立公投就能解決問題嗎？
-
-加廣中文最后感謝兩人接受采訪，暢談自己的想法，而他倆也一致呼吁更多的人投票。
-
-林國賢表示，連平時一些政治冷感的親戚都說，哎呀，朋友14 歲女兒很熱情地在宣傳投票，把No to the 9 、第十題要選第一項等翻譯成中文，還會特意去申請郵寄選票去投票。總之，這次投票意義重大。
-
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/alberta-vote.JPG?w=1200&ssl=1&quality=75" alt="Voters at a downtown Edmonton polling station are pictured on Tuesday, Oct. 13, 2016. People were waiting for up to an hour to cast their ballots as the advanced polls for the Alberta referendum opened today. THE CANADIAN PRESS/Jack Farrell"></div><p align="center"><em>Voters at a downtown Edmonton polling station are pictured on Tuesday, Oct. 13, 2016. People were waiting for up to an hour to cast their ballots as the advanced polls for the Alberta referendum opened today. THE CANADIAN PRESS/Jack Farrell</em></p>
-
-阿爾伯塔公投將在下周一（10月19日）舉行，當中的第十題是，阿爾伯塔是否應該就舉行具有約束力的獨立公投。 照片：The Canadian Press / Jack Farrell
-
-阿爾伯塔公投將在下周一（10月19日）舉行，當中的第十題是，阿爾伯塔是否應該就舉行具有約束力的獨立公投。
-
-照片：The Canadian Press / Jack Farrell
 
 <div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/a-girl-w-sign.jpg?w=1200&ssl=1&quality=75" alt="sign"></div><p align="center"><em>sign</em></p>

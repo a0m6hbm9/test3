@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.zaobao.com.sg/</id>
   <title>聯合早報（新報業媒體信託 SPH Media）</title>
-  <updated>2026-12-16T23:14:50+08:00</updated>
+  <updated>2026-12-17T00:10:51+08:00</updated>
   <author>
     <name>聯合早報（新報業媒體信託 SPH Media）</name>
   </author>
@@ -13,7 +13,7 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/singapore/story20261216-10163371</id>
     <title>本地30天内拦截2200万次网安威胁 制造业漏洞多成攻击目标</title>
-    <updated>2026-12-16T23:14:50+08:00</updated>
+    <updated>2026-12-16T15:14:50+00:00</updated>
     <author>
       <name>周岳翔</name>
     </author>
@@ -71,7 +71,7 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/singapore/story20261216-10164689</id>
     <title>Parking.sg资料外泄前已发现相关漏洞 修复后未排查其他功能</title>
-    <updated>2026-12-16T14:28:49+00:00</updated>
+    <updated>2026-12-16T16:12:19.907886+00:00</updated>
     <author>
       <name>林煇智</name>
     </author>
@@ -86,6 +86,8 @@
 <p>科技部12月14日通报，管理Parking.sg停车事务的内部门户遭入侵，4万7820条停车记录等信息外泄。
 </p>
 <p>12月12日中午12时41分，团队收到有人试探Parking.sg系统的警报。值班工程师查看记录，发现对方只取得公开的 停车场 资料，于是把行为视为例行网络扫描，关闭警报。当天晚上7时47分，入侵者成功登录，获取非公开的停车记录。
+</p>
+<p align="center"><img loading="lazy" src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/5b48ecf1e5d85ff7be7d5797c9b2e77365d55528e2932c35e6816e7236052d30?w=1200&ssl=1&quality=75"/>
 </p>
 <p>当局解释，入侵者取得停车记录，是因为系统存在两处疏漏。内部门户原本只供政府机构人员使用，但其实系统存在允许通过电邮发送一次性验证码就能登录的设置。这个原本应该关闭的设置，让入侵者得以自行注册账号并登录。
 </p>
@@ -585,9 +587,183 @@
     <published>2026-12-16T18:32:15+08:00</published>
   </entry>
   <entry>
+    <id>https://www.zaobao.com.sg/news/china/story20261216-10165446</id>
+    <title>国民党选后陷内忧 郑丽文卢秀燕密会强调“绝不会被外界见缝插针”</title>
+    <updated>2026-12-16T23:50:11+08:00</updated>
+    <author>
+      <name>庄慧良</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img alt="中国国民党主席郑丽文星期三（12月16日）与台中市长卢秀燕会面。图为两人5月7日一起吃牛肉面时合影。 （取自郑丽文脸书）" loading="lazy" src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/9a78affe37612c8919eccdfc7d15dd227293c334aa46582281bc46637431fa2c?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>中国国民党主席郑丽文星期三（12月16日）与台中市长卢秀燕会面。图为两人5月7日一起吃牛肉面时合影。 （取自郑丽文脸书）</em>
+</p>
+<p>台湾在野的中国国民党在“九合一”地方选举失利后，党内检讨声浪不断，主席郑丽文星期三（12月16日）与党内要角、台中市长卢秀燕会面，但双方均未透露是否就下来的立委改选或2028年大选达成任何共识。
+</p>
+<p>郑丽文连日走访地方党部，对“九合一”选举失利进行检讨，迄今未有定论，党内“倒郑”传言不断，党籍立委也对立委改选和2028年大选忧心忡忡。
+</p>
+<p>郑丽文星期三在中常会后，前往台中与卢秀燕会面。卢秀燕在50分钟闭门会议后比大拇指强调，“同志相见很愉快，大家互相加油打气”，但未透露会谈内容。郑丽文未受访便驱车离去。
+</p>
+<p>台中市副市长郑照新会后转述称，两人见面气氛融洽、彼此加油打气，面对败选后党内同志产生的焦虑、纷扰与流言蜚语，两人在临别时牵着彼此的手，相互期许一定要站稳脚步、彼此支持，强调国民党一定会团结一致，“绝不会被外界见缝插针”。
+</p>
+<p>本月下旬全台各地的议会即将改选正副议长，县市长选举后也有八席立委将展开补选。郑丽文和卢秀燕对于用什么程序找出最有希望获胜的人选，以及地方选举过程中出现一些疑似司法不公现象等，交换了意见。
+</p>
+<p align="center"><img alt="下午察：“燕子”挂帅2028年挑战赖清德？" loading="lazy" src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/2502559c5fc7a6216488dba252475fe63ff0351d067114f2dc5e905c4b026b99?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>下午察：“燕子”挂帅2028年挑战赖清德？</em>
+</p>
+<p align="center"><img alt="台媒：郑丽文将抵押房产支付党工12月薪资" loading="lazy" src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/274042310f5866dabc25efa775a86edc2a2b63d45e612f697f43074da3aa2988?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>台媒：郑丽文将抵押房产支付党工12月薪资</em>
+</p>
+<p>卢秀燕将于本月25日卸任，郑照新星期二（15日）告诉媒体，卢秀燕近期正积极拜会各方重要人士，希望凝聚共识、避免内斗，之后再思考如何提振士气； 她也会与包括立法院长韩国瑜等人见面，商讨2028年大局 。
+</p>
+<p>国民党立法院党团星期三举行“九合一”选举后的首次党团大会，提出“台湾必须赢”的声明，强调2028年必须实现政党轮替、推动国民党和民众党合作，并要求国民党在2027年3月中旬前完成总统候选人提名，同时赋予总统参选人组队权，获提名后决定不分区立委名单及排序，让总统大选与立委选举目标和步调一致。
+</p>
+<p>国民党文传会主委陈以信当晚回应说，对于凝聚党内共识、促进在野合作，党中央始终秉持开放、诚恳的态度。不过，总统候选人的产生有必要的民主程序，也要让所有有志承担的同志都有公平参与、充分准备的机会，并依党章完成提名程序。
+</p>
+<p>关于总统候选人与党中央的权责分配，以及不分区立法委员的提名权限，陈以信强调，国民党是具有完整组织制度的民主政党，一切应回归党章及相关规章。总统候选人对国政团队及立法院布局的意见，自然应受到充分尊重；若有调整现行制度的必要，也应循党内民主程序办理。
+</p>
+<p>郑丽文稍早前在中常会上说，中常会决定征召杨镇浯参加金门立委补选，其他选区立委补选除了国民党从政同志外，也要普遍征询在地无党籍和民众党在内的友党人士意见，并予以“尊重且协调”。
+</p>
+<p>不过，民众党主席黄国昌和创党主席柯文哲近日则多次抱怨，国民党败选后毫无音讯，质问“到底谁是国民党的窗口？ ”
+</p>
+<p>另一方面，TVBS民调中心星期三公布最新政治人物声望与满意度调查，在调查的13位政治人物中，新北市长侯友宜满意度最高，达到66％，高雄市长陈其迈和前总统蔡英文以57％和53％分居二三名。卢秀燕的满意度为39％，从上次的第一降至第九；首次列入调查的郑丽文，以20％满意度垫底。
+</p>]]></content>
+    <link href="https://www.zaobao.com.sg/news/china/story20261216-10165446"/>
+    <summary>台湾在野的中国国民党在“九合一”地方选举失利后，党内检讨声浪不断，主席郑丽文星期三（12月16日）与党内要角、台中市长卢秀燕会面，但双方均未透露是否就下来的立委改选或2028年大选达成任何共识。</summary>
+    <category term="郑丽文"/>
+    <category term="卢秀燕"/>
+    <category term="九合一选举"/>
+    <category term="国民党"/>
+    <published>2026-12-16T23:50:11+08:00</published>
+  </entry>
+  <entry>
+    <id>https://www.zaobao.com.sg/news/china/story20261216-10163683</id>
+    <title>哈尔滨濒死病猪再引中国食安担忧 报道被删加剧信任危机</title>
+    <updated>2026-12-16T23:32:51+08:00</updated>
+    <author>
+      <name>刘柳</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img alt="黑龙江省会哈尔滨被曝宰杀大量濒死病猪并销往多地，在中国掀起新一轮食品安全危机。图为北京一个市场内的猪肉摊，摄于今年4月。 （海峡时报档案照）" loading="lazy" src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/f74f62beae864711709acbf49f3d0aa125b051600eebf05568d8959b233ca4c1?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>黑龙江省会哈尔滨被曝宰杀大量濒死病猪并销往多地，在中国掀起新一轮食品安全危机。图为北京一个市场内的猪肉摊，摄于今年4月。 （海峡时报档案照）</em>
+</p>
+<p>黑龙江省会哈尔滨被曝宰杀大量濒死病猪并销往多地，在中国社会掀起新一轮食品安全危机。随着原报道和官媒评论本周相继被删，民众的担忧和不满情绪进一步升级。
+</p>
+<p>分析认为，事件本身反映监管体系失灵，删稿不仅无法消解公众疑虑，反而引发更多猜测，让食安信任危机叠加政务信任危机。
+</p>
+<p>澎湃新闻上星期五（12月11日）发布题为《追踪濒死病猪宰销产业链》的报道，披露哈尔滨猪贩低价收购濒死病猪，通过佩戴未经登记的假耳标等方式，将病猪送入定点屠宰企业宰割，并与正常猪肉混合装箱后流入当地市场，还跨省销往吉林、山东等地。
+</p>
+<p>媒体披露的监控画面显示，大批问题生猪瘦得皮包骨，部分肢体僵硬，有的通体呈异常紫红或深红，表皮则布满红斑或疮痂，有的腹部还鼓起巨大肉瘤。
+</p>
+<p>涉事屠宰企业之一哈尔滨福润食品有限公司，今年3月刚入选当地农业产业化重点龙头企业名单。
+</p>
+<p align="center"><img alt="下午察：中国食安问题连环爆" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4f928e07ea8dd107c6839cbe33860e02314245c7968c8f3884c80f8b8f4a423a&q=75"/>
+</p>
+<p align="center"><em>下午察：中国食安问题连环爆</em>
+</p>
+<p>事件曝光后引发中国社会广泛关注。哈尔滨官方上星期六（12日）通报，当地已成立联合调查组，连夜开展调查取证，现已控制相关责任人并查封有关现场，案件正在深入调查中，将根据调查结果依法依规严肃处理。
+</p>
+<p>不过，澎湃新闻原报道随后被删，引发舆论质疑当地政府向媒体施压。不少网民关注问题猪肉的具体流向，也有人批评有关部门监管不力。
+</p>
+<p>还有网民以 今年河北张家口发生的“甲醛白菜” 和 福建漳州“泡药杨梅” 事件，以及2024年的煤油罐车混装食用油事件为例，指食安问题屡屡靠媒体曝光，官方事后信息披露并不透明。
+</p>
+<p>大批网民也涌入哈尔滨知名红肠品牌直播间询问猪肉来源，“你的肉有没有问题”“等等再买”“不敢吃了”等留言刷屏评论区。
+</p>
+<p>哈尔滨红肠是当地具代表性的传统肉制品，也是城市特色食品之一。黑龙江官媒《黑龙江日报》去年引述省工信厅食品工业处介绍，哈尔滨有60余家红肠企业，年收入近百亿元人民币（约19.4亿新元）。
+</p>
+<p>江苏官媒《新华日报》星期二（15日）刊文，对濒死病猪暴露出的监管问题提出“四问”。中国媒体人胡锡进对此点评：“一家外地省级党报如此发声并不多见，折射出事情影响面之大、全国公众关切之深。”
+</p>
+<p>北京市京都律师事务所律师林斐然向《联合早报》指出，病猪事件说明当地常态化风险监测和预警机制失效，相关部门可能出于保经济就业等考量，对本地企业违法行为存在“捂盖子”倾向。
+</p>
+<p>他认为，当地“重舆情管控、轻问题解决的惯性思维，会进一步损害地方政府公信力”。
+</p>
+<p>广东维强律师事务所律师王钧受访时指出，要有效解决食安问题，必须开展一场大范围行动，但有关部门或认为此举容易影响社会稳定而顾虑重重。
+</p>
+<p>中国舆情学者燕志华分析，删稿带来的“次生灾害”会引发民众另一种愤怒，产生更多不信任感，“这是落后的舆情治理思维所致，好比想要灭火，却往上泼了一桶汽油”。
+</p>
+<p>传播学者魏武挥同样认为，删稿只会加重民众的怀疑和不信任，并产生合理猜测：（病猪事件）肯定不只是个小问题。
+</p>
+<p>林斐然研判，事件后续会出现合规养殖户为违法企业买单的错杀效应，但长远看，信任危机会推动当地肉类产业转型，官方也会全面收紧监管力度，“这也是良币驱逐劣币的过程”。
+</p>]]></content>
+    <link href="https://www.zaobao.com.sg/news/china/story20261216-10163683"/>
+    <summary>黑龙江省会哈尔滨被曝宰杀大量濒死病猪并销往多地，在中国社会掀起新一轮食品安全危机。随着原报道和官媒评论本周相继被删，民众的担忧和不满情绪进一步升级。</summary>
+    <category term="食品安全"/>
+    <category term="猪肉"/>
+    <category term="哈尔滨"/>
+    <category term="黑龙江"/>
+    <category term="食品业"/>
+    <published>2026-12-16T23:32:51+08:00</published>
+  </entry>
+  <entry>
+    <id>https://www.zaobao.com.sg/news/china/story20261216-10163648</id>
+    <title>“习特四会”谈晶片合作释放务实信号 台湾与地区安全成焦点</title>
+    <updated>2026-12-16T23:26:08+08:00</updated>
+    <author>
+      <name>沈泽玮</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img alt="美国总统特朗普（右）与中国国家主席习近平（左）在佛罗里达州迈阿密当地时间12月15日晚，于多拉尔庄园出席晚宴前合影。 （法新社）" loading="lazy" src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/903f49dd4c71c7e255412cd1251e34b4d825a94cc52f494d151b22eb20b3f429?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>美国总统特朗普（右）与中国国家主席习近平（左）在佛罗里达州迈阿密当地时间12月15日晚，于多拉尔庄园出席晚宴前合影。 （法新社）</em>
+</p>
+<p>备受瞩目的“习特四会”在美国迈阿密二十国集团（G20）峰会结束后举行，据中国发布的通稿，双方同意在晶片领域开展合作，美国总统特朗普也表示愿向中国出口更多晶片。不过，晶片合作的具体安排，以及外界关注的贸易休战延期和人工智能（AI）治理议题都未见通稿提及。
+</p>
+<p>受访学者认为，晶片合作是此次会晤值得关注的成果；双方虽未宣布延长贸易休战，但可能已形成避免经贸摩擦全面升级的基本共识。明年的重要挑战是将今年依靠元首外交推动的关系稳定，转化为具有制度保障的长期稳定。
+</p>
+<p>这是中国国家主席习近平与特朗普今年第四次、也是最后一次面对面会晤。随着双方明年可能更多专注内政，会面次数预计将减少，此次会晤释放的政治信号备受关注。
+</p>
+<p>习近平和特朗普于迈阿密当地时间星期二（12月15日）晚，在多拉尔庄园以共进晚餐的形式会面。彭博社引述一名白宫官员透露，晚宴持续约两个半小时。
+</p>
+<p>据新华社发布的通稿，习近平强调双方要坚持建设性战略稳定关系定位不动摇，尊重彼此核心利益和重大关切。特朗普则表示，愿同习近平保持密切交往，并提到美国愿向中国出口更多晶片。
+</p>
+<p align="center"><img alt="G20宣言未提俄乌与伊朗战事 巴西不满遗漏气候议题拒绝支持" loading="lazy" src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/6eb36614d0fb3983fd199a2863cf6b8a6d548638c3b6a2a3ac2b182e128057c2?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>G20宣言未提俄乌与伊朗战事 巴西不满遗漏气候议题拒绝支持</em>
+</p>
+<p align="center"><img alt="杨丹旭：中美G20峰会同场不同调" loading="lazy" src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/42273a4e9269847efe2ee895f38f80bdb3d1a852d26d0af25a7198b808de88db?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>杨丹旭：中美G20峰会同场不同调</em>
+</p>
+<p>通稿也提到，双方同意在晶片领域开展合作，实现互利共赢。在北京关切的台湾问题上，通稿引述特朗普称，“美方对台政策不变，不支持台湾地区领导人的想法和举动”。此外，双方也就日本、朝鲜半岛问题交换意见。
+</p>
+<p>新加坡南洋理工大学副教授骆明辉向《联合早报》分析，此次会晤在G20场边举行，成果有限但符合预期，“不应因没有重大突破而视为失败”，今年中美关系已比去年管控得更好，接下来数周的后续磋商更值得关注。
+</p>
+<p>清华大学战略与安全研究中心副研究员孙成昊认为，双方在晶片这一高度敏感领域明确合作意愿，说明特朗普政府对华科技政策的务实色彩有所增强。不过， 美国国会仍在推动收紧技术限制 ，未来可能出现“部分高端晶片有条件放行，最前沿技术保持严格限制”的局面，合作能否落实取决于美国能否提供稳定、可预期的政策环境。
+</p>
+<p>美国智库大西洋理事会全球中国中心非常驻研究员宋文笛则评估，特朗普关于晶片的表态“更多只是表达一种友好态度，非提供具体政策指引”，特别是考虑到在明年即将履职、由民主党占多数的新一届国会，预计将推出力度更强的晶片管制法案。
+</p>
+<p>在经贸与科技议题上，孙成昊对明年1月10日前延长贸易休战持相对乐观态度，认为中美正形成“元首定方向、团队谈细节”的成熟模式；但全面贸易战风险下降，不代表具体产业和出口管制摩擦会减少。
+</p>
+<p>至于中国发布的消息未提及 特朗普会前最关注的AI“护栏”议题 ，孙成昊评估，中美在治理方式上仍有分歧，下一步应推动事件沟通机制落地。骆明辉也认为，中美双方短期内不太可能在AI治理上作出具体承诺。
+</p>
+<p>在台湾问题上，孙成昊认为，特朗普“不支持台湾地区领导人的想法和举动”的表态带有“警示意味”，是从深圳会晤表示不支持台独，“进一步将表态指向台湾地区领导人”。不过，明年新一届国会履职后，两党议员对台支持仍可能加码，白宫与国会的政策张力值得关注。
+</p>
+<p>宋文笛则指出，特朗普点名台湾领导人的说法似乎有些不寻常，“领导人通常不会把其他领导人逼入进退两难的境地”。他说：“这究竟是中方的表述，还是特朗普本人的原话，仍有待观察。”
+</p>
+<p>截至新加坡时间星期三（16日）晚10时，美国白宫未就中美元首双边晚宴发布消息。
+</p>
+<p>对于中方消息稿专门提及日本和朝鲜半岛问题，宋文笛评估，北京可能在试图将日本、台湾和朝鲜半岛问题纳入同一框架，争取议题间的利益交换。
+</p>
+<p>孙成昊则认为，这反映出中美战略稳定关系正延伸至地区安全层面，中美关系能否保持稳定，在很大程度上也取决于两国如何处理涉及第三方的安全问题。双方既要关注日本涉台动向，也有 维护半岛稳定 的共同利益，避免东北亚热点相互牵动、冲击中美关系全局。
+</p>
+<p>展望明年，孙成昊评估，随着美国国内政治进入新一轮调整期，中美关系最大挑战是如何将依赖元首外交推动的稳定局面，逐步转化为具有制度保障的长期稳定。
+</p>]]></content>
+    <link href="https://www.zaobao.com.sg/news/china/story20261216-10163648"/>
+    <summary>备受瞩目的“习特四会”在美国迈阿密二十国集团（G20）峰会结束后举行，据中国发布的通稿，双方同意在晶片领域开展合作，美国总统特朗普也表示愿向中国出口更多晶片。不过，晶片合作的具体安排，以及外界关注的贸易休战延期和人工智能（AI）治理议题都未见通稿提及。</summary>
+    <category term="中美关系"/>
+    <category term="习近平"/>
+    <category term="特朗普"/>
+    <category term="晶片"/>
+    <category term="芯片"/>
+    <category term="台湾"/>
+    <category term="人工智能"/>
+    <category term="贸易战"/>
+    <published>2026-12-16T23:26:08+08:00</published>
+  </entry>
+  <entry>
     <id>https://www.zaobao.com.sg/news/china/story20261216-10165511</id>
     <title>国民党立院党团要求明年3月中前提名总统候选人</title>
-    <updated>2026-12-16T23:11:12+08:00</updated>
+    <updated>2026-12-16T15:11:12+00:00</updated>
     <author>
       <name>联合早报</name>
     </author>
@@ -706,7 +882,7 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/china/story20261216-10165366</id>
     <title>中国副外长华春莹再度出任外交部新闻发言人</title>
-    <updated>2026-12-16T14:21:11+00:00</updated>
+    <updated>2026-12-16T16:12:19.907886+00:00</updated>
     <author>
       <name>联合早报</name>
     </author>
@@ -718,15 +894,17 @@
 </p>
 <p>中国国务院新闻办公室官网星期三（12月16日）公布《中央国家机关和地方2027年新闻发言人名录》。与2026年的名录相比，外交部新闻发言人名单在毛宁、林剑和郭嘉昆之外，新增华春莹。
 </p>
+<p>最新发言人名录显示，绝大多数国务院部门均设有副部级新闻发言人。除了外交部，教育部、工业和信息化部、民政部、财政部、商务部和交通运输部等部门，也均由副部长担任新闻发言人。
+</p>
 <p>今年56岁的华春莹现任中国外交部党委委员、副部长。她曾在中国外交部欧洲司及欧洲、亚洲地区工作，2012年开始担任外交部新闻司副司长及外交部发言人。
 </p>
 <p>华春莹于2019年7月出任中国外交部新闻司司长，2021年10月出任外交部部长助理，2024年5月升任外交部副部长。她也是继王海容、傅莹之后，中国第三位女性副外长。
 </p>
-<p>去年1月，华春莹卸下兼任已久的外交部新闻司长及发言人职位。同年2月，中国—中东欧国家合作秘书处网站更新信息显示，她已兼任该秘书处秘书长。
-</p>
 <p align="center"><img alt="中国副外长华春莹添新职 兼任涉欧外交相关职务" loading="lazy" src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/8a24a0ecb7d30a2b1a6f646ac6115ffd368aa672cde5f9d21345922e21589e6a?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>中国副外长华春莹添新职 兼任涉欧外交相关职务</em>
+</p>
+<p>去年1月，华春莹卸下兼任已久的外交部新闻司长及发言人职位。同年2月，中国—中东欧国家合作秘书处网站更新信息显示，她已兼任该秘书处秘书长。
 </p>
 <p>另据《新京报》报道，2027年名录共有400名新闻发言人，数量较去年大幅增加92人，其中中央部门增加77人，地方增加15人，新增人数主要来自国务院有关部门。
 </p>]]></content>
@@ -791,7 +969,7 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/china/story20261216-10165138</id>
     <title>台日签署经济架构协议 加强半导体AI等领域合作</title>
-    <updated>2026-12-16T15:21:14.617868+00:00</updated>
+    <updated>2026-12-16T16:12:19.907886+00:00</updated>
     <author>
       <name>联合早报</name>
     </author>
@@ -900,115 +1078,39 @@
     <published>2026-12-16T18:46:27+08:00</published>
   </entry>
   <entry>
-    <id>https://www.zaobao.com.sg/news/china/story20261216-10163197</id>
-    <title>下午察：从双手插兜到卷起袖子的中国大使</title>
-    <updated>2026-12-16T14:54:54.484527+00:00</updated>
-    <author>
-      <name>察客</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img alt="中国驻澳大利亚大使刘劲松（右图）12月13日至14日走访新南威尔士州农场，身穿休闲装，与当地农民同吃同住同劳动。这与他去年11月担任中国外交部亚洲司司长时，身穿中山装、双手插兜面对日本外交官金井正彰（左图左）的姿态形成鲜明对比。 （互联网/中国驻澳大利亚大使馆官网）" loading="lazy" src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c9787e04ce399a0d88af9288c2ba7f8e8cc799623cc5182808cd07cdbd17724c?w=1200&ssl=1&quality=75"/>
-</p>
-<p>中国驻澳大利亚大使刘劲松（右图）12月13日至14日走访新南威尔士州农场，身穿休闲装，与当地农民同吃同住同劳动。这与他去年11月担任中国外交部亚洲司司长时，身穿中山装、双手插兜面对日本外交官金井正彰（左图左）的姿态形成鲜明对比。 （互联网/中国驻澳大利亚大使馆官网）
-</p>
-<p>去年11月，中国外交部时任亚洲司司长刘劲松身穿中山装、胸佩国徽，双手插兜面对日本外交官的强硬姿态，让他被贴上“战狼”标签。仅仅一年后，已出任驻澳大利亚大使的他，却换上休闲装走进乡间，与当地农民同吃同住同劳动，展示亲民的一面。
-</p>
-<p>据中国驻澳洲大使馆星期二（12月15日）发布的新闻稿，刘劲松12月13日至14日赴新南威尔士州的养羊和养牛农场开展田野调查。
-</p>
-<p>其间，他住进农户家中，与农场经营者一起做饭、收拾房间，“唠家常促膝谈心”直至深夜，还“虚心学习”驾驶农机设备，协助堆卷牧草、给牛犊钉耳标。
-</p>
-<p>甘肃小震大灾 港媒：伤亡数字折射中国发展中国家底色
-</p>
-<p>习近平就塞尔维亚军工厂爆炸事故向塞代总统致慰问电
-</p>]]></content>
-    <link href="https://www.zaobao.com.sg/news/china/story20261216-10163197"/>
-    <summary>去年11月，中国外交部时任亚洲司司长刘劲松身穿中山装、胸佩国徽，双手插兜面对日本外交官的强硬姿态，让他被贴上“战狼”标签。仅仅一年后，已出任驻澳大利亚大使的他，却换上休闲装走进乡间，与当地农民同吃同住同劳动，展示亲民的一面。</summary>
-    <category term="下午察"/>
-    <category term="中国"/>
-    <category term="中澳关系"/>
-    <category term="中日关系"/>
-    <category term="中国外交"/>
-    <published>2026-12-16T18:26:43+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.zaobao.com.sg/news/china/story20261216-10164060</id>
-    <title>甘肃小震大灾 港媒：伤亡数字折射中国发展中国家底色</title>
-    <updated>2026-12-16T14:54:54.484527+00:00</updated>
+    <id>https://www.zaobao.com.sg/news/world/story20261217-10165616</id>
+    <title>胡塞武装指沙特发动空袭 造成至少15人死亡</title>
+    <updated>2026-12-17T00:10:51+08:00</updated>
     <author>
       <name>联合早报</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img alt="中国甘肃省本周一场5.8级地震造成至少62人遇难，引起舆论关注“为什么震级不算特别高，伤亡却如此严重”。《三联生活周刊》报道称，这场地震暴露出当地农村住房长期存在的安全隐患：大量缺乏抗震构造的老旧民房，难以在灾害中抵御风险。 （互联网）" loading="lazy" src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/1e10dbccc1a06f54fadb4d9b8b429e694d140bcaeb340c275fa515a74ceeba96?w=1200&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p>胡塞武装指沙特发动空袭 造成至少15人死亡
 </p>
-<p align="center"><em>中国甘肃省本周一场5.8级地震造成至少62人遇难，引起舆论关注“为什么震级不算特别高，伤亡却如此严重”。《三联生活周刊》报道称，这场地震暴露出当地农村住房长期存在的安全隐患：大量缺乏抗震构造的老旧民房，难以在灾害中抵御风险。 （互联网）</em>
+<p align="center"><img alt="也门胡塞武装说，安置贝都因人和流离失所者的帐篷遭到沙特阿拉伯空袭，造成至少15人死亡，包括九名儿童。 （路透社）" loading="lazy" src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/86935f4335ed74606939e0e5cad72c763c0b0f89817b69db887ca4e18befde13?w=1200&ssl=1&quality=75"/>
 </p>
-<p>中国甘肃省本周一场5.8级地震造成至少62人遇难，引起舆论关注“为什么震级不算特别高，伤亡却如此严重”。香港媒体称，“比例很不正常”的伤亡数字，折射出中国的发展中国家底色。
+<p>也门胡塞武装说，安置贝都因人和流离失所者的帐篷遭到沙特阿拉伯空袭，造成至少15人死亡，包括九名儿童。 （路透社）
 </p>
-<p>据《三联生活周刊》星期三（12月16日）报道，星期一（12月14日）凌晨5时许在甘肃白银市会宁县发生的5.8级地震，震源深度10千米，地震已致甘肃、宁夏两地62人遇难、百余人受伤。报道称，这场地震暴露出当地农村住房长期存在的安全隐患：大量缺乏抗震构造的老旧民房，难以在灾害中抵御风险。
+<p>也门胡塞武装星期三（12月16日）说，安置贝都因人和流离失所者的帐篷遭到空袭，造成至少15人死亡，包括九名儿童。胡塞武装指责沙特阿拉伯发动袭击。
 </p>
-<p>多家中国官媒过去两天里纷纷转载中国科学技术协会文章称，浅源地震、黄土场地、脆弱房屋、凌晨时段、低温降雪恶劣天气，几个因素叠加，让这场5.8级地震成了典型的“小震大灾”。
+<p>法新社报道，据胡塞武装控制的萨巴通讯社报道，胡塞武装卫生部门发表声明说，“沙特敌军空军”袭击了贝都因人和流离失所者居住的帐篷，造成15名也门公民死亡，包括九名儿童和五名妇女。
 </p>
-<p>香港《明报》报道，《南方周末》星期二（12月15日）发布题为《5.8级地震与62人死亡：大雪、土坯房与沉睡的村庄》的报道，揭露震区普遍居住的土坯房年久失修、出现裂缝，却无法获批当局“危房改造”补助金。报道刊出后被删。
+<p>胡塞武装说，袭击发生在也门西南部达利阿省由胡塞武装控制的拜特海达里（Beit al-Haidari）地区。胡塞武装此前在也门西南部发动大规模攻势。
 </p>
-<p>网媒“香港01”星期二一篇题为《伤亡数字折射出中国的发展中国家底色》的评论文章称：“5.8级，62条命。这个比例很不正常。”
+<p>胡塞再袭沙特首都 利雅得市中心传巨大爆炸
 </p>
-<p align="center"><img alt="甘肃地震致62人死亡 习近平要求最大限度减少人员伤亡" loading="lazy" src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/0e5af7ed556646e618d293081c45ee1834894674b81c27052aaf51a28b95c1dd?w=1200&ssl=1&quality=75"/>
+<p align="center"><img alt="胡塞再袭沙特首都 利雅得市中心传巨大爆炸" loading="lazy" src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/7c47606b8dbe9e9bb9ac90a172fb28a0e345ff5baa76374e0bfde7ac96d63f15?w=1200&ssl=1&quality=75"/>
 </p>
-<p align="center"><em>甘肃地震致62人死亡 习近平要求最大限度减少人员伤亡</em>
+<p align="center"><img alt="也门战略重镇塔伊兹战事升级 逾百人死亡" loading="lazy" src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/4888c7adfde9a6a99cb773df357eafc50643140a7108fea61a31232754844d54?w=1200&ssl=1&quality=75"/>
 </p>
-<p>文章对比，2024年3月15日日本福岛县5.8级地震，四人受伤，无人死亡。同年4月2日岩手县沿岸北部6.0级地震，两人受伤。 2013年4月淡路岛6.3级地震，35人受伤，无人死亡。 2026年6月26日千叶县5.8级地震，东京震感明显，伤亡报告为零。“日本同级别的地震，深度从10公里到50公里都有，不少也在十几公里，伤亡依然是零到个位数。”
+<p align="center"><em>也门战略重镇塔伊兹战事升级 逾百人死亡</em>
 </p>
-<p>文章指出，甘肃此次地震震区会宁县，到2026年还有成片不抗震的普通砖瓦、土坯房背后，是当地的经济状况。
-</p>
-<p>据介绍，会宁县2020年才完成脱贫退出，属于中国最后一批脱贫“摘帽”的地方，农村居民人均可支配收入在2025年约1.3万元（人民币，下同，2528新元），是中国全国居民平均水平的三成，是全国农村平均的一半左右。“要拿出十几万、几十万盖一栋带圈梁构造柱的砖混房，并不是每个家庭都能承受。”
-</p>
-<p>会宁在中国并非孤例。中国全国人大常委会2018年的执法检查报告认为，农村“众多农居还没有达到抗震设防要求”，四川凉山等地“仍有超过50%的农村房屋未经抗震改造”，“极易造成小震大灾”。
-</p>
-<p>文章最后说：“震级只是条件之一，民居结构、抗震改造覆盖度，才是决定伤亡规模的关键变量。而在民居结构与抗震等级的更深层次背后，则是一个国家或地方的人民收入水平和经济社会发展水平。”
+<p>英国批准希思罗机场上调乘客费 引航空业者不满
 </p>]]></content>
-    <link href="https://www.zaobao.com.sg/news/china/story20261216-10164060"/>
-    <summary>中国甘肃省本周一场5.8级地震造成至少62人遇难，引起舆论关注“为什么震级不算特别高，伤亡却如此严重”。香港媒体称，“比例很不正常”的伤亡数字，折射出中国的发展中国家底色。</summary>
-    <category term="中国"/>
-    <category term="甘肃"/>
-    <category term="地震"/>
-    <published>2026-12-16T17:45:30+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.zaobao.com.sg/news/china/story20261216-10163771</id>
-    <title>中国南方多地大到暴雪 武汉降雪刷新历史65年来最大</title>
-    <updated>2026-12-16T14:54:54.484527+00:00</updated>
-    <author>
-      <name>联合早报</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img alt="中国湖北省会武汉市普降暴雪，突破1961年以来12月的历史极值，为65年来同期最大的暴雪。图为星期三（12月16日）的雪后武汉，地标建筑黄鹤楼银装素裹。 （中新社）" loading="lazy" src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/1882fe2661e0dbfd8327e2fcef6edda4265a072a30a0ae22bde3e33d8e6d124c?w=1200&ssl=1&quality=75"/>
-</p>
-<p align="center"><em>中国湖北省会武汉市普降暴雪，突破1961年以来12月的历史极值，为65年来同期最大的暴雪。图为星期三（12月16日）的雪后武汉，地标建筑黄鹤楼银装素裹。 （中新社）</em>
-</p>
-<p>中国正经历一轮大范围雨雪冰冻天气，南方多地有大到暴雪，湖北省会武汉市普降暴雪，突破1961年以来12月的历史极值，为65年来同期最大的暴雪。
-</p>
-<p>据《长江日报》报道，在一场大雪过后，武汉多地星期三（12月16日）积雪明显。武汉市气象台当天的天气实况通报显示，这轮降雪以来（12月14日晚8时至16日早7时），全市大部出现暴雪到大暴雪，江夏区雨夹雪转大暴雪，局地有短时冻雨。累计雨雪量21.9至36.2毫米，最大积雪深度10至16厘米。
-</p>
-<p>武汉的国家基本气象站共有五个，分别是武汉站、黄陂站、新洲站、蔡甸站和江夏站。除江夏外均突破1961年以来12月历史极值，江夏排历史第二位。
-</p>
-<p>据央视新闻报道，湖北本轮雨雪冰冻天气在星期二（12月15日）迎来最强时段，全省至少10地发布停课通知。除湖北外，还有多个省份都在应对雨雪冰冻天气的持续发展。
-</p>
-<p>中国中央气象台首席预报员马学款称，这一轮雨雪天气范围较大，从西北地区东部到黄淮的西部、江淮西部，包括江南北部都有大范围雨雪。“湖北在连续几场雨雪过程中，处在最强降雪的中心位置……从整个低温和降雪的情况，在历史同期都有一定的极端性，也就是比较少见的。”
-</p>
-<p align="center"><img alt="应对超强厄尔尼诺 中国2027年提升极端天气监测预警能力" loading="lazy" src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/5b96ad390fb3480c07ac1b58dc261f10882178b403d09888deeea0233826fe73?w=1200&ssl=1&quality=75"/>
-</p>
-<p align="center"><em>应对超强厄尔尼诺 中国2027年提升极端天气监测预警能力</em>
-</p>
-<p>中国中央气象台称，星期二晚8时至星期三晚8时，新疆北部和西部、西藏西部和东南部、川西高原、内蒙古中西部、青海东部、甘肃南部、陕西北部和南部、山西、辽宁东部、吉林南部以及贵州中北部、重庆东部、湖南北部和西部、湖北大部、安徽中南部、江西北部、江苏南部等地有小到中雪或雨夹雪。
-</p>
-<p>南方省份中，贵州东北部、重庆东南部、湖南北部、湖北东部和南部、安徽中南部等地有大到暴雪，部分地区大暴雪（20至22毫米）。湖南中南部、江西大部、福建西部、广西、广东西部和北部等地部分地区有中到大雨，其中，广西南部和东北部等地局地有暴雨（50至80毫米）。
-</p>
-<p>气象台也预报，星期四（12月17日）晚8时至星期五（12月18日）晚8时，西藏东南部、宁夏南部、陕西南部、河南中南部和西部、湖北北部、湖南北部、安徽、江苏、川西高原北部等地部分地区，有中到大雪或雨夹雪。其中，陕西南部、湖北中西部、重庆东北部、湖南北部等地部分地区有暴雪（10至15毫米）。
-</p>]]></content>
-    <link href="https://www.zaobao.com.sg/news/china/story20261216-10163771"/>
-    <summary>中国正经历一轮大范围雨雪冰冻天气，南方多地有大到暴雪，湖北省会武汉市普降暴雪，突破1961年以来12月的历史极值，为65年来同期最大的暴雪。</summary>
-    <category term="武汉"/>
-    <category term="湖北"/>
-    <category term="中国"/>
-    <category term="天气"/>
-    <published>2026-12-16T17:16:06+08:00</published>
+    <link href="https://www.zaobao.com.sg/news/world/story20261217-10165616"/>
+    <summary>也门胡塞武装星期三（12月16日）说，安置贝都因人和流离失所者的帐篷遭到空袭，造成至少15人死亡，包括九名儿童。胡塞武装指责沙特阿拉伯发动袭击。</summary>
+    <category term="胡塞武装"/>
+    <category term="沙特阿拉伯"/>
+    <published>2026-12-17T00:10:51+08:00</published>
   </entry>
   <entry>
     <id>https://www.zaobao.com.sg/news/world/story20261216-10165156</id>
@@ -1120,7 +1222,7 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/world/story20261216-10165115</id>
     <title>美国五州起诉中美AI巨头 要求叫停高风险研发</title>
-    <updated>2026-12-16T14:27:15.855368+00:00</updated>
+    <updated>2026-12-16T16:12:19.907886+00:00</updated>
     <author>
       <name>联合早报</name>
     </author>
@@ -1138,7 +1240,7 @@
 </p>
 <p>美国总统特朗普本周在二十国集团（G20）峰会上拒绝接受对AI实施国际监管。
 </p>
-<p align="center"><img alt="黄循财总理美国G20发言：须加速用AI促增长 改善人民生活" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F389036b5873c5dae928f804035d2379ce6de370e3f8b9f5b47aa13f2ab7a4dd1&q=75"/>
+<p align="center"><img alt="黄循财总理美国G20发言：须加速用AI促增长 改善人民生活" loading="lazy" src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/389036b5873c5dae928f804035d2379ce6de370e3f8b9f5b47aa13f2ab7a4dd1?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>黄循财总理美国G20发言：须加速用AI促增长 改善人民生活</em>
 </p>
@@ -1281,7 +1383,7 @@
 </p>
 <p align="center"><em>美国主场受冷落 G20领导人绕开特朗普</em>
 </p>
-<p align="center"><img alt="G20“全家福”暗藏玄机 “特朗普光环”辉映会场" loading="lazy" src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/1f90882ee0fb3ccdfd41f95601dd78a7b236e3c0cf0ab9f3b301c129c9677dfb?w=1200&ssl=1&quality=75"/>
+<p align="center"><img alt="G20“全家福”暗藏玄机 “特朗普光环”辉映会场" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1f90882ee0fb3ccdfd41f95601dd78a7b236e3c0cf0ab9f3b301c129c9677dfb&q=75"/>
 </p>
 <p align="center"><em>G20“全家福”暗藏玄机 “特朗普光环”辉映会场</em>
 </p>
@@ -1371,7 +1473,7 @@
 </p>
 <p>伯纳姆在美国迈阿密出席二十国集团（G20）峰会期间，接受英国新闻频道GB News采访时说：“我认为，我们必须务实看待这个问题。与欧洲建立更紧密的关系符合英国的长远利益。但我之所以有所保留，是因为我不知道2027年的欧洲会发生什么变化。”
 </p>
-<p align="center"><img alt="G20“全家福”暗藏玄机 “特朗普光环”辉映会场" loading="lazy" src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/1f90882ee0fb3ccdfd41f95601dd78a7b236e3c0cf0ab9f3b301c129c9677dfb?w=1200&ssl=1&quality=75"/>
+<p align="center"><img alt="G20“全家福”暗藏玄机 “特朗普光环”辉映会场" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1f90882ee0fb3ccdfd41f95601dd78a7b236e3c0cf0ab9f3b301c129c9677dfb&q=75"/>
 </p>
 <p align="center"><em>G20“全家福”暗藏玄机 “特朗普光环”辉映会场</em>
 </p>
@@ -1444,56 +1546,51 @@
     <published>2026-12-16T17:43:49+08:00</published>
   </entry>
   <entry>
-    <id>https://www.zaobao.com.sg/news/world/story20261216-10163831</id>
-    <title>美国纽约机场致命碰撞 两空管员提前下班遭解雇</title>
-    <updated>2026-12-16T14:27:15.855368+00:00</updated>
+    <id>https://www.zaobao.com.sg/finance/singapore/story20261216-10165551</id>
+    <title>知情人士：长江和记旗下屈臣氏计划年底前提交IPO申请</title>
+    <updated>2026-12-16T23:38:53+08:00</updated>
     <author>
       <name>联合早报</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img alt="今年3月发生在纽约拉瓜迪亚机场的碰撞事故中，监控画面显示，消防车在横越跑道时遭到加航客机猛烈撞击，随后沿跑道冲出。 （美联社）" loading="lazy" src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/981f15249af5fdcb92e9a46beb77e497dce79ec6998e109c6579519a1ea9e556?w=1200&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img alt="屈臣氏集团官网显示，它是全球最大的健康与美容零售商之一，在31个市场拥有超过1万7000家门店，其中包括英国的Superdrug连锁店和德国的Rossmann药店。 （海峡时报）" loading="lazy" src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/6ea7781fe43573fb79998541c034b582d54d846f90ff174869e8596da0a0afab?w=1200&ssl=1&quality=75"/>
 </p>
-<p align="center"><em>今年3月发生在纽约拉瓜迪亚机场的碰撞事故中，监控画面显示，消防车在横越跑道时遭到加航客机猛烈撞击，随后沿跑道冲出。 （美联社）</em>
+<p align="center"><em>屈臣氏集团官网显示，它是全球最大的健康与美容零售商之一，在31个市场拥有超过1万7000家门店，其中包括英国的Superdrug连锁店和德国的Rossmann药店。 （海峡时报）</em>
 </p>
-<p>美国当局星期二（12月15日）说，今年3月加拿大航空一架客机与一辆消防车在纽约拉瓜迪亚机场发生致命碰撞事故，两名航空交通管制员因在事发前提前下班而遭解雇。
+<p>据知情人士透露，长江和记实业有限公司（CK Hutchison Holdings Ltd.）旗下的零售业务 屈臣氏 集团（A.S. Watson Group），计划在今年底前提交在香港和伦敦两地 上市 的申请。
 </p>
-<p>法新社报道，这是拉瓜迪亚机场自1992年以来发生的首起致命事故，造成两名飞行员死亡，数十人受伤。
+<p>彭博社星期三（12月16日）报道说，这些知情人士透露，这家健康与美容 零售 商正争取在本月向两地交易所提交上市申请。不过，由于尚需等待监管部门的批准，具体时间表可能会有所推迟。由于相关信息尚未公开，这些知情人士要求匿名。
 </p>
-<p>美国交通部监察长办公室星期二发布的备忘录显示，事故发生时，机场控制塔内只有两名航空交通管制员值勤，“尽管按排班表，当时应有四名管制员在岗”。
+<p>知情人士称，由亿万富翁 李嘉诚 旗下企业集团控股的屈臣氏集团，最初计划于今年上市，但进展较为缓慢。彭博社1月份曾报道，高盛集团（Goldman Sachs Group Inc.）和瑞银集团（UBS Group AG）已被选中负责这个 首次公开售股 （IPO）的相关事宜。
 </p>
-<p>备忘录说：“后续审查发现，两名管制员在规定的值勤时间结束前离开工作场所，事发时并不在岗。”
+<p>知情人士补充说，汇丰控股（HSBC Holdings Plc）和摩根士丹利（Morgan Stanley）也参与了这个项目，未来可能还会有其他银行加入。
 </p>
-<p align="center"><img alt="纽约客机降落时撞上无人机所幸安全着陆" loading="lazy" src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/5ef4f6e02fa6803f0753fb853ed0323f87ba89d491570919abcaa73185c75979?w=1200&ssl=1&quality=75"/>
+<p>彭博社此前还报道说，屈臣氏集团若在香港进行IPO，筹资额可能达到20亿美元（约26亿新元）或更多，且公司当时正在考虑两地上市方案。在香港和伦敦两地同时上市的情况较为罕见，此前仅有汇丰控股、保诚集团（Prudential Plc）和渣打集团（Standard Chartered Plc）等少数几家公司采取过这种方式。
 </p>
-<p align="center"><em>纽约客机降落时撞上无人机所幸安全着陆</em>
+<p>长江和记的一位代表未回应置评请求。汇丰控股和摩根士丹利均拒绝置评。
 </p>
-<p align="center"><img alt="美国逾九成空中交通管制设施人手不足" loading="lazy" src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/28c5ae56234617d457b7520d82eb572a6fee06a279a812ee8e749957f143896a?w=1200&ssl=1&quality=75"/>
+<p>屈臣氏集团官网显示，它是全球最大的健康与美容零售商之一，在31个市场拥有超过1万7000家门店，其中包括英国的Superdrug连锁店和德国的Rossmann药店。集团旗下还运营着屈臣氏（Watsons）健康与美容连锁店，以及各类食品杂货、葡萄酒和电子产品零售店。 淡马锡 控股（Temasek Holdings Pte）持有屈臣氏集团约25%的股份，此前曾考虑过出售部分持股。
 </p>
-<p align="center"><em>美国逾九成空中交通管制设施人手不足</em>
+<p>若能成功上市，这将标志着一项酝酿已久的计划终于落地。这个计划的构想已持续超过10年。然而，当前的上市时机恰逢香港市场交易活动放缓，这或许会带来一定挑战。尽管今年香港这一金融枢纽的首次公开售股筹资额已接近530亿美元，仅次于2010年的历史最高纪录，但受股市疲软及监管审批放缓的影响，近期的市场活跃度已有所下降。
 </p>
-<p>《华尔街日报》今年8月报道，两名管制员比规定的下班时间提前约一小时离岗，导致事故发生前机场控制塔人手不足。
-</p>
-<p>监控画面显示，消防车在横越跑道时遭到客机猛烈撞击，随后沿跑道冲出。
-</p>
-<p>机场控制塔的通话录音显示，当时消防车正赶往处理另一起事故，一名管制员先是批准消防车横越跑道，随后紧急下令停车。
-</p>
-<p>就在碰撞发生前一刻，这名管制员喊道：“停下！一号消防车，停下！”随后传来警报声。
-</p>
-<p>美国国家运输安全委员会仍在调查这起事故。
+<p>彭博社汇编的数据显示，今年伦敦市场共有8家企业完成IPO，累计融资约17亿美元。
 </p>]]></content>
-    <link href="https://www.zaobao.com.sg/news/world/story20261216-10163831"/>
-    <summary>美国当局星期二（12月15日）说，今年3月加拿大航空一架客机与一辆消防车在纽约拉瓜迪亚机场发生致命碰撞事故，两名航空交通管制员因在事发前提前下班而遭解雇。</summary>
-    <category term="航空"/>
-    <category term="航空业"/>
-    <published>2026-12-16T17:30:36+08:00</published>
+    <link href="https://www.zaobao.com.sg/finance/singapore/story20261216-10165551"/>
+    <summary>据知情人士透露，长江和记实业有限公司（CK Hutchison Holdings Ltd.）旗下的零售业务屈臣氏集团（A.S. Watson Group），计划在今年底前提交在香港和伦敦两地上市的申请。</summary>
+    <category term="屈臣氏"/>
+    <category term="上市"/>
+    <category term="首次公开售股"/>
+    <category term="李嘉诚"/>
+    <category term="淡马锡"/>
+    <published>2026-12-16T23:38:53+08:00</published>
   </entry>
   <entry>
     <id>https://www.zaobao.com.sg/finance/world/story20261216-10165217</id>
     <title>受美联储加息预期推动 美元攀升至21个月高位</title>
-    <updated>2026-12-16T13:48:48+00:00</updated>
+    <updated>2026-12-16T16:12:19.907886+00:00</updated>
     <author>
       <name>联合早报</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img alt="衡量美元兑一篮子六种货币汇率的美元指数上涨0.4%至106.28，创下自2025年3月以来的最高水平。自上周美联储会议以来，这个指数已累计上涨约1.3%。 （路透社）" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffbc83c985f1fc1a363fd9f5d409b374629492e856da439eb1185682743d20a99%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img alt="衡量美元兑一篮子六种货币汇率的美元指数上涨0.4%至106.28，创下自2025年3月以来的最高水平。自上周美联储会议以来，这个指数已累计上涨约1.3%。 （路透社）" loading="lazy" src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/fbc83c985f1fc1a363fd9f5d409b374629492e856da439eb1185682743d20a99?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>衡量美元兑一篮子六种货币汇率的美元指数上涨0.4%至106.28，创下自2025年3月以来的最高水平。自上周美联储会议以来，这个指数已累计上涨约1.3%。 （路透社）</em>
 </p>
@@ -1507,11 +1604,11 @@
 </p>
 <p>三菱日联（MUFG）全球市场（欧洲、中东和非洲地区）兼国际证券研究主管哈尔彭尼（Derek Halpenny）说：“联邦公开市场委员会（FOMC）成员的言论基调非常明确且一致，除非出现重大变化，否则很难说服FOMC在明年1月的下一次会议上不采取紧缩行动。
 </p>
-<p align="center"><img alt="通胀受控与美国加息压力 新元兑美元写逾一年新低" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5283292078e1eec178735ef96804e2330e505c658bdcb46e6910adc3b5cb4b70&q=75"/>
+<p align="center"><img alt="通胀受控与美国加息压力 新元兑美元写逾一年新低" loading="lazy" src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/5283292078e1eec178735ef96804e2330e505c658bdcb46e6910adc3b5cb4b70?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>通胀受控与美国加息压力 新元兑美元写逾一年新低</em>
 </p>
-<p align="center"><img alt="美元指数维持21个月高位 市场关注本周多地央行决策" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F97a7be1d3b925d0f7792beb5f6f60bb0150238812b628b8e28fa68a5c29af182&q=75"/>
+<p align="center"><img alt="美元指数维持21个月高位 市场关注本周多地央行决策" loading="lazy" src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/97a7be1d3b925d0f7792beb5f6f60bb0150238812b628b8e28fa68a5c29af182?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>美元指数维持21个月高位 市场关注本周多地央行决策</em>
 </p>
@@ -1540,11 +1637,11 @@
   <entry>
     <id>https://www.zaobao.com.sg/finance/singapore/story20261216-10164967</id>
     <title>丰树工业信托以2308万元 脱售兀兰环道26号工业房地产</title>
-    <updated>2026-12-16T13:56:39.253067+00:00</updated>
+    <updated>2026-12-16T16:12:19.907886+00:00</updated>
     <author>
       <name>王阳发</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img alt="丰树工业信托的管理公司星期三宣布这项消息时说，2308万元的售价是通过内部“邀请买家出价”竞价程序确定，买家将以现金支付。 （海峡时报）" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcfc3d791bbf6aebdb1ee5d8291097f0d7832a2ce37ee0307255721bc7f8ab784%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img alt="丰树工业信托的管理公司星期三宣布这项消息时说，2308万元的售价是通过内部“邀请买家出价”竞价程序确定，买家将以现金支付。 （海峡时报）" loading="lazy" src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/cfc3d791bbf6aebdb1ee5d8291097f0d7832a2ce37ee0307255721bc7f8ab784?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>丰树工业信托的管理公司星期三宣布这项消息时说，2308万元的售价是通过内部“邀请买家出价”竞价程序确定，买家将以现金支付。 （海峡时报）</em>
 </p>
@@ -1558,11 +1655,11 @@
 </p>
 <p>管理公司总裁思民（Anand Tze Ming Chandran）说：“凭借资产脱售与后续置换举措的势头，我们正通过这个拟议资产脱售，积极优化投资组合，以降低空置风险。此外，这个拟议资产脱售还将腾出更多的举债空间，助力我们把握各类投资机遇，从而为单位持有人提供长期增长前景。”
 </p>
-<p align="center"><img alt="胜科工业与道达尔能源合资 在新加坡开展液化天然气加注业务" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fae440022a3668ce20e2c2ce5b7ba8a23066025887d8b355386c57bae4c3edb53&q=75"/>
+<p align="center"><img alt="胜科工业与道达尔能源合资 在新加坡开展液化天然气加注业务" loading="lazy" src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/ae440022a3668ce20e2c2ce5b7ba8a23066025887d8b355386c57bae4c3edb53?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>胜科工业与道达尔能源合资 在新加坡开展液化天然气加注业务</em>
 </p>
-<p align="center"><img alt="丰树工业信托第二季每单位派息跌6.6%至2.97分" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2b7f279684440bcde763795f005ff10191f5b533ce904b564d6181eb9af59042&q=75"/>
+<p align="center"><img alt="丰树工业信托第二季每单位派息跌6.6%至2.97分" loading="lazy" src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/2b7f279684440bcde763795f005ff10191f5b533ce904b564d6181eb9af59042?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>丰树工业信托第二季每单位派息跌6.6%至2.97分</em>
 </p>
@@ -1580,13 +1677,13 @@
   <entry>
     <id>https://www.zaobao.com.sg/finance/singapore/story20261216-10163507</id>
     <title>美收紧晶片限制或冲击区域数据中心融资 新加坡三大银行称对业务影响有限</title>
-    <updated>2026-12-16T13:56:39.253067+00:00</updated>
+    <updated>2026-12-16T16:12:19.907886+00:00</updated>
     <author>
       <name>李涛</name>
     </author>
     <content type="html"><![CDATA[<p>美收紧晶片限制或冲击区域数据中心融资 新加坡三大银行称对业务影响有限
 </p>
-<p align="center"><img alt="三家新加坡银行近年来积极参与区域数据中心融资业务。根据彭博社汇编的数据，自2023年以来，星展、大华和华侨分别录得40、35和32宗业务。 （彭博社）" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5c75c38bd566fc9d59717e957117604e3a1618664baf69b083b81f23d59da88c%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
+<p align="center"><img alt="三家新加坡银行近年来积极参与区域数据中心融资业务。根据彭博社汇编的数据，自2023年以来，星展、大华和华侨分别录得40、35和32宗业务。 （彭博社）" loading="lazy" src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/5c75c38bd566fc9d59717e957117604e3a1618664baf69b083b81f23d59da88c?w=1200&ssl=1&quality=75"/>
 </p>
 <p>三家新加坡银行近年来积极参与区域数据中心融资业务。根据彭博社汇编的数据，自2023年以来，星展、大华和华侨分别录得40、35和32宗业务。 （彭博社）
 </p>
@@ -1614,11 +1711,11 @@
   <entry>
     <id>https://www.zaobao.com.sg/finance/singapore/story20261216-10164813</id>
     <title>Silicon Box携手联华电子 推动PLP方案商业化</title>
-    <updated>2026-12-16T13:56:39.253067+00:00</updated>
+    <updated>2026-12-16T16:12:19.907886+00:00</updated>
     <author>
       <name>王阳发</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img alt="这项合作正值半导体行业加快采用先进封装技术之际，双方希望借此满足人工智能基础设施日益增长的性能需求。 （商业时报）" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc5b735c00b6fdd07adc5e5e15dc18b19bdf82a2abad8c68ed9e0829230e0997f%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img alt="这项合作正值半导体行业加快采用先进封装技术之际，双方希望借此满足人工智能基础设施日益增长的性能需求。 （商业时报）" loading="lazy" src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c5b735c00b6fdd07adc5e5e15dc18b19bdf82a2abad8c68ed9e0829230e0997f?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>这项合作正值半导体行业加快采用先进封装技术之际，双方希望借此满足人工智能基础设施日益增长的性能需求。 （商业时报）</em>
 </p>
@@ -1632,11 +1729,11 @@
 </p>
 <p>随着人工智能和高性能计算（HPC）工作负载的增长，市场对先进封装的需求已超过了现有的制造产能。先进封装是能够实现计算单元、高带宽内存（HBM）及电源管理组件高密度集成的封装技术。
 </p>
-<p align="center"><img alt="分析：美国收紧晶片出口 或影响新加坡银行数据中心融资业务" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe652e924410aed20bba3e91fdc4a8e6a339b253cd3f8097753085228f97ff9cb&q=75"/>
+<p align="center"><img alt="分析：美国收紧晶片出口 或影响新加坡银行数据中心融资业务" loading="lazy" src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/e652e924410aed20bba3e91fdc4a8e6a339b253cd3f8097753085228f97ff9cb?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>分析：美国收紧晶片出口 或影响新加坡银行数据中心融资业务</em>
 </p>
-<p align="center"><img alt="董事长涉转运英伟达晶片被控后辞职 利通电子周三跌停" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F93f6328066f05a89be43fbf3540d4accac8017a6e6c94a901026a551959d736f&q=75"/>
+<p align="center"><img alt="董事长涉转运英伟达晶片被控后辞职 利通电子周三跌停" loading="lazy" src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/93f6328066f05a89be43fbf3540d4accac8017a6e6c94a901026a551959d736f?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>董事长涉转运英伟达晶片被控后辞职 利通电子周三跌停</em>
 </p>
@@ -1653,11 +1750,11 @@
   <entry>
     <id>https://www.zaobao.com.sg/finance/world/story20261216-10162399</id>
     <title>周三美市盘前走高聚 焦辉瑞的2027年财务展望报告</title>
-    <updated>2026-12-16T13:56:39.253067+00:00</updated>
+    <updated>2026-12-16T16:12:19.907886+00:00</updated>
     <author>
       <name>李可爱</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd06549f7d2948577e8497d6244b8a8fca6527736101fa52e09724f8ebfcc9593%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/d06549f7d2948577e8497d6244b8a8fca6527736101fa52e09724f8ebfcc9593?w=1200&ssl=1&quality=75"/>
 </p>
 <p>美国华尔街股市主要股指期货在星期三（12月16日）走高，半导体和人工智能（AI）类股领涨。市场也正密切关注在稍后公布的美国11月份零售销售数据，以评估消费者的韧性。
 </p>
@@ -1681,17 +1778,17 @@
 </p>
 <p>盘前活跃股按序：英伟达（Nvidia）、闪迪（SanDisk）、IREN Ltd、英特尔（Intel）和BitMine Immersion Technologies。截稿时，除了BitMine Immersion Technologies股价下跌之外，其他四只活跃股的股价全部上升。
 </p>
-<p align="center"><img alt="节流有助缓冲盈利压力，但辉瑞要如期走出低谷，还得靠已上市的抗癌药扩大销售，以及减重药按计划推进。（路透社）" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6f09ce7605c9b94740cc106b21d58dd82432ee68dc15ea80177344d2fbb99d38&q=75"/>
+<p align="center"><img alt="节流有助缓冲盈利压力，但辉瑞要如期走出低谷，还得靠已上市的抗癌药扩大销售，以及减重药按计划推进。（路透社）" loading="lazy" src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/6f09ce7605c9b94740cc106b21d58dd82432ee68dc15ea80177344d2fbb99d38?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>节流有助缓冲盈利压力，但辉瑞要如期走出低谷，还得靠已上市的抗癌药扩大销售，以及减重药按计划推进。（路透社）</em>
 </p>
 <p>制药巨头 辉瑞 在隔夜盘前发布了2027年全年财务展望报告。辉瑞预计，新上市及通过收购取得的药品，在明年的营业额（按固定汇率计算）可增长约20%。与此同时，集团旗下的多款畅销药品也将陆续失去独家销售权，单是这个项目就会拖累明年营业额约50亿美元。
 </p>
-<p align="center"><img alt="更多策略师大幅下调美股明年底目标位 标普500指数最低7000点" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb617b4bbfa24c75819c2b3a326117e3a8b474fb21fb3e11d37e20c84a726e952&q=75"/>
+<p align="center"><img alt="更多策略师大幅下调美股明年底目标位 标普500指数最低7000点" loading="lazy" src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b617b4bbfa24c75819c2b3a326117e3a8b474fb21fb3e11d37e20c84a726e952?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>更多策略师大幅下调美股明年底目标位 标普500指数最低7000点</em>
 </p>
-<p align="center"><img alt="汇丰控股将减记85亿美元权益 因会计处理方式变更" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdb99ed7ff316eb6eb06f840f6bd792ed245082437438c27ab66e94e69b9ce342&q=75"/>
+<p align="center"><img alt="汇丰控股将减记85亿美元权益 因会计处理方式变更" loading="lazy" src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/db99ed7ff316eb6eb06f840f6bd792ed245082437438c27ab66e94e69b9ce342?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>汇丰控股将减记85亿美元权益 因会计处理方式变更</em>
 </p>
@@ -1722,11 +1819,11 @@
   <entry>
     <id>https://www.zaobao.com.sg/finance/world/story20261216-10164351</id>
     <title>汇丰控股将减记85亿美元权益 因会计处理方式变更</title>
-    <updated>2026-12-16T13:56:39.253067+00:00</updated>
+    <updated>2026-12-16T16:12:19.907886+00:00</updated>
     <author>
       <name>王阳发</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img alt="路透社报道说，这次减记，是汇丰控股历来规模最大的单项资产估值调整之一。 （路透社）" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8a17b47366b58ceaf6ba265e9a1e2c923a79d1669543315d5672844bf27fc08f%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img alt="路透社报道说，这次减记，是汇丰控股历来规模最大的单项资产估值调整之一。 （路透社）" loading="lazy" src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/8a17b47366b58ceaf6ba265e9a1e2c923a79d1669543315d5672844bf27fc08f?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>路透社报道说，这次减记，是汇丰控股历来规模最大的单项资产估值调整之一。 （路透社）</em>
 </p>
@@ -1740,11 +1837,11 @@
 </p>
 <p>该行以往的季度减值评估所采用的模型对各类外部输入参数高度敏感，因此给股东带来不确定性。汇丰补充称，这一调整体现了它持续致力于简化工作。
 </p>
-<p align="center"><img alt="汇丰银行发行54亿元优先无抵押票据 未披露资金用途" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe93ba11d21b1d35ac5acc359b60e28a0603eb8b88cde10cd2328460f1ef12375&q=75"/>
+<p align="center"><img alt="汇丰银行发行54亿元优先无抵押票据 未披露资金用途" loading="lazy" src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/e93ba11d21b1d35ac5acc359b60e28a0603eb8b88cde10cd2328460f1ef12375?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>汇丰银行发行54亿元优先无抵押票据 未披露资金用途</em>
 </p>
-<p align="center"><img alt="汇丰传整合印度财务后勤 预计影响数百岗位" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F10e99683a854e62eb54b34476766f6ec8c45a6907fc5f5b30e9fd21c3f3e0014&q=75"/>
+<p align="center"><img alt="汇丰传整合印度财务后勤 预计影响数百岗位" loading="lazy" src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/10e99683a854e62eb54b34476766f6ec8c45a6907fc5f5b30e9fd21c3f3e0014?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>汇丰传整合印度财务后勤 预计影响数百岗位</em>
 </p>
@@ -1761,13 +1858,13 @@
   <entry>
     <id>https://www.zaobao.com.sg/finance/singapore/story20261216-10151892</id>
     <title>今年乌节私宅转售两极分化：雅茂园三卖家赚逾700万元 凯林豪庭净亏304万元</title>
-    <updated>2026-12-16T13:56:39.253067+00:00</updated>
+    <updated>2026-12-16T16:12:19.907886+00:00</updated>
     <author>
       <name>罗美琪</name>
     </author>
     <content type="html"><![CDATA[<p>今年乌节私宅转售两极分化：雅茂园三卖家赚逾700万元 凯林豪庭净亏304万元
 </p>
-<p align="center"><img alt="按账面净利润计算，位于乌节一带、2001年建成的永久地契项目雅茂园有三个持有30年的转售单位各自获得超过700万元的净利润，包揽了今年最赚钱私宅转售交易前三甲。 （档案照片）" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F59cfdb7d49db010dc49be05413f7bbe74a6a48009ff52e5732a98b6d224b61f5%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
+<p align="center"><img alt="按账面净利润计算，位于乌节一带、2001年建成的永久地契项目雅茂园有三个持有30年的转售单位各自获得超过700万元的净利润，包揽了今年最赚钱私宅转售交易前三甲。 （档案照片）" loading="lazy" src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/59cfdb7d49db010dc49be05413f7bbe74a6a48009ff52e5732a98b6d224b61f5?w=1200&ssl=1&quality=75"/>
 </p>
 <p>按账面净利润计算，位于乌节一带、2001年建成的永久地契项目雅茂园有三个持有30年的转售单位各自获得超过700万元的净利润，包揽了今年最赚钱私宅转售交易前三甲。 （档案照片）
 </p>
@@ -1879,51 +1976,65 @@
     <published>2026-12-16T18:44:09+08:00</published>
   </entry>
   <entry>
-    <id>https://www.zaobao.com.sg/finance/singapore/story20261216-10162684</id>
-    <title>评股论经：持续扩张有助提振盈利 星展对合乐屋维持买入评级</title>
-    <updated>2026-12-16T13:56:39.253067+00:00</updated>
+    <id>https://www.zaobao.com.sg/news/sea/story20261216-10165489</id>
+    <title>没在霹彭推动州选 巫统否认准备退出团结政府</title>
+    <updated>2026-12-16T23:35:35+08:00</updated>
     <author>
       <name>联合早报</name>
     </author>
-    <content type="html"><![CDATA[<p>评股论经：持续扩张有助提振盈利 星展对合乐屋维持买入评级
+    <content type="html"><![CDATA[<p align="center"><img alt="国阵及巫统署理主席莫哈末哈山星期三（12月16日）告诉记者，巫统并未计划退出联邦团结政府，也不打算在彭亨州和霹雳州推动提早举行州选举。 （马新社）" loading="lazy" src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/1eff4990021efc41aebd35763e483fbae1d81456d796b7017958c0cf87554f26?w=1200&ssl=1&quality=75"/>
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbd3e6c3374193af3fd987063049a953a2b8ed93925e4cc5db22de6270b0b09b5%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
+<p align="center"><em>国阵及巫统署理主席莫哈末哈山星期三（12月16日）告诉记者，巫统并未计划退出联邦团结政府，也不打算在彭亨州和霹雳州推动提早举行州选举。 （马新社）</em>
 </p>
-<p>合乐屋控股（Coliwoo Holdings）
+<p>马来西亚国民阵线成员巫统否认准备退出联邦团结政府，也否认准备在霹雳州和彭亨州推动州选举。巫统也重申将支持首相安华领导的联邦团结政府，直到本届国会解散。
 </p>
-<p>合乐屋控股在2026财政年的营收，同比上涨21%至5670万元；净利则同比上扬7.6%至1620万元。
+<p>据《星洲日报》报道，国阵及巫统署理主席莫哈末哈山星期三（12月16日）在森美兰芙蓉出席活动后告诉记者，巫统星期二（15日）晚举行的最高理事会会议，并未讨论退出团结政府。
 </p>
-<p>同时，合乐屋在2026财年将业务组合，扩大了20%至超过3500间客房，资产负债表也有所改善。公司也持续进行资本循环措施，有助于进一步扩张，朝2030年拥有一万间客房的目标迈进。
+<p>莫哈末哈山说，团结政府是由国阵及希盟组成，巫统及国阵没必要退出政府，除非有人施压巫统退出，但从未有人这么做。“我们在政府内做得好好的，为何要退出？”
 </p>
-<p>整体而言，我们仍看好合乐屋的增长前景，这主要得益于新加坡住宅租赁市场稳健，以及市场对灵活住宿的结构性需求不俗。
+<p>他透露，星期二是巫统最高理事会的每月例行会议，主要是检讨及分析马六甲州选举成绩，并为迎战第16届全国大选做好准备。
 </p>
-<p>2027财年盈利增长的催化剂，包括Coliwoo Midtown、Coliwoo Resort Changi开始贡献营收，运营也逐步趋于稳定。此外，拥有368间客房的Coliwoo Hotel Changi Expo预计在2027财年第二季开业。
+<p>针对巫统准备推动霹雳及彭亨州提早解散州议会的传闻，莫哈末哈山说，解散州议会或国会都须获得相关统治者或国家元首御准，并非任何政党或个人能单方面决定。
 </p>
-<p>值得一提的是，公司将最低派息承诺延长至2028财年，即每年的股息派发率至少40%，这有助于支撑股东回报。
+<p align="center"><img alt="仅保留巫统行政议员 槟希盟：其他官委职位明年不续委" loading="lazy" src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/9819fe04ba95bc7985128bf4f4b32b313d2e7676b25eb54c886004e19ad7aa9d?w=1200&ssl=1&quality=75"/>
 </p>
-<p>评股论经：股价已充分反映利好 大华继显给予新交所持守评级
+<p align="center"><em>仅保留巫统行政议员 槟希盟：其他官委职位明年不续委</em>
 </p>
-<p align="center"><img alt="评股论经：股价已充分反映利好 大华继显给予新交所持守评级" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbe2a525a34771e1dac9369a42598f00aa6ef9ba3d780d5e2af9cb6e77c841fc0&q=75"/>
+<p align="center"><img alt="默迪卡民调：安华满意度上升至56%" loading="lazy" src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/1613ed7d0f166c716b6243da915636a6e20ba9d4b68e5611b42c67aaee454624?w=1200&ssl=1&quality=75"/>
 </p>
-<p>评股论经：华侨银行分析师看好iX生物制药营收前景
+<p align="center"><em>默迪卡民调：安华满意度上升至56%</em>
 </p>
-<p align="center"><img alt="评股论经：华侨银行分析师看好iX生物制药营收前景" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff94dacb79b142058c168a4a44e6476d52a0852d884ff9a5f5d46139b29d59090&q=75"/>
+<p>他呼吁民众不要轻易相信社交媒体及媒体流传的各种政治揣测，尤其是有关州议会或国会解散的消息，更不应将传闻当成事实。
 </p>
-<p>维持“买入”评级，目标价0.68元。（星展集团研究）
+<p>至于槟州巫统撤回对槟州政府支持的政治风波，莫哈末哈山说，槟城巫统对不再受委担任乡村发展与安全委员会成员或县市议员感到不满，并自认遭州政府排挤。
 </p>
-<p>顶级手套首季净利飙升176%至1.06亿令吉
+<p>据《马来西亚前锋报》报道，槟州巫统主席慕沙星期三上午宣布，明年1月1日起终止与希盟在州内的政治合作，因为希盟决定不再委任巫统代表出任州政府机构及地方政府职位。
 </p>
-<p>生育率下滑 多家新加坡老牌母婴零售品牌今年纷关店？
+<p>慕沙说，既然希盟不再让巫统参与州政府行政事务及政策讨论，双方便没有理由继续合作。
+</p>
+<p>槟州巫统的这项决定不会影响希盟领导的槟州政府运作。这是因为希盟掌握槟州议会40席中的27席，国阵占2席，国盟则有11席。
+</p>
+<p>不过，据《每日新闻》报道，慕沙在星期三下午否认槟州巫统将终止与希盟的政治合作，并声称他之前的谈话遭误解。
+</p>
+<p>慕沙说，槟州巫统与希盟的合作关系依然稳固。他强调，槟州巫统将继续留在团结政府，直到下届全国大选。
+</p>
+<p>槟州首长及槟州希盟主席曹观友上周四（10日）宣布，槟州希盟理事会决定，明年元旦开始，不再委任巫统代表出任州政府政联公司、槟州青年发展机构、地方政府及乡村社区管理理事会职位。
+</p>
+<p>但为确保州政府稳定及行政工作顺利，希盟决定保留巫统唯一一名州行政议员（州内阁部长），即双溪亚齐区州议员拉西迪留任行政议员，直至本届州政府任期届满。
+</p>
+<p>槟州巫统隔天表明拒绝相关安排，并指示拉西迪立即辞职。拉西迪过后表明将任职至本月31日，然后在明年元旦正式辞职。
 </p>]]></content>
-    <link href="https://www.zaobao.com.sg/finance/singapore/story20261216-10162684"/>
-    <summary>合乐屋控股在2026财政年的营收，同比上涨21%至5670万元；净利则同比上扬7.6%至1620万元。</summary>
-    <category term="评股论经"/>
-    <published>2026-12-16T18:15:30+08:00</published>
+    <link href="https://www.zaobao.com.sg/news/sea/story20261216-10165489"/>
+    <summary>马来西亚国民阵线成员巫统否认准备退出联邦团结政府，也否认准备在霹雳州和彭亨州推动州选举。巫统也重申将支持首相安华领导的联邦团结政府，直到本届国会解散。</summary>
+    <category term="巫统"/>
+    <category term="安华"/>
+    <category term="槟城"/>
+    <published>2026-12-16T23:35:35+08:00</published>
   </entry>
   <entry>
     <id>https://www.zaobao.com.sg/news/sea/story20261216-10165220</id>
     <title>高薪招聘诱东南亚人赴俄参战 泰菲设法营救受招募公民</title>
-    <updated>2026-12-16T13:57:41+00:00</updated>
+    <updated>2026-12-16T16:12:19.907886+00:00</updated>
     <author>
       <name>联合早报</name>
     </author>
@@ -1941,7 +2052,7 @@
 </p>
 <p>除了泰国公民，不少菲律宾公民也深陷俄罗斯军队中。
 </p>
-<p align="center"><img alt="菲逮捕涉人口贩运招募者 东南亚民众述赴俄经历" loading="lazy" src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/4bdfe6dcf6cfaddd94213af987da4406870c0af0217ce505eb94818e95169983?w=1200&ssl=1&quality=75"/>
+<p align="center"><img alt="菲逮捕涉人口贩运招募者 东南亚民众述赴俄经历" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4bdfe6dcf6cfaddd94213af987da4406870c0af0217ce505eb94818e95169983&q=75"/>
 </p>
 <p align="center"><em>菲逮捕涉人口贩运招募者 东南亚民众述赴俄经历</em>
 </p>
@@ -2328,51 +2439,5 @@
     <category term="集装箱"/>
     <category term="大士港口"/>
     <published>2026-12-16T17:00:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.zaobao.com.sg/news/sea/story20261216-10163001</id>
-    <title>默迪卡民调：安华满意度上升至56%</title>
-    <updated>2026-12-16T14:27:15.855368+00:00</updated>
-    <author>
-      <name>联合早报</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img alt="马来西亚独立民调机构默迪卡中心星期三（12月16日）发布的最新民调显示，首相安华的满意度从今年8月的50%上升至56%，四个月内上升6个百分点。 （取自安华脸书）" loading="lazy" src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b697cd46dab8dbd3d8e71f4b8bea70f38349a0b91f412e21cd29867f1ee2d506?w=1200&ssl=1&quality=75"/>
-</p>
-<p align="center"><em>马来西亚独立民调机构默迪卡中心星期三（12月16日）发布的最新民调显示，首相安华的满意度从今年8月的50%上升至56%，四个月内上升6个百分点。 （取自安华脸书）</em>
-</p>
-<p>（吉隆坡综合讯）最新民意调查显示，马来西亚首相安华的满意度从今年8月的50%上升至56%，远高于国内其他政治领袖。
-</p>
-<p>据《星洲日报》报道，独立民调机构默迪卡民调中心星期三（12月16日）公布的最新民调显示，受访的首投族及第二次投票的选民中，约三分之二对安华的表现给出正面评价。
-</p>
-<p>满意度居次的是前首相及现任反对党土著团结党主席慕尤丁，满意度为34%，落后安华22个百分点。
-</p>
-<p>其他政治领袖满意度依序为前经济部长拉菲兹（32%）、伊斯兰党主席哈迪阿旺（25%），以及副首相兼国民阵线和巫统主席阿末扎希（22%）。
-</p>
-<p>民调显示，56%受访者满意安华表现，41%则不满意，净满意度达正15个百分点，是五名受调查的政治领袖中，唯一取得正净满意度的领袖。不过，马来裔受访者中，约半数不满安华的表现。
-</p>
-<p align="center"><img alt="首相也不例外 安华：政府领导人都应申报资产" loading="lazy" src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/2cf14aabf3e77a857c6642384a0f8074b18ee9613d4d1f89d46992591d6e8c2c?w=1200&ssl=1&quality=75"/>
-</p>
-<p align="center"><em>首相也不例外 安华：政府领导人都应申报资产</em>
-</p>
-<p align="center"><img alt="纳入宗教与慈善组织 马国扩大柴油补贴范围" loading="lazy" src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/126d0a788a090c528ad51cba1d3c3fb2d5c976172dfe9002fac075d599841aa8?w=1200&ssl=1&quality=75"/>
-</p>
-<p align="center"><em>纳入宗教与慈善组织 马国扩大柴油补贴范围</em>
-</p>
-<p>默迪卡中心认为，安华满意度提升的关键因素在于政府推出多项重要措施，例如惠及全民的汽油补贴计划，以及近期获得通过的2027年财政预算案。
-</p>
-<p>报告指出，民众对预算案的满意度达59%，另有57%受访者认同预算案反映团结政府了解人民的问题。
-</p>
-<p>在联邦政府整体表现方面，57%受访者表示满意，42%则不满意。其中，受访者对政府提升行政效率及改善种族关系的满意度皆为55%，其次是协助陷入财务困境者（54%）、推动经济增长（53%），以及提升政府官员廉正水平（49%）；另有超过半数的受访者不满政府在应对生活费和维护法治方面的表现。
-</p>
-<p>另外，有48%受访者认为国家正朝着正确方向迈进，较去年12月有所改善。不过，仍有高达46%受访者不认同这个看法。
-</p>
-<p>这项民调于11月13日至12月5日进行，共有1213人参与。
-</p>]]></content>
-    <link href="https://www.zaobao.com.sg/news/sea/story20261216-10163001"/>
-    <summary>（吉隆坡综合讯）最新民意调查显示，马来西亚首相安华的满意度从今年8月的50%上升至56%，远高于国内其他政治领袖。</summary>
-    <category term="马来西亚首相"/>
-    <category term="安华"/>
-    <category term="民调"/>
-    <published>2026-12-16T15:59:16+08:00</published>
   </entry>
 </feed>
