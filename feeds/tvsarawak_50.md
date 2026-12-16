@@ -1,8 +1,80 @@
+### 高额采购订单诱上钩 古晋男6次转账失12万
+
+*2026-12-16 04:50｜Jeeridyne*
+
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2023/12/PIXX-20231222-ENVATO-SCAM.jpg?w=800&ssl=1&quality=75"></div>
+
+（古晋16日讯）一名41岁男子坠入网上招标采购便携式储能电源的诈骗陷阱，先后进行6次银行转账，最终损失12万2000令吉。
+
+古晋警区主任艾力申助理总监指出，受害者于本月3日接获一名陌生人士联系，对方声称有意采购一批Anker Solix F3800 Portable Power Station（便携式储能电源）。
+
+“有关采购项目的报价总额高达166万7880令吉，货物将运送至砂多个地区。”
+
+他说，受害者随后获得一组供应商联络号码，以便安排订购事宜。
+
+受害者于本月9日至14日期间，分6次将款项转入两个不同银行账户。
+
+不过，受害者后来发现，供应商公司提供的产品照片疑似由人工智能（AI）生成或经过修改，才惊觉可能坠入骗局。
+
+他说，这起诈骗案导致受害者蒙受12万2000令吉损失。
+
+警方目前援引刑事法典第420条文（欺诈）调查此案。
+
+
+---
+### 网络攻击威胁加剧 加拿大强化全民应变
+
+*2026-12-16 04:30｜Jeeridyne*
+
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2024/03/cyber-security-e1711534512510.jpg?w=800&ssl=1&quality=75"></div>
+
+（加拿大16日讯）随着网络安全威胁持续升高，加拿大政府近期也遭遇网络攻击，部分政府系统受到影响。为降低网络攻击及数码服务中断对日常生活造成的冲击，当局发布最新应急指南，呼吁民众提前做好防范与应对准备。
+
+根据指南，民众受促预先制定家庭应急计划，以便在通讯或互联网服务中断时，能妥善安排家人联络及应对措施。
+
+当局也建议民众准备少量小面额现金，并备妥足以维持至少3天的应急物资，以应付突发情况。
+
+加拿大紧急事务管理与社区韧性部长埃莉诺奥尔谢夫斯基表示，这项措施旨在确保民众能及时获取可靠资讯，并掌握实用网络安全知识与应对方法，进一步提升家庭及社区应变能力。
+
+同时，加拿大政府也推出国家网络安全行动计划，以强化国家网络防御能力，包括提升网络系统安全，以及加强能源、通讯、交通和金融等关键基础设施防护。
+
+这项行动是在加拿大政府近期遭遇疑似利用人工智能技术辅助发动的网络攻击后推出。有关事件影响部分政府系统，也进一步凸显人工智能技术发展所带来的网络安全风险。
+
+加拿大总理马克卡尼也发出警告，过去几个月，全球网络攻击整体规模可能已扩大至原来10倍，并呼吁国际社会加强合作，共同应对日益严峻的网络安全挑战。
+
+
+---
+### 空军涉运毒案再揭内幕 警锁定沙巴2疑似主脑
+
+*2026-12-16 04:18｜Jeeridyne*
+
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/IMG_4254.jpg?w=800&ssl=1&quality=75"></div>
+
+（雅加达16日讯）利用大马皇家空军资产走私毒品案再有新进展！大马皇家警察已锁定另两名身在沙巴的疑似幕后主脑，并发现涉案贩毒集团与印尼加里曼丹贩毒网络有所关联。
+
+武吉阿曼毒品罪案调查部总监拿督胡仙奥玛指出，警方调查发现，德维乌丁并非这起案件唯一疑似幕后主脑，另有两名身在沙巴的人士，涉嫌参与操控有关贩毒活动。
+
+他证实，在沙巴活动的贩毒集团，与印尼北加里曼丹的贩毒网络有所关联。警方相信，流入加里曼丹的毒品是来自沙巴贩毒集团。
+
+胡仙奥玛说，警方目前正与印尼警方加强情报交流，以进一步查明跨境贩毒网络运作模式，以及各涉案人员之间的联系与分工。
+
+“确实还有其他幕后主脑，我们已锁定两名身在沙巴的人士。目前我可以透露的是，在沙巴活动的贩毒集团与加里曼丹贩毒集团有所关联。我们相信，流入加里曼丹的毒品来自沙巴贩毒集团。”
+
+另一方面，德维乌丁于本月9日在印尼北加里曼丹省打拉根落网，随后被押往雅加达。
+
+这名被列为案件主要嫌犯的人士，涉嫌利用大马皇家空军资产走私毒品，预计于今日（16日）由印尼全国警察总长苏尤迪正式移交给大马警方。
+
+至于将嫌犯押返马来西亚的具体安排，目前仍由马印双方警方协调处理。
+
+双方也将继续加强情报合作，深入追查其他涉案人员及其在跨境贩毒网络中所扮演的角色，以进一步瓦解有关贩毒集团。
+
+
+---
 ### 安益有意会晤砂盟 阿邦佐持开放态度
 
 *2026-12-15 11:12｜Jeeridyne*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-15-at-1.26.46-PM.jpeg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-15-at-1.26.46-PM.jpeg?w=800&ssl=1&quality=75"></div>
 
 （古晋15日讯）在本届砂选举中以独立候选人身份赢得牛麻议席的安益查纳，日前表达有意与砂盟会面的意愿，砂盟主席拿督巴丁宜丹斯里阿邦佐哈里表示，他对此持开放态度，也愿意听取对方想法。
 
@@ -22,7 +94,7 @@
 
 *2026-12-15 11:06｜Jeeridyne*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-15-at-1.26.50-PM.jpeg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-15-at-1.26.50-PM.jpeg?w=800&ssl=1&quality=75"></div>
 
 （古晋15日讯）刚落幕的第13届砂选举，砂盟赢得82个议席中的77席，较上届增加一席，继续以绝对多数掌握砂议会主导权。
 
@@ -37,92 +109,6 @@
 “感谢人民对砂盟信任，让我们赢得77个议席，比上届76席多了一席。因此，我们肩负的责任也更大。这就是为何我并不急于作出决定（组内阁），因为我们必须考虑2030年之后的发展方向。“
 
 “到了2030年，我们当然要看看年轻一代和年长一代各自能发挥什么作用，以及他们所具备的经验。只要有经验，就没有问题。”
-
-
----
-### 《本草纲目》传世数百年 古方记载仍须科学审视
-
-*2026-12-15 10:52｜Jeeridyne*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-15-at-5.40.35-PM.jpeg&q=75"></div>
-
-（古晋15日讯）明代医药学家李时珍耗时27年编纂的《本草纲目》，不仅是中国传统本草学的重要典籍，也在2011年被列入联合国教科文组织《世界记忆名录》，成为具有国际影响力的医学文献。
-
-不过，随着现代医学及科学研究不断发展，书中部分沿袭古代观念的药方，也引发研究者对其科学性及实际应用的讨论。
-
-砂中医研究者陈中兴与来自台湾的中华古传手法研究会会长张定国，日前在古晋交流时指出，研究《本草纲目》除了肯定其历史贡献，也应以现代科学角度审视部分古代药方，区分传统文献记载与经过科学验证的医学知识。
-
-两人指出，《本草纲目》原版所收录的药用物质，不仅包括植物，也涵盖动物、矿物及其他物品。其中，部分附方涉及以日常物件或动物组织入药，在现代科学认知下，相关用药方式已引起不少讨论。
-
-他们举例说，书中部分古代药方曾记载，将吊死者使用过的绳索烧成灰后让病人服用，以作为治疗癫狂方法；另外，也有以寡妇床前土治疗疮症，以及使用屋漏水、古冢中水、车辙中水和三家洗碗水等作为治病用水的记载。
-
-两人认为，这些内容反映了古代社会对疾病、药物及自然现象的认知，也夹杂当时传统观念与民间信仰。因此，阅读和研究这些记载时，有必要结合时代背景，并以现代科学标准加以辨析。
-
-他们指出，随着医学知识不断进步，部分传统药方在清代、民国时期及新中国成立后，陆续受到学界质疑。如何从古籍中保留有价值的医药知识，同时审视缺乏科学依据的内容，是现代中医药研究值得关注的课题。
-
-尽管如此，两人强调，《本草纲目》仍是李时珍毕生心血结晶，也是中国传统医药文化的重要传世著作。
-
-全书收录约1892种药用物质，涵盖植物、动物及矿物等，系统整理当时的药物知识与相关记载，对后世中医药研究及自然科学发展具有重要文献价值。
-
-他们认为，在传承传统中医药文化的同时，也应秉持科学与严谨态度，进一步整理和研究古籍，让传统医药知识在现代社会中获得更准确认识与发展。
-
-
----
-### 砂放眼500万人口 释放经济增长潜力
-
-*2026-12-15 10:42｜Jeeridyne*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-15T142737.436.png&q=75"></div>
-
-（古晋15日讯）砂放眼将人口增加至500万人，以充分发挥砂经济增长潜力，同时加强人才培育及提升家庭福祉。
-
-砂总理拿督巴丁宜丹斯里阿邦佐哈里指出，砂目前人口约为260万，相较于一些土地面积相近的国家，现有人口规模仍有增长空间，尚未充分发挥砂经济潜力。
-
-他说，砂需要更多具备专业技能的优质人才，才能更有效地善用现有经济资源，推动经济增长，并进一步提升人民生活水平。
-
-他指出，在500万人口目标当中，约20%砂子民即使身在海外，依然能为砂发展作出贡献，并将砂发展模式及品牌推向国际市场。
-
-“因此，我认为砂需约500万人口。假设当中有20%身在海外，他们依然可将砂发展模式，或‘砂品牌’，带到国际市场。”
-
-阿邦佐哈里今日为国家人口及家庭发展局（LPPKN）家庭中心主持开幕仪式后，在记者会上这么表示。
-
-免费教育减轻家庭负担 生育支援提升家庭福祉
-
-另一方面，阿邦佐哈里指出，推动人口增长也与生活成本及家庭经济负担息息相关，尤其是养育子女所涉及的各项开销。
-
-他说，砂政府推行免费高等教育政策，旨在减轻家长在子女教育方面的经济压力，让家庭能节省更多开销，用于日常生活及养育下一代。
-
-“如今教育费用由砂政府承担，家长便能将原本用于教育的开销，转作其他家庭用途；否则，这些费用就必须由家庭自行承担。”
-
-除了经济及教育方面的支持，他也强调，医疗服务同样是维护家庭福祉的重要一环，尤其是协助面对生育困难的夫妻。
-
-他希望，相关生育治疗服务能持续为有需要夫妻提供支持，让更多家庭有机会实现生儿育女愿望，同时进一步提升砂家庭幸福与福祉。
-
-
----
-### 未来五年经济转型 阿邦佐：砂加速国际布局
-
-*2026-12-15 10:33｜Jeeridyne*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-15-at-1.26.47-PM.jpeg&q=75"></div>
-
-（古晋15日讯）砂计划在未来五年推动经济发展模式转型，将市场重心进一步拓展至国际市场，减少对国内经济活动的依赖，积极迈向“外向型”经济发展。
-
-砂总理拿督巴丁宜丹斯里阿邦佐哈里指出，砂必须更有效地善用现有经济资源，同时加强高技能人才培育，以满足全球市场需求，提升整体经济竞争力。
-
-他说，人才发展不应局限于砂境内就业机会，也应为砂子民开拓海外就业及发展空间，让本地人才有机会参与国际市场，发挥专业所长。
-
-“为进一步扩大国际布局，砂也计划由砂能源公司与砂石油公司合作，在阿联酋阿布扎比设立办事处，加强双方在石油与天然气领域的联系及合作。”
-
-阿邦佐哈里表示，有关公司的首席执行员已到访砂，并原则上同意这项安排。届时，阿布扎比将成为砂拓展海外业务的另一重要据点，与印尼坤甸、新加坡及汶莱的海外布局相互配合。
-
-“我们的经济不能只局限于国内市场，而必须积极拓展海外市场。这是我对未来五年的期望，也是砂经济发展方向的一项新转变。”
-
-阿邦佐哈里今日为国家人口及家庭发展局（LPPKN）家庭中心主持开幕仪式后，在记者会上这么表示。
-
-他进一步指出，推动经济转型也包括扩大砂企业在国际市场的业务版图，让更多本地企业走向海外，同时为砂子民创造更多国际就业及发展机会。
-
-他以砂手工艺产业为例，指相关产品已成功打入美国市场，不仅有助于提升本地产品的国际知名度，也为砂子民参与海外产品推广及营销活动创造更多机会。
 
 
 ---
@@ -186,39 +172,119 @@ Dalam aspek penguatkuasaan, beliau berkata Jabatan Tenaga Kerja (JTK) akan mener
 
 
 ---
-### Andmesh, bunga api 10 minit gegarkan Sarawak Countdown 2027
+### 《本草纲目》传世数百年 古方记载仍须科学审视
 
-*2026-12-15 05:17｜TVS*
+*2026-12-15 10:52｜Jeeridyne*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-12-4.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-15-at-5.40.35-PM.jpeg?w=800&ssl=1&quality=75"></div>
 
-KUCHING, 15 Dis: Penyanyi popular Indonesia, Andmesh Kamaleng bakal menjadi antara tarikan utama Sarawak Countdown 2027 apabila tampil menghiburkan orang ramai secara percuma di Tebingan Kuching pada 31 Disember ini.
+（古晋15日讯）明代医药学家李时珍耗时27年编纂的《本草纲目》，不仅是中国传统本草学的重要典籍，也在2011年被列入联合国教科文组织《世界记忆名录》，成为具有国际影响力的医学文献。
 
-Sambutan ambang tahun baharu itu turut dimeriahkan dengan pertunjukan bunga api selama 10 minit serta persembahan dron tepat pada tengah malam.
+不过，随着现代医学及科学研究不断发展，书中部分沿袭古代观念的药方，也引发研究者对其科学性及实际应用的讨论。
 
-Menteri Pelancongan, Industri Kreatif dan Seni Persembahan Sarawak, Dato Sri Abdul Karim Rahman Hamzah berkata, keputusan membawa kembali penyanyi itu ke Sarawak mengambil kira popularitinya dalam kalangan peminat tempatan serta sambutan menggalakkan terhadap konsertnya sebelum ini.
+砂中医研究者陈中兴与来自台湾的中华古传手法研究会会长张定国，日前在古晋交流时指出，研究《本草纲目》除了肯定其历史贡献，也应以现代科学角度审视部分古代药方，区分传统文献记载与经过科学验证的医学知识。
 
-“Sebelum ini, beliau pernah mengadakan konsert di Stadium Perpaduan dengan semua tiket habis dijual. Saya sendiri hadir dan persembahannya sangat menghiburkan.
+两人指出，《本草纲目》原版所收录的药用物质，不仅包括植物，也涵盖动物、矿物及其他物品。其中，部分附方涉及以日常物件或动物组织入药，在现代科学认知下，相关用药方式已引起不少讨论。
 
-“Saya fikir itu juga antara sebab kita membawanya kembali untuk orang ramai. Jika sebelum ini konsertnya berbayar, kali ini orang ramai khususnya rakyat Sarawak berpeluang menyaksikannya secara percuma,” katanya pada sidang media Sarawak Countdown 2027 di sini, hari ini.
+他们举例说，书中部分古代药方曾记载，将吊死者使用过的绳索烧成灰后让病人服用，以作为治疗癫狂方法；另外，也有以寡妇床前土治疗疮症，以及使用屋漏水、古冢中水、车辙中水和三家洗碗水等作为治病用水的记载。
 
-Selain Andmesh, sambutan bertemakan ‘Let’s Celebrate’ itu turut menampilkan penyanyi popular tanah air, Hael Husaini, Adira dan Noh Salleh.
+两人认为，这些内容反映了古代社会对疾病、药物及自然现象的认知，也夹杂当时传统观念与民间信仰。因此，阅读和研究这些记载时，有必要结合时代背景，并以现代科学标准加以辨析。
 
-Barisan artis tempatan turut diberi peluang berkongsi pentas menerusi persembahan diiringi Simfoni Orkestra Negeri Sarawak (SONS) Big Band.
+他们指出，随着医学知识不断进步，部分传统药方在清代、民国时期及新中国成立后，陆续受到学界质疑。如何从古籍中保留有价值的医药知识，同时审视缺乏科学依据的内容，是现代中医药研究值得关注的课题。
 
-Sambutan itu turut mengetengahkan bakat muda daripada Kelas Bimbingan Seni Majlis Seni Sarawak dan Junior SONS sebagai sebahagian usaha melahirkan pelapis industri kreatif negeri.
+尽管如此，两人强调，《本草纲目》仍是李时珍毕生心血结晶，也是中国传统医药文化的重要传世著作。
 
-Abdul Karim berkata, acara yang berlangsung dari jam 3 petang hingga 1.30 pagi itu dibahagikan kepada tiga segmen, iaitu prapersembahan, acara rasmi dan persembahan selepas tengah malam.
+全书收录约1892种药用物质，涵盖植物、动物及矿物等，系统整理当时的药物知识与相关记载，对后世中医药研究及自然科学发展具有重要文献价值。
 
-Segmen rasmi bermula jam 10 malam dengan persembahan pembukaan khas serta tayangan video terbitan Unit Komunikasi Awam Sarawak (UKAS), sebelum kemuncaknya menerusi pertunjukan bunga api dan dron tepat tengah malam.
+他们认为，在传承传统中医药文化的同时，也应秉持科学与严谨态度，进一步整理和研究古籍，让传统医药知识在现代社会中获得更准确认识与发展。
 
-Yang di-Pertua Negeri Sarawak, Tun Pehin Sri Dr Wan Junaidi Tuanku Jaafar dan Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg turut dijadualkan menghadiri sambutan berkenaan.
 
-Menurut Abdul Karim, penganjuran acara tahunan itu juga diharap dapat menarik lebih ramai pelancong dari negara jiran, khususnya Indonesia, untuk berkunjung ke Sarawak.
+---
+### The Cats turun tanpa lapan tonggak, Aidil tetap optimis
 
-“Saya masih ingat tahun lalu, selama tiga hari pada 29, 30 dan 31 Disember berlaku kesesakan di pintu masuk sempadan Tebedu dan Lundu apabila ramai pengunjung dari Indonesia mahu memasuki Sarawak.
+*2026-12-15 15:13｜Shafik Ahmad*
 
-“Kita berharap acara ini dapat menggalakkan lebih ramai pengunjung, terutama dari negara jiran, datang ke Kuching, meneroka tarikan di Sarawak serta mengenali kekayaan budaya, layanan mesra dan kreativiti masyarakat kita,” katanya.
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/IMG_2975.JPG.jpeg?w=800&ssl=1&quality=75"></div>
+
+HO CHI MINH, 15 Dis: Kuching City FC berdepan cabaran getir apabila terpaksa turun tanpa khidmat lapan pemain menjelang aksi menentang Ho Chi Minh City FC dalam saingan Kumpulan A ASEAN Shopee Cup di Vietnam.
+
+Ketua jurulatihnya Aidil Sharin Sahak, mengakui ketiadaan beberapa tonggak utama memberi cabaran besar kepada persiapan pasukan, terutama apabila beraksi di gelanggang lawan.
+
+Bagaimanapun, beliau menegaskan situasi itu bukan alasan untuk skuad The Cats memberikan persembahan kurang memberangsangkan, sebaliknya tetap yakin dengan kemampuan pemain yang tersedia.
+
+“Beraksi di tempat lawan sememangnya bukan sesuatu yang mudah kerana setiap pasukan mempunyai kekuatan tersendiri, lebih-lebih lagi apabila bermain di laman sendiri.
+
+“Kami tidak mempunyai semua pemain terbaik, tetapi itu bukan alasan. Saya percaya kepada pemain yang ada dan mereka yang diturunkan esok pasti akan memberikan komitmen 100 peratus serta persembahan terbaik,” katanya.
+
+Pengendali dari Singapura itu berkata demikian pada sidang media pra perlawanan di Ho Chi Minh pada Selasa.
+
+Menurut Aidil, lapan pemain tidak dapat diturunkan bagi perlawanan itu, termasuk dua pemain yang masih belum dapat menyertai pasukan di Vietnam meskipun urusan berkaitan kehadiran mereka sebelum ini dijangka diselesaikan.
+
+Beliau mengakui keadaan itu menyukarkan tugas kejurulatihan, khususnya dalam merancang persiapan apabila status ketersediaan pemain masih belum dapat dipastikan.
+
+“Sebagai jurulatih, bukan mudah untuk membuat persiapan apabila kita tidak mempunyai pemain yang diperlukan dan pada masa sama tidak mengetahui sama ada mereka boleh diturunkan atau sebaliknya.
+
+“Apa pun saya tetap percaya kepada pemain yang ada bersama pasukan ketika ini kerana mereka sudah bersedia dan kami akan memberikan yang terbaik untuk memastikan kedudukan dalam kumpulan terus terpelihara,” katanya.
+
+Justeru, Kuching City perlu memanfaatkan sepenuhnya kekuatan pemain sedia ada bagi menghadapi cabaran Ho Chi Minh City FC, dalam usaha membawa pulang keputusan positif dari bumi Vietnam. — TVS
+
+
+---
+### 砂放眼500万人口 释放经济增长潜力
+
+*2026-12-15 10:42｜Jeeridyne*
+
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-15T142737.436.png?w=800&ssl=1&quality=75"></div>
+
+（古晋15日讯）砂放眼将人口增加至500万人，以充分发挥砂经济增长潜力，同时加强人才培育及提升家庭福祉。
+
+砂总理拿督巴丁宜丹斯里阿邦佐哈里指出，砂目前人口约为260万，相较于一些土地面积相近的国家，现有人口规模仍有增长空间，尚未充分发挥砂经济潜力。
+
+他说，砂需要更多具备专业技能的优质人才，才能更有效地善用现有经济资源，推动经济增长，并进一步提升人民生活水平。
+
+他指出，在500万人口目标当中，约20%砂子民即使身在海外，依然能为砂发展作出贡献，并将砂发展模式及品牌推向国际市场。
+
+“因此，我认为砂需约500万人口。假设当中有20%身在海外，他们依然可将砂发展模式，或‘砂品牌’，带到国际市场。”
+
+阿邦佐哈里今日为国家人口及家庭发展局（LPPKN）家庭中心主持开幕仪式后，在记者会上这么表示。
+
+免费教育减轻家庭负担 生育支援提升家庭福祉
+
+另一方面，阿邦佐哈里指出，推动人口增长也与生活成本及家庭经济负担息息相关，尤其是养育子女所涉及的各项开销。
+
+他说，砂政府推行免费高等教育政策，旨在减轻家长在子女教育方面的经济压力，让家庭能节省更多开销，用于日常生活及养育下一代。
+
+“如今教育费用由砂政府承担，家长便能将原本用于教育的开销，转作其他家庭用途；否则，这些费用就必须由家庭自行承担。”
+
+除了经济及教育方面的支持，他也强调，医疗服务同样是维护家庭福祉的重要一环，尤其是协助面对生育困难的夫妻。
+
+他希望，相关生育治疗服务能持续为有需要夫妻提供支持，让更多家庭有机会实现生儿育女愿望，同时进一步提升砂家庭幸福与福祉。
+
+
+---
+### 未来五年经济转型 阿邦佐：砂加速国际布局
+
+*2026-12-15 10:33｜Jeeridyne*
+
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-15-at-1.26.47-PM.jpeg?w=800&ssl=1&quality=75"></div>
+
+（古晋15日讯）砂计划在未来五年推动经济发展模式转型，将市场重心进一步拓展至国际市场，减少对国内经济活动的依赖，积极迈向“外向型”经济发展。
+
+砂总理拿督巴丁宜丹斯里阿邦佐哈里指出，砂必须更有效地善用现有经济资源，同时加强高技能人才培育，以满足全球市场需求，提升整体经济竞争力。
+
+他说，人才发展不应局限于砂境内就业机会，也应为砂子民开拓海外就业及发展空间，让本地人才有机会参与国际市场，发挥专业所长。
+
+“为进一步扩大国际布局，砂也计划由砂能源公司与砂石油公司合作，在阿联酋阿布扎比设立办事处，加强双方在石油与天然气领域的联系及合作。”
+
+阿邦佐哈里表示，有关公司的首席执行员已到访砂，并原则上同意这项安排。届时，阿布扎比将成为砂拓展海外业务的另一重要据点，与印尼坤甸、新加坡及汶莱的海外布局相互配合。
+
+“我们的经济不能只局限于国内市场，而必须积极拓展海外市场。这是我对未来五年的期望，也是砂经济发展方向的一项新转变。”
+
+阿邦佐哈里今日为国家人口及家庭发展局（LPPKN）家庭中心主持开幕仪式后，在记者会上这么表示。
+
+他进一步指出，推动经济转型也包括扩大砂企业在国际市场的业务版图，让更多本地企业走向海外，同时为砂子民创造更多国际就业及发展机会。
+
+他以砂手工艺产业为例，指相关产品已成功打入美国市场，不仅有助于提升本地产品的国际知名度，也为砂子民参与海外产品推广及营销活动创造更多机会。
 
 
 ---
@@ -226,7 +292,7 @@ Menurut Abdul Karim, penganjuran acara tahunan itu juga diharap dapat menarik le
 
 *2026-12-15 09:15｜Dawson*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FDSC_1752-scaled-e1797321284588.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/DSC_1752-scaled-e1797321284588.jpg?w=800&ssl=1&quality=75"></div>
 
 （布城15日讯）卫生部放眼在2028年之前，全面落实在基层医疗诊所及牙科诊所的数码化，而医院则定于2030年全面数码化。
 
@@ -250,7 +316,7 @@ Menurut Abdul Karim, penganjuran acara tahunan itu juga diharap dapat menarik le
 
 *2026-12-15 09:12｜Dawson*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPUDIN.UDIN_.JPG-e1797317023450.jpeg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PUDIN.UDIN_.JPG-e1797317023450.jpeg?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡15日讯）武吉阿曼毒品罪案调查组团队，目前已抵达印尼，以敲定将涉嫌利用军事资产走私毒品集团主谋德维乌丁带回国程序。
 
@@ -278,7 +344,7 @@ Menurut Abdul Karim, penganjuran acara tahunan itu juga diharap dapat menarik le
 
 （古晋15日讯）砂拉越在2025年马来西亚家庭幸福指数中，以满分10分获得9.57分，成为全国排名第一邦区，在全国家庭幸福评估中位居榜首。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-16-3.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-16-3.png?w=800&ssl=1&quality=75"></div>
 
 （古晋15日讯）砂拉越在2025年全马家庭幸福指数中，以满分10分获得9.57分，成为全国排名第一邦区，在全国家庭幸福评估中位居榜首。
 
@@ -304,7 +370,7 @@ Menurut Abdul Karim, penganjuran acara tahunan itu juga diharap dapat menarik le
 
 *2026-12-15 09:07｜Siaw Yan*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-12-4.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-12-4.png?w=800&ssl=1&quality=75"></div>
 
 （古晋15日讯）2027年砂跨年庆典将于本月31日在古晋河滨公园盛大举行，届时将在午夜12时呈献长达10分钟的烟花秀及无人机表演，陪伴民众迎接新年的到来。
 
@@ -331,30 +397,6 @@ Menurut Abdul Karim, penganjuran acara tahunan itu juga diharap dapat menarik le
 “我仍记得去年12月29日、30日及31日，西连打必禄及伦乐的边境关卡连续三天出现拥堵情况，因为大批印尼游客准备入境砂。”
 
 “我们希望通过这项活动，吸引更多游客，尤其是邻国游客到访古晋，探索砂的旅游景点，同时感受我们丰富的文化、热情好客的民风及多元创意。”
-
-
----
-### BN dan PH bermesyuarat serentak malam ini di tengah-tengah spekulasi pergeseran kerajaan
-
-*2026-12-15 13:35｜更新：2026-12-15 13:43｜Vivie Emirza*
-
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-15-at-21.33.08.jpeg?w=800&ssl=1&quality=75"></div>
-
-KUALA LUMPUR, 15 Dis: Dua gabungan utama yang membentuk Kerajaan Perpaduan iaitu Pakatan Harapan (PH) dan Barisan Nasional (BN) mengadakan mesyuarat secara berasingan malam ini.
-
-Perkembangan itu berlaku susulan pergeseran politik yang membabitkan kedua-dua tonggak pentadbiran Kerajaan Persekutuan berkenaan sejak beberapa bulan lalu.
-
-Di Menara Dato’ Onn, Pusat Dagangan Dunia Kuala Lumpur (WTCKL) yang menempatkan ibu pejabat UMNO, tumpuan terarah kepada Mesyuarat Majlis Kerja Tertinggi (MKT) parti itu. Mesyuarat berkenaan dipengerusikan Presiden UMNO merangkap Pengerusi BN dan Timbalan Perdana Menteri, Datuk Seri Dr Ahmad Zahid Hamidi.
-
-Turut kelihatan tiba bagi menghadiri mesyuarat tersebut ialah Timbalan Presiden UMNO, Datuk Seri Mohamad Hasan; Naib Presiden UMNO, Datuk Seri Mohamed Khaled Nordin, Datuk Seri Johari Abdul Ghani dan Datuk Seri Wan Rosdy Wan Ismail; serta Setiausaha Agung UMNO, Datuk Dr Asyraf Wajdi Dusuki. Hadir sama Menteri di Jabatan Perdana Menteri (Undang-Undang dan Reformasi Institusi), Datuk Seri Azalina Othman Said; Pengerusi BN Melaka, Datuk Seri Ab Rauf Yusoh; serta Ahli MKT UMNO, Datuk Seri Dr Ahmad Maslan.
-
-Pemerhatian TVS di lokasi mendapati mesyuarat itu masih berlangsung setakat jam 9 malam ini, manakala pengamal media terus berkumpul di pekarangan bangunan bagi menantikan sebarang kenyataan rasmi.
-
-Terdahulu, tular di media sosial dakwaan kononnya kakitangan pejabat menteri daripada BN mula mengosongkan ruang kerja masing-masing sebagai persediaan melepaskan jawatan dalam Kabinet, namun kesahihan maklumat tersebut belum dapat dipastikan.
-
-Pada masa sama, kepimpinan PH turut dilaporkan mengadakan mesyuarat secara berasingan di Putrajaya malam ini.
-
-BERITA LANJUT MENYUSUL.-TVS
 
 
 ---
@@ -437,59 +479,3 @@ BERITA LANJUT MENYUSUL.-TVS
 “那么，我们为何要向那些愚弄我们的少数群体低头？这是一个值得深思的问题。”
 
 为此，安华强调，年轻一代应积极发挥自身作用，推动社会变革，并确保团结始终是国家发展的力量之源。
-
-
----
-### 俄乌达阶段性停火 圣诞新年暂息战火
-
-*2026-12-15 04:11｜Jeeridyne*
-
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/AFP__20261210__E26W3NQ__v1__MidRes__UkraineRussiaConflictWarChristmas.jpg?w=800&ssl=1&quality=75"></div>
-
-（莫斯科15日讯）俄罗斯国防部周一宣布，俄军将在圣诞节、新年及东正教圣诞节期间，分三个阶段实施停火，每阶段为期48小时。
-
-乌克兰总统泽连斯基也证实，俄乌双方已就三阶段停火安排达成协议，并希望借此为推动和平谈判创造契机。
-
-根据俄罗斯国防部公布的安排，首轮停火将于莫斯科时间12月24日凌晨零时零一分开始，至12月26日凌晨零时零一分结束。
-
-第二轮停火则定于12月31日凌晨零时零一分生效，持续至明年1月2日凌晨零时零一分。第三轮停火安排在明年1月6日至8日。三轮停火各为期48小时。
-
-俄罗斯国防部发表声明指出，停火期间，俄军将全面停止在乌克兰全境展开炮击、导弹袭击及空袭行动，同时暂停使用各类远程精确制导武器和无人机发动军事攻击。
-
-美国总统特朗普上周五与俄罗斯总统普京通电话后表示，普京已同意在新年及东正教圣诞节期间实施停火。俄罗斯随后证实，停火安排也将涵盖12月下旬圣诞节假期。
-
-部分东正教信徒按照旧历，每年1月7日庆祝圣诞节，而大多数其他基督教教派则在12月25日庆祝。
-
-自俄罗斯于2022年对乌克兰发动全面军事行动以来，乌克兰政府已通过立法，将官方圣诞节日期从原本1月7日调整至12月25日。
-
-泽连斯基周一表示，乌克兰已做好落实全面停火准备，双方预计将在未来数天内敲定具体军事执行细节。
-
-他希望，这次停火能成为推动和平谈判的重要契机，而不是在短暂休战后，再度陷入战火。
-
-俄乌冲突至今已持续近五年。期间，双方曾多次实施临时停火，但相关安排往往伴随着双方互相指责对方违反协议情况，停火成效也因此受到质疑。
-
-
----
-### 北马电召车司机协会 欢迎制定最低收费标准
-
-*2026-12-15 04:04｜Siaw Yan*
-
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2024/07/PIXX-20240718-ENVATO-PEMANDU.jpg?w=800&ssl=1&quality=75"></div>
-
-（古晋15日讯）政府促请大马零工经济理事会（MyGig）在2027年4月前，敲定电召车及外送服务领域最低收费标准的落实方案，获得北马电召车司机协会（NeHDA）的欢迎。
-
-该协会主席扎比迪表示，有关举措符合零工工作者每日面对的实际情况，尤其是收费不稳定及营运成本不断攀升的问题。
-
-他指出，城市与乡区的电召车及外送服务收费存在显著差距，进而影响司机和外送员的收入。
-
-“长期以来，电召车司机及外送员被迫独自承担营运风险，因为基本收费往往与当前营运成本及路程所耗费的时间不成正比。”
-
-扎比迪说，确保平台业者的利润与零工工作者的福利及净收入取得平衡，是零工群体期盼已久的权益保障措施。
-
-为此，他希望大马零工经济理事会及相关部门能在2027年4月前展开的交流协商中，纳入基层司机协会代表的参与。
-
-“这是为了确保未来制定的最低收费计算机制切实可行、公开透明，并严格要求所有平台业者遵守。”
-
-此前，副首相拿督斯里阿末扎希给予大马零工经济理事会期限，要求该理事会在2027年4月前审视零工工作者的福利诉求，并提出后续行动方案及相关决定。
-
-他说，此举旨在确保零工工作者的合理诉求能够尽快得到处理。

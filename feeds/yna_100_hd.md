@@ -14,7 +14,7 @@
 
 lizhengyun@yna.co.kr
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F16%2FMYH20261216001700038_P1.jpg&q=75" alt="韩中领导人在美国举行双边会晤"></div><p align="center"><em>韩中领导人在美国举行双边会晤</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/16/MYH20261216005500038_P1.jpg?w=1200&ssl=1&quality=75" alt="李在明19日将在迈阿密与特朗普举行会谈"></div><p align="center"><em>李在明19日将在迈阿密与特朗普举行会谈</em></p>
 
 
 ---
@@ -40,7 +40,7 @@ lizhengyun@yna.co.kr
 
 详讯：韩片《可能的爱》荣膺洛杉矶影评人协会奖三冠王
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F16%2FMYH20261216001700038_P1.jpg&q=75" alt="韩中领导人在美国举行双边会晤"></div><p align="center"><em>韩中领导人在美国举行双边会晤</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/16/MYH20261216005500038_P1.jpg?w=1200&ssl=1&quality=75" alt="李在明19日将在迈阿密与特朗普举行会谈"></div><p align="center"><em>李在明19日将在迈阿密与特朗普举行会谈</em></p>
 
 韩片《可能的爱》入围奥斯卡最佳国际影片短名单
 
@@ -68,7 +68,7 @@ lizhengyun@yna.co.kr
 
 lizhengyun@yna.co.kr
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F16%2FMYH20261216001700038_P1.jpg&q=75" alt="韩中领导人在美国举行双边会晤"></div><p align="center"><em>韩中领导人在美国举行双边会晤</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/16/MYH20261216005500038_P1.jpg?w=1200&ssl=1&quality=75" alt="李在明19日将在迈阿密与特朗普举行会谈"></div><p align="center"><em>李在明19日将在迈阿密与特朗普举行会谈</em></p>
 
 
 ---
@@ -84,7 +84,7 @@ lizhengyun@yna.co.kr
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F19%2FPYH2026111910560001300_P4.jpg&q=75" alt="资料图片：李在明（右）和特朗普 韩联社"></div><p align="center"><em>资料图片：李在明（右）和特朗普 韩联社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F16%2FMYH20261216001700038_P1.jpg&q=75" alt="韩中领导人在美国举行双边会晤"></div><p align="center"><em>韩中领导人在美国举行双边会晤</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/16/MYH20261216005500038_P1.jpg?w=1200&ssl=1&quality=75" alt="李在明19日将在迈阿密与特朗普举行会谈"></div><p align="center"><em>李在明19日将在迈阿密与特朗普举行会谈</em></p>
 
 简讯：李在明19日将在迈阿密与特朗普举行会谈
 
@@ -96,7 +96,7 @@ lizhengyun@yna.co.kr
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F19%2FPYH2026111910560001300_P4.jpg&q=75" alt="资料图片：李在明（右）和特朗普 韩联社"></div><p align="center"><em>资料图片：李在明（右）和特朗普 韩联社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F16%2FMYH20261216001700038_P1.jpg&q=75" alt="韩中领导人在美国举行双边会晤"></div><p align="center"><em>韩中领导人在美国举行双边会晤</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/16/MYH20261216005500038_P1.jpg?w=1200&ssl=1&quality=75" alt="李在明19日将在迈阿密与特朗普举行会谈"></div><p align="center"><em>李在明19日将在迈阿密与特朗普举行会谈</em></p>
 
 快讯：李在明19日将在迈阿密与特朗普举行会谈
 
@@ -130,7 +130,7 @@ lizhengyun@yna.co.kr
 
 lizhengyun@yna.co.kr
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F16%2FMYH20261216001700038_P1.jpg&q=75" alt="韩中领导人在美国举行双边会晤"></div><p align="center"><em>韩中领导人在美国举行双边会晤</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/16/MYH20261216005500038_P1.jpg?w=1200&ssl=1&quality=75" alt="李在明19日将在迈阿密与特朗普举行会谈"></div><p align="center"><em>李在明19日将在迈阿密与特朗普举行会谈</em></p>
 
 
 ---
@@ -140,7 +140,7 @@ lizhengyun@yna.co.kr
 
 KOSPI开盘报4883.31点，较前一交易日下跌126.73点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F16%2FMYH20261216001700038_P1.jpg&q=75" alt="韩中领导人在美国举行双边会晤"></div><p align="center"><em>韩中领导人在美国举行双边会晤</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/16/MYH20261216005500038_P1.jpg?w=1200&ssl=1&quality=75" alt="李在明19日将在迈阿密与特朗普举行会谈"></div><p align="center"><em>李在明19日将在迈阿密与特朗普举行会谈</em></p>
 
 
 ---
@@ -150,7 +150,7 @@ KOSPI开盘报4883.31点，较前一交易日下跌126.73点。
 
 KOSDAQ开盘报731.76点，较前一交易日下跌8.76点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F16%2FMYH20261216001700038_P1.jpg&q=75" alt="韩中领导人在美国举行双边会晤"></div><p align="center"><em>韩中领导人在美国举行双边会晤</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/16/MYH20261216005500038_P1.jpg?w=1200&ssl=1&quality=75" alt="李在明19日将在迈阿密与特朗普举行会谈"></div><p align="center"><em>李在明19日将在迈阿密与特朗普举行会谈</em></p>
 
 
 ---
@@ -172,7 +172,7 @@ KOSDAQ开盘报731.76点，较前一交易日下跌8.76点。
 
 资料图片：首尔一所大学的招聘信息公告栏 韩联社
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F16%2FMYH20261216001700038_P1.jpg&q=75" alt="韩中领导人在美国举行双边会晤"></div><p align="center"><em>韩中领导人在美国举行双边会晤</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/16/MYH20261216005500038_P1.jpg?w=1200&ssl=1&quality=75" alt="李在明19日将在迈阿密与特朗普举行会谈"></div><p align="center"><em>李在明19日将在迈阿密与特朗普举行会谈</em></p>
 
 
 ---
@@ -204,7 +204,7 @@ KOSDAQ开盘报731.76点，较前一交易日下跌8.76点。
 
 2026年12月9日韩国主要报纸头条新闻
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F16%2FMYH20261216001700038_P1.jpg&q=75" alt="韩中领导人在美国举行双边会晤"></div><p align="center"><em>韩中领导人在美国举行双边会晤</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/16/MYH20261216005500038_P1.jpg?w=1200&ssl=1&quality=75" alt="李在明19日将在迈阿密与特朗普举行会谈"></div><p align="center"><em>李在明19日将在迈阿密与特朗普举行会谈</em></p>
 
 2026年12月16日韩国主要报纸头条新闻
 
@@ -226,7 +226,7 @@ KOSDAQ开盘报731.76点，较前一交易日下跌8.76点。
 
 lizhengyun@yna.co.kr
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F16%2FMYH20261216001700038_P1.jpg&q=75" alt="韩中领导人在美国举行双边会晤"></div><p align="center"><em>韩中领导人在美国举行双边会晤</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/16/MYH20261216005500038_P1.jpg?w=1200&ssl=1&quality=75" alt="李在明19日将在迈阿密与特朗普举行会谈"></div><p align="center"><em>李在明19日将在迈阿密与特朗普举行会谈</em></p>
 
 
 ---
@@ -244,7 +244,7 @@ lizhengyun@yna.co.kr
 
 详讯：韩8月同比新增就业18.4万人 失业率2%
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F16%2FMYH20261216001700038_P1.jpg&q=75" alt="韩中领导人在美国举行双边会晤"></div><p align="center"><em>韩中领导人在美国举行双边会晤</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/16/MYH20261216005500038_P1.jpg?w=1200&ssl=1&quality=75" alt="李在明19日将在迈阿密与特朗普举行会谈"></div><p align="center"><em>李在明19日将在迈阿密与特朗普举行会谈</em></p>
 
 
 ---
@@ -290,7 +290,7 @@ lizhengyun@yna.co.kr
 
 2020年 韩国佛教庆典活动“燃灯会”（Lantern Lighting Festival in the Republic of Korea）被列入联合国教科文组织《人类非物质文化遗产代表作名录》。联合国教科文组织非物质文化遗产保护政府间委员会在线举行第15次会议，并通过了有关将“燃灯会”入遗的申请。委员会评价称，燃灯会文化传统代代相传并与时俱进，展现出以包容性超越国籍、种族、宗教、残疾界限的文化多元性，并在困难时期为团结社会、攻克难关发挥重要作用。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F16%2FMYH20261216001700038_P1.jpg&q=75" alt="韩中领导人在美国举行双边会晤"></div><p align="center"><em>韩中领导人在美国举行双边会晤</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/16/MYH20261216005500038_P1.jpg?w=1200&ssl=1&quality=75" alt="李在明19日将在迈阿密与特朗普举行会谈"></div><p align="center"><em>李在明19日将在迈阿密与特朗普举行会谈</em></p>
 
 
 ---
@@ -314,7 +314,7 @@ lizhengyun@yna.co.kr
 
 zhanglili456@yna.co.kr
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F16%2FMYH20261216001700038_P1.jpg&q=75" alt="韩中领导人在美国举行双边会晤"></div><p align="center"><em>韩中领导人在美国举行双边会晤</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/16/MYH20261216005500038_P1.jpg?w=1200&ssl=1&quality=75" alt="李在明19日将在迈阿密与特朗普举行会谈"></div><p align="center"><em>李在明19日将在迈阿密与特朗普举行会谈</em></p>
 
 
 ---
@@ -332,7 +332,7 @@ zhanglili456@yna.co.kr
 
 资料图片：尹锡悦（左二）和明泰均（右一） 韩联社
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F16%2FMYH20261216001700038_P1.jpg&q=75" alt="韩中领导人在美国举行双边会晤"></div><p align="center"><em>韩中领导人在美国举行双边会晤</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/16/MYH20261216005500038_P1.jpg?w=1200&ssl=1&quality=75" alt="李在明19日将在迈阿密与特朗普举行会谈"></div><p align="center"><em>李在明19日将在迈阿密与特朗普举行会谈</em></p>
 
 
 ---
@@ -362,7 +362,7 @@ zhanglili456@yna.co.kr
 
 当地时间12月14日，在美国迈阿密特朗普国家多拉尔度假村，李在明（居中）出席G20峰会。 韩联社/联合采访团
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F16%2FMYH20261216001700038_P1.jpg&q=75" alt="韩中领导人在美国举行双边会晤"></div><p align="center"><em>韩中领导人在美国举行双边会晤</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/16/MYH20261216005500038_P1.jpg?w=1200&ssl=1&quality=75" alt="李在明19日将在迈阿密与特朗普举行会谈"></div><p align="center"><em>李在明19日将在迈阿密与特朗普举行会谈</em></p>
 
 
 ---
@@ -384,7 +384,7 @@ zhanglili456@yna.co.kr
 
 德国联邦警察局致函感谢崔龙贤。 崔龙贤社交平台截图（图片严禁转载复制）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F16%2FMYH20261216001700038_P1.jpg&q=75" alt="韩中领导人在美国举行双边会晤"></div><p align="center"><em>韩中领导人在美国举行双边会晤</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/16/MYH20261216005500038_P1.jpg?w=1200&ssl=1&quality=75" alt="李在明19日将在迈阿密与特朗普举行会谈"></div><p align="center"><em>李在明19日将在迈阿密与特朗普举行会谈</em></p>
 
 旅德韩国青年勇救坠轨男子 获当地警方感谢信
 
@@ -408,7 +408,7 @@ zhanglili456@yna.co.kr
 
 韩片《可能的爱》跻身《卫报》年度最佳电影榜单前五
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F16%2FMYH20261216001700038_P1.jpg&q=75" alt="韩中领导人在美国举行双边会晤"></div><p align="center"><em>韩中领导人在美国举行双边会晤</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/16/MYH20261216005500038_P1.jpg?w=1200&ssl=1&quality=75" alt="李在明19日将在迈阿密与特朗普举行会谈"></div><p align="center"><em>李在明19日将在迈阿密与特朗普举行会谈</em></p>
 
 韩片《可能的爱》荣膺纽约在线影评人协会奖三冠王
 
@@ -430,7 +430,7 @@ zhanglili456@yna.co.kr
 
 资料图片：12月14日，韩国政企携手推出的全民人工智能（AI）服务平台——“大家的AI”上线庆祝活动在首尔广津区举行。 韩联社/联合采访团
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F16%2FMYH20261216001700038_P1.jpg&q=75" alt="韩中领导人在美国举行双边会晤"></div><p align="center"><em>韩中领导人在美国举行双边会晤</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/16/MYH20261216005500038_P1.jpg?w=1200&ssl=1&quality=75" alt="李在明19日将在迈阿密与特朗普举行会谈"></div><p align="center"><em>李在明19日将在迈阿密与特朗普举行会谈</em></p>
 
 
 ---
@@ -448,7 +448,7 @@ zhanglili456@yna.co.kr
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F15%2FACK20261215002000881_01_i_P4.jpg&q=75" alt="资料图片 韩联社/韩联社TV供图"></div><p align="center"><em>资料图片 韩联社/韩联社TV供图</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F16%2FMYH20261216001700038_P1.jpg&q=75" alt="韩中领导人在美国举行双边会晤"></div><p align="center"><em>韩中领导人在美国举行双边会晤</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/16/MYH20261216005500038_P1.jpg?w=1200&ssl=1&quality=75" alt="李在明19日将在迈阿密与特朗普举行会谈"></div><p align="center"><em>李在明19日将在迈阿密与特朗普举行会谈</em></p>
 
 
 ---
@@ -465,6 +465,8 @@ zhanglili456@yna.co.kr
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F15%2FPYH2026121500630001300_P4.jpg&q=75" alt="资料图片：李在明（中） 韩联社"></div><p align="center"><em>资料图片：李在明（中） 韩联社</em></p>
 
 zhanglili456@yna.co.kr
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Ftemplate%2Fck%2F20261216%2Fck_339_20261216095635_P2.jpg&q=75" alt="韩美实施空中联演“双鹰”"></div><p align="center"><em>韩美实施空中联演“双鹰”</em></p>
 
 李在明就中国甘肃地震向遇难者家属和受灾民众表慰问
 
@@ -492,6 +494,8 @@ zhanglili456@yna.co.kr
 
 韩国安高官魏圣洛：将力推韩美安全磋商获进展
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Ftemplate%2Fck%2F20261216%2Fck_339_20261216095635_P2.jpg&q=75" alt="韩美实施空中联演“双鹰”"></div><p align="center"><em>韩美实施空中联演“双鹰”</em></p>
+
 韩联参议长人选：韩美移交战权条件已很成熟
 
 
@@ -511,6 +515,8 @@ zhanglili456@yna.co.kr
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F15%2FPYH2026121502190088100_P4.jpg&q=75" alt="当地时间12月14日，在美国迈阿密，韩国总统李在明（第一排居中）出席二十国集团（G20）领导人第二十一次峰会并发言。 韩联社/联合采访团（图片严禁转载复制）"></div>
 
 当地时间12月14日，在美国迈阿密，韩国总统李在明（第一排居中）出席二十国集团（G20）领导人第二十一次峰会并发言。 韩联社/联合采访团（图片严禁转载复制）
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121613480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="首尔宫阙陵庙接待游客破2000万"></div><p align="center"><em>首尔宫阙陵庙接待游客破2000万</em></p>
 
 
 ---
@@ -533,6 +539,8 @@ zhanglili456@yna.co.kr
 韩文体部长官人选：将了解旅游业界对华业务需求
 
 韩文体部长官人选：“韩流”有望进一步拓展中国市场
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121613480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="首尔宫阙陵庙接待游客破2000万"></div><p align="center"><em>首尔宫阙陵庙接待游客破2000万</em></p>
 
 
 ---
@@ -558,6 +566,8 @@ zhanglili456@yna.co.kr
 
 韩国情报首长人选：推动中方为缓和半岛紧张局势发挥作用
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121613480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="首尔宫阙陵庙接待游客破2000万"></div><p align="center"><em>首尔宫阙陵庙接待游客破2000万</em></p>
+
 韩行安、文体两部部长人选听证报告获国会通过
 
 
@@ -577,6 +587,8 @@ zhanglili456@yna.co.kr
 资料图片：10月28日，在菲律宾宿务，韩国国防部长官姜信哲（右）同美国战争部长赫格塞思举行会晤。 韩联社/国防部供图（图片严禁转载复制）
 
 lizhengyun@yna.co.kr
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121613480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="首尔宫阙陵庙接待游客破2000万"></div><p align="center"><em>首尔宫阙陵庙接待游客破2000万</em></p>
 
 
 ---
@@ -602,6 +614,8 @@ lizhengyun@yna.co.kr
 
 lizhengyun@yna.co.kr
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Ftemplate%2Fck%2F20261216%2Fck_339_20261216095635_P2.jpg&q=75" alt="韩美实施空中联演“双鹰”"></div><p align="center"><em>韩美实施空中联演“双鹰”</em></p>
+
 
 ---
 ### 韩政府或不在今年圣诞和元旦实施特赦
@@ -620,6 +634,8 @@ lizhengyun@yna.co.kr
 
 详讯：韩国光复节特赦84万人 含革新党前党首曹国
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121613480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="首尔宫阙陵庙接待游客破2000万"></div><p align="center"><em>首尔宫阙陵庙接待游客破2000万</em></p>
+
 
 ---
 ### 李在明启程赴美 将出席G20领导人峰会
@@ -637,6 +653,8 @@ lizhengyun@yna.co.kr
 资料图片：7月24日，在首尔机场，李在明夫妇开启美国和南美之旅。 韩联社
 
 李在明13日起出访美国和秘鲁 将出席G20峰会
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121613480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="首尔宫阙陵庙接待游客破2000万"></div><p align="center"><em>首尔宫阙陵庙接待游客破2000万</em></p>
 
 
 ---
@@ -658,6 +676,8 @@ lizhengyun@yna.co.kr
 
 康锦实还介绍，她曾在由美国政府成立、支持六二五战争（韩国战争）战后重建项目的“亚洲基金会”担任理事职务10年，近期还通过律所与战略咨询公司“亚洲集团”进行了交流。她解释称，自己身为律师开展了各种全球性活动，并非仅涉及中国。（完）
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121613480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="首尔宫阙陵庙接待游客破2000万"></div><p align="center"><em>首尔宫阙陵庙接待游客破2000万</em></p>
+
 
 ---
 ### 李在明接见捷克副总理共商核电合作
@@ -675,6 +695,8 @@ lizhengyun@yna.co.kr
 12月11日，在韩国总统府青瓦台，总统李在明（右）接见捷克副总理兼工贸部长卡雷尔·哈夫利切克。 韩联社
 
 韩捷领导人通话高度评价两国签署核电站建设项目合同
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Ftemplate%2Fck%2F20261216%2Fck_339_20261216095635_P2.jpg&q=75" alt="韩美实施空中联演“双鹰”"></div><p align="center"><em>韩美实施空中联演“双鹰”</em></p>
 
 
 ---
@@ -696,6 +718,8 @@ lizhengyun@yna.co.kr
 
 当地时间12月10日，在美国华盛顿特区联合车站，魏圣洛回答韩媒记者提问。 韩联社
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121613480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="首尔宫阙陵庙接待游客破2000万"></div><p align="center"><em>首尔宫阙陵庙接待游客破2000万</em></p>
+
 
 ---
 ### 韩总统府就国会通过最高院院长弹劾案表态
@@ -713,6 +737,8 @@ lizhengyun@yna.co.kr
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2026%2F05%2F06%2F62%2FPCM20260506000062990_P4.jpg&q=75" alt="资料图片：青瓦台 韩联社"></div><p align="center"><em>资料图片：青瓦台 韩联社</em></p>
 
 详讯：韩国国会通过最高院院长曹喜大弹劾案
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121613480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="首尔宫阙陵庙接待游客破2000万"></div><p align="center"><em>首尔宫阙陵庙接待游客破2000万</em></p>
 
 
 ---
@@ -734,6 +760,8 @@ lizhengyun@yna.co.kr
 
 韩美国防部门当地时间7日至8日在华盛顿举行核咨商小组第七次会议，重申实现朝鲜无核化是韩美坚定不移的共同目标。 朝鲜劳动党中央委员会总务部长金与正10日发表谈话 ，对该会议结果表示抗议，并主张朝鲜的拥核地位绝对不可侵犯。 朝鲜外务省11日发表声明 ，谴责韩美重申朝鲜无核化目标。（完）
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Ftemplate%2Fck%2F20261216%2Fck_339_20261216095635_P2.jpg&q=75" alt="韩美实施空中联演“双鹰”"></div><p align="center"><em>韩美实施空中联演“双鹰”</em></p>
+
 
 ---
 ### 金正恩就地震灾害向习近平致慰问电
@@ -751,6 +779,8 @@ lizhengyun@yna.co.kr
 资料图片：金正恩 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
 
 金正恩向中国和尼泊尔领导人就山洪灾害致慰问电
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121613480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="首尔宫阙陵庙接待游客破2000万"></div><p align="center"><em>首尔宫阙陵庙接待游客破2000万</em></p>
 
 
 ---
@@ -776,6 +806,8 @@ lizhengyun@yna.co.kr
 
 据朝中社5月27日报道，朝鲜导弹总局和国防科学院前一日进行了轻型多用途导弹发射系统和多管战术巡航导弹武器系统试验，国务委员会委员长金正恩到场观摩。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121613480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="首尔宫阙陵庙接待游客破2000万"></div><p align="center"><em>首尔宫阙陵庙接待游客破2000万</em></p>
+
 
 ---
 ### 统计：韩2025年工作岗位同比增24万个 增幅仅0.9%
@@ -794,6 +826,8 @@ lizhengyun@yna.co.kr
 
 在全体工作岗位中，在同一岗位连续工作一年以上的占比78.6%，因退休、离职而出现人员更替的工作岗位占比11%，因企业业务拓展等新增的就业岗位占比10.4%，因企业倒闭或业务缩减等消失的岗位有256万个。（完）
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121613480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="首尔宫阙陵庙接待游客破2000万"></div><p align="center"><em>首尔宫阙陵庙接待游客破2000万</em></p>
+
 
 ---
 ### 股市收盘:KOSDAQ▲6.35
@@ -801,6 +835,8 @@ lizhengyun@yna.co.kr
 *2026-12-15 15:33｜中文新闻组*
 
 KOSDAQ收盘报740.52点，较前一交易日上升6.35点。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Ftemplate%2Fck%2F20261216%2Fck_339_20261216095635_P2.jpg&q=75" alt="韩美实施空中联演“双鹰”"></div><p align="center"><em>韩美实施空中联演“双鹰”</em></p>
 
 
 ---
@@ -810,6 +846,8 @@ KOSDAQ收盘报740.52点，较前一交易日上升6.35点。
 
 KOSPI收盘报5010.04点，较前一交易日下跌121.20点。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Ftemplate%2Fck%2F20261216%2Fck_339_20261216095635_P2.jpg&q=75" alt="韩美实施空中联演“双鹰”"></div><p align="center"><em>韩美实施空中联演“双鹰”</em></p>
+
 
 ---
 ### 15：30外汇汇率:1美元=1344.4韩元
@@ -817,6 +855,8 @@ KOSPI收盘报5010.04点，较前一交易日下跌121.20点。
 *2026-12-15 15:30｜中文新闻组*
 
 韩元对美元汇率报1344.4，较前一交易日下跌22.1韩元。
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121613480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="首尔宫阙陵庙接待游客破2000万"></div><p align="center"><em>首尔宫阙陵庙接待游客破2000万</em></p>
 
 15：30外汇汇率:1美元=1344.4韩元
 
@@ -828,6 +868,8 @@ KOSPI收盘报5010.04点，较前一交易日下跌121.20点。
 
 KOSPI开盘报5105.12点，较前一交易日下跌26.12点。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Ftemplate%2Fck%2F20261216%2Fck_339_20261216095635_P2.jpg&q=75" alt="韩美实施空中联演“双鹰”"></div><p align="center"><em>韩美实施空中联演“双鹰”</em></p>
+
 
 ---
 ### 股市开盘:KOSDAQ▲1.21
@@ -835,6 +877,8 @@ KOSPI开盘报5105.12点，较前一交易日下跌26.12点。
 *2026-12-15 09:01｜中文新闻组*
 
 KOSDAQ开盘报735.38点，较前一交易日上升1.21点。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Ftemplate%2Fck%2F20261216%2Fck_339_20261216095635_P2.jpg&q=75" alt="韩美实施空中联演“双鹰”"></div><p align="center"><em>韩美实施空中联演“双鹰”</em></p>
 
 
 ---
@@ -860,6 +904,8 @@ KOSDAQ开盘报735.38点，较前一交易日上升1.21点。
 
 韩11月外储4492.6亿美元 创近4年7个月新高
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121613480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="首尔宫阙陵庙接待游客破2000万"></div><p align="center"><em>首尔宫阙陵庙接待游客破2000万</em></p>
+
 
 ---
 ### 中国绿地集团将助力韩国济州医疗城项目重启
@@ -884,6 +930,8 @@ KOSDAQ开盘报735.38点，较前一交易日上升1.21点。
 
 lizhengyun@yna.co.kr
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121613480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="首尔宫阙陵庙接待游客破2000万"></div><p align="center"><em>首尔宫阙陵庙接待游客破2000万</em></p>
+
 
 ---
 ### 股市收盘：KOSDAQ▲26.29
@@ -891,6 +939,8 @@ lizhengyun@yna.co.kr
 *2026-12-14 15:33｜中文新闻组*
 
 KOSDAQ收盘报734.17点，较前一交易日上升26.29点。
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121613480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="首尔宫阙陵庙接待游客破2000万"></div><p align="center"><em>首尔宫阙陵庙接待游客破2000万</em></p>
 
 
 ---
@@ -900,6 +950,8 @@ KOSDAQ收盘报734.17点，较前一交易日上升26.29点。
 
 KOSPI收盘报5131.24点，较前一交易日上升66.92点。
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121613480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="首尔宫阙陵庙接待游客破2000万"></div><p align="center"><em>首尔宫阙陵庙接待游客破2000万</em></p>
+
 
 ---
 ### 15：30外汇汇率：1美元=1322.3韩元
@@ -907,6 +959,8 @@ KOSPI收盘报5131.24点，较前一交易日上升66.92点。
 *2026-12-14 15:30｜中文新闻组*
 
 韩元对美元汇率报1322.3，较前一交易日上升5.4韩元。
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121613480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="首尔宫阙陵庙接待游客破2000万"></div><p align="center"><em>首尔宫阙陵庙接待游客破2000万</em></p>
 
 15：30外汇汇率：1美元=1322.3韩元
 
@@ -918,6 +972,8 @@ KOSPI收盘报5131.24点，较前一交易日上升66.92点。
 
 KOSPI开盘报5163.16点，较前一交易日上升98.84点。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Ftemplate%2Fck%2F20261216%2Fck_339_20261216095635_P2.jpg&q=75" alt="韩美实施空中联演“双鹰”"></div><p align="center"><em>韩美实施空中联演“双鹰”</em></p>
+
 
 ---
 ### 股市开盘：KOSDAQ▲14.42
@@ -925,6 +981,8 @@ KOSPI开盘报5163.16点，较前一交易日上升98.84点。
 *2026-12-14 09:01｜中文新闻组*
 
 KOSDAQ开盘报722.30点，较前一交易日上升14.42点。
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121613480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="首尔宫阙陵庙接待游客破2000万"></div><p align="center"><em>首尔宫阙陵庙接待游客破2000万</em></p>
 
 
 ---
@@ -946,6 +1004,8 @@ SK海力士和三星电子HBM4 韩联社/SK海力士和三星电子供图（图�
 
 2025年第三季度到2026年第三季度全球HBM市场份额，橙色为SK海力士，蓝色为三星电子。 “对位研究”供图（图片严禁转载复制）
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Ftemplate%2Fck%2F20261216%2Fck_339_20261216095635_P2.jpg&q=75" alt="韩美实施空中联演“双鹰”"></div><p align="center"><em>韩美实施空中联演“双鹰”</em></p>
+
 
 ---
 ### 韩贫富差距加剧 上游两成家庭拥有超六成净资产
@@ -961,6 +1021,8 @@ SK海力士和三星电子HBM4 韩联社/SK海力士和三星电子供图（图�
 值得一提的是五分位拥有的房地产资产年均增幅6.3%，在五个分位中居首。相反，一、二分位的房地产资产增幅几乎为零。由此推测，房产价格上升对净资产差距扩大产生较大影响。（完）
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2019%2F08%2F22%2F77%2FPCM20190822000177990_P4.jpg&q=75" alt="资料图片 韩联社"></div><p align="center"><em>资料图片 韩联社</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Ftemplate%2Fck%2F20261216%2Fck_339_20261216095635_P2.jpg&q=75" alt="韩美实施空中联演“双鹰”"></div><p align="center"><em>韩美实施空中联演“双鹰”</em></p>
 
 
 ---
@@ -978,6 +1040,8 @@ SK海力士和三星电子HBM4 韩联社/SK海力士和三星电子供图（图�
 
 资料图片：首尔某加油站的油价牌，摄于12月11日。 韩联社
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121613480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="首尔宫阙陵庙接待游客破2000万"></div><p align="center"><em>首尔宫阙陵庙接待游客破2000万</em></p>
+
 
 ---
 ### 韩中数字广告数据可信度提升研讨会在首尔举行
@@ -993,6 +1057,8 @@ SK海力士和三星电子HBM4 韩联社/SK海力士和三星电子供图（图�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F11%2FACK20261211003400881_01_i_P4.jpg&q=75" alt="韩中数字广告数据可信度提升研讨会合照 韩国广播广告振兴公社供图"></div>
 
 韩中数字广告数据可信度提升研讨会合照 韩国广播广告振兴公社供图
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121613480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="首尔宫阙陵庙接待游客破2000万"></div><p align="center"><em>首尔宫阙陵庙接待游客破2000万</em></p>
 
 韩中数字广告数据可信度提升研讨会在首尔举行
 
@@ -1017,6 +1083,8 @@ SK海力士和三星电子HBM4 韩联社/SK海力士和三星电子供图（图�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F01%2F15%2FPYH2026011511270088100_P4.jpg&q=75" alt="资料图片：1月15日，在京畿道龙仁市的爱宝乐园，“睿宝”和“辉宝”手捧竹笋大快朵颐，萌态可掬。 韩联社"></div>
 
 资料图片：1月15日，在京畿道龙仁市的爱宝乐园，“睿宝”和“辉宝”手捧竹笋大快朵颐，萌态可掬。 韩联社
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121613480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="首尔宫阙陵庙接待游客破2000万"></div><p align="center"><em>首尔宫阙陵庙接待游客破2000万</em></p>
 
 
 ---
@@ -1043,6 +1111,8 @@ SK海力士和三星电子HBM4 韩联社/SK海力士和三星电子供图（图�
 2026年12月11日韩国主要报纸头条新闻
 
 2026年12月10日韩国主要报纸头条新闻
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Ftemplate%2Fck%2F20261216%2Fck_339_20261216095635_P2.jpg&q=75" alt="韩美实施空中联演“双鹰”"></div><p align="center"><em>韩美实施空中联演“双鹰”</em></p>
 
 2026年12月15日韩国主要报纸头条新闻
 
@@ -1092,6 +1162,8 @@ SK海力士和三星电子HBM4 韩联社/SK海力士和三星电子供图（图�
 
 2025年 韩国负责调查前总统尹锡悦等人内乱叛国案的独立检察组公布侦查结果，历时180天共对27名涉案人员提起公诉，尹锡悦等3人被批捕。
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121613480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="首尔宫阙陵庙接待游客破2000万"></div><p align="center"><em>首尔宫阙陵庙接待游客破2000万</em></p>
+
 
 ---
 ### 韩最高院院长弹劾案首次庭前会议定于29日
@@ -1109,6 +1181,8 @@ SK海力士和三星电子HBM4 韩联社/SK海力士和三星电子供图（图�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2026%2F12%2F14%2F32%2FPCM20261214000032990_P4.jpg&q=75" alt="资料图片：郑亨植（左）和郑桂先 韩联社"></div><p align="center"><em>资料图片：郑亨植（左）和郑桂先 韩联社</em></p>
 
 zhanglili456@yna.co.kr
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121613480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="首尔宫阙陵庙接待游客破2000万"></div><p align="center"><em>首尔宫阙陵庙接待游客破2000万</em></p>
 
 
 ---
@@ -1134,6 +1208,8 @@ zhanglili456@yna.co.kr
 
 资料图片：当地时间9月22日，在纽约，韩国总统李在明（左）同美国总统特朗普举行会谈。 韩联社/联合采访团（图片严禁转载复制）
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121613480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="首尔宫阙陵庙接待游客破2000万"></div><p align="center"><em>首尔宫阙陵庙接待游客破2000万</em></p>
+
 
 ---
 ### 韩宪院就最高院院长弹劾案首开法官会议
@@ -1154,6 +1230,8 @@ zhanglili456@yna.co.kr
 
 zhanglili456@yna.co.kr
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121613480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="首尔宫阙陵庙接待游客破2000万"></div><p align="center"><em>首尔宫阙陵庙接待游客破2000万</em></p>
+
 
 ---
 ### 韩国政企携手推出全民AI服务
@@ -1173,6 +1251,8 @@ zhanglili456@yna.co.kr
 资料图片：9月4日，在首尔中区的韩国新闻中心，裵庆勋出席全民AI服务项目方座谈会并发表讲话。 韩联社
 
 zhanglili456@yna.co.kr
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121613480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="首尔宫阙陵庙接待游客破2000万"></div><p align="center"><em>首尔宫阙陵庙接待游客破2000万</em></p>
 
 
 ---
@@ -1204,6 +1284,8 @@ zhanglili456@yna.co.kr
 
 lizhengyun@yna.co.kr
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Ftemplate%2Fck%2F20261216%2Fck_339_20261216095635_P2.jpg&q=75" alt="韩美实施空中联演“双鹰”"></div><p align="center"><em>韩美实施空中联演“双鹰”</em></p>
+
 
 ---
 ### 韩前行安部长参与内乱案终审被判9年
@@ -1226,6 +1308,8 @@ lizhengyun@yna.co.kr
 
 韩前行安部长官涉执行内乱重任案一审被判7年
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121613480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="首尔宫阙陵庙接待游客破2000万"></div><p align="center"><em>首尔宫阙陵庙接待游客破2000万</em></p>
+
 
 ---
 ### 统计：今年韩中民航客运量逼近2000万创新高
@@ -1241,6 +1325,8 @@ lizhengyun@yna.co.kr
 分析认为，中东战事持续不断，导致油价大涨、汇率下跌，更多游客选择短程旅游，这也带动韩中民航客运量大增。加上在中日关系持续恶化的背景下，中国赴日游需求下降，在一定程度上拉动韩中民航客运量增长。（完）
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2025%2F12%2F23%2FPYH2025122302790001300_P4.jpg&q=75" alt="资料图片：仁川国际机场 韩联社"></div><p align="center"><em>资料图片：仁川国际机场 韩联社</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121613480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="首尔宫阙陵庙接待游客破2000万"></div><p align="center"><em>首尔宫阙陵庙接待游客破2000万</em></p>
 
 
 ---
@@ -1261,6 +1347,8 @@ lizhengyun@yna.co.kr
 两名涉嫌擅拍韩军设施和美航母中国人一审被判有罪
 
 涉嫌擅拍韩战机两名中国高中生被求判有期徒刑
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121613480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="首尔宫阙陵庙接待游客破2000万"></div><p align="center"><em>首尔宫阙陵庙接待游客破2000万</em></p>
 
 
 ---
@@ -1291,6 +1379,8 @@ lizhengyun@yna.co.kr
 2026年12月8日韩国主要报纸头条新闻
 
 2026年12月7日韩国主要报纸头条新闻
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121613480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="首尔宫阙陵庙接待游客破2000万"></div><p align="center"><em>首尔宫阙陵庙接待游客破2000万</em></p>
 
 2026年12月14日韩国主要报纸头条新闻
 
@@ -1333,3 +1423,5 @@ lizhengyun@yna.co.kr
 2021年 济州道西归浦市西南偏西方向41公里海域发生4.9级地震，震中位于北纬33.15度、东经126.24度，推测震源深度17千米。
 
 2024年 韩国国会表决通过总统尹锡悦的弹劾动议案。尹锡悦的总统职务随即停止。
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121613480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="首尔宫阙陵庙接待游客破2000万"></div><p align="center"><em>首尔宫阙陵庙接待游客破2000万</em></p>

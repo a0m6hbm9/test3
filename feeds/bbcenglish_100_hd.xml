@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title><![CDATA[BBC News English（英國廣播公司英文）]]></title>
-  <updated>2026-12-16T02:34:59+00:00</updated>
+  <updated>2026-12-16T04:49:00+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -33,22 +33,12 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[Trump closes G20 summit saying Putin wants a deal, but Zelensky does not]]></title>
-    <updated>2026-12-16T02:34:59+00:00</updated>
+    <updated>2026-12-16T04:49:00+00:00</updated>
     <content type="html"><![CDATA[<p>The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation.]]></summary>
-    <published>2026-12-16T02:34:59+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cm9w9zgzqlreo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Mother of Henry Nowak's killer to be deported on 9 January]]></title>
-    <updated>2026-12-15T17:34:50+00:00</updated>
-    <content type="html"><![CDATA[<p>Kiran Kaur, the mother of Vickrum Digwa, has been told she will be deported on 9 January.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cm9w9zgzqlreo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Kiran Kaur, the mother of Vickrum Digwa, has been told she will be deported on 9 January.]]></summary>
-    <published>2026-12-15T17:34:50+00:00</published>
+    <published>2026-12-16T04:49:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&amp;at_campaign=rss</id>
@@ -61,16 +51,6 @@
     <published>2026-12-15T18:22:58+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Watch: Crowds cross border in major Ukraine-Russia prisoner swap]]></title>
-    <updated>2026-12-15T17:42:03+00:00</updated>
-    <content type="html"><![CDATA[<p>Around 1,000 prisoners were exchanged on Tuesday, with more expected in coming days.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Around 1,000 prisoners were exchanged on Tuesday, with more expected in coming days.]]></summary>
-    <published>2026-12-15T17:42:03+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[US immigration agent charged with murder over Alex Pretti shooting]]></title>
     <updated>2026-12-16T00:07:01+00:00</updated>
@@ -81,14 +61,14 @@
     <published>2026-12-16T00:07:01+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/ckregyn8eg7wo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Windsor Castle hosts silent disco as King seeks 'hand of friendship' for the lonely]]></title>
-    <updated>2026-12-15T19:11:15+00:00</updated>
-    <content type="html"><![CDATA[<p>King Charles says too many people will feel isolated and lonely at Christmas.
+    <id>https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Watch: Crowds cross border in major Ukraine-Russia prisoner swap]]></title>
+    <updated>2026-12-15T17:42:03+00:00</updated>
+    <content type="html"><![CDATA[<p>Around 1,000 prisoners were exchanged on Tuesday, with more expected in coming days.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/ckregyn8eg7wo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[King Charles says too many people will feel isolated and lonely at Christmas.]]></summary>
-    <published>2026-12-15T19:11:15+00:00</published>
+    <link href="https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[Around 1,000 prisoners were exchanged on Tuesday, with more expected in coming days.]]></summary>
+    <published>2026-12-15T17:42:03+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&amp;at_campaign=rss</id>
@@ -101,6 +81,16 @@
     <published>2026-12-16T00:16:03+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cmzx9l1l6191o?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Harry and Meghan share Christmas card with Archie and Lilibet at their home]]></title>
+    <updated>2026-12-15T22:01:19+00:00</updated>
+    <content type="html"><![CDATA[<p>The couple's wedding photographer Chris Allerton took the Christmas picture at their new UK home.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cmzx9l1l6191o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[The couple's wedding photographer Chris Allerton took the Christmas picture at their new UK home.]]></summary>
+    <published>2026-12-15T22:01:19+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[Point at which humans can no longer keep pace with AI has begun, Anthropic says]]></title>
     <updated>2026-12-15T18:02:43+00:00</updated>
@@ -109,6 +99,16 @@
     <link href="https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[Co-founder Jack Clark says the so-called "singularity" - which has long been predicted by leading figures in AI - is under way.]]></summary>
     <published>2026-12-15T18:02:43+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cm9w9zgzqlreo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Mother of Henry Nowak's killer to be deported on 9 January]]></title>
+    <updated>2026-12-15T17:34:50+00:00</updated>
+    <content type="html"><![CDATA[<p>Kiran Kaur, the mother of Vickrum Digwa, has been told she will be deported on 9 January.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cm9w9zgzqlreo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[Kiran Kaur, the mother of Vickrum Digwa, has been told she will be deported on 9 January.]]></summary>
+    <published>2026-12-15T17:34:50+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm0rkl178540o?at_medium=RSS&amp;at_campaign=rss</id>
@@ -201,14 +201,14 @@
     <published>2026-12-15T19:32:53+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmzx9l1l6191o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Harry and Meghan share Christmas card with Archie and Lilibet at their home]]></title>
-    <updated>2026-12-15T22:01:19+00:00</updated>
-    <content type="html"><![CDATA[<p>The couple's wedding photographer Chris Allerton took the Christmas picture at their new UK home.
+    <id>https://www.bbc.co.uk/news/articles/ckregyn8eg7wo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Windsor Castle hosts silent disco as King seeks 'hand of friendship' for the lonely]]></title>
+    <updated>2026-12-15T19:11:15+00:00</updated>
+    <content type="html"><![CDATA[<p>King Charles says too many people will feel isolated and lonely at Christmas.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmzx9l1l6191o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[The couple's wedding photographer Chris Allerton took the Christmas picture at their new UK home.]]></summary>
-    <published>2026-12-15T22:01:19+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/ckregyn8eg7wo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[King Charles says too many people will feel isolated and lonely at Christmas.]]></summary>
+    <published>2026-12-15T19:11:15+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&amp;at_campaign=rss</id>

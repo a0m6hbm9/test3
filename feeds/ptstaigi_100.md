@@ -26,13 +26,9 @@ html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-ht
 
 今仔連任的台北市議員汪志冰，煞煏出若像詐領助理費，去予人約談。檢方去伊的研究室、服務處和厝裡搜查，包含汪志冰在內9个被告佮3个證人，也攏予人𤆬轉去偵訊，依照貪污等罪嫌來偵辦。
 
-<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/gnZehvQKbqKhL5xeaM6H-small.png?w=800&ssl=1&quality=75" alt="靜宜大學海報設計賽 若像有AI作品著獎惹議"></div>
-
 靜宜大學海報設計賽 若像有AI作品著獎惹議
 
 臺南高雄出現「火燒雲」 專家：反射日頭光所致
-
-<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/GTKzaX1R8M8bFO22NB1T-small.png?w=800&ssl=1&quality=75" alt="84歲小妹刣死91歲阿姊 臺南國民法官判4年"></div>
 
 84歲小妹刣死91歲阿姊 臺南國民法官判4年
 
@@ -106,9 +102,9 @@ html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-ht
 
 靜宜大學海報設計賽 若像有AI作品著獎惹議
 
-臺南高雄出現「火燒雲」 專家：反射日頭光所致
+<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/YgM9Sz2gZ4ofzOiE3PJ8-small.png?w=800&ssl=1&quality=75" alt="臺南高雄出現「火燒雲」 專家：反射日頭光所致"></div>
 
-<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/GTKzaX1R8M8bFO22NB1T-small.png?w=800&ssl=1&quality=75" alt="84歲小妹刣死91歲阿姊 臺南國民法官判4年"></div>
+臺南高雄出現「火燒雲」 專家：反射日頭光所致
 
 84歲小妹刣死91歲阿姊 臺南國民法官判4年
 
@@ -178,7 +174,11 @@ html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-ht
 
 印度西孟加拉礦場禮拜大爆炸，當當時上無58人佇下跤做工課，目前猶有超過50人牢佇咧下跤32層樓深的所在。因為這馬內底一氧化碳傷厚，內底炭工敢猶閣活咧已經真歹講矣。
 
+<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/gnZehvQKbqKhL5xeaM6H-small.png?w=800&ssl=1&quality=75" alt="靜宜大學海報設計賽 若像有AI作品著獎惹議"></div>
+
 靜宜大學海報設計賽 若像有AI作品著獎惹議
+
+<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/YgM9Sz2gZ4ofzOiE3PJ8-small.png?w=800&ssl=1&quality=75" alt="臺南高雄出現「火燒雲」 專家：反射日頭光所致"></div>
 
 臺南高雄出現「火燒雲」 專家：反射日頭光所致
 
@@ -250,13 +250,9 @@ html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-ht
 
 前電視台主播林宸佑牽涉共諜案，法院12/3裁定50萬交保。 今仔日（12/15）重新開羈押庭，改70萬交保，嘛增加愛定期去派出所報到、掛電子跤銬等。 毋過，檢方驚林宸佑會串口供、偷走，決定閣提出抗告。
 
-<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/gnZehvQKbqKhL5xeaM6H-small.png?w=800&ssl=1&quality=75" alt="靜宜大學海報設計賽 若像有AI作品著獎惹議"></div>
-
 靜宜大學海報設計賽 若像有AI作品著獎惹議
 
 臺南高雄出現「火燒雲」 專家：反射日頭光所致
-
-<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/GTKzaX1R8M8bFO22NB1T-small.png?w=800&ssl=1&quality=75" alt="84歲小妹刣死91歲阿姊 臺南國民法官判4年"></div>
 
 84歲小妹刣死91歲阿姊 臺南國民法官判4年
 
@@ -398,13 +394,9 @@ html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-ht
 
 臺灣軍人教召明（2027）年起1冬1改、去14日，連續教召4年。國防部長顧立雄強調，「後備戰力」誠關鍵，固定編組，敵人才袂烏白亂來。啊若後備軍人因為教召、生活受著影響的問題，伊也承諾會檢討精進，研議補償制度。
 
-<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/gnZehvQKbqKhL5xeaM6H-small.png?w=800&ssl=1&quality=75" alt="靜宜大學海報設計賽 若像有AI作品著獎惹議"></div>
-
 靜宜大學海報設計賽 若像有AI作品著獎惹議
 
 臺南高雄出現「火燒雲」 專家：反射日頭光所致
-
-<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/GTKzaX1R8M8bFO22NB1T-small.png?w=800&ssl=1&quality=75" alt="84歲小妹刣死91歲阿姊 臺南國民法官判4年"></div>
 
 84歲小妹刣死91歲阿姊 臺南國民法官判4年
 
@@ -480,9 +472,9 @@ html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-ht
 
 靜宜大學海報設計賽 若像有AI作品著獎惹議
 
-臺南高雄出現「火燒雲」 專家：反射日頭光所致
+<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/YgM9Sz2gZ4ofzOiE3PJ8-small.png?w=800&ssl=1&quality=75" alt="臺南高雄出現「火燒雲」 專家：反射日頭光所致"></div>
 
-<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/GTKzaX1R8M8bFO22NB1T-small.png?w=800&ssl=1&quality=75" alt="84歲小妹刣死91歲阿姊 臺南國民法官判4年"></div>
+臺南高雄出現「火燒雲」 專家：反射日頭光所致
 
 84歲小妹刣死91歲阿姊 臺南國民法官判4年
 
@@ -556,9 +548,9 @@ html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-ht
 
 靜宜大學海報設計賽 若像有AI作品著獎惹議
 
-臺南高雄出現「火燒雲」 專家：反射日頭光所致
+<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/YgM9Sz2gZ4ofzOiE3PJ8-small.png?w=800&ssl=1&quality=75" alt="臺南高雄出現「火燒雲」 專家：反射日頭光所致"></div>
 
-<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/GTKzaX1R8M8bFO22NB1T-small.png?w=800&ssl=1&quality=75" alt="84歲小妹刣死91歲阿姊 臺南國民法官判4年"></div>
+臺南高雄出現「火燒雲」 專家：反射日頭光所致
 
 84歲小妹刣死91歲阿姊 臺南國民法官判4年
 
@@ -608,7 +600,11 @@ html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-ht
 
 廢除非核家園公投案通過，行政院欲修法共「非核家園」等文字刣掉，煞有環團批評能源轉型根本咧行倒退。行政院長卓榮泰回應：因為公投有結果出來矣，所以政府必須愛有動作，希望大家為臺灣的經濟佮環境做伙拍拚。
 
+<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/gnZehvQKbqKhL5xeaM6H-small.png?w=800&ssl=1&quality=75" alt="靜宜大學海報設計賽 若像有AI作品著獎惹議"></div>
+
 靜宜大學海報設計賽 若像有AI作品著獎惹議
+
+<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/YgM9Sz2gZ4ofzOiE3PJ8-small.png?w=800&ssl=1&quality=75" alt="臺南高雄出現「火燒雲」 專家：反射日頭光所致"></div>
 
 臺南高雄出現「火燒雲」 專家：反射日頭光所致
 
@@ -630,9 +626,9 @@ html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-ht
 
 靜宜大學海報設計賽 若像有AI作品著獎惹議
 
-臺南高雄出現「火燒雲」 專家：反射日頭光所致
+<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/YgM9Sz2gZ4ofzOiE3PJ8-small.png?w=800&ssl=1&quality=75" alt="臺南高雄出現「火燒雲」 專家：反射日頭光所致"></div>
 
-<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/GTKzaX1R8M8bFO22NB1T-small.png?w=800&ssl=1&quality=75" alt="84歲小妹刣死91歲阿姊 臺南國民法官判4年"></div>
+臺南高雄出現「火燒雲」 專家：反射日頭光所致
 
 84歲小妹刣死91歲阿姊 臺南國民法官判4年
 
@@ -648,13 +644,9 @@ html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-ht
 
 高雄楠梓有一台公車來到右昌元帥廟附近的時，若像因為擋仔出問題，自按呢規台車挵對邊仔的飲料店去，車頂四个人著傷，飲料店也有受損、無才調營業。警方表示司機無食酒，詳細的原因需要調查理清。
 
-<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/gnZehvQKbqKhL5xeaM6H-small.png?w=800&ssl=1&quality=75" alt="靜宜大學海報設計賽 若像有AI作品著獎惹議"></div>
-
 靜宜大學海報設計賽 若像有AI作品著獎惹議
 
 臺南高雄出現「火燒雲」 專家：反射日頭光所致
-
-<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/GTKzaX1R8M8bFO22NB1T-small.png?w=800&ssl=1&quality=75" alt="84歲小妹刣死91歲阿姊 臺南國民法官判4年"></div>
 
 84歲小妹刣死91歲阿姊 臺南國民法官判4年
 
@@ -688,7 +680,11 @@ html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-ht
 
 紐約華裔廚子梁傑財予人揍死，涉案的其中兩位未成年被告出庭，毋過猶閣一个13歲的被告煞毋免出庭，引起民眾不滿。另外，美國總統川普證實有和中國國家主席習近平通電話，欲協助梁傑財的中國親人去美國處理，川普閣呼籲修法加重未成年犯重罪判刑。
 
+<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/gnZehvQKbqKhL5xeaM6H-small.png?w=800&ssl=1&quality=75" alt="靜宜大學海報設計賽 若像有AI作品著獎惹議"></div>
+
 靜宜大學海報設計賽 若像有AI作品著獎惹議
+
+<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/YgM9Sz2gZ4ofzOiE3PJ8-small.png?w=800&ssl=1&quality=75" alt="臺南高雄出現「火燒雲」 專家：反射日頭光所致"></div>
 
 臺南高雄出現「火燒雲」 專家：反射日頭光所致
 
@@ -710,9 +706,9 @@ html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-ht
 
 靜宜大學海報設計賽 若像有AI作品著獎惹議
 
-臺南高雄出現「火燒雲」 專家：反射日頭光所致
+<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/YgM9Sz2gZ4ofzOiE3PJ8-small.png?w=800&ssl=1&quality=75" alt="臺南高雄出現「火燒雲」 專家：反射日頭光所致"></div>
 
-<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/GTKzaX1R8M8bFO22NB1T-small.png?w=800&ssl=1&quality=75" alt="84歲小妹刣死91歲阿姊 臺南國民法官判4年"></div>
+臺南高雄出現「火燒雲」 專家：反射日頭光所致
 
 84歲小妹刣死91歲阿姊 臺南國民法官判4年
 
@@ -728,12 +724,8 @@ html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-ht
 
 國立中山大學邀請南部的學校佮藝術家，共228受難者的故事，運用無仝款的材料來進行藝術創作，12/11舉辦「日常下的白色刻痕」展覽，欲𤆬領民眾重新來認捌民主人權的重要。 主辦單位表示，展覽時間到明（2027）年1月初三（1/3），啊若12/12、12/13兩工佇駁二嘛有主題影展，向望透過藝文活動，共這份白色的記持傳達出去。
 
-<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/gnZehvQKbqKhL5xeaM6H-small.png?w=800&ssl=1&quality=75" alt="靜宜大學海報設計賽 若像有AI作品著獎惹議"></div>
-
 靜宜大學海報設計賽 若像有AI作品著獎惹議
 
 臺南高雄出現「火燒雲」 專家：反射日頭光所致
-
-<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/GTKzaX1R8M8bFO22NB1T-small.png?w=800&ssl=1&quality=75" alt="84歲小妹刣死91歲阿姊 臺南國民法官判4年"></div>
 
 84歲小妹刣死91歲阿姊 臺南國民法官判4年

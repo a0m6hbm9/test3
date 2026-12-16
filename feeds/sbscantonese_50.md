@@ -1,3 +1,11 @@
+### 聖誕節暗藏危機 一不小心變寵物「受難日」
+
+*2026-12-16 15:45*
+
+聖誕節普天同慶，但原來對家中寵物而言，節日背後可能暗藏不少危機。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### 【物業全攻略】預製房屋能否成為解決澳洲住房問題的新方向？
 
 *2026-12-16 14:06*
@@ -387,11 +395,3 @@ From food relief to trauma-informed support for children — Australia's communi
 *2026-12-11 09:33*
 
 2026 年 12 月 11 日 SBS 廣東話節目九點半新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### SBS 晚間新聞 (2026 年 12 月 10 日)
-
-*2026-12-10 18:35*
-
-請收聽本台為大家準備的每日重點新聞簡報。 #sbsaudiopodcast #sbscantonese #cantonese

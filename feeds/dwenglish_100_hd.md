@@ -1,3 +1,13 @@
+### Cuba to grant presidential pardon to more than 700 prisoners
+
+*2026-12-16 04:25*
+
+The Cuban government has not specified if political prisoners are among those who will be allowed out of prison early.
+
+標籤：News
+
+
+---
 ### Ukraine: Trump questions Zelenskyy's interest in Russia peace deal
 
 *2026-12-15 23:41*
@@ -775,16 +785,6 @@ The head of MI6, Blaise Metreweli, told a security forum in Qatar that the world
 As millions of youths struggle to find a foothold in work and education prospects, advocates say targeted training, better entry-level opportunities and stronger support for entrepreneurs can help bridge the gap.
 
 標籤：Business
-
-
----
-### The far-right AfD has a pathway to power in Saxony-Anhalt
-
-*2026-12-05 10:23*
-
-Ulrich Siegmund, of the far-right Alternative for Germany party, is hoping to be elected head of government in the small state of Saxony-Anhalt on Tuesday. But Siegmund doesn't have all the necessary votes — yet.
-
-標籤：Germany
 
 
 ---

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://world.kbs.co.kr/chinese/index.htm</id>
   <title><![CDATA[KBS World 韓國廣播公司中文新聞]]></title>
-  <updated>2026-12-16T11:24:44+00:00</updated>
+  <updated>2026-12-16T12:55:20+00:00</updated>
   <author>
     <name>KBS World 韓國廣播公司中文新聞</name>
   </author>
@@ -10,6 +10,40 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/world.kbs.co.kr.ico</icon>
   <subtitle>KBS World 韓國廣播公司中文新聞 自動轉載 ─ 授權：版權屬韓國廣播公司（KBS）及公眾</subtitle>
+  <entry>
+    <id>https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91570</id>
+    <title><![CDATA[大法院院长曹喜大遭弹劾追诉后首位法院院长递交辞呈 宪法裁判所推进审理程序]]></title>
+    <updated>2026-12-16T12:55:20+00:00</updated>
+    <content type="html"><![CDATA[<p>韩国国际广播电台报道：韩国宪政史上首次出现大法院院长遭弹劾追诉的情况，司法机构内部的反对声音持续不断。16日获悉，首尔北部地方法院院长已向大法院递交辞呈。自本月10日国会通过对大法院院长曹喜大的弹劾追诉案以来，现任法院院长提出辞职尚属首次。这位法院院长此前曾对执政党推动的 ...
+</p>
+<p>《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
+</p>
+<hr/>
+<p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
+</p>
+<p align="center"><img alt="《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&amp;q=75"/>
+</p>]]></content>
+    <link href="https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91570"/>
+    <summary><![CDATA[韩国国际广播电台报道：韩国宪政史上首次出现大法院院长遭弹劾追诉的情况，司法机构内部的反对声音持续不断。16日获悉，首尔北部地方法院院长已向大法院递交辞呈。自本月10日国会通过对大法院院长曹喜大的弹劾追诉案以来，现任法院院长提出辞职尚属首次。这位法院院长此前曾对执政党推动的 ...]]></summary>
+    <published>2026-12-16T12:55:20+00:00</published>
+  </entry>
+  <entry>
+    <id>https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91569</id>
+    <title><![CDATA[G20峰会通过《多拉尔宣言》 美中领导人会晤将商讨人工智能安全保障问题]]></title>
+    <updated>2026-12-16T12:16:14+00:00</updated>
+    <content type="html"><![CDATA[<p>韩国国际广播电台报道：在美国举行的二十国集团（G20）领导人第二十一次峰会历时两天，通过《多拉尔宣言》后落下帷幕。美国总统唐纳德·特朗普表示，将在G20峰会结束后举行的美中领导人会晤中，就人工智能安全保障问题进行磋商。特朗普在峰会闭幕时发表的《多拉尔宣言》，核心内容为减少监管、增 ...
+</p>
+<p>《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
+</p>
+<hr/>
+<p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
+</p>
+<p align="center"><img alt="《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&amp;q=75"/>
+</p>]]></content>
+    <link href="https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91569"/>
+    <summary><![CDATA[韩国国际广播电台报道：在美国举行的二十国集团（G20）领导人第二十一次峰会历时两天，通过《多拉尔宣言》后落下帷幕。美国总统唐纳德·特朗普表示，将在G20峰会结束后举行的美中领导人会晤中，就人工智能安全保障问题进行磋商。特朗普在峰会闭幕时发表的《多拉尔宣言》，核心内容为减少监管、增 ...]]></summary>
+    <published>2026-12-16T12:16:14+00:00</published>
+  </entry>
   <entry>
     <id>https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91568</id>
     <title><![CDATA[韩国上月就业人数增加9.4万人 青年就业率创2020年以来新低]]></title>
@@ -147,40 +181,6 @@
     <published>2026-12-15T15:53:35+00:00</published>
   </entry>
   <entry>
-    <id>https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91560</id>
-    <title><![CDATA[大法院院长曹喜大遭弹劾引发高校时局宣言扩散 街头游行出现阵营对立]]></title>
-    <updated>2026-12-16T03:33:35.558833+00:00</updated>
-    <content type="html"><![CDATA[<p>韩国国际广播电台报道：自上周末以来，批评弹劾大法院院长曹喜大的大学生时局宣言接连不断。学生们对三权分立遭到破坏感到忧虑，并走上街头。与此同时，也有声音主张应以此为契机推进司法改革，要求弹劾曹喜大。谴责弹劾曹喜大的大学生们走上街头，高喊时局宣言。大学校园各处还张贴了 ...
-</p>
-<p>《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
-</p>
-<hr/>
-<p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
-</p>
-<p align="center"><img alt="《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&amp;q=75"/>
-</p>]]></content>
-    <link href="https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91560"/>
-    <summary><![CDATA[韩国国际广播电台报道：自上周末以来，批评弹劾大法院院长曹喜大的大学生时局宣言接连不断。学生们对三权分立遭到破坏感到忧虑，并走上街头。与此同时，也有声音主张应以此为契机推进司法改革，要求弹劾曹喜大。谴责弹劾曹喜大的大学生们走上街头，高喊时局宣言。大学校园各处还张贴了 ...]]></summary>
-    <published>2026-12-15T15:27:28+00:00</published>
-  </entry>
-  <entry>
-    <id>https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91559</id>
-    <title><![CDATA[韩联参议长提名人：韩美移交战时作战指挥权条件已成熟]]></title>
-    <updated>2026-12-16T03:33:35.558833+00:00</updated>
-    <content type="html"><![CDATA[<p>韩国国际广播电台报道：韩国联合参谋本部议长提名人金圭河表示，韩美移交战时作战指挥权的各项条件已充分成熟。金圭河15日在人事听证会召开前，向国会国防委员会所属国民力量党议员庾龙源提交的答辩书中表示，韩军一直为移交战时作战指挥权做准备，致力于提升主导韩半岛防务的能力。对于韩美 ...
-</p>
-<p>《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
-</p>
-<hr/>
-<p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
-</p>
-<p align="center"><img alt="《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&amp;q=75"/>
-</p>]]></content>
-    <link href="https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91559"/>
-    <summary><![CDATA[韩国国际广播电台报道：韩国联合参谋本部议长提名人金圭河表示，韩美移交战时作战指挥权的各项条件已充分成熟。金圭河15日在人事听证会召开前，向国会国防委员会所属国民力量党议员庾龙源提交的答辩书中表示，韩军一直为移交战时作战指挥权做准备，致力于提升主导韩半岛防务的能力。对于韩美 ...]]></summary>
-    <published>2026-12-15T15:26:44+00:00</published>
-  </entry>
-  <entry>
     <id>https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91516</id>
     <title><![CDATA[北韩再次向东海发射弹道导弹 连续两天进行军事挑衅]]></title>
     <updated>2026-12-16T03:33:35.558833+00:00</updated>
@@ -230,5 +230,39 @@
     <link href="https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91512"/>
     <summary><![CDATA[韩国国际广播电台报道：韩国总统李在明定于本月13日至19日出访，先赴美国迈阿密出席二十国集团（G20）领导人峰会，随后对秘鲁进行正式访问，并经由加拿大温哥华回国。韩国总统府青瓦台国家安保室第三次长宋基昊10日在新闻发布会上公布了上述日程。他表示，韩方将通过出席G20峰会，向国际社 ...]]></summary>
     <published>2026-12-10T16:07:17+00:00</published>
+  </entry>
+  <entry>
+    <id>https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91560</id>
+    <title><![CDATA[大法院院长曹喜大遭弹劾引发高校时局宣言扩散 街头游行出现阵营对立]]></title>
+    <updated>2026-12-16T03:33:35.558833+00:00</updated>
+    <content type="html"><![CDATA[<p>韩国国际广播电台报道：自上周末以来，批评弹劾大法院院长曹喜大的大学生时局宣言接连不断。学生们对三权分立遭到破坏感到忧虑，并走上街头。与此同时，也有声音主张应以此为契机推进司法改革，要求弹劾曹喜大。谴责弹劾曹喜大的大学生们走上街头，高喊时局宣言。大学校园各处还张贴了 ...
+</p>
+<p>《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
+</p>
+<hr/>
+<p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
+</p>
+<p align="center"><img alt="《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&amp;q=75"/>
+</p>]]></content>
+    <link href="https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91560"/>
+    <summary><![CDATA[韩国国际广播电台报道：自上周末以来，批评弹劾大法院院长曹喜大的大学生时局宣言接连不断。学生们对三权分立遭到破坏感到忧虑，并走上街头。与此同时，也有声音主张应以此为契机推进司法改革，要求弹劾曹喜大。谴责弹劾曹喜大的大学生们走上街头，高喊时局宣言。大学校园各处还张贴了 ...]]></summary>
+    <published>2026-12-15T15:27:28+00:00</published>
+  </entry>
+  <entry>
+    <id>https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91559</id>
+    <title><![CDATA[韩联参议长提名人：韩美移交战时作战指挥权条件已成熟]]></title>
+    <updated>2026-12-16T03:33:35.558833+00:00</updated>
+    <content type="html"><![CDATA[<p>韩国国际广播电台报道：韩国联合参谋本部议长提名人金圭河表示，韩美移交战时作战指挥权的各项条件已充分成熟。金圭河15日在人事听证会召开前，向国会国防委员会所属国民力量党议员庾龙源提交的答辩书中表示，韩军一直为移交战时作战指挥权做准备，致力于提升主导韩半岛防务的能力。对于韩美 ...
+</p>
+<p>《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
+</p>
+<hr/>
+<p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
+</p>
+<p align="center"><img alt="《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&amp;q=75"/>
+</p>]]></content>
+    <link href="https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91559"/>
+    <summary><![CDATA[韩国国际广播电台报道：韩国联合参谋本部议长提名人金圭河表示，韩美移交战时作战指挥权的各项条件已充分成熟。金圭河15日在人事听证会召开前，向国会国防委员会所属国民力量党议员庾龙源提交的答辩书中表示，韩军一直为移交战时作战指挥权做准备，致力于提升主导韩半岛防务的能力。对于韩美 ...]]></summary>
+    <published>2026-12-15T15:26:44+00:00</published>
   </entry>
 </feed>

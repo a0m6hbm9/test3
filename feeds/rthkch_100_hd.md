@@ -1,3 +1,77 @@
+### 調查：近三成本港投資者今年股市獲利
+
+*2026-12-16 12:57*
+
+added by RTHK
+
+2026-12-16 HKT 12:57
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881742_1_L_20261216130620.jpg?w=1200&ssl=1&quality=75" alt="一項調查發現，45%本港投資者今年在股票市場失利，26.8%投資者獲利。（港台圖片）"></div>
+
+一項調查發現，45%本港投資者今年在股票市場失利，26.8%投資者獲利。（港台圖片）
+
+一項調查發現，45%本港投資者今年在股票市場失利，34.6%投資者虧損逾10%；26.8%投資者今年股市獲利。 耀才證券與理大公布的明年股市走勢預測調查又顯示，逾34%受訪者對明年美股表現充滿信心，看好港股及A股的投資者分別佔29.6%和27.9%。 近35%投資者表示，若港股繼續下跌會分階段增持，約37%計劃增持現金；若港股上升，約35%投資者有意逐步獲利離場，逾31%有意增加股票投資。 明年最多投資者關注的兩項因素，分別是內地經濟增長及刺激政策，以及中美關係、關稅和科技政策，分別各佔約一半，其次是美國利率及通脹，以及地緣政治風險等。逾65%受訪者看好人工智能板塊，近53%看好科技或互聯網板塊；看淡零售消費以及房地產的投資者分別佔約46%和39%。 調查在10月至11月進行，訪問了1897名香港市民。 編輯：宋家樑
+
+
+---
+### 傳疑有人非法「兜售」客戶資料　港燈已檢視證實相關資料不真確
+
+*2026-12-16 12:53*
+
+added by RTHK
+
+傳疑有人非法「兜售」客戶資料 港燈已檢視證實相關資料不真確
+
+2026-12-16 HKT 12:53
+
+港燈回覆傳媒查詢，懷疑有人透過非法途徑「兜售」客戶資料，表示公司已全面檢視系統和相關資料的完整性，確認一切維持正常，並已經檢視列出的「客戶資料」，證實資料並不真確。 港燈發言人說，面對日益嚴峻的網絡安全威脅，公司採取多層次的防護措施，包括全天候監察及加強風險評估，不斷提升網絡安全防禦能力。 公司亦十分重視電力系統的網絡安全，持續強化關鍵基礎設施抵禦網絡攻擊的能力，確保電力系統安全穩定運作，維持可靠的電力供應。公司亦高度重視客戶資料安全，致力保障超過60萬名客戶的個人資料，防止未經授權的存取或外洩。 編輯：譚佩貞
+
+
+---
+### 分析料美債息明年初見頂
+
+*2026-12-16 12:41*
+
+added by RTHK
+
+2026-12-16 HKT 12:41
+
+美國財政部數據顯示，10月外國投資者持有的美國國債規模，增加近1%，增至9.326萬億美元。持有最多美債的日本，6個月以來首次增持美債，增加約3%；第二大持有國英國連續3個月減持；第3大持有國中國，連續5個月減持美債，再減少大約1%，減至5587億美元，是創逾18年以來最低。 上海商業銀行研究部主管林俊泓表示，各國對美債取態較保守，部分國家減持美債，與本身情況有關，例如英國今年上半年增持美債較多，主要因為機構投資者擔心當地財政情況，但隨著市場認為首相貝安德有落實執政的能力，部分資金回流英國。 林俊泓又說，美國發債規模龐大，單靠海外機構難以消化，必須依賴美國本土資金承接，但本土資金流向出現結構性轉變，令美債波動，投資者會要求較高息差作補償，但相信仍未足以抵銷減息的影響。 他估計，明年美債息率會先高後低，預料在最後一次加息前兩月見頂，即大約明年初，下半年債息將處於下滑階段。 編輯：宋家樑
+
+
+---
+### 新華社：習近平闡述台灣問題立場　特朗普稱不支持地區領導人想法
+
+*2026-12-16 12:24*
+
+added by RTHK
+
+新華社：習近平闡述台灣問題立場 特朗普稱不支持地區領導人想法
+
+2026-12-16 HKT 12:24
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881738_1_20261216123324.jpg?w=1200&ssl=1&quality=75" alt="兩位領袖在晚宴前合照。（路透社）"></div><p align="center"><em>兩位領袖在晚宴前合照。（路透社）</em></p>
+
+美國邁阿密舉行的二十國集團領導人峰會閉幕。新華社報道，國家主席習近平應邀出席美國總統特朗普舉行的晚宴，兩國元首就中美關係及共同關心的問題深入交換意見，達成重要共識。習近平闡述關於台灣問題的立場，特朗普表示，美方對台政策不變，不支持台灣地區領導人的想法和舉動。特朗普又說，美國願向中國出口更多晶片，雙方同意在晶片領域開展合作，實現互利共贏。報道提到，兩國元首還就日本、朝鮮半島問題交換了意見。 習近平指出，感謝特朗普熱情友好接待，祝賀二十國集團峰會取得成功。他說，今年是中美關係歷史性、標誌性的一年，他與特朗普4次會晤，共同引領雙方積極探索中美兩個大國正確相處之道，確立了基於尊重、公平、對等的建設性戰略穩定關係新定位，造福兩國、惠及世界。雙方要堅持建設性戰略穩定關係定位不動搖，尊重彼此核心利益和重大關切，繼續把穩中美關係這艘大船的航向。 報道說，特朗普感謝習近平對此次二十國集團峰會成功舉行作出的重大貢獻，表示習近平是偉大的領導人，很尊重習近平，他們相互理解、相互尊重。特朗普願同習近平保持密切交往，就美中關係重大問題坦誠深入溝通，促進兩國戰略穩定關係不斷發展。 編輯：譚佩貞
+
+
+---
+### 港股半日跌幅收窄至182點
+
+*2026-12-16 12:17*
+
+added by RTHK
+
+2026-12-16 HKT 12:17
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881737_1_20261216121723.jpg?w=1200&ssl=1&quality=75" alt="恒指觸及21714點，跌逾410點，中午收市報21943點，跌182點，跌幅0.83%。（港台圖片）"></div>
+
+恒指觸及21714點，跌逾410點，中午收市報21943點，跌182點，跌幅0.83%。（港台圖片）
+
+港股延續跌勢，恒指再創今年新低，觸及21714點，跌逾410點，其後跟隨亞太區主要股市收窄跌幅，中午收報21943點，跌182點，跌幅0.83%，成交額逾901億元。 科技指數跌1.05%，報3558點。ATMXJ都向下。汽車、國際金融股表現較差，滙控及友邦跌近2%。個別內需股亦下跌。 部分內銀股上升，建行升逾1%；AI硬件股、大模型股及晶片股向好，資源及醫藥相關股份亦向上。 首日上市的保濟元和TCM半日收市較招股價跌9%。 編輯：宋家樑
+
+
+---
 ### 內地股市半日回穩　創業板指數升近2%
 
 *2026-12-16 11:41*
@@ -60,9 +134,9 @@ added by RTHK
 
 2026-12-16 HKT 11:21
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881732_1_20261216121020.jpg?w=1200&ssl=1&quality=75" alt="蔡若蓮表示，目前eCLASS正在努力修補，如無其他問題預期可在星期五恢復服務。（港台圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881732_1_20261216125859.jpg?w=1200&ssl=1&quality=75" alt="蔡若蓮表示，目前eCLASS正在努力修補，如無其他問題，預期可在星期五恢復服務。（政府新聞處）"></div>
 
-蔡若蓮表示，目前eCLASS正在努力修補，如無其他問題預期可在星期五恢復服務。（港台圖片）
+蔡若蓮表示，目前eCLASS正在努力修補，如無其他問題，預期可在星期五恢復服務。（政府新聞處）
 
 教育局局長蔡若蓮表示，非常關注eClass事件， 已即時責成相關供應商，確保學校系統運作安全，做好風險評估。目前正在努力修補中，如無其他問題，預期可在星期五恢復服務。在過程中知道學校有需要，教育局運用雲端平台，支援學校處理校務。 正在陝西延安出席港澳青少年愛國主義教育基地活動的蔡若蓮又說，現時正推進數字教育的轉型，在人工智能高速發展的年代，尤其運用人工智能及數字管理系統時，面對一定風險，局方在這方面，包括處理eClass事件，以及未來構建數字系統管理方面，會加強協助學校做得更好。 出席同一活動的政務司司長陳國基表示，近期因AI 攻破資料系統，令到資料外洩情況出現，這不單是香港，全世界都有，情況亦很普遍，是AI 發展帶出來的後果。政府已做了很多功夫，包括為持有個人資料的企業提供協助，希望他們按政府的指引去做，保障市民的資料不會外洩。 他又說，不法之徒或會利用個人資料進行詐騙，呼籲市民要小心防騙，政府有防騙App，警方亦不時作出宣傳，希望大家提高警覺。 編輯：黃佩珊
 
@@ -76,7 +150,7 @@ added by RTHK
 
 2026-12-16 HKT 10:44
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881729_1_20261216104418.jpg&q=75" alt="日經指數曾跌近1400點，半日報57484點，跌713點。（交易所圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881729_1_20261216104418.jpg?w=1200&ssl=1&quality=75" alt="日經指數曾跌近1400點，半日報57484點，跌713點。（交易所圖片）"></div>
 
 日經指數曾跌近1400點，半日報57484點，跌713點。（交易所圖片）
 
@@ -94,10 +168,6 @@ eClass遭網絡攻擊 有校長稱要轉用紙本致學校行政時間較多
 
 2026-12-16 HKT 10:39
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881728_1_20261216121402.jpg?w=1200&ssl=1&quality=75" alt="李安迪指出，eClass是網上行政系統，學界普遍使用，基本功能包括可與家長溝通、發出電子通告及收費，亦可作內聯通訊。（港台圖片）"></div>
-
-李安迪指出，eClass是網上行政系統，學界普遍使用，基本功能包括可與家長溝通、發出電子通告及收費，亦可作內聯通訊。（港台圖片）
-
 校園綜合平台eClass遭受網絡攻擊，暫定本周五恢復服務。救世軍田家炳學校校長李安迪在本台節目《千禧年代》表示，eClass暫停服務對他們的影響不算很大，主要包括學生返學點名要轉用傳統紙本，家長未能即時透過系統掌握子女是否已抵達校園；家長通告要轉回紙本，學校行政所需時間較多。 李安迪指出，eClass是網上的行政系統，學界普遍使用，基本功能包括可與家長溝通、發出電子通告及收費，同時可用作內聯通訊。由於這個上學年已去到中段，課外活動報名等重要事項已處理。他又說，學校需要因應網絡安全做好風險管理及使用後備方案，包括用其他電子平台聯繫家長。 李安迪又表示，校方已通知家長，提高警覺，避免受騙，而由於照顧者可能是長者，會加強提醒。 編輯：譚佩貞
 
 
@@ -112,9 +182,9 @@ added by RTHK
 
 2026-12-16 HKT 10:32
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881727_1_20261216120733.jpg?w=1200&ssl=1&quality=75" alt="陳國基說，政府會通過高中公民與社會發展科內地考察、學生及青年內地交流計劃等，推動更多學生和青年到訪基地研習。 （港台圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881727_1_20261216130350.jpg?w=1200&ssl=1&quality=75" alt="陳國基說，特區政府會通過高中公民與社會發展科內地考察、學生及青年內地交流計劃等，推動更多學生和青年到訪基地研習。（政府新聞處）"></div>
 
-陳國基說，政府會通過高中公民與社會發展科內地考察、學生及青年內地交流計劃等，推動更多學生和青年到訪基地研習。 （港台圖片）
+陳國基說，特區政府會通過高中公民與社會發展科內地考察、學生及青年內地交流計劃等，推動更多學生和青年到訪基地研習。（政府新聞處）
 
 陝西延安革命紀念館設立第二個港澳青少年愛國主義教育基地。政務司司長陳國基出席掛牌儀式致辭表示，今年是紅軍長征勝利90周年，長征精神放在今天的香港社會，亦具有深刻的現實意義。 陳國基指出，香港正處於由治及興的關鍵節點。未來五年香港會主動、全面對接國家十五五規劃；特區政府亦會進一步深化愛國主義教育、國民教育、國家安全教育，以及價值觀教育，培育德才兼備、愛國愛港、具文化自信、正確價值觀，以及世界視野的下一代。在香港社會傳揚長征精神，有助社會凝聚攻堅克難、迎難而上的共識和精神力量，亦能激發香港青少年對中華民族偉大復興和構建人類命運共同體的使命感和責任感。 陳國基說，基地設立後，特區政府會通過高中公民與社會發展科內地考察、學生及青年內地交流計劃等，推動更多學生和青年到訪基地研習。 編輯：譚佩貞
 
@@ -130,7 +200,7 @@ added by RTHK
 
 2026-12-16 HKT 10:17
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881726_1_20261216103343.jpg&q=75" alt="邱達根認為，政府保護好核心系統的敏感數據，需要做一些滲透測試，檢視有否漏洞並且填補。（港台圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881726_1_20261216103343.jpg?w=1200&ssl=1&quality=75" alt="邱達根認為，政府保護好核心系統的敏感數據，需要做一些滲透測試，檢視有否漏洞並且填補。（港台圖片）"></div>
 
 邱達根認為，政府保護好核心系統的敏感數據，需要做一些滲透測試，檢視有否漏洞並且填補。（港台圖片）
 
@@ -146,7 +216,7 @@ added by RTHK
 
 2026-12-16 HKT 10:11
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881724_1_20261216093406.jpg&q=75" alt="人行進行535億元人民幣隔夜逆回購。（港台圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881724_1_20261216093406.jpg?w=1200&ssl=1&quality=75" alt="人行進行535億元人民幣隔夜逆回購。（港台圖片）"></div>
 
 人行進行535億元人民幣隔夜逆回購。（港台圖片）
 
@@ -162,7 +232,7 @@ added by RTHK
 
 2026-12-16 HKT 09:40
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881725_1_20261216093941.jpg&q=75" alt="上證指數較早時報3614點，跌13點，跌幅0.36%。（港台圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881725_1_20261216093941.jpg?w=1200&ssl=1&quality=75" alt="上證指數較早時報3614點，跌13點，跌幅0.36%。（港台圖片）"></div>
 
 上證指數較早時報3614點，跌13點，跌幅0.36%。（港台圖片）
 
@@ -208,7 +278,7 @@ added by RTHK
 
 2026-12-16 HKT 09:29
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881723_1_20261216092717.jpg&q=75" alt="恒指競價時段報21807點，創今年新低，跌318點。（港台圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881723_1_20261216092717.jpg?w=1200&ssl=1&quality=75" alt="恒指競價時段報21807點，創今年新低，跌318點。（港台圖片）"></div>
 
 恒指競價時段報21807點，創今年新低，跌318點。（港台圖片）
 
@@ -226,7 +296,7 @@ added by RTHK
 
 2026-12-16 HKT 09:19
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881721_1_20261216095034.jpg&q=75" alt="二十國集團峰會閉幕，美國白宮發表《多拉爾宣言》。（路透社資料圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881721_1_20261216095034.jpg?w=1200&ssl=1&quality=75" alt="二十國集團峰會閉幕，美國白宮發表《多拉爾宣言》。（路透社資料圖片）"></div>
 
 二十國集團峰會閉幕，美國白宮發表《多拉爾宣言》。（路透社資料圖片）
 
@@ -242,7 +312,7 @@ added by RTHK
 
 2026-12-16 HKT 09:19
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881720_1_20261216091756.jpg&q=75" alt="人民幣中間價報6.7061兌1美元，較上日中間價上調5點子。（港台圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881720_1_20261216091756.jpg?w=1200&ssl=1&quality=75" alt="人民幣中間價報6.7061兌1美元，較上日中間價上調5點子。（港台圖片）"></div>
 
 人民幣中間價報6.7061兌1美元，較上日中間價上調5點子。（港台圖片）
 
@@ -258,7 +328,7 @@ added by RTHK
 
 2026-12-16 HKT 09:18
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881715_1_20261216082949.jpg&q=75" alt="日本11月出口按年增長11.5%，連升15個月。（法新社資料圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881715_1_20261216082949.jpg?w=1200&ssl=1&quality=75" alt="日本11月出口按年增長11.5%，連升15個月。（法新社資料圖片）"></div>
 
 日本11月出口按年增長11.5%，連升15個月。（法新社資料圖片）
 
@@ -274,7 +344,7 @@ added by RTHK
 
 2026-12-16 HKT 09:13
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881716_1_20261216082847.jpg&q=75" alt="日本10月核心機械訂單按月增加0.5%，按年增加6.6%，兩者都差過預期。（新華社資料圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881716_1_20261216082847.jpg?w=1200&ssl=1&quality=75" alt="日本10月核心機械訂單按月增加0.5%，按年增加6.6%，兩者都差過預期。（新華社資料圖片）"></div>
 
 日本10月核心機械訂單按月增加0.5%，按年增加6.6%，兩者都差過預期。（新華社資料圖片）
 
@@ -290,7 +360,7 @@ added by RTHK
 
 2026-12-16 HKT 09:10
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881718_1_20261216090627.jpg&q=75" alt="台灣加權指數較早時報35281點，跌820點，跌幅2.27%。（港台圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881718_1_20261216090627.jpg?w=1200&ssl=1&quality=75" alt="台灣加權指數較早時報35281點，跌820點，跌幅2.27%。（港台圖片）"></div>
 
 台灣加權指數較早時報35281點，跌820點，跌幅2.27%。（港台圖片）
 
@@ -306,7 +376,7 @@ added by RTHK
 
 2026-12-16 HKT 08:19
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881714_1_20261216081341.jpg&q=75" alt="首爾綜合指數較早時報4868點，跌141點，跌幅2.82%。（法新社資料圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881714_1_20261216081341.jpg?w=1200&ssl=1&quality=75" alt="首爾綜合指數較早時報4868點，跌141點，跌幅2.82%。（法新社資料圖片）"></div>
 
 首爾綜合指數較早時報4868點，跌141點，跌幅2.82%。（法新社資料圖片）
 
@@ -322,7 +392,7 @@ added by RTHK
 
 2026-12-16 HKT 08:13
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881711_1_20261216080914.jpg&q=75" alt="日經指數較早時報56969點，跌1228點，跌幅2.11%。（日本交易所圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881711_1_20261216080914.jpg?w=1200&ssl=1&quality=75" alt="日經指數較早時報56969點，跌1228點，跌幅2.11%。（日本交易所圖片）"></div>
 
 日經指數較早時報56969點，跌1228點，跌幅2.11%。（日本交易所圖片）
 
@@ -340,7 +410,7 @@ added by RTHK
 
 2026-12-16 HKT 08:11
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881713_2_20261216084933.jpg&q=75" alt="張復熾：廣華及聖母醫院完成重建後 九龍中聯網將增加1千病床"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881713_2_20261216084933.jpg?w=1200&ssl=1&quality=75" alt="張復熾：廣華及聖母醫院完成重建後 九龍中聯網將增加1千病床"></div>
 
 九龍中醫院聯網總監、啟德醫院行政總監張復熾表示，九龍中聯網除了啟德醫院，還有廣華醫院和聖母醫院兩個重建計劃，未來數年會陸續上馬，完成後預計整個九龍中聯網的病床數目會增加1000張，屆時聯網內各間醫院的病床流轉可以加快。 啟德醫院將來的急症室，面積會較舊院大三倍，將發展為重大創傷中心，應付嚴重意外事故。張復熾相信，急症室投入服務後，可以跟位處急症大樓對面的兒童醫院產生協同效應，服務更完善。他解釋說，兒童醫院現時沒有急症服務，當啟德醫院急症室投入運作後，兩間醫院的服務便可融合，兒童醫院將來亦可以應付急症室的需求。 門診方面，聖母醫院重建後的專科門診數量，會由現時大約每年6萬，增至大約13萬。啟德醫院的專科門診服務量，在醫院全面投入運作後，每年最高可以增至約140萬。 編輯：潘潔平
 
@@ -356,7 +426,7 @@ added by RTHK
 
 2026-12-16 HKT 08:10
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881712_1_20261216082633.jpg&q=75" alt="張復熾表示，率先投入運作的家庭醫學綜合中心，現時每日名額350個，基本上每日都用盡，明年會增加服務量。（鍾家銘攝）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881712_1_20261216082633.jpg?w=1200&ssl=1&quality=75" alt="張復熾表示，率先投入運作的家庭醫學綜合中心，現時每日名額350個，基本上每日都用盡，明年會增加服務量。（鍾家銘攝）"></div>
 
 張復熾表示，率先投入運作的家庭醫學綜合中心，現時每日名額350個，基本上每日都用盡，明年會增加服務量。（鍾家銘攝）
 
@@ -372,7 +442,7 @@ added by RTHK
 
 2026-12-16 HKT 07:56
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881710_1_20261216075604.jpg&q=75" alt="外國投資者持有的美國國債規模由9月的9.241萬億美元，增至9.326萬億美元。（新華社資料圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881710_1_20261216075604.jpg?w=1200&ssl=1&quality=75" alt="外國投資者持有的美國國債規模由9月的9.241萬億美元，增至9.326萬億美元。（新華社資料圖片）"></div>
 
 外國投資者持有的美國國債規模由9月的9.241萬億美元，增至9.326萬億美元。（新華社資料圖片）
 
@@ -388,7 +458,7 @@ added by RTHK
 
 2026-12-16 HKT 07:27
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881709_1_20261216074141.jpg&q=75" alt="特朗普設晚宴招待習近平。(路透社)"></div><p align="center"><em>特朗普設晚宴招待習近平。(路透社)</em></p>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881709_1_20261216074141.jpg?w=1200&ssl=1&quality=75" alt="特朗普設晚宴招待習近平。(路透社)"></div><p align="center"><em>特朗普設晚宴招待習近平。(路透社)</em></p>
 
 美國總統特朗普設私人晚宴，款待中國國家主席習近平。 當地時間星期二晚，特朗普與第一夫人梅拉尼婭，在二十國集團邁阿密峰會舉行的場地、他名下的多拉爾度假村，迎接習近平。 新華社說，習近平同美國總統特朗普會晤。 今次是兩國元首今年第四度會晤，路透社引述美方官員表示，預計重點議題包括人工智能、經濟、以及地緣政治，不過白宮早前表示，預計今次會面不會有任何重大公布。 編輯：羅宇光
 
@@ -404,7 +474,7 @@ added by RTHK
 
 2026-12-16 HKT 07:24
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881706_1_20261216071443.jpg&q=75" alt="國家主席習近平，今年11月在深圳APEC領導人非正式會議期間，同韓國總統李在明舉行雙邊會談。（路透社資料圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881706_1_20261216071443.jpg?w=1200&ssl=1&quality=75" alt="國家主席習近平，今年11月在深圳APEC領導人非正式會議期間，同韓國總統李在明舉行雙邊會談。（路透社資料圖片）"></div>
 
 國家主席習近平，今年11月在深圳APEC領導人非正式會議期間，同韓國總統李在明舉行雙邊會談。（路透社資料圖片）
 
@@ -420,7 +490,7 @@ added by RTHK
 
 2026-12-16 HKT 07:21
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881708_1_20261216072358.jpg&q=75" alt="曼城5:0輕取巴拉福特晉英聯盃四強。（路透社）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881708_1_20261216072358.jpg?w=1200&ssl=1&quality=75" alt="曼城5:0輕取巴拉福特晉英聯盃四強。（路透社）"></div>
 
 曼城5:0輕取巴拉福特晉英聯盃四強。（路透社）
 
@@ -436,7 +506,7 @@ added by RTHK
 
 2026-12-16 HKT 07:06
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881705_1_20261216070524.jpg&q=75" alt="港股ADR普遍向下，滙控較本港昨日收市價跌逾3%。（港台圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881705_1_20261216070524.jpg?w=1200&ssl=1&quality=75" alt="港股ADR普遍向下，滙控較本港昨日收市價跌逾3%。（港台圖片）"></div>
 
 港股ADR普遍向下，滙控較本港昨日收市價跌逾3%。（港台圖片）
 
@@ -454,7 +524,7 @@ added by RTHK
 
 2026-12-16 HKT 07:00
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881704_1_20261216070729.jpg&q=75" alt="習近平再次祝賀盧拉當選連任巴西總統，指鞏固好發展好中巴關係，是兩國人民所盼、各自發展所需、全球南方所願。（新華社）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881704_1_20261216070729.jpg?w=1200&ssl=1&quality=75" alt="習近平再次祝賀盧拉當選連任巴西總統，指鞏固好發展好中巴關係，是兩國人民所盼、各自發展所需、全球南方所願。（新華社）"></div>
 
 習近平再次祝賀盧拉當選連任巴西總統，指鞏固好發展好中巴關係，是兩國人民所盼、各自發展所需、全球南方所願。（新華社）
 
@@ -472,7 +542,7 @@ added by RTHK
 
 2026-12-16 HKT 06:44
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881703_1_20261216065552.jpg&q=75" alt="特朗普說今次峰會觸及一般國際峰會少有討論的範疇，包括打擊販毒及貿易逆差等。（路透社）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881703_1_20261216065552.jpg?w=1200&ssl=1&quality=75" alt="特朗普說今次峰會觸及一般國際峰會少有討論的範疇，包括打擊販毒及貿易逆差等。（路透社）"></div>
 
 特朗普說今次峰會觸及一般國際峰會少有討論的範疇，包括打擊販毒及貿易逆差等。（路透社）
 
@@ -488,7 +558,7 @@ added by RTHK
 
 2026-12-16 HKT 06:28
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881702_1_20261216065643.jpg&q=75" alt="日圓兌美元一度跌穿162日圓，較早時報161.775日圓。（港台圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881702_1_20261216065643.jpg?w=1200&ssl=1&quality=75" alt="日圓兌美元一度跌穿162日圓，較早時報161.775日圓。（港台圖片）"></div>
 
 日圓兌美元一度跌穿162日圓，較早時報161.775日圓。（港台圖片）
 
@@ -504,7 +574,7 @@ added by RTHK
 
 2026-12-16 HKT 06:23
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881701_1_20261216062038.jpg&q=75" alt="現貨金較早時變動不大，期金高收逾1%。（法新社資料圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881701_1_20261216062038.jpg?w=1200&ssl=1&quality=75" alt="現貨金較早時變動不大，期金高收逾1%。（法新社資料圖片）"></div>
 
 現貨金較早時變動不大，期金高收逾1%。（法新社資料圖片）
 
@@ -522,7 +592,7 @@ added by RTHK
 
 2026-12-16 HKT 06:13
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881700_1_20261216061249.jpg&q=75" alt="道指挫786點收市，Nvidia股價繼續受壓。（法新社資料圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881700_1_20261216061249.jpg?w=1200&ssl=1&quality=75" alt="道指挫786點收市，Nvidia股價繼續受壓。（法新社資料圖片）"></div>
 
 道指挫786點收市，Nvidia股價繼續受壓。（法新社資料圖片）
 
@@ -540,7 +610,7 @@ added by RTHK
 
 2026-12-16 HKT 06:11
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881699_1_20261216062158.jpg&q=75" alt="特朗普舉行總結記者會。（路透社）"></div><p align="center"><em>特朗普舉行總結記者會。（路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881699_1_20261216062158.jpg?w=1200&ssl=1&quality=75" alt="特朗普舉行總結記者會。（路透社）"></div><p align="center"><em>特朗普舉行總結記者會。（路透社）</em></p>
 
 二十國集團領導人邁阿密峰會閉幕，東道主、美國總統特朗普舉行總結記者會。 特朗普說各國領袖完成一場具歷史意義及成功的二十國集團峰會，除了20個主要大國外，亦有16個獲邀國家出席，形容這場峰會最終會具有非常深遠的影響。 特朗普又說很明顯美國重新獲得尊重，兩年前美國被人取笑，現在備受尊重。 編輯：羅宇光
 
@@ -554,7 +624,7 @@ added by RTHK
 
 2026-12-16 HKT 05:55
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881698_1_20261216055108.jpg&q=75" alt="油價跌至逾4個月收市低位。（法新社資料圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881698_1_20261216055108.jpg?w=1200&ssl=1&quality=75" alt="油價跌至逾4個月收市低位。（法新社資料圖片）"></div>
 
 油價跌至逾4個月收市低位。（法新社資料圖片）
 
@@ -572,7 +642,7 @@ added by RTHK
 
 2026-12-16 HKT 05:45
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881697_1_20261216054945.jpg&q=75" alt="習近平說中方願與各方持續加強全球能源合作，共創清潔美麗的世界。（法新社）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881697_1_20261216054945.jpg?w=1200&ssl=1&quality=75" alt="習近平說中方願與各方持續加強全球能源合作，共創清潔美麗的世界。（法新社）"></div>
 
 習近平說中方願與各方持續加強全球能源合作，共創清潔美麗的世界。（法新社）
 
@@ -588,7 +658,7 @@ added by RTHK
 
 2026-12-16 HKT 05:44
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881696_1_20261216054204.jpg&q=75" alt="德國DAX指數收報25141點，跌216點，跌幅0.85%。（法新社資料圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881696_1_20261216054204.jpg?w=1200&ssl=1&quality=75" alt="德國DAX指數收報25141點，跌216點，跌幅0.85%。（法新社資料圖片）"></div>
 
 德國DAX指數收報25141點，跌216點，跌幅0.85%。（法新社資料圖片）
 
@@ -606,7 +676,7 @@ added by RTHK
 
 2026-12-16 HKT 05:28
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881695_1_20261216054027.jpg&q=75" alt="第二日會議聚焦人工智能及能源供應等議題。（路透社）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881695_1_20261216054027.jpg?w=1200&ssl=1&quality=75" alt="第二日會議聚焦人工智能及能源供應等議題。（路透社）"></div>
 
 第二日會議聚焦人工智能及能源供應等議題。（路透社）
 
@@ -624,7 +694,7 @@ added by RTHK
 
 2026-12-16 HKT 05:10
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881693_1_20261216051959.jpg&q=75" alt="古巴強烈譴責哥倫比亞政府宣布與古巴斷絕外交關係。（路透社資料圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881693_1_20261216051959.jpg?w=1200&ssl=1&quality=75" alt="古巴強烈譴責哥倫比亞政府宣布與古巴斷絕外交關係。（路透社資料圖片）"></div>
 
 古巴強烈譴責哥倫比亞政府宣布與古巴斷絕外交關係。（路透社資料圖片）
 
@@ -642,7 +712,7 @@ added by RTHK
 
 2026-12-16 HKT 05:01
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881692_1_20261216051707.jpg&q=75" alt="西格蒙德（右）承認當前社會分裂，呼籲各方跨越分歧。（路透社）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881692_1_20261216051707.jpg?w=1200&ssl=1&quality=75" alt="西格蒙德（右）承認當前社會分裂，呼籲各方跨越分歧。（路透社）"></div>
 
 西格蒙德（右）承認當前社會分裂，呼籲各方跨越分歧。（路透社）
 
@@ -660,7 +730,7 @@ added by RTHK
 
 2026-12-16 HKT 04:20
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881690_1_20261216042257.jpg&q=75" alt="習近平說關鍵是要將共識轉化為行動，要實行有利於創新的宏觀經濟政策。（法新社）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881690_1_20261216042257.jpg?w=1200&ssl=1&quality=75" alt="習近平說關鍵是要將共識轉化為行動，要實行有利於創新的宏觀經濟政策。（法新社）"></div>
 
 習近平說關鍵是要將共識轉化為行動，要實行有利於創新的宏觀經濟政策。（法新社）
 
@@ -678,7 +748,7 @@ added by RTHK
 
 2026-12-16 HKT 03:41
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881689_1_20261216034448.jpg&q=75" alt="高爾夫、曲棍球、現代五項等9個分項是否保留，有待進一步評估。（法新社資料圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881689_1_20261216034448.jpg?w=1200&ssl=1&quality=75" alt="高爾夫、曲棍球、現代五項等9個分項是否保留，有待進一步評估。（法新社資料圖片）"></div>
 
 高爾夫、曲棍球、現代五項等9個分項是否保留，有待進一步評估。（法新社資料圖片）
 
@@ -710,7 +780,7 @@ added by RTHK
 
 2026-12-16 HKT 02:52
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881687_1_20261216025416.jpg&q=75" alt="拉夫羅夫強調俄羅斯是可靠的能源供應方，從未在能源供應領域違反協議。（路透社）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881687_1_20261216025416.jpg?w=1200&ssl=1&quality=75" alt="拉夫羅夫強調俄羅斯是可靠的能源供應方，從未在能源供應領域違反協議。（路透社）"></div>
 
 拉夫羅夫強調俄羅斯是可靠的能源供應方，從未在能源供應領域違反協議。（路透社）
 
@@ -728,7 +798,7 @@ added by RTHK
 
 2026-12-16 HKT 01:33
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881684_1_20261216013824.jpg&q=75" alt="事發在本月12日，塞爾維亞首都貝爾格萊德郊區的巴里奇炸藥廠發生猛烈爆炸，波及附近的巴里奇鎮，釀成嚴重傷亡。（路透社）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881684_1_20261216013824.jpg?w=1200&ssl=1&quality=75" alt="事發在本月12日，塞爾維亞首都貝爾格萊德郊區的巴里奇炸藥廠發生猛烈爆炸，波及附近的巴里奇鎮，釀成嚴重傷亡。（路透社）"></div>
 
 事發在本月12日，塞爾維亞首都貝爾格萊德郊區的巴里奇炸藥廠發生猛烈爆炸，波及附近的巴里奇鎮，釀成嚴重傷亡。（路透社）
 
@@ -746,7 +816,7 @@ added by RTHK
 
 2026-12-16 HKT 01:27
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881683_1_20261216013704.jpg&q=75" alt="「睿寶」與「輝寶」早前啟程回國、韓國民眾在愛寶樂園送行的情況。（新華社資料圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881683_1_20261216013704.jpg?w=1200&ssl=1&quality=75" alt="「睿寶」與「輝寶」早前啟程回國、韓國民眾在愛寶樂園送行的情況。（新華社資料圖片）"></div>
 
 「睿寶」與「輝寶」早前啟程回國、韓國民眾在愛寶樂園送行的情況。（新華社資料圖片）
 
@@ -764,7 +834,7 @@ added by RTHK
 
 2026-12-16 HKT 01:17
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881682_1_20261216012019.jpg&q=75" alt="特朗普說美中兩國可共同制定AI監管措施，亦可各自採取行動。（路透社）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881682_1_20261216012019.jpg?w=1200&ssl=1&quality=75" alt="特朗普說美中兩國可共同制定AI監管措施，亦可各自採取行動。（路透社）"></div>
 
 特朗普說美中兩國可共同制定AI監管措施，亦可各自採取行動。（路透社）
 
@@ -782,7 +852,7 @@ added by RTHK
 
 2026-12-16 HKT 00:48
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881681_1_20261216005108.jpg&q=75" alt="以航客機當時由地勤拖車牽引，期間機尾與奮進航空客機的尾部碰撞。（路透社）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881681_1_20261216005108.jpg?w=1200&ssl=1&quality=75" alt="以航客機當時由地勤拖車牽引，期間機尾與奮進航空客機的尾部碰撞。（路透社）"></div>
 
 以航客機當時由地勤拖車牽引，期間機尾與奮進航空客機的尾部碰撞。（路透社）
 
@@ -800,7 +870,7 @@ added by RTHK
 
 2026-12-16 HKT 00:41
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881680_1_20261216004528.jpg&q=75" alt="烏克蘭一座住宅大樓遇襲受損。（路透社）"></div><p align="center"><em>烏克蘭一座住宅大樓遇襲受損。（路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881680_1_20261216004528.jpg?w=1200&ssl=1&quality=75" alt="烏克蘭一座住宅大樓遇襲受損。（路透社）"></div><p align="center"><em>烏克蘭一座住宅大樓遇襲受損。（路透社）</em></p>
 
 烏克蘭方面表示，俄羅斯星期一晚至星期二凌晨，向烏克蘭多個州發動襲擊，最少11人受傷，包括兒童。 烏克蘭總理科列茨基發文說，多個州的能源設施、企業、交通、港口設施及住宅樓宇，星期一晚起遭到俄軍通宵襲擊。烏克蘭空軍就表示，俄軍向烏克蘭境內出動超過130架無人機，大部分被烏軍擊落或壓制。 而烏克蘭國家通訊社報道，位於克里米亞北部的一個火車站，星期二凌晨遭到多次襲擊，導致附近有設施起火。 編輯：羅宇光
 
@@ -816,7 +886,7 @@ added by RTHK
 
 2026-12-16 HKT 00:30
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881679_1_20261216003327.jpg&q=75" alt="澤連斯基在通訊群組發布相片，顯示烏方戰俘在交換後於烏克蘭境內某處的情況。（路透社）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881679_1_20261216003327.jpg?w=1200&ssl=1&quality=75" alt="澤連斯基在通訊群組發布相片，顯示烏方戰俘在交換後於烏克蘭境內某處的情況。（路透社）"></div>
 
 澤連斯基在通訊群組發布相片，顯示烏方戰俘在交換後於烏克蘭境內某處的情況。（路透社）
 
@@ -832,7 +902,7 @@ added by RTHK
 
 2026-12-16 HKT 00:04
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881678_1_20261216002133.jpg&q=75" alt="上星期美國戰略石油儲備繼續走低。（法新社資料圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881678_1_20261216002133.jpg?w=1200&ssl=1&quality=75" alt="上星期美國戰略石油儲備繼續走低。（法新社資料圖片）"></div>
 
 上星期美國戰略石油儲備繼續走低。（法新社資料圖片）
 
@@ -850,7 +920,7 @@ added by RTHK
 
 2026-12-15 HKT 23:58
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881677_1_20261216001725.jpg&q=75" alt="公告說收取的費用，將用於泰國旅遊業發展，提升競爭力。（法新社資料圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881677_1_20261216001725.jpg?w=1200&ssl=1&quality=75" alt="公告說收取的費用，將用於泰國旅遊業發展，提升競爭力。（法新社資料圖片）"></div>
 
 公告說收取的費用，將用於泰國旅遊業發展，提升競爭力。（法新社資料圖片）
 
@@ -868,7 +938,7 @@ added by RTHK
 
 2026-12-15 HKT 23:56
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881676_1_20261216000740.jpg&q=75" alt="澤連斯基說烏方願意確保遵守停火要求，美國方面確認俄方亦做好停火準備。（路透社資料圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881676_1_20261216000740.jpg?w=1200&ssl=1&quality=75" alt="澤連斯基說烏方願意確保遵守停火要求，美國方面確認俄方亦做好停火準備。（路透社資料圖片）"></div>
 
 澤連斯基說烏方願意確保遵守停火要求，美國方面確認俄方亦做好停火準備。（路透社資料圖片）
 
@@ -886,7 +956,7 @@ added by RTHK
 
 2026-12-15 HKT 23:28
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881672_1_20261215233127.jpg&q=75" alt="張李佳蕙表示，香港國際機場能夠在眾多世界頂尖機場中獨佔鰲頭，令人振奮。（港台圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881672_1_20261215233127.jpg?w=1200&ssl=1&quality=75" alt="張李佳蕙表示，香港國際機場能夠在眾多世界頂尖機場中獨佔鰲頭，令人振奮。（港台圖片）"></div>
 
 張李佳蕙表示，香港國際機場能夠在眾多世界頂尖機場中獨佔鰲頭，令人振奮。（港台圖片）
 
@@ -904,7 +974,7 @@ added by RTHK
 
 2026-12-15 HKT 23:19
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881668_1_20261215224833.jpg&q=75" alt="道瓊斯指數較早時報48116點，跌383點，跌幅0.79%。（新華社資料圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881668_1_20261215224833.jpg?w=1200&ssl=1&quality=75" alt="道瓊斯指數較早時報48116點，跌383點，跌幅0.79%。（新華社資料圖片）"></div>
 
 道瓊斯指數較早時報48116點，跌383點，跌幅0.79%。（新華社資料圖片）
 
@@ -922,7 +992,7 @@ added by RTHK
 
 2026-12-15 HKT 23:18
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881671_1_20261215232502.jpg&q=75" alt="香港作曲家及作詞家協會（CASH）於網頁作出告示。（CASH網頁）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881671_1_20261215232502.jpg?w=1200&ssl=1&quality=75" alt="香港作曲家及作詞家協會（CASH）於網頁作出告示。（CASH網頁）"></div>
 
 香港作曲家及作詞家協會（CASH）於網頁作出告示。（CASH網頁）
 
@@ -940,7 +1010,7 @@ added by RTHK
 
 2026-12-15 HKT 23:16
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881670_1_20261215231930.jpg&q=75" alt="圖為中美元首美國時間星期一晚出席二十國集團峰會歡迎晚宴。（路透社）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881670_1_20261215231930.jpg?w=1200&ssl=1&quality=75" alt="圖為中美元首美國時間星期一晚出席二十國集團峰會歡迎晚宴。（路透社）"></div>
 
 圖為中美元首美國時間星期一晚出席二十國集團峰會歡迎晚宴。（路透社）
 
@@ -958,7 +1028,7 @@ added by RTHK
 
 2026-12-15 HKT 23:13
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881669_1_20261215230342.jpg&q=75" alt="持有「保濟丸」、「唐太宗」等知名中成藥品牌的保濟元和TCM公布招股結果，香港公開發售超額認購逾3007倍。（港台圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881669_1_20261215230342.jpg?w=1200&ssl=1&quality=75" alt="持有「保濟丸」、「唐太宗」等知名中成藥品牌的保濟元和TCM公布招股結果，香港公開發售超額認購逾3007倍。（港台圖片）"></div>
 
 持有「保濟丸」、「唐太宗」等知名中成藥品牌的保濟元和TCM公布招股結果，香港公開發售超額認購逾3007倍。（港台圖片）
 
@@ -976,7 +1046,7 @@ added by RTHK
 
 2026-12-15 HKT 22:46
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881664_1_20261215215021.jpg&q=75" alt="美國11月最終需求生產物價指數（PPI）升幅略低於預期，按年增長5.7%。（港台圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881664_1_20261215215021.jpg?w=1200&ssl=1&quality=75" alt="美國11月最終需求生產物價指數（PPI）升幅略低於預期，按年增長5.7%。（港台圖片）"></div>
 
 美國11月最終需求生產物價指數（PPI）升幅略低於預期，按年增長5.7%。（港台圖片）
 
@@ -994,7 +1064,7 @@ added by RTHK
 
 2026-12-15 HKT 22:45
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881662_1_20261215214425.jpg&q=75" alt="證監會發出通函，提醒業界當發生客戶資料實際或懷疑外洩事故時，立即向證監會報告。（港台圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881662_1_20261215214425.jpg?w=1200&ssl=1&quality=75" alt="證監會發出通函，提醒業界當發生客戶資料實際或懷疑外洩事故時，立即向證監會報告。（港台圖片）"></div>
 
 證監會發出通函，提醒業界當發生客戶資料實際或懷疑外洩事故時，立即向證監會報告。（港台圖片）
 
@@ -1012,7 +1082,7 @@ added by RTHK
 
 2026-12-15 HKT 22:43
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881667_1_20261215232916.jpg&q=75" alt="劉偉民昨日上午在西樓角路最後露面後便告失蹤，其家人今日向警方報案。（政府新聞處）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881667_1_20261215232916.jpg?w=1200&ssl=1&quality=75" alt="劉偉民昨日上午在西樓角路最後露面後便告失蹤，其家人今日向警方報案。（政府新聞處）"></div>
 
 劉偉民昨日上午在西樓角路最後露面後便告失蹤，其家人今日向警方報案。（政府新聞處）
 
@@ -1044,7 +1114,7 @@ added by RTHK
 
 2026-12-15 HKT 21:49
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881663_1_20261215220805.jpg&q=75" alt="九巴及龍運宣布，全體員工本年度加薪1.5%。（港台圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881663_1_20261215220805.jpg?w=1200&ssl=1&quality=75" alt="九巴及龍運宣布，全體員工本年度加薪1.5%。（港台圖片）"></div>
 
 九巴及龍運宣布，全體員工本年度加薪1.5%。（港台圖片）
 
@@ -1062,7 +1132,7 @@ added by RTHK
 
 2026-12-15 HKT 21:47
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881657_1_20261215212318.jpg&q=75" alt="新加坡樟宜機場指就日前一宗懷疑網絡攻擊完成初步調查。（法新社資料圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881657_1_20261215212318.jpg?w=1200&ssl=1&quality=75" alt="新加坡樟宜機場指就日前一宗懷疑網絡攻擊完成初步調查。（法新社資料圖片）"></div>
 
 新加坡樟宜機場指就日前一宗懷疑網絡攻擊完成初步調查。（法新社資料圖片）
 
@@ -1080,7 +1150,7 @@ added by RTHK
 
 2026-12-15 HKT 21:42
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881659_1_20261215211741.jpg&q=75" alt="京東集團提出退市要約文件，收購CECONOMY全部未持有的已發行流通股份，每股現金作價4.6歐元。（港台圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881659_1_20261215211741.jpg?w=1200&ssl=1&quality=75" alt="京東集團提出退市要約文件，收購CECONOMY全部未持有的已發行流通股份，每股現金作價4.6歐元。（港台圖片）"></div>
 
 京東集團提出退市要約文件，收購CECONOMY全部未持有的已發行流通股份，每股現金作價4.6歐元。（港台圖片）
 
@@ -1096,7 +1166,7 @@ added by RTHK
 
 2026-12-15 HKT 21:40
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881661_1_20261215222051.jpg&q=75" alt="甯漢豪明日啟程前往廣州和深圳訪問。（港台圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881661_1_20261215222051.jpg?w=1200&ssl=1&quality=75" alt="甯漢豪明日啟程前往廣州和深圳訪問。（港台圖片）"></div>
 
 甯漢豪明日啟程前往廣州和深圳訪問。（港台圖片）
 
@@ -1114,7 +1184,7 @@ added by RTHK
 
 2026-12-15 HKT 21:39
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881660_1_20261215221347.jpg&q=75" alt="丘應樺舉行酒會，介紹香港駐海外經貿辦及內地辦事處的工作。（政府新聞處）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881660_1_20261215221347.jpg?w=1200&ssl=1&quality=75" alt="丘應樺舉行酒會，介紹香港駐海外經貿辦及內地辦事處的工作。（政府新聞處）"></div>
 
 丘應樺舉行酒會，介紹香港駐海外經貿辦及內地辦事處的工作。（政府新聞處）
 
@@ -1132,7 +1202,7 @@ added by RTHK
 
 2026-12-15 HKT 21:14
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881658_1_20261215212538.jpg&q=75" alt="中央宣講團成員實地調研社區客廳。（政府新聞處)"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881658_1_20261215212538.jpg?w=1200&ssl=1&quality=75" alt="中央宣講團成員實地調研社區客廳。（政府新聞處)"></div>
 
 中央宣講團成員實地調研社區客廳。（政府新聞處)
 
@@ -1150,7 +1220,7 @@ added by RTHK
 
 2026-12-15 HKT 20:01
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881654_1_20261215220956.jpg&q=75" alt="甯漢豪表示，本港供水網絡規模龐大亦複雜，部分高齡水管已老化。"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881654_1_20261215220956.jpg?w=1200&ssl=1&quality=75" alt="甯漢豪表示，本港供水網絡規模龐大亦複雜，部分高齡水管已老化。"></div>
 
 甯漢豪表示，本港供水網絡規模龐大亦複雜，部分高齡水管已老化。
 
@@ -1168,7 +1238,7 @@ added by RTHK
 
 2026-12-15 HKT 19:59
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881653_1_20261215200325.jpg&q=75" alt="周一鳴（右二）在論壇上分享培育數碼警務文化和推行智慧警政的經驗。（政府新聞處）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881653_1_20261215200325.jpg?w=1200&ssl=1&quality=75" alt="周一鳴（右二）在論壇上分享培育數碼警務文化和推行智慧警政的經驗。（政府新聞處）"></div>
 
 周一鳴（右二）在論壇上分享培育數碼警務文化和推行智慧警政的經驗。（政府新聞處）
 
@@ -1186,7 +1256,7 @@ added by RTHK
 
 2026-12-15 HKT 19:57
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881652_1_20261215200304.jpg&q=75" alt="謝詠誼（前排左五）與立法會議員、的士服務質素委員會成員、的士業團體及的士車隊營辦商代表。（政府新聞處）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881652_1_20261215200304.jpg?w=1200&ssl=1&quality=75" alt="謝詠誼（前排左五）與立法會議員、的士服務質素委員會成員、的士業團體及的士車隊營辦商代表。（政府新聞處）"></div>
 
 謝詠誼（前排左五）與立法會議員、的士服務質素委員會成員、的士業團體及的士車隊營辦商代表。（政府新聞處）
 
@@ -1230,7 +1300,7 @@ added by RTHK
 
 2026-12-15 HKT 19:46
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881651_1_20261215200444.jpg&q=75" alt="警方表示，正遠樓一個單位懷疑有裝修工人在切割喉管時，發生氣體洩漏，引致爆炸。（港台圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881651_1_20261215200444.jpg?w=1200&ssl=1&quality=75" alt="警方表示，正遠樓一個單位懷疑有裝修工人在切割喉管時，發生氣體洩漏，引致爆炸。（港台圖片）"></div>
 
 警方表示，正遠樓一個單位懷疑有裝修工人在切割喉管時，發生氣體洩漏，引致爆炸。（港台圖片）
 
@@ -1286,7 +1356,7 @@ added by RTHK
 
 2026-12-15 HKT 19:42
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881650_1_20261215200122.jpg&q=75" alt="警方表示，今日上午接獲校園綜合平台eClass報案，案件暫列「有犯罪或不誠實意圖而取用電腦」。（港台圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881650_1_20261215200122.jpg?w=1200&ssl=1&quality=75" alt="警方表示，今日上午接獲校園綜合平台eClass報案，案件暫列「有犯罪或不誠實意圖而取用電腦」。（港台圖片）"></div>
 
 警方表示，今日上午接獲校園綜合平台eClass報案，案件暫列「有犯罪或不誠實意圖而取用電腦」。（港台圖片）
 
@@ -1344,7 +1414,7 @@ added by RTHK
 
 2026-12-15 HKT 19:29
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881640_1_20261215183546.jpg&q=75" alt="東亞估計美國明年首季加息25點子，明年港元最優惠利率變動有限，但拆息較波動。（港台圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881640_1_20261215183546.jpg?w=1200&ssl=1&quality=75" alt="東亞估計美國明年首季加息25點子，明年港元最優惠利率變動有限，但拆息較波動。（港台圖片）"></div>
 
 東亞估計美國明年首季加息25點子，明年港元最優惠利率變動有限，但拆息較波動。（港台圖片）
 
@@ -1362,7 +1432,7 @@ added by RTHK
 
 2026-12-15 HKT 19:18
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881642_1_20261215192348.jpg&q=75" alt="各界物資源源不斷運抵震區，送到受災群眾手中。（新華社）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881642_1_20261215192348.jpg?w=1200&ssl=1&quality=75" alt="各界物資源源不斷運抵震區，送到受災群眾手中。（新華社）"></div>
 
 各界物資源源不斷運抵震區，送到受災群眾手中。（新華社）
 
@@ -1380,7 +1450,7 @@ added by RTHK
 
 2026-12-15 HKT 18:52
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881638_1_20261215185508.jpg&q=75" alt="習近平指中國「十五五」良好開局，為世界提供越來越多機遇。（新華社）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881638_1_20261215185508.jpg?w=1200&ssl=1&quality=75" alt="習近平指中國「十五五」良好開局，為世界提供越來越多機遇。（新華社）"></div>
 
 習近平指中國「十五五」良好開局，為世界提供越來越多機遇。（新華社）
 
@@ -1398,7 +1468,7 @@ added by RTHK
 
 2026-12-15 HKT 18:48
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881636_1_20261215234502.jpg&q=75" alt="甯漢豪表示，政府以承擔額模式申請撥款，可橫跨多年使用，有助及早部署。"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881636_1_20261215234502.jpg?w=1200&ssl=1&quality=75" alt="甯漢豪表示，政府以承擔額模式申請撥款，可橫跨多年使用，有助及早部署。"></div>
 
 甯漢豪表示，政府以承擔額模式申請撥款，可橫跨多年使用，有助及早部署。
 
@@ -1416,7 +1486,7 @@ added by RTHK
 
 2026-12-15 HKT 18:18
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881637_1_20261215181844.jpg&q=75" alt="創新科技及工業局說，反映香港作為創科樞紐的吸引力持續增強。(創新科技及工業局社交平台)"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881637_1_20261215181844.jpg?w=1200&ssl=1&quality=75" alt="創新科技及工業局說，反映香港作為創科樞紐的吸引力持續增強。(創新科技及工業局社交平台)"></div>
 
 創新科技及工業局說，反映香港作為創科樞紐的吸引力持續增強。(創新科技及工業局社交平台)
 
@@ -1434,7 +1504,7 @@ added by RTHK
 
 2026-12-15 HKT 18:07
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881635_1_20261215181155.jpg&q=75" alt="海關昨日在香港場偵破一宗入境旅客的販毒案件，檢獲約3.3公斤懷疑可卡因。(政府新聞處)"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881635_1_20261215181155.jpg?w=1200&ssl=1&quality=75" alt="海關昨日在香港場偵破一宗入境旅客的販毒案件，檢獲約3.3公斤懷疑可卡因。(政府新聞處)"></div>
 
 海關昨日在香港場偵破一宗入境旅客的販毒案件，檢獲約3.3公斤懷疑可卡因。(政府新聞處)
 
@@ -1452,7 +1522,7 @@ added by RTHK
 
 2026-12-15 HKT 18:00
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881631_1_20261215175207.jpg&q=75" alt="港交所和金管局採用「數碼港元」讓結算參與者在衍生產品收市後交易時段存入預繳按金。（港台圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881631_1_20261215175207.jpg?w=1200&ssl=1&quality=75" alt="港交所和金管局採用「數碼港元」讓結算參與者在衍生產品收市後交易時段存入預繳按金。（港台圖片）"></div>
 
 港交所和金管局採用「數碼港元」讓結算參與者在衍生產品收市後交易時段存入預繳按金。（港台圖片）
 
@@ -1470,7 +1540,7 @@ added by RTHK
 
 2026-12-15 HKT 17:58
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881633_1_20261216101258.jpg&q=75" alt="丘應樺說，明年是香港特區成立30周年，各個經貿辦和內地辦事處會在內地及外地舉辦一連串慶祝和宣傳活動。"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881633_1_20261216101258.jpg?w=1200&ssl=1&quality=75" alt="丘應樺說，明年是香港特區成立30周年，各個經貿辦和內地辦事處會在內地及外地舉辦一連串慶祝和宣傳活動。"></div>
 
 丘應樺說，明年是香港特區成立30周年，各個經貿辦和內地辦事處會在內地及外地舉辦一連串慶祝和宣傳活動。
 
@@ -1488,7 +1558,7 @@ added by RTHK
 
 2026-12-15 HKT 17:54
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881632_1_20261215181029.jpg&q=75" alt="政府新聞處處長謝振中與訪港的亞太廣播聯盟秘書處和成員機構的代表會面交流。(政府新聞處)"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881632_1_20261215181029.jpg?w=1200&ssl=1&quality=75" alt="政府新聞處處長謝振中與訪港的亞太廣播聯盟秘書處和成員機構的代表會面交流。(政府新聞處)"></div>
 
 政府新聞處處長謝振中與訪港的亞太廣播聯盟秘書處和成員機構的代表會面交流。(政府新聞處)
 
@@ -1506,7 +1576,7 @@ added by RTHK
 
 2026-12-15 HKT 17:47
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881630_1_20261215175132.jpg&q=75" alt="澳門中聯辦主任鄭新聰表示，出席宣講會的是澳門愛國愛澳和建設澳門的重要力量。（鄭月明攝）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881630_1_20261215175132.jpg?w=1200&ssl=1&quality=75" alt="澳門中聯辦主任鄭新聰表示，出席宣講會的是澳門愛國愛澳和建設澳門的重要力量。（鄭月明攝）"></div>
 
 澳門中聯辦主任鄭新聰表示，出席宣講會的是澳門愛國愛澳和建設澳門的重要力量。（鄭月明攝）
 
@@ -1536,7 +1606,7 @@ added by RTHK
 
 2026-12-15 HKT 17:30
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881627_1_20261215171855.jpg&q=75" alt="證監會終身禁止潘高峰重投業界，指他促致某客戶股份未經授權轉走並謀取100萬元私利。（港台圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881627_1_20261215171855.jpg?w=1200&ssl=1&quality=75" alt="證監會終身禁止潘高峰重投業界，指他促致某客戶股份未經授權轉走並謀取100萬元私利。（港台圖片）"></div>
 
 證監會終身禁止潘高峰重投業界，指他促致某客戶股份未經授權轉走並謀取100萬元私利。（港台圖片）
 
@@ -1554,7 +1624,7 @@ added by RTHK
 
 2026-12-15 HKT 17:20
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881628_1_20261215174959.jpg&q=75" alt="張曼莉表示，不論學校或公營機構，電腦系統很多時都牽涉第三方供應商。"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881628_1_20261215174959.jpg?w=1200&ssl=1&quality=75" alt="張曼莉表示，不論學校或公營機構，電腦系統很多時都牽涉第三方供應商。"></div>
 
 張曼莉表示，不論學校或公營機構，電腦系統很多時都牽涉第三方供應商。
 
@@ -1572,7 +1642,7 @@ added by RTHK
 
 2026-12-15 HKT 17:17
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881624_1_20261215165252.jpg&q=75" alt="在岸人民幣收市創逾2個月新低，較上日收市價跌104點子。（港台圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881624_1_20261215165252.jpg?w=1200&ssl=1&quality=75" alt="在岸人民幣收市創逾2個月新低，較上日收市價跌104點子。（港台圖片）"></div>
 
 在岸人民幣收市創逾2個月新低，較上日收市價跌104點子。（港台圖片）
 
@@ -1590,192 +1660,8 @@ added by RTHK
 
 2026-12-15 HKT 17:10
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881626_1_20261215174923.jpg&q=75" alt="何珮玲指出，七成私人住宅單位之中，絕大部分用作港鐵北環綫項目融資安排。"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881626_1_20261215174923.jpg?w=1200&ssl=1&quality=75" alt="何珮玲指出，七成私人住宅單位之中，絕大部分用作港鐵北環綫項目融資安排。"></div>
 
 何珮玲指出，七成私人住宅單位之中，絕大部分用作港鐵北環綫項目融資安排。
 
 政府就打鼓嶺新發展區優先發展區，向立法會申請撥款5億7640萬元，目標明年首季展開詳細設計及工地勘測，預料明年第二季啟動法定規劃程序，目標2030年開始陸續產出大學城校園區用地。 在立法會發展事務委員會會議，有議員關注，能否加快當區鐵路等建設，配合新增人口需求。發展局常任秘書長何珮玲重申，政府目標最快於2039年落成有關兩條鐵路，在鐵路落成前，相信區內道路交通能應付需求。 土木工程拓展署北拓展處處長劉曉欣進一步解釋，當區整體交通網路會以香園圍公路為主要幹線，再輔以坪輋路，而坪輋路日後將由兩線擴闊至四線。當局亦會改善地區交通接駁，確保交通網絡能應付新增人口需要。 會上亦討論北部都會區另一新發展區凹頭的最新發展，政府預計可提供約10900至11900個新增住宅單位，公私營房屋比例約三七比。至於會否上調公營房屋比例，何珮玲認為上調空間應不大，有關七成私人住宅單位之中，絕大部分用作港鐵北環綫項目融資安排，而相距不遠的洪水橋及古洞北新發展區亦有不少公營房屋。 編輯：譚佩貞
-
-
----
-### 元朗石崗上村養雞場排放污染廢水　負責人及工人被判罰2萬5千元
-
-*2026-12-15 16:54*
-
-added by RTHK
-
-元朗石崗上村養雞場排放污染廢水 負責人及工人被判罰2萬5千元
-
-2026-12-15 HKT 16:54
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881625_1_20261215172345.jpg&q=75" alt="環保署表示，十分關注元朗區內禽畜飼養場非法排污的情況，未經妥善處理的污水排放入水道不但會污染水質，亦構成臭味滋擾。（港台圖片）"></div>
-
-環保署表示，十分關注元朗區內禽畜飼養場非法排污的情況，未經妥善處理的污水排放入水道不但會污染水質，亦構成臭味滋擾。（港台圖片）
-
-元朗石崗上村一個養雞場將未經妥善處理的污水排放入水質管制區內的內陸水域，涉事養雞場負責人及工人在粉嶺裁判法院被裁定違反《水污染管制條例》，合共被判處罰款25000元。 環保署人員早前在石崗巡查，發現淡黃色污水從涉事養雞場，經雨水渠排入附近溪流。人員抽取污水樣本化驗，結果證實為受污染的廢水，於是檢控涉事養雞場負責人及工人。 環保署表示，十分關注元朗區內禽畜飼養場非法排污的情況，未經妥善處理的污水排放入水道不但會污染水質，亦構成臭味滋擾。根據規例，排放污染物質入水質管制區內，違例者最高可被處罰款20萬元，如持續違法，可每日另處罰款1萬元。發言人呼籲禽畜飼養場負責人及員工必須嚴格遵守法例，正確操作及保養禽畜廢物污水處理設施，切勿貪圖方便將未經處理的污水排放入附近河道或水體。 編輯：譚佩貞
-
-
----
-### 恒指收市跌幅收窄至206點
-
-*2026-12-15 16:49*
-
-added by RTHK
-
-2026-12-15 HKT 16:49
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881622_1_20261215164231.jpg&q=75" alt="恒指力守22000點關口，最多曾跌逾320點，收市報22126點，跌206點。（港台圖片）"></div>
-
-恒指力守22000點關口，最多曾跌逾320點，收市報22126點，跌206點。（港台圖片）
-
-港股下跌，力守22000點關口，恒生指數最多跌逾320點，收市報22126點，跌206點，跌幅0.92%。主板成交1658億元。 科技指數跌1%，收市報3596點。阿里巴巴、騰訊、美團同京東集團都跌近2%。Minimax跌近12%，是表現最差科指成份股，壁仞科技、智譜及天數智芯分別跌逾5%至近7%。 汽車股個別發展，比亞迪股份低收逾2%，小鵬同理想汽車分別升逾1%及近3%。 金融股下跌，港交所跌近1%，滙控同友邦跌逾1%，內險股沽壓較大，平保及中人壽跌近3%。 首日上市的坦博爾力守11元招股價收市。 編輯：羅煒皓
-
-
----
-### 岑浩輝：深入學習貫徹五中全會精神　當前和今後重大政治任務
-
-*2026-12-15 16:40*
-
-added by RTHK
-
-岑浩輝：深入學習貫徹五中全會精神 當前和今後重大政治任務
-
-2026-12-15 HKT 16:40
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881621_1_20261215171710.jpg&q=75" alt="澳門特區行政長官岑浩輝表示深入學習貫徹五中全會精神是特區當前和今後的重大政治任務。（鄭月明攝）."></div>
-
-澳門特區行政長官岑浩輝表示深入學習貫徹五中全會精神是特區當前和今後的重大政治任務。（鄭月明攝）.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881621_2_20261215172550.jpg&q=75" alt="澳門特區政府舉行中共二十屆五中全會精神宣講會，約600多名包括主要和局級官員和社會各界人士出席。（鄭月明攝）"></div>
-
-澳門特區政府舉行中共二十屆五中全會精神宣講會，約600多名包括主要和局級官員和社會各界人士出席。（鄭月明攝）
-
-澳門行政長官岑浩輝表示，深入學習貫徹五中全會精神，是特區當前和今後的重大政治任務。 岑浩輝在澳門特區政府主辦的二十屆五中全會精神宣講會致辭表示，國家主席習近平在中國共產黨成立105周年節點的二十屆五中全會上，發表重要講話，深刻回答了持之以恆推進全面從嚴治黨的一系列方向性和根本性重大問題。 他要求特區政府管治團隊必須主動對標國家高標準治理要求，加強統籌部署，在持續解決發展與民生的實際問題下功夫，推動中央涉及澳門的決策部署落到實處。在堅持和完善行政主導，落實「愛國者治澳」原則上，將以嚴的要求，落實到公務人員管理中，以持續完善廉潔管理機制，營造風清氣正的施政環境。 岑浩輝希望社會各界認真學習、深刻領會二十屆五中全會精神，進一步增強把握國家發展機遇的責任擔當和意識，自覺將思想和行動統一到中央決策部署上，不斷壯大愛國愛澳力量，推動全社會融入和服務國家發展大局中凝聚共識，為推進中國式現代化建設貢獻澳門力量。 出席宣講會的包括全國政協副主席何厚鏵、澳門中聯辦主任鄭新聰，前行政長官崔世安、特區立法、司法機關負責人、主要官員、行政、立法會議員、人大代表、政協委員及社會各界代表約620人。 編輯：譚佩貞
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880914_1_20261209190514.jpg&q=75" alt="李家超主持香港五年規劃督導委員會第一次會議 檢視落實進度"></div>
-
-李家超主持香港五年規劃督導委員會第一次會議 檢視落實進度
-
-2026-12-09 HKT 18:45
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1880038_1_20261202132035.jpg&q=75" alt="李家超：第一個五年規劃新起點 繼續推動香港善用內聯外通優勢"></div>
-
-李家超：第一個五年規劃新起點 繼續推動香港善用內聯外通優勢
-
-2026-12-02 HKT 13:07
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1873014_1_20261007154543.jpg&q=75" alt="【足本】港好十五五第十三集｜咖啡商農互動互惠 蔡冠深看好商機"></div>
-
-【足本】港好十五五第十三集｜咖啡商農互動互惠 蔡冠深看好商機
-
-2026-10-07 HKT 20:00
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1873018_1_20261007155658.jpg&q=75" alt="港好十五五｜蔡冠深稱港商可發揮多元角色 推動鄉村產業開拓市場"></div>
-
-港好十五五｜蔡冠深稱港商可發揮多元角色 推動鄉村產業開拓市場
-
-2026-10-07 HKT 15:56
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1872959_1_20261007075700.jpg&q=75" alt="港好十五五｜咖啡商農互惠共同致富 蔡冠深看好推進鄉村振興商機"></div>
-
-港好十五五｜咖啡商農互惠共同致富 蔡冠深看好推進鄉村振興商機
-
-2026-10-07 HKT 08:00
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1872178_1_20260930182842.jpg&q=75" alt="【足本】港好十五五第十二集｜引進辦：香港成企業發展超級轉換器"></div>
-
-【足本】港好十五五第十二集｜引進辦：香港成企業發展超級轉換器
-
-2026-09-30 HKT 20:00
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1871219_1_20260923132646.jpg&q=75" alt="【足本】港好十五五第十一集｜擴大內需提振消費 港商看準商機"></div>
-
-【足本】港好十五五第十一集｜擴大內需提振消費 港商看準商機
-
-2026-09-23 HKT 20:13
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1871170_1_20260923072423.jpg&q=75" alt="港好十五五｜促進「內聯外通」 貿發局助力企業「出海」"></div>
-
-港好十五五｜促進「內聯外通」 貿發局助力企業「出海」
-
-2026-09-23 HKT 08:00
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1871169_1_20260923071946.jpg&q=75" alt="港好十五五｜擴大內需市場 港商拓展內地業務"></div>
-
-港好十五五｜擴大內需市場 港商拓展內地業務
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1869900_1_20260914085459.jpg&q=75" alt="十五五規劃提出強化國安教育 特區政府推動國安教育工作從小做起"></div>
-
-十五五規劃提出強化國安教育 特區政府推動國安教育工作從小做起
-
-2026-09-14 HKT 08:54
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1869441_1_20260909185617.jpg&q=75" alt="【足本】｜港好十五五第十集：孫玉菡盼提供多元託育選擇"></div>
-
-【足本】｜港好十五五第十集：孫玉菡盼提供多元託育選擇
-
-2026-09-09 HKT 20:00
-
-港好十五五｜孫玉菡：投放較多資源在0至2歲託育服務
-
-2026-09-09 HKT 12:35
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1866702_1_20260819125111.jpg&q=75" alt="港好十五五｜陳智思指港策展優勢獨特 鄭志剛倡助內地IP走出去"></div>
-
-港好十五五｜陳智思指港策展優勢獨特 鄭志剛倡助內地IP走出去
-
-2026-08-19 HKT 12:36
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1864181_1_20260729133931.jpg&q=75" alt="港好十五五｜中大團隊研發人工智能程式提升醫院斷症效率"></div>
-
-港好十五五｜中大團隊研發人工智能程式提升醫院斷症效率
-
-2026-07-29 HKT 12:35
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1863154_1_20260722130338.jpg&q=75" alt="港好十五五｜創新科技及工業局稱北都園區設施高規格回應科研需求"></div>
-
-港好十五五｜創新科技及工業局稱北都園區設施高規格回應科研需求
-
-2026-07-22 HKT 12:45
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1859476_1_20260622193114.jpg&q=75" alt="李家超率團到福建出席閩港合作會議"></div><p align="center"><em>李家超率團到福建出席閩港合作會議</em></p>
-
-2026-06-22 HKT 19:31
-
-標籤：十五五規劃
-
-
----
-### 陳克勤關注近乎每名港人資料已被盜　卓永興指不少機構無做好維護
-
-*2026-12-15 16:36*
-
-added by RTHK
-
-陳克勤關注近乎每名港人資料已被盜 卓永興指不少機構無做好維護
-
-2026-12-15 HKT 16:36
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881620_1_20261215180035.jpg&q=75" alt="卓永興指企業和機構無做好基本的儲存維護，情況就如「外出鎖門，但門仍插著鎖匙」。"></div>
-
-卓永興指企業和機構無做好基本的儲存維護，情況就如「外出鎖門，但門仍插著鎖匙」。
-
-立法會多個委員會舉行聯席會議，討論有關強化網絡安全和加強維護市民個人資料的措施。 民建聯主席陳克勤關注，近期接連發生的資料外洩事故，估計已有超過600萬人次的資料外洩，即是差不多每名港人的資料已被盜。他要求政府交代如何加強執法和防範市民被二次詐騙，墮入騙徒為他們度身訂造的騙局。 警務處網絡安全及科技罪案調查科署理總警司梁靄琳表示，為防範騙徒進行精準詐騙，警方在處理相關資料外洩的案件時，已要求相關機構先通知受影響人士，同時警方過去數月已舉行不同簡報會，提升市民的防範意識，特別提醒他們在受到懷疑騙徒電話時，當提及要過數或點擊連結，就要先「諗一諗」。另外，警方亦已加強與金管局的交流，當發現有問題的戶口時，要向市民提供警示。 政務司副司長卓永興表示，近幾個月的資料外洩事件，不少都是因為企業和機構無做好基本的儲存維護，情況就如「外出鎖門，但門仍插著鎖匙」，他提醒企業要提高意識，強化網絡保安系統。 編輯：李俊傑
-
-
----
-### 政府建議延續引進辦三個有時限非公務員職位五年　第四年再檢視
-
-*2026-12-15 16:31*
-
-added by RTHK
-
-政府建議延續引進辦三個有時限非公務員職位五年 第四年再檢視
-
-2026-12-15 HKT 16:31
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881619_1_20261215165705.jpg&q=75" alt="黃偉綸表示，引進重點企業長遠而言有需要。"></div>
-
-黃偉綸表示，引進重點企業長遠而言有需要。
-
-引進重點企業辦公室自2022年底成立以來，已成功吸引七批共142家重點產業企業落戶香港，預計在未來數年將帶來約840億元的承諾投資。政府建議，保留包括引進辦主任在內的三個有時限非公務員職位，由明年8月起，為期五年，以維持引進辦的持續運作。 在立法會一個委員會會議上，多名議員支持保留相關職位。經民聯黨魁吳永嘉說，引進辦成立以來成果豐盛，認為應轉為常額職位。另一名經民聯議員黃永威關注，政府如何評估企業落戶後的成效，認為要確保相關企業在香港要有實質業務。 財政司副司長黃偉綸表示，引進重點企業長遠而言有需要，但政府認為需要謹慎，先延續五年，到第四年時再作檢視。黃偉綸又說，首六批共124家企業的累計香港總投資額及僱用人數，比預期超出三成，形容成績不錯。 引進辦主任任景信表示，當局有機制一直跟進企業落戶的計劃進程，亦會跟進企業人員的落戶情況，包括落地簽證或本地招聘等。 根據政府文件，截至今年9月底，首六批共124家企業的累計實際投資額已達283億港元，在科研、人工智能、醫療健康、網絡安全及專業服務等領域，創造逾一萬個高端職位，並使用超過280萬平方呎的商業及工業樓面。另外，引進辦推動北都及河套香港園區的早期產業群聚發展，已有14家獲引進辦支援的企業進駐港深創新及科技園。 編輯：譚佩貞

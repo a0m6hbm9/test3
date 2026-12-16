@@ -1,3 +1,41 @@
+### https://taonesgyr.com/products/16078276440211872838952145?from=google&utm_conten…
+
+*2026-12-16 05:04｜Cofacts 真的假的（社群查核資料）*
+
+https://taonesgyr.com/products/16078276440211872838952145?from=google&utm_content=24612702879&adset_id=205475052889&ad_id=834237655108&opt_id=838&aatid=9295167770&gad_source=2&gad_campaignid=24612702879&gbraid=0AAAABENkx5R-_DienR1cFo6xZHo9lin7S&gclid=CjwKCAiA54PZBhAqEiwAqaOYd0A6nK-KW0OHEs40Ex_UhZbIem4z0Pm07d0bz2Ds0dYAT8DeZ0CSjxoC1UsQAvD_BwE
+
+
+---
+### ♻️ 海星國小汰換課桌椅開放自由領取！ 🪑
+
+*2026-12-16 04:48｜Cofacts 真的假的（社群查核資料）*
+
+♻️ 海星國小汰換課桌椅開放自由領取！ 🪑
+
+響應環保永續、延續資源價值，海星國小將於本週六（12/19）開放校內汰換課桌椅，提供有需要的家長與社區鄰里免費自由領取，歡迎前來挑選並自行載運回家！
+
+📅 領取資訊
+
+日期：12/19（六）
+
+時間：13:30 – 16:30
+
+地址：花蓮市永興路21號（海星國小）
+
+動線：開放第二校區停車，可由側門進入校園
+
+💡 數量有限，領完為止，請自行評估車輛載運空間並留意搬運安全喔！歡迎分享給有需要的親朋好友🌍💚
+
+
+---
+### https://www.facebook.com/reel/853327689904446/?referral_source=external_link&sur…
+
+*2026-12-16 04:22｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/reel/853327689904446/?referral_source=external_link&surface_type=tab&in_reels_tab_context=TRUE
+
+
+---
 ### https://youtube.com/shorts/QJGdKT8A1Gs?si=oK_uz0omZ9ThC5Vw
 
 *2026-12-16 03:18｜Cofacts 真的假的（社群查核資料）*
@@ -1421,29 +1459,3 @@ https://naturalhealth.jakeomusic.com/3-65/?fbclid=IwZnRzaAWNgRFleHRuA2FlbQIxMQBw
 就这么简单三步？
 
 对！但绝大多数人从来没检查过。记住，拔插头后，静置48小时再清洁炉内。热完液体严禁晃动。塑料盒、保鲜膜、金属制品严禁入炉。胶条老化、门框变形立刻停用。使用超十年直接更换。每一条规则，都是别人用血泪换来的教训。
-
-
----
-### https://youtu.be/queHWvy9GBg?si=-PUaEnExbjGopo-1
-
-*2026-12-15 01:56｜Cofacts 真的假的（社群查核資料）*
-
-https://youtu.be/queHWvy9GBg?si=-PUaEnExbjGopo-1
-
-
----
-### 在台灣公司上班的外勞移工員工是否有產假十薪資？
-
-*2026-12-15 01:40｜Cofacts 真的假的（社群查核資料）*
-
-在台灣公司上班的外勞移工員工是否有產假十薪資？
-
-
----
-### 產假薪資有不一樣的規定，來工廠上班的有產假+薪資
-
-*2026-12-15 01:36｜Cofacts 真的假的（社群查核資料）*
-
-產假薪資有不一樣的規定，來工廠上班的有產假+薪資
-
-家庭幫傭那種才沒有

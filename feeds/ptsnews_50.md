@@ -24,8 +24,6 @@
 
 *2026-12-16 10:59｜更新：2026-12-16 10:59｜洪詩宸*
 
-台南發現40萬年前鹹水鱷化石 台大團隊有望改寫全球最古老紀錄
-
 涉詐助理費近2千萬 北市資深議員汪志冰遭聲押
 
 <div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305043/conversions/kd8rbZWSOQcjAuPu4TGmVf46nXDpP6iJcJONqfl7-cover_lg.webp?w=800&ssl=1&quality=75" alt="北市資深議員汪志冰，因涉嫌詐領助理費近2000萬元，遭檢調搜索約談。（圖／資料照）"></div><p align="center"><em>北市資深議員汪志冰，因涉嫌詐領助理費近2000萬元，遭檢調搜索約談。（圖／資料照）</em></p>
@@ -98,8 +96,6 @@
 
 *2026-12-16 08:32｜鍾建剛*
 
-台南發現40萬年前鹹水鱷化石 台大團隊有望改寫全球最古老紀錄
-
 高為元續任清大校長再赴美覓職 調查：全校逾6成認校譽受損
 
 <div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305040/conversions/m6I3PpHWjUTxBxufb6kE5hyDYUrjF4rUi37SjASl-cover_lg.webp?w=800&ssl=1&quality=75"></div>
@@ -139,8 +135,6 @@
 ### 甘肅強震搜救工作結束 逾七千災民房屋倒塌暫安置
 
 *2026-12-15 21:00｜更新：2026-12-15 21:18｜徐家仁*
-
-台南發現40萬年前鹹水鱷化石 台大團隊有望改寫全球最古老紀錄
 
 甘肅強震搜救工作結束 逾七千災民房屋倒塌暫安置
 
@@ -1025,8 +1019,6 @@ Keluarga para penambang menunggu dengan cemas dan menangis histeris di luar loka
 ### 【島在現場】 航空城徵收期限將屆，仍有居民未安置｜2026.12.15
 
 *2026-12-15 14:34｜更新：2026-12-15 14:34｜賴冠丞*
-
-台南發現40萬年前鹹水鱷化石 台大團隊有望改寫全球最古老紀錄
 
 【島在現場】 航空城徵收期限將屆，仍有居民未安置｜2026.12.15
 

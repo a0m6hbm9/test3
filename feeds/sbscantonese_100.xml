@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast/sbs-cantonese</id>
   <title><![CDATA[SBS Cantonese（澳洲特別廣播服務粵語頻道）]]></title>
-  <updated>2026-12-16T14:06:00+11:00</updated>
+  <updated>2026-12-16T15:45:00+11:00</updated>
   <author>
     <name>SBS Cantonese（澳洲特別廣播服務粵語頻道）</name>
   </author>
@@ -10,6 +10,16 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.sbs.com.au.ico</icon>
   <subtitle>SBS Cantonese（澳洲特別廣播服務粵語頻道） 自動轉載 ─ 授權：版權屬澳洲特別廣播服務公司（SBS）及公眾</subtitle>
+  <entry>
+    <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/the-hidden-festive-dangers-that-could-land-pet-in-emergency-care/n1wf19its</id>
+    <title><![CDATA[聖誕節暗藏危機 一不小心變寵物「受難日」]]></title>
+    <updated>2026-12-16T15:45:00+11:00</updated>
+    <content type="html"><![CDATA[<p>聖誕節普天同慶，但原來對家中寵物而言，節日背後可能暗藏不少危機。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese
+</p>]]></content>
+    <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/the-hidden-festive-dangers-that-could-land-pet-in-emergency-care/n1wf19its"/>
+    <summary><![CDATA[聖誕節普天同慶，但原來對家中寵物而言，節日背後可能暗藏不少危機。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
+    <published>2026-12-16T15:45:00+11:00</published>
+  </entry>
   <entry>
     <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/can-prefabricated-housing-solve-the-problem-of-housing-supply-shortage/fr8dz0fz0</id>
     <title><![CDATA[【物業全攻略】預製房屋能否成為解決澳洲住房問題的新方向？]]></title>
@@ -999,15 +1009,5 @@
     <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/australians-see-us-as-less-reliable/m6z7rcpiw"/>
     <summary><![CDATA[有調查指，澳洲人對美國這盟友的信心正下跌。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
     <published>2026-12-04T14:10:00+11:00</published>
-  </entry>
-  <entry>
-    <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/no-more-fruit-juice-whats-in-and-whats-out-in-australias-diet-advice-shake-up/wjvmmnzh3</id>
-    <title><![CDATA[澳洲飲食指引13年來重要更新 建議果汁「少飲為妙」]]></title>
-    <updated>2026-12-04T13:22:00+11:00</updated>
-    <content type="html"><![CDATA[<p>澳洲 13 年首次調整飲食指引，有甚麼值得關注？<br /><br />#sbsaudiopodcast #sbscantonese #cantonese
-</p>]]></content>
-    <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/no-more-fruit-juice-whats-in-and-whats-out-in-australias-diet-advice-shake-up/wjvmmnzh3"/>
-    <summary><![CDATA[澳洲 13 年首次調整飲食指引，有甚麼值得關注？<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
-    <published>2026-12-04T13:22:00+11:00</published>
   </entry>
 </feed>

@@ -1,3 +1,23 @@
+### Maintain strategic stability in US-China ties: Xi
+
+*2026-12-16 12:57｜Tony Sabine*
+
+added by RTHK
+
+Maintain strategic stability in US-China ties: Xi
+
+2026-12-16 HKT 12:57
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881740_1_20261216124849.jpg?w=800&ssl=1&quality=75" alt="President Xi Jinping and US President Donald Trump pose for photos as they arrive for a dinner at the conclusion of the G20 summit. Photo: Reuters"></div>
+
+President Xi Jinping and US President Donald Trump pose for photos as they arrive for a dinner at the conclusion of the G20 summit. Photo: Reuters
+
+President Xi Jinping said China and the United States should remain committed to their constructive relationship of strategic stability. "The two should respect each others' core interests and major concerns," Xinhua cited Xi as saying. Xi made the remarks at the dinner hosted by US President Donald Trump in Miami, which was held on Tuesday evening at the end of the G20 leaders' summit. Additionally, China and the United States agreed to "cooperate in the chip sector to achieve mutual benefit and win-win outcomes," Xinhua said after talks between Xi and Trump. Trump added that the US was willing to export more chips to China. In his meeting with Trump, Xi also discussed Japan and the Korean peninsula. Trump also called Xi a "great leader" as he addressed his G20 guest, according to state media. (Xinhua/agencies)
+
+Edited by Altis Wong
+
+
+---
 ### Thailand bids grand farewell to late queen mother
 
 *2026-12-16 11:52*
@@ -971,21 +991,3 @@ LCSD vows accountability after venue death
 Leisure and Cultural Services Department Director Manda Chan offered her deepest condolences to the deceased’s family. Photo: RTHK
 
 The Leisure and Cultural Services Department (LCSD) on Monday said it will not outsource responsibility to others when it comes to venue management, after a 45-year-old man was found dead at one of its facilities last week. The man's body was discovered in a toilet cubicle at Sham Shui Po Sports Ground about three days after he went for a run. Speaking to reporters at an event, Manda Chan, the department's director, said that as a responsible department, the LCSD had an "unshirkable responsibility" for venue management. "We will not outsource all responsibility to others. Regarding this incident, we will shoulder our responsibility," she said. Chan said the department had immediately improved venue management in light of the issues exposed by the incident, particularly arrangements at closing time. "We will not rely solely on outsourced staff to check whether anyone is still inside the toilet. Our own staff will conduct a second inspection to ensure that all users have left the venue before we close it," she said. She added that if users leave behind personal belongings such as phones, identity cards or wallets, venue staff will now immediately check whether the owner is still on the premises and handle the situation appropriately. The department is also conducting a comprehensive review of its venue management guidelines, such as assigning staff to inspect certain facilities and to supervise communication between the LCSD and outsourced workers. Chan said an investigation is under way. If negligence is found among civil servants, it will be handled seriously in accordance with government procedures, and disciplinary action will be taken where necessary.
-
-
----
-### EU sanctions Iran Guards over fridge hacks
-
-*2026-12-14 20:52*
-
-added by RTHK
-
-EU sanctions Iran Guards over fridge hacks
-
-2026-12-14 HKT 20:52
-
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881497_1_20261214205300.jpg?w=800&ssl=1&quality=75" alt="Hackers crippled refrigeration systems across Europe in October, with 700 supermarkets in France alone going offline. File photo: Reuters"></div>
-
-Hackers crippled refrigeration systems across Europe in October, with 700 supermarkets in France alone going offline. File photo: Reuters
-
-The EU on Monday imposed sanctions on a cyber unit run by Iran's Revolutionary Guards and three commanders, after hacks of supermarket fridges that hit Europe. The EU said the Shahid Kaveh unit had conducted "large-scale campaigns against industrial control systems for sabotage purposes against France and other countries". "In France, its malicious cyber activities included the recent disruption of refrigeration systems at 700 supermarkets and attacks against small hydroelectric installations, resulting in substantial stock losses, financial damage and at least 15 fires," the EU said. In addition, the 27-nation bloc also imposed asset freezes and visa bans on the head of the Guards' Electronic and Cyber Centre Hamid Reza Lashgarian, and two other officers. Hundreds of French supermarkets were hit in the October 11 and 12 cyberattacks, which raised the temperatures in their refrigerators and freezers, leading to millions of euros worth of food being thrown away. Paris pointed the finger at Iran's Islamic Revolutionary Guard Corps, accusing it of being responsible for what was the first such large-scale cyber sabotage on French territory. Tehran has dismissed the accusation as "baseless". Similar incidents were reported in at least 11 other European countries in early November. Among them was Belgium, which later also suggested Iran might have been to blame. (AFP/Reuters)

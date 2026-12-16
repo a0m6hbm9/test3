@@ -210,6 +210,26 @@
 
 
 ---
+### 德州州长宣布 台积电将砸逾220亿美元在当地建晶片厂
+
+*2026-12-16 03:31｜RFI - 法国国际广播电台*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+
+德州州长宣布 台积电将砸逾220亿美元在当地建晶片厂
+
+（法新社华盛顿15日电） 美国德州州长艾波特（Greg Abbott）今天宣布，台积电将投资超过220亿美元（约新台币7285亿元），在德州东南部兴建一座晶片厂。
+
+将 RFI 添加到 Google 收藏夹中
+
+以便在搜索结果中优先显示 RFI 的内容。
+
+艾波特在新闻稿中表示，这项计画「将创造数千个德州工作机会，带来跨世代的深远影响」。
+
+他同时指出，这项投资也将透过强化关键的美国国内供应链来提升国家安全，并确保驱动未来的最先进晶片「是在我们伟大的德州制造」。
+
+
+---
 ### 川普为对俄立场辩护称　盼俄乌达成和平协议
 
 *2026-12-16 01:31｜RFI - 法国国际广播电台*
@@ -258,7 +278,7 @@
 
 *2026-12-16 00:05｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/020b8dae-e6c1-11ee-a196-005056bfb2b6/w:1280/p:16x9/img-default-RFI.jpg?w=1200&ssl=1&quality=75"></div>
 
 马克宏：全球不应等到灾难发生才着手监管AI
 
@@ -276,7 +296,7 @@
 
 *2026-12-16 00:05｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/020b8dae-e6c1-11ee-a196-005056bfb2b6/w:1280/p:16x9/img-default-RFI.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
 
 澳洲总理：AI助长网攻成全球问题 须设监管护栏
 
@@ -289,28 +309,6 @@
 艾班尼斯（Anthony Albanese）在20国集团（G20）峰会期间于迈阿密（Miami）接受媒体访问时表示，「澳洲发生的网路攻击事件已在世界各地重演…我们并非唯一遭到攻击的国家」。
 
 他强调，有必要透过「监管措施与护栏」，规范AI的使用。（编译：徐睿承）
-
-
----
-### 美股收黑
-
-*2026-12-15 22:31｜RFI - 法国国际广播电台*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
-
-（法新社纽约15日电） 华尔街股市早盘一度反弹，随后气势消退，笼罩人工智慧（AI）发展布局和未来利率走向的不确定性，拖累美股今天收盘尽墨。
-
-将 RFI 添加到 Google 收藏夹中
-
-以便在搜索结果中优先显示 RFI 的内容。
-
-道琼工业指数大跌786.04点或1.62%，收报47713.51点。
-
-标普500指数下挫91.12点或1.30%，收在6893.46点。
-
-那斯达克指数滑落202.32点或0.87%，收23106.43点。
-
-费城半导体指数下跌45.90点或0.52%，收8840.19点。
 
 
 ---

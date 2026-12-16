@@ -1,3 +1,13 @@
+### Cuba to grant presidential pardon to more than 700 prisoners
+
+*2026-12-16 04:25*
+
+The Cuban government has not specified if political prisoners are among those who will be allowed out of prison early.
+
+標籤：News
+
+
+---
 ### Ukraine: Trump questions Zelenskyy's interest in Russia peace deal
 
 *2026-12-15 23:41*
@@ -485,13 +495,3 @@ Kaliningrad was long thought of as the most "European" part of Russia. But since
 Azerbaijani president Ilham Aliyev's political opponent Karimli has been behind bars for more than a year. Now, a court in Baku sentenced him to 17 years in prison.
 
 標籤：World
-
-
----
-### AfD in Saxony-Anhalt: How far-right is the new government?
-
-*2026-12-09 16:42*
-
-The AfD has appointed an all-male cabinet for Saxony-Anhalt. Several of the new state ministers have neo-Nazi backgrounds or stand accused of having had ties to far-right extremist groups in the past.
-
-標籤：Germany

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title><![CDATA[ABC News English（澳洲廣播公司英文）]]></title>
-  <updated>2026-12-16T04:03:51+00:00</updated>
+  <updated>2026-12-16T05:04:52+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,34 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-16/alleged-bandidos-boss-bailed-in-act-magistrates-court/107507596</id>
+    <title><![CDATA[Alleged bikie boss accused of having phone in custody gets bail]]></title>
+    <updated>2026-12-16T05:04:52+00:00</updated>
+    <author>
+      <name>Harry Frost</name>
+    </author>
+    <content type="html"><![CDATA[<p>Magistrate Jane Campbell says she finds it hard to see on what basis the accused is said to be implicated in the criminal group.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-16/alleged-bandidos-boss-bailed-in-act-magistrates-court/107507596"/>
+    <summary><![CDATA[Magistrate Jane Campbell says she finds it hard to see on what basis the accused is said to be implicated in the criminal group.]]></summary>
+    <category term="Courts"/>
+    <published>2026-12-16T05:04:52+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-16/qld-byron-haddow-inquest-bali-pool/107506728</id>
+    <title><![CDATA[Inquest hears of 12-hour drug-fuelled party before man found dead in Bali pool]]></title>
+    <updated>2026-12-16T04:36:01+00:00</updated>
+    <author>
+      <name>Jordan Bissell</name>
+    </author>
+    <content type="html"><![CDATA[<p>The group Byron Haddow was with discovered him unconscious in the deep end of the pool after almost 12 hours of partying.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-16/qld-byron-haddow-inquest-bali-pool/107506728"/>
+    <summary><![CDATA[The group Byron Haddow was with discovered him unconscious in the deep end of the pool after almost 12 hours of partying.]]></summary>
+    <category term="Courts"/>
+    <published>2026-12-16T04:36:01+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-16/stark-contrasts-emerge-among-trump-xi-at-g20-summit/107506056</id>
     <title><![CDATA[China sees its chance as Trump disrupts the world order]]></title>
@@ -26,15 +54,15 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-16/christian-jack-joseph-pleads-not-guilty-fremantle-manslaughter/107506940</id>
-    <title><![CDATA[Young doctor pleads not guilty to Fremantle manslaughter]]></title>
+    <title><![CDATA[Young Perth doctor denies manslaughter after night out ended in man's death]]></title>
     <updated>2026-12-16T04:00:08+00:00</updated>
     <author>
       <name>Samantha Goerling</name>
     </author>
-    <content type="html"><![CDATA[<p>Christian Jack Joseph denies killing a 63-year-old man who he allegedly pinned to the ground and placed in a chokehold after a night out in Fremantle.
+    <content type="html"><![CDATA[<p>Christian Jack Joseph pleads not guilty to killing a 63-year-old man who he allegedly pinned to the ground and placed in a chokehold after a night out in Fremantle.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-16/christian-jack-joseph-pleads-not-guilty-fremantle-manslaughter/107506940"/>
-    <summary><![CDATA[Christian Jack Joseph denies killing a 63-year-old man who he allegedly pinned to the ground and placed in a chokehold after a night out in Fremantle.]]></summary>
+    <summary><![CDATA[Christian Jack Joseph pleads not guilty to killing a 63-year-old man who he allegedly pinned to the ground and placed in a chokehold after a night out in Fremantle.]]></summary>
     <category term="Crime"/>
     <published>2026-12-16T04:00:08+00:00</published>
   </entry>
@@ -139,7 +167,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-16/john-burdon-debbie-burdon-kylie-bazzo-fatal-mandurah-boat-crash/107506692</id>
-    <title><![CDATA[Man re-arrested over boat crash that killed wife and AFL player's mother]]></title>
+    <title><![CDATA[New charges laid over boat crash that killed wife, AFL player's mother]]></title>
     <updated>2026-12-16T02:16:45+00:00</updated>
     <content type="html"><![CDATA[<p>A man who allegedly skippered a boat that crashed and killed his wife and her friend, the mother of a West Coast Eagles footballer, is re-arrested and charged with manslaughter two years after his trial was abandoned.
 </p>]]></content>
@@ -164,6 +192,7 @@
     <category term="Courts"/>
     <category term="Assault"/>
     <category term="Domestic Violence"/>
+    <category term="AFL"/>
     <published>2026-12-16T02:07:07+00:00</published>
   </entry>
   <entry>
@@ -214,10 +243,10 @@
     <author>
       <name>Shannon Pearce</name>
     </author>
-    <content type="html"><![CDATA[<p>Adelaide Oval will take over management of the North Adelaide Golf Course and receive $103 million to deliver a new two-storey clubhouse and driving range.
+    <content type="html"><![CDATA[<p>Adelaide Oval will take over management of the North Adelaide Golf Course, a move Adelaide's Lord Mayor says is "bitterly disappointing" and turns the space into a "profit-driven enterprise".
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-16/north-adelaide-golf-course-million-dollar-loan/107505396"/>
-    <summary><![CDATA[Adelaide Oval will take over management of the North Adelaide Golf Course and receive $103 million to deliver a new two-storey clubhouse and driving range.]]></summary>
+    <summary><![CDATA[Adelaide Oval will take over management of the North Adelaide Golf Course, a move Adelaide's Lord Mayor says is "bitterly disappointing" and turns the space into a "profit-driven enterprise".]]></summary>
     <category term="Urban Development and Planning"/>
     <category term="Golf"/>
     <category term="State and Territory Government"/>
@@ -225,7 +254,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-16/qld-afp-400kg-cocaine-bust-gladstone/107506094</id>
-    <title><![CDATA[Police seize 400kg of cocaine found stowed in walls of a cargo ship]]></title>
+    <title><![CDATA[More than 400kg of cocaine with $50m street value seized from cargo ship]]></title>
     <updated>2026-12-16T01:37:21+00:00</updated>
     <content type="html"><![CDATA[<p>Three people have been arrested — including a Sunshine Coast woman and Philippines national — and police have not ruled more arrests.
 </p>]]></content>
@@ -347,33 +376,5 @@
     <category term="Science"/>
     <category term="Palaeontology"/>
     <published>2026-12-16T00:08:56+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-16/ai-guardrails-trump-xi-albanese-g20/107504860</id>
-    <title><![CDATA[PM hopeful of AI guardrails as Trump and Xi meet]]></title>
-    <updated>2026-12-16T00:08:53+00:00</updated>
-    <author>
-      <name>Jane Norman</name>
-    </author>
-    <content type="html"><![CDATA[<p>US President Donald Trump says he is open to AI guardrails, provided Chinese President Xi Jinping agrees to them too.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-16/ai-guardrails-trump-xi-albanese-g20/107504860"/>
-    <summary><![CDATA[US President Donald Trump says he is open to AI guardrails, provided Chinese President Xi Jinping agrees to them too.]]></summary>
-    <category term="World Politics"/>
-    <published>2026-12-16T00:08:53+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-16/tas-fishermen-winched-to-safety-after-boat-strikes-rocks/107505430</id>
-    <title><![CDATA[Fishermen 'had to fight for their lives' after boat dashed against cliff]]></title>
-    <updated>2026-12-16T00:04:31+00:00</updated>
-    <author>
-      <name>Monty Jacka</name>
-    </author>
-    <content type="html"><![CDATA[<p>Two commercial cray fishermen had to "fight for their lives" after their boat suffered mechanical problems and was dashed against a cliff.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-16/tas-fishermen-winched-to-safety-after-boat-strikes-rocks/107505430"/>
-    <summary><![CDATA[Two commercial cray fishermen had to "fight for their lives" after their boat suffered mechanical problems and was dashed against a cliff.]]></summary>
-    <category term="Marine Incidents"/>
-    <published>2026-12-16T00:04:31+00:00</published>
   </entry>
 </feed>

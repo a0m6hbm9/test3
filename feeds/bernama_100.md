@@ -218,6 +218,8 @@
 
 NSRC成立于2022年10月，负责对网络金融诈骗协调迅速行动，包括追踪及拦截受害者的资金流向，民众可通过24小时运作的997热线联络该中心。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F377c3474e7c61507af8e3739f346ca926b21ff5a3d714-medium&q=75"></div>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fcb41f3617c999f8a7a2698531e07310e6b2132ca152b6-medium&q=75"></div>
 
 標籤：内政部：NSRC归还1502万予网诈受害者、news malaysia
@@ -274,8 +276,6 @@ NSRC成立于2022年10月，负责对网络金融诈骗协调迅速行动，包�
 
 在2023年槟州选举中，希盟与国阵竞逐40个州议席并赢得29席，随后组成团结政府。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F377c3474e7c61507af8e3739f346ca926b21ff5a3d714-medium&q=75"></div>
-
 標籤：拉希迪月底辞槟行政议员职、news malaysia
 
 
@@ -305,8 +305,6 @@ NSRC成立于2022年10月，负责对网络金融诈骗协调迅速行动，包�
 此外，砂盟宣传主任拿督斯里阿都卡林指出，砂拉越新内阁预计在本月杪宣誓就职，仪式料在2027年跨年庆典前两三天举行。
 
 他在2027年跨年倒计时活动新闻发布会上说，阿邦佐哈里在州选举中获得新委托后，目前仍在筹组新内阁。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F377c3474e7c61507af8e3739f346ca926b21ff5a3d714-medium&q=75"></div>
 
 標籤：砂拉越新内阁仍在评估中· 料跨年庆典前两三天宣誓、news malaysia
 
@@ -341,6 +339,8 @@ NSRC成立于2022年10月，负责对网络金融诈骗协调迅速行动，包�
 关于这27人的扣留期限，法兹利山说，第一组的13人被延扣6天，直至明天；第二组的3人被延扣6天，至本月19日。
 
 “至于第三组的11人则被延扣4天，至本月18日。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F377c3474e7c61507af8e3739f346ca926b21ff5a3d714-medium&q=75"></div>
 
 標籤：【黄金投资案】警方将传召公司最高管理层助查、news malaysia
 
@@ -410,8 +410,6 @@ RelatedNews Recommended
 
 阿鲁拉祖接任马新社总执行长·法米冀兼顾永续经营与公信力
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F377c3474e7c61507af8e3739f346ca926b21ff5a3d714-medium&q=75"></div>
-
 阿鲁拉祖任马新社总执行长·哈丽娜明年元旦接任总编辑
 
 標籤：空军基地运毒案：主谋料明天押返大马、news malaysia
@@ -441,8 +439,6 @@ RelatedNews Recommended
 内政部：NSRC归还1502万予网诈受害者
 
 阿鲁拉祖接任马新社总执行长·法米冀兼顾永续经营与公信力
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F377c3474e7c61507af8e3739f346ca926b21ff5a3d714-medium&q=75"></div>
 
 阿鲁拉祖任马新社总执行长·哈丽娜明年元旦接任总编辑
 
@@ -475,6 +471,8 @@ RelatedNews Recommended
 内政部：NSRC归还1502万予网诈受害者
 
 阿鲁拉祖接任马新社总执行长·法米冀兼顾永续经营与公信力
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F377c3474e7c61507af8e3739f346ca926b21ff5a3d714-medium&q=75"></div>
 
 阿鲁拉祖任马新社总执行长·哈丽娜明年元旦接任总编辑
 
@@ -556,8 +554,6 @@ RelatedNews Recommended
 
 阿鲁拉祖接任马新社总执行长·法米冀兼顾永续经营与公信力
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F377c3474e7c61507af8e3739f346ca926b21ff5a3d714-medium&q=75"></div>
-
 阿鲁拉祖任马新社总执行长·哈丽娜明年元旦接任总编辑
 
 標籤：加拿大前总理马丁逝世 · 安华缅怀挚友及其贡献、news malaysia
@@ -583,8 +579,6 @@ RelatedNews Recommended
 内政部：NSRC归还1502万予网诈受害者
 
 阿鲁拉祖接任马新社总执行长·法米冀兼顾永续经营与公信力
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F377c3474e7c61507af8e3739f346ca926b21ff5a3d714-medium&q=75"></div>
 
 阿鲁拉祖任马新社总执行长·哈丽娜明年元旦接任总编辑
 

@@ -158,13 +158,13 @@
 
 *2026-12-16*
 
-南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 16 日 農曆冬月初八 li> 高馬航線每週3班 縣府：朝全年固定航班努力 ShareThis BEGIN ShareThis END 【本報訊】今（115）年度高馬航線既有之2個定期航班，經統計平均載客率穩定維持在8成以上，顯示兩地往返旅運需求相當熱絡。為進一步疏運旺季人潮，連江縣政府積極向華信航空爭取增班，華信航空同意於明年4月至9月旅遊旺季期間，採「加班機」方式先行試辦第3班次。 消息公布後，網友對於縣府的努力予以肯定，但也關心明年10月以後的規劃是否仍維持每週三班。 縣府指出，高馬航線第三航班固定航線爭取一直是縣府既定目標，因航空公司航權分配及班機調度影響，現階段仍無法配合全年度實施，需逐步調整運能因應。 縣府表示，將持續與航空公司進行整體營運與載客成效評估，朝向「全年固定航班」規劃實施，也感謝鄉親與旅客對高馬航線的支持與關心。 陳雪生：北竿機場邊建邊飛、加速核定馬祖大橋、檢討財劃法分配機制 福澳港啟動整體發展規劃 朝「北貨南客」推進 縣長：從鄉親需求出發 施政不能「有做就好」 高馬航線每週3班 縣府：朝全年固定航班努力 高馬航線明年4至9月每週增至3班 縣選委會頒發南竿、北竿、莒光鄉長當選證書 首部馬祖詩歌英譯選粹《我們居住的島嶼》出版 北竿壁山「迎晨曦」 邀全國民眾登高迎接2027 菁英班讀書會分享《高希均回憶錄》 王忠銘勉將和平、幸福價值融入公務服務 兩馬運動會 馬祖代表隊啟程馬尾競技 115年全國語文競賽 連江縣獲佳績 《馬祖閩東語字辭典》即起民俗文物館販售 Re: 對公廁乾淨有不同意見的居民 Re: 工程施工未設隔音與防塵防護設施，且機具噪音嚴重影響周邊住戶安寧，請環資局迅速派員稽查並限期改善。 Re: 有關某火鍋店頂樓疑似違章加蓋情形，請派員現場查察並說明處理情形 過年班機 這個月還會有火砲射擊嗎？ Re: 梅石特約茶室 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 16 日 農曆冬月初八 li> 高馬航線每週3班 縣府：朝全年固定航班努力 ShareThis BEGIN ShareThis END 【本報訊】今（115）年度高馬航線既有之2個定期航班，經統計平均載客率穩定維持在8成以上，顯示兩地往返旅運需求相當熱絡。為進一步疏運旺季人潮，連江縣政府積極向華信航空爭取增班，華信航空同意於明年4月至9月旅遊旺季期間，採「加班機」方式先行試辦第3班次。 消息公布後，網友對於縣府的努力予以肯定，但也關心明年10月以後的規劃是否仍維持每週三班。 縣府指出，高馬航線第三航班固定航線爭取一直是縣府既定目標，因航空公司航權分配及班機調度影響，現階段仍無法配合全年度實施，需逐步調整運能因應。 縣府表示，將持續與航空公司進行整體營運與載客成效評估，朝向「全年固定航班」規劃實施，也感謝鄉親與旅客對高馬航線的支持與關心。 陳雪生：北竿機場邊建邊飛、加速核定馬祖大橋、檢討財劃法分配機制 福澳港啟動整體發展規劃 朝「北貨南客」推進 縣長：從鄉親需求出發 施政不能「有做就好」 高馬航線每週3班 縣府：朝全年固定航班努力 高馬航線明年4至9月每週增至3班 縣選委會頒發南竿、北竿、莒光鄉長當選證書 首部馬祖詩歌英譯選粹《我們居住的島嶼》出版 北竿壁山「迎晨曦」 邀全國民眾登高迎接2027 菁英班讀書會分享《高希均回憶錄》 王忠銘勉將和平、幸福價值融入公務服務 兩馬運動會 馬祖代表隊啟程馬尾競技 115年全國語文競賽 連江縣獲佳績 《馬祖閩東語字辭典》即起民俗文物館販售 不要只有南竿有油品聯合稽查，四鄉五島都要有 Re: 對公廁乾淨有不同意見的居民 Re: 工程施工未設隔音與防塵防護設施，且機具噪音嚴重影響周邊住戶安寧，請環資局迅速派員稽查並限期改善。 Re: 有關某火鍋店頂樓疑似違章加蓋情形，請派員現場查察並說明處理情形 過年班機 這個月還會有火砲射擊嗎？ 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 南竿雲高: 能見度: 北竿雲高: 能見度:
 
 中華民國 115 年 12 月 16 日 農曆冬月初八
 
-li> 高馬航線每週3班 縣府：朝全年固定航班努力 ShareThis BEGIN ShareThis END 【本報訊】今（115）年度高馬航線既有之2個定期航班，經統計平均載客率穩定維持在8成以上，顯示兩地往返旅運需求相當熱絡。為進一步疏運旺季人潮，連江縣政府積極向華信航空爭取增班，華信航空同意於明年4月至9月旅遊旺季期間，採「加班機」方式先行試辦第3班次。 消息公布後，網友對於縣府的努力予以肯定，但也關心明年10月以後的規劃是否仍維持每週三班。 縣府指出，高馬航線第三航班固定航線爭取一直是縣府既定目標，因航空公司航權分配及班機調度影響，現階段仍無法配合全年度實施，需逐步調整運能因應。 縣府表示，將持續與航空公司進行整體營運與載客成效評估，朝向「全年固定航班」規劃實施，也感謝鄉親與旅客對高馬航線的支持與關心。 陳雪生：北竿機場邊建邊飛、加速核定馬祖大橋、檢討財劃法分配機制 福澳港啟動整體發展規劃 朝「北貨南客」推進 縣長：從鄉親需求出發 施政不能「有做就好」 高馬航線每週3班 縣府：朝全年固定航班努力 高馬航線明年4至9月每週增至3班 縣選委會頒發南竿、北竿、莒光鄉長當選證書 首部馬祖詩歌英譯選粹《我們居住的島嶼》出版 北竿壁山「迎晨曦」 邀全國民眾登高迎接2027 菁英班讀書會分享《高希均回憶錄》 王忠銘勉將和平、幸福價值融入公務服務 兩馬運動會 馬祖代表隊啟程馬尾競技 115年全國語文競賽 連江縣獲佳績 《馬祖閩東語字辭典》即起民俗文物館販售 Re: 對公廁乾淨有不同意見的居民 Re: 工程施工未設隔音與防塵防護設施，且機具噪音嚴重影響周邊住戶安寧，請環資局迅速派員稽查並限期改善。 Re: 有關某火鍋店頂樓疑似違章加蓋情形，請派員現場查察並說明處理情形 過年班機 這個月還會有火砲射擊嗎？ Re: 梅石特約茶室 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+li> 高馬航線每週3班 縣府：朝全年固定航班努力 ShareThis BEGIN ShareThis END 【本報訊】今（115）年度高馬航線既有之2個定期航班，經統計平均載客率穩定維持在8成以上，顯示兩地往返旅運需求相當熱絡。為進一步疏運旺季人潮，連江縣政府積極向華信航空爭取增班，華信航空同意於明年4月至9月旅遊旺季期間，採「加班機」方式先行試辦第3班次。 消息公布後，網友對於縣府的努力予以肯定，但也關心明年10月以後的規劃是否仍維持每週三班。 縣府指出，高馬航線第三航班固定航線爭取一直是縣府既定目標，因航空公司航權分配及班機調度影響，現階段仍無法配合全年度實施，需逐步調整運能因應。 縣府表示，將持續與航空公司進行整體營運與載客成效評估，朝向「全年固定航班」規劃實施，也感謝鄉親與旅客對高馬航線的支持與關心。 陳雪生：北竿機場邊建邊飛、加速核定馬祖大橋、檢討財劃法分配機制 福澳港啟動整體發展規劃 朝「北貨南客」推進 縣長：從鄉親需求出發 施政不能「有做就好」 高馬航線每週3班 縣府：朝全年固定航班努力 高馬航線明年4至9月每週增至3班 縣選委會頒發南竿、北竿、莒光鄉長當選證書 首部馬祖詩歌英譯選粹《我們居住的島嶼》出版 北竿壁山「迎晨曦」 邀全國民眾登高迎接2027 菁英班讀書會分享《高希均回憶錄》 王忠銘勉將和平、幸福價值融入公務服務 兩馬運動會 馬祖代表隊啟程馬尾競技 115年全國語文競賽 連江縣獲佳績 《馬祖閩東語字辭典》即起民俗文物館販售 不要只有南竿有油品聯合稽查，四鄉五島都要有 Re: 對公廁乾淨有不同意見的居民 Re: 工程施工未設隔音與防塵防護設施，且機具噪音嚴重影響周邊住戶安寧，請環資局迅速派員稽查並限期改善。 Re: 有關某火鍋店頂樓疑似違章加蓋情形，請派員現場查察並說明處理情形 過年班機 這個月還會有火砲射擊嗎？ 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 高馬航線每週3班 縣府：朝全年固定航班努力
 
@@ -242,7 +242,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -274,13 +274,13 @@ ShareThis BEGIN ShareThis END
 
 *2026-12-15｜馮紹夫*
 
-南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 16 日 農曆冬月初八 li> 縣選委會頒發南竿、北竿、莒光鄉長當選證書 ShareThis BEGIN ShareThis END 南竿鄉長林志東、北竿鄉長吳金平及莒光鄉長陳樂禮連任當選，連江縣選委會14日頒發當選證書。（圖／文：馮紹夫） 【記者馮紹夫報導】連江縣選舉委員會昨（14）日在縣府一樓貴賓室舉行第13屆鄉長當選證書頒發典禮，由縣選委會主委王忠銘分別頒發證書給南竿鄉長林志東、北竿鄉長吳金平及莒光鄉長陳樂禮，3人順利連任，正式取得鄉長當選資格。 典禮由王忠銘親自頒證，副縣長陳冠人、縣選委會總幹事曾玉花、代理秘書長陳明傑也到場觀禮。典禮過程簡單隆重。王忠銘恭喜3位鄉長連任當選，也期勉他們在新任期持續投入地方建設，與鄉親攜手為家鄉打拚，帶動各鄉發展。 昨日在南竿召開陸軍司令部 116年度火砲射擊場睦鄰工作計畫審議會，南竿、北竿、莒光三鄉鄉長出席，東引鄉長林德建視訊與會，會後縣選委會即頒發當選證書。縣選委會表示，預定19日前往東引，頒發當地縣議員、鄉長、鄉民代表及村長的當選證書。 陳雪生：北竿機場邊建邊飛、加速核定馬祖大橋、檢討財劃法分配機制 福澳港啟動整體發展規劃 朝「北貨南客」推進 縣長：從鄉親需求出發 施政不能「有做就好」 高馬航線每週3班 縣府：朝全年固定航班努力 高馬航線明年4至9月每週增至3班 縣選委會頒發南竿、北竿、莒光鄉長當選證書 首部馬祖詩歌英譯選粹《我們居住的島嶼》出版 北竿壁山「迎晨曦」 邀全國民眾登高迎接2027 菁英班讀書會分享《高希均回憶錄》 王忠銘勉將和平、幸福價值融入公務服務 兩馬運動會 馬祖代表隊啟程馬尾競技 115年全國語文競賽 連江縣獲佳績 《馬祖閩東語字辭典》即起民俗文物館販售 Re: 對公廁乾淨有不同意見的居民 Re: 工程施工未設隔音與防塵防護設施，且機具噪音嚴重影響周邊住戶安寧，請環資局迅速派員稽查並限期改善。 Re: 有關某火鍋店頂樓疑似違章加蓋情形，請派員現場查察並說明處理情形 過年班機 這個月還會有火砲射擊嗎？ Re: 梅石特約茶室 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 16 日 農曆冬月初八 li> 縣選委會頒發南竿、北竿、莒光鄉長當選證書 ShareThis BEGIN ShareThis END 南竿鄉長林志東、北竿鄉長吳金平及莒光鄉長陳樂禮連任當選，連江縣選委會14日頒發當選證書。（圖／文：馮紹夫） 【記者馮紹夫報導】連江縣選舉委員會昨（14）日在縣府一樓貴賓室舉行第13屆鄉長當選證書頒發典禮，由縣選委會主委王忠銘分別頒發證書給南竿鄉長林志東、北竿鄉長吳金平及莒光鄉長陳樂禮，3人順利連任，正式取得鄉長當選資格。 典禮由王忠銘親自頒證，副縣長陳冠人、縣選委會總幹事曾玉花、代理秘書長陳明傑也到場觀禮。典禮過程簡單隆重。王忠銘恭喜3位鄉長連任當選，也期勉他們在新任期持續投入地方建設，與鄉親攜手為家鄉打拚，帶動各鄉發展。 昨日在南竿召開陸軍司令部 116年度火砲射擊場睦鄰工作計畫審議會，南竿、北竿、莒光三鄉鄉長出席，東引鄉長林德建視訊與會，會後縣選委會即頒發當選證書。縣選委會表示，預定19日前往東引，頒發當地縣議員、鄉長、鄉民代表及村長的當選證書。 陳雪生：北竿機場邊建邊飛、加速核定馬祖大橋、檢討財劃法分配機制 福澳港啟動整體發展規劃 朝「北貨南客」推進 縣長：從鄉親需求出發 施政不能「有做就好」 高馬航線每週3班 縣府：朝全年固定航班努力 高馬航線明年4至9月每週增至3班 縣選委會頒發南竿、北竿、莒光鄉長當選證書 首部馬祖詩歌英譯選粹《我們居住的島嶼》出版 北竿壁山「迎晨曦」 邀全國民眾登高迎接2027 菁英班讀書會分享《高希均回憶錄》 王忠銘勉將和平、幸福價值融入公務服務 兩馬運動會 馬祖代表隊啟程馬尾競技 115年全國語文競賽 連江縣獲佳績 《馬祖閩東語字辭典》即起民俗文物館販售 不要只有南竿有油品聯合稽查，四鄉五島都要有 Re: 對公廁乾淨有不同意見的居民 Re: 工程施工未設隔音與防塵防護設施，且機具噪音嚴重影響周邊住戶安寧，請環資局迅速派員稽查並限期改善。 Re: 有關某火鍋店頂樓疑似違章加蓋情形，請派員現場查察並說明處理情形 過年班機 這個月還會有火砲射擊嗎？ 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 南竿雲高: 能見度: 北竿雲高: 能見度:
 
 中華民國 115 年 12 月 16 日 農曆冬月初八
 
-li> 縣選委會頒發南竿、北竿、莒光鄉長當選證書 ShareThis BEGIN ShareThis END 南竿鄉長林志東、北竿鄉長吳金平及莒光鄉長陳樂禮連任當選，連江縣選委會14日頒發當選證書。（圖／文：馮紹夫） 【記者馮紹夫報導】連江縣選舉委員會昨（14）日在縣府一樓貴賓室舉行第13屆鄉長當選證書頒發典禮，由縣選委會主委王忠銘分別頒發證書給南竿鄉長林志東、北竿鄉長吳金平及莒光鄉長陳樂禮，3人順利連任，正式取得鄉長當選資格。 典禮由王忠銘親自頒證，副縣長陳冠人、縣選委會總幹事曾玉花、代理秘書長陳明傑也到場觀禮。典禮過程簡單隆重。王忠銘恭喜3位鄉長連任當選，也期勉他們在新任期持續投入地方建設，與鄉親攜手為家鄉打拚，帶動各鄉發展。 昨日在南竿召開陸軍司令部 116年度火砲射擊場睦鄰工作計畫審議會，南竿、北竿、莒光三鄉鄉長出席，東引鄉長林德建視訊與會，會後縣選委會即頒發當選證書。縣選委會表示，預定19日前往東引，頒發當地縣議員、鄉長、鄉民代表及村長的當選證書。 陳雪生：北竿機場邊建邊飛、加速核定馬祖大橋、檢討財劃法分配機制 福澳港啟動整體發展規劃 朝「北貨南客」推進 縣長：從鄉親需求出發 施政不能「有做就好」 高馬航線每週3班 縣府：朝全年固定航班努力 高馬航線明年4至9月每週增至3班 縣選委會頒發南竿、北竿、莒光鄉長當選證書 首部馬祖詩歌英譯選粹《我們居住的島嶼》出版 北竿壁山「迎晨曦」 邀全國民眾登高迎接2027 菁英班讀書會分享《高希均回憶錄》 王忠銘勉將和平、幸福價值融入公務服務 兩馬運動會 馬祖代表隊啟程馬尾競技 115年全國語文競賽 連江縣獲佳績 《馬祖閩東語字辭典》即起民俗文物館販售 Re: 對公廁乾淨有不同意見的居民 Re: 工程施工未設隔音與防塵防護設施，且機具噪音嚴重影響周邊住戶安寧，請環資局迅速派員稽查並限期改善。 Re: 有關某火鍋店頂樓疑似違章加蓋情形，請派員現場查察並說明處理情形 過年班機 這個月還會有火砲射擊嗎？ Re: 梅石特約茶室 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+li> 縣選委會頒發南竿、北竿、莒光鄉長當選證書 ShareThis BEGIN ShareThis END 南竿鄉長林志東、北竿鄉長吳金平及莒光鄉長陳樂禮連任當選，連江縣選委會14日頒發當選證書。（圖／文：馮紹夫） 【記者馮紹夫報導】連江縣選舉委員會昨（14）日在縣府一樓貴賓室舉行第13屆鄉長當選證書頒發典禮，由縣選委會主委王忠銘分別頒發證書給南竿鄉長林志東、北竿鄉長吳金平及莒光鄉長陳樂禮，3人順利連任，正式取得鄉長當選資格。 典禮由王忠銘親自頒證，副縣長陳冠人、縣選委會總幹事曾玉花、代理秘書長陳明傑也到場觀禮。典禮過程簡單隆重。王忠銘恭喜3位鄉長連任當選，也期勉他們在新任期持續投入地方建設，與鄉親攜手為家鄉打拚，帶動各鄉發展。 昨日在南竿召開陸軍司令部 116年度火砲射擊場睦鄰工作計畫審議會，南竿、北竿、莒光三鄉鄉長出席，東引鄉長林德建視訊與會，會後縣選委會即頒發當選證書。縣選委會表示，預定19日前往東引，頒發當地縣議員、鄉長、鄉民代表及村長的當選證書。 陳雪生：北竿機場邊建邊飛、加速核定馬祖大橋、檢討財劃法分配機制 福澳港啟動整體發展規劃 朝「北貨南客」推進 縣長：從鄉親需求出發 施政不能「有做就好」 高馬航線每週3班 縣府：朝全年固定航班努力 高馬航線明年4至9月每週增至3班 縣選委會頒發南竿、北竿、莒光鄉長當選證書 首部馬祖詩歌英譯選粹《我們居住的島嶼》出版 北竿壁山「迎晨曦」 邀全國民眾登高迎接2027 菁英班讀書會分享《高希均回憶錄》 王忠銘勉將和平、幸福價值融入公務服務 兩馬運動會 馬祖代表隊啟程馬尾競技 115年全國語文競賽 連江縣獲佳績 《馬祖閩東語字辭典》即起民俗文物館販售 不要只有南竿有油品聯合稽查，四鄉五島都要有 Re: 對公廁乾淨有不同意見的居民 Re: 工程施工未設隔音與防塵防護設施，且機具噪音嚴重影響周邊住戶安寧，請環資局迅速派員稽查並限期改善。 Re: 有關某火鍋店頂樓疑似違章加蓋情形，請派員現場查察並說明處理情形 過年班機 這個月還會有火砲射擊嗎？ 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 縣選委會頒發南竿、北竿、莒光鄉長當選證書
 
@@ -544,13 +544,13 @@ ShareThis BEGIN ShareThis END
 
 *2026-12-14｜蔡夢玲*
 
-南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 16 日 農曆冬月初八 li> ShareThis BEGIN ShareThis END 縣長王忠銘走訪東、西莒，頒發當選證書，向各當選人表達祝賀。（圖／文：蔡夢玲） 【記者蔡夢玲報導】莒光鄉新一屆當選人領取當選證書！縣長王忠銘昨（13）日分別前往東、西莒，親自頒發當選證書，並向各當選人表達祝賀。 東莒領取當選證書的有鄉民代表林宏豫、林冰芳，大坪村長鄭智新、福正村長鄭光武；西莒則有縣議員陳貽斌，鄉民代表陳彥岑、劉玉應，青帆村長陳秉傑、田澳村長陳道勳、西坵村長陳家信。鄉民代表陳飛汎的當選證書則由鄉公所代為轉交。 陳雪生：北竿機場邊建邊飛、加速核定馬祖大橋、檢討財劃法分配機制 福澳港啟動整體發展規劃 朝「北貨南客」推進 縣長：從鄉親需求出發 施政不能「有做就好」 高馬航線每週3班 縣府：朝全年固定航班努力 高馬航線明年4至9月每週增至3班 縣選委會頒發南竿、北竿、莒光鄉長當選證書 首部馬祖詩歌英譯選粹《我們居住的島嶼》出版 北竿壁山「迎晨曦」 邀全國民眾登高迎接2027 菁英班讀書會分享《高希均回憶錄》 王忠銘勉將和平、幸福價值融入公務服務 兩馬運動會 馬祖代表隊啟程馬尾競技 115年全國語文競賽 連江縣獲佳績 《馬祖閩東語字辭典》即起民俗文物館販售 Re: 對公廁乾淨有不同意見的居民 Re: 工程施工未設隔音與防塵防護設施，且機具噪音嚴重影響周邊住戶安寧，請環資局迅速派員稽查並限期改善。 Re: 有關某火鍋店頂樓疑似違章加蓋情形，請派員現場查察並說明處理情形 過年班機 這個月還會有火砲射擊嗎？ Re: 梅石特約茶室 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 16 日 農曆冬月初八 li> ShareThis BEGIN ShareThis END 縣長王忠銘走訪東、西莒，頒發當選證書，向各當選人表達祝賀。（圖／文：蔡夢玲） 【記者蔡夢玲報導】莒光鄉新一屆當選人領取當選證書！縣長王忠銘昨（13）日分別前往東、西莒，親自頒發當選證書，並向各當選人表達祝賀。 東莒領取當選證書的有鄉民代表林宏豫、林冰芳，大坪村長鄭智新、福正村長鄭光武；西莒則有縣議員陳貽斌，鄉民代表陳彥岑、劉玉應，青帆村長陳秉傑、田澳村長陳道勳、西坵村長陳家信。鄉民代表陳飛汎的當選證書則由鄉公所代為轉交。 陳雪生：北竿機場邊建邊飛、加速核定馬祖大橋、檢討財劃法分配機制 福澳港啟動整體發展規劃 朝「北貨南客」推進 縣長：從鄉親需求出發 施政不能「有做就好」 高馬航線每週3班 縣府：朝全年固定航班努力 高馬航線明年4至9月每週增至3班 縣選委會頒發南竿、北竿、莒光鄉長當選證書 首部馬祖詩歌英譯選粹《我們居住的島嶼》出版 北竿壁山「迎晨曦」 邀全國民眾登高迎接2027 菁英班讀書會分享《高希均回憶錄》 王忠銘勉將和平、幸福價值融入公務服務 兩馬運動會 馬祖代表隊啟程馬尾競技 115年全國語文競賽 連江縣獲佳績 《馬祖閩東語字辭典》即起民俗文物館販售 不要只有南竿有油品聯合稽查，四鄉五島都要有 Re: 對公廁乾淨有不同意見的居民 Re: 工程施工未設隔音與防塵防護設施，且機具噪音嚴重影響周邊住戶安寧，請環資局迅速派員稽查並限期改善。 Re: 有關某火鍋店頂樓疑似違章加蓋情形，請派員現場查察並說明處理情形 過年班機 這個月還會有火砲射擊嗎？ 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 南竿雲高: 能見度: 北竿雲高: 能見度:
 
 中華民國 115 年 12 月 16 日 農曆冬月初八
 
-li> ShareThis BEGIN ShareThis END 縣長王忠銘走訪東、西莒，頒發當選證書，向各當選人表達祝賀。（圖／文：蔡夢玲） 【記者蔡夢玲報導】莒光鄉新一屆當選人領取當選證書！縣長王忠銘昨（13）日分別前往東、西莒，親自頒發當選證書，並向各當選人表達祝賀。 東莒領取當選證書的有鄉民代表林宏豫、林冰芳，大坪村長鄭智新、福正村長鄭光武；西莒則有縣議員陳貽斌，鄉民代表陳彥岑、劉玉應，青帆村長陳秉傑、田澳村長陳道勳、西坵村長陳家信。鄉民代表陳飛汎的當選證書則由鄉公所代為轉交。 陳雪生：北竿機場邊建邊飛、加速核定馬祖大橋、檢討財劃法分配機制 福澳港啟動整體發展規劃 朝「北貨南客」推進 縣長：從鄉親需求出發 施政不能「有做就好」 高馬航線每週3班 縣府：朝全年固定航班努力 高馬航線明年4至9月每週增至3班 縣選委會頒發南竿、北竿、莒光鄉長當選證書 首部馬祖詩歌英譯選粹《我們居住的島嶼》出版 北竿壁山「迎晨曦」 邀全國民眾登高迎接2027 菁英班讀書會分享《高希均回憶錄》 王忠銘勉將和平、幸福價值融入公務服務 兩馬運動會 馬祖代表隊啟程馬尾競技 115年全國語文競賽 連江縣獲佳績 《馬祖閩東語字辭典》即起民俗文物館販售 Re: 對公廁乾淨有不同意見的居民 Re: 工程施工未設隔音與防塵防護設施，且機具噪音嚴重影響周邊住戶安寧，請環資局迅速派員稽查並限期改善。 Re: 有關某火鍋店頂樓疑似違章加蓋情形，請派員現場查察並說明處理情形 過年班機 這個月還會有火砲射擊嗎？ Re: 梅石特約茶室 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+li> ShareThis BEGIN ShareThis END 縣長王忠銘走訪東、西莒，頒發當選證書，向各當選人表達祝賀。（圖／文：蔡夢玲） 【記者蔡夢玲報導】莒光鄉新一屆當選人領取當選證書！縣長王忠銘昨（13）日分別前往東、西莒，親自頒發當選證書，並向各當選人表達祝賀。 東莒領取當選證書的有鄉民代表林宏豫、林冰芳，大坪村長鄭智新、福正村長鄭光武；西莒則有縣議員陳貽斌，鄉民代表陳彥岑、劉玉應，青帆村長陳秉傑、田澳村長陳道勳、西坵村長陳家信。鄉民代表陳飛汎的當選證書則由鄉公所代為轉交。 陳雪生：北竿機場邊建邊飛、加速核定馬祖大橋、檢討財劃法分配機制 福澳港啟動整體發展規劃 朝「北貨南客」推進 縣長：從鄉親需求出發 施政不能「有做就好」 高馬航線每週3班 縣府：朝全年固定航班努力 高馬航線明年4至9月每週增至3班 縣選委會頒發南竿、北竿、莒光鄉長當選證書 首部馬祖詩歌英譯選粹《我們居住的島嶼》出版 北竿壁山「迎晨曦」 邀全國民眾登高迎接2027 菁英班讀書會分享《高希均回憶錄》 王忠銘勉將和平、幸福價值融入公務服務 兩馬運動會 馬祖代表隊啟程馬尾競技 115年全國語文競賽 連江縣獲佳績 《馬祖閩東語字辭典》即起民俗文物館販售 不要只有南竿有油品聯合稽查，四鄉五島都要有 Re: 對公廁乾淨有不同意見的居民 Re: 工程施工未設隔音與防塵防護設施，且機具噪音嚴重影響周邊住戶安寧，請環資局迅速派員稽查並限期改善。 Re: 有關某火鍋店頂樓疑似違章加蓋情形，請派員現場查察並說明處理情形 過年班機 這個月還會有火砲射擊嗎？ 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 ShareThis BEGIN ShareThis END
 
@@ -868,13 +868,13 @@ ShareThis BEGIN ShareThis END
 
 *2026-12-13*
 
-南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 16 日 農曆冬月初八 li> ShareThis BEGIN ShareThis END 【本報訊】今（13）日鋒面接近，馬祖有局部短暫陣雨或雷雨，白天氣溫約16至21度。明（14）日鋒面通過，東北季風增強，氣溫逐漸下降，天氣轉為多雲；15日起持續受到東北季風影響，氣溫偏低，早晚寒意明顯，提醒民眾留意天氣變化，適時增添衣物。 根據氣象預報，13日馬祖白天氣溫約16至21度，晚間18至19度，有局部短暫陣雨或雷雨。14日鋒面通過及東北季風增強，白天氣溫約15至19度，晚間降至13至15度，天氣轉為多雲，氣溫明顯下滑。 15日起東北季風持續影響，馬祖白天氣溫約13至16度，晚間約13至14度，天氣以多雲為主；16、17日有局部降雨機會，白天及晚間氣溫大致維持在13至16度及13至14度。18日白天仍約13至16度，晚間14至15度。 未來一週馬祖氣溫明顯下降，體感溫度更低，尤其14日起體感溫度約7至15度，早晚偏冷。提醒民眾外出做好保暖措施，並留意局部降雨及天氣變化。 陳雪生：北竿機場邊建邊飛、加速核定馬祖大橋、檢討財劃法分配機制 福澳港啟動整體發展規劃 朝「北貨南客」推進 縣長：從鄉親需求出發 施政不能「有做就好」 高馬航線每週3班 縣府：朝全年固定航班努力 高馬航線明年4至9月每週增至3班 縣選委會頒發南竿、北竿、莒光鄉長當選證書 首部馬祖詩歌英譯選粹《我們居住的島嶼》出版 北竿壁山「迎晨曦」 邀全國民眾登高迎接2027 菁英班讀書會分享《高希均回憶錄》 王忠銘勉將和平、幸福價值融入公務服務 兩馬運動會 馬祖代表隊啟程馬尾競技 115年全國語文競賽 連江縣獲佳績 《馬祖閩東語字辭典》即起民俗文物館販售 Re: 對公廁乾淨有不同意見的居民 Re: 工程施工未設隔音與防塵防護設施，且機具噪音嚴重影響周邊住戶安寧，請環資局迅速派員稽查並限期改善。 Re: 有關某火鍋店頂樓疑似違章加蓋情形，請派員現場查察並說明處理情形 過年班機 這個月還會有火砲射擊嗎？ Re: 梅石特約茶室 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 16 日 農曆冬月初八 li> ShareThis BEGIN ShareThis END 【本報訊】今（13）日鋒面接近，馬祖有局部短暫陣雨或雷雨，白天氣溫約16至21度。明（14）日鋒面通過，東北季風增強，氣溫逐漸下降，天氣轉為多雲；15日起持續受到東北季風影響，氣溫偏低，早晚寒意明顯，提醒民眾留意天氣變化，適時增添衣物。 根據氣象預報，13日馬祖白天氣溫約16至21度，晚間18至19度，有局部短暫陣雨或雷雨。14日鋒面通過及東北季風增強，白天氣溫約15至19度，晚間降至13至15度，天氣轉為多雲，氣溫明顯下滑。 15日起東北季風持續影響，馬祖白天氣溫約13至16度，晚間約13至14度，天氣以多雲為主；16、17日有局部降雨機會，白天及晚間氣溫大致維持在13至16度及13至14度。18日白天仍約13至16度，晚間14至15度。 未來一週馬祖氣溫明顯下降，體感溫度更低，尤其14日起體感溫度約7至15度，早晚偏冷。提醒民眾外出做好保暖措施，並留意局部降雨及天氣變化。 陳雪生：北竿機場邊建邊飛、加速核定馬祖大橋、檢討財劃法分配機制 福澳港啟動整體發展規劃 朝「北貨南客」推進 縣長：從鄉親需求出發 施政不能「有做就好」 高馬航線每週3班 縣府：朝全年固定航班努力 高馬航線明年4至9月每週增至3班 縣選委會頒發南竿、北竿、莒光鄉長當選證書 首部馬祖詩歌英譯選粹《我們居住的島嶼》出版 北竿壁山「迎晨曦」 邀全國民眾登高迎接2027 菁英班讀書會分享《高希均回憶錄》 王忠銘勉將和平、幸福價值融入公務服務 兩馬運動會 馬祖代表隊啟程馬尾競技 115年全國語文競賽 連江縣獲佳績 《馬祖閩東語字辭典》即起民俗文物館販售 不要只有南竿有油品聯合稽查，四鄉五島都要有 Re: 對公廁乾淨有不同意見的居民 Re: 工程施工未設隔音與防塵防護設施，且機具噪音嚴重影響周邊住戶安寧，請環資局迅速派員稽查並限期改善。 Re: 有關某火鍋店頂樓疑似違章加蓋情形，請派員現場查察並說明處理情形 過年班機 這個月還會有火砲射擊嗎？ 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 南竿雲高: 能見度: 北竿雲高: 能見度:
 
 中華民國 115 年 12 月 16 日 農曆冬月初八
 
-li> ShareThis BEGIN ShareThis END 【本報訊】今（13）日鋒面接近，馬祖有局部短暫陣雨或雷雨，白天氣溫約16至21度。明（14）日鋒面通過，東北季風增強，氣溫逐漸下降，天氣轉為多雲；15日起持續受到東北季風影響，氣溫偏低，早晚寒意明顯，提醒民眾留意天氣變化，適時增添衣物。 根據氣象預報，13日馬祖白天氣溫約16至21度，晚間18至19度，有局部短暫陣雨或雷雨。14日鋒面通過及東北季風增強，白天氣溫約15至19度，晚間降至13至15度，天氣轉為多雲，氣溫明顯下滑。 15日起東北季風持續影響，馬祖白天氣溫約13至16度，晚間約13至14度，天氣以多雲為主；16、17日有局部降雨機會，白天及晚間氣溫大致維持在13至16度及13至14度。18日白天仍約13至16度，晚間14至15度。 未來一週馬祖氣溫明顯下降，體感溫度更低，尤其14日起體感溫度約7至15度，早晚偏冷。提醒民眾外出做好保暖措施，並留意局部降雨及天氣變化。 陳雪生：北竿機場邊建邊飛、加速核定馬祖大橋、檢討財劃法分配機制 福澳港啟動整體發展規劃 朝「北貨南客」推進 縣長：從鄉親需求出發 施政不能「有做就好」 高馬航線每週3班 縣府：朝全年固定航班努力 高馬航線明年4至9月每週增至3班 縣選委會頒發南竿、北竿、莒光鄉長當選證書 首部馬祖詩歌英譯選粹《我們居住的島嶼》出版 北竿壁山「迎晨曦」 邀全國民眾登高迎接2027 菁英班讀書會分享《高希均回憶錄》 王忠銘勉將和平、幸福價值融入公務服務 兩馬運動會 馬祖代表隊啟程馬尾競技 115年全國語文競賽 連江縣獲佳績 《馬祖閩東語字辭典》即起民俗文物館販售 Re: 對公廁乾淨有不同意見的居民 Re: 工程施工未設隔音與防塵防護設施，且機具噪音嚴重影響周邊住戶安寧，請環資局迅速派員稽查並限期改善。 Re: 有關某火鍋店頂樓疑似違章加蓋情形，請派員現場查察並說明處理情形 過年班機 這個月還會有火砲射擊嗎？ Re: 梅石特約茶室 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+li> ShareThis BEGIN ShareThis END 【本報訊】今（13）日鋒面接近，馬祖有局部短暫陣雨或雷雨，白天氣溫約16至21度。明（14）日鋒面通過，東北季風增強，氣溫逐漸下降，天氣轉為多雲；15日起持續受到東北季風影響，氣溫偏低，早晚寒意明顯，提醒民眾留意天氣變化，適時增添衣物。 根據氣象預報，13日馬祖白天氣溫約16至21度，晚間18至19度，有局部短暫陣雨或雷雨。14日鋒面通過及東北季風增強，白天氣溫約15至19度，晚間降至13至15度，天氣轉為多雲，氣溫明顯下滑。 15日起東北季風持續影響，馬祖白天氣溫約13至16度，晚間約13至14度，天氣以多雲為主；16、17日有局部降雨機會，白天及晚間氣溫大致維持在13至16度及13至14度。18日白天仍約13至16度，晚間14至15度。 未來一週馬祖氣溫明顯下降，體感溫度更低，尤其14日起體感溫度約7至15度，早晚偏冷。提醒民眾外出做好保暖措施，並留意局部降雨及天氣變化。 陳雪生：北竿機場邊建邊飛、加速核定馬祖大橋、檢討財劃法分配機制 福澳港啟動整體發展規劃 朝「北貨南客」推進 縣長：從鄉親需求出發 施政不能「有做就好」 高馬航線每週3班 縣府：朝全年固定航班努力 高馬航線明年4至9月每週增至3班 縣選委會頒發南竿、北竿、莒光鄉長當選證書 首部馬祖詩歌英譯選粹《我們居住的島嶼》出版 北竿壁山「迎晨曦」 邀全國民眾登高迎接2027 菁英班讀書會分享《高希均回憶錄》 王忠銘勉將和平、幸福價值融入公務服務 兩馬運動會 馬祖代表隊啟程馬尾競技 115年全國語文競賽 連江縣獲佳績 《馬祖閩東語字辭典》即起民俗文物館販售 不要只有南竿有油品聯合稽查，四鄉五島都要有 Re: 對公廁乾淨有不同意見的居民 Re: 工程施工未設隔音與防塵防護設施，且機具噪音嚴重影響周邊住戶安寧，請環資局迅速派員稽查並限期改善。 Re: 有關某火鍋店頂樓疑似違章加蓋情形，請派員現場查察並說明處理情形 過年班機 這個月還會有火砲射擊嗎？ 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 ShareThis BEGIN ShareThis END
 
@@ -896,7 +896,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -928,13 +928,13 @@ ShareThis BEGIN ShareThis END
 
 *2026-12-13｜鄭綿綿*
 
-南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 16 日 農曆冬月初八 li> ShareThis BEGIN ShareThis END 【記者鄭綿綿報導】天氣轉冷，民眾吃火鍋、熱湯的需求增加，應注意防範一氧化碳中毒。連江縣衛生局提醒餐飲業者，使用炭火或瓦斯器具煮食時，應保持營業場所通風及排氣順暢，避免因防寒而緊閉門窗，造成一氧化碳累積。 連江縣衛生局表示，業者應定期檢查及維護爐具、通風與排氣設備，確認運作正常，並避免雜物阻塞通風口。營業期間也應留意用餐區及廚房的空氣流通情形，尤其同時使用多具燃燒器具時，更須注意換氣，維護消費者及工作人員安全。 一氧化碳無色無味，中毒後可能出現頭痛、頭暈、噁心及全身無力等症狀，嚴重時可能危及生命。如有疑似中毒情形，應立即移至戶外通風處，並撥打119求助。 為防範一氧化碳中毒，內政部已訂有「加強防範一氧化碳中毒宣導計畫」，相關宣導影片、海報等資料，可至內政部消防署網站（）查詢，供業者及民眾參考運用。 https://www.nfa.gov.tw/ 陳雪生：北竿機場邊建邊飛、加速核定馬祖大橋、檢討財劃法分配機制 福澳港啟動整體發展規劃 朝「北貨南客」推進 縣長：從鄉親需求出發 施政不能「有做就好」 高馬航線每週3班 縣府：朝全年固定航班努力 高馬航線明年4至9月每週增至3班 縣選委會頒發南竿、北竿、莒光鄉長當選證書 首部馬祖詩歌英譯選粹《我們居住的島嶼》出版 北竿壁山「迎晨曦」 邀全國民眾登高迎接2027 菁英班讀書會分享《高希均回憶錄》 王忠銘勉將和平、幸福價值融入公務服務 兩馬運動會 馬祖代表隊啟程馬尾競技 115年全國語文競賽 連江縣獲佳績 《馬祖閩東語字辭典》即起民俗文物館販售 Re: 對公廁乾淨有不同意見的居民 Re: 工程施工未設隔音與防塵防護設施，且機具噪音嚴重影響周邊住戶安寧，請環資局迅速派員稽查並限期改善。 Re: 有關某火鍋店頂樓疑似違章加蓋情形，請派員現場查察並說明處理情形 過年班機 這個月還會有火砲射擊嗎？ Re: 梅石特約茶室 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 16 日 農曆冬月初八 li> ShareThis BEGIN ShareThis END 【記者鄭綿綿報導】天氣轉冷，民眾吃火鍋、熱湯的需求增加，應注意防範一氧化碳中毒。連江縣衛生局提醒餐飲業者，使用炭火或瓦斯器具煮食時，應保持營業場所通風及排氣順暢，避免因防寒而緊閉門窗，造成一氧化碳累積。 連江縣衛生局表示，業者應定期檢查及維護爐具、通風與排氣設備，確認運作正常，並避免雜物阻塞通風口。營業期間也應留意用餐區及廚房的空氣流通情形，尤其同時使用多具燃燒器具時，更須注意換氣，維護消費者及工作人員安全。 一氧化碳無色無味，中毒後可能出現頭痛、頭暈、噁心及全身無力等症狀，嚴重時可能危及生命。如有疑似中毒情形，應立即移至戶外通風處，並撥打119求助。 為防範一氧化碳中毒，內政部已訂有「加強防範一氧化碳中毒宣導計畫」，相關宣導影片、海報等資料，可至內政部消防署網站（）查詢，供業者及民眾參考運用。 https://www.nfa.gov.tw/ 陳雪生：北竿機場邊建邊飛、加速核定馬祖大橋、檢討財劃法分配機制 福澳港啟動整體發展規劃 朝「北貨南客」推進 縣長：從鄉親需求出發 施政不能「有做就好」 高馬航線每週3班 縣府：朝全年固定航班努力 高馬航線明年4至9月每週增至3班 縣選委會頒發南竿、北竿、莒光鄉長當選證書 首部馬祖詩歌英譯選粹《我們居住的島嶼》出版 北竿壁山「迎晨曦」 邀全國民眾登高迎接2027 菁英班讀書會分享《高希均回憶錄》 王忠銘勉將和平、幸福價值融入公務服務 兩馬運動會 馬祖代表隊啟程馬尾競技 115年全國語文競賽 連江縣獲佳績 《馬祖閩東語字辭典》即起民俗文物館販售 不要只有南竿有油品聯合稽查，四鄉五島都要有 Re: 對公廁乾淨有不同意見的居民 Re: 工程施工未設隔音與防塵防護設施，且機具噪音嚴重影響周邊住戶安寧，請環資局迅速派員稽查並限期改善。 Re: 有關某火鍋店頂樓疑似違章加蓋情形，請派員現場查察並說明處理情形 過年班機 這個月還會有火砲射擊嗎？ 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 南竿雲高: 能見度: 北竿雲高: 能見度:
 
 中華民國 115 年 12 月 16 日 農曆冬月初八
 
-li> ShareThis BEGIN ShareThis END 【記者鄭綿綿報導】天氣轉冷，民眾吃火鍋、熱湯的需求增加，應注意防範一氧化碳中毒。連江縣衛生局提醒餐飲業者，使用炭火或瓦斯器具煮食時，應保持營業場所通風及排氣順暢，避免因防寒而緊閉門窗，造成一氧化碳累積。 連江縣衛生局表示，業者應定期檢查及維護爐具、通風與排氣設備，確認運作正常，並避免雜物阻塞通風口。營業期間也應留意用餐區及廚房的空氣流通情形，尤其同時使用多具燃燒器具時，更須注意換氣，維護消費者及工作人員安全。 一氧化碳無色無味，中毒後可能出現頭痛、頭暈、噁心及全身無力等症狀，嚴重時可能危及生命。如有疑似中毒情形，應立即移至戶外通風處，並撥打119求助。 為防範一氧化碳中毒，內政部已訂有「加強防範一氧化碳中毒宣導計畫」，相關宣導影片、海報等資料，可至內政部消防署網站（）查詢，供業者及民眾參考運用。 https://www.nfa.gov.tw/ 陳雪生：北竿機場邊建邊飛、加速核定馬祖大橋、檢討財劃法分配機制 福澳港啟動整體發展規劃 朝「北貨南客」推進 縣長：從鄉親需求出發 施政不能「有做就好」 高馬航線每週3班 縣府：朝全年固定航班努力 高馬航線明年4至9月每週增至3班 縣選委會頒發南竿、北竿、莒光鄉長當選證書 首部馬祖詩歌英譯選粹《我們居住的島嶼》出版 北竿壁山「迎晨曦」 邀全國民眾登高迎接2027 菁英班讀書會分享《高希均回憶錄》 王忠銘勉將和平、幸福價值融入公務服務 兩馬運動會 馬祖代表隊啟程馬尾競技 115年全國語文競賽 連江縣獲佳績 《馬祖閩東語字辭典》即起民俗文物館販售 Re: 對公廁乾淨有不同意見的居民 Re: 工程施工未設隔音與防塵防護設施，且機具噪音嚴重影響周邊住戶安寧，請環資局迅速派員稽查並限期改善。 Re: 有關某火鍋店頂樓疑似違章加蓋情形，請派員現場查察並說明處理情形 過年班機 這個月還會有火砲射擊嗎？ Re: 梅石特約茶室 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+li> ShareThis BEGIN ShareThis END 【記者鄭綿綿報導】天氣轉冷，民眾吃火鍋、熱湯的需求增加，應注意防範一氧化碳中毒。連江縣衛生局提醒餐飲業者，使用炭火或瓦斯器具煮食時，應保持營業場所通風及排氣順暢，避免因防寒而緊閉門窗，造成一氧化碳累積。 連江縣衛生局表示，業者應定期檢查及維護爐具、通風與排氣設備，確認運作正常，並避免雜物阻塞通風口。營業期間也應留意用餐區及廚房的空氣流通情形，尤其同時使用多具燃燒器具時，更須注意換氣，維護消費者及工作人員安全。 一氧化碳無色無味，中毒後可能出現頭痛、頭暈、噁心及全身無力等症狀，嚴重時可能危及生命。如有疑似中毒情形，應立即移至戶外通風處，並撥打119求助。 為防範一氧化碳中毒，內政部已訂有「加強防範一氧化碳中毒宣導計畫」，相關宣導影片、海報等資料，可至內政部消防署網站（）查詢，供業者及民眾參考運用。 https://www.nfa.gov.tw/ 陳雪生：北竿機場邊建邊飛、加速核定馬祖大橋、檢討財劃法分配機制 福澳港啟動整體發展規劃 朝「北貨南客」推進 縣長：從鄉親需求出發 施政不能「有做就好」 高馬航線每週3班 縣府：朝全年固定航班努力 高馬航線明年4至9月每週增至3班 縣選委會頒發南竿、北竿、莒光鄉長當選證書 首部馬祖詩歌英譯選粹《我們居住的島嶼》出版 北竿壁山「迎晨曦」 邀全國民眾登高迎接2027 菁英班讀書會分享《高希均回憶錄》 王忠銘勉將和平、幸福價值融入公務服務 兩馬運動會 馬祖代表隊啟程馬尾競技 115年全國語文競賽 連江縣獲佳績 《馬祖閩東語字辭典》即起民俗文物館販售 不要只有南竿有油品聯合稽查，四鄉五島都要有 Re: 對公廁乾淨有不同意見的居民 Re: 工程施工未設隔音與防塵防護設施，且機具噪音嚴重影響周邊住戶安寧，請環資局迅速派員稽查並限期改善。 Re: 有關某火鍋店頂樓疑似違章加蓋情形，請派員現場查察並說明處理情形 過年班機 這個月還會有火砲射擊嗎？ 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 ShareThis BEGIN ShareThis END
 
@@ -958,7 +958,7 @@ https://www.nfa.gov.tw/
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -1010,7 +1010,7 @@ https://www.nfa.gov.tw/
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -1062,7 +1062,7 @@ https://www.nfa.gov.tw/
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -1114,7 +1114,7 @@ https://www.nfa.gov.tw/
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -1166,7 +1166,7 @@ https://www.nfa.gov.tw/
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -1218,7 +1218,7 @@ https://www.nfa.gov.tw/
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -1270,7 +1270,7 @@ https://www.nfa.gov.tw/
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -1322,7 +1322,7 @@ https://www.nfa.gov.tw/
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -1370,7 +1370,7 @@ https://www.nfa.gov.tw/
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -1418,7 +1418,7 @@ https://www.nfa.gov.tw/
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -1466,7 +1466,7 @@ https://www.nfa.gov.tw/
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -1514,7 +1514,7 @@ https://www.nfa.gov.tw/
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -1562,7 +1562,7 @@ https://www.nfa.gov.tw/
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -1610,7 +1610,7 @@ https://www.nfa.gov.tw/
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -1658,7 +1658,7 @@ https://www.nfa.gov.tw/
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -1706,7 +1706,7 @@ https://www.nfa.gov.tw/
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -1754,7 +1754,7 @@ https://www.nfa.gov.tw/
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -1802,7 +1802,7 @@ https://www.nfa.gov.tw/
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -1850,7 +1850,7 @@ https://www.nfa.gov.tw/
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -1898,7 +1898,7 @@ https://www.nfa.gov.tw/
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -1946,7 +1946,7 @@ https://www.nfa.gov.tw/
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -1994,7 +1994,7 @@ https://www.nfa.gov.tw/
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -2042,7 +2042,7 @@ https://www.nfa.gov.tw/
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -2090,7 +2090,7 @@ https://www.nfa.gov.tw/
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -2138,7 +2138,7 @@ https://www.nfa.gov.tw/
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -2186,7 +2186,7 @@ https://www.nfa.gov.tw/
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -2234,7 +2234,7 @@ https://www.nfa.gov.tw/
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -2282,7 +2282,7 @@ https://www.nfa.gov.tw/
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -2330,7 +2330,7 @@ https://www.nfa.gov.tw/
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -2378,7 +2378,7 @@ https://www.nfa.gov.tw/
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -2426,7 +2426,7 @@ https://www.nfa.gov.tw/
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -2474,7 +2474,7 @@ https://www.nfa.gov.tw/
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -2522,7 +2522,7 @@ https://www.nfa.gov.tw/
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -2554,13 +2554,13 @@ https://www.nfa.gov.tw/
 
 *2026-12-15*
 
-南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 16 日 農曆冬月初八 li> 縣府爭取116年高雄-馬祖航線第三航班說明 ShareThis BEGIN ShareThis END 縣府爭取116年馬祖-高雄航線第三航班說明 一、經統計今（115）年度高馬航線既有之2個定期航班，平均載客率穩定維持在8成以上，顯示兩地往返旅運需求相當熱絡。為進一步疏運旺季人潮，經本府積極向華信航空爭取增班，華信航空同意於明年4月至9月旅遊旺季期間，採「加班機」方式先行試辦第3班次。 二、馬高航線第三航班固定航線爭取一直是縣府既定目標，因航空公司航權分配及班機調度影響，現階段仍無法配合全年度實施，需逐步調整運能因應。 三、本府將持續與航空公司進行整體營運與載客成效評估，朝向「全年固定航班」規劃實施,感謝鄉親與旅客對高馬航線的支持與關心。 陳雪生：北竿機場邊建邊飛、加速核定馬祖大橋、檢討財劃法分配機制 福澳港啟動整體發展規劃 朝「北貨南客」推進 縣長：從鄉親需求出發 施政不能「有做就好」 高馬航線每週3班 縣府：朝全年固定航班努力 高馬航線明年4至9月每週增至3班 縣選委會頒發南竿、北竿、莒光鄉長當選證書 首部馬祖詩歌英譯選粹《我們居住的島嶼》出版 北竿壁山「迎晨曦」 邀全國民眾登高迎接2027 菁英班讀書會分享《高希均回憶錄》 王忠銘勉將和平、幸福價值融入公務服務 兩馬運動會 馬祖代表隊啟程馬尾競技 115年全國語文競賽 連江縣獲佳績 《馬祖閩東語字辭典》即起民俗文物館販售 Re: 對公廁乾淨有不同意見的居民 Re: 工程施工未設隔音與防塵防護設施，且機具噪音嚴重影響周邊住戶安寧，請環資局迅速派員稽查並限期改善。 Re: 有關某火鍋店頂樓疑似違章加蓋情形，請派員現場查察並說明處理情形 過年班機 這個月還會有火砲射擊嗎？ Re: 梅石特約茶室 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 16 日 農曆冬月初八 li> 縣府爭取116年高雄-馬祖航線第三航班說明 ShareThis BEGIN ShareThis END 縣府爭取116年馬祖-高雄航線第三航班說明 一、經統計今（115）年度高馬航線既有之2個定期航班，平均載客率穩定維持在8成以上，顯示兩地往返旅運需求相當熱絡。為進一步疏運旺季人潮，經本府積極向華信航空爭取增班，華信航空同意於明年4月至9月旅遊旺季期間，採「加班機」方式先行試辦第3班次。 二、馬高航線第三航班固定航線爭取一直是縣府既定目標，因航空公司航權分配及班機調度影響，現階段仍無法配合全年度實施，需逐步調整運能因應。 三、本府將持續與航空公司進行整體營運與載客成效評估，朝向「全年固定航班」規劃實施,感謝鄉親與旅客對高馬航線的支持與關心。 陳雪生：北竿機場邊建邊飛、加速核定馬祖大橋、檢討財劃法分配機制 福澳港啟動整體發展規劃 朝「北貨南客」推進 縣長：從鄉親需求出發 施政不能「有做就好」 高馬航線每週3班 縣府：朝全年固定航班努力 高馬航線明年4至9月每週增至3班 縣選委會頒發南竿、北竿、莒光鄉長當選證書 首部馬祖詩歌英譯選粹《我們居住的島嶼》出版 北竿壁山「迎晨曦」 邀全國民眾登高迎接2027 菁英班讀書會分享《高希均回憶錄》 王忠銘勉將和平、幸福價值融入公務服務 兩馬運動會 馬祖代表隊啟程馬尾競技 115年全國語文競賽 連江縣獲佳績 《馬祖閩東語字辭典》即起民俗文物館販售 不要只有南竿有油品聯合稽查，四鄉五島都要有 Re: 對公廁乾淨有不同意見的居民 Re: 工程施工未設隔音與防塵防護設施，且機具噪音嚴重影響周邊住戶安寧，請環資局迅速派員稽查並限期改善。 Re: 有關某火鍋店頂樓疑似違章加蓋情形，請派員現場查察並說明處理情形 過年班機 這個月還會有火砲射擊嗎？ 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 南竿雲高: 能見度: 北竿雲高: 能見度:
 
 中華民國 115 年 12 月 16 日 農曆冬月初八
 
-li> 縣府爭取116年高雄-馬祖航線第三航班說明 ShareThis BEGIN ShareThis END 縣府爭取116年馬祖-高雄航線第三航班說明 一、經統計今（115）年度高馬航線既有之2個定期航班，平均載客率穩定維持在8成以上，顯示兩地往返旅運需求相當熱絡。為進一步疏運旺季人潮，經本府積極向華信航空爭取增班，華信航空同意於明年4月至9月旅遊旺季期間，採「加班機」方式先行試辦第3班次。 二、馬高航線第三航班固定航線爭取一直是縣府既定目標，因航空公司航權分配及班機調度影響，現階段仍無法配合全年度實施，需逐步調整運能因應。 三、本府將持續與航空公司進行整體營運與載客成效評估，朝向「全年固定航班」規劃實施,感謝鄉親與旅客對高馬航線的支持與關心。 陳雪生：北竿機場邊建邊飛、加速核定馬祖大橋、檢討財劃法分配機制 福澳港啟動整體發展規劃 朝「北貨南客」推進 縣長：從鄉親需求出發 施政不能「有做就好」 高馬航線每週3班 縣府：朝全年固定航班努力 高馬航線明年4至9月每週增至3班 縣選委會頒發南竿、北竿、莒光鄉長當選證書 首部馬祖詩歌英譯選粹《我們居住的島嶼》出版 北竿壁山「迎晨曦」 邀全國民眾登高迎接2027 菁英班讀書會分享《高希均回憶錄》 王忠銘勉將和平、幸福價值融入公務服務 兩馬運動會 馬祖代表隊啟程馬尾競技 115年全國語文競賽 連江縣獲佳績 《馬祖閩東語字辭典》即起民俗文物館販售 Re: 對公廁乾淨有不同意見的居民 Re: 工程施工未設隔音與防塵防護設施，且機具噪音嚴重影響周邊住戶安寧，請環資局迅速派員稽查並限期改善。 Re: 有關某火鍋店頂樓疑似違章加蓋情形，請派員現場查察並說明處理情形 過年班機 這個月還會有火砲射擊嗎？ Re: 梅石特約茶室 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+li> 縣府爭取116年高雄-馬祖航線第三航班說明 ShareThis BEGIN ShareThis END 縣府爭取116年馬祖-高雄航線第三航班說明 一、經統計今（115）年度高馬航線既有之2個定期航班，平均載客率穩定維持在8成以上，顯示兩地往返旅運需求相當熱絡。為進一步疏運旺季人潮，經本府積極向華信航空爭取增班，華信航空同意於明年4月至9月旅遊旺季期間，採「加班機」方式先行試辦第3班次。 二、馬高航線第三航班固定航線爭取一直是縣府既定目標，因航空公司航權分配及班機調度影響，現階段仍無法配合全年度實施，需逐步調整運能因應。 三、本府將持續與航空公司進行整體營運與載客成效評估，朝向「全年固定航班」規劃實施,感謝鄉親與旅客對高馬航線的支持與關心。 陳雪生：北竿機場邊建邊飛、加速核定馬祖大橋、檢討財劃法分配機制 福澳港啟動整體發展規劃 朝「北貨南客」推進 縣長：從鄉親需求出發 施政不能「有做就好」 高馬航線每週3班 縣府：朝全年固定航班努力 高馬航線明年4至9月每週增至3班 縣選委會頒發南竿、北竿、莒光鄉長當選證書 首部馬祖詩歌英譯選粹《我們居住的島嶼》出版 北竿壁山「迎晨曦」 邀全國民眾登高迎接2027 菁英班讀書會分享《高希均回憶錄》 王忠銘勉將和平、幸福價值融入公務服務 兩馬運動會 馬祖代表隊啟程馬尾競技 115年全國語文競賽 連江縣獲佳績 《馬祖閩東語字辭典》即起民俗文物館販售 不要只有南竿有油品聯合稽查，四鄉五島都要有 Re: 對公廁乾淨有不同意見的居民 Re: 工程施工未設隔音與防塵防護設施，且機具噪音嚴重影響周邊住戶安寧，請環資局迅速派員稽查並限期改善。 Re: 有關某火鍋店頂樓疑似違章加蓋情形，請派員現場查察並說明處理情形 過年班機 這個月還會有火砲射擊嗎？ 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 縣府爭取116年高雄-馬祖航線第三航班說明
 
@@ -2590,7 +2590,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -2622,13 +2622,13 @@ ShareThis BEGIN ShareThis END
 
 *2026-12-14*
 
-南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 16 日 農曆冬月初八 li> 3位鄉長連任成功 縣選委會頒發鄉長當選證書 ShareThis BEGIN ShareThis END 【本報訊】連江縣選舉委員會今（14）日在縣府一樓貴賓室舉行第13屆鄉長當選證書頒發典禮，由縣選委會主委王忠銘分別頒發證書給南竿鄉長林志東、北竿鄉長吳金平及莒光鄉長陳樂禮，3人順利連任，正式取得鄉長當選資格。 典禮由王忠銘親自頒證，縣選委會總幹事曾玉花、代理秘書長陳明傑也到場觀禮。典禮過程簡單隆重。王忠銘恭喜3位鄉長連任當選，也期勉他們在新任期持續投入地方建設，與鄉親攜手為家鄉打拚，帶動各鄉發展。 縣選委會表示，預定19日前往東引，頒發當地縣議員、鄉長、鄉民代表及村長的當選證書。 陳雪生：北竿機場邊建邊飛、加速核定馬祖大橋、檢討財劃法分配機制 福澳港啟動整體發展規劃 朝「北貨南客」推進 縣長：從鄉親需求出發 施政不能「有做就好」 高馬航線每週3班 縣府：朝全年固定航班努力 高馬航線明年4至9月每週增至3班 縣選委會頒發南竿、北竿、莒光鄉長當選證書 首部馬祖詩歌英譯選粹《我們居住的島嶼》出版 北竿壁山「迎晨曦」 邀全國民眾登高迎接2027 菁英班讀書會分享《高希均回憶錄》 王忠銘勉將和平、幸福價值融入公務服務 兩馬運動會 馬祖代表隊啟程馬尾競技 115年全國語文競賽 連江縣獲佳績 《馬祖閩東語字辭典》即起民俗文物館販售 Re: 對公廁乾淨有不同意見的居民 Re: 工程施工未設隔音與防塵防護設施，且機具噪音嚴重影響周邊住戶安寧，請環資局迅速派員稽查並限期改善。 Re: 有關某火鍋店頂樓疑似違章加蓋情形，請派員現場查察並說明處理情形 過年班機 這個月還會有火砲射擊嗎？ Re: 梅石特約茶室 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 16 日 農曆冬月初八 li> 3位鄉長連任成功 縣選委會頒發鄉長當選證書 ShareThis BEGIN ShareThis END 【本報訊】連江縣選舉委員會今（14）日在縣府一樓貴賓室舉行第13屆鄉長當選證書頒發典禮，由縣選委會主委王忠銘分別頒發證書給南竿鄉長林志東、北竿鄉長吳金平及莒光鄉長陳樂禮，3人順利連任，正式取得鄉長當選資格。 典禮由王忠銘親自頒證，縣選委會總幹事曾玉花、代理秘書長陳明傑也到場觀禮。典禮過程簡單隆重。王忠銘恭喜3位鄉長連任當選，也期勉他們在新任期持續投入地方建設，與鄉親攜手為家鄉打拚，帶動各鄉發展。 縣選委會表示，預定19日前往東引，頒發當地縣議員、鄉長、鄉民代表及村長的當選證書。 陳雪生：北竿機場邊建邊飛、加速核定馬祖大橋、檢討財劃法分配機制 福澳港啟動整體發展規劃 朝「北貨南客」推進 縣長：從鄉親需求出發 施政不能「有做就好」 高馬航線每週3班 縣府：朝全年固定航班努力 高馬航線明年4至9月每週增至3班 縣選委會頒發南竿、北竿、莒光鄉長當選證書 首部馬祖詩歌英譯選粹《我們居住的島嶼》出版 北竿壁山「迎晨曦」 邀全國民眾登高迎接2027 菁英班讀書會分享《高希均回憶錄》 王忠銘勉將和平、幸福價值融入公務服務 兩馬運動會 馬祖代表隊啟程馬尾競技 115年全國語文競賽 連江縣獲佳績 《馬祖閩東語字辭典》即起民俗文物館販售 不要只有南竿有油品聯合稽查，四鄉五島都要有 Re: 對公廁乾淨有不同意見的居民 Re: 工程施工未設隔音與防塵防護設施，且機具噪音嚴重影響周邊住戶安寧，請環資局迅速派員稽查並限期改善。 Re: 有關某火鍋店頂樓疑似違章加蓋情形，請派員現場查察並說明處理情形 過年班機 這個月還會有火砲射擊嗎？ 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 南竿雲高: 能見度: 北竿雲高: 能見度:
 
 中華民國 115 年 12 月 16 日 農曆冬月初八
 
-li> 3位鄉長連任成功 縣選委會頒發鄉長當選證書 ShareThis BEGIN ShareThis END 【本報訊】連江縣選舉委員會今（14）日在縣府一樓貴賓室舉行第13屆鄉長當選證書頒發典禮，由縣選委會主委王忠銘分別頒發證書給南竿鄉長林志東、北竿鄉長吳金平及莒光鄉長陳樂禮，3人順利連任，正式取得鄉長當選資格。 典禮由王忠銘親自頒證，縣選委會總幹事曾玉花、代理秘書長陳明傑也到場觀禮。典禮過程簡單隆重。王忠銘恭喜3位鄉長連任當選，也期勉他們在新任期持續投入地方建設，與鄉親攜手為家鄉打拚，帶動各鄉發展。 縣選委會表示，預定19日前往東引，頒發當地縣議員、鄉長、鄉民代表及村長的當選證書。 陳雪生：北竿機場邊建邊飛、加速核定馬祖大橋、檢討財劃法分配機制 福澳港啟動整體發展規劃 朝「北貨南客」推進 縣長：從鄉親需求出發 施政不能「有做就好」 高馬航線每週3班 縣府：朝全年固定航班努力 高馬航線明年4至9月每週增至3班 縣選委會頒發南竿、北竿、莒光鄉長當選證書 首部馬祖詩歌英譯選粹《我們居住的島嶼》出版 北竿壁山「迎晨曦」 邀全國民眾登高迎接2027 菁英班讀書會分享《高希均回憶錄》 王忠銘勉將和平、幸福價值融入公務服務 兩馬運動會 馬祖代表隊啟程馬尾競技 115年全國語文競賽 連江縣獲佳績 《馬祖閩東語字辭典》即起民俗文物館販售 Re: 對公廁乾淨有不同意見的居民 Re: 工程施工未設隔音與防塵防護設施，且機具噪音嚴重影響周邊住戶安寧，請環資局迅速派員稽查並限期改善。 Re: 有關某火鍋店頂樓疑似違章加蓋情形，請派員現場查察並說明處理情形 過年班機 這個月還會有火砲射擊嗎？ Re: 梅石特約茶室 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+li> 3位鄉長連任成功 縣選委會頒發鄉長當選證書 ShareThis BEGIN ShareThis END 【本報訊】連江縣選舉委員會今（14）日在縣府一樓貴賓室舉行第13屆鄉長當選證書頒發典禮，由縣選委會主委王忠銘分別頒發證書給南竿鄉長林志東、北竿鄉長吳金平及莒光鄉長陳樂禮，3人順利連任，正式取得鄉長當選資格。 典禮由王忠銘親自頒證，縣選委會總幹事曾玉花、代理秘書長陳明傑也到場觀禮。典禮過程簡單隆重。王忠銘恭喜3位鄉長連任當選，也期勉他們在新任期持續投入地方建設，與鄉親攜手為家鄉打拚，帶動各鄉發展。 縣選委會表示，預定19日前往東引，頒發當地縣議員、鄉長、鄉民代表及村長的當選證書。 陳雪生：北竿機場邊建邊飛、加速核定馬祖大橋、檢討財劃法分配機制 福澳港啟動整體發展規劃 朝「北貨南客」推進 縣長：從鄉親需求出發 施政不能「有做就好」 高馬航線每週3班 縣府：朝全年固定航班努力 高馬航線明年4至9月每週增至3班 縣選委會頒發南竿、北竿、莒光鄉長當選證書 首部馬祖詩歌英譯選粹《我們居住的島嶼》出版 北竿壁山「迎晨曦」 邀全國民眾登高迎接2027 菁英班讀書會分享《高希均回憶錄》 王忠銘勉將和平、幸福價值融入公務服務 兩馬運動會 馬祖代表隊啟程馬尾競技 115年全國語文競賽 連江縣獲佳績 《馬祖閩東語字辭典》即起民俗文物館販售 不要只有南竿有油品聯合稽查，四鄉五島都要有 Re: 對公廁乾淨有不同意見的居民 Re: 工程施工未設隔音與防塵防護設施，且機具噪音嚴重影響周邊住戶安寧，請環資局迅速派員稽查並限期改善。 Re: 有關某火鍋店頂樓疑似違章加蓋情形，請派員現場查察並說明處理情形 過年班機 這個月還會有火砲射擊嗎？ 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 3位鄉長連任成功 縣選委會頒發鄉長當選證書
 
@@ -2658,7 +2658,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -2690,13 +2690,13 @@ ShareThis BEGIN ShareThis END
 
 *2026-12-14*
 
-南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 16 日 農曆冬月初八 li> 第18屆兩馬運動會登場 馬祖90多位選手啟程赴馬尾參賽 ShareThis BEGIN ShareThis END 【本報訊】第18屆兩馬運動會今年移師福建馬尾舉行，馬祖代表隊90多位選手今（14）日上午啟程前往參賽，縣長王忠銘特別前往碼頭送行，為選手加油打氣，祝福代表隊旗開得勝、比賽順利。兩地選手也將透過賽事切磋球技、交流情誼，延續多年來的體育交流傳統。 兩馬體育交流已持續多年，今年邁入第18屆，是馬祖與馬尾之間規模最大的體育交流賽事。本屆比賽共規劃網球、羽球、籃球、桌球、自由車、槌球、路跑等項目，並首度加入匹克球，讓賽事內容更加多元。 陳雪生：北竿機場邊建邊飛、加速核定馬祖大橋、檢討財劃法分配機制 福澳港啟動整體發展規劃 朝「北貨南客」推進 縣長：從鄉親需求出發 施政不能「有做就好」 高馬航線每週3班 縣府：朝全年固定航班努力 高馬航線明年4至9月每週增至3班 縣選委會頒發南竿、北竿、莒光鄉長當選證書 首部馬祖詩歌英譯選粹《我們居住的島嶼》出版 北竿壁山「迎晨曦」 邀全國民眾登高迎接2027 菁英班讀書會分享《高希均回憶錄》 王忠銘勉將和平、幸福價值融入公務服務 兩馬運動會 馬祖代表隊啟程馬尾競技 115年全國語文競賽 連江縣獲佳績 《馬祖閩東語字辭典》即起民俗文物館販售 Re: 對公廁乾淨有不同意見的居民 Re: 工程施工未設隔音與防塵防護設施，且機具噪音嚴重影響周邊住戶安寧，請環資局迅速派員稽查並限期改善。 Re: 有關某火鍋店頂樓疑似違章加蓋情形，請派員現場查察並說明處理情形 過年班機 這個月還會有火砲射擊嗎？ Re: 梅石特約茶室 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 16 日 農曆冬月初八 li> 第18屆兩馬運動會登場 馬祖90多位選手啟程赴馬尾參賽 ShareThis BEGIN ShareThis END 【本報訊】第18屆兩馬運動會今年移師福建馬尾舉行，馬祖代表隊90多位選手今（14）日上午啟程前往參賽，縣長王忠銘特別前往碼頭送行，為選手加油打氣，祝福代表隊旗開得勝、比賽順利。兩地選手也將透過賽事切磋球技、交流情誼，延續多年來的體育交流傳統。 兩馬體育交流已持續多年，今年邁入第18屆，是馬祖與馬尾之間規模最大的體育交流賽事。本屆比賽共規劃網球、羽球、籃球、桌球、自由車、槌球、路跑等項目，並首度加入匹克球，讓賽事內容更加多元。 陳雪生：北竿機場邊建邊飛、加速核定馬祖大橋、檢討財劃法分配機制 福澳港啟動整體發展規劃 朝「北貨南客」推進 縣長：從鄉親需求出發 施政不能「有做就好」 高馬航線每週3班 縣府：朝全年固定航班努力 高馬航線明年4至9月每週增至3班 縣選委會頒發南竿、北竿、莒光鄉長當選證書 首部馬祖詩歌英譯選粹《我們居住的島嶼》出版 北竿壁山「迎晨曦」 邀全國民眾登高迎接2027 菁英班讀書會分享《高希均回憶錄》 王忠銘勉將和平、幸福價值融入公務服務 兩馬運動會 馬祖代表隊啟程馬尾競技 115年全國語文競賽 連江縣獲佳績 《馬祖閩東語字辭典》即起民俗文物館販售 不要只有南竿有油品聯合稽查，四鄉五島都要有 Re: 對公廁乾淨有不同意見的居民 Re: 工程施工未設隔音與防塵防護設施，且機具噪音嚴重影響周邊住戶安寧，請環資局迅速派員稽查並限期改善。 Re: 有關某火鍋店頂樓疑似違章加蓋情形，請派員現場查察並說明處理情形 過年班機 這個月還會有火砲射擊嗎？ 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 南竿雲高: 能見度: 北竿雲高: 能見度:
 
 中華民國 115 年 12 月 16 日 農曆冬月初八
 
-li> 第18屆兩馬運動會登場 馬祖90多位選手啟程赴馬尾參賽 ShareThis BEGIN ShareThis END 【本報訊】第18屆兩馬運動會今年移師福建馬尾舉行，馬祖代表隊90多位選手今（14）日上午啟程前往參賽，縣長王忠銘特別前往碼頭送行，為選手加油打氣，祝福代表隊旗開得勝、比賽順利。兩地選手也將透過賽事切磋球技、交流情誼，延續多年來的體育交流傳統。 兩馬體育交流已持續多年，今年邁入第18屆，是馬祖與馬尾之間規模最大的體育交流賽事。本屆比賽共規劃網球、羽球、籃球、桌球、自由車、槌球、路跑等項目，並首度加入匹克球，讓賽事內容更加多元。 陳雪生：北竿機場邊建邊飛、加速核定馬祖大橋、檢討財劃法分配機制 福澳港啟動整體發展規劃 朝「北貨南客」推進 縣長：從鄉親需求出發 施政不能「有做就好」 高馬航線每週3班 縣府：朝全年固定航班努力 高馬航線明年4至9月每週增至3班 縣選委會頒發南竿、北竿、莒光鄉長當選證書 首部馬祖詩歌英譯選粹《我們居住的島嶼》出版 北竿壁山「迎晨曦」 邀全國民眾登高迎接2027 菁英班讀書會分享《高希均回憶錄》 王忠銘勉將和平、幸福價值融入公務服務 兩馬運動會 馬祖代表隊啟程馬尾競技 115年全國語文競賽 連江縣獲佳績 《馬祖閩東語字辭典》即起民俗文物館販售 Re: 對公廁乾淨有不同意見的居民 Re: 工程施工未設隔音與防塵防護設施，且機具噪音嚴重影響周邊住戶安寧，請環資局迅速派員稽查並限期改善。 Re: 有關某火鍋店頂樓疑似違章加蓋情形，請派員現場查察並說明處理情形 過年班機 這個月還會有火砲射擊嗎？ Re: 梅石特約茶室 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+li> 第18屆兩馬運動會登場 馬祖90多位選手啟程赴馬尾參賽 ShareThis BEGIN ShareThis END 【本報訊】第18屆兩馬運動會今年移師福建馬尾舉行，馬祖代表隊90多位選手今（14）日上午啟程前往參賽，縣長王忠銘特別前往碼頭送行，為選手加油打氣，祝福代表隊旗開得勝、比賽順利。兩地選手也將透過賽事切磋球技、交流情誼，延續多年來的體育交流傳統。 兩馬體育交流已持續多年，今年邁入第18屆，是馬祖與馬尾之間規模最大的體育交流賽事。本屆比賽共規劃網球、羽球、籃球、桌球、自由車、槌球、路跑等項目，並首度加入匹克球，讓賽事內容更加多元。 陳雪生：北竿機場邊建邊飛、加速核定馬祖大橋、檢討財劃法分配機制 福澳港啟動整體發展規劃 朝「北貨南客」推進 縣長：從鄉親需求出發 施政不能「有做就好」 高馬航線每週3班 縣府：朝全年固定航班努力 高馬航線明年4至9月每週增至3班 縣選委會頒發南竿、北竿、莒光鄉長當選證書 首部馬祖詩歌英譯選粹《我們居住的島嶼》出版 北竿壁山「迎晨曦」 邀全國民眾登高迎接2027 菁英班讀書會分享《高希均回憶錄》 王忠銘勉將和平、幸福價值融入公務服務 兩馬運動會 馬祖代表隊啟程馬尾競技 115年全國語文競賽 連江縣獲佳績 《馬祖閩東語字辭典》即起民俗文物館販售 不要只有南竿有油品聯合稽查，四鄉五島都要有 Re: 對公廁乾淨有不同意見的居民 Re: 工程施工未設隔音與防塵防護設施，且機具噪音嚴重影響周邊住戶安寧，請環資局迅速派員稽查並限期改善。 Re: 有關某火鍋店頂樓疑似違章加蓋情形，請派員現場查察並說明處理情形 過年班機 這個月還會有火砲射擊嗎？ 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 第18屆兩馬運動會登場 馬祖90多位選手啟程赴馬尾參賽
 
@@ -2724,7 +2724,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -2786,7 +2786,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -2818,13 +2818,13 @@ ShareThis BEGIN ShareThis END
 
 *2026-12-13｜蔡夢玲*
 
-南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 16 日 農曆冬月初八 li> ShareThis BEGIN ShareThis END 【記者蔡夢玲報導】莒光鄉新一屆當選人領取當選證書！縣長王忠銘13日分別前往東、西莒，親自頒發當選證書予縣議員、鄉民代表及村長當選人，並向各當選人表達祝賀。新一屆地方公職人員將於12月25日正式就職。 陳雪生：北竿機場邊建邊飛、加速核定馬祖大橋、檢討財劃法分配機制 福澳港啟動整體發展規劃 朝「北貨南客」推進 縣長：從鄉親需求出發 施政不能「有做就好」 高馬航線每週3班 縣府：朝全年固定航班努力 高馬航線明年4至9月每週增至3班 縣選委會頒發南竿、北竿、莒光鄉長當選證書 首部馬祖詩歌英譯選粹《我們居住的島嶼》出版 北竿壁山「迎晨曦」 邀全國民眾登高迎接2027 菁英班讀書會分享《高希均回憶錄》 王忠銘勉將和平、幸福價值融入公務服務 兩馬運動會 馬祖代表隊啟程馬尾競技 115年全國語文競賽 連江縣獲佳績 《馬祖閩東語字辭典》即起民俗文物館販售 Re: 對公廁乾淨有不同意見的居民 Re: 工程施工未設隔音與防塵防護設施，且機具噪音嚴重影響周邊住戶安寧，請環資局迅速派員稽查並限期改善。 Re: 有關某火鍋店頂樓疑似違章加蓋情形，請派員現場查察並說明處理情形 過年班機 這個月還會有火砲射擊嗎？ Re: 梅石特約茶室 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 16 日 農曆冬月初八 li> ShareThis BEGIN ShareThis END 【記者蔡夢玲報導】莒光鄉新一屆當選人領取當選證書！縣長王忠銘13日分別前往東、西莒，親自頒發當選證書予縣議員、鄉民代表及村長當選人，並向各當選人表達祝賀。新一屆地方公職人員將於12月25日正式就職。 陳雪生：北竿機場邊建邊飛、加速核定馬祖大橋、檢討財劃法分配機制 福澳港啟動整體發展規劃 朝「北貨南客」推進 縣長：從鄉親需求出發 施政不能「有做就好」 高馬航線每週3班 縣府：朝全年固定航班努力 高馬航線明年4至9月每週增至3班 縣選委會頒發南竿、北竿、莒光鄉長當選證書 首部馬祖詩歌英譯選粹《我們居住的島嶼》出版 北竿壁山「迎晨曦」 邀全國民眾登高迎接2027 菁英班讀書會分享《高希均回憶錄》 王忠銘勉將和平、幸福價值融入公務服務 兩馬運動會 馬祖代表隊啟程馬尾競技 115年全國語文競賽 連江縣獲佳績 《馬祖閩東語字辭典》即起民俗文物館販售 不要只有南竿有油品聯合稽查，四鄉五島都要有 Re: 對公廁乾淨有不同意見的居民 Re: 工程施工未設隔音與防塵防護設施，且機具噪音嚴重影響周邊住戶安寧，請環資局迅速派員稽查並限期改善。 Re: 有關某火鍋店頂樓疑似違章加蓋情形，請派員現場查察並說明處理情形 過年班機 這個月還會有火砲射擊嗎？ 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 南竿雲高: 能見度: 北竿雲高: 能見度:
 
 中華民國 115 年 12 月 16 日 農曆冬月初八
 
-li> ShareThis BEGIN ShareThis END 【記者蔡夢玲報導】莒光鄉新一屆當選人領取當選證書！縣長王忠銘13日分別前往東、西莒，親自頒發當選證書予縣議員、鄉民代表及村長當選人，並向各當選人表達祝賀。新一屆地方公職人員將於12月25日正式就職。 陳雪生：北竿機場邊建邊飛、加速核定馬祖大橋、檢討財劃法分配機制 福澳港啟動整體發展規劃 朝「北貨南客」推進 縣長：從鄉親需求出發 施政不能「有做就好」 高馬航線每週3班 縣府：朝全年固定航班努力 高馬航線明年4至9月每週增至3班 縣選委會頒發南竿、北竿、莒光鄉長當選證書 首部馬祖詩歌英譯選粹《我們居住的島嶼》出版 北竿壁山「迎晨曦」 邀全國民眾登高迎接2027 菁英班讀書會分享《高希均回憶錄》 王忠銘勉將和平、幸福價值融入公務服務 兩馬運動會 馬祖代表隊啟程馬尾競技 115年全國語文競賽 連江縣獲佳績 《馬祖閩東語字辭典》即起民俗文物館販售 Re: 對公廁乾淨有不同意見的居民 Re: 工程施工未設隔音與防塵防護設施，且機具噪音嚴重影響周邊住戶安寧，請環資局迅速派員稽查並限期改善。 Re: 有關某火鍋店頂樓疑似違章加蓋情形，請派員現場查察並說明處理情形 過年班機 這個月還會有火砲射擊嗎？ Re: 梅石特約茶室 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+li> ShareThis BEGIN ShareThis END 【記者蔡夢玲報導】莒光鄉新一屆當選人領取當選證書！縣長王忠銘13日分別前往東、西莒，親自頒發當選證書予縣議員、鄉民代表及村長當選人，並向各當選人表達祝賀。新一屆地方公職人員將於12月25日正式就職。 陳雪生：北竿機場邊建邊飛、加速核定馬祖大橋、檢討財劃法分配機制 福澳港啟動整體發展規劃 朝「北貨南客」推進 縣長：從鄉親需求出發 施政不能「有做就好」 高馬航線每週3班 縣府：朝全年固定航班努力 高馬航線明年4至9月每週增至3班 縣選委會頒發南竿、北竿、莒光鄉長當選證書 首部馬祖詩歌英譯選粹《我們居住的島嶼》出版 北竿壁山「迎晨曦」 邀全國民眾登高迎接2027 菁英班讀書會分享《高希均回憶錄》 王忠銘勉將和平、幸福價值融入公務服務 兩馬運動會 馬祖代表隊啟程馬尾競技 115年全國語文競賽 連江縣獲佳績 《馬祖閩東語字辭典》即起民俗文物館販售 不要只有南竿有油品聯合稽查，四鄉五島都要有 Re: 對公廁乾淨有不同意見的居民 Re: 工程施工未設隔音與防塵防護設施，且機具噪音嚴重影響周邊住戶安寧，請環資局迅速派員稽查並限期改善。 Re: 有關某火鍋店頂樓疑似違章加蓋情形，請派員現場查察並說明處理情形 過年班機 這個月還會有火砲射擊嗎？ 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 ShareThis BEGIN ShareThis END
 
@@ -2848,7 +2848,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -2910,7 +2910,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -2974,7 +2974,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -3034,7 +3034,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -3098,7 +3098,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -3160,7 +3160,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -3238,7 +3238,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -3302,7 +3302,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -3358,7 +3358,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -3390,13 +3390,13 @@ ShareThis BEGIN ShareThis END
 
 *2026-12-09*
 
-南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 16 日 農曆冬月初八 li> 連江縣交通旅遊局-12/10、12/12臨時加班機即時資訊 ShareThis BEGIN ShareThis END 連江縣交通旅遊局-12/10、12/12臨時加班機即時資訊 --------------------------- 12/10、12/12（星期四、六） 06:10松山飛往南竿 07:35南竿飛回松山 松山往返南竿將於今（9）日下午15:00左右開放各通路訂位，歡迎鄉親利用立榮航空全球資訊網、立榮航空APP、7-11 超商ibon，全家FamiPort一次完成訂位購票。訂位中心電話：02-2508-6999。 陳雪生：北竿機場邊建邊飛、加速核定馬祖大橋、檢討財劃法分配機制 福澳港啟動整體發展規劃 朝「北貨南客」推進 縣長：從鄉親需求出發 施政不能「有做就好」 高馬航線每週3班 縣府：朝全年固定航班努力 高馬航線明年4至9月每週增至3班 縣選委會頒發南竿、北竿、莒光鄉長當選證書 首部馬祖詩歌英譯選粹《我們居住的島嶼》出版 北竿壁山「迎晨曦」 邀全國民眾登高迎接2027 菁英班讀書會分享《高希均回憶錄》 王忠銘勉將和平、幸福價值融入公務服務 兩馬運動會 馬祖代表隊啟程馬尾競技 115年全國語文競賽 連江縣獲佳績 《馬祖閩東語字辭典》即起民俗文物館販售 Re: 對公廁乾淨有不同意見的居民 Re: 工程施工未設隔音與防塵防護設施，且機具噪音嚴重影響周邊住戶安寧，請環資局迅速派員稽查並限期改善。 Re: 有關某火鍋店頂樓疑似違章加蓋情形，請派員現場查察並說明處理情形 過年班機 這個月還會有火砲射擊嗎？ Re: 梅石特約茶室 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 16 日 農曆冬月初八 li> 連江縣交通旅遊局-12/10、12/12臨時加班機即時資訊 ShareThis BEGIN ShareThis END 連江縣交通旅遊局-12/10、12/12臨時加班機即時資訊 --------------------------- 12/10、12/12（星期四、六） 06:10松山飛往南竿 07:35南竿飛回松山 松山往返南竿將於今（9）日下午15:00左右開放各通路訂位，歡迎鄉親利用立榮航空全球資訊網、立榮航空APP、7-11 超商ibon，全家FamiPort一次完成訂位購票。訂位中心電話：02-2508-6999。 陳雪生：北竿機場邊建邊飛、加速核定馬祖大橋、檢討財劃法分配機制 福澳港啟動整體發展規劃 朝「北貨南客」推進 縣長：從鄉親需求出發 施政不能「有做就好」 高馬航線每週3班 縣府：朝全年固定航班努力 高馬航線明年4至9月每週增至3班 縣選委會頒發南竿、北竿、莒光鄉長當選證書 首部馬祖詩歌英譯選粹《我們居住的島嶼》出版 北竿壁山「迎晨曦」 邀全國民眾登高迎接2027 菁英班讀書會分享《高希均回憶錄》 王忠銘勉將和平、幸福價值融入公務服務 兩馬運動會 馬祖代表隊啟程馬尾競技 115年全國語文競賽 連江縣獲佳績 《馬祖閩東語字辭典》即起民俗文物館販售 不要只有南竿有油品聯合稽查，四鄉五島都要有 Re: 對公廁乾淨有不同意見的居民 Re: 工程施工未設隔音與防塵防護設施，且機具噪音嚴重影響周邊住戶安寧，請環資局迅速派員稽查並限期改善。 Re: 有關某火鍋店頂樓疑似違章加蓋情形，請派員現場查察並說明處理情形 過年班機 這個月還會有火砲射擊嗎？ 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 南竿雲高: 能見度: 北竿雲高: 能見度:
 
 中華民國 115 年 12 月 16 日 農曆冬月初八
 
-li> 連江縣交通旅遊局-12/10、12/12臨時加班機即時資訊 ShareThis BEGIN ShareThis END 連江縣交通旅遊局-12/10、12/12臨時加班機即時資訊 --------------------------- 12/10、12/12（星期四、六） 06:10松山飛往南竿 07:35南竿飛回松山 松山往返南竿將於今（9）日下午15:00左右開放各通路訂位，歡迎鄉親利用立榮航空全球資訊網、立榮航空APP、7-11 超商ibon，全家FamiPort一次完成訂位購票。訂位中心電話：02-2508-6999。 陳雪生：北竿機場邊建邊飛、加速核定馬祖大橋、檢討財劃法分配機制 福澳港啟動整體發展規劃 朝「北貨南客」推進 縣長：從鄉親需求出發 施政不能「有做就好」 高馬航線每週3班 縣府：朝全年固定航班努力 高馬航線明年4至9月每週增至3班 縣選委會頒發南竿、北竿、莒光鄉長當選證書 首部馬祖詩歌英譯選粹《我們居住的島嶼》出版 北竿壁山「迎晨曦」 邀全國民眾登高迎接2027 菁英班讀書會分享《高希均回憶錄》 王忠銘勉將和平、幸福價值融入公務服務 兩馬運動會 馬祖代表隊啟程馬尾競技 115年全國語文競賽 連江縣獲佳績 《馬祖閩東語字辭典》即起民俗文物館販售 Re: 對公廁乾淨有不同意見的居民 Re: 工程施工未設隔音與防塵防護設施，且機具噪音嚴重影響周邊住戶安寧，請環資局迅速派員稽查並限期改善。 Re: 有關某火鍋店頂樓疑似違章加蓋情形，請派員現場查察並說明處理情形 過年班機 這個月還會有火砲射擊嗎？ Re: 梅石特約茶室 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+li> 連江縣交通旅遊局-12/10、12/12臨時加班機即時資訊 ShareThis BEGIN ShareThis END 連江縣交通旅遊局-12/10、12/12臨時加班機即時資訊 --------------------------- 12/10、12/12（星期四、六） 06:10松山飛往南竿 07:35南竿飛回松山 松山往返南竿將於今（9）日下午15:00左右開放各通路訂位，歡迎鄉親利用立榮航空全球資訊網、立榮航空APP、7-11 超商ibon，全家FamiPort一次完成訂位購票。訂位中心電話：02-2508-6999。 陳雪生：北竿機場邊建邊飛、加速核定馬祖大橋、檢討財劃法分配機制 福澳港啟動整體發展規劃 朝「北貨南客」推進 縣長：從鄉親需求出發 施政不能「有做就好」 高馬航線每週3班 縣府：朝全年固定航班努力 高馬航線明年4至9月每週增至3班 縣選委會頒發南竿、北竿、莒光鄉長當選證書 首部馬祖詩歌英譯選粹《我們居住的島嶼》出版 北竿壁山「迎晨曦」 邀全國民眾登高迎接2027 菁英班讀書會分享《高希均回憶錄》 王忠銘勉將和平、幸福價值融入公務服務 兩馬運動會 馬祖代表隊啟程馬尾競技 115年全國語文競賽 連江縣獲佳績 《馬祖閩東語字辭典》即起民俗文物館販售 不要只有南竿有油品聯合稽查，四鄉五島都要有 Re: 對公廁乾淨有不同意見的居民 Re: 工程施工未設隔音與防塵防護設施，且機具噪音嚴重影響周邊住戶安寧，請環資局迅速派員稽查並限期改善。 Re: 有關某火鍋店頂樓疑似違章加蓋情形，請派員現場查察並說明處理情形 過年班機 這個月還會有火砲射擊嗎？ 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 連江縣交通旅遊局-12/10、12/12臨時加班機即時資訊
 
@@ -3426,7 +3426,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -3458,13 +3458,13 @@ ShareThis BEGIN ShareThis END
 
 *2026-12-08*
 
-南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 16 日 農曆冬月初八 li> 「離島通」今(8日)起試營運 本報網站首頁提供連結服務 ShareThis BEGIN ShareThis END 【本報訊】交通部航港局與交通部民航局共同建置「離島通」平台，將分散的離島交通資訊整合為一站式查詢平台，今(8日)起試營運，民眾無論是返鄉或出遊，都能透過平台查詢航班、船班及相關交通資訊，不必再頻繁切換不同網站，掌握離島交通動態更加便利。本報網站首頁也提供「離島通」連結服務。 陳雪生：北竿機場邊建邊飛、加速核定馬祖大橋、檢討財劃法分配機制 福澳港啟動整體發展規劃 朝「北貨南客」推進 縣長：從鄉親需求出發 施政不能「有做就好」 高馬航線每週3班 縣府：朝全年固定航班努力 高馬航線明年4至9月每週增至3班 縣選委會頒發南竿、北竿、莒光鄉長當選證書 首部馬祖詩歌英譯選粹《我們居住的島嶼》出版 北竿壁山「迎晨曦」 邀全國民眾登高迎接2027 菁英班讀書會分享《高希均回憶錄》 王忠銘勉將和平、幸福價值融入公務服務 兩馬運動會 馬祖代表隊啟程馬尾競技 115年全國語文競賽 連江縣獲佳績 《馬祖閩東語字辭典》即起民俗文物館販售 Re: 對公廁乾淨有不同意見的居民 Re: 工程施工未設隔音與防塵防護設施，且機具噪音嚴重影響周邊住戶安寧，請環資局迅速派員稽查並限期改善。 Re: 有關某火鍋店頂樓疑似違章加蓋情形，請派員現場查察並說明處理情形 過年班機 這個月還會有火砲射擊嗎？ Re: 梅石特約茶室 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 16 日 農曆冬月初八 li> 「離島通」今(8日)起試營運 本報網站首頁提供連結服務 ShareThis BEGIN ShareThis END 【本報訊】交通部航港局與交通部民航局共同建置「離島通」平台，將分散的離島交通資訊整合為一站式查詢平台，今(8日)起試營運，民眾無論是返鄉或出遊，都能透過平台查詢航班、船班及相關交通資訊，不必再頻繁切換不同網站，掌握離島交通動態更加便利。本報網站首頁也提供「離島通」連結服務。 陳雪生：北竿機場邊建邊飛、加速核定馬祖大橋、檢討財劃法分配機制 福澳港啟動整體發展規劃 朝「北貨南客」推進 縣長：從鄉親需求出發 施政不能「有做就好」 高馬航線每週3班 縣府：朝全年固定航班努力 高馬航線明年4至9月每週增至3班 縣選委會頒發南竿、北竿、莒光鄉長當選證書 首部馬祖詩歌英譯選粹《我們居住的島嶼》出版 北竿壁山「迎晨曦」 邀全國民眾登高迎接2027 菁英班讀書會分享《高希均回憶錄》 王忠銘勉將和平、幸福價值融入公務服務 兩馬運動會 馬祖代表隊啟程馬尾競技 115年全國語文競賽 連江縣獲佳績 《馬祖閩東語字辭典》即起民俗文物館販售 不要只有南竿有油品聯合稽查，四鄉五島都要有 Re: 對公廁乾淨有不同意見的居民 Re: 工程施工未設隔音與防塵防護設施，且機具噪音嚴重影響周邊住戶安寧，請環資局迅速派員稽查並限期改善。 Re: 有關某火鍋店頂樓疑似違章加蓋情形，請派員現場查察並說明處理情形 過年班機 這個月還會有火砲射擊嗎？ 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 南竿雲高: 能見度: 北竿雲高: 能見度:
 
 中華民國 115 年 12 月 16 日 農曆冬月初八
 
-li> 「離島通」今(8日)起試營運 本報網站首頁提供連結服務 ShareThis BEGIN ShareThis END 【本報訊】交通部航港局與交通部民航局共同建置「離島通」平台，將分散的離島交通資訊整合為一站式查詢平台，今(8日)起試營運，民眾無論是返鄉或出遊，都能透過平台查詢航班、船班及相關交通資訊，不必再頻繁切換不同網站，掌握離島交通動態更加便利。本報網站首頁也提供「離島通」連結服務。 陳雪生：北竿機場邊建邊飛、加速核定馬祖大橋、檢討財劃法分配機制 福澳港啟動整體發展規劃 朝「北貨南客」推進 縣長：從鄉親需求出發 施政不能「有做就好」 高馬航線每週3班 縣府：朝全年固定航班努力 高馬航線明年4至9月每週增至3班 縣選委會頒發南竿、北竿、莒光鄉長當選證書 首部馬祖詩歌英譯選粹《我們居住的島嶼》出版 北竿壁山「迎晨曦」 邀全國民眾登高迎接2027 菁英班讀書會分享《高希均回憶錄》 王忠銘勉將和平、幸福價值融入公務服務 兩馬運動會 馬祖代表隊啟程馬尾競技 115年全國語文競賽 連江縣獲佳績 《馬祖閩東語字辭典》即起民俗文物館販售 Re: 對公廁乾淨有不同意見的居民 Re: 工程施工未設隔音與防塵防護設施，且機具噪音嚴重影響周邊住戶安寧，請環資局迅速派員稽查並限期改善。 Re: 有關某火鍋店頂樓疑似違章加蓋情形，請派員現場查察並說明處理情形 過年班機 這個月還會有火砲射擊嗎？ Re: 梅石特約茶室 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+li> 「離島通」今(8日)起試營運 本報網站首頁提供連結服務 ShareThis BEGIN ShareThis END 【本報訊】交通部航港局與交通部民航局共同建置「離島通」平台，將分散的離島交通資訊整合為一站式查詢平台，今(8日)起試營運，民眾無論是返鄉或出遊，都能透過平台查詢航班、船班及相關交通資訊，不必再頻繁切換不同網站，掌握離島交通動態更加便利。本報網站首頁也提供「離島通」連結服務。 陳雪生：北竿機場邊建邊飛、加速核定馬祖大橋、檢討財劃法分配機制 福澳港啟動整體發展規劃 朝「北貨南客」推進 縣長：從鄉親需求出發 施政不能「有做就好」 高馬航線每週3班 縣府：朝全年固定航班努力 高馬航線明年4至9月每週增至3班 縣選委會頒發南竿、北竿、莒光鄉長當選證書 首部馬祖詩歌英譯選粹《我們居住的島嶼》出版 北竿壁山「迎晨曦」 邀全國民眾登高迎接2027 菁英班讀書會分享《高希均回憶錄》 王忠銘勉將和平、幸福價值融入公務服務 兩馬運動會 馬祖代表隊啟程馬尾競技 115年全國語文競賽 連江縣獲佳績 《馬祖閩東語字辭典》即起民俗文物館販售 不要只有南竿有油品聯合稽查，四鄉五島都要有 Re: 對公廁乾淨有不同意見的居民 Re: 工程施工未設隔音與防塵防護設施，且機具噪音嚴重影響周邊住戶安寧，請環資局迅速派員稽查並限期改善。 Re: 有關某火鍋店頂樓疑似違章加蓋情形，請派員現場查察並說明處理情形 過年班機 這個月還會有火砲射擊嗎？ 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 「離島通」今(8日)起試營運 本報網站首頁提供連結服務
 
@@ -3490,7 +3490,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -3522,13 +3522,13 @@ ShareThis BEGIN ShareThis END
 
 *2026-12-08*
 
-南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 16 日 農曆冬月初八 li> 天候因素關場 新臺馬輪延至10:30福澳開航 ShareThis BEGIN ShareThis END 【本報訊】因天候影響致南北竿機場目前班機取消，新臺馬輪今(8)天延至10:30南竿福澳港開航。 陳雪生：北竿機場邊建邊飛、加速核定馬祖大橋、檢討財劃法分配機制 福澳港啟動整體發展規劃 朝「北貨南客」推進 縣長：從鄉親需求出發 施政不能「有做就好」 高馬航線每週3班 縣府：朝全年固定航班努力 高馬航線明年4至9月每週增至3班 縣選委會頒發南竿、北竿、莒光鄉長當選證書 首部馬祖詩歌英譯選粹《我們居住的島嶼》出版 北竿壁山「迎晨曦」 邀全國民眾登高迎接2027 菁英班讀書會分享《高希均回憶錄》 王忠銘勉將和平、幸福價值融入公務服務 兩馬運動會 馬祖代表隊啟程馬尾競技 115年全國語文競賽 連江縣獲佳績 《馬祖閩東語字辭典》即起民俗文物館販售 Re: 對公廁乾淨有不同意見的居民 Re: 工程施工未設隔音與防塵防護設施，且機具噪音嚴重影響周邊住戶安寧，請環資局迅速派員稽查並限期改善。 Re: 有關某火鍋店頂樓疑似違章加蓋情形，請派員現場查察並說明處理情形 過年班機 這個月還會有火砲射擊嗎？ Re: 梅石特約茶室 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 16 日 農曆冬月初八 li> 天候因素關場 新臺馬輪延至10:30福澳開航 ShareThis BEGIN ShareThis END 【本報訊】因天候影響致南北竿機場目前班機取消，新臺馬輪今(8)天延至10:30南竿福澳港開航。 陳雪生：北竿機場邊建邊飛、加速核定馬祖大橋、檢討財劃法分配機制 福澳港啟動整體發展規劃 朝「北貨南客」推進 縣長：從鄉親需求出發 施政不能「有做就好」 高馬航線每週3班 縣府：朝全年固定航班努力 高馬航線明年4至9月每週增至3班 縣選委會頒發南竿、北竿、莒光鄉長當選證書 首部馬祖詩歌英譯選粹《我們居住的島嶼》出版 北竿壁山「迎晨曦」 邀全國民眾登高迎接2027 菁英班讀書會分享《高希均回憶錄》 王忠銘勉將和平、幸福價值融入公務服務 兩馬運動會 馬祖代表隊啟程馬尾競技 115年全國語文競賽 連江縣獲佳績 《馬祖閩東語字辭典》即起民俗文物館販售 不要只有南竿有油品聯合稽查，四鄉五島都要有 Re: 對公廁乾淨有不同意見的居民 Re: 工程施工未設隔音與防塵防護設施，且機具噪音嚴重影響周邊住戶安寧，請環資局迅速派員稽查並限期改善。 Re: 有關某火鍋店頂樓疑似違章加蓋情形，請派員現場查察並說明處理情形 過年班機 這個月還會有火砲射擊嗎？ 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 南竿雲高: 能見度: 北竿雲高: 能見度:
 
 中華民國 115 年 12 月 16 日 農曆冬月初八
 
-li> 天候因素關場 新臺馬輪延至10:30福澳開航 ShareThis BEGIN ShareThis END 【本報訊】因天候影響致南北竿機場目前班機取消，新臺馬輪今(8)天延至10:30南竿福澳港開航。 陳雪生：北竿機場邊建邊飛、加速核定馬祖大橋、檢討財劃法分配機制 福澳港啟動整體發展規劃 朝「北貨南客」推進 縣長：從鄉親需求出發 施政不能「有做就好」 高馬航線每週3班 縣府：朝全年固定航班努力 高馬航線明年4至9月每週增至3班 縣選委會頒發南竿、北竿、莒光鄉長當選證書 首部馬祖詩歌英譯選粹《我們居住的島嶼》出版 北竿壁山「迎晨曦」 邀全國民眾登高迎接2027 菁英班讀書會分享《高希均回憶錄》 王忠銘勉將和平、幸福價值融入公務服務 兩馬運動會 馬祖代表隊啟程馬尾競技 115年全國語文競賽 連江縣獲佳績 《馬祖閩東語字辭典》即起民俗文物館販售 Re: 對公廁乾淨有不同意見的居民 Re: 工程施工未設隔音與防塵防護設施，且機具噪音嚴重影響周邊住戶安寧，請環資局迅速派員稽查並限期改善。 Re: 有關某火鍋店頂樓疑似違章加蓋情形，請派員現場查察並說明處理情形 過年班機 這個月還會有火砲射擊嗎？ Re: 梅石特約茶室 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+li> 天候因素關場 新臺馬輪延至10:30福澳開航 ShareThis BEGIN ShareThis END 【本報訊】因天候影響致南北竿機場目前班機取消，新臺馬輪今(8)天延至10:30南竿福澳港開航。 陳雪生：北竿機場邊建邊飛、加速核定馬祖大橋、檢討財劃法分配機制 福澳港啟動整體發展規劃 朝「北貨南客」推進 縣長：從鄉親需求出發 施政不能「有做就好」 高馬航線每週3班 縣府：朝全年固定航班努力 高馬航線明年4至9月每週增至3班 縣選委會頒發南竿、北竿、莒光鄉長當選證書 首部馬祖詩歌英譯選粹《我們居住的島嶼》出版 北竿壁山「迎晨曦」 邀全國民眾登高迎接2027 菁英班讀書會分享《高希均回憶錄》 王忠銘勉將和平、幸福價值融入公務服務 兩馬運動會 馬祖代表隊啟程馬尾競技 115年全國語文競賽 連江縣獲佳績 《馬祖閩東語字辭典》即起民俗文物館販售 不要只有南竿有油品聯合稽查，四鄉五島都要有 Re: 對公廁乾淨有不同意見的居民 Re: 工程施工未設隔音與防塵防護設施，且機具噪音嚴重影響周邊住戶安寧，請環資局迅速派員稽查並限期改善。 Re: 有關某火鍋店頂樓疑似違章加蓋情形，請派員現場查察並說明處理情形 過年班機 這個月還會有火砲射擊嗎？ 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 天候因素關場 新臺馬輪延至10:30福澳開航
 
@@ -3552,7 +3552,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -3630,7 +3630,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -3694,7 +3694,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -3756,7 +3756,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -3818,7 +3818,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -3850,13 +3850,13 @@ ShareThis BEGIN ShareThis END
 
 *2026-12-06*
 
-南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 16 日 農曆冬月初八 li> ShareThis BEGIN ShareThis END 【本報訊】115年特種考試離島地區公務人員考試第一試筆試今（6）日在馬祖高中進入第二天，末節統計應考188人、到考128人、缺考60人，整體到考率68.09%，較首日的69.68%下降1.59個百分點，到考人數減少3人。代理秘書長陳明傑、人事處長陳菁萍上午到試務中心，感謝試務人員的辛勞。 根據試務單位統計，第二天三等考試應考112人，到考70人，缺考42人，到考率62.50%；四等考試應考76人，到考58人，缺考18人，到考率76.32%。 與首日到考情形相比，三等考試由72人減為70人，到考率由64.29%降至62.50%；四等考試由59人減為58人，到考率由77.63%降至76.32%，兩等別到考人數均略為減少。 總計兩天考試考場秩序大致良好，但仍有考生違規部分，5日發生一起應考人於應考時間佩戴電子穿戴裝置事件。依試場紀錄，該裝置為智慧型手錶，依規定該堂考科扣5分處理。 陳雪生：北竿機場邊建邊飛、加速核定馬祖大橋、檢討財劃法分配機制 福澳港啟動整體發展規劃 朝「北貨南客」推進 縣長：從鄉親需求出發 施政不能「有做就好」 高馬航線每週3班 縣府：朝全年固定航班努力 高馬航線明年4至9月每週增至3班 縣選委會頒發南竿、北竿、莒光鄉長當選證書 首部馬祖詩歌英譯選粹《我們居住的島嶼》出版 北竿壁山「迎晨曦」 邀全國民眾登高迎接2027 菁英班讀書會分享《高希均回憶錄》 王忠銘勉將和平、幸福價值融入公務服務 兩馬運動會 馬祖代表隊啟程馬尾競技 115年全國語文競賽 連江縣獲佳績 《馬祖閩東語字辭典》即起民俗文物館販售 Re: 對公廁乾淨有不同意見的居民 Re: 工程施工未設隔音與防塵防護設施，且機具噪音嚴重影響周邊住戶安寧，請環資局迅速派員稽查並限期改善。 Re: 有關某火鍋店頂樓疑似違章加蓋情形，請派員現場查察並說明處理情形 過年班機 這個月還會有火砲射擊嗎？ Re: 梅石特約茶室 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 16 日 農曆冬月初八 li> ShareThis BEGIN ShareThis END 【本報訊】115年特種考試離島地區公務人員考試第一試筆試今（6）日在馬祖高中進入第二天，末節統計應考188人、到考128人、缺考60人，整體到考率68.09%，較首日的69.68%下降1.59個百分點，到考人數減少3人。代理秘書長陳明傑、人事處長陳菁萍上午到試務中心，感謝試務人員的辛勞。 根據試務單位統計，第二天三等考試應考112人，到考70人，缺考42人，到考率62.50%；四等考試應考76人，到考58人，缺考18人，到考率76.32%。 與首日到考情形相比，三等考試由72人減為70人，到考率由64.29%降至62.50%；四等考試由59人減為58人，到考率由77.63%降至76.32%，兩等別到考人數均略為減少。 總計兩天考試考場秩序大致良好，但仍有考生違規部分，5日發生一起應考人於應考時間佩戴電子穿戴裝置事件。依試場紀錄，該裝置為智慧型手錶，依規定該堂考科扣5分處理。 陳雪生：北竿機場邊建邊飛、加速核定馬祖大橋、檢討財劃法分配機制 福澳港啟動整體發展規劃 朝「北貨南客」推進 縣長：從鄉親需求出發 施政不能「有做就好」 高馬航線每週3班 縣府：朝全年固定航班努力 高馬航線明年4至9月每週增至3班 縣選委會頒發南竿、北竿、莒光鄉長當選證書 首部馬祖詩歌英譯選粹《我們居住的島嶼》出版 北竿壁山「迎晨曦」 邀全國民眾登高迎接2027 菁英班讀書會分享《高希均回憶錄》 王忠銘勉將和平、幸福價值融入公務服務 兩馬運動會 馬祖代表隊啟程馬尾競技 115年全國語文競賽 連江縣獲佳績 《馬祖閩東語字辭典》即起民俗文物館販售 不要只有南竿有油品聯合稽查，四鄉五島都要有 Re: 對公廁乾淨有不同意見的居民 Re: 工程施工未設隔音與防塵防護設施，且機具噪音嚴重影響周邊住戶安寧，請環資局迅速派員稽查並限期改善。 Re: 有關某火鍋店頂樓疑似違章加蓋情形，請派員現場查察並說明處理情形 過年班機 這個月還會有火砲射擊嗎？ 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 南竿雲高: 能見度: 北竿雲高: 能見度:
 
 中華民國 115 年 12 月 16 日 農曆冬月初八
 
-li> ShareThis BEGIN ShareThis END 【本報訊】115年特種考試離島地區公務人員考試第一試筆試今（6）日在馬祖高中進入第二天，末節統計應考188人、到考128人、缺考60人，整體到考率68.09%，較首日的69.68%下降1.59個百分點，到考人數減少3人。代理秘書長陳明傑、人事處長陳菁萍上午到試務中心，感謝試務人員的辛勞。 根據試務單位統計，第二天三等考試應考112人，到考70人，缺考42人，到考率62.50%；四等考試應考76人，到考58人，缺考18人，到考率76.32%。 與首日到考情形相比，三等考試由72人減為70人，到考率由64.29%降至62.50%；四等考試由59人減為58人，到考率由77.63%降至76.32%，兩等別到考人數均略為減少。 總計兩天考試考場秩序大致良好，但仍有考生違規部分，5日發生一起應考人於應考時間佩戴電子穿戴裝置事件。依試場紀錄，該裝置為智慧型手錶，依規定該堂考科扣5分處理。 陳雪生：北竿機場邊建邊飛、加速核定馬祖大橋、檢討財劃法分配機制 福澳港啟動整體發展規劃 朝「北貨南客」推進 縣長：從鄉親需求出發 施政不能「有做就好」 高馬航線每週3班 縣府：朝全年固定航班努力 高馬航線明年4至9月每週增至3班 縣選委會頒發南竿、北竿、莒光鄉長當選證書 首部馬祖詩歌英譯選粹《我們居住的島嶼》出版 北竿壁山「迎晨曦」 邀全國民眾登高迎接2027 菁英班讀書會分享《高希均回憶錄》 王忠銘勉將和平、幸福價值融入公務服務 兩馬運動會 馬祖代表隊啟程馬尾競技 115年全國語文競賽 連江縣獲佳績 《馬祖閩東語字辭典》即起民俗文物館販售 Re: 對公廁乾淨有不同意見的居民 Re: 工程施工未設隔音與防塵防護設施，且機具噪音嚴重影響周邊住戶安寧，請環資局迅速派員稽查並限期改善。 Re: 有關某火鍋店頂樓疑似違章加蓋情形，請派員現場查察並說明處理情形 過年班機 這個月還會有火砲射擊嗎？ Re: 梅石特約茶室 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+li> ShareThis BEGIN ShareThis END 【本報訊】115年特種考試離島地區公務人員考試第一試筆試今（6）日在馬祖高中進入第二天，末節統計應考188人、到考128人、缺考60人，整體到考率68.09%，較首日的69.68%下降1.59個百分點，到考人數減少3人。代理秘書長陳明傑、人事處長陳菁萍上午到試務中心，感謝試務人員的辛勞。 根據試務單位統計，第二天三等考試應考112人，到考70人，缺考42人，到考率62.50%；四等考試應考76人，到考58人，缺考18人，到考率76.32%。 與首日到考情形相比，三等考試由72人減為70人，到考率由64.29%降至62.50%；四等考試由59人減為58人，到考率由77.63%降至76.32%，兩等別到考人數均略為減少。 總計兩天考試考場秩序大致良好，但仍有考生違規部分，5日發生一起應考人於應考時間佩戴電子穿戴裝置事件。依試場紀錄，該裝置為智慧型手錶，依規定該堂考科扣5分處理。 陳雪生：北竿機場邊建邊飛、加速核定馬祖大橋、檢討財劃法分配機制 福澳港啟動整體發展規劃 朝「北貨南客」推進 縣長：從鄉親需求出發 施政不能「有做就好」 高馬航線每週3班 縣府：朝全年固定航班努力 高馬航線明年4至9月每週增至3班 縣選委會頒發南竿、北竿、莒光鄉長當選證書 首部馬祖詩歌英譯選粹《我們居住的島嶼》出版 北竿壁山「迎晨曦」 邀全國民眾登高迎接2027 菁英班讀書會分享《高希均回憶錄》 王忠銘勉將和平、幸福價值融入公務服務 兩馬運動會 馬祖代表隊啟程馬尾競技 115年全國語文競賽 連江縣獲佳績 《馬祖閩東語字辭典》即起民俗文物館販售 不要只有南竿有油品聯合稽查，四鄉五島都要有 Re: 對公廁乾淨有不同意見的居民 Re: 工程施工未設隔音與防塵防護設施，且機具噪音嚴重影響周邊住戶安寧，請環資局迅速派員稽查並限期改善。 Re: 有關某火鍋店頂樓疑似違章加蓋情形，請派員現場查察並說明處理情形 過年班機 這個月還會有火砲射擊嗎？ 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 ShareThis BEGIN ShareThis END
 
@@ -3886,7 +3886,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -3950,7 +3950,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -3982,13 +3982,13 @@ ShareThis BEGIN ShareThis END
 
 *2026-12-06*
 
-南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 16 日 農曆冬月初八 li> 今(6)日新台馬輪延後至10:30福澳港開航 ShareThis BEGIN ShareThis END 因天候影響致南北竿機場目前班機取消，新台馬輪延至10:30南竿福澳港開航 陳雪生：北竿機場邊建邊飛、加速核定馬祖大橋、檢討財劃法分配機制 福澳港啟動整體發展規劃 朝「北貨南客」推進 縣長：從鄉親需求出發 施政不能「有做就好」 高馬航線每週3班 縣府：朝全年固定航班努力 高馬航線明年4至9月每週增至3班 縣選委會頒發南竿、北竿、莒光鄉長當選證書 首部馬祖詩歌英譯選粹《我們居住的島嶼》出版 北竿壁山「迎晨曦」 邀全國民眾登高迎接2027 菁英班讀書會分享《高希均回憶錄》 王忠銘勉將和平、幸福價值融入公務服務 兩馬運動會 馬祖代表隊啟程馬尾競技 115年全國語文競賽 連江縣獲佳績 《馬祖閩東語字辭典》即起民俗文物館販售 Re: 對公廁乾淨有不同意見的居民 Re: 工程施工未設隔音與防塵防護設施，且機具噪音嚴重影響周邊住戶安寧，請環資局迅速派員稽查並限期改善。 Re: 有關某火鍋店頂樓疑似違章加蓋情形，請派員現場查察並說明處理情形 過年班機 這個月還會有火砲射擊嗎？ Re: 梅石特約茶室 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 16 日 農曆冬月初八 li> 今(6)日新台馬輪延後至10:30福澳港開航 ShareThis BEGIN ShareThis END 因天候影響致南北竿機場目前班機取消，新台馬輪延至10:30南竿福澳港開航 陳雪生：北竿機場邊建邊飛、加速核定馬祖大橋、檢討財劃法分配機制 福澳港啟動整體發展規劃 朝「北貨南客」推進 縣長：從鄉親需求出發 施政不能「有做就好」 高馬航線每週3班 縣府：朝全年固定航班努力 高馬航線明年4至9月每週增至3班 縣選委會頒發南竿、北竿、莒光鄉長當選證書 首部馬祖詩歌英譯選粹《我們居住的島嶼》出版 北竿壁山「迎晨曦」 邀全國民眾登高迎接2027 菁英班讀書會分享《高希均回憶錄》 王忠銘勉將和平、幸福價值融入公務服務 兩馬運動會 馬祖代表隊啟程馬尾競技 115年全國語文競賽 連江縣獲佳績 《馬祖閩東語字辭典》即起民俗文物館販售 不要只有南竿有油品聯合稽查，四鄉五島都要有 Re: 對公廁乾淨有不同意見的居民 Re: 工程施工未設隔音與防塵防護設施，且機具噪音嚴重影響周邊住戶安寧，請環資局迅速派員稽查並限期改善。 Re: 有關某火鍋店頂樓疑似違章加蓋情形，請派員現場查察並說明處理情形 過年班機 這個月還會有火砲射擊嗎？ 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 南竿雲高: 能見度: 北竿雲高: 能見度:
 
 中華民國 115 年 12 月 16 日 農曆冬月初八
 
-li> 今(6)日新台馬輪延後至10:30福澳港開航 ShareThis BEGIN ShareThis END 因天候影響致南北竿機場目前班機取消，新台馬輪延至10:30南竿福澳港開航 陳雪生：北竿機場邊建邊飛、加速核定馬祖大橋、檢討財劃法分配機制 福澳港啟動整體發展規劃 朝「北貨南客」推進 縣長：從鄉親需求出發 施政不能「有做就好」 高馬航線每週3班 縣府：朝全年固定航班努力 高馬航線明年4至9月每週增至3班 縣選委會頒發南竿、北竿、莒光鄉長當選證書 首部馬祖詩歌英譯選粹《我們居住的島嶼》出版 北竿壁山「迎晨曦」 邀全國民眾登高迎接2027 菁英班讀書會分享《高希均回憶錄》 王忠銘勉將和平、幸福價值融入公務服務 兩馬運動會 馬祖代表隊啟程馬尾競技 115年全國語文競賽 連江縣獲佳績 《馬祖閩東語字辭典》即起民俗文物館販售 Re: 對公廁乾淨有不同意見的居民 Re: 工程施工未設隔音與防塵防護設施，且機具噪音嚴重影響周邊住戶安寧，請環資局迅速派員稽查並限期改善。 Re: 有關某火鍋店頂樓疑似違章加蓋情形，請派員現場查察並說明處理情形 過年班機 這個月還會有火砲射擊嗎？ Re: 梅石特約茶室 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+li> 今(6)日新台馬輪延後至10:30福澳港開航 ShareThis BEGIN ShareThis END 因天候影響致南北竿機場目前班機取消，新台馬輪延至10:30南竿福澳港開航 陳雪生：北竿機場邊建邊飛、加速核定馬祖大橋、檢討財劃法分配機制 福澳港啟動整體發展規劃 朝「北貨南客」推進 縣長：從鄉親需求出發 施政不能「有做就好」 高馬航線每週3班 縣府：朝全年固定航班努力 高馬航線明年4至9月每週增至3班 縣選委會頒發南竿、北竿、莒光鄉長當選證書 首部馬祖詩歌英譯選粹《我們居住的島嶼》出版 北竿壁山「迎晨曦」 邀全國民眾登高迎接2027 菁英班讀書會分享《高希均回憶錄》 王忠銘勉將和平、幸福價值融入公務服務 兩馬運動會 馬祖代表隊啟程馬尾競技 115年全國語文競賽 連江縣獲佳績 《馬祖閩東語字辭典》即起民俗文物館販售 不要只有南竿有油品聯合稽查，四鄉五島都要有 Re: 對公廁乾淨有不同意見的居民 Re: 工程施工未設隔音與防塵防護設施，且機具噪音嚴重影響周邊住戶安寧，請環資局迅速派員稽查並限期改善。 Re: 有關某火鍋店頂樓疑似違章加蓋情形，請派員現場查察並說明處理情形 過年班機 這個月還會有火砲射擊嗎？ 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 今(6)日新台馬輪延後至10:30福澳港開航
 
@@ -4012,7 +4012,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -4044,13 +4044,13 @@ ShareThis BEGIN ShareThis END
 
 *2026-12-05*
 
-南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 16 日 農曆冬月初八 li> 快訊/南北海運12月9日-31日替代開航琅岐船班 即起開放訂位 ShareThis BEGIN ShareThis END 【本報訊】縣府委託南北海運公司執行馬祖-琅岐小三通航線115年12月9日至31日替代航班，由兄妹旅行社負責售票作業，並授權使用馬祖海上交通訂位購票系統，即起開放訂位。 航班資訊如附圖： 陳雪生：北竿機場邊建邊飛、加速核定馬祖大橋、檢討財劃法分配機制 福澳港啟動整體發展規劃 朝「北貨南客」推進 縣長：從鄉親需求出發 施政不能「有做就好」 高馬航線每週3班 縣府：朝全年固定航班努力 高馬航線明年4至9月每週增至3班 縣選委會頒發南竿、北竿、莒光鄉長當選證書 首部馬祖詩歌英譯選粹《我們居住的島嶼》出版 北竿壁山「迎晨曦」 邀全國民眾登高迎接2027 菁英班讀書會分享《高希均回憶錄》 王忠銘勉將和平、幸福價值融入公務服務 兩馬運動會 馬祖代表隊啟程馬尾競技 115年全國語文競賽 連江縣獲佳績 《馬祖閩東語字辭典》即起民俗文物館販售 Re: 對公廁乾淨有不同意見的居民 Re: 工程施工未設隔音與防塵防護設施，且機具噪音嚴重影響周邊住戶安寧，請環資局迅速派員稽查並限期改善。 Re: 有關某火鍋店頂樓疑似違章加蓋情形，請派員現場查察並說明處理情形 過年班機 這個月還會有火砲射擊嗎？ Re: 梅石特約茶室 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 16 日 農曆冬月初八 li> 快訊/南北海運12月9日-31日替代開航琅岐船班 即起開放訂位 ShareThis BEGIN ShareThis END 【本報訊】縣府委託南北海運公司執行馬祖-琅岐小三通航線115年12月9日至31日替代航班，由兄妹旅行社負責售票作業，並授權使用馬祖海上交通訂位購票系統，即起開放訂位。 航班資訊如附圖： 陳雪生：北竿機場邊建邊飛、加速核定馬祖大橋、檢討財劃法分配機制 福澳港啟動整體發展規劃 朝「北貨南客」推進 縣長：從鄉親需求出發 施政不能「有做就好」 高馬航線每週3班 縣府：朝全年固定航班努力 高馬航線明年4至9月每週增至3班 縣選委會頒發南竿、北竿、莒光鄉長當選證書 首部馬祖詩歌英譯選粹《我們居住的島嶼》出版 北竿壁山「迎晨曦」 邀全國民眾登高迎接2027 菁英班讀書會分享《高希均回憶錄》 王忠銘勉將和平、幸福價值融入公務服務 兩馬運動會 馬祖代表隊啟程馬尾競技 115年全國語文競賽 連江縣獲佳績 《馬祖閩東語字辭典》即起民俗文物館販售 不要只有南竿有油品聯合稽查，四鄉五島都要有 Re: 對公廁乾淨有不同意見的居民 Re: 工程施工未設隔音與防塵防護設施，且機具噪音嚴重影響周邊住戶安寧，請環資局迅速派員稽查並限期改善。 Re: 有關某火鍋店頂樓疑似違章加蓋情形，請派員現場查察並說明處理情形 過年班機 這個月還會有火砲射擊嗎？ 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 南竿雲高: 能見度: 北竿雲高: 能見度:
 
 中華民國 115 年 12 月 16 日 農曆冬月初八
 
-li> 快訊/南北海運12月9日-31日替代開航琅岐船班 即起開放訂位 ShareThis BEGIN ShareThis END 【本報訊】縣府委託南北海運公司執行馬祖-琅岐小三通航線115年12月9日至31日替代航班，由兄妹旅行社負責售票作業，並授權使用馬祖海上交通訂位購票系統，即起開放訂位。 航班資訊如附圖： 陳雪生：北竿機場邊建邊飛、加速核定馬祖大橋、檢討財劃法分配機制 福澳港啟動整體發展規劃 朝「北貨南客」推進 縣長：從鄉親需求出發 施政不能「有做就好」 高馬航線每週3班 縣府：朝全年固定航班努力 高馬航線明年4至9月每週增至3班 縣選委會頒發南竿、北竿、莒光鄉長當選證書 首部馬祖詩歌英譯選粹《我們居住的島嶼》出版 北竿壁山「迎晨曦」 邀全國民眾登高迎接2027 菁英班讀書會分享《高希均回憶錄》 王忠銘勉將和平、幸福價值融入公務服務 兩馬運動會 馬祖代表隊啟程馬尾競技 115年全國語文競賽 連江縣獲佳績 《馬祖閩東語字辭典》即起民俗文物館販售 Re: 對公廁乾淨有不同意見的居民 Re: 工程施工未設隔音與防塵防護設施，且機具噪音嚴重影響周邊住戶安寧，請環資局迅速派員稽查並限期改善。 Re: 有關某火鍋店頂樓疑似違章加蓋情形，請派員現場查察並說明處理情形 過年班機 這個月還會有火砲射擊嗎？ Re: 梅石特約茶室 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+li> 快訊/南北海運12月9日-31日替代開航琅岐船班 即起開放訂位 ShareThis BEGIN ShareThis END 【本報訊】縣府委託南北海運公司執行馬祖-琅岐小三通航線115年12月9日至31日替代航班，由兄妹旅行社負責售票作業，並授權使用馬祖海上交通訂位購票系統，即起開放訂位。 航班資訊如附圖： 陳雪生：北竿機場邊建邊飛、加速核定馬祖大橋、檢討財劃法分配機制 福澳港啟動整體發展規劃 朝「北貨南客」推進 縣長：從鄉親需求出發 施政不能「有做就好」 高馬航線每週3班 縣府：朝全年固定航班努力 高馬航線明年4至9月每週增至3班 縣選委會頒發南竿、北竿、莒光鄉長當選證書 首部馬祖詩歌英譯選粹《我們居住的島嶼》出版 北竿壁山「迎晨曦」 邀全國民眾登高迎接2027 菁英班讀書會分享《高希均回憶錄》 王忠銘勉將和平、幸福價值融入公務服務 兩馬運動會 馬祖代表隊啟程馬尾競技 115年全國語文競賽 連江縣獲佳績 《馬祖閩東語字辭典》即起民俗文物館販售 不要只有南竿有油品聯合稽查，四鄉五島都要有 Re: 對公廁乾淨有不同意見的居民 Re: 工程施工未設隔音與防塵防護設施，且機具噪音嚴重影響周邊住戶安寧，請環資局迅速派員稽查並限期改善。 Re: 有關某火鍋店頂樓疑似違章加蓋情形，請派員現場查察並說明處理情形 過年班機 這個月還會有火砲射擊嗎？ 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 快訊/南北海運12月9日-31日替代開航琅岐船班 即起開放訂位
 
@@ -4076,7 +4076,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
@@ -4108,13 +4108,13 @@ ShareThis BEGIN ShareThis END
 
 *2026-12-05｜宋幸儒*
 
-南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 16 日 農曆冬月初八 li> ShareThis BEGIN ShareThis END 【記者宋幸儒報導】釣客樂歪了！西莒傳出大魚捷報，釣友一舉釣獲4尾體型碩大的「白格」（琉球棘鯛），每尾重量都超過3台斤，其中最大一尾更重達4台斤，豐碩漁獲讓釣友直呼過癮。 陳雪生：北竿機場邊建邊飛、加速核定馬祖大橋、檢討財劃法分配機制 福澳港啟動整體發展規劃 朝「北貨南客」推進 縣長：從鄉親需求出發 施政不能「有做就好」 高馬航線每週3班 縣府：朝全年固定航班努力 高馬航線明年4至9月每週增至3班 縣選委會頒發南竿、北竿、莒光鄉長當選證書 首部馬祖詩歌英譯選粹《我們居住的島嶼》出版 北竿壁山「迎晨曦」 邀全國民眾登高迎接2027 菁英班讀書會分享《高希均回憶錄》 王忠銘勉將和平、幸福價值融入公務服務 兩馬運動會 馬祖代表隊啟程馬尾競技 115年全國語文競賽 連江縣獲佳績 《馬祖閩東語字辭典》即起民俗文物館販售 Re: 對公廁乾淨有不同意見的居民 Re: 工程施工未設隔音與防塵防護設施，且機具噪音嚴重影響周邊住戶安寧，請環資局迅速派員稽查並限期改善。 Re: 有關某火鍋店頂樓疑似違章加蓋情形，請派員現場查察並說明處理情形 過年班機 這個月還會有火砲射擊嗎？ Re: 梅石特約茶室 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 16 日 農曆冬月初八 li> ShareThis BEGIN ShareThis END 【記者宋幸儒報導】釣客樂歪了！西莒傳出大魚捷報，釣友一舉釣獲4尾體型碩大的「白格」（琉球棘鯛），每尾重量都超過3台斤，其中最大一尾更重達4台斤，豐碩漁獲讓釣友直呼過癮。 陳雪生：北竿機場邊建邊飛、加速核定馬祖大橋、檢討財劃法分配機制 福澳港啟動整體發展規劃 朝「北貨南客」推進 縣長：從鄉親需求出發 施政不能「有做就好」 高馬航線每週3班 縣府：朝全年固定航班努力 高馬航線明年4至9月每週增至3班 縣選委會頒發南竿、北竿、莒光鄉長當選證書 首部馬祖詩歌英譯選粹《我們居住的島嶼》出版 北竿壁山「迎晨曦」 邀全國民眾登高迎接2027 菁英班讀書會分享《高希均回憶錄》 王忠銘勉將和平、幸福價值融入公務服務 兩馬運動會 馬祖代表隊啟程馬尾競技 115年全國語文競賽 連江縣獲佳績 《馬祖閩東語字辭典》即起民俗文物館販售 不要只有南竿有油品聯合稽查，四鄉五島都要有 Re: 對公廁乾淨有不同意見的居民 Re: 工程施工未設隔音與防塵防護設施，且機具噪音嚴重影響周邊住戶安寧，請環資局迅速派員稽查並限期改善。 Re: 有關某火鍋店頂樓疑似違章加蓋情形，請派員現場查察並說明處理情形 過年班機 這個月還會有火砲射擊嗎？ 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 南竿雲高: 能見度: 北竿雲高: 能見度:
 
 中華民國 115 年 12 月 16 日 農曆冬月初八
 
-li> ShareThis BEGIN ShareThis END 【記者宋幸儒報導】釣客樂歪了！西莒傳出大魚捷報，釣友一舉釣獲4尾體型碩大的「白格」（琉球棘鯛），每尾重量都超過3台斤，其中最大一尾更重達4台斤，豐碩漁獲讓釣友直呼過癮。 陳雪生：北竿機場邊建邊飛、加速核定馬祖大橋、檢討財劃法分配機制 福澳港啟動整體發展規劃 朝「北貨南客」推進 縣長：從鄉親需求出發 施政不能「有做就好」 高馬航線每週3班 縣府：朝全年固定航班努力 高馬航線明年4至9月每週增至3班 縣選委會頒發南竿、北竿、莒光鄉長當選證書 首部馬祖詩歌英譯選粹《我們居住的島嶼》出版 北竿壁山「迎晨曦」 邀全國民眾登高迎接2027 菁英班讀書會分享《高希均回憶錄》 王忠銘勉將和平、幸福價值融入公務服務 兩馬運動會 馬祖代表隊啟程馬尾競技 115年全國語文競賽 連江縣獲佳績 《馬祖閩東語字辭典》即起民俗文物館販售 Re: 對公廁乾淨有不同意見的居民 Re: 工程施工未設隔音與防塵防護設施，且機具噪音嚴重影響周邊住戶安寧，請環資局迅速派員稽查並限期改善。 Re: 有關某火鍋店頂樓疑似違章加蓋情形，請派員現場查察並說明處理情形 過年班機 這個月還會有火砲射擊嗎？ Re: 梅石特約茶室 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+li> ShareThis BEGIN ShareThis END 【記者宋幸儒報導】釣客樂歪了！西莒傳出大魚捷報，釣友一舉釣獲4尾體型碩大的「白格」（琉球棘鯛），每尾重量都超過3台斤，其中最大一尾更重達4台斤，豐碩漁獲讓釣友直呼過癮。 陳雪生：北竿機場邊建邊飛、加速核定馬祖大橋、檢討財劃法分配機制 福澳港啟動整體發展規劃 朝「北貨南客」推進 縣長：從鄉親需求出發 施政不能「有做就好」 高馬航線每週3班 縣府：朝全年固定航班努力 高馬航線明年4至9月每週增至3班 縣選委會頒發南竿、北竿、莒光鄉長當選證書 首部馬祖詩歌英譯選粹《我們居住的島嶼》出版 北竿壁山「迎晨曦」 邀全國民眾登高迎接2027 菁英班讀書會分享《高希均回憶錄》 王忠銘勉將和平、幸福價值融入公務服務 兩馬運動會 馬祖代表隊啟程馬尾競技 115年全國語文競賽 連江縣獲佳績 《馬祖閩東語字辭典》即起民俗文物館販售 不要只有南竿有油品聯合稽查，四鄉五島都要有 Re: 對公廁乾淨有不同意見的居民 Re: 工程施工未設隔音與防塵防護設施，且機具噪音嚴重影響周邊住戶安寧，請環資局迅速派員稽查並限期改善。 Re: 有關某火鍋店頂樓疑似違章加蓋情形，請派員現場查察並說明處理情形 過年班機 這個月還會有火砲射擊嗎？ 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 ShareThis BEGIN ShareThis END
 
@@ -4138,7 +4138,7 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75" alt="疫苗宣導"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75" alt="家庭教育中心"></div><p align="center"><em>家庭教育中心</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75" alt="衛生局-菸害防制法"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 

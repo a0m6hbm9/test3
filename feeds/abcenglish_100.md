@@ -1,3 +1,23 @@
+### Alleged bikie boss accused of having phone in custody gets bail
+
+*2026-12-16 05:04｜Harry Frost*
+
+Magistrate Jane Campbell says she finds it hard to see on what basis the accused is said to be implicated in the criminal group.
+
+標籤：Courts
+
+
+---
+### Inquest hears of 12-hour drug-fuelled party before man found dead in Bali pool
+
+*2026-12-16 04:36｜Jordan Bissell*
+
+The group Byron Haddow was with discovered him unconscious in the deep end of the pool after almost 12 hours of partying.
+
+標籤：Courts
+
+
+---
 ### China sees its chance as Trump disrupts the world order
 
 *2026-12-16 04:03｜John Lyons*
@@ -8,11 +28,11 @@ This week's G20 meeting reveals the stark differences between US President Donal
 
 
 ---
-### Young doctor pleads not guilty to Fremantle manslaughter
+### Young Perth doctor denies manslaughter after night out ended in man's death
 
 *2026-12-16 04:00｜Samantha Goerling*
 
-Christian Jack Joseph denies killing a 63-year-old man who he allegedly pinned to the ground and placed in a chokehold after a night out in Fremantle.
+Christian Jack Joseph pleads not guilty to killing a 63-year-old man who he allegedly pinned to the ground and placed in a chokehold after a night out in Fremantle.
 
 標籤：Crime
 
@@ -88,7 +108,7 @@ A Tasmanian council has temporarily closed a public pool after parents complaine
 
 
 ---
-### Man re-arrested over boat crash that killed wife and AFL player's mother
+### New charges laid over boat crash that killed wife, AFL player's mother
 
 *2026-12-16 02:16*
 
@@ -104,7 +124,7 @@ A man who allegedly skippered a boat that crashed and killed his wife and her fr
 
 Disgraced AFL great Nicky Winmar has been found guilty of strangling his ex-girlfriend during a drunken rage in a Docklands hotel last year.
 
-標籤：Courts、Assault、Domestic Violence
+標籤：Courts、Assault、Domestic Violence、AFL
 
 
 ---
@@ -142,13 +162,13 @@ Tassal confirms it will not farm fish at its salmon pens at Okehampton Bay on Ta
 
 *2026-12-16 01:43｜Shannon Pearce*
 
-Adelaide Oval will take over management of the North Adelaide Golf Course and receive $103 million to deliver a new two-storey clubhouse and driving range.
+Adelaide Oval will take over management of the North Adelaide Golf Course, a move Adelaide's Lord Mayor says is "bitterly disappointing" and turns the space into a "profit-driven enterprise".
 
 標籤：Urban Development and Planning、Golf、State and Territory Government
 
 
 ---
-### Police seize 400kg of cocaine found stowed in walls of a cargo ship
+### More than 400kg of cocaine with $50m street value seized from cargo ship
 
 *2026-12-16 01:37*
 
@@ -225,23 +245,3 @@ Independent grocer advocates are renewing calls for Australia's supermarket duop
 A fossilised lower jaw bone, suspected to be from a saltwater crocodile, is estimated to be between 800,000 and 400,000 years old.
 
 標籤：Fossils、Science and Technology、Environment、Reptiles、Evolution、Nature、Animals、Conservation、Science、Palaeontology
-
-
----
-### PM hopeful of AI guardrails as Trump and Xi meet
-
-*2026-12-16 00:08｜Jane Norman*
-
-US President Donald Trump says he is open to AI guardrails, provided Chinese President Xi Jinping agrees to them too.
-
-標籤：World Politics
-
-
----
-### Fishermen 'had to fight for their lives' after boat dashed against cliff
-
-*2026-12-16 00:04｜Monty Jacka*
-
-Two commercial cray fishermen had to "fight for their lives" after their boat suffered mechanical problems and was dashed against a cliff.
-
-標籤：Marine Incidents

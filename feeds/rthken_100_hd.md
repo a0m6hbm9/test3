@@ -1,3 +1,23 @@
+### Maintain strategic stability in US-China ties: Xi
+
+*2026-12-16 12:57｜Tony Sabine*
+
+added by RTHK
+
+Maintain strategic stability in US-China ties: Xi
+
+2026-12-16 HKT 12:57
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881740_1_20261216124849.jpg?w=1200&ssl=1&quality=75" alt="President Xi Jinping and US President Donald Trump pose for photos as they arrive for a dinner at the conclusion of the G20 summit. Photo: Reuters"></div>
+
+President Xi Jinping and US President Donald Trump pose for photos as they arrive for a dinner at the conclusion of the G20 summit. Photo: Reuters
+
+President Xi Jinping said China and the United States should remain committed to their constructive relationship of strategic stability. "The two should respect each others' core interests and major concerns," Xinhua cited Xi as saying. Xi made the remarks at the dinner hosted by US President Donald Trump in Miami, which was held on Tuesday evening at the end of the G20 leaders' summit. Additionally, China and the United States agreed to "cooperate in the chip sector to achieve mutual benefit and win-win outcomes," Xinhua said after talks between Xi and Trump. Trump added that the US was willing to export more chips to China. In his meeting with Trump, Xi also discussed Japan and the Korean peninsula. Trump also called Xi a "great leader" as he addressed his G20 guest, according to state media. (Xinhua/agencies)
+
+Edited by Altis Wong
+
+
+---
 ### Thailand bids grand farewell to late queen mother
 
 *2026-12-16 11:52*
@@ -1941,21 +1961,3 @@ Brands and products expo opens with 'rich rewards' vow
 2026-12-12 HKT 15:54
 
 Crowds gathered at Victoria Park on Saturday for the opening of the annual Hong Kong Brands and Products Expo, a 24-day event featuring 11 themed zones and more than 900 booths. Organised by the Chinese Manufacturers’ Association of Hong Kong, this year’s expo includes zones dedicated to ginseng, dried seafood and soup packs; beauty and healthcare; and living and household goods. The first day featured the expo’s diamond jubilee lucky bag promotion, with limited HK$1 lucky bags – including abalone, lingzhi or hairy crab sets – going on sale in small quantities on a first-come, first-served basis. Among those waiting was a visitor, Wan, who said she had been queuing since Friday night in the hope of snagging one of the limited HK$1 lucky bags. "I only brought a small cart so I won't be able to buy too much," she said. Another visitor, Hung, said he arrived around 7am just for fun to see whether he could grab a lucky bag. "I also want to buy a gas water heater. It is the Brands and Products Expo so I decided to check it out," he said. "I checked the prices and it should be about HK$10,000." Speaking at the opening ceremony, association president Wingco Lo said exhibitors had prepared a wide range of discounts and special offers. "To give back to the public, exhibitors have prepared massive discounts and offers this year, and organisers have arranged rich rewards worth more than HK$4 million in total, using real offers to thank everyone for their support over the years," he said. Lo added that this year’s expo also introduces new technology, including three artificial intelligence robots that will interact with visitors. Chief Executive John Lee also officiated at the opening ceremony and later visited the stalls, buying more than HK$3,400 worth of goods. Lee said he had purchased items including noodles, dried shiitake mushrooms and meatballs at his wife’s request. He described his shopping trip as fruitful and said the expo marked the beginning of a series of festive events in the city, including WinterFest and the New Year countdown show. The expo is open daily from 11am to 9pm, with the final day on January 4 closing an hour earlier at 8pm.
-
-
----
-### Celtics down Spurs to deny Wemby yet another NBA Cup
-
-*2026-12-12 15:28*
-
-added by RTHK
-
-Celtics down Spurs to deny Wemby yet another NBA Cup
-
-2026-12-12 HKT 15:28
-
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881268_1_20261212132916.jpg?w=1200&ssl=1&quality=75" alt="The Boston Celtics celebrate the win over the San Antonio Spurs in Indianapolis. Photo: Imagn Images via Reuters"></div>
-
-The Boston Celtics celebrate the win over the San Antonio Spurs in Indianapolis. Photo: Imagn Images via Reuters
-
-Paul George scored 22 points to spark the Boston Celtics over San Antonio 94-84 in the NBA Cup final, delivering Spurs superstar Victor Wembanyama another heartbreaking defeat. George scored 15 points in the fourth quarter to deny a Spurs fightback while Derrick White added 19 and Boston's defensive work shined at Hinkle Fieldhouse in Indianapolis on Friday. Boston's Jayson Tatum, who was named the cup's most valuable player, added 14 points, 18 rebounds and seven assists while reserve Baylor Scheierman contributed 14 points and 10 rebounds for the Celtics. "It's just a unique opportunity," Tatum said. "We talk all the time about trying to simulate a playoff atmosphere, trick your mind in December to get ready for April, May and June, and that's what we did." Each Celtics player received US$604,985 in prize money plus early season bragging rights in the fight to June's NBA Finals. "What separated the guys was their competitive character and connection," Celtics coach Joe Mazzulla said. "They take great ownership. They care about the details. They care about each other." It was the third consecutive championship game loss for French star Wembanyama. The versatile 2.24-metre centre and the Spurs lost last year's NBA Cup final and last season's NBA Finals to New York. Wembanyama scored 30 points on 12-of-22 shooting but hit only 2-of-9 from three-point range. He also added 14 rebounds in a losing cause and said the Spurs learned "a lot" from the loss. "They shot 35 percent from the field. Neither team shot well. Or both teams guarded well maybe. "But they got 17 offensive rebounds and we got five. They had 19 more shots than us and against a team that plays good basketball like them, that won't go. That won't cut it." (AFP)

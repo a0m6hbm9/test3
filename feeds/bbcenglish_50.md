@@ -16,17 +16,9 @@ The Times has reported details of a memo sent to Prime Minister Andy Burnham by 
 ---
 ### Trump closes G20 summit saying Putin wants a deal, but Zelensky does not
 
-*2026-12-16 02:34*
+*2026-12-16 04:49*
 
 The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation.
-
-
----
-### Mother of Henry Nowak's killer to be deported on 9 January
-
-*2026-12-15 17:34*
-
-Kiran Kaur, the mother of Vickrum Digwa, has been told she will be deported on 9 January.
 
 
 ---
@@ -38,14 +30,6 @@ The US president is expected to sit for his deposition from 19 January after law
 
 
 ---
-### Watch: Crowds cross border in major Ukraine-Russia prisoner swap
-
-*2026-12-15 17:42*
-
-Around 1,000 prisoners were exchanged on Tuesday, with more expected in coming days.
-
-
----
 ### US immigration agent charged with murder over Alex Pretti shooting
 
 *2026-12-16 00:07*
@@ -54,11 +38,11 @@ Border Patrol agent Jesus Ochoa faces two counts of murder over the killing of P
 
 
 ---
-### Windsor Castle hosts silent disco as King seeks 'hand of friendship' for the lonely
+### Watch: Crowds cross border in major Ukraine-Russia prisoner swap
 
-*2026-12-15 19:11*
+*2026-12-15 17:42*
 
-King Charles says too many people will feel isolated and lonely at Christmas.
+Around 1,000 prisoners were exchanged on Tuesday, with more expected in coming days.
 
 
 ---
@@ -70,11 +54,27 @@ If the trial gets the go-ahead it could be an important step towards the wider u
 
 
 ---
+### Harry and Meghan share Christmas card with Archie and Lilibet at their home
+
+*2026-12-15 22:01*
+
+The couple's wedding photographer Chris Allerton took the Christmas picture at their new UK home.
+
+
+---
 ### Point at which humans can no longer keep pace with AI has begun, Anthropic says
 
 *2026-12-15 18:02*
 
 Co-founder Jack Clark says the so-called "singularity" - which has long been predicted by leading figures in AI - is under way.
+
+
+---
+### Mother of Henry Nowak's killer to be deported on 9 January
+
+*2026-12-15 17:34*
+
+Kiran Kaur, the mother of Vickrum Digwa, has been told she will be deported on 9 January.
 
 
 ---
@@ -150,11 +150,11 @@ The museum that houses the Italian Renaissance masterpiece will increase daily a
 
 
 ---
-### Harry and Meghan share Christmas card with Archie and Lilibet at their home
+### Windsor Castle hosts silent disco as King seeks 'hand of friendship' for the lonely
 
-*2026-12-15 22:01*
+*2026-12-15 19:11*
 
-The couple's wedding photographer Chris Allerton took the Christmas picture at their new UK home.
+King Charles says too many people will feel isolated and lonely at Christmas.
 
 
 ---

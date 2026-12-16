@@ -60,7 +60,7 @@
 ---
 ### 移工政策傳言動態
 
-*2026-12-15 06:38｜更新：2026-12-15 09:45｜spring*
+*2026-12-15 06:38｜更新：2026-12-16 04:08｜spring*
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F157640_2.png&q=75"></div>
 
@@ -189,6 +189,10 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F4452-7.jpg&q=75"></div>
 
 檢舉逃逸移工須附上具體違法事項，網傳檢舉一人可賺最高7萬，是錯誤訊息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F4453-1.jpg&q=75"></div>
+
+移工獲永久居留有高門檻，即便取得也不能投票，網傳「洗人口」推論過於簡化
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F08%2F4272-1.jpg&q=75"></div>
 

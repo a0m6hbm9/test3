@@ -1,28 +1,26 @@
-### Second SDF member also injured after 'private training'
-
-*2026-12-16 10:40*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261216de92227_E0000279668_L.jpg&q=75"></div>
-
-Investigative sources say numerous wounds were also found on another Japan Self-Defense Forces member who took part in what was described as a "private training" along with the person who died.
-
-The defense ministry and police are investigating the training session in September on a mountain in Matsumoto City in Nagano Prefecture, central Japan. The 25-year-old male second lieutenant who died had numerous wounds apparently from being beaten with a bamboo sword and being whipped.
-
-Investigators are said to have found apparent whipping scars also on the body of the other trainee. He told the defense ministry that he had never met the deceased lieutenant before the training. The person reportedly said, "I feel sorry for the family of the deceased personnel."
-
-The training was organized by a company president who is a former Self-Defense Forces member. Four active SDF personnel took part as "instructors." Investigators are looking into more details of the incident, including interviewing the trainee.
-
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
-
-
----
 ### Trump, Xi start 4th US-China summit this year
 
 *2026-12-16 08:39*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261216de92211_E0000269919_L.jpg&q=75"></div>
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/logo-world_rect.svg" alt="Image 1: NHK WORLD-JAPAN"></div><p align="center"><em>Image 1: NHK WORLD-JAPAN</em></p>
 
-Trump, Xi start 4th US-China summit this year
+Search News
+
+Languages
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261216de92211_E0000269919_L.jpg?w=800&ssl=1&quality=75" alt="Image 10: Trump, Xi start 4th US-China summit this year"></div><p align="center"><em>Image 10: Trump, Xi start 4th US-China summit this year</em></p>
+
+5 hours ago
+
+* Copy link;) ;) * ;) * ;) * ;)
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_share.svg"></div>
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_facebook.svg"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fcommon%2Fimages%2Fx.png&q=75"></div>
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_line.svg"></div>
 
 US President Donald Trump and Chinese President Xi Jinping are having a dinner meeting in the southern US state of Florida on Tuesday evening.
 
@@ -30,7 +28,37 @@ This is the fourth in-person summit between the two leaders this year.
 
 Attention is focused on what they are discussing about the economy, security and other issues as the two countries seek to stabilize their relations.
 
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+* #World
+
+Information
+
+* NHK WORLD-JAPAN Press Kit for FY 2026 released * [International Public Service Media Reaffirm Their Role at the Tokyo meeting, Hosted by NHK WORLD-JAPAN[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/20260424_dg8_tokyo_2026_press_release.pdf) * [Accessibility features on the NHK WORLD-JAPAN website[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/accessibility_features_on_the_nhk_world_japan_website_20251023.pdf) * [Termination of NHK WORLD-JAPAN Verification Cards[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/trmination_of_nhk_world_japan_verification_cards_20250217.pdf) * Japan Life Guide – Make Life in Japan More Enjoyable!
+
+Apps
+
+*
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/logo_world.svg" alt="Image 24: NHK WORLD JAPAN"></div><p align="center"><em>Image 24: NHK WORLD JAPAN</em></p>
+
+Podcasts
+
+*
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/icon-podcast.svg" alt="Image 25: Podcast"></div><p align="center"><em>Image 25: Podcast</em></p>
+
+Follow Us
+
+*You will leave the NHK WORLD-JAPAN website
+
+NHK (Japan Broadcasting Corporation) Japan's only public media organization
+
+* Use of our service is subject to the Terms of Use * Privacy (For Users outside EEA & UK) * Privacy (For Users in EEA & UK) * Cookie * About NHK WORLD-JAPAN * About NHK * Contact Us * FAQ * For Users Living in Japan
+
+Copyright NHK (Japan Broadcasting Corporation) All rights reserved.
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/gf_nhk_logo_gray.svg" alt="Image 31: NHK"></div><p align="center"><em>Image 31: NHK</em></p>
+
+Our site uses cookies and other technologies to give you the best possible experience. By using this site you are consenting to their use and accept our policies. Learn more...
 
 
 ---
@@ -38,7 +66,25 @@ Attention is focused on what they are discussing about the economy, security and
 
 *2026-12-16 09:05*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261216de92210_E0000279560_L.jpg&q=75"></div>
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/logo-world_rect.svg" alt="Image 1: NHK WORLD-JAPAN"></div><p align="center"><em>Image 1: NHK WORLD-JAPAN</em></p>
+
+Search News
+
+Languages
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/common/images/player_space_1280x720.png?w=800&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+
+5 hours ago
+
+* Copy link;) ;) * ;) * ;) * ;)
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_share.svg"></div>
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_facebook.svg"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fcommon%2Fimages%2Fx.png&q=75"></div>
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_line.svg"></div>
 
 World leaders wrapped up a Group of 20 summit on Tuesday at US President Donald Trump's golf resort in Florida. Trump is set to host a dinner with Chinese President Xi Jinping.
 
@@ -62,15 +108,43 @@ He said, "Because the two leaders met with each other so frequently, it had a di
 
 At the dinner, Trump and Xi are expected to discuss whether to extend a trade truce that is set to expire next month. They are also believed to have AI development on the agenda.
 
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+* #World
+
+Information
+
+* NHK WORLD-JAPAN Press Kit for FY 2026 released * [International Public Service Media Reaffirm Their Role at the Tokyo meeting, Hosted by NHK WORLD-JAPAN[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/20260424_dg8_tokyo_2026_press_release.pdf) * [Accessibility features on the NHK WORLD-JAPAN website[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/accessibility_features_on_the_nhk_world_japan_website_20251023.pdf) * [Termination of NHK WORLD-JAPAN Verification Cards[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/trmination_of_nhk_world_japan_verification_cards_20250217.pdf) * Japan Life Guide – Make Life in Japan More Enjoyable!
+
+Apps
+
+*
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/logo_world.svg" alt="Image 24: NHK WORLD JAPAN"></div><p align="center"><em>Image 24: NHK WORLD JAPAN</em></p>
+
+Podcasts
+
+*
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/icon-podcast.svg" alt="Image 25: Podcast"></div><p align="center"><em>Image 25: Podcast</em></p>
+
+Follow Us
+
+*You will leave the NHK WORLD-JAPAN website
+
+NHK (Japan Broadcasting Corporation) Japan's only public media organization
+
+* Use of our service is subject to the Terms of Use * Privacy (For Users outside EEA & UK) * Privacy (For Users in EEA & UK) * Cookie * About NHK WORLD-JAPAN * About NHK * Contact Us * FAQ * For Users Living in Japan
+
+Copyright NHK (Japan Broadcasting Corporation) All rights reserved.
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/gf_nhk_logo_gray.svg" alt="Image 31: NHK"></div><p align="center"><em>Image 31: NHK</em></p>
+
+Our site uses cookies and other technologies to give you the best possible experience. By using this site you are consenting to their use and accept our policies. Learn more...
 
 
 ---
 ### Reuters: Nvidia pauses AI chip shipments to China
 
 *2026-12-16 08:00*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261216de92188_E0000260587_L.jpg&q=75"></div>
 
 Reuters news agency says US semiconductor giant Nvidia has suspended shipments of several AI chips permitted for export to Chinese customers.
 
@@ -86,15 +160,11 @@ The United States is stepping up export controls amid speculation that Nvidia's 
 
 Last month, the US Department of Commerce announced a new rule requiring firms to obtain licenses when exporting high-performance chips to countries deemed diversion risks.
 
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
-
 
 ---
 ### Venezuela pardons over 1,000 held for political acts
 
 *2026-12-16 07:52*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261216de92187_E0000279299_L.jpg&q=75"></div>
 
 Venezuela has started releasing more people detained over political acts after the country's interim President Delcy Rodriguez announced mass pardons.
 
@@ -110,37 +180,33 @@ Rodriguez has been in power since US forces conducted a military operation in Ja
 
 Her interim government earlier released political prisoners partly because of pressure from US President Donald Trump.
 
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
-
-
----
-### Russia, Ukraine swap 500 POWs each
-
-*2026-12-16 07:48*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261216de92202_E0000279303_L.jpg&q=75"></div>
-
-Russia and Ukraine have exchanged 500 prisoners of war each. The development comes after US President Donald Trump brokered a large-scale swap between the two sides.
-
-The Russian defense ministry said in a social media post on Tuesday that 500 Russian soldiers have been returned from areas controlled by Ukraine. The ministry said 500 Ukrainian troops were handed over in exchange.
-
-Also on Tuesday, Ukraine's President Volodymyr Zelenskyy wrote on social media about the return of 500 Ukrainians. He described the move as "The first stage of a large-scale prisoner exchange." He thanked the United States for its mediation.
-
-Trump said on Friday that the two countries had finalized an agreement brokered by the US to exchange 1,702 prisoners from each side.
-
-European and other leaders pressed Russian President Vladimir Putin to bring about a permanent ceasefire at the recent Group of 20 summit. But Putin, who attended the meeting online, remained reluctant.
-
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
-
 
 ---
 ### Russia announces Christmas, New Year truces with Ukraine
 
 *2026-12-15 22:26*
 
-Russia's defense ministry has announced it will pause fighting with Ukraine over the upcoming Christmas and New Year holidays.
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/logo-world_rect.svg" alt="Image 1: NHK WORLD-JAPAN"></div><p align="center"><em>Image 1: NHK WORLD-JAPAN</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261215de92013_E0000276627_L.jpg&q=75"></div>
+Search News
+
+Languages
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/common/images/player_space_1280x720.png?w=800&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+
+12 hours ago
+
+* Copy link;) ;) * ;) * ;) * ;)
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_share.svg"></div>
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_facebook.svg"></div>
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/common/images/x.png?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_line.svg"></div>
+
+Russia's defense ministry has announced it will pause fighting with Ukraine over the upcoming Christmas and New Year holidays.
 
 It said on Monday that a ceasefire will be observed over three 48-hour windows, beginning on December 24 for Catholic Christmas, December 31 to mark the New Year, and January 6 for Orthodox Christmas.
 
@@ -154,31 +220,37 @@ The temporary pauses to hostilities are the result of an agreement reached by US
 
 Zelenskyy said in a video address on Monday that "it is very important that all of this works out." He also said, "We would like to avoid having to return to war after this ceasefire," but that "Russia must have the same desire."
 
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+* #World
 
+Information
 
----
-### Foreigners boosting population in Japanese municipalities
+* NHK WORLD-JAPAN Press Kit for FY 2026 released * [International Public Service Media Reaffirm Their Role at the Tokyo meeting, Hosted by NHK WORLD-JAPAN[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/20260424_dg8_tokyo_2026_press_release.pdf) * [Accessibility features on the NHK WORLD-JAPAN website[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/accessibility_features_on_the_nhk_world_japan_website_20251023.pdf) * [Termination of NHK WORLD-JAPAN Verification Cards[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/trmination_of_nhk_world_japan_verification_cards_20250217.pdf) * Japan Life Guide – Make Life in Japan More Enjoyable!
 
-*2026-12-15 21:51*
+Apps
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261215de92145_E0000279226_L.jpg&q=75"></div>
+*
 
-NHK has learned that about half of the municipalities in Japan whose population grew from last year saw an increase in the number of foreign residents, while the number of Japanese residents declined.
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/logo_world.svg" alt="Image 24: NHK WORLD JAPAN"></div><p align="center"><em>Image 24: NHK WORLD JAPAN</em></p>
 
-NHK compared and analyzed population changes from 2025 to 2026 in some 1,700 municipalities nationwide, including Tokyo's 23 wards, based on data from the Basic Resident Register as of January 1. The register is compiled every year by the internal affairs ministry.
+Podcasts
 
-The total population grew in 186 municipalities. In about half of them, or 92 municipalities, Japanese residents decreased but foreign residents increased, resulting in overall growth.
+*
 
-The trend is most conspicuous in Tokyo, where 14 municipalities, including Edogawa, Katsushika, Nakano and Shinjuku wards, are among the 92. Osaka City and Nagoya City exhibited similar trends.
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/icon-podcast.svg" alt="Image 25: Podcast"></div><p align="center"><em>Image 25: Podcast</em></p>
 
-Korekawa Yu of the National Institute of Population and Social Security Research points to the positive aspects, such as foreigners supporting community life and economic activities. He says some foreigners are actively contributing to society by joining fire brigades or working as volunteers.
+Follow Us
 
-Korekawa adds that whenever there are more new residents, be they foreign or Japanese, problems will arise.
+*You will leave the NHK WORLD-JAPAN website
 
-He says the government should support municipalities in order to promote their coexistence.
+NHK (Japan Broadcasting Corporation) Japan's only public media organization
 
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+* Use of our service is subject to the Terms of Use * Privacy (For Users outside EEA & UK) * Privacy (For Users in EEA & UK) * Cookie * About NHK WORLD-JAPAN * About NHK * Contact Us * FAQ * For Users Living in Japan
+
+Copyright NHK (Japan Broadcasting Corporation) All rights reserved.
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/gf_nhk_logo_gray.svg" alt="Image 31: NHK"></div><p align="center"><em>Image 31: NHK</em></p>
+
+Our site uses cookies and other technologies to give you the best possible experience. By using this site you are consenting to their use and accept our policies. Learn more...
 
 
 ---
@@ -194,7 +266,7 @@ Languages
 
 <div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/common/images/player_space_1280x720.png?w=800&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
-15 hours ago
+17 hours ago
 
 * Copy link;) ;) * ;) * ;) * ;)
 
@@ -252,29 +324,35 @@ Our site uses cookies and other technologies to give you the best possible exper
 
 
 ---
+### Foreigners boosting population in Japanese municipalities
+
+*2026-12-15 21:51*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261215de92145_E0000279226_L.jpg&q=75"></div>
+
+NHK has learned that about half of the municipalities in Japan whose population grew from last year saw an increase in the number of foreign residents, while the number of Japanese residents declined.
+
+NHK compared and analyzed population changes from 2025 to 2026 in some 1,700 municipalities nationwide, including Tokyo's 23 wards, based on data from the Basic Resident Register as of January 1. The register is compiled every year by the internal affairs ministry.
+
+The total population grew in 186 municipalities. In about half of them, or 92 municipalities, Japanese residents decreased but foreign residents increased, resulting in overall growth.
+
+The trend is most conspicuous in Tokyo, where 14 municipalities, including Edogawa, Katsushika, Nakano and Shinjuku wards, are among the 92. Osaka City and Nagoya City exhibited similar trends.
+
+Korekawa Yu of the National Institute of Population and Social Security Research points to the positive aspects, such as foreigners supporting community life and economic activities. He says some foreigners are actively contributing to society by joining fire brigades or working as volunteers.
+
+Korekawa adds that whenever there are more new residents, be they foreign or Japanese, problems will arise.
+
+He says the government should support municipalities in order to promote their coexistence.
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
+
+---
 ### 'Storm' chosen as Japan's kanji of the year
 
 *2026-12-15 07:53*
 
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/logo-world_rect.svg" alt="Image 1: NHK WORLD-JAPAN"></div><p align="center"><em>Image 1: NHK WORLD-JAPAN</em></p>
-
-Search News
-
-Languages
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261215de91567_E0000275005_L.jpg&q=75" alt="Image 10: 'Storm' chosen as Japan's kanji of the year"></div><p align="center"><em>Image 10: &#x27;Storm&#x27; chosen as Japan&#x27;s kanji of the year</em></p>
-
-Monday, Dec. 14, 14:53
-
-* Copy link;) ;) * ;) * ;) * ;)
-
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_share.svg"></div>
-
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_facebook.svg"></div>
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/common/images/x.png?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_line.svg"></div>
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261215de91567_E0000275005_L.jpg?w=800&ssl=1&quality=75"></div>
 
 People in Japan have chosen the Chinese character for "storm" as the kanji that best represents 2026.
 
@@ -287,6 +365,46 @@ The poll received 218,570 votes between October 15 and December 9. "Arashi" garn
 The association cited both literal and figurative storms as reasons for the selection. It pointed to typhoons and other natural disasters, as well as social challenges such as rising food prices and cyberattacks.
 
 It also referenced the pop group Arashi, which brought its activities to a close this year.
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
+
+---
+### Tokyo court hands death sentence to 'Luffy' ringleader
+
+*2026-12-14 16:17*
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/logo-world_rect.svg" alt="Image 1: NHK WORLD-JAPAN"></div><p align="center"><em>Image 1: NHK WORLD-JAPAN</em></p>
+
+Search News
+
+Languages
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/common/images/player_space_1280x720.png?w=800&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+
+Sunday, Dec. 13, 23:17
+
+* Copy link;) ;) * ;) * ;) * ;)
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_share.svg"></div>
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_facebook.svg"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fcommon%2Fimages%2Fx.png&q=75"></div>
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_line.svg"></div>
+
+The Tokyo District Court sentenced Watanabe Yuki to death for his involvement in seven robberies, including one that left a woman dead.
+
+The 42-year-old leader of a crime group received the sentence Monday.
+
+In one of the robberies, a 90-year-old woman died after being beaten with a metal bar at her home in Tokyo's Komae City. Prosecutors said he directed the crime remotely while he was detained in an immigration facility in the Philippines.
+
+Watanabe was sentenced to death even though his defense team had argued that he was only an accessory in four of the cases, including the fatal Komae robbery. The team had also argued the defendant was not guilty in three of the cases.
+
+Presiding judge Ishida Toshikazu said the case was unprecedented and outrageous. He denounced the defendant for committing a serious crime without even risking his own safety.
+
+This is the first time a robbery resulting in a single death has led to a capital punishment sentence in Japan.
 
 * #Japan
 
@@ -376,35 +494,11 @@ The last time one was carried out was in 2024 over a money scandal involving Kaw
 
 
 ---
-### Tokyo court hands death sentence to 'Luffy' ringleader
-
-*2026-12-14 16:17*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261214de91312_E0000272485_L.jpg&q=75"></div>
-
-The Tokyo District Court sentenced Watanabe Yuki to death for his involvement in seven robberies, including one that left a woman dead.
-
-The 42-year-old leader of a crime group received the sentence Monday.
-
-In one of the robberies, a 90-year-old woman died after being beaten with a metal bar at her home in Tokyo's Komae City. Prosecutors said he directed the crime remotely while he was detained in an immigration facility in the Philippines.
-
-Watanabe was sentenced to death even though his defense team had argued that he was only an accessory in four of the cases, including the fatal Komae robbery. The team had also argued the defendant was not guilty in three of the cases.
-
-Presiding judge Ishida Toshikazu said the case was unprecedented and outrageous. He denounced the defendant for committing a serious crime without even risking his own safety.
-
-This is the first time a robbery resulting in a single death has led to a capital punishment sentence in Japan.
-
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
-
-
----
 ### Takaichi given tour of Trump's office at Florida resort
 
 *2026-12-15 22:18*
 
 Japan's Prime Minister Takaichi Sanae was given a tour of US President Donald Trump's office at a golf resort in Miami, in the US state of Florida, where the Group of 20 summit is currently taking place.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261215de92143_E0000279221_L.jpg&q=75"></div>
 
 Takaichi and Trump engaged in a brief conversation on Monday at the resort owned by his company before a group photo session with the G20 leaders.
 
@@ -418,15 +512,31 @@ Ozaki added that efforts are underway to have further talks but nothing has been
 
 Just before the first G20 summit meeting, Takaichi approached Chinese President Xi Jinping who was seated nearby, and shook hands with him. She expressed her condolences for the victims of the earthquake that hit the Chinese Province of Gansu on Monday. Last month, Takaichi and Xi shook hands before the summit at the APEC meeting in Shenzhen, China.
 
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
-
 
 ---
 ### ANA member services resume after cyberattack
 
 *2026-12-15 20:48*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261215de92118_E0000278579_L.jpg&q=75"></div>
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/logo-world_rect.svg" alt="Image 1: NHK WORLD-JAPAN"></div><p align="center"><em>Image 1: NHK WORLD-JAPAN</em></p>
+
+Search News
+
+Languages
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/common/images/player_space_1280x720.png?w=800&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+
+17 hours ago
+
+* Copy link;) ;) * ;) * ;) * ;)
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_share.svg"></div>
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_facebook.svg"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fcommon%2Fimages%2Fx.png&q=75"></div>
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_line.svg"></div>
 
 All Nippon Airways says it has resumed online check-in and other services for loyalty program members following a cyberattack.
 
@@ -438,7 +548,35 @@ It suspended online check-in for loyalty program members. Crediting of mileage p
 
 Meanwhile, group company ANA Cargo says it is still working to restore full operations after the cyber breach. The company says it has partially resumed domestic shipments halted in the wake of the attack. It adds that deliveries have been delayed in some areas.
 
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+Information
+
+* NHK WORLD-JAPAN Press Kit for FY 2026 released * [International Public Service Media Reaffirm Their Role at the Tokyo meeting, Hosted by NHK WORLD-JAPAN[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/20260424_dg8_tokyo_2026_press_release.pdf) * [Accessibility features on the NHK WORLD-JAPAN website[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/accessibility_features_on_the_nhk_world_japan_website_20251023.pdf) * [Termination of NHK WORLD-JAPAN Verification Cards[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/trmination_of_nhk_world_japan_verification_cards_20250217.pdf) * Japan Life Guide – Make Life in Japan More Enjoyable!
+
+Apps
+
+*
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/logo_world.svg" alt="Image 24: NHK WORLD JAPAN"></div><p align="center"><em>Image 24: NHK WORLD JAPAN</em></p>
+
+Podcasts
+
+*
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/icon-podcast.svg" alt="Image 25: Podcast"></div><p align="center"><em>Image 25: Podcast</em></p>
+
+Follow Us
+
+*You will leave the NHK WORLD-JAPAN website
+
+NHK (Japan Broadcasting Corporation) Japan's only public media organization
+
+* Use of our service is subject to the Terms of Use * Privacy (For Users outside EEA & UK) * Privacy (For Users in EEA & UK) * Cookie * About NHK WORLD-JAPAN * About NHK * Contact Us * FAQ * For Users Living in Japan
+
+Copyright NHK (Japan Broadcasting Corporation) All rights reserved.
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/gf_nhk_logo_gray.svg" alt="Image 31: NHK"></div><p align="center"><em>Image 31: NHK</em></p>
+
+Our site uses cookies and other technologies to give you the best possible experience. By using this site you are consenting to their use and accept our policies. Learn more...
 
 
 ---
@@ -446,7 +584,21 @@ Meanwhile, group company ANA Cargo says it is still working to restore full oper
 
 *2026-12-15 21:27*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261215de92121_E0000279193_L.jpg&q=75"></div>
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/logo-world_rect.svg" alt="Image 1: NHK WORLD-JAPAN"></div><p align="center"><em>Image 1: NHK WORLD-JAPAN</em></p>
+
+Search News
+
+Languages
+
+* Copy link;) ;) * ;) * ;) * ;)
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_share.svg"></div>
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_facebook.svg"></div>
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/common/images/x.png?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_line.svg"></div>
 
 The sidelines of the G20 summit in the US have been a hub of diplomatic activity, with India and Vietnam making substantial progress toward separate trade deals with the US.
 
@@ -466,7 +618,35 @@ The Vietnamese government says companies from both countries have inked deals, i
 
 Trump said Vietnam would eliminate tariffs on nearly all US imports and also remove non-tariff barriers.
 
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+Information
+
+* NHK WORLD-JAPAN Press Kit for FY 2026 released * [International Public Service Media Reaffirm Their Role at the Tokyo meeting, Hosted by NHK WORLD-JAPAN[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/20260424_dg8_tokyo_2026_press_release.pdf) * [Accessibility features on the NHK WORLD-JAPAN website[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/accessibility_features_on_the_nhk_world_japan_website_20251023.pdf) * [Termination of NHK WORLD-JAPAN Verification Cards[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/trmination_of_nhk_world_japan_verification_cards_20250217.pdf) * Japan Life Guide – Make Life in Japan More Enjoyable!
+
+Apps
+
+*
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/logo_world.svg" alt="Image 17: NHK WORLD JAPAN"></div><p align="center"><em>Image 17: NHK WORLD JAPAN</em></p>
+
+Podcasts
+
+*
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/icon-podcast.svg" alt="Image 18: Podcast"></div><p align="center"><em>Image 18: Podcast</em></p>
+
+Follow Us
+
+*You will leave the NHK WORLD-JAPAN website
+
+NHK (Japan Broadcasting Corporation) Japan's only public media organization
+
+* Use of our service is subject to the Terms of Use * Privacy (For Users outside EEA & UK) * Privacy (For Users in EEA & UK) * Cookie * About NHK WORLD-JAPAN * About NHK * Contact Us * FAQ * For Users Living in Japan
+
+Copyright NHK (Japan Broadcasting Corporation) All rights reserved.
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/gf_nhk_logo_gray.svg" alt="Image 24: NHK"></div><p align="center"><em>Image 24: NHK</em></p>
+
+Our site uses cookies and other technologies to give you the best possible experience. By using this site you are consenting to their use and accept our policies. Learn more...
 
 
 ---
@@ -474,7 +654,25 @@ Trump said Vietnam would eliminate tariffs on nearly all US imports and also rem
 
 *2026-12-15 21:21*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261215de92124_E0000278690_L.jpg&q=75"></div>
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/logo-world_rect.svg" alt="Image 1: NHK WORLD-JAPAN"></div><p align="center"><em>Image 1: NHK WORLD-JAPAN</em></p>
+
+Search News
+
+Languages
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/common/images/player_space_1280x720.png?w=800&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+
+16 hours ago
+
+* Copy link;) ;) * ;) * ;) * ;)
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_share.svg"></div>
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_facebook.svg"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fcommon%2Fimages%2Fx.png&q=75"></div>
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_line.svg"></div>
 
 Rescue teams in India are racing to reach dozens of workers trapped underground after an explosion at a coal mine in the country's east. Authorities say one person died in the blast and they believe about 50 others are still stranded inside the mine.
 
@@ -484,7 +682,37 @@ The rescue operation has been hampered by high levels of carbon monoxide and met
 
 Authorities are still trying to determine the cause of the explosion.
 
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+* #Asia
+
+Information
+
+* NHK WORLD-JAPAN Press Kit for FY 2026 released * [International Public Service Media Reaffirm Their Role at the Tokyo meeting, Hosted by NHK WORLD-JAPAN[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/20260424_dg8_tokyo_2026_press_release.pdf) * [Accessibility features on the NHK WORLD-JAPAN website[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/accessibility_features_on_the_nhk_world_japan_website_20251023.pdf) * [Termination of NHK WORLD-JAPAN Verification Cards[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/trmination_of_nhk_world_japan_verification_cards_20250217.pdf) * Japan Life Guide – Make Life in Japan More Enjoyable!
+
+Apps
+
+*
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/logo_world.svg" alt="Image 24: NHK WORLD JAPAN"></div><p align="center"><em>Image 24: NHK WORLD JAPAN</em></p>
+
+Podcasts
+
+*
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/icon-podcast.svg" alt="Image 25: Podcast"></div><p align="center"><em>Image 25: Podcast</em></p>
+
+Follow Us
+
+*You will leave the NHK WORLD-JAPAN website
+
+NHK (Japan Broadcasting Corporation) Japan's only public media organization
+
+* Use of our service is subject to the Terms of Use * Privacy (For Users outside EEA & UK) * Privacy (For Users in EEA & UK) * Cookie * About NHK WORLD-JAPAN * About NHK * Contact Us * FAQ * For Users Living in Japan
+
+Copyright NHK (Japan Broadcasting Corporation) All rights reserved.
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/gf_nhk_logo_gray.svg" alt="Image 31: NHK"></div><p align="center"><em>Image 31: NHK</em></p>
+
+Our site uses cookies and other technologies to give you the best possible experience. By using this site you are consenting to their use and accept our policies. Learn more...
 
 
 ---
@@ -492,7 +720,25 @@ Authorities are still trying to determine the cause of the explosion.
 
 *2026-12-15 21:16*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261215de92125_E0000279182_L.jpg&q=75"></div>
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/logo-world_rect.svg" alt="Image 1: NHK WORLD-JAPAN"></div><p align="center"><em>Image 1: NHK WORLD-JAPAN</em></p>
+
+Search News
+
+Languages
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/common/images/player_space_1280x720.png?w=800&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+
+13 hours ago
+
+* Copy link;) ;) * ;) * ;) * ;)
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_share.svg"></div>
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_facebook.svg"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fcommon%2Fimages%2Fx.png&q=75"></div>
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_line.svg"></div>
 
 The United Nations says opium poppy cultivation in Myanmar has reached its highest level in 21 years, even as conflict impacts harvests.
 
@@ -506,7 +752,37 @@ While cultivation of the plant climbs, actual production of illicit opium has de
 
 The UNODC Country Manager in Myanmar, Yatta Dakowah, stressed that farmers are not getting rich on opium but are growing it simply to survive. She called for coordinated support to stop the flow of drugs from the country spiraling further out of control.
 
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+* #Asia
+
+Information
+
+* NHK WORLD-JAPAN Press Kit for FY 2026 released * [International Public Service Media Reaffirm Their Role at the Tokyo meeting, Hosted by NHK WORLD-JAPAN[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/20260424_dg8_tokyo_2026_press_release.pdf) * [Accessibility features on the NHK WORLD-JAPAN website[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/accessibility_features_on_the_nhk_world_japan_website_20251023.pdf) * [Termination of NHK WORLD-JAPAN Verification Cards[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/trmination_of_nhk_world_japan_verification_cards_20250217.pdf) * Japan Life Guide – Make Life in Japan More Enjoyable!
+
+Apps
+
+*
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/logo_world.svg" alt="Image 24: NHK WORLD JAPAN"></div><p align="center"><em>Image 24: NHK WORLD JAPAN</em></p>
+
+Podcasts
+
+*
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/icon-podcast.svg" alt="Image 25: Podcast"></div><p align="center"><em>Image 25: Podcast</em></p>
+
+Follow Us
+
+*You will leave the NHK WORLD-JAPAN website
+
+NHK (Japan Broadcasting Corporation) Japan's only public media organization
+
+* Use of our service is subject to the Terms of Use * Privacy (For Users outside EEA & UK) * Privacy (For Users in EEA & UK) * Cookie * About NHK WORLD-JAPAN * About NHK * Contact Us * FAQ * For Users Living in Japan
+
+Copyright NHK (Japan Broadcasting Corporation) All rights reserved.
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/gf_nhk_logo_gray.svg" alt="Image 31: NHK"></div><p align="center"><em>Image 31: NHK</em></p>
+
+Our site uses cookies and other technologies to give you the best possible experience. By using this site you are consenting to their use and accept our policies. Learn more...
 
 
 ---
@@ -514,9 +790,27 @@ The UNODC Country Manager in Myanmar, Yatta Dakowah, stressed that farmers are n
 
 *2026-12-15 19:42*
 
-North Korea's state media reports that leader Kim Jong Un has inspected a nuclear weapons base amid plans to beef up the country's nuclear arsenal.
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/logo-world_rect.svg" alt="Image 1: NHK WORLD-JAPAN"></div><p align="center"><em>Image 1: NHK WORLD-JAPAN</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261215de92092_E0000278461_L.jpg&q=75"></div>
+Search News
+
+Languages
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/common/images/player_space_1280x720.png?w=800&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+
+18 hours ago
+
+* Copy link;) ;) * ;) * ;) * ;)
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_share.svg"></div>
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_facebook.svg"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fcommon%2Fimages%2Fx.png&q=75"></div>
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_line.svg"></div>
+
+North Korea's state media reports that leader Kim Jong Un has inspected a nuclear weapons base amid plans to beef up the country's nuclear arsenal.
 
 The Korean Central News Agency covered Kim's visit by publishing a statement on Tuesday by Kim Jong Sik, a ruling party official central to the development of ballistic missiles.
 
@@ -524,91 +818,49 @@ The statement said Kim Jong Un was briefed by experts at a nuclear weapons base 
 
 It also quoted him as saying that an upgraded nuclear arsenal will contribute to North Korea's safety as well as regional and global stability. He reportedly inspected nuclear weapons management systems and the condition of troops.
 
-The report quoted Kim Jong Sik as saying that Japan had "recently declared and registered its island area" as an "important target by itself" for North Korea, likely referring to the deployment of long-range missiles in Hokkaido on Friday. He said further measures to bolster North Korea's nuclear arsenal will be discussed at a plenary meeting of the Central Committee, a key party gathering expected to be held by the end of the year.
+The report quoted Kim Jong Sik as saying that Japan had "recently declared and registered its island area" as an "important target by itself" for North Korea, likely referring to the deployment of long-range missiles in Hokkaido on Friday.
 
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+He said further measures to bolster North Korea's nuclear arsenal will be discussed at a plenary meeting of the Central Committee, a key party gathering expected to be held by the end of the year.
 
+* #Asia
 
----
-### Aid crisis leaves Sudan's displaced staring into abyss
+Information
 
-*2026-12-15 17:55｜NHK (Japan Broadcasting Corporation)*
+* NHK WORLD-JAPAN Press Kit for FY 2026 released * [International Public Service Media Reaffirm Their Role at the Tokyo meeting, Hosted by NHK WORLD-JAPAN[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/20260424_dg8_tokyo_2026_press_release.pdf) * [Accessibility features on the NHK WORLD-JAPAN website[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/accessibility_features_on_the_nhk_world_japan_website_20251023.pdf) * [Termination of NHK WORLD-JAPAN Verification Cards[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/trmination_of_nhk_world_japan_verification_cards_20250217.pdf) * Japan Life Guide – Make Life in Japan More Enjoyable!
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261215de91593_E0000276461_L.jpg&q=75"></div>
+Apps
 
-Sudan faces one of the worst humanitarian crises in modern times. Fighting has displaced millions of people, but they now suffer from a severe lack of international aid. The president of Doctors Without Borders Japan recently spoke to NHK World about the "unimaginable" conditions at three refugee camps she visited in Chad.
+*
 
-The armed conflict erupted in April 2023 between Sudan's military and the paramilitary Rapid Support Forces. The United Nations Refugee Agency says more than 11 million people have since fled their homes. The figure includes four million who escaped across the border.
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/logo_world.svg" alt="Image 24: NHK WORLD JAPAN"></div><p align="center"><em>Image 24: NHK WORLD JAPAN</em></p>
 
-Nakajima Yuko is the president of Medecins Sans Frontieres Japan, or Doctors Without Borders Japan. She recently visited Chad, which currently hosts about one million people displaced from neighboring Sudan.
+Podcasts
 
-"What struck me was how harsh the living conditions were," she says. "It was so hot and dry. It's unimaginable to think there are people forced to live like that for such a long time." Dr. Nakajima has witnessed firsthand the devastating impact of shrinking international support, not least from the United States, where President Donald Trump effectively dismantled the Agency for International Development last year. Other Western countries have also cut back on humanitarian relief.
+*
 
-Dr. Nakajima says the consequences have been devastating for Sudan's war-torn civilians. "They were already in a very dire situation, with limited access to water, food and medicine. So, it's now just one crisis on top of the other, compounded by cuts to international funding." A Doctors Without Borders survey shows one in five pregnant and breast-feeding women screened between January and June were acutely malnourished. The organization also says the number of children hospitalized with malnutrition between January and April surged by 30 percent compared to the year before.
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/icon-podcast.svg" alt="Image 25: Podcast"></div><p align="center"><em>Image 25: Podcast</em></p>
 
-Water is even in critically short supply. In Metche, eastern Chad, availability in August was just 8 liters per person per day. The emergency minimum is considered 20 liters. "It really is unimaginable how much worse the situation could become, when they are already struggling just to survive," says Dr. Nakajima.
+Follow Us
 
-Medical assistance is hardly better. Dr. Nakajima recalls people traveling vast distances just to receive an X-ray. She believes Sudan's displaced civilians are bearing the brunt of a world mired in conflict and unrest. "The crisis in Sudan and Chad has not just been forgotten, but abandoned. I see an increase in conflicts and military attacks across the globe," she says. "It costs a lot of money in terms of national budgets. Why can't they use a little bit of that to help our fellow humans across the world who struggle to even eat?" Dr. Nakajima says Sudan's refugees simply want what all humans deserve: a safe environment with access to water, to sleep without fear, and to live without suffering extreme heat or cold. Their need for the basics is why she refuses to give up.
+*You will leave the NHK WORLD-JAPAN website
 
-Takemura Tomomasa NHK World Correspondent
+NHK (Japan Broadcasting Corporation) Japan's only public media organization
 
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+* Use of our service is subject to the Terms of Use * Privacy (For Users outside EEA & UK) * Privacy (For Users in EEA & UK) * Cookie * About NHK WORLD-JAPAN * About NHK * Contact Us * FAQ * For Users Living in Japan
 
+Copyright NHK (Japan Broadcasting Corporation) All rights reserved.
 
----
-### All hands on cyberdeck!
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/gf_nhk_logo_gray.svg" alt="Image 31: NHK"></div><p align="center"><em>Image 31: NHK</em></p>
 
-*2026-12-14 19:32｜NHK (Japan Broadcasting Corporation)*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261210de89526_E0000273654_L.jpg&q=75"></div>
-
-A new tech trend is capturing the imagination of young people, especially women. It involves making one-of-a-kind miniature computers customized to their creator’s tastes and needs.
-
-A crowd of young women gathered in Manhattan, New York. They are focused on wiring up electronic components like microcontrollers, display screens and circuit boards.
-
-They are taking part in a workshop to learn how to make a "cyberdeck." It is a do-it-yourself machine tailored to one's own interests and lifestyles. It can be anything from a mini-game, a timer, a journal or whatever else the imagination desires.
-
-Workshop attendees learn how to set up a simple cyberdeck and customize their devices with stickers and ribbons. Interest in the machines has grown to where workshops are drawing enthusiastic crowds. Many women in their 20s and 30s are first-timers, making these events beginner friendly.
-
-Joy Kim, a participant, said: "I'm having a little bit of trouble but everyone's helping me out! It’s pretty beginner friendly."
-
-Jocelyn Garcia, another participant, was interested in making one to have autonomy in technology. She said, "Now I have the knowledge, I guess, for me to make something for myself, and I can go back in and fix it whenever I want."
-
-Sage Cadence is the host of this workshop. She is an electrical engineering student at Stanford University who also creates online tutorials focused on creative electronics projects.
-
-She wants to make hardware more accessible to people without technical backgrounds because she saw the interest from those traditionally not engaged in tech fields. As an engineer, she understands the technical details, which can help bridge the knowledge gap for beginners.
-
-Cadence sees the trend as a natural progression, saying: "All the digital electronics are becoming more commonplace because everyone has a computer. We are at the point where the technology is accessible enough that people who have creative ideas with it want to be able to execute them."
-
-She has hosted several workshops across the US, with all of them selling out and receiving positive feedback. She also started a company, and is now working on more homemade electronic projects. "We want the participants to be happy that they completed something, but also inspired to do more with what they just learned." she said.
-
-The term "cyberdeck" originates from a Sci-Fi novel published in 1984 called "Neuromancer." It soon became recognized as a portable computer and has been featured in various works of fiction ever since.
-
-People have built cyberdecks for years, but recently creators have begun sharing their designs online, inspiring a new generation. They are using purses, antique boxes and even toys as their "shells." Jenny Davis, a professor of sociology at Vanderbilt University, says that influencers have helped spread the new version of cyberdeck culture. She said young women are turning to cyberdecks out of a desire for more control over the technology they use and describes it as "a reclaiming of tech by women."
-
-She adds that although the tech field remains male dominated, "Women are sort of finding a way to assert their presence and to welcome other women." Davis explains the feminine autonomy of the trend by saying "What they've done is taken this act of resistance...I'm going to build my own personal computer and make it fun, artistic and feminine."
-
-The shift that Davis describes is already taking shape among creators. For New York-based designer Ling Lu, cyberdecks are not just tools or a hobby. They have become a new form of creative expression.
-
-After leaving her job as a product designer, she has been making devices that mix tech and art. Lu describes the machines as an experience for people. "It opens up the ways that I can create and think about how I want to deliver a feeling or a message." she said.
-
-Lu has made cyberdecks that cannot be found anywhere else. These include devices to know what time the train is coming to her stop, a device to send a heart emoji to let her partner know she's thinking of them and an audio journal shaped like a duck. She views the devices as "a pure form of exploration and expression" and a new way to make art.
-
-"I hope in the future that more people will be interested in this technology and want to try it themselves and just take it and make it useful for their own lives as well." she said. Through workshops, social media and communities of makers, a new generation of women is reshaping the relationship between technology and creativity. This new culture is redefining what it means to engage with tech.
-
-Lu's creations combine technology and art Instagram/@lingbuilds (*You will exit the NHK WORLD-JAPAN website)
-
-Miyuki Omori NHK World Producer
-
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+Our site uses cookies and other technologies to give you the best possible experience. By using this site you are consenting to their use and accept our policies. Learn more...
 
 
 ---
 ### Foreign accounts posing as Japanese flood social media
 
-*2026-12-14 12:24｜NHK (Japan Broadcasting Corporation)*
+*2026-12-02 18:30｜NHK (Japan Broadcasting Corporation)*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261202de84791_E0000232974_L.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261206095422im_/https:/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261202de84791_E0000232974_L.jpg?w=800&quality=75"></div>
 
 A growing number of overseas social media accounts have been posting content that appears to be from Japanese users. Many are believed to be AI-generated with the aim of generating revenue, and some contain anti-foreigner narratives.
 
@@ -632,83 +884,31 @@ Taira says posts about foreigners may spread more easily because many are design
 
 
 ---
-### From battlefield to summit: Ukrainian soldiers heal wounds
-
-*2026-12-11 20:26｜NHK (Japan Broadcasting Corporation)*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261210de89817_E0000265811_L.jpg&q=75"></div>
-
-For some injured Ukrainian soldiers, leaving the battlefield means their struggles have just begun. Physical and psychological wounds from combat can be debilitating. But an effort to heal them is underway that gives these fighters a new mission: reaching the peak of Africa's highest mountain. The documentary "Second Wind" follows wounded warriors as they attempt to scale Mount Kilimanjaro. Their journey is part of a movement to help veterans rebuild their lives through the challenge and community of sport.
-
-The documentary records five Ukrainian soldiers injured in the war as they climb Kilimanjaro, which reaches 5,895 meters above sea level. It's an arduous ascent even for experienced climbers in peak shape. Among the participants taking on the challenge are one soldier who was severely wounded in combat and four others with prosthetic legs.
-
-Director Masha Kondakova says the trek was never just about reaching a summit. "They wanted to show that these injuries do not determine them." The film documents their physical and emotional trials on the journey. One scene shows the climbers struggling to deal with pain caused by their prosthetic limbs. In another, they urge each other to keep pushing on.
-
-One of the climbers is Olha Yehorova. Before the conflict, she was a competitive weightlifter. When Russia invaded her country, she was assigned to a sniper unit after volunteering to join Ukraine's military. "I was young and healthy, and a full-scale invasion had just broken out," she told NHK. "So I made the decision."
-
-Yehorova had no previous combat experience, but she said her athletic background helped her endure the physical demands of military service. At first, it felt unreal. "It was like being in a movie," she recalled. "Since I had never been in a battle before, I wasn't afraid. I didn't grasp what could happen." Eventually, the reality of the situation hit. During a troop movement, Yehorova was walking at the front when a mortar shell exploded nearby. Shrapnel ripped through her body, inflicting severe abdominal wounds. "It felt like a gut punch," she said. Evacuating her from the battlefield to a hospital took nearly half a day.
-
-Physical injuries were only part of the challenge. Yehorova said at times during recovery, she would feel completely helpless. "Combat wounds carry a psychological aspect," she said. "It was extremely difficult." Her outlook began to change when she started talking with fellow soldiers. "After speaking with my comrades, I felt as if I was getting a second wind," she said. "I realized that life goes on, that I shouldn't focus on my suffering."
-
-After the recovery, she was asked if she wanted to join a project that would eventually become the documentary. She answered without hesitation. "I wanted to be part of the historic event." Following two months of preparation, she and the others set off to attempt Kilimanjaro. The journey has left a lasting impression. "The climb definitely boosted my confidence," she said. "When things get tough, I think back to that experience."
-
-The project's impact has extended beyond the original expedition. The filmmakers and organizers created the group Second Wind UA Charity Foundation, which encourages veterans to take on new challenges through sports.
-
-One of those inspired by the movement is Roman Havryliak. Three years ago, he stepped on a landmine near the front line and lost his left leg below the knee.
-
-He underwent more than ten surgeries due to complications and infections. Recovery took over a year. "At the time, I wasn't thinking about the future," he said. "My only goal was to walk again." While recovering in a hospital bed, he came across social media posts showing Yehorova and other veterans training for Kilimanjaro. "If others could do it, then I could, too," he said. Motivated by their example, he began training with Second Wind.
-
-In October, Havryliak successfully climbed Mera Peak in the Himalayan mountain range, reaching 6,476 meters above sea level. "The heart and soul of this movement is the community," he said. "I met many people and friends who share the same goals."
-
-Anna Vozna is one of the founders of the organization. Her brother was wounded in combat and now lives with a disability. She says the purpose of the group goes beyond sport.
-
-"We must not separate veterans from society," she said. "Our mission is to connect them with the wider community. It doesn't matter how high you climb or what you accomplish. What's important is having a place where people feel they belong."
-
-After the Kilimanjaro expedition, some participants went back to civilian life. Others returned to combat, including Yehorova. She is currently serving in a drone unit in eastern Ukraine, where the hostilities are intense. When NHK interviewed her recently, she had come back from a combat mission only days earlier. Asked whether she regretted giving up life as an athlete, she rejected the question's premise. "It implies that we have a choice," she said. "The war is ongoing in Ukraine. What choice is there? Should we just accept a Russian occupation? Or do we fight? We fight, of course. I didn't choose this path. I simply did what had to be done." She said it's about more than land. "It is a fight to defend our identity," she said.
-
-Nearly five years into Russia's full-scale invasion, the casualties continue to grow. The soldiers from Second Wind show how friendship, community and challenges can help after devastating injuries. As Ukraine prepares for the long-term process of supporting hundreds of thousands of veterans and wounded service members, experts say their recovery cannot depend on individual determination alone. Rebuilding a life can be as difficult as climbing a mountain. And like the trek up Kilimanjaro, it should be a journey taken together, one step at a time.
-
-Hirata Miyu NHK World Correspondent
-
-Miyamoto Rikuya NHK World Correspondent
-
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
-
-
----
-### Nissan to slash model development time
-
-*2026-12-15 20:11*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261215de92119_E0000278527_L.jpg&q=75"></div>
-
-Japanese automaker Nissan unveiled the latest model of its flagship sports sedan on Monday, crossing the first milestone in its drive to slash vehicle development time.
-
-The next-generation Skyline model was developed in less than half the usual time. Japan market launch is planned for next spring.
-
-The new process is part of the company's bid to turn around its business and respond more quickly to changing customer needs.
-
-Nissan says it will use existing vehicle platforms and speed up decision-making on designs and other aspects. The goal is to reduce development time from about 55 months to roughly 26 months.
-
-The company hopes the effort will help it better compete with Chinese and other rivals that are rapidly boosting their international presence.
-
-Nissan Motor President and CEO Ivan Espinosa says: "For us, having a shorter development time will allow us to pivot quickly. If there is need for us to change either the product content or place in which we manufacture a car, with this shortened process we can defend ourselves in this world that is so unstable."
-
-Nissan's president added that the company will steadily apply the new development process to all the models it produces.
-
-Other Japanese automakers are making similar moves. Suzuki has announced plans to halve the time it takes to get cars on the road by 2030. Subaru, meanwhile, says it is aiming for a 40 percent reduction in development time.
-
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
-
-
----
 ### Japan to help firms cope with consumption tax cut
 
 *2026-12-15 18:56*
 
-With Japan's consumption tax cut bill given the green light, the government is now preparing to ensure its smooth implementation.
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/logo-world_rect.svg" alt="Image 1: NHK WORLD-JAPAN"></div><p align="center"><em>Image 1: NHK WORLD-JAPAN</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261215de91655_E0000275446_L.jpg&q=75"></div>
+Search News
+
+Languages
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/common/images/player_space_1280x720.png?w=800&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+
+15 hours ago
+
+* Copy link;) ;) * ;) * ;) * ;)
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_share.svg"></div>
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_facebook.svg"></div>
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/common/images/x.png?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_line.svg"></div>
+
+With Japan's consumption tax cut bill given the green light, the government is now preparing to ensure its smooth implementation.
 
 The Upper House passed the legislation in a plenary session on Monday.
 
@@ -742,153 +942,225 @@ Saint Marc Holdings started trial sales of take-out food at some outlets this mo
 
 An executive says the company is testing products to gauge customer demand and find the best approach.
 
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+Information
+
+* NHK WORLD-JAPAN Press Kit for FY 2026 released * [International Public Service Media Reaffirm Their Role at the Tokyo meeting, Hosted by NHK WORLD-JAPAN[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/20260424_dg8_tokyo_2026_press_release.pdf) * [Accessibility features on the NHK WORLD-JAPAN website[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/accessibility_features_on_the_nhk_world_japan_website_20251023.pdf) * [Termination of NHK WORLD-JAPAN Verification Cards[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/trmination_of_nhk_world_japan_verification_cards_20250217.pdf) * Japan Life Guide – Make Life in Japan More Enjoyable!
+
+Apps
+
+*
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/logo_world.svg" alt="Image 24: NHK WORLD JAPAN"></div><p align="center"><em>Image 24: NHK WORLD JAPAN</em></p>
+
+Podcasts
+
+*
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/icon-podcast.svg" alt="Image 25: Podcast"></div><p align="center"><em>Image 25: Podcast</em></p>
+
+Follow Us
+
+*You will leave the NHK WORLD-JAPAN website
+
+NHK (Japan Broadcasting Corporation) Japan's only public media organization
+
+* Use of our service is subject to the Terms of Use * Privacy (For Users outside EEA & UK) * Privacy (For Users in EEA & UK) * Cookie * About NHK WORLD-JAPAN * About NHK * Contact Us * FAQ * For Users Living in Japan
+
+Copyright NHK (Japan Broadcasting Corporation) All rights reserved.
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/gf_nhk_logo_gray.svg" alt="Image 31: NHK"></div><p align="center"><em>Image 31: NHK</em></p>
+
+Our site uses cookies and other technologies to give you the best possible experience. By using this site you are consenting to their use and accept our policies. Learn more...
 
 
 ---
 ### Tokyo teacher helps 'Shodo' get on UNESCO list
 
-*2026-12-09 18:04｜NHK (Japan Broadcasting Corporation)*
+*2026-12-09 18:04*
 
 "Shodo," the art of writing characters with a brush and ink is deeply linked to life in Japan. You can find it everywhere. People still use Shodo in letters and many, including kids at school, create the first calligraphy of the new year with it, called Kakizome. Earlier this month, UNESCO decided to add Shodo to its Representative List of the Intangible Cultural Heritage of Humanity. One Tokyo teacher was instrumental in helping the traditional art form grab UNESCO's attention.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261209de88766_E0000257444_L.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261209de88766_E0000261303_L.jpg?w=800&ssl=1&quality=75" alt="Image 1: Koike Kasumi is a Shodo teacher in Tokyo."></div><p align="center"><em>Image 1: Koike Kasumi is a Shodo teacher in Tokyo.</em></p>
 
-Koike Kasumi has been teaching Shodo for 40 years. About 80 students, mostly neighborhood kids, currently attend Koike's class after school or on weekends. They come to learn the basic brushstrokes, appreciation for the tools, and to strive until practice makes perfect. It all happens in a classroom that's filled with the aroma of sumi, the Japanese word for the ink used in Shodo. A video featuring Koike's students promotes Shodo's values and how the art form is passed through generations. It was included in the application to UNESCO and made an impact on the nominations committee.
+Koike Kasumi is a Shodo teacher in Tokyo.
+
+Koike Kasumi has been teaching Shodo for 40 years.
+
+About 80 students, mostly neighborhood kids, currently attend Koike's class after school or on weekends.
+
+They come to learn the basic brushstrokes, appreciation for the tools, and to strive until practice makes perfect. It all happens in a classroom that's filled with the aroma of sumi, the Japanese word for the ink used in Shodo.
+
+A video featuring Koike's students promotes Shodo's values and how the art form is passed through generations. It was included in the application to UNESCO and made an impact on the nominations committee.
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261209de88766_E0000261304_L.jpg?w=800&ssl=1&quality=75" alt="Image 2: Image from video submitted to UNESCO"></div><p align="center"><em>Image 2: Image from video submitted to UNESCO</em></p>
+
+Image from video submitted to UNESCO
 
 In the video, the children write a letter to their grandparents and other loved ones. One of the students says that with Shodo she puts more feeling into her words than she does when she uses a smartphone.
 
-Koike, like traditional Shodo teachers, has students learn in her house. She lives in the middle of a residential neighborhood in the capital. The classroom is simple, there's nothing fancy, and it fits the common image of a Shodo class in Japan.
+Koike, like traditional Shodo teachers, has students learn in her house. She lives in the middle of a residential neighborhood in the capital.
 
-Koike established the school in 1998 with her late husband who was a professional calligrapher, or Shodoka in Japanese. It has been her dream job since she was 12. Reflecting on why she loves teaching so much, Koike says, "I myself experienced the process of practicing, seeing results, and gaining confidence, then wanting to do more, to get better." Koike says she wanted to teach others how writing could be so joyful. It's working. She says, in fact, her students really enjoy learning calligraphy. When we asked some of them about her class, their eyes lit up. One student doesn't hold back, blurting, "It's fun!" Another says, "It makes me happy when someone says my writing is good." Besides writing techniques, Koike also teaches the mindset and attitude needed to approach things with focus and sincerity.
+The classroom is simple, there's nothing fancy, and it fits the common image of a Shodo class in Japan.
 
-Speaking to one girl, she says, "Your lines are sometimes broken apart. Prepare yourself before you start. Not just in Shodo, but in other things too." She adds, "You tend to rush when you begin. Don't get anxious. Stay calm, set your position, then start." Koike says handwriting reveals a lot about a person, and she uses what she learns to connect and give guidance. Junior high student Itagoshi Kotaro has been studying with Koike for 4 years.
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261209de88766_E0000261306_L.jpg?w=800&ssl=1&quality=75" alt="Image 3: Koike's Shodo class"></div><p align="center"><em>Image 3: Koike&#x27;s Shodo class</em></p>
 
-Koike sometimes notices hesitance in his strokes, but she has seen his confidence shine in the past and pushes him to tap into that. She tells him: "Look how you write when using pencil, and the shape and the power. Now compare that with your brush work. Do the same with your brush, it will make a difference." Itagoshi says Shodo is having a positive influence on other aspects of his life, like basketball. He says, "Shodo has taught me to work hard and not give up. I feel like I can score more baskets now."
+Koike's Shodo class
 
-Through her work, Koike leaves a lasting impression on her students. Many who have passed through her class still keep in touch, just to say thank you or to catch up. One who became a mother told Koike that she wanted her child to learn Shodo. Koike is not only keeping Shodo alive through her students, she has helped showcase the art on the world stage, where it can now be protected for generations to come. Koike says: "Every Shodo piece captures the tension in that moment. I want my students to embrace that feeling in their daily lives going forward. Through the UNESCO list, I hope people will learn about this side of Shodo too."
+Koike established the school in 1998 with her late husband who was a professional calligrapher, or Shodoka in Japanese.
+
+It has been her dream job since she was 12. Reflecting on why she loves teaching so much, Koike says, "I myself experienced the process of practicing, seeing results, and gaining confidence, then wanting to do more, to get better."
+
+Koike says she wanted to teach others how writing could be so joyful.
+
+It's working. She says, in fact, her students really enjoy learning calligraphy.
+
+When we asked some of them about her class, their eyes lit up.
+
+One student doesn't hold back, blurting, "It's fun!" Another says, "It makes me happy when someone says my writing is good."
+
+Besides writing techniques, Koike also teaches the mindset and attitude needed to approach things with focus and sincerity.
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261209de88766_E0000261307_L.jpg?w=800&ssl=1&quality=75" alt="Image 4: Tokyo teacher helps 'Shodo' get on UNESCO list"></div><p align="center"><em>Image 4: Tokyo teacher helps &#x27;Shodo&#x27; get on UNESCO list</em></p>
+
+Speaking to one girl, she says, "Your lines are sometimes broken apart. Prepare yourself before you start. Not just in Shodo, but in other things too." She adds, "You tend to rush when you begin. Don't get anxious. Stay calm, set your position, then start."
+
+Koike says handwriting reveals a lot about a person, and she uses what she learns to connect and give guidance.
+
+Junior high student Itagoshi Kotaro has been studying with Koike for 4 years.
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261209de88766_E0000261308_L.jpg?w=800&ssl=1&quality=75" alt="Image 5: Itagoshi Kotaro, practicing Shodo"></div><p align="center"><em>Image 5: Itagoshi Kotaro, practicing Shodo</em></p>
+
+Itagoshi Kotaro, practicing Shodo
+
+Koike sometimes notices hesitance in his strokes, but she has seen his confidence shine in the past and pushes him to tap into that.
+
+She tells him: "Look how you write when using pencil, and the shape and the power. Now compare that with your brush work. Do the same with your brush, it will make a difference."
+
+Itagoshi says Shodo is having a positive influence on other aspects of his life, like basketball.
+
+He says, "Shodo has taught me to work hard and not give up. I feel like I can score more baskets now."
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261209de88766_E0000261309_L.jpg?w=800&ssl=1&quality=75" alt="Image 6: Koike, second from right, often meets former students."></div><p align="center"><em>Image 6: Koike, second from right, often meets former students.</em></p>
+
+Koike, second from right, often meets former students.
+
+Through her work, Koike leaves a lasting impression on her students.
+
+Many who have passed through her class still keep in touch, just to say thank you or to catch up.
+
+One who became a mother told Koike that she wanted her child to learn Shodo.
+
+Koike is not only keeping Shodo alive through her students, she has helped showcase the art on the world stage, where it can now be protected for generations to come.
+
+Koike says: "Every Shodo piece captures the tension in that moment. I want my students to embrace that feeling in their daily lives going forward. Through the UNESCO list, I hope people will learn about this side of Shodo too."
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/common/images/player_space_1280x720.png?w=800&ssl=1&quality=75" alt="Image 7"></div><p align="center"><em>Image 7</em></p>
 
 Tashiro Kyoko Anchor NHK World
-
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
-
-
----
-### Widening the safety net for Japan’s school absentees
-
-*2026-12-08 18:37｜NHK (Japan Broadcasting Corporation)*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261208de88187_E0000252982_L.jpg&q=75"></div>
-
-The vacant desks are a telltale sign. So are the morning rollcalls punctuated by silence. About 4 percent of children at elementary and junior high school age in Japan are absentees. The reasons they don't attend are often highly complex, but support is growing for these young stayaways and their parents.
-
-"I think kids who are absent from school don't really like adults who act too much like grown-ups," says a 15-year-old boy in Tokyo who stopped attending school five years ago. He has struggled with sleep, and relies on medication to prevent him from waking up. But he has since returned to class, and even chosen a high school for next year.
-
-An occupational therapist who specializes in children's mental health has been invaluable for the boy's energy levels. His regular home visits allowed them to form a tight bond. The therapist helped the boy find ways to take his medication without feeling pressure. They also play video games.
-
-There are many others across Japan in need of support. The number of children who are absent from school for at least 30 days a year has hit a record high for 13 straight years. The education ministry says there are almost 360,000 at elementary and junior high school age.
-
-But the problem needs more than just one blanket solution. Children can be highly complex, and support should be tailored to the individual. "When you're out of school, the last thing you want to hear is an adult telling you what's best," says the boy. "If a typical grown-up comes along and says they'll support you and get you back to school, it just doesn't sit right." The support he receives comes through a program set up six years ago by Tokyo-based doctor Oka Takuya, who says about 45 percent of the enquiries he receives are about children who don't want to go to school. "It's not unusual for them to have conditions like anxiety, which need professional support. Symptoms can be harder to treat if they progress, so early support is important," he says.
-
-Oka says some children are born with underlying issues or naturally have difficulties with social interactions. Others find it hard to control their impulses. "Not every absentee needs professional care, but it's important to have them properly assessed."
-
-Another expert from Sendai City, northeastern Japan, points to possible gaps in the safety nets provided by schools. "Teachers are often transferred elsewhere every three or four years, so they may not be able to keep track of how children are doing," says Takahashi Satomi, a visiting researcher at Chuo University who specializes in child mental health and suicide prevention. Takahashi suggests it could be time to find ways of providing continuous support within the community. "I think it's important to draw on the strength of local people," she says. She also says families in rural areas may have fewer support options. "So assistance within schools, including counselors, is also important."
-
-Being the parent of an absentee can be highly stressful. "At the time, he had stomachaches and seemed to have no energy," says Honjo Yoko about her 10-year-old son, who stopped going to school in Kobe City, western Japan, two years ago because of bullying.
-
-She tried to look after him as best she could, but she struggled with her own feelings of isolation. "My son's self-esteem was falling, and so was mine." But Honjo used her anguish to help others. She joined an initiative to support school absentees and their parents. Events are held regularly at more than 400 locations nationwide. The initiative provides a place for people to share their stories.
-
-"My child said something like, 'I don't want to live anymore,' and it really shocked me," said one mother at a recent event Honjo helped organize in Kobe. "My child also used to say 'I want to die,'" replies another mother. Honjo believes conversations like that can give struggling families some much-needed confidence. "Many parents are hurting, and raising a school absentee comes with a lot of pressure," she says. "There aren't many places where we can feel welcome on weekdays. I hope families can come here and feel at ease."
-
-Katsumata Chieko NHK World Correspondent
-
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
-
-
----
-### 94-year-old A-bomb survivor vows to keep fighting nukes
-
-*2026-12-04 22:02｜NHK (Japan Broadcasting Corporation)*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261204de86072_E0000241762_L.jpg&q=75"></div>
-
-Imagine witnessing a nuclear bomb explode. Tanaka Terumi knows firsthand what happens when it does. At 94, the co-chair of Japanese atomic bomb survivors group Nihon Hidankyo is going all out to warn the world of the insanity of using nuclear weapons.
-
-For decades now, Tanaka has dedicated himself to speaking out on the catastrophic consequences.
-
-His efforts helped pave the way for the 2017 Treaty on the Prohibition of Nuclear Weapons, the first international agreement to comprehensively ban nuclear arms. Tanaka says: “When the treaty was adopted, I was so happy. I thought that if nuclear-weapons states, and even Japan, could sign it, the world would change dramatically.”
-
-Tanaka says he couldn’t believe it when Russia invaded Ukraine while making nuclear threats. Israel later launched military operations in Gaza, and the United States and Iran are engaged in a conflict that began with US demanding Tehran end its nuclear program. Against the backdrop of these shifts in the international situation, France announced plans to increase its stockpile of nuclear warheads. Finland passed legislation to allow nuclear weapons onto its territory.
-
-But Tanaka says it's wrong to believe nuclear weapons can deter war.
-
-He says as long as people in nuclear-armed countries believe nuclear weapons are essential for deterrence and protecting their nations, the weapons will never be abolished. He adds that because people cannot imagine what it’s like to go through a nuclear attack, they come to believe using nuclear weapons for deterrence and protection is “somehow a good thing.” Tanaka says: “Using nuclear weapons is a crime. We need to create a world where people can say, automatically, that those who order their use are criminals.” He says, right now no one would be held responsible for using them, and an international order must be established that makes accountability possible.
-
-Despite Nihon Hidankyo being awarded the 2024 Nobel Peace Prize, Tanaka feels people still don't fully understand the suffering the atomic bombs inflicted. That conviction continues to drive his efforts. Tanaka was 13 years old on August 9, 1945 when US forces dropped the atomic bomb on Nagasaki. He was at home, about three kilometers from ground zero. He says he feared for his life. He narrowly escaped death but lost five of his relatives.
-
-For seven years after World War Two, Tanaka says survivors, known as hibakusha in Japan, were forced into silence during the Allied occupation. He says they weren't able to talk in public about the harm caused by the bombings. On top of that, he says, hibakusha felt the Japanese government had not adequately looked after them, leaving them isolated despite their suffering. Tanaka says the fact that atomic bomb survivors found themselves in such circumstances is still not widely known, even in Japan. He says: "Rumors about the effects of radiation spread unchecked, with no way to stop them, giving rise to discrimination. Talk began to circulate that survivors would become ill or give birth to children with disabilities."
-
-Tanaka says fear spread among atomic bomb survivors as people who appeared unharmed in the immediate aftermath suddenly fell ill and began dying one after another. He says initially he wasn't worried about himself. But the death of a friend from leukemia made him realize for the first time that he, too, could suffer the long-term effects of radiation exposure.
-
-Survivors kept quiet. But things changed after the 1954 US hydrogen bomb test at Bikini Atoll that exposed people in surrounding areas to radioactive fallout, including the crew of a Japanese fishing boat.
-
-Amid the outrage in Japan over the incident, survivors of Hiroshima and Nagasaki started to speak up in the hope of ridding the world of nuclear weapons. Tanaka says doing that wasn't easy for hibakusha. He says: "It is painful, after all. It's a cruel thing. When you ask someone to talk about their experience, you're forcing them to remember things they wish they could forget." But he adds: "If we don't talk about it, I don't think people can truly understand what happened to us. Despite the pain, we have no choice but to keep telling our stories." To Tanaka, the world today looks very different from the one he has long hoped for. Nuclear weapons are increasingly discussed not as arms that must never be used, but as deterrents to prevent war. Tanaka says: "Nuclear weapons are unlike any other weapon. They are weapons of mass murder. Just one can kill hundreds of thousands of people." He says that conveying that reality is a big challenge as the number of atomic bomb survivors is shrinking.
-
-The first Review Conference of the Parties to the Treaty on the Prohibition of Nuclear Weapons is being held in New York through Dec. 4. NHK asked Tanaka what he would say to the leaders of nuclear-armed states if he could speak with them directly. He said: "I'd say, you know what the consequences would be if you gave that order, don't you? It would be a criminal act. You must not speak lightly about something that must never be allowed to happen. You may be saying it merely as a threat, but there will be people who take those words seriously." Tanaka, now in his 90s, has embarked on a new challenge, becoming particularly focused on talking with young people.
-
-Talking with a gathering of young people, Tanaka says: "Your future is yours to create and yours to open up. What's important is to always seek a better future than the present." He says: "War never makes things better. Every war in history has shown that. The victims of the atomic bomb suffered unimaginably cruel deaths. That is why we must never go to war. Nothing is more precious than life." Tanaka remains dedicated to his mission of creating a nuclear-arms-free world. He says: "I saw with my own eyes how nuclear weapons killed people in horrific ways. Such things must never be allowed to happen again. As my awareness grew that I was a hibakusha, I came to feel this was what I was meant to devote my life to. It became my dream and my hope."
-
-Suzuki Yoshiko NHK World Producer
-
-Takaya Natsuko NHK World Producer
-
-Migita Chiyo NHK World Executive Producer
-
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
 
 ---
 ### Eye-popping mural marks 60 years of Japan-Singapore ties
 
-*2026-12-01 19:33｜NHK (Japan Broadcasting Corporation)*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261130de83980_E0000228726_L.jpg&q=75"></div>
+*2026-12-01 19:33*
 
 The students at a school in Singapore have gone big and bold to celebrate 60 years of diplomatic ties with Japan. They've transformed a campus wall into a dazzling mural with the help of globe-trotting artist Miyazaki Kensuke.
 
-Miyazaki loves bringing people together through art. And at the Japanese School Singapore, he has done exactly that. In November, hundreds of brush-toting children let their imaginations run wild on an outdoor wall. The students painted the flowers of both countries -- cherry blossoms for Japan and orchids for Singapore -- as part of Miyazaki's long-running mural project titled "Over the Wall." The idea has taken him around the world. He has visited more than 10 countries including Kenya, Ukraine and Papua New Guinea.
+Miyazaki loves bringing people together through art. And at the Japanese School Singapore, he has done exactly that. In November, hundreds of brush-toting children let their imaginations run wild on an outdoor wall.
 
-His connection with Singapore dates back to the aftermath of the March 2011 earthquake in northeastern Japan. A Japanese native living in the Southeast Asian country invited Miyazaki to visit after seeing the art he had created to encourage people hit by the disaster. "We started a project where Japanese people in Singapore created art for affected communities," says Miyazaki in October at his studio in Chiba Prefecture, east of Tokyo. "Fifteen years later, I wanted to return and create a mural there."
+The students painted the flowers of both countries -- cherry blossoms for Japan and orchids for Singapore -- as part of Miyazaki's long-running mural project titled "Over the Wall." The idea has taken him around the world. He has visited more than 10 countries including Kenya, Ukraine and Papua New Guinea.
 
-The Japanese School Singapore was founded in 1966, the same year Japan and Singapore established diplomatic relations. There are currently about 1,700 students across three campuses, making it one of the largest Japanese schools abroad. The children at the Changi Campus twice met Miyazaki online to discuss the mural's design. Suggestions included Singapore's most famous landmark, the Merlion; the national flags of both countries; and of course the students themselves.
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261130de83980_E0000228293_L.jpg?w=800&ssl=1&quality=75" alt="Image 1: The mural is located on the Japanese School Singapore's Changi Campus."></div><p align="center"><em>Image 1: The mural is located on the Japanese School Singapore&#x27;s Changi Campus.</em></p>
 
-Miyazaki was in Singapore to help the children bring his mural to life. He filmed the experience, and shared the footage with NHK. The artist says he was impressed by how internationally minded the students had become at such a young age. "The children had a strong international outlook. I wanted this project to spark their interest in the many countries where I've painted murals over the years. I hope this inspires them to stay connected to the wider world, and perhaps one day contribute themselves." The giant artwork they created is well timed. Japan and Singapore are marking six decades of friendly ties this year. Princess Aiko visited Singapore in November as part of the celebrations.
+The mural is located on the Japanese School Singapore's Changi Campus.
 
-Today, more than 4,000 Japanese companies operate in Singapore. The two countries cooperate closely on economics, security and human exchanges. It's a far cry from the days of World War Two. The now-defunct Imperial Japanese military occupied Singapore, then a British colony, between 1942 and 1945. Many civilians were killed, especially ethnic Chinese.
+His connection with Singapore dates back to the aftermath of the March 2011 earthquake in northeastern Japan. A Japanese native living in the Southeast Asian country invited Miyazaki to visit after seeing the art he had created to encourage people hit by the disaster.
 
-When NHK visited Miyazaki at his studio, he said the school mural project has provided an opportunity to reckon with that dark chapter. "When I first visited Singapore, I heard that some people still hold negative feelings toward Japan. I think that remains true to some extent. I wanted to create a positive symbol of the friendship that the two countries have developed over the past 60 years." More than 700 people were involved in painting the mural. Cranes, which symbolize peace in Japan, are seen flying toward the Merlion. There are rainbows and children. And at the center of the work is a large sun -- one of Miyazaki's main concepts. Perhaps most importantly, the project has emboldened the children and allowed them to see what kind of role they can play in the future.
+"We started a project where Japanese people in Singapore created art for affected communities," says Miyazaki in October at his studio in Chiba Prefecture, east of Tokyo. "Fifteen years later, I wanted to return and create a mural there."
 
-"I feel like I'm connecting Japan and Singapore," says 6th grader Ikeuchi Aya. "When I come back in the future and see the mural, I'll remember being part of this project. It's a picture full of memories." Her fellow pupil Nose Naota is looking forward to brightening the days of other people. "This mural contains everyone's thoughts and feelings. I hope the future students at Changi Campus will see it and smile."
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261130de83980_E0000228268_L.jpg?w=800&ssl=1&quality=75" alt="Image 2: Artist Miyazaki Kensuke speaks to NHK World at his studio in Chiba Prefecture."></div><p align="center"><em>Image 2: Artist Miyazaki Kensuke speaks to NHK World at his studio in Chiba Prefecture.</em></p>
+
+Artist Miyazaki Kensuke speaks to NHK World at his studio in Chiba Prefecture.
+
+The Japanese School Singapore was founded in 1966, the same year Japan and Singapore established diplomatic relations. There are currently about 1,700 students across three campuses, making it one of the largest Japanese schools abroad.
+
+The children at the Changi Campus twice met Miyazaki online to discuss the mural's design. Suggestions included Singapore's most famous landmark, the Merlion; the national flags of both countries; and of course the students themselves.
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261130de83980_E0000228426_L.jpg?w=800&ssl=1&quality=75" alt="Image 3: Miyazaki produced an initial sketch based on the students' ideas."></div><p align="center"><em>Image 3: Miyazaki produced an initial sketch based on the students&#x27; ideas.</em></p>
+
+Miyazaki produced an initial sketch based on the students' ideas.
+
+Miyazaki was in Singapore to help the children bring his mural to life. He filmed the experience, and shared the footage with NHK.
+
+The artist says he was impressed by how internationally minded the students had become at such a young age. "The children had a strong international outlook. I wanted this project to spark their interest in the many countries where I've painted murals over the years. I hope this inspires them to stay connected to the wider world, and perhaps one day contribute themselves."
+
+The giant artwork they created is well timed. Japan and Singapore are marking six decades of friendly ties this year. Princess Aiko visited Singapore in November as part of the celebrations.
+
+Today, more than 4,000 Japanese companies operate in Singapore. The two countries cooperate closely on economics, security and human exchanges.
+
+It's a far cry from the days of World War Two. The now-defunct Imperial Japanese military occupied Singapore, then a British colony, between 1942 and 1945. Many civilians were killed, especially ethnic Chinese.
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261130de83980_E0000228417_L.jpg?w=800&ssl=1&quality=75" alt="Image 4: Singapore was under Japanese occupation during World War Two."></div><p align="center"><em>Image 4: Singapore was under Japanese occupation during World War Two.</em></p>
+
+Singapore was under Japanese occupation during World War Two.
+
+When NHK visited Miyazaki at his studio, he said the school mural project has provided an opportunity to reckon with that dark chapter.
+
+"When I first visited Singapore, I heard that some people still hold negative feelings toward Japan. I think that remains true to some extent. I wanted to create a positive symbol of the friendship that the two countries have developed over the past 60 years."
+
+More than 700 people were involved in painting the mural. Cranes, which symbolize peace in Japan, are seen flying toward the Merlion. There are rainbows and children. And at the center of the work is a large sun -- one of Miyazaki's main concepts.
+
+Perhaps most importantly, the project has emboldened the children and allowed them to see what kind of role they can play in the future.
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261130de83980_E0000228298_L.jpg?w=800&ssl=1&quality=75" alt="Image 5: Ikeuchi Aya helped to organize and paint the mural."></div><p align="center"><em>Image 5: Ikeuchi Aya helped to organize and paint the mural.</em></p>
+
+Ikeuchi Aya helped to organize and paint the mural.
+
+"I feel like I'm connecting Japan and Singapore," says 6th grader Ikeuchi Aya. "When I come back in the future and see the mural, I'll remember being part of this project. It's a picture full of memories."
+
+Her fellow pupil Nose Naota is looking forward to brightening the days of other people. "This mural contains everyone's thoughts and feelings. I hope the future students at Changi Campus will see it and smile."
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/common/images/player_space_1280x720.png?w=800&ssl=1&quality=75" alt="Image 6"></div><p align="center"><em>Image 6</em></p>
+
+Broadcast on November 26
 
 Hirata Miyu NHK World Correspondent
-
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
 
 ---
 ### Japan's defense revamp: Will its non-nuclear policy hold?
 
-*2026-11-27 18:57｜NHK (Japan Broadcasting Corporation)*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261126de82127_E0000216915_L.jpg&q=75"></div>
+*2026-11-27 18:57*
 
 The Japanese government is planning to revise the country's three key national security documents by the end of 2026. The move has prompted discussions within the ruling coalition on a range of security issues, as well as pushback from some opposition parties. One of the major points of debate is the Three Non-Nuclear Principles, which state the country shall not possess, produce or permit the introduction of nuclear weapons.
 
-The key national security documents are the National Security Strategy, the National Defense Strategy and the Defense Buildup Program, which outline the government's basic policies on national security and defense. The documents were adopted in 2022. The revision had originally been scheduled for 2027. But after Prime Minister Takaichi Sanae took office in October 2025, she brought the timetable forward. She said in her first policy speech at the Diet: "It is necessary for Japan to fundamentally strengthen its defense capabilities. We will begin deliberations with the aim of revising the three security documents by the end of next year."
+The key national security documents are the National Security Strategy, the National Defense Strategy and the Defense Buildup Program, which outline the government's basic policies on national security and defense. The documents were adopted in 2022.
 
-The government says one reason for accelerating the process is what it describes as changes in the security environment. Tokyo is closely monitoring China's defense moves. The Japanese Defense Ministry says Chinese defense spending has roughly doubled compared to 10 years ago. Beijing is also increasing naval activity in the Pacific Ocean and surrounding waters. The government is also considering new methods of warfare in the wake of the Russian invasion of Ukraine, and the conflict in the Middle East. Large numbers of low-cost uncrewed aerial vehicles have been deployed, and combined attacks involving missiles and drones have also been carried out. In addition, AI is reportedly being used to analyze the situation on the battlefield and for command and control.
+The revision had originally been scheduled for 2027. But after Prime Minister Takaichi Sanae took office in October 2025, she brought the timetable forward.
 
-The ruling coalition has already begun discussions on the planned revision. Topics have included strengthening Japan's defense industrial base and raising defense spending. Several issues in particular have been drawing a lot of attention. One is whether Japan should review the Three Non-Nuclear Principles. Another is whether the country should consider acquiring nuclear-powered submarines. They can operate for extended periods and reach speeds several times faster than diesel-powered submarines. But they require specialized technical expertise for maintenance, repair and operation, resulting in enormous costs. Although generally not considered nuclear weapons if their primary purpose is propulsion, the actual possession of such submarines could spark debate from the perspective of the peaceful use of nuclear energy. The third is the level of defense spending needed in the years ahead. When the documents were adopted in 2022, the goal was set to secure approximately 43 trillion yen over five years and to bring defense spending and related expenses to 2 percent of GDP by fiscal 2027. The target of 2 percent of GDP was achieved ahead of schedule during fiscal year 2025. Meanwhile, the United States has called on its allies to adopt a benchmark of 3.5 percent of GDP.
+She said in her first policy speech at the Diet: "It is necessary for Japan to fundamentally strengthen its defense capabilities. We will begin deliberations with the aim of revising the three security documents by the end of next year."
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261126de82127_E0000216622_L.jpg?w=800&ssl=1&quality=75" alt="Image 1: Chinese military parade in 2025"></div><p align="center"><em>Image 1: Chinese military parade in 2025</em></p>
+
+Chinese military parade in 2025
+
+The government says one reason for accelerating the process is what it describes as changes in the security environment. Tokyo is closely monitoring China's defense moves. The Japanese Defense Ministry says Chinese defense spending has roughly doubled compared to 10 years ago. Beijing is also increasing naval activity in the Pacific Ocean and surrounding waters.
+
+The government is also considering new methods of warfare in the wake of the Russian invasion of Ukraine, and the conflict in the Middle East. Large numbers of low-cost uncrewed aerial vehicles have been deployed, and combined attacks involving missiles and drones have also been carried out. In addition, AI is reportedly being used to analyze the situation on the battlefield and for command and control.
+
+The ruling coalition has already begun discussions on the planned revision. Topics have included strengthening Japan's defense industrial base and raising defense spending.
+
+Several issues in particular have been drawing a lot of attention.
+
+One is whether Japan should review the Three Non-Nuclear Principles.
+
+Another is whether the country should consider acquiring nuclear-powered submarines.
+
+They can operate for extended periods and reach speeds several times faster than diesel-powered submarines. But they require specialized technical expertise for maintenance, repair and operation, resulting in enormous costs. Although generally not considered nuclear weapons if their primary purpose is propulsion, the actual possession of such submarines could spark debate from the perspective of the peaceful use of nuclear energy.
+
+The third is the level of defense spending needed in the years ahead.
+
+When the documents were adopted in 2022, the goal was set to secure approximately 43 trillion yen over five years and to bring defense spending and related expenses to 2 percent of GDP by fiscal 2027. The target of 2 percent of GDP was achieved ahead of schedule during fiscal year 2025. Meanwhile, the United States has called on its allies to adopt a benchmark of 3.5 percent of GDP.
 
 NHK World's Senior Political Correspondent Oikawa Jun analyzes one of the major issues.
 
@@ -896,35 +1168,67 @@ Q. Which topic in particular is drawing public attention?
 
 Among these three topics, the debate over the Three Non-Nuclear Principles is attracting the greatest interest because of its historical significance.
 
-Japan is still the only country where nuclear weapons have been used in war. A decade after the 1945 atomic bombings of Hiroshima and Nagasaki, it enacted the Atomic Energy Basic Act. The act limits the research, development and use of nuclear energy to peaceful purposes. As debates continued over the Japan-US security alliance, former Prime Minister Sato Eisaku articulated the Three Non-Nuclear Principles as a fundamental principle regarding nuclear weapons in 1967. Successive administrations have adhered to this. Many people regard them as a cornerstone of Japan's identity as a peaceful nation. So any move to review them is likely to be controversial.
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261126de82127_E0000216623_L.jpg?w=800&ssl=1&quality=75" alt="Image 2: Japan's defense revamp: Will its non-nuclear policy hold?"></div><p align="center"><em>Image 2: Japan&#x27;s defense revamp: Will its non-nuclear policy hold?</em></p>
+
+Japan is still the only country where nuclear weapons have been used in war.
+
+A decade after the 1945 atomic bombings of Hiroshima and Nagasaki, it enacted the Atomic Energy Basic Act. The act limits the research, development and use of nuclear energy to peaceful purposes.
+
+As debates continued over the Japan-US security alliance, former Prime Minister Sato Eisaku articulated the Three Non-Nuclear Principles as a fundamental principle regarding nuclear weapons in 1967. Successive administrations have adhered to this.
+
+Many people regard them as a cornerstone of Japan's identity as a peaceful nation. So any move to review them is likely to be controversial.
 
 Q. How have the ruling parties been approaching the issue?
 
-There are differences of opinion between the ruling Liberal Democratic Party and its smaller coalition partner, the Japan Innovation Party. The two parties began talks this month after drawing up separate proposals.
+There are differences of opinion between the ruling Liberal Democratic Party and its smaller coalition partner, the Japan Innovation Party.
 
-The LDP proposal does not mention revising the Three Non-Nuclear Principles, and some members argue that a review is unnecessary. But the JIP argues that Japan should reconsider one of the principles, about not allowing nuclear weapons to be brought into the country. Party officials say it is possible that US naval vessels carrying nuclear missiles may want to make port calls in Japan in the future. With that in mind, the party is pushing for a broader review.
+The two parties began talks this month after drawing up separate proposals.
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261126de82127_E0000215685_L.jpg?w=800&ssl=1&quality=75" alt="Image 3: The first meeting of the working team members from the ruling coalition parties on November 10"></div><p align="center"><em>Image 3: The first meeting of the working team members from the ruling coalition parties on November 10</em></p>
+
+The first meeting of the working team members from the ruling coalition parties on November 10
+
+The LDP proposal does not mention revising the Three Non-Nuclear Principles, and some members argue that a review is unnecessary.
+
+But the JIP argues that Japan should reconsider one of the principles, about not allowing nuclear weapons to be brought into the country. Party officials say it is possible that US naval vessels carrying nuclear missiles may want to make port calls in Japan in the future. With that in mind, the party is pushing for a broader review.
 
 Q. How has this gone down with opposition parties and the public?
 
-Many opposition lawmakers argue that the Three Non-Nuclear Principles should be maintained. A lawmaker from the Democratic Party for the People says Japan needs to be careful not to give the impression it is stepping back from nuclear non-proliferation, as there could be major diplomatic consequences. NHK found that after the Takaichi cabinet was formed, there was a sharp increase in the number of written opinions sent from local assemblies across the country to the Diet calling for upholding the Three Non-Nuclear Principles.
+Many opposition lawmakers argue that the Three Non-Nuclear Principles should be maintained. A lawmaker from the Democratic Party for the People says Japan needs to be careful not to give the impression it is stepping back from nuclear non-proliferation, as there could be major diplomatic consequences.
 
-NHK requested that the Upper House secretariat provide a list of written opinions whose titles include the phrases "Three Non-Nuclear Principles" and "3 Non-Nuclear Principles." The list has the date of receipt, title and name of the local assembly. According to the list, since the formation of the Takaichi cabinet on October 21 last year through last month, 286 written opinions calling for the "upholding," "respecting" and "legislation" of the Three Non-Nuclear Principles have been received. The number this year is the highest since July 2000, when the secretariat began accepting written opinions.
+NHK found that after the Takaichi cabinet was formed, there was a sharp increase in the number of written opinions sent from local assemblies across the country to the Diet calling for upholding the Three Non-Nuclear Principles.
 
-Concerns have also been raised by Nihon Hidankyo, the group representing atomic bomb survivors that won the Nobel Peace Prize in 2024. Secretary General Hamasumi Jiro told NHK, "The Three Non-Nuclear Principles have long been a cornerstone of national policy, and we must continue to uphold them." He added, "I hope people will once again reflect on what kind of country Japan should be, remembering the lessons of 81 years ago."
+NHK requested that the Upper House secretariat provide a list of written opinions whose titles include the phrases "Three Non-Nuclear Principles" and "3 Non-Nuclear Principles." The list has the date of receipt, title and name of the local assembly.
 
-The issue has also galvanized public opinion. In an NHK telephone poll conducted in August, 59 percent of respondents said the Three Non-Nuclear Principles should be maintained, while 33 percent said they should be revised. Japan's security environment is becoming increasingly challenging. But the debate now underway is about more than just security policy. It also raises fundamental questions about the direction Japan should take in the years ahead.
+According to the list, since the formation of the Takaichi cabinet on October 21 last year through last month, 286 written opinions calling for the "upholding," "respecting" and "legislation" of the Three Non-Nuclear Principles have been received. The number this year is the highest since July 2000, when the secretariat began accepting written opinions.
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261126de82127_E0000215681_L.jpg?w=800&ssl=1&quality=75" alt="Image 4: Hamasumi Jiro, Secretary General, Nihon Hidankyo on November 10"></div><p align="center"><em>Image 4: Hamasumi Jiro, Secretary General, Nihon Hidankyo on November 10</em></p>
+
+Hamasumi Jiro, Secretary General, Nihon Hidankyo on November 10
+
+Concerns have also been raised by Nihon Hidankyo, the group representing atomic bomb survivors that won the Nobel Peace Prize in 2024.
+
+Secretary General Hamasumi Jiro told NHK, "The Three Non-Nuclear Principles have long been a cornerstone of national policy, and we must continue to uphold them."
+
+He added, "I hope people will once again reflect on what kind of country Japan should be, remembering the lessons of 81 years ago."
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261126de82127_E0000215778_L.jpg?w=800&ssl=1&quality=75" alt="Image 5: Japan's defense revamp: Will its non-nuclear policy hold?"></div><p align="center"><em>Image 5: Japan&#x27;s defense revamp: Will its non-nuclear policy hold?</em></p>
+
+The issue has also galvanized public opinion. In an NHK telephone poll conducted in August, 59 percent of respondents said the Three Non-Nuclear Principles should be maintained, while 33 percent said they should be revised.
+
+Japan's security environment is becoming increasingly challenging. But the debate now underway is about more than just security policy. It also raises fundamental questions about the direction Japan should take in the years ahead.
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/common/images/player_space_1280x720.png?w=800&ssl=1&quality=75" alt="Image 6"></div><p align="center"><em>Image 6</em></p>
+
+Broadcast on November 24
 
 Oikawa Jun NHK World Senior Political Correspondent
-
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
 
 ---
 ### Heisei-era nostalgia drives spending among women
 
-*2026-11-25 18:21｜NHK (Japan Broadcasting Corporation)*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261124de80329_E0000208481_L.jpg&q=75"></div>
+*2026-11-25 18:21*
 
 Character goods and sparkling toy accessories from Japan's Heisei era of the 1990s and 2000s are making a comeback. Leading the nostalgia-driven "Heisei Girl" trend are women buying products that bring back happy childhood memories. The phenomenon is driving sales, ranging from capsule toys costing just a few hundred yen to luxury jewelry worth thousands of dollars.
 
@@ -932,25 +1236,71 @@ Pendant accessories sold in sets with chocolate came out at the end of the 1970s
 
 Sebon Star's swan design was especially popular in the 2000s. It has returned as fine jewelry with real gemstones like topaz and amethyst. The most expensive one goes for about 1,200 dollars.
 
-Many visitors to a pop-up store in Tokyo were fans as children. Some shared their memories of the products. One said, "I loved toy necklaces when I was a child." Another remarked, "I liked the key-shaped designs." One 32-year-old woman claimed to have collected every item in the series. She added: "I'm wearing a piece from the first collection. Sometimes shop staff who like Heisei-era items recognize it right away and ask, 'Is that Sebon Star jewelry?'"
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261124de80329_E0000208494_L.jpg?w=800&ssl=1&quality=75" alt="Image 1: Beloved toy necklaces are returning, this time with real gemstones and grown-up price tags."></div><p align="center"><em>Image 1: Beloved toy necklaces are returning, this time with real gemstones and grown-up price tags.</em></p>
 
-The fine jewelry collection was created through a collaboration between confectionery maker Kabaya Foods and jewelry maker Karatz. According to the creators, the collection was designed to bring childhood memories to life and allow women to reconnect with the excitement they once felt as young girls. Shiono Miwa at Karatz, who came up with the project, was also a fan of Sebon Star. She says the response has been stronger than expected. She adds: "We started this project just before the 'Heisei Girl' trend became popular. The timing was perfect, and it got a lot of attention."
+Beloved toy necklaces are returning, this time with real gemstones and grown-up price tags.
 
-Another item from the Heisei era that is enjoying a resurgence is the egg-shaped handheld electronic toy game Tamagotchi. Initially released in 1996, the game was a hit by giving kids the opportunity to raise virtual pets. Players were tasked with feeding and caring for their pet, which was represented by a few black dots. For office worker Takahashi Ayaka, a character from the game has become a source of comfort during a stressful time. After recently changing jobs, she says the character she loved as a child has helped her through the transition. She explains: "This goofy face relaxes me after work. It warms my heart." She is now hooked on capsule toys featuring the character. She visits stores about once a week searching for new releases.
+Many visitors to a pop-up store in Tokyo were fans as children. Some shared their memories of the products. One said, "I loved toy necklaces when I was a child." Another remarked, "I liked the key-shaped designs."
+
+One 32-year-old woman claimed to have collected every item in the series. She added: "I'm wearing a piece from the first collection. Sometimes shop staff who like Heisei-era items recognize it right away and ask, 'Is that Sebon Star jewelry?'"
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261124de80329_E0000208404_L.jpg?w=800&ssl=1&quality=75" alt="Image 2: A pop-up store in Tokyo sells real jewelry inspired by Heisei-era toy necklaces."></div><p align="center"><em>Image 2: A pop-up store in Tokyo sells real jewelry inspired by Heisei-era toy necklaces.</em></p>
+
+A pop-up store in Tokyo sells real jewelry inspired by Heisei-era toy necklaces.
+
+The fine jewelry collection was created through a collaboration between confectionery maker Kabaya Foods and jewelry maker Karatz. According to the creators, the collection was designed to bring childhood memories to life and allow women to reconnect with the excitement they once felt as young girls.
+
+Shiono Miwa at Karatz, who came up with the project, was also a fan of Sebon Star. She says the response has been stronger than expected. She adds: "We started this project just before the 'Heisei Girl' trend became popular. The timing was perfect, and it got a lot of attention."
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261124de80329_E0000207536_L.jpg?w=800&ssl=1&quality=75" alt="Image 3: Decades after the craze, Tamagotchi characters are helping adults unwind from modern stresses."></div><p align="center"><em>Image 3: Decades after the craze, Tamagotchi characters are helping adults unwind from modern stresses.</em></p>
+
+Decades after the craze, Tamagotchi characters are helping adults unwind from modern stresses.
+
+Another item from the Heisei era that is enjoying a resurgence is the egg-shaped handheld electronic toy game Tamagotchi. Initially released in 1996, the game was a hit by giving kids the opportunity to raise virtual pets. Players were tasked with feeding and caring for their pet, which was represented by a few black dots.
+
+For office worker Takahashi Ayaka, a character from the game has become a source of comfort during a stressful time. After recently changing jobs, she says the character she loved as a child has helped her through the transition. She explains: "This goofy face relaxes me after work. It warms my heart."
+
+She is now hooked on capsule toys featuring the character. She visits stores about once a week searching for new releases.
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261124de80329_E0000208530_L.jpg?w=800&ssl=1&quality=75" alt="Image 4: Takahashi Ayaka says her collection began about a year ago."></div><p align="center"><em>Image 4: Takahashi Ayaka says her collection began about a year ago.</em></p>
+
+Takahashi Ayaka says her collection began about a year ago.
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261124de80329_E0000208459_L.jpg?w=800&ssl=1&quality=75" alt="Image 5: There are more than 900 specialty capsule toy stores across Japan."></div><p align="center"><em>Image 5: There are more than 900 specialty capsule toy stores across Japan.</em></p>
+
+There are more than 900 specialty capsule toy stores across Japan.
 
 Nostalgia-driven consumption is helping fuel Japan's capsule toy market. Collectors are chasing new releases to relive the excitement they felt as children. The market reached approximately 196 billion yen in fiscal 2025, marking a record high and an increase of about 40 percent from the previous year.
 
-The number of specialty capsule toy stores nationwide has also surpassed 920, up by more than 200 from a year earlier. One devoted fan is Kai Azusa, a homemaker raising two children. Her collection room contains more than 1,000 capsule toys and other items. She is particularly fond of food-themed items and has been collecting them since childhood. Kai enjoys browsing capsule toy machines while shopping at supermarkets. She sometimes spends tens of thousands of yen in a single month.
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261124de80329_E0000208505_L.jpg?w=800&ssl=1&quality=75" alt="Image 6: Heisei-era nostalgia drives spending among women"></div><p align="center"><em>Image 6: Heisei-era nostalgia drives spending among women</em></p>
+
+The number of specialty capsule toy stores nationwide has also surpassed 920, up by more than 200 from a year earlier.
+
+One devoted fan is Kai Azusa, a homemaker raising two children. Her collection room contains more than 1,000 capsule toys and other items. She is particularly fond of food-themed items and has been collecting them since childhood. Kai enjoys browsing capsule toy machines while shopping at supermarkets. She sometimes spends tens of thousands of yen in a single month.
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261124de80329_E0000207388_L.jpg?w=800&ssl=1&quality=75" alt="Image 7: Kai Azusa has collections of key chains she got from capsule toy machines."></div><p align="center"><em>Image 7: Kai Azusa has collections of key chains she got from capsule toy machines.</em></p>
+
+Kai Azusa has collections of key chains she got from capsule toy machines.
 
 Kai says: "These are my treasures. When I was in elementary school, my allowance was limited, so my mother could only buy me a few of them. Now that I'm an adult, I have more money. I can get the same sparkle I felt as a child. Nostalgia is a big part of it."
 
-Experts say nostalgia-driven spending is becoming increasingly common as consumers seek comfort and emotional satisfaction in uncertain times. Hirose Ryo of the NLI Research Institute specializes in youth culture and consumer trends. He says many people are looking for purchases that provide joy today and motivation for the future.
+Experts say nostalgia-driven spending is becoming increasingly common as consumers seek comfort and emotional satisfaction in uncertain times.
 
-He says: "Many consumers are looking for purchases that make them happy today and energize them for tomorrow. I think nostalgia-driven consumption will continue to drive a trend in which older products are revived and their value is rediscovered.” From affordable items costing only a few hundred yen to premium collectibles and jewelry, childhood memories are being transformed into products for adult consumers. For many women, nostalgia has become more than a feeling. It has become a powerful reason to buy.
+Hirose Ryo of the NLI Research Institute specializes in youth culture and consumer trends. He says many people are looking for purchases that provide joy today and motivation for the future.
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261124de80329_E0000207389_L.jpg?w=800&ssl=1&quality=75" alt="Image 8: NHK World's Moritani Hinako speaks with Hirose Ryo of the NLI Research Institute."></div><p align="center"><em>Image 8: NHK World&#x27;s Moritani Hinako speaks with Hirose Ryo of the NLI Research Institute.</em></p>
+
+NHK World's Moritani Hinako speaks with Hirose Ryo of the NLI Research Institute.
+
+He says: "Many consumers are looking for purchases that make them happy today and energize them for tomorrow. I think nostalgia-driven consumption will continue to drive a trend in which older products are revived and their value is rediscovered.”
+
+From affordable items costing only a few hundred yen to premium collectibles and jewelry, childhood memories are being transformed into products for adult consumers. For many women, nostalgia has become more than a feeling. It has become a powerful reason to buy.
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/common/images/player_space_1280x720.png?w=800&ssl=1&quality=75" alt="Image 9"></div><p align="center"><em>Image 9</em></p>
+
+Broadcast on November 17
 
 Moritani Hinako NHK World Correspondent
-
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
 
 ---
@@ -958,7 +1308,7 @@ Moritani Hinako NHK World Correspondent
 
 *2026-11-24 18:18｜NHK (Japan Broadcasting Corporation)*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261124de80403_E0000204359_L.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261203234212im_/https:/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261124de80403_E0000204359_L.jpg?w=800&quality=75"></div>
 
 People are once again flocking to Okinawa Prefecture's most prized architectural gem. Seven years after a devastating fire, the main hall of Shuri Castle in Naha has been meticulously restored and reopened to the public.
 
@@ -988,7 +1338,7 @@ Video: Shuri Castle: Rebuilding the symbol of Okinawa https://www3.nhk.or.jp/nhk
 
 *2026-11-22 17:45｜NHK (Japan Broadcasting Corporation)*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261122de79804_E0000200743_L.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261203031524im_/https:/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261122de79804_E0000200743_L.jpg?w=800&quality=75"></div>
 
 Government officials held a ceremony in Okinawa Prefecture on Sunday to mark the reconstruction of Shuri Castle's main hall.
 
@@ -1012,7 +1362,7 @@ Gold coins depicting the main hall of Shuri Castle went on sale on Sunday to mar
 
 *2026-11-20 18:55｜NHK (Japan Broadcasting Corporation)*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261120de78833_E0000196044_L.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261120113114im_/https:/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261120de78833_E0000196044_L.jpg?w=800&quality=75"></div>
 
 The APEC summit in Shenzhen has drawn attention not for its formal agenda, but rather for a series of high-profile meetings between world leaders.
 
@@ -1062,125 +1412,399 @@ For Trump, Xi and Putin, the summit provided a chance to project strength abroad
 ---
 ### Trump, Xi, Putin hold historic summit
 
-*2026-11-19 22:53｜NHK (Japan Broadcasting Corporation)*
+*2026-11-19 22:53*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261119de78401_E0000192042_L.jpg&q=75"></div>
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/logo-world_rect.svg" alt="Image 2: NHK WORLD-JAPAN"></div><p align="center"><em>Image 2: NHK WORLD-JAPAN</em></p>
+
+Search News
+
+Languages
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/common/images/player_space_1280x720.png?w=800&ssl=1&quality=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+
+Thursday Nov. 19, 2026
+
+* Copy link;) ;) * ;) * ;) * ;)
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_share.svg"></div>
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_facebook.svg"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fcommon%2Fimages%2Fx.png&q=75"></div>
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_line.svg"></div>
 
 The US, Chinese and Russian leaders have held a trilateral summit for the first time ever. The historic talks between Presidents Donald Trump, Xi Jinping and Vladimir Putin took place in Shenzhen, China.
 
-President Trump said: "The historic summit offers us the chance to seek out new opportunities and approaches on a range of very important issues, most of them everybody in this room knows, and hopefully to create a better future for all of us, a very much better future, and safer future. As the world's three largest nuclear powers by far, the United States, Russia and China are uniquely positioned to discuss how to reduce the number of nuclear weapons on earth, and also to lessen the risk that those weapons will ever be used." President Xi said: "The first gathering of the three countries' top leaders is of groundbreaking significance. If major powers cooperate, the world will be stable. If they clash, the world will be in chaos." President Putin said: "I would like to thank China for arranging the meeting. We three countries are victors of World War Two." Putin also said they share the responsibility of maintaining world peace and security. China's state media says the three leaders have adopted a "peace declaration". They reportedly say the International Criminal Court and other institutions should not abuse their jurisdiction. The meeting took place on the sidelines of the Asia-Pacific Economic Cooperation summit.
+President Trump said: "The historic summit offers us the chance to seek out new opportunities and approaches on a range of very important issues, most of them everybody in this room knows, and hopefully to create a better future for all of us, a very much better future, and safer future. As the world's three largest nuclear powers by far, the United States, Russia and China are uniquely positioned to discuss how to reduce the number of nuclear weapons on earth, and also to lessen the risk that those weapons will ever be used."
 
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261119de78401_E0000192315_L.jpg?w=800&ssl=1&quality=75" alt="Image 16: Trump, Xi, Putin hold historic summit"></div><p align="center"><em>Image 16: Trump, Xi, Putin hold historic summit</em></p>
+
+President Xi said: "The first gathering of the three countries' top leaders is of groundbreaking significance. If major powers cooperate, the world will be stable. If they clash, the world will be in chaos."
+
+President Putin said: "I would like to thank China for arranging the meeting. We three countries are victors of World War Two." Putin also said they share the responsibility of maintaining world peace and security.
+
+China's state media says the three leaders have adopted a "peace declaration". They reportedly say the International Criminal Court and other institutions should not abuse their jurisdiction.
+
+The meeting took place on the sidelines of the Asia-Pacific Economic Cooperation summit.
+
+Information
+
+* NHK WORLD-JAPAN Press Kit for FY 2026 released * [International Public Service Media Reaffirm Their Role at the Tokyo meeting, Hosted by NHK WORLD-JAPAN[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/20260424_dg8_tokyo_2026_press_release.pdf) * [Accessibility features on the NHK WORLD-JAPAN website[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/accessibility_features_on_the_nhk_world_japan_website_20251023.pdf) * [Termination of NHK WORLD-JAPAN Verification Cards[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/trmination_of_nhk_world_japan_verification_cards_20250217.pdf) * Japan Life Guide – Make Life in Japan More Enjoyable!
+
+Apps
+
+*
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/logo_world.svg" alt="Image 26: NHK WORLD JAPAN"></div><p align="center"><em>Image 26: NHK WORLD JAPAN</em></p>
+
+Podcasts
+
+*
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/icon-podcast.svg" alt="Image 27: Podcast"></div><p align="center"><em>Image 27: Podcast</em></p>
+
+Follow Us
+
+*You will leave the NHK WORLD-JAPAN website
+
+NHK (Japan Broadcasting Corporation) Japan's only public media organization
+
+* Use of our service is subject to the Terms of Use * Privacy (For Users outside EEA & UK) * Privacy (For Users in EEA & UK) * Cookie * About NHK WORLD-JAPAN * About NHK * Contact Us * FAQ * For Users Living in Japan
+
+Copyright NHK (Japan Broadcasting Corporation) All rights reserved.
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/gf_nhk_logo_gray.svg" alt="Image 33: NHK"></div><p align="center"><em>Image 33: NHK</em></p>
+
+Our site uses cookies and other technologies to give you the best possible experience. By using this site you are consenting to their use and accept our policies. Learn more...
 
 
 ---
 ### Former Japanese diplomat on US-China-Russia talks
 
-*2026-11-19 19:28｜NHK (Japan Broadcasting Corporation)*
+*2026-11-19 19:28*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261119de78298_E0000191859_L.jpg&q=75"></div>
+The summit between the leaders of the US, China and Russia is drawing close attention in Japan as well. Foreign policy experts here say that although Japan is not a superpower, it has significant influence in the region, and it is an important time for Japan's diplomatic efforts.
 
-The summit between the leaders of the US, China and Russia is drawing close attention in Japan as well. Foreign policy experts here say that although Japan is not a superpower, it has significant influence in the region, and it is an important time for Japan's diplomatic efforts. NHK World spoke with Ishii Masafumi, a former Japanese Ambassador to Indonesia, on the implications of the summit.
+NHK World spoke with Ishii Masafumi, a former Japanese Ambassador to Indonesia, on the implications of the summit.
 
-Ishii says, "From a wider perspective, my sense is, you should not, you should neither, overestimate nor underestimate the meaning of this meeting." To understand the significance of the US-China-Russia talks, former Ambassador Ishii referred to the Yalta Conference, which was held near the end of World War Two. The meeting brought together British Prime Minister Winston Churchill, US President Franklin Roosevelt, and Soviet leader Joseph Stalin. Their talks helped determine the shape of the international order in the postwar era.
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261119de78298_E0000191705_L.jpg?w=800&ssl=1&quality=75" alt="Image 1: Ishii Masafumi was a Japanese Ambassador to Indonesia."></div><p align="center"><em>Image 1: Ishii Masafumi was a Japanese Ambassador to Indonesia.</em></p>
 
-Ishii says: "This is called Yalta 2.0. But Yalta 1.0 had a common agenda, which is to decide how to finish the war, and then how to construct the structure of the sort of order after the Second World War." But to Ishii, this time, there is "no common agenda." Ishii does not think there will be any meaningful agreement, which he says means this meeting is without a common basis. He says: "This meeting is not sustainable. This may be the one-shot meeting, so you should not overestimate it." Ishii went on to say that on the other hand, the summit should not be underestimated, because it may be the beginning of a more radical United States. He added that this comes in the wake of President Trump's defeat in the midterm election because he does not have to worry about the election result, particularly in foreign policy.
+Ishii Masafumi was a Japanese Ambassador to Indonesia.
 
-The former diplomat points out that international relations may become "more unpredictable." He says it raises concerns about major powers discussing regional issues without the direct participation of countries most affected by them. Ishii warns: "It's bad news for alliance partners because the US is ready to make decisions on things which have an impact on alliance partners in the region, not only Japan, but also Korea, the Philippines, Taiwan maybe. So as I said, this is a sign of the beginning of President Trump becoming, more aggressive, more radical." Ishii pointed to how the possible outcome of the talks could impact Japan: "I think best scenario for us is for all three of them to agree on some sort of, nuclear disarmament in China. Or at least to start a regular dialogue about the nuclear management, nuclear weapon management for China's nuclear arsenal. If that happens, that is the best-case scenario. Worst agenda is consensus to be built by three leaders on the future over North Korea, which would perhaps go against our interests or our wishes, like accepting North Korea as a nuclear weapon state."
+Ishii says, "From a wider perspective, my sense is, you should not, you should neither, overestimate nor underestimate the meaning of this meeting."
 
-The former ambassador explains Japan's influence will ultimately depend on how actively it chooses to engage: "Japan is not a superpower. Japan is not a global power. But Japan is a very important, significant regional power which has the global reach. But Japan does have a global impact. So I think Japan still has the chance to, put it in this way, sort of punching above the weight. And then, it's up to how Japan behaves, what Japan is going to do." Ishii says Japan's role in the region will be determined not by its size, but by the choices it makes and in order for Japan to stay influential, it should be more proactive in the international community.
+To understand the significance of the US-China-Russia talks, former Ambassador Ishii referred to the Yalta Conference, which was held near the end of World War Two. The meeting brought together British Prime Minister Winston Churchill, US President Franklin Roosevelt, and Soviet leader Joseph Stalin. Their talks helped determine the shape of the international order in the postwar era.
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261119de78298_E0000192088_L.jpg?w=800&ssl=1&quality=75" alt="Image 2: The Yalta Conference was held in 1945."></div><p align="center"><em>Image 2: The Yalta Conference was held in 1945.</em></p>
+
+The Yalta Conference was held in 1945.
+
+Ishii says: "This is called Yalta 2.0. But Yalta 1.0 had a common agenda, which is to decide how to finish the war, and then how to construct the structure of the sort of order after the Second World War." But to Ishii, this time, there is "no common agenda." Ishii does not think there will be any meaningful agreement, which he says means this meeting is without a common basis. He says: "This meeting is not sustainable. This may be the one-shot meeting, so you should not overestimate it."
+
+Ishii went on to say that on the other hand, the summit should not be underestimated, because it may be the beginning of a more radical United States. He added that this comes in the wake of President Trump's defeat in the midterm election because he does not have to worry about the election result, particularly in foreign policy.
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261119de78298_E0000192089_L.jpg?w=800&ssl=1&quality=75" alt="Image 3: US President Donald Trump, Chinese President Xi Jinping, Russian President Vladimir Putin"></div><p align="center"><em>Image 3: US President Donald Trump, Chinese President Xi Jinping, Russian President Vladimir Putin</em></p>
+
+US President Donald Trump, Chinese President Xi Jinping, Russian President Vladimir Putin
+
+The former diplomat points out that international relations may become "more unpredictable." He says it raises concerns about major powers discussing regional issues without the direct participation of countries most affected by them.
+
+Ishii warns: "It's bad news for alliance partners because the US is ready to make decisions on things which have an impact on alliance partners in the region, not only Japan, but also Korea, the Philippines, Taiwan maybe. So as I said, this is a sign of the beginning of President Trump becoming, more aggressive, more radical."
+
+Ishii pointed to how the possible outcome of the talks could impact Japan: "I think best scenario for us is for all three of them to agree on some sort of, nuclear disarmament in China. Or at least to start a regular dialogue about the nuclear management, nuclear weapon management for China's nuclear arsenal. If that happens, that is the best-case scenario. Worst agenda is consensus to be built by three leaders on the future over North Korea, which would perhaps go against our interests or our wishes, like accepting North Korea as a nuclear weapon state."
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261119de78298_E0000192090_L.jpg?w=800&ssl=1&quality=75" alt="Image 4: Japanese Prime Minister Takaichi Sanae"></div><p align="center"><em>Image 4: Japanese Prime Minister Takaichi Sanae</em></p>
+
+Japanese Prime Minister Takaichi Sanae
+
+The former ambassador explains Japan's influence will ultimately depend on how actively it chooses to engage: "Japan is not a superpower. Japan is not a global power. But Japan is a very important, significant regional power which has the global reach. But Japan does have a global impact. So I think Japan still has the chance to, put it in this way, sort of punching above the weight. And then, it's up to how Japan behaves, what Japan is going to do."
+
+Ishii says Japan's role in the region will be determined not by its size, but by the choices it makes and in order for Japan to stay influential, it should be more proactive in the international community.
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/common/images/player_space_1280x720.png?w=800&ssl=1&quality=75" alt="Image 5"></div><p align="center"><em>Image 5</em></p>
+
+Broadcast on November 18
 
 Igarashi Jun NHK World Correspondent
 
 Endo Yuka NHK World Correspondent
 
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
-
 
 ---
 ### Takaichi gets different welcome at APEC in China
 
-*2026-11-19 10:08｜NHK (Japan Broadcasting Corporation)*
+*2026-11-19 10:08*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261119de78158_E0000190937_L.jpg&q=75"></div>
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/logo-world_rect.svg" alt="Image 1: NHK WORLD-JAPAN"></div><p align="center"><em>Image 1: NHK WORLD-JAPAN</em></p>
+
+Search News
+
+Languages
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/common/images/player_space_1280x720.png?w=800&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+
+Wednesday Nov. 18, 2026
+
+* Copy link;) ;) * ;) * ;) * ;)
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_share.svg"></div>
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_facebook.svg"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fcommon%2Fimages%2Fx.png&q=75"></div>
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_line.svg"></div>
 
 Asia-Pacific Economic Cooperation summit is underway in the Chinese tech hub of Shenzhen, and China warmly welcomed world leaders. But it gave a different reception to the Japanese Prime Minister Takaichi Sanae.
 
-Chinese President Xi Jinping personally greeted his US counterpart Donald Trump at the airport on Wednesday, where he received the red carpet treatment. It is rare for Xi to welcome a leader in this way. Other leaders were also greeted with pageantry and cheering crowds, but Takaichi did not receive the same treatment when she arrived. The Chinese leader hosted a banquet in the evening. He and his wife Peng Liyuan welcomed Takaichi and shook hands. Takaichi appeared to say a few words, but Xi apparently did not reply. It was her first contact with the Chinese leader since she commented last year on a possible contingency over Taiwan. Ties between Tokyo and Beijing have been strained since then. Global attention is focused on the first ever trilateral meeting between the United States, China and Russia set for Thursday. At an earlier photo session, Xi and his wife stood in between Trump and Russian President Vladimir Putin. Putin says that he expects significant, potentially far-reaching benefits from the meeting. A spokesperson for China's Foreign Ministry says they are expected to discuss important issues related to global peace. But he did not mention an agenda or expected outcomes.
+Chinese President Xi Jinping personally greeted his US counterpart Donald Trump at the airport on Wednesday, where he received the red carpet treatment. It is rare for Xi to welcome a leader in this way.
 
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+Other leaders were also greeted with pageantry and cheering crowds, but Takaichi did not receive the same treatment when she arrived.
+
+The Chinese leader hosted a banquet in the evening. He and his wife Peng Liyuan welcomed Takaichi and shook hands. Takaichi appeared to say a few words, but Xi apparently did not reply.
+
+It was her first contact with the Chinese leader since she commented last year on a possible contingency over Taiwan. Ties between Tokyo and Beijing have been strained since then.
+
+Global attention is focused on the first ever trilateral meeting between the United States, China and Russia set for Thursday. At an earlier photo session, Xi and his wife stood in between Trump and Russian President Vladimir Putin.
+
+Putin says that he expects significant, potentially far-reaching benefits from the meeting.
+
+A spokesperson for China's Foreign Ministry says they are expected to discuss important issues related to global peace. But he did not mention an agenda or expected outcomes.
+
+Information
+
+* NHK WORLD-JAPAN Press Kit for FY 2026 released * [International Public Service Media Reaffirm Their Role at the Tokyo meeting, Hosted by NHK WORLD-JAPAN[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/20260424_dg8_tokyo_2026_press_release.pdf) * [Accessibility features on the NHK WORLD-JAPAN website[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/accessibility_features_on_the_nhk_world_japan_website_20251023.pdf) * [Termination of NHK WORLD-JAPAN Verification Cards[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/trmination_of_nhk_world_japan_verification_cards_20250217.pdf) * Japan Life Guide – Make Life in Japan More Enjoyable!
+
+Apps
+
+*
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/logo_world.svg" alt="Image 24: NHK WORLD JAPAN"></div><p align="center"><em>Image 24: NHK WORLD JAPAN</em></p>
+
+Podcasts
+
+*
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/icon-podcast.svg" alt="Image 25: Podcast"></div><p align="center"><em>Image 25: Podcast</em></p>
+
+Follow Us
+
+*You will leave the NHK WORLD-JAPAN website
+
+NHK (Japan Broadcasting Corporation) Japan's only public media organization
+
+* Use of our service is subject to the Terms of Use * Privacy (For Users outside EEA & UK) * Privacy (For Users in EEA & UK) * Cookie * About NHK WORLD-JAPAN * About NHK * Contact Us * FAQ * For Users Living in Japan
+
+Copyright NHK (Japan Broadcasting Corporation) All rights reserved.
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/gf_nhk_logo_gray.svg" alt="Image 31: NHK"></div><p align="center"><em>Image 31: NHK</em></p>
+
+Our site uses cookies and other technologies to give you the best possible experience. By using this site you are consenting to their use and accept our policies. Learn more...
 
 
 ---
 ### Ukrainian minister issues warning ahead of 3-way summit
 
-*2026-11-19 10:05｜NHK (Japan Broadcasting Corporation)*
+*2026-11-19 10:05*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261119de78156_E0000191004_L.jpg&q=75"></div>
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/logo-world_rect.svg" alt="Image 1: NHK WORLD-JAPAN"></div><p align="center"><em>Image 1: NHK WORLD-JAPAN</em></p>
+
+Search News
+
+Languages
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/common/images/player_space_1280x720.png?w=800&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+
+Wednesday Nov. 18, 2026
+
+* Copy link;) ;) * ;) * ;) * ;)
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_share.svg"></div>
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_facebook.svg"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fcommon%2Fimages%2Fx.png&q=75"></div>
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_line.svg"></div>
 
 A summit scheduled for Thursday between the leaders of the US, China and Russia has drawn a response from officials in Ukraine. They say no decision about the conflict in their country can be made without them.
 
-The talks are expected to take place on the sidelines of the APEC forum in Shenzhen, China. US President Donald Trump, Russian President Vladimir Putin and Chinese President Xi Jinping will attend. On Wednesday, Ukrainian Foreign Minister Andrii Sybiha expressed concern about any security guarantees that may be decided. He said, "Whatever topics are discussed at this meeting, all sides must understand that no decisions can be made without Ukraine." Sybiha also urged Trump and Xi to use their influence on Putin. He said: "The tone should be different: pressure. Pressure on Putin. And they have the leverage to apply this pressure so that this war ends. Because that is in the global interest and in the interest of these countries: restoring stability, restoring a just and lasting peace on the European continent." He added that Trump and Xi should make sure Putin is not left with the "false impression" that major powers are once again dividing the world into "spheres of influence."
+The talks are expected to take place on the sidelines of the APEC forum in Shenzhen, China. US President Donald Trump, Russian President Vladimir Putin and Chinese President Xi Jinping will attend.
 
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+On Wednesday, Ukrainian Foreign Minister Andrii Sybiha expressed concern about any security guarantees that may be decided.
+
+He said, "Whatever topics are discussed at this meeting, all sides must understand that no decisions can be made without Ukraine."
+
+Sybiha also urged Trump and Xi to use their influence on Putin.
+
+He said: "The tone should be different: pressure. Pressure on Putin. And they have the leverage to apply this pressure so that this war ends. Because that is in the global interest and in the interest of these countries: restoring stability, restoring a just and lasting peace on the European continent."
+
+He added that Trump and Xi should make sure Putin is not left with the "false impression" that major powers are once again dividing the world into "spheres of influence."
+
+Information
+
+* NHK WORLD-JAPAN Press Kit for FY 2026 released * [International Public Service Media Reaffirm Their Role at the Tokyo meeting, Hosted by NHK WORLD-JAPAN[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/20260424_dg8_tokyo_2026_press_release.pdf) * [Accessibility features on the NHK WORLD-JAPAN website[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/accessibility_features_on_the_nhk_world_japan_website_20251023.pdf) * [Termination of NHK WORLD-JAPAN Verification Cards[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/trmination_of_nhk_world_japan_verification_cards_20250217.pdf) * Japan Life Guide – Make Life in Japan More Enjoyable!
+
+Apps
+
+*
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/logo_world.svg" alt="Image 24: NHK WORLD JAPAN"></div><p align="center"><em>Image 24: NHK WORLD JAPAN</em></p>
+
+Podcasts
+
+*
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/icon-podcast.svg" alt="Image 25: Podcast"></div><p align="center"><em>Image 25: Podcast</em></p>
+
+Follow Us
+
+*You will leave the NHK WORLD-JAPAN website
+
+NHK (Japan Broadcasting Corporation) Japan's only public media organization
+
+* Use of our service is subject to the Terms of Use * Privacy (For Users outside EEA & UK) * Privacy (For Users in EEA & UK) * Cookie * About NHK WORLD-JAPAN * About NHK * Contact Us * FAQ * For Users Living in Japan
+
+Copyright NHK (Japan Broadcasting Corporation) All rights reserved.
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/gf_nhk_logo_gray.svg" alt="Image 31: NHK"></div><p align="center"><em>Image 31: NHK</em></p>
+
+Our site uses cookies and other technologies to give you the best possible experience. By using this site you are consenting to their use and accept our policies. Learn more...
 
 
 ---
 ### Tokyo doctor helping Gaza track its health crisis
 
-*2026-11-18 18:58｜NHK (Japan Broadcasting Corporation)*
+*2026-11-18 18:58*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261116de76592_E0000187846_L.jpg&q=75"></div>
+More than a year after a ceasefire agreement was reached in Gaza, little has changed. The mass human suffering has not stopped, and the death toll since the conflict began now exceeds 74,000. Moreover, the flow of aid is still being severely restricted.
 
-More than a year after a ceasefire agreement was reached in Gaza, little has changed. The mass human suffering has not stopped, and the death toll since the conflict began now exceeds 74,000. Moreover, the flow of aid is still being severely restricted. However, many doctors around the world refuse to give up. Some have traveled to Gaza to provide medical care on the ground, while others support those efforts from wherever they are based.
+However, many doctors around the world refuse to give up. Some have traveled to Gaza to provide medical care on the ground, while others support those efforts from wherever they are based.
 
 Nearly 10,000 kilometers from Gaza, people in Japan are quietly continuing their support efforts. Tamaki Kazuyoshi, a surgeon specializing in emergency and critical care at a key regional hospital in southern Tokyo, is among them. After finishing his regular duties, he starts a second shift at 9 p.m., dedicating himself to supporting Gaza.
 
-Tamaki belongs to a project run by the Japan International Cooperation Agency, or JICA. It was set up at the request of the World Health Organization soon after the conflict between Hamas and Israel began in 2023. Tamaki reviews patient records sent by NGOs offering medical care across Gaza. They come from more than 20 teams on the ground in about 50 hospitals and tents. He and his colleagues compile patient information, such as age, gender, injuries and illnesses, so that the WHO can use the database to monitor healthcare needs across the enclave.
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261116de76592_E0000186644_L.jpg?w=800&ssl=1&quality=75" alt="Image 1: Tamaki Kazuyoshi at Toho University Omori Medical Center"></div><p align="center"><em>Image 1: Tamaki Kazuyoshi at Toho University Omori Medical Center</em></p>
 
-For nearly three years now, Tamaki has been reviewing this data every two to three days. Based on that experience, he says a growing number of people seem to be suffering health problems related to the prolonged conflict and the worsening humanitarian conditions they face. "We're seeing more patients with chronic illnesses that are getting worse, and problems caused by poor sanitation and a lack of medication," he says. "I hope the information we're compiling helps identify where support is needed most, and how resources should be allocated."
+Tamaki Kazuyoshi at Toho University Omori Medical Center
+
+Tamaki belongs to a project run by the Japan International Cooperation Agency, or JICA. It was set up at the request of the World Health Organization soon after the conflict between Hamas and Israel began in 2023.
+
+Tamaki reviews patient records sent by NGOs offering medical care across Gaza. They come from more than 20 teams on the ground in about 50 hospitals and tents.
+
+He and his colleagues compile patient information, such as age, gender, injuries and illnesses, so that the WHO can use the database to monitor healthcare needs across the enclave.
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261116de76592_E0000186639_L.jpg?w=800&ssl=1&quality=75" alt="Image 2: A daily report from Gaza"></div><p align="center"><em>Image 2: A daily report from Gaza</em></p>
+
+A daily report from Gaza
+
+For nearly three years now, Tamaki has been reviewing this data every two to three days. Based on that experience, he says a growing number of people seem to be suffering health problems related to the prolonged conflict and the worsening humanitarian conditions they face.
+
+"We're seeing more patients with chronic illnesses that are getting worse, and problems caused by poor sanitation and a lack of medication," he says. "I hope the information we're compiling helps identify where support is needed most, and how resources should be allocated."
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261116de76592_E0000186642_L.jpg?w=800&ssl=1&quality=75" alt="Image 3: Tamaki gets to work on incoming data."></div><p align="center"><em>Image 3: Tamaki gets to work on incoming data.</em></p>
+
+Tamaki gets to work on incoming data.
 
 Renee Van de Weerdt, the WHO Representative in the occupied Palestinian territory, says the healthcare situation in Gaza is dire. "None of the hospitals is fully functional," she says. "Many of the hospitals have completely collapsed, with health facilities now operating out of tents and very precarious settings. One of our biggest problems is being able to bring in the medical supplies to make sure that people get the treatment they need and deserve."
 
-In addition, she says it's vital to understand the situation in Gaza ahead of winter. "We are extremely concerned with the winter around the corner, with flooding around the corner," she says. "So, in addition to people having difficulties accessing the healthcare, we are also concerned about outbreaks such as diarrhea, acute malnutrition or other conditions."
+In addition, she says it's vital to understand the situation in Gaza ahead of winter.
+
+"We are extremely concerned with the winter around the corner, with flooding around the corner," she says. "So, in addition to people having difficulties accessing the healthcare, we are also concerned about outbreaks such as diarrhea, acute malnutrition or other conditions."
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261116de76592_E0000187754_L.jpg?w=800&ssl=1&quality=75" alt="Image 4: Prolonged torrential rain caused 70,000 tents to flood in early November."></div><p align="center"><em>Image 4: Prolonged torrential rain caused 70,000 tents to flood in early November.</em></p>
+
+Prolonged torrential rain caused 70,000 tents to flood in early November.
 
 Tamaki works on the database with about 20 others across Japan. They meet online twice a week to share information to ensure the work goes as smoothly as possible. All have experience of providing aid in disaster-affected areas.
 
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261116de76592_E0000186660_L.jpg?w=800&ssl=1&quality=75" alt="Image 5: Members of the project include doctors, nurses, professors and engineers."></div><p align="center"><em>Image 5: Members of the project include doctors, nurses, professors and engineers.</em></p>
+
+Members of the project include doctors, nurses, professors and engineers.
+
 Tamaki also belongs to a team that provides critical medical care during major disasters in Japan. He has worked overseas too and knows what is required in a crisis.
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261116de76592_E0000186706_L.jpg?w=800&ssl=1&quality=75" alt="Image 6: Tamaki in Sri Lanka in 2025 with a Japan Disaster Relief team"></div><p align="center"><em>Image 6: Tamaki in Sri Lanka in 2025 with a Japan Disaster Relief team</em></p>
+
+Tamaki in Sri Lanka in 2025 with a Japan Disaster Relief team
 
 "The medical teams collecting this data face considerable risks. In some cases, their own lives may be in danger," he says. "The least we can do is make sure their work is processed accurately, so organizations like the WHO can make informed decisions. I just hope we can provide at least some support."
 
-Heba Al Najjar, Emergency Medical Team coordinator with the WHO in Palestine, has high praise for the work being done in Japan. "They are providing this core component of our support on the ground," she says. "They share a clean vision of information with us where we can do our analysis and our discussions with them, transform it to knowledge and transform it to a decision-making process."
+Heba Al Najjar, Emergency Medical Team coordinator with the WHO in Palestine, has high praise for the work being done in Japan.
 
-Heba added that while international support remains essential and greatly valued, it should also contribute to strengthening local capacity and creating a more resilient healthcare system. "Our main message that rebuilding Gaza goes beyond only structure to the people of Gaza, who are the future of this place," she says. "The current international support is very important and we appreciate it. But also it should be contributing more toward having local capacity in place and building capacity that would protect the healthcare system in the future. We hope in the future we will be able to protect lives, not only save them."
+"They are providing this core component of our support on the ground," she says. "They share a clean vision of information with us where we can do our analysis and our discussions with them, transform it to knowledge and transform it to a decision-making process."
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261116de76592_E0000186749_L.jpg?w=800&ssl=1&quality=75" alt="Image 7: Heba Al Najjar allocates supplies to medical teams."></div><p align="center"><em>Image 7: Heba Al Najjar allocates supplies to medical teams.</em></p>
+
+Heba Al Najjar allocates supplies to medical teams.
+
+Heba added that while international support remains essential and greatly valued, it should also contribute to strengthening local capacity and creating a more resilient healthcare system.
+
+"Our main message that rebuilding Gaza goes beyond only structure to the people of Gaza, who are the future of this place," she says. "The current international support is very important and we appreciate it. But also it should be contributing more toward having local capacity in place and building capacity that would protect the healthcare system in the future. We hope in the future we will be able to protect lives, not only save them."
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/common/images/player_space_1280x720.png?w=800&ssl=1&quality=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
+
+Broadcast on October 28
 
 Omuro Natsumi NHK World Correspondent
-
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
 
 ---
 ### All eyes on Xi-Trump talks at APEC summit
 
-*2026-11-17 17:28｜NHK (Japan Broadcasting Corporation)*
+*2026-11-17 17:28*
 
 The world's eyes are laser focused on southeastern China for a meeting between President Xi Jinping and his US counterpart Donald Trump. The talks take place on the sidelines of the Asia-Pacific Economic Cooperation leaders' summit in Shenzhen, and they come at a crucial time for bilateral ties.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261117de76922_E0000183368_L.jpg&q=75"></div>
-
 Xi and Trump will meet on Thursday. Doi Kenichi, a senior research fellow at the Institute of Geoeconomics in Tokyo, says trade and economic friction will be high on the agenda.
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261117de76922_E0000182383_L.jpg?w=800&ssl=1&quality=75" alt="Image 1: Institute of Geoeconomics Senior Research Fellow Doi Kenichi speaks to NHK World."></div><p align="center"><em>Image 1: Institute of Geoeconomics Senior Research Fellow Doi Kenichi speaks to NHK World.</em></p>
+
+Institute of Geoeconomics Senior Research Fellow Doi Kenichi speaks to NHK World.
 
 "The two leaders agreed to extend a trade truce at their previous summit in Washington in September," he says. "But it was shorter than expected. China had hoped for a longer arrangement that would provide greater stability for its economy, and help manage relations with the United States."
 
-At the same time, the United States appears to believe previous agreements have not produced sufficient results. Doi says Washington remains dissatisfied with progress on issues such as China's imports of US agricultural products and exports of rare earth materials. "The relatively short extension to the truce was likely intended to maintain pressure on Beijing and keep negotiations moving," he says.
+At the same time, the United States appears to believe previous agreements have not produced sufficient results.
 
-Xi and Trump have cultivated a strong personal relationship in recent years, but Doi says the results of the US midterm elections earlier this month could be a worry for Beijing. "The Republican losses could embolden those in Washington who seek a tougher approach toward China." Doi says both sides have recently described their ties as constructive and strategically stable, and Beijing would worry about that being undermined by any hardliners in the United States. "One of China's goals at the summit will be to prevent any such momentum from gaining further ground."
+Doi says Washington remains dissatisfied with progress on issues such as China's imports of US agricultural products and exports of rare earth materials.
 
-Doi says China appears more focused on preserving stability than pursuing new diplomatic gains at this stage. He also expects Xi to reiterate that Taiwan remains a core interest for Beijing, and a "red line that should not be crossed."
+"The relatively short extension to the truce was likely intended to maintain pressure on Beijing and keep negotiations moving," he says.
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261117de76922_E0000183457_L.jpg?w=800&ssl=1&quality=75" alt="Image 2: US President Donald Trump brandishes a list of reciprocal tariffs in April 2025."></div><p align="center"><em>Image 2: US President Donald Trump brandishes a list of reciprocal tariffs in April 2025.</em></p>
+
+US President Donald Trump brandishes a list of reciprocal tariffs in April 2025.
+
+Xi and Trump have cultivated a strong personal relationship in recent years, but Doi says the results of the US midterm elections earlier this month could be a worry for Beijing.
+
+"The Republican losses could embolden those in Washington who seek a tougher approach toward China."
+
+Doi says both sides have recently described their ties as constructive and strategically stable, and Beijing would worry about that being undermined by any hardliners in the United States.
+
+"One of China's goals at the summit will be to prevent any such momentum from gaining further ground."
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261117de76922_E0000182381_L.jpg?w=800&ssl=1&quality=75" alt="Image 3: Chinese President Xi Jinping and US President Donald Trump met in September in Washington."></div><p align="center"><em>Image 3: Chinese President Xi Jinping and US President Donald Trump met in September in Washington.</em></p>
+
+Chinese President Xi Jinping and US President Donald Trump met in September in Washington.
+
+Doi says China appears more focused on preserving stability than pursuing new diplomatic gains at this stage.
+
+He also expects Xi to reiterate that Taiwan remains a core interest for Beijing, and a "red line that should not be crossed."
 
 "After the midterms, leaders in China are increasingly concerned that stronger support for Taiwan in Washington could lead to changes in US policy," he says. "That includes potential weapons sales."
 
-The issue has arguably taken on extra importance ahead of local elections in Taiwan on November 28. "A strong showing by members of the ruling Democratic Progressive Party could enhance their prospects in future presidential elections and extend their grip on power," says Doi. And if Beijing ever grew more anxious, he suggests Taiwan could face more heat. "China could put more pressure on Taiwan, including gray-zone activities aimed at undermining the current balance in the Taiwan Strait."
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261117de76922_E0000183428_L.jpg?w=800&ssl=1&quality=75" alt="Image 4: US arms sales to Taiwan are a concern for China."></div><p align="center"><em>Image 4: US arms sales to Taiwan are a concern for China.</em></p>
+
+US arms sales to Taiwan are a concern for China.
+
+The issue has arguably taken on extra importance ahead of local elections in Taiwan on November 28.
+
+"A strong showing by members of the ruling Democratic Progressive Party could enhance their prospects in future presidential elections and extend their grip on power," says Doi.
+
+And if Beijing ever grew more anxious, he suggests Taiwan could face more heat.
+
+"China could put more pressure on Taiwan, including gray-zone activities aimed at undermining the current balance in the Taiwan Strait."
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/common/images/player_space_1280x720.png?w=800&ssl=1&quality=75" alt="Image 5"></div><p align="center"><em>Image 5</em></p>
 
 Nishiumi Naoko NHK World Interviewer
 
@@ -1188,53 +1812,159 @@ Sekiya Satoshi NHK World Correspondent
 
 Fujie Risa NHK World Correspondent
 
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
-
 
 ---
 ### Japan's trading card industry tries to tackle scalping
 
-*2026-11-13 20:32｜NHK (Japan Broadcasting Corporation)*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261112de75020_E0000172022_L.jpg&q=75"></div>
+*2026-11-13 20:32*
 
 Scalping seems to be everywhere these days, from concert tickets to game consoles and sneakers. Scalping is when resellers, or "scalpers," buy up popular products, then resell them at a higher price once they become scarce. The trading card industry has been hit especially hard, and Japanese companies are looking at ways to fight scalping and protect consumers.
 
-Japanese trading cards first started gaining popularity in the 1990s with specially designed sets used in games. Players collected, traded, and used them to build custom decks to fight opponents. Around 2019, they became even more popular, as YouTubers started taking videos of package openings. During the COVID pandemic, many adults started playing out of a sense of nostalgia, using the time they could not venture outside. The popularity of these cards has continued rising since, as many adults began collecting new sets of the cards they played with as kids. But this popularity has become a double-edged sword. New products are in short supply and often sell out instantly, driving up the prices. For example, the latest set of Pokemon cards released in September 2026 has a manufacturer's suggested retail price of 7,200 yen, or about 45 dollars, for a box containing 20 packs. But as of November, it was being bought and sold online for around 20,000 yen, or about 125 dollars.
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261112de75020_E0000170783_L.jpg?w=800&ssl=1&quality=75" alt="Image 1: Japan's trading card industry tries to tackle scalping"></div><p align="center"><em>Image 1: Japan&#x27;s trading card industry tries to tackle scalping</em></p>
 
-Japanese trading cards are extremely popular abroad as well. In Tokyo's Akihabara district, a 28-year male shopper from the United States said it has become quite difficult to get Pokemon cards in the US, as scalpers have become so aggressive. "People buy the packs and boxes and then they actually don't open them. They just hold them and sell them." Some Japanese children are feeling sad about the situation. A 10-year-old girl visiting Akihabara with her parents said, "I can't get the cards, even at a shopping mall." An 11-year-old boy complained, "Scalping makes the cards hard to get. That makes me a little sad. I hope people stop it."
+Japanese trading cards first started gaining popularity in the 1990s with specially designed sets used in games. Players collected, traded, and used them to build custom decks to fight opponents.
+
+Around 2019, they became even more popular, as YouTubers started taking videos of package openings. During the COVID pandemic, many adults started playing out of a sense of nostalgia, using the time they could not venture outside.
+
+The popularity of these cards has continued rising since, as many adults began collecting new sets of the cards they played with as kids. But this popularity has become a double-edged sword. New products are in short supply and often sell out instantly, driving up the prices.
+
+For example, the latest set of Pokemon cards released in September 2026 has a manufacturer's suggested retail price of 7,200 yen, or about 45 dollars, for a box containing 20 packs. But as of November, it was being bought and sold online for around 20,000 yen, or about 125 dollars.
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261112de75020_E0000170785_L.jpg?w=800&ssl=1&quality=75" alt="Image 2: NHK World correspondent Igarashi Jun in Akihabara"></div><p align="center"><em>Image 2: NHK World correspondent Igarashi Jun in Akihabara</em></p>
+
+NHK World correspondent Igarashi Jun in Akihabara
+
+Japanese trading cards are extremely popular abroad as well.
+
+In Tokyo's Akihabara district, a 28-year male shopper from the United States said it has become quite difficult to get Pokemon cards in the US, as scalpers have become so aggressive. "People buy the packs and boxes and then they actually don't open them. They just hold them and sell them."
+
+Some Japanese children are feeling sad about the situation.
+
+A 10-year-old girl visiting Akihabara with her parents said, "I can't get the cards, even at a shopping mall."
+
+An 11-year-old boy complained, "Scalping makes the cards hard to get. That makes me a little sad. I hope people stop it."
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261112de75020_E0000170790_L.jpg?w=800&ssl=1&quality=75" alt="Image 3: The Pokemon Company is taking steps to combat scalping"></div><p align="center"><em>Image 3: The Pokemon Company is taking steps to combat scalping</em></p>
+
+The Pokemon Company is taking steps to combat scalping
 
 In August, the Pokemon Company introduced an authentication system for online purchases. Users are encouraged to confirm their identities using their My Number Card, a national Japanese identification. It appears to be a way to stop resellers from creating multiple accounts. For physical stores, the company is exploring facial recognition to curb repeat buyers.
 
 The second-hand market is also taking action. In September, the online operator Mercari temporarily banned the sale of Pokemon card sets and unopened packs celebrating the trading card game's 30th anniversary. It said it was concerned by certain behavior in the market, such as quick turnarounds after releases, insults between users, and sudden price increases. The company says it wants to create a space that everyone can use safely.
 
-Some stores in Akihabara are addressing the problem by focusing on selling to younger customers. A shop in Akihabara called Hareruya2 only sells certain products to those aged 18 and under to give children a chance to buy the cards. A 7-year-old boy who recently came with his father seemed delighted. His father said he too was thrilled, as they couldn't get multiple packs anywhere else. "But here, he could buy 15. We're really so grateful."
+Some stores in Akihabara are addressing the problem by focusing on selling to younger customers. A shop in Akihabara called Hareruya2 only sells certain products to those aged 18 and under to give children a chance to buy the cards.
 
-Company spokesperson Watanabe Sho says, "If customers can't buy the cards, then they might lose interest in the hobby. We want to prevent that." He added that the company was making a special effort to sell to children. "Because of their schedules, kids aren't always able to get these cards right away, but they're important to them. That's why we have specific products we only sell to those 18 and under."
+A 7-year-old boy who recently came with his father seemed delighted. His father said he too was thrilled, as they couldn't get multiple packs anywhere else. "But here, he could buy 15. We're really so grateful."
 
-Fukui Kensaku, a lawyer specializing in intellectual property, says consumers must play a role, insisting, "Scalpers only exist because they have customers." "If everyone buys these marked-up products, then you're just encouraging the scalpers. Then there will be more of them, and it becomes a vicious cycle. Nobody should be buying these unfairly scalped products. That's how you fight the problem. And it's necessary for consumers and society at large."
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261112de75020_E0000170796_L.jpg?w=800&ssl=1&quality=75" alt="Image 4: Japan's trading card industry tries to tackle scalping"></div><p align="center"><em>Image 4: Japan&#x27;s trading card industry tries to tackle scalping</em></p>
 
-He says the business of scalping has become much easier in recent years. "In the past, buying up large quantities of goods to resell at a higher price was not exactly easy. For instance, if you set up a stall on the street to resell items you had bought up, it would look bad, risk ending up with unsold stock, and might even attract the attention of the police." He adds that resale platforms, online flea markets, and dedicated apps have now become much more developed. "While these tools are certainly convenient, that convenience stems from the fact that you can remain anonymous without revealing your identity, and easily connect with the highest bidder, wherever they may be, to conduct transactions safely. This is wonderful in itself, but it is also perfectly suited for illicit resale activities."
+Company spokesperson Watanabe Sho says, "If customers can't buy the cards, then they might lose interest in the hobby. We want to prevent that."
 
-Many of the overseas visitors to Akihabara say the same thing is happening in their home countries. One 29-year-old male from the UK said, "Back home in the UK, we have a massive issue of it. It's awful and it kind of takes the enjoyment out for the people who genuinely want to buy and enjoy the cards and just enjoy the hobby." A 34-year-old male from Puerto Rico said, "You are at work or something. By the time you get off, already everybody has gone to the store and purchased before you. So you have to get it at the second-hand market. And that is more expensive." Lawyer Fukui says that although some measures have been taken to curb the abuses, not much has changed. He points out that there have been calls for second-hand marketplaces, and even the police, to get more involved.
+He added that the company was making a special effort to sell to children. "Because of their schedules, kids aren't always able to get these cards right away, but they're important to them. That's why we have specific products we only sell to those 18 and under."
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261112de75020_E0000170799_L.jpg?w=800&ssl=1&quality=75" alt="Image 5: Watanabe Sho, Hareruya public relations and marketing"></div><p align="center"><em>Image 5: Watanabe Sho, Hareruya public relations and marketing</em></p>
+
+Watanabe Sho, Hareruya public relations and marketing
+
+Fukui Kensaku, a lawyer specializing in intellectual property, says consumers must play a role, insisting, "Scalpers only exist because they have customers."
+
+"If everyone buys these marked-up products, then you're just encouraging the scalpers. Then there will be more of them, and it becomes a vicious cycle. Nobody should be buying these unfairly scalped products. That's how you fight the problem. And it's necessary for consumers and society at large."
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261112de75020_E0000170800_L.jpg?w=800&ssl=1&quality=75" alt="Image 6: Fukui Kensaku / Partner, Kotto Dori Law Office"></div><p align="center"><em>Image 6: Fukui Kensaku / Partner, Kotto Dori Law Office</em></p>
+
+Fukui Kensaku / Partner, Kotto Dori Law Office
+
+He says the business of scalping has become much easier in recent years.
+
+"In the past, buying up large quantities of goods to resell at a higher price was not exactly easy. For instance, if you set up a stall on the street to resell items you had bought up, it would look bad, risk ending up with unsold stock, and might even attract the attention of the police."
+
+He adds that resale platforms, online flea markets, and dedicated apps have now become much more developed.
+
+"While these tools are certainly convenient, that convenience stems from the fact that you can remain anonymous without revealing your identity, and easily connect with the highest bidder, wherever they may be, to conduct transactions safely. This is wonderful in itself, but it is also perfectly suited for illicit resale activities."
+
+Many of the overseas visitors to Akihabara say the same thing is happening in their home countries.
+
+One 29-year-old male from the UK said, "Back home in the UK, we have a massive issue of it. It's awful and it kind of takes the enjoyment out for the people who genuinely want to buy and enjoy the cards and just enjoy the hobby."
+
+A 34-year-old male from Puerto Rico said, "You are at work or something. By the time you get off, already everybody has gone to the store and purchased before you. So you have to get it at the second-hand market. And that is more expensive."
+
+Lawyer Fukui says that although some measures have been taken to curb the abuses, not much has changed. He points out that there have been calls for second-hand marketplaces, and even the police, to get more involved.
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/common/images/player_space_1280x720.png?w=800&ssl=1&quality=75" alt="Image 7"></div><p align="center"><em>Image 7</em></p>
+
+Broadcast on October 21
 
 Igarashi Jun NHK World Correspondent
-
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
 
 ---
 ### Nvidia CEO Jensen Huang resigns
 
-*2026-11-13 09:08｜NHK (Japan Broadcasting Corporation)*
+*2026-11-13 09:08*
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/logo-world_rect.svg" alt="Image 1: NHK WORLD-JAPAN"></div><p align="center"><em>Image 1: NHK WORLD-JAPAN</em></p>
+
+Search News
+
+Languages
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/common/images/player_space_1280x720.png?w=800&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+
+Thursday Nov. 12, 2026
+
+* Copy link;) ;) * ;) * ;) * ;)
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_share.svg"></div>
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_facebook.svg"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fcommon%2Fimages%2Fx.png&q=75"></div>
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_line.svg"></div>
 
 Nvidia's CEO Jensen Huang has resigned. He stepped down after the AI chip giant was rocked by reports that he had affairs with a suspected Chinese spy and a senior Nvidia executive.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261112de75089_E0000170385_L.jpg&q=75"></div>
+The firm issued a statement announcing his resignation as CEO and from the board of directors on Thursday.
 
-The firm issued a statement announcing his resignation as CEO and from the board of directors on Thursday. The New York Times reported last month that he had a relationship with a woman, who was an executive at a data center company based in Singapore, and had ties to Beijing's intelligence service. Nvidia has named its chief financial officer, Colette Kress, as interim CEO. Huang has been the biggest name behind the AI boom. He co-founded the company and helped turn it into the world's leading AI chipmaker. He also has maintained close ties with US President Donald Trump, taking part in efforts to expand AI deals. Trump reportedly had been warned about Huang's relationship with the Chinese woman, but did not take action. The news sent Nvidia's shares plunging. They fell as much as 14 percent in early trading. Huang has been regarded as "irreplaceable," but he had not named a clear successor, and this has sparked investors' concerns about the company's leadership.
+The New York Times reported last month that he had a relationship with a woman, who was an executive at a data center company based in Singapore, and had ties to Beijing's intelligence service.
 
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+Nvidia has named its chief financial officer, Colette Kress, as interim CEO. Huang has been the biggest name behind the AI boom. He co-founded the company and helped turn it into the world's leading AI chipmaker.
+
+He also has maintained close ties with US President Donald Trump, taking part in efforts to expand AI deals. Trump reportedly had been warned about Huang's relationship with the Chinese woman, but did not take action.
+
+The news sent Nvidia's shares plunging. They fell as much as 14 percent in early trading. Huang has been regarded as "irreplaceable," but he had not named a clear successor, and this has sparked investors' concerns about the company's leadership.
+
+* #Biz / Tech
+
+Information
+
+* NHK WORLD-JAPAN Press Kit for FY 2026 released * [International Public Service Media Reaffirm Their Role at the Tokyo meeting, Hosted by NHK WORLD-JAPAN[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/20260424_dg8_tokyo_2026_press_release.pdf) * [Accessibility features on the NHK WORLD-JAPAN website[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/accessibility_features_on_the_nhk_world_japan_website_20251023.pdf) * [Termination of NHK WORLD-JAPAN Verification Cards[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/trmination_of_nhk_world_japan_verification_cards_20250217.pdf) * Japan Life Guide – Make Life in Japan More Enjoyable!
+
+Apps
+
+*
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/logo_world.svg" alt="Image 24: NHK WORLD JAPAN"></div><p align="center"><em>Image 24: NHK WORLD JAPAN</em></p>
+
+Podcasts
+
+*
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/icon-podcast.svg" alt="Image 25: Podcast"></div><p align="center"><em>Image 25: Podcast</em></p>
+
+Follow Us
+
+*You will leave the NHK WORLD-JAPAN website
+
+NHK (Japan Broadcasting Corporation) Japan's only public media organization
+
+* Use of our service is subject to the Terms of Use * Privacy (For Users outside EEA & UK) * Privacy (For Users in EEA & UK) * Cookie * About NHK WORLD-JAPAN * About NHK * Contact Us * FAQ * For Users Living in Japan
+
+Copyright NHK (Japan Broadcasting Corporation) All rights reserved.
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/gf_nhk_logo_gray.svg" alt="Image 31: NHK"></div><p align="center"><em>Image 31: NHK</em></p>
+
+Our site uses cookies and other technologies to give you the best possible experience. By using this site you are consenting to their use and accept our policies. Learn more...
 
 
 ---
@@ -1242,7 +1972,7 @@ The firm issued a statement announcing his resignation as CEO and from the board
 
 *2026-11-11 19:17｜NHK (Japan Broadcasting Corporation)*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261110de73814_E0000163600_L.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261116184849im_/https:/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261110de73814_E0000163600_L.jpg?w=800&quality=75"></div>
 
 Social media is widely used by people of all ages, but concerns have been growing over its impact on children. As debate over whether to restrict access by introducing age limits in Japan enters its final stage, some are urging caution, saying social media serves as an important source of emotional support for many young people.
 

@@ -82,6 +82,20 @@
 
 
 ---
+### 武克泰同志担任胡志明市越南祖国阵线委员会副主席职务
+
+*2026-12-16 11:46｜文明*
+
+12月16日，胡志明市越南祖国阵线委员会举行2025-2030年任期第四次会议，并总结2026年阵线工作。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_15%2Fapec-2027-doi-ngu-tri-thuc-tre-tai-trung-quoc-mong-muon-dong-gop-tren-nhieu-phuong-dien-9217682-4752-5302.jpeg&q=75" alt="越南在华青年知识分子网络（VYSC）主席阮光辉。"></div><p align="center"><em>越南在华青年知识分子网络（VYSC）主席阮光辉。</em></p>
+
+2027 APEC “越南年” ：在华越南青年知识分子愿为会议成功举办贡献力量
+
+標籤：胡志明市越南祖国阵线委员会、2025-2030年任期第四次会议、2026年阵线工作、社会住房、为穷人基金、数字化转型
+
+
+---
 ### 建议5类奖学金 扩大学习者受益机会
 
 *2026-12-16 10:54｜潘草*
@@ -102,25 +116,11 @@
 
 12月15日，政府常务副总理范家足签发政府总理关于确保2027年元旦、丁未年春节假期及年初各项节庆活动期间的交通秩序与安全的第79号《电文》。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_04%2Fql22-3901-5979-8559-799.jpg&q=75" alt="胡志明市拟斥资逾11万3700亿元扩建22号国道至10条车道 中央预留6米地铁走廊"></div>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_04/ql22-3901-5979-8559-799.jpg?w=1200&ssl=1&quality=75" alt="胡志明市拟斥资逾11万3700亿元扩建22号国道至10条车道 中央预留6米地铁走廊"></div>
 
 胡志明市拟斥资逾11万3700亿元扩建22号国道至10条车道 中央预留6米地铁走廊
 
 標籤：交通事故、交通拥堵、酒驾、毒驾、超速行驶、交通枢纽、交通秩序与安全、第79号《电文》、违法行为
-
-
----
-### 越美贸易协定：拓展合作机遇 提升价值链地位
-
-*2026-12-16 09:26*
-
-据越通社报道，党中央总书记、国家主席苏林在出席于美国佛罗里达州迈阿密举行的二十国集团（G20）领导人峰会期间，当地时间12月14日下午（越南时间12月15日上午）与美国总统唐纳德·特朗普（Donald Trump）共同签署了《越南与美国关于结束对等、公平和平衡贸易协定（ART）谈判的联合声明》。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_15%2Fapec-2027-doi-ngu-tri-thuc-tre-tai-trung-quoc-mong-muon-dong-gop-tren-nhieu-phuong-dien-9217682-4752-5302.jpeg&q=75" alt="越南在华青年知识分子网络（VYSC）主席阮光辉。"></div><p align="center"><em>越南在华青年知识分子网络（VYSC）主席阮光辉。</em></p>
-
-2027 APEC “越南年” ：在华越南青年知识分子愿为会议成功举办贡献力量
-
-標籤：越美贸易协定、对等贸易协定、联合声明、越美双边贸易协定、全面战略伙伴关系、市场准入、知识产权、数字经济、药品市场、贸易技术壁垒
 
 
 ---
@@ -152,13 +152,27 @@
 
 
 ---
+### 越美贸易协定：拓展合作机遇 提升价值链地位
+
+*2026-12-16 09:26*
+
+据越通社报道，党中央总书记、国家主席苏林在出席于美国佛罗里达州迈阿密举行的二十国集团（G20）领导人峰会期间，当地时间12月14日下午（越南时间12月15日上午）与美国总统唐纳德·特朗普（Donald Trump）共同签署了《越南与美国关于结束对等、公平和平衡贸易协定（ART）谈判的联合声明》。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_15%2Fapec-2027-doi-ngu-tri-thuc-tre-tai-trung-quoc-mong-muon-dong-gop-tren-nhieu-phuong-dien-9217682-4752-5302.jpeg&q=75" alt="越南在华青年知识分子网络（VYSC）主席阮光辉。"></div><p align="center"><em>越南在华青年知识分子网络（VYSC）主席阮光辉。</em></p>
+
+2027 APEC “越南年” ：在华越南青年知识分子愿为会议成功举办贡献力量
+
+標籤：越美贸易协定、对等贸易协定、联合声明、越美双边贸易协定、全面战略伙伴关系、市场准入、知识产权、数字经济、药品市场、贸易技术壁垒
+
+
+---
 ### 12月16日天气：冷空气南下北部 河内阴雨寒冷 山区严寒
 
-*2026-12-16 08:40｜黎富*
+*2026-12-16 08:40｜更新：2026-12-16 11:42｜黎富*
 
 12月16日，冷空气继续向南扩散，导致北部东区和清化省出现降雨、寒冷天气，部分高山区气温降至12摄氏度以下。河内天气寒冷，时有降雨。海上东北风增强，海浪高5米。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/trncmxjwq/2026_12_15/thoi-tiet-bb-5337-7786.jpeg?w=1200&ssl=1&quality=75" alt="预报12月15日河内有小雨，天气寒冷。图：福厚"></div><p align="center"><em>预报12月15日河内有小雨，天气寒冷。图：福厚</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_15%2Fthoi-tiet-bb-5337-7786.jpeg&q=75" alt="预报12月15日河内有小雨，天气寒冷。图：福厚"></div><p align="center"><em>预报12月15日河内有小雨，天气寒冷。图：福厚</em></p>
 
 北部迎来本轮寒潮最冷时段，南部持续晴热，气温达35摄氏度
 
@@ -172,7 +186,7 @@
 
 电子商务正不断拓展消费空间，为越南商品突破地理限制、触达国内外广大消费者创造新机遇。同时也成为推动企业数字化转型、提升市场竞争力以及打响越南品牌的重要动力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_15%2Fpotal-phuc-hoi-va-phat-trien-kinh-te-xa-hoi-tang-truong-tin-dung-quy-i-o-muc-tich-cuc-6041901-7864-1632.jpg&q=75" alt="图自越通社"></div><p align="center"><em>图自越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/trncmxjwq/2026_12_15/potal-phuc-hoi-va-phat-trien-kinh-te-xa-hoi-tang-truong-tin-dung-quy-i-o-muc-tich-cuc-6041901-7864-1632.jpg?w=1200&ssl=1&quality=75" alt="图自越通社"></div><p align="center"><em>图自越通社</em></p>
 
 胡志明市信贷余额逼近6000万亿越盾 出口贷款增长近九成
 
@@ -222,20 +236,6 @@
 
 
 ---
-### 单身女子长期洗肾开销沉重盼获爱心援助
-
-*2026-12-16 06:45｜更新：2026-12-16 08:22｜本报社会慈善工作组*
-
-陈美珍（证件姓名：Trần Mỹ Trân），37岁，与父母在胡志明市芽皮乡第八邑陶师绩街296号租房居住，每月房租及水电费约250万元。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fzdjwptrnw%2F2026_11_10%2Fimg-2288-2149-3478.jpeg&q=75" alt="阮氏金菊在医院照料患了癌症的幼儿阮宝日明。求助者供图"></div><p align="center"><em>阮氏金菊在医院照料患了癌症的幼儿阮宝日明。求助者供图</em></p>
-
-罹患恶瘤两度手术后瘫痪 男童盼社会善心人士伸援手
-
-標籤：陈美珍、芽皮乡、新冠疫情、心脏病、肾病、大水镬医院、7A军医医院、接济、恢复健康、阮氏明开街
-
-
----
 ### 黎明兴总理：岘港需集中落实三大战略转型
 
 *2026-12-15 15:42｜更新：2026-12-15 21:35*
@@ -278,20 +278,6 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 
 ---
-### 弘扬林海特色，向世界罗布斯塔咖啡之都目标迈进
-
-*2026-12-15 06:17｜更新：2026-12-15 15:38*
-
-据越通社报道，面向第十届邦美蜀咖啡节，德乐省正在多平台上开展系统、同步的信息宣传推广活动。本次传播工作以吸引约130万人次游客及在数字空间实现7000万人次触达为目标，不仅旨在推广这一重点文化与经济盛会，更致力于进一步确立“邦美蜀——世界罗布斯塔咖啡之都”的地位。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_16%2F1797381017459-257261487127308964-6554211000358836160-cff6fad6fb6fcaaa04c929618d26a60c-1940-5794.jpg&q=75" alt="冷空气导致雷雨和寒冷天气。图：越通社"></div><p align="center"><em>冷空气导致雷雨和寒冷天气。图：越通社</em></p>
-
-12月16日天气：冷空气南下北部 河内阴雨寒冷 山区严寒
-
-標籤：越南、邦美蜀咖啡节、德乐省人委会、德乐省、伊·纽安·比亚（Y Nhuân Byă）、邦美蜀咖啡街、富安广场、“三·一0”广场、罗布斯塔咖啡、邦美蜀大捷52周年
-
-
----
 ### 胡志明市公安厅启动春节打击镇压罪犯高峰行动
 
 *2026-12-15 11:12｜更新：2026-12-15 14:23｜阮新*
@@ -331,6 +317,20 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 胡志明市人民议会主席武文明：凝聚工人力量 巩固出租房区自管模式
 
 標籤：天气预报、北部寒冷、南部持续晴热、河内阴雨、河靖、顺化、胡志明市高温、东海南部海域强风大浪
+
+
+---
+### 单身女子长期洗肾开销沉重盼获爱心援助
+
+*2026-12-16 06:45｜更新：2026-12-16 08:22｜本报社会慈善工作组*
+
+陈美珍（证件姓名：Trần Mỹ Trân），37岁，与父母在胡志明市芽皮乡第八邑陶师绩街296号租房居住，每月房租及水电费约250万元。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fzdjwptrnw%2F2026_11_10%2Fimg-2288-2149-3478.jpeg&q=75" alt="阮氏金菊在医院照料患了癌症的幼儿阮宝日明。求助者供图"></div><p align="center"><em>阮氏金菊在医院照料患了癌症的幼儿阮宝日明。求助者供图</em></p>
+
+罹患恶瘤两度手术后瘫痪 男童盼社会善心人士伸援手
+
+標籤：陈美珍、芽皮乡、新冠疫情、心脏病、肾病、大水镬医院、7A军医医院、接济、恢复健康、阮氏明开街
 
 
 ---
@@ -432,20 +432,6 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 
 ---
-### 泰国政府将向外国游客收取旅游入境费
-
-*2026-12-15 21:10*
-
-据新华社报道，泰国政府官网12月15日发布公告称，泰国内阁会议已批准向外国游客征收旅游入境费。泰国政府将向通过所有渠道入境泰国的外国游客收取每人450泰铢（1美元约合34泰铢）费用。游客30天内如多次出入境只需缴纳一次费用，同时可享受旅游保险。
-
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cqjwqcadl/2026_09_11/khach-du-lich-tham-hoi-an-4197-3216.jpeg?w=1200&ssl=1&quality=75" alt="国际游客参观会安古镇。"></div><p align="center"><em>国际游客参观会安古镇。</em></p>
-
-越南瞄准吸引5000万人次国际游客、创汇900亿美元目标
-
-標籤：泰国政府、外国游客、旅游入境费、泰国内阁会议、旅游保险、出入境、王室公告、航空口岸、陆路口岸、水路口岸
-
-
----
 ### 携手环保 共建绿色、清洁、美丽胡志明市
 
 *2026-12-15 17:38｜文明*
@@ -466,7 +452,7 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 胡志明市公安厅调查警察机关12月15日表示，刚成功侦破两个非法贩卖、储藏及组织使用毒品的团伙，共起诉65名嫌犯。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_09_02%2Fhinh-1-6014-8580-5481-7084.jpg&q=75" alt="涉案4人被刑事拘留。图：芳宇"></div><p align="center"><em>涉案4人被刑事拘留。图：芳宇</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cqjwqcadl/2026_09_02/hinh-1-6014-8580-5481-7084.jpg?w=1200&ssl=1&quality=75" alt="涉案4人被刑事拘留。图：芳宇"></div><p align="center"><em>涉案4人被刑事拘留。图：芳宇</em></p>
 
 广宁市计程车司机遭行凶案：4名涉事者被刑事拘留
 
@@ -695,3 +681,17 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 党中央总书记、国家主席苏林出席2026年VinFuture全球科技奖颁奖典礼
 
 標籤：创新创业、TECHFEST、越南科技部、政府总理、黎明兴、范鸿桔、还剑湖、步行街、西贡解放日报
+
+
+---
+### 越南留华青年知识分子网络正式成立
+
+*2026-12-13 14:30*
+
+越南驻中国大使馆12月12日在北京同创始成员共同举行“越南留华青年知识分子网络”（Vietnamese Young Scholars in China – VYSC）成立仪式。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fyqdxlbjwq%2F2026_12_05%2Fa0c68e1e008080ded991-4282-5714-340-8962.jpg&q=75" alt="党中央总书记、国家主席苏林与2026年VinFuture奖领奖者合影。"></div><p align="center"><em>党中央总书记、国家主席苏林与2026年VinFuture奖领奖者合影。</em></p>
+
+党中央总书记、国家主席苏林出席2026年VinFuture全球科技奖颁奖典礼
+
+標籤：越南留华青年知识分子网络（VYSC）、越南驻中国大使馆、海外越南人智力资源、留华青年学者、越南人才吸引与重用政策、学术互助与科研合作、青年知识分子资源整合、越中科研交流、科研成果转化、海外人才服务国家发展

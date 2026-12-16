@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title><![CDATA[Deutsche Welle English（德國之聲英文）]]></title>
-  <updated>2026-12-15T23:41:00+00:00</updated>
+  <updated>2026-12-16T04:25:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/cuba-to-grant-presidential-pardon-to-more-than-700-prisoners/a-80235558?maca=en-rss-en-all-1573-rdf</id>
+    <title><![CDATA[Cuba to grant presidential pardon to more than 700 prisoners]]></title>
+    <updated>2026-12-16T04:25:00+00:00</updated>
+    <content type="html"><![CDATA[<p>The Cuban government has not specified if political prisoners are among those who will be allowed out of prison early.
+</p>]]></content>
+    <link href="https://www.dw.com/en/cuba-to-grant-presidential-pardon-to-more-than-700-prisoners/a-80235558?maca=en-rss-en-all-1573-rdf"/>
+    <summary><![CDATA[The Cuban government has not specified if political prisoners are among those who will be allowed out of prison early.]]></summary>
+    <category term="News"/>
+    <published>2026-12-16T04:25:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/ukraine-trump-questions-zelenskyy-s-interest-in-russia-peace-deal/live-80226795?maca=en-rss-en-all-1573-rdf</id>
     <title><![CDATA[Ukraine: Trump questions Zelenskyy's interest in Russia peace deal]]></title>
@@ -867,17 +878,6 @@
     <summary><![CDATA[As millions of youths struggle to find a foothold in work and education prospects, advocates say targeted training, better entry-level opportunities and stronger support for entrepreneurs can help bridge the gap.]]></summary>
     <category term="Business"/>
     <published>2026-12-05T12:11:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/the-far-right-afd-has-a-pathway-to-power-in-saxony-anhalt/a-80145120?maca=en-rss-en-all-1573-rdf</id>
-    <title><![CDATA[The far-right AfD has a pathway to power in Saxony-Anhalt]]></title>
-    <updated>2026-12-05T10:23:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Ulrich Siegmund, of the far-right Alternative for Germany party, is hoping to be elected head of government in the small state of Saxony-Anhalt on Tuesday. But Siegmund doesn't have all the necessary votes — yet.
-</p>]]></content>
-    <link href="https://www.dw.com/en/the-far-right-afd-has-a-pathway-to-power-in-saxony-anhalt/a-80145120?maca=en-rss-en-all-1573-rdf"/>
-    <summary><![CDATA[Ulrich Siegmund, of the far-right Alternative for Germany party, is hoping to be elected head of government in the small state of Saxony-Anhalt on Tuesday. But Siegmund doesn't have all the necessary votes — yet.]]></summary>
-    <category term="Germany"/>
-    <published>2026-12-05T10:23:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/christine-lagarde-elected-to-head-wef-in-davos-as-ecb-stint-wraps-up/a-80146521?maca=en-rss-en-all-1573-rdf</id>
