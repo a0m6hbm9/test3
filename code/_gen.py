@@ -842,7 +842,7 @@ CONFIGS = [
             'https://www.dw.com/zh-hant/%E6%96%87%E5%8C%96/s-1683',
         ],
         link_pattern='dw\\.com/zh-hant/.+/a-\\d+',
-        exclude_keywords=['/suche', '/mediathek', '/av-'],
+        exclude_keywords=['/suche', '/mediathek', '/av-', 'a-15718269', 'legal-notice'],
     ),
     dict(
         slug='kbschinese',

@@ -220,7 +220,7 @@ def atomic_write(path, text):
 
 LIST_URLS = ['https://www.dw.com/zh-hant/', 'https://www.dw.com/zh-hant/%E6%94%BF%E6%B2%BB/s-1681', 'https://www.dw.com/zh-hant/%E7%B6%93%E6%BF%9F/s-1682', 'https://www.dw.com/zh-hant/%E6%96%87%E5%8C%96/s-1683']
 LIST_LINK_PATTERN = 'dw\\.com/zh-hant/.+/a-\\d+'
-EXCLUDE_KEYWORDS = ['/suche', '/mediathek', '/av-']
+EXCLUDE_KEYWORDS = ['/suche', '/mediathek', '/av-', 'a-15718269', 'legal-notice']
 
 
 async def fetch_items(client):

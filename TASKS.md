@@ -365,3 +365,10 @@
 - 用戶追加要求：同一篇文章入面唔好重複 alt 文字。全樹審計（5195 篇）：277 篇有重複 alt 值（factchecklab 99、mediaselangor 57——每張圖都攞標題做 alt、twreporter 34、hkcitycreation 26 等），另 3 篇有重複可見 `<em>` 圖說。
 - 修復：`feed_clean._dedupe_alt_and_captions()` 喺 `clean_article_html` 出口統一處理——相同 alt 只留首次（其後剔 alt 屬性、圖保留），完全由 `<em>` 組成嘅圖說段重複只留首次；`clean_feeds._clean_article_lines` MD 路徑同步（重複 alt 行改無 alt 置中格式、獨立圖說行去重）。
 - 模擬驗證：全樹去重後 dup-alt 277→0、dup-caption 3→0。202 測試 OK（新增 DuplicateAltTests 3 個）。
+
+### 第十輪（2026-12-16）：alt 去重上線驗證＋URL-only 空殼＋DW 服務頁
+
+- CI `49691750770`（`2ba801f8`）完成後全樹驗證：dup-alt **0**（前 277）、dup-caption **0**（前 3，XML 同 MD 兩邊都量度）、VOA 已刪頁 **0**、頁尾 **0**、廣告分隔線 **492** 篇保留；validator ALL OK（328 XML／18,128 篇）、parity 82/82。
+- 短正文掃描揪到 cofacts **40** 篇標題＋正文淨係 Facebook／YouTube 分享連結（無查核內容）：`has_substance` 加「正文淨係一條 URL 且無圖＝空殼」守衛（原文單一 token 先算，避免誤殺以 URL 開頭嘅正常長文——shihang 實證初版守衛誤剔 6 篇，已修正並加回歸測試）。
+- DW 服務頁假文章 2 篇：「時事通訊登記」（a-15718269）、「Legal notice」（legal-notice/a-66186090）——`dwchinese` exclude_keywords 加入，regen 82 檔（`git diff --stat` 確認只 dwchinese.py 2 行變）。
+- 207 測試 OK（新增 UrlOnlySubstanceTests、UrlOnlyGuardPrecisionTests 共 4 個）。

@@ -3613,3 +3613,30 @@ class InlineCaptionDupTests(unittest.TestCase):
                 "<p>正文內容，講述今日發生嘅新聞事件，長度足夠二十個字以上。</p>")
         out = clean_article_html("demo", html)
         self.assertEqual(out.count("<em>好重要</em>"), 2)
+
+
+class UrlOnlySubstanceTests(unittest.TestCase):
+    def test_url_only_body_is_shell(self):
+        # cofacts 實證 35 篇：標題＋正文都係 Facebook/YouTube 分享連結，冇查核內容
+        from feed_clean import has_substance
+        it = {"title": "https://www.facebook.com/share/v/1NEacrPfXg/",
+              "content_html": "<p>https://www.facebook.com/share/v/1NEacrPfXg/</p>",
+              "summary": ""}
+        self.assertFalse(has_substance(it, "cofacts"))
+        it2 = {"title": "網傳圖片實為舊照", "content_html": "<p>經查證，該圖片實為 2019 年舊照，並非近日發生嘅事件現場照片。</p>", "summary": ""}
+        self.assertTrue(has_substance(it2, "cofacts"))
+
+    def test_url_only_with_image_kept(self):
+        from feed_clean import has_substance
+        it = {"title": "https://e.com/x", "content_html": '<p>https://e.com/x</p><p><img src="https://e.com/a.jpg" alt="圖"></p>', "summary": ""}
+        self.assertTrue(has_substance(it, "demo"))
+
+
+class UrlOnlyGuardPrecisionTests(unittest.TestCase):
+    def test_url_prefixed_body_with_text_kept(self):
+        # shihang 實證：正文以 URL 開頭但後面有大段文字，唔可以當 URL-only 剔走
+        from feed_clean import has_substance
+        it = {"title": "因全球冲击加剧预计大宗商品价格2026年上涨23%",
+              "content_html": "<p>https://www.shihang.org/ https://www.shihang.org/ext/zh/news 2026年10月28日，华盛顿：世界银行集团今天发布最新展望。</p>",
+              "summary": ""}
+        self.assertTrue(has_substance(it, "shihang"))

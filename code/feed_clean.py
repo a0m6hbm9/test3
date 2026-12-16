@@ -1278,6 +1278,10 @@ def has_substance(it, slug=None):
     """空殼判斷：內文冇文字、冇圖、連摘要都冇（通常係抓取失敗／提取唔到內文）。"""
     body = it.get("content_html") or ""
     text = re.sub(r"<[^>]+>", " ", body).strip()
+    # 正文淨係一條 URL、冇圖（cofacts 分享影片條目實證 35 篇：標題同正文都係
+    # Facebook/YouTube 連結，冇任何查核內容）＝空殼，唔可以當文章收貨
+    if "<img" not in body and re.fullmatch(r"https?://\S+", text):
+        return False
     # 內文只係標題本身、又冇圖（montsame legacy mpost 頁實證，2026-12-15）＝空殼；
     # cofacts 文章本身就係短事實查核句、標題等於全文，屬正常內容唔剔
     if slug != "cofacts" and "<img" not in body and _norm_text(text) and \
