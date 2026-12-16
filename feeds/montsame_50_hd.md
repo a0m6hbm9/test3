@@ -40,7 +40,7 @@
 
 *2026-12-16 02:58｜Myagmardulam S*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2F1FMf36F4wUTXztXht1vzGimage-d3d486ed-e7fe-45e6-910b-5de1f2f7d2d8.jpeg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FDny7wzMmQlwV0QuhxbuRe122.jpg&q=75"></div>
 
 蒙通社乌兰巴托12月16日电， 随着施工人员将最后一对25米长钢轨平稳铺设就位，蒙中两国第二条跨境铁路——嘎顺苏海图至甘其毛都铁路铺轨全部完成，为全线2027年按期开通运营奠定了坚实基础。
 
@@ -60,7 +60,7 @@
 
 *2026-12-16 09:02｜Myagmardulam S*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FdJAWegD5lenw1rrK5VKp9Screenshot%2B2026-12-16%2B151001.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FMN9s5HY1rXlVtaZn7yTLode867b492983d3102204c02c9b19d7f5.jpg&q=75"></div>
 
 蒙通社乌兰巴托12月16日电， 蒙古国卫生部长恩·巴特舒格尔于本月16日会见了联合国儿童基金会驻蒙古国代表贝特·达斯特尔，就在医疗卫生领域开展的合作成果以及未来合作方向深入交换了意见。
 
@@ -80,7 +80,7 @@
 
 蒙通社乌兰巴托12月16日电，据政府新闻办消息，蒙古国总理尼·乌其日勒会见了俄罗斯联邦能源部长谢尔盖·叶夫根耶维奇·齐维廖夫。 会见中，蒙古国总理尼·乌其日勒指出，蒙俄能源合作为蒙古国能源产业发展作...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FdJAWegD5lenw1rrK5VKp9Screenshot%2B2026-12-16%2B151001.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
 
 据政府新闻办消息，蒙古国总理尼·乌其日勒会见了俄罗斯联邦能源部长谢尔盖·叶夫根耶维奇·齐维廖夫。
 
@@ -98,7 +98,7 @@
 
 *2026-12-16 08:31｜lkhavgadulam*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2F1FMf36F4wUTXztXht1vzGimage-d3d486ed-e7fe-45e6-910b-5de1f2f7d2d8.jpeg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2Fq96DJfStiwJBn2ZDzeix1Untitled.png&q=75"></div>
 
 蒙通社乌兰巴托12月16日电， 据工业和矿产资源部消息，工业和矿产资源部部长贡·达木丁尼玛今日会见了俄罗斯联邦能源部长谢尔盖·叶夫根尼耶维奇·齐维列夫，双方就扩大两国石油领域合作、保障燃油供应及供应稳定性等问题交换了意见，并达成原则性共识。
 
@@ -122,7 +122,7 @@
 
 蒙通社乌兰巴托12月16日电，据能源部消息，蒙古国能源部长巴·奈达拉于今日会见了俄罗斯联邦能源部长谢尔盖·叶夫根耶维奇·齐维廖夫率领的代表团，双方就扩大两国能源领域合作、加快推进具有战略意义的重点项目...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2F1FMf36F4wUTXztXht1vzGimage-d3d486ed-e7fe-45e6-910b-5de1f2f7d2d8.jpeg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FSidxpajuIpegmyF0UoFJ8new_3c581f126fa3d18124ab7342875956b5802ebb55.jpg&q=75"></div>
 
 蒙古国能源系统与俄罗斯联邦能源系统并网运行迎来50周年
 
@@ -214,7 +214,7 @@
 
 *2026-12-15 09:27｜Myagmardulam S*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FdiuKcaQaQh6GNLijomJUfUntitled.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2F1FMf36F4wUTXztXht1vzGimage-d3d486ed-e7fe-45e6-910b-5de1f2f7d2d8.jpeg&q=75"></div>
 
 蒙通社乌兰巴托12月15日电， 蒙古国总理尼·乌其日勒于本月15日会见了即将离任的日本驻蒙古国大使井川原贤。
 
@@ -294,7 +294,7 @@
 
 蒙通社乌兰巴托12月15日电，国际篮球联合会（FIBA）日前公布了2026年度最后一期世界排名。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FG60B6l713nI1lm54tarSA%E5%B0%94%E6%B1%97.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FdJAWegD5lenw1rrK5VKp9Screenshot%2B2026-12-16%2B151001.png&q=75"></div>
 
 国际篮球联合会（FIBA）日前公布了2026年度最后一期世界排名。
 
@@ -316,7 +316,7 @@
 
 蒙通社乌兰巴托12月15日电，在卡塔尔首都多哈举行的亚洲举重联合会代表大会上，蒙古国举重联合会秘书长、国际举重裁判员鲁·奥德格日勒当选亚洲举重联合会执委会11名委员之一。 在执委会委员选举投票中，共...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FdiuKcaQaQh6GNLijomJUfUntitled.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FdJAWegD5lenw1rrK5VKp9Screenshot%2B2026-12-16%2B151001.png&q=75"></div>
 
 在卡塔尔首都多哈举行的亚洲举重联合会代表大会上，蒙古国举重联合会秘书长、国际举重裁判员鲁·奥德格日勒当选亚洲举重联合会执委会11名委员之一。
 
@@ -330,7 +330,7 @@
 
 *2026-12-09 07:20｜Myagmardulam S*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FTwoOdTTbdmKutb2KW83TR%E6%80%BB%E7%90%86.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FdJAWegD5lenw1rrK5VKp9Screenshot%2B2026-12-16%2B151001.png&q=75"></div>
 
 蒙通社乌兰巴托12月9日电， 蒙古国首次实现了一年内接待100万名外国游客的目标。12月8日，蒙古国迎来了来自韩国的金苏众（音译），他成为蒙古国2026年度第100万名外国游客。
 
@@ -352,7 +352,7 @@
 
 蒙通社乌兰巴托12月11日电，12月4日至6日，ENJOY AI 2026全球总决赛暨横店影视AI科技嘉年华在中国浙江省横店举办，世界81个国家和地区的青少年选手通过人工智能与科技技能展开激烈角逐。代表蒙古国参加本届比赛的蒙古国第11普通教育学校的学生再创佳绩，超越以往成绩，在世界舞台上取得了历史性突破。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FTwoOdTTbdmKutb2KW83TR%E6%80%BB%E7%90%86.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FdJAWegD5lenw1rrK5VKp9Screenshot%2B2026-12-16%2B151001.png&q=75"></div>
 
 蒙古学生在ENJOY AI 2026全球总决赛中夺得金牌
 

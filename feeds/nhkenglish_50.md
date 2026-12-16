@@ -1,27 +1,3 @@
-### India coal mine death toll rises to 18
-
-*2026-12-16 21:14*
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261216de92720_E0000283370_L.jpg?w=800&ssl=1&quality=75"></div>
-
-Authorities in eastern India say the death toll from an explosion at a coal mine has climbed to 18. Dozens of workers remain trapped underground.
-
-The families of the workers have gathered near the mine for news of their loved ones.
-
-"We want to see our children," said the mother of a missing miner. "I want to see my son, I want my son to come out alive. He was doing his duty and he should return alive. That's all we want. We just want our children alive."
-
-The explosion occurred on Sunday at a mine in West Bengal State.
-
-Local authorities said one worker was killed immediately and around 50 others were trapped.
-
-Reuters news agency cites officials as saying the death toll has since risen.
-
-A rescue operation is ongoing, with the Indian Army expected to dispatch a team to join. But the company managing the mine says these efforts are being hampered by a toxic gas build-up. Carbon monoxide in the mine has exceeded safe levels after the explosion damaged the ventilation system.
-
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
-
-
----
 ### Trump: US to sell F-35 fighter jets to Turkey
 
 *2026-12-16 21:40*
@@ -44,37 +20,51 @@ Ankara has recently been working with Washington on a number of issues, playing 
 
 
 ---
-### Japanese PM Takaichi finishes G20 visit to US
+### Korean Air completes merger with Asiana Airlines
 
-*2026-12-16 15:27*
+*2026-12-17 07:07*
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261216de92347_E0000280293_L.jpg?w=800&ssl=1&quality=75"></div>
+South Korea's Asiana Airlines has ceased operations after 38 years following its merger with Korean Air. The combined carrier began operations on Thursday.
 
-Japanese Prime Minister Takaichi Sanae has wrapped up her visit to the US for the Group of 20 summit, revealing to reporters on Tuesday several diplomatic developments stemming from the two-day forum.
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261217de92778_E0000283453_L.jpg?w=800&ssl=1&quality=75"></div>
 
-Takaichi said she met with US President Donald Trump before he sat down for a one-on-one with China's Xi Jinping.
+Korean Air announced plans to acquire the struggling airline, South Korea's second largest, in 2020. It has since worked to integrate flight operations and obtain approval from the relevant regulatory authorities.
 
-A Japanese government spokesperson said their meeting "reaffirmed the unwavering Japan-US alliance."
+South Korean media say the two airlines' combined annual revenue amounts to 23 trillion won, or roughly 17 billion dollars, making the merged company one of the world's largest airlines.
 
-Takaichi says she told Trump about the case of a Japanese national who was detained in the Russian region of Sakhalin, in the country's far east.
+Korean Air says it will boost international competitiveness by making more efficient use of its fleet.
 
-The prime minister said she spoke with Russian President Vladimir Putin last month about the man, a Hokkaido Shimbun Press reporter who was detained in October.
+One of Asiana's final flights, from Tokyo's Haneda Airport, arrived at Gimpo International Airport in Seoul on Wednesday night.
 
-"I raised the issue of the protection of Japanese nationals to President Putin. I laid out Japan's position in full, and requested the detainee's early release," Takaichi said.
+Crowds greeted the crew members at the arrival gate, where labor union members presented them with bouquets.
 
-She added: "Today, I asked President Trump for his cooperation on this matter. He responded positively and assured me he would help."
+A Japanese woman living in South Korea who was on the flight said she was sad to see the airline go. She said she had always flown with Asiana because of its friendly crew and wanted to express her gratitude.
 
-Takaichi also told Trump the Japanese government will in the coming days release its new National Security Strategy, which could have implications for the US.
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
-She then commented on Japan's relationship with China, telling reporters she expressed her condolences to President Xi for the deadly earthquake that struck Gansu Province on Monday.
 
-The two leaders spoke for about a minute and a half through interpreters on Tuesday.
+---
+### Japan, Taiwan liaison bodies agree on cooperation
 
-She said: "I asked about the latest developments in their disaster response and offered Japan's assistance if needed. President Xi thanked me for my message of sympathy and filled me in on their response efforts."
+*2026-12-17 07:03*
 
-Japan and China have built up their ties over many years, she added, saying she hopes to maintain that mutually beneficial relationship.
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261217de92757_E0000283496_L.jpg?w=800&ssl=1&quality=75"></div>
 
-Takaichi said Tokyo wants to continue dialogue with Beijing in an effort to protect the interests of both countries.
+The liaison bodies of Japan and Taiwan say they have agreed to set up a framework for dialogue to promote cooperation and investment in such fields as technological innovation and disaster preparedness.
+
+The Japan-Taiwan Exchange Association and the Taiwan-Japan Relations Association held a meeting in Tokyo on Wednesday. Representatives signed an agreement that calls for advancing comprehensive economic cooperation.
+
+The agreement sets out a framework for dialogue to promote cooperation, as well as trade and investment, in five fields, including economic resilience and technological innovation, disaster prevention and digital trade.
+
+They say topics in further discussions could include ways to strengthen the supply chain in the semiconductor sector, where Japan and Taiwan are deepening cooperation.
+
+During the meeting, the chair of the Japanese association, Sumi Shuzo, said he was convinced that the agreement will contribute to the further development of the Japan-Taiwan economic relationship.
+
+Meanwhile, the Taiwanese association's chair, Hsieh Chang-ting, said he wanted to use the agreement for exchanges in economic security and other areas to further deepen cooperation.
+
+The Japanese side hopes to step up cooperation with Taiwan in a wide range of areas, including the semiconductor supply chain.
+
+The Taiwanese side likely wants to strengthen economic cooperation with Japan as China has been increasing pressure on the administration of President Lai Ching-te.
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
@@ -105,6 +95,30 @@ Xi and Trump also discussed situations involving Japan and the Korean Peninsula,
 The meeting came as the issue of export restrictions to China of Nvidia's advanced semiconductors is drawing attention. The Chinese Foreign Ministry says Trump stated that the US is willing to export more semiconductors to China, and the leaders agreed to work together on chips to the benefit of both sides.
 
 Meanwhile, it has not been revealed what the leaders discussed regarding possible guardrails on the development of artificial intelligence and the extension of a trade truce between the two countries, which is set to expire on January 10.
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
+
+---
+### India coal mine death toll rises to 18
+
+*2026-12-16 21:14*
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261216de92720_E0000283370_L.jpg?w=800&ssl=1&quality=75"></div>
+
+Authorities in eastern India say the death toll from an explosion at a coal mine has climbed to 18. Dozens of workers remain trapped underground.
+
+The families of the workers have gathered near the mine for news of their loved ones.
+
+"We want to see our children," said the mother of a missing miner. "I want to see my son, I want my son to come out alive. He was doing his duty and he should return alive. That's all we want. We just want our children alive."
+
+The explosion occurred on Sunday at a mine in West Bengal State.
+
+Local authorities said one worker was killed immediately and around 50 others were trapped.
+
+Reuters news agency cites officials as saying the death toll has since risen.
+
+A rescue operation is ongoing, with the Indian Army expected to dispatch a team to join. But the company managing the mine says these efforts are being hampered by a toxic gas build-up. Carbon monoxide in the mine has exceeded safe levels after the explosion damaged the ventilation system.
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
@@ -150,7 +164,7 @@ Mitsui Shoko NHK World Correspondent
 
 *2026-12-16 19:24*
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261216de92675_E0000282666_L.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261216de92675_E0000282666_L.jpg&q=75"></div>
 
 The New York Times is reporting that Nvidia CEO Jensen Huang has admitted to intimate relationships with more foreign women than he previously acknowledged.
 
@@ -167,28 +181,6 @@ The Times says a spokesperson for the Nvidia CEO argues his testimony was consis
 But it cites the view of a law professor that Jensen Huang could face charges of perjury.
 
 He resigned as CEO last month over the scandal. But he was reinstated less than two weeks later.
-
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
-
-
----
-### Thailand holds cremation ceremony for Queen Sirikit
-
-*2026-12-16 21:09*
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261216de92711_E0000282837_L.jpg?w=800&ssl=1&quality=75"></div>
-
-Thailand is holding a royal cremation ceremony for Queen Sirikit, the mother of King Maha Vajiralongkorn. She died in October last year at the age of 93.
-
-A royal procession carried the ceremonial urn to a crematorium. The king and queen, Buddhist monks and guards took part.
-
-The Thai government declared Wednesday a special holiday. Thousands of mourners lined the route to pay their final respects.
-
-Queen Sirikit was the wife of the late King Bhumibol Adulyadej, Thailand's longest-reigning monarch. She was referred to as the Queen Mother.
-
-Foreign guests are in attendance for the cremation. They include Japan's Crown Prince and Crown Princess Akishino who have close ties with Thailand's royal family.
-
-The ceremonies conclude Saturday with the enshrinement of Queen Sirikit's remains.
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
@@ -213,6 +205,42 @@ Korekawa Yu of the National Institute of Population and Social Security Research
 Korekawa adds that whenever there are more new residents, be they foreign or Japanese, problems will arise.
 
 He says the government should support municipalities in order to promote their coexistence.
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
+
+---
+### Japanese PM Takaichi finishes G20 visit to US
+
+*2026-12-16 15:27*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261216de92347_E0000280293_L.jpg&q=75"></div>
+
+Japanese Prime Minister Takaichi Sanae has wrapped up her visit to the US for the Group of 20 summit, revealing to reporters on Tuesday several diplomatic developments stemming from the two-day forum.
+
+Takaichi said she met with US President Donald Trump before he sat down for a one-on-one with China's Xi Jinping.
+
+A Japanese government spokesperson said their meeting "reaffirmed the unwavering Japan-US alliance."
+
+Takaichi says she told Trump about the case of a Japanese national who was detained in the Russian region of Sakhalin, in the country's far east.
+
+The prime minister said she spoke with Russian President Vladimir Putin last month about the man, a Hokkaido Shimbun Press reporter who was detained in October.
+
+"I raised the issue of the protection of Japanese nationals to President Putin. I laid out Japan's position in full, and requested the detainee's early release," Takaichi said.
+
+She added: "Today, I asked President Trump for his cooperation on this matter. He responded positively and assured me he would help."
+
+Takaichi also told Trump the Japanese government will in the coming days release its new National Security Strategy, which could have implications for the US.
+
+She then commented on Japan's relationship with China, telling reporters she expressed her condolences to President Xi for the deadly earthquake that struck Gansu Province on Monday.
+
+The two leaders spoke for about a minute and a half through interpreters on Tuesday.
+
+She said: "I asked about the latest developments in their disaster response and offered Japan's assistance if needed. President Xi thanked me for my message of sympathy and filled me in on their response efforts."
+
+Japan and China have built up their ties over many years, she added, saying she hopes to maintain that mutually beneficial relationship.
+
+Takaichi said Tokyo wants to continue dialogue with Beijing in an effort to protect the interests of both countries.
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
@@ -244,25 +272,25 @@ In their social media posts, they said they will continue to dedicate themselves
 
 
 ---
-### Russia announces Christmas, New Year truces with Ukraine
+### Trump, Xi conclude 4th summit of the year
 
-*2026-12-15 22:26*
+*2026-12-16 16:21*
 
-Russia's defense ministry has announced it will pause fighting with Ukraine over the upcoming Christmas and New Year holidays.
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261216de92211_E0000280761_L.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261215de92013_E0000276627_L.jpg&q=75"></div>
+US President Donald Trump and Chinese President Xi Jinping have wrapped up their summit in the southern state of Florida.
 
-It said on Monday that a ceasefire will be observed over three 48-hour windows, beginning on December 24 for Catholic Christmas, December 31 to mark the New Year, and January 6 for Orthodox Christmas.
+The fourth in-person meeting between the two leaders this year, an unusual frequency, was held on Tuesday at Trump's golf resort in Miami, where the Group of 20 summit took place earlier in the day.
 
-The ministry said all three will start at one minute past midnight Moscow time, and will involve a complete halt to artillery, missile and drone attacks in Ukraine.
+At the entrance of the facility, Trump welcomed Xi with a smile, shook hands with him, and the two posed for a photo before entering the venue.
 
-It urged Ukraine to ensure that civilians living in combat areas can attend religious services during the periods.
+The two met over dinner. The White House said the talks lasted for around 2.5 hours and ended at about 9 p.m.
 
-It also warned of countermeasures to any truce violations by Ukraine such as attempts to launch strikes.
+While details have yet to be made public, Trump told reporters ahead of the talks that he will discuss possible guardrails on the development of artificial intelligence with Xi. He added that the matter might be "the most important topic."
 
-The temporary pauses to hostilities are the result of an agreement reached by US President Donald Trump and Russian President Vladimir Putin over the phone last week. Ukraine's President Volodymyr Zelenskyy also signaled his approval.
+Another possible topic was whether to extend a trade truce between the two countries. The measure is set to expire in January.
 
-Zelenskyy said in a video address on Monday that "it is very important that all of this works out." He also said, "We would like to avoid having to return to war after this ceasefire," but that "Russia must have the same desire."
+As the two nations seek to stabilize their relations, attention is focused on how much in-depth discussions were held on the economy, security and AI.
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
@@ -288,30 +316,6 @@ The Japanese government is seeking equal treatment for vehicles assembled in Jap
 
 
 ---
-### Trump, Xi conclude 4th summit of the year
-
-*2026-12-16 16:21*
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261216de92211_E0000280761_L.jpg?w=800&ssl=1&quality=75"></div>
-
-US President Donald Trump and Chinese President Xi Jinping have wrapped up their summit in the southern state of Florida.
-
-The fourth in-person meeting between the two leaders this year, an unusual frequency, was held on Tuesday at Trump's golf resort in Miami, where the Group of 20 summit took place earlier in the day.
-
-At the entrance of the facility, Trump welcomed Xi with a smile, shook hands with him, and the two posed for a photo before entering the venue.
-
-The two met over dinner. The White House said the talks lasted for around 2.5 hours and ended at about 9 p.m.
-
-While details have yet to be made public, Trump told reporters ahead of the talks that he will discuss possible guardrails on the development of artificial intelligence with Xi. He added that the matter might be "the most important topic."
-
-Another possible topic was whether to extend a trade truce between the two countries. The measure is set to expire in January.
-
-As the two nations seek to stabilize their relations, attention is focused on how much in-depth discussions were held on the economy, security and AI.
-
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
-
-
----
 ### Second SDF member also injured after 'private training'
 
 *2026-12-16 15:40*
@@ -325,6 +329,30 @@ The defense ministry and police are investigating the training session in Septem
 Investigators are said to have found apparent whipping scars also on the body of the other trainee. He told the defense ministry that he had never met the deceased lieutenant before the training. The person reportedly said, "I feel sorry for the family of the deceased personnel."
 
 The training was organized by a company president who is a former Self-Defense Forces member. Four active SDF personnel took part as "instructors." Investigators are looking into more details of the incident, including interviewing the trainee.
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
+
+---
+### Russia announces Christmas, New Year truces with Ukraine
+
+*2026-12-15 22:26*
+
+Russia's defense ministry has announced it will pause fighting with Ukraine over the upcoming Christmas and New Year holidays.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261215de92013_E0000276627_L.jpg&q=75"></div>
+
+It said on Monday that a ceasefire will be observed over three 48-hour windows, beginning on December 24 for Catholic Christmas, December 31 to mark the New Year, and January 6 for Orthodox Christmas.
+
+The ministry said all three will start at one minute past midnight Moscow time, and will involve a complete halt to artillery, missile and drone attacks in Ukraine.
+
+It urged Ukraine to ensure that civilians living in combat areas can attend religious services during the periods.
+
+It also warned of countermeasures to any truce violations by Ukraine such as attempts to launch strikes.
+
+The temporary pauses to hostilities are the result of an agreement reached by US President Donald Trump and Russian President Vladimir Putin over the phone last week. Ukraine's President Volodymyr Zelenskyy also signaled his approval.
+
+Zelenskyy said in a video address on Monday that "it is very important that all of this works out." He also said, "We would like to avoid having to return to war after this ceasefire," but that "Russia must have the same desire."
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
@@ -516,7 +544,7 @@ Taira says posts about foreigners may spread more easily because many are design
 
 *2026-12-15 21:27*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261215de92121_E0000279193_L.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261215de92121_E0000279193_L.jpg?w=800&ssl=1&quality=75"></div>
 
 The sidelines of the G20 summit in the US have been a hub of diplomatic activity, with India and Vietnam making substantial progress toward separate trade deals with the US.
 
@@ -535,52 +563,6 @@ The announcement followed a meeting between Vietnamese Communist Party General S
 The Vietnamese government says companies from both countries have inked deals, including for the purchase of up to 20 Boeing aircraft.
 
 Trump said Vietnam would eliminate tariffs on nearly all US imports and also remove non-tariff barriers.
-
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
-
-
----
-### ANA member services resume after cyberattack
-
-*2026-12-15 20:48*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261215de92118_E0000278579_L.jpg&q=75"></div>
-
-All Nippon Airways says it has resumed online check-in and other services for loyalty program members following a cyberattack.
-
-The Japanese carrier says it has found no evidence of personal information being leaked.
-
-ANA announced on Monday it had upgraded security measures and confirmed its systems were safe to use. The airline detected unauthorized access to its computer network on Saturday.
-
-It suspended online check-in for loyalty program members. Crediting of mileage points also went down.
-
-Meanwhile, group company ANA Cargo says it is still working to restore full operations after the cyber breach. The company says it has partially resumed domestic shipments halted in the wake of the attack. It adds that deliveries have been delayed in some areas.
-
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
-
-
----
-### Nissan to slash model development time
-
-*2026-12-15 20:11*
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261215de92119_E0000278527_L.jpg?w=800&ssl=1&quality=75"></div>
-
-Japanese automaker Nissan unveiled the latest model of its flagship sports sedan on Monday, crossing the first milestone in its drive to slash vehicle development time.
-
-The next-generation Skyline model was developed in less than half the usual time. Japan market launch is planned for next spring.
-
-The new process is part of the company's bid to turn around its business and respond more quickly to changing customer needs.
-
-Nissan says it will use existing vehicle platforms and speed up decision-making on designs and other aspects. The goal is to reduce development time from about 55 months to roughly 26 months.
-
-The company hopes the effort will help it better compete with Chinese and other rivals that are rapidly boosting their international presence.
-
-Nissan Motor President and CEO Ivan Espinosa says: "For us, having a shorter development time will allow us to pivot quickly. If there is need for us to change either the product content or place in which we manufacture a car, with this shortened process we can defend ourselves in this world that is so unstable."
-
-Nissan's president added that the company will steadily apply the new development process to all the models it produces.
-
-Other Japanese automakers are making similar moves. Suzuki has announced plans to halve the time it takes to get cars on the road by 2030. Subaru, meanwhile, says it is aiming for a 40 percent reduction in development time.
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 

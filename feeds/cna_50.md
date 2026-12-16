@@ -350,6 +350,70 @@ SpaceX併購破局 特斯拉自駕計程車與機器人計畫面臨考驗
 
 
 ---
+### 中東情勢未緩外加跌深回彈　油價走揚
+
+*2026-12-17 06:11｜陳亦偉*
+
+（中央社紐約16日綜合外電報導）技術指標顯示近期跌勢過深，與此同時中東緊繃態勢仍未緩解，國際油價今微幅走高。
+
+紐約商品交易所西德州中級原油1月交割價上揚3%，收報每桶78.34美元。
+
+倫敦北海布倫特原油2月交割價上揚3.6%，收在每桶86.18美元。（編譯：）1151217
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：倫敦北海布倫特原油、西德州中級原油、國際油價、紐約商品交易所
+
+
+---
+### ESPN：NBA擴編拉斯維加斯、西雅圖2新軍　3年後登場
+
+*2026-12-17 06:08｜陳亦偉*
+
+（中央社紐約16日綜合外電報導）體育頻道ESPN披露，美國職籃NBA各隊老闆在聽取來自拉斯維加斯與西雅圖的潛在經營團隊簡報後預計將正式拍板，在這兩座城市擴編設立新軍，目標2029-30賽季登場。
+
+報導引述不具名消息人士指出，拉斯維加斯新球隊預計由零售巨頭沃爾瑪（Walmart）共同創辦人華爾頓（James Walton）之女兼繼承人南西（Nancy Walton Laurie）和她夫婿羅利（Bill Laurie）經營，包含球隊權利金與興建一座全新主場球館在內，總金額高達130億美元。
+
+至於西雅圖的新軍，則預計以80億美元授予北美職業冰球聯盟（NHL）西雅圖海怪隊（Seattle Kraken）老闆哈洛威（Samantha Holloway），未來也將與海怪隊共用同一新主場場館。
+
+報導稱NBA各隊老闆們將於下週投票正式批准拉斯維加斯擴編案，另在明年初敲定西雅圖的交易細節。
+
+NBA總裁席佛（Adam Silver）11日在NBA盃（NBA Cup,原名季中錦標賽）決賽期間時說：「我們與拉斯維加斯和西雅圖雙方都取得巨大進展……我抱持樂觀態度，相信最終我們將在這兩座城市完成擴編。」
+
+席佛指出，西雅圖的場館「基本上已具備舉辦NBA賽事的條件」；至於拉斯維加斯方面，他上週才剛實地考察幾處潛在的NBA場館預定地，為這項涵蓋選址、場館設計、法規審批及動工的多年期工程做準備。席佛並透露，兩支新軍的目標是在2029-30賽季正式加入NBA參戰。（編譯： 陳亦偉 ）1151217
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：席佛、拉斯維加斯、西雅圖、NBA
+
+
+---
 ### 科技股領軍　美股反彈收紅
 
 *2026-12-17 05:38｜陳正健*
@@ -422,7 +486,9 @@ SpaceX併購破局 特斯拉自駕計程車與機器人計畫面臨考驗
 ---
 ### 桃色醜聞衝擊輝達股價　黃仁勳身家蒸發逾3兆
 
-*2026-12-17 03:47｜陳正健*
+*2026-12-17 03:47｜更新：2026-12-17 06:11｜陳正健*
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261217/2000x1376_wmky_70643462468640_202605270218000000.jpg?w=800&ssl=1&quality=75" alt="輝達執行長黃仁勳婚外情事件曝光後，身家如今已蒸發逾新台幣3.37兆元。（中央社檔案照片）"></div><p align="center"><em>輝達執行長黃仁勳婚外情事件曝光後，身家如今已蒸發逾新台幣3.37兆元。（中央社檔案照片）</em></p>
 
 （中央社紐約16日綜合外電報導）輝達曾是全球市值最高的公司，自執行長黃仁勳婚外情事件曝光後，輝達股價大幅下跌，市值不到10月時的一半，而黃仁勳的身家如今已蒸發逾1000億美元（約新台幣3.37兆元）。
 
@@ -462,7 +528,9 @@ SpaceX併購破局 特斯拉自駕計程車與機器人計畫面臨考驗
 ---
 ### 美警方追捕遭竊曳引車　尋獲價值66億輝達晶片
 
-*2026-12-17 02:52｜陳正健*
+*2026-12-17 02:52｜更新：2026-12-17 06:07｜陳正健*
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261217/2000x1500_wmky_43455048895679_202605290197000000.jpg?w=800&ssl=1&quality=75" alt="圖為輝達MGX機櫃。（中央社檔案照片）"></div><p align="center"><em>圖為輝達MGX機櫃。（中央社檔案照片）</em></p>
 
 （中央社洛杉磯16日綜合外電報導）美國調查人員昨天表示，加州洛杉磯附近警方追捕一輛遭竊曳引車，尋獲估計價值2億美元（新台幣約66億元）的遭竊輝達（Nvidia）運算晶片。
 
@@ -495,86 +563,6 @@ SpaceX併購破局 特斯拉自駕計程車與機器人計畫面臨考驗
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：人工智慧、晶片、美國、輝達、中國
-
-
----
-### Fed高官示警AI融資風險　恐致市場崩跌及信貸緊縮
-
-*2026-12-17 02:12｜陳亦偉*
-
-（中央社紐約16日綜合外電報導）美國聯準會負責銀行監管業務的最高官員警告，推動人工智慧（AI）熱潮的不透明融資模式恐引發市場劇烈拋售與信貸緊縮。當前各國監管機關愈發擔憂相關風險可能危及金融穩定。
-
-英國「金融時報」指出，聯邦準備理事會（Fed）負責監管業務的副主席鮑曼（Michelle Bowman）今天在紐約舉行的「耶魯執行長峰會」（Yale CEO Summit）表示，資料中心擴建潮已對經濟前景與金融穩定構成風險。
-
-她特別點出大型科技集團在帳外負債（off-balance-sheet liabilities）攀升、循環融資以及公司治理等方面的隱憂。
-
-鮑曼指出，若投資人預期AI的投資報酬將低於不斷增加的融資與投入成本，股市估值恐出現大幅修正，民間融資成本將急劇攀升，信貸取得管道也會隨之緊縮。她還警告「股價下跌恐削弱消費支出的韌性，而更高的民間借貸利率則可能對房地產與小型企業投資等利率敏感型經濟領域造成更大壓力」。
-
-這是美國央行官員迄今就AI基建對金融體系構成系統性風險所發出的最嚴厲警告。當前各國監管機構已對這波AI熱潮日益依賴債務與複雜融資方式不安。
-
-歐洲央行（ECB）11月曾警告，迅速轉向債務融資的做法讓人聯想到當年的網路泡沫與次貸危機；信評機構惠譽（Fitch）上週也指出，隨融資結構日趨複雜，類似金融危機的風險外溢至整體信貸體系的可能性「正在上升」。
-
-早期AI基礎設施的擴建主要仰賴大型科技集團的自有現金流，但近期已愈來愈依賴舉債，且實際負債規模難以評估。根據聯準會計算，截至10月與先進運算相關的未償還公開債務已突破1.1兆美元，但聯準會也坦言，由於私人信貸市場存在「規模龐大的交易」，AI產業的整體借貸總額難以精確衡量。
-
-英格蘭銀行（Bank of England,英國央行）則估計，包括債務與表外合約承諾在內，所謂「超大規模雲端服務商」（hyperscalers）的主要雲端運算企業，潛在總曝險金額已超過4兆美元。
-
-目前資料中心擴建潮，很大程度上取決於Anthropic與OpenAI等少數巨頭的AI模型需求，以及它們取得融資的能力。鮑曼警告，AI產業的報酬「最終似乎僅集中在少數幾家提供AI服務的大型企業手中，以及市場對未來合約付款能如期實現的預期」。
-
-她演說時使用美國總統川普偏好的「超級智慧」（superintelligence，簡稱SI）一詞來代稱AI，並強調這種高度集中化，加上外界近期對部分企業治理問題的質疑，為整個AI生態系帶來額外風險。
-
-鮑曼指出，美國大型銀行、壽險集團、退休基金、私人信貸機構及共同基金，都在不同程度上涉入AI相關融資，有一定程度的曝險。不過她也安撫市場表示，這些金融機構大多「資本充足且資金來源穩定」，應能限制市場修正時所帶來的外溢衝擊。
-
-除金融風險外，鮑曼也點出與AI相關的網路安全威脅，指針對企業與政府的網路攻擊日增，凸顯普遍存在的資安漏洞，「即使關鍵基礎設施營運商不斷加強防禦，我預期這類攻擊事件仍會持續發生。我鼓勵在座各位將網路韌性列為董事會層級的優先要務」。（編譯： 陳亦偉 ）1151217
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：Anthropic、鮑曼、人工智慧、資料中心、歐洲央行、聯邦準備理事會、OpenAI
-
-
----
-### 市場憂AI前景　歐股收跌
-
-*2026-12-17 02:05｜陳正健*
-
-（中央社倫敦16日綜合外電報導）市場持續質疑人工智慧（AI）發展前景，加上全球利率似乎將走升，歐洲主要股市今天收跌。
-
-倫敦FTSE 100指數下跌108.25點或1.02%，報10496.61點。
-
-法蘭克福DAX指數下挫318.40點或1.27%，報24823.37點。
-
-巴黎CAC 40指數下滑111.07點或1.37%，報8012.95點。（編譯：）1151217
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：人工智慧、法蘭克福、倫敦、巴黎
 
 
 ---
@@ -948,6 +936,56 @@ SpaceX併購破局 特斯拉自駕計程車與機器人計畫面臨考驗
 
 
 ---
+### Fed高官示警AI融資風險　恐致市場崩跌及信貸緊縮
+
+*2026-12-17 02:12｜更新：2026-12-17 06:26｜陳亦偉*
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261217/960x640_wmkn_108630888438_0.jpg?w=800&ssl=1&quality=75" alt="聯邦準備理事會（Fed）負責監管業務的副主席鮑曼。（路透社）"></div><p align="center"><em>聯邦準備理事會（Fed）負責監管業務的副主席鮑曼。（路透社）</em></p>
+
+（中央社紐約16日綜合外電報導）美國聯準會負責銀行監管業務的最高官員警告，推動人工智慧（AI）熱潮的不透明融資模式恐引發市場劇烈拋售與信貸緊縮。當前各國監管機關愈發擔憂相關風險可能危及金融穩定。
+
+英國「金融時報」指出，聯邦準備理事會（Fed）負責監管業務的副主席鮑曼（Michelle Bowman）今天在紐約舉行的「耶魯執行長峰會」（Yale CEO Summit）表示，資料中心擴建潮已對經濟前景與金融穩定構成風險。
+
+她特別點出大型科技集團在帳外負債（off-balance-sheet liabilities）攀升、循環融資以及公司治理等方面的隱憂。
+
+鮑曼指出，若投資人預期AI的投資報酬將低於不斷增加的融資與投入成本，股市估值恐出現大幅修正，民間融資成本將急劇攀升，信貸取得管道也會隨之緊縮。她還警告「股價下跌恐削弱消費支出的韌性，而更高的民間借貸利率則可能對房地產與小型企業投資等利率敏感型經濟領域造成更大壓力」。
+
+這是美國央行官員迄今就AI基建對金融體系構成系統性風險所發出的最嚴厲警告。當前各國監管機構已對這波AI熱潮日益依賴債務與複雜融資方式不安。
+
+歐洲央行（ECB）11月曾警告，迅速轉向債務融資的做法讓人聯想到當年的網路泡沫與次貸危機；信評機構惠譽（Fitch）上週也指出，隨融資結構日趨複雜，類似金融危機的風險外溢至整體信貸體系的可能性「正在上升」。
+
+早期AI基礎設施的擴建主要仰賴大型科技集團的自有現金流，但近期已愈來愈依賴舉債，且實際負債規模難以評估。根據聯準會計算，截至10月與先進運算相關的未償還公開債務已突破1.1兆美元，但聯準會也坦言，由於私人信貸市場存在「規模龐大的交易」，AI產業的整體借貸總額難以精確衡量。
+
+英格蘭銀行（Bank of England,英國央行）則估計，包括債務與表外合約承諾在內，所謂「超大規模雲端服務商」（hyperscalers）的主要雲端運算企業，潛在總曝險金額已超過4兆美元。
+
+目前資料中心擴建潮，很大程度上取決於Anthropic與OpenAI等少數巨頭的AI模型需求，以及它們取得融資的能力。鮑曼警告，AI產業的報酬「最終似乎僅集中在少數幾家提供AI服務的大型企業手中，以及市場對未來合約付款能如期實現的預期」。
+
+她演說時使用美國總統川普偏好的「超級智慧」（superintelligence，簡稱SI）一詞來代稱AI，並強調這種高度集中化，加上外界近期對部分企業治理問題的質疑，為整個AI生態系帶來額外風險。
+
+鮑曼指出，美國大型銀行、壽險集團、退休基金、私人信貸機構及共同基金，都在不同程度上涉入AI相關融資，有一定程度的曝險。不過她也安撫市場表示，這些金融機構大多「資本充足且資金來源穩定」，應能限制市場修正時所帶來的外溢衝擊。
+
+除金融風險外，鮑曼也點出與AI相關的網路安全威脅，指針對企業與政府的網路攻擊日增，凸顯普遍存在的資安漏洞，「即使關鍵基礎設施營運商不斷加強防禦，我預期這類攻擊事件仍會持續發生。我鼓勵在座各位將網路韌性列為董事會層級的優先要務」。（編譯： 陳亦偉 ）1151217
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：Anthropic、鮑曼、人工智慧、資料中心、歐洲央行、聯邦準備理事會、OpenAI
+
+
+---
 ### 美參議員追查輝達晶片是否流入中國　台灣等10國列入調查
 
 *2026-12-17 01:55｜陳正健*
@@ -1046,7 +1084,9 @@ SpaceX併購破局 特斯拉自駕計程車與機器人計畫面臨考驗
 ---
 ### 美4州聯手告美中AI巨頭　OpenAI、阿里巴巴列被告
 
-*2026-12-17 01:00｜陳正健*
+*2026-12-17 01:00｜更新：2026-12-17 06:20｜陳正健*
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261217/1920x1280_wmkn_33465684654_0.jpg?w=800&ssl=1&quality=75" alt="美國4州檢察長組成的跨黨派聯盟，16日在法院對美中兩國主要AI公司提起訴訟。（路透社）"></div><p align="center"><em>美國4州檢察長組成的跨黨派聯盟，16日在法院對美中兩國主要AI公司提起訴訟。（路透社）</em></p>
 
 （中央社舊金山16日綜合外電報導）路透社檢視過的一份訴狀顯示，美國4州已對美中兩國主要人工智慧（AI）公司提起訴訟，要求法院下令阻止它們開發及發布對兒童與公共安全構成不可接受風險的AI系統。
 
@@ -1122,7 +1162,7 @@ SpaceX併購破局 特斯拉自駕計程車與機器人計畫面臨考驗
 
 *2026-12-16 17:55｜更新：2026-12-16 18:04｜呂佳蓉*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F1701x1276_wmky_002522506313_0.jpg&q=75" alt="陸委會16日表示，藝人吳克群無視政府法令規範，抱持罰不怕的態度以「正式代表」身分出席中國文聯、中國作協全國代表大會，政府會蒐整事證進行跨部會研商，續依兩岸條例第33條規定查處。（中央社檔案照片）"></div><p align="center"><em>陸委會16日表示，藝人吳克群無視政府法令規範，抱持罰不怕的態度以「正式代表」身分出席中國文聯、中國作協全國代表大會，政府會蒐整事證進行跨部會研商，續依兩岸條例第33條規定查處。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/1701x1276_wmky_002522506313_0.jpg?w=800&ssl=1&quality=75" alt="陸委會16日表示，藝人吳克群無視政府法令規範，抱持罰不怕的態度以「正式代表」身分出席中國文聯、中國作協全國代表大會，政府會蒐整事證進行跨部會研商，續依兩岸條例第33條規定查處。（中央社檔案照片）"></div><p align="center"><em>陸委會16日表示，藝人吳克群無視政府法令規範，抱持罰不怕的態度以「正式代表」身分出席中國文聯、中國作協全國代表大會，政府會蒐整事證進行跨部會研商，續依兩岸條例第33條規定查處。（中央社檔案照片）</em></p>
 
 （中央社記者 呂佳蓉 台北16日電）藝人吳克群以「正式代表」身分出席中國文聯、中國作協全國代表大會，引發爭議。陸委會今天表示，吳克群無視政府法令規範，抱持罰不怕的態度，政府會蒐整相關事證進行跨部會研商，續依兩岸條例第33條規定查處。
 
@@ -1466,7 +1506,7 @@ SpaceX併購破局 特斯拉自駕計程車與機器人計畫面臨考驗
 
 禁令解封 美國CBP撤除對巨大台灣製造據點暫扣令
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F1200x900_wmky_055629758088_202509250144000000.jpg&q=75" alt="自行車廠巨大機械晚間公告，美國海關暨邊境保護局（CBP）撤除對巨大台灣製造據點暫扣令（WRO）；圖為為巨大集團旗下品牌捷安特自行車。（中央社檔案照片）"></div><p align="center"><em>自行車廠巨大機械晚間公告，美國海關暨邊境保護局（CBP）撤除對巨大台灣製造據點暫扣令（WRO）；圖為為巨大集團旗下品牌捷安特自行車。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/1200x900_wmky_055629758088_202509250144000000.jpg?w=800&ssl=1&quality=75" alt="自行車廠巨大機械晚間公告，美國海關暨邊境保護局（CBP）撤除對巨大台灣製造據點暫扣令（WRO）；圖為為巨大集團旗下品牌捷安特自行車。（中央社檔案照片）"></div><p align="center"><em>自行車廠巨大機械晚間公告，美國海關暨邊境保護局（CBP）撤除對巨大台灣製造據點暫扣令（WRO）；圖為為巨大集團旗下品牌捷安特自行車。（中央社檔案照片）</em></p>
 
 （中央社記者張良知台北16日電）自行車廠巨大機械晚間公告，美國海關暨邊境保護局（CBP）撤除對巨大台灣製造據點暫扣令（WRO）。
 
@@ -1584,7 +1624,7 @@ SpaceX併購破局 特斯拉自駕計程車與機器人計畫面臨考驗
 
 *2026-12-16 21:51｜更新：2026-12-16 22:31｜潘智義*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F1200x900_wmky_0_C20261216000227.jpg&q=75" alt="台鋼集團16日舉行「AI光通訊生態系發表會暨工研院產研合作簽約儀式」，台鋼集團會長謝裕民（圖）表示，雖然較慢跨入AI產業領域，但進入賽道就一定全力前進，甚至彎道超車。中央社記者潘智義攝 115年12月16日"></div><p align="center"><em>台鋼集團16日舉行「AI光通訊生態系發表會暨工研院產研合作簽約儀式」，台鋼集團會長謝裕民（圖）表示，雖然較慢跨入AI產業領域，但進入賽道就一定全力前進，甚至彎道超車。中央社記者潘智義攝 115年12月16日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/1200x900_wmky_0_C20261216000227.jpg?w=800&ssl=1&quality=75" alt="台鋼集團16日舉行「AI光通訊生態系發表會暨工研院產研合作簽約儀式」，台鋼集團會長謝裕民（圖）表示，雖然較慢跨入AI產業領域，但進入賽道就一定全力前進，甚至彎道超車。中央社記者潘智義攝 115年12月16日"></div><p align="center"><em>台鋼集團16日舉行「AI光通訊生態系發表會暨工研院產研合作簽約儀式」，台鋼集團會長謝裕民（圖）表示，雖然較慢跨入AI產業領域，但進入賽道就一定全力前進，甚至彎道超車。中央社記者潘智義攝 115年12月16日</em></p>
 
 （中央社記者 潘智義 台北16日電）台鋼集團會長謝裕民表示，集團雖然較慢跨入人工智慧（AI）領域，也不像有些企業集團採取併購模式，加速建構AI事業的速度，但既然進入賽道就一定全力前進，甚至彎道超車。
 
@@ -1626,7 +1666,7 @@ SpaceX併購破局 特斯拉自駕計程車與機器人計畫面臨考驗
 
 *2026-12-16 21:51｜更新：2026-12-16 22:31｜潘智義*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F1200x900_wmky_0_C20261216000228.jpg&q=75" alt="台鋼集團16日舉行「AI光通訊生態系發表會暨工研院產研合作簽約儀式」，揮軍AI光通訊市場，整合旗5家上市櫃公司，發表「AI光通訊一條龍生態系」，搶攻企業主權AI與非紅供應鏈商機。中央社記者潘智義攝 115年12月16日"></div><p align="center"><em>台鋼集團16日舉行「AI光通訊生態系發表會暨工研院產研合作簽約儀式」，揮軍AI光通訊市場，整合旗5家上市櫃公司，發表「AI光通訊一條龍生態系」，搶攻企業主權AI與非紅供應鏈商機。中央社記者潘智義攝 115年12月16日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/1200x900_wmky_0_C20261216000228.jpg?w=800&ssl=1&quality=75" alt="台鋼集團16日舉行「AI光通訊生態系發表會暨工研院產研合作簽約儀式」，揮軍AI光通訊市場，整合旗5家上市櫃公司，發表「AI光通訊一條龍生態系」，搶攻企業主權AI與非紅供應鏈商機。中央社記者潘智義攝 115年12月16日"></div><p align="center"><em>台鋼集團16日舉行「AI光通訊生態系發表會暨工研院產研合作簽約儀式」，揮軍AI光通訊市場，整合旗5家上市櫃公司，發表「AI光通訊一條龍生態系」，搶攻企業主權AI與非紅供應鏈商機。中央社記者潘智義攝 115年12月16日</em></p>
 
 （中央社記者 潘智義 台北16日電）台鋼集團啟動「台鋼3.0」策略，攜手工研院簽署產研合作案，台鋼集團會長謝裕民看好AI PC、主權AI商機，並整合旗下公司切入AI光通訊一條龍供應鏈。台鋼集團旗下友訊執行長張家瑞指出，AI光通訊新產線預計明年3月底完成試量產。
 
@@ -1668,7 +1708,7 @@ SpaceX併購破局 特斯拉自駕計程車與機器人計畫面臨考驗
 
 *2026-12-16 21:15｜更新：2026-12-16 22:19｜高華謙*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F1200x900_wmky_743622979209_202504240159000000.jpg&q=75" alt="對於中信金決議以新台幣310億元取得安泰銀全數股權。金管會官員16日表示，目前還沒收到申請案，相關細節仍要待業者送件後再依相應法規審查。（中央社檔案照片）"></div><p align="center"><em>對於中信金決議以新台幣310億元取得安泰銀全數股權。金管會官員16日表示，目前還沒收到申請案，相關細節仍要待業者送件後再依相應法規審查。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/1200x900_wmky_743622979209_202504240159000000.jpg?w=800&ssl=1&quality=75" alt="對於中信金決議以新台幣310億元取得安泰銀全數股權。金管會官員16日表示，目前還沒收到申請案，相關細節仍要待業者送件後再依相應法規審查。（中央社檔案照片）"></div><p align="center"><em>對於中信金決議以新台幣310億元取得安泰銀全數股權。金管會官員16日表示，目前還沒收到申請案，相關細節仍要待業者送件後再依相應法規審查。（中央社檔案照片）</em></p>
 
 （中央社記者 高華謙 台北16日電）中信金控與安泰銀行今天共同宣布，中信金決議以新台幣310億元取得安泰銀全數股權。金管會官員表示，私募股份買賣搭配現金股份轉換，並非傳統併購架構，目前還沒收到申請案，相關細節仍要待業者送件後，再依相應法規審查。
 
@@ -1704,7 +1744,7 @@ SpaceX併購破局 特斯拉自駕計程車與機器人計畫面臨考驗
 
 *2026-12-16 20:55｜更新：2026-12-16 22:20｜呂晏慈*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F2000x1333_wmky_38623396981485_202110140130000000.jpg&q=75" alt="中信金控16日宣布以新台幣310億元取得安泰銀行所有股權後，安泰銀行工會發布「呼籲程序應公開透明，反對黑箱作業」；「未完成員工安置計畫協商前，不得向主管機關送件」等4點聲明。（中央社檔案照片）"></div><p align="center"><em>中信金控16日宣布以新台幣310億元取得安泰銀行所有股權後，安泰銀行工會發布「呼籲程序應公開透明，反對黑箱作業」；「未完成員工安置計畫協商前，不得向主管機關送件」等4點聲明。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/2000x1333_wmky_38623396981485_202110140130000000.jpg?w=800&ssl=1&quality=75" alt="中信金控16日宣布以新台幣310億元取得安泰銀行所有股權後，安泰銀行工會發布「呼籲程序應公開透明，反對黑箱作業」；「未完成員工安置計畫協商前，不得向主管機關送件」等4點聲明。（中央社檔案照片）"></div><p align="center"><em>中信金控16日宣布以新台幣310億元取得安泰銀行所有股權後，安泰銀行工會發布「呼籲程序應公開透明，反對黑箱作業」；「未完成員工安置計畫協商前，不得向主管機關送件」等4點聲明。（中央社檔案照片）</em></p>
 
 （中央社記者 呂晏慈 台北16日電）中信金控今天晚間宣布以新台幣310億元取得安泰銀行所有股權。安泰銀行工會發布4點聲明，呼籲程序應公開透明，反對黑箱作業；未完成「員工安置計畫」協商前，不得向主管機關送件；全體員工留任，落實「同工同酬」與年資承認；以及提供優離優退方案。
 
@@ -1774,62 +1814,6 @@ SpaceX併購破局 特斯拉自駕計程車與機器人計畫面臨考驗
 
 
 ---
-### 中信金310億併安泰銀首創「同股不同價」　估明年6月交割
-
-*2026-12-16 20:42｜更新：2026-12-16 22:31｜呂晏慈*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F2000x1333_wmky_57264497098463_202612160218000000.jpg&q=75" alt="中信金控16日在君悅酒店舉行記者會，中信金總經理高麗雪（右）與安泰銀行總經理徐世偉（左）代表公司說明中信金控收購安泰銀行一事。中央社記者王騰毅攝 115年12月16日"></div><p align="center"><em>中信金控16日在君悅酒店舉行記者會，中信金總經理高麗雪（右）與安泰銀行總經理徐世偉（左）代表公司說明中信金控收購安泰銀行一事。中央社記者王騰毅攝 115年12月16日</em></p>
-
-（中央社記者 呂晏慈 台北16日電）中信金控今天晚間宣布以新台幣310億元取得安泰銀行所有股權，首創「同股不同價」交易模式，由隆力集團以每股現金8.43812元出售39.2%私募股分，以及中信金以每股現金20.6元、溢價20%取得剩餘60.8%股權。
-
-中信金表示，明年3月12日將開股東會審議，正式交割日期暫估落在明年6月底、7月初；待1年後兩家銀行正式合併，分行數將達210家為全台第2多。
-
-中信金與安泰銀今天晚間於證交所共同舉行重大訊息記者會，由中信金資深副總經理徐旻傾、安泰銀資深副總經理張人偉等人，說明雙方臨時董事會決議結果。
-
-徐旻傾說明，中信金今天舉行臨時董事會，決議通過取得安泰銀所有股權，交易總價約310億元，股價淨值比約0.86倍。本交易包含兩部分，隆力集團將以每股現金8.43812元出售其持有的39.2%私募股分予中信金；另外，中信金將以每股現金20.6元取得安泰銀剩餘60.8%股權。雙方將於明年3月12日召開股東會審議通過本案，待主管機關核准後始生效。
-
-張人偉說明，若以今天安泰銀收盤價17.3元計算，20.6元溢價比例接近20%；若以近5日安泰銀收盤價計算，溢價大概也超過20%。
-
-徐旻傾表示，股東會審議通過後，預計於明年3月底、4月初送件予主管機關，預計交割日期落在明年6月底、7月初，屆時安泰銀成為中信金100%子公司，之後將花1年時間進行中信銀、安泰銀兩家銀行整併工作，再作正式合併。
-
-徐旻傾說，此次股分轉換案討論始於今年6月，賣方透過高盛集團邀請中信金參與評估，經初步評估後，7月進行實地查核，並於8月至11月進行雙方協商。
-
-針對此次以310億元取得安泰銀100%股權，徐旻傾說明，預計明年6月會先以短期借款支付交割款，後續約於明年第3季辦理現金增資，基本上310億元都會用現增支應。
-
-張人偉補充，安泰銀主要股東對本次股分轉換案已經取得共識，並有出具書面承諾表達支持；其中，重要股東隆力集團為了支持本股分轉換案，另外與中信金簽訂私募股分的買賣契約，將其所持有的私募普通股，以總價約65億元出售給中信金。
-
-張人偉強調，隆力集團此舉是為促成本次股分轉換案的可實現性，其於2007年在台灣雙卡風暴及安泰銀面臨金融風波的時間點，帶入資金與經營能力，一路相伴19年了。對隆力集團而言，有其退場目標所在，因此確保退場的可執行性與確定性，可能比成就的交易價格更重要。
-
-徐旻傾表示，安泰銀目前總資產約4100億元，中信銀目前總資產約7兆6800億元，合併後總資產規模超過8兆1000億元。
-
-至於員工留任方面，張人偉說，截至今年9月底，安泰銀員工人數約1600人。徐旻傾表示，基本上希望所有員工都能留下來一起打拚，包括高階主管，後續將一一與工會等溝通，取得共識，原則上比照過往併購案例，會有36個月不裁員保證。
-
-安泰銀目前於全台設有50家分行據點，分布於雙北、桃竹苗、中部及南部等區域；中信銀目前已設有160個國內營業據點，本次交易完成後國內分行總數將達210家，可望成為國內銀行分行家數第2多的銀行。徐旻傾補充，後續將依分行服務量能、考量兩家銀行是否有比較重疊的地方，再進行調整。
-
-張人偉說明，雙方明年將舉行臨時股東會通過股分轉換案，待取得主管機關核准後，會再議定股分轉換基準日，安泰銀也會在股分轉換基準日當天終止上市。在股分轉換完成日之前，安泰銀會維持正常營運，所有金融服務都會照常進行，客戶與供應商與公司的契約與權益也不受影響。（編輯：張良知）1151216
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F1350x900_wmky_0_C20261216000216.jpg&q=75" alt="中信金控16日在君悅酒店舉行記者會，說明收購安泰銀行一事。中信金總經理高麗雪（右）與安泰銀行總經理徐世偉（左）代表出席。中央社記者王騰毅攝 115年12月16日"></div><p align="center"><em>中信金控16日在君悅酒店舉行記者會，說明收購安泰銀行一事。中信金總經理高麗雪（右）與安泰銀行總經理徐世偉（左）代表出席。中央社記者王騰毅攝 115年12月16日</em></p>
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：隆力集團、安泰銀行、徐旻傾、中信銀、中信金控
-
-
----
 ### 國安基金：提高基金規模確有必要　建議增至1兆元
 
 *2026-12-16 22:33｜更新：2026-12-16 22:54｜呂晏慈*
@@ -1869,6 +1853,38 @@ SpaceX併購破局 特斯拉自駕計程車與機器人計畫面臨考驗
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：國安基金、台股、立法院財政委員會
+
+
+---
+### 市場憂AI前景　歐股收跌
+
+*2026-12-17 02:05｜陳正健*
+
+（中央社倫敦16日綜合外電報導）市場持續質疑人工智慧（AI）發展前景，加上全球利率似乎將走升，歐洲主要股市今天收跌。
+
+倫敦FTSE 100指數下跌108.25點或1.02%，報10496.61點。
+
+法蘭克福DAX指數下挫318.40點或1.27%，報24823.37點。
+
+巴黎CAC 40指數下滑111.07點或1.37%，報8012.95點。（編譯：）1151217
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：人工智慧、法蘭克福、倫敦、巴黎
 
 
 ---
@@ -1912,7 +1928,7 @@ AI發展與利率走向籠罩不確定性 美股收盤盡墨
 
 *2026-12-16 20:08｜更新：2026-12-16 20:16｜江明晏*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F1350x900_wmkn_0_C20261216000212.jpg&q=75" alt="特力集團旗下中欣實業邁向興櫃。圖為中欣實業董事長何湯雄（左）、中欣實業總經理謝有全（右）。（中欣實業提供） 中央社記者江明晏傳真 115年12月16日"></div><p align="center"><em>特力集團旗下中欣實業邁向興櫃。圖為中欣實業董事長何湯雄（左）、中欣實業總經理謝有全（右）。（中欣實業提供） 中央社記者江明晏傳真 115年12月16日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/1350x900_wmkn_0_C20261216000212.jpg?w=800&ssl=1&quality=75" alt="特力集團旗下中欣實業邁向興櫃。圖為中欣實業董事長何湯雄（左）、中欣實業總經理謝有全（右）。（中欣實業提供） 中央社記者江明晏傳真 115年12月16日"></div><p align="center"><em>特力集團旗下中欣實業邁向興櫃。圖為中欣實業董事長何湯雄（左）、中欣實業總經理謝有全（右）。（中欣實業提供） 中央社記者江明晏傳真 115年12月16日</em></p>
 
 （中央社記者 江明晏 台北16日電）特力集團旗下中欣實業邁向興櫃，憑藉營建工程整合、多元通路經營與修繕維運3引擎，本業營收連年成長，未來將深耕廠辦、物流設施、社會住宅及大專院校宿舍整建，並衝刺連鎖通路企業修繕維運外包商機。
 
@@ -1943,37 +1959,3 @@ AI發展與利率走向籠罩不確定性 美股收盤盡墨
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：特力集團
-
-
----
-### 00919成分股調整8進8出　文曄、技嘉等新入列
-
-*2026-12-16 18:56｜曾仁凱*
-
-（中央社記者 曾仁凱 台北16日電）台灣指數公司今天公告指數定期審核結果，熱門高股息ETF群益台灣精選高息（00919）所追蹤的「台灣指數公司特選台灣上市上櫃精選高息指數」，成分股8進8出，包括大聯大、文曄等8檔成分股新入列。
-
-根據台灣指數公司公告，此次00919成分股調整，新增大聯大、文曄、威剛、技嘉、創見、華固、中再保、台汽電等8檔。
-
-同時長榮鋼、瑞昱、長榮航、中信金、鈊象、材料*-KY、致伸、來億-KY等8檔原成分股遭刪除。
-
-台灣指數公司表示，相關變動將自12月17日起生效，並於生效日起設有8個交易日的指數調整過渡期。
-
-根據證交所統計資料，00919最新資產規模新台幣5540億元，超車國泰永續高股息（00878）的5523億元，晉升台股ETF規模排行榜第3名，僅次於元大50（0050）和元大高股息（0056）。另外00919最新受益人數約162萬人，居排行榜第4位。（編輯：張良知）1151216
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：群益台灣精選高息、台灣指數公司、國泰永續高股息

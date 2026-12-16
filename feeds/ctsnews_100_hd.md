@@ -378,6 +378,8 @@
 
 東北季風續影響 今迎風面濕涼.沿海強陣風
 
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/xlRhmDPQaCU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112710.jpg&q=75"></div>
 
 南議長之爭綠分裂？ 「妃系+挺憲議員」13人退假投票

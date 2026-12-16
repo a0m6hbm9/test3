@@ -8,7 +8,7 @@ Eddie Smith, 71, says teenagers attacked him in his Broome backyard after he ref
 
 
 ---
-### Peter Falconio murder witness claim in documentary branded 'questionable'
+### Artist's claim he witnessed Falconio murder questioned by ex-police officer
 
 *2026-12-16 21:38｜Matt Garrick*
 
