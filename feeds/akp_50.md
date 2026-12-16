@@ -20,11 +20,11 @@ Share to ៖​
 
 柬埔寨热烈欢迎来自东盟各国及日本的青年代表团来到“奇迹王国”（Kingdom of Wonder）。
 
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/media/2026/December/15/N_26.jpg?w=800&ssl=1&quality=75" alt="Image 2"></div><p align="center"><em>Image 2</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F15%2FN_26.jpg&q=75" alt="Image 2"></div><p align="center"><em>Image 2</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/media/2026/December/15/N_27.jpg?w=800&ssl=1&quality=75" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F15%2FN_27.jpg&q=75" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/media/2026/December/15/N_28.jpg?w=800&ssl=1&quality=75" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F15%2FN_28.jpg&q=75" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
 
 中文编译 : 英淑萍 （ Im Sopheap ）
 
@@ -52,13 +52,13 @@ Share to ៖​
 
 博物馆的标志以棕榈树为主要元素，其设计灵感来源于柬埔寨著名画家、20世纪60年代杰出视觉艺术家及现代绘画先驱涅克丁（Nhek Dim）创作的一幅磅士卑省风景画。
 
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/media/2026/December/15/N_22.jpg?w=800&ssl=1&quality=75" alt="Image 2"></div><p align="center"><em>Image 2</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F15%2FN_22.jpg&q=75" alt="Image 2"></div><p align="center"><em>Image 2</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/media/2026/December/15/N_23.jpg?w=800&ssl=1&quality=75" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F15%2FN_23.jpg&q=75" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/media/2026/December/15/N_24.jpg?w=800&ssl=1&quality=75" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F15%2FN_24.jpg&q=75" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/media/2026/December/15/N_25.jpg?w=800&ssl=1&quality=75" alt="Image 5"></div><p align="center"><em>Image 5</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F15%2FN_25.jpg&q=75" alt="Image 5"></div><p align="center"><em>Image 5</em></p>
 
 中文编译 : 英淑萍 （ Im Sopheap ）
 
@@ -86,9 +86,9 @@ Share to ៖​
 
 根据移民总局的数据，2026年前11个月，柬埔寨已驱逐来自93个国家和地区的近6万名外国公民。其中，来自38个国家和地区的近2万人涉嫌参与网络诈骗活动。
 
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/media/2026/December/15/N_20.jpg?w=800&ssl=1&quality=75" alt="Image 1"></div><p align="center"><em>Image 1</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F15%2FN_20.jpg&q=75" alt="Image 1"></div><p align="center"><em>Image 1</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/media/2026/December/15/N_21.jpg?w=800&ssl=1&quality=75" alt="Image 2"></div><p align="center"><em>Image 2</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F15%2FN_21.jpg&q=75" alt="Image 2"></div><p align="center"><em>Image 2</em></p>
 
 中文编译 : 英淑萍 （ Im Sopheap ）
 
@@ -120,11 +120,11 @@ Share to ៖​
 
 最后，洪玛奈亲王重申，柬埔寨王国政府将始终坚定不移地保护吴哥古迹及国家所有文化遗产，将其作为世世代代柬埔寨人民共同传承的永恒财富。
 
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/media/2026/December/14/N_47.jpg?w=800&ssl=1&quality=75" alt="Image 1"></div><p align="center"><em>Image 1</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F14%2FN_47.jpg&q=75" alt="Image 1"></div><p align="center"><em>Image 1</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/media/2026/December/14/N_48.jpg?w=800&ssl=1&quality=75" alt="Image 2"></div><p align="center"><em>Image 2</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F14%2FN_48.jpg&q=75" alt="Image 2"></div><p align="center"><em>Image 2</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/media/2026/December/14/N_49.jpg?w=800&ssl=1&quality=75" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F14%2FN_49.jpg&q=75" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
 
 中文编译 : 英淑萍 （ Im Sopheap ）
 
@@ -134,7 +134,7 @@ Share to ៖​
 
 *2026-12-14*
 
-<div align="center"><img src="https://i3.wp.com/akp.gov.kh/fronts/img/akp-english.png?w=800&ssl=1&quality=75" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fakp.gov.kh%2Ffronts%2Fimg%2Fakp-english.png&q=75" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
 
 Share to ៖​
 
@@ -154,9 +154,9 @@ Share to ៖​
 
 上述三项措施体现了柬埔寨王国政府在推进边境地区交通基础设施建设和经济发展的同时，充分考虑当地居民意见与诉求的努力。
 
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/media/2026/December/14/N_45.jpg?w=800&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F14%2FN_45.jpg&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/media/2026/December/14/N_46.jpg?w=800&ssl=1&quality=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F14%2FN_46.jpg&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
 中文编译 : 英淑萍 （ Im Sopheap ）
 
@@ -194,9 +194,9 @@ Share to ៖​
 
 与此同时，柬埔寨王国首相洪玛奈亲王也向柬埔寨加入联合国71周年纪念日致以诚挚祝贺。
 
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/media/2026/December/14/N_43.jpg?w=800&ssl=1&quality=75" alt="Image 1"></div><p align="center"><em>Image 1</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F14%2FN_43.jpg&q=75" alt="Image 1"></div><p align="center"><em>Image 1</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/media/2026/December/14/N_44.jpg?w=800&ssl=1&quality=75" alt="Image 2"></div><p align="center"><em>Image 2</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F14%2FN_44.jpg&q=75" alt="Image 2"></div><p align="center"><em>Image 2</em></p>
 
 中文编译 : 英淑萍 （ Im Sopheap ）
 
@@ -230,11 +230,11 @@ Share to ៖​
 
 “威士特丹号”上一次到访西哈努克港是在2026年12月1日，当时该邮轮载着1,877名游客抵达柬埔寨，进行为期一天的访问。
 
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/media/2026/December/11/N_107.jpg?w=800&ssl=1&quality=75" alt="Image 1"></div><p align="center"><em>Image 1</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F11%2FN_107.jpg&q=75" alt="Image 1"></div><p align="center"><em>Image 1</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/media/2026/December/11/N_108.jpg?w=800&ssl=1&quality=75" alt="Image 2"></div><p align="center"><em>Image 2</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F11%2FN_108.jpg&q=75" alt="Image 2"></div><p align="center"><em>Image 2</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/media/2026/December/11/N_109.jpg?w=800&ssl=1&quality=75" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F11%2FN_109.jpg&q=75" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
 
 中文编译: 英淑萍（Im Sopheap）
 
@@ -260,9 +260,9 @@ Share to ៖​
 
 他还重申，柬埔寨坚定支持《国际人道主义法全球倡议》（Global Initiative on International Humanitarian Law），并愿意分享相关实践经验。同时，他敦促各方保护平民、尊重国际法，并通过和平方式解决争端。
 
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/media/2026/December/11/N_105.jpg?w=800&ssl=1&quality=75" alt="Image 1"></div><p align="center"><em>Image 1</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F11%2FN_105.jpg&q=75" alt="Image 1"></div><p align="center"><em>Image 1</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/media/2026/December/11/N_106.jpg?w=800&ssl=1&quality=75" alt="Image 2"></div><p align="center"><em>Image 2</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F11%2FN_106.jpg&q=75" alt="Image 2"></div><p align="center"><em>Image 2</em></p>
 
 中文编译: 英淑萍（Im Sopheap）
 
@@ -294,15 +294,15 @@ Share to ៖​
 
 该机场按照国际民航标准被评定为4F级国际机场，这是全球机场等级中的最高级别，能够接纳各类航空器，包括空中客车A380和波音747等世界上最大的客运飞机。
 
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/media/2026/December/11/N_100.jpg?w=800&ssl=1&quality=75" alt="Image 1"></div><p align="center"><em>Image 1</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F11%2FN_100.jpg&q=75" alt="Image 1"></div><p align="center"><em>Image 1</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/media/2026/December/11/N_101.jpg?w=800&ssl=1&quality=75" alt="Image 2"></div><p align="center"><em>Image 2</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F11%2FN_101.jpg&q=75" alt="Image 2"></div><p align="center"><em>Image 2</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/media/2026/December/11/N_102.jpg?w=800&ssl=1&quality=75" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F11%2FN_102.jpg&q=75" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/media/2026/December/11/N_103.jpg?w=800&ssl=1&quality=75" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F11%2FN_103.jpg&q=75" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/media/2026/December/11/N_104.jpg?w=800&ssl=1&quality=75" alt="Image 5"></div><p align="center"><em>Image 5</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F11%2FN_104.jpg&q=75" alt="Image 5"></div><p align="center"><em>Image 5</em></p>
 
 中文编译: 英淑萍（Im Sopheap）
 
@@ -338,7 +338,7 @@ Share to ៖​
 
 根据柬埔寨商务部的数据，2025年柬埔寨国际贸易总额达到652.5亿美元，较2024年增长18%。
 
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/media/2026/December/11/5.jpg?w=800&ssl=1&quality=75" alt="Image 1"></div><p align="center"><em>Image 1</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F11%2F5.jpg&q=75" alt="Image 1"></div><p align="center"><em>Image 1</em></p>
 
 中文编译: 英淑萍（Im Sopheap）
 
@@ -506,7 +506,7 @@ Share to ៖​
 
 *2026-03-02*
 
-<div align="center"><img src="https://i3.wp.com/akp.gov.kh/fronts/img/akp-english.png?w=800&ssl=1&quality=75" alt="Image 7"></div><p align="center"><em>Image 7</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fakp.gov.kh%2Ffronts%2Fimg%2Fakp-english.png&q=75" alt="Image 7"></div><p align="center"><em>Image 7</em></p>
 
 Share to ៖​
 
@@ -544,7 +544,7 @@ Share to ៖​
 
 *2026-03-02*
 
-<div align="center"><img src="https://i3.wp.com/akp.gov.kh/fronts/img/akp-english.png?w=800&ssl=1&quality=75" alt="Image 7"></div><p align="center"><em>Image 7</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fakp.gov.kh%2Ffronts%2Fimg%2Fakp-english.png&q=75" alt="Image 7"></div><p align="center"><em>Image 7</em></p>
 
 Share to ៖​
 

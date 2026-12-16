@@ -1,59 +1,3 @@
-### 总理会见新加坡“SGX FX”负责人
-
-*2026-12-14 10:53｜Munkhtuul Banzragch*
-
-蒙通社乌兰巴托12月14日电，蒙古国总理尼·乌其日勒会见了新加坡交易所外汇业务部门（SGX FX）负责人。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FTwoOdTTbdmKutb2KW83TR%E6%80%BB%E7%90%86.png&q=75"></div>
-
-蒙古国总理尼·乌其日勒会见了新加坡交易所外汇业务部门（SGX FX）负责人。
-
-2026年12月1日，蒙古国中央银行、蒙古证券交易业主协会、乌兰巴托证券交易所与新加坡交易所（SGX FX）签署了合作备忘录。
-
-各方表示，此次合作将为推动蒙古国外汇市场与国际标准接轨、维护图格里克汇率稳定、吸引外商投资以及帮助企业规避汇率波动风险创造有利条件。
-
-与国际上享有较高声誉的证券交易所开展合作，是提升蒙古图格里克流动性、吸引投资的重要机遇。业内专家指出，新加坡证券交易所选择蒙古国作为合作对象，标志着蒙古国货币政策和金融市场逐步与国际标准接轨迈出了重要一步，同时也为蒙古企业在新加坡证券交易所和纳斯达克实现双重上市开辟了新的渠道。
-
-
----
-### 蒙古国本周活动目录
-
-*2026-12-14 02:35｜Myagmardulam S*
-
-<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
-
-蒙通社乌兰巴托12月14日电， 将于2026年12月14日至12月20日举行的活动目录：
-
-12月14日： 蒙古国国家大呼拉尔各党组召开会议。
-
-12月15日： 国家大呼拉尔国家机构常委会将在国家宫伊赫扎萨克厅举行选举总委员会委员候选人听证会。
-
-12月15日：“编辑政策对公民健康信息素养的影响”专题交流与研讨会将在乌兰巴托酒店举行。
-
-12月15日至16日：国家大呼拉尔各常委会召开会议。
-
-12月15日：国家统计局将在其办公楼举行新闻发布会，介绍2026年前11个月蒙古国社会经济统计数据。
-
-12月15日至16日： 以“2006-2026年国家及地方国有财产资金采购货物、工程和服务活动的法律法规合规情况”为主题的综合监督听证会举行。
-
-12月16日： 蒙古国政府将在国家宫召开例行会议。
-
-12月17日至18日： 蒙古国国家大呼拉尔召开全体会议。
-
-12月18日：为庆祝第64个演出季的新年之际， 国家歌剧与芭蕾舞剧院艺术家在Corporate Convention Centre演出柴可夫斯基的芭蕾舞剧《胡桃夹子》。
-
-12月18日： 自2013年起每年举办的“银色之夜”新年晚会将在“Zaisan Hill”举行。
-
-12月18日： “古典音乐世界”音乐会将在文化中心大厦举行，届时将演奏《胡桃夹子》《天鹅湖》《四季》等古典音乐精华作品。
-
-12月19日： 举办2026年冬季蒙古语文考试。
-
-12月19日： 旅游业年度优秀企业及个人颁奖典礼将在CROCUS Event Hall举行。
-
-- 10月21日在德国柏林詹姆斯·西蒙画廊开幕的“成吉思汗与蒙古人的世界” 国际特展持续至2027年4月18日。
-
-
----
 ### 蒙古匈奴墓葬中出土可能源自罗马帝国时期的玻璃杯
 
 *2026-12-15 03:40｜Myagmardulam S*
@@ -74,11 +18,87 @@
 
 
 ---
+### 总理会见新加坡“SGX FX”负责人
+
+*2026-12-14 10:53｜Munkhtuul Banzragch*
+
+蒙通社乌兰巴托12月14日电，蒙古国总理尼·乌其日勒会见了新加坡交易所外汇业务部门（SGX FX）负责人。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FTwoOdTTbdmKutb2KW83TR%E6%80%BB%E7%90%86.png&q=75"></div>
+
+蒙古国总理尼·乌其日勒会见了新加坡交易所外汇业务部门（SGX FX）负责人。
+
+2026年12月1日，蒙古国中央银行、蒙古证券交易业主协会、乌兰巴托证券交易所与新加坡交易所（SGX FX）签署了合作备忘录。
+
+各方表示，此次合作将为推动蒙古国外汇市场与国际标准接轨、维护图格里克汇率稳定、吸引外商投资以及帮助企业规避汇率波动风险创造有利条件。
+
+与国际上享有较高声誉的证券交易所开展合作，是提升蒙古图格里克流动性、吸引投资的重要机遇。业内专家指出，新加坡证券交易所选择蒙古国作为合作对象，标志着蒙古国货币政策和金融市场逐步与国际标准接轨迈出了重要一步，同时也为蒙古企业在新加坡证券交易所和纳斯达克实现双重上市开辟了新的渠道。
+
+
+---
+### 嘎顺苏海图—甘其毛都口岸跨境铁路将于2027年启动试运行
+
+*2026-12-16 02:58｜Myagmardulam S*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FMN9s5HY1rXlVtaZn7yTLode867b492983d3102204c02c9b19d7f5.jpg&q=75"></div>
+
+蒙通社乌兰巴托12月16日电， 随着施工人员将最后一对25米长钢轨平稳铺设就位，蒙中两国第二条跨境铁路——嘎顺苏海图至甘其毛都铁路铺轨全部完成，为全线2027年按期开通运营奠定了坚实基础。
+
+由“额尔登斯塔旺陶勒盖”股份公司出资的上述建设工程于去年5月开工。目前，项目由中国铁建大桥局、蒙古国塔旺陶拉盖铁路公司以及蒙古国国内分包企业共同完成。
+
+蒙中第二条跨境铁路线路同时铺设蒙中两国两套轨距，即1520毫米宽轨与1435毫米标准轨，钢轨、轨枕全部采用中国制造，全线铺轨总里程约33.5公里。铁路通车后，蒙中列车可直接过境，无需换轮或换装，蒙方宽轨列车可直达中国境内的甘其毛都站，中方准轨列车可直达蒙方嘎顺苏海图站，口岸通关时间将进一步压缩。
+
+嘎顺苏海图—甘其毛都口岸跨境铁路建成投入运营后，每年货物运输能力将达到3000万吨，有望进一步提升塔旺陶拉盖矿区群矿产品的出口能力。这对于保障蒙古国出口运输稳定、促进区域物流发展具有重要意义。
+
+此外，矿业企业通过铁路直接接入铁路运输网络，可减少货物换装环节，降低运输成本和时间，同时提高出口产品的市场竞争力。按计划，铁路测试、调试及验收工作将有序开展，并于2027年4月正式启动试运行。
+
+据悉，嘎顺苏海图铁路至甘其毛都是蒙中两国继1956年扎门乌德至二连浩特铁路通车后，时隔近70年建设的第二条跨境铁路。
+
+
+---
+### 证券市场交易额达到2万亿图格里克
+
+*2026-12-16 03:33｜lkhavgadulam*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FMN9s5HY1rXlVtaZn7yTLode867b492983d3102204c02c9b19d7f5.jpg&q=75"></div>
+
+蒙通社乌兰巴托12月16日电， 据国家统计总局消息，2026年1月至11月，蒙古国证券市场累计交易额达到2.0万亿图格里克，同比增加1.1万亿图格里克，增长至原来的2.3倍。
+
+从交易类型来看，一级市场交易额占总交易额的63%，为1.3万亿图格里克；二级市场交易额占37%，为7432亿图格里克。
+
+同时，2026年1月至11月，证券市场累计成交证券6.659亿股，同比减少1.478亿股，下降18.2%。
+
+其中，一级市场成交证券1090万股，占总成交量的1.6%；二级市场成交证券6.549亿股，占98.4%。
+
+2026年11月，TOP-20指数达到67,002.3点，同比上涨16,070.6点，环比上涨109.3点。
+
+此外，蒙古国资本市场上市股份公司证券的总市值达到16.8万亿图格里克，同比增加3.5万亿图格里克，增长26.4%；环比增加2537亿图格里克，增长1.5%。
+
+从市场总市值分布来看，16.7万亿图格里克/99.8%/，来自蒙古国证券交易所；其余323亿图格里克/0.2%/，来自乌兰巴托证券交易所。
+
+
+---
+### 双方讨论国防领域合作新机遇
+
+*2026-12-16 02:34｜Myagmardulam S*
+
+蒙通社乌兰巴托12月16日电，据蒙古国国防部新闻办消息，蒙韩两国国防部间第14次磋商会议于本月15日在韩国举行。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FMN9s5HY1rXlVtaZn7yTLode867b492983d3102204c02c9b19d7f5.jpg&q=75"></div>
+
+据蒙古国国防部新闻办消息，蒙韩两国国防部间第14次磋商会议于本月15日在韩国举行。蒙古国国防部行政管理局局长米·巴特呼亚格率团以及韩国国防部国际政策局副局长柳润相（音译）率团共同出席本次磋商会议。
+
+双方就地区安全问题深入交换了意见，并围绕进一步拓展两国国防领域合作关系、推动双边合作迈上新台阶的机遇及具体方向进行了讨论。
+
+双方还强调了加强国防领域合作关系的重要性，并表示致力于增进相互理解与信任，并就部分问题达成了共识。
+
+
+---
 ### 国际劳工组织任命蒙古国及中国事务局新任局长
 
 *2026-12-15 09:45｜Munkhtuul Banzragch*
 
-<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FfIurynk5XCVJfe2O9IP8aeeeee.png&q=75"></div>
 
 蒙通社乌兰巴托12月15日电， 国际劳工组织负责蒙古国和中国事务的局长米哈伊尔·普什金于12月15日向蒙古国外长巴·巴特策策格递交国书，并正式履新。
 
@@ -114,7 +134,7 @@
 
 *2026-12-15 08:15｜lkhavgadulam*
 
-<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FW12lUbhWZK82Qmm7at3MkScreenshot%2B2026-12-15%2B161526.png&q=75"></div>
 
 蒙通社乌兰巴托12月15日电，据国家统计总局消息， 根据今年前11个月的初步统计数据，蒙古国工业领域生产总值达到73.5万亿图格里克，同比增加54.9%，增幅26.1万亿图格里克。
 
@@ -160,7 +180,7 @@
 
 蒙通社乌兰巴托12月15日电，j据自然环境与气候变化部消息，为了将蒙古国气象与环境监测局所属环境监测实验室纳入统一认可体系，扩大检测分析范围，增加检测指标数量，相关部门对实验室开展了认可评审工作。经此次评估，实验室认可范围内的指标数量增加了30%。
 
-<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FG7GX1TFJNm81RFgjXPqPOUntitled.png&q=75"></div>
 
 据自然环境与气候变化部消息，为了将蒙古国气象与环境监测局所属环境监测实验室纳入统一认可体系，扩大检测分析范围，增加检测指标数量，相关部门对实验室开展了认可评审工作。经此次评估，实验室认可范围内的指标数量增加了30%。
 
@@ -176,7 +196,7 @@
 
 蒙通社乌兰巴托12月15日电，国际篮球联合会（FIBA）日前公布了2026年度最后一期世界排名。
 
-<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FG60B6l713nI1lm54tarSA%E5%B0%94%E6%B1%97.png&q=75"></div>
 
 国际篮球联合会（FIBA）日前公布了2026年度最后一期世界排名。
 
@@ -198,7 +218,7 @@
 
 蒙通社乌兰巴托12月15日电，在卡塔尔首都多哈举行的亚洲举重联合会代表大会上，蒙古国举重联合会秘书长、国际举重裁判员鲁·奥德格日勒当选亚洲举重联合会执委会11名委员之一。 在执委会委员选举投票中，共...
 
-<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FAeVNfK6Bx3RsgQsaWvCKZ1.jpg&q=75"></div>
 
 在卡塔尔首都多哈举行的亚洲举重联合会代表大会上，蒙古国举重联合会秘书长、国际举重裁判员鲁·奥德格日勒当选亚洲举重联合会执委会11名委员之一。
 
@@ -232,7 +252,7 @@
 
 *2026-12-14 11:26｜lkhavgadulam*
 
-<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FEuBj3HQJBk4nqRRMWDRVwmedia.jpg&q=75"></div>
 
 蒙通社乌兰巴托12月14日电， 世界记忆力运动理事会于12月11日至13日在越南胡志明市举办了第35届世界锦标赛，蒙古国国家队夺得66枚奖牌和4座奖杯，并以团体总成绩荣获冠军。
 
@@ -248,7 +268,7 @@
 
 *2026-12-14 10:22｜Myagmardulam S*
 
-<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2F0LqwVpl5xhQdOYNuHhpPIUntitled.png&q=75"></div>
 
 蒙通社乌兰巴托12月14日电， 据蒙古国海关总署消息，蒙古国已将公民从自由贸易区免税购买酒精饮料并携带入境的频次，从每月5次调整为每月1次。此举旨在遏制酒精饮料的倒卖行为和非法经营活动。此外，相关部门提议，应在相关法律修正案中明确规定，今后禁止在自由贸易区销售酒精饮料。
 
@@ -266,7 +286,7 @@
 
 *2026-12-14 10:12｜Myagmardulam S*
 
-<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FBDZsKKpo1DCE1DmWIXI49Untitled.png&q=75"></div>
 
 蒙通社乌兰巴托12月14日电， 蒙古国第一条宽轨铁路于1940年在东方省开工建设。在诺门罕战役以及解放战争期间，即1939年至1945年间，这条铁路在保卫蒙古国独立和领土完整方面发挥了重要的战略性作用。
 
@@ -280,53 +300,11 @@
 
 
 ---
-### 总理下达在72小时内检查自由贸易区销售的全部酒类产品指示
-
-*2026-12-14 10:10｜lkhavgadulam*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FwyiMoTLlc80RnUa7kib6Z349006-13122026-1797142810-129277808-r0ibrn1QrQ6ZuHy3tf0n.jpg&q=75"></div>
-
-蒙通社乌兰巴托12月14日电， 蒙古国政府正式启动“光明蒙古”全国行动，从边境和海关入手，打击酒精饮料、毒品、麻醉药品、精神类药物、屏幕及网络赌博成瘾等问题。
-
-12月12日，蒙古国总理尼·乌其日勒赴阿勒坦布拉格口岸视察，并要求有关部门立即解决自由贸易区销售不符合标准的酒类产品问题。同时，听取边境及海关工作人员的意见和诉求，并决定将相关问题提交政府例会解决。
-
-阿勒坦布拉格口岸的扩建和改造工程于2020年启动，并于2025年完工。该项目利用亚洲开发银行优惠贷款，投资总额736万美元。在项目实施过程中，新建了19处旅客运输设施、18处货物运输设施以及5处基础设施，并铺设了相关工程管网，完善了绿化设施。此外，口岸1.7公里公路、7000平方米停车场、口岸内部30000平方米公路及场地，以及排水系统工程，也于2019年至2023年期间利用亚洲开发银行优惠贷款完成。与上一年度相比，通行车辆和出入境旅客数量增长了10%至13%。
-
-此外，海关部门现已拥有新的实验室大楼，但由于目前尚未充分具备对酒精饮料进行高精度检测的条件，因此相关产品主要依据第三方认可实验室出具的检测报告办理入境手续。针对不符合标准的酒类产品流入市场的问题，地方海关部门表示，必须重视相关认可实验室出具的检测结论，不应因此将责任归咎于海关检查人员。总理表示，将对涉及人民生命安全和身体健康的问题进行全面调查，并迅速采取解决措施。同时，他承诺将通过举报人保护机制，保护海关工作人员，并积极解决其在工作中遇到的问题。
-
-
----
-### 《蒙古皮革艺术》邮票正式发行
-
-*2026-12-14 10:01｜Myagmardulam S*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FtaeqOCa1McJ82P4vIxeO4media.jpg&q=75"></div>
-
-蒙通社乌兰巴托12月14日电， 蒙古国邮政股份有限公司正式发行了以“蒙古皮革艺术”为主题的1套8枚邮票。为纪念 “青铜鹿” 蒙古皮革艺术协会成立10周年而发行的邮票首发仪式于12月13日在“成吉思汗”国家博物馆举行。
-
-蒙古皮革艺术源于游牧生活和狩猎经济，是一种蕴含着游牧民族独特气息的文化遗产，传承着祖先的智慧与精湛技艺。如今，众多技艺精湛的专业艺术家正致力于将“蒙古皮革艺术”这一概念推向世界艺术舞台。他们对不同皮革的差异极其敏感，并根据皮革的特性来发展其形式和内涵，这正是现代蒙古皮革艺术的主要优势。
-
-在此次邮票首发仪式上，“青铜鹿” 蒙古皮革艺术协会主席普·巴特扎布表示，“在现代社会，蒙古皮革艺术已经完全超越了日常实用范畴，逐渐发展成为一个将传统与现代艺术思维相结合的独立艺术创作领域。蒙古民族世世代代生活在游牧环境中，与牲畜的皮毛和皮革有着密切的联系。因此，用乳清、酸奶等天然物质腌制、鞣制和加工皮革的传统知识早已融入我们的文化之中。这可以说赋予了蒙古人一种与生俱来的皮革感知能力和制作技艺。因此，皮革艺术不仅仅是满足日常生活需求的物品，更一直是蒙古人的世界观、人与自然相处的哲学理念以及审美思维的体现。”
-
-此套邮票共印制1万张，每张售价为1000图格里克。首日封套装共印制350套，每套售价为3万图格里克。该邮票在法国印制，目前可在蒙古国首都和地方邮局购买。
-
-
----
-### 蒙古国代表团出席联合国国际移民组织第117届理事会会议
-
-*2026-12-14 06:51｜Munkhtuul Banzragch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FtaeqOCa1McJ82P4vIxeO4media.jpg&q=75"></div>
-
-蒙古国代表团出席联合国国际移民组织第117届理事会会议
-
-
----
 ### 蒙古国迎来第100万名外国游客
 
 *2026-12-09 07:20｜Myagmardulam S*
 
-<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FEuBj3HQJBk4nqRRMWDRVwmedia.jpg&q=75"></div>
 
 蒙通社乌兰巴托12月9日电， 蒙古国首次实现了一年内接待100万名外国游客的目标。12月8日，蒙古国迎来了来自韩国的金苏众（音译），他成为蒙古国2026年度第100万名外国游客。
 
@@ -348,7 +326,7 @@
 
 蒙通社乌兰巴托12月11日电，12月4日至6日，ENJOY AI 2026全球总决赛暨横店影视AI科技嘉年华在中国浙江省横店举办，世界81个国家和地区的青少年选手通过人工智能与科技技能展开激烈角逐。代表蒙古国参加本届比赛的蒙古国第11普通教育学校的学生再创佳绩，超越以往成绩，在世界舞台上取得了历史性突破。
 
-<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FtaeqOCa1McJ82P4vIxeO4media.jpg&q=75"></div>
 
 蒙古学生在ENJOY AI 2026全球总决赛中夺得金牌
 
@@ -364,7 +342,7 @@
 
 *2026-12-01 12:12｜Munkhtuul Banzragch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FtaeqOCa1McJ82P4vIxeO4media.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FEuBj3HQJBk4nqRRMWDRVwmedia.jpg&q=75"></div>
 
 蒙通社乌兰巴托12月1日电， 蒙古国科学院中国研究中心揭牌仪式今日在该科学院所属研究机构新综合大楼举行。
 
@@ -394,7 +372,7 @@
 
 *2026-11-30 03:47｜lkhavgadulam*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FtaeqOCa1McJ82P4vIxeO4media.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FG7GX1TFJNm81RFgjXPqPOUntitled.png&q=75"></div>
 
 蒙通社乌兰巴托11月30日电， 据成吉思汗国家博物馆消息，在“散落世界各地的蒙古文化遗产”项目框架下，蒙方对俄罗斯国立东方艺术博物馆收藏的蒙古艺术品进行了系统研究，并出版了《俄罗斯国立东方艺术博物馆藏蒙古艺术品》一书。
 
@@ -406,13 +384,29 @@
 
 
 ---
+### 《蒙古皮革艺术》邮票正式发行
+
+*2026-12-14 10:01｜Myagmardulam S*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FEuBj3HQJBk4nqRRMWDRVwmedia.jpg&q=75"></div>
+
+蒙通社乌兰巴托12月14日电， 蒙古国邮政股份有限公司正式发行了以“蒙古皮革艺术”为主题的1套8枚邮票。为纪念 “青铜鹿” 蒙古皮革艺术协会成立10周年而发行的邮票首发仪式于12月13日在“成吉思汗”国家博物馆举行。
+
+蒙古皮革艺术源于游牧生活和狩猎经济，是一种蕴含着游牧民族独特气息的文化遗产，传承着祖先的智慧与精湛技艺。如今，众多技艺精湛的专业艺术家正致力于将“蒙古皮革艺术”这一概念推向世界艺术舞台。他们对不同皮革的差异极其敏感，并根据皮革的特性来发展其形式和内涵，这正是现代蒙古皮革艺术的主要优势。
+
+在此次邮票首发仪式上，“青铜鹿” 蒙古皮革艺术协会主席普·巴特扎布表示，“在现代社会，蒙古皮革艺术已经完全超越了日常实用范畴，逐渐发展成为一个将传统与现代艺术思维相结合的独立艺术创作领域。蒙古民族世世代代生活在游牧环境中，与牲畜的皮毛和皮革有着密切的联系。因此，用乳清、酸奶等天然物质腌制、鞣制和加工皮革的传统知识早已融入我们的文化之中。这可以说赋予了蒙古人一种与生俱来的皮革感知能力和制作技艺。因此，皮革艺术不仅仅是满足日常生活需求的物品，更一直是蒙古人的世界观、人与自然相处的哲学理念以及审美思维的体现。”
+
+此套邮票共印制1万张，每张售价为1000图格里克。首日封套装共印制350套，每套售价为3万图格里克。该邮票在法国印制，目前可在蒙古国首都和地方邮局购买。
+
+
+---
 ### 冬季骆驼文化遗产节暨第六届全国牧驼人大会将在南戈壁省举行
 
 *2026-12-07 03:23｜Myagmardulam S*
 
 蒙通社乌兰巴托12月7日电，据蒙古国总统2026年1月24日签署的《关于发展和推广蒙古骆驼文化》的第11号命令，冬季骆驼文化遗产节暨第六届全国牧驼人大会将于2027年1月24日至25日在南戈壁省达兰扎德嘎德县举行。上述活动筹备工作组于12月2日在国家宫召开了会议。
 
-<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FEuBj3HQJBk4nqRRMWDRVwmedia.jpg&q=75"></div>
 
 冬季骆驼文化遗产节暨第六届全国牧驼人大会将在南戈壁省举行
 
@@ -428,7 +422,7 @@
 
 *2026-12-05 06:21｜Munkhtuul Banzragch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FtaeqOCa1McJ82P4vIxeO4media.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FEuBj3HQJBk4nqRRMWDRVwmedia.jpg&q=75"></div>
 
 蒙通社乌兰巴托12月5日电 ，为庆祝中国传统饮食文化列入联合国教科文组织人类非物质文化遗产代表作名录，12月5日，乌兰巴托中国文化中心与中国中央广播电视总台乌兰巴托记者站联合举办“中国味道”美食活动。
 
@@ -550,7 +544,7 @@
 
 *2026-12-11 09:53｜lkhavgadulam*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FtaeqOCa1McJ82P4vIxeO4media.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FEuBj3HQJBk4nqRRMWDRVwmedia.jpg&q=75"></div>
 
 我从事自然保护和旅游业工作已有20多年。在这段时间里，通过自身的工作经历，我深刻认识到自然保护工作的价值，以及将自然资源和生物多样性遗产传承给子孙后代的重要性。我所负责的主要工作是推动乌布苏湖盆地国家特别保护区的旅游业朝着生态友好、负责任的方向发展。为此，我一直致力于规划旅游线路、完善露营点布局、提高周边地区居民参与自然保护工作的积极性，以及通过旅游活动宣传和普及自然保护的重要意义。
 
@@ -570,7 +564,7 @@
 
 *2026-12-03 02:35｜Myagmardulam S*
 
-<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FtaeqOCa1McJ82P4vIxeO4media.jpg&q=75"></div>
 
 蒙通社乌兰巴托12月3日电， 我是一名护士。2019年春天，为了远离城市的空气污染和喧嚣，我们家搬到了布尔干省杭嘎勒县生活。我的丈夫是一名蒙古语言文学教师。我们决定搬到草原生活，最主要的原因是为了孩子们的健康。
 
@@ -592,7 +586,7 @@
 
 *2026-12-01 07:11｜Myagmardulam S*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FtaeqOCa1McJ82P4vIxeO4media.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FMN9s5HY1rXlVtaZn7yTLode867b492983d3102204c02c9b19d7f5.jpg&q=75"></div>
 
 蒙通社乌兰巴托12月1日电， 有时候，人们会对自己选择的道路产生怀疑。我也曾一度怀疑，自己是否选择了正确的职业。然而，在世界热点地区——南苏丹执行联合国维和行动期间，担任维和部队新闻代表这一职务时，我重新意识到了自己所选择职业的价值，也再次明白了自己当初为何想成为一名记者。
 
@@ -612,7 +606,7 @@
 
 *2026-11-30 10:55｜lkhavgadulam*
 
-<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FMN9s5HY1rXlVtaZn7yTLode867b492983d3102204c02c9b19d7f5.jpg&q=75"></div>
 
 蒙通社乌兰巴托11月30日电， 蒙古国冒险摩托车俱乐部的五名成员近日结束了一场为期一个月的中国骑行之旅，累计行驶约14,500公里。以下为本社对该俱乐部成员、旅行家兼数学家达·乌勒吉额尔登的专访。
 
@@ -862,7 +856,7 @@
 
 *2026-12-03 09:58｜Myagmardulam S*
 
-<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FMN9s5HY1rXlVtaZn7yTLode867b492983d3102204c02c9b19d7f5.jpg&q=75"></div>
 
 蒙通社乌兰巴托12月3日电， 蒙古国与阿塞拜疆、吉尔吉斯斯坦、哈萨克斯坦、伊朗、塔吉克斯坦、土耳其和乌兹别克斯坦等国家共同申报的“传统擀毡技艺”被列入联合国教科文组织《人类非物质文化遗产代表作名录》。
 
@@ -882,7 +876,7 @@
 
 *2026-12-03 02:18｜lkhavgadulam*
 
-<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FAeVNfK6Bx3RsgQsaWvCKZ1.jpg&q=75"></div>
 
 蒙通社乌兰巴托12月3日电， 蒙古国科学院考古研究所12月2日在“成吉思汗”国家博物馆举办了一场特别展览。展览以首次根据被列入联合国教科文组织《世界遗产名录》的诺彦乌拉山匈奴贵族墓葬群中出土的120余件纺织品样本为基础，向公众展示了距今约2000年的珍贵纺织文物。
 
@@ -906,7 +900,7 @@
 
 *2026-12-02 02:53｜lkhavgadulam*
 
-<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FAeVNfK6Bx3RsgQsaWvCKZ1.jpg&q=75"></div>
 
 蒙通社乌兰巴托12月2日电， 联合国教科文组织保护非物质文化遗产政府间委员会第21届常会于11月30日在中国厦门开幕。
 
@@ -926,7 +920,7 @@
 
 蒙通社乌兰巴托11月29日电，“Ji Yu”舞蹈俱乐部“草原之少女”舞蹈团在国际舞蹈赛事中再创佳绩，夺得世界冠军金牌。
 
-<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FAeVNfK6Bx3RsgQsaWvCKZ1.jpg&q=75"></div>
 
 “草原之少女”舞蹈团第三次夺得世界冠军
 
@@ -948,7 +942,7 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 
 蒙通社乌兰巴托11月29日电，蒙古国“Royal Dance”舞团在2026年世界拉丁编排舞锦标赛中夺冠，再次荣获冠军奖杯。此次夺冠巩固了去年的优异成绩，成为两届世界冠军，提升了蒙古国在国际舞蹈体育舞台上的声誉。
 
-<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FAeVNfK6Bx3RsgQsaWvCKZ1.jpg&q=75"></div>
 
 “Royal Dance”舞团在世界拉丁编排舞锦标赛中夺冠
 

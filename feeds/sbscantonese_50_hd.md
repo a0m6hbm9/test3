@@ -1,8 +1,16 @@
-### 燒烤食材邊間超市買最平？調查：價差近 20 元
+### 【物業全攻略】預製房屋能解決房屋供應不足?
+
+*2026-12-16 14:06*
+
+澳洲房屋供應不足， 一直成為造成房價高企的其中一個重要問題。但其實現時澳洲有不少所謂「預製房屋」（Prefab Homes）。 究竟這類房屋是否是解決問題的方法？ #sbsaudiopodcast
+
+
+---
+### 燒烤食材哪間超市最低？調查：差距近20元
 
 *2026-12-16 13:38*
 
-澳洲消費者組織 CHOICE 公布最新季度超市價格調查，ALDI 再成為四大超市中價格最便宜的選擇。 #sbsaudiopodcast #sbscantonese #cantonese
+澳洲消費者組織 CHOICE 公布最新季度超市價格調查，ALDI 再次成為四大超市中，價格最低的選擇。 #sbsaudiopodcast #sbscantonese #cantonese
 
 
 ---
@@ -387,11 +395,3 @@ From food relief to trauma-informed support for children — Australia's communi
 *2026-12-10 18:35*
 
 請收聽本台為大家準備的每日重點新聞簡報。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 新一輪熱浪將至 新州火災風險上升
-
-*2026-12-10 18:12*
-
-新州雪梨西南部 Wedderburn 發生山火，焚燒約 400 公頃林地。當局警告，周末熱浪來襲，火災風險將進一步上升。 #sbsaudiopodcast #sbscantonese #cantonese

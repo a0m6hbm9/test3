@@ -466,8 +466,6 @@ zhanglili456@yna.co.kr
 
 zhanglili456@yna.co.kr
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216113122_P2.jpg?w=1200&ssl=1&quality=75" alt="意大利总理之女向李在明送图画"></div><p align="center"><em>意大利总理之女向李在明送图画</em></p>
-
 李在明就中国甘肃地震向遇难者家属和受灾民众表慰问
 
 
@@ -494,8 +492,6 @@ zhanglili456@yna.co.kr
 
 韩国安高官魏圣洛：将力推韩美安全磋商获进展
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216113122_P2.jpg?w=1200&ssl=1&quality=75" alt="意大利总理之女向李在明送图画"></div><p align="center"><em>意大利总理之女向李在明送图画</em></p>
-
 韩联参议长人选：韩美移交战权条件已很成熟
 
 
@@ -515,8 +511,6 @@ zhanglili456@yna.co.kr
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F15%2FPYH2026121502190088100_P4.jpg&q=75" alt="当地时间12月14日，在美国迈阿密，韩国总统李在明（第一排居中）出席二十国集团（G20）领导人第二十一次峰会并发言。 韩联社/联合采访团（图片严禁转载复制）"></div>
 
 当地时间12月14日，在美国迈阿密，韩国总统李在明（第一排居中）出席二十国集团（G20）领导人第二十一次峰会并发言。 韩联社/联合采访团（图片严禁转载复制）
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216113122_P2.jpg?w=1200&ssl=1&quality=75" alt="意大利总理之女向李在明送图画"></div><p align="center"><em>意大利总理之女向李在明送图画</em></p>
 
 
 ---
@@ -539,8 +533,6 @@ zhanglili456@yna.co.kr
 韩文体部长官人选：将了解旅游业界对华业务需求
 
 韩文体部长官人选：“韩流”有望进一步拓展中国市场
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216113122_P2.jpg?w=1200&ssl=1&quality=75" alt="意大利总理之女向李在明送图画"></div><p align="center"><em>意大利总理之女向李在明送图画</em></p>
 
 
 ---
@@ -566,8 +558,6 @@ zhanglili456@yna.co.kr
 
 韩国情报首长人选：推动中方为缓和半岛紧张局势发挥作用
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216113122_P2.jpg?w=1200&ssl=1&quality=75" alt="意大利总理之女向李在明送图画"></div><p align="center"><em>意大利总理之女向李在明送图画</em></p>
-
 韩行安、文体两部部长人选听证报告获国会通过
 
 
@@ -587,8 +577,6 @@ zhanglili456@yna.co.kr
 资料图片：10月28日，在菲律宾宿务，韩国国防部长官姜信哲（右）同美国战争部长赫格塞思举行会晤。 韩联社/国防部供图（图片严禁转载复制）
 
 lizhengyun@yna.co.kr
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216113122_P2.jpg?w=1200&ssl=1&quality=75" alt="意大利总理之女向李在明送图画"></div><p align="center"><em>意大利总理之女向李在明送图画</em></p>
 
 
 ---
@@ -614,8 +602,6 @@ lizhengyun@yna.co.kr
 
 lizhengyun@yna.co.kr
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216113122_P2.jpg?w=1200&ssl=1&quality=75" alt="意大利总理之女向李在明送图画"></div><p align="center"><em>意大利总理之女向李在明送图画</em></p>
-
 
 ---
 ### 韩政府或不在今年圣诞和元旦实施特赦
@@ -634,8 +620,6 @@ lizhengyun@yna.co.kr
 
 详讯：韩国光复节特赦84万人 含革新党前党首曹国
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216113122_P2.jpg?w=1200&ssl=1&quality=75" alt="意大利总理之女向李在明送图画"></div><p align="center"><em>意大利总理之女向李在明送图画</em></p>
-
 
 ---
 ### 李在明启程赴美 将出席G20领导人峰会
@@ -653,8 +637,6 @@ lizhengyun@yna.co.kr
 资料图片：7月24日，在首尔机场，李在明夫妇开启美国和南美之旅。 韩联社
 
 李在明13日起出访美国和秘鲁 将出席G20峰会
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216113122_P2.jpg?w=1200&ssl=1&quality=75" alt="意大利总理之女向李在明送图画"></div><p align="center"><em>意大利总理之女向李在明送图画</em></p>
 
 
 ---
@@ -676,8 +658,6 @@ lizhengyun@yna.co.kr
 
 康锦实还介绍，她曾在由美国政府成立、支持六二五战争（韩国战争）战后重建项目的“亚洲基金会”担任理事职务10年，近期还通过律所与战略咨询公司“亚洲集团”进行了交流。她解释称，自己身为律师开展了各种全球性活动，并非仅涉及中国。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216113122_P2.jpg?w=1200&ssl=1&quality=75" alt="意大利总理之女向李在明送图画"></div><p align="center"><em>意大利总理之女向李在明送图画</em></p>
-
 
 ---
 ### 李在明接见捷克副总理共商核电合作
@@ -695,8 +675,6 @@ lizhengyun@yna.co.kr
 12月11日，在韩国总统府青瓦台，总统李在明（右）接见捷克副总理兼工贸部长卡雷尔·哈夫利切克。 韩联社
 
 韩捷领导人通话高度评价两国签署核电站建设项目合同
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216113122_P2.jpg?w=1200&ssl=1&quality=75" alt="意大利总理之女向李在明送图画"></div><p align="center"><em>意大利总理之女向李在明送图画</em></p>
 
 
 ---
@@ -718,8 +696,6 @@ lizhengyun@yna.co.kr
 
 当地时间12月10日，在美国华盛顿特区联合车站，魏圣洛回答韩媒记者提问。 韩联社
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216113122_P2.jpg?w=1200&ssl=1&quality=75" alt="意大利总理之女向李在明送图画"></div><p align="center"><em>意大利总理之女向李在明送图画</em></p>
-
 
 ---
 ### 韩总统府就国会通过最高院院长弹劾案表态
@@ -737,8 +713,6 @@ lizhengyun@yna.co.kr
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2026%2F05%2F06%2F62%2FPCM20260506000062990_P4.jpg&q=75" alt="资料图片：青瓦台 韩联社"></div><p align="center"><em>资料图片：青瓦台 韩联社</em></p>
 
 详讯：韩国国会通过最高院院长曹喜大弹劾案
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216113122_P2.jpg?w=1200&ssl=1&quality=75" alt="意大利总理之女向李在明送图画"></div><p align="center"><em>意大利总理之女向李在明送图画</em></p>
 
 
 ---
@@ -760,8 +734,6 @@ lizhengyun@yna.co.kr
 
 韩美国防部门当地时间7日至8日在华盛顿举行核咨商小组第七次会议，重申实现朝鲜无核化是韩美坚定不移的共同目标。 朝鲜劳动党中央委员会总务部长金与正10日发表谈话 ，对该会议结果表示抗议，并主张朝鲜的拥核地位绝对不可侵犯。 朝鲜外务省11日发表声明 ，谴责韩美重申朝鲜无核化目标。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216113122_P2.jpg?w=1200&ssl=1&quality=75" alt="意大利总理之女向李在明送图画"></div><p align="center"><em>意大利总理之女向李在明送图画</em></p>
-
 
 ---
 ### 金正恩就地震灾害向习近平致慰问电
@@ -780,8 +752,6 @@ lizhengyun@yna.co.kr
 
 金正恩向中国和尼泊尔领导人就山洪灾害致慰问电
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216113122_P2.jpg?w=1200&ssl=1&quality=75" alt="意大利总理之女向李在明送图画"></div><p align="center"><em>意大利总理之女向李在明送图画</em></p>
-
 
 ---
 ### 朝外务省谴责韩美核咨商小组会议重申无核化目标
@@ -790,7 +760,7 @@ lizhengyun@yna.co.kr
 
 韩联社首尔12月11日电 据朝中社11日报道，朝鲜外务省当天发表声明，抗议韩美核咨商小组（NCG）第七次会议重申“以朝鲜无核化为共同目标”，并谴责称谋求朝鲜无核化属于违宪之举，朝鲜将坚决应对敌国的违宪行为。
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/11/30/PYH2026113005560004200_P4.jpg?w=1200&ssl=1&quality=75" alt="资料图片：据朝中社11月30日报道，朝鲜国务委员会委员长金正恩前一天对导弹总局旗下武器体系学院进行了现场指导。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F30%2FPYH2026113005560004200_P4.jpg&q=75" alt="资料图片：据朝中社11月30日报道，朝鲜国务委员会委员长金正恩前一天对导弹总局旗下武器体系学院进行了现场指导。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）"></div>
 
 资料图片：据朝中社11月30日报道，朝鲜国务委员会委员长金正恩前一天对导弹总局旗下武器体系学院进行了现场指导。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
 
@@ -805,8 +775,6 @@ lizhengyun@yna.co.kr
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F05%2F27%2FPYH2026052701740088100_P4.jpg&q=75" alt="据朝中社5月27日报道，朝鲜导弹总局和国防科学院前一日进行了轻型多用途导弹发射系统和多管战术巡航导弹武器系统试验，国务委员会委员长金正恩到场观摩。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）"></div>
 
 据朝中社5月27日报道，朝鲜导弹总局和国防科学院前一日进行了轻型多用途导弹发射系统和多管战术巡航导弹武器系统试验，国务委员会委员长金正恩到场观摩。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216113122_P2.jpg?w=1200&ssl=1&quality=75" alt="意大利总理之女向李在明送图画"></div><p align="center"><em>意大利总理之女向李在明送图画</em></p>
 
 
 ---
@@ -826,8 +794,6 @@ lizhengyun@yna.co.kr
 
 在全体工作岗位中，在同一岗位连续工作一年以上的占比78.6%，因退休、离职而出现人员更替的工作岗位占比11%，因企业业务拓展等新增的就业岗位占比10.4%，因企业倒闭或业务缩减等消失的岗位有256万个。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216113122_P2.jpg?w=1200&ssl=1&quality=75" alt="意大利总理之女向李在明送图画"></div><p align="center"><em>意大利总理之女向李在明送图画</em></p>
-
 
 ---
 ### 股市收盘:KOSDAQ▲6.35
@@ -835,8 +801,6 @@ lizhengyun@yna.co.kr
 *2026-12-15 15:33｜中文新闻组*
 
 KOSDAQ收盘报740.52点，较前一交易日上升6.35点。
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216113122_P2.jpg?w=1200&ssl=1&quality=75" alt="意大利总理之女向李在明送图画"></div><p align="center"><em>意大利总理之女向李在明送图画</em></p>
 
 
 ---
@@ -846,8 +810,6 @@ KOSDAQ收盘报740.52点，较前一交易日上升6.35点。
 
 KOSPI收盘报5010.04点，较前一交易日下跌121.20点。
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216113122_P2.jpg?w=1200&ssl=1&quality=75" alt="意大利总理之女向李在明送图画"></div><p align="center"><em>意大利总理之女向李在明送图画</em></p>
-
 
 ---
 ### 15：30外汇汇率:1美元=1344.4韩元
@@ -855,8 +817,6 @@ KOSPI收盘报5010.04点，较前一交易日下跌121.20点。
 *2026-12-15 15:30｜中文新闻组*
 
 韩元对美元汇率报1344.4，较前一交易日下跌22.1韩元。
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216113122_P2.jpg?w=1200&ssl=1&quality=75" alt="意大利总理之女向李在明送图画"></div><p align="center"><em>意大利总理之女向李在明送图画</em></p>
 
 15：30外汇汇率:1美元=1344.4韩元
 
@@ -868,8 +828,6 @@ KOSPI收盘报5010.04点，较前一交易日下跌121.20点。
 
 KOSPI开盘报5105.12点，较前一交易日下跌26.12点。
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216113122_P2.jpg?w=1200&ssl=1&quality=75" alt="意大利总理之女向李在明送图画"></div><p align="center"><em>意大利总理之女向李在明送图画</em></p>
-
 
 ---
 ### 股市开盘:KOSDAQ▲1.21
@@ -877,8 +835,6 @@ KOSPI开盘报5105.12点，较前一交易日下跌26.12点。
 *2026-12-15 09:01｜中文新闻组*
 
 KOSDAQ开盘报735.38点，较前一交易日上升1.21点。
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216113122_P2.jpg?w=1200&ssl=1&quality=75" alt="意大利总理之女向李在明送图画"></div><p align="center"><em>意大利总理之女向李在明送图画</em></p>
 
 
 ---
@@ -904,8 +860,6 @@ KOSDAQ开盘报735.38点，较前一交易日上升1.21点。
 
 韩11月外储4492.6亿美元 创近4年7个月新高
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216113122_P2.jpg?w=1200&ssl=1&quality=75" alt="意大利总理之女向李在明送图画"></div><p align="center"><em>意大利总理之女向李在明送图画</em></p>
-
 
 ---
 ### 中国绿地集团将助力韩国济州医疗城项目重启
@@ -930,8 +884,6 @@ KOSDAQ开盘报735.38点，较前一交易日上升1.21点。
 
 lizhengyun@yna.co.kr
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216113122_P2.jpg?w=1200&ssl=1&quality=75" alt="意大利总理之女向李在明送图画"></div><p align="center"><em>意大利总理之女向李在明送图画</em></p>
-
 
 ---
 ### 股市收盘：KOSDAQ▲26.29
@@ -939,8 +891,6 @@ lizhengyun@yna.co.kr
 *2026-12-14 15:33｜中文新闻组*
 
 KOSDAQ收盘报734.17点，较前一交易日上升26.29点。
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216113122_P2.jpg?w=1200&ssl=1&quality=75" alt="意大利总理之女向李在明送图画"></div><p align="center"><em>意大利总理之女向李在明送图画</em></p>
 
 
 ---
@@ -950,8 +900,6 @@ KOSDAQ收盘报734.17点，较前一交易日上升26.29点。
 
 KOSPI收盘报5131.24点，较前一交易日上升66.92点。
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216113122_P2.jpg?w=1200&ssl=1&quality=75" alt="意大利总理之女向李在明送图画"></div><p align="center"><em>意大利总理之女向李在明送图画</em></p>
-
 
 ---
 ### 15：30外汇汇率：1美元=1322.3韩元
@@ -959,8 +907,6 @@ KOSPI收盘报5131.24点，较前一交易日上升66.92点。
 *2026-12-14 15:30｜中文新闻组*
 
 韩元对美元汇率报1322.3，较前一交易日上升5.4韩元。
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216113122_P2.jpg?w=1200&ssl=1&quality=75" alt="意大利总理之女向李在明送图画"></div><p align="center"><em>意大利总理之女向李在明送图画</em></p>
 
 15：30外汇汇率：1美元=1322.3韩元
 
@@ -972,8 +918,6 @@ KOSPI收盘报5131.24点，较前一交易日上升66.92点。
 
 KOSPI开盘报5163.16点，较前一交易日上升98.84点。
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216113122_P2.jpg?w=1200&ssl=1&quality=75" alt="意大利总理之女向李在明送图画"></div><p align="center"><em>意大利总理之女向李在明送图画</em></p>
-
 
 ---
 ### 股市开盘：KOSDAQ▲14.42
@@ -981,8 +925,6 @@ KOSPI开盘报5163.16点，较前一交易日上升98.84点。
 *2026-12-14 09:01｜中文新闻组*
 
 KOSDAQ开盘报722.30点，较前一交易日上升14.42点。
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216113122_P2.jpg?w=1200&ssl=1&quality=75" alt="意大利总理之女向李在明送图画"></div><p align="center"><em>意大利总理之女向李在明送图画</em></p>
 
 
 ---
@@ -1003,5 +945,3 @@ SK海力士和三星电子HBM4 韩联社/SK海力士和三星电子供图（图�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F13%2FACK20261213000700881_01_i_P4.jpg&q=75" alt="2025年第三季度到2026年第三季度全球HBM市场份额，橙色为SK海力士，蓝色为三星电子。 “对位研究”供图（图片严禁转载复制）"></div>
 
 2025年第三季度到2026年第三季度全球HBM市场份额，橙色为SK海力士，蓝色为三星电子。 “对位研究”供图（图片严禁转载复制）
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216113122_P2.jpg?w=1200&ssl=1&quality=75" alt="意大利总理之女向李在明送图画"></div><p align="center"><em>意大利总理之女向李在明送图画</em></p>

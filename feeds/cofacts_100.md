@@ -1,3 +1,19 @@
+### https://youtube.com/shorts/QJGdKT8A1Gs?si=oK_uz0omZ9ThC5Vw
+
+*2026-12-16 03:18｜Cofacts 真的假的（社群查核資料）*
+
+https://youtube.com/shorts/QJGdKT8A1Gs?si=oK_uz0omZ9ThC5Vw
+
+
+---
+### https://www.facebook.com/share/r/1CcDPVzLj1/
+
+*2026-12-16 02:57｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/r/1CcDPVzLj1/
+
+
+---
 ### https://youtube.com/shorts/szSSjN-Pfa4?si=-2So1BIDLDc7BufP
 
 *2026-12-16 01:39｜Cofacts 真的假的（社群查核資料）*
@@ -1431,19 +1447,3 @@ https://youtu.be/queHWvy9GBg?si=-PUaEnExbjGopo-1
 產假薪資有不一樣的規定，來工廠上班的有產假+薪資
 
 家庭幫傭那種才沒有
-
-
----
-### https://www.facebook.com/share/v/16aq31qKqZT/?mibextid=wwXIfr
-
-*2026-12-15 00:44｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/v/16aq31qKqZT/?mibextid=wwXIfr
-
-
----
-### https://www.facebook.com/share/v/1eCXp7uxWK/
-
-*2026-12-15 00:26｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/v/1eCXp7uxWK/

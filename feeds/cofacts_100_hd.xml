@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title><![CDATA[Cofacts 真的假的]]></title>
-  <updated>2026-12-16T01:39:10.186000+00:00</updated>
+  <updated>2026-12-16T03:18:18.922000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,32 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/cofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/1w6cz5audbx6n</id>
+    <title><![CDATA[https://youtube.com/shorts/QJGdKT8A1Gs?si=oK_uz0omZ9ThC5Vw]]></title>
+    <updated>2026-12-16T03:18:18.922000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>https://youtube.com/shorts/QJGdKT8A1Gs?si=oK_uz0omZ9ThC5Vw
+</p>]]></content>
+    <link href="https://cofacts.tw/article/1w6cz5audbx6n"/>
+    <summary><![CDATA[https://youtube.com/shorts/QJGdKT8A1Gs?si=oK_uz0omZ9ThC5Vw]]></summary>
+    <published>2026-12-16T03:18:18.922000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://cofacts.tw/article/2ce1ezl5fir8g</id>
+    <title><![CDATA[https://www.facebook.com/share/r/1CcDPVzLj1/]]></title>
+    <updated>2026-12-16T02:57:58.425000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>https://www.facebook.com/share/r/1CcDPVzLj1/
+</p>]]></content>
+    <link href="https://cofacts.tw/article/2ce1ezl5fir8g"/>
+    <summary><![CDATA[https://www.facebook.com/share/r/1CcDPVzLj1/]]></summary>
+    <published>2026-12-16T02:57:58.425000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/2hy2j19dfvwse</id>
     <title><![CDATA[https://youtube.com/shorts/szSSjN-Pfa4?si=-2So1BIDLDc7BufP]]></title>
@@ -1859,31 +1885,5 @@
     <link href="https://cofacts.tw/article/1d5zos746m7ed"/>
     <summary><![CDATA[產假薪資有不一樣的規定，來工廠上班的有產假+薪資]]></summary>
     <published>2026-12-15T01:36:58.292000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/28y5d2dars1cf</id>
-    <title><![CDATA[https://www.facebook.com/share/v/16aq31qKqZT/?mibextid=wwXIfr]]></title>
-    <updated>2026-12-15T00:44:05.273000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>https://www.facebook.com/share/v/16aq31qKqZT/?mibextid=wwXIfr
-</p>]]></content>
-    <link href="https://cofacts.tw/article/28y5d2dars1cf"/>
-    <summary><![CDATA[https://www.facebook.com/share/v/16aq31qKqZT/?mibextid=wwXIfr]]></summary>
-    <published>2026-12-15T00:44:05.273000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/39wotit4ug9ek</id>
-    <title><![CDATA[https://www.facebook.com/share/v/1eCXp7uxWK/]]></title>
-    <updated>2026-12-15T00:26:50.817000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>https://www.facebook.com/share/v/1eCXp7uxWK/
-</p>]]></content>
-    <link href="https://cofacts.tw/article/39wotit4ug9ek"/>
-    <summary><![CDATA[https://www.facebook.com/share/v/1eCXp7uxWK/]]></summary>
-    <published>2026-12-15T00:26:50.817000+00:00</published>
   </entry>
 </feed>

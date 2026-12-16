@@ -2,7 +2,7 @@
 
 *2026-12-16 10:40*
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261216de92227_E0000279668_L.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261216de92227_E0000279668_L.jpg&q=75"></div>
 
 Investigative sources say numerous wounds were also found on another Japan Self-Defense Forces member who took part in what was described as a "private training" along with the person who died.
 
@@ -20,7 +20,7 @@ The training was organized by a company president who is a former Self-Defense F
 
 *2026-12-16 08:39*
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261216de92211_E0000269919_L.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261216de92211_E0000269919_L.jpg&q=75"></div>
 
 Trump, Xi start 4th US-China summit this year
 
@@ -38,7 +38,7 @@ Attention is focused on what they are discussing about the economy, security and
 
 *2026-12-16 09:05*
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261216de92210_E0000279560_L.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261216de92210_E0000279560_L.jpg&q=75"></div>
 
 World leaders wrapped up a Group of 20 summit on Tuesday at US President Donald Trump's golf resort in Florida. Trump is set to host a dinner with Chinese President Xi Jinping.
 
@@ -70,7 +70,7 @@ At the dinner, Trump and Xi are expected to discuss whether to extend a trade tr
 
 *2026-12-16 08:00*
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261216de92188_E0000260587_L.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261216de92188_E0000260587_L.jpg&q=75"></div>
 
 Reuters news agency says US semiconductor giant Nvidia has suspended shipments of several AI chips permitted for export to Chinese customers.
 
@@ -94,7 +94,7 @@ Last month, the US Department of Commerce announced a new rule requiring firms t
 
 *2026-12-16 07:52*
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261216de92187_E0000279299_L.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261216de92187_E0000279299_L.jpg&q=75"></div>
 
 Venezuela has started releasing more people detained over political acts after the country's interim President Delcy Rodriguez announced mass pardons.
 
@@ -118,7 +118,7 @@ Her interim government earlier released political prisoners partly because of pr
 
 *2026-12-16 07:48*
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261216de92202_E0000279303_L.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261216de92202_E0000279303_L.jpg&q=75"></div>
 
 Russia and Ukraine have exchanged 500 prisoners of war each. The development comes after US President Donald Trump brokered a large-scale swap between the two sides.
 
@@ -140,7 +140,7 @@ European and other leaders pressed Russian President Vladimir Putin to bring abo
 
 Russia's defense ministry has announced it will pause fighting with Ukraine over the upcoming Christmas and New Year holidays.
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261215de92013_E0000276627_L.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261215de92013_E0000276627_L.jpg&q=75"></div>
 
 It said on Monday that a ceasefire will be observed over three 48-hour windows, beginning on December 24 for Catholic Christmas, December 31 to mark the New Year, and January 6 for Orthodox Christmas.
 
@@ -162,7 +162,7 @@ Zelenskyy said in a video address on Monday that "it is very important that all 
 
 *2026-12-15 21:51*
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261215de92145_E0000279226_L.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261215de92145_E0000279226_L.jpg&q=75"></div>
 
 NHK has learned that about half of the municipalities in Japan whose population grew from last year saw an increase in the number of foreign residents, while the number of Japanese residents declined.
 
@@ -182,11 +182,93 @@ He says the government should support municipalities in order to promote their c
 
 
 ---
+### Takaichi, von der Leyen aim for 'Trusted Partnership'
+
+*2026-12-15 20:29*
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/logo-world_rect.svg" alt="Image 1: NHK WORLD-JAPAN"></div><p align="center"><em>Image 1: NHK WORLD-JAPAN</em></p>
+
+Search News
+
+Languages
+
+* Copy link;) ;) * ;) * ;) * ;)
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_share.svg"></div>
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_facebook.svg"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fcommon%2Fimages%2Fx.png&q=75"></div>
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_line.svg"></div>
+
+Japanese Prime Minister Takaichi Sanae and the President of the European Commission, Ursula von der Leyen, have agreed to launch talks aimed at building what they call a "Trusted Partnership" in trade and investment. The discussions will include a proposed EU policy to provide subsidies for electric vehicles produced within the bloc.
+
+The two leaders met for about 20 minutes on Monday on the sidelines of the Group of 20 summit in the United States.
+
+Takaichi expressed her wish to hold candid discussions on issues relating to bilateral ties, and demonstrate their strong partnership.
+
+In a joint statement issued following their meeting, the two reaffirmed the importance of the Japan-EU strategic partnership in areas including democracy, human rights and the rules-based international order.
+
+The EU's proposed incentives for EVs produced within the bloc are expected to exclude Japanese-made EVs. But the two leaders stressed the importance of avoiding disruptions to trade and investment and confirmed their intention to continue dialogue.
+
+The Japanese government is seeking equal treatment for vehicles assembled in Japan with those produced within the EU.
+
+Information
+
+* NHK WORLD-JAPAN Press Kit for FY 2026 released * [International Public Service Media Reaffirm Their Role at the Tokyo meeting, Hosted by NHK WORLD-JAPAN[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/20260424_dg8_tokyo_2026_press_release.pdf) * [Accessibility features on the NHK WORLD-JAPAN website[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/accessibility_features_on_the_nhk_world_japan_website_20251023.pdf) * [Termination of NHK WORLD-JAPAN Verification Cards[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/trmination_of_nhk_world_japan_verification_cards_20250217.pdf) * Japan Life Guide – Make Life in Japan More Enjoyable!
+
+Apps
+
+*
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/logo_world.svg" alt="Image 17: NHK WORLD JAPAN"></div><p align="center"><em>Image 17: NHK WORLD JAPAN</em></p>
+
+Podcasts
+
+*
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/icon-podcast.svg" alt="Image 18: Podcast"></div><p align="center"><em>Image 18: Podcast</em></p>
+
+Follow Us
+
+*You will leave the NHK WORLD-JAPAN website
+
+NHK (Japan Broadcasting Corporation) Japan's only public media organization
+
+* Use of our service is subject to the Terms of Use * Privacy (For Users outside EEA & UK) * Privacy (For Users in EEA & UK) * Cookie * About NHK WORLD-JAPAN * About NHK * Contact Us * FAQ * For Users Living in Japan
+
+Copyright NHK (Japan Broadcasting Corporation) All rights reserved.
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/gf_nhk_logo_gray.svg" alt="Image 24: NHK"></div><p align="center"><em>Image 24: NHK</em></p>
+
+Our site uses cookies and other technologies to give you the best possible experience. By using this site you are consenting to their use and accept our policies. Learn more...
+
+
+---
 ### 'Storm' chosen as Japan's kanji of the year
 
 *2026-12-15 07:53*
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261215de91567_E0000275005_L.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/logo-world_rect.svg" alt="Image 1: NHK WORLD-JAPAN"></div><p align="center"><em>Image 1: NHK WORLD-JAPAN</em></p>
+
+Search News
+
+Languages
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261215de91567_E0000275005_L.jpg&q=75" alt="Image 10: 'Storm' chosen as Japan's kanji of the year"></div><p align="center"><em>Image 10: &#x27;Storm&#x27; chosen as Japan&#x27;s kanji of the year</em></p>
+
+Monday, Dec. 14, 14:53
+
+* Copy link;) ;) * ;) * ;) * ;)
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_share.svg"></div>
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_facebook.svg"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fcommon%2Fimages%2Fx.png&q=75"></div>
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_line.svg"></div>
 
 People in Japan have chosen the Chinese character for "storm" as the kanji that best represents 2026.
 
@@ -200,27 +282,37 @@ The association cited both literal and figurative storms as reasons for the sele
 
 It also referenced the pop group Arashi, which brought its activities to a close this year.
 
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+* #Japan
 
+Information
 
----
-### Takaichi, von der Leyen aim for 'Trusted Partnership'
+* NHK WORLD-JAPAN Press Kit for FY 2026 released * [International Public Service Media Reaffirm Their Role at the Tokyo meeting, Hosted by NHK WORLD-JAPAN[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/20260424_dg8_tokyo_2026_press_release.pdf) * [Accessibility features on the NHK WORLD-JAPAN website[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/accessibility_features_on_the_nhk_world_japan_website_20251023.pdf) * [Termination of NHK WORLD-JAPAN Verification Cards[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/trmination_of_nhk_world_japan_verification_cards_20250217.pdf) * Japan Life Guide – Make Life in Japan More Enjoyable!
 
-*2026-12-15 20:29*
+Apps
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261215de92009_E0000276623_L.jpg?w=800&ssl=1&quality=75"></div>
+*
 
-Japanese Prime Minister Takaichi Sanae and the President of the European Commission, Ursula von der Leyen, have agreed to launch talks aimed at building what they call a "Trusted Partnership" in trade and investment. The discussions will include a proposed EU policy to provide subsidies for electric vehicles produced within the bloc.
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/logo_world.svg" alt="Image 24: NHK WORLD JAPAN"></div><p align="center"><em>Image 24: NHK WORLD JAPAN</em></p>
 
-The two leaders met for about 20 minutes on Monday on the sidelines of the Group of 20 summit in the United States.
+Podcasts
 
-Takaichi expressed her wish to hold candid discussions on issues relating to bilateral ties, and demonstrate their strong partnership.
+*
 
-In a joint statement issued following their meeting, the two reaffirmed the importance of the Japan-EU strategic partnership in areas including democracy, human rights and the rules-based international order. The EU's proposed incentives for EVs produced within the bloc are expected to exclude Japanese-made EVs. But the two leaders stressed the importance of avoiding disruptions to trade and investment and confirmed their intention to continue dialogue.
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/icon-podcast.svg" alt="Image 25: Podcast"></div><p align="center"><em>Image 25: Podcast</em></p>
 
-The Japanese government is seeking equal treatment for vehicles assembled in Japan with those produced within the EU.
+Follow Us
 
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+*You will leave the NHK WORLD-JAPAN website
+
+NHK (Japan Broadcasting Corporation) Japan's only public media organization
+
+* Use of our service is subject to the Terms of Use * Privacy (For Users outside EEA & UK) * Privacy (For Users in EEA & UK) * Cookie * About NHK WORLD-JAPAN * About NHK * Contact Us * FAQ * For Users Living in Japan
+
+Copyright NHK (Japan Broadcasting Corporation) All rights reserved.
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/gf_nhk_logo_gray.svg" alt="Image 31: NHK"></div><p align="center"><em>Image 31: NHK</em></p>
+
+Our site uses cookies and other technologies to give you the best possible experience. By using this site you are consenting to their use and accept our policies. Learn more...
 
 
 ---
@@ -228,7 +320,7 @@ The Japanese government is seeking equal treatment for vehicles assembled in Jap
 
 *2026-12-15 18:45*
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261215de91855_E0000276489_L.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261215de91855_E0000276489_L.jpg&q=75"></div>
 
 European leaders at the Group of 20 summit meeting have pressed Russian President Vladimir Putin to achieve a permanent ceasefire in Ukraine.
 
@@ -254,7 +346,7 @@ Ukrainian President Volodymyr Zelenskyy delivered a video address expressing gra
 
 Japan's Defense Minister Koizumi Shinjiro says a special inspection will be launched into the death of a Ground Self-Defense Force officer who died after participating in what was described as "private training."
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261215de91647_E0000275405_L.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261215de91647_E0000275405_L.jpg&q=75"></div>
 
 The 25-year-old male second Lieutenant, based at the GSDF's Camp Hirosaki in Aomori Prefecture, northern Japan, took part in the so-called private training conducted on a mountain near the city of Matsumoto in Nagano Prefecture, central Japan, in September and later died.
 
@@ -282,7 +374,7 @@ The last time one was carried out was in 2024 over a money scandal involving Kaw
 
 *2026-12-14 16:17*
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261214de91312_E0000272485_L.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261214de91312_E0000272485_L.jpg&q=75"></div>
 
 The Tokyo District Court sentenced Watanabe Yuki to death for his involvement in seven robberies, including one that left a woman dead.
 
@@ -306,7 +398,7 @@ This is the first time a robbery resulting in a single death has led to a capita
 
 Japan's Prime Minister Takaichi Sanae was given a tour of US President Donald Trump's office at a golf resort in Miami, in the US state of Florida, where the Group of 20 summit is currently taking place.
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261215de92143_E0000279221_L.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261215de92143_E0000279221_L.jpg&q=75"></div>
 
 Takaichi and Trump engaged in a brief conversation on Monday at the resort owned by his company before a group photo session with the G20 leaders.
 
@@ -328,7 +420,7 @@ Just before the first G20 summit meeting, Takaichi approached Chinese President 
 
 *2026-12-15 20:48*
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261215de92118_E0000278579_L.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261215de92118_E0000278579_L.jpg&q=75"></div>
 
 All Nippon Airways says it has resumed online check-in and other services for loyalty program members following a cyberattack.
 
@@ -348,7 +440,7 @@ Meanwhile, group company ANA Cargo says it is still working to restore full oper
 
 *2026-12-15 21:27*
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261215de92121_E0000279193_L.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261215de92121_E0000279193_L.jpg&q=75"></div>
 
 The sidelines of the G20 summit in the US have been a hub of diplomatic activity, with India and Vietnam making substantial progress toward separate trade deals with the US.
 
@@ -376,7 +468,7 @@ Trump said Vietnam would eliminate tariffs on nearly all US imports and also rem
 
 *2026-12-15 21:21*
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261215de92124_E0000278690_L.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261215de92124_E0000278690_L.jpg&q=75"></div>
 
 Rescue teams in India are racing to reach dozens of workers trapped underground after an explosion at a coal mine in the country's east. Authorities say one person died in the blast and they believe about 50 others are still stranded inside the mine.
 
@@ -394,7 +486,7 @@ Authorities are still trying to determine the cause of the explosion.
 
 *2026-12-15 21:16*
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261215de92125_E0000279182_L.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261215de92125_E0000279182_L.jpg&q=75"></div>
 
 The United Nations says opium poppy cultivation in Myanmar has reached its highest level in 21 years, even as conflict impacts harvests.
 
@@ -418,7 +510,7 @@ The UNODC Country Manager in Myanmar, Yatta Dakowah, stressed that farmers are n
 
 North Korea's state media reports that leader Kim Jong Un has inspected a nuclear weapons base amid plans to beef up the country's nuclear arsenal.
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261215de92092_E0000278461_L.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261215de92092_E0000278461_L.jpg&q=75"></div>
 
 The Korean Central News Agency covered Kim's visit by publishing a statement on Tuesday by Kim Jong Sik, a ruling party official central to the development of ballistic missiles.
 
@@ -436,7 +528,7 @@ The report quoted Kim Jong Sik as saying that Japan had "recently declared and r
 
 *2026-12-15 17:55｜NHK (Japan Broadcasting Corporation)*
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261215de91593_E0000276461_L.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261215de91593_E0000276461_L.jpg&q=75"></div>
 
 Sudan faces one of the worst humanitarian crises in modern times. Fighting has displaced millions of people, but they now suffer from a severe lack of international aid. The president of Doctors Without Borders Japan recently spoke to NHK World about the "unimaginable" conditions at three refugee camps she visited in Chad.
 
@@ -462,7 +554,7 @@ Takemura Tomomasa NHK World Correspondent
 
 *2026-12-14 19:32｜NHK (Japan Broadcasting Corporation)*
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261210de89526_E0000273654_L.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261210de89526_E0000273654_L.jpg&q=75"></div>
 
 A new tech trend is capturing the imagination of young people, especially women. It involves making one-of-a-kind miniature computers customized to their creator’s tastes and needs.
 
@@ -510,7 +602,7 @@ Miyuki Omori NHK World Producer
 
 *2026-12-14 12:24｜NHK (Japan Broadcasting Corporation)*
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261202de84791_E0000232974_L.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261202de84791_E0000232974_L.jpg&q=75"></div>
 
 A growing number of overseas social media accounts have been posting content that appears to be from Japanese users. Many are believed to be AI-generated with the aim of generating revenue, and some contain anti-foreigner narratives.
 
@@ -538,7 +630,7 @@ Taira says posts about foreigners may spread more easily because many are design
 
 *2026-12-11 20:26｜NHK (Japan Broadcasting Corporation)*
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261210de89817_E0000265811_L.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261210de89817_E0000265811_L.jpg&q=75"></div>
 
 For some injured Ukrainian soldiers, leaving the battlefield means their struggles have just begun. Physical and psychological wounds from combat can be debilitating. But an effort to heal them is underway that gives these fighters a new mission: reaching the peak of Africa's highest mountain. The documentary "Second Wind" follows wounded warriors as they attempt to scale Mount Kilimanjaro. Their journey is part of a movement to help veterans rebuild their lives through the challenge and community of sport.
 
@@ -582,7 +674,7 @@ Miyamoto Rikuya NHK World Correspondent
 
 *2026-12-15 20:11*
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261215de92119_E0000278527_L.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261215de92119_E0000278527_L.jpg&q=75"></div>
 
 Japanese automaker Nissan unveiled the latest model of its flagship sports sedan on Monday, crossing the first milestone in its drive to slash vehicle development time.
 
@@ -610,7 +702,7 @@ Other Japanese automakers are making similar moves. Suzuki has announced plans t
 
 With Japan's consumption tax cut bill given the green light, the government is now preparing to ensure its smooth implementation.
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261215de91655_E0000275446_L.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261215de91655_E0000275446_L.jpg&q=75"></div>
 
 The Upper House passed the legislation in a plenary session on Monday.
 
@@ -654,7 +746,7 @@ An executive says the company is testing products to gauge customer demand and f
 
 "Shodo," the art of writing characters with a brush and ink is deeply linked to life in Japan. You can find it everywhere. People still use Shodo in letters and many, including kids at school, create the first calligraphy of the new year with it, called Kakizome. Earlier this month, UNESCO decided to add Shodo to its Representative List of the Intangible Cultural Heritage of Humanity. One Tokyo teacher was instrumental in helping the traditional art form grab UNESCO's attention.
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261209de88766_E0000257444_L.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261209de88766_E0000257444_L.jpg&q=75"></div>
 
 Koike Kasumi has been teaching Shodo for 40 years. About 80 students, mostly neighborhood kids, currently attend Koike's class after school or on weekends. They come to learn the basic brushstrokes, appreciation for the tools, and to strive until practice makes perfect. It all happens in a classroom that's filled with the aroma of sumi, the Japanese word for the ink used in Shodo. A video featuring Koike's students promotes Shodo's values and how the art form is passed through generations. It was included in the application to UNESCO and made an impact on the nominations committee.
 
@@ -680,7 +772,7 @@ Tashiro Kyoko Anchor NHK World
 
 *2026-12-08 18:37｜NHK (Japan Broadcasting Corporation)*
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261208de88187_E0000252982_L.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261208de88187_E0000252982_L.jpg&q=75"></div>
 
 The vacant desks are a telltale sign. So are the morning rollcalls punctuated by silence. About 4 percent of children at elementary and junior high school age in Japan are absentees. The reasons they don't attend are often highly complex, but support is growing for these young stayaways and their parents.
 
@@ -712,7 +804,7 @@ Katsumata Chieko NHK World Correspondent
 
 *2026-12-04 22:02｜NHK (Japan Broadcasting Corporation)*
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261204de86072_E0000241762_L.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261204de86072_E0000241762_L.jpg&q=75"></div>
 
 Imagine witnessing a nuclear bomb explode. Tanaka Terumi knows firsthand what happens when it does. At 94, the co-chair of Japanese atomic bomb survivors group Nihon Hidankyo is going all out to warn the world of the insanity of using nuclear weapons.
 
@@ -754,7 +846,7 @@ Migita Chiyo NHK World Executive Producer
 
 *2026-12-01 19:33｜NHK (Japan Broadcasting Corporation)*
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261130de83980_E0000228726_L.jpg?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261130de83980_E0000228726_L.jpg&q=75"></div>
 
 The students at a school in Singapore have gone big and bold to celebrate 60 years of diplomatic ties with Japan. They've transformed a campus wall into a dazzling mural with the help of globe-trotting artist Miyazaki Kensuke.
 
@@ -782,7 +874,7 @@ Hirata Miyu NHK World Correspondent
 
 *2026-11-27 18:57｜NHK (Japan Broadcasting Corporation)*
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261126de82127_E0000216915_L.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261126de82127_E0000216915_L.jpg&q=75"></div>
 
 The Japanese government is planning to revise the country's three key national security documents by the end of 2026. The move has prompted discussions within the ruling coalition on a range of security issues, as well as pushback from some opposition parties. One of the major points of debate is the Three Non-Nuclear Principles, which state the country shall not possess, produce or permit the introduction of nuclear weapons.
 
@@ -826,7 +918,7 @@ Oikawa Jun NHK World Senior Political Correspondent
 
 *2026-11-25 18:21｜NHK (Japan Broadcasting Corporation)*
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261124de80329_E0000208481_L.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261124de80329_E0000208481_L.jpg&q=75"></div>
 
 Character goods and sparkling toy accessories from Japan's Heisei era of the 1990s and 2000s are making a comeback. Leading the nostalgia-driven "Heisei Girl" trend are women buying products that bring back happy childhood memories. The phenomenon is driving sales, ranging from capsule toys costing just a few hundred yen to luxury jewelry worth thousands of dollars.
 
@@ -860,7 +952,7 @@ Moritani Hinako NHK World Correspondent
 
 *2026-11-24 18:18｜NHK (Japan Broadcasting Corporation)*
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261124de80403_E0000204359_L.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261124de80403_E0000204359_L.jpg&q=75"></div>
 
 People are once again flocking to Okinawa Prefecture's most prized architectural gem. Seven years after a devastating fire, the main hall of Shuri Castle in Naha has been meticulously restored and reopened to the public.
 
@@ -890,7 +982,7 @@ Video: Shuri Castle: Rebuilding the symbol of Okinawa https://www3.nhk.or.jp/nhk
 
 *2026-11-22 17:45｜NHK (Japan Broadcasting Corporation)*
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261122de79804_E0000200743_L.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261122de79804_E0000200743_L.jpg&q=75"></div>
 
 Government officials held a ceremony in Okinawa Prefecture on Sunday to mark the reconstruction of Shuri Castle's main hall.
 
@@ -914,7 +1006,7 @@ Gold coins depicting the main hall of Shuri Castle went on sale on Sunday to mar
 
 *2026-11-20 18:55｜NHK (Japan Broadcasting Corporation)*
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261120de78833_E0000196044_L.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261120de78833_E0000196044_L.jpg&q=75"></div>
 
 The APEC summit in Shenzhen has drawn attention not for its formal agenda, but rather for a series of high-profile meetings between world leaders.
 
@@ -966,7 +1058,7 @@ For Trump, Xi and Putin, the summit provided a chance to project strength abroad
 
 *2026-11-19 22:53｜NHK (Japan Broadcasting Corporation)*
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261119de78401_E0000192042_L.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261119de78401_E0000192042_L.jpg&q=75"></div>
 
 The US, Chinese and Russian leaders have held a trilateral summit for the first time ever. The historic talks between Presidents Donald Trump, Xi Jinping and Vladimir Putin took place in Shenzhen, China.
 
@@ -980,7 +1072,7 @@ President Trump said: "The historic summit offers us the chance to seek out new 
 
 *2026-11-19 19:28｜NHK (Japan Broadcasting Corporation)*
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261119de78298_E0000191859_L.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261119de78298_E0000191859_L.jpg&q=75"></div>
 
 The summit between the leaders of the US, China and Russia is drawing close attention in Japan as well. Foreign policy experts here say that although Japan is not a superpower, it has significant influence in the region, and it is an important time for Japan's diplomatic efforts. NHK World spoke with Ishii Masafumi, a former Japanese Ambassador to Indonesia, on the implications of the summit.
 
@@ -1004,7 +1096,7 @@ Endo Yuka NHK World Correspondent
 
 *2026-11-19 10:08｜NHK (Japan Broadcasting Corporation)*
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261119de78158_E0000190937_L.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261119de78158_E0000190937_L.jpg&q=75"></div>
 
 Asia-Pacific Economic Cooperation summit is underway in the Chinese tech hub of Shenzhen, and China warmly welcomed world leaders. But it gave a different reception to the Japanese Prime Minister Takaichi Sanae.
 
@@ -1018,7 +1110,7 @@ Chinese President Xi Jinping personally greeted his US counterpart Donald Trump 
 
 *2026-11-19 10:05｜NHK (Japan Broadcasting Corporation)*
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261119de78156_E0000191004_L.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261119de78156_E0000191004_L.jpg&q=75"></div>
 
 A summit scheduled for Thursday between the leaders of the US, China and Russia has drawn a response from officials in Ukraine. They say no decision about the conflict in their country can be made without them.
 
@@ -1032,7 +1124,7 @@ The talks are expected to take place on the sidelines of the APEC forum in Shenz
 
 *2026-11-18 18:58｜NHK (Japan Broadcasting Corporation)*
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261116de76592_E0000187846_L.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261116de76592_E0000187846_L.jpg&q=75"></div>
 
 More than a year after a ceasefire agreement was reached in Gaza, little has changed. The mass human suffering has not stopped, and the death toll since the conflict began now exceeds 74,000. Moreover, the flow of aid is still being severely restricted. However, many doctors around the world refuse to give up. Some have traveled to Gaza to provide medical care on the ground, while others support those efforts from wherever they are based.
 
@@ -1068,7 +1160,7 @@ Omuro Natsumi NHK World Correspondent
 
 The world's eyes are laser focused on southeastern China for a meeting between President Xi Jinping and his US counterpart Donald Trump. The talks take place on the sidelines of the Asia-Pacific Economic Cooperation leaders' summit in Shenzhen, and they come at a crucial time for bilateral ties.
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261117de76922_E0000183368_L.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261117de76922_E0000183368_L.jpg&q=75"></div>
 
 Xi and Trump will meet on Thursday. Doi Kenichi, a senior research fellow at the Institute of Geoeconomics in Tokyo, says trade and economic friction will be high on the agenda.
 
@@ -1098,7 +1190,7 @@ Fujie Risa NHK World Correspondent
 
 *2026-11-13 20:32｜NHK (Japan Broadcasting Corporation)*
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261112de75020_E0000172022_L.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261112de75020_E0000172022_L.jpg&q=75"></div>
 
 Scalping seems to be everywhere these days, from concert tickets to game consoles and sneakers. Scalping is when resellers, or "scalpers," buy up popular products, then resell them at a higher price once they become scarce. The trading card industry has been hit especially hard, and Japanese companies are looking at ways to fight scalping and protect consumers.
 
@@ -1132,7 +1224,7 @@ Igarashi Jun NHK World Correspondent
 
 Nvidia's CEO Jensen Huang has resigned. He stepped down after the AI chip giant was rocked by reports that he had affairs with a suspected Chinese spy and a senior Nvidia executive.
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261112de75089_E0000170385_L.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261112de75089_E0000170385_L.jpg&q=75"></div>
 
 The firm issued a statement announcing his resignation as CEO and from the board of directors on Thursday. The New York Times reported last month that he had a relationship with a woman, who was an executive at a data center company based in Singapore, and had ties to Beijing's intelligence service. Nvidia has named its chief financial officer, Colette Kress, as interim CEO. Huang has been the biggest name behind the AI boom. He co-founded the company and helped turn it into the world's leading AI chipmaker. He also has maintained close ties with US President Donald Trump, taking part in efforts to expand AI deals. Trump reportedly had been warned about Huang's relationship with the Chinese woman, but did not take action. The news sent Nvidia's shares plunging. They fell as much as 14 percent in early trading. Huang has been regarded as "irreplaceable," but he had not named a clear successor, and this has sparked investors' concerns about the company's leadership.
 
@@ -1144,7 +1236,7 @@ The firm issued a statement announcing his resignation as CEO and from the board
 
 *2026-11-11 19:17｜NHK (Japan Broadcasting Corporation)*
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261110de73814_E0000163600_L.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261110de73814_E0000163600_L.jpg&q=75"></div>
 
 Social media is widely used by people of all ages, but concerns have been growing over its impact on children. As debate over whether to restrict access by introducing age limits in Japan enters its final stage, some are urging caution, saying social media serves as an important source of emotional support for many young people.
 

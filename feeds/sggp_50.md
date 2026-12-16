@@ -46,7 +46,7 @@
 
 据越通社报道，当地时间12月13日中午，出席二十国集团（G20）峰会并对美国开展双边活动期间，越南党中央总书记、国家主席苏林在2026年全球技术论坛上发表重要讲话。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/bajokv/2026_12_14/img-8723-3219-5282.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fbajokv%2F2026_12_14%2Fimg-8723-3219-5282.jpeg&q=75"></div>
 
 党中央总书记、国家主席苏林在美国会见Jadestone Energy和Carlyle Aviation Partners公司负责人
 
@@ -88,7 +88,7 @@
 
 12月15日，政府常务副总理范家足签发政府总理关于确保2027年元旦、丁未年春节假期及年初各项节庆活动期间的交通秩序与安全的第79号《电文》。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_04/ql22-3901-5979-8559-799.jpg?w=800&ssl=1&quality=75" alt="胡志明市拟斥资逾11万3700亿元扩建22号国道至10条车道 中央预留6米地铁走廊"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_04%2Fql22-3901-5979-8559-799.jpg&q=75" alt="胡志明市拟斥资逾11万3700亿元扩建22号国道至10条车道 中央预留6米地铁走廊"></div>
 
 胡志明市拟斥资逾11万3700亿元扩建22号国道至10条车道 中央预留6米地铁走廊
 
@@ -116,7 +116,7 @@
 
 12月16日，冷空气继续向南扩散，导致北部东区和清化省出现降雨、寒冷天气，部分高山区气温降至12摄氏度以下。河内天气寒冷，时有降雨。海上东北风增强，海浪高5米。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/trncmxjwq/2026_12_15/thoi-tiet-bb-5337-7786.jpeg?w=800&ssl=1&quality=75" alt="预报12月15日河内有小雨，天气寒冷。图：福厚"></div><p align="center"><em>预报12月15日河内有小雨，天气寒冷。图：福厚</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_15%2Fthoi-tiet-bb-5337-7786.jpeg&q=75" alt="预报12月15日河内有小雨，天气寒冷。图：福厚"></div><p align="center"><em>预报12月15日河内有小雨，天气寒冷。图：福厚</em></p>
 
 北部迎来本轮寒潮最冷时段，南部持续晴热，气温达35摄氏度
 
@@ -126,11 +126,11 @@
 ---
 ### 五秩梨园薪火传 粤韵悠扬谱新篇
 
-*2026-12-16 08:36｜更新：2026-12-16 09:07｜仁建*
+*2026-12-16 08:36｜更新：2026-12-16 10:12｜仁建*
 
 值统一粤剧团成立50周年之际，胡志明市统一粤剧团于12月15日晚在温莎大酒店举行庆典联欢晚宴。胡志明市民族与宗教厅副厅长曾福禄、市越南祖国阵线委员会、堤岸坊、各华人会馆、《西贡解放报》华文电子版代表、各位顾问、嘉宾，及剧团艺人齐聚一堂，共同回顾剧团半世纪以来的发展历程，见证粤剧艺术薪火相传的成果。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/zlhnwurwq/2026_12_02/screenshot-2026-12-02-143948-9100-7047.png?w=800&ssl=1&quality=75" alt="胡志明市培德精舍(第廿六届) 2026年11月施棺善信芳名录 鸣谢启事"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_02%2Fscreenshot-2026-12-02-143948-9100-7047.png&q=75" alt="胡志明市培德精舍(第廿六届) 2026年11月施棺善信芳名录 鸣谢启事"></div>
 
 胡志明市培德精舍(第廿六届) 2026年11月施棺善信芳名录 鸣谢启事
 
@@ -158,7 +158,7 @@
 
 电子商务正不断拓展消费空间，为越南商品突破地理限制、触达国内外广大消费者创造新机遇。同时也成为推动企业数字化转型、提升市场竞争力以及打响越南品牌的重要动力。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/trncmxjwq/2026_12_15/potal-phuc-hoi-va-phat-trien-kinh-te-xa-hoi-tang-truong-tin-dung-quy-i-o-muc-tich-cuc-6041901-7864-1632.jpg?w=800&ssl=1&quality=75" alt="图自越通社"></div><p align="center"><em>图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_15%2Fpotal-phuc-hoi-va-phat-trien-kinh-te-xa-hoi-tang-truong-tin-dung-quy-i-o-muc-tich-cuc-6041901-7864-1632.jpg&q=75" alt="图自越通社"></div><p align="center"><em>图自越通社</em></p>
 
 胡志明市信贷余额逼近6000万亿越盾 出口贷款增长近九成
 
@@ -186,7 +186,7 @@
 
 自2026年12月07日至2026年12月11日，本报社会慈善工作组收到以下热心读者捐赠给各单位与个人的善款如下 (恕不称呼):
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/zlhnwurwq/2026_12_02/screenshot-2026-12-02-143948-9100-7047.png?w=800&ssl=1&quality=75" alt="胡志明市培德精舍(第廿六届) 2026年11月施棺善信芳名录 鸣谢启事"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_02%2Fscreenshot-2026-12-02-143948-9100-7047.png&q=75" alt="胡志明市培德精舍(第廿六届) 2026年11月施棺善信芳名录 鸣谢启事"></div>
 
 胡志明市培德精舍(第廿六届) 2026年11月施棺善信芳名录 鸣谢启事
 
@@ -214,7 +214,7 @@
 
 陈美珍（证件姓名：Trần Mỹ Trân），37岁，与父母在胡志明市芽皮乡第八邑陶师绩街296号租房居住，每月房租及水电费约250万元。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/zdjwptrnw/2026_11_10/img-2288-2149-3478.jpeg?w=800&ssl=1&quality=75" alt="阮氏金菊在医院照料患了癌症的幼儿阮宝日明。求助者供图"></div><p align="center"><em>阮氏金菊在医院照料患了癌症的幼儿阮宝日明。求助者供图</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fzdjwptrnw%2F2026_11_10%2Fimg-2288-2149-3478.jpeg&q=75" alt="阮氏金菊在医院照料患了癌症的幼儿阮宝日明。求助者供图"></div><p align="center"><em>阮氏金菊在医院照料患了癌症的幼儿阮宝日明。求助者供图</em></p>
 
 罹患恶瘤两度手术后瘫痪 男童盼社会善心人士伸援手
 
@@ -228,7 +228,7 @@
 
 据越通社报道，2027年，越南将第三次举行亚太经合组织（APEC）会议，主题为“携手开创更具韧性、创新和共同繁荣的新时代”。在华越南青年知识分子期待发挥自身专长和优势，为APEC 2027年各项活动的顺利开展贡献力量。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_15/potal-apec-2027-viet-nam-co-nhieu-loi-the-thuc-day-hop-tac-va-lien-ket-kinh-te-chau-a-thai-binh-duong-9220613-2348-625.jpg?w=800&ssl=1&quality=75" alt="中国云南农业大学副教授、博士刘莹。图自越通社"></div><p align="center"><em>中国云南农业大学副教授、博士刘莹。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_15%2Fpotal-apec-2027-viet-nam-co-nhieu-loi-the-thuc-day-hop-tac-va-lien-ket-kinh-te-chau-a-thai-binh-duong-9220613-2348-625.jpg&q=75" alt="中国云南农业大学副教授、博士刘莹。图自越通社"></div><p align="center"><em>中国云南农业大学副教授、博士刘莹。图自越通社</em></p>
 
 2027 APEC “越南年”：越南具备推动亚太经济合作与区域联动的多重优势
 
@@ -256,7 +256,7 @@
 
 12月15日，胡志明市公安厅调查警察机关已对阮越辛（1993年出生，家住新兴坊）作出嫌犯起诉《决定》并实施暂拘令，以调查其“利用民主自由权利侵犯国家利益以及组织、个人合法权益”和“在民事交易中放高利贷”两项罪名。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_01/aic-5651-9410.jpg?w=800&ssl=1&quality=75" alt="涉案人员。岘港市公安厅供图"></div><p align="center"><em>涉案人员。岘港市公安厅供图</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_01%2Faic-5651-9410.jpg&q=75" alt="涉案人员。岘港市公安厅供图"></div><p align="center"><em>涉案人员。岘港市公安厅供图</em></p>
 
 AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进行刑事立案
 
@@ -298,7 +298,7 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 12月15日上午，胡志明市公安厅举行治安复杂区域整治暨2027丁未年春节严厉打击、镇压各类罪犯高峰行动出征仪式。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/300x200/Uploaded/2026/cqjwqcadl/2026_12_16/1797381017459-257261487127308964-6554211000358836160-cff6fad6fb6fcaaa04c929618d26a60c-1940-5794.jpg?w=800&ssl=1&quality=75" alt="冷空气导致雷雨和寒冷天气。图：越通社"></div><p align="center"><em>冷空气导致雷雨和寒冷天气。图：越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_16%2F1797381017459-257261487127308964-6554211000358836160-cff6fad6fb6fcaaa04c929618d26a60c-1940-5794.jpg&q=75" alt="冷空气导致雷雨和寒冷天气。图：越通社"></div><p align="center"><em>冷空气导致雷雨和寒冷天气。图：越通社</em></p>
 
 12月16日天气：冷空气南下北部 河内阴雨寒冷 山区严寒
 
@@ -312,7 +312,7 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 2026年，胡志明市信贷增长势头良好，贷款余额逼近6000万亿越盾，资金主要投向生产经营领域。出口贷款大幅增长，既反映出企业融资需求随贸易扩张而持续上升，也体现了银行体系对企业发展和城市经济增长的支撑作用。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/tmxpcwvo/2026_12_15/1000044245-8867-5994.jpg?w=800&ssl=1&quality=75" alt="越南共产党中央总书记、国家主席苏林与美国总统特朗普。图：越通社"></div><p align="center"><em>越南共产党中央总书记、国家主席苏林与美国总统特朗普。图：越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftmxpcwvo%2F2026_12_15%2F1000044245-8867-5994.jpg&q=75" alt="越南共产党中央总书记、国家主席苏林与美国总统特朗普。图：越通社"></div><p align="center"><em>越南共产党中央总书记、国家主席苏林与美国总统特朗普。图：越通社</em></p>
 
 越美签署关于完成互惠、公平和平衡贸易协定谈判的联合声明
 
@@ -326,25 +326,11 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 12月15日上午，冷空气继续增强，导致北部多地气温较前一日同时段下降2至6摄氏度。与此同时，南部持续晴朗，局部地区气温高达35摄氏度。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cqjwqcadl/2026_11_14/ngay-hoi-dai-doan-ket-phuong-linh-xuan-1-2519-6131-2015-9039.jpg?w=800&ssl=1&quality=75" alt="胡志明市人民议会主席武文明向第十六街区赠送绿树表示祝贺。图：越勇"></div><p align="center"><em>胡志明市人民议会主席武文明向第十六街区赠送绿树表示祝贺。图：越勇</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_11_14%2Fngay-hoi-dai-doan-ket-phuong-linh-xuan-1-2519-6131-2015-9039.jpg&q=75" alt="胡志明市人民议会主席武文明向第十六街区赠送绿树表示祝贺。图：越勇"></div><p align="center"><em>胡志明市人民议会主席武文明向第十六街区赠送绿树表示祝贺。图：越勇</em></p>
 
 胡志明市人民议会主席武文明：凝聚工人力量 巩固出租房区自管模式
 
 標籤：天气预报、北部寒冷、南部持续晴热、河内阴雨、河靖、顺化、胡志明市高温、东海南部海域强风大浪
-
-
----
-### 国际原油价格小幅回升
-
-*2026-12-14 18:59｜更新：2026-12-14 19:12｜香水 / 越通社*
-
-在触及近4个月来的最低水平后，由于中东地区紧张局势持续升级迫使交易商重新评估供应源中断风险，国际原油价格在12月14日下午盘交易中出现小幅反弹。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_15%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-gap-tong-thong-phap-emmanuel-macron-786-9592.jpg&q=75" alt="越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社"></div><p align="center"><em>越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社</em></p>
-
-越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙
-
-標籤：国际能源署（IEA）、全球石油市场、俄罗斯、美国、中国、霍尔木兹海峡、美国中央司令部、布伦特原油、期货价格、美国西得克萨斯中间基原油（WTI）
 
 
 ---
@@ -368,7 +354,7 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 12月14日，在美国迈阿密举行的二十国集团（G20）峰会系列活动框架内，推动签署《越美避免双重征税协定》，并使其尽早生效的问题继续受到美国企业界的高度关注，充分彰显了双边税收合作框架对于促进两国经贸和投资关系的重要意义。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/trncmxjwq/2026_12_15/potal-phuc-hoi-va-phat-trien-kinh-te-xa-hoi-tang-truong-tin-dung-quy-i-o-muc-tich-cuc-6041901-7864-1632.jpg?w=800&ssl=1&quality=75" alt="图自越通社"></div><p align="center"><em>图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_15%2Fpotal-phuc-hoi-va-phat-trien-kinh-te-xa-hoi-tang-truong-tin-dung-quy-i-o-muc-tich-cuc-6041901-7864-1632.jpg&q=75" alt="图自越通社"></div><p align="center"><em>图自越通社</em></p>
 
 胡志明市信贷余额逼近6000万亿越盾 出口贷款增长近九成
 
@@ -438,7 +424,7 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 据新华社报道，泰国政府官网12月15日发布公告称，泰国内阁会议已批准向外国游客征收旅游入境费。泰国政府将向通过所有渠道入境泰国的外国游客收取每人450泰铢（1美元约合34泰铢）费用。游客30天内如多次出入境只需缴纳一次费用，同时可享受旅游保险。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cqjwqcadl/2026_09_11/khach-du-lich-tham-hoi-an-4197-3216.jpeg?w=800&ssl=1&quality=70" alt="国际游客参观会安古镇。"></div><p align="center"><em>国际游客参观会安古镇。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_09_11%2Fkhach-du-lich-tham-hoi-an-4197-3216.jpeg&q=70" alt="国际游客参观会安古镇。"></div><p align="center"><em>国际游客参观会安古镇。</em></p>
 
 越南瞄准吸引5000万人次国际游客、创汇900亿美元目标
 
@@ -452,7 +438,7 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 胡志明市公安厅调查警察机关12月15日表示，刚成功侦破两个非法贩卖、储藏及组织使用毒品的团伙，共起诉65名嫌犯。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cqjwqcadl/2026_09_02/hinh-1-6014-8580-5481-7084.jpg?w=800&ssl=1&quality=75" alt="涉案4人被刑事拘留。图：芳宇"></div><p align="center"><em>涉案4人被刑事拘留。图：芳宇</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_09_02%2Fhinh-1-6014-8580-5481-7084.jpg&q=75" alt="涉案4人被刑事拘留。图：芳宇"></div><p align="center"><em>涉案4人被刑事拘留。图：芳宇</em></p>
 
 广宁市计程车司机遭行凶案：4名涉事者被刑事拘留
 
@@ -480,7 +466,7 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 由于借款人未按时支付利息，阮光黄宇向借款人亲属的住宅泼漆，以此施加压力。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_01/aic-5651-9410.jpg?w=800&ssl=1&quality=75" alt="涉案人员。岘港市公安厅供图"></div><p align="center"><em>涉案人员。岘港市公安厅供图</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_01%2Faic-5651-9410.jpg&q=75" alt="涉案人员。岘港市公安厅供图"></div><p align="center"><em>涉案人员。岘港市公安厅供图</em></p>
 
 AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进行刑事立案
 
@@ -564,7 +550,7 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 值传统农历新年即将来临，胡志明市黄馆联勇堂国术龙狮团第五十届理事会，于公历十二月十二日晚假莲潭水榭酒楼举行新届理事会就职暨点睛开光礼。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/zlhnwurwq/2026_12_02/screenshot-2026-12-02-143948-9100-7047.png?w=800&ssl=1&quality=75" alt="胡志明市培德精舍(第廿六届) 2026年11月施棺善信芳名录 鸣谢启事"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_02%2Fscreenshot-2026-12-02-143948-9100-7047.png&q=75" alt="胡志明市培德精舍(第廿六届) 2026年11月施棺善信芳名录 鸣谢启事"></div>
 
 胡志明市培德精舍(第廿六届) 2026年11月施棺善信芳名录 鸣谢启事
 
@@ -578,7 +564,7 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 值越南人民军建军日（12月22日）到来之际，12月11日至13日，胡志明市左关坊领导率领代表团，与各华人会馆代表及退伍军人前往第四海军区司令部开展探访慰问活动，与海军亲切交流，致以节日问候和诚挚祝福。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/zlhnwurwq/2026_12_02/screenshot-2026-12-02-143948-9100-7047.png?w=800&ssl=1&quality=75" alt="胡志明市培德精舍(第廿六届) 2026年11月施棺善信芳名录 鸣谢启事"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_02%2Fscreenshot-2026-12-02-143948-9100-7047.png&q=75" alt="胡志明市培德精舍(第廿六届) 2026年11月施棺善信芳名录 鸣谢启事"></div>
 
 胡志明市培德精舍(第廿六届) 2026年11月施棺善信芳名录 鸣谢启事
 
@@ -620,7 +606,7 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 西贡国际大学（SIU）日前举行第三届“东方之行”文化节（Journey to the East），通过丰富多彩的文化体验与艺术展演，带领师生领略东方文化的独特魅力，感受不同文化的深厚底蕴。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_11_30/hs-8835-9184.jpg?w=800&ssl=1&quality=75" alt="各参赛队根据年龄和水平分为5个组别展开角逐。图自《人民军队报》"></div><p align="center"><em>各参赛队根据年龄和水平分为5个组别展开角逐。图自《人民军队报》</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_11_30%2Fhs-8835-9184.jpg&q=75" alt="各参赛队根据年龄和水平分为5个组别展开角逐。图自《人民军队报》"></div><p align="center"><em>各参赛队根据年龄和水平分为5个组别展开角逐。图自《人民军队报》</em></p>
 
 2026年AIROC国际总决赛在富寿举行 6国200支队伍比拼AI与机器人
 
@@ -634,7 +620,7 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 12月19日至20日，宁平将成为来自35个国家和地区的1000多名体育舞蹈选手同场竞技的舞台，届时这里将举办一系列亚洲和世界级赛事。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/aoboplu/2026_12_11/potal-hon-400-van-dong-vien-tham-du-giai-dua-xe-dap-quoc-te-mot-duong-dua-hai-quoc-gia-9212599-2439-3430.jpg?w=800&ssl=1&quality=75" alt="老街省文体旅游厅关于2026年“两国一赛道”老街（越南）—河口（中国）国际自行车赛的新闻发布会。图自越通社"></div><p align="center"><em>老街省文体旅游厅关于2026年“两国一赛道”老街（越南）—河口（中国）国际自行车赛的新闻发布会。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_11%2Fpotal-hon-400-van-dong-vien-tham-du-giai-dua-xe-dap-quoc-te-mot-duong-dua-hai-quoc-gia-9212599-2439-3430.jpg&q=75" alt="老街省文体旅游厅关于2026年“两国一赛道”老街（越南）—河口（中国）国际自行车赛的新闻发布会。图自越通社"></div><p align="center"><em>老街省文体旅游厅关于2026年“两国一赛道”老街（越南）—河口（中国）国际自行车赛的新闻发布会。图自越通社</em></p>
 
 数百名运动员报名参加2026年“两国一赛道”老街（越南）—河口（中国）国际自行车赛
 
@@ -695,3 +681,17 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 12月16日天气：冷空气南下北部 河内阴雨寒冷 山区严寒
 
 標籤：公安部救援队、15名被困人员、所在区域、灾区、救援工作、执行任务人员、越南公安部、一栋倒塌居民楼、委内瑞拉拉瓜伊拉州
+
+
+---
+### 2026年越南国家创新创业节圆满落幕
+
+*2026-12-14 15:40*
+
+经过3天的活动，为创新创业界举办了多项务实活动的2026年越南国家创新创业节（TECHFEST）于12月13日圆满落幕。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fyqdxlbjwq%2F2026_12_05%2Fa0c68e1e008080ded991-4282-5714-340-8962.jpg&q=75" alt="党中央总书记、国家主席苏林与2026年VinFuture奖领奖者合影。"></div><p align="center"><em>党中央总书记、国家主席苏林与2026年VinFuture奖领奖者合影。</em></p>
+
+党中央总书记、国家主席苏林出席2026年VinFuture全球科技奖颁奖典礼
+
+標籤：创新创业、TECHFEST、越南科技部、政府总理、黎明兴、范鸿桔、还剑湖、步行街、西贡解放日报

@@ -1,3 +1,33 @@
+### Police investigate broken glass door at One Nation NSW leader's home
+
+*2026-12-16 03:12｜Carly Cook*
+
+One Nation NSW leader Mike Newman says he called police after being woken by the sound of shattering glass.
+
+標籤：One Nation、Police
+
+
+---
+### Backpackers warned Sydney beach 'not the place to party' this Christmas
+
+*2026-12-16 03:06｜Isabella Ross*
+
+Waverley Council urges revellers not to have a mass Christmas Day gathering in Sydney's east, following antisocial behaviour in previous years.
+
+標籤：Christmas、Local Government
+
+
+---
+### Melbourne's Eli Katoa cleared for return to contact training
+
+*2026-12-16 03:00*
+
+Eli Katoa's quest to return to rugby league has received a major boost, with the Storm forward cleared to return to contact training after concussions caused seizure activity and a bleed on the brain.
+
+標籤：NRL、Rugby League、Sport
+
+
+---
 ### How to watch and follow the second Australia-New Zealand Test
 
 *2026-12-16 02:41*
@@ -28,7 +58,7 @@ A man who allegedly skippered a boat that crashed and killed his wife and her fr
 
 
 ---
-### Nicky Winmar guilty of strangling ex-girlfriend in Melbourne hotel room
+### Former AFL player Nicky Winmar found guilty of strangling ex-girlfriend
 
 *2026-12-16 02:07｜Olivia Jenkins*
 
@@ -215,33 +245,3 @@ Victorian farmers are on track to achieve the state's biggest winter grain harve
 An 81-year-old great-grandmother has spent two years hiking the hills around Cairns to train for a gruelling two-week trek to Everest Base Camp.
 
 標籤：Hiking、Older People
-
-
----
-### Fight to secure the future of Australia's largest optical telescope
-
-*2026-12-15 23:32｜Zaarkacha Marlan*
-
-For more than 50 years the Anglo-Australian Telescope has helped scientists unravel the mysteries of the universe, but now astronomers and tourism operators fear for its future.
-
-標籤：Space、Tourism and Leisure Industry、Regional Communities
-
-
----
-### Gulf recovery centre to close months after $6.3m grant
-
-*2026-12-15 23:25｜Tim Little*
-
-Gulf residents face a more than 500km trek to access drug and alcohol treatment as the only recovery facility between Mount Isa and Mareeba prepares to shut its doors.
-
-標籤：Healthcare Facilities、Indigenous Policy
-
-
----
-### Women build confidence and resilience as they turn their hands to woodworking
-
-*2026-12-15 23:00｜Jessica Ross*
-
-Many of the female members of this club had never picked up a drill or saw before they joined. Now there is no stopping them.
-
-標籤：Woodworking、Community Organisations、Women

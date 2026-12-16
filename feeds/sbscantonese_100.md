@@ -1,8 +1,16 @@
-### 燒烤食材邊間超市買最平？調查：價差近 20 元
+### 【物業全攻略】預製房屋能解決房屋供應不足?
+
+*2026-12-16 14:06*
+
+澳洲房屋供應不足， 一直成為造成房價高企的其中一個重要問題。但其實現時澳洲有不少所謂「預製房屋」（Prefab Homes）。 究竟這類房屋是否是解決問題的方法？ #sbsaudiopodcast
+
+
+---
+### 燒烤食材哪間超市最低？調查：差距近20元
 
 *2026-12-16 13:38*
 
-澳洲消費者組織 CHOICE 公布最新季度超市價格調查，ALDI 再成為四大超市中價格最便宜的選擇。 #sbsaudiopodcast #sbscantonese #cantonese
+澳洲消費者組織 CHOICE 公布最新季度超市價格調查，ALDI 再次成為四大超市中，價格最低的選擇。 #sbsaudiopodcast #sbscantonese #cantonese
 
 
 ---
@@ -787,11 +795,3 @@ Museum of London 適逢五十周年慶祝，改名為 London Museum 外，亦搬
 *2026-12-04 13:22*
 
 澳洲 13 年首次調整飲食指引，有甚麼值得關注？ #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 【澳洲陷家庭開支衰退】滯脹或已悄然降臨？
-
-*2026-12-04 11:27*
-
-澳洲統計局最新數據顯示，本地通脹率與失業率雙雙高企，樓價下跌，有經濟學家形容澳洲陷入「家庭開支衰退」(Household Recession) 處境，又認為「滯脹」環境已悄悄形成？ #sbsaudiopodcast #sbscantonese #cantonese

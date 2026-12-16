@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title><![CDATA[ABC News English（澳洲廣播公司英文）]]></title>
-  <updated>2026-12-16T02:41:30+00:00</updated>
+  <updated>2026-12-16T03:12:22+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,49 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-16/mike-newman-police-investigate-broken-glass-door/107506610</id>
+    <title><![CDATA[Police investigate broken glass door at One Nation NSW leader's home]]></title>
+    <updated>2026-12-16T03:12:22+00:00</updated>
+    <author>
+      <name>Carly Cook</name>
+    </author>
+    <content type="html"><![CDATA[<p>One Nation NSW leader Mike Newman says he called police after being woken by the sound of shattering glass.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-16/mike-newman-police-investigate-broken-glass-door/107506610"/>
+    <summary><![CDATA[One Nation NSW leader Mike Newman says he called police after being woken by the sound of shattering glass.]]></summary>
+    <category term="One Nation"/>
+    <category term="Police"/>
+    <published>2026-12-16T03:12:22+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-16/waverley-council-no-backpacker-christmas-day-party-bronte-beach/107506426</id>
+    <title><![CDATA[Backpackers warned Sydney beach 'not the place to party' this Christmas]]></title>
+    <updated>2026-12-16T03:06:41+00:00</updated>
+    <author>
+      <name>Isabella Ross</name>
+    </author>
+    <content type="html"><![CDATA[<p>Waverley Council urges revellers not to have a mass Christmas Day gathering in Sydney's east, following antisocial behaviour in previous years.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-16/waverley-council-no-backpacker-christmas-day-party-bronte-beach/107506426"/>
+    <summary><![CDATA[Waverley Council urges revellers not to have a mass Christmas Day gathering in Sydney's east, following antisocial behaviour in previous years.]]></summary>
+    <category term="Christmas"/>
+    <category term="Local Government"/>
+    <published>2026-12-16T03:06:41+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-16/eli-katoa-returns-to-melbourne-storm-training-after-concussions/107507066</id>
+    <title><![CDATA[Melbourne's Eli Katoa cleared for return to contact training]]></title>
+    <updated>2026-12-16T03:00:14+00:00</updated>
+    <content type="html"><![CDATA[<p>Eli Katoa's quest to return to rugby league has received a major boost, with the Storm forward cleared to return to contact training after concussions caused seizure activity and a bleed on the brain.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-16/eli-katoa-returns-to-melbourne-storm-training-after-concussions/107507066"/>
+    <summary><![CDATA[Eli Katoa's quest to return to rugby league has received a major boost, with the Storm forward cleared to return to contact training after concussions caused seizure activity and a bleed on the brain.]]></summary>
+    <category term="NRL"/>
+    <category term="Rugby League"/>
+    <category term="Sport"/>
+    <published>2026-12-16T03:00:14+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-16/australia-new-zealand-second-test-adelaide-when-how-to-watch/107506092</id>
     <title><![CDATA[How to watch and follow the second Australia-New Zealand Test]]></title>
@@ -51,7 +94,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-16/nicky-winmar-guilty-strangling-ex-melbourne-court-vic/107506654</id>
-    <title><![CDATA[Nicky Winmar guilty of strangling ex-girlfriend in Melbourne hotel room]]></title>
+    <title><![CDATA[Former AFL player Nicky Winmar found guilty of strangling ex-girlfriend]]></title>
     <updated>2026-12-16T02:07:07+00:00</updated>
     <author>
       <name>Olivia Jenkins</name>
@@ -330,52 +373,5 @@
     <category term="Hiking"/>
     <category term="Older People"/>
     <published>2026-12-15T23:38:36+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-16/anglo-australian-telescope-coonabarabran-funding/107484680</id>
-    <title><![CDATA[Fight to secure the future of Australia's largest optical telescope]]></title>
-    <updated>2026-12-15T23:32:21+00:00</updated>
-    <author>
-      <name>Zaarkacha Marlan</name>
-    </author>
-    <content type="html"><![CDATA[<p>For more than 50 years the Anglo-Australian Telescope has helped scientists unravel the mysteries of the universe, but now astronomers and tourism operators fear for its future.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-16/anglo-australian-telescope-coonabarabran-funding/107484680"/>
-    <summary><![CDATA[For more than 50 years the Anglo-Australian Telescope has helped scientists unravel the mysteries of the universe, but now astronomers and tourism operators fear for its future.]]></summary>
-    <category term="Space"/>
-    <category term="Tourism and Leisure Industry"/>
-    <category term="Regional Communities"/>
-    <published>2026-12-15T23:32:21+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-16/gidgee-healing-to-close-normanton-recovery-centre/107500916</id>
-    <title><![CDATA[Gulf recovery centre to close months after $6.3m grant]]></title>
-    <updated>2026-12-15T23:25:28+00:00</updated>
-    <author>
-      <name>Tim Little</name>
-    </author>
-    <content type="html"><![CDATA[<p>Gulf residents face a more than 500km trek to access drug and alcohol treatment as the only recovery facility between Mount Isa and Mareeba prepares to shut its doors.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-16/gidgee-healing-to-close-normanton-recovery-centre/107500916"/>
-    <summary><![CDATA[Gulf residents face a more than 500km trek to access drug and alcohol treatment as the only recovery facility between Mount Isa and Mareeba prepares to shut its doors.]]></summary>
-    <category term="Healthcare Facilities"/>
-    <category term="Indigenous Policy"/>
-    <published>2026-12-15T23:25:28+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-16/women-woodworkers-thrive-at-queensland-club/107323324</id>
-    <title><![CDATA[Women build confidence and resilience as they turn their hands to woodworking]]></title>
-    <updated>2026-12-15T23:00:00+00:00</updated>
-    <author>
-      <name>Jessica Ross</name>
-    </author>
-    <content type="html"><![CDATA[<p>Many of the female members of this club had never picked up a drill or saw before they joined. Now there is no stopping them.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-16/women-woodworkers-thrive-at-queensland-club/107323324"/>
-    <summary><![CDATA[Many of the female members of this club had never picked up a drill or saw before they joined. Now there is no stopping them.]]></summary>
-    <category term="Woodworking"/>
-    <category term="Community Organisations"/>
-    <category term="Women"/>
-    <published>2026-12-15T23:00:00+00:00</published>
   </entry>
 </feed>

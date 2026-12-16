@@ -1,3 +1,197 @@
+### 因丈夫沉迷网赌 不少印尼妇女赔上积蓄、房产和婚姻
+
+*2026-12-16 10:31｜8world*
+
+摘要：印尼多名女性因丈夫沉迷网络赌博，积蓄被掏空、财产被变卖，最终被迫离婚。
+
+官方数据显示，印尼去年因赌博引发的离婚案件达4623起，比2024年激增60%。
+
+反暴力委员会警告，网贷和网络赌博不只造成经济压力，也会助长身心虐待甚至杀害女性。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fgamble.jpg%3Fitok%3DTQ893PxW&q=75" alt="印度尼西亚很多丈夫沉迷网络赌博。（图: CNA)"></div>
+
+印度尼西亚很多丈夫沉迷网络赌博。（图: CNA)
+
+印度尼西亚一名丈夫沉迷网络赌博，输光妻子的薪水和积蓄，甚至变卖家产，导致妻子身无分文，妻子为了充饥，只能到办公室厕所喝自来水。
+
+亚洲新闻台CNA报道，这名住在东加里曼丹省三马林达市（Samarinda city in East Kalimantan province）的36岁公务员克拉拉（Clara），因丈夫沉迷网络赌博，使她失去所有积蓄。
+
+丈夫为了赌博，谎报工资，偷她父母的钱，连她弟妹储蓄罐里的小额钞票也不放过，还将她交托保管的500万印尼盾（约353新元）公款拿去赌掉。
+
+报道称，克拉拉丈夫甚至曾将她整份薪水输光，银行户口分文不剩，无钱吃饭，只能到办公室厕所喝自来水充饥。
+
+克拉拉的这段经历，让她下定决心离婚，结束长达六年的婚姻，最终于2019年与丈夫离异。
+
+根据报道，克拉拉不是个例，印尼有不少妇女面对与克拉拉同样的困境，丈夫染赌瘾，家庭陷入经济困境，甚至饱受暴力，最终被迫结束婚姻。
+
+印尼中央统计局（BPS）的数据显示，当地去年因赌博引发的离婚案件达4623起，比2024年的2889起激增60%，也是冠病疫情暴发前2019年1947起的两倍多。
+
+34岁的邦加（Bunga）也有类似遭遇，丈夫从她的生意中偷走约5000万印尼盾（约3530新元），还变卖结婚戒指、花光孩子的积蓄，甚至挪用项目资金和四处申请网络贷款筹赌资。
+
+来自万丹省（Banten province）的33岁女子德维（Devi），则因丈夫沉迷赌博而饱受家庭暴力，丈夫每当受到劝阻就大发雷霆，甚至掐她的脖子、将她撞向房门。
+
+丈夫将家中的房子、汽车和摩托车继续变卖，在七年婚姻告终时，她只剩下一箱衣服，已没有任何财产可供分配。
+
+印尼金融交易报告与分析中心（Indonesia's Financial Transaction Reports and Analysis Center）的调查结果，网络赌博不仅耗尽家庭积蓄，也导致家庭破裂，而不少赌客来自低收入家庭。
+
+该中心去年11月公布的数据显示，去年上半年查出的310万名网络赌客中，有221万人的月收入不到500万印尼盾（约353新元）。
+
+印尼全国妇女反暴力委员会（Indonesia's National Commission on Violence Against Women ）委员松当（Sondang）警告，网贷和网络赌博不仅仅让家庭承受经济压力，还会助长其他形式的暴力，包括身体和心理虐待，甚至杀害女性，酿成命案。
+
+標籤：Indonesia、印尼、丈夫、网上赌博、离婚
+
+
+---
+### 特朗普同习近平共进晚宴约两个半小时 今年第四次会晤
+
+*2026-12-16 11:15｜8world*
+
+美国总统特朗普同中国国家主席习近平的晚宴已结束，历时约两个小时半。两人在二十国集团峰会结束后，在当地时间星期二傍晚6点24分共进晚宴，直到晚上9点。这是两人在今年内的第四次会晤。
+
+摘要：美国总统特朗普与中国国家主席习近平在二十国集团峰会后共进晚宴，历时约两个半小时。
+
+晚宴当地时间星期二傍晚6点24分开始，晚上9点结束。
+
+这是两人今年内第四次会晤。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F2026-12-15t193111z_5_lynxnpembe0iv_rtroptp_4_g20-summit.jpg%3Fitok%3DEGPxOOty&q=75" alt="2026年12月14日，美国总统特朗普在佛罗里达州海湖庄园举行的二十国集团（G20）峰会晚宴上，迎接中国国家主席习近平。（图：路透社）"></div>
+
+2026年12月14日，美国总统特朗普在佛罗里达州海湖庄园举行的二十国集团（G20）峰会晚宴上，迎接中国国家主席习近平。（图：路透社）
+
+美国总统特朗普同中国国家主席习近平的晚宴已结束，历时约两个小时半。
+
+两人在二十国集团峰会结束后，在当地时间星期二傍晚6点24分共进晚宴，直到晚上9点。
+
+標籤：特朗普、Donald Trump、习近平、Xi Jinping
+
+
+---
+### 今早出境交通拥堵 兀兰关卡通关时间超过两小时
+
+*2026-12-16 10:57｜8world*
+
+摘要：移民与关卡局今早（16日）9点55分在Facebook发文说，由于马来西亚方面的车龙回堵，导致兀兰关卡出境交通繁忙，预计通关将出现延误。
+
+根据手机应用Checkpoint.sg，早上10点51分左右，通过兀兰关卡前往新山，通关时间约需85分钟到130分钟。若通过兀兰关卡从新山入境我国，也需55至80分钟。
+
+移民与关卡局建议旅客在出发前先查看交通状况，并关注当局的Facebook专页，以获取最新消息。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fscreenshot_2026-12-16_105603.png%3Fitok%3DkScYuAhU&q=75" alt="马国方向车辆回堵导致兀兰关卡出境交通今早一度出现拥堵。（图：Checkpoint.sg）"></div>
+
+马国方向车辆回堵导致兀兰关卡出境交通今早一度出现拥堵。（图：Checkpoint.sg）
+
+兀兰关卡今早出境交通拥堵，前往马来西亚新山的通关时间一度超过两个小时。移民与关卡局今早（16日）9点55分在Facebook发文说，由于马来西亚方面的车龙回堵，导致兀兰关卡出境交通繁忙，预计通关将出现延误。根据手机应用Checkpoint.sg，早上10点51分左右，通过兀兰关卡前往新山，通关时间约需85分钟到130分钟。若通过兀兰关卡从新山入境我国，也需55至80分钟。在大士关卡方面，出境预计需时50至75分钟，入境则需25至35分钟。移民与关卡局建议旅客在出发前先查看交通状况，并关注当局的Facebook专页，以获取最新消息。
+
+標籤：兀兰关卡、大士关卡、ica、移民与关卡局、陆交局
+
+
+---
+### 100元ActiveSG积分年底到期 更多公众赶在期限前使用
+
+*2026-12-15 23:01｜吕思娴*
+
+摘要：超过170万名新加坡公民和永久居民领取了SG60 ActiveSG积分，当中超过半数已至少使用过一次。如果没有在年底前完成至少一次交易，积分将在本月底失效。
+
+随着积分到期日临近，使用积分的人数有所增加。今年11月，每天平均使用积分的人数比10月增加11%。
+
+为了延长积分有效期，有公众特地到健身房“打卡”。
+
+体育设施的预订需求也有所上升，11月的预订次数比去年同期增加三成，年底学校假期活动的报名人数则同比增长13%。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fwhatsapp_image_2026-12-15_at_11.03.43_pm.jpeg%3Fitok%3D1EpwjBRe&q=75" alt="资料画面。（图：CNA/Alyssa Tan）"></div>
+
+资料画面。（图：CNA/Alyssa Tan）
+
+超过170万名新加坡公民和永久居民领取了SG60 ActiveSG积分，当中超过半数已至少使用过一次。如果没有在年底前完成至少一次交易，积分将在本月底失效。为了延长积分有效期，有公众特地到健身房“打卡”。
+
+为庆祝新加坡建国60周年，并鼓励居民积极参与体育运动，政府去年3月宣布，新加坡公民和永久居民只须在去年6月2日至12月31日期间登录MyActiveSG+平台，即可获得一次性100元的SG60 ActiveSG积分充值。
+
+新加坡体育理事会ActiveSG副司长蔡依倩接受《8视界新闻网》访问时透露，随着积分到期日临近，使用积分的人数有所增加。今年11月，每天平均使用积分的人数比10月增加11%。
+
+《8视界新闻网》记者昨天（15日）走访ActiveSG榜鹅体育中心，了解公众使用积分的情况。
+
+中心一名健身房工作人员告诉记者，过去几个星期，前来使用积分的公众明显增多，有些人甚至只是为了完成一笔交易而前来“打卡”，进了健身房绕了一圈便离开。
+
+36岁的顾问陈骏龙受访时表示，自己上个月经朋友提醒，才想起自己今年还未使用ActiveSG积分。适逢榜鹅体育中心开幕，他也趁此机会增加运动量，更频繁地到中心健身和游泳。
+
+55岁的林玉淮则从去年起就开始使用ActiveSG积分，近期退休后，有了更多时间运动，使用积分的次数也随之增加。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fwhatsapp_image_2026-12-15_at_11.07.49_pm.jpeg%3Fitok%3DcPNzZO8Q&q=75" alt="ActiveSG榜鹅体育中心游泳池。（图：CNA/Alyssa Tan）"></div>
+
+ActiveSG榜鹅体育中心游泳池。（图：CNA/Alyssa Tan）
+
+ActiveSG会员可使用积分全额支付健身房及游泳池通行证、体育设施预订，以及“活跃健康”（Active Health）课程的费用。
+
+积分也可抵扣学校假期课程费用的60%，以及其他课程费用的30%。
+
+体育理事会表示，会员最常使用积分购买游泳池及健身房通行证，其次是预订体育设施和报名参加体育课程。
+
+在体育设施方面，羽毛球场和乒乓球台最受欢迎，两者合计占预订总次数的逾七成。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fhero_image_-_2026-12-16t010132.925.jpg%3Fitok%3DOO8aqEnd&q=75"></div>
+
+体育理事会提醒，会员无需赶在年底前用完所有积分，只须在今年12月31日前完成至少一笔符合条件的交易，即可将剩余积分的有效期延长至2027年12月31日。
+
+65岁及以上的新加坡公民，即使免费使用健身房或游泳池，也算完成一笔交易，同样可延长积分有效期。
+
+若会员今年内未完成任何符合条件的交易，剩余积分将在年底失效。
+
+会员可登录MyActiveSG+，查询积分余额、使用积分，以及查看可使用积分的体育活动和课程。
+
+標籤：SG60 ActiveSG积分、ActiveSG、新加坡体育理事会、SportSG
+
+
+---
+### 据报黄仁勋承认更多婚外情 涉及至少两名外国女子
+
+*2026-12-16 10:13｜8world*
+
+据报道，晶片巨头英伟达首席执行官黄仁勋承认，外遇对象比之前披露的还多。《纽约时报》引述知情人士的消息说，黄仁勋上星期在众议院情报委员会的闭门听证会上承认，曾同一名在台湾的女子，以及至少另一名外国女子，发生性关系。消息人士说，黄仁勋没有透露她们的身份，以及双方关系维持了多长时间，但黄仁勋给人的印象是，这些关系并未持续很久。报道说，虽然目前没有迹象显示，除了中国女商人黄乐，其他女子同外国情报机构存在联系，但这些关系同样令人担忧，因为企业高管可能因此面临勒索或外部施压的风险。较早前，黄仁勋在参议院银行委员会的公开听证会上承认，曾同黄乐和公司一名下属，发生婚外情。
+
+摘要：据报道，英伟达首席执行官黄仁勋承认婚外情对象比此前披露更多。
+
+《纽约时报》引述消息称，他在美国众议院情报委员会闭门听证会上承认，曾同一名台湾女子及至少另一名外国女子发生性关系。
+
+报道指，目前无迹象显示除中国女商人黄乐外，其他女子同外国情报机构有联系，但相关关系可能带来勒索或外部施压风险。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F2026-12-16t015129z_4_lynxnpembf01u_rtroptp_4_nvidia-ceo.jpg%3Fitok%3DihGs6yjM&q=75" alt="2026年12月10日，英伟达首席执行官黄仁勋在美国华盛顿国会山出席众议院情报委员会闭门听证会后离开。（图：路透社）（图：路透社）"></div>
+
+2026年12月10日，英伟达首席执行官黄仁勋在美国华盛顿国会山出席众议院情报委员会闭门听证会后离开。（图：路透社）（图：路透社）
+
+据报道，晶片巨头英伟达首席执行官黄仁勋承认，外遇对象比之前披露的还多。
+
+《纽约时报》引述知情人士的消息说，黄仁勋上星期在众议院情报委员会的闭门听证会上承认，曾同一名在台湾的女子，以及至少另一名外国女子，发生性关系。
+
+消息人士说，黄仁勋没有透露她们的身份，以及双方关系维持了多长时间，但黄仁勋给人的印象是，这些关系并未持续很久。
+
+报道说，虽然目前没有迹象显示，除了中国女商人黄乐，其他女子同外国情报机构存在联系，但这些关系同样令人担忧，因为企业高管可能因此面临勒索或外部施压的风险。
+
+较早前，黄仁勋在参议院银行委员会的公开听证会上承认，曾同黄乐和公司一名下属，发生婚外情。
+
+標籤：黄仁勋、Jensen Huang、英伟达、NVIDIA
+
+
+---
 ### 中国35岁男子赴泰谈生意失联半个月 父亲赴泰寻人
 
 *2026-12-16 10:54｜8world*
@@ -12,7 +206,7 @@
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/image.png?w=800&ssl=1&quality=75" alt="中国河北一名35岁男子赴泰国洽谈业务后失联半个月，至今下落不明。（图：香港01）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fimage.png%3Fitok%3Diput5b4Q&q=75" alt="中国河北一名35岁男子赴泰国洽谈业务后失联半个月，至今下落不明。（图：香港01）"></div>
 
 中国河北一名35岁男子赴泰国洽谈业务后失联半个月，至今下落不明。（图：香港01）
 
@@ -52,7 +246,7 @@
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/2026-12-15T185957Z_611509301_RC2E8PA7RF1T_RTRMADP_3_USA-CRIME-NEW-YORK.JPG?w=800&ssl=1&quality=75" alt="2026年12月15日，美国纽约市一座地铁站安装了新型闸门系统。图为纽约州州长霍楚尔和大都会运输署主席兼首席执行官利伯宣布地铁安全措施前拍摄的画面。（图：路透社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F2026-12-15T185957Z_611509301_RC2E8PA7RF1T_RTRMADP_3_USA-CRIME-NEW-YORK.JPG%3Fitok%3DyU_Yym0M&q=75" alt="2026年12月15日，美国纽约市一座地铁站安装了新型闸门系统。图为纽约州州长霍楚尔和大都会运输署主席兼首席执行官利伯宣布地铁安全措施前拍摄的画面。（图：路透社）"></div>
 
 2026年12月15日，美国纽约市一座地铁站安装了新型闸门系统。图为纽约州州长霍楚尔和大都会运输署主席兼首席执行官利伯宣布地铁安全措施前拍摄的画面。（图：路透社）
 
@@ -84,7 +278,7 @@
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/screenshot_2026-12-16_100608.png?w=800&ssl=1&quality=75" alt="一名46岁男驾驶员被指于9月17日在兀兰路行驶时失控，车冲上路缘，撞上道路中央的护栏，导致九段护栏脱落。（图：新加坡警察部队）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fscreenshot_2026-12-16_100608.png%3Fitok%3DBZmfFwCT&q=75" alt="一名46岁男驾驶员被指于9月17日在兀兰路行驶时失控，车冲上路缘，撞上道路中央的护栏，导致九段护栏脱落。（图：新加坡警察部队）"></div>
 
 一名46岁男驾驶员被指于9月17日在兀兰路行驶时失控，车冲上路缘，撞上道路中央的护栏，导致九段护栏脱落。（图：新加坡警察部队）
 
@@ -134,7 +328,7 @@
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/jessica_lacini_eu_most_wanted_facebook.png?w=800&ssl=1&quality=75" alt="44岁的兰奇尼（Jessica Lancini）。（图：Facebook/EU Most Wanted）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fjessica_lacini_eu_most_wanted_facebook.png%3Fitok%3D9sc5RXnl&q=75" alt="44岁的兰奇尼（Jessica Lancini）。（图：Facebook/EU Most Wanted）"></div>
 
 44岁的兰奇尼（Jessica Lancini）。（图：Facebook/EU Most Wanted）
 
@@ -178,7 +372,7 @@
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/925804525_10238144033120588_4985701373793190213_n.jpg?w=800&ssl=1&quality=75" alt="有网民在武吉巴督第138座组屋附近的垃圾桶中发现一个乌鸦巢和三只雏鸟。（图：Facebook/Singapore Wildlife Sightings）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F925804525_10238144033120588_4985701373793190213_n.jpg%3Fitok%3DL7zdOy88&q=75" alt="有网民在武吉巴督第138座组屋附近的垃圾桶中发现一个乌鸦巢和三只雏鸟。（图：Facebook/Singapore Wildlife Sightings）"></div>
 
 有网民在武吉巴督第138座组屋附近的垃圾桶中发现一个乌鸦巢和三只雏鸟。（图：Facebook/Singapore Wildlife Sightings）
 
@@ -220,7 +414,7 @@
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/umno.jpg?w=800&ssl=1&quality=75" alt="巫统最高理事会昨晚（15日）召开会议后，临时取消原定举行的记者会。（图：东方日报）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fumno.jpg%3Fitok%3DAyj1n_hW&q=75" alt="巫统最高理事会昨晚（15日）召开会议后，临时取消原定举行的记者会。（图：东方日报）"></div>
 
 巫统最高理事会昨晚（15日）召开会议后，临时取消原定举行的记者会。（图：东方日报）
 
@@ -242,102 +436,6 @@
 
 
 ---
-### 美国失窃卡车内发现15具遗体 警方展开调查
-
-*2026-12-16 09:33｜8world*
-
-摘要：加州警方11日在托伦斯市一辆被弃置的失窃U-Haul卡车内发现15具遗体。
-
-卡车当时引擎未熄火，车厢内有15个类似临时棺木的殓尸箱，每箱一具遗体。
-
-法医部门仍在确认死者身份、通知家属并核实死亡证明；警方称暂无迹象显示涉及他杀。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/15_bodies_found_in_idling_truck.jpg?w=800&ssl=1&quality=75" alt="加州警方在一辆被盗的卡车后厢内发现了15具尸体。（图：法新社）"></div>
-
-加州警方在一辆被盗的卡车后厢内发现了15具尸体。（图：法新社）
-
-美国加利福尼亚州一辆失窃的租用卡车，在引擎未熄火的情况下被弃置在小巷，警方在车厢内发现15具遗体，当局已展开调查。
-
-法新社报道，加州警方上星期五（11日）下午接获通报，指洛杉矶以南的托伦斯市（Torrance）一条小巷内，停着一辆被弃置的U-Haul租用搬家卡车。
-
-警员到场后发现，卡车引擎仍在运转，车厢内装有15个类似临时棺木的殓尸箱，每个箱内各有一具遗体。这辆卡车不久前才被报失。
-
-洛杉矶县法医办公室随后将卡车拖走，法医人员昨天（15日）仍在设法确认死者身份。
-
-托伦斯警察局星期一（14日）在社交媒体Facebook发文说，警方正与洛杉矶县法医部门密切合作，调查工作仍在进行。
-
-法医部门除了设法确认15名死者的身份，也将寻找并通知这些死者的家属，同时核实所有死者的死亡证明。
-
-警方表示，目前没有迹象显示这些死亡事件涉及他杀。
-
-標籤：美国、America、卡车、遗体
-
-
----
-### 印尼警方列九人涉叛国案 全是警界高官
-
-*2026-12-16 09:29｜8world*
-
-摘要：印尼警方再把3名警界高官列为涉嫌针对总统普拉博沃叛国案嫌犯，涉案人数增至9人。
-
-调查人员从3名新嫌犯处起获枪械、弹药、电子设备和现金，正检验证物和整理档案，之后提交检察官。
-
-早前6名嫌犯包括前国家警察总长里斯提约；调查人员称他曾委托民调，探讨普拉博沃若逝世或遭弹劾后的总统选举情境。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/indonesia_police.jpg?w=800&ssl=1&quality=75" alt="前国家警察总长里斯提约（Listyo）正坐在拘留设施内的牢房里。（图：雅加达环球报）"></div>
-
-前国家警察总长里斯提约（Listyo）正坐在拘留设施内的牢房里。（图：雅加达环球报）
-
-印度尼西亚警方再把三人列为涉及针对总统普拉博沃的叛国案嫌犯，使涉案人数增加到九个，所有嫌犯都是警界高官。
-
-《雅加达环球报》（Jakarta Globe）报道，印尼国家警察普通犯罪调查处处长苏萨蒂奥（Susatyo Purnomo Condro）说，调查人员已从三名新嫌犯那里，起获枪械、弹药、电子设备和现金，目前继续在检验证物和整理案件档案，完成后将提交给检察官。
-
-早前被列为嫌犯的六人包括前国家警察总长里斯提约（Listyo）。
-
-较早前，调查人员指里斯提约曾在今年7月，委托进行民意调查，探讨假设普拉博沃逝世或遭弹劾后，举行总统选举的情况，并把民调列为调查的一部分。
-
-普拉博沃 Prabowo Subianto
-
-標籤：印度尼西亚、Indonesia、普拉博沃、普拉博沃 Prabowo Subianto
-
-
----
-### 英伟达股价报119.18美元 较历史高峰跌逾半
-
-*2026-12-16 09:18｜8world*
-
-摘要：英伟达股价15日收报119.18美元，已较10月初高点累计下跌逾半，市值缩水近2万9000亿美元。
-
-跌势发生在首席执行官黄仁勋卷入婚外情和疑似间谍风波后，他将面对新一轮国会听证会。
-
-《纽约时报》称黄仁勋在闭门听证会承认与更多外籍女子有染；路透社称暂无法证实，分析师认为他续任可能性降低。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/02/2026-11-30t120005z_1481051699_rc2guoay3swr_rtrmadp_3_nvidia-ceo-compliance.jpg?w=800&ssl=1&quality=75" alt="美国科技公司英伟达。（图：路透社）"></div><p align="center"><em>美国科技公司英伟达。（图：路透社）</em></p>
-
-自首席执行官黄仁勋卷入婚外情和疑似间谍风波以来，晶片巨头英伟达的股价已从历史高峰，累计下跌超过一半。
-
-华尔街股市昨天（15日）闭市时，英伟达股价报119.18美元，已不足10月初达到的高峰的一半，市值累计缩水了近2万9000亿美元。
-
-《纽约时报》引述知情人士的消息说，黄仁勋在上一轮的闭门听证会上承认，同更多外籍女子有染，其中包括一名台湾人。不过，《路透社》报道，目前还无法证实这个消息。
-
-有分析师认为，黄仁勋继续担任英伟达首席执行官的可能性正日益降低。
-
-標籤：英伟达、NVIDIA、股价、shares
-
-
----
 ### 黄循财在G20峰会场边会晤德英领导人 期待加强双边合作
 
 *2026-12-16 08:05｜8world*
@@ -352,7 +450,7 @@
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/lawrence_wong_german_merz.jpeg?w=800&ssl=1&quality=75" alt="黄循财总理在二十国集团峰会场边会见德国总理默茨。（图：数码发展及新闻部）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Flawrence_wong_german_merz.jpeg%3Fitok%3Dh88TWvRd&q=75" alt="黄循财总理在二十国集团峰会场边会见德国总理默茨。（图：数码发展及新闻部）"></div>
 
 黄循财总理在二十国集团峰会场边会见德国总理默茨。（图：数码发展及新闻部）
 
@@ -364,7 +462,7 @@
 
 “我期待同德国在双边层面，以及通过欧盟展开更紧密的合作。”
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/lawrence_wong_uk_burnham.jpeg?w=800&ssl=1&quality=75" alt="黄循财总理在二十国集团峰会场边会见英国首相伯纳姆。（图：数码发展及新闻部）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Flawrence_wong_uk_burnham.jpeg%3Fitok%3DAo4vbcVh&q=75" alt="黄循财总理在二十国集团峰会场边会见英国首相伯纳姆。（图：数码发展及新闻部）"></div>
 
 黄循财总理在二十国集团峰会场边会见英国首相伯纳姆。（图：数码发展及新闻部）
 
@@ -384,38 +482,6 @@
 
 
 ---
-### 英国连锁超市集团森宝利食品预订网站遭网袭 顾客个资或外泄
-
-*2026-12-16 08:43｜8world*
-
-英国连锁超市集团森宝利（Sainsbury's）的食品预订网站遭到网络攻击，顾客的个人资料可能外泄。森宝利说，客户密码、会员卡资料和银行卡号码并未外泄，订单也不受影响。集团已迅速采取行动，解决问题，客户可继续照常订购和领取食品。近几个星期，全球出现一波网络攻击浪潮，受影响的企业涵盖零售商、银行、航空等多个领域。英国的玛莎百货（Marks & Spencer）去年4月也曾遭到网袭，导致网上销售业务瘫痪，损失约3亿英镑或大约3亿8500万美元的利润。
-
-摘要：英国超市集团森宝利的食品预订网站遭网络攻击，顾客个人资料可能外泄。
-
-森宝利称客户密码、会员卡资料和银行卡号码未外泄，订单也不受影响。
-
-近期全球网络攻击增加，零售、银行和航空等多个行业受波及。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/2026-12-16t002811z_4_lynxnpembe1bf_rtroptp_4_sainsbury-s-outlook-holidayshopping.jpg?w=800&ssl=1&quality=75" alt="2024年10月2日，英国科巴姆（Cobham），一位顾客从森宝利（Sainsbury's）超市内的自助扫描与打包手持设备旁走过。（图：路透社）"></div>
-
-2024年10月2日，英国科巴姆（Cobham），一位顾客从森宝利（Sainsbury's）超市内的自助扫描与打包手持设备旁走过。（图：路透社）
-
-英国连锁超市集团森宝利（Sainsbury's）的食品预订网站遭到网络攻击，顾客的个人资料可能外泄。
-
-森宝利说，客户密码、会员卡资料和银行卡号码并未外泄，订单也不受影响。集团已迅速采取行动，解决问题，客户可继续照常订购和领取食品。
-
-近几个星期，全球出现一波网络攻击浪潮，受影响的企业涵盖零售商、银行、航空等多个领域。
-
-英国的玛莎百货（Marks & Spencer）去年4月也曾遭到网袭，导致网上销售业务瘫痪，损失约3亿英镑或大约3亿8500万美元的利润。
-
-標籤：英国、UK、连锁超市、网袭、cyberattack
-
-
----
 ### 黄循财总理二十国集团峰会发言 关注能否及时应用AI造福人民
 
 *2026-12-16 07:52｜洪宝玲*
@@ -430,9 +496,11 @@
 
 ---
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Flawrence_wong.jpeg%3Fitok%3DR2xTEZm5&q=75" alt="我国总理黄循财在美国迈阿密出席二十国集团峰会。"></div>
+
 我国总理黄循财在美国迈阿密出席二十国集团峰会。
 
-<div align="center"><img src="https://i3.wp.com/www.omnycontent.com/d/clips/7740012e-e1bd-4f85-81c4-a7f50047134a/e8f12ed4-5e65-4c37-9e86-a8400057488f/532dd607-a9c8-4c72-bc32-b52200177bb6/image.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.omnycontent.com%2Fd%2Fclips%2F7740012e-e1bd-4f85-81c4-a7f50047134a%2Fe8f12ed4-5e65-4c37-9e86-a8400057488f%2F532dd607-a9c8-4c72-bc32-b52200177bb6%2Fimage.jpg%3Ft%3D1797384366%26size%3DMedium&q=75"></div>
 
 出席二十国集团峰会的黄循财总理表示，各国除了关注人工智能失控的风险，也应该同样关注是否能及时把握人工智能带来的机遇，推动经济增长，改善人民生活。 他强调关键不只是研发最强大的人工智能系统和制定安全规范，而是如何善用人工智能技术让人民获益。
 
@@ -455,6 +523,8 @@
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fparking-sg-app.png%3Fitok%3D0VVkmXgk&q=75" alt="Parking.sg应用程序。（图：通讯及新闻部）"></div>
 
 Parking.sg应用程序。（图：通讯及新闻部）
 
@@ -526,6 +596,8 @@ Parking.sg应用程序。（图：通讯及新闻部）
 
 ---
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Funtitled_design_1.jpg%3Fitok%3DIHy8nR9y&q=75" alt="妇女伸手按下车厢内的紧急按钮。（图：Tiktok/djlkx）"></div>
+
 妇女伸手按下车厢内的紧急按钮。（图：Tiktok/djlkx）
 
 一名妇女日前在地铁上责骂年轻女生穿着不当，还多次按下列车内的紧急按钮。警方证实，这名63岁妇女涉嫌扰乱公共秩序，目前正协助警方调查。
@@ -540,7 +612,7 @@ Parking.sg应用程序。（图：通讯及新闻部）
 
 她表示，当天自己和朋友向警员讲述事情经过后，还在地铁站等候了几个小时，直到晚上8、9点完成所有相关程序才得以回家。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/untitled_design.jpg?w=800&ssl=1&quality=75" alt="一名妇女一天内两度在地铁上责骂陌生年轻女生穿着不当。（左图：Tiktok/L，右图：Tiktok/djlkx）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Funtitled_design.jpg%3Fitok%3DkzZKkal_&q=75" alt="一名妇女一天内两度在地铁上责骂陌生年轻女生穿着不当。（左图：Tiktok/L，右图：Tiktok/djlkx）"></div>
 
 一名妇女一天内两度在地铁上责骂陌生年轻女生穿着不当。（左图：Tiktok/L，右图：Tiktok/djlkx）
 
@@ -562,7 +634,7 @@ Parking.sg应用程序。（图：通讯及新闻部）
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/design_untitled_27.png?w=800&ssl=1&quality=75" alt="售卖熟食的被告Abdul Khalil Abdul Mohsen去年11月因为一个负面评价在网上骚扰和起底一名中学生。当中，他也曾发布片段悬赏共1500元要求见到受害者、或是获得受害者家长的电话号码。（图：法庭文件）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fdesign_untitled_27.png%3Fitok%3D_0fieGWd&q=75" alt="售卖熟食的被告Abdul Khalil Abdul Mohsen去年11月因为一个负面评价在网上骚扰和起底一名中学生。当中，他也曾发布片段悬赏共1500元要求见到受害者、或是获得受害者家长的电话号码。（图：法庭文件）"></div>
 
 售卖熟食的被告Abdul Khalil Abdul Mohsen去年11月因为一个负面评价在网上骚扰和起底一名中学生。当中，他也曾发布片段悬赏共1500元要求见到受害者、或是获得受害者家长的电话号码。（图：法庭文件）
 
@@ -616,7 +688,7 @@ Parking.sg应用程序。（图：通讯及新闻部）
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/3844202-20171003-sg-handcuffs-stock4.jpg?w=800&ssl=1&quality=75" alt="示意图。（图: istock）"></div><p align="center"><em>示意图。（图: istock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F3844202-20171003-sg-handcuffs-stock4.jpg%3Fitok%3D9mNk5F06&q=75" alt="示意图。（图: istock）"></div><p align="center"><em>示意图。（图: istock）</em></p>
 
 酒店发现可疑住客后报警，揭发一起涉及金条的诈骗相关案件。一名37岁男子涉嫌协助诈骗团伙收取和转交价值超过3万1000元的金条而被捕，他将在明天（16日）被控上法庭。 警方今天（15日）发文告说，当局昨天（14日）接获求助电话，指如切路一家酒店有一名可疑住客。 警员到场后检查男子的手机，发现他涉嫌代他人收取和转交涉及投资骗局的物品。 初步调查显示，男子曾向一名投资骗局的受害者收取两根总值约3万1640元的金条，再将金条转交给诈骗团伙中身份不明的成员。 男子将在明天被控协助他人保留犯罪所得。一旦罪成，可被判坐牢最长十年、罚款最高50万元，或两者兼施。 警方强调，当局严肃看待任何涉及诈骗的行为，并将依法处置违法者。 诈骗分子、诈骗团伙成员或为团伙招募成员的人士将面对至少六下、最多24下的强制鞭刑。协助诈骗分子清洗诈骗所得的钱骡，则可能被判最多12下鞭刑。 任何被发现与这类罪案有关的人士都将被追究责任。 在设施限制框架（Facility Restriction Framework）下，所有涉及钱骡罪行的人士都可能面临银行服务及手机线路使用的限制，以防止他们继续协助诈骗活动。
 
@@ -638,7 +710,7 @@ Parking.sg应用程序。（图：通讯及新闻部）
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/screenshot_2026-12-15_232232.png?w=800&ssl=1&quality=75" alt="（图：Google Maps）"></div><p align="center"><em>（图：Google Maps）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fscreenshot_2026-12-15_232232.png%3Fitok%3DU0XECcqG&q=75" alt="（图：Google Maps）"></div><p align="center"><em>（图：Google Maps）</em></p>
 
 针对在丹那美拉海岸路增设隔栏以加强骑行安全的建议，有脚踏车骑士认为，隔栏虽能防止重型车辆侵入脚踏车道，保障骑士的安全，但当局也应考虑拓宽车道，让骑士有足够空间骑行。
 
@@ -668,11 +740,11 @@ Parking.sg应用程序。（图：通讯及新闻部）
 
 其他建议包括调低道路车速上限，以及规定重型车辆司机必须接受驾驶盲区安全培训。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/12/903361051_2416843985814257_7538464394330399590_n.jpeg?w=800&ssl=1&quality=75" alt="本地接连发生多起致命脚踏车车祸 两组织吁公路使用者提高警惕"></div><p align="center"><em>本地接连发生多起致命脚踏车车祸 两组织吁公路使用者提高警惕</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F12%2F903361051_2416843985814257_7538464394330399590_n.jpeg%3Fitok%3DSS1oEmkv&q=75" alt="本地接连发生多起致命脚踏车车祸 两组织吁公路使用者提高警惕"></div><p align="center"><em>本地接连发生多起致命脚踏车车祸 两组织吁公路使用者提高警惕</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/28/20210916_road_cyclist_cna_gaya_chandramohan.png?w=800&ssl=1&quality=75" alt="脚踏车骑士和驾车人士 为何越来越“势不两立”？"></div><p align="center"><em>脚踏车骑士和驾车人士 为何越来越“势不两立”？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F28%2F20210916_road_cyclist_cna_gaya_chandramohan.png%3Fitok%3D5ziAwV25&q=75" alt="脚踏车骑士和驾车人士 为何越来越“势不两立”？"></div><p align="center"><em>脚踏车骑士和驾车人士 为何越来越“势不两立”？</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/img_8330.png?w=800&ssl=1&quality=75" alt="陆路交通管理局将加大执法力度 取缔重型车辆超载"></div><p align="center"><em>陆路交通管理局将加大执法力度 取缔重型车辆超载</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fimg_8330.png%3Fitok%3DVtWaZQlq&q=75" alt="陆路交通管理局将加大执法力度 取缔重型车辆超载"></div><p align="center"><em>陆路交通管理局将加大执法力度 取缔重型车辆超载</em></p>
 
 標籤：丹那美拉海岸路、脚踏车
 
@@ -692,7 +764,7 @@ Parking.sg应用程序。（图：通讯及新闻部）
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/gfx_acres_bird.jpeg?w=800&ssl=1&quality=75" alt="关爱动物研究协会今年已展开近4000次动物救援行动，超过去年的3800多次，创下历来最高纪录。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fgfx_acres_bird.jpeg%3Fitok%3DW9uOoL85&q=75" alt="关爱动物研究协会今年已展开近4000次动物救援行动，超过去年的3800多次，创下历来最高纪录。"></div>
 
 关爱动物研究协会今年已展开近4000次动物救援行动，超过去年的3800多次，创下历来最高纪录。
 
@@ -726,73 +798,35 @@ ACRES野生动物救援与康复经理林倩俪（Karina Lim）表示，这只�
 
 
 ---
-### 时隔40年再联手！梁文福许南盛打造《星期二特写：海岛岁月》主题曲
+### 印尼警方列九人涉叛国案 全是警界高官
 
-*2026-12-15 23:13｜8world*
+*2026-12-16 09:29｜8world*
 
-摘要：新谣黄金搭档梁文福和许南盛时隔40年再度携手，为《星期二特写》新系列《海岛岁月》打造主题曲《海·岛·岁月》。
+摘要：印尼警方再把3名警界高官列为涉嫌针对总统普拉博沃叛国案嫌犯，涉案人数增至9人。
 
-两人以朴实的词句和温暖的歌声，诉说离岛岁月里人与大海、岛屿及人与人之间的深厚情谊。
+调查人员从3名新嫌犯处起获枪械、弹药、电子设备和现金，正检验证物和整理档案，之后提交检察官。
 
-主题曲视频及创作幕后故事将在本周五推出。一连六集的《海岛岁月》将从明年1月5日起，每逢星期二晚上8点半通过八频道和mewatch播出。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-新谣黄金搭档梁文福和许南盛时隔40年再度携手，为《星期二特写》新系列《海岛岁月》打造主题曲。两人以朴实的词句、温暖的歌声娓娓道出离岛岁月里人与大海、岛屿以及人与人之间的深厚情谊。
-
-主题曲取名《海·岛·岁月》梁文福特意在歌名中加入间隔号，寓意海与岛，小我和大我之间，看似相隔，却又彼此守候。
-
-梁文福说：“大部分国人我们常常忘记说，我们其实也一直生活在海岛上。我比较难忘的个人是在当兵的时期，然后轮值我必须在海边，跟我的同伴一起在那边就是站岗，那种从一个外岛眺望本岛的心情跟感受，有一种很深的体会。”
-
-谱写这首歌时，梁文福心中浮现的，是老搭档许南盛的歌声。
-
-许南盛表示：“我觉得这是一首很温暖的歌，很温暖然后又经历了可能很多人生历练，最后还是带着一个盼望，因为他最后唱到说‘心中无限辽阔，看对岸万家灯火’。很多时候这里的节奏太快了，你要把自己抽离出来，到那个小岛上看对岸的万家灯火。你再看到，真的是有海风的，是有味道的，是有人情的。”
-
-主题曲视频和更多创作幕后故事将在本周五推出。一连六集的《海岛岁月》从1月5日起每逢星期二晚上8点半，通过八频道和mewatch播出。
-
-標籤：星期二特写、Tuesday Report、主题曲、新谣、xinyao、梁文福、许南盛
-
-
----
-### 新加坡与荷兰G20场边发联合声明 深化安全、贸易及科技合作
-
-*2026-12-15 21:54｜8world*
-
-摘要：新加坡和荷兰在G20峰会场边发表联合声明，同意深化双边伙伴关系，加强政治与安全、海事与贸易、高科技及永续发展等领域的合作。
-
-两国将加强半导体合作，探讨在人工智能、量子科技及高科技农业等领域展开合作，同时增强供应链韧性。
-
-双方将加强防务科技及网络安全合作，探讨深化关键海底基础设施保护方面的合作，并加强绿色航运及永续发展合作。
+早前6名嫌犯包括前国家警察总长里斯提约；调查人员称他曾委托民调，探讨普拉博沃若逝世或遭弹劾后的总统选举情境。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/skylines_sg_netherlands.jpg?w=800&ssl=1&quality=75" alt="新加坡和荷兰。（图：istock）"></div><p align="center"><em>新加坡和荷兰。（图：istock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Findonesia_police.jpg%3Fitok%3DQnIZN4-R&q=75" alt="前国家警察总长里斯提约（Listyo）正坐在拘留设施内的牢房里。（图：雅加达环球报）"></div>
 
-总理黄循财和荷兰首相罗布·耶滕（Rob Jetten）今天（15日）在美国迈阿密举行的二十国集团（G20）峰会场边发表联合声明，宣布在当前全球局势下，深化双边伙伴关系，加强半导体供应链及防务科技合作，并探讨深化关键海底基础设施保护领域的合作。
+前国家警察总长里斯提约（Listyo）正坐在拘留设施内的牢房里。（图：雅加达环球报）
 
-根据我国外交部今天发布的文告，新荷两国重申共同维护多边主义、以规则为基础的国际秩序、海事安全及自由贸易。面对地缘政治冲击，双方同意携手增强企业韧性，维护长期经济竞争力，并推动安全且多元化的价值链。
+印度尼西亚警方再把三人列为涉及针对总统普拉博沃的叛国案嫌犯，使涉案人数增加到九个，所有嫌犯都是警界高官。
 
-在经贸与高科技领域，新荷两国将通过双边半导体工作小组，进一步加强半导体合作，并探讨在人工智能、量子科技、种子研发及高科技农业等新兴领域展开合作。
+《雅加达环球报》（Jakarta Globe）报道，印尼国家警察普通犯罪调查处处长苏萨蒂奥（Susatyo Purnomo Condro）说，调查人员已从三名新嫌犯那里，起获枪械、弹药、电子设备和现金，目前继续在检验证物和整理案件档案，完成后将提交给检察官。
 
-双方也将探讨深化科研与创新合作，推动联合研究、人才培养及跨境科技合作。
+早前被列为嫌犯的六人包括前国家警察总长里斯提约（Listyo）。
 
-作为全球重要航运枢纽，两国也将善用新加坡港与鹿特丹港（Rotterdam）的战略优势，继续加强贸易与投资合作，在二十国集团和世界贸易组织（WTO）等多边平台推动开放、以规则为基础的贸易，以及增强供应链韧性。
+较早前，调查人员指里斯提约曾在今年7月，委托进行民意调查，探讨假设普拉博沃逝世或遭弹劾后，举行总统选举的情况，并把民调列为调查的一部分。
 
-双方也进一步落实2025年3月签署的《新加坡-鹿特丹绿色和数码航运走廊合作协议》，深化港口间合作。
+普拉博沃 Prabowo Subianto
 
-在政治与安全方面，除了延续高层政治对话，新荷双方将探讨深化海事安全及关键海底基础设施保护方面的合作。两国也将通过2023年签署的防务科技谅解备忘录，加强安全与防务科技研发，包括无人水面舰艇（USVs）项目。
-
-此外，双方将在网络安全领域加强能力建设、交流政策及法律监管框架方面的经验，并通过技术交流分享网络威胁资讯。两国也通过新加坡内政科技局（HTX）与荷兰司法与安全部（MOJS）于去年11月签署的谅解备忘录，深化公共安全领域的科技创新合作。
-
-在永续发展方面，新荷两国将依据相关谅解备忘录，加强水资源管理与海岸防护合作，并就碳捕集、利用与封存（CCUS）技术，以及氢（hydrogen）和氨（ammonia）等替代燃料的开发展开知识交流，协助实现2050年净零排放目标。
-
-两国也将探讨永续航空燃料的政策与技术交流，推动国际航空业脱碳。
-
-標籤：荷兰、Netherlands、黄循财、Lawrence Wong
+標籤：印度尼西亚、Indonesia、普拉博沃、普拉博沃 Prabowo Subianto
 
 
 ---
@@ -810,7 +844,7 @@ ACRES野生动物救援与康复经理林倩俪（Karina Lim）表示，这只�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/web_4.png?w=800&ssl=1&quality=75" alt="马国茶餐室选择恢复现金交易。（图：星洲日报）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fweb_4.png%3Fitok%3DfO9BpJJe&q=75" alt="马国茶餐室选择恢复现金交易。（图：星洲日报）"></div>
 
 马国茶餐室选择恢复现金交易。（图：星洲日报）
 
@@ -846,7 +880,7 @@ ACRES野生动物救援与康复经理林倩俪（Karina Lim）表示，这只�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/image-5bf7d386.jpg?w=800&ssl=1&quality=75" alt="峇淡中心国际渡轮码头。（图：安塔拉通讯社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fimage-5bf7d386.jpg%3Fitok%3D3GKrHFkb&q=75" alt="峇淡中心国际渡轮码头。（图：安塔拉通讯社）"></div>
 
 峇淡中心国际渡轮码头。（图：安塔拉通讯社）
 
@@ -884,7 +918,7 @@ ACRES野生动物救援与康复经理林倩俪（Karina Lim）表示，这只�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/09/whatsapp-image-2026-11-09-at-10.21.25-pm.jpeg?w=800&ssl=1&quality=75" alt="新柔长堤。（图：叶衍娴）"></div><p align="center"><em>新柔长堤。（图：叶衍娴）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F09%2Fwhatsapp-image-2026-11-09-at-10.21.25-pm.jpeg%3Fitok%3Dn_WVtQht&q=75" alt="新柔长堤。（图：叶衍娴）"></div><p align="center"><em>新柔长堤。（图：叶衍娴）</em></p>
 
 万名在新加坡工作的马国人，通过自愿缴纳公积金的方式，持续累积退休储蓄。
 
@@ -914,7 +948,7 @@ ACRES野生动物救援与康复经理林倩俪（Karina Lim）表示，这只�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/27/2025-10-27_15h21_25.png?w=800&ssl=1&quality=75" alt="泰国王太后诗丽吉逝世。（图：法新社）"></div><p align="center"><em>泰国王太后诗丽吉逝世。（图：法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F27%2F2025-10-27_15h21_25.png%3Fitok%3DWhLASisL&q=75" alt="泰国王太后诗丽吉逝世。（图：法新社）"></div><p align="center"><em>泰国王太后诗丽吉逝世。（图：法新社）</em></p>
 
 泰国已故王太后诗丽吉的火葬典礼明天（16日）在曼谷举行，来自15个国家的王室成员和政府高官将出席，包括我国副总理颜金勇。
 
@@ -948,7 +982,7 @@ ACRES野生动物救援与康复经理林倩俪（Karina Lim）表示，这只�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/fdalybinbbnifn3tn5d25p2bpi.jpg?w=800&ssl=1&quality=75" alt="泰国。（图：路透社）"></div><p align="center"><em>泰国。（图：路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Ffdalybinbbnifn3tn5d25p2bpi.jpg%3Fitok%3DYLsScAWB&q=75" alt="泰国。（图：路透社）"></div><p align="center"><em>泰国。（图：路透社）</em></p>
 
 泰国政府批准向外国游客征收450泰铢，约相等于17新元的入境费。
 
@@ -978,7 +1012,7 @@ ACRES野生动物救援与康复经理林倩俪（Karina Lim）表示，这只�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/dcwp3bddnflv5pnno22fkq6mpa.jpg?w=800&ssl=1&quality=75" alt="泰国机场。（图：路透社）"></div><p align="center"><em>泰国机场。（图：路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fdcwp3bddnflv5pnno22fkq6mpa.jpg%3Fitok%3DDOBUmH7n&q=75" alt="泰国机场。（图：路透社）"></div><p align="center"><em>泰国机场。（图：路透社）</em></p>
 
 泰国交通部长披帕表示，泰国必须提升机场设施和服务水平，才能同新加坡竞争航空枢纽的地位。
 
@@ -1014,7 +1048,7 @@ ACRES野生动物救援与康复经理林倩俪（Karina Lim）表示，这只�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/screenshot_2026-12-15_144958.png?w=800&ssl=1&quality=75" alt="印尼警方瓦解涉嫌走私毒品的集团团伙。（图：CNA）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fscreenshot_2026-12-15_144958.png%3Fitok%3D9TJYhd9Q&q=75" alt="印尼警方瓦解涉嫌走私毒品的集团团伙。（图：CNA）"></div>
 
 印尼警方瓦解涉嫌走私毒品的集团团伙。（图：CNA）
 
@@ -1048,7 +1082,7 @@ ACRES野生动物救援与康复经理林倩俪（Karina Lim）表示，这只�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/penang.jpg?w=800&ssl=1&quality=75" alt="母亲陈爱惜为爱儿擦拭棺木时，难掩丧子之痛，泣不成声。（图：中国报）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fpenang.jpg%3Fitok%3DZ02Sv5Rm&q=75" alt="母亲陈爱惜为爱儿擦拭棺木时，难掩丧子之痛，泣不成声。（图：中国报）"></div>
 
 母亲陈爱惜为爱儿擦拭棺木时，难掩丧子之痛，泣不成声。（图：中国报）
 
@@ -1074,83 +1108,71 @@ ACRES野生动物救援与康复经理林倩俪（Karina Lim）表示，这只�
 
 
 ---
-### 好心招待两男子却遭杀害 60岁老翁裸毙云顶酒店浴室
+### 美国失窃卡车内发现15具遗体 警方展开调查
 
-*2026-12-15 13:19｜8world*
+*2026-12-16 09:33｜8world*
 
-摘要：马来西亚云顶高原一名60岁男子上月29日被发现死在酒店浴室，身上有多处伤痕，钱财和手机失踪。
+摘要：加州警方11日在托伦斯市一辆被弃置的失窃U-Haul卡车内发现15具遗体。
 
-家属称，死者生前曾招待两名外籍男子并借出提款卡；两人索取安全码遭拒，疑因钱财纠纷引发命案。
+卡车当时引擎未熄火，车厢内有15个类似临时棺木的殓尸箱，每箱一具遗体。
 
-两名外籍男子14日被控谋杀和共同犯罪，不准保释；案件定本月29日过堂后移交高庭。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/genting.jpg?w=800&ssl=1&quality=75" alt="两名分别来自阿尔及利亚及黎巴嫩的外籍男子，在文冬推事庭被控谋杀罪。（图：中国报）"></div>
-
-两名分别来自阿尔及利亚及黎巴嫩的外籍男子，在文冬推事庭被控谋杀罪。（图：中国报）
-
-马来西亚云顶高原发生一起命案，一名60岁男子好心招待两名外籍男子，请他们吃饭、安排住宿，还借出提款卡供两人取钱，没想到却惨遭杀害。
-
-《中国报》报道，死者是60岁小园主苏金发。他经常前往云顶高原，上个月在那里认识两名外籍男子，分别是31岁的阿尔及利亚籍男子和27岁的黎巴嫩籍男子。
-
-据死者哥哥透露，弟弟案发前曾告诉干女儿，他认识两人仅三天，得知他们刚抵达马来西亚，便心生怜悯，不仅请他们吃饭、替他们租房安排住宿，还借出一张余额超过1000令吉（约311新元）的提款卡，让两人取钱。
-
-两名男子后来向苏金发索取提款卡背面的三位数安全码，但遭到拒绝。家属怀疑，两人可能因此与死者发生纠纷，进而因钱财问题动杀机。
-
-这起命案于上个月29日在云顶高原一家酒店被揭发。酒店人员接获客房水管漏水投诉后前往检查，赫然发现苏金发赤裸倒毙在浴室内，身上有多处伤痕。
-
-75岁的死者哥哥透露，弟弟颈部有明显勒痕，相信生前曾遭人勒颈。弟弟遇害后，身上的钱财和手机也不翼而飞。
-
-两名被告于昨天（14日）早上被押往彭亨州文冬推事庭面控，面对马国刑事法典第302条文（谋杀）及第34条文（共同犯罪）下的控状，罪成可面对死刑。
-
-由于两名被告不谙英语，控状暂未宣读。代表律师要求法庭在下次聆讯时安排阿拉伯语通译员，其中一名被告也获准联系家人。
-
-案件定于本月29日过堂，之后将移交高庭审理。基于案件性质，两名被告不获准保释。
-
-死者哥哥昨天与其他家属到庭旁听，受访时难掩悲愤。
-
-他说，过去经常劝弟弟不要轻易相信陌生人，但弟弟一向热心助人，没想到这次好心为两名外籍男子提供食宿，甚至给予金钱援助，最终却遭遇不测。
-
-他痛斥两人的行为如同禽兽，感叹弟弟的善意竟换来杀身之祸。
-
-標籤：genting highland、马来西亚、华裔男子、谋杀案、外籍
-
-
----
-### 据报黄仁勋承认更多婚外情 涉及至少两名外国女子
-
-*2026-12-16 10:13｜8world*
-
-据报道，晶片巨头英伟达首席执行官黄仁勋承认，外遇对象比之前披露的还多。《纽约时报》引述知情人士的消息说，黄仁勋上星期在众议院情报委员会的闭门听证会上承认，曾同一名在台湾的女子，以及至少另一名外国女子，发生性关系。消息人士说，黄仁勋没有透露她们的身份，以及双方关系维持了多长时间，但黄仁勋给人的印象是，这些关系并未持续很久。报道说，虽然目前没有迹象显示，除了中国女商人黄乐，其他女子同外国情报机构存在联系，但这些关系同样令人担忧，因为企业高管可能因此面临勒索或外部施压的风险。较早前，黄仁勋在参议院银行委员会的公开听证会上承认，曾同黄乐和公司一名下属，发生婚外情。
-
-摘要：据报道，英伟达首席执行官黄仁勋承认婚外情对象比此前披露更多。
-
-《纽约时报》引述消息称，他在美国众议院情报委员会闭门听证会上承认，曾同一名台湾女子及至少另一名外国女子发生性关系。
-
-报道指，目前无迹象显示除中国女商人黄乐外，其他女子同外国情报机构有联系，但相关关系可能带来勒索或外部施压风险。
+法医部门仍在确认死者身份、通知家属并核实死亡证明；警方称暂无迹象显示涉及他杀。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/2026-12-16t015129z_4_lynxnpembf01u_rtroptp_4_nvidia-ceo.jpg?w=800&ssl=1&quality=75" alt="2026年12月10日，英伟达首席执行官黄仁勋在美国华盛顿国会山出席众议院情报委员会闭门听证会后离开。（图：路透社）（图：路透社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F15_bodies_found_in_idling_truck.jpg%3Fitok%3DWW45xyRk&q=75" alt="加州警方在一辆被盗的卡车后厢内发现了15具尸体。（图：法新社）"></div>
 
-2026年12月10日，英伟达首席执行官黄仁勋在美国华盛顿国会山出席众议院情报委员会闭门听证会后离开。（图：路透社）（图：路透社）
+加州警方在一辆被盗的卡车后厢内发现了15具尸体。（图：法新社）
 
-据报道，晶片巨头英伟达首席执行官黄仁勋承认，外遇对象比之前披露的还多。
+美国加利福尼亚州一辆失窃的租用卡车，在引擎未熄火的情况下被弃置在小巷，警方在车厢内发现15具遗体，当局已展开调查。
 
-《纽约时报》引述知情人士的消息说，黄仁勋上星期在众议院情报委员会的闭门听证会上承认，曾同一名在台湾的女子，以及至少另一名外国女子，发生性关系。
+法新社报道，加州警方上星期五（11日）下午接获通报，指洛杉矶以南的托伦斯市（Torrance）一条小巷内，停着一辆被弃置的U-Haul租用搬家卡车。
 
-消息人士说，黄仁勋没有透露她们的身份，以及双方关系维持了多长时间，但黄仁勋给人的印象是，这些关系并未持续很久。
+警员到场后发现，卡车引擎仍在运转，车厢内装有15个类似临时棺木的殓尸箱，每个箱内各有一具遗体。这辆卡车不久前才被报失。
 
-报道说，虽然目前没有迹象显示，除了中国女商人黄乐，其他女子同外国情报机构存在联系，但这些关系同样令人担忧，因为企业高管可能因此面临勒索或外部施压的风险。
+洛杉矶县法医办公室随后将卡车拖走，法医人员昨天（15日）仍在设法确认死者身份。
 
-较早前，黄仁勋在参议院银行委员会的公开听证会上承认，曾同黄乐和公司一名下属，发生婚外情。
+托伦斯警察局星期一（14日）在社交媒体Facebook发文说，警方正与洛杉矶县法医部门密切合作，调查工作仍在进行。
 
-標籤：黄仁勋、Jensen Huang、英伟达、NVIDIA
+法医部门除了设法确认15名死者的身份，也将寻找并通知这些死者的家属，同时核实所有死者的死亡证明。
+
+警方表示，目前没有迹象显示这些死亡事件涉及他杀。
+
+標籤：美国、America、卡车、遗体
+
+
+---
+### 英国连锁超市集团森宝利食品预订网站遭网袭 顾客个资或外泄
+
+*2026-12-16 08:43｜8world*
+
+英国连锁超市集团森宝利（Sainsbury's）的食品预订网站遭到网络攻击，顾客的个人资料可能外泄。森宝利说，客户密码、会员卡资料和银行卡号码并未外泄，订单也不受影响。集团已迅速采取行动，解决问题，客户可继续照常订购和领取食品。近几个星期，全球出现一波网络攻击浪潮，受影响的企业涵盖零售商、银行、航空等多个领域。英国的玛莎百货（Marks & Spencer）去年4月也曾遭到网袭，导致网上销售业务瘫痪，损失约3亿英镑或大约3亿8500万美元的利润。
+
+摘要：英国超市集团森宝利的食品预订网站遭网络攻击，顾客个人资料可能外泄。
+
+森宝利称客户密码、会员卡资料和银行卡号码未外泄，订单也不受影响。
+
+近期全球网络攻击增加，零售、银行和航空等多个行业受波及。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F2026-12-16t002811z_4_lynxnpembe1bf_rtroptp_4_sainsbury-s-outlook-holidayshopping.jpg%3Fitok%3D8tenOtBV&q=75" alt="2024年10月2日，英国科巴姆（Cobham），一位顾客从森宝利（Sainsbury's）超市内的自助扫描与打包手持设备旁走过。（图：路透社）"></div>
+
+2024年10月2日，英国科巴姆（Cobham），一位顾客从森宝利（Sainsbury's）超市内的自助扫描与打包手持设备旁走过。（图：路透社）
+
+英国连锁超市集团森宝利（Sainsbury's）的食品预订网站遭到网络攻击，顾客的个人资料可能外泄。
+
+森宝利说，客户密码、会员卡资料和银行卡号码并未外泄，订单也不受影响。集团已迅速采取行动，解决问题，客户可继续照常订购和领取食品。
+
+近几个星期，全球出现一波网络攻击浪潮，受影响的企业涵盖零售商、银行、航空等多个领域。
+
+英国的玛莎百货（Marks & Spencer）去年4月也曾遭到网袭，导致网上销售业务瘫痪，损失约3亿英镑或大约3亿8500万美元的利润。
+
+標籤：英国、UK、连锁超市、网袭、cyberattack
 
 
 ---
@@ -1167,6 +1189,8 @@ ACRES野生动物救援与康复经理林倩俪（Karina Lim）表示，这只�
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F08%2F25%2F1.png%3Fitok%3D_AY1KZhL&q=75" alt="乌克兰与俄罗斯交换战俘后，获释的叶夫亨和母亲拥抱。（图：路透社）"></div>
 
 乌克兰与俄罗斯交换战俘后，获释的叶夫亨和母亲拥抱。（图：路透社）
 
@@ -1192,7 +1216,7 @@ CNN报道，习近平已抵达会场。
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/download-179737890610070144602091026928482310078634.jpg?w=800&ssl=1&quality=75" alt="2026年12月15日，中国国家主席习近平与美国总统特朗普抵达位于佛罗里达州多拉尔（Doral）的特朗普多拉尔国家高尔夫俱乐部（Trump National Doral Miami），出席2026年二十国集团（G20）领导人峰会闭幕后的双边晚宴。（图：Anna Moneymaker/Getty Images/法新社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fdownload-179737890610070144602091026928482310078634.jpg%3Fitok%3DdwsNQ_0i&q=75" alt="2026年12月15日，中国国家主席习近平与美国总统特朗普抵达位于佛罗里达州多拉尔（Doral）的特朗普多拉尔国家高尔夫俱乐部（Trump National Doral Miami），出席2026年二十国集团（G20）领导人峰会闭幕后的双边晚宴。（图：Anna Moneymaker/Getty Images/法新社）"></div>
 
 2026年12月15日，中国国家主席习近平与美国总统特朗普抵达位于佛罗里达州多拉尔（Doral）的特朗普多拉尔国家高尔夫俱乐部（Trump National Doral Miami），出席2026年二十国集团（G20）领导人峰会闭幕后的双边晚宴。（图：Anna Moneymaker/Getty Images/法新社）
 
@@ -1220,7 +1244,7 @@ CNN报道，习近平已抵达会场。
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/download-1797378346859171732676249297784402026-12-15t220714z_2004121093_rc2m8pazp76e_rtrmadp_5_g20-summit.jpg?w=800&ssl=1&quality=75" alt="2026年12月15日，美国总统特朗普在佛罗里达州迈阿密多拉尔特朗普国家高尔夫俱乐部举行的二十国集团（G20）峰会期间召开记者会。（图：路透社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fdownload-1797378346859171732676249297784402026-12-15t220714z_2004121093_rc2m8pazp76e_rtrmadp_5_g20-summit.jpg%3Fitok%3DFUKj4KHM&q=75" alt="2026年12月15日，美国总统特朗普在佛罗里达州迈阿密多拉尔特朗普国家高尔夫俱乐部举行的二十国集团（G20）峰会期间召开记者会。（图：路透社）"></div>
 
 2026年12月15日，美国总统特朗普在佛罗里达州迈阿密多拉尔特朗普国家高尔夫俱乐部举行的二十国集团（G20）峰会期间召开记者会。（图：路透社）
 
@@ -1254,7 +1278,7 @@ CNN报道，习近平已抵达会场。
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/download-1797378022743150202730561802986622026-12-15t224818z_1746057067_rc2f8pad3uu9_rtrmadp_5_g20-summit.jpg?w=800&ssl=1&quality=75" alt="美国总统特朗普在佛罗里达州迈阿密多拉尔特朗普国家高尔夫俱乐部举行的二十国集团（G20）峰会期间召开记者会。（图：路透社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fdownload-1797378022743150202730561802986622026-12-15t224818z_1746057067_rc2f8pad3uu9_rtrmadp_5_g20-summit.jpg%3Fitok%3Dj7AOnx0_&q=75" alt="美国总统特朗普在佛罗里达州迈阿密多拉尔特朗普国家高尔夫俱乐部举行的二十国集团（G20）峰会期间召开记者会。（图：路透社）"></div>
 
 美国总统特朗普在佛罗里达州迈阿密多拉尔特朗普国家高尔夫俱乐部举行的二十国集团（G20）峰会期间召开记者会。（图：路透社）
 
@@ -1286,7 +1310,7 @@ CNN报道，习近平已抵达会场。
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/2026-12-15t225038z_3_lynxnpembe1kf_rtroptp_4_g20-summit.jpg?w=800&ssl=1&quality=75" alt="2026年12月14日，墨西哥总统辛鲍姆和巴西总统卢拉在美国佛罗里达州举行的二十国集团（G20）峰会上出席全体会议。（图：路透社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F2026-12-15t225038z_3_lynxnpembe1kf_rtroptp_4_g20-summit.jpg%3Fitok%3D5p7VoPTn&q=75" alt="2026年12月14日，墨西哥总统辛鲍姆和巴西总统卢拉在美国佛罗里达州举行的二十国集团（G20）峰会上出席全体会议。（图：路透社）"></div>
 
 2026年12月14日，墨西哥总统辛鲍姆和巴西总统卢拉在美国佛罗里达州举行的二十国集团（G20）峰会上出席全体会议。（图：路透社）
 
@@ -1310,7 +1334,7 @@ CNN报道，习近平已抵达会场。
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/2026-12-15t142240z_2_lynxnpembe1c9_rtroptp_4_india-eu-investment-treaty.jpg?w=800&ssl=1&quality=75" alt="比利时布鲁塞尔，欧洲理事会主席安东尼奥·科斯塔（Antonio Costa）办公室内的印度和欧盟旗帜。（图：路透社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F2026-12-15t142240z_2_lynxnpembe1c9_rtroptp_4_india-eu-investment-treaty.jpg%3Fitok%3DUHleXQA7&q=75" alt="比利时布鲁塞尔，欧洲理事会主席安东尼奥·科斯塔（Antonio Costa）办公室内的印度和欧盟旗帜。（图：路透社）"></div>
 
 比利时布鲁塞尔，欧洲理事会主席安东尼奥·科斯塔（Antonio Costa）办公室内的印度和欧盟旗帜。（图：路透社）
 
@@ -1344,7 +1368,7 @@ CNN报道，习近平已抵达会场。
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/download-17973760504731339445949834339442026-12-15t093943z_1355356931_rc298pardu4g_rtrmadp_5_g20-summit-lavrov-us.jpg?w=800&ssl=1&quality=75" alt="拉夫罗夫在晚宴上同美国国务卿卢比奥和电动车制造商特斯拉首席执行官马斯克等人谈笑风生。（图：路透社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fdownload-17973760504731339445949834339442026-12-15t093943z_1355356931_rc298pardu4g_rtrmadp_5_g20-summit-lavrov-us.jpg%3Fitok%3DueyPHKnH&q=75" alt="拉夫罗夫在晚宴上同美国国务卿卢比奥和电动车制造商特斯拉首席执行官马斯克等人谈笑风生。（图：路透社）"></div>
 
 拉夫罗夫在晚宴上同美国国务卿卢比奥和电动车制造商特斯拉首席执行官马斯克等人谈笑风生。（图：路透社）
 
@@ -1362,30 +1386,6 @@ CNN报道，习近平已抵达会场。
 
 
 ---
-### 沙特宣布主办2030年二十国集团峰会
-
-*2026-12-16 07:09｜8world*
-
-摘要：沙特阿拉伯宣布将主办2030年二十国集团峰会。
-
-峰会将成为沙特王储穆罕默德“2030愿景”改革计划的收官之作。
-
-“2030愿景”旨在通过旅游、工业、科技和娱乐等投资，减少对石油依赖并提升国际角色。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/2026-12-15t220535z_1_lynxnpembe264_rtroptp_4_g20-summit.jpg?w=800&ssl=1&quality=75" alt="2026年12月14日，沙特阿拉伯王储穆罕默德在首都利雅得通过视频连线，向二十国集团（G20）峰会发表讲话。（图：路透社）"></div>
-
-2026年12月14日，沙特阿拉伯王储穆罕默德在首都利雅得通过视频连线，向二十国集团（G20）峰会发表讲话。（图：路透社）
-
-沙特阿拉伯宣布，将主办2030年的二十国集团峰会。届时，峰会将成为沙特王储穆罕默德在2016年提出的“2030愿景”改革计划的收官之作。在改革计划下，沙特将通过旅游、工业、科技、娱乐等领域的投资，减少对石油的依赖，并重塑经济结构，同时提升沙特在国际舞台上的角色。
-
-標籤：沙特阿拉伯、Saudi Arabia、二十国集团峰会、G20 Summit
-
-
----
 ### 港金所拟在荃湾设500吨黄金仓库 倡北都设黄金产业园区
 
 *2026-12-15 19:10｜8world*
@@ -1400,7 +1400,7 @@ CNN报道，习近平已抵达会场。
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/p2iq6wu73rp2dnq6wrc2bg6gxe.jpg?w=800&ssl=1&quality=75" alt="示意图。（图：路透社）"></div><p align="center"><em>示意图。（图：路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fp2iq6wu73rp2dnq6wrc2bg6gxe.jpg%3Fitok%3DLWbvKeLS&q=75" alt="示意图。（图：路透社）"></div><p align="center"><em>示意图。（图：路透社）</em></p>
 
 香港黄金交易所计划在荃湾设立容量达500吨的黄金仓库，并建议政府在北部都会区发展黄金产业园区，提升竞争力。
 
@@ -1430,7 +1430,7 @@ CNN报道，习近平已抵达会场。
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/web_2.png?w=800&ssl=1&quality=75" alt="上海副市长卢山及其他中国大陆官员罕见访问台湾。（图：法新社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fweb_2.png%3Fitok%3DlOBc7tRH&q=75" alt="上海副市长卢山及其他中国大陆官员罕见访问台湾。（图：法新社）"></div>
 
 上海副市长卢山及其他中国大陆官员罕见访问台湾。（图：法新社）
 
@@ -1478,7 +1478,7 @@ CNN报道，习近平已抵达会场。
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/image-3c77fe7e.jpg?w=800&ssl=1&quality=75" alt="台湾国民党党主席郑丽文。（图：TVBS新闻）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fimage-3c77fe7e.jpg%3Fitok%3DrsHIx0Xx&q=75" alt="台湾国民党党主席郑丽文。（图：TVBS新闻）"></div>
 
 台湾国民党党主席郑丽文。（图：TVBS新闻）
 
@@ -1512,7 +1512,7 @@ CNN报道，习近平已抵达会场。
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/screenshot_2026-12-15_144225.png?w=800&ssl=1&quality=75" alt="被判谋杀罪成、终身监禁的蔡天凤前家翁邝球（中）不服裁决，已提出上诉。（图：星岛头条）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fscreenshot_2026-12-15_144225.png%3Fitok%3Dc3NEQhaT&q=75" alt="被判谋杀罪成、终身监禁的蔡天凤前家翁邝球（中）不服裁决，已提出上诉。（图：星岛头条）"></div>
 
 被判谋杀罪成、终身监禁的蔡天凤前家翁邝球（中）不服裁决，已提出上诉。（图：星岛头条）
 
@@ -1544,7 +1544,7 @@ CNN报道，习近平已抵达会场。
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/yellow_syringe_and_play_button_centered.png?w=800&ssl=1&quality=75" alt="中国一名体重不到50公斤的女子向朋友购买 “减肥针“，自行加倍剂量注射。（图：潇湘晨报）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fyellow_syringe_and_play_button_centered.png%3Fitok%3DtAFwZsnv&q=75" alt="中国一名体重不到50公斤的女子向朋友购买 “减肥针“，自行加倍剂量注射。（图：潇湘晨报）"></div>
 
 中国一名体重不到50公斤的女子向朋友购买 “减肥针“，自行加倍剂量注射。（图：潇湘晨报）
 
@@ -1616,7 +1616,7 @@ CNN报道，习近平已抵达会场。
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/1412hk.jpeg?w=800&ssl=1&quality=75" alt="爆炸发生后，工厦严重受损，其中一名女伤者被送院抢救。（图：香港01）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F1412hk.jpeg%3Fitok%3DnegbyaaH&q=75" alt="爆炸发生后，工厦严重受损，其中一名女伤者被送院抢救。（图：香港01）"></div>
 
 爆炸发生后，工厦严重受损，其中一名女伤者被送院抢救。（图：香港01）
 
@@ -1640,7 +1640,7 @@ CNN报道，习近平已抵达会场。
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/1c886d13-1224-443c-beef-d688ee916b48.png?w=800&ssl=1&quality=75" alt="（示意图：iStock)"></div><p align="center"><em>（示意图：iStock)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F1c886d13-1224-443c-beef-d688ee916b48.png%3Fitok%3DHKRY5r2x&q=75" alt="（示意图：iStock)"></div><p align="center"><em>（示意图：iStock)</em></p>
 
 中国一名男子年轻时入狱，出狱后与妻子离婚，三十多年来未抚养子女，如今中风瘫痪，起诉三名子女要求支付赡养费，法院最终判每人每月支付800元人民币（约148新元）。
 
@@ -1672,7 +1672,7 @@ CNN报道，习近平已抵达会场。
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/image_20261214171315_306_2.jpg?w=800&ssl=1&quality=75" alt="中国富裕消费者已逐渐减少购买欧洲奢侈品牌。（图：iStock）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fimage_20261214171315_306_2.jpg%3Fitok%3DJMrrzWDc&q=75" alt="中国富裕消费者已逐渐减少购买欧洲奢侈品牌。（图：iStock）"></div>
 
 中国富裕消费者已逐渐减少购买欧洲奢侈品牌。（图：iStock）
 
@@ -1718,7 +1718,7 @@ CNN报道，习近平已抵达会场。
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/image-c2a760df.jpg?w=800&ssl=1&quality=75" alt="日本安斯泰来制药公司。（图：朝日新闻）"></div><p align="center"><em>日本安斯泰来制药公司。（图：朝日新闻）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fimage-c2a760df.jpg%3Fitok%3D6Po8x74c&q=75" alt="日本安斯泰来制药公司。（图：朝日新闻）"></div><p align="center"><em>日本安斯泰来制药公司。（图：朝日新闻）</em></p>
 
 中国释放一名被指在当地从事间谍活动的日本公民。
 
@@ -1748,7 +1748,7 @@ CNN报道，习近平已抵达会场。
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/china.jpg?w=800&ssl=1&quality=75" alt="东莞市东部中心医院开具的诊断证明显示，张女士患有急性肠炎和急性胃炎。（图：潇湘晨报）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fchina.jpg%3Fitok%3Dfod2Ja8E&q=75" alt="东莞市东部中心医院开具的诊断证明显示，张女士患有急性肠炎和急性胃炎。（图：潇湘晨报）"></div>
 
 东莞市东部中心医院开具的诊断证明显示，张女士患有急性肠炎和急性胃炎。（图：潇湘晨报）
 
@@ -1782,20 +1782,58 @@ CNN报道，习近平已抵达会场。
 
 
 ---
-### 中国甘肃5.8级地震死亡人数增至61人
+### 英伟达股价报119.18美元 较历史高峰跌逾半
 
-*2026-12-14 13:18｜8world*
+*2026-12-16 09:18｜8world*
 
-摘要：中国甘肃14日清晨发生5.8级地震，死亡人数增至61人。
+摘要：英伟达股价15日收报119.18美元，已较10月初高点累计下跌逾半，市值缩水近2万9000亿美元。
 
-死者中59人来自甘肃、2人来自宁夏；甘肃另有116人受伤，搜救仍在持续。
+跌势发生在首席执行官黄仁勋卷入婚外情和疑似间谍风波后，他将面对新一轮国会听证会。
 
-震中位于白银市会宁县，震源深度约10公里；习近平要求全力搜救和救治伤员。
+《纽约时报》称黄仁勋在闭门听证会承认与更多外籍女子有染；路透社称暂无法证实，分析师认为他续任可能性降低。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-中国甘肃省发生5.8级地震，死亡人数增加到61人。其中59人来自甘肃；两人来自宁夏。此外，甘肃有116人在地震中受伤。搜救工作仍在持续。《新华社》报道，中国地震台网测定，地震发生在清晨（14日）5点13分左右，震中位于白银市会宁县，震源深度约为10公里，属于浅层地震。正在美国出席二十集团领导人峰会的国家主席习近平在地震发生后立即发出指示，要求各方全力做好人员搜救、伤员救治等工作，最大限度减少人员伤亡。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F02%2F2026-11-30t120005z_1481051699_rc2guoay3swr_rtrmadp_3_nvidia-ceo-compliance.jpg%3Fitok%3DW0ODCY3s&q=75" alt="美国科技公司英伟达。（图：路透社）"></div><p align="center"><em>美国科技公司英伟达。（图：路透社）</em></p>
 
-標籤：中国、甘肃、China、earthquake、地震
+自首席执行官黄仁勋卷入婚外情和疑似间谍风波以来，晶片巨头英伟达的股价已从历史高峰，累计下跌超过一半。
+
+华尔街股市昨天（15日）闭市时，英伟达股价报119.18美元，已不足10月初达到的高峰的一半，市值累计缩水了近2万9000亿美元。
+
+《纽约时报》引述知情人士的消息说，黄仁勋在上一轮的闭门听证会上承认，同更多外籍女子有染，其中包括一名台湾人。不过，《路透社》报道，目前还无法证实这个消息。
+
+有分析师认为，黄仁勋继续担任英伟达首席执行官的可能性正日益降低。
+
+標籤：英伟达、NVIDIA、股价、shares
+
+
+---
+### 国际原油价格滑落 创四个月新低
+
+*2026-12-16 06:54｜8world*
+
+国际原油价格滑落近2%，创下四个月来的新低。在欧美隔夜市场，伦敦布伦特原油期货每桶跌1.61美元，报83.17美元；美国西得克萨斯州中质原油期货跌1.44美元，报76.08美元。交易员说，市场对经济增长放缓和能源需求下降的担忧，抵消了中东航运面临的威胁，导致油价下跌。
+
+摘要：国际原油价格滑落近2%，创4个月新低。
+
+欧美隔夜市场，布伦特原油期货报每桶83.17美元；美国西得州中质原油期货报76.08美元。
+
+交易员指，市场对经济放缓和能源需求下降的担忧，抵消中东航运威胁影响。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F30%2Fscreenshot_2026-10-30_111010.png%3Fitok%3Dcv_DcTS-&q=75" alt="欧洲11个国家承诺释放石油储备。（图：美联社）"></div>
+
+欧洲11个国家承诺释放石油储备。（图：美联社）
+
+国际原油价格滑落近2%，创下四个月来的新低。
+
+在欧美隔夜市场，伦敦布伦特原油期货每桶跌1.61美元，报83.17美元；美国西得克萨斯州中质原油期货跌1.44美元，报76.08美元。
+
+交易员说，市场对经济增长放缓和能源需求下降的担忧，抵消了中东航运面临的威胁，导致油价下跌。
+
+標籤：油价、原油价格、oil prices

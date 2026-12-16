@@ -2,7 +2,7 @@
 
 *2026-12-15 17:38｜更新：2026-12-15 17:46｜曾以寧*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261215/2000x1464_wmky_94072142120209_202612110050000000.jpg?w=1200&ssl=1&quality=75" alt="立法院國民黨團及民眾黨團15日通過立法院會議程草案，擬邀行政院長卓榮泰（圖）及中選會主委游盈隆針對九合一選舉選務缺失進行專案報告。（中央社檔案照片）"></div><p align="center"><em>立法院國民黨團及民眾黨團15日通過立法院會議程草案，擬邀行政院長卓榮泰（圖）及中選會主委游盈隆針對九合一選舉選務缺失進行專案報告。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261215%2F2000x1464_wmky_94072142120209_202612110050000000.jpg&q=75" alt="立法院國民黨團及民眾黨團15日通過立法院會議程草案，擬邀行政院長卓榮泰（圖）及中選會主委游盈隆針對九合一選舉選務缺失進行專案報告。（中央社檔案照片）"></div><p align="center"><em>立法院國民黨團及民眾黨團15日通過立法院會議程草案，擬邀行政院長卓榮泰（圖）及中選會主委游盈隆針對九合一選舉選務缺失進行專案報告。（中央社檔案照片）</em></p>
 
 （中央社記者 曾以寧 台北15日電）藍白今天在立法院程序委員會，以人數優勢表決通過民眾黨團所提的18日、22日立法院會議程草案，擬邀請行政院長卓榮泰、中選會主委游盈隆針對九合一選舉選務缺失進行專案報告。
 
@@ -20,17 +20,17 @@
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：蘇巧慧、游盈隆、卓榮泰、立法院、民眾黨、中選會、九合一選舉
 
@@ -54,17 +54,17 @@
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：介選、卓榮泰、立法院、中國、九合一大選
 
@@ -74,7 +74,7 @@
 
 *2026-12-14 17:46｜更新：2026-12-14 20:48｜李先鳳*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261214/1200x900_wmky_275122540527_0.jpg?w=1200&ssl=1&quality=75" alt="花蓮縣長選舉驗票完成重新計票，經花蓮地院合議庭確認所有資料後，14日公布重新計票結果，張峻（右）獲有效票6萬2548票，游淑貞（左）獲有效票6萬2786票，以238票差距勝出。（中央社檔案照片）"></div><p align="center"><em>花蓮縣長選舉驗票完成重新計票，經花蓮地院合議庭確認所有資料後，14日公布重新計票結果，張峻（右）獲有效票6萬2548票，游淑貞（左）獲有效票6萬2786票，以238票差距勝出。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261214%2F1200x900_wmky_275122540527_0.jpg&q=75" alt="花蓮縣長選舉驗票完成重新計票，經花蓮地院合議庭確認所有資料後，14日公布重新計票結果，張峻（右）獲有效票6萬2548票，游淑貞（左）獲有效票6萬2786票，以238票差距勝出。（中央社檔案照片）"></div><p align="center"><em>花蓮縣長選舉驗票完成重新計票，經花蓮地院合議庭確認所有資料後，14日公布重新計票結果，張峻（右）獲有效票6萬2548票，游淑貞（左）獲有效票6萬2786票，以238票差距勝出。（中央社檔案照片）</em></p>
 
 （中央社記者 李先鳳 花蓮縣14日電）花蓮縣長選舉驗票歷經6個工作天，11日完成全部344個投開票所重新計票，經花蓮地院合議庭確認所有資料後，今天公布重新計票結果，張峻獲有效票6萬2548票，游淑貞獲有效票6萬2786票，以238票差距勝出。
 
@@ -86,23 +86,23 @@
 
 花蓮地院表示，將依公職人員選舉罷免法第69條第1項、法院辦理公職人員選舉罷免法第69條重新計票事件參考要點第10點規定，以公文通知主管選舉委員會，並副知聲請人及同選區其他候選人。（編輯：張雅淨）1151214
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261214/1200x900_wmky_0_C20261214000095.jpg?w=1200&ssl=1&quality=75" alt="花蓮縣長選舉驗票，經花蓮地院合議庭確認所有資料後，14日公布重新計票結果，無黨籍張峻獲有效票6萬2548票；國民黨籍游淑貞獲有效票6萬2786票。圖為投開票當晚各鄉鎮選票彌封送至縣選委會。中央社記者李先鳳攝 115年12月14日"></div><p align="center"><em>花蓮縣長選舉驗票，經花蓮地院合議庭確認所有資料後，14日公布重新計票結果，無黨籍張峻獲有效票6萬2548票；國民黨籍游淑貞獲有效票6萬2786票。圖為投開票當晚各鄉鎮選票彌封送至縣選委會。中央社記者李先鳳攝 115年12月14日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261214%2F1200x900_wmky_0_C20261214000095.jpg&q=75" alt="花蓮縣長選舉驗票，經花蓮地院合議庭確認所有資料後，14日公布重新計票結果，無黨籍張峻獲有效票6萬2548票；國民黨籍游淑貞獲有效票6萬2786票。圖為投開票當晚各鄉鎮選票彌封送至縣選委會。中央社記者李先鳳攝 115年12月14日"></div><p align="center"><em>花蓮縣長選舉驗票，經花蓮地院合議庭確認所有資料後，14日公布重新計票結果，無黨籍張峻獲有效票6萬2548票；國民黨籍游淑貞獲有效票6萬2786票。圖為投開票當晚各鄉鎮選票彌封送至縣選委會。中央社記者李先鳳攝 115年12月14日</em></p>
 
 ---
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：花蓮縣長選舉、張峻、游淑貞
 
@@ -112,7 +112,7 @@
 
 *2026-12-14 11:02｜更新：2026-12-14 11:27｜謝怡璇*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20220705/1920x1280_89994884073.jpg?w=1200&ssl=1&quality=75" alt="示意圖。（圖取自pixabay圖庫）"></div><p align="center"><em>示意圖。（圖取自pixabay圖庫）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20220705%2F1920x1280_89994884073.jpg&q=75" alt="示意圖。（圖取自pixabay圖庫）"></div><p align="center"><em>示意圖。（圖取自pixabay圖庫）</em></p>
 
 （中央社記者溫貴香、 謝怡璇 台北14日電）九合一選舉落幕，國安官員表示，境外訊息操弄未歇，從選前鋪陳「做票」說法削弱選舉正當性，到選後透過假帳號發布不實罷免連署書、炒作對立，形成「境外造假、境內成真」模式，持續打擊選舉公信力。
 
@@ -132,17 +132,17 @@
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：罷免、索羅斯、蔣萬安、微博、俄羅斯、中國、九合一選舉
 
@@ -152,7 +152,7 @@
 
 *2026-12-13 22:03｜更新：2026-12-13 22:18｜楊堯茹*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/1350x900_wmky_0_C20261213000154.jpg?w=1200&ssl=1&quality=75" alt="九合一選舉落幕，兼任民進黨主席的總統賴清德（中）13日在台北圓山大飯店設宴，餐敘後，率落選戰將與民眾擊掌互動。中央社記者徐肇昌攝 115年12月13日"></div><p align="center"><em>九合一選舉落幕，兼任民進黨主席的總統賴清德（中）13日在台北圓山大飯店設宴，餐敘後，率落選戰將與民眾擊掌互動。中央社記者徐肇昌攝 115年12月13日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F1350x900_wmky_0_C20261213000154.jpg&q=75" alt="九合一選舉落幕，兼任民進黨主席的總統賴清德（中）13日在台北圓山大飯店設宴，餐敘後，率落選戰將與民眾擊掌互動。中央社記者徐肇昌攝 115年12月13日"></div><p align="center"><em>九合一選舉落幕，兼任民進黨主席的總統賴清德（中）13日在台北圓山大飯店設宴，餐敘後，率落選戰將與民眾擊掌互動。中央社記者徐肇昌攝 115年12月13日</em></p>
 
 （中央社記者 楊堯茹 台北13日電）九合一選舉落幕，兼任民進黨主席的總統賴清德今天宴請落選戰將，參選宜蘭市長的韓瑩在餐敘後轉述，賴總統提出3大方向，首先是持續深耕地方，其次是與小水滴保持合作，最後是黨中央將與地方黨部協調力求席次最大化，並勉勵選將找到戰鬥位置。
 
@@ -160,9 +160,9 @@
 
 此次共邀請21位選將，其中19人出席、2人請假，時間長達3個半小時。餐敘結束後，賴清德在飯店大廳向等候許久的民眾逐一致意，參選台北市長的立委沈伯洋受到民眾包圍要求合影。
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/1350x900_wmky_0_C20261213000158.jpg?w=1200&ssl=1&quality=75" alt="九合一選舉落幕，兼任民進黨主席的總統賴清德13日在台北圓山大飯店宴請落選戰將，立委沈伯洋（後左4）、陳瑩（後左3）等人會後與民眾擊掌互動。中央社記者徐肇昌攝 115年12月13日"></div><p align="center"><em>九合一選舉落幕，兼任民進黨主席的總統賴清德13日在台北圓山大飯店宴請落選戰將，立委沈伯洋（後左4）、陳瑩（後左3）等人會後與民眾擊掌互動。中央社記者徐肇昌攝 115年12月13日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F1350x900_wmky_0_C20261213000158.jpg&q=75" alt="九合一選舉落幕，兼任民進黨主席的總統賴清德13日在台北圓山大飯店宴請落選戰將，立委沈伯洋（後左4）、陳瑩（後左3）等人會後與民眾擊掌互動。中央社記者徐肇昌攝 115年12月13日"></div><p align="center"><em>九合一選舉落幕，兼任民進黨主席的總統賴清德13日在台北圓山大飯店宴請落選戰將，立委沈伯洋（後左4）、陳瑩（後左3）等人會後與民眾擊掌互動。中央社記者徐肇昌攝 115年12月13日</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/1200x900_wmky_0_C20261213000156.jpg?w=1200&ssl=1&quality=75" alt="九合一選舉落幕，兼任民進黨主席的總統賴清德（前右）13日在台北圓山大飯店餐敘後，率未能當選的縣市長與鄉鎮市長等候選人在大廳與民眾互動。中央社記者徐肇昌攝 115年12月13日"></div><p align="center"><em>九合一選舉落幕，兼任民進黨主席的總統賴清德（前右）13日在台北圓山大飯店餐敘後，率未能當選的縣市長與鄉鎮市長等候選人在大廳與民眾互動。中央社記者徐肇昌攝 115年12月13日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F1200x900_wmky_0_C20261213000156.jpg&q=75" alt="九合一選舉落幕，兼任民進黨主席的總統賴清德（前右）13日在台北圓山大飯店餐敘後，率未能當選的縣市長與鄉鎮市長等候選人在大廳與民眾互動。中央社記者徐肇昌攝 115年12月13日"></div><p align="center"><em>九合一選舉落幕，兼任民進黨主席的總統賴清德（前右）13日在台北圓山大飯店餐敘後，率未能當選的縣市長與鄉鎮市長等候選人在大廳與民眾互動。中央社記者徐肇昌攝 115年12月13日</em></p>
 
 民進黨前發言人韓瑩在餐敘後接受聯訪指出，賴清德邀請多位鄉鎮市長選舉得票第2名選將，期許繼續在地方深耕，希望從第2名變成第1名，而各選將也輪流提出非常多建議。
 
@@ -172,25 +172,25 @@
 
 被問及餐敘時間較長，沈伯洋說，主要是這次真的是暢所欲言，各選將針對在各自地區遇到的困境與成功之處有諸多分享；今天很高興的是，賴清德勉勵無論如何都要持續深耕地方，就各地進行微調與資源分配，這是接下來的重要課題。（編輯：林克倫、林興盟）1151213
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/1350x900_wmky_0_C20261213000157.jpg?w=1200&ssl=1&quality=75" alt="九合一選舉落幕，兼任民進黨主席的總統賴清德13日傍晚在台北圓山大飯店宴請落選戰將，宴席結束後，參選宜蘭市長的韓瑩（前左3）等人向媒體轉述晚宴情形。中央社記者徐肇昌攝 115年12月13日"></div><p align="center"><em>九合一選舉落幕，兼任民進黨主席的總統賴清德13日傍晚在台北圓山大飯店宴請落選戰將，宴席結束後，參選宜蘭市長的韓瑩（前左3）等人向媒體轉述晚宴情形。中央社記者徐肇昌攝 115年12月13日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F1350x900_wmky_0_C20261213000157.jpg&q=75" alt="九合一選舉落幕，兼任民進黨主席的總統賴清德13日傍晚在台北圓山大飯店宴請落選戰將，宴席結束後，參選宜蘭市長的韓瑩（前左3）等人向媒體轉述晚宴情形。中央社記者徐肇昌攝 115年12月13日"></div><p align="center"><em>九合一選舉落幕，兼任民進黨主席的總統賴清德13日傍晚在台北圓山大飯店宴請落選戰將，宴席結束後，參選宜蘭市長的韓瑩（前左3）等人向媒體轉述晚宴情形。中央社記者徐肇昌攝 115年12月13日</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/1200x900_wmkn_0_C20261213000162.jpg?w=1200&ssl=1&quality=75" alt="九合一選舉落幕，兼任民進黨主席的總統賴清德13日宴請縣市長與鄉鎮市長落選人，共邀請21位選將，其中19人出席、2人請假。圖為餐敘現場。（民進黨提供）中央社記者楊堯茹傳真 115年12月13日"></div><p align="center"><em>九合一選舉落幕，兼任民進黨主席的總統賴清德13日宴請縣市長與鄉鎮市長落選人，共邀請21位選將，其中19人出席、2人請假。圖為餐敘現場。（民進黨提供）中央社記者楊堯茹傳真 115年12月13日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F1200x900_wmkn_0_C20261213000162.jpg&q=75" alt="九合一選舉落幕，兼任民進黨主席的總統賴清德13日宴請縣市長與鄉鎮市長落選人，共邀請21位選將，其中19人出席、2人請假。圖為餐敘現場。（民進黨提供）中央社記者楊堯茹傳真 115年12月13日"></div><p align="center"><em>九合一選舉落幕，兼任民進黨主席的總統賴清德13日宴請縣市長與鄉鎮市長落選人，共邀請21位選將，其中19人出席、2人請假。圖為餐敘現場。（民進黨提供）中央社記者楊堯茹傳真 115年12月13日</em></p>
 
 ---
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：韓瑩、蕭美琴、潘孟安、卓榮泰、沈伯洋、民進黨、賴清德、九合一選舉
 
@@ -200,7 +200,7 @@
 
 *2026-12-13 18:38｜更新：2026-12-13 18:51｜楊堯茹*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/1350x900_wmky_0_C20261213000126.jpg?w=1200&ssl=1&quality=75" alt="九合一選舉落幕，兼任民進黨主席的總統賴清德（前左）13日下午在台北圓山大飯店邀集未能當選的縣市長及鄉鎮市長候選人餐敘，抵達時向媒體揮手致意。中央社記者徐肇昌攝 115年12月13日"></div><p align="center"><em>九合一選舉落幕，兼任民進黨主席的總統賴清德（前左）13日下午在台北圓山大飯店邀集未能當選的縣市長及鄉鎮市長候選人餐敘，抵達時向媒體揮手致意。中央社記者徐肇昌攝 115年12月13日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F1350x900_wmky_0_C20261213000126.jpg&q=75" alt="九合一選舉落幕，兼任民進黨主席的總統賴清德（前左）13日下午在台北圓山大飯店邀集未能當選的縣市長及鄉鎮市長候選人餐敘，抵達時向媒體揮手致意。中央社記者徐肇昌攝 115年12月13日"></div><p align="center"><em>九合一選舉落幕，兼任民進黨主席的總統賴清德（前左）13日下午在台北圓山大飯店邀集未能當選的縣市長及鄉鎮市長候選人餐敘，抵達時向媒體揮手致意。中央社記者徐肇昌攝 115年12月13日</em></p>
 
 （中央社記者 楊堯茹 台北13日電）九合一選舉落幕，兼任民進黨主席的總統賴清德今天宴請落選戰將。賴清德在餐敘前表示，民進黨在各縣市找到跨黨派優秀人才投入選戰，從結果看，此策略受到支持，但仍有遺珠之憾，期許落選者持續在地方深耕、經營，黨中央會協助。
 
@@ -220,27 +220,27 @@
 
 被問及參選新北市長的立委蘇巧慧今天請假，沈伯洋表示，應該是有行程上的安排，所以沒有出席。（編輯：林克倫、林興盟）1151213
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/1350x900_wmky_0_C20261213000110.jpg?w=1200&ssl=1&quality=75" alt="兼任民進黨主席的總統賴清德13日在台北圓山大飯店宴請民進黨籍落選縣市參選人，立委沈伯洋（前左立者）會前接受媒體聯訪，回應時事。中央社記者徐肇昌攝 115年12月13日"></div><p align="center"><em>兼任民進黨主席的總統賴清德13日在台北圓山大飯店宴請民進黨籍落選縣市參選人，立委沈伯洋（前左立者）會前接受媒體聯訪，回應時事。中央社記者徐肇昌攝 115年12月13日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F1350x900_wmky_0_C20261213000110.jpg&q=75" alt="兼任民進黨主席的總統賴清德13日在台北圓山大飯店宴請民進黨籍落選縣市參選人，立委沈伯洋（前左立者）會前接受媒體聯訪，回應時事。中央社記者徐肇昌攝 115年12月13日"></div><p align="center"><em>兼任民進黨主席的總統賴清德13日在台北圓山大飯店宴請民進黨籍落選縣市參選人，立委沈伯洋（前左立者）會前接受媒體聯訪，回應時事。中央社記者徐肇昌攝 115年12月13日</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/1200x900_wmky_0_C20261213000127.jpg?w=1200&ssl=1&quality=75" alt="兼任民進黨主席的總統賴清德13日在台北圓山大飯店宴請未能當選的縣市長及鄉鎮市長候選人，立委陳瑩（前）赴會進入飯店。中央社記者徐肇昌攝 115年12月13日"></div><p align="center"><em>兼任民進黨主席的總統賴清德13日在台北圓山大飯店宴請未能當選的縣市長及鄉鎮市長候選人，立委陳瑩（前）赴會進入飯店。中央社記者徐肇昌攝 115年12月13日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F1200x900_wmky_0_C20261213000127.jpg&q=75" alt="兼任民進黨主席的總統賴清德13日在台北圓山大飯店宴請未能當選的縣市長及鄉鎮市長候選人，立委陳瑩（前）赴會進入飯店。中央社記者徐肇昌攝 115年12月13日"></div><p align="center"><em>兼任民進黨主席的總統賴清德13日在台北圓山大飯店宴請未能當選的縣市長及鄉鎮市長候選人，立委陳瑩（前）赴會進入飯店。中央社記者徐肇昌攝 115年12月13日</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/1350x900_wmky_0_C20261213000128.jpg?w=1200&ssl=1&quality=75" alt="兼任民進黨主席的總統賴清德13日在台北圓山大飯店宴請未能當選的縣市長及鄉鎮市長選將，參選桃園市長的黃世杰（左）現身赴會。中央社記者徐肇昌攝 115年12月13日"></div><p align="center"><em>兼任民進黨主席的總統賴清德13日在台北圓山大飯店宴請未能當選的縣市長及鄉鎮市長選將，參選桃園市長的黃世杰（左）現身赴會。中央社記者徐肇昌攝 115年12月13日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F1350x900_wmky_0_C20261213000128.jpg&q=75" alt="兼任民進黨主席的總統賴清德13日在台北圓山大飯店宴請未能當選的縣市長及鄉鎮市長選將，參選桃園市長的黃世杰（左）現身赴會。中央社記者徐肇昌攝 115年12月13日"></div><p align="center"><em>兼任民進黨主席的總統賴清德13日在台北圓山大飯店宴請未能當選的縣市長及鄉鎮市長選將，參選桃園市長的黃世杰（左）現身赴會。中央社記者徐肇昌攝 115年12月13日</em></p>
 
 ---
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：蘇巧慧、蕭美琴、潘孟安、卓榮泰、沈伯洋、立法院、民進黨、賴清德、九合一選舉
 
@@ -250,7 +250,7 @@
 
 *2026-12-13 15:31｜更新：2026-12-13 16:37｜李先鳳*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261213/1200x900_wmky_0_C20261213000095.jpg?w=1200&ssl=1&quality=75" alt="花蓮縣長選舉驗票落幕，無黨籍候選人張峻（右）指出4大選務違失，宣布將在19日法定期限前提起選舉無效之訴。圖為11月28日開票當晚，張峻與妻子公開向支持者道歉自己努力不夠。中央社記者李先鳳攝 115年12月13日"></div><p align="center"><em>花蓮縣長選舉驗票落幕，無黨籍候選人張峻（右）指出4大選務違失，宣布將在19日法定期限前提起選舉無效之訴。圖為11月28日開票當晚，張峻與妻子公開向支持者道歉自己努力不夠。中央社記者李先鳳攝 115年12月13日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261213%2F1200x900_wmky_0_C20261213000095.jpg&q=75" alt="花蓮縣長選舉驗票落幕，無黨籍候選人張峻（右）指出4大選務違失，宣布將在19日法定期限前提起選舉無效之訴。圖為11月28日開票當晚，張峻與妻子公開向支持者道歉自己努力不夠。中央社記者李先鳳攝 115年12月13日"></div><p align="center"><em>花蓮縣長選舉驗票落幕，無黨籍候選人張峻（右）指出4大選務違失，宣布將在19日法定期限前提起選舉無效之訴。圖為11月28日開票當晚，張峻與妻子公開向支持者道歉自己努力不夠。中央社記者李先鳳攝 115年12月13日</em></p>
 
 （中央社記者 李先鳳 花蓮縣13日電）花蓮縣長選舉驗票落幕，無黨籍候選人張峻今天在臉書貼文，批評驗票過程揭露4大選務違失，宣布將在12月19日法定期限前提起選舉無效之訴，並呼籲檢調介入徹查。
 
@@ -276,17 +276,17 @@
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：花蓮縣長選舉、張峻、游淑貞、花蓮地方法院、公職人員選舉罷免法
 
@@ -296,7 +296,7 @@
 
 *2026-12-12 17:51｜更新：2026-12-12 21:56｜姜宜菁*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261212/2000x1324_wmky_64043738472358_202611300046000000.jpg?w=1200&ssl=1&quality=75" alt="雲林縣長選舉驗票12日完成，雲林縣長當選人劉建國（前中）表示小內閣名單將陸續公布。（中央社檔案照片）"></div><p align="center"><em>雲林縣長選舉驗票12日完成，雲林縣長當選人劉建國（前中）表示小內閣名單將陸續公布。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261212%2F2000x1324_wmky_64043738472358_202611300046000000.jpg&q=75" alt="雲林縣長選舉驗票12日完成，雲林縣長當選人劉建國（前中）表示小內閣名單將陸續公布。（中央社檔案照片）"></div><p align="center"><em>雲林縣長選舉驗票12日完成，雲林縣長當選人劉建國（前中）表示小內閣名單將陸續公布。（中央社檔案照片）</em></p>
 
 （中央社記者 姜宜菁 雲林縣12日電）雲林縣長選舉驗票今天完成，雲林縣長當選人劉建國表示，著手推動縣政，至於眾人關注的小內閣名單將陸續公布。
 
@@ -314,27 +314,767 @@
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：雲林縣長選舉、環球科技大學、劉建國、張嘉郡
 
 
 ---
+### 台股跌逾1200點後回升翻紅　電子權值股表態領軍
+
+*2026-12-16 11:12｜更新：2026-12-16 11:26｜鍾榮峰*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F2000x1070_wmky_853237915958_202503140090000000.jpg&q=75" alt="台股示意圖。（中央社檔案照片）"></div><p align="center"><em>台股示意圖。（中央社檔案照片）</em></p>
+
+（中央社記者 鍾榮峰 台北16日電）美股期指震盪，日韓股市跌點收斂，台積電赴美國德州投資建廠拍板定案，預計投資226億美元建置2奈米廠，台股早盤一度大跌逾千點，跌破35000點關卡，盤中台積電等電子權值股跌幅大幅收斂，台股收斂跌點甚至回升翻紅。
+
+台股早盤最低34847.88點，大跌1254.18點，到11時左右，加權指數36103點，小幅翻紅，成交值約新台幣4707億元，電子指數翻紅，金融指數下跌2.3%，代表中小型股的櫃買OTC指數同步由黑翻紅。
+
+權值龍頭台積電早盤跌破2000元，最低1960元，下跌40元，跌幅2%，盤中反彈力守平盤2000元，主要電子權值股聯發科、台達電翻紅勁揚逾2%，鴻海、日月光投控、聯電同樣翻紅，記憶體廠南亞科漲逾5%，被動元件廠國巨跌幅收斂至1%內。
+
+股價超過千元的高價股漲跌互見，股王信驊盤中一度跌破萬元，之後重返萬元走勢翻揚，多檔千元股跌停打開，高價股力守「31千金」。
+
+摩爾投顧分析師林漢偉表示，台股早盤一度大跌逾千點，賣壓湧現，主要是市場疑慮人工智慧AI產業發展前景，指標股輝達（NVIDIA）股價腰斬，加上市場解讀輝達執行長黃仁勳在美國會證詞相對不利、美國嚴控晶片和AI伺服器出口禁令、美國總統川普態度轉變、外媒持續報導黃仁勳負面消息等影響，衝擊台股AI供應鏈近期表現。
+
+林漢偉指出，部分買盤逢低進場承接大型電子權值股，帶動加權指數盤中反彈跌點收斂，觀察後續買盤力道能否明顯支撐AI概念股反彈，尾盤關注台指期結算指數能否翻紅，支撐台股短線反彈契機。
+
+台積電赴美國德州投資建廠一案拍板定案，預計投資226億美元，建置2奈米廠。台積電董事長暨總裁魏哲家表示，這一里程碑展現客戶對台積電產品的信任以及市場對先進晶片的巨大需求。
+
+經濟部長龔明鑫今天表示，台積電最先進的技術與製程一定會留在台灣，最大產能和最完整的供應鏈也會在台灣；同時，2030年前，台積電1.6奈米或1.4奈米製程只會在台灣生產，這些方向都不會改變。（編輯：張均懋）1151216
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：人工智慧AI、台積電、台股、輝達、黃仁勳、2奈米
+
+
+---
+### 北市低收入戶女性參與以工代賑人數為男性2倍
+
+*2026-12-16 11:19｜楊淑閔*
+
+（中央社記者 楊淑閔 台北16日電）台北市主計處今天發布，北市府釋出短期工作機會協助低收入及中低收入戶就業，今年1到9月以工代賑人數1406人，女性942人、男性464人，女性為男性2倍，去年同期統計亦如此。
+
+台北市主計處透過新聞稿指出，為讓低收入戶、中低收入戶有工作能力者自立，北市府釋出短期工作機會。
+
+主計處引述台北市社會局統計顯示，115年1至9月參加以工代賑人數計1406人，女性942人、占67%居多，男性464人。114年同期，以工代賑人數1507人，女性1005人、男性502人。顯示近年女性約為男性的2倍。
+
+另外，主計處說，北市府也推動自立脫貧方案，透過儲蓄獎勵、理財教育、職涯培力、職場實習及社工輔導等措施，協助經濟弱勢家戶增進自立發展能力。
+
+主計處說，統計顯示，115年1至9月北市低收入戶、中低收入戶參加自立脫貧方案人數146人，對照上年同期93人，增加53人、增幅約57%。
+
+就性別來說，上年同期參與自立脫貧方案者，女性56人、男性37人；115年1至9月參加者則是女性72人、男性74人，男性人數明顯增加1倍。若就福利身分統計，上年同期低收入戶82人，115年1至9月119人（占81.5%），顯示參與者以低收入戶居多。（編輯：張銘坤）1151216
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：中低收入戶、低收入戶、台北市社會局、台北市主計處
+
+
+---
+### 期中選舉失利川普成跛腳鴨？英媒：駐美大使稱更像憤怒鳥
+
+*2026-12-16 11:11｜劉文瑜*
+
+（中央社倫敦15日綜合外電報導）英國「泰晤士報」今天引述外洩的20國集團（G20）峰會前備忘錄報導，英國駐美大使向首相柏南簡報時，形容美國總統川普「與其說是『跛腳鴨』，不如說是『憤怒鳥』」。
+
+泰晤士報（The Times）指出，這句話借用自「經濟學人」（The Economist）上個月一篇報導的標題，英國駐美大使特納（Christian Turner）以此形容川普在美國11月期中選舉遭遇重大挫敗後的反應。
+
+唐寧街（Downing Street）表示，柏南（Andy Burnham）信任他的駐美大使，並將針對備忘錄外洩事件展開調查。
+
+美國共和黨在期中選舉丟掉國會控制權後，川普宣布由移民政策強硬派大將米勒（Stephen Miller）接任白宮幕僚長。米勒以推動最嚴苛的國內與移民政策著稱，是川普最忠誠核心幕僚之一。
+
+報導引述備忘錄內容指出：「任命米勒出任白宮幕僚長，反映川普緊密的核心決策圈將更加強硬，而非退縮。與其說是『跛腳鴨』，不如說更像『憤怒鳥』。」
+
+經濟學人11月18日刊出一篇文章，標題是「唐納．川普將成為跛腳鴨，還是憤怒鳥？」（Will Donald Trump be a lame duck — or an Angry Bird?）。
+
+對柏南而言，這場峰會具重要外交意義，英國即將接任G20輪值主席國，柏南希望在推動全球人工智慧（AI）監管協議之際，與川普維持良好關係。
+
+泰晤士報指出，這份備忘錄是為柏南出席G20峰會預先準備的背景簡報。
+
+柏南的發言人被問及相關報導時表示：「英國與美國長期共享特殊關係。美國是我們最親近盟友之一，我們將繼續與美國政府密切合作，強化雙方經濟、國防與安全。首相正專注於與川普總統進行建設性合作，共同應對雙方面臨的挑戰。」（編譯： 劉文瑜 ）1151216
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：經濟學人、柏南、米勒、人工智慧、泰晤士報、川普、20國集團
+
+
+---
+### 馬防部軍民聯歡晚會　民眾重溫勞軍演出回憶
+
+*2026-12-16 11:10｜潘欣彤*
+
+（中央社記者 潘欣彤 連江縣16日電）馬防部昨天晚間於南竿鄉舉辦軍民聯歡晚會，邀請國防部藝工隊跨海演出。有民眾說，戰地政務時期最期待藝工隊來勞軍，特別來重溫昔日回憶。
+
+馬祖防衛指揮部昨天晚間於馬祖梅石藝文中心舉辦軍民聯歡晚會，由月初甫上任的指揮官董冀星主持，邀請國防部藝工隊跨海表演，包括連江縣長王忠銘、連江縣議會議長張永江等人出席。不少民眾則攜家帶眷前來欣賞，現場座無虛席。
+
+活動由藝工隊主持人開場揭開序幕，接續帶來流行舞蹈「Be the spotlight」、團康舞蹈「咻蹦拳」、國風舞蹈「魅影浮華」及魔術表演「魔力全開」等多元節目，並透過官兵情歌對唱與現場熱情互動，將晚會氣氛推向高潮。
+
+退休民眾曹小姐告訴中央社記者，戰地政務時期，馬祖人的娛樂管道不多，藝工隊的勞軍晚會是大家最期待的活動，更是能欣賞明星藝人表演的僅有方式。雖然昨晚沒有藝人表演節目，但隊員們的專業演出令人驚豔，還重溫了昔日看勞軍晚會的美好回憶。（編輯：李淑華）1151216
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：馬祖防衛指揮部、梅石藝文中心、南竿鄉、國防部藝工隊、馬祖、馬防部、王忠銘
+
+
+---
+### 汪志冰涉詐領助理費1100萬元　檢方聲押禁見
+
+*2026-12-16 11:08｜更新：2026-12-16 11:14｜林長順*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261215%2F2000x1606_wmky_30831416084236_202609100125000000.jpg&q=75" alt="國民黨台北市議員汪志冰。（中央社檔案照片）"></div><p align="center"><em>國民黨台北市議員汪志冰。（中央社檔案照片）</em></p>
+
+（中央社記者 林長順 台北16日電）中國國民黨台北市議員汪志冰被控自民國98年至115年間，詐領助理費約新台幣1100萬元，涉犯貪污等罪。士林地檢署昨天搜索、約談汪志冰等人到案，今天清晨向法院聲請羈押禁見。
+
+士檢獲報，汪志冰自98年至115年間，申報的公費助理聘用資料疑與實際情形不符，涉嫌詐領助理費。士檢隨即指派肅貪專組主任檢察官、檢察官，指揮法務部調查局北部地區機動工作站組成專案小組，全力追查。
+
+專案小組深入蒐證後，檢察官昨天指揮北機站持士林地方法院核發的搜索票，搜索汪志冰住居所、服務處、議會辦公室等共10處，查扣手機、電腦、隨身碟、帳冊等證物及現金約400萬元，並通知汪志冰等9名被告及3名證人到案說明。
+
+檢察官訊問後，認為汪志冰與謝姓助理均涉嫌詐領助理費，估計犯罪所得約1100餘萬元，涉犯貪污治罪條例利用職務上機會詐取財物、刑法使公務員登載不實等罪嫌重大，所犯為最輕本刑5年以上重罪，且有逃亡及勾串共犯之虞，今天清晨向法院聲請羈押禁見。
+
+另外，同案被告汪志冰2名胞兄各以新台幣10萬元、15萬元交保，謝姓助理的丈夫、女兒及汪志冰的楊姓前助理各以20萬元交保，李姓助理3萬元交保、王姓助理5萬元交保。（編輯：張銘坤）1151216
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：詐領助理費、汪志冰、士林地檢署
+
+
+---
+### 川習G20場邊晚宴　為時2個半小時後結束
+
+*2026-12-16 11:00｜更新：2026-12-16 11:15｜侯姿瑩*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F1024x682_wmkn_986642277943_0.jpg&q=75" alt="美國總統川普15日在G20峰會落幕後，和中國國家主席習近平在場邊舉行雙邊晚宴。（美聯社）"></div><p align="center"><em>美國總統川普15日在G20峰會落幕後，和中國國家主席習近平在場邊舉行雙邊晚宴。（美聯社）</em></p>
+
+（中央社記者 侯姿瑩 華盛頓15日專電）美國總統川普今天在20國集團（G20）峰會落幕後，接著和與會的中國國家主席習近平在場邊舉行雙邊晚宴；根據白宮隨行媒體團提供資訊，晚宴持續約2個半小時後結束。川普稍早表示，將和習近平討論有關人工智慧護欄的議題。
+
+美國今年擔任G20輪值主席國，川普（Donald Trump）昨天、今天在佛羅里達州多羅（Doral）主持G20峰會，在峰會落幕後，接著和習近平在川普國家多羅高爾夫度假村（Trump National Doral）進行雙邊晚宴。
+
+根據白宮隨行媒體團提供資訊，一名白宮官員表示，這場晚宴加上會談時間持續約2個半小時。這是川習兩人今年第4度進行雙邊會談，前3次分別為5月北京峰會、9月華府峰會，以及11月在中國深圳舉行的亞太經濟合作會議（APEC）峰會場邊舉行雙邊會。
+
+美中兩國競逐全球AI領導地位之際，川普今天稍早在記者會上表示，將在晚宴時和習近平討論有關人工智慧（AI）護欄的議題。
+
+川普表示，如果中國將設立護欄，美國就會設護欄。「如果中國完全不設任何限制，那會讓他們占有很大的優勢，但我們也必須審視其他的後果」。
+
+不過，他也說，「我們還是有機會設立護欄的，有機會由雙方共同來制定」。
+
+AI晶片大廠輝達（NVIDIA）爭議事件持續發酵之際，儘管川習兩人在G20峰會期間互動頻繁，比鄰而坐，但華府近來已加強對美國晶片出口中國的管制，美國國會也正積極推動通過更嚴格的相關法案。（編輯：田瑞華）1151216
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：人工智慧、晶片、輝達、習近平、亞太經濟合作會議、川普、20國集團
+
+
+---
+### 財部：網紅課稅1242家辦理稅籍登記　估營業稅逾5000萬
+
+*2026-12-16 10:58｜呂晏慈*
+
+（中央社記者 呂晏慈 台北16日電）台灣網紅課稅輔導期已於今年6月30日屆滿，財政部賦稅署今天說明，各區國稅局共輔導超過5000家業者，目前已辦理稅籍登記的「大網紅」共有1242家；截至今年6月底輔導期間，繳納營業稅額估逾新台幣5000萬元。
+
+立法院財政委員會今天審查財政部賦稅署、各區國稅局及土地銀行預算。
+
+國民黨立委賴士葆、民進黨立委郭國文質詢時均關注網紅課稅議題。賴士葆指出，財政部已輔導逾千名大網紅比照演藝人員辦理稅籍登記，另外還有幾萬個小網紅，採「執行業務所得」處理；然而Google及Meta在台委託稅務代理人並未提供完整發票與扣繳憑單，財政部如何知道網紅們實際賺了多少錢。
+
+財政部賦稅署署長樓美鐘說明，在銷售貨物、勞務方面，這些境外電商平台、網紅都有依照規定開立雲端電子發票，至於扣繳部分，目前國稅局正積極輔導中。
+
+郭國文詢問，網紅課稅輔導期已於今年6月屆滿，目前申報狀況如何，各有多少自然人及法人，是否有達到政策目標。
+
+樓美鐘表示，先前推出網紅課稅新制後，有先將查得到的網紅資料交由各區國稅局輔導，一共輔導了超過5000家業者，數字仍持續增加中，其中已經辦理稅籍登記的「大網紅」共有1242家；根據統計，截至今年6月底輔導期屆滿前，預計繳納營業稅額逾5000萬元。
+
+根據課稅規範，網紅可區分為俗稱「大網紅」及「小網紅」兩類。對於大網紅，指的是在境內設有實體固定營業場所、具備營業牌號或僱用人員協助處理銷售事宜，或透過網路銷售，當月銷售額達營業稅起徵點，意即自2025年1月1日起，銷售貨物為10萬元、銷售勞務為5萬元，以及2024年12月31日以前，銷售貨物為8萬元、銷售勞務為4萬元者。
+
+此外，國民黨立委林德福、賴士葆詢問，美國參議院是否有機會於今年底前通過台美避免雙重課稅協定（ADTA）。財政部長莊翠雲說明，參議院已將ADTA放入優先撥款法案中，包裹性地去做討論，相信駐美代表處與外交部會積極努力，希望在今年底前通過。
+
+莊翠雲表示，台美雙方財政部針對前置作業均已進行相關技術性及實質內容的討論，盼待美國參議院通過、美國總統簽署後，雙方國際文書交換可以很快做落實適用。
+
+林德福也提到，民眾關注普發現金進度，建議可循預算法第54條機制，由立法院同意相關預算先行動支，同意如數照列免予凍結，便能夠讓行政院啟動相關發放作業。
+
+莊翠雲說明，普發現金預算已經納編至明年度中央政府總預算案，希望預算審議能在期程內完成，讓民眾能在農曆春節前領到普發現金1萬元，而財政部也正在加緊相關作業，若總預算案能在明年1月5日前通過，最快1月20日就可以開放登記。（編輯：林家嫻）1151216
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：網紅、財政部賦稅署、Meta、Google
+
+
+---
+### 門諾基金會不再投標 花蓮復康巴士將換新廠商
+
+*2026-12-16 10:58｜李先鳳*
+
+（中央社記者 李先鳳 花蓮縣16日電）花蓮門諾基金會承攬長達22年的復康巴士服務明年不再投標，基金會考量營運量能與資源配置難以負荷，將於明年2月28日前完成交接；縣府社會處表示，已有新廠商投標，17日議約，避免服務中斷。
+
+財團法人門諾社會福利慈善事業基金會發布公告表示，自2004年起承接花蓮縣身心障礙者復康巴士服務，22年來陪伴許多身障朋友與家庭走過日常就醫與生活交通需求。考量基金會現有營運量能與整體資源配置，明年度復康巴士委辦業務所需之人力、車輛維運與服務規格，已難以負荷，經多次與花蓮縣政府社會處確認委辦條件後，實難再行承接。
+
+門諾基金會指出，現行與花蓮縣政府的委辦合約至12月31日止，後續將全力配合辦理銜接與業務移交，預計於2027年2月28日前完成相關交接作業；同時，在正式移交完成前，仍將全力維持既有接送服務運作，確保身障朋友交通權益不致中斷。
+
+此外，此次業務調整涉及現職復康服務人員的工作安排，門諾基金會說明，已於12月初啟動內部說明與意願調查，並成立專案小組辦理人員勞動相關權益事宜。針對受影響者將依勞動基準法相關規定辦理資遣並完整給付法定資遣費。
+
+同時，也盤點內部合適職缺供同仁依專長與意願申請轉任，盡力協助同仁順利銜接下一份工作，感謝大家多年來的付出與辛勞。
+
+花蓮縣政府社會處表示，昨天已有新廠商投標，下午進行評選，由於明年規模增加到8000萬元的預算，目前車輛53台，因陸續有善心人士捐贈，車輛會增加，服務的人員需求也會增加。（編輯：張銘坤）1151216
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：花蓮縣政府社會處、花蓮縣
+
+
+---
+### 國安局巡查630多處營區周邊問題場所　防中共滲透
+
+*2026-12-16 10:36｜更新：2026-12-16 11:32｜楊堯茹*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F1200x1200_wmky_0_C20261216000027.jpg&q=75" alt="立法院外交及國防委員會16日審查國安局預算案，國安局長蔡明彥會前接受媒體聯訪表示，國安局去年初全面盤點全國營區，發現周邊有630多處問題場所，已動員警政署、憲指部定期巡查，並加強對官兵宣導，防範中共利誘軍人及滲透部隊。中央社記者王飛華攝 115年12月16日"></div><p align="center"><em>立法院外交及國防委員會16日審查國安局預算案，國安局長蔡明彥會前接受媒體聯訪表示，國安局去年初全面盤點全國營區，發現周邊有630多處問題場所，已動員警政署、憲指部定期巡查，並加強對官兵宣導，防範中共利誘軍人及滲透部隊。中央社記者王飛華攝 115年12月16日</em></p>
+
+（中央社記者 楊堯茹 台北16日電）媒體報導，中共藉由地下錢莊吸收軍人。國安局長蔡明彥今天表示，國安局去年初對全國營區進行盤點，有約630個在營區周邊的問題場所，並動員警政署、憲指部定期巡查，同時對部隊宣導。
+
+媒體引述國安官員報導，中共透過多重管道對台滲透，包括代辦中國身分證，也有黑幫在營區周邊經營地下錢莊借錢給軍人，藉此吸收軍人投共，甚至連基地附近檳榔攤、小吃店都知道軍人財務狀況。
+
+立法院外交及國防委員會審查116年度中央政府總預算案關於國家安全局收支公開及機密部分，另處理院會交付115年度中央政府總預算決議，國家安全局預算凍結案等6案，蔡明彥列席說明。
+
+蔡明彥會前接受媒體聯訪表示，國安局去年初針對全國所有營區全面盤點，包括國防部、海巡署營區，發現約630幾個比較有問題的場所在營區周邊，包括地下錢莊、小吃店或特種營業場所。盤點後也動員包括警政署、憲指部，憲兵跟警察定期到這些場所查察、巡查。
+
+蔡明彥指出，同時也在部隊向官兵宣導，盡量不要進出營區周邊問題場所，因為中共可能利用這些據點經營部隊人際關係或是利誘，吸取軍事情報作為交換，這部分已有專案在處理。
+
+此外，媒體關切中共介選台灣九合一選舉。蔡明彥說，選前就提到這次的精準介選，包括運用AI工具生成大量社群媒體帳號，以及大量圖卡、文字或擬真化影音進行傳散，並透過大數據分析，針對不同受眾的閱讀偏好進行投放，達到精準介選目的；也鎖定特定比較有政治意涵的對象進行爭訊傳散。
+
+蔡明彥強調，國安局正發展新AI工具應對，也針對問題帳號的查找溯源及爭議訊息的網絡傳散建立快速通報。國安局把九合一選舉當成明年總統大選的操兵，讓國安情報機關在應處爭議訊息上有完善機制，行政院也在評估選罷法修法等作為。（編輯：萬淑彰）1151216
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20260711%2F2000x1333_wmkn_28035109071006_0.jpg&q=75" alt="兩岸關係示意圖。（Shutterstock圖庫）"></div><p align="center"><em>兩岸關係示意圖。（Shutterstock圖庫）</em></p>
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：國家安全局、立法院、憲指部、蔡明彥、國安局、中共、九合一選舉
+
+
+---
+### 視察中捷藍線軌道進度　盧秀燕：任期8年中央審7年
+
+*2026-12-16 10:53｜趙麗妍*
+
+（中央社記者 趙麗妍 台中16日電）台中市長盧秀燕今天視察台中捷運藍線工區，有關目前軌道工程進度，盧秀燕表示，她要卸任了，不必流於口水。不過她任期8年，捷運藍線中央審查了7年，是不爭的事實。
+
+盧秀燕今天視察台中捷運藍線BC11標工區，聽取工程簡報並巡視捷運前置作業、自來水幹管遷移及B02車站預定地等現場施工情形，她期勉工程團隊秉持安全第一、品質優先，如期如質完成捷運藍線海線門戶工程。
+
+媒體問及，總統賴清德日前稱盧秀燕任內捷運藍線軌道1公分都沒有動。盧秀燕表示，她要卸任了，大家就不必流於口水，不過她任期8年，捷運藍線中央審查了7年才核定，是不爭的事實。
+
+盧秀燕下一站緊接著視察「西屯區市政路延伸工程」，媒體問，還有哪些工程她放心不下，希望準台中市長何欣純可以繼續。
+
+盧秀燕表示，她對何欣純有信心，相信一定會做得好，新的市長會有新的規劃，好的建設市民一定會反映，會繼續延續，要尊重新市長的施政規劃，基本上沒有什麼放心不下，「我相信她會做得很好」。（編輯：張國政）1151216
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：台中捷運藍線、盧秀燕、賴清德、何欣純
+
+
+---
+### 羅馬大學辦台灣講座　台義學者剖析台海印太關鍵角色
+
+*2026-12-16 10:19｜更新：2026-12-16 10:51｜黃雅詩*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F1200x900_wmky_0_C20261216000018.jpg&q=75" alt="羅馬第三大學（Roma Tre）15日舉行「台灣講座」研討會，台義學者深度剖析印太變局。中央社記者黃雅詩羅馬攝 115年12月16日"></div><p align="center"><em>羅馬第三大學（Roma Tre）15日舉行「台灣講座」研討會，台義學者深度剖析印太變局。中央社記者黃雅詩羅馬攝 115年12月16日</em></p>
+
+（中央社記者 黃雅詩 羅馬15日專電）羅馬第三大學（Roma Tre）15日舉行「台灣講座」研討會，台義學者深度剖析印太變局。淡江大學榮譽教授林若雩認為，台灣可扮演美國與印太盟友的「戰略橋梁」；義國學者則分析，台海若爆衝突，北約雖難直接出兵但恐在4種情境下間接捲入，且義大利在「川普2.0」時代仍將持續深耕印太。
+
+這場長達3.5小時的研討會吸引80多位義大利學生參與，由羅馬三大外國語言文化系主任特雷卡（Simone Trecca）開場致詞，計畫負責教授隆巴迪（Rosa Lombardi）主持。
+
+特雷卡盛讚推動「台灣講座」成果豐碩，已陸續舉行多項活動，包括介紹台灣文學、作家交流會、翻譯工作坊等，該系所將持續推動倡議，加強與台灣學者、機構合作，在義大利培訓對台灣文學與文化感興趣的新一代研究者。
+
+擔任台灣東南亞與南亞協會理事長的林若雩受邀擔任主講者。談到台灣角色，林若雩認為可扮演美國與印太盟友之間的「戰略橋梁」，台灣可善用區域經濟網絡與產業投資能量，例如透過「新南向政策」，在不觸及政治主權敏感議題下，促進美國與東協（ASEAN）及太平洋島國之間深化實質關係。
+
+林若雩表示，台灣長期站在對抗網路攻擊、海底電纜破壞、假訊息滲透的前線，因此台灣也可作為應對「灰色地帶」戰術與認知戰的專業輸出者，以及印太地區「民主價值與良善治理」的燈塔，藉著「全球合作暨訓練架構」（GCTF）等多邊平台，與理念相近國家合作。
+
+在軍事面，林若雩認為，台灣可發揮「地緣戰略嚇阻」功能，因為台灣是第一島鏈關鍵支柱，可運用不對稱防衛能力與海域覺知（Maritime Domain Awareness），防止他方將軍力投射至更廣闊的太平洋區域，藉此維繫區域平衡；此外台灣是高科技與供應鏈樞紐，對於全球經濟安全具有重要意義。
+
+對於台義關係，林若雩表示，台義在產業有強大互補性，未來若能進一步深化其他領域合作，例如海底電纜保護、應對混合威脅、金融連結、學術對話，將有助將台義關係推向新高度。
+
+● 台海若爆衝突 義學者：北約恐透過4情境間接捲入
+
+羅馬第三大學教授拉蒂（Luca Ratti）探討美、歐與北約（NATO）的亞洲戰略，他認為若台海發生衝突，北約直接軍事介入的可能性極低，因為北約行動的門檻極高，需要成員一致同意；此外，歐洲缺乏遠程兵力投射能力，目前軍事重心仍在威懾俄羅斯。
+
+不過拉蒂分析，北約即使未直接出兵台海，仍可能在4種情境下被間接捲入衝突。第一是「美國本土遭襲」，若美中衝突升級開戰，此時美國可引用北約共同防禦條款尋求歐洲協助。第二是「雙戰區連動危機」，中國可能促使俄羅斯在歐洲同步製造軍事危機以牽制西方軍力，形成美軍在印太作戰、北約在歐洲作戰的局面。
+
+第三是「歐洲防務替補」，類似1950年代韓戰模式，當美軍艦艇、戰機與彈藥調往印太時，歐洲盟友可接管歐洲當地常規防禦，替美國分擔防務以釋放資源。第四是組「志願聯盟」，拉蒂認為這是最可能發生情況，英、法、加拿大等個別國家加入由美國主導的聯盟，其他成員國則提供情報共享、網路防禦、後勤補給及經濟制裁。
+
+談到美國對台政策，拉蒂認為「具高度延續性」，儘管外界擔憂美國總統川普（Donald Trump）為了貿易利益與中國達成犧牲台灣的交易，但事實上美方並未向中國做出重大讓步，美國對台支持在國會擁有跨黨派共識，且深植於行政體系，整體來說美國對台政策有高度穩定性。
+
+不過拉蒂也提到美台關係存在三個潛在風險，美國近期介入伊朗局勢，不僅促使美方尋求中國協助施壓伊朗，也消耗了台海若衝突所需的武器庫存；同時，川普在期中選舉後的政治地位下滑，加上美國民眾對海外軍事干預的意願降低，可能讓中國趁中東危機進一步擴大國際影響力。
+
+● 川普2.0不再施壓 專家揭義大利續留印太4大原因
+
+羅馬國際研究大學（UNINT）博士泰爾米內（Lorenzo Termine）則分析義大利在印太地區的戰略轉變，從傳統只關注「擴大地中海」影響力，到近年積極向印太投射軍力。他透露直至2022年，義大利國防單位的內部文件還曾明確指出，印太地區並不在義大利核心利益範圍內。
+
+泰爾米內表示，義大利自2023年對參與印太地區出現實質轉變，正式啟動常態化輪換部署軍艦並積極參與多國軍演，尤其在2024年派「加富爾號」航艦打擊群赴印太長期部署，另派軍參加環太平洋軍演。義大利2023年與日本建立戰略夥伴關係，並與英、日共同推動第六代戰機研發計畫（GCAP）。
+
+對於義大利為何轉向積極的印太戰略，泰爾米內表示，他曾在研究中訪談多位政治外交人士，多方消息透露主要驅力是「美國壓力」。美國前總統拜登（Joe Biden）政府要求歐洲盟友分擔印太威懾責任，促使義大利在2023年底決定退出中國「一帶一路」倡議，並增加在印太地區的參與。
+
+不過美國「川普2.0」政府上任後立場改變，泰爾米內表示，美方多次公開要求歐洲盟友把資源集中回歐陸承擔常規防禦，不再看重歐洲在印太的軍事存在，但義大利的印太軍事部署並未因此停止，近兩年仍持續派艦到印太地區，他認為主要有四大原因。
+
+第一是「維護經濟與供應鏈安全」，義大利在疫情後深刻體認自身經濟與印太地區高度互賴。第二是「大型海軍資產訓練」，地中海海域空間相對受限，義國航艦戰機需要在太平洋廣闊海域訓練。第三是建立「超越華盛頓」的多邊軍事關係，拓展日、韓、菲、印、澳等國合作。第四是「軍售利益」，例如在俄烏戰爭爆發後，越南削減了高達80%的俄製武器採購，留下龐大軍備市場真空，有利義大利搶占軍工出口商機。（編輯：田瑞華）1151216
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F1200x900_wmky_0_C20261216000019.jpg&q=75" alt="淡江大學榮譽教授林若雩（中）受邀到羅馬第三大學擔任台灣講座主講人，會議由外國語言文化系主任特雷卡（Simone Trecca）（右）開場致詞，計畫負責教授隆巴迪（Rosa Lombardi）（左）主持。中央社記者黃雅詩羅馬攝 115年12月16日"></div><p align="center"><em>淡江大學榮譽教授林若雩（中）受邀到羅馬第三大學擔任台灣講座主講人，會議由外國語言文化系主任特雷卡（Simone Trecca）（右）開場致詞，計畫負責教授隆巴迪（Rosa Lombardi）（左）主持。中央社記者黃雅詩羅馬攝 115年12月16日</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F900x1200_wmky_0_C20261216000020.jpg&q=75" alt="羅馬第三大學（Roma Tre）15日舉行「台灣講座」研討會，羅馬三大教授拉蒂（Luca Ratti）探討美、歐與北約的亞洲戰略，他認為若台海發生衝突，北約直接軍事介入的可能性極低，但可能間接捲入衝突。中央社記者黃雅詩羅馬攝 115年12月16日"></div><p align="center"><em>羅馬第三大學（Roma Tre）15日舉行「台灣講座」研討會，羅馬三大教授拉蒂（Luca Ratti）探討美、歐與北約的亞洲戰略，他認為若台海發生衝突，北約直接軍事介入的可能性極低，但可能間接捲入衝突。中央社記者黃雅詩羅馬攝 115年12月16日</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F1200x900_wmky_0_C20261216000021.jpg&q=75" alt="羅馬國際研究大學（UNINT）博士泰爾米內（Lorenzo Termine）分析義大利在印太地區的戰略轉變。中央社記者黃雅詩羅馬攝 115年12月16日"></div><p align="center"><em>羅馬國際研究大學（UNINT）博士泰爾米內（Lorenzo Termine）分析義大利在印太地區的戰略轉變。中央社記者黃雅詩羅馬攝 115年12月16日</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F900x1200_wmky_0_C20261216000022.jpg&q=75" alt="羅馬第三大學15日舉行台灣講座，長達3.5小時的研討會吸引80多位義大利學生參與。中央社記者黃雅詩羅馬攝 115年12月16日"></div><p align="center"><em>羅馬第三大學15日舉行台灣講座，長達3.5小時的研討會吸引80多位義大利學生參與。中央社記者黃雅詩羅馬攝 115年12月16日</em></p>
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：林若雩、新南向政策、海底電纜、羅馬、韓戰、台海、北約、義大利、拜登、俄烏戰爭
+
+
+---
+### 雲林斗六市長選舉驗票　藍綠雙方盼公平公正公開
+
+*2026-12-16 09:51｜更新：2026-12-16 10:01｜姜宜菁*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F1600x900_wmky_0_C20261216000009.jpg&q=75" alt="雲林縣斗六市長選舉驗票16日展開，法院派出14組人力針對84個投開票所、近6萬票逐一檢視，藍綠雙方盼藉由司法檢驗，釐清相關疑慮。警方現場戒護，維持秩序。 中央社記者姜宜菁攝 115年12月16日"></div><p align="center"><em>雲林縣斗六市長選舉驗票16日展開，法院派出14組人力針對84個投開票所、近6萬票逐一檢視，藍綠雙方盼藉由司法檢驗，釐清相關疑慮。警方現場戒護，維持秩序。 中央社記者姜宜菁攝 115年12月16日</em></p>
+
+（中央社記者 姜宜菁 雲林縣16日電）雲林縣斗六市長選舉驗票今天展開，法院派出14組人力針對84個投開票所、近6萬票逐一檢視，藍綠雙方盼藉由司法檢驗，釐清相關疑慮。
+
+民進黨斗六市長候選人尹令瑛以27票之差落敗，因此她上月29日依法向法院聲請驗票，針對斗六市84個票匭近6萬張選票全面驗票。雲林地方法院今天派出14組人力，總共60人逐一檢視，重新計票。
+
+尹令瑛表示，上月28日開票當天，投開票所與中選會紀錄有差異，所以聲請重新計票。
+
+尹令瑛強調，絕非是市長的輸贏，而是尊重每張選票，今天在司法見證下，公平、公正、公開，期待得到最好的結果。
+
+尹令瑛委任律師江銘栗說，選舉過程中發生諸多選舉疏失，例如網路流傳的得票錯置，有待法院協助釐清。
+
+國民黨斗六市長當選人黃尤美說，藉由司法檢驗，讓選舉結果水落石出。
+
+黃尤美委任律師連郁婷指出，委託人坦然接受挑戰和檢驗，依據中選會最後結果，其實不會有太大變動，相信選務人員的運作值得被檢驗。（編輯：張國政）1151216
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：尹令瑛、雲林地方法院、中選會
+
+
+---
+### 游錫堃訪談錄22日發表　陳水扁韓國瑜王金平將同台
+
+*2026-12-16 09:44｜葉素萍*
+
+（中央社記者 葉素萍 台北16日電）國史館今天表示，22日將在立法院舉辦「淬鍊：游錫堃訪談錄」新書發表會，邀請前總統陳水扁、立法院長韓國瑜、立法院前院長王金平及游錫堃出席致詞。
+
+國史館今天發布新聞稿指出，22日上午將在立法院群賢樓舉辦「淬鍊：游錫堃訪談錄」新書發表會，由國史館長陳翠蓮與主訪者、教授陳儀深介紹新書。
+
+國史館指出，游錫堃從政資歷豐富，早年曾任省議員，參與籌組民進黨，當選宜蘭縣第11、12屆縣長，後歷任黨政要職，是台灣民主化後首位先後擔任行政院長與立法院長的政治人物。
+
+國史館表示，游錫堃在行政院長任內，完成雪山隧道貫通等多項大型公共工程，進行第一次金融改革，並推展「挑戰2008：國家發展重點計畫」；立法院長任內則提出「優化國會功能」、「強化世代共贏」、「深化民主同盟」等方向，並舉辦多場台灣史相關展覽，致力為國家現代發展做出貢獻。
+
+國史館說，館方自2024年起推動「淬鍊：游錫堃訪談錄」計畫，深入記錄游錫堃從黨外運動到執政、從地方到中央主持行政、立法兩院期間的親身經歷，為觀察戰後台灣政治轉型提供重要視角，也為研究民主化議題奠定基礎。（編輯：蘇龍麒）1151216
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：韓國瑜、陳水扁、立法院、游錫堃、陳儀深、國史館、王金平
+
+
+---
+### 川習4會　蔡明彥：關注美中貿易戰休兵是否延期
+
+*2026-12-16 09:42｜楊堯茹*
+
+（中央社記者 楊堯茹 台北16日電）G20峰會落幕，國際聚焦美中領導人今年第4度會面。國安局長蔡明彥今天表示，川習會是在戰略競爭關係下營造有限穩定，歷次會面都沒有看到爭議議題的根本解決，無法預期這次會有重大進展或突破，但可關注貿易戰休兵是否再次延期。
+
+美國主辦的20國集團（G20）峰會於美國時間15日下午落幕，美國總統川普（Donald Trump）在會後記者會上表示，稍晚將和中國國家主席習近平討論AI護欄的議題，若中國設護欄，美國也會設。
+
+蔡明彥上午列席立法院外交及國防委員會，會前接受媒體聯訪表示，從整體來看，川習會是在戰略競爭關係下營造有限穩定。兩國領導人互動氣氛非常友好，但在爭議議題包括AI競爭、科技管制和經貿爭議、關稅施壓等，在歷次川習會都沒有看到根本解決，因此無法預期這次川習會會有重大進展或突破。
+
+蔡明彥提到，美國國會即將換屆，新國會可能對於美中競爭議題會給行政部門更大壓力，未來持續關注是否對美中關係後續發展形成新的制約。
+
+蔡明彥指出，這次川習會可以特別注意的是，針對美中貿易戰休兵會不會再進一步延期，可能會是這次觀察的主要指標，可以當成溫度計來觀察。（編輯：謝佳珍）1151216
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：川習會、立法院、蔡明彥、習近平、國安局、美中貿易戰、川普
+
+
+---
+### 談直播抖內　沈伯洋：對齊政治獻金法揭露用途
+
+*2026-12-15 23:38｜更新：2026-12-16 09:00｜許維庭*
+
+（中央社記者 許維庭 、林敬殷台北15日電）民進黨立委沈伯洋今晚在直播談及網友捐款爭議時表示，相關法規應規範抖內（donate）的來源及用途，在尚未修法前，他會以政治獻金法作為最高標準，「用對齊政治獻金法的方式」，揭露抖內款項的用途。
+
+今年九合一選舉代表民進黨參選台北市長的沈伯洋，高票落選後，重新開設直播節目，上週的首播同時觀看人數突破14萬人，抖內金額突破新台幣200萬元；今天直播不到半小時，同時觀看人數突破15萬人，抖內金額也再次刷新紀錄、突破300萬元。
+
+談及直播抖內爭議，沈伯洋表示，抖內具有「勞務性質」，類似政治人物上政論節目領取通告費，都是提供一定勞務後取得報酬。他說，相關法規應規範「錢的來源」以及「錢的用途」。
+
+沈伯洋指出，首先，錢的來源，雖然抖內主要來自網友，但也可能來自境外的網友並涉及不同幣別，且抖內的資金來源可能也會有問題，所以應該要建立相關規範。
+
+至於錢的用途，沈伯洋說，政治獻金法規定政治人物收取的政治獻金不能亂用，只能用在競選或做公益，這2大方向；有人質疑他涉及政治獻金，但他目前並非參選人，而是以立委身分從事公共活動，並不適用政治獻金法的規範。
+
+不過，沈伯洋指出，在尚未修法前，他會以政治獻金法作為最高標準，「用對齊政治獻金法的方式」，揭露抖內款項用途，大家也不太需要太擔憂，「我會告訴大家，要怎麼樣把這筆錢用在『善』這件事情上面」。（編輯：林克倫）1151215
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：沈伯洋、政治獻金
+
+
+---
+### 沈伯洋談國防預算最怕「拖」　錯過採購時機傷害大
+
+*2026-12-15 23:11｜更新：2026-12-15 23:41｜許維庭*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261215%2F1333x900_wmky_0_C20261215000089.jpg&q=75" alt="一名女性實況主日前在台北松菸文創園區周邊開直播，遭路人以「台灣有國安危機」為由上前質疑拍街景動機，引發討論。民進黨立委沈伯洋（圖）15日出席立法院程序委員會後受訪表示，台灣現在面臨中國的威脅，大家有警覺心絕對不是壞事，但是警覺心要用對地方。中央社記者趙世勳攝 115年12月15日"></div><p align="center"><em>一名女性實況主日前在台北松菸文創園區周邊開直播，遭路人以「台灣有國安危機」為由上前質疑拍街景動機，引發討論。民進黨立委沈伯洋（圖）15日出席立法院程序委員會後受訪表示，台灣現在面臨中國的威脅，大家有警覺心絕對不是壞事，但是警覺心要用對地方。中央社記者趙世勳攝 115年12月15日</em></p>
+
+（中央社記者 許維庭 、林敬殷台北15日電）民進黨立委沈伯洋今晚在直播節目表示，審查國防預算，重點不是在說「刪多少，或凍結多少」那麼簡單的問題，國防預算最怕的是「拖」，造成採購時機錯過了，或無法打入供應鏈，被其他國家捷足先登；近幾年各式各樣的拖，造成台灣非常多的傷害。
+
+今年九合一選舉代表民進黨參選台北市長的沈伯洋，高票落選後，重新開設直播節目，上週的首播同時觀看人數突破14萬人，抖內金額突破新台幣200萬元；今天直播不到半小時，同時觀看人數突破15萬人，抖內金額也再次刷新紀錄、突破300萬元。
+
+沈伯洋今天在直播節目一開場就在組裝鋼彈模型，話題圍繞模型、鋼彈，並提供家長如何與玩遊戲的小孩互動，也比照上次直播，試玩一款由台灣團隊SAYIL GAMES開發、日本集英社發行的「BAKUDO 鬥球的悠莉亞」遊戲，節目後半段轉趨嚴肅，提及國防預算、直播引發國安疑慮，及抖內等議題。
+
+針對國防預算審查，沈伯洋表示，審查國防預算，重點不是在說「刪多少，或凍結多少」那麼簡單的問題，國防預算最怕的是「拖」，包括買的時機錯過了，本來要打入供應鏈，或開拓某一些市場，結果預算被拖了，這個時候可能就被別人捷足先登。
+
+沈伯洋說，拖的方式有很多，審或不審、亂刪、亂凍結，但其實最主要就是怕被拖，國防預算這幾年被各式各樣的拖延，造成非常多的傷害，令人非常的困擾。
+
+談及人的本性究竟是利己還是利他，沈伯洋說，有人問他這次選舉很多負面的抹黑，反映出社會存在不同的立場與價值觀，且並非所有人都會朝著相同目標前進，那人類的本性是利他，還是利己。
+
+他表示，這個問題本身就是陷阱，為何一定要在本善或本惡之間做選擇，「為什麼沒有中間型態」，在很多人類學的研究中，都告訴大家這個問題沒有絕對的答案。
+
+沈伯洋還介紹 Invisible Rivals（中譯：害群之人）這本書。他說，社會中存在一種「隱形競爭者」，也就是表面上假意與他人合作、遵守共同規則，但當他不用遵守規則就能獲取利益時，就會選擇不遵守，成為搭便車者，這類機會主義者在社會中占有一定比例，容易破壞人們對制度的信任。
+
+他指出，不要過度天真的認為要信任每一個人，這其實很危險，「當你在往前進的時候，你一定程度的警覺，其實是非常重要」。
+
+沈伯洋說，近日討論直播拍攝街景是否會引發國安疑慮時，他在講這件事情的重點，就是在講「規則」。有一定的規則，就可以避免「信任跟不信任」這件事情在過早的時候就浮上檯面，過早的把這個東西升高時，其實會很容易引起紛爭，反而造成更多的不信任，對方可能也就會用這個來當作攻擊。
+
+他也提到，若過度樂觀地認為每個人都值得信任、相信人性本善，可能忽略隱形競爭者及人類自私的一面，進而陷入危險；但反過來說，若因為看見社會中的醜惡面，就完全不再相信人性，也會走向另一個極端。（編輯：林克倫）1151215
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：國防預算、沈伯洋、九合一
+
+
+---
+### 陸軍M1A2T戰車首度聯勇測考　官兵不畏落山風做足準備
+
+*2026-12-15 22:14｜更新：2026-12-16 11:24｜吳書緯*
+
+（中央社記者 吳書緯 屏東15日電）陸軍聯兵584旅昨天起在恆春三軍聯訓基地，展開為期5天「三軍聯合火力實彈測考115之5、6號」營實彈測考，這是M1A2T戰車首度參與聯勇測考，受測官兵今天不畏落山風，實施戰備檢查與戰車機動等項目，為今晚與明天的實彈射擊做好準備。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261215%2F1350x900_wmky_0_C20261215000191.jpg&q=75" alt="陸軍584旅M1A2T戰車15日於恆春五里亭集結場，進行戰車機動項目。中央社記者吳書緯攝 115年12月15日"></div><p align="center"><em>陸軍584旅M1A2T戰車15日於恆春五里亭集結場，進行戰車機動項目。中央社記者吳書緯攝 115年12月15日</em></p>
+
+中央社記者今天下午前往位於恆春的五里亭集結場，採訪584旅進行聯勇測考。時值恆春地區著名的落山風盛行時節，現場不時颳起廣廣沙塵，但是584旅官兵不畏風勢，有條不紊地為M1A2T戰車、雲豹八輪甲車等主戰裝備進行檢整。
+
+584旅此次共出動2個營兵力參與聯勇測考，共計由40輛M1A2T戰車、15輛雲豹甲車等車輛組成2個戰鬥隊，當裝備檢整完成後，聯兵三營的戰、甲車依序發動引擎，開始進行戰車機動項目。
+
+隨後，聯兵三營的戰、甲車陸續開往保力山訓場，熟悉測考時的日間攻擊路線，進行不帶彈的戰備跑位；聯兵一營的官兵則開始進行戰備檢查，進行驗證、驗槍、試戴防毒面具等整備，三軍聯訓基地的教官逐一對每位官兵進行身分驗證。
+
+陸軍第六軍團指出，六軍團聯合兵種第584旅M1A2T戰車首度參與三軍聯合作戰訓練測考，是M1A2T戰車從換裝訓練走向部隊整體運用的重要里程碑，尤其聯勇測考著重驗證部隊指揮管制與協同能力，可適時檢視新式戰車接裝後的訓練成果，能否發揮其戰術價值。（編輯：林克倫、楊凱翔）1151215
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261215%2F1350x900_wmky_0_C20261215000192.jpg&q=75" alt="陸軍584旅官兵15日於恆春五里亭集結場，進行戰備檢查。中央社記者吳書緯攝 115年12月15日"></div><p align="center"><em>陸軍584旅官兵15日於恆春五里亭集結場，進行戰備檢查。中央社記者吳書緯攝 115年12月15日</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261215%2F1350x900_wmky_0_C20261215000193.jpg&q=75" alt="配賦30公厘鏈砲的CM34雲豹甲車15日於五里亭集結場行駛，準備駛向保力山訓場。中央社記者吳書緯攝 115年12月15日"></div><p align="center"><em>配賦30公厘鏈砲的CM34雲豹甲車15日於五里亭集結場行駛，準備駛向保力山訓場。中央社記者吳書緯攝 115年12月15日</em></p>
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：M1A2T戰車、雲豹甲車
+
+
+---
+### 川普G20盛情款待習近平　兩人互動熱絡卻缺實質進展
+
+*2026-12-16 10:58｜更新：2026-12-16 11:30｜陳昱婷*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F1024x682_wmkn_638039168958_0.jpg&q=75" alt="美國總統川普（右）與中國國家主席習近平（左）今年4度會晤，雙方不斷營造隆重排場。圖為15日兩人在晚宴前互動。（美聯社）"></div><p align="center"><em>美國總統川普（右）與中國國家主席習近平（左）今年4度會晤，雙方不斷營造隆重排場。圖為15日兩人在晚宴前互動。（美聯社）</em></p>
+
+（中央社華盛頓15日綜合外電報導）中國國家主席習近平堪稱是這場20國集團（G20）峰會最受矚目的貴賓。儘管美中在貿易及全球衝突議題上存在摩擦，美國總統川普仍明顯將接待重心放在習近平身上。
+
+美聯社報導，全球兩大經濟體領袖握手致意，隨後一同步入晚宴會場。在拍攝大合照時，習近平與川普更是肩並肩站在最前排的正中央。
+
+在與各國領袖舉行的正式會議中，習近平也坐在川普身旁。習近平更是唯一與川普私下共進晚餐的世界領袖。相較之下，部分美國盟友的領袖甚至未能與川普單獨會面。
+
+川普今天在G20峰會結束後，準備與中國國家主席習近平共進晚宴前，向習近平說：「我的朋友，你好嗎？」
+
+川普昨天在峰會開幕、介紹習近平出場時也曾表示：「他受到所有人的尊重，尤其是我。」
+
+習近平今天則感謝川普「舉辦了一場無與倫比、令人難忘且美好的歡迎晚宴」，並感謝美方「對中國代表團的熱情款待」。
+
+今年川普與習近平4度面對面會晤，雙方不斷營造隆重排場，從親自前往機場迎賓，到舉辦精心安排的儀式，表面上都是為了向對方示好。
+
+然而，兩人看似親近的互動並未轉化為實質成果，對於中國商品大量湧入全球市場，以及人工智慧（AI）快速發展帶來的風險等挑戰，雙方都未達成正式協議。
+
+除了可能延長將於下個月到期的貿易休戰協議外，外界原本就不預期川普與習近平4度會晤後能取得任何突破。就連美國高層官員在G20峰會前就告訴記者，不要期待習近平與川普之間會進行任何重大談判。
+
+對川普而言，這種私人情誼或許只是權宜之計。川普今天回答記者提問時表示，他對兩人的關係「並不引以為傲」。川普說：「我們只是相處得來，這是件好事。」
+
+川普在與習近平舉行私人晚宴前數小時表示，兩人會面時，「我們會討論一些事情，以避免問題發生」。
+
+川普說：「我們兩人關係良好，這對我們國家非常有利，對中國也一樣。」（編譯： 陳昱婷 ）1151216
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：人工智慧、美國、美中、習近平、川普、中國、20國集團
+
+
+---
 ### G20峰會第2天4大看點　俄羅斯打破孤立、美中互動熱絡
 
-*2026-12-16 10:42｜更新：2026-12-16 10:53｜李佩珊*
+*2026-12-16 10:42｜更新：2026-12-16 11:23｜李佩珊*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/1024x576_wmkn_744911651616_0.jpg?w=1200&ssl=1&quality=75" alt="G20峰會15日繼續議程，美國總統川普（右）在會議上與中國國家主席習近平（前中）、英國首相柏南（前左）交談。（美聯社）"></div><p align="center"><em>G20峰會15日繼續議程，美國總統川普（右）在會議上與中國國家主席習近平（前中）、英國首相柏南（前左）交談。（美聯社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F1024x576_wmkn_744911651616_0.jpg&q=75" alt="G20峰會15日繼續議程，美國總統川普（右）在會議上與中國國家主席習近平（前中）、英國首相柏南（前左）交談。（美聯社）"></div><p align="center"><em>G20峰會15日繼續議程，美國總統川普（右）在會議上與中國國家主席習近平（前中）、英國首相柏南（前左）交談。（美聯社）</em></p>
 
 （中央社佛州多羅15日綜合外電報導）美國總統川普今天在佛羅里達州高爾夫度假村主持20國集團（G20）峰會第2天議程，先討論人工智慧（AI）議題，晚間再與中國國家主席習近平共進晚餐，這是兩人今年第4度會晤。
 
@@ -414,127 +1154,19 @@
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：普丁、范斯、人工智慧、盧比歐、澤倫斯基、戰略暨國際研究中心、魯拉、習近平、馬斯克、烏克蘭
-
-
----
-### 道路搭舞台棚架　北市建管處：未依規申請優先查拆
-
-*2026-12-16 10:42｜劉建邦*
-
-（中央社記者 劉建邦 台北16日電）台北市建管處今天表示，團體及機關等單位在道路辦理展演等相關活動，應先取得路權並申請核准核可後，才能搭建舞台或棚架，發現未依規定申請擅自搭建，將依法優先查報拆除。
-
-台北市建築管理工程處發布新聞資料提及，機關、學校、依法登記或立案團體及法人辦理展演、集會遊行等活動時，如有搭設舞台或攤棚等臨時性建築物需求，應依相關規定申請。
-
-建管處指出，申請人應先向道路主管機關或土地所有權人取得路權或土地同意書，並依台北市展演用臨時性建築物管理辦法備妥文件，向建管處申請核准後才能搭建，發現未依規定申請擅自搭建，將依法優先查報拆除。
-
-建管處指出，舞台面積超過100平方公尺或臨時性建物高度6公尺以上，應委託建築師於展演活動20天前申請，舞台面積超過30平方公尺或臨時性建物高度在4公尺以上且未遮蔽，應於施工3天前申請，未達2項規模，免辦理竣工勘驗，但須於展演活動前申請核准後才能搭建及使用。
-
-建管處表示，展演用臨時性建物應於使用期限屆滿時自拆完畢，若要申請延長使用期限，應於原核准期限內，依法重新申請。
-
-建管處指出，如未依規定申請擅自搭建，將以違章建築論處，並會即時強制拆除辦理。為方便民眾申請，相關申請作業已於官方網站提供線上服務，有需求民眾可多利用。（編輯：張銘坤）1151216
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：台北市建築管理工程處、台北市
-
-
----
-### 國安局巡查630多處營區周邊問題場所　防中共滲透
-
-*2026-12-16 10:36｜更新：2026-12-16 10:44｜楊堯茹*
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20260711/2000x1333_wmkn_28035109071006_0.jpg?w=1200&ssl=1&quality=75" alt="兩岸關係示意圖。（Shutterstock圖庫）"></div><p align="center"><em>兩岸關係示意圖。（Shutterstock圖庫）</em></p>
-
-（中央社記者 楊堯茹 台北16日電）媒體報導，中共藉由地下錢莊吸收軍人。國安局長蔡明彥今天表示，國安局去年初對全國營區進行盤點，有約630個在營區周邊的問題場所，並動員警政署、憲指部定期巡查，同時對部隊宣導。
-
-媒體引述國安官員報導，中共透過多重管道對台滲透，包括代辦中國身分證，也有黑幫在營區周邊經營地下錢莊借錢給軍人，藉此吸收軍人投共，甚至連基地附近檳榔攤、小吃店都知道軍人財務狀況。
-
-立法院外交及國防委員會審查116年度中央政府總預算案關於國家安全局收支公開及機密部分，另處理院會交付115年度中央政府總預算決議，國家安全局預算凍結案等6案，蔡明彥列席說明。
-
-蔡明彥會前接受媒體聯訪表示，國安局去年初針對全國所有營區全面盤點，包括國防部、海巡署營區，發現約630幾個比較有問題的場所在營區周邊，包括地下錢莊、小吃店或特種營業場所。盤點後也動員包括警政署、憲指部，憲兵跟警察定期到這些場所查察、巡查。
-
-蔡明彥指出，同時也在部隊向官兵宣導，盡量不要進出營區周邊問題場所，因為中共可能利用這些據點經營部隊人際關係或是利誘，吸取軍事情報作為交換，這部分已有專案在處理。
-
-此外，媒體關切中共介選台灣九合一選舉。蔡明彥說，選前就提到這次的精準介選，包括運用AI工具生成大量社群媒體帳號，以及大量圖卡、文字或擬真化影音進行傳散，並透過大數據分析，針對不同受眾的閱讀偏好進行投放，達到精準介選目的；也鎖定特定比較有政治意涵的對象進行爭訊傳散。
-
-蔡明彥強調，國安局正發展新AI工具應對，也針對問題帳號的查找溯源及爭議訊息的網絡傳散建立快速通報。國安局把九合一選舉當成明年總統大選的操兵，讓國安情報機關在應處爭議訊息上有完善機制，行政院也在評估選罷法修法等作為。（編輯：萬淑彰）1151216
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：國家安全局、立法院、憲指部、蔡明彥、國安局、中共、九合一選舉
-
-
----
-### 藝人出席北京活動引爭議　李洋透露當選手時積極維護尊嚴
-
-*2026-12-16 10:34｜黎建忠*
-
-（中央社記者 黎建忠 台北16日電）台灣藝人近日出席北京相關活動，並做出政治表態引發爭議，運動部長李洋今天在立院受訪時表示，「自己並不清楚藝人的相關細節」，但也提到運動員過去也曾在選手證的部分遭到打壓。
-
-台灣藝人明道、吳克群日前出席北京「中國文聯」與「中國作協」全國代表大會開幕式引發政治表態爭議，李洋今天在立院被問到這個問題時僅表示：「自己後來有看到這個新聞，但並不清楚相關細節。」
-
-當被問到運動員在出國比賽時是否也會遇到被打壓的情況，李洋強調，「之前我們出國比賽時，比較可能在選手證上面遇到類似的情況，當下就會透過教練團還有一些方式去告知並且維護我們的基本尊嚴。」
-
-他也提到，未來運動部也會持續和各單項協會保持溝通，要求協會出國比賽時要維持選手的對等關係。（編輯：張國政）1151216
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=1200&ssl=1&quality=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：吳克群、運動部、明道、北京、李洋
+標籤：普丁、范斯、人工智慧、盧比歐、澤倫斯基、魯拉、習近平、馬斯克、烏克蘭、海湖俱樂部
 
 
 ---
@@ -544,7 +1176,7 @@
 
 （中央社邁阿密15日綜合外電報導）日本首相高市早苗今天在20國集團（G20）峰會場邊與中國國家主席習近平交談約90秒，是兩國去年因「台灣有事」說導致日中關係惡化以來，雙方進行時間最長的一次對話。
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/2000x1495_wmkn_71135130956153_0.jpg?w=1200&ssl=1&quality=75" alt="日本首相高市早苗15日（右）出席G20峰會，與中國國家主席習近平（左）握手。（共同社）"></div><p align="center"><em>日本首相高市早苗15日（右）出席G20峰會，與中國國家主席習近平（左）握手。（共同社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F2000x1495_wmkn_71135130956153_0.jpg&q=75" alt="日本首相高市早苗15日（右）出席G20峰會，與中國國家主席習近平（左）握手。（共同社）"></div><p align="center"><em>日本首相高市早苗15日（右）出席G20峰會，與中國國家主席習近平（左）握手。（共同社）</em></p>
 
 彭博報導，高市早苗今天稍晚在記者會上表示，中國甘肅省會寧縣日前發生強震並造成至少61人罹難，她在對話中向習近平表示日本願意提供協助。
 
@@ -566,435 +1198,19 @@
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：張茗喧、台灣有事、習近平、高市早苗、日本、中國、20國集團
-
-
----
-### 年底旅運高峰　高鐵週六加開3班南港與台中區間半程車
-
-*2026-12-16 10:27｜更新：2026-12-16 10:40｜黃巧雯*
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/2000x1334_wmky_9403816494978_202508210163000000.jpg?w=1200&ssl=1&quality=75" alt="台灣高鐵宣布，12月19日至明年1月30日，週六加開3班行駛南港與台中間半程車。圖為高鐵台北站搭車民眾。（中央社檔案照片）"></div><p align="center"><em>台灣高鐵宣布，12月19日至明年1月30日，週六加開3班行駛南港與台中間半程車。圖為高鐵台北站搭車民眾。（中央社檔案照片）</em></p>
-
-（中央社記者 黃巧雯 台北16日電）年底旅運需求高峰，加上週末南北各地常有大型活動，台灣高鐵今天宣布，12月19日至明年1月30日，週六加開3班行駛南港與台中間半程車，以滿足桃園、新竹旅客週末旅運需求。
-
-台灣高鐵發布新聞稿指出，這次增開包括2班北上（上午9時4分、上午11時4分台中發車）、1班南下（晚間9時55分南港發車），行駛日為12月19日、明年1月9日、1月16日、1月23日及1月30日，旅客可自12月17日凌晨0時起，透過高鐵各銷售通路，依預售時程購票。
-
-針對新竹站12日中午啟動人潮管制原因，台灣高鐵說明，主要是當天上午10時至12時、短短2小時內，旅客人數較同期瞬間增加約30%，以致當日在新竹站的自由座旅客等候時間較長。
-
-台灣高鐵強調，人潮管制是為避免月台過度擁擠、影響旅客安全的必要措施，因此未來仍將繼續視人潮狀況，常態化啟動人潮管制，以維護安全及乘車品質，敬請旅客配合諒解。
-
-台灣高鐵表示，高鐵各車站自12月起，常態化視自由座排隊人數，啟動人潮管制，經持續觀察並滾動檢討，參考12月12日新竹站人潮管制經驗，決定進一步擴大週六運能，並落實人潮管制，希望雙管齊下減少自由座旅客等候時間，同時持續提升整體乘車品質及對號座旅客搭乘的舒適度。
-
-為避免自由座旅客久候，台灣高鐵指出，特別設有「自由座等候時間」預估燈號服務，提醒自由座旅客前往車站前，先透過高鐵企業網站、「T-EX行動購票」App，查詢車站人潮燈號，掌握等候及管制時間，避開尖峰時段、選擇綠燈時段搭車，或利用其他交通運具分流搭乘，確保行程順暢。
-
-台灣高鐵表示，近期針對北部3站、桃園、台中等常態化啟動人潮管制措施，實施以來，旅客普遍反映乘車秩序已有顯著提升，為進一步維護乘車品質，讓對號座與自由座的旅客都能順利、舒適地搭乘，將持續檢視服務流程與執行細節，並透過調度增加運能，敬請旅客配合車站引導及管制措施，共同維護乘車品質。（編輯：李錫璋）1151216
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：桃園、台灣高鐵、台中、新竹站、南港
-
-
----
-### 花蓮縣府寒冬送暖 獨居老人生活物資配送啟動
-
-*2026-12-16 10:25｜李先鳳*
-
-（中央社記者 李先鳳 花蓮縣16日電）近期氣溫逐漸下降，關懷獨居長者生活需求，花蓮縣政府持續推動獨居老人生活物資發放，第二期物資（洗漱禮盒及毛毯1條）發放作業委由物流業者辦理，自今天起啟動配送。
-
-花蓮縣政府社會處表示，獨居老人生活物資採分期方式辦理，第一期物資（洗漱禮盒及沖泡飲品4袋）已於近期完成發放。針對原列冊長者因死亡或搬遷至其他縣市所剩餘的物資，縣府將妥善調配，後續優先提供新造列冊的本縣獨居長者，確保物資資源有效運用，讓有需要的長者也能及時獲得生活支持。
-
-第二期物資（洗漱禮盒及毛毯1條）發放作業委由物流業者辦理，自16日起啟動配送。本次物資以橘黃色提袋，袋面特別印有「繁花盛開」及「花蓮縣政府關心您」字樣，傳遞縣府對獨居長者的關懷與祝福。透過物流配送方式，將生活物資儘速送達長者手中，適時提供生活所需及保暖品。
-
-花蓮縣政府表示，持續以獨居長者的生活照顧與安全維護為核心，落實日常關懷及適時協助，讓每位獨居長者都能獲得妥善照顧；也提醒長者及家屬提高防詐警覺，本次物資發放為縣府辦理關懷服務，配送人員不會要求長者提供銀行帳戶、金融卡、存摺、密碼或驗證碼，也不會以配送物資為由要求支付費用。
-
-若接獲不明電話或訊息，要求匯款、提供個人金融資料，或有其他可疑情形，務必提高警覺，切勿輕信或依指示操作。若有疑慮可撥打165反詐騙專線查證，或向縣府社會處洽詢，電話：03-8227171分機383。（編輯：李淑華）1151216
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=1200&ssl=1&quality=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：花蓮縣政府、花蓮縣、社會處
-
-
----
-### 羅馬大學辦台灣講座　台義學者剖析台海印太關鍵角色
-
-*2026-12-16 10:19｜更新：2026-12-16 10:51｜黃雅詩*
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/1200x900_wmky_0_C20261216000018.jpg?w=1200&ssl=1&quality=75" alt="羅馬第三大學（Roma Tre）15日舉行「台灣講座」研討會，台義學者深度剖析印太變局。中央社記者黃雅詩羅馬攝 115年12月16日"></div><p align="center"><em>羅馬第三大學（Roma Tre）15日舉行「台灣講座」研討會，台義學者深度剖析印太變局。中央社記者黃雅詩羅馬攝 115年12月16日</em></p>
-
-（中央社記者 黃雅詩 羅馬15日專電）羅馬第三大學（Roma Tre）15日舉行「台灣講座」研討會，台義學者深度剖析印太變局。淡江大學榮譽教授林若雩認為，台灣可扮演美國與印太盟友的「戰略橋梁」；義國學者則分析，台海若爆衝突，北約雖難直接出兵但恐在4種情境下間接捲入，且義大利在「川普2.0」時代仍將持續深耕印太。
-
-這場長達3.5小時的研討會吸引80多位義大利學生參與，由羅馬三大外國語言文化系主任特雷卡（Simone Trecca）開場致詞，計畫負責教授隆巴迪（Rosa Lombardi）主持。
-
-特雷卡盛讚推動「台灣講座」成果豐碩，已陸續舉行多項活動，包括介紹台灣文學、作家交流會、翻譯工作坊等，該系所將持續推動倡議，加強與台灣學者、機構合作，在義大利培訓對台灣文學與文化感興趣的新一代研究者。
-
-擔任台灣東南亞與南亞協會理事長的林若雩受邀擔任主講者。談到台灣角色，林若雩認為可扮演美國與印太盟友之間的「戰略橋梁」，台灣可善用區域經濟網絡與產業投資能量，例如透過「新南向政策」，在不觸及政治主權敏感議題下，促進美國與東協（ASEAN）及太平洋島國之間深化實質關係。
-
-林若雩表示，台灣長期站在對抗網路攻擊、海底電纜破壞、假訊息滲透的前線，因此台灣也可作為應對「灰色地帶」戰術與認知戰的專業輸出者，以及印太地區「民主價值與良善治理」的燈塔，藉著「全球合作暨訓練架構」（GCTF）等多邊平台，與理念相近國家合作。
-
-在軍事面，林若雩認為，台灣可發揮「地緣戰略嚇阻」功能，因為台灣是第一島鏈關鍵支柱，可運用不對稱防衛能力與海域覺知（Maritime Domain Awareness），防止他方將軍力投射至更廣闊的太平洋區域，藉此維繫區域平衡；此外台灣是高科技與供應鏈樞紐，對於全球經濟安全具有重要意義。
-
-對於台義關係，林若雩表示，台義在產業有強大互補性，未來若能進一步深化其他領域合作，例如海底電纜保護、應對混合威脅、金融連結、學術對話，將有助將台義關係推向新高度。
-
-● 台海若爆衝突 義學者：北約恐透過4情境間接捲入
-
-羅馬第三大學教授拉蒂（Luca Ratti）探討美、歐與北約（NATO）的亞洲戰略，他認為若台海發生衝突，北約直接軍事介入的可能性極低，因為北約行動的門檻極高，需要成員一致同意；此外，歐洲缺乏遠程兵力投射能力，目前軍事重心仍在威懾俄羅斯。
-
-不過拉蒂分析，北約即使未直接出兵台海，仍可能在4種情境下被間接捲入衝突。第一是「美國本土遭襲」，若美中衝突升級開戰，此時美國可引用北約共同防禦條款尋求歐洲協助。第二是「雙戰區連動危機」，中國可能促使俄羅斯在歐洲同步製造軍事危機以牽制西方軍力，形成美軍在印太作戰、北約在歐洲作戰的局面。
-
-第三是「歐洲防務替補」，類似1950年代韓戰模式，當美軍艦艇、戰機與彈藥調往印太時，歐洲盟友可接管歐洲當地常規防禦，替美國分擔防務以釋放資源。第四是組「志願聯盟」，拉蒂認為這是最可能發生情況，英、法、加拿大等個別國家加入由美國主導的聯盟，其他成員國則提供情報共享、網路防禦、後勤補給及經濟制裁。
-
-談到美國對台政策，拉蒂認為「具高度延續性」，儘管外界擔憂美國總統川普（Donald Trump）為了貿易利益與中國達成犧牲台灣的交易，但事實上美方並未向中國做出重大讓步，美國對台支持在國會擁有跨黨派共識，且深植於行政體系，整體來說美國對台政策有高度穩定性。
-
-不過拉蒂也提到美台關係存在三個潛在風險，美國近期介入伊朗局勢，不僅促使美方尋求中國協助施壓伊朗，也消耗了台海若衝突所需的武器庫存；同時，川普在期中選舉後的政治地位下滑，加上美國民眾對海外軍事干預的意願降低，可能讓中國趁中東危機進一步擴大國際影響力。
-
-● 川普2.0不再施壓 專家揭義大利續留印太4大原因
-
-羅馬國際研究大學（UNINT）博士泰爾米內（Lorenzo Termine）則分析義大利在印太地區的戰略轉變，從傳統只關注「擴大地中海」影響力，到近年積極向印太投射軍力。他透露直至2022年，義大利國防單位的內部文件還曾明確指出，印太地區並不在義大利核心利益範圍內。
-
-泰爾米內表示，義大利自2023年對參與印太地區出現實質轉變，正式啟動常態化輪換部署軍艦並積極參與多國軍演，尤其在2024年派「加富爾號」航艦打擊群赴印太長期部署，另派軍參加環太平洋軍演。義大利2023年與日本建立戰略夥伴關係，並與英、日共同推動第六代戰機研發計畫（GCAP）。
-
-對於義大利為何轉向積極的印太戰略，泰爾米內表示，他曾在研究中訪談多位政治外交人士，多方消息透露主要驅力是「美國壓力」。美國前總統拜登（Joe Biden）政府要求歐洲盟友分擔印太威懾責任，促使義大利在2023年底決定退出中國「一帶一路」倡議，並增加在印太地區的參與。
-
-不過美國「川普2.0」政府上任後立場改變，泰爾米內表示，美方多次公開要求歐洲盟友把資源集中回歐陸承擔常規防禦，不再看重歐洲在印太的軍事存在，但義大利的印太軍事部署並未因此停止，近兩年仍持續派艦到印太地區，他認為主要有四大原因。
-
-第一是「維護經濟與供應鏈安全」，義大利在疫情後深刻體認自身經濟與印太地區高度互賴。第二是「大型海軍資產訓練」，地中海海域空間相對受限，義國航艦戰機需要在太平洋廣闊海域訓練。第三是建立「超越華盛頓」的多邊軍事關係，拓展日、韓、菲、印、澳等國合作。第四是「軍售利益」，例如在俄烏戰爭爆發後，越南削減了高達80%的俄製武器採購，留下龐大軍備市場真空，有利義大利搶占軍工出口商機。（編輯：田瑞華）1151216
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/1200x900_wmky_0_C20261216000019.jpg?w=1200&ssl=1&quality=75" alt="淡江大學榮譽教授林若雩（中）受邀到羅馬第三大學擔任台灣講座主講人，會議由外國語言文化系主任特雷卡（Simone Trecca）（右）開場致詞，計畫負責教授隆巴迪（Rosa Lombardi）（左）主持。中央社記者黃雅詩羅馬攝 115年12月16日"></div><p align="center"><em>淡江大學榮譽教授林若雩（中）受邀到羅馬第三大學擔任台灣講座主講人，會議由外國語言文化系主任特雷卡（Simone Trecca）（右）開場致詞，計畫負責教授隆巴迪（Rosa Lombardi）（左）主持。中央社記者黃雅詩羅馬攝 115年12月16日</em></p>
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/900x1200_wmky_0_C20261216000020.jpg?w=1200&ssl=1&quality=75" alt="羅馬第三大學（Roma Tre）15日舉行「台灣講座」研討會，羅馬三大教授拉蒂（Luca Ratti）探討美、歐與北約的亞洲戰略，他認為若台海發生衝突，北約直接軍事介入的可能性極低，但可能間接捲入衝突。中央社記者黃雅詩羅馬攝 115年12月16日"></div><p align="center"><em>羅馬第三大學（Roma Tre）15日舉行「台灣講座」研討會，羅馬三大教授拉蒂（Luca Ratti）探討美、歐與北約的亞洲戰略，他認為若台海發生衝突，北約直接軍事介入的可能性極低，但可能間接捲入衝突。中央社記者黃雅詩羅馬攝 115年12月16日</em></p>
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/1200x900_wmky_0_C20261216000021.jpg?w=1200&ssl=1&quality=75" alt="羅馬國際研究大學（UNINT）博士泰爾米內（Lorenzo Termine）分析義大利在印太地區的戰略轉變。中央社記者黃雅詩羅馬攝 115年12月16日"></div><p align="center"><em>羅馬國際研究大學（UNINT）博士泰爾米內（Lorenzo Termine）分析義大利在印太地區的戰略轉變。中央社記者黃雅詩羅馬攝 115年12月16日</em></p>
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/900x1200_wmky_0_C20261216000022.jpg?w=1200&ssl=1&quality=75" alt="羅馬第三大學15日舉行台灣講座，長達3.5小時的研討會吸引80多位義大利學生參與。中央社記者黃雅詩羅馬攝 115年12月16日"></div><p align="center"><em>羅馬第三大學15日舉行台灣講座，長達3.5小時的研討會吸引80多位義大利學生參與。中央社記者黃雅詩羅馬攝 115年12月16日</em></p>
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=1200&ssl=1&quality=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：新南向政策、海底電纜、羅馬、韓戰、台海、北約、義大利、拜登、俄烏戰爭、印太
-
-
----
-### 雲林斗六市長選舉驗票　藍綠雙方盼公平公正公開
-
-*2026-12-16 09:51｜更新：2026-12-16 10:01｜姜宜菁*
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/1600x900_wmky_0_C20261216000009.jpg?w=1200&ssl=1&quality=75" alt="雲林縣斗六市長選舉驗票16日展開，法院派出14組人力針對84個投開票所、近6萬票逐一檢視，藍綠雙方盼藉由司法檢驗，釐清相關疑慮。警方現場戒護，維持秩序。 中央社記者姜宜菁攝 115年12月16日"></div><p align="center"><em>雲林縣斗六市長選舉驗票16日展開，法院派出14組人力針對84個投開票所、近6萬票逐一檢視，藍綠雙方盼藉由司法檢驗，釐清相關疑慮。警方現場戒護，維持秩序。 中央社記者姜宜菁攝 115年12月16日</em></p>
-
-（中央社記者 姜宜菁 雲林縣16日電）雲林縣斗六市長選舉驗票今天展開，法院派出14組人力針對84個投開票所、近6萬票逐一檢視，藍綠雙方盼藉由司法檢驗，釐清相關疑慮。
-
-民進黨斗六市長候選人尹令瑛以27票之差落敗，因此她上月29日依法向法院聲請驗票，針對斗六市84個票匭近6萬張選票全面驗票。雲林地方法院今天派出14組人力，總共60人逐一檢視，重新計票。
-
-尹令瑛表示，上月28日開票當天，投開票所與中選會紀錄有差異，所以聲請重新計票。
-
-尹令瑛強調，絕非是市長的輸贏，而是尊重每張選票，今天在司法見證下，公平、公正、公開，期待得到最好的結果。
-
-尹令瑛委任律師江銘栗說，選舉過程中發生諸多選舉疏失，例如網路流傳的得票錯置，有待法院協助釐清。
-
-國民黨斗六市長當選人黃尤美說，藉由司法檢驗，讓選舉結果水落石出。
-
-黃尤美委任律師連郁婷指出，委託人坦然接受挑戰和檢驗，依據中選會最後結果，其實不會有太大變動，相信選務人員的運作值得被檢驗。（編輯：張國政）1151216
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=1200&ssl=1&quality=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：尹令瑛、雲林地方法院、中選會
-
-
----
-### 游錫堃訪談錄22日發表　陳水扁韓國瑜王金平將同台
-
-*2026-12-16 09:44｜葉素萍*
-
-（中央社記者 葉素萍 台北16日電）國史館今天表示，22日將在立法院舉辦「淬鍊：游錫堃訪談錄」新書發表會，邀請前總統陳水扁、立法院長韓國瑜、立法院前院長王金平及游錫堃出席致詞。
-
-國史館今天發布新聞稿指出，22日上午將在立法院群賢樓舉辦「淬鍊：游錫堃訪談錄」新書發表會，由國史館長陳翠蓮與主訪者、教授陳儀深介紹新書。
-
-國史館指出，游錫堃從政資歷豐富，早年曾任省議員，參與籌組民進黨，當選宜蘭縣第11、12屆縣長，後歷任黨政要職，是台灣民主化後首位先後擔任行政院長與立法院長的政治人物。
-
-國史館表示，游錫堃在行政院長任內，完成雪山隧道貫通等多項大型公共工程，進行第一次金融改革，並推展「挑戰2008：國家發展重點計畫」；立法院長任內則提出「優化國會功能」、「強化世代共贏」、「深化民主同盟」等方向，並舉辦多場台灣史相關展覽，致力為國家現代發展做出貢獻。
-
-國史館說，館方自2024年起推動「淬鍊：游錫堃訪談錄」計畫，深入記錄游錫堃從黨外運動到執政、從地方到中央主持行政、立法兩院期間的親身經歷，為觀察戰後台灣政治轉型提供重要視角，也為研究民主化議題奠定基礎。（編輯：蘇龍麒）1151216
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=1200&ssl=1&quality=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：韓國瑜、陳水扁、立法院、游錫堃、陳儀深、國史館、王金平
-
-
----
-### 川習4會　蔡明彥：關注美中貿易戰休兵是否延期
-
-*2026-12-16 09:42｜楊堯茹*
-
-（中央社記者 楊堯茹 台北16日電）G20峰會落幕，國際聚焦美中領導人今年第4度會面。國安局長蔡明彥今天表示，川習會是在戰略競爭關係下營造有限穩定，歷次會面都沒有看到爭議議題的根本解決，無法預期這次會有重大進展或突破，但可關注貿易戰休兵是否再次延期。
-
-美國主辦的20國集團（G20）峰會於美國時間15日下午落幕，美國總統川普（Donald Trump）在會後記者會上表示，稍晚將和中國國家主席習近平討論AI護欄的議題，若中國設護欄，美國也會設。
-
-蔡明彥上午列席立法院外交及國防委員會，會前接受媒體聯訪表示，從整體來看，川習會是在戰略競爭關係下營造有限穩定。兩國領導人互動氣氛非常友好，但在爭議議題包括AI競爭、科技管制和經貿爭議、關稅施壓等，在歷次川習會都沒有看到根本解決，因此無法預期這次川習會會有重大進展或突破。
-
-蔡明彥提到，美國國會即將換屆，新國會可能對於美中競爭議題會給行政部門更大壓力，未來持續關注是否對美中關係後續發展形成新的制約。
-
-蔡明彥指出，這次川習會可以特別注意的是，針對美中貿易戰休兵會不會再進一步延期，可能會是這次觀察的主要指標，可以當成溫度計來觀察。（編輯：謝佳珍）1151216
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：川習會、立法院、蔡明彥、習近平、國安局、美中貿易戰、川普
-
-
----
-### 談直播抖內　沈伯洋：對齊政治獻金法揭露用途
-
-*2026-12-15 23:38｜更新：2026-12-16 09:00｜許維庭*
-
-（中央社記者 許維庭 、林敬殷台北15日電）民進黨立委沈伯洋今晚在直播談及網友捐款爭議時表示，相關法規應規範抖內（donate）的來源及用途，在尚未修法前，他會以政治獻金法作為最高標準，「用對齊政治獻金法的方式」，揭露抖內款項的用途。
-
-今年九合一選舉代表民進黨參選台北市長的沈伯洋，高票落選後，重新開設直播節目，上週的首播同時觀看人數突破14萬人，抖內金額突破新台幣200萬元；今天直播不到半小時，同時觀看人數突破15萬人，抖內金額也再次刷新紀錄、突破300萬元。
-
-談及直播抖內爭議，沈伯洋表示，抖內具有「勞務性質」，類似政治人物上政論節目領取通告費，都是提供一定勞務後取得報酬。他說，相關法規應規範「錢的來源」以及「錢的用途」。
-
-沈伯洋指出，首先，錢的來源，雖然抖內主要來自網友，但也可能來自境外的網友並涉及不同幣別，且抖內的資金來源可能也會有問題，所以應該要建立相關規範。
-
-至於錢的用途，沈伯洋說，政治獻金法規定政治人物收取的政治獻金不能亂用，只能用在競選或做公益，這2大方向；有人質疑他涉及政治獻金，但他目前並非參選人，而是以立委身分從事公共活動，並不適用政治獻金法的規範。
-
-不過，沈伯洋指出，在尚未修法前，他會以政治獻金法作為最高標準，「用對齊政治獻金法的方式」，揭露抖內款項用途，大家也不太需要太擔憂，「我會告訴大家，要怎麼樣把這筆錢用在『善』這件事情上面」。（編輯：林克倫）1151215
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：沈伯洋、政治獻金
-
-
----
-### 沈伯洋談國防預算最怕「拖」　錯過採購時機傷害大
-
-*2026-12-15 23:11｜更新：2026-12-15 23:41｜許維庭*
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261215/1333x900_wmky_0_C20261215000089.jpg?w=1200&ssl=1&quality=75" alt="一名女性實況主日前在台北松菸文創園區周邊開直播，遭路人以「台灣有國安危機」為由上前質疑拍街景動機，引發討論。民進黨立委沈伯洋（圖）15日出席立法院程序委員會後受訪表示，台灣現在面臨中國的威脅，大家有警覺心絕對不是壞事，但是警覺心要用對地方。中央社記者趙世勳攝 115年12月15日"></div><p align="center"><em>一名女性實況主日前在台北松菸文創園區周邊開直播，遭路人以「台灣有國安危機」為由上前質疑拍街景動機，引發討論。民進黨立委沈伯洋（圖）15日出席立法院程序委員會後受訪表示，台灣現在面臨中國的威脅，大家有警覺心絕對不是壞事，但是警覺心要用對地方。中央社記者趙世勳攝 115年12月15日</em></p>
-
-（中央社記者 許維庭 、林敬殷台北15日電）民進黨立委沈伯洋今晚在直播節目表示，審查國防預算，重點不是在說「刪多少，或凍結多少」那麼簡單的問題，國防預算最怕的是「拖」，造成採購時機錯過了，或無法打入供應鏈，被其他國家捷足先登；近幾年各式各樣的拖，造成台灣非常多的傷害。
-
-今年九合一選舉代表民進黨參選台北市長的沈伯洋，高票落選後，重新開設直播節目，上週的首播同時觀看人數突破14萬人，抖內金額突破新台幣200萬元；今天直播不到半小時，同時觀看人數突破15萬人，抖內金額也再次刷新紀錄、突破300萬元。
-
-沈伯洋今天在直播節目一開場就在組裝鋼彈模型，話題圍繞模型、鋼彈，並提供家長如何與玩遊戲的小孩互動，也比照上次直播，試玩一款由台灣團隊SAYIL GAMES開發、日本集英社發行的「BAKUDO 鬥球的悠莉亞」遊戲，節目後半段轉趨嚴肅，提及國防預算、直播引發國安疑慮，及抖內等議題。
-
-針對國防預算審查，沈伯洋表示，審查國防預算，重點不是在說「刪多少，或凍結多少」那麼簡單的問題，國防預算最怕的是「拖」，包括買的時機錯過了，本來要打入供應鏈，或開拓某一些市場，結果預算被拖了，這個時候可能就被別人捷足先登。
-
-沈伯洋說，拖的方式有很多，審或不審、亂刪、亂凍結，但其實最主要就是怕被拖，國防預算這幾年被各式各樣的拖延，造成非常多的傷害，令人非常的困擾。
-
-談及人的本性究竟是利己還是利他，沈伯洋說，有人問他這次選舉很多負面的抹黑，反映出社會存在不同的立場與價值觀，且並非所有人都會朝著相同目標前進，那人類的本性是利他，還是利己。
-
-他表示，這個問題本身就是陷阱，為何一定要在本善或本惡之間做選擇，「為什麼沒有中間型態」，在很多人類學的研究中，都告訴大家這個問題沒有絕對的答案。
-
-沈伯洋還介紹 Invisible Rivals（中譯：害群之人）這本書。他說，社會中存在一種「隱形競爭者」，也就是表面上假意與他人合作、遵守共同規則，但當他不用遵守規則就能獲取利益時，就會選擇不遵守，成為搭便車者，這類機會主義者在社會中占有一定比例，容易破壞人們對制度的信任。
-
-他指出，不要過度天真的認為要信任每一個人，這其實很危險，「當你在往前進的時候，你一定程度的警覺，其實是非常重要」。
-
-沈伯洋說，近日討論直播拍攝街景是否會引發國安疑慮時，他在講這件事情的重點，就是在講「規則」。有一定的規則，就可以避免「信任跟不信任」這件事情在過早的時候就浮上檯面，過早的把這個東西升高時，其實會很容易引起紛爭，反而造成更多的不信任，對方可能也就會用這個來當作攻擊。
-
-他也提到，若過度樂觀地認為每個人都值得信任、相信人性本善，可能忽略隱形競爭者及人類自私的一面，進而陷入危險；但反過來說，若因為看見社會中的醜惡面，就完全不再相信人性，也會走向另一個極端。（編輯：林克倫）1151215
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：國防預算、沈伯洋、九合一
-
-
----
-### 陸軍M1A2T戰車首度聯勇測考　官兵不畏落山風做足準備
-
-*2026-12-15 22:14｜更新：2026-12-15 22:36｜吳書緯*
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261215/1350x900_wmky_0_C20261215000191.jpg?w=1200&ssl=1&quality=75" alt="陸軍584旅M1A2T戰車15日於恆春五里亭集結場，進行戰車機動項目。中央社記者吳書緯攝 115年12月15日"></div><p align="center"><em>陸軍584旅M1A2T戰車15日於恆春五里亭集結場，進行戰車機動項目。中央社記者吳書緯攝 115年12月15日</em></p>
-
-（中央社記者 吳書緯 屏東15日電）陸軍聯兵584旅昨天起在恆春三軍聯訓基地，展開為期5天「三軍聯合火力實彈測考115之5、6號」營實彈測考，這是M1A2T戰車首度參與聯勇測考，受測官兵今天不畏落山風，實施戰備檢查與戰車機動等項目，為今晚與明天的實彈射擊做好準備。
-
-中央社記者今天下午前往位於恆春的五里亭集結場，採訪584旅進行聯勇測考。時值恆春地區著名的落山風盛行時節，現場不時颳起廣廣沙塵，但是584旅官兵不畏風勢，有條不紊地為M1A2T戰車、雲豹八輪甲車等主戰裝備進行檢整。
-
-584旅此次共出動2個營兵力參與聯勇測考，共計由40輛M1A2T戰車、15輛雲豹甲車等車輛組成2個戰鬥隊，當裝備檢整完成後，聯兵三營的戰、甲車依序發動引擎，開始進行戰車機動項目。
-
-隨後，聯兵三營的戰、甲車陸續開往保力山訓場，熟悉測考時的日間攻擊路線，進行不帶彈的戰備跑位；聯兵一營的官兵則開始進行戰備檢查，進行驗證、驗槍、試戴防毒面具等整備，三軍聯訓基地的教官逐一對每位官兵進行身分驗證。
-
-陸軍第六軍團指出，六軍團聯合兵種第584旅M1A2T戰車首度參與三軍聯合作戰訓練測考，是M1A2T戰車從換裝訓練走向部隊整體運用的重要里程碑，尤其聯勇測考著重驗證部隊指揮管制與協同能力，可適時檢視新式戰車接裝後的訓練成果，能否發揮其戰術價值。（編輯：林克倫、楊凱翔）1151215
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261215/1350x900_wmky_0_C20261215000192.jpg?w=1200&ssl=1&quality=75" alt="陸軍584旅官兵15日於恆春五里亭集結場，進行戰備檢查。中央社記者吳書緯攝 115年12月15日"></div><p align="center"><em>陸軍584旅官兵15日於恆春五里亭集結場，進行戰備檢查。中央社記者吳書緯攝 115年12月15日</em></p>
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261215/1350x900_wmky_0_C20261215000193.jpg?w=1200&ssl=1&quality=75" alt="配賦30公厘鏈砲的CM34雲豹甲車15日於五里亭集結場行駛，準備駛向保力山訓場。中央社記者吳書緯攝 115年12月15日"></div><p align="center"><em>配賦30公厘鏈砲的CM34雲豹甲車15日於五里亭集結場行駛，準備駛向保力山訓場。中央社記者吳書緯攝 115年12月15日</em></p>
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：M1A2T戰車、雲豹甲車
-
-
----
-### 吳志中接受奧地利媒體專訪　強調台灣絕不能淪為大國談判籌碼
-
-*2026-12-15 21:10｜更新：2026-12-15 21:26｜楊堯茹*
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261215/1200x900_wmkn_0_C20261215000186.jpg?w=1200&ssl=1&quality=75" alt="外交部政務次長吳志中日前接受奧地利「薩爾茲堡訊息報」（Salzburger Nachrichten）專訪指出，期盼台奧建立更密切的溝通管道，增進雙方對話與交流。（外交部提供）中央社記者楊堯茹傳真 115年12月15日"></div><p align="center"><em>外交部政務次長吳志中日前接受奧地利「薩爾茲堡訊息報」（Salzburger Nachrichten）專訪指出，期盼台奧建立更密切的溝通管道，增進雙方對話與交流。（外交部提供）中央社記者楊堯茹傳真 115年12月15日</em></p>
-
-（中央社記者 楊堯茹 台北15日電）美國總統川普與中國國家主席習近平將舉行今年第4度會面。外交部政務次長吳志中接受奧地利媒體專訪指出，台灣絕不能淪為大國談判的籌碼，台美具有重大共同利益；中華民國台灣是主權國家，並非中國的一部分，無意挑釁中國，也無須另行宣布獨立。
-
-外交部今天發布新聞稿指出，吳志中於1日接受奧地利「薩爾茲堡訊息報」（Salzburger Nachrichten）專訪，相關報導於14日刊出。吳志中就美中關係動向、台美共同利益、中國對台威脅、台灣在全球科技供應鏈的關鍵地位，以及台奧對話等議題闡述台灣立場。
-
-談及美中領導人會晤，吳志中強調，台灣絕不能淪為大國談判的籌碼。台美具有重大共同利益，不僅涉及半導體產業，也攸關美國在印太地區的領導地位。台灣持續提高國防預算，展現強化自我防衛的決心。中華民國台灣是主權國家，並非中國的一部分，無意挑釁中國，也無須另行宣布獨立。
-
-吳志中指出，台灣與歐洲共享民主、自由等普世價值，台灣的經濟成長與發展成果展現民主自由社會的活力。然而，中國對台施壓與日俱增，除持續派遣軍機及軍艦侵擾台灣周邊海空域外，也透過網路攻擊、干擾海底電纜等混合戰手段威脅台灣安全。
-
-吳志中表示，中國不斷宣稱台灣是其一部分，並施壓國際社會接受其「一個中國」原則。然而，台灣人民享有民主自由及自主選擇的權利，絕不接受「一國兩制」。如果國際社會接受中國的「一個中國」原則論述，可能助長中國對台灣動武的企圖，因此國際社會持續支持台灣至關重要。
-
-吳志中強調，台灣在全球先進半導體及人工智慧（AI）供應鏈中扮演關鍵角色，一旦台海發生衝突，將對全球經濟造成重大衝擊，維護台海和平穩定符合國際社會的共同利益。談及台奧關係，吳志中期盼建立更密切的溝通管道，增進雙方對話與交流。（編輯：林克倫）1151215
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：人工智慧、海底電纜、美國、吳志中、外交部、半導體、習近平、川普、一國兩制
 
 
 ---
@@ -1024,17 +1240,17 @@
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：卡尼、薛恩鮑姆、墨西哥、魯拉、巴西、川普、加拿大、20國集團
 
@@ -1066,17 +1282,17 @@
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：伊朗戰事、人工智慧、日本銀行、西歐、半導體、升息、北美、日本、GDP
 
@@ -1086,7 +1302,7 @@
 
 *2026-12-16 09:38｜更新：2026-12-16 10:01｜蔡佳敏*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/2000x1500_wmky_80881698231155_202606050033000000.jpg?w=1200&ssl=1&quality=75" alt="輝達執行長黃仁勳。（中央社檔案照片）"></div><p align="center"><em>輝達執行長黃仁勳。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F2000x1500_wmky_80881698231155_202606050033000000.jpg&q=75" alt="輝達執行長黃仁勳。（中央社檔案照片）"></div><p align="center"><em>輝達執行長黃仁勳。（中央社檔案照片）</em></p>
 
 （中央社華盛頓15日綜合外電報導）「紐約時報」（The New York Times）今天引述知悉證詞內容的人士報導，輝達（Nvidia）執行長黃仁勳上週在國會一場閉門聽證會中承認，曾與比先前揭露更多的外籍人士發生性關係，其中包括至少一名在台灣的女性。
 
@@ -1112,17 +1328,17 @@
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：黃樂、人工智慧、輝達、黃仁勳、紐約時報、中國
 
@@ -1132,7 +1348,7 @@
 
 *2026-12-16 09:31｜更新：2026-12-16 09:54｜胡家綺*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/1350x900_wmky_0_C20261216000002.jpg?w=1200&ssl=1&quality=75" alt="西班牙大選變天後，看守總理桑傑士與贏得大選的保守派人民黨（PP）領袖費霍會談，拍板成立移交小組，正式推進政權交接。圖為選舉前夕馬德里市區人民黨競選文宣。中央社記者胡家綺馬德里攝 115年12月16日"></div><p align="center"><em>西班牙大選變天後，看守總理桑傑士與贏得大選的保守派人民黨（PP）領袖費霍會談，拍板成立移交小組，正式推進政權交接。圖為選舉前夕馬德里市區人民黨競選文宣。中央社記者胡家綺馬德里攝 115年12月16日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F1350x900_wmky_0_C20261216000002.jpg&q=75" alt="西班牙大選變天後，看守總理桑傑士與贏得大選的保守派人民黨（PP）領袖費霍會談，拍板成立移交小組，正式推進政權交接。圖為選舉前夕馬德里市區人民黨競選文宣。中央社記者胡家綺馬德里攝 115年12月16日"></div><p align="center"><em>西班牙大選變天後，看守總理桑傑士與贏得大選的保守派人民黨（PP）領袖費霍會談，拍板成立移交小組，正式推進政權交接。圖為選舉前夕馬德里市區人民黨競選文宣。中央社記者胡家綺馬德里攝 115年12月16日</em></p>
 
 （中央社記者 胡家綺 馬德里16日專電）西班牙大選變天後，看守總理桑傑士與人民黨領袖費霍14日會談，正式推進政權交接。兩位昔日政敵氣氛融洽，同意成立工作小組，費霍並邀極右翼民聲黨共同參與交接程序。
 
@@ -1140,7 +1356,7 @@
 
 在此之前，桑傑士已因「社會勞工黨」（PSOE）在11月29日國會大選失利而辭去黨秘書長職務，且不再擔任國會議員。
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/800x1200_wmky_0_C20261216000003.jpg?w=1200&ssl=1&quality=75" alt="西班牙右翼保守派人民黨（PP）在大選擊敗左翼社會勞工黨（PSOE）總理桑傑士後，黨魁費霍日前在總理府蒙克洛亞宮就政權交接與桑傑士舉行歷時逾兩小時的會談。圖為選前馬德里人民黨總部高掛的競選文宣「西班牙需要的改變」。中央社記者胡家綺馬德里攝 115年12月16日"></div><p align="center"><em>西班牙右翼保守派人民黨（PP）在大選擊敗左翼社會勞工黨（PSOE）總理桑傑士後，黨魁費霍日前在總理府蒙克洛亞宮就政權交接與桑傑士舉行歷時逾兩小時的會談。圖為選前馬德里人民黨總部高掛的競選文宣「西班牙需要的改變」。中央社記者胡家綺馬德里攝 115年12月16日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F800x1200_wmky_0_C20261216000003.jpg&q=75" alt="西班牙右翼保守派人民黨（PP）在大選擊敗左翼社會勞工黨（PSOE）總理桑傑士後，黨魁費霍日前在總理府蒙克洛亞宮就政權交接與桑傑士舉行歷時逾兩小時的會談。圖為選前馬德里人民黨總部高掛的競選文宣「西班牙需要的改變」。中央社記者胡家綺馬德里攝 115年12月16日"></div><p align="center"><em>西班牙右翼保守派人民黨（PP）在大選擊敗左翼社會勞工黨（PSOE）總理桑傑士後，黨魁費霍日前在總理府蒙克洛亞宮就政權交接與桑傑士舉行歷時逾兩小時的會談。圖為選前馬德里人民黨總部高掛的競選文宣「西班牙需要的改變」。中央社記者胡家綺馬德里攝 115年12月16日</em></p>
 
 過去在國會針鋒相對的兩位政敵，此次循正常程序並以友好態度展開對話；費霍在會後形容，整場會談氣氛融洽。
 
@@ -1156,173 +1372,29 @@
 
 本次會談也是費霍出任人民黨領袖以來，與桑傑士的第5度會晤。兩人首度會面是在2022年4月費霍甫當選黨魁之際，前次會晤則為2025年3月針對烏克蘭戰爭與國防預算磋商；雙方原定今年1月再次會面，但因哥多華省（Córdoba）阿達穆斯（Adamuz）高鐵相撞事故而取消。（編輯：唐聲揚）1151216
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/1337x900_wmky_0_C20261216000004.jpg?w=1200&ssl=1&quality=75" alt="西班牙大選結果向右轉，中間偏右的保守派人民黨（PP）預計將與極右派民聲黨（Vox）籌組新政府，人民黨黨魁費霍證實，已邀請民聲黨委任1名代表加入政權交接工作小組，並已獲得同意。圖為選前馬德里市區民聲黨競選文宣。中央社記者胡家綺馬德里攝 115年12月16日"></div><p align="center"><em>西班牙大選結果向右轉，中間偏右的保守派人民黨（PP）預計將與極右派民聲黨（Vox）籌組新政府，人民黨黨魁費霍證實，已邀請民聲黨委任1名代表加入政權交接工作小組，並已獲得同意。圖為選前馬德里市區民聲黨競選文宣。中央社記者胡家綺馬德里攝 115年12月16日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F1337x900_wmky_0_C20261216000004.jpg&q=75" alt="西班牙大選結果向右轉，中間偏右的保守派人民黨（PP）預計將與極右派民聲黨（Vox）籌組新政府，人民黨黨魁費霍證實，已邀請民聲黨委任1名代表加入政權交接工作小組，並已獲得同意。圖為選前馬德里市區民聲黨競選文宣。中央社記者胡家綺馬德里攝 115年12月16日"></div><p align="center"><em>西班牙大選結果向右轉，中間偏右的保守派人民黨（PP）預計將與極右派民聲黨（Vox）籌組新政府，人民黨黨魁費霍證實，已邀請民聲黨委任1名代表加入政權交接工作小組，並已獲得同意。圖為選前馬德里市區民聲黨競選文宣。中央社記者胡家綺馬德里攝 115年12月16日</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/1350x900_wmky_0_C20261216000005.jpg?w=1200&ssl=1&quality=75" alt="西班牙大選前，馬德里捷運站裡桑傑士及社會勞工黨（PSOE）文宣遭到反對者破壞。中央社記者胡家綺馬德里攝 115年12月16日"></div><p align="center"><em>西班牙大選前，馬德里捷運站裡桑傑士及社會勞工黨（PSOE）文宣遭到反對者破壞。中央社記者胡家綺馬德里攝 115年12月16日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F1350x900_wmky_0_C20261216000005.jpg&q=75" alt="西班牙大選前，馬德里捷運站裡桑傑士及社會勞工黨（PSOE）文宣遭到反對者破壞。中央社記者胡家綺馬德里攝 115年12月16日"></div><p align="center"><em>西班牙大選前，馬德里捷運站裡桑傑士及社會勞工黨（PSOE）文宣遭到反對者破壞。中央社記者胡家綺馬德里攝 115年12月16日</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/1350x900_wmky_0_C20261216000006.jpg?w=1200&ssl=1&quality=75" alt="西班牙大選前，馬德里捷運站裡桑傑士及社會勞工黨（PSOE）的競選文宣。中央社記者胡家綺馬德里攝 115年12月16日"></div><p align="center"><em>西班牙大選前，馬德里捷運站裡桑傑士及社會勞工黨（PSOE）的競選文宣。中央社記者胡家綺馬德里攝 115年12月16日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F1350x900_wmky_0_C20261216000006.jpg&q=75" alt="西班牙大選前，馬德里捷運站裡桑傑士及社會勞工黨（PSOE）的競選文宣。中央社記者胡家綺馬德里攝 115年12月16日"></div><p align="center"><em>西班牙大選前，馬德里捷運站裡桑傑士及社會勞工黨（PSOE）的競選文宣。中央社記者胡家綺馬德里攝 115年12月16日</em></p>
 
 ---
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：桑傑士、社會勞工黨、烏克蘭戰爭、民聲黨、人民黨
-
-
----
-### 川普加深與澤倫斯基裂痕　俄烏戰爭搶占G20峰會焦點
-
-*2026-12-16 09:18｜更新：2026-12-16 10:35｜徐睿承*
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/1024x682_wmkn_755349841783_0.jpg?w=1200&ssl=1&quality=75" alt="美國總統15日在G20峰會後召開記者會。（美聯社）"></div><p align="center"><em>美國總統15日在G20峰會後召開記者會。（美聯社）</em></p>
-
-（中央社美國多羅15日綜合外電報導）美國總統川普今天表示，他認為烏克蘭總統澤倫斯基（Volodymyr Zelenskyy）並不想與俄羅斯達成和平協議，應該舉行選舉。這番言論加深外界對美歐領袖在20國集團（G20）峰會上出現重大分歧的憂慮。
-
-綜合法新社和路透社報導，川普表示，他認為俄羅斯總統普丁（Vladimir Putin）已準備好達成協議，儘管俄軍仍持續對烏克蘭發動攻擊。普丁昨天透過影片向峰會發表談話，為俄羅斯入侵烏克蘭的行動辯護。
-
-圍繞烏克蘭問題不斷升高的緊張局勢，打亂原本預定聚焦人工智慧（AI）與能源安全的峰會議程，也成為這場在川普佛州多羅（Doral）高爾夫球俱樂部舉行、原本被視為重要外交盛會的焦點。
-
-川普在G20峰會後的記者會上表示：「我相信普丁想要達成協議。我不認為澤倫斯基想要達成協議。當然，我可能錯了，但我就是不這麼認為。」
-
-媒體詢問，有報導指出，澤倫斯基曾表示，如果普丁同意結束戰爭，他就願意下台，川普稱「他應該這麼做」，再次呼籲這位烏克蘭領導人舉行選舉。
-
-川普表示，「我認為澤倫斯基應該舉行選舉」，並對人權團體及觀察人士質疑俄羅斯選舉公正性的說法不以為意。
-
-他說：「我們曾經歷過多場戰爭，期間也舉行過選舉，我們並沒有延後選舉。」
-
-澤倫斯基今天指出，如果俄羅斯同意停止戰爭，他已準備好卸下職務，且不參加未來的選舉。
-
-他接受路透社專訪時，駁斥普丁指烏克蘭政府不具合法性的說法，稱這是莫斯科當局拖延衝突的藉口。
-
-澤倫斯基表示，川普上週要求他前往莫斯科與普丁會談，但他已排除這個選項，表示願意在任何中立地點舉行會談。（編譯： 徐睿承 ）1151216
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：普丁、人工智慧、澤倫斯基、烏克蘭、俄羅斯、俄烏戰爭、川普、20國集團
-
-
----
-### G20美國阿根廷簽科技備忘錄　深化AI與能源可信賴供應鏈
-
-*2026-12-16 08:52｜黃韻如*
-
-（中央社記者 黃韻如 布宜諾斯艾利斯15日專電）阿根廷與美國14日在20國集團（G20）峰會期間簽署科技繁榮協議諒解備忘錄，規劃擴大人工智慧（AI）、民用核能、油氣、關鍵礦產、太空與5G、6G電信技術合作，並將科研安全、投資審查與可信賴科技供應鏈納入架構。
-
-G20峰會聚焦AI治理，美阿此舉進一步深化雙邊在科技與關鍵資源領域的戰略夥伴關係。
-
-這份備忘錄由阿根廷外交部長季里諾（Pablo Quirno）與美國白宮科技政策辦公室主任克拉茨修奧斯（Michael Kratsios）代表簽署。
-
-白宮文件指出，美阿規劃在五大方向深化合作：
-
-第一，太空合作：重申對「阿提米絲協議」（Artemis Accords）的承諾，加強衛星系統、地球觀測、太空交通協調及太空核能研究，並將基於客觀風險標準，評估第三方實體使用地面太空設施的潛在國安風險。
-
-第二，能源創新與韌性：延續今年2月簽署的關鍵礦產框架，深化鋰、銅及海底礦產的探勘與加工技術研發；同時合作開發阿根廷瓦卡穆爾塔（Vaca Muerta）頁岩油氣田及液化天然氣（LNG），並協商在2027年10月前更新「民用核能合作協定」，推動小型模組化反應爐（SMR）部署。
-
-第三，安全科技基礎設施與連結：加速部署可信賴超級智慧，並依據客觀、風險導向的標準打造可信賴的5G與6G供應鏈，在2027年世界無線電通訊大會（WRC）前協調美洲區域立場。
-
-第四，科研與產業安全：建立投資審查機制、強化智慧財產權保護，並要求政府資助的科研計畫揭露外國資金與隸屬關係，合作避免各自認定的「高風險實體」參與敏感科技研發；不過，條文中並未指名特定國家或企業。
-
-第五，推動「京都科學黃金時代願景」：推動Metascience以改善科研資助與執行機制，探索運用AI加速科學發現，並培育科學、科技、工程及數學（STEM）領域人才。
-
-阿根廷外交部長季里諾形容這份備忘錄，是阿根廷加入美國可信賴科技夥伴網絡的重要進展，盼將資源轉化為具體投資。不過，白宮也明確載明，備忘錄不具法律約束力，也不承諾支出資金，未來仍須透過個別投資或執行協議落實。
-
-阿根廷「號角報」（Clarín）與「國家報」（La Nación）指出，雖然備忘錄未設強制投資額度，但有助為巴塔哥尼亞地區的大型AI資料中心計畫，爭取高達35億美元的美國進出口銀行（Eximbank）潛在融資，並帶動頁岩油氣田與安第斯—太平洋走廊基礎建設。
-
-當地Página 12報則刊出評論，批評總統米雷伊（Javier Milei）政府在G20過於支持美國總統川普，質疑投資審查與科研安全條款，恐限縮阿根廷與其他大國往來的經貿自主空間。（編輯：田瑞華）1151216
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=1200&ssl=1&quality=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：人工智慧、米雷伊、能源、美國、阿根廷、20國集團
-
-
----
-### 加州州長擬為548名死囚減刑　最高法院初步表決未通過
-
-*2026-12-16 08:39｜林宏翰*
-
-（中央社記者 林宏翰 洛杉磯15日專電）美國加州州長紐松計畫在明年1月4日卸任前，將全州548名死刑犯減為不得假釋的無期徒刑；加州最高法院昨天開庭辯論，初步表決未通過。
-
-民主黨籍州長紐松（Gavin Newsom）長期反對死刑。他11月5日發表公開信，宣布計畫為加州全數548名死刑犯減刑。紐松指出，死刑判決存在種族及經濟條件造成的不平等，司法制度無法杜絕冤案。他認為政府不應剝奪人的生命。
-
-加州憲法賦予州長減刑權，但有所限制，曾兩度或兩度以上被判重罪的受刑人，若要減刑，必須取得最高法院至少4名大法官的同意。548名死刑犯當中，有382人屬於這種情況。
-
-加州最高法院昨天在舊金山開庭，5名大法官參與審理，3人同意、2人反對。紐松方面若無法再取得1名大法官支持，就無法為上述382人減刑。法院通知正反雙方可於18日提交補充資料，尚未公布最終決定日期。
-
-洛杉磯郡檢察長霍克曼（Nathan Hochman）主張，紐松基於個人理念，不分犯罪情節全面減刑，等同於推翻陪審團與法官多年來的判決，也違背選民兩度透過公投保留死刑的決定。
-
-加州反對死刑的人士曾於2012年、2016年兩度發起廢死公投，均遭過半數選民否決。2016年另有一項公投案，要求加快死刑案件司法程序，獲得選民支持。
-
-代表紐松的律師則主張，加州憲法並未限制州長減刑的人數，美國其他州也有為全州死刑犯減刑的先例。時任美國總統拜登（Joe Biden）2024年也將40名聯邦死刑犯當中的37人減為不得假釋的無期徒刑。
-
-全美50州死刑制度不盡相同，23州已廢除死刑、27州保留死刑。加州是全美死刑犯最多的一州，但2006年以來，近21年未執行死刑。
-
-美國憲法第8修正案為防止政府濫用刑罰，禁止鞭刑、火刑等殘酷刑罰。死刑本身並不違憲，但政府不得以折磨受刑人的方式執行死刑。
-
-加州2006年有死刑犯依據這項憲法規定提起訴訟，質疑注射死刑的麻醉效果。聯邦法院認定執行方式有違憲疑慮，加州政府修改程序又因不符合法律規定遭法院阻擋。這是加州多年未能執行死刑的主要原因。紐松2019年上任後簽署行政命令，暫停執行死刑。
-
-總統川普（Donald Trump）11月23日在司法部發表演說，當著多名命案受害者家屬的面批評紐松，認為全面減刑辜負了法院判決及受害者家屬多年來追求的司法正義。
-
-川普當天簽署備忘錄，下令司法部加快聯邦死刑案件的司法程序及執行速度。
-
-紐松自2019年起擔任加州州長，兩屆任期共8年，外界預期他可能角逐2028年總統大選。民主黨籍前聯邦衛生部長貝塞拉（Xavier Becerra）在11月贏得加州州長選舉，將於明年1月4日上任。他已表態將延續紐松暫停執行死刑的政策。（編輯：田瑞華）1151216
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：紐松、拜登、死刑、川普、加州
 
 
 ---
@@ -1330,7 +1402,7 @@ G20峰會聚焦AI治理，美阿此舉進一步深化雙邊在科技與關鍵資
 
 *2026-12-16 09:29｜更新：2026-12-16 09:41｜邱國強*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/960x640_wmkn_053544725945_0.jpg?w=1200&ssl=1&quality=75" alt="輝達執行長黃仁勳（右）2025年4月在白宮與美國總統川普（左）會面。（路透社）"></div><p align="center"><em>輝達執行長黃仁勳（右）2025年4月在白宮與美國總統川普（左）會面。（路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F960x640_wmkn_053544725945_0.jpg&q=75" alt="輝達執行長黃仁勳（右）2025年4月在白宮與美國總統川普（左）會面。（路透社）"></div><p align="center"><em>輝達執行長黃仁勳（右）2025年4月在白宮與美國總統川普（左）會面。（路透社）</em></p>
 
 （中央社台北16日電）路透社報導，美國總統川普15日在20國集團（G20）峰會後記者會表示，他曾與中國國家主席習近平提到輝達（Nvidia）執行長黃仁勳面臨的相關指控，並指這場爭議「已對美國經濟造成傷害」。
 
@@ -1346,17 +1418,17 @@ G20峰會聚焦AI治理，美阿此舉進一步深化雙邊在科技與關鍵資
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：黃樂、Megaspeed、川習會、輝達、黃仁勳、習近平、川普
 
@@ -1380,17 +1452,17 @@ G20峰會聚焦AI治理，美阿此舉進一步深化雙邊在科技與關鍵資
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：美中科技戰、冷戰、晶片法案、邁阿密、習近平、川普
 
@@ -1426,17 +1498,17 @@ G20峰會聚焦AI治理，美阿此舉進一步深化雙邊在科技與關鍵資
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：中國
 
@@ -1464,17 +1536,17 @@ G20峰會聚焦AI治理，美阿此舉進一步深化雙邊在科技與關鍵資
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：冬季、寒流、中國國家能源局、中國
 
@@ -1484,7 +1556,7 @@ G20峰會聚焦AI治理，美阿此舉進一步深化雙邊在科技與關鍵資
 
 *2026-12-15 21:05｜更新：2026-12-15 21:31｜葉蓁芸*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261215/2000x1333_wmky_04763857669723_202612150173000000.jpg?w=1200&ssl=1&quality=75" alt="台北、上海雙城論壇將於16日舉行，今年由台北市政府主辦，15日晚間在台北圓山大飯店設宴，市長蔣萬安（圖）致詞表達歡迎。中央社記者吳家昇攝 115年12月15日"></div><p align="center"><em>台北、上海雙城論壇將於16日舉行，今年由台北市政府主辦，15日晚間在台北圓山大飯店設宴，市長蔣萬安（圖）致詞表達歡迎。中央社記者吳家昇攝 115年12月15日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261215%2F2000x1333_wmky_04763857669723_202612150173000000.jpg&q=75" alt="台北、上海雙城論壇將於16日舉行，今年由台北市政府主辦，15日晚間在台北圓山大飯店設宴，市長蔣萬安（圖）致詞表達歡迎。中央社記者吳家昇攝 115年12月15日"></div><p align="center"><em>台北、上海雙城論壇將於16日舉行，今年由台北市政府主辦，15日晚間在台北圓山大飯店設宴，市長蔣萬安（圖）致詞表達歡迎。中央社記者吳家昇攝 115年12月15日</em></p>
 
 （中央社記者 葉蓁芸 台北15日電）台北市政府今晚舉行雙城論壇歡迎晚宴，台北市長蔣萬安以經典劇作「暗戀桃花源」比喻上海、台北彼此體諒理解；上海副市長盧山則以3個「親」字總結為「兩岸一家親」，盼雙城常來常往、越走越近。
 
@@ -1504,25 +1576,25 @@ G20峰會聚焦AI治理，美阿此舉進一步深化雙邊在科技與關鍵資
 
 盧山表示，三則是「親情」，每年從上海到台灣從事商務交流的人員達近萬人次，也有很多台北青年在上海創業、就業，加上一對對兩岸新人，「更讓我們親上加親」。他強調，無論是親近、親切、還是親戚或親情，「匯成一句話還是『兩岸一家親』」，願雙城常來常往、越走越近。（編輯：蕭博文）1151215
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261215/2000x1333_wmky_04764647382218_202612150178000000.jpg?w=1200&ssl=1&quality=75" alt="台北市長蔣萬安（右）15日晚間到台北圓山大飯店出席「2026台北上海城市論壇歡迎晚宴」，與上海市副市長盧山（左）互贈紀念禮物。中央社記者吳家昇攝 115年12月15日"></div><p align="center"><em>台北市長蔣萬安（右）15日晚間到台北圓山大飯店出席「2026台北上海城市論壇歡迎晚宴」，與上海市副市長盧山（左）互贈紀念禮物。中央社記者吳家昇攝 115年12月15日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261215%2F2000x1333_wmky_04764647382218_202612150178000000.jpg&q=75" alt="台北市長蔣萬安（右）15日晚間到台北圓山大飯店出席「2026台北上海城市論壇歡迎晚宴」，與上海市副市長盧山（左）互贈紀念禮物。中央社記者吳家昇攝 115年12月15日"></div><p align="center"><em>台北市長蔣萬安（右）15日晚間到台北圓山大飯店出席「2026台北上海城市論壇歡迎晚宴」，與上海市副市長盧山（左）互贈紀念禮物。中央社記者吳家昇攝 115年12月15日</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261215/2000x1333_wmky_04762847919787_202612150176000000.jpg?w=1200&ssl=1&quality=75" alt="台北市長蔣萬安（右）15日晚間在台北圓山大飯店出席「2026台北上海城市論壇歡迎晚宴」，與上海市副市長盧山（左）握手致意。中央社記者吳家昇攝 115年12月15日"></div><p align="center"><em>台北市長蔣萬安（右）15日晚間在台北圓山大飯店出席「2026台北上海城市論壇歡迎晚宴」，與上海市副市長盧山（左）握手致意。中央社記者吳家昇攝 115年12月15日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261215%2F2000x1333_wmky_04762847919787_202612150176000000.jpg&q=75" alt="台北市長蔣萬安（右）15日晚間在台北圓山大飯店出席「2026台北上海城市論壇歡迎晚宴」，與上海市副市長盧山（左）握手致意。中央社記者吳家昇攝 115年12月15日"></div><p align="center"><em>台北市長蔣萬安（右）15日晚間在台北圓山大飯店出席「2026台北上海城市論壇歡迎晚宴」，與上海市副市長盧山（左）握手致意。中央社記者吳家昇攝 115年12月15日</em></p>
 
 ---
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：盧山、暗戀桃花源、雙城論壇、蔣萬安、台北市、上海
 
@@ -1552,17 +1624,17 @@ G20峰會聚焦AI治理，美阿此舉進一步深化雙邊在科技與關鍵資
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：日本經濟團體聯合會、日中經濟協會、招募、中日關係、何立峰、高市早苗、中國
 
@@ -1590,17 +1662,17 @@ G20峰會聚焦AI治理，美阿此舉進一步深化雙邊在科技與關鍵資
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：香港、李家超、上海黃金交易所
 
@@ -1628,17 +1700,17 @@ G20峰會聚焦AI治理，美阿此舉進一步深化雙邊在科技與關鍵資
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：劉國中、寧夏、中國應急管理部、中國國務院
 
@@ -1650,7 +1722,7 @@ G20峰會聚焦AI治理，美阿此舉進一步深化雙邊在科技與關鍵資
 
 （中央社記者 葉蓁芸 台北15日電）台北市政府主辦的雙城論壇明天登場，上海市副市長盧山今天率團抵台，面對媒體詢問均未回應，僅微笑揮手。根據規劃，上海主團下午將參訪北市，晚間出席歡迎晚宴。
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261215/1277x900_wmky_0_C20261215000082.jpg?w=1200&ssl=1&quality=75" alt="台北市政府主辦的「2026台北上海城市論壇」將於16日登場，上海市副市長盧山（前左）15日下午率團飛抵台北松山機場，由台北市副市長林奕華（前右）代表接機。中央社記者裴禛攝 115年12月15日"></div><p align="center"><em>台北市政府主辦的「2026台北上海城市論壇」將於16日登場，上海市副市長盧山（前左）15日下午率團飛抵台北松山機場，由台北市副市長林奕華（前右）代表接機。中央社記者裴禛攝 115年12月15日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261215%2F1277x900_wmky_0_C20261215000082.jpg&q=75" alt="台北市政府主辦的「2026台北上海城市論壇」將於16日登場，上海市副市長盧山（前左）15日下午率團飛抵台北松山機場，由台北市副市長林奕華（前右）代表接機。中央社記者裴禛攝 115年12月15日"></div><p align="center"><em>台北市政府主辦的「2026台北上海城市論壇」將於16日登場，上海市副市長盧山（前左）15日下午率團飛抵台北松山機場，由台北市副市長林奕華（前右）代表接機。中央社記者裴禛攝 115年12月15日</em></p>
 
 台北、上海雙城論壇明天舉行，今年由台北市政府主辦。盧山今天下午率團抵達松山機場，台北市副市長林奕華、勞動局長王秋冬前往接機。
 
@@ -1660,27 +1732,27 @@ G20峰會聚焦AI治理，美阿此舉進一步深化雙邊在科技與關鍵資
 
 另外，上海主團抵達前，台灣基進、台灣國等團體已在機場外守候，待盧山一行人走出機場，即高喊「台灣中國，一邊一國」口號；站在另一側的中華統一促進黨則高呼「歡迎歡迎，熱烈歡迎」。（編輯：蕭博文）1151215
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261215/1200x900_wmky_0_C20261215000095.jpg?w=1200&ssl=1&quality=75" alt="台北、上海雙城論壇16日舉行，上海市副市長盧山（前中）15日下午率團抵達松山機場，台北市副市長林奕華（中右）等人前往接機。中央社記者葉蓁芸攝 115年12月15日"></div><p align="center"><em>台北、上海雙城論壇16日舉行，上海市副市長盧山（前中）15日下午率團抵達松山機場，台北市副市長林奕華（中右）等人前往接機。中央社記者葉蓁芸攝 115年12月15日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261215%2F1200x900_wmky_0_C20261215000095.jpg&q=75" alt="台北、上海雙城論壇16日舉行，上海市副市長盧山（前中）15日下午率團抵達松山機場，台北市副市長林奕華（中右）等人前往接機。中央社記者葉蓁芸攝 115年12月15日"></div><p align="center"><em>台北、上海雙城論壇16日舉行，上海市副市長盧山（前中）15日下午率團抵達松山機場，台北市副市長林奕華（中右）等人前往接機。中央社記者葉蓁芸攝 115年12月15日</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261215/1350x900_wmky_0_C20261215000085.jpg?w=1200&ssl=1&quality=75" alt="上海市副市長盧山15日率團訪台參加「2026台北上海城市論壇」，下午上海訪團飛抵台北松山機場，台灣國、基進黨等獨派團體在機場外舉行「蔣萬安盧山真面目 謀統一國共論雙城」記者會，呼籲城市交流可以、統戰免談。中央社記者裴禛攝 115年12月15日"></div><p align="center"><em>上海市副市長盧山15日率團訪台參加「2026台北上海城市論壇」，下午上海訪團飛抵台北松山機場，台灣國、基進黨等獨派團體在機場外舉行「蔣萬安盧山真面目 謀統一國共論雙城」記者會，呼籲城市交流可以、統戰免談。中央社記者裴禛攝 115年12月15日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261215%2F1350x900_wmky_0_C20261215000085.jpg&q=75" alt="上海市副市長盧山15日率團訪台參加「2026台北上海城市論壇」，下午上海訪團飛抵台北松山機場，台灣國、基進黨等獨派團體在機場外舉行「蔣萬安盧山真面目 謀統一國共論雙城」記者會，呼籲城市交流可以、統戰免談。中央社記者裴禛攝 115年12月15日"></div><p align="center"><em>上海市副市長盧山15日率團訪台參加「2026台北上海城市論壇」，下午上海訪團飛抵台北松山機場，台灣國、基進黨等獨派團體在機場外舉行「蔣萬安盧山真面目 謀統一國共論雙城」記者會，呼籲城市交流可以、統戰免談。中央社記者裴禛攝 115年12月15日</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261215/1350x900_wmky_0_C20261215000086.jpg?w=1200&ssl=1&quality=75" alt="上海市副市長盧山15日率團訪台參加「2026台北上海城市論壇」，下午上海訪團飛抵台北松山機場，中華統一促進黨在機場外拉起布條歡迎訪團來台。中央社記者裴禛攝 115年12月15日"></div><p align="center"><em>上海市副市長盧山15日率團訪台參加「2026台北上海城市論壇」，下午上海訪團飛抵台北松山機場，中華統一促進黨在機場外拉起布條歡迎訪團來台。中央社記者裴禛攝 115年12月15日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261215%2F1350x900_wmky_0_C20261215000086.jpg&q=75" alt="上海市副市長盧山15日率團訪台參加「2026台北上海城市論壇」，下午上海訪團飛抵台北松山機場，中華統一促進黨在機場外拉起布條歡迎訪團來台。中央社記者裴禛攝 115年12月15日"></div><p align="center"><em>上海市副市長盧山15日率團訪台參加「2026台北上海城市論壇」，下午上海訪團飛抵台北松山機場，中華統一促進黨在機場外拉起布條歡迎訪團來台。中央社記者裴禛攝 115年12月15日</em></p>
 
 ---
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：盧山、台北市政府、雙城論壇、台灣基進、中華統一促進黨、上海市
 
@@ -1690,7 +1762,7 @@ G20峰會聚焦AI治理，美阿此舉進一步深化雙邊在科技與關鍵資
 
 *2026-12-16 10:16｜更新：2026-12-16 10:24｜呂晏慈*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/1206x1732_wmkn_017140557002_0.jpg?w=1200&ssl=1&quality=75" alt="Taiwan ADIZ粉絲專頁發文指出，境外業者近期以報酬及免費高精度定位為誘因，招募台灣民眾在屋頂架設全球導航衛星系統基準站。（圖取自facebook.com/TaiwanADIZ）"></div><p align="center"><em>Taiwan ADIZ粉絲專頁發文指出，境外業者近期以報酬及免費高精度定位為誘因，招募台灣民眾在屋頂架設全球導航衛星系統基準站。（圖取自facebook.com/TaiwanADIZ）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F1206x1732_wmkn_017140557002_0.jpg&q=75" alt="Taiwan ADIZ粉絲專頁發文指出，境外業者近期以報酬及免費高精度定位為誘因，招募台灣民眾在屋頂架設全球導航衛星系統基準站。（圖取自facebook.com/TaiwanADIZ）"></div><p align="center"><em>Taiwan ADIZ粉絲專頁發文指出，境外業者近期以報酬及免費高精度定位為誘因，招募台灣民眾在屋頂架設全球導航衛星系統基準站。（圖取自facebook.com/TaiwanADIZ）</em></p>
 
 （中央社記者 呂晏慈 台北16日電）境外業者近期以報酬及免費高精度定位為誘因，招募台灣民眾在屋頂架設全球導航衛星系統（GNSS）基準站；財政部關務署今天說明，目前海關並未查獲相關貨品，推測可能透過「化整為零」來台組裝，將加強邊境查緝。
 
@@ -1708,17 +1780,17 @@ G20峰會聚焦AI治理，美阿此舉進一步深化雙邊在科技與關鍵資
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：國家通訊傳播委員會、財政部關務署
 
@@ -1728,7 +1800,7 @@ G20峰會聚焦AI治理，美阿此舉進一步深化雙邊在科技與關鍵資
 
 *2026-12-16 10:00｜更新：2026-12-16 10:08｜曾筠庭*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/2000x1355_wmky_10303418277381_202509120239000000.jpg?w=1200&ssl=1&quality=75" alt="台積電位於竹科園區的廠區大樓。（中央社檔案照片）"></div><p align="center"><em>台積電位於竹科園區的廠區大樓。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F2000x1355_wmky_10303418277381_202509120239000000.jpg&q=75" alt="台積電位於竹科園區的廠區大樓。（中央社檔案照片）"></div><p align="center"><em>台積電位於竹科園區的廠區大樓。（中央社檔案照片）</em></p>
 
 （中央社記者 曾筠庭 台北16日電）台積電宣布赴德州投資建新廠，經濟部長龔明鑫今天表示，台積電最先進的技術與製程一定會留在台灣，最大產能和最完整的供應鏈也會在台灣；同時，2030年前，台積電1.6奈米或1.4奈米製程只會在台灣生產，這些方向都不會改變。
 
@@ -1746,17 +1818,17 @@ G20峰會聚焦AI治理，美阿此舉進一步深化雙邊在科技與關鍵資
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：台積電、台股、龔明鑫、魏哲家、德州
 
@@ -1764,7 +1836,9 @@ G20峰會聚焦AI治理，美阿此舉進一步深化雙邊在科技與關鍵資
 ---
 ### 台肥攜手日肥料龍頭　引進「S型控釋技術」搶攻高效農業
 
-*2026-12-16 09:53｜潘智義*
+*2026-12-16 09:53｜更新：2026-12-16 11:31｜潘智義*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F1350x900_wmkn_0_C20261216000025.jpg&q=75" alt="台灣肥料公司宣布與日本第一大肥料製造廠日本傑康株式會社（JCAM AGRI）簽署合作備忘錄（MOU），台肥取得傑康關鍵技術「S型控釋技術」，未來台肥將運用此技術開發更高效、更省工的緩控釋肥料。（台肥提供）中央社記者潘智義傳真 115年12月16日"></div><p align="center"><em>台灣肥料公司宣布與日本第一大肥料製造廠日本傑康株式會社（JCAM AGRI）簽署合作備忘錄（MOU），台肥取得傑康關鍵技術「S型控釋技術」，未來台肥將運用此技術開發更高效、更省工的緩控釋肥料。（台肥提供）中央社記者潘智義傳真 115年12月16日</em></p>
 
 （中央社記者 潘智義 台北16日電）台灣肥料公司今天宣布，與日本第一大肥料製造廠日本傑康株式會社（JCAM AGRI）簽署合作備忘錄（MOU），台肥取得傑康關鍵技術「S型控釋技術」，且為台灣的獨家合作，未來台肥將運用此技術開發更高效、更省工的緩控釋肥料。
 
@@ -1778,17 +1852,17 @@ G20峰會聚焦AI治理，美阿此舉進一步深化雙邊在科技與關鍵資
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：台灣肥料公司、MOU、台肥
 
@@ -1798,7 +1872,7 @@ G20峰會聚焦AI治理，美阿此舉進一步深化雙邊在科技與關鍵資
 
 *2026-12-16 09:47｜更新：2026-12-16 10:03｜潘姿羽*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/1200x831_wmky_286645286860_202409230067000000.jpg?w=1200&ssl=1&quality=75" alt="新北市建物景觀。（中央社檔案照片）"></div><p align="center"><em>新北市建物景觀。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F1200x831_wmky_286645286860_202409230067000000.jpg&q=75" alt="新北市建物景觀。（中央社檔案照片）"></div><p align="center"><em>新北市建物景觀。（中央社檔案照片）</em></p>
 
 （中央社記者 潘姿羽 台北16日電）中信房屋今天發布2026年第4季宅調查，結果顯示，多數民眾預期房價持平，購屋意願則略有回升。值得注意的是，當有閒置資金時，傾向投入股市的比率仍明顯高於投入不動產。
 
@@ -1820,17 +1894,17 @@ G20峰會聚焦AI治理，美阿此舉進一步深化雙邊在科技與關鍵資
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：莊思敏、降息、股市、房仲、台股、房市、升息、中信房屋、中央銀行
 
@@ -1840,7 +1914,7 @@ G20峰會聚焦AI治理，美阿此舉進一步深化雙邊在科技與關鍵資
 
 *2026-12-16 09:37｜更新：2026-12-16 09:55｜張茗喧*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/2000x1125_wmky_87182760876195_202612050007000000.jpg?w=1200&ssl=1&quality=75" alt="台積電選定德州興建新半導體製造園區。圖為台積電位於美國亞利桑那州鳳凰城的廠區。（中央社檔案照片）"></div><p align="center"><em>台積電選定德州興建新半導體製造園區。圖為台積電位於美國亞利桑那州鳳凰城的廠區。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F2000x1125_wmky_87182760876195_202612050007000000.jpg&q=75" alt="台積電選定德州興建新半導體製造園區。圖為台積電位於美國亞利桑那州鳳凰城的廠區。（中央社檔案照片）"></div><p align="center"><em>台積電選定德州興建新半導體製造園區。圖為台積電位於美國亞利桑那州鳳凰城的廠區。（中央社檔案照片）</em></p>
 
 （中央社德州布拉左斯郡15日綜合外電報導）德州州長艾波特今天宣布，台積電已選定在當地興建新半導體製造園區，德州政府更提供超過2.61億美元（約新台幣86.4億元）補助，全案第1階段預計創造2099個就業機會。
 
@@ -1862,17 +1936,17 @@ G20峰會聚焦AI治理，美阿此舉進一步深化雙邊在科技與關鍵資
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：艾波特、台積電、德州
 
@@ -1882,7 +1956,7 @@ G20峰會聚焦AI治理，美阿此舉進一步深化雙邊在科技與關鍵資
 
 *2026-12-16 09:13｜更新：2026-12-16 09:54｜張建中*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/2000x1125_wmky_07505980175460_202612050008000000.jpg?w=1200&ssl=1&quality=75" alt="台積電董事長魏哲家4日出席美國亞利桑那州鳳凰城廠的第5期擴建工程動土典禮。（中央社檔案照片）"></div><p align="center"><em>台積電董事長魏哲家4日出席美國亞利桑那州鳳凰城廠的第5期擴建工程動土典禮。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F2000x1125_wmky_07505980175460_202612050008000000.jpg&q=75" alt="台積電董事長魏哲家4日出席美國亞利桑那州鳳凰城廠的第5期擴建工程動土典禮。（中央社檔案照片）"></div><p align="center"><em>台積電董事長魏哲家4日出席美國亞利桑那州鳳凰城廠的第5期擴建工程動土典禮。（中央社檔案照片）</em></p>
 
 （中央社記者 張建中 新竹16日電）晶圓代工廠台積電赴美國德州投資建廠一案拍板定案，預計投資226億美元，建置2奈米廠。台積電董事長暨總裁魏哲家表示，這一里程碑展現客戶對台積電產品的信任以及市場對先進晶片的巨大需求。
 
@@ -1898,17 +1972,17 @@ G20峰會聚焦AI治理，美阿此舉進一步深化雙邊在科技與關鍵資
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：台積電、德州
 
@@ -1928,15 +2002,15 @@ G20峰會聚焦AI治理，美阿此舉進一步深化雙邊在科技與關鍵資
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：新台幣兌美元、貶值、美元、新台幣匯率、開盤、台北外匯市場
 
@@ -1948,7 +2022,7 @@ G20峰會聚焦AI治理，美阿此舉進一步深化雙邊在科技與關鍵資
 
 原油供應維持強勁 國際油價跌至4個月低點
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20251218/1920x1280_wmkn_852260119312_0.jpg?w=1200&ssl=1&quality=75" alt="國際原油示意圖。（圖取自Pixabay圖庫）"></div><p align="center"><em>國際原油示意圖。（圖取自Pixabay圖庫）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20251218%2F1920x1280_wmkn_852260119312_0.jpg&q=75" alt="國際原油示意圖。（圖取自Pixabay圖庫）"></div><p align="center"><em>國際原油示意圖。（圖取自Pixabay圖庫）</em></p>
 
 （中央社紐約15日綜合外電報導）儘管油輪持續遭受攻擊，但更多跡象顯示，經由荷莫茲海峽（Strait of Hormuz）運輸的原油流量仍依舊穩健，國際油價因此跌至4個月以來低點。
 
@@ -1960,63 +2034,17 @@ G20峰會聚焦AI治理，美阿此舉進一步深化雙邊在科技與關鍵資
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：倫敦北海布倫特原油、荷莫茲海峽、西德州中級原油、國際油價、紐約商品交易所
-
-
----
-### 報告：52%台灣民眾使用生成式AI　學歷落差擴大
-
-*2026-12-15 22:33｜更新：2026-12-15 22:39｜趙敏雅*
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20240511/1280x717_wmkn_936252401059_0.jpg?w=1200&ssl=1&quality=75" alt="示意圖。（圖取自Pixabay圖庫）"></div><p align="center"><em>示意圖。（圖取自Pixabay圖庫）</em></p>
-
-（中央社記者 趙敏雅 台北15日電）TWNIC今天發布2026年度台灣網路報告，52.45%台灣民眾最近3個月曾使用生成式AI，較2025年增加9.26個百分點，首度突破5成。報告指出，研究所學歷者AI使用率達91.01%，國中學歷者僅14.41%，學歷間的使用落差持續擴大。
-
-財團法人台灣網路資訊中心（TWNIC）今天舉行「2026年度台灣網路報告公布記者會暨焦點座談會」，這項報告委由國立陽明交通大學調查，探討AI普及後的新數位落差、人機協作與自主能力等議題。
-
-調查顯示，有52.45%的台灣民眾最近3個月曾使用生成式AI，較2025年增加9.26個百分點。其中，23.80%的民眾每天都會使用，18.45%一週使用數次，10.20%很少使用。
-
-此外，各年齡層使用率均較2025年提高，40至49歲由49.19%升至68.03%，60至69歲由14.26%升至23.37%，增幅較為明顯。
-
-報告指出，教育程度為明顯分界，研究所學歷者AI使用率達91.01%，國中學歷者僅14.41%。付費訂閱同樣呈現族群差異，整體13.18%民眾付費使用生成式AI，研究所學歷者達44.65%，大學學歷者為19.40%，顯示數位落差已不只在於是否使用AI，更涉及進階工具的近用、使用效益與協作能力。
-
-調查顯示，AI生成內容已透過搜尋引擎、社群平台及短影音融入日常，89.95%的上網者自覺曾看過AI生成的影片，73.07%的AI使用者曾閱讀搜尋結果中的AI摘要。與此同時，上網者對自身查證新聞真假能力有信心的比率，由2025年的57.11%降至53.48%。
-
-在人機協作方面，調查發現，84.08%的AI使用者會利用AI減少完成事情所需的思考心力，62.06%使用者清楚了解人與AI各自擅長的事項，而自認能依據雙方專長分配工作的使用者比率達71.18%。當AI建議與自身想法不同時，AI使用者中有72.64%傾向以自己的判斷為主，33.33%傾向以AI的建議為主，判斷的主導權目前多半仍在人手中。
-
-AI也帶來學習的新動能，TWNIC說明，市話樣本中具生成式AI使用經驗者有85.33%願意投入時間與心力學習AI相關技能，但不同世代的心理感受呈現分化。
-
-報告指出，18至29歲族群的AI使用者傾向同意自己有AI依賴的比率為31.43%，高於整體使用者；以全體民眾計，18至29歲的效益焦慮最高達41.98%；40至49歲在落後焦慮（40.14%）與近用焦慮（37.98%）皆較其他年齡層高。
-
-中山大學行銷傳播管理研究所教授王紹蓉表示，人對AI的焦慮有不同層次，包括擔心工作被取代的職業焦慮、看到身邊的人都很會用AI而產生比較焦慮、對AI發展及個資隱私的科技焦慮，以及AI參與決策時，不清楚誰的意見被採納、出錯由誰負責的焦慮。她指出，焦慮與依賴本來就是相互依存的，AI帶來未來的不確定性，同時也是幫助人們處理這種不確定性的工具。（編輯：楊蘭軒）1151215
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：國立陽明交通大學、台灣網路資訊中心、生成式AI
 
 
 ---
@@ -2024,7 +2052,7 @@ AI也帶來學習的新動能，TWNIC說明，市話樣本中具生成式AI使�
 
 *2026-12-16 09:29｜更新：2026-12-16 10:00｜鍾榮峰*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/2000x1333_wmky_938834838382_0.jpg?w=1200&ssl=1&quality=75" alt="台積電企業標誌與台股示意圖。（中央社檔案照片）"></div><p align="center"><em>台積電企業標誌與台股示意圖。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F2000x1333_wmky_938834838382_0.jpg&q=75" alt="台積電企業標誌與台股示意圖。（中央社檔案照片）"></div><p align="center"><em>台積電企業標誌與台股示意圖。（中央社檔案照片）</em></p>
 
 （中央社記者 鍾榮峰 台北16日電）美股期指震盪，日韓股市下挫，台積電選定德州布拉左斯郡設半導體新園區，台股今天開低震盪，早盤下跌逾千點，失守35000點關卡。台積電早盤跌破2000元，最低1965元，下跌35元，跌幅1.75%。
 
@@ -2038,17 +2066,17 @@ AI也帶來學習的新動能，TWNIC說明，市話樣本中具生成式AI使�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：台積電、台股、魏哲家、早盤
 
@@ -2060,6 +2088,8 @@ AI也帶來學習的新動能，TWNIC說明，市話樣本中具生成式AI使�
 
 （中央社台北16日電）台北股市今天開盤跌226.14點，加權股價指數為35875.92點，成交金額新台幣101.73億元。1151216
 
+台股跌逾1200點後回升翻紅 電子權值股表態領軍
+
 台積電德州選址確定早盤挫 台股跌逾千點失守35000點
 
 台積電ADR挫1.79% 法人：台指期結算台股力守前低
@@ -2070,15 +2100,15 @@ AI疑慮衝擊台股下跌逾9% 6大壽險11月合計虧52億元
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：加權股價指數、台北股市、開盤
 
@@ -2088,7 +2118,7 @@ AI疑慮衝擊台股下跌逾9% 6大壽險11月合計虧52億元
 
 *2026-12-16 07:58｜更新：2026-12-16 08:05｜鍾榮峰*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/2000x1538_wmky_94881105444593_202606300105000000.jpg?w=1200&ssl=1&quality=75" alt="民眾關注台股走勢。（中央社檔案照片）"></div><p align="center"><em>民眾關注台股走勢。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F2000x1538_wmky_94881105444593_202606300105000000.jpg&q=75" alt="民眾關注台股走勢。（中央社檔案照片）"></div><p align="center"><em>民眾關注台股走勢。（中央社檔案照片）</em></p>
 
 （中央社記者 鍾榮峰 台北16日電）甲骨文（Oracle）展望佳股價漲9.8%，不過輝達（NVIDIA）挫跌3.56%，台積電ADR跌1.79%，美AI晶片股跌，4大指數盡墨，台指期夜盤收35788點下跌196點，台積電期貨夜盤收1990點下跌9點，美股期指電子盤震盪。
 
@@ -2110,17 +2140,17 @@ AI疑慮衝擊台股下跌逾9% 6大壽險11月合計虧52億元
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：甲骨文、盧特尼克、美光、台積電、台股、輝達
 
@@ -2130,7 +2160,7 @@ AI疑慮衝擊台股下跌逾9% 6大壽險11月合計虧52億元
 
 *2026-12-16 06:21｜更新：2026-12-16 06:57｜洪啓原*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261027/800x600_wmky_780822136271_0.jpg?w=1200&ssl=1&quality=75" alt="圖為輝達企業標誌。（中央社檔案照片）"></div><p align="center"><em>圖為輝達企業標誌。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261027%2F800x600_wmky_780822136271_0.jpg&q=75" alt="圖為輝達企業標誌。（中央社檔案照片）"></div><p align="center"><em>圖為輝達企業標誌。（中央社檔案照片）</em></p>
 
 （中央社紐約15日綜合外電報導）人工智慧（AI）晶片巨頭輝達（NVIDIA）今天股價收盤下挫3.56%，收在119.22美元，較10月6日觸及的高點下殺50%，市值蒸發近2.9兆美元（約新台幣96兆元）。
 
@@ -2148,17 +2178,17 @@ AI疑慮衝擊台股下跌逾9% 6大壽險11月合計虧52億元
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：美國國會、輝達、黃仁勳
 
@@ -2170,7 +2200,7 @@ AI疑慮衝擊台股下跌逾9% 6大壽險11月合計虧52億元
 
 AI發展與利率走向籠罩不確定性 美股收盤盡墨
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20250425/1200x800_wmky_705454703927_202209270004000000.jpg?w=1200&ssl=1&quality=75" alt="圖為美國華爾街路標。（中央社檔案照片）"></div><p align="center"><em>圖為美國華爾街路標。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20250425%2F1200x800_wmky_705454703927_202209270004000000.jpg&q=75" alt="圖為美國華爾街路標。（中央社檔案照片）"></div><p align="center"><em>圖為美國華爾街路標。（中央社檔案照片）</em></p>
 
 （中央社紐約15日綜合外電報導）華爾街股市早盤一度反彈，隨後氣勢消退，籠罩人工智慧（AI）發展布局和未來利率走向的不確定性，拖累美股今天收盤盡墨。
 
@@ -2196,17 +2226,17 @@ AI熱潮及聯準會升息引發投資人疑慮 美股收盤挫跌
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：標普500指數、費城半導體指數、那斯達克指數、道瓊工業指數、人工智慧
 
@@ -2240,17 +2270,17 @@ Omdia：記憶體供應吃緊後將過剩 2028年價格轉跌
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：人工智慧、歐洲中央銀行、華爾街、法蘭克福、倫敦、英格蘭銀行、巴黎
 
@@ -2270,15 +2300,15 @@ Omdia：記憶體供應吃緊後將過剩 2028年價格轉跌
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：主動中信台灣收益、證交所
 
@@ -2300,59 +2330,17 @@ Siliconware Precision Malaysia Sdn. Bhd.是日月光投控旗下子公司矽品�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：矽品精密、日月光投控
-
-
----
-### 台股跌926點投信賣超擴大　法人：因應ETF贖回變現
-
-*2026-12-15 19:17｜更新：2026-12-15 19:31｜潘智義*
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261215/2000x1333_wmky_98144797463535_202612080043000000.jpg?w=1200&ssl=1&quality=75" alt="台股15日下跌926.11點，收在36102.06點，三大法人合計賣超298.42億元。（中央社檔案照片）"></div><p align="center"><em>台股15日下跌926.11點，收在36102.06點，三大法人合計賣超298.42億元。（中央社檔案照片）</em></p>
-
-（中央社記者 潘智義 台北15日電）台股今天下跌926.11點，外資賣超金額不大，投信賣超達新台幣213.99億元。法人分析，應是投資人擔心台股不確定因素或有資金需求，先保守退場，進而大量贖回ETF變現，造成ETF經理人跟著被迫賣股變現。
-
-台股今天下跌926.11點，收在36102.06點，成交值新台幣6019.83億元。今天盤中低點35980點，除一度跌破36000點，並逼近11月23日35442點前波低點。
-
-三大法人今天合計賣超298.42億元，其中自營商買超5.34億元，投信賣超213.99億元，外資及陸資賣超89.77億元。
-
-兆豐國際投顧副總經理黃國偉表示，台股近來波動較大，由於目前ETF的規模已是主動式基金數十倍，所以投信大額賣超，應是ETF賣股變現，因應投資人贖回需求。
-
-黃國偉指出，ETF並不會因為股價劇烈變化而有賣股需求，基金經理人只需按發行時設計的指數投資組合配置，投信今天賣超最大的可能就是投資人贖回ETF，經理人被迫賣股變現。
-
-他說，投資人除擔心股市不確定因素外，也有融資買ETF，甚至再質押手中ETF借錢再買進ETF的投資人，可能因無法掌握台股走向，為了避免風險而大量贖回ETF；當然也有投資人為了還其他貸款，賣ETF變現。
-
-投信今天賣超前3名依序為長榮航賣超2.15萬張、中信金1.34萬張、台塑化1.06萬張；其後依序為台塑、緯創、南亞、台泥、臻鼎-KY、金像電、材料-KY。
-
-外資賣超前3名依序為主動中信台灣收益（00406A）7.8萬張、元大台灣50正2（00631L）4.3萬張、元大台灣50（0050）4.05萬張，第4至10名為群益台灣精選高息（00919）、台新新光金、台玻、凱基金、台積電、永豐金、華航。（編輯：張良知）1151215
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=1200&ssl=1&quality=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：黃國偉、投信、兆豐國際投顧、台股、ETF
 
 
 ---
@@ -2360,7 +2348,7 @@ Siliconware Precision Malaysia Sdn. Bhd.是日月光投控旗下子公司矽品�
 
 *2026-12-16 04:56｜更新：2026-12-16 07:31｜張曉雯*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/2000x1333_wmky_61856316890656_202604190031000000.jpg?w=1200&ssl=1&quality=75" alt="紐約時報授權Google在旗下AI產品與服務中使用內容。（中央社檔案照片）"></div><p align="center"><em>紐約時報授權Google在旗下AI產品與服務中使用內容。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F2000x1333_wmky_61856316890656_202604190031000000.jpg&q=75" alt="紐約時報授權Google在旗下AI產品與服務中使用內容。（中央社檔案照片）"></div><p align="center"><em>紐約時報授權Google在旗下AI產品與服務中使用內容。（中央社檔案照片）</em></p>
 
 （中央社紐約15日綜合外電報導）「紐約時報」今天表示，根據雙方擴大後的授權協議，將允許谷歌（Google）在旗下人工智慧（AI）產品與服務中使用紐時內容。
 
@@ -2382,17 +2370,17 @@ Google今年10月表示，已與400多家出版商合作，其中包括美國有
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：Grok、人工智慧、紐時、紐約時報、美國有線電視新聞網、谷歌、太空探索科技公司
 
@@ -2402,7 +2390,7 @@ Google今年10月表示，已與400多家出版商合作，其中包括美國有
 
 *2026-12-15 18:55｜更新：2026-12-15 19:16｜楊啟芳*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261215/829x1200_wmky_0_C20261215000159.jpg?w=1200&ssl=1&quality=75" alt="韓國政府攜手3家民間企業打造的「全民AI」15日正式上線，其中，Kakao的「全民AI Talk Talk博士」可透過通訊軟體KakaoTalk，以如同聊天的方式使用，回答使用者提問，並支援KTX車票查詢及預訂等功能。中央社記者楊啟芳首爾攝 115年12月15日"></div><p align="center"><em>韓國政府攜手3家民間企業打造的「全民AI」15日正式上線，其中，Kakao的「全民AI Talk Talk博士」可透過通訊軟體KakaoTalk，以如同聊天的方式使用，回答使用者提問，並支援KTX車票查詢及預訂等功能。中央社記者楊啟芳首爾攝 115年12月15日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261215%2F829x1200_wmky_0_C20261215000159.jpg&q=75" alt="韓國政府攜手3家民間企業打造的「全民AI」15日正式上線，其中，Kakao的「全民AI Talk Talk博士」可透過通訊軟體KakaoTalk，以如同聊天的方式使用，回答使用者提問，並支援KTX車票查詢及預訂等功能。中央社記者楊啟芳首爾攝 115年12月15日"></div><p align="center"><em>韓國政府攜手3家民間企業打造的「全民AI」15日正式上線，其中，Kakao的「全民AI Talk Talk博士」可透過通訊軟體KakaoTalk，以如同聊天的方式使用，回答使用者提問，並支援KTX車票查詢及預訂等功能。中央社記者楊啟芳首爾攝 115年12月15日</em></p>
 
 （中央社記者 楊啟芳 首爾15日專電）韓國政府攜手3家民間企業打造的「全民AI」今天正式上線，由SKT、Kakao及KT分別提供服務，能協助處理訂購車票、申請證明文件等日常事務。總統李在明也表示，這是韓國AI重要里程碑。
 
@@ -2424,17 +2412,17 @@ KT的「全民AI Ieum Cube」透過涵蓋房地產、金融、教育、福利、
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：SKT、韓國、李在明、人工智慧、Kakao
 
@@ -2474,17 +2462,17 @@ KT的「全民AI Ieum Cube」透過涵蓋房地產、金融、教育、福利、
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：冷戰、無人機、美國、中國
 
@@ -2510,17 +2498,17 @@ KT的「全民AI Ieum Cube」透過涵蓋房地產、金融、教育、福利、
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：人工智慧、蘋果公司、彭博、亞馬遜
 
@@ -2546,17 +2534,17 @@ Gemini Live不會因為與它的對話結束就停止工作，一旦把任務交
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：Muse、人工智慧、Meta、Google
 
@@ -2576,15 +2564,15 @@ Gemini Live不會因為與它的對話結束就停止工作，一旦把任務交
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：蘋果公司、蘋果
 
@@ -2594,7 +2582,7 @@ Gemini Live不會因為與它的對話結束就停止工作，一旦把任務交
 
 *2026-12-15 08:57｜更新：2026-12-15 09:53｜林尚縈*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261215/720x480_wmkn_955726459435_0.jpg?w=1200&ssl=1&quality=75" alt="德國汽車大廠福斯將在德勒斯登的「透明工廠」設立車用晶片設計中心。（路透社）"></div><p align="center"><em>德國汽車大廠福斯將在德勒斯登的「透明工廠」設立車用晶片設計中心。（路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261215%2F720x480_wmkn_955726459435_0.jpg&q=75" alt="德國汽車大廠福斯將在德勒斯登的「透明工廠」設立車用晶片設計中心。（路透社）"></div><p align="center"><em>德國汽車大廠福斯將在德勒斯登的「透明工廠」設立車用晶片設計中心。（路透社）</em></p>
 
 （中央社記者 林尚縈 柏林14日專電）德國汽車大廠福斯位於德勒斯登的「透明工廠」，停止整車生產近1年後迎來新任務。福斯宣布，將在當地設立車用晶片設計中心，集結數百名研發人員，開發智慧駕駛及人工智慧（AI）應用所需晶片。
 
@@ -2626,17 +2614,17 @@ Gemini Live不會因為與它的對話結束就停止工作，一旦把任務交
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：人工智慧、德勒斯登、福斯汽車、福斯
 
@@ -2646,7 +2634,7 @@ Gemini Live不會因為與它的對話結束就停止工作，一旦把任務交
 
 *2026-12-15 08:46｜更新：2026-12-15 09:06｜吳家豪*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261215/1112x1470_wmkn_674135183782_0.jpg?w=1200&ssl=1&quality=75" alt="蘋果公司產品iPhone 15日推出27.3版軟體更新。（中央社）"></div><p align="center"><em>蘋果公司產品iPhone 15日推出27.3版軟體更新。（中央社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261215%2F1112x1470_wmkn_674135183782_0.jpg&q=75" alt="蘋果公司產品iPhone 15日推出27.3版軟體更新。（中央社）"></div><p align="center"><em>蘋果公司產品iPhone 15日推出27.3版軟體更新。（中央社）</em></p>
 
 （中央社記者 吳家豪 台北15日電）蘋果公司（Apple）今天推出27.3版軟體更新，新一代數位助理Siri AI新增支援繁體中文、挪威文、土耳其文和越南文4種語言，能協助使用者在各種Apple App中處理更複雜的任務；這次更新也為iPhone和iPad提供重新設計的「健康」App，為Safari和iPhone Duo增加新功能，並推出Fitness+「健身房肌力訓練」。
 
@@ -2664,17 +2652,17 @@ Safari新增多項工具和功能，其中Vertical Tabs提供新的版面配置�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：蘋果公司、蘋果、Safari
 
@@ -2684,7 +2672,7 @@ Safari新增多項工具和功能，其中Vertical Tabs提供新的版面配置�
 
 *2026-12-14 19:11｜更新：2026-12-14 19:16｜吳家豪*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261214/960x630_wmkn_123324245575_0.jpg?w=1200&ssl=1&quality=75" alt="Meta公司旗下Instagram（IG）、臉書（Facebook）、Muse及WhatsApp在美國發生故障，大批用戶受到影響。（路透社）"></div><p align="center"><em>Meta公司旗下Instagram（IG）、臉書（Facebook）、Muse及WhatsApp在美國發生故障，大批用戶受到影響。（路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261214%2F960x630_wmkn_123324245575_0.jpg&q=75" alt="Meta公司旗下Instagram（IG）、臉書（Facebook）、Muse及WhatsApp在美國發生故障，大批用戶受到影響。（路透社）"></div><p align="center"><em>Meta公司旗下Instagram（IG）、臉書（Facebook）、Muse及WhatsApp在美國發生故障，大批用戶受到影響。（路透社）</em></p>
 
 （中央社記者 吳家豪 台北14日電）Meta公司旗下Instagram（IG）、臉書（Facebook）、Muse及WhatsApp今天在美國發生故障，大批用戶受到影響。Meta晚間發布聲明表示，今天稍早Meta部分服務因技術問題而中斷，已儘速完成修復，並對造成的不便深感抱歉。
 
@@ -2696,17 +2684,95 @@ Safari新增多項工具和功能，其中Vertical Tabs提供新的版面配置�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：Muse、臉書、WhatsApp、Threads、Meta
+
+
+---
+### 年底旅運高峰　高鐵週六加開3班南港與台中區間半程車
+
+*2026-12-16 10:27｜更新：2026-12-16 10:40｜黃巧雯*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F2000x1334_wmky_9403816494978_202508210163000000.jpg&q=75" alt="台灣高鐵宣布，12月19日至明年1月30日，週六加開3班行駛南港與台中間半程車。圖為高鐵台北站搭車民眾。（中央社檔案照片）"></div><p align="center"><em>台灣高鐵宣布，12月19日至明年1月30日，週六加開3班行駛南港與台中間半程車。圖為高鐵台北站搭車民眾。（中央社檔案照片）</em></p>
+
+（中央社記者 黃巧雯 台北16日電）年底旅運需求高峰，加上週末南北各地常有大型活動，台灣高鐵今天宣布，12月19日至明年1月30日，週六加開3班行駛南港與台中間半程車，以滿足桃園、新竹旅客週末旅運需求。
+
+台灣高鐵發布新聞稿指出，這次增開包括2班北上（上午9時4分、上午11時4分台中發車）、1班南下（晚間9時55分南港發車），行駛日為12月19日、明年1月9日、1月16日、1月23日及1月30日，旅客可自12月17日凌晨0時起，透過高鐵各銷售通路，依預售時程購票。
+
+針對新竹站12日中午啟動人潮管制原因，台灣高鐵說明，主要是當天上午10時至12時、短短2小時內，旅客人數較同期瞬間增加約30%，以致當日在新竹站的自由座旅客等候時間較長。
+
+台灣高鐵強調，人潮管制是為避免月台過度擁擠、影響旅客安全的必要措施，因此未來仍將繼續視人潮狀況，常態化啟動人潮管制，以維護安全及乘車品質，敬請旅客配合諒解。
+
+台灣高鐵表示，高鐵各車站自12月起，常態化視自由座排隊人數，啟動人潮管制，經持續觀察並滾動檢討，參考12月12日新竹站人潮管制經驗，決定進一步擴大週六運能，並落實人潮管制，希望雙管齊下減少自由座旅客等候時間，同時持續提升整體乘車品質及對號座旅客搭乘的舒適度。
+
+為避免自由座旅客久候，台灣高鐵指出，特別設有「自由座等候時間」預估燈號服務，提醒自由座旅客前往車站前，先透過高鐵企業網站、「T-EX行動購票」App，查詢車站人潮燈號，掌握等候及管制時間，避開尖峰時段、選擇綠燈時段搭車，或利用其他交通運具分流搭乘，確保行程順暢。
+
+台灣高鐵表示，近期針對北部3站、桃園、台中等常態化啟動人潮管制措施，實施以來，旅客普遍反映乘車秩序已有顯著提升，為進一步維護乘車品質，讓對號座與自由座的旅客都能順利、舒適地搭乘，將持續檢視服務流程與執行細節，並透過調度增加運能，敬請旅客配合車站引導及管制措施，共同維護乘車品質。（編輯：李錫璋）1151216
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：台灣高鐵
+
+
+---
+### 交通罰鍰專款專用116年施行 年挹注200億道安資源
+
+*2026-12-16 10:55｜黃巧雯*
+
+（中央社記者 黃巧雯 台北16日電）交通部修法將直轄市與縣（市）政府獲配道路交通違規罰鍰收入12%用於交通安全增至100%，估每年可挹注200億元，擬明年元旦施行，適用117年度預算編列，未來應依規編列次一年度預算。
+
+交通部15日修正發布「道路交通違規罰鍰收入分配及運用辦法」第4條規定，經參考國外案例皆將罰鍰多數或全數用於道路交通安全改善議題，另依道路交通安全基本法第23條規定各級政府為執行道路交通安全所需政策或措施，應規劃及提供足夠經費，並視實際需要合理分配。
+
+交通部透過文字說明，將直轄市與縣（市）政府獲配道路交通違規罰鍰收入用於交通安全的提撥比例自12%提高至100%，確保每一筆違規罰鍰真正回流至第一線，用於守護全民用路安全。
+
+交通部指出，這次法規修正聚焦3大核心主軸，首先落實100%專款專用，違規代價轉化為安全防線，地方政府獲配違規罰鍰收入，全數提撥為改善交通安全專款。
+
+其次，擴大實質工程項目，借鏡國際經驗改善道路環境，新增「道路交通安全環境改善費用」與「交通事故處理與分析費用」支應項目，地方政府可依轄區事故特性彈性用於工程改善。
+
+第三，落實預算透明公開，每半年公告一次受全民監督，建立嚴謹監督機制，罰鍰收入編列與執行進度須公開接受審計機關及公眾檢視。
+
+交通部表示，每年罰鍰收入金額不一，估計每年約有新台幣200億元可實質挹注道安資源，而這次修正案定於116年1月1日施行，未來地方政府應依規定編列次一年度預算。（編輯：李淑華）1151216
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：道路交通安全基本法、交通部
 
 
 ---
@@ -2730,17 +2796,17 @@ Safari新增多項工具和功能，其中Vertical Tabs提供新的版面配置�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：沙拉油、食用油、消基會、政府
 
@@ -2770,17 +2836,17 @@ Safari新增多項工具和功能，其中Vertical Tabs提供新的版面配置�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：交通部觀光署、減碳、旅宿業
 
@@ -2790,7 +2856,7 @@ Safari新增多項工具和功能，其中Vertical Tabs提供新的版面配置�
 
 *2026-12-16 09:30｜更新：2026-12-16 09:41｜蕭博陽*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/1348x900_wmkn_0_C20261216000007.jpg?w=1200&ssl=1&quality=75" alt="武嶺停車場（圖）、合歡山停車場（合歡山莊）目前1天收費上限新台幣300元，農業部林業及自然保育署南投分署16日宣布，2027年1月1日起漲至1天900元。（林業及自然保育署南投分署提供）中央社記者蕭博陽南投縣傳真 115年12月16日"></div><p align="center"><em>武嶺停車場（圖）、合歡山停車場（合歡山莊）目前1天收費上限新台幣300元，農業部林業及自然保育署南投分署16日宣布，2027年1月1日起漲至1天900元。（林業及自然保育署南投分署提供）中央社記者蕭博陽南投縣傳真 115年12月16日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F1348x900_wmkn_0_C20261216000007.jpg&q=75" alt="武嶺停車場（圖）、合歡山停車場（合歡山莊）目前1天收費上限新台幣300元，農業部林業及自然保育署南投分署16日宣布，2027年1月1日起漲至1天900元。（林業及自然保育署南投分署提供）中央社記者蕭博陽南投縣傳真 115年12月16日"></div><p align="center"><em>武嶺停車場（圖）、合歡山停車場（合歡山莊）目前1天收費上限新台幣300元，農業部林業及自然保育署南投分署16日宣布，2027年1月1日起漲至1天900元。（林業及自然保育署南投分署提供）中央社記者蕭博陽南投縣傳真 115年12月16日</em></p>
 
 （中央社記者 蕭博陽 南投縣16日電）武嶺、合歡山停車場目前1天收費上限300元，林保署南投分署今天宣布，明年1月1日起漲至1天900元，昆陽停車場不變，盼差別化費率引導長時停放車輛外移，加速核心區車位周轉。
 
@@ -2806,17 +2872,17 @@ Safari新增多項工具和功能，其中Vertical Tabs提供新的版面配置�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：林業及自然保育署南投分署、林保署、武嶺停車場、合歡山
 
@@ -2844,17 +2910,17 @@ Safari新增多項工具和功能，其中Vertical Tabs提供新的版面配置�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：清大、國立清華大學、高為元
 
@@ -2864,7 +2930,7 @@ Safari新增多項工具和功能，其中Vertical Tabs提供新的版面配置�
 
 *2026-12-16 09:13｜更新：2026-12-16 09:34｜張雄風*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/2000x1778_wmkn_88953938252368_0.jpg?w=1200&ssl=1&quality=75" alt="台大研究團隊透過3D掃描、骨骼量測，並比較現生和已滅絕鱷類標本，發現這件來自台南的化石與現生鹹水鱷高度相似。（圖取自皇家學會開放科學網頁royalsocietypublishing.org）"></div><p align="center"><em>台大研究團隊透過3D掃描、骨骼量測，並比較現生和已滅絕鱷類標本，發現這件來自台南的化石與現生鹹水鱷高度相似。（圖取自皇家學會開放科學網頁royalsocietypublishing.org）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F2000x1778_wmkn_88953938252368_0.jpg&q=75" alt="台大研究團隊透過3D掃描、骨骼量測，並比較現生和已滅絕鱷類標本，發現這件來自台南的化石與現生鹹水鱷高度相似。（圖取自皇家學會開放科學網頁royalsocietypublishing.org）"></div><p align="center"><em>台大研究團隊透過3D掃描、骨骼量測，並比較現生和已滅絕鱷類標本，發現這件來自台南的化石與現生鹹水鱷高度相似。（圖取自皇家學會開放科學網頁royalsocietypublishing.org）</em></p>
 
 （中央社記者 張雄風 台北16日電）台大團隊在台南發現距今40萬至80萬年前的鹹水鱷化石，為現存最古老的紀錄，同時也是鹹水鱷目前所知最北的分布；團隊下一步將探討鹹水鱷的起源是否在台灣、及其在台灣滅絕的原因。
 
@@ -2882,7 +2948,7 @@ Safari新增多項工具和功能，其中Vertical Tabs提供新的版面配置�
 
 張鈞翔說，這項發現不僅揭開台灣古生物多樣性的新篇章，也為探討氣候變遷、島嶼生物演化及大型動物滅絕提供了極具價值的研究契機。（編輯：張國政）1151216
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/webphotos/WebOrigin/640x640_929038111730.jpg?w=1200&ssl=1&quality=75" alt="World"></div><p align="center"><em>World</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebphotos%2FWebOrigin%2F520x520_126113210289.jpg&q=75" alt="World"></div><p align="center"><em>World</em></p>
 
 World's oldest saltwater crocodile
 
@@ -2890,17 +2956,17 @@ World's oldest saltwater crocodile
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：蔡政修、台南、台灣大學
 
@@ -2910,7 +2976,7 @@ World's oldest saltwater crocodile
 
 *2026-12-16 08:24｜更新：2026-12-16 08:36｜張雄風*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/800x800_wmkn_981043999783_0.jpg?w=1200&ssl=1&quality=75" alt="中央氣象署提醒，17日東北季風加上水氣增多，各地皆有降雨機率，北海岸、宜蘭降雨時間長且有較大雨勢󠀠。（圖取自facebook.com/cwa.weather）"></div><p align="center"><em>中央氣象署提醒，17日東北季風加上水氣增多，各地皆有降雨機率，北海岸、宜蘭降雨時間長且有較大雨勢󠀠。（圖取自facebook.com/cwa.weather）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F800x800_wmkn_981043999783_0.jpg&q=75" alt="中央氣象署提醒，17日東北季風加上水氣增多，各地皆有降雨機率，北海岸、宜蘭降雨時間長且有較大雨勢󠀠。（圖取自facebook.com/cwa.weather）"></div><p align="center"><em>中央氣象署提醒，17日東北季風加上水氣增多，各地皆有降雨機率，北海岸、宜蘭降雨時間長且有較大雨勢󠀠。（圖取自facebook.com/cwa.weather）</em></p>
 
 （中央社記者 張雄風 台北16日電）氣象署表示，今天清晨平地最低溫為新竹關西攝氏11.5度。氣象專家吳德榮表示，預估20日至22日受冷空氣影響，台北氣象站低溫有機會達14度以下，苗栗以北局部平地下探至8度以下。
 
@@ -2930,17 +2996,17 @@ World's oldest saltwater crocodile
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：中央氣象署、吳德榮、鋒面、台北氣象站、大陸冷氣團
 
@@ -2950,7 +3016,7 @@ World's oldest saltwater crocodile
 
 *2026-12-16 07:33｜更新：2026-12-16 07:51*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261215/1248x900_wmky_0_C20261215000190.jpg?w=1200&ssl=1&quality=75" alt="行政院政委兼國科會主委吳誠文（右）15日說明「台灣智慧國家行動方案」細節，國科會科技辦公室執行秘書呂佩融（左）一同出席。中央社記者趙敏雅攝 115年12月15日"></div><p align="center"><em>行政院政委兼國科會主委吳誠文（右）15日說明「台灣智慧國家行動方案」細節，國科會科技辦公室執行秘書呂佩融（左）一同出席。中央社記者趙敏雅攝 115年12月15日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261215%2F1248x900_wmky_0_C20261215000190.jpg&q=75" alt="行政院政委兼國科會主委吳誠文（右）15日說明「台灣智慧國家行動方案」細節，國科會科技辦公室執行秘書呂佩融（左）一同出席。中央社記者趙敏雅攝 115年12月15日"></div><p align="center"><em>行政院政委兼國科會主委吳誠文（右）15日說明「台灣智慧國家行動方案」細節，國科會科技辦公室執行秘書呂佩融（左）一同出席。中央社記者趙敏雅攝 115年12月15日</em></p>
 
 總統賴清德日前宣布推出「台灣智慧國家行動方案」，行政院政委兼國科會主委吳誠文15日表示，未來10年透過公私協力，帶動1000億美元（約新台幣3.3兆元）投資，建置至少2GW的算力基礎建設；其中，政府投入約10%資金，10年約新台幣3000億元，規劃自2028年起每年編列約300億元預算。（ 看完整報導 ）
 
@@ -2960,7 +3026,7 @@ World's oldest saltwater crocodile
 
 投資人對於AI熱潮疑慮未消，美國科技股下挫，拖累台灣股匯同步走弱。台股15日盤中跌逾千點，台積電力守2000元整數關卡之下，台股終場下跌926.11點，收在36102.06點。新台幣兌美元收盤收33.118元，貶值7.8分，並改寫逾半個月新低。另外， 國泰台大團隊 表示，隨美國雲端服務供應商上修資本支出，台灣出口與投資保持暢旺，因此將台灣2026年經濟成長率預測值由11.6%上修至13.1%。（ 看完整報導 ）
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/images/ad/ad750x120.jpg?w=1200&ssl=1&quality=75" alt="加入好友"></div><p align="center"><em>加入好友</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fimages%2Fad%2Fad750x120.jpg&q=75" alt="加入好友"></div><p align="center"><em>加入好友</em></p>
 
 為強化戰力，國防部軍備局公告總額新台幣321億9381萬元、共5型的無人機採購案，規劃採購沉浸式無人機、投彈式無人機、中程自殺式無人機、小型自殺式無人機及濱海監偵型無人機等5型。為確保非紅供應鏈，國防部訂定此採購禁止中國廠商、第三地區含中資成分廠商及在台中資廠商參與，全機零組件均不得使用中國製造或中國廠牌產品。（ 看完整報導 ）
 
@@ -2984,67 +3050,153 @@ World's oldest saltwater crocodile
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：台灣智慧國家行動方案、勞動部、國防部、行政院、教召、國科會、G20峰會、GDP、AI
 
 
 ---
-### 開箱老照片》捷星亞洲搶頭香　開啟台灣廉航戰國時代
+### 南投杉林溪公路車輛失控墜落邊坡　5人受困獲救
 
-*2026-12-16 07:00*
+*2026-12-16 10:52｜更新：2026-12-16 11:01｜蕭博陽*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261215/800x1100_wmkn_294449616353_0.jpg?w=1200&ssl=1&quality=75" alt="捷星亞洲首航台北至新加坡，不少旅客自備飲水和點心登機。中央社記者劉得倉攝 93年12月16日"></div><p align="center"><em>捷星亞洲首航台北至新加坡，不少旅客自備飲水和點心登機。中央社記者劉得倉攝 93年12月16日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F1200x900_wmkn_0_C20261216000024.jpg&q=75" alt="南投縣杉林溪公路「虎彎」路段15日晚間發生車輛墜落邊坡事故，消防局到場救出2男、3女，確認5人都意識清楚、生命徵象穩定且無明顯外傷。圖為救援現場。（南投縣消防局提供）中央社記者蕭博陽南投縣傳真 115年12月16日"></div><p align="center"><em>南投縣杉林溪公路「虎彎」路段15日晚間發生車輛墜落邊坡事故，消防局到場救出2男、3女，確認5人都意識清楚、生命徵象穩定且無明顯外傷。圖為救援現場。（南投縣消防局提供）中央社記者蕭博陽南投縣傳真 115年12月16日</em></p>
 
-（中央社網站）2004年底，一架銀灰機身、橘色機腹，尾翼點綴一顆亮橘星星的「捷星亞洲」客機飛抵台灣，揭開廉航登台的序幕。20餘年來，這種實惠的跨國移動方式悄悄改變了台灣人的旅遊習慣，說走就走的短途旅行，從此成了尋常風景。
+（中央社記者 蕭博陽 南投縣16日電）南投縣杉林溪公路「虎彎」路段昨晚發生車輛墜落邊坡事故，消防局到場救出2男3女皆無明顯外傷。警方今天表示，吳姓男駕駛無毒駕、酒駕，疑不熟路況、夜間視線不佳而失控。
 
-這家來自新加坡的廉航，於2004年12月16日首航新加坡-台北，單程票價新台幣2360元起，另有限量1788元促銷票，最低比傳統航空便宜2至4成。
+南投縣政府消防局今天表示，昨天晚間獲報杉林溪公路「虎彎」路段有車輛失控衝出護欄，墜落邊坡約20公尺深，2男、3女受困車內，無法自行脫困，急需救援，鹿谷消防分隊立即啟動車禍救助應變機制，同步通報警方到場協助，並集結義消支援。
 
-廉航節省服務項目、降低閒置成本；同時嚴守國際規範，確保飛安。一開始，台灣人普遍有「出門就是要享受」的觀念，遇上餐點、行李都要另外付費的「使用者付費」模式，屢屢產生爭議。
-
-雖然台灣民眾接受度仍待提升，但東南亞、日本觀光旅客需求強勁。數年內，外籍廉航紛紛進駐台灣，包括宿霧太平洋、樂桃、亞洲航空、酷航等10餘家業者。
-
-本土廉航則起步較晚，政府原規定業者必須連3年營收達100億元，才能設立新航空公司，不利廉航低成本導向的運作模式。直到2013年交通部順應趨勢，修正《民用航空運輸業管理規則》，才放寬設立門檻。
-
-台灣虎航隨後宣布成立，由華航與新加坡欣豐虎航合資，2014年9月首航台北-新加坡。復興航空百分百持股的威航，受澎湖空難影響而延後開航，在2014年年底首航桃園-曼谷。
-
-兩年後，威航機隊因擴張過快、航權未能跟上，嚴重虧損而停止營運。華航則買回新加坡虎航持股，台灣虎航成為獨資公司。
-
-受惠於疫情後日韓旅遊爆發，台灣虎航2023年轉虧為盈，掛牌上市；2026年平均載客率更一度高達9成。如今10餘家外籍廉航加一家本土業者同場競爭，廉航早已不是新鮮事，而是台灣旅客的基本選項。
-
-想看更多廉價航空的照片，立即到 中央社影像空間 。1151216
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261215/800x600_wmkn_391523626143_0.jpg?w=1200&ssl=1&quality=75" alt="捷星亞洲客機抵達機場，為首航確認航路。中央社記者劉得倉攝 93年12月10日"></div><p align="center"><em>捷星亞洲客機抵達機場，為首航確認航路。中央社記者劉得倉攝 93年12月10日</em></p>
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261215/800x600_wmkn_470555985675_0.jpg?w=1200&ssl=1&quality=75" alt="華航宣布進軍廉航市場，與新加坡Tigerair合資，成立台灣虎航（Tigerair Taiwan），隔年底投入營運。中央社記者卞金峰攝 102年12月16日"></div><p align="center"><em>華航宣布進軍廉航市場，與新加坡Tigerair合資，成立台灣虎航（Tigerair Taiwan），隔年底投入營運。中央社記者卞金峰攝 102年12月16日</em></p>
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261215/800x600_wmkn_423626345350_0.jpg?w=1200&ssl=1&quality=75" alt="威航停止營運後，母公司復興航空也宣布解散。圖為漆有威航標誌的A320租賃機預備起飛離開台灣。中央社記者孫仲達攝 105年12月20日"></div><p align="center"><em>威航停止營運後，母公司復興航空也宣布解散。圖為漆有威航標誌的A320租賃機預備起飛離開台灣。中央社記者孫仲達攝 105年12月20日</em></p>
+消防局表示，警義消共32人趕赴現場，經勘查及救援部署後展開搜救作業，到場1小時內陸續將5名受困者全數安全救援至路面，逐一評估傷勢及檢查生命徵象，確認5人都意識清楚、生命徵象穩定且無明顯外傷，5人都婉拒送醫，後續交由警方釐清事故原因。（編輯：李錫璋）1151216
 
 ---
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：捷星、廉航
+標籤：酒駕、南投縣政府消防局、南投縣
+
+
+---
+### 謝宜容涉貪判刑4年半定讞　新北檢報到發監執行
+
+*2026-12-16 10:51｜曹亞沿*
+
+（中央社記者 曹亞沿 新北16日電）勞動部勞動發展署北分署前分署長謝宜容被控為廠商量身訂做採購案，並侵占禮盒，判刑4年6月定讞。謝宜容今早8時許提早至新北檢報到，由檢察官進行人別訊問，發監移往桃園女子監獄。
+
+新北地檢署日前通知謝宜容今天上午9時30分到案執行，許多媒體一早在新北檢刑事執行科門口等候，但無人拍到畫面。據了解，因該案為確保執行案件（為防止有罪判決確定的受刑人逃匿而採取的列管手段），報到後直接進入偵查大樓開庭，由檢察官親自進行人別訊問製作筆錄，而非至刑事執行科櫃台報到。
+
+全案源於，勞動部勞發署北分署民國113年11月間發生公務員輕生案，謝宜容被爆出涉職場霸凌，另被告發涉嫌貪污。
+
+新北地檢署調查，謝宜容112、113年指示3名部屬在2件採購案中洩密、圖利特定廠商，另將就業安定基金、就業保險基金預算採購的三節禮盒帶回住處供個人私用，至少侵占12盒禮盒，價值新台幣2萬901元，114年4月間依洩密、貪污治罪條例公務員侵占公有財物、圖利等罪嫌起訴謝宜容。
+
+至於涉職場霸凌被控過失致死部分，檢方認為公務員輕生與謝宜容領導管理方式無法律上因果關係，因此不起訴。
+
+新北地方法院一審依貪污治罪條例圖利罪、公務員侵占公有財物罪判謝宜容有期徒刑4年6月、褫奪公權3年，沒收犯罪所得新台幣2萬901元。謝宜容及檢方均提起上訴。
+
+台灣高等法院認為，原判決謝宜容褫奪公權3年，經認定適用法則有誤，因此撤銷改判褫奪公權2年；其餘上訴無理由，判決駁回。最高法院11月25日駁回上訴，全案定讞。（編輯：張銘坤）1151216
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：桃園女子監獄、謝宜容、新北地檢署、最高法院
+
+
+---
+### 彰化芬園男遭射傷大腿　警全力追緝涉案槍手
+
+*2026-12-16 10:10｜更新：2026-12-16 10:56｜鄭維真*
+
+彰化芬園男遭射傷大腿 警全力追緝涉案槍手
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F1319x900_wmkn_0_C20261216003005.jpg&q=75" alt="彰化縣芬園鄉黃姓男子15日遭人射傷大腿，消防人員獲報前往給予適當救護處置並送醫。（讀者提供）中央社記者鄭維真傳真 115年12月16日"></div><p align="center"><em>彰化縣芬園鄉黃姓男子15日遭人射傷大腿，消防人員獲報前往給予適當救護處置並送醫。（讀者提供）中央社記者鄭維真傳真 115年12月16日</em></p>
+
+（中央社記者彰化16日電）彰化縣芬園鄉黃姓男子昨天遭人射傷大腿，意識清楚送醫，涉案槍手於案發後逃離現場，警方目前全力追緝，並持續釐清案發動機及經過。
+
+彰化縣消防局昨天下午1時許接獲通報，黃姓男子稱遭人槍擊，造成右側大腿有1處槍傷，意識清楚，給予適當救護處置並送醫治療。
+
+彰化縣警察局彰化分局今天表示，芬園鄉昨天發生槍擊案件，警方到現場緊急協助將傷者送醫救護，傷者無生命危險，相關案情及案發動機正調查釐清中。（編輯：李淑華）1151216
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：彰化縣芬園鄉、槍手、彰化縣警察局彰化分局、彰化縣消防局
+
+
+---
+### 早安圖成救命符　台中74歲獨居男失聯2天獲救
+
+*2026-12-16 10:09｜更新：2026-12-16 10:56｜蘇木春*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F1266x900_wmky_0_C20261216003004.jpg&q=75" alt="台中1名74歲獨居男子每天習慣傳「早安圖」向親友報平安，近日卻無音訊，社福單位察覺有異通報家屬報警；警方會同包租代管公司與家屬到場，發現男子倒臥屋內將他送醫。（翻攝照片）中央社記者蘇木春傳真 115年12月16日"></div><p align="center"><em>台中1名74歲獨居男子每天習慣傳「早安圖」向親友報平安，近日卻無音訊，社福單位察覺有異通報家屬報警；警方會同包租代管公司與家屬到場，發現男子倒臥屋內將他送醫。（翻攝照片）中央社記者蘇木春傳真 115年12月16日</em></p>
+
+（中央社記者 蘇木春 台中16日電）台中1名74歲獨居男子每天習慣傳「早安圖」向親友報平安，近日卻無音訊，社福單位察覺有異，日前通報家屬與包租代管業者報警；警方到場發現男子倒臥屋內，送醫後生命徵象穩定。
+
+台中市警察局烏日分局今天表示，犁份派出所日前接獲租屋公司報案，指稱74歲王姓房客失聯多時，擔心發生意外請求警方協助。
+
+員警獲報後，前往龍井區王男的租屋處，發現大門深鎖、無人回應，立即聯繫包租代管管理員與男子的外甥到場會同開門。
+
+員警入內查看時，發現王男倒臥在房間地板，尚有微弱呼吸與心跳。警方初步研判，王男可能是在起身時不慎跌倒，加上獨居無人照料而受困房內，警方隨即通報救護車送醫，經醫院搶救後，王男目前生命徵象已趨穩定，持續留院觀察中。
+
+王男的外甥表示，舅舅平時作息規律，每天都會透過通訊軟體傳送「早安圖」報平安，近2天卻反常未傳圖，主動傳訊關心也「不讀不回」，當家屬心急如焚之際，接獲社福單位通報。他感謝警方、社福單位及租屋公司的協助，得以把握黃金救援，避免憾事發生。（編輯：李錫璋）1151216
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：龍井區、台中市警察局烏日分局
 
 
 ---
@@ -3052,7 +3204,7 @@ World's oldest saltwater crocodile
 
 *2026-12-16 09:24｜更新：2026-12-16 09:41｜管瑞平*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/1200x900_wmkn_0_C20261216000008.jpg?w=1200&ssl=1&quality=75" alt="國立聯合大學1名學生騎機車前往學校，在台13線路口欲右轉聯合大學引道時，不明原因自撞路邊護欄後，連人帶車翻落邊坡。經消防人員協助吊掛送醫，所幸有草叢緩衝意識清楚、僅遭受皮外傷。（苗栗消防局提供）中央社記者管瑞平傳真 115年12月16日"></div><p align="center"><em>國立聯合大學1名學生騎機車前往學校，在台13線路口欲右轉聯合大學引道時，不明原因自撞路邊護欄後，連人帶車翻落邊坡。經消防人員協助吊掛送醫，所幸有草叢緩衝意識清楚、僅遭受皮外傷。（苗栗消防局提供）中央社記者管瑞平傳真 115年12月16日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F1200x900_wmkn_0_C20261216000008.jpg&q=75" alt="國立聯合大學1名學生騎機車前往學校，在台13線路口欲右轉聯合大學引道時，不明原因自撞路邊護欄後，連人帶車翻落邊坡。經消防人員協助吊掛送醫，所幸有草叢緩衝意識清楚、僅遭受皮外傷。（苗栗消防局提供）中央社記者管瑞平傳真 115年12月16日"></div><p align="center"><em>國立聯合大學1名學生騎機車前往學校，在台13線路口欲右轉聯合大學引道時，不明原因自撞路邊護欄後，連人帶車翻落邊坡。經消防人員協助吊掛送醫，所幸有草叢緩衝意識清楚、僅遭受皮外傷。（苗栗消防局提供）中央社記者管瑞平傳真 115年12月16日</em></p>
 
 （中央社記者 管瑞平 苗栗縣16日電）國立聯合大學1名學生騎機車前往學校途中，行經苗栗市台13線路口不明原因直接撞破護欄，摔落路旁深約2層樓邊坡，經消防人員協助吊掛送醫，所幸有草叢緩衝意識清楚僅遭受皮外傷。
 
@@ -3070,87 +3222,19 @@ World's oldest saltwater crocodile
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：聯大路、國立聯合大學、苗栗縣警察局苗栗分局、苗栗縣消防局、苗栗市、大千醫院
-
-
----
-### 彰化芬園男遭射傷大腿　警全力追緝涉案槍手
-
-*2026-12-16 10:10｜更新：2026-12-16 10:56｜鄭維真*
-
-彰化芬園男遭射傷大腿 警全力追緝涉案槍手
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/1319x900_wmkn_0_C20261216003005.jpg?w=1200&ssl=1&quality=75" alt="彰化縣芬園鄉黃姓男子15日遭人射傷大腿，消防人員獲報前往給予適當救護處置並送醫。（讀者提供）中央社記者鄭維真傳真 115年12月16日"></div><p align="center"><em>彰化縣芬園鄉黃姓男子15日遭人射傷大腿，消防人員獲報前往給予適當救護處置並送醫。（讀者提供）中央社記者鄭維真傳真 115年12月16日</em></p>
-
-（中央社記者彰化16日電）彰化縣芬園鄉黃姓男子昨天遭人射傷大腿，意識清楚送醫，涉案槍手於案發後逃離現場，警方目前全力追緝，並持續釐清案發動機及經過。
-
-彰化縣消防局昨天下午1時許接獲通報，黃姓男子稱遭人槍擊，造成右側大腿有1處槍傷，意識清楚，給予適當救護處置並送醫治療。
-
-彰化縣警察局彰化分局今天表示，芬園鄉昨天發生槍擊案件，警方到現場緊急協助將傷者送醫救護，傷者無生命危險，相關案情及案發動機正調查釐清中。（編輯：李淑華）1151216
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：彰化縣芬園鄉、槍手、彰化縣警察局彰化分局、彰化縣消防局
-
-
----
-### 早安圖成救命符　台中74歲獨居男失聯2天獲救
-
-*2026-12-16 10:09｜更新：2026-12-16 10:56｜蘇木春*
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/1266x900_wmky_0_C20261216003004.jpg?w=1200&ssl=1&quality=75" alt="台中1名74歲獨居男子每天習慣傳「早安圖」向親友報平安，近日卻無音訊，社福單位察覺有異通報家屬報警；警方會同包租代管公司與家屬到場，發現男子倒臥屋內將他送醫。（翻攝照片）中央社記者蘇木春傳真 115年12月16日"></div><p align="center"><em>台中1名74歲獨居男子每天習慣傳「早安圖」向親友報平安，近日卻無音訊，社福單位察覺有異通報家屬報警；警方會同包租代管公司與家屬到場，發現男子倒臥屋內將他送醫。（翻攝照片）中央社記者蘇木春傳真 115年12月16日</em></p>
-
-（中央社記者 蘇木春 台中16日電）台中1名74歲獨居男子每天習慣傳「早安圖」向親友報平安，近日卻無音訊，社福單位察覺有異，日前通報家屬與包租代管業者報警；警方到場發現男子倒臥屋內，送醫後生命徵象穩定。
-
-台中市警察局烏日分局今天表示，犁份派出所日前接獲租屋公司報案，指稱74歲王姓房客失聯多時，擔心發生意外請求警方協助。
-
-員警獲報後，前往龍井區王男的租屋處，發現大門深鎖、無人回應，立即聯繫包租代管管理員與男子的外甥到場會同開門。
-
-員警入內查看時，發現王男倒臥在房間地板，尚有微弱呼吸與心跳。警方初步研判，王男可能是在起身時不慎跌倒，加上獨居無人照料而受困房內，警方隨即通報救護車送醫，經醫院搶救後，王男目前生命徵象已趨穩定，持續留院觀察中。
-
-王男的外甥表示，舅舅平時作息規律，每天都會透過通訊軟體傳送「早安圖」報平安，近2天卻反常未傳圖，主動傳訊關心也「不讀不回」，當家屬心急如焚之際，接獲社福單位通報。他感謝警方、社福單位及租屋公司的協助，得以把握黃金救援，避免憾事發生。（編輯：李錫璋）1151216
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=1200&ssl=1&quality=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：龍井區、台中市警察局烏日分局
 
 
 ---
@@ -3158,7 +3242,7 @@ World's oldest saltwater crocodile
 
 *2026-12-16 07:55｜更新：2026-12-16 08:07｜林長順*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/1200x900_wmky_0_C20261216000001.jpg?w=1200&ssl=1&quality=75" alt="國民黨台北市議員汪志冰涉嫌詐領助理費，士林地檢署指揮調查局北機站搜索汪志冰服務處、議會辦公室、住家等10處，並約談汪志冰等12人到案。檢察官16日清晨將汪志冰（中）聲押禁見。中央社記者林長順攝 115年12月16日"></div><p align="center"><em>國民黨台北市議員汪志冰涉嫌詐領助理費，士林地檢署指揮調查局北機站搜索汪志冰服務處、議會辦公室、住家等10處，並約談汪志冰等12人到案。檢察官16日清晨將汪志冰（中）聲押禁見。中央社記者林長順攝 115年12月16日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F1200x900_wmky_0_C20261216000001.jpg&q=75" alt="國民黨台北市議員汪志冰涉嫌詐領助理費，士林地檢署指揮調查局北機站搜索汪志冰服務處、議會辦公室、住家等10處，並約談汪志冰等12人到案。檢察官16日清晨將汪志冰（中）聲押禁見。中央社記者林長順攝 115年12月16日"></div><p align="center"><em>國民黨台北市議員汪志冰涉嫌詐領助理費，士林地檢署指揮調查局北機站搜索汪志冰服務處、議會辦公室、住家等10處，並約談汪志冰等12人到案。檢察官16日清晨將汪志冰（中）聲押禁見。中央社記者林長順攝 115年12月16日</em></p>
 
 （中央社記者 林長順 台北16日電）檢調獲報，國民黨台北市議員汪志冰涉嫌詐領助理費。士林地檢署昨天指揮調查局北機站搜索汪志冰服務處、議會辦公室、住家等10處，並約談汪志冰等12人到案。檢察官今天清晨將汪志冰聲押禁見。
 
@@ -3174,17 +3258,17 @@ World's oldest saltwater crocodile
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：汪志冰
 
@@ -3194,7 +3278,7 @@ World's oldest saltwater crocodile
 
 *2026-12-15 19:10｜更新：2026-12-15 19:26｜王鴻國*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261215/1200x900_wmkn_0_C20261215000162.jpg?w=1200&ssl=1&quality=75" alt="新北永和區氣爆案，受傷的翁姓消防員仍在加護病房觀察；新北市議會議長蔣根煌（前右3）、副議長陳鴻源（前右2）與新北市政府消防局長陳崇岳（前右）等15日到醫院探視，致贈翁姓消防員家屬慰問金。（議會提供）中央社記者王鴻國傳真 115年12月15日"></div><p align="center"><em>新北永和區氣爆案，受傷的翁姓消防員仍在加護病房觀察；新北市議會議長蔣根煌（前右3）、副議長陳鴻源（前右2）與新北市政府消防局長陳崇岳（前右）等15日到醫院探視，致贈翁姓消防員家屬慰問金。（議會提供）中央社記者王鴻國傳真 115年12月15日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261215%2F1200x900_wmkn_0_C20261215000162.jpg&q=75" alt="新北永和區氣爆案，受傷的翁姓消防員仍在加護病房觀察；新北市議會議長蔣根煌（前右3）、副議長陳鴻源（前右2）與新北市政府消防局長陳崇岳（前右）等15日到醫院探視，致贈翁姓消防員家屬慰問金。（議會提供）中央社記者王鴻國傳真 115年12月15日"></div><p align="center"><em>新北永和區氣爆案，受傷的翁姓消防員仍在加護病房觀察；新北市議會議長蔣根煌（前右3）、副議長陳鴻源（前右2）與新北市政府消防局長陳崇岳（前右）等15日到醫院探視，致贈翁姓消防員家屬慰問金。（議會提供）中央社記者王鴻國傳真 115年12月15日</em></p>
 
 （中央社記者 王鴻國 、曹亞沿新北15日電）新北市議會議長蔣根煌今天說，在2日新北永和區氣爆案受傷的翁姓消防員已脫離險境，情況穩定，但仍在加護病房觀察中，他將盡全力提供相關協助，希望消防員早日康復。
 
@@ -3210,17 +3294,17 @@ World's oldest saltwater crocodile
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：蔣根煌、新北市政府水利局
 
@@ -3230,7 +3314,7 @@ World's oldest saltwater crocodile
 
 *2026-12-15 19:01｜更新：2026-12-15 19:11｜吳玟嶸*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261215/1600x900_wmkn_0_C20261215000158.jpg?w=1200&ssl=1&quality=75" alt="金門地方檢察署15日召開「金門縣議會正、副議長及代表會主席選舉查察期前策略會議」，邀請警、調、政風等查察賄選團隊瞭解選舉情勢、查察工作進度、盤點相關問題。（檢方提供）中央社記者吳玟嶸傳真 115年12月15日"></div><p align="center"><em>金門地方檢察署15日召開「金門縣議會正、副議長及代表會主席選舉查察期前策略會議」，邀請警、調、政風等查察賄選團隊瞭解選舉情勢、查察工作進度、盤點相關問題。（檢方提供）中央社記者吳玟嶸傳真 115年12月15日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261215%2F1600x900_wmkn_0_C20261215000158.jpg&q=75" alt="金門地方檢察署15日召開「金門縣議會正、副議長及代表會主席選舉查察期前策略會議」，邀請警、調、政風等查察賄選團隊瞭解選舉情勢、查察工作進度、盤點相關問題。（檢方提供）中央社記者吳玟嶸傳真 115年12月15日"></div><p align="center"><em>金門地方檢察署15日召開「金門縣議會正、副議長及代表會主席選舉查察期前策略會議」，邀請警、調、政風等查察賄選團隊瞭解選舉情勢、查察工作進度、盤點相關問題。（檢方提供）中央社記者吳玟嶸傳真 115年12月15日</em></p>
 
 （中央社記者 吳玟嶸 金門15日電）第9屆金門縣議會將於25日進行正副議長選舉，金門地檢署今天表示，民眾若有正、副議長等選舉相關賄選情資，檢方已建置確保檢舉人身分保密措施，民眾可放心勇於檢舉。
 
@@ -3248,151 +3332,19 @@ World's oldest saltwater crocodile
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：福建金門地方檢察署、趙燕利、金門地檢署
-
-
----
-### 歌詞涉抄襲朱德庸作品遭起訴　熱狗北院出庭否認犯罪
-
-*2026-12-15 18:48｜更新：2026-12-15 19:05｜李念庭*
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261215/1200x900_wmky_0_C20261215000152.jpg?w=1200&ssl=1&quality=75" alt="歌手MC HotDog熱狗（前中）發表歌曲「樓下的房客」，歌詞涉嫌抄襲漫畫家朱德庸作品，遭北檢起訴。台北地方法院15日開庭，熱狗否認犯罪。中央社記者李念庭攝 115年12月15日"></div><p align="center"><em>歌手MC HotDog熱狗（前中）發表歌曲「樓下的房客」，歌詞涉嫌抄襲漫畫家朱德庸作品，遭北檢起訴。台北地方法院15日開庭，熱狗否認犯罪。中央社記者李念庭攝 115年12月15日</em></p>
-
-（中央社記者 李念庭 台北15日電）歌手MC HotDog熱狗發表歌曲「樓下的房客」，歌詞涉嫌抄襲漫畫家朱德庸作品，遭北檢起訴。台北地院今天首度開庭，熱狗否認犯罪，強調從未看過該部漫畫。
-
-朱德庸庭後接受媒體聯訪表示，身為沒有經紀公司、沒有公關資源的創作者，他是為自己在爭，也希望所有個人創作者權益受侵害時，能真正為自己說話。即使力量薄弱，但一定要盡力。
-
-朱德庸表示，本案從發生到現在已經3年，很煎熬，採取法律訴訟時就知道整個過程就是「小蝦米對抗大鯨魚」，但為了著作權，必須這樣做。他認為不必要走到這步，但不希望作品被使用後，還繼續承受不必要的壓力跟嘲諷，這是創作者很難接受的事情。
-
-根據台北地檢署起訴，熱狗（本名姚中仁）於民國110年至111年間創作歌曲「樓下的房客」，並先後於112年8月間，公開上傳至台灣Hit FM廣播聯播網、YouTube、Spotify線上音樂串流平台等網站。
-
-北檢認為，熱狗未經同意或授權，將朱德庸所創作書籍「什麼事都在發生」內「跳樓」篇故事多格漫畫，擅自改作成歌曲歌詞，公開傳輸至網路，已侵害朱的著作財產權，依違反著作權法起訴。
-
-台北地方法院今天首度開庭，熱狗說，他否認犯罪，創作者在生活和網路中尋找靈感很正常，疫情期間他翻出很久以前的筆記，「跳樓」的概念他在電影、影片、文章中都有看過，帶給他啟發和靈感，不覺得是被獨佔的東西。
-
-熱狗說，他沒看過朱德庸的漫畫，如同歌手泰勒絲歌曲在全球播放量幾百億，但「沒聽過的人就是沒聽過」。樓下的房客歌曲上架後發現爭議，不到一天他就主動聯絡下架。
-
-法官詢問，本案是否可能和解或調解。熱狗的辯護人說，告訴人有提出調解方案，方案是要熱狗公開道歉，承認看過漫畫、改作朱德庸作品；還要他承認另一首歌「樓上的房東」是在嘲諷告訴人，並且針對此部分道歉。
-
-熱狗的辯護人表示，被告對於這2點難以接受，因此拒絕。樓上的房東是完全合法的作品，得過金曲獎，內容提到被告避開爭議另外寫一首歌，告訴人是單方面對號入座。
-
-熱狗的辯護人說，和解方案退一萬步來說，就算認罪、不上訴，也不可能為樓上的房東道歉，告訴人將樓上的房東列入賠償金額考量原因，完全沒道理，請法官審酌。
-
-朱德庸的告訴代理人則說，和解條件是完全依照民事判決認定的事實。法官諭知，下次庭期定在明年1月26日下午4時。
-
-民事訴訟部分，智慧法院今年判決熱狗應賠償朱德庸50萬元。熱狗的辯護人說，被告認為並未侵害著作財產權，已提起上訴，目前正在二審審理中。（編輯：蕭博文）1151215
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261215/1200x900_wmky_0_C20261215000153.jpg?w=1200&ssl=1&quality=75" alt="歌手MC HotDog熱狗發表歌曲「樓下的房客」，歌詞涉嫌抄襲漫畫家朱德庸作品。台北地方法院15日開庭，朱德庸（圖）庭後接受媒體聯訪。中央社記者李念庭攝 115年12月15日"></div><p align="center"><em>歌手MC HotDog熱狗發表歌曲「樓下的房客」，歌詞涉嫌抄襲漫畫家朱德庸作品。台北地方法院15日開庭，朱德庸（圖）庭後接受媒體聯訪。中央社記者李念庭攝 115年12月15日</em></p>
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：朱德庸、樓下的房客、台北地方法院
-
-
----
-### 台中男2個多月交通違規29件 涉竊安全帽遭逮送辦
-
-*2026-12-15 18:32｜更新：2026-12-15 18:46｜趙麗妍*
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261215/1217x900_wmkn_0_C20261215000151.jpg?w=1200&ssl=1&quality=75" alt="台中市豐原區66歲陳姓男子2個多月來交通違規29件，後又因涉嫌竊取多頂安全帽遭逮，15日訊後依法送辦。（民眾提供）中央社記者趙麗妍傳真 115年12月15日"></div><p align="center"><em>台中市豐原區66歲陳姓男子2個多月來交通違規29件，後又因涉嫌竊取多頂安全帽遭逮，15日訊後依法送辦。（民眾提供）中央社記者趙麗妍傳真 115年12月15日</em></p>
-
-（中央社記者 趙麗妍 台中15日電）台中市豐原區一名66歲陳姓男子，駕駛自小客車經常違停、超速，2個多月來交通違規29件。陳男今天凌晨涉嫌竊取安全帽，訊後被依法送辦。
-
-陳姓男子近來駕駛自小客車，因多次違規行駛、違規停車及占用路口等，相關影像在網路社群瘋傳，引發討論。
-
-警方指出，10月迄今，該車違規紀錄為26件違停、1件汽車故障未移置妨礙交通、2件超速等，共29件在案。
-
-據了解，因道路交通管理處罰條例在2024年修訂，交通違規案件目前僅對「當場舉發」記違規點數，逕行舉發案件包括民眾檢舉、科技執法已不再予以記點，陳男主要被檢舉開單，較少現場舉發，因此較難被記點吊扣駕照。
-
-警方另指出，日前接獲有多名民眾的安全帽遭竊，警方獲報後調閱監視器，鎖定陳男並埋伏查緝，今天凌晨在豐原某社區大樓地下室逮捕正要竊取安全帽的陳男。經調查陳男前後竊取5頂安全帽。全案訊後依刑法的竊盜罪嫌移送台中地檢署偵辦。（編輯：李亨山）1151215
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：道路交通管理處罰條例、科技執法、台中地檢署、豐原區
-
-
----
-### 助國寶集團總裁朱國榮潛逃　遊艇業者二審改判刑1年
-
-*2026-12-15 18:10｜更新：2026-12-15 18:29｜劉世怡*
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261215/1200x870_wmky_159730721028_202010290185000000.jpg?w=1200&ssl=1&quality=75" alt="圖為國寶集團總裁朱國榮。（中央社檔案照片）"></div><p align="center"><em>圖為國寶集團總裁朱國榮。（中央社檔案照片）</em></p>
-
-（中央社記者 劉世怡 台北15日電）國寶集團總裁朱國榮棄保潛逃，遊艇租賃業者周哲男等人被控協助偷渡，一審判周男1年2月徒刑。高院認為周男坦承犯行，今天改判刑1年。朱國榮女友的母親蔡宜伶一審無罪，二審改判刑10月。可上訴。
-
-全案起於，朱國榮涉及炒股及內線交易案件遭判重刑，於民國112年9月間棄保潛逃海外。檢方查出，周哲男、船長鍾明華及鍾佳融、鍾佳汶等人涉嫌協助朱國榮搭乘遊艇偷渡出境，另有多人涉嫌協助朱國榮取得萬那杜護照及在海外逃亡。
-
-一審台北地方法院依入出國及移民法等罪判處周哲男1年2月、鍾明華1年、鍾佳融及鍾佳汶各10月徒刑。
-
-此外，朱國榮女友陳宛暄（檢察官另行通緝）的母親蔡宜伶獲判無罪，陳女父親陳泰壽犯使犯人隱避罪判刑10月。案經上訴，由台灣高等法院審理。
-
-高院指出，周哲男等人雖不具受禁止出國處分的特定身分，但與受禁止出國處分的朱國榮共同犯罪，應論以修正前入出國及移民法的受禁止出國處分而出國罪及刑法使犯人隱避罪，一審適用法條有誤。
-
-高院表示，檢方上訴主張周哲男等人量刑過輕，但二審認定適用罪名的法定刑較輕，且周哲男、鍾明華、鍾佳融及鍾佳汶4人由一審否認犯行轉為二審坦承全部犯行，犯後態度已有不同，因此撤銷改判較輕刑度。
-
-蔡宜伶部分，高院依據扣案手機數位鑑識所得對話紀錄及相關卷證，認定蔡女知悉朱國榮欲冒用女友父親陳泰壽身分，以取得萬那杜護照供海外逃亡使用，仍與陳泰壽共同申辦相關身分證明文件，並交予陳宛暄辦理，具有犯意聯絡及行為分擔，一審判決無罪有誤。
-
-高院另認為，陳泰壽提供身分證明文件，是朱國榮得以隱匿真實身分及行蹤、順利逃亡的關鍵，犯罪情節及妨害司法程度嚴重，一審未充分審酌，應予加重刑度。
-
-高院今天改判周哲男1年、鍾明華9月、鍾佳融及鍾佳汶各7月徒刑；陳泰壽加重改判1年徒刑，蔡宜伶改判10月徒刑。（編輯：蕭博文）1151215
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：周哲男、朱國榮、台灣高等法院
 
 
 ---
@@ -3400,7 +3352,7 @@ World's oldest saltwater crocodile
 
 *2026-12-15 20:19｜更新：2026-12-15 20:51｜王朝鈺*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261215/1429x900_wmkn_0_C20261215003011.jpg?w=1200&ssl=1&quality=75" alt="基隆市仁愛區和明里82歲里長陳建平（左）在里長選舉拿下4連霸，卻在就職前因病辭世。基隆市選舉委員會15日表示，接獲相關單位函報當選人死亡後，將依法於3個月內完成重行選舉。（讀者提供）中央社記者王朝鈺傳真 115年12月15日"></div><p align="center"><em>基隆市仁愛區和明里82歲里長陳建平（左）在里長選舉拿下4連霸，卻在就職前因病辭世。基隆市選舉委員會15日表示，接獲相關單位函報當選人死亡後，將依法於3個月內完成重行選舉。（讀者提供）中央社記者王朝鈺傳真 115年12月15日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261215%2F1429x900_wmkn_0_C20261215003011.jpg&q=75" alt="基隆市仁愛區和明里82歲里長陳建平（左）在里長選舉拿下4連霸，卻在就職前因病辭世。基隆市選舉委員會15日表示，接獲相關單位函報當選人死亡後，將依法於3個月內完成重行選舉。（讀者提供）中央社記者王朝鈺傳真 115年12月15日"></div><p align="center"><em>基隆市仁愛區和明里82歲里長陳建平（左）在里長選舉拿下4連霸，卻在就職前因病辭世。基隆市選舉委員會15日表示，接獲相關單位函報當選人死亡後，將依法於3個月內完成重行選舉。（讀者提供）中央社記者王朝鈺傳真 115年12月15日</em></p>
 
 （中央社記者 王朝鈺 基隆15日電）基隆市仁愛區和明里82歲里長陳建平，在里長選舉拿下4連霸，卻在就職前因病辭世，賴姓妻子今天說，丈夫喜歡與人接觸，這輩子最想做的就是為民服務。
 
@@ -3418,19 +3370,89 @@ World's oldest saltwater crocodile
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：仁愛區、陳建平、基隆市、公職人員選舉罷免法
+
+
+---
+### 道路搭舞台棚架　北市建管處：未依規申請優先查拆
+
+*2026-12-16 10:42｜劉建邦*
+
+（中央社記者 劉建邦 台北16日電）台北市建管處今天表示，團體及機關等單位在道路辦理展演等相關活動，應先取得路權並申請核准核可後，才能搭建舞台或棚架，發現未依規定申請擅自搭建，將依法優先查報拆除。
+
+台北市建築管理工程處發布新聞資料提及，機關、學校、依法登記或立案團體及法人辦理展演、集會遊行等活動時，如有搭設舞台或攤棚等臨時性建築物需求，應依相關規定申請。
+
+建管處指出，申請人應先向道路主管機關或土地所有權人取得路權或土地同意書，並依台北市展演用臨時性建築物管理辦法備妥文件，向建管處申請核准後才能搭建，發現未依規定申請擅自搭建，將依法優先查報拆除。
+
+建管處指出，舞台面積超過100平方公尺或臨時性建物高度6公尺以上，應委託建築師於展演活動20天前申請，舞台面積超過30平方公尺或臨時性建物高度在4公尺以上且未遮蔽，應於施工3天前申請，未達2項規模，免辦理竣工勘驗，但須於展演活動前申請核准後才能搭建及使用。
+
+建管處表示，展演用臨時性建物應於使用期限屆滿時自拆完畢，若要申請延長使用期限，應於原核准期限內，依法重新申請。
+
+建管處指出，如未依規定申請擅自搭建，將以違章建築論處，並會即時強制拆除辦理。為方便民眾申請，相關申請作業已於官方網站提供線上服務，有需求民眾可多利用。（編輯：張銘坤）1151216
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：台北市建築管理工程處、台北市
+
+
+---
+### 花蓮縣府寒冬送暖 獨居老人生活物資配送啟動
+
+*2026-12-16 10:25｜李先鳳*
+
+（中央社記者 李先鳳 花蓮縣16日電）近期氣溫逐漸下降，關懷獨居長者生活需求，花蓮縣政府持續推動獨居老人生活物資發放，第二期物資（洗漱禮盒及毛毯1條）發放作業委由物流業者辦理，自今天起啟動配送。
+
+花蓮縣政府社會處表示，獨居老人生活物資採分期方式辦理，第一期物資（洗漱禮盒及沖泡飲品4袋）已於近期完成發放。針對原列冊長者因死亡或搬遷至其他縣市所剩餘的物資，縣府將妥善調配，後續優先提供新造列冊的本縣獨居長者，確保物資資源有效運用，讓有需要的長者也能及時獲得生活支持。
+
+第二期物資（洗漱禮盒及毛毯1條）發放作業委由物流業者辦理，自16日起啟動配送。本次物資以橘黃色提袋，袋面特別印有「繁花盛開」及「花蓮縣政府關心您」字樣，傳遞縣府對獨居長者的關懷與祝福。透過物流配送方式，將生活物資儘速送達長者手中，適時提供生活所需及保暖品。
+
+花蓮縣政府表示，持續以獨居長者的生活照顧與安全維護為核心，落實日常關懷及適時協助，讓每位獨居長者都能獲得妥善照顧；也提醒長者及家屬提高防詐警覺，本次物資發放為縣府辦理關懷服務，配送人員不會要求長者提供銀行帳戶、金融卡、存摺、密碼或驗證碼，也不會以配送物資為由要求支付費用。
+
+若接獲不明電話或訊息，要求匯款、提供個人金融資料，或有其他可疑情形，務必提高警覺，切勿輕信或依指示操作。若有疑慮可撥打165反詐騙專線查證，或向縣府社會處洽詢，電話：03-8227171分機383。（編輯：李淑華）1151216
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：花蓮縣政府、花蓮縣、社會處
 
 
 ---
@@ -3454,17 +3476,17 @@ World's oldest saltwater crocodile
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：柳川、江肇國、台中市政府新聞局、淘寶、阿里巴巴
 
@@ -3474,7 +3496,7 @@ World's oldest saltwater crocodile
 
 *2026-12-15 19:09｜更新：2026-12-15 19:21｜潘欣彤*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261215/1599x900_wmkn_0_C20261215000160.jpg?w=1200&ssl=1&quality=75" alt="馬祖國家風景區管理處攜手北竿鄉公所，將於明年元旦清晨在馬祖最高峰壁山山頂舉辦2027迎晨曦活動，邀請民眾在山景與海景交織中，迎接新年第一道曙光。圖為過去活動照片。（馬祖國家風景區管理處提供）中央社記者潘欣彤傳真 115年12月15日"></div><p align="center"><em>馬祖國家風景區管理處攜手北竿鄉公所，將於明年元旦清晨在馬祖最高峰壁山山頂舉辦2027迎晨曦活動，邀請民眾在山景與海景交織中，迎接新年第一道曙光。圖為過去活動照片。（馬祖國家風景區管理處提供）中央社記者潘欣彤傳真 115年12月15日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261215%2F1599x900_wmkn_0_C20261215000160.jpg&q=75" alt="馬祖國家風景區管理處攜手北竿鄉公所，將於明年元旦清晨在馬祖最高峰壁山山頂舉辦2027迎晨曦活動，邀請民眾在山景與海景交織中，迎接新年第一道曙光。圖為過去活動照片。（馬祖國家風景區管理處提供）中央社記者潘欣彤傳真 115年12月15日"></div><p align="center"><em>馬祖國家風景區管理處攜手北竿鄉公所，將於明年元旦清晨在馬祖最高峰壁山山頂舉辦2027迎晨曦活動，邀請民眾在山景與海景交織中，迎接新年第一道曙光。圖為過去活動照片。（馬祖國家風景區管理處提供）中央社記者潘欣彤傳真 115年12月15日</em></p>
 
 （中央社記者 潘欣彤 連江縣15日電）馬祖國家風景區管理處攜手北竿鄉公所，於明年元旦清晨在馬祖最高峰壁山山頂，舉辦2027迎晨曦活動，邀請民眾在山景與海景交織中，迎接新年第一道曙光。
 
@@ -3490,23 +3512,23 @@ World's oldest saltwater crocodile
 
 馬管處說，2027迎晨曦活動相關資訊可至「馬祖愛趴GO」Facebook粉絲專頁查詢。（編輯：李亨山）1151215
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261215/1350x900_wmkn_0_C20261215000161.jpg?w=1200&ssl=1&quality=75" alt="馬祖國家風景區管理處與北竿鄉公所，將於元旦清晨舉辦「2027迎晨曦」活動，迎接新年的第一道曙光。並讓民眾在欣賞馬祖自然美景同時，留下別具意義的回憶。圖為過去活動照片。（馬祖國家風景區管理處提供）中央社記者潘欣彤傳真 115年12月15日"></div><p align="center"><em>馬祖國家風景區管理處與北竿鄉公所，將於元旦清晨舉辦「2027迎晨曦」活動，迎接新年的第一道曙光。並讓民眾在欣賞馬祖自然美景同時，留下別具意義的回憶。圖為過去活動照片。（馬祖國家風景區管理處提供）中央社記者潘欣彤傳真 115年12月15日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261215%2F1350x900_wmkn_0_C20261215000161.jpg&q=75" alt="馬祖國家風景區管理處與北竿鄉公所，將於元旦清晨舉辦「2027迎晨曦」活動，迎接新年的第一道曙光。並讓民眾在欣賞馬祖自然美景同時，留下別具意義的回憶。圖為過去活動照片。（馬祖國家風景區管理處提供）中央社記者潘欣彤傳真 115年12月15日"></div><p align="center"><em>馬祖國家風景區管理處與北竿鄉公所，將於元旦清晨舉辦「2027迎晨曦」活動，迎接新年的第一道曙光。並讓民眾在欣賞馬祖自然美景同時，留下別具意義的回憶。圖為過去活動照片。（馬祖國家風景區管理處提供）中央社記者潘欣彤傳真 115年12月15日</em></p>
 
 ---
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：馬祖國家風景區管理處、馬祖、洪志光、馬管處
 
@@ -3516,7 +3538,7 @@ World's oldest saltwater crocodile
 
 *2026-12-15 18:50｜更新：2026-12-15 19:01｜潘欣彤*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261215/1200x900_wmky_0_C20261215000154.jpg?w=1200&ssl=1&quality=75" alt="為掌握馬祖地區是否有油品供應短缺、囤貨或哄抬物價等情形，法務部調查局馬祖調查站配合連江地方檢察署指揮，並會同連江縣政府消保官、產業發展處等組成聯合稽查小組，15日前往南竿鄉訪查食品批發、零售與餐飲業者共10家。中央社記者潘欣彤攝 115年12月15日"></div><p align="center"><em>為掌握馬祖地區是否有油品供應短缺、囤貨或哄抬物價等情形，法務部調查局馬祖調查站配合連江地方檢察署指揮，並會同連江縣政府消保官、產業發展處等組成聯合稽查小組，15日前往南竿鄉訪查食品批發、零售與餐飲業者共10家。中央社記者潘欣彤攝 115年12月15日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261215%2F1200x900_wmky_0_C20261215000154.jpg&q=75" alt="為掌握馬祖地區是否有油品供應短缺、囤貨或哄抬物價等情形，法務部調查局馬祖調查站配合連江地方檢察署指揮，並會同連江縣政府消保官、產業發展處等組成聯合稽查小組，15日前往南竿鄉訪查食品批發、零售與餐飲業者共10家。中央社記者潘欣彤攝 115年12月15日"></div><p align="center"><em>為掌握馬祖地區是否有油品供應短缺、囤貨或哄抬物價等情形，法務部調查局馬祖調查站配合連江地方檢察署指揮，並會同連江縣政府消保官、產業發展處等組成聯合稽查小組，15日前往南竿鄉訪查食品批發、零售與餐飲業者共10家。中央社記者潘欣彤攝 115年12月15日</em></p>
 
 （中央社記者 潘欣彤 連江縣15日電）為掌握連江縣食用油供應狀況，檢調會同連江縣政府今天實地訪查南竿鄉共10間業者，檢視油品供應是否異常。初步結果顯示，供應狀況大致平穩，未發現囤貨或短缺情形。
 
@@ -3530,125 +3552,19 @@ World's oldest saltwater crocodile
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：食用油、福建連江地方檢察署、南竿鄉、馬祖、連江縣政府
-
-
----
-### 盧秀燕卸任後動向 鄭照新：先凝聚共識再重建信心
-
-*2026-12-15 18:11｜更新：2026-12-15 18:49｜郝雪卿*
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261215/1200x800_wmky_453637079163_202603100100000000.jpg?w=1200&ssl=1&quality=75" alt="圖為台中市長盧秀燕。（中央社檔案照片）"></div><p align="center"><em>圖為台中市長盧秀燕。（中央社檔案照片）</em></p>
-
-（中央社記者 郝雪卿 台中15日電）台中市長盧秀燕將卸任，後續動向受外界關注，台中市副市長鄭照新今天表示，盧秀燕這段時間走訪各界以凝聚共識，避免內鬥，下一步重建信心，提振士氣，先安內，再攘外。
-
-對於盧秀燕台中市長任期結束後動向，鄭照新今天接受媒體人黃光芹主持的政論節目專訪時表示，盧秀燕任期結束後，一定會有對外聯絡窗口，在台中、台北都會設辦公室，因為台北會有很多事務需要連絡，至於南部是否會有辦公室，也在思考發展中。
-
-鄭照新提到，2026地方大選後，藍營出現焦慮，大家需要抒發委屈，所以盧秀燕這段時間走訪各界，是為凝聚共識、避免內鬥，安撫大家及思考如何重振信心，再做共同呼籲，讓大家不會那麼焦慮。
-
-鄭照新認為，未來無論誰要出來角逐總統大位，都避不開藍白合的路線問題，盧秀燕卸任後將持續凝聚共識，待共識達到一定程度，再思考下一步如何提振大家的士氣。（編輯：龍柏安）1151215
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：藍白合、盧秀燕、鄭照新、台中市
-
-
----
-### 上海主團參訪動物園　園方：最快1月中移交白手長臂猿
-
-*2026-12-15 18:01｜葉蓁芸*
-
-（中央社記者 葉蓁芸 台北15日電）雙城論壇上海主團今天抵台，前往台北市立動物園參訪。園方表示，待完成檢疫條件、運輸等準備，就會盡快讓白手長臂猿進入檢疫，最快1月中將動物移交上海。
-
-由台北市政府主辦的雙城論壇明天舉行，上海市副市長盧山今天下午率團抵台，在台北市副市長林奕華、勞動局長王秋冬等人陪同下前往民生水資源再生廠、台北市立動物園等處參訪，探視白手長臂猿、來自上海動物園的小貓熊「樂樂」及「甜甜」。
-
-動物園發言人曹先紹受訪表示，不管是上海小貓熊到台北，或台北的白手長臂猿將送至上海，「這是我們雙城論壇努力了很多年，終於開花結果。」他說，上海主團探視樂樂、甜甜，認為動物的體態不錯，北市保育員照顧得很好，小貓熊都能聽從指引。
-
-針對白手長臂猿，曹先紹說，目前場地中有1隻雌性個體「夏強」，另一隻則是雄性個體「立可白」，在檢疫條件、運輸等文件準備完成後，就會協商讓動物進入檢疫。
-
-曹先紹說明，一般官方檢疫要30天，接著就可以將動物移至上海。媒體追問最快何時交換。他表示，若這次雙城論壇再經討論後，無需考慮其他事項，可能會在結束後盡快讓動物進入檢疫，「可能1月中之後，就有可能會到上海去。」
-
-至於稍早與上海主團交換禮物，動物園致贈動物造型餅乾，上海主團則贈送上海外灘的畫。曹先紹指出，園方希望本土瀕危物種能被作為設計要素，此餅乾口味好吃，且特別設計成穿山甲、台灣黑熊等造型，保育議題是重要職志，因此特別致贈此禮物。（編輯：龍柏安）1151215
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：盧山、上海動物園、林奕華、台北市政府、雙城論壇、樂樂、曹先紹、台北市立動物園、王秋冬
-
-
----
-### 桃園長者圓夢計畫809人參與　7項體適能指標進步
-
-*2026-12-15 17:36｜更新：2026-12-15 21:26｜吳睿騏*
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261215/1350x900_wmkn_0_C20261215000188.jpg?w=1200&ssl=1&quality=75" alt="桃園市長張善政（後排左4）出席「桃園市長者圓夢計畫成果發表會」表示，長者圓夢計畫從2025年推動，參與人數從首年約200人增加到今年的809人，顯示長者對健康促進及科學化運動的重視。（桃園市政府新聞處提供）中央社記者吳睿騏桃園傳真 115年12月15日"></div><p align="center"><em>桃園市長張善政（後排左4）出席「桃園市長者圓夢計畫成果發表會」表示，長者圓夢計畫從2025年推動，參與人數從首年約200人增加到今年的809人，顯示長者對健康促進及科學化運動的重視。（桃園市政府新聞處提供）中央社記者吳睿騏桃園傳真 115年12月15日</em></p>
-
-（中央社記者 吳睿騏 桃園15日電）桃園市長張善政今天下午出席「2026桃園市長者圓夢計畫成果發表會」表示，今年共有809名長者參與計畫，經過12週科學化運動訓練，7項功能性體適能指標均呈正向成長。
-
-張善政致詞說，長者圓夢計畫由國立體育大學團隊規劃科學化運動課程，針對肌力、活動度及身體各部位設計系統性訓練，讓長輩能在專業指導下有效且安全的運動。
-
-張善政表示，長者圓夢計畫從114年推動，參與人數從首年約200人增加至今年的809人，顯示長者對健康促進及科學化運動的重視。市府將持續擴大辦理讓更多長者透過規律運動維持健康。
-
-體育局表示，今年長者圓夢計畫結合「運動i台灣2.0－地方政府規律運動計畫」擴大辦理，參與年齡上限從80歲放寬至84歲，班級增加至40班，每班課程延長為12週、共24堂課，並由國立體育大學專業團隊規劃運動處方，結合基礎體適能訓練及防跌安全講習。
-
-體育局指出，計畫由具運動部中級國民體適能指導員資格的師資授課，共有809名長者參與計畫，經過12週訓練後，受測長者在上下肢肌力、心肺耐力、柔軟度、靜態平衡及敏捷度等7項功能性體適能指標均呈正向成長，未來將持續優化課程及擴大服務範圍。（編輯：蕭博文）1151215
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：國立體育大學、張善政、桃園市
 
 
 ---
@@ -3656,7 +3572,7 @@ World's oldest saltwater crocodile
 
 *2026-12-16 09:50｜更新：2026-12-16 10:14｜王寶兒*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/800x600_wmky_35654032047_0.jpg?w=1200&ssl=1&quality=75" alt="歌手吳克群。（中央社檔案照片）"></div><p align="center"><em>歌手吳克群。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F800x600_wmky_35654032047_0.jpg&q=75" alt="歌手吳克群。（中央社檔案照片）"></div><p align="center"><em>歌手吳克群。（中央社檔案照片）</em></p>
 
 （中央社記者 王寶兒 台北16日電）吳克群、明道等台灣藝人日前參加中國文聯及中國作協全國代表大會，文化部長李遠今天說，此事件明顯為中國統戰，若觸動「兩岸人民關係條例」紅線，會按照條例處理。
 
@@ -3670,17 +3586,17 @@ World's oldest saltwater crocodile
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：吳克群、明道、李遠、兩岸人民關係條例、文化部
 
@@ -3690,7 +3606,7 @@ World's oldest saltwater crocodile
 
 *2026-12-15 20:42｜更新：2026-12-15 21:06｜趙靜瑜*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261215/1372x900_wmkn_0_C20261215000183.jpg?w=1200&ssl=1&quality=75" alt="維也納柏林首席獨奏家合奏團（PHILHARMONIX）15日在台北國家音樂廳舉行音樂會，成員大部分來自柏林愛樂與維也納愛樂，演出自由幽默。（牛耳藝術提供） 中央社記者趙靜瑜傳真 115年12月15日"></div><p align="center"><em>維也納柏林首席獨奏家合奏團（PHILHARMONIX）15日在台北國家音樂廳舉行音樂會，成員大部分來自柏林愛樂與維也納愛樂，演出自由幽默。（牛耳藝術提供） 中央社記者趙靜瑜傳真 115年12月15日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261215%2F1372x900_wmkn_0_C20261215000183.jpg&q=75" alt="維也納柏林首席獨奏家合奏團（PHILHARMONIX）15日在台北國家音樂廳舉行音樂會，成員大部分來自柏林愛樂與維也納愛樂，演出自由幽默。（牛耳藝術提供） 中央社記者趙靜瑜傳真 115年12月15日"></div><p align="center"><em>維也納柏林首席獨奏家合奏團（PHILHARMONIX）15日在台北國家音樂廳舉行音樂會，成員大部分來自柏林愛樂與維也納愛樂，演出自由幽默。（牛耳藝術提供） 中央社記者趙靜瑜傳真 115年12月15日</em></p>
 
 （中央社記者 趙靜瑜 台北15日電）維也納柏林首席獨奏家合奏團再度訪台舉行音樂會，雖然僅有7人編制，但音色百變，作曲家德弗札克的「詼諧曲」在演出中成了充滿民謠色彩的室內樂，然而深情依舊。
 
@@ -3714,17 +3630,17 @@ World's oldest saltwater crocodile
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：音樂會、柏林愛樂、台北國家音樂廳、維也納愛樂
 
@@ -3736,7 +3652,7 @@ World's oldest saltwater crocodile
 
 主持人：邱祖胤／中央社主任記者 與談人：廖志峰／允晨文化發行人、民樂書坊主人 洪沛澤／現流冊店負責人 林潔珊／現流冊店店長
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261215/2000x1557_wmky_55182499940_0.jpg?w=1200&ssl=1&quality=75" alt="中央社「文化＋雙週報」發表《島嶼文化事．藝文的複調》電子書，允晨文化發行人暨民樂書坊主人廖志峰、現流冊店負責人洪沛澤與店長林潔珊同台對談，暢談出版與獨立書店的經營甘苦。中央社記者謝佳璋攝 115年11月19日"></div><p align="center"><em>中央社「文化＋雙週報」發表《島嶼文化事．藝文的複調》電子書，允晨文化發行人暨民樂書坊主人廖志峰、現流冊店負責人洪沛澤與店長林潔珊同台對談，暢談出版與獨立書店的經營甘苦。中央社記者謝佳璋攝 115年11月19日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261215%2F2000x1557_wmky_55182499940_0.jpg&q=75" alt="中央社「文化＋雙週報」發表《島嶼文化事．藝文的複調》電子書，允晨文化發行人暨民樂書坊主人廖志峰、現流冊店負責人洪沛澤與店長林潔珊同台對談，暢談出版與獨立書店的經營甘苦。中央社記者謝佳璋攝 115年11月19日"></div><p align="center"><em>中央社「文化＋雙週報」發表《島嶼文化事．藝文的複調》電子書，允晨文化發行人暨民樂書坊主人廖志峰、現流冊店負責人洪沛澤與店長林潔珊同台對談，暢談出版與獨立書店的經營甘苦。中央社記者謝佳璋攝 115年11月19日</em></p>
 
 中央社「文化＋雙週報」邁入第9年，推出第5本精選電子書《島嶼文化事．藝文的複調》。發表會上，中央社社長胡婉玲強調，AI無法取代人與人之間的熱血感受，中央社仍堅持「現場主義」，持續記錄台灣藝文的多元樣貌 。
 
@@ -3754,15 +3670,15 @@ World's oldest saltwater crocodile
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：廖志峰、書店
 
@@ -3772,7 +3688,7 @@ World's oldest saltwater crocodile
 
 *2026-12-15 16:31｜更新：2026-12-15 16:56｜張榮祥*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261215/1200x900_wmky_0_C20261215000130.jpg?w=1200&ssl=1&quality=75" alt="國立台灣文學館年度國際大展「紙上征途：吉訶德大人的文學冒險」15日開展，探尋西班牙文學巨擘塞萬提斯跨越4個世紀的文學影響。中央社記者張榮祥台南攝 115年12月15日"></div><p align="center"><em>國立台灣文學館年度國際大展「紙上征途：吉訶德大人的文學冒險」15日開展，探尋西班牙文學巨擘塞萬提斯跨越4個世紀的文學影響。中央社記者張榮祥台南攝 115年12月15日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261215%2F1200x900_wmky_0_C20261215000130.jpg&q=75" alt="國立台灣文學館年度國際大展「紙上征途：吉訶德大人的文學冒險」15日開展，探尋西班牙文學巨擘塞萬提斯跨越4個世紀的文學影響。中央社記者張榮祥台南攝 115年12月15日"></div><p align="center"><em>國立台灣文學館年度國際大展「紙上征途：吉訶德大人的文學冒險」15日開展，探尋西班牙文學巨擘塞萬提斯跨越4個世紀的文學影響。中央社記者張榮祥台南攝 115年12月15日</em></p>
 
 （中央社記者 張榮祥 台南15日電）國立台灣文學館年度國際大展「紙上征途：吉訶德大人的文學冒險」今天開展，展出國內外126件珍貴文物及典藏手稿，探尋西班牙文學巨擘塞萬提斯跨越4個世紀的文學影響。
 
@@ -3794,17 +3710,17 @@ World's oldest saltwater crocodile
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：西班牙、國立台灣文學館、李靜慧
 
@@ -3814,7 +3730,7 @@ World's oldest saltwater crocodile
 
 *2026-12-15 11:16｜更新：2026-12-15 11:31｜邱祖胤*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261215/1350x900_wmkn_0_C20261215000018.jpg?w=1200&ssl=1&quality=75" alt="第11屆移民工文學獎頒獎典禮日前在台北三創生活園區舉行，本屆共收到549件投稿，較上屆166件成長逾3倍。圖為得獎者與出席來賓合影。（台灣野草創作家協會提供）中央社記者邱祖胤傳真 115年12月15日"></div><p align="center"><em>第11屆移民工文學獎頒獎典禮日前在台北三創生活園區舉行，本屆共收到549件投稿，較上屆166件成長逾3倍。圖為得獎者與出席來賓合影。（台灣野草創作家協會提供）中央社記者邱祖胤傳真 115年12月15日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261215%2F1350x900_wmkn_0_C20261215000018.jpg&q=75" alt="第11屆移民工文學獎頒獎典禮日前在台北三創生活園區舉行，本屆共收到549件投稿，較上屆166件成長逾3倍。圖為得獎者與出席來賓合影。（台灣野草創作家協會提供）中央社記者邱祖胤傳真 115年12月15日"></div><p align="center"><em>第11屆移民工文學獎頒獎典禮日前在台北三創生活園區舉行，本屆共收到549件投稿，較上屆166件成長逾3倍。圖為得獎者與出席來賓合影。（台灣野草創作家協會提供）中央社記者邱祖胤傳真 115年12月15日</em></p>
 
 （中央社記者 邱祖胤 台北15日電）本屆移民工文學獎首獎，由來自越南的阮氏秋芳以「同住一個屋簷下的陌生人」獲得，作品描寫越南媳婦與台灣婆婆在日常生活和無聲的照料中，逐漸建立跨越語言與血緣的情感連結。
 
@@ -3834,17 +3750,17 @@ World's oldest saltwater crocodile
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：劉川、移民工文學獎、張正
 
@@ -3854,7 +3770,7 @@ World's oldest saltwater crocodile
 
 *2026-12-15 10:55｜更新：2026-12-15 11:21｜邱祖胤*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261215/1350x900_wmkn_0_C20261215000015.jpg?w=1200&ssl=1&quality=75" alt="空總建築加油文化基地正展出「泡泡補給Bubble Supply」空間行動邀請展，以「關懷城市」（Caring City）為核心，從「消失、承載、關懷與補給」等4個維度展開空間敘事。（台灣博物館文教基金會提供）中央社記者邱祖胤傳真 115年12月15日"></div><p align="center"><em>空總建築加油文化基地正展出「泡泡補給Bubble Supply」空間行動邀請展，以「關懷城市」（Caring City）為核心，從「消失、承載、關懷與補給」等4個維度展開空間敘事。（台灣博物館文教基金會提供）中央社記者邱祖胤傳真 115年12月15日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261215%2F1350x900_wmkn_0_C20261215000015.jpg&q=75" alt="空總建築加油文化基地正展出「泡泡補給Bubble Supply」空間行動邀請展，以「關懷城市」（Caring City）為核心，從「消失、承載、關懷與補給」等4個維度展開空間敘事。（台灣博物館文教基金會提供）中央社記者邱祖胤傳真 115年12月15日"></div><p align="center"><em>空總建築加油文化基地正展出「泡泡補給Bubble Supply」空間行動邀請展，以「關懷城市」（Caring City）為核心，從「消失、承載、關懷與補給」等4個維度展開空間敘事。（台灣博物館文教基金會提供）中央社記者邱祖胤傳真 115年12月15日</em></p>
 
 （中央社記者 邱祖胤 台北15日電）空總建築加油文化基地正展出「泡泡補給Bubble Supply」空間行動邀請展，邀建築與跨域團隊閱讀城市，將昔日封閉的軍事後勤加油站，轉化為面向市民的「城市資訊通訊社」與公共知識補給站。
 
@@ -3872,17 +3788,17 @@ World's oldest saltwater crocodile
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：台灣博物館文教基金會、王時思
 
@@ -3892,7 +3808,7 @@ World's oldest saltwater crocodile
 
 *2026-12-14 19:42｜更新：2026-12-14 19:56｜趙靜瑜*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261214/900x1200_wmky_0_C20261214000106.jpg?w=1200&ssl=1&quality=75" alt="第8屆國際大師鋼琴藝術節2027年1月將在高雄揭幕，藝術總監嚴俊傑（圖）14日說明活動亮點，分享藝術節創辦10年來的人才培育成果，也預告2028年國際大師鋼琴大賽首獎獎金，可望由1萬提高至3萬美元。中央社記者趙靜瑜攝 115年12月14日"></div><p align="center"><em>第8屆國際大師鋼琴藝術節2027年1月將在高雄揭幕，藝術總監嚴俊傑（圖）14日說明活動亮點，分享藝術節創辦10年來的人才培育成果，也預告2028年國際大師鋼琴大賽首獎獎金，可望由1萬提高至3萬美元。中央社記者趙靜瑜攝 115年12月14日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261214%2F900x1200_wmky_0_C20261214000106.jpg&q=75" alt="第8屆國際大師鋼琴藝術節2027年1月將在高雄揭幕，藝術總監嚴俊傑（圖）14日說明活動亮點，分享藝術節創辦10年來的人才培育成果，也預告2028年國際大師鋼琴大賽首獎獎金，可望由1萬提高至3萬美元。中央社記者趙靜瑜攝 115年12月14日"></div><p align="center"><em>第8屆國際大師鋼琴藝術節2027年1月將在高雄揭幕，藝術總監嚴俊傑（圖）14日說明活動亮點，分享藝術節創辦10年來的人才培育成果，也預告2028年國際大師鋼琴大賽首獎獎金，可望由1萬提高至3萬美元。中央社記者趙靜瑜攝 115年12月14日</em></p>
 
 （中央社記者 趙靜瑜 台北14日電）國際大師鋼琴藝術節十年有成，新秀頻登國際舞台奪獎。藝術總監嚴俊傑表示，除了持續邀約知名鋼琴家來台授課，2028年舉行國際大師鋼琴大賽首獎獎金可望由1萬提高至3萬美元，吸引好手參賽。
 
@@ -3912,17 +3828,17 @@ World's oldest saltwater crocodile
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：蕭邦鋼琴大賽、嚴俊傑、李在鎔
 
@@ -3932,7 +3848,7 @@ World's oldest saltwater crocodile
 
 *2026-12-14 19:29｜更新：2026-12-14 20:26｜王寶兒*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261214/960x1200_wmkn_0_C20261214000111.jpg?w=1200&ssl=1&quality=75" alt="中華文化總會製作的春節特別節目WE ARE將再度回歸，這是開播以來第5週年，特別攜手總統府、中華職棒大聯盟推出羊年限定聯名帽T周邊。（文總提供）中央社記者王寶兒傳真 115年12月14日"></div><p align="center"><em>中華文化總會製作的春節特別節目WE ARE將再度回歸，這是開播以來第5週年，特別攜手總統府、中華職棒大聯盟推出羊年限定聯名帽T周邊。（文總提供）中央社記者王寶兒傳真 115年12月14日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261214%2F960x1200_wmkn_0_C20261214000111.jpg&q=75" alt="中華文化總會製作的春節特別節目WE ARE將再度回歸，這是開播以來第5週年，特別攜手總統府、中華職棒大聯盟推出羊年限定聯名帽T周邊。（文總提供）中央社記者王寶兒傳真 115年12月14日"></div><p align="center"><em>中華文化總會製作的春節特別節目WE ARE將再度回歸，這是開播以來第5週年，特別攜手總統府、中華職棒大聯盟推出羊年限定聯名帽T周邊。（文總提供）中央社記者王寶兒傳真 115年12月14日</em></p>
 
 （中央社記者 王寶兒 台北14日電）文總製作的春節特別節目WE ARE再度回歸，這是開播以來第5週年，文總今天表示，此次攜手總統府、中華職棒大聯盟推出羊年限定聯名帽T周邊，即刻起開賣。
 
@@ -3948,17 +3864,17 @@ World's oldest saltwater crocodile
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：中華職棒大聯盟、總統府、華視、文總、李厚慶、中華文化總會、三立電視
 
@@ -3992,17 +3908,17 @@ World's oldest saltwater crocodile
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：賴清德、文化資產保存法、文化部
 
@@ -4012,7 +3928,7 @@ World's oldest saltwater crocodile
 
 *2026-12-16 10:23｜更新：2026-12-16 10:35｜戴雅真*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/2000x1333_wmkn_68833713309400_0.jpg?w=1200&ssl=1&quality=75" alt="日本花式滑冰金牌組合「璃來龍」三浦璃來與木原龍一16日宣布登記結婚。（圖取自x.com/ryuichi_kihara）"></div><p align="center"><em>日本花式滑冰金牌組合「璃來龍」三浦璃來與木原龍一16日宣布登記結婚。（圖取自x.com/ryuichi_kihara）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F2000x1333_wmkn_68833713309400_0.jpg&q=75" alt="日本花式滑冰金牌組合「璃來龍」三浦璃來與木原龍一16日宣布登記結婚。（圖取自x.com/ryuichi_kihara）"></div><p align="center"><em>日本花式滑冰金牌組合「璃來龍」三浦璃來與木原龍一16日宣布登記結婚。（圖取自x.com/ryuichi_kihara）</em></p>
 
 （中央社記者 戴雅真 東京16日專電）日本花式滑冰金牌組合「璃來龍」三浦璃來與木原龍一今天在社群媒體共同宣布登記結婚。木原在X貼出兩人戴著婚戒、左手交疊的近照，文字深情懇切，三浦轉發時卻畫風突變，曬出一段冰上「大風車」訓練影片，笑問：「夫妻之間的信賴關係是這樣的嗎？」
 
@@ -4036,16 +3952,48 @@ NHK報導，兩人的緣分始於2019年7月在名古屋的一場搭檔測試。
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：璃來龍、木原龍一、三浦璃來、米蘭冬奧、世界錦標賽、結婚
+
+
+---
+### 藝人出席北京活動引爭議　李洋透露當選手時積極維護尊嚴
+
+*2026-12-16 10:34｜黎建忠*
+
+（中央社記者 黎建忠 台北16日電）台灣藝人近日出席北京相關活動，並做出政治表態引發爭議，運動部長李洋今天在立院受訪時表示，「自己並不清楚藝人的相關細節」，但也提到運動員過去也曾在選手證的部分遭到打壓。
+
+台灣藝人明道、吳克群日前出席北京「中國文聯」與「中國作協」全國代表大會開幕式引發政治表態爭議，李洋今天在立院被問到這個問題時僅表示：「自己後來有看到這個新聞，但並不清楚相關細節。」
+
+當被問到運動員在出國比賽時是否也會遇到被打壓的情況，李洋強調，「之前我們出國比賽時，比較可能在選手證上面遇到類似的情況，當下就會透過教練團還有一些方式去告知並且維護我們的基本尊嚴。」
+
+他也提到，未來運動部也會持續和各單項協會保持溝通，要求協會出國比賽時要維持選手的對等關係。（編輯：張國政）1151216
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：吳克群、運動部、明道、北京、李洋

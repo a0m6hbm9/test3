@@ -26,7 +26,11 @@ html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-ht
 
 今仔連任的台北市議員汪志冰，煞煏出若像詐領助理費，去予人約談。檢方去伊的研究室、服務處和厝裡搜查，包含汪志冰在內9个被告佮3个證人，也攏予人𤆬轉去偵訊，依照貪污等罪嫌來偵辦。
 
+<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/gnZehvQKbqKhL5xeaM6H-small.png?w=800&ssl=1&quality=75" alt="靜宜大學海報設計賽 若像有AI作品著獎惹議"></div>
+
 靜宜大學海報設計賽 若像有AI作品著獎惹議
+
+<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/YgM9Sz2gZ4ofzOiE3PJ8-small.png?w=800&ssl=1&quality=75" alt="臺南高雄出現「火燒雲」 專家：反射日頭光所致"></div>
 
 臺南高雄出現「火燒雲」 專家：反射日頭光所致
 
@@ -532,7 +536,11 @@ html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-ht
 
 雲林縣長選舉驗票已經結束矣。當初開票，民進黨當選人劉建國是贏173票。今仔日(12/12)劉建國陣營表示，驗票的結果和當初差不多。雲林地方法院後禮拜一會共驗票的結果，通報予中選會來公佈。敗選的張嘉郡下晡(12/12)表示會接受結果，袂提出選舉無效訴訟。劉建國強調會擔起責任、盡全力落去做。
 
+<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/gnZehvQKbqKhL5xeaM6H-small.png?w=800&ssl=1&quality=75" alt="靜宜大學海報設計賽 若像有AI作品著獎惹議"></div>
+
 靜宜大學海報設計賽 若像有AI作品著獎惹議
+
+<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/YgM9Sz2gZ4ofzOiE3PJ8-small.png?w=800&ssl=1&quality=75" alt="臺南高雄出現「火燒雲」 專家：反射日頭光所致"></div>
 
 臺南高雄出現「火燒雲」 專家：反射日頭光所致
 
@@ -548,7 +556,11 @@ html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-ht
 
 國道3號南投路段，昨昏(12/11)中晝12點外，竟然有一个查埔人走起去。佇上北落南的車陣當中傱來傱去，有夠危險。閣去予一隻車去挨著。佳哉有兩个熱心的駕駛共擋牢咧，予伊無法度閣傱。警方趕到現場共送辦。除了這件，半暝新北中和也有一个查某人共人閘車，落尾竟然直接倒咧車道，後壁來的車擋袂赴直接軋過，這个查某人當場就無喘氣心跳。
 
+<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/gnZehvQKbqKhL5xeaM6H-small.png?w=800&ssl=1&quality=75" alt="靜宜大學海報設計賽 若像有AI作品著獎惹議"></div>
+
 靜宜大學海報設計賽 若像有AI作品著獎惹議
+
+<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/YgM9Sz2gZ4ofzOiE3PJ8-small.png?w=800&ssl=1&quality=75" alt="臺南高雄出現「火燒雲」 專家：反射日頭光所致"></div>
 
 臺南高雄出現「火燒雲」 專家：反射日頭光所致
 
@@ -584,7 +596,11 @@ html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-ht
 
 廢除非核家園公投案通過，行政院欲修法共「非核家園」等文字刣掉，煞有環團批評能源轉型根本咧行倒退。行政院長卓榮泰回應：因為公投有結果出來矣，所以政府必須愛有動作，希望大家為臺灣的經濟佮環境做伙拍拚。
 
+<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/gnZehvQKbqKhL5xeaM6H-small.png?w=800&ssl=1&quality=75" alt="靜宜大學海報設計賽 若像有AI作品著獎惹議"></div>
+
 靜宜大學海報設計賽 若像有AI作品著獎惹議
+
+<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/YgM9Sz2gZ4ofzOiE3PJ8-small.png?w=800&ssl=1&quality=75" alt="臺南高雄出現「火燒雲」 專家：反射日頭光所致"></div>
 
 臺南高雄出現「火燒雲」 專家：反射日頭光所致
 
@@ -602,7 +618,11 @@ html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-ht
 
 以色列國會通過信任投票確認總理換人做，改由前國防軍參謀總長艾森科特接手，伊也隨主持頭改內閣會議；毋過，落台的納坦雅胡批評新政府欺騙選民，喝講欲共偃予倒。抑若國際社會是正面看待這回投票，希望外交關係會當變好。
 
+<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/gnZehvQKbqKhL5xeaM6H-small.png?w=800&ssl=1&quality=75" alt="靜宜大學海報設計賽 若像有AI作品著獎惹議"></div>
+
 靜宜大學海報設計賽 若像有AI作品著獎惹議
+
+<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/YgM9Sz2gZ4ofzOiE3PJ8-small.png?w=800&ssl=1&quality=75" alt="臺南高雄出現「火燒雲」 專家：反射日頭光所致"></div>
 
 臺南高雄出現「火燒雲」 專家：反射日頭光所致
 
@@ -620,7 +640,11 @@ html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-ht
 
 高雄楠梓有一台公車來到右昌元帥廟附近的時，若像因為擋仔出問題，自按呢規台車挵對邊仔的飲料店去，車頂四个人著傷，飲料店也有受損、無才調營業。警方表示司機無食酒，詳細的原因需要調查理清。
 
+<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/gnZehvQKbqKhL5xeaM6H-small.png?w=800&ssl=1&quality=75" alt="靜宜大學海報設計賽 若像有AI作品著獎惹議"></div>
+
 靜宜大學海報設計賽 若像有AI作品著獎惹議
+
+<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/YgM9Sz2gZ4ofzOiE3PJ8-small.png?w=800&ssl=1&quality=75" alt="臺南高雄出現「火燒雲」 專家：反射日頭光所致"></div>
 
 臺南高雄出現「火燒雲」 專家：反射日頭光所致
 
@@ -656,7 +680,11 @@ html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-ht
 
 紐約華裔廚子梁傑財予人揍死，涉案的其中兩位未成年被告出庭，毋過猶閣一个13歲的被告煞毋免出庭，引起民眾不滿。另外，美國總統川普證實有和中國國家主席習近平通電話，欲協助梁傑財的中國親人去美國處理，川普閣呼籲修法加重未成年犯重罪判刑。
 
+<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/gnZehvQKbqKhL5xeaM6H-small.png?w=800&ssl=1&quality=75" alt="靜宜大學海報設計賽 若像有AI作品著獎惹議"></div>
+
 靜宜大學海報設計賽 若像有AI作品著獎惹議
+
+<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/YgM9Sz2gZ4ofzOiE3PJ8-small.png?w=800&ssl=1&quality=75" alt="臺南高雄出現「火燒雲」 專家：反射日頭光所致"></div>
 
 臺南高雄出現「火燒雲」 專家：反射日頭光所致
 
@@ -674,7 +702,11 @@ html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-ht
 
 雲林縣長選舉重新算票進度已經到七成，有風聲對手張嘉郡可能提起選舉無效的訴訟，民進黨的劉建國呼籲著愛想予清楚。抑若花蓮縣長的選舉驗票，預估上緊今仔日就會當完成查驗。
 
+<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/gnZehvQKbqKhL5xeaM6H-small.png?w=800&ssl=1&quality=75" alt="靜宜大學海報設計賽 若像有AI作品著獎惹議"></div>
+
 靜宜大學海報設計賽 若像有AI作品著獎惹議
+
+<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/YgM9Sz2gZ4ofzOiE3PJ8-small.png?w=800&ssl=1&quality=75" alt="臺南高雄出現「火燒雲」 專家：反射日頭光所致"></div>
 
 臺南高雄出現「火燒雲」 專家：反射日頭光所致
 
@@ -692,7 +724,11 @@ html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-ht
 
 國立中山大學邀請南部的學校佮藝術家，共228受難者的故事，運用無仝款的材料來進行藝術創作，12/11舉辦「日常下的白色刻痕」展覽，欲𤆬領民眾重新來認捌民主人權的重要。 主辦單位表示，展覽時間到明（2027）年1月初三（1/3），啊若12/12、12/13兩工佇駁二嘛有主題影展，向望透過藝文活動，共這份白色的記持傳達出去。
 
+<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/gnZehvQKbqKhL5xeaM6H-small.png?w=800&ssl=1&quality=75" alt="靜宜大學海報設計賽 若像有AI作品著獎惹議"></div>
+
 靜宜大學海報設計賽 若像有AI作品著獎惹議
+
+<div align="center"><img src="https://i3.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/YgM9Sz2gZ4ofzOiE3PJ8-small.png?w=800&ssl=1&quality=75" alt="臺南高雄出現「火燒雲」 專家：反射日頭光所致"></div>
 
 臺南高雄出現「火燒雲」 專家：反射日頭光所致
 
