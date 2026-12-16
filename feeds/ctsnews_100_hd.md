@@ -38,7 +38,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112740.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612163112727.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112727.jpg&q=75"></div>
 
 標籤：視察、北韓、金正恩
 
@@ -178,7 +178,7 @@
 
 專家表示，千層蕉其實可以食用，但果肉比較少，吃起來口感也比較澀，因此大多還是以觀賞用途為主，但這回難得在屏東萬丹成功種出千層蕉，也讓這棵特殊的香蕉樹，成為屏東萬丹的稀奇景觀。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612163112727.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112727.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112726.jpg&q=75"></div>
 
@@ -206,7 +206,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F1b%2F9c%2F89%2Fd1%2F1b9c89d140c1005f5d149e9b3fef2237.webp&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fb8%2F98%2F95%2F6b%2Fb898956bf6a216fe76378300b562541a.webp&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fb8%2F98%2F95%2F6b%2Fb898956bf6a216fe76378300b562541a.webp&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F91%2F6d%2Fb6%2F39%2F916db63998b6d749b00adcc0e89ae7f9.webp&q=75"></div>
 
@@ -236,7 +236,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611243104669.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612163112727.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112727.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112726.jpg&q=75"></div>
 
@@ -368,7 +368,7 @@
 
 各分公司接力參與響應，以深耕地方的形式從北到南投入公益活動送給真正需要的機構團體
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Ff4%2F97%2F1d%2F0f%2Ff4971d0fce249c8950ea71359bf92f1d.webp&q=75" alt="各分公司接力參與響應，以深耕地方的形式從北到南投入公益活動送給真正需要的機構團體"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Ff4%2F97%2F1d%2F0f%2Ff4971d0fce249c8950ea71359bf92f1d.webp&q=75" alt="各分公司接力參與響應，以深耕地方的形式從北到南投入公益活動送給真正需要的機構團體"></div>
 
 國票證券【年末送暖‧在地共好】公益活動不僅是物資的募集與捐贈，更發揮據點遍布全台的優勢，建立企業與在地公益機構之間的連結。各分公司長期服務地方客戶，對所在地區的需求具有一定的熟悉度，透過主動接觸社福機構、了解服務對象的實際狀況，讓資源能夠更精準地投入需求，也鼓勵第一線同仁走出日常金融服務場域，從參與公益的過程中認識地方、關懷在地各個角落，讓國票證券各地分公司不僅只是提供金融服務的據點，更成為國票證券連結在地關懷的重要力量，同時，也讓員工成為實際推動公益的重要社會參與者。
 
@@ -586,7 +586,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202602%2F20260228-1266964.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612163112747.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612163112747.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612163112746.jpg&q=75"></div>
 

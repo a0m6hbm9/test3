@@ -5190,7 +5190,7 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 
 專家：我們需要留意，隨著黃仁勛的回歸，他支持的對華芯片銷售是否會繼續；特朗普或許只是借用黃仁勛復職，股市上升，來掩蓋他的政府忽視國家安全的丑聞。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/jensen-huang-trump-55021.jpg?w=1200&ssl=1&quality=75" alt="President Donald Trump, right, presents the National Medal of Science to Nvidia CEO Jensen Huang during an event at the U.S. Institute of Peace, Thursday, Oct. 8, 2026, in Washington. (AP Photo/Julia Demaree Nikhinson)"></div><p align="center"><em>President Donald Trump, right, presents the National Medal of Science to Nvidia CEO Jensen Huang during an event at the U.S. Institute of Peace, Thursday, Oct. 8, 2026, in Washington. (AP Photo/Julia Demaree Nikhinson)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fjensen-huang-trump-55021.jpg&q=75" alt="President Donald Trump, right, presents the National Medal of Science to Nvidia CEO Jensen Huang during an event at the U.S. Institute of Peace, Thursday, Oct. 8, 2026, in Washington. (AP Photo/Julia Demaree Nikhinson)"></div><p align="center"><em>President Donald Trump, right, presents the National Medal of Science to Nvidia CEO Jensen Huang during an event at the U.S. Institute of Peace, Thursday, Oct. 8, 2026, in Washington. (AP Photo/Julia Demaree Nikhinson)</em></p>
 
 2026年10月8日，美國總統特朗普向黃仁勛等頒發“國家科學獎章”。 照片：ap photo/julia demaree nikhinson / Julia Demaree Nikhinson
 
@@ -5214,7 +5214,7 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 
 紐約城市大學政治學教授夏明對加廣中文表示，黃仁勛辭職又很快復職事件最具爭議的是，他明顯涉及到了美國國家安全問題，比如，他是否違反了美國的禁令、出口管制，在和黃樂存在親密關系期間，是否涉及泄密，這些都是未知。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/alice-huang-jensen-megaspeed-nvidia.png?w=1200&ssl=1&quality=75" alt="Alice Huang regarde Jensen Huang dans un lieu public."></div><p align="center"><em>Alice Huang regarde Jensen Huang dans un lieu public.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Falice-huang-jensen-megaspeed-nvidia.png&q=75" alt="Alice Huang regarde Jensen Huang dans un lieu public."></div><p align="center"><em>Alice Huang regarde Jensen Huang dans un lieu public.</em></p>
 
 2025年5月，黃仁勛與其出軌對象，被疑為中國間諜的黃樂（Alice Huang)在臺北一家餐廳。 照片：Reuters / CTI
 
@@ -5232,7 +5232,7 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 
 實際上，特朗普的做法已經引發美國政壇參眾兩院跨黨派更加激烈的公開批評，指責他沒有意識到國家安全的重要性，并公開干預一家上市公司，涉嫌股市操縱。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/jensen-huang-nvidia-espionnage-chine-relation-extraconjugale.JPG?w=1200&ssl=1&quality=75" alt="Nvidia CEO Jensen Huang gestures on the day of the Invest in Germany Summit in Berlin, Germany, October 19, 2026. REUTERS/Lisi Niesner"></div><p align="center"><em>Nvidia CEO Jensen Huang gestures on the day of the Invest in Germany Summit in Berlin, Germany, October 19, 2026. REUTERS/Lisi Niesner</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fjensen-huang-nvidia-espionnage-chine-relation-extraconjugale.JPG&q=75" alt="Nvidia CEO Jensen Huang gestures on the day of the Invest in Germany Summit in Berlin, Germany, October 19, 2026. REUTERS/Lisi Niesner"></div><p align="center"><em>Nvidia CEO Jensen Huang gestures on the day of the Invest in Germany Summit in Berlin, Germany, October 19, 2026. REUTERS/Lisi Niesner</em></p>
 
 一手創辦英偉達公司并擔任CEO三十多年的黃仁勛，過去半個月，經歷離職又復職的戲劇性遭遇。 照片：Reuters / Lisi Niesner
 

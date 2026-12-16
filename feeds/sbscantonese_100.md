@@ -1,3 +1,11 @@
+### Woolworths 網購恐停運至明年 中東資金入股 Santos 惹能源安全爭議
+
+*2026-12-17 10:31*
+
+大型超市 Woolworths 上週遭網絡攻擊後，最新預計網購及送貨服務可能要延至 2027 年才能重開；同時，由沙特持有的美國公司躍升為澳洲能源巨頭 Santos 的最大單一股東，引發對國家能源安全的擔憂。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### 東京車站兩隻山羊返工兩個月便「提早退休」 澳洲鐵路工程也請過羊？
 
 *2026-12-17 09:56*
@@ -787,11 +795,3 @@ Practise speaking the dialogue from episode #124 Talking about accessibility - �
 *2026-12-06 09:15*
 
 公司聖誕派對雖然在放工後舉行，僱主仍然可能有照顧責任。如果有人飲醉酒、發生爭執或牽涉性騷擾，應該如何處理？今集【創業搵食GUIDE】詳細了解。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### This Queensland region was named an International City of Peace. We went there to find out why - 【SBS Examines】昆州Toowoomba獲頒「國際和平城市」美譽 背後有何秘訣？
-
-*2026-12-05 17:05*
-
-Last year, Toowoomba was named an International City of Peace. Locals told SBS Examines the work of maintaining harmony and cohesion is ongoing. - Toowoomba 去年獲頒「國際和平城市」美譽。當地居民接受 SBS Examines 訪問時表示，維繫社區和諧與凝聚力，需要持之以恆的努力。 #sbsaudiopodcast #SBSExamines - #sbsaudiopodcast #cantonese #sbscantonese #SBSExamines

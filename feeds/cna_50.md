@@ -542,7 +542,9 @@ SpaceX併購破局 特斯拉自駕計程車與機器人計畫面臨考驗
 ---
 ### 法國重推未滿15歲社群禁令　擬最快明年4月實施
 
-*2026-12-17 04:39｜陳正健*
+*2026-12-17 04:39｜更新：2026-12-17 07:40｜陳正健*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261217%2F2000x1334_wmkn_963341587501_0.jpg&q=75" alt="示意圖。（圖取自Unsplash圖庫）"></div><p align="center"><em>示意圖。（圖取自Unsplash圖庫）</em></p>
 
 （中央社巴黎16日綜合外電報導）法國總統府今天表示，政府希望最快自明年4月1日起禁止未滿15歲青少年使用社群媒體，在總統馬克宏（Emmanuel Macron）任期結束前，推動這項指標性改革。
 
@@ -616,6 +618,42 @@ SpaceX併購破局 特斯拉自駕計程車與機器人計畫面臨考驗
 
 
 ---
+### 民眾黨團欲查任教兼職資料　沈伯洋：真的就是雙標
+
+*2026-12-17 00:56｜更新：2026-12-17 07:25｜林克倫*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261217%2F2000x1384_wmky_50382266286740_202612090050000000.jpg&q=75" alt="民進黨立委沈伯洋。（中央社檔案照片）"></div><p align="center"><em>民進黨立委沈伯洋。（中央社檔案照片）</em></p>
+
+（中央社記者 林克倫 台北17日電）民眾黨立法院黨團昨天呼籲台北大學應盡速提供民進黨立委沈伯洋任教時兼職與研究計畫相關資料。沈伯洋昨天深夜回應，他就任立委後，都會向公督盟繳交各項兼職資料，但國民黨、民眾黨卻拒絕提供，「我覺得這真的就是雙標」。
+
+九合一選舉落幕，民眾黨立法院黨團主任陳智菡昨天表示，沈伯洋曾任台灣民主實驗室理事長，並獲外國基金會研究補助，該期間仍在校任職，適用教師兼職等相關辦法。
+
+民眾黨團對此提出3問，沈伯洋有沒有依法申請、有沒有取得校方核准、有沒有依規定提列管理費；呼籲台北大學盡速依法提供沈伯洋歷年兼職及研究計畫等相關資料，教育部應善盡主管機關的監督責任。
+
+沈伯洋昨天深夜透過自錄影片說明，他是2024年才就任立委，民眾黨團竟要去跟台北大學，索取2017年、他還沒當政治人物時，基於學術所做的各式各樣的資料，以及兼職擔任各協會理事、理事長等資料以及研究計畫。
+
+沈伯洋說，更重要的是，他在就任立委後，都會向公督盟繳交各項兼職資料，但國民黨跟民眾黨是拒絕交出資料，結果還去跟學校要他還未當立委時的資料，「我覺得這真的就是雙標」。（編輯： 林克倫 ）1151217
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：國民黨、沈伯洋、立法院黨團、民眾黨、陳智菡、教育部、台灣民主實驗室、台北大學、公督盟
+
+
+---
 ### 黨團決議明年3月中前提總統參選人　藍：制度不該因人而廢
 
 *2026-12-16 22:46｜更新：2026-12-16 23:09｜劉冠廷*
@@ -657,40 +695,6 @@ SpaceX併購破局 特斯拉自駕計程車與機器人計畫面臨考驗
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：藍白合、立法院、陳以信、國民黨團
-
-
----
-### 民眾黨團欲查任教兼職資料　沈伯洋：真的就是雙標
-
-*2026-12-17 00:56｜林克倫*
-
-（中央社記者 林克倫 台北17日電）民眾黨立法院黨團昨天呼籲台北大學應盡速提供民進黨立委沈伯洋任教時兼職與研究計畫相關資料。沈伯洋昨天深夜回應，他就任立委後，都會向公督盟繳交各項兼職資料，但國民黨、民眾黨卻拒絕提供，「我覺得這真的就是雙標」。
-
-九合一選舉落幕，民眾黨立法院黨團主任陳智菡昨天表示，沈伯洋曾任台灣民主實驗室理事長，並獲外國基金會研究補助，該期間仍在校任職，適用教師兼職等相關辦法。
-
-民眾黨團對此提出3問，沈伯洋有沒有依法申請、有沒有取得校方核准、有沒有依規定提列管理費；呼籲台北大學盡速依法提供沈伯洋歷年兼職及研究計畫等相關資料，教育部應善盡主管機關的監督責任。
-
-沈伯洋昨天深夜透過自錄影片說明，他是2024年才就任立委，民眾黨團竟要去跟台北大學，索取2017年、他還沒當政治人物時，基於學術所做的各式各樣的資料，以及兼職擔任各協會理事、理事長等資料以及研究計畫。
-
-沈伯洋說，更重要的是，他在就任立委後，都會向公督盟繳交各項兼職資料，但國民黨跟民眾黨是拒絕交出資料，結果還去跟學校要他還未當立委時的資料，「我覺得這真的就是雙標」。（編輯： 林克倫 ）1151217
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：國民黨、沈伯洋、立法院黨團、民眾黨、陳智菡、教育部、台灣民主實驗室、台北大學、公督盟
 
 
 ---
@@ -1218,49 +1222,13 @@ SpaceX併購破局 特斯拉自駕計程車與機器人計畫面臨考驗
 
 
 ---
-### 吳克群出席中國文聯大會　陸委會：依兩岸條例查處
-
-*2026-12-16 17:55｜更新：2026-12-16 18:04｜呂佳蓉*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F1701x1276_wmky_002522506313_0.jpg&q=75" alt="陸委會16日表示，藝人吳克群無視政府法令規範，抱持罰不怕的態度以「正式代表」身分出席中國文聯、中國作協全國代表大會，政府會蒐整事證進行跨部會研商，續依兩岸條例第33條規定查處。（中央社檔案照片）"></div><p align="center"><em>陸委會16日表示，藝人吳克群無視政府法令規範，抱持罰不怕的態度以「正式代表」身分出席中國文聯、中國作協全國代表大會，政府會蒐整事證進行跨部會研商，續依兩岸條例第33條規定查處。（中央社檔案照片）</em></p>
-
-（中央社記者 呂佳蓉 台北16日電）藝人吳克群以「正式代表」身分出席中國文聯、中國作協全國代表大會，引發爭議。陸委會今天表示，吳克群無視政府法令規範，抱持罰不怕的態度，政府會蒐整相關事證進行跨部會研商，續依兩岸條例第33條規定查處。
-
-吳克群此前透過經紀人表示，只要能讓兩岸同胞變得更好、更親近，「罰再多我都願意」。
-
-中國大陸國台辦發言人陳斌華今天在例行記者會上說，民進黨政府威脅、揚言處罰應邀參會的台灣民眾，阻撓兩岸正常文化交流，製造緊張氣氛，違背兩岸民眾希望交流合作、共同和平發展的共同願望，不得人心。
-
-陸委會今天以書面回應表示，中共經常安排特定樣板，作為對台政治宣傳工具與傳聲筒，這種刻意的政治操作對於兩岸間的正常交流互動只有負面效應，完全沒有任何幫助。
-
-陸委會說，根據吳克群在個人社群及媒體公開的訪談內容和照片，均顯示確為「正式代表」出席會議；甚至無視政府法令規範，抱持罰不怕的態度，政府會蒐整相關事證進行跨部會研商，續依兩岸條例第33條規定查處。
-
-根據政府公告「台灣地區人民、法人、團體或其他機構，禁止擔任大陸地區黨務、軍事、行政或具政治性機關（構）、團體之職務或為其成員」事項，中國文學藝術界聯合會（中國文聯）、中國作家協會（中國作協）被列為在黨務系統、軍事系統與政務系統之外的「具政治性的機關（構）、團體」。（編輯：馮昭）1151216
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：中國作家協會、中國文學藝術界聯合會、兩岸條例、吳克群、陳斌華、陸委會、國台辦
-
-
----
 ### 中國國務院宣布　副外長華春瑩再出任外交部發言人
 
-*2026-12-16 23:30｜馮昭*
+*2026-12-16 23:30｜更新：2026-12-17 07:33｜馮昭*
 
 中國國務院宣布 副外長華春瑩再出任外交部發言人
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20200413%2F800x600_680754513632.jpg&q=75" alt="中國外交部副部長華春瑩。（中央社檔案照片）"></div><p align="center"><em>中國外交部副部長華春瑩。（中央社檔案照片）</em></p>
 
 （中央社台北16日電）中國國務院新聞辦公室今天公布「中央國家機關和地方2027年新聞發言人名錄」，中國外交部副部長華春瑩再度出任中國外交部新聞發言人。
 
@@ -1269,6 +1237,8 @@ SpaceX併購破局 特斯拉自駕計程車與機器人計畫面臨考驗
 此後，華春瑩一路升任中國外交部新聞司長、部長助理乃至副部長，但她即使已在2024年5月升任副部長，直到2025年1月中旬才卸下兼任已久的新聞司長及發言人，成為中國外交部任職時間最長的發言人。
 
 2026年中國外交部新聞發言人名單為新聞司司長毛寧、新聞司副司長林劍和郭嘉昆，中國國新辦今天公布2027年名錄，除了上述3人，新增華春瑩。（編輯：/陳彥鈞）1151216
+
+華春瑩兼任中國外交新職 與盧沙野都從事對歐工作
 
 ---
 
@@ -1405,6 +1375,44 @@ SpaceX併購破局 特斯拉自駕計程車與機器人計畫面臨考驗
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：韓中關係、朝鮮半島、李在明、邁阿密、習近平、20國集團
+
+
+---
+### 吳克群出席中國文聯大會　陸委會：依兩岸條例查處
+
+*2026-12-16 17:55｜更新：2026-12-16 18:04｜呂佳蓉*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F1701x1276_wmky_002522506313_0.jpg&q=75" alt="陸委會16日表示，藝人吳克群無視政府法令規範，抱持罰不怕的態度以「正式代表」身分出席中國文聯、中國作協全國代表大會，政府會蒐整事證進行跨部會研商，續依兩岸條例第33條規定查處。（中央社檔案照片）"></div><p align="center"><em>陸委會16日表示，藝人吳克群無視政府法令規範，抱持罰不怕的態度以「正式代表」身分出席中國文聯、中國作協全國代表大會，政府會蒐整事證進行跨部會研商，續依兩岸條例第33條規定查處。（中央社檔案照片）</em></p>
+
+（中央社記者 呂佳蓉 台北16日電）藝人吳克群以「正式代表」身分出席中國文聯、中國作協全國代表大會，引發爭議。陸委會今天表示，吳克群無視政府法令規範，抱持罰不怕的態度，政府會蒐整相關事證進行跨部會研商，續依兩岸條例第33條規定查處。
+
+吳克群此前透過經紀人表示，只要能讓兩岸同胞變得更好、更親近，「罰再多我都願意」。
+
+中國大陸國台辦發言人陳斌華今天在例行記者會上說，民進黨政府威脅、揚言處罰應邀參會的台灣民眾，阻撓兩岸正常文化交流，製造緊張氣氛，違背兩岸民眾希望交流合作、共同和平發展的共同願望，不得人心。
+
+陸委會今天以書面回應表示，中共經常安排特定樣板，作為對台政治宣傳工具與傳聲筒，這種刻意的政治操作對於兩岸間的正常交流互動只有負面效應，完全沒有任何幫助。
+
+陸委會說，根據吳克群在個人社群及媒體公開的訪談內容和照片，均顯示確為「正式代表」出席會議；甚至無視政府法令規範，抱持罰不怕的態度，政府會蒐整相關事證進行跨部會研商，續依兩岸條例第33條規定查處。
+
+根據政府公告「台灣地區人民、法人、團體或其他機構，禁止擔任大陸地區黨務、軍事、行政或具政治性機關（構）、團體之職務或為其成員」事項，中國文學藝術界聯合會（中國文聯）、中國作家協會（中國作協）被列為在黨務系統、軍事系統與政務系統之外的「具政治性的機關（構）、團體」。（編輯：馮昭）1151216
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：中國作家協會、中國文學藝術界聯合會、兩岸條例、吳克群、陳斌華、陸委會、國台辦
 
 
 ---

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast/sbs-cantonese</id>
   <title>SBS Cantonese（澳洲特別廣播服務粵語頻道）</title>
-  <updated>2026-12-17T09:56:00+11:00</updated>
+  <updated>2026-12-17T10:31:00+11:00</updated>
   <author>
     <name>SBS Cantonese（澳洲特別廣播服務粵語頻道）</name>
   </author>
@@ -10,6 +10,16 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.sbs.com.au.ico</icon>
   <subtitle>SBS Cantonese（澳洲特別廣播服務粵語頻道） 自動轉載 ─ 授權：版權屬澳洲特別廣播服務公司（SBS）及公眾</subtitle>
+  <entry>
+    <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/woolworths-online-shopping-likely-out-until-2027-as-middle-east-backing-of-santos-sparks-energy-security-concerns/irhmboxsu</id>
+    <title>Woolworths 網購恐停運至明年 中東資金入股 Santos 惹能源安全爭議</title>
+    <updated>2026-12-17T10:31:00+11:00</updated>
+    <content type="html"><![CDATA[<p>大型超市 Woolworths 上週遭網絡攻擊後，最新預計網購及送貨服務可能要延至 2027 年才能重開；同時，由沙特持有的美國公司躍升為澳洲能源巨頭 Santos 的最大單一股東，引發對國家能源安全的擔憂。<br /><br /><a href="https://www.youtube.com/hashtag/sbsaudiopodcast">#sbsaudiopodcast</a> <a href="https://www.youtube.com/hashtag/sbscantonese">#sbscantonese</a> <a href="https://www.youtube.com/hashtag/cantonese">#cantonese</a>
+</p>]]></content>
+    <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/woolworths-online-shopping-likely-out-until-2027-as-middle-east-backing-of-santos-sparks-energy-security-concerns/irhmboxsu"/>
+    <summary><![CDATA[大型超市 Woolworths 上週遭網絡攻擊後，最新預計網購及送貨服務可能要延至 2027 年才能重開；同時，由沙特持有的美國公司躍升為澳洲能源巨頭 Santos 的最大單一股東，引發對國家能源安全的擔憂。<br /><br /><a href="https://www.youtube.com/hashtag/sbsaudiopodcast">#sbsaudiopodcast</a> <a href="https://www.youtube.com/hashtag/sbscantonese">#sbscantonese</a> <a href="https://www.youtube.com/hashtag/cantonese">#cantonese</a>]]></summary>
+    <published>2026-12-17T10:31:00+11:00</published>
+  </entry>
   <entry>
     <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/goats-at-work-tokyo-station-sydney-metro/424zgbq9f</id>
     <title>東京車站兩隻山羊返工兩個月便「提早退休」 澳洲鐵路工程也請過羊？</title>
@@ -999,15 +1009,5 @@
     <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/20261206-career-kickstart-guide-dec-ep45/y6kzksp5e"/>
     <summary><![CDATA[公司聖誕派對雖然在放工後舉行，僱主仍然可能有照顧責任。如果有人飲醉酒、發生爭執或牽涉性騷擾，應該如何處理？今集【創業搵食GUIDE】詳細了解。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
     <published>2026-12-06T09:15:00+11:00</published>
-  </entry>
-  <entry>
-    <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/toowoomba-queensland-international-city-of-peace/vdr984pq4</id>
-    <title>This Queensland region was named an International City of Peace. We went there to find out why - 【SBS Examines】昆州Toowoomba獲頒「國際和平城市」美譽 背後有何秘訣？</title>
-    <updated>2026-12-05T17:05:00+11:00</updated>
-    <content type="html"><![CDATA[<p>Last year, Toowoomba was named an International City of Peace. Locals told SBS Examines the work of maintaining harmony and cohesion is ongoing. - Toowoomba 去年獲頒「國際和平城市」美譽。當地居民接受 SBS Examines 訪問時表示，維繫社區和諧與凝聚力，需要持之以恆的努力。<br /><br />#sbsaudiopodcast #SBSExamines - #sbsaudiopodcast #cantonese #sbscantonese #SBSExamines
-</p>]]></content>
-    <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/toowoomba-queensland-international-city-of-peace/vdr984pq4"/>
-    <summary><![CDATA[Last year, Toowoomba was named an International City of Peace. Locals told SBS Examines the work of maintaining harmony and cohesion is ongoing. - Toowoomba 去年獲頒「國際和平城市」美譽。當地居民接受 SBS Examines 訪問時表示，維繫社區和諧與凝聚力，需要持之以恆的努力。<br /><br />#sbsaudiopodcast #SBSExamines - #sbsaudiopodcast #cantonese #sbscantonese #SBSExamines]]></summary>
-    <published>2026-12-05T17:05:00+11:00</published>
   </entry>
 </feed>

@@ -228,7 +228,7 @@ As the Russo brothers look to top Endgame, Doomsday proves to be less epic than 
 
 
 ---
-### Flamingo, little penguin on list of species allegedly handled by Tasmanian man
+### Tasmanian man allegedly behind illegal egg collection now facing 29 charges
 
 *2026-12-16 18:16｜Sophie Jaggers*
 

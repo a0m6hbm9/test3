@@ -1,3 +1,23 @@
+### UN remains deadlocked on a successor to Guterres
+
+*2026-12-17 07:24*
+
+added by RTHK
+
+UN remains deadlocked on a successor to Guterres
+
+2026-12-17 HKT 07:24
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881836_1_20261217072435.jpg&q=75" alt="The UN Security Council has until December 31 to avoid a power vacuum as Secretary-General António Guterres steps down after a decade in office. File photo: Reuters"></div>
+
+The UN Security Council has until December 31 to avoid a power vacuum as Secretary-General António Guterres steps down after a decade in office. File photo: Reuters
+
+With time running out, the UN Security Council failed for an 11th time Wednesday to agree on a candidate to succeed António Guterres, who concludes his 10-year stint as secretary-general at the end of the month. The council's 15 members could try again, but its last day of business is Friday before the Christmas and New Year's break. At a farewell press conference just before Wednesday's “straw poll,” Guterres said if there was no agreement, a caretaker probably would be chosen by the Security Council and General Assembly to take the reins on January 1. That is the likely next step, according to a council diplomat who was not authorised to speak publicly and spoke on condition of anonymity. None of the seven candidates still in the race has managed to secure support from all five permanent members of the Security Council – Britain, China, France, Russia and the United States. Each has veto power, and the council is deeply divided. Wednesday's straw poll was delayed from Friday in the hope that leaders from the five countries could reach agreement on the next secretary-general while attending the G20 summit in Florida this week. But the results show that didn’t happen. UN trade chief Rebeca Grynspan, from Costa Rica, remained the top contender with 10 “encourage” votes, but she had two “discourage” votes from the veto-wielding powers, according to council diplomats. United Arab Emirates diplomat Lana Nusseibeh was second, with eight “encourage” votes but just one “discourage” from a permanent member. And UN nuclear chief Rafael Grossi from Argentina was third with eight “encourage” votes and three “discourage” votes from permanent members, the diplomats said, speaking on condition of anonymity because the vote was secret. By tradition, the job of secretary-general rotates by region, and it is Latin America’s turn. Countries in the region have been vocal in pushing for one of their candidates. There is also pressure to pick a woman, who would become the first female leader of the United Nations in its 81-year history. Panama’s UN Ambassador Eloy Alfaro de Alba, whose country is one of 10 elected members of the council, told reporters he didn't see how the stalemate could be resolved with the same slate of candidates. He accused some of the permanent members, which he didn't name, of “concocting” objections to “perfectly capable” candidates. He suggested “that it may be almost an intentional effort to demean and weaken the organisation by its own powers,” which are divided on issues dealing with peace and security, climate change and artificial intelligence. To break the deadlock, there could be a call for new candidates. The new year also will see a change in the composition of the Security Council with the addition of five new elected members – Portugal, Austria, Kyrgyzstan, Zimbabwe and Trinidad and Tobago – which could change the relative levels of support for those vying to be the next secretary-general. Under the UN Charter, the 193-member General Assembly must give final approval to the Security Council’s recommended candidate, but in the past this has been a formality. (AP)
+
+Edited by Cecil Wong
+
+
+---
 ### Trump 'open to AI safeguards' if China agrees
 
 *2026-12-17 07:12*
@@ -1979,21 +1999,3 @@ Evening News on TV32 - Dec 13
 - President Xi Jinping heads to Miami for the G20 summit. - John Lee joins a ceremony to mark Nanjing Massacre National Memorial Day. - And Serbia begins three days of mourning for the victims of a massive factory blast.
 
 Top stories for Sunday, Dec 13, 2026
-
-
----
-### More space missions for HKers in future: tech chief
-
-*2026-12-13 16:33*
-
-added by RTHK
-
-More space missions for HKers in future: tech chief
-
-2026-12-13 HKT 16:33
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881352_1_20261213163323.jpg&q=75" alt="Sun Dong says Lai Ka-ying is currently undergoing quarantine medical checks and health recovery. File photo: RTHK"></div>
-
-Sun Dong says Lai Ka-ying is currently undergoing quarantine medical checks and health recovery. File photo: RTHK
-
-Technology minister Sun Dong on Sunday said more astronauts from the two SARs could have the opportunity to join the nation's space missions, as the aerospace industry advances and strengthens international cooperation. Sun's comments came after Hong Kong astronaut Lai Ka-ying completed her mission on the nation's Tiangong space station in late November. Speaking on a television programme, Sun said that Lai is currently undergoing quarantine medical checks and health recovery. He noted that authorities are maintaining close contact with the mainland, and did not rule out the possibility of Lai returning to Hong Kong next year. "I believe that in the future, as our nation's space programme continues to advance – especially as it becomes more open and places greater emphasis on international cooperation – there will definitely be opportunities for the nation to select astronauts from the Hong Kong and Macau regions again," he said. "I also hope that many of our young people in Hong Kong will get ready to join our nation's space industry in the future." Meanwhile, Sun pointed out on his online blog that two pilot production lines had successfully launched at the Hong Kong Microelectronics Research and Development Institute over the past week. He said the institute's pilot lines are expected to handle over 50 project trial production requests annually, covering research and development, small-scale trials, pilot runs, and low-volume production. Sun also said that prior to the launch of the pilot lines, the institute had already secured industry cooperation agreements worth tens of millions of dollars, demonstrating market demand for pilot services. He said that the launch of the pilot lines will enable a new collaborative model that leverages Hong Kong’s alignment with international markets and standards alongside the Greater Bay Area's comprehensive supply chain. The minister said this would allow the two regions to achieve coordinated development in the semiconductor sector.

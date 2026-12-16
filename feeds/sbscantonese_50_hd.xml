@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast/sbs-cantonese</id>
   <title>SBS Cantonese（澳洲特別廣播服務粵語頻道）</title>
-  <updated>2026-12-17T09:56:00+11:00</updated>
+  <updated>2026-12-17T10:31:00+11:00</updated>
   <author>
     <name>SBS Cantonese（澳洲特別廣播服務粵語頻道）</name>
   </author>
@@ -10,6 +10,16 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.sbs.com.au.ico</icon>
   <subtitle>SBS Cantonese（澳洲特別廣播服務粵語頻道） 自動轉載 ─ 授權：版權屬澳洲特別廣播服務公司（SBS）及公眾</subtitle>
+  <entry>
+    <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/woolworths-online-shopping-likely-out-until-2027-as-middle-east-backing-of-santos-sparks-energy-security-concerns/irhmboxsu</id>
+    <title>Woolworths 網購恐停運至明年 中東資金入股 Santos 惹能源安全爭議</title>
+    <updated>2026-12-17T10:31:00+11:00</updated>
+    <content type="html"><![CDATA[<p>大型超市 Woolworths 上週遭網絡攻擊後，最新預計網購及送貨服務可能要延至 2027 年才能重開；同時，由沙特持有的美國公司躍升為澳洲能源巨頭 Santos 的最大單一股東，引發對國家能源安全的擔憂。<br /><br /><a href="https://www.youtube.com/hashtag/sbsaudiopodcast">#sbsaudiopodcast</a> <a href="https://www.youtube.com/hashtag/sbscantonese">#sbscantonese</a> <a href="https://www.youtube.com/hashtag/cantonese">#cantonese</a>
+</p>]]></content>
+    <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/woolworths-online-shopping-likely-out-until-2027-as-middle-east-backing-of-santos-sparks-energy-security-concerns/irhmboxsu"/>
+    <summary><![CDATA[大型超市 Woolworths 上週遭網絡攻擊後，最新預計網購及送貨服務可能要延至 2027 年才能重開；同時，由沙特持有的美國公司躍升為澳洲能源巨頭 Santos 的最大單一股東，引發對國家能源安全的擔憂。<br /><br /><a href="https://www.youtube.com/hashtag/sbsaudiopodcast">#sbsaudiopodcast</a> <a href="https://www.youtube.com/hashtag/sbscantonese">#sbscantonese</a> <a href="https://www.youtube.com/hashtag/cantonese">#cantonese</a>]]></summary>
+    <published>2026-12-17T10:31:00+11:00</published>
+  </entry>
   <entry>
     <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/goats-at-work-tokyo-station-sydney-metro/424zgbq9f</id>
     <title>東京車站兩隻山羊返工兩個月便「提早退休」 澳洲鐵路工程也請過羊？</title>
@@ -499,15 +509,5 @@
     <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/chalmers-unveils-ndis-cuts-and-project-delays-in-budget-update-see-whats-changing/yhd4fxfsz"/>
     <summary><![CDATA[聯邦政府公布年中經濟及財政展望 (MYEFO) 報告，財長查默斯形容，今次是歷來最負責任的中期財政更新。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
     <published>2026-12-11T13:34:00+11:00</published>
-  </entry>
-  <entry>
-    <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/a-bumpy-journey-yet-worth-a-return-why-vanuatu-won-over-solo-traveller-mavis/nzn0xaft3</id>
-    <title>【旅程一波三折】瓦努阿圖有何魅力令Mavis想重遊？</title>
-    <updated>2026-12-11T12:26:00+11:00</updated>
-    <content type="html"><![CDATA[<p>被譽為「全球快樂指數最高國家之一」的南太平洋島國瓦努阿圖 (Vanuatu)，對獨遊女生李越芙 (Mavis) 暗藏不少旅遊考驗。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese
-</p>]]></content>
-    <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/a-bumpy-journey-yet-worth-a-return-why-vanuatu-won-over-solo-traveller-mavis/nzn0xaft3"/>
-    <summary><![CDATA[被譽為「全球快樂指數最高國家之一」的南太平洋島國瓦努阿圖 (Vanuatu)，對獨遊女生李越芙 (Mavis) 暗藏不少旅遊考驗。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
-    <published>2026-12-11T12:26:00+11:00</published>
   </entry>
 </feed>

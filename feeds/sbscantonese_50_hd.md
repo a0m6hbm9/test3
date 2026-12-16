@@ -1,3 +1,11 @@
+### Woolworths 網購恐停運至明年 中東資金入股 Santos 惹能源安全爭議
+
+*2026-12-17 10:31*
+
+大型超市 Woolworths 上週遭網絡攻擊後，最新預計網購及送貨服務可能要延至 2027 年才能重開；同時，由沙特持有的美國公司躍升為澳洲能源巨頭 Santos 的最大單一股東，引發對國家能源安全的擔憂。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### 東京車站兩隻山羊返工兩個月便「提早退休」 澳洲鐵路工程也請過羊？
 
 *2026-12-17 09:56*
@@ -387,11 +395,3 @@ From food relief to trauma-informed support for children — Australia's communi
 *2026-12-11 13:34*
 
 聯邦政府公布年中經濟及財政展望 (MYEFO) 報告，財長查默斯形容，今次是歷來最負責任的中期財政更新。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 【旅程一波三折】瓦努阿圖有何魅力令Mavis想重遊？
-
-*2026-12-11 12:26*
-
-被譽為「全球快樂指數最高國家之一」的南太平洋島國瓦努阿圖 (Vanuatu)，對獨遊女生李越芙 (Mavis) 暗藏不少旅遊考驗。 #sbsaudiopodcast #sbscantonese #cantonese

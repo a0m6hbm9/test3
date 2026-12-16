@@ -1,3 +1,37 @@
+### 「膳心辦館」遭房署收回舖位　街坊最後一夜告別貓店長
+
+*2026-12-16 21:01*
+
+遭房署中止租約的小店「膳心辦館」，迎來最後一夜；大部分貨品已到清空，剩下五隻「貓店長」在凋零的貨架上遊走，今日之後牠們將會搬到貓舍。街坊在最後時光，跟「貓店長」說再見。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F12%2F%25E8%2586%25B3%25E5%25BF%2583%25E8%25BE%25A6%25E9%25A4%25A8_01.jpg&q=75" alt="膳心辦館"></div><p align="center"><em>膳心辦館</em></p>
+
+位於將軍澳雍明苑的「膳心辦館」最後一日營業，明日將要交還店舖給房署。店內大部分貨品已到清空，只剩餘少量罐裝飲品、曲奇等貨品。員工Vera說，由十月底公告結業到今日，清到這麼多貨已經很叻。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F12%2F%25E8%2586%25B3%25E5%25BF%2583%25E8%25BE%25A6%25E9%25A4%25A8_02.jpg&q=75"></div>
+
+她在這間店舖入職三年多，最不捨店內五隻貓，其中三隻貓更是由四、五年前開店時，一直住在舖頭至今，其餘兩隻則是救回來的流浪貓，擔心牠們去到新環境會不適應。她記得曾經有位伯伯在愛貓離世後，專程從港島而來，捐出再也用不著的貓糧和日用品，跟她說到淚流滿面。
+
+即使今日最後一日營業，仍然有街坊前來捐出貓糧。她形容這裏的客人，大部分都好好，畢竟都是做小本生意，不是賣貴價貨品。她說，近來也有很多人捐出月曆，店舖同樣轉贈給長者。不似得一般商店，這裏就像一個社區資源的中轉站。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F12%2F%25E8%2586%25B3%25E5%25BF%2583%25E8%25BE%25A6%25E9%25A4%25A8_03.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F12%2F%25E8%2586%25B3%25E5%25BF%2583%25E8%25BE%25A6%25E9%25A4%25A8_04.jpg&q=75"></div>
+
+自石峽尾的「膳心小館」去年被房署收回後，她指，有舊舖客人會專程來到將軍澳的「辦館」光顧，她更試過遇到來自坪洲的客人。對於房署租止租約，她說對於今日的香港，已有心理準備，但會用平常心面對，隨遇而安。
+
+社企「膳心小館」10月底時公告，接獲房署書面通知，收回將軍澳鋪位。店方指：「我們曾經辛勤經營，滿載回憶的將軍澳小店，今年12月上旬，將無奈地畫上句號。」
+
+公告指，店舖是一個充滿溫度與回憶的地方，共度疫情的低谷。惟世事難料，終究難敵現實的無情。店方感謝每一位朋友的愛與幫助，珍貴的回憶將永遠留存心中：「因為你們，長者曾每日得以飽餐，流浪的貓咪找到了歸宿，弱勢群體獲得了改變人生的就業機會。」
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F12%2F%25E8%2586%25B3%25E5%25BF%2583%25E8%25BE%25A6%25E9%25A4%25A8_05.jpg&q=75"></div>
+
+房屋署11月初回覆傳媒時說，房委會一直實施靈活市場租務策略，考慮到將軍澳雍明苑商舖鄰近海濱，正計劃引入不同店舖組合，提升整體社區生活氛圍與購物體驗。
+
+標籤：膳心辦館、膳心小館、房署
+
+
+---
 ### 倫敦港人冒雨悼宏福　宏昌閣前居民：世上無人記得，才是真正死亡
 
 *2026-11-29 13:45｜更新：2026-11-29 13:45*
@@ -2267,47 +2301,3 @@ The Surreal Times／PEN SO ARTLAB
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F12%2F20251221_Film_2.png&q=75"></div>
 
 標籤：電影文化中心、十方之地、口述影像、平等
-
-
----
-### 影片｜記悼念區最後一夜　義工保存市民心聲：不會扔任何一張紙
-
-*2025-12-08 10:36｜更新：2025-12-12 09:51*
-
-宏福苑大火觸動城內每一個人，連日來大批市民到災場附近獻花、寫上心聲，不過這片花海和心聲牆，都在周日晚清場。
-
-悼念區義工Sarah說，警方周五晚曾跟悼念區義工聯絡，商議後決定周日晚要清場。義工們在最後一夜，將涼亭內的心聲紙逐一摘下保存起來，表明：「盡量不會扔任何一張紙！」她希望可以分類和掃描起來，再送到災民和救援人員手中，將來有機會或再展示出來。
-
-他們帶走部分鮮花、紙鶴、貢品、元寶，安排下周三辦一場法會，燒給死難者。至於其他鮮花就會由食環人員收走。悼念區留不住，她說很多義工已多日沒有睡過，希望的是盡量做到幾多就幾多。
-
-連日來留守悼念區，她憶起，很多前來的市民有心但無力，自責好像做不到甚麼，但她覺得只要用心感受，用眼睛記錄，記住那些逝去的人，就已經很足夠，她期盼死難者早日沉冤得雪：「我也想知道為甚麼會變成這樣。」
-
-宏福苑大火至今造成159人死亡，但仍有人失蹤。政府早前透過「一戶一社工」接觸住戶，勞工及福利局局長孫玉菡指，暫時有13戶未能聯絡上，不排除他們全戶罹難。警方正聯絡失聯者和憑相片初步辨認遺體的家屬，安排他們由周一起，分批進行DNA口腔採樣，以作科學鑑定，辨別遺體身分。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F12%2F11.jpg&q=75" alt="11"></div><p align="center"><em>11</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F12%2F12.jpg&q=75" alt="12"></div><p align="center"><em>12</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F12%2F13.jpg&q=75" alt="13"></div><p align="center"><em>13</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F12%2F15.jpg&q=75" alt="15"></div><p align="center"><em>15</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F12%2F16.jpg&q=75" alt="16"></div><p align="center"><em>16</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F12%2F17.jpg&q=75" alt="17"></div><p align="center"><em>17</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F12%2F18.jpg&q=75" alt="18"></div><p align="center"><em>18</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F12%2F19.jpg&q=75" alt="19"></div><p align="center"><em>19</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F12%2F20.jpg&q=75" alt="20"></div><p align="center"><em>20</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F12%2F21.jpg&q=75" alt="21"></div><p align="center"><em>21</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F12%2F22.jpg&q=75" alt="22"></div><p align="center"><em>22</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F12%2F23.jpg&q=75" alt="23"></div><p align="center"><em>23</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F12%2F24.jpg&q=75" alt="24"></div><p align="center"><em>24</em></p>
-
-標籤：火警、大埔、宏福苑、悼念

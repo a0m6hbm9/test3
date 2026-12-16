@@ -1,3 +1,23 @@
+### UN remains deadlocked on a successor to Guterres
+
+*2026-12-17 07:24*
+
+added by RTHK
+
+UN remains deadlocked on a successor to Guterres
+
+2026-12-17 HKT 07:24
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881836_1_20261217072435.jpg&q=75" alt="The UN Security Council has until December 31 to avoid a power vacuum as Secretary-General António Guterres steps down after a decade in office. File photo: Reuters"></div>
+
+The UN Security Council has until December 31 to avoid a power vacuum as Secretary-General António Guterres steps down after a decade in office. File photo: Reuters
+
+With time running out, the UN Security Council failed for an 11th time Wednesday to agree on a candidate to succeed António Guterres, who concludes his 10-year stint as secretary-general at the end of the month. The council's 15 members could try again, but its last day of business is Friday before the Christmas and New Year's break. At a farewell press conference just before Wednesday's “straw poll,” Guterres said if there was no agreement, a caretaker probably would be chosen by the Security Council and General Assembly to take the reins on January 1. That is the likely next step, according to a council diplomat who was not authorised to speak publicly and spoke on condition of anonymity. None of the seven candidates still in the race has managed to secure support from all five permanent members of the Security Council – Britain, China, France, Russia and the United States. Each has veto power, and the council is deeply divided. Wednesday's straw poll was delayed from Friday in the hope that leaders from the five countries could reach agreement on the next secretary-general while attending the G20 summit in Florida this week. But the results show that didn’t happen. UN trade chief Rebeca Grynspan, from Costa Rica, remained the top contender with 10 “encourage” votes, but she had two “discourage” votes from the veto-wielding powers, according to council diplomats. United Arab Emirates diplomat Lana Nusseibeh was second, with eight “encourage” votes but just one “discourage” from a permanent member. And UN nuclear chief Rafael Grossi from Argentina was third with eight “encourage” votes and three “discourage” votes from permanent members, the diplomats said, speaking on condition of anonymity because the vote was secret. By tradition, the job of secretary-general rotates by region, and it is Latin America’s turn. Countries in the region have been vocal in pushing for one of their candidates. There is also pressure to pick a woman, who would become the first female leader of the United Nations in its 81-year history. Panama’s UN Ambassador Eloy Alfaro de Alba, whose country is one of 10 elected members of the council, told reporters he didn't see how the stalemate could be resolved with the same slate of candidates. He accused some of the permanent members, which he didn't name, of “concocting” objections to “perfectly capable” candidates. He suggested “that it may be almost an intentional effort to demean and weaken the organisation by its own powers,” which are divided on issues dealing with peace and security, climate change and artificial intelligence. To break the deadlock, there could be a call for new candidates. The new year also will see a change in the composition of the Security Council with the addition of five new elected members – Portugal, Austria, Kyrgyzstan, Zimbabwe and Trinidad and Tobago – which could change the relative levels of support for those vying to be the next secretary-general. Under the UN Charter, the 193-member General Assembly must give final approval to the Security Council’s recommended candidate, but in the past this has been a formality. (AP)
+
+Edited by Cecil Wong
+
+
+---
 ### Trump 'open to AI safeguards' if China agrees
 
 *2026-12-17 07:12*
@@ -975,21 +995,5 @@ Trump hosts G20, tech leaders at Mar-a-Lago dinner
 Donald Trump, Xi Jinping, and other G20 leaders gather for a group photo before dinner at Mar-a-Lago in Florida. Photo: Reuters
 
 US President Donald Trump hosted world leaders and a slew of US tech bosses for the G20 summit's black-tie dinner at his Mar-a-Lago resort in Florida on Monday. "You are the most powerful people in the world and I want to salute you," Trump told guests, including Russian Foreign Minister Sergei Lavrov, who was invited despite Russia's conflict with Ukraine. Trump stood on the doorstep to welcome both Lavrov and President Xi Jinping, with whom he will hold a private dinner on the second night of the G20 on Tuesday. SpaceX's Elon Musk, Anthropic's Dario Amodei, OpenAI's Sam Altman, Apple's Tim Cook and Palantir's Alex Karp were also at the dinner. There was no sign of Jensen Huang, the scandal-hit head of AI chip giant Nvidia, whom Trump helped get reinstated as chief executive after he was ousted over affairs. Trump made his counterparts drive more than an hour up the Florida coast from the summit venue at his Doral golf club in Miami for dinner at his residence in Palm Beach. Florida authorities shut down one of the southern US state's busiest highways to allow the dignitaries to attend the supper at the billionaire leader's seaside mansion. Trump said legendary singer Andrea Bocelli would be performing for the world leaders. The dinner came after a day in which European leaders at the G20 summit lashed out at Russian President Vladimir Putin, who was invited to speak by video-link even as Trump refused to invite Ukraine's leader. Trump pushed back against the critiques of Putin, but made joking references in his speech at the start of the dinner. "Germany was more strong than any other speech...You really went after somebody today, didn't you?" Trump told German Chancellor Friedrich Merz. Merz had earlier lashed out at Lavrov at the G20 summit, asking him "how many more Russian soldiers are you willing to sacrifice for this war?" On the second day of the summit, G20 leaders are set Tuesday to wrestle with the potential dangers of fast-accelerating AI development ahead of Trump's dinner with Xi. (AFP)
-
-Edited by Tony Sabine
-
-
----
-### Local appliances donation system hacked: EPD
-
-*2026-12-15 12:25*
-
-added by RTHK
-
-Local appliances donation system hacked: EPD
-
-2026-12-15 HKT 12:25
-
-The Environmental Protection Department on Tuesday reported an information security incident involving hackers illegally accessing an electrical appliances donation application system operated by its recycling facility contractor, with the personal data of about 5,400 applicants and the contact details of around 1,300 social workers or NGO staff potentially affected. The department said the WEEE·PARK contractor reported the incident on Monday. On discovering the breach, the contractor immediately suspended the operation of its systems and disconnected the relevant computer servers from external connections to prevent further intrusion, and reported the matter to the police and the Office of the Privacy Commissioner for Personal Data. The donation application system is primarily used to collect and process donation applications, under which collected old electrical appliances that remain functional are refurbished and donated to people or families in need. The department said the system had been developed and was owned by the contractor at its own cost. It's currently under internal testing and not yet available for use. Preliminary findings suggest the incident involved the personal data of about 5,400 applicants, including names, phone numbers, addresses and partial identity document numbers, as well as the contact details of around 1,300 social workers or staff members of non-governmental organisations who assisted with the applications. The department said it was highly concerned about the incident and promptly required the contractor to conduct a detailed investigation and submit a report within seven days. The contractor was making arrangements to inform the affected persons. The department added it would also consult the Privacy Commissioner for Personal Data in conducting a comprehensive review of the incident with the contractor, aiming to further strengthen protection measures for the contractor's computer system and prevent similar incidents from recurring.
 
 Edited by Tony Sabine
