@@ -209,6 +209,11 @@ def _clean_soup_for_content(soup):
         tag.decompose()
     for tag in soup.select("[class*='googlesitekit'], [id*='googlesitekit']"):
         tag.decompose()
+    # 相關新聞／延伸閱讀盒（來源 CMS 樣板，唔係文章內容）：
+    # vietnamplus 嘅 article-relate 藏喺 article__body 入面，唔剔就會混入正文尾
+    for tag in soup.select(
+            "[class*='article-relate'], [class*='box-related-news'], [data-source='related-news']"):
+        tag.decompose()
     for el in list(soup.find_all("img")):
         if _is_junk_image_url(_img_src(el)):
             el.decompose()
@@ -218,9 +223,32 @@ def _clean_soup_for_content(soup):
     return soup
 
 
+# 專用正文容器 class：命中而且有實質長度就直接用，唔好再跨組 max
+# （main/article 會包埋相關新聞卡，vietnamplus 實證 2026-12-16：舊邏輯揀到 main，
+#  正文後面黐咗成堆相關文章標題＋摘要）；其餘源維持原本「候選取最長」行為
+_SPECIFIC_CONTENT_SELECTORS = (
+    "div[class*='article__body']", "div[class*='cms-body']",
+    "div[class*='zce-content-body']", "div[class*='article-body']",
+)
+_LEGACY_CONTENT_SELECTORS = (
+    "div[class*='post-content']", "div[class*='entry-content']",
+    "div[class*='theme-post-content']", "article", "main",
+)
+
+
 def _pick_content_node(soup):
+    for selector in _SPECIFIC_CONTENT_SELECTORS:
+        try:
+            matches = soup.select(selector)
+        except Exception:
+            continue
+        if not matches:
+            continue
+        cand = max(matches, key=lambda el: len(el.get_text(" ", strip=True)))
+        if len(cand.get_text(" ", strip=True)) >= 200:
+            return cand
     candidates = []
-    for selector in ("div[class*='post-content']", "div[class*='entry-content']", "div[class*='theme-post-content']", "article", "main"):
+    for selector in _LEGACY_CONTENT_SELECTORS:
         try:
             candidates.extend(soup.select(selector))
         except Exception:

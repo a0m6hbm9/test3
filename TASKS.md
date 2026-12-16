@@ -387,3 +387,12 @@
 - 接線：`_engine.build_feed` 內容（連 `_xml_img_captions` 圖說）同 `build_markdown` 標題／meta／作者／圖片行／圖說／標籤全部經 plaintext；`clean_feeds._clean_article_lines` MD 行同步。
 - `_atom_cdata` 升級做 `feed_clean.atom_cdata_normalize()`（跳過已 CDATA 元素、避免二次解碼），覆蓋元素擴至 `content|summary|title|id|name|subtitle`；`_engine` delegate、`clean_feeds` XML 遷移路徑共用同一份。`<id>` 有 `&` 都 CDATA 化。淨低 `<link href>`／`<category term>` 呢類 **XML 屬性** 必須用 `&amp;`（XML 規格唔准 CDATA／裸 `&` 落屬性），reader 會自動解碼。
 - 實測 cna（MAX_ITEMS=3）＋8world legacy 遷移：XML CDATA 內外 0 實體、MD／HD 0 實體、圖片 URL 全部裸 `&`（`wsrv.nl/?n=-1&we&w=800&output=webp...`）、id／name／subtitle CDATA。214 測試 OK（新增 PlaintextOutputTests 3 個）。
+- 第十二輪追加（同日）：針對全量重複段落審計揪到嘅來源樣板殘留，新增精準清理（全部有回歸測試，222 個測試 OK）：
+  - `belta`：Jina 全頁轉換會將站頭選單＋首頁新聞列表擺喺正文前（38/42 篇）；第一個 h1/h2 之前有 ≥5 條 `belta.by` 連結就切走，正文保留。
+  - `rcichinese`：Jina 文章頁將其他文章段落黐喺署名行之後（50/50 篇）；有「adaptation en chinois par …」署名行就切喺署名後；冇署名行嗰批用 `TEXT_CROSSDUP`（門檻 10 篇／35%，實測 5 段重複率 48-50%，照片 credit 行最多 12% 唔會誤中）剔走。
+  - `hakkanews`／`rnzchinese`：文末相關文章 rail＝連續「圖片＋圖說卡」，連續 ≥2 張先當 rail 成群剔走（單張結尾相保留）；hakkanews 20/100 篇、rnz 16/43 篇受影響。
+  - `rnzchinese`：`Link: https://…` metadata 行、翻譯意見回饋 callout、「© RNZ, original at」版權行剔走。
+  - `rfacantonese`：「關於亞洲事實查核實驗室」自我介紹盒（14/61 篇逐字重複）剔走，另加入 `TEXT_CROSSDUP_SLUGS`。
+  - `ptstaigi`：mangled DOCTYPE 殘留段（`html PUBLIC "-//W3C//DTD…`，37/39 篇）全域 junk 剔走。
+  - `vietnamplus`：`_pick_content_node` 新增專用正文容器 class（`article__body`／`cms-body`／`zce-content-body`／`article-body`）優先；舊邏輯 max 揀到 `main`，正文尾黐晒相關文章標題＋摘要（4 篇煙霧實測修正後正文 2-5 段、零相關卡）；`_clean_soup_for_content` 同步剔 `article-relate`／`box-related-news`／`data-source=related-news` 盒。
+  - 實測：六個源全量模擬殘留 0、`substance_kept` 全部 100%、belta 文字量 32%（其餘係首頁列表）、其他源 64-95%；vietnamplus／hakkanews／rcichinese／rnzchinese 真源煙霧跑全部成功、XML／MD 零實體。

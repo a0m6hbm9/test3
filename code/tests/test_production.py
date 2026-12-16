@@ -3757,3 +3757,108 @@ class PlaintextOutputTests(unittest.TestCase):
         self.assertIn("src=\"https://e.com/a.jpg?w=800&ssl=1\"", md)
         self.assertIn("""alt='He said "hi" & left'""", md)
         self.assertIn('### 標題 "Q"', md)
+
+
+class BoilerplateTailTests(unittest.TestCase):
+    def test_belta_homepage_prelude_trimmed(self):
+        try:
+            from feed_clean import clean_article_html
+        except Exception:
+            self.skipTest("feed_clean deps not installed")
+        prelude = "".join(
+            '<p><a href="https://chn.belta.by/x/%d">%d 标题</a></p>' % (i, i) for i in range(6))
+        body = prelude + "<h2>真标题</h2><p>正文内容足够长，讲述今日发生嘅新闻事件。" + "字" * 30 + "</p>"
+        out = clean_article_html("belta", body)
+        self.assertNotIn("chn.belta.by/x/", out)
+        self.assertIn("<h2>真标题</h2>", out)
+
+    def test_rcichinese_glued_tail_cut_after_credit(self):
+        try:
+            from feed_clean import clean_article_html
+        except Exception:
+            self.skipTest("feed_clean deps not installed")
+        body = ("<p>正文第一段，内容足够长，讲述加拿大新闻事件。" + "字" * 30 + "</p>"
+                "<p>John Paul Tasker de CBC News, adaptation en chinois par Donna Chan.</p>"
+                "<p>另一篇文章嘅段落，唔应该出现喺呢篇文入面。" + "字" * 20 + "</p>")
+        out = clean_article_html("rcichinese", body)
+        self.assertIn("adaptation en chinois par Donna Chan", out)
+        self.assertNotIn("另一篇文章", out)
+
+    def test_hakkanews_trailing_media_cards_trimmed(self):
+        try:
+            from feed_clean import clean_article_html
+        except Exception:
+            self.skipTest("feed_clean deps not installed")
+        prose = "<p>正文段落，讲述展览活动内容。" + "字" * 40 + "</p>"
+        cards = ""
+        for i in range(4):
+            t = "相关文章标题%d" % i
+            cards += ('<p align="center"><img alt="%s" src="https://e.com/%d.jpg" /></p>'
+                      '<p align="center"><em>%s</em></p>' % (t, i, t))
+        out = clean_article_html("hakkanews", prose + cards)
+        self.assertIn("正文段落", out)
+        self.assertNotIn("相关文章标题", out)
+
+    def test_hakkanews_single_trailing_photo_kept(self):
+        try:
+            from feed_clean import clean_article_html
+        except Exception:
+            self.skipTest("feed_clean deps not installed")
+        prose = "<p>正文段落，讲述展览活动内容。" + "字" * 40 + "</p>"
+        one = ('<p align="center"><img alt="结尾相" src="https://e.com/a.jpg" /></p>'
+               '<p align="center"><em>结尾相</em></p>')
+        out = clean_article_html("hakkanews", prose + one)
+        self.assertIn("结尾相", out)
+
+    def test_rnz_feedback_and_copyright_junk(self):
+        try:
+            from feed_clean import clean_article_html
+        except Exception:
+            self.skipTest("feed_clean deps not installed")
+        body = ("<p>Link: https://www.rnz.co.nz/news/abc</p>"
+                "<p>正文段落，讲述网络安全事件。" + "字" * 40 + "</p>"
+                "<p>您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！</p>"
+                "<p>© RNZ, original at https://www.rnz.co.nz/news/abc</p>")
+        out = clean_article_html("rnzchinese", body)
+        self.assertNotIn("您对我们的翻译满意吗", out)
+        self.assertNotIn("© RNZ, original at", out)
+        self.assertNotIn("Link: https://www.rnz.co.nz", out)
+        self.assertIn("网络安全事件", out)
+
+    def test_ptstaigi_doctype_residue_junk(self):
+        try:
+            from feed_clean import clean_article_html
+        except Exception:
+            self.skipTest("feed_clean deps not installed")
+        body = ('<p>正文段落，讲述台湾新闻事件。' + "字" * 40 + "</p>"
+                '<p>html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" '
+                '"http://www.w3.org/TR/REC-html40/loose.dtd"</p>')
+        out = clean_article_html("ptstaigi", body)
+        self.assertNotIn("DTD HTML", out)
+        self.assertIn("台湾新闻事件", out)
+
+    def test_rfa_afcl_about_box_junk(self):
+        try:
+            from feed_clean import clean_article_html
+        except Exception:
+            self.skipTest("feed_clean deps not installed")
+        body = ('<p>正文段落，讲述事实查核结果。' + "字" * 40 + "</p>"
+                '<p>亞洲事實查核實驗室（Asia Fact Check Lab）針對當今複雜媒體環境以及新興傳播生態而成立。'
+                '我們本於新聞專業主義，提供專業查核報告。</p>')
+        out = clean_article_html("rfacantonese", body)
+        self.assertNotIn("Asia Fact Check Lab", out)
+        self.assertIn("事实查核结果", out)
+
+    def test_pick_content_node_prefers_article_body(self):
+        try:
+            import _engine
+            from bs4 import BeautifulSoup
+        except Exception:
+            self.skipTest("_engine deps not installed")
+        html = ("<html><body><main>"
+                "<div class='article__body cms-body'><p>" + "正" * 300 + "</p></div>"
+                "<div class='box-related-news'><p>" + "关" * 900 + "</p></div>"
+                "</main></body></html>")
+        node = _engine._pick_content_node(BeautifulSoup(html, "lxml"))
+        self.assertIn("正", node.get_text())
+        self.assertNotIn("关", node.get_text())

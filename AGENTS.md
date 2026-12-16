@@ -487,3 +487,18 @@ python3 -m unittest discover -s code/tests -v  # 回歸測試（喺 code/tests/�
   SPA 空殼保護：og:title == og:site_name 又無日期又短正文 → 清空 body 行 Jina
   （Hakka TV 實證）；`absolutize_url` 守衛畸形 IPv6 href（bernama 經 Jina 實證，
   以前會殺成個腳本）。
+
+## 來源樣板殘留清理（2026-12-16 追加十二）
+
+- 全量「同 feed 跨文章重複段落」審計揪到嘅來源樣板，已逐個加精準規則（全部有回歸測試）：
+  `belta` 首頁列表前綴（h1/h2 前 ≥5 條 `belta.by` 連結就切）、`rcichinese` Jina 黐喺
+  署名行後嘅其他文章段落（有「adaptation en chinois par」就切；冇就用 TEXT_CROSSDUP
+  10 篇／35%）、`hakkanews`／`rnzchinese` 文末相關卡 rail（連續 ≥2 張圖＋圖說先剔）、
+  `rnzchinese` 翻譯回饋 callout＋`© RNZ, original at`＋`Link:` 行、`rfacantonese`
+  「關於亞洲事實查核實驗室」盒、`ptstaigi` mangled DOCTYPE 殘留段（全域 junk）。
+- `_pick_content_node`：專用正文 class（`article__body`／`cms-body`／`zce-content-body`／
+  `article-body`）優先過舊「候選取最長」；vietnamplus 之前 max 揀到 `main`，正文尾黐晒
+  相關文章標題＋摘要。`_clean_soup_for_content` 亦會剔 `article-relate`／
+  `box-related-news`／`data-source=related-news` 盒。
+- 注意：crossdup 門檻按每輪抓取篇數計（ratio），煙霧跑 `MAX_ITEMS=4` 唔會觸發
+  rcichinese 嘅 10 篇門檻，要 100 篇或 clean_feeds 遷移先見到效果。

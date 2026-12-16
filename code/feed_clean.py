@@ -103,6 +103,15 @@ JUNK_TEXT = {
     "bbcchinese": (
         r"此文包含Google\s*YouTube提供",
     ),
+    "rnzchinese": (
+        # 翻譯意見回饋 callout＋文末版權行（Jina 文章頁實證 2026-12-16，29/43 篇）
+        r"^您对我们的翻译满意吗",
+        r"^© RNZ, original at\b",
+    ),
+    "rfacantonese": (
+        # 「關於亞洲事實查核實驗室」自我介紹盒：14/61 篇逐字重複嘅站方樣板（2026-12-16 實證）
+        r"^亞洲事實查核實驗室（Asia Fact Check Lab）針對當今複雜媒體環境",
+    ),
     "bbcsimp": (
         r"此文包含Google\s*YouTube提供",
     ),
@@ -571,7 +580,7 @@ CROSSDUP_THRESHOLDS = {
 }
 
 # 跨文章重複出現嘅樣板文字行（例如 8world 嘅相關新聞標題、twreporter 嘅延伸閱讀摘要）都剔走
-TEXT_CROSSDUP_SLUGS = frozenset({"8world", "twreporter"})
+TEXT_CROSSDUP_SLUGS = frozenset({"8world", "twreporter", "rfacantonese", "rcichinese"})
 TEXT_CROSSDUP_MIN_COUNT = 6
 TEXT_CROSSDUP_MIN_RATIO = 0.2
 TEXT_CROSSDUP_MIN_LEN = 12
@@ -579,6 +588,10 @@ TEXT_CROSSDUP_MIN_LEN = 12
 # 文字去重個別來源可以用返低啲門檻
 TEXT_CROSSDUP_THRESHOLDS = {
     "twreporter": (5, 0.12),
+    "rfacantonese": (6, 0.15),
+    # Jina 文章頁會將其他文章段落黐喺文末（5 段分別出現喺 48-50% 篇，2026-12-16 實證）；
+    # 照片 credit 行最多 12%，唔會誤中
+    "rcichinese": (10, 0.35),
 }
 
 _JUNK_TEXT = {slug: _compile_all(pats) for slug, pats in JUNK_TEXT.items()}
@@ -705,6 +718,61 @@ def _text_of(fragment):
     return re.sub(r"\s+", " ", text).strip()
 
 
+def _norm_key(text):
+    return " ".join((text or "").split()).casefold()
+
+
+def _trim_trailing_media_cards(body):
+    """文末連續「圖片＋圖說卡」＝來源相關文章 rail，成群剔走（≥2 張圖先當 rail）。"""
+    blocks = list(_BLOCK_RE.finditer(body))
+    if len(blocks) < 2:
+        return body
+    allowed_alts = set()
+    img_count = 0
+    cut_pos = None
+
+    def _is_img_only(blk):
+        return "<img" in blk and not _text_of(blk)
+
+    def _img_alts(blk):
+        return {_norm_key(a) for a in re.findall(r'alt="([^"]*)"', blk) if a.strip()}
+
+    for i in range(len(blocks) - 1, -1, -1):
+        blk = blocks[i].group(0)
+        if blk.startswith("<h"):
+            break
+        if not blk.startswith("<p"):
+            break
+        if _is_img_only(blk):
+            allowed_alts |= _img_alts(blk)
+            img_count += 1
+            cut_pos = blocks[i].start()
+            continue
+        if "<img" in blk:
+            break  # 圖＋字混合段＝正文，停
+        text = _text_of(blk)
+        if not text:
+            cut_pos = blocks[i].start()
+            continue
+        key = _norm_key(text)
+        neighbours = []
+        if i > 0:
+            neighbours.append(blocks[i - 1].group(0))
+        if i + 1 < len(blocks):
+            neighbours.append(blocks[i + 1].group(0))
+        is_caption = key in allowed_alts or any(
+            _is_img_only(nb) and key in _img_alts(nb) for nb in neighbours)
+        if not is_caption and "<em>" in blk and len(key) <= 100:
+            is_caption = True  # <em> 短圖說（alt 已喺上游去重清走都照認）
+        if is_caption:
+            cut_pos = blocks[i].start()
+            continue
+        break
+    if cut_pos is not None and img_count >= 2:
+        return body[:cut_pos]
+    return body
+
+
 _RELATED_TAIL_MARKERS = frozenset((
     "相關新聞", "相关新闻", "相關報導", "相关报道", "相關文章", "相关文章",
     "延伸閱讀", "延伸阅读", "延伸阅读", "推薦閱讀", "推荐阅读",
@@ -800,6 +868,9 @@ _GLOBAL_JUNK_TEXT_RE = tuple(re.compile(pat, re.I) for pat in (
     r"^Original text$",
     r"^Rate this translation$",
     r"^Your feedback will be used to help improve Google Translate$",
+    # 抽取殘留：mangled DOCTYPE 段（ptstaigi 37 篇實證）、Jina 出處 metadata 行
+    r'^html PUBLIC "-//W3C//DTD',
+    r"^Link: https?://\S+$",
 ))
 
 
@@ -1286,6 +1357,23 @@ def clean_article_html(slug, html_text, drop_srcs=frozenset(), drop_texts=frozen
         flags=re.S,
     )
     body = _trim_related_tail(body, slug)
+    if slug == "belta":
+        # Jina 全頁轉換會將站頭選單＋首頁新聞列表擺喺正文前（38/42 篇實證 2026-12-16）：
+        # 第一個 h1/h2（文章標題）之前有 ≥5 條本站連結＝列表頁殘留，切走
+        _h = re.search(r"<h[12]\b", body)
+        if _h and _h.start() > 0 and body[: _h.start()].count("belta.by") >= 5:
+            body = body[_h.start():]
+    if slug == "rcichinese":
+        # Jina 文章頁會將其他文章段落黐喺署名行之後（50/50 篇實證 2026-12-16）：
+        # 第一條「adaptation en chinois par …」署名行之後全部切走（署名行本身保留）
+        _credits = re.search(
+            r"<p\b[^>]*>[^<]*adaptation en chinois par[^<]*</p\s*>", body, re.I)
+        if _credits:
+            body = body[: _credits.end()]
+    if slug in ("hakkanews", "rnzchinese"):
+        # 文末相關文章 rail：連續「圖片＋圖說／標題卡」成群剔走（hakkanews 20 篇、
+        # rnzchinese 29 篇實證 2026-12-16）；單張結尾相保留
+        body = _trim_trailing_media_cards(body)
     if slug == "8world":
         # 文末相關新聞標題群（實證：正文後接 3+ 行純標題短段，係 8world 相關文章 rail 抽落嚟）：
         # 連續 ≥3 行「短（≤45字）＋無句號收尾」段落喺文末嗰陣成群剔走；得一兩行唔郁
