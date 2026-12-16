@@ -1916,15 +1916,13 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 *2026-12-16 15:55｜更新：2026-12-16 18:47｜Nhan Dan Online*
 
-当天，胡志明市证券交易所的越南指数（VN-Index）和河内证券交易所的河内指数（HNX-Index）分别收报1657.60点和230.83点。
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIgDEVtVY6kNqVCmMILgp6f5bkWUZqJWDRQnlgtS_TjF7A%2Fchung-khoan-20-7.png.webp&q=75"></div>
 
-2026年12月02日星期三 08:46
+2026年12月16日星期三 15:55
 
-越南外汇和黄金市场的相关信息【图表新闻】
+12月16日越南证券市场数据一览 【图表新闻】
 
-2026年12月2日上午，越南国家银行所公布的越盾对美元的中心汇率为25700。
+当天，胡志明市证券交易所的越南指数（VN-Index）和河内证券交易所的河内指数（HNX-Index）分别收报1657.60点和230.83点。
 
 標籤：证劵市场、证劵交易所、VN-Index、HNX-Index、'证劵市场、HNX-Index'
 
@@ -1938,11 +1936,11 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIgEPt2ERImBmd5wSCL_XyeZSL1K5qLvQUuHjkf2kVuO8w%2Fty-gia-110.png.webp&q=75"></div>
 
-2026年12月16日星期三 15:55
+2026年12月01日星期二 18:46
 
-12月16日越南证券市场数据一览 【图表新闻】
+岘港越南国际金融中心发展国际供应链金融生态系统
 
-当天，胡志明市证券交易所的越南指数（VN-Index）和河内证券交易所的河内指数（HNX-Index）分别收报1657.60点和230.83点。
+岘港越南国际金融中心（VIFC Da Nang）正式成立并启动岘港供应链金融中心（Da Nang SCF Hub）。
 
 標籤：汇率中心、美元、人民币、越南盾、黄金价格、'汇率中心、黄金价格'
 

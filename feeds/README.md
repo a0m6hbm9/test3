@@ -134,7 +134,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 授權條款 License：UN 新聞資料轉載豁免（須註明引自「聯合國網站」）及公眾
 - 轉載條件 Reuse terms：文字新聞資料歡迎轉載，須註明引自聯合國網站並附原文連結；相片及影音屬 UN Media 獨立授權，本轉載只轉文字。
 - 公帑資助聲明 Public-funding statement：UN News 由聯合國成員國公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間 Latest article：2026-12-16 11:59 UTC
+- 最新文章時間 Latest article：2026-12-16 15:35 UTC
 - 訂閱 Subscribe：[XML 50篇](unnews_50.xml)｜[MD 50篇](unnews_50.md)｜[XML 50篇高清 HD](unnews_50_hd.xml)｜[MD 50篇高清 HD](unnews_50_hd.md)｜[XML 100篇](unnews_100.xml)｜[MD 100篇](unnews_100.md)｜[XML 100篇高清 HD](unnews_100_hd.xml)｜[MD 100篇高清 HD](unnews_100_hd.md)
 
 ## <img src="https://external-content.duckduckgo.com/ip3/www.inmediahk.net.ico" width="20" height="20"> 香港獨立媒體網 inmediahk.net
@@ -196,7 +196,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 授權條款 License：版權屬中央通訊社（中央社 CNA）及公眾
 - 轉載條件 Reuse terms：中央社為台灣政府捐助成立的財團法人通訊社；須註明出處中央社並附原文連結。
 - 公帑資助聲明 Public-funding statement：中央社由台灣政府（公帑）捐助營運；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間 Latest article：2026-12-17 03:47 UTC
+- 最新文章時間 Latest article：2026-12-17 04:39 UTC
 - 訂閱 Subscribe：[XML 50篇](cna_50.xml)｜[MD 50篇](cna_50.md)｜[XML 50篇高清 HD](cna_50_hd.xml)｜[MD 50篇高清 HD](cna_50_hd.md)｜[XML 100篇](cna_100.xml)｜[MD 100篇](cna_100.md)｜[XML 100篇高清 HD](cna_100_hd.xml)｜[MD 100篇高清 HD](cna_100_hd.md)
 
 ## <img src="https://external-content.duckduckgo.com/ip3/www.sbs.com.au.ico" width="20" height="20"> SBS 中文（澳洲特別廣播服務）
@@ -313,7 +313,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 授權條款 License：版權屬澳洲廣播公司（ABC）及公眾
 - 轉載條件 Reuse terms：ABC 由澳洲納稅人公帑資助；須註明出處 ABC News 並附原文連結。
 - 公帑資助聲明 Public-funding statement：ABC 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間 Latest article：2026-12-16 20:32 UTC
+- 最新文章時間 Latest article：2026-12-16 21:00 UTC
 - 訂閱 Subscribe：[XML 50篇](abcenglish_50.xml)｜[MD 50篇](abcenglish_50.md)｜[XML 50篇高清 HD](abcenglish_50_hd.xml)｜[MD 50篇高清 HD](abcenglish_50_hd.md)｜[XML 100篇](abcenglish_100.xml)｜[MD 100篇](abcenglish_100.md)｜[XML 100篇高清 HD](abcenglish_100_hd.xml)｜[MD 100篇高清 HD](abcenglish_100_hd.md)
 
 ## <img src="https://external-content.duckduckgo.com/ip3/cn.yna.co.kr.ico" width="20" height="20"> 韓聯社中文網 Yonhap News（韓國國家通訊社）
@@ -322,7 +322,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 授權條款 License：版權屬韓國聯合通訊社（Yonhap News Agency）所有
 - 轉載條件 Reuse terms：韓聯社內容受版權保護，須註明出處 韓聯社並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明 Public-funding statement：韓聯社為韓國法定國家通訊社，接受政府公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間 Latest article：2026-12-17 00:00 UTC
+- 最新文章時間 Latest article：2026-12-17 06:05 UTC
 - 訂閱 Subscribe：[XML 50篇](yna_50.xml)｜[MD 50篇](yna_50.md)｜[XML 50篇高清 HD](yna_50_hd.xml)｜[MD 50篇高清 HD](yna_50_hd.md)｜[XML 100篇](yna_100.xml)｜[MD 100篇](yna_100.md)｜[XML 100篇高清 HD](yna_100_hd.xml)｜[MD 100篇高清 HD](yna_100_hd.md)
 
 ## <img src="https://external-content.duckduckgo.com/ip3/news.ipcf.org.tw.ico" width="20" height="20"> 原視新聞網 TITV News（財團法人原住民族文化事業基金會）
@@ -340,7 +340,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 授權條款 License：版權屬客家公共傳播基金會及公眾
 - 轉載條件 Reuse terms：客新聞由客家委員會公帑設立之客家公共傳播基金會營運；須註明出處 客新聞並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明 Public-funding statement：客新聞（HakkaNews）由台灣客家委員會公帑設立之客家公共傳播基金會營運；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間 Latest article：2026-12-16 18:21 UTC
+- 最新文章時間 Latest article：2026-12-17 04:00 UTC
 - 訂閱 Subscribe：[XML 50篇](hakkanews_50.xml)｜[MD 50篇](hakkanews_50.md)｜[XML 50篇高清 HD](hakkanews_50_hd.xml)｜[MD 50篇高清 HD](hakkanews_50_hd.md)｜[XML 100篇](hakkanews_100.xml)｜[MD 100篇](hakkanews_100.md)｜[XML 100篇高清 HD](hakkanews_100_hd.xml)｜[MD 100篇高清 HD](hakkanews_100_hd.md)
 
 ## <img src="https://external-content.duckduckgo.com/ip3/www.zaobao.com.sg.ico" width="20" height="20"> 聯合早報（新報業媒體信託 SPH Media）
@@ -349,7 +349,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 授權條款 License：版權屬新報業媒體信託（SPH Media Trust）所有
 - 轉載條件 Reuse terms：聯合早報由新加坡政府資助之新報業媒體信託出版；須註明出處 聯合早報並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明 Public-funding statement：聯合早報所屬新報業媒體信託獲新加坡政府公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間 Latest article：2026-12-17 00:27 UTC
+- 最新文章時間 Latest article：2026-12-17 05:00 UTC
 - 訂閱 Subscribe：[XML 50篇](zaobao_50.xml)｜[MD 50篇](zaobao_50.md)｜[XML 50篇高清 HD](zaobao_50_hd.xml)｜[MD 50篇高清 HD](zaobao_50_hd.md)｜[XML 100篇](zaobao_100.xml)｜[MD 100篇](zaobao_100.md)｜[XML 100篇高清 HD](zaobao_100_hd.xml)｜[MD 100篇高清 HD](zaobao_100_hd.md)
 
 ## <img src="https://external-content.duckduckgo.com/ip3/www.redants.sg.ico" width="20" height="20"> 紅螞蟻 RedAnts（新報業媒體信託 SPH Media）
@@ -430,7 +430,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 授權條款 License：版權屬紐西蘭公共廣播電台（RNZ）所有；RNZ 內容以 CC BY-NC 4.0 授權重用
 - 轉載條件 Reuse terms：RNZ 為紐西蘭 Crown Entity（公帑撥款公共廣播）；須註明出處 RNZ 並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明 Public-funding statement：RNZ 由紐西蘭政府公帑撥款（Crown Entity）；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間 Latest article：2026-12-17 07:09 UTC
+- 最新文章時間 Latest article：2026-12-17 10:07 UTC
 - 訂閱 Subscribe：[XML 50篇](rnzchinese_50.xml)｜[MD 50篇](rnzchinese_50.md)｜[XML 50篇高清 HD](rnzchinese_50_hd.xml)｜[MD 50篇高清 HD](rnzchinese_50_hd.md)｜[XML 100篇](rnzchinese_100.xml)｜[MD 100篇](rnzchinese_100.md)｜[XML 100篇高清 HD](rnzchinese_100_hd.xml)｜[MD 100篇高清 HD](rnzchinese_100_hd.md)
 
 ## <img src="https://external-content.duckduckgo.com/ip3/montsame.mn.ico" width="20" height="20"> 蒙通社中文 MONTSAME（蒙古國家通訊社）
@@ -439,7 +439,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 授權條款 License：版權屬蒙古國家通訊社（MONTSAME）所有
 - 轉載條件 Reuse terms：蒙通社為蒙古國家通訊社（政府公帑）；須註明出處 蒙通社並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明 Public-funding statement：蒙通社（MONTSAME）由蒙古國政府公帑營運；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間 Latest article：2026-12-16 09:02 UTC
+- 最新文章時間 Latest article：2026-12-16 08:31 UTC
 - 訂閱 Subscribe：[XML 50篇](montsame_50.xml)｜[MD 50篇](montsame_50.md)｜[XML 50篇高清 HD](montsame_50_hd.xml)｜[MD 50篇高清 HD](montsame_50_hd.md)｜[XML 100篇](montsame_100.xml)｜[MD 100篇](montsame_100.md)｜[XML 100篇高清 HD](montsame_100_hd.xml)｜[MD 100篇高清 HD](montsame_100_hd.md)
 
 ## <img src="https://external-content.duckduckgo.com/ip3/cn.kabar.kg.ico" width="20" height="20"> 卡巴爾國家通訊社中文 Kabar（吉爾吉斯）
@@ -691,7 +691,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 授權條款 License：版權屬法國國際廣播電台（RFI）及公眾
 - 轉載條件 Reuse terms：RFI 華語屬法國國有公共廣播集團 France Médias Monde；須註明出處 法廣 RFI 並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明 Public-funding statement：RFI 由法國政府公帑（國有公共廣播集團）資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間 Latest article：2026-12-16 19:38 UTC
+- 最新文章時間 Latest article：2026-12-16 16:18 UTC
 - 訂閱 Subscribe：[XML 50篇](rfichinese_50.xml)｜[MD 50篇](rfichinese_50.md)｜[XML 50篇高清 HD](rfichinese_50_hd.xml)｜[MD 50篇高清 HD](rfichinese_50_hd.md)｜[XML 100篇](rfichinese_100.xml)｜[MD 100篇](rfichinese_100.md)｜[XML 100篇高清 HD](rfichinese_100_hd.xml)｜[MD 100篇高清 HD](rfichinese_100_hd.md)
 
 ## <img src="https://external-content.duckduckgo.com/ip3/ici.radio-canada.ca.ico" width="20" height="20"> 加拿大國際廣播電臺 RCI 中文（CBC/Radio-Canada）
@@ -700,7 +700,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 授權條款 License：版權屬加拿大廣播公司（CBC/Radio-Canada）及公眾
 - 轉載條件 Reuse terms：RCI 中文屬加拿大 CBC/Radio-Canada 公共廣播體系；須註明出處 加拿大國際廣播電臺並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明 Public-funding statement：RCI 由加拿大聯邦公共廣播撥款資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間 Latest article：2026-12-16 19:43 UTC
+- 最新文章時間 Latest article：2026-12-16 20:56 UTC
 - 訂閱 Subscribe：[XML 50篇](rcichinese_50.xml)｜[MD 50篇](rcichinese_50.md)｜[XML 50篇高清 HD](rcichinese_50_hd.xml)｜[MD 50篇高清 HD](rcichinese_50_hd.md)｜[XML 100篇](rcichinese_100.xml)｜[MD 100篇](rcichinese_100.md)｜[XML 100篇高清 HD](rcichinese_100_hd.xml)｜[MD 100篇高清 HD](rcichinese_100_hd.md)
 
 ## <img src="https://external-content.duckduckgo.com/ip3/tvbrics.com.ico" width="20" height="20"> 金磚國家電視台 TV BRICS 中文（多國官媒聯營）

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-16T20:32:18+00:00</updated>
+  <updated>2026-12-16T21:00:34+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,60 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-17/ballarat-and-south-west-victoria-local-news-briefing/107509708</id>
+    <title>Ballarat and South West Victoria local news briefing</title>
+    <updated>2026-12-16T21:00:34+00:00</updated>
+    <content type="html"><![CDATA[<p>Here's what's making news in the Ballarat and South West Victoria regions today.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-17/ballarat-and-south-west-victoria-local-news-briefing/107509708"/>
+    <summary>Here's what's making news in the Ballarat and South West Victoria regions today.</summary>
+    <category term="Regional Communities"/>
+    <published>2026-12-16T21:00:34+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-17/surfing-pipe-masters-molly-picklum-carissa-moore/107509830</id>
+    <title>Reigning champ Picklum's world title showdown put on hold</title>
+    <updated>2026-12-16T20:53:35+00:00</updated>
+    <content type="html"><![CDATA[<p>Molly Picklum faces another test of patience as the Pipe Masters final is put on hold in Hawaii because of an oversized swell.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-17/surfing-pipe-masters-molly-picklum-carissa-moore/107509830"/>
+    <summary>Molly Picklum faces another test of patience as the Pipe Masters final is put on hold in Hawaii because of an oversized swell.</summary>
+    <category term="Surfing"/>
+    <category term="Sport"/>
+    <published>2026-12-16T20:53:35+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-17/woolworths-staff-briefed-by-boss-over-cyber-attack/107509074</id>
+    <title>Inside the briefing given to Woolworths staff as the supermarket deals with cyber attack fallout</title>
+    <updated>2026-12-16T20:50:38+00:00</updated>
+    <author>
+      <name>Emilia Terzon</name>
+    </author>
+    <content type="html"><![CDATA[<p>Woolworths CFO Amanda Bardwell briefed 8,000 staff internally on Wednesday afternoon, saying the situation remained "live and dynamic".
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-17/woolworths-staff-briefed-by-boss-over-cyber-attack/107509074"/>
+    <summary>Woolworths CFO Amanda Bardwell briefed 8,000 staff internally on Wednesday afternoon, saying the situation remained "live and dynamic".</summary>
+    <category term="Cyber Crime"/>
+    <category term="Cyber Security"/>
+    <category term="Supermarkets"/>
+    <published>2026-12-16T20:50:38+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-17/visa-changes-lack-of-placements-risk-international-students/107478636</id>
+    <title>Darwin international students at risk of going home without qualifications</title>
+    <updated>2026-12-16T20:48:26+00:00</updated>
+    <author>
+      <name>Joseph Hathaway-Wilson</name>
+    </author>
+    <content type="html"><![CDATA[<p>Sweeping visa changes and a critical shortage of professional placement opportunities could be putting dozens of Charles Darwin University international students' qualifications at risk.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-17/visa-changes-lack-of-placements-risk-international-students/107478636"/>
+    <summary>Sweeping visa changes and a critical shortage of professional placement opportunities could be putting dozens of Charles Darwin University international students' qualifications at risk.</summary>
+    <category term="Migration Policy"/>
+    <category term="Universities"/>
+    <published>2026-12-16T20:48:26+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-17/supreme-court-to-hear-trump-appeal-of-e-jean-carroll-verdict/107509762</id>
     <title>Supreme Court to hear Trump's appeal of $129m verdict won by E Jean Carroll</title>
@@ -24,7 +78,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-17/feral-pigs-eating-baby-turtles-and-pelicans-nt-islands/107417082</id>
-    <title>Race to save endangered turtles from hungry feral pigs</title>
+    <title>Race to save endangered turtles from hungry feral pigs in remote NT</title>
     <updated>2026-12-16T20:32:01+00:00</updated>
     <author>
       <name>Matt Brann</name>
@@ -41,12 +95,12 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-17/jobs-report-test-asx-woolworths-boss-speaks/107509740</id>
-    <title>Live: Jobs test for ASX, Woolworths boss to speak</title>
+    <title>Live: Woolworths boss says criminal investigation is underway</title>
     <updated>2026-12-16T20:07:26+00:00</updated>
-    <content type="html"><![CDATA[<p>Australia's cooling jobs market is set to test investor confidence when official figures are released today. Follow live.
+    <content type="html"><![CDATA[<p>The supermarket chief executive says the data leak did include dates of birth. Follow live.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-17/jobs-report-test-asx-woolworths-boss-speaks/107509740"/>
-    <summary>Australia's cooling jobs market is set to test investor confidence when official figures are released today. Follow live.</summary>
+    <summary>The supermarket chief executive says the data leak did include dates of birth. Follow live.</summary>
     <category term="Stock Market"/>
     <category term="Economic Trends and Indicators"/>
     <category term="Personal Finance"/>
@@ -218,7 +272,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-17/one-in-10-parents-suspect-their-children-have-been-abused-online/107501050</id>
-    <title>One in 10 parents suspect child has been abused online, survey finds</title>
+    <title>Children 'less visible' to caregivers in the digital age, advocates warn</title>
     <updated>2026-12-16T18:05:56+00:00</updated>
     <author>
       <name>James Oaten</name>
@@ -301,7 +355,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-17/voting-one-nation-whatsapp-group-uncovered/107489488</id>
-    <title>Inside a secret chat with One Nation coordinators and a cult member</title>
+    <title>'Need to control the narrative': The secret pro-One Nation chat</title>
     <updated>2026-12-16T18:00:00+00:00</updated>
     <author>
       <name>Lucy Carter, Ruby Jones, Maddison Connaughton, and Eden Gillespie</name>
@@ -332,66 +386,5 @@
     <category term="Crime"/>
     <category term="Family and Relationships"/>
     <published>2026-12-16T18:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-17/matildas-defender-winonah-heatley-wants-to-discuss-mental-health/107501762</id>
-    <title>Matildas defender wants mental health talk after stepbrother's death</title>
-    <updated>2026-12-16T18:00:00+00:00</updated>
-    <author>
-      <name>Amanda Shalala</name>
-    </author>
-    <content type="html"><![CDATA[<p>Wini Heatley lost her older stepbrother Josh to suicide a year ago. Now, she says she's ready to break down the taboo subject, in the hopes of helping others.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-17/matildas-defender-winonah-heatley-wants-to-discuss-mental-health/107501762"/>
-    <summary>Wini Heatley lost her older stepbrother Josh to suicide a year ago. Now, she says she's ready to break down the taboo subject, in the hopes of helping others.</summary>
-    <category term="Mental Health"/>
-    <category term="Matildas"/>
-    <category term="Sport"/>
-    <category term="Suicide"/>
-    <category term="Australia Soccer"/>
-    <category term="Soccer"/>
-    <published>2026-12-16T18:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-17/us-states-sue-ai-giants-over-high-risk-models/107509656</id>
-    <title>US states sue AI giants over 'high-risk' models</title>
-    <updated>2026-12-16T17:48:32+00:00</updated>
-    <content type="html"><![CDATA[<p>The attorneys-general of Rhode Island, Kentucky, New Hampshire and New Mexico are urging a court to force firms to take additional safety measures before releasing models.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-17/us-states-sue-ai-giants-over-high-risk-models/107509656"/>
-    <summary>The attorneys-general of Rhode Island, Kentucky, New Hampshire and New Mexico are urging a court to force firms to take additional safety measures before releasing models.</summary>
-    <category term="AI"/>
-    <category term="AI Ethics"/>
-    <published>2026-12-16T17:48:32+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-17/israel-hits-un-building-in-syria/107509646</id>
-    <title>Israeli strike on UN facility in Syria kills four peacekeepers</title>
-    <updated>2026-12-16T17:24:39+00:00</updated>
-    <author>
-      <name>Matthew Doran and Caitlin Kelly</name>
-    </author>
-    <content type="html"><![CDATA[<p>New Israeli PM Gadi Eisenkot has ordered an investigation after the military "inadvertently" hit a UN outpost.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-17/israel-hits-un-building-in-syria/107509646"/>
-    <summary>New Israeli PM Gadi Eisenkot has ordered an investigation after the military "inadvertently" hit a UN outpost.</summary>
-    <category term="Armed Conflict"/>
-    <category term="Unrest, Conflict and War"/>
-    <published>2026-12-16T17:24:39+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-17/jensen-huang-multiple-affairs-nvidia/107509628</id>
-    <title>Nvidia CEO Jensen Huang 'acknowledged more affairs with foreigners'</title>
-    <updated>2026-12-16T16:08:26+00:00</updated>
-    <content type="html"><![CDATA[<p>The reinstated head of Nvidia is reported to have told a classified congressional hearing he had affairs with multiple women, in a move that could intensify pressure on him.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-17/jensen-huang-multiple-affairs-nvidia/107509628"/>
-    <summary>The reinstated head of Nvidia is reported to have told a classified congressional hearing he had affairs with multiple women, in a move that could intensify pressure on him.</summary>
-    <category term="World Politics"/>
-    <category term="Security Intelligence"/>
-    <category term="Cyber Crime"/>
-    <category term="Computer Science"/>
-    <category term="Foreign Affairs"/>
-    <published>2026-12-16T16:08:26+00:00</published>
   </entry>
 </feed>

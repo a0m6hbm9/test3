@@ -1,3 +1,43 @@
+### Ballarat and South West Victoria local news briefing
+
+*2026-12-16 21:00*
+
+Here's what's making news in the Ballarat and South West Victoria regions today.
+
+標籤：Regional Communities
+
+
+---
+### Reigning champ Picklum's world title showdown put on hold
+
+*2026-12-16 20:53*
+
+Molly Picklum faces another test of patience as the Pipe Masters final is put on hold in Hawaii because of an oversized swell.
+
+標籤：Surfing、Sport
+
+
+---
+### Inside the briefing given to Woolworths staff as the supermarket deals with cyber attack fallout
+
+*2026-12-16 20:50｜Emilia Terzon*
+
+Woolworths CFO Amanda Bardwell briefed 8,000 staff internally on Wednesday afternoon, saying the situation remained "live and dynamic".
+
+標籤：Cyber Crime、Cyber Security、Supermarkets
+
+
+---
+### Darwin international students at risk of going home without qualifications
+
+*2026-12-16 20:48｜Joseph Hathaway-Wilson*
+
+Sweeping visa changes and a critical shortage of professional placement opportunities could be putting dozens of Charles Darwin University international students' qualifications at risk.
+
+標籤：Migration Policy、Universities
+
+
+---
 ### Supreme Court to hear Trump's appeal of $129m verdict won by E Jean Carroll
 
 *2026-12-16 20:32*
@@ -8,7 +48,7 @@ The US Supreme Court has agreed to review a US$83 million ($129 million) verdict
 
 
 ---
-### Race to save endangered turtles from hungry feral pigs
+### Race to save endangered turtles from hungry feral pigs in remote NT
 
 *2026-12-16 20:32｜Matt Brann*
 
@@ -18,11 +58,11 @@ Indigenous ranger groups are battling to save remote populations of turtles and 
 
 
 ---
-### Live: Jobs test for ASX, Woolworths boss to speak
+### Live: Woolworths boss says criminal investigation is underway
 
 *2026-12-16 20:07*
 
-Australia's cooling jobs market is set to test investor confidence when official figures are released today. Follow live.
+The supermarket chief executive says the data leak did include dates of birth. Follow live.
 
 標籤：Stock Market、Economic Trends and Indicators、Personal Finance、Cost of Living、Interest Rates
 
@@ -138,7 +178,7 @@ An American flamingo, peregrine falcon, Australian pelican, white-bellied sea ea
 
 
 ---
-### One in 10 parents suspect child has been abused online, survey finds
+### Children 'less visible' to caregivers in the digital age, advocates warn
 
 *2026-12-16 18:05｜James Oaten*
 
@@ -188,7 +228,7 @@ If a single issue — and individual — dominated the G20 meeting in Miami this
 
 
 ---
-### Inside a secret chat with One Nation coordinators and a cult member
+### 'Need to control the narrative': The secret pro-One Nation chat
 
 *2026-12-16 18:00｜Lucy Carter, Ruby Jones, Maddison Connaughton, and Eden Gillespie*
 
@@ -205,43 +245,3 @@ Right-wing influencers, political volunteers, supporters and One Nation coordina
 Analysis has shown thousands of victim survivors would be left behind without an extension to the national scheme.
 
 標籤：Federal Government、Royal Commissions、Child Abuse、Sexual Offences、Federal - State Issues、Crime、Family and Relationships
-
-
----
-### Matildas defender wants mental health talk after stepbrother's death
-
-*2026-12-16 18:00｜Amanda Shalala*
-
-Wini Heatley lost her older stepbrother Josh to suicide a year ago. Now, she says she's ready to break down the taboo subject, in the hopes of helping others.
-
-標籤：Mental Health、Matildas、Sport、Suicide、Australia Soccer、Soccer
-
-
----
-### US states sue AI giants over 'high-risk' models
-
-*2026-12-16 17:48*
-
-The attorneys-general of Rhode Island, Kentucky, New Hampshire and New Mexico are urging a court to force firms to take additional safety measures before releasing models.
-
-標籤：AI、AI Ethics
-
-
----
-### Israeli strike on UN facility in Syria kills four peacekeepers
-
-*2026-12-16 17:24｜Matthew Doran and Caitlin Kelly*
-
-New Israeli PM Gadi Eisenkot has ordered an investigation after the military "inadvertently" hit a UN outpost.
-
-標籤：Armed Conflict、Unrest, Conflict and War
-
-
----
-### Nvidia CEO Jensen Huang 'acknowledged more affairs with foreigners'
-
-*2026-12-16 16:08*
-
-The reinstated head of Nvidia is reported to have told a classified congressional hearing he had affairs with multiple women, in a move that could intensify pressure on him.
-
-標籤：World Politics、Security Intelligence、Cyber Crime、Computer Science、Foreign Affairs

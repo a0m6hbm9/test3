@@ -100,6 +100,60 @@
 
 
 ---
+### 卡尼具爭議的重大項目法案獲參議院通過
+
+*2026-12-16 20:56*
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/mark-carney-54410.JPG?w=1200&ssl=1&quality=75" alt="總理卡尼。"></div><p align="center"><em>總理卡尼。</em></p>
+
+總理卡尼表示，C-39號法案是其政府所提出影響力最深遠的經濟立法。 照片：Reuters / Florence Lo
+
+總理卡尼表示，C-39號法案是其政府所提出影響力最深遠的經濟立法。
+
+照片：Reuters / Florence Lo
+
+以加快推動重大項目推進速度為目標的C-39號法案，周三在參議院獲得通過，預計將在年底前正式生效。
+
+參議院以58票贊成、21票反對、4票棄權的表決結果，未經修正便通過了這具爭議性的法案。法案目前只待御準即可生效。
+
+卡尼：其政府所提出影響力最深遠的經濟立法
+
+名為《建設強大加拿大法案》（Building Canada Strong Act）的C-39號法案，旨在加快所謂 具有國家利益的項目 的開工建設，讓工程在咨詢原住民、環保法規及工會罷工權等要求上 走快線 。
+
+在卡尼看來，法案有助政府解決加拿大的一大頑疾——即聯邦政府在工程建設決策上的拖延低效。
+
+C-39號法案自然引來原住民社區、環保組織和工會的強烈抵制。
+
+上周，數千人在渥太華舉行示威譴責法案，當時恰逢第一民族大會（Assemblée des Premières Nations）舉行特別年會。原住民社區代表甚至暫停了會議議程，加入抗議人群。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/bill-c-39.png?w=1200&ssl=1&quality=75" alt="人們舉行反對通過C-39號法案的抗議。"></div><p align="center"><em>人們舉行反對通過C-39號法案的抗議。</em></p>
+
+上周，國會山舉行反對通過C-39號法案的抗議。 照片：(Justin Tang/The Canadian Press)
+
+上周，國會山舉行反對通過C-39號法案的抗議。
+
+照片：(Justin Tang/The Canadian Press)
+
+原住民領袖痛批，監管松綁將使政府得以在部分基礎設施項目中繞開 必須征詢原住民社區意見 的法定義務。
+
+環保人士則認為，大幅壓縮的審批時限將導致項目無法滿足現行環保法規的要求。由于環境影響評估與聯邦審批步驟將同步進行，且所謂 具國家利益項目 被設定為期一年的審批期限，環境部甚至可能在環境評估結果出爐之前，就批準項目開展前期施工。
+
+C-39號法案還修訂了《加拿大勞工法》，以限制勞資糾紛。如果政府認為罷工或停工損害國家利益，便 有權強行終止這些行動 。
+
+工會方面對此大表憤怒，但卡尼認為，當前與華盛頓之間的關稅戰，使這項龐大的法案成為必然之舉。
+
+自秋季會期伊始提出，自由黨通過安排馬拉松式委員會會議以及限制辯論時間，推動該法案在眾議院快速過關。
+
+反對黨國會議員表示，C-39法案在國會的審議時間如此倉促，顯示出對民主程序缺乏尊重。
+
+據稱法案在自由黨內部亦 引發了分歧 ，但在眾議院表決時，沒有任何自由黨議員投下反對票。
+
+參議院委員會于周五和周一對法案進行了逐條審議，盡管部分參議員極力主張重新引入五年日落條款（即使法案有效期限定為五年，期滿后須重新提交議會表決），但委員會最終仍未經修正通過了該法案。
+
+Patrick MacIntyre de Radio-Canada, the Canadian Press, adaptation en chinois par Donna Chan.
+
+
+---
 ### 大型網絡攻擊危機日增，聯邦政府推出應急清單
 
 *2026-12-16 19:43*
@@ -403,48 +457,6 @@ Loblaws及其名下零售店之多，在加拿大為人所知。
 舒梅克指出，經過數據分析篩選過后，最終鎖定了這批加拿大 最具奪牌機會 的領域。他解釋說，它們要么是久經考驗的 奪牌引擎 項目、要府是距離領獎臺僅一步之遙的項目，或是需要更多投入但極具潛力的項目（如越野滑雪）。
 
 Radio-Canada sport et CBC Sports, adaptation en chinois par Donna Chan.
-
-
----
-### 11月加拿大房屋銷售較去年同期下降8.3%，平均房價亦下跌
-
-*2026-12-15 17:02*
-
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/immobilier-construction-saskatchewan.jpg?w=1200&ssl=1&quality=75" alt="一處建筑工地。"></div><p align="center"><em>一處建筑工地。</em></p>
-
-加拿大房地產協會表示，由于加拿大央行加息，令潛在買家保持觀望，11月加拿大房屋銷售出現下滑。 照片：Radio-Canada / Édith Boisvert
-
-加拿大房地產協會表示，由于加拿大央行加息，令潛在買家保持觀望，11月加拿大房屋銷售出現下滑。
-
-照片：Radio-Canada / Édith Boisvert
-
-加拿大房地產協會（Canadian Real Estate Association, CREA）高級經濟學家卡思卡特（Shaun Cathcart）表示： 十月底加拿大央行加息的消息幾乎占據各大媒體頭條，因此11月銷量下降完全在意料之中。
-
-央行在十月底打破自2023年以來保持不變的基準貸款利率，首次上調至2.5%，并于 上周再次加息至2.75% 。
-
-卡思卡特指出，對買家而言，利率上升會令每月還貸負擔增加，自然是不受歡迎的信號： 首次購房者以及需要續簽按揭貸款的人……都會感到有些緊張。
-
-部分城市的銷量跌幅更為顯著。與去年同期相比，蒙特利爾的房屋銷量下跌16.6%，卡爾加里下跌12.4%。不過，包括溫尼伯和哈利法克斯在內的少數地區銷量則小幅上升。
-
-衡量平均房價的全國綜合房價指數在11月也有所回落。11月平均房價同比下跌2.9%，較2022年初房地產市場火熱時期低了約20%。卡思卡特預計，明年大多數市場的房價將繼續走低。
-
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-premiere/16x9/ip-leve-tot-maison-a-vendre-pancarte-montreal.jpg?w=1200&ssl=1&quality=75" alt="蒙特利爾房屋放售。"></div><p align="center"><em>蒙特利爾房屋放售。</em></p>
-
-與去年同期相比，蒙特利爾的房屋銷量下跌16.6%。 照片：Radio-Canada / Ivanoh Demers
-
-與去年同期相比，蒙特利爾的房屋銷量下跌16.6%。
-
-照片：Radio-Canada / Ivanoh Demers
-
-蒙特利爾房地產經紀人斯臺普爾頓（Sarah Stapleton）表示，這讓部分買家的找房過程變得稍加容易： 他們目前的處境更有利，可供選擇的房源也略微多了一些。
-
-不過她指出，首次購房者要真正入市依然不易。蒙特利爾的房價雖一向比加拿大其他大城市更能負擔，當地平均房價目前仍低于全國平均水平，但近年來已明顯上漲。
-
-斯臺普爾頓表示，近期一些買家選擇繼續在租房市場觀望，一邊攢首付，一邊等待時機；也有人依靠父母的資助才湊足購房資金。
-
-展望未來，卡思卡特認為，央行暫停加息的可能性，或會促使部分觀望中的潛在買家重新入市。由于油價下跌，11月通脹大幅降溫，經濟學家認為央行因此也沒有了繼續加息的理由。
-
-Abby Hughes de CBC News, adaptation en chinois par Donna Chan.
 
 
 ---
@@ -3526,6 +3538,8 @@ Dr. Yoo表示，二十年前，人們對健康有任何疑問，會去咨詢醫�
 
 不過，我們沒有政府固定的資助，需要不斷就具體項目進行申請，希望為社區健康做更多的事情。
 
+參議院以58票贊成、21票反對、4票棄權的表決結果，未經修正便通過了這具爭議性的法案。法案目前只待御準即可生效。
+
 
 ---
 ### 卡尼著作再版軟化對華措辭、淡化氣候議題
@@ -4820,13 +4834,55 @@ La Presse canadienne，adaptation en chinois par Yan Liang
 
 
 ---
+### 11月加拿大房屋銷售較去年同期下降8.3%，平均房價亦下跌
+
+*2026-12-15 17:02*
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/immobilier-construction-saskatchewan.jpg?w=1200&ssl=1&quality=75" alt="一處建筑工地。"></div><p align="center"><em>一處建筑工地。</em></p>
+
+加拿大房地產協會表示，由于加拿大央行加息，令潛在買家保持觀望，11月加拿大房屋銷售出現下滑。 照片：Radio-Canada / Édith Boisvert
+
+加拿大房地產協會表示，由于加拿大央行加息，令潛在買家保持觀望，11月加拿大房屋銷售出現下滑。
+
+照片：Radio-Canada / Édith Boisvert
+
+加拿大房地產協會（Canadian Real Estate Association, CREA）高級經濟學家卡思卡特（Shaun Cathcart）表示： 十月底加拿大央行加息的消息幾乎占據各大媒體頭條，因此11月銷量下降完全在意料之中。
+
+央行在十月底打破自2023年以來保持不變的基準貸款利率，首次上調至2.5%，并于 上周再次加息至2.75% 。
+
+卡思卡特指出，對買家而言，利率上升會令每月還貸負擔增加，自然是不受歡迎的信號： 首次購房者以及需要續簽按揭貸款的人……都會感到有些緊張。
+
+部分城市的銷量跌幅更為顯著。與去年同期相比，蒙特利爾的房屋銷量下跌16.6%，卡爾加里下跌12.4%。不過，包括溫尼伯和哈利法克斯在內的少數地區銷量則小幅上升。
+
+衡量平均房價的全國綜合房價指數在11月也有所回落。11月平均房價同比下跌2.9%，較2022年初房地產市場火熱時期低了約20%。卡思卡特預計，明年大多數市場的房價將繼續走低。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-premiere/16x9/ip-leve-tot-maison-a-vendre-pancarte-montreal.jpg?w=1200&ssl=1&quality=75" alt="蒙特利爾房屋放售。"></div><p align="center"><em>蒙特利爾房屋放售。</em></p>
+
+與去年同期相比，蒙特利爾的房屋銷量下跌16.6%。 照片：Radio-Canada / Ivanoh Demers
+
+與去年同期相比，蒙特利爾的房屋銷量下跌16.6%。
+
+照片：Radio-Canada / Ivanoh Demers
+
+蒙特利爾房地產經紀人斯臺普爾頓（Sarah Stapleton）表示，這讓部分買家的找房過程變得稍加容易： 他們目前的處境更有利，可供選擇的房源也略微多了一些。
+
+不過她指出，首次購房者要真正入市依然不易。蒙特利爾的房價雖一向比加拿大其他大城市更能負擔，當地平均房價目前仍低于全國平均水平，但近年來已明顯上漲。
+
+斯臺普爾頓表示，近期一些買家選擇繼續在租房市場觀望，一邊攢首付，一邊等待時機；也有人依靠父母的資助才湊足購房資金。
+
+展望未來，卡思卡特認為，央行暫停加息的可能性，或會促使部分觀望中的潛在買家重新入市。由于油價下跌，11月通脹大幅降溫，經濟學家認為央行因此也沒有了繼續加息的理由。
+
+Abby Hughes de CBC News, adaptation en chinois par Donna Chan.
+
+
+---
 ### 印度總理莫迪訪加辦數萬人造勢集會，場外示威者迎以黃色卡利斯坦旗幟
 
 *2026-12-11 22:59*
 
 在進入體育場的路上，有抗議者高喊"Dilli banega Khalistan"（德里將成為卡利斯坦），而莫迪支持者則回應“Bharat Mata ki jai”（印度圣母萬歲）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Frassemblement-toronto-narendra-modi-centre-rogers.JPG&q=75" alt="多倫多羅渣士中心（Rogers Centre）內的集會。"></div><p align="center"><em>多倫多羅渣士中心（Rogers Centre）內的集會。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/rassemblement-toronto-narendra-modi-centre-rogers.JPG?w=1200&ssl=1&quality=75" alt="多倫多羅渣士中心（Rogers Centre）內的集會。"></div><p align="center"><em>多倫多羅渣士中心（Rogers Centre）內的集會。</em></p>
 
 多倫多羅杰斯中心（Rogers Centre）內的集會，慶祝印度總理莫迪（Narendra Modi）正式訪問。 照片：Radio-Canada / Evan Mitsui
 
@@ -4836,7 +4892,7 @@ La Presse canadienne，adaptation en chinois par Yan Liang
 
 印度總理莫迪開啟為期兩天的加拿大訪問，尋求深化貿易關系。他在多倫多羅杰斯中心舉行大型集會，場內三萬人情緒高漲，但同時場館外示威者揮舞黃色“卡利斯坦（Khalistan）”旗幟，雙方一度出現緊張對峙。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fnarendra-modi-anita-anand.JPG&q=75" alt="印度總理莫迪（Narendra Modi）抵達皮爾遜機場（Pearson Airport）時，受到加拿大外交部長阿南德（Anita Anand）的迎接。REUTERS/Arlyn McAdorey"></div><p align="center"><em>印度總理莫迪（Narendra Modi）抵達皮爾遜機場（Pearson Airport）時，受到加拿大外交部長阿南德（Anita Anand）的迎接。REUTERS/Arlyn McAdorey</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/narendra-modi-anita-anand.JPG?w=1200&ssl=1&quality=75" alt="印度總理莫迪（Narendra Modi）抵達皮爾遜機場（Pearson Airport）時，受到加拿大外交部長阿南德（Anita Anand）的迎接。REUTERS/Arlyn McAdorey"></div><p align="center"><em>印度總理莫迪（Narendra Modi）抵達皮爾遜機場（Pearson Airport）時，受到加拿大外交部長阿南德（Anita Anand）的迎接。REUTERS/Arlyn McAdorey</em></p>
 
 印度總理莫迪（Narendra Modi）抵達皮爾遜機場（Pearson Airport）時，受到加拿大外交部長阿南德（Anita Anand）的迎接。 照片：Reuters / Arlyn McAdorey
 
@@ -4846,7 +4902,7 @@ La Presse canadienne，adaptation en chinois par Yan Liang
 
 莫迪這次訪加到達，是 與總理卡尼尋求敲定全面貿易協議 。外交部長阿南德（Anita Anand）、國際貿易部長西杜（Maninder Sidhu）及其他官員到場迎接。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fmodi-centre-rogers-74355.JPG&q=75" alt="四名身穿傳統服飾的女子正望向舞臺。"></div><p align="center"><em>四名身穿傳統服飾的女子正望向舞臺。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/modi-centre-rogers-74355.JPG?w=1200&ssl=1&quality=75" alt="四名身穿傳統服飾的女子正望向舞臺。"></div><p align="center"><em>四名身穿傳統服飾的女子正望向舞臺。</em></p>
 
 Nritya Spoorthy舞蹈學校的成員正在觀看演出。 照片：Reuters / Carlos Osorio
 
@@ -4858,7 +4914,7 @@ Nritya Spoorthy舞蹈學校的成員正在觀看演出。
 
 觀眾中，有人穿著印有印度三色旗和 Jai Hind （ 印度萬歲 ）字樣的 T 恤。其他人披著印度國旗或戴著藏紅花色圍巾，許多人則身著傳統印度服飾。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fmodi-centre-rogers-6647.JPG&q=75" alt="與會者揮舞著印度國旗。"></div><p align="center"><em>與會者揮舞著印度國旗。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/modi-centre-rogers-6647.JPG?w=1200&ssl=1&quality=75" alt="與會者揮舞著印度國旗。"></div><p align="center"><em>與會者揮舞著印度國旗。</em></p>
 
 多倫多羅渣士中心（Rogers Centre），與會者揮舞著印度國旗，等待印度總理莫迪（Narendra Modi）的到來。 照片：Reuters / Carlos Osorio
 
@@ -4870,7 +4926,7 @@ Nritya Spoorthy舞蹈學校的成員正在觀看演出。
 
 在進入體育場的路上，有抗議者高喊 Dilli banega Khalistan （ 德里將成為卡利斯坦 ），而莫迪支持者則回應 Bharat Mata ki jai （ 印度圣母萬歲 ）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Frassemblement-toronto-narendra-modi-4412.jpeg&q=75" alt="場館外示威者揮舞黃色“卡利斯坦（Khalistan）”旗幟。"></div>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/rassemblement-toronto-narendra-modi-4412.jpeg?w=1200&ssl=1&quality=75" alt="場館外示威者揮舞黃色“卡利斯坦（Khalistan）”旗幟。"></div>
 
 場館外示威者揮舞黃色“卡利斯坦（Khalistan）”旗幟。 照片：Radio-Canada / Raphaëlle Simonnot
 
@@ -4912,7 +4968,7 @@ CBC News, adaptation en chinois par Donna Chan.
 
 *2026-12-11 15:21*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fstellantis-brampton-chrysler-34732.JPG&q=75" alt="斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。"></div>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/stellantis-brampton-chrysler-34732.JPG?w=1200&ssl=1&quality=75" alt="斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。"></div>
 
 斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。 照片：Radio-Canada / Patrick Morrell
 
@@ -4955,72 +5011,6 @@ CBC News, adaptation en chinois par Donna Chan.
 她說： 前方仍有工作要做。關稅繼續威脅著加拿大各行業，現在必須為布蘭普頓落實新的愿景。
 
 Peter Zimonjic de CBC News, adaptation en chinois par Donna Chan.
-
-
----
-### 加拿大步入海外諜報舞臺，設立秘密情報機構
-
-*2026-12-10 18:53*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fcarney-annonce-service-renseignement-canada-etranger.JPG&q=75" alt="總理卡尼與加拿大安全情報局（SCRS）局長羅杰斯（Daniel Rogers, 左）以及公共安全部長阿南達桑加里（Gary Anandasangaree）。"></div><p align="center"><em>總理卡尼與加拿大安全情報局（SCRS）局長羅杰斯（Daniel Rogers, 左）以及公共安全部長阿南達桑加里（Gary Anandasangaree）。</em></p>
-
-總理卡尼與加拿大安全情報局（SCRS）局長羅杰斯（Daniel Rogers, 左）以及公共安全部長阿南達桑加里（Gary Anandasangaree）共同宣布，政府為加拿大設立了一個完整的對外情報機構。 照片：The Canadian Press / Justin Tang
-
-總理卡尼與加拿大安全情報局（SCRS）局長羅杰斯（Daniel Rogers, 左）以及公共安全部長阿南達桑加里（Gary Anandasangaree）共同宣布，政府為加拿大設立了一個完整的對外情報機構。
-
-照片：The Canadian Press / Justin Tang
-
-總理卡尼作出本國史上最重要國家安全公告，宣布加拿大已組建對外情報機構，目前已在海外投入運作。
-
-卡尼是在周四于加拿大安全情報局（Canadian Security Intelligence Service, CSIS）總部突然宣布的。
-
-專門收集海外情報的情報機構，此前在加拿大從未出現。即使自冷戰以來，歷屆政府曾斷續考慮，但從未付諸實施。
-
-這次披露屬于加拿大最新國家情報戰略（Canada’s Intelligence Strategy）的一部分。
-
-一名不愿具名的政府高級消息人士透露，鑒于全球局勢動蕩以及加美關系惡化，組建對外間諜部門在卡尼就任總理后不久便已啟動。
-
-今次公布令外間不無意外。因為數周前，官員還向記者表示： 不認為我們將宣布成立一個類似美國中情局（CIA）或英國軍情六處（MI6）的獨立機構 。
-
-情報官員在過去18個月已招募了一批特工，目前正活躍在世界多個國家。惟消息人士拒絕透露間諜人數多少、派駐何處、以及政府花費等詳情。
-
-卡尼周四對記者表示，新機構的職責將僅限于具有 防御 性質的信息收集。這將有別于CIA和MI6，后者引起的爭議，大多正源于涉及政治影響力滲透和準軍事行動的秘密活動。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fcia-plancher-logo-balai.jpg&q=75" alt="美國中央情報局（Central Intelligence Agency, CIA）。"></div>
-
-美國中央情報局（Central Intelligence Agency, CIA）。 照片：La Presse canadienne / J. SCOTT APPLEWHITE
-
-美國中央情報局（Central Intelligence Agency, CIA）。
-
-照片：La Presse canadienne / J. SCOTT APPLEWHITE
-
-過去只有少數高官知曉這代號為 大角星 （Arcturus，北天星座中的一顆紅巨星）的秘密項目。新機構公開后，未來可能會正式命名為 加拿大對外情報局 （Canadian Foreign Intelligence Service）。
-
-聯邦政府在11月的預算案中，已從下一財年開始的10年內，向CSIS撥款60億元，并每年提供5.795億元的持續性資金，成為CSIS成立40年來所獲的最大撥款之一。
-
-官員表示，已運作新機構的權限，嚴格限在《加拿大安全情報局法》（CSIS Act）規定的范圍內，包括僅限在外國收集 針對性特定威脅 的情報。
-
-官員表示政府計劃在新年提出新立法，允許機構在海外收集 與外交事務、經濟議題以及地緣政治相關的人力情報 。
-
-目前部門在CSIS的框架下運作，但政府計劃最終將其分拆為一個獨立實體。卡尼表示，政府將在18個月后進行評估，屆時再作出決定。
-
-情報收集工作分為三個不同領域：人力情報、信號情報和情報分析。
-
-消息人士稱，新機構主要側重于人力情報，同時具備一定的分析能力。聯邦政府內部的信號情報工作仍將由通信安全局（Communications Security Establishment）負責。
-
-除CSIS外，聯邦政府還運營多個獨立情報部門，包括軍方旗下的情報機構，以及規模較小的全球事務部（Global Affairs Canada）和邊境服務局（Canada Border Services Agency）情報能力。
-
-所有這些機構均受國家安全與情報審查局（National Security and Intelligence Review Agency）、情報專員辦公室（Office of the Intelligence Commissioner）以及議會國家安全與情報委員會（National Security and Intelligence Committee of Parliamentarians）的監督。
-
-現有的監督機構也將對新的對外情報部門擁有管轄權。
-
-事實上成立情報部門并非加拿大獨有。瑞典和日本近期也已著手建立全新對外情報機構。
-
-約15年前，加拿大在結束阿富汗軍事行動后，前總理哈珀領導的保守黨政府，亦曾認真考慮過設立同類機構，并得到華盛頓和美國情報界的廣泛支持，美方甚至主動提出，協助加拿大建立情報機構并培訓特工。
-
-然而，計劃最終被擱置，部分原因是成本過高，當時保守黨政府正致力平衡聯邦預算。
-
-Murray Brewster & Catharine Tunney de CBC News. Adaptation en chinois par Donna Chan.
 
 
 ---
@@ -5804,6 +5794,8 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 來自溫哥華的華裔-烏克蘭/波蘭混血歌手葉銘恒（Tayler Shaw）。
 
+參議院以58票贊成、21票反對、4票棄權的表決結果，未經修正便通過了這具爭議性的法案。法案目前只待御準即可生效。
+
 
 ---
 ### 【專訪】石油業高管老牛：艾伯塔公投看“傳統能源業輝煌不再”
@@ -5885,6 +5877,8 @@ Steven Neu （網名：老牛）是艾省卡爾加里某石油公司付總裁，
 2008年，老牛出版作品《印第安悲歌》（本人提供） 照片：Radio-Canada
 
 2008年，老牛出版作品《印第安悲歌》（本人提供）
+
+參議院以58票贊成、21票反對、4票棄權的表決結果，未經修正便通過了這具爭議性的法案。法案目前只待御準即可生效。
 
 
 ---

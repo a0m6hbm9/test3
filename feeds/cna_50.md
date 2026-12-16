@@ -340,6 +340,40 @@
 
 
 ---
+### 法國重推未滿15歲社群禁令　擬最快明年4月實施
+
+*2026-12-17 04:39｜陳正健*
+
+（中央社巴黎16日綜合外電報導）法國總統府今天表示，政府希望最快自明年4月1日起禁止未滿15歲青少年使用社群媒體，在總統馬克宏（Emmanuel Macron）任期結束前，推動這項指標性改革。
+
+法新社報導，法國政府已重新修訂提案，第二度嘗試推動這項禁令。先前版本雖經國會通過，但今年夏季遭憲法委員會推翻。馬克宏倡導這項措施，旨在回應外界對社群媒體影響青少年心理健康的關切。
+
+法國政府預定明天在內閣會議中提出法案草案。國會下議院國民議會預計於明年1月18日當週辯論這項法案，之後再送交參議院審議。
+
+法國憲法委員會於今年8月中旬否決先前的立法，認為其中部分條文對受影響者的言論自由造成不必要之侵犯。
+
+新版本法案不再全面禁止所有社群媒體，而是針對至少具有一項易使年輕人上癮之功能的平台。（編譯： 陳正健 ）1151217
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：法國政府、社群媒體、國民議會、馬克宏
+
+
+---
 ### 桃色醜聞衝擊輝達股價　黃仁勳身家蒸發逾3兆
 
 *2026-12-17 03:47｜陳正健*
@@ -542,63 +576,11 @@
 
 
 ---
-### 義大利加入各國行列禁兒少使用社媒　全球狀況一覽
-
-*2026-12-17 01:28｜陳亦偉*
-
-（中央社羅馬16日綜合外電報導）義大利16日宣布禁止13歲以下兒少使用社群媒體，成為全球最新一個採取類似保護措施的國家。當前各主要國家紛紛加強對兒少使用社群媒體設限，盼保護未成年人遠離社媒潛在危害。
-
-紐約時報指出，義大利國會16日通過法案，規定用戶須年滿15歲方能在Snapchat、TikTok、Facebook等社媒平台擁有獨立帳號；13歲及14歲青少年則必須透過與家長「綁定」的帳號才能使用。
-
-至於教育相關的網站及應用程式則不在禁令範圍內。法案要求各平台建立有效的年齡驗證機制，具體規範將由義大利電信監管機關制定。義大利官員表示，這項新法與歐盟今年9月提出、目前仍在審議中的「歐盟兒童法案」（EU Kids Act）方向一致。
-
-澳洲在一年前禁止16歲以下人士使用多款社群媒體應用程式，成為全球第一個採取這類措施的國家，多國後來也紛紛針對兒少使用社群媒體端出嚴格限制。紐時整理各國最新相關進展。
-
-澳洲作為全球首例，於2025年12月正式實施16歲以下社群媒體禁令。澳洲監管機構今年1月指出，科技公司已移除約470萬個16歲以下用戶的帳號權限；然而今年3月一份報告卻顯示，高達7成原本就擁有帳號的青少年覺得不受影響。
-
-許多青少年坦言，只要輸入假生日或借用父母、兄姊的帳號就能輕鬆繞過限制。不過仍有家長認為，禁令對尚未接觸社群媒體的更年幼孩童確實能起到阻絕作用。
-
-歐盟擬議的「歐盟兒童法案」涵蓋27個成員國，打算全面禁止13歲以下兒少使用TikTok、Instagram等平台，13至14歲青少年則僅能使用受家長監督的「縮水版帳號」，以限制螢幕時間及與陌生人接觸。目前這項兒童案已完成公眾諮詢，待歐洲議會審議。
-
-各成員國國內，奧地利先前曾宣布禁止14歲以下兒童使用社群媒體，但因與歐盟法案重疊而遭暫緩；希臘預計明年實施15歲以下禁令；法國在先前的提案遭最高憲法機構駁回後，國會預計明年就新版本辯論；西班牙雖於今年2月提出16歲以下禁令，但隨原總理桑傑士（Pedro Sanchez）內閣上月敗選，新政府會否延續仍有變數。
-
-英國政府計劃自明年5月起，禁止16歲以下兒少使用 Snapchat、TikTok、YouTube、Instagram、Facebook 及X等平台，並進一步封鎖兒少使用直播功能及與陌生人互動，適用範圍更擴大至遊戲網站與其他網路服務。
-
-馬來西亞自今年6月起禁止16歲以下兒少擁有社媒帳號，當局要求平台透過身分證等政府核發文件驗證年齡，但科技公司疑因隱私考量而消極以對。
-
-印尼今年3月起禁止16歲以下兒少使用TikTok、YouTube、Facebook、Instagram及Roblox等所謂「高風險平台」。
-
-中國對網路的管控嚴格，除封鎖多數西方平台，也嚴格限制兒少使用本土社媒的時間；自2021年起，北京當局更規定未成年人每週僅能在週五、六、日晚間8時至9時玩網路遊戲，總計不得超過3小時。
-
-巴西於今年3月實施新法，意在保護兒少免受成癮、暴力及色情內容侵害。新法雖非全面禁令，但強制要求16歲以下兒少將帳號與法定監護人綁定以利監督，同時禁止平台採用「操縱性設計」（比方推播轟炸、連續簽到、按讚數、追蹤者排名等成癮式或情緒操控）。
-
-美國的「兒童網路隱私保護法」（COPPA）禁止企業蒐集13歲以下使用者的個資，但要全面禁止兒少使用社群媒體在立法上頗為困難，原因在於各州有自己的法律，且一些州限制兒少的舉措，屢屢在法院面臨「侵害言論自由」的違憲挑戰，因此難以實施統一的全面禁令。（編譯： 陳亦偉 ）1151217
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：澳洲、歐盟、馬來西亞、桑傑士、英國、美國、印尼、義大利
-
-
----
 ### 黨團決議明年3月中前提總統參選人　藍：制度不該因人而廢
 
 *2026-12-16 22:46｜更新：2026-12-16 23:09｜劉冠廷*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/1200x746_wmky_24582948004_202609220107000000.jpg?w=800&ssl=1&quality=75" alt="圖為國民黨中央黨部。（中央社檔案照片）"></div><p align="center"><em>圖為國民黨中央黨部。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F1200x746_wmky_24582948004_202609220107000000.jpg&q=75" alt="圖為國民黨中央黨部。（中央社檔案照片）"></div><p align="center"><em>圖為國民黨中央黨部。（中央社檔案照片）</em></p>
 
 （中央社記者 劉冠廷 台北16日電）針對國民黨團今天發表共同聲明，文傳會主委陳以信晚間表示，國民黨是具有完整組織制度的民主政黨，總統參選人與黨中央的權責分配，以及不分區立委的提名權限，都應共同尊重並維護黨的制度，不該因人而廢。
 
@@ -1010,6 +992,58 @@
 
 
 ---
+### 義大利加入各國行列禁兒少使用社媒　全球狀況一覽
+
+*2026-12-17 01:28｜陳亦偉*
+
+（中央社羅馬16日綜合外電報導）義大利16日宣布禁止13歲以下兒少使用社群媒體，成為全球最新一個採取類似保護措施的國家。當前各主要國家紛紛加強對兒少使用社群媒體設限，盼保護未成年人遠離社媒潛在危害。
+
+紐約時報指出，義大利國會16日通過法案，規定用戶須年滿15歲方能在Snapchat、TikTok、Facebook等社媒平台擁有獨立帳號；13歲及14歲青少年則必須透過與家長「綁定」的帳號才能使用。
+
+至於教育相關的網站及應用程式則不在禁令範圍內。法案要求各平台建立有效的年齡驗證機制，具體規範將由義大利電信監管機關制定。義大利官員表示，這項新法與歐盟今年9月提出、目前仍在審議中的「歐盟兒童法案」（EU Kids Act）方向一致。
+
+澳洲在一年前禁止16歲以下人士使用多款社群媒體應用程式，成為全球第一個採取這類措施的國家，多國後來也紛紛針對兒少使用社群媒體端出嚴格限制。紐時整理各國最新相關進展。
+
+澳洲作為全球首例，於2025年12月正式實施16歲以下社群媒體禁令。澳洲監管機構今年1月指出，科技公司已移除約470萬個16歲以下用戶的帳號權限；然而今年3月一份報告卻顯示，高達7成原本就擁有帳號的青少年覺得不受影響。
+
+許多青少年坦言，只要輸入假生日或借用父母、兄姊的帳號就能輕鬆繞過限制。不過仍有家長認為，禁令對尚未接觸社群媒體的更年幼孩童確實能起到阻絕作用。
+
+歐盟擬議的「歐盟兒童法案」涵蓋27個成員國，打算全面禁止13歲以下兒少使用TikTok、Instagram等平台，13至14歲青少年則僅能使用受家長監督的「縮水版帳號」，以限制螢幕時間及與陌生人接觸。目前這項兒童案已完成公眾諮詢，待歐洲議會審議。
+
+各成員國國內，奧地利先前曾宣布禁止14歲以下兒童使用社群媒體，但因與歐盟法案重疊而遭暫緩；希臘預計明年實施15歲以下禁令；法國在先前的提案遭最高憲法機構駁回後，國會預計明年就新版本辯論；西班牙雖於今年2月提出16歲以下禁令，但隨原總理桑傑士（Pedro Sanchez）內閣上月敗選，新政府會否延續仍有變數。
+
+英國政府計劃自明年5月起，禁止16歲以下兒少使用 Snapchat、TikTok、YouTube、Instagram、Facebook 及X等平台，並進一步封鎖兒少使用直播功能及與陌生人互動，適用範圍更擴大至遊戲網站與其他網路服務。
+
+馬來西亞自今年6月起禁止16歲以下兒少擁有社媒帳號，當局要求平台透過身分證等政府核發文件驗證年齡，但科技公司疑因隱私考量而消極以對。
+
+印尼今年3月起禁止16歲以下兒少使用TikTok、YouTube、Facebook、Instagram及Roblox等所謂「高風險平台」。
+
+中國對網路的管控嚴格，除封鎖多數西方平台，也嚴格限制兒少使用本土社媒的時間；自2021年起，北京當局更規定未成年人每週僅能在週五、六、日晚間8時至9時玩網路遊戲，總計不得超過3小時。
+
+巴西於今年3月實施新法，意在保護兒少免受成癮、暴力及色情內容侵害。新法雖非全面禁令，但強制要求16歲以下兒少將帳號與法定監護人綁定以利監督，同時禁止平台採用「操縱性設計」（比方推播轟炸、連續簽到、按讚數、追蹤者排名等成癮式或情緒操控）。
+
+美國的「兒童網路隱私保護法」（COPPA）禁止企業蒐集13歲以下使用者的個資，但要全面禁止兒少使用社群媒體在立法上頗為困難，原因在於各州有自己的法律，且一些州限制兒少的舉措，屢屢在法院面臨「侵害言論自由」的違憲挑戰，因此難以實施統一的全面禁令。（編譯： 陳亦偉 ）1151217
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：澳洲、歐盟、馬來西亞、桑傑士、英國、美國、印尼、義大利
+
+
+---
 ### 美4州聯手告美中AI巨頭　OpenAI、阿里巴巴列被告
 
 *2026-12-17 01:00｜陳正健*
@@ -1081,44 +1115,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：蘋果、美國、美光、維吉尼亞州、川普
-
-
----
-### 尼泊爾證實：8月洪災造成4627人死亡或失蹤
-
-*2026-12-16 22:27｜洪培英*
-
-尼泊爾證實：8月洪災造成4627人死亡或失蹤
-
-（中央社加德滿都16日綜合外電報導）尼泊爾國家災害管理當局今天表示，8月發生的嚴重洪災造成4627人死亡或失蹤，修正這起被列為尼泊爾最嚴重自然災害之一的傷亡數字。
-
-尼泊爾國家災害管理機關發言人今天告訴法新社：「目前確認的死亡人數總計為4027人。」
-
-這項數字包括112名遺體已確認身分的罹難者，以及先前列為失蹤、12月初正式宣告死亡的3915人，其中包括623名外籍人士。
-
-此外，當局正在辦理另外541人的死亡宣告程序，其中包括38名外籍人士。當局也正在蒐集另外59名被認為失蹤的外籍人士的相關資料。（編譯：）1151216
-
-尼泊爾8月冰河洪災 當局正式宣告3915名失蹤者罹難
-
-尼泊爾洪災已奪逾1400人命 當局擬宣告數千失蹤者死亡
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：洪災、尼泊爾
 
 
 ---

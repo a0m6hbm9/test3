@@ -2,13 +2,11 @@
 
 *2025-03-15 13:24*
 
-G7外長聲明涉台措辭不再提 “一個中國” 中方批評干涉內政
-
 * 美國之音
 
 2025年3月15日
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F0ac2973a-4180-4a3f-bdb7-a87072a16380_w1023_r1_s.jpg&q=75" alt="Image 8: G7外長星期五發表聯合聲明，增加了有關台灣的措辭，並刪除了過去聲明中 “一個中國”政策的言論。(路透社：2025年3月14日)"></div><p align="center"><em>Image 8: G7外長星期五發表聯合聲明，增加了有關台灣的措辭，並刪除了過去聲明中 “一個中國”政策的言論。(路透社：2025年3月14日)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F0ac2973a-4180-4a3f-bdb7-a87072a16380_w250_r1_s.jpg&q=75" alt="Image 8: G7外長星期五發表聯合聲明，增加了有關台灣的措辭，並刪除了過去聲明中 “一個中國”政策的言論。(路透社：2025年3月14日)"></div><p align="center"><em>Image 8: G7外長星期五發表聯合聲明，增加了有關台灣的措辭，並刪除了過去聲明中 “一個中國”政策的言論。(路透社：2025年3月14日)</em></p>
 
 G7外長星期五發表聯合聲明，增加了有關台灣的措辭，並刪除了過去聲明中 “一個中國”政策的言論。(路透社：2025年3月14日)
 
@@ -190,7 +188,7 @@ G7外長星期五發表聯合聲明，增加了有關台灣的措辭，並刪除
 
 ????????????????????????????????????????????????????????????????????????????????
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261009045456im_%2Fhttps%3A%2Fgdb.voanews.com%2F6a9eade6-d3fc-460a-a8c6-4afc162e6cb0_cx0_cy10_cw0_w250_r1_s.jpg&q=75" alt="??????????????·?????????????????????????????????(????2025?2?18?)"></div><p align="center"><em>??????????????·?????????????????????????????????(????2025?2?18?)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261009045456im_%2Fhttps%3A%2Fgdb.voanews.com%2F6a9eade6-d3fc-460a-a8c6-4afc162e6cb0_cx0_cy10_cw0_w250_r1_s.jpg&q=75" alt="??????????????·?????????????????????????????????(????2025?2?18?)"></div><p align="center"><em>??????????????·?????????????????????????????????(????2025?2?18?)</em></p>
 
 資料照：共和黨聯邦眾議員萊利·摩爾在環保署總部與西弗吉尼亞州國會代表團成員共同出席活動發表講話。(路透社，2025年2月18日)
 
@@ -236,11 +234,13 @@ G7外長星期五發表聯合聲明，增加了有關台灣的措辭，並刪除
 
 *2025-03-15 13:10*
 
+路透：美國在台協會政治組長獲任命駐北京大使館臨時代辦
+
 * 美國之音
 
 2025年3月15日
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fba90d11b-6543-4af9-10c4-08dd5c8d307c_cx0_cy30_cw97_w250_r1_s.jpg&q=75" alt="Image 8: 武安妮(Anny Vu)"></div><p align="center"><em>Image 8: 武安妮(Anny Vu)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fba90d11b-6543-4af9-10c4-08dd5c8d307c_cx0_cy30_cw97_w1023_r1_s.jpg&q=75" alt="Image 8: 武安妮(Anny Vu)"></div><p align="center"><em>Image 8: 武安妮(Anny Vu)</em></p>
 
 武安妮(Anny Vu)
 
@@ -1206,13 +1206,13 @@ by 美國之音
 
 2025年3月12日
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/ae9285fd-eba3-4525-8026-55c6cbfaef94_w1023_r1_s.jpg?w=800&ssl=1&quality=75" alt="Image 8: 印尼首都雅加達丹戎不碌港貨櫃碼頭。"></div><p align="center"><em>Image 8: 印尼首都雅加達丹戎不碌港貨櫃碼頭。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fae9285fd-eba3-4525-8026-55c6cbfaef94_w1023_r1_s.jpg&q=75" alt="Image 8: 印尼首都雅加達丹戎不碌港貨櫃碼頭。"></div><p align="center"><em>Image 8: 印尼首都雅加達丹戎不碌港貨櫃碼頭。</em></p>
 
 印尼首都雅加達丹戎不碌港貨櫃碼頭。
 
 印尼財政部星期三(3月12日)發佈，印尼將自3月25日起對從中國、泰國和台灣進口的聚醯胺薄膜(Nylon Film，另譯尼龍薄膜)徵收反傾銷進口稅。
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/ae9285fd-eba3-4525-8026-55c6cbfaef94_w250_r1.jpg?w=800&ssl=1&quality=75" alt="Image 9: 印尼將對中、泰、台的聚醯胺薄膜徵收反傾銷進口稅"></div><p align="center"><em>Image 9: 印尼將對中、泰、台的聚醯胺薄膜徵收反傾銷進口稅</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fae9285fd-eba3-4525-8026-55c6cbfaef94_w250_r1.jpg&q=75" alt="Image 9: 印尼將對中、泰、台的聚醯胺薄膜徵收反傾銷進口稅"></div><p align="center"><em>Image 9: 印尼將對中、泰、台的聚醯胺薄膜徵收反傾銷進口稅</em></p>
 
 by 美國之音
 
@@ -1346,7 +1346,7 @@ by 美國之音
 
 *2025-03-12 00:22｜許湘筠*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260516113337im_%2Fhttps%3A%2Fgdb.voanews.com%2F9cbb03a7-ad91-46fe-3256-08dd5c897904_w250_r1_s.png&q=75" alt="美國國會眾議院軍委會海上力量和兵力投射小組委員會主席特倫特凱利(Trent Kelly)2025年3月11日在委員會聽證會上致詞。"></div><p align="center"><em>美國國會眾議院軍委會海上力量和兵力投射小組委員會主席特倫特凱利(Trent Kelly)2025年3月11日在委員會聽證會上致詞。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20260516113337im_%2Fhttps%3A%2Fgdb.voanews.com%2F9cbb03a7-ad91-46fe-3256-08dd5c897904_w250_r1_s.png&q=75" alt="美國國會眾議院軍委會海上力量和兵力投射小組委員會主席特倫特凱利(Trent Kelly)2025年3月11日在委員會聽證會上致詞。"></div><p align="center"><em>美國國會眾議院軍委會海上力量和兵力投射小組委員會主席特倫特凱利(Trent Kelly)2025年3月11日在委員會聽證會上致詞。</em></p>
 
 美國國會眾議院軍委會海上力量和兵力投射小組委員會主席特倫特·凱利(Trent Kelly)2025年3月11日在委員會聽證會上致詞。
 
@@ -1488,7 +1488,7 @@ by 美國之音
 
 ?????????????????????????????????????????????????????????????
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20260719101533im_%2Fhttps%3A%2Fgdb.voanews.com%2Fa7a06ffc-4727-4fb2-8677-652ce78a6912_w250_r1_s.jpg&q=75" alt="??????2024???????????(????????)"></div><p align="center"><em>??????2024???????????(????????)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260719101533im_%2Fhttps%3A%2Fgdb.voanews.com%2Fa7a06ffc-4727-4fb2-8677-652ce78a6912_w250_r1_s.jpg&q=75" alt="??????2024???????????(????????)"></div><p align="center"><em>??????2024???????????(????????)</em></p>
 
 俄羅斯與中國2024年舉行聯合軍演的地點。(美國之音資料圖片)
 
@@ -2008,7 +2008,7 @@ by 美國之音
 
 *2025-03-13 17:11｜楊安*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260516114536im_%2Fhttps%3A%2Fgdb.voanews.com%2F1580a28b-4349-44d5-3423-08dd5c897904_w250_r1_s.jpg&q=75" alt="台灣總統賴清德2025年3月13日在台北就中國對台灣的滲透發表演說。 （照片來源：台灣總統府/法新社）"></div><p align="center"><em>台灣總統賴清德2025年3月13日在台北就中國對台灣的滲透發表演說。 （照片來源：台灣總統府/法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20260516114536im_%2Fhttps%3A%2Fgdb.voanews.com%2F1580a28b-4349-44d5-3423-08dd5c897904_w250_r1_s.jpg&q=75" alt="台灣總統賴清德2025年3月13日在台北就中國對台灣的滲透發表演說。 （照片來源：台灣總統府/法新社）"></div><p align="center"><em>台灣總統賴清德2025年3月13日在台北就中國對台灣的滲透發表演說。 （照片來源：台灣總統府/法新社）</em></p>
 
 面對中共對台灣軍隊日益加劇的滲透威脅，台灣總統賴清德3月13日召開國安高層會議，正式宣布恢復軍事審判制度，專責處理現役軍人涉叛亂、洩密、利敵等重大案件。同時，他也首次在官方場合明確將中國定義為“境外敵對勢力”，強調中共正透過各種手段削弱台灣國防安全，甚至在台發展武裝組織，引發廣泛關注。分析家指出，此舉不僅是對近年共諜案激增的回應，也顯示台灣政府正採取更強硬的國安策略，以反制中共的"認知戰"與"法律戰"。
 
@@ -2068,9 +2068,9 @@ by 美國之音
 ---
 ### 台灣強硬回擊中國“法律戰” 撤銷中國配偶居留嚴查藝人附和統戰言論
 
-*2025-03-13 10:34*
+*2025-03-13 10:34｜莊志偉*
 
-台北 —
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260521202214im_%2Fhttps%3A%2Fgdb.voanews.com%2F01000000-0aff-0242-c4c8-08dcc1015571_w250_r1_s.jpg&q=75" alt="支持台灣獨立的人士在台北桃園國際機場舉牌抗議台灣前總統馬英九前往中國大陸的旅行。 (2023年4月7日)"></div><p align="center"><em>支持台灣獨立的人士在台北桃園國際機場舉牌抗議台灣前總統馬英九前往中國大陸的旅行。 (2023年4月7日)</em></p>
 
 台灣政府近日接連採取強硬措施，以應對中共日益加劇的“法律戰”與“認知作戰”。 3月11日，台灣移民署宣布撤銷一名中籍配偶的居留許可，原因是該女子赴台依親後，頻繁在社群平台發布宣揚“武統台灣”的言論。此外，近期多位台灣藝人在微博上附和“中國台灣省”的論調，引發輿論風波，台灣陸委會隨即表態，將依法調查相關行為。
 
@@ -2138,13 +2138,13 @@ by 美國之音
 
 新加坡學者莊嘉穎則表示，無論台灣藝人或中國網紅，過去都認為自己可以透過低成本，在台灣賺取中國的支持，現在台灣政府因應局勢改變作法，他們若在想參與中國大外宣，恐須重新評估大幅上升的成本。
 
-陸生訪台遭指出言矮化馬英九出面說明
-
 同樣身陷爭議的，還有台灣前總統馬英九。去年11月，馬英九基金會邀請大陸大學師生團赴台參訪，結果其中一名女學生在接受美體訪問時，公開稱台灣棒球隊為“中國台北隊”，還說“希望台灣同胞能繼續一起為祖國努力”等詞彙，遭質疑矮化台灣地位。
 
 對此台灣內政部依《行政程序法》函請馬英九基金會陳述意見，星期一馬英九親自前往說明，並呼籲台灣政府“高抬貴手”，不要做出處分，以免寒蟬效應阻斷兩岸青年交流。
 
 對此台灣內政部長劉世芳則重申，會依規定辦理。
+
+標籤：中國、台灣、編輯推薦、統戰、台灣移民署、在台居留許可、中國配偶、亞亞在台灣
 
 
 ---
