@@ -1,8 +1,18 @@
-### Defence spending $1.35m a month on GLP-1 drugs used for weight loss
+### Australians advised against stockpiling food amid rise in cyber attacks
+
+*2026-12-16 23:18｜Joshua Boscaini*
+
+The federal government has resisted advising Australians to stockpile food and maintain bank accounts across separate financial institutions as cyber attacks target critical sectors.
+
+標籤：Federal Parliament、Government and Politics
+
+
+---
+### Defence spends $1.35m a month on GLP-1 drugs used for weight loss
 
 *2026-12-16 22:28｜Laura Lavelle*
 
-A source familiar with the defence medical system told the ABC around 90 per cent of prescriptions would be for weight loss and conditions associated with obesity.
+A source familiar with the defence medical system told the ABC about 90 per cent of prescriptions would be for weight loss and conditions associated with obesity.
 
 標籤：Defence Forces、Diet and Nutrition
 
@@ -235,13 +245,3 @@ An American flamingo, peregrine falcon, Australian pelican, white-bellied sea ea
 The Australian Childhood Foundation has urged parents to educate themselves about how to protect their children online.
 
 標籤：Children、Parenting、Child Abuse、Internet Culture、Crime
-
-
----
-### At Al Shaab camp, the human cost of Yemen's war is laid bare
-
-*2026-12-16 18:00｜Matthew Doran and Cherine Yazbeck*
-
-The ABC travels to the Al Shaab camp on the outskirts of Aden, where 180 displaced families face grave threats in a nation gripped by more than a decade of civil war.
-
-標籤：War、Foreign Aid、Refugees

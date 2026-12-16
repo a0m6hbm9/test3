@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-16T22:28:49+00:00</updated>
+  <updated>2026-12-16T23:18:15+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -11,16 +11,31 @@
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
   <entry>
+    <id>https://www.abc.net.au/news/2026-12-17/labor-resists-urging-citizens-to-stockpile-cyber-attacks/107509882</id>
+    <title>Australians advised against stockpiling food amid rise in cyber attacks</title>
+    <updated>2026-12-16T23:18:15+00:00</updated>
+    <author>
+      <name>Joshua Boscaini</name>
+    </author>
+    <content type="html"><![CDATA[<p>The federal government has resisted advising Australians to stockpile food and maintain bank accounts across separate financial institutions as cyber attacks target critical sectors.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-17/labor-resists-urging-citizens-to-stockpile-cyber-attacks/107509882"/>
+    <summary>The federal government has resisted advising Australians to stockpile food and maintain bank accounts across separate financial institutions as cyber attacks target critical sectors.</summary>
+    <category term="Federal Parliament"/>
+    <category term="Government and Politics"/>
+    <published>2026-12-16T23:18:15+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.abc.net.au/news/2026-12-17/defence-spending-glp1-weight-loss-drugs/107503746</id>
-    <title>Defence spending $1.35m a month on GLP-1 drugs used for weight loss</title>
+    <title>Defence spends $1.35m a month on GLP-1 drugs used for weight loss</title>
     <updated>2026-12-16T22:28:49+00:00</updated>
     <author>
       <name>Laura Lavelle</name>
     </author>
-    <content type="html"><![CDATA[<p>A source familiar with the defence medical system told the ABC around 90 per cent of prescriptions would be for weight loss and conditions associated with obesity.
+    <content type="html"><![CDATA[<p>A source familiar with the defence medical system told the ABC about 90 per cent of prescriptions would be for weight loss and conditions associated with obesity.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-17/defence-spending-glp1-weight-loss-drugs/107503746"/>
-    <summary>A source familiar with the defence medical system told the ABC around 90 per cent of prescriptions would be for weight loss and conditions associated with obesity.</summary>
+    <summary>A source familiar with the defence medical system told the ABC about 90 per cent of prescriptions would be for weight loss and conditions associated with obesity.</summary>
     <category term="Defence Forces"/>
     <category term="Diet and Nutrition"/>
     <published>2026-12-16T22:28:49+00:00</published>
@@ -367,21 +382,5 @@
     <category term="Internet Culture"/>
     <category term="Crime"/>
     <published>2026-12-16T18:05:56+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-17/yemen-humanitarian-crisis-al-shaab-camp-aden/107485946</id>
-    <title>At Al Shaab camp, the human cost of Yemen's war is laid bare</title>
-    <updated>2026-12-16T18:00:00+00:00</updated>
-    <author>
-      <name>Matthew Doran and Cherine Yazbeck</name>
-    </author>
-    <content type="html"><![CDATA[<p>The ABC travels to the Al Shaab camp on the outskirts of Aden, where 180 displaced families face grave threats in a nation gripped by more than a decade of civil war.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-17/yemen-humanitarian-crisis-al-shaab-camp-aden/107485946"/>
-    <summary>The ABC travels to the Al Shaab camp on the outskirts of Aden, where 180 displaced families face grave threats in a nation gripped by more than a decade of civil war.</summary>
-    <category term="War"/>
-    <category term="Foreign Aid"/>
-    <category term="Refugees"/>
-    <published>2026-12-16T18:00:00+00:00</published>
   </entry>
 </feed>

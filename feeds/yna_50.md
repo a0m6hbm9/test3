@@ -596,8 +596,6 @@ zhanglili456@yna.co.kr
 
 韩国安高官魏圣洛：将力推韩美安全磋商获进展
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Ftemplate%2Fck%2F20261216%2Fck_339_20261216151055_P2.jpg&q=75" alt="首尔宫阙陵庙接待游客破2000万"></div><p align="center"><em>首尔宫阙陵庙接待游客破2000万</em></p>
-
 韩联参议长人选：韩美移交战权条件已很成熟
 
 
@@ -900,8 +898,6 @@ KOSPI开盘报5105.12点，较前一交易日下跌26.12点。
 
 KOSDAQ开盘报735.38点，较前一交易日上升1.21点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Ftemplate%2Fck%2F20261216%2Fck_339_20261216151055_P2.jpg&q=75" alt="首尔宫阙陵庙接待游客破2000万"></div><p align="center"><em>首尔宫阙陵庙接待游客破2000万</em></p>
-
 
 ---
 ### 韩国央行史上首次购入350公斤国产黄金
@@ -965,8 +961,6 @@ KOSDAQ收盘报734.17点，较前一交易日上升26.29点。
 *2026-12-14 15:32｜中文新闻组*
 
 KOSPI收盘报5131.24点，较前一交易日上升66.92点。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Ftemplate%2Fck%2F20261216%2Fck_339_20261216151055_P2.jpg&q=75" alt="首尔宫阙陵庙接待游客破2000万"></div><p align="center"><em>首尔宫阙陵庙接待游客破2000万</em></p>
 
 
 ---

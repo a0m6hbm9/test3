@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.tdm.com.mo/zh-hant/news</id>
   <title>澳廣視 TDM 新聞（澳門廣播電視股份有限公司）</title>
-  <updated>2026-12-17T06:35:00+00:00</updated>
+  <updated>2026-12-17T07:18:00+00:00</updated>
   <author>
     <name>澳廣視 TDM 新聞（澳門廣播電視股份有限公司）</name>
   </author>
@@ -209,6 +209,26 @@
 </p>]]></content>
     <link href="https://www.tdm.com.mo/zh-hant/news/1272657"/>
     <published>2026-12-14T14:36:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.tdm.com.mo/zh-hant/news/1273686</id>
+    <title>以軍炮彈誤擊聯合國設施4人亡</title>
+    <updated>2026-12-17T07:18:00+00:00</updated>
+    <author>
+      <name>澳廣視 TDM（澳門廣播電視）</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ffca411f852ff6be9dd087f923a4c6d75.jpg&q=75"/>
+</p>
+<p>(澳門電台消息) 以色列國防軍表示，在敘利亞南部行動時，1枚炮彈誤擊聯合國設施，造成 4名聯合國人員死亡，包括尼泊爾籍維和人員。
+</p>
+<p>以軍週三 (16日) 表示，初步調查顯示，1個預備役炮兵單位發射的炮彈偏離預定目標，擊中聯合國哨所，調查仍會繼續。外長拉皮德已向尼泊爾外長通話，並向死者家屬致哀。
+</p>
+<p>尼泊爾政府發表聲明，形容襲擊令人髮指並譴責事件，要求聯合國及以色列查明責任人並追究責任。敘利亞過渡政府外交部亦強烈譴責以軍襲擊，指事件違反國際法，呼籲國際社會制止以方行動，要求以軍撤出所佔領的敘利亞領土。
+</p>
+<p>聯合國秘書長古特雷斯對有維和人員在襲擊身亡表示悲傷，並慰問 12名受傷的尼泊爾籍維和人員。 (歐婉姍  梁舒婷)<br/>
+</p>]]></content>
+    <link href="https://www.tdm.com.mo/zh-hant/news/1273686"/>
+    <published>2026-12-17T07:18:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1273683</id>
@@ -2047,21 +2067,5 @@
 </p>]]></content>
     <link href="https://www.tdm.com.mo/zh-hant/news/1273302"/>
     <published>2026-12-16T07:05:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.tdm.com.mo/zh-hant/news/1273296</id>
-    <title>議員促加強跨部門協作應對網安威脅</title>
-    <updated>2026-12-16T07:02:00+00:00</updated>
-    <author>
-      <name>澳廣視 TDM（澳門廣播電視）</name>
-    </author>
-    <content type="html"><![CDATA[<p>
-  <p>有議員就網絡安全威脅提出書面質詢。
-  </p>
-  <p>議員陳禮祺表示，近期鄰近地區爆發大規模個資外洩事件，亦有在澳營運的保險機構涉及資料安全事件。他促請政府說明未來如何加強跨部門協作以應對網絡安全威脅，建議推出針對人工智能新型網絡攻擊的行業合規指引，並強化與香港及大灣區相關部門的網安情報通報機制。
-  </p>
-</p>]]></content>
-    <link href="https://www.tdm.com.mo/zh-hant/news/1273296"/>
-    <published>2026-12-16T07:02:00+00:00</published>
   </entry>
 </feed>

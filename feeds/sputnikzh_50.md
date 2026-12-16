@@ -10,7 +10,7 @@
 
 消息表示：“在接受必要的心理和医疗救助后，俄军人员将被送回俄罗斯，在国防部下属医疗机构接受进一步治疗和康复。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F10%2F1074689235_0%3A156%3A1920%3A924_1920x0_80_0_0_188cfb18663aa9266aa024c584c32120.jpg.webp&q=75" alt="俄乌在白俄罗斯新古塔口岸启动第二日换俘行动 - 俄罗斯卫星通讯社, 1920, 16.12.2026"></div><p align="center"><em>俄乌在白俄罗斯新古塔口岸启动第二日换俘行动 - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F10%2F1074689235_0%3A156%3A1920%3A924_1920x0_80_0_0_a14b7085c275650b33bf69504d0b00f5.jpg&q=75" alt="俄乌在白俄罗斯新古塔口岸启动第二日换俘行动 - 俄罗斯卫星通讯社, 1920, 16.12.2026"></div><p align="center"><em>俄乌在白俄罗斯新古塔口岸启动第二日换俘行动 - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
 
 俄乌在白俄罗斯新古塔口岸启动第二日换俘行动
 

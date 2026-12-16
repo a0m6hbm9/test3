@@ -1,3 +1,11 @@
+### 東京車站兩隻山羊返工兩個月便「提早退休」 澳洲鐵路工程也請過羊？
+
+*2026-12-17 09:56*
+
+食草食到提早「退休」？東京車站兩隻山羊返工未夠兩個月就收工。原來雪梨地鐵工程都請過山羊？
+
+
+---
 ### SBS九點半新聞 (2026 年 12 月 17 日)
 
 *2026-12-17 09:32*
@@ -787,11 +795,3 @@ Practise speaking the dialogue from episode #124 Talking about accessibility - �
 *2026-12-05 17:05*
 
 Last year, Toowoomba was named an International City of Peace. Locals told SBS Examines the work of maintaining harmony and cohesion is ongoing. - Toowoomba 去年獲頒「國際和平城市」美譽。當地居民接受 SBS Examines 訪問時表示，維繫社區和諧與凝聚力，需要持之以恆的努力。 #sbsaudiopodcast #SBSExamines - #sbsaudiopodcast #cantonese #sbscantonese #SBSExamines
-
-
----
-### 【瀛寰搜奇】耗資逾四億英鎊改建 看盡倫敦百態博物館重開
-
-*2026-12-05 15:00*
-
-Museum of London 適逢五十周年慶祝，改名為 London Museum 外，亦搬到新地址，甚至 24 小時營業及推出「夜遊」活動。 #sbsaudiopodcast #sbscantonese #cantonese

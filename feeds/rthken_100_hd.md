@@ -1,3 +1,43 @@
+### Trump 'open to AI safeguards' if China agrees
+
+*2026-12-17 07:12*
+
+added by RTHK
+
+Trump 'open to AI safeguards' if China agrees
+
+2026-12-17 HKT 07:12
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881835_1_20261217071252.jpg&q=75" alt='Donald Trump said he would be "open" to imposing safeguards on AI if Beijing does the same, and said Washington would "love to" sell less advanced chips to China. File photo: Reuters'></div>
+
+Donald Trump said he would be "open" to imposing safeguards on AI if Beijing does the same, and said Washington would "love to" sell less advanced chips to China. File photo: Reuters
+
+US President Donald Trump told Reuters on Wednesday he was open to imposing safeguards on AI models if President Xi Jinping agreed to do the same, but gave no indication whether the world's two largest economies were any closer to extending a trade truce before its January 10 expiry. Trump and his fellow Republicans in Congress have repeatedly rejected calls for new AI regulations, arguing that restrictions on the technology's development would put American companies at a disadvantage against Chinese rivals. "My feeling is that if he does them, I want to do them, and it's possible that we do them together, which a lot of people like a lot," Trump said about Xi. Trump spoke to Reuters after meeting Xi in Florida late on Tuesday, following the G20 summit. Trump rejected international oversight of AI at the summit, even as China and European leaders pressed for broader cooperation to regulate the rapidly advancing technology. Asked about cooperation on chips, Trump signalled a willingness to allow sales of less advanced US technology to China. "The non-elite chips – we would love to do that," Trump said. Advanced AI chips are central to the technological race between the US and China, with both countries relying on them to develop increasingly powerful AI systems. Washington has sought for years to limit China's access to the chips, partly over concerns they could be used to develop more sophisticated weapons. US Commerce Secretary Howard Lutnick is expected to face questions from senators on Thursday about how the chips still reached China. The Trump administration said last month it would further restrict China's access to advanced AI chips made by companies such as Nvidia. The Xinhua news agency reported that the two countries had agreed to cooperate on chips for mutual benefit. Trump said they also discussed trade but gave no details, leaving unclear whether they had made progress toward extending their trade truce before its January 10 expiry. Trump also said the two men had discussed the case of Nvidia founder Jensen Huang, who has acknowledged he had an affair with Alice Huang, a former executive of Singaporean cloud firm Megaspeed. US officials have accused her of having links to Chinese intelligence, an allegation Beijing denies. Nvidia is the world's leading maker of advanced AI chips and a key supplier for advanced AI developers. Jensen Huang stepped down on November 12, following reports about his affair with Alice Huang, sending the company's shares lower. "They felt it was too bad. President Xi has a lot of respect for Jensen," Trump said. The president urged the company's board to reinstate him, and Huang returned to his post on November 23. (Reuters)
+
+Edited by Cecil Wong
+
+
+---
+### 'G20 lays solid foundation for China-US ties'
+
+*2026-12-17 07:02｜Cecil Wong*
+
+added by RTHK
+
+'G20 lays solid foundation for China-US ties'
+
+2026-12-17 HKT 07:02
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881834_1_20261217070220.jpg&q=75" alt="Foreign Minister Wang Yi said the G20 summit had sent a positive signal that Sino-US ties will remain stable, bringing confidence and hope to a turbulent world. Photo: Reuters"></div>
+
+Foreign Minister Wang Yi said the G20 summit had sent a positive signal that Sino-US ties will remain stable, bringing confidence and hope to a turbulent world. Photo: Reuters
+
+Foreign Minister Wang Yi on Wednesday said the G20 Summit in Miami has laid a solid foundation for the development of China-US relations in the coming year, as he briefed reporters on the conclusion of President Xi Jinping’s second visit to the United States this year. A Xinhua News Agency report cited Wang as saying that the leaders’ gathering had sent a positive signal that Sino-US ties would maintain overall stability, and had brought greater confidence and hope to a turbulent world. During his stay in Miami, Xi held his fourth meeting of the year with his US counterpart Donald Trump. This year marked a historic and landmark year in China-US relations, Wang said, noting that the two leaders agreed on a new vision of building a constructive relationship of strategic stability. Trump hosted the only bilateral dinner during the summit for Xi, where the two heads of state had in-depth exchanges of views on issues of common concern and reached new consensus on cooperation, Wang said. Noting that Xi urged China and the United States to remain committed to their constructive relationship of strategic stability, Wang said both sides agreed to maintain economic and trade consultations and expand the list of areas for mutually beneficial cooperation, including in the chip sector. Wang also summed up the series of new initiatives and proposals Xi had put forward in response to the concerns of the international community. On promoting global growth, Xi stressed the need to build a robust and resilient foundation, foster an open and inclusive environment, and expand cooperative and win-win pathways for global growth, Wang said. Xi noted that protectionism cannot protect or nurture new industries or new jobs, and that the development blueprints of different countries can be aligned and compatible with each other, Wang said. Stressing that energy is the lifeblood of economic development, Wang highlighted the four proposals put forward by Xi at the summit on enhancing energy accessibility, safeguarding energy security, advancing energy transition and promoting minerals cooperation. These proposals are of great significance to restoring stability in energy markets and ensuring global energy security, Wang said. Xi noted that China is ready to work with all parties to keep strengthening global energy cooperation and build a clean and beautiful world, Wang added. Over the past decade, innovation has become a major driver of global economic growth, Wang said. However, the rapid development of emerging technologies such as artificial intelligence has also brought challenges, including digital and AI divides and security risks, he said. Xi pointed out that it is a responsibility of all parties to steer innovation in a direction that benefits all humanity, Wang said. (Reporting by Xinhua)
+
+Edited by Cecil Wong
+
+
+---
 ### Israeli strike kills four UN peacekeepers in Syria
 
 *2026-12-17 06:39*
@@ -1957,39 +1997,3 @@ More space missions for HKers in future: tech chief
 Sun Dong says Lai Ka-ying is currently undergoing quarantine medical checks and health recovery. File photo: RTHK
 
 Technology minister Sun Dong on Sunday said more astronauts from the two SARs could have the opportunity to join the nation's space missions, as the aerospace industry advances and strengthens international cooperation. Sun's comments came after Hong Kong astronaut Lai Ka-ying completed her mission on the nation's Tiangong space station in late November. Speaking on a television programme, Sun said that Lai is currently undergoing quarantine medical checks and health recovery. He noted that authorities are maintaining close contact with the mainland, and did not rule out the possibility of Lai returning to Hong Kong next year. "I believe that in the future, as our nation's space programme continues to advance – especially as it becomes more open and places greater emphasis on international cooperation – there will definitely be opportunities for the nation to select astronauts from the Hong Kong and Macau regions again," he said. "I also hope that many of our young people in Hong Kong will get ready to join our nation's space industry in the future." Meanwhile, Sun pointed out on his online blog that two pilot production lines had successfully launched at the Hong Kong Microelectronics Research and Development Institute over the past week. He said the institute's pilot lines are expected to handle over 50 project trial production requests annually, covering research and development, small-scale trials, pilot runs, and low-volume production. Sun also said that prior to the launch of the pilot lines, the institute had already secured industry cooperation agreements worth tens of millions of dollars, demonstrating market demand for pilot services. He said that the launch of the pilot lines will enable a new collaborative model that leverages Hong Kong’s alignment with international markets and standards alongside the Greater Bay Area's comprehensive supply chain. The minister said this would allow the two regions to achieve coordinated development in the semiconductor sector.
-
-
----
-### President Xi Jinping leaves for G20 summit in Miami
-
-*2026-12-13 16:18｜Aaron Tam*
-
-added by RTHK
-
-President Xi Jinping leaves for G20 summit in Miami
-
-2026-12-13 HKT 16:18
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881354_1_20261213161821.jpg&q=75" alt="Xi Jinping will be meeting Donald Trump for a fourth time this year in Miami. File photo: Reuters"></div>
-
-Xi Jinping will be meeting Donald Trump for a fourth time this year in Miami. File photo: Reuters
-
-President Xi Jinping left Beijing on Sunday to attend the G20 summit in Miami and meet his US counterpart Donald Trump. It would be the fourth meeting in 2026 between the leaders of the world's two biggest economies. Xi's entourage includes Cai Qi, a member of the Standing Committee of the Political Bureau of the Communist Party of China Central Committee, Foreign Minister Wang Yi, and Vice Premier He Lifeng. The two leaders will have dinner together on Tuesday night. In an editorial published soon after Xi took off from the capital, Xinhua News Agency wrote that the upcoming Miami summit provides the leaders with a precious opportunity to reinvigorate the spirit of solidarity and cooperation. Trump, meanwhile, has said that Russian president Vladimir Putin would join the G20 summit via video link. "President Putin will be working, will be going through Zoom," Trump said. (Xinhua/AFP)
-
-
----
-### FS vows financial support for blueprint policies
-
-*2026-12-13 15:32*
-
-added by RTHK
-
-FS vows financial support for blueprint policies
-
-2026-12-13 HKT 15:32
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881349_1_20261213150522.jpg&q=75" alt="Paul Chan says Hong Kong must manage its finances prudently. Photo courtesy of Paul Chan’s blog"></div>
-
-Paul Chan says Hong Kong must manage its finances prudently. Photo courtesy of Paul Chan’s blog
-
-Financial Secretary Paul Chan on Sunday said the public consultation for the 2027-28 Budget has started. Writing in his weekly blog, Chan said the government would make sure that policies set out in the city's first five-year plan and the Policy Address are matched with corresponding financial resources. The Budget, to be delivered on February 24, would invest in infrastructure and industries to boost long-term competitiveness, while also addressing livelihood needs such as healthcare, education and social services, he said. Chan said technological change was driving industrial transformation, changing every aspect of life. The government would think about how to use public resources precisely and promote technological innovation to facilitate people’s daily lives and create better job opportunities, he said. The finance chief said the national 15th Five-Year Plan and the city’s five-year blueprint had offered important guidance to the preparation of the Budget. The Central Economic Work Conference held in Beijing earlier had also provided the city with the latest national-level development direction of boosting domestic demand and employment, which is of great significance to the SAR’s high-quality development, he added. Chan noted that Hong Kong’s economy had expanded by 5.1 percent year-on-year in the first three quarters, and growth for the year as a whole is expected to be the fastest in five years. However, he said the pace and extent of growth vary across sectors, with some industries facing rising costs and keener competition. He added that the rapid growth of AI had also brought new opportunities as well as challenges to the job market. Against this backdrop, authorities should consider how to assist various sectors in transforming and seizing business opportunities, enabling more small and medium-sized enterprises to make good use of AI and digital tools, and strengthening support for the working population, Chan said. He went on to say that Hong Kong must manage its finances prudently given a complex and volatile external environment.
