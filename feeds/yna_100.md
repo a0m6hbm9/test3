@@ -216,7 +216,7 @@ lizhengyun@yna.co.kr
 
 韩联社首尔12月16日电 韩国国家遗产厅宫陵遗址本部16日表示，截至前一天，今年以来参观景福宫、德寿宫、昌德宫、昌庆宫四大宫殿，以及宗庙和朝鲜王陵的游客累计超过2000万人次。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F16%2FPYH2026121610850001300_P4.jpg&q=75" alt="12月16日，游客游览景福宫。 韩联社"></div><p align="center"><em>12月16日，游客游览景福宫。 韩联社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F16%2FPYH2026121610850001300_P4.jpg&q=1" alt="12月16日，游客游览景福宫。 韩联社"></div><p align="center"><em>12月16日，游客游览景福宫。 韩联社</em></p>
 
 这是古宫和王陵遗址开放以来，年度访客规模首次超过2000万。去年该规模为1781万人次，鉴于即将到来的寒假和圣诞季，访客人数有望继续增加，年度参观人数将进一步刷新纪录。国家遗产厅当天在景福宫举行纪念活动，向游客们赠送了融入韩国传统文化元素的笔、徽章、钥匙扣等礼品。
 
@@ -466,7 +466,7 @@ lizhengyun@yna.co.kr
 
 魏圣洛表示，韩美两国领导人将以此前积累的合作成果为基础，推动韩美同盟朝着更加坚实、互惠的方向发展，同时讨论如何在经济、安全等各领域进一步取得两国民众能够切实感受到的实际成果。双方还将就维护韩半岛和平稳定的合作方案交换意见。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F19%2FPYH2026111910560001300_P4.jpg&q=75" alt="资料图片：李在明（右）和特朗普 韩联社"></div><p align="center"><em>资料图片：李在明（右）和特朗普 韩联社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F19%2FPYH2026111910560001300_P4.jpg&q=1" alt="资料图片：李在明（右）和特朗普 韩联社"></div><p align="center"><em>资料图片：李在明（右）和特朗普 韩联社</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F16%2FMYH20261216010900038_P1.jpg&q=75" alt="韩美防长在美举行会谈 强调推动同盟现代化"></div>
 
@@ -480,7 +480,7 @@ lizhengyun@yna.co.kr
 
 *2026-12-16 09:47｜边龙珠*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F19%2FPYH2026111910560001300_P4.jpg&q=75" alt="资料图片：李在明（右）和特朗普 韩联社"></div><p align="center"><em>资料图片：李在明（右）和特朗普 韩联社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F19%2FPYH2026111910560001300_P4.jpg&q=1" alt="资料图片：李在明（右）和特朗普 韩联社"></div><p align="center"><em>资料图片：李在明（右）和特朗普 韩联社</em></p>
 
 快讯：李在明19日将在迈阿密与特朗普举行会谈
 

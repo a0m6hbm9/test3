@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-16T21:00:34+00:00</updated>
+  <updated>2026-12-16T21:08:44+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -11,15 +11,35 @@
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
   <entry>
-    <id>https://www.abc.net.au/news/2026-12-17/ballarat-and-south-west-victoria-local-news-briefing/107509708</id>
-    <title>Ballarat and South West Victoria local news briefing</title>
-    <updated>2026-12-16T21:00:34+00:00</updated>
-    <content type="html"><![CDATA[<p>Here's what's making news in the Ballarat and South West Victoria regions today.
+    <id>https://www.abc.net.au/news/2026-12-17/regional-sa-teens-score-perfect-atars/107507090</id>
+    <title>Country boy with perfect ATAR says 'you don't need boarding school'</title>
+    <updated>2026-12-16T21:08:44+00:00</updated>
+    <author>
+      <name>George Yankovich</name>
+    </author>
+    <content type="html"><![CDATA[<p>Teens from regional SA who pulled off unbeatable year 12 scores offer inspiring words to other country students wanting to pursue higher education.
 </p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-17/ballarat-and-south-west-victoria-local-news-briefing/107509708"/>
-    <summary>Here's what's making news in the Ballarat and South West Victoria regions today.</summary>
-    <category term="Regional Communities"/>
-    <published>2026-12-16T21:00:34+00:00</published>
+    <link href="https://www.abc.net.au/news/2026-12-17/regional-sa-teens-score-perfect-atars/107507090"/>
+    <summary>Teens from regional SA who pulled off unbeatable year 12 scores offer inspiring words to other country students wanting to pursue higher education.</summary>
+    <category term="Education"/>
+    <category term="Secondary Education"/>
+    <category term="Mathematics Education"/>
+    <category term="Educational Institutions"/>
+    <category term="Universities"/>
+    <published>2026-12-16T21:08:44+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-17/woman-sinks-into-soft-sand-port-geographe-wa/107508082</id>
+    <title>Woman rescued from quicksand during beach walk</title>
+    <updated>2026-12-16T21:07:01+00:00</updated>
+    <content type="html"><![CDATA[<p>Yvonne Barron, 83, was walking her dog along the beach in Busselton when the sand gave way beneath her.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-17/woman-sinks-into-soft-sand-port-geographe-wa/107508082"/>
+    <summary>Yvonne Barron, 83, was walking her dog along the beach in Busselton when the sand gave way beneath her.</summary>
+    <category term="Disasters and Hazards"/>
+    <category term="Environmental Management"/>
+    <category term="Local Government"/>
+    <published>2026-12-16T21:07:01+00:00</published>
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-17/surfing-pipe-masters-molly-picklum-carissa-moore/107509830</id>
@@ -40,10 +60,10 @@
     <author>
       <name>Emilia Terzon</name>
     </author>
-    <content type="html"><![CDATA[<p>Woolworths CFO Amanda Bardwell briefed 8,000 staff internally on Wednesday afternoon, saying the situation remained "live and dynamic".
+    <content type="html"><![CDATA[<p>Woolworths CEO Amanda Bardwell briefed 8,000 staff internally on Wednesday afternoon, saying the situation remained "live and dynamic".
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-17/woolworths-staff-briefed-by-boss-over-cyber-attack/107509074"/>
-    <summary>Woolworths CFO Amanda Bardwell briefed 8,000 staff internally on Wednesday afternoon, saying the situation remained "live and dynamic".</summary>
+    <summary>Woolworths CEO Amanda Bardwell briefed 8,000 staff internally on Wednesday afternoon, saying the situation remained "live and dynamic".</summary>
     <category term="Cyber Crime"/>
     <category term="Cyber Security"/>
     <category term="Supermarkets"/>
@@ -228,21 +248,6 @@
     <published>2026-12-16T18:30:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.abc.net.au/news/2026-12-17/avengers-doomsday-review-robert-downey-jr/107505956</id>
-    <title>Can you have too many superheroes? Marvel tests the theory with Doomsday</title>
-    <updated>2026-12-16T18:30:00+00:00</updated>
-    <author>
-      <name>Stephen A Russell</name>
-    </author>
-    <content type="html"><![CDATA[<p>As the Russo brothers look to top Endgame, Doomsday proves to be less epic than promised.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-17/avengers-doomsday-review-robert-downey-jr/107505956"/>
-    <summary>As the Russo brothers look to top Endgame, Doomsday proves to be less epic than promised.</summary>
-    <category term="Movies"/>
-    <category term="Arts, Culture and Entertainment"/>
-    <published>2026-12-16T18:30:00+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.abc.net.au/news/2026-12-17/thrifty-and-green-christmas-ideas/107470082</id>
     <title>From gifting to decorations, here's how I keep Christmas cheap and cheerful</title>
     <updated>2026-12-16T18:30:00+00:00</updated>
@@ -254,6 +259,21 @@
     <link href="https://www.abc.net.au/news/2026-12-17/thrifty-and-green-christmas-ideas/107470082"/>
     <summary>To keep enjoying the silly season, I've had to tweak the traditions. Here are my favourite sustainable Christmas swaps.</summary>
     <category term="Sustainable Living"/>
+    <published>2026-12-16T18:30:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-17/avengers-doomsday-review-robert-downey-jr/107505956</id>
+    <title>Robert Downey Jr's return to the MCU is an exasperating mess</title>
+    <updated>2026-12-16T18:30:00+00:00</updated>
+    <author>
+      <name>Stephen A Russell</name>
+    </author>
+    <content type="html"><![CDATA[<p>As the Russo brothers look to top Endgame, Doomsday proves to be less epic than promised.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-17/avengers-doomsday-review-robert-downey-jr/107505956"/>
+    <summary>As the Russo brothers look to top Endgame, Doomsday proves to be less epic than promised.</summary>
+    <category term="Movies"/>
+    <category term="Arts, Culture and Entertainment"/>
     <published>2026-12-16T18:30:00+00:00</published>
   </entry>
   <entry>
@@ -351,20 +371,6 @@
     <summary>If a single issue — and individual — dominated the G20 meeting in Miami this week, it was the war in Ukraine and Russian President Vladimir Putin.</summary>
     <category term="World Politics"/>
     <category term="War"/>
-    <published>2026-12-16T18:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-17/voting-one-nation-whatsapp-group-uncovered/107489488</id>
-    <title>'Need to control the narrative': The secret pro-One Nation chat</title>
-    <updated>2026-12-16T18:00:00+00:00</updated>
-    <author>
-      <name>Lucy Carter, Ruby Jones, Maddison Connaughton, and Eden Gillespie</name>
-    </author>
-    <content type="html"><![CDATA[<p>Right-wing influencers, political volunteers, supporters and One Nation coordinators joined a WhatsApp group with one purpose: to get One Nation elected. Then "the purge" happened.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-17/voting-one-nation-whatsapp-group-uncovered/107489488"/>
-    <summary>Right-wing influencers, political volunteers, supporters and One Nation coordinators joined a WhatsApp group with one purpose: to get One Nation elected. Then "the purge" happened.</summary>
-    <category term="One Nation"/>
     <published>2026-12-16T18:00:00+00:00</published>
   </entry>
   <entry>

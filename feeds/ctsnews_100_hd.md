@@ -34,8 +34,6 @@
 
 台積電德州建廠拍板！ 砸226億美元擴大海外布局
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/xlRhmDPQaCU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611173102236.jpg&q=1"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112740.jpg&q=75"></div>
@@ -63,8 +61,6 @@
 以色列外交部長拉皮德說：「新政府裡有哪位部長說可以餓死平民，他就會被解職，哪位部長說能對平民丟原子彈，他就會被解職，任何人都不需要也不該，為西岸的猶太恐怖主義辯護。」
 
 國內的分裂一時難以彌合，以色列新政府希望與納坦雅胡和極右派切割，還要改善國外的觀感，但以色列軍隊仍持續空襲加薩，造成平民嚴重傷亡，恐怕難以讓國際社會信服。
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/xlRhmDPQaCU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612113110837.jpg"></div>
 
@@ -96,8 +92,6 @@
 
 美國總統川普說：「過去峰會，總致力推動氣候極端主義，以及反成長議程，而這些只會摧毀你們的國家。」撇除新華社單方面發布的川習會內容，彭博社引述知情人士透露，兩人確實討論到，稀土農產品採購和晶片問題，並計畫成立一個，管理雙邊貿易的理事會，希望為延長貿易休兵預作準備。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/xlRhmDPQaCU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611193102817.jpg&q=1"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202609/202609263083141.jpg"></div>
@@ -127,8 +121,6 @@
 今年輪到北市府舉辦雙城論壇，不僅林奕華致詞提到，和平沒有輸家，戰爭沒有贏家，蔣萬安致詞也提到和平，台北市長蔣萬安說：「和平才能追求美好，在當下，兩岸飛機船艦的呼嘯與對峙愈少，雙城和平對話的共好與美好，就會愈多。」
 
 中共國台辦發言人陳斌華說：「我對蔣先生的講話，不做評論，要和平，要發展，要交流，要合作，是兩岸同胞的共同願望。」特別用蔣先生回應蔣市長，畢竟是敏感的兩岸話題，國台辦的用詞頗耐人尋味。
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/xlRhmDPQaCU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F4a%2F70%2Fd9%2F75%2F4a70d97561a700ed8105ce52e5128070.webp&q=75"></div>
 
@@ -212,8 +204,6 @@
 
 沈伯洋指出，他會公開告訴大家用途、用多少，並一一列舉給大家，在還沒修法之前，自己就用修法最高標準，告訴大家要怎麼這筆錢用在「善」、對社會有利的事情上。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/xlRhmDPQaCU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F1b%2F9c%2F89%2Fd1%2F1b9c89d140c1005f5d149e9b3fef2237.webp&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fb8%2F98%2F95%2F6b%2Fb898956bf6a216fe76378300b562541a.webp&q=75"></div>
@@ -243,8 +233,6 @@
 而高雄六合夜市龜物品店，裡面就養了大大小小數十隻陸龜，品種都不同，但其實這都是別人棄養的陸龜。龜物品店業者說：「生病的烏龜，客人帶來，直接就會跟你講說他不養了，不想要治療牠了。」
 
 陸龜價格有高有低，後續的飼養空間，飲食和醫療照護，也都是一筆不小的開銷，業者也提醒飼養前一定要做好功課，不要一時喜歡就帶回家，最後又隨意棄養，讓牠們無家可歸。
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/xlRhmDPQaCU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611243104669.jpg&q=75"></div>
 
@@ -335,8 +323,6 @@
 國票證券【年末送暖‧在地共好】公益活動不僅是物資的募集與捐贈，更發揮據點遍布全台的優勢，建立企業與在地公益機構之間的連結。各分公司長期服務地方客戶，對所在地區的需求具有一定的熟悉度，透過主動接觸社福機構、了解服務對象的實際狀況，讓資源能夠更精準地投入需求，也鼓勵第一線同仁走出日常金融服務場域，從參與公益的過程中認識地方、關懷在地各個角落，讓國票證券各地分公司不僅只是提供金融服務的據點，更成為國票證券連結在地關懷的重要力量，同時，也讓員工成為實際推動公益的重要社會參與者。
 
 未來，國票證券將持續結合企業與各分公司的在地資源，深化對不同族群的關懷與支持，讓「全台愛心列車」不只傳遞年末的溫暖，更逐步累積企業與地區之間互助的關係，實踐國票證券與在地共好的永續價值！
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/xlRhmDPQaCU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Ff2%2Ff1%2Ffa%2F30%2Ff2f1fa3052b73872565b0b42ee26e293.webp&q=75"></div>
 
@@ -548,8 +534,6 @@
 
 主辦單位設置了18個永續展區，要寓教於樂，傳達環境永續、愛護自然生態的理念，現場還有親子設施可以讓家長和小朋友一起同樂，希望能讓大小朋友，在探索萬物同時，一起為環境永續盡一份心力。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/xlRhmDPQaCU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202602%2F20260228-1266964.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612163112747.jpg&q=75"></div>
@@ -625,8 +609,6 @@
 不只台灣女孩，還有台灣男孩，像是BTS師弟團CORTIS，CORTIS成員趙雨凡說：「準備好了嗎。」，成員中的趙雨凡，以及&TEAM成員王奕翔，都是來自台灣新北，還有一個團體，讓粉絲等好久，今(5)日下午約4點半，終於走進機場入境大廳，有24個人的大型團tripleS，成員中的許念慈，則是台灣台北人，5位台灣囡仔，這次都隨團回家鄉演出。
 
 只是tripleS有兩名成員，疑似因為護照問題，無法如期抵達，臨時取消今日的登台，粉絲說：「主辦單位跟相關售票單位應該要有一些補償的措施，不然對歌迷來說，真的是還滿傷心的，如果可以退的話，可能會退啦。」，粉絲難免失望，還有人喊退票，不過大部分的還是期待，她們第二場的精彩表演。
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/xlRhmDPQaCU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F78%2F1f%2F58%2F5c%2F781f585ce3351b3e886ae8e4ac097362.webp&q=75"></div>
 

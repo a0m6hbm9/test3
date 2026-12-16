@@ -146,30 +146,6 @@
 
 
 ---
-### Sharbini dilantik Pengerusi PETROS berkuat kuasa 1 Disember
-
-*2026-12-16 02:19｜Saibi Gi*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-16T101333.243.png&q=75"></div>
-
-KUCHING, 16 Dis: Bekas Ketua Pegawai Eksekutif Kumpulan Sarawak Energy Berhad, Datuk Sharbini Suhaili dilantik sebagai Pengerusi Lembaga Pengarah Petroleum Sarawak Berhad (PETROS), berkuat kuasa 1 Disember 2026.
-
-PETROS memaklumkan Sharbini mempunyai pengalaman luas dalam kepimpinan sektor tenaga, termasuk memainkan peranan penting dalam membentuk landskap tenaga Sarawak serta menyokong aspirasi negeri dalam sektor berkenaan ketika menerajui Sarawak Energy.
-
-“Sebelum ini, beliau memegang pelbagai jawatan kanan di Shell dan PETRONAS, sekali gus memperoleh pengalaman berharga dalam industri minyak dan gas di peringkat nasional serta antarabangsa.
-
-“Sebagai ahli Lembaga Pengarah PETROS sejak penubuhannya pada 2017, beliau turut menyumbang kepada hala tuju strategik dan pembangunan syarikat sepanjang tempoh berkenaan,” menurut PETROS dalam kenyataan hari ini.
-
-PETROS berkata, pengalaman dalam industri serta pengetahuan mendalam Sharbini mengenai syarikat itu akan memainkan peranan penting dalam menerajui fasa pertumbuhan seterusnya, sekali gus memberikan nilai tambah kepada Sarawak.
-
-Dalam pada itu, PETROS turut merakamkan penghargaan kepada bekas Pengerusi PETROS, Tan Sri Datuk Amar Dr Hamid Bugo atas kepimpinan dan sumbangan besarnya kepada pembangunan syarikat berkenaan.
-
-Menurut kenyataan itu, di bawah kepimpinan Hamid, PETROS berkembang menjadi antara pemain utama industri minyak dan gas di Malaysia, selain berperanan sebagai pemacu pertumbuhan ekonomi serta pembangunan sektor tenaga dan perindustrian Sarawak.
-
-“Berlandaskan pencapaian ini, PETROS kekal komited dalam melaksanakan mandatnya, memperkukuh peranan dalam keseluruhan rantaian nilai tenaga serta menyumbang kepada pembangunan ekonomi jangka panjang Sarawak,” menurut kenyataan itu.
-
-
----
 ### 匿名专页涉嫌恶意诽谤 叶耀星报警捍卫名誉
 
 *2026-12-16 08:43｜Siaw Yan*
@@ -191,6 +167,30 @@ Menurut kenyataan itu, di bawah kepimpinan Hamid, PETROS berkembang menjadi anta
 此外，叶耀星指出，第13届砂选举已经落幕，人民也已赋予代议士明确的服务委托，如今应放下政治攻击，专注于接下来的工作。
 
 他强调，其首要任务始终是推动哥打圣淘沙区的发展、改善民众福祉，以及促进砂持续进步。
+
+
+---
+### Sharbini dilantik Pengerusi PETROS berkuat kuasa 1 Disember
+
+*2026-12-16 02:19｜Saibi Gi*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-16T101333.243.png&q=75"></div>
+
+KUCHING, 16 Dis: Bekas Ketua Pegawai Eksekutif Kumpulan Sarawak Energy Berhad, Datuk Sharbini Suhaili dilantik sebagai Pengerusi Lembaga Pengarah Petroleum Sarawak Berhad (PETROS), berkuat kuasa 1 Disember 2026.
+
+PETROS memaklumkan Sharbini mempunyai pengalaman luas dalam kepimpinan sektor tenaga, termasuk memainkan peranan penting dalam membentuk landskap tenaga Sarawak serta menyokong aspirasi negeri dalam sektor berkenaan ketika menerajui Sarawak Energy.
+
+“Sebelum ini, beliau memegang pelbagai jawatan kanan di Shell dan PETRONAS, sekali gus memperoleh pengalaman berharga dalam industri minyak dan gas di peringkat nasional serta antarabangsa.
+
+“Sebagai ahli Lembaga Pengarah PETROS sejak penubuhannya pada 2017, beliau turut menyumbang kepada hala tuju strategik dan pembangunan syarikat sepanjang tempoh berkenaan,” menurut PETROS dalam kenyataan hari ini.
+
+PETROS berkata, pengalaman dalam industri serta pengetahuan mendalam Sharbini mengenai syarikat itu akan memainkan peranan penting dalam menerajui fasa pertumbuhan seterusnya, sekali gus memberikan nilai tambah kepada Sarawak.
+
+Dalam pada itu, PETROS turut merakamkan penghargaan kepada bekas Pengerusi PETROS, Tan Sri Datuk Amar Dr Hamid Bugo atas kepimpinan dan sumbangan besarnya kepada pembangunan syarikat berkenaan.
+
+Menurut kenyataan itu, di bawah kepimpinan Hamid, PETROS berkembang menjadi antara pemain utama industri minyak dan gas di Malaysia, selain berperanan sebagai pemacu pertumbuhan ekonomi serta pembangunan sektor tenaga dan perindustrian Sarawak.
+
+“Berlandaskan pencapaian ini, PETROS kekal komited dalam melaksanakan mandatnya, memperkukuh peranan dalam keseluruhan rantaian nilai tenaga serta menyumbang kepada pembangunan ekonomi jangka panjang Sarawak,” menurut kenyataan itu.
 
 
 ---
@@ -216,6 +216,38 @@ Pemeriksaan berkala terhadap komponen motosikal termasuk rantai, tayar, brek dan
 
 
 ---
+### Sembilu 2.0 Live In Concert himpunkan semula Awie, Ziana Zain dan Erra Fazira
+
+*2026-12-16 09:57｜Ali Toupan Rajalee*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2Fsembilu-waternmark-.png&q=75"></div>
+
+KUALA LUMPUR, 16 Dis: Konsert Sembilu 2.0 The Last Reunion Live in Concert bakal mencetuskan semula magis era 90-an apabila menyatukan tiga figura ikonik industri seni tanah air iaitu Datuk Awie, Datuk Ziana Zain dan Erra Fazira di atas satu pentas pada 15 Januari 2027.
+
+Menerusi edisi terbaharu itu, ketiga-tiga penghibur berkenaan bukan sekadar mahu mengimbau nostalgia fenomena Sembilu, malah menjanjikan nafas segar bagi memastikan persembahan mereka meninggalkan pengalaman berbeza kepada peminat.
+
+Awie berkata, pihaknya bersama pasukan produksi dan penganjur sudah merangka konsep persembahan baharu termasuk susunan repertoire lagu yang mampu menyuntik nilai tambah kepada konsert berkenaan.
+
+“Kalau kita dihadapkan dengan lagu-lagu yang sama sahaja, orang akan cakap ini copy yang dulu. Kita tak nak ada copy paste. Kita nak sesuatu yang lain dan persembahan yang sedikit kelainan daripada yang lepas.
+
+“Yang pastinya kita mahukan yang terbaik. Insya-Allah kita tiga orang dapat memikirkan sesuatu untuk Sembilu 2.0 ini,” katanya.
+
+Menurutnya, aspek teknikal merangkumi sistem bunyi, susun atur pentas serta dinamik peranan setiap penyanyi turut diperhalusi demi mencipta kejutan lebih besar berbanding edisi terdahulu.
+
+Sementara itu, Erra mengharapkan aura dan sorakan padu penonton seperti edisi pertama dapat diulangi kerana tindak balas peminat menjadi nadi utama mereka ketika beraksi di pentas.
+
+“Saya mengharapkan vibe yang lebih best lagi daripada penonton not just from us, sebab kita of course kita nak buat yang terbaik. Tapi vibe daripada penonton sendiri, kerana energy kami datang daripada penonton,” katanya.
+
+Dalam pada itu, Erra tidak menafikan berasa gementar apabila perlu berkongsi pentas bersama dua pemilik vokal bertenaga, namun menyifatkan peluang tersebut sebagai pembakar semangat untuk mempamerkan sisi terbaik dirinya.
+
+Ziana pula berharap kehangatan sambutan terhadap Sembilu 2.0 mampu menyamai edisi sulung, apatah lagi penganjur menyifatkan konsert itu sebagai detik pertemuan terakhir gabungan trio berkenaan di bawah jenama Sembilu.
+
+“Penerimaan peminat untuk 1.0 itu sangat memberangsangkan. Jadi, kita harap the same vibe juga yang datang, the same sokongan yang datang sebab ini merupakan yang terakhir 2.0 Sembilu, akan datang kita tak tahu lagi,” katanya.
+
+Konsert anjuran TJTM Entertainment yang sebelum ini dijadualkan berlangsung di Stadium Merdeka kini beralih lokasi ke Unifi Arena, Bukit Jalil, Kuala Lumpur, pada jam 8.30 malam. -TVS
+
+
+---
 ### FAM teliti insiden di Kuching selepas Kongres ke-62
 
 *2026-12-15 23:08｜Bernama*
@@ -231,32 +263,6 @@ Untuk rekod, Mesyuarat Jawatankuasa Eksekutif FAM Keenam bagi baki Penggal 2025�
 Sehubungan dengan itu, notis mesyuarat telah dikeluarkan pada Rabu, 30 Sept tahun ini, iaitu 90 hari sebelum Kongres Tahunan FAM Ke-62 yang dijadualkan berlangsung pada 29 Dis ini.
 
 Justeru, sebaik sahaja pelantikan barisan ahli baharu Jawatankuasa Tatatertib FAM mendapat kelulusan kongres, jawatankuasa berkenaan akan mengadakan mesyuarat dalam kadar segera bagi meneliti laporan serta membincangkan insiden kekecohan yang berlaku di Kuching.-TVS
-
-
----
-### 空军涉运毒案再揭内幕 警锁定沙巴2疑似主脑
-
-*2026-12-16 04:18｜Jeeridyne*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FIMG_4254.jpg&q=75"></div>
-
-（雅加达16日讯）利用大马皇家空军资产走私毒品案再有新进展！大马皇家警察已锁定另两名身在沙巴的疑似幕后主脑，并发现涉案贩毒集团与印尼加里曼丹贩毒网络有所关联。
-
-武吉阿曼毒品罪案调查部总监拿督胡仙奥玛指出，警方调查发现，德维乌丁并非这起案件唯一疑似幕后主脑，另有两名身在沙巴的人士，涉嫌参与操控有关贩毒活动。
-
-他证实，在沙巴活动的贩毒集团，与印尼北加里曼丹的贩毒网络有所关联。警方相信，流入加里曼丹的毒品是来自沙巴贩毒集团。
-
-胡仙奥玛说，警方目前正与印尼警方加强情报交流，以进一步查明跨境贩毒网络运作模式，以及各涉案人员之间的联系与分工。
-
-“确实还有其他幕后主脑，我们已锁定两名身在沙巴的人士。目前我可以透露的是，在沙巴活动的贩毒集团与加里曼丹贩毒集团有所关联。我们相信，流入加里曼丹的毒品来自沙巴贩毒集团。”
-
-另一方面，德维乌丁于本月9日在印尼北加里曼丹省打拉根落网，随后被押往雅加达。
-
-这名被列为案件主要嫌犯的人士，涉嫌利用大马皇家空军资产走私毒品，预计于今日（16日）由印尼全国警察总长苏尤迪正式移交给大马警方。
-
-至于将嫌犯押返马来西亚的具体安排，目前仍由马印双方警方协调处理。
-
-双方也将继续加强情报合作，深入追查其他涉案人员及其在跨境贩毒网络中所扮演的角色，以进一步瓦解有关贩毒集团。
 
 
 ---

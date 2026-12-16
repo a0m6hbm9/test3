@@ -374,7 +374,7 @@ KPI 不達標，自 2024 年以來，律政司回覆議員查詢時，更不再�
 
 社工註冊局回覆社總時重申，《工作守則》修訂稿，將維護人權的概念，精準扣緊社會工作者專業核心，聚焦具體化在維護弱勢社群的平等權利和機會。局方也重覆，奉公守法前提下，社工們致力促進社會公平正義，可透過合法合規途徑，就制度不足反映意見及促進政策改善。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261214192455im_%2Fhttps%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F09%2F0N5A7648-1024x768.jpeg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261214192455im_%2Fhttps%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F09%2F0N5A7648-1024x768.jpeg&q=75"></div>
 
 社總對社工註冊局的回覆表示極度失望，指信中附上主席許宗盛的電台訪問，但完全沒正面回應延長諮詢期及舉行實體諮詢會的訴求。社總批評：「將訪問內容照字搬紙豈能視為回覆？以隔空傳話取代與前線直接對話，既欠誠意，亦令人質疑諮詢是否流於形式，也專業水平欠奉 」。
 

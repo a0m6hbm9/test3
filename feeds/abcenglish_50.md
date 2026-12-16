@@ -1,10 +1,20 @@
-### Ballarat and South West Victoria local news briefing
+### Country boy with perfect ATAR says 'you don't need boarding school'
 
-*2026-12-16 21:00*
+*2026-12-16 21:08｜George Yankovich*
 
-Here's what's making news in the Ballarat and South West Victoria regions today.
+Teens from regional SA who pulled off unbeatable year 12 scores offer inspiring words to other country students wanting to pursue higher education.
 
-標籤：Regional Communities
+標籤：Education、Secondary Education、Mathematics Education、Educational Institutions、Universities
+
+
+---
+### Woman rescued from quicksand during beach walk
+
+*2026-12-16 21:07*
+
+Yvonne Barron, 83, was walking her dog along the beach in Busselton when the sand gave way beneath her.
+
+標籤：Disasters and Hazards、Environmental Management、Local Government
 
 
 ---
@@ -22,7 +32,7 @@ Molly Picklum faces another test of patience as the Pipe Masters final is put on
 
 *2026-12-16 20:50｜Emilia Terzon*
 
-Woolworths CFO Amanda Bardwell briefed 8,000 staff internally on Wednesday afternoon, saying the situation remained "live and dynamic".
+Woolworths CEO Amanda Bardwell briefed 8,000 staff internally on Wednesday afternoon, saying the situation remained "live and dynamic".
 
 標籤：Cyber Crime、Cyber Security、Supermarkets
 
@@ -148,16 +158,6 @@ The festive season is upon us! Get in the Christmas spirit with our Yuletide lit
 
 
 ---
-### Can you have too many superheroes? Marvel tests the theory with Doomsday
-
-*2026-12-16 18:30｜Stephen A Russell*
-
-As the Russo brothers look to top Endgame, Doomsday proves to be less epic than promised.
-
-標籤：Movies、Arts, Culture and Entertainment
-
-
----
 ### From gifting to decorations, here's how I keep Christmas cheap and cheerful
 
 *2026-12-16 18:30｜Koren Helbig*
@@ -165,6 +165,16 @@ As the Russo brothers look to top Endgame, Doomsday proves to be less epic than 
 To keep enjoying the silly season, I've had to tweak the traditions. Here are my favourite sustainable Christmas swaps.
 
 標籤：Sustainable Living
+
+
+---
+### Robert Downey Jr's return to the MCU is an exasperating mess
+
+*2026-12-16 18:30｜Stephen A Russell*
+
+As the Russo brothers look to top Endgame, Doomsday proves to be less epic than promised.
+
+標籤：Movies、Arts, Culture and Entertainment
 
 
 ---
@@ -225,16 +235,6 @@ The term "marginal seat" has been used for decades to classify how valuable a se
 If a single issue — and individual — dominated the G20 meeting in Miami this week, it was the war in Ukraine and Russian President Vladimir Putin.
 
 標籤：World Politics、War
-
-
----
-### 'Need to control the narrative': The secret pro-One Nation chat
-
-*2026-12-16 18:00｜Lucy Carter, Ruby Jones, Maddison Connaughton, and Eden Gillespie*
-
-Right-wing influencers, political volunteers, supporters and One Nation coordinators joined a WhatsApp group with one purpose: to get One Nation elected. Then "the purge" happened.
-
-標籤：One Nation
 
 
 ---
