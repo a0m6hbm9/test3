@@ -1,3 +1,57 @@
+### 疑坠跨国外汇投资骗局 11名中国人赴马追讨逾千万新元
+
+*2026-12-16 23:58｜8world*
+
+摘要：11名中国人称误信跨国外汇投资计划，合计损失5570万元人民币，并到马来西亚报案求助。
+
+事主称受影响中国民众或多达1万人；涉事公司据称以课程、推广活动和文件吸引投资，承诺每月约5.2%回酬。
+
+投资者称平台2021年9月突然关闭，无法取款；部分人负债、婚姻破裂，家庭陷困。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1612scam.jpg?w=1200&ssl=1&quality=75" alt="11名中国人到马国追讨逾千万新元损失。（图：中国报）"></div>
+
+11名中国人到马国追讨逾千万新元损失。（图：中国报）
+
+11名中国人误信一项据称涉及马来西亚人士的跨国外汇投资计划，合计损失5570万元人民币（约1082万新元），有人因此负债累累、婚姻破裂，家庭经济陷入困境。他们近日到马国报案，希望两国执法单位联手调查事件，协助他们追回投资款项。
+
+马国《中国报》报道，来自中国山东、江苏和安徽的11名事主，星期三（16日）在马国国际人道主义组织（MHO）总秘书希山慕丁及华裔社会公关代表胡杰良等人的安排下召开记者会，讲述各自的遭遇。
+
+事主声称，受这项投资计划影响的中国民众可能多达1万人。
+
+希山慕丁说，根据事主提供的资料，涉事公司自2014年起运作，通过开办课程、举办大型推广活动，以及展示各类执照和文件，吸引民众投资。
+
+他说，有关计划的最低投资额为30万元人民币（约5万8270新元），并声称每月可获得约5.2%的投资回酬。
+
+事主指出，涉事公司曾于2019年包下八至十架飞机，邀请超过1万名中国公民飞往吉隆坡参加年会，并在当地逗留十多天。
+
+据称，不少人在现场热烈气氛的带动下，决定参与投资计划。
+
+事主说，许多投资者从2021年起陆续投入资金，不料涉事公司于同年9月突然停止服务，并关闭投资平台，导致投资者无法取回款项。
+
+50多岁的李女士靠打散工维生，她于2021年投入200万元人民币（约38万8480新元），当中包括个人积蓄、儿子的结婚储蓄，以及80多岁母亲的养老金。
+
+她说，之后在一名相关人士的游说下，她再贷款800万元人民币（约155万3900新元），并抵押房屋。
+
+不料，投资平台及网站于同年9月突然关闭，导致她无法取回款项，损失及债务累计超过1000万元人民币（约194万2000新元）。
+
+李女士申诉，丈夫因不堪债主长期上门追债，于两年前与她离婚，儿子的婚事也因此告吹。
+
+她如今不仅背负巨额债务，也无力承担患有肺癌的年迈母亲的治疗费用。
+
+李女士在记者会上落泪说，事件令她患上忧郁症，也出现睡眠问题，必须靠服药才能入睡，甚至曾两度试图轻生。
+
+《8视界新闻网》提醒您：珍惜生命，请给自己一个机会。 新加坡援人协会24小时热线：1767 24小时“关怀短信“服务：9151 1767（WhatsApp）
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797437142-image.jpg?w=1200&ssl=1&quality=75" alt="20261216 xie yao quan bts"></div><p align="center"><em>20261216 xie yao quan bts</em></p>
+
+標籤：投资骗局、损失、外汇投资、中国投资者、马来西亚
+
+
+---
 ### 商店大意把锁匙留门孔 32岁男涉擅闯店铺被捕
 
 *2026-12-16 23:51｜8world*
@@ -16,7 +70,7 @@
 
 一名32岁男子涉嫌利用遗留在店铺门锁锁孔内的钥匙，擅自闯入店铺，被警方逮捕。警方今天（16日）发文告说，本月9日傍晚约7点接获通报，指文礼坊（Boon Lay Place）的一个商业单位发生破门行窃案。初步调查显示，涉案男子发现店铺的钥匙遗留在门锁的锁孔内，随后闯入店铺。裕廊警署警员在公共交通保安指挥处警员的协助下，展开广泛的实地调查，并借助闭路电视和警方电眼拍摄的画面，确认男子的身份，并于昨天（15日）将他逮捕。男子将在明天（17日）被控上法庭，面对破门闯入以干下可判监禁罪行的控状。一旦罪成，可被判监最长十年及罚款。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1797420019-image.jpg%3Fitok%3DwgAX2Aea&q=75" alt="20261216_BTS_Fanvillage"></div><p align="center"><em>20261216_BTS_Fanvillage</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797437142-image.jpg?w=1200&ssl=1&quality=75" alt="20261216 xie yao quan bts"></div><p align="center"><em>20261216 xie yao quan bts</em></p>
 
 標籤：housebreaking、破门进入、破门、商店、文礼坊、boon lay place
 
@@ -64,7 +118,7 @@
 
 教授指出，与其纠结应该使用哪一种购物袋，不如养成重复使用购物袋的习惯。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1797420019-image.jpg%3Fitok%3DwgAX2Aea&q=75" alt="20261216_BTS_Fanvillage"></div><p align="center"><em>20261216_BTS_Fanvillage</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797437142-image.jpg?w=1200&ssl=1&quality=75" alt="20261216 xie yao quan bts"></div><p align="center"><em>20261216 xie yao quan bts</em></p>
 
 標籤：一次性塑料袋、重复使用塑料袋、纸袋、棉布袋
 
@@ -84,11 +138,17 @@
 
 ---
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/000_a48v6ke_0_1.jpg?w=1200&ssl=1&quality=75" alt="韩国天团“防弹少年团”。（图：Bighit Music and Netflix/AFP）"></div>
+
+韩国天团“防弹少年团”。（图：Bighit Music and Netflix/AFP）
+
+警方自6月1日起，至少接获188起与韩国天团防弹少年团（BTS）演唱会相关诈骗案，涉及金额至少17万5000元。 警方今天（16日）发文告说，在近期的案件中，受害者往往是通过Telegram、Threads和X等网络及社交媒体平台，看到出售BTS世界巡回演唱会“ARIRANG”门票的广告或帖文。 受害者信以为真，联系卖家并付款购买门票。骗子收到首笔款项后，再以行政费或其他费用为由，要求受害者支付更多款项。 受害者直到没有收到门票、收到无效门票，或无法再联系上卖家时，才发现受骗。 警方正同电商平台Carousell密切合作，移除涉及转售BTS演唱会门票的诈骗账户和帖文。
+
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_bts_concert_ticket_scam.jpg?w=1200&ssl=1&quality=75" alt="BTS狮城演唱会门票诈骗案。（图：警方提供）"></div>
 
 BTS狮城演唱会门票诈骗案。（图：警方提供）
 
-警方自6月1日起，至少接获188起与韩国天团防弹少年团（BTS）演唱会相关诈骗案，涉及金额至少17万5000元。 警方今天（16日）发文告说，在近期的案件中，受害者往往是通过Telegram、Threads和X等网络及社交媒体平台，看到出售BTS世界巡回演唱会“ARIRANG”门票的广告或帖文。 受害者信以为真，联系卖家并付款购买门票。骗子收到首笔款项后，再以行政费或其他费用为由，要求受害者支付更多款项。 受害者直到没有收到门票、收到无效门票，或无法再联系上卖家时，才发现受骗。 警方正同电商平台Carousell密切合作，移除涉及转售BTS演唱会门票的诈骗账户和帖文。 根据Meta的商业政策，Facebook Marketplace禁止发布宣传购买、出售或交换活动门票的内容。TikTok Shop的政策也不允许出售演唱会门票。 警方提醒公众，只通过授权售票平台Ticketmaster购买演唱会门票。 根据Ticketmaster的条款和条件，门票不得转售。任何被发现持有转售门票入场者，将被拒绝入场，也不会获得退款。 警方强烈劝请公众，无论卖家开出的价格如何，都不要向未经核实的卖家购买门票。 公众也受促下载ScamShield应用程序，并为银行账户启用双重或多重身份验证功能、设定网上银行交易限额，以及使用资金锁定功能，进一步保护银行存款。 公众如果不确定自己是否遇到诈骗，可拨打24小时ScamShield反诈骗热线1799查询，也可通过ScamShield应用程序查证可疑电话号码、信息和网站链接。 警方也呼吁公众向有关当局、家人和朋友通报诈骗事件，并向社交媒体和电商平台举报诈骗广告。 公众可浏览ScamShield网站，了解更多反诈骗资讯。
+根据Meta的商业政策，Facebook Marketplace禁止发布宣传购买、出售或交换活动门票的内容。TikTok Shop的政策也不允许出售演唱会门票。 警方提醒公众，只通过授权售票平台Ticketmaster购买演唱会门票。 根据Ticketmaster的条款和条件，门票不得转售。任何被发现持有转售门票入场者，将被拒绝入场，也不会获得退款。 警方强烈劝请公众，无论卖家开出的价格如何，都不要向未经核实的卖家购买门票。 公众也受促下载ScamShield应用程序，并为银行账户启用双重或多重身份验证功能、设定网上银行交易限额，以及使用资金锁定功能，进一步保护银行存款。 公众如果不确定自己是否遇到诈骗，可拨打24小时ScamShield反诈骗热线1799查询，也可通过ScamShield应用程序查证可疑电话号码、信息和网站链接。 警方也呼吁公众向有关当局、家人和朋友通报诈骗事件，并向社交媒体和电商平台举报诈骗广告。 公众可浏览ScamShield网站，了解更多反诈骗资讯。
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797437142-image.jpg?w=1200&ssl=1&quality=75" alt="20261216 xie yao quan bts"></div><p align="center"><em>20261216 xie yao quan bts</em></p>
 
@@ -230,7 +290,7 @@ BTS狮城演唱会门票诈骗案。（图：警方提供）
 
 *2026-12-16 20:37｜8world*
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/indonesia_vice_president_re-election-8.jpg?w=1200&ssl=1&quality=75" alt="印度尼西亚副总统阿姆兰（Andi Amran Sulaiman，左二）于12月11日宣誓就任。总统普拉博沃（右二）见证宣誓。（图：CNA/Ridhwan Siregar）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Findonesia_vice_president_re-election-8.jpg%3Fitok%3DRGwdMUvy&q=75" alt="印度尼西亚副总统阿姆兰（Andi Amran Sulaiman，左二）于12月11日宣誓就任。总统普拉博沃（右二）见证宣誓。（图：CNA/Ridhwan Siregar）"></div>
 
 印度尼西亚副总统阿姆兰（Andi Amran Sulaiman，左二）于12月11日宣誓就任。总统普拉博沃（右二）见证宣誓。（图：CNA/Ridhwan Siregar）
 
@@ -266,7 +326,7 @@ BTS狮城演唱会门票诈骗案。（图：警方提供）
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1612sf.jpeg?w=1200&ssl=1&quality=75" alt="警方公开的视频显示，女死者曾尾随对方车辆、不断鸣笛并多次扬言杀人，之后持雨伞状物品下车连续击打对方车身和车窗。（图：SFPD）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1612sf.jpeg%3Fitok%3DFFsnGZlf&q=75" alt="警方公开的视频显示，女死者曾尾随对方车辆、不断鸣笛并多次扬言杀人，之后持雨伞状物品下车连续击打对方车身和车窗。（图：SFPD）"></div>
 
 警方公开的视频显示，女死者曾尾随对方车辆、不断鸣笛并多次扬言杀人，之后持雨伞状物品下车连续击打对方车身和车窗。（图：SFPD）
 
@@ -340,51 +400,13 @@ BTS狮城演唱会门票诈骗案。（图：警方提供）
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/02/17/istock-2035601113.jpg?w=1200&ssl=1&quality=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F02%2F17%2Fistock-2035601113.jpg%3Fitok%3Dz5QTwoUj&q=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 本地近期接连发生网安事故，个人资料保护委员会表示，将对未能妥善保护系统内个人资料的机构，采取更严厉的执法行动。 当局说，近期已发布咨询通告和声明，强调加强资讯通信科技系统安全的重要性。 当局指出，资料外泄事件可能由多种因素造成，包括科技系统、安全流程或人为操作方面的弱点和漏洞，例如未及时更新安全补丁，以及未采用多重身份验证机制保护管理员账户。 根据《个人资料保护法令》，机构有义务采取合理的安全措施，保护所掌握的个人资料。 委员会强烈鼓励机构定期检讨个人资料保护政策和措施，找出漏洞并采取适当的补救措施，包括建立相关流程，确保可疑的系统日志和警报能及时得到审查和调查。 委员会强调，机构必须迅速采取行动。如果需要更多时间落实安全措施，应先让数据库离线，或尽量减少收集的资料。 机构也可参考委员会发布的资讯通信科技系统资料保护指南，以及委员会同新加坡网络安全局联合发布的有关不安全应用程序编程接口（API）所引发的资料保护风险的咨询通告，了解如何加强系统安全，防范常见的资料保护风险。
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797437142-image.jpg?w=1200&ssl=1&quality=75" alt="20261216 xie yao quan bts"></div><p align="center"><em>20261216 xie yao quan bts</em></p>
 
 標籤：个人资料保护委员会、PDPC、网络安全、cybersecurity
-
-
----
-### 安华暗示团结政府仍获国家元首支持
-
-*2026-12-16 22:04｜8world*
-
-摘要：马国首相安华暗示，团结政府仍获国家元首苏丹依布拉欣支持。
-
-安华说，国家元首谕令他继续维护国家稳定、推动经济增长，并加强国防与安全。
-
-最新民调显示，安华执政满意度从8月的50%升至56%；巫统否认讨论撤回支持。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/930415787_1525037166390085_1224294550265225019_n.jpg?w=1200&ssl=1&quality=75" alt="安华前往新山巴西柏兰宜王宫，觐见苏丹依布拉欣。（图：Facebook / Anwar Ibrahim）"></div>
-
-安华前往新山巴西柏兰宜王宫，觐见苏丹依布拉欣。（图：Facebook / Anwar Ibrahim）
-
-在马来西亚砂拉越州选举刚落幕，坊间盛传国民阵线最大成员党巫统可能联手砂拉越政党联盟推翻现有政府之际，首相安华暗示，他所领导的团结政府依然获得国家元首苏丹依布拉欣的支持。
-
-安华今天下午5点20分在社交网站Facebook贴文说，他今天前往新山巴西柏兰宜王宫，觐见苏丹依布拉欣，禀报涉及国家利益的近期发展。
-
-安华说，国家元首谕令他和团队继续肩负重任，维护国家稳定、推动经济增长，并加强国防与国家安全。
-
-另一方面，默迪卡民意调查中心的最新民调显示，安华的执政满意度从今年8月的50%，上升6个百分点，到56%，远高于其他政党领袖。
-
-巫统昨晚（15日）召开最高理事会会议，引发外界高度关注与揣测。
-
-巫统总秘书阿斯拉夫会后发文告澄清，昨晚的会议只属于每月例行会议。
-
-巫统最高理事莫哈末沙卡（Mohd Sharkar Shamsudin）也澄清，会议并没有讨论撤回对团结政府的支持。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797437142-image.jpg?w=1200&ssl=1&quality=75" alt="20261216 xie yao quan bts"></div><p align="center"><em>20261216 xie yao quan bts</em></p>
-
-標籤：安华、Anwar Ibrahim、苏丹依布拉欣、国家元首
 
 
 ---
@@ -558,6 +580,44 @@ Meta在为期三天的行动中，从Facebook和Instagram移除超过24万5000�
 
 
 ---
+### 安华暗示团结政府仍获国家元首支持
+
+*2026-12-16 22:04｜8world*
+
+摘要：马国首相安华暗示，团结政府仍获国家元首苏丹依布拉欣支持。
+
+安华说，国家元首谕令他继续维护国家稳定、推动经济增长，并加强国防与安全。
+
+最新民调显示，安华执政满意度从8月的50%升至56%；巫统否认讨论撤回支持。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/930415787_1525037166390085_1224294550265225019_n.jpg?w=1200&ssl=1&quality=75" alt="安华前往新山巴西柏兰宜王宫，觐见苏丹依布拉欣。（图：Facebook / Anwar Ibrahim）"></div>
+
+安华前往新山巴西柏兰宜王宫，觐见苏丹依布拉欣。（图：Facebook / Anwar Ibrahim）
+
+在马来西亚砂拉越州选举刚落幕，坊间盛传国民阵线最大成员党巫统可能联手砂拉越政党联盟推翻现有政府之际，首相安华暗示，他所领导的团结政府依然获得国家元首苏丹依布拉欣的支持。
+
+安华今天下午5点20分在社交网站Facebook贴文说，他今天前往新山巴西柏兰宜王宫，觐见苏丹依布拉欣，禀报涉及国家利益的近期发展。
+
+安华说，国家元首谕令他和团队继续肩负重任，维护国家稳定、推动经济增长，并加强国防与国家安全。
+
+另一方面，默迪卡民意调查中心的最新民调显示，安华的执政满意度从今年8月的50%，上升6个百分点，到56%，远高于其他政党领袖。
+
+巫统昨晚（15日）召开最高理事会会议，引发外界高度关注与揣测。
+
+巫统总秘书阿斯拉夫会后发文告澄清，昨晚的会议只属于每月例行会议。
+
+巫统最高理事莫哈末沙卡（Mohd Sharkar Shamsudin）也澄清，会议并没有讨论撤回对团结政府的支持。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797437142-image.jpg?w=1200&ssl=1&quality=75" alt="20261216 xie yao quan bts"></div><p align="center"><em>20261216 xie yao quan bts</em></p>
+
+標籤：安华、Anwar Ibrahim、苏丹依布拉欣、国家元首
+
+
+---
 ### 马国空军运毒案主嫌落网 印尼警方移交大卫乌丁给马国警方
 
 *2026-12-16 19:49｜8world*
@@ -574,7 +634,7 @@ Meta在为期三天的行动中，从Facebook和Instagram移除超过24万5000�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fscreenshot_2026-12-16_194934.png%3Fitok%3DXIs2uKVz&q=75" alt="大卫乌丁。（图：马国警方）"></div><p align="center"><em>大卫乌丁。（图：马国警方）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/screenshot_2026-12-16_194934.png?w=1200&ssl=1&quality=75" alt="大卫乌丁。（图：马国警方）"></div><p align="center"><em>大卫乌丁。（图：马国警方）</em></p>
 
 印度尼西亚警方将马来西亚空军运毒案主嫌犯大卫乌丁移交给马国警方。
 
@@ -612,7 +672,7 @@ Meta在为期三天的行动中，从Facebook和Instagram移除超过24万5000�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/jb.jpg?w=1200&ssl=1&quality=75" alt="我国明年1月1日起调高外国车辆入境准证（VEP）和货车准证（GVP）费用。（图：马新社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fjb.jpg%3Fitok%3DH-Q73_0C&q=75" alt="我国明年1月1日起调高外国车辆入境准证（VEP）和货车准证（GVP）费用。（图：马新社）"></div>
 
 我国明年1月1日起调高外国车辆入境准证（VEP）和货车准证（GVP）费用。（图：马新社）
 
@@ -650,7 +710,7 @@ Meta在为期三天的行动中，从Facebook和Instagram移除超过24万5000�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fmalaysia.jpg%3Fitok%3DutrncvDP&q=75" alt="马国内政部长赛夫丁纳苏申表示，在过去五年有超过5万8000人放弃马国公民权 。（图: 东方日报）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/malaysia.jpg?w=1200&ssl=1&quality=75" alt="马国内政部长赛夫丁纳苏申表示，在过去五年有超过5万8000人放弃马国公民权 。（图: 东方日报）"></div>
 
 马国内政部长赛夫丁纳苏申表示，在过去五年有超过5万8000人放弃马国公民权 。（图: 东方日报）
 
@@ -720,7 +780,7 @@ Meta在为期三天的行动中，从Facebook和Instagram移除超过24万5000�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fgamble.jpg%3Fitok%3DTQ893PxW&q=75" alt="印度尼西亚很多丈夫沉迷网络赌博。（图: CNA)"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/gamble.jpg?w=1200&ssl=1&quality=75" alt="印度尼西亚很多丈夫沉迷网络赌博。（图: CNA)"></div>
 
 印度尼西亚很多丈夫沉迷网络赌博。（图: CNA)
 
@@ -770,7 +830,7 @@ Meta在为期三天的行动中，从Facebook和Instagram移除超过24万5000�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fjessica_lacini_eu_most_wanted_facebook.png%3Fitok%3D9sc5RXnl&q=75" alt="44岁的兰奇尼（Jessica Lancini）。（图：Facebook/EU Most Wanted）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/jessica_lacini_eu_most_wanted_facebook.png?w=1200&ssl=1&quality=75" alt="44岁的兰奇尼（Jessica Lancini）。（图：Facebook/EU Most Wanted）"></div>
 
 44岁的兰奇尼（Jessica Lancini）。（图：Facebook/EU Most Wanted）
 
@@ -816,7 +876,7 @@ Meta在为期三天的行动中，从Facebook和Instagram移除超过24万5000�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fumno.jpg%3Fitok%3DAyj1n_hW&q=75" alt="巫统最高理事会昨晚（15日）召开会议后，临时取消原定举行的记者会。（图：东方日报）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/umno.jpg?w=1200&ssl=1&quality=75" alt="巫统最高理事会昨晚（15日）召开会议后，临时取消原定举行的记者会。（图：东方日报）"></div>
 
 巫统最高理事会昨晚（15日）召开会议后，临时取消原定举行的记者会。（图：东方日报）
 
@@ -854,7 +914,7 @@ Meta在为期三天的行动中，从Facebook和Instagram移除超过24万5000�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Findonesia_police.jpg%3Fitok%3DQnIZN4-R&q=75" alt="前国家警察总长里斯提约（Listyo）正坐在拘留设施内的牢房里。（图：雅加达环球报）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/indonesia_police.jpg?w=1200&ssl=1&quality=75" alt="前国家警察总长里斯提约（Listyo）正坐在拘留设施内的牢房里。（图：雅加达环球报）"></div>
 
 前国家警察总长里斯提约（Listyo）正坐在拘留设施内的牢房里。（图：雅加达环球报）
 
@@ -888,7 +948,7 @@ Meta在为期三天的行动中，从Facebook和Instagram移除超过24万5000�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fweb_4.png%3Fitok%3DfO9BpJJe&q=75" alt="马国茶餐室选择恢复现金交易。（图：星洲日报）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/web_4.png?w=1200&ssl=1&quality=75" alt="马国茶餐室选择恢复现金交易。（图：星洲日报）"></div>
 
 马国茶餐室选择恢复现金交易。（图：星洲日报）
 
@@ -926,7 +986,7 @@ Meta在为期三天的行动中，从Facebook和Instagram移除超过24万5000�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fimage-5bf7d386.jpg%3Fitok%3D3GKrHFkb&q=75" alt="峇淡中心国际渡轮码头。（图：安塔拉通讯社）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/image-5bf7d386.jpg?w=1200&ssl=1&quality=75" alt="峇淡中心国际渡轮码头。（图：安塔拉通讯社）"></div>
 
 峇淡中心国际渡轮码头。（图：安塔拉通讯社）
 
@@ -947,40 +1007,6 @@ Meta在为期三天的行动中，从Facebook和Instagram移除超过24万5000�
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797437142-image.jpg?w=1200&ssl=1&quality=75" alt="20261216 xie yao quan bts"></div><p align="center"><em>20261216 xie yao quan bts</em></p>
 
 標籤：峇淡岛、扩建、渡轮码头、batam、expand、ferry
-
-
----
-### 在狮城打工 在马存老本 马国公积金局促50万越堤族累积退休储蓄
-
-*2026-12-15 20:25｜8world*
-
-马来西亚雇员公积金局正加大力度，鼓励约50万名在新加坡工作的马国人，通过自愿缴纳公积金的方式，持续累积退休储蓄。马国《星洲日报》报道，雇员公积金局发文告指出，在就业国家没有退休储蓄安排的马国人，可通过自愿缴纳公积金计划（i-Saraan）继续累积退休金。雇员公积金局南马区近日也在柔佛新山为在新加坡工作的马国人举办一场交流会，活动吸引300人参与。这场交流会由大马驻新加坡最高专员拿汀巴杜卡阿妮占开幕，他也在会上向参与者介绍雇员公积金局的产品、福利及服务，并安排现场咨询服务。据报道，雇员公积金局将继续与在海外工作的马国人交流，鼓励他们做好退休规划。
-
-摘要：马来西亚雇员公积金局加大力度，鼓励约50万名在新加坡工作的马国人自愿缴纳公积金。
-
-没有就业国退休储蓄安排的马国人，可通过i-Saraan计划继续累积退休金。
-
-雇员公积金局近日在新山举办交流会，吸引300人参与，并将继续接触海外工作的马国人。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F09%2Fwhatsapp-image-2026-11-09-at-10.21.25-pm.jpeg%3Fitok%3Dn_WVtQht&q=75" alt="新柔长堤。（图：叶衍娴）"></div><p align="center"><em>新柔长堤。（图：叶衍娴）</em></p>
-
-万名在新加坡工作的马国人，通过自愿缴纳公积金的方式，持续累积退休储蓄。
-
-马国《星洲日报》报道，雇员公积金局发文告指出，在就业国家没有退休储蓄安排的马国人，可通过自愿缴纳公积金计划（
-
-雇员公积金局南马区近日也在柔佛新山为在新加坡工作的马国人举办一场交流会，活动吸引
-
-这场交流会由大马驻新加坡最高专员拿汀巴杜卡阿妮占开幕，他也在会上向参与者介绍雇员公积金局的产品、福利及服务，并安排现场咨询服务。
-
-据报道，雇员公积金局将继续与在海外工作的马国人交流，鼓励他们做好退休规划。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797437142-image.jpg?w=1200&ssl=1&quality=75" alt="20261216 xie yao quan bts"></div><p align="center"><em>20261216 xie yao quan bts</em></p>
-
-標籤：马来西亚、Malaysia、雇员公积金局、EPF、越堤族、退休储蓄、Retirement Savings
 
 
 ---
@@ -1282,7 +1308,7 @@ Meta在为期三天的行动中，从Facebook和Instagram移除超过24万5000�
 
 朝鲜昨天（15日）才表示，计划重新调整扩充核武器的目标，以应对美国、韩国和日本日益加剧的军事威胁。不过，朝鲜并没有公布具体调整措施。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1797420019-image.jpg%3Fitok%3DwgAX2Aea&q=75" alt="20261216_BTS_Fanvillage"></div><p align="center"><em>20261216_BTS_Fanvillage</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797437142-image.jpg?w=1200&ssl=1&quality=75" alt="20261216 xie yao quan bts"></div><p align="center"><em>20261216 xie yao quan bts</em></p>
 
 標籤：韩国军方、不明飞行物
 
@@ -1316,7 +1342,7 @@ Meta在为期三天的行动中，从Facebook和Instagram移除超过24万5000�
 
 研究人员指出，厄尔尼诺现象自7月底以来，明显加剧了印尼的野火排放和烟霾情况，预计明年还会进一步影响其他地区的野火排放量。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1797420019-image.jpg%3Fitok%3DwgAX2Aea&q=75" alt="20261216_BTS_Fanvillage"></div><p align="center"><em>20261216_BTS_Fanvillage</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797437142-image.jpg?w=1200&ssl=1&quality=75" alt="20261216 xie yao quan bts"></div><p align="center"><em>20261216 xie yao quan bts</em></p>
 
 標籤：野火、wildfire、碳排放量
 
@@ -1916,7 +1942,9 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2023%2F09%2F28%2Fistock-514727623.jpg%3Fitok%3D4whlTwNr&q=75" alt="新元。（图：iStock）"></div><p align="center"><em>新元。（图：iStock）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/istock-1200870263.jpg?w=1200&ssl=1&quality=75" alt="新加坡元和中国人民币。（图：iStock）"></div>
+
+新加坡元和中国人民币。（图：iStock）
 
 新元兑人民币汇率跌至近四年来的低位，一度跌至1新元兑5.136人民币。至于兑美元汇率也跌到超过一年的低位，1新元兑大约0.768美元。
 
@@ -2538,8 +2566,6 @@ A组中国的陈雨菲也取得小组赛二连胜，她以21比9、21比19，轻
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2023/02/02/wanjianxinwen_updated_logo.png?w=1200&ssl=1&quality=75" alt="《晚间新闻》12月16日"></div><p align="center"><em>《晚间新闻》12月16日</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sy.jpg%3Fitok%3D-6vOxwr7&q=75"></div>
 
 （图：Blue Sky Events、ORBA、Mandi Wildlife Group、A Christmas Story）
@@ -2937,8 +2963,6 @@ Vicky早已在英国置产，也筹划未来在当地开店发展事业。针对
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2023/02/02/wanjianxinwen_updated_logo.png?w=1200&ssl=1&quality=75" alt="《晚间新闻》12月16日"></div><p align="center"><em>《晚间新闻》12月16日</em></p>
 
 （综合讯）台湾天团五月天贝斯手玛莎的老婆Vicky（谢苇怡）今天（16日）透过小红书直播透露，明年将带着孩子赴英国念书，最快2月底出发，甚至直言“就定居英国了”。由于先前传出她已在伦敦置产，玛莎是否也将跟进移民？所属相信音乐回应了！
 
@@ -3472,8 +3496,6 @@ Zendaya则赋予“Chani”更多坚毅与决绝，在爱情与信念之间展�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2023/02/02/wanjianxinwen_updated_logo.png?w=1200&ssl=1&quality=75" alt="《晚间新闻》12月16日"></div><p align="center"><em>《晚间新闻》12月16日</em></p>
-
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ent_wongjing.jpg?w=1200&ssl=1&quality=75"></div>
 
 （综合讯）香港名导王晶于抖音帐号“晶哥大讲堂－电影文化”发布一段访谈短片，他在配文写道：“如果能力很好，但是工作态度不行，我是不会合作的。”
@@ -3604,7 +3626,7 @@ ARMY看过来！韩国天团BTS即将在新加坡演出4晚，你的应援装备
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F10%2F20261110_ls_bts-the-city-arirang-singapore_0.jpg%3Fitok%3D3AH1fshs&q=75" alt="BTS旋风12月席卷狮城！无人机派对、烟花秀……全岛主题活动一次看"></div><p align="center"><em>BTS旋风12月席卷狮城！无人机派对、烟花秀……全岛主题活动一次看</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F24%2F20261124_ls_travel_bts_arirang_mandai.jpg%3Fitok%3DnAm3J7Xp&q=75" alt="BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食"></div><p align="center"><em>BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/24/20261124_ls_travel_bts_arirang_mandai.jpg?w=1200&ssl=1&quality=75" alt="BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食"></div><p align="center"><em>BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/05/20261205_ent_bts.jpeg?w=1200&ssl=1&quality=75" alt="BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有"></div><p align="center"><em>BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有</em></p>
 
@@ -3690,7 +3712,7 @@ Stadium Riverside Walk开放“The Kallang Feel Alive Zone”，设有应援练�
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/05/20261205_ent_bts.jpeg?w=1200&ssl=1&quality=75" alt="BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有"></div><p align="center"><em>BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F24%2F20261124_ls_travel_bts_arirang_mandai.jpg%3Fitok%3DnAm3J7Xp&q=75" alt="BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食"></div><p align="center"><em>BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/24/20261124_ls_travel_bts_arirang_mandai.jpg?w=1200&ssl=1&quality=75" alt="BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食"></div><p align="center"><em>BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食</em></p>
 
 ---
 
@@ -3746,7 +3768,7 @@ ARMY最关注的官方应援棒当然也没有缺席！现场售卖BTS第4代官
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts_02.jpeg%3Fitok%3DbRrkT0pl&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F24%2F20261124_ls_travel_bts_arirang_mandai.jpg%3Fitok%3DnAm3J7Xp&q=75" alt="BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食"></div><p align="center"><em>BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/24/20261124_ls_travel_bts_arirang_mandai.jpg?w=1200&ssl=1&quality=75" alt="BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食"></div><p align="center"><em>BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/05/20261205_ent_bts_02_0.jpg?w=1200&ssl=1&quality=75" alt="圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空"></div><p align="center"><em>圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空</em></p>
 
@@ -3835,8 +3857,6 @@ ARMY最关注的官方应援棒当然也没有缺席！现场售卖BTS第4代官
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2023/02/02/wanjianxinwen_updated_logo.png?w=1200&ssl=1&quality=75" alt="《晚间新闻》12月16日"></div><p align="center"><em>《晚间新闻》12月16日</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_yj.jpg%3Fitok%3DaQzFomOd&q=75"></div>
 
@@ -4006,8 +4026,6 @@ J.Sheon于2017年推出首张个人专辑《街巷》，凭借融合R&B、嘻哈
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2023/02/02/wanjianxinwen_updated_logo.png?w=1200&ssl=1&quality=75" alt="《晚间新闻》12月16日"></div><p align="center"><em>《晚间新闻》12月16日</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_cam.jpg%3Fitok%3Dgf-3M9Ar&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261216_ent_bestards.jpg%3Fitok%3DWubzGs9Q&q=75" alt="（图：理想混蛋FB）"></div><p align="center"><em>（图：理想混蛋FB）</em></p>
@@ -4083,8 +4101,6 @@ MBTI 中的 “F” 人阿哲选了新专辑中的《相似形》： “ 我们�
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2023/02/02/wanjianxinwen_updated_logo.png?w=1200&ssl=1&quality=75" alt="《晚间新闻》12月16日"></div><p align="center"><em>《晚间新闻》12月16日</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
@@ -4953,8 +4969,6 @@ Akairi鼓励想尝试的人“Just do it”，可先从喜欢的角色和基础�
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2023/02/02/wanjianxinwen_updated_logo.png?w=1200&ssl=1&quality=75" alt="《晚间新闻》12月16日"></div><p align="center"><em>《晚间新闻》12月16日</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jt.jpg%3Fitok%3Dl5UKt6rn&q=75"></div>
 

@@ -234,27 +234,29 @@ Justeru, sebaik sahaja pelantikan barisan ahli baharu Jawatankuasa Tatatertib FA
 
 
 ---
-### Lelaki rugi RM122,000 jadi mangsa penipuan tawaran tender
+### 空军涉运毒案再揭内幕 警锁定沙巴2疑似主脑
 
-*2026-12-16 00:31｜TVS*
+*2026-12-16 04:18｜Jeeridyne*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2023/10/PIXX-20231010-ENVATO-SCAM.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/IMG_4254.jpg?w=800&ssl=1&quality=75"></div>
 
-KUCHING, 16 Dis: Seorang lelaki berusia 41 tahun mengalami kerugian RM122,000 selepas menjadi mangsa penipuan tawaran tender membekalkan barangan portable power station secara dalam talian.
+（雅加达16日讯）利用大马皇家空军资产走私毒品案再有新进展！大马皇家警察已锁定另两名身在沙巴的疑似幕后主脑，并发现涉案贩毒集团与印尼加里曼丹贩毒网络有所关联。
 
-Ketua Polis Daerah Kuching, ACP Alexson Naga Chabu berkata, mangsa pada mulanya dihubungi individu tidak dikenali pada 3 Disember lalu yang menawarkan pembelian beberapa jenis barangan Anker Solix F3800 Portable Power Station.
+武吉阿曼毒品罪案调查部总监拿督胡仙奥玛指出，警方调查发现，德维乌丁并非这起案件唯一疑似幕后主脑，另有两名身在沙巴的人士，涉嫌参与操控有关贩毒活动。
 
-Menurutnya, tawaran tersebut melibatkan nilai sebut harga sebanyak RM1,667,880 bagi tujuan penghantaran ke beberapa kawasan di sekitar Sarawak.
+他证实，在沙巴活动的贩毒集团，与印尼北加里曼丹的贩毒网络有所关联。警方相信，流入加里曼丹的毒品是来自沙巴贩毒集团。
 
-“Mangsa kemudiannya diberikan nombor telefon pembekal barangan berkenaan bagi memudahkan urusan tempahan dilakukan.
+胡仙奥玛说，警方目前正与印尼警方加强情报交流，以进一步查明跨境贩毒网络运作模式，以及各涉案人员之间的联系与分工。
 
-“Mangsa telah membuat enam transaksi pemindahan wang ke dalam dua akaun bank berbeza bermula 9 hingga 14 Disember 2026,” katanya dalam kenyataan hari ini.
+“确实还有其他幕后主脑，我们已锁定两名身在沙巴的人士。目前我可以透露的是，在沙巴活动的贩毒集团与加里曼丹贩毒集团有所关联。我们相信，流入加里曼丹的毒品来自沙巴贩毒集团。”
 
-Bagaimanapun, katanya, mangsa mula menyedari dirinya ditipu selepas mendapati gambar yang diterima daripada syarikat pembekal berkenaan dipercayai dihasilkan atau diubah suai menggunakan teknologi kecerdasan buatan (AI).
+另一方面，德维乌丁于本月9日在印尼北加里曼丹省打拉根落网，随后被押往雅加达。
 
-“Akibat kejadian itu, mangsa mengalami kerugian keseluruhan sebanyak RM122,000.
+这名被列为案件主要嫌犯的人士，涉嫌利用大马皇家空军资产走私毒品，预计于今日（16日）由印尼全国警察总长苏尤迪正式移交给大马警方。
 
-“Kes berkenaan disiasat mengikut Seksyen 420 Kanun Keseksaan kerana menipu,” tegasnya.-TVS
+至于将嫌犯押返马来西亚的具体安排，目前仍由马印双方警方协调处理。
+
+双方也将继续加强情报合作，深入追查其他涉案人员及其在跨境贩毒网络中所扮演的角色，以进一步瓦解有关贩毒集团。
 
 
 ---

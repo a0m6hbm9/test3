@@ -2,6 +2,8 @@
 
 *2026-12-16*
 
+<div align="center"><img src="https://i3.wp.com/www.aps.dz/cn/assets/article/1b64a54437e59b3b0d150cbd1957a5c6.webp?w=1200&ssl=1&quality=75"></div>
+
 2026年十二月16日 周三 15:24
 
 阿尔及尔——阿尔及利亚共和国总统阿卜杜勒马吉德·特本先生接受了国家新闻媒体代表的定期采访，该采访将于周三晚 21:00 在国家电视台和国家广播电台播出。
@@ -50,23 +52,25 @@
 
 
 ---
-### 阿尔及利亚为加强该机制的工作以及打击跨境犯罪所作出的努力获得赞扬
+### 部长会议决议的落实、职业培训以及水利事务成为会议主要议题
 
-*2026-12-15*
+*2026-12-16*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fcb4e33bce6bd758ae1c5f80b1bccb2e1.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www.aps.dz/cn/assets/article/bbbe6eed6c15846d976fd6634dc6e91d.webp?w=1200&ssl=1&quality=75"></div>
 
-阿尔及利亚为加强该机制的工作以及打击跨境犯罪所作出的努力获得赞扬
+部长会议决议的落实、职业培训以及水利事务成为会议主要议题
 
-2026年十二月15日 周二 19:26
+2026年十二月16日 周三 17:50
 
-阿尔及尔——周二，在阿尔及尔举行的非洲联盟警察合作机制（Afripol）第五届常规大会上，与会的各国警察机构代表对阿尔及利亚为支持该机制所作出的努力表示赞赏。
+阿尔及尔——阿尔及利亚总理西菲·格里耶布（Sifi Ghrieb）先生周三主持召开政府会议，会议主要听取了有关跟踪落实上一次部长会议所作决定和指示的情况报告，同时讨论了职业培训领域以及水资源管理和分配计划的修订问题。以下是总理府发布的公报全文：
 
 
 ---
 ### 阿尔及利亚在促进萨赫勒地区及非洲大陆的稳定与发展方面发挥着核心作用（研究中心）
 
 *2026-12-16*
+
+<div align="center"><img src="https://i3.wp.com/www.aps.dz/cn/assets/article/c16abfcac7995278cd499b1af6a6c9ca.webp?w=1200&ssl=1&quality=75"></div>
 
 阿尔及利亚在促进萨赫勒地区及非洲大陆的稳定与发展方面发挥着核心作用（研究中心）
 
@@ -80,6 +84,8 @@
 
 *2026-12-16*
 
+<div align="center"><img src="https://i3.wp.com/www.aps.dz/cn/assets/article/6c23564afaebbd51643cadac0f65953a.webp?w=1200&ssl=1&quality=75"></div>
+
 面对萨赫勒地区挑战，双方立场趋同并保持密切磋商
 
 2026年十二月16日 周三 13:53
@@ -92,6 +98,8 @@
 
 *2026-12-16*
 
+<div align="center"><img src="https://i3.wp.com/www.aps.dz/cn/assets/article/d04f263065642e03bf6975de0dd48db6.webp?w=1200&ssl=1&quality=75"></div>
+
 击碎殖民主义宣传的“自由战斗的阿尔及利亚之声”
 
 2026年十二月16日 周三 13:27
@@ -103,6 +111,8 @@
 ### 阿尔及利亚国民议会主席会见沙特阿拉伯王国驻阿尔及利亚大使
 
 *2026-12-16*
+
+<div align="center"><img src="https://i3.wp.com/www.aps.dz/cn/assets/article/7be527a59e179b2e58cbc492c3d686c9.webp?w=1200&ssl=1&quality=75"></div>
 
 阿尔及利亚国民议会主席会见沙特阿拉伯王国驻阿尔及利亚大使
 

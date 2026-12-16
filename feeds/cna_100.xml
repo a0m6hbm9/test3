@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.cna.com.tw/</id>
   <title>中央社 CNA 全球書面語新聞</title>
-  <updated>2026-12-16T23:30:00+08:00</updated>
+  <updated>2026-12-16T23:59:00+08:00</updated>
   <author>
     <name>中央社 CNA 全球書面語新聞</name>
   </author>
@@ -373,7 +373,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/aipl/202612130161.aspx</id>
     <title>賴清德宴請九合一落選戰將　提3方向勉勵找戰鬥位置</title>
-    <updated>2026-12-16T14:53:56.706488+00:00</updated>
+    <updated>2026-12-16T17:06:58.816347+00:00</updated>
     <author>
       <name>楊堯茹</name>
     </author>
@@ -416,7 +416,7 @@
 </p>
 <p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"/>
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"/>
+<p align="center"><img loading="lazy" src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 </p>
@@ -485,9 +485,54 @@
     <published>2026-12-16T23:05:00+08:00</published>
   </entry>
   <entry>
+    <id>https://www.cna.com.tw/news/aopl/202612160375.aspx</id>
+    <title>美光、蘋果擴大合作　簽2800億元美製記憶體晶片協議</title>
+    <updated>2026-12-16T23:59:00+08:00</updated>
+    <author>
+      <name>陳彥鈞</name>
+    </author>
+    <content type="html"><![CDATA[<p>（中央社紐約16日綜合外電報導）美國半導體大廠美光（Micron）和科技巨擘蘋果（Apple）今天宣布，雙方已經擴大合作關係，承諾投入價值85億美元（約新台幣2800億元）資金在美國製造記憶體晶片。
+</p>
+<p>路透社報導，根據這項協議，兩家公司將共同為蘋果自行研發的5G行動通訊數據機開發記憶體晶片；生產預計2028年開始，並延續至2030年以後。
+</p>
+<p>美光將投資逾10億美元，擴充其維吉尼亞州廠區產能，使公司未來幾年在該州的總投資額增至逾35億美元。
+</p>
+<p>這項合作也將標誌著先進LPDDR5X記憶體晶片首度在美國生產，且採用美光的1-alpha製程技術。
+</p>
+<p>該協議出爐之際，美國總統川普（Donald Trump）正推動科技企業把更多製造業務帶回美國本土，而上述兩家公司先前都已承諾投入數千億美元，以強化國內晶片生產與供應鏈。（編譯： 陳彥鈞 ）1151216
+</p>
+<hr/>
+<p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"/>
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"/>
+</p>
+<p>選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+</p>
+<p>下載中央社「一手新聞」APP，即時掌握最新消息
+</p>
+<p align="center"><img alt="iOS App下載" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"/>
+</p>
+<p align="center"><em>iOS App下載</em>
+</p>
+<p align="center"><img alt="Android App下載" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"/>
+</p>
+<p align="center"><em>Android App下載</em>
+</p>]]></content>
+    <link href="https://www.cna.com.tw/news/aopl/202612160375.aspx"/>
+    <summary>美國半導體大廠美光（Micron）和科技巨擘蘋果（Apple）今天宣布，雙方已經擴大合作關係，承諾投入價值85億美元（約新台幣2800億元）資金在美國製造記憶體晶片。</summary>
+    <category term="蘋果"/>
+    <category term="美國"/>
+    <category term="美光"/>
+    <category term="維吉尼亞州"/>
+    <category term="川普"/>
+    <published>2026-12-16T23:59:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://www.cna.com.tw/news/acn/202612160374.aspx</id>
     <title>中國國務院宣布　副外長華春瑩再出任外交部發言人</title>
-    <updated>2026-12-16T23:30:00+08:00</updated>
+    <updated>2026-12-16T15:30:00+00:00</updated>
     <author>
       <name>馮昭</name>
     </author>
@@ -585,7 +630,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/asoc/202612160371.aspx</id>
     <title>滿州鄉長古榮福涉賄選延押2月　連任成功無法如期宣誓就職</title>
-    <updated>2026-12-16T15:00:00+00:00</updated>
+    <updated>2026-12-16T17:06:58.816347+00:00</updated>
     <author>
       <name>黃郁菁</name>
     </author>
@@ -602,7 +647,7 @@
 </p>
 <p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"/>
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"/>
+<p align="center"><img loading="lazy" src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 </p>
@@ -685,7 +730,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/afe/202612160369.aspx</id>
     <title>中信金併安泰銀　高麗雪：併購買到時間、快速擴張分行</title>
-    <updated>2026-12-16T14:38:00+00:00</updated>
+    <updated>2026-12-16T17:06:58.816347+00:00</updated>
     <author>
       <name>蘇思云</name>
     </author>
@@ -714,7 +759,7 @@
 </p>
 <p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"/>
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"/>
+<p align="center"><img loading="lazy" src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 </p>
@@ -790,52 +835,6 @@
     <category term="台股"/>
     <category term="立法院財政委員會"/>
     <published>2026-12-16T22:33:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.cna.com.tw/news/aopl/202612160367.aspx</id>
-    <title>尼泊爾證實：8月洪災造成4627人死亡或失蹤</title>
-    <updated>2026-12-16T14:27:00+00:00</updated>
-    <author>
-      <name>洪培英</name>
-    </author>
-    <content type="html"><![CDATA[<p>尼泊爾證實：8月洪災造成4627人死亡或失蹤
-</p>
-<p>（中央社加德滿都16日綜合外電報導）尼泊爾國家災害管理當局今天表示，8月發生的嚴重洪災造成4627人死亡或失蹤，修正這起被列為尼泊爾最嚴重自然災害之一的傷亡數字。
-</p>
-<p>尼泊爾國家災害管理機關發言人今天告訴法新社：「目前確認的死亡人數總計為4027人。」
-</p>
-<p>這項數字包括112名遺體已確認身分的罹難者，以及先前列為失蹤、12月初正式宣告死亡的3915人，其中包括623名外籍人士。
-</p>
-<p>此外，當局正在辦理另外541人的死亡宣告程序，其中包括38名外籍人士。當局也正在蒐集另外59名被認為失蹤的外籍人士的相關資料。（編譯：）1151216
-</p>
-<p>尼泊爾8月冰河洪災 當局正式宣告3915名失蹤者罹難
-</p>
-<p>尼泊爾洪災已奪逾1400人命 當局擬宣告數千失蹤者死亡
-</p>
-<hr/>
-<p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"/>
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"/>
-</p>
-<p>選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-</p>
-<p>下載中央社「一手新聞」APP，即時掌握最新消息
-</p>
-<p align="center"><img alt="iOS App下載" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"/>
-</p>
-<p align="center"><em>iOS App下載</em>
-</p>
-<p align="center"><img alt="Android App下載" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"/>
-</p>
-<p align="center"><em>Android App下載</em>
-</p>]]></content>
-    <link href="https://www.cna.com.tw/news/aopl/202612160367.aspx"/>
-    <summary>尼泊爾國家災害管理當局今天表示，8月發生的嚴重洪災造成4627人死亡或失蹤，修正這起被列為尼泊爾最嚴重自然災害之一的傷亡數字。</summary>
-    <category term="洪災"/>
-    <category term="尼泊爾"/>
-    <published>2026-12-16T22:27:00+08:00</published>
   </entry>
   <entry>
     <id>https://www.cna.com.tw/news/aipl/202612160357.aspx</id>
@@ -1243,7 +1242,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/aipl/202612160299.aspx</id>
     <title>台日簽署經濟架構協議　外交部盼建立更優化諮商機制</title>
-    <updated>2026-12-16T14:53:56.706488+00:00</updated>
+    <updated>2026-12-16T17:06:58.816347+00:00</updated>
     <author>
       <name>楊堯茹</name>
     </author>
@@ -1266,7 +1265,7 @@
 </p>
 <p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"/>
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"/>
+<p align="center"><img loading="lazy" src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 </p>
@@ -1353,6 +1352,52 @@
     <category term="黃海"/>
     <category term="南韓"/>
     <published>2026-12-16T20:18:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://www.cna.com.tw/news/aopl/202612160367.aspx</id>
+    <title>尼泊爾證實：8月洪災造成4627人死亡或失蹤</title>
+    <updated>2026-12-16T17:06:58.816347+00:00</updated>
+    <author>
+      <name>洪培英</name>
+    </author>
+    <content type="html"><![CDATA[<p>尼泊爾證實：8月洪災造成4627人死亡或失蹤
+</p>
+<p>（中央社加德滿都16日綜合外電報導）尼泊爾國家災害管理當局今天表示，8月發生的嚴重洪災造成4627人死亡或失蹤，修正這起被列為尼泊爾最嚴重自然災害之一的傷亡數字。
+</p>
+<p>尼泊爾國家災害管理機關發言人今天告訴法新社：「目前確認的死亡人數總計為4027人。」
+</p>
+<p>這項數字包括112名遺體已確認身分的罹難者，以及先前列為失蹤、12月初正式宣告死亡的3915人，其中包括623名外籍人士。
+</p>
+<p>此外，當局正在辦理另外541人的死亡宣告程序，其中包括38名外籍人士。當局也正在蒐集另外59名被認為失蹤的外籍人士的相關資料。（編譯：）1151216
+</p>
+<p>尼泊爾8月冰河洪災 當局正式宣告3915名失蹤者罹難
+</p>
+<p>尼泊爾洪災已奪逾1400人命 當局擬宣告數千失蹤者死亡
+</p>
+<hr/>
+<p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"/>
+</p>
+<p align="center"><img loading="lazy" src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"/>
+</p>
+<p>選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+</p>
+<p>下載中央社「一手新聞」APP，即時掌握最新消息
+</p>
+<p align="center"><img alt="iOS App下載" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"/>
+</p>
+<p align="center"><em>iOS App下載</em>
+</p>
+<p align="center"><img alt="Android App下載" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"/>
+</p>
+<p align="center"><em>Android App下載</em>
+</p>]]></content>
+    <link href="https://www.cna.com.tw/news/aopl/202612160367.aspx"/>
+    <summary>尼泊爾國家災害管理當局今天表示，8月發生的嚴重洪災造成4627人死亡或失蹤，修正這起被列為尼泊爾最嚴重自然災害之一的傷亡數字。</summary>
+    <category term="洪災"/>
+    <category term="尼泊爾"/>
+    <published>2026-12-16T22:27:00+08:00</published>
   </entry>
   <entry>
     <id>https://www.cna.com.tw/news/aopl/202612160366.aspx</id>
@@ -1499,7 +1544,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/aopl/202612160341.aspx</id>
     <title>歐元區商業活動成長放緩　12月標普PMI初值降至51.3</title>
-    <updated>2026-12-16T14:53:56.706488+00:00</updated>
+    <updated>2026-12-16T17:06:58.816347+00:00</updated>
     <author>
       <name>陳彥鈞</name>
     </author>
@@ -1522,7 +1567,7 @@
 </p>
 <p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"/>
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"/>
+<p align="center"><img loading="lazy" src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 </p>
@@ -1548,11 +1593,11 @@
   <entry>
     <id>https://www.cna.com.tw/news/aopl/202612160329.aspx</id>
     <title>英相柏南示警AI網攻恐癱瘓金融 籲及早防範</title>
-    <updated>2026-12-16T16:09:00.067671+00:00</updated>
+    <updated>2026-12-16T17:06:58.816347+00:00</updated>
     <author>
       <name>陳韻聿</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img alt="英國首相柏南美東時間15日示警，金融體系應防範遭遇重大AI網攻、導致民眾無法提領銀行存款。（英國首相府提供）中央社記者陳韻聿倫敦傳真 115年12月16日" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F1350x900_wmkn_0_C20261216000201.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img alt="英國首相柏南美東時間15日示警，金融體系應防範遭遇重大AI網攻、導致民眾無法提領銀行存款。（英國首相府提供）中央社記者陳韻聿倫敦傳真 115年12月16日" loading="lazy" src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/1350x900_wmkn_0_C20261216000201.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>英國首相柏南美東時間15日示警，金融體系應防範遭遇重大AI網攻、導致民眾無法提領銀行存款。（英國首相府提供）中央社記者陳韻聿倫敦傳真 115年12月16日</em>
 </p>
@@ -1581,7 +1626,7 @@
 </p>
 <p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"/>
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"/>
+<p align="center"><img loading="lazy" src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 </p>
@@ -1608,7 +1653,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/aopl/202612160327.aspx</id>
     <title>美特使抵白俄羅斯　監督俄烏開戰來最大規模換俘</title>
-    <updated>2026-12-16T14:53:56.706488+00:00</updated>
+    <updated>2026-12-16T17:06:58.816347+00:00</updated>
     <author>
       <name>洪培英</name>
     </author>
@@ -1627,7 +1672,7 @@
 </p>
 <p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"/>
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"/>
+<p align="center"><img loading="lazy" src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 </p>
@@ -1654,99 +1699,9 @@
     <published>2026-12-16T19:22:00+08:00</published>
   </entry>
   <entry>
-    <id>https://www.cna.com.tw/news/aopl/202612163006.aspx</id>
-    <title>埃及支付新日常　InstaPay手機一滑即時到帳</title>
-    <updated>2026-12-16T16:09:00.067671+00:00</updated>
-    <content type="html"><![CDATA[<p>過去在埃及的商店買東西前，得先在口袋或皮夾裡摸摸，掏出埃鎊現金給老闆；但現在商店櫃台最醒目的不再是收銀機，而是一張QR Code貼紙。客人熟練地滑開手機，點進InstaPay的即時支付程式並輸入金額，交易瞬間完成。
-</p>
-<p>2026/12/16 19:05 （12/16 19:46 更新）
-</p>
-<p align="center"><img alt="埃及中央銀行在2022年推出即時支付應用程式InstaPay，日益融入民眾生活。截至2026年9月底，註冊人數已突破2400萬，較2025年6月底增加約800萬人。中央社記者施婉清開羅攝 115年12月16日" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F1218x900_wmky_0_C20261216000205.jpg&q=75"/>
-</p>
-<p align="center"><em>埃及中央銀行在2022年推出即時支付應用程式InstaPay，日益融入民眾生活。截至2026年9月底，註冊人數已突破2400萬，較2025年6月底增加約800萬人。中央社記者施婉清開羅攝 115年12月16日</em>
-</p>
-<p>這股潮流正在改寫埃及這個千年古國的日常消費模式。
-</p>
-<p>從2026年初開始，InstaPay在埃及人生活中逐漸建立存在感。從親友之間互相轉帳到街邊小販收款，這個原本用於銀行間跨行轉帳的工具，如今成了埃及人人手機裡最離不開的「隨身皮夾」。
-</p>
-<p>以中央社記者在開羅居住近20年的經驗來看，InstaPay對這個長期習慣視「現金」為王道的社會來說，是一場金融交易思維大翻轉。
-</p>
-<p>這段翻轉的起點可拉回2022年，埃及中央銀行在當時推出官方即時支付應用程式InstaPay，以解決銀行間轉帳時間延宕的問題。
-</p>
-<p>InstaPay問世前若要跨行轉帳，就有如跑一場耐力賽一樣；受限於銀行給出的各種理由，等上好幾天完成轉帳是家常便飯。而現在，只要在手機上動動手指，就能完全不受時間或場地的限制，「秒速到帳」。
-</p>
-<p>但這套系統在推廣初期並未立即廣受大眾青睞。一方面，以中下階層為主的廣大埃及人群體對這種數位操作並不熟悉，很多人甚至沒有銀行帳戶，向來都是以手上握著的現金來交易為準。
-</p>
-<p>久而久之，這種看得見、摸得著才算數的日常經驗，在埃及民眾內心形成一種根深蒂固的交易文化。要他們只面對螢幕上跳動的數字，會讓他們覺得少了一種踏實的心理感受。
-</p>
-<p>長期研究數位金融的開羅德國大學（German University in Cairo）教授歐斯曼（Muhammad Othman）在與記者談及埃及數位金融時，即點出這道關鍵：「外界常以為，埃及發展數位支付最大的阻礙是硬體不足，其實我們的技術早已到位，真正需要試煉的是使用人的習慣與文化。」
-</p>
-<p>記者猶記得，2年前想用InstaPay轉帳給從事駕駛的中年埃及男子穆罕默德（Mohamed）時，他說：「給我現金好了，看到錢比較安心。」
-</p>
-<p>然而，在「便利性」、「流行性」的誘惑和政策推動下，這些根深蒂固的思維最終也鬆動了。這場大翻轉率先從擁抱科技的年輕世代與精打細算的小商家開始發酵。
-</p>
-<p>許多人逐漸體會到，過去得頂著烈日跑銀行排隊、或苦等數日才能入帳的麻煩，如今可完全免除。而街邊小攤也無須添購昂貴的刷卡機，只要貼張QR Code就能輕鬆收款，又可省去找零錢的瑣碎。
-</p>
-<p>前陣子當記者參觀開羅小資創業手工藝展覽，想買一件手工藝品時突然發現現金不夠，因為早已習慣刷卡或使用InstaPay轉帳交易，結果店家哈比芭（Habiba）說可以用InstaPay轉帳。
-</p>
-<p>20來歲的哈比芭在交易過程中告訴記者，以前想創業，如果沒有大筆資金租店面設工廠，簡直是天方夜譚。
-</p>
-<p>「但現在，所有生意全靠自己在家做出手工藝品，然後用手機交易，一切就都搞定了。」
-</p>
-<p>記者也觀察到，展覽現場幾乎所有顧客與店家都是使用InstaPay交易。
-</p>
-<p>埃及媒體「埃及大街」（Egyptian Streets）也在今年1月一篇關於埃及數位支付的報導中指出，在全球這波數位支付浪潮下，埃及的InstaPay解決了最關鍵的收款難題，為埃及年輕世代推開一扇創業大門。
-</p>
-<p>最讓小型商家有感的莫過於QR Code收付款。2024年，埃及中央銀行祭出新規，要求達到一定營業額的商家須提供電子支付選項，並搭配QR Code收款方式。過去買不起昂貴刷卡機的小本生意人，如今只要印出一張QR Code貼在攤位上，就能變身數位商家，輕鬆迎接商機。
-</p>
-<p>埃及中央銀行副總裁阿布納加（Rami Aboulnaga）於2026年11月公布，截至9月底，InstaPay應用程式註冊人數突破2400萬，累計交易筆數超過24億，交易金額約7兆埃鎊。對比2025年6月底的1600萬使用者，短短一年多增加約800萬人。
-</p>
-<p>雖然埃及現在還沒完全告別紙鈔進入無現金消費社會，但InstaPay不再只是一個冷冰冰的金融科技名詞。連2年前拒絕使用InstaPay的司機穆罕默德，現在也接受InstaPay轉帳了。
-</p>
-<p>這場埃及的數位支付革命，正在尼羅河畔上演，並以最貼近人民生活的方式，改寫埃及人的現金交易邏輯。（編輯：張芷瑄）1151216
-</p>
-<p align="center"><img alt="埃及數位支付日益普及，顧客可使用手機掃描QR Code付款。圖為開羅一家連鎖超市收銀台前的多種數位支付標示。中央社記者施婉清開羅攝 115年12月16日" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F1246x900_wmky_0_C20261216000203.jpg&q=75"/>
-</p>
-<p align="center"><em>埃及數位支付日益普及，顧客可使用手機掃描QR Code付款。圖為開羅一家連鎖超市收銀台前的多種數位支付標示。中央社記者施婉清開羅攝 115年12月16日</em>
-</p>
-<p align="center"><img alt="埃及中央銀行推出即時支付應用程式InstaPay，免除商家刷卡機和收銀機要求及成本，為埃及年輕小資創業者解決最關鍵的收款難題。圖為使用InstaPay與顧客進行交易的埃及小資創業手工藝展覽商家。中央社記者施婉清開羅攝 115年12月16日" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F1257x900_wmky_0_C20261216000206.jpg&q=75"/>
-</p>
-<p align="center"><em>埃及中央銀行推出即時支付應用程式InstaPay，免除商家刷卡機和收銀機要求及成本，為埃及年輕小資創業者解決最關鍵的收款難題。圖為使用InstaPay與顧客進行交易的埃及小資創業手工藝展覽商家。中央社記者施婉清開羅攝 115年12月16日</em>
-</p>
-<hr/>
-<p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
-</p>
-<p align="center"><img alt="支持CNA" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"/>
-</p>
-<p align="center"><em>支持CNA</em>
-</p>
-<p align="center"><img alt="google news" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"/>
-</p>
-<p align="center"><em>google news</em>
-</p>
-<p>選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-</p>
-<p>下載中央社「一手新聞」APP，即時掌握最新消息
-</p>
-<p align="center"><img alt="iOS App下載" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"/>
-</p>
-<p align="center"><em>iOS App下載</em>
-</p>
-<p align="center"><img alt="Android App下載" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"/>
-</p>
-<p align="center"><em>Android App下載</em>
-</p>]]></content>
-    <link href="https://www.cna.com.tw/news/aopl/202612163006.aspx"/>
-    <summary>過去在埃及的商店買東西前，得先在口袋或皮夾裡摸摸，掏出埃鎊現金給老闆；但現在商店櫃台最醒目的不再是收銀機，而是一張QR Code貼紙。客人熟練地滑開手機，點進InstaPay的即時支付程式並輸入金額，交易瞬間完成。</summary>
-    <category term="特派專欄"/>
-    <category term="埃及"/>
-    <category term="手機"/>
-    <published>2026-12-16T19:05:00+08:00</published>
-  </entry>
-  <entry>
     <id>https://www.cna.com.tw/news/acn/202612160287.aspx</id>
     <title>吳克群出席中國文聯大會　陸委會：依兩岸條例查處</title>
-    <updated>2026-12-16T14:53:56.706488+00:00</updated>
+    <updated>2026-12-16T17:06:58.816347+00:00</updated>
     <author>
       <name>呂佳蓉</name>
     </author>
@@ -1771,7 +1726,7 @@
 </p>
 <p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"/>
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"/>
+<p align="center"><img loading="lazy" src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 </p>
@@ -1799,7 +1754,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/acn/202612160365.aspx</id>
     <title>中國甘肅規模5.8地震釀62死　港媒：折射發展中國家底色</title>
-    <updated>2026-12-16T14:35:00+00:00</updated>
+    <updated>2026-12-16T17:06:58.816347+00:00</updated>
     <author>
       <name>廖文綺</name>
     </author>
@@ -1828,7 +1783,7 @@
 </p>
 <p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"/>
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"/>
+<p align="center"><img loading="lazy" src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 </p>
@@ -1852,7 +1807,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/acn/202612160325.aspx</id>
     <title>川習4會　陸委會：台海現狀不因中共錯假敘事改變</title>
-    <updated>2026-12-16T14:53:56.706488+00:00</updated>
+    <updated>2026-12-16T17:06:58.816347+00:00</updated>
     <author>
       <name>呂佳蓉</name>
     </author>
@@ -1873,7 +1828,7 @@
 </p>
 <p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"/>
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"/>
+<p align="center"><img loading="lazy" src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 </p>
@@ -1902,7 +1857,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/acn/202612160307.aspx</id>
     <title>李在明與習近平G20期間會晤 韓中2027年加強交流</title>
-    <updated>2026-12-16T14:53:56.706488+00:00</updated>
+    <updated>2026-12-16T17:06:58.816347+00:00</updated>
     <author>
       <name>廖文綺</name>
     </author>
@@ -1925,7 +1880,7 @@
 </p>
 <p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"/>
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"/>
+<p align="center"><img loading="lazy" src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 </p>
@@ -1952,7 +1907,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/acn/202612160279.aspx</id>
     <title>中日元首G20峰會場邊短暫交談　中國外交部未多說明</title>
-    <updated>2026-12-16T14:53:56.706488+00:00</updated>
+    <updated>2026-12-16T17:06:58.816347+00:00</updated>
     <author>
       <name>李雅雯</name>
     </author>
@@ -1977,7 +1932,7 @@
 </p>
 <p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"/>
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"/>
+<p align="center"><img loading="lazy" src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 </p>
@@ -2004,7 +1959,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/acn/202612160243.aspx</id>
     <title>評價雙城論壇 陸委會：中共未停止對台武力威嚇</title>
-    <updated>2026-12-16T14:53:56.706488+00:00</updated>
+    <updated>2026-12-16T17:06:58.816347+00:00</updated>
     <author>
       <name>呂佳蓉</name>
     </author>
@@ -2023,7 +1978,7 @@
 </p>
 <p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"/>
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"/>
+<p align="center"><img loading="lazy" src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 </p>
@@ -2153,7 +2108,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/afe/202612160361.aspx</id>
     <title>中信金併安泰銀　銀行合併基礎資產規模躍國銀第一</title>
-    <updated>2026-12-16T14:53:56.706488+00:00</updated>
+    <updated>2026-12-16T17:06:58.816347+00:00</updated>
     <author>
       <name>蘇思云</name>
     </author>
@@ -2184,7 +2139,7 @@
 </p>
 <p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"/>
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"/>
+<p align="center"><img loading="lazy" src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 </p>
@@ -2211,7 +2166,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/afe/202612160359.aspx</id>
     <title>跨入AI賽道　台鋼謝裕民：全力前進拚彎道超車</title>
-    <updated>2026-12-16T15:20:24.572765+00:00</updated>
+    <updated>2026-12-16T17:06:58.816347+00:00</updated>
     <author>
       <name>潘智義</name>
     </author>
@@ -2240,7 +2195,7 @@
 </p>
 <p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"/>
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"/>
+<p align="center"><img loading="lazy" src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 </p>
@@ -2326,7 +2281,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/afe/202612160355.aspx</id>
     <title>中信金併安泰銀　金管會：非傳統架構收件後依法審查</title>
-    <updated>2026-12-16T15:20:24.572765+00:00</updated>
+    <updated>2026-12-16T17:06:58.816347+00:00</updated>
     <author>
       <name>高華謙</name>
     </author>
@@ -2349,7 +2304,7 @@
 </p>
 <p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"/>
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"/>
+<p align="center"><img loading="lazy" src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 </p>
@@ -2374,7 +2329,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/afe/202612160351.aspx</id>
     <title>安泰銀行工會提4訴求　員工安置未協商完成不得送件</title>
-    <updated>2026-12-16T15:20:24.572765+00:00</updated>
+    <updated>2026-12-16T17:06:58.816347+00:00</updated>
     <author>
       <name>呂晏慈</name>
     </author>
@@ -2403,7 +2358,7 @@
 </p>
 <p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"/>
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"/>
+<p align="center"><img loading="lazy" src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 </p>
@@ -2429,7 +2384,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/afe/202612160349.aspx</id>
     <title>聯電通過1389億元預算供建置產能</title>
-    <updated>2026-12-16T14:53:56.706488+00:00</updated>
+    <updated>2026-12-16T17:06:58.816347+00:00</updated>
     <author>
       <name>張建中</name>
     </author>
@@ -2446,7 +2401,7 @@
 </p>
 <p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"/>
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"/>
+<p align="center"><img loading="lazy" src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 </p>
@@ -2471,7 +2426,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/afe/202612160347.aspx</id>
     <title>中信金310億併安泰銀首創「同股不同價」　估明年6月交割</title>
-    <updated>2026-12-16T15:20:24.572765+00:00</updated>
+    <updated>2026-12-16T17:06:58.816347+00:00</updated>
     <author>
       <name>呂晏慈</name>
     </author>
@@ -2516,7 +2471,7 @@
 </p>
 <p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"/>
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"/>
+<p align="center"><img loading="lazy" src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 </p>
@@ -2591,7 +2546,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/afe/202612160315.aspx</id>
     <title>00919成分股調整8進8出　文曄、技嘉等新入列</title>
-    <updated>2026-12-16T14:53:56.706488+00:00</updated>
+    <updated>2026-12-16T17:06:58.816347+00:00</updated>
     <author>
       <name>曾仁凱</name>
     </author>
@@ -2610,7 +2565,7 @@
 </p>
 <p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"/>
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"/>
+<p align="center"><img loading="lazy" src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 </p>
@@ -2738,7 +2693,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/afe/202612160283.aspx</id>
     <title>凱基投信：AI去槓桿成產業成熟重要轉折</title>
-    <updated>2026-12-16T14:53:56.706488+00:00</updated>
+    <updated>2026-12-16T17:06:58.816347+00:00</updated>
     <author>
       <name>曾仁凱</name>
     </author>
@@ -2767,7 +2722,7 @@
 </p>
 <p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"/>
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"/>
+<p align="center"><img loading="lazy" src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 </p>
@@ -2866,7 +2821,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/ait/202612160009.aspx</id>
     <title>紐約時報擴大與Google合作　授權AI產品使用新聞內容</title>
-    <updated>2026-12-16T15:20:24.572765+00:00</updated>
+    <updated>2026-12-16T17:06:58.816347+00:00</updated>
     <author>
       <name>張曉雯</name>
     </author>
@@ -2895,7 +2850,7 @@
 </p>
 <p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"/>
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"/>
+<p align="center"><img loading="lazy" src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 </p>
@@ -2923,7 +2878,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/ait/202612150283.aspx</id>
     <title>韓國3企業「全民AI」上線　李在明：重要里程碑</title>
-    <updated>2026-12-16T15:20:24.572765+00:00</updated>
+    <updated>2026-12-16T17:06:58.816347+00:00</updated>
     <author>
       <name>楊啟芳</name>
     </author>
@@ -2952,7 +2907,7 @@
 </p>
 <p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"/>
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"/>
+<p align="center"><img loading="lazy" src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 </p>
@@ -2978,7 +2933,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/ait/202612150157.aspx</id>
     <title>昔核試基地成無人機實驗室　衛星照揭中國空戰布局</title>
-    <updated>2026-12-16T14:53:56.706488+00:00</updated>
+    <updated>2026-12-16T17:06:58.816347+00:00</updated>
     <author>
       <name>張茗喧</name>
     </author>
@@ -3013,7 +2968,7 @@
 </p>
 <p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"/>
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"/>
+<p align="center"><img loading="lazy" src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 </p>
@@ -3170,7 +3125,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/ait/202612150027.aspx</id>
     <title>福斯德勒斯登廠轉型晶片設計中心　布局智慧駕駛</title>
-    <updated>2026-12-16T15:20:24.572765+00:00</updated>
+    <updated>2026-12-16T17:06:58.816347+00:00</updated>
     <author>
       <name>林尚縈</name>
     </author>
@@ -3209,7 +3164,7 @@
 </p>
 <p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"/>
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"/>
+<p align="center"><img loading="lazy" src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 </p>
@@ -3460,7 +3415,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/ahel/202612160337.aspx</id>
     <title>癌症新藥2027年再投入60億元　衛福部支持專款入法</title>
-    <updated>2026-12-16T14:53:56.706488+00:00</updated>
+    <updated>2026-12-16T17:06:58.816347+00:00</updated>
     <author>
       <name>沈佩瑤</name>
     </author>
@@ -3481,7 +3436,7 @@
 </p>
 <p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"/>
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"/>
+<p align="center"><img loading="lazy" src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 </p>
@@ -3504,7 +3459,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/ahel/202612160333.aspx</id>
     <title>電價凍漲　環團：不利能源轉型盼檢討</title>
-    <updated>2026-12-16T15:20:24.572765+00:00</updated>
+    <updated>2026-12-16T17:06:58.816347+00:00</updated>
     <author>
       <name>張雄風</name>
     </author>
@@ -3533,7 +3488,7 @@
 </p>
 <p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"/>
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"/>
+<p align="center"><img loading="lazy" src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 </p>
@@ -3658,7 +3613,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/ahel/202612160317.aspx</id>
     <title>調查：每5人就1人不清楚處方藥定義、非法購藥高4.6倍</title>
-    <updated>2026-12-16T14:53:56.706488+00:00</updated>
+    <updated>2026-12-16T17:06:58.816347+00:00</updated>
     <author>
       <name>沈佩瑤</name>
     </author>
@@ -3687,7 +3642,7 @@
 </p>
 <p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"/>
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"/>
+<p align="center"><img loading="lazy" src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 </p>
@@ -3710,7 +3665,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/ahel/202612160313.aspx</id>
     <title>遭質疑偏重移工權益　勞動部：3000多億預算用在本勞</title>
-    <updated>2026-12-16T14:53:56.706488+00:00</updated>
+    <updated>2026-12-16T17:06:58.816347+00:00</updated>
     <author>
       <name>吳欣紜</name>
     </author>
@@ -3735,7 +3690,7 @@
 </p>
 <p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"/>
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"/>
+<p align="center"><img loading="lazy" src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 </p>
@@ -3759,7 +3714,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/asoc/202612160345.aspx</id>
     <title>打詐2.0查扣245億元　116年接軌3.0全面防護</title>
-    <updated>2026-12-16T15:20:24.572765+00:00</updated>
+    <updated>2026-12-16T17:06:58.816347+00:00</updated>
     <author>
       <name>李念庭</name>
     </author>
@@ -3790,7 +3745,7 @@
 </p>
 <p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"/>
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"/>
+<p align="center"><img loading="lazy" src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 </p>
@@ -3944,7 +3899,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/asoc/202612160267.aspx</id>
     <title>竹市社區停車場坡道越界占地　法院判填平拆牆還地</title>
-    <updated>2026-12-16T14:53:56.706488+00:00</updated>
+    <updated>2026-12-16T17:06:58.816347+00:00</updated>
     <author>
       <name>郭宣彣</name>
     </author>
@@ -3965,7 +3920,7 @@
 </p>
 <p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"/>
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"/>
+<p align="center"><img loading="lazy" src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 </p>
@@ -4030,7 +3985,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/asoc/202612160247.aspx</id>
     <title>汪志冰涉詐領助理費1100萬元　士院裁准羈押禁見</title>
-    <updated>2026-12-16T15:20:24.572765+00:00</updated>
+    <updated>2026-12-16T17:06:58.816347+00:00</updated>
     <author>
       <name>林長順</name>
     </author>
@@ -4057,7 +4012,7 @@
 </p>
 <p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"/>
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"/>
+<p align="center"><img loading="lazy" src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 </p>
@@ -4082,7 +4037,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/asoc/202612160237.aspx</id>
     <title>蔡適陽一家捐贈救災車　強化北市搜救隊救援量能</title>
-    <updated>2026-12-16T15:20:24.572765+00:00</updated>
+    <updated>2026-12-16T17:06:58.816347+00:00</updated>
     <author>
       <name>黃麗芸</name>
     </author>
@@ -4109,7 +4064,7 @@
 </p>
 <p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"/>
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"/>
+<p align="center"><img loading="lazy" src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 </p>
@@ -4275,7 +4230,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/aloc/202612160323.aspx</id>
     <title>捷運萬大線第一期19列電聯車運抵　展開自動駕駛測試</title>
-    <updated>2026-12-16T15:20:24.572765+00:00</updated>
+    <updated>2026-12-16T17:06:58.816347+00:00</updated>
     <author>
       <name>葉蓁芸</name>
     </author>
@@ -4306,7 +4261,7 @@
 </p>
 <p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"/>
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"/>
+<p align="center"><img loading="lazy" src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 </p>
@@ -4487,7 +4442,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/aloc/202612160297.aspx</id>
     <title>德國聖誕市集桃園場18日登場　警籲搭大眾運輸</title>
-    <updated>2026-12-16T14:53:56.706488+00:00</updated>
+    <updated>2026-12-16T17:06:58.816347+00:00</updated>
     <author>
       <name>吳睿騏</name>
     </author>
@@ -4508,7 +4463,7 @@
 </p>
 <p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"/>
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"/>
+<p align="center"><img loading="lazy" src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 </p>
@@ -4530,7 +4485,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/aloc/202612160291.aspx</id>
     <title>台日雙「西湖」交流　富士山燈組進駐2027台灣燈會</title>
-    <updated>2026-12-16T14:53:56.706488+00:00</updated>
+    <updated>2026-12-16T17:06:58.816347+00:00</updated>
     <author>
       <name>管瑞平</name>
     </author>
@@ -4555,7 +4510,7 @@
 </p>
 <p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"/>
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"/>
+<p align="center"><img loading="lazy" src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 </p>
@@ -4696,7 +4651,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/acul/202612160321.aspx</id>
     <title>西魯凱族歌謠、東遷記憶集結成冊　嵐天樂集贈書給霧臺國小</title>
-    <updated>2026-12-16T16:09:00.067671+00:00</updated>
+    <updated>2026-12-16T17:06:58.816347+00:00</updated>
     <author>
       <name>黃郁菁</name>
     </author>
@@ -4721,7 +4676,7 @@
 </p>
 <p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"/>
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"/>
+<p align="center"><img loading="lazy" src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 </p>
@@ -4799,7 +4754,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/acul/202612160295.aspx</id>
     <title>讀墨電子書年度報告　受AI影響新書增4成、全站銷售成長34%</title>
-    <updated>2026-12-16T14:53:56.706488+00:00</updated>
+    <updated>2026-12-16T17:06:58.816347+00:00</updated>
     <author>
       <name>邱祖胤</name>
     </author>
@@ -4830,7 +4785,7 @@
 </p>
 <p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"/>
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"/>
+<p align="center"><img loading="lazy" src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 </p>
@@ -4966,7 +4921,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/acul/202612160153.aspx</id>
     <title>文化部115年預算案　公視解凍2.8億元、續凍2000萬</title>
-    <updated>2026-12-16T15:20:24.572765+00:00</updated>
+    <updated>2026-12-16T17:06:58.816347+00:00</updated>
     <author>
       <name>王寶兒</name>
     </author>
@@ -5005,7 +4960,7 @@
 </p>
 <p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"/>
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"/>
+<p align="center"><img loading="lazy" src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 </p>
@@ -5147,7 +5102,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/aspt/202612160353.aspx</id>
     <title>球芽基金新竹區頒獎　曾頌恩提醒小球員抱持感恩的心</title>
-    <updated>2026-12-16T14:53:56.706488+00:00</updated>
+    <updated>2026-12-16T17:06:58.816347+00:00</updated>
     <author>
       <name>蘇志畬</name>
     </author>
@@ -5168,7 +5123,7 @@
 </p>
 <p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"/>
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"/>
+<p align="center"><img loading="lazy" src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 </p>

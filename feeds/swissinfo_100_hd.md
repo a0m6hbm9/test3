@@ -1,3 +1,27 @@
+### 尼泊尔：8月洪灾导致4627人死亡或失踪
+
+*2026-12-16 14:35｜更新：2026-12-16 15:10｜SWI swissinfo.ch*
+
+尼泊尔：8月洪灾导致4627人死亡或失踪
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92554398.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社加德满都16日电） 尼泊尔国家灾害管理当局今天表示，8月发生的严重洪灾造成4627人死亡或失踪，修正这起被列为尼泊尔最严重自然灾害之一的伤亡数字。
+
+尼泊尔国家灾害管理机关发言人今天告诉法新社：「目前确认的死亡人数总计为4027人。」
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
+
+这项数字包括112名遗体已确认身分的罹难者，以及先前列为失踪、12月初正式宣告死亡的3915人，其中包括623名外籍人士。
+
+此外，当局正在办理另外541人的死亡宣告程序，其中包括38名外籍人士。当局也正在搜集另外59名被认为失踪的外籍人士的相关资料。
+
+在 Google 上优先显示 Swissinfo
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。
+
+
+---
 ### 台日签署经济架构协议　涵盖AI及半导体
 
 *2026-12-16 14:05｜更新：2026-12-16 14:35｜SWI swissinfo.ch*
@@ -678,6 +702,8 @@ Fed发布的预测也显示，官员预估2027年至少还会升息2次。
 
 纽约与纽泽西港口事务管理局表示，这起事故据通报有3人受伤，但均无生命危险。两架飞机上的乘客都已下机，并搭乘接驳巴士返回航厦。
 
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
+
 在 Google 上优先显示 Swissinfo
 
 在 Google 搜索结果中查看更多 Swissinfo 报道。
@@ -715,8 +741,6 @@ Fed发布的预测也显示，官员预估2027年至少还会升息2次。
 （法新社莫斯科15日电） 白俄罗斯国营通讯社报导，俄罗斯与乌克兰根据11月最新一轮直接谈判所达成协议，预计今明两天在白俄罗斯进行大规模换俘。
 
 白俄罗斯通讯社（Belta）今天在通讯软体Telegram表示：「俄罗斯与乌克兰之间最大规模换俘行动，将于12月15日及16日在白俄罗斯进行。」
-
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 该通讯社发布的影片显示，俄罗斯人权专员兰特拉托娃（Yana Lantratova）搭机抵达白俄东南部戈麦（Gomel）机场，准备执行换俘。
 
@@ -890,8 +914,6 @@ Fed发布的预测也显示，官员预估2027年至少还会升息2次。
 
 此内容发布于 2025年01月17日 自动驾驶车辆由软件而非人类司机控制。2024年，由百度运营的500辆自动驾驶出租车穿行在武汉街头。从2025年3月起，瑞士也正式批准此类车辆在公路上行驶。此项新策将给瑞士带来怎样的影响呢？
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
-
 在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
 
 <div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/chi/wp-content/themes/swissinfo-theme/assets/jti-certification.png?w=1200&ssl=1&quality=75" alt="符合JTI标准"></div><p align="center"><em>符合JTI标准</em></p>
@@ -1029,8 +1051,6 @@ Fed发布的预测也显示，官员预估2027年至少还会升息2次。
 （法新社法国蒙圣艾尼昂14日电） 推着载满病历的手推车穿梭在法国北部一间医院的走廊上，医事行政人员布莱（Christelle Bouley）将人工智慧（AI）形容为「剧变」，担心这项技术会剥夺她热爱的工作内容。
 
 「当初我在学习这门专业时所热爱的一切，都即将消失了，」现年55岁的布莱说道。
-
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 布莱对工作充满热忱，也愿意相信「协助病患」仍将是她职责的核心。她每天在卢昂（Rouen）以北蒙圣艾尼昂（Mont-Saint-Aignan）所任职医院内的医师与助产士开始看诊前，她都会先将当日病患的病历分送到妇科的各诊间。
 

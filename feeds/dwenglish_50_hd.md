@@ -1,3 +1,23 @@
+### UN peacekeepers from Nepal killed in Israeli strike in Syria
+
+*2026-12-16 16:30*
+
+Israel's military confirmed that an artillery shell hit a United Nations facility in southern Syria, expressing regret over the "unintended hit."
+
+標籤：News
+
+
+---
+### European Union and India sign 'landmark' trade deal
+
+*2026-12-16 16:12*
+
+The agreement signed between India and the EU will regulate free trade among approximately 2 billion people, accounting for about 25% of the global GDP. DW has the latest.
+
+標籤：News
+
+
+---
 ### Iran: How war and poverty are militarizing classrooms
 
 *2026-12-16 14:31*
@@ -88,7 +108,7 @@ Indigenous communities in Brazil's Amazon fear their lands are being polluted by
 
 
 ---
-### Germany news: AfD, Saxony-Anhalt votes to scrap public broadcast deal
+### Germany news: Saxony-Anhalt votes to scrap public broadcast deal
 
 *2026-12-16 07:45*
 
@@ -113,16 +133,6 @@ Never before has so much cocaine been produced, consumed and seized worldwide. E
 *2026-12-16 05:47*
 
 Pretti's killing prompted a nationwide outcry. He was one of several people killed by immigration and border patrol agents during President Trump's "Operation Metro Surge."
-
-標籤：News
-
-
----
-### India: Death toll in Asansol coal mine blast at 18, many still trapped
-
-*2026-12-16 05:22*
-
-The remains of 10 miners have been located inside the blast-struck mine in West Bengal. Seven "severely decomposed" bodies were recovered earlier in the morning. DW has the latest.
 
 標籤：News
 
@@ -183,16 +193,6 @@ Each year, tens of thousands of young people in Germany participate in voluntary
 *2026-12-15 17:59*
 
 The partial clearance comes after a legal battle that lasted years. Authorities deem the Rigaer Strasse 94 squat as a hub for the city's extreme-left anarchist scene. More than 50 people were detained in the operation.
-
-標籤：News
-
-
----
-### G20: No mention of Ukraine in final 'Doral Declaration'
-
-*2026-12-15 17:16*
-
-The White House has posted a "Doral Declaration" as the G20 summit coincluded in Miami, with much of it focusing on the potential of artificial intelligence, referred in the text as "Super Intelligence." DW has more.
 
 標籤：News
 

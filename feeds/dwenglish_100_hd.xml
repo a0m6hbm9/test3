@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-16T14:31:00+00:00</updated>
+  <updated>2026-12-16T16:30:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,28 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/un-peacekeepers-from-nepal-killed-in-israeli-strike-in-syria/a-80243384?maca=en-rss-en-all-1573-rdf</id>
+    <title>UN peacekeepers from Nepal killed in Israeli strike in Syria</title>
+    <updated>2026-12-16T16:30:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Israel's military confirmed that an artillery shell hit a United Nations facility in southern Syria, expressing regret over the "unintended hit."
+</p>]]></content>
+    <link href="https://www.dw.com/en/un-peacekeepers-from-nepal-killed-in-israeli-strike-in-syria/a-80243384?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Israel's military confirmed that an artillery shell hit a United Nations facility in southern Syria, expressing regret over the "unintended hit."</summary>
+    <category term="News"/>
+    <published>2026-12-16T16:30:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.dw.com/en/european-union-and-india-sign-landmark-trade-deal/live-80235556?maca=en-rss-en-all-1573-rdf</id>
+    <title>European Union and India sign 'landmark' trade deal</title>
+    <updated>2026-12-16T16:12:00+00:00</updated>
+    <content type="html"><![CDATA[<p>The agreement signed between India and the EU will regulate free trade among approximately 2 billion people, accounting for about 25% of the global GDP. DW has the latest.
+</p>]]></content>
+    <link href="https://www.dw.com/en/european-union-and-india-sign-landmark-trade-deal/live-80235556?maca=en-rss-en-all-1573-rdf"/>
+    <summary>The agreement signed between India and the EU will regulate free trade among approximately 2 billion people, accounting for about 25% of the global GDP. DW has the latest.</summary>
+    <category term="News"/>
+    <published>2026-12-16T16:12:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/iran-how-war-and-poverty-are-militarizing-classrooms/a-80239713?maca=en-rss-en-all-1573-rdf</id>
     <title>Iran: How war and poverty are militarizing classrooms</title>
@@ -110,12 +132,12 @@
     <published>2026-12-16T08:44:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.dw.com/en/germany-news-afd-saxony-anhalt-votes-to-scrap-public-broadcast-deal/live-80235752?maca=en-rss-en-all-1573-rdf</id>
-    <title>Germany news: AfD, Saxony-Anhalt votes to scrap public broadcast deal</title>
+    <id>https://www.dw.com/en/germany-news-saxony-anhalt-votes-to-scrap-public-broadcast-deal/live-80235752?maca=en-rss-en-all-1573-rdf</id>
+    <title>Germany news: Saxony-Anhalt votes to scrap public broadcast deal</title>
     <updated>2026-12-16T07:45:00+00:00</updated>
     <content type="html"><![CDATA[<p>The new AfD government in Saxony-Anhalt has got its first vote through the state parliament. It plans to scrap the state's contracts with the public broadcast system when they expire at the end of 2029. DW has more.
 </p>]]></content>
-    <link href="https://www.dw.com/en/germany-news-afd-saxony-anhalt-votes-to-scrap-public-broadcast-deal/live-80235752?maca=en-rss-en-all-1573-rdf"/>
+    <link href="https://www.dw.com/en/germany-news-saxony-anhalt-votes-to-scrap-public-broadcast-deal/live-80235752?maca=en-rss-en-all-1573-rdf"/>
     <summary>The new AfD government in Saxony-Anhalt has got its first vote through the state parliament. It plans to scrap the state's contracts with the public broadcast system when they expire at the end of 2029. DW has more.</summary>
     <category term="News"/>
     <published>2026-12-16T07:45:00+00:00</published>
@@ -141,17 +163,6 @@
     <summary>Pretti's killing prompted a nationwide outcry. He was one of several people killed by immigration and border patrol agents during President Trump's "Operation Metro Surge."</summary>
     <category term="News"/>
     <published>2026-12-16T05:47:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/india-death-toll-in-asansol-coal-mine-blast-at-18-many-still-trapped/live-80235556?maca=en-rss-en-all-1573-rdf</id>
-    <title>India: Death toll in Asansol coal mine blast at 18, many still trapped</title>
-    <updated>2026-12-16T05:22:00+00:00</updated>
-    <content type="html"><![CDATA[<p>The remains of 10 miners have been located inside the blast-struck mine in West Bengal. Seven "severely decomposed" bodies were recovered earlier in the morning. DW has the latest.
-</p>]]></content>
-    <link href="https://www.dw.com/en/india-death-toll-in-asansol-coal-mine-blast-at-18-many-still-trapped/live-80235556?maca=en-rss-en-all-1573-rdf"/>
-    <summary>The remains of 10 miners have been located inside the blast-struck mine in West Bengal. Seven "severely decomposed" bodies were recovered earlier in the morning. DW has the latest.</summary>
-    <category term="News"/>
-    <published>2026-12-16T05:22:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/cuba-to-grant-presidential-pardon-to-more-than-700-prisoners/a-80235558?maca=en-rss-en-all-1573-rdf</id>
@@ -218,17 +229,6 @@
     <summary>The partial clearance comes after a legal battle that lasted years. Authorities deem the Rigaer Strasse 94 squat as a hub for the city's extreme-left anarchist scene. More than 50 people were detained in the operation.</summary>
     <category term="News"/>
     <published>2026-12-15T17:59:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/g20-no-mention-of-ukraine-in-final-doral-declaration/live-80214236?maca=en-rss-en-all-1573-rdf</id>
-    <title>G20: No mention of Ukraine in final 'Doral Declaration'</title>
-    <updated>2026-12-15T17:16:00+00:00</updated>
-    <content type="html"><![CDATA[<p>The White House has posted a "Doral Declaration" as the G20 summit coincluded in Miami, with much of it focusing on the potential of artificial intelligence, referred in the text as "Super Intelligence." DW has more.
-</p>]]></content>
-    <link href="https://www.dw.com/en/g20-no-mention-of-ukraine-in-final-doral-declaration/live-80214236?maca=en-rss-en-all-1573-rdf"/>
-    <summary>The White House has posted a "Doral Declaration" as the G20 summit coincluded in Miami, with much of it focusing on the potential of artificial intelligence, referred in the text as "Super Intelligence." DW has more.</summary>
-    <category term="News"/>
-    <published>2026-12-15T17:16:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/will-tougher-eu-trade-rules-change-southeast-asia/a-80229847?maca=en-rss-en-all-1573-rdf</id>

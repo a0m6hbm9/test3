@@ -100,6 +100,56 @@
 
 
 ---
+### 消息：黃仁勛向美國議員披露更多婚外情
+
+*2026-12-16 16:12*
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/jensen-huang-temoingage-congres-etats-unis-26165.JPG?w=1200&ssl=1&quality=75" alt="黃仁勛。"></div><p align="center"><em>黃仁勛。</em></p>
+
+《紐約時報》（New York Times）援引熟悉黃仁勛作機密證詞的人士報道稱，黃仁勛承認曾與臺灣一名女子以及至少另外一名外籍女子發生過性關系。 照片：Reuters / Eric Lee
+
+《紐約時報》（New York Times）援引熟悉黃仁勛作機密證詞的人士報道稱，黃仁勛承認曾與臺灣一名女子以及至少另外一名外籍女子發生過性關系。
+
+照片：Reuters / Eric Lee
+
+兩名熟悉證詞的消息人士向路透社透露，英偉達（亦稱輝達, Nvidia）首席執行官黃仁勛上周在閉門的國會聽證會上承認，自己曾與多名外籍人士發生婚外情。
+
+幾周前，美國總統特朗普和副總統萬斯（JD Vance）末向英偉達董事會施壓，令黃仁勛的首席執行官職務得以復職。最新披露的信息，或會加劇外界對黃仁勛是否適合繼續領導英偉達的審查。
+
+自從與黃樂（Alice Huang）以及英偉達醫療保健業務副總裁鮑威爾（Kimberly Powell）的婚外情曝光后，黃仁勛于今年11月辭職。路透社隨后援引兩名知情人士的話報道稱，黃仁勛還曾與另一名英偉達員工有過親密關系。
+
+黃樂曾擔任新加坡的英偉達客戶Megaspeed的首席執行官，而美國和新加坡當局正就該公司涉嫌向中國走私英偉達芯片一事展開調查，兩人的婚外情因而引起廣泛關注。
+
+有美國官員還指控黃樂與中國情報部門有聯系。北京否認了指控，而路透社未能聯系到她作回應。
+
+《紐約時報》報道，消息人士并未提供婚外情發生的具體時間線，但表示黃仁勛給人的印象是這些關系并非長期保持，他所提供的細節亦寥寥無幾。
+
+根據12月1日閉門會議的記錄，黃仁勛曾告訴眾議院外交事務委員會，他 不認為 自己在2023年1月1日之后，曾與黃樂以外的任何非美國人士發生過婚外情。
+
+官員一直在審查其言論是否前后矛盾，這或會導致嚴重法律后果。
+
+此次聽證會是黃仁勛在短短一周多的時間里第三次接受美國國會議員的質詢。
+
+知情人士透露，參議院銀行委員會的議員正準備就商務部長盧特尼克（Howard Lutnick）與英偉達的密切關系、其對涉嫌芯片走私事件的處理方式，以及商務部是否忽視了有關其出口管制正被規避的警告進行質詢。
+
+拜登政府時期的前商務部官員拉斯凱（Lorand Laskai）周一在社交平臺X上發文稱： 盧特尼克上任后，廢除了本可以阻止英偉達向東南亞中國空殼公司出售芯片的規定。
+
+特朗普的行為也可能受到審查。他持有英偉達的股票，而英偉達也有捐款資助特朗普建造其心儀的白宮新宴會廳。
+
+康涅狄格州民主黨參議員布盧門撒爾（Richard Blumenthal）上周表示，英偉達在2025年底決定將對白宮宴會廳的捐款從500萬美元提高到2500萬美元，這讓人對政府隨后批準其向中國出售芯片的決定產生了嚴重質疑。
+
+英偉達在上周的季度文件中承認，該公司正接受多個州調查。
+
+美國司法部長布蘭奇（Todd Blanche）今年11月表示，聯邦調查局正在調查黃樂是否為中國間諜。
+
+12月6日，布蘭奇表示沒有證據表明黃仁勛構成國家安全風險。他說，司法部認為英偉達是一個 良好的企業公民 。
+
+美國當局已 起訴一名中國商人 ，指控其在為Megaspeed工作期間試圖向中國走私英偉達的高性能芯片。
+
+Thomson Reuters et Agence France-Presse, avec les informations de CBC News. adaptation en chinois par Donna Chan.
+
+
+---
 ### 兩加籍機師死亡事故，紐約機場兩空中交通管制員被解雇
 
 *2026-12-16 15:29*
@@ -409,54 +459,6 @@ Abby Hughes de CBC News, adaptation en chinois par Donna Chan.
 不過，博丘爾基夫認為普京對俄羅斯經濟慘淡現狀了解，加上特朗普的共和黨在中期選舉失利后渴望取得重大外交政策勝利，這兩大因素疊加在一起，為結束戰爭創造了強有力的動因。
 
 Mike Crawley de CBC News et Sophie-Hélène Lebeuf de Radio-Canada. Adaptation en chinois par Donna Chan.
-
-
----
-### 梁杰財命案：17歲疑犯將在成人法庭受審
-
-*2026-12-14 18:01*
-
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/liang-jie-cai-new-york.jpg?w=1200&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
-
-2026年12月12日，美國民眾在紐約參加紀念全國梁杰財日（National Jacky Liang Day）的集會活動。 照片：Getty Images / Adam Gray
-
-2026年12月12日，美國民眾在紐約參加紀念全國梁杰財日（National Jacky Liang Day）的集會活動。
-
-照片：Getty Images / Adam Gray
-
-涉嫌在紐約市地鐵毆打中國移民梁杰財，令其最終不治死亡而面臨謀殺指控的17歲少年，將在成人法庭接受審判。檢察官周一指責他是命案的“主要挑釁者”。
-
-17歲被告加迪斯特（Naizaya Gaddist）周一在布魯克林法庭否認二級謀殺、過失殺人及襲擊等控罪。他與另一名現年13歲的少年，被指于11月25日將梁杰財追下地鐵列車、并在漢密爾頓堡公園大道（Fort Hamilton Parkway） 地鐵站站臺上對其實施毆打導致其死亡。
-
-42歲任職廚師的梁杰財 頭部遭受重創，留醫一九天后，在12月4日不治身亡 。
-
-加迪斯特最初因謀殺未遂及其他罪名被捕，但在梁去世后才被改控二級謀殺。
-
-另一名青少年則在布魯克林家庭法院面臨指控，該法院專門審理因年齡過小而無法承擔刑事責任的未成年人案件。案發時他12歲，現年13歲。
-
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/new-york-jie-cai-manifestation-mamdani-violence.jpg?w=1200&ssl=1&quality=75" alt="人們示威。"></div><p align="center"><em>人們示威。</em></p>
-
-梁杰財的慘劇，除了令外界對非常婉惜外，也對兒童犯下嚴重罪行的刑罰、亞裔在美國受歧視等問題引起激烈討論。 照片：Getty Images / Ryan Murphy
-
-梁杰財的慘劇，除了令外界對非常婉惜外，也對兒童犯下嚴重罪行的刑罰、亞裔在美國受歧視等問題引起激烈討論。
-
-照片：Getty Images / Ryan Murphy
-
-同案被捕的一名來自康涅狄格州的15歲少女，預計將于周一稍後在家庭法院出庭，法官將考慮在候審期間將其交由家人看管。
-
-她未被指控參與致命毆打，但檢方律師認為她升級了引發該事件的沖突。她同時面臨逃票跳過旋轉閘機乘車，以及威脅和企圖襲擊等輕罪指控。
-
-根據州法律，只有這名17歲少年可以在成人法庭受審，一旦定罪，他可能面臨終身監禁。
-
-相比之下，現年13歲的少年如果被裁定負有責任，最初面臨的最高處罰為18個月拘留，不過法官日后仍可下令延長其拘留年限。
-
-周六，數千名示威者參加了美加及世界各地為悼念蔡良杰而舉行的集會、游行和守夜活動。
-
-溫哥華吳姓集會組織者 Moxie Wu 表示： 我們看到了Jacky 的遭遇，我們感到憤怒，感到悲傷，也感到無力。
-
-梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
-
-The Associated Press, adaptation en chinois par Donna Chan.
 
 
 ---
@@ -3174,8 +3176,6 @@ Camille Lee最后表示，她更希望大家在游行結束之后，能夠重新
 
 <div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/a-girl-w-sign.jpg?w=1200&ssl=1&quality=75"></div>
 
-部分城市的銷量跌幅更為顯著。與去年同期相比，蒙特利爾的房屋銷量下跌16.6%，卡爾加里下跌12.4%。
-
 
 ---
 ### 【報道】聲援梁杰財：加拿大多個城市本周六舉行悼念集會
@@ -3266,10 +3266,6 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 
 <div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/a-girl-w-sign.jpg?w=1200&ssl=1&quality=75" alt="sign"></div><p align="center"><em>sign</em></p>
 
-部分城市的銷量跌幅更為顯著。與去年同期相比，蒙特利爾的房屋銷量下跌16.6%，卡爾加里下跌12.4%。
-
-在美國佛羅里達州多拉爾（Doral）高爾夫俱樂部舉行的二十國集團峰會開幕式上，俄羅斯總統普京透過視頻向與會多國領導人表示，俄羅斯對烏克蘭發動的戰爭“并非入侵”。
-
 
 ---
 ### 【報道】經濟下行，加拿大藝術家如何面對沖擊？
@@ -3347,10 +3343,6 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 他希望，未來五年，自己的畫廊可以保持 小而精 的狀態，不盲目擴張，繼續踏實做有意義的展覽。
 
 <div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/a-girl-w-sign.jpg?w=1200&ssl=1&quality=75" alt="sign"></div><p align="center"><em>sign</em></p>
-
-部分城市的銷量跌幅更為顯著。與去年同期相比，蒙特利爾的房屋銷量下跌16.6%，卡爾加里下跌12.4%。
-
-在美國佛羅里達州多拉爾（Doral）高爾夫俱樂部舉行的二十國集團峰會開幕式上，俄羅斯總統普京透過視頻向與會多國領導人表示，俄羅斯對烏克蘭發動的戰爭“并非入侵”。
 
 
 ---
@@ -3476,10 +3468,6 @@ Guillaume Côté是 Ensemble pour les sans-abris 組織的發起人，過去三�
 
 <div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/a-girl-w-sign.jpg?w=1200&ssl=1&quality=75" alt="sign"></div><p align="center"><em>sign</em></p>
 
-部分城市的銷量跌幅更為顯著。與去年同期相比，蒙特利爾的房屋銷量下跌16.6%，卡爾加里下跌12.4%。
-
-在美國佛羅里達州多拉爾（Doral）高爾夫俱樂部舉行的二十國集團峰會開幕式上，俄羅斯總統普京透過視頻向與會多國領導人表示，俄羅斯對烏克蘭發動的戰爭“并非入侵”。
-
 
 ---
 ### 【評論】傳染病學家王培忠：對錯誤及虛假信息要始終保持警惕
@@ -3571,10 +3559,6 @@ Dr. Yoo表示，二十年前，人們對健康有任何疑問，會去咨詢醫�
 不過，我們沒有政府固定的資助，需要不斷就具體項目進行申請，希望為社區健康做更多的事情。
 
 <div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/a-girl-w-sign.jpg?w=1200&ssl=1&quality=75" alt="sign"></div><p align="center"><em>sign</em></p>
-
-部分城市的銷量跌幅更為顯著。與去年同期相比，蒙特利爾的房屋銷量下跌16.6%，卡爾加里下跌12.4%。
-
-在美國佛羅里達州多拉爾（Doral）高爾夫俱樂部舉行的二十國集團峰會開幕式上，俄羅斯總統普京透過視頻向與會多國領導人表示，俄羅斯對烏克蘭發動的戰爭“并非入侵”。
 
 
 ---
@@ -3879,6 +3863,54 @@ Philip Drost de CBC News, adaptation en chinois par Donna Chan.
 她寫道： 他的生命并不廉價，我們的生命也不廉價。
 
 Natalie Stechyson de CBC News, adaptation en chinois par Donna Chan.
+
+
+---
+### 梁杰財命案：17歲疑犯將在成人法庭受審
+
+*2026-12-14 18:01*
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/liang-jie-cai-new-york.jpg?w=1200&ssl=1&quality=75" alt="民眾在集會。"></div><p align="center"><em>民眾在集會。</em></p>
+
+2026年12月12日，美國民眾在紐約參加紀念全國梁杰財日（National Jacky Liang Day）的集會活動。 照片：Getty Images / Adam Gray
+
+2026年12月12日，美國民眾在紐約參加紀念全國梁杰財日（National Jacky Liang Day）的集會活動。
+
+照片：Getty Images / Adam Gray
+
+涉嫌在紐約市地鐵毆打中國移民梁杰財，令其最終不治死亡而面臨謀殺指控的17歲少年，將在成人法庭接受審判。檢察官周一指責他是命案的“主要挑釁者”。
+
+17歲被告加迪斯特（Naizaya Gaddist）周一在布魯克林法庭否認二級謀殺、過失殺人及襲擊等控罪。他與另一名現年13歲的少年，被指于11月25日將梁杰財追下地鐵列車、并在漢密爾頓堡公園大道（Fort Hamilton Parkway） 地鐵站站臺上對其實施毆打導致其死亡。
+
+42歲任職廚師的梁杰財 頭部遭受重創，留醫一九天后，在12月4日不治身亡 。
+
+加迪斯特最初因謀殺未遂及其他罪名被捕，但在梁去世后才被改控二級謀殺。
+
+另一名青少年則在布魯克林家庭法院面臨指控，該法院專門審理因年齡過小而無法承擔刑事責任的未成年人案件。案發時他12歲，現年13歲。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/new-york-jie-cai-manifestation-mamdani-violence.jpg?w=1200&ssl=1&quality=75" alt="人們示威。"></div><p align="center"><em>人們示威。</em></p>
+
+梁杰財的慘劇，除了令外界對非常婉惜外，也對兒童犯下嚴重罪行的刑罰、亞裔在美國受歧視等問題引起激烈討論。 照片：Getty Images / Ryan Murphy
+
+梁杰財的慘劇，除了令外界對非常婉惜外，也對兒童犯下嚴重罪行的刑罰、亞裔在美國受歧視等問題引起激烈討論。
+
+照片：Getty Images / Ryan Murphy
+
+同案被捕的一名來自康涅狄格州的15歲少女，預計將于周一稍後在家庭法院出庭，法官將考慮在候審期間將其交由家人看管。
+
+她未被指控參與致命毆打，但檢方律師認為她升級了引發該事件的沖突。她同時面臨逃票跳過旋轉閘機乘車，以及威脅和企圖襲擊等輕罪指控。
+
+根據州法律，只有這名17歲少年可以在成人法庭受審，一旦定罪，他可能面臨終身監禁。
+
+相比之下，現年13歲的少年如果被裁定負有責任，最初面臨的最高處罰為18個月拘留，不過法官日后仍可下令延長其拘留年限。
+
+周六，數千名示威者參加了美加及世界各地為悼念蔡良杰而舉行的集會、游行和守夜活動。
+
+溫哥華吳姓集會組織者 Moxie Wu 表示： 我們看到了Jacky 的遭遇，我們感到憤怒，感到悲傷，也感到無力。
+
+梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
+
+The Associated Press, adaptation en chinois par Donna Chan.
 
 
 ---
@@ -4223,100 +4255,6 @@ Ariane Fournier de Radio-Canada, adaptation en chinois par Donna Chan.
 他說，只要我們能繼續抗爭，我們絕對會堅持下去。
 
 <div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/a-girl-w-sign.jpg?w=1200&ssl=1&quality=75" alt="sign"></div><p align="center"><em>sign</em></p>
-
-
----
-### 改名是移民融入的代價嗎？
-
-*2026-11-30 18:02*
-
-有學者指出，名字不僅會在日常生活中帶來不便，還可能成為遭受歧視的原因，成為求職或尋找租住房的阻礙。
-
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/wai-ching-mak-warren-winnipeg.png?w=1200&ssl=1&quality=75" alt="溫尼伯居民麥偉清（譯自Wai Ching Mak）。"></div><p align="center"><em>溫尼伯居民麥偉清（譯自Wai Ching Mak）。</em></p>
-
-為融入社會，許多移民會根據不同場合在常用名和官方名字之間切換。溫尼伯居民麥偉清（譯自Wai Ching Mak）就是其中之一。 照片：Fournie par Wai Ching Mak
-
-為融入社會，許多移民會根據不同場合在常用名和官方名字之間切換。溫尼伯居民麥偉清（譯自Wai Ching Mak）就是其中之一。
-
-照片：Fournie par Wai Ching Mak
-
-新移民有時在日常生活中會面臨社會壓力，為了融入而不得不修改或簡化自己的名字。對此，有語言人類學家向加拿大政府及社會作建議。
-
-2019年隨家人從香港移居溫尼伯的麥偉清（譯自Wai Ching Mak），習慣了大家叫他的英文名沃倫（Warren）。
-
-叫Wai、Ching還是Wai Ching？
-
-他回想起剛入職楓葉食品公司（Maple Leaf Foods）時，與同事的一些尷尬時刻： 我的安全帽上寫著我的中文名字拼寫。大家往往不知道該叫我Ching、Wai Ching還是Wai。
-
-為了方便融入公司，麥偉清請主管在安全帽上寫上Warren： 從此以后，大家叫我或者我自我介紹時都方便多了。
-
-自2007年抵達加拿大以來，反饑餓行動加拿大分會（Action contre la faim Canada）總監阿科（Onome Ako）一直拒絕別人將她的名字簡稱為 Ono ，并堅持捍衛自己和女兒的名字。
-
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/onome-ako-action-faim-nom.png?w=1200&ssl=1&quality=75" alt="反饑餓行動加拿大分會（Action contre la faim Canada）總監阿科（Onome Ako）。"></div>
-
-反饑餓行動加拿大分會（Action contre la faim Canada）總監阿科（Onome Ako）。 照片：Radio-Canada / Kaj Hasselriis
-
-反饑餓行動加拿大分會（Action contre la faim Canada）總監阿科（Onome Ako）。
-
-照片：Radio-Canada / Kaj Hasselriis
-
-近日，她在溫尼伯出席特魯多基金會（Fondation Pierre Elliott Trudeau）全國研討會時發表演講，提醒大眾接納新移民的第一步，就是尊重他們的名字。
-
-來自尼日利亞的阿科，強調名字在其約魯巴（Yoruba）文化中，代表著父母對孩子的寄望。
-
-她發現，新移民有時在日常生活中會面臨社會壓力，為了融入而不得不修改或簡化自己的名字。
-
-為了提高兒童及成人對這問題的認識，她去年出版了兒童讀物《我的名字叫基克洛莫》（Mon nom est Kikelomo），靈感源自她女兒在學校的親身經歷。目前湖首大學（Université Lakehead）在一門關于加拿大黑人經歷的課程中，也有使用該書。
-
-西安大略大學（Université de Western Ontario）語言人類學家彭內西（Karen Pennesi）指出，在官方姓名和日常借用名之間做出這種妥協，在移民群體中非常普遍。
-
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/karen-pennesi-sociologie-nom-discrimination.png?w=1200&ssl=1&quality=75" alt="西安大略大學（Université de Western Ontario）語言人類學家彭內西（Karen Pennesi）。"></div>
-
-西安大略大學（Université de Western Ontario）語言人類學家彭內西（Karen Pennesi）。 照片：The Western University of Ontario
-
-西安大略大學（Université de Western Ontario）語言人類學家彭內西（Karen Pennesi）。
-
-照片：The Western University of Ontario
-
-她表示，面對不斷向他人解釋和糾正讀音帶來的社交疲憊，有些人選擇根據場合切換名字。
-
-彭內西認為，名字不僅會在日常生活中帶來不便，還可能成為遭受歧視的原因。
-
-經濟學家奧雷奧普洛斯（Philip Oreopoulos）2011年在蒙特利爾、多倫多和溫哥華進行的大規模測試研究表明，帶有亞裔名字的求職者簡歷，獲得的面試回復率，比擁有英裔加拿大人名字的求職者低28%。
-
-彭內西說，住房領域也存在同樣現象：在尋找租房時，房東的回復率會因申請人名字的發音特征而有所不同。
-
-面對這些障礙，許多移民背景的人士選擇在調整自己的身份以方便生活。
-
-2016年，多倫多大學針對大學生和應屆畢業生的一項調查發現，約三分之一受訪者曾通過修改名字來 漂白 簡歷。
-
-曼尼托巴省法語新移民接待中心（Accueil francophone）安置項目經理恩坦布韋（Boris Ntambwe）表示，接受該機構協助的新移民，通常并不打算改名。
-
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/boris-ntambwe-accueil-francophone-winnipeg-arrive-afghans.png?w=1200&ssl=1&quality=75" alt="曼尼托巴省法語新移民接待中心（Accueil francophone）安置項目經理恩坦布韋（Boris Ntambwe）。"></div><p align="center"><em>曼尼托巴省法語新移民接待中心（Accueil francophone）安置項目經理恩坦布韋（Boris Ntambwe）。</em></p>
-
-曼尼托巴省法語新移民接待中心（Accueil francophone）安置項目經理恩坦布韋（Boris Ntambwe）在抵達加拿大時，其中間名在行政文件上被刪除。 照片：Radio-Canada / Karen Pauls
-
-曼尼托巴省法語新移民接待中心（Accueil francophone）安置項目經理恩坦布韋（Boris Ntambwe）在抵達加拿大時，其中間名在行政文件上被刪除。
-
-照片：Radio-Canada / Karen Pauls
-
-不過，反倒是某些行政文件，可能會出現姓名問題。
-
-來自剛果民主共和國的恩坦布韋說，在他辦理定居手續時，加拿大移民部門將他的中間名布卡薩（Bukasa）從身份證件上刪除了。
-
-我感到很遺憾……中間名代表著家族中一位受人尊敬的長輩。 他表示自己已備齊向省政府申請改名的文件，但手續費需要120元。
-
-彭內西說，加拿大的規范和計算機系統往往套用固定模式，并非所有名字都能契合其中，這導致了行政困難和令人感到格格不入的疏離感。
-
-她對此發布了一系列建議，以幫助名字源自其他文化背景的人士，更順利地融入社會。
-
-她建議放寬行政和數字化表格的限制（如設置更長的單一姓名欄、允許使用重音符號及非拉丁字母）。
-
-在人際層面上，她呼吁避免偏見和強加綽號，只需直接詢問如何正確拼讀對方的名字即可。
-
-2022年，曼省修改了行政表格，允許原住民正式登記其傳統名字。該法律允許登記單一名字（無姓氏）、使用原住民語言特有的字符和符號，并取消了名字的字數上限。
-
-Tiago Roy de Radio-Canada, adaptation en chinois par Donna Chan.
 
 
 ---
@@ -4918,56 +4856,6 @@ La Presse canadienne，adaptation en chinois par Yan Liang
 
 
 ---
-### 消息：黃仁勛向美國議員披露更多婚外情
-
-*2026-12-16 16:12*
-
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/jensen-huang-temoingage-congres-etats-unis-26165.JPG?w=1200&ssl=1&quality=75" alt="黃仁勛。"></div><p align="center"><em>黃仁勛。</em></p>
-
-《紐約時報》（New York Times）援引熟悉黃仁勛作機密證詞的人士報道稱，黃仁勛承認曾與臺灣一名女子以及至少另外一名外籍女子發生過性關系。 照片：Reuters / Eric Lee
-
-《紐約時報》（New York Times）援引熟悉黃仁勛作機密證詞的人士報道稱，黃仁勛承認曾與臺灣一名女子以及至少另外一名外籍女子發生過性關系。
-
-照片：Reuters / Eric Lee
-
-兩名熟悉證詞的消息人士向路透社透露，英偉達（亦稱輝達, Nvidia）首席執行官黃仁勛上周在閉門的國會聽證會上承認，自己曾與多名外籍人士發生婚外情。
-
-幾周前，美國總統特朗普和副總統萬斯（JD Vance）末向英偉達董事會施壓，令黃仁勛的首席執行官職務得以復職。最新披露的信息，或會加劇外界對黃仁勛是否適合繼續領導英偉達的審查。
-
-自從與黃樂（Alice Huang）以及英偉達醫療保健業務副總裁鮑威爾（Kimberly Powell）的婚外情曝光后，黃仁勛于今年11月辭職。路透社隨后援引兩名知情人士的話報道稱，黃仁勛還曾與另一名英偉達員工有過親密關系。
-
-黃樂曾擔任新加坡的英偉達客戶Megaspeed的首席執行官，而美國和新加坡當局正就該公司涉嫌向中國走私英偉達芯片一事展開調查，兩人的婚外情因而引起廣泛關注。
-
-有美國官員還指控黃樂與中國情報部門有聯系。北京否認了指控，而路透社未能聯系到她作回應。
-
-《紐約時報》報道，消息人士并未提供婚外情發生的具體時間線，但表示黃仁勛給人的印象是這些關系并非長期保持，他所提供的細節亦寥寥無幾。
-
-根據12月1日閉門會議的記錄，黃仁勛曾告訴眾議院外交事務委員會，他 不認為 自己在2023年1月1日之后，曾與黃樂以外的任何非美國人士發生過婚外情。
-
-官員一直在審查其言論是否前后矛盾，這或會導致嚴重法律后果。
-
-此次聽證會是黃仁勛在短短一周多的時間里第三次接受美國國會議員的質詢。
-
-知情人士透露，參議院銀行委員會的議員正準備就商務部長盧特尼克（Howard Lutnick）與英偉達的密切關系、其對涉嫌芯片走私事件的處理方式，以及商務部是否忽視了有關其出口管制正被規避的警告進行質詢。
-
-拜登政府時期的前商務部官員拉斯凱（Lorand Laskai）周一在社交平臺X上發文稱： 盧特尼克上任后，廢除了本可以阻止英偉達向東南亞中國空殼公司出售芯片的規定。
-
-特朗普的行為也可能受到審查。他持有英偉達的股票，而英偉達也有捐款資助特朗普建造其心儀的白宮新宴會廳。
-
-康涅狄格州民主黨參議員布盧門撒爾（Richard Blumenthal）上周表示，英偉達在2025年底決定將對白宮宴會廳的捐款從500萬美元提高到2500萬美元，這讓人對政府隨后批準其向中國出售芯片的決定產生了嚴重質疑。
-
-英偉達在上周的季度文件中承認，該公司正接受多個州調查。
-
-美國司法部長布蘭奇（Todd Blanche）今年11月表示，聯邦調查局正在調查黃樂是否為中國間諜。
-
-12月6日，布蘭奇表示沒有證據表明黃仁勛構成國家安全風險。他說，司法部認為英偉達是一個 良好的企業公民 。
-
-美國當局已 起訴一名中國商人 ，指控其在為Megaspeed工作期間試圖向中國走私英偉達的高性能芯片。
-
-Thomson Reuters et Agence France-Presse, avec les informations de CBC News. adaptation en chinois par Donna Chan.
-
-
----
 ### 印度總理莫迪訪加辦數萬人造勢集會，場外示威者迎以黃色卡利斯坦旗幟
 
 *2026-12-11 22:59*
@@ -5297,10 +5185,6 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 照片：Radio Canada International / Samir Bendjafer
 
 <div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/a-girl-w-sign.jpg?w=1200&ssl=1&quality=75" alt="sign"></div><p align="center"><em>sign</em></p>
-
-部分城市的銷量跌幅更為顯著。與去年同期相比，蒙特利爾的房屋銷量下跌16.6%，卡爾加里下跌12.4%。
-
-在美國佛羅里達州多拉爾（Doral）高爾夫俱樂部舉行的二十國集團峰會開幕式上，俄羅斯總統普京透過視頻向與會多國領導人表示，俄羅斯對烏克蘭發動的戰爭“并非入侵”。
 
 
 ---

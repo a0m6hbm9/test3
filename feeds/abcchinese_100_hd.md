@@ -1862,7 +1862,7 @@ ABC已向中国商务部和中国驻澳大利亚大使馆寻求回应。
 
 这一切始于一道曾在1972年端给尼克松的菜。如今，北京正借用同样的舞台来重塑台湾问题。中国正在推进一种更为缓慢的策略：通过经济激励和政治接触来影响台湾的未来。
 
-<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/c132013c28d0f1f5e6ba2ce50d9a4293?w=1200&ssl=1&quality=75" alt="A man standing in the front of some apartment building"></div><p align="center"><em>A man standing in the front of some apartment building</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fc132013c28d0f1f5e6ba2ce50d9a4293&q=75" alt="A man standing in the front of some apartment building"></div><p align="center"><em>A man standing in the front of some apartment building</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fd1d1aceb73f25cfef27fb17f5f5c76a1&q=75" alt="郑丽文于去年底当选为台湾主要反对党国民党主席。"></div><p align="center"><em>郑丽文于去年底当选为台湾主要反对党国民党主席。</em></p>
 
