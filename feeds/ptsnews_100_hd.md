@@ -1,3 +1,75 @@
+### 蔣萬安：兩岸軍機艦對峙減少 雙城和平對話共好會越多
+
+*2026-12-16 12:55｜陳昌維*
+
+台北上海雙城論壇今（16）日登場，主論壇由藝人陶晶瑩主持。而在兩岸城市交流的同時，共機艦擾台也不間斷，台北市長蔣萬安喊話，兩岸飛機船艦的呼嘯與對峙越少，雙城和平對話的共好就會越多。
+
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305047/conversions/nzyX3jDlmToOZh6FuzxdS6YvvHVmmnZ8N5zNaHzm-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
+
+主持人陶晶瑩表示，「看到我本人覺得很漂亮對不對？醫美也是要做的，希望將來台北跟上海也能有這方面的交流。」
+
+台北上海雙城論壇16日登場，由藝人陶晶瑩擔綱主持，打破論壇創辦以來由官員、學者或企業界人士主持的慣例，陶晶瑩開場笑稱自己是「資深台北市民」，當然要關心論壇內容。
+
+雙方簽署「時尚產業」及「交通經驗」合作備忘錄，台北市長蔣萬安擔任見證人。不過，兩岸城市交流同時，共機艦擾台也不間斷，國防部公布15日一整天偵獲共機2架次、共艦7艘次及1艘公務船在台海周邊活動。
+
+蔣萬安表示，「對話才能促進共好，和平才能追求美好，在當下兩岸飛機船艦的呼嘯與對峙越少，雙城和平對話的共好與美好就會越多，我始終堅信雙城好、兩岸好。」
+
+而上海市副市長盧山前一晚在歡迎酒會致詞，以「親」字為主軸，總結強調「兩岸一家親」；在主論壇上15分鐘的談話則相當生活化，主要聚焦城市交流。
+
+盧山表示，「對我們每個人來說，同時面對的還有2座城，1座在身外、1座在心間，身外之城決定了我們能夠走多遠，而心間之城決定了我們是否願意回來。」
+
+公視新聞記者黃姵涵在現場指出，「第17屆台北上海雙城論壇由台北主辦，雙方至今累積已經簽署了51項合作備忘錄，後續實際效益如何？也引發各界持續關注。」
+
+
+---
+### 境外業者招攬設衛星定位基準站 我國安局判定有疑慮將查緝
+
+*2026-12-16 12:34｜更新：2026-12-16 13:10｜張國樑*
+
+境外業者「GEODNET」日前刊登中文廣告，祭出每年支付500美元，加上免費的定位服務，吸引民眾架設全球導航衛星系統GNSS基準站。不過，該系統爆出涉及中國軍工體系，可能用來提升中共飛彈跟無人機攻擊精準度；而業者否認跟共軍有任何關連，也緊急關閉台灣機台的分布圖。國安局長蔡明彥表示，掌握全台47個站點位置、約涵蓋70個軍事營區，判斷有國安疑慮，將展開全面查緝。
+
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305048/conversions/L9fzxAZoQZU4EKkyMJ3AWLaZQudC4ZKwKByWNA3z-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
+
+標榜組裝簡單，外觀是圓盤形狀的基準站，只要架設在屋頂上，就能提升周遭的GPS精準度，境外高精度定位服務業者「GEODNET」日前刊登中文廣告，祭出每年支付500美元的誘因，加上免費的定位服務，吸引台灣民眾架設全球導航衛星系統GNSS基準站。
+
+目前全台已安裝47座基準站，卻潛藏國安危機，因為這套系統被爆出涉及中國軍工體系，可能用來提升中共飛彈跟無人機攻擊精準度。不過業者否認跟共軍有關聯，並停止在台宣傳，關閉台灣機台的分布圖。但國安局長蔡明彥表示，經判定有國安疑慮，已掌握所有站點位置，會全面查緝。
+
+蔡明彥指出，「47個位置有掌握，有的包括門牌號碼都有掌握，它周邊20公里它涵蓋的範圍，大概有70座的軍事營區，包含清泉崗基地。背後是不是有一個協力組織性網絡，在協助中共做軍事目標的定位工作。」
+
+中共滲透台灣手段越來越多元，還傳出利用黑幫，在營區附近經營地下錢莊、小吃店，透過借錢吸引國軍官兵投共換取情資，引起國安單位注意。蔡明彥表示，去（2025）年年初全面盤點國防部、海巡署的營區，已掌握630處有問題的場所。
+
+蔡明彥指出，「有可能變成是中共利用這些據點，來經營我們部隊的人際關係，或是來誘拉、利誘吸取相關的軍事情報作為一個交換。」
+
+針對境外勢力介入今（2026）年九合一大選的樣態，蔡明彥觀察，中共運用AI工具生成大量社群媒體帳號，發布大量圖卡文字及擬真化影音傳散，並透過大數據分析，針對不同受眾進行投放。
+
+蔡明彥表示，「本局也開始運用這些AI AGENT的系統，來進行這些海量的偵訊查找跟溯源，那在今年9月啟用之後，就是希望透過這次的九合一大選來做相關的驗證。」
+
+為了反制中共精準介選，國安局運用AI查找、追溯這些問題帳號，蔡明彥表示，將今年選舉作為2028總統大選的操兵，已建立通報跟查處的機制。
+
+
+---
+### 雲林斗六市長選舉重新計票 地院：84票匭預計1日內完成
+
+*2026-12-16 12:34｜更新：2026-12-16 13:10｜王威雄*
+
+雲林縣斗六市長競爭激烈，民進黨尹令瑛以27票之差，敗給國民黨黃尤美，今（16）日上午重新計票，共14組人力針對84個票匭、近5萬9000張選票全面驗票，預計1個天工作天能將重新計票完成。
+
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305049/conversions/BCxSMTxJIUhXNFiPuDHW8gXn04E9JnbxCJsjfTUF-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
+
+16日上午8時半，雙方候選人驗票代表一一進入斗六市公所，進行斗六市長選舉重新計票工作。九合一選舉斗六市長，民進黨籍尹令瑛以27票之差敗給國民黨籍黃尤美，尹令瑛向雲林地方法院聲請驗票。
+
+尹令瑛表示，「應該是我們尊重每一票，尤其我們有這麼多支持者，他們對斗六其實是蠻期待的，我希望今天大家都在公平、公正、公開，在司法的見證之下，能夠讓我們的市民信任。」
+
+黃尤美回應，「也尊重那個司法檢驗，那當然是公平、公開、公正的方式，我希望我們所有團體都是這樣子的信念，我相信最終水落石出，讓大家相信我們這邊是依照開票的結果。」
+
+尹令瑛表示，開票當天，有投開票所記錄疑似跟中選會公告有落差，還有超過千張無效票，她才覺得有必要聲請驗票。而黃尤美則說，對方聲請驗票她欣然接受，也會尊重司法檢驗。而雲林地方法院16日派出60名工作人員，分成14組進行重新計票工作。
+
+雲林地方法院庭長王子榮說明，「先前已完成雲林縣長重新計票，所以包括程序、流程還有相關人員，其實都相當熟悉這樣的過程。那我們今天是排定14組法官以及支援人員一起驗票，也通知雙方，我想今天會非常的順利，希望期程上能在今天把相關的票重新計算完畢。」
+
+雲林地方法院表示，斗六市長選舉重新計票工作約1天可完成，但後續還要核對每組選票把正確總票數統計，再依法通知雲林縣選委會進行結果公告。
+
+
+---
 ### 台積電赴德州建半導體園區 州長宣布批准台幣逾86億元補助
 
 *2026-12-16 12:26｜更新：2026-12-16 12:26｜謝承恩*
@@ -2183,51 +2255,3 @@ Tuy nhiên, theo các báo cáo gần đây cho thấy một số tài khoản T
 ==Chủ tịch Lưu Ngạn Bá // Hiệp hội Phát triển An ninh Kỹ thuật số Đài Loan== Tin tặc có thể thông qua các trang web lợi dụng một số lỗ hổng có thể phát tán mã độc hoặc các phương thức tấn công khác.
 
 Giới chuyên gia khuyến cáo người dùng nên cấp quyền cho AI một cách phù hợp và xác định rõ ràng các nguyên tắc hành vi, yêu cầu AI phải được sự đồng ý trước khi thực hiện giao dịch hoặc gửi tin nhắn. Đồng thời, tránh để một AI duy nhất xử lý tất cả các nhiệm vụ và ngăn chặn sự chồng chéo nhiệm vụ giữa các AI khác nhau, điều này có thể dẫn đến các đơn đặt hàng hoặc phản hồi trùng lặp. Nền tảng cũng nên tăng cường các cơ chế bảo mật, công khai rõ ràng thông tin mà AI truy cập và lưu giữ hồ sơ hoạt động để theo dõi và xác minh sau này.
-
-
----
-### Hiểm họa xâm nhập làn xe cơ giới: Kẻ nằm đường, người lao xe
-
-*2026-12-14 18:20｜Quốc Đạt*
-
-Gần đây liên tục ghi nhận những sự cố nguy hiểm do người đi bộ xâm nhập vào làn xe cơ giới. Rạng sáng thứ Bảy tuần trước, tại Tân Bắc, một cô gái bất ngờ chạy ra đường chặn xe, sau đó nằm xuống mặt đường, bị nhiều ô tô cán qua và tử vong tại chỗ. Trước đó một ngày, trên Cao tốc số 3 đoạn qua địa phận Nam Đầu, một người đàn ông thản nhiên đi bộ giữa dòng xe đang chạy với tốc độ cao, may mắn được người dân kịp thời kéo ra khỏi khu vực nguy hiểm.
-
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304861/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
-
-Trưa ngày 11, trên cao tốc số 3 đoạn qua Nam Đầu, một người đàn ông bất ngờ lao vào làn xe, trèo qua dải phân cách giữa đường rồi liên tục di chuyển qua lại giữa các dòng phương tiện lưu thông theo hai chiều, thậm chí còn bị ô tô va quệt. May mắn, người dân đã kịp thời đưa người này ra khỏi khu vực nguy hiểm. Sau khi nhận được tin báo, cảnh sát đã đưa người đàn ông về trụ sở, lập biên bản xử lý vi phạm theo quy định pháp luật và chuyển hồ sơ để xử lý.
-
-Trong khi đó, vào rạng sáng ngày 12, tại khu Trung Hòa, thành phố Tân Bắc, đã xảy ra một vụ tai nạn giao thông chết người. Một cô gái chưa rõ nguyên nhân đã tự ý chặn xe giữa đường, sau đó nằm ngang trên làn đường và bị nhiều xe ô tô liên tiếp cán qua, dẫn đến tử vong ngay tại chỗ. Cảnh sát đã trích xuất camera giám sát để xác minh danh tính của nạn nhân, đồng thời triệu tập các tài xế liên quan đến làm việc.
-
-
----
-### Tháp Songling Star ở Nam Đầu khai trương đón du khách
-
-*2026-12-14 18:20｜Minh Hà*
-
-Tháp Songling Star tại Nam Đầu đã lần đầu mở cửa đón khách vào thứ 7 tuần trước. Ở độ cao 50m trên thân tháp, có lối đi bằng kính trong suốt trên không, thử thách lòng can đảm của du khách. Đứng trên đỉnh tháp, du khách còn có thể phóng tầm mắt bao quát toàn cảnh đồng bằng Chương Hóa, và dãy núi Ngọc Sơn; tuy nhiên hiện điểm du lịch này vẫn đang trong quá trình đấu thầu ủy thác vận hành nên chưa mở cửa toàn bộ các hạng mục.
-
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304860/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
-
-Du khách cẩn thận bước lên lối đi bằng kính trong suốt, nơi họ có thể chiêm ngưỡng toàn cảnh núi non xanh tươi và những đồn trà bên dưới, nhưng đây cũng là một thử thách lớn đối với lòng can đảm. Khi leo lên đỉnh tháp, du khách không chỉ được ngắm nhìn phong cảnh đồng bằng Chương Hóa mà còn có thể nhìn thấy dãy núi Ngọc Sơn ở phía xa vào những ngày trời quang đãng, khiến những người tới trải nghiệm đầu tiên phải thốt lên rằng thật đáng giá.
-
-==Du khách== Đài quan sát rất đẹp nhất định phải đến đây để trải nghiệm.
-
-==Du khách== Cũng giống như những con đường mòn bình thường, bạn hãy nhìn lên và nhìn về phía trước đừng nhìn xuống, nếu không bạn sẽ càng ngày càng sợ hãi.
-
-Tòa tháp quan sát Songling Star này nằm cạnh chùa Songboling Shoutian, một trung tâm tôn giáo ở địa phương, với tổng chiều cao 58 mét và một công viên rộng 333 mét vuông, hy vọng trở thành một điểm du lịch mới.
-
-==Phó Tổng thư ký Giản Dục Dân // Chính quyền huyện Nam Đầu== Hiện chính quyền huyện có kế hoạch giao cho công ty tư nhân vận hành. Hiện tại đang trong quá trình đấu thầu, vào khoảng giữa năm sau để xem liệu có được trúng thầu suôn sẻ hay không.
-
-Trước mắt, công viên vẫn trong giai đoạn thu hút đầu tư, ngày khai trương và thông tin bán vé vẫn chưa được công bố. Theo các học giả du lịch phân tích, sự biến động trong sự bùng nổ du lịch nội địa, cùng với chi phí vận hành tăng cao, đã khiến các doanh nghiệp thận trọng hơn khi tham gia vận hành. Nên đề xuất chính phủ cần nắm rõ nhu cầu của các doanh nghiệp trước khi đấu thầu, cung cấp các điều kiện hoạt động thuận lợi và tích hợp các nguồn tài nguyên du lịch xung quanh để tăng tính thu hút đầu tư và đảm bảo hoạt động suôn sẻ trong tương lai.
-
-
----
-### Mỹ sắp ký thỏa thuận thương mại với Việt Nam tại Hội nghị G20
-
-*2026-12-14 18:19｜Quốc Đạt*
-
-Trước thềm hội nghị G20 diễn ra tại Miami (Mỹ) vào ngày 14, Đại diện Thương mại Mỹ Jamieson Greer cho biết Việt Nam đã đồng ý xóa bỏ thuế quan đối với một số mặt hàng công nghiệp và nông sản của Mỹ. Hai bên dự kiến ký kết thỏa thuận thương mại trong khuôn khổ hội nghị. Việt Nam kỳ vọng thỏa thuận này sẽ giúp Mỹ giảm thuế nhập khẩu đối với hàng hóa Việt Nam, tránh tác động từ mức thuế có thể lên tới 35%.
-
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304859/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
-
-Đại diện Thương mại Mỹ, ông Jamieson Greer tiết lộ, Việt Nam đã đồng ý xóa bỏ thuế quan đối với hàng hóa công nghiệp của Mỹ và miễn thuế đối với gần như toàn bộ nông sản Mỹ. Đổi lại, Mỹ sẽ giảm thuế nhập khẩu đối với hàng hóa Việt Nam, qua đó giảm áp lực từ mức thuế có thể lên tới 35%. Mỹ là một trong những thị trường xuất khẩu quan trọng của Việt Nam. Các mặt hàng xuất khẩu chủ lực sang Mỹ gồm sản phẩm điện tử, quần áo, giày dép và đồ nội thất. Năm 2025, Mỹ nhập khẩu khoảng 193,9 tỷ USD hàng hóa từ Việt Nam, trong khi xuất khẩu sang Việt Nam chỉ đạt 15,6 tỷ USD, khiến mức thâm hụt thương mại với Việt Nam lên tới 178,3 tỷ USD.

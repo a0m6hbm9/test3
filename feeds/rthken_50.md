@@ -1,3 +1,23 @@
+### Lai Chi Chong emergency alert test on Jan 6
+
+*2026-12-16 13:55*
+
+added by RTHK
+
+Lai Chi Chong emergency alert test on Jan 6
+
+2026-12-16 HKT 13:55
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881746_1_20261216134813.jpg?w=800&ssl=1&quality=75" alt="Authorities said the test location was chosen in the relatively remote Lai Chi Chong area to minimise the impact on the general public while still achieving publicity awareness. Photo: RTHK"></div>
+
+Authorities said the test location was chosen in the relatively remote Lai Chi Chong area to minimise the impact on the general public while still achieving publicity awareness. Photo: RTHK
+
+The government will conduct a one-off emergency alert system (EAS) test in the vicinity of Lai Chi Chong in Sai Kung at 1pm on January 6. During the test, people in Lai Chi Chong, Sham Chung, Nam Shan Tung, Tai Mei Tuk and surrounding areas will receive a text message on their mobile phones, accompanied by a 10-second alarm and vibration. The EAS, launched in 2020, allows government departments to disseminate important real-time messages to mobile phone users during emergencies such as extreme weather events, major public safety incidents or large-scale public health emergencies. Noel Tai, assistant secretary of the Security Bureau, said the system was enhanced in February to support alerts on either a territory-wide or regional basis, covering one or more of Hong Kong’s 18 districts. She added that the administrative processing time needed to issue an alert had been shortened from an hour to about 15 minutes. Authorities said the test location was chosen in the relatively remote Lai Chi Chong area to minimise the impact on the general public while still achieving publicity awareness. According to Tai, members of the Civil Aid Service, care teams and other relevant personnel have already begun contacting residents and villagers in the area to explain the test in advance, and notices have been posted nearby for potential hikers. “Many countries or places will conduct this type of test for the emergency alert system, or [an] equivalent type of system, and under these circumstances they will conduct it whether on an annual basis or on an irregular basis based on [necessity]," she said. "They will also clearly mention that it is for testing purposes only. So Hong Kong’s practice [for] the coming test is consistent with the practice [seen] worldwide.” Asked whether the test would be regularised, Tai said the government had been conducting ongoing internal tests on a regular basis and would review the results of the upcoming test. "If it is required and we consider there is a necessity, we will definitely consider holding this type of test at another location," she said. "The running of this test for this time is concerned many collaboration in between different departments and also it will cause some effect to the citizens as well." She added that feedback and materials collected from the test, including public response, would be used for future publicity.
+
+Edited by Tony Sabine
+
+
+---
 ### Maintain strategic stability in US-China ties: Xi
 
 *2026-12-16 12:57｜Tony Sabine*
@@ -973,21 +993,3 @@ Rescuers race to reach 57 trapped in India mine
 Relatives of trapped coal miners react as they wait for updates. Photo: Reuters
 
 Rescuers in India navigated a maze of tunnels filled with toxic methane gas on Monday as they tried to reach 57 workers feared trapped after a deadly coal mine explosion. Two workers were killed, officials said, after the blast at the Chinakuri coal mine in West Bengal state on Sunday. Hundreds of people gathered at the mine on Monday, demanding news of their loved ones as disaster response teams tried to reach the workers. "We are waiting for information about those trapped inside, but authorities are avoiding us," said Simran Das, 27, whose husband was among the missing. "They are offering us food, drink and shelter. But I want to know if my husband is alive or not," she said while clutching her two-year-old son. Nearby, Sunita Devi, 60, fainted repeatedly as she waited for news of her son, Montu Tanti. The mine near the industrial city of Asansol, about 230 kilometres from the state capital Kolkata, is owned by the state-run Eastern Coalfields Limited but operated by a private company. Chief Minister Suvendu Adhikari said two employees of the private company that ran the mine had been arrested. Angry protesters ransacked the mine office, smashing furniture and throwing stones, prompting police to use batons to disperse the crowd. Police appealed over loudspeakers for calm, urging demonstrators to allow rescue teams to continue their search. "Out of the five rescued, two have died," state minister Ajay Poddar had said, although Adhikari confirmed only one. Agnimitra Paul, another state minister, said "57 people are still inside". Girish Kumar, a member of the Coal India Limited safety board, said their "chances of survival are believed to be extremely slim". "The explosion generated an intense pressure wave within the confined underground space. The force was reportedly so powerful that it damaged the drifter [drill] above, including the reinforced cement concrete structure," he said. (AFP)
-
-
----
-### LCSD vows accountability after venue death
-
-*2026-12-14 21:30*
-
-added by RTHK
-
-LCSD vows accountability after venue death
-
-2026-12-14 HKT 21:30
-
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881496_1_20261214204650.jpg?w=800&ssl=1&quality=75" alt="Leisure and Cultural Services Department Director Manda Chan offered her deepest condolences to the deceased’s family. Photo: RTHK"></div>
-
-Leisure and Cultural Services Department Director Manda Chan offered her deepest condolences to the deceased’s family. Photo: RTHK
-
-The Leisure and Cultural Services Department (LCSD) on Monday said it will not outsource responsibility to others when it comes to venue management, after a 45-year-old man was found dead at one of its facilities last week. The man's body was discovered in a toilet cubicle at Sham Shui Po Sports Ground about three days after he went for a run. Speaking to reporters at an event, Manda Chan, the department's director, said that as a responsible department, the LCSD had an "unshirkable responsibility" for venue management. "We will not outsource all responsibility to others. Regarding this incident, we will shoulder our responsibility," she said. Chan said the department had immediately improved venue management in light of the issues exposed by the incident, particularly arrangements at closing time. "We will not rely solely on outsourced staff to check whether anyone is still inside the toilet. Our own staff will conduct a second inspection to ensure that all users have left the venue before we close it," she said. She added that if users leave behind personal belongings such as phones, identity cards or wallets, venue staff will now immediately check whether the owner is still on the premises and handle the situation appropriately. The department is also conducting a comprehensive review of its venue management guidelines, such as assigning staff to inspect certain facilities and to supervise communication between the LCSD and outsourced workers. Chan said an investigation is under way. If negligence is found among civil servants, it will be handled seriously in accordance with government procedures, and disciplinary action will be taken where necessary.

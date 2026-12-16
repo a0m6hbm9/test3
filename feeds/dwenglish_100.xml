@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title><![CDATA[Deutsche Welle English（德國之聲英文）]]></title>
-  <updated>2026-12-16T05:22:00+00:00</updated>
+  <updated>2026-12-16T05:47:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/us-ice-agent-who-killed-alex-pretti-charged-with-murder/a-80235612?maca=en-rss-en-all-1573-rdf</id>
+    <title><![CDATA[US: ICE agent who killed Alex Pretti charged with murder]]></title>
+    <updated>2026-12-16T05:47:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Pretti's killing prompted a nationwide outcry. He was one of several US citizens killed by border patrol agents during President Trump's "Operation Metro Surge."
+</p>]]></content>
+    <link href="https://www.dw.com/en/us-ice-agent-who-killed-alex-pretti-charged-with-murder/a-80235612?maca=en-rss-en-all-1573-rdf"/>
+    <summary><![CDATA[Pretti's killing prompted a nationwide outcry. He was one of several US citizens killed by border patrol agents during President Trump's "Operation Metro Surge."]]></summary>
+    <category term="News"/>
+    <published>2026-12-16T05:47:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/india-death-toll-in-asansol-coal-mine-blast-at-18-many-still-trapped/live-80235556?maca=en-rss-en-all-1573-rdf</id>
     <title><![CDATA[India: Death toll in Asansol coal mine blast at 18, many still trapped]]></title>
@@ -867,17 +878,6 @@
     <summary><![CDATA[Armenia’s draft equality law includes sexual orientation for the first time. While PM Pashinyan says it aims to curb EU asylum claims, queer Armenians warn that without enforcement, little will change.]]></summary>
     <category term="World"/>
     <published>2026-12-05T14:44:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/act-now-on-ai-weapons-threat-warns-uk-spy-chief/a-80149332?maca=en-rss-en-all-1573-rdf</id>
-    <title><![CDATA['Act now' on AI weapons threat, warns UK spy chief]]></title>
-    <updated>2026-12-05T13:45:00+00:00</updated>
-    <content type="html"><![CDATA[<p>The head of MI6, Blaise Metreweli, told a security forum in Qatar that the world should expect a "period of broad, complex cyber disruption ahead."
-</p>]]></content>
-    <link href="https://www.dw.com/en/act-now-on-ai-weapons-threat-warns-uk-spy-chief/a-80149332?maca=en-rss-en-all-1573-rdf"/>
-    <summary><![CDATA[The head of MI6, Blaise Metreweli, told a security forum in Qatar that the world should expect a "period of broad, complex cyber disruption ahead."]]></summary>
-    <category term="News"/>
-    <published>2026-12-05T13:45:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/ai-and-economic-stagnation-reshape-employment-prospects-for-youths/a-80117686?maca=en-rss-en-all-1573-rdf</id>

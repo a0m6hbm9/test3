@@ -1,3 +1,13 @@
+### US: ICE agent who killed Alex Pretti charged with murder
+
+*2026-12-16 05:47*
+
+Pretti's killing prompted a nationwide outcry. He was one of several US citizens killed by border patrol agents during President Trump's "Operation Metro Surge."
+
+標籤：News
+
+
+---
 ### India: Death toll in Asansol coal mine blast at 18, many still trapped
 
 *2026-12-16 05:22*
@@ -485,13 +495,3 @@ The digital euro is intended to complement cash and be Europe's response to a gr
 State premiers, including the new far-right leader of Saxony-Anhalt, are to meet today with the chancellor. And a survey shows that many young people in Germany feel unheard by politicians.
 
 標籤：News
-
-
----
-### How Russia's war against Ukraine is changing life in Kaliningrad
-
-*2026-12-10 05:46*
-
-Kaliningrad was long thought of as the most "European" part of Russia. But since Russia's full-scale invasion of Ukraine, it's become increasingly isolated. On social media, residents talk of fear and financial woes.
-
-標籤：World

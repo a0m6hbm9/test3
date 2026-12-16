@@ -1,3 +1,23 @@
+### Lai Chi Chong emergency alert test on Jan 6
+
+*2026-12-16 13:55*
+
+added by RTHK
+
+Lai Chi Chong emergency alert test on Jan 6
+
+2026-12-16 HKT 13:55
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881746_1_20261216134813.jpg?w=800&ssl=1&quality=75" alt="Authorities said the test location was chosen in the relatively remote Lai Chi Chong area to minimise the impact on the general public while still achieving publicity awareness. Photo: RTHK"></div>
+
+Authorities said the test location was chosen in the relatively remote Lai Chi Chong area to minimise the impact on the general public while still achieving publicity awareness. Photo: RTHK
+
+The government will conduct a one-off emergency alert system (EAS) test in the vicinity of Lai Chi Chong in Sai Kung at 1pm on January 6. During the test, people in Lai Chi Chong, Sham Chung, Nam Shan Tung, Tai Mei Tuk and surrounding areas will receive a text message on their mobile phones, accompanied by a 10-second alarm and vibration. The EAS, launched in 2020, allows government departments to disseminate important real-time messages to mobile phone users during emergencies such as extreme weather events, major public safety incidents or large-scale public health emergencies. Noel Tai, assistant secretary of the Security Bureau, said the system was enhanced in February to support alerts on either a territory-wide or regional basis, covering one or more of Hong Kong’s 18 districts. She added that the administrative processing time needed to issue an alert had been shortened from an hour to about 15 minutes. Authorities said the test location was chosen in the relatively remote Lai Chi Chong area to minimise the impact on the general public while still achieving publicity awareness. According to Tai, members of the Civil Aid Service, care teams and other relevant personnel have already begun contacting residents and villagers in the area to explain the test in advance, and notices have been posted nearby for potential hikers. “Many countries or places will conduct this type of test for the emergency alert system, or [an] equivalent type of system, and under these circumstances they will conduct it whether on an annual basis or on an irregular basis based on [necessity]," she said. "They will also clearly mention that it is for testing purposes only. So Hong Kong’s practice [for] the coming test is consistent with the practice [seen] worldwide.” Asked whether the test would be regularised, Tai said the government had been conducting ongoing internal tests on a regular basis and would review the results of the upcoming test. "If it is required and we consider there is a necessity, we will definitely consider holding this type of test at another location," she said. "The running of this test for this time is concerned many collaboration in between different departments and also it will cause some effect to the citizens as well." She added that feedback and materials collected from the test, including public response, would be used for future publicity.
+
+Edited by Tony Sabine
+
+
+---
 ### Maintain strategic stability in US-China ties: Xi
 
 *2026-12-16 12:57｜Tony Sabine*
@@ -1947,17 +1967,3 @@ Hung Shui Kiu 'drawing strong interest from unis'
 Christine Choi says universities with more diversified and stable funding plans will score higher in assessments. Photo: RTHK
 
 Secretary for Education Christine Choi said bids for the three sites in the Hung Shui Kiu University Town show strong interest from institutions. Speaking on Commercial Radio on Saturday, she said bids for the three campus sites at Hung Shui Kiu, the first of the Northern Metropolis university towns to be launched, would be closely evaluated by a vetting panel led by Chief Secretary Eric Chan. Choi said the panel would assess each institution's reputation as well as academic research track record, alongside its development phasing and how well its timeline aligns with local industrial development. She stressed that financing would be key and that institutions with more diversified and stable funding plans would score higher in assessments. "They cannot rely solely on government funding," Choi stressed. "We view our support as an encouragement, so in the long run, institutions really need to have diversified sources." The government is offering loans of up to HK$10 billion to help cover campus construction costs. Choi added that the vetting panel wants institutions to offer programmes tailored to the broader interests of the tech hub, supporting "industry-education integration and the alignment of industry, academia, and research". A total of around 26 hectares are up for grabs in the three Hung Shui Kiu University Town sites, with allocation results expected early next year.
-
-
----
-### Brands and products expo opens with 'rich rewards' vow
-
-*2026-12-12 15:54*
-
-added by RTHK
-
-Brands and products expo opens with 'rich rewards' vow
-
-2026-12-12 HKT 15:54
-
-Crowds gathered at Victoria Park on Saturday for the opening of the annual Hong Kong Brands and Products Expo, a 24-day event featuring 11 themed zones and more than 900 booths. Organised by the Chinese Manufacturers’ Association of Hong Kong, this year’s expo includes zones dedicated to ginseng, dried seafood and soup packs; beauty and healthcare; and living and household goods. The first day featured the expo’s diamond jubilee lucky bag promotion, with limited HK$1 lucky bags – including abalone, lingzhi or hairy crab sets – going on sale in small quantities on a first-come, first-served basis. Among those waiting was a visitor, Wan, who said she had been queuing since Friday night in the hope of snagging one of the limited HK$1 lucky bags. "I only brought a small cart so I won't be able to buy too much," she said. Another visitor, Hung, said he arrived around 7am just for fun to see whether he could grab a lucky bag. "I also want to buy a gas water heater. It is the Brands and Products Expo so I decided to check it out," he said. "I checked the prices and it should be about HK$10,000." Speaking at the opening ceremony, association president Wingco Lo said exhibitors had prepared a wide range of discounts and special offers. "To give back to the public, exhibitors have prepared massive discounts and offers this year, and organisers have arranged rich rewards worth more than HK$4 million in total, using real offers to thank everyone for their support over the years," he said. Lo added that this year’s expo also introduces new technology, including three artificial intelligence robots that will interact with visitors. Chief Executive John Lee also officiated at the opening ceremony and later visited the stalls, buying more than HK$3,400 worth of goods. Lee said he had purchased items including noodles, dried shiitake mushrooms and meatballs at his wife’s request. He described his shopping trip as fruitful and said the expo marked the beginning of a series of festive events in the city, including WinterFest and the New Year countdown show. The expo is open daily from 11am to 9pm, with the final day on January 4 closing an hour earlier at 8pm.

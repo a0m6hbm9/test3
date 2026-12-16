@@ -74,9 +74,9 @@ Tireco Inc.与Vinachem之间的合作关系建立在Tireco Inc.与Vinachem成员
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F16%2Fsk.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/15/ct.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F15%2Fct.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/16/ct.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F16%2Fct.jpg&q=75"></div>
 
 標籤：Vinachem与美国Tireco Inc.签署战略合作备忘录
 
@@ -114,7 +114,7 @@ Tireco Inc.与Vinachem之间的合作关系建立在Tireco Inc.与Vinachem成员
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F16%2Fct.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/15/xh1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F15%2Fxh1.jpg&q=75"></div>
 
 標籤：2026年Food Africa：为越南农产品企业打开北非市场大门
 
@@ -146,7 +146,7 @@ Tireco Inc.与Vinachem之间的合作关系建立在Tireco Inc.与Vinachem成员
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F16%2Fct.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/15/xh1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F15%2Fxh1.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F15%2Fct8.jpg&q=75"></div>
 
@@ -178,7 +178,7 @@ Tireco Inc.与Vinachem之间的合作关系建立在Tireco Inc.与Vinachem成员
 
 值此机会，中央检查委员会主任陈士青向甘肃省会宁县严重地震灾害中的受灾群众转达问候。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/15/xh1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F15%2Fxh1.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F15%2Fct8.jpg&q=75"></div>
 
@@ -198,7 +198,7 @@ Tireco Inc.与Vinachem之间的合作关系建立在Tireco Inc.与Vinachem成员
 
 （北宁报网）为落实联合培训计划，北江工业技术高等学校与位于能坊亭针工业区的越南Sinowin工业责任有限公司近日就学生毕业后的培训计划和招聘支持达成一致。
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/15/xh1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F15%2Fxh1.jpg&q=75"></div>
 
 学校与企业交流并一致同意合作开展2个专业班的试点培训。
 
@@ -2174,7 +2174,7 @@ SLP在北宁市开工建设一座占地12.7万平方米的双层厂房项目
 
 对于来自东北亚这一核心客源市场、以往青睐赴越旅游的游客而言，传统旅游线路和景点以及熟悉的旅游产品可能已失去新鲜感。越南旅游业必须推陈出新：不能仅仅“销售”自然美景，而应转向提供与康养旅游、高端美食、夜间经济以及高尔夫球赛事、音乐活动等相结合的深度旅游体验。与此同时，应优化二维码跨境支付、电子钱包等数字化便民服务，满足年轻自由行游客的需求；进一步增加连接该客源市场二、三线城市与越南新兴旅游目的地的直飞包机航班。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F10%2Fxh.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/10/xh.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F09%2Fct-copy-1.jpg&q=75"></div>
 
@@ -2448,7 +2448,7 @@ TTDI是一套用于评估各项因素和政策的指标体系，旨在衡量这�
 
 由285名运动员和56名教练员组成的北宁市体育代表团在29个比赛项目参加角逐。北宁市体育代表团所制定的目标是夺得90多枚奖牌，其中起码摘下30枚金牌，跻身本届全运会奖牌榜上前十位。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F09%2Fkt1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/09/kt1.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F09%2Fxh6.jpg&q=75"></div>
 

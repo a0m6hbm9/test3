@@ -590,6 +590,8 @@ AI技术包括但不限于：文生视频、图生视频、AI数字人生成、A
 
 3、邮箱： living_heritage@126.com
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-11%2FParticipants%2520at%2520the%2520workshop%2520opening%2520ceremony%2520%25C2%25A9%2520Quanzhou%2520Municipal%2520Bureau%2520of%2520Commerce_0.jpg.webp%3Fitok%3DUyIzRULM%26width%3D289%26height%3D192&q=75" alt="推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办"></div><p align="center"><em>推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办</em></p>
+
 
 ---
 ### 科技赋能生态保护，青年共创可持续未来 ——联合国教科文组织—比亚迪“追光者计划第三季”首站活动在黑龙江成功举办
@@ -690,6 +692,8 @@ AI技术包括但不限于：文生视频、图生视频、AI数字人生成、A
 
 联合国教科文组织—赤道几内亚国际生命科学研究奖由教科文组织执行局于2008年设立，在推动科学知识进步、加强可持续发展能力建设方面发挥着重要作用。该奖项与《2030年可持续发展议程》的目标高度契合，尤其致力于改善人类生活质量，不让任何人掉队。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-11%2FParticipants%2520at%2520the%2520workshop%2520opening%2520ceremony%2520%25C2%25A9%2520Quanzhou%2520Municipal%2520Bureau%2520of%2520Commerce_0.jpg.webp%3Fitok%3DUyIzRULM%26width%3D289%26height%3D192&q=75" alt="推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办"></div><p align="center"><em>推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办</em></p>
+
 標籤：科学、技术、工程、数学、妇女与科学
 
 
@@ -725,8 +729,6 @@ AI技术包括但不限于：文生视频、图生视频、AI数字人生成、A
 遗产知识传播和如何触达新的受众也是本次研讨会的重要议题。苏州香山帮营造传统的数字档案，通过记录传统香山帮技艺、口述历史并结合园林三维立体呈现让观众更好地理解相关的知识和内容。该数字档案的教育价值在于匠人的充分参与以及将数字化学习与动手实践的无缝衔接。法国卢浮宫朗斯分馆的中国园林，则提供了一个互补案例，展示相关园林理论如何启迪当代设计并促进跨文化对话。
 
 本活动旨在推动跨学科、跨国界、跨代际的持续合作， 其意义和价值，将随着与会青年回到各自家乡并投入工作而渐渐凸显出来。我们希望这些青年专家能够带着实用的知识和更坚定的信心回到各自国家，为当地和社区发展持续做出贡献。
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/Participants%20at%20the%20workshop%20opening%20ceremony%20%C2%A9%20Quanzhou%20Municipal%20Bureau%20of%20Commerce_0.jpg.webp?w=800&ssl=1&quality=75" alt="推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办"></div><p align="center"><em>推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办</em></p>
 
 
 ---
@@ -841,8 +843,6 @@ AI技术包括但不限于：文生视频、图生视频、AI数字人生成、A
 7 月 23-25 日，在编程猫专业课程团队的全程教学支持与技术指导下，各国学生团队参与为期三天的编程与人工智能项目共创营。学生们通过小组协作、联合开发、项目路演与成果发布，完整经历学习、实践探索、团队合作与公开展示全流程。经评审委员会评定，优秀参与者获教科文组织与编程猫联合颁发的证书与奖杯。
 
 政策论坛、实地研学与学生共创培训共同构成一套完整、多层次的活动体系。论坛搭建高级别国际对话平台，系列活动深化亚非青年之间的人文交流。展望未来，教科文组织将继续携手编程猫，在教师培训、校际交流与青年创新项目方面开展合作，持续推动亚非地区数字教育长效普惠发展。
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/Participants%20at%20the%20workshop%20opening%20ceremony%20%C2%A9%20Quanzhou%20Municipal%20Bureau%20of%20Commerce_0.jpg.webp?w=800&ssl=1&quality=75" alt="推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办"></div><p align="center"><em>推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办</em></p>
 
 標籤：信息与传播
 
@@ -994,8 +994,6 @@ AI技术包括但不限于：文生视频、图生视频、AI数字人生成、A
 
 “水文化国际研讨会”是中国水利水电科学研究院倡议并与联合国教科文组织东亚地区办事处联合主办的水文化领域学术交流活动， 2021 年至今已连续举办六届，成为具有全球影响力的水文化学术交流品牌活动。会议的成功举办是贯彻落实习近平文化思想以及关于治水重要论述的具体实践，是积极推动构建人类命运共同体的务实举措。会议将进一步推动全球水文化交流与合作，展现新时代中国水利事业以文化塑魂、以文明立基的战略担当，为推进全球水文化共建共享、促进人水和谐共生注入新动能。
 
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/Participants%20at%20the%20workshop%20opening%20ceremony%20%C2%A9%20Quanzhou%20Municipal%20Bureau%20of%20Commerce_0.jpg.webp?w=800&ssl=1&quality=75" alt="推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办"></div><p align="center"><em>推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办</em></p>
-
 
 ---
 ### 从釜山到安溪—加强物质和非物质遗产协同
@@ -1061,8 +1059,6 @@ AI技术包括但不限于：文生视频、图生视频、AI数字人生成、A
 联合国教科文组织向获奖者表示热烈祝贺，并感谢所有参赛者为本届大赛付出的创意与努力！
 
 联系方式：SilkRoadsPhotoContest@unesco.org
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/Participants%20at%20the%20workshop%20opening%20ceremony%20%C2%A9%20Quanzhou%20Municipal%20Bureau%20of%20Commerce_0.jpg.webp?w=800&ssl=1&quality=75" alt="推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办"></div><p align="center"><em>推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办</em></p>
 
 
 ---
@@ -1256,13 +1252,13 @@ AI技术包括但不限于：文生视频、图生视频、AI数字人生成、A
 
 我们面临的挑战，是确保科学包容、开放、值得信赖，并转化为造福全人类和地球的切实行动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fgem-report%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Fpublic%2F2023-08%2FScene07.jpeg.webp%3Fitok%3DkvfB1ctr%26width%3D289%26height%3D192&q=75" alt="在教育中选择使用科技前，需要思考的四个问题"></div><p align="center"><em>在教育中选择使用科技前，需要思考的四个问题</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/gem-report/sites/default/files/styles/small_fixed/public/2023-08/Scene07.jpeg.webp?w=800&ssl=1&quality=75" alt="在教育中选择使用科技前，需要思考的四个问题"></div><p align="center"><em>在教育中选择使用科技前，需要思考的四个问题</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fgem-report%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Fpublic%2F2025-05%2FUntitled%2520design%25284%2529.png.webp%3Fitok%3DAevcgCb1%26width%3D289%26height%3D192&q=75" alt="教育领导层中的性别差距有多大？"></div><p align="center"><em>教育领导层中的性别差距有多大？</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/gem-report/sites/default/files/styles/small_fixed/public/2025-05/Untitled%20design%284%29.png.webp?w=800&ssl=1&quality=75" alt="教育领导层中的性别差距有多大？"></div><p align="center"><em>教育领导层中的性别差距有多大？</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-09%2FRasuwa%2520flood_Shristi%2520Kafle.jpeg.webp%3Fitok%3DF7MsoXK7%26width%3D289%26height%3D192&q=75" alt="信息就是生命线：支持灾区记者"></div><p align="center"><em>信息就是生命线：支持灾区记者</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-09/Rasuwa%20flood_Shristi%20Kafle.jpeg.webp?w=800&ssl=1&quality=75" alt="信息就是生命线：支持灾区记者"></div><p align="center"><em>信息就是生命线：支持灾区记者</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-07%2FDSC09513.jpg.webp%3Fitok%3DI4J686fY%26width%3D289%26height%3D192&q=75" alt="守护国家记忆之声"></div><p align="center"><em>守护国家记忆之声</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-07/DSC09513.jpg.webp?w=800&ssl=1&quality=75" alt="守护国家记忆之声"></div><p align="center"><em>守护国家记忆之声</em></p>
 
 標籤：科学、技术、工程、数学、年国际量子科技年 2025
 
@@ -1272,23 +1268,109 @@ AI技术包括但不限于：文生视频、图生视频、AI数字人生成、A
 
 *2026-08-03 11:36*
 
+UNESCO
+
+<div align="center"><img src="https://www.unesco.org/themes/custom/bunesco8/assets/images/logo/logo.svg" alt="Image 8: 主页"></div><p align="center"><em>Image 8: 主页</em></p>
+
+<div align="center"><img src="https://www.unesco.org/themes/custom/bunesco8/assets/images/logo/logo-blue.svg" alt="Image 9: 主页"></div><p align="center"><em>Image 9: 主页</em></p>
+
+* 会员国门户
+
+中文
+
+* 我们是谁
+
+* 我们的工作
+
+* 资源
+
+* 新闻
+
+搜索
+
+新闻
+
+经世界建筑之都联合委员会推荐，联合国教科文组织总干事阿纳尼指定北京为2029年联合国教科文组织—国际建筑师协会世界建筑之都。该联合委员会由著名建筑师佩罗（Dominique Perrault）担任主席。
+
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/paragraph_medium_desktop/article/2026-08/8f703793-9e7f-46ee-b599-5d2cf68b6a68.png.webp?w=800&ssl=1&quality=75" alt="Image 29: Beijing Capital of Architecture 2029"></div><p align="center"><em>Image 29: Beijing Capital of Architecture 2029</em></p>
+
+Beijing Municipal Commission of Planning and Natural Resources
+
+3 August 2026
+
+Last update:5 August 2026
+
 展望2029年的北京，我们相信，其卓尔不群的建筑遗产、蓬勃推进的城市转型、面向未来的发展愿景，必将激发新一轮国际对话，深入探讨建筑在提升人民生活品质、以及为子孙后代守护人类共同遗产方面所发挥的重要力量。
 
-“ 联合国教科文组织 — 国际建筑师协会世界建筑之都 ” 计划由教科文组织和国际建协共同发起，以强调建筑、城市规划、文化、遗产在塑造城市特性和可持续城市发展方面的关键作用。每 3 年，教科文组织指定世界建筑师大会的主办城市为世界建筑之都。
+Khaled El-Enany, Director-General of UNESCO
+
+“联合国教科文组织—国际建筑师协会世界建筑之都”计划由教科文组织和国际建协共同发起，以强调建筑、城市规划、文化、遗产在塑造城市特性和可持续城市发展方面的关键作用。每 3 年，教科文组织指定世界建筑师大会的主办城市为世界建筑之都。
 
 北京拥有极其丰富的建筑遗产，与面向未来的城市可持续发展愿景，并凭借将二者有机结合的杰出能力而获此称号。其历史悠久的城市肌理、成效显著的焕新项目和充满活力的建筑文化表明，遗产、创新、社区生活能够相互促进，共筑韧性宜居城市。
 
-2029 年北京世界建筑师大会以 “ 回归均衡 ” 为主题，推动建筑发挥连接文化、人与自然的桥梁作用。通过展览、会议、教育计划、公众活动，北京将促进国际社会探讨建成环境如何塑造更加包容、可持续、以人为本的城市未来风貌。
+* Sean Pavone/Shutterstock.com * songweiqiang/Shutterstock.com
 
-此次宣布重申教科文组织和国际建协将建筑、文化、城市可持续发展置于国际合作核心的共同承诺。此前不久， 2026 年世界建筑师大会在本届世界建筑之都巴塞罗那闭幕。
+<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-07/1_0.png.webp?itok=Wp44E-tb" alt="Image 30: Beijing Capital of Architecture 2029"></div><p align="center"><em>Image 30: Beijing Capital of Architecture 2029</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-07/2_1.png.webp?w=800&ssl=1&quality=75" alt="Image 31: Beijing Capital of Architecture 2029"></div><p align="center"><em>Image 31: Beijing Capital of Architecture 2029</em></p>
+
+1/
+
+Previous _chevron\_left_ Next _chevron\_right_
+
+2029 年北京世界建筑师大会以“回归均衡”为主题，推动建筑发挥连接文化、人与自然的桥梁作用。通过展览、会议、教育计划、公众活动，北京将促进国际社会探讨建成环境如何塑造更加包容、可持续、以人为本的城市未来风貌。
+
+此次宣布重申教科文组织和国际建协将建筑、文化、城市可持续发展置于国际合作核心的共同承诺。此前不久，2026 年世界建筑师大会在本届世界建筑之都巴塞罗那闭幕。
+
+* Markus Mainka/Shutterstock.com * Mostak Ahmed/Shutterstock.com
+
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-07/3_0.png.webp?w=800&ssl=1&quality=75" alt="Image 32: Beijing Capital of Architecture 2029"></div><p align="center"><em>Image 32: Beijing Capital of Architecture 2029</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-07/4.png.webp?w=800&ssl=1&quality=75" alt="Image 33: Beijing Capital of Architecture 2029"></div><p align="center"><em>Image 33: Beijing Capital of Architecture 2029</em></p>
 
 大会汇聚了来自世界各地的建筑师、规划师、研究员、学生、政府官员、国际组织代表，共同探讨建筑如何回应当今最紧迫的全球性挑战，包括气候变化、城市化、遗产保护和社会包容等。
 
-在里约热内卢（ 2020 年）、哥本哈根（ 2023 年）、巴塞罗那（ 2026 年）所取得成果的基础上，北京将继续加强政府、建筑师、高等院校、文化机构和地方社区之间的合作，诠释建筑如何将国际承诺转化为人们生活、学习、工作、发展的空间。
+在里约热内卢（2020 年）、哥本哈根（2023 年）、巴塞罗那（2026 年）所取得成果的基础上，北京将继续加强政府、建筑师、高等院校、文化机构和地方社区之间的合作，诠释建筑如何将国际承诺转化为人们生活、学习、工作、发展的空间。
 
-“联合国教科文组织 — 国际建筑师协会世界建筑之都”项目由 2 个组织共同设立，表彰通过建筑、文化、城市规划发挥变革性作用、推动可持续发展的城市。
+* Alex-VN/Shutterstock.com * Beijing Municipal Commission of Planning and Natural Resources
+
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-07/6.png.webp?w=800&ssl=1&quality=75" alt="Image 34: Beijing Capital of Architecture 2029"></div><p align="center"><em>Image 34: Beijing Capital of Architecture 2029</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-08/9e45f3c2-534e-4479-a3eb-86a1cd938ad7.png.webp?w=800&ssl=1&quality=75" alt="Image 35: Beijing Capital of Architecture 2029"></div><p align="center"><em>Image 35: Beijing Capital of Architecture 2029</em></p>
+
+“联合国教科文组织—国际建筑师协会世界建筑之都”项目由 2 个组织共同设立，表彰通过建筑、文化、城市规划发挥变革性作用、推动可持续发展的城市。
 
 每 3 年，指定城市在举办世界建筑师大会的同时，开展为期一年的文化、教育和专业活动，推动公众参与建筑事务，促进国际合作，支持建设更包容、更具韧性、更可持续的城市。
+
+Copied to clipboard
+
+新闻 联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容 10 December 2026
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2FNews%2520article%2520Mongolia%2520IRD.png.webp%3Fitok%3DAikZ3ixO%26width%3D289%26height%3D192&q=75" alt="Image 36: 联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容"></div><p align="center"><em>Image 36: 联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容</em></p>
+
+新闻 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来 8 December 2026
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-11%2F4I6A5776-opq5171329503.jpg.webp%3Fitok%3Dk1C-ozQY%26width%3D289%26height%3D192&q=75" alt="Image 37: 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来"></div><p align="center"><em>Image 37: 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
+
+文章 2026IYF南京篇——青年主导的文化遗产与人工智能创新 6 December 2026
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2F41_0.jpg.webp%3Fitok%3DMIE-7zdb%26width%3D289%26height%3D192&q=75" alt="Image 38: 2026IYF南京篇——青年主导的文化遗产与人工智能创新"></div><p align="center"><em>Image 38: 2026IYF南京篇——青年主导的文化遗产与人工智能创新</em></p>
+
+文章 2026IYF长沙篇——青年创作者运用人工智能重构遗产表达 6 December 2026
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2FDSC_8286-opq5214672346_0.jpg.webp%3Fitok%3DzsHCeLIq%26width%3D289%26height%3D192&q=75" alt="Image 39: 2026IYF长沙篇——青年创作者运用人工智能重构遗产表达"></div><p align="center"><em>Image 39: 2026IYF长沙篇——青年创作者运用人工智能重构遗产表达</em></p>
+
+新闻 联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容 2 December 2026
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2FMembers%2520of%2520LeYi%2520Troupe%2520after%2520a%2520performance%2520at%2520the%2520China%2520Braille%2520Library%252C%2520Beijing.%2520%25C2%25A9%2520Sun%2520Yaoyao_0.png.webp%3Fitok%3DuH70b6kH%26width%3D289%26height%3D192&q=75" alt="Image 42: 联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容"></div><p align="center"><em>Image 42: 联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容</em></p>
+
+新闻 推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办 19 November 2026
+
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/Participants%20at%20the%20workshop%20opening%20ceremony%20%C2%A9%20Quanzhou%20Municipal%20Bureau%20of%20Commerce_0.jpg.webp?w=800&ssl=1&quality=75" alt="Image 43: 推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办"></div><p align="center"><em>Image 43: 推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办</em></p>
+
+我们在本网站使用 cookies 以提升您的用户体验。如需了解更多关于我们如何使用 cookies 的信息，请阅读 我们的隐私声明
+
+close
 
 
 ---
@@ -1362,7 +1444,7 @@ Every journey starts somewhere. Sometimes, with just one skill.
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-07/DSC00773.jpg.webp?w=800&ssl=1&quality=75" alt="Image 29: Woman putting technical skills learnt at BEAR to work"></div><p align="center"><em>Image 29: Woman putting technical skills learnt at BEAR to work</em></p>
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-07/DSC00844.jpg.webp?itok=MT7VMHnV" alt="Image 30: Woman putting agricultural skills learnt at BEAR to work"></div><p align="center"><em>Image 30: Woman putting agricultural skills learnt at BEAR to work</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-07/DSC00844.jpg.webp?w=800&ssl=1&quality=75" alt="Image 30: Woman putting agricultural skills learnt at BEAR to work"></div><p align="center"><em>Image 30: Woman putting agricultural skills learnt at BEAR to work</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-07/DSC03000.jpg.webp?w=800&ssl=1&quality=75" alt="Image 31: Agro mill skills learnt at BEAR programme"></div><p align="center"><em>Image 31: Agro mill skills learnt at BEAR programme</em></p>
 
@@ -1370,7 +1452,7 @@ Every journey starts somewhere. Sometimes, with just one skill.
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-07/DSC03090.jpg.webp?w=800&ssl=1&quality=75" alt="Image 33: Agro mill skills learnt at BEAR programme"></div><p align="center"><em>Image 33: Agro mill skills learnt at BEAR programme</em></p>
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-07/DSC03073.jpg.webp?itok=3GLtBoMu" alt="Image 34: Man working mill"></div><p align="center"><em>Image 34: Man working mill</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-07/DSC03073.jpg.webp?w=800&ssl=1&quality=75" alt="Image 34: Man working mill"></div><p align="center"><em>Image 34: Man working mill</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-07/DSC02884.jpg.webp?w=800&ssl=1&quality=75" alt="Image 35: Women working on their agricultural products business"></div><p align="center"><em>Image 35: Women working on their agricultural products business</em></p>
 
@@ -1388,7 +1470,7 @@ Previous _chevron\_left_ Next _chevron\_right_
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-07/DSC03189.jpg.webp?w=800&ssl=1&quality=75" alt="Image 37: Woman talking during BEAR session."></div><p align="center"><em>Image 37: Woman talking during BEAR session.</em></p>
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-07/DSC03059.jpg.webp?itok=ZOIsdiqI" alt="Image 38: Ongoing BEAR session in Sierra Leone"></div><p align="center"><em>Image 38: Ongoing BEAR session in Sierra Leone</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-07/DSC03059.jpg.webp?w=800&ssl=1&quality=75" alt="Image 38: Ongoing BEAR session in Sierra Leone"></div><p align="center"><em>Image 38: Ongoing BEAR session in Sierra Leone</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-07/DSC03056.jpg.webp?w=800&ssl=1&quality=75" alt="Image 39: Young men participating in a BEAR session in Sierra Leone"></div><p align="center"><em>Image 39: Young men participating in a BEAR session in Sierra Leone</em></p>
 
@@ -1430,7 +1512,7 @@ Copied to clipboard
 
 故事 守护国家记忆之声 31 August 2026
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-07%2FDSC09513.jpg.webp%3Fitok%3DI4J686fY%26width%3D289%26height%3D192&q=75" alt="Image 48: 守护国家记忆之声"></div><p align="center"><em>Image 48: 守护国家记忆之声</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-07/DSC09513.jpg.webp?w=800&ssl=1&quality=75" alt="Image 48: 守护国家记忆之声"></div><p align="center"><em>Image 48: 守护国家记忆之声</em></p>
 
 我们在本网站使用 cookies 以提升您的用户体验。如需了解更多关于我们如何使用 cookies 的信息，请阅读 我们的隐私声明
 
@@ -1724,7 +1806,7 @@ Songheang Ai 强调，科技迭代重塑行业业态与就业岗位，倒逼劳�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-09%2FRasuwa%2520flood_Shristi%2520Kafle.jpeg.webp%3Fitok%3DF7MsoXK7%26width%3D289%26height%3D192&q=75" alt="信息就是生命线：支持灾区记者"></div><p align="center"><em>信息就是生命线：支持灾区记者</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-07%2FDSC09513.jpg.webp%3Fitok%3DI4J686fY%26width%3D289%26height%3D192&q=75" alt="守护国家记忆之声"></div><p align="center"><em>守护国家记忆之声</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-07/DSC09513.jpg.webp?w=800&ssl=1&quality=75" alt="守护国家记忆之声"></div><p align="center"><em>守护国家记忆之声</em></p>
 
 標籤：生物多样性
 
@@ -1804,7 +1886,7 @@ Songheang Ai 强调，科技迭代重塑行业业态与就业岗位，倒逼劳�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-09%2FRasuwa%2520flood_Shristi%2520Kafle.jpeg.webp%3Fitok%3DF7MsoXK7%26width%3D289%26height%3D192&q=75" alt="信息就是生命线：支持灾区记者"></div><p align="center"><em>信息就是生命线：支持灾区记者</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-07%2FDSC09513.jpg.webp%3Fitok%3DI4J686fY%26width%3D289%26height%3D192&q=75" alt="守护国家记忆之声"></div><p align="center"><em>守护国家记忆之声</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-07/DSC09513.jpg.webp?w=800&ssl=1&quality=75" alt="守护国家记忆之声"></div><p align="center"><em>守护国家记忆之声</em></p>
 
 標籤：生物多样性
 
@@ -1860,7 +1942,7 @@ CFIT项目引发的变革与教科文组织的 《转变高等教育：全球愿
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-09%2FRasuwa%2520flood_Shristi%2520Kafle.jpeg.webp%3Fitok%3DF7MsoXK7%26width%3D289%26height%3D192&q=75" alt="信息就是生命线：支持灾区记者"></div><p align="center"><em>信息就是生命线：支持灾区记者</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-07%2FDSC09513.jpg.webp%3Fitok%3DI4J686fY%26width%3D289%26height%3D192&q=75" alt="守护国家记忆之声"></div><p align="center"><em>守护国家记忆之声</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-07/DSC09513.jpg.webp?w=800&ssl=1&quality=75" alt="守护国家记忆之声"></div><p align="center"><em>守护国家记忆之声</em></p>
 
 
 ---

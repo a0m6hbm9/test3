@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title><![CDATA[Deutsche Welle English（德國之聲英文）]]></title>
-  <updated>2026-12-16T05:22:00+00:00</updated>
+  <updated>2026-12-16T05:47:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/us-ice-agent-who-killed-alex-pretti-charged-with-murder/a-80235612?maca=en-rss-en-all-1573-rdf</id>
+    <title><![CDATA[US: ICE agent who killed Alex Pretti charged with murder]]></title>
+    <updated>2026-12-16T05:47:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Pretti's killing prompted a nationwide outcry. He was one of several US citizens killed by border patrol agents during President Trump's "Operation Metro Surge."
+</p>]]></content>
+    <link href="https://www.dw.com/en/us-ice-agent-who-killed-alex-pretti-charged-with-murder/a-80235612?maca=en-rss-en-all-1573-rdf"/>
+    <summary><![CDATA[Pretti's killing prompted a nationwide outcry. He was one of several US citizens killed by border patrol agents during President Trump's "Operation Metro Surge."]]></summary>
+    <category term="News"/>
+    <published>2026-12-16T05:47:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/india-death-toll-in-asansol-coal-mine-blast-at-18-many-still-trapped/live-80235556?maca=en-rss-en-all-1573-rdf</id>
     <title><![CDATA[India: Death toll in Asansol coal mine blast at 18, many still trapped]]></title>
@@ -548,16 +559,5 @@
     <summary><![CDATA[State premiers, including the new far-right leader of Saxony-Anhalt, are to meet today with the chancellor. And a survey shows that many young people in Germany feel unheard by politicians.]]></summary>
     <category term="News"/>
     <published>2026-12-10T08:37:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/how-russia-s-war-against-ukraine-is-changing-life-in-kaliningrad/a-80183619?maca=en-rss-en-all-1573-rdf</id>
-    <title><![CDATA[How Russia's war against Ukraine is changing life in Kaliningrad]]></title>
-    <updated>2026-12-10T05:46:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Kaliningrad was long thought of as the most "European" part of Russia. But since Russia's full-scale invasion of Ukraine, it's become increasingly isolated. On social media, residents talk of fear and financial woes.
-</p>]]></content>
-    <link href="https://www.dw.com/en/how-russia-s-war-against-ukraine-is-changing-life-in-kaliningrad/a-80183619?maca=en-rss-en-all-1573-rdf"/>
-    <summary><![CDATA[Kaliningrad was long thought of as the most "European" part of Russia. But since Russia's full-scale invasion of Ukraine, it's become increasingly isolated. On social media, residents talk of fear and financial woes.]]></summary>
-    <category term="World"/>
-    <published>2026-12-10T05:46:00+00:00</published>
   </entry>
 </feed>

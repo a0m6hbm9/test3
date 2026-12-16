@@ -1,136 +1,90 @@
-### 再創傳奇！　Messi奪美足聯MVP　三連霸史上首見 - 運動
+### 海豹寶寶萌翻天！　德國節目直播海豹育兒實況 - 國際
 
-*2026-12-16 13:45｜華視新聞網*
+*2026-12-16 14:15｜華視新聞網*
+
+海豹寶寶萌翻天！ 德國節目直播海豹育兒實況
+
+德國北海一座面積不到1平方公里的小島，每到冬天都會迎接上千隻灰海豹寶寶，德國北德廣播公司，12月14到18日推出全天候網路直播海豹育兒實況，讓觀眾在不打擾野生動物的情況下，近距離觀察這場德國冬季自然奇景。
+
+這場直播由兩名曾經獲獎的生物學家兼生態攝影師掌鏡，捕捉海豹寶寶在冬季暴風中首次嘗試爬行、母海豹哺乳，以及雄海豹爭奪地盤等珍貴畫面。
+
+[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
+
+日美領袖G20場邊會談 說明日本將修訂安保文件
+
+泰國王太后詩麗吉皇家火葬 數千民眾著黑衣送別
+
+川普與習近平談黃仁勳爭議 挺輝達CEO「再創5兆美元價值」
+
+廈門翔安機場將營運 國台辦：與金門機場建立空中運行協調機制
+
+加拿大示警網攻威脅升高 籲民眾備妥家庭應變計畫
+
+G20「川習4會登場」 川普稱與習近平談「AI護欄」
+
+美貿易代表：美中有望短期延長休兵 將促改善稀土供應
+
+川普控告BBC誹謗案 預定明年1月接受證詞訊問
+
+甘肅會寧地震 國台辦：目前沒有台灣人傷亡
+
+非核三原則是否設例外 日相高市稱堅持原則
+
+衝進警局大喊「少林寺」 日本青少年掀惡作劇風潮
+
+川普算得精！G20隨處見logo 1瓶水要價百元台幣
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/BYPkxhWidjI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/F-k8kt8ioCo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/NT6B9JiCD7w/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/voMoVFNK2CQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612163112482.jpg"></div>
 
 再創傳奇！ Messi奪美足聯MVP 三連霸史上首見
 
-39歲的足球巨星梅西(Lionel Messi)，生涯成就再添一筆！今(16)日美國職業足球大聯盟，公布年度最有價值球員，效力邁阿密國際的梅西，連續第3年得到肯定，成為聯盟歷史上，第一位MVP三連霸的球星。他說，雖然很可惜球隊沒能衛冕，但還是很感激能拿到這個獎。
-
-拿著獎盃現身，充滿王者霸氣，阿根廷球王Lionel Messi，又創下另一項歷史首見紀錄。獎盃上刻的MLS，代表美國職業足球大聯盟。39歲的梅西，完成年度MVP三連霸，是史上第一人。
-
-邁阿密國際前鋒/MLS最有價值球員Lionel Messi說：「我希望能像去年一樣贏得MLS冠軍，我總是說團隊比個人獎項更重要，但我也不想錯過感謝每位投票給我，認為我該拿MVP的人。」
-
-賽事主播(2026.8.30)說：「又是一個機會， Messi，球進了，Lionel MessiI帽子戲法，為今晚寫下驚嘆號。」
-
-即便已經從國家隊退役，但梅西寶刀未老，本季在MLS例行賽31場，踢進26球，連兩年奪下金靴獎。另外還送出17次助攻，只可惜球隊在季後賽，第一輪止步，衛冕失敗。
-
-邁阿密國際前鋒/MLS最有價值球員Lionel Messi說：「今年球隊表現起伏不定，希望明年能有更好表現，達成我們的目標。」
-
-值得一提的是，梅西以將近8成的超高得票率，拿到這座MVP。但在美聯社，年度最佳男運動員的票選中，卻輸給了「紐約之王」。
-
-從萬人空巷的曼哈頓街道，就能看出Jalen Brunson，人氣有多高。他率領尼克隊，奪下1973年以來的首座冠軍，拿到18票、擠下9票的梅西，成為第6位拿到這個獎項的NBA球員。
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/BYPkxhWidjI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/F-k8kt8ioCo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/NT6B9JiCD7w/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/voMoVFNK2CQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611293106555.jpg"></div>
-
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612163112481.jpg"></div>
-
-標籤：美國、職業、足球、大聯盟、梅西
-
-
----
-### 民控警執法不當！　隨意攔車酒測爆口角　警局：合規 - 綜合
-
-*2026-12-16 13:40｜華視新聞網*
 
 民控警執法不當！ 隨意攔車酒測爆口角 警局：合規
 
-高雄楠梓區有民眾控訴，當地員警隨意對停等紅燈的車輛和騎士實施臨檢及酒測，上前提醒這樣做法似乎不合法，卻和員警發生口角衝突，整個過程被拍下來，針對質疑，楠梓分局強調，這名員警在容易肇事路口執行盤檢30分鐘，全程依法合規，只是對於執法溝通技巧仍有精進空間。
-
-員警攔停黑車，被民眾拍下，接著一輛白車也被攔，員警上前確認狀況，後放行，又再走向機車騎士時與拍攝民眾發生爭執。
-
-怒控民眾影響他執行公務，警民雙方直接在馬路開吵，民眾VS.員警說：「我只是跟你講，你這樣子不行，哪一條法律說我不行的，你講清楚。」
-
-事發在昨(15)日下午，高雄楠梓區藍昌路，民眾控訴員警隨意對停等紅燈車輛和騎士實施臨檢酒測，上前停醒這樣似乎不合法，卻爆發衝突。
-
-行人走過去也被開單啊那個都固定那個很常來，有被攔過攔好幾次停在這邊烘衣服，民眾說：「到快過年了的時候就會有(警察)。」
-
-民眾指出時常在當地遇到員警蹲點，而警方也回應，針對易肇事路口，會派遣守望勤務，依員警現場客觀判斷，針對易生危害車輛盤查，這路段今年已取締三件酒駕，引起爭議的員警當時值勤30分鐘，今年度並無接到稽查申訴。
-
-楠梓分局交通組組長許晉瑋說：「對於闖紅燈，轉彎未依規定，酒駕以及未禮讓行人等，易滋生交通事故之違規態樣加強取締，惟對於執法技巧，服務態度，仍有精進空間。」
-
-分局強調執勤全程依法合規，而一般盤查SOP會先詢問用路人狀況並詢問是否接受酒精感知檢測，除非很明確違規行為，才會強制酒測，若狀況正常則會直接放行，警民對於盤查標準看法不一，尺度如何拿捏引發討論。
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/BYPkxhWidjI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/F-k8kt8ioCo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/NT6B9JiCD7w/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/voMoVFNK2CQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612163112480.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612163112474.jpg"></div>
-
-標籤：民眾、警察、控訴
-
-
----
-### 高雄市長陳其邁畢業作　錄製垃圾車廣播「囉嗦」版 - 綜合
-
-*2026-12-16 13:35｜華視新聞網*
 
 高雄市長陳其邁畢業作 錄製垃圾車廣播「囉嗦」版
 
-高雄市長陳其邁卸任進入倒數，他昨(15)日就在網路平台發布了一段、錄製最後一次垃圾車廣播的幕後影片，陳其邁在廣播聲中提到，「這是最後一次的囉唆，未來會回到市民的身分」，最後還道出，「謝謝高雄，我一生懸命的地方」，不少高雄市民，為了錄下陳其邁市長的最後叮嚀追著垃圾車跑，隨後也都PO文分享，網友紛紛留言，好想哭、好捨不得，對於市民的不捨，陳其邁表示，過去垃圾車廣播的錄製，總共就錄了三個多小時，覺得自己真的很囉唆，還說，未來賴瑞隆市長的廣播，大家慢慢都會習慣的。
-
-一邊倒垃圾一邊錄，錄的是陳其邁市長的，垃圾車廣播，因為這是最後一次，高雄市垃圾車廣播說：「這是我最後一次的囉嗦，謝謝大家六年來的支持。」
-
-昨(15)日這天，不少高雄市民追著垃圾車跑，為的就是要錄下邁邁市長，垃圾車廣播的最終版，有人還貼心的上了字幕，隨後也都PO文分享，網友紛紛留言，今天的垃圾車廣播有洋蔥，還有不少人留言，好想哭逼人邊倒垃圾邊流淚，可以不要走嗎，願意聽你繼續碎碎唸，對於市民的不捨，陳其邁市長表示，自己真的很囉嗦。
-
-高雄市長陳其邁說：「過去在垃圾車裡面的錄音，我也沒有想到說，錄了三個多小時，總共加起來，自己真的也覺得自己真的是，太囉嗦了一點。」
-
-陳其邁卸任倒數，最後一次的垃圾車廣播錄製，除了叮嚀民眾，天氣冷要多穿衣服，最後還寫下，謝謝高雄，我一生懸命的地方，陳其邁最後的感性告白，網路平台這篇PO文的河道上，可以說是一片淚海，市民也都謝謝市長的付出。
-
-高雄市民說：「他非常認真努力，讓我們都能感受得到他的那種，真的是跟人民站在一起，讓大家感覺到，以高雄為榮的感覺。」
-
-高雄市六年來的垃圾車日常，大家熟悉不過的廣播聲，即將要換上新市長賴瑞隆的聲音，陳其邁市長笑說，也許一開始會很陌生，但是聽著聽著，久了就會習慣了。
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/BYPkxhWidjI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/F-k8kt8ioCo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/NT6B9JiCD7w/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/voMoVFNK2CQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112364.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/8e/85/5b/0b/8e855b0bb7d2f57556c953e5d5c43f57.webp"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612163112474.jpg"></div>
-
-標籤：陳其邁、廣播、垃圾車、畢業
+標籤：德國、海豹、直播
 
 
 ---
-### 今年最後「天赦日」　松山奉天宮湧入信眾求轉運 - 綜合
+### 衝進警局大喊「少林寺」　日本青少年掀惡作劇風潮 - 國際
 
-*2026-12-16 13:20｜華視新聞網*
+*2026-12-16 14:10｜華視新聞網*
 
-今年最後「天赦日」 松山奉天宮湧入信眾求轉運
+衝進警局大喊「少林寺」 日本青少年掀惡作劇風潮
 
-今(16)日是2026年最後一個「天赦日」，位在台北的松山奉天宮，一大早湧入大批信眾，向玉皇大帝祈求消災解厄，也希望能求財補運，除了金紙及水果，米糕及紅龜等，也被認為有赦罪及祈求健康長壽等寓意。
+日本最近掀起名為「少林寺Racing」的惡作劇風潮。參與者多為國小到高中生，他們會衝進派出所大喊「少林寺」挑釁警方、還惡意撥打110，目前警方已經展開輔導和逮捕行動，並呼籲切勿模仿。
 
-滿滿人潮，湧入松山奉天宮，放眼望去幾乎看不到盡頭，大批信眾手裡拿著供品，誠心參拜。
+少年說：「少林寺。」不僅衝進派出所裡大喊，還用公共電話，惡意撥打110報案電話，這是今年9月開始在日本掀起的，「少林寺Racing」惡作劇風潮。
 
-雙手拿香虔誠一拜祈求平安，香客比平常更多，原來今(16)日是2026年最後一個天赦日，吸引信眾在歲末求財轉運。
+日本記者說：「京都至今已經發生92起此類事件。」
 
-民眾說：「早上現在這樣算滿多(人)，如果是下班的時候人更多，在這邊就是(香火鼎盛)，很多人都會來拜拜。」、「本來以為可能人會少一點，可是人還是滿多的，我住這(松山奉天宮)附近，都常常來這邊拜拜，不管是過年或是天赦日，都會特別來拜，覺得就是(心情)有比較平靜，祈福之後，我覺得有達到我的願望。」
+大阪府警察本部少年科調查官黑木剛說：「(截至10月底)至少有280件類似事件發生。」
 
-在傳統信仰裡，天赦日主要是和玉皇大帝，懺悔祈求赦免無心之過，信眾連供品都精挑細選，供桌上擺放的米糕，有赦罪寓意，紅龜象徵消除過錯，祈求健康長壽，紅圓則代表福氣圓滿，另外也有牽仔（音ㄎ一ㄢ拿），象徵把財氣和福氣帶進家門。
+所謂「少林寺Racing」，就是參與者會到派出所大喊「少林寺」，刻意挑釁警方後跑走，並將拍攝過程上傳到社群平台，參與者大多是國小到高中的青少年，至於為何是喊「少林寺」而不是別的詞彙，專家認為可能就是這種摸不著頭緒的行為，才讓他們覺得有趣。
 
-松山奉天宮總幹事林誠騰說：「(天赦日)就是玉皇上帝降臨來到世間。」、「早上應該有兩場的科儀，下午也有兩場。」
+日本警方VS.少年說：「為什麼盯著這邊看，沒看啊，明明就看了，大家就只是在這裡集合而已。」
 
-趁著今年最後一個天赦日，信眾各自帶著心願，希望替自己和家人求得好運，準備迎接新的一年。
+「少林寺Racing」的騷擾行徑，讓警方開始戒備，年紀最小的參與者甚至只有7歲，有人還變本加厲，朝派出所丟爆竹。
+
+記者引述丟爆竹國三生說：「因為很流行看起來有趣。」
+
+被邀請參加少林寺Racing小學生說：「被問說「要不要來玩少林寺」，我不想去覺得有點可怕。」
+
+新潟青陵大學臨床心理學科教授碓井真史說：「他們大概並沒有意識到，自己在做違法犯罪的事，大概覺得既然大家都在做，那我也能做吧。」
+
+警方已經對這群惡作劇的青少年，進行輔導甚至逮捕，並呼籲千萬不要模仿。
 
 <div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/BYPkxhWidjI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
@@ -140,9 +94,11 @@
 
 <div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/voMoVFNK2CQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611083098619.jpg"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612163112482.jpg"></div>
 
-標籤：信眾、奉天宮、松山、天赦日
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612163112481.jpg"></div>
+
+標籤：日本、青少年、惡作劇、少林寺
 
 
 ---
@@ -360,7 +316,7 @@ CNN主播 Kaitlan Collins說：「因為這裡幾乎所有東西都印有川普�
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612163112456.jpg"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112302.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112302.jpg&q=75"></div>
 
 標籤：商品、雕像、LOGO、G20、川普
 
@@ -400,7 +356,7 @@ G20「川習4會登場」 川普稱與習近平談「AI護欄」
 
 <div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/voMoVFNK2CQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112302.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112302.jpg&q=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112143.jpg"></div>
 
@@ -480,7 +436,7 @@ G20「川習4會登場」 川普稱與習近平談「AI護欄」
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/4a/70/d9/75/4a70d97561a700ed8105ce52e5128070.webp"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112361.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112361.jpg&q=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612163112444.jpg"></div>
 
@@ -612,7 +568,7 @@ G20「川習4會登場」 川普稱與習近平談「AI護欄」
 
 高雄街頭驚傳隨機砍人！騎士停紅燈突遭「斧頭+鐮刀」狂砍 警火速逮凶嫌
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F69%2F53%2Feb%2Fcf%2F6953ebcf4cde28b632d69192152c0b9e.webp&q=75" alt="(圖/翻攝自 @mm542306 Threads)"></div><p align="center"><em>(圖/翻攝自 @mm542306 Threads)</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/69/53/eb/cf/6953ebcf4cde28b632d69192152c0b9e.webp" alt="(圖/翻攝自 @mm542306 Threads)"></div><p align="center"><em>(圖/翻攝自 @mm542306 Threads)</em></p>
 
 高雄鳳山昨(14)日晚間10時許發生街頭隨機砍人案！一名45歲張姓男子騎車於鳳山區中山西路與中泰街口停等紅燈時，突然遭陌生男子持斧頭、鐮刀從後方狂砍後騎車逃逸，造成張男臉部、手臂多處受傷，當場血流如注，所幸送醫沒有生命危險。警方案發後不到2小時在楠梓區逮到47歲張姓凶嫌，依殺人未遂罪偵辦中。
 
@@ -644,7 +600,7 @@ G20「川習4會登場」 川普稱與習近平談「AI護欄」
 
 *2026-12-14 17:01｜華視新聞網*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fac%2F86%2Fe8%2F78%2Fac86e878d093b4c737c5eb19c2761ff6.webp&q=75" alt="蔡依林演唱會開搶爆災情 主辦公布重新釋票時間"></div><p align="center"><em>蔡依林演唱會開搶爆災情 主辦公布重新釋票時間</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/ac/86/e8/78/ac86e878d093b4c737c5eb19c2761ff6.webp" alt="蔡依林演唱會開搶爆災情 主辦公布重新釋票時間"></div><p align="center"><em>蔡依林演唱會開搶爆災情 主辦公布重新釋票時間</em></p>
 
 天后Jolin蔡依林日前宣布明年農曆年前，將在台北大巨蛋嗨唱六場，演唱會門票於今（14）日在 Ticket Plus 遠大售票系統全面開賣，而門票一開賣就傳出不少異常災情。對此，遠大售票也在社群平台上發文表示，部分訂單未順利完成付款，付款期限延長至今日18:00。而主辦單位也公布重新釋票時間。
 
@@ -662,9 +618,9 @@ G20「川習4會登場」 川普稱與習近平談「AI護欄」
 
 <div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/voMoVFNK2CQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611203103340.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611203103340.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F84%2Fa4%2F64%2F9a%2F84a4649a2a519814ce58cf030f197623.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/84/a4/64/9a/84a4649a2a519814ce58cf030f197623.webp"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112316.jpg&q=75"></div>
 
@@ -704,9 +660,85 @@ G20「川習4會登場」 川普稱與習近平談「AI護欄」
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112326.jpg"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112324.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112324.jpg&q=75"></div>
 
 標籤：台中、民進黨、盧秀燕、卸任
+
+
+---
+### 再創傳奇！　Messi奪美足聯MVP　三連霸史上首見 - 運動
+
+*2026-12-16 13:45｜華視新聞網*
+
+再創傳奇！ Messi奪美足聯MVP 三連霸史上首見
+
+39歲的足球巨星梅西(Lionel Messi)，生涯成就再添一筆！今(16)日美國職業足球大聯盟，公布年度最有價值球員，效力邁阿密國際的梅西，連續第3年得到肯定，成為聯盟歷史上，第一位MVP三連霸的球星。他說，雖然很可惜球隊沒能衛冕，但還是很感激能拿到這個獎。
+
+拿著獎盃現身，充滿王者霸氣，阿根廷球王Lionel Messi，又創下另一項歷史首見紀錄。獎盃上刻的MLS，代表美國職業足球大聯盟。39歲的梅西，完成年度MVP三連霸，是史上第一人。
+
+邁阿密國際前鋒/MLS最有價值球員Lionel Messi說：「我希望能像去年一樣贏得MLS冠軍，我總是說團隊比個人獎項更重要，但我也不想錯過感謝每位投票給我，認為我該拿MVP的人。」
+
+賽事主播(2026.8.30)說：「又是一個機會， Messi，球進了，Lionel MessiI帽子戲法，為今晚寫下驚嘆號。」
+
+即便已經從國家隊退役，但梅西寶刀未老，本季在MLS例行賽31場，踢進26球，連兩年奪下金靴獎。另外還送出17次助攻，只可惜球隊在季後賽，第一輪止步，衛冕失敗。
+
+邁阿密國際前鋒/MLS最有價值球員Lionel Messi說：「今年球隊表現起伏不定，希望明年能有更好表現，達成我們的目標。」
+
+值得一提的是，梅西以將近8成的超高得票率，拿到這座MVP。但在美聯社，年度最佳男運動員的票選中，卻輸給了「紐約之王」。
+
+從萬人空巷的曼哈頓街道，就能看出Jalen Brunson，人氣有多高。他率領尼克隊，奪下1973年以來的首座冠軍，拿到18票、擠下9票的梅西，成為第6位拿到這個獎項的NBA球員。
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/BYPkxhWidjI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/F-k8kt8ioCo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/NT6B9JiCD7w/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/voMoVFNK2CQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611293106555.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612163112481.jpg"></div>
+
+標籤：美國、職業、足球、大聯盟、梅西
+
+
+---
+### 民控警執法不當！　隨意攔車酒測爆口角　警局：合規 - 綜合
+
+*2026-12-16 13:40｜華視新聞網*
+
+民控警執法不當！ 隨意攔車酒測爆口角 警局：合規
+
+高雄楠梓區有民眾控訴，當地員警隨意對停等紅燈的車輛和騎士實施臨檢及酒測，上前提醒這樣做法似乎不合法，卻和員警發生口角衝突，整個過程被拍下來，針對質疑，楠梓分局強調，這名員警在容易肇事路口執行盤檢30分鐘，全程依法合規，只是對於執法溝通技巧仍有精進空間。
+
+員警攔停黑車，被民眾拍下，接著一輛白車也被攔，員警上前確認狀況，後放行，又再走向機車騎士時與拍攝民眾發生爭執。
+
+怒控民眾影響他執行公務，警民雙方直接在馬路開吵，民眾VS.員警說：「我只是跟你講，你這樣子不行，哪一條法律說我不行的，你講清楚。」
+
+事發在昨(15)日下午，高雄楠梓區藍昌路，民眾控訴員警隨意對停等紅燈車輛和騎士實施臨檢酒測，上前停醒這樣似乎不合法，卻爆發衝突。
+
+行人走過去也被開單啊那個都固定那個很常來，有被攔過攔好幾次停在這邊烘衣服，民眾說：「到快過年了的時候就會有(警察)。」
+
+民眾指出時常在當地遇到員警蹲點，而警方也回應，針對易肇事路口，會派遣守望勤務，依員警現場客觀判斷，針對易生危害車輛盤查，這路段今年已取締三件酒駕，引起爭議的員警當時值勤30分鐘，今年度並無接到稽查申訴。
+
+楠梓分局交通組組長許晉瑋說：「對於闖紅燈，轉彎未依規定，酒駕以及未禮讓行人等，易滋生交通事故之違規態樣加強取締，惟對於執法技巧，服務態度，仍有精進空間。」
+
+分局強調執勤全程依法合規，而一般盤查SOP會先詢問用路人狀況並詢問是否接受酒精感知檢測，除非很明確違規行為，才會強制酒測，若狀況正常則會直接放行，警民對於盤查標準看法不一，尺度如何拿捏引發討論。
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/BYPkxhWidjI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/F-k8kt8ioCo/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/NT6B9JiCD7w/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/voMoVFNK2CQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612163112480.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612163112474.jpg"></div>
+
+標籤：民眾、警察、控訴
 
 
 ---
@@ -840,7 +872,7 @@ Skubal正式降臨紐約 霸氣喊話「在大都會退休」
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612093110004.jpg"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112302.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112302.jpg&q=75"></div>
 
 川普G20盛讚關稅成效 習近平當面反批保護主義
 
@@ -1060,8 +1092,8 @@ Skubal正式降臨紐約 霸氣喊話「在大都會退休」
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/78/1f/58/5c/781f585ce3351b3e886ae8e4ac097362.webp"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112156.jpg"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612163112482.jpg"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112155.jpg"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612163112481.jpg"></div>
 
 標籤：高雄、音樂、亞洲明星盛典AAA

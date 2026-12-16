@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title><![CDATA[BBC News English（英國廣播公司英文）]]></title>
-  <updated>2026-12-16T05:36:03+00:00</updated>
+  <updated>2026-12-16T06:09:13+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -10,6 +10,26 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.bbc.com.ico</icon>
   <subtitle>BBC News English（英國廣播公司英文） 自動轉載 ─ 授權：版權屬英國廣播公司（BBC）及公眾</subtitle>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cqgklvze1lp2o?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Government to propose mandatory £150 fee on all households to fund]]></title>
+    <updated>2026-12-16T05:59:53+00:00</updated>
+    <content type="html"><![CDATA[<p>The prime minister says "everybody will be asked to contribute" under the new model, which will see the licence fee cut from £180.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cqgklvze1lp2o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[The prime minister says "everybody will be asked to contribute" under the new model, which will see the licence fee cut from £180.]]></summary>
+    <published>2026-12-16T05:59:53+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/videos/ck879z5r53jeo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Watch: Burnham on importance of BBC in 'an era of misinformation']]></title>
+    <updated>2026-12-16T06:05:32+00:00</updated>
+    <content type="html"><![CDATA[<p>The UK Prime Minister sat down with political editor Chris Mason to discuss the government's plans to introduce a "universal fee" for households to fund the BBC.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/videos/ck879z5r53jeo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[The UK Prime Minister sat down with political editor Chris Mason to discuss the government's plans to introduce a "universal fee" for households to fund the BBC.]]></summary>
+    <published>2026-12-16T06:05:32+00:00</published>
+  </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqdjvv8zgrzdo?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[West Ham co-owner David Sullivan faces new sexual misconduct claims from 12 women]]></title>
@@ -33,22 +53,22 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[Trump closes G20 summit saying Putin wants a deal, but Zelensky does not]]></title>
-    <updated>2026-12-16T04:49:00+00:00</updated>
+    <updated>2026-12-16T05:53:15+00:00</updated>
     <content type="html"><![CDATA[<p>The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation.]]></summary>
-    <published>2026-12-16T04:49:00+00:00</published>
+    <published>2026-12-16T05:53:15+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Trump agrees to answer questions under oath in BBC defamation lawsuit]]></title>
-    <updated>2026-12-15T18:22:58+00:00</updated>
-    <content type="html"><![CDATA[<p>The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday.
+    <id>https://www.bbc.co.uk/news/articles/c3rrgyz9gj4qo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Unrest challenges Lebanese government's pledge to disarm Hezbollah]]></title>
+    <updated>2026-12-16T06:09:13+00:00</updated>
+    <content type="html"><![CDATA[<p>At the heart of the standoff is an issue that has long divided the country: Hezbollah's arsenal, and the question of who has the right to keep weapons.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday.]]></summary>
-    <published>2026-12-15T18:22:58+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c3rrgyz9gj4qo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[At the heart of the standoff is an issue that has long divided the country: Hezbollah's arsenal, and the question of who has the right to keep weapons.]]></summary>
+    <published>2026-12-16T06:09:13+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&amp;at_campaign=rss</id>
@@ -59,16 +79,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[Border Patrol agent Jesus Ochoa faces two counts of murder over the killing of  Pretti, a US citizen, whose death sparked nationwide protests.]]></summary>
     <published>2026-12-16T00:07:01+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Watch: Crowds cross border in major Ukraine-Russia prisoner swap]]></title>
-    <updated>2026-12-15T17:42:03+00:00</updated>
-    <content type="html"><![CDATA[<p>Around 1,000 prisoners were exchanged on Tuesday, with more expected in coming days.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Around 1,000 prisoners were exchanged on Tuesday, with more expected in coming days.]]></summary>
-    <published>2026-12-15T17:42:03+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&amp;at_campaign=rss</id>
@@ -111,24 +121,24 @@
     <published>2026-12-15T17:34:50+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cm0rkl178540o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Grooming gang victim 'prosecuted rather than protected', inquiry hears]]></title>
-    <updated>2026-12-15T17:24:07+00:00</updated>
-    <content type="html"><![CDATA[<p>A grooming gang victim says she was "raped more times than she can count"
+    <id>https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Trump agrees to answer questions under oath in BBC defamation lawsuit]]></title>
+    <updated>2026-12-15T18:22:58+00:00</updated>
+    <content type="html"><![CDATA[<p>The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cm0rkl178540o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[A grooming gang victim says she was "raped more times than she can count"]]></summary>
-    <published>2026-12-15T17:24:07+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday.]]></summary>
+    <published>2026-12-15T18:22:58+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/ck1ew543nx9zo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Pre-Christmas Tube strikes called off after talks]]></title>
-    <updated>2026-12-15T20:44:32+00:00</updated>
-    <content type="html"><![CDATA[<p>Two 24-hour Tube strikes planned for later this week are called off, after talks between TfL and the RMT union.
+    <id>https://www.bbc.co.uk/news/articles/cr5y1vn46476o?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[First Christmas on weight-loss jabs? Here's how to survive the food-filled season]]></title>
+    <updated>2026-12-16T05:56:05+00:00</updated>
+    <content type="html"><![CDATA[<p>Without food cravings, many say their focus shifts to family but others admit a Christmas with no indulgence can feel odd.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/ck1ew543nx9zo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Two 24-hour Tube strikes planned for later this week are called off, after talks between TfL and the RMT union.]]></summary>
-    <published>2026-12-15T20:44:32+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cr5y1vn46476o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[Without food cravings, many say their focus shifts to family but others admit a Christmas with no indulgence can feel odd.]]></summary>
+    <published>2026-12-16T05:56:05+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmn80wx6p4x6o?at_medium=RSS&amp;at_campaign=rss</id>
@@ -151,16 +161,6 @@
     <published>2026-12-16T00:23:55+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cvkg5k91lj10o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Doomsday for Doomsday: Critics pan Marvel's Avengers reunion]]></title>
-    <updated>2026-12-16T04:54:22+00:00</updated>
-    <content type="html"><![CDATA[<p>Critics have questioned if Marvel's multiverse crossover blockbuster is the worst ever film from the franchise.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cvkg5k91lj10o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Critics have questioned if Marvel's multiverse crossover blockbuster is the worst ever film from the franchise.]]></summary>
-    <published>2026-12-16T04:54:22+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/cqvg25dxv73eo?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[Ballet helps children in Nairobi's biggest slum leap towards their dreams]]></title>
     <updated>2026-12-16T00:25:42+00:00</updated>
@@ -179,6 +179,36 @@
     <link href="https://www.bbc.co.uk/news/articles/cmpdwg96043xo?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[G20 tensions and BBC funding plans are the top stories in Wednesday's papers.]]></summary>
     <published>2026-12-16T05:36:03+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cvkg5k91lj10o?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Doomsday for Doomsday: Critics pan Marvel's Avengers reunion]]></title>
+    <updated>2026-12-16T04:54:22+00:00</updated>
+    <content type="html"><![CDATA[<p>Critics have questioned if Marvel's multiverse crossover blockbuster is the worst ever film from the franchise.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cvkg5k91lj10o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[Critics have questioned if Marvel's multiverse crossover blockbuster is the worst ever film from the franchise.]]></summary>
+    <published>2026-12-16T04:54:22+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cm0rkl178540o?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Grooming gang victim 'prosecuted rather than protected', inquiry hears]]></title>
+    <updated>2026-12-15T17:24:07+00:00</updated>
+    <content type="html"><![CDATA[<p>A grooming gang victim says she was "raped more times than she can count"
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cm0rkl178540o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[A grooming gang victim says she was "raped more times than she can count"]]></summary>
+    <published>2026-12-15T17:24:07+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Watch: Crowds cross border in major Ukraine-Russia prisoner swap]]></title>
+    <updated>2026-12-15T17:42:03+00:00</updated>
+    <content type="html"><![CDATA[<p>Around 1,000 prisoners were exchanged on Tuesday, with more expected in coming days.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[Around 1,000 prisoners were exchanged on Tuesday, with more expected in coming days.]]></summary>
+    <published>2026-12-15T17:42:03+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c3ewve4eqdrdo?at_medium=RSS&amp;at_campaign=rss</id>
@@ -201,26 +231,6 @@
     <published>2026-12-15T20:34:08+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cqy4j3yvry3mo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Two officers suspended over attacks footage claims]]></title>
-    <updated>2026-12-15T18:22:21+00:00</updated>
-    <content type="html"><![CDATA[<p>Two constables are being investigated criminally for misconduct in public office, as well as for gross misconduct.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cqy4j3yvry3mo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Two constables are being investigated criminally for misconduct in public office, as well as for gross misconduct.]]></summary>
-    <published>2026-12-15T18:22:21+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cjkgke6146yyo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive]]></title>
-    <updated>2026-12-15T19:32:53+00:00</updated>
-    <content type="html"><![CDATA[<p>The museum that houses the Italian Renaissance masterpiece will increase daily admissions while hiking ticket prices.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cjkgke6146yyo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[The museum that houses the Italian Renaissance masterpiece will increase daily admissions while hiking ticket prices.]]></summary>
-    <published>2026-12-15T19:32:53+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/ckregyn8eg7wo?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[Windsor Castle hosts silent disco as King seeks 'hand of friendship' for the lonely]]></title>
     <updated>2026-12-15T19:11:15+00:00</updated>
@@ -229,16 +239,6 @@
     <link href="https://www.bbc.co.uk/news/articles/ckregyn8eg7wo?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[King Charles says too many people will feel isolated and lonely at Christmas.]]></summary>
     <published>2026-12-15T19:11:15+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Millions of drivers face possible payment delays after car finance compensation scheme axed]]></title>
-    <updated>2026-12-15T16:46:39+00:00</updated>
-    <content type="html"><![CDATA[<p>An estimated 19 million complaints are affected with the average payout to drivers expected to be around £829 per mis-sold agreement.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[An estimated 19 million complaints are affected with the average payout to drivers expected to be around £829 per mis-sold agreement.]]></summary>
-    <published>2026-12-15T16:46:39+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmkg5kngejlwo?at_medium=RSS&amp;at_campaign=rss</id>
@@ -291,6 +291,16 @@
     <published>2026-12-15T17:14:45+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/sport/tennis/articles/cwkgmj42dzp7o?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Former tennis chief banned for 18 years for match-fixing]]></title>
+    <updated>2026-12-16T06:02:35+00:00</updated>
+    <content type="html"><![CDATA[<p>A former Croatian tennis chief helped a criminal network manipulate matches by allocating wildcards and arranging tournament schedules.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/tennis/articles/cwkgmj42dzp7o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[A former Croatian tennis chief helped a criminal network manipulate matches by allocating wildcards and arranging tournament schedules.]]></summary>
+    <published>2026-12-16T06:02:35+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/sport/cricket/articles/cmd71qg7yj8vo?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[Root 'grateful' for grandfather's influence]]></title>
     <updated>2026-12-15T17:43:09+00:00</updated>
@@ -319,15 +329,5 @@
     <link href="https://www.bbc.co.uk/sport/football/articles/cjr4gy66nn0eo?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[It is the story that seemingly has no definitive end point - but when will we finally find out what is going to happen to Man City?]]></summary>
     <published>2026-12-15T14:48:37+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/boxing/articles/c5pv9g4k7384o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Fury-Joshua watched by 21m - fewer than Paul-Joshua fight]]></title>
-    <updated>2026-12-15T13:19:41+00:00</updated>
-    <content type="html"><![CDATA[<p>Anthony Joshua's victory against Tyson Fury draws a global audience of nearly 21m and a UK audience of 7.6m, according to Netflix.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/boxing/articles/c5pv9g4k7384o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Anthony Joshua's victory against Tyson Fury draws a global audience of nearly 21m and a UK audience of 7.6m, according to Netflix.]]></summary>
-    <published>2026-12-15T13:19:41+00:00</published>
   </entry>
 </feed>

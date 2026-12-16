@@ -138,7 +138,7 @@
 
 * 分析
 
-<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=800&ssl=1&quality=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
 
 21:25, 15 12月 2026
 
@@ -158,7 +158,7 @@
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=800&ssl=1&quality=75" alt="Image 9: 达娜 努尔巴克提"></div><p align="center"><em>Image 9: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 9: 达娜 努尔巴克提"></div><p align="center"><em>Image 9: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -170,7 +170,7 @@
 
 * 分析
 
-<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=800&ssl=1&quality=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
 
 20:30, 15 12月 2026
 
@@ -214,7 +214,7 @@
 
 * 分析
 
-<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=800&ssl=1&quality=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
 
 20:56, 15 12月 2026
 
@@ -402,7 +402,7 @@ AWS Outposts是一套全托管解决方案，可将亚马逊云科技的基础�
 
 * 分析
 
-<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=800&ssl=1&quality=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
 
 04:30, 16 12月 2026
 
@@ -430,7 +430,7 @@ AWS Outposts是一套全托管解决方案，可将亚马逊云科技的基础�
 
 木合塔尔 哈力木拉 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Fa39d226e-4ede-4ddd-8666-75d8f7071021.webp&q=75" alt="Image 9: 木合塔尔 哈力木拉"></div><p align="center"><em>Image 9: 木合塔尔 哈力木拉</em></p>
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/a39d226e-4ede-4ddd-8666-75d8f7071021.webp?w=800&ssl=1&quality=75" alt="Image 9: 木合塔尔 哈力木拉"></div><p align="center"><em>Image 9: 木合塔尔 哈力木拉</em></p>
 
 
 ---
@@ -465,8 +465,6 @@ AWS Outposts是一套全托管解决方案，可将亚马逊云科技的基础�
 最后，双方还就区域和全球议程中的关键议题交换了意见。
 
 木合塔尔 哈力木拉 编译
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Fa39d226e-4ede-4ddd-8666-75d8f7071021.webp&q=75" alt="Image 9: 木合塔尔 哈力木拉"></div><p align="center"><em>Image 9: 木合塔尔 哈力木拉</em></p>
 
 
 ---
@@ -540,7 +538,7 @@ AWS Outposts是一套全托管解决方案，可将亚马逊云科技的基础�
 
 * 分析
 
-<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=800&ssl=1&quality=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
 
 02:55, 16 12月 2026
 
@@ -1204,7 +1202,7 @@ NASA的主要业务领域包括：
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=800&ssl=1&quality=75" alt="Image 10: 达娜 努尔巴克提"></div><p align="center"><em>Image 10: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 10: 达娜 努尔巴克提"></div><p align="center"><em>Image 10: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -1583,6 +1581,82 @@ Photo credit: Akimat of Astana
 达娜 努尔巴克提 编译
 
 <div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=800&ssl=1&quality=75" alt="Image 9: 达娜 努尔巴克提"></div><p align="center"><em>Image 9: 达娜 努尔巴克提</em></p>
+
+
+---
+### 央行拟修订进出口外汇管制规则 进一步简化企业与银行对接流程
+
+*2026-12-15 16:50*
+
+中文
+
+* 分析
+
+<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=800&ssl=1&quality=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
+
+16:50, 15 12月 2026
+
+(哈萨克国际通讯社讯) 哈萨克斯坦国家银行（央行）已起草完成进出口外汇管制实施细则修订草案，拟对现行外汇监管程序作出调整。相关修订将直接涉及从事货物、工程及服务进出口业务的企业和个体经营者。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2024-09-06/38c0a963-e909-48d6-a780-310ddfc78f5c.webp?w=800&ssl=1&quality=75" alt="Image 8: Национальный банк Казахстана Қазақстан Ұлттық банкі"></div><p align="center"><em>Image 8: Национальный банк Казахстана Қазақстан Ұлттық банкі</em></p>
+
+Фото: Адлет Беремкулов/ Kazinform
+
+国家银行表示，此次修订旨在进一步完善外汇监管流程，优化市场主体与银行及国家收入机关之间的业务对接机制。
+
+根据草案内容，监管部门拟允许商业银行为同时包含出口与进口条款的复合型外汇合同办理登记备案，并进一步简化部分合同的注销备案手续。同时，草案提议取消与外国金融机构签订的保险服务进口外汇合同，以及涉及会费缴纳相关合同的强制性登记备案要求。
+
+针对修订前合同金额折合不足5万美元的业务，草案也明确了银行报送相关交易信息的具体规范。
+
+此外，草案还拟对多项外汇监管业务办理时限作出调整：将银行向监管机构报送涉嫌违反外汇汇回要求信息的截止期限，由报告月次月15日延长至25日；将上述报送信息的修正期限由两个月缩短为一个月；并将国家收入机关就涉嫌违规事项向进出口企业发函要求提供说明及证明材料的时限，由5天延长至15天。
+
+文件同时对各类监管报表的填报规范进行了细化，并使相关条款与现行国家法律保持一致。
+
+目前，该修订草案已在规范性法案公开讨论门户发布，公开征求意见将持续至2026年12月30日。
+
+今年4月，哈萨克斯坦国家银行曾对现行外汇业务管理规定作出修订，要求商业银行在发现违反外汇法规的情况（包括未按规定汇回进出口业务外汇收入等行为）时，及时向监管机构报告。
+
+达娜 努尔巴克提 编译
+
+
+---
+### 哈萨克斯坦前11个月零售贸易额突破26万亿坚戈
+
+*2026-12-15 07:45*
+
+中文
+
+* 分析
+
+<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=800&ssl=1&quality=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
+
+07:45, 15 12月 2026
+
+（哈萨克国际通讯社讯）据哈萨克斯坦国家统计局数据，2026年1—11月，哈萨克斯坦零售贸易额达到26.3万亿坚戈，较去年同期增长5%。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-10-16/7fa43b7a-5afc-4478-9f10-08c960d39d4b.avif?w=800&ssl=1&quality=75" alt="Image 8: Почти 70% розничных продаж Жамбылской области приходится на Тараз"></div><p align="center"><em>Image 8: Почти 70% розничных продаж Жамбылской области приходится на Тараз</em></p>
+
+Фото: Kazinform / ИИ
+
+数据显示，今年前11个月，全国商品贸易总额同比增长6.3%，而2025年同期增速为8.8%。从行业结构看，批发贸易仍占据主导地位，占比达67%，零售贸易占比为32.5%。
+
+报告期内，商业企业商品销售额同比增长3%，个体经营者（包括集贸市场商户）销售额增长8.4%。
+
+从所有制结构来看，私营企业贡献了零售商品流转总额的绝大部分，占比达90.2%（约23.8万亿坚戈）；外资企业占比9.8%（约2.6万亿坚戈）。
+
+与此同时，食品类商品销售增速显著快于非食品类商品，前者同比增长12.2%，后者增长1.3%。尽管如此，非食品类商品在零售贸易结构中仍占主导，比重达64.4%，食品类商品占比为35.6%。
+
+从地区分布看，零售贸易额占全国比重最高的地区依次为：阿拉木图市（33.3%）、阿斯塔纳市（14.6%）、卡拉干达州（6.9%）、奇姆肯特市（5.2%）和东哈萨克斯坦州（5%）。由此可见，阿拉木图与阿斯塔纳两市合计贡献了全国近一半的零售商品流转额。
+
+截至12月1日，纳入统计的商业企业商品库存总额约为1.8万亿坚戈，可满足64天的销售周转需求。
+
+批发贸易方面，2026年1—11月全国批发贸易额达到54.2万亿坚戈，较2025年同期增长6.9%。在批发商品流转结构中，非食品类商品及生产技术用途产品占据绝对主力，比重达80.5%。
+
+按地区划分，阿拉木图市以占全国35.4%的份额稳居批发贸易首位，其次为阿斯塔纳市（15.7%）、阿特劳州（12.5%）、奇姆肯特市（6.4%）和卡拉干达州（5.6%）。
+
+国家统计局数据同时显示，今年批发与零售贸易增速均有所放缓。去年1—11月，全国批发和零售贸易同比增速分别为9.4%和7.3%，而今年同期分别回落至6.9%和5%。
+
+达娜 努尔巴克提 编译
 
 
 ---
@@ -1992,7 +2066,7 @@ Photo credit: Akimat of Astana
 
 木合塔尔 哈力木拉 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Fa39d226e-4ede-4ddd-8666-75d8f7071021.webp&q=75" alt="Image 2: 木合塔尔 哈力木拉"></div><p align="center"><em>Image 2: 木合塔尔 哈力木拉</em></p>
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/a39d226e-4ede-4ddd-8666-75d8f7071021.webp?w=800&ssl=1&quality=75" alt="Image 2: 木合塔尔 哈力木拉"></div><p align="center"><em>Image 2: 木合塔尔 哈力木拉</em></p>
 
 
 ---
@@ -2864,11 +2938,17 @@ Photo credit: Akorda
 ---
 ### 托卡耶夫总统会见塔吉克斯坦总统拉赫蒙
 
-*2026-07-29 21:38｜更新：2026-07-30 08:35｜达娜 努尔巴克提*
+*2026-07-29 21:38*
+
+中文
+
+* 分析
+
+21:38, 29 7月 2026
 
 （哈萨克国际通讯社讯）哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫会见塔吉克斯坦总统埃莫马利·拉赫蒙。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261007145123im_/https:/img.inform.kz/kazinform-photobank/media/2026-07-29/e627e974-fef3-4790-8692-2b9799d386d3.webp?w=800&quality=75" alt="Глава государства провел в Астане встречу с Президентом Таджикистана."></div><p align="center"><em>Глава государства провел в Астане встречу с Президентом Таджикистана.</em></p>
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-07-29/e627e974-fef3-4790-8692-2b9799d386d3.webp?w=800&ssl=1&quality=75" alt="Image 8: Глава государства провел в Астане встречу с Президентом Таджикистана."></div><p align="center"><em>Image 8: Глава государства провел в Астане встречу с Президентом Таджикистана.</em></p>
 
 Фото: Акорда
 
@@ -2882,7 +2962,7 @@ Photo credit: Akorda
 
 双方还就地区和国际议程中的热点问题交换意见，并讨论了未来在多边框架下共同参与活动的日程安排。
 
-Legacy multi-author rendering via news.Authors removed
+达娜 努尔巴克提 编译
 
 
 ---

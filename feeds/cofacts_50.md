@@ -1,3 +1,11 @@
+### https://youtube.com/shorts/h6mnI_oZdbE?si=lhKMCf-yEqR4GwAH
+
+*2026-12-16 06:09｜Cofacts 真的假的（社群查核資料）*
+
+https://youtube.com/shorts/h6mnI_oZdbE?si=lhKMCf-yEqR4GwAH
+
+
+---
 ### https://youtube.com/shorts/pVk6BMKVKMw?si=iSqRRPclsIciH3-X
 
 *2026-12-16 05:41｜Cofacts 真的假的（社群查核資料）*
@@ -821,11 +829,3 @@ NT$3,000,共30張,合
 📲活動專員 LINE 連結 : https://line.me/ti/p/-vz-74xrya
 
 加入後，記得傳個貼圖打聲招呼，並告訴專員您的臉書名稱，方便為您核對資料❤️
-
-
----
-### 在澳門出境安檢檢查行李的時候 ，工作人員在爸爸行李箱發現有兩塊玉珮 ，然後對照我們的登記資料 發現沒有登記 然後就把我們扣押起來 ，了解具體情況之後 現在我和媽…
-
-*2026-12-15 09:01｜Cofacts 真的假的（社群查核資料）*
-
-在澳門出境安檢檢查行李的時候 ，工作人員在爸爸行李箱發現有兩塊玉珮 ，然後對照我們的登記資料 發現沒有登記 然後就把我們扣押起來 ，了解具體情況之後 現在我和媽媽被放出來 ，爸爸被扣押住了 ，懷疑爸爸走私。

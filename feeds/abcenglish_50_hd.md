@@ -1,3 +1,53 @@
+### Christmas Day to deliver possible monsoon, heatwave and sunshine
+
+*2026-12-16 06:14｜Tom Saunders*
+
+A strong high pressure system this Christmas will control the weather across southern states, while a monsoon could arrive for the first time this wet season over the north.
+
+標籤：Weather Forecasts、Weather Phenomena、Christmas
+
+
+---
+### Paedophile to be released under 'extremely strict' supervision
+
+*2026-12-16 06:13｜Tara Cassidy*
+
+Sterling Mervyn Free pleaded guilty in 2019, when he was 27, to multiple offences including taking a child for immoral purposes and indecent treatment of a child under 12.
+
+標籤：Courts、Sexual Offences
+
+
+---
+### Police continue search for missing teenage girl near Ballarat
+
+*2026-12-16 06:06｜Coco Veldkamp*
+
+Victoria Police are continuing to search for a 17-year-old girl who disappeared near the regional city of Ballarat.
+
+標籤：Missing Person
+
+
+---
+### Home invasion and rape victims detail 'completely devastated' lives
+
+*2026-12-16 06:02｜Conor Byrne*
+
+Victim impact statement excerpts from a couple subjected to a home invasion and rape are read in court as the lead offender among three boys responsible faces sentencing.
+
+標籤：Courts、Sexual Offences、Assault、Children
+
+
+---
+### Prince Harry and Meghan's Christmas card gives rare glimpse of Archie, Lilibet
+
+*2026-12-16 06:00｜Rachel Jewell*
+
+The royal couple are honouring a seasonal royal tradition, with their family card featuring their children.
+
+標籤：Royalty
+
+
+---
 ### Former Victorian police officer jailed for stalking dozens with AirTags
 
 *2026-12-16 05:24｜Jesse Thompson*
@@ -195,53 +245,3 @@ Tassal confirms it will not farm fish at its salmon pens at Okehampton Bay on Ta
 Adelaide Oval will take over management of the North Adelaide Golf Course, a move Adelaide's Lord Mayor says is "bitterly disappointing" and turns the space into a "profit-driven enterprise".
 
 標籤：Urban Development and Planning、Golf、State and Territory Government
-
-
----
-### More than 400kg of cocaine with $50m street value seized from cargo ship
-
-*2026-12-16 01:37*
-
-Three people have been arrested — including a Sunshine Coast woman and Philippines national — and police have not ruled more arrests.
-
-標籤：Drug Offences
-
-
----
-### Police blame 'unsophisticated' hackers for spate of NSW attacks
-
-*2026-12-16 00:57｜Miriah Davis*
-
-Authorities warn that due to AI, the frequency and scale of data breaches by cyber attackers has significantly increased in NSW and across the country.
-
-標籤：Cyber Crime、State and Territory Government
-
-
----
-### Firefighter injured, home lost in Snowy Mountains blaze
-
-*2026-12-16 00:49｜Melinda Hayter and Simon Wallace*
-
-A fire that broke out on Tuesday has scorched nearly 400 hectares east of Tumut, with one home and several outbuildings destroyed.
-
-標籤：Bushfires、Public Emergencies
-
-
----
-### 'Conflict of interest' questions hang over Trump's new trade deal
-
-*2026-12-16 00:48｜Doug Dingwall and Patrick Martin*
-
-Vietnamese authorities confirm they approved a Trump Tower on Friday, local time, just before the country's president flew to the G20 summit in the United States.
-
-標籤：Trade Agreements、Tariffs
-
-
----
-### Flinders Island bushfire under control after burning for weeks
-
-*2026-12-16 00:48｜Bec Pridham*
-
-The fire has destroyed or damaged 25 structures since being started by a suspected lightning strike almost a month ago.
-
-標籤：Bushfires

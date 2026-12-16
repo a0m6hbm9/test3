@@ -60,7 +60,7 @@
 ---
 ### 移工政策傳言動態
 
-*2026-12-15 06:38｜更新：2026-12-16 04:08｜spring*
+*2026-12-15 06:38｜更新：2026-12-16 06:01｜spring*
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F157640_2.png&q=75"></div>
 

@@ -1,3 +1,13 @@
+### US: ICE agent who killed Alex Pretti charged with murder
+
+*2026-12-16 05:47*
+
+Pretti's killing prompted a nationwide outcry. He was one of several US citizens killed by border patrol agents during President Trump's "Operation Metro Surge."
+
+標籤：News
+
+
+---
 ### India: Death toll in Asansol coal mine blast at 18, many still trapped
 
 *2026-12-16 05:22*
@@ -775,16 +785,6 @@ Germany's military needs a new fighter jet. Since plans to develop one with Fran
 Armenia’s draft equality law includes sexual orientation for the first time. While PM Pashinyan says it aims to curb EU asylum claims, queer Armenians warn that without enforcement, little will change.
 
 標籤：World
-
-
----
-### 'Act now' on AI weapons threat, warns UK spy chief
-
-*2026-12-05 13:45*
-
-The head of MI6, Blaise Metreweli, told a security forum in Qatar that the world should expect a "period of broad, complex cyber disruption ahead."
-
-標籤：News
 
 
 ---

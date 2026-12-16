@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title><![CDATA[ABC News English（澳洲廣播公司英文）]]></title>
-  <updated>2026-12-16T05:24:08+00:00</updated>
+  <updated>2026-12-16T06:14:37+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,82 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-16/christmas-day-weather-forecast-predicts-monsoon-heatwave/107507856</id>
+    <title><![CDATA[Christmas Day to deliver possible monsoon, heatwave and sunshine]]></title>
+    <updated>2026-12-16T06:14:37+00:00</updated>
+    <author>
+      <name>Tom Saunders</name>
+    </author>
+    <content type="html"><![CDATA[<p>A strong high pressure system this Christmas will control the weather across southern states, while a monsoon could arrive for the first time this wet season over the north.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-16/christmas-day-weather-forecast-predicts-monsoon-heatwave/107507856"/>
+    <summary><![CDATA[A strong high pressure system this Christmas will control the weather across southern states, while a monsoon could arrive for the first time this wet season over the north.]]></summary>
+    <category term="Weather Forecasts"/>
+    <category term="Weather Phenomena"/>
+    <category term="Christmas"/>
+    <published>2026-12-16T06:14:37+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-16/qld-paedophile-sterling-free-released/107508064</id>
+    <title><![CDATA[Paedophile to be released under 'extremely strict' supervision]]></title>
+    <updated>2026-12-16T06:13:33+00:00</updated>
+    <author>
+      <name>Tara Cassidy</name>
+    </author>
+    <content type="html"><![CDATA[<p>Sterling Mervyn Free pleaded guilty in 2019, when he was 27, to multiple offences including taking a child for immoral purposes and indecent treatment of a child under 12.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-16/qld-paedophile-sterling-free-released/107508064"/>
+    <summary><![CDATA[Sterling Mervyn Free pleaded guilty in 2019, when he was 27, to multiple offences including taking a child for immoral purposes and indecent treatment of a child under 12.]]></summary>
+    <category term="Courts"/>
+    <category term="Sexual Offences"/>
+    <published>2026-12-16T06:13:33+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-16/police-search-for-missing-teenage-girl-miner-rest/107507118</id>
+    <title><![CDATA[Police continue search for missing teenage girl near Ballarat]]></title>
+    <updated>2026-12-16T06:06:54+00:00</updated>
+    <author>
+      <name>Coco Veldkamp</name>
+    </author>
+    <content type="html"><![CDATA[<p>Victoria Police are continuing to search for a 17-year-old girl who disappeared near the regional city of Ballarat.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-16/police-search-for-missing-teenage-girl-miner-rest/107507118"/>
+    <summary><![CDATA[Victoria Police are continuing to search for a 17-year-old girl who disappeared near the regional city of Ballarat.]]></summary>
+    <category term="Missing Person"/>
+    <published>2026-12-16T06:06:54+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-16/manunda-rape-home-invasion-childrens-court-sentencing/107505066</id>
+    <title><![CDATA[Home invasion and rape victims detail 'completely devastated' lives]]></title>
+    <updated>2026-12-16T06:02:54+00:00</updated>
+    <author>
+      <name>Conor Byrne</name>
+    </author>
+    <content type="html"><![CDATA[<p>Victim impact statement excerpts from a couple subjected to a home invasion and rape are read in court as the lead offender among three boys responsible faces sentencing.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-16/manunda-rape-home-invasion-childrens-court-sentencing/107505066"/>
+    <summary><![CDATA[Victim impact statement excerpts from a couple subjected to a home invasion and rape are read in court as the lead offender among three boys responsible faces sentencing.]]></summary>
+    <category term="Courts"/>
+    <category term="Sexual Offences"/>
+    <category term="Assault"/>
+    <category term="Children"/>
+    <published>2026-12-16T06:02:54+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-16/prince-harry-and-meghan-release-family-christmas-card/107507290</id>
+    <title><![CDATA[Prince Harry and Meghan's Christmas card gives rare glimpse of Archie, Lilibet]]></title>
+    <updated>2026-12-16T06:00:56+00:00</updated>
+    <author>
+      <name>Rachel Jewell</name>
+    </author>
+    <content type="html"><![CDATA[<p>The royal couple are honouring a seasonal royal tradition, with their family card featuring their children.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-16/prince-harry-and-meghan-release-family-christmas-card/107507290"/>
+    <summary><![CDATA[The royal couple are honouring a seasonal royal tradition, with their family card featuring their children.]]></summary>
+    <category term="Royalty"/>
+    <published>2026-12-16T06:00:56+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-16/former-police-officer-stalker-used-apple-airtags-sentence/107507640</id>
     <title><![CDATA[Former Victorian police officer jailed for stalking dozens with AirTags]]></title>
@@ -296,75 +372,5 @@
     <category term="Golf"/>
     <category term="State and Territory Government"/>
     <published>2026-12-16T01:43:11+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-16/qld-afp-400kg-cocaine-bust-gladstone/107506094</id>
-    <title><![CDATA[More than 400kg of cocaine with $50m street value seized from cargo ship]]></title>
-    <updated>2026-12-16T01:37:21+00:00</updated>
-    <content type="html"><![CDATA[<p>Three people have been arrested — including a Sunshine Coast woman and Philippines national — and police have not ruled more arrests.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-16/qld-afp-400kg-cocaine-bust-gladstone/107506094"/>
-    <summary><![CDATA[Three people have been arrested — including a Sunshine Coast woman and Philippines national — and police have not ruled more arrests.]]></summary>
-    <category term="Drug Offences"/>
-    <published>2026-12-16T01:37:21+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-16/nsw-ai-threat-legal-aid-nsw-police-cyber-attack/107505080</id>
-    <title><![CDATA[Police blame 'unsophisticated' hackers for spate of NSW attacks]]></title>
-    <updated>2026-12-16T00:57:26+00:00</updated>
-    <author>
-      <name>Miriah Davis</name>
-    </author>
-    <content type="html"><![CDATA[<p>Authorities warn that due to AI, the frequency and scale of data breaches by cyber attackers has significantly increased in NSW and across the country.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-16/nsw-ai-threat-legal-aid-nsw-police-cyber-attack/107505080"/>
-    <summary><![CDATA[Authorities warn that due to AI, the frequency and scale of data breaches by cyber attackers has significantly increased in NSW and across the country.]]></summary>
-    <category term="Cyber Crime"/>
-    <category term="State and Territory Government"/>
-    <published>2026-12-16T00:57:26+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-16/firefighter-injured-in-goobarragandra-valley-blaze/107504782</id>
-    <title><![CDATA[Firefighter injured, home lost in Snowy Mountains blaze]]></title>
-    <updated>2026-12-16T00:49:45+00:00</updated>
-    <author>
-      <name>Melinda Hayter and Simon Wallace</name>
-    </author>
-    <content type="html"><![CDATA[<p>A fire that broke out on Tuesday has scorched nearly 400 hectares east of Tumut, with one home and several outbuildings destroyed.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-16/firefighter-injured-in-goobarragandra-valley-blaze/107504782"/>
-    <summary><![CDATA[A fire that broke out on Tuesday has scorched nearly 400 hectares east of Tumut, with one home and several outbuildings destroyed.]]></summary>
-    <category term="Bushfires"/>
-    <category term="Public Emergencies"/>
-    <published>2026-12-16T00:49:45+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-16/vietnam-us-trade-deal-follows-trump-tower-hanoi-approval/107501424</id>
-    <title><![CDATA['Conflict of interest' questions hang over Trump's new trade deal]]></title>
-    <updated>2026-12-16T00:48:35+00:00</updated>
-    <author>
-      <name>Doug Dingwall and Patrick Martin</name>
-    </author>
-    <content type="html"><![CDATA[<p>Vietnamese authorities confirm they approved a Trump Tower on Friday, local time, just before the country's president flew to the G20 summit in the United States.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-16/vietnam-us-trade-deal-follows-trump-tower-hanoi-approval/107501424"/>
-    <summary><![CDATA[Vietnamese authorities confirm they approved a Trump Tower on Friday, local time, just before the country's president flew to the G20 summit in the United States.]]></summary>
-    <category term="Trade Agreements"/>
-    <category term="Tariffs"/>
-    <published>2026-12-16T00:48:35+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-16/tas-flinders-island-bushfire-under-control/107505120</id>
-    <title><![CDATA[Flinders Island bushfire under control after burning for weeks]]></title>
-    <updated>2026-12-16T00:48:02+00:00</updated>
-    <author>
-      <name>Bec Pridham</name>
-    </author>
-    <content type="html"><![CDATA[<p>The fire has destroyed or damaged 25 structures since being started by a suspected lightning strike almost a month ago.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-16/tas-flinders-island-bushfire-under-control/107505120"/>
-    <summary><![CDATA[The fire has destroyed or damaged 25 structures since being started by a suspected lightning strike almost a month ago.]]></summary>
-    <category term="Bushfires"/>
-    <published>2026-12-16T00:48:02+00:00</published>
   </entry>
 </feed>

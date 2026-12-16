@@ -3738,7 +3738,7 @@ Pneumonia of undetermined etiology - Russian Federation
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEiJc2L4dKwGVyOBP1xYGoWrk3BB_BI-MH4SJu5J8FqamuzxlDKKZAk_NBIj61nQ47O90QEcoBFxRQP1So2Eka6PhDdh2uqPtLRf_1CETT2Eoov94FFXJEuqTVvR1o-zXfdqVRhtcA1_eDJ-kD1iwJTW1rkmHjsRIy_f0ruwRJII4mLWU10AgjPkDpbCXmw%2Fs1600%2Fimage.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhEVXpgbPrILlblpXwLl4gAP7gRmX0tMpI_O3BCdambpw3wQJ9aLvEskpasiEMm3vwORkGi-OKqpivNO6RlfVnkxl-Lth7x2HRygj38a1hDhPLW96Y2X7KXpfTmQOqJQpJfyclhZ8kXVrkR-owaI3-BTMhvaEhM8rg4XgJAj-nDv-1WkwqD0NsSd6ceJwE%2Fs1600%2Fimage.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhEVXpgbPrILlblpXwLl4gAP7gRmX0tMpI_O3BCdambpw3wQJ9aLvEskpasiEMm3vwORkGi-OKqpivNO6RlfVnkxl-Lth7x2HRygj38a1hDhPLW96Y2X7KXpfTmQOqJQpJfyclhZ8kXVrkR-owaI3-BTMhvaEhM8rg4XgJAj-nDv-1WkwqD0NsSd6ceJwE/s1600/image.png?w=800&ssl=1&quality=1"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjInOECuQJoM5zzUDLMuglWuRtDAZm3xuMC7pYLX0AMF6jaF4H6DqBwtG9XMnVozhIIn5j00-__AU8fdvAEcQrbedGm-7xVekyNvctEnazVhDY4Yhpp0DIVc43GLhYd62ZkTLdeF9CFLvStRzlB54jNsqtMkttBXM00KJHu4xv1c6fRQKu1LDz_W4tOi1s%2Fs1600%2Fimage.png&q=75"></div>
 

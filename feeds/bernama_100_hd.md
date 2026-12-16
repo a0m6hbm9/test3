@@ -1,3 +1,39 @@
+### 130万人未动用一次性SARA · 财政部提醒余额不能带至明年
+
+*2026-12-16 14:16｜BERNAMA*
+
+130万人未动用一次性SARA · 财政部提醒
+
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/9b20d0b46b4a5ac0570d91061d90ff7f69841ce5b8957?w=1200&ssl=1&quality=75"></div>
+
+（吉隆坡16日马新社讯）截至12月15日，94%受惠者已动用一次性100令吉慈悯基本援助金（SARA），余下6%或130万名受惠者则尚未使用该援金。
+
+财政部副部长刘镇东说，每月发放的SARA和一次性SARA余额不能被带到明年，必须在本月31日之前用完。
+
+他说：“财政部呼吁所有受惠者检查本身的SARA余额，并确保在12月31日之前用完。”
+
+他今天在国会上议院问答环节，针对雷里上议员询问关于在全国216个联邦农业销售局（FAMA）旗下农业市集（pasar tani）及传统市集（pasar tamu）使用SARA的方式，以惠及小贩及小商家，如此回答。
+
+刘镇东说，政府同意从2027年开始起扩大SARA的使用范围，受惠者可在全国216个FAMA旗下农业市集及传统市集购买生鲜食品，以满足每户家庭的日常基本需求。
+
+他指出，该举措的机制和执行方式维持不变，继续使用大马卡（MyKad）无现金支付系统。
+
+他提到，在初始阶段，受惠者可在砂拉越12个农业市集或传统市集，使用SARA购买生鲜食品。
+
+“当局将在近日内与州政府交流，以陆续增加农业市集或传统市集，方便SARA受惠者使用援金。”
+
+年满18岁及以上的大马公民，通过大马卡获得一次性100令吉SARA，并用大马卡在全国指定的超市及杂货店，购买获批准产品组别的基本必需品。
+
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4aefce4c89a28bdf42cb4d85fb269d3b6316fbc5223de-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/bc523815d26beab38cd1c625e6c278506b220e2a4a04f-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F377c3474e7c61507af8e3739f346ca926b21ff5a3d714-medium&q=75"></div>
+
+標籤：130万人未动用一次性SARA · 财政部提醒余额不能带至明年、news malaysia
+
+
+---
 ### 阿鲁拉祖接任马新社总执行长·法米冀兼顾永续经营与公信力
 
 *2026-12-16 12:12｜BERNAMA*
@@ -52,9 +88,11 @@
 
 努鲁阿菲达是已故资深记者AR卡马鲁丁的女儿，她于2023年10月缔造历史，成为马新社首名女总编辑，并从2024年2月起担任总执行长。
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/9b20d0b46b4a5ac0570d91061d90ff7f69841ce5b8957-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4aefce4c89a28bdf42cb4d85fb269d3b6316fbc5223de-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fcb41f3617c999f8a7a2698531e07310e6b2132ca152b6-medium&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F377c3474e7c61507af8e3739f346ca926b21ff5a3d714-medium&q=75"></div>
 
 標籤：阿鲁拉祖接任马新社总执行长·法米冀兼顾永续经营与公信力、news malaysia
 
@@ -104,11 +142,11 @@
 
 诺韩琪拉现为电视组主任，曾在视听组（现为马新社电视）、财经新闻组及全国新闻组服务。
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/9b20d0b46b4a5ac0570d91061d90ff7f69841ce5b8957-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4aefce4c89a28bdf42cb4d85fb269d3b6316fbc5223de-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/bc523815d26beab38cd1c625e6c278506b220e2a4a04f-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fcb41f3617c999f8a7a2698531e07310e6b2132ca152b6-medium&q=75"></div>
 
 標籤：阿鲁拉祖任马新社总执行长·哈丽娜明年元旦接任总编辑、news malaysia
 
@@ -156,49 +194,13 @@
 
 努鲁阿菲达于1993年取得玛拉工艺大学大众传播学士学位，并于2011年在国立大学修读传播管理硕士课程。
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/9b20d0b46b4a5ac0570d91061d90ff7f69841ce5b8957-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4aefce4c89a28bdf42cb4d85fb269d3b6316fbc5223de-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/bc523815d26beab38cd1c625e6c278506b220e2a4a04f-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：结束41年新闻生涯·努鲁阿菲达今荣休、news malaysia
-
-
----
-### 政府放眼明年完成4项治理改革·阿莎丽娜：成立特工队推进改革
-
-*2026-12-16 10:11｜BERNAMA*
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/d2660a5cdc027738bfcb88ad15626b4f6b20e33b20dec?w=1200&ssl=1&quality=75"></div>
-
-（布城15日马新社讯）政府放眼最迟在2027年第2次国会会议前，完成4项治理改革议程，包括将首相任期限制在10年，以及律政司与检控官职能分离。
-
-首相署（法律及体制改革）部长拿督斯里阿莎丽娜指出，另外两项议程是制定资讯自由法案（FOI），以及成立马来西亚监察专员署。
-
-她说，为确保改革议程能够按照优先次序落实，政府将成立法律与体制改革落实特工队，并由她担任主席。
-
-“在成立特工队方面，发现的不足之处不仅涉及政策层面，以及与公民社会组织（CSO）和非政府组织（NGO）的交流，也包括关注落实改革所需的时间。
-
-“至于煽动法令修正案，内阁已指示我领导修订工作，并与数个相关机构展开协作，此事被列为优先事项。”
-
-她今日出席法律援助与公共辩护法令生效暨2023至2026年国家法律与体制改革议程推介礼后，在记者会上这么说。
-
-阿莎丽娜解释，成立特别工作队旨在加快法律改革进程，避免耗时过长，同时确保各项改革按照优先次序落实。
-
-“我们的重点是检视各项倡议、监督及汇报。我们发现，有时法律部门要推行新的措施，都需要先举行交流会。”
-
-她说，特工队也将鉴定一些可立即落实的倡议，以确保人民无需等待整个立法程序完成，就能感受到改革带来的益处。
-
-“人民通常希望我们宣布后，措施就能立即实施。他们常以为隔天就能到位，却没意识到有时需要很长的时间。因此我们要重点关注那些可较快取得成果的事项，以及能够通过较深入的程序立即落实的措施。”
-
-阿莎丽娜指出，展望明年，政府已为国会会议制定7项优先事项，包括修订1950年合约法令、提呈2027年第三方合约法案，以及修订马来西亚人权委员会法令，以加强儿童事务专员办公室的职能。
-
-其他优先事项包括涉及高教机构的第二阶段反霸凌法令修正案、2027年验尸官法案、煽动法令相关的法律倡议，以及2027年法律改革委员会法案。
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4aefce4c89a28bdf42cb4d85fb269d3b6316fbc5223de-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/bc523815d26beab38cd1c625e6c278506b220e2a4a04f-medium?w=1200&ssl=1&quality=75"></div>
-
-標籤：政府放眼明年完成4项治理改革·阿莎丽娜：成立特工队推进改革、news malaysia
 
 
 ---
@@ -228,9 +230,11 @@
 
 NSRC成立于2022年10月，负责对网络金融诈骗协调迅速行动，包括追踪及拦截受害者的资金流向，民众可通过24小时运作的997热线联络该中心。
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/9b20d0b46b4a5ac0570d91061d90ff7f69841ce5b8957-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/bc523815d26beab38cd1c625e6c278506b220e2a4a04f-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fcb41f3617c999f8a7a2698531e07310e6b2132ca152b6-medium&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/377c3474e7c61507af8e3739f346ca926b21ff5a3d714-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：内政部：NSRC归还1502万予网诈受害者、news malaysia
 
@@ -257,6 +261,8 @@ NSRC成立于2022年10月，负责对网络金融诈骗协调迅速行动，包�
 该备忘录涉及2025年9月26日雪州王储皇室婚礼用品的印刷、订购及供应事宜，被告当时担任雪州王室理事会秘书，职级为S9级。
 
 她抵触2009年反贪污委员会法令第18条文，并可在相同法令第24（2）条文下被判刑。一旦罪成，可被判监禁不超过20年，以及罚款不少于贿金的5倍，或1万令吉，视何者为高。
+
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/9b20d0b46b4a5ac0570d91061d90ff7f69841ce5b8957-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4aefce4c89a28bdf42cb4d85fb269d3b6316fbc5223de-medium?w=1200&ssl=1&quality=75"></div>
 
@@ -287,6 +293,8 @@ NSRC成立于2022年10月，负责对网络金融诈骗协调迅速行动，包�
 曹观友说，巫统代表担任的其他职位，包括市议员、州选区协调官及官联公司职位，将在12月31日任期届满后不再续任。
 
 在2023年槟州选举中，希盟与国阵竞逐40个州议席并赢得29席，随后组成团结政府。
+
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/9b20d0b46b4a5ac0570d91061d90ff7f69841ce5b8957-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4aefce4c89a28bdf42cb4d85fb269d3b6316fbc5223de-medium?w=1200&ssl=1&quality=75"></div>
 
@@ -321,6 +329,8 @@ NSRC成立于2022年10月，负责对网络金融诈骗协调迅速行动，包�
 此外，砂盟宣传主任拿督斯里阿都卡林指出，砂拉越新内阁预计在本月杪宣誓就职，仪式料在2027年跨年庆典前两三天举行。
 
 他在2027年跨年倒计时活动新闻发布会上说，阿邦佐哈里在州选举中获得新委托后，目前仍在筹组新内阁。
+
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/9b20d0b46b4a5ac0570d91061d90ff7f69841ce5b8957-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4aefce4c89a28bdf42cb4d85fb269d3b6316fbc5223de-medium?w=1200&ssl=1&quality=75"></div>
 
@@ -360,6 +370,8 @@ NSRC成立于2022年10月，负责对网络金融诈骗协调迅速行动，包�
 
 “至于第三组的11人则被延扣4天，至本月18日。”
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/9b20d0b46b4a5ac0570d91061d90ff7f69841ce5b8957-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4aefce4c89a28bdf42cb4d85fb269d3b6316fbc5223de-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/bc523815d26beab38cd1c625e6c278506b220e2a4a04f-medium?w=1200&ssl=1&quality=75"></div>
@@ -398,6 +410,8 @@ NSRC成立于2022年10月，负责对网络金融诈骗协调迅速行动，包�
 
 他说，政府此前通过战略合作机制，动用巴勒斯坦人民人道主义信托基金（AKRP）于2023年及2024年期间筹集的款项，已拨出9600万令吉用于相关援助工作，合作伙伴包括国际红十字会与红新月会联合会，以及善行行动（Ops Ihsan）旗下的非政府组织联盟。
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/9b20d0b46b4a5ac0570d91061d90ff7f69841ce5b8957-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4aefce4c89a28bdf42cb4d85fb269d3b6316fbc5223de-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/bc523815d26beab38cd1c625e6c278506b220e2a4a04f-medium?w=1200&ssl=1&quality=75"></div>
@@ -430,6 +444,10 @@ NSRC成立于2022年10月，负责对网络金融诈骗协调迅速行动，包�
 
 RelatedNews Recommended
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/9b20d0b46b4a5ac0570d91061d90ff7f69841ce5b8957-medium?w=1200&ssl=1&quality=75"></div>
+
+130万人未动用一次性SARA · 财政部提醒余额不能带至明年
+
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4aefce4c89a28bdf42cb4d85fb269d3b6316fbc5223de-medium?w=1200&ssl=1&quality=75"></div>
 
 内政部：NSRC归还1502万予网诈受害者
@@ -437,8 +455,6 @@ RelatedNews Recommended
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/bc523815d26beab38cd1c625e6c278506b220e2a4a04f-medium?w=1200&ssl=1&quality=75"></div>
 
 阿鲁拉祖接任马新社总执行长·法米冀兼顾永续经营与公信力
-
-阿鲁拉祖任马新社总执行长·哈丽娜明年元旦接任总编辑
 
 標籤：空军基地运毒案：主谋料明天押返大马、news malaysia
 
@@ -464,6 +480,10 @@ RelatedNews Recommended
 
 RelatedNews Recommended
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/9b20d0b46b4a5ac0570d91061d90ff7f69841ce5b8957-medium?w=1200&ssl=1&quality=75"></div>
+
+130万人未动用一次性SARA · 财政部提醒余额不能带至明年
+
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4aefce4c89a28bdf42cb4d85fb269d3b6316fbc5223de-medium?w=1200&ssl=1&quality=75"></div>
 
 内政部：NSRC归还1502万予网诈受害者
@@ -471,8 +491,6 @@ RelatedNews Recommended
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/bc523815d26beab38cd1c625e6c278506b220e2a4a04f-medium?w=1200&ssl=1&quality=75"></div>
 
 阿鲁拉祖接任马新社总执行长·法米冀兼顾永续经营与公信力
-
-阿鲁拉祖任马新社总执行长·哈丽娜明年元旦接任总编辑
 
 標籤：尤斯尼受委第20任海军司令 · 任期于明年1月18日生效、news malaysia
 
@@ -500,6 +518,10 @@ RelatedNews Recommended
 
 RelatedNews Recommended
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/9b20d0b46b4a5ac0570d91061d90ff7f69841ce5b8957-medium?w=1200&ssl=1&quality=75"></div>
+
+130万人未动用一次性SARA · 财政部提醒余额不能带至明年
+
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4aefce4c89a28bdf42cb4d85fb269d3b6316fbc5223de-medium?w=1200&ssl=1&quality=75"></div>
 
 内政部：NSRC归还1502万予网诈受害者
@@ -507,8 +529,6 @@ RelatedNews Recommended
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/bc523815d26beab38cd1c625e6c278506b220e2a4a04f-medium?w=1200&ssl=1&quality=75"></div>
 
 阿鲁拉祖接任马新社总执行长·法米冀兼顾永续经营与公信力
-
-阿鲁拉祖任马新社总执行长·哈丽娜明年元旦接任总编辑
 
 標籤：陆兆福：争取拨款购置列车 · 冀半年内改善电动火车服务、news malaysia
 
@@ -558,6 +578,8 @@ RelatedNews Recommended
 
 苏尤迪说，涉案警员已被安置在特别拘留所等待纪律程序；两个集团的嫌犯则根据印尼毒品法令，面对包括死刑或终身监禁在内的刑罚，另外也可能被控洗黑钱罪名。
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/9b20d0b46b4a5ac0570d91061d90ff7f69841ce5b8957-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4aefce4c89a28bdf42cb4d85fb269d3b6316fbc5223de-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/bc523815d26beab38cd1c625e6c278506b220e2a4a04f-medium?w=1200&ssl=1&quality=75"></div>
@@ -586,6 +608,10 @@ RelatedNews Recommended
 
 RelatedNews Recommended
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/9b20d0b46b4a5ac0570d91061d90ff7f69841ce5b8957-medium?w=1200&ssl=1&quality=75"></div>
+
+130万人未动用一次性SARA · 财政部提醒余额不能带至明年
+
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4aefce4c89a28bdf42cb4d85fb269d3b6316fbc5223de-medium?w=1200&ssl=1&quality=75"></div>
 
 内政部：NSRC归还1502万予网诈受害者
@@ -593,8 +619,6 @@ RelatedNews Recommended
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/bc523815d26beab38cd1c625e6c278506b220e2a4a04f-medium?w=1200&ssl=1&quality=75"></div>
 
 阿鲁拉祖接任马新社总执行长·法米冀兼顾永续经营与公信力
-
-阿鲁拉祖任马新社总执行长·哈丽娜明年元旦接任总编辑
 
 標籤：加拿大前总理马丁逝世 · 安华缅怀挚友及其贡献、news malaysia
 
@@ -616,6 +640,10 @@ RelatedNews Recommended
 
 RelatedNews Recommended
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/9b20d0b46b4a5ac0570d91061d90ff7f69841ce5b8957-medium?w=1200&ssl=1&quality=75"></div>
+
+130万人未动用一次性SARA · 财政部提醒余额不能带至明年
+
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4aefce4c89a28bdf42cb4d85fb269d3b6316fbc5223de-medium?w=1200&ssl=1&quality=75"></div>
 
 内政部：NSRC归还1502万予网诈受害者
@@ -623,8 +651,6 @@ RelatedNews Recommended
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/bc523815d26beab38cd1c625e6c278506b220e2a4a04f-medium?w=1200&ssl=1&quality=75"></div>
 
 阿鲁拉祖接任马新社总执行长·法米冀兼顾永续经营与公信力
-
-阿鲁拉祖任马新社总执行长·哈丽娜明年元旦接任总编辑
 
 標籤：用户反映Meta旗下平台故障·Whatsapp面子书IG受影响、news malaysia
 
@@ -657,6 +683,8 @@ RelatedNews Recommended
 “纳税人可在2027年6月30日前决定是否接受这项安排。若在期限内未采取任何行动，将自动视为拒绝。”
 
 它指出，期限届满后仍有意委任税务代理的纳税人，须按照规定的程序，通过MyTax网站重新办理委任。
+
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/9b20d0b46b4a5ac0570d91061d90ff7f69841ce5b8957-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4aefce4c89a28bdf42cb4d85fb269d3b6316fbc5223de-medium?w=1200&ssl=1&quality=75"></div>
 
@@ -695,6 +723,8 @@ KTMB自2022年推出特别列车及包车服务以来，已通过340趟服务载
 “我们放眼非票务收入占KTMB集团总收入的至少20%。”
 
 谈及定时客运列车与货运列车共用轨道运能，他说，KTMB正重新编排路线，并投资运能管理系统，以在不影响日常运作的情况下，平衡供需。
+
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/9b20d0b46b4a5ac0570d91061d90ff7f69841ce5b8957-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4aefce4c89a28bdf42cb4d85fb269d3b6316fbc5223de-medium?w=1200&ssl=1&quality=75"></div>
 
@@ -750,6 +780,8 @@ NetBox Labs 总部位于纽约市，已获得来自 Lead Edge Capital、Notable 
 
 媒体联系方式：Rhiannon Pacheco，NetBox Labs press@netboxlabs.com
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/9b20d0b46b4a5ac0570d91061d90ff7f69841ce5b8957-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4aefce4c89a28bdf42cb4d85fb269d3b6316fbc5223de-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/bc523815d26beab38cd1c625e6c278506b220e2a4a04f-medium?w=1200&ssl=1&quality=75"></div>
@@ -758,11 +790,51 @@ NetBox Labs 总部位于纽约市，已获得来自 Lead Edge Capital、Notable 
 
 
 ---
+### 政府放眼明年完成4项治理改革·阿莎丽娜：成立特工队推进改革
+
+*2026-12-16 10:11｜BERNAMA*
+
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/d2660a5cdc027738bfcb88ad15626b4f6b20e33b20dec?w=1200&ssl=1&quality=75"></div>
+
+（布城15日马新社讯）政府放眼最迟在2027年第2次国会会议前，完成4项治理改革议程，包括将首相任期限制在10年，以及律政司与检控官职能分离。
+
+首相署（法律及体制改革）部长拿督斯里阿莎丽娜指出，另外两项议程是制定资讯自由法案（FOI），以及成立马来西亚监察专员署。
+
+她说，为确保改革议程能够按照优先次序落实，政府将成立法律与体制改革落实特工队，并由她担任主席。
+
+“在成立特工队方面，发现的不足之处不仅涉及政策层面，以及与公民社会组织（CSO）和非政府组织（NGO）的交流，也包括关注落实改革所需的时间。
+
+“至于煽动法令修正案，内阁已指示我领导修订工作，并与数个相关机构展开协作，此事被列为优先事项。”
+
+她今日出席法律援助与公共辩护法令生效暨2023至2026年国家法律与体制改革议程推介礼后，在记者会上这么说。
+
+阿莎丽娜解释，成立特别工作队旨在加快法律改革进程，避免耗时过长，同时确保各项改革按照优先次序落实。
+
+“我们的重点是检视各项倡议、监督及汇报。我们发现，有时法律部门要推行新的措施，都需要先举行交流会。”
+
+她说，特工队也将鉴定一些可立即落实的倡议，以确保人民无需等待整个立法程序完成，就能感受到改革带来的益处。
+
+“人民通常希望我们宣布后，措施就能立即实施。他们常以为隔天就能到位，却没意识到有时需要很长的时间。因此我们要重点关注那些可较快取得成果的事项，以及能够通过较深入的程序立即落实的措施。”
+
+阿莎丽娜指出，展望明年，政府已为国会会议制定7项优先事项，包括修订1950年合约法令、提呈2027年第三方合约法案，以及修订马来西亚人权委员会法令，以加强儿童事务专员办公室的职能。
+
+其他优先事项包括涉及高教机构的第二阶段反霸凌法令修正案、2027年验尸官法案、煽动法令相关的法律倡议，以及2027年法律改革委员会法案。
+
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/9b20d0b46b4a5ac0570d91061d90ff7f69841ce5b8957-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4aefce4c89a28bdf42cb4d85fb269d3b6316fbc5223de-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/bc523815d26beab38cd1c625e6c278506b220e2a4a04f-medium?w=1200&ssl=1&quality=75"></div>
+
+標籤：政府放眼明年完成4项治理改革·阿莎丽娜：成立特工队推进改革、news malaysia
+
+
+---
 ### 东铁扩大丹州中小企业商机 · 阿克玛：减少依赖当地市场
 
 *2026-12-14 17:38｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F85db4b63218ebbd80b600131d71ea4576b1f86010ed50&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/85db4b63218ebbd80b600131d71ea4576b1f86010ed50?w=1200&ssl=1&quality=75"></div>
 
 （哥打峇鲁14日马新社讯）经济部长阿克玛纳斯鲁拉说，东海岸铁路（ECRL）项目具备为吉兰丹中小企业家创造更多开拓州外市场机会的潜力，从而减少他们对当地市场的依赖。
 
@@ -792,6 +864,8 @@ NetBox Labs 总部位于纽约市，已获得来自 Lead Edge Capital、Notable 
 
 东铁每周一至周四每天提供12个班次，两个方向各有6趟；周五至周日则增加至每天16个班次，两个方向各有8趟，运营时间从早上6时至午夜12时。
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/9b20d0b46b4a5ac0570d91061d90ff7f69841ce5b8957-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4aefce4c89a28bdf42cb4d85fb269d3b6316fbc5223de-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/bc523815d26beab38cd1c625e6c278506b220e2a4a04f-medium?w=1200&ssl=1&quality=75"></div>
@@ -804,7 +878,7 @@ NetBox Labs 总部位于纽约市，已获得来自 Lead Edge Capital、Notable 
 
 *2026-12-14 18:50｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc1ff602820694b91db0b6372e1d457e96b1f73db2a7f7&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c1ff602820694b91db0b6372e1d457e96b1f73db2a7f7?w=1200&ssl=1&quality=75"></div>
 
 （吉隆坡14日马新社讯）政府放眼通过“由马来西亚制造”（Made by Malaysia）议程推动工业转型，助力更多本地企业拥有自主知识产权（IP）、品牌和研发能力，以提升国家经济的附加值和多元化程度。
 
@@ -836,6 +910,8 @@ NetBox Labs 总部位于纽约市，已获得来自 Lead Edge Capital、Notable 
 
 此外，大马设计理事会（MRM）也肩负协助本地企业，尤其是中小型企业建立自主品牌形象、提升产品品质和竞争力的职责，并推动企业从原始设备制造（OEM）模式，转向自主品牌制造（OBM）模式。
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/9b20d0b46b4a5ac0570d91061d90ff7f69841ce5b8957-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4aefce4c89a28bdf42cb4d85fb269d3b6316fbc5223de-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/bc523815d26beab38cd1c625e6c278506b220e2a4a04f-medium?w=1200&ssl=1&quality=75"></div>
@@ -848,7 +924,7 @@ NetBox Labs 总部位于纽约市，已获得来自 Lead Edge Capital、Notable 
 
 *2026-12-11 12:54｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F2337327f5e27e3ecae231eed3d7793ad6b1b7f5df3ee1&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/2337327f5e27e3ecae231eed3d7793ad6b1b7f5df3ee1?w=1200&ssl=1&quality=75"></div>
 
 （布城11日马新社讯）塔吉克斯坦有意在伊斯兰金融、数码经济、互联互通、培训及高等教育交流方面，扩大与马来西亚的合作。
 
@@ -870,6 +946,8 @@ NetBox Labs 总部位于纽约市，已获得来自 Lead Edge Capital、Notable 
 
 双方互换的照会涵盖外交培训、能源合作、投资保护、避免双重征税及数码转型等重点领域。
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/9b20d0b46b4a5ac0570d91061d90ff7f69841ce5b8957-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4aefce4c89a28bdf42cb4d85fb269d3b6316fbc5223de-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/bc523815d26beab38cd1c625e6c278506b220e2a4a04f-medium?w=1200&ssl=1&quality=75"></div>
@@ -882,7 +960,7 @@ NetBox Labs 总部位于纽约市，已获得来自 Lead Edge Capital、Notable 
 
 *2026-12-11 10:28｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F63f74ae6740f97943f10fe2be5f9f3d96b1b5fc004477&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/63f74ae6740f97943f10fe2be5f9f3d96b1b5fc004477?w=1200&ssl=1&quality=75"></div>
 
 （布城11日马新社讯）首相拿督斯里安华今日在首相署，与塔吉克斯坦总统拉赫蒙举行四眼会谈。
 
@@ -904,6 +982,8 @@ NetBox Labs 总部位于纽约市，已获得来自 Lead Edge Capital、Notable 
 
 大马对塔吉克斯坦的出口总额为7190万令吉（1690万美元），进口额则为10万令吉（3万1000美元）。
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/9b20d0b46b4a5ac0570d91061d90ff7f69841ce5b8957-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4aefce4c89a28bdf42cb4d85fb269d3b6316fbc5223de-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/bc523815d26beab38cd1c625e6c278506b220e2a4a04f-medium?w=1200&ssl=1&quality=75"></div>
@@ -916,7 +996,7 @@ NetBox Labs 总部位于纽约市，已获得来自 Lead Edge Capital、Notable 
 
 *2026-12-10 15:50｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ff4546bbaf74bc1612c9f3fbbc8854f2c6b1a59c4d0a85&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/f4546bbaf74bc1612c9f3fbbc8854f2c6b1a59c4d0a85?w=1200&ssl=1&quality=75"></div>
 
 （亚罗士打10日马新社讯）鉴于慕达农业发展局（MADA）管辖范围的限制，加上有必要保护国家稻田，政府原则上同意研究开放吉打亚罗士打周边更多土地，供住宅及工业发展用途。
 
@@ -942,6 +1022,8 @@ NetBox Labs 总部位于纽约市，已获得来自 Lead Edge Capital、Notable 
 
 出席者包括青年及体育部长道菲佐哈里医生、政府首席秘书丹斯里三苏阿兹里、公共服务局总监拿督阿都哈林等人。
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/9b20d0b46b4a5ac0570d91061d90ff7f69841ce5b8957-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4aefce4c89a28bdf42cb4d85fb269d3b6316fbc5223de-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/bc523815d26beab38cd1c625e6c278506b220e2a4a04f-medium?w=1200&ssl=1&quality=75"></div>
@@ -954,7 +1036,7 @@ NetBox Labs 总部位于纽约市，已获得来自 Lead Edge Capital、Notable 
 
 *2026-12-10 12:38｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F72544f073a030aebbce248f64e5c88c362b7ed5911e52&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/72544f073a030aebbce248f64e5c88c362b7ed5911e52?w=1200&ssl=1&quality=75"></div>
 
 （布城10日马新社讯）经济部长阿克玛指出，马来西亚不能安于半导体业的现有优势，反而必须进一步巩固在产业链中的地位，包括自主研发晶片，以应对国际产业竞争。
 
@@ -990,6 +1072,8 @@ NetBox Labs 总部位于纽约市，已获得来自 Lead Edge Capital、Notable 
 
 他表明，经济部将继续推动经济结构转型，以解决可能导致我国发展落后的制约因素。
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/9b20d0b46b4a5ac0570d91061d90ff7f69841ce5b8957-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4aefce4c89a28bdf42cb4d85fb269d3b6316fbc5223de-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/bc523815d26beab38cd1c625e6c278506b220e2a4a04f-medium?w=1200&ssl=1&quality=75"></div>
@@ -1004,7 +1088,7 @@ NetBox Labs 总部位于纽约市，已获得来自 Lead Edge Capital、Notable 
 
 第二财长：SJKP自2008年批近13万份申请
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F9c98be7104b2e81d2e59ec8fc8c763e7649a65a73fe3f&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/9c98be7104b2e81d2e59ec8fc8c763e7649a65a73fe3f?w=1200&ssl=1&quality=75"></div>
 
 （吉隆坡9日马新社讯）房屋信贷担保计划（SJKP）自2008年开始运作以来，截至今年10月已在全国批准近13万份房屋融资申请，总额达318亿3000万令吉。
 
@@ -1034,6 +1118,8 @@ NetBox Labs 总部位于纽约市，已获得来自 Lead Edge Capital、Notable 
 
 “对于LVGT，在12个月内销往大马的低价商品总额超过50万令吉的卖家，必须向大马皇家关税局注册。此义务也涵盖在LVGT条例之下，被视为卖家的平台营运商。”
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/9b20d0b46b4a5ac0570d91061d90ff7f69841ce5b8957-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4aefce4c89a28bdf42cb4d85fb269d3b6316fbc5223de-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/bc523815d26beab38cd1c625e6c278506b220e2a4a04f-medium?w=1200&ssl=1&quality=75"></div>
@@ -1046,7 +1132,7 @@ NetBox Labs 总部位于纽约市，已获得来自 Lead Edge Capital、Notable 
 
 *2026-12-12 12:13｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5f815765956867a5f5c05508e026d7276b1cc9c1e4dc3&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/5f815765956867a5f5c05508e026d7276b1cc9c1e4dc3?w=1200&ssl=1&quality=75"></div>
 
 （雪邦12日马新社讯）塔吉克斯坦总统拉赫蒙结束对马来西亚为期3天的正式访问，今日乘专机离马。
 
@@ -1068,6 +1154,8 @@ NetBox Labs 总部位于纽约市，已获得来自 Lead Edge Capital、Notable 
 
 这是拉赫蒙第3次访马，他于2003年来马展开工作访问，并于2014年进行国事访问。
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/9b20d0b46b4a5ac0570d91061d90ff7f69841ce5b8957-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4aefce4c89a28bdf42cb4d85fb269d3b6316fbc5223de-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/bc523815d26beab38cd1c625e6c278506b220e2a4a04f-medium?w=1200&ssl=1&quality=75"></div>
@@ -1080,7 +1168,7 @@ NetBox Labs 总部位于纽约市，已获得来自 Lead Edge Capital、Notable 
 
 *2026-12-11 18:07｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F57860f39b70a24208234dd8ec3af7f746b1b9eaa0d750&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/57860f39b70a24208234dd8ec3af7f746b1b9eaa0d750?w=1200&ssl=1&quality=75"></div>
 
 （布城11日马新社讯）马来西亚同意支持塔吉克斯坦的提议，以参与开发该国自由经济区内的工业园及贸易物流枢纽，并在杜尚别设立贸易商行，从而加强双边经济合作。
 
@@ -1112,6 +1200,8 @@ NetBox Labs 总部位于纽约市，已获得来自 Lead Edge Capital、Notable 
 
 此外，安华赞赏拉赫蒙的领导能力和丰富经验，带领塔吉克迈向和平与经济发展，并促进贸易和投资，并向在场的拉赫蒙保证，大马将继续加强与该国的友好关系与合作。
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/9b20d0b46b4a5ac0570d91061d90ff7f69841ce5b8957-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4aefce4c89a28bdf42cb4d85fb269d3b6316fbc5223de-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/bc523815d26beab38cd1c625e6c278506b220e2a4a04f-medium?w=1200&ssl=1&quality=75"></div>
@@ -1124,7 +1214,7 @@ NetBox Labs 总部位于纽约市，已获得来自 Lead Edge Capital、Notable 
 
 *2026-12-12 09:14｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F27f7537133035338c831683bb0f420276b1b805098f92&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/27f7537133035338c831683bb0f420276b1b805098f92?w=1200&ssl=1&quality=75"></div>
 
 （布城11日马新社讯）马来西亚与塔吉克斯坦秉持坚定且有原则的共同立场，谴责以色列每日在加沙和巴勒斯坦的暴行。
 
@@ -1142,6 +1232,8 @@ NetBox Labs 总部位于纽约市，已获得来自 Lead Edge Capital、Notable 
 
 “让我们把握这个难得的机会，拉赫蒙总统在前苏联、中亚地区乃至塔吉克斯坦都拥有卓越的资历和丰富的经验。我们应借此机会分享他的经验，携手为穆斯林世界和国际社会做出贡献。”
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/9b20d0b46b4a5ac0570d91061d90ff7f69841ce5b8957-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4aefce4c89a28bdf42cb4d85fb269d3b6316fbc5223de-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/bc523815d26beab38cd1c625e6c278506b220e2a4a04f-medium?w=1200&ssl=1&quality=75"></div>
@@ -1154,7 +1246,7 @@ NetBox Labs 总部位于纽约市，已获得来自 Lead Edge Capital、Notable 
 
 *2026-12-11 12:47｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fbc1df181d6000309e7ea15a0cc5878fc6b1b7dd9309c0&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/bc1df181d6000309e7ea15a0cc5878fc6b1b7dd9309c0?w=1200&ssl=1&quality=75"></div>
 
 （布城11日马新社讯）首相拿督斯里安华应塔吉克斯坦总统拉赫蒙邀请，计划于明年初报聘塔吉克斯坦，这将是马来西亚首相首次出访该国。
 
@@ -1182,6 +1274,8 @@ NetBox Labs 总部位于纽约市，已获得来自 Lead Edge Capital、Notable 
 
 出席者包括外交部长拿督斯里莫哈末哈山、投资、贸易及工业部长拿督斯里佐哈里阿都干尼，以及经济部长阿克玛纳斯鲁拉。
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/9b20d0b46b4a5ac0570d91061d90ff7f69841ce5b8957-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4aefce4c89a28bdf42cb4d85fb269d3b6316fbc5223de-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/bc523815d26beab38cd1c625e6c278506b220e2a4a04f-medium?w=1200&ssl=1&quality=75"></div>
@@ -1194,7 +1288,7 @@ NetBox Labs 总部位于纽约市，已获得来自 Lead Edge Capital、Notable 
 
 *2026-12-10 15:20｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F2578b962d7b36fad8538a85ad6adda415e896ac15b01e&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/2578b962d7b36fad8538a85ad6adda415e896ac15b01e?w=1200&ssl=1&quality=75"></div>
 
 （峇株巴辖10日马新社讯）随着周二发生沙巴拿笃丹绒峇都（Tanjung Batu）沿海地区遭7名菲律宾籍持械分子闯入被捕事件，马来西亚武装部队已加强我国海域的巡逻和安全管制。
 
@@ -1214,6 +1308,8 @@ NetBox Labs 总部位于纽约市，已获得来自 Lead Edge Capital、Notable 
 
 沙巴警察总监拿督维克多桑乔斯说，上述7名菲律宾公民被延扣4天至本星期日，警方援引1960年军火法令第8（a）条文，即在没有合法军火执照或准证的情况下，持有、保管、控制、携带或使用军火或弹药罪行，调查此案。
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/9b20d0b46b4a5ac0570d91061d90ff7f69841ce5b8957-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4aefce4c89a28bdf42cb4d85fb269d3b6316fbc5223de-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/bc523815d26beab38cd1c625e6c278506b220e2a4a04f-medium?w=1200&ssl=1&quality=75"></div>
@@ -1226,7 +1322,7 @@ NetBox Labs 总部位于纽约市，已获得来自 Lead Edge Capital、Notable 
 
 *2026-12-08 13:20｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F56751c987394c553f3933a313daa55d06b1793aa2b415&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/56751c987394c553f3933a313daa55d06b1793aa2b415?w=1200&ssl=1&quality=75"></div>
 
 （曼谷8日马新社讯）首相拿督斯里安华与泰国首相阿努廷今日重申，双方致力于加强双边合作，重点是将现有关系转化为惠及两国人民的切实利益。
 
@@ -1247,6 +1343,8 @@ NetBox Labs 总部位于纽约市，已获得来自 Lead Edge Capital、Notable 
 2026年首10个月，马泰双边贸易总额较2025年同期的980亿9000万令吉（227亿6000万美元），增长29.8%至1273亿令吉（316亿2000万美元）。
 
 两国已提前超越此前共同设定的2027年双边贸易额达300亿美元的目标。
+
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/9b20d0b46b4a5ac0570d91061d90ff7f69841ce5b8957-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4aefce4c89a28bdf42cb4d85fb269d3b6316fbc5223de-medium?w=1200&ssl=1&quality=75"></div>
 
@@ -1294,6 +1392,10 @@ SOURCE: Dorsett Kai Tak, Hong Kong --BERNAMA
 
 RelatedNews Recommended
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/9b20d0b46b4a5ac0570d91061d90ff7f69841ce5b8957-medium?w=1200&ssl=1&quality=75"></div>
+
+130万人未动用一次性SARA · 财政部提醒余额不能带至明年
+
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4aefce4c89a28bdf42cb4d85fb269d3b6316fbc5223de-medium?w=1200&ssl=1&quality=75"></div>
 
 内政部：NSRC归还1502万予网诈受害者
@@ -1301,8 +1403,6 @@ RelatedNews Recommended
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/bc523815d26beab38cd1c625e6c278506b220e2a4a04f-medium?w=1200&ssl=1&quality=75"></div>
 
 阿鲁拉祖接任马新社总执行长·法米冀兼顾永续经营与公信力
-
-阿鲁拉祖任马新社总执行长·哈丽娜明年元旦接任总编辑
 
 標籤：香港启德帝盛酒店荣获2025 香港环境卓越大奖铜奖、news malaysia
 
@@ -1340,6 +1440,10 @@ SOURCE: Space42 PLC --BERNAMA
 
 RelatedNews Recommended
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/9b20d0b46b4a5ac0570d91061d90ff7f69841ce5b8957-medium?w=1200&ssl=1&quality=75"></div>
+
+130万人未动用一次性SARA · 财政部提醒余额不能带至明年
+
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4aefce4c89a28bdf42cb4d85fb269d3b6316fbc5223de-medium?w=1200&ssl=1&quality=75"></div>
 
 内政部：NSRC归还1502万予网诈受害者
@@ -1347,8 +1451,6 @@ RelatedNews Recommended
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/bc523815d26beab38cd1c625e6c278506b220e2a4a04f-medium?w=1200&ssl=1&quality=75"></div>
 
 阿鲁拉祖接任马新社总执行长·法米冀兼顾永续经营与公信力
-
-阿鲁拉祖任马新社总执行长·哈丽娜明年元旦接任总编辑
 
 標籤：Space42 与 Viasat 携手成立 Equatys、news malaysia
 
@@ -1369,6 +1471,8 @@ RS Hyper 专为最大限度提高空间受限型仓库环境中的吞吐量而�
 除了出色的吞吐能力，该系统还通过多层防坠保护机制，将最大下降距离限制在仅 50 毫米，从而有助于保障高频作业流程中的运营安全。同时，RS Hyper 采用模块化架构，可简化维护流程、加快部件更换速度，并降低长期运营成本。
 
 RS Hyper 在高并发作业、路径密度、取货效率、运营安全和工业设计等方面实现了多项技术突破：
+
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/9b20d0b46b4a5ac0570d91061d90ff7f69841ce5b8957-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4aefce4c89a28bdf42cb4d85fb269d3b6316fbc5223de-medium?w=1200&ssl=1&quality=75"></div>
 
@@ -1396,6 +1500,10 @@ SOURCE: Denodo Technologies Inc. (“Denodo”)
 
 RelatedNews Recommended
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/9b20d0b46b4a5ac0570d91061d90ff7f69841ce5b8957-medium?w=1200&ssl=1&quality=75"></div>
+
+130万人未动用一次性SARA · 财政部提醒余额不能带至明年
+
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4aefce4c89a28bdf42cb4d85fb269d3b6316fbc5223de-medium?w=1200&ssl=1&quality=75"></div>
 
 内政部：NSRC归还1502万予网诈受害者
@@ -1403,8 +1511,6 @@ RelatedNews Recommended
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/bc523815d26beab38cd1c625e6c278506b220e2a4a04f-medium?w=1200&ssl=1&quality=75"></div>
 
 阿鲁拉祖接任马新社总执行长·法米冀兼顾永续经营与公信力
-
-阿鲁拉祖任马新社总执行长·哈丽娜明年元旦接任总编辑
 
 標籤：news malaysia
 
@@ -1454,6 +1560,8 @@ MDP 是 Nearhuman 的第二款产品，此前其第一款产品车载 AI 安全�
 
 SOURCE: Nearhuman Ltd
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/9b20d0b46b4a5ac0570d91061d90ff7f69841ce5b8957-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4aefce4c89a28bdf42cb4d85fb269d3b6316fbc5223de-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/bc523815d26beab38cd1c625e6c278506b220e2a4a04f-medium?w=1200&ssl=1&quality=75"></div>
@@ -1488,6 +1596,8 @@ Hong Ye Group Pte. Ltd. 是一家总部位于新加坡的清洁及设施服务�
 
 SOURCE: YYForce Inc.
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/9b20d0b46b4a5ac0570d91061d90ff7f69841ce5b8957-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4aefce4c89a28bdf42cb4d85fb269d3b6316fbc5223de-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/bc523815d26beab38cd1c625e6c278506b220e2a4a04f-medium?w=1200&ssl=1&quality=75"></div>
@@ -1519,6 +1629,8 @@ YYForce Inc. (NASDAQ：YFOR) 是一家 AI 赋能的劳动力解决方案与综�
 YYForce Inc. 投资者关系部 电子邮箱：ir@yyforce.ai 官网： https://www.yyforce.ai
 
 SOURCE: YYForce Inc.
+
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/9b20d0b46b4a5ac0570d91061d90ff7f69841ce5b8957-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4aefce4c89a28bdf42cb4d85fb269d3b6316fbc5223de-medium?w=1200&ssl=1&quality=75"></div>
 
@@ -1561,6 +1673,8 @@ Amazon Leo 是 Amazon 的低地球轨道卫星网络。其使命是为现有网�
 本公告可能包含基于当前对未来事件的预期和假设而作出的前瞻性陈述。这些陈述可通过诸如“预计”、“将”或类似术语加以识别，受风险和不确定性影响，可能会被证明不准确。这些陈述反映了截至本公告日期可获得的信息，相关公司不承担更新其内容的任何义务。不能保证任何前瞻性陈述必将实现，不应过度依赖此类陈述。本公告不构成任何司法管辖区内的金融推广或证券买卖要约。
 
 本公告所附照片可通过以下链接获取： http://www.globenewswire.com/NewsRoom/AttachmentNg/72d9b084-f23c-483e-a34c-2eb208d754f2
+
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/9b20d0b46b4a5ac0570d91061d90ff7f69841ce5b8957-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4aefce4c89a28bdf42cb4d85fb269d3b6316fbc5223de-medium?w=1200&ssl=1&quality=75"></div>
 

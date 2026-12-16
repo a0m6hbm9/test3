@@ -1,3 +1,19 @@
+### Government to propose mandatory £150 fee on all households to fund
+
+*2026-12-16 05:59*
+
+The prime minister says "everybody will be asked to contribute" under the new model, which will see the licence fee cut from £180.
+
+
+---
+### Watch: Burnham on importance of BBC in 'an era of misinformation'
+
+*2026-12-16 06:05*
+
+The UK Prime Minister sat down with political editor Chris Mason to discuss the government's plans to introduce a "universal fee" for households to fund the BBC.
+
+
+---
 ### West Ham co-owner David Sullivan faces new sexual misconduct claims from 12 women
 
 *2026-12-15 22:00*
@@ -16,17 +32,17 @@ The Times has reported details of a memo sent to Prime Minister Andy Burnham by 
 ---
 ### Trump closes G20 summit saying Putin wants a deal, but Zelensky does not
 
-*2026-12-16 04:49*
+*2026-12-16 05:53*
 
 The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation.
 
 
 ---
-### Trump agrees to answer questions under oath in BBC defamation lawsuit
+### Unrest challenges Lebanese government's pledge to disarm Hezbollah
 
-*2026-12-15 18:22*
+*2026-12-16 06:09*
 
-The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday.
+At the heart of the standoff is an issue that has long divided the country: Hezbollah's arsenal, and the question of who has the right to keep weapons.
 
 
 ---
@@ -35,14 +51,6 @@ The US president is expected to sit for his deposition from 19 January after law
 *2026-12-16 00:07*
 
 Border Patrol agent Jesus Ochoa faces two counts of murder over the killing of Pretti, a US citizen, whose death sparked nationwide protests.
-
-
----
-### Watch: Crowds cross border in major Ukraine-Russia prisoner swap
-
-*2026-12-15 17:42*
-
-Around 1,000 prisoners were exchanged on Tuesday, with more expected in coming days.
 
 
 ---
@@ -78,19 +86,19 @@ Kiran Kaur, the mother of Vickrum Digwa, has been told she will be deported on 9
 
 
 ---
-### Grooming gang victim 'prosecuted rather than protected', inquiry hears
+### Trump agrees to answer questions under oath in BBC defamation lawsuit
 
-*2026-12-15 17:24*
+*2026-12-15 18:22*
 
-A grooming gang victim says she was "raped more times than she can count"
+The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday.
 
 
 ---
-### Pre-Christmas Tube strikes called off after talks
+### First Christmas on weight-loss jabs? Here's how to survive the food-filled season
 
-*2026-12-15 20:44*
+*2026-12-16 05:56*
 
-Two 24-hour Tube strikes planned for later this week are called off, after talks between TfL and the RMT union.
+Without food cravings, many say their focus shifts to family but others admit a Christmas with no indulgence can feel odd.
 
 
 ---
@@ -110,14 +118,6 @@ Five young men have come forward with sexual assault allegations against the for
 
 
 ---
-### Doomsday for Doomsday: Critics pan Marvel's Avengers reunion
-
-*2026-12-16 04:54*
-
-Critics have questioned if Marvel's multiverse crossover blockbuster is the worst ever film from the franchise.
-
-
----
 ### Ballet helps children in Nairobi's biggest slum leap towards their dreams
 
 *2026-12-16 00:25*
@@ -131,6 +131,30 @@ Crime, teenage pregnancy and a lack of safe spaces for children are among the ch
 *2026-12-16 05:36*
 
 G20 tensions and BBC funding plans are the top stories in Wednesday's papers.
+
+
+---
+### Doomsday for Doomsday: Critics pan Marvel's Avengers reunion
+
+*2026-12-16 04:54*
+
+Critics have questioned if Marvel's multiverse crossover blockbuster is the worst ever film from the franchise.
+
+
+---
+### Grooming gang victim 'prosecuted rather than protected', inquiry hears
+
+*2026-12-15 17:24*
+
+A grooming gang victim says she was "raped more times than she can count"
+
+
+---
+### Watch: Crowds cross border in major Ukraine-Russia prisoner swap
+
+*2026-12-15 17:42*
+
+Around 1,000 prisoners were exchanged on Tuesday, with more expected in coming days.
 
 
 ---
@@ -150,35 +174,11 @@ The corporation says it needs a new funding model to sustain its public service 
 
 
 ---
-### Two officers suspended over attacks footage claims
-
-*2026-12-15 18:22*
-
-Two constables are being investigated criminally for misconduct in public office, as well as for gross misconduct.
-
-
----
-### Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive
-
-*2026-12-15 19:32*
-
-The museum that houses the Italian Renaissance masterpiece will increase daily admissions while hiking ticket prices.
-
-
----
 ### Windsor Castle hosts silent disco as King seeks 'hand of friendship' for the lonely
 
 *2026-12-15 19:11*
 
 King Charles says too many people will feel isolated and lonely at Christmas.
-
-
----
-### Millions of drivers face possible payment delays after car finance compensation scheme axed
-
-*2026-12-15 16:46*
-
-An estimated 19 million complaints are affected with the average payout to drivers expected to be around £829 per mis-sold agreement.
 
 
 ---
@@ -222,6 +222,14 @@ Teenage sensation Archie Self becomes the second-youngest player to win in the m
 
 
 ---
+### Former tennis chief banned for 18 years for match-fixing
+
+*2026-12-16 06:02*
+
+A former Croatian tennis chief helped a criminal network manipulate matches by allocating wildcards and arranging tournament schedules.
+
+
+---
 ### Root 'grateful' for grandfather's influence
 
 *2026-12-15 17:43*
@@ -243,11 +251,3 @@ Former Manchester United forward Wayne Rooney says captain Bruno Fernandes, Marc
 *2026-12-15 14:48*
 
 It is the story that seemingly has no definitive end point - but when will we finally find out what is going to happen to Man City?
-
-
----
-### Fury-Joshua watched by 21m - fewer than Paul-Joshua fight
-
-*2026-12-15 13:19*
-
-Anthony Joshua's victory against Tyson Fury draws a global audience of nearly 21m and a UK audience of 7.6m, according to Netflix.

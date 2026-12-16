@@ -116,13 +116,145 @@ Kao Data 的另一名客戶則使用矽谷企業 Cerebras 的芯片，協助其�
 
 
 ---
+### 特朗普警告古巴「可能有事發生」，美國會發動入侵嗎？
+
+*2026-12-16 06:00｜路易斯·巴魯喬（Luis Barrucho）*
+
+美國總統特朗普宣布，古巴政權「即將」倒台。專家接受BBC國際部訪問時表示，未來三週對哈瓦那來說將是「一個特別危險的時刻」。
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/7f09/live/be81c890-f898-11f1-bf9a-b5a2f62eb40e.jpg.webp?w=1200&ssl=1&quality=75" alt="一名身穿軍服的男子與其他士兵站在古巴國旗之間，手持寫有「我們的社會主義革命萬歲」的海報。"></div><p align="center"><em>一名身穿軍服的男子與其他士兵站在古巴國旗之間，手持寫有「我們的社會主義革命萬歲」的海報。</em></p>
+
+圖像加註文字， 自1959年革命推翻富爾亨西奧·巴蒂斯塔（Fulgencio Batista）的獨裁政權以來，古巴一直由共產黨執政。
+
+圖像來源， AFP via Getty Images
+
+特朗普（Donald Trump，川普）表示，他的政府「目前還未」考慮在今年年底前對古巴採取軍事干預行動，但警告「在不太遙遠的將來……可能會發生一些事情」。
+
+他補充說，這個拉丁美洲國家在共產黨領導層統治下，正「陷入嚴重困境」。
+
+在上週末，有報導指美國正考慮採取軍事行動，年底前推翻古巴領導層。特朗普上述言論是在回應這些報導。
+
+美國傳媒報道，有關軍事計劃已經擬定，正等待特朗普和美國國務卿馬可·魯比奧（Marco Rubio，盧比歐）批准。據報，華盛頓亦曾向古巴高級官員提出讓他們流亡土耳其，希望藉此達成推翻古巴政府的協議。
+
+據了解，古巴移民之子魯比奧正主導有關計劃。他長期主張古巴的政權更迭，本週稍早呼籲該國應邁向一條通往民主的「不可逆轉之路」。
+
+本月較早前，特朗普表示古巴「真的已經走到盡頭」，因為該國的資源已「所剩無幾」。
+
+今年5月，特朗普曾暗示可能對古巴發動軍事行動。古巴總統米格爾·迪亞斯-卡內爾（Miguel Díaz-Canel）當時警告，美國的攻擊可能導致一場「後果不堪設想的血腥屠殺」。
+
+早前，特朗普政府對古巴實施近乎全面的燃料封鎖、進一步收緊制裁，並以前所未有的謀殺罪名起訴古巴前領導人勞爾·卡斯特羅（Raúl Castro，勞爾·卡斯楚）。華盛頓與哈瓦那的關係急劇惡化。
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/36f4/live/0c049e40-f2f3-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75" alt="克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。"></div><p align="center"><em>克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/af62/live/00f4b580-f852-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前"></div><p align="center"><em>特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/7534/live/c2bdb2b0-f7d6-11f1-81eb-0b0948ae7bf8.jpg.webp?w=1200&ssl=1&quality=75" alt="人們在紐約為梁傑財遊行"></div><p align="center"><em>人們在紐約為梁傑財遊行</em></p>
+
+專家表示，目前華盛頓很可能繼續向哈瓦那施加經濟和政治壓力。
+
+但古巴能否承受這些壓力，以及美國直接軍事干預的可能性是否已被完全排除？
+
+華盛頓特區的智庫大西洋理事會中美洲問題專家瑪麗亞·費爾南達·博斯莫斯基（Maria Fernanda Bozmoski）表示，美國很可能繼續推行「真正的極限施壓行動」。
+
+美國於2018年首次對伊朗實施「極限施壓」政策，包括全面制裁。這項政策於2025年2月恢復，約一年後，美國和以色列首次對伊朗目標發動空襲。
+
+針對古巴的極限施壓行動可能會出現類似情況。
+
+「提出更多起訴、實施針對性且強力的制裁，以及採取更廣泛的行動，不再將古巴視為一個孤立的獨裁政權，而是將其視為在西半球活動敵對勢力網絡的一部分。」她說。
+
+然而，與伊朗戰爭一樣，這種「危險」可能涉及多方面：進一步鎮壓異見、地區局勢不穩，以及難民危機。
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/f21a/live/c63fd2b0-5f06-11f1-8ee8-93355b528274.jpg.webp?w=1200&ssl=1&quality=75" alt="古巴士兵站在防空導彈旁。"></div><p align="center"><em>古巴士兵站在防空導彈旁。</em></p>
+
+圖像加註文字， 專家表示，自前蘇聯停止提供支持以來，古巴的常規軍事能力已大幅下降。
+
+圖像來源， AFP via Getty Images
+
+格拉斯哥大學（University of Glasgow）拉丁美洲政治經濟學教授、哈瓦那大學（University of Havana）客座教授海倫·亞菲（Helen Yaffe）表示，制裁已變得「無休止、殘酷、廣泛，而且令人窒息」，從日常必需品到學術交流，所有東西都受到影響。
+
+魯比奧和美國國務院希望，嚴重的經濟困境會引發民眾起義。然而，亞菲在本月較早前訪問古巴後，形容當地民眾疲憊但平靜。
+
+「人們已經受夠了。他們筋疲力盡，對現狀感到幻滅，」她接受BBC國際部訪問時表示。亞菲指出，華盛頓將責任歸咎於哈瓦那領導層的說法，正逐漸取得一些進展，但日常生活仍在繼續，居民「只是繼續過自己的日子」。
+
+中國和俄羅斯均批評美國向古巴施壓，但專家表示，兩國提供的支持似乎有限。
+
+亞菲表示，俄羅斯提供了一些援助，包括有限的石油運輸，而中國則提供經濟和技術支援，尤其在可再生能源領域。
+
+分析人士表示，兩國都不會冒險在軍事上與華盛頓對抗。
+
+佛羅里達國際大學（Florida International University）古巴研究所代理總監塞巴斯蒂安·阿爾科斯（Sebastian Arcos）向BBC表示，接近一年不斷加強的經濟制裁，未能迫使古巴進行政治或經濟改革，令華盛頓面臨艱難的抉擇。
+
+不過，與伊朗不同，伊朗政權的支持者受到意識形態動員，而古巴的政權支持者則是為了「金錢而非信念」支持政府。因此，美國若果斷展示軍事力量，可能會瓦解古巴政權內部的忠誠，讓「務實的新領導層」冒起。
+
+「到了這時候，美國只能選擇軍事干預，或放棄其宣稱要實現的目標，即推動哈瓦那政權更迭，以及維持西半球穩定，」阿爾科斯說。
+
+「時間會對古巴政權有利⋯⋯美國等得越久，古巴政權就越能夠利用國內日益惡化的人道主義局勢為自己謀利，將其過去60年他們在經濟上的無能和政治上的不容異己歸咎於美國。」
+
+「絕對的權力是他們唯一的理據和首要目標，（領導人）願意一直拖延，直到特朗普卸任、新政府上台。」
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/49d8/live/1c663040-5f1f-11f1-a8ca-4fcb3c649cfe.jpg.webp?w=1200&ssl=1&quality=75" alt="2017年一場閱兵儀式上，身穿綠色軍服的古巴士兵手持步槍。"></div><p align="center"><em>2017年一場閱兵儀式上，身穿綠色軍服的古巴士兵手持步槍。</em></p>
+
+圖像加註文字， 古巴軍隊稱為「革命武裝力量」，現役軍人約有5萬人，另有數萬名後備軍人。
+
+圖像來源， AFP via Getty Images
+
+不過，如果對峙升級為軍事衝突，古巴會有多充分的準備？
+
+阿爾科斯表示，古巴軍隊在1980年代「對這樣一個小國而言，軍力相當強大」，但「自蘇聯解體以來已經大幅削弱」。它也受到了更廣泛經濟困境的影響。
+
+古巴武裝部隊現役軍人有5萬人，規模相對較小，大部分武器裝備均從前蘇聯進口，包括坦克和戰鬥機。
+
+海軍的規模亦較小，主要由用於海岸防衛的小型巡邏艇組成，缺乏遠程作戰能力。
+
+阿爾科斯表示，美國在技術上的優勢意味着，任何軍事行動都可能涉及打擊軍事和安全設施，並以高層領導人為目標。除非部分目標位於人口稠密地區，否則平民傷亡將「微不足道」。
+
+他補充說，古巴可能會試圖反擊，攻擊美國的民用基礎設施，但不會造成重大破壞，因為古巴的軍事技術「老舊」，而軍隊亦因「國家的困境而士氣低落」。
+
+「在軍事優勢方面，沒有任何國家能與美國匹敵，但這不會是那種形式的戰爭，」亞菲說，並指出古巴將依靠其游擊式抵抗的傳統。
+
+她表示，自1961年豬灣入侵（Bay of Pigs invasion）失敗以來，古巴一直為美國可能入侵作準備。當年，美國支持的流亡人士試圖推翻卡斯特羅的政府。
+
+亞菲亦是播客節目《古巴分析》（Cuba Analysis）的共同主持人。她指出，自1990年代蘇聯解體、蘇聯提供的軍事保障終止以來，古巴一直跟隨一套獨特的戰略，通常被稱為「全民戰爭」。
+
+亞菲表示，這套戰略的重點是動員整個社會抵抗入侵。
+
+在她今年1月再次訪問古巴期間，亞菲說她親眼目睹這套系統如何實際運作，在鄰里的水平去組織社區。
+
+平民會獲分配特定任務，包括加入民兵和社區守望小組，以及維持食品供應、醫療服務和基本服務的運作，讓整個國家能夠在危機中動員。
+
+亞菲表示，伊朗戰爭展示，軍事優勢並不能夠保證「輕易而迅速地取勝」，而古巴「不會投降」。
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/fa4c/live/8a7b9140-5f12-11f1-b047-217c8e47e828.jpg.webp?w=1200&ssl=1&quality=75" alt="身穿軍服的古巴總統米格爾·迪亞斯-卡內爾站在講台上發表演說，左手拿着一面小型古巴國旗。"></div><p align="center"><em>身穿軍服的古巴總統米格爾·迪亞斯-卡內爾站在講台上發表演說，左手拿着一面小型古巴國旗。</em></p>
+
+圖像加註文字， 古巴總統米格爾·迪亞斯-卡內爾警告，美國若發動攻擊，可能引發一場「血腥屠殺」。
+
+圖像來源， AFP via Getty Images
+
+亞菲最近曾為她的播客節目訪問了古巴副外長卡洛斯·費爾南德斯·德科西奧（Carlos Fernández de Cossío）。據她所說，古巴官員堅持他們「確實有能力……應對任何其他形式的入侵或攻擊，而且他們會作出回應」。
+
+亞菲仍然懷疑美國入侵古巴的可能性，儘管她警告在民主黨佔多數的新一屆美國國會於1月3日就任之前，仍是「一個特別危險的時刻」，哈瓦那必須謹慎應對潛在的挑釁。
+
+她表示，即便新一屆國會試圖限制資金或阻撓強硬行動，古巴官員也不指望華盛頓會退縮。她補充道，鑑於過去在共和黨與民主黨執政期間都曾發生過衝突，古巴方面「早已做好了應對任何情況的準備」。
+
+但亞菲表示，真正發動入侵「將是極其愚蠢」。她補充說，美國知道「這可能演變成一場血腥屠殺……對美國而言，後果可能與古巴一樣」。
+
+與此同時，阿爾科斯表示，目前仍不清楚「美國會滿足於一種像委內瑞拉那樣的折衷方案，還是尋求哈瓦那徹底的政權更迭」。
+
+「但要讓上述任何一種情況成為可能，美國都必須表明，（它）願意採取一切必要手段，包括軍事行動。」
+
+本文原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊。
+
+標籤：古巴、勞爾·卡斯楚、美國、唐納德·川普（唐納德·特朗普）、軍事、政治
+
+
+---
 ### 普京在G20發表演說後 特朗普稱結束烏克蘭戰爭「一個巴掌拍不響」
 
 *2026-12-15 09:25｜陳傑銘 （James Chater）*
 
 這位美國總統在邁阿密舉行的二十國集團（G20）峰會上，反駁了歐洲領導人對俄羅斯總統弗拉基米爾·普京的批評。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pt9vk2.jpg.webp&q=75" alt="音頻加註文字， 觀看片段：特朗普稱結束烏克蘭戰爭「一個巴掌拍不響」（英語影片）"></div><p align="center"><em>音頻加註文字， 觀看片段：特朗普稱結束烏克蘭戰爭「一個巴掌拍不響」（英語影片）</em></p>
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0pt9vk2.jpg.webp?w=1200&ssl=1&quality=75" alt="音頻加註文字， 觀看片段：特朗普稱結束烏克蘭戰爭「一個巴掌拍不響」（英語影片）"></div><p align="center"><em>音頻加註文字， 觀看片段：特朗普稱結束烏克蘭戰爭「一個巴掌拍不響」（英語影片）</em></p>
 
 美國總統唐納德·特朗普（Donald Trump；川普）表示，結束烏克蘭戰爭「一個巴掌拍不響」，以此反駁二十國集團（G20）峰會上針對俄羅斯總統弗拉基米爾·普京（Vladimir Putin）的批評。
 
@@ -140,17 +272,21 @@ Kao Data 的另一名客戶則使用矽谷企業 Cerebras 的芯片，協助其�
 
 這位烏克蘭總統曾表達前往邁阿密的意願，但並未獲邀出席峰會。
 
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/36f4/live/0c049e40-f2f3-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75" alt="克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。"></div><p align="center"><em>克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/7534/live/c2bdb2b0-f7d6-11f1-81eb-0b0948ae7bf8.jpg.webp?w=1200&ssl=1&quality=75" alt="人們在紐約為梁傑財遊行"></div><p align="center"><em>人們在紐約為梁傑財遊行</em></p>
+
 <div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/50c6/live/98019350-f4a4-11f1-9cf6-916ee17e48f6.jpg.webp?w=1200&ssl=1&quality=75" alt="2026年12月3日，身穿藍色西裝、繫着藍色領帶的Nvidia行政總裁黃仁勳，在美國國會山莊出席參議院銀行、住房及城市事務委員會聽證會作證前宣誓"></div><p align="center"><em>2026年12月3日，身穿藍色西裝、繫着藍色領帶的Nvidia行政總裁黃仁勳，在美國國會山莊出席參議院銀行、住房及城市事務委員會聽證會作證前宣誓</em></p>
 
 烏克蘭並非G20成員國，然而此次活動仍有十多個其他非成員國派代表出席。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F23b8%2Flive%2F6c0139c0-f839-11f1-9b27-a536e19b45b0.jpg.webp&q=75" alt="2026年12月14日，各國領導人及其配偶在佛羅里達州棕櫚灘海湖莊園舉行的二十國集團（G20）領導人晚宴上拍攝「全家福」合影。"></div><p align="center"><em>2026年12月14日，各國領導人及其配偶在佛羅里達州棕櫚灘海湖莊園舉行的二十國集團（G20）領導人晚宴上拍攝「全家福」合影。</em></p>
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/23b8/live/6c0139c0-f839-11f1-9b27-a536e19b45b0.jpg.webp?w=1200&ssl=1&quality=75" alt="2026年12月14日，各國領導人及其配偶在佛羅里達州棕櫚灘海湖莊園舉行的二十國集團（G20）領導人晚宴上拍攝「全家福」合影。"></div><p align="center"><em>2026年12月14日，各國領導人及其配偶在佛羅里達州棕櫚灘海湖莊園舉行的二十國集團（G20）領導人晚宴上拍攝「全家福」合影。</em></p>
 
 圖像加註文字， 各國領導人及其配偶在海湖莊園舉行的晚宴上合影留念
 
 圖像來源， AFP via Getty Images
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Facee%2Flive%2F17368ce0-f827-11f1-bbd8-0b4d8c18bdd2.jpg.webp&q=75" alt="各國領導人在佛羅里達州邁阿密多拉的特朗普國家多拉爾高爾夫球度假村舉行的二十國集團（G20）領導人峰會首場全體會議上，觀看螢幕上遙距發表講話的俄羅斯總統弗拉基米爾·普京。"></div><p align="center"><em>各國領導人在佛羅里達州邁阿密多拉的特朗普國家多拉爾高爾夫球度假村舉行的二十國集團（G20）領導人峰會首場全體會議上，觀看螢幕上遙距發表講話的俄羅斯總統弗拉基米爾·普京。</em></p>
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/acee/live/17368ce0-f827-11f1-bbd8-0b4d8c18bdd2.jpg.webp?w=1200&ssl=1&quality=75" alt="各國領導人在佛羅里達州邁阿密多拉的特朗普國家多拉爾高爾夫球度假村舉行的二十國集團（G20）領導人峰會首場全體會議上，觀看螢幕上遙距發表講話的俄羅斯總統弗拉基米爾·普京。"></div><p align="center"><em>各國領導人在佛羅里達州邁阿密多拉的特朗普國家多拉爾高爾夫球度假村舉行的二十國集團（G20）領導人峰會首場全體會議上，觀看螢幕上遙距發表講話的俄羅斯總統弗拉基米爾·普京。</em></p>
 
 圖像加註文字， 當天早些時候，各國領導人出席了一場全體會議，俄羅斯總統弗拉基米爾·普京透過視像連線出席
 
@@ -172,13 +308,13 @@ Kao Data 的另一名客戶則使用矽谷企業 Cerebras 的芯片，協助其�
 
 明顯缺席的是Nvidia（英偉達；輝達）的黃仁勳（Jensen Huang），他在特朗普施壓後重新擔任這家人工智能晶片製造商的行政總裁。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F997a%2Flive%2Ff242c640-f85f-11f1-9530-a1ac7bb3bb16.jpg.webp&q=75" alt="英國首相安迪·貝安德（Andy Burnham）身穿黑色西裝、白色襯衫並佩戴領結，其夫人瑪麗-弗朗斯·范希爾（Marie-France van Heel）身穿白色長禮服，兩人沿著紅地毯走過，身後是亮起燈飾的樹木。"></div><p align="center"><em>英國首相安迪·貝安德（Andy Burnham）身穿黑色西裝、白色襯衫並佩戴領結，其夫人瑪麗-弗朗斯·范希爾（Marie-France van Heel）身穿白色長禮服，兩人沿著紅地毯走過，身後是亮起燈飾的樹木。</em></p>
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/997a/live/f242c640-f85f-11f1-9530-a1ac7bb3bb16.jpg.webp?w=1200&ssl=1&quality=75" alt="英國首相安迪·貝安德（Andy Burnham）身穿黑色西裝、白色襯衫並佩戴領結，其夫人瑪麗-弗朗斯·范希爾（Marie-France van Heel）身穿白色長禮服，兩人沿著紅地毯走過，身後是亮起燈飾的樹木。"></div><p align="center"><em>英國首相安迪·貝安德（Andy Burnham）身穿黑色西裝、白色襯衫並佩戴領結，其夫人瑪麗-弗朗斯·范希爾（Marie-France van Heel）身穿白色長禮服，兩人沿著紅地毯走過，身後是亮起燈飾的樹木。</em></p>
 
 圖像加註文字， 安迪·貝安德（Andy Burnham）及其夫人瑪麗-弗朗斯·范希爾（Marie-France van Heel）亦出席了特朗普在棕櫚灘舉行的晚宴
 
 圖像來源， AFP via Getty Images
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Faa79%2Flive%2Fd0cccba0-f85f-11f1-9530-a1ac7bb3bb16.jpg.webp&q=75" alt="印度總理納倫德拉·莫迪身穿棕色外套與白色長衫，戴著眼鏡，留有白髮與鬍鬚。他沿著兩旁站滿士兵及亮起燈飾的樹木的紅地毯走過。"></div><p align="center"><em>印度總理納倫德拉·莫迪身穿棕色外套與白色長衫，戴著眼鏡，留有白髮與鬍鬚。他沿著兩旁站滿士兵及亮起燈飾的樹木的紅地毯走過。</em></p>
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/aa79/live/d0cccba0-f85f-11f1-9530-a1ac7bb3bb16.jpg.webp?w=1200&ssl=1&quality=75" alt="印度總理納倫德拉·莫迪身穿棕色外套與白色長衫，戴著眼鏡，留有白髮與鬍鬚。他沿著兩旁站滿士兵及亮起燈飾的樹木的紅地毯走過。"></div><p align="center"><em>印度總理納倫德拉·莫迪身穿棕色外套與白色長衫，戴著眼鏡，留有白髮與鬍鬚。他沿著兩旁站滿士兵及亮起燈飾的樹木的紅地毯走過。</em></p>
 
 圖像加註文字， 印度總理納倫德拉·莫迪（Narendra Modi）亦出席了週一在海湖莊園舉行的活動
 
@@ -238,6 +374,12 @@ Kao Data 的另一名客戶則使用矽谷企業 Cerebras 的芯片，協助其�
 
 談到特朗普所屬政黨在上個月中期選舉表現不佳後，特朗普的心情如何，據報導，特納爵士表示，總統「感到意外，但並沒有受到太大打擊」。
 
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/36f4/live/0c049e40-f2f3-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75" alt="克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。"></div><p align="center"><em>克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/af62/live/00f4b580-f852-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前"></div><p align="center"><em>特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/7534/live/c2bdb2b0-f7d6-11f1-81eb-0b0948ae7bf8.jpg.webp?w=1200&ssl=1&quality=75" alt="人們在紐約為梁傑財遊行"></div><p align="center"><em>人們在紐約為梁傑財遊行</em></p>
+
 他補充說：「任命斯蒂芬·米勒（Stephen Miller）出任白宮幕僚長，反映出一個緊密的核心團隊將會加倍堅持原有立場，而不是退讓。
 
 「用『憤怒的小鳥』而非『跛腳鴨』來形容他，更為貼切。」
@@ -279,6 +421,66 @@ Kao Data 的另一名客戶則使用矽谷企業 Cerebras 的芯片，協助其�
 本文原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊。
 
 標籤：政治、貝安德、唐納德·川普（唐納德·特朗普）、俄烏戰爭、英美關係、20國集團、英國、美國、媒體、媒體產業
+
+
+---
+### Anthropic：人類無法再跟上AI發展的時代已經來臨
+
+*2026-12-16 04:48｜佐伊·克萊曼（Zoe Kleinman）*
+
+Anthropic共同創辦人克拉克表示，人工智能界多名領軍人物長期預言的所謂「奇點」，如今已開始出現。
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/04be/live/8c351a30-f8b7-11f1-a11e-7d1d67700488.jpg.webp?w=1200&ssl=1&quality=75" alt="傑克·克拉克（Jack Clark）身穿灰色西裝、白色襯衫，站在霓虹藍色背景的舞台上發言。"></div><p align="center"><em>傑克·克拉克（Jack Clark）身穿灰色西裝、白色襯衫，站在霓虹藍色背景的舞台上發言。</em></p>
+
+人工智能巨頭Anthropic（安特羅匹克公司）的共同創辦人傑克·克拉克（Jack Clark）表示，「奇點」已經到來——這是一個假設性的時刻，指科技的智能超越人類。
+
+他說：「我現在在Anthropic投入所有時間做的事，就是為奇點的到來作準備，而我們基本上認為，奇點已在今年夏天開始。」
+
+克拉克以近期人工智能協助破解數學難題作為證據，並表示類似的發現接下來將在各個科學領域接連湧現。
+
+這番話是他是在倫敦出席Anthropic舉辦的一場會議上發表。
+
+上個月，一名數學家聲稱利用Anthropic的人工智能模型Claude，解決了困擾專家長達170年的黎曼猜想（Riemann hypothesis）。
+
+這項突破引發外界對數學未來發展的疑問，同時也加劇了人們對加密技術前景的擔憂，因為加密技術同樣建基於人類迄今無法破解的極其複雜的數學難題。
+
+克拉克說：「突然之間，數學科學的發展速度，已遠遠超出人類理解這些進展的能力。」
+
+競爭對手OpenAI的行政總裁薩姆·奧爾特曼（Sam Altman）也表示，他相信奇點已非常接近。
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/36f4/live/0c049e40-f2f3-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75" alt="克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。"></div><p align="center"><em>克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/af62/live/00f4b580-f852-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前"></div><p align="center"><em>特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/7534/live/c2bdb2b0-f7d6-11f1-81eb-0b0948ae7bf8.jpg.webp?w=1200&ssl=1&quality=75" alt="人們在紐約為梁傑財遊行"></div><p align="center"><em>人們在紐約為梁傑財遊行</em></p>
+
+不過，也有人認為這些言論只是企業為旗下產品製造的營銷噱頭。
+
+克拉克的言論也受到其他人工智能專家的質疑。
+
+倫敦瑪麗女王大學研究人工智能責任問題的教授吉娜·內夫（Gina Neff）表示，「奇點」是一個科幻小說概念。
+
+她說：「我們真正需要的，是開發這項強大技術的企業提高透明度並承擔責任，以及讓社會大眾透過更廣泛的民主參與，掌控那些將塑造我們共同未來的決策。」
+
+作家兼廣播節目主持人斯蒂芬妮·黑爾博士（Dr Stephanie Hare）說：「人工智能確實正在做一些人類無法理解的事情，而這種情況已經持續多年。」
+
+「但按照我對奇點定義的理解，它意味著人工智能在所有任務上的能力都超越所有人類。我們距離這個階段還很遙遠。」
+
+奇點的定義通常還包括「遞迴自我改進」（recursive self-improvement，RSI）的出現，也就是人工智能模型能夠在沒有人類參與的情況下自行改進。
+
+遞迴自我改進尚未實現，但外界擔心，一旦這項技術出現，將會非常難以控制。
+
+對遞迴自我改進的擔憂，只是2026年籠罩科技界的一系列焦慮之一。包括Anthropic高層在內的多名業界重量級人物，均呼籲加強監管人工智能。
+
+Anthropic及其競爭對手OpenAI也表示，反對全面實現遞迴自我改進。
+
+不過，Anthropic發展人工智能的方式受到批評，微軟更形容其做法「方向錯誤」。
+
+今年9月，Anthropic一名資深安全研究員指出，人工智能的發展速度如此之快，以至於他認為，未來十年內人工智能「可能殺死全人類」的機率超過10%。
+
+本文原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊。
+
+標籤：技術新知、Anthropic、人工智慧、OpenAI
 
 
 ---
@@ -334,67 +536,13 @@ Kao Data 的另一名客戶則使用矽谷企業 Cerebras 的芯片，協助其�
 
 
 ---
-### Anthropic：人類無法再跟上AI發展的時代已經來臨
-
-*2026-12-16 04:48｜佐伊·克萊曼（Zoe Kleinman）*
-
-Anthropic共同創辦人克拉克表示，人工智能界多名領軍人物長期預言的所謂「奇點」，如今已開始出現。
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/04be/live/8c351a30-f8b7-11f1-a11e-7d1d67700488.jpg.webp?w=1200&ssl=1&quality=75" alt="傑克·克拉克（Jack Clark）身穿灰色西裝、白色襯衫，站在霓虹藍色背景的舞台上發言。"></div><p align="center"><em>傑克·克拉克（Jack Clark）身穿灰色西裝、白色襯衫，站在霓虹藍色背景的舞台上發言。</em></p>
-
-人工智能巨頭Anthropic（安特羅匹克公司）的共同創辦人傑克·克拉克（Jack Clark）表示，「奇點」已經到來——這是一個假設性的時刻，指科技的智能超越人類。
-
-他說：「我現在在Anthropic投入所有時間做的事，就是為奇點的到來作準備，而我們基本上認為，奇點已在今年夏天開始。」
-
-克拉克以近期人工智能協助破解數學難題作為證據，並表示類似的發現接下來將在各個科學領域接連湧現。
-
-這番話是他是在倫敦出席Anthropic舉辦的一場會議上發表。
-
-上個月，一名數學家聲稱利用Anthropic的人工智能模型Claude，解決了困擾專家長達170年的黎曼猜想（Riemann hypothesis）。
-
-這項突破引發外界對數學未來發展的疑問，同時也加劇了人們對加密技術前景的擔憂，因為加密技術同樣建基於人類迄今無法破解的極其複雜的數學難題。
-
-克拉克說：「突然之間，數學科學的發展速度，已遠遠超出人類理解這些進展的能力。」
-
-競爭對手OpenAI的行政總裁薩姆·奧爾特曼（Sam Altman）也表示，他相信奇點已非常接近。
-
-不過，也有人認為這些言論只是企業為旗下產品製造的營銷噱頭。
-
-克拉克的言論也受到其他人工智能專家的質疑。
-
-倫敦瑪麗女王大學研究人工智能責任問題的教授吉娜·內夫（Gina Neff）表示，「奇點」是一個科幻小說概念。
-
-她說：「我們真正需要的，是開發這項強大技術的企業提高透明度並承擔責任，以及讓社會大眾透過更廣泛的民主參與，掌控那些將塑造我們共同未來的決策。」
-
-作家兼廣播節目主持人斯蒂芬妮·黑爾博士（Dr Stephanie Hare）說：「人工智能確實正在做一些人類無法理解的事情，而這種情況已經持續多年。」
-
-「但按照我對奇點定義的理解，它意味著人工智能在所有任務上的能力都超越所有人類。我們距離這個階段還很遙遠。」
-
-奇點的定義通常還包括「遞迴自我改進」（recursive self-improvement，RSI）的出現，也就是人工智能模型能夠在沒有人類參與的情況下自行改進。
-
-遞迴自我改進尚未實現，但外界擔心，一旦這項技術出現，將會非常難以控制。
-
-對遞迴自我改進的擔憂，只是2026年籠罩科技界的一系列焦慮之一。包括Anthropic高層在內的多名業界重量級人物，均呼籲加強監管人工智能。
-
-Anthropic及其競爭對手OpenAI也表示，反對全面實現遞迴自我改進。
-
-不過，Anthropic發展人工智能的方式受到批評，微軟更形容其做法「方向錯誤」。
-
-今年9月，Anthropic一名資深安全研究員指出，人工智能的發展速度如此之快，以至於他認為，未來十年內人工智能「可能殺死全人類」的機率超過10%。
-
-本文原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊。
-
-標籤：技術新知、Anthropic、人工智慧、OpenAI
-
-
----
 ### G20峰會：特朗普與習近平今年第四度會晤，哪些關鍵議題攸關雙方利益？
 
 *2026-12-15 03:15｜碧嘉蘭（Laura Bicker）*
 
 就在美中領導人進行今年第四次、也是最後一次會晤之際，雙邊關係面臨著幾項阻礙。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/922a/live/2d459570-f7f1-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="2026年9月23日，在馬里蘭州安德魯斯聯合基地舉行的歡迎儀式上，美國總統唐納·特朗普（右）向中國國家主席習近平（左）致意。"></div><p align="center"><em>2026年9月23日，在馬里蘭州安德魯斯聯合基地舉行的歡迎儀式上，美國總統唐納·特朗普（右）向中國國家主席習近平（左）致意。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F922a%2Flive%2F2d459570-f7f1-11f1-a177-cdd300155b36.jpg.webp&q=75" alt="2026年9月23日，在馬里蘭州安德魯斯聯合基地舉行的歡迎儀式上，美國總統唐納·特朗普（右）向中國國家主席習近平（左）致意。"></div><p align="center"><em>2026年9月23日，在馬里蘭州安德魯斯聯合基地舉行的歡迎儀式上，美國總統唐納·特朗普（右）向中國國家主席習近平（左）致意。</em></p>
 
 圖像加註文字， 美國總統特朗普與中國領導人習近平將在G20峰會上會晤。
 
@@ -440,7 +588,7 @@ Anthropic及其競爭對手OpenAI也表示，反對全面實現遞迴自我改�
 
 觀察人士普遍認為，協議很可能獲得延長，因為一旦協議到期而未能續簽，雙方都將蒙受重大損失。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0750/live/7d674660-f784-11f1-8197-0b357cdfa943.jpg.webp?w=1200&ssl=1&quality=75" alt="2026 年11月18日，美國總統唐納·特朗普抵達中國深圳寶安國際機場，中國國家主席習近平在場迎接。"></div><p align="center"><em>2026 年11月18日，美國總統唐納·特朗普抵達中國深圳寶安國際機場，中國國家主席習近平在場迎接。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0750%2Flive%2F7d674660-f784-11f1-8197-0b357cdfa943.jpg.webp&q=75" alt="2026 年11月18日，美國總統唐納·特朗普抵達中國深圳寶安國際機場，中國國家主席習近平在場迎接。"></div><p align="center"><em>2026 年11月18日，美國總統唐納·特朗普抵達中國深圳寶安國際機場，中國國家主席習近平在場迎接。</em></p>
 
 圖像加註文字， 習近平在深圳迎接抵達出席 APEC 峰會的特朗普；該峰會於 11 月舉行。
 
@@ -470,7 +618,7 @@ Anthropic及其競爭對手OpenAI也表示，反對全面實現遞迴自我改�
 
 特朗普的繼任者可能較不願意直接與習近平接觸，也可能選擇聚焦於特朗普執政期間被擱置的更棘手問題，例如台灣的前途。台灣是一個實行自治、與美國結盟的島嶼，北京長期以來聲稱對其擁主權。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c0fb/live/6596a9c0-f790-11f1-a11e-7d1d67700488.jpg.webp?w=1200&ssl=1&quality=75" alt="2026年12月13日，在佛羅里達州邁阿密，當地華人華僑在路邊揮舞中國與美國國旗，歡迎中國國家主席習近平。"></div><p align="center"><em>2026年12月13日，在佛羅里達州邁阿密，當地華人華僑在路邊揮舞中國與美國國旗，歡迎中國國家主席習近平。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc0fb%2Flive%2F6596a9c0-f790-11f1-a11e-7d1d67700488.jpg.webp&q=75" alt="2026年12月13日，在佛羅里達州邁阿密，當地華人華僑在路邊揮舞中國與美國國旗，歡迎中國國家主席習近平。"></div><p align="center"><em>2026年12月13日，在佛羅里達州邁阿密，當地華人華僑在路邊揮舞中國與美國國旗，歡迎中國國家主席習近平。</em></p>
 
 圖像加註文字， 當地華人揮舞中國與美國國旗，歡迎習近平抵達邁阿密。
 
@@ -498,6 +646,8 @@ Anthropic及其競爭對手OpenAI也表示，反對全面實現遞迴自我改�
 
 17歲的奈扎亞·加迪斯特（Naizaya Gaddist）將以成年人身份在刑事法庭受審，另外兩名分別13歲和15歲的疑犯則會在家事法庭面對控罪。
 
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/7534/live/c2bdb2b0-f7d6-11f1-81eb-0b0948ae7bf8.jpg.webp?w=1200&ssl=1&quality=75" alt="人們在紐約為梁傑財遊行"></div><p align="center"><em>人們在紐約為梁傑財遊行</em></p>
+
 圖像加註文字， 在一宗致死事件發生後，許多紐約人為梁傑財舉行遊行。
 
 17歲少年奈扎亞·加迪斯特（Naizaya Gaddist）被控在紐約市地鐵襲擊餐廳廚師梁傑財（Liang Jie Cai），導致對方死亡。他否認謀殺罪。
@@ -515,6 +665,10 @@ Anthropic及其競爭對手OpenAI也表示，反對全面實現遞迴自我改�
 42歲的中國移民梁傑財（家人暱稱他為Jacky）於11月25日從一家粵菜餐廳下班回家途中，在布魯克林一列地鐵車廂內，被兩名男孩及一名女孩接近。
 
 據稱，兩名男孩其後追趕梁傑財至地鐵月台，控方指他們在月台上毆打梁傑財。
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/36f4/live/0c049e40-f2f3-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75" alt="克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。"></div><p align="center"><em>克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/af62/live/00f4b580-f852-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前"></div><p align="center"><em>特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前</em></p>
 
 <div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/50c6/live/98019350-f4a4-11f1-9cf6-916ee17e48f6.jpg.webp?w=1200&ssl=1&quality=75" alt="2026年12月3日，身穿藍色西裝、繫着藍色領帶的Nvidia行政總裁黃仁勳，在美國國會山莊出席參議院銀行、住房及城市事務委員會聽證會作證前宣誓"></div><p align="center"><em>2026年12月3日，身穿藍色西裝、繫着藍色領帶的Nvidia行政總裁黃仁勳，在美國國會山莊出席參議院銀行、住房及城市事務委員會聽證會作證前宣誓</em></p>
 
@@ -584,7 +738,7 @@ Anthropic及其競爭對手OpenAI也表示，反對全面實現遞迴自我改�
 
 英國首相與中國領導人的首次會面似乎表明，英國已準備好與北京建立更加可預測的關係。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F50b5%2Flive%2F094cf7e0-f84f-11f1-ae46-4134ff9a5fd1.jpg.webp&q=75" alt="貝安德和習近平分坐於桌子兩側，身穿西裝的工作人員和同事們也坐在旁邊。"></div><p align="center"><em>貝安德和習近平分坐於桌子兩側，身穿西裝的工作人員和同事們也坐在旁邊。</em></p>
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/50b5/live/094cf7e0-f84f-11f1-ae46-4134ff9a5fd1.jpg.webp?w=1200&ssl=1&quality=75" alt="貝安德和習近平分坐於桌子兩側，身穿西裝的工作人員和同事們也坐在旁邊。"></div><p align="center"><em>貝安德和習近平分坐於桌子兩側，身穿西裝的工作人員和同事們也坐在旁邊。</em></p>
 
 圖像加註文字， 貝安德在邁阿密舉行的G20峰會期間首次會見了習近平主席。
 
@@ -662,7 +816,7 @@ Anthropic及其競爭對手OpenAI也表示，反對全面實現遞迴自我改�
 
 女兒在校園遇害後，黃麗萍如今向涉案男生及其父母、校方人員和馬來西亞政府提出民事訴訟。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pt3br8.jpg.webp&q=75" alt="音頻加註文字， 為何馬來西亞法院裁定殺害女學生的少年謀殺罪名不成立？（英文影片）"></div><p align="center"><em>音頻加註文字， 為何馬來西亞法院裁定殺害女學生的少年謀殺罪名不成立？（英文影片）</em></p>
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0pt3br8.jpg.webp?w=1200&ssl=1&quality=75" alt="音頻加註文字， 為何馬來西亞法院裁定殺害女學生的少年謀殺罪名不成立？（英文影片）"></div><p align="center"><em>音頻加註文字， 為何馬來西亞法院裁定殺害女學生的少年謀殺罪名不成立？（英文影片）</em></p>
 
 在馬來西亞首都吉隆坡郊區的新公寓裏，黃麗萍（Aapple Wong）細心地整理著女兒的房間。
 
@@ -680,13 +834,19 @@ Anthropic及其競爭對手OpenAI也表示，反對全面實現遞迴自我改�
 
 然而，黃麗萍決定更進一步。她已對18名被告提出民事訴訟，包括涉案男生、他的父母，以及馬來西亞政府。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F50c6%2Flive%2F98019350-f4a4-11f1-9cf6-916ee17e48f6.jpg.webp&q=75" alt="2026年12月3日，身穿藍色西裝、繫着藍色領帶的Nvidia行政總裁黃仁勳，在美國國會山莊出席參議院銀行、住房及城市事務委員會聽證會作證前宣誓"></div><p align="center"><em>2026年12月3日，身穿藍色西裝、繫着藍色領帶的Nvidia行政總裁黃仁勳，在美國國會山莊出席參議院銀行、住房及城市事務委員會聽證會作證前宣誓</em></p>
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/36f4/live/0c049e40-f2f3-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75" alt="克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。"></div><p align="center"><em>克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/af62/live/00f4b580-f852-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前"></div><p align="center"><em>特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/7534/live/c2bdb2b0-f7d6-11f1-81eb-0b0948ae7bf8.jpg.webp?w=1200&ssl=1&quality=75" alt="人們在紐約為梁傑財遊行"></div><p align="center"><em>人們在紐約為梁傑財遊行</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/50c6/live/98019350-f4a4-11f1-9cf6-916ee17e48f6.jpg.webp?w=1200&ssl=1&quality=75" alt="2026年12月3日，身穿藍色西裝、繫着藍色領帶的Nvidia行政總裁黃仁勳，在美國國會山莊出席參議院銀行、住房及城市事務委員會聽證會作證前宣誓"></div><p align="center"><em>2026年12月3日，身穿藍色西裝、繫着藍色領帶的Nvidia行政總裁黃仁勳，在美國國會山莊出席參議院銀行、住房及城市事務委員會聽證會作證前宣誓</em></p>
 
 黃麗萍想要答案：誰應該為芯嫙的死負責？事情何以發展至如此地步？
 
 在追尋答案的過程中，她提出的訴訟也帶出一系列更棘手的問題，涉及青少年精神健康、校園安全，以及父母未能履行對子女的照顧責任時，應承擔怎樣的法律責任。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc498%2Flive%2Fa4d58340-f795-11f1-b2e6-bd35a84ac6ac.png.webp&q=75" alt="黃麗萍與葉芯嫙乘船遊河時合照。"></div><p align="center"><em>黃麗萍與葉芯嫙乘船遊河時合照。</em></p>
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c498/live/a4d58340-f795-11f1-b2e6-bd35a84ac6ac.png.webp?w=1200&ssl=1&quality=75" alt="黃麗萍與葉芯嫙乘船遊河時合照。"></div><p align="center"><em>黃麗萍與葉芯嫙乘船遊河時合照。</em></p>
 
 圖像加註文字， 黃麗萍（左）與女兒葉芯嫙（右）。黃麗萍形容，涉案男生獲判無罪，令家人再次受到傷害。
 
@@ -706,7 +866,7 @@ Anthropic及其競爭對手OpenAI也表示，反對全面實現遞迴自我改�
 
 最終，在同一所學校就讀的男生哥哥協助制止了他，他隨後被扣押。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fba7f%2Flive%2F1cfec610-f796-11f1-b2e6-bd35a84ac6ac.png.webp&q=75" alt="一間臥室，床墊上鋪著粉紅色的Hello Kitty毛毯，擺放著毛絨玩具，書桌上放著芯嫙的照片。"></div><p align="center"><em>一間臥室，床墊上鋪著粉紅色的Hello Kitty毛毯，擺放著毛絨玩具，書桌上放著芯嫙的照片。</em></p>
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/ba7f/live/1cfec610-f796-11f1-b2e6-bd35a84ac6ac.png.webp?w=1200&ssl=1&quality=75" alt="一間臥室，床墊上鋪著粉紅色的Hello Kitty毛毯，擺放著毛絨玩具，書桌上放著芯嫙的照片。"></div><p align="center"><em>一間臥室，床墊上鋪著粉紅色的Hello Kitty毛毯，擺放著毛絨玩具，書桌上放著芯嫙的照片。</em></p>
 
 圖像加註文字， 芯嫙親自設計了自己的臥室。
 
@@ -738,7 +898,7 @@ Anthropic及其競爭對手OpenAI也表示，反對全面實現遞迴自我改�
 
 她哽咽著說：「然後就是人生沒有那個目標在那邊了。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F9e26%2Flive%2Ff14b55b0-f795-11f1-b2e6-bd35a84ac6ac.png.webp&q=75" alt="黃麗萍身穿黑色連衣裙，佩戴玉墜項鏈，望向鏡頭。"></div><p align="center"><em>黃麗萍身穿黑色連衣裙，佩戴玉墜項鏈，望向鏡頭。</em></p>
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/9e26/live/f14b55b0-f795-11f1-b2e6-bd35a84ac6ac.png.webp?w=1200&ssl=1&quality=75" alt="黃麗萍身穿黑色連衣裙，佩戴玉墜項鏈，望向鏡頭。"></div><p align="center"><em>黃麗萍身穿黑色連衣裙，佩戴玉墜項鏈，望向鏡頭。</em></p>
 
 圖像加註文字， 黃麗萍說，她希望能「為我女兒討回公道」。
 
@@ -768,7 +928,7 @@ Anthropic及其競爭對手OpenAI也表示，反對全面實現遞迴自我改�
 
 黃麗萍在訴訟中指控，男生的父母知道兒子接觸到「有害內容」，卻「沒有採取任何措施」處理問題，也沒有監察他的網上活動。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F06e9%2Flive%2Fa712c320-efc0-11f1-a716-1bf9cf1a0445.jpg.webp&q=75" alt="學校外觀，一條停泊著汽車的道路經過數幢三層高的校舍和棕櫚樹。"></div><p align="center"><em>學校外觀，一條停泊著汽車的道路經過數幢三層高的校舍和棕櫚樹。</em></p>
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/06e9/live/a712c320-efc0-11f1-a716-1bf9cf1a0445.jpg.webp?w=1200&ssl=1&quality=75" alt="學校外觀，一條停泊著汽車的道路經過數幢三層高的校舍和棕櫚樹。"></div><p align="center"><em>學校外觀，一條停泊著汽車的道路經過數幢三層高的校舍和棕櫚樹。</em></p>
 
 圖像加註文字， 芯嫙在就讀中學的洗手間內遇害。
 
@@ -790,7 +950,7 @@ Anthropic及其競爭對手OpenAI也表示，反對全面實現遞迴自我改�
 
 校方曾勒令男生停學一星期。他復課數天後，便殺害了芯嫙。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8222%2Flive%2F6cde1760-f798-11f1-b408-ad166cb0a6eb.png.webp&q=75" alt="芯嫙戴著毛絨髮箍，對著鏡頭微笑。"></div><p align="center"><em>芯嫙戴著毛絨髮箍，對著鏡頭微笑。</em></p>
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8222/live/6cde1760-f798-11f1-b408-ad166cb0a6eb.png.webp?w=1200&ssl=1&quality=75" alt="芯嫙戴著毛絨髮箍，對著鏡頭微笑。"></div><p align="center"><em>芯嫙戴著毛絨髮箍，對著鏡頭微笑。</em></p>
 
 圖像加註文字， 母親形容芯嫙是一個「很陽光的女孩」。
 
@@ -816,7 +976,7 @@ Anthropic及其競爭對手OpenAI也表示，反對全面實現遞迴自我改�
 
 被問及這名確診嚴重精神疾病的男生該如何承擔責任時，她只說：「這個是等法院他們去判斷。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F3d0c%2Flive%2Fa4268f80-f79e-11f1-b770-bfef53247cca.png.webp&q=75" alt="芯嫙書桌上私人物品的特寫，包括她的照片、潤唇膏、髮梳和一隻小猴子毛絨玩具。"></div><p align="center"><em>芯嫙書桌上私人物品的特寫，包括她的照片、潤唇膏、髮梳和一隻小猴子毛絨玩具。</em></p>
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/3d0c/live/a4268f80-f79e-11f1-b770-bfef53247cca.png.webp?w=1200&ssl=1&quality=75" alt="芯嫙書桌上私人物品的特寫，包括她的照片、潤唇膏、髮梳和一隻小猴子毛絨玩具。"></div><p align="center"><em>芯嫙書桌上私人物品的特寫，包括她的照片、潤唇膏、髮梳和一隻小猴子毛絨玩具。</em></p>
 
 圖像加註文字， 芯嫙的照片、潤唇膏和髮梳等私人物品，整齊地擺放在書桌上。
 
@@ -862,7 +1022,7 @@ Anthropic及其競爭對手OpenAI也表示，反對全面實現遞迴自我改�
 
 這名傳奇慈善家的妻子將獲得1億美元，而他的三名子女每人將繼承2,000萬美元——這僅佔他估計財產總額的不到 1%。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d1bd/live/c2a01060-f809-11f1-906d-7944bd3fb881.jpg.webp?w=1200&ssl=1&quality=75" alt="2015年10月13日，沃倫·巴菲特於在華盛頓特區文華東方酒店舉行的《財富》最具影響力女性高峰會第二天上台發表講話。"></div><p align="center"><em>2015年10月13日，沃倫·巴菲特於在華盛頓特區文華東方酒店舉行的《財富》最具影響力女性高峰會第二天上台發表講話。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd1bd%2Flive%2Fc2a01060-f809-11f1-906d-7944bd3fb881.jpg.webp&q=75" alt="2015年10月13日，沃倫·巴菲特於在華盛頓特區文華東方酒店舉行的《財富》最具影響力女性高峰會第二天上台發表講話。"></div><p align="center"><em>2015年10月13日，沃倫·巴菲特於在華盛頓特區文華東方酒店舉行的《財富》最具影響力女性高峰會第二天上台發表講話。</em></p>
 
 億萬富翁投資者兼慈善家沃倫·巴菲特（Warren Buffett）在遺囑中向長期服務的員工留下數以百萬美元計的遺產，其中包括留給私人助理的300萬美元（230萬英鎊）。
 
@@ -880,7 +1040,7 @@ Anthropic及其競爭對手OpenAI也表示，反對全面實現遞迴自我改�
 
 他的一名鄰居亦被列為受益人，將獲得10萬美元。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0pqylbd.jpg.webp?w=1200&ssl=1&quality=75" alt="音頻加註文字， 沃倫·巴菲特：非比尋常的億萬富翁（英語影片）"></div><p align="center"><em>音頻加註文字， 沃倫·巴菲特：非比尋常的億萬富翁（英語影片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pqylbd.jpg.webp&q=75" alt="音頻加註文字， 沃倫·巴菲特：非比尋常的億萬富翁（英語影片）"></div><p align="center"><em>音頻加註文字， 沃倫·巴菲特：非比尋常的億萬富翁（英語影片）</em></p>
 
 20年前，巴菲特承諾逐步將絕大部分財富捐作慈善用途。他後來表示，對這項決定「再滿意不過了」。
 
@@ -916,7 +1076,7 @@ Anthropic及其競爭對手OpenAI也表示，反對全面實現遞迴自我改�
 
 普京透過視訊連線向與會的世界領袖發言，稱烏克蘭戰爭「並非入侵」；他還抨擊西方對俄羅斯的制裁。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0pt74nw.jpg.webp?w=1200&ssl=1&quality=75" alt="音頻加註文字， 俄羅斯總統普京：烏克蘭戰爭「並非入侵」（英語影片）"></div><p align="center"><em>音頻加註文字， 俄羅斯總統普京：烏克蘭戰爭「並非入侵」（英語影片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pt74nw.jpg.webp&q=75" alt="音頻加註文字， 俄羅斯總統普京：烏克蘭戰爭「並非入侵」（英語影片）"></div><p align="center"><em>音頻加註文字， 俄羅斯總統普京：烏克蘭戰爭「並非入侵」（英語影片）</em></p>
 
 俄羅斯總統普京（Vladimir Putin，普丁）在美國總統特朗普（Donald Trump，川普）於佛羅里達州高爾夫球度假村主辦的二十國集團（G20）峰會上，強硬否認俄羅斯曾入侵烏克蘭。
 
@@ -934,7 +1094,13 @@ Anthropic及其競爭對手OpenAI也表示，反對全面實現遞迴自我改�
 
 他質疑烏克蘭政府及其國家機構的合法性，同時堅稱俄羅斯「願意致力解決烏克蘭衝突」。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0679/live/5e82c740-f7e0-11f1-82c2-513f66e982ef.jpg.webp?w=1200&ssl=1&quality=75" alt="這張影像顯示各國領導人並肩排列成四排，唐納·特朗普（Donald Trump）位於最前排中央。眾人皆身著西裝，站在紅地毯上。他們身後是一棟帶有華麗柱飾的白色石造建築，建築陽台上可見儀隊衛兵。"></div><p align="center"><em>這張影像顯示各國領導人並肩排列成四排，唐納·特朗普（Donald Trump）位於最前排中央。眾人皆身著西裝，站在紅地毯上。他們身後是一棟帶有華麗柱飾的白色石造建築，建築陽台上可見儀隊衛兵。</em></p>
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/36f4/live/0c049e40-f2f3-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75" alt="克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。"></div><p align="center"><em>克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/af62/live/00f4b580-f852-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前"></div><p align="center"><em>特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/7534/live/c2bdb2b0-f7d6-11f1-81eb-0b0948ae7bf8.jpg.webp?w=1200&ssl=1&quality=75" alt="人們在紐約為梁傑財遊行"></div><p align="center"><em>人們在紐約為梁傑財遊行</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0679%2Flive%2F5e82c740-f7e0-11f1-82c2-513f66e982ef.jpg.webp&q=75" alt="這張影像顯示各國領導人並肩排列成四排，唐納·特朗普（Donald Trump）位於最前排中央。眾人皆身著西裝，站在紅地毯上。他們身後是一棟帶有華麗柱飾的白色石造建築，建築陽台上可見儀隊衛兵。"></div><p align="center"><em>這張影像顯示各國領導人並肩排列成四排，唐納·特朗普（Donald Trump）位於最前排中央。眾人皆身著西裝，站在紅地毯上。他們身後是一棟帶有華麗柱飾的白色石造建築，建築陽台上可見儀隊衛兵。</em></p>
 
 圖像加註文字， G20 領袖拍攝「全家福」合照
 
@@ -976,7 +1142,7 @@ Anthropic及其競爭對手OpenAI也表示，反對全面實現遞迴自我改�
 
 貝安德發表上述言論的前一天曾表示，俄羅斯「幾乎肯定」在今年6月對英國能源基礎設施發動襲擊。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0pt82vq.jpg.webp?w=1200&ssl=1&quality=75" alt="音頻加註文字， 觀看：G20 峰會上，外交與「特朗普品牌」如何相撞（英語影片）"></div><p align="center"><em>音頻加註文字， 觀看：G20 峰會上，外交與「特朗普品牌」如何相撞（英語影片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pt82vq.jpg.webp&q=75" alt="音頻加註文字， 觀看：G20 峰會上，外交與「特朗普品牌」如何相撞（英語影片）"></div><p align="center"><em>音頻加註文字， 觀看：G20 峰會上，外交與「特朗普品牌」如何相撞（英語影片）</em></p>
 
 澤連斯基曾表示，希望前往邁阿密，並在有機會的情況下與普京會面，但這名烏克蘭總統顯然未獲邀出席峰會。
 
@@ -1012,7 +1178,7 @@ Anthropic及其競爭對手OpenAI也表示，反對全面實現遞迴自我改�
 
 台北上海城市論壇（雙城論壇）將於本週三舉行。上海代表團此次共有100人來台，包括上海市副市長盧山，但上海市台辦正、副主任均未獲准入境，為歷年首次沒有台辦的領導層參與論壇。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5907/live/e91c8ef0-f785-11f1-84cd-075703e9e6b8.jpg.webp?w=1200&ssl=1&quality=75" alt="2024年雙城論壇在台北舉行，台北市長蔣萬安在台上致辭。"></div><p align="center"><em>2024年雙城論壇在台北舉行，台北市長蔣萬安在台上致辭。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5907%2Flive%2Fe91c8ef0-f785-11f1-84cd-075703e9e6b8.jpg.webp&q=75" alt="2024年雙城論壇在台北舉行，台北市長蔣萬安在台上致辭。"></div><p align="center"><em>2024年雙城論壇在台北舉行，台北市長蔣萬安在台上致辭。</em></p>
 
 圖像加註文字， 一年一度的台北上海城市論壇（雙城論壇）將於本週三（12月16日）舉行。圖為2024年雙城論壇在台北舉行，台北市長蔣萬安在台上致辭。
 
@@ -1024,7 +1190,7 @@ Anthropic及其競爭對手OpenAI也表示，反對全面實現遞迴自我改�
 
 政治學者向BBC中文分析，上海市台辦官員的入境安排，突顯雙城論壇的「政治敏感性」，民進黨政府對相關人員的名單核准，有「政治宣示」與實際風險控管意義。而論壇得以持續舉辦，則意味蔣萬安維持其作為目前唯一能在台灣公開主持兩岸官方交流的政治領袖地位。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4a9f/live/aabbe3a0-f784-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="2025年12月28日，台北市長蔣萬安與時任上海市長龔正（右）於「上海台北城市論壇」（雙城論壇）開幕前會面。"></div><p align="center"><em>2025年12月28日，台北市長蔣萬安與時任上海市長龔正（右）於「上海台北城市論壇」（雙城論壇）開幕前會面。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4a9f%2Flive%2Faabbe3a0-f784-11f1-a177-cdd300155b36.jpg.webp&q=75" alt="2025年12月28日，台北市長蔣萬安與時任上海市長龔正（右）於「上海台北城市論壇」（雙城論壇）開幕前會面。"></div><p align="center"><em>2025年12月28日，台北市長蔣萬安與時任上海市長龔正（右）於「上海台北城市論壇」（雙城論壇）開幕前會面。</em></p>
 
 圖像加註文字， 2025年12月28日，台北市長蔣萬安與時任上海市長龔正（右）於「上海台北城市論壇」（雙城論壇）開幕前會面。
 
@@ -1040,7 +1206,7 @@ Anthropic及其競爭對手OpenAI也表示，反對全面實現遞迴自我改�
 
 台北市長蔣萬安則表示，雙城論壇是目前兩岸層級最高、僅存的官方交流平台，認為善意交流越多越好，不希望論壇留下遺憾。他並質疑中央政府為何對相關交流「層層設限」。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/ccb0/live/0051e800-8a2b-11f0-9cf6-cbf3e73ce2b9.png.webp?w=1200&ssl=1&quality=75" alt="陸委會副主委梁文傑舉行記者會"></div><p align="center"><em>陸委會副主委梁文傑舉行記者會</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fccb0%2Flive%2F0051e800-8a2b-11f0-9cf6-cbf3e73ce2b9.png.webp&q=75" alt="陸委會副主委梁文傑舉行記者會"></div><p align="center"><em>陸委會副主委梁文傑舉行記者會</em></p>
 
 圖像加註文字， 台灣陸委會發言人梁文傑日前在例行記者會上表示，中國大陸官員未獲准入境的原因，依據當時兩岸互動情勢及其他因素綜合評估。
 
@@ -1070,7 +1236,7 @@ Anthropic及其競爭對手OpenAI也表示，反對全面實現遞迴自我改�
 
 她質疑台灣政府所強調的「相互尊重」，並表示：「兩岸城市交流目前存在的障礙，只在於民進黨當局的單向卡關。」
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/7e78/live/4d6d4e70-795b-11f1-b461-8fc790ffbac8.jpg.webp?w=1200&ssl=1&quality=75" alt="矢板明夫（左）出席「春雨文教基金會」在台中舉辦的活動後遇襲。圖為他與台中市議員施志昌在活動上的合照。"></div><p align="center"><em>矢板明夫（左）出席「春雨文教基金會」在台中舉辦的活動後遇襲。圖為他與台中市議員施志昌在活動上的合照。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F7e78%2Flive%2F4d6d4e70-795b-11f1-b461-8fc790ffbac8.jpg.webp&q=75" alt="矢板明夫（左）出席「春雨文教基金會」在台中舉辦的活動後遇襲。圖為他與台中市議員施志昌在活動上的合照。"></div><p align="center"><em>矢板明夫（左）出席「春雨文教基金會」在台中舉辦的活動後遇襲。圖為他與台中市議員施志昌在活動上的合照。</em></p>
 
 圖像加註文字， 資深媒體人矢板明夫（左）於2026年7月出席在台中舉辦的活動後遇襲。經檢警調查與司法審理，已被官方定調為「跨國鎮壓」案件。圖為他與台中市議員施志昌在活動上的合照。
 
@@ -1092,9 +1258,9 @@ Anthropic及其競爭對手OpenAI也表示，反對全面實現遞迴自我改�
 
 他認為，這也是台灣政府從「民主防衛」角度出發，試圖在兩岸交流與風險控管之間取得平衡。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0p2k1rz.jpg.webp?w=1200&ssl=1&quality=75" alt="音頻加註文字， 民進黨執政十年 兩岸官方如何溝通？"></div><p align="center"><em>音頻加註文字， 民進黨執政十年 兩岸官方如何溝通？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0p2k1rz.jpg.webp&q=75" alt="音頻加註文字， 民進黨執政十年 兩岸官方如何溝通？"></div><p align="center"><em>音頻加註文字， 民進黨執政十年 兩岸官方如何溝通？</em></p>
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/fedb/live/00c27ba0-f786-11f1-8195-9b194497d3ab.jpg.webp?w=1200&ssl=1&quality=75" alt="台北市長蔣萬安率領代表團出席2025年12月28日舉行的「上海台北城市論壇」（雙城論壇）。台北市立動物園計劃從上海動物園引進兩隻小貓熊，以促進小貓熊的物種交流與保育工作。"></div><p align="center"><em>台北市長蔣萬安率領代表團出席2025年12月28日舉行的「上海台北城市論壇」（雙城論壇）。台北市立動物園計劃從上海動物園引進兩隻小貓熊，以促進小貓熊的物種交流與保育工作。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ffedb%2Flive%2F00c27ba0-f786-11f1-8195-9b194497d3ab.jpg.webp&q=75" alt="台北市長蔣萬安率領代表團出席2025年12月28日舉行的「上海台北城市論壇」（雙城論壇）。台北市立動物園計劃從上海動物園引進兩隻小貓熊，以促進小貓熊的物種交流與保育工作。"></div><p align="center"><em>台北市長蔣萬安率領代表團出席2025年12月28日舉行的「上海台北城市論壇」（雙城論壇）。台北市立動物園計劃從上海動物園引進兩隻小貓熊，以促進小貓熊的物種交流與保育工作。</em></p>
 
 圖像加註文字， 台北市政府與上海市政府於2024年在雙城論壇簽署小貓熊物種交流合作備忘錄（MOU），這兩隻小貓熊於今年6月6日抵達台北市立動物園。圖為2025年台北市代表團在上海動物園參觀小貓熊。
 
@@ -1114,7 +1280,7 @@ Anthropic及其競爭對手OpenAI也表示，反對全面實現遞迴自我改�
 
 「這次雙城論壇，中方的政治前提『九二共識』是否會提出？又會以什麼方式呈現？這些都是值得觀察的重點。」
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/dd32/live/fdfbba80-f785-11f1-a11e-7d1d67700488.jpg.webp?w=1200&ssl=1&quality=75" alt="台灣台北，2026年11月28日： 國民黨籍台北市長蔣萬安在成功連任後，於競選總部舉拳慶祝。"></div><p align="center"><em>台灣台北，2026年11月28日： 國民黨籍台北市長蔣萬安在成功連任後，於競選總部舉拳慶祝。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fdd32%2Flive%2Ffdfbba80-f785-11f1-a11e-7d1d67700488.jpg.webp&q=75" alt="台灣台北，2026年11月28日： 國民黨籍台北市長蔣萬安在成功連任後，於競選總部舉拳慶祝。"></div><p align="center"><em>台灣台北，2026年11月28日： 國民黨籍台北市長蔣萬安在成功連任後，於競選總部舉拳慶祝。</em></p>
 
 圖像加註文字， 台灣11月28日舉行「九合一」地方選舉，國民黨籍台北市長蔣萬安成功連任，擊敗對手民進黨籍的沈伯洋。
 
@@ -1129,126 +1295,6 @@ Anthropic及其競爭對手OpenAI也表示，反對全面實現遞迴自我改�
 台灣九合一大選後，國民黨2028年總統大選的人選布局持續受到關注，蔣萬安也被視為外界關注的對象之一。不過，他日前強調，未來四年將專注市政工作。
 
 標籤：台灣、中國、台灣「九合一」地方選舉2026、政治、台北（臺北）、上海
-
-
----
-### 白金漢宮曾就安德魯銀行家與朝鮮聯繫發警告 香港商人牽涉其中
-
-*2026-12-14 07:45｜班·金（Ben King）*
-
-白金漢宮曾私下警告，安德魯信賴的理財人曾赴平壤討論金氏家族財富，引發王室尷尬疑慮。
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/ccd8/live/a0aaed90-f53e-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="2006年皇家阿斯科特賽馬會女士日，大衛羅蘭和安德魯·蒙巴頓—溫莎身著正式晨禮服，頭戴黑色高頂禮帽，繫著淺色領帶，站在賽馬比賽現場的前景中。在他們身後，看台上坐滿了穿著西裝、禮服、戴著大禮帽的觀眾。"></div><p align="center"><em>2006年皇家阿斯科特賽馬會女士日，大衛羅蘭和安德魯·蒙巴頓—溫莎身著正式晨禮服，頭戴黑色高頂禮帽，繫著淺色領帶，站在賽馬比賽現場的前景中。在他們身後，看台上坐滿了穿著西裝、禮服、戴著大禮帽的觀眾。</em></p>
-
-圖像加註文字， 2006年，大衛·羅蘭（左）和當時的安德魯王子（右）在皇家阿斯科特賽馬會上。
-
-圖像來源， David Hartley/Shutterstock
-
-根據BBC看到的電郵，英國白金漢宮（Buckingham Palace）在2019年收到關於安德魯·蒙巴頓—溫莎（Andrew Mountbatten-Windsor）有爭議的「商業接觸警告」後，私下向一位歐洲總理通報。
-
-王室獲悉，前王子安德魯稱為「信任的金錢管家」的喬納森·羅蘭（Jonathan Rowland）與其父大衛·羅蘭（David Rowland）曾前往朝鮮（北韓）討論金融交易。而當時這個共產獨裁政權正受國際制裁。
-
-這是英國宮方首次有文件記錄向當局報告對蒙巴頓—溫莎先生財務聯繫的擔憂。
-
-對此，白金漢宮告訴BBC無法評論這些指控。羅蘭父子也拒絕置評。
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/f990/live/f0dab6d0-f4a6-11f1-a11e-7d1d67700488.jpg.webp?w=1200&ssl=1&quality=75" alt="這張拍攝於2019年的澤維爾·貝特爾（Xavier Bettel）特寫肖像照，展現了他英俊瀟灑的一面。他留著深色短髮，額頭較高，身穿深藍色西裝外套，裡面搭白色襯衫，繫著藏藍色領帶。貝特爾擁有一雙淺色眼睛，濃密的眉毛，面容乾淨清爽，鼻樑挺直，下顎線條分明。他微微側頭，目光看向鏡頭外。外套上別著一枚小小的翻領別針，背景是柔和的、略帶虛化的藍色。"></div><p align="center"><em>這張拍攝於2019年的澤維爾·貝特爾（Xavier Bettel）特寫肖像照，展現了他英俊瀟灑的一面。他留著深色短髮，額頭較高，身穿深藍色西裝外套，裡面搭白色襯衫，繫著藏藍色領帶。貝特爾擁有一雙淺色眼睛，濃密的眉毛，面容乾淨清爽，鼻樑挺直，下顎線條分明。他微微側頭，目光看向鏡頭外。外套上別著一枚小小的翻領別針，背景是柔和的、略帶虛化的藍色。</em></p>
-
-圖像加註文字， 白金漢宮聯繫了澤維爾·貝特爾，他於2019年擔任盧森堡首相。
-
-雖然沒有跡象顯示蒙巴頓—溫莎有不當行為，但這些揭露延續了長期以來關於他財務與交往對象的疑問。
-
-但是，根據吹哨人向BBC出示的電郵，宮方在2011年獲告知羅蘭父子曾考慮處理平壤政權高層個人財富的方式——這個受聯合國制裁的專制獨裁政權。
-
-這些資訊透過宮方律師送達，因為羅蘭父子與當時仍為在職王室成員的前王子安德魯有密切的商業關係。
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/7cee/live/30cddb00-f542-11f1-a11e-7d1d67700488.jpg.webp?w=1200&ssl=1&quality=75" alt="身穿黑色燕尾服、灰色馬甲和淺色領帶的戴維羅蘭，手持一張小紙條，邊走邊讀，走過一片草地。前景中站著一位身穿鮮紅色禮服的人，背景中還可以看到其他穿著正式的與會者、就座的賓客和一位穿著制服的官員。"></div><p align="center"><em>身穿黑色燕尾服、灰色馬甲和淺色領帶的戴維羅蘭，手持一張小紙條，邊走邊讀，走過一片草地。前景中站著一位身穿鮮紅色禮服的人，背景中還可以看到其他穿著正式的與會者、就座的賓客和一位穿著制服的官員。</em></p>
-
-圖像加註文字， 圖為大衛羅蘭出席2018年尤金妮公主的婚禮
-
-電郵也顯示，2019年9月，宮方將指控轉交給當時的盧森堡總理澤維爾·貝特爾（Xavier Bettel），而羅蘭父子的私人銀行哈維蘭銀行（Banque Havilland）總部設於該國。
-
-貝特爾向BBC確認收到宮方警告。他表示已轉交盧森堡銀行監管機構CSSF，該機構寫信給原始舉報人要求查看證據。
-
-後續該來源向監管機構的電郵警告，可能對英國王室造成「尷尬」。
-
-蒙巴頓—溫莎與羅蘭父子的聯繫早已確立。他於2009年前往盧森堡在哈維蘭銀行總部開幕時致詞。根據法院文件，他也是該銀行客戶。
-
-羅蘭父子也曾陪同蒙巴頓—溫莎海外行程：在2010年給聲名狼藉的已故戀童癖金融家傑弗里·愛潑斯坦（Jeffrey Epstein）的電郵中，前王子稱大衛·羅蘭為他的「我信任的金錢管家」（trusted money man）。
-
-大衛·羅蘭出現在2018年英國尤金妮公主（Princess Eugenie）婚禮上。BBC也看到描述大衛與喬納森·羅蘭如何在2011年夏天前往平壤的電郵。
-
-此外，香港商人，高寶集團創辦人韓世灝（Johnny Hon）向羅蘭父子建議一系列潛在「政治客戶」。韓世灝在信中說這些人可能使用他們的金融服務。這些人包括來自非洲與亞洲的高層人物，包括兩位總統，以及「金（金正日，時任朝鮮最高領導人）在韓國的親戚」。
-
-「都沒問題。朝鮮是最難的。」喬納森·羅蘭當時回覆。
-
-這不是把北韓人當成銀行客戶，而是提出設立獨立公司並擔任「受託人」（fiduciary）——代表他人管理資金的人。
-
-韓世灝接著談論如何最好地接近執政的金氏家族：「代表家族首領，他們會想認識DJR（大衛·羅蘭），然後可以討論銀行安排⋯⋯DJR告訴我他可以幫助他們的結構（我真的不想把這寫在電郵裡，但他提到使用SPV［特殊目的公司，專為處理他們資金而設立的公司］）。」
-
-2011年6月，羅蘭父子收到「朝鮮社會科學家協會」（Korean Association of Social Scientists）的正式邀請前往朝鮮，計劃是會見前朝鮮駐瑞士大使李哲（Ri Chol），後者當時在平壤擔任高層職位。
-
-根據韓世灝隨邀請轉發的信件，李哲「獲直接授權代表將軍處理商業事務」。
-
-韓世灝告訴BBC，他認為「將軍」指的是金正日，1994年至2011年12月去世的北韓領導人。
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/271f/live/8c4bc240-f550-11f1-a177-cdd300155b36.png.webp?w=1200&ssl=1&quality=75" alt="摘自朝鮮社會科學家協會的一封信，邀請「大衛·羅蘭先生和喬納森·羅蘭先生（原文如此），分別是哈維蘭銀行的總裁和首席執行官，於2011年7月初訪問我國」。"></div><p align="center"><em>摘自朝鮮社會科學家協會的一封信，邀請「大衛·羅蘭先生和喬納森·羅蘭先生（原文如此），分別是哈維蘭銀行的總裁和首席執行官，於2011年7月初訪問我國」。</em></p>
-
-平壤的會面如期舉行，大衛·羅蘭被向朝鮮領導人介紹為安德魯王子的親密朋友。韓世灝向BBC陳述行程時表示，當時的約克公爵僅出於「外交禮節」被提及，蒙巴頓-溫莎對這次會面一無所知。
-
-韓世灝與羅蘭父子也會見了該國名義上的元首金永南。根據韓世灝的電郵聲稱，朝鮮政府「封鎖」了國營媒體提及羅蘭父子到訪的消息。
-
-然而，朝鮮官方通訊社確實在7月1日報導，金永南曾與韓世灝「及其一行」進行「友好談話」，但未指明同行者身分。
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/439e/live/f483bd30-f54c-11f1-a11e-7d1d67700488.jpg.webp?w=1200&ssl=1&quality=75" alt="2018年拍攝的金永南特寫肖像照，他戴著眼鏡，身穿深色西裝、白色襯衫和藍色花紋領帶，一隻手舉在臉旁，做出問候或致意的手勢。照片僅聚焦於頭部和上半身，背景虛化，畫面邊緣隱約可見藍色和黃色。暖色調的光線突出了他的面部特徵和舉起的手。"></div><p align="center"><em>2018年拍攝的金永南特寫肖像照，他戴著眼鏡，身穿深色西裝、白色襯衫和藍色花紋領帶，一隻手舉在臉旁，做出問候或致意的手勢。照片僅聚焦於頭部和上半身，背景虛化，畫面邊緣隱約可見藍色和黃色。暖色調的光線突出了他的面部特徵和舉起的手。</em></p>
-
-圖像加註文字， 羅蘭茲夫婦會見了金永南（1928-2025），他曾是朝鮮的名義上的國家元首，直到2019年。
-
-羅蘭父子會見金永南（1928-2025），他擔任朝鮮禮儀元首直至2019年。韓世灝為這趟行程辯護，告訴BBC與朝鮮方面並未達成任何形式的交易。他表示，相關討論屬於「早期腦力激盪」，並受Banque Havilland的「合規程序」約束。
-
-他還補充，羅蘭這位銀行家並未會見金正日或其兒子（後來的繼任者）金正恩。任何看似不願把計劃寫進電郵的情況，是因為他所謂的「行使例行商業謹慎」。
-
-韓世灝向BBC強調，他並非試圖協助任何人規避制裁：「嚴格遵守國際制裁，一直是我所有活動中堅定且不可妥協的界線。」
-
-人權組織人權觀察將朝鮮形容為全球最「封閉與鎮壓的政府」之一，並指出金正日透過「廣泛可預防的飢餓、駭人的監獄與強迫勞動營，以及公開處決」，對「數十萬、甚至可能數百萬朝鮮人的死亡」負有責任。
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0031/live/8caf02d0-f54e-11f1-a11e-7d1d67700488.jpg.webp?w=1200&ssl=1&quality=75" alt="在一座石砌建築前的戶外儀式上，四個人正在交談。畫面中可以看到兩位身穿紅色禮服的人從背後和側面望去，他們正與身穿深色西裝、繫著紅色領帶的韓世灝以及身穿淺藍色荷葉邊袖連衣裙的維姬·洪交談。背景中聚集著一群參加儀式的人，有的坐在草地上，有的則沿著繩索圍起的走道站立。整個場景在明亮的日光下顯得格外醒目，彷彿置身於一座歷史悠久的庭院或城堡之中。"></div><p align="center"><em>在一座石砌建築前的戶外儀式上，四個人正在交談。畫面中可以看到兩位身穿紅色禮服的人從背後和側面望去，他們正與身穿深色西裝、繫著紅色領帶的韓世灝以及身穿淺藍色荷葉邊袖連衣裙的維姬·洪交談。背景中聚集著一群參加儀式的人，有的坐在草地上，有的則沿著繩索圍起的走道站立。整個場景在明亮的日光下顯得格外醒目，彷彿置身於一座歷史悠久的庭院或城堡之中。</em></p>
-
-圖像加註文字， 2018年韓世灝和妻子維姬（Vicky）抵達英格蘭溫莎，參加尤金妮公主的婚禮。
-
-韓世灝自身與朝鮮的聯繫，包括曾任國際金日成基金會（International Kim Il Sung Foundation）主席，該組織致力於紀念朝鮮第一位領導人的遺產。
-
-然而，他也與英國王室成員建立了廣泛接觸。這包括在2018年以賓客身分出席蒙巴頓-溫莎女兒尤金妮公主的婚禮——該儀式由已故伊莉莎白二世女王（Queen Elizabeth II）出席。
-
-此外，韓世灝與蒙巴頓—溫莎前妻莎拉·弗格森（Sarah Ferguson）也有財務往來。
-
-2017年，她加入他擔任主席的投資公司Gate Ventures董事會。他也曾在照片中與威爾斯王妃（Princess of Wales，當時為Duchess of Cambridge，劍橋公爵夫人）、愛德華王子（Prince Edward）、哈里王子（Prince Harry）、愛丁堡公爵夫人、扎拉·廷達爾（Zara Tindall）與彼得·菲利普斯（Peter Phillips）同框。
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4f2b/live/ad4d7b70-f549-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="2017年4月4日，韓世灝和妻子維姬與劍橋公爵夫人凱特並肩坐在倫敦西區德魯里巷劇院的皇家包廂內，包廂上方是一個裝飾著大型皇家徽章的陽台。三人身著正式晚禮服，並排而坐，背景可見雕花木板和鍍金細節。溫暖的室內燈光照亮了包廂及其中的賓客。"></div><p align="center"><em>2017年4月4日，韓世灝和妻子維姬與劍橋公爵夫人凱特並肩坐在倫敦西區德魯里巷劇院的皇家包廂內，包廂上方是一個裝飾著大型皇家徽章的陽台。三人身著正式晚禮服，並排而坐，背景可見雕花木板和鍍金細節。溫暖的室內燈光照亮了包廂及其中的賓客。</em></p>
-
-圖像加註文字， 2017年，韓世灝（右二）坐在德魯里巷劇院皇家包廂裡，旁邊是當時的劍橋公爵夫人。
-
-圖像來源， Press Association
-
-事實上，向宮方提出的羅蘭父子朝鮮行程警告，來自一份包含3萬份文件與電郵的檔案，這些資料最初於2013年從喬納森·羅蘭的私人電郵帳戶取得。
-
-這些文件後來落入前All Saints時尚連鎖前主席凱文·史丹佛（Kevin Stanford）手中，他與羅蘭父子之間有長期法律糾紛。
-
-目前不清楚是什麼原因促使宮方在2019年9月把關於羅蘭父子的資訊送交盧森堡。但，羅蘭父子朝鮮之行的報導，直到2020年1月才出現在《星期日郵報》，但那已是在宮方分享相關資訊之後。
-
-2019年秋天，也是導致安德魯王子最終失去王室地位過程的開始。同年11月，他接受BBC《新聞之夜》（Newsnight）專訪，談及與愛潑斯坦的關係。不久後，蒙巴頓—溫莎被剝奪在職王室成員的身分。
-
-對此，自由民主黨首席黨鞭溫蒂·張伯倫（Wendy Chamberlain）表示，BBC最新揭露的內容「極令人擔憂」。她長期呼籲提高蒙巴頓-溫莎在公共生活中角色的透明度。
-
-「如果確實存在電郵顯示當時對他的行為有所疑慮，這些內容就非常需要被仔細審查。」她告訴我們。
-
-與此同時，Banque Havilland在2018年與2024年被盧森堡監管機構罰款，其中包括違反反洗錢規定。
-
-歐洲央行於2024年撤銷Banque Havilland的銀行牌照，該銀行目前正在上訴。羅蘭家族拒絕置評，盧森堡金融監管機構CSSF、凱文·史丹佛、安德魯·蒙巴頓—溫莎、莎拉·弗格森以及朝鮮金氏家族亦是如此。
-
-本文原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊 。
-
-標籤：朝鮮、安德魯王子、英國、英國王室、盧森堡、犯罪、銀行業、金正恩、盧森堡市、法律
 
 
 ---
@@ -1372,6 +1418,12 @@ G20峰會在美國佛羅里達州拉開帷幕。美國總統特朗普與中國�
 
 布魯克林地方檢察官埃里克·岡薩雷斯（Eric Gonzalez）週一（12月7日）表示：「12歲兒童被指控謀殺他人極為罕見。」
 
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/36f4/live/0c049e40-f2f3-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75" alt="克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。"></div><p align="center"><em>克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/af62/live/00f4b580-f852-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前"></div><p align="center"><em>特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/7534/live/c2bdb2b0-f7d6-11f1-81eb-0b0948ae7bf8.jpg.webp?w=1200&ssl=1&quality=75" alt="人們在紐約為梁傑財遊行"></div><p align="center"><em>人們在紐約為梁傑財遊行</em></p>
+
 談及最高18個月刑期時，他補充說：「但我們需要檢視家庭法院的相關法律，看看這樣的追責機制是否足夠。」
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0ps8brs.jpg.webp&q=75" alt="音頻加註文字， 中國移民廚師梁傑財遇襲身亡案 表弟親述：「他的生活正開始變好」"></div><p align="center"><em>音頻加註文字， 中國移民廚師梁傑財遇襲身亡案 表弟親述：「他的生活正開始變好」</em></p>
@@ -1466,6 +1518,12 @@ G20峰會在美國佛羅里達州拉開帷幕。美國總統特朗普與中國�
 
 他指出，特朗普今年早些時候已曾親自接機，而此次G20屬於多邊峰會，並非正式的雙邊國事訪問，因此適用一般外交禮賓慣例。
 
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/36f4/live/0c049e40-f2f3-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75" alt="克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。"></div><p align="center"><em>克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/af62/live/00f4b580-f852-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前"></div><p align="center"><em>特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/7534/live/c2bdb2b0-f7d6-11f1-81eb-0b0948ae7bf8.jpg.webp?w=1200&ssl=1&quality=75" alt="人們在紐約為梁傑財遊行"></div><p align="center"><em>人們在紐約為梁傑財遊行</em></p>
+
 「這類安排不一定意味著刻意冷落對方，或降低外交接待規格。」他說。
 
 新加坡國立大學政治學副教授莊嘉穎也認為，接機與否雖然具有象徵意義，但不應將其等同於實際外交成果。
@@ -1545,6 +1603,12 @@ G20峰會在美國佛羅里達州拉開帷幕。美國總統特朗普與中國�
 自特朗普於2025年重返白宮以來，主要科技公司的老闆似乎成為美國總統身邊的常客。
 
 在11月的美國期中選舉中，民主黨在眾議院與參議院都取得壓倒性勝利。這場勝利部分源於選民的不滿，包括對數據中心、大型科技公司權力、人工智慧威脅，以及那些在某些選民眼中似乎不受約束地掌控整個科技產業的億萬富翁。
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/36f4/live/0c049e40-f2f3-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75" alt="克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。"></div><p align="center"><em>克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/af62/live/00f4b580-f852-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前"></div><p align="center"><em>特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/7534/live/c2bdb2b0-f7d6-11f1-81eb-0b0948ae7bf8.jpg.webp?w=1200&ssl=1&quality=75" alt="人們在紐約為梁傑財遊行"></div><p align="center"><em>人們在紐約為梁傑財遊行</em></p>
 
 如今，當民主黨將於明年1月掌控美國政府立法部門時，這些科技公司預計將面臨嚴格審查。
 
@@ -1698,6 +1762,12 @@ G20峰會在美國佛羅里達州拉開帷幕。美國總統特朗普與中國�
 
 不過，巴爾姆說：「一項太空服務中斷，可能會對地面上多個不同領域造成連鎖影響。」
 
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/36f4/live/0c049e40-f2f3-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75" alt="克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。"></div><p align="center"><em>克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/af62/live/00f4b580-f852-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前"></div><p align="center"><em>特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/7534/live/c2bdb2b0-f7d6-11f1-81eb-0b0948ae7bf8.jpg.webp?w=1200&ssl=1&quality=75" alt="人們在紐約為梁傑財遊行"></div><p align="center"><em>人們在紐約為梁傑財遊行</em></p>
+
 巴爾姆向BBC表示，在1998年，「銀河四號（Galaxy IV）衛星的機載控制系統發生故障，導致美國約80%至90%的傳呼機無法運作，數百萬人受到影響，包括醫生和緊急聯絡人員。」
 
 「事故亦中斷了電台和電視訊號傳輸，並影響依賴電子通訊的企業。」
@@ -1816,6 +1886,12 @@ G20峰會在美國佛羅里達州拉開帷幕。美國總統特朗普與中國�
 
 今年9月，美國首次公開承認曾測試太空武器。美國空軍部長（Secretary of the Air Force）特洛伊·梅因克（Troy Meink）當時表示，這種「軌道武器」（on-orbit weapon）是保護美軍部隊免受敵對行動威脅所必需的。
 
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/36f4/live/0c049e40-f2f3-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75" alt="克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。"></div><p align="center"><em>克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/af62/live/00f4b580-f852-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前"></div><p align="center"><em>特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/7534/live/c2bdb2b0-f7d6-11f1-81eb-0b0948ae7bf8.jpg.webp?w=1200&ssl=1&quality=75" alt="人們在紐約為梁傑財遊行"></div><p align="center"><em>人們在紐約為梁傑財遊行</em></p>
+
 中國當時回應稱，應警惕在太空展開「軍備競賽」。
 
 特朗普政府表示，太空能力以及攔截飛彈，都是其規劃中的「金穹」（Golden Dome）防禦系統的重要組成部分，旨在保護美國免受空中威脅。
@@ -1863,6 +1939,12 @@ G20峰會在美國佛羅里達州拉開帷幕。美國總統特朗普與中國�
 圖像加註文字， 特朗普在1985年買下了位於棕櫚灘的海湖莊園。
 
 美國總統與佛羅里達州的關係可追溯至四十多年前。
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/36f4/live/0c049e40-f2f3-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75" alt="克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。"></div><p align="center"><em>克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/af62/live/00f4b580-f852-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前"></div><p align="center"><em>特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/7534/live/c2bdb2b0-f7d6-11f1-81eb-0b0948ae7bf8.jpg.webp?w=1200&ssl=1&quality=75" alt="人們在紐約為梁傑財遊行"></div><p align="center"><em>人們在紐約為梁傑財遊行</em></p>
 
 1985年，特朗普買下位於棕櫚灘島的豪華豪宅馬阿拉歌，距離多拉爾約一小時車程。「佛羅里達對特朗普一直很重要。但最初，他的焦點在馬阿拉歌，自第一任期以來，他就把它當作『冬季白宮』。」《邁阿密先驅報》記者克萊爾·赫德爾斯（Claire Heddles）今年3月告訴BBC西語部。
 
@@ -1981,6 +2063,12 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 然而，他們走進的是一個灰色地帶：有些中介聲稱可以利用人脈關係，幫求職者進入國有企業（國企），並以此收取費用。事實上，如果中介確向國企支付費用以換取職位，這屬於違法行為。但對家長來說，這類服務看起來就像是花錢託人打通門路。小曬也以為自己找到了一條「捷徑」。在中國競爭激烈的就業市場中，求助人脈、花錢打通門路，是不少求職者和家庭會考慮的途徑。
 
 中國就業市場低迷，求職競爭異常激烈。有些招募中介聲稱可以利用人脈關係，並幫求職者打通就業門路。對家長來說，這看起來就像是花錢託人辦事。小曬也以為自己找到了一條「捷徑」。
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/36f4/live/0c049e40-f2f3-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75" alt="克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。"></div><p align="center"><em>克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/af62/live/00f4b580-f852-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前"></div><p align="center"><em>特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/7534/live/c2bdb2b0-f7d6-11f1-81eb-0b0948ae7bf8.jpg.webp?w=1200&ssl=1&quality=75" alt="人們在紐約為梁傑財遊行"></div><p align="center"><em>人們在紐約為梁傑財遊行</em></p>
 
 經過一年的調查，BBC發現，小曬的經歷並非個別例子。數千名畢業生在類似的招募過程中蒙受了上億元的損失。
 
@@ -2176,6 +2264,12 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 
 穆迪評級副總裁李秀軍、高級副總裁阿努什卡·沙阿（Anushka Shah）向BBC中文表示，北京在2026年水平之上加大財政擴張的意願較為有限，而化解地方政府債務風險、確保融資平台按時退出並優化完善相關金融支持政策的決心依然不變。隨著通過債務置換化解地方政府債務的工作接近完成，更多資源有望投向投資、民營經濟以及社會保障等重點領域。
 
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/36f4/live/0c049e40-f2f3-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75" alt="克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。"></div><p align="center"><em>克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/af62/live/00f4b580-f852-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前"></div><p align="center"><em>特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/7534/live/c2bdb2b0-f7d6-11f1-81eb-0b0948ae7bf8.jpg.webp?w=1200&ssl=1&quality=75" alt="人們在紐約為梁傑財遊行"></div><p align="center"><em>人們在紐約為梁傑財遊行</em></p>
+
 人工智能正日益成為一個跨領域政策議題，同時牽動產業競爭力、就業和安全治理三條線。AI在今年通稿中三度出現：「人工智能+」行動、AI對就業的影響，以及AI治理和風險防範處置體系。相比之下，2025年通稿出現過兩次，2024年一次。
 
 通稿還提出「做好超強厄爾尼諾（El Niño；聖嬰現象）應對」和「做好農資保供穩價」，顯示北京對氣候和供給風險的關注正在上升。
@@ -2232,6 +2326,132 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 
 
 ---
+### 白金漢宮曾就安德魯銀行家與朝鮮聯繫發警告 香港商人牽涉其中
+
+*2026-12-14 07:45｜班·金（Ben King）*
+
+白金漢宮曾私下警告，安德魯信賴的理財人曾赴平壤討論金氏家族財富，引發王室尷尬疑慮。
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/ccd8/live/a0aaed90-f53e-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="2006年皇家阿斯科特賽馬會女士日，大衛羅蘭和安德魯·蒙巴頓—溫莎身著正式晨禮服，頭戴黑色高頂禮帽，繫著淺色領帶，站在賽馬比賽現場的前景中。在他們身後，看台上坐滿了穿著西裝、禮服、戴著大禮帽的觀眾。"></div><p align="center"><em>2006年皇家阿斯科特賽馬會女士日，大衛羅蘭和安德魯·蒙巴頓—溫莎身著正式晨禮服，頭戴黑色高頂禮帽，繫著淺色領帶，站在賽馬比賽現場的前景中。在他們身後，看台上坐滿了穿著西裝、禮服、戴著大禮帽的觀眾。</em></p>
+
+圖像加註文字， 2006年，大衛·羅蘭（左）和當時的安德魯王子（右）在皇家阿斯科特賽馬會上。
+
+圖像來源， David Hartley/Shutterstock
+
+根據BBC看到的電郵，英國白金漢宮（Buckingham Palace）在2019年收到關於安德魯·蒙巴頓—溫莎（Andrew Mountbatten-Windsor）有爭議的「商業接觸警告」後，私下向一位歐洲總理通報。
+
+王室獲悉，前王子安德魯稱為「信任的金錢管家」的喬納森·羅蘭（Jonathan Rowland）與其父大衛·羅蘭（David Rowland）曾前往朝鮮（北韓）討論金融交易。而當時這個共產獨裁政權正受國際制裁。
+
+這是英國宮方首次有文件記錄向當局報告對蒙巴頓—溫莎先生財務聯繫的擔憂。
+
+對此，白金漢宮告訴BBC無法評論這些指控。羅蘭父子也拒絕置評。
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/f990/live/f0dab6d0-f4a6-11f1-a11e-7d1d67700488.jpg.webp?w=1200&ssl=1&quality=75" alt="這張拍攝於2019年的澤維爾·貝特爾（Xavier Bettel）特寫肖像照，展現了他英俊瀟灑的一面。他留著深色短髮，額頭較高，身穿深藍色西裝外套，裡面搭白色襯衫，繫著藏藍色領帶。貝特爾擁有一雙淺色眼睛，濃密的眉毛，面容乾淨清爽，鼻樑挺直，下顎線條分明。他微微側頭，目光看向鏡頭外。外套上別著一枚小小的翻領別針，背景是柔和的、略帶虛化的藍色。"></div><p align="center"><em>這張拍攝於2019年的澤維爾·貝特爾（Xavier Bettel）特寫肖像照，展現了他英俊瀟灑的一面。他留著深色短髮，額頭較高，身穿深藍色西裝外套，裡面搭白色襯衫，繫著藏藍色領帶。貝特爾擁有一雙淺色眼睛，濃密的眉毛，面容乾淨清爽，鼻樑挺直，下顎線條分明。他微微側頭，目光看向鏡頭外。外套上別著一枚小小的翻領別針，背景是柔和的、略帶虛化的藍色。</em></p>
+
+圖像加註文字， 白金漢宮聯繫了澤維爾·貝特爾，他於2019年擔任盧森堡首相。
+
+雖然沒有跡象顯示蒙巴頓—溫莎有不當行為，但這些揭露延續了長期以來關於他財務與交往對象的疑問。
+
+但是，根據吹哨人向BBC出示的電郵，宮方在2011年獲告知羅蘭父子曾考慮處理平壤政權高層個人財富的方式——這個受聯合國制裁的專制獨裁政權。
+
+這些資訊透過宮方律師送達，因為羅蘭父子與當時仍為在職王室成員的前王子安德魯有密切的商業關係。
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/7cee/live/30cddb00-f542-11f1-a11e-7d1d67700488.jpg.webp?w=1200&ssl=1&quality=75" alt="身穿黑色燕尾服、灰色馬甲和淺色領帶的戴維羅蘭，手持一張小紙條，邊走邊讀，走過一片草地。前景中站著一位身穿鮮紅色禮服的人，背景中還可以看到其他穿著正式的與會者、就座的賓客和一位穿著制服的官員。"></div><p align="center"><em>身穿黑色燕尾服、灰色馬甲和淺色領帶的戴維羅蘭，手持一張小紙條，邊走邊讀，走過一片草地。前景中站著一位身穿鮮紅色禮服的人，背景中還可以看到其他穿著正式的與會者、就座的賓客和一位穿著制服的官員。</em></p>
+
+圖像加註文字， 圖為大衛羅蘭出席2018年尤金妮公主的婚禮
+
+電郵也顯示，2019年9月，宮方將指控轉交給當時的盧森堡總理澤維爾·貝特爾（Xavier Bettel），而羅蘭父子的私人銀行哈維蘭銀行（Banque Havilland）總部設於該國。
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/36f4/live/0c049e40-f2f3-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75" alt="克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。"></div><p align="center"><em>克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/af62/live/00f4b580-f852-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前"></div><p align="center"><em>特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/7534/live/c2bdb2b0-f7d6-11f1-81eb-0b0948ae7bf8.jpg.webp?w=1200&ssl=1&quality=75" alt="人們在紐約為梁傑財遊行"></div><p align="center"><em>人們在紐約為梁傑財遊行</em></p>
+
+貝特爾向BBC確認收到宮方警告。他表示已轉交盧森堡銀行監管機構CSSF，該機構寫信給原始舉報人要求查看證據。
+
+後續該來源向監管機構的電郵警告，可能對英國王室造成「尷尬」。
+
+蒙巴頓—溫莎與羅蘭父子的聯繫早已確立。他於2009年前往盧森堡在哈維蘭銀行總部開幕時致詞。根據法院文件，他也是該銀行客戶。
+
+羅蘭父子也曾陪同蒙巴頓—溫莎海外行程：在2010年給聲名狼藉的已故戀童癖金融家傑弗里·愛潑斯坦（Jeffrey Epstein）的電郵中，前王子稱大衛·羅蘭為他的「我信任的金錢管家」（trusted money man）。
+
+大衛·羅蘭出現在2018年英國尤金妮公主（Princess Eugenie）婚禮上。BBC也看到描述大衛與喬納森·羅蘭如何在2011年夏天前往平壤的電郵。
+
+此外，香港商人，高寶集團創辦人韓世灝（Johnny Hon）向羅蘭父子建議一系列潛在「政治客戶」。韓世灝在信中說這些人可能使用他們的金融服務。這些人包括來自非洲與亞洲的高層人物，包括兩位總統，以及「金（金正日，時任朝鮮最高領導人）在韓國的親戚」。
+
+「都沒問題。朝鮮是最難的。」喬納森·羅蘭當時回覆。
+
+這不是把北韓人當成銀行客戶，而是提出設立獨立公司並擔任「受託人」（fiduciary）——代表他人管理資金的人。
+
+韓世灝接著談論如何最好地接近執政的金氏家族：「代表家族首領，他們會想認識DJR（大衛·羅蘭），然後可以討論銀行安排⋯⋯DJR告訴我他可以幫助他們的結構（我真的不想把這寫在電郵裡，但他提到使用SPV［特殊目的公司，專為處理他們資金而設立的公司］）。」
+
+2011年6月，羅蘭父子收到「朝鮮社會科學家協會」（Korean Association of Social Scientists）的正式邀請前往朝鮮，計劃是會見前朝鮮駐瑞士大使李哲（Ri Chol），後者當時在平壤擔任高層職位。
+
+根據韓世灝隨邀請轉發的信件，李哲「獲直接授權代表將軍處理商業事務」。
+
+韓世灝告訴BBC，他認為「將軍」指的是金正日，1994年至2011年12月去世的北韓領導人。
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/271f/live/8c4bc240-f550-11f1-a177-cdd300155b36.png.webp?w=1200&ssl=1&quality=75" alt="摘自朝鮮社會科學家協會的一封信，邀請「大衛·羅蘭先生和喬納森·羅蘭先生（原文如此），分別是哈維蘭銀行的總裁和首席執行官，於2011年7月初訪問我國」。"></div><p align="center"><em>摘自朝鮮社會科學家協會的一封信，邀請「大衛·羅蘭先生和喬納森·羅蘭先生（原文如此），分別是哈維蘭銀行的總裁和首席執行官，於2011年7月初訪問我國」。</em></p>
+
+平壤的會面如期舉行，大衛·羅蘭被向朝鮮領導人介紹為安德魯王子的親密朋友。韓世灝向BBC陳述行程時表示，當時的約克公爵僅出於「外交禮節」被提及，蒙巴頓-溫莎對這次會面一無所知。
+
+韓世灝與羅蘭父子也會見了該國名義上的元首金永南。根據韓世灝的電郵聲稱，朝鮮政府「封鎖」了國營媒體提及羅蘭父子到訪的消息。
+
+然而，朝鮮官方通訊社確實在7月1日報導，金永南曾與韓世灝「及其一行」進行「友好談話」，但未指明同行者身分。
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/439e/live/f483bd30-f54c-11f1-a11e-7d1d67700488.jpg.webp?w=1200&ssl=1&quality=75" alt="2018年拍攝的金永南特寫肖像照，他戴著眼鏡，身穿深色西裝、白色襯衫和藍色花紋領帶，一隻手舉在臉旁，做出問候或致意的手勢。照片僅聚焦於頭部和上半身，背景虛化，畫面邊緣隱約可見藍色和黃色。暖色調的光線突出了他的面部特徵和舉起的手。"></div><p align="center"><em>2018年拍攝的金永南特寫肖像照，他戴著眼鏡，身穿深色西裝、白色襯衫和藍色花紋領帶，一隻手舉在臉旁，做出問候或致意的手勢。照片僅聚焦於頭部和上半身，背景虛化，畫面邊緣隱約可見藍色和黃色。暖色調的光線突出了他的面部特徵和舉起的手。</em></p>
+
+圖像加註文字， 羅蘭茲夫婦會見了金永南（1928-2025），他曾是朝鮮的名義上的國家元首，直到2019年。
+
+羅蘭父子會見金永南（1928-2025），他擔任朝鮮禮儀元首直至2019年。韓世灝為這趟行程辯護，告訴BBC與朝鮮方面並未達成任何形式的交易。他表示，相關討論屬於「早期腦力激盪」，並受Banque Havilland的「合規程序」約束。
+
+他還補充，羅蘭這位銀行家並未會見金正日或其兒子（後來的繼任者）金正恩。任何看似不願把計劃寫進電郵的情況，是因為他所謂的「行使例行商業謹慎」。
+
+韓世灝向BBC強調，他並非試圖協助任何人規避制裁：「嚴格遵守國際制裁，一直是我所有活動中堅定且不可妥協的界線。」
+
+人權組織人權觀察將朝鮮形容為全球最「封閉與鎮壓的政府」之一，並指出金正日透過「廣泛可預防的飢餓、駭人的監獄與強迫勞動營，以及公開處決」，對「數十萬、甚至可能數百萬朝鮮人的死亡」負有責任。
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0031/live/8caf02d0-f54e-11f1-a11e-7d1d67700488.jpg.webp?w=1200&ssl=1&quality=75" alt="在一座石砌建築前的戶外儀式上，四個人正在交談。畫面中可以看到兩位身穿紅色禮服的人從背後和側面望去，他們正與身穿深色西裝、繫著紅色領帶的韓世灝以及身穿淺藍色荷葉邊袖連衣裙的維姬·洪交談。背景中聚集著一群參加儀式的人，有的坐在草地上，有的則沿著繩索圍起的走道站立。整個場景在明亮的日光下顯得格外醒目，彷彿置身於一座歷史悠久的庭院或城堡之中。"></div><p align="center"><em>在一座石砌建築前的戶外儀式上，四個人正在交談。畫面中可以看到兩位身穿紅色禮服的人從背後和側面望去，他們正與身穿深色西裝、繫著紅色領帶的韓世灝以及身穿淺藍色荷葉邊袖連衣裙的維姬·洪交談。背景中聚集著一群參加儀式的人，有的坐在草地上，有的則沿著繩索圍起的走道站立。整個場景在明亮的日光下顯得格外醒目，彷彿置身於一座歷史悠久的庭院或城堡之中。</em></p>
+
+圖像加註文字， 2018年韓世灝和妻子維姬（Vicky）抵達英格蘭溫莎，參加尤金妮公主的婚禮。
+
+韓世灝自身與朝鮮的聯繫，包括曾任國際金日成基金會（International Kim Il Sung Foundation）主席，該組織致力於紀念朝鮮第一位領導人的遺產。
+
+然而，他也與英國王室成員建立了廣泛接觸。這包括在2018年以賓客身分出席蒙巴頓-溫莎女兒尤金妮公主的婚禮——該儀式由已故伊莉莎白二世女王（Queen Elizabeth II）出席。
+
+此外，韓世灝與蒙巴頓—溫莎前妻莎拉·弗格森（Sarah Ferguson）也有財務往來。
+
+2017年，她加入他擔任主席的投資公司Gate Ventures董事會。他也曾在照片中與威爾斯王妃（Princess of Wales，當時為Duchess of Cambridge，劍橋公爵夫人）、愛德華王子（Prince Edward）、哈里王子（Prince Harry）、愛丁堡公爵夫人、扎拉·廷達爾（Zara Tindall）與彼得·菲利普斯（Peter Phillips）同框。
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4f2b/live/ad4d7b70-f549-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="2017年4月4日，韓世灝和妻子維姬與劍橋公爵夫人凱特並肩坐在倫敦西區德魯里巷劇院的皇家包廂內，包廂上方是一個裝飾著大型皇家徽章的陽台。三人身著正式晚禮服，並排而坐，背景可見雕花木板和鍍金細節。溫暖的室內燈光照亮了包廂及其中的賓客。"></div><p align="center"><em>2017年4月4日，韓世灝和妻子維姬與劍橋公爵夫人凱特並肩坐在倫敦西區德魯里巷劇院的皇家包廂內，包廂上方是一個裝飾著大型皇家徽章的陽台。三人身著正式晚禮服，並排而坐，背景可見雕花木板和鍍金細節。溫暖的室內燈光照亮了包廂及其中的賓客。</em></p>
+
+圖像加註文字， 2017年，韓世灝（右二）坐在德魯里巷劇院皇家包廂裡，旁邊是當時的劍橋公爵夫人。
+
+圖像來源， Press Association
+
+事實上，向宮方提出的羅蘭父子朝鮮行程警告，來自一份包含3萬份文件與電郵的檔案，這些資料最初於2013年從喬納森·羅蘭的私人電郵帳戶取得。
+
+這些文件後來落入前All Saints時尚連鎖前主席凱文·史丹佛（Kevin Stanford）手中，他與羅蘭父子之間有長期法律糾紛。
+
+目前不清楚是什麼原因促使宮方在2019年9月把關於羅蘭父子的資訊送交盧森堡。但，羅蘭父子朝鮮之行的報導，直到2020年1月才出現在《星期日郵報》，但那已是在宮方分享相關資訊之後。
+
+2019年秋天，也是導致安德魯王子最終失去王室地位過程的開始。同年11月，他接受BBC《新聞之夜》（Newsnight）專訪，談及與愛潑斯坦的關係。不久後，蒙巴頓—溫莎被剝奪在職王室成員的身分。
+
+對此，自由民主黨首席黨鞭溫蒂·張伯倫（Wendy Chamberlain）表示，BBC最新揭露的內容「極令人擔憂」。她長期呼籲提高蒙巴頓-溫莎在公共生活中角色的透明度。
+
+「如果確實存在電郵顯示當時對他的行為有所疑慮，這些內容就非常需要被仔細審查。」她告訴我們。
+
+與此同時，Banque Havilland在2018年與2024年被盧森堡監管機構罰款，其中包括違反反洗錢規定。
+
+歐洲央行於2024年撤銷Banque Havilland的銀行牌照，該銀行目前正在上訴。羅蘭家族拒絕置評，盧森堡金融監管機構CSSF、凱文·史丹佛、安德魯·蒙巴頓—溫莎、莎拉·弗格森以及朝鮮金氏家族亦是如此。
+
+本文原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊 。
+
+標籤：朝鮮、安德魯王子、英國、英國王室、盧森堡、犯罪、銀行業、金正恩、盧森堡市、法律
+
+
+---
 ### Muse登陸台灣香港：AI代理能做什麼？風險怎麼防？
 
 *2026-12-11 10:07｜潘柏林*
@@ -2261,6 +2481,12 @@ Muse是一款人工智能代理，根據官網簡介，用戶可為Muse設定目
 Muse今年9月在美國率先推出，隨後10月底在英國推出，歐盟27國在12月7日開放使用。
 
 台灣和香港在12月10日開放使用。而中國大陸、澳門仍未開放使用。
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/36f4/live/0c049e40-f2f3-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75" alt="克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。"></div><p align="center"><em>克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/af62/live/00f4b580-f852-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前"></div><p align="center"><em>特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/7534/live/c2bdb2b0-f7d6-11f1-81eb-0b0948ae7bf8.jpg.webp?w=1200&ssl=1&quality=75" alt="人們在紐約為梁傑財遊行"></div><p align="center"><em>人們在紐約為梁傑財遊行</em></p>
 
 香港資訊科技商會榮譽會長方保僑向BBC中文表示，人工智能代理可以理解為「一位能夠代辦事情的數碼助手」，它與一般聊天機械人不同，不只回答問題或提供建議，更能在取得用戶同意後理解目標、拆解步驟、調用不同工具，並代為完成任務。
 
@@ -2338,68 +2564,6 @@ Muse並非首款人工智能代理，去年11月俗稱「龍蝦」的人工智�
 
 
 ---
-### 移民梁傑財紐約遇害：為何引發中國網絡討伐谷愛凌等亞裔名人？
-
-*2026-12-10 09:57*
-
-梁傑財遇害後，中國網民要求亞裔名人表態，谷愛凌、歐陽萬成等人陷入輿論風暴。事件亦引發外界對名人發聲責任、身分認同與群體代表性的討論。
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/102b/live/83c86530-f477-11f1-a84a-317f12e8f123.jpg.webp?w=1200&ssl=1&quality=75" alt="谷愛凌在人群裡。"></div><p align="center"><em>谷愛凌在人群裡。</em></p>
-
-紐約華人梁傑財（Liang Jiecai）在地鐵遇害一事持續發酵，在中國社交媒體上，一場原本圍繞案件本身的討論，逐漸演變成對亞裔名人的輿論審判。
-
-過去一週，大批中國網民湧入冬奧金牌得主谷愛凌（Eileen Gu）、單口喜劇演員歐陽萬成（Jimmy O. Yang）、喜劇演員史蒂芬·何（Steven He O'Byrne，又稱何嘉）等在華語世界具有知名度的亞裔人物的社交平台，追問他們為何尚未公開發聲聲援死者。其中一些名人目前已經捐款。
-
-谷愛凌受到的關注和批評看起來最為集中。中國社交媒體圍繞她的捐款、發言以及回應方式掀起激烈爭論，讓討論焦點從案件本身延伸至新的問題：當涉及族裔議題的公共事件發生時，公眾人物是否有責任表態？而被視為具有華人背景的名人，又為何常被期待代表整個群體發聲？
-
-香港浸會大學傳播學院副教授閭丘露薇向BBC中文表示，在討論這個問題之前，首先需要區分是誰在要求名人發聲。而更值得關注的，不是名人是否及時發聲，而是網路輿論如何基於族裔身分，賦予特定名人代表整個群體的責任。
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/6f31/live/bbfe3240-f477-11f1-a84a-317f12e8f123.jpg.webp?w=1200&ssl=1&quality=75" alt="谷愛凌走紅毯。"></div><p align="center"><em>谷愛凌走紅毯。</em></p>
-
-梁傑財在紐約地鐵遇害後，不少中國網民開始自發統計有哪些亞裔名人尚未公開回應案件。谷愛凌、歐陽萬成和史蒂芬·何等在華語網路具有知名度的人物，陸續被點名。
-
-在中國網友熱烈要求谷愛凌發聲期間，谷愛凌發出一條Instagram限時動態，展示自己的時尚泡泡裙。中國網友對此表達了不滿，在抖音、小紅書等平台上，接連批評谷愛凌的對梁傑財致死的沉默。
-
-谷愛凌隨後向梁傑財家屬捐款11萬1111美元，同時發出一條貼文悼念梁傑財，並在文中表示「街頭暴力和文字暴力都是我們應該一起反抗的」。
-
-這條評論快速吸引使用簡體中文用戶的質詢。有人說，「你不是關心他，你只是被罵怕了」。谷愛凌則直接在評論區回覆這一條稱：「希望你也能進步」。
-
-這條來自谷愛凌本人的回應迅速引發新一輪批評，不少網民認為，她將矛頭指向要求發聲的人，而非施暴者。
-
-在小紅書上，從12月9日晚至發稿，不少博主發佈文字、或影片，逐字分析谷愛凌的回應，認為這不妥。其中不少影片和貼文收穫數萬點贊。
-
-一位用戶嘗試解釋為什麼中國民眾如此期待谷愛凌在梁傑財事件上的積極發聲：「她（谷愛凌）的經濟資本來自象徵資本的積累，因此，當身分能夠帶來個人聲望與商業價值時，公眾也會產生相應的道德互惠期待。」
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/7015/live/e251e720-f477-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="歐陽萬成。"></div><p align="center"><em>歐陽萬成。</em></p>
-
-圖像加註文字， 因此前用粵菜廚子脫口秀走紅，脫口秀演員歐陽萬成的公開言論亦被公眾審視。
-
-還有民眾將谷愛凌在2020年Black Lives Matter運動中的發言態度與今次態度做對比，認為谷愛凌做得不夠，並開始呼籲抵制。
-
-谷愛凌當時曾在Instagram上將頭像與背景變黑以示聲援，並呼籲大眾聯繫議員及採取和平抗議行動。
-
-有網民還將不同亞裔名人在此事件上的發聲積極性、渠道和用詞進行對比，表示將重新評估他們心中值得追隨的名人們。
-
-閭丘露薇向BBC中文表示，在討論「為何亞裔名人沒有發聲」之前，首先需要區分聲音來自何處。
-
-「如果不作區分，就容易把中國網路上的民族主義情緒，誤讀成美國亞裔社群的共同訴求。」
-
-她指出，目前對谷愛凌等人的批評，主要來自中國大陸簡體中文網路，而不一定代表美國華裔或亞裔社群的普遍看法。
-
-她認為，這場風波更值得關注的，不是名人是否及時發聲，而是網路輿論如何基於族裔身分，賦予特定名人代表整個群體的責任。
-
-在這種邏輯下，只要被視為華人，並且在中國具有一定知名度，就可能被要求在重大事件中表態。不發聲、發聲過慢，甚至措辭不符合期待，都可能被解讀為缺乏認同感或不夠忠誠。
-
-閭丘露薇認為，谷愛凌遭遇的輿論壓力，亦與其特殊的跨國背景有關。部分網民認為，她因中國市場而獲得知名度，因此理應回應中國受眾的期待。但這種期待的存在，並不等於她因此負有代表所有華人發聲的義務。
-
-她也提醒，名人表態雖然有助提高案件的能見度，並讓部分群體獲得被看見或被支持的感受，但若討論最終只聚焦於誰發聲、誰沒有發聲，反而可能讓公眾忽略案件本身以及制度層面的責任。
-
-「把對公共事件的關心，變成一場道德競賽是不健康的。」她說，「捐款金額或表態速度，都不能直接等同於一個人的同情心與責任感。」
-
-標籤：中國、美國、犯罪、亞洲、法律
-
-
----
 ### 「洋流」掀「造神」爭議：台灣選民和學者怎麼看？
 
 *2026-12-08 04:31｜更新：2026-12-08 06:22｜陳智聰*
@@ -2423,6 +2587,12 @@ Muse並非首款人工智能代理，去年11月俗稱「龍蝦」的人工智�
 8月中旬，他到寧夏夜市拜票，有支持者自製以「洋流」為名的應援海報，這後來被轉化成競選主軸，支持者則以「小水滴」自稱。
 
 在激烈的台北選戰中，沈伯洋最終以66萬票、45.69%得票率，敗給蔣萬安的78萬票、53.72%得票率。不過，這已是民進黨自1998年陳水扁競逐連任失利以來，在台北市長選舉中的最佳成績。
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/36f4/live/0c049e40-f2f3-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75" alt="克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。"></div><p align="center"><em>克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/af62/live/00f4b580-f852-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前"></div><p align="center"><em>特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/7534/live/c2bdb2b0-f7d6-11f1-81eb-0b0948ae7bf8.jpg.webp?w=1200&ssl=1&quality=75" alt="人們在紐約為梁傑財遊行"></div><p align="center"><em>人們在紐約為梁傑財遊行</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pqhx4z.jpg.webp&q=75" alt="音頻加註文字， 觀看：台灣「九合一」選後民情與分析：藍綠陣營如何盤點得失？"></div><p align="center"><em>音頻加註文字， 觀看：台灣「九合一」選後民情與分析：藍綠陣營如何盤點得失？</em></p>
 
@@ -2590,6 +2760,12 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 「非洲年輕人正在全球尋找機會，而中國顯然已成為他們優先考慮的目的地之一。」
 
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/36f4/live/0c049e40-f2f3-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75" alt="克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。"></div><p align="center"><em>克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/af62/live/00f4b580-f852-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前"></div><p align="center"><em>特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/7534/live/c2bdb2b0-f7d6-11f1-81eb-0b0948ae7bf8.jpg.webp?w=1200&ssl=1&quality=75" alt="人們在紐約為梁傑財遊行"></div><p align="center"><em>人們在紐約為梁傑財遊行</em></p>
+
 伊奇科維茨補充說：「對於希望與非洲建立長期關係的國家而言，能否在競爭中贏得這一代人的信任，成為他們實現抱負的地方，至關重要。」
 
 作為加強與非洲關係的一環，北京投入大量資源，推動教育交流和職業培訓，並為非洲學生提供獎學金。
@@ -2683,6 +2859,12 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 微短劇是專為手機觀看而製作、篇幅短小、節奏明快的肥皂劇式作品，近年在中國各地迅速走紅。據估計，中國有超過8.5億人觀看這類內容。
 
 中國政府一直支持微短劇產業的發展，視之為一個具有發展潛力的新興文化產業。但隨著這個產業迅速擴張，影響力日益增大，當局也越來越感到不安。
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/36f4/live/0c049e40-f2f3-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75" alt="克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。"></div><p align="center"><em>克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/af62/live/00f4b580-f852-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前"></div><p align="center"><em>特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/7534/live/c2bdb2b0-f7d6-11f1-81eb-0b0948ae7bf8.jpg.webp?w=1200&ssl=1&quality=75" alt="人們在紐約為梁傑財遊行"></div><p align="center"><em>人們在紐約為梁傑財遊行</em></p>
 
 就在新規公布前幾個小時，中國官方媒體刊登了中國國家主席習近平有關互聯網治理的文章。
 
@@ -2779,6 +2961,12 @@ BBC在熱門短劇應用程式「紅果短劇」上簡單搜尋後發現，本�
 唐斯表示，這些煉油廠的利潤率微薄，採購策略非常靈活，總是在尋找價格最優惠的石油。
 
 路透社報道，2026年初，伊朗石油的售價一度較作為市場基準的布倫特原油每桶低10至11美元。
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/36f4/live/0c049e40-f2f3-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75" alt="克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。"></div><p align="center"><em>克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/af62/live/00f4b580-f852-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前"></div><p align="center"><em>特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/7534/live/c2bdb2b0-f7d6-11f1-81eb-0b0948ae7bf8.jpg.webp?w=1200&ssl=1&quality=75" alt="人們在紐約為梁傑財遊行"></div><p align="center"><em>人們在紐約為梁傑財遊行</em></p>
 
 然而，這些貿易活動大多沒有反映在中國官方的海關數據中。根據船舶追蹤數據，伊朗石油經常在馬來西亞附近海域由一艘油輪轉運至另一艘油輪，抵達中國時則申報原產地為馬來西亞或印度尼西亞。
 
@@ -2914,6 +3102,12 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 「很多人這輩子從來沒去過餐廳，」一名2017年逃離朝鮮的女性告訴BBC。
 
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/36f4/live/0c049e40-f2f3-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75" alt="克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。"></div><p align="center"><em>克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/af62/live/00f4b580-f852-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前"></div><p align="center"><em>特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/7534/live/c2bdb2b0-f7d6-11f1-81eb-0b0948ae7bf8.jpg.webp?w=1200&ssl=1&quality=75" alt="人們在紐約為梁傑財遊行"></div><p align="center"><em>人們在紐約為梁傑財遊行</em></p>
+
 「外出吃一餐的費用，幾乎等於全家一個月的米錢。這是一大筆錢，」這名要求匿名的女性說。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2e34%2Flive%2Fdbd17e40-e4b1-11f1-a1dc-9f4190df3aa7.jpg.webp&q=75" alt="餐廳燈光明亮，磚牆環繞，桌上擺放著烤肉架，食客們圍坐在餐桌旁。幾位大人和小孩坐在一起，有些人手裡拿著小小的朝鮮國旗。身著黑白制服的服務生端著餐盤穿梭在餐桌之間。"></div><p align="center"><em>餐廳燈光明亮，磚牆環繞，桌上擺放著烤肉架，食客們圍坐在餐桌旁。幾位大人和小孩坐在一起，有些人手裡拿著小小的朝鮮國旗。身著黑白制服的服務生端著餐盤穿梭在餐桌之間。</em></p>
@@ -3040,6 +3234,12 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 來自利物浦的內容創作者惠特尼·安斯科（Whitney Ainscough）最近在網上發文，表示過去三年一直向家人收取聖誕大餐費用，每名成人25英鎊、每名兒童15英鎊，引發討論。
 
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/36f4/live/0c049e40-f2f3-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75" alt="克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。"></div><p align="center"><em>克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/af62/live/00f4b580-f852-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前"></div><p align="center"><em>特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/7534/live/c2bdb2b0-f7d6-11f1-81eb-0b0948ae7bf8.jpg.webp?w=1200&ssl=1&quality=75" alt="人們在紐約為梁傑財遊行"></div><p align="center"><em>人們在紐約為梁傑財遊行</em></p>
+
 這名33歲女子表示，收取的費用不僅涵蓋食物開支，還包括準備餐點所使用的電費。
 
 她向BBC表示：「沒有人投訴。我喜歡招待客人。他們都收到了邀請。如果他們願意付錢，那又有甚麼問題？」
@@ -3097,6 +3297,10 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 圖像加註文字， 作為實驗的一部分，我使用了一種非侵入式的醫療級腦部刺激裝置。
 
 我的一些朋友過度執着於睡眠和運動的數據評分，甚至為了維持良好數據而不去酒吧。
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/af62/live/00f4b580-f852-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前"></div><p align="center"><em>特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/7534/live/c2bdb2b0-f7d6-11f1-81eb-0b0948ae7bf8.jpg.webp?w=1200&ssl=1&quality=75" alt="人們在紐約為梁傑財遊行"></div><p align="center"><em>人們在紐約為梁傑財遊行</em></p>
 
 <div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/50c6/live/98019350-f4a4-11f1-9cf6-916ee17e48f6.jpg.webp?w=1200&ssl=1&quality=75" alt="2026年12月3日，身穿藍色西裝、繫着藍色領帶的Nvidia行政總裁黃仁勳，在美國國會山莊出席參議院銀行、住房及城市事務委員會聽證會作證前宣誓"></div><p align="center"><em>2026年12月3日，身穿藍色西裝、繫着藍色領帶的Nvidia行政總裁黃仁勳，在美國國會山莊出席參議院銀行、住房及城市事務委員會聽證會作證前宣誓</em></p>
 
@@ -3258,6 +3462,12 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 吃甚麼也很重要。他說，酒精是一種毒素，會在體內引發發炎反應，而高脂肪、高糖分的加工食品同樣如此。
 
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/36f4/live/0c049e40-f2f3-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75" alt="克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。"></div><p align="center"><em>克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/af62/live/00f4b580-f852-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前"></div><p align="center"><em>特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/7534/live/c2bdb2b0-f7d6-11f1-81eb-0b0948ae7bf8.jpg.webp?w=1200&ssl=1&quality=75" alt="人們在紐約為梁傑財遊行"></div><p align="center"><em>人們在紐約為梁傑財遊行</em></p>
+
 他說：「兩者疊加後會形成雙重打擊，引發更強烈的發炎反應，可能使腦霧、噁心和腸胃不適等症狀變得更嚴重。」
 
 斯科利表示，外出飲酒前較理想的餐點選擇是全麥意大利麵（意粉）。由於其纖維含量高、消化速度較慢，因此能減緩酒精的吸收。
@@ -3333,6 +3543,12 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 已有強力的證據顯示，重新定義人生事件可以有效地影響結果，就像我在我的作品《期望效應》（The Expectation Effect）一書中也探討過這一點。
 
 不妨參考有關探討人類對壓力態度的研究，「如果你將焦慮重新詮釋為興奮，你的表現會更好，你也會感到比較良好，」密西根大學研究員、即將就任耶魯大學心理學助理教授的米凱拉·羅德里格斯（Micaela Rodriguez）表示。
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/36f4/live/0c049e40-f2f3-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75" alt="克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。"></div><p align="center"><em>克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/af62/live/00f4b580-f852-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前"></div><p align="center"><em>特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/7534/live/c2bdb2b0-f7d6-11f1-81eb-0b0948ae7bf8.jpg.webp?w=1200&ssl=1&quality=75" alt="人們在紐約為梁傑財遊行"></div><p align="center"><em>人們在紐約為梁傑財遊行</em></p>
 
 重新評估壓力甚至能影響我們的生理：如果我們將焦慮視為一種能量的徵兆，在經歷壓力事件後，心臟將會恢復得更快。
 
@@ -3429,6 +3645,12 @@ BBC運用可公開獲取的技術，成功繞過了旨在防止 AI 散佈有害�
 英國政府向BBC表示，英國針對爆裂物設有嚴格法規，並期望所有網路平台採取強力措施，防止其係統遭濫用以進行非法活動。
 
 英國首相貝安德（Andy Burnham）上週警告 ，AI 正處於一個可能造成「重大危害」的「臨界點」。他表示，當英國明年接任二十國集團（G20）輪值主席國時，將推動各國領袖針對新的安全防護措施達成共識。
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/36f4/live/0c049e40-f2f3-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75" alt="克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。"></div><p align="center"><em>克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/af62/live/00f4b580-f852-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前"></div><p align="center"><em>特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/7534/live/c2bdb2b0-f7d6-11f1-81eb-0b0948ae7bf8.jpg.webp?w=1200&ssl=1&quality=75" alt="人們在紐約為梁傑財遊行"></div><p align="center"><em>人們在紐約為梁傑財遊行</em></p>
 
 首相指出，英國就業與退休金部（Department for Work and Pensions） 近期遭受的網路攻擊 ，極可能是利用 AI 工具所發動。因此，他希望能針對全球性的 AI 指導原則展開「新一輪的對話」。
 
