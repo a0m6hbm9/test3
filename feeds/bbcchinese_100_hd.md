@@ -4,7 +4,7 @@
 
 美中元首在G20峰會期間展現友好姿態，但並未實現重大突破。分析指出，雙方結構性分歧難解，關係前景仍充滿不確定性。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/7c79/live/d9647400-f938-11f1-a11e-7d1d67700488.jpg.webp?w=1200&ssl=1&quality=75" alt="習近平和特朗普在G20上對話"></div><p align="center"><em>習近平和特朗普在G20上對話</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F7c79%2Flive%2Fd9647400-f938-11f1-a11e-7d1d67700488.jpg.webp&q=75" alt="習近平和特朗普在G20上對話"></div><p align="center"><em>習近平和特朗普在G20上對話</em></p>
 
 美國總統特朗普（Donald Trump，川普）與中國國家主席習近平在邁阿密舉行的二十國集團（G20）峰會期間再次會面。從特朗普公開表達對習近平的尊重，到兩人舉行私人晚宴，雙方在峰會期間展現友好姿態。
 
@@ -22,15 +22,13 @@
 
 香港大學學者黃裕舜（Brian Wong）向BBC中文表示，特朗普在這次會晤中很可能重申了一些他相信能夠安撫習近平的說法，包括在台灣問題上的表態，以及強調自己與習近平的私人友誼。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2c68%2Flive%2F891c5390-f8da-11f1-8709-8773894d26e4.jpg.webp&q=75" alt="2026年12月14日，各國領導人在佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫球度假村出席G20領導人峰會期間合影。"></div><p align="center"><em>2026年12月14日，各國領導人在佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫球度假村出席G20領導人峰會期間合影。</em></p>
-
 不過，他認為這次會晤並未對美中關係帶來實質轉變。「兩國之間存在結構性競爭，而這種競爭在短期內不太可能得到妥善管控，也不太可能消失。」
 
 值得注意的是，美中貿易休戰安排將於明年1月10日到期。目前雙方亦未宣布延長即將到期的貿易休戰安排。
 
 貿易休戰安排涉及美國對華關稅、中國稀土出口限制，以及部分農產品貿易等問題。儘管雙方此前透過談判緩和部分經貿摩擦，但在先進半導體出口、關鍵礦產供應及貿易限制等領域，分歧依然存在。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c6a4/live/ce3439d0-f938-11f1-a6e4-e9bb739c70df.jpg.webp?w=1200&ssl=1&quality=75" alt="習近平和特朗普對視"></div><p align="center"><em>習近平和特朗普對視</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc6a4%2Flive%2Fce3439d0-f938-11f1-a6e4-e9bb739c70df.jpg.webp&q=75" alt="習近平和特朗普對視"></div><p align="center"><em>習近平和特朗普對視</em></p>
 
 據美聯社報道，習近平是這次峰會唯一獲特朗普安排單獨晚宴的外國領導人。
 
@@ -50,7 +48,7 @@
 
 習近平則強調，人工智能及超級智能都應以人為本，成為人類可控、可信的工具，並呼籲加強國際科技合作。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/3a33/live/b90826c0-f938-11f1-a6e4-e9bb739c70df.jpg.webp?w=1200&ssl=1&quality=75" alt="習近平和特朗普面對鏡頭"></div><p align="center"><em>習近平和特朗普面對鏡頭</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F3a33%2Flive%2Fb90826c0-f938-11f1-a6e4-e9bb739c70df.jpg.webp&q=75" alt="習近平和特朗普面對鏡頭"></div><p align="center"><em>習近平和特朗普面對鏡頭</em></p>
 
 中方稱，特朗普表示美國願意向中國出口更多晶片，雙方同意在晶片領域開展合作，實現互利共贏。
 
@@ -66,7 +64,7 @@
 
 他還說：「如果不處理核心的結構性問題，單靠最高領導人之間的私人交情，長遠而言將難以維持。」
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c9f1/live/161038d0-f939-11f1-a6e4-e9bb739c70df.jpg.webp?w=1200&ssl=1&quality=75" alt="G20會場"></div><p align="center"><em>G20會場</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc9f1%2Flive%2F161038d0-f939-11f1-a6e4-e9bb739c70df.jpg.webp&q=75" alt="G20會場"></div><p align="center"><em>G20會場</em></p>
 
 新加坡國立大學政治學副教授莊嘉穎認為，這次會晤雖然沒有取得重大突破，但兩國領導人願意繼續接觸，本身仍具有一定意義。
 
@@ -88,7 +86,7 @@
 
 在特朗普位於邁阿密的高爾夫球度假村舉行的為期兩天G20峰會落幕，烏克蘭戰爭與美中關係成為討論焦點，而人工智能監管方面則進展有限。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0ptgpxp.jpg.webp?w=1200&ssl=1&quality=75" alt="音頻加註文字， 為何特朗普在G20峰會記者會上的言論對烏克蘭至關重要？（英文影片）"></div><p align="center"><em>音頻加註文字， 為何特朗普在G20峰會記者會上的言論對烏克蘭至關重要？（英文影片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0ptgpxp.jpg.webp&q=75" alt="音頻加註文字， 為何特朗普在G20峰會記者會上的言論對烏克蘭至關重要？（英文影片）"></div><p align="center"><em>音頻加註文字， 為何特朗普在G20峰會記者會上的言論對烏克蘭至關重要？（英文影片）</em></p>
 
 美國總統特朗普（Donald Trump，川普）在二十國集團（G20）峰會落幕之際，為自己與俄羅斯總統普京（Vladimir Putin）的關係辯護，稱這是一件好事。此次峰會凸顯華盛頓與盟友在烏克蘭戰爭問題上的嚴重分歧。
 
@@ -98,8 +96,6 @@
 
 G20輪值主席國現由英國接任，明年11月的峰會將在曼徹斯特舉行。英國首相貝安德（Andy Burnham）形容，這是「令英國引以為傲的時刻」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2c68%2Flive%2F891c5390-f8da-11f1-8709-8773894d26e4.jpg.webp&q=75" alt="2026年12月14日，各國領導人在佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫球度假村出席G20領導人峰會期間合影。"></div><p align="center"><em>2026年12月14日，各國領導人在佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫球度假村出席G20領導人峰會期間合影。</em></p>
-
 圖像加註文字， 2026年12月14日，各國領導人在佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫球度假村出席G20領導人峰會期間合影。
 
 儘管烏克蘭沒有派代表出席峰會，但烏克蘭問題仍是會上多項重要討論的焦點。
@@ -108,7 +104,7 @@ G20輪值主席國現由英國接任，明年11月的峰會將在曼徹斯特舉
 
 他稱，烏克蘭戰爭「並非入侵」，而是旨在保障當地民眾自決權的行動。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Faf62%2Flive%2F00f4b580-f852-11f1-a177-cdd300155b36.jpg.webp&q=75" alt="特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前"></div><p align="center"><em>特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F252a%2Flive%2F9dd78ac0-f88a-11f1-8c6e-a14b8e065084.jpg.webp&q=75" alt="在歐洲的一條高速公路上，一名司機雙手放在膝上，而她的特斯拉正在行駛。"></div><p align="center"><em>在歐洲的一條高速公路上，一名司機雙手放在膝上，而她的特斯拉正在行駛。</em></p>
 
 這番言論引發多名歐洲領導人相繼譴責普京，指俄羅斯是戰事的始作俑者，而普京一人便能結束戰爭。
 
@@ -124,7 +120,7 @@ G20輪值主席國現由英國接任，明年11月的峰會將在曼徹斯特舉
 
 「我相信普京想達成協議。我不相信澤連斯基想達成協議。」特朗普說，「我可能是錯的，但我就是不相信。」
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2cb0/live/a7fc8650-f915-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="普京"></div><p align="center"><em>普京</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2cb0%2Flive%2Fa7fc8650-f915-11f1-a177-cdd300155b36.jpg.webp&q=75" alt="普京"></div><p align="center"><em>普京</em></p>
 
 圖像加註文字， 特朗普在峰會期間一直強調，他在這場衝突中保持中立，唯一關心的是促成結束戰爭的協議。他不時為普京辯護，稱「一個巴掌拍不響」，而烏克蘭總統澤連斯基在這場持續近五年的衝突中也有一定責任。
 
@@ -144,7 +140,7 @@ G20輪值主席國現由英國接任，明年11月的峰會將在曼徹斯特舉
 
 澤連斯基也感謝歐洲領導人在峰會上公開表達對烏克蘭的支持。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/dc51/live/cc576de0-f914-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="高市早苗與習近平"></div><p align="center"><em>高市早苗與習近平</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fdc51%2Flive%2Fcc576de0-f914-11f1-a177-cdd300155b36.jpg.webp&q=75" alt="高市早苗與習近平"></div><p align="center"><em>高市早苗與習近平</em></p>
 
 圖像來源， Anna Moneymaker/Getty Images
 
@@ -160,7 +156,7 @@ G20輪值主席國現由英國接任，明年11月的峰會將在曼徹斯特舉
 
 台灣政治大學國際關係研究中心，資深研究員宋國誠近日接受台媒《自由時報》時，借用經濟學的「雁行理論」分析高市在G20發言是在重塑印太地緣政治上的「雁行效應」，意旨高市希望日本在印太作為防衛的帶領者角色，連鎖帶動盟友一同阻擋防範區域間可能的武力威脅行動。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0910/live/f7c5bef0-f914-11f1-8195-9b194497d3ab.jpg.webp?w=1200&ssl=1&quality=75" alt="黃仁勳。"></div><p align="center"><em>黃仁勳。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0910%2Flive%2Ff7c5bef0-f914-11f1-8195-9b194497d3ab.jpg.webp&q=75" alt="黃仁勳。"></div><p align="center"><em>黃仁勳。</em></p>
 
 根據美媒CNBC 報導 ，峰會閉幕後，特朗普親自向當地傳媒透露自己剛與習近平談過黃仁勳。
 
@@ -172,7 +168,7 @@ G20輪值主席國現由英國接任，明年11月的峰會將在曼徹斯特舉
 
 他最後喊話：「他已經學到教訓了，讓他回去繼續造晶片、再創5兆美元價值吧！」
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0ptczfv.jpg.webp?w=1200&ssl=1&quality=75" alt="音頻加註文字， G20峰會：特朗普習近平今年第四次會面 普京遭多國領袖施壓"></div><p align="center"><em>音頻加註文字， G20峰會：特朗普習近平今年第四次會面 普京遭多國領袖施壓</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0ptczfv.jpg.webp&q=75" alt="音頻加註文字， G20峰會：特朗普習近平今年第四次會面 普京遭多國領袖施壓"></div><p align="center"><em>音頻加註文字， G20峰會：特朗普習近平今年第四次會面 普京遭多國領袖施壓</em></p>
 
 在峰會期間，英國首相貝安德與人工智能業界高層會面後警告，一宗危險的人工智能事故可能在數週內發生。
 
@@ -222,7 +218,7 @@ G20峰會宣言呼籲結束持續中的衝突，並確保包括霍爾木茲海�
 
 Nvidia（輝達／英偉達）行政總裁捲入醜聞，競爭對手晶片製造商能否趁機蠶食其市場份額？
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/50c6/live/98019350-f4a4-11f1-9cf6-916ee17e48f6.jpg.webp?w=1200&ssl=1&quality=75" alt="2026年12月3日，身穿藍色西裝、繫着藍色領帶的Nvidia行政總裁黃仁勳，在美國國會山莊出席參議院銀行、住房及城市事務委員會聽證會作證前宣誓"></div><p align="center"><em>2026年12月3日，身穿藍色西裝、繫着藍色領帶的Nvidia行政總裁黃仁勳，在美國國會山莊出席參議院銀行、住房及城市事務委員會聽證會作證前宣誓</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F50c6%2Flive%2F98019350-f4a4-11f1-9cf6-916ee17e48f6.jpg.webp&q=75" alt="2026年12月3日，身穿藍色西裝、繫着藍色領帶的Nvidia行政總裁黃仁勳，在美國國會山莊出席參議院銀行、住房及城市事務委員會聽證會作證前宣誓"></div><p align="center"><em>2026年12月3日，身穿藍色西裝、繫着藍色領帶的Nvidia行政總裁黃仁勳，在美國國會山莊出席參議院銀行、住房及城市事務委員會聽證會作證前宣誓</em></p>
 
 圖像加註文字， Nvidia行政總裁黃仁勳因醜聞被美國國會傳召，接受議員質詢。
 
@@ -240,8 +236,6 @@ Nvidia 的芯片運算能力極為強大，但耗電量也極高。這些芯片�
 
 利用這些人工智能處理商業、科學問題，甚至規劃旅行行程，稱為「推論」（inference）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2c68%2Flive%2F891c5390-f8da-11f1-8709-8773894d26e4.jpg.webp&q=75" alt="2026年12月14日，各國領導人在佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫球度假村出席G20領導人峰會期間合影。"></div><p align="center"><em>2026年12月14日，各國領導人在佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫球度假村出席G20領導人峰會期間合影。</em></p>
-
 這也包括「代理式人工智能」（agentic AI），它能處理更複雜的任務，例如客戶支援或財務分析。
 
 因此，人工智能的運作可以分為訓練和推論兩部分，而兩者對芯片有不同的要求。
@@ -252,7 +246,7 @@ Nvidia 的芯片運算能力極為強大，但耗電量也極高。這些芯片�
 
 Nvidia 設計的芯片也稱為GPU（圖形處理器）。業內人士談論電腦芯片時，也會使用「矽」（silicon；硅）這個廣義術語，指的是製造芯片所用的微小矽片。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/b763/live/5bc95b60-f4a5-11f1-a11e-7d1d67700488.jpg.webp?w=1200&ssl=1&quality=75" alt="電路板上的一枚Nvidia晶片"></div><p align="center"><em>電路板上的一枚Nvidia晶片</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fb763%2Flive%2F5bc95b60-f4a5-11f1-a11e-7d1d67700488.jpg.webp&q=75" alt="電路板上的一枚Nvidia晶片"></div><p align="center"><em>電路板上的一枚Nvidia晶片</em></p>
 
 圖像加註文字， Nvidia長期主導人工智能晶片市場。
 
@@ -270,7 +264,7 @@ Nvidia 設計的芯片也稱為GPU（圖形處理器）。業內人士談論電�
 
 但這些處理器通常會與 Nvidia 的 GPU 配合使用。梁洛仁解釋說：「我們實際上可以騰出 Nvidia 芯片，讓它們處理你想用它們做的其他所有事情，例如訓練數學和物理模型，以及高頻交易。」
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/b2b1/live/10cb6670-f4a6-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="2026年12月1日，在美國華盛頓特區的朗奴·列根大廈暨國際貿易中心舉行的Nvidia GPU技術大會（GTC）上，Nvidia代表站在一台Nvidia機架級電腦伺服器旁"></div><p align="center"><em>2026年12月1日，在美國華盛頓特區的朗奴·列根大廈暨國際貿易中心舉行的Nvidia GPU技術大會（GTC）上，Nvidia代表站在一台Nvidia機架級電腦伺服器旁</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fb2b1%2Flive%2F10cb6670-f4a6-11f1-a177-cdd300155b36.jpg.webp&q=75" alt="2026年12月1日，在美國華盛頓特區的朗奴·列根大廈暨國際貿易中心舉行的Nvidia GPU技術大會（GTC）上，Nvidia代表站在一台Nvidia機架級電腦伺服器旁"></div><p align="center"><em>2026年12月1日，在美國華盛頓特區的朗奴·列根大廈暨國際貿易中心舉行的Nvidia GPU技術大會（GTC）上，Nvidia代表站在一台Nvidia機架級電腦伺服器旁</em></p>
 
 圖像加註文字， Nvidia未來的伺服器機架耗電量可能與一家超級市場相當。
 
@@ -314,7 +308,7 @@ Positron 的芯片正獲甲骨文雲（Oracle Cloud）採用，法國遊戲公�
 
 Kao Data 的另一名客戶則使用矽谷企業 Cerebras 的芯片，協助其「逐分鐘捕捉金融交易統計數據中的微小變化，然後便能修改和微調其演算法」。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8b3f/live/3789ecf0-f889-11f1-a11e-7d1d67700488.jpg.webp?w=1200&ssl=1&quality=75" alt="台積電（TSMC）美國阿利桑那州鳳凰城廠區外的招牌（3/12/2026）"></div><p align="center"><em>台積電（TSMC）美國阿利桑那州鳳凰城廠區外的招牌（3/12/2026）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8b3f%2Flive%2F3789ecf0-f889-11f1-a11e-7d1d67700488.jpg.webp&q=75" alt="台積電（TSMC）美國阿利桑那州鳳凰城廠區外的招牌（3/12/2026）"></div><p align="center"><em>台積電（TSMC）美國阿利桑那州鳳凰城廠區外的招牌（3/12/2026）</em></p>
 
 圖像加註文字， 向台積電等晶片製造商預訂生產時段是一項挑戰。
 
@@ -342,7 +336,7 @@ Kao Data 的另一名客戶則使用矽谷企業 Cerebras 的芯片，協助其�
 
 美國總統特朗普宣布，古巴政權「即將」倒台。專家接受BBC國際部訪問時表示，未來三週對哈瓦那來說將是「一個特別危險的時刻」。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/7f09/live/be81c890-f898-11f1-bf9a-b5a2f62eb40e.jpg.webp?w=1200&ssl=1&quality=75" alt="一名身穿軍服的男子與其他士兵站在古巴國旗之間，手持寫有「我們的社會主義革命萬歲」的海報。"></div><p align="center"><em>一名身穿軍服的男子與其他士兵站在古巴國旗之間，手持寫有「我們的社會主義革命萬歲」的海報。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F7f09%2Flive%2Fbe81c890-f898-11f1-bf9a-b5a2f62eb40e.jpg.webp&q=75" alt="一名身穿軍服的男子與其他士兵站在古巴國旗之間，手持寫有「我們的社會主義革命萬歲」的海報。"></div><p align="center"><em>一名身穿軍服的男子與其他士兵站在古巴國旗之間，手持寫有「我們的社會主義革命萬歲」的海報。</em></p>
 
 圖像加註文字， 自1959年革命推翻富爾亨西奧·巴蒂斯塔（Fulgencio Batista）的獨裁政權以來，古巴一直由共產黨執政。
 
@@ -364,8 +358,6 @@ Kao Data 的另一名客戶則使用矽谷企業 Cerebras 的芯片，協助其�
 
 早前，特朗普政府對古巴實施近乎全面的燃料封鎖、進一步收緊制裁，並以前所未有的謀殺罪名起訴古巴前領導人勞爾·卡斯特羅（Raúl Castro，勞爾·卡斯楚）。華盛頓與哈瓦那的關係急劇惡化。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2c68%2Flive%2F891c5390-f8da-11f1-8709-8773894d26e4.jpg.webp&q=75" alt="2026年12月14日，各國領導人在佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫球度假村出席G20領導人峰會期間合影。"></div><p align="center"><em>2026年12月14日，各國領導人在佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫球度假村出席G20領導人峰會期間合影。</em></p>
-
 專家表示，目前華盛頓很可能繼續向哈瓦那施加經濟和政治壓力。
 
 但古巴能否承受這些壓力，以及美國直接軍事干預的可能性是否已被完全排除？
@@ -380,7 +372,7 @@ Kao Data 的另一名客戶則使用矽谷企業 Cerebras 的芯片，協助其�
 
 然而，與伊朗戰爭一樣，這種「危險」可能涉及多方面：進一步鎮壓異見、地區局勢不穩，以及難民危機。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/f21a/live/c63fd2b0-5f06-11f1-8ee8-93355b528274.jpg.webp?w=1200&ssl=1&quality=75" alt="古巴士兵站在防空導彈旁。"></div><p align="center"><em>古巴士兵站在防空導彈旁。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ff21a%2Flive%2Fc63fd2b0-5f06-11f1-8ee8-93355b528274.jpg.webp&q=75" alt="古巴士兵站在防空導彈旁。"></div><p align="center"><em>古巴士兵站在防空導彈旁。</em></p>
 
 圖像加註文字， 專家表示，自前蘇聯停止提供支持以來，古巴的常規軍事能力已大幅下降。
 
@@ -408,7 +400,7 @@ Kao Data 的另一名客戶則使用矽谷企業 Cerebras 的芯片，協助其�
 
 「絕對的權力是他們唯一的理據和首要目標，（領導人）願意一直拖延，直到特朗普卸任、新政府上台。」
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/49d8/live/1c663040-5f1f-11f1-a8ca-4fcb3c649cfe.jpg.webp?w=1200&ssl=1&quality=75" alt="2017年一場閱兵儀式上，身穿綠色軍服的古巴士兵手持步槍。"></div><p align="center"><em>2017年一場閱兵儀式上，身穿綠色軍服的古巴士兵手持步槍。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F49d8%2Flive%2F1c663040-5f1f-11f1-a8ca-4fcb3c649cfe.jpg.webp&q=75" alt="2017年一場閱兵儀式上，身穿綠色軍服的古巴士兵手持步槍。"></div><p align="center"><em>2017年一場閱兵儀式上，身穿綠色軍服的古巴士兵手持步槍。</em></p>
 
 圖像加註文字， 古巴軍隊稱為「革命武裝力量」，現役軍人約有5萬人，另有數萬名後備軍人。
 
@@ -440,7 +432,7 @@ Kao Data 的另一名客戶則使用矽谷企業 Cerebras 的芯片，協助其�
 
 亞菲表示，伊朗戰爭展示，軍事優勢並不能夠保證「輕易而迅速地取勝」，而古巴「不會投降」。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/fa4c/live/8a7b9140-5f12-11f1-b047-217c8e47e828.jpg.webp?w=1200&ssl=1&quality=75" alt="身穿軍服的古巴總統米格爾·迪亞斯-卡內爾站在講台上發表演說，左手拿着一面小型古巴國旗。"></div><p align="center"><em>身穿軍服的古巴總統米格爾·迪亞斯-卡內爾站在講台上發表演說，左手拿着一面小型古巴國旗。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ffa4c%2Flive%2F8a7b9140-5f12-11f1-b047-217c8e47e828.jpg.webp&q=75" alt="身穿軍服的古巴總統米格爾·迪亞斯-卡內爾站在講台上發表演說，左手拿着一面小型古巴國旗。"></div><p align="center"><em>身穿軍服的古巴總統米格爾·迪亞斯-卡內爾站在講台上發表演說，左手拿着一面小型古巴國旗。</em></p>
 
 圖像加註文字， 古巴總統米格爾·迪亞斯-卡內爾警告，美國若發動攻擊，可能引發一場「血腥屠殺」。
 
@@ -470,7 +462,7 @@ Kao Data 的另一名客戶則使用矽谷企業 Cerebras 的芯片，協助其�
 
 《泰晤士報》詳細披露了披露了英國駐美大使向首相貝安德提交的一份備忘錄。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/dc7d/live/98d9c9f0-f8cd-11f1-9c22-6372077a69e0.jpg.webp?w=1200&ssl=1&quality=75" alt="特朗普國家多拉爾邁阿密高爾夫俱樂部內，特朗普（左）與貝安德（右）在G20領導人會議席間交談（15/12/2026）"></div><p align="center"><em>特朗普國家多拉爾邁阿密高爾夫俱樂部內，特朗普（左）與貝安德（右）在G20領導人會議席間交談（15/12/2026）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fdc7d%2Flive%2F98d9c9f0-f8cd-11f1-9c22-6372077a69e0.jpg.webp&q=75" alt="特朗普國家多拉爾邁阿密高爾夫俱樂部內，特朗普（左）與貝安德（右）在G20領導人會議席間交談（15/12/2026）"></div><p align="center"><em>特朗普國家多拉爾邁阿密高爾夫俱樂部內，特朗普（左）與貝安德（右）在G20領導人會議席間交談（15/12/2026）</em></p>
 
 英國駐美國大使撰寫的一份備忘錄遭外洩後，當局展開調查。備忘錄指出，特朗普（Donald Trump；川普）與普京（Vladimir Putin）的「友誼」正阻礙結束烏克蘭戰爭的進展。
 
@@ -488,8 +480,6 @@ Kao Data 的另一名客戶則使用矽谷企業 Cerebras 的芯片，協助其�
 
 談到特朗普所屬政黨在上個月中期選舉表現不佳後，特朗普的心情如何，據報導，特納爵士表示，總統「感到意外，但並沒有受到太大打擊」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2c68%2Flive%2F891c5390-f8da-11f1-8709-8773894d26e4.jpg.webp&q=75" alt="2026年12月14日，各國領導人在佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫球度假村出席G20領導人峰會期間合影。"></div><p align="center"><em>2026年12月14日，各國領導人在佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫球度假村出席G20領導人峰會期間合影。</em></p>
-
 他補充說：「任命斯蒂芬·米勒（Stephen Miller）出任白宮幕僚長，反映出一個緊密的核心團隊將會加倍堅持原有立場，而不是退讓。
 
 「用『憤怒的小鳥』而非『跛腳鴨』來形容他，更為貼切。」
@@ -502,7 +492,7 @@ Kao Data 的另一名客戶則使用矽谷企業 Cerebras 的芯片，協助其�
 
 他表示，特朗普與貝安德的關係「非常好」，而美國和英國是「最親密的盟友」。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/88db/live/63746ee0-f8b5-11f1-906a-7134ca70d12f.png.webp?w=1200&ssl=1&quality=75" alt="美國國會山莊一場活動上，英國駐美國大使克里斯蒂安·特納爵士站在英美兩國國旗前（10/12/2026）"></div><p align="center"><em>美國國會山莊一場活動上，英國駐美國大使克里斯蒂安·特納爵士站在英美兩國國旗前（10/12/2026）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F88db%2Flive%2F63746ee0-f8b5-11f1-906a-7134ca70d12f.png.webp&q=75" alt="美國國會山莊一場活動上，英國駐美國大使克里斯蒂安·特納爵士站在英美兩國國旗前（10/12/2026）"></div><p align="center"><em>美國國會山莊一場活動上，英國駐美國大使克里斯蒂安·特納爵士站在英美兩國國旗前（10/12/2026）</em></p>
 
 圖像加註文字， 特納爵士自2025年12起出任英國駐美大使。
 
@@ -556,8 +546,6 @@ Anthropic共同創辦人克拉克表示，人工智能界多名領軍人物長�
 
 競爭對手OpenAI的行政總裁薩姆·奧爾特曼（Sam Altman）也表示，他相信奇點已非常接近。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2c68%2Flive%2F891c5390-f8da-11f1-8709-8773894d26e4.jpg.webp&q=75" alt="2026年12月14日，各國領導人在佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫球度假村出席G20領導人峰會期間合影。"></div><p align="center"><em>2026年12月14日，各國領導人在佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫球度假村出席G20領導人峰會期間合影。</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Faf62%2Flive%2F00f4b580-f852-11f1-a177-cdd300155b36.jpg.webp&q=75" alt="特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前"></div><p align="center"><em>特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前</em></p>
 
 不過，也有人認為這些言論只是企業為旗下產品製造的營銷噱頭。
@@ -596,7 +584,7 @@ Anthropic及其競爭對手OpenAI也表示，反對全面實現遞迴自我改�
 
 這位美國總統在邁阿密舉行的二十國集團（G20）峰會上，反駁了歐洲領導人對俄羅斯總統弗拉基米爾·普京的批評。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0pt9vk2.jpg.webp?w=1200&ssl=1&quality=75" alt="音頻加註文字， 觀看片段：特朗普稱結束烏克蘭戰爭「一個巴掌拍不響」（英語影片）"></div><p align="center"><em>音頻加註文字， 觀看片段：特朗普稱結束烏克蘭戰爭「一個巴掌拍不響」（英語影片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pt9vk2.jpg.webp&q=75" alt="音頻加註文字， 觀看片段：特朗普稱結束烏克蘭戰爭「一個巴掌拍不響」（英語影片）"></div><p align="center"><em>音頻加註文字， 觀看片段：特朗普稱結束烏克蘭戰爭「一個巴掌拍不響」（英語影片）</em></p>
 
 美國總統唐納德·特朗普（Donald Trump；川普）表示，結束烏克蘭戰爭「一個巴掌拍不響」，以此反駁二十國集團（G20）峰會上針對俄羅斯總統弗拉基米爾·普京（Vladimir Putin）的批評。
 
@@ -614,17 +602,15 @@ Anthropic及其競爭對手OpenAI也表示，反對全面實現遞迴自我改�
 
 這位烏克蘭總統曾表達前往邁阿密的意願，但並未獲邀出席峰會。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2c68%2Flive%2F891c5390-f8da-11f1-8709-8773894d26e4.jpg.webp&q=75" alt="2026年12月14日，各國領導人在佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫球度假村出席G20領導人峰會期間合影。"></div><p align="center"><em>2026年12月14日，各國領導人在佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫球度假村出席G20領導人峰會期間合影。</em></p>
-
 烏克蘭並非G20成員國，然而此次活動仍有十多個其他非成員國派代表出席。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/23b8/live/6c0139c0-f839-11f1-9b27-a536e19b45b0.jpg.webp?w=1200&ssl=1&quality=75" alt="2026年12月14日，各國領導人及其配偶在佛羅里達州棕櫚灘海湖莊園舉行的二十國集團（G20）領導人晚宴上拍攝「全家福」合影。"></div><p align="center"><em>2026年12月14日，各國領導人及其配偶在佛羅里達州棕櫚灘海湖莊園舉行的二十國集團（G20）領導人晚宴上拍攝「全家福」合影。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F23b8%2Flive%2F6c0139c0-f839-11f1-9b27-a536e19b45b0.jpg.webp&q=75" alt="2026年12月14日，各國領導人及其配偶在佛羅里達州棕櫚灘海湖莊園舉行的二十國集團（G20）領導人晚宴上拍攝「全家福」合影。"></div><p align="center"><em>2026年12月14日，各國領導人及其配偶在佛羅里達州棕櫚灘海湖莊園舉行的二十國集團（G20）領導人晚宴上拍攝「全家福」合影。</em></p>
 
 圖像加註文字， 各國領導人及其配偶在海湖莊園舉行的晚宴上合影留念
 
 圖像來源， AFP via Getty Images
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/acee/live/17368ce0-f827-11f1-bbd8-0b4d8c18bdd2.jpg.webp?w=1200&ssl=1&quality=75" alt="各國領導人在佛羅里達州邁阿密多拉的特朗普國家多拉爾高爾夫球度假村舉行的二十國集團（G20）領導人峰會首場全體會議上，觀看螢幕上遙距發表講話的俄羅斯總統弗拉基米爾·普京。"></div><p align="center"><em>各國領導人在佛羅里達州邁阿密多拉的特朗普國家多拉爾高爾夫球度假村舉行的二十國集團（G20）領導人峰會首場全體會議上，觀看螢幕上遙距發表講話的俄羅斯總統弗拉基米爾·普京。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Facee%2Flive%2F17368ce0-f827-11f1-bbd8-0b4d8c18bdd2.jpg.webp&q=75" alt="各國領導人在佛羅里達州邁阿密多拉的特朗普國家多拉爾高爾夫球度假村舉行的二十國集團（G20）領導人峰會首場全體會議上，觀看螢幕上遙距發表講話的俄羅斯總統弗拉基米爾·普京。"></div><p align="center"><em>各國領導人在佛羅里達州邁阿密多拉的特朗普國家多拉爾高爾夫球度假村舉行的二十國集團（G20）領導人峰會首場全體會議上，觀看螢幕上遙距發表講話的俄羅斯總統弗拉基米爾·普京。</em></p>
 
 圖像加註文字， 當天早些時候，各國領導人出席了一場全體會議，俄羅斯總統弗拉基米爾·普京透過視像連線出席
 
@@ -646,13 +632,13 @@ Anthropic及其競爭對手OpenAI也表示，反對全面實現遞迴自我改�
 
 明顯缺席的是Nvidia（英偉達；輝達）的黃仁勳（Jensen Huang），他在特朗普施壓後重新擔任這家人工智能晶片製造商的行政總裁。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/997a/live/f242c640-f85f-11f1-9530-a1ac7bb3bb16.jpg.webp?w=1200&ssl=1&quality=75" alt="英國首相安迪·貝安德（Andy Burnham）身穿黑色西裝、白色襯衫並佩戴領結，其夫人瑪麗-弗朗斯·范希爾（Marie-France van Heel）身穿白色長禮服，兩人沿著紅地毯走過，身後是亮起燈飾的樹木。"></div><p align="center"><em>英國首相安迪·貝安德（Andy Burnham）身穿黑色西裝、白色襯衫並佩戴領結，其夫人瑪麗-弗朗斯·范希爾（Marie-France van Heel）身穿白色長禮服，兩人沿著紅地毯走過，身後是亮起燈飾的樹木。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F997a%2Flive%2Ff242c640-f85f-11f1-9530-a1ac7bb3bb16.jpg.webp&q=75" alt="英國首相安迪·貝安德（Andy Burnham）身穿黑色西裝、白色襯衫並佩戴領結，其夫人瑪麗-弗朗斯·范希爾（Marie-France van Heel）身穿白色長禮服，兩人沿著紅地毯走過，身後是亮起燈飾的樹木。"></div><p align="center"><em>英國首相安迪·貝安德（Andy Burnham）身穿黑色西裝、白色襯衫並佩戴領結，其夫人瑪麗-弗朗斯·范希爾（Marie-France van Heel）身穿白色長禮服，兩人沿著紅地毯走過，身後是亮起燈飾的樹木。</em></p>
 
 圖像加註文字， 安迪·貝安德（Andy Burnham）及其夫人瑪麗-弗朗斯·范希爾（Marie-France van Heel）亦出席了特朗普在棕櫚灘舉行的晚宴
 
 圖像來源， AFP via Getty Images
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/aa79/live/d0cccba0-f85f-11f1-9530-a1ac7bb3bb16.jpg.webp?w=1200&ssl=1&quality=75" alt="印度總理納倫德拉·莫迪身穿棕色外套與白色長衫，戴著眼鏡，留有白髮與鬍鬚。他沿著兩旁站滿士兵及亮起燈飾的樹木的紅地毯走過。"></div><p align="center"><em>印度總理納倫德拉·莫迪身穿棕色外套與白色長衫，戴著眼鏡，留有白髮與鬍鬚。他沿著兩旁站滿士兵及亮起燈飾的樹木的紅地毯走過。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Faa79%2Flive%2Fd0cccba0-f85f-11f1-9530-a1ac7bb3bb16.jpg.webp&q=75" alt="印度總理納倫德拉·莫迪身穿棕色外套與白色長衫，戴著眼鏡，留有白髮與鬍鬚。他沿著兩旁站滿士兵及亮起燈飾的樹木的紅地毯走過。"></div><p align="center"><em>印度總理納倫德拉·莫迪身穿棕色外套與白色長衫，戴著眼鏡，留有白髮與鬍鬚。他沿著兩旁站滿士兵及亮起燈飾的樹木的紅地毯走過。</em></p>
 
 圖像加註文字， 印度總理納倫德拉·莫迪（Narendra Modi）亦出席了週一在海湖莊園舉行的活動
 
@@ -694,7 +680,7 @@ Anthropic及其競爭對手OpenAI也表示，反對全面實現遞迴自我改�
 
 特斯拉表示，這項批准是有關技術朝着向英國推出邁出了「積極一步」，但倡議人士對其安全性提出疑慮。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/252a/live/9dd78ac0-f88a-11f1-8c6e-a14b8e065084.jpg.webp?w=1200&ssl=1&quality=75" alt="在歐洲的一條高速公路上，一名司機雙手放在膝上，而她的特斯拉正在行駛。"></div><p align="center"><em>在歐洲的一條高速公路上，一名司機雙手放在膝上，而她的特斯拉正在行駛。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F252a%2Flive%2F9dd78ac0-f88a-11f1-8c6e-a14b8e065084.jpg.webp&q=75" alt="在歐洲的一條高速公路上，一名司機雙手放在膝上，而她的特斯拉正在行駛。"></div><p align="center"><em>在歐洲的一條高速公路上，一名司機雙手放在膝上，而她的特斯拉正在行駛。</em></p>
 
 特斯拉（Tesla）備受爭議的輔助駕駛系統已獲歐盟各國政府批准，允許這項技術在全個歐盟範圍推出。
 
@@ -711,8 +697,6 @@ Anthropic及其競爭對手OpenAI也表示，反對全面實現遞迴自我改�
 早前，已有多國允許使用這套系統，包括荷蘭、比利時、克羅地亞、捷克、丹麥、愛沙尼亞、芬蘭、意大利、拉脫維亞、立陶宛、斯洛伐克和斯洛文尼亞。
 
 特斯拉對獲得批准表示歡迎，並指「目前尚未有進一步消息公布這套軟件何時會在英國推出，但我們認為這是朝着在英國推出邁出了積極的一步。」
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2c68%2Flive%2F891c5390-f8da-11f1-8709-8773894d26e4.jpg.webp&q=75" alt="2026年12月14日，各國領導人在佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫球度假村出席G20領導人峰會期間合影。"></div><p align="center"><em>2026年12月14日，各國領導人在佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫球度假村出席G20領導人峰會期間合影。</em></p>
 
 該公司表示，這套系統「允許客戶的車輛在司機主動監督、只需極少干預的情況下，幾乎可以駕駛到任何地方」。
 
@@ -748,7 +732,7 @@ Anthropic及其競爭對手OpenAI也表示，反對全面實現遞迴自我改�
 
 就在美中領導人進行今年第四次、也是最後一次會晤之際，雙邊關係面臨著幾項阻礙。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/922a/live/2d459570-f7f1-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="2026年9月23日，在馬里蘭州安德魯斯聯合基地舉行的歡迎儀式上，美國總統唐納·特朗普（右）向中國國家主席習近平（左）致意。"></div><p align="center"><em>2026年9月23日，在馬里蘭州安德魯斯聯合基地舉行的歡迎儀式上，美國總統唐納·特朗普（右）向中國國家主席習近平（左）致意。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F922a%2Flive%2F2d459570-f7f1-11f1-a177-cdd300155b36.jpg.webp&q=75" alt="2026年9月23日，在馬里蘭州安德魯斯聯合基地舉行的歡迎儀式上，美國總統唐納·特朗普（右）向中國國家主席習近平（左）致意。"></div><p align="center"><em>2026年9月23日，在馬里蘭州安德魯斯聯合基地舉行的歡迎儀式上，美國總統唐納·特朗普（右）向中國國家主席習近平（左）致意。</em></p>
 
 圖像加註文字， 美國總統特朗普與中國領導人習近平將在G20峰會上會晤。
 
@@ -767,8 +751,6 @@ Anthropic及其競爭對手OpenAI也表示，反對全面實現遞迴自我改�
 此外，在英偉達（Nvidia；輝達）間諜醜聞後，美國國會兩黨要求對北京採取更強硬立場的壓力日益增加。有關先進美國晶片在出口限制下仍被走私至中國的指控，再次引發加強審查的呼聲。當局已宣布新規定。
 
 此外，雙方仍有一連串尚未解決的分歧，涉及關稅、關鍵礦產，以至台灣問題。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2c68%2Flive%2F891c5390-f8da-11f1-8709-8773894d26e4.jpg.webp&q=75" alt="2026年12月14日，各國領導人在佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫球度假村出席G20領導人峰會期間合影。"></div><p align="center"><em>2026年12月14日，各國領導人在佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫球度假村出席G20領導人峰會期間合影。</em></p>
 
 兩名領導人或許已找到融洽相處的方式，但兩國之間的關係卻是另一回事。
 
@@ -796,7 +778,7 @@ Anthropic及其競爭對手OpenAI也表示，反對全面實現遞迴自我改�
 
 觀察人士普遍認為，協議很可能獲得延長，因為一旦協議到期而未能續簽，雙方都將蒙受重大損失。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0750/live/7d674660-f784-11f1-8197-0b357cdfa943.jpg.webp?w=1200&ssl=1&quality=75" alt="2026 年11月18日，美國總統唐納·特朗普抵達中國深圳寶安國際機場，中國國家主席習近平在場迎接。"></div><p align="center"><em>2026 年11月18日，美國總統唐納·特朗普抵達中國深圳寶安國際機場，中國國家主席習近平在場迎接。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0750%2Flive%2F7d674660-f784-11f1-8197-0b357cdfa943.jpg.webp&q=75" alt="2026 年11月18日，美國總統唐納·特朗普抵達中國深圳寶安國際機場，中國國家主席習近平在場迎接。"></div><p align="center"><em>2026 年11月18日，美國總統唐納·特朗普抵達中國深圳寶安國際機場，中國國家主席習近平在場迎接。</em></p>
 
 圖像加註文字， 習近平在深圳迎接抵達出席 APEC 峰會的特朗普；該峰會於 11 月舉行。
 
@@ -826,7 +808,7 @@ Anthropic及其競爭對手OpenAI也表示，反對全面實現遞迴自我改�
 
 特朗普的繼任者可能較不願意直接與習近平接觸，也可能選擇聚焦於特朗普執政期間被擱置的更棘手問題，例如台灣的前途。台灣是一個實行自治、與美國結盟的島嶼，北京長期以來聲稱對其擁主權。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c0fb/live/6596a9c0-f790-11f1-a11e-7d1d67700488.jpg.webp?w=1200&ssl=1&quality=75" alt="2026年12月13日，在佛羅里達州邁阿密，當地華人華僑在路邊揮舞中國與美國國旗，歡迎中國國家主席習近平。"></div><p align="center"><em>2026年12月13日，在佛羅里達州邁阿密，當地華人華僑在路邊揮舞中國與美國國旗，歡迎中國國家主席習近平。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc0fb%2Flive%2F6596a9c0-f790-11f1-a11e-7d1d67700488.jpg.webp&q=75" alt="2026年12月13日，在佛羅里達州邁阿密，當地華人華僑在路邊揮舞中國與美國國旗，歡迎中國國家主席習近平。"></div><p align="center"><em>2026年12月13日，在佛羅里達州邁阿密，當地華人華僑在路邊揮舞中國與美國國旗，歡迎中國國家主席習近平。</em></p>
 
 圖像加註文字， 當地華人揮舞中國與美國國旗，歡迎習近平抵達邁阿密。
 
@@ -854,7 +836,7 @@ Anthropic及其競爭對手OpenAI也表示，反對全面實現遞迴自我改�
 
 17歲的奈扎亞·加迪斯特（Naizaya Gaddist）將以成年人身份在刑事法庭受審，另外兩名分別13歲和15歲的疑犯則會在家事法庭面對控罪。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/7534/live/c2bdb2b0-f7d6-11f1-81eb-0b0948ae7bf8.jpg.webp?w=1200&ssl=1&quality=75" alt="人們在紐約為梁傑財遊行"></div><p align="center"><em>人們在紐約為梁傑財遊行</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F7534%2Flive%2Fc2bdb2b0-f7d6-11f1-81eb-0b0948ae7bf8.jpg.webp&q=75" alt="人們在紐約為梁傑財遊行"></div><p align="center"><em>人們在紐約為梁傑財遊行</em></p>
 
 圖像加註文字， 在一宗致死事件發生後，許多紐約人為梁傑財舉行遊行。
 
@@ -873,8 +855,6 @@ Anthropic及其競爭對手OpenAI也表示，反對全面實現遞迴自我改�
 42歲的中國移民梁傑財（家人暱稱他為Jacky）於11月25日從一家粵菜餐廳下班回家途中，在布魯克林一列地鐵車廂內，被兩名男孩及一名女孩接近。
 
 據稱，兩名男孩其後追趕梁傑財至地鐵月台，控方指他們在月台上毆打梁傑財。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2c68%2Flive%2F891c5390-f8da-11f1-8709-8773894d26e4.jpg.webp&q=75" alt="2026年12月14日，各國領導人在佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫球度假村出席G20領導人峰會期間合影。"></div><p align="center"><em>2026年12月14日，各國領導人在佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫球度假村出席G20領導人峰會期間合影。</em></p>
 
 控方表示，17歲少年將梁傑財擊倒在地，並拳打其頭部；較年幼的男孩則涉嫌「用全身的力量」跳到他的頸部。
 
@@ -896,7 +876,7 @@ Anthropic及其競爭對手OpenAI也表示，反對全面實現遞迴自我改�
 
 他說，梁傑財「失去了生命，而這一點不能就這樣一筆勾銷」。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0pt7n98.jpg.webp?w=1200&ssl=1&quality=75" alt="音頻加註文字， 影片：17歲少年否認謀殺梁傑財，紐約巿長曼達尼回應事件（英語影片）"></div><p align="center"><em>音頻加註文字， 影片：17歲少年否認謀殺梁傑財，紐約巿長曼達尼回應事件（英語影片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pt7n98.jpg.webp&q=75" alt="音頻加註文字， 影片：17歲少年否認謀殺梁傑財，紐約巿長曼達尼回應事件（英語影片）"></div><p align="center"><em>音頻加註文字， 影片：17歲少年否認謀殺梁傑財，紐約巿長曼達尼回應事件（英語影片）</em></p>
 
 控方表示，醫生曾嘗試切除梁傑財的部分頭骨，以挽救他的生命。他最終於12月4日因腦部受傷不治。
 
@@ -942,7 +922,7 @@ Anthropic及其競爭對手OpenAI也表示，反對全面實現遞迴自我改�
 
 英國首相與中國領導人的首次會面似乎表明，英國已準備好與北京建立更加可預測的關係。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/50b5/live/094cf7e0-f84f-11f1-ae46-4134ff9a5fd1.jpg.webp?w=1200&ssl=1&quality=75" alt="貝安德和習近平分坐於桌子兩側，身穿西裝的工作人員和同事們也坐在旁邊。"></div><p align="center"><em>貝安德和習近平分坐於桌子兩側，身穿西裝的工作人員和同事們也坐在旁邊。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F50b5%2Flive%2F094cf7e0-f84f-11f1-ae46-4134ff9a5fd1.jpg.webp&q=75" alt="貝安德和習近平分坐於桌子兩側，身穿西裝的工作人員和同事們也坐在旁邊。"></div><p align="center"><em>貝安德和習近平分坐於桌子兩側，身穿西裝的工作人員和同事們也坐在旁邊。</em></p>
 
 圖像加註文字， 貝安德在邁阿密舉行的G20峰會期間首次會見了習近平主席。
 
@@ -1020,7 +1000,7 @@ Anthropic及其競爭對手OpenAI也表示，反對全面實現遞迴自我改�
 
 女兒在校園遇害後，黃麗萍如今向涉案男生及其父母、校方人員和馬來西亞政府提出民事訴訟。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0pt3br8.jpg.webp?w=1200&ssl=1&quality=75" alt="音頻加註文字， 為何馬來西亞法院裁定殺害女學生的少年謀殺罪名不成立？（英文影片）"></div><p align="center"><em>音頻加註文字， 為何馬來西亞法院裁定殺害女學生的少年謀殺罪名不成立？（英文影片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pt3br8.jpg.webp&q=75" alt="音頻加註文字， 為何馬來西亞法院裁定殺害女學生的少年謀殺罪名不成立？（英文影片）"></div><p align="center"><em>音頻加註文字， 為何馬來西亞法院裁定殺害女學生的少年謀殺罪名不成立？（英文影片）</em></p>
 
 在馬來西亞首都吉隆坡郊區的新公寓裏，黃麗萍（Aapple Wong）細心地整理著女兒的房間。
 
@@ -1038,13 +1018,11 @@ Anthropic及其競爭對手OpenAI也表示，反對全面實現遞迴自我改�
 
 然而，黃麗萍決定更進一步。她已對18名被告提出民事訴訟，包括涉案男生、他的父母，以及馬來西亞政府。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2c68%2Flive%2F891c5390-f8da-11f1-8709-8773894d26e4.jpg.webp&q=75" alt="2026年12月14日，各國領導人在佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫球度假村出席G20領導人峰會期間合影。"></div><p align="center"><em>2026年12月14日，各國領導人在佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫球度假村出席G20領導人峰會期間合影。</em></p>
-
 黃麗萍想要答案：誰應該為芯嫙的死負責？事情何以發展至如此地步？
 
 在追尋答案的過程中，她提出的訴訟也帶出一系列更棘手的問題，涉及青少年精神健康、校園安全，以及父母未能履行對子女的照顧責任時，應承擔怎樣的法律責任。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c498/live/a4d58340-f795-11f1-b2e6-bd35a84ac6ac.png.webp?w=1200&ssl=1&quality=75" alt="黃麗萍與葉芯嫙乘船遊河時合照。"></div><p align="center"><em>黃麗萍與葉芯嫙乘船遊河時合照。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc498%2Flive%2Fa4d58340-f795-11f1-b2e6-bd35a84ac6ac.png.webp&q=75" alt="黃麗萍與葉芯嫙乘船遊河時合照。"></div><p align="center"><em>黃麗萍與葉芯嫙乘船遊河時合照。</em></p>
 
 圖像加註文字， 黃麗萍（左）與女兒葉芯嫙（右）。黃麗萍形容，涉案男生獲判無罪，令家人再次受到傷害。
 
@@ -1064,7 +1042,7 @@ Anthropic及其競爭對手OpenAI也表示，反對全面實現遞迴自我改�
 
 最終，在同一所學校就讀的男生哥哥協助制止了他，他隨後被扣押。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/ba7f/live/1cfec610-f796-11f1-b2e6-bd35a84ac6ac.png.webp?w=1200&ssl=1&quality=75" alt="一間臥室，床墊上鋪著粉紅色的Hello Kitty毛毯，擺放著毛絨玩具，書桌上放著芯嫙的照片。"></div><p align="center"><em>一間臥室，床墊上鋪著粉紅色的Hello Kitty毛毯，擺放著毛絨玩具，書桌上放著芯嫙的照片。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fba7f%2Flive%2F1cfec610-f796-11f1-b2e6-bd35a84ac6ac.png.webp&q=75" alt="一間臥室，床墊上鋪著粉紅色的Hello Kitty毛毯，擺放著毛絨玩具，書桌上放著芯嫙的照片。"></div><p align="center"><em>一間臥室，床墊上鋪著粉紅色的Hello Kitty毛毯，擺放著毛絨玩具，書桌上放著芯嫙的照片。</em></p>
 
 圖像加註文字， 芯嫙親自設計了自己的臥室。
 
@@ -1096,7 +1074,7 @@ Anthropic及其競爭對手OpenAI也表示，反對全面實現遞迴自我改�
 
 她哽咽著說：「然後就是人生沒有那個目標在那邊了。」
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/9e26/live/f14b55b0-f795-11f1-b2e6-bd35a84ac6ac.png.webp?w=1200&ssl=1&quality=75" alt="黃麗萍身穿黑色連衣裙，佩戴玉墜項鏈，望向鏡頭。"></div><p align="center"><em>黃麗萍身穿黑色連衣裙，佩戴玉墜項鏈，望向鏡頭。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F9e26%2Flive%2Ff14b55b0-f795-11f1-b2e6-bd35a84ac6ac.png.webp&q=75" alt="黃麗萍身穿黑色連衣裙，佩戴玉墜項鏈，望向鏡頭。"></div><p align="center"><em>黃麗萍身穿黑色連衣裙，佩戴玉墜項鏈，望向鏡頭。</em></p>
 
 圖像加註文字， 黃麗萍說，她希望能「為我女兒討回公道」。
 
@@ -1126,7 +1104,7 @@ Anthropic及其競爭對手OpenAI也表示，反對全面實現遞迴自我改�
 
 黃麗萍在訴訟中指控，男生的父母知道兒子接觸到「有害內容」，卻「沒有採取任何措施」處理問題，也沒有監察他的網上活動。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/06e9/live/a712c320-efc0-11f1-a716-1bf9cf1a0445.jpg.webp?w=1200&ssl=1&quality=75" alt="學校外觀，一條停泊著汽車的道路經過數幢三層高的校舍和棕櫚樹。"></div><p align="center"><em>學校外觀，一條停泊著汽車的道路經過數幢三層高的校舍和棕櫚樹。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F06e9%2Flive%2Fa712c320-efc0-11f1-a716-1bf9cf1a0445.jpg.webp&q=75" alt="學校外觀，一條停泊著汽車的道路經過數幢三層高的校舍和棕櫚樹。"></div><p align="center"><em>學校外觀，一條停泊著汽車的道路經過數幢三層高的校舍和棕櫚樹。</em></p>
 
 圖像加註文字， 芯嫙在就讀中學的洗手間內遇害。
 
@@ -1148,7 +1126,7 @@ Anthropic及其競爭對手OpenAI也表示，反對全面實現遞迴自我改�
 
 校方曾勒令男生停學一星期。他復課數天後，便殺害了芯嫙。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8222/live/6cde1760-f798-11f1-b408-ad166cb0a6eb.png.webp?w=1200&ssl=1&quality=75" alt="芯嫙戴著毛絨髮箍，對著鏡頭微笑。"></div><p align="center"><em>芯嫙戴著毛絨髮箍，對著鏡頭微笑。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8222%2Flive%2F6cde1760-f798-11f1-b408-ad166cb0a6eb.png.webp&q=75" alt="芯嫙戴著毛絨髮箍，對著鏡頭微笑。"></div><p align="center"><em>芯嫙戴著毛絨髮箍，對著鏡頭微笑。</em></p>
 
 圖像加註文字， 母親形容芯嫙是一個「很陽光的女孩」。
 
@@ -1174,7 +1152,7 @@ Anthropic及其競爭對手OpenAI也表示，反對全面實現遞迴自我改�
 
 被問及這名確診嚴重精神疾病的男生該如何承擔責任時，她只說：「這個是等法院他們去判斷。」
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/3d0c/live/a4268f80-f79e-11f1-b770-bfef53247cca.png.webp?w=1200&ssl=1&quality=75" alt="芯嫙書桌上私人物品的特寫，包括她的照片、潤唇膏、髮梳和一隻小猴子毛絨玩具。"></div><p align="center"><em>芯嫙書桌上私人物品的特寫，包括她的照片、潤唇膏、髮梳和一隻小猴子毛絨玩具。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F3d0c%2Flive%2Fa4268f80-f79e-11f1-b770-bfef53247cca.png.webp&q=75" alt="芯嫙書桌上私人物品的特寫，包括她的照片、潤唇膏、髮梳和一隻小猴子毛絨玩具。"></div><p align="center"><em>芯嫙書桌上私人物品的特寫，包括她的照片、潤唇膏、髮梳和一隻小猴子毛絨玩具。</em></p>
 
 圖像加註文字， 芯嫙的照片、潤唇膏和髮梳等私人物品，整齊地擺放在書桌上。
 
@@ -1220,7 +1198,7 @@ Anthropic及其競爭對手OpenAI也表示，反對全面實現遞迴自我改�
 
 這名傳奇慈善家的妻子將獲得1億美元，而他的三名子女每人將繼承2,000萬美元——這僅佔他估計財產總額的不到 1%。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d1bd/live/c2a01060-f809-11f1-906d-7944bd3fb881.jpg.webp?w=1200&ssl=1&quality=75" alt="2015年10月13日，沃倫·巴菲特於在華盛頓特區文華東方酒店舉行的《財富》最具影響力女性高峰會第二天上台發表講話。"></div><p align="center"><em>2015年10月13日，沃倫·巴菲特於在華盛頓特區文華東方酒店舉行的《財富》最具影響力女性高峰會第二天上台發表講話。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd1bd%2Flive%2Fc2a01060-f809-11f1-906d-7944bd3fb881.jpg.webp&q=75" alt="2015年10月13日，沃倫·巴菲特於在華盛頓特區文華東方酒店舉行的《財富》最具影響力女性高峰會第二天上台發表講話。"></div><p align="center"><em>2015年10月13日，沃倫·巴菲特於在華盛頓特區文華東方酒店舉行的《財富》最具影響力女性高峰會第二天上台發表講話。</em></p>
 
 億萬富翁投資者兼慈善家沃倫·巴菲特（Warren Buffett）在遺囑中向長期服務的員工留下數以百萬美元計的遺產，其中包括留給私人助理的300萬美元（230萬英鎊）。
 
@@ -1238,9 +1216,7 @@ Anthropic及其競爭對手OpenAI也表示，反對全面實現遞迴自我改�
 
 他的一名鄰居亦被列為受益人，將獲得10萬美元。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2c68%2Flive%2F891c5390-f8da-11f1-8709-8773894d26e4.jpg.webp&q=75" alt="2026年12月14日，各國領導人在佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫球度假村出席G20領導人峰會期間合影。"></div><p align="center"><em>2026年12月14日，各國領導人在佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫球度假村出席G20領導人峰會期間合影。</em></p>
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0pqylbd.jpg.webp?w=1200&ssl=1&quality=75" alt="音頻加註文字， 沃倫·巴菲特：非比尋常的億萬富翁（英語影片）"></div><p align="center"><em>音頻加註文字， 沃倫·巴菲特：非比尋常的億萬富翁（英語影片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pqylbd.jpg.webp&q=75" alt="音頻加註文字， 沃倫·巴菲特：非比尋常的億萬富翁（英語影片）"></div><p align="center"><em>音頻加註文字， 沃倫·巴菲特：非比尋常的億萬富翁（英語影片）</em></p>
 
 20年前，巴菲特承諾逐步將絕大部分財富捐作慈善用途。他後來表示，對這項決定「再滿意不過了」。
 
@@ -1390,8 +1366,6 @@ G20峰會在美國佛羅里達州拉開帷幕。美國總統特朗普與中國�
 
 布魯克林地方檢察官埃里克·岡薩雷斯（Eric Gonzalez）週一（12月7日）表示：「12歲兒童被指控謀殺他人極為罕見。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2c68%2Flive%2F891c5390-f8da-11f1-8709-8773894d26e4.jpg.webp&q=75" alt="2026年12月14日，各國領導人在佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫球度假村出席G20領導人峰會期間合影。"></div><p align="center"><em>2026年12月14日，各國領導人在佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫球度假村出席G20領導人峰會期間合影。</em></p>
-
 談及最高18個月刑期時，他補充說：「但我們需要檢視家庭法院的相關法律，看看這樣的追責機制是否足夠。」
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0ps8brs.jpg.webp&q=75" alt="音頻加註文字， 中國移民廚師梁傑財遇襲身亡案 表弟親述：「他的生活正開始變好」"></div><p align="center"><em>音頻加註文字， 中國移民廚師梁傑財遇襲身亡案 表弟親述：「他的生活正開始變好」</em></p>
@@ -1486,8 +1460,6 @@ G20峰會在美國佛羅里達州拉開帷幕。美國總統特朗普與中國�
 
 他指出，特朗普今年早些時候已曾親自接機，而此次G20屬於多邊峰會，並非正式的雙邊國事訪問，因此適用一般外交禮賓慣例。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2c68%2Flive%2F891c5390-f8da-11f1-8709-8773894d26e4.jpg.webp&q=75" alt="2026年12月14日，各國領導人在佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫球度假村出席G20領導人峰會期間合影。"></div><p align="center"><em>2026年12月14日，各國領導人在佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫球度假村出席G20領導人峰會期間合影。</em></p>
-
 「這類安排不一定意味著刻意冷落對方，或降低外交接待規格。」他說。
 
 新加坡國立大學政治學副教授莊嘉穎也認為，接機與否雖然具有象徵意義，但不應將其等同於實際外交成果。
@@ -1567,8 +1539,6 @@ G20峰會在美國佛羅里達州拉開帷幕。美國總統特朗普與中國�
 自特朗普於2025年重返白宮以來，主要科技公司的老闆似乎成為美國總統身邊的常客。
 
 在11月的美國期中選舉中，民主黨在眾議院與參議院都取得壓倒性勝利。這場勝利部分源於選民的不滿，包括對數據中心、大型科技公司權力、人工智慧威脅，以及那些在某些選民眼中似乎不受約束地掌控整個科技產業的億萬富翁。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2c68%2Flive%2F891c5390-f8da-11f1-8709-8773894d26e4.jpg.webp&q=75" alt="2026年12月14日，各國領導人在佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫球度假村出席G20領導人峰會期間合影。"></div><p align="center"><em>2026年12月14日，各國領導人在佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫球度假村出席G20領導人峰會期間合影。</em></p>
 
 如今，當民主黨將於明年1月掌控美國政府立法部門時，這些科技公司預計將面臨嚴格審查。
 
@@ -1722,8 +1692,6 @@ G20峰會在美國佛羅里達州拉開帷幕。美國總統特朗普與中國�
 
 不過，巴爾姆說：「一項太空服務中斷，可能會對地面上多個不同領域造成連鎖影響。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2c68%2Flive%2F891c5390-f8da-11f1-8709-8773894d26e4.jpg.webp&q=75" alt="2026年12月14日，各國領導人在佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫球度假村出席G20領導人峰會期間合影。"></div><p align="center"><em>2026年12月14日，各國領導人在佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫球度假村出席G20領導人峰會期間合影。</em></p>
-
 巴爾姆向BBC表示，在1998年，「銀河四號（Galaxy IV）衛星的機載控制系統發生故障，導致美國約80%至90%的傳呼機無法運作，數百萬人受到影響，包括醫生和緊急聯絡人員。」
 
 「事故亦中斷了電台和電視訊號傳輸，並影響依賴電子通訊的企業。」
@@ -1842,8 +1810,6 @@ G20峰會在美國佛羅里達州拉開帷幕。美國總統特朗普與中國�
 
 今年9月，美國首次公開承認曾測試太空武器。美國空軍部長（Secretary of the Air Force）特洛伊·梅因克（Troy Meink）當時表示，這種「軌道武器」（on-orbit weapon）是保護美軍部隊免受敵對行動威脅所必需的。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2c68%2Flive%2F891c5390-f8da-11f1-8709-8773894d26e4.jpg.webp&q=75" alt="2026年12月14日，各國領導人在佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫球度假村出席G20領導人峰會期間合影。"></div><p align="center"><em>2026年12月14日，各國領導人在佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫球度假村出席G20領導人峰會期間合影。</em></p>
-
 中國當時回應稱，應警惕在太空展開「軍備競賽」。
 
 特朗普政府表示，太空能力以及攔截飛彈，都是其規劃中的「金穹」（Golden Dome）防禦系統的重要組成部分，旨在保護美國免受空中威脅。
@@ -1891,8 +1857,6 @@ G20峰會在美國佛羅里達州拉開帷幕。美國總統特朗普與中國�
 圖像加註文字， 特朗普在1985年買下了位於棕櫚灘的海湖莊園。
 
 美國總統與佛羅里達州的關係可追溯至四十多年前。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2c68%2Flive%2F891c5390-f8da-11f1-8709-8773894d26e4.jpg.webp&q=75" alt="2026年12月14日，各國領導人在佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫球度假村出席G20領導人峰會期間合影。"></div><p align="center"><em>2026年12月14日，各國領導人在佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫球度假村出席G20領導人峰會期間合影。</em></p>
 
 1985年，特朗普買下位於棕櫚灘島的豪華豪宅馬阿拉歌，距離多拉爾約一小時車程。「佛羅里達對特朗普一直很重要。但最初，他的焦點在馬阿拉歌，自第一任期以來，他就把它當作『冬季白宮』。」《邁阿密先驅報》記者克萊爾·赫德爾斯（Claire Heddles）今年3月告訴BBC西語部。
 
@@ -2011,8 +1975,6 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 然而，他們走進的是一個灰色地帶：有些中介聲稱可以利用人脈關係，幫求職者進入國有企業（國企），並以此收取費用。事實上，如果中介確向國企支付費用以換取職位，這屬於違法行為。但對家長來說，這類服務看起來就像是花錢託人打通門路。小曬也以為自己找到了一條「捷徑」。在中國競爭激烈的就業市場中，求助人脈、花錢打通門路，是不少求職者和家庭會考慮的途徑。
 
 中國就業市場低迷，求職競爭異常激烈。有些招募中介聲稱可以利用人脈關係，並幫求職者打通就業門路。對家長來說，這看起來就像是花錢託人辦事。小曬也以為自己找到了一條「捷徑」。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2c68%2Flive%2F891c5390-f8da-11f1-8709-8773894d26e4.jpg.webp&q=75" alt="2026年12月14日，各國領導人在佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫球度假村出席G20領導人峰會期間合影。"></div><p align="center"><em>2026年12月14日，各國領導人在佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫球度假村出席G20領導人峰會期間合影。</em></p>
 
 經過一年的調查，BBC發現，小曬的經歷並非個別例子。數千名畢業生在類似的招募過程中蒙受了上億元的損失。
 
@@ -2208,8 +2170,6 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 
 穆迪評級副總裁李秀軍、高級副總裁阿努什卡·沙阿（Anushka Shah）向BBC中文表示，北京在2026年水平之上加大財政擴張的意願較為有限，而化解地方政府債務風險、確保融資平台按時退出並優化完善相關金融支持政策的決心依然不變。隨著通過債務置換化解地方政府債務的工作接近完成，更多資源有望投向投資、民營經濟以及社會保障等重點領域。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2c68%2Flive%2F891c5390-f8da-11f1-8709-8773894d26e4.jpg.webp&q=75" alt="2026年12月14日，各國領導人在佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫球度假村出席G20領導人峰會期間合影。"></div><p align="center"><em>2026年12月14日，各國領導人在佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫球度假村出席G20領導人峰會期間合影。</em></p>
-
 人工智能正日益成為一個跨領域政策議題，同時牽動產業競爭力、就業和安全治理三條線。AI在今年通稿中三度出現：「人工智能+」行動、AI對就業的影響，以及AI治理和風險防範處置體系。相比之下，2025年通稿出現過兩次，2024年一次。
 
 通稿還提出「做好超強厄爾尼諾（El Niño；聖嬰現象）應對」和「做好農資保供穩價」，顯示北京對氣候和供給風險的關注正在上升。
@@ -2301,8 +2261,6 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 圖像加註文字， 圖為大衛羅蘭出席2018年尤金妮公主的婚禮
 
 電郵也顯示，2019年9月，宮方將指控轉交給當時的盧森堡總理澤維爾·貝特爾（Xavier Bettel），而羅蘭父子的私人銀行哈維蘭銀行（Banque Havilland）總部設於該國。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2c68%2Flive%2F891c5390-f8da-11f1-8709-8773894d26e4.jpg.webp&q=75" alt="2026年12月14日，各國領導人在佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫球度假村出席G20領導人峰會期間合影。"></div><p align="center"><em>2026年12月14日，各國領導人在佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫球度假村出席G20領導人峰會期間合影。</em></p>
 
 貝特爾向BBC確認收到宮方警告。他表示已轉交盧森堡銀行監管機構CSSF，該機構寫信給原始舉報人要求查看證據。
 
@@ -2418,8 +2376,6 @@ Muse今年9月在美國率先推出，隨後10月底在英國推出，歐盟27�
 
 台灣和香港在12月10日開放使用。而中國大陸、澳門仍未開放使用。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2c68%2Flive%2F891c5390-f8da-11f1-8709-8773894d26e4.jpg.webp&q=75" alt="2026年12月14日，各國領導人在佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫球度假村出席G20領導人峰會期間合影。"></div><p align="center"><em>2026年12月14日，各國領導人在佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫球度假村出席G20領導人峰會期間合影。</em></p>
-
 香港資訊科技商會榮譽會長方保僑向BBC中文表示，人工智能代理可以理解為「一位能夠代辦事情的數碼助手」，它與一般聊天機械人不同，不只回答問題或提供建議，更能在取得用戶同意後理解目標、拆解步驟、調用不同工具，並代為完成任務。
 
 「例如用戶只需說出想預訂餐廳、整理電郵或規劃行程，它便會在背後查資料、比較選擇、跟進進度，並在關鍵步驟向用戶確認。這種由『問答』走向『辦事』的轉變，正是AI變得更實用的重要一步。」
@@ -2519,8 +2475,6 @@ Muse並非首款人工智能代理，去年11月俗稱「龍蝦」的人工智�
 8月中旬，他到寧夏夜市拜票，有支持者自製以「洋流」為名的應援海報，這後來被轉化成競選主軸，支持者則以「小水滴」自稱。
 
 在激烈的台北選戰中，沈伯洋最終以66萬票、45.69%得票率，敗給蔣萬安的78萬票、53.72%得票率。不過，這已是民進黨自1998年陳水扁競逐連任失利以來，在台北市長選舉中的最佳成績。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2c68%2Flive%2F891c5390-f8da-11f1-8709-8773894d26e4.jpg.webp&q=75" alt="2026年12月14日，各國領導人在佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫球度假村出席G20領導人峰會期間合影。"></div><p align="center"><em>2026年12月14日，各國領導人在佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫球度假村出席G20領導人峰會期間合影。</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pqhx4z.jpg.webp&q=75" alt="音頻加註文字， 觀看：台灣「九合一」選後民情與分析：藍綠陣營如何盤點得失？"></div><p align="center"><em>音頻加註文字， 觀看：台灣「九合一」選後民情與分析：藍綠陣營如何盤點得失？</em></p>
 
@@ -2688,8 +2642,6 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 「非洲年輕人正在全球尋找機會，而中國顯然已成為他們優先考慮的目的地之一。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2c68%2Flive%2F891c5390-f8da-11f1-8709-8773894d26e4.jpg.webp&q=75" alt="2026年12月14日，各國領導人在佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫球度假村出席G20領導人峰會期間合影。"></div><p align="center"><em>2026年12月14日，各國領導人在佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫球度假村出席G20領導人峰會期間合影。</em></p>
-
 伊奇科維茨補充說：「對於希望與非洲建立長期關係的國家而言，能否在競爭中贏得這一代人的信任，成為他們實現抱負的地方，至關重要。」
 
 作為加強與非洲關係的一環，北京投入大量資源，推動教育交流和職業培訓，並為非洲學生提供獎學金。
@@ -2783,8 +2735,6 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 微短劇是專為手機觀看而製作、篇幅短小、節奏明快的肥皂劇式作品，近年在中國各地迅速走紅。據估計，中國有超過8.5億人觀看這類內容。
 
 中國政府一直支持微短劇產業的發展，視之為一個具有發展潛力的新興文化產業。但隨著這個產業迅速擴張，影響力日益增大，當局也越來越感到不安。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2c68%2Flive%2F891c5390-f8da-11f1-8709-8773894d26e4.jpg.webp&q=75" alt="2026年12月14日，各國領導人在佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫球度假村出席G20領導人峰會期間合影。"></div><p align="center"><em>2026年12月14日，各國領導人在佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫球度假村出席G20領導人峰會期間合影。</em></p>
 
 就在新規公布前幾個小時，中國官方媒體刊登了中國國家主席習近平有關互聯網治理的文章。
 
@@ -2881,8 +2831,6 @@ BBC在熱門短劇應用程式「紅果短劇」上簡單搜尋後發現，本�
 唐斯表示，這些煉油廠的利潤率微薄，採購策略非常靈活，總是在尋找價格最優惠的石油。
 
 路透社報道，2026年初，伊朗石油的售價一度較作為市場基準的布倫特原油每桶低10至11美元。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2c68%2Flive%2F891c5390-f8da-11f1-8709-8773894d26e4.jpg.webp&q=75" alt="2026年12月14日，各國領導人在佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫球度假村出席G20領導人峰會期間合影。"></div><p align="center"><em>2026年12月14日，各國領導人在佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫球度假村出席G20領導人峰會期間合影。</em></p>
 
 然而，這些貿易活動大多沒有反映在中國官方的海關數據中。根據船舶追蹤數據，伊朗石油經常在馬來西亞附近海域由一艘油輪轉運至另一艘油輪，抵達中國時則申報原產地為馬來西亞或印度尼西亞。
 
@@ -3018,8 +2966,6 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 「很多人這輩子從來沒去過餐廳，」一名2017年逃離朝鮮的女性告訴BBC。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2c68%2Flive%2F891c5390-f8da-11f1-8709-8773894d26e4.jpg.webp&q=75" alt="2026年12月14日，各國領導人在佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫球度假村出席G20領導人峰會期間合影。"></div><p align="center"><em>2026年12月14日，各國領導人在佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫球度假村出席G20領導人峰會期間合影。</em></p>
-
 「外出吃一餐的費用，幾乎等於全家一個月的米錢。這是一大筆錢，」這名要求匿名的女性說。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2e34%2Flive%2Fdbd17e40-e4b1-11f1-a1dc-9f4190df3aa7.jpg.webp&q=75" alt="餐廳燈光明亮，磚牆環繞，桌上擺放著烤肉架，食客們圍坐在餐桌旁。幾位大人和小孩坐在一起，有些人手裡拿著小小的朝鮮國旗。身著黑白制服的服務生端著餐盤穿梭在餐桌之間。"></div><p align="center"><em>餐廳燈光明亮，磚牆環繞，桌上擺放著烤肉架，食客們圍坐在餐桌旁。幾位大人和小孩坐在一起，有些人手裡拿著小小的朝鮮國旗。身著黑白制服的服務生端著餐盤穿梭在餐桌之間。</em></p>
@@ -3146,8 +3092,6 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 來自利物浦的內容創作者惠特尼·安斯科（Whitney Ainscough）最近在網上發文，表示過去三年一直向家人收取聖誕大餐費用，每名成人25英鎊、每名兒童15英鎊，引發討論。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2c68%2Flive%2F891c5390-f8da-11f1-8709-8773894d26e4.jpg.webp&q=75" alt="2026年12月14日，各國領導人在佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫球度假村出席G20領導人峰會期間合影。"></div><p align="center"><em>2026年12月14日，各國領導人在佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫球度假村出席G20領導人峰會期間合影。</em></p>
-
 這名33歲女子表示，收取的費用不僅涵蓋食物開支，還包括準備餐點所使用的電費。
 
 她向BBC表示：「沒有人投訴。我喜歡招待客人。他們都收到了邀請。如果他們願意付錢，那又有甚麼問題？」
@@ -3206,9 +3150,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 我的一些朋友過度執着於睡眠和運動的數據評分，甚至為了維持良好數據而不去酒吧。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2c68%2Flive%2F891c5390-f8da-11f1-8709-8773894d26e4.jpg.webp&q=75" alt="2026年12月14日，各國領導人在佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫球度假村出席G20領導人峰會期間合影。"></div><p align="center"><em>2026年12月14日，各國領導人在佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫球度假村出席G20領導人峰會期間合影。</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Faf62%2Flive%2F00f4b580-f852-11f1-a177-cdd300155b36.jpg.webp&q=75" alt="特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前"></div><p align="center"><em>特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F252a%2Flive%2F9dd78ac0-f88a-11f1-8c6e-a14b8e065084.jpg.webp&q=75" alt="在歐洲的一條高速公路上，一名司機雙手放在膝上，而她的特斯拉正在行駛。"></div><p align="center"><em>在歐洲的一條高速公路上，一名司機雙手放在膝上，而她的特斯拉正在行駛。</em></p>
 
 那麼，真的可以透過「生物駭客」技術讓自己「變年輕」嗎？我為自己訂下目標：在10星期內年輕10歲。
 
@@ -3368,8 +3310,6 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 吃甚麼也很重要。他說，酒精是一種毒素，會在體內引發發炎反應，而高脂肪、高糖分的加工食品同樣如此。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2c68%2Flive%2F891c5390-f8da-11f1-8709-8773894d26e4.jpg.webp&q=75" alt="2026年12月14日，各國領導人在佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫球度假村出席G20領導人峰會期間合影。"></div><p align="center"><em>2026年12月14日，各國領導人在佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫球度假村出席G20領導人峰會期間合影。</em></p>
-
 他說：「兩者疊加後會形成雙重打擊，引發更強烈的發炎反應，可能使腦霧、噁心和腸胃不適等症狀變得更嚴重。」
 
 斯科利表示，外出飲酒前較理想的餐點選擇是全麥意大利麵（意粉）。由於其纖維含量高、消化速度較慢，因此能減緩酒精的吸收。
@@ -3445,8 +3385,6 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 已有強力的證據顯示，重新定義人生事件可以有效地影響結果，就像我在我的作品《期望效應》（The Expectation Effect）一書中也探討過這一點。
 
 不妨參考有關探討人類對壓力態度的研究，「如果你將焦慮重新詮釋為興奮，你的表現會更好，你也會感到比較良好，」密西根大學研究員、即將就任耶魯大學心理學助理教授的米凱拉·羅德里格斯（Micaela Rodriguez）表示。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2c68%2Flive%2F891c5390-f8da-11f1-8709-8773894d26e4.jpg.webp&q=75" alt="2026年12月14日，各國領導人在佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫球度假村出席G20領導人峰會期間合影。"></div><p align="center"><em>2026年12月14日，各國領導人在佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫球度假村出席G20領導人峰會期間合影。</em></p>
 
 重新評估壓力甚至能影響我們的生理：如果我們將焦慮視為一種能量的徵兆，在經歷壓力事件後，心臟將會恢復得更快。
 
@@ -3543,8 +3481,6 @@ BBC運用可公開獲取的技術，成功繞過了旨在防止 AI 散佈有害�
 英國政府向BBC表示，英國針對爆裂物設有嚴格法規，並期望所有網路平台採取強力措施，防止其係統遭濫用以進行非法活動。
 
 英國首相貝安德（Andy Burnham）上週警告 ，AI 正處於一個可能造成「重大危害」的「臨界點」。他表示，當英國明年接任二十國集團（G20）輪值主席國時，將推動各國領袖針對新的安全防護措施達成共識。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2c68%2Flive%2F891c5390-f8da-11f1-8709-8773894d26e4.jpg.webp&q=75" alt="2026年12月14日，各國領導人在佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫球度假村出席G20領導人峰會期間合影。"></div><p align="center"><em>2026年12月14日，各國領導人在佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫球度假村出席G20領導人峰會期間合影。</em></p>
 
 首相指出，英國就業與退休金部（Department for Work and Pensions） 近期遭受的網路攻擊 ，極可能是利用 AI 工具所發動。因此，他希望能針對全球性的 AI 指導原則展開「新一輪的對話」。
 

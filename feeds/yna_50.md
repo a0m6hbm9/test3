@@ -102,7 +102,7 @@ zhanglili456@yna.co.kr
 
 *2026-12-16 16:56｜边龙珠*
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/11/04/PYH2026110409060001300_P4.jpg?w=800&ssl=1&quality=75" alt="资料图片：11月4日，在首尔火车站候车室，市民收看有关朝鲜发射导弹的新闻报道。 韩联社"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F04%2FPYH2026110409060001300_P4.jpg&q=75" alt="资料图片：11月4日，在首尔火车站候车室，市民收看有关朝鲜发射导弹的新闻报道。 韩联社"></div>
 
 资料图片：11月4日，在首尔火车站候车室，市民收看有关朝鲜发射导弹的新闻报道。 韩联社
 
@@ -140,21 +140,21 @@ lizhengyun@yna.co.kr
 
 韩联社首尔12月16日电 韩国国家遗产厅宫陵遗址本部16日表示，截至前一天，今年以来参观景福宫、德寿宫、昌德宫、昌庆宫四大宫殿，以及宗庙和朝鲜王陵的游客累计超过2000万人次。
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121610850001300_P4.jpg?w=800&ssl=1&quality=75" alt="12月16日，游客游览景福宫。 韩联社"></div><p align="center"><em>12月16日，游客游览景福宫。 韩联社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F16%2FPYH2026121610850001300_P4.jpg&q=75" alt="12月16日，游客游览景福宫。 韩联社"></div><p align="center"><em>12月16日，游客游览景福宫。 韩联社</em></p>
 
 这是古宫和王陵遗址开放以来，年度访客规模首次超过2000万。去年该规模为1781万人次，鉴于即将到来的寒假和圣诞季，访客人数有望继续增加，年度参观人数将进一步刷新纪录。国家遗产厅当天在景福宫举行纪念活动，向游客们赠送了融入韩国传统文化元素的笔、徽章、钥匙扣等礼品。
 
 随着韩国古宫持续受到游客追捧，关于合理调整门票价格的讨论有望提上日程。古宫和王陵的年度访客2023年、2024年和2025年分别为1437.79万人次、1578.01万人次和1781.48万人次，连年创新高，但门票价格已连续20多年原地踏步。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121610700001300_P4.jpg?w=800&ssl=1&quality=75" alt="12月16日，在景福宫，国家遗产厅举行活动，纪念今年访问古宫和王陵的游客突破2000万人次。图为国家遗产厅厅长许民（左二）与游客合影留念。 韩联社"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F16%2FPYH2026121610700001300_P4.jpg&q=75" alt="12月16日，在景福宫，国家遗产厅举行活动，纪念今年访问古宫和王陵的游客突破2000万人次。图为国家遗产厅厅长许民（左二）与游客合影留念。 韩联社"></div>
 
 12月16日，在景福宫，国家遗产厅举行活动，纪念今年访问古宫和王陵的游客突破2000万人次。图为国家遗产厅厅长许民（左二）与游客合影留念。 韩联社
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121610710001300_P4.jpg?w=800&ssl=1&quality=75" alt="12月16日，在景福宫，国家遗产厅举行活动，纪念今年访问古宫和王陵的游客突破2000万人次。图为国家遗产厅厅长许民与游客合影留念。 韩联社"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F16%2FPYH2026121610710001300_P4.jpg&q=75" alt="12月16日，在景福宫，国家遗产厅举行活动，纪念今年访问古宫和王陵的游客突破2000万人次。图为国家遗产厅厅长许民与游客合影留念。 韩联社"></div>
 
 12月16日，在景福宫，国家遗产厅举行活动，纪念今年访问古宫和王陵的游客突破2000万人次。图为国家遗产厅厅长许民与游客合影留念。 韩联社
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121610690001300_P4.jpg?w=800&ssl=1&quality=75" alt="12月16日，在景福宫，国家遗产厅举行活动，纪念今年访问古宫和王陵的游客突破2000万人次。图为国家遗产厅厅长许民（右）向游客赠送纪念品。 韩联社"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F16%2FPYH2026121610690001300_P4.jpg&q=75" alt="12月16日，在景福宫，国家遗产厅举行活动，纪念今年访问古宫和王陵的游客突破2000万人次。图为国家遗产厅厅长许民（右）向游客赠送纪念品。 韩联社"></div>
 
 12月16日，在景福宫，国家遗产厅举行活动，纪念今年访问古宫和王陵的游客突破2000万人次。图为国家遗产厅厅长许民（右）向游客赠送纪念品。 韩联社
 
@@ -174,7 +174,7 @@ zhanglili456@yna.co.kr
 
 国会未能在原定期限15日之前通过上述三人的听证报告。根据韩国《人事听证会法》，总统可要求国会在10天内再次提交报告。若国会逾期仍未提交，总统可直接任命相关人选。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/cms/2026/12/16/33/PCM20261216000033990_P4.jpg?w=800&ssl=1&quality=75" alt="左起依次是康锦实、任雄淳和洪翼杓。 韩联社"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2026%2F12%2F16%2F33%2FPCM20261216000033990_P4.jpg&q=75" alt="左起依次是康锦实、任雄淳和洪翼杓。 韩联社"></div>
 
 左起依次是康锦实、任雄淳和洪翼杓。 韩联社
 
@@ -280,7 +280,7 @@ KOSPI收盘报5039.69点，较前一交易日上升29.65点。
 
 韩联社迈阿密12月16日电 韩国国家安保室长魏圣洛15日在美国迈阿密举行记者会宣布，韩国总统李在明将于18日（韩国时间19日上午）在美国佛罗里达州海湖庄园同美国总统特朗普举行会谈。
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/09/23/PYH2026092310060088100_P4.jpg?w=800&ssl=1&quality=75" alt="资料图片：当地时间9月22日，在纽约，韩国总统李在明（左）同美国总统特朗普举行会谈。 韩联社/联合采访团（图片严禁转载复制）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F09%2F23%2FPYH2026092310060088100_P4.jpg&q=75" alt="资料图片：当地时间9月22日，在纽约，韩国总统李在明（左）同美国总统特朗普举行会谈。 韩联社/联合采访团（图片严禁转载复制）"></div>
 
 资料图片：当地时间9月22日，在纽约，韩国总统李在明（左）同美国总统特朗普举行会谈。 韩联社/联合采访团（图片严禁转载复制）
 
@@ -290,7 +290,7 @@ KOSPI收盘报5039.69点，较前一交易日上升29.65点。
 
 青瓦台高官表示，政府希望借此次会谈加快推进核动力潜艇建造、铀浓缩及乏燃料后处理权限等相关磋商，争取明年初重启工作层谈判。双方还可能谈及战时作战指挥权移交问题及朝美首脑会谈的可能性。
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/11/19/PYH2026111910300088100_P4.jpg?w=800&ssl=1&quality=75" alt="资料图片：当地时间11月19日，在深圳国际交流中心，韩国总统李在明（右）在亚太经合组织第三十三次领导人非正式会议合影环节与美国总统特朗普握手致意。 韩联社"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F19%2FPYH2026111910300088100_P4.jpg&q=75" alt="资料图片：当地时间11月19日，在深圳国际交流中心，韩国总统李在明（右）在亚太经合组织第三十三次领导人非正式会议合影环节与美国总统特朗普握手致意。 韩联社"></div>
 
 资料图片：当地时间11月19日，在深圳国际交流中心，韩国总统李在明（右）在亚太经合组织第三十三次领导人非正式会议合影环节与美国总统特朗普握手致意。 韩联社
 
@@ -312,7 +312,7 @@ lizhengyun@yna.co.kr
 
 据空军介绍，“双鹰”联演始于1991年，在韩美两国空军基地轮流举行。今年起，演习计划由每年8次减至4次，但单次参演兵力规模和战机出动架次均有所增加。由于应美方要求取消了第三次演习，今年实际共举行3次。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121603580001300_P4.jpg?w=800&ssl=1&quality=75" alt="韩军FA-50战机和美军F-16战机开展联合演练。 韩联社/空军供图（图片严禁转载复制）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F16%2FPYH2026121603580001300_P4.jpg&q=75" alt="韩军FA-50战机和美军F-16战机开展联合演练。 韩联社/空军供图（图片严禁转载复制）"></div>
 
 韩军FA-50战机和美军F-16战机开展联合演练。 韩联社/空军供图（图片严禁转载复制）
 
@@ -620,7 +620,7 @@ lizhengyun@yna.co.kr
 
 韩联社华盛顿12月13日电 美国总统特朗普在二十国集团（G20）领导人峰会前夕表示，他将与韩国总统李在明会面。双方是否会借此次峰会之机另举行双边首脑会谈备受关注。
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/09/23/PYH2026092310060088100_P4.jpg?w=800&ssl=1&quality=75" alt="资料图片：当地时间9月22日，在纽约，韩国总统李在明（左）同美国总统特朗普举行会谈。 韩联社/联合采访团（图片严禁转载复制）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F09%2F23%2FPYH2026092310060088100_P4.jpg&q=75" alt="资料图片：当地时间9月22日，在纽约，韩国总统李在明（左）同美国总统特朗普举行会谈。 韩联社/联合采访团（图片严禁转载复制）"></div>
 
 资料图片：当地时间9月22日，在纽约，韩国总统李在明（左）同美国总统特朗普举行会谈。 韩联社/联合采访团（图片严禁转载复制）
 
@@ -630,7 +630,7 @@ lizhengyun@yna.co.kr
 
 若韩美首脑会谈得以举行，预计韩国建造核动力潜艇、扩大韩美核能合作等后续磋商将成为主要议题。双方可能就战时作战指挥权移交等韩美同盟议题，以及朝核问题、朝美对话等韩半岛局势相关事宜交换意见。经贸方面，双方或将讨论韩国对美投资计划等双边贸易协议的落实情况。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/11/19/PYH2026111910300088100_P4.jpg?w=800&ssl=1&quality=75" alt="资料图片：当地时间11月19日，在深圳国际交流中心，韩国总统李在明（右）在亚太经合组织第三十三次领导人非正式会议合影环节与美国总统特朗普握手致意。 韩联社"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F19%2FPYH2026111910300088100_P4.jpg&q=75" alt="资料图片：当地时间11月19日，在深圳国际交流中心，韩国总统李在明（右）在亚太经合组织第三十三次领导人非正式会议合影环节与美国总统特朗普握手致意。 韩联社"></div>
 
 资料图片：当地时间11月19日，在深圳国际交流中心，韩国总统李在明（右）在亚太经合组织第三十三次领导人非正式会议合影环节与美国总统特朗普握手致意。 韩联社
 
@@ -750,7 +750,7 @@ lizhengyun@yna.co.kr
 
 当月失业人数60.7万人，同比减少5.4万人；失业率为2%，同比下降0.2个百分点。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/11/11/PYH2026111113540001300_P4.jpg?w=800&ssl=1&quality=75" alt="资料图片：首尔一所大学的招聘信息公告栏 韩联社"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F11%2FPYH2026111113540001300_P4.jpg&q=75" alt="资料图片：首尔一所大学的招聘信息公告栏 韩联社"></div>
 
 资料图片：首尔一所大学的招聘信息公告栏 韩联社
 

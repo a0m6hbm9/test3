@@ -1,3 +1,13 @@
+### Far-right British activist avoids jail for harassing journalists
+
+*2026-12-16 13:40*
+
+The anti-immigration activist known as Tommy Robinson, whose real name Stephen Yaxley-Lennon, was found guilty in October.
+
+標籤：Courts、Print Media、Journalism
+
+
+---
 ### NZ residents told to stock three days of essentials amid cyber threats
 
 *2026-12-16 12:08｜Annabel Bowles*
@@ -235,13 +245,3 @@ The annual listing showing how much members money superannuation funds outlay to
 A strong high pressure system this Christmas will control the weather across southern states, while a monsoon could arrive for the first time this wet season over the north.
 
 標籤：Weather Forecasts、Weather Phenomena、Christmas
-
-
----
-### Paedophile to be released under 'extremely strict' supervision
-
-*2026-12-16 06:13｜Tara Cassidy*
-
-Sterling Mervyn Free pleaded guilty in 2019, when he was 27, to multiple offences including taking a child for immoral purposes and indecent treatment of a child under 12.
-
-標籤：Courts、Sexual Offences

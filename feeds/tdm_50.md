@@ -164,7 +164,7 @@
 
 *2026-12-16 12:38｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/395fca2fc51e7e20be062f4a88b6153a.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F395fca2fc51e7e20be062f4a88b6153a.jpg&q=75"></div>
 
 (澳門電台消息) 國家主席習近平在邁阿密多拉爾莊園應邀出席美國總統特朗普舉行的晚宴，兩國元首就中美關係及共同關心的問題深入交換意見，達成重要共識。
 
@@ -220,7 +220,7 @@
 
 *2026-12-14 14:36｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/95c71bfb93f333d58f144f04458a8556.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F95c71bfb93f333d58f144f04458a8556.png&q=75"></div>
 
 係瞓唔好定情緒警號？打破標籤快求助！
 
@@ -232,11 +232,31 @@
 
 
 ---
+### 吳惠嫻提4點推深合區實現次階段建設目標
+
+*2026-12-16 21:14｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd83d5bb57e1d4bb112f37fcc9dc24d5a.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fef0cdbf57d841e1510979b24775e1170.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fcdca0d77b9aa616327c057559ea9a308.jpg&q=75"></div>
+
+(澳門電台消息) 珠海市政府、橫琴粵澳深合區執委會 2026年聯席會議在橫琴召開，交流珠琴澳跨境航空物流合作、珠琴人才協同發展合作等議題。澳門特區經濟財政司司長、深合區執委會主任吳惠嫻，珠海市委副書記、市長吳澤桐共同主持會議。
+
+吳惠嫻表示，雙方將推動深合區如期實現第 2階段建設目標，力促澳門經濟適度多元發展取得更加顯著成效。她提出 4方面工作重點，包括強化聯合招商和企業培育，推動三地產業規模做大做強；優化公共服務供給，共同推進廣珠(澳)高鐵鶴洲至橫琴段等重大基礎設施建設，推動教育、醫療等社保服務銜接和提質升級；強化規則銜接和機制對接，以及拓展對外開放與引才聚智空間。
+
+吳澤桐稱，要緊扣 “澳門+橫琴”新定位，全力支持深合區第 2階段建設，加快建設深合區對外通道，強化一體化招商，同心同向解決發展中的問題。以琴澳一體化推動粵港澳大灣區市場一體化，促進澳門經濟適度多元發展，更好服務“一國兩制”實踐行穩致遠。
+
+會上並舉行珠琴瓊八方社會信用體系建設戰略合作協議簽約儀式，以及 “一程多站”精品旅遊線路發布儀式，推動跨區域信用互聯互通和珠琴澳文旅合作。(李惠珊 黃翠婷)
+
+
+---
 ### 菲律賓中部發生海龜大規模死亡事件
 
 *2026-12-16 20:44｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/bb52dff2c64875b45a7fa0b905f39f00.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fbb52dff2c64875b45a7fa0b905f39f00.jpg&q=75"></div>
 
 (澳門電台消息) 菲律賓當地媒體報道，菲中部朗布隆省連日發現 159隻死亡海龜，包括玳瑁和綠海龜等珍稀海龜物種。
 
@@ -248,9 +268,9 @@
 
 *2026-12-16 20:41｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/2a4a6b5e8e0bc13226444e2bdb60986f.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F2a4a6b5e8e0bc13226444e2bdb60986f.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/2cff78d6f9207ec415f4e2e1bb2314cc.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F2cff78d6f9207ec415f4e2e1bb2314cc.jpg&q=75"></div>
 
 (澳門電台消息) 衛生局接獲內地通報 1例曾訪澳的登革熱確診病例，近日將在路氹美獅美高梅酒店、科大醫院附近一帶風險區域採取滅蚊措施。
 
@@ -262,11 +282,11 @@
 
 *2026-12-16 20:30｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/9a6f6cb39a08a976669d5a959e71ce73.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F9a6f6cb39a08a976669d5a959e71ce73.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/5b7feb433190e01c77ad95e7ced2fd31.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F5b7feb433190e01c77ad95e7ced2fd31.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/93138c24a0b4a13e75d91e9bc89295b5.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F93138c24a0b4a13e75d91e9bc89295b5.jpg&q=75"></div>
 
 (澳門電台專稿) 粵港澳大灣區主題系列電視劇《家在澳門》在央視開播。這部都市青春劇以澳門老街鄰里生活為底色，講述 4位澳門本土青年在大灣區融合發展浪潮中的追夢成長、雙向奔赴的青春故事。在澳門回歸祖國 27周年之際，將澳門本土創作成果與城市發展故事呈現國家級螢幕上。請點擊收聽鄭婉英報道。
 
@@ -276,9 +296,9 @@
 
 *2026-12-16 20:30｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/4b95661c4bc6deaea91cc213740c45d0.jpg?w=800&ssl=1&quality=35"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F4b95661c4bc6deaea91cc213740c45d0.jpg&q=40"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/4eb7aaf20f1bb7468389ef5f7e6e5be3.jpg?w=800&ssl=1&quality=30"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F4eb7aaf20f1bb7468389ef5f7e6e5be3.jpg&q=50"></div>
 
 (澳門電台消息) 為與居民及旅客歡度除夕，攜手迎接2027年來臨，“2026澳門除夕倒數演唱會”及“2026氹仔除夕倒數晚會”將於12月31日晚上分別在澳門西灣湖廣場及氹仔龍環葡韻舉行。屆時，內地及香港著名歌手、本澳歌手及樂隊，以及多個本澳藝團與居澳社群輪番獻藝，以精彩歌舞及舞台表演與居民共同迎接新一年的來臨。
 
@@ -302,23 +322,23 @@
 
 *2026-12-16 20:05｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/1cbe8a16afa3a59188963f06e3ede255.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1cbe8a16afa3a59188963f06e3ede255.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/69d1b011081632c73f798fb36346c5e9.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F69d1b011081632c73f798fb36346c5e9.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/9bbeff7200e937b7667c77a84b921654.jpg?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F9bbeff7200e937b7667c77a84b921654.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/1da034e0e9de235c1a8f45c3637c661a.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1da034e0e9de235c1a8f45c3637c661a.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/5e23de9de09e705dfc72d80f33eb0ab8.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F5e23de9de09e705dfc72d80f33eb0ab8.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/d9ec0210d0a29fd2228a253a5c79c2ef.jpg?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd9ec0210d0a29fd2228a253a5c79c2ef.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/0be4580f9ca3410230ba10b80f855293.jpg?w=800&ssl=1&quality=65"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F0be4580f9ca3410230ba10b80f855293.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b6c45ee9c7b56a757f72a569c0c99bf5.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb6c45ee9c7b56a757f72a569c0c99bf5.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/616e37e02034889526f23d2d5b772ec0.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F616e37e02034889526f23d2d5b772ec0.jpg&q=75"></div>
 
 (澳門電台消息) 鮑思高青年服務網絡舉行青年夥伴嘉許禮，今年 (2026年)逾 90個機構及個人獲嘉許，以表揚他們對青年成長的支持。
 
@@ -330,7 +350,7 @@
 
 *2026-12-16 19:40｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/cc0451f919e734c1678fe9bf3de3bd08.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fcc0451f919e734c1678fe9bf3de3bd08.jpg&q=75"></div>
 
 (澳門電台消息) 國家主席習近平就塞爾維亞軍工廠爆炸，造成重大傷亡，向塞爾維亞代總統丘皮奇致慰問電。
 
@@ -835,15 +855,3 @@
 受訪長者曾婆婆稱，不懂得線上掛號看醫生，擔心操作錯誤，希望加強支援；另一名長者蘇婆婆認為現時醫療政策關顧長者需要，但反映急診輪候時間仍較長，曾試過等至少 3小時，希望完善。
 
 這項調查是經濟民生聯盟從今年初 (2026年)展開，為期大半年，收回有效問卷 510份。副監事長陳智佳表示，調查顯示不少長者和照顧者面臨隱性心理問題，建議建立心理健康“早期識別、分層轉介、確認接收”機制，銜接既有團體、成人保健、衛生中心心理服務及心晴熱線；聯動社團強化智慧和跨境養老措施講解。(何霆軒 李芬艷)
-
-
----
-### 氣象局週五起全面轉用新版APP及網站
-
-*2026-12-16 15:27｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fc1fa07b51d4a6ed08c315dc065533291.jpg&q=75"></div>
-
-(澳門電台消息) 地球物理氣象局將於週五(18日)凌晨零時全面轉用新版官方APP和網站 (www.dsmg.gov.mo)。當局稱，新版本全面升級介面設計，並重整資訊架構，進一步提升服務包容性與便利性。
-
-氣象局表示，全新 APP及官方網站自 10月 16日上線以來運作順暢，新版網站增設全站搜尋功能及 GIS互動地圖，同時落實無障礙設計，兼容各類輔助瀏覽工具；新版“澳門天氣”APP則配備桌面小工具(Widgets) 與智能定位功能，提供基於所在位置的服務與產品，並設有具放大字體功能的簡易版本。新版網站及 APP均設有一鍵分享功能，方便市民把天氣資訊分享予親友，提升資訊流通效率。 (陳依琳 葉永貞)

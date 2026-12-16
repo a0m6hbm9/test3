@@ -12,7 +12,7 @@
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2023/09/28/istock-514727623.jpg?w=800&ssl=1&quality=75" alt="新元。（图：iStock）"></div><p align="center"><em>新元。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2023%2F09%2F28%2Fistock-514727623.jpg%3Fitok%3D4whlTwNr&q=75" alt="新元。（图：iStock）"></div><p align="center"><em>新元。（图：iStock）</em></p>
 
 新元兑人民币汇率跌至近四年来的低位，一度跌至1新元兑5.136人民币。至于兑美元汇率也跌到超过一年的低位，1新元兑大约0.768美元。
 
@@ -25,10 +25,6 @@
 另一方面，新元兑令吉的汇率，也从12月初的3.235令吉高位回落，目前徘徊在3.20令吉左右。
 
 《8视界新闻网》早前报道，新元兑令吉本月再次走高，一度创下逾一年来的新高。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
 
 標籤：新币、SGD、人民币、Renminbi、USD、美元、ringgit、马币
 
@@ -48,7 +44,7 @@
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1612jensen.jpeg?w=800&ssl=1&quality=75" alt="12月3日，黄仁勋在美国华盛顿国会山的迪克森参议院办公大楼，出席参议院银行、住房与城市事务委员会听证会后离开会场。（图：CNBC）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1612jensen.jpeg%3Fitok%3D2IfWAgo0&q=75" alt="12月3日，黄仁勋在美国华盛顿国会山的迪克森参议院办公大楼，出席参议院银行、住房与城市事务委员会听证会后离开会场。（图：CNBC）"></div>
 
 12月3日，黄仁勋在美国华盛顿国会山的迪克森参议院办公大楼，出席参议院银行、住房与城市事务委员会听证会后离开会场。（图：CNBC）
 
@@ -84,16 +80,6 @@
 
 希姆斯说，情报委员会的会议属于闭门执行会议，委员不得对外透露会议内容。他也表示，自己即将出任委员会主席，不会违反相关规定。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/2026-12-16t015129z_4_lynxnpembf01u_rtroptp_4_nvidia-ceo.jpg?w=800&ssl=1&quality=75" alt="据报黄仁勋承认更多婚外情 涉及至少两名外国女子"></div><p align="center"><em>据报黄仁勋承认更多婚外情 涉及至少两名外国女子</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/download-1797378346859171732676249297784402026-12-15t220714z_2004121093_rc2m8pazp76e_rtrmadp_5_g20-summit.jpg?w=800&ssl=1&quality=75" alt="特朗普挺黄仁勋复职 称为保股市稳经济"></div><p align="center"><em>特朗普挺黄仁勋复职 称为保股市稳经济</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/1212huang.jpeg?w=800&ssl=1&quality=75" alt="美媒：黄乐辞职后仍通过上海关联企业遥控超速国际"></div><p align="center"><em>美媒：黄乐辞职后仍通过上海关联企业遥控超速国际</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
 標籤：黄仁勋婚外情、黄仁勋、黄乐、Alice Huang、NVIDIA
 
 
@@ -112,7 +98,7 @@
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2022/09/12/high-court-supreme-court-03-data.jpg?w=800&ssl=1&quality=75" alt="新加坡高等法院。（图：CNA）"></div><p align="center"><em>新加坡高等法院。（图：CNA）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F09%2F12%2Fhigh-court-supreme-court-03-data.jpg%3Fitok%3Dq3UMjeY1&q=75" alt="新加坡高等法院。（图：CNA）"></div><p align="center"><em>新加坡高等法院。（图：CNA）</em></p>
 
 本地一名执业30年的资深律师因没有妥善监督员工，导致客户用来办理房产过户的22万5000元疑遭员工挪用，加上在出现利益冲突后仍继续代表客户，最终被吊销律师资格。
 
@@ -146,10 +132,6 @@ Dendroff经营自己的律师事务所J P Dendroff & Co。2017年4月，女子An
 
 女儿已对律师提出民事诉讼。由于律师未及时通知保险公司，保险公司拒绝为这起索偿提供保险保障，即使女儿最终胜诉，也可能无法追回款项。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
 標籤：被取消律师资格、三司特别庭、lawyer、struck off
 
 
@@ -168,13 +150,11 @@ Dendroff经营自己的律师事务所J P Dendroff & Co。2017年4月，女子An
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/26/istock-177836560.jpg?w=800&ssl=1&quality=75" alt="新加坡民众。（图：iStock）"></div><p align="center"><em>新加坡民众。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F26%2Fistock-177836560.jpg%3Fitok%3DJgryWp1Q&q=75" alt="新加坡民众。（图：iStock）"></div><p align="center"><em>新加坡民众。（图：iStock）</em></p>
 
 一项调查显示，近半数受访本地企业高管表示，所属企业过去一年曾遭遇网络攻击或发生网络安全事故。 不过，尽管人工智能使网络攻击手法更难识别，但只有不到四成本地受访者表示，所属企业已为所有已识别的高风险岗位和业务职能提供针对性网安培训。 保险集团QBE昨天（15日）公布的调查结果显示，49%的本地受访企业高管表示，所属企业过去12个月曾遭遇网络攻击或网络安全事件。当中，八成认为自己所属的部门或业务职能曾成为直接攻击的目标。 在所属部门或业务职能遭到攻击的受访者当中，半数从事资讯科技、科技及网络安全相关工作，两成是企业高层或董事会成员，16%从事财务、会计及薪资管理工作。 这项由市场研究机构Opinium Research展开的调查，共访问新加坡、澳大利亚、加拿大、瑞典、英国和美国六个市场的2500名企业决策者，其中250人来自新加坡。 认为特定部门或业务职能是主要攻击目标的本地受访者中，42%认为不法分子试图通过这些部门或业务职能获取客户资料。同样比例的受访者认为，不法分子企图获取财务资料，并通过付款、发票及财务审批流程骗取钱财。 另有36%怀疑不法分子企图获取员工的敏感资料，29%认为不法分子试图借此入侵企业其他部门。
 
 本地受访者指出，过去一年变得更常见的网络攻击手法包括网络钓鱼电邮和简讯（58%）、恶意软件（46%）、利用人工智能生成或高仿语音进行诈骗（40%），以及勒索软件（30%）。 四成受访者认为，人工智能使网络钓鱼攻击更难识别，另有37%认为，人工智能也使辨识伪造视频和语音通话的难度有所增加。 尽管企业面对网络安全的风险，但只有48%的本地受访者表示，所属企业已正式记录哪些岗位、业务职能或部门最容易成为不法分子入侵企业系统的突破口。澳大利亚和美国在这方面的比率则分别是54%和53%。 此外，只有38%的本地受访者表示，所属企业为所有已识别的高风险岗位和业务职能提供针对性的网络安全培训，比率在六个受访市场中是最低的。 QBE指出，这反映我国最需要对网络威胁保持警惕的专业人员，其网络安全意识与其他发达市场相比仍然偏低。 QBE亚洲区域网络安全负责人萨姆·罗素维克（Sam Russell-Vick）指出，不法分子利用人工智能技术，只需短短几秒就能策划针对企业内部安全漏洞的攻击。而企业网络安全意识不足，会进一步增加遭受攻击的风险。 他说，调查结果为在这方面表现落后的企业敲响警钟，这些企业必须立即采取多项措施加强网络安全防御，包括购买网络安全保险。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
 
 標籤：网络安全事故、cyber security、QBE、保险集团、网络攻击
 
@@ -196,7 +176,7 @@ Dendroff经营自己的律师事务所J P Dendroff & Co。2017年4月，女子An
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/screenshot_2026-12-16_194934.png?w=800&ssl=1&quality=75" alt="大卫乌丁。（图：马国警方）"></div><p align="center"><em>大卫乌丁。（图：马国警方）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fscreenshot_2026-12-16_194934.png%3Fitok%3DXIs2uKVz&q=75" alt="大卫乌丁。（图：马国警方）"></div><p align="center"><em>大卫乌丁。（图：马国警方）</em></p>
 
 印度尼西亚警方今天将马来西亚空军运毒案主嫌犯大卫乌丁移交给马国警方。
 
@@ -211,10 +191,6 @@ Dendroff经营自己的律师事务所J P Dendroff & Co。2017年4月，女子An
 另外两名嫌犯仍然在逃，据了解相信也是潜逃到印尼。
 
 截至目前，警方共逮捕26人，包括九名空军人员、两名监狱局官员、一名关税局官员等，警方也在行动中起获重达1136公斤、总值5688万令吉的毒品。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
 
 標籤：空军运毒、大卫乌丁、马国警方
 
@@ -234,7 +210,7 @@ Dendroff经营自己的律师事务所J P Dendroff & Co。2017年4月，女子An
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/28/web-2.png?w=800&ssl=1&quality=75" alt="加拿大航空快运客机在拉瓜迪亚机场降落时，与一辆消防车相撞，造成两名飞行员死亡，数十人受伤。（图：路透社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F28%2Fweb-2.png%3Fitok%3DhmnPV_ry&q=75" alt="加拿大航空快运客机在拉瓜迪亚机场降落时，与一辆消防车相撞，造成两名飞行员死亡，数十人受伤。（图：路透社）"></div>
 
 加拿大航空快运客机在拉瓜迪亚机场降落时，与一辆消防车相撞，造成两名飞行员死亡，数十人受伤。（图：路透社）
 
@@ -249,22 +225,6 @@ Dendroff经营自己的律师事务所J P Dendroff & Co。2017年4月，女子An
 监控录像显示，事发时，当值的一名空管员曾紧急要求横越跑道的消防车停下，但已无法阻止相撞事故发生。
 
 美国国家运输安全委员会仍在调查这起事故。
-
-美国纽约机场客机撞地面车辆 机长和副机长遇难数十人伤
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/23/2026-03-23_18h02_48.png?w=800&ssl=1&quality=75" alt="美国纽约机场客机撞地面车辆 机长和副机长遇难数十人伤"></div>
-
-客机撞消防车酿两死 两空管员被指提前离岗
-
-加航客机撞消防车事故 机场防撞追踪科技未发挥作用
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/25/ezgif.com-webp-to-jpg-converter_7.jpg?w=800&ssl=1&quality=75" alt="加航客机撞消防车事故 机场防撞追踪科技未发挥作用"></div>
-
-加航客机撞消防车酿两死多伤 空乘被甩出奇迹生还
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/24/web_1.png?w=800&ssl=1&quality=75" alt="加航客机撞消防车酿两死多伤 空乘被甩出奇迹生还"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
 
 標籤：加拿大快运航空、消防车、相撞、Air Canada
 
@@ -286,7 +246,7 @@ Dendroff经营自己的律师事务所J P Dendroff & Co。2017年4月，女子An
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/21/screenshot_2026-11-21_075107.png?w=800&ssl=1&quality=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F21%2Fscreenshot_2026-11-21_075107.png%3Fitok%3DytAQN-45&q=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 瑞士企业和关键基础设施运营商通报的网络安全事件数量，连续两个月创下新高。
 
@@ -299,10 +259,6 @@ Dendroff经营自己的律师事务所J P Dendroff & Co。2017年4月，女子An
 自上个月以来，当局确认了29起涉及人工智能代理的网络安全事件，资讯科技和金融业是主要攻击目标。公共行政、教育、能源和交通领域也受到影响。
 
 瑞士两大企业雀巢((Nestle))和制药巨头罗氏((Roche))这个月也通报疑似遭到网络攻击。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
 
 標籤：网络安全、cybersecurity、网络安全事故、创新高、人工智能
 
@@ -322,15 +278,13 @@ Meta在为期三天的行动中，从Facebook和Instagram移除超过24万5000�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/gfx_spf_meta.jpeg?w=800&ssl=1&quality=75" alt="联合行动由泰国皇家警察反网络诈骗中心主导，Meta和美国联邦调查局合作展开。（图：泰国皇家警察）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fgfx_spf_meta.jpeg%3Fitok%3DEKFKS50m&q=75" alt="联合行动由泰国皇家警察反网络诈骗中心主导，Meta和美国联邦调查局合作展开。（图：泰国皇家警察）"></div>
 
 联合行动由泰国皇家警察反网络诈骗中心主导，Meta和美国联邦调查局合作展开。（图：泰国皇家警察）
 
 新加坡警察部队提供的情报，协助Meta移除超过2万1700个涉及投资诈骗及恶意软件诈骗的账户。这也是一项更大规模的国际联合行动的一部分。行动主要针对以缅甸为基地的犯罪诈骗网络，以及支持这些网络运作的基础设施。 Meta今天（16日）发文告表示，为期三天的联合行动从12月2日开始，由泰国皇家警察反网络诈骗中心主导，Meta和美国联邦调查局（FBI）合作展开。 Meta在这次联合行动中，从Facebook和Instagram移除超过24万5000个与犯罪诈骗中心有关的账户。行动也切断超过1万8000个IP地址的未经授权互联网连接，阻断泰国与缅甸边境地区的部分通信能力。 执法机构也识别出422个与犯罪诈骗集团有关的数码钱包，并冻结总值约2亿3100万泰铢（约680万美元）的数码资产。 另外，当局还共享了涉及40个诈骗中心的线索，并逮捕与36起网络骗局相关的50名嫌犯，进一步调查仍在进行中。 文告指出，联合行动期间共享的情报，不但为进一步深入调查创造新机会，还有助数码平台扩大识别犯罪网络的能力，并加强针对犯罪集团的执法及打击行动。 我国警察部队在这次联合行动中提供的情报，协助Meta调查人员识别与诈骗有关的内容，并采取相应行动。这项成果显示，与新加坡执法机构合作，能够让打击行动超越个别诈骗举报，进一步瓦解相互关联的犯罪网络。 新加坡警察部队网络指挥处副司令江雨阳副助理警察总监说：“执法机构与业界合作伙伴之间的有效合作，对于让诈骗集团承担违法后果至关重要。新加坡警察部队期待继续与业界合作，识别并瓦解诈骗集团的运作，同时将诈骗分子绳之以法。” Meta副总裁兼副总法律顾问Chris Sonderby则说：“过去一年，我们总共移除了超过1770万个与犯罪诈骗中心有关的账户。我们将继续与执法机构及业界合作，无论诈骗分子在哪里运作，都将持续追查和打击他们。” 这次的联合行动汇集了泰国网络服务供应商、国际执法机构，以及科技业合作伙伴，共同打击主要在缅甸运作的诈骗网络。这些诈骗网络以多个国家及地区的民众为目标，包括新加坡、美国、泰国、印度尼西亚等。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/07/10/screenshot_2026-07-10_223954.png?w=800&ssl=1&quality=75" alt="Meta与警方加强情报共享 7月删除逾364万个涉诈“空壳页面”"></div><p align="center"><em>Meta与警方加强情报共享 7月删除逾364万个涉诈“空壳页面”</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F10%2Fscreenshot_2026-07-10_223954.png%3Fitok%3DaaAUiSEi&q=75" alt="Meta与警方加强情报共享 7月删除逾364万个涉诈“空壳页面”"></div><p align="center"><em>Meta与警方加强情报共享 7月删除逾364万个涉诈“空壳页面”</em></p>
 
 標籤：新加坡警察部队、singapore police force、SPF、Meta、诈骗
 
@@ -350,15 +304,11 @@ Meta在为期三天的行动中，从Facebook和Instagram移除超过24万5000�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/hock_lai_seng_saf_hunter_afv_runs_red_light_roadssg_20261212.jpg?w=800&ssl=1&quality=75" alt="行车记录器画面显示，十字路口的车辆正在右转，但拖格罗厘却继续前行。（图：ROADS.sg）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fhock_lai_seng_saf_hunter_afv_runs_red_light_roadssg_20261212.jpg%3Fitok%3DCyR2PTAt&q=75" alt="行车记录器画面显示，十字路口的车辆正在右转，但拖格罗厘却继续前行。（图：ROADS.sg）"></div>
 
 行车记录器画面显示，十字路口的车辆正在右转，但拖格罗厘却继续前行。（图：ROADS.sg）
 
 一辆运载新加坡武装部队陆军装甲车的拖格罗厘被拍到涉嫌闯红灯，武装部队证实涉事的是其中一个承包商，警方正在进一步了解情况。 根据Facebook专页Roads.sg上传的行车记录器画面，一辆拖格罗厘上个星期六（12日）上午10点13分在西海岸大路（West Coast Highway）涉嫌闯红灯。 当时，十字路口的右转车辆正在转弯，但直行的拖格罗厘却没有停下，继续从西海岸大路往西海岸路的方向行驶。视频也显示，当时交通灯已转为红灯。 拖格罗厘当时运载着一辆装甲车。 这个视频也引起了不少民众的讨论，有网民标记国防部，希望引起当局的注意。 新加坡武装部队向《8视界新闻网》证实对事故知情，并表示涉事的是旗下一个承包商。 “新加坡武装部队要求所有的承包商遵循现行法律和交通规定。” 警方受询时也表示对事件知情，正在进一步了解情况。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
 
 標籤：拖格罗厘、闯红灯、beat red light、新加坡武装部队、singapore armed forces、army、tank、陆军、装甲车
 
@@ -378,7 +328,7 @@ Meta在为期三天的行动中，从Facebook和Instagram移除超过24万5000�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1612china.jpg?w=800&ssl=1&quality=75" alt="单亲妈妈李芳（化名）卖淫逾20年供三名女儿深造，遇害前已经买了一套房屋预备退休后享清福。（图：南方周末）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1612china.jpg%3Fitok%3DOSiYvBkN&q=75" alt="单亲妈妈李芳（化名）卖淫逾20年供三名女儿深造，遇害前已经买了一套房屋预备退休后享清福。（图：南方周末）"></div>
 
 单亲妈妈李芳（化名）卖淫逾20年供三名女儿深造，遇害前已经买了一套房屋预备退休后享清福。（图：南方周末）
 
@@ -440,10 +390,6 @@ Meta在为期三天的行动中，从Facebook和Instagram移除超过24万5000�
 
 她坦言，三姐妹过去过于关注自己的生活和家庭，忽略了母亲的处境。她们不禁反思，如果当年能更坚决地劝母亲转行，并为她提供更稳定的经济支持，这场悲剧是否就有可能避免。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
-
 標籤：性工作、卖淫、勒毙、单亲妈妈、中国
 
 
@@ -464,7 +410,7 @@ Meta在为期三天的行动中，从Facebook和Instagram移除超过24万5000�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/whatsapp_image_2026-12-16_at_6.09.12_pm.jpeg?w=800&ssl=1&quality=75" alt="大士南发生一起涉及罗厘和迷你巴士等四辆交通工具的交通事故，造成11人送院。（图：Facebook/LeanGlow Studio）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fwhatsapp_image_2026-12-16_at_6.09.12_pm.jpeg%3Fitok%3DsZF1y9Rj&q=75" alt="大士南发生一起涉及罗厘和迷你巴士等四辆交通工具的交通事故，造成11人送院。（图：Facebook/LeanGlow Studio）"></div>
 
 大士南发生一起涉及罗厘和迷你巴士等四辆交通工具的交通事故，造成11人送院。（图：Facebook/LeanGlow Studio）
 
@@ -479,10 +425,6 @@ Meta在为期三天的行动中，从Facebook和Instagram移除超过24万5000�
 “一名55岁的迷你巴士男司机和十名年龄介于19岁到55岁之间的乘客，在意识清醒的情况下送院。”
 
 民防部队则表示，其中七人被送往国大医院，还有四人被送往黄廷方综合医院。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
 
 標籤：新加坡警察部队、新加坡民防部队、大士南、tuas south
 
@@ -502,7 +444,7 @@ Meta在为期三天的行动中，从Facebook和Instagram移除超过24万5000�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/screenshot_2026-12-16_180447.png?w=800&ssl=1&quality=75" alt="英国广播公司。（图：路透社）"></div><p align="center"><em>英国广播公司。（图：路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fscreenshot_2026-12-16_180447.png%3Fitok%3DiyS3DNYB&q=75" alt="英国广播公司。（图：路透社）"></div><p align="center"><em>英国广播公司。（图：路透社）</em></p>
 
 英国政府拟议向当地每一户家庭收费，以支付英国广播公司的运营成本，协助减轻这家公共媒体机构的严峻成本压力。
 
@@ -516,8 +458,6 @@ Meta在为期三天的行动中，从Facebook和Instagram移除超过24万5000�
 
 美国政府也批评这项措施，认为这将损害美国串流媒体业巨头的利益。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
 標籤：英国广播公司、BBC、财务压力、运营成本、households
 
 
@@ -526,9 +466,9 @@ Meta在为期三天的行动中，从Facebook和Instagram移除超过24万5000�
 
 *2026-12-16 15:49｜洪宝玲*
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/06/20/000_47vk2kw.jpg?w=800&ssl=1&quality=75" alt="黄循财总理。（图：法新社）"></div><p align="center"><em>黄循财总理。（图：法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F06%2F20%2F000_47vk2kw.jpg%3Fitok%3DDFlV_MyJ&q=75" alt="黄循财总理。（图：法新社）"></div><p align="center"><em>黄循财总理。（图：法新社）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.omnycontent.com/d/clips/7740012e-e1bd-4f85-81c4-a7f50047134a/e8f12ed4-5e65-4c37-9e86-a8400057488f/9d190554-6d9e-4948-ab15-b522008a70fc/image.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.omnycontent.com%2Fd%2Fclips%2F7740012e-e1bd-4f85-81c4-a7f50047134a%2Fe8f12ed4-5e65-4c37-9e86-a8400057488f%2F9d190554-6d9e-4948-ab15-b522008a70fc%2Fimage.jpg%3Fsize%3DMedium&q=75"></div>
 
 黄循财总理今明两天访问加拿大首都渥太华。这是我国在任总理时隔31年再次到加拿大进行双边访问。两国将建立经济伙伴关系框架，为下一阶段的双边合作制定方向。 总理公署发文告表示，总理兼财政部长黄循财的这次访问，重申了新加坡和加拿大长期友好的关系，也体现两国深化双边合作的承诺。
 
@@ -552,15 +492,11 @@ Meta在为期三天的行动中，从Facebook和Instagram移除超过24万5000�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/screenshot_2026-12-16_150502.png?w=800&ssl=1&quality=75" alt="Healthhub应用程序。（图：保健卫生部）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fscreenshot_2026-12-16_150502.png%3Fitok%3DUOZgCoEz&q=75" alt="Healthhub应用程序。（图：保健卫生部）"></div>
 
 Healthhub应用程序。（图：保健卫生部）
 
 社会及家庭发展部表示，寄养父母现在已经可以通过HealthHub平台管理寄养子女的医疗预约。预计从明年第一季起，寄养父母也将能通过家长联通平台（Parents Gateway）获取与寄养孩童学校相关的信息。 社会及家庭发展部今天（16日）答复亚洲新闻台CNA询问时表示，这些措施将让寄养父母更方便地使用寄养子女所需的数码服务。 社会及家庭发展部发言人说：“寄养父母在为寄养子女提供安全及充满关爱的家庭环境方面，扮演重要角色。由于他们负责寄养孩童的日常照料，因此可能需要代表孩子获取必要的医疗保健及学校相关信息与服务。” 社会及家庭发展部也表示，一直与保健卫生部及教育部合作，为寄养父母提供这些服务的使用权限。 从今年10月7日开始，所有目前承担寄养职责且同意数据共享的寄养父母，都已获得HealthHub平台的访问权限。 他们在完成系统验证流程后，就可以将寄养子女的个人档案添加到自己的HealthHub账户中。这意味着寄养父母能够为寄养子女预约及管理医疗看诊，也可申请补充药物、索取病假单或医疗报告。 社会及家庭发展部指出，孩子的亲生父母仍可继续通过Healthhub访问子女的账户。寄养父母对寄养子女账户的访问权限，则会在寄养关系结束后随之终止。 社会及家庭发展部也说，正与教育部合作，让寄养父母能够通过家长联通平台，接收寄养子女学校的通知及公告、对子女参加学校活动给予同意，同时获取育儿资源。预计相关安排将在明年第一季推出。 CNA曾在今年5月报道，部分寄养父母在安排寄养子女的医疗预约，以及获取他们的医疗保健资料方面面对困难。 这一问题也曾在国会上提出。官委议员梁国民（Neo Kok Beng）博士今年4月指出，寄养父母无法在线预约医疗服务。部分寄养父母也无法获取寄养子女的其他资料，例如孩子的教育相关信息。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
 
 標籤：healthhub、寄养父母、家长平台、MSF、社会及家庭发展部
 
@@ -580,7 +516,7 @@ Healthhub应用程序。（图：保健卫生部）
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/screenshot_2026-12-16_173324.png?w=800&ssl=1&quality=75" alt="天气炎热，咖啡店业者说喝冷饮的公众多了，多数公众也选择凉茶降温。（图：曾琬瑜）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fscreenshot_2026-12-16_173324.png%3Fitok%3DUsl-Aeg9&q=75" alt="天气炎热，咖啡店业者说喝冷饮的公众多了，多数公众也选择凉茶降温。（图：曾琬瑜）"></div>
 
 天气炎热，咖啡店业者说喝冷饮的公众多了，多数公众也选择凉茶降温。（图：曾琬瑜）
 
@@ -588,17 +524,13 @@ Healthhub应用程序。（图：保健卫生部）
 
 冰淇淋摊贩苏友义则说，近期冰淇淋销量虽然有所增加，但增幅不大，生意主要还是取决于人潮。 “很热也是这样，要看有没有人潮，没有人潮哪里有生意。”
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/image_-_2026-12-16t173433.363.jpeg?w=800&ssl=1&quality=75" alt="有冰淇淋摊贩说，销量增幅不大。（图：曾琬瑜）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fimage_-_2026-12-16t173433.363.jpeg%3Fitok%3DS-0MH3Im&q=75" alt="有冰淇淋摊贩说，销量增幅不大。（图：曾琬瑜）"></div>
 
 有冰淇淋摊贩说，销量增幅不大。（图：曾琬瑜）
 
 面对炎热天气，受访公众通过不同方式消暑。 公众陈先生表示，最近天气炎热，每次回家都要冲凉，一天至少冲凉三到四次。 另一名公众陈先生则说，近期天气比较闷热，因此选择喝凉茶消暑。 公众倪女士说，除了多喝水和冷饮，也希望有机会到气候较冷的国家旅游，避开本地的炎热天气。 11岁的余韦宏则说，因为天气实在太热，经过冰淇淋店时便购买饮料解暑。 公众Deepak也表示，近期天气闷热，他会尽量多喝水，并选择吃冰凉的甜品和沙拉等食物。
 
 南洋理工大学国立教育学院助理教授王靖宇接受《8视界新闻网》访问时说，近期异常高温的主因是季候风间歇性减弱，以及降雨量显著减少。 降雨减少导致云层遮挡减少，地面受到阳光直射的时间延长，进一步推高白天气温。 他也指出，目前全球正经历厄尔尼诺现象，但根据过去的研究，厄尔尼诺现象对新加坡12月份气温的影响相对较弱，全球气候暖化才是整体气温逐渐升高的根本原因。 王靖宇预计，未来两周即使迎来更多降雨，降温效果也相当有限，整体偏热的天气可能持续至明年初。 他解释：“下雨的时候，下雨过程和下雨结束，只要有云，我们就会感觉到温度会显著降低，但是如果说我们放到一天的尺度、放到一个星期的尺度，这个降温的效果是有限的。” 他预计，明年1月的气温仍可能高于往年，2月的偏暖趋势则更为明显。到了明年3月至5月，随着厄尔尼诺现象对本地降雨量的影响增强，出现极端高温、干旱甚至烟霾的风险也可能增加。 王靖宇建议公众密切关注气象预报和热应激指数，多喝水、适当休息，并尽量避免在中午12点至下午4点进行户外活动，同时多留意年长者和孩童的身体状况。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
 
 標籤：hot weather、热天气、厄尔尼诺现象、el nino、全球暖化
 
@@ -650,6 +582,10 @@ Healthhub应用程序。（图：保健卫生部）
 
 根据我国法律，对他人使用刑事暴力一旦罪成，可被判坐牢最长三个月、罚款最高1500元，或两者兼施。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F10%2Fwhatsapp_image_2026-09-10_at_23.56.35.jpeg%3Fitok%3DFDmyEUaa&q=75" alt="三名男子服役期间霸凌室友 警方：将采取内部处分"></div><p align="center"><em>三名男子服役期间霸凌室友 警方：将采取内部处分</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2023%2F05%2F26%2Fstate_courts.jpg%3Fitok%3DLsLSTzQS&q=75" alt="三名男子服役期间霸凌室友 将受害者按床上用下体碰触"></div><p align="center"><em>三名男子服役期间霸凌室友 将受害者按床上用下体碰触</em></p>
+
 標籤：国民服役、national service、National Service Men、霸凌、短期拘留
 
 
@@ -688,7 +624,7 @@ Healthhub应用程序。（图：保健卫生部）
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/01/17/2025-01-17_20h02_44.png?w=800&ssl=1&quality=75" alt="雨天。（图：CNA）"></div><p align="center"><em>雨天。（图：CNA）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F01%2F17%2F2025-01-17_20h02_44.png%3Fitok%3D1tx1bVBe&q=75" alt="雨天。（图：CNA）"></div><p align="center"><em>雨天。（图：CNA）</em></p>
 
 我国12月下半月多数日子的午后预计会下雷阵雨，部分日子的降雨将持续到傍晚，最低气温可降至23摄氏度左右。 新加坡气象署今天（16日）发布文告说，东北季候风情况预计将在12月下半月持续，风向主要来自西北方或东北方。 今年剩余的日子里，有几天可能出现大范围强雷阵雨。全岛大部分地区在12月下半月的总降雨量预计接近长期平均水平。 气温方面，多数日子的最高气温预计介于32至34摄氏度之间，有几天可达35摄氏度左右。部分雨天的最低气温则可降至23摄氏度左右。
 
@@ -712,7 +648,7 @@ Healthhub应用程序。（图：保健卫生部）
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2023/12/08/screenshot_2023-12-08_at_7.33.28_am.png?w=800&ssl=1&quality=75" alt="警察广东民大厦。（图：谷歌地图）"></div><p align="center"><em>警察广东民大厦。（图：谷歌地图）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2023%2F12%2F08%2Fscreenshot_2023-12-08_at_7.33.28_am.png%3Fitok%3D4daYj7MV&q=75" alt="警察广东民大厦。（图：谷歌地图）"></div><p align="center"><em>警察广东民大厦。（图：谷歌地图）</em></p>
 
 一名前律师涉嫌挪用和骗取客户总额近17万元的款项，以及在被吊销律师资格后继续提供法律服务。他今天（16日）被控上法庭，面对12项控状。 警方今天(16日）发文告表示，被告库马尔（Udeh Kumar S/O Sethuraju，又名S K Kumar）是一名前律师。他因作出虚假陈述误导法庭，以及涉及其他专业失当行为，在2017年3月22日被吊销律师执业资格。 调查显示，被告涉嫌在2019年11月23日到2023年5月23日期间，挪用S K Kumar Law Practice LLP律师事务所七名客户委托他保管的款项，金额超过15万3800元。 调查也显示，被告涉嫌在2023年4月3日到5月18日期间，欺骗律师事务所的两名客户，诱使他们向他支付总额达1万5000元的款项。 针对上述行为，库马尔面对七项刑事失信罪名以及两项欺骗罪名。 此外，他也涉嫌在没有有效执业证书的情况下，为律师事务所的客户草拟法律文件和提供法律意见。库马尔因此也面对三项未经授权辩护律师或事务律师身份执业的罪名。 如果罪名成立，每项刑事失信罪名最高可被判七年监禁、罚款，或两者兼施；每项欺骗罪名最高可被判十年监禁，并须面对罚款；每项未经授权以律师身份执业的罪名则最高可被判六个月监禁、2万5000元罚款，或两者兼施。 警方提醒公众，只应向注册律师事务所和持有有效执业证书的律师寻求法律服务。若有疑问，公众可到 法律服务管制局 （Legal Services Regulatory Authority）网站查询，以确认律师或律师事务所是否已正式注册或获得执业授权。
 
@@ -736,7 +672,7 @@ Healthhub应用程序。（图：保健卫生部）
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/jb.jpg?w=800&ssl=1&quality=75" alt="我国明年1月1日起调高外国车辆入境准证（VEP）和货车准证（GVP）费用。（图：马新社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fjb.jpg%3Fitok%3DH-Q73_0C&q=75" alt="我国明年1月1日起调高外国车辆入境准证（VEP）和货车准证（GVP）费用。（图：马新社）"></div>
 
 我国明年1月1日起调高外国车辆入境准证（VEP）和货车准证（GVP）费用。（图：马新社）
 
@@ -772,7 +708,7 @@ Healthhub应用程序。（图：保健卫生部）
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/malaysia.jpg?w=800&ssl=1&quality=75" alt="马国内政部长赛夫丁纳苏申表示，在过去五年有超过5万8000人放弃马国公民权 。（图: 东方日报）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fmalaysia.jpg%3Fitok%3DutrncvDP&q=75" alt="马国内政部长赛夫丁纳苏申表示，在过去五年有超过5万8000人放弃马国公民权 。（图: 东方日报）"></div>
 
 马国内政部长赛夫丁纳苏申表示，在过去五年有超过5万8000人放弃马国公民权 。（图: 东方日报）
 
@@ -814,7 +750,7 @@ Healthhub应用程序。（图：保健卫生部）
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/gamble.jpg?w=800&ssl=1&quality=75" alt="印度尼西亚很多丈夫沉迷网络赌博。（图: CNA)"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fgamble.jpg%3Fitok%3DTQ893PxW&q=75" alt="印度尼西亚很多丈夫沉迷网络赌博。（图: CNA)"></div>
 
 印度尼西亚很多丈夫沉迷网络赌博。（图: CNA)
 
@@ -862,7 +798,7 @@ Healthhub应用程序。（图：保健卫生部）
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/jessica_lacini_eu_most_wanted_facebook.png?w=800&ssl=1&quality=75" alt="44岁的兰奇尼（Jessica Lancini）。（图：Facebook/EU Most Wanted）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fjessica_lacini_eu_most_wanted_facebook.png%3Fitok%3D9sc5RXnl&q=75" alt="44岁的兰奇尼（Jessica Lancini）。（图：Facebook/EU Most Wanted）"></div>
 
 44岁的兰奇尼（Jessica Lancini）。（图：Facebook/EU Most Wanted）
 
@@ -906,7 +842,7 @@ Healthhub应用程序。（图：保健卫生部）
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/umno.jpg?w=800&ssl=1&quality=75" alt="巫统最高理事会昨晚（15日）召开会议后，临时取消原定举行的记者会。（图：东方日报）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fumno.jpg%3Fitok%3DAyj1n_hW&q=75" alt="巫统最高理事会昨晚（15日）召开会议后，临时取消原定举行的记者会。（图：东方日报）"></div>
 
 巫统最高理事会昨晚（15日）召开会议后，临时取消原定举行的记者会。（图：东方日报）
 
@@ -942,7 +878,7 @@ Healthhub应用程序。（图：保健卫生部）
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/indonesia_police.jpg?w=800&ssl=1&quality=75" alt="前国家警察总长里斯提约（Listyo）正坐在拘留设施内的牢房里。（图：雅加达环球报）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Findonesia_police.jpg%3Fitok%3DQnIZN4-R&q=75" alt="前国家警察总长里斯提约（Listyo）正坐在拘留设施内的牢房里。（图：雅加达环球报）"></div>
 
 前国家警察总长里斯提约（Listyo）正坐在拘留设施内的牢房里。（图：雅加达环球报）
 
@@ -974,7 +910,7 @@ Healthhub应用程序。（图：保健卫生部）
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/web_4.png?w=800&ssl=1&quality=75" alt="马国茶餐室选择恢复现金交易。（图：星洲日报）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fweb_4.png%3Fitok%3DfO9BpJJe&q=75" alt="马国茶餐室选择恢复现金交易。（图：星洲日报）"></div>
 
 马国茶餐室选择恢复现金交易。（图：星洲日报）
 
@@ -1010,7 +946,7 @@ Healthhub应用程序。（图：保健卫生部）
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/image-5bf7d386.jpg?w=800&ssl=1&quality=75" alt="峇淡中心国际渡轮码头。（图：安塔拉通讯社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fimage-5bf7d386.jpg%3Fitok%3D3GKrHFkb&q=75" alt="峇淡中心国际渡轮码头。（图：安塔拉通讯社）"></div>
 
 峇淡中心国际渡轮码头。（图：安塔拉通讯社）
 
@@ -1048,7 +984,7 @@ Healthhub应用程序。（图：保健卫生部）
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/09/whatsapp-image-2026-11-09-at-10.21.25-pm.jpeg?w=800&ssl=1&quality=75" alt="新柔长堤。（图：叶衍娴）"></div><p align="center"><em>新柔长堤。（图：叶衍娴）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F09%2Fwhatsapp-image-2026-11-09-at-10.21.25-pm.jpeg%3Fitok%3Dn_WVtQht&q=75" alt="新柔长堤。（图：叶衍娴）"></div><p align="center"><em>新柔长堤。（图：叶衍娴）</em></p>
 
 万名在新加坡工作的马国人，通过自愿缴纳公积金的方式，持续累积退休储蓄。
 
@@ -1078,7 +1014,7 @@ Healthhub应用程序。（图：保健卫生部）
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/27/2025-10-27_15h21_25.png?w=800&ssl=1&quality=75" alt="泰国王太后诗丽吉逝世。（图：法新社）"></div><p align="center"><em>泰国王太后诗丽吉逝世。（图：法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F27%2F2025-10-27_15h21_25.png%3Fitok%3DWhLASisL&q=75" alt="泰国王太后诗丽吉逝世。（图：法新社）"></div><p align="center"><em>泰国王太后诗丽吉逝世。（图：法新社）</em></p>
 
 泰国已故王太后诗丽吉的火葬典礼明天（16日）在曼谷举行，来自15个国家的王室成员和政府高官将出席，包括我国副总理颜金勇。
 
@@ -1168,7 +1104,7 @@ Healthhub应用程序。（图：保健卫生部）
 
 美国也已推出与之竞争的倡议。路透社今年8月曾报道，特朗普政府正准备告知各国，不得同时参与美中两国主导的倡议。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1612g20b.jpg?w=800&ssl=1&quality=75" alt="在二十国集团领导人峰会首日晚宴上，特朗普、习近平和德国总理默茨在波切利表演结束后鼓掌致意。（图：路透社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1612g20b.jpg%3Fitok%3D0kLa8eUt&q=75" alt="在二十国集团领导人峰会首日晚宴上，特朗普、习近平和德国总理默茨在波切利表演结束后鼓掌致意。（图：路透社）"></div>
 
 在二十国集团领导人峰会首日晚宴上，特朗普、习近平和德国总理默茨在波切利表演结束后鼓掌致意。（图：路透社）
 
@@ -1224,7 +1160,7 @@ Healthhub应用程序。（图：保健卫生部）
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/screenshot_2026-12-16_165044.png?w=800&ssl=1&quality=75" alt="朝鲜发射不明飞行物的相关新闻。（图：法新社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fscreenshot_2026-12-16_165044.png%3Fitok%3Dj5bGRJJo&q=75" alt="朝鲜发射不明飞行物的相关新闻。（图：法新社）"></div>
 
 朝鲜发射不明飞行物的相关新闻。（图：法新社）
 
@@ -1258,7 +1194,7 @@ Healthhub应用程序。（图：保健卫生部）
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/25/untitled_design_13.jpg?w=800&ssl=1&quality=75" alt="印度尼西亚林火。（图：安塔拉通讯社）"></div><p align="center"><em>印度尼西亚林火。（图：安塔拉通讯社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F25%2Funtitled_design_13.jpg%3Fitok%3DaLj6JF6K&q=75" alt="印度尼西亚林火。（图：安塔拉通讯社）"></div><p align="center"><em>印度尼西亚林火。（图：安塔拉通讯社）</em></p>
 
 今年全球野火造成的排放量下降到24年来最低水平，不过，印度尼西亚的野火碳排放量却达到有记录以来的第三高水平。
 
@@ -1292,7 +1228,7 @@ Healthhub应用程序。（图：保健卫生部）
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/screenshot_2026-12-16_155620.png?w=800&ssl=1&quality=75" alt="美国总统特朗普和韩国总统李在明。（图：路透社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fscreenshot_2026-12-16_155620.png%3Fitok%3DTgixkyms&q=75" alt="美国总统特朗普和韩国总统李在明。（图：路透社）"></div>
 
 美国总统特朗普和韩国总统李在明。（图：路透社）
 
@@ -1324,7 +1260,7 @@ Healthhub应用程序。（图：保健卫生部）
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/us.jpg?w=800&ssl=1&quality=75" alt="美国警方从失窃卡车寻获逾2亿6000万新元英伟达晶片 。（图：ABC7)"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fus.jpg%3Fitok%3D1VKhw9z7&q=75" alt="美国警方从失窃卡车寻获逾2亿6000万新元英伟达晶片 。（图：ABC7)"></div>
 
 美国警方从失窃卡车寻获逾2亿6000万新元英伟达晶片 。（图：ABC7)
 
@@ -1454,7 +1390,7 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/image.png?w=800&ssl=1&quality=75" alt="中国河北一名35岁男子赴泰国洽谈业务后失联半个月，至今下落不明。（图：香港01）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fimage.png%3Fitok%3Diput5b4Q&q=75" alt="中国河北一名35岁男子赴泰国洽谈业务后失联半个月，至今下落不明。（图：香港01）"></div>
 
 中国河北一名35岁男子赴泰国洽谈业务后失联半个月，至今下落不明。（图：香港01）
 
@@ -1494,7 +1430,7 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/p2iq6wu73rp2dnq6wrc2bg6gxe.jpg?w=800&ssl=1&quality=75" alt="示意图。（图：路透社）"></div><p align="center"><em>示意图。（图：路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fp2iq6wu73rp2dnq6wrc2bg6gxe.jpg%3Fitok%3DLWbvKeLS&q=75" alt="示意图。（图：路透社）"></div><p align="center"><em>示意图。（图：路透社）</em></p>
 
 香港黄金交易所计划在荃湾设立容量达500吨的黄金仓库，并建议政府在北部都会区发展黄金产业园区，提升竞争力。
 
@@ -1524,7 +1460,7 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/web_2.png?w=800&ssl=1&quality=75" alt="上海副市长卢山及其他中国大陆官员罕见访问台湾。（图：法新社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fweb_2.png%3Fitok%3DlOBc7tRH&q=75" alt="上海副市长卢山及其他中国大陆官员罕见访问台湾。（图：法新社）"></div>
 
 上海副市长卢山及其他中国大陆官员罕见访问台湾。（图：法新社）
 
@@ -1572,7 +1508,7 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/image-3c77fe7e.jpg?w=800&ssl=1&quality=75" alt="台湾国民党党主席郑丽文。（图：TVBS新闻）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fimage-3c77fe7e.jpg%3Fitok%3DrsHIx0Xx&q=75" alt="台湾国民党党主席郑丽文。（图：TVBS新闻）"></div>
 
 台湾国民党党主席郑丽文。（图：TVBS新闻）
 
@@ -1606,7 +1542,7 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/screenshot_2026-12-15_144225.png?w=800&ssl=1&quality=75" alt="被判谋杀罪成、终身监禁的蔡天凤前家翁邝球（中）不服裁决，已提出上诉。（图：星岛头条）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fscreenshot_2026-12-15_144225.png%3Fitok%3Dc3NEQhaT&q=75" alt="被判谋杀罪成、终身监禁的蔡天凤前家翁邝球（中）不服裁决，已提出上诉。（图：星岛头条）"></div>
 
 被判谋杀罪成、终身监禁的蔡天凤前家翁邝球（中）不服裁决，已提出上诉。（图：星岛头条）
 
@@ -1638,7 +1574,7 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/yellow_syringe_and_play_button_centered.png?w=800&ssl=1&quality=75" alt="中国一名体重不到50公斤的女子向朋友购买 “减肥针“，自行加倍剂量注射。（图：潇湘晨报）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fyellow_syringe_and_play_button_centered.png%3Fitok%3DtAFwZsnv&q=75" alt="中国一名体重不到50公斤的女子向朋友购买 “减肥针“，自行加倍剂量注射。（图：潇湘晨报）"></div>
 
 中国一名体重不到50公斤的女子向朋友购买 “减肥针“，自行加倍剂量注射。（图：潇湘晨报）
 
@@ -1690,7 +1626,7 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/1412hk.jpeg?w=800&ssl=1&quality=75" alt="爆炸发生后，工厦严重受损，其中一名女伤者被送院抢救。（图：香港01）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F1412hk.jpeg%3Fitok%3DnegbyaaH&q=75" alt="爆炸发生后，工厦严重受损，其中一名女伤者被送院抢救。（图：香港01）"></div>
 
 爆炸发生后，工厦严重受损，其中一名女伤者被送院抢救。（图：香港01）
 
@@ -1714,7 +1650,7 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/1c886d13-1224-443c-beef-d688ee916b48.png?w=800&ssl=1&quality=75" alt="（示意图：iStock)"></div><p align="center"><em>（示意图：iStock)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F1c886d13-1224-443c-beef-d688ee916b48.png%3Fitok%3DHKRY5r2x&q=75" alt="（示意图：iStock)"></div><p align="center"><em>（示意图：iStock)</em></p>
 
 中国一名男子年轻时入狱，出狱后与妻子离婚，三十多年来未抚养子女，如今中风瘫痪，起诉三名子女要求支付赡养费，法院最终判每人每月支付800元人民币（约148新元）。
 
@@ -1746,7 +1682,7 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/image_20261214171315_306_2.jpg?w=800&ssl=1&quality=75" alt="中国富裕消费者已逐渐减少购买欧洲奢侈品牌。（图：iStock）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fimage_20261214171315_306_2.jpg%3Fitok%3DJMrrzWDc&q=75" alt="中国富裕消费者已逐渐减少购买欧洲奢侈品牌。（图：iStock）"></div>
 
 中国富裕消费者已逐渐减少购买欧洲奢侈品牌。（图：iStock）
 
@@ -1792,7 +1728,7 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/istock-chips.jpg?w=800&ssl=1&quality=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fistock-chips.jpg%3Fitok%3DpwZu900j&q=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 据报道，美国收紧对东南亚地区的先进晶片出口，使得从本区域数据中心兴建热潮中获益的银行业者，开始担忧融资交易将放缓。
 

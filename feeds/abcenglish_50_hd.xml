@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-16T12:08:01+00:00</updated>
+  <updated>2026-12-16T13:40:23+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,19 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-17/tommy-robinson-sentenced-harassing-journalists/107509304</id>
+    <title>Far-right British activist avoids jail for harassing journalists</title>
+    <updated>2026-12-16T13:40:23+00:00</updated>
+    <content type="html"><![CDATA[<p>The anti-immigration activist known as Tommy Robinson, whose real name Stephen Yaxley-Lennon, was found guilty in October.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-17/tommy-robinson-sentenced-harassing-journalists/107509304"/>
+    <summary>The anti-immigration activist known as Tommy Robinson, whose real name Stephen Yaxley-Lennon, was found guilty in October.</summary>
+    <category term="Courts"/>
+    <category term="Print Media"/>
+    <category term="Journalism"/>
+    <published>2026-12-16T13:40:23+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-16/nz-uk-advise-three-day-stockpile-after-cyber-attacks/107508894</id>
     <title>NZ residents told to stock three days of essentials amid cyber threats</title>
@@ -374,20 +387,5 @@
     <category term="Weather Phenomena"/>
     <category term="Christmas"/>
     <published>2026-12-16T06:14:37+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-16/qld-paedophile-sterling-free-released/107508064</id>
-    <title>Paedophile to be released under 'extremely strict' supervision</title>
-    <updated>2026-12-16T06:13:33+00:00</updated>
-    <author>
-      <name>Tara Cassidy</name>
-    </author>
-    <content type="html"><![CDATA[<p>Sterling Mervyn Free pleaded guilty in 2019, when he was 27, to multiple offences including taking a child for immoral purposes and indecent treatment of a child under 12.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-16/qld-paedophile-sterling-free-released/107508064"/>
-    <summary>Sterling Mervyn Free pleaded guilty in 2019, when he was 27, to multiple offences including taking a child for immoral purposes and indecent treatment of a child under 12.</summary>
-    <category term="Courts"/>
-    <category term="Sexual Offences"/>
-    <published>2026-12-16T06:13:33+00:00</published>
   </entry>
 </feed>

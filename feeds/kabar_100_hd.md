@@ -2,7 +2,7 @@
 
 *2026-12-16 16:14*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__yoTyO0i.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__yoTyO0i.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 据吉尔吉斯斯坦国防部新闻处消息，在国家按揭计划框架内，165名吉尔吉斯斯坦武装力量军人领取了新住房钥匙。
 
@@ -132,7 +132,7 @@
 
 *2026-12-16 16:02*
 
-<div align="center"><img src="https://i3.wp.com/cn.kabar.kg/media/images/image__uAxJVIr.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__uAxJVIr.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 据吉尔吉斯斯坦建设、建筑和住房公用事业部消息，奥什市可容纳1000名学生的新第69学校建设已完工。
 
@@ -154,7 +154,7 @@
 
 *2026-12-16 15:59*
 
-<div align="center"><img src="https://i3.wp.com/cn.kabar.kg/media/images/image__x3GzjVk.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__x3GzjVk.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 吉尔吉斯斯坦公路沥青铺设工程量增长25%
 
@@ -180,7 +180,7 @@
 
 *2026-12-16 16:11*
 
-<div align="center"><img src="https://i3.wp.com/cn.kabar.kg/media/images/image__i0ZXptX.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__i0ZXptX.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 据吉尔吉斯斯坦总统萨德尔·扎帕罗夫12月16日在巴特肯举行的住房钥匙交接仪式上通报，目前全国在国家按揭公司住房计划框架内正在建设约7.3万套住房。
 
@@ -206,7 +206,7 @@
 
 *2026-12-16 16:07*
 
-<div align="center"><img src="https://i3.wp.com/cn.kabar.kg/media/images/image__re9z7Mf.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__re9z7Mf.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 据吉尔吉斯斯坦交通和通信部副部长巴克特卢·蒙别科夫向卡巴尔通讯社介绍，吉尔吉斯斯坦承包组织必须在保修期内自费修复新道路上发现的缺陷。
 
@@ -228,7 +228,7 @@
 
 *2026-12-16 16:04*
 
-<div align="center"><img src="https://i3.wp.com/cn.kabar.kg/media/images/image__4g3Npr5.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__4g3Npr5.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 （比什凯克，12月16日，卡巴尔通讯社） 据比什凯克市政府消息，12月15日，比什凯克Nomad冰上竞技场举行了“ORXIS—伟大丝绸之路”国际青少年冰球锦标赛隆重的闭幕式。
 
@@ -244,7 +244,7 @@
 
 *2026-12-16 15:58*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__MWSbZw0.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__MWSbZw0.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 吉尔吉斯斯坦年初以来铺设沥青公路1900公里
 
@@ -448,7 +448,7 @@
 
 *2026-12-08 10:16*
 
-<div align="center"><img src="https://i3.wp.com/cn.kabar.kg/media/images/image__WYhuvsa.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__WYhuvsa.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 （比什凯克，12月8日，卡巴尔通讯社） 据吉尔吉斯斯坦国家海关总署消息，自2026年12月8日起，吉尔吉斯斯坦对能量型非酒精饮料实施为期6个月的进口禁令。
 
@@ -476,7 +476,7 @@
 
 据吉尔吉斯斯坦国家边防局消息，吉乌国家边境标定工作仍在继续。 据该局数据，截至12月11日，吉方已安装19个界标，其中9个主界标和10个中间界标。 联合安装界标工作于2026年11月30日在贾拉拉巴德州阿拉-布卡区启动，依据吉乌政府间国家边界划定和标定委员会协议进行。 从塔什-阿雷克地区到基奇-阿杰克地区的界标安装由阿拉-布卡边防支队人员使用专用设备进行。尽管天气条件恶劣、气温较低，工作仍在...
 
-<div align="center"><img src="https://i3.wp.com/cn.kabar.kg/media/images/image__BrEl5Vz.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__BrEl5Vz.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 据吉尔吉斯斯坦国家边防局消息，吉乌国家边境标定工作仍在继续。
 
@@ -586,7 +586,7 @@
 
 *2026-12-15 13:59*
 
-<div align="center"><img src="https://i3.wp.com/cn.kabar.kg/media/images/image__eAwffGN.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__eAwffGN.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 （比什凯克，12月15日，卡巴尔通讯社） 据吉尔吉斯斯坦内阁消息，内阁总理兼总统办公厅主任阿德尔别克·卡瑟马利耶夫主持了监测总统《关于进一步落实旨在提高吉尔吉斯共和国国家治理体系效率和去官僚化改革》命令执行情况跨部门委员会例行会议。
 
@@ -606,113 +606,43 @@
 
 
 ---
-### 扎帕罗夫：吉尔吉斯斯坦电力短缺达40亿千瓦时
+### 扎帕罗夫：吉尔吉斯斯坦预算从2450亿增至1.25万亿索姆
 
-*2026-12-14 15:33*
+*2026-12-15 08:34*
 
-<div align="center"><img src="https://i3.wp.com/cn.kabar.kg/media/images/image__YlWKx5q.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__AlDBzx6.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
-扎帕罗夫：吉尔吉斯斯坦电力短缺达40亿千瓦时
+扎帕罗夫：吉尔吉斯斯坦预算从2450亿增至1.25万亿索姆
 
-吉尔吉斯斯坦总统萨德尔·扎帕罗夫12月14日在卡拉-克钦热电厂建设奠基胶囊安放仪式上表示，2026年吉尔吉斯斯坦电力短缺达40亿千瓦时。
+吉尔吉斯斯坦总统萨德尔·扎帕罗夫在会见纳伦州朱姆加尔区居民时表示，吉尔吉斯斯坦合并预算从2021年的2450亿索姆增至目前的1.25万亿索姆。
 
 （比什凯克，12月14日，卡巴尔通讯社）
 
-据他介绍，为弥补电力缺口，国家不得不从邻国购电。
+据国家元首介绍，预算增长使得公路、学校和幼儿园、国家按揭公司系统下的多层住宅建设以及居民点清洁饮用水保障项目得以加快推进。
 
-扎帕罗夫解释说：“但必须考虑，邻国也在发展：那里在建设新企业、人口增长、电力需求上升。它们冬季用电也达到峰值，给能源系统造成负荷。高峰时段它们不仅无法向我们供电，自己还在大城市实施限制。因此在我们电力需求特别高的时段，无法从邻国进口电力。因此能源部门不得不在用电高峰时段临时限制消费功率。”
+体育经费五年增长三倍 从8亿增至25亿索姆
 
-然而，他指出，靠进口电力和实施临时限制永远无法解决这个问题。
-
-国家元首强调：“因此我们竭尽全力并开展具体工作，消除短缺原因并增加额外发电。希望未来几年我们将从能源进口国转变为能源出口国，而且出口绿色能源。”
+“多尔多伊”市场纳税额从4亿增至9.5亿索姆
 
 
 ---
-### 比什凯克“遗产”足球赛落幕，总统参赛
+### 卡瑟马利耶夫：欧亚经济联盟成员国海外务工公民数量减少6.3%
 
-*2026-12-14 13:41*
+*2026-12-11 13:35*
 
-<div align="center"><img src="https://i3.wp.com/cn.kabar.kg/media/images/image__nQl5ubL.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__42zx2fm.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
-（比什凯克，12月12日，卡巴尔通讯社） 据吉尔吉斯斯坦总统办公厅消息，第十届“遗产”传统五人制足球友谊赛在比什凯克落幕，吉尔吉斯共和国总统萨德尔·扎帕罗夫参赛。
+卡瑟马利耶夫：欧亚经济联盟成员国海外务工公民数量减少6.3%
 
-国家元首在闭幕式上表示，赛事已成为吉尔吉斯斯坦社会生活中的良好传统。
+吉尔吉斯斯坦内阁总理阿德尔别克·卡瑟马利耶夫在莫斯科举行的欧亚政府间理事会会议上表示，2025年在欧亚经济联盟其他成员国工作的公民数量减少6.3%。
 
-萨德尔·扎帕罗夫表示希望赛事传统延续，参赛者能在第11届赛事再相聚。他祝愿各队认真备战、争夺第一名。
+（比什凯克，12月11日，卡巴尔通讯社）
 
-总统还呼吁各年龄段吉尔吉斯斯坦民众积极生活、定期锻炼、重视增进健康。
+他将劳动力自由流动称为联盟的关键成就之一。
 
-他特别关注体育基础设施发展，希望国内运动场地越来越多、医院越来越少，公民更多注重疾病预防、坚持健康生活方式。
+同时，内阁总理强调，必须分析海外务工公民数量减少的原因，并就入境规则问题制定协调一致的解决方案。
 
-比赛结果显示，第一名由“总统队”获得，奖金40万索姆；第二名由“最高议会”队获得，奖金30万索姆；第三名由“信仰”队获得，奖金20万索姆。
-
-“最高议会”队的扎内别克·阿比罗夫被评为赛事最佳球员。“友谊”队的阿德尔詹·图尔苏诺夫以8粒进球成为最佳射手。
-
-需要指出的是，萨德尔·扎帕罗夫在赛事中打进9球，但决定将最佳射手奖项让给阿德尔詹·图尔苏诺夫。
-
-“银行与商业”队的安瓦尔·卡西莫夫被评为最佳守门员。
-
-
----
-### 吉尔吉斯斯坦确定2027年欧亚经济联盟轮值主席国优先方向
-
-*2026-12-11 13:26*
-
-<div align="center"><img src="https://i3.wp.com/cn.kabar.kg/media/images/image__aLMoVbP.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
-
-（比什凯克，12月11日，卡巴尔通讯社） 据吉尔吉斯斯坦内阁消息，吉尔吉斯斯坦内阁总理兼总统办公厅主任阿德尔别克·卡瑟马利耶夫参加了在莫斯科举行的欧亚政府间理事会本年度总结会议。
-
-他在发言中感谢哈萨克斯坦对欧亚经济联盟机构的高效主席国工作，并指出自2027年1月1日起主席国将移交吉尔吉斯共和国。主席国工作的核心活动将是将在比什凯克举行的欧亚经济论坛。
-
-卡瑟马利耶夫强调：“自2027年1月1日起，联盟机构主席国将移交吉尔吉斯共和国。我们非常负责任地接过这一接力棒。”
-
-内阁总理指出，今年前10个月，吉尔吉斯斯坦经济呈现稳定增长。具体而言，国内生产总值增长10.5%，工业产值增长5.2%，农业增长4.7%，建筑业增长超过61.5%。
-
-他还通报了大型基础设施和投资项目的实施情况，同时强调必须通过发展工业潜力和扩大销售市场来巩固已取得的经济增长速度。
-
-谈到交通互联互通问题时，卡瑟马利耶夫指出，各国正投入大量资金发展公路和口岸。但内部路线上的货物滞留和重复检查程序阻碍了预期经济效果的实现。
-
-他说：“我们可以建设现代化道路、改造口岸并引进新技术。但如果货物继续在内部路线上滞留，承运人被迫重复接受检查程序，我们就无法获得预期的经济成果。”
-
-内阁总理指出，合作项目已成为联盟发展的有效务实工具，强调其有效性必须通过具体成果来评估：各国参与生产链的企业数量和在其境内实施的项目数量。
-
-在这方面，他通报，吉尔吉斯斯坦创建的“塔姆奇”特别金融投资区已向欧亚经济联盟成员国投资者开放合作。
-
-内阁总理还提出了未来任务。具体而言，自2027年1月1日起，共同电力市场将以有限形式开始运作，全面启动计划于2029年。此外，明年将生效规范电子商务的法规基础。因此，确保其在联盟所有国家统一适用尤为重要。
-
-卡瑟马利耶夫还特别谈到劳动力自由流动问题，称其为联盟的关键成就之一。他指出，2025年在其他国家工作的公民数量减少了6.3%。据他介绍，必须分析这一趋势的原因，并就入境规则问题制定协调一致的解决方案。
-
-发言最后，卡瑟马利耶夫强调，吉尔吉斯共和国打算确保在欧亚经济联盟机构中实现开放而富有成效的主席国工作。
-
-欧亚政府间理事会会议成果是签署了一系列文件：
-
-《关于暂停、终止（认定无效）和恢复欧亚经济联盟技术法规产品符合性评估文件（包括研究和（或）测试测量协议）效力程序，以及对签发此类文件的认可符合性评估机构采取行动的决定》；
-
-《关于旨在制止不诚信经营主体活动以防止在欧亚经济联盟对设有强制性要求、规则和强制符合性评估程序的产品投放（进口）和（或）流通时出现竞争扭曲风险的综合措施》的指令；
-
-《关于批准农工综合体领域联合合作项目遴选及欧亚经济联盟成员国实施财政支持条例的决定》；
-
-《关于批准欧亚经济联盟数字倡议审议和数字项目实施程序并认定欧亚政府间理事会某些文件失效的决定》；
-
-《关于欧亚政府间理事会下次会议时间和地点的指令》。
-
-
----
-### 吉总理阿德尔别克·卡瑟马利耶夫抵达莫斯科进行工作访问
-
-*2026-12-10 07:29*
-
-<div align="center"><img src="https://i3.wp.com/cn.kabar.kg/media/images/image__anHMdRW.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
-
-吉总理阿德尔别克·卡瑟马利耶夫抵达莫斯科进行工作访问
-
-据吉尔吉斯斯坦内阁消息，吉尔吉斯共和国内阁总理兼总统办公厅主任阿德尔别克·卡瑟马利耶夫抵达俄罗斯联邦莫斯科进行工作访问。
-
-工作访问期间，阿德尔别克·卡瑟马利耶夫将参加吉尔吉斯斯坦-俄罗斯政府间委员会第27次会议、欧亚政府间理事会例行会议以及独联体政府首脑理事会例行会议。
-
-吉尔吉斯斯坦总统扎帕罗夫抵达莫斯科进行工作访问
-
-吉总理阿德尔别克·卡瑟马利耶夫抵达伊朗进行工作访问
+卡瑟马利耶夫与欧亚经济联盟成员国政府首脑共同会见卢卡申科
 
 
 ---
@@ -720,7 +650,7 @@
 
 *2026-12-03 12:21*
 
-<div align="center"><img src="https://i3.wp.com/cn.kabar.kg/media/images/image__ECs4war.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__ECs4war.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 （比什凯克，12月3日，卡巴尔通讯社） 据吉尔吉斯斯坦最高议会新闻处消息，12月2日，最高议会议长马尔伦·马马塔利耶夫在莫斯科会见了俄罗斯联邦总统弗拉基米尔·普京。集体安全条约组织（集安组织）成员国议会议长也参加了会见。
 
@@ -742,11 +672,55 @@
 
 
 ---
+### 最高议会二读通过奥什州农村供水项目
+
+*2026-11-17 13:10*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__tmDfchK.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+
+（比什凯克，11月17日，卡巴尔通讯社） 据吉尔吉斯斯坦议会新闻中心消息，吉尔吉斯斯坦最高议会国际事务、国防、安全和移民委员会二读通过了关于为奥什州农村居民点改善供水和卫生项目融资的法案。融资总额为6670万美元。
+
+该法案规定批准吉尔吉斯共和国与欧亚稳定与发展基金（EFSR）于7月16日在比什凯克签署的协定。
+
+据吉尔吉斯斯坦水资源、农业和加工业部副部长米尔别克·杜伊舍耶夫介绍，该项目旨在为奥什州卡拉苏区和乌兹根区超过17.8万名农村居民提供集中安全饮用水，并改善卫生条件。
+
+融资总额中6000万美元为欧亚稳定与发展基金贷款，另有670万美元为吉尔吉斯斯坦以税费形式提供的配套资金。
+
+贷款期限为20年，含8年宽限期，年利率为1%。
+
+讨论中，议员乌兰·贾安巴耶夫提出了纳奥卡特区库拉托夫乡建设农村医疗点的问 题。阿迪列特·别列科夫关注了托古兹-托罗区卡扎尔曼村的饮用水保障问题，乌兰·巴卡索夫询问了纳伦州居民点饮用水保障水平。
+
+此外，委员会二读还通过了关于批准修改2014年5月29日《欧亚经济联盟条约》议定书的法案。该文件规定在欧亚经济联盟成员国实施农工综合体领域联合合作项目时提供财政支持。该议定书于5月29日在阿斯塔纳最高欧亚经济委员会会议上签署。
+
+
+---
+### 吉尔吉斯斯坦最高议会一读通过加强绿地保护法案
+
+*2026-11-17 12:45*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__UMUODCq.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+
+吉尔吉斯斯坦最高议会一读通过加强绿地保护法案
+
+据吉尔吉斯斯坦议会新闻中心消息，吉尔吉斯斯坦最高议会工业政策、交通、燃料能源综合体、建筑和建设委员会11月16日一读通过了旨在加强居民点绿地保护的法案。
+
+（比什凯克，11月16日，卡巴尔通讯社）
+
+该文件《关于修改吉尔吉斯共和国绿地保护领域部分法规》的发起人为议员达斯坦·别克舍夫、卡雷别克·乌鲁·乌卢克别克、扎内别克·阿比罗夫和翁别塔雷·克德拉利耶夫。
+
+达斯坦·别克舍夫指出，该法案规定禁止缩减公园和街心花园面积，采取措施防止非法砍伐树木，并加重对此类行为的责任。
+
+此外，文件要求每砍伐一棵树须补种五棵树苗，并养护三年。
+
+法案还提议引入绿地数字化清点，建立公开电子登记册，并确保灌溉管网得到保护。
+
+
+---
 ### 2026多彩贵州·第十九届中国原生态国际摄影大展启动吉尔吉斯斯坦巡展
 
 *2026-12-15 15:32*
 
-<div align="center"><img src="https://i3.wp.com/cn.kabar.kg/media/images/image__tZQz69I.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__tZQz69I.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 （比什凯克，12月15日，卡巴尔通讯社） 2026多彩贵州·第十九届中国原生态国际摄影大展于12月14日在吉尔吉斯斯坦比什凯克国立大学启动海外巡展，向当地观众展示中国贵州省的自然风光、文化底蕴与日常生活。
 
@@ -766,7 +740,7 @@
 
 *2026-12-15 14:04*
 
-<div align="center"><img src="https://i3.wp.com/cn.kabar.kg/media/images/image__Y43miSE.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__Y43miSE.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 据吉尔吉斯斯坦文化、信息和青年政策部消息，12月14日，国家青年剧院“乌丘尔”舞台上首演了根据法国作家安托万·德·圣埃克苏佩里同名作品改编的《小王子》。
 
@@ -786,7 +760,7 @@
 
 *2026-12-15 08:50*
 
-<div align="center"><img src="https://i3.wp.com/cn.kabar.kg/media/images/image__GCtPnOD.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__GCtPnOD.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 据吉尔吉斯斯坦文化、信息和青年政策部消息，12月13日，比什凯克举行了钦吉斯·艾特玛托夫奖章颁发仪式。
 
@@ -814,7 +788,7 @@
 
 *2026-12-14 15:13*
 
-<div align="center"><img src="https://i3.wp.com/cn.kabar.kg/media/images/image__iyijDF7.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__iyijDF7.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 （比什凯克，12月14日，卡巴尔通讯社） 据吉尔吉斯斯坦电影工作者联盟消息，首届吉尔吉斯国家电影节于12月12日至15日在比什凯克举行。
 
@@ -838,7 +812,7 @@
 
 *2026-12-14 13:51*
 
-<div align="center"><img src="https://i3.wp.com/cn.kabar.kg/media/images/image__pv9x1w0.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__pv9x1w0.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 比什凯克在国家文学日缅怀钦吉斯·艾特马托夫
 
@@ -856,7 +830,7 @@
 
 *2026-12-11 14:37*
 
-<div align="center"><img src="https://i3.wp.com/cn.kabar.kg/media/images/image__mWWprqJ.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__mWWprqJ.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 （比什凯克，12月11日，卡巴尔通讯社） 据俄罗斯国立赫尔岑师范大学新闻处消息，吉尔吉斯斯坦作家钦吉斯·艾特玛托夫中心在圣彼得堡俄罗斯国立赫尔岑师范大学揭幕。
 
@@ -878,7 +852,7 @@
 
 *2026-12-11 14:32*
 
-<div align="center"><img src="https://i3.wp.com/cn.kabar.kg/media/images/image__W3yAf5X.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__W3yAf5X.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 （比什凯克，12月11日，卡巴尔通讯社） 据吉尔吉斯斯坦文化、信息和青年政策部消息，加帕尔·艾季耶夫吉尔吉斯国家造型艺术博物馆宣布举办“橱柜里的博物馆”在线展览竞赛，吉尔吉斯斯坦民众可借此讲述家中珍藏的独特物品。
 
@@ -900,7 +874,7 @@
 
 *2026-12-11 13:51*
 
-<div align="center"><img src="https://i3.wp.com/cn.kabar.kg/media/images/image__CCgan1O.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__CCgan1O.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 总统队在“遗产”赛事中与“体育能手”队战平
 
@@ -920,7 +894,7 @@
 
 *2026-12-09 14:46*
 
-<div align="center"><img src="https://i3.wp.com/cn.kabar.kg/media/images/image__vugwZHi.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__vugwZHi.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 （比什凯克，12月9日，卡巴尔通讯社） 据吉尔吉斯斯坦最高议会消息，议员塔莱别克·马萨比罗夫祝贺吉尔吉斯斯坦柔道选手达尼亚尔·梅利索夫在东京（日本）大满贯赛上夺冠，并指出其在国际赛场上的出色表现。
 
@@ -944,7 +918,7 @@
 
 *2026-12-15 13:47*
 
-<div align="center"><img src="https://i3.wp.com/cn.kabar.kg/media/images/image__s7AiQwe.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__s7AiQwe.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 （比什凯克，12月15日，卡巴尔通讯社） 吉尔吉斯斯坦的通胀水平仍是经济和社会政策的现实问题。这是因为日用品和服务价格上涨对居民收入来源、购买力、家庭预算和企业支出产生负面影响。尽管收入增长，但其中相当一部分被通胀“吞噬”，这在当前引发积极讨论。因此，当局正采取相应措施抑制价格并保护居民免受通胀后果影响。具体采取了哪些措施？
 
@@ -990,7 +964,7 @@
 
 *2026-12-15 08:30*
 
-<div align="center"><img src="https://i3.wp.com/cn.kabar.kg/media/images/image__KSOuP8L.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__KSOuP8L.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 （比什凯克，12月14日，卡巴尔通讯社） 自12月初以来，吉尔吉斯斯坦频繁而大量地谈论制裁。据媒体泄露和网络流传的数据，欧盟可能对一个或两个交易引起怀疑的银行实施限制。上周，外交部长热恩别克·库卢巴耶夫在最高议会就这一主题作出解释，向议员说明了欧盟诉求的实质。
 
@@ -1028,7 +1002,7 @@
 
 卡巴尔通讯社新闻中心将于2026年10月1日举行新闻发布会。 10:00——“教育系统腐败预防” 参会人员： 杜伊申·阿卜德马纳波维奇·阿基姆扎诺夫，吉尔吉斯斯坦基础教育部法律保障处处长； 阿尔滕别克·埃尔基姆别科维奇·埃尔基姆别科夫，吉尔吉斯斯坦基础教育部教育及补充教育处处长； 古丽扎·努尔别科夫娜·科乔尔巴耶娃，数字化转型处首席专家。
 
-<div align="center"><img src="https://i3.wp.com/cn.kabar.kg/media/images/image__R1rDY9g.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__R1rDY9g.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 卡巴尔新闻发布会：10月1日10时“教育系统腐败预防”
 
@@ -1048,7 +1022,7 @@
 
 2026年1月15日，卡巴尔通讯社将举行新闻发布会。 时间：11:00，主题：“第六届世界游牧民族运动会的筹备工作及体育赛事安排” 出席嘉宾： 卡兹别克·伊利亚斯卡罗维奇·莫尔达日耶夫，吉尔吉斯共和国国家体育与体育文化署署长； 努尔苏尔坦·努尔兰诺维奇·阿德诺夫，世界游牧民族运动会国际秘书处负责人。
 
-<div align="center"><img src="https://i3.wp.com/cn.kabar.kg/media/images/image__URRfsuy.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__URRfsuy.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 发布会(1月15日11:00)预告：第六届世界游牧民族运动会筹备与赛事安排
 
@@ -1080,7 +1054,7 @@
 
 预告：卡巴尔通讯社新闻发布会 2025年11月21日 14:00 – "中吉'护心2025'项目（ «Защита сердца 2025» ）" 参会人员： 中方外科医生： Shao Rong, Liu Wei, Wang Lu, Miao Peng, Zou Yifang, Shu Ruo 艾布拉克·朱马克， "护心"慈善基金会主任。
 
-<div align="center"><img src="https://i3.wp.com/cn.kabar.kg/media/images/424_wO.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2F424_wO.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 发布会预告：11月21日 14:00 – "中吉'护心2025'项目"
 
@@ -1102,7 +1076,7 @@
 
 *2026-12-04 15:34*
 
-<div align="center"><img src="https://i3.wp.com/cn.kabar.kg/media/images/image__TTTuoVX.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__TTTuoVX.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 （比什凯克，12月4日，卡巴尔通讯社） 吉尔吉斯斯坦中央选举委员会主席滕奇克·沙伊纳扎罗夫回答了有关总统选举组织、竞选宣传规则和候选人登记的问题。以下为发布在委员会网站上的专访全文。
 
@@ -1146,7 +1120,7 @@
 
 *2026-11-18 13:19*
 
-<div align="center"><img src="https://i3.wp.com/cn.kabar.kg/media/images/image__rLWWz7D.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__rLWWz7D.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 （比什凯克，11月17日，卡巴尔通讯社） 许多吉尔吉斯斯坦年轻人正在国外学习、积累新经验。努尔苏丹和别克苏丹这对双胞胎兄弟就是其中之一。目前他们在位于中国克拉玛依市的中国石油大学学习。在接受卡巴尔通讯社采访时，这对双胞胎讲述了海外求学的特点、学生生活以及未来规划。
 
@@ -1198,7 +1172,7 @@
 
 *2026-11-30 19:59*
 
-<div align="center"><img src="https://i3.wp.com/cn.kabar.kg/media/images/27815.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2F27815.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 （比什凯克，11月30日，卡巴尔通讯社）中国知名博主陶陶爱马（Taotaoaima）近日抵达吉尔吉斯斯坦，准备参加伊塞克湖旅游综合体“阿拉套度假区”的开业活动。她在社交媒体上的账号拥有约300万粉丝。吉尔吉斯斯坦总统办公厅信息政策局局长戴尔别克·奥伦别科夫在社交媒体上发布了这一消息。 他表示，届时还将有多位知名外国嘉宾和博主前来参加开业活动，他们发布的内容在国际上具有较高关注度。 奥伦别科夫指出，陶陶爱马以拍摄骑马表演视频而闻名。此前，这位博主曾通过Instagram与他取得联系，并表示自己一直梦想着到吉尔吉斯斯坦旅行，在这里拍摄有趣的视频。 陶陶爱马本人表示，这是她第一次来到吉尔吉斯斯坦，她早就希望能够到访这个国家。她说，自己通过互联网了解了许多有关吉尔吉斯斯坦的信息，这里的自然风光和山脉一直令她十分向往。 她表示：“我在中国有很多吉尔吉斯斯坦朋友，我们相处得很好。这次我想拍摄吉尔吉斯斯坦的马匹、金雕和美丽的自然风光，然后将视频分享到社交媒体上，让更多人了解这个国家，并来到这里旅游。” 奥伦别科夫表示，预计将有数十名外国博主参加“阿拉套度假区”开业活动，并向各自的国际受众介绍这一旅游综合体。
 
@@ -1210,7 +1184,7 @@
 
 过去五年，纳伦州在住房建设、交通、能源和文化领域实施了一系列项目。 吉尔吉斯斯坦总统办公厅信息政策局局长达伊尔别克·奥伦别科夫在社交媒体发布的视频中介绍了近期大规模基础设施和社会改造情况。 据视频介绍，纳伦市中心新落成一座现代化文化中心，成为当地居民期盼已久的聚集场所。 此外，该地区住房建设蓬勃发展：纳伦市建成216套住房的住宅楼，科奇科尔建成217套住房的住宅楼，使数百个家庭改善了居住条件...
 
-<div align="center"><img src="https://i3.wp.com/cn.kabar.kg/media/images/image__SpRcJ0h.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__SpRcJ0h.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 过去五年，纳伦州在住房建设、交通、能源和文化领域实施了一系列项目。
 
@@ -1248,7 +1222,7 @@
 
 *2026-09-08 12:52*
 
-<div align="center"><img src="https://i3.wp.com/cn.kabar.kg/media/images/image__B8wSbAz.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__B8wSbAz.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 据吉尔吉斯斯坦国家投资署发布的消息，俄罗斯投资者讨论了参与“阿斯曼”生态城项目实施的可能性。
 
@@ -1302,7 +1276,7 @@
 
 *2026-12-12 15:20*
 
-<div align="center"><img src="https://i3.wp.com/cn.kabar.kg/media/images/image__Lf0zJUm.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__Lf0zJUm.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 吉尔吉斯斯坦拟将“阿拉套度假区”纳入欧亚山地度假区联盟
 
@@ -1334,7 +1308,7 @@
 
 *2026-12-07 22:00*
 
-<div align="center"><img src="https://i3.wp.com/cn.kabar.kg/media/images/image__1ZBkPi4.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__1ZBkPi4.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 在伊塞克湖州，大型山地集群“阿拉套度假区”一期已经开始运行。在日尔加兰山谷，目前已开放47公里的滑雪道和6条缆车。未来计划建设度假基础设施，使其能够每年接待多达200万游客，并为数千人提供就业岗位。
 
@@ -1420,7 +1394,7 @@
 
 *2026-12-08 08:41*
 
-<div align="center"><img src="https://i3.wp.com/cn.kabar.kg/media/images/image__574RW1l.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__574RW1l.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 阿扎玛特·卡德拉利耶夫被免去总统办公厅副主任职务
 
@@ -1436,7 +1410,7 @@
 
 *2026-11-23 11:05*
 
-<div align="center"><img src="https://i3.wp.com/cn.kabar.kg/media/images/image__gripNlc.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__gripNlc.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 扎米尔别克·纳德尔别科夫被任命为紧急情况部副部长
 
@@ -1490,7 +1464,7 @@
 
 据哈萨克国际通讯社报道，12月15日（周二）国际油价小幅下跌。 具体而言，美国WTI原油价格下跌55美分，跌幅0.71%，至每桶76.97美元。 布伦特原油期货下跌0.11美元，跌幅0.13%，至每桶84.67美元。 跌幅最明显的是俄罗斯乌拉尔原油，价格下跌9.49美元，跌幅12.72%，至每桶65.12美元。
 
-<div align="center"><img src="https://i3.wp.com/cn.kabar.kg/media/images/image__3ukPMY7.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__3ukPMY7.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 据哈萨克国际通讯社报道，12月15日（周二）国际油价小幅下跌。
 
@@ -1510,7 +1484,7 @@
 
 距离新年仅剩数周。莫斯科红场洋溢着节日临近的氛围。 卡巴尔通讯社记者米尔兰·扎内别科夫拍摄了俄罗斯首都最著名地点之一的氛围。 广场吸引着市民和游客，成为散步和拍照留念的场所。
 
-<div align="center"><img src="https://i3.wp.com/cn.kabar.kg/media/images/image__hlIMSOl.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__hlIMSOl.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 新年前夕的莫斯科红场——卡巴尔通讯社图片
 
@@ -1738,7 +1712,7 @@
 
 *2026-11-25 11:43*
 
-<div align="center"><img src="https://i3.wp.com/cn.kabar.kg/media/images/image__Z3bV4AI.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__Z3bV4AI.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 吉尔吉斯斯坦内务部长与乌兹别克斯坦大使讨论合作问题
 

@@ -164,7 +164,7 @@
 
 *2026-12-16 12:38｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/395fca2fc51e7e20be062f4a88b6153a.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F395fca2fc51e7e20be062f4a88b6153a.jpg&q=75"></div>
 
 (澳門電台消息) 國家主席習近平在邁阿密多拉爾莊園應邀出席美國總統特朗普舉行的晚宴，兩國元首就中美關係及共同關心的問題深入交換意見，達成重要共識。
 
@@ -220,7 +220,7 @@
 
 *2026-12-14 14:36｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/95c71bfb93f333d58f144f04458a8556.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F95c71bfb93f333d58f144f04458a8556.png&q=75"></div>
 
 係瞓唔好定情緒警號？打破標籤快求助！
 
@@ -232,11 +232,31 @@
 
 
 ---
+### 吳惠嫻提4點推深合區實現次階段建設目標
+
+*2026-12-16 21:14｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd83d5bb57e1d4bb112f37fcc9dc24d5a.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fef0cdbf57d841e1510979b24775e1170.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fcdca0d77b9aa616327c057559ea9a308.jpg&q=75"></div>
+
+(澳門電台消息) 珠海市政府、橫琴粵澳深合區執委會 2026年聯席會議在橫琴召開，交流珠琴澳跨境航空物流合作、珠琴人才協同發展合作等議題。澳門特區經濟財政司司長、深合區執委會主任吳惠嫻，珠海市委副書記、市長吳澤桐共同主持會議。
+
+吳惠嫻表示，雙方將推動深合區如期實現第 2階段建設目標，力促澳門經濟適度多元發展取得更加顯著成效。她提出 4方面工作重點，包括強化聯合招商和企業培育，推動三地產業規模做大做強；優化公共服務供給，共同推進廣珠(澳)高鐵鶴洲至橫琴段等重大基礎設施建設，推動教育、醫療等社保服務銜接和提質升級；強化規則銜接和機制對接，以及拓展對外開放與引才聚智空間。
+
+吳澤桐稱，要緊扣 “澳門+橫琴”新定位，全力支持深合區第 2階段建設，加快建設深合區對外通道，強化一體化招商，同心同向解決發展中的問題。以琴澳一體化推動粵港澳大灣區市場一體化，促進澳門經濟適度多元發展，更好服務“一國兩制”實踐行穩致遠。
+
+會上並舉行珠琴瓊八方社會信用體系建設戰略合作協議簽約儀式，以及 “一程多站”精品旅遊線路發布儀式，推動跨區域信用互聯互通和珠琴澳文旅合作。(李惠珊 黃翠婷)
+
+
+---
 ### 菲律賓中部發生海龜大規模死亡事件
 
 *2026-12-16 20:44｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/bb52dff2c64875b45a7fa0b905f39f00.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fbb52dff2c64875b45a7fa0b905f39f00.jpg&q=75"></div>
 
 (澳門電台消息) 菲律賓當地媒體報道，菲中部朗布隆省連日發現 159隻死亡海龜，包括玳瑁和綠海龜等珍稀海龜物種。
 
@@ -248,9 +268,9 @@
 
 *2026-12-16 20:41｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/2a4a6b5e8e0bc13226444e2bdb60986f.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F2a4a6b5e8e0bc13226444e2bdb60986f.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/2cff78d6f9207ec415f4e2e1bb2314cc.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F2cff78d6f9207ec415f4e2e1bb2314cc.jpg&q=75"></div>
 
 (澳門電台消息) 衛生局接獲內地通報 1例曾訪澳的登革熱確診病例，近日將在路氹美獅美高梅酒店、科大醫院附近一帶風險區域採取滅蚊措施。
 
@@ -262,11 +282,11 @@
 
 *2026-12-16 20:30｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/9a6f6cb39a08a976669d5a959e71ce73.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F9a6f6cb39a08a976669d5a959e71ce73.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/5b7feb433190e01c77ad95e7ced2fd31.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F5b7feb433190e01c77ad95e7ced2fd31.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/93138c24a0b4a13e75d91e9bc89295b5.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F93138c24a0b4a13e75d91e9bc89295b5.jpg&q=75"></div>
 
 (澳門電台專稿) 粵港澳大灣區主題系列電視劇《家在澳門》在央視開播。這部都市青春劇以澳門老街鄰里生活為底色，講述 4位澳門本土青年在大灣區融合發展浪潮中的追夢成長、雙向奔赴的青春故事。在澳門回歸祖國 27周年之際，將澳門本土創作成果與城市發展故事呈現國家級螢幕上。請點擊收聽鄭婉英報道。
 
@@ -276,9 +296,9 @@
 
 *2026-12-16 20:30｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/4b95661c4bc6deaea91cc213740c45d0.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F4b95661c4bc6deaea91cc213740c45d0.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/4eb7aaf20f1bb7468389ef5f7e6e5be3.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F4eb7aaf20f1bb7468389ef5f7e6e5be3.jpg&q=75"></div>
 
 (澳門電台消息) 為與居民及旅客歡度除夕，攜手迎接2027年來臨，“2026澳門除夕倒數演唱會”及“2026氹仔除夕倒數晚會”將於12月31日晚上分別在澳門西灣湖廣場及氹仔龍環葡韻舉行。屆時，內地及香港著名歌手、本澳歌手及樂隊，以及多個本澳藝團與居澳社群輪番獻藝，以精彩歌舞及舞台表演與居民共同迎接新一年的來臨。
 
@@ -302,23 +322,23 @@
 
 *2026-12-16 20:05｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/1cbe8a16afa3a59188963f06e3ede255.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1cbe8a16afa3a59188963f06e3ede255.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/69d1b011081632c73f798fb36346c5e9.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F69d1b011081632c73f798fb36346c5e9.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/9bbeff7200e937b7667c77a84b921654.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F9bbeff7200e937b7667c77a84b921654.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/1da034e0e9de235c1a8f45c3637c661a.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1da034e0e9de235c1a8f45c3637c661a.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/5e23de9de09e705dfc72d80f33eb0ab8.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F5e23de9de09e705dfc72d80f33eb0ab8.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/d9ec0210d0a29fd2228a253a5c79c2ef.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd9ec0210d0a29fd2228a253a5c79c2ef.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/0be4580f9ca3410230ba10b80f855293.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F0be4580f9ca3410230ba10b80f855293.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b6c45ee9c7b56a757f72a569c0c99bf5.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb6c45ee9c7b56a757f72a569c0c99bf5.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/616e37e02034889526f23d2d5b772ec0.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F616e37e02034889526f23d2d5b772ec0.jpg&q=75"></div>
 
 (澳門電台消息) 鮑思高青年服務網絡舉行青年夥伴嘉許禮，今年 (2026年)逾 90個機構及個人獲嘉許，以表揚他們對青年成長的支持。
 
@@ -330,7 +350,7 @@
 
 *2026-12-16 19:40｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/cc0451f919e734c1678fe9bf3de3bd08.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fcc0451f919e734c1678fe9bf3de3bd08.jpg&q=75"></div>
 
 (澳門電台消息) 國家主席習近平就塞爾維亞軍工廠爆炸，造成重大傷亡，向塞爾維亞代總統丘皮奇致慰問電。
 
@@ -986,11 +1006,11 @@ NBA常規賽，聖安東尼奧馬刺作客 4分險勝克里夫蘭騎士，贏 11
 
 *2026-12-16 12:12｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/aff142681bfdbd97d280949694ad8073.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Faff142681bfdbd97d280949694ad8073.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/57d7e2c025fa7697b8c97f408f61ba63.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F57d7e2c025fa7697b8c97f408f61ba63.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f9496f51c5eb971133029feffcf7d3e4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff9496f51c5eb971133029feffcf7d3e4.jpg&q=75"></div>
 
 (澳門電台消息) 教育及青年發展局局長龔志明受訪表示，明年 (2027年)將推出全新國家安全教育學習之旅計劃，結合愛國主義教育基地，推行更多適合澳門的愛國主義教育活動。
 
@@ -1002,19 +1022,19 @@ NBA常規賽，聖安東尼奧馬刺作客 4分險勝克里夫蘭騎士，贏 11
 
 *2026-12-16 12:09｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f6749456530caee773d2e6ba19d72de5.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff6749456530caee773d2e6ba19d72de5.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/c5f58481e7357080f82c97d696b59640.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fc5f58481e7357080f82c97d696b59640.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f24fb4ae654e75573d810f94cb321350.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff24fb4ae654e75573d810f94cb321350.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/0078a36fa9b6ab3dd4e93d5c92d53c3e.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F0078a36fa9b6ab3dd4e93d5c92d53c3e.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/d1f3658ef304dec0735b33d276a8ee33.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd1f3658ef304dec0735b33d276a8ee33.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f1087c276e26d7522ad9730bed73f7df.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff1087c276e26d7522ad9730bed73f7df.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/41e3c5e8a463e848327c95db2d6e745e.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F41e3c5e8a463e848327c95db2d6e745e.jpg&q=75"></div>
 
 (澳門電台消息) 海事博物館館長薛啓善受訪時表示，今年(2026年) 1-11月入館人流累計突破 21萬人次，已超越去年(2025年)全年的 18萬至 19萬人次，並創新高；而館內人流以旅客佔比最多，他相信受鄰近世遺景點媽閣廟及媽閣塘片區帶動。
 
@@ -1028,7 +1048,7 @@ NBA常規賽，聖安東尼奧馬刺作客 4分險勝克里夫蘭騎士，贏 11
 
 *2026-12-16 12:04｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/08256902e0c46edbedaa4df18f166624.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F08256902e0c46edbedaa4df18f166624.jpg&q=75"></div>
 
 (澳門電台消息) 吉林省委常委、統戰部部長邱江涉嫌嚴重違紀違法，正接受中央紀委國家監委紀律審查和監察調查。 (鄭婉英 梁舒婷)
 
@@ -1038,7 +1058,7 @@ NBA常規賽，聖安東尼奧馬刺作客 4分險勝克里夫蘭騎士，贏 11
 
 *2026-12-16 11:43｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/375abbe0cb3a455d1c342cfafc422d55.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F375abbe0cb3a455d1c342cfafc422d55.jpeg&q=75"></div>
 
 (澳門電台消息) 12個“健康加油站”週六 (19日)起暫停常規服務。
 
@@ -1050,9 +1070,9 @@ NBA常規賽，聖安東尼奧馬刺作客 4分險勝克里夫蘭騎士，贏 11
 
 *2026-12-16 11:36｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/fa32cde07868edf8b09dd171c3863593.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ffa32cde07868edf8b09dd171c3863593.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/2d333d3e82263a8fda496b722e264873.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F2d333d3e82263a8fda496b722e264873.jpg&q=75"></div>
 
 (澳門電台消息) 本台時事節目《澳門講場》探討澳門特色夜經濟。街總片區發展中心副總監蔡志成表示，中心在每一片區舉辦的活動都有定調明晰主題，其中福隆新街片區的活動偏向夜經濟，希望能帶動周邊商戶受惠，而今年(2026年) 5月及 9月舉辦的微醺活動，帶動周邊消費增長超過 7成。他透露明年計劃以新中式包裝福隆新街片區一帶，除了舉辦活動，亦會投入硬件資源，希望令區內有不同的改造。蔡志成又稱，不同片區活動舉辦後，確實能帶動人員分流至周邊社區，顯示片區活動具有成效。
 
@@ -1064,15 +1084,15 @@ NBA常規賽，聖安東尼奧馬刺作客 4分險勝克里夫蘭騎士，贏 11
 
 *2026-12-16 11:28｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/bcaaa2ce86923eea310c8c7a29748fee.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fbcaaa2ce86923eea310c8c7a29748fee.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/60985e4a484dd81530f642e4e84ff62e.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F60985e4a484dd81530f642e4e84ff62e.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/91edb2e7454a9c12bf3065776dbf38ab.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F91edb2e7454a9c12bf3065776dbf38ab.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/8c510d1f7f662180b6d9b2eaae7a8dae.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F8c510d1f7f662180b6d9b2eaae7a8dae.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/ba21983b44abaef50966e460b5ab0c47.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fba21983b44abaef50966e460b5ab0c47.jpg&q=75"></div>
 
 (澳門電台消息) 沙梨頭南街停車場啟用，由現有泊車區重整而成，提供 35個電單車泊位，實施“首15分鐘免費”及“半小時收費”。
 
@@ -1086,9 +1106,9 @@ NBA常規賽，聖安東尼奧馬刺作客 4分險勝克里夫蘭騎士，贏 11
 
 *2026-12-16 11:15｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f970f3659c053345f6e936966c3bd19f.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff970f3659c053345f6e936966c3bd19f.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/254e652d882e746052985609add18f8c.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F254e652d882e746052985609add18f8c.jpg&q=75"></div>
 
 (澳門電台消息) 俄羅斯與烏克蘭啟動衝突以來最大規模交換戰俘行動，首階段各自移交 500人。
 
@@ -1122,9 +1142,9 @@ NBA常規賽，聖安東尼奧馬刺作客 4分險勝克里夫蘭騎士，贏 11
 
 *2026-12-16 11:05｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/bc0fa65a1dfdb1bc16a227ab27076fe3.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fbc0fa65a1dfdb1bc16a227ab27076fe3.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/82a3fc6a2510e221bbfcd02a03bfa1e2.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F82a3fc6a2510e221bbfcd02a03bfa1e2.png&q=75"></div>
 
 (澳門電台消息) 2027年度行車稅將在 2027年 1月 1日至 3月 31日期間徵收。市民可透過局方網頁或“一戶通”、“商社通”、“澳門出行”、身份證明局自助服務機、“澳政易”自助服務機，或親臨交通事務局、市政署或財政局轄下指定地點繳交。
 
@@ -1136,7 +1156,7 @@ NBA常規賽，聖安東尼奧馬刺作客 4分險勝克里夫蘭騎士，贏 11
 
 *2026-12-16 10:52｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/a3215849f06298d2210484169fcd364e.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa3215849f06298d2210484169fcd364e.jpg&q=75"></div>
 
 (澳門電台消息) 保安司司長陳子勁接受澳廣視專訪表示，面對複雜多變的社會環境，無論在應對極端天氣的民防調度、防範電訊網絡詐騙或推進智慧通關，均希望有更大突破，透過科技賦能作前瞻研判、精準預警讓安全工作能夠“治未病”，將各類風險隱患消除在萌芽狀態。
 
@@ -1148,7 +1168,7 @@ NBA常規賽，聖安東尼奧馬刺作客 4分險勝克里夫蘭騎士，贏 11
 
 *2026-12-16 10:50｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/505f57a4d7454084be499ca7a51f2836.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F505f57a4d7454084be499ca7a51f2836.jpg&q=75"></div>
 
 (澳門電台消息) 江西省撫州市發生致命車禍，造成 6人死亡。
 
@@ -1160,7 +1180,7 @@ NBA常規賽，聖安東尼奧馬刺作客 4分險勝克里夫蘭騎士，贏 11
 
 *2026-12-16 10:46｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/0a36a15ce4365e489a526371a0cae2ce.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F0a36a15ce4365e489a526371a0cae2ce.jpg&q=75"></div>
 
 (澳門電台消息) 在韓國出生的雌性雙胞胎大熊貓“睿寶”和“輝寶”平安回國，昨晚 (15日) 抵達成都天府國際機場，隨後轉運至中國大熊貓保護研究中心綿陽基地隔離檢疫至少 30天。
 
@@ -1184,7 +1204,7 @@ NBA常規賽，聖安東尼奧馬刺作客 4分險勝克里夫蘭騎士，贏 11
 
 *2026-12-16 10:15｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/4c06a65c75c698146268a53d80ef4797.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F4c06a65c75c698146268a53d80ef4797.jpg&q=75"></div>
 
 (澳門電台消息) 校園綜合管理與電子學習平台eClass遭惡意網絡攻擊，教育及青年發展局建議正使用校本eClass系統的學校啟動應變機制，包括需採取預防性下線措施；採用其他途徑與家長保持聯繫和處理校務工作。
 
@@ -1238,7 +1258,7 @@ NBA常規賽，聖安東尼奧馬刺作客 4分險勝克里夫蘭騎士，贏 11
 
 *2026-12-16 09:58｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/555b84b880a99a722a6d8195e39050e5.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F555b84b880a99a722a6d8195e39050e5.jpg&q=75"></div>
 
 (澳門電台消息) 本台時事節目《澳門講場》探討澳門特色夜經濟。出席的旅遊企業協會副理事長胡玉沛稱，要延長旅客留澳時間，將“過客”變成過夜客，現時很多境外旅行社仍將澳門包裝成訪港期間一天遊自費選項，有需要建立澳門夜間項目印象，令旅客主動留澳過夜。他亦建議在不擾民的情況下，研究規劃夜遊東望洋燈塔，從而帶動周邊地區夜間經濟。
 
@@ -1254,7 +1274,7 @@ NBA常規賽，聖安東尼奧馬刺作客 4分險勝克里夫蘭騎士，贏 11
 
 *2026-12-16 09:53｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/266e592c97d3f13d77def4dcd39a24c1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F266e592c97d3f13d77def4dcd39a24c1.jpg&q=75"></div>
 
 (澳門電台消息) 烏克蘭總統澤連斯基稱，若有助於結束與俄羅斯的戰事，他願意下台且不再尋求連任。
 
@@ -1268,9 +1288,9 @@ NBA常規賽，聖安東尼奧馬刺作客 4分險勝克里夫蘭騎士，贏 11
 
 *2026-12-16 08:51｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/ed0bbe91650047768d9062d2b0b5a42b.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fed0bbe91650047768d9062d2b0b5a42b.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/1291b59b1d06da601a3b0b7cb55f1f07.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1291b59b1d06da601a3b0b7cb55f1f07.jpg&q=75"></div>
 
 (澳門電台消息) 國家主席習近平在邁阿密出席 20國集團峰會期間會見巴西總統盧拉，稱中方願同巴方深化人工智能、關鍵礦產、衛星通信、金融等重點合作。
 
@@ -1284,7 +1304,7 @@ NBA常規賽，聖安東尼奧馬刺作客 4分險勝克里夫蘭騎士，贏 11
 
 *2026-12-16 08:48｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/40a8d302dab359e3333275759cc8363c.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F40a8d302dab359e3333275759cc8363c.jpg&q=75"></div>
 
 (澳門電台消息) 行政長官批示，指定司法警察局局長薛仲明當然兼任維護國家安全委員會秘書處副秘書長，另以定期委任方式委任賴文威全職擔任國安委秘書處副秘書長，助理秘書長由保安司司長辦公室顧問許秋雲兼任，3人任期均自本月(12月) 20日起，而賴文威和許秋雲為期1年。
 
@@ -1296,7 +1316,7 @@ NBA常規賽，聖安東尼奧馬刺作客 4分險勝克里夫蘭騎士，贏 11
 
 *2026-12-16 08:24｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/c4500ff63446553d5dc9da54efc8aedf.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fc4500ff63446553d5dc9da54efc8aedf.jpg&q=75"></div>
 
 (澳門電台消息) 氣象局預料受東北季風補充影響，本澳今日起至週五 (16至18日)以多雲為主及間中有雨，早晚天氣清涼，氣溫乎介 14°C至 20°C。展望一道冷鋒將於週末抵達華南沿岸，週六稍後雨勢漸轉頻密，氣溫下降，最低溫 12℃。
 
@@ -1308,7 +1328,7 @@ NBA常規賽，聖安東尼奧馬刺作客 4分險勝克里夫蘭騎士，贏 11
 
 *2026-12-16 07:50｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/04dee3c432d759e7f51f0807d3da3b61.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F04dee3c432d759e7f51f0807d3da3b61.jpg&q=75"></div>
 
 (澳門電台消息) 國家主席習近平在邁阿密同美國總統特朗普舉行會晤，是中美元首年內第 4次會晤。
 
@@ -1320,9 +1340,9 @@ NBA常規賽，聖安東尼奧馬刺作客 4分險勝克里夫蘭騎士，贏 11
 
 *2026-12-16 07:26｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/a8a9c7a7fde1c0941eeb867ca049a9a4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa8a9c7a7fde1c0941eeb867ca049a9a4.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/42792d039799d9f79353d6117fb09313.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F42792d039799d9f79353d6117fb09313.jpg&q=75"></div>
 
 (澳門電台消息) 一連 2天在美國邁阿密舉行的 20國集團(G20)峰會閉幕，英國正式接棒成為新任輪值主席國。會議發表巴西拒絕簽署的《多拉爾宣言》，內容涵蓋促進全球經濟增長、能源、創新及貿易。
 
@@ -1336,7 +1356,7 @@ NBA常規賽，聖安東尼奧馬刺作客 4分險勝克里夫蘭騎士，贏 11
 
 *2026-12-16 07:20｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/48a1a361ebb8ea36820b379040875994.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F48a1a361ebb8ea36820b379040875994.jpg&q=75"></div>
 
 (澳門電台消息) 中國常駐聯合國代表傅聰在紐約聯合國總部舉行的人工智能主題會議上代表“全球治理之友小組”作共同發言，建議構建負責任的人工智能治理體系。
 
@@ -1370,7 +1390,7 @@ NBA常規賽，聖安東尼奧馬刺作客 4分險勝克里夫蘭騎士，贏 11
 
 *2026-12-16 06:46｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/38774c1c785842ead30cf2ea040af31e.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F38774c1c785842ead30cf2ea040af31e.jpg&q=75"></div>
 
 (澳門電台消息) 在美國邁阿密舉行的 20國集團(G20)峰會閉幕。國家主席習近平在第 2天會議上，圍繞“能源富足”和“創新”議題發表重要講話。
 
@@ -1384,7 +1404,7 @@ NBA常規賽，聖安東尼奧馬刺作客 4分險勝克里夫蘭騎士，贏 11
 
 *2026-12-16 06:03｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e686f01db34926b7881959197487ae3e.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe686f01db34926b7881959197487ae3e.jpg&q=75"></div>
 
 (澳門電台消息) 司法警察局發出緊急提示，指出廣泛應用於中小學及幼稚園的校園綜合管理與電子學習平台“eClass”證實遭受惡意網絡攻擊，建議本澳各校立即審視校內系統使用情況。如正使用“eClass”系統，應即時暫停使用，直至系統開發商完成全面修復並確認安全後，才可重新啟用。同時校方應密切留意系統異常狀況，加強日常網絡安全防護。
 
@@ -1396,7 +1416,7 @@ NBA常規賽，聖安東尼奧馬刺作客 4分險勝克里夫蘭騎士，贏 11
 
 *2026-12-16 06:02｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/7565754fb0f5287d2101b3dc7ee69a89.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F7565754fb0f5287d2101b3dc7ee69a89.jpg&q=75"></div>
 
 (澳門電台消息) 羅理基博士大馬路近皇家金堡酒店有電單車懷疑自炒，消防稱，年約 30歲男駕駛者受傷，送院搶救。
 
@@ -1408,7 +1428,7 @@ NBA常規賽，聖安東尼奧馬刺作客 4分險勝克里夫蘭騎士，贏 11
 
 *2026-12-16 00:05｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/89061cb383c61926c0291dd858517eae.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F89061cb383c61926c0291dd858517eae.jpg&q=75"></div>
 
 (澳門電台消息) 央視報導，國家主席習近平在美國邁阿密，出席 20國集團 (G20)領導人第二十一次峰會第二階段會議。(黃彩嬋 林智文)
 
@@ -1438,7 +1458,7 @@ NBA常規賽，聖安東尼奧馬刺作客 4分險勝克里夫蘭騎士，贏 11
 
 *2026-12-15 23:47｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/888554c11d1c35560d6d5ac55759c720.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F888554c11d1c35560d6d5ac55759c720.jpg&q=75"></div>
 
 (澳門電台消息) 安徽省防災減災救災委員會週二 (15日)維持對全省 16個市的低溫雨雪冰凍災害四級響應，下撥省級禦寒物資 1.3萬件。各地提前轉移避險 700人，27個縣 (市、區)停課，累計投入鏟雪除冰人員 23.4萬人次、裝備 1.22萬台套，撒布融雪物資 9,492噸。
 
@@ -1540,20 +1560,8 @@ NBA常規賽，聖安東尼奧馬刺作客 4分險勝克里夫蘭騎士，贏 11
 
 *2026-12-15 23:11｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/27ea26b1200bdd04781619f4e7754cca.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F27ea26b1200bdd04781619f4e7754cca.jpg&q=75"></div>
 
 (澳門電台消息) 第四次全國農業普查工作視頻會議召開，中共中央政治局委員、國務院副總理劉國中出席會議並講話。他強調，高質量完成第四次全國農業普查任務，為推進鄉村全面振興、加快農業農村現代化提供有力支撐。
 
 劉國中強調，第四次全國農業普查是一項重大國情國力調查。要嚴格執行統計法和農業普查條例相關規定，保障普查人員法定職權，保護普查對象合法權益，科學有效推進普查工作。要堅持數據質量第一原則，強化各環節數據質量管控，確保普查數據真實準確、完整可信。 (黃彩嬋 林智文)
-
-
----
-### 韓國全民AI服務啟用 平台故障頻出
-
-*2026-12-15 21:54｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e4973b49484dc4b88c06ac73e0e96fb4.jpg?w=1200&ssl=1&quality=75"></div>
-
-(澳門電台消息) 韓國的全民人工智能 (AI)服務 推出啟用首日便出現故障，包括答案生成有誤、信息搜索功能失靈、訪問不暢、卡頓等。
-
-相關服務由民企主導研發、政府提供支持。韓聯社報道，在全民 AI服務推出首日，社交平台上就出現多條反映使用不便、性能欠佳的帖文。有網友還指出，與現有海外 AI服務相比，有關服務的搜索功能並不具備競爭優勢，與其他服務的兼容性也不足。但亦有用戶反饋積極，稱不需另行安裝專門程序，通過現有平台即可使用。(黃彩嬋 林智文)

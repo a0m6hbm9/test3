@@ -1,8 +1,50 @@
+### 柬埔寨高龙岛荣登2026年全球50大最佳海滩排行榜第九名
+
+*2026-12-16｜Agence Kampuchea Presse - AKP*
+
+柬埔寨高龙岛荣登2026年全球50大最佳海滩排行榜第九名
+
+柬新社，金边2026年12月16日 柬埔寨高龙岛（Koh Rong）在2026年全球50大最佳海滩排行榜中荣获第九名，使这一柬埔寨海岛旅游胜地跻身全球顶级海滩旅游目的地之列。 根据《2026年全球50大最佳海滩排行榜》（World’s 50 Best Beaches 2026），高龙岛排名紧随墨西哥巴兰德拉海滩（Playa Balandra）之后，并领先于泰国唐纳德鸭湾（Donald Duck Bay）。 该排行榜官方网站介绍，高龙岛海滩位于柬埔寨大陆海岸附近，拥有绵延不绝的细腻白色沙滩，以及清澈、浅水的海域。 游客可乘船前往该岛。岛上大部分海岸线尚未进行大规模开发，因此保留了宁静、悠闲的自然氛围。海滩绵延数公里，柔软的沙滩缓缓延伸至平静的碧绿海水之中。部分区域宽阔开阔，另一些区域则被茂密的热带植被环绕。 该网站指出：“海滩的广阔规模、海水的清澈程度以及较低的开发程度，使高龙岛在该地区众多游客密集的海滩中具有独特优势。” 在2026年全球50大最佳海滩排行榜中，菲律宾恩塔卢拉海滩（Entalula Beach）荣登榜首，希腊菲特里海滩（Fteri Beach）位居第二，澳大利亚沃顿海滩（Wharton Beach）排名第三。 高龙岛位于柬埔寨海岸线以外约25公里处，是柬埔寨第二大岛屿，行政上隶属于西哈努克省米特匹亚区（Mittapheap District）高龙乡（Koh Rong Commune）。
+
+中文编译：英淑萍 (IM SOPHEAP)
+
+標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
+
+
+---
+### 柬埔寨采取务实方式推进脱离最不发达国家行列，加强国内生产以避免陷入中等收入陷阱
+
+*2026-12-16｜Agence Kampuchea Presse - AKP*
+
+柬埔寨采取务实方式推进脱离最不发达国家行列，加强国内生产以避免陷入中等收入陷阱
+
+柬新社，金边2026年12月16日 柬埔寨首相洪玛奈亲王周三表示，柬埔寨正以务实的态度推进脱离最不发达国家（LDC）行列的进程，同时加强国内生产和经济竞争力，以避免陷入“中等收入陷阱”。 洪玛奈亲王在金边举行的2026年柬埔寨展望会议（Cambodia Outlook Conference 2026）开幕式上发表主旨演讲时表示，柬埔寨正积极应对从最不发达国家地位向外过渡的过程，同时致力于实现成为高收入国家的发展目标。本次会议以“迈向中等收入国家的柬埔寨：应对冲击、增强韧性及推动私营部门转型”为主题。 他指出，当前经济增长模式正面临挑战，柬埔寨需要建立新的经济发展模式，以突破“中等收入陷阱”。这是世界上许多国家长期以来难以摆脱的发展困境。 洪玛奈亲王表示，柬埔寨既没有采取过度乐观的态度，也没有表现出过分悲观，而是选择了一条务实的发展道路，即申请将过渡期延长五年，直至2029年。这将为柬埔寨通过实施多项战略重点，全面做好脱离最不发达国家行列的准备提供充足时间。 相关战略重点包括：增强国家竞争力，实现市场和产品多元化，最大限度地利用自由贸易协定带来的机遇；加强制度建设和人力资源能力；争取发展伙伴提供技术援助和知识转让；以及提升自主制定和实施政策的能力。 这一过渡期还将使柬埔寨有更多时间为承担更高水平的国际义务和遵守国际标准做好准备，包括原产地规则和知识产权相关要求，同时对法律、法规及实施机制进行必要调整。此外，过渡期也将为柬埔寨争取更多优惠条件的优惠融资提供时间。 他表示，在这方面，王国政府正在制定《平稳过渡战略》（Smooth Transition Strategy）、《2026—2035年柬埔寨工业发展政策》以及其他必要政策。 首相还强调，政府正努力将当前挑战转化为发展机遇，特别是把握社会对柬埔寨本土制造产品日益增长的支持。政府已推出《2023—2028年非正规经济发展国家战略》和《2026—2035年优先农业工业领域发展国家战略》，并同步推进更广泛的改革，以提高生产力、增强国内生产能力和竞争力，同时满足市场需求。 为促进农产品加工和农业工业发展、减少对进口产品的依赖并扩大出口，政府已启动《2026—2035年农业及农业工业领域进口替代生产与加工促进计划》。 此外，政府还正在制定另一项促进国内生产、以国产产品替代进口产品的计划，重点涵盖五大优先产品类别。 洪玛奈亲王强调，加强国家竞争力和推动经济多元化，对于确保柬埔寨顺利、可持续地脱离最不发达国家行列至关重要，同时也有助于增强国家应对危机的能力，并保持经济持续增长。
+
+中文编译：英淑萍 (IM SOPHEAP)
+
+標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
+
+
+---
+### 洪玛奈总理：柬埔寨2026年经济增长4%，预计2027年增长4.8%
+
+*2026-12-16｜Agence Kampuchea Presse - AKP*
+
+洪玛奈总理：柬埔寨2026年经济增长4%，预计2027年增长4.8%
+
+柬新社，金边2026年12月16日 柬埔寨首相洪玛奈亲王周三表示，尽管面临多重危机交织叠加的挑战，柬埔寨经济预计在2026年实现4%的增长，2027年经济增长率预计将达到4.8%，充分展现了柬埔寨经济在复杂严峻环境下的韧性。 洪玛奈亲王在金边出席2026年柬埔寨展望会议（Cambodia Outlook Conference 2026）开幕式时发表上述讲话。本次会议以“迈向中等收入国家的柬埔寨：应对冲击、增强韧性及推动私营部门转型”为主题。 首相表示，一系列接连发生并相互交织的危机，给王国政府带来了日益复杂且前所未有的挑战。 然而，他指出，得益于政府稳健且具有针对性的政策，柬埔寨经济展现出较强的韧性，尽管外部环境困难，仍保持了正增长。 他表示，通货膨胀率虽有所上升，但仍处于可控水平；瑞尔汇率保持稳定，国际储备维持在较高且充足的水平。柬埔寨出口产品继续保持竞争力，外国直接投资（FDI）流入依然活跃，银行及金融体系基本面稳健，流动性充足。 洪玛奈亲王强调，经济韧性不仅意味着能够抵御冲击，还包括吸收冲击影响、迅速适应变化、保持经济持续增长势头，以及在经济环境改善时把握新机遇并实现复苏的能力。 他还指出，多重危机的影响正在导致“K型增长”（K-shaped growth）格局逐渐显现，反映出不同经济领域的复苏进程并不均衡。以出口为导向的产业和制造业继续保持强劲表现，而旅游业、建筑业、房地产行业以及微型、小型和中型企业（MSMEs）仍面临挑战，复苏步伐相对缓慢。 他说，为应对这一局面，王国政府已制定战略重点，将短期危机管理与中长期经济基础建设相结合。 在短期内，政府正采取双管齐下的战略，应对“K型增长”带来的影响：一方面，进一步支持具有较大发展潜力和增长势头的行业；另一方面，努力推动复苏较慢的行业恢复活力，并逐步实现复苏。 首相指出，他本人正在亲自指导旅游业应对当前挑战，支持相关企业发展，并采取措施吸引更多国际游客到访柬埔寨。 2026年柬埔寨展望会议由柬埔寨发展资源研究院（CDRI）主办，并与澳大利亚政府、技能发展基金（SDF）以及邮电部（MPTC）合作举办，活动地点为金边索卡酒店及公寓（Sokha Phnom Penh Hotel & Residence）。 本次会议通过以证据为基础的讨论和建设性的政策对话，旨在提出切实可行的政策建议，加强公共部门与私营部门之间的合作，并为实现柬埔寨长期发展愿景作出贡献，推动建设一个繁荣、具有韧性且包容性强的经济体。
+
+中文编译：英淑萍 (IM SOPHEAP)
+
+標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
+
+
+---
 ### 柬埔寨将于2027年1月主办第50届东盟-日本青年交流计划（SSEAYP）
 
-*2026-12-15*
+*2026-12-15｜Agence Kampuchea Presse - AKP*
 
-Share to ៖​
+柬埔寨将于2027年1月主办第50届东盟-日本青年交流计划（SSEAYP）
 
 柬新社 金边， 2026 年 12 月 15 日
 
@@ -20,21 +62,17 @@ Share to ៖​
 
 柬埔寨热烈欢迎来自东盟各国及日本的青年代表团来到“奇迹王国”（Kingdom of Wonder）。
 
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/media/2026/December/15/N_26.jpg?w=1200&ssl=1&quality=75" alt="Image 2"></div><p align="center"><em>Image 2</em></p>
-
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/media/2026/December/15/N_27.jpg?w=1200&ssl=1&quality=75" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
-
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/media/2026/December/15/N_28.jpg?w=1200&ssl=1&quality=75" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
-
 中文编译 : 英淑萍 （ Im Sopheap ）
+
+標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
 
 ---
 ### 柬埔寨现代艺术博物馆 Sar Museum 在暹粒省正式开馆
 
-*2026-12-15*
+*2026-12-15｜Agence Kampuchea Presse - AKP*
 
-Share to ៖​
+柬埔寨现代艺术博物馆 Sar Museum 在暹粒省正式开馆
 
 柬新社 金边， 2026 年 12 月 15 日
 
@@ -52,21 +90,17 @@ Share to ៖​
 
 博物馆的标志以棕榈树为主要元素，其设计灵感来源于柬埔寨著名画家、20世纪60年代杰出视觉艺术家及现代绘画先驱涅克丁（Nhek Dim）创作的一幅磅士卑省风景画。
 
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/media/2026/December/15/N_22.jpg?w=1200&ssl=1&quality=75" alt="Image 2"></div><p align="center"><em>Image 2</em></p>
-
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/media/2026/December/15/N_23.jpg?w=1200&ssl=1&quality=75" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
-
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/media/2026/December/15/N_24.jpg?w=1200&ssl=1&quality=75" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
-
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/media/2026/December/15/N_25.jpg?w=1200&ssl=1&quality=75" alt="Image 5"></div><p align="center"><em>Image 5</em></p>
-
 中文编译 : 英淑萍 （ Im Sopheap ）
+
+標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
 
 ---
 ### 柬埔寨承诺将黑色和灰色经济活动转化为合法经营活动
 
-*2026-12-15*
+*2026-12-15｜Agence Kampuchea Presse - AKP*
+
+柬埔寨承诺将黑色和灰色经济活动转化为合法经营活动
 
 柬新社 金边， 2026 年 12 月 15 日
 
@@ -86,17 +120,17 @@ Share to ៖​
 
 根据移民总局的数据，2026年前11个月，柬埔寨已驱逐来自93个国家和地区的近6万名外国公民。其中，来自38个国家和地区的近2万人涉嫌参与网络诈骗活动。
 
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/media/2026/December/15/N_20.jpg?w=1200&ssl=1&quality=75" alt="Image 1"></div><p align="center"><em>Image 1</em></p>
-
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/media/2026/December/15/N_21.jpg?w=1200&ssl=1&quality=75" alt="Image 2"></div><p align="center"><em>Image 2</em></p>
-
 中文编译 : 英淑萍 （ Im Sopheap ）
+
+標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
 
 ---
 ### 洪玛奈首相重申柬埔寨保护吴哥遗产的坚定承诺
 
-*2026-12-14*
+*2026-12-14｜Agence Kampuchea Presse - AKP*
+
+洪玛奈首相重申柬埔寨保护吴哥遗产的坚定承诺
 
 柬新社 金边， 2026 年 12 月 14 日
 
@@ -120,23 +154,17 @@ Share to ៖​
 
 最后，洪玛奈亲王重申，柬埔寨王国政府将始终坚定不移地保护吴哥古迹及国家所有文化遗产，将其作为世世代代柬埔寨人民共同传承的永恒财富。
 
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/media/2026/December/14/N_47.jpg?w=1200&ssl=1&quality=75" alt="Image 1"></div><p align="center"><em>Image 1</em></p>
-
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/media/2026/December/14/N_48.jpg?w=1200&ssl=1&quality=75" alt="Image 2"></div><p align="center"><em>Image 2</em></p>
-
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/media/2026/December/14/N_49.jpg?w=1200&ssl=1&quality=75" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
-
 中文编译 : 英淑萍 （ Im Sopheap ）
+
+標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
 
 ---
 ### 柬埔寨在巴域市平衡居民诉求与边境基础设施建设
 
-*2026-12-14*
+*2026-12-14｜Agence Kampuchea Presse - AKP*
 
-<div align="center"><img src="https://i3.wp.com/akp.gov.kh/fronts/img/akp-english.png?w=1200&ssl=1&quality=75" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
-
-Share to ៖​
+柬埔寨在巴域市平衡居民诉求与边境基础设施建设
 
 柬新社 金边， 2026 年 12 月 14 日
 
@@ -154,27 +182,17 @@ Share to ៖​
 
 上述三项措施体现了柬埔寨王国政府在推进边境地区交通基础设施建设和经济发展的同时，充分考虑当地居民意见与诉求的努力。
 
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/media/2026/December/14/N_45.jpg?w=1200&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
-
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/media/2026/December/14/N_46.jpg?w=1200&ssl=1&quality=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
-
 中文编译 : 英淑萍 （ Im Sopheap ）
 
-最新消息
-
-* * *
-
-柬埔寨将于2027年1月主办第50届东盟-日本青年交流计划（SSEAYP）
-
-柬埔寨现代艺术博物馆 Sar Museum 在暹粒省正式开馆
-
-<div align="center"><img src="https://akp.gov.kh/fronts/img/core-img/akp-english.png" alt="Image 17"></div><p align="center"><em>Image 17</em></p>
+標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
 
 ---
 ### 柬埔寨参议院主席祝贺柬埔寨加入联合国71周年
 
-*2026-12-14*
+*2026-12-14｜Agence Kampuchea Presse - AKP*
+
+柬埔寨参议院主席祝贺柬埔寨加入联合国71周年
 
 柬新社 金边， 2026 年 12 月 14 日
 
@@ -194,19 +212,17 @@ Share to ៖​
 
 与此同时，柬埔寨王国首相洪玛奈亲王也向柬埔寨加入联合国71周年纪念日致以诚挚祝贺。
 
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/media/2026/December/14/N_43.jpg?w=1200&ssl=1&quality=75" alt="Image 1"></div><p align="center"><em>Image 1</em></p>
-
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/media/2026/December/14/N_44.jpg?w=1200&ssl=1&quality=75" alt="Image 2"></div><p align="center"><em>Image 2</em></p>
-
 中文编译 : 英淑萍 （ Im Sopheap ）
+
+標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
 
 ---
 ### “威士特丹号”邮轮载近2,000名国际游客抵达西哈努克港
 
-*2026-12-11*
+*2026-12-11｜Agence Kampuchea Presse - AKP*
 
-柬新社 金边，2026年12月11日
+“威士特丹号”邮轮载近2,000名国际游客抵达西哈努克港
 
 国际邮轮“威士特丹号”（Westerdam）于周五载着近2,000名外国游客抵达柬埔寨，并安全停靠西哈努克自治港。这是该邮轮在本年度旱季期间第二次到访柬埔寨。
 
@@ -230,125 +246,17 @@ Share to ៖​
 
 “威士特丹号”上一次到访西哈努克港是在2026年12月1日，当时该邮轮载着1,877名游客抵达柬埔寨，进行为期一天的访问。
 
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/media/2026/December/11/N_107.jpg?w=1200&ssl=1&quality=75" alt="Image 1"></div><p align="center"><em>Image 1</em></p>
-
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/media/2026/December/11/N_108.jpg?w=1200&ssl=1&quality=75" alt="Image 2"></div><p align="center"><em>Image 2</em></p>
-
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/media/2026/December/11/N_109.jpg?w=1200&ssl=1&quality=75" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
-
 中文编译: 英淑萍（Im Sopheap）
 
-
----
-### 柬埔寨呼吁加强对平民的保护并尊重国际法
-
-*2026-12-11*
-
-柬新社 金边，2026年12月11日
-
-柬埔寨呼吁在武装冲突中进一步加强对平民及人道主义工作人员的保护，并敦促各方遵守国际人道主义法，通过和平方式解决争端。
-
-这一呼吁由柬埔寨常驻联合国副代表杨占索菲娅大使（Yaung Chansophea）于12月9日在联合国大会第81届会议上提出。当时会议讨论的议题是加强联合国紧急人道主义援助协调工作。
-
-他强调，必须采取切实行动，确保各方遵守国际人道主义法、国际人权法和国际难民法，并指出，保护平民不应仅仅停留在抽象原则层面，而应落实为具体行动。
-
-在谈及柬埔寨所关注的人道主义问题时，杨占索菲娅大使表示，由于持续发生的非法军事占领，约有20,000名柬埔寨平民至今仍无法返回家园。他重申，国际边界绝不能通过武力手段加以改变。
-
-柬埔寨高级国务大臣兼柬埔寨人权委员会（CHRC）主席高雷（Keo Remy）阁下也表达了相同立场，再次强调维护国际法的重要性。
-
-12月7日，他在约旦举行的“战时人道主义高级别会议”（High-Level Conference on Humanity in War）上发表讲话时强调，国际人道主义法对所有冲突各方均具有约束力，无论其军事实力或政治地位如何，都必须严格遵守，绝不能将其视为可选择遵循的规则。
-
-他还重申，柬埔寨坚定支持《国际人道主义法全球倡议》（Global Initiative on International Humanitarian Law），并愿意分享相关实践经验。同时，他敦促各方保护平民、尊重国际法，并通过和平方式解决争端。
-
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/media/2026/December/11/N_105.jpg?w=1200&ssl=1&quality=75" alt="Image 1"></div><p align="center"><em>Image 1</em></p>
-
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/media/2026/December/11/N_106.jpg?w=1200&ssl=1&quality=75" alt="Image 2"></div><p align="center"><em>Image 2</em></p>
-
-中文编译: 英淑萍（Im Sopheap）
-
-
----
-### 德崇国际机场入选“世界最美机场”榜单
-
-*2026-12-11*
-
-柬新社 金边，2026年12月11日
-
-柬埔寨驻法国大使吕大卫阁下在其Facebook个人主页上宣布，柬埔寨德崇国际机场（Techo International Airport）荣获凡尔赛奖（Prix Versailles）认可，入选“世界最美机场”榜单。
-
-这位外交官表示，全球颁奖典礼于2026年12月10日在法国巴黎联合国教科文组织（UNESCO）总部举行。
-
-大使指出，这一建筑成就为柬埔寨在国际舞台上取得的另外两项重大成就再添光彩，即成功主办第20届法语国家及地区国际组织峰会，以及将传统高棉婚礼列入联合国教科文组织《人类非物质文化遗产代表作名录》。
-
-他说：“这三项重大成就充分体现了一个拥抱世界、为自身文化遗产感到自豪，并坚定面向未来的柬埔寨。”
-
-根据凡尔赛奖（Prix Versailles）的介绍，德崇国际机场虽然象征着柬埔寨的革新与发展，但其整体设计同时彰显出持久性与稳定性。机场位于金边以南20公里处，其名称源自约500年前国王授予英雄的称号，象征着高棉人民不可战胜的精神。
-
-机场主体建筑由一座大型屋顶覆盖，设计重点在于缩短乘客从下车区域前往登机区域的步行距离，同时确保空间布局简洁明了，方便旅客辨识方向。模块化屋顶采用起伏波浪式造型，并在建筑中央逐渐升高，呼应柬埔寨壮丽的宫殿与寺庙建筑风格。
-
-机场内部天花板设计灵感源自传统竹编工艺，外观仿佛由竹子和藤条编织而成。这一设计不仅体现了柬埔寨传统工艺特色，也减少了对机械通风系统的依赖，并降低了白天人工照明的需求。绿色植物贯穿整个航站楼的旅客动线，其中，作为柬埔寨国家象征的本土兰花树（Rumduol）点缀于高耸宽敞的中央空间内。由福斯特建筑事务所（Foster + Partners）打造的这一项目，巧妙地将尖端建筑技术与数百年历史的传统文化遗产相结合，在营造明亮、通透空间氛围的同时，取得了卓越的生态设计成果。
-
-此前，在2026年Skytrax世界机场大奖（Skytrax World Airport Awards 2026）评选中，德崇国际机场也荣获全球最佳新建机场航站楼第五名。
-
-德崇国际机场占地面积超过2,600公顷，横跨干丹省干丹斯登县（Kandal Stung）Prek Sleng乡，以及茶胶省巴提县（Bati）部分地区，并于2025年9月9日正式投入运营。
-
-该机场按照国际民航标准被评定为4F级国际机场，这是全球机场等级中的最高级别，能够接纳各类航空器，包括空中客车A380和波音747等世界上最大的客运飞机。
-
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/media/2026/December/11/N_100.jpg?w=1200&ssl=1&quality=75" alt="Image 1"></div><p align="center"><em>Image 1</em></p>
-
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/media/2026/December/11/N_101.jpg?w=1200&ssl=1&quality=75" alt="Image 2"></div><p align="center"><em>Image 2</em></p>
-
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/media/2026/December/11/N_102.jpg?w=1200&ssl=1&quality=75" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
-
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/media/2026/December/11/N_103.jpg?w=1200&ssl=1&quality=75" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
-
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/media/2026/December/11/N_104.jpg?w=1200&ssl=1&quality=75" alt="Image 5"></div><p align="center"><em>Image 5</em></p>
-
-中文编译: 英淑萍（Im Sopheap）
-
-
----
-### 柬埔寨2026年前11个月国际贸易额突破695亿美元
-
-*2026-12-10*
-
-柬新社 金边，2026年12月10日
-
-2026年前11个月，柬埔寨国际贸易总额约达695.4亿美元，较去年同期增长20.3%。这一增长反映出柬埔寨出口和进口持续扩大，同时王国在维持现有市场的基础上，不断拓展与新贸易伙伴的经贸关系。
-
-根据柬埔寨海关与税务总局（GDCE）于12月10日发布的报告，柬埔寨出口总额达329.4亿美元，同比增长20.6%；进口总额达365.9亿美元，同比增长20%。
-
-中国继续保持柬埔寨最大贸易伙伴地位，双边贸易额达215.7亿美元，较2025年同期增长21.9%。其中，柬埔寨对华出口额为19.1亿美元，自中国进口额为196.6亿美元。
-
-美国位居第二，双边贸易额达151.5亿美元，同比增长27.9%。柬埔寨对美国出口额达145.4亿美元，进口额约为6.0591亿美元，使美国成为柬埔寨在各贸易伙伴中最大的出口目的地市场。
-
-越南位居柬埔寨第三大贸易伙伴，双边贸易总额达78.6亿美元，同比增长10.2%。其中，对越南出口额为37.7亿美元，进口额为40.9亿美元。
-
-其他主要贸易伙伴包括：日本，双边贸易额为26.9亿美元；泰国为25.2亿美元；新加坡为21.3亿美元；韩国为13.9亿美元；马来西亚为13.9亿美元。
-
-此外，柬埔寨与多个其他市场的贸易也实现显著增长。与印度的贸易额增长46.3%，达到5.2133亿美元；与印度尼西亚的贸易额增长25.5%，达到12.4亿美元。
-
-与比利时的贸易额增长19.4%，达到5.4035亿美元；与法国的贸易额增长17.2%，达到6.1251亿美元。
-
-柬埔寨商务部国务秘书兼发言人潘索维切（H.E. Penn Sovicheat）表示，柬埔寨继续巩固其主要出口市场，包括美国、中国以及《区域全面经济伙伴关系协定》（RCEP）成员国，同时加强区域贸易关系并积极开拓新市场。
-
-他说：“出口增长反映出柬埔寨经济持续展现韧性，尽管其增长速度不如以往时期那么迅速。”
-
-柬埔寨主要出口产品包括汽车轮胎、汽车零部件及配件、电器、家具、服装、鞋类、旅行用品以及农产品。
-
-根据柬埔寨商务部的数据，2025年柬埔寨国际贸易总额达到652.5亿美元，较2024年增长18%。
-
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/media/2026/December/11/5.jpg?w=1200&ssl=1&quality=75" alt="Image 1"></div><p align="center"><em>Image 1</em></p>
-
-中文编译: 英淑萍（Im Sopheap）
+標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
 
 ---
 ### 柬中高度评价排雷合作成果 续深化民生与安全领域协作
 
-*2026-02-12*
+*2026-02-12｜Agence Kampuchea Presse - AKP*
 
-Share to ៖​
+柬中高度评价排雷合作成果 续深化民生与安全领域协作
 
 柬新社金边，2026年2月12日—— 柬埔寨扫雷行动与受害者援助机构（CMAA）与中国驻柬埔寨大使馆高度评价双方在排雷领域取得的积极成果，并重申将继续深化合作，携手减少事故风险、改善民生福祉。
 
@@ -358,292 +266,282 @@ Share to ៖​
 
 汪文斌大使祝贺柬埔寨排雷事业取得显著成效。他强调，排雷合作是柬中务实合作的重要优先领域。中方将继续支持柬埔寨排雷事业，助力拯救生命、改善人民生活条件。双方并计划于2026年开展联合实地考察，推进相关项目落实。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F12%2F1.jpg&q=75" alt="Image 2"></div><p align="center"><em>Image 2</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F12%2F1.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F12%2F2.jpg&q=75" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F12%2F2.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F12%2F3.jpg&q=75" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F12%2F3.jpg&q=75"></div>
 
-图片：CMAA
-
-中文编译：金华良
+標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
 
 ---
 ### 汪文斌大使向2108户流离失所家庭提供援助物资
 
-*2026-04-12*
+*2026-04-12｜Agence Kampuchea Presse - AKP*
 
-Share to ៖​
+Single Featured Post
 
-柬新社金边，2026年4月12日 ——
-
-<div align="center"><img src="https://akp.gov.khhttps//cloud.vdootech.com/cn/2026/Aprial/12/i1.jpg" alt="Image 1"></div><p align="center"><em>Image 1</em></p>
-
-<div align="center"><img src="https://akp.gov.khhttps//cloud.vdootech.com/cn/2026/Aprial/12/i2.jpg" alt="Image 2"></div><p align="center"><em>Image 2</em></p>
-
-<div align="center"><img src="https://akp.gov.khhttps//cloud.vdootech.com/cn/2026/Aprial/12/i3.jpg" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
-
-<div align="center"><img src="https://akp.gov.khhttps//cloud.vdootech.com/cn/2026/Aprial/12/i4.jpg" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
-
-<div align="center"><img src="https://akp.gov.khhttps//cloud.vdootech.com/cn/2026/Aprial/12/i5.jpg" alt="Image 5"></div><p align="center"><em>Image 5</em></p>
-
-<div align="center"><img src="https://akp.gov.khhttps//cloud.vdootech.com/cn/2026/Aprial/12/i6.jpg" alt="Image 6"></div><p align="center"><em>Image 6</em></p>
-
-<div align="center"><img src="https://akp.gov.khhttps//cloud.vdootech.com/cn/2026/Aprial/12/i7.jpg" alt="Image 7"></div><p align="center"><em>Image 7</em></p>
-
-<div align="center"><img src="https://akp.gov.khhttps//cloud.vdootech.com/cn/2026/Aprial/12/i8.jpg" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
+汪文斌大使向2108户流离失所家庭提供援助物资
 
 中国驻柬埔寨大使汪文斌于4月12日前往卜迭棉芷省与奥多棉芷省临时安置点，慰问当地流离失所民众，并向共计2108户家庭提供人道主义援助物资。其中，卜迭棉芷省共计1700户，奥多棉芷省408户。
 
-照片：卜迭棉芷省政府/奥多棉芷省政府
+柬埔寨高龙岛荣登2026年全球50大最佳海滩排行榜第九名
 
-记者：金华良
+柬埔寨采取务实方式推进脱离最不发达国家行列，加强国内生产以避...
+
+洪玛奈总理：柬埔寨2026年经济增长4%，预计2027年增长4.8%
+
+柬埔寨将于2027年1月主办第50届东盟-日本青年交流计划（SSEAYP）
+
+柬埔寨现代艺术博物馆 Sar Museum 在暹粒省正式开馆
+
+標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
 
 ---
 ### 洪玛奈首相会见亚投行行长兼董事会主席
 
-*2026-04-01*
+*2026-04-01｜Agence Kampuchea Presse - AKP*
 
-Share to ៖​
+Single Featured Post
 
-柬新社金边，2026年4月1日——
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FAprial%2F1%2FM_21.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FAprial%2F1%2FM_21.jpg&q=75" alt="Image 2"></div><p align="center"><em>Image 2</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FAprial%2F1%2FM_22.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FAprial%2F1%2FM_22.jpg&q=75" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FAprial%2F1%2FM_23.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FAprial%2F1%2FM_23.jpg&q=75" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FAprial%2F1%2FM_24.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FAprial%2F1%2FM_24.jpg&q=75" alt="Image 5"></div><p align="center"><em>Image 5</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FAprial%2F1%2FM_25.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FAprial%2F1%2FM_25.jpg&q=75" alt="Image 6"></div><p align="center"><em>Image 6</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FAprial%2F1%2FM_26.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FAprial%2F1%2FM_26.jpg&q=75" alt="Image 7"></div><p align="center"><em>Image 7</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FAprial%2F1%2FM_27.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FAprial%2F1%2FM_27.jpg&q=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
+柬埔寨首相于年4月1日上午在和平大厦会见亚洲基础设施投资银行（AIIB）行长兼董事会主席邹加怡，双方进行了礼节性拜会并就相关工作交换意见。
 
-柬埔寨首相 洪玛奈 于年4月1日上午在和平大厦会见亚洲基础设施投资银行（AIIB）行长兼董事会主席邹加怡，双方进行了礼节性拜会并就相关工作交换意见。
+柬埔寨高龙岛荣登2026年全球50大最佳海滩排行榜第九名
 
-图片：Kul Renny
+柬埔寨采取务实方式推进脱离最不发达国家行列，加强国内生产以避...
 
-最新消息
-
-* * *
+洪玛奈总理：柬埔寨2026年经济增长4%，预计2027年增长4.8%
 
 柬埔寨将于2027年1月主办第50届东盟-日本青年交流计划（SSEAYP）
 
 柬埔寨现代艺术博物馆 Sar Museum 在暹粒省正式开馆
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs04.flagcounter.com%2Fcount%2FgMTw%2Fbg_FFFCF7%2Ftxt_000000%2Fborder_3DBECC%2Fcolumns_8%2Fmaxflags_12%2Fviewers_0%2Flabels_0%2Fpageviews_1%2Fflags_0%2Fpercent_0&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
+標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
 
 ---
 ### 驻柬外交使节及国际组织代表赴菩萨省实地视察泰军侵犯行为
 
-*2026-03-27*
+*2026-03-27｜Agence Kampuchea Presse - AKP*
 
-Share to ៖​
+Single Featured Post
 
-柬新社菩萨省2026年3月27日 --
+驻柬外交使节及国际组织代表赴菩萨省实地视察泰军侵犯行为
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_1.jpg&q=75" alt="Image 1"></div><p align="center"><em>Image 1</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_1.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_2.jpg&q=75" alt="Image 2"></div><p align="center"><em>Image 2</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_2.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_3.jpg&q=75" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_3.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_4.jpg&q=75" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_4.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_5.jpg&q=75" alt="Image 5"></div><p align="center"><em>Image 5</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_5.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_6.jpg&q=75" alt="Image 6"></div><p align="center"><em>Image 6</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_6.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_7.jpg&q=75" alt="Image 7"></div><p align="center"><em>Image 7</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_7.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_8.jpg&q=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_8.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_9.jpg&q=75" alt="Image 9"></div><p align="center"><em>Image 9</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_9.jpg&q=75"></div>
 
 驻柬埔寨的各国大使及多个国际组织代表于3月27日前往菩萨省威荣县特摩达乡，实地视察泰军侵犯柬埔寨主权的行为。该视察活动由柬埔寨副首相兼外交与国际合作部部长巴速坤率团出席。
 
-图片：Khem Sovannara
+柬埔寨高龙岛荣登2026年全球50大最佳海滩排行榜第九名
+
+柬埔寨采取务实方式推进脱离最不发达国家行列，加强国内生产以避...
+
+洪玛奈总理：柬埔寨2026年经济增长4%，预计2027年增长4.8%
+
+柬埔寨将于2027年1月主办第50届东盟-日本青年交流计划（SSEAYP）
+
+柬埔寨现代艺术博物馆 Sar Museum 在暹粒省正式开馆
+
+標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
 
 ---
 ### 碧占莫妮夫人向磅清扬省烈士家属移交新居
 
-*2026-03-09*
+*2026-03-09｜Agence Kampuchea Presse - AKP*
 
-Share to ៖​
-
-柬新社磅清扬，2026年3月9日——
-
-<div align="center"><img src="https://www.akp.gov.khhttps//cloud.vdootech.com/cn/2026/March/9/M_24.jpg" alt="Image 1"></div><p align="center"><em>Image 1</em></p>
-
-<div align="center"><img src="https://www.akp.gov.khhttps//cloud.vdootech.com/cn/2026/March/9/M_25.jpg" alt="Image 2"></div><p align="center"><em>Image 2</em></p>
-
-<div align="center"><img src="https://www.akp.gov.khhttps//cloud.vdootech.com/cn/2026/March/9/M_26.jpg" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
-
-<div align="center"><img src="https://www.akp.gov.khhttps//cloud.vdootech.com/cn/2026/March/9/M_27.jpg" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
-
-<div align="center"><img src="https://www.akp.gov.khhttps//cloud.vdootech.com/cn/2026/March/9/M_28.jpg" alt="Image 5"></div><p align="center"><em>Image 5</em></p>
-
-<div align="center"><img src="https://www.akp.gov.khhttps//cloud.vdootech.com/cn/2026/March/9/M_29.jpg" alt="Image 6"></div><p align="center"><em>Image 6</em></p>
-
-<div align="center"><img src="https://www.akp.gov.khhttps//cloud.vdootech.com/cn/2026/March/9/M_30.jpg" alt="Image 7"></div><p align="center"><em>Image 7</em></p>
-
-<div align="center"><img src="https://www.akp.gov.khhttps//cloud.vdootech.com/cn/2026/March/9/M_31.jpg" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
+Single Featured Post
 
 柬埔寨第一夫人碧占莫妮前往磅清扬省，向为保卫国家领土而牺牲的烈士家属移交新居。此次移交的新居是由洪玛奈首相与碧占莫妮夫人共同捐赠，同时移交的物资包括慰问金、生活用品和食品等物资。
 
-（图片：洪玛奈首相官方脸书）
+柬埔寨高龙岛荣登2026年全球50大最佳海滩排行榜第九名
+
+柬埔寨采取务实方式推进脱离最不发达国家行列，加强国内生产以避...
+
+洪玛奈总理：柬埔寨2026年经济增长4%，预计2027年增长4.8%
+
+柬埔寨将于2027年1月主办第50届东盟-日本青年交流计划（SSEAYP）
+
+柬埔寨现代艺术博物馆 Sar Museum 在暹粒省正式开馆
+
+標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
 
 ---
 ### 洪森亲王会见法语国家国际组织秘书长
 
-*2026-03-02*
+*2026-03-02｜Agence Kampuchea Presse - AKP*
 
-<div align="center"><img src="https://i3.wp.com/akp.gov.kh/fronts/img/akp-english.png?w=1200&ssl=1&quality=75" alt="Image 7"></div><p align="center"><em>Image 7</em></p>
+Single Featured Post
 
-Share to ៖​
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_4.jpg&q=75"></div>
 
-柬新社金边，2026年3月2日——
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_5.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_4.jpg&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_6.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_5.jpg&q=75" alt="Image 15"></div><p align="center"><em>Image 15</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_7.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_6.jpg&q=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_8.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_7.jpg&q=75" alt="Image 17"></div><p align="center"><em>Image 17</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_8.jpg&q=75" alt="Image 18"></div><p align="center"><em>Image 18</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_9.jpg&q=75" alt="Image 19"></div><p align="center"><em>Image 19</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_9.jpg&q=75"></div>
 
 今日上午，柬埔寨代国家元首洪森亲王在金边团结大楼会见法语国家国际组织（OIF）秘书长路易丝·穆希基瓦博（Louise Mushikiwabo）女士，双方进行了礼节性拜会并就相关工作交换意见。
 
 图片：Hun Yuthkun & Kok Ky
 
-最新消息
+柬埔寨高龙岛荣登2026年全球50大最佳海滩排行榜第九名
 
-* * *
+柬埔寨采取务实方式推进脱离最不发达国家行列，加强国内生产以避...
+
+洪玛奈总理：柬埔寨2026年经济增长4%，预计2027年增长4.8%
 
 柬埔寨将于2027年1月主办第50届东盟-日本青年交流计划（SSEAYP）
 
 柬埔寨现代艺术博物馆 Sar Museum 在暹粒省正式开馆
 
-<div align="center"><img src="https://akp.gov.kh/fronts/img/core-img/akp-english.png" alt="Image 25"></div><p align="center"><em>Image 25</em></p>
+標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
 
 ---
 ### 洪玛奈首相会见新任联合国驻柬协调员
 
-*2026-03-02*
+*2026-03-02｜Agence Kampuchea Presse - AKP*
 
-<div align="center"><img src="https://i3.wp.com/akp.gov.kh/fronts/img/akp-english.png?w=1200&ssl=1&quality=75" alt="Image 7"></div><p align="center"><em>Image 7</em></p>
+Single Featured Post
 
-Share to ៖​
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_10.jpg&q=75"></div>
 
-柬新社金边，2026年3月2日——
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_11.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_10.jpg&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_12.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_11.jpg&q=75" alt="Image 15"></div><p align="center"><em>Image 15</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_13.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_12.jpg&q=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_14.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_13.jpg&q=75" alt="Image 17"></div><p align="center"><em>Image 17</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_14.jpg&q=75" alt="Image 18"></div><p align="center"><em>Image 18</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_15.jpg&q=75" alt="Image 19"></div><p align="center"><em>Image 19</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_15.jpg&q=75"></div>
 
 今日上午，柬埔寨首相洪玛奈在金边和平大厦会见新任联合国驻柬埔寨协调员瓦当卡·安瓦尔（Vladanka Andreeva）女士，双方进行了礼节性拜会并就相关工作交换意见。
 
-图片：Kul Renny
+柬埔寨高龙岛荣登2026年全球50大最佳海滩排行榜第九名
 
-最新消息
+柬埔寨采取务实方式推进脱离最不发达国家行列，加强国内生产以避...
 
-* * *
+洪玛奈总理：柬埔寨2026年经济增长4%，预计2027年增长4.8%
 
 柬埔寨将于2027年1月主办第50届东盟-日本青年交流计划（SSEAYP）
 
 柬埔寨现代艺术博物馆 Sar Museum 在暹粒省正式开馆
 
-<div align="center"><img src="https://akp.gov.kh/fronts/img/core-img/akp-english.png" alt="Image 25"></div><p align="center"><em>Image 25</em></p>
+標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
 
 ---
 ### 洪玛奈首相出席和平委员会会议
 
-*2026-02-20*
+*2026-02-20｜Agence Kampuchea Presse - AKP*
 
-Share to ៖​
+Single Featured Post
 
 柬新社华盛顿，2026年2月20日 --
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F20%2Ff_8_1.jpg&q=75" alt="Image 2"></div><p align="center"><em>Image 2</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F20%2Ff_8_1.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F20%2Ff_8_2.jpg&q=75" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F20%2Ff_8_2.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F20%2Ff_8_3.jpg&q=75" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F20%2Ff_8_3.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F20%2Ff_8_4.jpg&q=75" alt="Image 5"></div><p align="center"><em>Image 5</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F20%2Ff_8_4.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F20%2Ff_8_5.jpg&q=75" alt="Image 6"></div><p align="center"><em>Image 6</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F20%2Ff_8_5.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F20%2Ff_8_6.jpg&q=75" alt="Image 7"></div><p align="center"><em>Image 7</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F20%2Ff_8_6.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F20%2Ff_8_7.jpg&q=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F20%2Ff_8_7.jpg&q=75"></div>
 
 2月19日上午（美国时间），柬埔寨首相洪玛奈在美国华盛顿出席美国和平研究所（USIP）举行的“和平委员会”（Board of Peace）会议。该委员会由美国总统特朗普倡议设立。
 
-图片：洪玛奈首相官方脸书
+柬埔寨高龙岛荣登2026年全球50大最佳海滩排行榜第九名
 
-中文编译：金华良
+柬埔寨采取务实方式推进脱离最不发达国家行列，加强国内生产以避...
 
-最新消息
-
-* * *
+洪玛奈总理：柬埔寨2026年经济增长4%，预计2027年增长4.8%
 
 柬埔寨将于2027年1月主办第50届东盟-日本青年交流计划（SSEAYP）
 
 柬埔寨现代艺术博物馆 Sar Museum 在暹粒省正式开馆
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs04.flagcounter.com%2Fcount%2FgMTw%2Fbg_FFFCF7%2Ftxt_000000%2Fborder_3DBECC%2Fcolumns_8%2Fmaxflags_12%2Fviewers_0%2Flabels_0%2Fpageviews_1%2Fflags_0%2Fpercent_0&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
+標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
 
 ---
 ### 外交部向外国使节通报打击网络犯罪行动情况
 
-*2026-02-18*
+*2026-02-18｜Agence Kampuchea Presse - AKP*
 
-Share to ៖​
+Single Featured Post
 
-柬新社金边，2026年2月18日
+外交部向外国使节通报打击网络犯罪行动情况
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F18%2Fv2.jpg&q=75" alt="Image 1"></div><p align="center"><em>Image 1</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F18%2Fv2.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F18%2Fv4.jpg&q=75" alt="Image 2"></div><p align="center"><em>Image 2</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F18%2Fv4.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F18%2Fv6.jpg&q=75" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F18%2Fv6.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F18%2Fv7.jpg&q=75" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F18%2Fv7.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F18%2Fv8.jpg&q=75" alt="Image 5"></div><p align="center"><em>Image 5</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F18%2Fv8.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F18%2Fv9.jpg&q=75" alt="Image 6"></div><p align="center"><em>Image 6</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F18%2Fv9.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F18%2Fv10.jpg&q=75" alt="Image 7"></div><p align="center"><em>Image 7</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F18%2Fv10.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F18%2Fv3.jpg&q=75" alt="Image 9"></div><p align="center"><em>Image 9</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F18%2Fv3.jpg&q=75"></div>
 
 2月18日上午，柬埔寨外交与国际合作部代理部长Eat Sophea，以及国务部长兼打击网络诈骗委员会秘书长Chhay Sinarith，在金边外交与国际合作部共同主持召开专题通报会，向各国驻柬使节介绍柬埔寨政府近期开展打击网络犯罪行动的有关情况。
 
-图片来源：Suos Savy
+柬埔寨高龙岛荣登2026年全球50大最佳海滩排行榜第九名
 
-中文编译：金华良
+柬埔寨采取务实方式推进脱离最不发达国家行列，加强国内生产以避...
+
+洪玛奈总理：柬埔寨2026年经济增长4%，预计2027年增长4.8%
+
+柬埔寨将于2027年1月主办第50届东盟-日本青年交流计划（SSEAYP）
+
+柬埔寨现代艺术博物馆 Sar Museum 在暹粒省正式开馆
+
+標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website

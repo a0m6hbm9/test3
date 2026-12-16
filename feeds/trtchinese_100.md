@@ -4,7 +4,7 @@
 
 一项覆盖五个国家的调查发现,尽管人们对成本以及政府能否负责任地发展该技术存在担忧,但仍有大量受访者支持将人工智能掌握在本国控制之下。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/08/31/6a9526ae49331ab4bfe5cb87/original/9418e293-409e-43ee-8898-570bdb83e201-1788159662055.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F08%2F31%2F6a9526ae49331ab4bfe5cb87%2Foriginal%2F9418e293-409e-43ee-8898-570bdb83e201-1788159662055.jpg&q=75"></div>
 
 周三发布的一份报告显示，在接受调查的五个欧洲国家中，多数受访者表示，为了让人工智能技术处于本国控制之下，他们愿意接受技术水平较低的人工智能系统。
 
@@ -32,7 +32,7 @@
 
 示威者要求从预算中为教育和医疗卫生拨出更多经费。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/15/6b2189c091a9f40317d1914c/original/e7bcfc3e-df8f-402c-9d63-4d8cec7f44a0-1797360064577.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F12%2F15%2F6b2189c091a9f40317d1914c%2Foriginal%2Fe7bcfc3e-df8f-402c-9d63-4d8cec7f44a0-1797360064577.jpg&q=75"></div>
 
 希腊首都雅典举行抗议活动，反对2027年预算案。
 
@@ -210,7 +210,7 @@
 
 伊朗总统马苏德·佩泽希齐扬表示，美国已做好谈判准备，伊朗也相信对话的作用，但绝不会向华盛顿屈服。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/04/19/69e49a280e845a8823b1de75/original/796c537e-3c10-402b-91e5-a6e5a63676a6-1776589352155.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F19%2F69e49a280e845a8823b1de75%2Foriginal%2F796c537e-3c10-402b-91e5-a6e5a63676a6-1776589352155.jpg&q=75"></div>
 
 据伊朗劳工通讯社（ILNA）报道，马苏德·佩泽希齐扬在访问法尔斯省期间，就伊朗与美国之间的外交进程发表了讲话。
 
@@ -654,7 +654,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 《多拉尔宣言》呼吁通过削减"过于繁重的繁文缛节和监管规定"来推动经济增长。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/15/6b2155b7e59bf2a18a14751c/original/2e0d877f-733d-41f6-b010-8c10e7c554da-1797346743678.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F15%2F6b2155b7e59bf2a18a14751c%2Foriginal%2F2e0d877f-733d-41f6-b010-8c10e7c554da-1797346743678.jpg&q=75"></div>
 
 美国总统唐纳德·特朗普表示，在佛罗里达州迈阿密举行的二十国集团（G20）峰会第二天，也是最后一天，领导人发表了一份名为《多拉尔宣言》的“出色声明”，概述了两天会议讨论的关键议题。
 
@@ -680,7 +680,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 土耳其总额达20亿欧元（约合21.5亿美元）的融资计划，旨在帮助2500家生产企业开展出口业务，并支持18万个就业岗位。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/05/01/69f45e917fa4996c50b0d162/original/a94a0170-e36a-4442-89c2-9aca66c7a795-1777622673030.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F05%2F01%2F69f45e917fa4996c50b0d162%2Foriginal%2Fa94a0170-e36a-4442-89c2-9aca66c7a795-1777622673030.jpg&q=75"></div>
 
 土耳其财政部启动了一项由世界银行支持的20亿欧元（约合21.5亿美元）计划，为出口商和具有高潜力的制造企业提供长期融资。
 
@@ -728,7 +728,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 印度当局表示，有害气体浓度持续给救援人员带来严峻挑战，与此同时，搜寻失踪矿工工作仍在加紧推进。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/14/6b1faa41a24536f02a707af9/original/23c709c8-d9e4-4712-8a1c-1d74b7779ac3-1797237313120.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F14%2F6b1faa41a24536f02a707af9%2Foriginal%2F23c709c8-d9e4-4712-8a1c-1d74b7779ac3-1797237313120.jpg&q=75"></div>
 
 印度当局表示，印度东部一座煤矿发生爆炸，死亡人数升至18人，另有数十名工人仍被困井下，下落不明。
 
@@ -754,7 +754,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 救援队在危险环境和受损通风系统的重重阻碍下仍在努力搜救被困矿工，目前尚未与被困人员取得任何联系。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/15/6b20e1501b0363c0a29ed8ff/original/1ea1a686-2577-4817-9df7-6d811f48f9e2-1797316944749.JPG?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F15%2F6b20e1501b0363c0a29ed8ff%2Foriginal%2F1ea1a686-2577-4817-9df7-6d811f48f9e2-1797316944749.JPG&q=75"></div>
 
 印度东部一座地下煤矿发生爆炸，造成一人死亡。当地官员表示，截至周二爆炸发生36小时后，至少50名矿工仍被困井下，救援队正艰难地向他们所在位置推进。
 
@@ -790,7 +790,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 （泽连斯基表示，如果他的辞职能够结束战争，他愿意辞去职务）那就让他这么做，让他放手去做吧。那就让他在国内举行一次选举。不能因为有战争就不举行选举。我认为泽连斯基应该进行选举。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/09/22/6ab2c32f5c30be7f7b606d45/original/914dff2d-52f2-4169-9c12-c97239011857-1790100271474.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F09%2F22%2F6ab2c32f5c30be7f7b606d45%2Foriginal%2F914dff2d-52f2-4169-9c12-c97239011857-1790100271474.jpg&q=75"></div>
 
 美国总统唐纳德·特朗普认为乌克兰总统弗拉基米尔·泽连斯基应该举行选举。他说：“我相信（俄罗斯总统弗拉基米尔）普京想达成协议，但我不相信泽连斯基想达成协议。”
 
@@ -814,7 +814,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 *2026-12-16 06:45*
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/15/6b21cf00776833bffd54433c/original/4405449e-d807-4ba0-b7b0-956b97c3f52c-1797377792024.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F15%2F6b21cf00776833bffd54433c%2Foriginal%2F4405449e-d807-4ba0-b7b0-956b97c3f52c-1797377792024.jpg&q=75"></div>
 
 据报道，俄罗斯军队对乌克兰首都基辅和第聂伯罗市发动空袭，造成6人死亡。
 
@@ -834,7 +834,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 美国总统唐纳德·特朗普在谈及古巴可能出现的新动向时表示，他相信未来两年内，古巴方面“会发生一些事情”。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/16/6b221eb2fc627b401b30f30d/original/dbd95b9e-84f0-4c2f-baa8-d9e9087f52d1-1797398194402.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F16%2F6b221eb2fc627b401b30f30d%2Foriginal%2Fdbd95b9e-84f0-4c2f-baa8-d9e9087f52d1-1797398194402.webp&q=75"></div>
 
 据NBC新闻周二援引三名美国官员的话报道，五角大楼计划在未来几周内向关塔那摩湾的美国海军基地派遣数百名士兵，以进行训练演习。
 
@@ -858,7 +858,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 这一声明是在其与前Megaspeed高管Alice Huang的关系得到证实后发布的，此前有部分美国官员声称该高管与中国情报机构存在关联。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/02/6b1045ab0db52e6ccb7f4c5d/original/202b243a-df0b-4c4c-96a8-7266e2619663-1796228523320.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F12%2F02%2F6b1045ab0db52e6ccb7f4c5d%2Foriginal%2F202b243a-df0b-4c4c-96a8-7266e2619663-1796228523320.jpg&q=75"></div>
 
 据路透社援引的消息人士称，英伟达首席执行官黄仁勋上周在一场秘密国会听证会上承认，自己曾与多名外国籍女性发生过关系。
 
@@ -882,7 +882,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 “为实现2053年零排放目标，我们预计在该领域将投入约3000亿美元的资金。为此，我们特别启动了加速审批机制，以便为外国投资打开大门，并提高了激励措施。”
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/15/6b21720afc627b401b30efca/original/6061ba13-3942-4fa2-9d6d-e36aa8894c1e-1797353994124.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F15%2F6b21720afc627b401b30efca%2Foriginal%2F6061ba13-3942-4fa2-9d6d-e36aa8894c1e-1797353994124.jpg&q=75"></div>
 
 土耳其总统雷杰普·塔伊普·埃尔多安表示：“我们认为，特别是通过支持中东地区的稳定，可以为全球能源供应安全作出更大贡献。我呼吁所有国家支持有助于实现该地区和平的工作。”
 
@@ -914,7 +914,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 在G20领导人峰会上，土耳其总统雷杰普·塔伊普·埃尔多安与美国总统唐纳德·特朗普、法国总统埃马纽埃尔·马克龙、印度尼西亚总统普拉博沃·苏比安托进行了会谈，接见了德国总理弗里德里希·默茨和英国首相安迪·伯纳姆，并与中国国家主席习近平进行了交谈。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/14/6b201e79b182f574821ed258/original/22262636-2ec1-4e7b-97b5-db579ff0be3f-1797267065178.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F14%2F6b201e79b182f574821ed258%2Foriginal%2F22262636-2ec1-4e7b-97b5-db579ff0be3f-1797267065178.jpg&q=75"></div>
 
 土耳其总统雷杰普·塔伊普·埃尔多安在美国迈阿密举行的二十国集团（G20）领导人峰会期间，围绕土耳其及地区局势开展了密集外交活动。
 
@@ -970,7 +970,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 - "你们的F-35和F-16战机已完全处于待命状态。"
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/15/6b216407ccce7da05f580752/original/1f88d0ae-02c6-4128-be46-3a08c0175e7d-1797350407384.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F15%2F6b216407ccce7da05f580752%2Foriginal%2F1f88d0ae-02c6-4128-be46-3a08c0175e7d-1797350407384.jpg&q=75"></div>
 
 美国总统唐纳德·特朗普谈及与土耳其的F-35协议时表示：“你们的F-35和F-16战机已经完全准备就绪。你们完全符合所有条件，战机将很快交付。”
 
@@ -1102,7 +1102,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 8国表示，对苏丹日益加剧的军事紧张局势，以及有关苏丹东部边境沿线出现军事集结的报道深感担忧。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/11/16/6afa8e132d7fdcd739119879/original/8a5c7f1b-5842-4c53-9691-a6f846c0af7d-1794805267668.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fap%2F2026%2F11%2F16%2F6afa8e132d7fdcd739119879%2Foriginal%2F8a5c7f1b-5842-4c53-9691-a6f846c0af7d-1794805267668.jpg&q=75"></div>
 
 土耳其、沙特阿拉伯、埃及、科威特、阿曼、巴基斯坦、索马里和卡塔尔表示，对近期苏丹特别是青尼罗河地区军事紧张局势升级，以及有关苏丹东部边境沿线集结兵力的报道深感关切。
 
@@ -1132,7 +1132,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 土耳其重返F-35计划，将以有利于自身的方式影响该地区的空中力量平衡。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/19/6a855a4264cc74ecf5f54f82/original/dd99c671-3ec3-4924-894a-8c74b8b08a80-1787124290948.JPG?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F08%2F19%2F6a855a4264cc74ecf5f54f82%2Foriginal%2Fdd99c671-3ec3-4924-894a-8c74b8b08a80-1787124290948.JPG&q=75"></div>
 
 希腊媒体大篇幅报道了美国总统唐纳德·特朗普昨天在二十国集团领导人峰会上就土耳其重返F-35项目所作的表态，并援引分析称，这一进展将进一步增强土耳其在爱琴海地区相对于希腊的实力。
 
@@ -1166,7 +1166,7 @@ To Pontiki新闻网站则强调，雅典正密切关注迈阿密的事态发展�
 
 *2026-12-15 08:46*
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/04/27/69eec407f5cf4ce340246f7d/original/20171521-f6e0-4283-a4b6-0c14cee00d4b-1777255431285.jpg?w=800&ssl=1&quality=65"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F04%2F27%2F69eec407f5cf4ce340246f7d%2Foriginal%2F20171521-f6e0-4283-a4b6-0c14cee00d4b-1777255431285.jpg&q=70"></div>
 
 朝鲜表示，鉴于来自美国、韩国和日本的威胁不断加剧，有必要更新本国的核政策。
 
@@ -1188,7 +1188,7 @@ To Pontiki新闻网站则强调，雅典正密切关注迈阿密的事态发展�
 
 这位中国领导人鼓励两国企业在能源转型、人工智能、量子技术及其他新兴产业领域探索合作机遇。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/15/6b20db08fc627b401b30ec7d/original/87cd6b03-1ba4-431f-8eac-57c95db05b65-1797315336818.JPG?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F15%2F6b20db08fc627b401b30ec7d%2Foriginal%2F87cd6b03-1ba4-431f-8eac-57c95db05b65-1797315336818.JPG&q=75"></div>
 
 据中国官方媒体周二报道，中国国家主席习近平分别会见法国总统埃马纽埃尔·马克龙和英国首相安迪·伯纳姆，呼吁扩大贸易和投资合作，共同应对人工智能治理、能源安全和气候变化等全球性挑战。
 
@@ -1220,7 +1220,7 @@ To Pontiki新闻网站则强调，雅典正密切关注迈阿密的事态发展�
 
 12月1日在美国去世、享年96岁的亿万富翁投资家沃伦·巴菲特的遗嘱内容曝光。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/01/6b0f55aa0db52e6ccb7f054d/original/9b91c776-b9ce-4671-8a79-9c4cbbaafd58-1796167082904.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F12%2F01%2F6b0f55aa0db52e6ccb7f054d%2Foriginal%2F9b91c776-b9ce-4671-8a79-9c4cbbaafd58-1796167082904.jpg&q=75"></div>
 
 被认为是全球最成功的投资者之一的伯克希尔·哈撒韦公司前首席执行官沃伦·巴菲特，其提交至美国内布拉斯加州法院的遗嘱细节已经披露。
 
@@ -1246,7 +1246,7 @@ To Pontiki新闻网站则强调，雅典正密切关注迈阿密的事态发展�
 
 在讨论土美双边关系以及地区和全球问题的会谈中，埃尔多安总统表示，他对土耳其重返F-35项目的相关对话朝着积极方向推进感到满意，并指出，土方希望消除障碍，以符合两国盟友身份的方式加强防务合作。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/15/6b209fd2a24536f02a7080c7/original/9ee7d492-6444-4fa1-9341-66e739278234-1797300178031.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F15%2F6b209fd2a24536f02a7080c7%2Foriginal%2F9ee7d492-6444-4fa1-9341-66e739278234-1797300178031.webp&q=75"></div>
 
 土耳其总统雷杰普·塔伊普·埃尔多安对美国总统唐纳德·特朗普表示，土方对有关土耳其重返F-35项目的对话朝着积极方向推进感到满意，并希望消除障碍，以符合两国盟友身份的方式加强防务合作。
 
@@ -1272,7 +1272,7 @@ To Pontiki新闻网站则强调，雅典正密切关注迈阿密的事态发展�
 
 美国总统特朗普还说，“S-400导弹系统将被转移到另一个国家”，并表示自己知道这个国家是哪里，但不会透露。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/14/6b201725e59bf2a18a146e0b/original/9075ebaf-dfc1-4d22-92fb-3772a08d5ce0-1797265189225.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F14%2F6b201725e59bf2a18a146e0b%2Foriginal%2F9075ebaf-dfc1-4d22-92fb-3772a08d5ce0-1797265189225.jpg&q=75"></div>
 
 美国总统唐纳德·特朗普在评价他与土耳其总统雷杰普·塔伊普·埃尔多安在美国迈阿密举行的二十国集团（G20）领导人峰会期间的会晤时，就出售F-35战斗机一事表示：“可以说我们已经达成了一项协议。”
 
@@ -1300,7 +1300,7 @@ To Pontiki新闻网站则强调，雅典正密切关注迈阿密的事态发展�
 
 泽连斯基批评二十国集团对俄罗斯的热情欢迎，指出俄方在严寒天气中企图使乌克兰停电。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/09/03/6a99bb156c151919c552b804/original/50d64880-dda8-48ab-a55f-2877edd81982-1788459797203.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F09%2F03%2F6a99bb156c151919c552b804%2Foriginal%2F50d64880-dda8-48ab-a55f-2877edd81982-1788459797203.jpg&q=75"></div>
 
 克里姆林宫证实俄罗斯总统弗拉基米尔·普京将以视频连线方式参加二十国集团（G20）峰会后，乌克兰总统弗拉基米尔·泽连斯基敦促世界各国领导人不要忘记，是莫斯科对乌克兰发动了战争。
 
@@ -1354,7 +1354,7 @@ To Pontiki新闻网站则强调，雅典正密切关注迈阿密的事态发展�
 
 以色列已摧毁加沙90%的民用基础设施，联合国估计重建费用约为700亿美元，与此同时，致命袭击仍在持续。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/13/6b1e86e0e59bf2a18a1464e6/original/316f720c-736d-4855-8258-c09a73462ed3-1797162720719.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F13%2F6b1e86e0e59bf2a18a1464e6%2Foriginal%2F316f720c-736d-4855-8258-c09a73462ed3-1797162720719.webp&q=75"></div>
 
 加沙卫生部门周日表示，过去24小时内加沙有10名巴勒斯坦人遇难。
 
@@ -1386,7 +1386,7 @@ To Pontiki新闻网站则强调，雅典正密切关注迈阿密的事态发展�
 
 在搜救工作仍在进行的同时，仍有群众被困或处于废墟中。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/10/23/6adab7c71f3c2ab93121c6c2/original/4c6749dd-21e0-43cf-b52a-5bef04f16c4e-1792718791880.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fap%2F2026%2F10%2F23%2F6adab7c71f3c2ab93121c6c2%2Foriginal%2F4c6749dd-21e0-43cf-b52a-5bef04f16c4e-1792718791880.jpg&q=75"></div>
 
 中国西北部甘肃省发生5.8级地震，截至目前已有61人遇难。
 
@@ -1408,7 +1408,7 @@ To Pontiki新闻网站则强调，雅典正密切关注迈阿密的事态发展�
 
 埃尔多安将在峰会期间的3场会议中发表讲话。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/13/6b1e6fdc1b0363c0a29ecabd/original/61b697ac-b5cd-4568-96f4-3311d3d6c927-1797156828598.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F13%2F6b1e6fdc1b0363c0a29ecabd%2Foriginal%2F61b697ac-b5cd-4568-96f4-3311d3d6c927-1797156828598.webp&q=75"></div>
 
 土耳其总统雷杰普·塔伊普·埃尔多安抵达迈阿密，出席今年由美国主办的第21届二十国集团领导人峰会。
 
@@ -1432,7 +1432,7 @@ To Pontiki新闻网站则强调，雅典正密切关注迈阿密的事态发展�
 
 伊朗伊斯兰革命卫队宣布，霍尔木兹海峡3艘油轮触雷后发生爆炸。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/13/6b1e89735fb7c92fdd7e76c6/original/62e63751-921b-497f-9ebc-c4cf6eb3b463-1797163379372.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F13%2F6b1e89735fb7c92fdd7e76c6%2Foriginal%2F62e63751-921b-497f-9ebc-c4cf6eb3b463-1797163379372.jpg&q=75"></div>
 
 伊朗伊斯兰革命卫队在书面声明中表示，昨晚，霍尔木兹海峡以东的一艘油轮和阿曼加奈姆岛以北的两艘油轮触碰水雷后发生爆炸并起火。
 
@@ -1452,7 +1452,7 @@ To Pontiki新闻网站则强调，雅典正密切关注迈阿密的事态发展�
 
 美国总统唐纳德·特朗普表示，俄罗斯总统弗拉基米尔·普京将通过Zoom视频会议，线上出席下周在美国佛罗里达州迈阿密举行的二十国集团（G20）峰会。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/10/17/6ad2d3dbc15951484910e495/original/1008e9fe-a4e5-4ac2-931a-d0d0e840c848-1792201691269.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F10%2F17%2F6ad2d3dbc15951484910e495%2Foriginal%2F1008e9fe-a4e5-4ac2-931a-d0d0e840c848-1792201691269.jpg&q=75"></div>
 
 特朗普在前往迈阿密参加二十国集团（G20）峰会前，在机场向媒体发表了讲话。
 
@@ -1476,7 +1476,7 @@ To Pontiki新闻网站则强调，雅典正密切关注迈阿密的事态发展�
 
 土耳其总统雷杰普·塔伊普·埃尔多安已动身前往美国，出席二十国集团领导人峰会。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/13/6b1e52448e7f716d2a6791f2/original/d45cab12-d9e0-49eb-802d-a9795ce1a230-1797149252080.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F13%2F6b1e52448e7f716d2a6791f2%2Foriginal%2Fd45cab12-d9e0-49eb-802d-a9795ce1a230-1797149252080.jpg&q=75"></div>
 
 伊斯坦布尔省省长达武特·居尔、正义与发展党伊斯坦布尔分部主席阿卜杜拉·厄兹德米尔及其他相关人员在阿塔图尔克机场为埃尔多安总统送行。
 
@@ -1498,7 +1498,7 @@ To Pontiki新闻网站则强调，雅典正密切关注迈阿密的事态发展�
 
 土耳其外长哈坎·菲丹表示：“在一个由争斗和阵营对立所塑造的国际环境中，土耳其不会被迫在人为设定的选项中作出选择。”
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/13/6b1e3d7efc627b401b30dd6d/original/17eaa22c-74fe-4acb-82b4-fcda84fb0094-1797143934027.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F13%2F6b1e3d7efc627b401b30dd6d%2Foriginal%2F17eaa22c-74fe-4acb-82b4-fcda84fb0094-1797143934027.jpg&q=75"></div>
 
 土耳其共和国外交部长菲丹在土耳其大国民议会全体会议上介绍了外交部2027年度预算。
 

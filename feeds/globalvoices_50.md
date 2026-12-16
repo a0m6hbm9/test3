@@ -2950,6 +2950,6 @@ African Development Bank President @akin_adesina addressing private sector opera
 
 誠如 2020 年疫情伊始，世界銀行拉美暨加勒比區副總裁 Carlos Felipe Jaramillo 所言 ：「加勒比的農業要能跟得上當地不斷增長的糧食需求⋯⋯同時也要避免危害到我們的環境。有了政策與科技的支持，這片土地的農糧體系不但將有助於區域發展，也能幫助我們擺脫貧困、同時滿足糧食安全以及營養方面的需求。」
 
-<div align="center"><img src="https://i3.wp.com/globalvoices.org/wp-content/uploads/2020/04/gv-covid-600.png?w=800&ssl=1&quality=75" alt="COVID-19"></div><p align="center"><em>COVID-19</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2020%2F04%2Fgv-covid-600.png&q=75" alt="COVID-19"></div><p align="center"><em>COVID-19</em></p>
 
 This story is part of Global Voices’ special coverage of COVID-19 and offers a view on the pandemic from the perspective of our global community of contributors. 所有文章

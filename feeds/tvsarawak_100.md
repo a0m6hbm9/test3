@@ -2,7 +2,7 @@
 
 *2026-12-16 11:48｜Jeeridyne*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/935887891_2558018608020327_3729522649677797355_n.jpg?w=800&ssl=1&quality=60"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2F935887891_2558018608020327_3729522649677797355_n.jpg&q=65"></div>
 
 （林梦16日讯）林梦省社会福利局（JKM）正在寻找一名遭遗弃的10天大男婴生母或近亲，以协助办理出生登记手续、确认其公民身份，并安排长期照护事宜。
 
@@ -22,7 +22,7 @@
 
 *2026-12-16 11:15｜Jeeridyne*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-16T172303.536.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-16T172303.536.png&q=75"></div>
 
 （雅加达16日讯）印尼警方今日将一名涉嫌参与跨国毒品走私活动的主要嫌犯德维乌丁，正式移交大马警方，以协助马方进一步打击跨境毒品犯罪活动。
 
@@ -70,7 +70,7 @@
 
 圣心小堂的设立，也体现了砂对多元宗教信仰的尊重与包容，见证不同宗教和谐共存精神，为医疗环境增添一份人文关怀。
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/928262553_1707731757375716_2338634745534365930_n.jpg?w=800&ssl=1&quality=75" alt="30万令吉打造的圣心小堂，由砂政府通过砂其他宗教事务单位（UNIFOR）拨款兴建，并于2022年正式启用。（图：沈桂贤脸书）"></div><p align="center"><em>30万令吉打造的圣心小堂，由砂政府通过砂其他宗教事务单位（UNIFOR）拨款兴建，并于2022年正式启用。（图：沈桂贤脸书）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2F928262553_1707731757375716_2338634745534365930_n.jpg&q=75" alt="30万令吉打造的圣心小堂，由砂政府通过砂其他宗教事务单位（UNIFOR）拨款兴建，并于2022年正式启用。（图：沈桂贤脸书）"></div><p align="center"><em>30万令吉打造的圣心小堂，由砂政府通过砂其他宗教事务单位（UNIFOR）拨款兴建，并于2022年正式启用。（图：沈桂贤脸书）</em></p>
 
 除了注重人文关怀，砂心脏中心也致力于为民众提供可负担医疗服务。
 
@@ -88,7 +88,7 @@
 
 *2026-12-16 09:38｜Dawson*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/11/WATERMARK-TVS-DO-NOT-DELETE-55.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F11%2FWATERMARK-TVS-DO-NOT-DELETE-55.png&q=75"></div>
 
 （古晋16日讯）砂土保党及砂盟在培育新一代接班领袖过程中，必须进一步重视女性参与，为女性提供更多发展机会，让她们在各层级发挥领导才能及承担领导职责。
 
@@ -142,7 +142,7 @@
 
 他促请有关人士停止破坏公共设施行为，并呼吁民众携手爱护及维护社区设施，确保顺溪美禄大道恢复正常夜间照明，为道路使用者营造更安全的通行环境。
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-16-at-2.56.08-PM-1.jpeg?w=800&ssl=1&quality=40" alt="顺溪美禄地区的路灯电线被人蓄意破坏。"></div><p align="center"><em>顺溪美禄地区的路灯电线被人蓄意破坏。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-16-at-2.56.08-PM-1.jpeg&q=60" alt="顺溪美禄地区的路灯电线被人蓄意破坏。"></div><p align="center"><em>顺溪美禄地区的路灯电线被人蓄意破坏。</em></p>
 
 
 ---
@@ -150,7 +150,7 @@
 
 *2026-12-15 15:13｜Shafik Ahmad*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/IMG_2975.JPG.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FIMG_2975.JPG.jpeg&q=75"></div>
 
 HO CHI MINH, 15 Dis: Kuching City FC berdepan cabaran getir apabila terpaksa turun tanpa khidmat lapan pemain menjelang aksi menentang Ho Chi Minh City FC dalam saingan Kumpulan A ASEAN Shopee Cup di Vietnam.
 
@@ -180,7 +180,7 @@ Justeru, Kuching City perlu memanfaatkan sepenuhnya kekuatan pemain sedia ada ba
 
 *2026-12-15 13:35｜更新：2026-12-15 13:43｜Vivie Emirza*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-15-at-21.33.08.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-15-at-21.33.08.jpeg&q=75"></div>
 
 KUALA LUMPUR, 15 Dis: Dua gabungan utama yang membentuk Kerajaan Perpaduan iaitu Pakatan Harapan (PH) dan Barisan Nasional (BN) mengadakan mesyuarat secara berasingan malam ini.
 
@@ -230,7 +230,7 @@ Kes disiasat mengikut Seksyen 302 Kanun Keseksaan kerana membunuh. – TVS
 
 *2026-12-15 14:34｜TVS*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/IMG_1189.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FIMG_1189.jpg&q=75"></div>
 
 JAKARTA, 15 Dis: Polis Diraja Malaysia (PDRM) mengenal pasti dua lagi individu di Sabah yang dipercayai menjadi dalang utama sindiket penyeludupan dadah yang turut membabitkan suspek utama, Devid Udin.
 
@@ -254,7 +254,7 @@ Hussein mengetuai delegasi JSJN Bukit Aman ke Jakarta bagi urusan penyerahan Dev
 
 *2026-12-16 02:19｜Saibi Gi*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-16T101333.243.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-16T101333.243.png&q=75"></div>
 
 KUCHING, 16 Dis: Bekas Ketua Pegawai Eksekutif Kumpulan Sarawak Energy Berhad, Datuk Sharbini Suhaili dilantik sebagai Pengerusi Lembaga Pengarah Petroleum Sarawak Berhad (PETROS), berkuat kuasa 1 Disember 2026.
 
@@ -278,7 +278,7 @@ Menurut kenyataan itu, di bawah kepimpinan Hamid, PETROS berkembang menjadi anta
 
 *2026-12-16 09:23｜Siaw Yan*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/Screenshot-2026-12-16-171832.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-16-171832.jpg&q=75"></div>
 
 （古晋16日讯）大马证券交易所主板上市公司德利航运有限公司（HUBLine Berhad），与国际塑料废弃物化学回收集团Corsair Group International正式建立战略合作伙伴关系，携手在我国开发废弃物资源化及化学回收设施，推动循环经济发展。
 
@@ -310,7 +310,7 @@ Corsair集团总部位于泰国曼谷，并在荷兰设有欧洲总部，目前�
 
 *2026-12-16 08:50｜Siaw Yan*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-16-at-3.00.47-PM.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-16-at-3.00.47-PM.jpeg&q=75"></div>
 
 （古晋16日讯）第34届东南亚运动会（东运会）砂拉越赛区交通委员会正进一步细化车辆需求及协调运输工作，以确保明年赛事期间，运动员及官员的出行顺畅。
 
@@ -340,7 +340,7 @@ Corsair集团总部位于泰国曼谷，并在荷兰设有欧洲总部，目前�
 
 *2026-12-16 08:44｜Jeeridyne*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/941147905_1192726659967316_3863050769010953180_n.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2F941147905_1192726659967316_3863050769010953180_n.jpg&q=75"></div>
 
 （古晋16日讯）砂将善用古晋北市市政局辖区内多个策略性地点，作为2027年东运会宣传据点，以扩大宣传覆盖范围，提升民众对这项区域性体育盛会的关注度。
 
@@ -360,7 +360,7 @@ Corsair集团总部位于泰国曼谷，并在荷兰设有欧洲总部，目前�
 
 *2026-12-16 08:43｜Siaw Yan*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-25-at-1.10.42-PM-1.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F11%2FWhatsApp-Image-2026-11-25-at-1.10.42-PM-1.jpeg&q=75"></div>
 
 （古晋16日讯）哥打圣淘沙区候任议员叶耀星针对一个匿名脸书专页发布涉嫌恶意诽谤的帖文向警方报案，并要求警方援引刑事法典第500条文（刑事诽谤）展开调查。
 
@@ -384,7 +384,7 @@ Corsair集团总部位于泰国曼谷，并在荷兰设有欧洲总部，目前�
 
 *2026-12-16 08:37｜Siaw Yan*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-41-1.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-41-1.png&q=75"></div>
 
 （诗巫16日讯）诗巫市议会将于本月31日举办2027年跨年倒数庆典，届时将派发2000支星形荧光棒予现场民众，为跨年活动增添欢乐气氛。
 
@@ -408,7 +408,7 @@ Corsair集团总部位于泰国曼谷，并在荷兰设有欧洲总部，目前�
 
 *2026-12-16 07:37｜Jeeridyne*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-16T125710.650.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-16T125710.650.png&q=75"></div>
 
 （吉隆坡16日讯）财政部副部长刘镇东指出，全国已有94%受惠者使用慈悯基本援助金（SARA），其余6%或约130万人仍未动用这笔援助金。
 
@@ -432,7 +432,7 @@ Corsair集团总部位于泰国曼谷，并在荷兰设有欧洲总部，目前�
 
 *2026-12-16 05:36｜Jeeridyne*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-8-2.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-8-2.jpg&q=75"></div>
 
 （乔治市16日讯）一名30岁男子涉嫌与父亲发生争执后将其杀死，今日被警方押往推事庭申请延扣，并获准延扣7天，以协助调查。
 
@@ -456,7 +456,7 @@ Corsair集团总部位于泰国曼谷，并在荷兰设有欧洲总部，目前�
 
 *2026-12-16 05:20｜Siaw Yan*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-16T101333.243.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-16T101333.243.png&q=75"></div>
 
 （古晋16日讯）砂能源公司前集团首席执行员拿督沙比尼获委任为砂石油公司（PETROS）董事局主席，并于本月1日正式履新。
 
@@ -480,7 +480,7 @@ Corsair集团总部位于泰国曼谷，并在荷兰设有欧洲总部，目前�
 
 *2026-12-16 05:14｜Jeeridyne*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/ace3ded4-6caf-4719-b1e4-6e18165f2fe6.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2Face3ded4-6caf-4719-b1e4-6e18165f2fe6.webp&q=75"></div>
 
 （哥打三马拉汉16日讯）砂大争取近30年的自设教学医院即将实现，预计有关设施将在2027年底或2028年初正式投入运作。
 
@@ -508,7 +508,7 @@ Corsair集团总部位于泰国曼谷，并在荷兰设有欧洲总部，目前�
 
 *2026-12-16 04:50｜Jeeridyne*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2023/12/PIXX-20231222-ENVATO-SCAM.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2023%2F12%2FPIXX-20231222-ENVATO-SCAM.jpg&q=75"></div>
 
 （古晋16日讯）一名41岁男子坠入网上招标采购便携式储能电源的诈骗陷阱，先后进行6次银行转账，最终损失12万2000令吉。
 
