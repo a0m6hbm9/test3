@@ -396,3 +396,5 @@
   - `ptstaigi`：mangled DOCTYPE 殘留段（`html PUBLIC "-//W3C//DTD…`，37/39 篇）全域 junk 剔走。
   - `vietnamplus`：`_pick_content_node` 新增專用正文容器 class（`article__body`／`cms-body`／`zce-content-body`／`article-body`）優先；舊邏輯 max 揀到 `main`，正文尾黐晒相關文章標題＋摘要（4 篇煙霧實測修正後正文 2-5 段、零相關卡）；`_clean_soup_for_content` 同步剔 `article-relate`／`box-related-news`／`data-source=related-news` 盒。
   - 實測：六個源全量模擬殘留 0、`substance_kept` 全部 100%、belta 文字量 32%（其餘係首頁列表）、其他源 64-95%；vietnamplus／hakkanews／rcichinese／rnzchinese 真源煙霧跑全部成功、XML／MD 零實體。
+- 第十二輪第二階段（同日）：全量模擬審計再揪嘅殘留——`shihang` 純 URL 導航行（13/13 篇）、`voacantonese`／`voachinese` 敏感內容遮罩佔位字（23／50 篇）同 VOA 分享列（`* 复制链接`，56 篇）、`vovworld` 留言表（發表評論／reCAPTCHA／審核後發布／發送評論，57 篇）、`undpzh` 文末黐同一篇英文新聞稿全文（4/4 篇）、`sbschinese` 追蹤專頁提示 AD_TEXT pattern 有「的」字 typo 永遠唔中（16 篇，修正後正確歸類廣告搬文末）。全部有回歸測試（228 個 OK），shihang／voachinese 真源煙霧 0 殘留、XML／MD 0 實體。
+- 政策保留（審計仍然見到但係刻意）：twreporter 捐款呼籲、sbschinese 追蹤專頁提示、dwchinese Instagram 宣傳（AD_TEXT 真 house ad）；bbcchinese／bbcsimp AI 翻譯聲明、rri 版權聲明（來源法律／編輯披露）；rnzchinese 共用插圖（文章本身 lead image，非 rail）。

@@ -195,7 +195,10 @@ JUNK_TEXT = {
         r"^Viết bình luận\s*$",
         r"^This site is protected by reCAPTCHA",
         r"^您的评论将在发布前经过审核",
+        r"^您的评论将在审核后发布",
         r"^提交评论",
+        r"^发表评论或提问",
+        r"^发送评论",
         r"^Video Player is loading",
         r"^Play Video$",
         r"^Play Skip Backward Skip Forward",
@@ -320,6 +323,7 @@ JUNK_TEXT = {
         r"^This item is part of$",
     ),
     "voachinese": (
+        r"^\* 复制链接",
         r"^前进$",
         r"^关闭 后退 前进$",
         r"^Print Options:",
@@ -403,7 +407,8 @@ AD_TEXT = {
     ),
     "sbschinese": (
         r"^Share this with family and friends\s*$",
-        r"瀏覽更多最新時事資訊，請登上的 SBS",
+        # 舊 pattern 有「的」字 typo（請登上的 SBS）永遠唔中，改前綴配對（2026-12-16 實證 16 篇）
+        r"^瀏覽更多最新時事資訊，請登上\s*SBS",
         r"SBS\s*中文堅守",
     ),
     "twreporter": (
@@ -580,7 +585,7 @@ CROSSDUP_THRESHOLDS = {
 }
 
 # 跨文章重複出現嘅樣板文字行（例如 8world 嘅相關新聞標題、twreporter 嘅延伸閱讀摘要）都剔走
-TEXT_CROSSDUP_SLUGS = frozenset({"8world", "twreporter", "rfacantonese", "rcichinese"})
+TEXT_CROSSDUP_SLUGS = frozenset({"8world", "twreporter", "rfacantonese", "rcichinese", "undpzh"})
 TEXT_CROSSDUP_MIN_COUNT = 6
 TEXT_CROSSDUP_MIN_RATIO = 0.2
 TEXT_CROSSDUP_MIN_LEN = 12
@@ -592,6 +597,8 @@ TEXT_CROSSDUP_THRESHOLDS = {
     # Jina 文章頁會將其他文章段落黐喺文末（5 段分別出現喺 48-50% 篇，2026-12-16 實證）；
     # 照片 credit 行最多 12%，唔會誤中
     "rcichinese": (10, 0.35),
+    # UNDP 中文站將同一篇英文新聞稿全文黐喺每篇文末（4/4 篇實證），全段剔走
+    "undpzh": (3, 0.5),
 }
 
 _JUNK_TEXT = {slug: _compile_all(pats) for slug, pats in JUNK_TEXT.items()}
@@ -871,6 +878,12 @@ _GLOBAL_JUNK_TEXT_RE = tuple(re.compile(pat, re.I) for pat in (
     # 抽取殘留：mangled DOCTYPE 段（ptstaigi 37 篇實證）、Jina 出處 metadata 行
     r'^html PUBLIC "-//W3C//DTD',
     r"^Link: https?://\S+$",
+    # 成段淨係 URL（導航列殘留；shihang 實證）：一個或多個空白分隔 URL
+    r"^(?:https?://\S+\s*)+$",
+    # 敏感內容遮罩佔位字（VOA 中英文，2026-12-16 實證 23／50 篇）
+    r"^This image contains sensitive content",
+    r"^此图片内容敏感",
+    r"^此圖片內容敏感",
 ))
 
 

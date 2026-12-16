@@ -3862,3 +3862,80 @@ class BoilerplateTailTests(unittest.TestCase):
         node = _engine._pick_content_node(BeautifulSoup(html, "lxml"))
         self.assertIn("正", node.get_text())
         self.assertNotIn("关", node.get_text())
+
+
+class ResidualBoilerplateTests(unittest.TestCase):
+    def test_url_only_paragraph_dropped(self):
+        try:
+            from feed_clean import clean_article_html
+        except Exception:
+            self.skipTest("feed_clean deps not installed")
+        body = ('<p>https://www.shihang.org/ https://www.shihang.org/ext/zh/news</p>'
+                '<p>正文段落，讲述世行新闻事件。' + "字" * 40 + '</p>'
+                '<p>原文链接：https://www.shihang.org/news/1</p>')
+        out = clean_article_html("shihang", body)
+        self.assertNotIn("<p>https://www.shihang.org/ ", out)
+        self.assertIn("原文链接：https://www.shihang.org/news/1", out)
+        self.assertIn("世行新闻事件", out)
+
+    def test_sensitive_content_placeholder_dropped(self):
+        try:
+            from feed_clean import clean_article_html
+        except Exception:
+            self.skipTest("feed_clean deps not installed")
+        for slug, line in (("voacantonese", "<p>This image contains sensitive content which some people may find offensive.</p>"),
+                           ("voachinese", "<p>此图片内容敏感，有些人可能会觉得反感或不安。 点击显示</p>")):
+            body = line + '<p>正文段落，讲述新闻事件。' + "字" * 40 + "</p>"
+            out = clean_article_html(slug, body)
+            self.assertNotIn("sensitive content" if slug == "voacantonese" else "内容敏感", out)
+            self.assertIn("新闻事件", out)
+
+    def test_voachinese_share_row_junk(self):
+        try:
+            from feed_clean import clean_article_html
+        except Exception:
+            self.skipTest("feed_clean deps not installed")
+        body = ('<p>正文段落，讲述新闻事件。' + "字" * 40 + "</p>"
+                '<p>* 复制链接 * Facebook * Twitter * WhatsApp * Telegram</p>')
+        out = clean_article_html("voachinese", body)
+        self.assertNotIn("复制链接", out)
+        self.assertIn("新闻事件", out)
+
+    def test_vovworld_comment_form_junk(self):
+        try:
+            from feed_clean import clean_article_html
+        except Exception:
+            self.skipTest("feed_clean deps not installed")
+        body = ('<p>正文段落，讲述国会新闻事件。' + "字" * 40 + "</p>"
+                "<p>发表评论或提问</p>"
+                "<p>This site is protected by reCAPTCHA and the GooglePrivacy PolicyandTerms of Serviceapply.</p>"
+                "<p>您的评论将在审核后发布</p><p>发送评论</p>")
+        out = clean_article_html("vovworld", body)
+        for junk in ("发表评论或提问", "reCAPTCHA", "审核后发布", "发送评论"):
+            self.assertNotIn(junk, out)
+        self.assertIn("国会新闻事件", out)
+
+    def test_undpzh_appended_press_release_crossdup(self):
+        try:
+            from feed_clean import clean_article_html, crossdup_texts
+        except Exception:
+            self.skipTest("feed_clean deps not installed")
+        block = "<p>The United Nations Development Programme (UNDP) in China, in collaboration with Tongji University, " + "x" * 60 + "</p>"
+        items = [{"content_html": '<p>正文%d，讲述联合国新闻事件。' % i + "字" * 40 + "</p>" + block} for i in range(4)]
+        drop = crossdup_texts("undpzh", items)
+        self.assertTrue(any("United Nations Development Programme" in t for t in drop))
+        out = clean_article_html("undpzh", items[0]["content_html"], drop_texts=drop)
+        self.assertNotIn("United Nations Development Programme", out)
+        self.assertIn("联合国新闻事件", out)
+
+    def test_sbs_follow_promo_classified_as_ad(self):
+        try:
+            from feed_clean import clean_article_html, AD_DIVIDER
+        except Exception:
+            self.skipTest("feed_clean deps not installed")
+        body = ('<p>正文段落，讲述澳元新闻事件。' + "字" * 40 + "</p>"
+                "<p>瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 。</p>")
+        out = clean_article_html("sbschinese", body)
+        self.assertIn("正文段落", out)
+        self.assertIn(AD_DIVIDER, out)
+        self.assertLess(out.index("正文段落"), out.index("瀏覽更多最新時事資訊"))
