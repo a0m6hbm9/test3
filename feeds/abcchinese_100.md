@@ -530,7 +530,7 @@ Megaspeed及其关联公司已被列入美国商务部的实体清单，未经�
 
 不过他在会后对记者强调，欧洲必须被纳入和谈。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F110b42af1a018b233a7cccbcd15e512f&q=75" alt="Donald Trump, Xi Jinping and Vladimir Putin side by side in front of their country's flag."></div><p align="center"><em>Donald Trump, Xi Jinping and Vladimir Putin side by side in front of their country&#x27;s flag.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F110b42af1a018b233a7cccbcd15e512f&q=75" alt="Donald Trump, Xi Jinping and Vladimir Putin side by side in front of their country's flag."></div><p align="center"><em>Donald Trump, Xi Jinping and Vladimir Putin side by side in front of their country's flag.</em></p>
 
 习近平、特朗普和普京在举行三方会晤前合影。 ( Reuters: Win McNamee )
 
@@ -732,7 +732,7 @@ Megaspeed及其关联公司已被列入美国商务部的实体清单，未经�
 
 “除非有一些福利补贴的政策[缴纳完整保险费用]。”她说。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F6f6aeee5a0e6eb044fe420878fba6db1&q=75" alt="A girl wearing a face mask rides on a man's shoulders as they walk along a tourist shopping street in Beijing."></div><p align="center"><em>A girl wearing a face mask rides on a man&#x27;s shoulders as they walk along a tourist shopping street in Beijing.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F6f6aeee5a0e6eb044fe420878fba6db1&q=75" alt="A girl wearing a face mask rides on a man's shoulders as they walk along a tourist shopping street in Beijing."></div><p align="center"><em>A girl wearing a face mask rides on a man's shoulders as they walk along a tourist shopping street in Beijing.</em></p>
 
 不少人表示，自己承担不起全部社保费用。 ( AP: Mark Schiefelbein )
 
@@ -1044,7 +1044,7 @@ ABC就此联系了香港社会工作者注册局（Social Workers Registration B
 
 澳大利亚国防部长马尔斯正在英国访问，然而就在双方原定举行一场重要联合媒体活动前数小时，英国国防大臣希利突然宣布辞职，令马尔斯的访问计划陷入混乱。希利在致英国首相斯塔默的一封信中指出，政府在国防开支上的投入严重不足，令他“别无选择，只能提交辞呈”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F7c00c7f5f038ba5f9940f19687bc0e7f&q=75" alt="Four people standing and smiling. A member of the King's Guard can be seen in the background."></div><p align="center"><em>Four people standing and smiling. A member of the King&#x27;s Guard can be seen in the background.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F7c00c7f5f038ba5f9940f19687bc0e7f&q=75" alt="Four people standing and smiling. A member of the King's Guard can be seen in the background."></div><p align="center"><em>Four people standing and smiling. A member of the King's Guard can be seen in the background.</em></p>
 
 澳大利亚外长黄英贤（左二）和防长马尔斯（右一）正在英国参加一年一度的两国防长和外长会晤。 ( Pool: Kin Cheung via Reuters )
 
@@ -1254,7 +1254,7 @@ ABC就此联系了香港社会工作者注册局（Social Workers Registration B
 
 但从2026/27财年预算开始，分阶段收紧该激励措施将在四年内为纳税人节省17亿澳元。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F54f19961ea7433f3881ca8ab04b1ec90&q=75" alt="Signage reading &quot;Law Courts Alice Springs&quot; on the outside wall of a building."></div><p align="center"><em>Signage reading &quot;Law Courts Alice Springs&quot; on the outside wall of a building.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F54f19961ea7433f3881ca8ab04b1ec90&q=75" alt='Signage reading "Law Courts Alice Springs" on the outside wall of a building.'></div><p align="center"><em>Signage reading "Law Courts Alice Springs" on the outside wall of a building.</em></p>
 
 今天的庭审原计划进行网络直播，但由于技术问题，该计划被取消了。 ( ABC News: Hamish Harty )
 
@@ -1898,7 +1898,7 @@ ABC已向中国商务部和中国驻澳大利亚大使馆寻求回应。
 
 其目标并非立即统一，而是逐步趋同：通过塑造激励、降低阻力，并影响台湾内部的政治氛围。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fd6e14b04c1872742a8b676241e019686&q=75" alt="A close up of a Chinese man's face"></div><p align="center"><em>A close up of a Chinese man&#x27;s face</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fd6e14b04c1872742a8b676241e019686&q=75" alt="A close up of a Chinese man's face"></div><p align="center"><em>A close up of a Chinese man's face</em></p>
 
 郑丽文回忆称，习近平曾表示，两党曾有“非常好的机会，但没有牢牢把握住”——这是对两岸互动中错失机会的一种少见承认。 ( Reuters: Athit Perawongmetha )
 
@@ -1948,7 +1948,7 @@ ABC已向中国商务部和中国驻澳大利亚大使馆寻求回应。
 
 目标并非迫使台湾统一，而是让更紧密的融合看起来既现实又有利——尤其是对那些既警惕冲突、又不愿放弃主权的选民而言。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fbe1ae06318108518979de8ec9570be4f&q=75" alt="Taiwan's President Lai Ching-te is seen posing for a photo with soldriers at Songshan airbase."></div><p align="center"><em>Taiwan&#x27;s President Lai Ching-te is seen posing for a photo with soldriers at Songshan airbase.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fbe1ae06318108518979de8ec9570be4f&q=75" alt="Taiwan's President Lai Ching-te is seen posing for a photo with soldriers at Songshan airbase."></div><p align="center"><em>Taiwan's President Lai Ching-te is seen posing for a photo with soldriers at Songshan airbase.</em></p>
 
 赖清德（中）自称为“务实的台独工作者”，对中国采取了更强硬的立场，并将其称为“境外敌对势力”。 ( Reuters: Ann Wang )
 
@@ -2040,7 +2040,7 @@ ABC已向中国商务部和中国驻澳大利亚大使馆寻求回应。
 
 世界正在被重新划分——依据各国的行为方式，以及越来越多地，依据其经济站位。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F04b1f645583ee7c99b9a56f110321c80&q=75" alt="Iran's Foreign Minister Abbas Araghchi"></div><p align="center"><em>Iran&#x27;s Foreign Minister Abbas Araghchi</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F04b1f645583ee7c99b9a56f110321c80&q=75" alt="Iran's Foreign Minister Abbas Araghchi"></div><p align="center"><em>Iran's Foreign Minister Abbas Araghchi</em></p>
 
 伊朗外交部长阿巴斯·阿拉格奇表示，“友好国家”——包括中国、印度和俄罗斯——可以通过一条指定的安全通道。 ( Reuters: Pierre Albouy )
 
@@ -2654,7 +2654,7 @@ ABC多次致电TLA，但无人接听；该公司也没有回应ABC发出的电�
 
 李博士表示，税改看起来是开源，节流则是以收紧全国残障社会保障计划（NDIS）支出来完成的。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Feeec74535e743e934d01a127adb628a2&q=75" alt="Collage of scrabble letters spelling &quot;winners&quot; and &quot;losers&quot; with blue background, two cutout people walking with dark shadows."></div><p align="center"><em>Collage of scrabble letters spelling &quot;winners&quot; and &quot;losers&quot; with blue background, two cutout people walking with dark shadows.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Feeec74535e743e934d01a127adb628a2&q=75" alt='Collage of scrabble letters spelling "winners" and "losers" with blue background, two cutout people walking with dark shadows.'></div><p align="center"><em>Collage of scrabble letters spelling "winners" and "losers" with blue background, two cutout people walking with dark shadows.</em></p>
 
 谁会是赢家与输家？
 
@@ -2766,7 +2766,7 @@ ABC多次致电TLA，但无人接听；该公司也没有回应ABC发出的电�
 
 “太棒了。干得好。安格斯，做得好，”他用自己的官方认证议员的脸书账号在帖子下写道。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fd7923198ba1ed01325e2c6b15e084b9c&q=75" alt="a facebook comment posted by angus taylor's account"></div><p align="center"><em>a facebook comment posted by angus taylor&#x27;s account</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fd7923198ba1ed01325e2c6b15e084b9c&q=75" alt="a facebook comment posted by angus taylor's account"></div><p align="center"><em>a facebook comment posted by angus taylor's account</em></p>
 
 安格斯·泰勒的社交媒体发帖乌龙。 ( Supplied )
 
@@ -3082,7 +3082,7 @@ Winter Olympic Games
 
 2020年9月，前澳大利亚广播公司（ABC）驻华记者记者比尔·博图斯（Bill Birtles）和《澳大利亚金融时报》（AFR）驻华记者迈克尔·史密斯（Michael Smith）分别遭到中国国安部的问话。后来，博图斯在澳大利亚驻华大使馆接受保护度过了四天，史密斯则在澳大利亚驻上海总领事馆接受庇护。此间，澳方外交官与中方官员协商，允许两人安全离开中国。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F6944245d8d334b008099d072160ade20&q=75" alt="Smith and Birtles with their arms around each others shoulders, as they stand in the middle of Shanghai Airport's terminal"></div><p align="center"><em>Smith and Birtles with their arms around each others shoulders, as they stand in the middle of Shanghai Airport&#x27;s terminal</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F6944245d8d334b008099d072160ade20&q=75" alt="Smith and Birtles with their arms around each others shoulders, as they stand in the middle of Shanghai Airport's terminal"></div><p align="center"><em>Smith and Birtles with their arms around each others shoulders, as they stand in the middle of Shanghai Airport's terminal</em></p>
 
 2020年9月，AFR驻华记者迈克尔·史密斯（左）和ABC驻华记者比尔·博图斯撤离中国返回澳大利亚。 ( Supplied )
 
@@ -3352,7 +3352,7 @@ Pregnancy and Childbirth
 
 这起袭击在全国引发广泛震惊。海恩斯在旺加拉塔的办公室外，不断有人前来献花，当地居民和外地访客都难掩悲痛。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F13809ebeeb07d134fa9be8372f25552c&q=75" alt="Flowers outside Helen Haines's electorate office"></div><p align="center"><em>Flowers outside Helen Haines&#x27;s electorate office</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F13809ebeeb07d134fa9be8372f25552c&q=75" alt="Flowers outside Helen Haines's electorate office"></div><p align="center"><em>Flowers outside Helen Haines's electorate office</em></p>
 
 海伦·海恩斯的选区办公室已成为社区民众表达声援的聚集地。 ( ABC News: Dallas Freedman )
 
@@ -3482,7 +3482,7 @@ Yuri在中国社交媒体有10万左右粉丝，她是中国目前最受欢迎�
 
 根据《中国数字人影响力指数报告》，其他数字人网红的声音或面部形象大多取材于真人。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F9860808511d573392602f419e704a4f6&q=75" alt="Screenshots of an AI digital human's social media pages"></div><p align="center"><em>Screenshots of an AI digital human&#x27;s social media pages</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F9860808511d573392602f419e704a4f6&q=75" alt="Screenshots of an AI digital human's social media pages"></div><p align="center"><em>Screenshots of an AI digital human's social media pages</em></p>
 
 Yuri在中国社交媒体平台拥有超过10万名粉丝。 ( Supplied: Douyin, Bilibili )
 

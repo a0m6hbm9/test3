@@ -1,10 +1,330 @@
+### 未滿18歲不能自行看精神科？別錯過門縫下的求救訊號【新聞實驗室】
+
+*2026-12-17 17:32｜陳彥安*
+
+在台灣未滿18歲的青少年，可以自己走進診所看感冒、拔牙、或看皮膚科，但當他想見精神科、身心科醫生一面，卻困難重重。為什麼法規會要求兒少看精神科需要監護人陪同?青少年面臨的身心就診難題又該怎麼解？
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305091%2Fconversions%2FG7OSqPyYlAxoc0UL9gSww5JjqQ7lLklfmiBNnXd5-cover_lg.webp&q=75"></div>
+
+25歲的容君，現在是獨立媒體的社群編輯，但高中時期，因為被課業與大人的期待壓得喘不過氣，容君曾鼓起勇氣想要求助，卻因「未成年」被擋在身心科門外。
+
+容君當時曾經試過在網路上預約門診，一般的皮膚科、內科、外科、牙科，只要填資料基本上都可以完成掛號的手續，「但當我要掛的是精神科的時候，系統就會跳出一個框框，說明未成年需有監護人陪同才能預約。」
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305097%2Fconversions%2F01M9Z31VHQ97MS6HM5VRMNA42N-webp.webp&q=75"></div>
+
+無論是醫院的精神科、或身心科診所，常常會擋下沒有監護人陪同的未成年病患。容君也有朋友發生類似情況，後來由媽媽陪同，雖然獲得醫生問診，但當下仍有壓力，「有一些事情就是不想讓媽媽知道，因為壓力可能是來自於媽媽。」
+
+容君和朋友的處境，在醫療現場並不少見。精神科醫師李俊宏觀察，主動想求醫的孩子越來越多，其中不少人壓力正來自家庭，尤其青少年比較敏感，有一些深層的議題，也不見得希望父母親深入介入，「甚至有一些家庭本身就是問題的根源，所以孩子會希望能自主就醫、自主決定治療方向。」
+
+台大醫院的 研究 顯示，國小三年級到國一的孩子，近三分之一曾罹患精神疾病。另一項 研究 也發現，2007到2019年間，輕生的10到24歲年輕人，近半數生前曾被診斷患有精神疾病，及早發現並治療可以避免憾事。
+
+李俊宏認為，青少年需要心理支援、心理協助的比例也高，所以就醫需求其實是增加的，「鄰近的日本、韓國、中國也都是這樣，所以這不是台灣獨有的現象。」
+
+為什麼未成年人看精神科這麼難？精神科醫師吳依倫表示，《民法》滿7歲以上、未滿18歲，屬於限制行為能力人，看診這類法律行為，原則上須經父母同意，但有兩個例外，第一是「純獲法律上利益」，第二是「依其年齡與日常生活所必需」，例如一般小感冒去拿藥，自己看診沒問題，但精神科就診，很難列入這兩種例外，「精神科就診難以歸類為純獲利益、毫無負擔，像服藥本身就可能伴隨副作用。」
+
+而《精神衛生法》雖然有規定，讓滿14歲的青少年可以自行同意治療，卻只限於電痙攣這類特殊療法，一般門診並不適用，陽明交通大學公共衛生研究所副教授雷文玫表示，美國部分州相反的是規定電痙攣需要父母同意，「我國的精神衛生法反而是在一般治療上，沒有允許兒童青少年可以自己求助。」
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305098%2Fconversions%2F01M9Z31W3PTJAWY1WC4BV185JQ-webp.webp&q=75"></div>
+
+因為這些規定，容君一直到成年後才得到醫療協助，後來因為自傷被送急診，藏了許久的祕密才隨著醫療通報，被父母知道他有看身心科，「我光是應付我自己狀況都來不及，我根本沒有其他的餘力去處理我家人對我的各種質疑、想法。」
+
+之所以瞞著家人，容君認為，要面對家人對精神疾病的排斥，比自已面對疾病還難。容君回憶自己更小的時候，曾因壓力大、有過度換氣的情況，爸媽帶他去看了很多科別，直到有醫生建議應該帶去兒少身心科，「我父母那時候就超級無敵抗拒這件事情。」
+
+家長的抗拒，背後也有現實顧慮。李俊宏分析，有些家長會擔心，是否要吃對精神科藥物？要吃多久？會不會變成長期服藥？另外，精神科就醫紀錄對孩子將來考公職、服志願役、念軍校，會否造成限制？甚至有人擔心投保可能被拒。
+
+吳依倫也觀察到，有些家長對精神疾病不理解，常常會覺得那只是孩子個人意志力、不夠努力的問題，「但其實就像近視的孩子要戴眼鏡，幫助他看清楚，就可以好好地去做他該做的事情。」
+
+要打開這扇門，修法是關鍵之一。在國外已有制度讓具備成熟度的青少年自己做醫療決定。美國部分州的法院採用「成熟未成年人原則」，只要青少年足以理解治療的性質與後果，就能自己同意就醫。明尼蘇達、紐澤西州直接立法，16歲就能自己接受門診心理治療；加州更放寬到12歲，只要專業人員認為孩子夠成熟，就能自行接受門診心理諮商。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305099%2Fconversions%2F01M9Z31WCBKJY87VBY7Z5XM676-webp.webp&q=75"></div>
+
+雷文玫認為，原則上醫生還是要讓父母親參與，但如果醫生判斷這個青少年夠成熟，經過勸說還是不願意讓父母知道，而且通知反而不利於兒童的利益，就賦予醫師裁量權，可以在沒有告知父母的情況下提供治療。
+
+另一個關鍵是醫療資源，全台18歲以下人口約320萬人，但專精兒少精神醫療的醫師卻不到400人。李俊宏坦言，目前各縣市兒青專科醫師的分布一定是不均勻的，「在欠缺的地方，現在還是由一般精神科醫師，負擔起這個重責大任。」
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305100%2Fconversions%2F01M9Z31WJZGXZJ0GGH4HWTJXRT-webp.webp&q=75"></div>
+
+在診間之外，還有其他支持系統能接住受精神疾病所苦的年輕人嗎？2012年開辦的真福之家，引進源自美國的「會所模式」，成員不叫病人，而是「會員」，和工作人員平起平坐，一起討論、決定會所大小事。每天的工作日裡，有人負責午餐料理，有人撰寫刊物、接聽電話，也有人擔任導覽；準備好了，還能透過「過渡性就業」，一步步回到校園或職場。
+
+各種型態的支持系統及校園三級輔導機制、親師合作，都不該漏接青少年在門縫下的求救信號， 就如同過來人容君，回頭看看那段時光，最希望的是當年的門能開得更早一點，「當時我很怕被通報，如果能有學校與醫療銜接的轉介機制，讓安全網更緊密，就不會有那麼多同學在半路墜落離開。」
+
+
+---
+### Ngày đầu Thượng đỉnh G20, Mỹ và Việt Nam ký kết thỏa thuận
+
+*2026-12-16 18:27｜Tố Nga*
+
+Sau 17 năm, Hội nghị Thượng đỉnh G20 một lần nữa được tổ chức tại Mỹ; trong ngày 15, Mỹ và Việt Nam đã ký kết thoả thuận thương mại, theo đó, Việt Nam sẽ xoá bỏ thuế nhập khẩu đối với hàng loạt các mặt hàng công nghiệp và nông sản của Mỹ, đồng thời dự kiến mua 20 máy bay Boeing với tổng giá trị hơn 19 tỷ USD và trang thiết bị quốc phòng trị giá khoảng 1 tỷ USD. Tuy nhiên, mức thuế nhập khẩu cuối cùng mà Mỹ áp dụng đối với hàng hoá Việt Nam vẫn chưa được công bố.
+
+Giữa lệnh phong tỏa giao thông dọc bờ biển Miami cùng hàng rào an ninh gồm tên lửa phòng không, thiết bị bay không người lái và xe bọc thép, tối ngày đầu tiên của Hội nghị Thượng đỉnh G20 tại bang Florida (Mỹ), ông Trump đã đích thân đón tiếp các nhà lãnh đạo và đại biểu các nước tới dự tiệc chiêu đãi tại khu nghỉ dưỡng tư nhân Mar-a-Lago, với nghi lễ quân đội trang trọng trước cổng mạ vàng. Trong khi đó, Chủ tịch Trung Quốc Tập Cận Bình cũng đã có mặt tại Miami, chuẩn bị cho cuộc gặp thượng đỉnh Mỹ - Trung lần thứ tư trong năm nay.
+
+Ngay trước thềm tiệc tối, Tổng thống Mỹ Donald Trump và Chủ tịch nước Việt Nam Tô Lâm đã chính thức đặt bút ký kết hiệp định thương mại song phương.
+
+==Tổng thống Mỹ Donald Trump== Các doanh nghiệp Việt Nam đã ký kết thỏa thuận sẽ thu mua hơn 2,6 tỷ USD nông sản của Mỹ. Một hãng hàng không lớn của Việt Nam sẽ mua hơn 20 máy bay chở khách Boeing 777.
+
+Tuyên bố của Nhà Trắng cho biết, thỏa thuận thương mại mới mở ra bước tiến lớn khi Việt Nam đồng ý xóa bỏ thuế nhập khẩu cho loạt hàng hóa Mỹ gồm sữa, một số dòng xe, thiết bị y tế và hóa chất; đồng thời nới lỏng rào cản nhập khẩu thịt, ethanol, công nhận tiêu chuẩn an toàn ô tô Mỹ và siết chặt bảo hộ sở hữu trí tuệ. Đáng chú ý, gói cam kết mua sắm từ phía Việt Nam đạt giá trị hàng chục tỷ USD, bao gồm hợp đồng mua và thuê 39 máy bay Boeing trị giá khoảng 16,5 tỷ USD, 2,6 tỷ USD nông sản Mỹ và khoảng 1 tỷ USD trang thiết bị quốc phòng.
+
+Thâm hụt thương mại của Mỹ đối với Việt Nam tiếp tục xu hướng gia tăng, chỉ tính riêng 10 tháng đầu năm 2026 đã chạm mức 225 tỷ USD. Trước đó, phía Mỹ đã đề xuất áp dụng mức thuế tối đa 35% lên hàng hóa Việt Nam; thông qua hiệp định thương mại lần này, mức thuế có triển vọng giảm còn 20%, song mức thuế suất chính thức vẫn phụ thuộc vào quá trình điều tra của Mỹ và dự kiến được ấn định vào đầu năm 2027. Giới chuyên gia cho rằng mất cân bằng thương mại vẫn là bài toán khó đặt ra cho cả Mỹ và Việt Nam.
+
+
+---
+### Cảnh báo an ninh về hệ thống vệ tinh định vị toàn cầu GNSS
+
+*2026-12-16 18:26｜Tố Nga*
+
+Gần đây, một đơn vị nước ngoài đăng tải thông tin cho biết sẽ chi trả 500 USD mỗi năm cùng dịch vụ định vị miễn phí để thu hút người dân Đài Loan lắp đặt các trạm định vị thuộc hệ thống vệ tinh GNSS. Tuy nhiên, hệ thống này bị nghi ngờ có liên quan đến tổ hợp công nghiệp quốc phòng Trung Quốc, làm dấy lên lo ngại dữ liệu thu thập được có thể được sử dụng để nâng cao độ chính xác trong các cuộc tấn công bằng tên lửa và máy bay không người lái của Trung Quốc.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305114%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+
+Gần đây, đơn vị cung cấp dịch vụ định vị chính xác cao ở nước ngoài GEODNET đã tung quảng cáo về một thiết bị định vị toàn cầu GNSS có hình dáng giống chiếc đĩa. Theo đó, người dùng chỉ cần lắp thiết bị này lên mái nhà, là có thể nâng cao độ chính xác của tín hiệu định vị GPS quanh khu vực.
+
+Doanh nghiệp này đã đưa ra mức chi trả 500 USD mỗi năm kèm dịch vụ định vị miễn phí để thu hút người dân lắp đặt trạm GNSS trên mái nhà. Hiện trên toàn Đài Loan đã có 47 trạm được lắp đặt, nhưng hệ thống này bị phanh phui có liên quan đến công nghiệp quốc phòng Trung Quốc và tiềm ẩn nguy cơ tăng độ chính xác cho tên lửa hay thiết bị bay không người lái của Trung Quốc khi triển khai tấn công. Dù doanh nghiệp phủ nhận liên hệ với quân đội Trung Quốc, Cục An ninh Quốc gia đã nắm được vị trí 47 trạm bao phủ khoảng 70 doanh trại quân sự, nhận định tồn tại nguy cơ an ninh quốc gia và sẽ rà soát, xử lý toàn diện.
+
+==Ông Trần Tuấn Vũ vs. Ông Thái Minh Ngạn // Ủy viên Lập pháp Đảng Dân tiến vs. Cục trưởng Cục An ninh Quốc gia== 47 vị trí đã nắm được có nơi còn nắm được cả số nhà phạm vi bao phủ bán kính 20 km xung quanh nó thì khoảng có 70 doanh trại quân sự bao gồm cả căn cứ Thanh Tuyền Cương; đằng sau liệu có tồn tại một mạng lưới phối hợp có tổ chức đang hỗ trợ Trung Quốc thực hiện công tác định vị mục tiêu quân sự hay không.
+
+Thủ đoạn can thiệp nhắm vào Đài Loan từ phía Trung Quốc ngày càng đa dạng. Có thông tin cho rằng họ đã lợi dụng các băng đảng mở tiệm cho vay nặng lãi và quán ăn gần doanh trại, dùng chiêu thức cho vay để lôi kéo sĩ quan, binh sĩ Đài Loan quy thuận nhằm đổi lấy tin tình báo.
+
+==Cục trưởng Thái Minh Ngạn // Cục An ninh Quốc gia== Nhiều khả năng Trung Quốc lợi dụng những cứ điểm này để gây dựng các mối quan hệ với người bên trong quân đội hoặc dùng vật chất dụ dỗ, lôi kéo nhằm thu thập các thông tin tình báo quân sự liên quan để làm sự trao đổi.
+
+Trước nguy cơ can thiệp bầu cử có chủ đích từ Trung Quốc, Cục An ninh Quốc gia cũng đã ứng dụng AI nhằm phát hiện, truy vết các tài khoản bất thường trên không gian mạng, và xây dựng cơ chế tiếp nhận và điều tra xử lý.
+
+
+---
+### Diễn đàn Đài Bắc - Thượng Hải diễn ra trong thời điểm nóng
+
+*2026-12-16 18:26｜Đàm Lân*
+
+Diễn đàn Đài Bắc – Thượng Hải đã được khai mạc vào hôm nay, với đoàn đại biểu khoảng 100 người do Phó Thị trưởng Thượng Hải Lư Sơn dẫn đầu sang thăm Đài Loan. Tuy nhiên, cùng thời điểm, hoạt động quân sự gây sức ép của Trung Quốc quanh Đài Loan vẫn tiếp diễn. Thị trưởng Đài Bắc Tưởng Vạn An nhấn mạnh, đối đầu giữa hai bờ eo biển càng giảm thì cơ hội thúc đẩy đối thoại hòa bình và cùng phát triển thông qua Diễn đàn sẽ càng được mở rộng.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305113%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+
+Diễn đàn Thành phố Đài Bắc - Thượng Hải chính thức diễn ra vào ngày 16; nghệ sĩ Đào Tinh Oánh đảm nhận vai trò người dẫn chương trình, phá vỡ thông lệ trước đây khi người dẫn thường là các quan chức, học giả hoặc đại diện giới doanh nghiệp.
+
+Chính quyền Thành phố Đài Bắc và Thượng Hải đã ký kết hai biên bản ghi nhớ hợp tác về lĩnh vực công nghiệp thời trang và kinh nghiệm giao thông, với sự chứng kiến của Thị trưởng Tưởng Vạn An. Tuy nhiên, trong lúc hoạt động giao lưu giữa hai bờ eo biển diễn ra, theo thông tin từ Bộ Quốc phòng Đài Loan cho biết, trong ngày 15 đã phát hiện 2 lượt máy bay quân sự, 7 lượt tàu quân sự và một tàu công vụ Trung Quốc hoạt động tại khu vực xung quanh eo biển Đài Loan. Trong khi đó, tại tiệc chiêu đãi vào tối hôm trước, Phó Thị trưởng Thượng Hải Lư Sơn lấy chữ Thân làm chủ đề chính, nhấn mạnh thông điệp Hai bờ eo biển là một nhà. Và trong bài phát biểu kéo dài 15 phút tại phiên diễn đàn chính, nội dung được đề cập tương đối gần gũi với đời sống, tập trung vào chủ đề giao lưu giữa các thành phố.
+
+
+---
+### Mưa sao băng Geminids đạt cực đại, với mật độ 150 vệt/giờ
+
+*2026-12-16 18:26｜Tố Nga*
+
+Mưa sao băng Song Tử năm nay hoạt động từ ngày 4 đến ngày 20 tháng 12, với mật độ cực đại có thể lên đến 150 vệt mỗi giờ. Các khu vực Trung Nam bộ được đánh giá là những địa điểm quan sát lý tưởng nhất; tuy nhiên, tại Nam Đầu, một sinh viên đại học đã bị trượt xuống sườn dốc vào rạng sáng hôm qua khi đi ngắm mưa sao băng, rất may nạn nhân vẫn tỉnh táo và bình an sau khi được đưa đến bệnh viện.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305112%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+
+Hòa nhịp cùng trào lưu săn mưa sao băng đợt này, nhiều gia đình đã tìm đến Công viên She-ding tại Kenting, và sử dụng chế độ tiểu hành tinh trên máy quay ghi lại trọn vẹn khoảnh khắc mưa sao băng Geminids (Song Tử) vào rạng sáng 13/12. Đến tối 14, tại khu vực bãi đỗ xe hồ Mei-nong cũng ghi nhận người dân quan sát được 3 vệt sao băng chỉ trong vòng 30 phút, ngoài ra nhiều người cũng tập trung về Qi-jin để chiêm ngưỡng hiện tượng thiên văn này.
+
+Mưa sao băng Song Tử đã chính thức bước vào thời điểm cực đại vào tối ngày 14/12, với mật độ tối đa 150 vệt mỗi giờ. Bảo tàng Thiên văn Thành phố Đài Bắc cũng đã xin cấp phép bản quyền hình ảnh từ hai đài thiên văn khác để tổ chức phát sóng trực tiếp kết hợp thuyết minh kiến thức trực tuyến để phục vụ người xem.
+
+==Người phụ trách phát sóng và thuyết minh== Vì vậy những vệt sao băng mà mọi người đang nhìn thấy chỉ cần là sao băng bay theo hướng đi xuống, thì tất cả đều là một phần của mưa sao băng Geminids.
+
+Thời tiết những ngày gần đây có nhiều biến động, nhưng theo đánh giá của chuyên gia, điều kiện ngắm sao ở khu vực Trung Nam bộ và các vùng núi cao vẫn khá lý tưởng, đồng thời lưu ý người dân khu vực Nam bộ nên chọn những khu vực quang đãng, ít ô nhiễm ánh sáng để quan sát trọn vẹn nhất.
+
+==Ông Chung Định An // Thuyết minh viên Bảo tàng Thiên văn Nam Doanh== Nếu tính riêng tại Đài Nam thì có thể kể đến Bảo tàng Thiên văn Nam Doanh, hoặc dọc theo tuyến ven biển như tác phẩm Cây Sự Sống ở Tỉnh Tử Cước Hay một số chòi ngắm chim cò thìa mặt đen, v.v.
+
+Dù mưa sao băng dễ dàng quan sát bằng mắt thường, nhưng việc chọn điểm ngắm sao thiếu ánh sáng vào ban đêm vẫn tiềm ẩn nhiều rủi ro. Rạng sáng ngày 15, một nam sinh ở Nam Đầu trong lúc tìm vị trí ngắm mưa sao băng đã sơ ý trượt chân rơi xuống sườn dốc có độ cao 6 mét, may mắn là nam sinh vẫn tỉnh táo; lực lượng cứu hỏa đã dùng thang rút đưa nạn nhân lên nơi an toàn, hiện sức khỏe đã ổn định sau khi được chuyển đến bệnh viện điều trị.
+
+
+---
+### Đài Loan sẽ áp dụng mô hình thuốc tránh thai như Nhật Bản
+
+*2026-12-16 18:25｜Đàm Lân*
+
+Hiện nay, tại Đài Loan, việc tiếp cận thuốc tránh thai bắt buộc phải thông qua thăm khám và kê đơn của bác sĩ. Bộ Y tế và Phúc lợi Đài Loan cho biết trong thời gian tới sẽ tham khảo mô hình đang được triển khai tại Nhật Bản, cho phép đồng thời việc mua thuốc theo đơn của bác sĩ và sử dụng thuốc theo hướng dẫn của dược sĩ. Dự kiến quy định pháp lý sẽ hoàn tất vào quý I năm sau, sau đó sẽ thí điểm tại một số nhà thuốc.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305111%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+
+Trong trường hợp quan hệ tình dục không sử dụng biện pháp bảo vệ và không có ý định mang thai, chị em phụ nữ cần nhanh chóng đến cơ sở y tế để được kê đơn và sử dụng thuốc trong khoảng thời gian có hiệu quả nhằm giảm nguy cơ mang thai. Trong thời gian tới, Đài Loan dự kiến sẽ áp dụng theo mô hình của Nhật Bản để điều chỉnh quản lý thuốc tránh thai khẩn cấp theo hướng song song hai kênh: bên cạnh hình thức kê đơn của bác sĩ như hiện nay, sẽ bổ sung thí điểm cho phép dược sĩ đánh giá và hướng dẫn sử dụng thuốc. Bộ Y tế và Phúc lợi cho biết, sớm nhất trong quý I năm sau sẽ hoàn tất thủ tục pháp lý và chọn một số nhà thuốc để thí điểm. Chính sách này được kỳ vọng có thể giúp phụ nữ tiếp cận thuốc tránh thai khẩn cấp kịp thời, an toàn, chuyên nghiệp, thuận tiện và đảm bảo quyền riêng tư.
+
+
+---
+### ผู้ให้บริการต่างชาติ ชักจูง ปชช. ตั้งสถานีฐานระบุตำแหน่งบนดาดฟ้า
+
+*2026-12-16 18:24｜จารุวรรณ สุทธิธนกูล*
+
+สวัสดีค่ะขอต้อนรับเข้าสู่ PTS โฟกัสไต้หวัน ประจำวันที่ 16 ธันวาคม กับดิฉัน มณฑิรา ไชยวุฒิ คุณผู้ชมคะ ช่วงที่ผ่านมามีบริษัทต่างชาติประกาศรับสมัครผ่านทางออนไลน์ โดยเสนอค่าตอบแทนปีละ 500 ดอลลาร์สหรัฐ เพื่อจูงใจให้ประชาชนไต้หวันติดตั้งสถานีอ้างอิงระบบดาวเทียมนำทางทั่วโลก อย่างไรก็ตาม ระบบดังกล่าวถูกแฉว่ามีความเชื่อมโยงกับการทหารของจีน ซึ่งอาจถูกนำไปใช้เพิ่มความแม่นยำในการโจมตีจากกองทัพจีนได้
+
+GEODNET ผู้ให้บริการระบุตำแหน่งความแม่นยำสูงจากต่างประเทศ โฆษณาชูจุดเด่นว่าติดตั้งง่าย เพียงวางบนดาดฟ้าก็ช่วยเพิ่มความแม่นยำของ GPS โดยรอบได้
+
+จ่ายปีละ 500 ดอลลาร์สหรัฐ พร้อมบริการระบุตำแหน่งฟรี ดึงดูดประชาชนให้ติดตั้งสถานีฐานระบบดาวเทียมนำทางทั่วโลก (GNSS) ทั่วไต้หวันแล้ว 47 จุด แต่กลับมีรายงานว่า GEODNET อาจเกี่ยวพันกับอุตสาหกรรมกลาโหมจีน ที่อาจช่วยให้ขีปนาวุธและโดรนของจีนยิงแม่นขึ้น แม้บริษัทจะออกมาปฏิเสธว่าไม่เกี่ยวข้องกับกองทัพจีน แต่สำนักงานความมั่นคงแห่งชาติของไต้หวัน (NSB) ทราบพิกัดทั้ง 47 จุดแล้ว ซึ่งครอบคลุมค่ายทหารราว 70 แห่ง โดยประเมินว่ากระทบความมั่นคงของชาติ พร้อมเตรียมเดินหน้าตรวจสอบและกวาดล้าง
+
+==เฉินจวิ้นอวี่ สส. พรรค DPP vs. ไช่หมิงเยี่ยน ผอ. สำนักงานความมั่นคงแห่งชาติไต้หวัน (NSB)== ทราบพิกัดทั้ง 47 แห่งแล้ว บางจุดรู้ละเอียดถึงเลขที่บ้าน พื้นที่โดยรอบในรัศมี 20 กิโลเมตร ครอบคลุมค่ายทหารประมาณ 70 แห่ง รวมถึงฐานทัพชิงเฉวียนกัง เบื้องหลังอาจมีเครือข่ายที่คอยประสานงานเป็นระบบ คอยช่วยจีนระบุพิกัดเป้าหมายทางทหาร?
+
+นอกจากนี้ ยังมีรายงานว่า พบกลุ่มอิทธิพลมืดเปิดร้านอาหารใกล้ค่ายทหารบังหน้าเพื่อปล่อยเงินกู้นอกระบบ ล่อลวงทหารไต้หวันให้ข้อมูลแลกเงินกู้
+
+==ไช่หมิงเยี่ยน ผอ. สำนักงานความมั่นคงแห่งชาติไต้หวัน (NSB)== เป็นไปได้ว่าจีนอาจใช้จุดนี้ ผูกมิตรกับกำลังพลของเรา หรือยื่นผลประโยชน์ล่อใจ เพื่อแลกกับข้อมูลข่าวกรองทางทหาร
+
+ทั้งนี้ เพื่อรับมือกับการแทรกแซงการเลือกตั้งของจีน สำนักงานความมั่นคงแห่งชาติไต้หวัน ยังใช้ AI ค้นหาและติดตามบัญชีต้องสงสัย พร้อมจัดตั้งกลไกตรวจสอบแล้ว
+
+
+---
+### ประชุมไทเป-เซี่ยงไฮ้ฟอรัม กองทัพจีนยังคงก่อกวน
+
+*2026-12-16 18:23｜มณฑิรา ไชยวุฒิ*
+
+การประชุมไทเป-เซี่ยงไฮ้ฟอรัมเปิดฉากแล้ววันนี้ โดยมีรองผู้ว่าการนครเซี่ยงไฮ้ นำคณะผู้แทนราว 100 คนเดินทางเข้าร่วม ซึ่งระหว่างการแลกเปลี่ยนของทั้งสองฝ่าย บริเวณช่องแคบไตหวันก็ยังพบการก่อกวนจากกองทัพจีนต่อเนื่อง นายเจี่ยงว่านอัน ผู้ว่าการกรุงไทเป จึงเรียกร้องให้ลดการก่อกวน และเจรจาอย่างสันติเพื่อประโยชน์ร่วมกัน
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305109%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+
+เปิดฉากแล้ววันนี้ (16 ธ.ค.) สำหรับการประชุมไทเป-เซี่ยงไฮ้ฟอรัม โดยมีศิลปินหญิงเถาจิงอิ๋ง (陶晶瑩) รับหน้าที่พิธีกร ซึ่งเป็นการออกนอกกรอบเนียมปฏิบัติเดิม ที่มักจะให้เจ้าหน้าที่รัฐ นักวิชาการ หรือบุคคลในแวดวงธุรกิจเป็นผู้ดำเนินรายการ
+
+กรุงไทเปและนครเซี่ยงไฮ้ได้ร่วมลงนาม MOU ด้านอุตสาหกรรมแฟชั่นและการแลกเปลี่ยนด้านคมนาคม โดยมีนายเจี่ยงว่านอัน (蔣萬安) ผู้ว่าการกรุงไทเป ร่วมเป็นสักขีพยาน อย่างไรก็ตาม ท่ามกลางบรรยากาศการแลกเปลี่ยนระหว่างสองเมือง บริเวณช่องแคบไต้หวันก็ยังพบการก่อกวนจากเครื่องบินและเรือรบของกองทัพจีนต่อเนื่อง โดยกระทรวงกลาโหมไต้หวันเปิดเผยว่า เมื่อวันที่ 15 ธ.ค. ที่ผ่านมา ตรวจพบเครื่องบินรบจีน 2 ลำ เรือรบ 7 ลำ และเรือราชการอีก 1 ลำ ปฏิบัติการอยู่บริเวณรอบช่องแคบไต้หวัน ขณะที่นายหลูซาน (盧山) รองผู้ว่าการนครเซี่ยงไฮ้ ได้กล่าวในงานเลี้ยงต้อนรับย้ำว่า สองฝั่งช่องแคบคือครอบครัวเดียวกัน และมุ่งเน้นไปที่การแลกเปลี่ยนความร่วมมือเป็นสำคัญ
+
+
+---
+### ช่วงพีคของฝนดาวตกเจมินิดส์ อัตราการตกสูงสุด 150 ดวง/ชม.
+
+*2026-12-16 18:23｜จารุวรรณ สุทธิธนกูล*
+
+ปีนี้ช่วงเวลาที่เห็นฝนดาวตกเจมินิดส์ชัดเจนคือระหว่างวันที่ 4-20 ธันวาคม และอาจมีอัตราการตกสูงสุดถึง 150 ดวงต่อชั่วโมง ซึ่งพื้นที่ภาคกลางและภาคใต้ของไต้หวันถือเป็นจุดชมดาวที่ดีที่สุด โดยเมื่อช่วงเช้ามืดวานนี้ที่เมืองหนานโถวเกิดอุบัติเหตุนักศึกษารายหนึ่งพลัดตกไหล่เขาลึก 6 เมตรขณะออกไปดูฝนดาวตก โชคดีตอนนี้ปลอดภัยแล้ว
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305108%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+
+ประชาชนจำนวนมากเดินทางไปชมปรากฏการณ์ฝนดาวตกเจมินิดส์ที่สวนสาธารณะเซ่อติ่ง เขตอุทยานแห่งชาติเขิ่นติง เมืองผิงตง ตั้งแต่เช้ามืดวันที่ 13 ธันวาคม ส่วนช่วงค่ำวันถัดมา ก็มีคนไปรอชมฝนดาวตกที่ลานจอดรถทะเลสาบเหม่ยหนง นครเกาสง ขณะที่บางส่วนเดินทางไปชมฝนดาวตกที่เขตฉีจิน นครเกาสง
+
+ช่วงค่ำวันที่ 14 ธันวาคม ฝนดาวตกเจมินิดส์เข้าสู่ช่วงพีค หอดูดาวกรุงไทเปเผยว่า ในปีนี้มีอัตราการตกสูงสุดถึง 150 ดวงต่อชั่วโมง นอกจากนี้ ทางหอดูดาวฯ ยังได้รับอนุญาตจากหอดูดาวอีก 2 แห่ง ให้นำภาพมาถ่ายทอดสดออนไลน์ พร้อมบรรยายให้ความรู้ด้วย
+
+==ผู้รับผิดชอบการบรรยายถ่ายทอดสดฝนดาวตกเจมินิดส์== ดาวตกที่ทุกคนเห็นกันอยู่ในขณะนี้ หากเคลื่อนที่ลงด้านล่าง ล้วนเป็นส่วนหนึ่งของฝนดาวตกเจมินิดส์
+
+ผู้เชี่ยวชาญคาดว่า พื้นที่ภาคกลาง ภาคใต้ และบนภูเขาสูง มีสภาพอากาศที่เอื้อต่อการดูดาวตก ทั้งนี้ แนะนำว่าจุดสังเกตการณ์ในภาคใต้ควรเลือกพื้นที่โล่งแจ้งที่ปราศจากแสงรบกวน
+
+==จงติ้งอัน // เจ้าหน้าที่บรรยายประจำหอดูดาวหนานอิ๋ง== สำหรับในไถหนาน แนะนำหอดูดาวหนานอิ๋ง หรือจุดชมวิวแถบชายฝั่งอย่างนาเกลือจิ่งไจ๋เจี่ยว รวมถึงศาลาชมนกปากช้อนหน้าดำ
+
+อย่างไรก็ตาม ในช่วงเช้ามืดวันที่ 15 ธันวาคม เกิดเหตุนักศึกษามหาวิทยาลัยจี้หนานในเมืองหนานโถว พลัดตกไหล่เขาลึก 6 เมตรระหว่างดูดาวตก โชคดีที่ยังมีสติ เจ้าหน้าที่เร่งเข้าช่วยนำตัวส่งโรงพยาบาล ขณะนี้ปลอดภัยแล้ว
+
+
+---
+### อ้างอิงญี่ปุ่นจำหน่ายยาคุมฉุกเฉิน คาดปีหน้าทดลองดำเนินการ
+
+*2026-12-16 18:22｜มณฑิรา ไชยวุฒิ*
+
+ปัจจุบันการจำหน่ายยาคุมฉุกเฉินในไต้หวันต้องผ่านการตรวจวินิจฉัยจากแพทย์ก่อนจึงจะสามารถซื้อได้ ซึ่งล่าสุดกระทรวงสาธารณสุขฯ ไต้หวันเปิดเผยว่า ในอนาคตจะนำรูปแบบของประเทศญี่ปุ่นมาใช้เพื่อให้สามารถซื้อได้ทั้งแบบมีใบสั่งแพทย์และแบบให้เภสัชกรจ่ายยาโดยตรง คาดจะแก้ไขกฎระเบียบแล้วเสร็จในไตรมาสแรกของปีหน้า และจะคัดเลือกร้านขายยาบางแห่งเพื่อทดลองใช้ระบบดังกล่าว
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305107%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+
+หากผู้หญิงมีเพศสัมพันธ์โดยไม่ได้ป้องกันและยังไม่พร้อมตั้งครรภ์ ควรรีบไปพบแพทย์เพื่อขอใบสั่งยาและรับประทานยาคุมฉุกเฉินภายในระยะเวลาที่กำหนด เพื่อลดโอกาสการตั้งครรภ์ แต่ในอนาคตนโยบายเกี่ยวกับยาคุมฉุกเฉินเตรียมอ้างอิงของประเทศญี่ปุ่น โดยใช้สองช่องทางจำหน่ายการควบคู่กันคือ นอกจากแบบเดิมที่ต้องมีใบสั่งแพทย์แล้ว ก็จะเพิ่มช่องทางนำร่องให้เภสัชกรเป็นผู้ให้คำแนะนำและจ่ายยาได้โดยตรง ด้านกระทรวงสาธารณสุขและสวัสดิการไต้หวันย้ำว่า อย่างเร็วที่สุดภายในไตรมาสแรกของปีหน้าจะดำเนินการแก้ไขกฎหมายที่เกี่ยวข้องให้แล้วเสร็จ พร้อมคัดเลือกร้านขายยาบางแห่งทดลองนำร่องใช้งาน โดยหวังให้ผู้หญิงสามารถเข้าถึงยาคุมกำเนิดฉุกเฉินได้อย่างทันท่วงที ภายใต้สภาพแวดล้อมที่ปลอดภัย ปกป้องความเป็นส่วนตัว มีมาตรฐาน และสะดวกสบาย
+
+
+---
+### ศูนย์ข้อมูลในอาเซียนขยายตัวเร็ว กฎคุมชิปสหรัฐฯ เผชิญความท้าทาย
+
+*2026-12-16 18:22｜จารุวรรณ สุทธิธนกูล*
+
+ตั้งแต่วันที่ 15 ธ.ค. เป็นต้นมา สหรัฐอเมริกาได้ขยายขอบเขตการควบคุมใบอนุญาตส่งออกเทคโนโลยีเซมิคอนดักเตอร์ทั่วโลก ทั้งนี้ในช่วงไม่กี่ปีที่ผ่านมา อาเซียนกลายเป็นทำเลสำคัญของการตั้งศูนย์ข้อมูล ทำให้บริษัทต่างชาติเข้าถึงพลังการประมวลผล AI ขั้นสูงได้ผ่านการเช่าใช้งานระยะไกล โดยไม่ต้องครอบครองชิป นี่จึงเป็นความท้าทายสำคัญของมาตรการควบคุมการส่งออกครั้งนี้
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305106%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+
+เมื่อไม่นานมานี้ บริษัท Megaspeed ของสิงคโปร์ ได้จัดซื้อชิปขั้นสูงของ Nvidia ซึ่งทำให้หลายฝ่ายจับตาว่า ชิปเหล่านี้ถูกถ่ายโอนหรือส่งออกต่อไปยังบุคคลที่สามที่ไม่ได้รับอนุญาตหรือไม่ ขณะที่ทางการสหรัฐฯ เพิ่มความเข้มงวดในการควบคุมการส่งออกชิป AI ขั้นสูงมากขึ้น โดยเพิ่มกฎเกณฑ์ในการขออนุญาตส่งออกชิบไปยังมาเลเซีย สิงคโปร์ ไทย อินโดนีเซีย และบราซิล อย่างไรก็ตาม ความต้องการด้าน AI ที่เพิ่มสูงขึ้น ส่งผลให้ประเทศเอเชียตะวันออกเฉียงใต้ กลายเป็นจุดยุทธศาสตร์สำคัญที่บริษัทเทคโนโลยียักษ์ใหญ่เข้ามาตั้งศูนย์ข้อมูล
+
+==เลสลีย์ // วิศวกรศูนย์ข้อมูลในสิงคโปร์== เมื่อไม่ได้ตั้งศูนย์ข้อมูลในจีน พวกเขาก็จะมาสร้างในอาเซียน อย่างในไทยและมาเลเซีย
+
+การให้เช่า GPU เป็นอีกหนึ่งโมเดลธุรกิจที่พบได้ทั่วไป บริษัทต่างประเทศสามารถเข้าถึงทรัพยากรการประมวลผลระดับสูงผ่านการเช่าใช้งานจากระยะไกลได้ โดยไม่จำเป็นต้องเคลื่อนย้ายชิปออกจากภูมิภาคเอเชียตะวันออกเฉียงใต้ ทั้งนี้ ยกตัวอย่างกรณีของประเทศมาเลเซีย แม้ว่าการส่งออก การถ่ายลำ และการผ่านแดนของชิป AI สมรรถนะสูงของสหรัฐฯ จะต้องขออนุญาตล่วงหน้า แต่การนำเข้าชิปดังกล่าวไม่ต้องยื่นขออนุญาต
+
+==หลิวย่วนซาน // ผู้สื่อข่าวต่างประเทศ PTS== ตอนนี้ในทางเทคนิคยังกำกับดูแลได้ยาก ต่อให้รัฐบาลมาเลเซียจะรู้ว่าชิปอยู่ที่ไหน แต่ก็ยังระบุได้ยากว่าใครเป็นคนใช้พลังการประมวลผล และนำข้อมูลไปใช้เพื่อวัตถุประสงค์ใด
+
+==ดร.หลิวเจ๋อหัน // ประธานสถาบันเทคโนโลยี LEAD== ปัญหาใหญ่สุดคือ พวกเขาเช่าพลังการประมวลผลที่นี่จากระยะไกล แล้วเอาไปวิเคราะห์ข้อมูล หรือที่หนักกว่านั้น บางรายขนข้อมูลมาที่มาเลเซียเลย มาฝึกโมเดลที่นี่ แล้วค่อยเอาโมเดลที่เทรนเสร็จกลับไป
+
+แม้สหรัฐฯ จะเพิ่มความเข้มงวดในการควบคุมการส่งออกชิป แต่การตรวจสอบและระบุตัวตนผู้ใช้พลังการประมวลผล ยังคงเป็นเรื่องยาก
+
+
+---
+### GEODNET rilis sistem stasiun pangkalan GPS yang bisa dipasang di atap bangunan
+
+*2026-12-16 18:20｜Jonathan*
+
+Pemirsa apa kabar, mari kita ikuti Warta Berita PTS tanggal 16 Desember. Sebuah perusahaan asing menawarkan imbalan US$500/tahun dan layanan GPS gratis guna menarik warga Taiwan memasang stasiun GNSS. Namun, sistem tersebut diduga berkaitan dengan industri militer Tiongkok yang dapat digunakan untuk meningkatkan akurasi serangan rudal dan drone militer mereka.
+
+GEODNET, penyedia layanan GPS berpresisi tinggi dari luar negeri baru-baru ini menayangkan iklan stasiun pangkalan berbentuk cakram yang mudah dirakit dan mampu meningkatkan akurasi koordinat di area sekitarnya setelah dipasang di atap bangunan.
+
+Tiongkok menawarkan US$500/tahun untuk menyediakan layanan koordinat gratis guna memikat konsumen untuk memasang GNSS (stasiun GPS berbasis satelit global). Saat ini, ada 47 stasiun serupa di seluruh Taiwan. Namun, sistem ini disinyalir berkaitan dengan sistem militer Tiongkok yang dapat digunakan untuk meningkatkan presisi serangan rudal dan drone milik Tiongkok. Walau operator membantah hal tersebut, Biro Keamanan Nasional (NSB) telah mengidentifikasi lokasi ke-47 stasiun yang tersebar di sekitar 70 pangkalan militer tersebut. Berhubung hal ini dapat menimbulkan risiko keamanan nasional, NSB pun meluncurkan investigasi menyeluruh.
+
+==Chen Yu-chun // Legislator DPP vs. Tsai Ming-yan // Dirjen NSB== Ke-47 lokasi telah teridentifikasi Ada yang mencakup nomor rumah, semuanya sudah teridentifikasi Di area sekitar yang berada pada radius 20 km Kurang lebih ada sekitar 70 kamp milliter Mencakup basis Ching Chuan Kang Apakah di balik ini Ada organisasi yang mendukung Tiongkok Dalam menentukan koordinat target militernya?
+
+Tiongkok melakukan infiltrasi terhadap Taiwan lewat berbagai taktik, bahkan muncul laporan bahwa Tiongkok berupaya menarik tentara nasional dan menukar data intelijen dengan menyediakan layanan peminjaman uang di sejumlah kedai makanan dan toko rentenir di dekat pangkalan militer. Hal ini turut menarik perhatian dari lembaga keamanan nasional.
+
+==Tsai Ming-yan // Dirjen NSB== Ada kemungkinan bahwa Tiongkok memanfaatkan beberapa lokasi ini Untuk menjalin hubungan interpersonal dengan pasukan militer kita Atau membujuk dan memikat tentara militer Untuk menukar informasi intelijen militer
+
+Guna menangkal Tiongkok melakukan intervensi pemilu secara terkoordinasi, NSB memanfaatkan teknologi AI untuk memeriksa dan melacak beberapa akun bermasalah ini, dan telah membentuk mekanisme pelaporan serta penalti terhadap mereka.
+
+
+---
+### Forum Kota Kembar Taipei-Shanghai diwarnai usikan jet+kapal militer Tiongkok
+
+*2026-12-16 18:20｜Lily Suriaty*
+
+Forum Kota Kembar Taipei-Shanghai digelar hari ini. Namun, di sela pertukaran antarkota yang berlangsung di Taipei ini, Tiongkok terus mengusik Taiwan lewat aktivitas jet dan kapal perang. Wali Kota Taipei, Chiang Wan-an menyatakan, semakin minim aktivitas militer lintas selat, semakin besar manfaat bersama dari dialog damai kedua kota.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305104%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+
+Forum Kota Kembar Taipei-Shanghai yang berlangsung tanggal 16 menghadirkan entertainer Matilda Tao sebagai pewara, berbeda dari ajang sebelumnya yang menunjuk pejabat, akademisi, atau tokoh bisnis sebagai pembawa acara.
+
+Kota Taipei dan Shanghai resmi menandatangani MoU kerja sama industri mode dan transportasi yang disaksikan Wali Kota Chiang Wan-an. Namun, di sela ajang interaksi antarkota ini, aktivitas jet dan kapal militer Tiongkok di sekitar Selat Taiwan masih berlanjut. Kementerian Pertahanan Nasional (MND) mendeteksi 2 jet dan 7 kapal perang tanggal 15. Sementara itu, Wakil Wali Kota Shanghai Lu Shan menekankan konsep "keluarga satu rumpun" dalam jamuan penyambutan. Dialog berdurasi 15 menit selama forum berlangsung santai dan berfokus pada aspek interaksi antarkota.
+
+
+---
+### Hujan meteor "Geminids" capai masa kulminasi, maksimal 150 buah/jam
+
+*2026-12-16 18:20｜Jonathan*
+
+Hujan meteor "Geminids" tahun ini berlangsung dari tanggal 4-20 Desember dan dapat disaksikan secara optimal di wilayah sentral, selatan dan Kaohsiung. Sementara itu, seorang mahasiswa di Nantou jatuh ke jurang sedalam 6 meter demi menyaksikan hujan meteor, untungnya ia tidak mengalami cedera serius.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305103%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+
+Tanggal 13 dini hari, pemburu meteor mengunjungi Taman Sheding di Kenting untuk menyaksikan dan mengabadikan fenomena hujan meteor “Geminids” dengan perlengkapan kamera khusus. Sementara tanggal 14 malam, ada warga yang melihat tiga meteor dalam waktu setengah jam di area parkir Danau Meinong, fenomena ini bahkan dapat disaksikan di Distrik Cijin.
+
+Hujan meteor Geminids mencapai kulminasinya tanggal 14 malam. Museum Astronomi Taipei memperkirakan meteor Geminids tahun ini mencapai maksimal 150 buah per jam. Pihak museum telah mendapatkan hak untuk menggunakan gambar dari dua observatorium lain guna menyajikan siaran langsung yang disertai dengan informasi edukatif.
+
+==Komentator siaran langsung hujan meteor Geminids== Jadi, meteor yang kita saksikan saat ini Selama meteor tersebut bergerak ke arah bawah Ini semua merupakan bagian dari hujan meteor Geminids
+
+Seiring perubahan cuaca selama beberapa hari ini, pakar merekomendasikan wilayah sentral, selatan, dan pegunungan tinggi sebagai titik observasi optimal, terutama di lapangan terbuka dengan kondisi polusi cahaya minim.
+
+==Zhong Ding-an // Komentator Area Edukasi Astronomi Tainan (TAEA)== Untuk Tainan, (area) seperti TAEA Atau di sepanjang pesisir seperti area “The Tree of Life” di Jingzaijiao Atau di paviliun untuk mengamati burung ibis sendok wajah hitam
+
+Tanggal 15 dini hari, seorang mahasiswa dari National Chi Nan University (NCNU) di Nantou yang hendak menyaksikan meteor tak sengaja jatuh ke dalam jurang sedalam 6 meter. Untungnya, ia berada dalam kondisi sadar tanpa cedera serius saat diselamatkan petugas damkar dengan menggunakan tangga panjang lipat untuk kemudian dibawa ke rumah sakit.
+
+
+---
+### Adopsi metode Jepang, uji coba pil kontrasepsi pascakoitus diluncurkan per 2027
+
+*2026-12-16 18:19｜Lily Suriaty*
+
+Saat ini, pil kontrasepsi pascakoitus hanya dapat dibeli dengan resep dokter. Namun ke depannya, MOHW berencana merujuk pada metode jalur ganda yang diterapkan di Jepang, yakni memberlakukan resep dokter dan obat yang dianjurkan apoteker secara berdampingan. Uji coba akan diluncurkan tahun depan di sebagian apotek yang ditunjuk.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305102%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+
+Bagi wanita yang melakukan hubungan seks tanpa pelindung dan ingin mencegah kehamilan diimbau segera berkonsultasi dengan dokter guna mendapatkan resep dan mengomsumsi pil kontrasepsi pascakoitus sesuai batas waktu. Namun, kebijakan pil kontrasepsi darurat ke depannya akan mengadopsi metode jalur ganda Jepang. Selain resep dokter yang berlaku saat ini, akan diluncurkan jalur uji coba obat anjuran apoteker. MOHW menegaskan, proses legalisasi rampung paling lambat kuartal pertama tahun depan dengan memilih sejumlah apotek untuk uji coba, guna memudahkan wanita memperoleh pil kontrasepsi pascakoitus dengan aman, profesional, dan privasi terjaga.
+
+
+---
+### Asia Tenggara jadi titik favorit pendirian pusat data, kontrol cip AS hadapi tantangan
+
+*2026-12-16 18:19｜Jonathan*
+
+AS memperluas penerapan kontrol izin ekspor cip dan memasukkan lima negara termasuk Indonesia ke dalam daftar negara berisiko tinggi terkait pengalihan cip canggih. Namun belakangan ini, Asia Tenggara telah menjadi lokasi utama pendirian pusat data bagi industri teknologi. Meski tidak memperoleh cip secara langsung, perusahaan asing tetap bisa mengakses daya komputasi AI lewat metode penyewaan jarak jauh.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305101%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+
+Pembelian cip Nvidia kelas atas oleh korporasi Megaspeed di Singapura akhir-akhir ini memicu kecurigaan perihal pengalihan komoditas terkait dan ekspor ulang kepada pihak ketiga yang tidak berwenang. AS telah memperketat kontrol ekspor produk cip AI canggih dengan memperluas cakupan kewajiban izin ekspor pada Malaysia, Singapura, Tailan, Indonesia, dan Brasil. Namun, seiring lonjakan permintaan sektor komputasi AI dewasa ini, Asia Tenggara telah menjadi pusat logistik bagi perusahaan teknologi besar untuk mendirikan gudang data mereka.
+
+==Leslie (nama samaran) // Teknisi pusat data di Singapura== Kalau tidak mendirikan sendiri pusat data di Tiongkok Mereka akan pergi ke negara-negara di Asia Tenggara Seperti Tailan, kemudian Malaysia
+
+Rental komputasi GPU juga merupakan model bisnis yang lazim dijumpai di kawasan setempat. Walau tidak meninggalkan Asia Tenggara, sumber daya cip canggih ini dapat diakses oleh perusahaan asing lewat metode rental jarak jauh. Contohnya Malaysia, meski memerlukan izin terlebih dahulu untuk ekspor, ekspor ulang, pengalihan, dan transit dari AS, produk cip AI canggih ini tidak memerlukan izin impor.
+
+==Liu Yuan-shan // Reporter internasional PTS== Saat ini, memang ada kendala teknis dalam hal supervisi Sekali pun Malaysia mengetahui lokasi keberadaan cip Tetap saja sulit memastikan pihak mana yang menggunakan daya komputasi Atau datanya digunakan untuk tujuan apa
+
+==Dr. Lau Cher Han // CEO perusahaan teknologi LEAD== Kendala terbesarnya masih merupakan situasi di mana Perusahaan menyewa daya komputasi ini lewat sistem rental jarak jauh Untuk menganalisis data mereka Yang lebih gawat lagi adalah Perusahaan tersebut langsung membawa data ini ke Malaysia Untuk melakukan pelatihan di Malaysia Selanjutnya mereka akan membawa pulang model perangkat yang telah dilatih itu
+
+Walau AS memperketat kontrol ekspor cip fisik, bagaimana cara mengidentifikasi pengguna akhir daya komputasi tersebut masih merupakan tantangan besar saat ini.
+
+
+---
 ### 阿里山林鐵「森里號」1/1上路 每日增開往返各1班次列車
 
 *2026-12-16 16:56｜更新：2026-12-16 16:56｜吳思嬋*
 
 阿里山林業鐵路今（16）日宣布，全新高階列車「森里號」將於明（2027）年元旦起正式投入營運，全車共97個對號座位、不販售站票，預計每日將增開往返各1班次列車，與現行阿里山號共同提供載客服務。
 
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305089/conversions/GovgQXkNqWkNdgedNttpzqN6jqbO0ysZKe6w4RLu-cover_lg.webp?w=800&ssl=1&quality=75" alt="阿里山林鐵「森里號」2027年元旦起正式營運。（圖／阿里山林業鐵路及文化資產管理處）"></div><p align="center"><em>阿里山林鐵「森里號」2027年元旦起正式營運。（圖／阿里山林業鐵路及文化資產管理處）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305089%2Fconversions%2FGovgQXkNqWkNdgedNttpzqN6jqbO0ysZKe6w4RLu-cover_lg.webp&q=75" alt="阿里山林鐵「森里號」2027年元旦起正式營運。（圖／阿里山林業鐵路及文化資產管理處）"></div><p align="center"><em>阿里山林鐵「森里號」2027年元旦起正式營運。（圖／阿里山林業鐵路及文化資產管理處）</em></p>
 
 農業部林業及自然保育署阿里山林業鐵路及文化資產管理處今日公布， 全新高階列車「森里號」將從2027年1月1日起正式投入營運 ，預計每日增開嘉義至阿里山區間 往返各1班次 森里號定期列車，與阿里山號共同提供載客服務，讓每日往返定期列車班次由現行4班次增加為6班次。
 
@@ -12,7 +332,7 @@
 
 林鐵及文資處指出，是以鄒族語「樹林」之意譯命名為 「森里號」EVI ，蘊含從阿里山山腳向山巔致敬，兼容林業發展與觀光轉型歷程，象徵人與自然和諧共生。外觀則納入日出印象，採「林鐵黑、阿里山紅、聖光金」塗裝，全車共有97個對號座位，其中包含2席無障礙座位，不另外販售站票。
 
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305090/conversions/01M9Z120P320RTFDH6AYYA7QVP-webp.webp?w=800&ssl=1&quality=75" alt="森里號是阿里山林鐵首款搭載自動門及自動化旅客資訊顯示系統的新型列車。（圖／阿里山林業鐵路及文化資產管理處）"></div><p align="center"><em>森里號是阿里山林鐵首款搭載自動門及自動化旅客資訊顯示系統的新型列車。（圖／阿里山林業鐵路及文化資產管理處）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305090%2Fconversions%2F01M9Z120P320RTFDH6AYYA7QVP-webp.webp&q=75" alt="森里號是阿里山林鐵首款搭載自動門及自動化旅客資訊顯示系統的新型列車。（圖／阿里山林業鐵路及文化資產管理處）"></div><p align="center"><em>森里號是阿里山林鐵首款搭載自動門及自動化旅客資訊顯示系統的新型列車。（圖／阿里山林業鐵路及文化資產管理處）</em></p>
 
 阿里山林鐵表示，森里號列車造價約2.1億元，以1輛機關車連結5節車廂，採用符合我國及歐美環保排放標準、且動力更強的引擎，搭配轉向架懸吊系統及不同功能的減震彈簧，提升對山區路線的適應能力，符合阿里山林鐵自嘉義平原一路深入山區，沿線具有坡度、彎道及高海拔等特殊營運條件。
 
@@ -26,7 +346,7 @@
 
 美國FDA於15日核准首款多癌症血液檢測產品，供50歲以上民眾持醫師處方自費購買，但無論檢測結果是陽性或陰性，仍須接受進一步檢查才能確定是否罹癌。FDA強調，該檢測並不能取代大腸癌篩檢、子宮頸抹片等常規癌症篩檢，但可能有助於發現胰臟癌、卵巢癌、肝癌等尚無常規篩檢的癌症。
 
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305086/conversions/74HrNHgazgR2KRspYRFjsSby1p202cC4nsOPSvzq-cover_lg.webp?w=800&ssl=1&quality=75" alt="美國FDA核准首款多癌症血液檢測產品「Galleri」。（圖／Grail）"></div><p align="center"><em>美國FDA核准首款多癌症血液檢測產品「Galleri」。（圖／Grail）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305086%2Fconversions%2F74HrNHgazgR2KRspYRFjsSby1p202cC4nsOPSvzq-cover_lg.webp&q=75" alt="美國FDA核准首款多癌症血液檢測產品「Galleri」。（圖／Grail）"></div><p align="center"><em>美國FDA核准首款多癌症血液檢測產品「Galleri」。（圖／Grail）</em></p>
 
 美國生技公司Grail於15日宣布，旗下癌症血液檢測產品「Galleri」已獲美國FDA核准，成為首款經FDA核可的多癌症早期檢測產品，並已開放民眾持醫師處方自費購買，目前定價為799美元（約台幣2.6萬元）。
 
@@ -52,7 +372,7 @@ FDA強調， Galleri並不能取代乳房攝影、大腸癌篩檢、子宮頸抹
 
 交通部昨（15）日公告，修正《道路交通違規罰鍰收入分配及運用辦法》，將交通違規罰鍰收入改為全數提撥，應用於交通執法及交通安全改善，預計自明（2027）年1月1日起實施。
 
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305085/conversions/54idP3pcknl9NxDjdb767NOyuxJoSELAfPIavT7b-cover_lg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305085%2Fconversions%2F54idP3pcknl9NxDjdb767NOyuxJoSELAfPIavT7b-cover_lg.webp&q=75"></div>
 
 交通部 15日公告修正《道路交通違規罰鍰收入分配及運用辦法》第4條，針對地方政府罰鍰收入應提撥作為交通執法與交通安全改善經費比例之規定，從現行「至少12％」改為「全數提撥」，預計自明年1月1日起正式實施。
 
@@ -70,7 +390,7 @@ FDA強調， Galleri並不能取代乳房攝影、大腸癌篩檢、子宮頸抹
 
 全球高峰會G20今（16）日於美國邁阿密落幕，本次峰會主要聚焦經濟成長、能源安全和貿易等議題，並通過《多羅宣言》，與會各國中僅有巴西表態拒絕簽署。《多羅宣言》內容是什麼？巴西為什麼拒絕簽署？
 
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305073/conversions/yaTQGRqaS2S54oZm9hRmxYNaMUsf3Nl8qcRQNL8g-cover_lg.webp?w=800&ssl=1&quality=75" alt="巴西宣布拒絕簽署此次G20達成的領袖協議《多羅宣言》。（圖／美聯社）"></div><p align="center"><em>巴西宣布拒絕簽署此次G20達成的領袖協議《多羅宣言》。（圖／美聯社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305073%2Fconversions%2FyaTQGRqaS2S54oZm9hRmxYNaMUsf3Nl8qcRQNL8g-cover_lg.webp&q=75" alt="巴西宣布拒絕簽署此次G20達成的領袖協議《多羅宣言》。（圖／美聯社）"></div><p align="center"><em>巴西宣布拒絕簽署此次G20達成的領袖協議《多羅宣言》。（圖／美聯社）</em></p>
 
 在美國邁阿密舉辦的2026年G20峰會今日畫下句點，本次峰會中通過的《多羅宣言》（Doral Declaration），內容談論到經濟成長、能源安全和貿易等議題， 但並未提及烏克蘭或氣候變遷 。巴西對此表達不滿，並宣布拒絕簽署該宣言，成為此次出席峰會的成員國中唯一表態反對者。
 
@@ -84,7 +404,7 @@ FDA強調， Galleri並不能取代乳房攝影、大腸癌篩檢、子宮頸抹
 
 巴西總統魯拉也曾在峰會發表演說時公開批評，這是過去18年以來， G20峰會首次忽視氣候變遷問題 。針對為何拒絕簽署宣言，魯拉則表示， 不能因為該宣言是向成員國提供的 ，自己就有應該要同意的義務；但他也強調，「自己對川普沒有任何敵對情緒」。
 
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305074/conversions/01M9YV1XTQ5BB7B3WV8MAVY983-webp.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305074%2Fconversions%2F01M9YV1XTQ5BB7B3WV8MAVY983-webp.webp&q=75"></div>
 
 主持本次G20峰會的美國總統川普表示，過去的G20峰會致力於推動氣候極端主義與反成長政策，但這次會議中，他成功團結全球各大經濟體，共同反對過度監管，支持能源生產，並擁抱超級智慧（SI）。
 
@@ -100,9 +420,9 @@ FDA強調， Galleri並不能取代乳房攝影、大腸癌篩檢、子宮頸抹
 
 肯定超級智慧（SI）及新興科技對提升生產力、產業競爭力及經濟成長的潛力，但同時也呼籲防範風險及確保安全的重要性。
 
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/296034/conversions/01M3733K3QGB411NSB2EDJ5VQ2-cover_lg.webp?w=800&ssl=1&quality=75" alt="川普聯合國大會發表演說 宣布改「AI」為「SI超級智慧」 ｜ 公視新聞 PNN"></div><p align="center"><em>川普聯合國大會發表演說 宣布改「AI」為「SI超級智慧」 ｜ 公視新聞 PNN</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F296034%2Fconversions%2F01M3733K3QGB411NSB2EDJ5VQ2-cover_lg.webp&q=75" alt="川普聯合國大會發表演說 宣布改「AI」為「SI超級智慧」 ｜ 公視新聞 PNN"></div><p align="center"><em>川普聯合國大會發表演說 宣布改「AI」為「SI超級智慧」 ｜ 公視新聞 PNN</em></p>
 
-<div align="center"><img src="https://i3.wp.com/news.pts.org.tw/favicon-96.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Ffavicon-96.png&q=75"></div>
 
 呼籲各國團結打擊恐怖主義、有組織犯罪和人口販運，並譴責強迫勞動和糧食武器化；宣言也提及，包括荷姆茲海峽在內的重要航道，能否安全通行至關重要。
 
@@ -516,7 +836,7 @@ FDA強調， Galleri並不能取代乳房攝影、大腸癌篩檢、子宮頸抹
 
 美國德州州長艾博特15日宣布，已批准超過2.61億美元（約台幣86.5億元）補助，讓台積電在德州布拉索斯郡興建半導體製造園區，台積電預計投資226億美元，第一階段將創造超過2000個工作機會，未來「德州製造」將是一個強而有力的全球品牌。
 
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305046/conversions/rOWlnvUZfXOww0O9ybEIpyIuj4MHugxGZlqkLJZJ-cover_lg.webp?w=800&ssl=1&quality=75" alt="台積電砸226億美元赴德州設廠。（圖／資料照）"></div><p align="center"><em>台積電砸226億美元赴德州設廠。（圖／資料照）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305046%2Fconversions%2FrOWlnvUZfXOww0O9ybEIpyIuj4MHugxGZlqkLJZJ-cover_lg.webp&q=75" alt="台積電砸226億美元赴德州設廠。（圖／資料照）"></div><p align="center"><em>台積電砸226億美元赴德州設廠。（圖／資料照）</em></p>
 
 美國德州州長艾博特（Greg Abbott）15日宣布， 將提供台積電超過2.61億美元補助 ，約相當於台幣86.5億元，在布拉索斯郡（Brazos County）興建半導體製造園區，整體投資金額將達226億美元（約新台幣7000億元），第一階段預計可創造2099個工作機會。
 
@@ -538,7 +858,7 @@ FDA強調， Galleri並不能取代乳房攝影、大腸癌篩檢、子宮頸抹
 
 台大研究團隊近期在台南發現距今40萬至80萬年前、更新世時期的鹹水鱷下顎化石，除可能是全球已知最古老的鹹水鱷化石紀錄外，更是首次證實台灣曾有「鱷科」分布，相關研究成果已於今（16）日發表於國際期刊。
 
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305044/conversions/f3KIEd4xuaDUItltWohMUtcD8yR9ECMxVK2c5EHX-cover_lg.webp?w=800&ssl=1&quality=75" alt="台大團隊在台南發現距今40萬至80萬年前的鹹水鱷下顎化石（標本A），可能是全球最古老紀錄。（圖／取自《皇家學會開放科學》）"></div><p align="center"><em>台大團隊在台南發現距今40萬至80萬年前的鹹水鱷下顎化石（標本A），可能是全球最古老紀錄。（圖／取自《皇家學會開放科學》）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305044%2Fconversions%2Ff3KIEd4xuaDUItltWohMUtcD8yR9ECMxVK2c5EHX-cover_lg.webp&q=75" alt="台大團隊在台南發現距今40萬至80萬年前的鹹水鱷下顎化石（標本A），可能是全球最古老紀錄。（圖／取自《皇家學會開放科學》）"></div><p align="center"><em>台大團隊在台南發現距今40萬至80萬年前的鹹水鱷下顎化石（標本A），可能是全球最古老紀錄。（圖／取自《皇家學會開放科學》）</em></p>
 
 國際期刊英國《皇家學會開放科學》（Royal Society Open Science）16日發表 台灣大學最新研究 ，團隊在台南發現距今40萬至80萬年前（更新世時期）的 鹹水鱷 下顎化石，可能是全球已知最古老的鹹水鱷化石，更首次證實台灣曾有「鱷科（Crocodylidae）」成員及分布。
 
@@ -550,7 +870,7 @@ FDA強調， Galleri並不能取代乳房攝影、大腸癌篩檢、子宮頸抹
 
 蔡政修與自然科學博物館研究員張鈞翔均指出，最古老化石的發現地，並不等同於物種起源地，未來仍須結合更多印太地區的化石證據及分子演化研究，才能進一步釐清鹹水鱷的起源與擴散路徑。不過此次發現已顯示，早期鹹水鱷的分布範圍可能比過去認知更廣。
 
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305045/conversions/01M9YDZR4ZH87M1XYB741HC6S8-webp.webp?w=800&ssl=1&quality=75" alt="A為現存鹹水鱷頭骨，圈起來處為標本ZFP-HO-11保存部位。（圖／取自《皇家學會開放科學》）"></div><p align="center"><em>A為現存鹹水鱷頭骨，圈起來處為標本ZFP-HO-11保存部位。（圖／取自《皇家學會開放科學》）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305045%2Fconversions%2F01M9YDZR4ZH87M1XYB741HC6S8-webp.webp&q=75" alt="A為現存鹹水鱷頭骨，圈起來處為標本ZFP-HO-11保存部位。（圖／取自《皇家學會開放科學》）"></div><p align="center"><em>A為現存鹹水鱷頭骨，圈起來處為標本ZFP-HO-11保存部位。（圖／取自《皇家學會開放科學》）</em></p>
 
 
 ---
@@ -560,7 +880,7 @@ FDA強調， Galleri並不能取代乳房攝影、大腸癌篩檢、子宮頸抹
 
 涉詐助理費近2千萬 北市資深議員汪志冰遭聲押
 
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305043/conversions/kd8rbZWSOQcjAuPu4TGmVf46nXDpP6iJcJONqfl7-cover_lg.webp?w=800&ssl=1&quality=75" alt="北市資深議員汪志冰，因涉嫌詐領助理費近2000萬元，遭檢調搜索約談。（圖／資料照）"></div><p align="center"><em>北市資深議員汪志冰，因涉嫌詐領助理費近2000萬元，遭檢調搜索約談。（圖／資料照）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305043%2Fconversions%2Fkd8rbZWSOQcjAuPu4TGmVf46nXDpP6iJcJONqfl7-cover_lg.webp&q=75" alt="北市資深議員汪志冰，因涉嫌詐領助理費近2000萬元，遭檢調搜索約談。（圖／資料照）"></div><p align="center"><em>北市資深議員汪志冰，因涉嫌詐領助理費近2000萬元，遭檢調搜索約談。（圖／資料照）</em></p>
 
 剛在此次選戰連任成功的國民黨台北市資深議員汪志冰，因涉嫌詐領助理費近2000萬元，昨（15）日遭檢調搜索約談。檢方在經過漏夜偵訊後，認定汪志冰與謝姓特助涉貪情節重大，且有串證滅證之虞，今（16）日凌晨向法院聲押兩人，汪志冰2名胞兄與其餘涉案者則分別以3至20萬元不等金額交保。
 
@@ -632,7 +952,7 @@ FDA強調， Galleri並不能取代乳房攝影、大腸癌篩檢、子宮頸抹
 
 高為元續任清大校長再赴美覓職 調查：全校逾6成認校譽受損
 
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305040/conversions/m6I3PpHWjUTxBxufb6kE5hyDYUrjF4rUi37SjASl-cover_lg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305040%2Fconversions%2Fm6I3PpHWjUTxBxufb6kE5hyDYUrjF4rUi37SjASl-cover_lg.webp&q=75"></div>
 
 清華大學校長高為元，在今（2026）年5月獲得續任校長後的第3天，就動身赴美、參加他校校長遴選，引發「騎驢找馬」爭議。一份針對全校教職員生的調查也在昨（15）日出爐，超過6成3的人認為，高為元這樣的舉動，對校譽造成傷害。
 
@@ -650,7 +970,7 @@ FDA強調， Galleri並不能取代乳房攝影、大腸癌篩檢、子宮頸抹
 
 多數歹徒會避免在犯罪時留下線索，更不要說被拍下影像，但是在暴力猖獗的墨西哥卻多次發生直播間謀殺案。這週又有一名網紅正在直播賣帽子的時候，被槍手在鏡頭前殺害。警方正在追查嫌犯是否跟黑幫有關。
 
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305030/conversions/ZN6gVsvpK5LGDGZqltRmquYEaIeGj6P5kcspHJ4E-cover_lg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305030%2Fconversions%2FZN6gVsvpK5LGDGZqltRmquYEaIeGj6P5kcspHJ4E-cover_lg.webp&q=75"></div>
 
 這是墨西哥網紅阿吉拉爾生前，為自家商店直播推銷棒球帽的最後身影，沒想到後來歹徒突然持槍闖入，他中了好幾槍倒下身亡，在他身旁有另一名男子也遭到波及受傷，
 
@@ -704,7 +1024,7 @@ FDA強調， Galleri並不能取代乳房攝影、大腸癌篩檢、子宮頸抹
 
 從現金支付到近年的行動支付，現在各國有部分業者開始引進刷臉支付系統。日本有百貨公司和企業員工餐廳也正在計畫採用，但是多數民眾還是很不放心，擔憂自己的臉部資料會被盜用。
 
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305033/conversions/h5NQ8mwOJnpltPmuDXLsy73D41aZ07KFwi6oePP4-cover_lg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305033%2Fconversions%2Fh5NQ8mwOJnpltPmuDXLsy73D41aZ07KFwi6oePP4-cover_lg.webp&q=75"></div>
 
 把臉靠近攝影機就出現綠色勾勾，代表支付成功，從頭到尾不需要錢包或手機，日本這家公司的員工餐廳，從今（2026）年開始進行刷臉試驗。
 
@@ -1142,7 +1462,7 @@ LEAD科技學院總裁劉哲涵博士質疑，「從商業模式本身來看的�
 
 日本熊害問題持續，據《讀賣新聞》等日媒報導，東京都今（2026）年累積已捕獲23頭熊，創下自2008年以來新高。學者指出，相關情形難以單以橡實的收成情形解釋，並示警熊的活動範圍正逐漸與人類生活圈重疊，提醒民眾妥善處理不需要的柿子樹及廚餘等，避免熊接近人類生活圈。
 
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304993/conversions/XN0bYrnayFAP4PpDtVbUoJmPxqRi0b7UODWrtXNd-cover_lg.webp?w=800&ssl=1&quality=75" alt="東京都今年度熊捕獲數創下2008年以來新高。（資料照／美聯社）"></div><p align="center"><em>東京都今年度熊捕獲數創下2008年以來新高。（資料照／美聯社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304993%2Fconversions%2FXN0bYrnayFAP4PpDtVbUoJmPxqRi0b7UODWrtXNd-cover_lg.webp&q=75" alt="東京都今年度熊捕獲數創下2008年以來新高。（資料照／美聯社）"></div><p align="center"><em>東京都今年度熊捕獲數創下2008年以來新高。（資料照／美聯社）</em></p>
 
 日本熊害問題持續，《讀賣新聞》報導， 東京都內今年已捕獲23頭熊，創下自2008年環境省公布統計以來的新高 ，且今年秋天東京都內的熊出沒情形也比去（2025）年增加。
 
@@ -1168,7 +1488,7 @@ LEAD科技學院總裁劉哲涵博士質疑，「從商業模式本身來看的�
 
 紐約華裔廚師梁傑財於搭地鐵時，遭3名未成年嫌犯攻擊導致傷重不治，3名兇嫌中年紀最大、17歲的加迪斯特（Naizaya Gaddist）週一出庭時，對二級謀殺與過失殺人兩項指控矢口否認，檢方則在庭上首次公開事發當時的監視器畫面，並指控加迪斯特是這起命案的主導者；承審法官則裁定，加迪斯特須以成人身分受審。
 
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304992/conversions/YkQZkhKePyA8qp3GOJWkbnS1SBA6TzssMsP1RAwU-cover_lg.webp?w=800&ssl=1&quality=75" alt="梁傑財案中的17歲嫌犯加迪斯特，週一出庭時對二級謀殺與過失殺人兩項指控矢口否認。（圖／美聯社）"></div><p align="center"><em>梁傑財案中的17歲嫌犯加迪斯特，週一出庭時對二級謀殺與過失殺人兩項指控矢口否認。（圖／美聯社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304992%2Fconversions%2FYkQZkhKePyA8qp3GOJWkbnS1SBA6TzssMsP1RAwU-cover_lg.webp&q=75" alt="梁傑財案中的17歲嫌犯加迪斯特，週一出庭時對二級謀殺與過失殺人兩項指控矢口否認。（圖／美聯社）"></div><p align="center"><em>梁傑財案中的17歲嫌犯加迪斯特，週一出庭時對二級謀殺與過失殺人兩項指控矢口否認。（圖／美聯社）</em></p>
 
 紐約華裔廚師梁傑財於搭地鐵時，遭3名未成年挑釁攻擊後傷重不治，年紀最大的17歲兇嫌加迪斯特於14日出庭，他的律師雖然試圖讓案件移送到量刑較輕的家事法庭，但法官仍裁定，加迪斯特需以成人身分受審；至於另外兩名13歲與15歲的嫌犯，則因年齡關係皆被送往家事法庭受審，且未公開姓名。
 
@@ -1216,7 +1536,7 @@ Lực lượng cứu hỏa khuyến cáo, khi lắp khung sắt bảo vệ cho n
 
 Tối qua, một vụ tấn công ngẫu nhiên xảy ra ngay trên đường phố khu Fengshan, thành phố Cao Hùng. Một người đi xe máy đang dừng chờ đèn đỏ thì bất ngờ bị một người đàn ông cầm rìu và lưỡi liềm liên tiếp tấn công, khiến vùng mặt và tay bị thương, rất may nạn nhân không nguy hiểm đến tính mạng. Cảnh sát nhanh chóng bắt giữ nghi phạm, điều tra với cáo buộc giết người không thành.
 
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304990/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304990%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
 
 Người đàn ông đi xe máy tắp vào lề đường dừng lại, sau đó cầm rìu tiến về phía giao lộ, tấn công một người đi xe máy đang dừng chờ đèn đỏ, người đi đường xung quanh hoảng sợ vội vàng né tránh.Vụ việc xảy ra vào hơn 10 giờ đêm ngày 14 tại khu Fengshan, thành phố Cao Hùng. Nghi phạm họ Trương sử dụng rìu và liềm liên tục tấn công cùng một nạn nhân, sau đó bỏ trốn. Nạn nhân bị thương ở mặt và tay, được đưa đến bệnh viện cấp cứu, rất may không nguy hiểm đến tính mạng.
 
@@ -1230,7 +1550,7 @@ Cảnh sát nhanh chóng bắt giữ nghi phạm họ Trương. Tại hiện tr�
 
 Cục Y tế huyện Chương Hóa vừa công bố kết quả kiểm tra các cửa hàng bán đồ uống pha chế, phát hiện gần 90% cửa hàng ghi nhãn hàm lượng đường không đúng với thực tế. Thậm chí một số loại đồ uống được ghi là 50% đường nhưng hàm lượng đường thực lên đến 95%, gần bằng với loại 100% đường. Chuyên gia dinh dưỡng cảnh báo, việc hấp tụ quá nhiều đường trong thời gian dài có thể làm tăng nguy cơ béo phì và mắc các bệnh mãn tính.
 
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304989/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304989%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
 
 Thói quen gọi trà sữa với mức 50% đường để bảo vệ sức khỏe của nhiều tín đồ mê trà sữa hóa ra chỉ là sự "tự trấn an" về mặt tâm lý. Kết quả đợt kiểm tra ngẫu nhiên đầu tiên do Cục Y tế huyện Chương Hóa vừa công bố cho thấy, gần 90% sản phẩm được giới thiệu là "50% đường" đều có hàm lượng đường thực tế sai lệch so với công bố, thậm chí có mẫu đồ uống có độ ngọt thực tế lên tới 95% so với mức đường tiêu chuẩn 100%.
 
@@ -1250,7 +1570,7 @@ Chuyên gia khuyến cáo, việc hấp thụ quá nhiều đường trong thờ
 
 Trước thềm Tết Nguyên đán đang đến gần, nhiều kiều bào Việt tại Đài Loan chuẩn bị về nước sum họp gia đình, dịp này cũng khiến quy định tạm hoãn xuất cảnh do nợ thuế tại Việt Nam đang trở thành tâm điểm chú ý. Kể từ khi Nghị định 252 hướng dẫn Luật Quản lý thuế có hiệu lực, tính đến ngày 31/10, đã ghi nhận hơn 250.000 thông báo tạm hoãn xuất cảnh vì nợ thuế, đặc biệt là trường hợp của 52 công dân Singapore, càng khiến dư luận quan tâm hơn, nhất là khi đông đảo kiều bào đang lên kế hoạch về quê đón Tết.
 
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304988/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304988%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
 
 Trong văn bản gửi Đại sứ quán Singapore tại Việt Nam ngày 8/12, Cục Thuế Việt Nam xác nhận có 52 công dân Singapore thuộc diện tạm hoãn xuất cảnh do liên quan đến nghĩa vụ thuế. Trước đó, vào tháng 11, Tổng Lãnh sự quán Singapore tại TP.HCM cũng đã đưa ra khuyến cáo cho công dân nước mình. Diễn biến này tiếp tục đưa vấn đề nghĩa vụ thuế trở thành tâm điểm chú ý của dư luận.
 
@@ -1268,7 +1588,7 @@ Trước tình trạng này, ngành thuế đang phối hợp với lực lượ
 
 Một vụ nổ mỏ than nghiêm trọng xảy ra hôm kia tại bang Tây Bengal, miền Đông Ấn Độ, khiến ít nhất 2 người thiệt mạng, trong khi còn hơn 50 công nhân vẫn mắc kẹt sâu dưới lòng đất. Đáng lo ngại, bên trong hầm mỏ sâu tương đương 32 tầng đang tồn tại nồng độ khí độc carbon monoxide và methane rất cao, khiến công tác cứu hộ gặp nhiều khó khăn.
 
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304987/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304987%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
 
 Người thân lo lắng túc trực đợi bên ngoài khu mỏ mong sớm nhận được tin báo người của người nhà. Vào chiều tối ngày 13 giờ địa phương bang Tây Bengal miền Đông Ấn Độ, một vụ nổ mỏ than nghiêm trọng đã xảy ra tại khu vực, khi đó có ít nhất 58 công nhân đang làm việc dưới hầm mỏ. Theo điều tra ban đầu, khí methane tích tụ trong quá trình khai thác than được cho là nguyên nhân gây ra vụ nổ. Trong số 5 người được giải cứu, có 2 người không qua khỏi. Hiện vẫn còn hơn 50 công nhân mắc kẹt bên dưới mỏ than. Khu mỏ này từng xảy ra một vụ nổ lớn vào năm 1958, khiến ít nhất 175 người thiệt mạng, không ngờ đến nay thảm kịch một lần nữa tái diễn. Đương cục Ấn Độ cho biết sẽ điều tra toàn diện, làm rõ liệu có sai sót của con người hay không và truy cứu trách nhiệm liên quan.
 
@@ -1302,7 +1622,7 @@ Người thân lo lắng túc trực đợi bên ngoài khu mỏ mong sớm nh�
 
 เมื่อคืนที่ผ่านมา เกิดเหตุทำร้ายคนไม่เลือกหน้า ที่เขตเฟิ่งซาน นครเกาสง ขณะที่ผู้ขับขี่รถจักรยานยนต์รายหนึ่งกำลังจอดรอสัญญาณไฟแดงอยู่บริเวณสี่แยก ถูกชายรายหนึ่งใช้ขวานและเคียวทำร้ายหลายครั้ง จนได้รับบาดเจ็บที่ใบหน้าและมือ และถูกนำตัวส่งโรงพยาบาล เคราะห์ดีไม่เป็นอันตรายถึงชีวิต เจ้าหน้าที่ตำรวจตามจับกุมผู้ก่อเหตุที่หลบหนีไปได้ในเวลาต่อมา ขณะนี้ได้ส่งตัวให้อัยการดำเนินคดีในข้อหาพยายามฆ่าแล้ว
 
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304985/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304985%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
 
 ชายรายหนึ่งขี่รถจักรยานยนต์มาจอดริมทาง ก่อนถือขวานเข้าฟันผู้ขับขี่รถจักรยานยนต์ที่กำลังจอดติดไฟแดงอยู่ ผู้ขับขี่คันอื่นต้องรีบขี่รถหนีกันจ้าละหวั่น เหตุการณ์ดังกล่าวเกิดขึ้นเมื่อวันที่ 14 ธันวาคม เวลาประมาณ 22.00 น. ที่เขตเฟิ่งซาน นครเกาสง นายจางผู้ก่อเหตุใช้ขวานและเคียวฟันเหยื่อรายเดิมซ้ำหลายครั้งก่อนซิ่งรถหลบหนีไป ด้านผู้บาดเจ็บถูกนำตัวส่งโรงพยาบาล เนื่องจากมีบาดแผลที่ใบหน้าและมือ เคราะห์ดีไม่เป็นอันตรายถึงชีวิต
 
@@ -1316,7 +1636,7 @@ Người thân lo lắng túc trực đợi bên ngoài khu mỏ mong sớm nh�
 
 สัปดาห์นี้มีมวลอากาศเย็นหลายระลอกเคลื่อนตัวลงมา ช่วงวันที่ 20–21 ธันวาคม อากาศจะเย็นลงอย่างชัดเจน กรมอุตุนิยมวิทยาไต้หวันคาดการณ์ว่าภาคกลาง ภาคเหนือ และอี๋หลาน อุณหภูมิต่ำสุดอาจลดแตะ 12–15 องศาเซลเซียส ขณะที่ยอดเขาสูงกว่า 3,500 เมตรมีโอกาสเกิดหิมะตกหรือน้ำค้างแข็ง
 
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304984/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304984%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
 
 เช้าวันนี้ (15 ธ.ค. 69) ลมหนาวและฝนที่ตกโปรยปรายทำให้สัมผัสได้ถึงอุณหภูมิที่ลดลงอย่างชัดเจน อิทธิพลของมรสุมตะวันออกเฉียงเหนือส่งผลให้พื้นที่ตั้งแต่เถาหยวนขึ้นไปทางภาคเหนือและภาคตะวันออกมีฝนตกประปราย ส่วนพื้นที่อื่นๆมีเมฆมากถึงท้องฟ้าแจ่มใส สัปดาห์นี้มวลอากาศเย็นจะแผ่ลงมาอย่างต่อเนื่อง โดยวันพฤหัสบดีนี้ ลมมรสุมจะทวีกำลังแรงขึ้น ชายฝั่งตอนเหนือของจีหลงและอี๋หลานให้ระวังฝนตกหนักในบางพื้นที่ โดยอุณหภูมิจะลดลงอย่างชัดเจนในวันที่ 20 ธันวาคม หลังมวลอากาศเย็นกำลังแรงแผ่ลงมาปกคลุม
 
@@ -1336,7 +1656,7 @@ Người thân lo lắng túc trực đợi bên ngoài khu mỏ mong sớm nh�
 
 กองสาธารณสุขเมืองจางฮั่วเผยผลตรวจเครื่องดื่มชงสดชุดแรก พบเกือบ 90% ของร้านค้าแจ้งปริมาณน้ำตาลไม่ตรงตามจริง บางเมนูสั่งหวาน 50% แต่มีน้ำตาลจริงสูงถึง 95% แทบไม่ต่างจากหวานปกติ นักโภชนาการเตือนว่า หากบริโภคน้ำตาลมากเกินไปเป็นเวลานาน เสี่ยงโรคอ้วนและโรคเรื้อรังตามมาได้
 
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304983/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304983%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
 
 หลายคนชอบดื่มเครื่องดื่มมือเขย่าหรือชงสด โดยเลือกสั่งหวาน 50% เพราะคิดว่าดีต่อสุขภาพ แต่ระวังจะเป็นเพียงแค่การปลอบใจตัวเองเท่านั้น เพราะล่าสุดกองอนามัยจางฮว่าเผยผลการสุ่มตรวจปริมาณน้ำตาลในเครื่องดื่มมือเขย่าลอตแรก พบว่าเกือบร้อยละ 90 ของเครื่องดื่มที่ระบุว่าหวาน 50% มีปริมาณน้ำตาลไม่ตรงตามที่ระบุไว้ บางแก้วมีน้ำตาลสูงถึง 95% ของสูตรหวานปกติ
 
@@ -1356,7 +1676,7 @@ Người thân lo lắng túc trực đợi bên ngoài khu mỏ mong sớm nh�
 
 เกิดเหตุระเบิดรุนแรงภายในเหมืองถ่านหินใต้ดิน ที่รัฐเบงกอลตะวันตก ทางตะวันออกของอินเดีย เบื้องต้นมีผู้เสียชีวิตแล้ว 2 ราย และยังมีคนงานอีกกว่า 50 คน ติดค้างอยู่บริเวณชั้นที่ 32 ของเหมือง ซึ่งเต็มไปด้วยก๊าซพิษ ทั้งคาร์บอนมอนอกไซด์และมีเทน โอกาสรอดชีวิตจึงริบหรี่
 
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304982/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304982%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
 
 เมื่อช่วงเย็นวันที่ 13 ธันวาคม ตามเวลาท้องถิ่น เกิดเหตุแก๊สระเบิดในเหมืองถ่านหินใต้ดิน ทางตะวันออกของอินเดีย ครอบครัวของผู้ประสบภัยต่างรอคอยอย่างใจจดใจจ่อ หลายคนถึงกับกลั้นน้ำตาไว้ไม่อยู่ ขณะเกิดเหตุมีคนงานปฏิบัติงานอยู่ในเหมืองอย่างน้อย 58 คน เบื้องต้นคาดว่าเกิดจากการสะสมของก๊าซมีเทนระหว่างขุดถ่านหิน ล่าสุดเจ้าหน้าที่สามารถช่วยเหลือคนงานขึ้นมาได้แล้ว 5 คน ในจำนวนนี้เสียชีวิต 2 ราย ขณะที่อีกกว่า 50 คนยังคงติดค้างอยู่ ทั้งนี้ เหมืองดังกล่าวเคยเกิดเหตุระเบิดครั้งใหญ่มาแล้วเมื่อปี พ.ศ. 2501 คร่าชีวิตผู้คนอย่างน้อย 175 ศพ ก่อนเกิดโศกนาฏกรรมซ้ำรอยในครั้งนี้ ทางการอินเดียเตรียมสอบสวนว่าเข้าข่ายความประมาทเลินเล่อหรือไม่ เพื่อเอาผิดผู้เกี่ยวข้องต่อไป
 
@@ -1390,7 +1710,7 @@ Petugas damkar menyarankan warga yang hendak memasang teralis jendela untuk memi
 
 Serangan acak terjadi di Distrik Fengshan, Kaohsiung, Senin malam. Seorang pengendara motor yang menunggu lampu merah tiba-tiba diserang pria bersenjata kapak dan pisau sabit hingga melukai wajah dan tangannya. Polisi menangkap pelaku dan menyerahkannya ke kejaksaan atas dugaan percobaan pembunuhan.
 
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304980/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304980%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
 
 Berhenti di pinggir jalan, seorang pria mengambil kapak lalu menyerang salah satu pengendara motor yang menunggu lampu merah, membuat pengendara lain panik menghindar. Dalam insiden di Distrik Fengshan, Kaohsiung, Senin malam sekitar pukul 22.00 itu, pelaku bermarga Chang menyerang korban dengan kapak dan pisau sabit hingga melukai wajah serta tangannya, lalu kabur. Beruntung, kondisi korban tidak mengancam jiwa.
 
@@ -1404,7 +1724,7 @@ Polisi segera meringkus tersangka dari lokasi yang dipenuhi bercak darah. Korban
 
 Gelombang udara dingin pekan ini berpotensi mencapai massa udara dingin kontinental pertama tahun ini pada 20-21 Desember, menurunkan suhu Taiwan tengah-utara hingga Yilan ke 12 derajat Celcius dan memicu salju di pegunungan di atas 3.500 meter. Terutama di pagi dan malam hari, warga yang beraktivitas di luar ruangan diimbau menjaga kehangatan tubuh.
 
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304979/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304979%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
 
 Angin sejuk disertai gerimis pada Selasa pagi membuat warga yang hendak beraktivitas merasakan penurunan suhu signifikan. Angin monsun timur laut tiba dan menurunkan hujan singkat sporadis di wilayah timur dan Taoyuan ke utara. Namun, cuaca minggu ini akan diselimuti oleh beberapa gelombang massa udara dingin. Angin monsun timur laut yang kembali menguat pada Kamis berpotensi menurunkan hujan agak lebat di pesisir utara Keelung dan Yilan. Penurunan suhu kentara akan terjadi pada tanggal 20 saat massa udara dingin yang jauh lebih kuat tiba.
 
@@ -1424,7 +1744,7 @@ Kadar uap air tanggal 20-21 berkurang, kondisi beralih menjadi pola cuaca kering
 
 Biro Kesehatan Umum Changhua mengumumkan hasil pemeriksaan sampel tahap pertama terhadap toko minuman kocok. mendapati hampir 90 persen gerai minuman salah mencantumkan kadar gula. bahkan varian setengah gula mencapai 95 persen gula penuh. Ahli gizi mengingatkan gula berlebihan memicu obesitas dan penyakit kronis.
 
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304978/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304978%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
 
 Banyak orang yang membeli minuman kocok untuk melepas dahaga menganggap opsi "setengah gula" merupakan alternatif yang lebih sehat, namun ini mungkin hanya sekadar sugesti. Biro Kesehatan Umum Kabupaten Changhua merilis hasil inspeksi acak tahap pertama terhadap kadar gula minuman kocok, hampir 90% minuman yang diklaim "setengah gula" ternyata tidak sesuai fakta, bahkan ada yang mencapai 95%.
 
@@ -1444,7 +1764,7 @@ Pakar nutrisi memperingatkan, asupan gula berlebihan dalam jangka panjang dapat 
 
 Terjadi ledakan hebat di tambang batu bara Benggala Barat, India Timur kemarin, menewaskan sedikitnya dua orang dan mengakibatkan lebih dari 50 orang terjebak di lubang tambang dengan kedalaman 32 tingkat. Tingginya gas karbon monoksida dan metana dalam tambang membuat peluang selamat korban terjebak sangat kecil.
 
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304977/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304977%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
 
 Keluarga para penambang menunggu dengan cemas dan menangis histeris di luar lokasi tambang batu bara Benggala Barat, India timur, menyusul ledakan gas pada sore tanggal 13 waktu setempat. Dari sekitar 58 pekerja di dalam tambang saat insiden akibat dugaan penumpukan gas metana itu, lima orang berhasil dievakuasi, dua darinya kemudian meninggal, sementara lebih dari 50 lainnya masih terjebak. Tambang ini pernah meledak pada 1958 dan merenggut sedikitnya 175 nyawa. Kini, tragedi serupa terulang. Pemerintah India segera meluncurkan penyelidikan menyeluruh atas dugaan kelalaian serta menentukan pihak-pihak yang harus bertanggung jawab.
 
@@ -1456,11 +1776,11 @@ Keluarga para penambang menunggu dengan cemas dan menangis histeris di luar loka
 
 歐洲央行14日公布新版歐元紙鈔設計評選結果，最終由「河流與鳥類」主題中選。根據歐洲央行公布的設計圖，新版鈔券正面將以不同河流景觀及鳥類，呈現歐洲生態多樣性，背面則為歐盟機構建築。歐洲央行總裁拉加德表示，希望2030年就能看到新版紙鈔正式推出。
 
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304975/conversions/bAfme8DgYgj2wrg3njkXJxDKfBGE5xU3PDWJ49Su-cover_lg.webp?w=800&ssl=1&quality=75" alt="（圖／歐洲中央銀行ECB）"></div><p align="center"><em>（圖／歐洲中央銀行ECB）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304975%2Fconversions%2FbAfme8DgYgj2wrg3njkXJxDKfBGE5xU3PDWJ49Su-cover_lg.webp&q=75" alt="（圖／歐洲中央銀行ECB）"></div><p align="center"><em>（圖／歐洲中央銀行ECB）</em></p>
 
 歐洲中央銀行 於歐洲中部時間14日下午5時半（台灣時間15日凌晨），公布新版歐元紙鈔設計評選結果，以及中選主題的設計圖，最終由「河流與鳥類」主題獲選。
 
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304976/conversions/01M9WE99ZMRT7VN7JXCZKCPKYT-webp.webp?w=800&ssl=1&quality=75" alt="（圖／Ｘ@Europarl_EN）"></div><p align="center"><em>（圖／Ｘ@Europarl_EN）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304976%2Fconversions%2F01M9WE99ZMRT7VN7JXCZKCPKYT-webp.webp&q=75" alt="（圖／Ｘ@Europarl_EN）"></div><p align="center"><em>（圖／Ｘ@Europarl_EN）</em></p>
 
 根據歐盟央行公布資訊，此次歐元新紙鈔設計發想共分為 兩大主題 ：「河流與鳥類」及「歐洲文化」，兩組合計共有10件設計案入圍最終評選階段。
 
@@ -1484,7 +1804,7 @@ Keluarga para penambang menunggu dengan cemas dan menangis histeris di luar loka
 
 美國與越南今（15）日在G20峰會期間簽署貿易協議，根據雙方聯合聲明，越南將取消絕大多數美國工業及農產品的進口關稅，並向美國採購20架全新波音飛機、總金額估逾190億美元（約台幣6290億元），以及約10億美元的國防裝備。美越貿易協定還有哪些重點內容？
 
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304974/conversions/qIQq33sSr7Z0aRLrrINxlOAxtv4UI3farVWvtFKA-cover_lg.webp?w=800&ssl=1&quality=75" alt="美國總統川普與越南國家主席蘇林於G20峰會簽訂貿易協定。（圖／美聯社）"></div><p align="center"><em>美國總統川普與越南國家主席蘇林於G20峰會簽訂貿易協定。（圖／美聯社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304974%2Fconversions%2FqIQq33sSr7Z0aRLrrINxlOAxtv4UI3farVWvtFKA-cover_lg.webp&q=75" alt="美國總統川普與越南國家主席蘇林於G20峰會簽訂貿易協定。（圖／美聯社）"></div><p align="center"><em>美國總統川普與越南國家主席蘇林於G20峰會簽訂貿易協定。（圖／美聯社）</em></p>
 
 美國總統川普與越南國家主席蘇林於今（15）日G20峰會期間，簽訂一項貿易相關協定。協定內容包含越南將取消美國進口的大多數工、農產品關稅徵收、向美國購買及租賃波音飛機，以及採購約10億美元的國防裝備等。
 
@@ -1510,7 +1830,7 @@ Keluarga para penambang menunggu dengan cemas dan menangis histeris di luar loka
 
 國防部日前宣布自明（2027）年起實施教召新制，改為連續4年每年召訓1次、每次14天，並於今（15）日召開記者會，進一步說明相關細節。新制教召如何選出召集人員？教召訓練內容與過往有何不同？被教召者會有哪些補償措施？
 
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304973/conversions/evQP5Cf8UvFL8qiaDO3KSLTng3X5ZWkQH2Kmy5cl-cover_lg.webp?w=800&ssl=1&quality=75" alt="國防部宣布於2027年起推動教召新制。"></div><p align="center"><em>國防部宣布於2027年起推動教召新制。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304973%2Fconversions%2FevQP5Cf8UvFL8qiaDO3KSLTng3X5ZWkQH2Kmy5cl-cover_lg.webp&q=75" alt="國防部宣布於2027年起推動教召新制。"></div><p align="center"><em>國防部宣布於2027年起推動教召新制。</em></p>
 
 國防部日前宣布，自明年起實施教召新制，改為連續4年每年召訓1次、每次14天，並於15日召開記者會說明教召新制細節。
 
@@ -1556,7 +1876,7 @@ Keluarga para penambang menunggu dengan cemas dan menangis histeris di luar loka
 
 【島在現場】 航空城徵收期限將屆，仍有居民未安置｜2026.12.15
 
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304960/conversions/pM5zIlakhsh0OEXdW10mSo5UusQpDzZplLGi1Y3Q-cover_lg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304960%2Fconversions%2FpM5zIlakhsh0OEXdW10mSo5UusQpDzZplLGi1Y3Q-cover_lg.webp&q=75"></div>
 
 ?xml encoding="utf-8" ?​ ​ 參與說明會的拆遷戶表示，當初居民全力配合國家政策，但房屋完工期程不是居民能夠決定，希望能夠展延年底搬遷期限。民航局人員向居民表示，年底搬遷期限不變，補償費、獎勵金等也維持不變，至於許多居民向市府申請延期搬遷是否能延後，民航局人員表示要再詢問工程單位。 ​ ​
 
@@ -1566,19 +1886,19 @@ Keluarga para penambang menunggu dengan cemas dan menangis histeris di luar loka
 
 想收到最新推播，加入我們的島line社群
 
-<div align="center"><img src="https://i3.wp.com/ourisland.pts.org.tw/sites/default/files/u795/364655_0.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fourisland.pts.org.tw%2Fsites%2Fdefault%2Ffiles%2Fu795%2F364655_0.jpg&q=75"></div>
 
 對於無法在年底前搬遷的拆遷戶，民航局昨日(12/14)召開「包租代管」政策說明會，居民認為民航局原本答應安置，現在卻改口交由業者媒合租屋，租金也沒有補助，安置方案嚴重縮水。航空城地方促進會理事長陳錫達表示，在桃園市政府管轄範圍內的蛋白區，市府就提供A18安置住宅尚未配售的，提供拆遷戶入住，居民不須付租金只需負擔管理費，他建議民航局應該比照桃園市政府，不應一國兩制。
 
-<div align="center"><img src="https://i3.wp.com/ourisland.pts.org.tw/sites/default/files/u795/364651_0.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fourisland.pts.org.tw%2Fsites%2Fdefault%2Ffiles%2Fu795%2F364651_0.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304957/conversions/01M9W6FRVTCHK4HG7AGS87ZG5P-webp.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304957%2Fconversions%2F01M9W6FRVTCHK4HG7AGS87ZG5P-webp.webp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/ourisland.pts.org.tw/sites/default/files/upload/node/project/fields/field_image/%E5%B3%B6%E7%89%B9%E5%88%A5%E4%BC%81%E5%8A%83%E5%B0%BA%E5%AF%B8.jpg?w=800&ssl=1&quality=75" alt="航_空城｜史上最大徵收案啟動"></div><p align="center"><em>航_空城｜史上最大徵收案啟動</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fourisland.pts.org.tw%2Fsites%2Fdefault%2Ffiles%2Fupload%2Fnode%2Fproject%2Ffields%2Ffield_image%2F%25E5%25B3%25B6%25E7%2589%25B9%25E5%2588%25A5%25E4%25BC%2581%25E5%258A%2583%25E5%25B0%25BA%25E5%25AF%25B8.jpg&q=75" alt="航_空城｜史上最大徵收案啟動"></div><p align="center"><em>航_空城｜史上最大徵收案啟動</em></p>
 
 來到桃園市大園區竹圍里，風很大。這裡是桃園航空城計畫徵收的優先搬遷地區之一，空蕩的街道，寫著「封」字的噴漆、釘上木板的門窗，正宣告著這地區即將走入歷史。
 
-<div align="center"><img src="https://i3.wp.com/ourisland.pts.org.tw/sites/default/files/ourisland-favicon-2020-w100.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fourisland.pts.org.tw%2Fsites%2Fdefault%2Ffiles%2Fourisland-favicon-2020-w100.png&q=75"></div>
 
 ourisland.pts.org.tw
 
@@ -1616,9 +1936,9 @@ ourisland.pts.org.tw
 
 橋頭地院發言人毛妍懿庭長11日表示，「林宸佑涉嫌《反滲透法》等案件，從偵查中起已羈押近11個月，本院審酌現有證據及整體案情，於本月3日裁定林宸佑具保50萬元。」
 
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304629/56AFKtfYwEDTLe43lR4KQgvR7XZfqECBA1MnGkal.jpg?w=800&ssl=1&quality=75" alt="「馬德」涉國安法獲50萬交保 檢方：仍有羈押必要已提抗告 ｜ 公視新聞 PNN"></div><p align="center"><em>「馬德」涉國安法獲50萬交保 檢方：仍有羈押必要已提抗告 ｜ 公視新聞 PNN</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304629%2F56AFKtfYwEDTLe43lR4KQgvR7XZfqECBA1MnGkal.jpg&q=75" alt="「馬德」涉國安法獲50萬交保 檢方：仍有羈押必要已提抗告 ｜ 公視新聞 PNN"></div><p align="center"><em>「馬德」涉國安法獲50萬交保 檢方：仍有羈押必要已提抗告 ｜ 公視新聞 PNN</em></p>
 
-<div align="center"><img src="https://i3.wp.com/news.pts.org.tw/favicon-96.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Ffavicon-96.png&q=75"></div>
 
 政府也多次示警，宗教活動在中國長期被視為統戰工具，2019年起，至少14件國人因宗教信仰，在對岸受拘禁、限制人身自由的陳情案件，尤其以一貫道最多，15日上午參加宗教表揚大會的總統賴清德，除了再度提醒國人留意，也強調保護民主自由、宗教自由的決心。
 
@@ -1889,381 +2209,3 @@ Meta停權自救會成員TY Wang說：「拿回來之後，美國那邊法院也
 台中市府消防局第一救災救護大隊陳彥翰表示，「建議會是要把那個鐵窗，要重新再換成有開口的。鎖的話，他們可能就是要放在他們，比如說可能放在陽台，然後外面勾不到的地方，或者是放在他們自己知道的地方，但是這個地方應該要在他們鐵窗的附近。」
 
 消防局也提醒，住家如果要加裝鐵窗，應選擇設有逃生出口的開放式設計，平時也要保持通道暢通，才能在火警發生時爭取逃生機會，避免鐵窗成為逃生的致命障礙。
-
-
----
-### 宜蘭啟用全台首座漁網處理場 目標回收8成廢棄網具
-
-*2026-12-15 12:35｜更新：2026-12-15 15:21｜林敬倫*
-
-全國首座廢棄漁網具整備曝曬處理場，中央地方合作，斥資3300多萬元興建，近期在宜蘭縣南方澳漁港落成及試運轉。
-
-廢棄漁網進到機具破碎之後，再予以裝袋，縮小體積之後就能拿到焚化爐焚燒，這些經破碎後的漁網裝袋後除了可以丟焚化爐，後續還可以研發製作成燃燒棒供水泥廠使用。
-
-全國首座廢棄漁網具整備曝曬處理場，中央地方合作斥資3300多萬元興建，近期在宜蘭縣南方澳漁港落成及試運轉，建立從源頭回收、曝曬處理到資源再生的循環經濟模式，解決廢棄漁網百年不爛環保難題。
-
-蘇澳區漁會總幹事陳春生說明，「我們現在目前為止回收率應該可以達到3、4成，大概30%至40%、60%，我們希望可回收到80％左右。」
-
-過去廢棄漁網多採掩埋處理，不僅耗費空間，更成為「垃圾留子孫」以及海洋污染潛在危機。這座新建的處理場，後續將委託蘇澳區漁會經營管理，目標是回收蘇澳港內80％的廢棄網具。
-
-宜蘭縣代理縣長林茂盛表示，「漁網怎麼樣能夠跟漁民來溝通協調，讓廢棄的漁網能夠帶回來。」
-
-縣政府表示，過去廢棄網具常因夾帶泥沙、鹽分與雜質，導致回收價值低落，透過集中整備曝曬去雜後，能有效提高材料純度，讓廢棄網具可以進入循環再利用體系。
-
-漁業署副署長林頂榮回應，「當然就是這樣的一個場域，我們是希望說能夠為所有的漁業界起一個示範的作用。」
-
-漁業署表示，希望蘇澳區漁會的曝曬處理場，可以向全國各地區漁會展現示範作用，讓對環境負責任的漁業落地深根。
-
-
----
-### 雲林芒果大道拓寬拚明年完成 估可提升虎尾往返高鐵交通效率
-
-*2026-12-15 14:52｜更新：2026-12-15 15:20｜王威雄*
-
-雲林縣虎尾鎮芒果大道拓寬工程，去（2025）年9月份第一階段開放通車，但因約有400公尺路段土地取得問題，無法完成整體拓寬，至今仍採單側雙向通行，造成許多用路人不方便、安全疑慮。經雲縣府多次與地主協調，今（2026）年7月去取得用地工程近期復工，預計明（2027）年4月完工，能大幅提升虎尾市區與高鐵特定區的交通效率。
-
-民眾騎車或開車，從虎尾芒果大道前往虎尾高鐵定特區，行經文科路至建成路約400公尺路段，卻只能採單側雙向通車，讓用路人覺得路太小，而且有安全疑慮。
-
-用路人表示，「這邊能開就要開通啊，從這邊彎如果不知道路的人就會撞上去。」
-
-雲林民眾指出，「那車道真的是很小，轉彎幅度有點大，這樣子很容易發生事故。」
-
-近年虎尾隨著都市發展及高鐵特定區建設，形成新舊雙都心發展趨勢。雲縣府斥資4.3億辦理芒果大道拓寬工程，全長1.5公里，但其中約有400公尺因地主未同意拓寬，第一階段未執行，再經多次協調，今年7月才有共識，近期恢復拓寬工程。
-
-雲林縣交通工務局長汪令堯說明，「7月才完成所有用地取得也發價，我們跟地主協商，因為他還有一些墳墓跟地上物，到11月底才全部遷移完和收割。那我們今天正式來復工，工期大約150天，我們希望在明年4月底前把這個路段完工。」
-
-雲縣府表示，明年全線完成後，將由單側雙向通行改為雙向兩車道通行，可以大幅提升虎尾市區往返高鐵特定區交通效率與安全性。而芒果大道中央設有人行暨自行車道，並沿線保留芒果樹，可讓民眾能在這空間散步、騎車，打造具地方特色的景觀休閒廊道。
-
-
----
-### 花蓮復康巴士明年可能喊卡 承辦方無意願繼續承接
-
-*2026-12-15 12:35｜更新：2026-12-15 15:07｜溫嘉楷*
-
-花蓮縣政府開辦長達20幾年的復康巴士，因承辦方門諾基金會沒有意願繼續承接，明（2027）年起，復康巴士恐怕無法繼續服務，未來花蓮身心障礙者的就醫交通，以及司機群失業問題，引起關注。
-
-復康巴士將病患送往醫院後，就立刻開回公司停車場洗車，司機們都很低調不願受訪，只表示過年前臨時收到解聘通知，第一時間很震驚；有搭乘需求的民眾是擔心交通問題。
-
-搭乘復康巴士民眾表示，「要去醫院附近平常就是靠復康巴士接，如果沒有車我真的不知道要怎麼去，叫計程車費用很高，家人也要上班。」
-
-花蓮縣政府在2004年開始推動復康巴士服務，去（2025）年更推出免費搭乘措施，減輕身障家庭經濟負擔，目前共有58輛車、61位員工，每個月高達8000至9000趟車次。服務量能這麼大為何會突然沒有意願承接？縣府也很納悶。
-
-花蓮縣政府社會處長黃舒儀回應，「我們這邊接受到的訊息是說，因為門諾他們在營運項目上面有所調整，而且重心有所移轉，那所以就復康巴士這個部分不續約。」
-
-但為何已承接20多年的門諾基金會沒有意願繼續承接？基金會並沒有回應，但長期關注社福的議員卻表示，這就是縣府面對社福組織態度的問題。
-
-花蓮縣議員楊華美認為，「冰凍三尺，我想也非一日之寒啦，花蓮縣政府常常在委託案的時候，它會用權力的方式要你配合我，沒有得談，這樣子久而久之，就會變成大家會有一種抵抗心。」
-
-縣府目前除了積極協調門諾基金會，延長服務至明（2027）年2月28日，另外也積極再辦招標，目前已有1廠商投標，如評選會議通過，會協助新舊廠商交接，並協調任用線上第一線人力。
-
-
----
-### 畢生捍衛亞馬遜雨林、土地權益 巴西原民領袖拉奧尼94歲辭世
-
-*2026-12-15 13:17｜更新：2026-12-15 14:03｜黃韻玲*
-
-長年致力於保護亞馬遜雨林、巴西原住民領袖拉奧尼（Raoni Metuktire）14日辭世，享耆壽94歲。他用一生守護亞馬遜雨林，反對非法伐木、採礦，奔走國際爭取原住民族土地權益。巴西總統魯拉宣布全國哀悼3天。
-
-全球知名的亞馬遜雨林保育運動領袖拉奧尼與世長辭。醫院表示，拉奧尼12日因細菌性肺部感染，引發敗血性休克，合併急性腎衰竭再度住院治療，病情仍持續惡化，14日下午病逝。
-
-當地居民保羅羅貝托賈西亞表示，「沒有人能像他一樣，他是獨一無二的。」
-
-當地居民雷吉娜瑪麗亞認為，「他身為領袖，對族人有很重要的意義，他們一定會非常想念他。」
-
-1989年拉奧尼與英國歌手史汀合作展開國際巡迴倡議，走訪約15個國家，呼籲保護亞馬遜雨林及原住民族土地，並為土地劃界工作募集資金。
-
-當年，卡雅波族及其他原住民族領袖也在巴西阿爾塔米拉集會，抗議欣古河水力發電計畫，國際聲援，促使世界銀行撤回相關融資計畫因此暫停。1993年，巴西總統伊塔馬爾佛朗哥正式核定，近491萬公頃的梅克拉格諾蒂原住民族領地，這片土地是卡雅波族梅克拉格諾蒂分支世代生活的傳統領地。
-
-拉奧尼去（2025）年10月15日曾說，「我的抗爭始終是為了對抗那些想奪走森林的人，包括非法伐木者、非法採礦者還有畜牧業者。」
-
-拉奧尼出身巴西卡雅波族，最令人印象深刻的是他下唇佩戴木質唇盤，頭戴黃色羽毛頭飾，獨特的傳統裝扮，讓他成為國際熟知的原住民領袖。數十年來，他持續反對破壞雨林的開發行為，捍衛原住民族的土地與生存權。
-
-拉奧尼去年11月11日呼籲，「請大家想想森林，想想如何為下一代保留乾淨的空氣。」
-
-即使晚年健康狀況變差了，拉奧尼仍積極參與公共議題，反對亞馬遜地區石油開發與水壩興建，對可能衝擊當地社區發出警訊。巴西總統魯拉跟拉奧尼是多年老友，表示拉奧尼雖然離開了，但他勇敢、不屈的精神將留在森林，以及所有守護人類未來的抗爭之中。
-
-
----
-### 熟悉的機車，不熟悉的規則：外籍移居者在台灣的交通風險
-
-*2026-12-15 12:25｜更新：2026-12-15 12:27｜范國達(越南籍外籍研究生)*
-
-台灣街頭機車穿梭的景象，對許多來自越南的移居者而言並不陌生。然而，相似的機車文化，並不代表相同的交通規則。當熟悉的騎乘經驗遇上陌生的交通制度，語言隔閡、法規認知不足與駕駛習慣差異，都可能成為事故發生的潛在風險。
-
-本報導從一起越南籍學生無照騎車發生碰撞、事後面臨超過兩萬元新台幣賠償的案例出發，走進交通事故調解現場，透過翻譯人員、當事學生及在台越南移居者的經驗，呈現外籍人士在台灣道路上遭遇的實際困境。從機車兩段式左轉、專用待轉區、車道配置，到交通號誌與高速公路規定，許多看似平常的交通規則，對初來乍到的移居者而言，卻可能是陌生而容易誤判的考驗。
-
-根據統計，2026年上半年前七個月，越南籍人士在外國籍人士交通事故統計中居首，累計644件事故，並造成7人死亡、896人受傷。另一方面，酒駕及毒駕問題也為道路安全帶來更大的威脅。報導進一步探討，取得合法駕照固然是安全上路的基本條件，但真正的交通安全，還需要對當地法規的理解、正確的駕駛觀念，以及對自己與他人生命的尊重。
-
-當交通事故發生，語言障礙也可能讓外籍人士在事故處理、責任釐清與法律程序中面臨更多困難。如何讓移居者不只是取得駕照，更能真正理解台灣的交通文化與法律，並在發生事故時獲得必要的資訊與協助，是台灣邁向多元共融社會不可忽視的課題。
-
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304925/photo.jpg?w=800&ssl=1&quality=75" alt="報導人：越南外籍生范國達"></div><p align="center"><em>報導人：越南外籍生范國達</em></p>
-
-Những rủi ro phía sau tay lái của người nước ngoài
-
-Dòng xe máy cuồn cuộn đổ xuống phố như một con thác, tạo nên một bức tranh giao thông đặc trưng của Đài Loan mỗi buổi sáng sớm. Với khoảng 14,6 triệu xe máy, tương đương 63 xe trên mỗi 100 người dân, Đài Loan là một trong những nơi có mật độ xe máy cao hàng đầu thế giới. Sự tương đồng trong văn hóa sử dụng xe máy liệu có trở thành lợi thế cho người Việt Nam khi tham gia giao thông tại đây? Hay đằng sau cảm giác quen thuộc ấy vẫn còn những thách thức mà không phải ai cũng lường trước?
-
-Tại Ủy ban hòa giải, không khí trao đổi diễn ra liên tục, xen lẫn trong đó là những cuộc trò chuyện bằng tiếng Việt. Ẩn sau những buổi làm việc tưởng chừng chỉ là thủ tục giải quyết tranh chấp, lại có những câu chuyện liên quan đến các vụ va chạm giao thông của người nước ngoài đang sinh sống tại Đài Loan, trong đó có không ít trường hợp là người Việt Nam.
-
-Vừa mới sang Đài Loan chưa được bao lâu, em sinh viên Việt Nam này đã phải đối mặt với sự cố giao thông đầu tiên khi xảy ra va chạm xe máy trong lúc qua đường, dù chưa có bằng lái hợp lệ. Vụ việc khiến em phải tham gia hòa giải và đối diện với khoản bồi thường được đề cập hơn 20.000 Đài tệ. Đối với một sinh viên mới đến Đài Loan, đây không chỉ là áp lực tài chính mà còn là bài học về trách nhiệm và ý thức chấp hành luật giao thông trong một môi trường có những quy định và văn hóa giao thông khác biệt.
-
-Bên cạnh việc tuân thủ về giấy phép lái xe hợp lệ, việc làm quen với hệ thống giao thông tại Đài Loan cũng là một thách thức đối với nhiều người nước ngoài. Từ quy định xe máy phải rẽ trái hai giai đoạn tại một số giao lộ, cách phân chia làn đường dành riêng cho xe máy, đến việc nhận biết tín hiệu đèn xanh và đèn mũi tên, mỗi tình huống đều đòi hỏi người điều khiển phương tiện phải hiểu rõ và tuân thủ đúng quy định. So với thói quen tham gia giao thông tại Việt Nam, những khác biệt trong cách tổ chức giao thông và quy tắc lưu thông tại Đài Loan có thể khiến người mới sang gặp không ít bỡ ngỡ. Đặc biệt, khi chưa nắm vững biển báo, vạch kẻ đường và quyền ưu tiên tại các giao lộ, chỉ một quyết định xử lý thiếu chính xác cũng có thể dẫn đến nguy cơ va chạm.
-
-Không chỉ là những khó khăn trong quá trình thích nghi với luật lệ và văn hóa giao thông, số liệu thống kê cũng cho thấy thực trạng đáng quan tâm về tai nạn giao thông liên quan đến người Việt Nam tại Đài Loan. Trong 7 tháng đầu năm 2026, trong 10 quốc tịch được thống kê, người Việt Nam đứng đầu với 644 vụ tai nạn, cao gấp hơn 3 lần Indonesia, quốc gia đứng thứ hai với 184 vụ. Các vụ việc liên quan đến người Việt ghi nhận 7 trường hợp tử vong và 896 người bị thương. Đáng chú ý, nhìn lại giai đoạn từ năm 2022 đến 2025, số vụ tai nạn liên quan đến người Việt Nam tăng từ 4.281 vụ lên 6.259 vụ. Những con số này cho thấy quy mô các vụ việc được ghi nhận ngày càng lớn, đặt ra yêu cầu cần tìm hiểu sâu hơn về nguyên nhân, điều kiện tham gia giao thông và những rủi ro mà cộng đồng người Việt có thể gặp phải tại Đài Loan.
-
-Đối với người nước ngoài sinh sống tại Đài Loan, con đường để có được giấy phép lái xe không hoàn toàn giống nhau. Một số người lựa chọn làm thủ tục chuyển đổi giấy phép lái xe đã được cấp tại Việt Nam sang bằng lái Đài Loan. Trong khi đó, số khác lựa chọn việc thi bằng lái theo hệ thống của Đài Loan. Sự khác biệt không chỉ nằm ở thủ tục cấp bằng, mà còn ở quá trình tiếp cận luật giao thông địa phương cũng như là cơ hội để họ làm quen với các tình huống giao thông và yêu cầu sát hạch ngay từ đầu. Dù lựa chọn đổi bằng hay tham gia học và sát hạch trực tiếp tại Đài Loan, người điều khiển phương tiện đều cần hiểu rõ và tuân thủ các quy định giao thông tại đây. Tuy nhiên, có bằng lái và nắm được luật vẫn chưa đủ để bảo đảm an toàn. Thực tế, các trường hợp người Việt Nam điều khiển phương tiện sau khi sử dụng rượu bia, thậm chí trong tình trạng chịu ảnh hưởng của ma túy, cũng là vấn đề đáng quan tâm.
-
-Trong năm 2025, Đài Loan ghi nhận nhiều trường hợp người Việt Nam vi phạm liên quan đến các chất kích thích khi điều khiển phương tiện. Trên phạm vi toàn Đài Loan, riêng năm 2025 đã ghi nhận 6.965 vụ tai nạn có thương vong liên quan đến lái xe sau khi uống rượu bia, khiến 143 người tử vong và hơn 8.700 người bị thương. Không chỉ rượu bia, ma túy cũng có thể làm suy giảm khả năng phán đoán, phản xạ và kiểm soát hành vi. Gần đây nhất là vụ một lao động di trú người Việt ở Chương Hóa đã tự lái xe đâm vào dải phân cách đường trong trạng thái phê ma túy. Theo quy định tại Đài Loan, người điều khiển phương tiện sau khi sử dụng ma túy, nếu đáp ứng các điều kiện luật định, có thể bị truy cứu trách nhiệm hình sự, ngay cả khi chưa gây ra tai nạn. Những hành vi này không chỉ đặt người lái vào tình trạng nguy hiểm, mà còn có thể đe dọa trực tiếp đến tính mạng của những người vô can trên đường.
-
-Đối với người Việt Nam sinh sống tại Đài Loan, việc tham gia giao thông an toàn không chỉ đòi hỏi kỹ năng điều khiển phương tiện, mà còn cần sự hiểu biết về luật lệ, biển báo, tín hiệu giao thông và những khác biệt trong văn hóa lưu thông. Đặc biệt, rào cản ngôn ngữ đôi khi khiến việc tiếp cận thông tin, xử lý tình huống sau tai nạn và thực hiện các thủ tục pháp lý trở nên khó khăn hơn. Vì vậy, làm thế nào để người nước ngoài, đặc biệt là cộng đồng người Việt Nam, vừa nâng cao ý thức chấp hành pháp luật, vừa được tiếp cận đầy đủ thông tin và hỗ trợ cần thiết để bảo vệ quyền lợi hợp pháp của mình tại Đài Loan, vẫn là một vấn đề cần được quan tâm.
-
-
----
-### 北韓官員表態擴張核武軍備 點名日本領土為重要目標
-
-*2026-12-15 12:07｜更新：2026-12-15 12:07｜吳思嬋*
-
-北韓官媒《朝中社》今（15）日報導，北韓官員金正植發表聲明，宣布將調整核擴充計畫，以因應美日韓三方日益增長的軍事威脅，同時特別點名日本，稱已將其領土列為朝鮮重要目標。金正植並表示，將在年底召開的勞動黨中央委員會全體會議中，提出強化核武力量的追加措施。
-
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304923/conversions/DVp3nrgnimJ17RRfUyFQDqeNCiAmKebwvkWqJh3I-cover_lg.webp?w=800&ssl=1&quality=75" alt="金正恩今年6月視察北韓境內核彈燃料生產設施。（圖／美聯社資料照）"></div><p align="center"><em>金正恩今年6月視察北韓境內核彈燃料生產設施。（圖／美聯社資料照）</em></p>
-
-北韓官媒《朝中社》今日報導 ，北韓執政勞動黨高階官員金正植發表聲明，批評近期 美國與南韓在核協商小組會議 中重申「北韓無核化」目標，稱此舉反而凸顯強化核武的必要性與迫切性、加速北韓擴張核活動。金正植並表示，將在年底召開的勞動黨中央委員會全體會議中，提出強化核武力量的追加措施。
-
-聲明指出，北韓領導人金正恩於14日視察重要核武基地，在與專家會面並聽取報告後，認為提升核戰力不僅有助於維護國家安全，也能對區域及全球穩定作出重大貢獻。金正植也提及，「我們的對手將見證難以想像的劇變」，強調北韓核武力量持續擴張，是無法逆轉、無法改變的現實。
-
-金正植同時批評美國、南韓及日本等國，實施包含核要素在內的敵對軍事政策，正逐漸演變為嚴重威脅，促使北韓重新設定自衛防衛態勢，包括核盾牌與戰爭嚇阻力等作戰目標，部分核武強化任務將進行修正與補充，軍事層面也會制定額外計畫。
-
-該聲明並特別點名日本，聲稱日本已使自身領土成為北韓的重要目標。路透社報導指出，金正植曾批評 日本在北海道部署高速滑翔彈 威脅區域安全，並表示會將該地點列入戰略武器的目標座標中。
-
-國際原子能總署（IAEA）署長日前示警，北韓核武庫規模可能已接近100枚，且隨時可能進行第7次核試驗。金正植在聲明中則引述北韓核領域專家康慶浩（音譯）的說法，反批IAEA掌握的情報嚴重不足，且對相關活動判斷失誤，顯示北韓相關核活動的保密工作已獲得高度保障。
-
-
----
-### 藏海外指揮日本7搶案釀1死 犯罪集團首腦「魯夫」遭判死刑
-
-*2026-12-15 11:50｜更新：2026-12-15 11:50｜姜筑*
-
-東京地院14日宣布，判處以「魯夫」為代號的犯罪集團首腦渡邊優樹死刑，成為日本首起在僅造成1名被害者死亡的強盜致死案中，判處被告死刑案例。判決指出，渡邊招募經濟困難的青年當成棋子，自己躲在菲律賓遠端指揮犯案，行為極度卑劣，已超出既有強盜致死、強盜致傷罪範疇，「判處極刑實屬不得已」。
-
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304922/conversions/x8C0MJA1WwEeK20ZiXuNGuanaLtuPvMcUDGsJOFk-cover_lg.webp?w=800&ssl=1&quality=75" alt="以「魯夫」為代號的犯罪集團首腦渡邊優樹，14日遭日本法院宣判死刑。（圖／法新社）"></div><p align="center"><em>以「魯夫」為代號的犯罪集團首腦渡邊優樹，14日遭日本法院宣判死刑。（圖／法新社）</em></p>
-
-以「魯夫」為代號的日本犯罪集團首腦、42歲的渡邊優樹，被控2022年起在菲律賓成立犯罪組織，並以遠端策劃方式，指揮集團成員在日本境內犯下7起大規模搶劫案，以及12起特殊詐欺等案件，相關犯罪共造成1死6傷，13名被害者財損合計超過1億日圓（約新台幣2044萬元）。
-
-東京地方法院14日依據日本最高法院於1983年提出的「永山基準」， 判處渡邊優樹死刑 。NHK報導指出，這是日本首度在僅造成1名被害者死亡的強盜致死案中，判處被告死刑。
-
-日本最高法院於1983年「永山則夫連續殺人案」判決中，確立死刑量刑判斷標準，用來評估是否已到「不得不判處死刑」的程度。
-
-判決指出，渡邊優樹透過黑工招募超過20名實際犯罪執行者，將經濟陷入困境的年輕人當成犯罪棋子，自己躲在警方難以追查的安全地帶，再利用Telegram下達犯罪指令。法院認定，渡邊參與犯罪的程度及主導性，已足以將這些犯罪視為他本人的行為。
-
-審判長表示， 渡邊優樹的行為極度卑劣、重大且漠視生命 ，從公平性觀點來看，已超出既有強盜致死、強盜致傷罪範疇，也不能與過去已有大量判例的強盜致死案件相提並論，「判處極刑實屬不得已」。
-
-判決也指出，此種「匿名、流動型犯罪組織」（簡稱「匿流」犯罪）的新型態犯罪手法，至今仍是社會問題。這類犯罪組織透過高度匿名方式，遠端操控實際執行犯罪者，使年輕人輕易捲入犯罪，從防止類似犯罪再次發生的角度來看，對社會的影響也應納入充分考量。
-
-
----
-### 印度煤礦氣爆已釀2死 逾50名工人受困32層深礦井下
-
-*2026-12-15 08:18｜更新：2026-12-15 09:29｜鄭惟仁*
-
-印度東部的西孟加拉邦，發生嚴重煤礦爆炸意外。當地時間13日傍晚，國營「印度煤炭公司」旗下的一座煤礦突然發生氣爆，當時至少有58名工人在井下作業，目前已知釀成2人死亡、超過50人受困深達32層的礦坑裡。由於井下充斥高濃度一氧化碳和甲烷氣體，救援隊推進相當困難，官員更坦言，受困礦工生還機率，恐怕極為渺茫。
-
-家屬焦急等待，不少人激動落淚，守在礦場外等待親人的消息。印度東部的西孟加拉邦，當地時間13日傍晚，發生嚴重煤礦場氣爆，當時井下至少有58名工人正在作業；初步研判是採煤過程中，甲烷氣體蓄積引發爆炸，目前救出5人當中，已有2人不幸身亡，仍有超過50人受困。
-
-當地居民可汗指出，「昨天（13日）傍晚5時到6時間，我們聽到爆炸聲就趕到現場，發現一切都塌陷了，我們看到濃煙從運煤車進入的通道口冒出來，隨後有一兩個人跑出來，身上滿是鮮血。」
-
-事故發生後，印度政府動員國家災難應變部隊，與空軍救援小組投入搶救。但由於礦坑深度達32層，礦井下瀰漫高濃度一氧化碳與易燃氣體，救援人員必須先建立通風循環系統，抽送新鮮空氣，才能逐步推進。
-
-西孟加拉邦首席部長阿迪卡里說明，「我們預計救援隊，將在未來12到14小時內抵達32層，之後我們將能確定，並公佈受困工人的實際人數及狀況。」
-
-只是這場爆炸，發生在封閉地下空間且威力驚人，不僅嚴重破壞坑道結構，也讓受困礦工的處境更加險峻。
-
-印度煤炭公司安全委員會成員斯里瓦斯塔瓦表示，「他們生還的機率恐怕極為渺茫，爆炸在封閉的地下空間內，產生強烈的壓力波，據悉威力極大，甚至破壞上方的坑道鑿岩機，連鋼筋混凝土結構也受損。」
-
-印度是全球主要的煤炭消費與進口國，電力與工業高度仰賴煤炭，但礦場安全紀錄長期備受質疑。發生事故的這座礦場，1958年就曾發生大爆炸，奪走至少175條人命，如今悲劇重演。印度礦業部長也承諾，救援結束後將徹查，是否涉及人為疏失並追究責任。
-
-
----
-### 中國甘肅規模5.8地震已釀62死 災區降雪、道路結冰救援難
-
-*2026-12-15 07:33｜更新：2026-12-15 08:30｜沈祿珮*
-
-中國甘肅省白銀市會寧縣，昨（14）日清晨發生規模5.8的淺層地震，目前最新統計已經造成62人罹難、100多人受傷、還有數千間房屋受損，尤其目前災區又持續降雪、道路結冰，大大增加了救援難度。
-
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304915/conversions/GbDPbhOBSdhTQt1X2a2CBUdJi4YqSX59pa6XwGqI-cover_lg.webp?w=800&ssl=1&quality=75"></div>
-
-天還沒亮，監視器拍下地震發生瞬間，屋內燈具劇烈搖晃。天亮後，村落裡多棟民宅倒塌，水泥路面也裂開一道長縫。
-
-強震過後，救難人員立刻趕往災區搶救，倒塌民宅被積雪覆蓋，消防員在瓦礫堆裡，合力將受困長者拉出，搜救犬也同步在倒塌建物間來回搜尋，但甘肅白銀市會寧縣這起規模5.8地震發生後，當地大雪持續不斷，山路泥濘結冰，大型救援車輛都必須加裝雪鏈才能通行。
-
-央視記者指出，「14日降雪還在持續，我們也看到路邊的車輛，都增加了防滑鍊（雪鏈），因為雨雪天氣，也給救援以及運輸帶來了很大的困難。」
-
-甘肅省地震局初步分析，這起地震深度只有10公里、屬於淺層地震，震源機制更是破壞力較大的逆衝型，加上事發在清晨5時許，多數居民仍在熟睡中來不及逃生，進一步擴大了死傷規模。
-
-目前中國當局集結超過1500名消防員，並動員解放軍與武警投入救災，記者會上，甘肅官員也向罹難者鞠躬致哀。
-
-甘肅省應急管理廳政治部主任臧成岳表示，「受災地區所有道路已經全部搶通，電力、通訊基本恢復。」
-
-當地醫院也派出醫療隊深入第一線，中國當局同時緊急撥款2.4億人民幣，投入後續的賑災與重建工作，
-
-甘肅省會寧縣醫療人員說明，「組織醫療隊伍，深入受災點位，開展巡診、健康排查和心理疏導。」
-
-強震造成超過7千名居民無家可歸，救災人員在雪地裡趕搭起一排排安置帳篷，並送進棉被、火爐和飲用水，因為眼下最重要的，是協助受災戶平安度過嚴寒低溫。
-
-
----
-### 教召流動浴廁編列5.7億預算 顧立雄允減5千萬、凍結4千萬
-
-*2026-12-15 08:37｜鍾建剛*
-
-教召流動浴廁編列5.7億預算 顧立雄允減5千萬、凍結4千萬
-
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304917/conversions/Dt6PVLnUu1DO2kRlTbH5rDJSoDk5bSRzV3qdXi9S-cover_lg.webp?w=800&ssl=1&quality=75"></div>
-
-立法院外交及國防委員會，昨（14）日進行明（2027）年度國防預算的第2輪審查，總計631項提案，全數審議完畢，其中仍有40案未達共識，保留送交朝野協商。
-
-其中，陸軍編列超過5.7億元，租用教召所需的流動浴廁，引發立委關注。國防部表示，明年起教召調整為1年1次、每次14天，加上訓練場地，涉及野外戰術位置，因此有增加臨時衛浴設施的需求。
-
-不過，國民黨立委陳永康質疑，軍方以每人洗澡15到20分鐘，估算使用數量，時間是否過長，建議重新檢討。
-
-國防部長顧立雄最後同意，這筆預算減列5千萬元、凍結4千萬元，必須提出書面報告，經同意後才能動支。至於其他保留案件，後續將送交朝野黨團協商。
-
-
----
-### 亞馬遜雨林野火延燒逾20天 巴西6城鎮進入緊急狀態
-
-*2026-12-15 07:33｜更新：2026-12-15 09:28｜黃韻玲*
-
-巴西亞馬遜雨林野火持續延燒，北部帕拉州多個城鎮籠罩在濃煙中，尤其桑塔林市空氣品質，更創下歷史最差紀錄，居民的生活大受影響。不少火災還疑似是人為縱火，甚至波及原住民保留地，巴西警方已展開調查。
-
-野火已經延燒超過20天，巴西北部帕拉州的亞馬遜雨林，大片森林遭到焚毀，濃煙不斷飄向附近城鎮。位於亞馬遜河流域的桑塔林市，人口約36萬，當地空氣品質受到野火煙霧嚴重影響。
-
-在地居民舒爾茨指出，「我們呼吸的時候，肺部感覺很沉重，根本吸不到乾淨的空氣，吸進去的全是濃煙，像我先生他現在待在家裡，聲音都沙啞了，幾乎說不出話。」
-
-根據西帕拉聯邦大學資料，森林野火煙霧，已使帕拉州西部13個城鎮空氣品質達到警戒程度，其中6個城鎮進入緊急狀態。醫師表示，因吸入濃煙而住院的患者，主要是兒童和長者。
-
-桑塔林市11月27日宣布進入公共衛生緊急狀態，空氣品質指數更創下歷史最差紀錄。蒙特阿萊格雷同樣受到嚴重影響，學校停課，醫療院所擠滿呼吸道不適的病患。前幾天一場火勢，一度逼近貝拉維斯塔社區住宅，消防人員緊急進入救援。
-
-居民克萊奧尼斯表示，「當下實在讓人心驚膽戰，那些房子裡住好多小孩，孩子們在濃煙中狂奔，在消防員前後到處亂竄。」
-
-巴西政府調派約2000名消防隊員投入救災，並出動飛機和直升機空中灑水。巴西國家太空研究院統計，光是11月，亞馬遜地區就偵測到2萬1638起火點，是2004年以來同月最高紀錄。
-
-除了高溫與降雨不足造成植被乾燥，當局也懷疑不少火災是人為縱火，目的是清除森林，將土地轉作農牧業或開發用途。
-
-貝拉維斯塔社區居民協會主席巴蒂斯塔表示，「我們原本以為是受到聖嬰現象，帶來的極端高溫影響，但現在我們開始發現這個地區，有人為縱火，有些人出於某種原因或是純粹惡意，跑來放火，真正承受苦難的是社區和當地居民。」
-
-而在巴西東南部米納斯吉拉斯州，另一場發生在10月的野火，則重創馬克薩卡利原住民聚落土地。巴西聯邦警察12月4日展開調查，懷疑一位農民以及一位叫車平台司機涉嫌縱火，已依法扣押兩人的手機。
-
-巴西聯邦警官博爾赫斯說明，「這場火災規模相當大，燒毀約3500公頃土地，相當於3500座足球場，摧毀這片原住民領地65%的土地。」
-
-警方表示，縱火罪名成立，最高可被判處6年徒刑。當局除了持續投入滅火，也將追查非法縱火者，避免災情進一步擴大。
-
-
----
-### 印度老虎脫逃8日 政府派百人搜捕終制伏
-
-*2026-12-14 20:57｜更新：2026-12-14 21:09｜游沛駿*
-
-印度清奈一處動物園附近的民眾，這幾天過得很不安心，因為5日有一頭曾經咬死人的孟加拉虎，從野生動物救援中心逃脫，立刻引發恐慌。當局出動了上百名人力，甚至請出受過訓練的大象協助追捕，終於在8天後重新捕獲這頭猛虎。
-
-眾人連忙打開擔架，中間的猛獸一動不動。這頭12歲的雄性孟加拉虎，5日從清奈的野生動物救援中心逃脫，隨後進入叢林。這頭老虎終於在13日被印度官方用麻醉槍制伏，官方表示，目前老虎健康狀況良好。
-
-當地縣長維拉潘表示，「這頭老虎已經醒來，給予充足水分，打了點滴、葡萄糖，我們會觀察一天，隨後一切就會回歸正常。」
-
-這頭老虎原本生活在野外，在今（2026）年被認為殺害兩名種植園工人，因此印度官方在今年9月就首次將牠捕獲，並移送救援中心，治療牠身上的傷口。不料才經過幾個月，這頭老虎又「越獄」成功，引發民眾不安。
-
-由於老虎可能有殺人紀錄，印度官方絲毫不敢大意，出動了突擊隊員、熱成像無人機，甚至受過訓練的大象，還在森林中裝設了上百台攝影機，就是想要盡快把這頭猛獸抓回籠中。猛獸最後終於落網，也讓官方鬆了一口氣。
-
-邦森林保育長官拉吉庫瑪（12.8）指出，「獸醫團隊已經抵達，周圍也部署警力，保護區域安全，因為本次行動，我們必須封路，並要求民眾配合我們。」
-
-印度是全世界最大的老虎棲息地，數量超過3000頭。隨著近年保育有成，老虎族群更是持續增長。不過，要如何劃分虎群和人類的生活範圍，避免釀成悲劇，仍然是一大問題。
-
-
----
-### 日本2026年度漢字出爐 「嵐」奪冠呼應男團終止活動
-
-*2026-12-14 20:59｜更新：2026-12-14 21:01｜翁如玫*
-
-日本2026年度漢字出爐 「嵐」奪冠呼應男團終止活動
-
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304900/conversions/w62OJAVhpOSaoW4qqfxKE4M75tG2QhOBjlfqDD4j-cover_lg.webp?w=800&ssl=1&quality=75"></div>
-
-日本今（14）日公布，民眾票選出的年度漢字，是山嵐的「嵐」。
-
-日本清水寺的住持，把「年度漢字」寫在一張超大的和紙上。主辦單位解釋這個字的代表性意義，包括成軍超過26年的男子偶像團體「嵐」，今（2026）年宣布正式終止團體活動。另外，日文漢字的嵐跟中文不太一樣，它的字義是狂風暴雨，呼應了日本今年頻繁出現的颱風、豪雨，以及高物價和網路攻擊帶來的「風暴感」。
-
-
----
-### 台北銀髮健身賽 91歲阿嬤成功硬舉50公斤
-
-*2026-12-14 21:01｜更新：2026-12-14 21:08｜林意慈*
-
-挑戰極限，年齡不是問題，天氣也擋不住。台北週日（13日）有一場銀髮健身大賽，91歲的阿嬤一口氣硬舉50公斤，還揪全家人一起練肌力。而遠在南極，來自22國的跑者，頂著零下17℃的低溫跑馬拉松。
-
-雙手握緊槓鈴，50公斤穩穩舉起，91歲的陳月美阿嬤，13日在台北參加銀髮健身大賽，推完雪橇，再單手提12公斤壺鈴往前走，架勢十足，但阿嬤當初進健身房，其實只是「加減試試看」。
-
-陳月美孫子說：「大姑姑就說，欸，其實有這個機會是練健康，第一次是免費的，然後結果阿嬤第一次去練完，就有點停不下來，然後就後來就一直練，然後後來就是走路什麼的運動表現都有變好，所以變成大家，就是我們家都有在運動這樣。」
-
-阿嬤練出好體力，兒孫也跟著動起來，這回全家出動當啦啦隊，孫子還親自上場協助，不過最後一關風扇車，阿嬤可是頭一回上陣。
-
-健身比賽參賽者陳月美表示，「這個都沒有練過，這腳踏車都沒有練過、沒有騎過啦，腳踏車都在那裡沒有騎過。」
-
-沒練過，照樣過關，金牌掛上脖子，全家比阿嬤還興奮。另一位76歲的參賽者也有專屬「愛妻牌」啦啦隊，場邊有太太賣力加油，賽後夫妻倆手牽著手、甜蜜放閃。
-
-健身比賽參賽者說：「那你經過鍛鍊以後，就會無形中你的肌肉，不要看這樣，其實肌肉都會多起來，都會比較健壯這樣。」
-
-台北的阿公阿嬤挑戰年齡極限，南極的跑者則要迎戰酷寒。同一天，第21屆南極冰上馬拉松在聯合冰河開跑，來自22國的選手，冒著零下17℃低溫，長征42.2公里。冰天雪地裡，竟然還有一根「熱狗」拔腿狂奔，而這一位患有氣喘的42歲挪威工程師，生涯才跑第4場馬拉松，就以3小時15分41秒率先衝線。
-
-南極冰上馬拉松冠軍哈納說：「太棒了，很高興能來這，在雪地裡，就像在家一樣，這賽事很棒。」
-
-哈納成為首位在這項賽事封王的挪威人，女子組則由美國選手摩爾以4小時52分19秒奪冠。從台北健身房到南極冰原，有人舉起50公斤，有人跑完42公里，挑戰極限，各自精彩。
-
-
----
-### 2026年AI科技狂飆 百工百業面臨資安等考驗
-
-*2026-12-14 21:02｜更新：2026-12-14 21:08｜林意慈*
-
-今（2026）年是人工智慧AI大爆發的一年，而當AI愈來愈無所不能，也考驗人類能否守住主導權。
-
-2026年AI產業最受矚目的風暴，莫過於輝達執行長黃仁勳的去留。他先前因婚外情請辭，11月在美國總統川普力挺下回歸，12月3日卻得赴國會，面對兩黨議員輪番質詢。
-
-輝達執行長黃仁勳說：「我在私生活上犯了嚴重錯誤，我對妻子不忠，我的行為傷害了她、孩子和家人，希望他們的傷痛能平復。」
-
-美國媒體報導黃仁勳的婚外情對象，疑似與中國情報單位有關，但官方沒有公開證實。黃仁勳否認知情洩密和違反出口管制，但坦言高階晶片可能透過某些管道非法轉運到中國。
-
-而在同時，全球資料中心加緊擴建，耗水耗電也成了環境負擔。儘管如此，資本市場依然火熱，開發Claude的Anthropic11月上市，估值逼近新台幣50兆元，創下華爾街最大IPO紀錄。這一年，AI也走出螢幕，從倉儲物流、自動駕駛到求職面試，接手的工作愈來愈多。
-
-華德士全球創新暨AI總監沃許指出，「我們嘗試用AI提升招募人員的工作效率，讓他們能專注在重要的人際互動，像是和求職者見面，跟用人主管交談。」
-
-甚至有企業嘗試讓AI當家，瑞典斯德哥爾摩一家咖啡館交給AI管理，沒想到剛上任就訂了數千件用不著的物資；AI還跨足音樂圈，一鍵寫歌掀起著作權爭議。
-
-美國音樂人說：「Suno會創作音樂又怎樣，我做音樂的理由不同，那對我來說是一種療癒，我藉此宣洩煩惱、痛苦、恐懼，也抒發喜悅。」
-
-爭議之外，AI也能成為音樂人的創作助力，只要對著手機哼唱旋律，就能交給AI編曲，讓腦海裡的音符化為樂章。
-
-英國創作歌手表示，「我剛唱了大約45秒，是我正在創作的一首歌，把檔案上傳到應用程式，再輸入幾個提示詞，說明想要的曲風，按下生成鍵，就會像這樣。」
-
-AI編曲，再由樂手演奏錄音，人機合作完成新專輯中的一首歌。走過2026年，AI持續突破，未來的關鍵不僅在於技術能走多遠，更在於人類如何駕馭它。
-
-
----
-### 中國甘肅規模5.8強震 已知61死、逾百人傷
-
-*2026-12-14 20:00｜更新：2026-12-14 20:02｜沈祿珮*
-
-中國甘肅省今（14）日清晨，發生規模5.8的強震，震源深度10公里，災情波及鄰近的寧夏，至少造成61人死亡、121人受傷。目前已知有超過6000棟房屋倒塌或受損，由於災區持續降雪，不只增加搜救難度，在寒冷天氣裡，如何妥善安置災民，也是一大考驗，我陸委會則代表政府，向中方表達慰問和關懷，也提醒在當地的國人留意自身安全。
-
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304874/conversions/eDwq8ydgy1hLfqyPBhhrYfYa28H79elmOvjLx04A-cover_lg.webp?w=800&ssl=1&quality=75"></div>
-
-天還沒亮，監視器拍下地震發生瞬間，屋內燈具劇烈搖晃。天亮後，村落裡多棟民宅倒塌，水泥路面也裂開一道長縫。這起規模5.8的極淺層地震發生在14日清晨5時13分，震央位於中國甘肅省 白銀市會寧縣，震源深度10公里。除了甘肅蘭州和定西等地，鄰近的寧夏、青海和陝西都能感受到明顯搖晃。
-
-頂著大雪，救難人員合力用擔架抬出受困民眾，趕緊替他蓋上厚棉被保暖。其他獲救居民也陸續被送往避難所安置。
-
-除了搶救居民，救難人員也從瓦礫堆中抱出受困小羊。甘肅省應急管理廳初步統計，境內共有6380間房屋倒塌或受損，光是災情嚴重的柳家岔村，就有28名受困村民獲救。距離震央約37公里的寧夏西吉縣也傳出民宅倒塌。
-
-至於交通方面，震央所在地老君坡鎮有5條道路因地震受損，14日上午已全數搶通。不過當地持續降雪，氣溫介於攝氏零下7度到零下2度之間，增加搜救難度。
-
-央視記者報導，「道路是比較濕滑，而且有不少的薄冰和積雪，同時降雪也會覆蓋地面，讓現場情況判斷變得更加困難。」
-
-為了加快救援進度，中國當局出動超過1500名消防救難人員和35隻搜救犬，截至14日下午，累計救出73人、疏散363人。老君坡鎮已設置13處臨時避難所，並計畫在5個村莊搭設500頂帳棚。由於會寧縣16日最低溫預計下探攝氏零下15度，災民安置及禦寒成了當務之急。
-
-正在美國出席G20峰會的中國國家主席習近平也跨海下達指示，要求全力搜救、救治傷患，密切關注地震動態及天氣變化，防範二次災害。

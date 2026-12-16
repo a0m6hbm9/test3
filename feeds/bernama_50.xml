@@ -1,8 +1,8 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://bernama.com/man/</id>
-  <title><![CDATA[馬新社中文網 BERNAMA（馬來西亞國家新聞社）]]></title>
-  <updated>2026-12-16T16:59:00+00:00</updated>
+  <title>馬新社中文網 BERNAMA（馬來西亞國家新聞社）</title>
+  <updated>2026-12-16T18:53:00+00:00</updated>
   <author>
     <name>馬新社中文網 BERNAMA（馬來西亞國家新聞社）</name>
   </author>
@@ -11,13 +11,62 @@
   <icon>https://external-content.duckduckgo.com/ip3/bernama.com.ico</icon>
   <subtitle>馬新社中文網 BERNAMA（馬來西亞國家新聞社） 自動轉載 ─ 授權：版權屬馬來西亞國家新聞社（BERNAMA）所有</subtitle>
   <entry>
+    <id>https://bernama.com/man/news.php?id=2648878</id>
+    <title>民调：安华支持率上升至56%·57%受访者满意联邦政府表现</title>
+    <updated>2026-12-16T18:44:00+00:00</updated>
+    <author>
+      <name>BERNAMA</name>
+    </author>
+    <content type="html"><![CDATA[<p>民调：安华支持率上升至56%·57%受访者
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F6f5141c879dce40fad8424baf571e6096b226b78d3a3d&q=75"/>
+</p>
+<p>（吉隆坡16日马新社讯）默迪卡民调中心的调查显示，首相拿督斯里安华的支持率从8月的50%上升至2026年12月的56%，反映公众对其领导的评价有所改善。
+</p>
+<p>这份民调发现，安华尤其获得首次及第二次投票的选民大力支持，其中约三分二对其领导持正面评价。
+</p>
+<p>其支持率也高于此次民调评估的另4名政治领袖，即土著团结党主席丹斯里慕尤丁（34%）、同心党领袖拿督斯里拉菲兹（32%）、伊斯兰党主席丹斯里哈迪阿旺（25%），以及副首相拿督斯里阿末扎希博士（22%）。
+</p>
+<p>默迪卡民调中心今日发文告说：“尽管国际局势持续不明朗及面对经济挑战，48%的大马选民仍相信国家正朝正确的方向前进。”
+</p>
+<p>在经济方面，民调提到，生活成本上涨仍是受访者最常提及的关切事项，63%的受访者将其列为主要课题，低于约一年前的近70%。
+</p>
+<p>尽管如此，默迪卡民调中心指出，52%的受访者对政府管理经济的表现感到满意。
+</p>
+<p>它说，昌明惠泽RON95汽油补贴计划（BUDI95）及2027年财政预算案等措施，可能有助于改善公众对政府及国家领袖的看法。
+</p>
+<p>“公众对2027年财政预算案的满意度高达59%，另有57%的受访者认同，这份财案反映希盟领导的政府了解人民所面对的问题。
+</p>
+<p>“另一个关键因素是BUDI95目标式补贴发挥显著的正面作用，缓解燃油成本上涨对大马老百姓的冲击。”
+</p>
+<p>民调也发现，62%的选民对政府致力吸引外国直接投资可能带来的外溢效应，持正面看法。
+</p>
+<p>默迪卡民调中心说，整体而言，57%的受访者满意联邦政府的表现。
+</p>
+<p>在受评估的各个领域中，55%的受访者满意政府在提升效率及改善族群关系方面的努力，另有54%满意政府为面对财务困难者提供的援助。
+</p>
+<p>此次民调于11月13日至12月5日通过固线电话及手机访问1213名选民，受访者的组成反映全国选民结构。
+</p>
+<p>在受访者当中，51%为马来人、27%华人、8%印裔，以及来自沙巴和砂拉越的穆斯林土著及非穆斯林土著，各占7%。
+</p>
+<p>这项民调根据年龄层、族群、性别及州选区，采用分层随机抽样方式进行，经费由默迪卡民调中心通过内部筹措。
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ff0b5f869ea1161785a82114b9af2165c6b225d7c12bd9-medium&q=75"/>
+</p>]]></content>
+    <link href="https://bernama.com/man/news.php?id=2648878"/>
+    <summary>民调：安华支持率上升至56%·57%受访者</summary>
+    <category term="民调：安华支持率上升至56%·57%受访者满意联邦政府表现"/>
+    <category term="news malaysia"/>
+    <published>2026-12-16T18:44:00+00:00</published>
+  </entry>
+  <entry>
     <id>https://bernama.com/man/news.php?id=2648745</id>
-    <title><![CDATA[圣诞节农历新年过路费减半·南达：两佳节各享两天优惠]]></title>
+    <title>圣诞节农历新年过路费减半·南达：两佳节各享两天优惠</title>
     <updated>2026-12-16T15:12:00+00:00</updated>
     <author>
       <name>BERNAMA</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F700d45801e533a8a46415ff5f2c988295edc8f42efe60&amp;q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F700d45801e533a8a46415ff5f2c988295edc8f42efe60&q=75"/>
 </p>
 <p>（吉隆坡16日马新社讯）配合下周的圣诞节及2027年农历新年，昌明政府同意继续提供50%过路费折扣优惠。
 </p>
@@ -42,19 +91,19 @@
 <p>他希望这项举措能鼓励人民善用学校假期及年终假期，与家人一同度假，进而促进多元种族社会的团结、凝聚力及和谐。
 </p>]]></content>
     <link href="https://bernama.com/man/news.php?id=2648745"/>
-    <summary><![CDATA[圣诞节农历新年过路费减半·南达：两]]></summary>
+    <summary>圣诞节农历新年过路费减半·南达：两</summary>
     <category term="圣诞节农历新年过路费减半·南达：两佳节各享两天优惠"/>
     <category term="news malaysia"/>
     <published>2026-12-16T15:12:00+00:00</published>
   </entry>
   <entry>
     <id>https://bernama.com/man/news.php?id=2648714</id>
-    <title><![CDATA[防范利用电子烟吸食违禁物质·卫生部明年元旦禁售瓶装烟油]]></title>
+    <title>防范利用电子烟吸食违禁物质·卫生部明年元旦禁售瓶装烟油</title>
     <updated>2026-12-16T14:29:00+00:00</updated>
     <author>
       <name>BERNAMA</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F2b3bb33bc1e14b66df279fe1ef09f29a624bbad967579&amp;q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F2b3bb33bc1e14b66df279fe1ef09f29a624bbad967579&q=75"/>
 </p>
 <p>（布城16日马新社讯）卫生部将从2027年1月1日起，禁止售卖瓶装电子烟油。
 </p>
@@ -85,54 +134,19 @@
 <p>该部指出，该部将继续加强852号法令的执法力度及跨机构合作，以确保有效管制吸烟产品，保障公共卫生、防止尼古丁成瘾及遏制电子烟装置遭滥用。
 </p>]]></content>
     <link href="https://bernama.com/man/news.php?id=2648714"/>
-    <summary><![CDATA[防范利用电子烟吸食违禁物质·卫生部]]></summary>
+    <summary>防范利用电子烟吸食违禁物质·卫生部</summary>
     <category term="防范利用电子烟吸食违禁物质·卫生部明年元旦禁售瓶装烟油"/>
     <category term="news malaysia"/>
     <published>2026-12-16T14:29:00+00:00</published>
   </entry>
   <entry>
-    <id>https://bernama.com/man/news.php?id=2648712</id>
-    <title><![CDATA[130万人未动用一次性SARA · 财政部提醒余额不能带至明年]]></title>
-    <updated>2026-12-16T14:16:00+00:00</updated>
-    <author>
-      <name>BERNAMA</name>
-    </author>
-    <content type="html"><![CDATA[<p>130万人未动用一次性SARA · 财政部提醒
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F9b20d0b46b4a5ac0570d91061d90ff7f69841ce5b8957&amp;q=75"/>
-</p>
-<p>（吉隆坡16日马新社讯）截至12月15日，94%受惠者已动用一次性100令吉慈悯基本援助金（SARA），余下6%或130万名受惠者则尚未使用该援金。
-</p>
-<p>财政部副部长刘镇东说，每月发放的SARA和一次性SARA余额不能被带到明年，必须在本月31日之前用完。
-</p>
-<p>他说：“财政部呼吁所有受惠者检查本身的SARA余额，并确保在12月31日之前用完。”
-</p>
-<p>他今天在国会上议院问答环节，针对雷里上议员询问关于在全国216个联邦农业销售局（FAMA）旗下农业市集（pasar tani）及传统市集（pasar tamu）使用SARA的方式，以惠及小贩及小商家，如此回答。
-</p>
-<p>刘镇东说，政府同意从2027年开始起扩大SARA的使用范围，受惠者可在全国216个FAMA旗下农业市集及传统市集购买生鲜食品，以满足每户家庭的日常基本需求。
-</p>
-<p>他指出，该举措的机制和执行方式维持不变，继续使用大马卡（MyKad）无现金支付系统。
-</p>
-<p>他提到，在初始阶段，受惠者可在砂拉越12个农业市集或传统市集，使用SARA购买生鲜食品。
-</p>
-<p>“当局将在近日内与州政府交流，以陆续增加农业市集或传统市集，方便SARA受惠者使用援金。”
-</p>
-<p>年满18岁及以上的大马公民，通过大马卡获得一次性100令吉SARA，并用大马卡在全国指定的超市及杂货店，购买获批准产品组别的基本必需品。
-</p>]]></content>
-    <link href="https://bernama.com/man/news.php?id=2648712"/>
-    <summary><![CDATA[130万人未动用一次性SARA · 财政部提醒]]></summary>
-    <category term="130万人未动用一次性SARA · 财政部提醒余额不能带至明年"/>
-    <category term="news malaysia"/>
-    <published>2026-12-16T14:16:00+00:00</published>
-  </entry>
-  <entry>
     <id>https://bernama.com/man/news.php?id=2648645</id>
-    <title><![CDATA[阿鲁拉祖任马新社总执行长·哈丽娜明年元旦接任总编辑]]></title>
+    <title>阿鲁拉祖任马新社总执行长·哈丽娜明年元旦接任总编辑</title>
     <updated>2026-12-16T11:10:00+00:00</updated>
     <author>
       <name>BERNAMA</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F377c3474e7c61507af8e3739f346ca926b21ff5a3d714&amp;q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F377c3474e7c61507af8e3739f346ca926b21ff5a3d714&q=75"/>
 </p>
 <p>（吉隆坡16日马新社讯）马新社总编辑拿督阿鲁拉祖受委为新任总执行长，即日起生效。
 </p>
@@ -173,19 +187,62 @@
 <p>诺韩琪拉现为电视组主任，曾在视听组（现为马新社电视）、财经新闻组及全国新闻组服务。
 </p>]]></content>
     <link href="https://bernama.com/man/news.php?id=2648645"/>
-    <summary><![CDATA[阿鲁拉祖任马新社总执行长·哈丽娜明]]></summary>
+    <summary>阿鲁拉祖任马新社总执行长·哈丽娜明</summary>
     <category term="阿鲁拉祖任马新社总执行长·哈丽娜明年元旦接任总编辑"/>
     <category term="news malaysia"/>
     <published>2026-12-16T11:10:00+00:00</published>
   </entry>
   <entry>
+    <id>https://bernama.com/man/news.php?id=2648844</id>
+    <title>空军基地运毒案：大卫乌丁已移交大马警方</title>
+    <updated>2026-12-16T17:44:00+00:00</updated>
+    <author>
+      <name>BERNAMA</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ff0b5f869ea1161785a82114b9af2165c6b225d7c12bd9&q=75"/>
+</p>
+<p>（雅加达16日马新社讯）印尼警方今天把涉嫌利用军事设施运毒，并于日前在北加里曼丹省打拉根落网的不法集团主谋大卫乌丁移交给大马皇家警察。
+</p>
+<p>移交程序于当地时间下午约2时30分（大马时间下午3时10分）在印尼国家警察总部进行，大卫乌丁预计今天通过乘搭飞机被押返大马，大马警方将在大马时间晚上10时30分在吉隆坡国际机场（KLIA）召开记者会。
+</p>
+<p>印尼国家警察总长苏尤迪将军说，47岁的大卫乌丁相信是涉嫌利用大马皇家空军资产运毒的不法集团重要人物，在两国警方共享情报之下，大卫乌丁于本月9日落网。
+</p>
+<p>他说：“此案证明毒品是两国必须联手应对的共同挑战。”
+</p>
+<p>他配合移交程序，与武吉阿曼全国警察毒品罪案调查局总监拿督胡申召开联合记者会时这么说。
+</p>
+<p>苏尤迪指出，大卫乌丁在11月19日从沙巴斗湖通过海路，经由士巴迪岛（Pulau Sebatik）入境印尼后匿藏在打拉根，接着在印尼中央及北加里曼丹省警方肃毒组展开的行动中被捕。
+</p>
+<p>他说，印尼和大马在遏制运毒活动面对挑战，来自金三角地区的毒品持续流入两国及其他东南亚国家。
+</p>
+<p>他也提到加强双边合作的3大个关键领域，分别是更频密及协调地共享情报、追踪毒品犯罪活动所得的资金流向及资产，以及加强执法者的能力。
+</p>
+<p>另一方面，胡申说，随着大卫乌丁落网，这有助执法当局追踪及逮捕更多在大马运作，并在国际包括加里曼丹拥有网络的毒品走私集团成员。
+</p>
+<p>他指出，大卫乌丁成功被捕一事，也印证两国警方长期以来建立的密切合作关系，从而令可在短时间内采取行动。
+</p>
+<p>“我相信通过更密切的合作，我们将能侦破更多案件，查出更多涉案者，直至我们能在东盟建立一个无毒品区。”
+</p>
+<p>他也代表大马警方和人民，感谢印尼警方在逮捕这名通缉犯所给予的配合。
+</p>
+<p>截至目前，共有29人已被捕，包括9名空军军人、2名监狱人员及1名关税局官员。
+</p>
+<p>执法当局在此案起获的毒品估计重达1136公斤，价值5688万令吉，而被扣押的资产价值77万8700令吉。
+</p>]]></content>
+    <link href="https://bernama.com/man/news.php?id=2648844"/>
+    <summary>空军基地运毒案：大卫乌丁已移交大</summary>
+    <category term="空军基地运毒案：大卫乌丁已移交大马警方"/>
+    <category term="news malaysia"/>
+    <published>2026-12-16T17:44:00+00:00</published>
+  </entry>
+  <entry>
     <id>https://bernama.com/man/news.php?id=2648774</id>
-    <title><![CDATA[东铁拟经兰斗班让延伸至泰边境·法米：州政府须建车站周边设施]]></title>
+    <title>东铁拟经兰斗班让延伸至泰边境·法米：州政府须建车站周边设施</title>
     <updated>2026-12-16T15:55:00+00:00</updated>
     <author>
       <name>BERNAMA</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fe1d6e31f668101185565fd4d4cadabdf6b2243e457531&amp;q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fe1d6e31f668101185565fd4d4cadabdf6b2243e457531&q=75"/>
 </p>
 <p>（布城16日马新社讯）政府正拟定计划，以将东海岸铁路（ECRL）延伸至兰斗班让，再通往泰国边境，马泰两国也已原则上同意数项事宜。
 </p>
@@ -218,19 +275,19 @@
 <p>政府在10月30日与中国进出口银行（CEXIM）签署重组贷款协议，把50亿令吉融资用于推行NPWSS，以满足北霹雳及槟城居民的用水需求，同时支持农业和工业发展。
 </p>]]></content>
     <link href="https://bernama.com/man/news.php?id=2648774"/>
-    <summary><![CDATA[东铁拟经兰斗班让延伸至泰边境·法米]]></summary>
+    <summary>东铁拟经兰斗班让延伸至泰边境·法米</summary>
     <category term="东铁拟经兰斗班让延伸至泰边境·法米：州政府须建车站周边设施"/>
     <category term="news malaysia"/>
     <published>2026-12-16T15:55:00+00:00</published>
   </entry>
   <entry>
     <id>https://bernama.com/man/news.php?id=2648734</id>
-    <title><![CDATA[公立大专无线网络计划近尾声·张念群：预计本月底全面完工]]></title>
+    <title>公立大专无线网络计划近尾声·张念群：预计本月底全面完工</title>
     <updated>2026-12-16T14:51:00+00:00</updated>
     <author>
       <name>BERNAMA</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F4bb58c7e001ff8a6b5d6a3fc5c7709446b2234cc0b521&amp;q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F4bb58c7e001ff8a6b5d6a3fc5c7709446b2234cc0b521&q=75"/>
 </p>
 <p>（万宜16日马新社讯）截至12月14日，全国落实普及服务（USP）公立大专无线网络（WiFi）计划的538个地点中，已有518个完成安装，超过94%。
 </p>
@@ -271,21 +328,56 @@
 <p>“从1991年的见习记者，到后来的总编辑，如今掌舵马新社。这35年的历程见证了拿督对国家新闻事业的奉献。祝拿督顺利履行新的委托！”
 </p>]]></content>
     <link href="https://bernama.com/man/news.php?id=2648734"/>
-    <summary><![CDATA[公立大专无线网络计划近尾声·张念群]]></summary>
+    <summary>公立大专无线网络计划近尾声·张念群</summary>
     <category term="公立大专无线网络计划近尾声·张念群：预计本月底全面完工"/>
     <category term="news malaysia"/>
     <published>2026-12-16T14:51:00+00:00</published>
   </entry>
   <entry>
+    <id>https://bernama.com/man/news.php?id=2648712</id>
+    <title>130万人未动用一次性SARA · 财政部提醒余额不能带至明年</title>
+    <updated>2026-12-16T18:35:00+00:00</updated>
+    <author>
+      <name>BERNAMA</name>
+    </author>
+    <content type="html"><![CDATA[<p>130万人未动用一次性SARA · 财政部提醒
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F9b20d0b46b4a5ac0570d91061d90ff7f69841ce5b8957&q=75"/>
+</p>
+<p>（吉隆坡16日马新社讯）截至12月15日，94%受惠者已动用一次性100令吉慈悯基本援助金（SARA），余下6%或130万名受惠者则尚未使用该援金。
+</p>
+<p>财政部副部长刘镇东说，每月发放的SARA和一次性SARA余额不能被带到明年，必须在本月31日之前用完。
+</p>
+<p>他说：“财政部呼吁所有受惠者检查本身的SARA余额，并确保在12月31日之前用完。”
+</p>
+<p>他今天在国会上议院问答环节，针对雷里上议员询问关于在全国216个联邦农业销售局（FAMA）旗下农业市集（pasar tani）及传统市集（pasar tamu）使用SARA的方式，以惠及小贩及小商家，如此回答。
+</p>
+<p>刘镇东说，政府同意从2027年开始起扩大SARA的使用范围，受惠者可在全国216个FAMA旗下农业市集及传统市集购买生鲜食品，以满足每户家庭的日常基本需求。
+</p>
+<p>他指出，该举措的机制和执行方式维持不变，继续使用大马卡（MyKad）无现金支付系统。
+</p>
+<p>他提到，在初始阶段，受惠者可在砂拉越12个农业市集或传统市集，使用SARA购买生鲜食品。
+</p>
+<p>“当局将在近日内与州政府交流，以陆续增加农业市集或传统市集，方便SARA受惠者使用援金。”
+</p>
+<p>年满18岁及以上的大马公民，通过大马卡获得一次性100令吉SARA，并用大马卡在全国指定的超市及杂货店，购买获批准产品组别的基本必需品。
+</p>]]></content>
+    <link href="https://bernama.com/man/news.php?id=2648712"/>
+    <summary>130万人未动用一次性SARA · 财政部提醒</summary>
+    <category term="130万人未动用一次性SARA · 财政部提醒余额不能带至明年"/>
+    <category term="news malaysia"/>
+    <published>2026-12-16T18:35:00+00:00</published>
+  </entry>
+  <entry>
     <id>https://bernama.com/man/news.php?id=2648674</id>
-    <title><![CDATA[内政部：NSRC归还1502万予网诈受害者]]></title>
+    <title>内政部：NSRC归还1502万予网诈受害者</title>
     <updated>2026-12-16T12:17:00+00:00</updated>
     <author>
       <name>BERNAMA</name>
     </author>
     <content type="html"><![CDATA[<p>内政部：NSRC归还1502万予网诈受害者
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F4aefce4c89a28bdf42cb4d85fb269d3b6316fbc5223de&amp;q=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F4aefce4c89a28bdf42cb4d85fb269d3b6316fbc5223de&q=75"/>
 </p>
 <p>（吉隆坡16日马新社讯）在2022年至今年11月期间，国家诈骗应对中心（NSRC）成功把1502万令吉归还给网络诈骗受害者。
 </p>
@@ -306,21 +398,21 @@
 <p>NSRC成立于2022年10月，负责对网络金融诈骗协调迅速行动，包括追踪及拦截受害者的资金流向，民众可通过24小时运作的997热线联络该中心。
 </p>]]></content>
     <link href="https://bernama.com/man/news.php?id=2648674"/>
-    <summary><![CDATA[内政部：NSRC归还1502万予网诈受害者]]></summary>
+    <summary>内政部：NSRC归还1502万予网诈受害者</summary>
     <category term="内政部：NSRC归还1502万予网诈受害者"/>
     <category term="news malaysia"/>
     <published>2026-12-16T12:17:00+00:00</published>
   </entry>
   <entry>
     <id>https://bernama.com/man/news.php?id=2648666</id>
-    <title><![CDATA[阿鲁拉祖接任马新社总执行长·法米冀兼顾永续经营与公信力]]></title>
+    <title>阿鲁拉祖接任马新社总执行长·法米冀兼顾永续经营与公信力</title>
     <updated>2026-12-16T15:56:00+00:00</updated>
     <author>
       <name>BERNAMA</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fbc523815d26beab38cd1c625e6c278506b220e2a4a04f&amp;q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fbc523815d26beab38cd1c625e6c278506b220e2a4a04f&q=75"/>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F58445b1ef179d1d34d961d2557150e486b220fe0eed0a&amp;q=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F58445b1ef179d1d34d961d2557150e486b220fe0eed0a&q=75"/>
 </p>
 <p>（吉隆坡16日马新社讯）明年被视为媒体业充满挑战的一年，通讯部长拿督斯里法米期望，拿督阿鲁拉祖出任马新社新任总执行长，能推动该社永续经营及巩固公信力。
 </p>
@@ -371,81 +463,58 @@
 <p>努鲁阿菲达是已故资深记者AR卡马鲁丁的女儿，她于2023年10月缔造历史，成为马新社首名女总编辑，并从2024年2月起担任总执行长。
 </p>]]></content>
     <link href="https://bernama.com/man/news.php?id=2648666"/>
-    <summary><![CDATA[阿鲁拉祖接任马新社总执行长·法米冀]]></summary>
+    <summary>阿鲁拉祖接任马新社总执行长·法米冀</summary>
     <category term="阿鲁拉祖接任马新社总执行长·法米冀兼顾永续经营与公信力"/>
     <category term="news malaysia"/>
     <published>2026-12-16T15:56:00+00:00</published>
   </entry>
   <entry>
-    <id>https://bernama.com/man/news.php?id=2648367</id>
-    <title><![CDATA[涉嫌呈虚假文件申领婚礼款项·雪州王室前秘书3勋衔被褫夺]]></title>
-    <updated>2026-12-16T09:11:58.485850+00:00</updated>
+    <id>https://bernama.com/man/news.php?id=2648869</id>
+    <title>黄金投资案：警接113宗投报 · 捕3名代理助查</title>
+    <updated>2026-12-16T18:35:00+00:00</updated>
     <author>
       <name>BERNAMA</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F7b9b23fef36c8638ee49e76fb65d965c66f524f439b87&amp;q=75"/>
+    <content type="html"><![CDATA[<p>黄金投资案：警接113宗投报 · 捕3名代
 </p>
-<p>（莎阿南15日马新社讯）雪兰莪苏丹沙拉弗丁殿下御准褫夺雪州王室理事会前秘书哈娜菲莎所获颁的3项勋衔，这项决定自12月3日起生效。
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ffbf4599bba6340f4055d37308f47293f6b22695a0f454&q=75"/>
 </p>
-<p>雪州政府秘书拿督阿末法兹里指出，被褫夺的勋衔包括附带拿汀巴杜卡头衔的雪州苏丹沙拉弗丁拿督勋章（D.S.I.S.）、雪州王冠效忠勋章（S.M.S.），以及雪州苏丹沙拉弗丁成员勋章（A.I.S.）。
+<p>（吉隆坡16日马新社讯）截至今天，警方一共接获113宗有关斯里士曼丹（Sri Semantan）金店黄金投资计划的投报，损失总额达193万6097令吉99仙。
 </p>
-<p>他说，此举是根据雪州苏丹的谕令，并与雪州王室理事会协商后作出的。
+<p>武吉阿曼商业罪案调查局总监拿督鲁斯迪说，警方援引刑事法典第420条文（欺诈）及第406条文（失信），开启23份调查档案。
 </p>
-<p>“褫夺这些勋章，符合殿下在1959年雪兰莪州宪法第38及39条文，以及相关勋章章程和雪州惯例所享有的绝对权力。”
+<p>他今天发文告说，该局也逮捕3名充当代理的人士，以协助调查此案。
 </p>
-<p>阿末法兹里也是雪州勋衔注册官，他今日在文告中这么说。
+<p>他说：“该计划的运作方式涉及提供各种黄金储存、投资及买卖配套。
 </p>
-<p>根据报道，哈娜菲莎今日在地庭被控使用一份载有虚假重要资料的付款申索备忘录，意图欺骗其上级王室事务总管。
+<p>“当中包括客户获献议在6个月内每月领取回酬，并获承诺归还原有黄金或交予客户同等重量的新黄金，胥视所选择的配套。
 </p>
-<p>该备忘录涉及2025年9月26日雪州王储皇室婚礼用品的印刷、订购及供应事宜，被告当时担任雪州王室理事会秘书，职级为S9级。
+<p>“其他配套也包括以数码方式购买及储存黄金（e-gold），以及向客户献议出售黄金后可每月领取溢价（特别回购）。”
 </p>
-<p>她抵触2009年反贪污委员会法令第18条文，并可在相同法令第24（2）条文下被判刑。一旦罪成，可被判监禁不超过20年，以及罚款不少于贿金的5倍，或1万令吉，视何者为高。
+<p>鲁斯迪说，警方仍在进行深入调查，包括向证人录取口供，以及研究相关文件和交易记录。
+</p>
+<p>他指出，警方致力以独立、透明及专业的方式，依法展开每一项调查工作。
+</p>
+<p>“任何怀疑本身已受骗的人士，也受促报案以协助调查。”
+</p>
+<p>根据媒体上周四的报道，警方在对有关黄金投资计划展开调查后，已逮捕12人及冻结总额超过318万令吉的34个银行户头。
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ff0b5f869ea1161785a82114b9af2165c6b225d7c12bd9-medium&q=75"/>
 </p>]]></content>
-    <link href="https://bernama.com/man/news.php?id=2648367"/>
-    <summary><![CDATA[涉嫌呈虚假文件申领婚礼款项·雪州王]]></summary>
-    <category term="涉嫌呈虚假文件申领婚礼款项·雪州王室前秘书3勋衔被褫夺"/>
+    <link href="https://bernama.com/man/news.php?id=2648869"/>
+    <summary>黄金投资案：警接113宗投报 · 捕3名代</summary>
+    <category term="黄金投资案：警接113宗投报 · 捕3名代理助查"/>
     <category term="news malaysia"/>
-    <published>2026-12-15T17:03:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://bernama.com/man/news.php?id=2648357</id>
-    <title><![CDATA[拉希迪月底辞槟行政议员职]]></title>
-    <updated>2026-12-16T09:11:58.485850+00:00</updated>
-    <author>
-      <name>BERNAMA</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc8160cf74c453d954f4f1b98d5ad7d5f6b20fe86c626d&amp;q=75"/>
-</p>
-<p>（乔治市15日马新社讯）槟州行政议员拿督拉希迪将于本月31日辞职，以示尊重党领导层的决定。
-</p>
-<p>掌管乡区发展、农业科技与粮食安全及企业发展事务的拉希迪接受马新社访问时证实此事，并表示辞职前仍有数项事务需要处理，包括与首席部长曹观友及巫统主席拿督斯里阿末扎希博士会面。
-</p>
-<p>“若真主应允，我将在12月31日辞职，我会利用剩余时间为人民服务。”
-</p>
-<p>拉希迪也是双溪亚齐州议员兼巫统高渊区部主席。他说，双溪亚齐居民无需担忧，因为即使不再担任行政议员，他帮助当地人民的承诺不变。
-</p>
-<p>上周五，槟州巫统联委会主席拿督慕沙指示拉希迪立即辞去行政议员职务。
-</p>
-<p>这是基于兼任槟州希盟主席的曹观友此前宣布，仅保留巫统在州政府内的唯一行政议员职位至来届州选，以确保州政府行政稳定。
-</p>
-<p>曹观友说，巫统代表担任的其他职位，包括市议员、州选区协调官及官联公司职位，将在12月31日任期届满后不再续任。
-</p>
-<p>在2023年槟州选举中，希盟与国阵竞逐40个州议席并赢得29席，随后组成团结政府。
-</p>]]></content>
-    <link href="https://bernama.com/man/news.php?id=2648357"/>
-    <summary><![CDATA[拉希迪月底辞槟行政议员职]]></summary>
-    <category term="拉希迪月底辞槟行政议员职"/>
-    <category term="news malaysia"/>
-    <published>2026-12-15T16:48:00+00:00</published>
+    <published>2026-12-16T18:35:00+00:00</published>
   </entry>
   <entry>
     <id>https://bernama.com/man/news.php?id=2648804</id>
-    <title><![CDATA[社媒平台明年推年龄验证·通讯委会将展开合规审计]]></title>
+    <title>社媒平台明年推年龄验证·通讯委会将展开合规审计</title>
     <updated>2026-12-16T16:59:00+00:00</updated>
     <author>
       <name>BERNAMA</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/5d1a0de0c479e546a5c83cce87786dc667725fc8be98d?w=800&amp;ssl=1&amp;quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5d1a0de0c479e546a5c83cce87786dc667725fc8be98d&q=75"/>
 </p>
 <p>（布城16日马新社讯）通讯及多媒体委员会将针对定于明年1月1日开始起落实的未满16岁用户年龄验证机制，对社交媒体平台进行合规审计。
 </p>
@@ -474,19 +543,19 @@
 <p>她也说，有多个事项须获研究，包括随着时代变迁而被视为过时的法令，是否仍然适用。
 </p>]]></content>
     <link href="https://bernama.com/man/news.php?id=2648804"/>
-    <summary><![CDATA[社媒平台明年推年龄验证·通讯委会将]]></summary>
+    <summary>社媒平台明年推年龄验证·通讯委会将</summary>
     <category term="社媒平台明年推年龄验证·通讯委会将展开合规审计"/>
     <category term="news malaysia"/>
     <published>2026-12-16T16:59:00+00:00</published>
   </entry>
   <entry>
     <id>https://bernama.com/man/news.php?id=2648747</id>
-    <title><![CDATA[空军基地运毒案：警方援引有组织犯罪条文查主谋]]></title>
+    <title>空军基地运毒案：警方援引有组织犯罪条文查主谋</title>
     <updated>2026-12-16T15:18:00+00:00</updated>
     <author>
       <name>BERNAMA</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/60211d19cc1622de4f1dd726ff574f956b223b7914ff7?w=800&amp;ssl=1&amp;quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F60211d19cc1622de4f1dd726ff574f956b223b7914ff7&q=75"/>
 </p>
 <p>（吉隆坡16日马新社讯）警方将援引刑事法典第130V条文（有组织犯罪），对涉嫌利用大马皇家空军设施运毒的不法集团主谋大卫乌丁展开调查。
 </p>
@@ -507,56 +576,66 @@
 <p>执法当局在此案起获的毒品估计重达1136公斤，价值5688万令吉，而被扣押的资产价值77万8700令吉。
 </p>]]></content>
     <link href="https://bernama.com/man/news.php?id=2648747"/>
-    <summary><![CDATA[空军基地运毒案：警方援引有组织犯]]></summary>
+    <summary>空军基地运毒案：警方援引有组织犯</summary>
     <category term="空军基地运毒案：警方援引有组织犯罪条文查主谋"/>
     <category term="news malaysia"/>
     <published>2026-12-16T15:18:00+00:00</published>
   </entry>
   <entry>
-    <id>https://bernama.com/man/news.php?id=2648733</id>
-    <title><![CDATA[【SPM泄题】警方已向40人录供·调查仍进行中]]></title>
-    <updated>2026-12-16T14:51:00+00:00</updated>
+    <id>https://bernama.com/man/news.php?id=2648887</id>
+    <title>7菲籍男子被控持械非法入境·待传通译员认罪与否明揭晓</title>
+    <updated>2026-12-16T18:53:00+00:00</updated>
     <author>
       <name>BERNAMA</name>
     </author>
-    <content type="html"><![CDATA[<p>【SPM泄题】警方已向40人录供·调查仍
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F2000c529cc57fbaa88d7762a474ca0746b226da51743a&q=75"/>
 </p>
-<p align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4dbb3c0080b42f34478ca413a18c74d36b2234ff9ce7e?w=800&amp;ssl=1&amp;quality=75"/>
+<p>（拿笃16日马新社讯）上周在丹绒巴都海岸落网的7名持械菲律宾籍男子，今日在地庭和推事庭面对各项控罪。
 </p>
-<p>（怡保16日马新社讯）警方已向40名证人录供，以协助调查2026年大马教育文凭（SPM）考试泄题事件。
+<p>7名年龄介于23至64岁的被告分别是阿尔西、拉曼迪巴汉、莫哈末西丁、阿瓦吉、胡欣阿拉瓦丁、阿诺东及弗雷迪阿拉瓦丁。
 </p>
-<p>霹雳州总警长拿督莫哈末阿尔威说，已录供的证人包括相信拥有案件相关资料的教师、家长及学生。
+<p>他们被控抵触3项法令，即1959/63年移民法令、军火法令（增刑）及1960年武器法令。
 </p>
-<p>他今天出席霹雳警察总部刑事罪案调查组证物销毁仪式后对媒体说，调查仍在进行中，警方正从各个角度全面审查此案，以鉴定事件如何发生。
+<p>控状指出，所有被告未持合法通行证入境大马，抵触移民法令第6（1）（c）条文，一旦罪成，可被判罚款最高1万令吉或监禁长达5年，或两者兼施，另加鞭笞至少6下。
 </p>
-<p>询及是否有家长针对此事件报案，莫哈末阿尔威说，警方至今未接获任何相关投报。
+<p>所有被告也在军火法令（增刑）第8条文下，面对5项非法拥有军火的控罪，一旦罪成，可被判监禁最高14年及鞭笞至少6下。
 </p>
-<p>他提到，是否重新使用与此案有关的试卷保管库，取决于教育部的指南及决定。
+<p>他们被控持有一把Colt M1911手枪、一支Colt AR-15 Model 613枪械、一支Bush Master XM15-E2S枪械、一支IWI Galil Ace 22N枪械，以及一把Turus 24/7 PRO手枪。
 </p>
-<p>“警方没查封该试卷保管库，也没管制其使用。至于后续行动则交由教育部根据指南做决定。”
+<p>阿尔西在相同法令及条文下，单独面对一项非法持有一把Glock 17手枪的控罪。
 </p>
-<p>早前，霹雳警方逮捕3名年龄介于47至59岁的男子，分别是一名教师及两名SPM考试场所监督员，以协助调查本届SPM考试6个科目8份试卷泄题案。
+<p>所有被告也在武器法令第8（a）条文下，面对5项拥有枪械的控罪，一旦罪成，可被判监禁最高7年或罚款至少1万令吉，或两者兼施。
 </p>
-<p>因受泄题事件影响，而需重考部分科目的考生，将在明年1月11日至18日期间重考。
+<p>他们被控在没有合法执照或准证的情况下，拥有28个枪械弹匣、6个手枪弹匣、97发9毫米子弹、25发ACP .45 Auto子弹及716发5.56毫米子弹。
 </p>
-<p>根据最新的重考时间表，数学（试卷2）在1月11日重考；科学（试卷1和试卷2）及物理（试卷1）则在1月12日。
+<p>所有被告被指于2026年12月8日晚上8时20分，在丹绒巴都海岸犯下上述罪行。
 </p>
-<p>至于历史（试卷1）和商业（试卷2）的重考日期为1月13日；生物（试卷1和试卷2）则是1月18日。
+<p>移民法令及军火法令（增刑）下的控状，在法官苏海拉面前宣读，武器法令下的控状则在推事诺阿斯拉夫面前宣读。
+</p>
+<p>所有控状以巴瑶语宣读，6名被告点头表示明白，不过，其中一名被告阿诺东告知苏海拉，他较习惯使用苏禄语。
+</p>
+<p>有鉴于此，法庭今日并未记录所有被告认罪与否，并将庭讯展延至明日，以便传召通译员，从而让被告表明是否认罪。
+</p>
+<p>本案主控官为沙巴州检控主任娜兹雅、副检察司沙里尔艾扎及莫哈末沙里尔，所有被告皆无律师代表。
+</p>
+<p>较早前，所有被告在抵达法庭范围及庭讯期间，均受到警方的严密控制。
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ff0b5f869ea1161785a82114b9af2165c6b225d7c12bd9-medium&q=75"/>
 </p>]]></content>
-    <link href="https://bernama.com/man/news.php?id=2648733"/>
-    <summary><![CDATA[【SPM泄题】警方已向40人录供·调查仍]]></summary>
-    <category term="【SPM泄题】警方已向40人录供·调查仍进行中"/>
+    <link href="https://bernama.com/man/news.php?id=2648887"/>
+    <summary>7菲籍男子被控持械非法入境·待传通</summary>
+    <category term="7菲籍男子被控持械非法入境·待传通译员认罪与否明揭晓"/>
     <category term="news malaysia"/>
-    <published>2026-12-16T14:51:00+00:00</published>
+    <published>2026-12-16T18:53:00+00:00</published>
   </entry>
   <entry>
     <id>https://bernama.com/man/news.php?id=2648068</id>
-    <title><![CDATA[印尼警方捣毁两大贩毒集团 · 大马男涉向东爪哇供应冰毒]]></title>
-    <updated>2026-12-16T09:11:58.485850+00:00</updated>
+    <title>印尼警方捣毁两大贩毒集团 · 大马男涉向东爪哇供应冰毒</title>
+    <updated>2026-12-16T11:02:38.974419+00:00</updated>
     <author>
       <name>BERNAMA</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F34f769992580158f3ad060b9673e83436b1fd9900384f&amp;q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F34f769992580158f3ad060b9673e83436b1fd9900384f&q=75"/>
 </p>
 <p>（雅加达14日马新社讯）印尼警方捣破两个大型毒品贩运集团，涉及的资金交易额高达4兆5200亿印尼盾（约10亿2000万令吉）。
 </p>
@@ -597,21 +676,21 @@
 <p>苏尤迪说，涉案警员已被安置在特别拘留所等待纪律程序；两个集团的嫌犯则根据印尼毒品法令，面对包括死刑或终身监禁在内的刑罚，另外也可能被控洗黑钱罪名。
 </p>]]></content>
     <link href="https://bernama.com/man/news.php?id=2648068"/>
-    <summary><![CDATA[印尼警方捣毁两大贩毒集团 · 大马男]]></summary>
+    <summary>印尼警方捣毁两大贩毒集团 · 大马男</summary>
     <category term="印尼警方捣毁两大贩毒集团 · 大马男涉向东爪哇供应冰毒"/>
     <category term="news malaysia"/>
     <published>2026-12-14T19:57:00+00:00</published>
   </entry>
   <entry>
     <id>https://bernama.com/man/news.php?id=2647927</id>
-    <title><![CDATA[加拿大前总理马丁逝世 · 安华缅怀挚友及其贡献]]></title>
-    <updated>2026-12-16T09:11:58.485850+00:00</updated>
+    <title>加拿大前总理马丁逝世 · 安华缅怀挚友及其贡献</title>
+    <updated>2026-12-16T11:02:38.974419+00:00</updated>
     <author>
       <name>BERNAMA</name>
     </author>
     <content type="html"><![CDATA[<p>加拿大前总理马丁逝世 · 安华缅怀挚友及其贡献
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F67f45e1e9f6221edabbf6fc49f62a5096b1fa794642b4&amp;q=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F67f45e1e9f6221edabbf6fc49f62a5096b1fa794642b4&q=75"/>
 </p>
 <p>（吉隆坡14日马新社讯）首相拿督斯里安华悼念享年88岁的加拿大前总理保罗马丁，缅怀这名坚守原则的政治家，以及在自己身陷囹圄期间一直给予支持的挚友。
 </p>
@@ -625,59 +704,28 @@
 </p>
 <p>RelatedNews Recommended
 </p>
-<p>社媒平台明年推年龄验证·通讯委会将展开合规审计
+<p>7菲籍男子被控持械非法入境·待传通译员认罪与否明揭晓
 </p>
-<p>东铁拟经兰斗班让延伸至泰边境·法米：州政府须建车站周边设施
+<p>民调：安华支持率上升至56%·57%受访者满意联邦政府表现
 </p>
-<p>第 21 届 PropertyGuru 亚洲不动产奖总决赛，树立了横跨 13 个多元且富有弹性的市场的卓越地产标准
+<p>黄金投资案：警接113宗投报 · 捕3名代理助查
 </p>]]></content>
     <link href="https://bernama.com/man/news.php?id=2647927"/>
-    <summary><![CDATA[加拿大前总理马丁逝世 · 安华缅怀挚]]></summary>
+    <summary>加拿大前总理马丁逝世 · 安华缅怀挚</summary>
     <category term="加拿大前总理马丁逝世 · 安华缅怀挚友及其贡献"/>
     <category term="news malaysia"/>
     <published>2026-12-14T16:23:00+00:00</published>
   </entry>
   <entry>
-    <id>https://bernama.com/man/news.php?id=2647857</id>
-    <title><![CDATA[用户反映Meta旗下平台故障·Whatsapp面子书IG受影响]]></title>
-    <updated>2026-12-16T09:11:58.485850+00:00</updated>
-    <author>
-      <name>BERNAMA</name>
-    </author>
-    <content type="html"><![CDATA[<p>用户反映Meta旗下平台故障·Whatsapp面子书IG受影响
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F4f12369e444e0c33b14c923623e28b315ea143b30066c&amp;q=75"/>
-</p>
-<p>（伊斯坦堡14日马新社讯）社交媒体巨擘Meta疑出现服务中断，部分用户反映难以登入各自的账号。
-</p>
-<p>据阿纳多卢通讯社报道，Meta旗下拥有多个全球最广泛使用的社媒和即时通讯平台，包括面子书、Instagram、Messenger和WhatsApp。
-</p>
-<p>尽管这次服务中断的规模和受影响的平台尚不明确，但实时监测网络服务故障的网站Downdetector已录得用户通报数量激增。
-</p>
-<p>RelatedNews Recommended
-</p>
-<p>社媒平台明年推年龄验证·通讯委会将展开合规审计
-</p>
-<p>东铁拟经兰斗班让延伸至泰边境·法米：州政府须建车站周边设施
-</p>
-<p>第 21 届 PropertyGuru 亚洲不动产奖总决赛，树立了横跨 13 个多元且富有弹性的市场的卓越地产标准
-</p>]]></content>
-    <link href="https://bernama.com/man/news.php?id=2647857"/>
-    <summary><![CDATA[用户反映Meta旗下平台故障·Whatsapp面子]]></summary>
-    <category term="用户反映Meta旗下平台故障·Whatsapp面子书IG受影响"/>
-    <category term="news malaysia"/>
-    <published>2026-12-14T16:24:00+00:00</published>
-  </entry>
-  <entry>
     <id>https://bernama.com/man/news.php?id=2648417</id>
-    <title><![CDATA[税收局：停用纸本CP55表格·明年7月起MyTax委税务代理]]></title>
-    <updated>2026-12-16T09:11:58.485850+00:00</updated>
+    <title>税收局：停用纸本CP55表格·明年7月起MyTax委税务代理</title>
+    <updated>2026-12-16T11:02:38.974419+00:00</updated>
     <author>
       <name>BERNAMA</name>
     </author>
     <content type="html"><![CDATA[<p>税收局：停用纸本CP55表格·明年7月起M
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fe2748acefd84951674bac42796e7fe045e7c3ef749e1b&amp;q=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fe2748acefd84951674bac42796e7fe045e7c3ef749e1b&q=75"/>
 </p>
 <p>（布城15日马新社讯）从2027年7月1日起，委任税务代理、授予及撤销其权限，必须通过MyTax网站线上办理，同时停止使用纸本CP55表格。
 </p>
@@ -700,21 +748,21 @@
 <p>它指出，期限届满后仍有意委任税务代理的纳税人，须按照规定的程序，通过MyTax网站重新办理委任。
 </p>]]></content>
     <link href="https://bernama.com/man/news.php?id=2648417"/>
-    <summary><![CDATA[税收局：停用纸本CP55表格·明年7月起M]]></summary>
+    <summary>税收局：停用纸本CP55表格·明年7月起M</summary>
     <category term="税收局：停用纸本CP55表格·明年7月起MyTax委税务代理"/>
     <category term="news malaysia"/>
     <published>2026-12-15T18:17:00+00:00</published>
   </entry>
   <entry>
     <id>https://bernama.com/man/news.php?id=2648386</id>
-    <title><![CDATA[KTMB明年放眼110趟专列包车·跨境路线拟延至泰国素叻他尼]]></title>
-    <updated>2026-12-16T09:11:58.485850+00:00</updated>
+    <title>KTMB明年放眼110趟专列包车·跨境路线拟延至泰国素叻他尼</title>
+    <updated>2026-12-16T11:02:38.974419+00:00</updated>
     <author>
       <name>BERNAMA</name>
     </author>
     <content type="html"><![CDATA[<p>KTMB明年放眼110趟专列包车·跨境路线
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F6ffb4ba6b80290e40ec4d92552b0e76669aa58024dd78&amp;q=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F6ffb4ba6b80290e40ec4d92552b0e76669aa58024dd78&q=75"/>
 </p>
 <p>（吉隆坡15日马新社讯）马来亚铁道公司（KTMB）放眼明年提供110趟特别列车及包车服务，并计划将跨境路线延伸至泰国素叻他尼（Surat Thani）。
 </p>
@@ -739,14 +787,14 @@
 <p>谈及定时客运列车与货运列车共用轨道运能，他说，KTMB正重新编排路线，并投资运能管理系统，以在不影响日常运作的情况下，平衡供需。
 </p>]]></content>
     <link href="https://bernama.com/man/news.php?id=2648386"/>
-    <summary><![CDATA[KTMB明年放眼110趟专列包车·跨境路线]]></summary>
+    <summary>KTMB明年放眼110趟专列包车·跨境路线</summary>
     <category term="KTMB明年放眼110趟专列包车·跨境路线拟延至泰国素叻他尼"/>
     <category term="news malaysia"/>
     <published>2026-12-15T17:29:00+00:00</published>
   </entry>
   <entry>
     <id>https://bernama.com/man/news.php?id=2648773</id>
-    <title><![CDATA[第 21 届 PropertyGuru 亚洲不动产奖总决赛，树立了横跨 13 个多元且富有弹性的市场的卓越地产标准]]></title>
+    <title>第 21 届 PropertyGuru 亚洲不动产奖总决赛，树立了横跨 13 个多元且富有弹性的市场的卓越地产标准</title>
     <updated>2026-12-16T15:54:00+00:00</updated>
     <author>
       <name>BERNAMA</name>
@@ -944,7 +992,7 @@
 <p>注： PropertyGuru 亚洲不动产奖标志仅限本文发布使用。
 </p>]]></content>
     <link href="https://bernama.com/man/news.php?id=2648773"/>
-    <summary><![CDATA[第 21 届 PropertyGuru 亚洲不动产奖总决]]></summary>
+    <summary>第 21 届 PropertyGuru 亚洲不动产奖总决</summary>
     <category term="第 21 届 PropertyGuru 亚洲不动产奖总决赛"/>
     <category term="树立了横跨 13 个多元且富有弹性的市场的卓越地产标准"/>
     <category term="news malaysia"/>
@@ -952,7 +1000,7 @@
   </entry>
   <entry>
     <id>https://bernama.com/man/news.php?id=2648772</id>
-    <title><![CDATA[YYForce Inc. (NASDAQ: YFOR) 宣布回购 75,748 股 A 类普通股]]></title>
+    <title>YYForce Inc. (NASDAQ: YFOR) 宣布回购 75,748 股 A 类普通股</title>
     <updated>2026-12-16T15:53:00+00:00</updated>
     <author>
       <name>BERNAMA</name>
@@ -982,20 +1030,57 @@
 <p>SOURCE: YYForce Inc.
 </p>]]></content>
     <link href="https://bernama.com/man/news.php?id=2648772"/>
-    <summary><![CDATA[YYForce Inc. (NASDAQ: YFOR) 宣布回购 75,748 ]]></summary>
+    <summary>YYForce Inc. (NASDAQ: YFOR) 宣布回购 75,748 </summary>
     <category term="YYForce Inc. (NASDAQ: YFOR) 宣布回购 75"/>
     <category term="748 股 A 类普通股"/>
     <category term="news malaysia"/>
     <published>2026-12-16T15:53:00+00:00</published>
   </entry>
   <entry>
-    <id>https://bernama.com/man/news.php?id=2647831</id>
-    <title><![CDATA[东铁扩大丹州中小企业商机 · 阿克玛：减少依赖当地市场]]></title>
-    <updated>2026-12-16T09:11:58.485850+00:00</updated>
+    <id>https://bernama.com/man/news.php?id=2648733</id>
+    <title>【SPM泄题】警方已向40人录供·调查仍进行中</title>
+    <updated>2026-12-16T14:51:00+00:00</updated>
     <author>
       <name>BERNAMA</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F85db4b63218ebbd80b600131d71ea4576b1f86010ed50&amp;q=75"/>
+    <content type="html"><![CDATA[<p>【SPM泄题】警方已向40人录供·调查仍
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F4dbb3c0080b42f34478ca413a18c74d36b2234ff9ce7e&q=75"/>
+</p>
+<p>（怡保16日马新社讯）警方已向40名证人录供，以协助调查2026年大马教育文凭（SPM）考试泄题事件。
+</p>
+<p>霹雳州总警长拿督莫哈末阿尔威说，已录供的证人包括相信拥有案件相关资料的教师、家长及学生。
+</p>
+<p>他今天出席霹雳警察总部刑事罪案调查组证物销毁仪式后对媒体说，调查仍在进行中，警方正从各个角度全面审查此案，以鉴定事件如何发生。
+</p>
+<p>询及是否有家长针对此事件报案，莫哈末阿尔威说，警方至今未接获任何相关投报。
+</p>
+<p>他提到，是否重新使用与此案有关的试卷保管库，取决于教育部的指南及决定。
+</p>
+<p>“警方没查封该试卷保管库，也没管制其使用。至于后续行动则交由教育部根据指南做决定。”
+</p>
+<p>早前，霹雳警方逮捕3名年龄介于47至59岁的男子，分别是一名教师及两名SPM考试场所监督员，以协助调查本届SPM考试6个科目8份试卷泄题案。
+</p>
+<p>因受泄题事件影响，而需重考部分科目的考生，将在明年1月11日至18日期间重考。
+</p>
+<p>根据最新的重考时间表，数学（试卷2）在1月11日重考；科学（试卷1和试卷2）及物理（试卷1）则在1月12日。
+</p>
+<p>至于历史（试卷1）和商业（试卷2）的重考日期为1月13日；生物（试卷1和试卷2）则是1月18日。
+</p>]]></content>
+    <link href="https://bernama.com/man/news.php?id=2648733"/>
+    <summary>【SPM泄题】警方已向40人录供·调查仍</summary>
+    <category term="【SPM泄题】警方已向40人录供·调查仍进行中"/>
+    <category term="news malaysia"/>
+    <published>2026-12-16T14:51:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://bernama.com/man/news.php?id=2647831</id>
+    <title>东铁扩大丹州中小企业商机 · 阿克玛：减少依赖当地市场</title>
+    <updated>2026-12-16T11:02:38.974419+00:00</updated>
+    <author>
+      <name>BERNAMA</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F85db4b63218ebbd80b600131d71ea4576b1f86010ed50&q=75"/>
 </p>
 <p>（哥打峇鲁14日马新社讯）经济部长阿克玛纳斯鲁拉说，东海岸铁路（ECRL）项目具备为吉兰丹中小企业家创造更多开拓州外市场机会的潜力，从而减少他们对当地市场的依赖。
 </p>
@@ -1026,19 +1111,19 @@
 <p>东铁每周一至周四每天提供12个班次，两个方向各有6趟；周五至周日则增加至每天16个班次，两个方向各有8趟，运营时间从早上6时至午夜12时。
 </p>]]></content>
     <link href="https://bernama.com/man/news.php?id=2647831"/>
-    <summary><![CDATA[东铁扩大丹州中小企业商机 · 阿克玛]]></summary>
+    <summary>东铁扩大丹州中小企业商机 · 阿克玛</summary>
     <category term="东铁扩大丹州中小企业商机 · 阿克玛：减少依赖当地市场"/>
     <category term="news malaysia"/>
     <published>2026-12-14T17:38:00+00:00</published>
   </entry>
   <entry>
     <id>https://bernama.com/man/news.php?id=2647805</id>
-    <title><![CDATA[政府推“由大马制造” 议程·冀本地企业拥自主IP品牌]]></title>
-    <updated>2026-12-16T09:11:58.485850+00:00</updated>
+    <title>政府推“由大马制造” 议程·冀本地企业拥自主IP品牌</title>
+    <updated>2026-12-16T11:02:38.974419+00:00</updated>
     <author>
       <name>BERNAMA</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc1ff602820694b91db0b6372e1d457e96b1f73db2a7f7&amp;q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc1ff602820694b91db0b6372e1d457e96b1f73db2a7f7&q=75"/>
 </p>
 <p>（吉隆坡14日马新社讯）政府放眼通过“由马来西亚制造”（Made by Malaysia）议程推动工业转型，助力更多本地企业拥有自主知识产权（IP）、品牌和研发能力，以提升国家经济的附加值和多元化程度。
 </p>
@@ -1071,19 +1156,19 @@
 <p>此外，大马设计理事会（MRM）也肩负协助本地企业，尤其是中小型企业建立自主品牌形象、提升产品品质和竞争力的职责，并推动企业从原始设备制造（OEM）模式，转向自主品牌制造（OBM）模式。
 </p>]]></content>
     <link href="https://bernama.com/man/news.php?id=2647805"/>
-    <summary><![CDATA[政府推“由大马制造” 议程·冀本地]]></summary>
+    <summary>政府推“由大马制造” 议程·冀本地</summary>
     <category term="政府推“由大马制造” 议程·冀本地企业拥自主IP品牌"/>
     <category term="news malaysia"/>
     <published>2026-12-14T18:50:00+00:00</published>
   </entry>
   <entry>
     <id>https://bernama.com/man/news.php?id=2646733</id>
-    <title><![CDATA[安华拉赫蒙敲定合作方向 · 冀明上半年落实议定事项]]></title>
-    <updated>2026-12-16T09:11:58.485850+00:00</updated>
+    <title>安华拉赫蒙敲定合作方向 · 冀明上半年落实议定事项</title>
+    <updated>2026-12-16T11:02:38.974419+00:00</updated>
     <author>
       <name>BERNAMA</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F2337327f5e27e3ecae231eed3d7793ad6b1b7f5df3ee1&amp;q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F2337327f5e27e3ecae231eed3d7793ad6b1b7f5df3ee1&q=75"/>
 </p>
 <p>（布城11日马新社讯）塔吉克斯坦有意在伊斯兰金融、数码经济、互联互通、培训及高等教育交流方面，扩大与马来西亚的合作。
 </p>
@@ -1106,19 +1191,19 @@
 <p>双方互换的照会涵盖外交培训、能源合作、投资保护、避免双重征税及数码转型等重点领域。
 </p>]]></content>
     <link href="https://bernama.com/man/news.php?id=2646733"/>
-    <summary><![CDATA[安华拉赫蒙敲定合作方向 · 冀明上半]]></summary>
+    <summary>安华拉赫蒙敲定合作方向 · 冀明上半</summary>
     <category term="安华拉赫蒙敲定合作方向 · 冀明上半年落实议定事项"/>
     <category term="news malaysia"/>
     <published>2026-12-11T12:54:00+00:00</published>
   </entry>
   <entry>
     <id>https://bernama.com/man/news.php?id=2646669</id>
-    <title><![CDATA[安华与塔总统拉赫蒙四眼会谈 · 探讨能源矿产及数码领域合作]]></title>
-    <updated>2026-12-16T09:11:58.485850+00:00</updated>
+    <title>安华与塔总统拉赫蒙四眼会谈 · 探讨能源矿产及数码领域合作</title>
+    <updated>2026-12-16T11:02:38.974419+00:00</updated>
     <author>
       <name>BERNAMA</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F63f74ae6740f97943f10fe2be5f9f3d96b1b5fc004477&amp;q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F63f74ae6740f97943f10fe2be5f9f3d96b1b5fc004477&q=75"/>
 </p>
 <p>（布城11日马新社讯）首相拿督斯里安华今日在首相署，与塔吉克斯坦总统拉赫蒙举行四眼会谈。
 </p>
@@ -1141,19 +1226,19 @@
 <p>大马对塔吉克斯坦的出口总额为7190万令吉（1690万美元），进口额则为10万令吉（3万1000美元）。
 </p>]]></content>
     <link href="https://bernama.com/man/news.php?id=2646669"/>
-    <summary><![CDATA[安华与塔总统拉赫蒙四眼会谈 · 探讨]]></summary>
+    <summary>安华与塔总统拉赫蒙四眼会谈 · 探讨</summary>
     <category term="安华与塔总统拉赫蒙四眼会谈 · 探讨能源矿产及数码领域合作"/>
     <category term="news malaysia"/>
     <published>2026-12-11T10:28:00+00:00</published>
   </entry>
   <entry>
     <id>https://bernama.com/man/news.php?id=2646336</id>
-    <title><![CDATA[政府研究开放亚罗士打周边土地 · 安华：外资对居林科技园兴趣浓]]></title>
-    <updated>2026-12-16T09:11:58.485850+00:00</updated>
+    <title>政府研究开放亚罗士打周边土地 · 安华：外资对居林科技园兴趣浓</title>
+    <updated>2026-12-16T11:02:38.974419+00:00</updated>
     <author>
       <name>BERNAMA</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ff4546bbaf74bc1612c9f3fbbc8854f2c6b1a59c4d0a85&amp;q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ff4546bbaf74bc1612c9f3fbbc8854f2c6b1a59c4d0a85&q=75"/>
 </p>
 <p>（亚罗士打10日马新社讯）鉴于慕达农业发展局（MADA）管辖范围的限制，加上有必要保护国家稻田，政府原则上同意研究开放吉打亚罗士打周边更多土地，供住宅及工业发展用途。
 </p>
@@ -1180,19 +1265,19 @@
 <p>出席者包括青年及体育部长道菲佐哈里医生、政府首席秘书丹斯里三苏阿兹里、公共服务局总监拿督阿都哈林等人。
 </p>]]></content>
     <link href="https://bernama.com/man/news.php?id=2646336"/>
-    <summary><![CDATA[政府研究开放亚罗士打周边土地 · 安]]></summary>
+    <summary>政府研究开放亚罗士打周边土地 · 安</summary>
     <category term="政府研究开放亚罗士打周边土地 · 安华：外资对居林科技园兴趣浓"/>
     <category term="news malaysia"/>
     <published>2026-12-10T15:50:00+00:00</published>
   </entry>
   <entry>
     <id>https://bernama.com/man/news.php?id=2646245</id>
-    <title><![CDATA[阿克玛：不能安于下游优势 · 大马须推动自主研发晶片]]></title>
-    <updated>2026-12-16T09:11:58.485850+00:00</updated>
+    <title>阿克玛：不能安于下游优势 · 大马须推动自主研发晶片</title>
+    <updated>2026-12-16T11:02:38.974419+00:00</updated>
     <author>
       <name>BERNAMA</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F72544f073a030aebbce248f64e5c88c362b7ed5911e52&amp;q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F72544f073a030aebbce248f64e5c88c362b7ed5911e52&q=75"/>
 </p>
 <p>（布城10日马新社讯）经济部长阿克玛指出，马来西亚不能安于半导体业的现有优势，反而必须进一步巩固在产业链中的地位，包括自主研发晶片，以应对国际产业竞争。
 </p>
@@ -1229,21 +1314,21 @@
 <p>他表明，经济部将继续推动经济结构转型，以解决可能导致我国发展落后的制约因素。
 </p>]]></content>
     <link href="https://bernama.com/man/news.php?id=2646245"/>
-    <summary><![CDATA[阿克玛：不能安于下游优势 · 大马须]]></summary>
+    <summary>阿克玛：不能安于下游优势 · 大马须</summary>
     <category term="阿克玛：不能安于下游优势 · 大马须推动自主研发晶片"/>
     <category term="news malaysia"/>
     <published>2026-12-10T12:38:00+00:00</published>
   </entry>
   <entry>
     <id>https://bernama.com/man/news.php?id=2645994</id>
-    <title><![CDATA[第二财长：SJKP自2008年批近13万份申请]]></title>
-    <updated>2026-12-16T09:11:58.485850+00:00</updated>
+    <title>第二财长：SJKP自2008年批近13万份申请</title>
+    <updated>2026-12-16T11:02:38.974419+00:00</updated>
     <author>
       <name>BERNAMA</name>
     </author>
     <content type="html"><![CDATA[<p>第二财长：SJKP自2008年批近13万份申请
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F9c98be7104b2e81d2e59ec8fc8c763e7649a65a73fe3f&amp;q=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F9c98be7104b2e81d2e59ec8fc8c763e7649a65a73fe3f&q=75"/>
 </p>
 <p>（吉隆坡9日马新社讯）房屋信贷担保计划（SJKP）自2008年开始运作以来，截至今年10月已在全国批准近13万份房屋融资申请，总额达318亿3000万令吉。
 </p>
@@ -1274,19 +1359,50 @@
 <p>“对于LVGT，在12个月内销往大马的低价商品总额超过50万令吉的卖家，必须向大马皇家关税局注册。此义务也涵盖在LVGT条例之下，被视为卖家的平台营运商。”
 </p>]]></content>
     <link href="https://bernama.com/man/news.php?id=2645994"/>
-    <summary><![CDATA[第二财长：SJKP自2008年批近13万份申请]]></summary>
+    <summary>第二财长：SJKP自2008年批近13万份申请</summary>
     <category term="第二财长：SJKP自2008年批近13万份申请"/>
     <category term="news malaysia"/>
     <published>2026-12-09T19:13:00+00:00</published>
   </entry>
   <entry>
-    <id>https://bernama.com/man/news.php?id=2647118</id>
-    <title><![CDATA[拉赫蒙结束访问离马]]></title>
-    <updated>2026-12-16T09:11:58.485850+00:00</updated>
+    <id>https://bernama.com/man/news.php?id=2647857</id>
+    <title>用户反映Meta旗下平台故障·Whatsapp面子书IG受影响</title>
+    <updated>2026-12-16T11:02:38.974419+00:00</updated>
     <author>
       <name>BERNAMA</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5f815765956867a5f5c05508e026d7276b1cc9c1e4dc3&amp;q=75"/>
+    <content type="html"><![CDATA[<p>用户反映Meta旗下平台故障·Whatsapp面子书IG受影响
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F4f12369e444e0c33b14c923623e28b315ea143b30066c&q=75"/>
+</p>
+<p>（伊斯坦堡14日马新社讯）社交媒体巨擘Meta疑出现服务中断，部分用户反映难以登入各自的账号。
+</p>
+<p>据阿纳多卢通讯社报道，Meta旗下拥有多个全球最广泛使用的社媒和即时通讯平台，包括面子书、Instagram、Messenger和WhatsApp。
+</p>
+<p>尽管这次服务中断的规模和受影响的平台尚不明确，但实时监测网络服务故障的网站Downdetector已录得用户通报数量激增。
+</p>
+<p>RelatedNews Recommended
+</p>
+<p>7菲籍男子被控持械非法入境·待传通译员认罪与否明揭晓
+</p>
+<p>民调：安华支持率上升至56%·57%受访者满意联邦政府表现
+</p>
+<p>黄金投资案：警接113宗投报 · 捕3名代理助查
+</p>]]></content>
+    <link href="https://bernama.com/man/news.php?id=2647857"/>
+    <summary>用户反映Meta旗下平台故障·Whatsapp面子</summary>
+    <category term="用户反映Meta旗下平台故障·Whatsapp面子书IG受影响"/>
+    <category term="news malaysia"/>
+    <published>2026-12-14T16:24:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://bernama.com/man/news.php?id=2647118</id>
+    <title>拉赫蒙结束访问离马</title>
+    <updated>2026-12-16T11:02:38.974419+00:00</updated>
+    <author>
+      <name>BERNAMA</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5f815765956867a5f5c05508e026d7276b1cc9c1e4dc3&q=75"/>
 </p>
 <p>（雪邦12日马新社讯）塔吉克斯坦总统拉赫蒙结束对马来西亚为期3天的正式访问，今日乘专机离马。
 </p>
@@ -1309,19 +1425,19 @@
 <p>这是拉赫蒙第3次访马，他于2003年来马展开工作访问，并于2014年进行国事访问。
 </p>]]></content>
     <link href="https://bernama.com/man/news.php?id=2647118"/>
-    <summary><![CDATA[拉赫蒙结束访问离马]]></summary>
+    <summary>拉赫蒙结束访问离马</summary>
     <category term="拉赫蒙结束访问离马"/>
     <category term="news malaysia"/>
     <published>2026-12-12T12:13:00+00:00</published>
   </entry>
   <entry>
     <id>https://bernama.com/man/news.php?id=2646783</id>
-    <title><![CDATA[安华：大马支持塔吉克提议·参与工业园及贸易物流枢纽]]></title>
-    <updated>2026-12-16T09:11:58.485850+00:00</updated>
+    <title>安华：大马支持塔吉克提议·参与工业园及贸易物流枢纽</title>
+    <updated>2026-12-16T11:02:38.974419+00:00</updated>
     <author>
       <name>BERNAMA</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F57860f39b70a24208234dd8ec3af7f746b1b9eaa0d750&amp;q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F57860f39b70a24208234dd8ec3af7f746b1b9eaa0d750&q=75"/>
 </p>
 <p>（布城11日马新社讯）马来西亚同意支持塔吉克斯坦的提议，以参与开发该国自由经济区内的工业园及贸易物流枢纽，并在杜尚别设立贸易商行，从而加强双边经济合作。
 </p>
@@ -1354,19 +1470,19 @@
 <p>此外，安华赞赏拉赫蒙的领导能力和丰富经验，带领塔吉克迈向和平与经济发展，并促进贸易和投资，并向在场的拉赫蒙保证，大马将继续加强与该国的友好关系与合作。
 </p>]]></content>
     <link href="https://bernama.com/man/news.php?id=2646783"/>
-    <summary><![CDATA[安华：大马支持塔吉克提议·参与工业]]></summary>
+    <summary>安华：大马支持塔吉克提议·参与工业</summary>
     <category term="安华：大马支持塔吉克提议·参与工业园及贸易物流枢纽"/>
     <category term="news malaysia"/>
     <published>2026-12-11T18:07:00+00:00</published>
   </entry>
   <entry>
     <id>https://bernama.com/man/news.php?id=2646734</id>
-    <title><![CDATA[马塔加强穆斯林世界合作 · 安华：齐推动阿富汗和平【视频】]]></title>
-    <updated>2026-12-16T09:11:58.485850+00:00</updated>
+    <title>马塔加强穆斯林世界合作 · 安华：齐推动阿富汗和平【视频】</title>
+    <updated>2026-12-16T11:02:38.974419+00:00</updated>
     <author>
       <name>BERNAMA</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F27f7537133035338c831683bb0f420276b1b805098f92&amp;q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F27f7537133035338c831683bb0f420276b1b805098f92&q=75"/>
 </p>
 <p>（布城11日马新社讯）马来西亚与塔吉克斯坦秉持坚定且有原则的共同立场，谴责以色列每日在加沙和巴勒斯坦的暴行。
 </p>
@@ -1385,19 +1501,19 @@
 <p>“让我们把握这个难得的机会，拉赫蒙总统在前苏联、中亚地区乃至塔吉克斯坦都拥有卓越的资历和丰富的经验。我们应借此机会分享他的经验，携手为穆斯林世界和国际社会做出贡献。”
 </p>]]></content>
     <link href="https://bernama.com/man/news.php?id=2646734"/>
-    <summary><![CDATA[马塔加强穆斯林世界合作 · 安华：齐]]></summary>
+    <summary>马塔加强穆斯林世界合作 · 安华：齐</summary>
     <category term="马塔加强穆斯林世界合作 · 安华：齐推动阿富汗和平【视频】"/>
     <category term="news malaysia"/>
     <published>2026-12-12T09:14:00+00:00</published>
   </entry>
   <entry>
     <id>https://bernama.com/man/news.php?id=2646732</id>
-    <title><![CDATA[安华应拉赫蒙邀请明年出访 · 成大马首位首相官访塔吉克]]></title>
-    <updated>2026-12-16T09:11:58.485850+00:00</updated>
+    <title>安华应拉赫蒙邀请明年出访 · 成大马首位首相官访塔吉克</title>
+    <updated>2026-12-16T11:02:38.974419+00:00</updated>
     <author>
       <name>BERNAMA</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fbc1df181d6000309e7ea15a0cc5878fc6b1b7dd9309c0&amp;q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fbc1df181d6000309e7ea15a0cc5878fc6b1b7dd9309c0&q=75"/>
 </p>
 <p>（布城11日马新社讯）首相拿督斯里安华应塔吉克斯坦总统拉赫蒙邀请，计划于明年初报聘塔吉克斯坦，这将是马来西亚首相首次出访该国。
 </p>
@@ -1426,19 +1542,19 @@
 <p>出席者包括外交部长拿督斯里莫哈末哈山、投资、贸易及工业部长拿督斯里佐哈里阿都干尼，以及经济部长阿克玛纳斯鲁拉。
 </p>]]></content>
     <link href="https://bernama.com/man/news.php?id=2646732"/>
-    <summary><![CDATA[安华应拉赫蒙邀请明年出访 · 成大马]]></summary>
+    <summary>安华应拉赫蒙邀请明年出访 · 成大马</summary>
     <category term="安华应拉赫蒙邀请明年出访 · 成大马首位首相官访塔吉克"/>
     <category term="news malaysia"/>
     <published>2026-12-11T12:47:00+00:00</published>
   </entry>
   <entry>
     <id>https://bernama.com/man/news.php?id=2646317</id>
-    <title><![CDATA[7菲律宾持械分子闯入沙沿海 · 防长：武装部队加强巡逻管制]]></title>
-    <updated>2026-12-16T09:11:58.485850+00:00</updated>
+    <title>7菲律宾持械分子闯入沙沿海 · 防长：武装部队加强巡逻管制</title>
+    <updated>2026-12-16T11:02:38.974419+00:00</updated>
     <author>
       <name>BERNAMA</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F2578b962d7b36fad8538a85ad6adda415e896ac15b01e&amp;q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F2578b962d7b36fad8538a85ad6adda415e896ac15b01e&q=75"/>
 </p>
 <p>（峇株巴辖10日马新社讯）随着周二发生沙巴拿笃丹绒峇都（Tanjung Batu）沿海地区遭7名菲律宾籍持械分子闯入被捕事件，马来西亚武装部队已加强我国海域的巡逻和安全管制。
 </p>
@@ -1459,50 +1575,15 @@
 <p>沙巴警察总监拿督维克多桑乔斯说，上述7名菲律宾公民被延扣4天至本星期日，警方援引1960年军火法令第8（a）条文，即在没有合法军火执照或准证的情况下，持有、保管、控制、携带或使用军火或弹药罪行，调查此案。
 </p>]]></content>
     <link href="https://bernama.com/man/news.php?id=2646317"/>
-    <summary><![CDATA[7菲律宾持械分子闯入沙沿海 · 防长：]]></summary>
+    <summary>7菲律宾持械分子闯入沙沿海 · 防长：</summary>
     <category term="7菲律宾持械分子闯入沙沿海 · 防长：武装部队加强巡逻管制"/>
     <category term="news malaysia"/>
     <published>2026-12-10T15:20:00+00:00</published>
   </entry>
   <entry>
-    <id>https://bernama.com/man/news.php?id=2645350</id>
-    <title><![CDATA[马泰重申加强合作惠及人民 · 安华访问延续两国友谊互信]]></title>
-    <updated>2026-12-16T09:11:58.485850+00:00</updated>
-    <author>
-      <name>BERNAMA</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F56751c987394c553f3933a313daa55d06b1793aa2b415&amp;q=75"/>
-</p>
-<p>（曼谷8日马新社讯）首相拿督斯里安华与泰国首相阿努廷今日重申，双方致力于加强双边合作，重点是将现有关系转化为惠及两国人民的切实利益。
-</p>
-<p>阿努廷在泰国政府大楼为安华举行官方欢迎仪式。安华于12月7日至8日对泰国展开为期两天的正式访问。
-</p>
-<p>泰国政府发言人艾卡蓬指出，欢迎仪式凸显两国领导人之间的密切友谊，以及两国作为邻国和区域重要伙伴，对长期双边关系的重视。
-</p>
-<p>他在文告中说，两国领导人随后在泰国政府大楼举行安全事务闭门会议，接着进行双边会议，两国部长及高级官员均出席会议。
-</p>
-<p>他说，继阿努廷于今年7月访问马来西亚后，安华此次访问延续两国领导人之间的友谊与互信。
-</p>
-<p>“这也为推进合作并将合作转化为具体成果提供重要契机，以共同促进安全与繁荣，并改善两国人民的生活素质。”
-</p>
-<p>随同安华出访的数名内阁部长包括外交部长拿督斯里莫哈末哈山、农业及粮食安全部长拿督斯里莫哈末沙布、内政部长拿督斯里赛夫丁、投资、贸易及工业部长拿督斯里佐哈里阿都干尼，以及经济部长阿克玛。
-</p>
-<p>泰国是马来西亚2025年全球第六大贸易伙伴，也是东盟成员国中的第二大贸易伙伴，双边贸易总额达1185亿7000万令吉（277亿3000万美元）。
-</p>
-<p>2026年首10个月，马泰双边贸易总额较2025年同期的980亿9000万令吉（227亿6000万美元），增长29.8%至1273亿令吉（316亿2000万美元）。
-</p>
-<p>两国已提前超越此前共同设定的2027年双边贸易额达300亿美元的目标。
-</p>]]></content>
-    <link href="https://bernama.com/man/news.php?id=2645350"/>
-    <summary><![CDATA[马泰重申加强合作惠及人民 · 安华访]]></summary>
-    <category term="马泰重申加强合作惠及人民 · 安华访问延续两国友谊互信"/>
-    <category term="news malaysia"/>
-    <published>2026-12-08T13:20:00+00:00</published>
-  </entry>
-  <entry>
     <id>https://bernama.com/man/news.php?id=2648341</id>
-    <title><![CDATA[NetBox Labs 获得 8,500 万美元 C 轮融资，助力企业应对 Ai 发展带来的网络管理挑战，吸引了 Lead Edge Capital 等多家实力雄厚的战略投资者参与投资]]></title>
-    <updated>2026-12-16T09:11:58.485850+00:00</updated>
+    <title>NetBox Labs 获得 8,500 万美元 C 轮融资，助力企业应对 Ai 发展带来的网络管理挑战，吸引了 Lead Edge Capital 等多家实力雄厚的战略投资者参与投资</title>
+    <updated>2026-12-16T11:02:38.974419+00:00</updated>
     <author>
       <name>BERNAMA</name>
     </author>
@@ -1549,7 +1630,7 @@
 <p>媒体联系方式：Rhiannon Pacheco，NetBox Labs press@netboxlabs.com
 </p>]]></content>
     <link href="https://bernama.com/man/news.php?id=2648341"/>
-    <summary><![CDATA[NetBox Labs 获得 8,500 万美元 C 轮融资，]]></summary>
+    <summary>NetBox Labs 获得 8,500 万美元 C 轮融资，</summary>
     <category term="NetBox Labs 获得 8"/>
     <category term="500 万美元 C 轮融资"/>
     <category term="助力企业应对 Ai 发展带来的网络管理挑战"/>
@@ -1559,8 +1640,8 @@
   </entry>
   <entry>
     <id>https://bernama.com/man/news.php?id=2647866</id>
-    <title><![CDATA[香港启德帝盛酒店荣获2025 香港环境卓越大奖铜奖]]></title>
-    <updated>2026-12-16T09:11:58.485850+00:00</updated>
+    <title>香港启德帝盛酒店荣获2025 香港环境卓越大奖铜奖</title>
+    <updated>2026-12-16T11:02:38.974419+00:00</updated>
     <author>
       <name>BERNAMA</name>
     </author>
@@ -1588,32 +1669,26 @@
 </p>
 <p>为庆祝获奖，推出“住宿越长，节省越多”官网预订礼遇
 </p>
-<p>https://www.globenewswire.com/NewsRoom/AttachmentNg/a2249245-ca11-498c-b391-f490cb6f8c24/zh-Hans
-</p>
-<p>https://www.globenewswire.com/NewsRoom/AttachmentNg/3caf6485-3c0f-40fa-a556-fd2f51c6aed2/zh-Hans
-</p>
-<p>https://www.globenewswire.com/NewsRoom/AttachmentNg/51c0d433-481d-45d0-a668-141fa037be19/zh-Hans
-</p>
 <p>SOURCE: Dorsett Kai Tak, Hong Kong --BERNAMA
 </p>
 <p>RelatedNews Recommended
 </p>
-<p>社媒平台明年推年龄验证·通讯委会将展开合规审计
+<p>7菲籍男子被控持械非法入境·待传通译员认罪与否明揭晓
 </p>
-<p>东铁拟经兰斗班让延伸至泰边境·法米：州政府须建车站周边设施
+<p>民调：安华支持率上升至56%·57%受访者满意联邦政府表现
 </p>
-<p>第 21 届 PropertyGuru 亚洲不动产奖总决赛，树立了横跨 13 个多元且富有弹性的市场的卓越地产标准
+<p>黄金投资案：警接113宗投报 · 捕3名代理助查
 </p>]]></content>
     <link href="https://bernama.com/man/news.php?id=2647866"/>
-    <summary><![CDATA[香港启德帝盛酒店荣获2025 香港环境卓]]></summary>
+    <summary>香港启德帝盛酒店荣获2025 香港环境卓</summary>
     <category term="香港启德帝盛酒店荣获2025 香港环境卓越大奖铜奖"/>
     <category term="news malaysia"/>
     <published>2026-12-14T14:47:00+00:00</published>
   </entry>
   <entry>
     <id>https://bernama.com/man/news.php?id=2646874</id>
-    <title><![CDATA[Space42 与 Viasat 携手成立 Equatys]]></title>
-    <updated>2026-12-16T09:11:58.485850+00:00</updated>
+    <title>Space42 与 Viasat 携手成立 Equatys</title>
+    <updated>2026-12-16T11:02:38.974419+00:00</updated>
     <author>
       <name>BERNAMA</name>
     </author>
@@ -1639,28 +1714,26 @@
 </p>
 <p>Media.relations@equatys.com
 </p>
-<p>http://www.globenewswire.com/NewsRoom/AttachmentNg/52f3676a-1fab-48be-a2dc-6c50026e010e
-</p>
 <p>SOURCE: Space42 PLC --BERNAMA
 </p>
 <p>RelatedNews Recommended
 </p>
-<p>社媒平台明年推年龄验证·通讯委会将展开合规审计
+<p>7菲籍男子被控持械非法入境·待传通译员认罪与否明揭晓
 </p>
-<p>东铁拟经兰斗班让延伸至泰边境·法米：州政府须建车站周边设施
+<p>民调：安华支持率上升至56%·57%受访者满意联邦政府表现
 </p>
-<p>第 21 届 PropertyGuru 亚洲不动产奖总决赛，树立了横跨 13 个多元且富有弹性的市场的卓越地产标准
+<p>黄金投资案：警接113宗投报 · 捕3名代理助查
 </p>]]></content>
     <link href="https://bernama.com/man/news.php?id=2646874"/>
-    <summary><![CDATA[Space42 与 Viasat 携手成立 Equatys]]></summary>
+    <summary>Space42 与 Viasat 携手成立 Equatys</summary>
     <category term="Space42 与 Viasat 携手成立 Equatys"/>
     <category term="news malaysia"/>
     <published>2026-12-11T18:00:00+00:00</published>
   </entry>
   <entry>
     <id>https://bernama.com/man/news.php?id=2646869</id>
-    <title><![CDATA[Geekplus RoboShuttle Hyper 入围 IFOY Award 2027 决赛，彰显紧凑空间内的高吞吐能力]]></title>
-    <updated>2026-12-16T09:11:58.485850+00:00</updated>
+    <title>Geekplus RoboShuttle Hyper 入围 IFOY Award 2027 决赛，彰显紧凑空间内的高吞吐能力</title>
+    <updated>2026-12-16T11:02:38.974419+00:00</updated>
     <author>
       <name>BERNAMA</name>
     </author>
@@ -1677,15 +1750,15 @@
 <p>RS Hyper 在高并发作业、路径密度、取货效率、运营安全和工业设计等方面实现了多项技术突破：
 </p>]]></content>
     <link href="https://bernama.com/man/news.php?id=2646869"/>
-    <summary><![CDATA[Geekplus RoboShuttle Hyper 入围 IFOY Award 2027]]></summary>
+    <summary>Geekplus RoboShuttle Hyper 入围 IFOY Award 2027</summary>
     <category term="彰显紧凑空间内的高吞吐能力"/>
     <category term="news malaysia"/>
     <published>2026-12-11T17:52:00+00:00</published>
   </entry>
   <entry>
     <id>https://bernama.com/man/news.php?id=2646793</id>
-    <title><![CDATA[Denodo 荣获 AWS Financial Services Technology Competency 认证]]></title>
-    <updated>2026-12-16T09:11:58.485850+00:00</updated>
+    <title>Denodo 荣获 AWS Financial Services Technology Competency 认证</title>
+    <updated>2026-12-16T11:02:38.974419+00:00</updated>
     <author>
       <name>BERNAMA</name>
     </author>
@@ -1703,21 +1776,21 @@
 </p>
 <p>RelatedNews Recommended
 </p>
-<p>社媒平台明年推年龄验证·通讯委会将展开合规审计
+<p>7菲籍男子被控持械非法入境·待传通译员认罪与否明揭晓
 </p>
-<p>东铁拟经兰斗班让延伸至泰边境·法米：州政府须建车站周边设施
+<p>民调：安华支持率上升至56%·57%受访者满意联邦政府表现
 </p>
-<p>第 21 届 PropertyGuru 亚洲不动产奖总决赛，树立了横跨 13 个多元且富有弹性的市场的卓越地产标准
+<p>黄金投资案：警接113宗投报 · 捕3名代理助查
 </p>]]></content>
     <link href="https://bernama.com/man/news.php?id=2646793"/>
-    <summary><![CDATA[Denodo 荣获 AWS Financial Services Technology Co]]></summary>
+    <summary>Denodo 荣获 AWS Financial Services Technology Co</summary>
     <category term="news malaysia"/>
     <published>2026-12-11T16:07:00+00:00</published>
   </entry>
   <entry>
     <id>https://bernama.com/man/news.php?id=2646433</id>
-    <title><![CDATA[Nearhuman 推出 MDP，以便于 AI 智能体操控联网硬件]]></title>
-    <updated>2026-12-16T09:11:58.485850+00:00</updated>
+    <title>Nearhuman 推出 MDP，以便于 AI 智能体操控联网硬件</title>
+    <updated>2026-12-16T11:02:38.974419+00:00</updated>
     <author>
       <name>BERNAMA</name>
     </author>
@@ -1762,7 +1835,7 @@
 <p>SOURCE: Nearhuman Ltd
 </p>]]></content>
     <link href="https://bernama.com/man/news.php?id=2646433"/>
-    <summary><![CDATA[Nearhuman 推出 MDP，以便于 AI 智能体操]]></summary>
+    <summary>Nearhuman 推出 MDP，以便于 AI 智能体操</summary>
     <category term="Nearhuman 推出 MDP"/>
     <category term="以便于 AI 智能体操控联网硬件"/>
     <category term="news malaysia"/>
@@ -1770,8 +1843,8 @@
   </entry>
   <entry>
     <id>https://bernama.com/man/news.php?id=2646354</id>
-    <title><![CDATA[YYForce (NASDAQ: YFOR) 赢得总值 264 万新加坡元的新加坡酒店两年期设施服务合同]]></title>
-    <updated>2026-12-16T09:11:58.485850+00:00</updated>
+    <title>YYForce (NASDAQ: YFOR) 赢得总值 264 万新加坡元的新加坡酒店两年期设施服务合同</title>
+    <updated>2026-12-16T11:02:38.974419+00:00</updated>
     <author>
       <name>BERNAMA</name>
     </author>
@@ -1798,7 +1871,7 @@
 <p>SOURCE: YYForce Inc.
 </p>]]></content>
     <link href="https://bernama.com/man/news.php?id=2646354"/>
-    <summary><![CDATA[YYForce (NASDAQ: YFOR) 赢得总值 264 万新加]]></summary>
+    <summary>YYForce (NASDAQ: YFOR) 赢得总值 264 万新加</summary>
     <category term="news malaysia"/>
     <published>2026-12-10T16:21:00+00:00</published>
   </entry>

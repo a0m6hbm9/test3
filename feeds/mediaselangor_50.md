@@ -1,3 +1,161 @@
+### 直落昂新建桥梁与衔接道路 料缓解当地交通拥堵
+
+*2026-12-16 11:00｜雪兰莪媒体团队*
+
+巴生港将兴建一座连接Jalan Ikan Mata Duyung与Jalan Canang Perkasa 6的桥梁及衔接道路，预计有助缓解直落昂（Telok Gong）主要道路B148的交通拥堵问题。
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/afbf2922a85c3eb59e334ed0895df7b2.jpg?w=800&ssl=1&quality=75" alt="直落昂新建桥梁与衔接道路 料缓解当地交通拥堵"></div><p align="center"><em>直落昂新建桥梁与衔接道路 料缓解当地交通拥堵</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/e67fb87ab39771fab37a7ad61389e06b.jpg?w=800&ssl=1&quality=75"></div>
+
+（莎阿南16日讯）连接Jalan Ikan Mata Duyung与Jalan Canang Perkasa 6的桥梁及道路工程，预计将有助于缓解巴生港口直落昂B148主要路段的交通拥堵。
+
+巴生港口州议员阿兹米占指出，这项工程是他积极争取落实的计划之一，旨在为道路使用者提供替代路线，尤其是前往英达岛（Pulau Indah）的民众。
+
+他说，工程预计最早于2027年1月动工，施工期为18个月。
+
+他通过脸书发文指出，工程团队昨日已与巴生皇城市政厅（MBDK）工程局局长莫哈末再迪、顾问及承包商举行施工前会议，进一步敲定技术细节及工程落实准备工作。
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/c74661a6c28104bf071d95eceebfe134.jpg?w=800&ssl=1&quality=75"></div>
+
+他说，会议主要检视整体设计、技术事项、施工方式及工程规划，以确保在展开实地施工前，各项准备工作均已妥善协调。
+
+“初步评估非常重要，以确保工程落实的各个环节能够顺利协调。”
+
+阿兹米占强调，他将继续确保各项发展规划转化为实际方案，为人民带来持续效益。
+
+他希望工程能够按照既定时间表顺利展开，以提升巴生港居民的出行便利、道路安全及生活福祉。
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/28cec0f2b1b5ded03d32879b42f3af55.jpg?w=800&ssl=1&quality=75" alt="注意！巴生直落昂部分道路周日起 实施交通管制"></div><p align="center"><em>注意！巴生直落昂部分道路周日起 实施交通管制</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/2fe2bbaee78cf217f90ae9c6fc8dfa4e.jpg?w=800&ssl=1&quality=75" alt="直落昂排水沟现红流 水务局查回收厂"></div><p align="center"><em>直落昂排水沟现红流 水务局查回收厂</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/2279671851d7563b8f0c3585c5fe15f8.png?w=800&ssl=1&quality=75" alt="新北巴生海峡大道两处水灾 雪州多条路段今早现车龙"></div><p align="center"><em>新北巴生海峡大道两处水灾 雪州多条路段今早现车龙</em></p>
+
+<div align="center"><img src="https://i3.wp.com/legacy-selangorjournal-my.mediaselangor.com/wp-content/uploads/2024/06/klklklklk.jpeg?w=800&ssl=1&quality=75" alt="AI城市倡议取得成效 槟塞车减10至15%"></div><p align="center"><em>AI城市倡议取得成效 槟塞车减10至15%</em></p>
+
+標籤：直落昂、交通、巴生港口
+
+
+---
+### 解决巴生新美华花园水患 发展商受令泥沟升级混凝土沟
+
+*2026-12-16 10:18｜Amni Harith Badrul Hisyam*
+
+巴生新美华花园突发水灾，当局要求发展商将泥沟提升为混凝土排水沟，商业区沟渠地势高致雨水倒灌住宅区。
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/09a52ec235232ef5b8d4fed38f87c3df.jpg?w=800&ssl=1&quality=75" alt="解决巴生新美华花园水患 发展商受令泥沟升级混凝土沟"></div><p align="center"><em>解决巴生新美华花园水患 发展商受令泥沟升级混凝土沟</em></p>
+
+（莎阿南16日讯）为解决巴生圣淘沙镇新美华花园（Taman Mewah Baru）频繁发生的突发水灾，当局已明确要求当地发展商，将现有泥沟全面提升为 混凝土 排水沟，以改善排水不畅的问题。
+
+圣淘沙州议员古纳拉（Dr Gunaraj George）指出，实地巡视发现，邻近霸级市场及商业中心发展区的沟渠地势高于住宅区，导致住宅区积水难以顺利排出，进而引发水患。
+
+他接受《雪兰莪媒体》访问时表示，由于排水受阻，大量雨水最终倒灌至住宅区，造成突发水灾。
+
+古纳拉透露，他已要求巴生皇城市政厅（MBDK）工程组与发展商召开紧急会议，协调改善当地排水系统，确保雨水能直接导流至季候风大沟（longkang monsun）。
+
+他强调，现有泥沟是造成排水不畅的关键因素，因此当局已向发展商设下条件，要求将泥沟升级为 混凝土 排水沟。
+
+古纳拉也强调，今后所有新发展计划在规划阶段，都必须充分评估周边现有排水系统的承载能力，避免加重排水负担，导致原有住宅区陷入水灾困境。
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/e5ea1ded254c743258a848058d9b4147.jpg?w=800&ssl=1&quality=75" alt="梳邦马来甘榜水灾频传 雪州拟建微型隧道防河水倒灌"></div><p align="center"><em>梳邦马来甘榜水灾频传 雪州拟建微型隧道防河水倒灌</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/a5088190b8aff2e9d272a16f38ad1d00.jpg?w=800&ssl=1&quality=75" alt="雪州借鉴荷兰“还地于河”概念 降低低洼区水灾风险"></div><p align="center"><em>雪州借鉴荷兰“还地于河”概念 降低低洼区水灾风险</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/4f305074e2e3fd4edee694f6e34bf0fa.jpg?w=800&ssl=1&quality=75" alt="雪州明年1月办跨部门工作坊 探讨源头防洪新措施"></div><p align="center"><em>雪州明年1月办跨部门工作坊 探讨源头防洪新措施</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/719df6324937de6a4585f406582eab9a.jpg?w=800&ssl=1&quality=75" alt="雪州明召集12地方政府 商讨治水·优化治理对策"></div><p align="center"><em>雪州明召集12地方政府 商讨治水·优化治理对策</em></p>
+
+標籤：新美华花园、水灾、古纳拉、水沟
+
+
+---
+### MBI基金会开学援助计划 近1.7万学生每人获RM100
+
+*2026-12-16 10:04｜Norrasyidah Arshad*
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2024/06/cdbc8186dcfd5d9457b2bb73db244595.jpg?w=800&ssl=1&quality=75" alt="MBI基金会开学援助计划 近1.7万学生每人获RM100"></div><p align="center"><em>MBI基金会开学援助计划 近1.7万学生每人获RM100</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/55ee41dd59bb0809d6ac951d31891bee.jpg?w=800&ssl=1&quality=75"></div>
+
+（莎阿南16日讯）雪州大臣机构基金会（Yayasan MBI）推出的开学援助计划，预计让近1万7000名来自低收入（B40）家庭的学生受惠，减轻家长为2027年新学年准备开学用品的经济负担。
+
+雪州大臣机构基金会总执行长阿末阿兹里指出，这项援助计划拨款约170万令吉，预计最快明年1月发放，惟仍有待批准。
+
+他说，这项计划已推行数年，覆盖雪州56个州选区，每个选区锁定300名学生，每名受惠者将获得价值100令吉的援助。
+
+不过，援助形式目前尚未敲定，仍在考虑以现金或购物礼券方式发放，让学生购买校服、文具及其他开学必需品。
+
+他接受《雪兰莪媒体》访问时指出，计划主要协助B40家庭减轻准备开学用品的负担，同时希望援助能鼓励学生更加努力学习。
+
+另一方面，雪州政府明年也拨款1400万令吉，通过 雪州人民补习计划 （PTRS）协助超过23万名学生，课程预计于明年4月展开。
+
+阿末阿兹里说，这项涵盖8个科目的免费补习计划将进一步扩大，新增为中三学生提供数学补习。
+
+此外，针对小学生推行的 “教育关爱”（Didik Kasih） 计划也将扩大内容，新增“读写能力Plus”及“算术能力Plus”，使模块总数增至四个，包括原有的读写与算术模块。
+
+他说，新增模块旨在协助尚未掌握读、写、算（3M）基本技能的学生，尤其是原住民学生，以及淡米尔小学和华小的学生。
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/08090be2a2788b0e169b57b16f8b8ade.jpg?w=800&ssl=1&quality=65" alt="纳兹旺拨19.89万助500学生开学 另18大专生获赠笔记型电脑"></div><p align="center"><em>纳兹旺拨19.89万助500学生开学 另18大专生获赠笔记型电脑</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/06/a7279469dc81286e8149d305c8bb4f2a.jpg?w=800&ssl=1&quality=75" alt="宗教司揭韩国邪教活跃大马 赛夫丁：仍在收集相关情报"></div><p align="center"><em>宗教司揭韩国邪教活跃大马 赛夫丁：仍在收集相关情报</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/08/13740ff9d5e78035eee23e4047593892.jpg?w=800&ssl=1&quality=75" alt="雪州近6000名中六生 领取总额逾89万开学援金"></div><p align="center"><em>雪州近6000名中六生 领取总额逾89万开学援金</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/05/a3c9a48f1080a35b60704436212ff136.jpg?w=800&ssl=1&quality=75" alt="雪州人民补习计划明年4月杪启动 料惠及逾23万学生"></div><p align="center"><em>雪州人民补习计划明年4月杪启动 料惠及逾23万学生</em></p>
+
+標籤：开学援助、雪州大臣机构基金会、开学
+
+
+---
+### 利用空军设施运毒主谋 大卫乌丁已移交大马警方
+
+*2026-12-16 10:01｜马新社*
+
+印尼警方将运毒集团主谋大卫乌丁移交给大马皇家警察，预计今晚押返大马，至今29人被捕，起获1136公斤毒品。
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/e6aad384c40f5b7567e873ba12b29d83.jpg?w=800&ssl=1&quality=75" alt="利用空军设施运毒主谋 大卫乌丁已移交大马警方"></div><p align="center"><em>利用空军设施运毒主谋 大卫乌丁已移交大马警方</em></p>
+
+（吉隆坡16日讯）印尼警方今天把涉嫌利用军事设施运毒，并于日前在北加里曼丹省打拉根落网的不法集团主谋大卫乌丁移交给大马皇家警察。
+
+移交程序于当地时间下午约2时30分（大马时间下午3时10分）在印尼国家警察总部进行， 大卫乌丁 预计今天通过乘搭飞机被押返大马，大马警方将在大马时间晚上10时30分在吉隆坡国际机场（KLIA）召开记者会。
+
+印尼国家警察总长苏尤迪将军说，47岁的大卫乌丁相信是涉嫌利用大马皇家空军资产运毒的不法集团重要人物，在两国警方共享情报之下，大卫乌丁于本月9日落网。
+
+他说：“此案证明毒品是两国必须联手应对的共同挑战。”
+
+他配合移交程序，与武吉阿曼全国警察毒品罪案调查局总监拿督胡申召开联合记者会时这么说。
+
+苏尤迪指出， 大卫乌丁 在11月19日从沙巴斗湖通过海路，经由士巴迪岛（Pulau Sebatik）入境印尼后匿藏在打拉根，接着在印尼中央及北加里曼丹省警方肃毒组展开的行动中被捕。
+
+他说，印尼和大马在遏制运毒活动面对挑战，来自金三角地区的毒品持续流入两国及其他东南亚国家。
+
+他也提到加强双边合作的3大关键领域，分别是更频密及协调地共享情报、追踪毒品犯罪活动所得的资金流向及资产，以及加强执法者的能力。
+
+另一方面，胡申说，随着大卫乌丁落网，这有助执法当局追踪及逮捕更多在大马运作，并在国际包括加里曼丹拥有网络的毒品走私集团成员。
+
+他指出， 大卫乌丁 成功被捕一事，也印证两国警方长期以来建立的密切合作关系，从而令可在短时间内采取行动。
+
+“我相信通过更密切的合作，我们将能侦破更多案件，查出更多涉案者，直至我们能在东盟建立一个无毒品区。”
+
+他也代表大马警方和人民，感谢印尼警方在逮捕这名通缉犯所给予的配合。
+
+截至目前，共有29人已被捕，包括9名空军军人、2名监狱人员及1名关税局官员。
+
+执法当局 在此案起获的毒品估计重达1136公斤，价值5688万令吉，而被扣押的资产价值77万8700令吉。
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/18442fdf630aadaafb35722d4c77065a.jpg?w=800&ssl=1&quality=75" alt="涉军机走私毒品案首脑 料明日从印尼押返大马"></div><p align="center"><em>涉军机走私毒品案首脑 料明日从印尼押返大马</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/763db01871a2b8ed2cdae0670c4d2d25.webp?w=800&ssl=1&quality=75" alt="军机运毒案复杂且嫌犯众多 内长：援引SOSMA延长扣留期"></div><p align="center"><em>军机运毒案复杂且嫌犯众多 内长：援引SOSMA延长扣留期</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/cd902e88fe4d01ff40065db218b704db.jpg?w=800&ssl=1&quality=75" alt="空军运毒案首脑印尼落网 近期引渡回马深入调查"></div><p align="center"><em>空军运毒案首脑印尼落网 近期引渡回马深入调查</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/07/76317bc7cbca5160e32e608ba1a92ddc.jpg?w=800&ssl=1&quality=75" alt="警方援引有组织犯罪条文 调查运毒集团主谋大卫乌丁"></div><p align="center"><em>警方援引有组织犯罪条文 调查运毒集团主谋大卫乌丁</em></p>
+
+標籤：大卫乌丁、运毒、空军
+
+
+---
 ### 国家基建公司：轨道交通延误故障 未来两三个月料显著改善
 
 *2026-12-16 09:38｜雪兰莪媒体团队*
@@ -10,15 +168,21 @@
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2021/06/0cc301517647d39289d4d30f1b8fc008.jpg?w=800&ssl=1&quality=75"></div>
 
-（吉隆坡16日讯）随着维修与资产升级工程逐步取得成效，国家基建公司（Prasarana）旗下轨道交通服务的延误及故障情况，预计将在未来两至三个月内明显减少。
+（吉隆坡16日讯）随着维修及资产升级工程逐步见效，国家基建公司（Prasarana）旗下轨道交通服务的延误与故障情况，预计将在未来两至三个月内显著减少。
 
-国家基建公司主席莫哈末纳希坦言，列车服务中断持续影响通勤族的日常作息，管理层正积极采取措施，提升各条线路的服务表现。
+国家基建公司主席莫哈末纳希坦言，列车服务中断持续干扰通勤族的日常作息，管理层正积极落实改善措施，提升各条线路的服务表现。
 
-他指出，安邦线（Ampang Line）今年的故障率较去年下降超过40%，加影线（Kajang Line）的延误次数也有所减少。公司不会回避现有问题，并希望通过持续改善，让公众在未来两至三年内感受到显著的服务提升。
+他指出，安邦线（Ampang Line）今年的故障率较去年下降逾40%，加影线（Kajang Line）的延误次数也有所减少。
 
-莫哈末纳希今日出席安邦线30周年及加影线10周年庆典后接受媒体访问时表示，乘客安全始终是公司的首要考量。一旦系统发出可能涉及安全风险的预警，公司便会立即暂停列车服务。
+他强调，公司不会回避服务中断及相关问题，而是承认不足，持续寻求改善方案。
 
-他解释，部分服务中断正是出于安全考量。尽管停驶可能影响乘客行程并引起不满，但只要出现潜在安全隐患，公司就必须优先保障乘客安全，同时全力排除故障，尽快恢复服务。
+他也表示，公司深知列车故障会影响民众的日常生活，包括导致乘客上班迟到，因此高度重视这些问题。
+
+莫哈末纳希今日在快捷通轨道私人有限公司代首席执行员马兹里的陪同下召开记者会时说，各项改善工作正持续推进，预计未来两至三个月内可见明显成效。
+
+他重申，乘客安全始终是公司的首要考量。一旦系统发出涉及潜在安全风险的预警，公司便会立即暂停列车服务。
+
+他解释，部分服务中断是基于安全考量而采取的必要措施。尽管暂停服务可能打乱乘客行程并引起不满，但只要存在潜在安全隐患，公司就必须优先保障乘客安全，同时全力排除故障，争取尽快恢复服务。
 
 针对格拉那再也线（Kelana Jaya Line）故障增加的情况，莫哈末纳希指出，该线路的资产日渐老化，因此需要更密集的维修与升级工程。
 
@@ -78,7 +242,7 @@
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/7fce9cf65baaaa81b4e9cfe7fd93e036.jpg?w=800&ssl=1&quality=75" alt="东铁拟经兰斗班让延伸至泰边境 法米：州政府须建车站周边设施"></div><p align="center"><em>东铁拟经兰斗班让延伸至泰边境 法米：州政府须建车站周边设施</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F02c5c3e7c9204f1bfc7cd35c0858ab28.jpg&q=75" alt="阿鲁拉祖接任马新社总执行长 法米冀兼顾永续经营与公信力"></div><p align="center"><em>阿鲁拉祖接任马新社总执行长 法米冀兼顾永续经营与公信力</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/02c5c3e7c9204f1bfc7cd35c0858ab28.jpg?w=800&ssl=1&quality=75" alt="阿鲁拉祖接任马新社总执行长 法米冀兼顾永续经营与公信力"></div><p align="center"><em>阿鲁拉祖接任马新社总执行长 法米冀兼顾永续经营与公信力</em></p>
 
 標籤：法米、通讯委会、社媒
 
@@ -240,7 +404,7 @@
 
 “申请者必须在明年1月4日前，将相关的必备文件提交到武吉兰樟服务中心办公室。购物券数量有限，先到先得，有兴趣的居民请尽快提交必备文件，别错过这个机会！”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F06ade99c3b285017667233a69d23f28f.jpg&q=30" alt="即日起开放申请佳节购物券 助金銮区选民“过好年”"></div><p align="center"><em>即日起开放申请佳节购物券 助金銮区选民“过好年”</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/06ade99c3b285017667233a69d23f28f.jpg?w=800&ssl=1&quality=30" alt="即日起开放申请佳节购物券 助金銮区选民“过好年”"></div><p align="center"><em>即日起开放申请佳节购物券 助金銮区选民“过好年”</em></p>
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/905c4b28f460e74c7b17c1d205fe5506.jpg?w=800&ssl=1&quality=70" alt="农历新年购物券即日起开放申请 巴也加拉斯选民别错过！"></div><p align="center"><em>农历新年购物券即日起开放申请 巴也加拉斯选民别错过！</em></p>
 
@@ -362,7 +526,7 @@
 
 执法当局在此案起获的毒品估计重达1136公斤，价值5688万令吉，而被扣押的资产价值77万8700令吉。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F18442fdf630aadaafb35722d4c77065a.jpg&q=75" alt="涉军机走私毒品案首脑 料明日从印尼押返大马"></div><p align="center"><em>涉军机走私毒品案首脑 料明日从印尼押返大马</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/18442fdf630aadaafb35722d4c77065a.jpg?w=800&ssl=1&quality=75" alt="涉军机走私毒品案首脑 料明日从印尼押返大马"></div><p align="center"><em>涉军机走私毒品案首脑 料明日从印尼押返大马</em></p>
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/04/4d821e1a54b62f63ee848aa9fec8190b.jpg?w=800&ssl=1&quality=75" alt="再有大马人携毒海外闯关被捕 夫妻与沙巴男子运76公斤大麻"></div><p align="center"><em>再有大马人携毒海外闯关被捕 夫妻与沙巴男子运76公斤大麻</em></p>
 
@@ -760,7 +924,7 @@ SARA全民援助金是一项一次性100令吉援助，款项已存入所有符�
 
 阿鲁拉祖接任马新社总执行长，法米期许他推动永续经营及巩固公信力，应对AI与Z世代资讯趋势挑战。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F02c5c3e7c9204f1bfc7cd35c0858ab28.jpg&q=75" alt="阿鲁拉祖接任马新社总执行长 法米冀兼顾永续经营与公信力"></div><p align="center"><em>阿鲁拉祖接任马新社总执行长 法米冀兼顾永续经营与公信力</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/02c5c3e7c9204f1bfc7cd35c0858ab28.jpg?w=800&ssl=1&quality=75" alt="阿鲁拉祖接任马新社总执行长 法米冀兼顾永续经营与公信力"></div><p align="center"><em>阿鲁拉祖接任马新社总执行长 法米冀兼顾永续经营与公信力</em></p>
 
 （吉隆坡16日讯）明年被视为媒体业充满挑战的一年，通讯部长拿督斯里法米期望，拿督阿鲁拉祖出任马新社新任总执行长，能推动该社永续经营及巩固公信力。
 
@@ -819,52 +983,6 @@ SARA全民援助金是一项一次性100令吉援助，款项已存入所有符�
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/04/554925fd21e6cd55bba20eaac01740ff.png?w=800&ssl=1&quality=75" alt="马新社新华社探讨AI合作 聚焦新闻编采与联合培训"></div><p align="center"><em>马新社新华社探讨AI合作 聚焦新闻编采与联合培训</em></p>
 
 標籤：马新社、法米、媒体从业员
-
-
----
-### 班登柏兰岭废置车问题严重 MPAJ执法组拖走8辆
-
-*2026-12-16 04:55｜雪兰莪媒体团队*
-
-安邦再也市议会在班登柏兰岭展开取缔行动，拖走8辆废置车辆，促车主妥善处理车辆，勿随意丢弃公共区域。
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/fad9be04fe947ee4033077a599014965.jpg?w=800&ssl=1&quality=75" alt="班登柏兰岭废置车问题严重 MPAJ执法组拖走8辆"></div><p align="center"><em>班登柏兰岭废置车问题严重 MPAJ执法组拖走8辆</em></p>
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/1d4178da19314ebb710db491572b9eb0.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/17497ff517d34969b73cf510dbe71b9d.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/597f6ce8ce2be0d92e52829fc4a6a16b.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/816272a42dcc9ad260658093f13d096a.jpg?w=800&ssl=1&quality=75"></div>
-
-（莎阿南16日讯）安邦再也市议会（MPAJ）昨日在班登柏兰岭（Pandan Perdana）一带展开取缔行动，当场拖走8辆废置车辆。
-
-这项行动由安邦再也市议会执法组主导，旨在严厉打击当地日益严重的废置车问题。
-
-市议会指出，采取拖车行动是为了防止废置车辆长期霸占空间，进而破坏周边环境的卫生、公共安全及整体舒适度。
-
-“执法人员在行动中共拖走8辆废置车，以解决这些车辆对环境卫生、安全及舒适度带来的负面影响。”
-
-安邦再也市议会借此敦促所有车主负起应有责任，妥善处理个人车辆，切勿将其随意丢弃或长期无人看管地停放在公共区域。
-
-当局也重申，维持整洁有序及舒适的城市环境至关重要，这不仅关乎市容，更是为了保障当地社区民众的共同利益。
-
-可回收物品变卖抵门牌税 安邦再也居民1231前可赶末班车
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/c492c4e124004521c988c42c34ca460d.png?w=800&ssl=1&quality=75" alt="可回收物品变卖抵门牌税 安邦再也居民1231前可赶末班车"></div>
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/529248b17468c656b8d49642a1d45b68.jpg?w=800&ssl=1&quality=75" alt="安邦再也市会检查商家执照 开出9张罚单"></div><p align="center"><em>安邦再也市会检查商家执照 开出9张罚单</em></p>
-
-人行天桥地板受损·屋顶漏水 安邦市会展开维修至月尾完工
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/03/bf015fd6e7408fd5423b4f4f3a2e1716.webp?w=800&ssl=1&quality=75" alt="人行天桥地板受损·屋顶漏水 安邦市会展开维修至月尾完工"></div>
-
-班登英达斥930万提升道路 冀舒缓居民塞车梦魇
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/a1086d4daf2b024e8671d52aa47aa2d8.jpg?w=800&ssl=1&quality=75" alt="班登英达斥930万提升道路 冀舒缓居民塞车梦魇"></div>
-
-標籤：安邦再也市议会、汽车、废置
 
 
 ---
@@ -952,9 +1070,9 @@ NSRC成立于2022年10月，负责对网络金融诈骗协调迅速行动，包�
 
 卡立诺丁否认首艘LCS不具作战能力，称仍配备多种武器系统，阿特马卡反舰导弹整合成本与时间表尚未敲定。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2F5b4fb97dc631e9a8ca63fc1856cdcde4.jpg&q=75" alt="卡立诺丁否认艘LCS不具作战能力 称配备多种武器系统"></div><p align="center"><em>卡立诺丁否认艘LCS不具作战能力 称配备多种武器系统</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/5b4fb97dc631e9a8ca63fc1856cdcde4.jpg?w=800&ssl=1&quality=75" alt="卡立诺丁否认艘LCS不具作战能力 称配备多种武器系统"></div><p align="center"><em>卡立诺丁否认艘LCS不具作战能力 称配备多种武器系统</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2022%2F10%2F9f661f899651047c248996ed2edc5335.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2022/10/9f661f899651047c248996ed2edc5335.jpg?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡16日讯）国防部长拿督斯里卡立诺丁否认，预定于明年交付的首艘滨海战斗舰（LCS）将不具备作战能力。
 
@@ -978,57 +1096,59 @@ NSRC成立于2022年10月，负责对网络金融诈骗协调迅速行动，包�
 
 他估计，将土耳其阿特马卡反舰导弹整合至舰艇作战管理系统，可能至少需要两年，因为发射装置、火控系统及电子系统的相容性，都必须经过测试与验证。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F21d95a3b1272abf141837b73c208bc9c.jpg&q=75" alt="7名菲籍持械分子闯拿笃被捕 武装部队加强海域巡逻"></div><p align="center"><em>7名菲籍持械分子闯拿笃被捕 武装部队加强海域巡逻</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/21d95a3b1272abf141837b73c208bc9c.jpg?w=800&ssl=1&quality=75" alt="7名菲籍持械分子闯拿笃被捕 武装部队加强海域巡逻"></div><p align="center"><em>7名菲籍持械分子闯拿笃被捕 武装部队加强海域巡逻</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F6ea2343de95b9ebfcf8bc12618cedfb4.jpg&q=75" alt="携枪闯大马海域遭逮 7菲律宾人两穿菲警制服"></div><p align="center"><em>携枪闯大马海域遭逮 7菲律宾人两穿菲警制服</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/6ea2343de95b9ebfcf8bc12618cedfb4.jpg?w=800&ssl=1&quality=65" alt="携枪闯大马海域遭逮 7菲律宾人两穿菲警制服"></div><p align="center"><em>携枪闯大马海域遭逮 7菲律宾人两穿菲警制服</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2F9d5a8872c9c4e8f51c1b41d407bca624.jpg&q=75" alt="卡立诺丁：应对东北季候风 武装部队5234军人严阵以待"></div><p align="center"><em>卡立诺丁：应对东北季候风 武装部队5234军人严阵以待</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/09/9d5a8872c9c4e8f51c1b41d407bca624.jpg?w=800&ssl=1&quality=75" alt="卡立诺丁：应对东北季候风 武装部队5234军人严阵以待"></div><p align="center"><em>卡立诺丁：应对东北季候风 武装部队5234军人严阵以待</em></p>
 
 標籤：战斗舰、卡立诺丁
 
 
 ---
-### 移民局凌晨突击卡尤阿拉组屋 255外籍人士落网
+### 班登柏兰岭废置车问题严重 MPAJ执法组拖走8辆
 
-*2026-12-16 03:55｜雪兰莪媒体团队*
+*2026-12-16 04:55｜雪兰莪媒体团队*
 
-移民局凌晨突击八打灵再也卡尤阿拉组屋，检查558单位查验835人，扣留255名外籍人士，印尼籍占180人。
+安邦再也市议会在班登柏兰岭展开取缔行动，拖走8辆废置车辆，促车主妥善处理车辆，勿随意丢弃公共区域。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F6729482bf69725a0bccc6688ed044f8c.jpg&q=75" alt="移民局凌晨突击卡尤阿拉组屋 255外籍人士落网"></div><p align="center"><em>移民局凌晨突击卡尤阿拉组屋 255外籍人士落网</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/fad9be04fe947ee4033077a599014965.jpg?w=800&ssl=1&quality=75" alt="班登柏兰岭废置车问题严重 MPAJ执法组拖走8辆"></div><p align="center"><em>班登柏兰岭废置车问题严重 MPAJ执法组拖走8辆</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F1f9852a585febfddffebb44582e1d75e.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/1d4178da19314ebb710db491572b9eb0.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fc9e5867ae1c9b0e27be237db62193df7.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/17497ff517d34969b73cf510dbe71b9d.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fdab32b8ecd5839b2e3de155ddae364ef.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/597f6ce8ce2be0d92e52829fc4a6a16b.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fb750a3caf15417d45978f68f5c446d85.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/816272a42dcc9ad260658093f13d096a.jpg?w=800&ssl=1&quality=75"></div>
 
-（莎阿南16日讯）大马移民局今日凌晨在八打灵再也百乐镇（Damansara Utama）的卡尤阿拉组屋（Rumah Pangsa Kayu Ara）展开大规模联合取缔行动，共扣留255名外籍人士。
+（莎阿南16日讯）安邦再也市议会（MPAJ）昨日在班登柏兰岭（Pandan Perdana）一带展开取缔行动，当场拖走8辆废置车辆。
 
-据《每日新闻》报道，行动于凌晨1时40分开始，持续至清晨约5时。执法人员共检查当地558个住宅单位，并查验835人的身份。
+这项行动由安邦再也市议会执法组主导，旨在严厉打击当地日益严重的废置车问题。
 
-移民局执法组主任拿督巴斯里（Basri Othman）在现场受访时表示，当局接获民众投诉，指该组屋区已成为外籍人士，尤其是印尼籍人士的聚集地。情报组随后展开侦察，核实情况属实后，当局随即部署突击行动。
+市议会指出，采取拖车行动是为了防止废置车辆长期霸占空间，进而破坏周边环境的卫生、公共安全及整体舒适度。
 
-被扣留的255人中，印尼籍人士占大多数，共180人；其余包括30名孟加拉籍、20名缅甸籍、10名尼泊尔籍、10名巴基斯坦籍及5名印度籍人士。
+“执法人员在行动中共拖走8辆废置车，以解决这些车辆对环境卫生、安全及舒适度带来的负面影响。”
 
-此次行动共动员140名来自多个机构的官员及执法人员，参与单位包括国民登记局（JPN）和大马消拯局。
+安邦再也市议会借此敦促所有车主负起应有责任，妥善处理个人车辆，切勿将其随意丢弃或长期无人看管地停放在公共区域。
 
-国防科学与技术研究院（STRIDE）官员也出动墙后人体探测系统（MANDEX），配合移民局无人机进行室内及空中侦测，协助执法人员搜寻藏匿在单位内的人员。
+当局也重申，维持整洁有序及舒适的城市环境至关重要，这不仅关乎市容，更是为了保障当地社区民众的共同利益。
 
-巴斯里补充，当局过去曾在该组屋区展开取缔，但由于周边就业机会较多，这里再次成为在附近工作的外籍人士首选落脚点。
+可回收物品变卖抵门牌税 安邦再也居民1231前可赶末班车
 
-他指出，这些外籍人士绝大多数在周边地区工作，因此该组屋区因地利之便，成为他们理想的居住地点。
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/c492c4e124004521c988c42c34ca460d.png?w=800&ssl=1&quality=75" alt="可回收物品变卖抵门牌税 安邦再也居民1231前可赶末班车"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F6b5d23506ba710c55fbc8fe9964d0df7.jpg&q=75" alt="雪州6地点展开联合取缔行动 移民局逮捕68名外籍人士"></div><p align="center"><em>雪州6地点展开联合取缔行动 移民局逮捕68名外籍人士</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/529248b17468c656b8d49642a1d45b68.jpg?w=800&ssl=1&quality=75" alt="安邦再也市会检查商家执照 开出9张罚单"></div><p align="center"><em>安邦再也市会检查商家执照 开出9张罚单</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F07%2F3b0656cf8f1a2ffebad28920e5357bde.webp&q=75" alt="龙溪外籍人士聚集地卷土重来 移民局严密监督"></div><p align="center"><em>龙溪外籍人士聚集地卷土重来 移民局严密监督</em></p>
+人行天桥地板受损·屋顶漏水 安邦市会展开维修至月尾完工
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2024%2F01%2F50e861866e2cfe3a2a18830c732a69cd.jpg&q=75" alt="移民局旧巴生路取缔 无人机追踪扣347外籍人士"></div><p align="center"><em>移民局旧巴生路取缔 无人机追踪扣347外籍人士</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/03/bf015fd6e7408fd5423b4f4f3a2e1716.webp?w=800&ssl=1&quality=75" alt="人行天桥地板受损·屋顶漏水 安邦市会展开维修至月尾完工"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F9c7801f5b5145b9758063407f26b97f3.jpg&q=70" alt="大马次阶遣返行动 遣返1450缅被扣者"></div><p align="center"><em>大马次阶遣返行动 遣返1450缅被扣者</em></p>
+班登英达斥930万提升道路 冀舒缓居民塞车梦魇
 
-標籤：移民局、外籍人士
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/a1086d4daf2b024e8671d52aa47aa2d8.jpg?w=800&ssl=1&quality=75" alt="班登英达斥930万提升道路 冀舒缓居民塞车梦魇"></div>
+
+標籤：安邦再也市议会、汽车、废置
 
 
 ---
@@ -1184,7 +1304,7 @@ NSRC成立于2022年10月，负责对网络金融诈骗协调迅速行动，包�
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/d25229bbff4e8ce2281a317725a38ae4.jpg?w=800&ssl=1&quality=75" alt="截至今午1时 梳邦水灾接91宗报案"></div><p align="center"><em>截至今午1时 梳邦水灾接91宗报案</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fa5088190b8aff2e9d272a16f38ad1d00.jpg&q=75" alt="雪州借鉴荷兰“还地于河”概念 降低低洼区水灾风险"></div><p align="center"><em>雪州借鉴荷兰“还地于河”概念 降低低洼区水灾风险</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/a5088190b8aff2e9d272a16f38ad1d00.jpg?w=800&ssl=1&quality=75" alt="雪州借鉴荷兰“还地于河”概念 降低低洼区水灾风险"></div><p align="center"><em>雪州借鉴荷兰“还地于河”概念 降低低洼区水灾风险</em></p>
 
 標籤：梳邦马来甘榜、水灾、依兹汉、微型隧道
 
@@ -1196,9 +1316,9 @@ NSRC成立于2022年10月，负责对网络金融诈骗协调迅速行动，包�
 
 雪州首办2026年最佳清真食品与饮料奖，140份申请筛选出40名参赛者，助业者将产品推向国际市场。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fd89f42343861dd5dae4354c902514d27.jpg&q=75" alt="雪州首办最佳清真食品与饮料奖 助业者进军国际市场"></div><p align="center"><em>雪州首办最佳清真食品与饮料奖 助业者进军国际市场</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/d89f42343861dd5dae4354c902514d27.jpg?w=800&ssl=1&quality=75" alt="雪州首办最佳清真食品与饮料奖 助业者进军国际市场"></div><p align="center"><em>雪州首办最佳清真食品与饮料奖 助业者进军国际市场</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F7a0830865b4592310780f3bf5c56a9cc.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/7a0830865b4592310780f3bf5c56a9cc.jpg?w=800&ssl=1&quality=75"></div>
 
 （莎阿南16日讯）雪兰莪州政府今年举办“2026年最佳清真食品与饮料奖”，为推动雪州清真产品进军国际市场，提供全新平台。
 
@@ -1220,7 +1340,7 @@ NSRC成立于2022年10月，负责对网络金融诈骗协调迅速行动，包�
 
 “接下来的挑战是，他们如何实现产品大规模生产，以及获得生产、营销和产品拓展所需的融资。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F4f4c07dfba74d15a6421dd9d47bfb919.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/4f4c07dfba74d15a6421dd9d47bfb919.jpg?w=800&ssl=1&quality=75"></div>
 
 他补充，这项奖项将成为年度活动，以便进一步推动雪州清真产业生态系统的发展。
 
@@ -1228,15 +1348,15 @@ NSRC成立于2022年10月，负责对网络金融诈骗协调迅速行动，包�
 
 “如果他们面对资金不足的问题，我们有EXIM Bank协助提供周转资金、融资，以及缩短信贷期限所造成的资金缺口，以免加重企业家的负担。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F064b71fdb00da3cea5da6b9ef8bb8f19.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/064b71fdb00da3cea5da6b9ef8bb8f19.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2F8f03cd0acc7b9870c119e502873725bc.jpg&q=75" alt="乡村部申请4000万财案拨款 助1000企业家进军清真产业"></div><p align="center"><em>乡村部申请4000万财案拨款 助1000企业家进军清真产业</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/8f03cd0acc7b9870c119e502873725bc.jpg?w=800&ssl=1&quality=75" alt="乡村部申请4000万财案拨款 助1000企业家进军清真产业"></div><p align="center"><em>乡村部申请4000万财案拨款 助1000企业家进军清真产业</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2Fff744c7d7e73f1e90d8734d9e44d2187.jpg&q=75" alt="MIHAS成清真招商平台 各国看好大马发展潜力"></div><p align="center"><em>MIHAS成清真招商平台 各国看好大马发展潜力</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/09/ff744c7d7e73f1e90d8734d9e44d2187.jpg?w=800&ssl=1&quality=75" alt="MIHAS成清真招商平台 各国看好大马发展潜力"></div><p align="center"><em>MIHAS成清真招商平台 各国看好大马发展潜力</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F09%2F9055fa310cfb11c4453618244a3a5a20.jpg&q=75" alt="逾500国际买家齐聚MIHAS 大马扩大清真产品全球商机"></div><p align="center"><em>逾500国际买家齐聚MIHAS 大马扩大清真产品全球商机</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/09/9055fa310cfb11c4453618244a3a5a20.jpg?w=800&ssl=1&quality=75" alt="逾500国际买家齐聚MIHAS 大马扩大清真产品全球商机"></div><p align="center"><em>逾500国际买家齐聚MIHAS 大马扩大清真产品全球商机</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2Fb81ff43923e693829db3fe8128d54cd4.jpg&q=75" alt="马印清真贸易料增至293亿美元"></div><p align="center"><em>马印清真贸易料增至293亿美元</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/b81ff43923e693829db3fe8128d54cd4.jpg?w=800&ssl=1&quality=75" alt="马印清真贸易料增至293亿美元"></div><p align="center"><em>马印清真贸易料增至293亿美元</em></p>
 
 標籤：清真产业、奖项、法米亚、国际市场
 
@@ -1248,7 +1368,7 @@ NSRC成立于2022年10月，负责对网络金融诈骗协调迅速行动，包�
 
 巴生柏兰镇高层住宅项目引居民反对，巴生皇城市政厅设多项严格条件，发展商须落实后才获规划准证。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F780a099a750123a98c3aca13091e7d37.jpg&q=75" alt="巴生柏兰镇项目引居民反对 MBDK设多项严格条件"></div><p align="center"><em>巴生柏兰镇项目引居民反对 MBDK设多项严格条件</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/780a099a750123a98c3aca13091e7d37.jpg?w=800&ssl=1&quality=75" alt="巴生柏兰镇项目引居民反对 MBDK设多项严格条件"></div><p align="center"><em>巴生柏兰镇项目引居民反对 MBDK设多项严格条件</em></p>
 
 （莎阿南16日讯）在周边居民对发展计划提出反对后，巴生皇城市政厅（MBDK）向巴生柏兰镇（Bandar Parklands）一项高层住宅项目的发展商设下多项严格条件，涵盖道路与泊车设施提升、蓄水池建设，以及遵守供水单位的技术要求等。
 
@@ -1266,7 +1386,7 @@ NSRC成立于2022年10月，负责对网络金融诈骗协调迅速行动，包�
 
 她补充，当局也建议兴建有盖人行道，连接该项目与佐汉斯迪亚轻快铁站（LRT Johan Setia）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F1f43b5c78329d65a4c6ae7bf8b1f4057.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/1f43b5c78329d65a4c6ae7bf8b1f4057.jpg?w=800&ssl=1&quality=75"></div>
 
 在防洪方面，尤斯丽娜指出，发展商必须就蓄水池容量开展专项研究，以应对突发水灾风险。
 
@@ -1280,13 +1400,13 @@ NSRC成立于2022年10月，负责对网络金融诈骗协调迅速行动，包�
 
 她重申，市政厅致力于推动有规划、负责任的城市发展，并将当地社区的福祉置于首位。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F6bfc6cf51e67775b1a262db9671d56b9.jpg&q=75" alt="巴生市政厅CCTV奏效 首11月侦破115宗丢垃圾案"></div><p align="center"><em>巴生市政厅CCTV奏效 首11月侦破115宗丢垃圾案</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/6bfc6cf51e67775b1a262db9671d56b9.jpg?w=800&ssl=1&quality=75" alt="巴生市政厅CCTV奏效 首11月侦破115宗丢垃圾案"></div><p align="center"><em>巴生市政厅CCTV奏效 首11月侦破115宗丢垃圾案</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F5f93df0b541779bd1c3ef18cf0d3399d.jpg&q=75" alt="巴生绿林城镇取缔违规餐厅 开6罚单发2吊销执照通知"></div><p align="center"><em>巴生绿林城镇取缔违规餐厅 开6罚单发2吊销执照通知</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/5f93df0b541779bd1c3ef18cf0d3399d.jpg?w=800&ssl=1&quality=75" alt="巴生绿林城镇取缔违规餐厅 开6罚单发2吊销执照通知"></div><p align="center"><em>巴生绿林城镇取缔违规餐厅 开6罚单发2吊销执照通知</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F3c0c37657f71863098e067973d069bed.jpg&q=75" alt="巴生市厅拆店屋天台违建棚屋 现场恶臭扰民"></div><p align="center"><em>巴生市厅拆店屋天台违建棚屋 现场恶臭扰民</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/3c0c37657f71863098e067973d069bed.jpg?w=800&ssl=1&quality=75" alt="巴生市厅拆店屋天台违建棚屋 现场恶臭扰民"></div><p align="center"><em>巴生市厅拆店屋天台违建棚屋 现场恶臭扰民</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2F0c724364a8fe9c040d751c054f985e8d.jpg&q=75" alt="不只收垃圾发执照 巴生皇城市厅让学生提早认识PBT"></div><p align="center"><em>不只收垃圾发执照 巴生皇城市厅让学生提早认识PBT</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/0c724364a8fe9c040d751c054f985e8d.jpg?w=800&ssl=1&quality=75" alt="不只收垃圾发执照 巴生皇城市厅让学生提早认识PBT"></div><p align="center"><em>不只收垃圾发执照 巴生皇城市厅让学生提早认识PBT</em></p>
 
 標籤：巴生柏兰镇、巴生皇城市政厅、住宅项目
 
@@ -1298,9 +1418,9 @@ NSRC成立于2022年10月，负责对网络金融诈骗协调迅速行动，包�
 
 雪州研究强制新发展项目及采石场设蓄水池，借鉴中国“海绵城市”概念从源头管理雨水，降低闪电水灾风险。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F819b9318deedc1c8737c4acbee17db75.png&q=75" alt="雪州探讨海绵城市概念 拟强制新发展区采石场设蓄水池"></div><p align="center"><em>雪州探讨海绵城市概念 拟强制新发展区采石场设蓄水池</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/819b9318deedc1c8737c4acbee17db75.png?w=800&ssl=1&quality=75" alt="雪州探讨海绵城市概念 拟强制新发展区采石场设蓄水池"></div><p align="center"><em>雪州探讨海绵城市概念 拟强制新发展区采石场设蓄水池</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fselangorkini.my%2Fwp-content%2Fuploads%2F2014%2F06%2Fkuari1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/wp-content/uploads/2014/06/kuari1.jpg?w=800&quality=75"></div>
 
 （莎阿南16日讯）雪兰莪州政府正研究一项建议，即强制新发展项目及采石场设置蓄水池，致力降低雪州发生闪电水灾的风险。
 
@@ -1314,7 +1434,7 @@ NSRC成立于2022年10月，负责对网络金融诈骗协调迅速行动，包�
 
 “我们将在特别工作坊上讨论有关事项，并提呈作为雪州政策。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F4f305074e2e3fd4edee694f6e34bf0fa.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/4f305074e2e3fd4edee694f6e34bf0fa.jpg?w=800&ssl=1&quality=75"></div>
 
 他昨日在雪州政府大厦出席防洪措施进展监督会议后，向媒体如上表示。
 
@@ -1328,11 +1448,11 @@ NSRC成立于2022年10月，负责对网络金融诈骗协调迅速行动，包�
 
 他说，雪州政府向来积极寻求可落实的新方案，以协助解决与尽量减轻水灾问题，尤其是闪电水灾。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fb30bb19747a291fe6c7dbad049430c1e.jpg&q=75" alt="雪州拨1300万提升莎阿南两蓄水池 依兹汉：降低武吉拉惹水灾风险"></div><p align="center"><em>雪州拨1300万提升莎阿南两蓄水池 依兹汉：降低武吉拉惹水灾风险</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/b30bb19747a291fe6c7dbad049430c1e.jpg?w=800&ssl=1&quality=75" alt="雪州拨1300万提升莎阿南两蓄水池 依兹汉：降低武吉拉惹水灾风险"></div><p align="center"><em>雪州拨1300万提升莎阿南两蓄水池 依兹汉：降低武吉拉惹水灾风险</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F172e0cf42ea9c742ce7aebab8a242478.jpg&q=15" alt="休闲湖变蓄洪池 莎阿南第7区率先落实"></div><p align="center"><em>休闲湖变蓄洪池 莎阿南第7区率先落实</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/172e0cf42ea9c742ce7aebab8a242478.jpg?w=800&ssl=1&quality=35" alt="休闲湖变蓄洪池 莎阿南第7区率先落实"></div><p align="center"><em>休闲湖变蓄洪池 莎阿南第7区率先落实</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fe218c137e55ad1e6e6dfd34883d40d44.png&q=75" alt="雪州政府新规定 任何发展项目须先建蓄水池"></div><p align="center"><em>雪州政府新规定 任何发展项目须先建蓄水池</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/e218c137e55ad1e6e6dfd34883d40d44.png?w=800&ssl=1&quality=75" alt="雪州政府新规定 任何发展项目须先建蓄水池"></div><p align="center"><em>雪州政府新规定 任何发展项目须先建蓄水池</em></p>
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/06/924dd65f9376e09ac65a64869d724225.webp?w=800&ssl=1&quality=75" alt="疑从船上滑落蓄水池 10岁哥哥施救不果5岁男童溺毙"></div><p align="center"><em>疑从船上滑落蓄水池 10岁哥哥施救不果5岁男童溺毙</em></p>
 
@@ -1344,7 +1464,7 @@ NSRC成立于2022年10月，负责对网络金融诈骗协调迅速行动，包�
 
 *2026-12-16 01:50｜Nadhirah Fattah*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fa5088190b8aff2e9d272a16f38ad1d00.jpg&q=75" alt="雪州借鉴荷兰“还地于河”概念 降低低洼区水灾风险"></div><p align="center"><em>雪州借鉴荷兰“还地于河”概念 降低低洼区水灾风险</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/a5088190b8aff2e9d272a16f38ad1d00.jpg?w=800&ssl=1&quality=75" alt="雪州借鉴荷兰“还地于河”概念 降低低洼区水灾风险"></div><p align="center"><em>雪州借鉴荷兰“还地于河”概念 降低低洼区水灾风险</em></p>
 
 （莎阿南16日讯）雪兰莪州政府将引进源自荷兰的“还地于河”（Room for Rivers，也可称河流空间）治水概念，以降低水灾，尤其是低洼地区的水灾发生风险。
 
@@ -1372,13 +1492,13 @@ NSRC成立于2022年10月，负责对网络金融诈骗协调迅速行动，包�
 
 他说，若有关地区涉及私人地，州政府可能需要展开土地征用程序，但现阶段将优先在政府地落实“还地于河”计划。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F04%2Feb08daa94408797f09b2f9e39167fdae.jpg&q=75" alt="降雨量是荷兰近四倍！雪州治水技术需因地制宜调整"></div><p align="center"><em>降雨量是荷兰近四倍！雪州治水技术需因地制宜调整</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/04/eb08daa94408797f09b2f9e39167fdae.jpg?w=800&ssl=1&quality=75" alt="降雨量是荷兰近四倍！雪州治水技术需因地制宜调整"></div><p align="center"><em>降雨量是荷兰近四倍！雪州治水技术需因地制宜调整</em></p>
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/e5ea1ded254c743258a848058d9b4147.jpg?w=800&ssl=1&quality=75" alt="梳邦马来甘榜水灾频传 雪州拟建微型隧道防河水倒灌"></div><p align="center"><em>梳邦马来甘榜水灾频传 雪州拟建微型隧道防河水倒灌</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F4f305074e2e3fd4edee694f6e34bf0fa.jpg&q=75" alt="雪州明年1月办跨部门工作坊 探讨源头防洪新措施"></div><p align="center"><em>雪州明年1月办跨部门工作坊 探讨源头防洪新措施</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/4f305074e2e3fd4edee694f6e34bf0fa.jpg?w=800&ssl=1&quality=75" alt="雪州明年1月办跨部门工作坊 探讨源头防洪新措施"></div><p align="center"><em>雪州明年1月办跨部门工作坊 探讨源头防洪新措施</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2Fa4527f3b4a1ece34f673a7db183c1937.jpg&q=75" alt="黄思汉率团访荷兰 探讨半导体及AI合作"></div><p align="center"><em>黄思汉率团访荷兰 探讨半导体及AI合作</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/09/a4527f3b4a1ece34f673a7db183c1937.jpg?w=800&ssl=1&quality=75" alt="黄思汉率团访荷兰 探讨半导体及AI合作"></div><p align="center"><em>黄思汉率团访荷兰 探讨半导体及AI合作</em></p>
 
 標籤：还地于河、荷兰、治水、低洼、水灾、依兹汉
 
@@ -1390,9 +1510,9 @@ NSRC成立于2022年10月，负责对网络金融诈骗协调迅速行动，包�
 
 士拉央市议会联合国家房屋局等机构，实地评估甲洞帝沙一公寓斜坡侵蚀情况，商讨应对措施，保障居民安全。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F7e55523a424761b372173a9f730ddd99.jpg&q=75" alt="甲洞帝沙组屋斜坡侵蚀 MPS联手多机构商对策"></div><p align="center"><em>甲洞帝沙组屋斜坡侵蚀 MPS联手多机构商对策</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/7e55523a424761b372173a9f730ddd99.jpg?w=800&ssl=1&quality=75" alt="甲洞帝沙组屋斜坡侵蚀 MPS联手多机构商对策"></div><p align="center"><em>甲洞帝沙组屋斜坡侵蚀 MPS联手多机构商对策</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F661683bb6bb839aab56ea4ec00974560.jpg&q=65"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/661683bb6bb839aab56ea4ec00974560.jpg?w=800&ssl=1&quality=70"></div>
 
 （莎阿南16日讯）士拉央市议会（MPS）联合相关政府机构，实地评估甲洞帝沙第一期组屋（Pangsapuri Kos Rendah Desa Satu）的斜坡侵蚀情况，并商讨应对措施，以保障居民安全。
 
@@ -1400,7 +1520,7 @@ NSRC成立于2022年10月，负责对网络金融诈骗协调迅速行动，包�
 
 国家房屋局（JPN）总监陈亚旺（Tan Awang Besar）也亲自参与视察。期间，士拉央市议会工程局主任沙夫诺艾迪（Shaiful Nor Adli Mohd Jaya）向在场人员详细汇报有关土崩及斜坡侵蚀事件的经过。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fe1b42136c1f644dde6ebf85521a7aeb0.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/e1b42136c1f644dde6ebf85521a7aeb0.jpg?w=800&ssl=1&quality=75"></div>
 
 根据市议会资料，受侵蚀影响的山坡位于该公寓第3座前方，面向乌沙哈再也花园（Taman Usaha Jaya）第3路。
 
@@ -1408,13 +1528,13 @@ NSRC成立于2022年10月，负责对网络金融诈骗协调迅速行动，包�
 
 除国家房屋局外，参与考察的单位还包括地方政府局、房屋及地方政府部（KPKT）、雪州房屋及地产局（LPHS）、鹅唛县土地局，以及士拉央市议会多个相关部门。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F223b51c37100f559fa3e7c789b213fae.jpg&q=75" alt="甲洞巴冷刀袭警案 断腕警员出院休养"></div><p align="center"><em>甲洞巴冷刀袭警案 断腕警员出院休养</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/223b51c37100f559fa3e7c789b213fae.jpg?w=800&ssl=1&quality=75" alt="甲洞巴冷刀袭警案 断腕警员出院休养"></div><p align="center"><em>甲洞巴冷刀袭警案 断腕警员出院休养</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F05%2Fcfc5ed6ab6655a96f97122013f72e1c3.webp&q=75" alt="甲洞餐馆持刀骚乱 尼日利亚留学生认罪罚5000"></div><p align="center"><em>甲洞餐馆持刀骚乱 尼日利亚留学生认罪罚5000</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/05/cfc5ed6ab6655a96f97122013f72e1c3.webp?w=800&ssl=1&quality=75" alt="甲洞餐馆持刀骚乱 尼日利亚留学生认罪罚5000"></div><p align="center"><em>甲洞餐馆持刀骚乱 尼日利亚留学生认罪罚5000</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F1572db94712fceefe83d04faad5de007.jpg&q=55" alt="甲洞土崩夺命 34岁孟籍工人遭活埋身亡"></div><p align="center"><em>甲洞土崩夺命 34岁孟籍工人遭活埋身亡</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/1572db94712fceefe83d04faad5de007.jpg?w=800&ssl=1&quality=65" alt="甲洞土崩夺命 34岁孟籍工人遭活埋身亡"></div><p align="center"><em>甲洞土崩夺命 34岁孟籍工人遭活埋身亡</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2Fd1b693cc0f819dadab1b5c15a7f9a89e.jpg&q=75" alt="持双巴冷刀袭警致断手 嫌犯遭警方击毙"></div><p align="center"><em>持双巴冷刀袭警致断手 嫌犯遭警方击毙</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/d1b693cc0f819dadab1b5c15a7f9a89e.jpg?w=800&ssl=1&quality=75" alt="持双巴冷刀袭警致断手 嫌犯遭警方击毙"></div><p align="center"><em>持双巴冷刀袭警致断手 嫌犯遭警方击毙</em></p>
 
 標籤：甲洞、士拉央市会
 
@@ -1426,9 +1546,9 @@ NSRC成立于2022年10月，负责对网络金融诈骗协调迅速行动，包�
 
 鹅唛－乌鲁冷岳地质公园（GHL Geopark）于今年10月的重新评估中，取得令人鼓舞的成绩，成功保留国家地质公园的地位。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fbb8fb5ec04eae3b5e590097a88e6cbb6.jpg&q=75" alt="鹅唛－乌冷地质公园保国家地位 朝2028年申遗迈进"></div><p align="center"><em>鹅唛－乌冷地质公园保国家地位 朝2028年申遗迈进</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/bb8fb5ec04eae3b5e590097a88e6cbb6.jpg?w=800&ssl=1&quality=75" alt="鹅唛－乌冷地质公园保国家地位 朝2028年申遗迈进"></div><p align="center"><em>鹅唛－乌冷地质公园保国家地位 朝2028年申遗迈进</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2F999589352e9a5506f3874492e5b320e8.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/999589352e9a5506f3874492e5b320e8.png?w=800&ssl=1&quality=75"></div>
 
 （莎阿南16日讯）鹅唛－乌鲁冷岳地质公园（GHL Geopark）在今年10月的重新评估中取得令人鼓舞的成绩，成功保留国家地质公园的地位，为2028年申报联合国教科文组织世界地质公园（UNESCO Global Geopark）迈出重要一步。
 
@@ -1464,13 +1584,13 @@ NSRC成立于2022年10月，负责对网络金融诈骗协调迅速行动，包�
 
 评估工作由荣休教授费利斯东古博士担任评估小组主席，并由玛德琳乔治保及弗雷多林贾维诺担任观察员。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2Fd9c2512b70787df2a09a0a7ae272e5e2.jpg&q=75" alt="鹅唛乌冷地质公园复审获“绿卡” 保持国家地质公园地位"></div><p align="center"><em>鹅唛乌冷地质公园复审获“绿卡” 保持国家地质公园地位</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/d9c2512b70787df2a09a0a7ae272e5e2.jpg?w=800&ssl=1&quality=75" alt="鹅唛乌冷地质公园复审获“绿卡” 保持国家地质公园地位"></div><p align="center"><em>鹅唛乌冷地质公园复审获“绿卡” 保持国家地质公园地位</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2F4fddfbc9874bc6a4e5325922c145c5f9.jpg&q=75" alt="黄瑞林：鹅唛-乌冷地质公园发展 兼顾保育与民生"></div><p align="center"><em>黄瑞林：鹅唛-乌冷地质公园发展 兼顾保育与民生</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/4fddfbc9874bc6a4e5325922c145c5f9.jpg?w=800&ssl=1&quality=75" alt="黄瑞林：鹅唛-乌冷地质公园发展 兼顾保育与民生"></div><p align="center"><em>黄瑞林：鹅唛-乌冷地质公园发展 兼顾保育与民生</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2F7122eaae86abef600c02ec83d1264c80.jpg&q=75" alt="鹅唛乌冷地质公园启动重新评估 雪州放眼迈向国际认可"></div><p align="center"><em>鹅唛乌冷地质公园启动重新评估 雪州放眼迈向国际认可</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/7122eaae86abef600c02ec83d1264c80.jpg?w=800&ssl=1&quality=75" alt="鹅唛乌冷地质公园启动重新评估 雪州放眼迈向国际认可"></div><p align="center"><em>鹅唛乌冷地质公园启动重新评估 雪州放眼迈向国际认可</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F5f19ebc9f36e68c007546031b6515319.jpg&q=75" alt="大臣鼓励办更多本地活动 加强雪州经济和旅游业"></div><p align="center"><em>大臣鼓励办更多本地活动 加强雪州经济和旅游业</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/5f19ebc9f36e68c007546031b6515319.jpg?w=800&ssl=1&quality=75" alt="大臣鼓励办更多本地活动 加强雪州经济和旅游业"></div><p align="center"><em>大臣鼓励办更多本地活动 加强雪州经济和旅游业</em></p>
 
 標籤：鹅唛-乌鲁冷岳地质公园、雪州旅游局、评估
 
@@ -1482,9 +1602,9 @@ NSRC成立于2022年10月，负责对网络金融诈骗协调迅速行动，包�
 
 梳邦机场周边噪音污染持续20年，法米亚建议安装声学传感器并加强飞机引擎测试管制，措施预计2027年首季公布。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2021%2F05%2F692babeb54eb8584dd216886b8fc8ff1.jpg&q=75" alt="梳邦机场噪音扰民20年 法米亚建议装声学传感器加强管制"></div><p align="center"><em>梳邦机场噪音扰民20年 法米亚建议装声学传感器加强管制</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2021/05/692babeb54eb8584dd216886b8fc8ff1.jpg?w=800&ssl=1&quality=75" alt="梳邦机场噪音扰民20年 法米亚建议装声学传感器加强管制"></div><p align="center"><em>梳邦机场噪音扰民20年 法米亚建议装声学传感器加强管制</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F4f4c07dfba74d15a6421dd9d47bfb919.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/4f4c07dfba74d15a6421dd9d47bfb919.jpg?w=800&ssl=1&quality=75"></div>
 
 （莎阿南16日讯）雪兰莪伊斯兰及创新行政议员法米亚指出，安装声学传感器，并对飞机引擎测试实施更严格的管制机制，是解决梳邦机场周边噪音污染问题的建议方案之一。
 
@@ -1506,13 +1626,13 @@ NSRC成立于2022年10月，负责对网络金融诈骗协调迅速行动，包�
 
 身兼斯里斯迪亚区州议员的法米亚表示，雪州政府正致力在航空航天工业发展与居民福祉之间，取得平衡。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2F88bfa104a3d9f57142d099631e795524.jpg&q=75" alt="梳邦机场增4条国内外航线 直飞峇厘岛印度等地"></div><p align="center"><em>梳邦机场增4条国内外航线 直飞峇厘岛印度等地</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/88bfa104a3d9f57142d099631e795524.jpg?w=800&ssl=1&quality=75" alt="梳邦机场增4条国内外航线 直飞峇厘岛印度等地"></div><p align="center"><em>梳邦机场增4条国内外航线 直飞峇厘岛印度等地</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F7ccd9f45ef98a601633cecaec36acb29.jpg&q=75" alt="梳邦机场直升机失火 民航局：航班暂停"></div><p align="center"><em>梳邦机场直升机失火 民航局：航班暂停</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/7ccd9f45ef98a601633cecaec36acb29.jpg?w=800&ssl=1&quality=75" alt="梳邦机场直升机失火 民航局：航班暂停"></div><p align="center"><em>梳邦机场直升机失火 民航局：航班暂停</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F306c545d166facce1c2b516f42aece8c.jpg&q=75" alt="直升机维修后测试引擎突起火 造成一伤及3人及时逃生"></div><p align="center"><em>直升机维修后测试引擎突起火 造成一伤及3人及时逃生</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/306c545d166facce1c2b516f42aece8c.jpg?w=800&ssl=1&quality=75" alt="直升机维修后测试引擎突起火 造成一伤及3人及时逃生"></div><p align="center"><em>直升机维修后测试引擎突起火 造成一伤及3人及时逃生</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2Fa096e847911ed430014b579bb55e475c.jpg&q=75" alt="借三井经验提升梳邦航空枢纽 MAHB投资8000万建货运中心"></div><p align="center"><em>借三井经验提升梳邦航空枢纽 MAHB投资8000万建货运中心</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/a096e847911ed430014b579bb55e475c.jpg?w=800&ssl=1&quality=75" alt="借三井经验提升梳邦航空枢纽 MAHB投资8000万建货运中心"></div><p align="center"><em>借三井经验提升梳邦航空枢纽 MAHB投资8000万建货运中心</em></p>
 
 標籤：梳邦机场、噪音污染、法米亚
 
@@ -1524,11 +1644,11 @@ NSRC成立于2022年10月，负责对网络金融诈骗协调迅速行动，包�
 
 雪州政府明年1月办工作坊，研究强制新发展区建蓄水池、采石场设蓄水设施及扩大河流空间概念等防洪方案。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F4f305074e2e3fd4edee694f6e34bf0fa.jpg&q=75" alt="雪州明年1月办跨部门工作坊 探讨源头防洪新措施"></div><p align="center"><em>雪州明年1月办跨部门工作坊 探讨源头防洪新措施</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/4f305074e2e3fd4edee694f6e34bf0fa.jpg?w=800&ssl=1&quality=75" alt="雪州明年1月办跨部门工作坊 探讨源头防洪新措施"></div><p align="center"><em>雪州明年1月办跨部门工作坊 探讨源头防洪新措施</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fa5088190b8aff2e9d272a16f38ad1d00.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/a5088190b8aff2e9d272a16f38ad1d00.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F4cf349198c3aa50e5275e2d22a85a905.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/4cf349198c3aa50e5275e2d22a85a905.jpg?w=800&ssl=1&quality=75"></div>
 
 （莎阿南16日讯）雪兰莪州政府将于明年1月举办为期一天的跨部门工作坊，探讨更积极、具前瞻性的防范措施，以减轻州内突发水灾造成的影响。
 
@@ -1552,7 +1672,7 @@ NSRC成立于2022年10月，负责对网络金融诈骗协调迅速行动，包�
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/05/afcd00b22364d55472fd170002e61c65.jpg?w=800&ssl=1&quality=75" alt="阿米鲁丁：乌鲁冷岳防洪见效 加快推进高风险区治水"></div><p align="center"><em>阿米鲁丁：乌鲁冷岳防洪见效 加快推进高风险区治水</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2Fb12986129196b0225beca6585fbd8606.jpg&q=75" alt="雪州复查已批发展项目 确保工地落实防洪措施"></div><p align="center"><em>雪州复查已批发展项目 确保工地落实防洪措施</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/b12986129196b0225beca6585fbd8606.jpg?w=800&ssl=1&quality=75" alt="雪州复查已批发展项目 确保工地落实防洪措施"></div><p align="center"><em>雪州复查已批发展项目 确保工地落实防洪措施</em></p>
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/e5ea1ded254c743258a848058d9b4147.jpg?w=800&ssl=1&quality=75" alt="梳邦马来甘榜水灾频传 雪州拟建微型隧道防河水倒灌"></div><p align="center"><em>梳邦马来甘榜水灾频传 雪州拟建微型隧道防河水倒灌</em></p>
 
@@ -1564,7 +1684,7 @@ NSRC成立于2022年10月，负责对网络金融诈骗协调迅速行动，包�
 
 *2026-12-16 00:30｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F05%2F132b7b44d8d0350a5007a51ba3c323ec.jpg&q=75" alt="雪州4地点今日大平卖 12种超值商品待采购"></div><p align="center"><em>雪州4地点今日大平卖 12种超值商品待采购</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/05/132b7b44d8d0350a5007a51ba3c323ec.jpg?w=800&ssl=1&quality=75" alt="雪州4地点今日大平卖 12种超值商品待采购"></div><p align="center"><em>雪州4地点今日大平卖 12种超值商品待采购</em></p>
 
 （莎阿南16日讯）益山慈悯市集今日移师至雪兰莪州4个地点大平卖，共有12种超值日用品与厨房食材，供民采购。
 
@@ -1574,153 +1694,27 @@ NSRC成立于2022年10月，负责对网络金融诈骗协调迅速行动，包�
 
 由雪州政府推出的“雪州人民市集”，如今与雪州国内贸易和生活成本局合作，易名为益山慈悯市集（Jualan Ehsan Rahmah）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F88e9897c40a378b614a1faed615902f1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/88e9897c40a378b614a1faed615902f1.jpg?w=800&ssl=1&quality=75"></div>
 
 市集商品新价格将从2026年1月起生效，其中小幅度调整的只有鱼，即从6令吉调至6令吉50仙，而纸尿片则是从10令吉降价至8令吉。
 
 至于其他厨房食材和商品都维持原价，即肉鸡（10令吉）、牛肉（10令吉）、一托B级鸡蛋（9令吉）、白米（12令吉）、2公斤食用油（10令吉）、面粉（2令吉）、沙丁鱼罐头（5令吉50仙）、洗衣皂（14令吉）、米粉（2令吉50仙）、饼干（3令吉）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2F1cecebc0d45667759daac8879de31168.jpg&q=75" alt="促销市集明到4地点开市 附近居民勿错过"></div><p align="center"><em>促销市集明到4地点开市 附近居民勿错过</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/1cecebc0d45667759daac8879de31168.jpg?w=800&ssl=1&quality=65" alt="促销市集明到4地点开市 附近居民勿错过"></div><p align="center"><em>促销市集明到4地点开市 附近居民勿错过</em></p>
 
 配合雪州苏丹诞辰 益山慈悯市集明起休市两天
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F3e36afd54f077c8008dda4a130d08df1.jpg&q=75" alt="配合雪州苏丹诞辰 益山慈悯市集明起休市两天"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/3e36afd54f077c8008dda4a130d08df1.jpg?w=800&ssl=1&quality=75" alt="配合雪州苏丹诞辰 益山慈悯市集明起休市两天"></div>
 
 雪州促销市集又来咯！ 4地点售12种超值日用品
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F05%2F3d5973bbc5cf0a643f41e6dedaf8ed72.jpg&q=75" alt="雪州促销市集又来咯！ 4地点售12种超值日用品"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/05/3d5973bbc5cf0a643f41e6dedaf8ed72.jpg?w=800&ssl=1&quality=75" alt="雪州促销市集又来咯！ 4地点售12种超值日用品"></div>
 
 PKPS总执行长获国际奖项提名 角逐香港LET全球领导力大奖
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F1455f2beb18fe41edaec0d8d6b87e71c.webp&q=75" alt="PKPS总执行长获国际奖项提名 角逐香港LET全球领导力大奖"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/1455f2beb18fe41edaec0d8d6b87e71c.webp?w=800&ssl=1&quality=75" alt="PKPS总执行长获国际奖项提名 角逐香港LET全球领导力大奖"></div>
 
 標籤：PKPS、益山慈悯市集
-
-
----
-### 即日起开放申请佳节购物券 助金銮区选民“过好年”
-
-*2026-12-15 12:00｜雪兰莪媒体团队*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F06ade99c3b285017667233a69d23f28f.jpg&q=30" alt="即日起开放申请佳节购物券 助金銮区选民“过好年”"></div><p align="center"><em>即日起开放申请佳节购物券 助金銮区选民“过好年”</em></p>
-
-（莎阿南15日讯）金銮州选区服务中心从即日起，开放申请 2027年农历新年佳节购物券 ，借此协助雪州人民减轻“办年货”的经济负担。
-
-金銮区州议员黄思汉今日透过脸书发文指出，随着农历新年将至，其服务中心已开放申请佳节购物券，并希望借此减轻民众办年货的负担，让雪州人“安心过好年”。
-
-他表示，申请者必须符合资格，包括必须是金銮选民、家庭月收入低于3000令吉，以及 非雪州乐龄亲善基金（MESRA）和雪州快乐生活补助金（BINGKAS）受惠者。
-
-申请所需文件包括申请者及配偶的身份证副本、申请者及配偶的薪资单或收入证明。
-
-“符合资格者可到金銮服务中心，可 按照地址 前往并提交申请。”
-
-“名额有限，额满即止。请转告身边有需要的邻居和家人！”
-
-今年，雪州政府拨款1848万令吉推行佳节购物券，比去年增加200万令吉，让9万2400名受惠者为开斋节、农历新年及屠妖节做好准备。
-
-此外，雪州政府也推出国家英雄日购物券（Baucar Jom Shopping Hari Pahlawan Negara），每名退伍军人可获得200令吉援助，惠及8317名退伍军人，总拨款达170万令吉。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2F3f5f55c8c828f2c205be1329ee70999b.jpg&q=75" alt="金銮区今派发佳节购物券 850人喜领RM200办年货！"></div><p align="center"><em>金銮区今派发佳节购物券 850人喜领RM200办年货！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2Fa94df05c5c0479008702bb4d98d9a004.jpg&q=75" alt="金銮区新春购物券开放申请 黄思汉吁符合资格家庭申请"></div><p align="center"><em>金銮区新春购物券开放申请 黄思汉吁符合资格家庭申请</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F05%2F15440b6243f33882b951c740b37fe016.jpg&q=75" alt="金銮区本周日办免费法律咨询活动 助民获取法律资讯"></div><p align="center"><em>金銮区本周日办免费法律咨询活动 助民获取法律资讯</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2Faf1d3c91c92b520a3581ffefa634c097.jpg&q=75" alt="台马艺术团体携手演出 蒲种社区艺术节周六启幕"></div><p align="center"><em>台马艺术团体携手演出 蒲种社区艺术节周六启幕</em></p>
-
-標籤：金銮区州议员、黄思汉、佳节购物券
-
-
----
-### 雪州明召集12地方政府 商讨治水·优化治理对策
-
-*2026-12-15 11:30｜蔡琦淮*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F719df6324937de6a4585f406582eab9a.jpg&q=75" alt="雪州明召集12地方政府 商讨治水·优化治理对策"></div><p align="center"><em>雪州明召集12地方政府 商讨治水·优化治理对策</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2F8a03c56626c307185cec9bc197ba750f.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2016%2F02%2Fac5576ae524cb98cfe8fd858fc6f66a0.jpg&q=75"></div>
-
-（莎阿南15日讯）雪兰莪州地方政府及旅游行政议员拿督黄瑞林指出，为应对近期频繁发生的水灾问题，地方政府常务委员会将于明日（16日）召集12个地方政府，收集治水报告并制定2027年地方政府的整体动向与规划。
-
-他表示，地方政府常务委员会将于明日（16日）召开会议，召集所有市政厅与市议会，包括各部门官员、市长与市议会主席，以商讨各项治理事务，包括水灾课题。
-
-“在明日的会议中，所有地方政府都必须提交报告，汇报各自拨出多少资金、如何更针对性且全面地与各部门协调抗洪，以及日常维修工程的落实情况与进度。”
-
-他今日接受《雪兰莪媒体》访问时说，召开该会议也旨在确保各地方政府，如何对症下药地解决水灾，同时也将拟定2027年地方政府的整体动向与规划。
-
-此外，他提及，雪州政府将从明年1月起，推动为期6个月的 地方政府民众满意度调查 ，并希望透过上述会议，探讨如何纠正与改善治理弱点，积极提高民众对地方政府表现的满意度。
-
-“我们承认，必须继续努力做得更好且全面，雪州是全国最先进的州属之一和‘火车头’，因此必须纠正和改进弱点，包括提升数码与电子化治理和各方面，唯有 透过民调 ，才能掌握民众确实的满意度。”
-
-他说，明日的会议除了谈及水灾，也涉及公共设施的卫生、休闲公园的维护工作、铁路与人行道衔接性，以及流浪动物和宠物政策。
-
-“雪州政府计划从明年起，与非政府组织（NGO）合作推动长期的 “捕捉—绝育—放回”（TNR）项目，如安排每月至少在一个地方政府的辖区内，举办绝育项目。
-
-“我们放眼在10年内，逐步且有效地控制和减少流浪动物繁殖数量。”
-
-雪州苏丹沙拉夫丁殿下 于上周六（12日）提醒州政府，尤其是地方政府，切勿在处理影响民众日常生活的问题上推卸责任，必须持续关注垃圾收集、道路维修及公共设施提升等基本民生事务。
-
-殿下指出，垃圾收集工作必须有序进行，道路必须妥善维修，其他基本设施也应持续提升，地方政府市长、主席及高级官员不能对此袖手旁观。
-
-“若问题涉及多个机构，应协调各方采取行动，不要彼此推卸责任，而是共同承担责任，确保人民的投诉获得跟进，直至问题解决。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F8395f5a7b1c81760f30e46f7a58924c8.jpg&q=75" alt="雪州定期检视地方政府表现 加强排水维护与防洪工作"></div><p align="center"><em>雪州定期检视地方政府表现 加强排水维护与防洪工作</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F6513394c1cd31c9941c93e01af8e4239.jpg&q=75" alt="雪州加强监督防洪维护工作 违令单位或受对付"></div><p align="center"><em>雪州加强监督防洪维护工作 违令单位或受对付</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2Ffca1e7499d5897dc5575ebe88a03205c.jpg&q=75" alt="土地权属不清拖累治水 市议员促厘清传统甘榜地权"></div><p align="center"><em>土地权属不清拖累治水 市议员促厘清传统甘榜地权</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fa69c57a53b4bd8225f3b78b0c370d287.jpg&q=75" alt="《黑潮》取景瓜雪渔村 黄瑞林包场邀逾600人观影"></div><p align="center"><em>《黑潮》取景瓜雪渔村 黄瑞林包场邀逾600人观影</em></p>
-
-標籤：黄瑞林、地方政府、水灾
-
-
----
-### 抢劫加影金店两男子认罪 判监9年及鞭笞3下
-
-*2026-12-15 10:48｜雪兰莪媒体团队*
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/05/e5c4eb994a41b7826a841c6844ab3631.png?w=800&ssl=1&quality=75" alt="抢劫加影金店两男子认罪 判监9年及鞭笞3下"></div><p align="center"><em>抢劫加影金店两男子认罪 判监9年及鞭笞3下</em></p>
-
-（莎阿南15日讯）两名男子上个月持巴冷刀及铁锤结伙 抢劫加影科技城一家金店 ，今日在地庭俯首认罪，各被判监禁9年及鞭笞3下。
-
-法官凯努艾丽莎宣判时指出，两名被告分别为43岁的莫哈末尤索及49岁的里扎曼莫哈末诺。
-
-法庭也谕令，两人的刑期分别从去年12月4日及5日被捕当天开始计算。
-
-根据控状，两名被告于11月27日下午2时20分，在加影科技城一家购物广场内的金店，持一把巴冷刀及一把铁锤，结伙抢劫一名40岁女子，夺走多种金饰。
-
-两人抵触刑事法典第395条文（结伙抢劫），并与同法典第397条文（持械抢劫）一并援引；一旦罪成，最高可被判监禁20年及鞭笞。
-
-较早前，副检察司努鲁依莎沙哈鲁丁要求法庭对两名被告判处较重刑罚，并强调公共利益应优先于被告个人利益。
-
-她指出，此案曾在社交媒体广泛流传，也受到媒体及公众关注，属于严重罪行。
-
-她也提及，警方充公的一辆日产轿车，是被告里扎曼以抢劫所得金饰变卖后购买。
-
-“身为父亲，被告理应成为孩子的榜样，而不是通过非法途径获取金钱或财物供养家人。”
-
-另一方面，没有律师代表的里扎曼求情时表示，他需要抚养3名仍在求学的孩子，平日担任罗厘跟车员，希望法庭轻判。
-
-莫哈末尤索则以没有固定收入为由求情，并表示自己还需照顾3名孩子及年迈父母。
-
-他说，自己在3年前因涉及与另外3人偷窃300令吉而离开警队，目前没有工作。
-
-同一案件中，43岁的另一名同伙阿兹鲁希山阿末努丁则否认相同控状。法庭批准他以1万2000令吉保释，附加条件包括定期到邻近警局报到，以及不得骚扰控方证人。
-
-此前，警方曾 逮捕3名本地男子 ，协助调查这起加影科技城金店抢劫案，案件估计损失达28万令吉。
-
-加影警区主任拿督纳兹隆阿都尤索当时指出，警方起获多件相信与案件有关的物品，包括两辆摩托车、一辆日产Teana轿车、13条金黄色项链，以及典当收据和购车收据。
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/8554de01ca4b5b36708a1b0377c884a5.webp?w=800&ssl=1&quality=75" alt="持巴冷刀铁锤抢劫加影金店 警方追缉三匪下落"></div><p align="center"><em>持巴冷刀铁锤抢劫加影金店 警方追缉三匪下落</em></p>
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/aa5c6e7e7bfc9f357dbab7bddb75f590.webp?w=800&ssl=1&quality=75" alt="金店劫案掠走28万财物 3嫌犯落网延扣5天"></div><p align="center"><em>金店劫案掠走28万财物 3嫌犯落网延扣5天</em></p>
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/2cb75eefb65cdaa8fd36169ee3ea01e1.webp?w=800&ssl=1&quality=75" alt="芙蓉金店遭3蒙面匪持斧抢劫 匪徒两分钟内掠走珠宝"></div><p align="center"><em>芙蓉金店遭3蒙面匪持斧抢劫 匪徒两分钟内掠走珠宝</em></p>
-
-標籤：加影科技城、金店、持械抢劫
 
 
 ---
@@ -1728,11 +1722,11 @@ PKPS总执行长获国际奖项提名 角逐香港LET全球领导力大奖
 
 *2025-12-04 00:30｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F11%2Ff5b9afef4fac53284785ec2276a6fcc4.jpg&q=75" alt="我们的雪州救护车 为B40群开出的生命之车"></div><p align="center"><em>我们的雪州救护车 为B40群开出的生命之车</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/11/f5b9afef4fac53284785ec2276a6fcc4.jpg?w=800&ssl=1&quality=75" alt="我们的雪州救护车 为B40群开出的生命之车"></div><p align="center"><em>我们的雪州救护车 为B40群开出的生命之车</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F11%2F3cca6245210a80f38e4fb8e1af6b58e1.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/11/3cca6245210a80f38e4fb8e1af6b58e1.png?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F11%2F30fe1c8a740d57ff60bb87df8cb1a6ea.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/11/30fe1c8a740d57ff60bb87df8cb1a6ea.png?w=800&ssl=1&quality=75"></div>
 
 当病痛来袭，能否及时送医，往往决定了生与死的距离。对低收入群体（B40）而言，这段距离，过去有时太昂贵、太遥远。如今，一项称为 “我们的雪兰莪救护车”（Ambulans Kita Selangor） 的计划，正为他们拉近这段生与死之间的距离。
 
@@ -1756,7 +1750,7 @@ PKPS总执行长获国际奖项提名 角逐香港LET全球领导力大奖
 
 “我的雪州救护车”不仅载送病人，也承载着雪州对人民健康与平等的承诺。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F11%2F5dd389aa3e5dbb8bf4704ca078e7209f.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/11/5dd389aa3e5dbb8bf4704ca078e7209f.png?w=800&ssl=1&quality=75"></div>
 
 往返病患住家与政府医院（单程或双程接送）
 
@@ -1768,13 +1762,13 @@ PKPS总执行长获国际奖项提名 角逐香港LET全球领导力大奖
 
 提交支持文件给服务中心，包括申请者身份证副本、医院预约信/出院信、收入表/收入证明信
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2Ff80003dd9b42907d060d469cba4a8953.png&q=75" alt="雪州免费救护车服务扩至全州"></div><p align="center"><em>雪州免费救护车服务扩至全州</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/f80003dd9b42907d060d469cba4a8953.png?w=800&ssl=1&quality=75" alt="雪州免费救护车服务扩至全州"></div><p align="center"><em>雪州免费救护车服务扩至全州</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F338dc58c8bc9dc245d0ffaae384970b0.jpg&q=75" alt="雪州免费救护车服务扩至全州 大臣：不能让人民因交通耽误治疗"></div><p align="center"><em>雪州免费救护车服务扩至全州 大臣：不能让人民因交通耽误治疗</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/338dc58c8bc9dc245d0ffaae384970b0.jpg?w=800&ssl=1&quality=75" alt="雪州免费救护车服务扩至全州 大臣：不能让人民因交通耽误治疗"></div><p align="center"><em>雪州免费救护车服务扩至全州 大臣：不能让人民因交通耽误治疗</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2024%2F04%2Ff531ac0c014d831b815c25d609caa7ce.jpg&q=75" alt="公共服务酬薪制过渡致招聘延误 救护车司机缺人料至明年4月"></div><p align="center"><em>公共服务酬薪制过渡致招聘延误 救护车司机缺人料至明年4月</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2024/04/f531ac0c014d831b815c25d609caa7ce.jpg?w=800&ssl=1&quality=75" alt="公共服务酬薪制过渡致招聘延误 救护车司机缺人料至明年4月"></div><p align="center"><em>公共服务酬薪制过渡致招聘延误 救护车司机缺人料至明年4月</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2Fb6bd9f365d6650e91b3979906791a30e.jpg&q=75" alt="卫生部明年添购400辆新救护车 加强紧急医疗应对能力"></div><p align="center"><em>卫生部明年添购400辆新救护车 加强紧急医疗应对能力</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/b6bd9f365d6650e91b3979906791a30e.jpg?w=800&ssl=1&quality=75" alt="卫生部明年添购400辆新救护车 加强紧急医疗应对能力"></div><p align="center"><em>卫生部明年添购400辆新救护车 加强紧急医疗应对能力</em></p>
 
 標籤：我们的救护车、救护车、阿米鲁丁
 
@@ -1784,9 +1778,9 @@ PKPS总执行长获国际奖项提名 角逐香港LET全球领导力大奖
 
 *2025-10-21 06:00｜Anna Farina Abdul Rauf*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2022%2F11%2F8cd3e03293bae300ef73f210f415636e.jpg&q=75" alt="建好屋、救烂尾、提品质 雪州三大行动打造宜居家园"></div><p align="center"><em>建好屋、救烂尾、提品质 雪州三大行动打造宜居家园</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2022/11/8cd3e03293bae300ef73f210f415636e.jpg?w=800&ssl=1&quality=75" alt="建好屋、救烂尾、提品质 雪州三大行动打造宜居家园"></div><p align="center"><em>建好屋、救烂尾、提品质 雪州三大行动打造宜居家园</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2021%2F09%2F07e760f5b2bdefa8867dcce03bff5c2e.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2021/09/07e760f5b2bdefa8867dcce03bff5c2e.jpg?w=800&ssl=1&quality=75"></div>
 
 （莎阿南21日讯）在生活成本与房价持续攀升的环境下，雪兰莪州持续推出更灵活、更以人为本的房屋政策，通过兴建可负担房屋、拯救搁置项目，并提升社区宜居环境，让更多雪州人民圆梦安居。
 
@@ -1806,7 +1800,7 @@ PKPS总执行长获国际奖项提名 角逐香港LET全球领导力大奖
 
 柏汉阿曼指出，租屋计划让年轻家庭能在租赁期间累积储蓄与稳定财务，为未来的购屋计划打好基础。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F04%2Fdcb748b9015e9511cd62a8e321bc681d.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/04/dcb748b9015e9511cd62a8e321bc681d.jpg?w=800&ssl=1&quality=75"></div>
 
 雪州政府同样重视搁置房屋计划，以让成千上万的购屋者摆脱“有家却住不得”的困境。
 
@@ -1822,7 +1816,7 @@ PKPS总执行长获国际奖项提名 角逐香港LET全球领导力大奖
 
 “别看只是修电梯或水塔，这些维修对居民意义重大。它不仅改善居住条件，也重建大众对公共住宅的信心。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2Fd12c20dcc14516804e9f8cd490138b67.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/d12c20dcc14516804e9f8cd490138b67.jpg?w=800&ssl=1&quality=75"></div>
 
 州政府另一重点是加快分层地契发放进程，以解决长期拖延的房产持有权问题。
 
@@ -1834,13 +1828,13 @@ PKPS总执行长获国际奖项提名 角逐香港LET全球领导力大奖
 
 “分层地契产权落实后，政府可重新征收地税与房产评估税，这不仅是法律问题，更与城市经济息息相关。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2023%2F09%2Fe5f9d961ae7aeeb38d589eee3b497d99.jpg&q=75" alt="燃油建材涨势未平息 柏汉：雪州可负担房屋进度如常"></div><p align="center"><em>燃油建材涨势未平息 柏汉：雪州可负担房屋进度如常</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2023/09/e5f9d961ae7aeeb38d589eee3b497d99.jpg?w=800&ssl=1&quality=75" alt="燃油建材涨势未平息 柏汉：雪州可负担房屋进度如常"></div><p align="center"><em>燃油建材涨势未平息 柏汉：雪州可负担房屋进度如常</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2019%2F10%2F13ea7b7254487603a11541c742b1728f.jpg&q=75" alt="Vestland取消3房屋计划 不影响雪州可负担屋供应"></div><p align="center"><em>Vestland取消3房屋计划 不影响雪州可负担屋供应</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2019/10/13ea7b7254487603a11541c742b1728f.jpg?w=800&ssl=1&quality=75" alt="Vestland取消3房屋计划 不影响雪州可负担屋供应"></div><p align="center"><em>Vestland取消3房屋计划 不影响雪州可负担屋供应</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F1f61ebc9f2057a117ac9e029a2d18318.jpg&q=75" alt="【雪州议会】雪州发展可负担房屋先评估需求 避免滞销与烂尾风险"></div><p align="center"><em>【雪州议会】雪州发展可负担房屋先评估需求 避免滞销与烂尾风险</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/1f61ebc9f2057a117ac9e029a2d18318.jpg?w=800&ssl=1&quality=75" alt="【雪州议会】雪州发展可负担房屋先评估需求 避免滞销与烂尾风险"></div><p align="center"><em>【雪州议会】雪州发展可负担房屋先评估需求 避免滞销与烂尾风险</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2Fe5e7bb5701041d646db16f306d4c2fb5.webp&q=75" alt="【雪州议会】雪州已建竣4.8万可负担房屋 另有3.7万间施工中"></div><p align="center"><em>【雪州议会】雪州已建竣4.8万可负担房屋 另有3.7万间施工中</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/e5e7bb5701041d646db16f306d4c2fb5.webp?w=800&ssl=1&quality=75" alt="【雪州议会】雪州已建竣4.8万可负担房屋 另有3.7万间施工中"></div><p align="center"><em>【雪州议会】雪州已建竣4.8万可负担房屋 另有3.7万间施工中</em></p>
 
 標籤：雪州可负担房屋、我的雪州房屋、精明租屋、组屋复新、柏汉阿曼
 
@@ -1852,9 +1846,9 @@ PKPS总执行长获国际奖项提名 角逐香港LET全球领导力大奖
 
 雪兰莪州政府推出的“心脏治疗援助计划”，每年拨款数百万令吉协助有需要的病患接受关键治疗，守护人民的“心跳声”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F08%2F0b559c2914aeb8cbd68f9e82a9190948.jpg&q=75" alt="雪州心脏治疗援助计划 守护人民的“心跳声”"></div><p align="center"><em>雪州心脏治疗援助计划 守护人民的“心跳声”</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/08/0b559c2914aeb8cbd68f9e82a9190948.jpg?w=800&ssl=1&quality=75" alt="雪州心脏治疗援助计划 守护人民的“心跳声”"></div><p align="center"><em>雪州心脏治疗援助计划 守护人民的“心跳声”</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F08%2F7329acf05a6fb603bf8cc522623bc10f.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/08/7329acf05a6fb603bf8cc522623bc10f.png?w=800&ssl=1&quality=75"></div>
 
 心脏病是马来西亚长期以来的“头号杀手”。根据马来西亚统计局数据，单在2021年，全国便有多达1万8515人死于心脏病，连续二十余年稳居主要死因榜首。
 
@@ -1884,7 +1878,7 @@ PKPS总执行长获国际奖项提名 角逐香港LET全球领导力大奖
 
 Ø 在雪兰莪出生，或已在雪州定居至少10年
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F08%2F8f821797b2b5d86c4b154ad34db55022.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/08/8f821797b2b5d86c4b154ad34db55022.jpg?w=800&ssl=1&quality=75"></div>
 
 来自万挠的男童莫哈末达尼斯，自幼患有天生性心脏瓣膜缺陷，稍作走动即喘不过气。
 
@@ -1892,7 +1886,7 @@ PKPS总执行长获国际奖项提名 角逐香港LET全球领导力大奖
 
 母亲玛雅莎丽满怀感激地说：“若无这项计划，我们根本无力负担这笔医药费。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F08%2Fef606a530b05894837787e72f072d843.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/08/ef606a530b05894837787e72f072d843.jpg?w=800&ssl=1&quality=75"></div>
 
 来自万挠的男子张运清（53岁），因左侧心脏瓣膜严重受损，一度因排队久、无力承担手术费而错失最佳治疗时机。
 
@@ -1900,13 +1894,13 @@ PKPS总执行长获国际奖项提名 角逐香港LET全球领导力大奖
 
 2025年，他透过此计划获安排在UiTM专科中心接受手术，如今生活恢复正常，重拾健康。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2Ff749fd79de8cead4fe2b625c1c50197a.webp&q=75" alt="车祸后突呼吸困难倒地 75岁老翁死于心脏病"></div><p align="center"><em>车祸后突呼吸困难倒地 75岁老翁死于心脏病</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/06/f749fd79de8cead4fe2b625c1c50197a.webp?w=800&ssl=1&quality=75" alt="车祸后突呼吸困难倒地 75岁老翁死于心脏病"></div><p align="center"><em>车祸后突呼吸困难倒地 75岁老翁死于心脏病</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2023%2F06%2F2d29c5c266fd3b0b71c950f1e0b44723.jpg&q=75" alt="关税局官员运动时猝逝 女演员丽塔鲁戴妮痛失胞兄"></div><p align="center"><em>关税局官员运动时猝逝 女演员丽塔鲁戴妮痛失胞兄</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2023/06/2d29c5c266fd3b0b71c950f1e0b44723.jpg?w=800&ssl=1&quality=75" alt="关税局官员运动时猝逝 女演员丽塔鲁戴妮痛失胞兄"></div><p align="center"><em>关税局官员运动时猝逝 女演员丽塔鲁戴妮痛失胞兄</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2F672168bf9265409888271473589b1a53.png&q=75" alt="测量化粪池坑洞疑突发心脏病 48岁男子坠落回天乏术"></div><p align="center"><em>测量化粪池坑洞疑突发心脏病 48岁男子坠落回天乏术</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/09/672168bf9265409888271473589b1a53.png?w=800&ssl=1&quality=75" alt="测量化粪池坑洞疑突发心脏病 48岁男子坠落回天乏术"></div><p align="center"><em>测量化粪池坑洞疑突发心脏病 48岁男子坠落回天乏术</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F3835c09d49914abd34c1ae08d9af4c66.jpg&q=75" alt="马运会丹州代表团官员 昨意外后心脏病去世"></div><p align="center"><em>马运会丹州代表团官员 昨意外后心脏病去世</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/3835c09d49914abd34c1ae08d9af4c66.jpg?w=800&ssl=1&quality=75" alt="马运会丹州代表团官员 昨意外后心脏病去世"></div><p align="center"><em>马运会丹州代表团官员 昨意外后心脏病去世</em></p>
 
 標籤：雪州心脏治疗援助计划、心脏病、心跳
 
@@ -1916,9 +1910,9 @@ PKPS总执行长获国际奖项提名 角逐香港LET全球领导力大奖
 
 *2026-01-15 01:00｜Yasmin Ramlan*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F11%2F693c64f15206caf0bf8895a54f0990be.png&q=75" alt="【选区重划专题一】高人口选区议员促重划选区 指“票少资源多、票多却吃亏”不公"></div><p align="center"><em>【选区重划专题一】高人口选区议员促重划选区 指“票少资源多、票多却吃亏”不公</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/11/693c64f15206caf0bf8895a54f0990be.png?w=800&ssl=1&quality=75" alt="【选区重划专题一】高人口选区议员促重划选区 指“票少资源多、票多却吃亏”不公"></div><p align="center"><em>【选区重划专题一】高人口选区议员促重划选区 指“票少资源多、票多却吃亏”不公</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2F2a6528e39a6feb0c6d615dff0137caf9.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/2a6528e39a6feb0c6d615dff0137caf9.png?w=800&ssl=1&quality=75"></div>
 
 （莎阿南15日讯） 随着8年一轮的选区重新划分周期将于今年3月届满，雪兰莪多个高人口选区的国州议员呼吁当局尽快检讨选区划分，以确保“票票等值”的民主原则真正落实，让选民获得更公平的政治代表权。
 
@@ -1930,7 +1924,7 @@ PKPS总执行长获国际奖项提名 角逐香港LET全球领导力大奖
 
 “像巴生这样的选区，选民人数远高于许多其他选区，却同样只由一名国会议员代表。这种不平衡不仅削弱选民的声音，也让高人口选区的议员承担过重的服务压力。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2Fcd93316031a2183b3be18f0343d78105.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/cd93316031a2183b3be18f0343d78105.jpg?w=800&ssl=1&quality=75"></div>
 
 甘纳峇迪劳指出，大型选区对服务体系的冲击最为明显，议员及其团队往往难以应付源源不断的求助与投诉。
 
@@ -1944,7 +1938,7 @@ PKPS总执行长获国际奖项提名 角逐香港LET全球领导力大奖
 
 他说，选区划分原则包括在选民人数、选举管理效率及投票便利性之间取得平衡，同时也会考量选民密度与增长、地理与地形条件、发展空间、基础设施，以及选民获取民选代表服务的便利程度等因素。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2F418e93d7d002df847b44a31049e6a0eb.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/418e93d7d002df847b44a31049e6a0eb.jpg?w=800&ssl=1&quality=75"></div>
 
 加影区州议员张睷洋指出，随着人口快速增长及城市发展不均，选区重划对于确保选民获得公平与有效的代表性越来越重要。
 
@@ -1972,11 +1966,11 @@ PKPS总执行长获国际奖项提名 角逐香港LET全球领导力大奖
 
 他强调，任何选区重划方案都应从多个角度评估，包括土地面积与地理分布，而不能只看人口数据。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2019%2F04%2Fa542d9ca88c1053c0fea8224dd4685af.jpg&q=75" alt="沙砂增加国席尚无落实时间表 慕斯达法：分阶推进且需修宪"></div><p align="center"><em>沙砂增加国席尚无落实时间表 慕斯达法：分阶推进且需修宪</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2019/04/a542d9ca88c1053c0fea8224dd4685af.jpg?w=800&ssl=1&quality=75" alt="沙砂增加国席尚无落实时间表 慕斯达法：分阶推进且需修宪"></div><p align="center"><em>沙砂增加国席尚无落实时间表 慕斯达法：分阶推进且需修宪</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2021%2F12%2Fa162d1546cd82e47a0d8e95602093300.jpg&q=75" alt="砂选区重划工作料2月后完成 新议席未能在即临州选举落实"></div><p align="center"><em>砂选区重划工作料2月后完成 新议席未能在即临州选举落实</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2021/12/a162d1546cd82e47a0d8e95602093300.jpg?w=800&ssl=1&quality=75" alt="砂选区重划工作料2月后完成 新议席未能在即临州选举落实"></div><p align="center"><em>砂选区重划工作料2月后完成 新议席未能在即临州选举落实</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2F6cce98ede2e1c2d9819b0c753306b0b6.webp&q=75" alt="沙砂拟增国会议席 选委会：修宪后重新检讨选区划分"></div><p align="center"><em>沙砂拟增国会议席 选委会：修宪后重新检讨选区划分</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/06/6cce98ede2e1c2d9819b0c753306b0b6.webp?w=800&ssl=1&quality=75" alt="沙砂拟增国会议席 选委会：修宪后重新检讨选区划分"></div><p align="center"><em>沙砂拟增国会议席 选委会：修宪后重新检讨选区划分</em></p>
 
 標籤：选区划分、选民、资源、雪兰莪
 
@@ -1990,9 +1984,9 @@ PKPS总执行长获国际奖项提名 角逐香港LET全球领导力大奖
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/c9fbd76162535b9cbf6dfe53c027be43.png?w=800&ssl=1&quality=75" alt="夹缝中的新角色：陪诊员的多重职责与挑战"></div><p align="center"><em>夹缝中的新角色：陪诊员的多重职责与挑战</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2F109360acbd296505f92eb230cdef27a1.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/109360acbd296505f92eb230cdef27a1.png?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2F97442bbbd3085958c41c9cf9e8ecad1e.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/97442bbbd3085958c41c9cf9e8ecad1e.png?w=800&ssl=1&quality=75"></div>
 
 随着陪诊服务在我国医疗体系中兴起，这一新兴行业的现实面貌也逐步浮现。陪诊员在实际服务过程中，面对的挑战并不仅限于协助挂号或推轮椅，更需要在医疗流程、家属沟通以及制度尚待完善的环境中灵活应对，承担着外界不易察觉的责任与压力。
 
@@ -2036,13 +2030,13 @@ PKPS总执行长获国际奖项提名 角逐香港LET全球领导力大奖
 
 “陪诊员的意义，不只是健康照护，更是心理支持与尊严维护。老年人即使不再年轻，也应该被平等对待、被关爱。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2Fae6579f8ba84fab84579139e7c3d116d.jpg&q=75" alt="【医路相伴系列4/4】陪诊员不止陪医更陪心 化解病患与家人沟通隔阂"></div><p align="center"><em>【医路相伴系列4/4】陪诊员不止陪医更陪心 化解病患与家人沟通隔阂</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/ae6579f8ba84fab84579139e7c3d116d.jpg?w=800&ssl=1&quality=75" alt="【医路相伴系列4/4】陪诊员不止陪医更陪心 化解病患与家人沟通隔阂"></div><p align="center"><em>【医路相伴系列4/4】陪诊员不止陪医更陪心 化解病患与家人沟通隔阂</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F24e760349e8ac52e3fbba65a78195490.jpg&q=75" alt="【医路相伴系列3/4】照护业须制定培训认证标准 提高行业专业保障患者安全"></div><p align="center"><em>【医路相伴系列3/4】照护业须制定培训认证标准 提高行业专业保障患者安全</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/24e760349e8ac52e3fbba65a78195490.jpg?w=800&ssl=1&quality=75" alt="【医路相伴系列3/4】照护业须制定培训认证标准 提高行业专业保障患者安全"></div><p align="center"><em>【医路相伴系列3/4】照护业须制定培训认证标准 提高行业专业保障患者安全</em></p>
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/164fef0dbf1aca085283a792b42bcf1e.jpg?w=800&ssl=1&quality=75" alt="【医路相伴系列2/4】陈韵嘉：陪诊成第二职业新选择 月嫂护理员银发族投入照护领域"></div><p align="center"><em>【医路相伴系列2/4】陈韵嘉：陪诊成第二职业新选择 月嫂护理员银发族投入照护领域</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2Fc94ad39421fce240e7a099e34130000f.jpg&q=75" alt="【医路相伴系列1/4】陪诊服务成医疗照护新需求 陪伴患者安心走过就医流程"></div><p align="center"><em>【医路相伴系列1/4】陪诊服务成医疗照护新需求 陪伴患者安心走过就医流程</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/c94ad39421fce240e7a099e34130000f.jpg?w=800&ssl=1&quality=75" alt="【医路相伴系列1/4】陪诊服务成医疗照护新需求 陪伴患者安心走过就医流程"></div><p align="center"><em>【医路相伴系列1/4】陪诊服务成医疗照护新需求 陪伴患者安心走过就医流程</em></p>
 
 標籤：陪诊员、医院、挑战、负担、医疗
 
@@ -2054,15 +2048,15 @@ PKPS总执行长获国际奖项提名 角逐香港LET全球领导力大奖
 
 医院，是见证生老病死的地方。在忙碌的走廊、弥漫药水味的病房与紧张的诊间里，除了病容憔悴的患者与为手续奔波的家属，还有一群低调的守护者——陪诊员。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2F5e11c6a016504abbbedd087320d7b0dd.png&q=75" alt="在医院走廊守护尊严：带你认识陪诊员"></div><p align="center"><em>在医院走廊守护尊严：带你认识陪诊员</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/5e11c6a016504abbbedd087320d7b0dd.png?w=800&ssl=1&quality=75" alt="在医院走廊守护尊严：带你认识陪诊员"></div><p align="center"><em>在医院走廊守护尊严：带你认识陪诊员</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2Feffe3555638384bfcf8376b3449a0f79.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/effe3555638384bfcf8376b3449a0f79.png?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2F9a382160cf62cbf11f2309e8902b88d0.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/9a382160cf62cbf11f2309e8902b88d0.png?w=800&ssl=1&quality=65"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2Fc35bbff52fb50f2b0946d2b1d8dd1c16.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/c35bbff52fb50f2b0946d2b1d8dd1c16.png?w=800&ssl=1&quality=65"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2F495738d47a71929dfe645099d24c5a84.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/495738d47a71929dfe645099d24c5a84.png?w=800&ssl=1&quality=75"></div>
 
 在忙碌的走廊、弥漫药水味的病房与紧张的诊间里，除了病容憔悴的患者与为手续奔波的家属，还有一群低调却不可或缺的身影——他们协助挂号、领取药物、陪同看诊、耐心转述医生的说明，甚至在危急时刻替患者作出关键沟通。
 
@@ -2108,13 +2102,13 @@ PKPS总执行长获国际奖项提名 角逐香港LET全球领导力大奖
 
 下一篇，我们将进一步走进陪诊员鲜少被看见的一面，了解他们如何在误会与生死之间，承担生命关口的多重角色。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2Fc9fbd76162535b9cbf6dfe53c027be43.png&q=75" alt="夹缝中的新角色：陪诊员的多重职责与挑战"></div><p align="center"><em>夹缝中的新角色：陪诊员的多重职责与挑战</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/c9fbd76162535b9cbf6dfe53c027be43.png?w=800&ssl=1&quality=75" alt="夹缝中的新角色：陪诊员的多重职责与挑战"></div><p align="center"><em>夹缝中的新角色：陪诊员的多重职责与挑战</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2Fae6579f8ba84fab84579139e7c3d116d.jpg&q=75" alt="【医路相伴系列4/4】陪诊员不止陪医更陪心 化解病患与家人沟通隔阂"></div><p align="center"><em>【医路相伴系列4/4】陪诊员不止陪医更陪心 化解病患与家人沟通隔阂</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/ae6579f8ba84fab84579139e7c3d116d.jpg?w=800&ssl=1&quality=75" alt="【医路相伴系列4/4】陪诊员不止陪医更陪心 化解病患与家人沟通隔阂"></div><p align="center"><em>【医路相伴系列4/4】陪诊员不止陪医更陪心 化解病患与家人沟通隔阂</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F24e760349e8ac52e3fbba65a78195490.jpg&q=75" alt="【医路相伴系列3/4】照护业须制定培训认证标准 提高行业专业保障患者安全"></div><p align="center"><em>【医路相伴系列3/4】照护业须制定培训认证标准 提高行业专业保障患者安全</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/24e760349e8ac52e3fbba65a78195490.jpg?w=800&ssl=1&quality=75" alt="【医路相伴系列3/4】照护业须制定培训认证标准 提高行业专业保障患者安全"></div><p align="center"><em>【医路相伴系列3/4】照护业须制定培训认证标准 提高行业专业保障患者安全</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F164fef0dbf1aca085283a792b42bcf1e.jpg&q=75" alt="【医路相伴系列2/4】陈韵嘉：陪诊成第二职业新选择 月嫂护理员银发族投入照护领域"></div><p align="center"><em>【医路相伴系列2/4】陈韵嘉：陪诊成第二职业新选择 月嫂护理员银发族投入照护领域</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/164fef0dbf1aca085283a792b42bcf1e.jpg?w=800&ssl=1&quality=75" alt="【医路相伴系列2/4】陈韵嘉：陪诊成第二职业新选择 月嫂护理员银发族投入照护领域"></div><p align="center"><em>【医路相伴系列2/4】陈韵嘉：陪诊成第二职业新选择 月嫂护理员银发族投入照护领域</em></p>
 
 標籤：陪诊员、医院、照护
 
@@ -2124,11 +2118,11 @@ PKPS总执行长获国际奖项提名 角逐香港LET全球领导力大奖
 
 *2025-12-10 00:30｜张语萱*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2F3931e6b7f05bba6e983738bdf853113a.png&q=75" alt="【驶向世界的巴生港3/3】跻身全球十大最繁忙港口 巴生港须三大关键稳住领先地位"></div><p align="center"><em>【驶向世界的巴生港3/3】跻身全球十大最繁忙港口 巴生港须三大关键稳住领先地位</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/3931e6b7f05bba6e983738bdf853113a.png?w=800&ssl=1&quality=75" alt="【驶向世界的巴生港3/3】跻身全球十大最繁忙港口 巴生港须三大关键稳住领先地位"></div><p align="center"><em>【驶向世界的巴生港3/3】跻身全球十大最繁忙港口 巴生港须三大关键稳住领先地位</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2Fcf9cdfe959502f18b4b701f7ab0102b2.jpg&q=55"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/cf9cdfe959502f18b4b701f7ab0102b2.jpg?w=800&ssl=1&quality=55"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2Fca8f95b4fdb68b7d79777c9d662675aa.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/ca8f95b4fdb68b7d79777c9d662675aa.png?w=800&ssl=1&quality=75"></div>
 
 （莎阿南10日讯） 巴生港口成功跻身全球十大最繁忙港口，但业界提醒，真正的挑战才刚开始；政府必须在人才、基建与规划三方面同步发力，才能稳住领先地位。
 
@@ -2140,7 +2134,7 @@ PKPS总执行长获国际奖项提名 角逐香港LET全球领导力大奖
 
 “不过，我们必须谨慎看待相关排名。事实上，巴生港与排名第11位的荷兰鹿特丹港之间，仅相差82万5000个标准集装箱（TEU），而香港也紧随其后，整体竞争仍然十分激烈。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2Fc184eb069c1fafb7ef32dddd1a138184.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/c184eb069c1fafb7ef32dddd1a138184.jpg?w=800&ssl=1&quality=75"></div>
 
 谢汉廷指出，自2021年以来，全球港口运作接连受到新冠疫情、地缘政治紧张局势及关税政策变化等多重因素冲击，这些变数为港口营运带来正面与负面并存的影响。
 
@@ -2162,7 +2156,7 @@ PKPS总执行长获国际奖项提名 角逐香港LET全球领导力大奖
 
 “巴生港在多元交通网络方面具备良好基础，现有公路与铁路连接已贯穿整个马来半岛；待东海岸铁路计划（ECRL）投入运作后，港口整体连通性将再获显著提升。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2F93a47fff533448c4bd36bdd69d81c8c0.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/93a47fff533448c4bd36bdd69d81c8c0.jpg?w=800&ssl=1&quality=75"></div>
 
 另一方面，雪州货运及物流报关行协会(SFFLA)会长蔡胜华受访时指出，巴生港在过去5年内取得多项重要进展，其中2023年共处理1420万个集装箱，相比2019年增长约14%。
 
@@ -2190,11 +2184,11 @@ PKPS总执行长获国际奖项提名 角逐香港LET全球领导力大奖
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/04/fc62501b40817cd577e1e493c8c50917.png?w=800&ssl=1&quality=75" alt="🚢 未受中东局势影响！巴生港首季吞吐量逆势增长5.2%📈"></div><p align="center"><em>🚢 未受中东局势影响！巴生港首季吞吐量逆势增长5.2%📈</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2Fabfc56397044479baa293c857f87b2f4.jpg&q=75" alt="警捣巴生港口贩毒集团 起5205万毒品捕10人"></div><p align="center"><em>警捣巴生港口贩毒集团 起5205万毒品捕10人</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/abfc56397044479baa293c857f87b2f4.jpg?w=800&ssl=1&quality=75" alt="警捣巴生港口贩毒集团 起5205万毒品捕10人"></div><p align="center"><em>警捣巴生港口贩毒集团 起5205万毒品捕10人</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F9013e8d6f96c39ce66837c96c9b14ca5.webp&q=75" alt="巴生港及浮罗交怡港 1215起启用MyNIISe二维码通关"></div><p align="center"><em>巴生港及浮罗交怡港 1215起启用MyNIISe二维码通关</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/9013e8d6f96c39ce66837c96c9b14ca5.webp?w=800&ssl=1&quality=75" alt="巴生港及浮罗交怡港 1215起启用MyNIISe二维码通关"></div><p align="center"><em>巴生港及浮罗交怡港 1215起启用MyNIISe二维码通关</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2Ffec35b61f58177b0936527a230f3ca3d.png&q=75" alt="巴生港口区明起迎大涨潮 最高水位料达5.3米"></div><p align="center"><em>巴生港口区明起迎大涨潮 最高水位料达5.3米</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/fec35b61f58177b0936527a230f3ca3d.png?w=800&ssl=1&quality=75" alt="巴生港口区明起迎大涨潮 最高水位料达5.3米"></div><p align="center"><em>巴生港口区明起迎大涨潮 最高水位料达5.3米</em></p>
 
 標籤：巴生港口、巴生港务局、港口、谢汉廷、蔡胜华、报关行、货运
 
@@ -2204,11 +2198,11 @@ PKPS总执行长获国际奖项提名 角逐香港LET全球领导力大奖
 
 *2025-12-09 02:30｜张语萱*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2F9d17bb6a570afe1b37bc281d259f9e5c.jpg&q=75" alt="【驶向世界的巴生港2/3】加厘岛第三港口料2028年动工 启用后年处理量达3000万标准箱"></div><p align="center"><em>【驶向世界的巴生港2/3】加厘岛第三港口料2028年动工 启用后年处理量达3000万标准箱</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/9d17bb6a570afe1b37bc281d259f9e5c.jpg?w=800&ssl=1&quality=75" alt="【驶向世界的巴生港2/3】加厘岛第三港口料2028年动工 启用后年处理量达3000万标准箱"></div><p align="center"><em>【驶向世界的巴生港2/3】加厘岛第三港口料2028年动工 启用后年处理量达3000万标准箱</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2Fca8f95b4fdb68b7d79777c9d662675aa.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/ca8f95b4fdb68b7d79777c9d662675aa.png?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2F4f26e7c3c8c1ad3c8846bb1db8e61c1b.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/4f26e7c3c8c1ad3c8846bb1db8e61c1b.jpg?w=800&ssl=1&quality=75"></div>
 
 （莎阿南9日讯）加厘岛第三港口预计在2028年动工，以进一步提升巴生港和我国整体的集装箱处理能力，一旦启用，按年处理量预计可达3000万个标准箱（TEU）。
 
@@ -2254,13 +2248,13 @@ PKPS总执行长获国际奖项提名 角逐香港LET全球领导力大奖
 
 跻身全球前十之后，真正的考验才刚开始。两大业界组织提出三大关键，提醒巴生港若要长期维持国际竞争力，仍不能松懈。下一篇，我们将直击业界最真实的担忧与期望。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F04%2F37269773b09ee50e83fd654c75eb885d.png&q=75" alt="🚢 雪州推动第三港口计划 预计2028年动工"></div><p align="center"><em>🚢 雪州推动第三港口计划 预计2028年动工</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/04/37269773b09ee50e83fd654c75eb885d.png?w=800&ssl=1&quality=75" alt="🚢 雪州推动第三港口计划 预计2028年动工"></div><p align="center"><em>🚢 雪州推动第三港口计划 预计2028年动工</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2F7a92c656cbb6092d73b84c003da2387d.png&q=75" alt="巴生港口全球十大 真正的考验，才刚开始！"></div><p align="center"><em>巴生港口全球十大 真正的考验，才刚开始！</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/7a92c656cbb6092d73b84c003da2387d.png?w=800&ssl=1&quality=75" alt="巴生港口全球十大 真正的考验，才刚开始！"></div><p align="center"><em>巴生港口全球十大 真正的考验，才刚开始！</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F04%2Ffc62501b40817cd577e1e493c8c50917.png&q=75" alt="🚢 未受中东局势影响！巴生港首季吞吐量逆势增长5.2%📈"></div><p align="center"><em>🚢 未受中东局势影响！巴生港首季吞吐量逆势增长5.2%📈</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/04/fc62501b40817cd577e1e493c8c50917.png?w=800&ssl=1&quality=75" alt="🚢 未受中东局势影响！巴生港首季吞吐量逆势增长5.2%📈"></div><p align="center"><em>🚢 未受中东局势影响！巴生港首季吞吐量逆势增长5.2%📈</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F04%2F5a8d080dc3261a827d6de3de849fe1dc.png&q=75" alt="📦 PKFZ拟推海运电商一站式清关"></div><p align="center"><em>📦 PKFZ拟推海运电商一站式清关</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/04/5a8d080dc3261a827d6de3de849fe1dc.png?w=800&ssl=1&quality=75" alt="📦 PKFZ拟推海运电商一站式清关"></div><p align="center"><em>📦 PKFZ拟推海运电商一站式清关</em></p>
 
 標籤：巴生港口、欧阳捍华、巴生港务局、加厘岛、第三港口
 
@@ -2270,9 +2264,9 @@ PKPS总执行长获国际奖项提名 角逐香港LET全球领导力大奖
 
 *2025-12-09 00:30｜张语萱*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2Fca8f95b4fdb68b7d79777c9d662675aa.png&q=75" alt="【驶向世界的巴生港1/3】政策、地理与效率齐发力 巴生港口驶向世界级舞台"></div><p align="center"><em>【驶向世界的巴生港1/3】政策、地理与效率齐发力 巴生港口驶向世界级舞台</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/ca8f95b4fdb68b7d79777c9d662675aa.png?w=800&ssl=1&quality=75" alt="【驶向世界的巴生港1/3】政策、地理与效率齐发力 巴生港口驶向世界级舞台"></div><p align="center"><em>【驶向世界的巴生港1/3】政策、地理与效率齐发力 巴生港口驶向世界级舞台</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2F3931e6b7f05bba6e983738bdf853113a.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/3931e6b7f05bba6e983738bdf853113a.png?w=800&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/9d17bb6a570afe1b37bc281d259f9e5c.jpg?w=800&ssl=1&quality=75"></div>
 
@@ -2336,9 +2330,9 @@ PKPS总执行长获国际奖项提名 角逐香港LET全球领导力大奖
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/04/5a8d080dc3261a827d6de3de849fe1dc.png?w=800&ssl=1&quality=75" alt="📦 PKFZ拟推海运电商一站式清关"></div><p align="center"><em>📦 PKFZ拟推海运电商一站式清关</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F04%2Fd582fcbaf7ada016aba171c0429423ce.jpg&q=75" alt="【联访欧阳捍华】效仿KLIA航空城模式 PKFZ拟推海运电商一站式清关"></div><p align="center"><em>【联访欧阳捍华】效仿KLIA航空城模式 PKFZ拟推海运电商一站式清关</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/04/d582fcbaf7ada016aba171c0429423ce.jpg?w=800&ssl=1&quality=75" alt="【联访欧阳捍华】效仿KLIA航空城模式 PKFZ拟推海运电商一站式清关"></div><p align="center"><em>【联访欧阳捍华】效仿KLIA航空城模式 PKFZ拟推海运电商一站式清关</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F04%2F37269773b09ee50e83fd654c75eb885d.png&q=75" alt="🚢 雪州推动第三港口计划 预计2028年动工"></div><p align="center"><em>🚢 雪州推动第三港口计划 预计2028年动工</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/04/37269773b09ee50e83fd654c75eb885d.png?w=800&ssl=1&quality=75" alt="🚢 雪州推动第三港口计划 预计2028年动工"></div><p align="center"><em>🚢 雪州推动第三港口计划 预计2028年动工</em></p>
 
 標籤：巴生港口、巴生港务局、欧阳捍华、港口、北港、西港、吞吐量、集装箱
 
@@ -2348,9 +2342,9 @@ PKPS总执行长获国际奖项提名 角逐香港LET全球领导力大奖
 
 *2025-10-24 00:30｜刘淑美*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2Fc02e56f800030d62aa57795f815a99f3.jpg&q=75" alt="【专题：谁来清走废车？4/4】 废车处理“卡”法令 雪州促简化报废机制解困境"></div><p align="center"><em>【专题：谁来清走废车？4/4】 废车处理“卡”法令 雪州促简化报废机制解困境</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/c02e56f800030d62aa57795f815a99f3.jpg?w=800&ssl=1&quality=75" alt="【专题：谁来清走废车？4/4】 废车处理“卡”法令 雪州促简化报废机制解困境"></div><p align="center"><em>【专题：谁来清走废车？4/4】 废车处理“卡”法令 雪州促简化报废机制解困境</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F09%2F52efab43d4d46b631e0108d7390f653d.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/09/52efab43d4d46b631e0108d7390f653d.jpg?w=800&ssl=1&quality=75"></div>
 
 （莎阿南24日讯）雪兰莪州废车问题长期难解，地方政府虽接获大量投诉，却因执法权限模糊与报废程序繁琐，往往陷入“看到，动不了”的执行困境。
 
@@ -2392,12 +2386,12 @@ PKPS总执行长获国际奖项提名 角逐香港LET全球领导力大奖
 
 “废车拖走只是第一步，更大的问题在后面：很多车主根本不来认领，导致车库愈堆愈满，管理成本不断增加，这对地方政府是一大负担。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2Fdf2d8719d73bf8fd0d01b855d699e155.jpg&q=75" alt="3管道加速废弃车处置程序 房政部新指南料明年2月落实"></div><p align="center"><em>3管道加速废弃车处置程序 房政部新指南料明年2月落实</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/09/df2d8719d73bf8fd0d01b855d699e155.jpg?w=800&ssl=1&quality=75" alt="3管道加速废弃车处置程序 房政部新指南料明年2月落实"></div><p align="center"><em>3管道加速废弃车处置程序 房政部新指南料明年2月落实</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2F6c1347021ac8a431a0f6eecd66ccb11c.jpg&q=70" alt="法米：内阁同意修订弃置车管理指南"></div><p align="center"><em>法米：内阁同意修订弃置车管理指南</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/6c1347021ac8a431a0f6eecd66ccb11c.jpg?w=800&ssl=1&quality=70" alt="法米：内阁同意修订弃置车管理指南"></div><p align="center"><em>法米：内阁同意修订弃置车管理指南</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2F8f542438bde79a10131c1038ee4eecf8.jpg&q=75" alt="太子园第三期草场焕然一新 安邦市会拨5万提升设施"></div><p align="center"><em>太子园第三期草场焕然一新 安邦市会拨5万提升设施</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/8f542438bde79a10131c1038ee4eecf8.jpg?w=800&ssl=1&quality=75" alt="太子园第三期草场焕然一新 安邦市会拨5万提升设施"></div><p align="center"><em>太子园第三期草场焕然一新 安邦市会拨5万提升设施</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2F6740b94cb1f2052b49d26eee49399a12.jpg&q=75" alt="MPAJ辖区内取缔废车 发14罚单·5次充公"></div><p align="center"><em>MPAJ辖区内取缔废车 发14罚单·5次充公</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/09/6740b94cb1f2052b49d26eee49399a12.jpg?w=800&ssl=1&quality=75" alt="MPAJ辖区内取缔废车 发14罚单·5次充公"></div><p align="center"><em>MPAJ辖区内取缔废车 发14罚单·5次充公</em></p>
 
 標籤：废车、黄瑞林、执法、权限、报废程序

@@ -2,7 +2,7 @@
 
 *2025-11-17*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.undp.org%2Fsites%2Fg%2Ffiles%2Fzskgke326%2Ffiles%2F2025-11%2Fdsc01129.2.jpg%3Fitok%3DkAT8Ncjn&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www.undp.org/sites/g/files/zskgke326/files/2025-11/dsc01129.2.jpg?w=1200&ssl=1&quality=75"></div>
 
 11月17日，北京 ——联合国副秘书长、联合国开发计划署代理署长徐浩良今日结束对华正式访问。此次访问重申了联合国开发计划署与中国长期以来的伙伴关系，并通过深化合作，加速推进可持续发展目标与全球气候议程的落实。
 
@@ -18,10 +18,6 @@
 
 在沪期间，徐浩良还与多家知名高校、科研机构及企业代表会面，围绕政策创新、可持续金融与技术推动的可持续发展等领域，探讨未来合作的新机遇与新路径。
 
-Press Release: Re:Think 2025 Opens in Chengdu: Creativity Takes Center Stage in Building a Sustainable Future
-
-The United Nations Development Programme (UNDP) in China, in collaboration with Tongji University and the China International Center for Economic and Technical…
-
 標籤：China、Goal 17: Partnerships for the goals、Partnerships
 
 
@@ -30,7 +26,7 @@ The United Nations Development Programme (UNDP) in China, in collaboration with 
 
 *2025-11-13*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.undp.org%2Fsites%2Fg%2Ffiles%2Fzskgke326%2Ffiles%2F2025-11%2F13071763043079-pic.jpg%3Fitok%3DtPj_5Nat&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www.undp.org/sites/g/files/zskgke326/files/2025-11/13071763043079-pic.jpg?w=1200&ssl=1&quality=75"></div>
 
 联合国开发计划署（UNDP）今日在京举办招待会， 庆祝联合国开发计划署成立60周年，并纪念其在华开展合作46年的历程 。活动汇聚了来自各级政府、学术界、私营部门、联合国系统、国际社会及媒体的长期合作伙伴。 各方嘉宾共同回顾双方携手取得的丰硕成果，并重申将继续深化合作、携手推动可持续发展的坚定承诺。
 
@@ -54,10 +50,6 @@ The United Nations Development Programme (UNDP) in China, in collaboration with 
 
 展望未来，联合国开发计划署将继续致力于同中国及所有合作伙伴紧密协作，共筑一个更具韧性、更可持续的未来。在联合国《未来契约》与联合国开发计划署《2026-2029年全球战略计划》的指引下， 联合国开发计划署将继续发挥其桥梁纽带的作用，推进多边发展合作，不让任何一个人掉队。
 
-Press Release: Re:Think 2025 Opens in Chengdu: Creativity Takes Center Stage in Building a Sustainable Future
-
-The United Nations Development Programme (UNDP) in China, in collaboration with Tongji University and the China International Center for Economic and Technical…
-
 標籤：China、Goal 17: Partnerships for the goals、Partnerships、Sustainable Development Goals、Sustainable development
 
 
@@ -66,7 +58,7 @@ The United Nations Development Programme (UNDP) in China, in collaboration with 
 
 *2025-09-26*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.undp.org%2Fsites%2Fg%2Ffiles%2Fzskgke326%2Ffiles%2F2025-09%2Fchina_soi_signing-1_0.png%3Fitok%3DSh-Erabc&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www.undp.org/sites/g/files/zskgke326/files/2025-09/china_soi_signing-1_0.png?w=1200&ssl=1&quality=75"></div>
 
 联合国开发计划署拟设立的全球可持续发展中心将致力于推动绿色经济转型、数字经济、贸易和可持续金融，助力发展中国家加快落实可持续发展目标。
 
@@ -82,10 +74,6 @@ The United Nations Development Programme (UNDP) in China, in collaboration with 
 
 中华人民共和国商务部部长王文涛表示：“中方支持在上海设立联合国开发计划署全球可持续发展中心，愿分享中方在绿色、数字、贸易等领域的发展经验，呼应全球南方国家实现绿色、数字转型发展的迫切需求，更好帮助发展中国家加快落实联合国2030年可持续发展议程。”
 
-Press Release: Re:Think 2025 Opens in Chengdu: Creativity Takes Center Stage in Building a Sustainable Future
-
-The United Nations Development Programme (UNDP) in China, in collaboration with Tongji University and the China International Center for Economic and Technical…
-
 標籤：China、Goal 17: Partnerships for the goals、Partnerships、Sustainable Development Goals
 
 
@@ -94,9 +82,7 @@ The United Nations Development Programme (UNDP) in China, in collaboration with 
 
 *2025-07-09*
 
-Press Release: Re:Think 2025 Opens in Chengdu: Creativity Takes Center Stage in Building a Sustainable Future
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.undp.org%2Fsites%2Fg%2Ffiles%2Fzskgke326%2Ffiles%2F2025-07%2Fwechatimg690.jpg%3Fitok%3DVqPBfdCy&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www.undp.org/sites/g/files/zskgke326/files/2025-07/wechatimg690.jpg?w=1200&ssl=1&quality=75"></div>
 
 Re:Think 2025在成都开幕：创意引领可持续未来
 

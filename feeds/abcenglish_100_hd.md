@@ -1,4 +1,54 @@
-### Breaking: Woolworths says it has emergency court order as stolen data allegedly shared online
+### Josh Hazlewood joins Pat Cummins, ruled out of second Test against New Zealand
+
+*2026-12-16 10:28*
+
+Hazlewood, who missed the series-opening draw in Perth, is out of the Adelaide Test starting on Thursday because of lower back soreness.
+
+標籤：Cricket
+
+
+---
+### AFP takes down online reporting tool amid cyber crime fears
+
+*2026-12-16 10:24｜Tahlia Roy*
+
+The now-offline tool allowed people to report theft, property damage and vandalism, dangerous driving, historical sexual assaults, lost property, and other offences.
+
+標籤：Police、Cyber Security
+
+
+---
+### Mystery drug bag found in Melbourne police station
+
+*2026-12-16 10:15*
+
+Victoria Police says its Professional Standards division is investigating how a backpack full of drugs ended up inside the Broadmeadows Police Station.
+
+標籤：Police
+
+
+---
+### Horizon Power slammed for wrongfully disconnecting domestic violence victims
+
+*2026-12-16 10:11｜Kirsty Lichtenstein and Gabrielle Becerra Mellet*
+
+The regulator says Horizon Power wrongfully cut electricity to three customers experiencing family and domestic violence.
+
+標籤：Utilities、Domestic Violence、Consumer Protection
+
+
+---
+### Australian joins Indian coalmine disaster rescue operation
+
+*2026-12-16 09:46｜Karishma Vyas and Som Patidar*
+
+Arnold Dix has joined a desperate search for survivors following an explosion at a coalmine in eastern India.
+
+標籤：Mining Accidents and Incidents
+
+
+---
+### Woolworths says it has emergency court order as stolen data allegedly shared online
 
 *2026-12-16 09:20｜Cam Wilson*
 
@@ -18,7 +68,7 @@ A truck driver who fatally struck an Aboriginal man on the Stuart Highway has to
 
 
 ---
-### We tracked influencer Lily Jay's trail of deceit across the world
+### Australian influencer Lily Jay has left a trail of deceit across the world
 
 *2026-12-16 08:32｜Matt Martino, Cherine Yazbeck, Lucy Carter, Michael Workman, and Maryanne Taouk*
 
@@ -28,7 +78,7 @@ Australian influencer Lily Jay claimed to establish a new camp feeding refugees 
 
 
 ---
-### A hard fight and a powerful legacy: 50 years of the NT Land Rights Act
+### Landmark law recognising Aboriginal land rights marks 50 years
 
 *2026-12-16 08:10｜Elsie Lange and Emma Masters*
 
@@ -195,53 +245,3 @@ Sterling Mervyn Free pleaded guilty in 2019, when he was 27, to multiple offence
 Victoria Police are continuing to search for a 17-year-old girl who disappeared near the regional city of Ballarat.
 
 標籤：Missing Person
-
-
----
-### Home invasion and rape victims detail 'completely devastated' lives
-
-*2026-12-16 06:02｜Conor Byrne*
-
-Victim impact statement excerpts from a couple subjected to a home invasion and rape are read in court as the lead offender among three boys responsible faces sentencing.
-
-標籤：Courts、Sexual Offences、Assault、Children
-
-
----
-### Prince Harry and Meghan's Christmas card gives rare glimpse of Archie, Lilibet
-
-*2026-12-16 06:00｜Rachel Jewell*
-
-The royal couple are honouring a seasonal royal tradition, with the family card featuring their children.
-
-標籤：Royalty
-
-
----
-### Former Victorian police officer jailed for stalking dozens with AirTags
-
-*2026-12-16 05:24｜Jesse Thompson*
-
-Timothy Wilson pleaded guilty to stalking dozens of victims, including by placing tracking devices on their cars.
-
-標籤：Courts
-
-
----
-### Plan to tackle health workforce shortages 'not worth the paper it's printed on'
-
-*2026-12-16 05:14｜Laura Lavelle*
-
-Queensland Health Minister Tim Nicholls has released a review into health workforce requirements after months of pressure, with the plan attracting criticism for its lack of detail.
-
-標籤：Health Policy、State and Territory Government
-
-
----
-### Canberra's wealth and prosperity make it a target for cyber attacks
-
-*2026-12-16 05:07｜Annabel Whitehouse*
-
-As a range of recent high-profile organisations have suffered digital assaults, the ACT's chief information security officer says the territory is as well-placed as anyone to resist the cyber attacks.
-
-標籤：Cyber Security、Data Privacy、Cyber Crime

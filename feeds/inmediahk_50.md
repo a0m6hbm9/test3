@@ -8,11 +8,11 @@
 
 當局今年2月完成系統升級 ，新增按需要向個別或多個指定地區推送訊息的功能，將發放警示所需時間由約1小時縮短至約15分鐘。當局將於明年1月6日下午1時，在西貢荔枝莊一帶進行測試，系統屆時將發出為時10秒的聲響及震動，市民手機螢幕會顯示通知。
 
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55710264297_4db1140b88_b.jpg?w=800&ssl=1&quality=75" alt="無標題"></div><p align="center"><em>無標題</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55710264297_4db1140b88_b.jpg&q=75" alt="無標題"></div><p align="center"><em>無標題</em></p>
 
 除荔枝莊外，當日身處大埔大美督村、西貢深涌、南山洞村，以及附近山徑和海域的市民，亦可能會收到測試訊息。
 
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55710317807_ae997dac28_b.jpg?w=800&ssl=1&quality=75" alt="page-07"></div><p align="center"><em>page-07</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55710317807_ae997dac28_b.jpg&q=75" alt="page-07"></div><p align="center"><em>page-07</em></p>
 
 政府於2020年斥資1.5億元設立緊急警示系統，當發生嚴重緊急事故時，可向全港流動用戶發出警示。系統推出至今，僅曾在新冠疫情期間，即2022年3月動用系統向市民發放伊利沙伯醫院轉為新冠病人定點醫院的消息， 不過當時被市民批評訊息不緊急 ，屬濫用系統。
 
@@ -24,7 +24,7 @@
 
 保安局助理秘書長戴欣
 
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55711376568_8282e447b0_b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55711376568_8282e447b0_b.jpg&q=75"></div>
 
 火警級別會否成為指標之一？戴欣表示火警級別主要按所需動用的資源及出動規模釐定，不能單因而判斷是否需要啟動緊急警示系統。她引述消防處在10月發出的指引，指日後如發生特大火警，包括大型樓宇火警及山火，當局可視乎實際情況啟動系統。至於一般火警，她表示，由於較少涉及整個分區的市民須即時採取應變措施，啟動系統未必符合比例原則。
 
@@ -34,11 +34,11 @@
 
 保安局聯同民政總署、民安隊及警方已陸續到可能受影響地點進行家訪，民政處亦會動員關愛隊協助探訪，以及知會相關區議員、分區鄉委員會、鄉事委員會、村代表和漁民代表等，亦會在村落告示版及主要行山徑入口張貼通告。測試當日現場亦會有軍裝警員及民安隊制服人員提供協助。
 
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55711304366_f948e72ee2_b.jpg?w=800&ssl=1&quality=75" alt="page-10"></div><p align="center"><em>page-10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55711304366_f948e72ee2_b.jpg&q=75" alt="page-10"></div><p align="center"><em>page-10</em></p>
 
 通訊事務管理局辦公室首席規管事務經理何焜指，緊急警示系統有別於一般短訊服務，是透過基站以廣播形式發放訊息，運作模式與電台相似。
 
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55711446289_b14e8ff561_b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55711446289_b14e8ff561_b.jpg&q=75"></div>
 
 
 ---
@@ -216,9 +216,9 @@ eClass昨日發聲明指系統在周一被惡意攻擊，為保障學校系統�
 
 eClass昨日起出現大規模死機，有家長昨日在社交網站Threads表示，未能登入eClass，多間學校今早發公告，指eClass系統遭到網絡攻擊，今日全日停用，更有學校要用紙本點名。
 
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55709232436_d90683fcc4_b.jpg?w=800&ssl=1&quality=75" alt="signal-2026-12-15-104653"></div><p align="center"><em>signal-2026-12-15-104653</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55709232436_d90683fcc4_b.jpg&q=75" alt="signal-2026-12-15-104653"></div><p align="center"><em>signal-2026-12-15-104653</em></p>
 
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55709643350_dc849fd01a_b.jpg?w=800&ssl=1&quality=75" alt="signal-2026-12-15-110105"></div><p align="center"><em>signal-2026-12-15-110105</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55709643350_dc849fd01a_b.jpg&q=75" alt="signal-2026-12-15-110105"></div><p align="center"><em>signal-2026-12-15-110105</em></p>
 
 eClass公司向受影響學校表示，昨日發現有人進行惡意攻擊，經進一步調查及風險評估後，為保障學校系統及資料安全，需要更多時間進行保安檢查及相關處理工作。
 
@@ -624,13 +624,13 @@ Skye
 
 疑似葉俊傑的男子在9時半左右被居民指控偷拍後，隨即離開現場。
 
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55697198041_d8e3c7f6ff_b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55697198041_d8e3c7f6ff_b.jpg&q=75"></div>
 
 全晚數度舉機
 
 此外，當有懷疑偷拍男子被帶上警車時，多名居民、記者上前了解事件，疑似葉俊傑和間條衫男子亦再度舉機。
 
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55702919603_8a1d2190aa_b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55702919603_8a1d2190aa_b.jpg&q=75"></div>
 
 後來《獨媒》記者從大埔社區中心對出過馬路，到大榮里準備離開現場時，間條衫男子亦疑尾隨記者朝同一方向離去。
 
@@ -644,7 +644,7 @@ Skye
 
 葉太
 
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55695990912_ebefa88009_b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55695990912_ebefa88009_b.jpg&q=75"></div>
 
 回大埔會留神 不影響受訪意欲
 
@@ -662,11 +662,11 @@ Skye
 
 【獨媒報導】工展會周六在銅鑼灣維園開鑼，今年設有11個展區，逾900個攤位售賣不同類型產品，廠商會副會長施榮恆預計，工展會舉行期間正值節日消費旺季，訪港旅客人數將持續增加，相信有助吸引更多市民及旅客到場，估計今屆工展會會與去年相若，有大約130萬人次參加工展會，銷售額大約為10億元。
 
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55702444188_7b0ebb9f02_b.jpg?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55702444188_7b0ebb9f02_b.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55702724185_a624d61485_b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55702724185_a624d61485_b.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55702725070_06e6bc5905_b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55702725070_06e6bc5905_b.jpg&q=75"></div>
 
 廠商會今年12月12日至明年1月4日，在銅鑼灣維園舉行第60屆工展會，開放時間為上午11時至晚上9時，最後一天則提早於晚上8時閉幕。除最後一天外，其餘日子晚上7時後免費入場。今屆工展會設有逾900個攤位，劃分為11個主題展區，包括「食品飲料區」、「蔘茸海味湯料區」、「Chill飲Chill食區」、「香港名牌廣場區」、「生活家居區」及「服飾精品區」等。
 
@@ -674,11 +674,11 @@ Skye
 
 施榮恆
 
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55702324991_7ecd848bf1_b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55702324991_7ecd848bf1_b.jpg&q=75"></div>
 
 施榮恆又預計，工展會舉行期間正值聖誕及新年消費旺季，訪港旅客人數將持續增加，加上銅鑼灣一帶將舉辦不同節慶活動，相信有助吸引更多市民及旅客到場，對今屆工展會的銷情充滿信心，去年有大約130萬人次參加工展會，銷售額大約為10億元，保守估計今年會與去年相若。
 
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55702724160_0902c3d190_b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55702724160_0902c3d190_b.jpg&q=75"></div>
 
 冀年尾消費力回升 內地客攜手提箱買海味數目增
 
@@ -686,13 +686,13 @@ Skye
 
 潘權輝
 
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55702443093_b34dbf8f49_b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55702443093_b34dbf8f49_b.jpg&q=75"></div>
 
 安記海味董事總經理潘權輝表示，本港市民的消費力在7月至8月較強，其後稍為回落，形容市民需要「唞一唞」，期望隨着年尾做冬及農曆新年等節日臨近，「消費力可再次釋放」。他表示，過往工展會購買海味的顧客以本港市民為主，內地旅客約佔一成，近年隨着有關自用合理數量的海味乾貨可合法攜帶入境內地的資訊加強宣傳，明顯有更多內地旅客專程攜帶手提箱到場選購海味。
 
 陳小姐
 
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55702336381_0e4a80134f_b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55702336381_0e4a80134f_b.jpg&q=75"></div>
 
 有參展商料新皇崗口岸令內地消費者增加
 

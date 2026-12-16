@@ -1,8 +1,8 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
-  <title><![CDATA[ABC News English（澳洲廣播公司英文）]]></title>
-  <updated>2026-12-16T09:20:41+00:00</updated>
+  <title>ABC News English（澳洲廣播公司英文）</title>
+  <updated>2026-12-16T10:28:36+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -11,8 +11,75 @@
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
   <entry>
+    <id>https://www.abc.net.au/news/2026-12-16/josh-hazlewood-ruled-out-second-test/107508968</id>
+    <title>Josh Hazlewood joins Pat Cummins, ruled out of second Test against New Zealand</title>
+    <updated>2026-12-16T10:28:36+00:00</updated>
+    <content type="html"><![CDATA[<p>Hazlewood, who missed the series-opening draw in Perth, is out of the Adelaide Test starting on Thursday because of lower back soreness.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-16/josh-hazlewood-ruled-out-second-test/107508968"/>
+    <summary>Hazlewood, who missed the series-opening draw in Perth, is out of the Adelaide Test starting on Thursday because of lower back soreness.</summary>
+    <category term="Cricket"/>
+    <published>2026-12-16T10:28:36+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-16/afp-online-reporting-tool-taken-down-over-cyber-crime-fears/107508946</id>
+    <title>AFP takes down online reporting tool amid cyber crime fears</title>
+    <updated>2026-12-16T10:24:35+00:00</updated>
+    <author>
+      <name>Tahlia Roy</name>
+    </author>
+    <content type="html"><![CDATA[<p>The now-offline tool allowed people to report theft, property damage and vandalism, dangerous driving, historical sexual assaults, lost property, and other offences.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-16/afp-online-reporting-tool-taken-down-over-cyber-crime-fears/107508946"/>
+    <summary>The now-offline tool allowed people to report theft, property damage and vandalism, dangerous driving, historical sexual assaults, lost property, and other offences.</summary>
+    <category term="Police"/>
+    <category term="Cyber Security"/>
+    <published>2026-12-16T10:24:35+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-16/victoria-police-broadmeadows-station-drug-backpack/107509040</id>
+    <title>Mystery drug bag found in Melbourne police station</title>
+    <updated>2026-12-16T10:15:30+00:00</updated>
+    <content type="html"><![CDATA[<p>Victoria Police says its Professional Standards division is investigating how a backpack full of drugs ended up inside the Broadmeadows Police Station.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-16/victoria-police-broadmeadows-station-drug-backpack/107509040"/>
+    <summary>Victoria Police says its Professional Standards division is investigating how a backpack full of drugs ended up inside the Broadmeadows Police Station.</summary>
+    <category term="Police"/>
+    <published>2026-12-16T10:15:30+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-16/horizon-power-audit-wrongful-disconnections/107508500</id>
+    <title>Horizon Power slammed for wrongfully disconnecting domestic violence victims</title>
+    <updated>2026-12-16T10:11:59+00:00</updated>
+    <author>
+      <name>Kirsty Lichtenstein and Gabrielle Becerra Mellet</name>
+    </author>
+    <content type="html"><![CDATA[<p>The regulator says Horizon Power wrongfully cut electricity to three customers experiencing family and domestic violence.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-16/horizon-power-audit-wrongful-disconnections/107508500"/>
+    <summary>The regulator says Horizon Power wrongfully cut electricity to three customers experiencing family and domestic violence.</summary>
+    <category term="Utilities"/>
+    <category term="Domestic Violence"/>
+    <category term="Consumer Protection"/>
+    <published>2026-12-16T10:11:59+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-16/australian-helps-indian-mine-rescue-operatio/107508716</id>
+    <title>Australian joins Indian coalmine disaster rescue operation</title>
+    <updated>2026-12-16T09:46:07+00:00</updated>
+    <author>
+      <name>Karishma Vyas and Som Patidar</name>
+    </author>
+    <content type="html"><![CDATA[<p>Arnold Dix has joined a desperate search for survivors following an explosion at a coalmine in eastern India.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-16/australian-helps-indian-mine-rescue-operatio/107508716"/>
+    <summary>Arnold Dix has joined a desperate search for survivors following an explosion at a coalmine in eastern India.</summary>
+    <category term="Mining Accidents and Incidents"/>
+    <published>2026-12-16T09:46:07+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.abc.net.au/news/2026-12-16/stolen-data-from-woolworths-hack-allegedly-made-public/107505124</id>
-    <title><![CDATA[Breaking: Woolworths says it has emergency court order as stolen data allegedly shared online]]></title>
+    <title>Woolworths says it has emergency court order as stolen data allegedly shared online</title>
     <updated>2026-12-16T09:20:41+00:00</updated>
     <author>
       <name>Cam Wilson</name>
@@ -20,7 +87,7 @@
     <content type="html"><![CDATA[<p>Woolworths has obtained an emergency court order to stop people accessing its stolen data, it told the ABC, amid claims the data of millions of customers had been published on the open web.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-16/stolen-data-from-woolworths-hack-allegedly-made-public/107505124"/>
-    <summary><![CDATA[Woolworths has obtained an emergency court order to stop people accessing its stolen data, it told the ABC, amid claims the data of millions of customers had been published on the open web.]]></summary>
+    <summary>Woolworths has obtained an emergency court order to stop people accessing its stolen data, it told the ABC, amid claims the data of millions of customers had been published on the open web.</summary>
     <category term="Cyber Security"/>
     <category term="Cyber Crime"/>
     <category term="Supermarkets"/>
@@ -29,7 +96,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-16/truck-driver-testifies-in-stuart-highway-death-inquest/107508018</id>
-    <title><![CDATA[Truck driver texted wife 'I've hit a black' after killing Aboriginal man]]></title>
+    <title>Truck driver texted wife 'I've hit a black' after killing Aboriginal man</title>
     <updated>2026-12-16T09:18:59+00:00</updated>
     <author>
       <name>James Elton</name>
@@ -37,14 +104,14 @@
     <content type="html"><![CDATA[<p>A truck driver who fatally struck an Aboriginal man on the Stuart Highway has told an inquest he said he "hit a black" because he did not know how to spell the word "Aboriginal".
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-16/truck-driver-testifies-in-stuart-highway-death-inquest/107508018"/>
-    <summary><![CDATA[A truck driver who fatally struck an Aboriginal man on the Stuart Highway has told an inquest he said he "hit a black" because he did not know how to spell the word "Aboriginal".]]></summary>
+    <summary>A truck driver who fatally struck an Aboriginal man on the Stuart Highway has told an inquest he said he "hit a black" because he did not know how to spell the word "Aboriginal".</summary>
     <category term="Courts"/>
     <category term="Road Accidents and Incidents"/>
     <published>2026-12-16T09:18:59+00:00</published>
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-16/influencer-lilyjays-trail-of-deception-crosses-globe/107446596</id>
-    <title><![CDATA[We tracked influencer Lily Jay's trail of deceit across the world]]></title>
+    <title>Australian influencer Lily Jay has left a trail of deceit across the world</title>
     <updated>2026-12-16T08:32:24+00:00</updated>
     <author>
       <name>Matt Martino, Cherine Yazbeck, Lucy Carter, Michael Workman, and Maryanne Taouk</name>
@@ -52,13 +119,13 @@
     <content type="html"><![CDATA[<p>Australian influencer Lily Jay claimed to establish a new camp feeding refugees in Lebanon. But an ABC NEWS Verify investigation has revealed a very different story about her charity's activities, as well as allegations of criminal activity.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-16/influencer-lilyjays-trail-of-deception-crosses-globe/107446596"/>
-    <summary><![CDATA[Australian influencer Lily Jay claimed to establish a new camp feeding refugees in Lebanon. But an ABC NEWS Verify investigation has revealed a very different story about her charity's activities, as well as allegations of criminal activity.]]></summary>
+    <summary>Australian influencer Lily Jay claimed to establish a new camp feeding refugees in Lebanon. But an ABC NEWS Verify investigation has revealed a very different story about her charity's activities, as well as allegations of criminal activity.</summary>
     <category term="Influencers"/>
     <published>2026-12-16T08:32:24+00:00</published>
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-16/aboriginal-land-rights-act-nt-50-years-land-councils/107503982</id>
-    <title><![CDATA[A hard fight and a powerful legacy: 50 years of the NT Land Rights Act]]></title>
+    <title>Landmark law recognising Aboriginal land rights marks 50 years</title>
     <updated>2026-12-16T08:10:31+00:00</updated>
     <author>
       <name>Elsie Lange and Emma Masters</name>
@@ -66,7 +133,7 @@
     <content type="html"><![CDATA[<p>Fifty years ago today, the Aboriginal Land Rights (Northern Territory) Act was passed by federal parliament after decades of struggle. Its legacy has reshaped history and the lives of Indigenous Territorians, legally, culturally and economically.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-16/aboriginal-land-rights-act-nt-50-years-land-councils/107503982"/>
-    <summary><![CDATA[Fifty years ago today, the Aboriginal Land Rights (Northern Territory) Act was passed by federal parliament after decades of struggle. Its legacy has reshaped history and the lives of Indigenous Territorians, legally, culturally and economically.]]></summary>
+    <summary>Fifty years ago today, the Aboriginal Land Rights (Northern Territory) Act was passed by federal parliament after decades of struggle. Its legacy has reshaped history and the lives of Indigenous Territorians, legally, culturally and economically.</summary>
     <category term="Land Rights"/>
     <category term="Native Title"/>
     <category term="Indigenous Australians"/>
@@ -78,7 +145,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-16/sa-dachshund-adelaide-hills-missing-pile-of-sticks-with-puppies/107507794</id>
-    <title><![CDATA[CFS rescues newborn dachshund puppies from pile of sticks]]></title>
+    <title>CFS rescues newborn dachshund puppies from pile of sticks</title>
     <updated>2026-12-16T07:38:55+00:00</updated>
     <author>
       <name>Eva Blandis</name>
@@ -86,14 +153,14 @@
     <content type="html"><![CDATA[<p>An Adelaide Hills family feared the worst when their pregnant dachshund went missing from their property. This morning, she and her puppies were rescued from a pile of sticks.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-16/sa-dachshund-adelaide-hills-missing-pile-of-sticks-with-puppies/107507794"/>
-    <summary><![CDATA[An Adelaide Hills family feared the worst when their pregnant dachshund went missing from their property. This morning, she and her puppies were rescued from a pile of sticks.]]></summary>
+    <summary>An Adelaide Hills family feared the worst when their pregnant dachshund went missing from their property. This morning, she and her puppies were rescued from a pile of sticks.</summary>
     <category term="Dogs"/>
     <category term="Pets"/>
     <published>2026-12-16T07:38:55+00:00</published>
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-16/sea-sponge-mats-project-fremantle-walyalup-bridge/107507428</id>
-    <title><![CDATA[Beneath Fremantle's new $596m bridge, marine life is re-forming]]></title>
+    <title>Beneath Fremantle's new $596m bridge, marine life is re-forming</title>
     <updated>2026-12-16T07:20:48+00:00</updated>
     <author>
       <name>Pip Waller</name>
@@ -101,7 +168,7 @@
     <content type="html"><![CDATA[<p>Thousands of native sea sponges are returned to the water under Fremantle's Walyalup bridge in a trial aimed at protecting the marine environment for 100 years.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-16/sea-sponge-mats-project-fremantle-walyalup-bridge/107507428"/>
-    <summary><![CDATA[Thousands of native sea sponges are returned to the water under Fremantle's Walyalup bridge in a trial aimed at protecting the marine environment for 100 years.]]></summary>
+    <summary>Thousands of native sea sponges are returned to the water under Fremantle's Walyalup bridge in a trial aimed at protecting the marine environment for 100 years.</summary>
     <category term="Marine Biology"/>
     <category term="Conservation"/>
     <category term="Infrastructure"/>
@@ -110,7 +177,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-16/luke-gosling-david-connolly-assault-case-cross-examination-2027/107507372</id>
-    <title><![CDATA[MP's lawyers to cross-examine administrator as assault case adjourned to 2027]]></title>
+    <title>MP's lawyers to cross-examine administrator as assault case adjourned to 2027</title>
     <updated>2026-12-16T07:19:15+00:00</updated>
     <author>
       <name>Olivana Lathouris</name>
@@ -118,14 +185,14 @@
     <content type="html"><![CDATA[<p>Lawyers for Darwin-based federal MP Luke Gosling will be able to cross-examine the NT administrator in court in November after assault charges against him were adjourned for almost a year.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-16/luke-gosling-david-connolly-assault-case-cross-examination-2027/107507372"/>
-    <summary><![CDATA[Lawyers for Darwin-based federal MP Luke Gosling will be able to cross-examine the NT administrator in court in November after assault charges against him were adjourned for almost a year.]]></summary>
+    <summary>Lawyers for Darwin-based federal MP Luke Gosling will be able to cross-examine the NT administrator in court in November after assault charges against him were adjourned for almost a year.</summary>
     <category term="Courts"/>
     <category term="Government and Politics"/>
     <published>2026-12-16T07:19:15+00:00</published>
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-16/trump-says-us-willing-to-export-more-chips-to-china/107501932</id>
-    <title><![CDATA[US does not support ‘actions of Taiwan’s leadership’, China says after Trump meeting]]></title>
+    <title>US does not support ‘actions of Taiwan’s leadership’, China says after Trump meeting</title>
     <updated>2026-12-16T07:13:41+00:00</updated>
     <author>
       <name>Xiaoning Mo</name>
@@ -133,13 +200,13 @@
     <content type="html"><![CDATA[<p>The US and Chinese presidents wrap up a year of high-level meetings with a private dinner in Miami, with Donald Trump reportedly signalling a willingness to export more chips to China.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-16/trump-says-us-willing-to-export-more-chips-to-china/107501932"/>
-    <summary><![CDATA[The US and Chinese presidents wrap up a year of high-level meetings with a private dinner in Miami, with Donald Trump reportedly signalling a willingness to export more chips to China.]]></summary>
+    <summary>The US and Chinese presidents wrap up a year of high-level meetings with a private dinner in Miami, with Donald Trump reportedly signalling a willingness to export more chips to China.</summary>
     <category term="World Politics"/>
     <published>2026-12-16T07:13:41+00:00</published>
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-16/australian-arrested-after-bali-alleged-attack/107508194</id>
-    <title><![CDATA[Video of alleged assault in Bali goes viral]]></title>
+    <title>Video of alleged assault in Bali goes viral</title>
     <updated>2026-12-16T07:05:19+00:00</updated>
     <author>
       <name>Tim Swanston</name>
@@ -147,14 +214,14 @@
     <content type="html"><![CDATA[<p>An Australian has been arrested in Bali following the alleged assault of a waiter.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-16/australian-arrested-after-bali-alleged-attack/107508194"/>
-    <summary><![CDATA[An Australian has been arrested in Bali following the alleged assault of a waiter.]]></summary>
+    <summary>An Australian has been arrested in Bali following the alleged assault of a waiter.</summary>
     <category term="Crime"/>
     <category term="Travel and Tourism"/>
     <published>2026-12-16T07:05:19+00:00</published>
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-16/vietnamese-national-charged-canberra-cannabis-raids/107508084</id>
-    <title><![CDATA[Vietnamese national arrested in bed in dramatic raid over grow houses]]></title>
+    <title>Vietnamese national arrested in bed in dramatic raid over grow houses</title>
     <updated>2026-12-16T06:59:22+00:00</updated>
     <author>
       <name>Lily Nothling</name>
@@ -162,13 +229,13 @@
     <content type="html"><![CDATA[<p>Officers say they were hunting the man for more than 18 months with Australian Border Force, ACT Policing and Victoria Police involved in the operation.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-16/vietnamese-national-charged-canberra-cannabis-raids/107508084"/>
-    <summary><![CDATA[Officers say they were hunting the man for more than 18 months with Australian Border Force, ACT Policing and Victoria Police involved in the operation.]]></summary>
+    <summary>Officers say they were hunting the man for more than 18 months with Australian Border Force, ACT Policing and Victoria Police involved in the operation.</summary>
     <category term="Police"/>
     <published>2026-12-16T06:59:22+00:00</published>
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-16/sports-react-to-potential-cuts-from-brisbane-olympics/107507484</id>
-    <title><![CDATA[Athletes say exclusion from 2032 Olympics could destroy kids' dreams]]></title>
+    <title>Athletes say exclusion from 2032 Olympics could destroy kids' dreams</title>
     <updated>2026-12-16T06:55:30+00:00</updated>
     <author>
       <name>Liana Walker</name>
@@ -176,7 +243,7 @@
     <content type="html"><![CDATA[<p>Overnight the International Olympic Committee (IOC) announced the first 38 of 47 disciplines to be recommend for inclusion at the Brisbane Olympics leaving 18 sports in limbo for the next four months.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-16/sports-react-to-potential-cuts-from-brisbane-olympics/107507484"/>
-    <summary><![CDATA[Overnight the International Olympic Committee (IOC) announced the first 38 of 47 disciplines to be recommend for inclusion at the Brisbane Olympics leaving 18 sports in limbo for the next four months.]]></summary>
+    <summary>Overnight the International Olympic Committee (IOC) announced the first 38 of 47 disciplines to be recommend for inclusion at the Brisbane Olympics leaving 18 sports in limbo for the next four months.</summary>
     <category term="Olympic Games"/>
     <category term="Sport"/>
     <category term="Sports Organisations"/>
@@ -185,7 +252,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-16/ryan-bayldon-lumsden-murder-trial-robert-closing-aguments/107506650</id>
-    <title><![CDATA[The photo Ryan Bayldon-Lumsden's defence used in their closing arguments]]></title>
+    <title>The photo Ryan Bayldon-Lumsden's defence used in their closing arguments</title>
     <updated>2026-12-16T06:41:14+00:00</updated>
     <author>
       <name>Nicholas McElroy</name>
@@ -193,13 +260,13 @@
     <content type="html"><![CDATA[<p>This is the image Ryan Bayldon-Lumsden's defence team chose to show the jury to launch their closing arguments in his murder trial.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-16/ryan-bayldon-lumsden-murder-trial-robert-closing-aguments/107506650"/>
-    <summary><![CDATA[This is the image Ryan Bayldon-Lumsden's defence team chose to show the jury to launch their closing arguments in his murder trial.]]></summary>
+    <summary>This is the image Ryan Bayldon-Lumsden's defence team chose to show the jury to launch their closing arguments in his murder trial.</summary>
     <category term="Courts"/>
     <published>2026-12-16T06:41:14+00:00</published>
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-16/woolworths-delays-online-shopping-restart-until-2027/107501788</id>
-    <title><![CDATA[Woolworths delays online shopping restart until 2027]]></title>
+    <title>Woolworths delays online shopping restart until 2027</title>
     <updated>2026-12-16T06:35:13+00:00</updated>
     <author>
       <name>Rachel Jewell</name>
@@ -207,13 +274,13 @@
     <content type="html"><![CDATA[<p>Woolworths says its online shopping ‌services will not resume until the ‌new year following cyber attacks ‌in early ‌December.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-16/woolworths-delays-online-shopping-restart-until-2027/107501788"/>
-    <summary><![CDATA[Woolworths says its online shopping ‌services will not resume until the ‌new year following cyber attacks ‌in early ‌December.]]></summary>
+    <summary>Woolworths says its online shopping ‌services will not resume until the ‌new year following cyber attacks ‌in early ‌December.</summary>
     <category term="Cyber Security"/>
     <published>2026-12-16T06:35:13+00:00</published>
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-16/elijah-guer-youth-crime-court-alleged-carjacking/107507678</id>
-    <title><![CDATA[Former coach of alleged carjacker calls for more support for at-risk teens]]></title>
+    <title>Former coach of alleged carjacker calls for more support for at-risk teens</title>
     <updated>2026-12-16T06:33:01+00:00</updated>
     <author>
       <name>Rosie Barnett</name>
@@ -221,7 +288,7 @@
     <content type="html"><![CDATA[<p>The former basketball coach of alleged carjacker Elijah Guer says his former player had struggled mentally in the 12 months before his arrest.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-16/elijah-guer-youth-crime-court-alleged-carjacking/107507678"/>
-    <summary><![CDATA[The former basketball coach of alleged carjacker Elijah Guer says his former player had struggled mentally in the 12 months before his arrest.]]></summary>
+    <summary>The former basketball coach of alleged carjacker Elijah Guer says his former player had struggled mentally in the 12 months before his arrest.</summary>
     <category term="Courts"/>
     <category term="Crime"/>
     <category term="Youth Crime"/>
@@ -229,7 +296,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-16/pm-unapproved-temper-trap-song-sparks-criticism/107507740</id>
-    <title><![CDATA[Anthony Albanese's use of Temper Trap song labelled 'tone deaf']]></title>
+    <title>Anthony Albanese's use of Temper Trap song labelled 'tone deaf'</title>
     <updated>2026-12-16T06:23:52+00:00</updated>
     <author>
       <name>Ewa Staszewska</name>
@@ -237,7 +304,7 @@
     <content type="html"><![CDATA[<p>Australian rock band Temper Trap did not give permission for their music to be used to promote Anthony Albanese's meeting about AI.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-16/pm-unapproved-temper-trap-song-sparks-criticism/107507740"/>
-    <summary><![CDATA[Australian rock band Temper Trap did not give permission for their music to be used to promote Anthony Albanese's meeting about AI.]]></summary>
+    <summary>Australian rock band Temper Trap did not give permission for their music to be used to promote Anthony Albanese's meeting about AI.</summary>
     <category term="Federal Government"/>
     <category term="AI"/>
     <category term="Government and Politics"/>
@@ -246,7 +313,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-16/alleged-sick-pig-slaughter-scandal-rocks-china/107506390</id>
-    <title><![CDATA[Sick and dying pigs allegedly slaughtered and sold for meat in China]]></title>
+    <title>Sick and dying pigs allegedly slaughtered and sold for meat in China</title>
     <updated>2026-12-16T06:23:49+00:00</updated>
     <author>
       <name>Jason Fang</name>
@@ -254,7 +321,7 @@
     <content type="html"><![CDATA[<p>A rare investigative report by a Shanghai state media platform has renewed concerns about pork safety in China.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-16/alleged-sick-pig-slaughter-scandal-rocks-china/107506390"/>
-    <summary><![CDATA[A rare investigative report by a Shanghai state media platform has renewed concerns about pork safety in China.]]></summary>
+    <summary>A rare investigative report by a Shanghai state media platform has renewed concerns about pork safety in China.</summary>
     <category term="Food Safety"/>
     <category term="Animal Diseases"/>
     <category term="Biosecurity"/>
@@ -262,7 +329,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-16/super-funds-marketing-spend/107507360</id>
-    <title><![CDATA[The superannuation funds spending the most on marketing]]></title>
+    <title>The superannuation funds spending the most on marketing</title>
     <updated>2026-12-16T06:22:57+00:00</updated>
     <author>
       <name>Jessica Irvine</name>
@@ -270,7 +337,7 @@
     <content type="html"><![CDATA[<p>The annual listing showing how much members money superannuation funds outlay to spruik their schemes.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-16/super-funds-marketing-spend/107507360"/>
-    <summary><![CDATA[The annual listing showing how much members money superannuation funds outlay to spruik their schemes.]]></summary>
+    <summary>The annual listing showing how much members money superannuation funds outlay to spruik their schemes.</summary>
     <category term="Superannuation"/>
     <category term="Advertising and Marketing Industry"/>
     <category term="Ethical Investment"/>
@@ -279,7 +346,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-16/christmas-day-weather-forecast-predicts-monsoon-heatwave/107507856</id>
-    <title><![CDATA[Christmas Day weather forecast for each Australian city]]></title>
+    <title>Christmas Day weather forecast for each Australian city</title>
     <updated>2026-12-16T06:14:37+00:00</updated>
     <author>
       <name>Tom Saunders</name>
@@ -287,7 +354,7 @@
     <content type="html"><![CDATA[<p>A strong high pressure system this Christmas will control the weather across southern states, while a monsoon could arrive for the first time this wet season over the north.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-16/christmas-day-weather-forecast-predicts-monsoon-heatwave/107507856"/>
-    <summary><![CDATA[A strong high pressure system this Christmas will control the weather across southern states, while a monsoon could arrive for the first time this wet season over the north.]]></summary>
+    <summary>A strong high pressure system this Christmas will control the weather across southern states, while a monsoon could arrive for the first time this wet season over the north.</summary>
     <category term="Weather Forecasts"/>
     <category term="Weather Phenomena"/>
     <category term="Christmas"/>
@@ -295,7 +362,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-16/qld-paedophile-sterling-free-released/107508064</id>
-    <title><![CDATA[Paedophile to be released under 'extremely strict' supervision]]></title>
+    <title>Paedophile to be released under 'extremely strict' supervision</title>
     <updated>2026-12-16T06:13:33+00:00</updated>
     <author>
       <name>Tara Cassidy</name>
@@ -303,14 +370,14 @@
     <content type="html"><![CDATA[<p>Sterling Mervyn Free pleaded guilty in 2019, when he was 27, to multiple offences including taking a child for immoral purposes and indecent treatment of a child under 12.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-16/qld-paedophile-sterling-free-released/107508064"/>
-    <summary><![CDATA[Sterling Mervyn Free pleaded guilty in 2019, when he was 27, to multiple offences including taking a child for immoral purposes and indecent treatment of a child under 12.]]></summary>
+    <summary>Sterling Mervyn Free pleaded guilty in 2019, when he was 27, to multiple offences including taking a child for immoral purposes and indecent treatment of a child under 12.</summary>
     <category term="Courts"/>
     <category term="Sexual Offences"/>
     <published>2026-12-16T06:13:33+00:00</published>
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-16/police-search-for-missing-teenage-girl-miner-rest/107507118</id>
-    <title><![CDATA[Police continue search for missing teenage girl near Ballarat]]></title>
+    <title>Police continue search for missing teenage girl near Ballarat</title>
     <updated>2026-12-16T06:06:54+00:00</updated>
     <author>
       <name>Coco Veldkamp</name>
@@ -318,84 +385,8 @@
     <content type="html"><![CDATA[<p>Victoria Police are continuing to search for a 17-year-old girl who disappeared near the regional city of Ballarat.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-16/police-search-for-missing-teenage-girl-miner-rest/107507118"/>
-    <summary><![CDATA[Victoria Police are continuing to search for a 17-year-old girl who disappeared near the regional city of Ballarat.]]></summary>
+    <summary>Victoria Police are continuing to search for a 17-year-old girl who disappeared near the regional city of Ballarat.</summary>
     <category term="Missing Person"/>
     <published>2026-12-16T06:06:54+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-16/manunda-rape-home-invasion-childrens-court-sentencing/107505066</id>
-    <title><![CDATA[Home invasion and rape victims detail 'completely devastated' lives]]></title>
-    <updated>2026-12-16T06:02:54+00:00</updated>
-    <author>
-      <name>Conor Byrne</name>
-    </author>
-    <content type="html"><![CDATA[<p>Victim impact statement excerpts from a couple subjected to a home invasion and rape are read in court as the lead offender among three boys responsible faces sentencing.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-16/manunda-rape-home-invasion-childrens-court-sentencing/107505066"/>
-    <summary><![CDATA[Victim impact statement excerpts from a couple subjected to a home invasion and rape are read in court as the lead offender among three boys responsible faces sentencing.]]></summary>
-    <category term="Courts"/>
-    <category term="Sexual Offences"/>
-    <category term="Assault"/>
-    <category term="Children"/>
-    <published>2026-12-16T06:02:54+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-16/prince-harry-and-meghan-release-family-christmas-card/107507290</id>
-    <title><![CDATA[Prince Harry and Meghan's Christmas card gives rare glimpse of Archie, Lilibet]]></title>
-    <updated>2026-12-16T06:00:56+00:00</updated>
-    <author>
-      <name>Rachel Jewell</name>
-    </author>
-    <content type="html"><![CDATA[<p>The royal couple are honouring a seasonal royal tradition, with the family card featuring their children.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-16/prince-harry-and-meghan-release-family-christmas-card/107507290"/>
-    <summary><![CDATA[The royal couple are honouring a seasonal royal tradition, with the family card featuring their children.]]></summary>
-    <category term="Royalty"/>
-    <published>2026-12-16T06:00:56+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-16/former-police-officer-stalker-used-apple-airtags-sentence/107507640</id>
-    <title><![CDATA[Former Victorian police officer jailed for stalking dozens with AirTags]]></title>
-    <updated>2026-12-16T05:24:08+00:00</updated>
-    <author>
-      <name>Jesse Thompson</name>
-    </author>
-    <content type="html"><![CDATA[<p>Timothy Wilson pleaded guilty to stalking dozens of victims, including by placing tracking devices on their cars.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-16/former-police-officer-stalker-used-apple-airtags-sentence/107507640"/>
-    <summary><![CDATA[Timothy Wilson pleaded guilty to stalking dozens of victims, including by placing tracking devices on their cars.]]></summary>
-    <category term="Courts"/>
-    <published>2026-12-16T05:24:08+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-16/qld-health-workforce-shortages-plan-nicholls-criticised/107506732</id>
-    <title><![CDATA[Plan to tackle health workforce shortages 'not worth the paper it's printed on']]></title>
-    <updated>2026-12-16T05:14:38+00:00</updated>
-    <author>
-      <name>Laura Lavelle</name>
-    </author>
-    <content type="html"><![CDATA[<p>Queensland Health Minister Tim Nicholls has released a review into health workforce requirements after months of pressure, with the plan attracting criticism for its lack of detail.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-16/qld-health-workforce-shortages-plan-nicholls-criticised/107506732"/>
-    <summary><![CDATA[Queensland Health Minister Tim Nicholls has released a review into health workforce requirements after months of pressure, with the plan attracting criticism for its lack of detail.]]></summary>
-    <category term="Health Policy"/>
-    <category term="State and Territory Government"/>
-    <published>2026-12-16T05:14:38+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-16/canberra-government-security-amid-cyber-crime-spike/107504802</id>
-    <title><![CDATA[Canberra's wealth and prosperity make it a target for cyber attacks]]></title>
-    <updated>2026-12-16T05:07:35+00:00</updated>
-    <author>
-      <name>Annabel Whitehouse</name>
-    </author>
-    <content type="html"><![CDATA[<p>As a range of recent high-profile organisations have suffered digital assaults, the ACT's chief information security officer says the territory is as well-placed as anyone to resist the cyber attacks.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-16/canberra-government-security-amid-cyber-crime-spike/107504802"/>
-    <summary><![CDATA[As a range of recent high-profile organisations have suffered digital assaults, the ACT's chief information security officer says the territory is as well-placed as anyone to resist the cyber attacks.]]></summary>
-    <category term="Cyber Security"/>
-    <category term="Data Privacy"/>
-    <category term="Cyber Crime"/>
-    <published>2026-12-16T05:07:35+00:00</published>
   </entry>
 </feed>

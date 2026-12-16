@@ -1268,7 +1268,7 @@ Radio România Internațional , 19.11.2026, 15:44
 
 罗马尼亚国家银行将今年年底的通胀预期从6.1%上调至7.4%。同时，2027年12月的通胀预期也从3.4%上调至3.7%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2025%2F02%2FEveniment-Top-colaj-nou-2025.jpg&q=75" alt="一周要闻回顾"></div><p align="center"><em>一周要闻回顾</em></p>
+<div align="center"><img src="https://i3.wp.com/www.rri.ro/wp-content/uploads/2025/02/Eveniment-Top-colaj-nou-2025.jpg?w=1200&ssl=1&quality=75" alt="一周要闻回顾"></div><p align="center"><em>一周要闻回顾</em></p>
 
 Roxana Ribu (洛河) , 21.11.2026, 13:20
 
@@ -1288,7 +1288,7 @@ Roxana Ribu (洛河) , 21.11.2026, 13:20
 
 罗马尼亚情报局周四晚间宣布，罗马尼亚最大的机场——布加勒斯特奥托佩尼机场——再次收到虚假炸弹威胁。其中一起威胁针对的是一架经停布加勒斯特飞往特拉维夫的荷兰皇家航空公司航班。飞行员要求进行烟火检查，但罗马尼亚情报局随后宣布未发现爆炸装置。罗马尼亚情报局报告称，另一起警报内容不明，未采取任何措施。此前，周四中午，奥托佩尼机场也曾接到关于一架从米兰降落的威兹航空（WizzAir）飞机遭到炸弹威胁的警报，随后该机场设立了危机应对小组。机上182名乘客和7名机组人员全部下机，罗马尼亚情报局的烟火技术人员对飞机进行了检查，以确定是否存在任何威胁。该威胁未得到证实，因此机场得以继续正常运营。另一起针对塞尔维亚航空一架从贝尔格莱德起飞的航班的警报也未经证实。布加勒斯特也受到了一系列虚假炸弹威胁的影响，至少有20个航班受到影响，奥地利、比利时、保加利亚、捷克、丹麦、法国、意大利和波兰等国的机场也受到影响。早在周二，多起警报就已导致大规模安全装置启动。法新社指出，这些虚假炸弹威胁是欧洲混合袭击加剧背景下的一部分，俄罗斯被怀疑是幕后黑手，但在某些情况下，伊朗也可能参与其中。值得注意的是，发往索非亚和罗马机场的威胁信息署名为“男性国家战士”。俄罗斯存在一个同名的极右翼组织，但法新社无法证实该组织是否与这一系列针对航空旅行的炸弹警报有关。俄罗斯极端分子使用纳粹标志，并通过宣传支持乌克兰战争。法新社援引一位专家的话称，在2021年10月入侵乌克兰之前，该运动已被俄罗斯司法部门认定为极端主义组织，但目前其与俄罗斯政府的合作程度尚不清楚。在此背景下，欧洲航空安全局宣布将继续监测事态发展，并评估此类威胁可能对航空安全造成的影响。欧盟执法机构欧洲刑警组织的副发言人表示，该机构随时准备应各国当局的请求，在威胁与严重有组织犯罪或恐怖主义有关的情况下提供支持。这种支持包括促进信息交流和识别不同国家之间可能存在的联系。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2026%2F11%2Faeroportul-otopeni-foo-fb-aeroport.jpg&q=75" alt="Foto: facebook.com/HenriCoandaAirport"></div><p align="center"><em>Foto: facebook.com/HenriCoandaAirport</em></p>
+<div align="center"><img src="https://i3.wp.com/www.rri.ro/wp-content/uploads/2026/11/aeroportul-otopeni-foo-fb-aeroport.jpg?w=1200&ssl=1&quality=75" alt="Foto: facebook.com/HenriCoandaAirport"></div><p align="center"><em>Foto: facebook.com/HenriCoandaAirport</em></p>
 
 Xuebin Burican (学斌) , 07.11.2026, 15:34
 
@@ -1302,7 +1302,7 @@ Xuebin Burican (学斌) , 07.11.2026, 15:34
 
 罗马尼亚反黑手党和反恐检察官局与罗马尼亚情报局本周记录并公布了三名外国公民的犯罪活动，其中两名是白俄罗斯人，一名是乌克兰人。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2025%2F05%2Feveniment-top-ND-2025.jpg&q=75" alt="一周要闻回顾"></div><p align="center"><em>一周要闻回顾</em></p>
+<div align="center"><img src="https://i3.wp.com/www.rri.ro/wp-content/uploads/2025/05/eveniment-top-ND-2025.jpg?w=1200&ssl=1&quality=75" alt="一周要闻回顾"></div><p align="center"><em>一周要闻回顾</em></p>
 
 Ştefan Stoica 和 Roxana Ribu (洛河) , 31.10.2026, 12:09
 
@@ -1324,7 +1324,7 @@ Xuebin Burican (学斌) , 07.11.2026, 15:34
 
 本周，罗马尼亚终于组建了一个拥有完整权力的政府，此前上一届政府于5月5日被议会通过不信任案罢免。以自由党人伊利耶·博洛冉为首的，由国家自由党（PNL）、拯救罗马尼亚联盟（USR）和匈牙利族民主联盟（UDMR）组成的前政府，以过渡政府形式运作了一个多月。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2025%2F05%2Feveniment-top-ND-2025.jpg&q=75" alt="一周要闻回顾"></div><p align="center"><em>一周要闻回顾</em></p>
+<div align="center"><img src="https://i3.wp.com/www.rri.ro/wp-content/uploads/2025/05/eveniment-top-ND-2025.jpg?w=1200&ssl=1&quality=75" alt="一周要闻回顾"></div><p align="center"><em>一周要闻回顾</em></p>
 
 Roxana Vasile 和 Irina Ivașcu （逸雪） , 24.10.2026, 12:00
 
@@ -1352,7 +1352,7 @@ Roxana Vasile 和 Irina Ivașcu （逸雪） , 24.10.2026, 12:00
 
 罗马尼亚总统尼库索尔·丹正在布鲁塞尔参加欧洲领导人峰会，峰会的主要议题是欧盟2028-2034年预算。由于27个成员国之间存在分歧——一些成员国希望削减预算，而另一些成员国则希望增加预算——讨论气氛紧张。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2025%2F05%2Feveniment-top-ND-2025-16x9-1.jpg&q=75" alt="Огляд подій тижня"></div><p align="center"><em>Огляд подій тижня</em></p>
+<div align="center"><img src="https://i3.wp.com/www.rri.ro/wp-content/uploads/2025/05/eveniment-top-ND-2025-16x9-1.jpg?w=1200&ssl=1&quality=75" alt="Огляд подій тижня"></div><p align="center"><em>Огляд подій тижня</em></p>
 
 Nora Zainea（小玉） , 17.10.2026, 14:54
 
@@ -1378,7 +1378,7 @@ Nora Zainea（小玉） , 17.10.2026, 14:54
 
 自由派欧洲议会议员西格弗里德·穆雷尚未能说服罗参众两院233名议员中的多数，使其相信自己的执政纲领和拟任内阁部长值得他们投票支持。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2025%2F05%2Feveniment-top-ND-2025.jpg&q=75" alt="一周要闻回顾"></div><p align="center"><em>一周要闻回顾</em></p>
+<div align="center"><img src="https://i3.wp.com/www.rri.ro/wp-content/uploads/2025/05/eveniment-top-ND-2025.jpg?w=1200&ssl=1&quality=75" alt="一周要闻回顾"></div><p align="center"><em>一周要闻回顾</em></p>
 
 Ştefan Stoica 和 Irina Ivașcu （逸雪） , 03.10.2026, 12:10
 
@@ -1402,7 +1402,7 @@ Nora Zainea（小玉） , 17.10.2026, 14:54
 
 罗总理候任人、自由党籍欧洲议会议员齐格弗里德·穆雷尚向议会提交了政府纲领和内阁部长名单。获得自由党、“拯救罗马尼亚联盟”党和匈牙民联支持的穆雷尚指出，下周初将在议会举行听证会并进行全体会议表决。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2025%2F05%2Feveniment-top-ND-2025-16x9-1.jpg&q=75" alt="Огляд подій тижня"></div><p align="center"><em>Огляд подій тижня</em></p>
+<div align="center"><img src="https://i3.wp.com/www.rri.ro/wp-content/uploads/2025/05/eveniment-top-ND-2025-16x9-1.jpg?w=1200&ssl=1&quality=75" alt="Огляд подій тижня"></div><p align="center"><em>Огляд подій тижня</em></p>
 
 Nora Zainea（小玉） , 26.09.2026, 13:01
 
@@ -1422,7 +1422,7 @@ Nora Zainea（小玉） , 26.09.2026, 13:01
 
 在与布加勒斯特各政党进行新一轮磋商后，罗总统尼库索尔·丹本周四任命欧洲议会议员西格弗里德·穆雷善组建新政府，接替因不信任动议而被解职并自5月5日起担任临时总理的伊利耶·博洛冉。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2025%2F05%2Feveniment-top-ND-2025.jpg&q=75" alt="一周要闻回顾"></div><p align="center"><em>一周要闻回顾</em></p>
+<div align="center"><img src="https://i3.wp.com/www.rri.ro/wp-content/uploads/2025/05/eveniment-top-ND-2025.jpg?w=1200&ssl=1&quality=75" alt="一周要闻回顾"></div><p align="center"><em>一周要闻回顾</em></p>
 
 Roxana Ribu (洛河) , 19.09.2026, 12:44
 
@@ -1440,7 +1440,7 @@ Roxana Ribu (洛河) , 19.09.2026, 12:44
 
 本周，罗马尼亚年度外交会议在布加勒斯特举行，与会者包括驻外使团和领事机构负责人、外国驻罗大使及国家高级官员。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2025%2F05%2Feveniment-top-ND-2025.jpg&q=75" alt="一周要闻回顾"></div><p align="center"><em>一周要闻回顾</em></p>
+<div align="center"><img src="https://i3.wp.com/www.rri.ro/wp-content/uploads/2025/05/eveniment-top-ND-2025.jpg?w=1200&ssl=1&quality=75" alt="一周要闻回顾"></div><p align="center"><em>一周要闻回顾</em></p>
 
 Sorin Iordan 和 Irina Ivașcu （逸雪） , 05.09.2026, 12:00
 
@@ -1456,7 +1456,7 @@ Sorin Iordan 和 Irina Ivașcu （逸雪） , 05.09.2026, 12:00
 
 8月24日，恰逢乌克兰宣布独立35周年，基辅成为所谓“志愿者联盟”新一轮会议的举办地。该联盟由支持乌克兰的30多个国家组成的。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2025%2F05%2Feveniment-top-ND-2025-16x9-1.jpg&q=75" alt="Огляд подій тижня"></div><p align="center"><em>Огляд подій тижня</em></p>
+<div align="center"><img src="https://i3.wp.com/www.rri.ro/wp-content/uploads/2025/05/eveniment-top-ND-2025-16x9-1.jpg?w=1200&ssl=1&quality=75" alt="Огляд подій тижня"></div><p align="center"><em>Огляд подій тижня</em></p>
 
 Nora Zainea（小玉） , 29.08.2026, 13:18
 
@@ -1472,7 +1472,7 @@ Nora Zainea（小玉） , 29.08.2026, 13:18
 
 由于干旱导致河流流量大幅减少，罗马尼亚八月都处于能源警戒状态，电力产量也因此大幅下降。就在切尔纳沃德核电站1号反应堆因多瑙河水位过低而关闭几天后，当局警告称，2号反应堆也可能因同样的原因而无法运行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2025%2F05%2Feveniment-top-ND-2025.jpg&q=75" alt="一周要闻回顾"></div><p align="center"><em>一周要闻回顾</em></p>
+<div align="center"><img src="https://i3.wp.com/www.rri.ro/wp-content/uploads/2025/05/eveniment-top-ND-2025.jpg?w=1200&ssl=1&quality=75" alt="一周要闻回顾"></div><p align="center"><em>一周要闻回顾</em></p>
 
 Roxana Vasile 和 Roxana Ribu (洛河) , 08.08.2026, 15:21
 
@@ -1494,7 +1494,7 @@ Roxana Vasile 和 Roxana Ribu (洛河) , 08.08.2026, 15:21
 
 本周，罗马尼亚议会继续就国家经济复苏计划中的阶段性目标进行辩论和投票，这些目标必须在8月31日前获得通过，以免失去欧盟资金。参众两院先后通过了有关脱碳以及国土整治、城市规划和建设法典的法案。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2025%2F05%2Feveniment-top-ND-2025.jpg&q=75" alt="一周要闻回顾"></div><p align="center"><em>一周要闻回顾</em></p>
+<div align="center"><img src="https://i3.wp.com/www.rri.ro/wp-content/uploads/2025/05/eveniment-top-ND-2025.jpg?w=1200&ssl=1&quality=75" alt="一周要闻回顾"></div><p align="center"><em>一周要闻回顾</em></p>
 
 Daniela Budu 和 Irina Ivașcu （逸雪） , 01.08.2026, 12:10
 

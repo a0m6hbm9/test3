@@ -4472,8 +4472,6 @@ ta说：“我们都知道骄傲游行在历史上从来都不是身心障碍友
 
 在英语语境中是对跨性别女性的歧视性词汇，没有对应的泰语翻译。一些泰国跨女会这样自称，但另一些认为这个词很冒犯。
 
-https://www.amnesty.org/en/latest/news/2024/05/thailand-state-backed-digital-violence-silence-women-lgbti-activists/
-
 由当地年轻女性陪同外国游客游玩，多数包含性服务。
 
 泰国政治犯最常见的罪名，位于刑法112条。君主制改革是泰国民主运动的重要主题，进步党派前进党（Move Forward Party）因为其改革主张而于今年8月被强制解散。
@@ -6280,15 +6278,11 @@ Compromise and oblivion will never be an option for Uyghurs, no matter how small
 
 Thanks for reading 莽莽 MANG MANG! Subscribe for free to receive new posts and support my work.
 
-https://www.britannica.com/topic/Uyghur
-
 第七次全国人口普查主要数据情况05.11.2021 http://www.stats.gov.cn/tjsj/zxfb/202105/t20210510_1817176.html
 
 Xinjiang Production and Construction Corps: Safeguarding or Endangering Security? 15.Oct 2018 https://www.duihuahrjournal.org/2018/10/xinjiang-production-and-construction.html
 
 China’s Oppression of Muslims in Xinjiang, Explained 27.July 2021 https://www.nytimes.com/2021/01/20/world/asia/china-genocide-uighurs-explained.html
-
-https://www.xinjiangpolicefiles.org/
 
 ‘Absolutely No Mercy’: Leaked Files Expose How China Organised Mass Detentions of Muslims 16. Nov2019 https://www.nytimes.com/interactive/2019/11/16/world/asia/china-xinjiang-documents.html
 
@@ -6788,15 +6782,11 @@ Thanks for reading 《莽莽》杂志! Subscribe for free to receive new posts a
 
 ▲ A Girl on Human Rights Day on December 10, 2022, Berlin
 
-https://www.britannica.com/topic/Uyghur
-
 第七次全国人口普查主要数据情况05.11.2021 http://www.stats.gov.cn/tjsj/zxfb/202105/t20210510_1817176.html
 
 Xinjiang Production and Construction Corps: Safeguarding or Endangering Security? 15.Oct 2018 https://www.duihuahrjournal.org/2018/10/xinjiang-production-and-construction.html
 
 China’s Oppression of Muslims in Xinjiang, Explained 27.July 2021 https://www.nytimes.com/2021/01/20/world/asia/china-genocide-uighurs-explained.html
-
-https://www.xinjiangpolicefiles.org/
 
 ‘Absolutely No Mercy’: Leaked Files Expose How China Organised Mass Detentions of Muslims 16. Nov2019 https://www.nytimes.com/interactive/2019/11/16/world/asia/china-xinjiang-documents.html
 
@@ -8416,19 +8406,7 @@ Advocacy about Shut down China's colonial boarding school system in Tibet
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21fadx%21%2Cw_56%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F24f6687e-3150-4d35-9530-04e430941a09_750x750.png&q=75"></div>
 
-https://freetibet.org/latest/teacher-is-arrested-after-her-school-was-forcibly-closed/
-
-https://www.rfa.org/english/news/tibet/students-08272021182339.html
-
-https://www.rfa.org/mandarin/yataibaodao/shaoshuminzu/dz-02112015143751.html
-
-https://www.ohchr.org/en/press-releases/2023/02/china-un-experts-alarmed-separation-1-million-tibetan-children-families-and
-
-https://www.voachinese.com/a/tibetan-girl-died-while-in-chinese-police-custody-20240125/7456757.html
-
 作者注：是一种传统习俗，即焚烧谷物、松柏枝等产生烟雾祭祀鬼神的活动。
-
-http://news.bbc.co.uk/chinese/simp/hi/newsid_7950000/newsid_7957500/7957551.stm
 
 
 ---
@@ -9076,11 +9054,7 @@ Righ依法提起诉愿、行政诉讼，台北高等行政法院于2022年4月�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21oxAZ%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fb3f70aed-9b56-4966-8ab6-4b2d1aa3fa05_3581x2387.jpeg&q=75" alt="伴侣盟推出的“跨性别骄傲色台湾地图”小徽章 / 莽莽摄"></div><p align="center"><em>伴侣盟推出的“跨性别骄傲色台湾地图”小徽章 / 莽莽摄</em></p>
 
-https://www.mac.gov.tw/News_Content.aspx?n=B383123AEADAEE52&s=3C669B126B485864
-
 本文内的采访对象均为女同志伴侣，故下文使用“她们”。
-
-https://www.bbc.com/zhongwen/trad/chinese-news-52836432
 
 
 ---

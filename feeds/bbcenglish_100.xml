@@ -1,8 +1,8 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
-  <title><![CDATA[BBC News English（英國廣播公司英文）]]></title>
-  <updated>2026-12-16T09:35:20+00:00</updated>
+  <title>BBC News English（英國廣播公司英文）</title>
+  <updated>2026-12-16T10:58:13+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -11,323 +11,363 @@
   <icon>https://external-content.duckduckgo.com/ip3/www.bbc.com.ico</icon>
   <subtitle>BBC News English（英國廣播公司英文） 自動轉載 ─ 授權：版權屬英國廣播公司（BBC）及公眾</subtitle>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c699ezl09n8xo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Some clarity over licence fee but questions remain for BBC and Burnham]]></title>
-    <updated>2026-12-16T08:18:35+00:00</updated>
-    <content type="html"><![CDATA[<p>The prime minister announced a new £150 funding plan for the BBC that is £30 less than the current licence fee.
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/cjx2r3127yr2o?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Katie Razzall: The new £150 fee for the BBC will be a tough sell</title>
+    <updated>2026-12-16T10:24:10+00:00</updated>
+    <content type="html"><![CDATA[<p>Why the government and the BBC have a mountain to climb to sell the overhauled TV licence fee to the public.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c699ezl09n8xo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[The prime minister announced a new £150 funding plan for the BBC that is £30 less than the current licence fee.]]></summary>
-    <published>2026-12-16T08:18:35+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cjx2r3127yr2o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>Why the government and the BBC have a mountain to climb to sell the overhauled TV licence fee to the public.</summary>
+    <published>2026-12-16T10:24:10+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cqdjvv8zgrzdo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[West Ham co-owner David Sullivan faces new sexual misconduct claims from 12 women]]></title>
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/cqdjvv8zgrzdo?at_medium=RSS&at_campaign=rss]]></id>
+    <title>West Ham co-owner David Sullivan faces new sexual misconduct claims from 12 women</title>
     <updated>2026-12-15T22:00:03+00:00</updated>
     <content type="html"><![CDATA[<p>The women accuse the billionaire businessman of sexual abuse and predatory behaviour - claims he denies.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cqdjvv8zgrzdo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[The women accuse the billionaire businessman of sexual abuse and predatory behaviour - claims he denies.]]></summary>
+    <summary>The women accuse the billionaire businessman of sexual abuse and predatory behaviour - claims he denies.</summary>
     <published>2026-12-15T22:00:03+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmwy943w1dryo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[No 10 launches inquiry after leak of UK ambassador's Trump memo]]></title>
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss]]></id>
+    <title>UK inflation rate remains at 3.6%</title>
+    <updated>2026-12-16T09:11:30+00:00</updated>
+    <content type="html"><![CDATA[<p>Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said.</summary>
+    <published>2026-12-16T09:11:30+00:00</published>
+  </entry>
+  <entry>
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/cmwy943w1dryo?at_medium=RSS&at_campaign=rss]]></id>
+    <title>No 10 launches inquiry after leak of UK ambassador's Trump memo</title>
     <updated>2026-12-15T22:17:57+00:00</updated>
     <content type="html"><![CDATA[<p>The Times has reported details of a memo sent to Prime Minister Andy Burnham by the Washington ambassador.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cmwy943w1dryo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[The Times has reported details of a memo sent to Prime Minister Andy Burnham by the Washington ambassador.]]></summary>
+    <summary>The Times has reported details of a memo sent to Prime Minister Andy Burnham by the Washington ambassador.</summary>
     <published>2026-12-15T22:17:57+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Trump closes G20 summit saying Putin wants a deal, but Zelensky does not]]></title>
-    <updated>2026-12-16T05:53:15+00:00</updated>
-    <content type="html"><![CDATA[<p>The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation.
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Trump closes G20 summit saying Putin wants a deal, but Zelensky does not</title>
+    <updated>2026-12-16T10:02:36+00:00</updated>
+    <content type="html"><![CDATA[<p>As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation.]]></summary>
-    <published>2026-12-16T05:53:15+00:00</published>
+    <summary>As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation.</summary>
+    <published>2026-12-16T10:02:36+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmzx9l1l6191o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Harry and Meghan share Christmas card with Archie and Lilibet at their home]]></title>
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/cmzx9l1l6191o?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Harry and Meghan share Christmas card with Archie and Lilibet at their home</title>
     <updated>2026-12-15T22:01:19+00:00</updated>
     <content type="html"><![CDATA[<p>The couple's wedding photographer Chris Allerton took the Christmas picture at their new UK home.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cmzx9l1l6191o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[The couple's wedding photographer Chris Allerton took the Christmas picture at their new UK home.]]></summary>
+    <summary>The couple's wedding photographer Chris Allerton took the Christmas picture at their new UK home.</summary>
     <published>2026-12-15T22:01:19+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c3rrgyz9gj4qo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Unrest challenges Lebanese government's pledge to disarm Hezbollah]]></title>
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/c3rrgyz9gj4qo?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Unrest challenges Lebanese government's pledge to disarm Hezbollah</title>
     <updated>2026-12-16T06:09:13+00:00</updated>
     <content type="html"><![CDATA[<p>At the heart of the standoff is an issue that has long divided the country: Hezbollah's arsenal, and the question of who has the right to keep weapons.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/c3rrgyz9gj4qo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[At the heart of the standoff is an issue that has long divided the country: Hezbollah's arsenal, and the question of who has the right to keep weapons.]]></summary>
+    <summary>At the heart of the standoff is an issue that has long divided the country: Hezbollah's arsenal, and the question of who has the right to keep weapons.</summary>
     <published>2026-12-16T06:09:13+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cvkg5k91lj10o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Avengers: Doomsday receives scathing reviews from critics]]></title>
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/cvkg5k91lj10o?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Avengers: Doomsday receives scathing reviews from critics</title>
     <updated>2026-12-16T04:54:22+00:00</updated>
     <content type="html"><![CDATA[<p>Critics have questioned if Marvel's multiverse crossover blockbuster is the worst ever film from the franchise.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cvkg5k91lj10o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Critics have questioned if Marvel's multiverse crossover blockbuster is the worst ever film from the franchise.]]></summary>
+    <summary>Critics have questioned if Marvel's multiverse crossover blockbuster is the worst ever film from the franchise.</summary>
     <published>2026-12-16T04:54:22+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cwjd7mpxl0dvo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Burnham warns AI-led cyber attacks could target bank accounts]]></title>
-    <updated>2026-12-16T09:16:59+00:00</updated>
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/cwjd7mpxl0dvo?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Burnham warns AI-led cyber attacks could target bank accounts</title>
+    <updated>2026-12-16T10:58:13+00:00</updated>
     <content type="html"><![CDATA[<p>The prime minister plans to use Britain's G20 presidency to broker worldwide agreement on AI safety.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cwjd7mpxl0dvo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[The prime minister plans to use Britain's G20 presidency to broker worldwide agreement on AI safety.]]></summary>
-    <published>2026-12-16T09:16:59+00:00</published>
+    <summary>The prime minister plans to use Britain's G20 presidency to broker worldwide agreement on AI safety.</summary>
+    <published>2026-12-16T10:58:13+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[AI is advancing faster than humans can keep up, Anthropic says]]></title>
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss]]></id>
+    <title>AI is advancing faster than humans can keep up, Anthropic says</title>
     <updated>2026-12-15T18:02:43+00:00</updated>
     <content type="html"><![CDATA[<p>Co-founder Jack Clark says the so-called "singularity" - which has long been predicted by leading figures in AI - is under way.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Co-founder Jack Clark says the so-called "singularity" - which has long been predicted by leading figures in AI - is under way.]]></summary>
+    <summary>Co-founder Jack Clark says the so-called "singularity" - which has long been predicted by leading figures in AI - is under way.</summary>
     <published>2026-12-15T18:02:43+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Tesco plans grocery deliveries by drone]]></title>
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Tesco plans grocery deliveries by drone</title>
     <updated>2026-12-16T07:44:32+00:00</updated>
     <content type="html"><![CDATA[<p>If the trial gets the go-ahead it could be an important step towards the wider use of drones for deliveries.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[If the trial gets the go-ahead it could be an important step towards the wider use of drones for deliveries.]]></summary>
+    <summary>If the trial gets the go-ahead it could be an important step towards the wider use of drones for deliveries.</summary>
     <published>2026-12-16T07:44:32+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cr5y1vn46476o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[First Christmas on weight-loss jabs? Here's how to survive the food-filled season]]></title>
-    <updated>2026-12-16T05:56:05+00:00</updated>
-    <content type="html"><![CDATA[<p>Without food cravings, many say their focus shifts to family but others admit a Christmas with no indulgence can feel odd.
+    <id><![CDATA[https://www.bbc.co.uk/news/videos/cq99ez2g5g03o?at_medium=RSS&at_campaign=rss]]></id>
+    <title>What does the £150 'household fee' mean for the BBC?</title>
+    <updated>2026-12-16T10:34:18+00:00</updated>
+    <content type="html"><![CDATA[<p>Andy Burnham has said the government plans to introduce a £150 yearly "universal fee" for households to fund the BBC, replacing the current TV licence.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cr5y1vn46476o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Without food cravings, many say their focus shifts to family but others admit a Christmas with no indulgence can feel odd.]]></summary>
-    <published>2026-12-16T05:56:05+00:00</published>
+    <link href="https://www.bbc.co.uk/news/videos/cq99ez2g5g03o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>Andy Burnham has said the government plans to introduce a £150 yearly "universal fee" for households to fund the BBC, replacing the current TV licence.</summary>
+    <published>2026-12-16T10:34:18+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/videos/ck879z5r53jeo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Watch: Burnham on importance of BBC in 'an era of misinformation']]></title>
+    <id><![CDATA[https://www.bbc.co.uk/news/videos/ck879z5r53jeo?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Watch: Burnham on importance of BBC in 'an era of misinformation'</title>
     <updated>2026-12-16T06:05:32+00:00</updated>
     <content type="html"><![CDATA[<p>The UK Prime Minister sat down with political editor Chris Mason to discuss the government's plans to introduce a "universal fee" for households to fund the BBC.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/videos/ck879z5r53jeo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[The UK Prime Minister sat down with political editor Chris Mason to discuss the government's plans to introduce a "universal fee" for households to fund the BBC.]]></summary>
+    <summary>The UK Prime Minister sat down with political editor Chris Mason to discuss the government's plans to introduce a "universal fee" for households to fund the BBC.</summary>
     <published>2026-12-16T06:05:32+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c84gnvkrqzkqo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[They built a $200m migrant bail empire - now they face disturbing allegations of abuse]]></title>
-    <updated>2026-12-16T00:23:55+00:00</updated>
-    <content type="html"><![CDATA[<p>Five young men have come forward with sexual assault allegations against the former owners of a major US immigration business.
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/c699ezl09n8xo?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Henry Zeffman: The messy politics of funding the BBC is far from over</title>
+    <updated>2026-12-16T08:18:35+00:00</updated>
+    <content type="html"><![CDATA[<p>The prime minister announced a new £150 funding plan for the BBC that is £30 less than the current licence fee.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c84gnvkrqzkqo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Five young men have come forward with sexual assault allegations against the former owners of a major US immigration business.]]></summary>
-    <published>2026-12-16T00:23:55+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c699ezl09n8xo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>The prime minister announced a new £150 funding plan for the BBC that is £30 less than the current licence fee.</summary>
+    <published>2026-12-16T08:18:35+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[G20 exposes rifts between Trump and allies on Russia]]></title>
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/cz9k27yy839o?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Why is the licence fee being changed?</title>
+    <updated>2026-12-16T10:02:38+00:00</updated>
+    <content type="html"><![CDATA[<p>The annual cost will be reduced but all households will be required to pay, under an overhauled system.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cz9k27yy839o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>The annual cost will be reduced but all households will be required to pay, under an overhauled system.</summary>
+    <published>2026-12-16T10:02:38+00:00</published>
+  </entry>
+  <entry>
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/cr5y1vn46476o?at_medium=RSS&at_campaign=rss]]></id>
+    <title>First Christmas on weight-loss jabs? Here's how to survive the food-filled season</title>
+    <updated>2026-12-16T05:56:05+00:00</updated>
+    <content type="html"><![CDATA[<p>Without food cravings, many say their focus shifts to family but others admit a Christmas with no indulgence can feel odd.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cr5y1vn46476o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>Without food cravings, many say their focus shifts to family but others admit a Christmas with no indulgence can feel odd.</summary>
+    <published>2026-12-16T05:56:05+00:00</published>
+  </entry>
+  <entry>
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/cmly7px2jezlo?at_medium=RSS&at_campaign=rss]]></id>
+    <title>How does a jealous ex become a murderer at 18?</title>
+    <updated>2026-12-16T06:06:19+00:00</updated>
+    <content type="html"><![CDATA[<p>A psychologist explains what may have motivated Kayla Smith to kill her teenage love rival.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cmly7px2jezlo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>A psychologist explains what may have motivated Kayla Smith to kill her teenage love rival.</summary>
+    <published>2026-12-16T06:06:19+00:00</published>
+  </entry>
+  <entry>
+    <id><![CDATA[https://www.bbc.co.uk/sport/sport-climbing/articles/cm1ewy04gw17o?at_medium=RSS&at_campaign=rss]]></id>
+    <title>The climbing 'nerd' drawn back to the sport by her Paralympic dream</title>
+    <updated>2026-12-16T06:44:15+00:00</updated>
+    <content type="html"><![CDATA[<p>Abbie Robinson thought she had reached the summit of her sport, so quit. Then climbing was added to the Paralympics.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/sport-climbing/articles/cm1ewy04gw17o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>Abbie Robinson thought she had reached the summit of her sport, so quit. Then climbing was added to the Paralympics.</summary>
+    <published>2026-12-16T06:44:15+00:00</published>
+  </entry>
+  <entry>
+    <id><![CDATA[https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss]]></id>
+    <title>G20 exposes rifts between Trump and allies on Russia</title>
     <updated>2026-12-16T01:44:27+00:00</updated>
     <content type="html"><![CDATA[<p>The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.]]></summary>
+    <summary>The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.</summary>
     <published>2026-12-16T01:44:27+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmpdwg96043xo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[The Papers: 'Feathers fly at G20' and 'Plan to save the BBC']]></title>
-    <updated>2026-12-16T05:36:03+00:00</updated>
-    <content type="html"><![CDATA[<p>G20 tensions and BBC funding plans are the top stories in Wednesday's papers.
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/c84gnvkrqzkqo?at_medium=RSS&at_campaign=rss]]></id>
+    <title>They built a $200m migrant bail empire - now they face disturbing allegations of abuse</title>
+    <updated>2026-12-16T00:23:55+00:00</updated>
+    <content type="html"><![CDATA[<p>Five young men have come forward with sexual assault allegations against the former owners of a major US immigration business.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmpdwg96043xo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[G20 tensions and BBC funding plans are the top stories in Wednesday's papers.]]></summary>
-    <published>2026-12-16T05:36:03+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c84gnvkrqzkqo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>Five young men have come forward with sexual assault allegations against the former owners of a major US immigration business.</summary>
+    <published>2026-12-16T00:23:55+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[US immigration agent charged with murder over Alex Pretti shooting]]></title>
-    <updated>2026-12-16T00:07:01+00:00</updated>
-    <content type="html"><![CDATA[<p>Border Patrol agent Jesus Ochoa faces two counts of murder over the killing of  Pretti, a US citizen, whose death sparked nationwide protests.
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/cqvg25dxv73eo?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Ballet helps children in Nairobi's biggest slum leap towards their dreams</title>
+    <updated>2026-12-16T00:25:42+00:00</updated>
+    <content type="html"><![CDATA[<p>Crime, teenage pregnancy and a lack of safe spaces for children are among the challenges facing families in Kibera slum.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Border Patrol agent Jesus Ochoa faces two counts of murder over the killing of  Pretti, a US citizen, whose death sparked nationwide protests.]]></summary>
-    <published>2026-12-16T00:07:01+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cqvg25dxv73eo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>Crime, teenage pregnancy and a lack of safe spaces for children are among the challenges facing families in Kibera slum.</summary>
+    <published>2026-12-16T00:25:42+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cm9w9zgzqlreo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Mother of Henry Nowak's killer to be deported on 9 January]]></title>
-    <updated>2026-12-15T17:34:50+00:00</updated>
-    <content type="html"><![CDATA[<p>Kiran Kaur, the mother of Vickrum Digwa, has been told she will be deported on 9 January.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cm9w9zgzqlreo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Kiran Kaur, the mother of Vickrum Digwa, has been told she will be deported on 9 January.]]></summary>
-    <published>2026-12-15T17:34:50+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/weather/articles/cm5y1nxvxdzno?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Single-digit temperatures to return as wind and rain sweep across UK]]></title>
-    <updated>2026-12-16T07:18:59+00:00</updated>
-    <content type="html"><![CDATA[<p>Warm air has lifted temperatures to 15C in parts of the UK but slightly chillier conditions are on the way, along with spells of wind and rain.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/weather/articles/cm5y1nxvxdzno?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Warm air has lifted temperatures to 15C in parts of the UK but slightly chillier conditions are on the way, along with spells of wind and rain.]]></summary>
-    <published>2026-12-16T07:18:59+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA['Deepfake' among 100 new AI terms developed for BSL users]]></title>
-    <updated>2026-12-16T06:21:05+00:00</updated>
-    <content type="html"><![CDATA[<p>New dedicated signs have been developed for 100 artificial intelligence terms in British Sign Language (BSL).
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[New dedicated signs have been developed for 100 artificial intelligence terms in British Sign Language (BSL).]]></summary>
-    <published>2026-12-16T06:21:05+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Watch: Crowds cross border in major Ukraine-Russia prisoner swap]]></title>
-    <updated>2026-12-15T17:42:03+00:00</updated>
-    <content type="html"><![CDATA[<p>Around 1,000 prisoners were exchanged on Tuesday, with more expected in coming days.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Around 1,000 prisoners were exchanged on Tuesday, with more expected in coming days.]]></summary>
-    <published>2026-12-15T17:42:03+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c3ewve4eqdrdo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal]]></title>
-    <updated>2026-12-16T03:00:46+00:00</updated>
-    <content type="html"><![CDATA[<p>Lemme, co-founded by the reality star four years ago, produces wellness and dietary supplements for women.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c3ewve4eqdrdo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Lemme, co-founded by the reality star four years ago, produces wellness and dietary supplements for women.]]></summary>
-    <published>2026-12-16T03:00:46+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c804w0xqr0dqo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Australian retail giant Woolworths says hacked websites will be down until next year]]></title>
-    <updated>2026-12-16T07:42:40+00:00</updated>
-    <content type="html"><![CDATA[<p>Dozens of Australian organisations have been hit by cyber-security incidents in recent weeks.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c804w0xqr0dqo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Dozens of Australian organisations have been hit by cyber-security incidents in recent weeks.]]></summary>
-    <published>2026-12-16T07:42:40+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/ckregyn8eg7wo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Windsor Castle hosts silent disco as King seeks 'hand of friendship' for the lonely]]></title>
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/ckregyn8eg7wo?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Windsor Castle hosts silent disco as King seeks 'hand of friendship' for the lonely</title>
     <updated>2026-12-15T19:11:15+00:00</updated>
     <content type="html"><![CDATA[<p>King Charles says too many people will feel isolated and lonely at Christmas.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/ckregyn8eg7wo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[King Charles says too many people will feel isolated and lonely at Christmas.]]></summary>
+    <summary>King Charles says too many people will feel isolated and lonely at Christmas.</summary>
     <published>2026-12-15T19:11:15+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c32l4j47275eo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Download now]]></title>
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/c6gm30dg29rlo?at_medium=RSS&at_campaign=rss]]></id>
+    <title>The Range, Wilko and Homebase warn customer data accessed in latest cyber breach</title>
+    <updated>2026-12-16T10:44:59+00:00</updated>
+    <content type="html"><![CDATA[<p>The parent company of the High Street retailers said an unauthorised third party accessed its systems.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c6gm30dg29rlo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>The parent company of the High Street retailers said an unauthorised third party accessed its systems.</summary>
+    <published>2026-12-16T10:44:59+00:00</published>
+  </entry>
+  <entry>
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&at_campaign=rss]]></id>
+    <title>US immigration agent charged with murder over Alex Pretti shooting</title>
+    <updated>2026-12-16T00:07:01+00:00</updated>
+    <content type="html"><![CDATA[<p>Border Patrol agent Jesus Ochoa faces two counts of murder over the killing of  Pretti, a US citizen, whose death sparked nationwide protests.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>Border Patrol agent Jesus Ochoa faces two counts of murder over the killing of  Pretti, a US citizen, whose death sparked nationwide protests.</summary>
+    <published>2026-12-16T00:07:01+00:00</published>
+  </entry>
+  <entry>
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/c3ewve4eqdrdo?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal</title>
+    <updated>2026-12-16T03:00:46+00:00</updated>
+    <content type="html"><![CDATA[<p>Lemme, co-founded by the reality star four years ago, produces wellness and dietary supplements for women.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c3ewve4eqdrdo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>Lemme, co-founded by the reality star four years ago, produces wellness and dietary supplements for women.</summary>
+    <published>2026-12-16T03:00:46+00:00</published>
+  </entry>
+  <entry>
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/cm9w9zgzqlreo?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Mother of Henry Nowak's killer to be deported on 9 January</title>
+    <updated>2026-12-15T17:34:50+00:00</updated>
+    <content type="html"><![CDATA[<p>Kiran Kaur, the mother of Vickrum Digwa, has been told she will be deported on 9 January.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cm9w9zgzqlreo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>Kiran Kaur, the mother of Vickrum Digwa, has been told she will be deported on 9 January.</summary>
+    <published>2026-12-15T17:34:50+00:00</published>
+  </entry>
+  <entry>
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&at_campaign=rss]]></id>
+    <title>'Deepfake' among 100 new AI terms developed for BSL users</title>
+    <updated>2026-12-16T06:21:05+00:00</updated>
+    <content type="html"><![CDATA[<p>New dedicated signs have been developed for 100 artificial intelligence terms in British Sign Language (BSL).
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>New dedicated signs have been developed for 100 artificial intelligence terms in British Sign Language (BSL).</summary>
+    <published>2026-12-16T06:21:05+00:00</published>
+  </entry>
+  <entry>
+    <id><![CDATA[https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Watch: Crowds cross border in major Ukraine-Russia prisoner swap</title>
+    <updated>2026-12-15T17:42:03+00:00</updated>
+    <content type="html"><![CDATA[<p>Around 1,000 prisoners were exchanged on Tuesday, with more expected in coming days.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>Around 1,000 prisoners were exchanged on Tuesday, with more expected in coming days.</summary>
+    <published>2026-12-15T17:42:03+00:00</published>
+  </entry>
+  <entry>
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/c32l4j47275eo?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Download now</title>
     <updated>2025-04-30T14:04:28+00:00</updated>
     <content type="html"><![CDATA[<p>Top stories, breaking news, live reporting, and follow news topics that match your interests
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/c32l4j47275eo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Top stories, breaking news, live reporting, and follow news topics that match your interests]]></summary>
+    <summary>Top stories, breaking news, live reporting, and follow news topics that match your interests</summary>
     <published>2025-04-30T14:04:28+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/iplayer/episode/m0032v2h?at_mid=NcbPGKKaLa&amp;at_campaign=Deadly_Drinks_Who_Killed_Greta_and_Arno&amp;at_medium=display_ad&amp;at_campaign_type=owned&amp;at_nation=NET&amp;at_audience_id=SS&amp;at_product=iplayer&amp;at_brand=m0032v2h&amp;at_ptr_name=bbc&amp;at_ptr_type=media&amp;at_format=image&amp;at_objective=consumption&amp;at_link_title=Deadly_Drinks_Who_Killed_Greta_and_Arno&amp;at_bbc_team=BBC&amp;at_creation=News</id>
-    <title><![CDATA[How did poison get into the drinks that killed a couple in Vietnam?]]></title>
+    <id><![CDATA[https://www.bbc.co.uk/iplayer/episode/m0032v2h?at_mid=NcbPGKKaLa&at_campaign=Deadly_Drinks_Who_Killed_Greta_and_Arno&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0032v2h&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Deadly_Drinks_Who_Killed_Greta_and_Arno&at_bbc_team=BBC&at_creation=News]]></id>
+    <title>How did poison get into the drinks that killed a couple in Vietnam?</title>
     <updated>2026-12-05T06:00:00+00:00</updated>
     <content type="html"><![CDATA[<p>How did poison get into the drinks of a couple killed in Vietnam? Sian Eleri investigates.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/iplayer/episode/m0032v2h?at_mid=NcbPGKKaLa&amp;at_campaign=Deadly_Drinks_Who_Killed_Greta_and_Arno&amp;at_medium=display_ad&amp;at_campaign_type=owned&amp;at_nation=NET&amp;at_audience_id=SS&amp;at_product=iplayer&amp;at_brand=m0032v2h&amp;at_ptr_name=bbc&amp;at_ptr_type=media&amp;at_format=image&amp;at_objective=consumption&amp;at_link_title=Deadly_Drinks_Who_Killed_Greta_and_Arno&amp;at_bbc_team=BBC&amp;at_creation=News"/>
-    <summary><![CDATA[How did poison get into the drinks of a couple killed in Vietnam? Sian Eleri investigates.]]></summary>
+    <summary>How did poison get into the drinks of a couple killed in Vietnam? Sian Eleri investigates.</summary>
     <published>2026-12-05T06:00:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/cqkg7v19w9jeo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[From Man Utd exit to a 'good moment' - what Amorim did next]]></title>
+    <id><![CDATA[https://www.bbc.co.uk/sport/football/articles/cqkg7v19w9jeo?at_medium=RSS&at_campaign=rss]]></id>
+    <title>From Man Utd exit to a 'good moment' - what Amorim did next</title>
     <updated>2026-12-16T07:28:27+00:00</updated>
     <content type="html"><![CDATA[<p>Almost a year after being sacked by Manchester United, BBC Sport looks at the challenge Ruben Amorim faces reviving the fortunes of AC Milan.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/sport/football/articles/cqkg7v19w9jeo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Almost a year after being sacked by Manchester United, BBC Sport looks at the challenge Ruben Amorim faces reviving the fortunes of AC Milan.]]></summary>
+    <summary>Almost a year after being sacked by Manchester United, BBC Sport looks at the challenge Ruben Amorim faces reviving the fortunes of AC Milan.</summary>
     <published>2026-12-16T07:28:27+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/cqdj1vzym0rpo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Cherki's perfect response serves as reminder of magical talent]]></title>
-    <updated>2026-12-15T23:20:06+00:00</updated>
-    <content type="html"><![CDATA[<p>After a spell on the sidelines, Rayan Cherki showcased his talent as holders Manchester City swept Bradford City aside to reach the Carabao Cup semi-finals.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/cqdj1vzym0rpo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[After a spell on the sidelines, Rayan Cherki showcased his talent as holders Manchester City swept Bradford City aside to reach the Carabao Cup semi-finals.]]></summary>
-    <published>2026-12-15T23:20:06+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/cricket/articles/cmz9d824x33vo?at_medium=RSS&amp;at_campaign=rss</id>
+    <id><![CDATA[https://www.bbc.co.uk/sport/cricket/articles/cmz9d824x33vo?at_medium=RSS&at_campaign=rss]]></id>
     <title><![CDATA[Stokes signed & Pathirana breaks IPL auction record]]></title>
     <updated>2026-12-16T09:14:47+00:00</updated>
     <content type="html"><![CDATA[<p>Ben Stokes is signed by Kolkata Knight Riders and Matheesha Pathirana becomes the record signing in an Indian Premier League auction.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/sport/cricket/articles/cmz9d824x33vo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Ben Stokes is signed by Kolkata Knight Riders and Matheesha Pathirana becomes the record signing in an Indian Premier League auction.]]></summary>
+    <summary>Ben Stokes is signed by Kolkata Knight Riders and Matheesha Pathirana becomes the record signing in an Indian Premier League auction.</summary>
     <published>2026-12-16T09:14:47+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/sport-climbing/articles/cm1ewy04gw17o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[The visually impaired 'climbing nerd' with new summit to scale]]></title>
-    <updated>2026-12-16T06:44:15+00:00</updated>
-    <content type="html"><![CDATA[<p>Abbie Robinson thought she had reached the summit of her sport, so quit. Then climbing was added to the Paralympics.
+    <id><![CDATA[https://www.bbc.co.uk/sport/football/articles/cqdj1vzym0rpo?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Cherki's perfect response serves as reminder of magical talent</title>
+    <updated>2026-12-15T23:20:06+00:00</updated>
+    <content type="html"><![CDATA[<p>After a spell on the sidelines, Rayan Cherki showcased his talent as holders Manchester City swept Bradford City aside to reach the Carabao Cup semi-finals.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/sport-climbing/articles/cm1ewy04gw17o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Abbie Robinson thought she had reached the summit of her sport, so quit. Then climbing was added to the Paralympics.]]></summary>
-    <published>2026-12-16T06:44:15+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cqdj1vzym0rpo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>After a spell on the sidelines, Rayan Cherki showcased his talent as holders Manchester City swept Bradford City aside to reach the Carabao Cup semi-finals.</summary>
+    <published>2026-12-15T23:20:06+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/c5y4jz22v4lro?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[No win in nine - can O'Neil save big-spending Ipswich?]]></title>
+    <id><![CDATA[https://www.bbc.co.uk/sport/football/articles/c5y4jz22v4lro?at_medium=RSS&at_campaign=rss]]></id>
+    <title>No win in nine - can O'Neil save big-spending Ipswich?</title>
     <updated>2026-12-16T08:23:02+00:00</updated>
     <content type="html"><![CDATA[<p>Ipswich are 18th in the Premier League and winless in their past nine games - can boss Gary O'Neil turn things around?
 </p>]]></content>
     <link href="https://www.bbc.co.uk/sport/football/articles/c5y4jz22v4lro?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Ipswich are 18th in the Premier League and winless in their past nine games - can boss Gary O'Neil turn things around?]]></summary>
+    <summary>Ipswich are 18th in the Premier League and winless in their past nine games - can boss Gary O'Neil turn things around?</summary>
     <published>2026-12-16T08:23:02+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/boxing/articles/ck1l039m2l3ro?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Boxer Khelif wins first fight since Olympic controversy]]></title>
+    <id><![CDATA[https://www.bbc.co.uk/sport/boxing/articles/ck1l039m2l3ro?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Boxer Khelif wins first fight since Olympic controversy</title>
     <updated>2026-12-16T09:35:20+00:00</updated>
     <content type="html"><![CDATA[<p>Imane Khelif says she is "only looking at the positive" after winning her first professional bout since claiming Olympic gold in 2024.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/sport/boxing/articles/ck1l039m2l3ro?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Imane Khelif says she is "only looking at the positive" after winning her first professional bout since claiming Olympic gold in 2024.]]></summary>
+    <summary>Imane Khelif says she is "only looking at the positive" after winning her first professional bout since claiming Olympic gold in 2024.</summary>
     <published>2026-12-16T09:35:20+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/cmg467vwdkp9o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[How Man Utd youngsters can help first-team situation]]></title>
+    <id><![CDATA[https://www.bbc.co.uk/sport/football/articles/cmg467vwdkp9o?at_medium=RSS&at_campaign=rss]]></id>
+    <title>How Man Utd youngsters can help first-team situation</title>
     <updated>2026-12-16T07:52:48+00:00</updated>
     <content type="html"><![CDATA[<p>Manchester United U21s boss Adam Lawrence wants the club's youngsters to prove they are ready for a first-team chance.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/sport/football/articles/cmg467vwdkp9o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Manchester United U21s boss Adam Lawrence wants the club's youngsters to prove they are ready for a first-team chance.]]></summary>
+    <summary>Manchester United U21s boss Adam Lawrence wants the club's youngsters to prove they are ready for a first-team chance.</summary>
     <published>2026-12-16T07:52:48+00:00</published>
   </entry>
 </feed>

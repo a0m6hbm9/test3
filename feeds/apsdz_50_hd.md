@@ -2,6 +2,8 @@
 
 *2026-12-16*
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F2b99b1b332bcb8028012779934062c99.webp&q=75"></div>
+
 共和国总统祝贺拳击手伊曼·哈利夫在首场职业比赛中获胜
 
 2026年十二月16日 周三 08:44

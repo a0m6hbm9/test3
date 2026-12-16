@@ -1,22 +1,44 @@
+### 详讯：朝鲜向西部海域发射近程弹道导弹
+
+*2026-12-16 19:02｜张黎莉*
+
+韩联社首尔12月16日电 韩国联合参谋本部（联参）16日表示，韩军下午4时20分许发现朝鲜从平安北道定州郡一带朝向韩半岛西部海域方向发射包括近程弹道导弹（CRBM）在内的多枚飞行器。
+
+联参称，韩军为应对朝鲜再次发射而加强监视和警备力度，韩美日在紧密共享朝鲜弹道导弹相关动向的同时，保持万全的应对态势。韩美情报部门已从朝鲜发射初期阶段就进行追踪，并保持信息共享。韩军将基于稳固的韩美联防态势，严密关注朝鲜各种动向，维持可压倒性应对朝鲜任何挑衅的能力和态势。韩军并未公开朝鲜当天所射弹道导弹的具体飞行距离。一般来说，射程低于300公里的弹道导弹被界定为近程弹道导弹。
+
+这是朝鲜自本月10日之后，时隔6天再次发射弹道导弹，也是今年以来的第21次。朝鲜本月9日和10日连续两天发射短程弹道导弹。这还是朝鲜自10月31日后再次向西部海域发射弹道导弹。朝鲜当时曾在平安北道定州郡一带试射搭载集束弹头的战术弹道导弹。
+
+当天稍早前传出韩国总统李在明将同美国总统特朗普举行会谈的消息，因此朝鲜此次射弹引人关注。李在明将于当地时间18日在美国佛罗里达州海湖庄园同特朗普举行会谈，双方将就维护韩半岛和平与稳定的合作方案及安全事务等问题交换意见。此外，特朗普还借二十国集团（G20）领导人峰会同中国国家主席习近平举行了会谈，并商讨韩半岛问题。在此背景下，朝鲜射弹或旨在刷存在感，同时释放抗议和警告的信号。（完）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F04%2FPYH2026110409050001300_P4.jpg&q=75" alt="资料图片：11月4日，在首尔站，旅客们收看朝鲜发射不明飞行器相关新闻报道。图片与新闻内容无关。 韩联社"></div>
+
+资料图片：11月4日，在首尔站，旅客们收看朝鲜发射不明飞行器相关新闻报道。图片与新闻内容无关。 韩联社
+
+zhanglili456@yna.co.kr
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F16%2FMYH20261216010900038_P1.jpg&q=75" alt="韩美防长在美举行会谈 强调推动同盟现代化"></div><p align="center"><em>韩美防长在美举行会谈 强调推动同盟现代化</em></p>
+
+
+---
 ### 演员朴宝剑连续两年被评选为“年度最闪耀艺人”
 
 *2026-12-16 17:48｜张黎莉*
 
 韩联社首尔12月16日电 韩国演员朴宝剑连续两年被评选为“2026年度最闪耀艺人”。
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/04/23/PYH2026042308030001300_P4.jpg?w=800&ssl=1&quality=75" alt="资料图片：朴宝剑 韩联社"></div><p align="center"><em>资料图片：朴宝剑 韩联社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F04%2F23%2FPYH2026042308030001300_P4.jpg&q=75" alt="资料图片：朴宝剑 韩联社"></div><p align="center"><em>资料图片：朴宝剑 韩联社</em></p>
 
 韩国盖洛普自11月12日至12月2日，面向除济州外的全国1753名13周岁以上民众进行了关于“今年表现最活跃艺人”的问卷调查，并于16日公布调查结果。结果显示，选择朴宝剑的受访者最多，占11.6%。朴宝剑去年凭借奈飞（Netflix）剧集《苦尽柑来遇见你》获评第一，今年虽未推出新的影视作品，但仍成功守住榜首位置，连续两年成为最闪耀艺人。
 
 仅次于朴宝剑位居第二的是演员金智媛，她在SBS电视剧《Doctor X：白色黑手党时代》中表现活跃，金裕贞、边佑锡和IU分列第三至第五位。此外，苏志燮、申敏儿、朴志训、高胤祯和朱智勋也榜上有名，进入前十。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/11/04/PYH2026110410730001300_P4.jpg?w=800&ssl=1&quality=75" alt="资料图片：金智媛 韩联社"></div><p align="center"><em>资料图片：金智媛 韩联社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F04%2FPYH2026110410730001300_P4.jpg&q=75" alt="资料图片：金智媛 韩联社"></div><p align="center"><em>资料图片：金智媛 韩联社</em></p>
 
 zhanglili456@yna.co.kr
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F16%2FMYH20261216007100038_P1.jpg&q=75" alt="韩11月同比新增就业9.4万人 失业率2%"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F16%2FMYH20261216010900038_P1.jpg&q=75" alt="韩美防长在美举行会谈 强调推动同盟现代化"></div>
 
-韩11月同比新增就业9.4万人 失业率2%
+韩美防长在美举行会谈 强调推动同盟现代化
 
 演员朴宝剑连续两年被评选为“年度最闪耀艺人”
 
@@ -32,7 +54,7 @@ zhanglili456@yna.co.kr
 
 本月10日，朝鲜从平壤一带向东部海域发射多枚短程弹道导弹，飞行距离超过900公里。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/11/04/PYH2026110409050001300_P4.jpg?w=800&ssl=1&quality=75" alt="资料图片：11月4日，在首尔站，旅客们收看朝鲜发射不明飞行器相关新闻报道。 韩联社"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F04%2FPYH2026110409050001300_P4.jpg&q=75" alt="资料图片：11月4日，在首尔站，旅客们收看朝鲜发射不明飞行器相关新闻报道。 韩联社"></div>
 
 资料图片：11月4日，在首尔站，旅客们收看朝鲜发射不明飞行器相关新闻报道。 韩联社
 
@@ -44,9 +66,9 @@ zhanglili456@yna.co.kr
 
 详讯：朝鲜发射数枚短程弹道导弹 飞行距离超800公里
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F16%2FMYH20261216007100038_P1.jpg&q=75" alt="韩11月同比新增就业9.4万人 失业率2%"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F16%2FMYH20261216010900038_P1.jpg&q=75" alt="韩美防长在美举行会谈 强调推动同盟现代化"></div>
 
-韩11月同比新增就业9.4万人 失业率2%
+韩美防长在美举行会谈 强调推动同盟现代化
 
 
 ---
@@ -68,11 +90,11 @@ zhanglili456@yna.co.kr
 
 韩国政府正在研讨到2040年全面关闭燃煤电厂，但将仁川灵兴火电站5、6号机组等最多9台机组指定为安全保障能源，继续保留运行的方案。
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/16/ACK20261216003200881_01_i_P4.jpg?w=800&ssl=1&quality=75" alt="当地时间12月15日，在美国迈阿密，韩国总统李在明（右三）同中国国家主席习近平（左三）举行会晤。 韩联社/联合采访团（图片严禁转载复制）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F16%2FACK20261216003200881_01_i_P4.jpg&q=75" alt="当地时间12月15日，在美国迈阿密，韩国总统李在明（右三）同中国国家主席习近平（左三）举行会晤。 韩联社/联合采访团（图片严禁转载复制）"></div>
 
 当地时间12月15日，在美国迈阿密，韩国总统李在明（右三）同中国国家主席习近平（左三）举行会晤。 韩联社/联合采访团（图片严禁转载复制）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F16%2FMYH20261216007100038_P1.jpg&q=75" alt="韩11月同比新增就业9.4万人 失业率2%"></div><p align="center"><em>韩11月同比新增就业9.4万人 失业率2%</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F16%2FMYH20261216010900038_P1.jpg&q=75" alt="韩美防长在美举行会谈 强调推动同盟现代化"></div><p align="center"><em>韩美防长在美举行会谈 强调推动同盟现代化</em></p>
 
 
 ---
@@ -80,13 +102,13 @@ zhanglili456@yna.co.kr
 
 *2026-12-16 16:56｜边龙珠*
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/11/04/PYH2026110409060001300_P4.jpg?w=800&ssl=1&quality=75" alt="资料图片：11月4日，在首尔火车站候车室，市民收看有关朝鲜发射导弹的新闻报道。 韩联社"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F04%2FPYH2026110409060001300_P4.jpg&q=75" alt="资料图片：11月4日，在首尔火车站候车室，市民收看有关朝鲜发射导弹的新闻报道。 韩联社"></div>
 
 资料图片：11月4日，在首尔火车站候车室，市民收看有关朝鲜发射导弹的新闻报道。 韩联社
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F16%2FMYH20261216007100038_P1.jpg&q=75" alt="韩11月同比新增就业9.4万人 失业率2%"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F16%2FMYH20261216010900038_P1.jpg&q=75" alt="韩美防长在美举行会谈 强调推动同盟现代化"></div>
 
-韩11月同比新增就业9.4万人 失业率2%
+韩美防长在美举行会谈 强调推动同盟现代化
 
 快讯：韩联参称朝鲜向西部海域发射不明飞行器
 
@@ -106,9 +128,9 @@ BTS智旻 BIGHIT MUSIC、奈飞供图（图片严禁转载复制）
 
 lizhengyun@yna.co.kr
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F16%2FMYH20261216007100038_P1.jpg&q=75" alt="韩11月同比新增就业9.4万人 失业率2%"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F16%2FMYH20261216010900038_P1.jpg&q=75" alt="韩美防长在美举行会谈 强调推动同盟现代化"></div>
 
-韩11月同比新增就业9.4万人 失业率2%
+韩美防长在美举行会谈 强调推动同盟现代化
 
 
 ---
@@ -138,7 +160,7 @@ lizhengyun@yna.co.kr
 
 zhanglili456@yna.co.kr
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F16%2FMYH20261216007100038_P1.jpg&q=75" alt="韩11月同比新增就业9.4万人 失业率2%"></div><p align="center"><em>韩11月同比新增就业9.4万人 失业率2%</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F16%2FMYH20261216010900038_P1.jpg&q=75" alt="韩美防长在美举行会谈 强调推动同盟现代化"></div><p align="center"><em>韩美防长在美举行会谈 强调推动同盟现代化</em></p>
 
 
 ---
@@ -158,9 +180,9 @@ zhanglili456@yna.co.kr
 
 lizhengyun@yna.co.kr
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F16%2FMYH20261216007100038_P1.jpg&q=75" alt="韩11月同比新增就业9.4万人 失业率2%"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F16%2FMYH20261216010900038_P1.jpg&q=75" alt="韩美防长在美举行会谈 强调推动同盟现代化"></div>
 
-韩11月同比新增就业9.4万人 失业率2%
+韩美防长在美举行会谈 强调推动同盟现代化
 
 李在明再次要求国会提交外长等三名人选听证报告
 
@@ -184,7 +206,7 @@ BIGBANG将通过此轮世巡在全球20座城市共举办41场演唱会。他们
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F16%2FACK20261216002200881_02_i_P4.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F16%2FMYH20261216007100038_P1.jpg&q=75" alt="韩11月同比新增就业9.4万人 失业率2%"></div><p align="center"><em>韩11月同比新增就业9.4万人 失业率2%</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F16%2FMYH20261216010900038_P1.jpg&q=75" alt="韩美防长在美举行会谈 强调推动同盟现代化"></div><p align="center"><em>韩美防长在美举行会谈 强调推动同盟现代化</em></p>
 
 
 ---
@@ -210,7 +232,7 @@ BIGBANG将通过此轮世巡在全球20座城市共举办41场演唱会。他们
 
 zhanglili456@yna.co.kr
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F16%2FMYH20261216007100038_P1.jpg&q=75" alt="韩11月同比新增就业9.4万人 失业率2%"></div><p align="center"><em>韩11月同比新增就业9.4万人 失业率2%</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F16%2FMYH20261216010900038_P1.jpg&q=75" alt="韩美防长在美举行会谈 强调推动同盟现代化"></div><p align="center"><em>韩美防长在美举行会谈 强调推动同盟现代化</em></p>
 
 
 ---
@@ -220,9 +242,9 @@ zhanglili456@yna.co.kr
 
 KOSDAQ收盘报732.52点，较前一交易日下跌8.00点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F16%2FMYH20261216007100038_P1.jpg&q=75" alt="韩11月同比新增就业9.4万人 失业率2%"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F16%2FMYH20261216010900038_P1.jpg&q=75" alt="韩美防长在美举行会谈 强调推动同盟现代化"></div>
 
-韩11月同比新增就业9.4万人 失业率2%
+韩美防长在美举行会谈 强调推动同盟现代化
 
 
 ---
@@ -232,9 +254,9 @@ KOSDAQ收盘报732.52点，较前一交易日下跌8.00点。
 
 KOSPI收盘报5039.69点，较前一交易日上升29.65点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F16%2FMYH20261216007100038_P1.jpg&q=75" alt="韩11月同比新增就业9.4万人 失业率2%"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F16%2FMYH20261216010900038_P1.jpg&q=75" alt="韩美防长在美举行会谈 强调推动同盟现代化"></div>
 
-韩11月同比新增就业9.4万人 失业率2%
+韩美防长在美举行会谈 强调推动同盟现代化
 
 
 ---
@@ -244,9 +266,9 @@ KOSPI收盘报5039.69点，较前一交易日上升29.65点。
 
 韩元对美元汇率报1350.0，较前一交易日下跌5.6韩元。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F16%2FMYH20261216007100038_P1.jpg&q=75" alt="韩11月同比新增就业9.4万人 失业率2%"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F16%2FMYH20261216010900038_P1.jpg&q=75" alt="韩美防长在美举行会谈 强调推动同盟现代化"></div>
 
-韩11月同比新增就业9.4万人 失业率2%
+韩美防长在美举行会谈 强调推动同盟现代化
 
 15：30外汇汇率:1美元=1350.0韩元
 
@@ -276,7 +298,7 @@ KOSPI收盘报5039.69点，较前一交易日上升29.65点。
 
 lizhengyun@yna.co.kr
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F16%2FMYH20261216007100038_P1.jpg&q=75" alt="韩11月同比新增就业9.4万人 失业率2%"></div><p align="center"><em>韩11月同比新增就业9.4万人 失业率2%</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F16%2FMYH20261216010900038_P1.jpg&q=75" alt="韩美防长在美举行会谈 强调推动同盟现代化"></div><p align="center"><em>韩美防长在美举行会谈 强调推动同盟现代化</em></p>
 
 
 ---
@@ -296,9 +318,9 @@ lizhengyun@yna.co.kr
 
 lizhengyun@yna.co.kr
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F16%2FMYH20261216007100038_P1.jpg&q=75" alt="韩11月同比新增就业9.4万人 失业率2%"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F16%2FMYH20261216010900038_P1.jpg&q=75" alt="韩美防长在美举行会谈 强调推动同盟现代化"></div>
 
-韩11月同比新增就业9.4万人 失业率2%
+韩美防长在美举行会谈 强调推动同盟现代化
 
 
 ---
@@ -324,9 +346,9 @@ lizhengyun@yna.co.kr
 
 详讯：韩片《可能的爱》荣膺洛杉矶影评人协会奖三冠王
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F16%2FMYH20261216007100038_P1.jpg&q=75" alt="韩11月同比新增就业9.4万人 失业率2%"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F16%2FMYH20261216010900038_P1.jpg&q=75" alt="韩美防长在美举行会谈 强调推动同盟现代化"></div>
 
-韩11月同比新增就业9.4万人 失业率2%
+韩美防长在美举行会谈 强调推动同盟现代化
 
 韩片《可能的爱》入围奥斯卡最佳国际影片短名单
 
@@ -354,7 +376,7 @@ lizhengyun@yna.co.kr
 
 lizhengyun@yna.co.kr
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F16%2FMYH20261216007100038_P1.jpg&q=75" alt="韩11月同比新增就业9.4万人 失业率2%"></div><p align="center"><em>韩11月同比新增就业9.4万人 失业率2%</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F16%2FMYH20261216010900038_P1.jpg&q=75" alt="韩美防长在美举行会谈 强调推动同盟现代化"></div><p align="center"><em>韩美防长在美举行会谈 强调推动同盟现代化</em></p>
 
 
 ---
@@ -370,9 +392,9 @@ lizhengyun@yna.co.kr
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F19%2FPYH2026111910560001300_P4.jpg&q=75" alt="资料图片：李在明（右）和特朗普 韩联社"></div><p align="center"><em>资料图片：李在明（右）和特朗普 韩联社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F16%2FMYH20261216007100038_P1.jpg&q=75" alt="韩11月同比新增就业9.4万人 失业率2%"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F16%2FMYH20261216010900038_P1.jpg&q=75" alt="韩美防长在美举行会谈 强调推动同盟现代化"></div>
 
-韩11月同比新增就业9.4万人 失业率2%
+韩美防长在美举行会谈 强调推动同盟现代化
 
 简讯：李在明19日将在迈阿密与特朗普举行会谈
 
@@ -384,9 +406,9 @@ lizhengyun@yna.co.kr
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F19%2FPYH2026111910560001300_P4.jpg&q=75" alt="资料图片：李在明（右）和特朗普 韩联社"></div><p align="center"><em>资料图片：李在明（右）和特朗普 韩联社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F16%2FMYH20261216007100038_P1.jpg&q=75" alt="韩11月同比新增就业9.4万人 失业率2%"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F16%2FMYH20261216010900038_P1.jpg&q=75" alt="韩美防长在美举行会谈 强调推动同盟现代化"></div>
 
-韩11月同比新增就业9.4万人 失业率2%
+韩美防长在美举行会谈 强调推动同盟现代化
 
 快讯：李在明19日将在迈阿密与特朗普举行会谈
 
@@ -420,19 +442,7 @@ lizhengyun@yna.co.kr
 
 lizhengyun@yna.co.kr
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F16%2FMYH20261216007100038_P1.jpg&q=75" alt="韩11月同比新增就业9.4万人 失业率2%"></div><p align="center"><em>韩11月同比新增就业9.4万人 失业率2%</em></p>
-
-
----
-### 股市开盘:KOSPI▼126.73
-
-*2026-12-16 09:01｜中文新闻组*
-
-KOSPI开盘报4883.31点，较前一交易日下跌126.73点。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F16%2FMYH20261216007100038_P1.jpg&q=75" alt="韩11月同比新增就业9.4万人 失业率2%"></div>
-
-韩11月同比新增就业9.4万人 失业率2%
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F16%2FMYH20261216010900038_P1.jpg&q=75" alt="韩美防长在美举行会谈 强调推动同盟现代化"></div><p align="center"><em>韩美防长在美举行会谈 强调推动同盟现代化</em></p>
 
 
 ---
@@ -610,7 +620,7 @@ lizhengyun@yna.co.kr
 
 韩联社华盛顿12月13日电 美国总统特朗普在二十国集团（G20）领导人峰会前夕表示，他将与韩国总统李在明会面。双方是否会借此次峰会之机另举行双边首脑会谈备受关注。
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/09/23/PYH2026092310060088100_P4.jpg?w=800&ssl=1&quality=75" alt="资料图片：当地时间9月22日，在纽约，韩国总统李在明（左）同美国总统特朗普举行会谈。 韩联社/联合采访团（图片严禁转载复制）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F09%2F23%2FPYH2026092310060088100_P4.jpg&q=75" alt="资料图片：当地时间9月22日，在纽约，韩国总统李在明（左）同美国总统特朗普举行会谈。 韩联社/联合采访团（图片严禁转载复制）"></div>
 
 资料图片：当地时间9月22日，在纽约，韩国总统李在明（左）同美国总统特朗普举行会谈。 韩联社/联合采访团（图片严禁转载复制）
 
@@ -661,26 +671,6 @@ lizhengyun@yna.co.kr
 资料图片：7月24日，在首尔机场，李在明夫妇开启美国和南美之旅。 韩联社
 
 李在明13日起出访美国和秘鲁 将出席G20峰会
-
-
----
-### 韩情报机构负责人人选反驳“亲华倾向”质疑
-
-*2026-12-11 15:09｜尹洪京*
-
-韩联社首尔12月11日电 韩国国家情报院（国情院）院长被提名人康锦实11日就在野党方面质疑其“亲华倾向”一事回应称，除中国外，她还与美国进行了不少交流。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F11%2FPYH2026121107580001300_P4.jpg&q=75" alt="12月11日，在国会，康锦实出席国会情报委员会的人事听证会。 韩联社"></div>
-
-12月11日，在国会，康锦实出席国会情报委员会的人事听证会。 韩联社
-
-康锦实当天在国会情报委员会人事听证会上表述如上。她表示，自己曾受聘为中国地方政府特别顾问的2013年和2014年，恰好是不少韩国律所和企业积极进军中国的时期。特别顾问一职是无薪名誉职务，主要负责开展招商引资活动。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F11%2FPYH2026121105080001300_P4.jpg&q=75" alt="12月11日，在国会，康锦实（左）在国会情报委员会人事听证会上递交宣誓书。 韩联社"></div>
-
-12月11日，在国会，康锦实（左）在国会情报委员会人事听证会上递交宣誓书。 韩联社
-
-康锦实还介绍，她曾在由美国政府成立、支持六二五战争（韩国战争）战后重建项目的“亚洲基金会”担任理事职务10年，近期还通过律所与战略咨询公司“亚洲集团”进行了交流。她解释称，自己身为律师开展了各种全球性活动，并非仅涉及中国。（完）
 
 
 ---
@@ -763,6 +753,14 @@ lizhengyun@yna.co.kr
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F11%2FPYH2026111113540001300_P4.jpg&q=75" alt="资料图片：首尔一所大学的招聘信息公告栏 韩联社"></div>
 
 资料图片：首尔一所大学的招聘信息公告栏 韩联社
+
+
+---
+### 股市开盘:KOSPI▼126.73
+
+*2026-12-16 09:01｜中文新闻组*
+
+KOSPI开盘报4883.31点，较前一交易日下跌126.73点。
 
 
 ---

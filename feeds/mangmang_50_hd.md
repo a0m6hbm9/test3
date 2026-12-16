@@ -4472,8 +4472,6 @@ ta说：“我们都知道骄傲游行在历史上从来都不是身心障碍友
 
 在英语语境中是对跨性别女性的歧视性词汇，没有对应的泰语翻译。一些泰国跨女会这样自称，但另一些认为这个词很冒犯。
 
-https://www.amnesty.org/en/latest/news/2024/05/thailand-state-backed-digital-violence-silence-women-lgbti-activists/
-
 由当地年轻女性陪同外国游客游玩，多数包含性服务。
 
 泰国政治犯最常见的罪名，位于刑法112条。君主制改革是泰国民主运动的重要主题，进步党派前进党（Move Forward Party）因为其改革主张而于今年8月被强制解散。

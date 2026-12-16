@@ -1,166 +1,128 @@
-### 水來了！台中第三供水區五合一工程順利完成　下午4時全面恢復供水 - 生活
+### 謝典霖聲請「戒護就職」遭駁回　6連霸議長恐夢碎 - 政治
 
-*2026-12-16 17:35｜華視新聞網*
+*2026-12-16 18:55｜華視新聞網*
 
-水來了！台中第三供水區五合一工程順利完成 下午4時全面恢復供水
+謝典霖聲請「戒護就職」遭駁回 6連霸議長恐夢碎
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/2c/8c/6a/11/2c8c6a115017262cc8c8004fffb87ad3.webp" alt="(圖/資料照片)"></div><p align="center"><em>(圖/資料照片)</em></p>
+彰化縣議會議長謝典霖因為涉及賄選及詐取、挪用公款等案遭到羈押禁見，謝典霖透過律師向彰化地方法院聲請「戒護到縣議會宣誓就職」，今(16)日裁定結果出爐，法院駁回謝典霖的聲請，並解釋戒護的主要功能在避免被告脫逃，但是到縣議會公開宣誓，無法排除與議會人員的接觸可能，無法有效避免勾串等目的。對此謝典霖團隊及家屬共同發表聲明，說尊重裁定結果但也深感遺憾，後續將跟律師團進一步研議，不排除任何依法可行的方式。
 
-台灣自來水公司第四區管理處辦理「台中市第三供水區備援管線改接五合一工程」，影響台中市北屯區、北區、東區、中區、南區、大里區、太平區、大肚區及烏日區等9個行政區。經各施工團隊日夜趕工及相關單位通力合作，已於今（16）日下午4時全面恢復供水，較原訂時間提前6小時。
+彰化縣議長謝典霖，涉入議會餐敘賄選案，9月17日被收押至今，7日他透過律師，向彰化地院聲請「戒護到議會宣誓就職」，16日裁定結果出爐，地院駁回了謝典霖的聲請，彰化地方法院院長吳永梁說：「被告縱未於115年12月25日宣誓就職，亦得於嗣後指定之期日宣誓就職，不影響其將來執行議員職務。」
 
-台水四區處表示，本次工程原訂自12月15日凌晨0時起至12月16日晚間10時止，停水46小時。透過事前縝密規劃、跨單位施工整合及各施工團隊全力投入，五項工程已於昨（15）日晚間9時全數順利完成，並隨即展開管線充水、排水、排氣及供水調度作業，各地區陸續恢復供水，整體停水時間由原訂46小時縮短為40小時，有效降低對民眾生活及產業營運之影響。
+針對這項裁定結果，彰化地院解釋，這項聲請不符合羈押法的「返家探視」要件，而且刑事訴訟法也沒有允許，戒護出所就職的規定，因此這項聲請無從准許，彰化地院也說，戒護的主要功能在避免被告脫逃，但謝典霖到議會公開宣誓，無法排除與議會人員或其他人的接觸可能，無法有效排除禁見所要達成避免的勾串等目的。
 
-台水也感謝台中市政府的積極協助、各界對工程的關心與支持，以及市民朋友在停水期間的耐心等候與體諒，讓本次五合一工程得以順利完成並提前恢復供水。
+謝典霖團隊發言人呂羿潔說：「我們希望司法可以尊重我們的民意，然後給我們議長有一個宣誓的機會，我們再次強調，我們會尊重司法，但是也傾聽一下所有民意的聲音。」謝典霖團隊也跟家屬共同發聲明，針對裁定結果，予以尊重但也深感遺憾，至於後續是否提出抗告，或循其他合法途徑辦理宣誓就職，將跟律師團進一步研議，目前不排除任何依法可行的方式。
 
-台水公司提醒，復水後可能尚有零星個別無水戶，例如有抽水機氣塞、水表阻塞等問題，用戶可向本公司1910客服電話反映，台水四區處會儘速派員協助。
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/3fC3-hY7wHw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-此次停水造成用戶用水不便，尚請見諒；另提醒在復水過程，記得將抽水機「排氣閥打開排氣」，避免空氣阻塞無法進水，確認有水後，再開啟抽水機開關，以避免抽水機空轉燒毀，感謝用戶的配合。
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/itN-1uiT2Go/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/jrlzw0PZ2UY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/-WZvX6C34Po/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/beLfjY_dXZ4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/84/72/19/8d/8472198de72629e0d48c85adb324583f.webp"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/SnS8p-ybhGw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612093110294.jpg"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/1d/cd/7d/bc/1dcd7dbc5c39ad201fdf8b1e87164643.webp"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612063109082.jpg"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/c1/da/af/38/c1daaf38c6679bced5139cc57492e011.webp"></div>
-
-標籤：台中、停水、工程、台水
+標籤：議長、謝典霖、夢碎
 
 
 ---
-### 想留韓工作？　旅遊簽證入境+假難民申請鑽漏洞 - 國際
+### 摔床掛急診沒照X光　3歲童隔天查出骨裂　院方：無疏失 - 社會
 
-*2026-12-16 17:30｜華視新聞網*
+*2026-12-16 18:55｜華視新聞網*
 
-想留韓工作？ 旅遊簽證入境+假難民申請鑽漏洞
+摔床掛急診沒照X光 3歲童隔天查出骨裂 院方：無疏失
 
-南韓警方日前查獲一個仲介犯罪組織，透過社群媒體，招募想留在南韓工作的中國公民，收取每人7到9萬台幣，替他們偽造難民申請資料。由於難民審查程序冗長，申請者在等待期間，仍可合法居留甚至工作，成為不法集團鑽漏洞的管道。
+彰化一名3歲小男童，從床上摔下來哭喊手很痛，媽媽帶他到醫院掛急診，沒想到醫生沒照X光，拿氣球給男童判斷他手還舉得起來，認為男童是被嚇到才會一直哭，就請媽媽帶他回家，沒想到男童回家狀況還是不好，隔天再回去醫院，這次照了X光才發現左肩胛骨骨裂，趕緊轉院治療，媽媽質疑院方診斷草率，院方澄清，給氣球是為了測試肢體活動度，確認沒有立即手術風險。
 
-咖啡廳裡聚集著一群人，正忙著低頭填寫各種文件，他們是入境南韓的中國公民，而這些表格，是為了獲得南韓的難民身分，韓媒記者說：「2023年到2025年11月期間，一個仲介組織利用社群媒體廣告，招募希望留在南韓工作中國公民，並向每人收取300萬到400萬韓元，(7到9萬台幣)的費用偽造難民申請。」
+3歲小男童被媽媽抱懷裡，被問到哪裡痛堅強的比著自己的左肩膀，看在媽媽眼裡相當心疼，受傷小男童說：「這邊(痛)。」彰化這名媽媽說，孩子昨(15)日晚上在家裡從床上摔下來，哭喊著手很痛，立刻帶他到彰化員林一家醫院花了450元掛急診，當下醫生判斷，孩子手舉得起來沒有脫臼、骨折，疼痛感不明顯，認為只是嚇到才一直哭。
 
-南韓近年出現不肖組織，利用難民申請制度漏洞，協助外國人非法滯留，因為難民審查，往往需要耗時好幾年，申請者可先利用旅遊簽證入境，並在審查期間合法居留及工作，南韓警察廳國際犯罪調查科長說：「只要提出申請，即使是用旅遊目的入境的外國人，也可以合法地，在南韓停留平均4年以上。」
+投訴媽媽林小姐說：「手舉起來拿看看氣球，他就手舉起來拿氣球當下判斷就覺得沒事，手舉得起來沒有骨折沒有脫臼。」急診醫生拿了一顆氣球安撫孩子，就讓母子倆離開醫院有問題再回診，只是孩子從醫院回家後，還是一直喊痛，隔天一早媽媽帶著孩子再回到醫院門診，這次照了X光才發現傷勢嚴重，孩子的左肩胛骨骨裂，趕緊轉到其他醫院治療。
 
-警方逮捕了仲介組織主嫌以及兩名成員，還有30位透過他們，辦理虛假移民申請的中國公民，指控他們違反了《出入境管理法》，韓媒記者說：「警方在京畿道安山市的主嫌家中，查獲了16億韓元(約3900萬台幣)，懷疑是犯罪所得。」警方表示，目前仍在持續追查其他虛假難民申請案件，將深入調查是否還有更多不法集團涉案，將相關犯罪分子繩之以法。
+投訴媽媽林小姐說：「醫院的措施應該也是先照個X光，也讓家長放心小孩是真的沒事，而不是請他之後再去骨科，當家長的也是覺得說怎麼這麼隨便。」對此醫院也出面澄清，表示急診流程，一般都會先做評估，當下確認男童沒有立即危險，手臂活動度也正常。
+
+遭控醫院非當事急診醫師說：「小朋友懷疑上背骨骨折我們可以拿氣球給他，如果他活動是可以的，代表這個骨頭原則上並沒有需要緊急手術。」院方強調，給氣球是為了測試孩子的肢體活動度，判斷沒有立即手術風險，才會建議轉門診，但對家長來說，看到孩子痛了一整晚隔天才發現骨裂，這份心疼恐怕一時難以平復。
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/3fC3-hY7wHw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/itN-1uiT2Go/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/jrlzw0PZ2UY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/-WZvX6C34Po/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/beLfjY_dXZ4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611093099125.jpg"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/SnS8p-ybhGw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612163112673.jpg"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612163112607.jpg"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612163112672.jpg"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/f2/f1/fa/30/f2f1fa3052b73872565b0b42ee26e293.webp"></div>
-
-標籤：簽證、偽造、南韓、難民
+標籤：誤診、X光、急診
 
 
 ---
-### 年度體育盛會！　「蝶王」王冠閎成新科國光獎金王 - 運動
+### 河南暴雪中上演天女散花　網友憂古裝演員凍壞 - 國際
 
-*2026-12-16 17:25｜華視新聞網*
+*2026-12-16 18:50｜華視新聞網*
 
-年度體育盛會！ 「蝶王」王冠閎成新科國光獎金王
+河南暴雪中上演天女散花 網友憂古裝演員凍壞
 
-115年國光體育獎章頒獎典禮，頂尖的國手運動員們，都盛裝出席。而最受關注的是「台灣蝶王」王冠閎，他靠著亞運金牌，以及亞錦賽的好成績，一共收獲660萬元，成為今年度的獎金王。而14歲的滑板國手林逸凡，也因為亞運銀牌拿到獎金，而她不只可愛還很孝順，已經買項鍊當作禮物送給媽媽。
+中國河南省這幾天遭遇大雪襲擊，洛陽洛邑古城一段「天女散花」高空飛天秀影片，意外在網路瘋傳。畫面中，女演員身穿看似輕薄的古風漢服，在漫天風雪中吊著鋼絲凌空撒花，讓不少網友擔心，是否有做好保暖措施。對此，風景區工作人員出面澄清，演員穿著膚色保暖打底套裝，只是顏色接近膚色，才讓外界看不出來。
 
-來到星光熠熠的典禮現場，頂尖的國手運動員齊聚一堂。115年國光體育獎章的頒獎，最受矚目的是台灣蝶王。游泳國手王冠閎說：「我覺得今年整個不管是心態上，然後年紀上，其實相對也是成熟許多，然後也是想透過自己這樣的成績，成為大家的榜樣，讓學弟妹們覺得在游泳這條道路上，其實不是不可能。」
+身穿一襲華麗的古風漢服，胸前點綴藍紫粉紅色立體花朵，腰間繫著一片片紗長裙，頭戴精緻髮飾點綴，整體造型色彩繽紛層次豐富，充滿古典仙氣感，中國河南省近日遭遇大雪襲擊，洛陽市洛邑古城一段「天女散花」高空飛天秀影片，在網路瘋傳，畫面中演員在漫天風雪下，身著看似輕薄的流蘇長裙吊鋼絲撒花，引發大眾對演員防寒安全的擔憂。
 
-王冠閎在愛知名古屋亞運，勇奪200公尺蝶式金牌，是台灣第一面游泳亞運金牌。連同亞錦賽的好成績，讓他以660萬元，成為今年的獎金王。對沒有職業賽收入的游泳選手來說，有著不同意義。
+對這件事，洛邑古城景區工作人員澄清，演員其實已更換冬季服裝，並穿了「膚色保暖打底套裝」，只是因顏色與膚色相近才讓人分辨不清，強調景區始終將演員安全放在第一位，影片拍攝者說：「這下的是雪啊，這麼大的雪，看到沒，這麼大的雪。」
 
-游泳國手王冠閎說：「其實游泳，在台灣也好，在國際上也好，一直都沒有職業賽，所以其實說獎金王，也不是真的是獎金王，因為4年就1次，我想我們重的是榮耀，然後獎金其實是附帶的。」
+聯合早報報導12日，河南一處停車場，在暴雪中逐漸被白色覆蓋，大片雪花持續飄落，遠處的住宅高樓，也因能見度降低而變得模糊，中國中央氣象台表示，中東部地區，將持續維持低溫雨雪冰凍天氣，提醒民眾注意出行安全。
 
-跳高好手傅兆玄，摘下男子田徑睽違60年的亞運金牌，也很不簡單，他拿到450萬元獎金。田徑國手傅兆玄說：「能站上這個頒獎台非常地興奮，這也是我第一次坐比較前面，算是海景第一排了，最近有點想要買房的衝動，有點想要開始置產，對，這是一方面的想法。」
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/3fC3-hY7wHw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-跟大哥哥們不同，14歲的亞運滑板銀牌林逸凡，沒有想太多，拿到獎金，先回饋最愛的家人。滑板國手林逸凡說：「幫媽媽買禮物，還有去日本玩，然後剩下的存起來，(買)項鍊，她(媽媽)之前就說她要買，然後她都不買，所以我有錢了，我就買給她。」運動部長李洋上任第二年，送出3億6360萬的國光獎金。田徑、游泳、體操三大基礎項目，都進帳亞運獎牌，獎金還有1.5倍加成，成為選手額外動力。
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/itN-1uiT2Go/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/jrlzw0PZ2UY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/-WZvX6C34Po/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/beLfjY_dXZ4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612163112673.jpg"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/SnS8p-ybhGw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612163112671.jpg"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612163112585.jpg"></div>
-
-標籤：國光獎金、蝶王、王冠閎
+標籤：演員、古裝、河南、暴雪
 
 
 ---
-### 習近平G20自備保溫杯　網猜「日本虎牌」 - 國際
+### 台南平均年薪77萬增幅六都第一　高科技產業飆破156萬 - 社會
 
-*2026-12-16 17:10｜華視新聞網*
+*2026-12-16 18:45｜華視新聞網*
 
-習近平G20自備保溫杯 網猜「日本虎牌」
+台南平均年薪77萬增幅六都第一 高科技產業飆破156萬
 
-中國國家主席「習近平」，在G20峰會上，沒有飲用主辦方提供的瓶裝水，而是全程使用白色保溫杯，隨行人員也在「習近平」離席時專程保管，跟一旁喝可樂的美國總統「川普」形成鮮明對比，有網友根據保溫杯的外型，推測是日本的虎牌，或是德國膳魔師的產品。
+台南市作為美食之都，假日總是湧入不少遊客，而根據南市府主計處統計，114年台南市本國籍全時受僱員工平均年薪77萬元，相較前年成長5.14%，高於全國平均增幅，增幅是六都第1，不過部分市民。
 
-中國國家主席習近平，跟隨其他G20領導人坐定位，身旁的隨行人員，低頭似乎在找什麼東西，隨後拿出一個白色的保溫杯，放在習近平右前方，開會途中，不時可以看到習近平，打開保溫杯蓋補充水分，中途離席的時候，也可以看到隨行人員，把保溫杯一起拿走，跟著習近平帶出場外，會議結束時，隨行人員也不忘取走保溫杯。
+撒上抹茶粉，將濃厚茶韻揉入麵包裡，台南這間日式貝果店，過去曾有資料號稱作為網購冠軍，年銷量超過60座台北101大樓高度，而被封為美食天堂的古都府城，像是國華街這一帶，假日也總是湧入不少遊客，人潮帶動錢潮，似乎也反映在市民的薪資表現上。根據統計，台南114年平均年薪，年增幅成為六都第1，民眾說：「感覺還不錯，因為最主要是有南科的AI產業的蓬勃發展。」
 
-有別於其他人都是飲用，現場提供的玻璃瓶水，習近平自帶保溫杯的舉動，成為外界另類焦點，《每日郵報》駐華府記者特別發文，觀察到美國總統川普，似乎是喝著健怡可樂，而習近平則用保溫杯喝溫水，形成有趣對比，有網友猜測，這個保溫杯疑似是日本虎牌，也有人覺得像德國創立的膳魔師產品。
+南市府主計處指出，台南市平均年薪，由111年68.3萬元，逐年升至114年77萬元，如果跟前年113年比較，增加3.7萬元、成長5.14%，高於全國平均增幅，年增幅成為六都第1，而在受僱員工人數占比前4大主要行業中，資訊電子工業平均年薪破156萬元，再來是金屬機電工業，批發業及民生工業，展現科技產業薪資優勢，不過市民有感嗎？
 
-習近平今年9月，和妻子彭麗媛訪問美國時，當時晚宴兩人桌前擺著一黑一白，兩個保溫杯就引起關注，這次G20習近平又自帶杯，再度讓外界好奇，另一邊，緊張的中日關係，也讓媒體留意，日本首相高市早苗，和習近平的互動。日本主播說：「高市首相與習近平，在15日的會議開始前，在有翻譯在場的情況下，進行了約一分半鐘的站立交談。」
+民眾說：「我覺得應該是南科發展帶動這樣的薪資漲幅，但是我覺得在我們其他行業是沒有太大的感受，我覺得這個會比較多的呈現是在科技業的漲幅上面，都沒有感受到啊，現在物資都上漲，然後什麼東西，我們都是店家自己吸收。」對部分基層勞工而言，實際收入是否跟上經濟成長，或許才是最直觀的感受。
 
-日本首相高市早苗說：「首先我表示很高興能再次見到他，並針對中國發生的地震表達慰問。」高市表示她告訴習近平，若有需要日本願意協助甘肅救災行動，這是自「台灣有事」說法，導致雙方關係惡化以來，進行的最長一次對話。
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/3fC3-hY7wHw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/jrlzw0PZ2UY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/-WZvX6C34Po/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/beLfjY_dXZ4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/SnS8p-ybhGw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112302.jpg&q=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611203103329.jpg"></div>
-
-標籤：習近平、保溫杯、峰會
-
-
----
-### 神？！　高雄岳武宮千斤廟門倒塌　志工被壓「毫髮無傷」 - 綜合
-
-*2026-12-16 13:15｜華視新聞網*
-
-神？！ 高雄岳武宮千斤廟門倒塌 志工被壓「毫髮無傷」
-
-高雄市仁武區內一間宮廟，5月間發生一件驚險事件，志工晚間關廟門時，兩片千斤重的廟門突然倒塌，被壓倒在地的志工居然毫髮無傷。根據了解，這間宮廟主供奉的是「岳府九千歲」，也就是南宋時期的抗金英雄「岳飛」，而這次的廟門意外事件，廟方人員聯想是神明庇佑，也可能有事要交辦，經過擲筊請示後，將在近日舉辦請火儀式，為岳府九千歲「招兵買馬」提升神格。
-
-一名志工先是關上左邊的廟門，接著要關正中間廟門時，兩扇大木門突然倒下，志工被壓倒在地還被打到，廟門上的牌匾也掉落，不久其他廟方人員得知，都趕回宮廟查看。
-
-高雄岳武宮廟方人員VS.志工說：「你沒事吧，(沒有，它，摔的角度剛剛好沒事)。」被壓到的志工，直說自己沒事，只是看看這倒塌的廟門，光是一片門，就得三個大男生合力，才有辦法扶起來擺正。
-
-這是5月間，在高雄仁武區內，這間宮廟所發生的意外，高雄岳武宮財務組長楊澄田說：「這邊裂掉。」門板上的固定木條，還有裂損的痕跡，廟方人員表示，兩扇門少說有7、8百公斤。
-
-高雄岳武宮財務組長楊澄田說：「關廟門的時候，竟然毫髮無傷，我是比較是神明的力量，擋住了這片門的力量。」廟方人員還說，宮廟的建築廟門都是新的，廟門之前也都很穩固，不清楚為何會掉落，被如此重的兩片廟門壓到，當事志工居然毫髮無傷，大家直呼，真的是神明保佑。
-
-這間宮廟主供奉的是「岳府九千歲」，也就是南宋時期的抗金英雄「岳飛」，高雄岳武宮財務組長楊澄田說：「祂從一間家神，請回家裡拜，到宮，到廟，就可以展現祂的神蹟啦。」
-
-供奉了22年的家神，到神壇到宮廟，「岳府九千歲」，幫人辦事收驚，建廟兩年多來，已有不少信眾，這次的廟門倒塌事件，讓廟方人員聯想是神蹟，經擲筊請示後，將在近日舉辦請火儀式，為岳府九千歲「招兵買馬」，提升神格。
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/itN-1uiT2Go/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/jrlzw0PZ2UY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/-WZvX6C34Po/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/beLfjY_dXZ4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612163112673.jpg"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/SnS8p-ybhGw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612163112671.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610143089860.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612163112672.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612063109065.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610013085173.jpg&q=75"></div>
-
-標籤：神明、高雄、廟門、倒塌、宮廟
+標籤：產業、高科技、年薪
 
 
 ---
@@ -198,23 +160,23 @@
 
 今雨緩天氣穩定 北台氣溫回升高溫上看30度
 
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/3fC3-hY7wHw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/itN-1uiT2Go/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/jrlzw0PZ2UY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/-WZvX6C34Po/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/beLfjY_dXZ4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/SnS8p-ybhGw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112471.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612163112471.jpg"></div>
 
 雲林斗六市長僅差27票！ 今估驗完5.9萬票
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112470.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612163112470.jpg"></div>
 
 控「留任獎金」是騙局！ 護理師出面揭違約金爭議
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112457.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612163112457.jpg"></div>
 
 川普算得精！G20隨處見logo 1瓶水要價百元台幣
 
@@ -246,19 +208,19 @@
 
 由於之前已經有，雲林縣長驗票的經驗，法官人員對於計票的程序跟流程都很熟悉，預計一天就能驗完。
 
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/3fC3-hY7wHw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/itN-1uiT2Go/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/jrlzw0PZ2UY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/-WZvX6C34Po/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/beLfjY_dXZ4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612163112470.jpg"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/SnS8p-ybhGw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612163112457.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112470.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112457.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112456.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612163112456.jpg"></div>
 
 標籤：選舉、市長、斗六、驗票
 
@@ -288,19 +250,19 @@
 
 基層護理人員呼籲，最根本還是得改善待遇，改善現有的勞動環境，勞資雙方才有望達成共識。
 
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/3fC3-hY7wHw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/itN-1uiT2Go/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/jrlzw0PZ2UY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/-WZvX6C34Po/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/beLfjY_dXZ4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612163112457.jpg"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/SnS8p-ybhGw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612163112456.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112457.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112456.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112445.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612163112445.jpg"></div>
 
 標籤：護理師、爭議、騙局、違約金、醫療院
 
@@ -330,17 +292,17 @@ CNN主播 Kaitlan Collins說：「因為這裡幾乎所有東西都印有川普�
 
 他在IG上除了PO出與川普自拍的鏡頭，也開箱下榻的川普飯店，介紹能遠眺俱樂部的草皮陽台，亞美尼亞這次也在川普見證下，與亞塞拜然、哈薩克、烏茲別克及土耳其領袖，共同簽署「川普國際和平與繁榮路線」協定宣言。
 
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/3fC3-hY7wHw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/itN-1uiT2Go/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/jrlzw0PZ2UY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/-WZvX6C34Po/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/beLfjY_dXZ4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612163112456.jpg"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/SnS8p-ybhGw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112456.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112302.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112302.jpg"></div>
 
 標籤：商品、雕像、LOGO、G20、川普
 
@@ -372,17 +334,17 @@ G20「川習4會登場」 川普稱與習近平談「AI護欄」
 
 而紐約時報昨(15)日又報導，稱黃仁勳在國會閉門聽證會，承認和更多外籍人士有染，包括至少一名在台灣的女性。G20峰會閉幕，輝達風波卻仍是未完待續。
 
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/3fC3-hY7wHw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/itN-1uiT2Go/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/jrlzw0PZ2UY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/-WZvX6C34Po/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/beLfjY_dXZ4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112302.jpg"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/SnS8p-ybhGw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112302.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112143.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112143.jpg"></div>
 
 標籤：AI、習近平、G20、川普
 
@@ -408,17 +370,17 @@ G20「川習4會登場」 川普稱與習近平談「AI護欄」
 
 女兒說，爸爸個性樂觀，自己創業開公司，也喜歡騎重機環島，兩年前因罕見疾病開刀後行動不便，需要坐電動代步車，但仍努力復健，原本還跟爸媽約好，兩人退休後要一起環遊世界，如今卻被酒駕僑生，毀了一家人的甜蜜生活。
 
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/3fC3-hY7wHw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/itN-1uiT2Go/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/jrlzw0PZ2UY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/-WZvX6C34Po/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/beLfjY_dXZ4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/1d/4d/9a/2b/1d4d9a2bc2c99fa228bf849c2aa208aa.webp"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/SnS8p-ybhGw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F1d%2F4d%2F9a%2F2b%2F1d4d9a2bc2c99fa228bf849c2aa208aa.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112443.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612163112443.jpg"></div>
 
 標籤：酒駕、僑生、無照、網紅
 
@@ -450,19 +412,19 @@ G20「川習4會登場」 川普稱與習近平談「AI護欄」
 
 盧山跟蔣萬安在主論壇內交流不多，結束論壇後蔣萬安與盧山分頭視察後續的分論壇，中午的午宴則由林奕華出席接待，為這屆的雙城論壇畫下句點。
 
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/3fC3-hY7wHw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/itN-1uiT2Go/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/jrlzw0PZ2UY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/-WZvX6C34Po/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/beLfjY_dXZ4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/4a/70/d9/75/4a70d97561a700ed8105ce52e5128070.webp"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/SnS8p-ybhGw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112361.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F4a%2F70%2Fd9%2F75%2F4a70d97561a700ed8105ce52e5128070.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112361.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112444.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612163112444.jpg"></div>
 
 標籤：主持人、陶晶瑩、論壇、雙城
 
@@ -490,19 +452,19 @@ G20「川習4會登場」 川普稱與習近平談「AI護欄」
 
 開槍的嫌犯是誰，總共有幾人犯案警方目前還在追查，黃姓男子是否因為過去，涉入山老鼠案件是否有利益分贓不均的情況，或是目前從事的整地工作引起恩怨，導致這起槍擊案發生，案發原因警方都在釐清。
 
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/3fC3-hY7wHw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/itN-1uiT2Go/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/jrlzw0PZ2UY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/-WZvX6C34Po/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/beLfjY_dXZ4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612163112443.jpg"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/SnS8p-ybhGw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/84/72/19/8d/8472198de72629e0d48c85adb324583f.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112443.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F84%2F72%2F19%2F8d%2F8472198de72629e0d48c85adb324583f.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112442.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612163112442.jpg"></div>
 
 標籤：槍擊、案件、驚悚
 
@@ -532,19 +494,19 @@ G20「川習4會登場」 川普稱與習近平談「AI護欄」
 
 立委徐巧芯則緩頰，感謝所有黨主席、為黨付出，雖有自家人送暖，不過「當家才知柴米貴」，財務難題怎麼解，成為當務之急。
 
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/3fC3-hY7wHw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/itN-1uiT2Go/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/jrlzw0PZ2UY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/-WZvX6C34Po/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/beLfjY_dXZ4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/84/72/19/8d/8472198de72629e0d48c85adb324583f.webp"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/SnS8p-ybhGw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612163112442.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F84%2F72%2F19%2F8d%2F8472198de72629e0d48c85adb324583f.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112442.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F22%2F70%2Fc0%2F86%2F2270c086252ae28fc10e210e57b7251a.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/22/70/c0/86/2270c086252ae28fc10e210e57b7251a.webp"></div>
 
 標籤：國民黨、財務危機、鄭麗文
 
@@ -568,19 +530,19 @@ G20「川習4會登場」 川普稱與習近平談「AI護欄」
 
 展現滿滿服務熱忱，不論颳風下雨，都親自巡視鄰里間的狀況，連任成功不到2周就要就職新一屆里長，如今成為檢調偵辦對象，選民都還在等她給個交代。
 
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/3fC3-hY7wHw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/itN-1uiT2Go/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/jrlzw0PZ2UY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/-WZvX6C34Po/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/beLfjY_dXZ4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612163112333.jpg"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/SnS8p-ybhGw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202609/202609253083034.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112333.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202609%2F202609253083034.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202609%2F202609243082465.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202609/202609243082465.jpg"></div>
 
 標籤：賄選、里長、詐領、彭瑀筑
 
@@ -592,7 +554,7 @@ G20「川習4會登場」 川普稱與習近平談「AI護欄」
 
 高雄街頭驚傳隨機砍人！騎士停紅燈突遭「斧頭+鐮刀」狂砍 警火速逮凶嫌
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F69%2F53%2Feb%2Fcf%2F6953ebcf4cde28b632d69192152c0b9e.webp&q=75" alt="(圖/翻攝自 @mm542306 Threads)"></div><p align="center"><em>(圖/翻攝自 @mm542306 Threads)</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/69/53/eb/cf/6953ebcf4cde28b632d69192152c0b9e.webp" alt="(圖/翻攝自 @mm542306 Threads)"></div><p align="center"><em>(圖/翻攝自 @mm542306 Threads)</em></p>
 
 高雄鳳山昨(14)日晚間10時許發生街頭隨機砍人案！一名45歲張姓男子騎車於鳳山區中山西路與中泰街口停等紅燈時，突然遭陌生男子持斧頭、鐮刀從後方狂砍後騎車逃逸，造成張男臉部、手臂多處受傷，當場血流如注，所幸送醫沒有生命危險。警方案發後不到2小時在楠梓區逮到47歲張姓凶嫌，依殺人未遂罪偵辦中。
 
@@ -604,17 +566,17 @@ G20「川習4會登場」 川普稱與習近平談「AI護欄」
 
 警方表示，張嫌過去曾有酒駕前科，被逮後不肯供出殺人動機，且語無倫次，詳細犯案動機仍待進一步調查釐清，全案朝向殺人未遂罪嫌偵辦。
 
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/3fC3-hY7wHw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/itN-1uiT2Go/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/jrlzw0PZ2UY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/-WZvX6C34Po/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/beLfjY_dXZ4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112149.jpg"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/SnS8p-ybhGw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112149.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112389.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612163112389.jpg"></div>
 
 標籤：高雄、斧頭、砍人、隨機
 
@@ -624,7 +586,7 @@ G20「川習4會登場」 川普稱與習近平談「AI護欄」
 
 *2026-12-14 17:01｜華視新聞網*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fac%2F86%2Fe8%2F78%2Fac86e878d093b4c737c5eb19c2761ff6.webp&q=75" alt="蔡依林演唱會開搶爆災情 主辦公布重新釋票時間"></div><p align="center"><em>蔡依林演唱會開搶爆災情 主辦公布重新釋票時間</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/ac/86/e8/78/ac86e878d093b4c737c5eb19c2761ff6.webp" alt="蔡依林演唱會開搶爆災情 主辦公布重新釋票時間"></div><p align="center"><em>蔡依林演唱會開搶爆災情 主辦公布重新釋票時間</em></p>
 
 天后Jolin蔡依林日前宣布明年農曆年前，將在台北大巨蛋嗨唱六場，演唱會門票於今（14）日在 Ticket Plus 遠大售票系統全面開賣，而門票一開賣就傳出不少異常災情。對此，遠大售票也在社群平台上發文表示，部分訂單未順利完成付款，付款期限延長至今日18:00。而主辦單位也公布重新釋票時間。
 
@@ -634,17 +596,17 @@ G20「川習4會登場」 川普稱與習近平談「AI護欄」
 
 而主辦單位稍早也在社群平台發文，今日全面啟售門票現已售罄。售票系統將整理未完成結帳及退票票券，於12月18日(五） 19:00 重新釋票。
 
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/3fC3-hY7wHw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/itN-1uiT2Go/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/jrlzw0PZ2UY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/-WZvX6C34Po/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/beLfjY_dXZ4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611203103340.jpg"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/SnS8p-ybhGw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611203103340.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F84%2Fa4%2F64%2F9a%2F84a4649a2a519814ce58cf030f197623.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/84/a4/64/9a/84a4649a2a519814ce58cf030f197623.webp"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612163112607.jpg"></div>
 
@@ -652,213 +614,343 @@ G20「川習4會登場」 川普稱與習近平談「AI護欄」
 
 
 ---
-### 涉詐助理費！　汪志冰辦公室遭搜　檢調帶回12人 - 政治
+### 涉詐領補助款.賄選　淡水沙崙里長訊後20萬交保 - 綜合
 
-*2026-12-15 18:00｜華視新聞網*
+*2026-12-16 08:55｜華視新聞網*
 
-涉詐助理費！ 汪志冰辦公室遭搜 檢調帶回12人
+涉詐領補助款.賄選 淡水沙崙里長訊後20萬交保
 
-國民黨台北市「七連霸」議員汪志冰，今(15)日驚傳遭檢方搜索！士林地檢署表示，因為汪志冰涉嫌詐領助理費，檢調兵分10路前往搜索她的住宅和辦公室等地點，並約談包含汪志冰的9名被告和3名證人；來看到議會現場，汪志冰本人並未現身，但有兩名助理被帶走調查，面對媒體追問，其中一人也回應，她什麼都不知道。
+自稱「北海岸最年輕里長」的淡水區30歲沙崙里長彭瑀筑。
 
-記者VS.汪志冰助理說：「(想問一下可以講一下目前狀況嗎)。」戴著口罩始終保持沉默，跟在抱著牛皮紙袋的檢調人員後方走進電梯，她是國民黨台北市議員汪志冰的議會助理，15日下午遭檢方帶回調查。
+涉嫌詐領水資源回饋金及活動補助款，還疑似涉及賄選，遭士林地檢署聲押禁見，但士林地院召開羈押庭，認為沒有羈押必要，凌晨裁定20萬元交保，並限制住居、出境及出海。彭瑀筑才剛以2585票、百分之百得票率成功連任，原定25日就職，如今卻在就職前捲入司法風暴，相關涉案金額及賄選情節，仍待檢調進一步釐清。
 
-記者VS.汪志冰助理說：「(會覺得有點委屈還是怎麼樣)，我什麼都不知道，(不曉得是不是)，嗯。」另一名助理同樣戴著口罩頭壓得很低，還用手遮住臉試圖躲避媒體拍攝，面對記者追問只低聲喊出什麼都不知道，隨後也被帶離現場。
+自稱「北海岸最年輕里長」的淡水區30歲沙崙里長彭瑀筑，今年以2585票、100％得票率成功連任，未料就職倒數9天，因涉嫌詐領水資源回收中心回饋金等，遭士林地檢署聲押禁見。士林地院今(16)日凌晨裁定20萬元交保，她戴著帽兜、黑色口罩，在2名親友一左一右護送下低調離去。
 
-經過將近四個小時，在議會現場有兩名助理被帶回調查，檢方還帶走了一個行李箱和三大箱資料，隨後辦公室就熄燈大門緊閉。
+據了解，沙崙里因鄰近淡水水資源回收中心，每年均有相關回饋金，供地方環境維護及公益用途使用。彭女經手相關回饋金及區公所活動補助款期間，疑涉及不實核銷、詐領公款，另遭檢舉在選舉期間涉嫌賄選。
 
-記者VS.台北市議員(國)秦慧珠說：「(人走了，人空了)，對。」25日就要舉行新一屆議員就職典禮，七度連任的資深議員汪志冰，這回因為涉嫌詐領助理費。
+士林地檢署14日指揮法務部調查局新北市調查處發動搜索，陸續約談彭瑀筑、里幹事等3名被告及8名證人到案。檢察官昨(15)日複訊後，諭知其餘2名被告無保請回，認彭瑀筑涉嫌違反《貪污治罪條例》及《公職人員選舉罷免法》，且有串證之虞，向法院聲請羈押禁見。
 
-士林地檢署指揮調查局北機站，15日上午8點50分左右兵分10路，前往搜索她的住處服務處辦公室等地點，並約談包含汪志冰等9名被告和3名證人。
+士林地院漏夜召開羈押庭，審酌相關事證後，認無羈押必要，今(16)日凌晨令彭瑀筑以20萬元交保，並限制住居、出境及出海。
 
-除此之外國民黨議員秦慧珠，也來到汪志冰辦公室關心，推門想詢問汪志冰本人有沒有在現場，卻因為搜索還在進行中，只能留在門外守候。
+彭瑀筑凌晨辦妥交保手續後，身穿深藍色連帽外套，拉起帽兜並戴著黑色口罩，陪同的2名親友也都戴著帽兜及口罩，緊靠在她身旁，一左一右護送她離去。
 
-台北市議員(國)秦慧珠說：「剛剛那個白頭髮的那個助理呢，就是她比較信賴的資深的助理，(有聯繫上汪志冰議員嗎)，我還沒打電話給她，不可能在選後十幾天再把資料蒐集完成，所以可能在選前他們就關心到一些案子，選後才開始行動。」
+彭瑀筑2022年首度當選沙崙里長，今年再以無黨籍身分登記參選，由於沙崙里僅她1人登記參選，在同額競選下拿下2585票，以100％得票率成功連任，原定本月25日展開第2個里長任期。
 
-秦慧珠認為檢察官已掌握一定證據，為了避免影響選舉才在選後啟動，但檢方也強調案情仍在釐清當中，汪志冰25日是否能順利出席就職典禮，引發關注。
+除了里長身分，彭瑀筑也積極經營社群平台，在臉書自介中自稱「北海岸最年輕里長」，同時具有數位創作者身分，列出商業合作、品牌曝光及短影音行銷企劃等項目，累積逾2200名追蹤者。
+
+彭瑀筑過去曾在臉書分享擔任里長的理念，強調「當里長是一份責任，而不是一種權力」，認為里長的價值，在於為地方爭取多少建設、媒合多少資源、解決多少問題。她也提到，選舉是一時的，服務是長久的，無論里民有沒有把票投給自己，只要當選，就是全里的里長，而不是支持者的里長。
+
+她也曾談及同額競選，直言「同額競選不代表所有人都認同自己，當選更不是自我感覺良好的理由，而是承擔責任的開始」，更寫下「身為民選公職人員，應該時刻提醒自己，權力來自人民，服務不分你我」。
+
+就在遭檢調搜索前數日，彭瑀筑還曾在臉書分享人生感悟，寫下「不是所有事情，都會按照你的計劃發生」，並提到「別為還沒發生的事焦慮，好好過好今天就好」、「盡人事，聽天命；努力過後，學會順其自然」。
+
+如今距離新任期就職僅剩9天，這名曾公開談論公職責任與服務理念的年輕女里長，因涉嫌貪污及賄選遭檢方聲押，最終獲法院裁定20萬元交保。至於涉嫌詐領的款項金額、資金流向及具體賄選情節，仍待檢調進一步釐清。
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/3fC3-hY7wHw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/itN-1uiT2Go/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/jrlzw0PZ2UY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/-WZvX6C34Po/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/beLfjY_dXZ4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202609/202609253083034.jpg"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/SnS8p-ybhGw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611113099762.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112299.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611113099667.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112292.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112284.jpg&q=75"></div>
-
-標籤：台北市、國民黨、議員、汪志冰、涉嫌
+標籤：淡水、賄選、里長、詐領、涉嫌、彭瑀筑
 
 
 ---
-### 看診不爽「可直接罵院長」！診所曝原因　全網掀共鳴 - 生活
+### 傳藍營推薦補選台中立委　超認真少年發聲：本業忙碌無法增加工作 - 政治
 
-*2026-12-16 17:08｜華視新聞網*
+*2026-12-16 10:51｜華視新聞網*
 
-看診不爽「可直接罵院長」！診所曝原因 全網掀共鳴
+傳藍營推薦補選台中立委 超認真少年發聲：本業忙碌無法增加工作
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/62/65/b4/90/6265b490a3ae9f4cfcefc361b4dc672c.webp" alt="示意圖／資料照"></div><p align="center"><em>示意圖／資料照</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/f4/60/36/9b/f460369b826fe2ab4a5c2edd9cfbd00c.webp" alt="圖／翻攝超認真少年臉書"></div><p align="center"><em>圖／翻攝超認真少年臉書</em></p>
 
-近日一家位在高雄的診所張貼一張「院長含淚拜託」的公告 ，直言現在診所同仁很難找，喊話病患如果看診不爽，可直接罵院長，因為他無法輕易辭職，且抗壓性已練到滿等。貼文一出，笑翻全網，也引發不少共鳴。
+近日針對台中市長當選人何欣純空出的第七選區（太平、大里）立委缺額，傳出國民黨曾盤點想找網紅Cheap（鄭才暐）和超認真少年（許廷瑞）等非典型政治人物出戰。對此，超認真少年昨晚 (15日)也出面回應了。
 
-安馨楠梓內科診所近日在官方社群發布公告，強調不是開玩笑，而是院長滿滿的求生欲，無奈表示現在優秀、細心又溫柔的診所同仁，真的比演唱會門票還難搶，每一位都是診所最珍貴的寶貝，每天忙著幫大家掛號、量血壓、抽血、做衛教，還要處理診間大大小小的事，真的非常辛苦。
+「超認真少年」頻道的創辦人阿仔師表示，沒有參加過任何政黨，也沒打算加入政黨。強調尊重政治專業，但人生唯獨和黨有關係的就只有小時候看過「全民最大黨」，買過唯一和黨有關周邊只有「膽大黨」。
 
-診所喊話，如果哪天看診稍微等久了一點，或是流程上有覺得不夠周到之處，懇請大家手下留情，千萬別對同仁動氣，直言萬一同仁一氣之下遞辭呈，院長真的會當場崩潰，可能連血壓都要跟著飆高，所以有任何不滿意或建議，歡迎直接找院長指教。
+阿仔師提到，他常常在海外工作，不常追新聞，而拍攝影片是副業，主要還是做工業工程製造，能在網上分享和大家認識是榮幸，但專長才華與技能都和選舉無關，且本業非常忙碌，工作也已經排到2028年，無法再增加其他工作。
 
-院長劉承恩也在個人社群發文表示，自己跑不掉，也沒辦法輕易辭職，直呼「抗壓性已經練到滿等，隨時歡迎大家來跟我聊聊，順便幫您量個血壓、消消氣。謝謝大家一直以來對安馨楠梓內科診所的體諒與支持，讓我們一起把溫暖留給辛苦的醫療人員，用好心情守護彼此的健康吧！」
+阿仔師表示，對於此事也是和大家同時間看新聞才知道，新聞內文也寫到只是在討論並沒有問過他，所以之前沒和任何人討論和聊過相關事，也謝謝外界看得起他。
 
-公告曝光後，引發網友熱議，紛紛表示「這張聲明有濃濃無力感欸。病患身體不舒服心情不好難免，但我覺得台灣醫護大部分都很親切溫柔了呀，多一點點耐性真的才能維持好良好醫病關係」、「我也來發公告 不滿意就下次不要來 院長我也不接受被罵」、「行政8年 年資表示 我已經被罵到不痛不癢直接回嘴 丟我健保卡直接丟回去 比瘋我比你瘋」、「有這麼好的老闆 想請問貴院還缺人嗎」、「憑著這張紙好想去應徵 在醫院被罵的跟狗一樣也沒人罩」。
+阿仔師直言，雖然在工業產業混得還不錯，但政治是個不容易的工作，自認為沒能力也沒這方面的追求，應該讓有能力的人來做會更好。他也說，非常愛家鄉，所以就用自己能力所及和專業來做一些有意義的事情就好。
 
-對此，劉承恩也一一回覆網友留言，針對這份公告，他也強調，絕大多數病患都對診所同仁很好，只有非常少數個案會讓診所團隊感到挫折無力。不過，一張逗趣的診所公告卻也凸顯出台灣醫護環境存在的問題，引發全網關注。
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/3fC3-hY7wHw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/itN-1uiT2Go/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/jrlzw0PZ2UY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/-WZvX6C34Po/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/beLfjY_dXZ4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/0f/1f/3e/82/0f1f3e8206c7ed5e4f025d201677a520.webp"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/SnS8p-ybhGw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/79/6c/f6/c5/796cf6c538671a6d63c372c9890acc90.webp"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/1a/26/49/41/1a26494100c118c3c1112683876a67dd.webp"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612013107372.jpg"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612163112607.jpg"></div>
+標籤：台中、立委、國民黨、補選、超認真少年
+
+
+---
+### 超越黃金！　「特殊陸龜」20年漲幅逾10倍成新寵 - 生活
+
+*2026-12-15 21:20｜華視新聞網*
+
+超越黃金！ 「特殊陸龜」20年漲幅逾10倍成新寵
+
+陸龜不只品種多，價格也有所不同，從幾千元的入門款，到一隻要價3萬元的印度星龜，還有更貴的亞達伯拉象龜入手價4萬元，飼養20年後，身價上看50萬元起跳，漲幅達到10倍以上，比起這20年來黃金價格，以現貨黃金來看，近20年累計漲幅約在4到5倍之間。這樣的高價也讓陸龜成為竊賊覬覦的目標。
+
+大大小小的陸龜，身上的花紋各有特色，看看手上這兩隻，就是陸龜愛好者的入門款選擇，左邊體型比較小的蘇卡達象龜，價格約4000元，右邊體型大一些要價5000元，再來是有著如星星狀的花紋，體型超級嬌小，這是印度星龜。在寵物買賣黑市中，一隻就要價3萬元。
+
+爬蟲店負責人洪鼎揚說：「價錢差異還有一點，就是烏龜牠本身漂不漂亮，有些烏龜牠身上是有一點花紋，例如說豹龜，或者是星龜，那一般個體，牠們價錢可能就相對比較平價一點。」
+
+陸龜身價不斐，也讓竊賊動起歪腦筋，13日新北蘆洲就發生陸龜遭竊事件，飼主花了1萬3000元，買下兩隻蘇卡達象龜，沒想到竟然遭人當街偷走，不過還有身價更驚人的還有牠。
+
+民眾說：「好，手放開，放開給牠。」背著厚厚的殼體型相當大，這是亞達伯拉象龜，入手價格大約4萬元，飼養20年後，身價有機會來到50萬元以上，漲幅約1000%，比這20年來黃金價格，以現貨黃金來看，近20年累計漲幅，約在480%～500%之間。
+
+而高雄六合夜市龜物品店，裡面就養了大大小小數十隻陸龜，品種都不同，但其實這都是別人棄養的陸龜。龜物品店業者說：「生病的烏龜，客人帶來，直接就會跟你講說他不養了，不想要治療牠了。」
+
+陸龜價格有高有低，後續的飼養空間，飲食和醫療照護，也都是一筆不小的開銷，業者也提醒飼養前一定要做好功課，不要一時喜歡就帶回家，最後又隨意棄養，讓牠們無家可歸。
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/3fC3-hY7wHw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/itN-1uiT2Go/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/jrlzw0PZ2UY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/-WZvX6C34Po/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611243104669.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112325.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112324.jpg"></div>
+
+標籤：寵物、價格、市場、陸龜、身價
+
+
+---
+### 破獲詐團幽靈車供應網！　越籍男招攬外籍車手被逮 - 社會
+
+*2026-12-16 18:45｜華視新聞網*
+
+破獲詐團幽靈車供應網！ 越籍男招攬外籍車手被逮
+
+有詐騙集團為躲避警方追查，吸收外籍人士擔任提款車手，再透過收購他人共享汽車租賃帳號，租用車輛提供車手提領贓款，藉此製造身分追查斷點。刑事警察局展開三波查緝行動，成功逮捕詐騙集團上游成員、車輛供應人員及外籍車手等16人，初步清查已經有20多名被害人，財物損失超過百萬元。
+
+好幾名搜查人員快步爬上樓梯，進入位在台中的私人辦公室，就連嫌犯住處也不放過，不只搜出大批現金，還查獲近300張機車行照，檢警仔細檢查主嫌的車輛，各個角落都不放過，刑事局破獲詐騙集團，涉嫌利用假交友，假投資等話術誘騙民眾，不法所得更透過特殊方式層層轉移，企圖躲避警方追查。
+
+刑事局進一步追查發現，這個詐騙集團由越南籍黎姓男子主導，他先蒐集大批外籍人士身分資料，接著在台南以1萬元收購超過100輛機車，再加價約2~3千轉賣給同鄉，甚至收購共享租車帳號，詐團還刻意吸收外籍移工及學生擔任車手，藉此製造金流及行蹤斷點。
+
+刑事局偵查第四大隊第二隊隊長謝侑霖說：「專案小組於今年陸續執行三波查緝行動，查獲集團上游成員，車輛供應相關人員，及外籍車手等十餘人到案，全案初步清查被害人有20餘人，財損估計達新台幣1百萬元。」
+
+專案小組於今年陸續執行三波查緝行動，查獲集團上游成員車輛供應相關人員，及外籍車手等十餘人到案，全案初步清查被害人有20餘人，財損估計達新台幣1百萬元。
+
+涉案的5名越籍車手及2名台籍車手，通通遭到羈押，他們供稱是在工作群組看到賺取外快的訊息，原以為只是單純幫忙提領款項，沒想到卻成了詐騙集團車手，但外籍車手和詐騙集團合作，在全台各地領贓款，就怕還有更多台灣人受害。
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/3fC3-hY7wHw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/itN-1uiT2Go/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/jrlzw0PZ2UY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/-WZvX6C34Po/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611183102277.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612163112672.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612163112671.jpg"></div>
+
+標籤：詐騙、車手、越籍
+
+
+---
+### 空地火災險燒民宅　疑人為縱火　警消：追查影中人 - 社會
+
+*2026-12-16 18:40｜華視新聞網*
+
+空地火災險燒民宅 疑人為縱火 警消：追查影中人
+
+高雄市大寮區拷潭里內一處空地，這個月5日下午發生一起火災，火勢很大還竄出陣陣嗆鼻濃煙，所幸消防人車獲報及時趕到，快動作撲滅火勢，不過，還是有一輛吊車及一輛轎車遭受波及，有居民調閱自家監視器發現，火災前有一名男子經過，約2分鐘後火就燒起來了，而這處空地起火已經不是第一次，由於起火的空地離一整排民宅只有20公尺，讓居民的身家性命受到威脅，高雄市消防局初步調查並非自燃的火災，轄區警局則表示，已經調閱周邊監視器影像積極查證，如確認人為縱火，將依法偵辦。
+
+火燒得快也燒得大，火燒得劈哩啪啦，眼見火勢一直延燒，附近居民好緊張，當地居民說：「夭壽了，夭壽了。」還有人急得拉著水管，想要滅火，當地居民說：「你不要過去了啦，那個熱輻射，你會受傷。」
+
+火勢燒出驚人濃煙，居民都被嗆到受不了，轄區消防隊獲報趕到，消防隊員一到場就佈水線，快動作撲滅火勢，這起火災發生在，12月5日下午約2點36分，高雄大寮區拷潭里內這處空地，雖然沒有造成人員傷亡，但是還是有一輛轎車，還有一輛吊車被燒到，附近居民說，這處空地起火已經不是第一次。
+
+這次燒得最大，當下真的很驚險，來看看現場，起火的空地距離，一整排10戶民宅，大約只有20公尺，要是往居民住家燒，後果不堪設想，有居民想了解到底是怎麼起火的，調閱自家監視器畫面，發現當天下午2點36分時，有名男子走進空地，約2分鐘後，空地就出現火煙，居民懷疑，有人燒雜草跟雜物釀災。
+
+而消防局火調科初步調查，這起火災並非自燃，已將相關影像交由警局，轄區警方表示，積極追查影中人，將查出身分後訊問，如確定是人為縱火，就會依公共危險罪送辦，居民希望能盡快查出結果，別讓他們的身家財產與性命，處於恐懼中。
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/3fC3-hY7wHw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/itN-1uiT2Go/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/jrlzw0PZ2UY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/-WZvX6C34Po/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611083098668.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610303095448.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610123088816.jpg"></div>
+
+標籤：高雄、民宅、火災、縱火
+
+
+---
+### 紐時爆黃仁勳與更多女性有關係　包括1在台女性 - 綜合
+
+*2026-12-16 18:40｜華視新聞網*
+
+紐時爆黃仁勳與更多女性有關係 包括1在台女性
+
+輝達執行長黃仁勳的婚外情，引發的種種風波至今還在延燒，輝達的市值從10月6日的高點、截至昨(15)日美股收盤，已經蒸發多達96兆台幣。而在這個時刻，紐約時報又刊出新的報導，指稱黃仁勳日前在國會一場閉門聽證會，承認和更多女性有過親密關係，其中包括至少一名外籍女性，和一名在台灣的女性，目前美國國會正在調查黃仁勳的證詞，黃仁勳的發言人則表示，證詞並沒有前後矛盾的情形。
+
+美國總統川普說：「他，(黃仁勳)，是非常獨特的人，也是晶片天才，我希望他回任的原因之一，就是我看過雷曼兄弟發生什麼事。」美國總統川普在G20閉幕記者會，再次力挺輝達執行長黃仁勳，強調擔憂「輝達之亂」，演變成下個金融風暴，但在這之前，先來的卻是更多桃色風暴。
+
+紐約時報15日報導，稱黃仁勳在國會眾議院情報委員會的閉門聽證會承認，曾和更多女性有染，其中包括至少一名外籍女性，甚至還有一名在台灣的女性。CNN駐台記者黎普利說：「我們要找出更多關於，這名在台灣的女性的資訊，她據稱被捲入和黃仁勳的婚外情，紐約時報明確指出，並沒有證據顯示，這些其他女性和(中國)情報機構有關。」
+
+報導指出，美國國會議員如今正在檢視他的證詞，釐清他是否遭受更大威脅，以及證詞是否矛盾。美國共和黨參議員甘迺迪(2026.12.3)說：「你和你們公司一位高層也有親密關係嗎。」輝達執行長黃仁勳(2026.12.3)說：「是的，先生，我有。」
+
+黃仁勳先前承認和黃樂，以及輝達高層鮑爾的婚外情，也強調2023年起，就沒有與黃樂以外的外籍人士有染，如今疑似爆出更多對象，美國國會需要調查，這些關係是否在2023年以前發生。
+
+若黃仁勳被認定作偽證，便觸犯聯邦重罪，可能獲判最高5年聯邦監禁與罰金。黃仁勳的發言人則表示，他的證詞並未前後矛盾。美國眾議院外交委員會主席馬斯特說：「我認為他，(黃仁勳)，可能還要回來，(作證)。」
+
+「輝達之亂」持續延燒，從黃仁勳回任消息傳出至今，輝達不僅股價漲幅全吐回去，截至15日收盤，市值已蒸發約96兆台幣。黃仁勳如今可說面臨，股價和國會雙重考驗。
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/3fC3-hY7wHw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/itN-1uiT2Go/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/jrlzw0PZ2UY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/-WZvX6C34Po/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611133100882.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/99/55/31/11/99553111f5bfb54486d7e02fedcc1b08.webp"></div>
+
+標籤：外遇、輝達、黃仁勳
+
+
+---
+### 7連霸變數！汪志冰涉詐1100萬助理費　遭羈押禁見 - 政治
+
+*2026-12-16 18:25｜華視新聞網*
+
+7連霸變數！汪志冰涉詐1100萬助理費 遭羈押禁見
+
+國民黨台北市議員汪志冰，才剛當選連任完成「七連霸」，就因為涉嫌詐領助理費，和謝姓資深特助，被法院認定有勾串逃亡之虞、裁定羈押禁見！士林地檢署表示，汪志冰涉嫌在17年間，以親友名義當作人頭，詐領金額約1100萬，汪志冰被羈押，恐怕將無法在12月25日，赴議會宣誓就職。
+
+記者VS.台北市議員(國)汪志冰說：「(議員有沒有詐領助理費)，(要不要對選民講一下)。」神情疲憊臉色凝重，台北市議員汪志冰捲入貪汙案，今(16)日凌晨被移送地檢署複訊，16日下午士林地院，裁定羈押禁見。記者VS.台北市議員(國)汪志冰說：「(為什麼都不敢講話)，我不能講話。」
+
+剛連任成功達成7連霸，沒想到才過兩個多星期，就被檢調大動作搜索，據了解汪志冰和謝姓特助，涉嫌用親友詐領助理費，其中謝姓特助疑似再利用家人當人頭，丈夫和女兒各20萬交保，還有汪志冰的大哥二哥，以10萬和15萬交保，楊姓前助理20萬交保，還有2名助理3萬和5萬交保，長達17年期間，詐領金額大約1100萬。
+
+汪志冰委任律師黃文玲VS.記者說：「黃律師你們會準備抗告嗎。」黃律師你們會準備抗告嗎，汪志冰二哥疑似也是人頭之一，謝姓特助的丈夫和女兒，見到媒體鏡頭更是一路擋，但有網友影射，是遭同黨賴苡任檢舉。
+
+國民黨台北市議員落選人賴苡任說：「汪志冰是我非常敬重，而且非常尊敬的前輩，只要在網路上面，無論你是直接、間接，還是用影射的方法說是我檢舉的，我一定會告到底。」
+
+嚴正反駁就是因為，士林北投議員應選12席，汪志冰1萬6千萬多票排第九名，後面依序由陳怡潔林杏兒林揚庭當選，賴苡任1萬1千多票成為落選頭，不過汪志冰若因助理費案解職，議員席次不會遞補，賴苡任強調2023已經修法，僅選罷法相關解職，才會適用「落選人遞補」。
+
+台北市議員(國) 汪志冰(2026/2)說：「祝福我們市長，還有我們副市長，他們一個在新北市，一個在台北市，一起攬牢牢。」而原本12月25日議會將宣誓就職，汪志冰卻涉入弊案被羈押，恐怕無法順利出席。
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/3fC3-hY7wHw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/itN-1uiT2Go/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/jrlzw0PZ2UY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/-WZvX6C34Po/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/f2/f1/fa/30/f2f1fa3052b73872565b0b42ee26e293.webp"></div>
-
-標籤：診所、院長、病患、網友、公告
-
-
----
-### 電價凍漲！　經濟部宣布115年下半年電價不調整 - 政治
-
-*2026-12-16 16:57｜華視新聞網*
-
-電價凍漲！ 經濟部宣布115年下半年電價不調整
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/e4/7f/66/4a/e47f664a60fd0f595b6409af582f9257.webp" alt="示意圖"></div><p align="center"><em>示意圖</em></p>
-
-經濟部今（16）日召開 115 年第 3 次電價費率審議會，會中依據 9 月審議會決議再行檢討 115 年下半年電價，考量立法院已通過追加預算撥補台電公司 711 億元補貼，決議 115 年下半年電價不調整。
-
-經濟部強調，今年因中東戰爭影響，燃料價格上漲導致發電成本大幅增加，倘若今年沒發生戰爭，台電公司有機會保持盈餘。面對中東戰爭，政府實施穩定物價政策，台電公司積極配合，在住宅及小商家低級距電價長期低於供電成本情況下，115 年持續吸收民生用電成本超過 750 億元，為穩定物價及照顧民生，行政院通過對台電公司的專案借款及預算撥補，減輕台電利息費用負擔，也感謝立法院近期通過追加預算撥補台電 711 億元，再加上台電公司開源節流等多項措施，今年台電可望不虧損。
-
-經濟部表示，台電公司本次電價檢討案應有電價為每度 4.1420 元，平均住宅用電每度約吸收 1.39 元，長期低於發電成本。另外，因產業對綠電採購需求成長快速已紛紛轉為自行購買，從台電電網轉供之綠電從 113 年約 30 億度倍增至 114 年約 60 億度，115 年可望成長達 120 億度以上，台電公司對綠電的購電成長逐年趨緩，且此轉變可說明能源轉型成果已逐步展現，創造多贏局面。
-
-經濟部說明，依美國能源部 12 月最新預測，未來原油價格走勢將趨緩，預估從 115 年 96 美元/桶降為 116 年 85 美元/桶。審議會委員在整體考量預算撥補已使台電財務改善，並顧及電價具影響物價傳導效應，決議 115 年下半年電價不調整，維持平均電價為 3.7823 元/度(未稅)，亦即住宅用電每度 2.89 元(含稅)，工業用電每度 4.27 元(含稅)。
-
-基於資訊充分揭露，經濟部將於今（16）日會後2週內將會議紀錄、會議討論資料及台電各項成本資料全部公開於網路，民眾自 12 月 30 日起可透過經濟部或能源署首頁連結至「電價及費率資訊揭露專區」( https://www3.moeaea.gov.tw/ele102/ )，了解本次電價費率審議相關資訊及台電成本資訊。
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/jrlzw0PZ2UY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/-WZvX6C34Po/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/beLfjY_dXZ4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/SnS8p-ybhGw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202609/202609183080415.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612163112607.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/f2/f1/fa/30/f2f1fa3052b73872565b0b42ee26e293.webp"></div>
-
-標籤：台電、經濟部、電價
-
-
----
-### 涉詐領1100萬助理費　7連霸議員汪志冰遭羈押禁見 - 社會
-
-*2026-12-16 17:00｜華視新聞網*
-
-涉詐領1100萬助理費 7連霸議員汪志冰遭羈押禁見
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/f2/f1/fa/30/f2f1fa3052b73872565b0b42ee26e293.webp" alt="(圖/資料照片)"></div><p align="center"><em>(圖/資料照片)</em></p>
-
-國民黨台北市議員汪志冰才剛當選連任完成「七連霸」，昨(15)日卻遭檢調搜索約談，涉詐領助理費約1100萬，汪志冰和謝姓資深特助訊後遭到聲押禁見。士林地院今(16)日召開羈押庭，認汪志冰與謝姓特助犯罪嫌疑均屬重大，裁定2人羈押禁見。
-
-據了解，汪志冰涉嫌自2009年至2026年間，以親友名義當作人頭詐領助理費，估計犯罪所得約1100餘萬元。檢方昨日搜索汪志冰住居所、服務處、議會辦公室等10處，查扣手機、電腦、隨身碟、帳冊及約400萬元現金，帶回9名被告及3名證人釐清案情。
-
-訊後檢方認為汪志冰與謝姓特助涉犯《貪污治罪條例》利用職務上機會詐取財物、《刑法》使公務員登載不實等罪嫌重大，且有逃亡及勾串共犯之虞，今上午向士林地院聲請羈押禁見。士林地院下午開庭訊問後，裁定汪志冰、謝姓特助羈押禁見。
-
-其餘被告包括汪志冰大哥10萬元交保、擔任辦公室主任的二哥15萬元交保；謝姓特助的鄧姓丈夫及女兒各20萬元交保、另名楊姓助理20萬元交保、王姓助理5萬元交保、李姓助理3萬元交保。
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/jrlzw0PZ2UY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/-WZvX6C34Po/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/beLfjY_dXZ4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/SnS8p-ybhGw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F84%2F72%2F19%2F8d%2F8472198de72629e0d48c85adb324583f.webp&q=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612163112430.jpg"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/40/c6/7e/17/40c67e175b258017ee045858a334e4c4.webp"></div>
 
-標籤：議員、貪污、羈押、汪志冰、助理費
+標籤：汪志冰、羈押禁見、助理費
 
 
 ---
-### 「眾神東航」深化台日宗教文化交流　神尊搭機引熱議 - 綜合
+### 鄭麗文傳抵押房產發薪　趙少康疑惑：2024補助款全捐了 - 政治
 
-*2026-12-16 16:05｜華視新聞網*
+*2026-12-16 18:25｜華視新聞網*
 
-「眾神東航」深化台日宗教文化交流 神尊搭機引熱議
+鄭麗文傳抵押房產發薪 趙少康疑惑：2024補助款全捐了
 
-台灣宗教文化再度登上國際舞台，由桃園中壢仁海宮主辦的「眾神東航」台日宗教文化交流活動，集結全台23家宮廟、24尊神明跨海赴日會香，展現台灣民間信仰的文化底蘊與國際交流實力。
+九合一戰火剛歇，國民黨卻疑似出現財務危機，傳出為了籌措12月黨工的薪資，國民黨主席鄭麗文打算抵押個人房產、貸款2千5百萬元救火，只是自家人顯然不埋單，黨團幹部許宇甄喊話，當務之急應該是先檢討路線，而非由黨主席一個人扛債，而2024年代表國民黨選副總統的趙少康也質疑，當初上億補助款，一毛沒留全數捐給黨部，怎麼會錢不夠用，對此，國民黨中央回應，目前財務缺口比2千5百萬多，但鄭麗文會一肩扛起。
 
-此次「眾神東航」透過跨國會香、聯合祈安、宗教文化交流及傳統藝術展演，進一步深化台日民間情誼，讓宗教信仰成為連結兩地文化的重要橋梁，也讓國際社會看見台灣傳統信仰的多元樣貌與人文魅力，神尊搭飛機的畫面也被部分網友捕捉，直呼是這輩子搭過最安全的飛機。
+中廣前董事長 趙少康(12/15)說：「我只是好奇，為什麼會錢不夠。」年關將近、國民黨先吹起寒風，傳出選後、財務吃緊，國民黨主席鄭麗文、打算抵押房產，向銀行「貸款」2500萬元、籌措黨工薪水，但他好奇、黨庫是如何見底？
 
-[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
+中廣前董事長 趙少康(12/15)說：「侯友宜跟我，總統副總統，我們拿了1億(元)，差不多1億4千萬的補助費，通通捐給黨部了，一毛都沒有自己扣下來，一共10億9304萬，所以平均一年，大概就是2億多，那妳現在黨部也沒有多少人，薪水也不高啊。」
 
-高雄市長陳其邁畢業作 錄製垃圾車廣播「囉嗦」版
+一筆一筆攤開來算，這是2024年、總統副總統選舉費用補貼，當時由侯友宜搭檔趙少康，拿下4百67萬多票、每票補貼30元，一共進帳1億4千多萬元、全數回捐國民黨中央，再加上「不分區立委」政黨票、476萬多票，這4年任期、每票每年50元，兩筆加起來、高達10億9千多萬元，(實)，昔日銀彈充裕、如今怎麼會入不敷出？
 
-美科技股走弱、AI投資疑慮升高 日股收低
+國民黨文傳會主委陳以信說：「整個輔選的過程當中，可以說是子彈都用光了，那麼對於黨在未來兩個月的財務缺口，比你剛才說的數字(2500萬元)還要龐大，黨主席身為主席，絕對會一肩扛起。」
 
-民控警執法不當！ 隨意攔車酒測爆口角 警局：合規
+光是國民黨中央，每個月經常性開銷、就要3千萬元，最大宗除了「黨工薪資」、人事成本之外，包含「一般業務」像文宣部門，年開銷大約1000多萬元，而「黃復興黨部」相關支出，每個月佔了5、600萬元，在鄭麗文上任後、又升格為一級單位，恐怕也讓黨務開銷、更加吃緊。
 
-今年最後「天赦日」 松山奉天宮湧入信眾求轉運
+眼看雜音四起、立委徐巧芯打圓場，立委(國)徐巧芯說：「我們也對於鄭麗文主席，那表達就對她的辛勞，表達感謝之意，因為呢，在現在這個時代裡面，那要操持一個政黨，可以說是相當不容易的。」雖有自家人送暖，不過「當家才知柴米貴」，財務難題怎麼解、成為當務之急。
 
-神？！ 高雄岳武宮千斤廟門倒塌 志工被壓「毫髮無傷」
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/3fC3-hY7wHw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-日本11月出口年增11.5% 創2月以來最低增幅
-
-台積電員工免教召？ 國防部：國防工業優先緩召
-
-北市營養午餐又出包！ 中正高中學生吃橘子驚見蟲
-
-控「留任獎金」是騙局！ 護理師出面揭違約金爭議
-
-傳輝達提供甲骨文157億美元設備融資 深化AI投資布局
-
-沈伯洋直播45分鐘16萬人觀看 再登全球第2名
-
-東京20日有望迎初雪 白天若下雨氣溫恐降至2度
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/itN-1uiT2Go/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/jrlzw0PZ2UY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/-WZvX6C34Po/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/beLfjY_dXZ4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202611/202611263105721.jpg"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/SnS8p-ybhGw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202611/202611263105700.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fimages%2F66%2Fb0%2Fa4%2F4d%2F66b0a44d8d28aeac7260b8d17ede8c0d.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611113099948.jpg"></div>
 
-行憲紀念日連假「國5尖峰時段」曝光 恐一路塞到深夜！1招最高省60分鐘
+標籤：鄭麗文、趙少康、房產
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fac%2F44%2Fd3%2F03%2Fac44d30307a9c26b292c3afbddb1709b.webp&q=75"></div>
 
-武嶺及合歡山停車場 元旦起單日收費上限調至900元
+---
+### 罕病老闆積極復健　允諾帶妻環遊世界夢被撞碎 - 社會
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612163112550.jpg&q=75"></div>
+*2026-12-16 18:20｜華視新聞網*
 
-「台中最強跨年夜」水湳中央公園登場 煙火秀180秒
+罕病老闆積極復健 允諾帶妻環遊世界夢被撞碎
 
-標籤：宗教、台日、神尊
+持續追蹤這起車禍案，被撞到重傷昏迷的63歲杜先生，自己白手起家開公司，跟太太有2個女兒一家人感情好，空閒時喜歡騎重機出遊，熱愛生活，雖然幾年前因罕見疾病行動不便，但仍積極復健，希望有一天能站起來，並且打算退休後跟太太一起環遊世界，如今卻被酒駕僑生，撞碎退休夢。
+
+63歲的杜先生努力復健，希望有一天能重新站起來，在女兒眼中他熱愛生活個性樂觀，即便因罕見疾病行動不便，依舊沒有放棄，好不容易復健有了成效，沒想到遇上酒駕肇事，被撞到重傷昏迷，小女兒杜小姐說：「我很佩服他都非常積極的治療自己去找醫師，這兩個月已經有好轉都快要站起來。」
+
+杜先生白手起家創業，空閒時間會載著老婆騎重機出遊，甚至也挑戰重機環島，一家四口感情緊密，每年生日都會固定聚餐，拍全家福照留紀念，但這次酒駕肇事的僑生，借來的機車已經被吊銷牌照，沒有強制險家屬也很難拿到理賠。
+
+小女兒杜小姐說：「應該是一毛都拿不到沒有強制險，只能申請補助，希望司法可以重視酒駕。」杜先生工作打拚大半輩子，最近才將公司交棒給大女兒，專心復健，原本打算退休後，要跟妻子一起環遊世界，如今被酒駕僑生這一撞，一家人的甜蜜生活全變了調。
+
+※飲酒過量，有害（礙）健康；酒後不開車，安全有保障。 《華視新聞網》提醒您，飲酒過量，有害（礙）健康，未滿十八歲禁止飲酒。
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/3fC3-hY7wHw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/itN-1uiT2Go/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/jrlzw0PZ2UY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/-WZvX6C34Po/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610283094654.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612163112658.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612163112657.jpg"></div>
+
+標籤：復健、車禍、昏迷、重傷
 
 
 ---
@@ -888,13 +980,13 @@ G20「川習4會登場」 川普稱與習近平談「AI護欄」
 
 未來，國票證券將持續結合企業與各分公司的在地資源，深化對不同族群的關懷與支持，讓「全台愛心列車」不只傳遞年末的溫暖，更逐步累積企業與地區之間互助的關係，實踐國票證券與在地共好的永續價值！
 
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/3fC3-hY7wHw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/itN-1uiT2Go/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/jrlzw0PZ2UY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/-WZvX6C34Po/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/beLfjY_dXZ4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/SnS8p-ybhGw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/f2/f1/fa/30/f2f1fa3052b73872565b0b42ee26e293.webp"></div>
 
@@ -903,6 +995,38 @@ G20「川習4會登場」 川普稱與習近平談「AI護欄」
 <div align="center"><img src="https://www.cts.com.tw/data/images/75/17/9f/65/75179f65c600100b44b74e2e9f1a7216.webp"></div>
 
 標籤：公益、國票證券
+
+
+---
+### 年度體育盛會！　「蝶王」王冠閎成新科國光獎金王 - 運動
+
+*2026-12-16 17:25｜華視新聞網*
+
+年度體育盛會！ 「蝶王」王冠閎成新科國光獎金王
+
+115年國光體育獎章頒獎典禮，頂尖的國手運動員們，都盛裝出席。而最受關注的是「台灣蝶王」王冠閎，他靠著亞運金牌，以及亞錦賽的好成績，一共收獲660萬元，成為今年度的獎金王。而14歲的滑板國手林逸凡，也因為亞運銀牌拿到獎金，而她不只可愛還很孝順，已經買項鍊當作禮物送給媽媽。
+
+來到星光熠熠的典禮現場，頂尖的國手運動員齊聚一堂。115年國光體育獎章的頒獎，最受矚目的是台灣蝶王。游泳國手王冠閎說：「我覺得今年整個不管是心態上，然後年紀上，其實相對也是成熟許多，然後也是想透過自己這樣的成績，成為大家的榜樣，讓學弟妹們覺得在游泳這條道路上，其實不是不可能。」
+
+王冠閎在愛知名古屋亞運，勇奪200公尺蝶式金牌，是台灣第一面游泳亞運金牌。連同亞錦賽的好成績，讓他以660萬元，成為今年的獎金王。對沒有職業賽收入的游泳選手來說，有著不同意義。
+
+游泳國手王冠閎說：「其實游泳，在台灣也好，在國際上也好，一直都沒有職業賽，所以其實說獎金王，也不是真的是獎金王，因為4年就1次，我想我們重的是榮耀，然後獎金其實是附帶的。」
+
+跳高好手傅兆玄，摘下男子田徑睽違60年的亞運金牌，也很不簡單，他拿到450萬元獎金。田徑國手傅兆玄說：「能站上這個頒獎台非常地興奮，這也是我第一次坐比較前面，算是海景第一排了，最近有點想要買房的衝動，有點想要開始置產，對，這是一方面的想法。」
+
+跟大哥哥們不同，14歲的亞運滑板銀牌林逸凡，沒有想太多，拿到獎金，先回饋最愛的家人。滑板國手林逸凡說：「幫媽媽買禮物，還有去日本玩，然後剩下的存起來，(買)項鍊，她(媽媽)之前就說她要買，然後她都不買，所以我有錢了，我就買給她。」運動部長李洋上任第二年，送出3億6360萬的國光獎金。田徑、游泳、體操三大基礎項目，都進帳亞運獎牌，獎金還有1.5倍加成，成為選手額外動力。
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/3fC3-hY7wHw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/itN-1uiT2Go/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/jrlzw0PZ2UY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/-WZvX6C34Po/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612163112585.jpg"></div>
+
+標籤：國光獎金、蝶王、王冠閎
 
 
 ---
@@ -926,19 +1050,19 @@ G20「川習4會登場」 川普稱與習近平談「AI護欄」
 
 學生說：「有些材料的話可以和家人一起學，比較傳統希望它能傳承下去。」憑著這股堅持與巧思，將傳統春仔花加入創新，更透過校園傳承，讓這門指尖上的老工藝，繼續綻放新生命。
 
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/3fC3-hY7wHw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/itN-1uiT2Go/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/jrlzw0PZ2UY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/-WZvX6C34Po/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/beLfjY_dXZ4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112284.jpg"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/SnS8p-ybhGw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112283.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112284.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112283.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612153112274.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612153112274.jpg"></div>
 
 標籤：彰化、傳承、手藝、傳統工藝、花
 
@@ -966,17 +1090,17 @@ G20「川習4會登場」 川普稱與習近平談「AI護欄」
 
 從萬人空巷的曼哈頓街道，就能看出Jalen Brunson，人氣有多高。他率領尼克隊，奪下1973年以來的首座冠軍，拿到18票、擠下9票的梅西，成為第6位拿到這個獎項的NBA球員。
 
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/3fC3-hY7wHw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/itN-1uiT2Go/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/jrlzw0PZ2UY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/-WZvX6C34Po/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/beLfjY_dXZ4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611293106555.jpg"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/SnS8p-ybhGw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611293106555.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112481.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612163112481.jpg"></div>
 
 標籤：美國、職業、足球、大聯盟、梅西
 
@@ -986,33 +1110,33 @@ G20「川習4會登場」 川普稱與習近平談「AI護欄」
 
 *2026-09-04 16:57｜華視新聞網*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fb3%2F74%2F04%2F9c%2Fb374049c4ee736dd81b9972ea131efa3.webp&q=75" alt="放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法"></div><p align="center"><em>放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/b3/74/04/9c/b374049c4ee736dd81b9972ea131efa3.webp" alt="放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法"></div><p align="center"><em>放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法</em></p>
 
 電源雙雄台達電和光寶科，近期股價表現兩樣情！台達電漲幅壓抑，光寶科卻逆勢大漲，半年來漲幅將近一倍，讓不少台達電投資人感到無奈。資深分析師蔡明翰分析，不同屬性的投資人，就會做出不一樣的選擇，以目前盤勢來看，光寶科適合短線操作，長線還是選擇台達電。
 
 蔡明翰比對台達電和光寶科優勢並指出，台達電是AI電力基礎建設龍頭，台達電護城河較深且廣，盈餘能見度高；光寶科集中於特定強勢產品，盈餘快速改善但波動較大。他進一步解釋，光寶科因為現在基期低，所以相對比較有成長空間，但波動也會因此變大。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F56%2Fc9%2Fa7%2Ff7%2F56c9a7f7eb6f129b5b88145d3ae7c7ec.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/56/c9/a7/f7/56c9a7f7eb6f129b5b88145d3ae7c7ec.webp"></div>
 
 從未來預估獲利成長幅度來看，資料顯示，台達電去年EPS成長幅度是70%，2026年再成長77%，甚至到2027年還有58.5%的成長幅度；光寶科2025年EPS成長幅度是27%，2026年成長52%，2027年成長13.5%。以目前的預估來看，長線來看，台達電是較有成長潛力，光寶科則是反映今年營收的成長。
 
 蔡明翰建議，剛進買進台達電的投資人，若是閒錢這筆資金最好抱到年底，相對來說風險會比較低，如果只是1-2週的時間，短線較難獲利。總結而言，短線可考慮光寶科，長線則建議選擇市占率高且技術層次較佳的台達電。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F9c%2Fdd%2Fbd%2Fbd%2F9cddbdbd22b3b6add211a92a895eb033.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/9c/dd/bd/bd/9cddbdbd22b3b6add211a92a895eb033.webp"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/3fC3-hY7wHw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/itN-1uiT2Go/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/jrlzw0PZ2UY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/-WZvX6C34Po/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/beLfjY_dXZ4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/08/43/d8/d7/0843d8d77eac5b29a7a20afbc211919d.webp"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/SnS8p-ybhGw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/4a/bc/7d/19/4abc7d19a49365468cb4b9555476a3d6.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F08%2F43%2Fd8%2Fd7%2F0843d8d77eac5b29a7a20afbc211919d.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F4a%2Fbc%2F7d%2F19%2F4abc7d19a49365468cb4b9555476a3d6.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112326.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112326.jpg"></div>
 
 標籤：台達電、盧燕俐、鈔錢部署
 
@@ -1060,19 +1184,19 @@ G20「川習4會登場」 川普稱與習近平談「AI護欄」
 
 從曾經的影子歌后，到如今唱出屬於自己的名字，歲月更迭歌聲依舊，林淑容始終懷抱對音樂的熱愛，唱著屬於自己的故事。
 
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/3fC3-hY7wHw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/itN-1uiT2Go/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/jrlzw0PZ2UY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/-WZvX6C34Po/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/beLfjY_dXZ4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612163112389.jpg"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/SnS8p-ybhGw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/66/3b/57/2a/663b572a4738849d1f2faa9598d559b2.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112389.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F66%2F3b%2F57%2F2a%2F663b572a4738849d1f2faa9598d559b2.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F47%2F46%2Fab%2F57%2F4746ab57ce0b774379457c8fcfc65ddf.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/47/46/ab/57/4746ab57ce0b774379457c8fcfc65ddf.webp"></div>
 
 標籤：藝人、歌曲、歌手、華視新聞雜誌、演唱會、歌后、經典
 
@@ -1092,19 +1216,19 @@ G20「川習4會登場」 川普稱與習近平談「AI護欄」
 
 主辦單位設置了18個永續展區，要寓教於樂，傳達環境永續、愛護自然生態的理念，現場還有親子設施可以讓家長和小朋友一起同樂，希望能讓大小朋友，在探索萬物同時，一起為環境永續盡一份心力。
 
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/3fC3-hY7wHw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/itN-1uiT2Go/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/jrlzw0PZ2UY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/-WZvX6C34Po/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/beLfjY_dXZ4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202602/20260228-1266964.jpg"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/SnS8p-ybhGw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112326.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202602%2F20260228-1266964.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112326.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112325.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112325.jpg"></div>
 
 標籤：宜蘭、環境、博覽會、永續
 
@@ -1146,23 +1270,23 @@ G20「川習4會登場」 川普稱與習近平談「AI護欄」
 
 傳魏平政空降參選 謝衣鳯等3人籲中央擇1人徵召
 
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/3fC3-hY7wHw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/itN-1uiT2Go/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/jrlzw0PZ2UY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/-WZvX6C34Po/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/beLfjY_dXZ4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/SnS8p-ybhGw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202607%2F202607083053289.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202607/202607083053289.jpg"></div>
 
 藍白推經部主責「無人機」遭綠批 藍委：國防部仍監督機密
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fac%2Fec%2F8c%2Faf%2Facec8caf5fcbfb87fb794643f8d80fae.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/ac/ec/8c/af/acec8caf5fcbfb87fb794643f8d80fae.webp"></div>
 
 痛批翁曉玲「一稿13用」亂砍13部會預算 吳思瑤：無差別預算恐攻
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202606%2F202606163044611.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202606/202606163044611.jpg"></div>
 
 會期中！ 立委現身印尼台商晚宴 政院籲速審預算
 
@@ -1184,18 +1308,18 @@ G20「川習4會登場」 川普稱與習近平談「AI護欄」
 
 只是tripleS有兩名成員，疑似因為護照問題，無法如期抵達，臨時取消今日的登台，粉絲說：「主辦單位跟相關售票單位應該要有一些補償的措施，不然對歌迷來說，真的是還滿傷心的，如果可以退的話，可能會退啦。」，粉絲難免失望，還有人喊退票，不過大部分的還是期待，她們第二場的精彩表演。
 
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/3fC3-hY7wHw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/itN-1uiT2Go/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/jrlzw0PZ2UY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/-WZvX6C34Po/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/beLfjY_dXZ4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/78/1f/58/5c/781f585ce3351b3e886ae8e4ac097362.webp"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/SnS8p-ybhGw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612163112482.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F78%2F1f%2F58%2F5c%2F781f585ce3351b3e886ae8e4ac097362.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112482.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112481.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612163112481.jpg"></div>
 
 標籤：高雄、音樂、亞洲明星盛典AAA

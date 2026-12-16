@@ -1752,7 +1752,7 @@ Firi Rahman：我現在還住在奴隸島。這個專案已經停了一陣子，
 
 你知道在美國廣受歡迎的墨西哥經典小吃「醃豬肉塔可餅」，其實和中東頗有淵源嗎？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoicesonline.org%2Fwp-content%2Fuploads%2F2015%2F05%2F5682149811_68db0db2dc_o.jpg&q=75" alt="Tacos al pastor from Carmela's Mexican Restaurant in Beaumont, Texas. Credit: Randy Edwards/CC BY-NC-ND 2.0"></div><p align="center"><em>Tacos al pastor from Carmela&#x27;s Mexican Restaurant in Beaumont, Texas. Credit: Randy Edwards/CC BY-NC-ND 2.0</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoicesonline.org%2Fwp-content%2Fuploads%2F2015%2F05%2F5682149811_68db0db2dc_o.jpg&q=75" alt="Tacos al pastor from Carmela's Mexican Restaurant in Beaumont, Texas. Credit: Randy Edwards/CC BY-NC-ND 2.0"></div><p align="center"><em>Tacos al pastor from Carmela's Mexican Restaurant in Beaumont, Texas. Credit: Randy Edwards/CC BY-NC-ND 2.0</em></p>
 
 德州 Carmela 墨西哥餐廳的醃豬肉塔可餅（圖片來自：Randy Edwards／CC BY-NC-ND 2.0）
 
@@ -1766,7 +1766,7 @@ Firi Rahman：我現在還住在奴隸島。這個專案已經停了一陣子，
 
 「沙威瑪是個非常、非常有趣的東西。」在這個名喚 Al Waary 的路邊小攤上，巴勒斯坦的人類學家 Ali Qleibo 這樣告訴我們。而說到「沙威瑪」這個詞呢，它原本是來自於土耳其語的 çevirme ，意思就是「轉動」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoicesonline.org%2Fwp-content%2Fuploads%2F2015%2F05%2F11.jpg&q=75" alt="Ali Qleibo, a Palestinian anthropologist, in front of Al Waary shawarma stand in Jerusalem. Credit: Daniel Estrin. Published with PRI's permission"></div><p align="center"><em>Ali Qleibo, a Palestinian anthropologist, in front of Al Waary shawarma stand in Jerusalem. Credit: Daniel Estrin. Published with PRI&#x27;s permission</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoicesonline.org%2Fwp-content%2Fuploads%2F2015%2F05%2F11.jpg&q=75" alt="Ali Qleibo, a Palestinian anthropologist, in front of Al Waary shawarma stand in Jerusalem. Credit: Daniel Estrin. Published with PRI's permission"></div><p align="center"><em>Ali Qleibo, a Palestinian anthropologist, in front of Al Waary shawarma stand in Jerusalem. Credit: Daniel Estrin. Published with PRI's permission</em></p>
 
 巴勒斯坦人類學家 Ali Qleibo（攝於耶路撒冷的 Al Waary 沙威瑪小攤）（照片來自：Daniel Estrin／經 PRI 授權使用）
 
@@ -1780,7 +1780,7 @@ Firi Rahman：我現在還住在奴隸島。這個專案已經停了一陣子，
 
 人口外移之所以會發生，不外乎是出於幾個原因：工作機會、躲避徵召以及 宗派 暴力；而中東移民來到〔墨西哥〕，也帶來了他們的食物。《 塔可星球 》一書的作者──歷史學家 Jeffrey Pilcher──告訴我們：「早在三〇年代，就已經有供應沙威瑪的餐廳了。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoicesonline.org%2Fwp-content%2Fuploads%2F2015%2F05%2FCROPshawarma.jpg&q=75" alt="A shawarma sandwich in Jerusalem. Swap in pork for lamb, and a tortilla for a pita, and you've got the Mexican classic, Taco al Pastor. Credit: Daniel Estrin. Published with PRI's permission"></div><p align="center"><em>A shawarma sandwich in Jerusalem. Swap in pork for lamb, and a tortilla for a pita, and you&#x27;ve got the Mexican classic, Taco al Pastor. Credit: Daniel Estrin. Published with PRI&#x27;s permission</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoicesonline.org%2Fwp-content%2Fuploads%2F2015%2F05%2FCROPshawarma.jpg&q=75" alt="A shawarma sandwich in Jerusalem. Swap in pork for lamb, and a tortilla for a pita, and you've got the Mexican classic, Taco al Pastor. Credit: Daniel Estrin. Published with PRI's permission"></div><p align="center"><em>A shawarma sandwich in Jerusalem. Swap in pork for lamb, and a tortilla for a pita, and you've got the Mexican classic, Taco al Pastor. Credit: Daniel Estrin. Published with PRI's permission</em></p>
 
 這是耶路撒冷的沙威瑪三明治──只消將羊肉換成豬肉、將皮塔餅換成玉米餅，就成了墨西哥經典美食──醃豬肉塔可餅（圖片來自：Daniel Estrin／經 PRI 授權使用）
 
@@ -2444,8 +2444,6 @@ Melody Chan 和我都住在這邊很多年了；我們兩個從 2016 年起，�
 
 這是我們 2017 年放在 YouTube 上的導覽預告片：
 
-https://youtu.be/UCYpjDC7jGQ
-
 以九龍半島的市區來說，人口密度約為 每平方公里 44,000 人 ；而油麻地的居民，則約在 20,000 人之譜。在這裡，許多公寓會被隔成更小的單位；裡頭的人們呢，雖然住得如此之近，但彼此之間實則相當疏離。
 
 在我們的導覽中，許多命案都和長者有關。比方說，有位輕生的老者，便是脖上繫著繩子，從四樓的窗戶一躍而下；他的屍體，就這麼整晚懸在牆邊，直到第二天早上、對街住戶打開窗子，才終於被人給發現。
@@ -2501,8 +2499,6 @@ This guided tours remind us that we must be patient and should not become indiff
 在人類的歷史之中，原住民族在殖民政權底下奮力求存的例子，實在是屢見不鮮。台灣原住民中的 賽德克族 也曾有過這麼一段歷史──必須在 1895 到 1945 年間的 日據時期 ，為了自身的權益挺身而出。
 
 時至今日，賽德克族的人口僅有 8994 人，而 他們的語言 已被認定為「 極度瀕危 」。
-
-https://youtu.be/KbmxnsV2wa4
 
 「賽德克」是這個原住民族的 名字 ，也是他們所使用的 語言 。賽德克語屬於南島語系，有 三個主要的分支 ，分別是：德路固語方言（Truku）、都達方言（Toda）與德固達雅方言（Tgdaya）；其中的德路固語方言也〔被稱為「太魯閣語」〕是 太魯閣族 所使用的語言。
 
@@ -2561,10 +2557,6 @@ Betcha didn't know Taiwan has many indigenous tribes. Here is one, the Seediq �
 女生不只應該穿粉紅色，還該玩玩具吸塵器、學會和毛茸茸又軟綿綿的動物做朋友；而男生，就應該穿藍色、不怕冒險。
 
 多數人都沒想過，這樣硬生生地把人分成兩類會有什麼問題，於是乎便在日常的生活之中，一再重複著這樣的分類。當女孩子拿到玩具吸塵器、男孩子拿到 NASA（美國航太總署）運動衫 ，背後的訊息便不言可喻：女生應該要會持家；而男生應該志在太空。
-
-https://www.instagram.com/p/BVFd2F7jGuy/
-
-https://www.instagram.com/p/BVfZKljBKBc/
 
 這不只是分工之差，也是地位之別──在大家心目中，要成為太空人，無疑要比當個在家吸地板的人困難許多。
 
@@ -2696,7 +2688,7 @@ Yamado 聚落的 Baniwa 族人 Alcir Ricardo 告訴我們，這些都經由內�
 
 孟加拉的茶工們發動罷工，要求把每日最低工資調漲到 300 塔卡（3.16 美元）；而最終為自己爭取到每日 170 塔卡（1.80 美元）的微幅調漲。但這樣對他們來說，足夠了嗎？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F09%2FTufan-tea-workers.jpg&q=75" alt="Tea is the most popular drink in Bangladesh. Depicting the plights of the low wages of the tea-estate workers, young artist Tufan Chakma has raised the question of whether people are drinking workers' blood. Image from Facebook. Used with permission."></div><p align="center"><em>Tea is the most popular drink in Bangladesh. Depicting the plights of the low wages of the tea-estate workers, young artist Tufan Chakma has raised the question of whether people are drinking workers&#x27; blood. Image from Facebook. Used with permission.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F09%2FTufan-tea-workers.jpg&q=75" alt="Tea is the most popular drink in Bangladesh. Depicting the plights of the low wages of the tea-estate workers, young artist Tufan Chakma has raised the question of whether people are drinking workers' blood. Image from Facebook. Used with permission."></div><p align="center"><em>Tea is the most popular drink in Bangladesh. Depicting the plights of the low wages of the tea-estate workers, young artist Tufan Chakma has raised the question of whether people are drinking workers' blood. Image from Facebook. Used with permission.</em></p>
 
 茶是孟加拉最受歡迎的飲品。年輕藝術家 Tufan Chakma 想透過這幅畫作讓大家看見低薪茶工的困境，也問問自己：你在啜飲的是茶、還是茶工的血汗？（圖片 取自臉書 ，經許可使用）
 
@@ -3184,7 +3176,7 @@ And once we clear the last vestiges of the former regime from the seats of power
 
 而在將前任政府的最後一絲痕跡也從權位之上抹去之後，我們還有很多工作要做。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F07%2FAmaliniPhoto2-1.jpg&q=75" alt="A scene of a living, breathing 'monument' of people. Colombo July 9, 2022. Image by Amalini via Twitter. Used with permission."></div><p align="center"><em>A scene of a living, breathing &#x27;monument&#x27; of people. Colombo July 9, 2022. Image by Amalini via Twitter. Used with permission.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F07%2FAmaliniPhoto2-1.jpg&q=75" alt="A scene of a living, breathing 'monument' of people. Colombo July 9, 2022. Image by Amalini via Twitter. Used with permission."></div><p align="center"><em>A scene of a living, breathing 'monument' of people. Colombo July 9, 2022. Image by Amalini via Twitter. Used with permission.</em></p>
 
 抗爭群眾以肉身搭成一座「紀念碑」（照片係由 Amalini 於 2022 年 7 月 9 日攝於可倫坡，並分享於推特；經許可使用）
 
@@ -4496,7 +4488,7 @@ They weren’t satisfied, now they are forcing workers to work(either you come t
 
 公眾對中國飲食習慣和挪用當地傳統文化的關注，反映更深層的中埃關係和碰撞。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2021%2F09%2FDonkey-Power-Ethiopia.jpg&q=75" alt="&quot;Donkey Power, Ethiopia&quot; by Rod Waddington is licensed under CC BY-SA 2.0"></div><p align="center"><em>&quot;Donkey Power, Ethiopia&quot; by Rod Waddington is licensed under CC BY-SA 2.0</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2021%2F09%2FDonkey-Power-Ethiopia.jpg&q=75" alt='"Donkey Power, Ethiopia" by Rod Waddington is licensed under CC BY-SA 2.0'></div><p align="center"><em>"Donkey Power, Ethiopia" by Rod Waddington is licensed under CC BY-SA 2.0</em></p>
 
 在埃塞俄比亞，驢子只用於運輸，與狗和貓等家畜相似，不用於食用。圖片來源：Rod Waddington，經 CC BY-SA 2.0 授權。
 
@@ -6014,21 +6006,15 @@ A post shared by FEB Echeverría (@febecheverria)
 
 \#Ruidazo 反對所有女性遭謀殺和因仇視女性所引發的暴力
 
-https://www.instagram.com/p/B-X1vSQAD8f/
-
 和我的女兒在一起 #Ruidazo #防疫隔離( #curentena ) #我待在家中(#YoMeQuedoEnCasa) #性別暴力(#ViolenciaDeGénero) 是一種 #流行病( #Pandemia )。 #你們的男性沙文主義正在奪人性命(#TuMachismoMata)
 
 面對尋求幫忙的呼聲以令人恐慌的速度激增，以及受害者因加害者就在身邊而無法報案的困難，阿根廷國家、女性及多元化事務部提供透過Whats App和電子郵件建立通報的 另類管道 。 紅色口罩 (barbijo rojo) 則變成一種密語，讓女性在全國藥局都能透過此密語傳遞自身需要幫助的訊息。
 
 女性主義者 疾呼 更多的支持，並要求政府針對性別暴力採取行動。同時，其他聯盟 也讓飯店成為 處於極端案件女性的避難所，但這類空房並 不充足 。
 
-https://twitter.com/ArganarazNoel/status/1244745395105927174
-
 暫時關閉且空無一人的飯店應該變成女性的避難所, 孩童和非二元性別群體【2】正被強迫與施暴者一起隔離。 #左派呼求( LaIzquierdaReclama) 、 #一個都不能少(#NiUnaMenos) 、 #Ruidazo
 
 社群媒體上充滿了支持的訊息，直稱厭惡女性所引發的暴行和謀殺是一種流行病。
-
-https://twitter.com/ferdecarolis1/status/1244741334331805698
 
 多數的女性謀殺案就發生在我們家中。數以千計的女性和孩童和毆打他們、以及以各種各樣方式虐待他們的人住在同一個屋簷下。你們並不寂寞！！ #Ruidazo、 #一個都不能少(#NiUnaMenos)
 
@@ -6036,19 +6022,11 @@ A post shared by Maca Torres – ilustración (@macattorres)
 
 在居家隔離十多天的日子裡，就發生了十二起女性遭謀殺案。今天（指上月三十日）晚上六點，讓#ruidazo 從我們家中的窗口前、陽台上和社群媒體發出怒吼之聲。如果你是名女性且深陷暴力的處境，請打0-800-888-9898 這支二十四小時的免付費電話。讓我們攜手向前，讓所有人安全的進行居家隔離。 #防疫隔離也要捍衛女權(#CuarentenaConDerechos) 、 #一個都不能少(#NiUnaMenos) 、 #女性主義者注意(#AlertaFeminista) 、 #暴力事件進入緊急狀態(#EmergenciaEnViolencia)
 
-https://twitter.com/Paulaguala1/status/1244686608210722817
-
 今天讓我們從窗口、門廊和陽台上嘶吼出我們的憤怒。 #一個都不能少(#NiUnaMenos) #Ruidazo
-
-https://twitter.com/floor_lagos/status/1244736028252004352
 
 你對我們有所虧欠。 #在沒有性暴力的陰影下進行防疫隔離( #CuarentenaSinViolenciaDeGénero ) 、 #Ruidazo 、 #一個都不能少(#NiUnaMenos)
 
-https://twitter.com/tatyanaale/status/1244684034195836937
-
 在進行居家隔離過去的十幾天裡，有十一名女性遭到殺害. 參加今天晚上六點的 #Ruidazo , 讓我們的聲音被聽見，在你們家中的陽台、窗戶或是露臺，懸掛反對仇視女性所引發之暴力行為的海報。 #一個都不能少(#NiUnaMenos) 、 #紅色口罩 (#BarbijoRojo)、 #待在家中( #QuedateEnTuCasa )
-
-https://twitter.com/FundHuesped/status/1244732085098733568
 
 我們雖在隔離，但我們並不非孤單無助。我們以加入 #RUIDAZO 的行動，訴求 #一個都不能少(#NiUnaMenos)、 #建立居家隔離的安全聯絡網路( #AislamientoEnRed ) 、 #緊密的團結在一起( #EstamosCerca )。
 

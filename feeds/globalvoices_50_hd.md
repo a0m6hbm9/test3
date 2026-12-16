@@ -1752,7 +1752,7 @@ Firi Rahman：我現在還住在奴隸島。這個專案已經停了一陣子，
 
 你知道在美國廣受歡迎的墨西哥經典小吃「醃豬肉塔可餅」，其實和中東頗有淵源嗎？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoicesonline.org%2Fwp-content%2Fuploads%2F2015%2F05%2F5682149811_68db0db2dc_o.jpg&q=75" alt="Tacos al pastor from Carmela's Mexican Restaurant in Beaumont, Texas. Credit: Randy Edwards/CC BY-NC-ND 2.0"></div><p align="center"><em>Tacos al pastor from Carmela&#x27;s Mexican Restaurant in Beaumont, Texas. Credit: Randy Edwards/CC BY-NC-ND 2.0</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoicesonline.org%2Fwp-content%2Fuploads%2F2015%2F05%2F5682149811_68db0db2dc_o.jpg&q=75" alt="Tacos al pastor from Carmela's Mexican Restaurant in Beaumont, Texas. Credit: Randy Edwards/CC BY-NC-ND 2.0"></div><p align="center"><em>Tacos al pastor from Carmela's Mexican Restaurant in Beaumont, Texas. Credit: Randy Edwards/CC BY-NC-ND 2.0</em></p>
 
 德州 Carmela 墨西哥餐廳的醃豬肉塔可餅（圖片來自：Randy Edwards／CC BY-NC-ND 2.0）
 
@@ -1766,7 +1766,7 @@ Firi Rahman：我現在還住在奴隸島。這個專案已經停了一陣子，
 
 「沙威瑪是個非常、非常有趣的東西。」在這個名喚 Al Waary 的路邊小攤上，巴勒斯坦的人類學家 Ali Qleibo 這樣告訴我們。而說到「沙威瑪」這個詞呢，它原本是來自於土耳其語的 çevirme ，意思就是「轉動」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoicesonline.org%2Fwp-content%2Fuploads%2F2015%2F05%2F11.jpg&q=75" alt="Ali Qleibo, a Palestinian anthropologist, in front of Al Waary shawarma stand in Jerusalem. Credit: Daniel Estrin. Published with PRI's permission"></div><p align="center"><em>Ali Qleibo, a Palestinian anthropologist, in front of Al Waary shawarma stand in Jerusalem. Credit: Daniel Estrin. Published with PRI&#x27;s permission</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoicesonline.org%2Fwp-content%2Fuploads%2F2015%2F05%2F11.jpg&q=75" alt="Ali Qleibo, a Palestinian anthropologist, in front of Al Waary shawarma stand in Jerusalem. Credit: Daniel Estrin. Published with PRI's permission"></div><p align="center"><em>Ali Qleibo, a Palestinian anthropologist, in front of Al Waary shawarma stand in Jerusalem. Credit: Daniel Estrin. Published with PRI's permission</em></p>
 
 巴勒斯坦人類學家 Ali Qleibo（攝於耶路撒冷的 Al Waary 沙威瑪小攤）（照片來自：Daniel Estrin／經 PRI 授權使用）
 
@@ -1780,7 +1780,7 @@ Firi Rahman：我現在還住在奴隸島。這個專案已經停了一陣子，
 
 人口外移之所以會發生，不外乎是出於幾個原因：工作機會、躲避徵召以及 宗派 暴力；而中東移民來到〔墨西哥〕，也帶來了他們的食物。《 塔可星球 》一書的作者──歷史學家 Jeffrey Pilcher──告訴我們：「早在三〇年代，就已經有供應沙威瑪的餐廳了。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoicesonline.org%2Fwp-content%2Fuploads%2F2015%2F05%2FCROPshawarma.jpg&q=75" alt="A shawarma sandwich in Jerusalem. Swap in pork for lamb, and a tortilla for a pita, and you've got the Mexican classic, Taco al Pastor. Credit: Daniel Estrin. Published with PRI's permission"></div><p align="center"><em>A shawarma sandwich in Jerusalem. Swap in pork for lamb, and a tortilla for a pita, and you&#x27;ve got the Mexican classic, Taco al Pastor. Credit: Daniel Estrin. Published with PRI&#x27;s permission</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoicesonline.org%2Fwp-content%2Fuploads%2F2015%2F05%2FCROPshawarma.jpg&q=75" alt="A shawarma sandwich in Jerusalem. Swap in pork for lamb, and a tortilla for a pita, and you've got the Mexican classic, Taco al Pastor. Credit: Daniel Estrin. Published with PRI's permission"></div><p align="center"><em>A shawarma sandwich in Jerusalem. Swap in pork for lamb, and a tortilla for a pita, and you've got the Mexican classic, Taco al Pastor. Credit: Daniel Estrin. Published with PRI's permission</em></p>
 
 這是耶路撒冷的沙威瑪三明治──只消將羊肉換成豬肉、將皮塔餅換成玉米餅，就成了墨西哥經典美食──醃豬肉塔可餅（圖片來自：Daniel Estrin／經 PRI 授權使用）
 
@@ -2444,8 +2444,6 @@ Melody Chan 和我都住在這邊很多年了；我們兩個從 2016 年起，�
 
 這是我們 2017 年放在 YouTube 上的導覽預告片：
 
-https://youtu.be/UCYpjDC7jGQ
-
 以九龍半島的市區來說，人口密度約為 每平方公里 44,000 人 ；而油麻地的居民，則約在 20,000 人之譜。在這裡，許多公寓會被隔成更小的單位；裡頭的人們呢，雖然住得如此之近，但彼此之間實則相當疏離。
 
 在我們的導覽中，許多命案都和長者有關。比方說，有位輕生的老者，便是脖上繫著繩子，從四樓的窗戶一躍而下；他的屍體，就這麼整晚懸在牆邊，直到第二天早上、對街住戶打開窗子，才終於被人給發現。
@@ -2501,8 +2499,6 @@ This guided tours remind us that we must be patient and should not become indiff
 在人類的歷史之中，原住民族在殖民政權底下奮力求存的例子，實在是屢見不鮮。台灣原住民中的 賽德克族 也曾有過這麼一段歷史──必須在 1895 到 1945 年間的 日據時期 ，為了自身的權益挺身而出。
 
 時至今日，賽德克族的人口僅有 8994 人，而 他們的語言 已被認定為「 極度瀕危 」。
-
-https://youtu.be/KbmxnsV2wa4
 
 「賽德克」是這個原住民族的 名字 ，也是他們所使用的 語言 。賽德克語屬於南島語系，有 三個主要的分支 ，分別是：德路固語方言（Truku）、都達方言（Toda）與德固達雅方言（Tgdaya）；其中的德路固語方言也〔被稱為「太魯閣語」〕是 太魯閣族 所使用的語言。
 
@@ -2561,10 +2557,6 @@ Betcha didn't know Taiwan has many indigenous tribes. Here is one, the Seediq �
 女生不只應該穿粉紅色，還該玩玩具吸塵器、學會和毛茸茸又軟綿綿的動物做朋友；而男生，就應該穿藍色、不怕冒險。
 
 多數人都沒想過，這樣硬生生地把人分成兩類會有什麼問題，於是乎便在日常的生活之中，一再重複著這樣的分類。當女孩子拿到玩具吸塵器、男孩子拿到 NASA（美國航太總署）運動衫 ，背後的訊息便不言可喻：女生應該要會持家；而男生應該志在太空。
-
-https://www.instagram.com/p/BVFd2F7jGuy/
-
-https://www.instagram.com/p/BVfZKljBKBc/
 
 這不只是分工之差，也是地位之別──在大家心目中，要成為太空人，無疑要比當個在家吸地板的人困難許多。
 
@@ -2696,7 +2688,7 @@ Yamado 聚落的 Baniwa 族人 Alcir Ricardo 告訴我們，這些都經由內�
 
 孟加拉的茶工們發動罷工，要求把每日最低工資調漲到 300 塔卡（3.16 美元）；而最終為自己爭取到每日 170 塔卡（1.80 美元）的微幅調漲。但這樣對他們來說，足夠了嗎？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F09%2FTufan-tea-workers.jpg&q=75" alt="Tea is the most popular drink in Bangladesh. Depicting the plights of the low wages of the tea-estate workers, young artist Tufan Chakma has raised the question of whether people are drinking workers' blood. Image from Facebook. Used with permission."></div><p align="center"><em>Tea is the most popular drink in Bangladesh. Depicting the plights of the low wages of the tea-estate workers, young artist Tufan Chakma has raised the question of whether people are drinking workers&#x27; blood. Image from Facebook. Used with permission.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F09%2FTufan-tea-workers.jpg&q=75" alt="Tea is the most popular drink in Bangladesh. Depicting the plights of the low wages of the tea-estate workers, young artist Tufan Chakma has raised the question of whether people are drinking workers' blood. Image from Facebook. Used with permission."></div><p align="center"><em>Tea is the most popular drink in Bangladesh. Depicting the plights of the low wages of the tea-estate workers, young artist Tufan Chakma has raised the question of whether people are drinking workers' blood. Image from Facebook. Used with permission.</em></p>
 
 茶是孟加拉最受歡迎的飲品。年輕藝術家 Tufan Chakma 想透過這幅畫作讓大家看見低薪茶工的困境，也問問自己：你在啜飲的是茶、還是茶工的血汗？（圖片 取自臉書 ，經許可使用）
 

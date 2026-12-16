@@ -2956,7 +2956,7 @@ Vivien是彩虹邨的居民，也是今次話劇的表演者，劇中有一段�
 
 的士司機陳輝旺報警求助，最終被警員「箍頸」押上警車，全身癱瘓後死亡，死因庭兩度裁定屬「非法被殺」。家屬苦尋真相接近13年，向《大城誌》寫下近4500字信件，拷問「當局會否嚴正處理、進行刑事調查？為何一名市民身受重傷，他的家屬於其生前死後，要求立案調查是如此困難重重？這件『非法被殺』的案件，最後是否會不了了之？大家一直在等待答案。」家屬促請公權機構尊重人命、嚴守法律，犯錯就承擔，避免悲劇重演。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F09%2Fhkcitycreation_bw.jpg&q=75" alt="Hkcitycreation b&amp;w"></div><p align="center"><em>Hkcitycreation b&amp;w</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F09%2Fhkcitycreation_bw.jpg&q=75" alt="Hkcitycreation b&w"></div><p align="center"><em>Hkcitycreation b&w</em></p>
 
 家屬苦尋真相接近13年，促請公權機構尊重人命，避免悲劇重演。插畫：Juno
 

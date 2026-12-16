@@ -1,3 +1,27 @@
+### 南韩军方：北韩朝黄海方向　至少发射一枚不明飞行物
+
+*2026-12-16 09:35｜更新：2026-12-16 10:10｜SWI swissinfo.ch*
+
+南韩军方：北韩朝黄海方向 至少发射一枚不明飞行物
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92551314.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社首尔16日电） 南韩军方表示，北韩今天朝黄海方向发射至少1枚不明飞行物。北韩前一日才宣布加强自身核武态势的计画。
+
+南韩合同参谋本部（JCS）表示：「北韩朝黄海发射不明飞行物。」
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
+
+尽管联合国长年实施制裁，北韩仍持续发展核武，并一再宣称，北韩拥核地位永久且不可逆转。
+
+北韩15日表示，计划「重新调整」核武态势，以因应其所称美国、南韩与日本日益升高的军事威胁。
+
+在 Google 上优先显示 Swissinfo
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。
+
+
+---
 ### 经济前景向好，瑞士企业招聘仍持谨慎态度
 
 *2026-12-16 08:30｜SWI swissinfo.ch*
@@ -50,9 +74,11 @@
 
 让纳罗指出：“尽管人工智能工具应用人才是最难招聘的技术人才之一，但在招聘过程中，只有约七分之一的企业会关注候选人是否愿意学习新的数字技能。”
 
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
+
 在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Fjti-certification.png&q=75" alt="符合JTI标准"></div><p align="center"><em>符合JTI标准</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/chi/wp-content/themes/swissinfo-theme/assets/jti-certification.png?w=1200&ssl=1&quality=75" alt="符合JTI标准"></div><p align="center"><em>符合JTI标准</em></p>
 
 相关内容: 瑞士资讯SWI swissinfo.ch得到新闻信任计划的认证
 
@@ -71,6 +97,8 @@
 （法新社华盛顿15日电） 「纽约时报」（The New York Times）今天引述知悉证词内容的人士报导，辉达（Nvidia）执行长黄仁勋上周在国会一场闭门听证会中承认，曾与比先前揭露更多的外籍人士发生性关系，其中包括至少1名在台湾的女性。
 
 法新社报导，黄仁勋被揭露有多段婚外情，其中1名对象黄乐（Alice Huang）涉嫌为中国间谍，让他深陷性与间谍丑闻中。
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 黄仁勋上周出席联邦众议院情报委员会闭门听证会，就他与涉嫌从事间谍活动的黄乐之间的关系，以及辉达将受到严格出口管制的微晶片外流至中国一事接受质询。
 
@@ -93,6 +121,8 @@
 （法新社印度阿散索尔16日电） 印度东部一处煤矿日前发生爆炸，当局表示，随着搜救人员寻获更多遗体，死亡人数今天攀升至18人，目前仍有数十名矿工受困地下、下落不明。
 
 根据矿场业者说法，西孟加拉邦（West Bengal）奇纳库里（Chinakuri）煤矿13日深夜在开采过程中，甲烷气体累积引发爆炸，58名矿工因此受困地下。
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 法新社记者在现场目击，死者遗体被装入白色尸袋，随后送往附近的医疗机构。
 
@@ -130,6 +160,8 @@
 
 基辅市长表示，今晚的弹道飞弹密集攻击还造成12人受伤，并导致基辅部分地区供暖中断，而当时气温已降至摄氏零度以下。
 
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
+
 这起攻击发生在两国爆发全面冲突5年以来、规模最大的一场换俘行动首日。
 
 根据俄罗斯国防部，交战双方各自交换500名战俘。
@@ -153,6 +185,8 @@
 （法新社华盛顿15日电） 美国总统川普针对英国广播公司（BBC）提出的数十亿美元诽谤诉讼，预定下个月接受证词讯问（deposition）。
 
 法官康兹（Jeffrey Kuntz）今天批准双方律师拟定的安排，川普将于明年1月19日及20日接受讯问。两天讯问时间合计7小时，但具体地点尚未公布。
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 川普指控BBC在一部纪录片中以误导性的剪辑手法，让观众以为他在2021年1月6日要求支持者前往美国国会大厦时，是在煽动暴力。
 
@@ -179,6 +213,8 @@ BBC已为相关剪辑方式道歉，此事导致多名高阶主管辞职，但BB
 （法新社巴黎15日电） 科技巨头Meta、OpenAI和Anthropic今天表示，3家公司首度联手揭露一家俄罗斯公司利用人工智慧（AI）工具设下诈骗陷阱，诱骗年轻男性前往乌克兰参战。
 
 3家公司表示，这家位于莫斯科的企业锁定经济弱势、正在求职的辛巴威、刚果民主共和国和厄瓜多等20多国民众为目标。
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 Anthropic指出，据信这项行动至少诱骗了15名外籍男性前往俄罗斯，他们可能在不知情或受到误导的情况下加入俄罗斯军队。
 
@@ -224,6 +260,8 @@ Anthropic威胁情报部门主管克雷恩（Jacob Klein）表示，公司打算
 
 关于与习近平短暂交谈，高市今天表示，「昨天就再度见面寒暄的同时，也就中国发生地震表达慰问。今天上午也询问受灾后的情况，询问是否需要日本提供援助。而习主席就慰问表达谢意的同时，说明救灾情况。」
 
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
+
 高市接着表示，「日中关系有长年的累积，将全面推动战略性互惠关系的同时，试图就共同的课题交换意见，推动对话以维护双方的国家利益，将持续构筑建设性且稳定的关系」。
 
 尽管双方短暂的交谈似乎聚焦在地震灾情，却仍是中日罕见的高层互动。因为中日关系因高市去年在国会有关「台湾有事」的发言，引发北京当局强烈不满，使两国关系近期恶化。
@@ -246,6 +284,8 @@ Anthropic威胁情报部门主管克雷恩（Jacob Klein）表示，公司打算
 
 「非核三原则」是日本的基本核政策，即是「不拥有、不生产、不引进」核武。而日本预计本月修订的安保相关3文件也包含「非核三原则」。
 
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
+
 高市在美国迈阿密出席20国集团（G20）峰会后，召开记者会时被媒体问及修订安全保障相关3文件时，是否会例外记载「不引进」核武部分。
 
 高市回应，「坚持非核三原则作为政策上的方针」，也表示执政党内正在协调安保相关3文件，避免直接回答。
@@ -266,6 +306,8 @@ Anthropic威胁情报部门主管克雷恩（Jacob Klein）表示，公司打算
 
 日本「北海道新闻」记者今井裕纪被俄罗斯当局怀疑从事间谍活动，今年10月起持续被莫斯科当局拘留。
 
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
+
 高市表市，也在这场会谈请川普协助敦促俄国尽早释放今井裕纪。
 
 高市表示，川普回答「会妥善因应」。高市在之后的记者会表示，「我获得正面的答覆，对方确实愿意提供协助。」
@@ -285,6 +327,8 @@ Anthropic威胁情报部门主管克雷恩（Jacob Klein）表示，公司打算
 （法新社美国多罗15日电） 美国总统川普今天表示，他认为乌克兰总统泽伦斯基（Volodymyr Zelenskyy）并不想与俄罗斯达成和平协议，应该举行选举。这番言论加深外界对美欧领袖在20国集团（G20）峰会上出现重大分歧的忧虑。
 
 川普表示，他认为俄罗斯总统普丁（Vladimir Putin）已准备好达成协议，尽管俄军仍持续对乌克兰发动攻击。普丁昨天透过影片向峰会发表谈话，为俄罗斯入侵乌克兰的行动辩护。
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 围绕乌克兰问题不断升高的紧张局势，打乱原本预定聚焦人工智慧（AI）与能源安全的峰会议程，也成为这场在川普佛州多罗（Doral）高尔夫球俱乐部举行、原本被视为重要外交盛会的焦点。
 
@@ -312,6 +356,8 @@ Anthropic威胁情报部门主管克雷恩（Jacob Klein）表示，公司打算
 
 川普在他于迈阿密主办的20国集团（G20）峰会结束后的记者会上说：「我告诉你们，我来这里是为了促成和平。如果没有我，情况会比现在糟得多。」
 
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
+
 川普还说，他与俄罗斯总统普丁（Vladimir Putin）的关系「是正面的，而不是负面的」。
 
 在 Google 上优先显示 Swissinfo
@@ -331,6 +377,8 @@ Anthropic威胁情报部门主管克雷恩（Jacob Klein）表示，公司打算
 （法新社迈阿密15日电） 澳洲总理艾班尼斯今天表示，人工智慧（AI）助长的网路攻击已成为全球性问题，有必要设立监管护栏。此前，澳洲一家大型超市及其他企业遭到骇客攻击。
 
 艾班尼斯（Anthony Albanese）在20国集团（G20）峰会期间于迈阿密（Miami）接受媒体访问时表示，「澳洲发生的网路攻击事件已在世界各地重演…我们并非唯一遭到攻击的国家」。
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 他强调，有必要透过「监管措施与护栏」，规范AI的使用。（编译：徐睿承）
 
@@ -352,6 +400,8 @@ Anthropic威胁情报部门主管克雷恩（Jacob Klein）表示，公司打算
 
 马克宏在20国集团（G20）峰会结束后接受媒体访问时表示：「我们不应等到灾难发生了，才制定真正的监管措施。」
 
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
+
 在 Google 上优先显示 Swissinfo
 
 在 Google 搜索结果中查看更多 Swissinfo 报道。
@@ -367,6 +417,8 @@ Anthropic威胁情报部门主管克雷恩（Jacob Klein）表示，公司打算
 （法新社纽约15日电） 人工智慧（AI）晶片巨头辉达（NVIDIA）今天股价收盘下挫3.56%，收在119.22美元，较10月6日触及的高点下杀50%，市值蒸发近2.9兆美元（约新台币96兆元）。
 
 值此之际，美国国会将再度举行针对辉达相关丑闻的听证会。 华尔街股市早盘一度反弹，随后气势大减，主要是市场对AI基础设施的发展及利率走向感到不确定，从而压抑投资情绪。
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 财经频道CNBC报导，辉达昨天股价跌破该公司宣布黄仁勋回任前最后一个交易日、也就是11月20日的收盘价125.53美元。辉达11月23日宣布黄仁勋回任，当天股价暴涨31%。当时距离董事会接受黄仁勋的辞呈不到2周。
 
@@ -387,6 +439,8 @@ Anthropic威胁情报部门主管克雷恩（Jacob Klein）表示，公司打算
 （法新社纽约15日电） 美国纽约联邦准备银行总裁威廉斯（John Williams）今天表示，他预估联准会2027年将进一步调高基准利率，以应对居高不下的通膨。
 
 威廉斯在彭博（Bloomberg）主办的一场活动中提出他对2027年的展望，谈到明年经济成长将高于趋势，更指「明年进一步紧缩政策立场将是适当之举」。
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 威廉斯说：「我坚定致力使通膨及时且持续回落至我们设定的2%目标。这是我们的职责所在」，并强调未来的政策决策也将把最新经济数据纳入考量。
 
@@ -413,6 +467,8 @@ Fed发布的预测也显示，官员预估2027年至少还会升息2次。
 （法新社佛州多罗16日电） 20国集团（G20）峰会领袖设法应付人工智慧（AI）技术迅速发展带来的潜在危害之际，美国总统川普今天称拒绝任何建立「全球主义体制」监管AI的企图。
 
 川普（Donald Trump）在峰会中开启AI与能源议题的讨论时告诉各国领袖：「美国完全拒绝任何建立全球主义体制，以限制或过度监管『超级智慧』（SI）的企图。」
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 川普倾向对他称为「超级智慧」的AI采取轻度监管。不过他的立场与G20其他经济体领袖及一般民众的疑虑产生冲突，外界忧心AI技术发展速度已超过人类能掌控的范围。
 
@@ -442,6 +498,8 @@ Fed发布的预测也显示，官员预估2027年至少还会升息2次。
 
 不过，法新社报导，尽管川普做出保证，这笔军售案仍须美国国会采取行动，才能排除障碍。
 
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
+
 川普在佛罗里达州举行的20国集团（G20）峰会期间，与土耳其总统艾尔段（Recep Tayyip Erdogan）会面时表示：「大家都喜欢F-35。你们完全符合资格。这些战机很快就会抵达、完成交付。」
 
 2019年，美国因安卡拉当局两年前决定采购俄制S-400防空系统，而将土耳其踢出F-35计画。华府担忧，如果土耳其将S-400整合进其防空系统，F-35的敏感资料可能有外泄到俄罗斯的风险。
@@ -470,6 +528,8 @@ Fed发布的预测也显示，官员预估2027年至少还会升息2次。
 
 欧盟外交与安全政策高级代表卡拉斯（Kaja Kallas）是以色列总理艾森科特（Gadi Eisenkot）上周接替右翼前总理尼坦雅胡（Benjamin Netanyahu）后，首位访问以色列的外国政要。
 
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
+
 卡拉斯再次提起，以色列极端屯垦者在约旦河西岸（West Bank）频繁对巴勒斯坦人施暴的问题。以色列外交部长拉皮德（Yair Lapid）也承认，国际社会的相关批评具正当性。
 
 拉皮德在卡拉斯抵达时拥抱她，并指出以色列与欧盟「共享核心价值」。欧盟是以色列最大贸易伙伴，且双方拥有广泛合作协议作为合作基础。
@@ -496,6 +556,8 @@ Fed发布的预测也显示，官员预估2027年至少还会升息2次。
 
 纽约与纽泽西港口事务管理局表示，这起事故据通报有3人受伤，但均无生命危险。两架飞机上的乘客都已下机，并搭乘接驳巴士返回航厦。
 
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
+
 在 Google 上优先显示 Swissinfo
 
 在 Google 搜索结果中查看更多 Swissinfo 报道。
@@ -511,6 +573,8 @@ Fed发布的预测也显示，官员预估2027年至少还会升息2次。
 （法新社布鲁塞尔15日电） 北大西洋公约组织（NATO）采购机构今天宣布，北约成员国德国、荷兰、西班牙及瑞典已向德国一家工厂下了新订单，采购价值26.7亿美元（约新台币884亿元）的爱国者（Patriot）防空拦截飞弹。
 
 北约支援采购署（NATO Support and Procurement Agency, NSPA）总经理佛克斯（Paula Folkes）表示：「这项最新采购案不仅代表北约防空与飞弹防御能力获得强化，也展现我们致力提升欧洲盟国工业产能的共同决心。」
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 北约支援采购署并未说明这批有助击落弹道飞弹的GEM-T型拦截飞弹何时交货，但这些订单可能需要数年才能全数交付。
 
@@ -531,6 +595,8 @@ Fed发布的预测也显示，官员预估2027年至少还会升息2次。
 （法新社莫斯科15日电） 白俄罗斯国营通讯社报导，俄罗斯与乌克兰根据11月最新一轮直接谈判所达成协议，预计今明两天在白俄罗斯进行大规模换俘。
 
 白俄罗斯通讯社（Belta）今天在通讯软体Telegram表示：「俄罗斯与乌克兰之间最大规模换俘行动，将于12月15日及16日在白俄罗斯进行。」
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 该通讯社发布的影片显示，俄罗斯人权专员兰特拉托娃（Yana Lantratova）搭机抵达白俄东南部戈麦（Gomel）机场，准备执行换俘。
 
@@ -553,6 +619,8 @@ Fed发布的预测也显示，官员预估2027年至少还会升息2次。
 （法新社波哥大15日电） 哥伦比亚右翼总统艾思普雷雅宣布，哥伦比亚已与古巴及尼加拉瓜断交，并形容两国为「专制政权」。
 
 艾思普雷雅（Abelardo de la Espriella）今年8月接替左翼前总统裴卓（Gustavo Petro）上任，并在美国总统川普（Donald Trump）的大力支持下，重新调整哥伦比亚的外交盟友关系。
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 艾思普雷雅在当地媒体播出的演说中，谴责古巴及尼加拉瓜这两个左派国家涉嫌侵犯人权。
 
@@ -577,6 +645,8 @@ Fed发布的预测也显示，官员预估2027年至少还会升息2次。
 （法新社东京15日电） 日本法院本月命令兵库县尼崎市受理一名日本人与其同性伴侣在法国的结婚证书。不过尼崎市不服，今天表示已向高等法院提出即时抗告。
 
 这对佳偶为日本人与法国人。她们2018年在法国结婚，目前住在法国。法国承认同性婚姻。
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 她们根据日本的户籍法，使用在法国的结婚证书副本等文件，于2023年向礼在日本的户籍地尼崎市办理结婚。
 
@@ -609,6 +679,8 @@ Fed发布的预测也显示，官员预估2027年至少还会升息2次。
 （法新社伦敦14日电） 英国首相柏南今天宣布，英王查尔斯三世（King Charles III）将于中国国务院总理李强下个月访问英国期间，邀请他前往位于苏格兰的王室行宫巴尔莫勒尔堡。
 
 李强将成为2015年中国国家主席习近平访英以来，访问英国的最高层级中国官员，此举显示双方均有意修复两国关系。
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 柏南（Andy Burnham）在美国佛罗里达州举行的20国集团（G20）领袖峰会场边向习近平表示：「今天这场会晤之后，双方发展关系的下一步，将是明年1月中国国务院总理李强访问英国。我非常高兴今天能亲自与您会面。」
 
@@ -650,7 +722,9 @@ Fed发布的预测也显示，官员预估2027年至少还会升息2次。
 
 这一改革的主要变化体现在医疗服务的计费方式，而不是患者获得的治疗内容。医疗保险的保障范围、免赔额及自付比例等基本规定不因改革而改变。不过，部分医疗服务的收费可能发生变化，从而影响患者的实际自付金额。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Fjti-certification.png&q=75" alt="符合JTI标准"></div><p align="center"><em>符合JTI标准</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/chi/wp-content/themes/swissinfo-theme/assets/jti-certification.png?w=1200&ssl=1&quality=75" alt="符合JTI标准"></div><p align="center"><em>符合JTI标准</em></p>
 
 相关内容: 瑞士资讯SWI swissinfo.ch得到新闻信任计划的认证
 
@@ -696,9 +770,11 @@ Fed发布的预测也显示，官员预估2027年至少还会升息2次。
 
 此内容发布于 2025年01月17日 自动驾驶车辆由软件而非人类司机控制。2024年，由百度运营的500辆自动驾驶出租车穿行在武汉街头。从2025年3月起，瑞士也正式批准此类车辆在公路上行驶。此项新策将给瑞士带来怎样的影响呢？
 
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
+
 在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Fjti-certification.png&q=75" alt="符合JTI标准"></div><p align="center"><em>符合JTI标准</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/chi/wp-content/themes/swissinfo-theme/assets/jti-certification.png?w=1200&ssl=1&quality=75" alt="符合JTI标准"></div><p align="center"><em>符合JTI标准</em></p>
 
 相关内容: 瑞士资讯SWI swissinfo.ch得到新闻信任计划的认证
 
@@ -720,6 +796,8 @@ Fed发布的预测也显示，官员预估2027年至少还会升息2次。
 
 法新社报导，「双城论坛」由上海市与台北市轮流主办，台湾禁止上海市台办正副主任入境，引发争议。这是论坛自2010年创办以来首见的情形。
 
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
+
 中国国务院台湾事务办公室发言人朱凤莲指控台北「蓄意设置重重障碍」，阻挠论坛举行。
 
 不过，台湾主管中国事务政策的大陆委员会驳斥这项指控，表示已核准约100名代表团成员来台。
@@ -739,6 +817,8 @@ Fed发布的预测也显示，官员预估2027年至少还会升息2次。
 （法新社佛州多罗14日电） 英国首相柏南今天表示，英国将把制定全球人工智慧（AI）规范列为「当务之急」；他并警告，世界「可能再过几周」就会发生AI引发的危险事故。
 
 柏南（Andy Burnham）在美国佛罗里达州举行的20国集团（G20）峰会上重申，英国明年接任G20轮值主席国并争取达成国际协议时，将把AI安全置于施政最优先重心。
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 柏南今天在峰会场边告诉包括法新社在内的媒体：「我很高兴做了这个决定，因为这件事正变得日益迫切。」
 
@@ -770,6 +850,8 @@ Fed发布的预测也显示，官员预估2027年至少还会升息2次。
 
 川普邀集来自世界各国的领袖齐聚他位于迈阿密、绿意盎然的「多罗高尔夫度假村」（Doral National golf resort），这是17年来首度在美国本土举行的G20峰会。
 
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
+
 川普在自家度假村举办峰会的安排面临愈来愈多批评，外界指控他持续模糊家族事业利益与美国总统职权之间的界线。
 
 白宫坚称，川普是以成本价出借这座占地广阔的高尔夫俱乐部，并未从中赚取任何利润。这里的普通客房每晚500美元（约新台币1.7万元）起跳，套房更超过1000美元（约新台币3.3万元）。
@@ -800,6 +882,8 @@ Fed发布的预测也显示，官员预估2027年至少还会升息2次。
 
 拉欧尼以倡议保护全球最大雨林闻名世界，他戴着大型木制唇盘、头戴羽毛头饰，形象鲜明。近几个月来，他饱受多种健康问题所苦。
 
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
+
 拉欧尼近年健康状况欠佳，2026年被诊断出消化系统癌症，并接受安宁照护。他日前因败血性休克、肺部感染及急性肾衰竭等并发症住院治疗，最终不治。
 
 他本月12日因肺部感染并出现肾衰竭现象住院，病情严重。
@@ -825,6 +909,8 @@ Fed发布的预测也显示，官员预估2027年至少还会升息2次。
 （法新社法国蒙圣艾尼昂14日电） 推着载满病历的手推车穿梭在法国北部一间医院的走廊上，医事行政人员布莱（Christelle Bouley）将人工智慧（AI）形容为「剧变」，担心这项技术会剥夺她热爱的工作内容。
 
 「当初我在学习这门专业时所热爱的一切，都即将消失了，」现年55岁的布莱说道。
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 布莱对工作充满热忱，也愿意相信「协助病患」仍将是她职责的核心。她每天在卢昂（Rouen）以北蒙圣艾尼昂（Mont-Saint-Aignan）所任职医院内的医师与助产士开始看诊前，她都会先将当日病患的病历分送到妇科的各诊间。
 
@@ -864,6 +950,8 @@ Fed发布的预测也显示，官员预估2027年至少还会升息2次。
 
 在共和党于11月期中选举惨败数周后，川普于迈阿密近郊自家高尔夫度假村接待约35位各国领袖，力图在世界舞台展现强势姿态。
 
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
+
 川普一向主张对AI采取「轻度监管」，还自行将人工智慧改称超级智慧（superintelligence）。预计他会敦促G20主要经济体及将近20个受邀国采行相关政策，加速推广AI。
 
 川普政府基本上采取让AI企业自律的方针，仅把关业者自愿送审的最先进模型。然而他的主张势必与其他G20领袖的忧虑产生碰撞；各国普遍担心，这项技术的演进速度已远超政府所能驾驭的范围。
@@ -898,6 +986,8 @@ G20领袖14日晚间在川普的海湖庄园（Mar-a-Lago）出席晚宴，与�
 
 应邀出席的科技领袖包括SpaceX执行长马斯克（Elon Musk）、OpenAI执行长阿特曼（Sam Altman）及Anthropic执行长阿莫戴（Dario Amodei）、Google共同创办人布林（Sergey Brin）、苹果公司（Apple）执行长库克（Tim Cook）及大数据公司帕兰泰尔（Palantir）执行长卡普（Alex Karp）。
 
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
+
 辉达（Nvidia）执行长黄仁勋则并未出席。
 
 在场宾客包括俄罗斯外交部长拉夫罗夫（Sergei Lavrov）；尽管俄罗斯仍在乌克兰发动战争，他依然受邀出席。
@@ -924,6 +1014,8 @@ G20领袖14日晚间在川普的海湖庄园（Mar-a-Lago）出席晚宴，与�
 
 北韩中央通信社报导，北韩领导人金正恩不顾美国与南韩共同要求北韩非核化的呼吁，昨天视察一处核武基地，讨论加速推动核计画。
 
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
+
 北韩执政劳动党高阶官员金正植（Kim Jong Sik）接着在北韩中央通信社今天刊出的声明表示，美国与南韩施加的压力，只是「为加速我们的核活动增添动力」。
 
 平壤当局最近连两天发射弹道飞弹，促使华府与首尔发表声明，重申推动北韩非核化的承诺。
@@ -945,6 +1037,8 @@ G20领袖14日晚间在川普的海湖庄园（Mar-a-Lago）出席晚宴，与�
 （法新社多伦多14日电） 加拿大今天推出人工智慧（AI）教育免费课程，以协助民众掌握这项快速发展科技的基本知识。
 
 法新社报导，加拿大人工智慧部长索罗门（Evan Solomon）在多伦多1间公共图书馆宣布这项计画时表示，课程「旨在协助所有加拿大民众认识人工智慧、探索其功能，并在充分掌握资讯的情况下，决定如何使用」。
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 这项课程与欧洲联盟（EU）上月宣布的计画相近。欧盟当时提出为学童设立AI认证，以因应人工智慧技术对教育的影响。
 
@@ -976,6 +1070,8 @@ G20领袖14日晚间在川普的海湖庄园（Mar-a-Lago）出席晚宴，与�
 
 土耳其当初采购俄制S-400飞弹防御系统时，曾引发美国不满，进而对土耳其祭出制裁，华府也将安卡拉逐出F-35匿踪战机研发与采购计画。
 
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
+
 美国依据「以制裁反制美国敌人法案」（CAATSA）对土耳其实施的制裁，必须由国会采取行动才能解除。
 
 国会将在1月3日复会，届时反川普的民主党将掌控参众两院。
@@ -998,6 +1094,8 @@ G20领袖14日晚间在川普的海湖庄园（Mar-a-Lago）出席晚宴，与�
 
 这项贸易协议历经数月磋商。川普今天与印度总理莫迪（Narendra Modi）会面时还表示，协议价值约「5000亿美元」。
 
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
+
 川普也表示，协议涉及采购若干架波音飞机。他并未进一步说明协议细节，白宫也尚未公布更多相关资讯。
 
 美国与印度多月来未能敲定协议。两国今年2月达成临时协议架构，数天后美国最高法院裁定，川普去年重返白宫后加徵的全球性贸易关税无效，使得美国与印度的谈判更加复杂。
@@ -1019,6 +1117,8 @@ G20领袖14日晚间在川普的海湖庄园（Mar-a-Lago）出席晚宴，与�
 （法新社佛罗里达州多罗14日电） 美国总统川普今天在20国集团（G20）领袖峰会场边与越南领导人签署贸易协议。
 
 川普稍早在佛罗里达州迈阿密一场全体会议结束时说：「我实际上将签署两项贸易协议，一项与越南，一项与印度。」他当时未说明这些协议的细节。
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 白宫也预告川普将与越南签署贸易协议。越南本月公布计画，将在河内（Hanoi）兴建一栋86层楼高的「川普大楼」（Trump Tower）。
 
@@ -1056,6 +1156,8 @@ G20领袖14日晚间在川普的海湖庄园（Mar-a-Lago）出席晚宴，与�
 
 普丁否认俄罗斯入侵乌克兰，并称俄军在当地的军事行动是为了尊重人民行使「自决权」，重申目的在维护乌克兰境内俄语人口权利。
 
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
+
 西比哈随后在社群平台X发文表示：「全世界今天都看到普丁重拾2022年那套谎言，距离和平愈来愈远。」
 
 西比哈说：「我们向所有不得不坐在那里听完这番荒谬连篇谎言的领袖致上慰问。我们也衷心感谢所有挺身捍卫真相、直言事情本质的伙伴。」
@@ -1076,6 +1178,8 @@ G20领袖14日晚间在川普的海湖庄园（Mar-a-Lago）出席晚宴，与�
 
 普丁否认俄罗斯入侵乌克兰，并称俄军在当地的军事行动是为了尊重人民行使「自决权」，重申目的在维护乌克兰境内俄语人口权利。
 
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
+
 普丁对于达成和平协议的呼声表示欢迎，但也抨击西方国家对俄罗斯祭出制裁，称「切断与俄罗斯的关系，以及针对我国无止尽的制裁，特别是在能源领域，已导致欧洲陷入『去工业化』」。
 
 在 Google 上优先显示 Swissinfo
@@ -1093,6 +1197,8 @@ G20领袖14日晚间在川普的海湖庄园（Mar-a-Lago）出席晚宴，与�
 （法新社佛罗里达州多罗14日电） 美国总统川普今天表示，他相信俄罗斯和乌克兰都希望达成和平协议。
 
 川普在美国佛罗里达州主持G20峰会，俄罗斯外交部长拉夫罗夫（Sergei Lavrov）出席，但乌克兰未获邀请。
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 川普告诉与会领袖：「在短时间内有3次不同的停火，我认为这两个国家都有意达成协议。」他敦促俄罗斯与乌克兰结束这场「荒谬」的战争。
 
@@ -1112,6 +1218,8 @@ G20领袖14日晚间在川普的海湖庄园（Mar-a-Lago）出席晚宴，与�
 
 川普说：「我们希望能与习主席达成协议，将石油运往中国提炼。我们期待促成此事，这对两国来说都是一项重大的协议。」
 
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
+
 在 Google 上优先显示 Swissinfo
 
 在 Google 搜索结果中查看更多 Swissinfo 报道。
@@ -1127,6 +1235,8 @@ G20领袖14日晚间在川普的海湖庄园（Mar-a-Lago）出席晚宴，与�
 （法新社河内14日电） 在越南国家主席苏林预计今天将在20国集团（G20）峰会场边与美国签署贸易协议之前，越南的太阳富国航空公司和国航越南航空公司宣布合计与美国企业签下价值260多亿美元订单。
 
 法新社报导，G20峰会今天起在美国迈阿密举行，越南并非成员国，但美国总统川普（Donald Trump）仍邀请苏林（To Lam）出席峰会。
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 苏林正寻求与美国达成1份贸易协议，盼一方面让越南保有相较于其他亚洲制造中心的优势地位，同时避免美国拟议开徵的新关税。
 
@@ -1147,6 +1257,8 @@ G20领袖14日晚间在川普的海湖庄园（Mar-a-Lago）出席晚宴，与�
 （法新社东京14日电） 日本法院今天判处一名犯罪集团首脑死刑。这名首脑从远端策划一连串暴力抢劫案，造成1人死亡。法院痛批他的罪行「极为卑劣」。
 
 日本放送协会（NHK）指出，这是日本首度针对造成1人死亡、而非多人死亡的强盗杀人案判处死刑。
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 42岁的犯罪集团首脑渡边优树（Yuki Watanabe）面临的指控包括强盗、诈欺、窃盗及侵入住宅。
 
@@ -1176,64 +1288,8 @@ G20领袖14日晚间在川普的海湖庄园（Mar-a-Lago）出席晚宴，与�
 
 法新社报导，俄罗斯国防部表示：「在这段期间，所有炮击、飞弹攻击、空袭，以及远程高精准武器的使用…都将全面暂停。」
 
-在 Google 上优先显示 Swissinfo
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。
-
-
----
-### 以色列内阁通过成立调查委员会 追查哈玛斯恐攻维安疏失
-
-*2026-12-14 10:20｜更新：2026-12-14 10:36｜SWI swissinfo.ch*
-
-以色列内阁通过成立调查委员会 追查哈玛斯恐攻维安疏失
-
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92537729.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社耶路撒冷14日电） 以色列新政府今天一致通过成立国家调查委员会，调查2023年10月7日巴勒斯坦伊斯兰主义组织哈玛斯（Hamas）对以色列发动攻击事件背后的维安疏失。
-
-法新社报导，以色列总理艾森科特（Gadi Eisenkot）表示：「依法成立独立且专业的国家调查委员会，是开始提供解答的最佳方式。」
-
-他的前任尼坦雅胡（Benjamin Netanyahu）先前曾拒绝进行相关调查。
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 在 Google 上优先显示 Swissinfo
 
 在 Google 搜索结果中查看更多 Swissinfo 报道。
-
-
----
-### 瑞士年轻人度假更青睐熟悉的目的地
-
-*2026-12-14 09:44｜SWI swissinfo.ch*
-
-是追逐热门景点，留下“人生照片”，还是换个城市逛老街小巷、体验当地人的日常？瑞士 年轻人眼中的假期究竟是什么样？旅游运营商Dertour Suisse近日的一项调查显示，他们更愿意故地重游。
-
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/a6bf1906a63be218b3e1965a93bb63f96d05904f-92517531.jpg?w=1200&ssl=1&quality=75" alt="调查：瑞士年轻人更倾向于选择熟悉的度假目的地"></div><p align="center"><em>调查：瑞士年轻人更倾向于选择熟悉的度假目的地</em></p>
-
-调查表明，瑞士年轻人更愿意在熟悉的旅游地度过假期。 Keystone-SDA
-
-相比之下，这种现象在年长群体中并不常见。
-
-旅游运营商Dertour Suisse于12月10日发布的相关调查显示，20-29岁受访群体中，经常重返熟悉的旅行目的地度假的人群占比为48%；30-39岁人群中，该比例为45%；而60-69岁群体中，这一比例仅为27%。
-
-整体来看，39%的瑞士人经常重返到访过的旅游目的地，另有46%偶尔会故地重游。只有4%的人表示，通常不会选择去过的地方度假。
-
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/09/60d13156b197d8e3c3221523f3bdfc7fc0e208e0-92134959.jpg?w=1200&ssl=1&quality=75" alt="假期预算往往会被超支。"></div><p align="center"><em>假期预算往往会被超支。</em></p>
-
-此内容发布于 2026年10月06日 很多人度假时的花费都会超出原先计划。根据瑞士Cler银行的一项调查，接近一半的受访者在假期中的实际开销超过了自己事先设定的预算。
-
-良好的旅行体验是人们选择故地重游的主要原因。超过半数的受访者表示，曾经留下的美好回忆或旅途中获得的愉悦感受是促使他们再次前往的重要因素。略低于三分之一的受访者则提到，在熟悉的地方度假，行程规划也会更加轻松。
-
-不过，人们对新鲜体验的追求依然存在。约三分之一的故地重游者虽然会再次前往同一个国家，但会选择探索不同的地区或景点。
-
-此次调研由市场调研机构Marketagent受Dertour Suisse委托开展，于10月底-11月初以线上问卷的形式进行，共计1000名年龄在14-75岁之间的瑞士居民参与。该调查具有代表性。
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Fjti-certification.png&q=75" alt="符合JTI标准"></div><p align="center"><em>符合JTI标准</em></p>
-
-相关内容: 瑞士资讯SWI swissinfo.ch得到新闻信任计划的认证
-
-您可以在这里找到读者与我们记者团队 正在讨论 交流的话题。
-
-请加入我们！如果您想就本文涉及的话题展开新的讨论，或者想向我们反映您发现的事实错误，请发邮件给我们： chinese@swissinfo.ch 。

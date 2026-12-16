@@ -1,3 +1,33 @@
+### Pakistan: 10 dead in Balochistan militant attack, army says
+
+*2026-12-16 09:54*
+
+Pakistan has accused arch-rival India of orchestrating the attack, calling the militants in Balochistan province "Indian-sponsored terrorists."
+
+標籤：News
+
+
+---
+### Israel's Eisenkot vows crackdown after attacks on Arab motorists
+
+*2026-12-16 09:44*
+
+A bus driver needed medical care after being attacked during a protest in Jerusalem. The violence has put an early test of public safety before Israel's new government, which took office with Arab lawmakers' support.
+
+標籤：News
+
+
+---
+### EVs are booming in Europe, but German carmakers are falling behind
+
+*2026-12-16 09:39*
+
+Germany's car industry risks being left behind in the shift to electric mobility, despite record EV registrations. The challenge is to secure a place in the automotive value chain — but where?
+
+標籤：Business
+
+
+---
 ### Thyssenkrupp imports Amazon tin to Germany amid mining pollution probe
 
 *2026-12-16 08:44*
@@ -12,7 +42,7 @@ Indigenous communities in Brazil's Amazon fear their lands are being polluted by
 
 *2026-12-16 07:45*
 
-The coalition government is criticizing Alternative for Germany's plan to establish a "remigration" office. Elsewhere, a man suspected of planning an attack on a high-speed train is setto be sentenced. DW has more.
+The governing coalition is criticizing Alternative for Germany's plan to establish a "remigration" office. Elsewhere, a man suspected of planning an attack on a high-speed train is set to be sentenced. DW has more.
 
 標籤：News
 
@@ -163,26 +193,6 @@ Indian Prime Minister Narendra Modi is set to sign a historic trade deal with th
 *2026-12-15 13:14*
 
 The European Parliament has presented the award to this year's winner of its Sakharov Prize for freedom of thought. The International Criminal Court, under fire from the Trump administration, is the 2026 winner.
-
-標籤：News
-
-
----
-### Israel looks to reset EU relations, vows crackdown on settler violence
-
-*2026-12-15 12:56*
-
-The EU's top diplomat welcomed the change in tone on settler attacks in the occupied West Bank, but said there were still "worrying" policies to discuss.
-
-標籤：News
-
-
----
-### South Korea introduces free native AI chatbots
-
-*2026-12-15 11:09*
-
-Three of the country's top AI firms have announced South Korea-based chatbots to counter the influence of US models. Roughly half of South Korea's 51 million residents have used generative artificial intelligence.
 
 標籤：News
 
@@ -485,13 +495,3 @@ As FIFA gears up for the draw for next year's Women's World Cup, a survey shows 
 The shockwaves from China joining the World Trade Organization are still reshaping the global economy after 25 years. Was membership a huge error by the West, or have the benefits outweighed the costs?
 
 標籤：Business
-
-
----
-### EU reaches key agreement on digital euro
-
-*2026-12-10 09:40*
-
-The digital euro is intended to complement cash and be Europe's response to a growing dependency on US payment systems such as Visa and MasterCard.
-
-標籤：News

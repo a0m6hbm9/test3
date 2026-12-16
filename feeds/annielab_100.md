@@ -448,7 +448,7 @@ Indian news outlet TV9 Tamil reported on Facebook (archived here ) that a Grand 
 
 The Instagram account @villupuramkingdom posted another video from the event the same day (archived here ). The same background structures appear in both videos, indicating they were recorded at the same ceremony.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F10%2F20262909_SalmonCanada_3.jpg&q=75" alt="Comparison between TV9 Tamil's Facebook video and @villupuramkingdom’s Instagram reel"></div><p align="center"><em>Comparison between TV9 Tamil&#x27;s Facebook video and @villupuramkingdom’s Instagram reel</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F10%2F20262909_SalmonCanada_3.jpg&q=75" alt="Comparison between TV9 Tamil's Facebook video and @villupuramkingdom’s Instagram reel"></div><p align="center"><em>Comparison between TV9 Tamil's Facebook video and @villupuramkingdom’s Instagram reel</em></p>
 
 TV9 Tamil’s Facebook video from Sept. 16 (left) and @villupuramkingdom’s Instagram reel (right)
 
@@ -480,7 +480,7 @@ Hindu communities in Canada celebrate Ganesh Chaturthi, often with festivals tha
 
 Ganesh Visarjan, the immersion ceremony that concludes the festival, is held at home or at designated public locations, including sites near Lake Ontario such as Toronto and Mississauga.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F10%2F20262909_SalmonCanada_4.jpg&q=75" alt="Scenes from the Hindu Sabha Temple's idol immersion during this year's Ganpati Festival"></div><p align="center"><em>Scenes from the Hindu Sabha Temple&#x27;s idol immersion during this year&#x27;s Ganpati Festival</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F10%2F20262909_SalmonCanada_4.jpg&q=75" alt="Scenes from the Hindu Sabha Temple's idol immersion during this year's Ganpati Festival"></div><p align="center"><em>Scenes from the Hindu Sabha Temple's idol immersion during this year's Ganpati Festival</em></p>
 
 The Hindu Sabha Temple’s idol immersion during the Ganpati Festival, posted on Instagram on Sept. 22
 
@@ -604,7 +604,7 @@ According to the Greek outlet Millet News (archived here ), students and civil s
 
 Reuters published photographs of public-sector workers protesting against the constitutional revisions that day.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F10%2F20261012_AthensRiot_4-e1791785134841.png&q=75" alt="Screeshot of Reuters' reporting for 2026 September 16 protest"></div><p align="center"><em>Screeshot of Reuters&#x27; reporting for 2026 September 16 protest</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F10%2F20261012_AthensRiot_4-e1791785134841.png&q=75" alt="Screeshot of Reuters' reporting for 2026 September 16 protest"></div><p align="center"><em>Screeshot of Reuters' reporting for 2026 September 16 protest</em></p>
 
 Screenshot of the Reuters photo showing the Sept. 16, 2026 demonstration in Athens
 
@@ -3298,7 +3298,7 @@ By contrast, large quadrupeds such as horses or cattle have long, narrow pelvise
 
 “This configuration aids their running and limits rotational mobility for speed,” Lee explained. “Hence, their hip joints are more functionally horizontal to be consistent with quadrupedal locomotion.”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2Fimage4.png&q=75" alt="Bone structure of bovines, including cattle and buffalo. (Credit: Dyce, Sack, and Wensing's textbook of veterinary anatomy via the University of Calgary)"></div><p align="center"><em>Bone structure of bovines, including cattle and buffalo. (Credit: Dyce, Sack, and Wensing&#x27;s textbook of veterinary anatomy via the University of Calgary)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2Fimage4.png&q=75" alt="Bone structure of bovines, including cattle and buffalo. (Credit: Dyce, Sack, and Wensing's textbook of veterinary anatomy via the University of Calgary)"></div><p align="center"><em>Bone structure of bovines, including cattle and buffalo. (Credit: Dyce, Sack, and Wensing's textbook of veterinary anatomy via the University of Calgary)</em></p>
 
 Bone structure of bovines, including cattle and buffalo. (Credit: Dyce, Sack, and Wensing’s textbook of veterinary anatomy via the University of Calgary )
 

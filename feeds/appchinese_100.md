@@ -1,3 +1,133 @@
+### 副总理达尔会见伊斯兰大会党代表团，强调对话与救济民众
+
+*2026-12-16*
+
+巴通社伊斯兰堡12月15日电 副总理兼外交部长穆罕默德·伊沙克·达尔参议员周二强调，建设性的政治对话和集体努力对于减轻民众的经济负担至关重要。
+
+副总理办公室新闻稿称，达尔副总理是在与伊斯兰大会党（JI）代表团举行后续会晤时发表上述讲话的。该代表团由伊斯兰大会党副主席利亚卡特·巴洛赫率领。
+
+双方回顾了此前会晤中讨论事项的进展情况，并就当前的政治和经济发展交换了意见，重点讨论了在当前经济形势下应采取的公共救济措施。
+
+达尔副总理强调，为了更广泛的国家利益，需要与所有利益攸关方进行包容性对话。他表示，应通过持续磋商，解决民众的合理关切，并推广以人为本的解决方案。
+
+规划、发展和特别倡议部长兼总理特别助理塔里克·巴杰瓦出席了会议。伊斯兰大会党代表团成员包括赛义德·法拉萨特·沙阿、工程师纳萨尔·乌拉·兰德哈瓦、阿纳亚特·乌拉·汗以及利亚卡特·巴洛赫。
+
+总理宣布将在阿扎德查谟和克什米尔设立免费寄宿式Daanish Schools
+
+从中国走向世界：中国新能源汽车为何受到消费者青睐
+
+总理谴责巴斯尼恐怖袭击未遂后针对平民的无端枪击事件
+
+习近平将出席12月13日至16日在美国迈阿密举行的二十国集团峰会
+
+阿赫桑强调及时改革以适应不断变化的国家挑战
+
+总理对海尔布尔警察局爆炸案遇难者表示哀悼并下令展开调查
+
+
+---
+### 黄金价格每托拉下跌2500卢比
+
+*2026-12-16*
+
+巴通社伊斯兰堡12月16日电 据巴基斯坦全境珠宝首饰商协会（All Pakistan Sarafa Gems and Jewelers Association）发布的数据显示，周三，巴基斯坦本地市场黄金价格下跌，24K黄金每托拉价格下跌2500卢比，至390236卢比。
+
+同样，10克24K黄金价格下跌2143卢比，至334564卢比；10克22K黄金价格下跌1965卢比，至306694卢比。
+
+协会报告称，国际市场黄金价格下跌25美元，至每盎司3677美元。
+
+与此同时，每托拉白银价格下跌37卢比至4714卢比，每10克白银价格下跌32卢比至4041卢比。
+
+协会补充说，国际市场白银价格也下跌0.37美元至每盎司42.36美元。
+
+总理宣布将在阿扎德查谟和克什米尔设立免费寄宿式Daanish Schools
+
+从中国走向世界：中国新能源汽车为何受到消费者青睐
+
+总理谴责巴斯尼恐怖袭击未遂后针对平民的无端枪击事件
+
+习近平将出席12月13日至16日在美国迈阿密举行的二十国集团峰会
+
+阿赫桑强调及时改革以适应不断变化的国家挑战
+
+总理对海尔布尔警察局爆炸案遇难者表示哀悼并下令展开调查
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-14-at-19.49.53-1-2048x1362-1.jpeg&q=75"></div>
+
+中国大使拜会巴基斯坦副总理达尔讨论双边关系及地区局势
+
+
+---
+### 总理宣布将在阿扎德查谟和克什米尔设立免费寄宿式Daanish Schools
+
+*2026-12-16*
+
+巴通社穆扎法拉巴德12月15日电 巴基斯坦总理Shehbaz Sharif周二宣布，政府将在阿扎德查谟和克什米尔（AJK）为有才华但家境贫困的儿童开办免费寄宿式Daanish Schools。
+
+总理在出席 PakTurk Maarif International Schools and Colleges 穆扎法拉巴德校区启用仪式时发表了上述讲话。
+
+Shehbaz Sharif表示，位于比姆贝尔和巴格的Daanish Schools预计将于明年4月开放，并于同月开始授课。
+
+他补充说，与Maarif Schools不同，这些学校将完全免费，为学生提供免费的住宿、膳食和衣物。他还指出，学校的教育质量将达到甚至超过巴基斯坦顶尖学院和文法学校的水平。
+
+他说，Daanish Schools将与Maarif Schools形成良性竞争。这些学校旨在帮助那些有才华、父母勤奋工作并诚实谋生，但无力承担子女教育费用的家庭。
+
+他指出，这些家庭甚至可能因为孩子生病而花光整个月的工资。
+
+他表示，这些学校将培养医生、工程师、政治家和政府官员，为巴基斯坦及AJK的发展作出贡献。
+
+总理称，让所有人都能接受教育是巴基斯坦建国的宗旨，也是对国家先辈所作牺牲的最好纪念。在讲话最后，他用乌尔都语鼓励年轻人认识自身价值，并表示年轻人的成功就是国家的进步。
+
+Shehbaz Sharif感谢土耳其总统Erdogan，并称其为“我非常亲爱的兄弟”，同时向Maarif Foundation表示感谢。他指出，这可能是该基金会在巴基斯坦建立的第26所学校。
+
+他表示，在Erdogan总统访问其所称的“第二故乡”时，对方提出了在阿扎德克什米尔再建一所学校的构想。他还感谢当地政府及行政部门为该项目提供支持和便利。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-14-at-19.49.53-1-2048x1362-1.jpeg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FSherry-Rehman-1.jpeg&q=75"></div>
+
+
+---
+### 总统赞扬安全部队挫败帕斯尼恐怖袭击
+
+*2026-12-16*
+
+巴通社伊斯兰堡12月16日电 巴基斯坦总统阿西夫·阿里·扎尔达里周三对安全部队挫败帕斯尼恐怖袭击表示赞扬，称赞他们在击毙六名受印度庇护的恐怖分子时展现出的专业精神和英勇无畏。
+
+总统府媒体部门发布的新闻稿称，总统将恐怖分子袭击无辜平民的行为描述为懦弱且应受谴责的行径。
+
+他表示，袭击无辜平民反映了恐怖分子反人类的心态。
+
+扎尔达里总统对十名平民在恐怖分子的袭击中丧生表示深切哀悼。他还向殉职士兵穆什塔克致敬，并向其家人表示慰问。
+
+总统说：“我们绝不允许俾路支省的勇敢人民被恐怖分子挟持为人质。”
+
+他重申，安全人员和无辜公民在反恐斗争中做出的牺牲不会白费。他说，烈士的牺牲进一步增强了全国反恐的决心。
+
+总统对袭击中受伤的平民和安全人员表示衷心的慰问，祝愿他们早日康复。
+
+扎尔达里总统重申了政府的决心，并表示彻底铲除在该国活动的外部恐怖网络仍然是首要任务。
+
+从中国走向世界：中国新能源汽车为何受到消费者青睐
+
+总理谴责巴斯尼恐怖袭击未遂后针对平民的无端枪击事件
+
+习近平将出席12月13日至16日在美国迈阿密举行的二十国集团峰会
+
+阿赫桑强调及时改革以适应不断变化的国家挑战
+
+总理对海尔布尔警察局爆炸案遇难者表示哀悼并下令展开调查
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-14-at-19.49.53-1-2048x1362-1.jpeg&q=75"></div>
+
+中国大使拜会巴基斯坦副总理达尔讨论双边关系及地区局势
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FSherry-Rehman-1.jpeg&q=75"></div>
+
+Sherry Rehman：巴中友谊是互信与战略合作的典范
+
+
+---
 ### 从中国走向世界：中国新能源汽车为何受到消费者青睐
 
 *2026-12-16*
@@ -22,11 +152,7 @@
 
 一名参观京津冀国际汽车展的观众笑着说道：“几乎每隔几天就有新的电动汽车车型推出。我现在甚至很难判断哪一款才是最好的。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fthumbs_b_c_123376ab1a662169157a77e02c004d15.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAPP26-011026PM-Islamabad-e1791267739179-768x558-1.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAsif-Ali-Zardari-e1783398991364-1024x682-1.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-14-at-19.49.53-1-2048x1362-1.jpeg&q=75"></div>
 
 
 ---
@@ -50,15 +176,13 @@
 
 他强调：“巴基斯坦绝不容忍恐怖主义及其外部支持者的存在。”并誓言，巴基斯坦将继续开展反恐斗争，直至彻底铲除境内恐怖主义。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAsif-Ali-Zardari-e1783398991364-1024x682-1.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-14-at-19.49.53-1-2048x1362-1.jpeg&q=75"></div>
 
 
 ---
 ### 习近平将出席12月13日至16日在美国迈阿密举行的二十国集团峰会
 
 *2026-12-15*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fthumbs_b_c_123376ab1a662169157a77e02c004d15.jpg&q=75"></div>
 
 巴通社北京12月11日电 中国外交部周五宣布，应美国总统唐纳德·特朗普的邀请，中国国家主席习近平将出席12月13日至16日在美国迈阿密举行的第二十一届二十国集团（G20）峰会。
 
@@ -72,17 +196,15 @@
 
 总理谴责巴斯尼恐怖袭击未遂后针对平民的无端枪击事件
 
-从中国走向世界：中国新能源汽车为何受到消费者青睐
+总理宣布将在阿扎德查谟和克什米尔设立免费寄宿式Daanish Schools
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAPP26-011026PM-Islamabad-e1791267739179-768x558-1.jpg&q=75"></div>
+从中国走向世界：中国新能源汽车为何受到消费者青睐
 
 总理对海尔布尔警察局爆炸案遇难者表示哀悼并下令展开调查
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-14-at-19.49.53-1-2048x1362-1.jpeg&q=75"></div>
+
 中国大使拜会巴基斯坦副总理达尔讨论双边关系及地区局势
-
-Sherry Rehman：巴中友谊是互信与战略合作的典范
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAsif-Ali-Zardari-e1783398991364-1024x682-1.jpg&q=75"></div>
 
 
 ---
@@ -108,73 +230,15 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 他以农业为例，指出如果没有合适的土壤、水分、有利的条件和稳定的环境，种子就无法发芽结果。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAPP26-011026PM-Islamabad-e1791267739179-768x558-1.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAsif-Ali-Zardari-e1783398991364-1024x682-1.jpg&q=75"></div>
-
-
----
-### 总理对海尔布尔警察局爆炸案遇难者表示哀悼并下令展开调查
-
-*2026-12-15*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAPP26-011026PM-Islamabad-e1791267739179-768x558-1.jpg&q=75"></div>
-
-巴通社伊斯兰堡12月15日电巴基斯坦总理夏巴兹·谢里夫周二对信德省海尔布尔地区阿克里警察局爆炸案造成两人死亡表示深切哀悼。
-
-总理在一份声明中向遇难者家属致以最诚挚的慰问和同情，祈祷逝者安息，并祈求上帝赐予家属力量，以度过难关。
-
-总理指示有关部门对事件进行彻底调查，并依法追究肇事者的责任。
-
-中国大使拜会巴基斯坦副总理达尔讨论双边关系及地区局势
-
-阿赫桑强调及时改革以适应不断变化的国家挑战
-
-从中国走向世界：中国新能源汽车为何受到消费者青睐
-
-总理谴责巴斯尼恐怖袭击未遂后针对平民的无端枪击事件
-
-习近平将出席12月13日至16日在美国迈阿密举行的二十国集团峰会
-
-Sherry Rehman：巴中友谊是互信与战略合作的典范
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAsif-Ali-Zardari-e1783398991364-1024x682-1.jpg&q=75"></div>
-
-
----
-### 中国大使拜会巴基斯坦副总理达尔讨论双边关系及地区局势
-
-*2026-12-15*
-
-巴通社伊斯兰堡12月14日电中华人民共和国驻巴基斯坦大使姜再冬周一在巴基斯坦外交部拜会了巴基斯坦副总理兼外交部长穆罕默德·伊沙克·达尔参议员。
-
-副总理办公室新闻稿称，双方讨论了双边合作、在多边论坛上的协调以及地区局势。
-
-大使谴责了针对雷科迪克矿业项目的恐怖击，并重申中国将继续支持巴基斯坦的反恐努力。
-
-副总理感谢大使表达的中国声援，并指出两国在困难时期守望相助的传统由来已久。
-
-双方对高层交往的势头和双边对话机制的工作表示满意。他们重申致力于深化相互战略互信，推进构建新时代巴基斯坦—中国命运共同体。
-
-Sherry Rehman：巴中友谊是互信与战略合作的典范
-
-总理对海尔布尔警察局爆炸案遇难者表示哀悼并下令展开调查
-
-从中国走向世界：中国新能源汽车为何受到消费者青睐
-
-总理谴责巴斯尼恐怖袭击未遂后针对平民的无端枪击事件
-
-习近平将出席12月13日至16日在美国迈阿密举行的二十国集团峰会
-
-阿赫桑强调及时改革以适应不断变化的国家挑战
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAsif-Ali-Zardari-e1783398991364-1024x682-1.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-14-at-19.49.53-1-2048x1362-1.jpeg&q=75"></div>
 
 
 ---
 ### Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 *2026-12-14*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FSherry-Rehman-1.jpeg&q=75"></div>
 
 巴通社伊斯兰堡12月14日电 巴基斯坦人民党副主席兼参议员谢里·拉赫曼表示，巴基斯坦与中国长达75年的友谊是历史纽带、互信与战略合作的典范，尽管经历了战争、政治变迁和全球形势的变化，两国友谊依然牢固。
 
@@ -214,51 +278,13 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 在讲话的最后，她表示，通过对话、机构合作和民间交流加强巴中友谊是两国的共同责任。她重申，巴基斯坦和中国之间历久弥新的友谊仍然是地区稳定和经济合作的坚实支柱，并在讲话结束时强调了这一点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAPP26-011026PM-Islamabad-e1791267739179-768x558-1.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAsif-Ali-Zardari-e1783398991364-1024x682-1.jpg&q=75"></div>
-
-
----
-### 总理就飓风灾害向马尔代夫总统表示慰问
-
-*2026-12-14*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAPP26-011026PM-Islamabad-e1791267739179-768x558-1.jpg&q=75"></div>
-
-巴通社伊斯兰堡12月13日电巴基斯坦总理穆罕默德·夏巴兹·谢里夫周日就卡尼飓风造成的灾害向马尔代夫总统穆罕默德·穆伊祖博士及所有受灾家庭表示深切慰问。
-
-他表示：“我祈祷马尔代夫人民平安健康，并祈祷所有参与救援工作的人员平安无事。”
-
-他表示：“我与我们兄弟般的祖国马尔代夫人民同在，为他们祈祷，愿他们能够渡过卡尼飓风带来的难关。”
-
-他补充道：“值此危难之际，巴基斯坦与马尔代夫兄弟姐妹并肩作战。我们正在紧急调派人道主义援助物资，并随时准备向马尔代夫人民提供一切可能的帮助。”
-
-Sherry Rehman：巴中友谊是互信与战略合作的典范
-
-从中国走向世界：中国新能源汽车为何受到消费者青睐
-
-总理谴责巴斯尼恐怖袭击未遂后针对平民的无端枪击事件
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fthumbs_b_c_123376ab1a662169157a77e02c004d15.jpg&q=75"></div>
-
-习近平将出席12月13日至16日在美国迈阿密举行的二十国集团峰会
-
-阿赫桑强调及时改革以适应不断变化的国家挑战
-
-总理对海尔布尔警察局爆炸案遇难者表示哀悼并下令展开调查
-
-中国大使拜会巴基斯坦副总理达尔讨论双边关系及地区局势
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAsif-Ali-Zardari-e1783398991364-1024x682-1.jpg&q=75"></div>
-
 
 ---
 ### 国际会议探讨中巴经济走廊2.0框架下青年机遇与数字化转型
 
 *2026-12-11*
 
-<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-41.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-41.jpg&q=75"></div>
 
 据周五发布的新闻稿，此次会议由巴赫里亚大学伊斯兰堡校区人文与社会科学学院联合中国传媒大学共同未来研究院以及中国驻巴基斯坦大使馆共同举办。
 
@@ -284,15 +310,13 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 发言嘉宾包括Muhammad Asim Khan Nyazee、Zarmina Baloch博士、Sidra Jalil、Junaid Ahmed、Kamran Khan以及巴赫里亚大学学生Laiba Farid。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAPP26-011026PM-Islamabad-e1791267739179-768x558-1.jpg&q=75"></div>
-
 
 ---
 ### 大使：中巴联合航天任务标志着双边战略合作的历史性里程碑
 
 *2026-12-04*
 
-<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/935722496_2651940641976426_2948823672399268407_n.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2F935722496_2651940641976426_2948823672399268407_n.jpg&q=75"></div>
 
 巴通社伊斯兰堡11月30日电中国驻巴基斯坦大使姜再冬在接受中巴两国媒体采访时表示，中巴航天员首次联合飞行是一项意义重大的事件，整个过程协调一致，体现了中巴全天候战略合作的高水平。
 
@@ -322,15 +346,13 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 大使表示，自2012年中共十八大以来，习近平主席高度重视提升中国航天实力。习近平主席明确指出，“中国愿同国际社会加强合作，和平探索、开发和利用外层空间，使太空探索及其技术进步为建设更加美好的未来做出贡献。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAPP26-011026PM-Islamabad-e1791267739179-768x558-1.jpg&q=75"></div>
-
 
 ---
 ### 中国驻巴基斯坦大使: 中巴联合航天任务标志着双边战略合作取得历史性里程碑
 
 *2026-11-30*
 
-<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/11/935722496_2651940641976426_2948823672399268407_n.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F11%2F935722496_2651940641976426_2948823672399268407_n.jpg&q=75"></div>
 
 巴通社伊斯兰堡11月30日电 中国和巴基斯坦宇航员首次共同执行太空飞行任务，确实是一项具有重大历史意义的事件。整个任务协调顺畅、配合默契，充分体现了中巴全天候战略合作伙伴关系的高水平。
 
@@ -368,15 +390,13 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 他表示，截至本月，中国已与50多个国家和国际组织签署了200多项航天合作协议。随着中巴宇航员成功执行联合航天任务，习主席 再次强调，中国愿同包括巴基斯坦在内的世界各国一道，高举和平利用外层空间的旗帜，深化空间探索国际合作，完善外层空间全球治理，确保空间探索成果更好地造福全人类。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAPP26-011026PM-Islamabad-e1791267739179-768x558-1.jpg&q=75"></div>
-
 
 ---
 ### 巴基斯坦驻华大使：中巴航天合作将拓展至科技新领域
 
 *2026-11-27*
 
-<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/11/Dr-Syed-Ali-Asad-Gillani.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F11%2FDr-Syed-Ali-Asad-Gillani.jpg&q=75"></div>
 
 巴通社北京11月26日电 巴基斯坦驻华大使 Syed Ali Asad表示，巴基斯坦宇航员齐山·阿里成功搭乘中国航天任务是巴中双边关系的一个重要里程碑，这一成就体现了两国间的互信、紧密合作和共同愿景。
 
@@ -406,15 +426,13 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 他鼓励学习汉语的学生坚持学习，并指出汉语在国际科学合作和太空探索中具有了新的意义。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAPP26-011026PM-Islamabad-e1791267739179-768x558-1.jpg&q=75"></div>
-
 
 ---
 ### 巴基斯坦驻华大使：中巴经济走廊是“全球南方”国家合作的典范
 
 *2026-11-06*
 
-<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/11/as-768x432-1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F11%2Fas-768x432-1.jpg&q=75"></div>
 
 巴通社北京11月4日电 巴基斯坦驻华大使赛义德·阿里·阿萨德·吉拉尼（Syed Ali Asad Gillani）表示，作为“一带一路”倡议下的标志性项目，中巴经济走廊（CPEC）为“全球南方”国家间的互利合作树立了典范。
 
@@ -438,7 +456,7 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 *2026-10-19*
 
-<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-16-at-19.06.03-1.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FWhatsApp-Image-2026-10-16-at-19.06.03-1.jpeg&q=75"></div>
 
 巴通社伊斯兰堡10月16日电 随着“中巴经济走廊（CPEC）高校联盟”第六届交流机制会议在中国哈尔滨工程大学圆满落幕，巴基斯坦与中国重申了加强双方在高等教育、科学研究及创新领域合作的承诺。
 
@@ -454,15 +472,13 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 此外，会议还举办了四个平行论坛，分别聚焦海洋信息、人工智能、先进材料与智能制造，以及青年合作。这些交流活动再次彰显了双方在中巴经济走廊框架下推进学术合作与创新的坚定决心。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAPP26-011026PM-Islamabad-e1791267739179-768x558-1.jpg&q=75"></div>
-
 
 ---
 ### 阿赫桑·伊克巴尔：中巴经济走廊2.0版已成为富有成效的伙伴关系
 
 *2026-10-12*
 
-<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/10/APP22-190926Islamabad-768x700-1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAPP22-190926Islamabad-768x700-1.jpg&q=75"></div>
 
 巴通社北京10月10日电巴基斯坦与中国的关系建立在相互信任、尊重彼此核心利益以及共同信念——即发展与合作是和平与繁荣的基石——之上。我们的“全天候战略合作伙伴关系”不仅在我们各自的外交政策中占据特殊地位，更深深植根于两国人民的心中。
 
@@ -482,7 +498,7 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 *2026-10-01*
 
-<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/10/PM-Shehbaz-reaffirms-Pakistans-commitment-to-deepen-ties-with-China-e1790792159986-1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FPM-Shehbaz-reaffirms-Pakistans-commitment-to-deepen-ties-with-China-e1790792159986-1.jpg&q=75"></div>
 
 巴通社伊斯兰堡9月30日电 巴基斯坦总理穆罕默德·夏巴兹·谢里夫周三重申，巴基斯坦致力于进一步加强与中国的全天候战略合作伙伴关系。
 
@@ -530,7 +546,7 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 *2026-09-29*
 
-<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/09/China-Pakistan-Joint-Welfare-Initiative-Benefits-Students-in-Sargodha.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F09%2FChina-Pakistan-Joint-Welfare-Initiative-Benefits-Students-in-Sargodha.jpg&q=75"></div>
 
 巴通社北京9月28日电山东同善儿童福利与公益发展中心、中巴医学会（CPMA）与巴基斯坦希法医疗集团（Shifa Healthcare Group）联合在巴基斯坦旁遮普省萨戈达市的一所公立女子高中和一所公立小学举办了两场学生公益活动，向100名学生捐赠了教育和体育用品。 的物资包括书包、填色画册、记号笔、绘图工具盒、足球及其他学习用品。活动还赠送了由中国儿童创作的画作，为此次公益行动增添了文化交流与民心相通的色彩。 据中国经济网（CEN）报道，项目不仅旨在提供切实的物资支持，更致力于鼓励学生满怀信心与决心追求学业，特别是在那些学习资源相对匮乏的社区。 活动期间，学生们表演了展现两国友谊的精彩节目，营造了喜庆的氛围，也彰显了对来访主办方的热烈欢迎。 此外，希法医疗集团首席执行官拉纳·奥马尔·法鲁克（Rana Umar Farooq）宣布，将对Chak No. 91 NB公立女子高中的计算机实验室进行升级改造，为学生提升数字与信息技术技能创造更好的条件。此举有望帮助缩小数字鸿沟，并让学生为适应技术驱动型经济做好更充分的准备。
 
@@ -540,7 +556,7 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 *2026-12-10*
 
-<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/11/Flag_of_the_Peoples_Republic_of_China.svg_.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F11%2FFlag_of_the_Peoples_Republic_of_China.svg_.png&q=75"></div>
 
 巴通社北京12月9日电 2026年金砖国家治理与文化交流研讨会于12月8日至9日在中国东南部福建省厦门市举行，与会者齐聚一堂，探讨金砖国家间的合作与发展。
 
@@ -562,7 +578,7 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 *2026-12-09*
 
-<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-09-115410.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-09-115410.png&q=75"></div>
 
 巴基斯坦总统阿西夫·阿里·扎尔达里（Asif Ali Zardari）周三向坦桑尼亚联合共和国总统萨米娅·苏卢胡·哈桑（Samia Suluhu Hassan）、坦桑尼亚政府及人民致以热烈祝贺，庆祝坦桑尼亚独立日。
 
@@ -571,6 +587,8 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 他表示相信，未来两国之间现有的友谊和互利合作关系将在各个领域进一步深化和拓展。
 
 巴基斯坦与波兰同意加强能源和矿产领域的合作
+
+总理宣布将在阿扎德查谟和克什米尔设立免费寄宿式Daanish Schools
 
 从中国走向世界：中国新能源汽车为何受到消费者青睐
 
@@ -582,17 +600,13 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 总理对海尔布尔警察局爆炸案遇难者表示哀悼并下令展开调查
 
-中国大使拜会巴基斯坦副总理达尔讨论双边关系及地区局势
-
-Sherry Rehman：巴中友谊是互信与战略合作的典范
-
 
 ---
 ### 巴基斯坦总理向澳大利亚总理保证将全力保障外国公民及投资项目安全
 
 *2026-12-08*
 
-<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Australia10.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FAustralia10.jpg&q=75"></div>
 
 巴通社伊斯兰堡12月8日电 巴基斯坦总理Shehbaz Sharif周二与澳大利亚总理Anthony Albanese通电话。针对俾路支省Reko Diq矿业项目遭受恐怖袭击事件，Shehbaz Sharif重申，巴基斯坦政府坚定致力于保障在巴外国公民及外国投资项目的安全。
 
@@ -618,7 +632,7 @@ Shehbaz Sharif向澳大利亚总理介绍了巴基斯坦安全部队迅速开展
 
 *2026-12-07*
 
-<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/APP48-181126Islamabad-768x516-1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FAPP48-181126Islamabad-768x516-1.jpg&q=75"></div>
 
 巴通社伊斯兰堡12月5日电 巴基斯坦副总理兼外交部长穆罕默德·伊沙克·达尔参议员周六在第24届多哈论坛期间与埃及外交部长Dr. Badr Abdelatty举行了亲切友好的会晤。
 
@@ -628,6 +642,10 @@ Shehbaz Sharif向澳大利亚总理介绍了巴基斯坦安全部队迅速开展
 
 巴基斯坦总统对中国福建省福鼎隧道火灾遇难者表示深切哀悼
 
+副总理达尔会见伊斯兰大会党代表团，强调对话与救济民众
+
+总理宣布将在阿扎德查谟和克什米尔设立免费寄宿式Daanish Schools
+
 从中国走向世界：中国新能源汽车为何受到消费者青睐
 
 总理谴责巴斯尼恐怖袭击未遂后针对平民的无端枪击事件
@@ -636,19 +654,13 @@ Shehbaz Sharif向澳大利亚总理介绍了巴基斯坦安全部队迅速开展
 
 阿赫桑强调及时改革以适应不断变化的国家挑战
 
-总理对海尔布尔警察局爆炸案遇难者表示哀悼并下令展开调查
-
-中国大使拜会巴基斯坦副总理达尔讨论双边关系及地区局势
-
-Sherry Rehman：巴中友谊是互信与战略合作的典范
-
 
 ---
 ### 阿萨迪：巴基斯坦、俄罗斯、伊朗三国经济合作可促进区域贸易和互联互通
 
 *2026-12-04*
 
-<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-22.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-22.jpg&q=75"></div>
 
 巴通社伊斯兰堡12月3日电 中国国际新闻传播中心媒体研究员穆罕默德·扎米尔·阿萨迪周四表示，加强巴基斯坦、俄罗斯和伊朗之间的经济合作可以促进区域贸易，吸引投资，改善互联互通，为共同经济增长和发展创造新的机遇。
 
@@ -670,7 +682,7 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 *2026-12-03*
 
-<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Ambassador-Syed-Haider-Shah-presents-credentials-to-UN-secretary-general-1.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FAmbassador-Syed-Haider-Shah-presents-credentials-to-UN-secretary-general-1.webp&q=75"></div>
 
 巴通社联合国12月3日电 巴基斯坦敦促联合国安理会团结一致，制止胡塞武装对沙特阿拉伯和红海航运的袭击。
 
@@ -694,7 +706,7 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 *2026-12-03*
 
-<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Tatarstan.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FTatarstan.jpg&q=75"></div>
 
 巴通社圣彼得堡12月3日电巴基斯坦总理谢赫巴兹·谢里夫周四强调，加强巴基斯坦与俄罗斯之间的企业间联系和民间交流至关重要，这有助于促进投资，并探索在共同感兴趣的领域开展合资项目的机会。
 
@@ -714,7 +726,7 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 *2026-12-02*
 
-<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/APP67-011226PM-Moscow-1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FAPP67-011226PM-Moscow-1.jpg&q=75"></div>
 
 巴通社莫斯科12月2日电Pakistan和俄罗斯联邦已同意扩大两国经济伙伴关系，计划到2030年将双边贸易额提高至50亿美元，并承诺进一步加强在能源、区域互联互通、农业、工业、科学技术、教育以及人文交流等领域的合作。
 
@@ -740,25 +752,53 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 
 ---
-### 总理在莫斯科无名烈士墓敬献花圈
+### 总理对海尔布尔警察局爆炸案遇难者表示哀悼并下令展开调查
 
-*2026-12-01*
+*2026-12-15*
 
-<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/tomb2.jpg?w=800&ssl=1&quality=75"></div>
+巴通社伊斯兰堡12月15日电巴基斯坦总理夏巴兹·谢里夫周二对信德省海尔布尔地区阿克里警察局爆炸案造成两人死亡表示深切哀悼。
 
-巴通社莫斯科12月1日电巴基斯坦总理夏巴兹·谢里夫周二在红场无名烈士墓敬献花圈，缅怀二战期间为保卫祖国而牺牲的苏联军队。
+总理在一份声明中向遇难者家属致以最诚挚的慰问和同情，祈祷逝者安息，并祈求上帝赐予家属力量，以度过难关。
 
-总理携代表团抵达莫斯科，敬献的花圈上系有巴基斯坦国旗颜色的丝带。
+总理指示有关部门对事件进行彻底调查，并依法追究肇事者的责任。
 
-总理默哀片刻，向为保卫祖国而献出生命的英勇战士致敬。
+中国大使拜会巴基斯坦副总理达尔讨论双边关系及地区局势
 
-随后奏响巴基斯坦和俄罗斯国歌，仪仗队特级军乐队奏乐致敬。
+阿赫桑强调及时改革以适应不断变化的国家挑战
 
-应俄罗斯总统弗拉基米尔的邀请，总理于周一晚抵达莫斯科。陪同他的高级代表团包括副总理兼外交部长穆罕默德·伊沙克·达尔参议员、联邦部长阿哈德·汗·奇玛、萨达尔·阿瓦伊斯·艾哈迈德·汗·莱加里和阿塔乌拉·塔拉尔，以及总理特别助理。
+总理宣布将在阿扎德查谟和克什米尔设立免费寄宿式Daanish Schools
 
-巴基斯坦医生赴华行医，为家乡带来医疗服务
+从中国走向世界：中国新能源汽车为何受到消费者青睐
 
-巴基斯坦陆军参谋长阿西姆·穆尼尔会见俄罗斯总参谋长
+总理谴责巴斯尼恐怖袭击未遂后针对平民的无端枪击事件
+
+习近平将出席12月13日至16日在美国迈阿密举行的二十国集团峰会
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-14-at-19.49.53-1-2048x1362-1.jpeg&q=75"></div>
+
+
+---
+### 中国大使拜会巴基斯坦副总理达尔讨论双边关系及地区局势
+
+*2026-12-15*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-14-at-19.49.53-1-2048x1362-1.jpeg&q=75"></div>
+
+巴通社伊斯兰堡12月14日电中华人民共和国驻巴基斯坦大使姜再冬周一在巴基斯坦外交部拜会了巴基斯坦副总理兼外交部长穆罕默德·伊沙克·达尔参议员。
+
+副总理办公室新闻稿称，双方讨论了双边合作、在多边论坛上的协调以及地区局势。
+
+大使谴责了针对雷科迪克矿业项目的恐怖击，并重申中国将继续支持巴基斯坦的反恐努力。
+
+副总理感谢大使表达的中国声援，并指出两国在困难时期守望相助的传统由来已久。
+
+双方对高层交往的势头和双边对话机制的工作表示满意。他们重申致力于深化相互战略互信，推进构建新时代巴基斯坦—中国命运共同体。
+
+Sherry Rehman：巴中友谊是互信与战略合作的典范
+
+总理对海尔布尔警察局爆炸案遇难者表示哀悼并下令展开调查
+
+总理宣布将在阿扎德查谟和克什米尔设立免费寄宿式Daanish Schools
 
 从中国走向世界：中国新能源汽车为何受到消费者青睐
 
@@ -768,19 +808,11 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 阿赫桑强调及时改革以适应不断变化的国家挑战
 
-总理对海尔布尔警察局爆炸案遇难者表示哀悼并下令展开调查
-
-中国大使拜会巴基斯坦副总理达尔讨论双边关系及地区局势
-
-Sherry Rehman：巴中友谊是互信与战略合作的典范
-
 
 ---
 ### 总统对中国地震造成的伤亡和破坏表示哀悼
 
 *2026-12-14*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAsif-Ali-Zardari-e1783398991364-1024x682-1.jpg&q=75"></div>
 
 巴通社伊斯兰堡12月14日电 巴基斯坦总统阿西夫·阿里·扎尔达里周一就中国甘肃省地震造成的宝贵生命损失和巨大破坏表示深切哀悼。
 
@@ -792,6 +824,8 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 中国电动汽车制造商助力东南亚构建本地供应链
 
+总理宣布将在阿扎德查谟和克什米尔设立免费寄宿式Daanish Schools
+
 从中国走向世界：中国新能源汽车为何受到消费者青睐
 
 总理谴责巴斯尼恐怖袭击未遂后针对平民的无端枪击事件
@@ -802,17 +836,13 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 总理对海尔布尔警察局爆炸案遇难者表示哀悼并下令展开调查
 
-中国大使拜会巴基斯坦副总理达尔讨论双边关系及地区局势
-
-Sherry Rehman：巴中友谊是互信与战略合作的典范
-
 
 ---
 ### 总理向商界保证全力支持解决贸易壁垒
 
 *2026-12-11*
 
-<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-11-at-10.51.13-AM-2048x1366-1.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-11-at-10.51.13-AM-2048x1366-1.jpeg&q=75"></div>
 
 巴通社伊斯兰堡12月11日电巴基斯坦总理穆罕默德·夏巴兹·谢里夫周五向商界领袖保证，政府将全力支持他们应对贸易相关挑战，并指示有关部门在他们赴新加坡开展业务之前解决运输、认证和其他问题。
 
@@ -832,6 +862,10 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 技术部长与华为代表团探讨人工智能网络安全和数字基础设施领域的合作
 
+副总理达尔会见伊斯兰大会党代表团，强调对话与救济民众
+
+总理宣布将在阿扎德查谟和克什米尔设立免费寄宿式Daanish Schools
+
 从中国走向世界：中国新能源汽车为何受到消费者青睐
 
 总理谴责巴斯尼恐怖袭击未遂后针对平民的无端枪击事件
@@ -840,19 +874,13 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 阿赫桑强调及时改革以适应不断变化的国家挑战
 
-总理对海尔布尔警察局爆炸案遇难者表示哀悼并下令展开调查
-
-中国大使拜会巴基斯坦副总理达尔讨论双边关系及地区局势
-
-Sherry Rehman：巴中友谊是互信与战略合作的典范
-
 
 ---
 ### 总统在国际人权日重申巴基斯坦对人权的承诺
 
 *2026-12-10*
 
-<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/11/asif-ali-zardari-1-1.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F11%2Fasif-ali-zardari-1-1.webp&q=75"></div>
 
 巴通社伊斯兰堡12月10日电 值此国际人权日之际，阿西夫·阿里·扎尔达里总统重申巴基斯坦致力于保护基本人权，确保所有公民无论信仰、种姓或信条，享有平等和正义。
 
@@ -874,7 +902,7 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 *2026-12-09*
 
-<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-09-141316-768x347-1.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-09-141316-768x347-1.png&q=75"></div>
 
 在纪念国际反腐败日举行的题为“公共支出透明度与问责制”的研讨会上，Ahsan Iqbal 表示，每一位巴基斯坦公民都应积极参与发现资金流失问题，并举报发展资金滥用行为，确保公共资源用于预定用途。
 
@@ -896,7 +924,7 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 *2026-12-08*
 
-<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/10/APP26-011026PM-Islamabad-e1791267739179-768x558-3.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAPP26-011026PM-Islamabad-e1791267739179-768x558-3.jpg&q=75"></div>
 
 巴通社伊斯兰堡12月8日电 巴基斯坦总理Shehbaz Sharif周二再次重申，巴基斯坦坚定不移地致力于彻底消除恐怖主义，并呼吁国际社会支持巴基斯坦打击这一威胁。他保证，将把Reko Diq恐怖袭击事件的所有实施者、协助者、教唆者及幕后支持者绳之以法。
 
@@ -924,7 +952,7 @@ Shehbaz Sharif重申，巴基斯坦数十年来在打击恐怖主义过程中已
 
 *2026-12-07*
 
-<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/11/asif-ali-zardari-1-1.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F11%2Fasif-ali-zardari-1-1.webp&q=75"></div>
 
 巴通社伊斯兰堡12月5日电 巴基斯坦总统周六对中国福建省福鼎市发生的严重隧道火灾表示深切悲痛。此次火灾造成宝贵生命损失。
 
@@ -938,6 +966,10 @@ Shehbaz Sharif重申，巴基斯坦数十年来在打击恐怖主义过程中已
 
 巴基斯坦孔子学院教学点赞赏中国对巴基斯坦航天事业的支持，中文学习热度持续上升
 
+副总理达尔会见伊斯兰大会党代表团，强调对话与救济民众
+
+总理宣布将在阿扎德查谟和克什米尔设立免费寄宿式Daanish Schools
+
 从中国走向世界：中国新能源汽车为何受到消费者青睐
 
 总理谴责巴斯尼恐怖袭击未遂后针对平民的无端枪击事件
@@ -946,39 +978,13 @@ Shehbaz Sharif重申，巴基斯坦数十年来在打击恐怖主义过程中已
 
 阿赫桑强调及时改革以适应不断变化的国家挑战
 
-总理对海尔布尔警察局爆炸案遇难者表示哀悼并下令展开调查
-
-中国大使拜会巴基斯坦副总理达尔讨论双边关系及地区局势
-
-Sherry Rehman：巴中友谊是互信与战略合作的典范
-
-
----
-### 总理与普京总统誓言将双边关系发展为强有力的经济伙伴关系
-
-*2026-12-04*
-
-<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/APP68-011226PM-Moscow-768x612-1.jpg?w=800&ssl=1&quality=75"></div>
-
-巴通社莫斯科12月1日电巴基斯坦和俄罗斯联邦周二表示，双方决心进一步扩大在贸易、农业、能源、钢铁、工程和教育等各领域的双边合作，并承诺将双边关系发展为强有力的经济伙伴关系。
-
-总理与俄罗斯总统弗拉基米尔·普京在莫斯科举行会晤，双方讨论了双边关系与合作，并承诺扩大在贸易、教育和多边外交领域的合作。
-
-总理在开幕致辞中感谢俄罗斯总统并向双方代表团成员致以问候，他表示很高兴访问俄罗斯首都，并强调需要将双边关系发展为经济合作，称之为“双赢”。
-
-总理夏巴兹·夏巴兹·谢赫巴兹携副总理兼外交部长穆罕默德·伊沙克·达尔参议员、陆军参谋长兼国防军总司令赛义德·阿西姆·穆尼尔元帅及其他代表团成员访问俄罗斯。
-
-巴基斯坦总理向俄罗斯总统发出邀请，希望他能在方便的时候对巴基斯坦进行双边访问，并出席明年在伊斯兰堡举行的上海合作组织峰会。总理还请求俄罗斯在峰会举办方面提供指导和支持。
-
-普京总统对巴基斯坦总理的来访表示欢迎，感谢他接受俄罗斯的邀请并率领庞大的代表团出访，并表示希望此次访问取得丰硕成果。
-
 
 ---
 ### 技术部长与华为代表团探讨人工智能网络安全和数字基础设施领域的合作
 
 *2026-12-11*
 
-<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-11-143953.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-11-143953.png&q=75"></div>
 
 巴通社迪拜12月11日电 巴基斯坦技术和电信部长莎扎·法蒂玛·哈瓦贾(Shaza Fatima Khawaja)会见了由华为全球网络安全与隐私保护总裁王杰夫(Jeff Wang)率领的华为高级代表团，双方就人工智能(AI)、网络安全、数字基础设施、互联互通、创新和技能发展等领域的合作进行了探讨。
 
@@ -1008,7 +1014,7 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 *2026-12-10*
 
-<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-10-113717.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-10-113717.png&q=75"></div>
 
 巴通社伦敦12月10日电 巴基斯坦联邦商务部长贾姆·卡迈勒·汗在巴基斯坦驻伦敦高级专员公署的商务厅与英国-巴基斯坦工商会（UKPCCI）举行了午餐会。
 
@@ -1026,7 +1032,7 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 *2026-12-09*
 
-<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Senate-Standing-Committee-on-Defence-Chairman-Mushahid-Hussain-Syed-768x432-1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FSenate-Standing-Committee-on-Defence-Chairman-Mushahid-Hussain-Syed-768x432-1.jpg&q=75"></div>
 
 巴通社伊斯兰堡12月9日电 巴基斯坦-中国研究所主席、参议员穆沙希德·侯赛因·赛义德周三呼吁加强巴中在工程、科学、技术和创新领域的合作，并表示两国可以共同为发展、繁荣和地区稳定做出贡献。
 
@@ -1052,7 +1058,7 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 *2026-12-08*
 
-<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/australia-FM-e1796714994553.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Faustralia-FM-e1796714994553.jpg&q=75"></div>
 
 巴基斯坦副总理兼外交部长参议员穆罕默德·伊沙克·达尔（Senator Mohammad Ishaq Dar）周二与澳大利亚外交部长佩妮·黄（Senator Penny Wong）通电话，对澳大利亚公民肖恩·哈德森（Shane Hudson）在雷科迪克（Reko Diq）矿业项目遭受的恐怖袭击中不幸遇难，向其家属表达深切哀悼。
 
@@ -1066,6 +1072,10 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 巴基斯坦总理向澳大利亚总理保证将全力保障外国公民及投资项目安全
 
+副总理达尔会见伊斯兰大会党代表团，强调对话与救济民众
+
+总理宣布将在阿扎德查谟和克什米尔设立免费寄宿式Daanish Schools
+
 从中国走向世界：中国新能源汽车为何受到消费者青睐
 
 总理谴责巴斯尼恐怖袭击未遂后针对平民的无端枪击事件
@@ -1074,19 +1084,13 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 阿赫桑强调及时改革以适应不断变化的国家挑战
 
-总理对海尔布尔警察局爆炸案遇难者表示哀悼并下令展开调查
-
-中国大使拜会巴基斯坦副总理达尔讨论双边关系及地区局势
-
-Sherry Rehman：巴中友谊是互信与战略合作的典范
-
 
 ---
 ### 总理呼吁加强巴基斯坦与俄罗斯的双边贸易
 
 *2026-12-03*
 
-<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-02-at-6.50.23-PM.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-02-at-6.50.23-PM.jpeg&q=75"></div>
 
 巴通社伊斯兰堡12月2日电 巴基斯坦总理穆罕默德·夏巴兹·谢里夫周三强调，有必要扩大与俄罗斯联邦的双边贸易。他指出，目前的贸易额应该反映出两国在各个领域共享的巨大经济潜力。
 
@@ -1100,6 +1104,8 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 阿萨迪：巴基斯坦、俄罗斯、伊朗三国经济合作可促进区域贸易和互联互通
 
+总理宣布将在阿扎德查谟和克什米尔设立免费寄宿式Daanish Schools
+
 从中国走向世界：中国新能源汽车为何受到消费者青睐
 
 总理谴责巴斯尼恐怖袭击未遂后针对平民的无端枪击事件
@@ -1110,17 +1116,11 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 总理对海尔布尔警察局爆炸案遇难者表示哀悼并下令展开调查
 
-中国大使拜会巴基斯坦副总理达尔讨论双边关系及地区局势
-
-Sherry Rehman：巴中友谊是互信与战略合作的典范
-
 
 ---
 ### 总统：为维护国家安全消灭恐怖分子势在必行
 
 *2026-12-02*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAsif-Ali-Zardari-e1783398991364-1024x682-1.jpg&q=75"></div>
 
 巴通社伊斯兰堡12月2日电总统向安全部队致敬，赞扬他们在俾路支省 Chagai、Kalat 和 Washuk 地区开展的情报主导行动中击毙16名由印度支持的恐怖分子。
 
@@ -1136,6 +1136,10 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 巴基斯坦总理将于12月4日访问伊朗，出席在德黑兰举行的第十八届经济合作组织峰会
 
+副总理达尔会见伊斯兰大会党代表团，强调对话与救济民众
+
+总理宣布将在阿扎德查谟和克什米尔设立免费寄宿式Daanish Schools
+
 从中国走向世界：中国新能源汽车为何受到消费者青睐
 
 总理谴责巴斯尼恐怖袭击未遂后针对平民的无端枪击事件
@@ -1144,19 +1148,13 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 阿赫桑强调及时改革以适应不断变化的国家挑战
 
-总理对海尔布尔警察局爆炸案遇难者表示哀悼并下令展开调查
-
-中国大使拜会巴基斯坦副总理达尔讨论双边关系及地区局势
-
-Sherry Rehman：巴中友谊是互信与战略合作的典范
-
 
 ---
 ### 2026年巴基斯坦文化节盛大开幕，展现巴基斯坦丰富的文化多样性
 
 *2026-12-01*
 
-<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-11-27-131933.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-11-27-131933.png&q=75"></div>
 
 巴通社伊斯兰堡11月27日电 一场精彩纷呈的巴基斯坦文化节——2026年巴基斯坦文化节（Lok Mela 2026）于周五在伊斯兰堡盛大开幕，汇聚了来自全国各地的数百名工匠和艺术家。此次文化节由巴基斯坦联邦国家遗产和文化部长奥朗则布·汗·基奇（Aurangzeb Khan Khichi）主持开幕。
 
@@ -1185,48 +1183,6 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 他表示，每天将有超过100位艺术家进行表演，在为期10天的艺术节期间，将有约1500名工匠和艺术家展示他们的技艺和才华。
 
 开幕式的一大亮点是表彰了对传统艺术和工艺做出杰出贡献的人士。
-
-
----
-### 中国航天员齐山·阿里预计将于近日返回东风着陆场
-
-*2026-11-30*
-
-<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/11/Zeeshan-Ali-Chinese-astronaut-expected-to-return-to-Dongfeng-landing-site-in-coming-days.jpg?w=800&ssl=1&quality=75"></div>
-
-巴通社北京11月29日电 巴基斯坦正翘首期盼其首位进入地球轨道的航天员穆罕默德·齐山·阿里搭乘中国神舟二十三号飞船返回地球。这一历史性任务激发了巴基斯坦的民族自豪感，也体现了巴基斯坦对未来科学发展的期盼。
-
-阿里已完成其在天宫空间站开展的光合蓝藻实验任务。此外，天宫空间站还为他准备了包含巴基斯坦特色菜肴的特制菜单，这也凸显了中国在载人航天国际合作中秉持的文化敏感性和以人为本的理念。
-
-阿里将与中国航天员张志远和李嘉颖一同搭乘神舟二十三号飞船，于近日返回位于中国北方的东风着陆场。目前，返回的航天员已完成各自的任务，着陆场及相关系统正在进行最后的准备工作。
-
-据《环球时报》周日报道，在巴基斯坦国内持续关注之际，齐山·阿里即将返回地球。巴基斯坦政界人士、科研机构和媒体都强调了此次任务对巴基斯坦太空探索事业的重要意义。
-
-齐山·阿里于周六完成了他负责的光合蓝藻实验，这是他在空间站的第四天。
-
-神舟二十四号任务正在开展四项联合科学实验，巴基斯坦研究人员主导实验方案的制定和科学目标的确定，而中方研究人员则提供工程支持。
-
-这项研究涉及蓝藻、藜麦、石墨烯混合复合材料和碳纤维复合材料。齐山·阿里将带回第一批蓝藻样本，供地球上的研究人员进行进一步分析。
-
-除了科学合作之外，齐山·阿里在中国空间站的日常生活也为此次历史性任务提供了另一个视角。
-
-周三，当齐山·阿里进入天宫时，中国航天员李嘉颖在轨道上亲手为他烘焙了新鲜出炉的纸杯蛋糕，以示欢迎。这位巴基斯坦航天员用普通话表达了对热情欢迎的感谢。
-
-这份热情的欢迎背后，是中国航天食品研究人员数月来的精心准备，旨在满足巴基斯坦航天员的饮食习惯、营养需求和个人喜好。
-
-据新华社报道，中国航天员中心专门开发了一个包含100多种食品的储备库，其中包括七道新研发的巴基斯坦风味菜肴，例如尼哈里牛肉、羊肉咖喱、咖喱鹰嘴豆和黄油鸡。
-
-该中心研究员陈俊利透露，这份菜单的设计既满足了航天员的营养需求，又兼顾了他们的个人喜好，以及在适应微重力初期对易于消化食物的需求。
-
-“整条生产线都是完全符合清真标准的，”陈俊利说。
-
-此次食物准备也融入了巴基斯坦宇航员在中国训练期间形成的文化交流元素。
-
-中国研究人员最初考虑提供巴基斯坦传统香料奶茶，但巴基斯坦宇航员后来爱上了中国红茶和米饭，并在任务期间要求增加这两种食物的供应，因此调整了菜单。
-
-在宇航员交接期间，中国研究人员还为六名宇航员设计了共享餐，菜肴既符合双方宇航员的口味，又尊重了巴基斯坦的饮食习惯。
-
-从共同设计的科学实验到在轨道上共享的晚餐，此次任务生动地展现了国际空间合作如何超越技术合作，涵盖对不同文化传统的尊重以及宇航员在太空共同生活和工作的日常需求。
 
 
 ---
@@ -1302,7 +1258,7 @@ Prime Minister Shehbaz 表示，时隔42年再次来到莫斯科，这座城市�
 
 *2026-11-24*
 
-<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/11/gold-price-decreases-by-rs2-500-per-tola-in-pakistan-1680783889-6398-900x505-1-1.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F11%2Fgold-price-decreases-by-rs2-500-per-tola-in-pakistan-1680783889-6398-900x505-1-1.avif&q=75"></div>
 
 巴通社伊斯兰堡11月24日电据巴基斯坦全境金银珠宝商协会（All Pakistan Sarafa Gems and Jewellers Association）发布的最新价格，周二当地市场金价上涨。其中，24K金每托拉价格上涨1300卢比，达到385,436卢比。 与此同时，10克24K金的价格上涨1115卢比，至330,449卢比；10克22K金的价格则上涨1022卢比，至302,922卢比。
 
@@ -1312,6 +1268,10 @@ Prime Minister Shehbaz 表示，时隔42年再次来到莫斯科，这座城市�
 
 中国成功发射“神舟二十四号”，巴基斯坦首位航天员进入太空
 
+副总理达尔会见伊斯兰大会党代表团，强调对话与救济民众
+
+总理宣布将在阿扎德查谟和克什米尔设立免费寄宿式Daanish Schools
+
 从中国走向世界：中国新能源汽车为何受到消费者青睐
 
 总理谴责巴斯尼恐怖袭击未遂后针对平民的无端枪击事件
@@ -1320,19 +1280,13 @@ Prime Minister Shehbaz 表示，时隔42年再次来到莫斯科，这座城市�
 
 阿赫桑强调及时改革以适应不断变化的国家挑战
 
-总理对海尔布尔警察局爆炸案遇难者表示哀悼并下令展开调查
-
-中国大使拜会巴基斯坦副总理达尔讨论双边关系及地区局势
-
-Sherry Rehman：巴中友谊是互信与战略合作的典范
-
 
 ---
 ### 巴基斯坦财政部长与埃塞俄比亚大使就贸易及双边合作进行探讨
 
 *2026-10-26*
 
-<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/10/Screenshot-2026-10-26-160137-768x422-1.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FScreenshot-2026-10-26-160137-768x422-1.png&q=75"></div>
 
 巴通社伊斯兰堡10月26日电 埃塞俄比亚联邦民主共和国驻巴基斯坦特命全权大使奥马尔·侯赛因·奥巴（Oumer Hussein Oba）拜会了巴基斯坦财政部长穆罕默德·奥朗泽布（Muhammad Aurangzeb）参议员。双方就加强两国间的双边贸易、投资以及金融和银行业互联互通等议题进行了探讨。
 
@@ -1350,7 +1304,7 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 *2026-10-21*
 
-<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-21-at-4.02.07-PM.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FWhatsApp-Image-2026-10-21-at-4.02.07-PM.jpeg&q=75"></div>
 
 巴通社德黑兰10月21日电 巴基斯坦驻德黑兰大使馆在经济合作组织文化研究所（ECI）举办了题为“跨越时代的巴基斯坦”的文化展览，旨在展示巴基斯坦丰富的历史文化遗产，及其与周边地区文明之间源远流长的联系。
 
@@ -1374,7 +1328,7 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 *2026-10-13*
 
-<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/10/daanish.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2Fdaanish.jpg&q=75"></div>
 
 巴通社伊斯兰堡10月12日的 巴基斯坦总理夏巴兹·谢里夫（Shehbaz Sharif）周一指示有关部门，通过学术界与产业界的有效合作，将伊斯兰堡Daanish IT园区（Daanish IT Park Islamabad）建设成为世界级的科技中心，并将其打造为现代信息技术（IT）生态系统的核心枢纽。
 
@@ -1396,7 +1350,7 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 *2026-10-01*
 
-<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/10/political-activities-not-banned-in-punjab-says-mohsin-naqvi-1678617011-9638-1.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2Fpolitical-activities-not-banned-in-punjab-says-mohsin-naqvi-1678617011-9638-1.jpeg&q=75"></div>
 
 巴通社伊斯兰堡10月1日电 巴基斯坦联邦内政部长莫辛·纳克维（Mohsin Naqvi）就中华人民共和国成立77周年向中国领导层及人民表示祝贺，并重申了巴中之间牢固的伙伴关系与友谊。
 
@@ -1426,7 +1380,7 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 *2026-09-29*
 
-<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/09/PBS-1-1280x720-2-1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F09%2FPBS-1-1280x720-2-1.jpg&q=75"></div>
 
 巴通社伊斯兰堡9月28日电 巴基斯坦统计局（PBS）报告称，本财年前两个月，以卢比计算的出口额同比增长了5.58%。 根据PBS的临时数据，7月至8月（2026-27财年）期间的出口额为15,264.58亿卢比，而去年同期为14,457.87亿卢比，增幅为5.58%。 从同比来看，与2025年8月的6,832.09亿卢比出口额相比，出口额增长了3.32%，达到7,058.92亿卢比。同样，与7月份8,205.66亿卢比的出口额相比，2026年8月的出口额增长了13.97%。 2026年8月的主要出口商品包括：针织品（1,306.91亿卢比）、成衣（1,019.03亿卢比）、床上用品（708.16亿卢比）、棉布（373.90亿卢比）、其他大米（289.53亿卢比）、棉纱（261.40亿卢比）、巴斯马蒂大米（243.41亿卢比）、毛巾（235.37亿卢比）、其他纺织制成品（不含毛巾和床上用品，191.10亿卢比）以及肉类及肉制品（130.87亿卢比）。 另一方面，2026年7月至8月期间的进口总额为35,462.80亿卢比，而…… ……与去年同期的3,154,176百万卢比相比，增长了12.43%。 2026年8月，巴基斯坦进口额为1,625,993百万卢比；相比之下，2026年7月为1,920,287百万卢比，2025年8月为1,495,210百万卢比。这意味着该月进口额较2026年7月下降了15.33%，但较2025年8月增长了8.75%。 2026年8月的主要进口商品包括：原油（201,173百万卢比）、石油产品（132,941百万卢比）、电机及电气设备（85,874百万卢比）、棕榈油（75,666百万卢比）、塑料原料（68,191百万卢比）、钢铁废料（55,807百万卢比）、液化天然气（52,122百万卢比）、钢铁（50,373百万卢比）、原棉（47,033百万卢比）以及汽车（CKD/SKD散件）（46,798百万卢比）。
 
@@ -1436,7 +1390,7 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 *2026-08-31*
 
-<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/08/WhatsApp-Image-2026-08-28-at-9.08.01-AM.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F08%2FWhatsApp-Image-2026-08-28-at-9.08.01-AM.jpeg&q=75"></div>
 
 巴通社伊斯兰堡8月30日电 巴基斯坦和沙特阿拉伯已达成共识，双方将在未来两年内努力将巴基斯坦对沙特阿拉伯的农产品和食品出口额提升至30亿美元，以深化两国在粮食安全和农业领域的合作。
 
@@ -1450,6 +1404,10 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 巴基斯坦与吉尔吉斯斯坦签署双边协议加强多领域合作
 
+副总理达尔会见伊斯兰大会党代表团，强调对话与救济民众
+
+总理宣布将在阿扎德查谟和克什米尔设立免费寄宿式Daanish Schools
+
 从中国走向世界：中国新能源汽车为何受到消费者青睐
 
 总理谴责巴斯尼恐怖袭击未遂后针对平民的无端枪击事件
@@ -1457,9 +1415,3 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 习近平将出席12月13日至16日在美国迈阿密举行的二十国集团峰会
 
 阿赫桑强调及时改革以适应不断变化的国家挑战
-
-总理对海尔布尔警察局爆炸案遇难者表示哀悼并下令展开调查
-
-中国大使拜会巴基斯坦副总理达尔讨论双边关系及地区局势
-
-Sherry Rehman：巴中友谊是互信与战略合作的典范

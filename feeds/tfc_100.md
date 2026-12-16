@@ -3854,8 +3854,6 @@ EP257｜AI時代，學校該教什麼？教育部推百億「人才方舟計畫�
 
 iframe plugin v.6.0 wordpress.org/plugins/iframe/ [googlesitekit-end-of-content]
 
-https://view.genially.com/6a7ab6e9d559dbdf42a47969
-
 
 ---
 ### 破解釣魚信招數  詐團利用政府網站轉寄功能  假冒「.gov.tw」網域

@@ -4270,7 +4270,7 @@ Facebook專頁「台灣人不當中國人」於4月19日發佈帖文作類似宣
 
 網傳影片第1分21至28秒顯示法官宣判駁回訴訟及頒令要求母親道歉。然而逆向搜尋截圖可發現直播法庭審訊的《Law&Crime Network》之YouTube影片，為2022年4月美國新澤西州一宗槍擊案的審訊片段。對比可見片中場景、法官的外貌及衣著均與網傳影片相關段落相同。 [15]
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2Fvideo-0126.jpg&q=75" alt="圖15-16：網傳影片截圖及YouTube頻道「Law&amp;Crime Network」影片截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2Fvideo-0126.jpg&q=75" alt="圖15-16：網傳影片截圖及YouTube頻道「Law&Crime Network」影片截圖。"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2FYouTube-Law-Crime-Network.png&q=75"></div>
 
@@ -4316,7 +4316,7 @@ Facebook專頁「台灣人不當中國人」於4月19日發佈帖文作類似宣
 
 「Things You Don't Know」帖文在2025年12月27日發佈，遲於上述「有趣的動物們」帖文，故亦非有關消息的最早出處。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2FFacebook-Things-You-Don-t-Know.png&q=75" alt="圖4：Facebook專頁「Things You Don't Know」帖文截圖。"></div><p align="center"><em>圖4：Facebook專頁「Things You Don&#x27;t Know」帖文截圖。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2FFacebook-Things-You-Don-t-Know.png&q=75" alt="圖4：Facebook專頁「Things You Don't Know」帖文截圖。"></div><p align="center"><em>圖4：Facebook專頁「Things You Don't Know」帖文截圖。</em></p>
 
 在Google逆向搜尋「有趣的動物們」帖文附圖，可見最早出處為Facebook群組「Fur Babies Furever」一則於2025年12月13日發佈的帖文，該帖文轉發專頁「Story Space Media」於同日發佈的帖文。 [7,8]
 

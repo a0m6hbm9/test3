@@ -1,8 +1,8 @@
-### Some clarity over licence fee but questions remain for BBC and Burnham
+### Katie Razzall: The new £150 fee for the BBC will be a tough sell
 
-*2026-12-16 08:18*
+*2026-12-16 10:24*
 
-The prime minister announced a new £150 funding plan for the BBC that is £30 less than the current licence fee.
+Why the government and the BBC have a mountain to climb to sell the overhauled TV licence fee to the public.
 
 
 ---
@@ -11,6 +11,14 @@ The prime minister announced a new £150 funding plan for the BBC that is £30 l
 *2026-12-15 22:00*
 
 The women accuse the billionaire businessman of sexual abuse and predatory behaviour - claims he denies.
+
+
+---
+### UK inflation rate remains at 3.6%
+
+*2026-12-16 09:11*
+
+Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said.
 
 
 ---
@@ -24,9 +32,9 @@ The Times has reported details of a memo sent to Prime Minister Andy Burnham by 
 ---
 ### Trump closes G20 summit saying Putin wants a deal, but Zelensky does not
 
-*2026-12-16 05:53*
+*2026-12-16 10:02*
 
-The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation.
+As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation.
 
 
 ---
@@ -56,7 +64,7 @@ Critics have questioned if Marvel's multiverse crossover blockbuster is the wors
 ---
 ### Burnham warns AI-led cyber attacks could target bank accounts
 
-*2026-12-16 09:16*
+*2026-12-16 10:58*
 
 The prime minister plans to use Britain's G20 presidency to broker worldwide agreement on AI safety.
 
@@ -78,11 +86,11 @@ If the trial gets the go-ahead it could be an important step towards the wider u
 
 
 ---
-### First Christmas on weight-loss jabs? Here's how to survive the food-filled season
+### What does the £150 'household fee' mean for the BBC?
 
-*2026-12-16 05:56*
+*2026-12-16 10:34*
 
-Without food cravings, many say their focus shifts to family but others admit a Christmas with no indulgence can feel odd.
+Andy Burnham has said the government plans to introduce a £150 yearly "universal fee" for households to fund the BBC, replacing the current TV licence.
 
 
 ---
@@ -94,11 +102,43 @@ The UK Prime Minister sat down with political editor Chris Mason to discuss the 
 
 
 ---
-### They built a $200m migrant bail empire - now they face disturbing allegations of abuse
+### Henry Zeffman: The messy politics of funding the BBC is far from over
 
-*2026-12-16 00:23*
+*2026-12-16 08:18*
 
-Five young men have come forward with sexual assault allegations against the former owners of a major US immigration business.
+The prime minister announced a new £150 funding plan for the BBC that is £30 less than the current licence fee.
+
+
+---
+### Why is the licence fee being changed?
+
+*2026-12-16 10:02*
+
+The annual cost will be reduced but all households will be required to pay, under an overhauled system.
+
+
+---
+### First Christmas on weight-loss jabs? Here's how to survive the food-filled season
+
+*2026-12-16 05:56*
+
+Without food cravings, many say their focus shifts to family but others admit a Christmas with no indulgence can feel odd.
+
+
+---
+### How does a jealous ex become a murderer at 18?
+
+*2026-12-16 06:06*
+
+A psychologist explains what may have motivated Kayla Smith to kill her teenage love rival.
+
+
+---
+### The climbing 'nerd' drawn back to the sport by her Paralympic dream
+
+*2026-12-16 06:44*
+
+Abbie Robinson thought she had reached the summit of her sport, so quit. Then climbing was added to the Paralympics.
 
 
 ---
@@ -110,11 +150,35 @@ The BBC's Sarah Smith highlights key moments from the summit - and the disagreem
 
 
 ---
-### The Papers: 'Feathers fly at G20' and 'Plan to save the BBC'
+### They built a $200m migrant bail empire - now they face disturbing allegations of abuse
 
-*2026-12-16 05:36*
+*2026-12-16 00:23*
 
-G20 tensions and BBC funding plans are the top stories in Wednesday's papers.
+Five young men have come forward with sexual assault allegations against the former owners of a major US immigration business.
+
+
+---
+### Ballet helps children in Nairobi's biggest slum leap towards their dreams
+
+*2026-12-16 00:25*
+
+Crime, teenage pregnancy and a lack of safe spaces for children are among the challenges facing families in Kibera slum.
+
+
+---
+### Windsor Castle hosts silent disco as King seeks 'hand of friendship' for the lonely
+
+*2026-12-15 19:11*
+
+King Charles says too many people will feel isolated and lonely at Christmas.
+
+
+---
+### The Range, Wilko and Homebase warn customer data accessed in latest cyber breach
+
+*2026-12-16 10:44*
+
+The parent company of the High Street retailers said an unauthorised third party accessed its systems.
 
 
 ---
@@ -126,19 +190,19 @@ Border Patrol agent Jesus Ochoa faces two counts of murder over the killing of P
 
 
 ---
+### Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal
+
+*2026-12-16 03:00*
+
+Lemme, co-founded by the reality star four years ago, produces wellness and dietary supplements for women.
+
+
+---
 ### Mother of Henry Nowak's killer to be deported on 9 January
 
 *2026-12-15 17:34*
 
 Kiran Kaur, the mother of Vickrum Digwa, has been told she will be deported on 9 January.
-
-
----
-### Single-digit temperatures to return as wind and rain sweep across UK
-
-*2026-12-16 07:18*
-
-Warm air has lifted temperatures to 15C in parts of the UK but slightly chillier conditions are on the way, along with spells of wind and rain.
 
 
 ---
@@ -155,30 +219,6 @@ New dedicated signs have been developed for 100 artificial intelligence terms in
 *2026-12-15 17:42*
 
 Around 1,000 prisoners were exchanged on Tuesday, with more expected in coming days.
-
-
----
-### Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal
-
-*2026-12-16 03:00*
-
-Lemme, co-founded by the reality star four years ago, produces wellness and dietary supplements for women.
-
-
----
-### Australian retail giant Woolworths says hacked websites will be down until next year
-
-*2026-12-16 07:42*
-
-Dozens of Australian organisations have been hit by cyber-security incidents in recent weeks.
-
-
----
-### Windsor Castle hosts silent disco as King seeks 'hand of friendship' for the lonely
-
-*2026-12-15 19:11*
-
-King Charles says too many people will feel isolated and lonely at Christmas.
 
 
 ---
@@ -206,14 +246,6 @@ Almost a year after being sacked by Manchester United, BBC Sport looks at the ch
 
 
 ---
-### Cherki's perfect response serves as reminder of magical talent
-
-*2026-12-15 23:20*
-
-After a spell on the sidelines, Rayan Cherki showcased his talent as holders Manchester City swept Bradford City aside to reach the Carabao Cup semi-finals.
-
-
----
 ### Stokes signed & Pathirana breaks IPL auction record
 
 *2026-12-16 09:14*
@@ -222,11 +254,11 @@ Ben Stokes is signed by Kolkata Knight Riders and Matheesha Pathirana becomes th
 
 
 ---
-### The visually impaired 'climbing nerd' with new summit to scale
+### Cherki's perfect response serves as reminder of magical talent
 
-*2026-12-16 06:44*
+*2026-12-15 23:20*
 
-Abbie Robinson thought she had reached the summit of her sport, so quit. Then climbing was added to the Paralympics.
+After a spell on the sidelines, Rayan Cherki showcased his talent as holders Manchester City swept Bradford City aside to reach the Carabao Cup semi-finals.
 
 
 ---
