@@ -3514,3 +3514,18 @@ class CleanFeedsSlugTests(unittest.TestCase):
         self.assertEqual(clean_feeds._base_slug_of("belta_hd"), "belta")
         self.assertEqual(clean_feeds._base_slug_of("cna"), "cna")
         self.assertEqual(clean_feeds._base_slug_of("8world_50"), "8world")
+
+
+class UnclosedMdLinkTests(unittest.TestCase):
+    def test_unclosed_title_md_link_converted(self):
+        # belta 經 Jina 實證：連結 title 引號未閉合就斷段，strict regex 漏轉
+        from feed_clean import clean_article_html
+        html = ('<p>正文第一段，內容足夠長，講述今日發生嘅新聞事件。'
+                '[蘭特拉托娃介紹詳情](https://chn.belta.by/politics/view/-50149-2026/ '
+                '"蘭特拉托娃介紹詳情：俄烏人權專員談判 </p>'
+                "<p>所有新聞 </p><p>熱門新聞 </p><p>後面係站尾列表連結，應該被切走。</p>")
+        out = clean_article_html("belta", html)
+        self.assertNotIn("](", out)
+        self.assertIn('href="https://chn.belta.by/politics/view/-50149-2026/"', out)
+        self.assertNotIn("所有新聞", out)
+        self.assertNotIn("站尾列表連結", out)

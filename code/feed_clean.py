@@ -703,7 +703,7 @@ _RELATED_TAIL_MARKERS = frozenset((
     "延伸閱讀", "延伸阅读", "延伸阅读", "推薦閱讀", "推荐阅读",
     "往日新闻", "往日新聞", "最新推荐", "最新推薦", "热点新闻", "熱點新聞",
     "熱門推薦", "热门推荐", "猜你喜歡", "猜你喜欢", "更多新聞", "更多新闻",
-    "相關內容", "相关内容",
+    "相關內容", "相关内容", "所有新聞", "所有新闻", "熱門新聞", "热门新闻",
 ))
 
 
@@ -823,6 +823,8 @@ _SANITIZE_COMMENT_RE = re.compile(r"<!--.*?-->", re.S)
 # Jina 合併段落漏轉嘅 markdown 連結／圖片（unnews／voa 實證）：喺消毒層補轉
 _MD_IMG_CLEAN_RE = re.compile(r"!\[([^\]]*)\]\((https?://[^)\s]+)(?:\s+\"(?:\\.|[^\"\\])*\")?\)")
 _MD_LINK_CLEAN_RE = re.compile(r"\[([^\]]{1,200})\]\((https?://[^)\s]+)(?:\s+\"(?:\\.|[^\"\\])*\")?\)")
+# 未閉合 title（Jina 段落截斷實證，belta 2026-12-16）：唔要求閉合引號同 )，食到下一個標籤之前
+_MD_LINK_OPEN_RE = re.compile(r"\[([^\]]{1,200})\]\((https?://[^)\s]+)(?:\s+\"[^\"<]{0,300})?(?=<)")
 _MD_HASH_P_RE = re.compile(r"(<p\b[^>]*>)\s*#{1,6}\s+")
 
 
@@ -921,6 +923,7 @@ def _sanitize_body(body, slug=""):
     if "](" in body:
         body = _MD_IMG_CLEAN_RE.sub(_md_img_clean_repl, body)
         body = _MD_LINK_CLEAN_RE.sub(_md_link_clean_repl, body)
+        body = _MD_LINK_OPEN_RE.sub(_md_link_clean_repl, body)
     body = _MD_HASH_P_RE.sub(r"\1", body)
     body = re.sub(r"\s+#{1,6}\s+", " ", body)
     body = re.sub(r"#{2,6}\s+", " ", body)

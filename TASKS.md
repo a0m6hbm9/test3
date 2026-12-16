@@ -347,3 +347,9 @@
 - 遷移 belta 8 檔（_50／_100×標準+HD）：13/13 篇保留、wrapper 清零、diff 只有 wrapper 行；本機補跑唔到嘅 belta 喺來源恢復前唔會再有 wrapper。
 - 最終樹全量掃描（5327 篇 _100）：wrapper 0、md-link 0、dialog 0、XML 頁尾（原文出處）0、MD 頁尾行 0 檔、廣告分隔線保留（XML 429 篇／MD 全檔 1498 處，來源真廣告搬文末政策不變）。
 - 196 測試 OK（新增 CleanFeedsSlugTests）；validator 328 XML／17410 篇 ALL OK。
+
+### 第八輪追加七（2026-12-16）：未閉合 markdown 連結後備轉換
+
+- 最新樹（`612bb2b4`）全量驗證：328 XML validator ALL OK、parity 82/82、wrapper 0、頁尾 0、廣告保留 422 篇；belta 已恢復（42 篇）但剩 1 篇 md-link 殘留。
+- 根因：Jina 來源段落喺連結 title 引號未閉合時截斷，strict regex 要求閉合 `")` 而漏轉。`_sanitize_body` 加寬鬆後備 `_MD_LINK_OPEN_RE`（食到下一個標籤之前）；「所有新聞／熱門新聞」獨立 block 入 `_RELATED_TAIL_MARKERS` 切尾。
+- 197 測試 OK（新增 UnclosedMdLinkTests）；clean 模擬全樹 md-link 清零，待下輪 CI 生成驗證。
