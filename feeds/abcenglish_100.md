@@ -1,3 +1,93 @@
+### Inside a secret chat with One Nation coordinators and a cult member
+
+*2026-12-16 18:00｜Lucy Carter, Ruby Jones, Maddison Connaughton, and Eden Gillespie*
+
+Right-wing influencers, political volunteers, supporters and One Nation coordinators joined a WhatsApp group with one purpose: to get One Nation elected. Then "the purge" happened.
+
+標籤：One Nation
+
+
+---
+### After Victoria's election, we need to retire notion of marginal seats
+
+*2026-12-16 18:00｜Casey Briggs*
+
+The term "marginal seat" has been used for decades to classify how valuable a seat is for the party that holds it, but after Victoria's landslide election, it may be time to retire the term.
+
+標籤：State and Territory Elections、Liberals、ALP、The Greens、One Nation
+
+
+---
+### National interest fears as foreign money stalks Australian gas giant
+
+*2026-12-16 18:00｜Daniel Mercer*
+
+A US-based firm has just become the majority shareholder of Santos, one of Australia's largest oil and gas companies, prompting warnings that the takeover may not be in the nation's interest.
+
+標籤：Energy Industry、Oil and Gas、Foreign Affairs
+
+
+---
+### Trump's embrace of Russia at G20 delivered Putin much-needed time
+
+*2026-12-16 18:00｜Laura Tingle*
+
+If a single issue — and individual — dominated the G20 meeting in Miami this week, it was the war in Ukraine and Russian President Vladimir Putin.
+
+標籤：World Politics、War
+
+
+---
+### Matildas defender wants mental health talk after stepbrother's death
+
+*2026-12-16 18:00｜Amanda Shalala*
+
+Wini Heatley lost her older stepbrother Josh to suicide a year ago. Now, she says she's ready to break down the taboo subject, in the hopes of helping others.
+
+標籤：Mental Health、Matildas、Sport、Suicide、Australia Soccer、Soccer
+
+
+---
+### Scheme for child sexual abuse survivors gets extension following backlog fears
+
+*2026-12-16 18:00｜Claudia Long*
+
+Analysis has shown thousands of victim survivors would be left behind without an extension to the national scheme.
+
+標籤：Federal Government、Royal Commissions、Child Abuse、Sexual Offences、Federal - State Issues、Crime、Family and Relationships
+
+
+---
+### At Al Shaab camp, the human cost of Yemen's war is laid bare
+
+*2026-12-16 18:00｜Matthew Doran and Cherine Yazbeck*
+
+The ABC travels to the Al Shaab camp on the outskirts of Aden, where 180 displaced families face grave threats in a nation gripped by more than a decade of civil war.
+
+標籤：War、Foreign Aid、Refugees
+
+
+---
+### US states sue AI giants over 'high-risk' models
+
+*2026-12-16 17:48*
+
+The attorneys-general of Rhode Island, Kentucky, New Hampshire and New Mexico are urging a court to force firms to take additional safety measures before releasing models.
+
+標籤：AI、AI Ethics
+
+
+---
+### Israeli strike on UN facility in Syria kills two peacekeepers
+
+*2026-12-16 17:24｜Matthew Doran and Caitlin Kelly*
+
+New Israeli PM Gadi Eisenkot has ordered an investigation after the military "inadvertently" hit a UN outpost.
+
+標籤：Armed Conflict、Unrest, Conflict and War
+
+
+---
 ### Nvidia CEO Jensen Huang 'acknowledged more affairs with foreigners'
 
 *2026-12-16 16:08*
@@ -155,93 +245,3 @@ An Adelaide Hills family feared the worst when their pregnant dachshund went mis
 Thousands of native sea sponges are returned to the water under Fremantle's Walyalup bridge in a trial aimed at protecting the marine environment for 100 years.
 
 標籤：Marine Biology、Conservation、Infrastructure、Rivers
-
-
----
-### MP's lawyers to cross-examine administrator as assault case adjourned to 2027
-
-*2026-12-16 07:19｜Olivana Lathouris*
-
-Lawyers for Darwin-based federal MP Luke Gosling will be able to cross-examine the NT administrator in court in November after assault charges against him were adjourned for almost a year.
-
-標籤：Courts、Government and Politics
-
-
----
-### US does not support ‘actions of Taiwan’s leadership’, China says after Trump meeting
-
-*2026-12-16 07:13｜Xiaoning Mo*
-
-The US and Chinese presidents wrap up a year of high-level meetings with a private dinner in Miami, with Donald Trump reportedly signalling a willingness to export more chips to China.
-
-標籤：World Politics
-
-
----
-### Video of alleged assault in Bali goes viral
-
-*2026-12-16 07:05｜Tim Swanston*
-
-An Australian has been arrested in Bali following the alleged assault of a waiter.
-
-標籤：Crime、Travel and Tourism
-
-
----
-### Vietnamese national arrested in bed in dramatic raid over grow houses
-
-*2026-12-16 06:59｜Lily Nothling*
-
-Officers say they were hunting the man for more than 18 months with Australian Border Force, ACT Policing and Victoria Police involved in the operation.
-
-標籤：Police
-
-
----
-### Athletes say exclusion from 2032 Olympics could destroy kids' dreams
-
-*2026-12-16 06:55｜Liana Walker*
-
-Overnight the International Olympic Committee (IOC) announced the first 38 of 47 disciplines to be recommend for inclusion at the Brisbane Olympics leaving 18 sports in limbo for the next four months.
-
-標籤：Olympic Games、Sport、Sports Organisations、Equestrian
-
-
----
-### The photo Ryan Bayldon-Lumsden's defence used in their closing arguments
-
-*2026-12-16 06:41｜Nicholas McElroy*
-
-This is the image Ryan Bayldon-Lumsden's defence team chose to show the jury to launch their closing arguments in his murder trial.
-
-標籤：Courts
-
-
----
-### Woolworths delays online shopping restart until 2027
-
-*2026-12-16 06:35｜Rachel Jewell*
-
-Woolworths says its online shopping ‌services will not resume until the ‌new year following cyber attacks ‌in early ‌December.
-
-標籤：Cyber Security
-
-
----
-### Former coach of alleged carjacker calls for more support for at-risk teens
-
-*2026-12-16 06:33｜Rosie Barnett*
-
-The former basketball coach of alleged carjacker Elijah Guer says his former player had struggled mentally in the 12 months before his arrest.
-
-標籤：Courts、Crime、Youth Crime
-
-
----
-### Anthony Albanese's use of Temper Trap song labelled 'tone deaf'
-
-*2026-12-16 06:23｜Ewa Staszewska*
-
-Australian rock band Temper Trap did not give permission for their music to be used to promote Anthony Albanese's meeting about AI.
-
-標籤：Federal Government、AI、Government and Politics、Music Industry

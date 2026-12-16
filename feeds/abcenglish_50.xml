@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-16T16:08:26+00:00</updated>
+  <updated>2026-12-16T18:00:00+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,151 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-17/voting-one-nation-whatsapp-group-uncovered/107489488</id>
+    <title>Inside a secret chat with One Nation coordinators and a cult member</title>
+    <updated>2026-12-16T18:00:00+00:00</updated>
+    <author>
+      <name>Lucy Carter, Ruby Jones, Maddison Connaughton, and Eden Gillespie</name>
+    </author>
+    <content type="html"><![CDATA[<p>Right-wing influencers, political volunteers, supporters and One Nation coordinators joined a WhatsApp group with one purpose: to get One Nation elected. Then "the purge" happened.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-17/voting-one-nation-whatsapp-group-uncovered/107489488"/>
+    <summary>Right-wing influencers, political volunteers, supporters and One Nation coordinators joined a WhatsApp group with one purpose: to get One Nation elected. Then "the purge" happened.</summary>
+    <category term="One Nation"/>
+    <published>2026-12-16T18:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-17/vic-election-major-party-marginal-seat-casey-briggs-analysis/107502632</id>
+    <title>After Victoria's election, we need to retire notion of marginal seats</title>
+    <updated>2026-12-16T18:00:00+00:00</updated>
+    <author>
+      <name>Casey Briggs</name>
+    </author>
+    <content type="html"><![CDATA[<p>The term "marginal seat" has been used for decades to classify how valuable a seat is for the party that holds it, but after Victoria's landslide election, it may be time to retire the term.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-17/vic-election-major-party-marginal-seat-casey-briggs-analysis/107502632"/>
+    <summary>The term "marginal seat" has been used for decades to classify how valuable a seat is for the party that holds it, but after Victoria's landslide election, it may be time to retire the term.</summary>
+    <category term="State and Territory Elections"/>
+    <category term="Liberals"/>
+    <category term="ALP"/>
+    <category term="The Greens"/>
+    <category term="One Nation"/>
+    <published>2026-12-16T18:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-17/domestic-gas-fear-amid-santos-takeover-speculation/107498218</id>
+    <title>National interest fears as foreign money stalks Australian gas giant</title>
+    <updated>2026-12-16T18:00:00+00:00</updated>
+    <author>
+      <name>Daniel Mercer</name>
+    </author>
+    <content type="html"><![CDATA[<p>A US-based firm has just become the majority shareholder of Santos, one of Australia's largest oil and gas companies, prompting warnings that the takeover may not be in the nation's interest.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-17/domestic-gas-fear-amid-santos-takeover-speculation/107498218"/>
+    <summary>A US-based firm has just become the majority shareholder of Santos, one of Australia's largest oil and gas companies, prompting warnings that the takeover may not be in the nation's interest.</summary>
+    <category term="Energy Industry"/>
+    <category term="Oil and Gas"/>
+    <category term="Foreign Affairs"/>
+    <published>2026-12-16T18:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-17/putin-loomed-large-over-g20-despite-europe-s-outrage/107507738</id>
+    <title>Trump's embrace of Russia at G20 delivered Putin much-needed time</title>
+    <updated>2026-12-16T18:00:00+00:00</updated>
+    <author>
+      <name>Laura Tingle</name>
+    </author>
+    <content type="html"><![CDATA[<p>If a single issue — and individual — dominated the G20 meeting in Miami this week, it was the war in Ukraine and Russian President Vladimir Putin.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-17/putin-loomed-large-over-g20-despite-europe-s-outrage/107507738"/>
+    <summary>If a single issue — and individual — dominated the G20 meeting in Miami this week, it was the war in Ukraine and Russian President Vladimir Putin.</summary>
+    <category term="World Politics"/>
+    <category term="War"/>
+    <published>2026-12-16T18:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-17/matildas-defender-winonah-heatley-wants-to-discuss-mental-health/107501762</id>
+    <title>Matildas defender wants mental health talk after stepbrother's death</title>
+    <updated>2026-12-16T18:00:00+00:00</updated>
+    <author>
+      <name>Amanda Shalala</name>
+    </author>
+    <content type="html"><![CDATA[<p>Wini Heatley lost her older stepbrother Josh to suicide a year ago. Now, she says she's ready to break down the taboo subject, in the hopes of helping others.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-17/matildas-defender-winonah-heatley-wants-to-discuss-mental-health/107501762"/>
+    <summary>Wini Heatley lost her older stepbrother Josh to suicide a year ago. Now, she says she's ready to break down the taboo subject, in the hopes of helping others.</summary>
+    <category term="Mental Health"/>
+    <category term="Matildas"/>
+    <category term="Sport"/>
+    <category term="Suicide"/>
+    <category term="Australia Soccer"/>
+    <category term="Soccer"/>
+    <published>2026-12-16T18:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-17/landmark-child-sexual-abuse-redress-scheme-to-be-extended/107508796</id>
+    <title>Scheme for child sexual abuse survivors gets extension following backlog fears</title>
+    <updated>2026-12-16T18:00:00+00:00</updated>
+    <author>
+      <name>Claudia Long</name>
+    </author>
+    <content type="html"><![CDATA[<p>Analysis has shown thousands of victim survivors would be left behind without an extension to the national scheme.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-17/landmark-child-sexual-abuse-redress-scheme-to-be-extended/107508796"/>
+    <summary>Analysis has shown thousands of victim survivors would be left behind without an extension to the national scheme.</summary>
+    <category term="Federal Government"/>
+    <category term="Royal Commissions"/>
+    <category term="Child Abuse"/>
+    <category term="Sexual Offences"/>
+    <category term="Federal - State Issues"/>
+    <category term="Crime"/>
+    <category term="Family and Relationships"/>
+    <published>2026-12-16T18:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-17/yemen-humanitarian-crisis-al-shaab-camp-aden/107485946</id>
+    <title>At Al Shaab camp, the human cost of Yemen's war is laid bare</title>
+    <updated>2026-12-16T18:00:00+00:00</updated>
+    <author>
+      <name>Matthew Doran and Cherine Yazbeck</name>
+    </author>
+    <content type="html"><![CDATA[<p>The ABC travels to the Al Shaab camp on the outskirts of Aden, where 180 displaced families face grave threats in a nation gripped by more than a decade of civil war.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-17/yemen-humanitarian-crisis-al-shaab-camp-aden/107485946"/>
+    <summary>The ABC travels to the Al Shaab camp on the outskirts of Aden, where 180 displaced families face grave threats in a nation gripped by more than a decade of civil war.</summary>
+    <category term="War"/>
+    <category term="Foreign Aid"/>
+    <category term="Refugees"/>
+    <published>2026-12-16T18:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-17/us-states-sue-ai-giants-over-high-risk-models/107509656</id>
+    <title>US states sue AI giants over 'high-risk' models</title>
+    <updated>2026-12-16T17:48:32+00:00</updated>
+    <content type="html"><![CDATA[<p>The attorneys-general of Rhode Island, Kentucky, New Hampshire and New Mexico are urging a court to force firms to take additional safety measures before releasing models.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-17/us-states-sue-ai-giants-over-high-risk-models/107509656"/>
+    <summary>The attorneys-general of Rhode Island, Kentucky, New Hampshire and New Mexico are urging a court to force firms to take additional safety measures before releasing models.</summary>
+    <category term="AI"/>
+    <category term="AI Ethics"/>
+    <published>2026-12-16T17:48:32+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-17/israel-hits-un-building-in-syria/107509646</id>
+    <title>Israeli strike on UN facility in Syria kills two peacekeepers</title>
+    <updated>2026-12-16T17:24:39+00:00</updated>
+    <author>
+      <name>Matthew Doran and Caitlin Kelly</name>
+    </author>
+    <content type="html"><![CDATA[<p>New Israeli PM Gadi Eisenkot has ordered an investigation after the military "inadvertently" hit a UN outpost.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-17/israel-hits-un-building-in-syria/107509646"/>
+    <summary>New Israeli PM Gadi Eisenkot has ordered an investigation after the military "inadvertently" hit a UN outpost.</summary>
+    <category term="Armed Conflict"/>
+    <category term="Unrest, Conflict and War"/>
+    <published>2026-12-16T17:24:39+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-17/jensen-huang-multiple-affairs-nvidia/107509628</id>
     <title>Nvidia CEO Jensen Huang 'acknowledged more affairs with foreigners'</title>
@@ -241,141 +386,5 @@
     <category term="Infrastructure"/>
     <category term="Rivers"/>
     <published>2026-12-16T07:20:48+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-16/luke-gosling-david-connolly-assault-case-cross-examination-2027/107507372</id>
-    <title>MP's lawyers to cross-examine administrator as assault case adjourned to 2027</title>
-    <updated>2026-12-16T07:19:15+00:00</updated>
-    <author>
-      <name>Olivana Lathouris</name>
-    </author>
-    <content type="html"><![CDATA[<p>Lawyers for Darwin-based federal MP Luke Gosling will be able to cross-examine the NT administrator in court in November after assault charges against him were adjourned for almost a year.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-16/luke-gosling-david-connolly-assault-case-cross-examination-2027/107507372"/>
-    <summary>Lawyers for Darwin-based federal MP Luke Gosling will be able to cross-examine the NT administrator in court in November after assault charges against him were adjourned for almost a year.</summary>
-    <category term="Courts"/>
-    <category term="Government and Politics"/>
-    <published>2026-12-16T07:19:15+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-16/trump-says-us-willing-to-export-more-chips-to-china/107501932</id>
-    <title>US does not support ‘actions of Taiwan’s leadership’, China says after Trump meeting</title>
-    <updated>2026-12-16T07:13:41+00:00</updated>
-    <author>
-      <name>Xiaoning Mo</name>
-    </author>
-    <content type="html"><![CDATA[<p>The US and Chinese presidents wrap up a year of high-level meetings with a private dinner in Miami, with Donald Trump reportedly signalling a willingness to export more chips to China.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-16/trump-says-us-willing-to-export-more-chips-to-china/107501932"/>
-    <summary>The US and Chinese presidents wrap up a year of high-level meetings with a private dinner in Miami, with Donald Trump reportedly signalling a willingness to export more chips to China.</summary>
-    <category term="World Politics"/>
-    <published>2026-12-16T07:13:41+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-16/australian-arrested-after-bali-alleged-attack/107508194</id>
-    <title>Video of alleged assault in Bali goes viral</title>
-    <updated>2026-12-16T07:05:19+00:00</updated>
-    <author>
-      <name>Tim Swanston</name>
-    </author>
-    <content type="html"><![CDATA[<p>An Australian has been arrested in Bali following the alleged assault of a waiter.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-16/australian-arrested-after-bali-alleged-attack/107508194"/>
-    <summary>An Australian has been arrested in Bali following the alleged assault of a waiter.</summary>
-    <category term="Crime"/>
-    <category term="Travel and Tourism"/>
-    <published>2026-12-16T07:05:19+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-16/vietnamese-national-charged-canberra-cannabis-raids/107508084</id>
-    <title>Vietnamese national arrested in bed in dramatic raid over grow houses</title>
-    <updated>2026-12-16T06:59:22+00:00</updated>
-    <author>
-      <name>Lily Nothling</name>
-    </author>
-    <content type="html"><![CDATA[<p>Officers say they were hunting the man for more than 18 months with Australian Border Force, ACT Policing and Victoria Police involved in the operation.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-16/vietnamese-national-charged-canberra-cannabis-raids/107508084"/>
-    <summary>Officers say they were hunting the man for more than 18 months with Australian Border Force, ACT Policing and Victoria Police involved in the operation.</summary>
-    <category term="Police"/>
-    <published>2026-12-16T06:59:22+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-16/sports-react-to-potential-cuts-from-brisbane-olympics/107507484</id>
-    <title>Athletes say exclusion from 2032 Olympics could destroy kids' dreams</title>
-    <updated>2026-12-16T06:55:30+00:00</updated>
-    <author>
-      <name>Liana Walker</name>
-    </author>
-    <content type="html"><![CDATA[<p>Overnight the International Olympic Committee (IOC) announced the first 38 of 47 disciplines to be recommend for inclusion at the Brisbane Olympics leaving 18 sports in limbo for the next four months.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-16/sports-react-to-potential-cuts-from-brisbane-olympics/107507484"/>
-    <summary>Overnight the International Olympic Committee (IOC) announced the first 38 of 47 disciplines to be recommend for inclusion at the Brisbane Olympics leaving 18 sports in limbo for the next four months.</summary>
-    <category term="Olympic Games"/>
-    <category term="Sport"/>
-    <category term="Sports Organisations"/>
-    <category term="Equestrian"/>
-    <published>2026-12-16T06:55:30+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-16/ryan-bayldon-lumsden-murder-trial-robert-closing-aguments/107506650</id>
-    <title>The photo Ryan Bayldon-Lumsden's defence used in their closing arguments</title>
-    <updated>2026-12-16T06:41:14+00:00</updated>
-    <author>
-      <name>Nicholas McElroy</name>
-    </author>
-    <content type="html"><![CDATA[<p>This is the image Ryan Bayldon-Lumsden's defence team chose to show the jury to launch their closing arguments in his murder trial.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-16/ryan-bayldon-lumsden-murder-trial-robert-closing-aguments/107506650"/>
-    <summary>This is the image Ryan Bayldon-Lumsden's defence team chose to show the jury to launch their closing arguments in his murder trial.</summary>
-    <category term="Courts"/>
-    <published>2026-12-16T06:41:14+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-16/woolworths-delays-online-shopping-restart-until-2027/107501788</id>
-    <title>Woolworths delays online shopping restart until 2027</title>
-    <updated>2026-12-16T06:35:13+00:00</updated>
-    <author>
-      <name>Rachel Jewell</name>
-    </author>
-    <content type="html"><![CDATA[<p>Woolworths says its online shopping ‌services will not resume until the ‌new year following cyber attacks ‌in early ‌December.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-16/woolworths-delays-online-shopping-restart-until-2027/107501788"/>
-    <summary>Woolworths says its online shopping ‌services will not resume until the ‌new year following cyber attacks ‌in early ‌December.</summary>
-    <category term="Cyber Security"/>
-    <published>2026-12-16T06:35:13+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-16/elijah-guer-youth-crime-court-alleged-carjacking/107507678</id>
-    <title>Former coach of alleged carjacker calls for more support for at-risk teens</title>
-    <updated>2026-12-16T06:33:01+00:00</updated>
-    <author>
-      <name>Rosie Barnett</name>
-    </author>
-    <content type="html"><![CDATA[<p>The former basketball coach of alleged carjacker Elijah Guer says his former player had struggled mentally in the 12 months before his arrest.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-16/elijah-guer-youth-crime-court-alleged-carjacking/107507678"/>
-    <summary>The former basketball coach of alleged carjacker Elijah Guer says his former player had struggled mentally in the 12 months before his arrest.</summary>
-    <category term="Courts"/>
-    <category term="Crime"/>
-    <category term="Youth Crime"/>
-    <published>2026-12-16T06:33:01+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-16/pm-unapproved-temper-trap-song-sparks-criticism/107507740</id>
-    <title>Anthony Albanese's use of Temper Trap song labelled 'tone deaf'</title>
-    <updated>2026-12-16T06:23:52+00:00</updated>
-    <author>
-      <name>Ewa Staszewska</name>
-    </author>
-    <content type="html"><![CDATA[<p>Australian rock band Temper Trap did not give permission for their music to be used to promote Anthony Albanese's meeting about AI.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-16/pm-unapproved-temper-trap-song-sparks-criticism/107507740"/>
-    <summary>Australian rock band Temper Trap did not give permission for their music to be used to promote Anthony Albanese's meeting about AI.</summary>
-    <category term="Federal Government"/>
-    <category term="AI"/>
-    <category term="Government and Politics"/>
-    <category term="Music Industry"/>
-    <published>2026-12-16T06:23:52+00:00</published>
   </entry>
 </feed>

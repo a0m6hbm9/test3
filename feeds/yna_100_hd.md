@@ -54,7 +54,7 @@
 
 当天稍早前传出韩国总统李在明将同美国总统特朗普举行会谈的消息，因此朝鲜此次射弹引人关注。李在明将于当地时间18日在美国佛罗里达州海湖庄园同特朗普举行会谈，双方将就维护韩半岛和平与稳定的合作方案及安全事务等问题交换意见。此外，特朗普还借二十国集团（G20）领导人峰会同中国国家主席习近平举行了会谈，并商讨韩半岛问题。在此背景下，朝鲜射弹或旨在刷存在感，同时释放抗议和警告的信号。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/11/04/PYH2026110409050001300_P4.jpg?w=1200&ssl=1&quality=75" alt="资料图片：11月4日，在首尔站，旅客们收看朝鲜发射不明飞行器相关新闻报道。图片与新闻内容无关。 韩联社"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F04%2FPYH2026110409050001300_P4.jpg&q=75" alt="资料图片：11月4日，在首尔站，旅客们收看朝鲜发射不明飞行器相关新闻报道。图片与新闻内容无关。 韩联社"></div>
 
 资料图片：11月4日，在首尔站，旅客们收看朝鲜发射不明飞行器相关新闻报道。图片与新闻内容无关。 韩联社
 
@@ -98,7 +98,7 @@ zhanglili456@yna.co.kr
 
 本月10日，朝鲜从平壤一带向东部海域发射多枚短程弹道导弹，飞行距离超过900公里。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/11/04/PYH2026110409050001300_P4.jpg?w=1200&ssl=1&quality=75" alt="资料图片：11月4日，在首尔站，旅客们收看朝鲜发射不明飞行器相关新闻报道。 韩联社"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F04%2FPYH2026110409050001300_P4.jpg&q=75" alt="资料图片：11月4日，在首尔站，旅客们收看朝鲜发射不明飞行器相关新闻报道。 韩联社"></div>
 
 资料图片：11月4日，在首尔站，旅客们收看朝鲜发射不明飞行器相关新闻报道。 韩联社
 
@@ -356,7 +356,7 @@ lizhengyun@yna.co.kr
 
 据空军介绍，“双鹰”联演始于1991年，在韩美两国空军基地轮流举行。今年起，演习计划由每年8次减至4次，但单次参演兵力规模和战机出动架次均有所增加。由于应美方要求取消了第三次演习，今年实际共举行3次。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121603580001300_P4.jpg?w=1200&ssl=1&quality=75" alt="韩军FA-50战机和美军F-16战机开展联合演练。 韩联社/空军供图（图片严禁转载复制）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F16%2FPYH2026121603580001300_P4.jpg&q=75" alt="韩军FA-50战机和美军F-16战机开展联合演练。 韩联社/空军供图（图片严禁转载复制）"></div>
 
 韩军FA-50战机和美军F-16战机开展联合演练。 韩联社/空军供图（图片严禁转载复制）
 

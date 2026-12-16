@@ -742,6 +742,8 @@ Fed发布的预测也显示，官员预估2027年至少还会升息2次。
 
 白俄罗斯通讯社（Belta）今天在通讯软体Telegram表示：「俄罗斯与乌克兰之间最大规模换俘行动，将于12月15日及16日在白俄罗斯进行。」
 
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
+
 该通讯社发布的影片显示，俄罗斯人权专员兰特拉托娃（Yana Lantratova）搭机抵达白俄东南部戈麦（Gomel）机场，准备执行换俘。
 
 克里姆林宫（Kremlin）11日指出，俄罗斯总统普丁（Vladimir Putin）与美国总统川普（Donald Trump）通话时，提议于圣诞节前换俘。
@@ -914,6 +916,8 @@ Fed发布的预测也显示，官员预估2027年至少还会升息2次。
 
 此内容发布于 2025年01月17日 自动驾驶车辆由软件而非人类司机控制。2024年，由百度运营的500辆自动驾驶出租车穿行在武汉街头。从2025年3月起，瑞士也正式批准此类车辆在公路上行驶。此项新策将给瑞士带来怎样的影响呢？
 
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
+
 在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
 
 <div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/chi/wp-content/themes/swissinfo-theme/assets/jti-certification.png?w=1200&ssl=1&quality=75" alt="符合JTI标准"></div><p align="center"><em>符合JTI标准</em></p>
@@ -1051,6 +1055,8 @@ Fed发布的预测也显示，官员预估2027年至少还会升息2次。
 （法新社法国蒙圣艾尼昂14日电） 推着载满病历的手推车穿梭在法国北部一间医院的走廊上，医事行政人员布莱（Christelle Bouley）将人工智慧（AI）形容为「剧变」，担心这项技术会剥夺她热爱的工作内容。
 
 「当初我在学习这门专业时所热爱的一切，都即将消失了，」现年55岁的布莱说道。
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 布莱对工作充满热忱，也愿意相信「协助病患」仍将是她职责的核心。她每天在卢昂（Rouen）以北蒙圣艾尼昂（Mont-Saint-Aignan）所任职医院内的医师与助产士开始看诊前，她都会先将当日病患的病历分送到妇科的各诊间。
 

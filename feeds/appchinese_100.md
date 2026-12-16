@@ -22,7 +22,11 @@
 
 总理谴责巴斯尼恐怖袭击未遂后针对平民的无端枪击事件
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fthumbs_b_c_123376ab1a662169157a77e02c004d15.jpg&q=75"></div>
+
 习近平将出席12月13日至16日在美国迈阿密举行的二十国集团峰会
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FAhsan-1-1024x682-1.jpg&q=75"></div>
 
 阿赫桑强调及时改革以适应不断变化的国家挑战
 
@@ -92,6 +96,10 @@ Shehbaz Sharif感谢土耳其总统Erdogan，并称其为“我非常亲爱的�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-59.jpg&q=75"></div>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fthumbs_b_c_123376ab1a662169157a77e02c004d15.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FAhsan-1-1024x682-1.jpg&q=75"></div>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAPP26-011026PM-Islamabad-e1791267739179-768x558-1.jpg&q=75"></div>
 
 
@@ -122,9 +130,9 @@ Shehbaz Sharif感谢土耳其总统Erdogan，并称其为“我非常亲爱的�
 
 副总理达尔会见伊斯兰大会党代表团，强调对话与救济民众
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-59.jpg&q=75"></div>
-
 总理谴责巴斯尼恐怖袭击未遂后针对平民的无端枪击事件
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fthumbs_b_c_123376ab1a662169157a77e02c004d15.jpg&q=75"></div>
 
 习近平将出席12月13日至16日在美国迈阿密举行的二十国集团峰会
 
@@ -164,6 +172,10 @@ Shehbaz Sharif感谢土耳其总统Erdogan，并称其为“我非常亲爱的�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAsif-Ali-Zardari-e1783398991364-1024x682-1.jpg&q=75"></div>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fthumbs_b_c_123376ab1a662169157a77e02c004d15.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FAhsan-1-1024x682-1.jpg&q=75"></div>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAPP26-011026PM-Islamabad-e1791267739179-768x558-1.jpg&q=75"></div>
 
 
@@ -190,8 +202,6 @@ Shehbaz Sharif感谢土耳其总统Erdogan，并称其为“我非常亲爱的�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAsif-Ali-Zardari-e1783398991364-1024x682-1.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-59.jpg&q=75"></div>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAPP26-011026PM-Islamabad-e1791267739179-768x558-1.jpg&q=75"></div>
 
 
@@ -199,6 +209,8 @@ Shehbaz Sharif感谢土耳其总统Erdogan，并称其为“我非常亲爱的�
 ### 习近平将出席12月13日至16日在美国迈阿密举行的二十国集团峰会
 
 *2026-12-15*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fthumbs_b_c_123376ab1a662169157a77e02c004d15.jpg&q=75"></div>
 
 巴通社北京12月11日电 中国外交部周五宣布，应美国总统唐纳德·特朗普的邀请，中国国家主席习近平将出席12月13日至16日在美国迈阿密举行的第二十一届二十国集团（G20）峰会。
 
@@ -221,6 +233,8 @@ Shehbaz Sharif感谢土耳其总统Erdogan，并称其为“我非常亲爱的�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-59.jpg&q=75"></div>
 
 从中国走向世界：中国新能源汽车为何受到消费者青睐
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FAhsan-1-1024x682-1.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAPP26-011026PM-Islamabad-e1791267739179-768x558-1.jpg&q=75"></div>
 
@@ -250,9 +264,9 @@ Shehbaz Sharif感谢土耳其总统Erdogan，并称其为“我非常亲爱的�
 
 他以农业为例，指出如果没有合适的土壤、水分、有利的条件和稳定的环境，种子就无法发芽结果。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAsif-Ali-Zardari-e1783398991364-1024x682-1.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fthumbs_b_c_123376ab1a662169157a77e02c004d15.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/10/APP26-011026PM-Islamabad-e1791267739179-768x558-1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAPP26-011026PM-Islamabad-e1791267739179-768x558-1.jpg&q=75"></div>
 
 
 ---
@@ -304,6 +318,10 @@ Shehbaz Sharif感谢土耳其总统Erdogan，并称其为“我非常亲爱的�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-59.jpg&q=75"></div>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fthumbs_b_c_123376ab1a662169157a77e02c004d15.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FAhsan-1-1024x682-1.jpg&q=75"></div>
+
 
 ---
 ### 国际会议探讨中巴经济走廊2.0框架下青年机遇与数字化转型
@@ -335,6 +353,12 @@ Shehbaz Sharif感谢土耳其总统Erdogan，并称其为“我非常亲爱的�
 与会者围绕经济特区、私营部门投资、区域互联互通、数字基础设施、人工智能、自动化以及青年创业等议题展开讨论。
 
 发言嘉宾包括Muhammad Asim Khan Nyazee、Zarmina Baloch博士、Sidra Jalil、Junaid Ahmed、Kamran Khan以及巴赫里亚大学学生Laiba Farid。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAsif-Ali-Zardari-e1783398991364-1024x682-1.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-59.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fthumbs_b_c_123376ab1a662169157a77e02c004d15.jpg&q=75"></div>
 
 
 ---
@@ -375,6 +399,10 @@ Shehbaz Sharif感谢土耳其总统Erdogan，并称其为“我非常亲爱的�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAsif-Ali-Zardari-e1783398991364-1024x682-1.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-59.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fthumbs_b_c_123376ab1a662169157a77e02c004d15.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FAhsan-1-1024x682-1.jpg&q=75"></div>
 
 
 ---
@@ -420,7 +448,9 @@ Shehbaz Sharif感谢土耳其总统Erdogan，并称其为“我非常亲爱的�
 
 他表示，截至本月，中国已与50多个国家和国际组织签署了200多项航天合作协议。随着中巴宇航员成功执行联合航天任务，习主席 再次强调，中国愿同包括巴基斯坦在内的世界各国一道，高举和平利用外层空间的旗帜，深化空间探索国际合作，完善外层空间全球治理，确保空间探索成果更好地造福全人类。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAsif-Ali-Zardari-e1783398991364-1024x682-1.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fthumbs_b_c_123376ab1a662169157a77e02c004d15.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FAhsan-1-1024x682-1.jpg&q=75"></div>
 
 
 ---
@@ -462,6 +492,10 @@ Shehbaz Sharif感谢土耳其总统Erdogan，并称其为“我非常亲爱的�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-59.jpg&q=75"></div>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fthumbs_b_c_123376ab1a662169157a77e02c004d15.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FAhsan-1-1024x682-1.jpg&q=75"></div>
+
 
 ---
 ### 巴基斯坦驻华大使：中巴经济走廊是“全球南方”国家合作的典范
@@ -490,6 +524,8 @@ Shehbaz Sharif感谢土耳其总统Erdogan，并称其为“我非常亲爱的�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-59.jpg&q=75"></div>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fthumbs_b_c_123376ab1a662169157a77e02c004d15.jpg&q=75"></div>
+
 
 ---
 ### 巴基斯坦与中国高校在第六届中巴经济走廊（CPEC）高校联盟会议上深化学术联系
@@ -516,6 +552,10 @@ Shehbaz Sharif感谢土耳其总统Erdogan，并称其为“我非常亲爱的�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-59.jpg&q=75"></div>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fthumbs_b_c_123376ab1a662169157a77e02c004d15.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FAhsan-1-1024x682-1.jpg&q=75"></div>
+
 
 ---
 ### 阿赫桑·伊克巴尔：中巴经济走廊2.0版已成为富有成效的伙伴关系
@@ -535,6 +575,10 @@ Shehbaz Sharif感谢土耳其总统Erdogan，并称其为“我非常亲爱的�
 阿赫桑·伊克巴尔表示，中巴经济走廊正迈入一个更具雄心的新阶段。他指出，中巴经济走廊2.0版标志着从基础设施建设向产业伙伴关系的转变，从主要由政府主导的项目向企业间合作的转变，以及从双边互联互通向融入区域及全球价值链的转变。
 
 中巴经济走廊2.0版并非从零起步，其第一阶段已取得了丰硕成果。总价值约250亿美元的43个项目已顺利完工。其中，17个能源项目为巴基斯坦新增了约8900兆瓦的发电能力，此外还包括两个煤矿项目以及具有里程碑意义的默蒂亚里-拉合尔（Matiari-Lahore）高压输电线路。重大交通基础设施项目改善了互联互通状况，同时为巴基斯坦创造了约20万个直接就业岗位。部长指出，对于2013年当时面临严重电力短缺和基础设施匮乏困境的国家而言，中国挺身而出，展现了真诚友谊。电力供应保障了工厂的正常运转，而交通网络的贯通则为投资开辟了新的机遇。 这一新阶段的显著特征在于“中巴经济走廊2.0版”（CPEC 2.0）与“URAAN Pakistan”（意为“崛起巴基斯坦”）的深度融合。后者是我们国家的转型发展框架，其优先事项与中巴经济走廊的五大发展方向——即增长、创新、绿色发展、民生改善以及开放与区域互联互通——高度契合。 中巴经济走廊2.0版为加速推进“URAAN Pakistan”提供了国际合作平台，而“URAAN”则赋予了走廊项目明确的国家发展目标。这两大框架的结合，将注入技能提升、企业发展、创新驱动及高效体制机制等“软件”要素，从而实现协同增效。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fthumbs_b_c_123376ab1a662169157a77e02c004d15.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FAhsan-1-1024x682-1.jpg&q=75"></div>
 
 
 ---
@@ -719,8 +763,6 @@ Shehbaz Sharif向澳大利亚总理介绍了巴基斯坦安全部队迅速开展
 阿萨迪强调，区域互联互通和高效贸易走廊的建设对巴基斯坦及该地区其他国家至关重要。改善陆路和贸易联系有助于货物流通，降低企业成本，并拓展区域市场。
 
 他指出，巴基斯坦凭借其战略地理位置，有潜力在加强南亚、中亚和西亚之间的贸易联系方面发挥重要作用。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAsif-Ali-Zardari-e1783398991364-1024x682-1.jpg&q=75"></div>
 
 
 ---

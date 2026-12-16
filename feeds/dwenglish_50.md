@@ -1,8 +1,38 @@
+### Shamonda: A cattle virus has infected humans for the first time
+
+*2026-12-16 17:42*
+
+A virus that circulates in European cattle has infected humans for the first time, killing one person in France in October. Antibodies have since been found in five blood donors in Germany.
+
+標籤：Science
+
+
+---
+### France: Le Pen's RN rejects calls to skip Holocaust survivor memorial
+
+*2026-12-16 17:39*
+
+The far-right National Rally party says members will attend a memorial for Holocaust survivor Ginette Kolinka despite requests to stay away, as Marine Le Pen struggles to distance the RN from its unsavory past.
+
+標籤：News
+
+
+---
+### Could US President Trump push for military intervention in Cuba?
+
+*2026-12-16 17:22*
+
+The US has allegedly put pressure on Cuban leaders to go into exile or face military action. Is the president hoping for a repeat of what happened in Venezuela?
+
+標籤：World
+
+
+---
 ### UN peacekeepers from Nepal killed in Israeli strike in Syria
 
 *2026-12-16 16:30*
 
-Israel's military confirmed that an artillery shell hit a United Nations facility in southern Syria, expressing regret over the "unintended hit."
+Israel's military confirmed that an artillery shell hit a United Nations facility in southern Syria, expressing regret over the "unintended hit." Syria has called the strike a "blatant attack."
 
 標籤：News
 
@@ -118,7 +148,7 @@ The new AfD government in Saxony-Anhalt has got its first vote through the state
 
 
 ---
-### Europe, US and Australia increasingly buy cocaine from Latin America
+### Cocaine consumption on the rise in Europe, US, Australia
 
 *2026-12-16 07:08*
 
@@ -163,16 +193,6 @@ US President Donald Trump said Russia appeared more interested in a peace deal t
 *2026-12-15 22:06*
 
 Questions of identity, migration and democratic values have turned into major talking points as the rise of the Alternative for Germany party marks a sharp turn from the postwar consensus.
-
-標籤：World
-
-
----
-### Israel's new PM Eisenkot stirs hopes, reservations across the region
-
-*2026-12-15 19:52*
-
-What does Israel's newly elected government mean for the Middle East? Lebanon and Syria are weighing the prospects, while Morocco appointed its first ambassador. Saudi Arabia faces growing US pressure to normalize ties.
 
 標籤：World
 
@@ -475,23 +495,3 @@ A hard-fought draw in the 13th game was all it took to clinch the title for the 
 Nazis are common villains in video games. They require little explanation and give players a clear enemy. But some games take a more nuanced approach to exploring the Nazi era.
 
 標籤：Culture
-
-
----
-### Can humans have babies on Mars? Why science isn't ready yet
-
-*2026-12-11 06:57*
-
-Elon Musk wants a million people on Mars, and a permanent civilization there would need children born on the red planet. Biologist Scott Solomon explains why no one knows yet what Mars gravity would do to them.
-
-標籤：Science
-
-
----
-### Ursula von der Leyen rules out third term as EU chief
-
-*2026-12-11 04:01*
-
-Von der Leyen did not say what she plans to do when her current term ends in 2029, but stressed that she wanted to spend more time with family.
-
-標籤：News

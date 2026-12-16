@@ -1832,7 +1832,7 @@ Silicon Box携手联华电子 推动PLP方案商业化
 
 *2026-12-16 22:54｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/7ed61fe852ea0de4e7011978b87ccaaf26a64a0720a804be98e8b6bb6660f818?w=800&ssl=1&quality=70" alt="纽卡斯尔董事会已批准探讨在现有主场圣詹姆斯公园（图）附近兴建新球场的计划，整个项目预计可为英国经济带来超过20亿英镑的收入。 （法新社）"></div><p align="center"><em>纽卡斯尔董事会已批准探讨在现有主场圣詹姆斯公园（图）附近兴建新球场的计划，整个项目预计可为英国经济带来超过20亿英镑的收入。 （法新社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/7ed61fe852ea0de4e7011978b87ccaaf26a64a0720a804be98e8b6bb6660f818?w=800&ssl=1&quality=75" alt="纽卡斯尔董事会已批准探讨在现有主场圣詹姆斯公园（图）附近兴建新球场的计划，整个项目预计可为英国经济带来超过20亿英镑的收入。 （法新社）"></div><p align="center"><em>纽卡斯尔董事会已批准探讨在现有主场圣詹姆斯公园（图）附近兴建新球场的计划，整个项目预计可为英国经济带来超过20亿英镑的收入。 （法新社）</em></p>
 
 （纽卡斯尔路透电） 英超 球队 纽卡斯尔 （Newcastle）星期三（12月16日）宣布，董事会已批准探讨在现有主场圣詹姆斯公园（St James’ Park）附近兴建新球场的计划。
 

@@ -340,6 +340,132 @@
 
 
 ---
+### 義大利加入各國行列禁兒少使用社媒　全球狀況一覽
+
+*2026-12-17 01:28｜陳亦偉*
+
+（中央社羅馬16日綜合外電報導）義大利16日宣布禁止13歲以下兒少使用社群媒體，成為全球最新一個採取類似保護措施的國家。當前各主要國家紛紛加強對兒少使用社群媒體設限，盼保護未成年人遠離社媒潛在危害。
+
+紐約時報指出，義大利國會16日通過法案，規定用戶須年滿15歲方能在Snapchat、TikTok、Facebook等社媒平台擁有獨立帳號；13歲及14歲青少年則必須透過與家長「綁定」的帳號才能使用。
+
+至於教育相關的網站及應用程式則不在禁令範圍內。法案要求各平台建立有效的年齡驗證機制，具體規範將由義大利電信監管機關制定。義大利官員表示，這項新法與歐盟今年9月提出、目前仍在審議中的「歐盟兒童法案」（EU Kids Act）方向一致。
+
+澳洲在一年前禁止16歲以下人士使用多款社群媒體應用程式，成為全球第一個採取這類措施的國家，多國後來也紛紛針對兒少使用社群媒體端出嚴格限制。紐時整理各國最新相關進展。
+
+澳洲作為全球首例，於2025年12月正式實施16歲以下社群媒體禁令。澳洲監管機構今年1月指出，科技公司已移除約470萬個16歲以下用戶的帳號權限；然而今年3月一份報告卻顯示，高達7成原本就擁有帳號的青少年覺得不受影響。
+
+許多青少年坦言，只要輸入假生日或借用父母、兄姊的帳號就能輕鬆繞過限制。不過仍有家長認為，禁令對尚未接觸社群媒體的更年幼孩童確實能起到阻絕作用。
+
+歐盟擬議的「歐盟兒童法案」涵蓋27個成員國，打算全面禁止13歲以下兒少使用TikTok、Instagram等平台，13至14歲青少年則僅能使用受家長監督的「縮水版帳號」，以限制螢幕時間及與陌生人接觸。目前這項兒童案已完成公眾諮詢，待歐洲議會審議。
+
+各成員國國內，奧地利先前曾宣布禁止14歲以下兒童使用社群媒體，但因與歐盟法案重疊而遭暫緩；希臘預計明年實施15歲以下禁令；法國在先前的提案遭最高憲法機構駁回後，國會預計明年就新版本辯論；西班牙雖於今年2月提出16歲以下禁令，但隨原總理桑傑士（Pedro Sanchez）內閣上月敗選，新政府會否延續仍有變數。
+
+英國政府計劃自明年5月起，禁止16歲以下兒少使用 Snapchat、TikTok、YouTube、Instagram、Facebook 及X等平台，並進一步封鎖兒少使用直播功能及與陌生人互動，適用範圍更擴大至遊戲網站與其他網路服務。
+
+馬來西亞自今年6月起禁止16歲以下兒少擁有社媒帳號，當局要求平台透過身分證等政府核發文件驗證年齡，但科技公司疑因隱私考量而消極以對。
+
+印尼今年3月起禁止16歲以下兒少使用TikTok、YouTube、Facebook、Instagram及Roblox等所謂「高風險平台」。
+
+中國對網路的管控嚴格，除封鎖多數西方平台，也嚴格限制兒少使用本土社媒的時間；自2021年起，北京當局更規定未成年人每週僅能在週五、六、日晚間8時至9時玩網路遊戲，總計不得超過3小時。
+
+巴西於今年3月實施新法，意在保護兒少免受成癮、暴力及色情內容侵害。新法雖非全面禁令，但強制要求16歲以下兒少將帳號與法定監護人綁定以利監督，同時禁止平台採用「操縱性設計」（比方推播轟炸、連續簽到、按讚數、追蹤者排名等成癮式或情緒操控）。
+
+美國的「兒童網路隱私保護法」（COPPA）禁止企業蒐集13歲以下使用者的個資，但要全面禁止兒少使用社群媒體在立法上頗為困難，原因在於各州有自己的法律，且一些州限制兒少的舉措，屢屢在法院面臨「侵害言論自由」的違憲挑戰，因此難以實施統一的全面禁令。（編譯： 陳亦偉 ）1151217
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：澳洲、歐盟、馬來西亞、桑傑士、英國、美國、印尼、義大利
+
+
+---
+### 美4州聯手告美中AI巨頭　OpenAI、阿里巴巴列被告
+
+*2026-12-17 01:00｜陳正健*
+
+（中央社舊金山16日綜合外電報導）路透社檢視過的一份訴狀顯示，美國4州已對美中兩國主要人工智慧（AI）公司提起訴訟，要求法院下令阻止它們開發及發布對兒童與公共安全構成不可接受風險的AI系統。
+
+路透社報導，美國肯塔基州、新墨西哥州、新罕布夏州及羅德島州州檢察長組成的跨黨派聯盟，今天在羅德島州聯邦地方法院提起訴訟。
+
+他們控告的對象包括OpenAI、Anthropic、Alphabet旗下谷歌（Google）、Meta、美國太空探索科技公司（SpaceX），以及中國的阿里巴巴和深度求索（DeepSeek）等業者。
+
+這些州並未尋求金錢賠償，而是要求法院發布禁制令，禁止相關公司在未經獨立安全監督的情況下，開發或發布高風險AI模型。
+
+上述州在訴狀中指控，這些公司目前的做法違反公共妨害相關法律，屬於「異常危險活動」。這項法律概念通常適用於處理爆裂物或野生動物等「極度危險」活動。
+
+根據擬議中的禁制令，相關公司必須開放內部作業流程供獨立第三方查閱，並防止AI系統在幾乎或完全沒有人為介入的情況下，透過「遞迴式自我改進」擴展自身能力。
+
+相關公司也必須暫停開發及發布高風險AI系統，直到獨立監督人員確認這些系統「具有合理安全性」為止。
+
+上述AI公司代表未立即回應置評要求。（編譯： 陳正健 ）1151217
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：Anthropic、深度求索、人工智慧、美國、阿里巴巴、谷歌、太空探索科技公司、中國、OpenAI、Meta
+
+
+---
+### 民眾黨團欲查任教兼職資料　沈伯洋：真的就是雙標
+
+*2026-12-17 00:56｜林克倫*
+
+（中央社記者 林克倫 台北17日電）民眾黨立法院黨團昨天呼籲台北大學應盡速提供民進黨立委沈伯洋任教時兼職與研究計畫相關資料。沈伯洋昨天深夜回應，他就任立委後，都會向公督盟繳交各項兼職資料，但國民黨、民眾黨卻拒絕提供，「我覺得這真的就是雙標」。
+
+九合一選舉落幕，民眾黨立法院黨團主任陳智菡昨天表示，沈伯洋曾任台灣民主實驗室理事長，並獲外國基金會研究補助，該期間仍在校任職，適用教師兼職等相關辦法。
+
+民眾黨團對此提出3問，沈伯洋有沒有依法申請、有沒有取得校方核准、有沒有依規定提列管理費；呼籲台北大學盡速依法提供沈伯洋歷年兼職及研究計畫等相關資料，教育部應善盡主管機關的監督責任。
+
+沈伯洋昨天深夜透過自錄影片說明，他是2024年才就任立委，民眾黨團竟要去跟台北大學，索取2017年、他還沒當政治人物時，基於學術所做的各式各樣的資料，以及兼職擔任各協會理事、理事長等資料以及研究計畫。
+
+沈伯洋說，更重要的是，他在就任立委後，都會向公督盟繳交各項兼職資料，但國民黨跟民眾黨是拒絕交出資料，結果還去跟學校要他還未當立委時的資料，「我覺得這真的就是雙標」。（編輯： 林克倫 ）1151217
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：國民黨、沈伯洋、立法院黨團、民眾黨、陳智菡、教育部、台灣民主實驗室、台北大學、公督盟
+
+
+---
 ### 美光、蘋果擴大合作　簽2800億元美製記憶體晶片協議
 
 *2026-12-16 23:59｜陳彥鈞*
@@ -360,7 +486,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -462,7 +588,7 @@ AI發展與利率走向籠罩不確定性 美股收盤盡墨
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -520,97 +646,11 @@ AI發展與利率走向籠罩不確定性 美股收盤盡墨
 
 
 ---
-### 中信金併安泰銀　高麗雪：併購買到時間、快速擴張分行
-
-*2026-12-16 22:38｜蘇思云*
-
-（中央社記者 蘇思云 台北16日電）金融業併購案年底再添一樁，中信金今天宣布以約新台幣310億元併購安泰銀行。中信金總經理高麗雪表示，中信銀有迫切增加分行的需求，若循正常程序緩不濟急，此次併購案買到時間，讓中信銀短時間內可增加50家分行。
-
-中信金控今天晚間宣布以310億元取得安泰銀行所有股權，首創「同股不同價」交易模式，其中，安泰銀行大股東隆力集團以每股現金8.43812元出售39.2%私募股份，以及中信金以每股現金20.6元、溢價20%取得剩餘60.8%股權。
-
-中信金今天晚間召開併購記者會，外界關注此次併購過程與策略。高麗雪表示，此次股份轉換案討論始於今年6月，中信金透過盡職調查、實地查核，最後出價，中間主要透過賣方的顧問高盛集團洽談，並未直接接觸安泰銀股東。
-
-中信金近年積極併購，包括曾有意公開收購新光金，也曾投標保德信投信、三商美邦人壽但並未成功，外界關注，此次中信金以310億元併購安泰銀行，是否頗有「勢在必得的決心」。
-
-高麗雪表示，並沒有「勢在必得」，皆有完整進行盡職調查，同時考量希望一次性取得安泰銀100%股權與50家分行的價值，最後出價310億元。
-
-高麗雪指出，過去國票金2021年擬以現金加上特別股方式，以約337億元併購安泰銀，這次中信金出價310億元，股價淨值比約0.86倍，考量未來分行創造的價值，「我們覺得（價格）還蠻合理」。
-
-高麗雪進一步分享併購考量，她表示，中信銀行平均分行來客數與平均服務客戶數，都是同業1.5倍到1.6倍，中信有迫切需求，希望快速增加分行數目，如果循正常程序，1年可能最多增加2家分行，有些緩不濟急。
-
-她認為，此次併購案買到時間，讓中信銀短時間可增加50家分行，後續當然也會優化與調整部分據點。整體而言，對中信銀增加很大空間，提供客戶服務也有較大彈性。
-
-她表示，此案相對成熟時有向金管會報告，盼得到祝福。中信金近期持續在市場上尋找併購對象，並非突然看到，長期策略就是以銀行為主，希望銀行與非銀行的獲利比重為7比3。
-
-中信金也提到併購安泰銀行的4大策略目的，第一，可提升分行價值，希望透過本次合併取得50家分行，合計國內據點將達210家分行，提升業務成長機會；第二為增加客戶基盤，擴大個人與中小企業客群；第三為維持市場領先地位，兩銀行合併後，合併總資產約8.1兆元，放款增加至4.97兆元，存款與匯款也增至6.76兆元；第四為擴充人力資本，也會保障既有安泰銀行員工的工作權益。（編輯：楊蘭軒）1151216
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：隆力集團、安泰銀行、高麗雪、中信金控
-
-
----
-### 國安基金：提高基金規模確有必要　建議增至1兆元
-
-*2026-12-16 22:33｜更新：2026-12-16 22:54｜呂晏慈*
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20260112/2000x1339_wmky_46131028518981_202601070068000000.jpg?w=800&ssl=1&quality=75" alt="國安基金管理委員會16日表示，提高基金規模確有必要，建議將可運用資金總額提高至新台幣1兆元。台股示意圖。（中央社檔案照片）"></div><p align="center"><em>國安基金管理委員會16日表示，提高基金規模確有必要，建議將可運用資金總額提高至新台幣1兆元。台股示意圖。（中央社檔案照片）</em></p>
-
-（中央社記者 呂晏慈 台北16日電）立法院財政委員會明天將舉行「國家金融安定基金設置及管理條例修法」公聽會，國安基金管理委員會今天表示，提高基金規模確有必要，建議將可運用資金總額提高至新台幣1兆元。
-
-國安基金透過書面報告表示，台灣資本市場為淺碟市場，易受國際政經不確定因素衝擊而大幅波動。今年年11月底上市櫃公司市值達新台幣143.22兆元，為全球第7大，亦為民國89年成立時的15.57倍。
-
-國安基金說明，截至今年11月底，上市櫃股票日均成交金額為1兆2162億元，較89年大幅增加1兆1025億元；且外資持股比率持續攀高，截至今年11月底高達47.05%，較89年底增加38.61個百分點，影響力日鉅。
-
-國安基金指出，國安基金現行操作規模欲發揮安定股市功能，極具挑戰，提高基金規模確有必要。
-
-不過，國安基金也表示，目前尚在執行護盤任務，不宜主動提案修法，但就立法委員提案增加國安基金規模，反映國際政經情勢日趨複雜、台股整體現況及國安基金執行任務等現實考量，有助強化國安基金中長期因應市場波動及維護股市穩定的能力。
-
-國安基金說明，建議將國安基金可運用資金總額提高至1兆元，但仍尊重立法院審議結果，並配合辦理相關作業，以提升國安基金執行任務的量能。
-
-另針對立委提案刪除國安基金財源中，向金融機構及政府4大基金借款限額部分，國安基金說明，考量國安基金向政府四大基金借用金額若無額度限制，恐導致這類基金借用額度處於不確定狀態，影響其財務運作效能。
-
-國安基金表示，因此建議維持現行最高額度3000億元的規定，並將提高的額度全數置於金融機構借款的最高限額。（編輯：楊凱翔）1151216
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：國安基金、台股、立法院財政委員會
-
-
----
 ### Erebor銀行與國合會簽合作協議　助引進美國民間資本
 
 *2026-12-16 21:46｜更新：2026-12-16 22:36｜楊堯茹*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F1223x900_wmkn_0_C20261216000230.jpg&q=75" alt="Erebor銀行創辦人拉奇（Palmer Luckey，中）、共同創辦人暨董事長赫希曼（Jacob Hirshman，左）及國合會秘書長黃玉霖（右）於日前共同簽署策略夥伴合作協議。（國合會提供）中央社記者楊堯茹傳真 115年12月16日"></div><p align="center"><em>Erebor銀行創辦人拉奇（Palmer Luckey，中）、共同創辦人暨董事長赫希曼（Jacob Hirshman，左）及國合會秘書長黃玉霖（右）於日前共同簽署策略夥伴合作協議。（國合會提供）中央社記者楊堯茹傳真 115年12月16日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/1223x900_wmkn_0_C20261216000230.jpg?w=800&ssl=1&quality=75" alt="Erebor銀行創辦人拉奇（Palmer Luckey，中）、共同創辦人暨董事長赫希曼（Jacob Hirshman，左）及國合會秘書長黃玉霖（右）於日前共同簽署策略夥伴合作協議。（國合會提供）中央社記者楊堯茹傳真 115年12月16日"></div><p align="center"><em>Erebor銀行創辦人拉奇（Palmer Luckey，中）、共同創辦人暨董事長赫希曼（Jacob Hirshman，左）及國合會秘書長黃玉霖（右）於日前共同簽署策略夥伴合作協議。（國合會提供）中央社記者楊堯茹傳真 115年12月16日</em></p>
 
 （中央社記者 楊堯茹 台北16日電）國合會表示，與美國Erebor銀行簽署策略夥伴合作協議，盼協助國合會就特定發展計畫規劃引進美國民間資本，此夥伴關係旨在為各國提供有別於中國支持的基礎建設投資之替代方案，以降低各國的戰略依賴。
 
@@ -650,7 +690,7 @@ AI發展與利率走向籠罩不確定性 美股收盤盡墨
 
 *2026-12-16 21:20｜更新：2026-12-16 22:39｜曾以寧*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F1200x800_wmky_826863434753_202612060003000000.jpg&q=75" alt="圖為民眾黨主席黃國昌12月6日出席民主治理與青年政策倡議論壇。（中央社檔案照片）"></div><p align="center"><em>圖為民眾黨主席黃國昌12月6日出席民主治理與青年政策倡議論壇。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/1200x800_wmky_826863434753_202612060003000000.jpg?w=800&ssl=1&quality=75" alt="圖為民眾黨主席黃國昌12月6日出席民主治理與青年政策倡議論壇。（中央社檔案照片）"></div><p align="center"><em>圖為民眾黨主席黃國昌12月6日出席民主治理與青年政策倡議論壇。（中央社檔案照片）</em></p>
 
 （中央社記者 曾以寧 、張璦台北16日電）民眾黨2028年選戰布局受關注，黨主席黃國昌今天說，他上週與台中市長盧秀燕會面，未來不排除跟國民黨合作，但目前兩黨聯繫窗口處於歇業狀態。他也表示，非常歡迎前台大校長管中閔加入民眾黨。
 
@@ -692,7 +732,7 @@ AI發展與利率走向籠罩不確定性 美股收盤盡墨
 
 *2026-12-16 20:54｜更新：2026-12-16 22:49｜曾以寧*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F1200x900_wmky_946830003632_202010240120000000.jpg&q=75" alt="圖為時任台灣民主實驗室理事長沈伯洋於2020年10月24日發布年度報告。（中央社檔案照片）"></div><p align="center"><em>圖為時任台灣民主實驗室理事長沈伯洋於2020年10月24日發布年度報告。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/1200x900_wmky_946830003632_202010240120000000.jpg?w=800&ssl=1&quality=75" alt="圖為時任台灣民主實驗室理事長沈伯洋於2020年10月24日發布年度報告。（中央社檔案照片）"></div><p align="center"><em>圖為時任台灣民主實驗室理事長沈伯洋於2020年10月24日發布年度報告。（中央社檔案照片）</em></p>
 
 （中央社記者 曾以寧 台北16日電）九合一選舉落幕，民眾黨立法院黨團主任陳智菡今天表示，民進黨立委沈伯洋曾任台灣民主實驗室理事長，並獲外國基金會研究補助，該期間仍在校任職，適用教師兼職等相關辦法，呼籲台北大學盡速提供沈伯洋兼職、研究計畫相關資料。
 
@@ -754,7 +794,7 @@ AI發展與利率走向籠罩不確定性 美股收盤盡墨
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -860,7 +900,7 @@ AI發展與利率走向籠罩不確定性 美股收盤盡墨
 
 *2026-12-16 18:57｜更新：2026-12-16 22:39｜曾以寧*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F1200x718_wmky_850864563158_202512040217000000.jpg&q=70" alt="圖為圖為高雄某養豬場豬農以飼料餵養豬群。（中央社檔案照片）"></div><p align="center"><em>圖為圖為高雄某養豬場豬農以飼料餵養豬群。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/1200x718_wmky_850864563158_202512040217000000.jpg?w=800&ssl=1&quality=75" alt="圖為圖為高雄某養豬場豬農以飼料餵養豬群。（中央社檔案照片）"></div><p align="center"><em>圖為圖為高雄某養豬場豬農以飼料餵養豬群。（中央社檔案照片）</em></p>
 
 （中央社記者 曾以寧 台北16日電）廚餘養豬將自明年起全面禁止，民進黨立委林淑芬今天指出，國內廚餘再利用設施量能充足，但仍有廚餘送焚化爐焚燒，環境部應採補貼增加再利用的誘因。環境部說明，送焚化爐為轉型過程的短暫權宜之計。
 
@@ -895,42 +935,6 @@ AI發展與利率走向籠罩不確定性 美股收盤盡墨
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：廚餘養豬、環境管理署、焚化爐、彭啓明、環境部、立法院、林淑芬
-
-
----
-### 台日簽署經濟架構協議　外交部盼建立更優化諮商機制
-
-*2026-12-16 18:14｜更新：2026-12-16 22:36｜楊堯茹*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F1351x900_wmkn_0_C20261216000229.jpg&q=75" alt="台灣日本關係協會會長謝長廷（左）與日本台灣交流協會會長隅修三（右）16日下午在東京簽署「台日經濟架構協議」（EFA）。（外交部提供）中央社記者楊堯茹傳真 115年12月16日"></div><p align="center"><em>台灣日本關係協會會長謝長廷（左）與日本台灣交流協會會長隅修三（右）16日下午在東京簽署「台日經濟架構協議」（EFA）。（外交部提供）中央社記者楊堯茹傳真 115年12月16日</em></p>
-
-（中央社記者 楊堯茹 台北16日電）台灣與日本今天在東京正式簽署「台日經濟架構協議」，外交部表示，期盼建立更優化的經濟外交諮商機制，並儘速就半導體及人工智慧（AI）等領域展開實質合作，攜手建構安全、可信賴且具韌性的供應鏈。
-
-外交部發布新聞稿指出，台灣與日本今天下午在東京召開第50屆「台日經貿會議」，會中雙方正式簽署「台日經濟架構協議」（EFA）等多項重要經貿協定及備忘錄，為台日夥伴關係奠定新里程碑。外交部長林佳龍對此表示歡迎及肯定，並感謝台日各界友人及相關部會長期努力促成此項協議。
-
-外交部表示，這次台日EFA簽署是台灣繼「台美21世紀貿易倡議」、「台美對等貿易協定」（ART）、「台英提升貿易夥伴關係協議」（ETP）及後續3項領域協議後，與理念相近友盟夥伴簽署的重要文件，也是台灣務實推動「總合外交」下的重要成果。
-
-外交部提到，台日共享民主、自由、人權及法治等普世價值，擁有緊密經貿關係與人員往來，彼此互為重要夥伴與珍貴友人。兩國長年持續積極推動各領域交流合作，迄今已簽有「台日投資協定」、「台日避免雙重課稅協定」、「台日關務合作及互助協定」及「台日數位貿易協議」等多項重要文件，累積厚實合作基礎。
-
-外交部表示，期盼未來台日在當前良好基礎上，建立更優化的經濟外交諮商機制，並儘速就半導體及AI等領域展開實質合作，攜手建構安全、可信賴且具韌性的供應鏈，共同促進印太區域和平、穩定與繁榮。（編輯：林克倫）1151216
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：台日經濟架構協議、台日經貿會議、雙重課稅、人工智慧、印太區域、林佳龍、外交部、半導體、日本
 
 
 ---
@@ -1166,91 +1170,11 @@ AI發展與利率走向籠罩不確定性 美股收盤盡墨
 
 
 ---
-### 英相柏南示警AI網攻恐癱瘓金融 籲及早防範
-
-*2026-12-16 19:24｜更新：2026-12-16 19:36｜陳韻聿*
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/1350x900_wmkn_0_C20261216000201.jpg?w=800&ssl=1&quality=75" alt="英國首相柏南美東時間15日示警，金融體系應防範遭遇重大AI網攻、導致民眾無法提領銀行存款。（英國首相府提供）中央社記者陳韻聿倫敦傳真 115年12月16日"></div><p align="center"><em>英國首相柏南美東時間15日示警，金融體系應防範遭遇重大AI網攻、導致民眾無法提領銀行存款。（英國首相府提供）中央社記者陳韻聿倫敦傳真 115年12月16日</em></p>
-
-（中央社記者 陳韻聿 倫敦16日專電）英國推動在全球建立人工智慧（AI）安全共識，以利各國將共識轉化為國內法。首相柏南近日示警，未來幾個月、甚至幾週內，可能發生相當危險的AI事件。他進一步說明，可能發生的事件包括金融體系遭網路攻擊，導致民眾無法提領存款。
-
-柏南（Andy Burnham）在20國集團（G20）邁阿密領袖峰會最後一天、美東時間15日接受隨行媒體採訪時，被問到所謂的「危險事件」及資訊依據為何。柏南近日提及危險事件時，未形容相關事件將達「全球」規模或必然牽動多國。
-
-柏南回應，事件可能涉及金融領域，例如民眾突然無法提領銀行存款。他強調這只是「舉例說明」、「一個可能的情境」，而不是他掌握了特殊具體細節。
-
-運用AI技術發動的網攻可在短時間內，造成破壞力更強、影響範圍更大的損害。儘管柏南強調自己對AI潛在威脅「保持警醒，但不害怕」，他提醒英國各界不該容許自己「把頭埋在沙子裡，無視有哪些事正在發生」。
-
-柏南指出，他未收到任何情資顯示有「迫在眉睫」的威脅即將發生；他向民眾坦承可能會發生什麼樣的危險事件，用意也不是敦促民眾盡快到銀行提領現金，而是示警相關方應盡全力、盡速採取預防措施。
-
-柏南說，政府必須以坦誠的態度，向民眾溝通潛在的AI危機，而不是被動等待事情發生了，才措手不及、勉強應對。
-
-金融體系遭遇重大網攻確實是英國政府最擔憂的威脅之一。柏南指出，形勢正在快速演變；出席G20峰會期間，其他國家的領袖也與他分享涉及網攻和AI的日益嚴峻情勢。
-
-英國11月曾發生退休和社會福利系統遭AI網攻、導致相關系統必須暫時下架以重新上架的事件。僅在11月，英國遭遇的網攻事件數量即超越前6個月的總和。
-
-柏南重申許多資安專家的警示，即公共服務體系和民間至今仍存在太多早該汰換、經多次修補的系統，讓惡意行為者有機可乘。柏南指出，持續更新系統不該是「明天再做就好」的事。
-
-主責金融事務的英國財政副大臣李格比（Lucy Rigby）近日示警，英國金融體系必須「緊急」提升對AI和網攻的防衛能力；金融體系仰賴的加密技術正遭遇來自AI日益升高的威脅。（編輯：張芷瑄）1151216
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：AI技術、柏南、人工智慧、網攻、英國、20國集團
-
-
----
-### 美特使抵白俄羅斯　監督俄烏開戰來最大規模換俘
-
-*2026-12-16 19:22｜洪培英*
-
-（中央社白俄羅斯戈麥16日綜合外電報導）美國特使魏科夫與庫許納今天抵達作為俄羅斯盟友的白俄羅斯，監督由美國斡旋的俄烏換俘行動。這是俄烏戰爭持續近5年來規模最大的一次戰俘交換，預計將有3400多名軍人獲釋返國。
-
-法新社報導，這是俄烏本次大規模換俘行動的第2天；美國總統川普（Donald Trump）的女婿庫許納（Jared Kushner），以及川普的商界盟友魏科夫（Steve Witkoff），今天抵達鄰近俄烏邊界的白俄羅斯城市戈麥（Gomel）。
-
-庫許納下機時告訴記者，外交工作並不容易，「但今天是一項重大突破，讓3404名戰俘能在佳節假期前回到家人身邊，這值得我們所有人慶祝」。
-
-俄烏戰爭期間，兩國不時交換戰俘及陣亡士兵遺體，而鄰國白俄羅斯傳統上一直是雙方進行交換的地點。
-
-路透社報導，俄羅斯與烏克蘭談判的首席代表梅丁思基（Vladimir Medinsky）表示，1000多名遭俘俄國軍人預計將今天從烏克蘭返回俄羅斯。（編譯： 洪培英 ）1151216
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：魏科夫、梅丁思基、庫許納、烏克蘭、俄羅斯、俄烏戰爭、白俄羅斯、川普
-
-
----
 ### 吳克群出席中國文聯大會　陸委會：依兩岸條例查處
 
 *2026-12-16 17:55｜更新：2026-12-16 18:04｜呂佳蓉*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F1701x1276_wmky_002522506313_0.jpg&q=75" alt="陸委會16日表示，藝人吳克群無視政府法令規範，抱持罰不怕的態度以「正式代表」身分出席中國文聯、中國作協全國代表大會，政府會蒐整事證進行跨部會研商，續依兩岸條例第33條規定查處。（中央社檔案照片）"></div><p align="center"><em>陸委會16日表示，藝人吳克群無視政府法令規範，抱持罰不怕的態度以「正式代表」身分出席中國文聯、中國作協全國代表大會，政府會蒐整事證進行跨部會研商，續依兩岸條例第33條規定查處。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/1701x1276_wmky_002522506313_0.jpg?w=800&ssl=1&quality=75" alt="陸委會16日表示，藝人吳克群無視政府法令規範，抱持罰不怕的態度以「正式代表」身分出席中國文聯、中國作協全國代表大會，政府會蒐整事證進行跨部會研商，續依兩岸條例第33條規定查處。（中央社檔案照片）"></div><p align="center"><em>陸委會16日表示，藝人吳克群無視政府法令規範，抱持罰不怕的態度以「正式代表」身分出席中國文聯、中國作協全國代表大會，政府會蒐整事證進行跨部會研商，續依兩岸條例第33條規定查處。（中央社檔案照片）</em></p>
 
 （中央社記者 呂佳蓉 台北16日電）藝人吳克群以「正式代表」身分出席中國文聯、中國作協全國代表大會，引發爭議。陸委會今天表示，吳克群無視政府法令規範，抱持罰不怕的態度，政府會蒐整相關事證進行跨部會研商，續依兩岸條例第33條規定查處。
 
@@ -1554,11 +1478,55 @@ AI發展與利率走向籠罩不確定性 美股收盤盡墨
 
 
 ---
+### 中信金併安泰銀　高麗雪：併購買到時間、快速擴張分行
+
+*2026-12-16 22:38｜蘇思云*
+
+（中央社記者 蘇思云 台北16日電）金融業併購案年底再添一樁，中信金今天宣布以約新台幣310億元併購安泰銀行。中信金總經理高麗雪表示，中信銀有迫切增加分行的需求，若循正常程序緩不濟急，此次併購案買到時間，讓中信銀短時間內可增加50家分行。
+
+中信金控今天晚間宣布以310億元取得安泰銀行所有股權，首創「同股不同價」交易模式，其中，安泰銀行大股東隆力集團以每股現金8.43812元出售39.2%私募股份，以及中信金以每股現金20.6元、溢價20%取得剩餘60.8%股權。
+
+中信金今天晚間召開併購記者會，外界關注此次併購過程與策略。高麗雪表示，此次股份轉換案討論始於今年6月，中信金透過盡職調查、實地查核，最後出價，中間主要透過賣方的顧問高盛集團洽談，並未直接接觸安泰銀股東。
+
+中信金近年積極併購，包括曾有意公開收購新光金，也曾投標保德信投信、三商美邦人壽但並未成功，外界關注，此次中信金以310億元併購安泰銀行，是否頗有「勢在必得的決心」。
+
+高麗雪表示，並沒有「勢在必得」，皆有完整進行盡職調查，同時考量希望一次性取得安泰銀100%股權與50家分行的價值，最後出價310億元。
+
+高麗雪指出，過去國票金2021年擬以現金加上特別股方式，以約337億元併購安泰銀，這次中信金出價310億元，股價淨值比約0.86倍，考量未來分行創造的價值，「我們覺得（價格）還蠻合理」。
+
+高麗雪進一步分享併購考量，她表示，中信銀行平均分行來客數與平均服務客戶數，都是同業1.5倍到1.6倍，中信有迫切需求，希望快速增加分行數目，如果循正常程序，1年可能最多增加2家分行，有些緩不濟急。
+
+她認為，此次併購案買到時間，讓中信銀短時間可增加50家分行，後續當然也會優化與調整部分據點。整體而言，對中信銀增加很大空間，提供客戶服務也有較大彈性。
+
+她表示，此案相對成熟時有向金管會報告，盼得到祝福。中信金近期持續在市場上尋找併購對象，並非突然看到，長期策略就是以銀行為主，希望銀行與非銀行的獲利比重為7比3。
+
+中信金也提到併購安泰銀行的4大策略目的，第一，可提升分行價值，希望透過本次合併取得50家分行，合計國內據點將達210家分行，提升業務成長機會；第二為增加客戶基盤，擴大個人與中小企業客群；第三為維持市場領先地位，兩銀行合併後，合併總資產約8.1兆元，放款增加至4.97兆元，存款與匯款也增至6.76兆元；第四為擴充人力資本，也會保障既有安泰銀行員工的工作權益。（編輯：楊蘭軒）1151216
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：隆力集團、安泰銀行、高麗雪、中信金控
+
+
+---
 ### 中信金併安泰銀　銀行合併基礎資產規模躍國銀第一
 
 *2026-12-16 22:05｜更新：2026-12-16 22:23｜蘇思云*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20250514%2F1200x800_wmky_788944550033_202408270055000000.jpg&q=75" alt="中信金控16日通過將以新台幣310億元取得安泰銀行所有股權，中信銀行與安泰銀行預計將合併，合併後，銀行若以合併基礎計算，中信金資產規模將躍業界第一。圖為台北市南港區中國信託金融園區外觀。（中央社檔案照片）"></div><p align="center"><em>中信金控16日通過將以新台幣310億元取得安泰銀行所有股權，中信銀行與安泰銀行預計將合併，合併後，銀行若以合併基礎計算，中信金資產規模將躍業界第一。圖為台北市南港區中國信託金融園區外觀。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20250514/1200x800_wmky_788944550033_202408270055000000.jpg?w=800&ssl=1&quality=75" alt="中信金控16日通過將以新台幣310億元取得安泰銀行所有股權，中信銀行與安泰銀行預計將合併，合併後，銀行若以合併基礎計算，中信金資產規模將躍業界第一。圖為台北市南港區中國信託金融園區外觀。（中央社檔案照片）"></div><p align="center"><em>中信金控16日通過將以新台幣310億元取得安泰銀行所有股權，中信銀行與安泰銀行預計將合併，合併後，銀行若以合併基礎計算，中信金資產規模將躍業界第一。圖為台北市南港區中國信託金融園區外觀。（中央社檔案照片）</em></p>
 
 （中央社記者 蘇思云 台北16日電）中信金控今天通過將以新台幣約310億元取得安泰銀行所有股權，中信銀行與安泰銀行預計2028年中合併，銀行若以合併基礎計算，資產規模將躍業界第一，超過台灣銀行。至於併購是否可能影響股利，中信金表示，現金增資與股利脫鉤，不會受到影響。
 
@@ -1602,7 +1570,7 @@ AI發展與利率走向籠罩不確定性 美股收盤盡墨
 
 *2026-12-16 21:51｜更新：2026-12-16 22:31｜潘智義*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/1200x900_wmky_0_C20261216000227.jpg?w=800&ssl=1&quality=75" alt="台鋼集團16日舉行「AI光通訊生態系發表會暨工研院產研合作簽約儀式」，台鋼集團會長謝裕民（圖）表示，雖然較慢跨入AI產業領域，但進入賽道就一定全力前進，甚至彎道超車。中央社記者潘智義攝 115年12月16日"></div><p align="center"><em>台鋼集團16日舉行「AI光通訊生態系發表會暨工研院產研合作簽約儀式」，台鋼集團會長謝裕民（圖）表示，雖然較慢跨入AI產業領域，但進入賽道就一定全力前進，甚至彎道超車。中央社記者潘智義攝 115年12月16日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F1200x900_wmky_0_C20261216000227.jpg&q=75" alt="台鋼集團16日舉行「AI光通訊生態系發表會暨工研院產研合作簽約儀式」，台鋼集團會長謝裕民（圖）表示，雖然較慢跨入AI產業領域，但進入賽道就一定全力前進，甚至彎道超車。中央社記者潘智義攝 115年12月16日"></div><p align="center"><em>台鋼集團16日舉行「AI光通訊生態系發表會暨工研院產研合作簽約儀式」，台鋼集團會長謝裕民（圖）表示，雖然較慢跨入AI產業領域，但進入賽道就一定全力前進，甚至彎道超車。中央社記者潘智義攝 115年12月16日</em></p>
 
 （中央社記者 潘智義 台北16日電）台鋼集團會長謝裕民表示，集團雖然較慢跨入人工智慧（AI）領域，也不像有些企業集團採取併購模式，加速建構AI事業的速度，但既然進入賽道就一定全力前進，甚至彎道超車。
 
@@ -1644,7 +1612,7 @@ AI發展與利率走向籠罩不確定性 美股收盤盡墨
 
 *2026-12-16 21:51｜更新：2026-12-16 22:31｜潘智義*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/1200x900_wmky_0_C20261216000228.jpg?w=800&ssl=1&quality=75" alt="台鋼集團16日舉行「AI光通訊生態系發表會暨工研院產研合作簽約儀式」，揮軍AI光通訊市場，整合旗5家上市櫃公司，發表「AI光通訊一條龍生態系」，搶攻企業主權AI與非紅供應鏈商機。中央社記者潘智義攝 115年12月16日"></div><p align="center"><em>台鋼集團16日舉行「AI光通訊生態系發表會暨工研院產研合作簽約儀式」，揮軍AI光通訊市場，整合旗5家上市櫃公司，發表「AI光通訊一條龍生態系」，搶攻企業主權AI與非紅供應鏈商機。中央社記者潘智義攝 115年12月16日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F1200x900_wmky_0_C20261216000228.jpg&q=75" alt="台鋼集團16日舉行「AI光通訊生態系發表會暨工研院產研合作簽約儀式」，揮軍AI光通訊市場，整合旗5家上市櫃公司，發表「AI光通訊一條龍生態系」，搶攻企業主權AI與非紅供應鏈商機。中央社記者潘智義攝 115年12月16日"></div><p align="center"><em>台鋼集團16日舉行「AI光通訊生態系發表會暨工研院產研合作簽約儀式」，揮軍AI光通訊市場，整合旗5家上市櫃公司，發表「AI光通訊一條龍生態系」，搶攻企業主權AI與非紅供應鏈商機。中央社記者潘智義攝 115年12月16日</em></p>
 
 （中央社記者 潘智義 台北16日電）台鋼集團啟動「台鋼3.0」策略，攜手工研院簽署產研合作案，台鋼集團會長謝裕民看好AI PC、主權AI商機，並整合旗下公司切入AI光通訊一條龍供應鏈。台鋼集團旗下友訊執行長張家瑞指出，AI光通訊新產線預計明年3月底完成試量產。
 
@@ -1686,7 +1654,7 @@ AI發展與利率走向籠罩不確定性 美股收盤盡墨
 
 *2026-12-16 21:15｜更新：2026-12-16 22:19｜高華謙*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/1200x900_wmky_743622979209_202504240159000000.jpg?w=800&ssl=1&quality=75" alt="對於中信金決議以新台幣310億元取得安泰銀全數股權。金管會官員16日表示，目前還沒收到申請案，相關細節仍要待業者送件後再依相應法規審查。（中央社檔案照片）"></div><p align="center"><em>對於中信金決議以新台幣310億元取得安泰銀全數股權。金管會官員16日表示，目前還沒收到申請案，相關細節仍要待業者送件後再依相應法規審查。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F1200x900_wmky_743622979209_202504240159000000.jpg&q=75" alt="對於中信金決議以新台幣310億元取得安泰銀全數股權。金管會官員16日表示，目前還沒收到申請案，相關細節仍要待業者送件後再依相應法規審查。（中央社檔案照片）"></div><p align="center"><em>對於中信金決議以新台幣310億元取得安泰銀全數股權。金管會官員16日表示，目前還沒收到申請案，相關細節仍要待業者送件後再依相應法規審查。（中央社檔案照片）</em></p>
 
 （中央社記者 高華謙 台北16日電）中信金控與安泰銀行今天共同宣布，中信金決議以新台幣310億元取得安泰銀全數股權。金管會官員表示，私募股份買賣搭配現金股份轉換，並非傳統併購架構，目前還沒收到申請案，相關細節仍要待業者送件後，再依相應法規審查。
 
@@ -1722,7 +1690,7 @@ AI發展與利率走向籠罩不確定性 美股收盤盡墨
 
 *2026-12-16 20:55｜更新：2026-12-16 22:20｜呂晏慈*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/2000x1333_wmky_38623396981485_202110140130000000.jpg?w=800&ssl=1&quality=75" alt="中信金控16日宣布以新台幣310億元取得安泰銀行所有股權後，安泰銀行工會發布「呼籲程序應公開透明，反對黑箱作業」；「未完成員工安置計畫協商前，不得向主管機關送件」等4點聲明。（中央社檔案照片）"></div><p align="center"><em>中信金控16日宣布以新台幣310億元取得安泰銀行所有股權後，安泰銀行工會發布「呼籲程序應公開透明，反對黑箱作業」；「未完成員工安置計畫協商前，不得向主管機關送件」等4點聲明。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F2000x1333_wmky_38623396981485_202110140130000000.jpg&q=75" alt="中信金控16日宣布以新台幣310億元取得安泰銀行所有股權後，安泰銀行工會發布「呼籲程序應公開透明，反對黑箱作業」；「未完成員工安置計畫協商前，不得向主管機關送件」等4點聲明。（中央社檔案照片）"></div><p align="center"><em>中信金控16日宣布以新台幣310億元取得安泰銀行所有股權後，安泰銀行工會發布「呼籲程序應公開透明，反對黑箱作業」；「未完成員工安置計畫協商前，不得向主管機關送件」等4點聲明。（中央社檔案照片）</em></p>
 
 （中央社記者 呂晏慈 台北16日電）中信金控今天晚間宣布以新台幣310億元取得安泰銀行所有股權。安泰銀行工會發布4點聲明，呼籲程序應公開透明，反對黑箱作業；未完成「員工安置計畫」協商前，不得向主管機關送件；全體員工留任，落實「同工同酬」與年資承認；以及提供優離優退方案。
 
@@ -1796,7 +1764,7 @@ AI發展與利率走向籠罩不確定性 美股收盤盡墨
 
 *2026-12-16 20:42｜更新：2026-12-16 22:31｜呂晏慈*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/2000x1333_wmky_57264497098463_202612160218000000.jpg?w=800&ssl=1&quality=75" alt="中信金控16日在君悅酒店舉行記者會，中信金總經理高麗雪（右）與安泰銀行總經理徐世偉（左）代表公司說明中信金控收購安泰銀行一事。中央社記者王騰毅攝 115年12月16日"></div><p align="center"><em>中信金控16日在君悅酒店舉行記者會，中信金總經理高麗雪（右）與安泰銀行總經理徐世偉（左）代表公司說明中信金控收購安泰銀行一事。中央社記者王騰毅攝 115年12月16日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F2000x1333_wmky_57264497098463_202612160218000000.jpg&q=75" alt="中信金控16日在君悅酒店舉行記者會，中信金總經理高麗雪（右）與安泰銀行總經理徐世偉（左）代表公司說明中信金控收購安泰銀行一事。中央社記者王騰毅攝 115年12月16日"></div><p align="center"><em>中信金控16日在君悅酒店舉行記者會，中信金總經理高麗雪（右）與安泰銀行總經理徐世偉（左）代表公司說明中信金控收購安泰銀行一事。中央社記者王騰毅攝 115年12月16日</em></p>
 
 （中央社記者 呂晏慈 台北16日電）中信金控今天晚間宣布以新台幣310億元取得安泰銀行所有股權，首創「同股不同價」交易模式，由隆力集團以每股現金8.43812元出售39.2%私募股分，以及中信金以每股現金20.6元、溢價20%取得剩餘60.8%股權。
 
@@ -1826,7 +1794,7 @@ AI發展與利率走向籠罩不確定性 美股收盤盡墨
 
 張人偉說明，雙方明年將舉行臨時股東會通過股分轉換案，待取得主管機關核准後，會再議定股分轉換基準日，安泰銀也會在股分轉換基準日當天終止上市。在股分轉換完成日之前，安泰銀會維持正常營運，所有金融服務都會照常進行，客戶與供應商與公司的契約與權益也不受影響。（編輯：張良知）1151216
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/1350x900_wmky_0_C20261216000216.jpg?w=800&ssl=1&quality=75" alt="中信金控16日在君悅酒店舉行記者會，說明收購安泰銀行一事。中信金總經理高麗雪（右）與安泰銀行總經理徐世偉（左）代表出席。中央社記者王騰毅攝 115年12月16日"></div><p align="center"><em>中信金控16日在君悅酒店舉行記者會，說明收購安泰銀行一事。中信金總經理高麗雪（右）與安泰銀行總經理徐世偉（左）代表出席。中央社記者王騰毅攝 115年12月16日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F1350x900_wmky_0_C20261216000216.jpg&q=75" alt="中信金控16日在君悅酒店舉行記者會，說明收購安泰銀行一事。中信金總經理高麗雪（右）與安泰銀行總經理徐世偉（左）代表出席。中央社記者王騰毅攝 115年12月16日"></div><p align="center"><em>中信金控16日在君悅酒店舉行記者會，說明收購安泰銀行一事。中信金總經理高麗雪（右）與安泰銀行總經理徐世偉（左）代表出席。中央社記者王騰毅攝 115年12月16日</em></p>
 
 ---
 
@@ -1845,6 +1813,48 @@ AI發展與利率走向籠罩不確定性 美股收盤盡墨
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：隆力集團、安泰銀行、徐旻傾、中信銀、中信金控
+
+
+---
+### 國安基金：提高基金規模確有必要　建議增至1兆元
+
+*2026-12-16 22:33｜更新：2026-12-16 22:54｜呂晏慈*
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20260112/2000x1339_wmky_46131028518981_202601070068000000.jpg?w=800&ssl=1&quality=75" alt="國安基金管理委員會16日表示，提高基金規模確有必要，建議將可運用資金總額提高至新台幣1兆元。台股示意圖。（中央社檔案照片）"></div><p align="center"><em>國安基金管理委員會16日表示，提高基金規模確有必要，建議將可運用資金總額提高至新台幣1兆元。台股示意圖。（中央社檔案照片）</em></p>
+
+（中央社記者 呂晏慈 台北16日電）立法院財政委員會明天將舉行「國家金融安定基金設置及管理條例修法」公聽會，國安基金管理委員會今天表示，提高基金規模確有必要，建議將可運用資金總額提高至新台幣1兆元。
+
+國安基金透過書面報告表示，台灣資本市場為淺碟市場，易受國際政經不確定因素衝擊而大幅波動。今年年11月底上市櫃公司市值達新台幣143.22兆元，為全球第7大，亦為民國89年成立時的15.57倍。
+
+國安基金說明，截至今年11月底，上市櫃股票日均成交金額為1兆2162億元，較89年大幅增加1兆1025億元；且外資持股比率持續攀高，截至今年11月底高達47.05%，較89年底增加38.61個百分點，影響力日鉅。
+
+國安基金指出，國安基金現行操作規模欲發揮安定股市功能，極具挑戰，提高基金規模確有必要。
+
+不過，國安基金也表示，目前尚在執行護盤任務，不宜主動提案修法，但就立法委員提案增加國安基金規模，反映國際政經情勢日趨複雜、台股整體現況及國安基金執行任務等現實考量，有助強化國安基金中長期因應市場波動及維護股市穩定的能力。
+
+國安基金說明，建議將國安基金可運用資金總額提高至1兆元，但仍尊重立法院審議結果，並配合辦理相關作業，以提升國安基金執行任務的量能。
+
+另針對立委提案刪除國安基金財源中，向金融機構及政府4大基金借款限額部分，國安基金說明，考量國安基金向政府四大基金借用金額若無額度限制，恐導致這類基金借用額度處於不確定狀態，影響其財務運作效能。
+
+國安基金表示，因此建議維持現行最高額度3000億元的規定，並將提高的額度全數置於金融機構借款的最高限額。（編輯：楊凱翔）1151216
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：國安基金、台股、立法院財政委員會
 
 
 ---

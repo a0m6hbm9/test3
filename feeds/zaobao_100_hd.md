@@ -2410,7 +2410,7 @@ BTS将在12月17日、19日、20日和22日举行演唱会，四场门票已全�
 
 <div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/af33a016f74d6836a075c82d3fe547448f402e8aef9f1fbb60a210e1c2a481f0?w=1200&ssl=1&quality=75" alt="车祸逆驶撞栏杆 男子涉酒驾被捕"></div><p align="center"><em>车祸逆驶撞栏杆 男子涉酒驾被捕</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fac5dd07b6fc3368c4e4d7bb15f223d8fe6a5a584e52e4816f5da2e9b7e3558e6&q=75" alt="交警加强打击酒驾力度 明年3月起收紧酒测标准"></div><p align="center"><em>交警加强打击酒驾力度 明年3月起收紧酒测标准</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/ac5dd07b6fc3368c4e4d7bb15f223d8fe6a5a584e52e4816f5da2e9b7e3558e6?w=1200&ssl=1&quality=75" alt="交警加强打击酒驾力度 明年3月起收紧酒测标准"></div><p align="center"><em>交警加强打击酒驾力度 明年3月起收紧酒测标准</em></p>
 
 警方也提醒公众，从2027年3月1日起，酒驾的法定酒精含量标准将收紧。每100毫升呼气中的酒精含量上限，将从35微克下调至15微克；每100毫升血液中的酒精含量上限，则从80毫克下调至30毫克。
 

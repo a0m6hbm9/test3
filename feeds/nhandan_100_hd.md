@@ -574,89 +574,11 @@
 
 
 ---
-### 近距离探访披上玻璃外衣的富国机场“火凤凰”
-
-*2026-12-13 14:36｜更新：2026-12-14 22:06｜Nhan Dan Online*
-
-经过一年多的紧张施工，安江省富国国际机场T2航站楼四面玻璃幕墙已全部安装完毕，航站楼外围实现整体封闭。数千名工程师和工人正日夜奋战，力争在2027年亚太经合组织（APEC）会议召开前数月完成建设任务。
-
-越共中央总书记、国家主席苏林视察富国国际机场扩建项目T2航站楼施工现场一周后，工程建设仍在紧张有序地推进。数千名施工人员正分班作业，开展地面铺装、吊顶安装、电缆敷设及行李输送系统安装等工作。
-
-12月初的一天，从空中俯瞰，T2航站楼的整体外观已基本成形，“火凤凰”的一侧翅膀已展开。一年多前，这里还只有基坑和混凝土桩。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FB0XykLHbGRDSW7rD2aHIKEyUrQpmZt80TLq-zn9HJidkpO7TDRR6PxT9F2Vf6fH0%2F10122.jpg.avif&q=75" alt="10122.jpg"></div><p align="center"><em>10122.jpg</em></p>
-
-航站楼四面的外围护结构由约9500块单元式玻璃幕墙板（Unitized）拼装而成。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FB0XykLHbGRDSW7rD2aHIKEyUrQpmZt80TLq-zn9HJidsrt8-TLMTbAeDPYM-cMI-%2F10123.jpg.avif&q=75" alt="10123.jpg"></div><p align="center"><em>10123.jpg</em></p>
-
-这些玻璃幕墙板在岛上搭建的4个加工车间内制作完成，并经过精确的抗风性能计算，以确保能够抵御海风。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FB0XykLHbGRDSW7rD2aHIKEyUrQpmZt80TLq-zn9HJidusMX3bwEXvvBiB3Pa6ytL%2F10124.jpg.avif&q=75" alt="10124.jpg"></div><p align="center"><em>10124.jpg</em></p>
-
-屋顶及鹰翼造型结构使用近3.3万吨钢材，最大跨度达72米。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FB0XykLHbGRDSW7rD2aHIKEyUrQpmZt80TLq-zn9HJiex2FQK_DtZ-1ROPZ6611jV%2F10125.jpg.avif&q=75" alt="10125.jpg"></div><p align="center"><em>10125.jpg</em></p>
-
-随着外围护结构完成封闭，施工重点转向内部，施工工作涉及近38.8万平方米的总建筑面积。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FB0XykLHbGRDSW7rD2aHIKEyUrQpmZt80TLq-zn9HJidhd1LK2UN6OalP0WdfKXe3%2F10126.jpg.avif&q=75" alt="10126.jpg"></div><p align="center"><em>10126.jpg</em></p>
-
-施工采取分区流水作业方式：下方技术工程每完成一个区域，地面铺装施工队便随即进场施工。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FB0XykLHbGRDSW7rD2aHIKEyUrQpmZt80TLq-zn9HJidnwqcPFn_BjXMwCowAGzrc%2F10127.jpg.avif&q=75" alt="10127.jpg"></div><p align="center"><em>10127.jpg</em></p>
-
-上方的装饰吊顶板与预先布设的灯具、扬声器和消防喷头精准衔接。各施工班组的工人和工程师仔细测量吊顶的每一处安装位置，确保施工精度。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FB0XykLHbGRDSW7rD2aHIKEyUrQpmZt80TLq-zn9HJidgRW6XxgZLU7evsopCpqMK%2F10128.jpg.avif&q=75" alt="10128.jpg"></div><p align="center"><em>10128.jpg</em></p>
-
-航站楼四层装饰吊顶逐步完善的全景。每完成一块吊顶板的安装，航站楼内部的美感便进一步显现。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FB0XykLHbGRDSW7rD2aHIKEyUrQpmZt80TLq-zn9HJicDtA8fUJSR4x6jt0xjMAwL%2F10129.jpg.avif&q=75" alt="10129.jpg"></div><p align="center"><em>10129.jpg</em></p>
-
-航站楼一层和二层的多项工程已进入收尾阶段。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FB0XykLHbGRDSW7rD2aHIKEyUrQpmZt80TLq-zn9HJicEyLAMW3cBo9SnUqyv2dNI%2F101211.jpg.avif&q=75" alt="101211.jpg"></div><p align="center"><em>101211.jpg</em></p>
-
-越南工程师与国际咨询单位协作，在封闭吊顶前对各类技术管线逐一进行检查。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FB0XykLHbGRDSW7rD2aHIKEyUrQpmZt80TLq-zn9HJidH7C_W8p3ggiBG3EUJl6kO%2F101212.jpg.avif&q=75" alt="101212.jpg"></div><p align="center"><em>101212.jpg</em></p>
-
-T2航站楼行李提取区的相关设备已完成安装并经过试运行，目前已采取覆盖防护措施，以便开展上方各项工程的施工。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FB0XykLHbGRDSW7rD2aHIKEyUrQpmZt80TLq-zn9HJicnZCbbyCdqQ8JIFnhnhWjr%2F101213.jpg.avif&q=75" alt="101213.jpg"></div><p align="center"><em>101213.jpg</em></p>
-
-航站楼电梯系统正在进行安装和试运行，为正式投入运营做好准备。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FB0XykLHbGRDSW7rD2aHIKEyUrQpmZt80TLq-zn9HJic1b_mqhBWTVjG1emypQ_Ld%2F101214.jpg.avif&q=75" alt="101214.jpg"></div><p align="center"><em>101214.jpg</em></p>
-
-带有木纹饰面和曲线设计细节的装饰墙板正在安装，T2航站楼的室内空间逐步成形。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FB0XykLHbGRDSW7rD2aHIKEyUrQpmZt80TLq-zn9HJif768fR933X3WjA6ZyGfvMO%2F101215.jpg.avif&q=75" alt="101215.jpg"></div><p align="center"><em>101215.jpg</em></p>
-
-紧邻T2航站楼的贵宾航站楼将接待出席2027年APEC会议的高级别代表团，目前已完成约99.85%的工程量，预计于2027年1月底竣工。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FB0XykLHbGRDSW7rD2aHIKEyUrQpmZt80TLq-zn9HJift-7E2z5_q1lZTsQ2AIRWI%2F101216.jpg.avif&q=75" alt="101216.jpg"></div><p align="center"><em>101216.jpg</em></p>
-
-在航站楼收尾工程持续推进的同时，机场仍正常运营。全长3300米的2号跑道经过约8个月的施工，已于10月29日投入使用。自11月26日起，1D停机坪新增5个飞机停放机位，有助于提升机场运营能力，满足旅游旺季的航空运输需求。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FB0XykLHbGRDSW7rD2aHIKEyUrQpmZt80TLq-zn9HJieEXKA52a60Y7pG3SiPHy4U%2F101217.jpg.avif&q=75" alt="101217.jpg"></div><p align="center"><em>101217.jpg</em></p>
-
-11月29日下午，越共中央总书记、国家主席苏林视察T2客运航站楼。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FB0XykLHbGRDSW7rD2aHIKEyUrQpmZt80TLq-zn9HJidE-rXfux0AYr7ArZ83Nb39%2F101218.jpg.avif&q=75" alt="101218.jpg"></div><p align="center"><em>101218.jpg</em></p>
-
-最不易被察觉的施工环节已告一段落，但对施工精细度和精准度要求最高的工作仍有待完成。当最后一块玻璃被擦拭干净、首批航班抵达T2客运航站楼时，“火凤凰”将开启新的旅程，与富国岛一道敞开迎宾之门，迎接五洲宾朋。
-
-標籤：富国机场、安江省、2027年亚太经合组织、'富国机场、2027年亚太经合组织'
-
-
----
 ### 安江省加强安保和医疗保障工作 为2027年APEC会议提供服务
 
 *2026-12-16 09:17｜Nhan Dan Online*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAGMK5yLLFfJU7qyIY304-uG%2F1.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAGMK5yLLFfJU7qyIY304-uG/1.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 据安江省人民委员会办公室12月8日消息，安江省人民委员会主席胡文萌签发第6268/UBND-NC号公文，就协调做好2027年APEC会议期间富国特区的安保和医疗保障工作作出部署。
 
@@ -675,6 +597,32 @@ T2航站楼行李提取区的相关设备已完成安装并经过试运行，目
 此外，安江省新闻与广播电视机构还被要求配合省公安厅，增加有关打击和预防犯罪工作以及建设“无犯罪”富国特区目标的新闻报道和专题节目。（完）
 
 標籤：2027年APEC、安江省、安保、医疗、'2027年APEC、医疗'
+
+
+---
+### 越共中央总书记、国家主席苏林出席二十国集团领导人峰会【组图】
+
+*2026-12-15 14:06｜Nhan Dan Online*
+
+应美国总统唐纳德·特朗普邀请，12月14日，越共中央总书记、国家主席苏林率领越南高级代表团在美国迈阿密出席2026年二十国集团（G20）领导人峰会首日活动。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FwaAb__vKlsIOv_Fe2kEQ_ZZUZufIRwJ52H6nFQdRAlxkpO7TDRR6PxT9F2Vf6fH0%2F16122.jpg.avif&q=75" alt="16122.jpg"></div><p align="center"><em>16122.jpg</em></p>
+
+越共中央总书记、国家主席苏林出席2026年G20峰会首场会议。（图片来源：越通社）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FwaAb__vKlsIOv_Fe2kEQ_ZZUZufIRwJ52H6nFQdRAlxsrt8-TLMTbAeDPYM-cMI-%2F16123.jpg.avif&q=75" alt="16123.jpg"></div><p align="center"><em>16123.jpg</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FwaAb__vKlsIOv_Fe2kEQ_ZZUZufIRwJ52H6nFQdRAlxusMX3bwEXvvBiB3Pa6ytL%2F16124.jpg.avif&q=75" alt="16124.jpg"></div><p align="center"><em>16124.jpg</em></p>
+
+出席2026年G20峰会首场会议的各代表团团长。（图片来源：越通社）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FwaAb__vKlsIOv_Fe2kEQ_ZZUZufIRwJ52H6nFQdRAlyx2FQK_DtZ-1ROPZ6611jV%2F16125.jpg.avif&q=75" alt="16125.jpg"></div><p align="center"><em>16125.jpg</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FwaAb__vKlsIOv_Fe2kEQ_ZZUZufIRwJ52H6nFQdRAlxhd1LK2UN6OalP0WdfKXe3%2F16126.jpg.avif&q=75" alt="16126.jpg"></div><p align="center"><em>16126.jpg</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FwaAb__vKlsIOv_Fe2kEQ_ZZUZufIRwJ52H6nFQdRAlxnwqcPFn_BjXMwCowAGzrc%2F16127.jpg.avif&q=75" alt="16127.jpg"></div><p align="center"><em>16127.jpg</em></p>
+
+標籤：越共中央总书记、国家主席苏林、G20、美国总统、'越共中央总书记、美国总统'
 
 
 ---
@@ -1968,13 +1916,15 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 *2026-12-16 15:55｜更新：2026-12-16 18:47｜Nhan Dan Online*
 
+当天，胡志明市证券交易所的越南指数（VN-Index）和河内证券交易所的河内指数（HNX-Index）分别收报1657.60点和230.83点。
+
 <div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIgDEVtVY6kNqVCmMILgp6f5bkWUZqJWDRQnlgtS_TjF7A/chung-khoan-20-7.png.webp?w=1200&ssl=1&quality=75"></div>
 
-2026年12月16日星期三 15:55
+2026年12月02日星期三 08:46
 
-12月16日越南证券市场数据一览 【图表新闻】
+越南外汇和黄金市场的相关信息【图表新闻】
 
-当天，胡志明市证券交易所的越南指数（VN-Index）和河内证券交易所的河内指数（HNX-Index）分别收报1657.60点和230.83点。
+2026年12月2日上午，越南国家银行所公布的越盾对美元的中心汇率为25700。
 
 標籤：证劵市场、证劵交易所、VN-Index、HNX-Index、'证劵市场、HNX-Index'
 
@@ -2006,11 +1956,11 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 <div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIg5l7JfOMu-1e6PPs372fC8DKn3ZbJ9B_LR4pmPBYU4W8U75jqaeP-hAsKzXjFMqpA/von-fdi-vao-viet-nam-van-tang-manh.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
-2026年12月08日星期二 23:17
+2026年12月16日星期三 15:55
 
-12月8日越南证券市场数据一览 【图表新闻】
+12月16日越南证券市场数据一览 【图表新闻】
 
-当天，胡志明市证券交易所的越南指数（VN-Index）和河内证券交易所的河内指数（HNX-Index）分别收报1642.96点和223.39点。
+当天，胡志明市证券交易所的越南指数（VN-Index）和河内证券交易所的河内指数（HNX-Index）分别收报1657.60点和230.83点。
 
 標籤：越南、外资、注册总额、吸引外资、'越南、吸引外资'
 
@@ -2254,26 +2204,6 @@ USABC成立于1984年，目前有180多家成员企业，总营收近7万亿美�
 
 
 ---
-### 越共中央总书记、国家主席苏林抵达迈阿密 开始访美行程
-
-*2026-12-13 06:55｜更新：2026-12-13 07:44｜Nhan Dan Online*
-
-据越通社特派记者报道，当地时间12月12日下午，越共中央总书记、国家主席苏林代表团一行抵达美国迈阿密，开始应美国总统唐纳德·J·特朗普的邀请出席2026年二十国集团（G20）峰会并开展双边活动。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo3emP6z3TWDAvr0iVX_2YnwHkO3i02eaoDnB-9VyY4dbg%2F01-3737.jpg.webp&q=75"></div>
-
-G20是全球经济治理的重要平台，各成员国通过这一机制加强政策协调，共同应对重大经济和金融危机。2026年G20峰会将聚焦经济增长与监管改革，重点涉及数字资产、经济政策、增长导向型改革及全球经济失衡；科技创新，重点关注人工智能（AI）；能源，重点讨论化石燃料的作用和能源安全；贸易，重点推动公平竞争等四大议题。
-
-作为2027 APEC年东道主，越南出席此次G20峰会，将借此加强与G20成员国及各合作伙伴的沟通，争取各方支持越南提出的2027 APEC年倡议和优先事项，为办好2027年APEC“越南年”创造有利条件。
-
-近年来，越美关系持续向好。两国高层及各级交往日益密切，政治互信不断巩固，经贸投资合作稳步发展。安全与国防合作取得积极进展，特别是在战后遗留问题处理方面取得了多项成果。双方还不断拓展科技合作，在半导体、人工智能、核能和高素质人才培养等领域开展合作。同时，两国在国际和地区论坛上保持协调，就共同关心的地区和国际问题加强沟通与合作。
-
-苏林总书记、国家主席率领越南高级代表团出席G20峰会并在美国开展双边活动，是越南在新发展阶段积极开展对外活动的重要举措。此访有望为两国拓展合作领域、挖掘合作潜力创造新机遇，推动越美关系朝着稳定、长远、务实和可持续的方向发展，也有助于越南更加深入参与国际事务，为应对全球共同挑战作出积极贡献。（完）
-
-標籤：越共中央总书记、国家主席苏林、迈阿密、访美、美国总统唐纳德·J·特朗普、二十国集团峰会、二十国集团、'越共中央总书记、二十国集团'
-
-
----
 ### 越共中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙
 
 *2026-12-15 11:01｜Nhan Dan Online*
@@ -2337,6 +2267,38 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 在各场会见中，各国领导人均对越南成功签署关于结束越南与美国对等、公平与平衡贸易协定（ART）谈判的联合声明感到高兴并致以热烈祝贺。（完）
 
 標籤：越南、G20、苏林、荷兰、印度、中国、新加坡、'越南、新加坡'
+
+
+---
+### 越共中央总书记、国家主席苏林出席二十国集团领导人峰会
+
+*2026-12-15 10:58｜Nhan Dan Online*
+
+应美国总统唐纳德·特朗普邀请，12月14日，越共中央总书记、国家主席苏林率领越南高级代表团在美国迈阿密出席2026年二十国集团（G20）领导人峰会首日活动。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7ijOQl4ZN8rnqinWBgXNJqbWNyYlFQ74-beAk0E2WOxyw%2F1512trump-du.jpg.webp&q=75"></div>
+
+据越通社报道，本届峰会于12月14日至15日举行，由美国总统特朗普主持，G20成员国领导人及受邀嘉宾出席。峰会聚焦经济增长与繁荣，重点围绕激发增长动力、保障能源供应和鼓励创新三大优先事项展开，旨在探讨全球经济面临的重大问题，寻求释放资源潜力、提高生产率和增强经济韧性的解决方案。
+
+开幕式上，特朗普总统欢迎各国领导人及受邀嘉宾出席，并表示希望峰会围绕共同关心的全球性问题取得务实成果，进一步巩固各国友谊与伙伴关系。他指出，G20成员经济体的国内生产总值（GDP）约占全球的85%，在促进经济增长、改善民生和塑造人类繁荣与和平的未来方面具有巨大潜力。
+
+峰会还强调维护关键供应链、保障海上航行自由、安全和畅通的重要性，反对采取扰乱贸易的措施，并指出国际合作对于维护经济稳定与安全、帮助脆弱国家应对债务挑战具有重要意义。
+
+作为首位在峰会上发言的受邀国家元首，苏林总书记、国家主席指出，世界经济拥有巨大潜力，但受国际环境不稳定、缺乏监管的人工智能发展风险以及制度性壁垒等因素影响，增长正面临放缓压力。为此，他提出三项战略方向：
+
+一是加强战略谋划，营造有利于发展的国际环境。协调推进经济和金融政策，防止经济增长出现分化；坚持通过建设性对话和负责任的合作妥善处理分歧，共同开创繁荣未来；破除体制机制障碍，充分激发企业活力，更好发挥企业在推动经济增长和创新中的引领作用。
+
+二是以创新发展模式为重点，推动生产率提升、科技进步和创新驱动协同发展。积极培育数字经济、银发经济、太空经济、低空经济等新兴经济形态，充分释放新的经济增长空间和潜力。同时，增强国家自主发展能力，提升经济和供应链抵御风险、应对冲击的能力。
+
+三是充分发挥G20的资源优势和战略影响力，推动国际社会共同破解资源、人才和技术基础设施等方面的瓶颈制约；引导资本流向生产率较高的领域，促进知识开放共享，推动构建安全、多元的新型技术供应链，扩大各发展中国家的参与度，让科技革命成果惠及所有国家，实现共同繁荣。
+
+苏林总书记、国家主席强调，作为2027年APEC东道主，越南将把提高生产率作为首要任务，重点推进结构性改革、改善营商环境、数字化转型和创新，发展人力资源，支持私营部门。越南愿与G20成员国及国际社会一道，加强对话与合作，共同培育新的增长动力和增长周期，为各经济体、人民和企业带来切实利益。
+
+各国领导人高度评价苏林总书记、国家主席的发言，特别是其为新阶段G20合作提出的战略方向。
+
+苏林总书记、国家主席出席2026年G20领导人峰会，彰显了越南积极主动、全面深入融入国际社会的方针，体现了越南在多边机制中的责任担当和积极贡献，为加强国际对话与合作、携手应对全球经济挑战作出了贡献。（完）
+
+標籤：G20、全球经济增长、创新发展、数字经济、银发经济、太空经济、低空经济、国际合作、科技创新、供应链韧性
 
 
 ---
@@ -2744,45 +2706,13 @@ VSAP Lab一期工程的正式投运，有效填补了越南在先进半导体封
 
 
 ---
-### 越共中央总书记、国家主席苏林出席二十国集团领导人峰会
-
-*2026-12-15 10:58｜Nhan Dan Online*
-
-应美国总统唐纳德·特朗普邀请，12月14日，越共中央总书记、国家主席苏林率领越南高级代表团在美国迈阿密出席2026年二十国集团（G20）领导人峰会首日活动。
-
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7ijOQl4ZN8rnqinWBgXNJqbWNyYlFQ74-beAk0E2WOxyw/1512trump-du.jpg.webp?w=1200&ssl=1&quality=75"></div>
-
-据越通社报道，本届峰会于12月14日至15日举行，由美国总统特朗普主持，G20成员国领导人及受邀嘉宾出席。峰会聚焦经济增长与繁荣，重点围绕激发增长动力、保障能源供应和鼓励创新三大优先事项展开，旨在探讨全球经济面临的重大问题，寻求释放资源潜力、提高生产率和增强经济韧性的解决方案。
-
-开幕式上，特朗普总统欢迎各国领导人及受邀嘉宾出席，并表示希望峰会围绕共同关心的全球性问题取得务实成果，进一步巩固各国友谊与伙伴关系。他指出，G20成员经济体的国内生产总值（GDP）约占全球的85%，在促进经济增长、改善民生和塑造人类繁荣与和平的未来方面具有巨大潜力。
-
-峰会还强调维护关键供应链、保障海上航行自由、安全和畅通的重要性，反对采取扰乱贸易的措施，并指出国际合作对于维护经济稳定与安全、帮助脆弱国家应对债务挑战具有重要意义。
-
-作为首位在峰会上发言的受邀国家元首，苏林总书记、国家主席指出，世界经济拥有巨大潜力，但受国际环境不稳定、缺乏监管的人工智能发展风险以及制度性壁垒等因素影响，增长正面临放缓压力。为此，他提出三项战略方向：
-
-一是加强战略谋划，营造有利于发展的国际环境。协调推进经济和金融政策，防止经济增长出现分化；坚持通过建设性对话和负责任的合作妥善处理分歧，共同开创繁荣未来；破除体制机制障碍，充分激发企业活力，更好发挥企业在推动经济增长和创新中的引领作用。
-
-二是以创新发展模式为重点，推动生产率提升、科技进步和创新驱动协同发展。积极培育数字经济、银发经济、太空经济、低空经济等新兴经济形态，充分释放新的经济增长空间和潜力。同时，增强国家自主发展能力，提升经济和供应链抵御风险、应对冲击的能力。
-
-三是充分发挥G20的资源优势和战略影响力，推动国际社会共同破解资源、人才和技术基础设施等方面的瓶颈制约；引导资本流向生产率较高的领域，促进知识开放共享，推动构建安全、多元的新型技术供应链，扩大各发展中国家的参与度，让科技革命成果惠及所有国家，实现共同繁荣。
-
-苏林总书记、国家主席强调，作为2027年APEC东道主，越南将把提高生产率作为首要任务，重点推进结构性改革、改善营商环境、数字化转型和创新，发展人力资源，支持私营部门。越南愿与G20成员国及国际社会一道，加强对话与合作，共同培育新的增长动力和增长周期，为各经济体、人民和企业带来切实利益。
-
-各国领导人高度评价苏林总书记、国家主席的发言，特别是其为新阶段G20合作提出的战略方向。
-
-苏林总书记、国家主席出席2026年G20领导人峰会，彰显了越南积极主动、全面深入融入国际社会的方针，体现了越南在多边机制中的责任担当和积极贡献，为加强国际对话与合作、携手应对全球经济挑战作出了贡献。（完）
-
-標籤：G20、全球经济增长、创新发展、数字经济、银发经济、太空经济、低空经济、国际合作、科技创新、供应链韧性
-
-
----
 ### 越共中央总书记、国家主席苏林会见乌兹别克斯坦总统米尔济约耶夫
 
 *2026-12-15 10:57｜Nhan Dan Online*
 
 当地时间12月14日下午，在赴美国出席二十国集团（G20）峰会并开展双边活动期间，越共中央总书记、国家主席苏林会见了乌兹别克斯坦总统沙夫卡特·米尔济约耶夫（Shavkat Mirziyoyev）。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7jLm-amaH6ip1yiNIeSukqL/15122.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7jLm-amaH6ip1yiNIeSukqL%2F15122.jpg.webp&q=75"></div>
 
 据越通社报道，苏林总书记、国家主席强调，越南始终重视同乌兹别克斯坦的传统友好关系和多领域合作，高度评价乌兹别克斯坦近年来取得的发展成就。越南党、国家和人民始终铭记乌兹别克斯坦在越南争取民族独立以及国家建设和发展事业中给予的宝贵支持与帮助。
 
@@ -2812,7 +2742,7 @@ VSAP Lab一期工程的正式投运，有效填补了越南在先进半导体封
 
 阮文广院长向老挝党和国家领导人介绍了两国最高人民法院之间的密切合作关系。双方已一致同意加强2027—2028年阶段合作活动，集中分享司法改革经验、完善法律体系、提升审判质量、加强干部培训以及推进法院工作中的信息技术应用与数字化转型等。他重申，越南最高人民法院将同老挝最高人民法院有效落实两党、两国高层协议以及两机构新阶段合作协议，推动双方合作不断走深走实，为越老伟大友谊、特殊团结、全面合作与战略对接关系作出积极贡献。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/pjalj4nLaajVIhVrHAFHCO-H8RAvQT_WwysJYaKIWBJW5huOhsTiPClaF270UGuUCrKBxkRFynQcvMapUIDGdtc_FvAC1d_Z_5NTFKL1WC12TgXrQocZZsXieDZGbOZlDi_kJv1EdoGKIVpMOg_DefCfhIj7g9pJOP6nmE0u65M/vnanet-potal-viet-nam-lao-tang-cuong-hop-tac-chat-che-trong-linh-vuc-toa-an.jpg.avif?w=1200&ssl=1&quality=75" alt="越共中央书记处书记、越南最高人民法院院长阮文广和老挝国会主席宋赛·西潘敦。（图片来源：越通社）"></div><p align="center"><em>越共中央书记处书记、越南最高人民法院院长阮文广和老挝国会主席宋赛·西潘敦。（图片来源：越通社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2Fpjalj4nLaajVIhVrHAFHCO-H8RAvQT_WwysJYaKIWBJW5huOhsTiPClaF270UGuUCrKBxkRFynQcvMapUIDGdtc_FvAC1d_Z_5NTFKL1WC12TgXrQocZZsXieDZGbOZlDi_kJv1EdoGKIVpMOg_DefCfhIj7g9pJOP6nmE0u65M%2Fvnanet-potal-viet-nam-lao-tang-cuong-hop-tac-chat-che-trong-linh-vuc-toa-an.jpg.avif&q=75" alt="越共中央书记处书记、越南最高人民法院院长阮文广和老挝国会主席宋赛·西潘敦。（图片来源：越通社）"></div><p align="center"><em>越共中央书记处书记、越南最高人民法院院长阮文广和老挝国会主席宋赛·西潘敦。（图片来源：越通社）</em></p>
 
 老挝党和国家领导人感谢兄弟般的越南党、国家和人民一直以来给予老挝的宝贵、真诚且深情厚谊的支持与帮助；强调司法领域的合作是两党、两国总体合作关系的重要组成部分；并指出，越南的强劲发展具有积极的辐射带动效应，是老挝巨大的鼓舞，同时也成为许多发展中国家借鉴与学习的典范。
 
@@ -2820,7 +2750,7 @@ VSAP Lab一期工程的正式投运，有效填补了越南在先进半导体封
 
 会谈中，双方就两国法院系统合作方向达成一致，重点是完善并实施2027—2028年阶段合作计划，将已签署的合作谅解备忘录具体化。双方一致同意遴选契合各自职能任务、实际需求及能力的务实合作项目，加强牵头单位在组织实施与成效评估方面的协调配合。讨论内容聚焦司法改革、立法与完善法律、法院组织运行与提升审判质量、推动地方法院合作等领域。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/pjalj4nLaajVIhVrHAFHCO-H8RAvQT_WwysJYaKIWBJW5huOhsTiPClaF270UGuUCrKBxkRFynQcvMapUIDGdtc_FvAC1d_Z_5NTFKL1WC12TgXrQocZZsXieDZGbOZln_SowKYA1ViSRPRVn8p5OKs5nyoIH93GPt5MD6ou2-k/vnanet-potal-viet-nam-lao-tang-cuong-hop-tac-chat-che-trong-linh-vuc-toa-an-4027.jpg.avif?w=1200&ssl=1&quality=75" alt="越南最高人民法院与老挝最高人民法院代表合影。（图片来源：越通社）"></div><p align="center"><em>越南最高人民法院与老挝最高人民法院代表合影。（图片来源：越通社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2Fpjalj4nLaajVIhVrHAFHCO-H8RAvQT_WwysJYaKIWBJW5huOhsTiPClaF270UGuUCrKBxkRFynQcvMapUIDGdtc_FvAC1d_Z_5NTFKL1WC12TgXrQocZZsXieDZGbOZln_SowKYA1ViSRPRVn8p5OKs5nyoIH93GPt5MD6ou2-k%2Fvnanet-potal-viet-nam-lao-tang-cuong-hop-tac-chat-che-trong-linh-vuc-toa-an-4027.jpg.avif&q=75" alt="越南最高人民法院与老挝最高人民法院代表合影。（图片来源：越通社）"></div><p align="center"><em>越南最高人民法院与老挝最高人民法院代表合影。（图片来源：越通社）</em></p>
 
 会谈结束时，双方签署了《越南最高人民法院与老挝最高人民法院2027—2028年合作协议》。
 
@@ -2838,7 +2768,7 @@ VSAP Lab一期工程的正式投运，有效填补了越南在先进半导体封
 
 越南政府常务副总理范嘉足12月14日签发政府总理第78/CĐ-TTg号公电，要求各部委、部级机构，各省、市人民委员会加强2027年元旦和丁未年春节安全保障工作。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD1Lzvg8gSV4gt3FMqd33_oJV1xaGMdvQNAI8q_f3qe6Pw/1-1769.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD1Lzvg8gSV4gt3FMqd33_oJV1xaGMdvQNAI8q_f3qe6Pw%2F1-1769.jpg.webp&q=75"></div>
 
 公电指出，2026年，国家安全、社会秩序情况基本得到保障，为国家实现经济社会发展目标作出重要贡献。然而，敌对、反动势力继续加大活动，社会安全、网络安全仍潜藏复杂因素；特别严重刑事案件仍在发生，引起社会舆论不满。年底和春节之际，经济社会活动、贸易往来、出入境活跃，潜藏安全秩序、犯罪、社会弊端和火灾爆炸复杂风险等。
 
@@ -3139,3 +3069,37 @@ VSAP Lab一期工程的正式投运，有效填补了越南在先进半导体封
 会议还提出了一些具体建议，例如：研究制定多语种全国文化活动日历，为海外越南人携子女及国际友人回国体验越南文化创造条件；建立全球海外越南人文化产业创新网络；鼓励开展社区美食文化推广活动，包括举办越南河粉周以及面向2027年亚太经合组织（APEC）会议的越南美食周等。（完）
 
 標籤：海外越南人、越南文化、第80-NQ/TW号决议、'海外越南人、第80-NQ/TW号决议'
+
+
+---
+### 为2027年文化产业与旅游业发展注入强劲动力
+
+*2026-12-10 10:54｜Nhan Dan Online*
+
+越南文化、体育与旅游部设定目标：到2027年，文化产业增加值增长12%以上；旅游业接待国际游客2800万至2900万人次、国内游客1.55亿人次；旅游总收入突破1230万亿越盾。
+
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7jaUVfLoENaMQbwswL5tuUJHkO3i02eaoDnB-9VyY4dbg/1112vanhoa.jpg.webp?w=1200&ssl=1&quality=75"></div>
+
+12月7日，越共中央书记处书记、政府副总理范氏清茶在2026年文化产业与旅游业发展情况总结暨2027年任务部署会议上作总结讲话时强调，必须将2027年确定为贯彻落实越共中央政治局第80号决议、第26号决议以及国会各项决议、实现显著转变的关键之年。
+
+范氏清茶副总理指出，要将2027年亚太经合组织（APEC）领导人非正式会议视为重要契机，推动文化产业和旅游业实现突破性发展，同时将文化产业与旅游业打造成为各地新的经济增长引擎。由此，越南力争到2030年实现文化产业对国内生产总值（GDP）的贡献率达7%、旅游业接待国际游客4500万至5000万人次的目标。
+
+越共中央候补委员、文化、体育与旅游部副部长阮辉勇表示，越南旅游业力争实现接待国际游客2800万至2900万人次、服务国内游客1.55亿人次、旅游总收入约为1230万亿越盾的目标。在推动游客人数稳步增长的同时，旅游业还将着力提高游客消费水平、延长游客停留时间，并全面提升单位游客创造的经济附加值。
+
+到2030年，越南旅游业力争实现年均接待国际游客4500万至5000万人次、服务国内游客约1.6亿人次；旅游总收入达到800亿至900亿美元；对国内生产总值（GDP）的直接贡献率达10%至12%；创造230万个直接就业岗位和350万个间接就业岗位；全国拥有超过150万间住宿客房及20个国家级旅游区。
+
+为实现上述目标，阮辉勇副部长认为，2027年必须在体制机制上实现突破，充分释放各类资源潜力并不断完善发展环境。工作重点在于同步完善法律框架，确保立法工作与组织实施之间的有效衔接。此外，还需大力加强数据基础设施建设、推进科技应用并创新行业治理模式。
+
+阮辉勇副部长强调，要加快完善并投入运行支持文化产业产品创作与交易的各类软件及数字平台，有效打通创作主体、企业、投资者与国家管理部门之间的沟通协作渠道。
+
+2027年，该部门明确将产品开发重点从单纯扩大活动与景点数量，转向全面提升体验品质、商业转化能力、品牌价值及稳定创收能力。该部门将优先打造一系列深度融合的产品链条，包括：表演艺术与文化遗产联动、影视创作与旅游目的地结合、音乐产业与大型节庆活动融合，以及美食、设计、手工艺品与商业购物互动；同时重点培育夜间旅游经济、会奖旅游（MICE）及其他能够吸引高消费客群的特色业态。
+
+另一项核心任务是加快推动文化产业产品与服务交易平台以及文化产业知识产权交易平台的建设与发展；全面加强文化产业各领域的知识产权保护、管理与商业化开发；创新高素质人才培养与培训机制，紧密对接市场实际需求及企业“订单式”培养需求。
+
+该部门将全面实施《2026—2035年国家旅游宣传推广促进计划》，系统开展市场调研；建设并高效利用服务于市场研究、趋势预测及推广政策制定的基础数据库；不断扩大推广规模并创新宣传形式与内容，推动旅游推广与具体产品销售深度融合。
+
+该部门力争每年在越南举办1至2场大规模国际性文化产业盛会，进一步提升越南在国际舞台上的影响力与地位。
+
+凭借上述战略方向和系统性举措，2027年有望带来新的发展机遇，为越南文化产业与旅游业实现跨越式发展积蓄强劲动能，从而逐步确立其作为经济可持续发展重要引擎的地位，充分发掘和广泛传播国家文化底蕴与旅游资源的独特价值。（完）
+
+標籤：越南文化旅游目标、关键年、国际游客、文化产业增加值、范氏青茶副总理、2027年APEC契机、夜间经济与会奖旅游、'越南文化旅游目标、夜间经济与会奖旅游'

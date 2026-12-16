@@ -170,6 +170,30 @@ Menurut kenyataan itu, di bawah kepimpinan Hamid, PETROS berkembang menjadi anta
 
 
 ---
+### 匿名专页涉嫌恶意诽谤 叶耀星报警捍卫名誉
+
+*2026-12-16 08:43｜Siaw Yan*
+
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-25-at-1.10.42-PM-1.jpeg?w=1200&ssl=1&quality=75"></div>
+
+（古晋16日讯）哥打圣淘沙区候任议员叶耀星针对一个匿名脸书专页发布涉嫌恶意诽谤的帖文向警方报案，并要求警方援引刑事法典第500条文（刑事诽谤）展开调查。
+
+叶耀星今日发文告指出，有关帖文含有不实指控，意图损害其个人诚信、名誉，以及作为哥打圣淘沙区民选代议士的公信力。
+
+除了报警，他也已向大马通讯及多媒体委员会（MCMC）正式投诉，要求查明有关脸书专页的拥有人、管理员及幕后操作者的身份，以便对相关责任人采取法律行动。
+
+他强调，绝不容忍卑劣的政治手段、恶意抹黑，以及蓄意在社交媒体散播不实信息的行为。
+
+“言论自由并不意味着任何人有权不负责任地发布损害他人名誉且毫无根据的指控。躲在匿名账号背后的人，不应以为自己可以逃避法律责任。”
+
+他表示，将毫不犹豫地对任何发布或进一步传播有关诽谤性内容的人士采取法律行动。
+
+此外，叶耀星指出，第13届砂选举已经落幕，人民也已赋予代议士明确的服务委托，如今应放下政治攻击，专注于接下来的工作。
+
+他强调，其首要任务始终是推动哥打圣淘沙区的发展、改善民众福祉，以及促进砂持续进步。
+
+
+---
 ### JPJ bantu pelajar baiki motosikal dalam perjalanan menduduki ujian
 
 *2026-12-16 01:57｜TVS*
@@ -189,30 +213,6 @@ Menurut kenyataan itu, sebaik tiba di lokasi, anggota bertugas segera mengawal a
 Sementara itu, JPJ Sarawak menasihatkan penunggang motosikal supaya memastikan kenderaan masing-masing berada dalam keadaan baik dan selamat sebelum memulakan perjalanan.
 
 Pemeriksaan berkala terhadap komponen motosikal termasuk rantai, tayar, brek dan lampu penting bagi mengelakkan kerosakan, sekali gus mengurangkan risiko kemalangan jalan raya. – TVS
-
-
----
-### 匿名专页涉嫌恶意诽谤 叶耀星报警捍卫名誉
-
-*2026-12-16 08:43｜Siaw Yan*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F11%2FWhatsApp-Image-2026-11-25-at-1.10.42-PM-1.jpeg&q=75"></div>
-
-（古晋16日讯）哥打圣淘沙区候任议员叶耀星针对一个匿名脸书专页发布涉嫌恶意诽谤的帖文向警方报案，并要求警方援引刑事法典第500条文（刑事诽谤）展开调查。
-
-叶耀星今日发文告指出，有关帖文含有不实指控，意图损害其个人诚信、名誉，以及作为哥打圣淘沙区民选代议士的公信力。
-
-除了报警，他也已向大马通讯及多媒体委员会（MCMC）正式投诉，要求查明有关脸书专页的拥有人、管理员及幕后操作者的身份，以便对相关责任人采取法律行动。
-
-他强调，绝不容忍卑劣的政治手段、恶意抹黑，以及蓄意在社交媒体散播不实信息的行为。
-
-“言论自由并不意味着任何人有权不负责任地发布损害他人名誉且毫无根据的指控。躲在匿名账号背后的人，不应以为自己可以逃避法律责任。”
-
-他表示，将毫不犹豫地对任何发布或进一步传播有关诽谤性内容的人士采取法律行动。
-
-此外，叶耀星指出，第13届砂选举已经落幕，人民也已赋予代议士明确的服务委托，如今应放下政治攻击，专注于接下来的工作。
-
-他强调，其首要任务始终是推动哥打圣淘沙区的发展、改善民众福祉，以及促进砂持续进步。
 
 
 ---

@@ -1,8 +1,38 @@
+### Shamonda: A cattle virus has infected humans for the first time
+
+*2026-12-16 17:42*
+
+A virus that circulates in European cattle has infected humans for the first time, killing one person in France in October. Antibodies have since been found in five blood donors in Germany.
+
+標籤：Science
+
+
+---
+### France: Le Pen's RN rejects calls to skip Holocaust survivor memorial
+
+*2026-12-16 17:39*
+
+The far-right National Rally party says members will attend a memorial for Holocaust survivor Ginette Kolinka despite requests to stay away, as Marine Le Pen struggles to distance the RN from its unsavory past.
+
+標籤：News
+
+
+---
+### Could US President Trump push for military intervention in Cuba?
+
+*2026-12-16 17:22*
+
+The US has allegedly put pressure on Cuban leaders to go into exile or face military action. Is the president hoping for a repeat of what happened in Venezuela?
+
+標籤：World
+
+
+---
 ### UN peacekeepers from Nepal killed in Israeli strike in Syria
 
 *2026-12-16 16:30*
 
-Israel's military confirmed that an artillery shell hit a United Nations facility in southern Syria, expressing regret over the "unintended hit."
+Israel's military confirmed that an artillery shell hit a United Nations facility in southern Syria, expressing regret over the "unintended hit." Syria has called the strike a "blatant attack."
 
 標籤：News
 
@@ -118,7 +148,7 @@ The new AfD government in Saxony-Anhalt has got its first vote through the state
 
 
 ---
-### Europe, US and Australia increasingly buy cocaine from Latin America
+### Cocaine consumption on the rise in Europe, US, Australia
 
 *2026-12-16 07:08*
 
@@ -163,16 +193,6 @@ US President Donald Trump said Russia appeared more interested in a peace deal t
 *2026-12-15 22:06*
 
 Questions of identity, migration and democratic values have turned into major talking points as the rise of the Alternative for Germany party marks a sharp turn from the postwar consensus.
-
-標籤：World
-
-
----
-### Israel's new PM Eisenkot stirs hopes, reservations across the region
-
-*2026-12-15 19:52*
-
-What does Israel's newly elected government mean for the Middle East? Lebanon and Syria are weighing the prospects, while Morocco appointed its first ambassador. Saudi Arabia faces growing US pressure to normalize ties.
 
 標籤：World
 
@@ -773,26 +793,6 @@ Germany has long sought to remember Nazi-era crimes to avert future atrocities. 
 *2026-12-07 10:47*
 
 A German-Iranian man has been convicted of abusing children and young people online, causing one to kill themselves.
-
-標籤：News
-
-
----
-### Germany news: Merz ally warns against backing far right in state vote
-
-*2026-12-07 08:45*
-
-A top conservative says members of his CDU who vote for a far-right candidate in Saxony-Anhalt will be expelled. A court has handed down a verdict in the trial of a man accused of sadistic online crimes.
-
-標籤：News
-
-
----
-### German car industry lags in international comparison
-
-*2026-12-06 11:56*
-
-Key German carmakers turned in losses in the third quarter, while international rivals have posted revenue rises, an analysis shows. The industry is facing a multitude of challenges, particularly from China.
 
 標籤：News
 

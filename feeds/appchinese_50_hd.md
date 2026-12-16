@@ -22,6 +22,8 @@
 
 总理谴责巴斯尼恐怖袭击未遂后针对平民的无端枪击事件
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fthumbs_b_c_123376ab1a662169157a77e02c004d15.jpg&q=75"></div>
+
 习近平将出席12月13日至16日在美国迈阿密举行的二十国集团峰会
 
 <div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Ahsan-1-1024x682-1.jpg?w=1200&ssl=1&quality=75"></div>
@@ -59,6 +61,8 @@
 从中国走向世界：中国新能源汽车为何受到消费者青睐
 
 总理谴责巴斯尼恐怖袭击未遂后针对平民的无端枪击事件
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fthumbs_b_c_123376ab1a662169157a77e02c004d15.jpg&q=75"></div>
 
 习近平将出席12月13日至16日在美国迈阿密举行的二十国集团峰会
 
@@ -100,6 +104,8 @@ Shehbaz Sharif感谢土耳其总统Erdogan，并称其为“我非常亲爱的�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-59.jpg&q=75"></div>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fthumbs_b_c_123376ab1a662169157a77e02c004d15.jpg&q=75"></div>
+
 <div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Ahsan-1-1024x682-1.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAPP26-011026PM-Islamabad-e1791267739179-768x558-1.jpg&q=75"></div>
@@ -137,6 +143,8 @@ Shehbaz Sharif感谢土耳其总统Erdogan，并称其为“我非常亲爱的�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-59.jpg&q=75"></div>
 
 总理谴责巴斯尼恐怖袭击未遂后针对平民的无端枪击事件
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fthumbs_b_c_123376ab1a662169157a77e02c004d15.jpg&q=75"></div>
 
 习近平将出席12月13日至16日在美国迈阿密举行的二十国集团峰会
 
@@ -178,6 +186,8 @@ Shehbaz Sharif感谢土耳其总统Erdogan，并称其为“我非常亲爱的�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAsif-Ali-Zardari-e1783398991364-1024x682-1.jpg&q=75"></div>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fthumbs_b_c_123376ab1a662169157a77e02c004d15.jpg&q=75"></div>
+
 <div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Ahsan-1-1024x682-1.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAPP26-011026PM-Islamabad-e1791267739179-768x558-1.jpg&q=75"></div>
@@ -208,6 +218,8 @@ Shehbaz Sharif感谢土耳其总统Erdogan，并称其为“我非常亲爱的�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-59.jpg&q=75"></div>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fthumbs_b_c_123376ab1a662169157a77e02c004d15.jpg&q=75"></div>
+
 <div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Ahsan-1-1024x682-1.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAPP26-011026PM-Islamabad-e1791267739179-768x558-1.jpg&q=75"></div>
@@ -217,6 +229,8 @@ Shehbaz Sharif感谢土耳其总统Erdogan，并称其为“我非常亲爱的�
 ### 习近平将出席12月13日至16日在美国迈阿密举行的二十国集团峰会
 
 *2026-12-15*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fthumbs_b_c_123376ab1a662169157a77e02c004d15.jpg&q=75"></div>
 
 巴通社北京12月11日电 中国外交部周五宣布，应美国总统唐纳德·特朗普的邀请，中国国家主席习近平将出席12月13日至16日在美国迈阿密举行的第二十一届二十国集团（G20）峰会。
 
@@ -276,6 +290,8 @@ Shehbaz Sharif感谢土耳其总统Erdogan，并称其为“我非常亲爱的�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-59.jpg&q=75"></div>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fthumbs_b_c_123376ab1a662169157a77e02c004d15.jpg&q=75"></div>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAPP26-011026PM-Islamabad-e1791267739179-768x558-1.jpg&q=75"></div>
 
 
@@ -328,6 +344,8 @@ Shehbaz Sharif感谢土耳其总统Erdogan，并称其为“我非常亲爱的�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-59.jpg&q=75"></div>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fthumbs_b_c_123376ab1a662169157a77e02c004d15.jpg&q=75"></div>
+
 <div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Ahsan-1-1024x682-1.jpg?w=1200&ssl=1&quality=75"></div>
 
 
@@ -365,6 +383,8 @@ Shehbaz Sharif感谢土耳其总统Erdogan，并称其为“我非常亲爱的�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAsif-Ali-Zardari-e1783398991364-1024x682-1.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-59.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fthumbs_b_c_123376ab1a662169157a77e02c004d15.jpg&q=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Ahsan-1-1024x682-1.jpg?w=1200&ssl=1&quality=75"></div>
 
@@ -407,6 +427,8 @@ Shehbaz Sharif感谢土耳其总统Erdogan，并称其为“我非常亲爱的�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAsif-Ali-Zardari-e1783398991364-1024x682-1.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-59.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fthumbs_b_c_123376ab1a662169157a77e02c004d15.jpg&q=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Ahsan-1-1024x682-1.jpg?w=1200&ssl=1&quality=75"></div>
 
@@ -458,6 +480,8 @@ Shehbaz Sharif感谢土耳其总统Erdogan，并称其为“我非常亲爱的�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-59.jpg&q=75"></div>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fthumbs_b_c_123376ab1a662169157a77e02c004d15.jpg&q=75"></div>
+
 <div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Ahsan-1-1024x682-1.jpg?w=1200&ssl=1&quality=75"></div>
 
 
@@ -500,6 +524,8 @@ Shehbaz Sharif感谢土耳其总统Erdogan，并称其为“我非常亲爱的�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-59.jpg&q=75"></div>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fthumbs_b_c_123376ab1a662169157a77e02c004d15.jpg&q=75"></div>
+
 <div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Ahsan-1-1024x682-1.jpg?w=1200&ssl=1&quality=75"></div>
 
 
@@ -530,6 +556,8 @@ Shehbaz Sharif感谢土耳其总统Erdogan，并称其为“我非常亲爱的�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-59.jpg&q=75"></div>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fthumbs_b_c_123376ab1a662169157a77e02c004d15.jpg&q=75"></div>
+
 <div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Ahsan-1-1024x682-1.jpg?w=1200&ssl=1&quality=75"></div>
 
 
@@ -558,6 +586,8 @@ Shehbaz Sharif感谢土耳其总统Erdogan，并称其为“我非常亲爱的�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-59.jpg&q=75"></div>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fthumbs_b_c_123376ab1a662169157a77e02c004d15.jpg&q=75"></div>
+
 <div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Ahsan-1-1024x682-1.jpg?w=1200&ssl=1&quality=75"></div>
 
 
@@ -583,6 +613,8 @@ Shehbaz Sharif感谢土耳其总统Erdogan，并称其为“我非常亲爱的�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAsif-Ali-Zardari-e1783398991364-1024x682-1.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-59.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fthumbs_b_c_123376ab1a662169157a77e02c004d15.jpg&q=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Ahsan-1-1024x682-1.jpg?w=1200&ssl=1&quality=75"></div>
 
@@ -638,6 +670,8 @@ Shehbaz Sharif感谢土耳其总统Erdogan，并称其为“我非常亲爱的�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-59.jpg&q=75"></div>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fthumbs_b_c_123376ab1a662169157a77e02c004d15.jpg&q=75"></div>
+
 <div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Ahsan-1-1024x682-1.jpg?w=1200&ssl=1&quality=75"></div>
 
 
@@ -653,6 +687,8 @@ Shehbaz Sharif感谢土耳其总统Erdogan，并称其为“我非常亲爱的�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAsif-Ali-Zardari-e1783398991364-1024x682-1.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-59.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fthumbs_b_c_123376ab1a662169157a77e02c004d15.jpg&q=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Ahsan-1-1024x682-1.jpg?w=1200&ssl=1&quality=75"></div>
 
@@ -681,6 +717,8 @@ Shehbaz Sharif感谢土耳其总统Erdogan，并称其为“我非常亲爱的�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAsif-Ali-Zardari-e1783398991364-1024x682-1.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-59.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fthumbs_b_c_123376ab1a662169157a77e02c004d15.jpg&q=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Ahsan-1-1024x682-1.jpg?w=1200&ssl=1&quality=75"></div>
 
@@ -711,6 +749,8 @@ Shehbaz Sharif感谢土耳其总统Erdogan，并称其为“我非常亲爱的�
 从中国走向世界：中国新能源汽车为何受到消费者青睐
 
 总理谴责巴斯尼恐怖袭击未遂后针对平民的无端枪击事件
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fthumbs_b_c_123376ab1a662169157a77e02c004d15.jpg&q=75"></div>
 
 习近平将出席12月13日至16日在美国迈阿密举行的二十国集团峰会
 
@@ -748,6 +788,8 @@ Shehbaz Sharif向澳大利亚总理介绍了巴基斯坦安全部队迅速开展
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-59.jpg&q=75"></div>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fthumbs_b_c_123376ab1a662169157a77e02c004d15.jpg&q=75"></div>
+
 <div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Ahsan-1-1024x682-1.jpg?w=1200&ssl=1&quality=75"></div>
 
 
@@ -777,6 +819,8 @@ Shehbaz Sharif向澳大利亚总理介绍了巴基斯坦安全部队迅速开展
 从中国走向世界：中国新能源汽车为何受到消费者青睐
 
 总理谴责巴斯尼恐怖袭击未遂后针对平民的无端枪击事件
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fthumbs_b_c_123376ab1a662169157a77e02c004d15.jpg&q=75"></div>
 
 习近平将出席12月13日至16日在美国迈阿密举行的二十国集团峰会
 
@@ -810,6 +854,8 @@ Shehbaz Sharif向澳大利亚总理介绍了巴基斯坦安全部队迅速开展
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-59.jpg&q=75"></div>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fthumbs_b_c_123376ab1a662169157a77e02c004d15.jpg&q=75"></div>
+
 <div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Ahsan-1-1024x682-1.jpg?w=1200&ssl=1&quality=75"></div>
 
 
@@ -840,6 +886,8 @@ Shehbaz Sharif向澳大利亚总理介绍了巴基斯坦安全部队迅速开展
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-59.jpg&q=75"></div>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fthumbs_b_c_123376ab1a662169157a77e02c004d15.jpg&q=75"></div>
+
 <div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Ahsan-1-1024x682-1.jpg?w=1200&ssl=1&quality=75"></div>
 
 
@@ -865,6 +913,8 @@ Shehbaz Sharif向澳大利亚总理介绍了巴基斯坦安全部队迅速开展
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAsif-Ali-Zardari-e1783398991364-1024x682-1.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-59.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fthumbs_b_c_123376ab1a662169157a77e02c004d15.jpg&q=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Ahsan-1-1024x682-1.jpg?w=1200&ssl=1&quality=75"></div>
 
@@ -902,6 +952,8 @@ Shehbaz Sharif向澳大利亚总理介绍了巴基斯坦安全部队迅速开展
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-59.jpg&q=75"></div>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fthumbs_b_c_123376ab1a662169157a77e02c004d15.jpg&q=75"></div>
+
 <div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Ahsan-1-1024x682-1.jpg?w=1200&ssl=1&quality=75"></div>
 
 
@@ -933,6 +985,8 @@ Shehbaz Sharif向澳大利亚总理介绍了巴基斯坦安全部队迅速开展
 从中国走向世界：中国新能源汽车为何受到消费者青睐
 
 总理谴责巴斯尼恐怖袭击未遂后针对平民的无端枪击事件
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fthumbs_b_c_123376ab1a662169157a77e02c004d15.jpg&q=75"></div>
 
 习近平将出席12月13日至16日在美国迈阿密举行的二十国集团峰会
 
@@ -972,6 +1026,8 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 总理谴责巴斯尼恐怖袭击未遂后针对平民的无端枪击事件
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fthumbs_b_c_123376ab1a662169157a77e02c004d15.jpg&q=75"></div>
+
 习近平将出席12月13日至16日在美国迈阿密举行的二十国集团峰会
 
 <div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Ahsan-1-1024x682-1.jpg?w=1200&ssl=1&quality=75"></div>
@@ -1005,6 +1061,8 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 从中国走向世界：中国新能源汽车为何受到消费者青睐
 
 总理谴责巴斯尼恐怖袭击未遂后针对平民的无端枪击事件
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fthumbs_b_c_123376ab1a662169157a77e02c004d15.jpg&q=75"></div>
 
 习近平将出席12月13日至16日在美国迈阿密举行的二十国集团峰会
 
@@ -1050,6 +1108,8 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 总理谴责巴斯尼恐怖袭击未遂后针对平民的无端枪击事件
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fthumbs_b_c_123376ab1a662169157a77e02c004d15.jpg&q=75"></div>
+
 习近平将出席12月13日至16日在美国迈阿密举行的二十国集团峰会
 
 <div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Ahsan-1-1024x682-1.jpg?w=1200&ssl=1&quality=75"></div>
@@ -1082,6 +1142,8 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-59.jpg&q=75"></div>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fthumbs_b_c_123376ab1a662169157a77e02c004d15.jpg&q=75"></div>
+
 <div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Ahsan-1-1024x682-1.jpg?w=1200&ssl=1&quality=75"></div>
 
 
@@ -1109,6 +1171,8 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAsif-Ali-Zardari-e1783398991364-1024x682-1.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-59.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fthumbs_b_c_123376ab1a662169157a77e02c004d15.jpg&q=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Ahsan-1-1024x682-1.jpg?w=1200&ssl=1&quality=75"></div>
 
@@ -1144,6 +1208,8 @@ Shehbaz Sharif重申，巴基斯坦数十年来在打击恐怖主义过程中已
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-59.jpg&q=75"></div>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fthumbs_b_c_123376ab1a662169157a77e02c004d15.jpg&q=75"></div>
+
 <div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Ahsan-1-1024x682-1.jpg?w=1200&ssl=1&quality=75"></div>
 
 
@@ -1177,6 +1243,8 @@ Shehbaz Sharif重申，巴基斯坦数十年来在打击恐怖主义过程中已
 从中国走向世界：中国新能源汽车为何受到消费者青睐
 
 总理谴责巴斯尼恐怖袭击未遂后针对平民的无端枪击事件
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fthumbs_b_c_123376ab1a662169157a77e02c004d15.jpg&q=75"></div>
 
 习近平将出席12月13日至16日在美国迈阿密举行的二十国集团峰会
 
@@ -1218,6 +1286,8 @@ Shehbaz Sharif重申，巴基斯坦数十年来在打击恐怖主义过程中已
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-59.jpg&q=75"></div>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fthumbs_b_c_123376ab1a662169157a77e02c004d15.jpg&q=75"></div>
+
 <div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Ahsan-1-1024x682-1.jpg?w=1200&ssl=1&quality=75"></div>
 
 
@@ -1241,6 +1311,8 @@ Shehbaz Sharif重申，巴基斯坦数十年来在打击恐怖主义过程中已
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAsif-Ali-Zardari-e1783398991364-1024x682-1.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-59.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fthumbs_b_c_123376ab1a662169157a77e02c004d15.jpg&q=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Ahsan-1-1024x682-1.jpg?w=1200&ssl=1&quality=75"></div>
 
@@ -1273,6 +1345,8 @@ Shehbaz Sharif重申，巴基斯坦数十年来在打击恐怖主义过程中已
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAsif-Ali-Zardari-e1783398991364-1024x682-1.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-59.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fthumbs_b_c_123376ab1a662169157a77e02c004d15.jpg&q=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Ahsan-1-1024x682-1.jpg?w=1200&ssl=1&quality=75"></div>
 
@@ -1307,6 +1381,8 @@ Shehbaz Sharif重申，巴基斯坦数十年来在打击恐怖主义过程中已
 从中国走向世界：中国新能源汽车为何受到消费者青睐
 
 总理谴责巴斯尼恐怖袭击未遂后针对平民的无端枪击事件
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fthumbs_b_c_123376ab1a662169157a77e02c004d15.jpg&q=75"></div>
 
 习近平将出席12月13日至16日在美国迈阿密举行的二十国集团峰会
 
@@ -1346,6 +1422,8 @@ Shehbaz Sharif重申，巴基斯坦数十年来在打击恐怖主义过程中已
 
 总理谴责巴斯尼恐怖袭击未遂后针对平民的无端枪击事件
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fthumbs_b_c_123376ab1a662169157a77e02c004d15.jpg&q=75"></div>
+
 习近平将出席12月13日至16日在美国迈阿密举行的二十国集团峰会
 
 <div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Ahsan-1-1024x682-1.jpg?w=1200&ssl=1&quality=75"></div>
@@ -1383,6 +1461,8 @@ Shehbaz Sharif重申，巴基斯坦数十年来在打击恐怖主义过程中已
 从中国走向世界：中国新能源汽车为何受到消费者青睐
 
 总理谴责巴斯尼恐怖袭击未遂后针对平民的无端枪击事件
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fthumbs_b_c_123376ab1a662169157a77e02c004d15.jpg&q=75"></div>
 
 习近平将出席12月13日至16日在美国迈阿密举行的二十国集团峰会
 
@@ -1430,6 +1510,8 @@ Shehbaz Sharif重申，巴基斯坦数十年来在打击恐怖主义过程中已
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-59.jpg&q=75"></div>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fthumbs_b_c_123376ab1a662169157a77e02c004d15.jpg&q=75"></div>
+
 <div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Ahsan-1-1024x682-1.jpg?w=1200&ssl=1&quality=75"></div>
 
 
@@ -1474,6 +1556,8 @@ Shehbaz Sharif重申，巴基斯坦数十年来在打击恐怖主义过程中已
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-59.jpg&q=75"></div>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fthumbs_b_c_123376ab1a662169157a77e02c004d15.jpg&q=75"></div>
+
 <div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Ahsan-1-1024x682-1.jpg?w=1200&ssl=1&quality=75"></div>
 
 
@@ -1510,6 +1594,8 @@ Prime Minister Shehbaz 表示，时隔42年再次来到莫斯科，这座城市�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-59.jpg&q=75"></div>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fthumbs_b_c_123376ab1a662169157a77e02c004d15.jpg&q=75"></div>
+
 <div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Ahsan-1-1024x682-1.jpg?w=1200&ssl=1&quality=75"></div>
 
 
@@ -1540,6 +1626,8 @@ Prime Minister Shehbaz 表示，时隔42年再次来到莫斯科，这座城市�
 
 总理谴责巴斯尼恐怖袭击未遂后针对平民的无端枪击事件
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fthumbs_b_c_123376ab1a662169157a77e02c004d15.jpg&q=75"></div>
+
 习近平将出席12月13日至16日在美国迈阿密举行的二十国集团峰会
 
 <div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Ahsan-1-1024x682-1.jpg?w=1200&ssl=1&quality=75"></div>
@@ -1567,6 +1655,8 @@ Prime Minister Shehbaz 表示，时隔42年再次来到莫斯科，这座城市�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAsif-Ali-Zardari-e1783398991364-1024x682-1.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-59.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fthumbs_b_c_123376ab1a662169157a77e02c004d15.jpg&q=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Ahsan-1-1024x682-1.jpg?w=1200&ssl=1&quality=75"></div>
 
@@ -1598,6 +1688,8 @@ Prime Minister Shehbaz 表示，时隔42年再次来到莫斯科，这座城市�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-59.jpg&q=75"></div>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fthumbs_b_c_123376ab1a662169157a77e02c004d15.jpg&q=75"></div>
+
 <div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Ahsan-1-1024x682-1.jpg?w=1200&ssl=1&quality=75"></div>
 
 
@@ -1625,6 +1717,8 @@ Prime Minister Shehbaz 表示，时隔42年再次来到莫斯科，这座城市�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAsif-Ali-Zardari-e1783398991364-1024x682-1.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-59.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fthumbs_b_c_123376ab1a662169157a77e02c004d15.jpg&q=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Ahsan-1-1024x682-1.jpg?w=1200&ssl=1&quality=75"></div>
 
@@ -1662,6 +1756,8 @@ Prime Minister Shehbaz 表示，时隔42年再次来到莫斯科，这座城市�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-59.jpg&q=75"></div>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fthumbs_b_c_123376ab1a662169157a77e02c004d15.jpg&q=75"></div>
+
 <div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Ahsan-1-1024x682-1.jpg?w=1200&ssl=1&quality=75"></div>
 
 
@@ -1677,6 +1773,8 @@ Prime Minister Shehbaz 表示，时隔42年再次来到莫斯科，这座城市�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAsif-Ali-Zardari-e1783398991364-1024x682-1.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-59.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fthumbs_b_c_123376ab1a662169157a77e02c004d15.jpg&q=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Ahsan-1-1024x682-1.jpg?w=1200&ssl=1&quality=75"></div>
 
@@ -1711,6 +1809,8 @@ Prime Minister Shehbaz 表示，时隔42年再次来到莫斯科，这座城市�
 从中国走向世界：中国新能源汽车为何受到消费者青睐
 
 总理谴责巴斯尼恐怖袭击未遂后针对平民的无端枪击事件
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fthumbs_b_c_123376ab1a662169157a77e02c004d15.jpg&q=75"></div>
 
 习近平将出席12月13日至16日在美国迈阿密举行的二十国集团峰会
 

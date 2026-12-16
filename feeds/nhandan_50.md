@@ -574,89 +574,11 @@
 
 
 ---
-### 近距离探访披上玻璃外衣的富国机场“火凤凰”
-
-*2026-12-13 14:36｜更新：2026-12-14 22:06｜Nhan Dan Online*
-
-经过一年多的紧张施工，安江省富国国际机场T2航站楼四面玻璃幕墙已全部安装完毕，航站楼外围实现整体封闭。数千名工程师和工人正日夜奋战，力争在2027年亚太经合组织（APEC）会议召开前数月完成建设任务。
-
-越共中央总书记、国家主席苏林视察富国国际机场扩建项目T2航站楼施工现场一周后，工程建设仍在紧张有序地推进。数千名施工人员正分班作业，开展地面铺装、吊顶安装、电缆敷设及行李输送系统安装等工作。
-
-12月初的一天，从空中俯瞰，T2航站楼的整体外观已基本成形，“火凤凰”的一侧翅膀已展开。一年多前，这里还只有基坑和混凝土桩。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FB0XykLHbGRDSW7rD2aHIKEyUrQpmZt80TLq-zn9HJidkpO7TDRR6PxT9F2Vf6fH0%2F10122.jpg.avif&q=75" alt="10122.jpg"></div><p align="center"><em>10122.jpg</em></p>
-
-航站楼四面的外围护结构由约9500块单元式玻璃幕墙板（Unitized）拼装而成。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FB0XykLHbGRDSW7rD2aHIKEyUrQpmZt80TLq-zn9HJidsrt8-TLMTbAeDPYM-cMI-%2F10123.jpg.avif&q=75" alt="10123.jpg"></div><p align="center"><em>10123.jpg</em></p>
-
-这些玻璃幕墙板在岛上搭建的4个加工车间内制作完成，并经过精确的抗风性能计算，以确保能够抵御海风。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FB0XykLHbGRDSW7rD2aHIKEyUrQpmZt80TLq-zn9HJidusMX3bwEXvvBiB3Pa6ytL%2F10124.jpg.avif&q=75" alt="10124.jpg"></div><p align="center"><em>10124.jpg</em></p>
-
-屋顶及鹰翼造型结构使用近3.3万吨钢材，最大跨度达72米。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FB0XykLHbGRDSW7rD2aHIKEyUrQpmZt80TLq-zn9HJiex2FQK_DtZ-1ROPZ6611jV%2F10125.jpg.avif&q=75" alt="10125.jpg"></div><p align="center"><em>10125.jpg</em></p>
-
-随着外围护结构完成封闭，施工重点转向内部，施工工作涉及近38.8万平方米的总建筑面积。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FB0XykLHbGRDSW7rD2aHIKEyUrQpmZt80TLq-zn9HJidhd1LK2UN6OalP0WdfKXe3%2F10126.jpg.avif&q=75" alt="10126.jpg"></div><p align="center"><em>10126.jpg</em></p>
-
-施工采取分区流水作业方式：下方技术工程每完成一个区域，地面铺装施工队便随即进场施工。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FB0XykLHbGRDSW7rD2aHIKEyUrQpmZt80TLq-zn9HJidnwqcPFn_BjXMwCowAGzrc%2F10127.jpg.avif&q=75" alt="10127.jpg"></div><p align="center"><em>10127.jpg</em></p>
-
-上方的装饰吊顶板与预先布设的灯具、扬声器和消防喷头精准衔接。各施工班组的工人和工程师仔细测量吊顶的每一处安装位置，确保施工精度。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FB0XykLHbGRDSW7rD2aHIKEyUrQpmZt80TLq-zn9HJidgRW6XxgZLU7evsopCpqMK%2F10128.jpg.avif&q=75" alt="10128.jpg"></div><p align="center"><em>10128.jpg</em></p>
-
-航站楼四层装饰吊顶逐步完善的全景。每完成一块吊顶板的安装，航站楼内部的美感便进一步显现。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FB0XykLHbGRDSW7rD2aHIKEyUrQpmZt80TLq-zn9HJicDtA8fUJSR4x6jt0xjMAwL%2F10129.jpg.avif&q=75" alt="10129.jpg"></div><p align="center"><em>10129.jpg</em></p>
-
-航站楼一层和二层的多项工程已进入收尾阶段。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FB0XykLHbGRDSW7rD2aHIKEyUrQpmZt80TLq-zn9HJicEyLAMW3cBo9SnUqyv2dNI%2F101211.jpg.avif&q=75" alt="101211.jpg"></div><p align="center"><em>101211.jpg</em></p>
-
-越南工程师与国际咨询单位协作，在封闭吊顶前对各类技术管线逐一进行检查。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FB0XykLHbGRDSW7rD2aHIKEyUrQpmZt80TLq-zn9HJidH7C_W8p3ggiBG3EUJl6kO%2F101212.jpg.avif&q=75" alt="101212.jpg"></div><p align="center"><em>101212.jpg</em></p>
-
-T2航站楼行李提取区的相关设备已完成安装并经过试运行，目前已采取覆盖防护措施，以便开展上方各项工程的施工。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FB0XykLHbGRDSW7rD2aHIKEyUrQpmZt80TLq-zn9HJicnZCbbyCdqQ8JIFnhnhWjr%2F101213.jpg.avif&q=75" alt="101213.jpg"></div><p align="center"><em>101213.jpg</em></p>
-
-航站楼电梯系统正在进行安装和试运行，为正式投入运营做好准备。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FB0XykLHbGRDSW7rD2aHIKEyUrQpmZt80TLq-zn9HJic1b_mqhBWTVjG1emypQ_Ld%2F101214.jpg.avif&q=75" alt="101214.jpg"></div><p align="center"><em>101214.jpg</em></p>
-
-带有木纹饰面和曲线设计细节的装饰墙板正在安装，T2航站楼的室内空间逐步成形。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FB0XykLHbGRDSW7rD2aHIKEyUrQpmZt80TLq-zn9HJif768fR933X3WjA6ZyGfvMO%2F101215.jpg.avif&q=75" alt="101215.jpg"></div><p align="center"><em>101215.jpg</em></p>
-
-紧邻T2航站楼的贵宾航站楼将接待出席2027年APEC会议的高级别代表团，目前已完成约99.85%的工程量，预计于2027年1月底竣工。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FB0XykLHbGRDSW7rD2aHIKEyUrQpmZt80TLq-zn9HJift-7E2z5_q1lZTsQ2AIRWI%2F101216.jpg.avif&q=75" alt="101216.jpg"></div><p align="center"><em>101216.jpg</em></p>
-
-在航站楼收尾工程持续推进的同时，机场仍正常运营。全长3300米的2号跑道经过约8个月的施工，已于10月29日投入使用。自11月26日起，1D停机坪新增5个飞机停放机位，有助于提升机场运营能力，满足旅游旺季的航空运输需求。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FB0XykLHbGRDSW7rD2aHIKEyUrQpmZt80TLq-zn9HJieEXKA52a60Y7pG3SiPHy4U%2F101217.jpg.avif&q=75" alt="101217.jpg"></div><p align="center"><em>101217.jpg</em></p>
-
-11月29日下午，越共中央总书记、国家主席苏林视察T2客运航站楼。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FB0XykLHbGRDSW7rD2aHIKEyUrQpmZt80TLq-zn9HJidE-rXfux0AYr7ArZ83Nb39%2F101218.jpg.avif&q=75" alt="101218.jpg"></div><p align="center"><em>101218.jpg</em></p>
-
-最不易被察觉的施工环节已告一段落，但对施工精细度和精准度要求最高的工作仍有待完成。当最后一块玻璃被擦拭干净、首批航班抵达T2客运航站楼时，“火凤凰”将开启新的旅程，与富国岛一道敞开迎宾之门，迎接五洲宾朋。
-
-標籤：富国机场、安江省、2027年亚太经合组织、'富国机场、2027年亚太经合组织'
-
-
----
 ### 安江省加强安保和医疗保障工作 为2027年APEC会议提供服务
 
 *2026-12-16 09:17｜Nhan Dan Online*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAGMK5yLLFfJU7qyIY304-uG%2F1.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAGMK5yLLFfJU7qyIY304-uG/1.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 据安江省人民委员会办公室12月8日消息，安江省人民委员会主席胡文萌签发第6268/UBND-NC号公文，就协调做好2027年APEC会议期间富国特区的安保和医疗保障工作作出部署。
 
@@ -675,6 +597,32 @@ T2航站楼行李提取区的相关设备已完成安装并经过试运行，目
 此外，安江省新闻与广播电视机构还被要求配合省公安厅，增加有关打击和预防犯罪工作以及建设“无犯罪”富国特区目标的新闻报道和专题节目。（完）
 
 標籤：2027年APEC、安江省、安保、医疗、'2027年APEC、医疗'
+
+
+---
+### 越共中央总书记、国家主席苏林出席二十国集团领导人峰会【组图】
+
+*2026-12-15 14:06｜Nhan Dan Online*
+
+应美国总统唐纳德·特朗普邀请，12月14日，越共中央总书记、国家主席苏林率领越南高级代表团在美国迈阿密出席2026年二十国集团（G20）领导人峰会首日活动。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FwaAb__vKlsIOv_Fe2kEQ_ZZUZufIRwJ52H6nFQdRAlxkpO7TDRR6PxT9F2Vf6fH0%2F16122.jpg.avif&q=75" alt="16122.jpg"></div><p align="center"><em>16122.jpg</em></p>
+
+越共中央总书记、国家主席苏林出席2026年G20峰会首场会议。（图片来源：越通社）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FwaAb__vKlsIOv_Fe2kEQ_ZZUZufIRwJ52H6nFQdRAlxsrt8-TLMTbAeDPYM-cMI-%2F16123.jpg.avif&q=75" alt="16123.jpg"></div><p align="center"><em>16123.jpg</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FwaAb__vKlsIOv_Fe2kEQ_ZZUZufIRwJ52H6nFQdRAlxusMX3bwEXvvBiB3Pa6ytL%2F16124.jpg.avif&q=75" alt="16124.jpg"></div><p align="center"><em>16124.jpg</em></p>
+
+出席2026年G20峰会首场会议的各代表团团长。（图片来源：越通社）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FwaAb__vKlsIOv_Fe2kEQ_ZZUZufIRwJ52H6nFQdRAlyx2FQK_DtZ-1ROPZ6611jV%2F16125.jpg.avif&q=75" alt="16125.jpg"></div><p align="center"><em>16125.jpg</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FwaAb__vKlsIOv_Fe2kEQ_ZZUZufIRwJ52H6nFQdRAlxhd1LK2UN6OalP0WdfKXe3%2F16126.jpg.avif&q=75" alt="16126.jpg"></div><p align="center"><em>16126.jpg</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FwaAb__vKlsIOv_Fe2kEQ_ZZUZufIRwJ52H6nFQdRAlxnwqcPFn_BjXMwCowAGzrc%2F16127.jpg.avif&q=75" alt="16127.jpg"></div><p align="center"><em>16127.jpg</em></p>
+
+標籤：越共中央总书记、国家主席苏林、G20、美国总统、'越共中央总书记、美国总统'
 
 
 ---

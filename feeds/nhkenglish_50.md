@@ -218,6 +218,32 @@ He says the government should support municipalities in order to promote their c
 
 
 ---
+### Olympic figure skaters Miura, Kihara announce marriage
+
+*2026-12-16 20:37*
+
+Miura Riku and Kihara Ryuichi, Japan's first Olympic gold medalists in pairs figure skating, have announced their marriage.
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261216de92343_E0000280242_L.jpg?w=800&ssl=1&quality=75"></div>
+
+The couple, known as "Riku-Ryu," updated their social media accounts on Wednesday.
+
+They said they had officially registered their marriage and shared photos of rings on their left ring fingers.
+
+Miura, who is 24, and 34-year-old Kihara teamed up in 2019. They won two world championships thanks to their precision in executing difficult moves such as lifts and their highly synchronized skating.
+
+At the Milano Cortina 2026 Olympic Winter Games in February, Riku-Ryu placed fifth in the short program. But they delivered a stunning performance in the free skate, setting a world record and staging a dramatic comeback to win the gold medal.
+
+The two retired from competitive skating after the Olympics and announced their engagement in August.
+
+They are currently involved in activities such as producing ice shows to promote pairs figure skating.
+
+In their social media posts, they said they will continue to dedicate themselves to promoting pairs skating as professional skaters, while remaining grateful to everyone who cheers them on and supports them.
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
+
+---
 ### Takaichi, von der Leyen aim for 'Trusted Partnership'
 
 *2026-12-15 20:29*
@@ -244,7 +270,7 @@ The Japanese government is seeking equal treatment for vehicles assembled in Jap
 
 Russia's defense ministry has announced it will pause fighting with Ukraine over the upcoming Christmas and New Year holidays.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261215de92013_E0000276627_L.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261215de92013_E0000276627_L.jpg?w=800&ssl=1&quality=75"></div>
 
 It said on Monday that a ceasefire will be observed over three 48-hour windows, beginning on December 24 for Catholic Christmas, December 31 to mark the New Year, and January 6 for Orthodox Christmas.
 
@@ -257,32 +283,6 @@ It also warned of countermeasures to any truce violations by Ukraine such as att
 The temporary pauses to hostilities are the result of an agreement reached by US President Donald Trump and Russian President Vladimir Putin over the phone last week. Ukraine's President Volodymyr Zelenskyy also signaled his approval.
 
 Zelenskyy said in a video address on Monday that "it is very important that all of this works out." He also said, "We would like to avoid having to return to war after this ceasefire," but that "Russia must have the same desire."
-
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
-
-
----
-### Olympic figure skaters Miura, Kihara announce marriage
-
-*2026-12-16 20:37*
-
-Miura Riku and Kihara Ryuichi, Japan's first Olympic gold medalists in pairs figure skating, have announced their marriage.
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261216de92343_E0000280242_L.jpg?w=800&ssl=1&quality=75"></div>
-
-The couple, known as "Riku-Ryu," updated their social media accounts on Wednesday.
-
-They said they had officially registered their marriage and shared photos of rings on their left ring fingers.
-
-Miura, who is 24, and 34-year-old Kihara teamed up in 2019. They won two world championships thanks to their precision in executing difficult moves such as lifts and their highly synchronized skating.
-
-At the Milano Cortina 2026 Olympic Winter Games in February, Riku-Ryu placed fifth in the short program. But they delivered a stunning performance in the free skate, setting a world record and staging a dramatic comeback to win the gold medal.
-
-The two retired from competitive skating after the Olympics and announced their engagement in August.
-
-They are currently involved in activities such as producing ice shows to promote pairs figure skating.
-
-In their social media posts, they said they will continue to dedicate themselves to promoting pairs skating as professional skaters, while remaining grateful to everyone who cheers them on and supports them.
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
