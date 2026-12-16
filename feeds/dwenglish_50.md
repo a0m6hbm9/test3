@@ -1,8 +1,8 @@
-### Germany news: AfD proposals for Saxony-Anhalt prompt mass critique
+### Germany news: Parties criticize AfD's Saxony-Anhalt 'remigration' plan
 
 *2026-12-16 07:45*
 
-German political parties have come down hard on the AfD's plan to establish a "remigration" office. Elsewhere, a man suspected of planning an attack on a high speed train is due to be sentenced. DW has more.
+The coalition government is criticizing Alternative for Germany's plan to establish a "remigration" office. Elsewhere, a man suspected of planning an attack on a high-speed train is setto be sentenced. DW has more.
 
 標籤：News
 

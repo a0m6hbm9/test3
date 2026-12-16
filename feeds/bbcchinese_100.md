@@ -520,6 +520,8 @@ Anthropic及其競爭對手OpenAI也表示，反對全面實現遞迴自我改�
 
 這位烏克蘭總統曾表達前往邁阿密的意願，但並未獲邀出席峰會。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F89D8%2Fproduction%2F_124888253_976x549comp.jpg.webp&q=75" alt="composite of police images"></div><p align="center"><em>composite of police images</em></p>
+
 烏克蘭並非G20成員國，然而此次活動仍有十多個其他非成員國派代表出席。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F23b8%2Flive%2F6c0139c0-f839-11f1-9b27-a536e19b45b0.jpg.webp&q=75" alt="2026年12月14日，各國領導人及其配偶在佛羅里達州棕櫚灘海湖莊園舉行的二十國集團（G20）領導人晚宴上拍攝「全家福」合影。"></div><p align="center"><em>2026年12月14日，各國領導人及其配偶在佛羅里達州棕櫚灘海湖莊園舉行的二十國集團（G20）領導人晚宴上拍攝「全家福」合影。</em></p>
@@ -772,6 +774,8 @@ Anthropic及其競爭對手OpenAI也表示，反對全面實現遞迴自我改�
 
 據稱，兩名男孩其後追趕梁傑財至地鐵月台，控方指他們在月台上毆打梁傑財。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F50c6%2Flive%2F98019350-f4a4-11f1-9cf6-916ee17e48f6.jpg.webp&q=75" alt="2026年12月3日，身穿藍色西裝、繫着藍色領帶的Nvidia行政總裁黃仁勳，在美國國會山莊出席參議院銀行、住房及城市事務委員會聽證會作證前宣誓"></div><p align="center"><em>2026年12月3日，身穿藍色西裝、繫着藍色領帶的Nvidia行政總裁黃仁勳，在美國國會山莊出席參議院銀行、住房及城市事務委員會聽證會作證前宣誓</em></p>
+
 控方表示，17歲少年將梁傑財擊倒在地，並拳打其頭部；較年幼的男孩則涉嫌「用全身的力量」跳到他的頸部。
 
 控方曾在庭上表示，該名年紀較小的男孩還涉及另外兩宗案件，一宗涉嫌拳打一名女同學，另一宗則涉及襲擊一名無家者，被控企圖謀殺。
@@ -933,6 +937,8 @@ Anthropic及其競爭對手OpenAI也表示，反對全面實現遞迴自我改�
 事件引發公眾強烈反響，檢方已就裁決提出上訴。她希望這能「為我女兒討回公道」。
 
 然而，黃麗萍決定更進一步。她已對18名被告提出民事訴訟，包括涉案男生、他的父母，以及馬來西亞政府。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F50c6%2Flive%2F98019350-f4a4-11f1-9cf6-916ee17e48f6.jpg.webp&q=75" alt="2026年12月3日，身穿藍色西裝、繫着藍色領帶的Nvidia行政總裁黃仁勳，在美國國會山莊出席參議院銀行、住房及城市事務委員會聽證會作證前宣誓"></div><p align="center"><em>2026年12月3日，身穿藍色西裝、繫着藍色領帶的Nvidia行政總裁黃仁勳，在美國國會山莊出席參議院銀行、住房及城市事務委員會聽證會作證前宣誓</em></p>
 
 黃麗萍想要答案：誰應該為芯嫙的死負責？事情何以發展至如此地步？
 
@@ -3191,6 +3197,8 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 圖像加註文字， 作為實驗的一部分，我使用了一種非侵入式的醫療級腦部刺激裝置。
 
 我的一些朋友過度執着於睡眠和運動的數據評分，甚至為了維持良好數據而不去酒吧。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F50c6%2Flive%2F98019350-f4a4-11f1-9cf6-916ee17e48f6.jpg.webp&q=75" alt="2026年12月3日，身穿藍色西裝、繫着藍色領帶的Nvidia行政總裁黃仁勳，在美國國會山莊出席參議院銀行、住房及城市事務委員會聽證會作證前宣誓"></div><p align="center"><em>2026年12月3日，身穿藍色西裝、繫着藍色領帶的Nvidia行政總裁黃仁勳，在美國國會山莊出席參議院銀行、住房及城市事務委員會聽證會作證前宣誓</em></p>
 
 那麼，真的可以透過「生物駭客」技術讓自己「變年輕」嗎？我為自己訂下目標：在10星期內年輕10歲。
 

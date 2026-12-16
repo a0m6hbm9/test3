@@ -2082,7 +2082,7 @@ Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--4_7F3GUp--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JLQFOI_amy_williams_profile_tight_2026_png&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--jsExG5Kw--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JHUHES_policy_guide_hero_immigration_png?w=1200&ssl=1&quality=75" alt="Clearcut photos of a New Zealand Residence Application form, an Air New Zealand plane and an airport International arrivals sign sit on a pastel blue to pink background."></div><p align="center"><em>Clearcut photos of a New Zealand Residence Application form, an Air New Zealand plane and an airport International arrivals sign sit on a pastel blue to pink background.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--jsExG5Kw--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JHUHES_policy_guide_hero_immigration_png&q=75" alt="Clearcut photos of a New Zealand Residence Application form, an Air New Zealand plane and an airport International arrivals sign sit on a pastel blue to pink background."></div><p align="center"><em>Clearcut photos of a New Zealand Residence Application form, an Air New Zealand plane and an airport International arrivals sign sit on a pastel blue to pink background.</em></p>
 
 Caption: 新西兰移民局正在填补其黄金签证规则中的一个"小疏漏"。 Photo credit: RNZ
 

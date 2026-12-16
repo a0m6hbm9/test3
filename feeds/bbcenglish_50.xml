@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title><![CDATA[BBC News English（英國廣播公司英文）]]></title>
-  <updated>2026-12-16T07:44:32+00:00</updated>
+  <updated>2026-12-16T08:18:35+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -11,14 +11,14 @@
   <icon>https://external-content.duckduckgo.com/ip3/www.bbc.com.ico</icon>
   <subtitle>BBC News English（英國廣播公司英文） 自動轉載 ─ 授權：版權屬英國廣播公司（BBC）及公眾</subtitle>
   <entry>
-    <id>https://www.bbc.co.uk/news/videos/ck879z5r53jeo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Watch: Burnham on importance of BBC in 'an era of misinformation']]></title>
-    <updated>2026-12-16T06:05:32+00:00</updated>
-    <content type="html"><![CDATA[<p>The UK Prime Minister sat down with political editor Chris Mason to discuss the government's plans to introduce a "universal fee" for households to fund the BBC.
+    <id>https://www.bbc.co.uk/news/articles/c699ezl09n8xo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Some clarity over licence fee but questions remain for BBC and Burnham]]></title>
+    <updated>2026-12-16T08:18:35+00:00</updated>
+    <content type="html"><![CDATA[<p>The prime minister announced a new £150 funding plan for the BBC that is £30 less than the current licence fee.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/ck879z5r53jeo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[The UK Prime Minister sat down with political editor Chris Mason to discuss the government's plans to introduce a "universal fee" for households to fund the BBC.]]></summary>
-    <published>2026-12-16T06:05:32+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c699ezl09n8xo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[The prime minister announced a new £150 funding plan for the BBC that is £30 less than the current licence fee.]]></summary>
+    <published>2026-12-16T08:18:35+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqdjvv8zgrzdo?at_medium=RSS&amp;at_campaign=rss</id>
@@ -131,6 +131,16 @@
     <published>2026-12-16T01:44:27+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/videos/ck879z5r53jeo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Watch: Burnham on importance of BBC in 'an era of misinformation']]></title>
+    <updated>2026-12-16T06:05:32+00:00</updated>
+    <content type="html"><![CDATA[<p>The UK Prime Minister sat down with political editor Chris Mason to discuss the government's plans to introduce a "universal fee" for households to fund the BBC.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/videos/ck879z5r53jeo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[The UK Prime Minister sat down with political editor Chris Mason to discuss the government's plans to introduce a "universal fee" for households to fund the BBC.]]></summary>
+    <published>2026-12-16T06:05:32+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/c84gnvkrqzkqo?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[They built a $200m migrant bail empire - now they face disturbing allegations of abuse]]></title>
     <updated>2026-12-16T00:23:55+00:00</updated>
@@ -141,16 +151,6 @@
     <published>2026-12-16T00:23:55+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cqvg25dxv73eo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Ballet helps children in Nairobi's biggest slum leap towards their dreams]]></title>
-    <updated>2026-12-16T00:25:42+00:00</updated>
-    <content type="html"><![CDATA[<p>Crime, teenage pregnancy and a lack of safe spaces for children are among the challenges facing families in Kibera slum.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cqvg25dxv73eo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Crime, teenage pregnancy and a lack of safe spaces for children are among the challenges facing families in Kibera slum.]]></summary>
-    <published>2026-12-16T00:25:42+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/cmpdwg96043xo?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[The Papers: 'Feathers fly at G20' and 'Plan to save the BBC']]></title>
     <updated>2026-12-16T05:36:03+00:00</updated>
@@ -159,26 +159,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cmpdwg96043xo?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[G20 tensions and BBC funding plans are the top stories in Wednesday's papers.]]></summary>
     <published>2026-12-16T05:36:03+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cm3wg289d97yo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Should women have their own court?]]></title>
-    <updated>2026-12-16T06:24:35+00:00</updated>
-    <content type="html"><![CDATA[<p>Every Thursday afternoon in Bristol a court sits with a female judge, a female defendant and female counsel.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cm3wg289d97yo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Every Thursday afternoon in Bristol a court sits with a female judge, a female defendant and female counsel.]]></summary>
-    <published>2026-12-16T06:24:35+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA['Deepfake' among 100 new AI terms developed for BSL users]]></title>
-    <updated>2026-12-16T06:21:05+00:00</updated>
-    <content type="html"><![CDATA[<p>New dedicated signs have been developed for 100 artificial intelligence terms in British Sign Language (BSL).
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[New dedicated signs have been developed for 100 artificial intelligence terms in British Sign Language (BSL).]]></summary>
-    <published>2026-12-16T06:21:05+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm9w9zgzqlreo?at_medium=RSS&amp;at_campaign=rss</id>
@@ -201,6 +181,16 @@
     <published>2026-12-16T07:18:59+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA['Deepfake' among 100 new AI terms developed for BSL users]]></title>
+    <updated>2026-12-16T06:21:05+00:00</updated>
+    <content type="html"><![CDATA[<p>New dedicated signs have been developed for 100 artificial intelligence terms in British Sign Language (BSL).
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[New dedicated signs have been developed for 100 artificial intelligence terms in British Sign Language (BSL).]]></summary>
+    <published>2026-12-16T06:21:05+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[Watch: Crowds cross border in major Ukraine-Russia prisoner swap]]></title>
     <updated>2026-12-15T17:42:03+00:00</updated>
@@ -219,6 +209,16 @@
     <link href="https://www.bbc.co.uk/news/articles/c3ewve4eqdrdo?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[Lemme, co-founded by the reality star four years ago, produces wellness and dietary supplements for women.]]></summary>
     <published>2026-12-16T03:00:46+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c804w0xqr0dqo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Australian retail giant Woolworths says hacked websites will be down until next year]]></title>
+    <updated>2026-12-16T07:42:40+00:00</updated>
+    <content type="html"><![CDATA[<p>Dozens of Australian organisations have been hit by cyber-security incidents in recent weeks.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c804w0xqr0dqo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[Dozens of Australian organisations have been hit by cyber-security incidents in recent weeks.]]></summary>
+    <published>2026-12-16T07:42:40+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/ckregyn8eg7wo?at_medium=RSS&amp;at_campaign=rss</id>

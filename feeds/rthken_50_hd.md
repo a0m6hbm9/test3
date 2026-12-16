@@ -1,3 +1,43 @@
+### Claims of leaked data for sale are false: HK Electric
+
+*2026-12-16 16:15*
+
+added by RTHK
+
+Claims of leaked data for sale are false: HK Electric
+
+2026-12-16 HKT 16:15
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881754_1_20261216161534.jpg&q=75" alt="The company says it takes the protection of customer data and its systems very seriously and is continuously upgrading its defences against cyber attacks. File photo: RTHK"></div>
+
+The company says it takes the protection of customer data and its systems very seriously and is continuously upgrading its defences against cyber attacks. File photo: RTHK
+
+HK Electric on Wednesday said suspected customer data being offered for sale are not authentic, after reports that someone was trying to hawk the firm's customer data through illegal means. Responding to media enquiries, the company said it had carried out a comprehensive review of its systems and the integrity of the related data, and confirmed that everything remained normal. It also reviewed the "customer data" listed and verified that the information is not genuine. A spokesman said that in the face of increasingly severe cybersecurity threats, the company has adopted multi-layered protection measures, including round-the-clock monitoring and enhanced risk assessment, to keep raising its cybersecurity defences. The company also attached great importance to the cybersecurity of its power system, and was continuously strengthening the resilience of critical infrastructure against cyber attacks, so as to ensure the power system operated safely and stably and to maintain a reliable electricity supply. It added that it highly valued the security of customer data and was committed to protecting the personal data of more than 600,000 customers against unauthorised access or leakage.
+
+Edited by Tony Sabine
+
+
+---
+### Woolworths online down till 2027 due to hack
+
+*2026-12-16 16:07*
+
+added by RTHK
+
+Woolworths online down till 2027 due to hack
+
+2026-12-16 HKT 16:07
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881762_1_20261216160714.jpg&q=75" alt="Woolworths says its online service will remain suspended until the new year due to a cyberattack on its systems. Photo: Reuters"></div>
+
+Woolworths says its online service will remain suspended until the new year due to a cyberattack on its systems. Photo: Reuters
+
+A massive cyberattack that exposed personal details of millions of Woolworths customers will force the Australian shopping giant to suspend online services until the new year, the company said Wednesday. One of Australia's largest supermarket chains, Woolworths shut down its online service this month — just weeks before Christmas — after hackers accessed a database containing 14 million customer records, potentially one of the largest breaches in the nation's history. "We are sorry for the deep frustration this has caused you at a special time of year," Woolworths Group chief executive Amanda Bardwell said in a statement. "These services will return in stages once we know they are safe," Bardwell added. The chain said customers' names, addresses and dates of birth had been accessed, among other data, although credit card information was not affected. The decision to shut down a number of systems, including those tasked with managing distribution, to protect customers is now leading to supply delays. Shelves typically packed with fresh produce were bare at some Woolworths branches in Sydney, with a sign blaming "criminal cyberattacks". The firm said it was "rerouting supplies across states and regions" to keep shelves stocked. "Meeting demand at this time of year is always a challenge and these events have added extra complexity." Cherries, mangoes and strawberries normally destined for Australian Christmas tables have been left unpicked or piling up in warehouses as the impact of the cyberattack cascades down to farmers. Other major firms in the country have also reported massive data breaches in recent days, including hardware giant Bunnings, Australia Post and the National Australia Bank. The Australian government has warned that artificial intelligence is increasing cybersecurity threats. Speaking to journalists in Miami on the sidelines of the G20 summit, Australian Prime Minister Anthony Albanese said that cyberattacks aided by artificial intelligence were a global issue and that guardrails are needed in the wake of multiple hacking attacks. "The cyber attacks that have occurred in Australia ... have been replicated around the world," Albanese said. "We're not being singled out here," he said, pointing to the need for "regulation, guardrails" in governing the use of AI. Woolworths controls 38 percent of grocery sales nationally and along with fellow supermarket giant Coles is one of Australia's largest employers. In a filing with the Australian stock exchange on Monday, Woolworths said sales had been hit by approximately Aus$180 million (US$116 million), with Aus$140 million of that impacting its supermarket division, since the hack. It previously posted sales of Aus$71.5 billion for the financial year to June. (AFP)
+
+Edited by Tony Sabine
+
+
+---
 ### Lawmakers propose superyacht marina at West Kowloon
 
 *2026-12-16 15:17*
@@ -376,7 +416,7 @@ Tsz Wan Shan gas leak prompts evacuation
 
 Police say preliminary findings show there was no actual explosion, only a gas leak. File photo: RTHK
 
-About 50 people were evacuated from a resdiential building on Tuesday afternoon after a gas leak occurred at a public housing unit in Tsz Wan Shan. Police said emergency services responded to the incident at a flat in Ching Yuen House, Tsz Ching Estate, at around 4.30pm, after a maintenance worker reportedly mistook a water pipe for a gas pipe in the kitchen and cut it. Preliminary findings from firefighters indicate there was no explosion, only a gas leak that stopped once the valve was shut off. Police said no one was injured and added that they are investigating the cause of the incident.
+About 50 people were evacuated from a residential building on Tuesday afternoon after a gas leak occurred at a public housing unit in Tsz Wan Shan. Police said emergency services responded to the incident at a flat in Ching Yuen House, Tsz Ching Estate, at around 4.30pm, after a maintenance worker reportedly mistook a water pipe for a gas pipe in the kitchen and cut it. Preliminary findings from firefighters indicate there was no explosion, only a gas leak that stopped once the valve was shut off. Police said no one was injured and added that they are investigating the cause of the incident.
 
 
 ---
@@ -951,47 +991,5 @@ Western leaders slam Putin over Ukraine at G20
 Putin told the G20 summit via video link that Russia did not invade Ukraine, but was seeking to respect the rights of people to exercise their right of self-determination. Photo: AFP
 
 Western leaders pressed Russian President Vladimir Putin to end his war in Ukraine at Donald Trump's sprawling Florida golf club on Monday, highlighting divisions with the US president over the nearly five-year-old conflict after he invited Putin to the Group of 20 summit but excluded Ukraine's leader. British Prime Minister Andy Burnham led the criticism at the start of the two-day gathering, placing responsibility for ending the war squarely on Putin, in contrast to Trump's frequent suggestions that Ukrainian President Volodymyr Zelensky must do more to secure peace. "There is one person who could end the killing now and bring about a permanent ceasefire, and that is President Putin," said Burnham, whose country will take over the G20's rotating presidency from the US in 2027. Others including German Chancellor Friedrich Merz, French President Emmanuel Macron, Italian Prime Minister Giorgia Meloni and Canadian Prime Minister Mark Carney echoed Burnham's call at the summit, where trade and artificial intelligence were also on the agenda. "How many soldiers from Russia do you intend to sacrifice for this senseless war?" Merz asked directly of Russian Foreign Minister Sergei Lavrov, who was attending the summit in Putin's place. Putin, who did not attend in person, delivered remarks via video link, denying that the war was an illegal invasion. The Russian leader told the summit that "it is not about an invasion of Ukraine by Russian troops, but the need to respect the legitimate rights of people to exercise their rights of self-determination." Speaking with reporters after signing a trade deal with Vietnam, Trump said he hoped a Christmas armistice could lead to a permanent ceasefire, while again saying Ukraine had as much responsibility to end the war as Russia. "Well, it takes two to tango.... You have to get President Zelensky also. He has to work on it also," Trump said. Trump has said Zelensky was not invited because his country is not a member of the G20, unlike Russia. But the US invited leaders from more than a dozen countries that are not current G20 members, while excluding South Africa, the largest economy in Africa and a founding member of the grouping. Breaking with tradition, Trump also declined to invite the leaders of the International Monetary Fund and World Bank as he sought to narrow the summit's focus to pro-growth policies and deregulation. During Monday's opening meeting, several leaders also warned of the dangers of artificial intelligence – with most avoiding Trump's preferred term "super intelligence" – and called for stronger guardrails, in contrast to Trump's more laissez-faire approach. Politically weakened after his Republicans lost their congressional majorities in last month's midterm elections, Trump is seeking a diplomatic boost through trade agreements and talks with President Xi Jinping, despite continuing tensions over US tariff policies. Trump is also due to meet Indian Prime Minister Narendra Modi and Turkish President Recep Tayyip Erdogan. Trump signed separate trade deals with Vietnam and India. Trump said the Vietnam deal would eliminate tariffs on almost all US exports to that country, remove other trade barriers and strengthen intellectual property protections. Vietnamese firms also agreed to buy more than US$2.6 billion in US agricultural goods, he said. The trade deal with India aims to more than double the annual bilateral trade between the two countries, seeking to reach US$500 billion by 2030. Trump said on Monday that the US and Türkiye were discussing the sale of more than 100 F-35 fighter jets after Ankara agreed to get rid of its Russian-made S-400 missile defense system, whose purchase in 2019 triggered US sanctions and Türkiye’s removal from the F-35 programme. (Reuters/AFP)
-
-Edited by Cecil Wong
-
-
----
-### Xi calls for unfettered trade at G20 summit
-
-*2026-12-15 06:48*
-
-added by RTHK
-
-Xi calls for unfettered trade at G20 summit
-
-2026-12-15 HKT 06:48
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881528_2_20261215064848.jpg&q=75" alt="President Xi Jinping told world leaders at the G20 gathering in Miami that unfettered trade, not protectionism, is the key to a healthy global economy. Photo: Xinhua"></div>
-
-President Xi Jinping told world leaders at the G20 gathering in Miami that unfettered trade, not protectionism, is the key to a healthy global economy. Photo: Xinhua
-
-Jamie Clarke reports
-
-President Xi Jinping said on Monday the way to address trade imbalances was through greater cooperation, not new restrictions, sharply contrasting with US President Donald Trump's defence of tariffs as a driver of investment and growth at the G20 summit. Xi's remarks at an opening session of the G20 leaders summit immediately followed Trump's opening remarks extolling his tariff campaign as driving new investment and growth in the United States. "Protectionism cannot protect or nurture new industries or new jobs, nor can it make any of us more competitive. Unfettered trade is critical to the metabolism of a healthy global economy," Xi said. "The right way to address trade imbalance is not to impose restrictions on trade flows, but to expand cooperation and promote the upward balance of trade," Xi added. He also called for countries to work together "to keep industrial supply chains stable and unimpeded." Xi said that China's growth was being driven by innovation and would provide the world with more investment, market and cooperation opportunities. Noting that China is committed to realising the great rejuvenation of the Chinese nation, and that other G20 members also have their own development blueprints, Xi said these can be aligned and are compatible with each other, enabling all to succeed together through mutually beneficial cooperation. Xi added that China will "always be a long-term, reliable cooperation partner for all countries" and that it would keep making positive contributions to the development and prosperity of the world. Trump preceded Xi's remarks by saying that his economic agenda was driving strong growth into the US through tax cuts, deregulation and tariffs. He cited trillions of US dollars of new manufacturing investments, including a major new chip plant being built in Arizona. "The tariffs are rewarding businesses because when you build in the United States, there's no tariff," Trump told leaders. "So as soon as your plant opens and you start selling that product, there is no tariff. But if you don't build in the United States, as other countries have practiced over the years, as you know, then there's a penalty." Trump and Xi are due to discuss a potential extension of a year-old US-China trade truce on Tuesday during a bilateral meeting as the two-day G20 summit wraps up. The truce, due to expire on January 10, has capped Trump's second-term tariffs on Chinese imports at 20 percent and provided a measure of stability in the trade relationship, restoring some flows of Chinese rare earths that were suspended last year amid tit-for-tat escalation. Trump mentioned a potential new deal with Xi for US crude oil to be sold to China for refining there, but he did not specify where the resulting products would be sold. He said that the US and China would be cooperating on refineries, calling it a "tremendous deal for both countries." US sanctions have limited the availability of crude oil from Iran and Russia to Chinese refiners, which have traditionally been among those countries' biggest oil customers. (Agencies)
-
-Edited by Cecil Wong
-
-
----
-### Wall Street falls as AI worries persist
-
-*2026-12-15 06:31*
-
-added by RTHK
-
-Wall Street falls as AI worries persist
-
-2026-12-15 HKT 06:31
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881533_1_20261215055502.jpg&q=75" alt="The main indexes on Wall Street started the day well but ended down by more than one percent. File photo: Reuters"></div>
-
-The main indexes on Wall Street started the day well but ended down by more than one percent. File photo: Reuters
-
-All three major US stock indexes fell more than 1 percent on Monday, led by declines in technology and other AI-linked shares still under pressure after last week's selloff. Nvidia and other chipmakers were among the hardest hit. An index of chipmakers dropped 3.1 percent, while technology fell 2 percent, leading declines among S&P 500 sectors. Shares of Nvidia fell 3.1 percent and were the S&P 500's biggest drag, as doubts over the company's export controls persisted. Last week, Nvidia flagged AI financing risks for the first time in a delayed filing. Also, Nvidia-backed Nscale said it was pausing the construction of its West Virginia data center due to a funding crunch, feeding worries about AI spending. Stocks turned lower after rising early in the session. "This is a really nervous market, unable to create any momentum because of just the sheer importance of the AI trade and AI buildout," said Jake Dollarhide, chief executive officer of Longbow Asset Management in Tulsa, Oklahoma. With issues surrounding Nvidia and its CEO, Wall Street's "lead actor has been in effect suspended from this market," Dollarhide said, adding: "I don't know if we're going to get a Santa rally this year." The Dow Jones Industrial Average fell 494.33 points, or 1 percent, to 48,499.55, the S&P 500 lost 81.59 points, or 1.2 percent, to 6,984.58 and the Nasdaq Composite lost 279.21 points, or 1.2 percent, to 23,308.75. Known as the Santa Claus rally, the combined last five trading days of December and first two days of January have delivered an average gain of 1.3 percent since 1950, according to Stock Trader's Almanac. But the Santa Claus rally in recent years has not been generous, with the seven-day period since 2010 delivering an average gain of just 0.3 percent. "I wouldn't view this selloff as the end of the bull market, but rather a repositioning by investors for the next leg of the bull market and elimination of some concentration risk, taking some profits," said Oliver Pursche, senior vice president for Wealthspire Advisors in Westport, Connecticut. Bucking the day's trend, Anthropic shares rose 1.3 percent after it received largely bullish ratings from Morgan Stanley and Jefferies as its post-IPO quiet period ended. Among other decliners were shares of Bristol Myers Squibb, which dropped 8.4 percent after its experimental blood thinner failed a late-stage trial. After the closing bell, shares of Oracle rose 2.6 percent after it reported quarterly results and gave an upbeat revenue outlook. Investors may also be keen to see quarterly results from Micron, also due this week. (Reuters)
 
 Edited by Cecil Wong

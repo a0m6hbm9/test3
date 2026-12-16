@@ -1,10 +1,24 @@
+### 2026年下龙国际帆船赛将在巡洲国际邮轮港举行
+
+*2026-12-16 14:55｜新闻 - 广宁报纸*
+
+（本报讯）12月16日至19日，2026年下龙国际帆船赛将在巡洲国际邮轮港举行。
+
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/gA0Dr7RjiMxnYJNfCLwPE8jmMHU1JPThmLDvmUp70oHTB83NHsuO-z1NR2XfvwKB248kqmORQB5-OodisjuDrg/anh.jpg.webp?w=800&ssl=1&quality=75"></div>
+
+下龙入选2026年越南搜索热度增长最快的旅游目的地榜单
+
+標籤：球帆船赛
+
+
+---
 ### “广宁—广西：欢聚一堂，共放光彩”文艺演出将于12月18日举行
 
 *2026-12-15 15:55｜更新：2026-12-15 15:58｜新闻 - 广宁报纸*
 
 (本报讯）12月18日晚，“广宁—广西：欢聚一堂，共放光彩”文艺演出将在广宁市规划会展宫举行。这是越南广宁与中国广西壮族自治区共同举办的一场文化艺术交流活动，旨在增进两地人民之间的相互了解和友谊，深化双方交流合作。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/3onda0qXLujhq17Hgbfd7-TVtdqE8WjBaM81A4LEiskj3A3lQJPb-oDr_9JE5kUhLKJ1UwZ51YRLbo8t0Pu2gw/img-4313-11zon.jpg.avif?w=800&ssl=1&quality=75" alt="越南广宁报暨广播电视同中国广西日报传媒集团开展交流座谈"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F3onda0qXLujhq17Hgbfd7-TVtdqE8WjBaM81A4LEiskj3A3lQJPb-oDr_9JE5kUhLKJ1UwZ51YRLbo8t0Pu2gw%2Fimg-4313-11zon.jpg.avif&q=75" alt="越南广宁报暨广播电视同中国广西日报传媒集团开展交流座谈"></div>
 
 越南广宁报暨广播电视同中国广西日报传媒集团开展交流座谈
 
@@ -18,7 +32,7 @@
 
 （本报讯）越南广宁市云屯特区将海洋经济作为战略支柱产业，把以海水养殖为重点的渔业列为主导产业。2026年，云屯将继续有效落实规划管理工作，并结合海域分配以发展水产养殖；同时减少近岸捕捞，合理发展近岸和远洋捕捞，并加强对鱼港渔获物产量的监管，力争全年水产品总产量达到17万吨。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/3onda0qXLujhq17Hgbfd7-TVtdqE8WjBaM81A4LEisk79oilwwrmU8jNjShSbhkBLkR2_RGgbMjZ04_ohufv64697d-cGpiHg8kzaJamXM5c6FYXCcg39buFbBoZXpJVuBF4krm_Gq-HMreXVygRC0xVdYB1vTyrqSOj_QZa9pw/1793597189357-708821638287091494-708821638287091494-cdb76aeca9cc7803221896e8afbda898.jpg.avif?w=800&ssl=1&quality=75" alt="六星级豪华游轮Athena Premium盛大开业：引领越南康养游轮( Wellness Cruise)旅游新风尚"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F3onda0qXLujhq17Hgbfd7-TVtdqE8WjBaM81A4LEisk79oilwwrmU8jNjShSbhkBLkR2_RGgbMjZ04_ohufv64697d-cGpiHg8kzaJamXM5c6FYXCcg39buFbBoZXpJVuBF4krm_Gq-HMreXVygRC0xVdYB1vTyrqSOj_QZa9pw%2F1793597189357-708821638287091494-708821638287091494-cdb76aeca9cc7803221896e8afbda898.jpg.avif&q=75" alt="六星级豪华游轮Athena Premium盛大开业：引领越南康养游轮( Wellness Cruise)旅游新风尚"></div>
 
 六星级豪华游轮Athena Premium盛大开业：引领越南康养游轮( Wellness Cruise)旅游新风尚
 
@@ -54,17 +68,31 @@
 
 
 ---
-### 万安橙熟时
+### 广宁市工作代表团赴德国法兰克福交流城市交通发展经验
 
-*2026-12-14 08:57｜新闻 - 广宁报纸*
+*2026-12-16 15:04｜新闻 - 广宁报纸*
 
-(本报讯）年底这几天，越南广宁市云屯特区万安的橙园满园金黄，吸引着游客前来。漫步在果实累累的橙树间，亲手摘下鲜橙，品尝当地风味，在山野间放松身心，都是这个时节值得体验的乐趣。
+(本报讯） 在访问德国期间，12月15日，由越共中央委员、广宁市委书记、市人民议会代表团团长管明强率领的广宁市工作代表团与法兰克福市交通运输与物流厅举行工作会谈，就都市交通网络规划、投资、管理和发展等方面交流经验。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/feE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRl24KpKJE0PMbIbw5qEEvq0HpOhTts-GPDU6SBffUxfbp7VkwHFTN54B3hbqz1fLgCNjHcwo4RKSAvlC5x8i3H/2383531-wtm-4f440de106955520279d3b9f75891a9a.jpg.avif?w=800&ssl=1&quality=75" alt="《每日电讯报》将下龙湾推荐为2026年东南亚冬季度假的理想目的地之一"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FfeE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRdBgyAbpuJbJw5Py2U6mICw0AxzZmW-pJNROvuH2ELBcuwOm9t-KHuNiUBWJQ5Vc0fmPpn1BUPtc5Cr7wdCJd-1lXuPksNC8GcPSPHGYUJv5QDDqoPXq15U7kI9UYIITF5xOK7iYVXj9yAhPDdD8gP%2F1794026664438-2272128794689624760-1280196919061846260-d2debdcc4957da8f7da13b6113788834.jpg.avif&q=75" alt="越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议"></div>
 
-《每日电讯报》将下龙湾推荐为2026年东南亚冬季度假的理想目的地之一
+越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议
 
-標籤：橙子
+標籤：德国
+
+
+---
+### 越南广宁拟承办世界最美海湾协会成立30周年庆祝活动
+
+*2026-12-16 14:56｜更新：2026-12-16 15:00｜新闻 - 广宁报纸*
+
+（本报讯）12月15日上午，下龙湾—安子山世界自然遗产管理委员会与世界最美海湾协会代表团举行工作会谈。代表团由协会主席布鲁诺·博达尔（Bruno Bodard）率领，双方就拟于2027年4月28日至5月2日在广宁下龙湾举行的协会成立30周年庆祝活动筹备工作交换了意见。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F3onda0qXLujhq17Hgbfd7_8uKLv5Y8k6kFVkxJ_3tMZ1-wNpoTK1WKUXlM7RGFBy2lkMWlDPziE9aIwhDptWNWZWbGZZ2Gkk0OAp5gWcvjTuAMgiv758znyXCGwH7iM8C5SWQ5wLwrugJX3VXbYUDjukr8kH-sO50xnzoac35w4VsuRSWola2fCCU6bkJfAU%2F1796517904688-2088294943275380667-4393741527670148537-d3d427589c18dd6251ba7fbb569e0f8a-11zon.jpg.avif&q=75" alt="“山巅铜寺迎日出”活动吸引逾1.4万人参与，创下越南纪录"></div>
+
+“山巅铜寺迎日出”活动吸引逾1.4万人参与，创下越南纪录
+
+標籤：世界最美海湾协会
 
 
 ---
@@ -82,31 +110,17 @@
 
 
 ---
-### 越南广宁拟承办世界最美海湾协会成立30周年庆祝活动
+### 万安橙熟时
 
-*2026-12-16 14:56｜更新：2026-12-16 14:57｜新闻 - 广宁报纸*
+*2026-12-14 08:57｜新闻 - 广宁报纸*
 
-（本报讯）12月15日上午，下龙湾—安子山世界自然遗产管理委员会与世界最美海湾协会代表团举行工作会谈。代表团由协会主席布鲁诺·博达尔（Bruno Bodard）率领，双方就拟于2027年4月28日至5月2日在广宁下龙湾举行的协会成立30周年庆祝活动筹备工作交换了意见。
+(本报讯）年底这几天，越南广宁市云屯特区万安的橙园满园金黄，吸引着游客前来。漫步在果实累累的橙树间，亲手摘下鲜橙，品尝当地风味，在山野间放松身心，都是这个时节值得体验的乐趣。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F3onda0qXLujhq17Hgbfd7_8uKLv5Y8k6kFVkxJ_3tMZ1-wNpoTK1WKUXlM7RGFBy2lkMWlDPziE9aIwhDptWNWZWbGZZ2Gkk0OAp5gWcvjTuAMgiv758znyXCGwH7iM8C5SWQ5wLwrugJX3VXbYUDjukr8kH-sO50xnzoac35w4VsuRSWola2fCCU6bkJfAU%2F1796517904688-2088294943275380667-4393741527670148537-d3d427589c18dd6251ba7fbb569e0f8a-11zon.jpg.avif&q=75" alt="“山巅铜寺迎日出”活动吸引逾1.4万人参与，创下越南纪录"></div>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/feE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRl24KpKJE0PMbIbw5qEEvq0HpOhTts-GPDU6SBffUxfbp7VkwHFTN54B3hbqz1fLgCNjHcwo4RKSAvlC5x8i3H/2383531-wtm-4f440de106955520279d3b9f75891a9a.jpg.avif?w=800&ssl=1&quality=75" alt="《每日电讯报》将下龙湾推荐为2026年东南亚冬季度假的理想目的地之一"></div>
 
-“山巅铜寺迎日出”活动吸引逾1.4万人参与，创下越南纪录
+《每日电讯报》将下龙湾推荐为2026年东南亚冬季度假的理想目的地之一
 
-標籤：世界最美海湾协会
-
-
----
-### 2026年下龙国际帆船赛将在巡洲国际邮轮港举行
-
-*2026-12-16 14:55｜新闻 - 广宁报纸*
-
-（本报讯）12月16日至19日，2026年下龙国际帆船赛将在巡洲国际邮轮港举行。
-
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/gA0Dr7RjiMxnYJNfCLwPE8jmMHU1JPThmLDvmUp70oHTB83NHsuO-z1NR2XfvwKB248kqmORQB5-OodisjuDrg/anh.jpg.webp?w=800&ssl=1&quality=75"></div>
-
-下龙入选2026年越南搜索热度增长最快的旅游目的地榜单
-
-標籤：球帆船赛
+標籤：橙子
 
 
 ---
@@ -144,7 +158,7 @@
 
 （本报讯）12月11日上午，广宁市人民委员会副主席黎文映会见了由东帝汶驻越南特命全权大使João Pereira率领的东帝汶民主共和国驻越南大使馆代表团。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/feE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRdBgyAbpuJbJw5Py2U6mICw0AxzZmW-pJNROvuH2ELBcuwOm9t-KHuNiUBWJQ5Vc0fmPpn1BUPtc5Cr7wdCJd-1lXuPksNC8GcPSPHGYUJv5QDDqoPXq15U7kI9UYIITF5xOK7iYVXj9yAhPDdD8gP/1794026664438-2272128794689624760-1280196919061846260-d2debdcc4957da8f7da13b6113788834.jpg.avif?w=800&ssl=1&quality=75" alt="越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FfeE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRdBgyAbpuJbJw5Py2U6mICw0AxzZmW-pJNROvuH2ELBcuwOm9t-KHuNiUBWJQ5Vc0fmPpn1BUPtc5Cr7wdCJd-1lXuPksNC8GcPSPHGYUJv5QDDqoPXq15U7kI9UYIITF5xOK7iYVXj9yAhPDdD8gP%2F1794026664438-2272128794689624760-1280196919061846260-d2debdcc4957da8f7da13b6113788834.jpg.avif&q=75" alt="越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议"></div>
 
 越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议
 
@@ -177,20 +191,6 @@
 越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议
 
 標籤：特级社级
-
-
----
-### 广宁市第一届人民议会（2026—2031年任期）第二次会议
-
-*2026-12-08 15:09｜新闻 - 广宁报纸*
-
-（本报讯）越南广宁市第一届人民议会（2026—2031年任期）第二次会议将于12月7日至8日举行，会期两天，审议并通过多项事关全市经济社会发展的重要事项。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FfeE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRdBgyAbpuJbJw5Py2U6mICw0AxzZmW-pJNROvuH2ELBcuwOm9t-KHuNiUBWJQ5Vc0fmPpn1BUPtc5Cr7wdCJd-1lXuPksNC8GcPSPHGYUJv5QDDqoPXq15U7kI9UYIITF5xOK7iYVXj9yAhPDdD8gP%2F1794026664438-2272128794689624760-1280196919061846260-d2debdcc4957da8f7da13b6113788834.jpg.avif&q=75" alt="越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议"></div>
-
-越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议
-
-標籤：会议
 
 
 ---
@@ -502,13 +502,27 @@
 
 
 ---
+### 广宁市第一届人民议会（2026—2031年任期）第二次会议
+
+*2026-12-08 15:09｜新闻 - 广宁报纸*
+
+（本报讯）越南广宁市第一届人民议会（2026—2031年任期）第二次会议将于12月7日至8日举行，会期两天，审议并通过多项事关全市经济社会发展的重要事项。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FfeE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRdBgyAbpuJbJw5Py2U6mICw0AxzZmW-pJNROvuH2ELBcuwOm9t-KHuNiUBWJQ5Vc0fmPpn1BUPtc5Cr7wdCJd-1lXuPksNC8GcPSPHGYUJv5QDDqoPXq15U7kI9UYIITF5xOK7iYVXj9yAhPDdD8gP%2F1794026664438-2272128794689624760-1280196919061846260-d2debdcc4957da8f7da13b6113788834.jpg.avif&q=75" alt="越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议"></div>
+
+越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议
+
+標籤：会议
+
+
+---
 ### 广宁继续成为快速、可持续发展的典范
 
 *2026-12-07 10:36｜新闻 - 广宁报纸*
 
 （本报讯) 近日，越共中央书记处与广宁市委常委会举行工作会议，听取关于贯彻落实越共第十四次全国代表大会决议第一年工作成果，以及广宁下一阶段发展方向和任务的汇报。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/feE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRdBgyAbpuJbJw5Py2U6mICw0AxzZmW-pJNROvuH2ELBcuwOm9t-KHuNiUBWJQ5Vc0fmPpn1BUPtc5Cr7wdCJd-1lXuPksNC8GcPSPHGYUJv5QDDqoPXq15U7kI9UYIITF5xOK7iYVXj9yAhPDdD8gP/1794026664438-2272128794689624760-1280196919061846260-d2debdcc4957da8f7da13b6113788834.jpg.avif?w=800&ssl=1&quality=75" alt="越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FfeE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRdBgyAbpuJbJw5Py2U6mICw0AxzZmW-pJNROvuH2ELBcuwOm9t-KHuNiUBWJQ5Vc0fmPpn1BUPtc5Cr7wdCJd-1lXuPksNC8GcPSPHGYUJv5QDDqoPXq15U7kI9UYIITF5xOK7iYVXj9yAhPDdD8gP%2F1794026664438-2272128794689624760-1280196919061846260-d2debdcc4957da8f7da13b6113788834.jpg.avif&q=75" alt="越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议"></div>
 
 越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议
 
@@ -536,7 +550,7 @@
 
 （本报讯）12月2日下午，下龙大学举行老挝人民民主共和国成立51周年（1975年12月2日—2026年12月2日）纪念活动。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/feE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRdBgyAbpuJbJw5Py2U6mICw0AxzZmW-pJNROvuH2ELBcuwOm9t-KHuNiUBWJQ5Vc0fmPpn1BUPtc5Cr7wdCJd-1lXuPksNC8GcPSPHGYUJv5QDDqoPXq15U7kI9UYIITF5xOK7iYVXj9yAhPDdD8gP/1794026664438-2272128794689624760-1280196919061846260-d2debdcc4957da8f7da13b6113788834.jpg.avif?w=800&ssl=1&quality=75" alt="越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FfeE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRdBgyAbpuJbJw5Py2U6mICw0AxzZmW-pJNROvuH2ELBcuwOm9t-KHuNiUBWJQ5Vc0fmPpn1BUPtc5Cr7wdCJd-1lXuPksNC8GcPSPHGYUJv5QDDqoPXq15U7kI9UYIITF5xOK7iYVXj9yAhPDdD8gP%2F1794026664438-2272128794689624760-1280196919061846260-d2debdcc4957da8f7da13b6113788834.jpg.avif&q=75" alt="越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议"></div>
 
 越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议
 
@@ -564,7 +578,7 @@
 
 11月26日下午，广宁市人民委员会副主席武氏梅英与俄罗斯联邦旅游考察团举行工作会谈，就拓展合作机遇、促进企业对接、开发旅游产品以及推动俄罗斯游客赴广宁旅游等事宜进行交流。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/feE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRdBgyAbpuJbJw5Py2U6mICw0AxzZmW-pJNROvuH2ELBcuwOm9t-KHuNiUBWJQ5Vc0fmPpn1BUPtc5Cr7wdCJd-1lXuPksNC8GcPSPHGYUJv5QDDqoPXq15U7kI9UYIITF5xOK7iYVXj9yAhPDdD8gP/1794026664438-2272128794689624760-1280196919061846260-d2debdcc4957da8f7da13b6113788834.jpg.avif?w=800&ssl=1&quality=75" alt="越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FfeE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRdBgyAbpuJbJw5Py2U6mICw0AxzZmW-pJNROvuH2ELBcuwOm9t-KHuNiUBWJQ5Vc0fmPpn1BUPtc5Cr7wdCJd-1lXuPksNC8GcPSPHGYUJv5QDDqoPXq15U7kI9UYIITF5xOK7iYVXj9yAhPDdD8gP%2F1794026664438-2272128794689624760-1280196919061846260-d2debdcc4957da8f7da13b6113788834.jpg.avif&q=75" alt="越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议"></div>
 
 越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议
 
@@ -578,7 +592,7 @@
 
 11月24日下午，广宁市人民委员会主席裴文康礼节性会见了来广宁访问工作的俄罗斯联邦圣彼得堡市市长亚历山大·德米特里耶维奇·别格洛夫（Beglov Alexander Dmitrievich）。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/feE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRdBgyAbpuJbJw5Py2U6mICw0AxzZmW-pJNROvuH2ELBcuwOm9t-KHuNiUBWJQ5Vc0fmPpn1BUPtc5Cr7wdCJd-1lXuPksNC8GcPSPHGYUJv5QDDqoPXq15U7kI9UYIITF5xOK7iYVXj9yAhPDdD8gP/1794026664438-2272128794689624760-1280196919061846260-d2debdcc4957da8f7da13b6113788834.jpg.avif?w=800&ssl=1&quality=75" alt="越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FfeE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRdBgyAbpuJbJw5Py2U6mICw0AxzZmW-pJNROvuH2ELBcuwOm9t-KHuNiUBWJQ5Vc0fmPpn1BUPtc5Cr7wdCJd-1lXuPksNC8GcPSPHGYUJv5QDDqoPXq15U7kI9UYIITF5xOK7iYVXj9yAhPDdD8gP%2F1794026664438-2272128794689624760-1280196919061846260-d2debdcc4957da8f7da13b6113788834.jpg.avif&q=75" alt="越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议"></div>
 
 越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议
 
@@ -592,7 +606,7 @@
 
 （本报讯）在2027年亚太经合组织（APEC）越南年期间，广宁市将承办两场重要的部长级会议，分别为预计于2027年9月举行的APEC中小企业部长级会议，以及预计于2027年10月举行的APEC财长会。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/feE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRdBgyAbpuJbJw5Py2U6mICw0AxzZmW-pJNROvuH2ELBcuwOm9t-KHuNiUBWJQ5Vc0fmPpn1BUPtc5Cr7wdCJd-1lXuPksNC8GcPSPHGYUJv5QDDqoPXq15U7kI9UYIITF5xOK7iYVXj9yAhPDdD8gP/1794026664438-2272128794689624760-1280196919061846260-d2debdcc4957da8f7da13b6113788834.jpg.avif?w=800&ssl=1&quality=75" alt="越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FfeE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRdBgyAbpuJbJw5Py2U6mICw0AxzZmW-pJNROvuH2ELBcuwOm9t-KHuNiUBWJQ5Vc0fmPpn1BUPtc5Cr7wdCJd-1lXuPksNC8GcPSPHGYUJv5QDDqoPXq15U7kI9UYIITF5xOK7iYVXj9yAhPDdD8gP%2F1794026664438-2272128794689624760-1280196919061846260-d2debdcc4957da8f7da13b6113788834.jpg.avif&q=75" alt="越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议"></div>
 
 越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议
 
@@ -606,7 +620,7 @@
 
 （本报讯）除了“社会主义学校”以外，广宁市委常委会近日还作出决定，批准在汪秘越南—瑞典医院试点实施“社会主义医院”模式方案，实施阶段为2026年至2030年。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/feE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRdBgyAbpuJbJw5Py2U6mICw0AxzZmW-pJNROvuH2ELBcuwOm9t-KHuNiUBWJQ5Vc0fmPpn1BUPtc5Cr7wdCJd-1lXuPksNC8GcPSPHGYUJv5QDDqoPXq15U7kI9UYIITF5xOK7iYVXj9yAhPDdD8gP/1794026664438-2272128794689624760-1280196919061846260-d2debdcc4957da8f7da13b6113788834.jpg.avif?w=800&ssl=1&quality=75" alt="越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FfeE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRdBgyAbpuJbJw5Py2U6mICw0AxzZmW-pJNROvuH2ELBcuwOm9t-KHuNiUBWJQ5Vc0fmPpn1BUPtc5Cr7wdCJd-1lXuPksNC8GcPSPHGYUJv5QDDqoPXq15U7kI9UYIITF5xOK7iYVXj9yAhPDdD8gP%2F1794026664438-2272128794689624760-1280196919061846260-d2debdcc4957da8f7da13b6113788834.jpg.avif&q=75" alt="越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议"></div>
 
 越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议
 
@@ -620,7 +634,7 @@
 
 （本报讯）11月15日，广宁市委常委会作出决定，批准在全市试点实施“社会主义学校”模式建设方案。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/feE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRdBgyAbpuJbJw5Py2U6mICw0AxzZmW-pJNROvuH2ELBcuwOm9t-KHuNiUBWJQ5Vc0fmPpn1BUPtc5Cr7wdCJd-1lXuPksNC8GcPSPHGYUJv5QDDqoPXq15U7kI9UYIITF5xOK7iYVXj9yAhPDdD8gP/1794026664438-2272128794689624760-1280196919061846260-d2debdcc4957da8f7da13b6113788834.jpg.avif?w=800&ssl=1&quality=75" alt="越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FfeE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRdBgyAbpuJbJw5Py2U6mICw0AxzZmW-pJNROvuH2ELBcuwOm9t-KHuNiUBWJQ5Vc0fmPpn1BUPtc5Cr7wdCJd-1lXuPksNC8GcPSPHGYUJv5QDDqoPXq15U7kI9UYIITF5xOK7iYVXj9yAhPDdD8gP%2F1794026664438-2272128794689624760-1280196919061846260-d2debdcc4957da8f7da13b6113788834.jpg.avif&q=75" alt="越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议"></div>
 
 越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议
 
@@ -634,7 +648,7 @@
 
 （本报讯）11月12日，广宁市人民委员会副主席黎文映在广宁与老挝人民民主共和国工作代表团举行工作会谈，就吸引外资和外资管理经验进行交流。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/feE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRdBgyAbpuJbJw5Py2U6mICw0AxzZmW-pJNROvuH2ELBcuwOm9t-KHuNiUBWJQ5Vc0fmPpn1BUPtc5Cr7wdCJd-1lXuPksNC8GcPSPHGYUJv5QDDqoPXq15U7kI9UYIITF5xOK7iYVXj9yAhPDdD8gP/1794026664438-2272128794689624760-1280196919061846260-d2debdcc4957da8f7da13b6113788834.jpg.avif?w=800&ssl=1&quality=75" alt="越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FfeE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRdBgyAbpuJbJw5Py2U6mICw0AxzZmW-pJNROvuH2ELBcuwOm9t-KHuNiUBWJQ5Vc0fmPpn1BUPtc5Cr7wdCJd-1lXuPksNC8GcPSPHGYUJv5QDDqoPXq15U7kI9UYIITF5xOK7iYVXj9yAhPDdD8gP%2F1794026664438-2272128794689624760-1280196919061846260-d2debdcc4957da8f7da13b6113788834.jpg.avif&q=75" alt="越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议"></div>
 
 越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议
 
@@ -648,7 +662,7 @@
 
 （本报讯）11月7日晚，广宁市与越南煤炭矿产工业集团在锦普坊“12·11广场”隆重举行矿区工人暨煤炭行业传统日（11月12日）90周年纪念活动（1936—2026年），并举行三等劳动勋章授勋仪式。越共中央总书记、国家主席苏林出席活动并发表讲话。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/feE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRdBgyAbpuJbJw5Py2U6mICw0AxzZmW-pJNROvuH2ELBcuwOm9t-KHuNiUBWJQ5Vc0fmPpn1BUPtc5Cr7wdCJd-1lXuPksNC8GcPSPHGYUJv5QDDqoPXq15U7kI9UYIITF5xOK7iYVXj9yAhPDdD8gP/1794026664438-2272128794689624760-1280196919061846260-d2debdcc4957da8f7da13b6113788834.jpg.avif?w=800&ssl=1&quality=75" alt="越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FfeE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRdBgyAbpuJbJw5Py2U6mICw0AxzZmW-pJNROvuH2ELBcuwOm9t-KHuNiUBWJQ5Vc0fmPpn1BUPtc5Cr7wdCJd-1lXuPksNC8GcPSPHGYUJv5QDDqoPXq15U7kI9UYIITF5xOK7iYVXj9yAhPDdD8gP%2F1794026664438-2272128794689624760-1280196919061846260-d2debdcc4957da8f7da13b6113788834.jpg.avif&q=75" alt="越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议"></div>
 
 越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议
 
@@ -662,7 +676,7 @@
 
 （本报讯）11月7日，越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FgA0Dr7RjiMxnYJNfCLwPE8jmMHU1JPThmLDvmUp70oFdB3ySjNuRc3CTWyNUQ4Ep0xr_6IRB9MN7J0Wtkh4K5PsW_8FraD3Weag0C8pL6AYsDIW7We-dmKLTmizewA-enlnlL6w2PS8plfv8qovEYflUmhQQQg9ve7G0ycEaMBVwepIlsSArx30Ez8wlc9k3%2F1794026664438-2272128794689624760-1280196919061846260-d2debdcc4957da8f7da13b6113788834.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/gA0Dr7RjiMxnYJNfCLwPE8jmMHU1JPThmLDvmUp70oFdB3ySjNuRc3CTWyNUQ4Ep0xr_6IRB9MN7J0Wtkh4K5PsW_8FraD3Weag0C8pL6AYsDIW7We-dmKLTmizewA-enlnlL6w2PS8plfv8qovEYflUmhQQQg9ve7G0ycEaMBVwepIlsSArx30Ez8wlc9k3/1794026664438-2272128794689624760-1280196919061846260-d2debdcc4957da8f7da13b6113788834.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 广宁市与越南煤炭矿产工业集团代表团在英雄烈士纪念碑和武文孝同志塑像前敬香
 
@@ -676,22 +690,8 @@
 
 （本报讯）为迎接11月12日矿区工人传统日暨煤炭行业传统日90周年（1936—2026），11月7日，广宁市委、市人民议会、市人民委员会、市祖国阵线委员会和越南煤炭矿产工业集团（TKV）代表团前往鸿基坊，在英雄烈士纪念碑和广宁矿区首任特区党委书记武文孝同志塑像前敬献花圈、敬香。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FgA0Dr7RjiMxnYJNfCLwPE03YTZO356BUeKwmScvix8WsIYibRKQV7vX2-GXfNV2vW8jwF_iu8n9AUPyxs1xzTEWyF9D1dpYqonMMQoOLgMA%2Fdang-huong-1703-11zon.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/gA0Dr7RjiMxnYJNfCLwPE03YTZO356BUeKwmScvix8WsIYibRKQV7vX2-GXfNV2vW8jwF_iu8n9AUPyxs1xzTEWyF9D1dpYqonMMQoOLgMA/dang-huong-1703-11zon.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议
 
 標籤：上香、矿区工人传统日
-
-
----
-### 越南广宁高压氧治疗中心正式启用
-
-*2026-11-04 21:20｜新闻 - 广宁报纸*
-
-（本报讯）11月3日，广宁老年病与康复医院高压氧治疗与康复训练中心正式启用。该中心旨在打造成为广宁医疗领域重点专科之一。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FgA0Dr7RjiMxnYJNfCLwPE03YTZO356BUeKwmScvix8XQercjxp-Bzl2TyEAsGcp5iYSTn8iYTJt3SMJPil32Z8PwgR-Uj55-5NhciPXQ8HSiYsrULJel1b3UZ3LJeGLO0t8iUtvl1cdc2ovFP_G96lT9vQrklnnNV-13px5pxPZ2v5CBviVYdf1DDUHViore%2F1793704197947-5707271941080787528-5707271941080787528-62e4fea4ecf2d733c34fc8a5e67a84f8-11zon.jpg.webp&q=75"></div>
-
-六星级豪华游轮Athena Premium盛大开业：引领越南康养游轮( Wellness Cruise)旅游新风尚
-
-標籤：康复医院

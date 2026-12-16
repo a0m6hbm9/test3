@@ -26,8 +26,6 @@
 
 他希望这项举措能鼓励人民善用学校假期及年终假期，与家人一同度假，进而促进多元种族社会的团结、凝聚力及和谐。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F4dbb3c0080b42f34478ca413a18c74d36b2234ff9ce7e-medium&q=75"></div>
-
 標籤：圣诞节农历新年过路费减半·南达：两佳节各享两天优惠、news malaysia
 
 
@@ -148,6 +146,48 @@
 
 
 ---
+### 东铁拟经兰斗班让延伸至泰边境·法米：州政府须建车站周边设施
+
+*2026-12-16 15:55｜BERNAMA*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fe1d6e31f668101185565fd4d4cadabdf6b2243e457531&q=75"></div>
+
+（布城16日马新社讯）政府正拟定计划，以将东海岸铁路（ECRL）延伸至兰斗班让，再通往泰国边境，马泰两国也已原则上同意数项事宜。
+
+昌明政府发言人拿督斯里法米指出，首相拿督斯里安华在与泰国首相阿努廷经过初步商讨后，今日在内阁会议上提出此事。
+
+他在每周记者会上说：“双方已原则上同意数项事宜，接下来将由交通部及相关部门跟进。”
+
+法米也是通讯部长。他说，安华也提到中国全国人大常委会副委员长肖捷访马，并于12月12日出席东铁通车仪式的事项。
+
+他说，此次访问是加强马中双边关系及战略合作的努力之一。
+
+法米指出，首相提醒州政府重视东铁车站周边的公共设施，包括衔接车站与市中心的交通服务。
+
+他说，在东铁正式运行后，公众提出数项课题，包括交通及车站可能面对的水供问题，首相因此在本日的内阁会议上作出上述提醒。
+
+他说，联邦政府、大马铁路衔接公司（MRL）及州政府过去3年来已多次会面，商讨发展这方面设施的必要性。
+
+“州政府须重视及发展衔接车站与市中心的公共交通，以及东铁车站周边的公共设施等事项。”
+
+法米说，至于东铁方面鉴定的数项技术问题，则属于联邦政府的权限范围，将通过交通部、铁路衔接公司及东铁加以改善。
+
+他说，其中一项被提出的问题是列车车门无法开启，导致15名乘客受到影响。
+
+“我们将改善营运，并妥善解决上述问题。惟东铁车站周边的设施问题，则属于州政府的权限范围。”
+
+另一方面，法米说，首相指示财政部和能源及水务转型部详细研究北霹雳供水计划（NPWSS）的建议。
+
+他指出，研究工作必须考量所有相关层面，涵盖该计划的技术及执行方面，包括合约相关事项、法律及廉正，以确保顺利落实。
+
+政府在10月30日与中国进出口银行（CEXIM）签署重组贷款协议，把50亿令吉融资用于推行NPWSS，以满足北霹雳及槟城居民的用水需求，同时支持农业和工业发展。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F60211d19cc1622de4f1dd726ff574f956b223b7914ff7-medium&q=75"></div>
+
+標籤：东铁拟经兰斗班让延伸至泰边境·法米：州政府须建车站周边设施、news malaysia
+
+
+---
 ### 公立大专无线网络计划近尾声·张念群：预计本月底全面完工
 
 *2026-12-16 14:51｜BERNAMA*
@@ -192,8 +232,6 @@
 
 “从1991年的见习记者，到后来的总编辑，如今掌舵马新社。这35年的历程见证了拿督对国家新闻事业的奉献。祝拿督顺利履行新的委托！”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F4dbb3c0080b42f34478ca413a18c74d36b2234ff9ce7e-medium&q=75"></div>
-
 標籤：公立大专无线网络计划近尾声·张念群：预计本月底全面完工、news malaysia
 
 
@@ -230,9 +268,11 @@ NSRC成立于2022年10月，负责对网络金融诈骗协调迅速行动，包�
 ---
 ### 阿鲁拉祖接任马新社总执行长·法米冀兼顾永续经营与公信力
 
-*2026-12-16 15:06｜BERNAMA*
+*2026-12-16 15:56｜BERNAMA*
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fbc523815d26beab38cd1c625e6c278506b220e2a4a04f&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F58445b1ef179d1d34d961d2557150e486b220fe0eed0a&q=75"></div>
 
 （吉隆坡16日马新社讯）明年被视为媒体业充满挑战的一年，通讯部长拿督斯里法米期望，拿督阿鲁拉祖出任马新社新任总执行长，能推动该社永续经营及巩固公信力。
 
@@ -338,36 +378,6 @@ NSRC成立于2022年10月，负责对网络金融诈骗协调迅速行动，包�
 
 
 ---
-### 砂拉越新内阁仍在评估中· 料跨年庆典前两三天宣誓
-
-*2026-12-15 15:36｜BERNAMA*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F0448a25968c2bb44e28ee3c3a904b3a06b20ed766c16d&q=75"></div>
-
-（古晋15日马新社讯）砂拉越总理丹斯里阿邦佐哈里指出，新内阁阵容仍在评估中，需要经过审慎考虑后才能作出最终决定。
-
-他说，他需要时间考虑此事，毕竟州政府有5年时间履行职责。
-
-“请给我一些时间（做决定），因为我们必须履行未来5年的职责，所以我需要先考虑清楚。”
-
-他今日出席国家人口及家庭发展局（LPPKN）砂拉越家庭中心开幕仪式后，向记者这么说。
-
-由阿邦佐哈里领导的砂拉越政党联盟在上周六举行的第13届砂拉越州选举中取得压倒性胜利，阿邦佐哈里隔天宣誓就任砂拉越总理。
-
-针对牛麻区候任州议员安益查纳提出会面要求，阿邦佐哈里说，他对此无异议。
-
-“如果他想见面，随时欢迎。没有问题，我的大门永远敞开。”
-
-安益查纳在州选举中以独立人士身分竞选及获胜，击败砂盟及砂拉越达雅党候选人。
-
-此外，砂盟宣传主任拿督斯里阿都卡林指出，砂拉越新内阁预计在本月杪宣誓就职，仪式料在2027年跨年庆典前两三天举行。
-
-他在2027年跨年倒计时活动新闻发布会上说，阿邦佐哈里在州选举中获得新委托后，目前仍在筹组新内阁。
-
-標籤：砂拉越新内阁仍在评估中· 料跨年庆典前两三天宣誓、news malaysia
-
-
----
 ### 空军基地运毒案：警方援引有组织犯罪条文查主谋
 
 *2026-12-16 15:18｜BERNAMA*
@@ -391,8 +401,6 @@ NSRC成立于2022年10月，负责对网络金融诈骗协调迅速行动，包�
 截至目前，共有29人已被捕，包括9名空军军人、2名监狱人员及1名关税局官员。
 
 执法当局在此案起获的毒品估计重达1136公斤，价值5688万令吉，而被扣押的资产价值77万8700令吉。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F4dbb3c0080b42f34478ca413a18c74d36b2234ff9ce7e-medium&q=75"></div>
 
 標籤：空军基地运毒案：警方援引有组织犯罪条文查主谋、news malaysia
 
@@ -430,37 +438,33 @@ NSRC成立于2022年10月，负责对网络金融诈骗协调迅速行动，包�
 
 
 ---
-### 【黄金投资案】警方将传召公司最高管理层助查
+### 砂拉越新内阁仍在评估中· 料跨年庆典前两三天宣誓
 
-*2026-12-15 17:01｜BERNAMA*
+*2026-12-15 15:36｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F793a19b2b7afbaff2995420d7a0a47106b20ece8508f7&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F0448a25968c2bb44e28ee3c3a904b3a06b20ed766c16d&q=75"></div>
 
-（吉隆坡15日马新社讯）警方将传召斯里士曼丹（Sri Semantan）黄金投资公司的最高管理层，包括被指身在国外的人士，以协助调查疑似无牌的投资计划。
+（古晋15日马新社讯）砂拉越总理丹斯里阿邦佐哈里指出，新内阁阵容仍在评估中，需要经过审慎考虑后才能作出最终决定。
 
-武吉阿曼警察总长秘书处反洗黑钱罪案调查组主任拿督法兹利山说，警方不排除展开后续逮捕行动的可能性，以完成调查工作。
+他说，他需要时间考虑此事，毕竟州政府有5年时间履行职责。
 
-他说：“我们将传召所有涉案人士，包括该公司管理层声称负责展开有关投资活动的男子。”
+“请给我一些时间（做决定），因为我们必须履行未来5年的职责，所以我需要先考虑清楚。”
 
-他今天在位于敦拉萨路的反洗黑钱办公室，对媒体这么说。
+他今日出席国家人口及家庭发展局（LPPKN）砂拉越家庭中心开幕仪式后，向记者这么说。
 
-法兹利山说，警方获悉一段广传的视频，视频中一名相信与该公司有关联的男子针对此课题作出解释。
+由阿邦佐哈里领导的砂拉越政党联盟在上周六举行的第13届砂拉越州选举中取得压倒性胜利，阿邦佐哈里隔天宣誓就任砂拉越总理。
 
-该视频显示，相信是该公司创办人、执行长兼持有人的男子，针对一份把该公司与有关投资计划挂钩的资讯图遭传播一事，向警方道歉。
+针对牛麻区候任州议员安益查纳提出会面要求，阿邦佐哈里说，他对此无异议。
 
-该男子声称，有关资讯图的流传可能与多个因素有关，包括行业内的竞争，惟他不愿把矛头指向任何人，并表明愿意全力配合警方。
+“如果他想见面，随时欢迎。没有问题，我的大门永远敞开。”
 
-另一方面，法兹利山发文告说，在被扣留的14男和13女当中，最新落网的6人是在马六甲、吉隆坡、彭亨、吉兰丹及登嘉楼一带被捕。
+安益查纳在州选举中以独立人士身分竞选及获胜，击败砂盟及砂拉越达雅党候选人。
 
-他指出，按各人所扮演的角色，22人被鉴定是负责人或分行经理，另2人分别是工厂员工及运输人员。”
+此外，砂盟宣传主任拿督斯里阿都卡林指出，砂拉越新内阁预计在本月杪宣誓就职，仪式料在2027年跨年庆典前两三天举行。
 
-“还有1名被扣留者是网红，相信在有关投资计划扮演一定的角色。”
+他在2027年跨年倒计时活动新闻发布会上说，阿邦佐哈里在州选举中获得新委托后，目前仍在筹组新内阁。
 
-关于这27人的扣留期限，法兹利山说，第一组的13人被延扣6天，直至明天；第二组的3人被延扣6天，至本月19日。
-
-“至于第三组的11人则被延扣4天，至本月18日。”
-
-標籤：【黄金投资案】警方将传召公司最高管理层助查、news malaysia
+標籤：砂拉越新内阁仍在评估中· 料跨年庆典前两三天宣誓、news malaysia
 
 
 ---
@@ -532,11 +536,11 @@ NSRC成立于2022年10月，负责对网络金融诈骗协调迅速行动，包�
 
 RelatedNews Recommended
 
-空军基地运毒案：警方援引有组织犯罪条文查主谋
+东铁拟经兰斗班让延伸至泰边境·法米：州政府须建车站周边设施
 
-圣诞节农历新年过路费减半·南达：两佳节各享两天优惠
+第 21 届 PropertyGuru 亚洲不动产奖总决赛，树立了横跨 13 个多元且富有弹性的市场的卓越地产标准
 
-公立大专无线网络计划近尾声·张念群：预计本月底全面完工
+YYForce Inc. (NASDAQ: YFOR) 宣布回购 75,748 股 A 类普通股
 
 標籤：加拿大前总理马丁逝世 · 安华缅怀挚友及其贡献、news malaysia
 
@@ -558,11 +562,11 @@ RelatedNews Recommended
 
 RelatedNews Recommended
 
-空军基地运毒案：警方援引有组织犯罪条文查主谋
+东铁拟经兰斗班让延伸至泰边境·法米：州政府须建车站周边设施
 
-圣诞节农历新年过路费减半·南达：两佳节各享两天优惠
+第 21 届 PropertyGuru 亚洲不动产奖总决赛，树立了横跨 13 个多元且富有弹性的市场的卓越地产标准
 
-公立大专无线网络计划近尾声·张念群：预计本月底全面完工
+YYForce Inc. (NASDAQ: YFOR) 宣布回购 75,748 股 A 类普通股
 
 標籤：用户反映Meta旗下平台故障·Whatsapp面子书IG受影响、news malaysia
 
@@ -631,6 +635,242 @@ KTMB自2022年推出特别列车及包车服务以来，已通过340趟服务载
 谈及定时客运列车与货运列车共用轨道运能，他说，KTMB正重新编排路线，并投资运能管理系统，以在不影响日常运作的情况下，平衡供需。
 
 標籤：KTMB明年放眼110趟专列包车·跨境路线拟延至泰国素叻他尼、news malaysia
+
+
+---
+### 第 21 届 PropertyGuru 亚洲不动产奖总决赛，树立了横跨 13 个多元且富有弹性的市场的卓越地产标准
+
+*2026-12-16 15:54｜BERNAMA*
+
+第 21 届 PropertyGuru 亚洲不动产奖总决
+
+2026 年 PROPERTYGURU 亚洲不动产奖系列落幕，GUOCOLAND 荣获最佳开发商（亚洲），CHENG HSING YAO 获颁 PROPERTYGURU 标志性人物奖
+
+曼谷, Dec 16 (Bernama) -- 第 21 届 PropertyGuru 亚洲不动产奖总决赛于曼谷 The Athenee Hotel, a Luxury Collection Hotel 举行，在 80 多个备受瞩目的奖项类别中树立了卓越标准。
+
+2026 年 PropertyGuru 亚洲不动产奖系列活动的压轴盛典，汇聚了来自亚太地区 13 个房地产市场的获奖者，表彰在不断变革的全球市场中树立卓越标准的开发商和设计师。
+
+新加坡 GuocoLand 摘得当晚最高荣誉——最佳开发商（亚洲）。GuocoLand 集团首席执行官 Cheng Hsing Yao 获颁 PropertyGuru 标志性人物奖，以表彰其对行业的杰出贡献。
+
+印度尼西亚企业以 14 项大奖领跑各市场，其中 Paramount Land 荣获最佳商业开发商（亚洲）。中国香港和澳门以 11 项大奖紧随其后，Henderson Land Development Company Limited 获颁最佳可持续发展开发商（亚洲），旗下 Central Yards 项目更是包揽多个类别奖项。
+
+泰国和新加坡各获 10 项大奖，泰国由 Proud Real Estate 领衔，荣获最佳豪宅开发商（亚洲）。新加坡的获奖成果包括 GuocoLand 所获奖项，以及 UOL Group Limited 荣获的最佳酒店开发商（亚洲）奖和 Jean Yip Developments 荣获的最佳精品住宅/有地住宅开发商（亚洲）奖。
+
+菲律宾和马来西亚各获 7 项，菲律宾由 Cebu Landmasters, Inc. 领衔，斩获最佳住宅/有地住宅开发商（亚洲）和最佳精品开发商（亚洲）；马来西亚由 JLand Group 领衔，获评最佳城镇开发商（亚洲）。
+
+中国大陆获 6 项，澳大利亚获 5 项，其中包括 OSK Property 获评最佳生活方式开发商（亚洲）。越南获 4 项，日本 2 项，斯里兰卡 2 项。
+
+评审团由 GroupGSA Vietnam 总经理 Thien Duong 领衔，成员包括：Ajai A Kapoor (印度 360 degrees - Real Estate Services 首席执行官)；Cyndy Tan Jarabata (菲律宾 TAJARA Leisure & Hospitality Group Inc. 总裁) ；Datuk Ar. Ezumi Harzani Ismail (马来西亚 Malaysian Institute of Architects 2020-2022 年主席)；Dr. Nirmal De Silva (斯里兰卡 Paramount Realty 董事/首席执行官)；Eddie Guillemette (日本 Midori no Ki (MnK) 首席执行官)；Hendra Hartono (印度尼西亚 PT. Leads Property Services Indonesia 首席执行官)；Ivan Lam (澳大利亚 Charter Keck Cramer 国际业务执行董事)；Ken Ip (中国大陆 Asia MarTech Society 主席)；Paul Tse (中国香港和澳门 Macao Association of Building Contractors and Developers 会长)；Roy Ling (新加坡 FollowTrade 首席执行官、董事会董事兼兼职教授)；以及 Suphin Mechuchep (泰国 Primo Service Solution 首席执行官)。
+
+总决赛评审团主席 Thien Duong 表示：“今年的总决赛旨在庆祝设计从最初的草图到最终细节的完整实现。亚洲最优秀的开发商共享一个信念：一个地产项目源自一个完整构想，而非零散决策的堆砌。在这些类别中屡次获奖的开发商之所以实至名归，是因为他们从土地开发和总体规划，到建筑、室内及景观设计，始终贯彻同一理念。这些获奖成果涵盖从超豪华住宅到首次置业者的首套住房，涉及从科伦坡到宿务、从曼谷到布里斯班的广阔区域，展现了市场的完整面貌。让获奖者脱颖而出的是，他们将可持续性、健康福祉和社区融入产品本身，并以数十年为尺度评判成功。”
+
+PropertyGuru 亚洲不动产奖及活动董事总经理 Jules Kay 表示：“祝贺所有 Best in Asia 的获奖者，他们在不断变化的全球市场中树立了卓越标杆。在整个区域，市场需求正青睐具有弹性的项目，而这一趋势也体现在本届总决赛所表彰的开发商和设计实践中。随着亚洲各地房地产市场再平衡或经历自身转型，清晰的标杆正在显现：品质、战略定位和持久价值。在资本成本上升、市场需求日益审慎的背景下，亚洲最优秀的住宅、商业、综合用途及社区类地产项目正在为行业指明发展方向。致每一位获奖者：你们为未来一年树立了标准，这片区域的城市建设未来可期。”
+
+第 21 届 PropertyGuru 亚洲不动产奖总决赛由 PropertyGuru Group 主办，获得金牌赞助商 LeadingRE、银牌赞助商 MytePro、铜牌赞助商 Sub-Zero & Wolf 支持；官方杂志为 Property Report by PropertyGuru；媒体合作伙伴包括 Apartments.com.au、Bridges、BusinessWorld、d+a Magazine、Detik.com、Gazet International、Hot Magazine、Inquirer Property、Inquirer.net、Kompas.com、Luxury Society Asia、Manila Bulletin、Niaga Times、Penang Property Talk、Philippine Daily Inquirer、PhilStar Property、Philtimes.com.au、Prop2morrow、RealEstateNews.ph、REm Thailand、SquareRooms Magazine、Tatler Homes、TerraBKK、The Grid Asia、The Malaysia Voice、The Philippine Star 和 Top 10 of Asia；支持合作伙伴为 ULI Asia Pacific；支持协会为 AIA Southeast Asia、Australia Malaysia Business Council – Victoria (AMBC-Vic) 和 Australasia Property Advisory Association (APAA)；官方交通合作伙伴为 Bolt for Business；官方快递为 EZY Express；官方 AI 照片体验合作伙伴为 Gump；官方服装合作伙伴为 President Tailors；官方监督机构为 HLB。
+
+如需了解更多信息，请发送邮件至 awards@propertyguru.com 或访问官方网站： AsiaPropertyAwards.com 。
+
+最佳开发商（亚洲） GuocoLand — 新加坡（获奖） Cebu Landmasters, Inc. — 菲律宾 Home Lands Skyline (Private) Limited — 斯里兰卡 Mitsubishi Estate Co., Ltd. — 日本 Sansiri Public Company Limited — 泰国 Sinar Mas Land — 印度尼西亚 Timber Land Group — 马来西亚 TPP — 中东
+
+最佳豪宅开发商（亚洲） Proud Real Estate — 泰国（获奖） Landco Pacific Corporation — 菲律宾 Sterling Global — 澳大利亚
+
+最佳住宅/有地住宅开发商（亚洲） Cebu Landmasters, Inc. — 菲律宾（获奖）
+
+最佳城镇开发商（亚洲） JLand Group — 马来西亚（获奖）
+
+最佳工业开发商（亚洲） Aboitiz Economic Estates — 菲律宾（获奖）
+
+最佳可持续发展开发商（亚洲） Henderson Land Development Company Limited — 中国香港和澳门（获奖） Aboitiz Economic Estates — 菲律宾 Landco Pacific Corporation — 菲律宾 UOL Group Limited — 新加坡
+
+最佳商业开发商（亚洲） Paramount Land — 印度尼西亚（获奖）
+
+最佳酒店开发商（亚洲） UOL Group Limited — 新加坡（获奖）
+
+最佳生活方式开发商（亚洲） OSK Property — 澳大利亚（获奖） Palm Lake Resort — 澳大利亚
+
+最佳社区开发商（亚洲） PHirst Park Homes Inc. — 菲律宾（获奖）
+
+最佳国际合作伙伴开发商（亚洲） Nomura Real Estate Vietnam (NREV) — 越南（获奖）
+
+最佳精品开发商（亚洲） Landco Pacific Corporation — 菲律宾（获奖）
+
+最佳精品住宅/有地住宅开发商（亚洲） Jean Yip Developments — 新加坡（获奖）
+
+最佳地标开发项目（亚洲） 重庆来福士 / Raffles City Chongqing （开发商 凯德发展（中国）/ CapitaLand Development (China)）— 中国大陆（获奖） The Landmark Nagoya Sakae（开发商：Mitsubishi Estate Co., Ltd.） — 日本
+
+最佳地标酒店开发项目（亚洲） The 13 Palace — 中国香港和澳门（获奖）
+
+最佳大型城镇开发项目（亚洲） PIK2 Sedayu Indo City（开发商：Agung Sedayu Group & Salim Group）— 印度尼西亚（获奖） EcoLakes My Phuoc（开发商：SetiaBecamex）— 越南
+
+最佳城镇开发项目（亚洲） Kota Wisata（开发商：Sinar Mas Land）— 印度尼西亚（获奖） Taman Impian Emas（开发商：Gunung Impian Development Sdn Bhd）— 马来西亚
+
+最佳绿色城镇开发项目（亚洲） Kota Baru Parahyangan（开发商：PT Belaputera Intiland）— 印度尼西亚（获奖）
+
+最佳绿色商业开发项目（亚洲） Central Yards（开发商：Henderson Land Development Company Limited）— 中国香港和澳门（获奖） MFG 深圳 SIC 深湾睿云中心 / MFG Shenzhen SIC Super Headquarters Center（开发商：MFG）— 中国大陆
+
+最佳智能商业开发项目（亚洲） Ibrahim Technopolis (IBTEC) - Aspiration Park（开发商：JLand Group）— 马来西亚（获奖）
+
+最佳改造商业开发项目（亚洲） Suzhou MixC World / 苏州万象天地（开发商：Lead8）— 中国大陆（获奖）
+
+最佳生活方式商业开发项目（亚洲） Central Yards（开发商：Henderson Land Development Company Limited）— 中国香港和澳门（获奖）
+
+最佳工业开发项目（亚洲） Subang Smartpolitan（开发商：Suryacipta）— 印度尼西亚（获奖） TARI Estate（开发商：Aboitiz Economic Estates）— 菲律宾
+
+最佳豪华混合用途开发项目（亚洲） Layan Verde（开发商：Villa Carte Group）— 泰国（获奖）
+
+最佳混合用途开发项目（亚洲） Central Yards（开发商：Henderson Land Development Company Limited）— 中国香港和澳门（获奖） R&F Princess Cove（开发商：R&F Development Sdn Bhd）— 马来西亚
+
+最佳已竣工混合用途开发项目（亚洲） {Wuhan Alibaba Center / 武汉阿里中心（开发商：Benoy / Benoy贝诺）— 中国大陆（获奖） Biz Hub at LIMA Estate（开发商：Aboitiz Economic Estates）— 菲律宾
+
+最佳豪华酒店开发项目（亚洲） Paradisus by Meliá Bali — 印度尼西亚（获奖） HOTELA（开发商：HOTELA CITIES）— 日本 The 13 Palace — 中国香港和澳门
+
+最佳豪华别墅开发项目（亚洲） %Villa Rusutsu（开发商：GA Partners Co., Ltd.） — 日本（获奖）
+
+最佳酒店开发项目（亚洲） Canopy by Hilton Bangkok Sukhumvit（开发商：LLAN Asset）— 泰国（获奖） NoMad Hilton Singapore（开发商：UOL Group Limited — 新加坡 Radisson RED Cebu Mandaue（开发商：Cebu Landmasters, Inc.）— 菲律宾
+
+最佳度假村开发项目（亚洲） Samara Lombok - A Destination by Hyatt（开发商：PT Lombok Torok Developments）— 印度尼西亚（获奖） Akkulla Villa Bali（开发商：PT. Sinar Mulia Perdana）— 印度尼西亚
+
+最佳零售开发项目（亚洲） Central Yards（开发商：Henderson Land Development Company Limited）— 中国香港和澳门（获奖）
+
+最佳文化零售开发项目（亚洲） Zhongguancun ART Park / 中关村 Art Park 大融城（开发商：CAN Design）— 中国大陆（获奖）
+
+最佳办公开发项目（亚洲） Central Yards（开发商：Henderson Land Development Company Limited）— 中国香港和澳门（获奖） UOA Parc Tower（开发商：UOA Group）— 越南
+
+最佳超豪华高层公寓开发项目（亚洲） Armani Hallson Bukit Bintang（开发商：Armani Group）— 马来西亚（获奖）
+
+最佳豪华公寓开发项目（亚洲） Central Park Boulevard, Port City Colombo（开发商：Home Lands Port City (Private) Limited）— 斯里兰卡（获奖） Aura（开发商：OSK Property）— 澳大利亚 SURO Collection Saigon（开发商：Vietnam GS Enterprise (VGSE)）— 越南 The Riviera Malibu Residences（开发商：The Riviera Group Thailand）— 泰国
+
+最佳高端公寓开发项目（亚洲） Smart-Green Residential Redevelopment at 88 Pan Hoi Street（开发商：Henderson Land Development Company Limited 和 Swire Properties Limited）— 中国香港和澳门（获奖） Skye at Holland（开发商：UOL Group Limited, CapitaLand Development Pte Ltd, Singapore Land Group Limited, Kheng Leong Co.）— 新加坡 The Wave Towers（开发商：Cebu Landmasters, Inc.）— 菲律宾
+
+最佳中端公寓开发项目（亚洲） Springleaf Residence（开发商：GuocoLand 和 Hong Leong Holdings）— 新加坡（获奖） North Grove at Pristina Town（开发商：Cebu Landmasters, Inc.）— 菲律宾 SkySOLIS（开发商：SkyWorld Vietnam）— 越南 The Peak Shinsaibashi Tsuki（开发商：FMI Japan）— 日本
+
+最佳经济型公寓开发项目（亚洲） MLIMA Kiara（开发商：Infra Park Sdn Bhd）— 马来西亚（获奖）
+
+最佳公寓开发项目（亚洲） The Spinnaker（开发商：Landco Pacific Corporation）— 菲律宾（获奖） Springleaf Residence（开发商：GuocoLand 和 Hong Leong Holdings）— 新加坡 The Palace（开发商：TPP）— 中东
+
+最佳超豪华住宅/有地住宅开发项目（亚洲） Island Villa at NavaPark（开发商：PT. Bumi Parama Wisesa (Hongkong Land & Sinar Mas Land)）— 印度尼西亚（获奖）
+
+最佳豪华住宅/有地住宅开发项目（亚洲） Palm Lake Resort Pelican Waters（开发商：Palm Lake Group）— 澳大利亚（获奖） Richmond at Kota Wisata（开发商：Sinar Mas Land）— 印度尼西亚
+
+最佳高端住宅/有地住宅开发项目（亚洲） Leyora at Kota Wisata Ecovia（开发商：PT Kurnia Sinergi Mas (JV Sinar Mas Land & Sumitomo Forestry)）— 印度尼西亚（获奖）
+
+最佳中端住宅/有地住宅开发项目（亚洲） bée（开发商：Faire Development）— 马来西亚（获奖）
+
+最佳经济型住宅/有地住宅开发项目（亚洲） Ixora Garden - Sari Alamanda 4 Phase 2（开发商：Amalan Setar (M) Sdn Bhd）— 马来西亚（获奖）
+
+最佳住宅/有地住宅开发项目（亚洲） SunCasa Villa（开发商：VSIP JV）— 越南（获奖） 35 Chancery Lane Developments（开发商：Jean Yip Developments）— 新加坡 Casa Mira Homes GenSan（开发商：Cebu Landmasters, Inc.）— 菲律宾 丽华雅苑 / Leewah Villas（开发商：Shanghai XIYI Investment Management Co., Ltd. / 上海锡毅投资管理有限公司） — 中国大陆
+
+最佳豪华康养公寓开发项目（亚洲） The Residences at InterContinental Phuket Resort（开发商：Proud Real Estate）— 泰国（获奖）
+
+最佳康养公寓开发项目（亚洲） Aura（开发商：OSK Property）— 澳大利亚（获奖）
+
+最佳绿色豪华住宅开发项目（亚洲） Grand Bangkok Boulevard Ratchaphruek-Phrannok（开发商：SC）— 泰国（获奖）
+
+最佳生活方式公寓开发项目（亚洲） Garden Towers（开发商：Finbar）— 澳大利亚（获奖） Oazi（开发商：Bhoomi Realty Holdings (Pvt) Ltd）— 斯里兰卡
+
+最佳生活方式住宅/有地住宅开发项目（亚洲） Palm Lake Resort Pelican Waters（开发商：Palm Lake Group）— 澳大利亚（获奖） District East（开发商：PT Triniti Dinamik Tbk / True Land）— 印度尼西亚 The Villages at LIMA Estate（开发商：Aboitiz Land, Inc.）— 菲律宾
+
+最佳多代同堂公寓开发项目（亚洲） The Upper East Saigon（开发商：BACH LOC Member of Hasco Holdings）— 越南（获奖）
+
+最佳海景公寓开发项目（亚洲） The Palm Beach Residences at Riverwalk Island（开发商：Agung Sedayu Group & Salim Group）— 印度尼西亚（获奖）
+
+最佳河景公寓开发项目（亚洲） Rhythm Charoennakhon Iconic（开发商：AP (Thailand) Public Company Limited）— 泰国（获奖）
+
+最佳高尔夫球场景观住宅/有地住宅开发项目（亚洲） The Links Golf Villa（开发商：PT New Kuta Golf and Ocean View）— 印度尼西亚（获奖）
+
+最佳交通配套公寓开发项目（亚洲） Smart-Green Residential Redevelopment at 88 Pan Hoi Street（开发商：Henderson Land Development Company Limited 和 Swire Properties Limited）— 中国香港和澳门（获奖） Khải Hoàn Imperial（开发商：Khai Hoan Land）— 越南
+
+最佳投资型住宅/有地住宅开发项目（亚洲） Hideaway Pandawa（开发商：Kane Capital Partners）— 印度尼西亚（获奖）
+
+最佳自然融合开发项目（亚洲） Springleaf Residence（开发商：GuocoLand 和 Hong Leong Holdings）— 新加坡（获奖） The Palace（开发商：TPP）— 中东
+
+最佳长者居住开发项目（亚洲） Smart-Green Residential Redevelopment at 88 Pan Hoi Street（开发商：Henderson Land Development Company Limited 和 Swire Properties Limited）— 中国香港和澳门（获奖）
+
+最佳改造住宅开发项目（亚洲） Hiroo Residence by R100 tokyo（开发商：ReBITA inc.）— 日本（获奖）
+
+最佳首次置业开发项目（亚洲） Vireya（开发商：PT Sinar Hankyu Hanshin Mas (JV Sinar Mas Land & Hankyu Hanshin Properties)）— 印度尼西亚（获奖）
+
+最佳入门级住宅开发项目（亚洲） PHirst Park Homes Gen San（开发商：PHirst Park Homes Inc.）— 菲律宾（获奖）
+
+最佳地标设计（亚洲） Hongqiao Qianwan Incity MEGA / 虹桥前湾印象城 MEGA（开发商：Lead8）— 中国大陆（获奖） Central Yards（开发商：Henderson Land Development Company Limited）— 中国香港和澳门 The 13 Palace — 中国香港和澳门
+
+最佳城镇总体规划设计（亚洲） Arena Larkin（开发商：JLand Group）— 马来西亚（获奖） EcoXuan Lai Thieu（开发商：Setia Lai Thieu）— 越南 Reignwood Park（开发商：Reignwood Group）— 泰国
+
+最佳酒店建筑设计（亚洲） NoMad Hilton Singapore（开发商：UOL Group Limited）— 新加坡（获奖） Canopy by Hilton Bangkok Sukhumvit（开发商：LLAN Asset）— 泰国 HOTELA（开发商：HOTELA CITIES）— 日本 The 13 Palace — 中国香港和澳门
+
+最佳零售建筑设计（亚洲） Astra Lifestyle Centre（开发商：Cebu Landmasters, Inc.）— 菲律宾（获奖）
+
+最佳超豪华公寓建筑设计（亚洲） SKV-51（开发商：Sansiri Public Company Limited）— 泰国（获奖）
+
+最佳高端公寓建筑设计（亚洲） Skye at Holland（开发商：UOL Group Limited, CapitaLand Development Pte Ltd, Singapore Land Group Limited, Kheng Leong Co.）— 新加坡（获奖）
+
+最佳中端公寓建筑设计（亚洲） Springleaf Residence（开发商：GuocoLand 和 Hong Leong Holdings）— 新加坡（获奖）
+
+最佳公寓建筑设计（亚洲） 623 Collins State Bank House （开发商：Sterling Global）— 澳大利亚（获奖） Central Park Boulevard, Port City Colombo（开发商：Home Lands Port City (Private) Limited）— 斯里兰卡 The Peak Shinsaibashi Jewel JY（开发商：FMI Japan）— 日本 Thomson Reserve（开发商：UOL Group Limited, CapitaLand Development Pte Ltd, Singapore Land Group Limited）— 新加坡
+
+最佳超豪华住宅/有地住宅建筑设计（亚洲） Sea Theatre Rawai（开发商：Boat Pattana）— 泰国（获奖）
+
+最佳住宅/有地住宅建筑设计（亚洲） Burasiri Well Krungthep Kreetha（开发商：Sansiri Public Company Limited）— 泰国（获奖） 30 Abernethy St, Seaforth（开发商：Aform Architecture）— 澳大利亚
+
+最佳酒店室内设计（亚洲） Canopy by Hilton Bangkok Sukhumvit（开发商：LLAN Asset — 泰国（获奖） Akkulla Villa Bali（开发商：PT. Sinar Mulia Perdana）— 印度尼西亚 HOTELA（开发商：HOTELA CITIES）— 日本 The 13 Palace — 中国香港和澳门
+
+最佳零售室内设计（亚洲） Gate M Huazhimen / Gate M 华之门广场（开发商：Sybarite / Sybarite 诗博睿）— 中国大陆（获奖）
+
+最佳办公室内设计（亚洲） UOA Parc Tower（开发商：UOA Group）— 越南（获奖）
+
+最佳公寓室内设计（亚洲） Aura（开发商：OSK Property）— 澳大利亚（获奖）
+
+最佳商业景观设计（亚洲） Central Yards（开发商：Henderson Land Development Company Limited）— 中国香港和澳门（获奖） Aurum Batam（开发商：Tana Group）— 印度尼西亚
+
+最佳高端公寓景观设计（亚洲） Skye at Holland（开发商：UOL Group Limited, CapitaLand Development Pte Ltd, Singapore Land Group Limited, Kheng Leong Co.）— 新加坡（获奖）
+
+最佳公寓景观设计（亚洲） Thomson Reserve（开发商：UOL Group Limited, CapitaLand Development Pte Ltd, Singapore Land Group Limited）— 新加坡（获奖）
+
+最佳住宅/有地住宅景观设计（亚洲） Greenwoods Country Tembalang Mas（开发商：Greenwoods Group）— 印度尼西亚（获奖） bée（开发商：Faire Development）— 马来西亚
+
+最佳销售展厅建筑设计（亚洲） Central Park Boulevard, Port City Colombo（开发商：Home Lands Port City (Private) Limited）— 斯里兰卡（获奖）
+
+PropertyGuru 标志性人物奖 GuocoLand 集团首席执行官 Cheng Hsing Yao（获奖）
+
+注： PropertyGuru 亚洲不动产奖标志仅限本文发布使用。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F60211d19cc1622de4f1dd726ff574f956b223b7914ff7-medium&q=75"></div>
+
+標籤：第 21 届 PropertyGuru 亚洲不动产奖总决赛、树立了横跨 13 个多元且富有弹性的市场的卓越地产标准、news malaysia
+
+
+---
+### YYForce Inc. (NASDAQ: YFOR) 宣布回购 75,748 股 A 类普通股
+
+*2026-12-16 15:53｜BERNAMA*
+
+YYForce Inc. (NASDAQ: YFOR) 宣布回购 75,748
+
+董事会批准以每股 1.00 美元的价格回购 75,748 股 A 类普通股并计入库存股
+
+新加坡, Dec 16 (Bernama) -- YYForce Inc. (NASDAQ：YFOR，简称为“YYForce”或“公司”) 是一家 AI 赋能的一线劳动力、机器人及设施解决方案提供商，今日宣布，其董事会已批准，且公司已签订一份日期为 2026 年 12 月 15 日的私下协商股份回购协议，从股东 Ren Yinan 处回购 75,748 股 A 类普通股，现金总对价为 75,748 美元，即每股 1.00 美元。
+
+该 75,748 股 A 类普通股约占公司目前已发行 1,508,929 股 A 类普通股的 5.02%。回购交割后，所回购股份将由公司作为库存股持有，使已发行 A 类普通股数量减少至 1,433,181 股。
+
+在授权该交易前，董事会审阅了公司截至 2026 年 10 月 31 日的管理账目，并确认 YYForce 符合《BVI 商业公司法》及其公司章程项下的所有法定偿付能力要求。
+
+YYForce Inc. 董事会主席兼首席执行官 Mike Fu 表示：“此次私下协商的股份回购体现了我们严谨的资本配置方式，以及优化股本结构的承诺。该交易符合我们为股东创造长期价值的重心。”
+
+YYForce Inc. (NASDAQ：YFOR) 是一家 AI 赋能的劳动力解决方案与综合设施管理服务提供商，业务遍及亚洲及其他地区。公司以“通过 AI、机器人技术及综合劳动力解决方案变革一线工作”为使命，将人员、智能软件与商用机器人整合为一个互联生态。其业务组合涵盖智能劳动力匹配 (YY Circle、Yolara AI)、数字物业管理 (24iFM)，以及服务机器人的部署、租赁与维护，以及人形机器人的研发，服务于酒店、设施管理、零售、物流及其他以一线员工为主导的行业。秉持“开创人与智能技术共同发展的未来工作模式”的愿景，YYForce 帮助企业提升生产力、改善日常体验，并打造更智能、更可持续的员工队伍。
+
+如需了解更多信息，请访问 https://www.yyforce.ai 。
+
+本新闻稿包含《1933 年证券法》（修订版）第 27A 条及《1934 年证券交易法》（修订版）第 21E 条所定义的前瞻性陈述，包括有关股份回购完成情况及时间、对公司股本预期影响以及公司资本配置目标的陈述。
+
+这些陈述基于当前预期，并受各种风险和不确定性影响，可能导致实际结果与预期存在重大差异，包括交割条件的满足；适用法律及偿付能力要求；公司的流动性和资本需求；以及公司最新 20-F 表格年度报告“风险因素”部分及其向美国证券交易委员会提交的其他文件中所述的其他风险。除法律要求外，公司无义务更新前瞻性陈述。
+
+YYForce Inc. 投资者关系部 电子邮箱：ir@yyforce.ai 网站： https://www.yyforce.ai
+
+SOURCE: YYForce Inc.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F60211d19cc1622de4f1dd726ff574f956b223b7914ff7-medium&q=75"></div>
+
+標籤：YYForce Inc. (NASDAQ: YFOR) 宣布回购 75、748 股 A 类普通股、news malaysia
 
 
 ---
@@ -1168,11 +1408,11 @@ SOURCE: Dorsett Kai Tak, Hong Kong --BERNAMA
 
 RelatedNews Recommended
 
-空军基地运毒案：警方援引有组织犯罪条文查主谋
+东铁拟经兰斗班让延伸至泰边境·法米：州政府须建车站周边设施
 
-圣诞节农历新年过路费减半·南达：两佳节各享两天优惠
+第 21 届 PropertyGuru 亚洲不动产奖总决赛，树立了横跨 13 个多元且富有弹性的市场的卓越地产标准
 
-公立大专无线网络计划近尾声·张念群：预计本月底全面完工
+YYForce Inc. (NASDAQ: YFOR) 宣布回购 75,748 股 A 类普通股
 
 標籤：香港启德帝盛酒店荣获2025 香港环境卓越大奖铜奖、news malaysia
 
@@ -1210,11 +1450,11 @@ SOURCE: Space42 PLC --BERNAMA
 
 RelatedNews Recommended
 
-空军基地运毒案：警方援引有组织犯罪条文查主谋
+东铁拟经兰斗班让延伸至泰边境·法米：州政府须建车站周边设施
 
-圣诞节农历新年过路费减半·南达：两佳节各享两天优惠
+第 21 届 PropertyGuru 亚洲不动产奖总决赛，树立了横跨 13 个多元且富有弹性的市场的卓越地产标准
 
-公立大专无线网络计划近尾声·张念群：预计本月底全面完工
+YYForce Inc. (NASDAQ: YFOR) 宣布回购 75,748 股 A 类普通股
 
 標籤：Space42 与 Viasat 携手成立 Equatys、news malaysia
 
@@ -1258,11 +1498,11 @@ SOURCE: Denodo Technologies Inc. (“Denodo”)
 
 RelatedNews Recommended
 
-空军基地运毒案：警方援引有组织犯罪条文查主谋
+东铁拟经兰斗班让延伸至泰边境·法米：州政府须建车站周边设施
 
-圣诞节农历新年过路费减半·南达：两佳节各享两天优惠
+第 21 届 PropertyGuru 亚洲不动产奖总决赛，树立了横跨 13 个多元且富有弹性的市场的卓越地产标准
 
-公立大专无线网络计划近尾声·张念群：预计本月底全面完工
+YYForce Inc. (NASDAQ: YFOR) 宣布回购 75,748 股 A 类普通股
 
 標籤：news malaysia
 
@@ -1343,69 +1583,3 @@ Hong Ye Group Pte. Ltd. 是一家总部位于新加坡的清洁及设施服务�
 SOURCE: YYForce Inc.
 
 標籤：news malaysia
-
-
----
-### YYForce 力争 2027 年泰国业务营收突破 1 亿泰铢
-
-*2026-12-09 17:25｜BERNAMA*
-
-YYForce 力争 2027 年泰国业务营收突破 1
-
-现有客户及新服务合同有望推动增长，并预计在 2028 年进一步扩张
-
-新加坡和曼谷, Dec 9 (Bernama) -- YYForce Inc. (NASDAQ：YFOR) (简称“YYForce”或“公司”) 是一家 AI 赋能的一线人力、机器人及设施解决方案提供商，今日宣布其泰国业务目标是 2027 年营收突破 1 亿泰铢。现有合同项下持续开展的工作，以及未来几个月即将启动的新合同，将为该目标提供支撑。
-
-YY Circle Thailand 专注于为本地客户提供可靠的人力服务。随着新合同启动，团队的首要任务是保障排班到位、快速响应不断变化的人力需求，并在各客户站点维持服务质量。YYForce 预计，随着新合同不断落地、本地团队持续拓展业务，泰国业务在 2028 年将实现进一步增长。
-
-YYForce 董事长兼首席执行官 Mike Fu 表示：“我们的泰国团队凭借不懈努力赢得了本地客户的信任。这体现在按需完成排班、兑现服务承诺。这份良好业绩正持续为我们带来新合同，而泰国在 YYForce 的区域业务布局中变得愈发重要。”
-
-YYForce Inc. (NASDAQ：YFOR) 是一家 AI 赋能的劳动力解决方案与综合设施管理服务提供商，业务遍及亚洲及其他地区。公司以“通过 AI、机器人技术及综合劳动力解决方案变革一线工作”为使命，将人员、智能软件与商用机器人整合为一个互联生态。其业务组合涵盖智能劳动力匹配 (YY Circle、Yolara AI)、数字物业管理 (24iFM)，以及服务机器人的部署、租赁与维护，以及人形机器人的研发，服务于酒店、设施管理、零售、物流及其他高度依赖一线人员的行业。秉持“开创人与智能技术共同发展的未来工作模式”的愿景，YYForce 帮助企业提升生产力、改善日常体验，并打造更智能、更可持续的员工队伍。
-
-如需了解更多信息，请访问 https://www.yyforce.ai 。
-
-本新闻稿包含《1933 年证券法》（修订版）第 27A 条及《1934 年证券交易法》（修订版）第 21E 条所定义的前瞻性陈述，包括泰国业务 2027 年营收目标、预期合同启动日期以及 2028 年增长预期。该类陈述基于当前预期，受各类风险与不确定性影响，实际结果可能与表述存在重大差异。各类影响因素包括：合同启动日期、客户需求和人力规模、劳动力供给、服务交付、获取新合同的能力，以及公司向美国证券交易委员会提交的文件中所述的其他风险。该营收目标反映了管理层的当前估计，未经公司独立审计师审查或审计，不应作为实际结果的预测依据。除法律要求外，公司无义务更新前瞻性陈述。
-
-YYForce Inc. 投资者关系部 电子邮箱：ir@yyforce.ai 官网： https://www.yyforce.ai
-
-SOURCE: YYForce Inc.
-
-標籤：YYForce 力争 2027 年泰国业务营收突破 1 亿泰铢、news malaysia
-
-
----
-### SPACE42 与 Amazon Leo 在阿联酋推出低地球轨道宽带服务
-
-*2026-12-08 17:18｜BERNAMA*
-
-SPACE42 与 Amazon Leo 在阿联酋推出低地球
-
-阿拉伯联合酋长国阿布扎比, Dec 8 (Bernama) -- 总部位于阿联酋、具有全球影响力的 AI 驱动航天科技公司 Space42 (ADX: SPACE42) 与 Amazon Leo 今日宣布达成协议，将在阿联酋提供大容量低地球轨道宽带服务。相关服务预计将于 2027 年第四季度上线。
-
-根据协议，Space42 将推出由 Amazon Leo 提供技术支持的 Space42 Connect，这是面向阿联酋公共部门、企业和住宅客户的全新宽带服务。
-
-Space42 将依托自有牌照，负责阿联酋境内的服务交付、客户关系维护以及 Space42 Connect 网络运营。新增低地球轨道连接能力，将进一步完善 Space42 更广泛的太空系统布局。
-
-Space42 太空服务首席执行官 Ali Al Hashmi 表示：“这项协议的优势在于强强联合。Amazon Leo 拥有全球最先进的低地球轨道卫星网络之一，而 Space42 深耕本地区市场，并在 NTN 服务领域怀有明确雄心。正是依靠此类合作，我们才能够将雄心转化为交付到客户手中的先进连接服务。”
-
-Amazon Leo 业务与产品副总裁 Chris Weber 表示：“我们与 Space42 携手，为阿联酋各类客户提供网络连接——无论是公共部门办事机构、偏远地区企业，还是家庭用户。针对多种用例量身定制的天线解决方案，是我们交付快速、可靠服务的关键一步。”
-
-Amazon Leo 的卫星网络在 Ka 频段运行，可提供快速、可靠的卫星宽带连接。Amazon Leo 由初始规模达数千颗卫星的网络连接技术提供支持，接入由地面网关天线和专用光纤组成的全球性安全网络，并包含一系列紧凑型高性能天线——Amazon Leo Nano、Leo Pro 和 Leo Ultra。
-
-该协议推进了 Space42 成为全球非地面网络 (NTN) 服务领导者的雄心，并将其低地球轨道宽带纳入覆盖多轨道的业务组合。结合 Space42 的地球静止轨道卫星机队 (包括 Al Yah 1、Al Yah 2、Thuraya-2 和 Thuraya-4，以及规划中的 Al Yah 4 和 Al Yah 5)，这一合作使 Space42 能够根据每位客户的需求匹配最优系统：低地球轨道提供商业宽带，地球静止轨道卫星实现广域覆盖，从而巩固其作为安全连接领域领导者的地位。
-
-Space42 Connect 将面向企业和公共部门用户提供服务，包括站点位于光纤覆盖范围之外的能源与工业客户，以及来自服务不足地区、有高速宽带需求的住宅用户。Space42 Connect 将向行业合作伙伴提供天线和服务套餐。Space42 与 Amazon Leo 将分别与阿联酋电信和数字政府监管局 (TDRA) 对接，在服务上线前满足各项监管前提条件。
-
-该协议通过强化国家太空基础设施、扩展卫星通信能力以及增强长期数字韧性，推进了 Space42 对阿联酋 2031 年太空战略的支持。这将使阿联酋成为下一代太空赋能服务的区域领导者。
-
-Space42 (ADX: SPACE42) 是一家总部位于阿联酋的 AI 驱动航天科技公司，融合卫星通信与地理空间智能，从太空洞察地球。公司通过两个业务部门开展运营。Space Services 运营着一支对地静止卫星群，其中包括 Thuraya 移动网络，在 120 多个国家/地区为地、海和空应用提供安全连接。Smart Solutions 运营着一支低地球轨道合成孔径雷达卫星群，覆盖全球 90% 的人口，并利用 AI 将这些影像转化为可付诸行动的洞察。Space42 为国防与安全、能源、环境保护以及自主出行等领域的政府部门和企业提供服务。主要股东包括 G42、Mubadala 及 International Holding Company (IHC)。
-
-更多信息请访问： space42.ai LinkedIn： Space42ai Instagram： Space42ai X： Space42ai media@space42.ai
-
-Amazon Leo 是 Amazon 的低地球轨道卫星网络。其使命是为现有网络无法覆盖的地区提供快速、可靠的互联网服务，服务对象涵盖普通家庭、小型企业、大型企业和政府客户，以及介于其间的所有人。Amazon Leo 由初始规模超过 3,000 颗卫星的网络连接技术提供支持，接入由地面网关天线和专用光纤组成的全球性安全网络，并包含一系列可与过境卫星通信的紧凑型高性能天线——Leo Nano、Leo Pro 和 Leo Ultra。整个系统均由 Amazon 内部设计、搭建和运营，旨在连接全球数千万客户。 了解更多关于 Amazon Leo 的信息 。
-
-本公告可能包含基于当前对未来事件的预期和假设而作出的前瞻性陈述。这些陈述可通过诸如“预计”、“将”或类似术语加以识别，受风险和不确定性影响，可能会被证明不准确。这些陈述反映了截至本公告日期可获得的信息，相关公司不承担更新其内容的任何义务。不能保证任何前瞻性陈述必将实现，不应过度依赖此类陈述。本公告不构成任何司法管辖区内的金融推广或证券买卖要约。
-
-本公告所附照片可通过以下链接获取： http://www.globenewswire.com/NewsRoom/AttachmentNg/72d9b084-f23c-483e-a34c-2eb208d754f2
-
-標籤：SPACE42 与 Amazon Leo 在阿联酋推出低地球轨道宽带服务、news malaysia

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://world.kbs.co.kr/chinese/index.htm</id>
   <title><![CDATA[KBS World 韓國廣播公司中文新聞]]></title>
-  <updated>2026-12-16T15:50:12+00:00</updated>
+  <updated>2026-12-16T17:10:27+00:00</updated>
   <author>
     <name>KBS World 韓國廣播公司中文新聞</name>
   </author>
@@ -10,6 +10,23 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/world.kbs.co.kr.ico</icon>
   <subtitle>KBS World 韓國廣播公司中文新聞 自動轉載 ─ 授權：版權屬韓國廣播公司（KBS）及公眾</subtitle>
+  <entry>
+    <id>https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91578</id>
+    <title><![CDATA[韩军：北韩向西海发射不明发射体]]></title>
+    <updated>2026-12-16T17:10:27+00:00</updated>
+    <content type="html"><![CDATA[<p>韩国国际广播电台报道：韩国联合参谋本部（以下简称“联参”）表示，北韩16日下午向西海海域发射了不明发射体。联参正在对该发射体的具体参数、射程等信息进行分析。若该发射体被确认为弹道导弹，这将是北韩继本月10日之后时隔6天再次发射弹道导弹。此前，北韩于10日下午4时许 ...
+</p>
+<p>《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
+</p>
+<hr/>
+<p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
+</p>
+<p align="center"><img alt="《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&amp;q=75"/>
+</p>]]></content>
+    <link href="https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91578"/>
+    <summary><![CDATA[韩国国际广播电台报道：韩国联合参谋本部（以下简称“联参”）表示，北韩16日下午向西海海域发射了不明发射体。联参正在对该发射体的具体参数、射程等信息进行分析。若该发射体被确认为弹道导弹，这将是北韩继本月10日之后时隔6天再次发射弹道导弹。此前，北韩于10日下午4时许 ...]]></summary>
+    <published>2026-12-16T17:10:27+00:00</published>
+  </entry>
   <entry>
     <id>https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91577</id>
     <title><![CDATA[12月16日主要外汇牌价和韩国综合股价指数]]></title>
@@ -164,23 +181,6 @@
     <published>2026-12-16T12:16:14+00:00</published>
   </entry>
   <entry>
-    <id>https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91568</id>
-    <title><![CDATA[韩国上月就业人数增加9.4万人 青年就业率创2020年以来新低]]></title>
-    <updated>2026-12-16T11:24:44+00:00</updated>
-    <content type="html"><![CDATA[<p>韩国国际广播电台报道：韩国上月就业人数增加规模降至10万人以下，创近五个月来最低水平。青年就业率创近六年来同期最低水平。韩国国家数据处16日发布的11月就业动向显示，上月韩国就业总人数为2913.9万人，较去年同月增加9.4万人。就业人数增加规模从7月至10月连续四个月保 ...
-</p>
-<p>《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
-</p>
-<hr/>
-<p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
-</p>
-<p align="center"><img alt="《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&amp;q=75"/>
-</p>]]></content>
-    <link href="https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91568"/>
-    <summary><![CDATA[韩国国际广播电台报道：韩国上月就业人数增加规模降至10万人以下，创近五个月来最低水平。青年就业率创近六年来同期最低水平。韩国国家数据处16日发布的11月就业动向显示，上月韩国就业总人数为2913.9万人，较去年同月增加9.4万人。就业人数增加规模从7月至10月连续四个月保 ...]]></summary>
-    <published>2026-12-16T11:24:44+00:00</published>
-  </entry>
-  <entry>
     <id>https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91516</id>
     <title><![CDATA[北韩再次向东海发射弹道导弹 连续两天进行军事挑衅]]></title>
     <updated>2026-12-16T03:33:35.558833+00:00</updated>
@@ -232,10 +232,10 @@
     <published>2026-12-10T16:07:17+00:00</published>
   </entry>
   <entry>
-    <id>https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91566</id>
-    <title><![CDATA[韩防长：韩美同盟应迎来新起点 美防长：致力于推进同盟现代化]]></title>
-    <updated>2026-12-16T10:26:42+00:00</updated>
-    <content type="html"><![CDATA[<p>韩国国际广播电台报道：在美国举行的韩美防长会谈上，双方表示，将推动韩美同盟开启新起点，并实现现代化。韩国国防部长官姜信哲与美国国防部长皮特·赫格塞思当地时间15日在位于弗吉尼亚州的美国国防部大楼举行会谈。在会谈开场发言中，双方一致认为，韩美两国作为血盟，一直保持着牢固的同盟关系， ...
+    <id>https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91564</id>
+    <title><![CDATA[李在明G20峰会期间会见习近平：希望中方继续为韩半岛和平发挥建设性作用]]></title>
+    <updated>2026-12-16T09:42:10+00:00</updated>
+    <content type="html"><![CDATA[<p>韩国国际广播电台报道：韩国总统李在明在出席于美国迈阿密举行的二十国集团（G20）领导人峰会期间，当地时间15日同中国国家主席习近平举行了约16分钟的单独会晤。韩国总统府青瓦台总统秘书室宣传沟通首席秘书成耆洪发表书面简报介绍了上述情况。他表示，李在明强调，要使韩中关系发展势头保持稳 ...
 </p>
 <p>《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
 </p>
@@ -244,8 +244,25 @@
 </p>
 <p align="center"><img alt="《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&amp;q=75"/>
 </p>]]></content>
-    <link href="https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91566"/>
-    <summary><![CDATA[韩国国际广播电台报道：在美国举行的韩美防长会谈上，双方表示，将推动韩美同盟开启新起点，并实现现代化。韩国国防部长官姜信哲与美国国防部长皮特·赫格塞思当地时间15日在位于弗吉尼亚州的美国国防部大楼举行会谈。在会谈开场发言中，双方一致认为，韩美两国作为血盟，一直保持着牢固的同盟关系， ...]]></summary>
-    <published>2026-12-16T10:26:42+00:00</published>
+    <link href="https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91564"/>
+    <summary><![CDATA[韩国国际广播电台报道：韩国总统李在明在出席于美国迈阿密举行的二十国集团（G20）领导人峰会期间，当地时间15日同中国国家主席习近平举行了约16分钟的单独会晤。韩国总统府青瓦台总统秘书室宣传沟通首席秘书成耆洪发表书面简报介绍了上述情况。他表示，李在明强调，要使韩中关系发展势头保持稳 ...]]></summary>
+    <published>2026-12-16T09:42:10+00:00</published>
+  </entry>
+  <entry>
+    <id>https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91568</id>
+    <title><![CDATA[韩国上月就业人数增加9.4万人 青年就业率创2020年以来新低]]></title>
+    <updated>2026-12-16T11:24:44+00:00</updated>
+    <content type="html"><![CDATA[<p>韩国国际广播电台报道：韩国上月就业人数增加规模降至10万人以下，创近五个月来最低水平。青年就业率创近六年来同期最低水平。韩国国家数据处16日发布的11月就业动向显示，上月韩国就业总人数为2913.9万人，较去年同月增加9.4万人。就业人数增加规模从7月至10月连续四个月保 ...
+</p>
+<p>《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
+</p>
+<hr/>
+<p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
+</p>
+<p align="center"><img alt="《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&amp;q=75"/>
+</p>]]></content>
+    <link href="https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91568"/>
+    <summary><![CDATA[韩国国际广播电台报道：韩国上月就业人数增加规模降至10万人以下，创近五个月来最低水平。青年就业率创近六年来同期最低水平。韩国国家数据处16日发布的11月就业动向显示，上月韩国就业总人数为2913.9万人，较去年同月增加9.4万人。就业人数增加规模从7月至10月连续四个月保 ...]]></summary>
+    <published>2026-12-16T11:24:44+00:00</published>
   </entry>
 </feed>

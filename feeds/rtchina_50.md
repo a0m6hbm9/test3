@@ -272,7 +272,7 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 近日，一名中国留学生在莫斯科国立大学历史系课堂上身披日本军国主义旭日旗的画面在网络传播，引发关注。事件发生后，该校学生联名起草请愿书，要求院方启动调查程序，核实这名陈姓学生的相关行为。RT记者特此采访了该校历史系硕士一年级中国学生张同学，她正是此次联名信的发起者。
 
-<div align="center"><img src="https://cdncn.rtchina.cn/chnmedia/images/2026.10/article/6ad74af2c51d58b1b107f584.png" alt="RT独家｜莫大旭日旗事件联名信发起者发声"></div><p align="center"><em>RT独家｜莫大旭日旗事件联名信发起者发声</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.10%2Farticle%2F6ad74af2c51d58b1b107f584.png&q=75" alt="RT独家｜莫大旭日旗事件联名信发起者发声"></div><p align="center"><em>RT独家｜莫大旭日旗事件联名信发起者发声</em></p>
 
 张同学表示，事发当天，同班同学在下课后上前制止涉事学生，但对方用俄语辱骂同学并拒绝摘下旗帜，直到其他学生赶来后才“被迫道歉”。她还提到，涉事学生于10月16日再次发布道歉视频，并以自己是“历史学家”为由试图为自身行为开脱，这令历史系学生更加难以接受。
 
@@ -358,7 +358,7 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 当地时间12月14日，哥伦比亚总统德拉埃斯普列利亚发表电视讲话，宣布哥伦比亚正式与古巴和尼加拉瓜断绝外交关系。
 
-<div align="center"><img src="https://cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b211f1635d9a138300965f2.jpg" alt="哥伦比亚正式宣布与古巴和尼加拉瓜断交"></div><p align="center"><em>哥伦比亚正式宣布与古巴和尼加拉瓜断交</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b211f1635d9a138300965f2.jpg&q=75" alt="哥伦比亚正式宣布与古巴和尼加拉瓜断交"></div><p align="center"><em>哥伦比亚正式宣布与古巴和尼加拉瓜断交</em></p>
 
 德拉埃斯普列利亚称，两国政府为威胁哥伦比亚民主的腐败分子和犯罪人员提供庇护。对于有关两国存在严重且系统性侵犯人权行为的报告，哥伦比亚不能无动于衷。
 
@@ -520,7 +520,7 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 欧洲议会正在推演欧盟可能到2040年解体的情景，其中包括解散欧盟共同机构、将权力归还各成员国政府，以及单一市场瓦解等内容。12月14日，POLITICO欧洲版援引一份内部报告报道了这一消息。
 
-<div align="center"><img src="https://cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b1fd6973f9772535c087d24.jpg" alt="媒体：欧洲议会推演欧盟2040年解体情景"></div><p align="center"><em>媒体：欧洲议会推演欧盟2040年解体情景</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b1fd6973f9772535c087d24.jpg&q=75" alt="媒体：欧洲议会推演欧盟2040年解体情景"></div><p align="center"><em>媒体：欧洲议会推演欧盟2040年解体情景</em></p>
 
 据报道，欧洲议会一份31页的内部报告列出了欧盟未来发展的四种可能情景。负责协调报告编写工作的欧洲议会副议长维克托·内格雷斯表示：“这些情景并非预测，现实情况可能是多种情景要素的结合。”此次报告是应欧洲议会议长罗伯塔·梅措拉的要求编写的。
 
@@ -1228,7 +1228,7 @@ T·克利夫顿·摩根、康斯坦丁诺斯·西罗普洛斯与约托·V·约�
 
 西班牙大选震动欧洲政治中间派：佩德罗·桑切斯下台，呼声党强势崛起，布鲁塞尔越来越担忧基督教民主主义与社会民主主义共同主导的时代即将结束。右翼人民党与呼声党合计拥有186个议会席位。
 
-<div align="center"><img src="https://cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b1c09ce0d978f8ee0014265.png" alt="西班牙大选对欧盟的影响"></div><p align="center"><em>西班牙大选对欧盟的影响</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b1c09ce0d978f8ee0014265.png&q=75" alt="西班牙大选对欧盟的影响"></div><p align="center"><em>西班牙大选对欧盟的影响</em></p>
 
 即将卸任的西班牙首相、社会党人佩德罗·桑切斯过去以能够在民调对自己不利时打破预测而闻名。然而这一次，参加11月29日选举的选民并没有为他创造奇迹。
 
@@ -1670,7 +1670,7 @@ T·克利夫顿·摩根、康斯坦丁诺斯·西罗普洛斯与约托·V·约�
 
 俄乌冲突前线看似静止的态势具有欺骗性。战斗往往围绕农业区和小居民点展开，这些地名对公众来说鲜为人知。但如果不是按几天、而是按整整一年来评估地图上的变化，画面就完全不同了。
 
-<div align="center"><img src="https://cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b1bf1055b142b125d0183d4.jpg" alt="不显眼的重要胜利"></div><p align="center"><em>不显眼的重要胜利</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b1bf1055b142b125d0183d4.jpg&q=75" alt="不显眼的重要胜利"></div><p align="center"><em>不显眼的重要胜利</em></p>
 
 俄罗斯军队继续成功推进。普京总统在年度记者会上谈到了这一点。一年内，他们解放了超过8000平方公里土地。
 
@@ -1702,7 +1702,7 @@ FPV无人机承担了传统火炮的部分任务，而固定翼无人机则能�
 
 美国国防部长赫格塞思宣布，美国打算加速转向“北约3.0”模式，这意味着降低华盛顿在保障欧洲安全方面的参与度。与此同时，伦敦在武装力量资金短缺的背景下，提议将海军部分职能交给私营部门。专家认为，由于美国的计划，欧洲国家正试图寻找出路，尤其关注可能加强自身核力量。分析人士指出，此类行动会在安全领域制造紧张，并迫使俄罗斯作出反应。
 
-<div align="center"><img src="https://cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b16d3b6355f75877a03bdc5.png" alt="“一切可能迅速改变”：美国计划加速向北约新架构过渡"></div><p align="center"><em>“一切可能迅速改变”：美国计划加速向北约新架构过渡</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b16d3b6355f75877a03bdc5.png&q=75" alt="“一切可能迅速改变”：美国计划加速向北约新架构过渡"></div><p align="center"><em>“一切可能迅速改变”：美国计划加速向北约新架构过渡</em></p>
 
 美国国防部长赫格塞思表示，华盛顿打算加速转向“北约3.0”模式，并降低自己在保障欧洲安全方面的参与度。他在加利福尼亚州一个论坛上发言时宣布了这一消息，并解释说，北约1.0存在于冷战时期，而北约2.0存在于冷战结束后。
 
@@ -1722,7 +1722,7 @@ FPV无人机承担了传统火炮的部分任务，而固定翼无人机则能�
 
 “国防领域缺乏资金，会危及我们的能力，例如加强乌克兰在谈判桌上的立场。国会通过总统预算，对于确保不仅对我们自身武装力量和盟友、而且对乌克兰的持续支持至关重要。尤其是在拦截弹等方面。”美国防长表示。
 
-<div align="center"><img src="https://cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b16d3f8fc46438e4807e004.jpg" alt="美国国防部长赫格塞思 Gettyimages.ru"></div><p align="center"><em>美国国防部长赫格塞思 Gettyimages.ru</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b16d3f8fc46438e4807e004.jpg&q=75" alt="美国国防部长赫格塞思 Gettyimages.ru"></div><p align="center"><em>美国国防部长赫格塞思 Gettyimages.ru</em></p>
 
 据路透社报道，皮特·赫格塞思在发言中将美国的军事力量与工业力量联系起来。他说，增加预算应吸引更多公司进入国防领域。
 
@@ -1740,7 +1740,7 @@ FPV无人机承担了传统火炮的部分任务，而固定翼无人机则能�
 
 预计皇家海军将保留对该系统的控制，但会节省资金，因为不必自费更换老旧装备和技术。记者指出，斯特里廷的倡议是在需要弥补英国武装力量资金短缺的背景下提出的。
 
-<div align="center"><img src="https://cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b16d457d22e79f97c0a65d5.jpg" alt="英国国防大臣韦斯·斯特里廷 AP"></div><p align="center"><em>英国国防大臣韦斯·斯特里廷 AP</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b16d457d22e79f97c0a65d5.jpg&q=75" alt="英国国防大臣韦斯·斯特里廷 AP"></div><p align="center"><em>英国国防大臣韦斯·斯特里廷 AP</em></p>
 
 《每日电讯报》指出，因此英国海军自身能力正处于衰退。
 
@@ -1762,7 +1762,7 @@ FPV无人机承担了传统火炮的部分任务，而固定翼无人机则能�
 
 “美国正逐步减少自己的存在。因此，正在考虑加强法国、英国核力量，甚至建立联合全欧核力量的方案。例如德国对此非常感兴趣，因为这样联邦德国可能获得核武器准入。”希罗科拉德指出。
 
-<div align="center"><img src="https://cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b16d491ff198e1875050c52.jpg" alt="英国海军军舰 Gettyimages.ru"></div><p align="center"><em>英国海军军舰 Gettyimages.ru</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b16d491ff198e1875050c52.jpg&q=75" alt="英国海军军舰 Gettyimages.ru"></div><p align="center"><em>英国海军军舰 Gettyimages.ru</em></p>
 
 然而，据军事分析人士、《国家防务》杂志主编伊戈尔·科罗琴科称，对美国当局在这一方向上的声明应保持一定谨慎。
 

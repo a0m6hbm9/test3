@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title><![CDATA[ABC News English（澳洲廣播公司英文）]]></title>
-  <updated>2026-12-16T07:38:55+00:00</updated>
+  <updated>2026-12-16T08:32:24+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -11,8 +11,42 @@
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
   <entry>
+    <id>https://www.abc.net.au/news/2026-12-16/influencer-lilyjays-trail-of-deception-crosses-globe/107446596</id>
+    <title><![CDATA[We tracked influencer Lily Jay’s trail of deceit across the world]]></title>
+    <updated>2026-12-16T08:32:24+00:00</updated>
+    <author>
+      <name>Matt Martino, Cherine Yazbeck, Lucy Carter, Michael Workman, and Maryanne Taouk</name>
+    </author>
+    <content type="html"><![CDATA[<p>Australian influencer Lily Jay claimed to establish a new camp feeding refugees in Lebanon. But an ABC NEWS Verify investigation has revealed a very different story about her charity's activities, as well as allegations of criminal activity.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-16/influencer-lilyjays-trail-of-deception-crosses-globe/107446596"/>
+    <summary><![CDATA[Australian influencer Lily Jay claimed to establish a new camp feeding refugees in Lebanon. But an ABC NEWS Verify investigation has revealed a very different story about her charity's activities, as well as allegations of criminal activity.]]></summary>
+    <category term="Influencers"/>
+    <published>2026-12-16T08:32:24+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-16/aboriginal-land-rights-act-nt-50-years-land-councils/107503982</id>
+    <title><![CDATA[A hard fight and a powerful legacy: 50 years of the NT Land Rights Act]]></title>
+    <updated>2026-12-16T08:10:31+00:00</updated>
+    <author>
+      <name>Elsie Lange and Emma Masters</name>
+    </author>
+    <content type="html"><![CDATA[<p>Fifty years ago today, the Aboriginal Land Rights (Northern Territory) Act was passed by federal parliament after decades of struggle. Its legacy has reshaped history and the lives of Indigenous Territorians, legally, culturally and economically.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-16/aboriginal-land-rights-act-nt-50-years-land-councils/107503982"/>
+    <summary><![CDATA[Fifty years ago today, the Aboriginal Land Rights (Northern Territory) Act was passed by federal parliament after decades of struggle. Its legacy has reshaped history and the lives of Indigenous Territorians, legally, culturally and economically.]]></summary>
+    <category term="Land Rights"/>
+    <category term="Native Title"/>
+    <category term="Indigenous Australians"/>
+    <category term="History"/>
+    <category term="Rural and Remote Communities"/>
+    <category term="Government Policy"/>
+    <category term="Anniversaries"/>
+    <published>2026-12-16T08:10:31+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.abc.net.au/news/2026-12-16/sa-dachshund-adelaide-hills-missing-pile-of-sticks-with-puppies/107507794</id>
-    <title><![CDATA[CFS rescue newborn dachshund puppies from pile of sticks]]></title>
+    <title><![CDATA[CFS rescues newborn dachshund puppies from pile of sticks]]></title>
     <updated>2026-12-16T07:38:55+00:00</updated>
     <author>
       <name>Eva Blandis</name>
@@ -27,7 +61,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-16/sea-sponge-mats-project-fremantle-walyalup-bridge/107507428</id>
-    <title><![CDATA[Beneath Fremantle's new $596m bridge, marine life is reforming]]></title>
+    <title><![CDATA[Beneath Fremantle's new $596m bridge, marine life is re-forming]]></title>
     <updated>2026-12-16T07:20:48+00:00</updated>
     <author>
       <name>Pip Waller</name>
@@ -59,7 +93,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-16/trump-says-us-willing-to-export-more-chips-to-china/107501932</id>
-    <title><![CDATA[More US chips for China but little else on menu at Trump-Xi G20 dinner]]></title>
+    <title><![CDATA[US does not support ‘actions of Taiwan’s leadership’, China says after Trump meeting]]></title>
     <updated>2026-12-16T07:13:41+00:00</updated>
     <author>
       <name>Xiaoning Mo</name>
@@ -135,6 +169,9 @@
     <id>https://www.abc.net.au/news/2026-12-16/woolworths-delays-online-shopping-restart-until-2027/107501788</id>
     <title><![CDATA[Woolworths delays online shopping restart until 2027]]></title>
     <updated>2026-12-16T06:35:13+00:00</updated>
+    <author>
+      <name>Rachel Jewell</name>
+    </author>
     <content type="html"><![CDATA[<p>Woolworths says its online shopping ‌services will not resume until the ‌new year following cyber attacks ‌in early ‌December.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-16/woolworths-delays-online-shopping-restart-until-2027/107501788"/>
@@ -277,10 +314,10 @@
     <author>
       <name>Rachel Jewell</name>
     </author>
-    <content type="html"><![CDATA[<p>The royal couple are honouring a seasonal royal tradition, with their family card featuring their children.
+    <content type="html"><![CDATA[<p>The royal couple are honouring a seasonal royal tradition, with the family card featuring their children.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-16/prince-harry-and-meghan-release-family-christmas-card/107507290"/>
-    <summary><![CDATA[The royal couple are honouring a seasonal royal tradition, with their family card featuring their children.]]></summary>
+    <summary><![CDATA[The royal couple are honouring a seasonal royal tradition, with the family card featuring their children.]]></summary>
     <category term="Royalty"/>
     <published>2026-12-16T06:00:56+00:00</published>
   </entry>
@@ -356,33 +393,5 @@
     <summary><![CDATA[The group Byron Haddow was with discovered him unconscious in the deep end of the pool after almost 12 hours of partying.]]></summary>
     <category term="Courts"/>
     <published>2026-12-16T04:36:01+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-16/stark-contrasts-emerge-among-trump-xi-at-g20-summit/107506056</id>
-    <title><![CDATA[China sees its chance as Trump disrupts the world order]]></title>
-    <updated>2026-12-16T04:03:51+00:00</updated>
-    <author>
-      <name>John Lyons</name>
-    </author>
-    <content type="html"><![CDATA[<p>This week's G20 meeting reveals the stark differences between US President Donald Trump and Chinese President Xi Jinping's visions for the future, writes Americas editor John Lyons.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-16/stark-contrasts-emerge-among-trump-xi-at-g20-summit/107506056"/>
-    <summary><![CDATA[This week's G20 meeting reveals the stark differences between US President Donald Trump and Chinese President Xi Jinping's visions for the future, writes Americas editor John Lyons.]]></summary>
-    <category term="World Politics"/>
-    <published>2026-12-16T04:03:51+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-16/christian-jack-joseph-pleads-not-guilty-fremantle-manslaughter/107506940</id>
-    <title><![CDATA[Young Perth doctor denies manslaughter after night out ended in man's death]]></title>
-    <updated>2026-12-16T04:00:08+00:00</updated>
-    <author>
-      <name>Samantha Goerling</name>
-    </author>
-    <content type="html"><![CDATA[<p>Christian Jack Joseph pleads not guilty to killing a 63-year-old man who he allegedly pinned to the ground and placed in a chokehold after a night out in Fremantle.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-16/christian-jack-joseph-pleads-not-guilty-fremantle-manslaughter/107506940"/>
-    <summary><![CDATA[Christian Jack Joseph pleads not guilty to killing a 63-year-old man who he allegedly pinned to the ground and placed in a chokehold after a night out in Fremantle.]]></summary>
-    <category term="Crime"/>
-    <published>2026-12-16T04:00:08+00:00</published>
   </entry>
 </feed>

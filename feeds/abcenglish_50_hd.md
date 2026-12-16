@@ -1,4 +1,24 @@
-### CFS rescue newborn dachshund puppies from pile of sticks
+### We tracked influencer Lily Jay’s trail of deceit across the world
+
+*2026-12-16 08:32｜Matt Martino, Cherine Yazbeck, Lucy Carter, Michael Workman, and Maryanne Taouk*
+
+Australian influencer Lily Jay claimed to establish a new camp feeding refugees in Lebanon. But an ABC NEWS Verify investigation has revealed a very different story about her charity's activities, as well as allegations of criminal activity.
+
+標籤：Influencers
+
+
+---
+### A hard fight and a powerful legacy: 50 years of the NT Land Rights Act
+
+*2026-12-16 08:10｜Elsie Lange and Emma Masters*
+
+Fifty years ago today, the Aboriginal Land Rights (Northern Territory) Act was passed by federal parliament after decades of struggle. Its legacy has reshaped history and the lives of Indigenous Territorians, legally, culturally and economically.
+
+標籤：Land Rights、Native Title、Indigenous Australians、History、Rural and Remote Communities、Government Policy、Anniversaries
+
+
+---
+### CFS rescues newborn dachshund puppies from pile of sticks
 
 *2026-12-16 07:38｜Eva Blandis*
 
@@ -8,7 +28,7 @@ An Adelaide Hills family feared the worst when their pregnant dachshund went mis
 
 
 ---
-### Beneath Fremantle's new $596m bridge, marine life is reforming
+### Beneath Fremantle's new $596m bridge, marine life is re-forming
 
 *2026-12-16 07:20｜Pip Waller*
 
@@ -28,7 +48,7 @@ Lawyers for Darwin-based federal MP Luke Gosling will be able to cross-examine t
 
 
 ---
-### More US chips for China but little else on menu at Trump-Xi G20 dinner
+### US does not support ‘actions of Taiwan’s leadership’, China says after Trump meeting
 
 *2026-12-16 07:13｜Xiaoning Mo*
 
@@ -80,7 +100,7 @@ This is the image Ryan Bayldon-Lumsden's defence team chose to show the jury to 
 ---
 ### Woolworths delays online shopping restart until 2027
 
-*2026-12-16 06:35*
+*2026-12-16 06:35｜Rachel Jewell*
 
 Woolworths says its online shopping ‌services will not resume until the ‌new year following cyber attacks ‌in early ‌December.
 
@@ -172,7 +192,7 @@ Victim impact statement excerpts from a couple subjected to a home invasion and 
 
 *2026-12-16 06:00｜Rachel Jewell*
 
-The royal couple are honouring a seasonal royal tradition, with their family card featuring their children.
+The royal couple are honouring a seasonal royal tradition, with the family card featuring their children.
 
 標籤：Royalty
 
@@ -225,23 +245,3 @@ Magistrate Jane Campbell says she finds it hard to see on what basis the accused
 The group Byron Haddow was with discovered him unconscious in the deep end of the pool after almost 12 hours of partying.
 
 標籤：Courts
-
-
----
-### China sees its chance as Trump disrupts the world order
-
-*2026-12-16 04:03｜John Lyons*
-
-This week's G20 meeting reveals the stark differences between US President Donald Trump and Chinese President Xi Jinping's visions for the future, writes Americas editor John Lyons.
-
-標籤：World Politics
-
-
----
-### Young Perth doctor denies manslaughter after night out ended in man's death
-
-*2026-12-16 04:00｜Samantha Goerling*
-
-Christian Jack Joseph pleads not guilty to killing a 63-year-old man who he allegedly pinned to the ground and placed in a chokehold after a night out in Fremantle.
-
-標籤：Crime

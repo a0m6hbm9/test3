@@ -136,7 +136,7 @@
 
 * 分析
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
+<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=1200&ssl=1&quality=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
 
 10:21, 16 12月 2026
 
@@ -170,7 +170,7 @@
 
 * 分析
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
+<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=1200&ssl=1&quality=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
 
 21:25, 15 12月 2026
 
@@ -190,6 +190,8 @@
 
 达娜 努尔巴克提 编译
 
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=1200&ssl=1&quality=75" alt="Image 9: 达娜 努尔巴克提"></div><p align="center"><em>Image 9: 达娜 努尔巴克提</em></p>
+
 
 ---
 ### 下一届G20峰会将于2027年11月在曼彻斯特举行
@@ -200,7 +202,7 @@
 
 * 分析
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
+<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=1200&ssl=1&quality=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
 
 03:22, 16 12月 2026
 
@@ -430,7 +432,7 @@ AWS Outposts是一套全托管解决方案，可将亚马逊云科技的基础�
 
 * 分析
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
+<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=1200&ssl=1&quality=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
 
 12:32, 16 12月 2026
 
@@ -456,7 +458,7 @@ AWS Outposts是一套全托管解决方案，可将亚马逊云科技的基础�
 
 * 分析
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
+<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=1200&ssl=1&quality=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
 
 04:30, 16 12月 2026
 
@@ -483,6 +485,8 @@ AWS Outposts是一套全托管解决方案，可将亚马逊云科技的基础�
 最后，哈萨克斯坦总统和英国首相确认有兴趣加强两国战略伙伴关系，并同意在双方方便的时候组织互访。
 
 木合塔尔 哈力木拉 编译
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/a39d226e-4ede-4ddd-8666-75d8f7071021.webp?w=1200&ssl=1&quality=75" alt="Image 9: 木合塔尔 哈力木拉"></div><p align="center"><em>Image 9: 木合塔尔 哈力木拉</em></p>
 
 
 ---
@@ -938,13 +942,7 @@ Photo credit: Soltan Zheksenbekov/Qazinform News Agency
 ---
 ### 迈阿密G20峰会将为跨里海电力走廊建设带来哪些新机遇？
 
-*2026-12-14 11:52｜木合塔尔 木拉提*
-
-（哈萨克国际通讯社讯）应美国总统唐纳德·特朗普邀请，哈萨克斯坦、乌兹别克斯坦和阿塞拜疆三国总统将出席12月14日至15日在美国迈阿密举行的二十国集团（G20）峰会。中亚问题专家罗伯特·M·卡特勒（Robert M. Cutler）博士认为，三国可借此机会推动与欧洲合作伙伴就建设跨里海电力走廊展开进一步磋商，为中亚绿色电力进入欧洲市场创造条件。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261215024902im_%2Fhttps%3A%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-14%2F85146dad-75b4-4913-a51b-7a5ad11b57a7.avif&q=75" alt="флаги Казахстана, Узбекистана, Азербайджана, США"></div><p align="center"><em>флаги Казахстана, Узбекистана, Азербайджана, США</em></p>
-
-Коллаж: Kazinform
+*2026-12-14 11:52*
 
 美国将保障能源供应的可负担性和可靠性列为其担任G20轮值主席国期间的优先事项之一。今年9月，在美国休斯敦举行的G20能源部长会议结束后，主席国发表声明，明确将跨国电网互联列为加强能源安全的重要手段之一。
 
@@ -1182,7 +1180,7 @@ NASA的主要业务领域包括：
 
 * 分析
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 7: 35"></div><p align="center"><em>Image 7: 35</em></p>
+<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=1200&ssl=1&quality=75" alt="Image 7: 35"></div><p align="center"><em>Image 7: 35</em></p>
 
 10:43, 16 12月 2026
 
@@ -1210,7 +1208,7 @@ NASA的主要业务领域包括：
 
 * 分析
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 7: 35"></div><p align="center"><em>Image 7: 35</em></p>
+<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=1200&ssl=1&quality=75" alt="Image 7: 35"></div><p align="center"><em>Image 7: 35</em></p>
 
 17:21, 15 12月 2026
 
@@ -1230,7 +1228,7 @@ Photo credit: Akimat of Astana
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 10: 达娜 努尔巴克提"></div><p align="center"><em>Image 10: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=1200&ssl=1&quality=75" alt="Image 10: 达娜 努尔巴克提"></div><p align="center"><em>Image 10: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -1242,7 +1240,7 @@ Photo credit: Akimat of Astana
 
 * 分析
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
+<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=1200&ssl=1&quality=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
 
 11:32, 15 12月 2026
 
@@ -1280,7 +1278,7 @@ Photo credit: Akimat of Astana
 
 * 分析
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 7: 35"></div><p align="center"><em>Image 7: 35</em></p>
+<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=1200&ssl=1&quality=75" alt="Image 7: 35"></div><p align="center"><em>Image 7: 35</em></p>
 
 22:25, 15 12月 2026
 
@@ -1298,6 +1296,52 @@ Photo credit: Akimat of Astana
 
 
 ---
+### 叙利亚邀请哈萨克斯坦参与经济重建 哈方提议将中间走廊延伸至叙利亚港口
+
+*2026-12-15 15:12*
+
+15:12, 15 12月 2026
+
+（哈萨克国际通讯社讯）据哈萨克斯坦贸易和一体化部消息，叙利亚邀请哈萨克斯坦企业参与其经济重建项目。双方就扩大双边贸易、加强工业合作、促进投资及完善交通物流体系等议题展开磋商。哈方还提出依托跨里海国际运输路线，建立连接中亚与地中海地区的国际运输通道。
+
+12月14日，哈萨克斯坦贸易和一体化部长阿尔曼·沙卡利耶夫（Арман Шаққалиев）率哈萨克斯坦首个赴叙利亚经贸代表团抵达大马士革，开展工作访问。
+
+访问期间，沙卡利耶夫出席了哈萨克斯坦—叙利亚商务论坛开幕式，并分别同叙利亚工业、国内贸易和消费者权益保护部长、经济和对外贸易部长、财政部长及交通部长举行双边会谈，同时会见了叙利亚商会联合会负责人。
+
+目前，叙利亚政府已着手推进国家经济重建，保障粮食安全、恢复工业企业生产及推进基础设施现代化是其优先任务。
+
+据世界银行估算，叙利亚重建所需资金超过1500亿美元。联合国粮食及农业组织（FAO）预测，叙利亚每年谷物进口需求约为300万吨。
+
+2026年1—10月，哈萨克斯坦与叙利亚双边贸易额约为30万美元。目前的贸易规模尚未充分体现两国经济合作潜力，而叙利亚经济重建为双方拓展贸易与投资合作带来了新的机遇。
+
+作为全球十大粮食出口国之一，哈萨克斯坦拥有较为完善的工业生产基础，愿向叙利亚长期供应粮食、面粉、植物油、轧制金属产品、变压器、电缆及管材等产品。
+
+> 哈萨克斯坦视叙利亚为中东地区的重要合作伙伴，并支持叙利亚人民为重建国家、恢复经济及工业生产能力所作出的努力。我们愿成为叙利亚的长期合作伙伴，而非一次性供应商，为叙利亚工业重建作出贡献。——沙卡利耶夫说。
+
+叙利亚工业、国内贸易和消费者权益保护部长巴塞尔·阿卜杜勒·阿齐兹·阿卜杜勒·汉南表示，叙方有意扩大对哈萨克斯坦的出口，并进一步丰富双边贸易商品种类。
+
+> 此次访问将为两国工商界深化合作注入强劲动力。目前，双边贸易主要以哈萨克斯坦向叙利亚出口商品为主。与此同时，叙利亚拥有较为发达的纺织工业，橄榄油也是我国传统出口商品之一。——汉南说。
+
+除扩大双边商品贸易外，哈萨克斯坦还希望加强工业合作，包括在叙利亚阿德拉和哈西亚工业园区实施联合项目。沙卡利耶夫建议叙方制定优先合作项目及市场所需产品清单，以便吸引哈萨克斯坦企业参与相关项目。
+
+为便利两国商品进入彼此市场，哈方还提议在技术监管和计量领域建立主管部门之间的直接合作机制，并就产品合格认证证书、实验室检测结果及清真认证文件的相互认可问题开展研究。
+
+在同叙利亚经济和对外贸易部长艾哈迈德·拉瓦德·穆罕默德·巴沙尔·拉马丹举行的会谈中，双方重点讨论了改善营商环境及促进投资活动等问题。
+
+> 我们正在加快经济发展步伐。今年，我国经济实现了12%的增长。目前，两国双边贸易规模仍然较小，但此次访问为扩大贸易创造了有利条件。我们需要进一步加快双边合作步伐，而此次访问将有助于实现这一目标。——拉马丹说。
+
+沙卡利耶夫还同叙利亚财政部长穆罕默德·亚斯尔·巴尔尼耶就外贸业务的金融保障问题交换了意见。
+
+沙卡利耶夫指出，叙利亚为稳定金融体系及恢复与国际金融机构合作所采取的措施具有重要意义，并强调，金融体系的稳定性和跨境结算的可预见性是推动双边贸易发展的重要条件。
+
+建立连接中亚与地中海地区的运输物流通道，也是此次访问期间双方讨论的重要议题之一。
+
+哈萨克斯坦提议充分利用跨里海国际运输路线（中间走廊）的运输潜力，开辟经哈萨克斯坦阿克套港和库雷克港，途经阿塞拜疆、格鲁吉亚及土耳其，最终通往叙利亚拉塔基亚港和塔尔图斯港的国际运输通道。
+
+数据显示，2025年，跨里海国际运输路线货运量达470万吨，预计2026年将进一步增至550万吨。
+
+
+---
 ### 哈萨克斯坦成为乌兹别克斯坦主要外国游客来源国之一
 
 *2026-12-15 20:56*
@@ -1306,7 +1350,7 @@ Photo credit: Akimat of Astana
 
 * 分析
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
+<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=1200&ssl=1&quality=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
 
 20:56, 15 12月 2026
 
@@ -1326,7 +1370,7 @@ Photo credit: Yuz.uz
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 9: 达娜 努尔巴克提"></div><p align="center"><em>Image 9: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=1200&ssl=1&quality=75" alt="Image 9: 达娜 努尔巴克提"></div><p align="center"><em>Image 9: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -1400,7 +1444,7 @@ Photo credit: Yuz.uz
 
 * 分析
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
+<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=1200&ssl=1&quality=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
 
 19:54, 15 12月 2026
 
@@ -1428,7 +1472,7 @@ Photo credit: Yuz.uz
 
 * 分析
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
+<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=1200&ssl=1&quality=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
 
 16:50, 15 12月 2026
 
@@ -1500,7 +1544,7 @@ Photo credit: Yuz.uz
 
 * 分析
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
+<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=1200&ssl=1&quality=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
 
 07:45, 15 12月 2026
 
@@ -1572,7 +1616,7 @@ Photo credit: Yuz.uz
 
 * 分析
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
+<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=1200&ssl=1&quality=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
 
 07:26, 11 12月 2026
 
@@ -1864,7 +1908,7 @@ Photo credit: Yuz.uz
 
 * 分析
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
+<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=1200&ssl=1&quality=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
 
 04:02, 16 12月 2026
 
@@ -1898,7 +1942,7 @@ Photo credit: Yuz.uz
 
 * 分析
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
+<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=1200&ssl=1&quality=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
 
 03:40, 16 12月 2026
 
@@ -1932,7 +1976,7 @@ Photo credit: Yuz.uz
 
 * 分析
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
+<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=1200&ssl=1&quality=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
 
 02:55, 16 12月 2026
 
@@ -2110,7 +2154,7 @@ Photo credit: Yuz.uz
 
 * 分析
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
+<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=1200&ssl=1&quality=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
 
 00:27, 16 12月 2026
 
@@ -2174,7 +2218,7 @@ Photo credit: Yuz.uz
 
 * 分析
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
+<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=1200&ssl=1&quality=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
 
 14:45, 10 8月 2026
 
@@ -2246,7 +2290,7 @@ Photo credit: Yuz.uz
 
 * 分析
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
+<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=1200&ssl=1&quality=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
 
 08:54, 27 7月 2026
 
@@ -2278,7 +2322,7 @@ Photo credit: Yuz.uz
 
 * 分析
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
+<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=1200&ssl=1&quality=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
 
 13:23, 26 7月 2026
 
@@ -2326,7 +2370,7 @@ Photo credit: Yuz.uz
 
 * 分析
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
+<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=1200&ssl=1&quality=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
 
 12:55, 23 7月 2026
 
@@ -2349,25 +2393,3 @@ Photo credit: Yuz.uz
 分析人士指出，新关税措施不仅将影响巴西出口企业，也将增加美国进口商的采购成本。美国企业可能需要以更高价格采购巴西商品，或寻找新的供应来源。而对于巴西企业而言，如何维持美国市场份额并加快开拓其他国际市场，将成为当前面临的重要挑战。
 
 木合塔尔 木拉提 编译
-
-
----
-### 委内瑞拉发生3例汉坦病毒死亡病例
-
-*2026-07-22 14:44｜达娜 努尔巴克提*
-
-（哈萨克国际通讯社讯）委内瑞拉卫生部21日证实，该国东北部安索阿特吉州已有3人因感染汉坦病毒死亡，目前相关部门已就事件展开全面调查。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261010023527im_%2Fhttps%3A%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-07-22%2Ffb54241b-abec-4337-b5b7-9b731eaaf5d8.webp&q=75" alt="委内瑞拉发生3例汉坦病毒死亡病例"></div><p align="center"><em>委内瑞拉发生3例汉坦病毒死亡病例</em></p>
-
-Фото: Anadolu
-
-据委内瑞拉卫生部发布的声明，3名死者均被确诊感染汉坦病毒，但官方未公布其身份及年龄等信息。卫生部门表示，正在对事件具体情况进行深入调查，并将在调查结束后公布结果。
-
-此外，委内瑞拉西部巴里纳斯州近日还有两名医务人员死亡。目前，两起死亡病例的具体原因仍在调查中。
-
-委内瑞拉卫生部强调，巴里纳斯州两名医务人员死亡事件与安索阿特吉州已确认的汉坦病毒感染病例没有关联，属于两起独立事件。目前，没有证据表明该病毒在委内瑞拉存在人际传播。
-
-卫生部门指出，汉坦病毒主要通过接触受感染啮齿动物的尿液、粪便或唾液传播，尤其多见于农村和农业地区。
-
-Legacy multi-author rendering via news.Authors removed

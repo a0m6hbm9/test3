@@ -1,10 +1,24 @@
+### 2026年下龙国际帆船赛将在巡洲国际邮轮港举行
+
+*2026-12-16 14:55｜新闻 - 广宁报纸*
+
+（本报讯）12月16日至19日，2026年下龙国际帆船赛将在巡洲国际邮轮港举行。
+
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/gA0Dr7RjiMxnYJNfCLwPE8jmMHU1JPThmLDvmUp70oHTB83NHsuO-z1NR2XfvwKB248kqmORQB5-OodisjuDrg/anh.jpg.webp?w=1200&ssl=1&quality=75"></div>
+
+下龙入选2026年越南搜索热度增长最快的旅游目的地榜单
+
+標籤：球帆船赛
+
+
+---
 ### “广宁—广西：欢聚一堂，共放光彩”文艺演出将于12月18日举行
 
 *2026-12-15 15:55｜更新：2026-12-15 15:58｜新闻 - 广宁报纸*
 
 (本报讯）12月18日晚，“广宁—广西：欢聚一堂，共放光彩”文艺演出将在广宁市规划会展宫举行。这是越南广宁与中国广西壮族自治区共同举办的一场文化艺术交流活动，旨在增进两地人民之间的相互了解和友谊，深化双方交流合作。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/3onda0qXLujhq17Hgbfd7-TVtdqE8WjBaM81A4LEiskj3A3lQJPb-oDr_9JE5kUhLKJ1UwZ51YRLbo8t0Pu2gw/img-4313-11zon.jpg.avif?w=1200&ssl=1&quality=75" alt="越南广宁报暨广播电视同中国广西日报传媒集团开展交流座谈"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F3onda0qXLujhq17Hgbfd7-TVtdqE8WjBaM81A4LEiskj3A3lQJPb-oDr_9JE5kUhLKJ1UwZ51YRLbo8t0Pu2gw%2Fimg-4313-11zon.jpg.avif&q=75" alt="越南广宁报暨广播电视同中国广西日报传媒集团开展交流座谈"></div>
 
 越南广宁报暨广播电视同中国广西日报传媒集团开展交流座谈
 
@@ -54,37 +68,23 @@
 
 
 ---
-### 万安橙熟时
+### 广宁市工作代表团赴德国法兰克福交流城市交通发展经验
 
-*2026-12-14 08:57｜新闻 - 广宁报纸*
+*2026-12-16 15:04｜新闻 - 广宁报纸*
 
-(本报讯）年底这几天，越南广宁市云屯特区万安的橙园满园金黄，吸引着游客前来。漫步在果实累累的橙树间，亲手摘下鲜橙，品尝当地风味，在山野间放松身心，都是这个时节值得体验的乐趣。
+(本报讯） 在访问德国期间，12月15日，由越共中央委员、广宁市委书记、市人民议会代表团团长管明强率领的广宁市工作代表团与法兰克福市交通运输与物流厅举行工作会谈，就都市交通网络规划、投资、管理和发展等方面交流经验。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FfeE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRl24KpKJE0PMbIbw5qEEvq0HpOhTts-GPDU6SBffUxfbp7VkwHFTN54B3hbqz1fLgCNjHcwo4RKSAvlC5x8i3H%2F2383531-wtm-4f440de106955520279d3b9f75891a9a.jpg.avif&q=75" alt="《每日电讯报》将下龙湾推荐为2026年东南亚冬季度假的理想目的地之一"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FfeE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRdBgyAbpuJbJw5Py2U6mICw0AxzZmW-pJNROvuH2ELBcuwOm9t-KHuNiUBWJQ5Vc0fmPpn1BUPtc5Cr7wdCJd-1lXuPksNC8GcPSPHGYUJv5QDDqoPXq15U7kI9UYIITF5xOK7iYVXj9yAhPDdD8gP%2F1794026664438-2272128794689624760-1280196919061846260-d2debdcc4957da8f7da13b6113788834.jpg.avif&q=75" alt="越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议"></div>
 
-《每日电讯报》将下龙湾推荐为2026年东南亚冬季度假的理想目的地之一
+越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议
 
-標籤：橙子
-
-
----
-### 农业旅游可持续发展需要各方携手
-
-*2026-12-16 14:57｜新闻 - 广宁报纸*
-
-（本报讯）背上行囊，远离城市的喧嚣，走进乡村和山区，闻一闻泥土的芬芳，体验农家的日常生活：种稻、摘八角、捕鱼……在越南广宁，这些新鲜而独特的体验正逐渐成为农业旅游的新风尚。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FfeE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKR8Qg2k_U7_8Da2feQuRHAW%2Focop.jpg.avif&q=75" alt="2026广宁秋色“一乡一品” （OCOP）产品暨各地特产展销会将于11月10日至15日举行"></div>
-
-2026广宁秋色“一乡一品” （OCOP）产品暨各地特产展销会将于11月10日至15日举行
-
-標籤：农业
+標籤：德国
 
 
 ---
 ### 越南广宁拟承办世界最美海湾协会成立30周年庆祝活动
 
-*2026-12-16 14:56｜更新：2026-12-16 14:57｜新闻 - 广宁报纸*
+*2026-12-16 14:56｜更新：2026-12-16 15:00｜新闻 - 广宁报纸*
 
 （本报讯）12月15日上午，下龙湾—安子山世界自然遗产管理委员会与世界最美海湾协会代表团举行工作会谈。代表团由协会主席布鲁诺·博达尔（Bruno Bodard）率领，双方就拟于2027年4月28日至5月2日在广宁下龙湾举行的协会成立30周年庆祝活动筹备工作交换了意见。
 
@@ -96,17 +96,31 @@
 
 
 ---
-### 2026年下龙国际帆船赛将在巡洲国际邮轮港举行
+### 农业旅游可持续发展需要各方携手
 
-*2026-12-16 14:55｜新闻 - 广宁报纸*
+*2026-12-16 14:57｜新闻 - 广宁报纸*
 
-（本报讯）12月16日至19日，2026年下龙国际帆船赛将在巡洲国际邮轮港举行。
+（本报讯）背上行囊，远离城市的喧嚣，走进乡村和山区，闻一闻泥土的芬芳，体验农家的日常生活：种稻、摘八角、捕鱼……在越南广宁，这些新鲜而独特的体验正逐渐成为农业旅游的新风尚。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/gA0Dr7RjiMxnYJNfCLwPE8jmMHU1JPThmLDvmUp70oHTB83NHsuO-z1NR2XfvwKB248kqmORQB5-OodisjuDrg/anh.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/feE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKR8Qg2k_U7_8Da2feQuRHAW/ocop.jpg.avif?w=1200&ssl=1&quality=75" alt="2026广宁秋色“一乡一品” （OCOP）产品暨各地特产展销会将于11月10日至15日举行"></div>
 
-下龙入选2026年越南搜索热度增长最快的旅游目的地榜单
+2026广宁秋色“一乡一品” （OCOP）产品暨各地特产展销会将于11月10日至15日举行
 
-標籤：球帆船赛
+標籤：农业
+
+
+---
+### 万安橙熟时
+
+*2026-12-14 08:57｜新闻 - 广宁报纸*
+
+(本报讯）年底这几天，越南广宁市云屯特区万安的橙园满园金黄，吸引着游客前来。漫步在果实累累的橙树间，亲手摘下鲜橙，品尝当地风味，在山野间放松身心，都是这个时节值得体验的乐趣。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FfeE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRl24KpKJE0PMbIbw5qEEvq0HpOhTts-GPDU6SBffUxfbp7VkwHFTN54B3hbqz1fLgCNjHcwo4RKSAvlC5x8i3H%2F2383531-wtm-4f440de106955520279d3b9f75891a9a.jpg.avif&q=75" alt="《每日电讯报》将下龙湾推荐为2026年东南亚冬季度假的理想目的地之一"></div>
+
+《每日电讯报》将下龙湾推荐为2026年东南亚冬季度假的理想目的地之一
+
+標籤：橙子
 
 
 ---
@@ -180,27 +194,13 @@
 
 
 ---
-### 广宁市第一届人民议会（2026—2031年任期）第二次会议
-
-*2026-12-08 15:09｜新闻 - 广宁报纸*
-
-（本报讯）越南广宁市第一届人民议会（2026—2031年任期）第二次会议将于12月7日至8日举行，会期两天，审议并通过多项事关全市经济社会发展的重要事项。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FfeE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRdBgyAbpuJbJw5Py2U6mICw0AxzZmW-pJNROvuH2ELBcuwOm9t-KHuNiUBWJQ5Vc0fmPpn1BUPtc5Cr7wdCJd-1lXuPksNC8GcPSPHGYUJv5QDDqoPXq15U7kI9UYIITF5xOK7iYVXj9yAhPDdD8gP%2F1794026664438-2272128794689624760-1280196919061846260-d2debdcc4957da8f7da13b6113788834.jpg.avif&q=75" alt="越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议"></div>
-
-越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议
-
-標籤：会议
-
-
----
 ### 2026年云屯橙子节将于12月13日举行
 
 *2026-12-12 08:13｜更新：2026-12-12 09:37｜新闻 - 广宁报纸*
 
 （本报讯）12月13日，越南广宁市云屯特区人民委员会将举办以“云屯橙香”为主题的2026年云屯橙子节。这项文化旅游活动旨在宣传推广云屯橙子，提升其品牌价值，向橙农致敬，同时推动农业生产与当地旅游业融合发展。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FfeE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKR8Qg2k_U7_8Da2feQuRHAW%2Focop.jpg.avif&q=75" alt="2026广宁秋色“一乡一品” （OCOP）产品暨各地特产展销会将于11月10日至15日举行"></div>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/feE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKR8Qg2k_U7_8Da2feQuRHAW/ocop.jpg.avif?w=1200&ssl=1&quality=75" alt="2026广宁秋色“一乡一品” （OCOP）产品暨各地特产展销会将于11月10日至15日举行"></div>
 
 2026广宁秋色“一乡一品” （OCOP）产品暨各地特产展销会将于11月10日至15日举行
 
@@ -214,7 +214,7 @@
 
 自2026年4月起，广宁市对进口货运车辆实施口岸基础设施使用费“零收费”政策。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FfeE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKR8Qg2k_U7_8Da2feQuRHAW%2Focop.jpg.avif&q=75" alt="2026广宁秋色“一乡一品” （OCOP）产品暨各地特产展销会将于11月10日至15日举行"></div>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/feE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKR8Qg2k_U7_8Da2feQuRHAW/ocop.jpg.avif?w=1200&ssl=1&quality=75" alt="2026广宁秋色“一乡一品” （OCOP）产品暨各地特产展销会将于11月10日至15日举行"></div>
 
 2026广宁秋色“一乡一品” （OCOP）产品暨各地特产展销会将于11月10日至15日举行
 
@@ -502,6 +502,20 @@
 
 
 ---
+### 广宁市第一届人民议会（2026—2031年任期）第二次会议
+
+*2026-12-08 15:09｜新闻 - 广宁报纸*
+
+（本报讯）越南广宁市第一届人民议会（2026—2031年任期）第二次会议将于12月7日至8日举行，会期两天，审议并通过多项事关全市经济社会发展的重要事项。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FfeE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKRdBgyAbpuJbJw5Py2U6mICw0AxzZmW-pJNROvuH2ELBcuwOm9t-KHuNiUBWJQ5Vc0fmPpn1BUPtc5Cr7wdCJd-1lXuPksNC8GcPSPHGYUJv5QDDqoPXq15U7kI9UYIITF5xOK7iYVXj9yAhPDdD8gP%2F1794026664438-2272128794689624760-1280196919061846260-d2debdcc4957da8f7da13b6113788834.jpg.avif&q=75" alt="越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议"></div>
+
+越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议
+
+標籤：会议
+
+
+---
 ### 广宁继续成为快速、可持续发展的典范
 
 *2026-12-07 10:36｜新闻 - 广宁报纸*
@@ -662,7 +676,7 @@
 
 （本报讯）11月7日，越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FgA0Dr7RjiMxnYJNfCLwPE8jmMHU1JPThmLDvmUp70oFdB3ySjNuRc3CTWyNUQ4Ep0xr_6IRB9MN7J0Wtkh4K5PsW_8FraD3Weag0C8pL6AYsDIW7We-dmKLTmizewA-enlnlL6w2PS8plfv8qovEYflUmhQQQg9ve7G0ycEaMBVwepIlsSArx30Ez8wlc9k3%2F1794026664438-2272128794689624760-1280196919061846260-d2debdcc4957da8f7da13b6113788834.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/gA0Dr7RjiMxnYJNfCLwPE8jmMHU1JPThmLDvmUp70oFdB3ySjNuRc3CTWyNUQ4Ep0xr_6IRB9MN7J0Wtkh4K5PsW_8FraD3Weag0C8pL6AYsDIW7We-dmKLTmizewA-enlnlL6w2PS8plfv8qovEYflUmhQQQg9ve7G0ycEaMBVwepIlsSArx30Ez8wlc9k3/1794026664438-2272128794689624760-1280196919061846260-d2debdcc4957da8f7da13b6113788834.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 广宁市与越南煤炭矿产工业集团代表团在英雄烈士纪念碑和武文孝同志塑像前敬香
 
@@ -676,22 +690,8 @@
 
 （本报讯）为迎接11月12日矿区工人传统日暨煤炭行业传统日90周年（1936—2026），11月7日，广宁市委、市人民议会、市人民委员会、市祖国阵线委员会和越南煤炭矿产工业集团（TKV）代表团前往鸿基坊，在英雄烈士纪念碑和广宁矿区首任特区党委书记武文孝同志塑像前敬献花圈、敬香。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FgA0Dr7RjiMxnYJNfCLwPE03YTZO356BUeKwmScvix8WsIYibRKQV7vX2-GXfNV2vW8jwF_iu8n9AUPyxs1xzTEWyF9D1dpYqonMMQoOLgMA%2Fdang-huong-1703-11zon.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/gA0Dr7RjiMxnYJNfCLwPE03YTZO356BUeKwmScvix8WsIYibRKQV7vX2-GXfNV2vW8jwF_iu8n9AUPyxs1xzTEWyF9D1dpYqonMMQoOLgMA/dang-huong-1703-11zon.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 越南—柬埔寨友好协会下龙分会举行2026年工作总结暨2027年工作任务部署会议
 
 標籤：上香、矿区工人传统日
-
-
----
-### 越南广宁高压氧治疗中心正式启用
-
-*2026-11-04 21:20｜新闻 - 广宁报纸*
-
-（本报讯）11月3日，广宁老年病与康复医院高压氧治疗与康复训练中心正式启用。该中心旨在打造成为广宁医疗领域重点专科之一。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FgA0Dr7RjiMxnYJNfCLwPE03YTZO356BUeKwmScvix8XQercjxp-Bzl2TyEAsGcp5iYSTn8iYTJt3SMJPil32Z8PwgR-Uj55-5NhciPXQ8HSiYsrULJel1b3UZ3LJeGLO0t8iUtvl1cdc2ovFP_G96lT9vQrklnnNV-13px5pxPZ2v5CBviVYdf1DDUHViore%2F1793704197947-5707271941080787528-5707271941080787528-62e4fea4ecf2d733c34fc8a5e67a84f8-11zon.jpg.webp&q=75"></div>
-
-六星级豪华游轮Athena Premium盛大开业：引领越南康养游轮( Wellness Cruise)旅游新风尚
-
-標籤：康复医院

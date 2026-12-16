@@ -122,40 +122,6 @@
 
 
 ---
-### Zetty mahu nama baik dipulihkan, bukan pampasan
-
-*2026-12-15 07:57｜Farah Elisabeth*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FMahTinggi-Sarawak.png&q=75"></div>
-
-KUCHING, 15 Dis: Usahawan, Zetty Fazila Mohamad Zailani menegaskan tindakan undang-undang yang diambil terhadap Noor Faziana Junaidi bertujuan memulihkan maruah dan nama baiknya, bukan untuk mendapatkan pampasan kewangan.
-
-Zetty berkata, tuduhan yang disebarkan terhadapnya di Facebook memberi kesan kepada emosi dan kehidupan peribadinya, selain menjejaskan keuntungan perniagaan.
-
-“Saya tidak mahukan wang. Walaupun saya telah melalui pelbagai kesukaran sehingga menjejaskan kesihatan dan perniagaan saya, saya hanya mahukan permohonan maaf dan nama baik saya dikembalikan,” katanya ketika mengulas penyelesaian kes sivil berkenaan.
-
-Pada 11 Disember lalu, Noor Faziana menarik balik tuduhan terhadap Zetty dan membacakan permohonan maaf secara terbuka di Mahkamah Tinggi Kuching di hadapan Hakim Amelati anak Parnell.
-
-Menerusi kenyataan permohonan maaf itu, Noor Faziana mengakui tuduhan yang dibuatnya terhadap Zetty adalah palsu dan berunsur fitnah.
-
-Beliau turut menjelaskan Zetty tidak pernah menipu sesiapa menggunakan wang ‘scam’, manakala dua perniagaan berkenaan, ZZ Bakery dan ZZ Cleaning, tidak terbabit dalam sebarang salah laku.
-
-Noor Faziana juga mengakui sudah menarik balik laporan polis yang dibuatnya pada 16 September 2025 kerana laporan itu palsu dan tidak berasas.
-
-“Zetty, saya tarik balik tuduhan terhadap Zetty yang saya siarkan atau kongsikan di Facebook dan yang menjadi perkara dalam kes ini.
-
-“Saya minta maaf kepada Zetty atas kesan kenyataan saya terhadap nama baik Zetty dan atas kesusahan yang saya sebabkan,” katanya dalam kenyataan itu.
-
-Permohonan maaf berkenaan direkodkan menerusi penghakiman persetujuan yang turut mewajibkan Noor Faziana memadamkan semua penerbitan berkaitan yang masih berada di bawah kawalannya dalam tempoh tiga hari, selain tidak menerbitkan semula kenyataan berkenaan.
-
-Kes sivil itu diselesaikan atas persetujuan kedua-dua pihak tanpa sebarang perintah pembayaran ganti rugi.
-
-Sementara itu, Zetty berharap permohonan maaf berkenaan disiarkan menerusi media massa dan media sosial bagi memulihkan reputasi serta mengembalikan keyakinan masyarakat terhadapnya.
-
-“Wang boleh dicari, tetapi maruah, harga diri dan nama baik tidak ternilai dengan wang ringgit. Saya tidak mengejar kekayaan melalui tindakan undang-undang ini. Saya hanya mahukan keadilan,” katanya.
-
-
----
 ### 安益有意会晤砂盟 阿邦佐持开放态度
 
 *2026-12-15 11:12｜Jeeridyne*
@@ -258,6 +224,28 @@ BERITA LANJUT MENYUSUL.-TVS
 
 
 ---
+### 砂盟赢77席肩负更大责任 阿邦佐放眼2030后发展
+
+*2026-12-15 11:06｜Jeeridyne*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-15-at-1.26.50-PM.jpeg&q=75"></div>
+
+（古晋15日讯）刚落幕的第13届砂选举，砂盟赢得82个议席中的77席，较上届增加一席，继续以绝对多数掌握砂议会主导权。
+
+砂总理兼砂盟主席拿督巴丁宜丹斯里阿邦佐哈里指出，人民给予砂盟强大执政委托，也意味着砂盟肩负更重大责任，必须着眼长远，为2030年及之后发展做好规划。
+
+阿邦佐哈里感谢砂人民对砂盟信任与支持，让砂盟再次获得人民委托，继续领导砂政府。
+
+他说，面对新一届执政任期，砂盟除了关注2030年发展目标，也必须提前规划更长远发展方向，同时兼顾年轻一代潜力，以及年长一代所累积的经验。
+
+阿邦佐哈里今日为国家人口及家庭发展局（LPPKN）家庭中心主持开幕仪式后，在记者会上这么表示。
+
+“感谢人民对砂盟信任，让我们赢得77个议席，比上届76席多了一席。因此，我们肩负的责任也更大。这就是为何我并不急于作出决定（组内阁），因为我们必须考虑2030年之后的发展方向。“
+
+“到了2030年，我们当然要看看年轻一代和年长一代各自能发挥什么作用，以及他们所具备的经验。只要有经验，就没有问题。”
+
+
+---
 ### 网络攻击威胁加剧 加拿大强化全民应变
 
 *2026-12-16 04:30｜Jeeridyne*
@@ -303,28 +291,6 @@ BERITA LANJUT MENYUSUL.-TVS
 至于将嫌犯押返马来西亚的具体安排，目前仍由马印双方警方协调处理。
 
 双方也将继续加强情报合作，深入追查其他涉案人员及其在跨境贩毒网络中所扮演的角色，以进一步瓦解有关贩毒集团。
-
-
----
-### 砂盟赢77席肩负更大责任 阿邦佐放眼2030后发展
-
-*2026-12-15 11:06｜Jeeridyne*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-15-at-1.26.50-PM.jpeg&q=75"></div>
-
-（古晋15日讯）刚落幕的第13届砂选举，砂盟赢得82个议席中的77席，较上届增加一席，继续以绝对多数掌握砂议会主导权。
-
-砂总理兼砂盟主席拿督巴丁宜丹斯里阿邦佐哈里指出，人民给予砂盟强大执政委托，也意味着砂盟肩负更重大责任，必须着眼长远，为2030年及之后发展做好规划。
-
-阿邦佐哈里感谢砂人民对砂盟信任与支持，让砂盟再次获得人民委托，继续领导砂政府。
-
-他说，面对新一届执政任期，砂盟除了关注2030年发展目标，也必须提前规划更长远发展方向，同时兼顾年轻一代潜力，以及年长一代所累积的经验。
-
-阿邦佐哈里今日为国家人口及家庭发展局（LPPKN）家庭中心主持开幕仪式后，在记者会上这么表示。
-
-“感谢人民对砂盟信任，让我们赢得77个议席，比上届76席多了一席。因此，我们肩负的责任也更大。这就是为何我并不急于作出决定（组内阁），因为我们必须考虑2030年之后的发展方向。“
-
-“到了2030年，我们当然要看看年轻一代和年长一代各自能发挥什么作用，以及他们所具备的经验。只要有经验，就没有问题。”
 
 
 ---
@@ -433,31 +399,3 @@ BERITA LANJUT MENYUSUL.-TVS
 另外，谈及儿童面对网络性犯罪威胁时，他透露，随着社交媒体、网络游戏及人工智能迅速发展，儿童不仅有可能成为受害者，甚至也可能被卷入数码犯罪活动。
 
 他说，犯罪分子如今采用更加复杂且跨越国界犯罪手法，包括在网络上诱骗儿童、性勒索、将儿童性虐待材料商业化，以及利用科技进行操纵等。
-
-
----
-### 家庭幸福指数全国居首 砂2025年获9.57高分
-
-*2026-12-15 09:10｜Dawson*
-
-（古晋15日讯）砂拉越在2025年马来西亚家庭幸福指数中，以满分10分获得9.57分，成为全国排名第一邦区，在全国家庭幸福评估中位居榜首。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-16-3.png&q=75"></div>
-
-（古晋15日讯）砂拉越在2025年全马家庭幸福指数中，以满分10分获得9.57分，成为全国排名第一邦区，在全国家庭幸福评估中位居榜首。
-
-妇女、家庭及社会发展部长拿督斯里南茜苏克利周二为国家人口及家庭发展局（LPPKN）家庭中心主持开幕仪式后指出，这项成绩反映政府通过各项政策及干预措施，有效强化家庭制度。
-
-她指出，砂在所评估八大领域中，均取得高分，涵盖家庭关系、宗教与精神生活、通讯科技，以及家庭健康等方面。
-
-“在全国，砂取得最高家庭幸福指数，达9.57分（满分10分），砂在这项研究所评估的八大领域中，全部取得高分。”
-
-她说，自2016年展开该项研究以来，砂家庭幸福指数继续提升，从2016年的7.09分，上升到2019年的7.79分，以及2022年的7.82分，并最终在2025年大幅攀升至9.57分。
-
-不过，她表示，政府依然需通过更具针对性干预措施，来维持这项成绩，尤其是加强青少年对生殖健康认识。
-
-这是因为第六次马来西亚人口与家庭调查发现，砂超过70%青少年，对生殖健康认知水平仍然偏低。
-
-有鉴于此，砂国家人口及家庭发展局家庭中心将进一步强化，成为一站式服务中心，提供多元化家庭发展及生殖健康服务。
-
-这所耗资1千870万令吉提升设施中心，也设有次生育专科诊所及诊断实验室，协助面对生育问题夫妇，同时提供辅导服务及家庭冲突干预措施。

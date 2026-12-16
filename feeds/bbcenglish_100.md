@@ -1,8 +1,8 @@
-### Watch: Burnham on importance of BBC in 'an era of misinformation'
+### Some clarity over licence fee but questions remain for BBC and Burnham
 
-*2026-12-16 06:05*
+*2026-12-16 08:18*
 
-The UK Prime Minister sat down with political editor Chris Mason to discuss the government's plans to introduce a "universal fee" for households to fund the BBC.
+The prime minister announced a new £150 funding plan for the BBC that is £30 less than the current licence fee.
 
 
 ---
@@ -94,6 +94,14 @@ The BBC's Sarah Smith highlights key moments from the summit - and the disagreem
 
 
 ---
+### Watch: Burnham on importance of BBC in 'an era of misinformation'
+
+*2026-12-16 06:05*
+
+The UK Prime Minister sat down with political editor Chris Mason to discuss the government's plans to introduce a "universal fee" for households to fund the BBC.
+
+
+---
 ### They built a $200m migrant bail empire - now they face disturbing allegations of abuse
 
 *2026-12-16 00:23*
@@ -102,35 +110,11 @@ Five young men have come forward with sexual assault allegations against the for
 
 
 ---
-### Ballet helps children in Nairobi's biggest slum leap towards their dreams
-
-*2026-12-16 00:25*
-
-Crime, teenage pregnancy and a lack of safe spaces for children are among the challenges facing families in Kibera slum.
-
-
----
 ### The Papers: 'Feathers fly at G20' and 'Plan to save the BBC'
 
 *2026-12-16 05:36*
 
 G20 tensions and BBC funding plans are the top stories in Wednesday's papers.
-
-
----
-### Should women have their own court?
-
-*2026-12-16 06:24*
-
-Every Thursday afternoon in Bristol a court sits with a female judge, a female defendant and female counsel.
-
-
----
-### 'Deepfake' among 100 new AI terms developed for BSL users
-
-*2026-12-16 06:21*
-
-New dedicated signs have been developed for 100 artificial intelligence terms in British Sign Language (BSL).
 
 
 ---
@@ -150,6 +134,14 @@ Warm air has lifted temperatures to 15C in parts of the UK but slightly chillier
 
 
 ---
+### 'Deepfake' among 100 new AI terms developed for BSL users
+
+*2026-12-16 06:21*
+
+New dedicated signs have been developed for 100 artificial intelligence terms in British Sign Language (BSL).
+
+
+---
 ### Watch: Crowds cross border in major Ukraine-Russia prisoner swap
 
 *2026-12-15 17:42*
@@ -163,6 +155,14 @@ Around 1,000 prisoners were exchanged on Tuesday, with more expected in coming d
 *2026-12-16 03:00*
 
 Lemme, co-founded by the reality star four years ago, produces wellness and dietary supplements for women.
+
+
+---
+### Australian retail giant Woolworths says hacked websites will be down until next year
+
+*2026-12-16 07:42*
+
+Dozens of Australian organisations have been hit by cyber-security incidents in recent weeks.
 
 
 ---
