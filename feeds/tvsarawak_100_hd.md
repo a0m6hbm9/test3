@@ -174,7 +174,7 @@ Menurut kenyataan itu, di bawah kepimpinan Hamid, PETROS berkembang menjadi anta
 
 *2026-12-16 08:43｜Siaw Yan*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-25-at-1.10.42-PM-1.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F11%2FWhatsApp-Image-2026-11-25-at-1.10.42-PM-1.jpeg&q=75"></div>
 
 （古晋16日讯）哥打圣淘沙区候任议员叶耀星针对一个匿名脸书专页发布涉嫌恶意诽谤的帖文向警方报案，并要求警方援引刑事法典第500条文（刑事诽谤）展开调查。
 
@@ -198,7 +198,7 @@ Menurut kenyataan itu, di bawah kepimpinan Hamid, PETROS berkembang menjadi anta
 
 *2026-12-16 01:57｜TVS*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/Watermark-18-1.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWatermark-18-1.png&q=75"></div>
 
 KUCHING, 16 Dis: Seorang pelajar kolej yang berdepan masalah kerosakan rantai motosikal ketika dalam perjalanan untuk menduduki ujian, semalam, dibantu anggota Jabatan Pengangkutan Jalan (JPJ) Kuching.
 
@@ -220,7 +220,7 @@ Pemeriksaan berkala terhadap komponen motosikal termasuk rantai, tayar, brek dan
 
 *2026-12-15 23:08｜Bernama*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-6-4.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-6-4.png&q=75"></div>
 
 KUALA LUMPUR, 16 Dis: Persatuan Bolasepak Malaysia (FAM) akan mengadakan mesyuarat Jawatankuasa Tatatertib bagi meneliti insiden kekecohan ketika aksi separuh akhir kedua Piala FA antara Kuching City FC dan Selangor FC di Stadium Taha Ariffin, Kuching, Sarawak pada 8 Nov lepas, sejurus selepas Kongres Tahunan FAM Ke-62 pada 29 Dis ini.
 
@@ -238,7 +238,7 @@ Justeru, sebaik sahaja pelantikan barisan ahli baharu Jawatankuasa Tatatertib FA
 
 *2026-12-16 04:18｜Jeeridyne*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/IMG_4254.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FIMG_4254.jpg&q=75"></div>
 
 （雅加达16日讯）利用大马皇家空军资产走私毒品案再有新进展！大马皇家警察已锁定另两名身在沙巴的疑似幕后主脑，并发现涉案贩毒集团与印尼加里曼丹贩毒网络有所关联。
 
@@ -346,7 +346,7 @@ Corsair集团总部位于泰国曼谷，并在荷兰设有欧洲总部，目前�
 
 *2026-12-16 08:37｜Siaw Yan*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-41-1.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-41-1.png&q=75"></div>
 
 （诗巫16日讯）诗巫市议会将于本月31日举办2027年跨年倒数庆典，届时将派发2000支星形荧光棒予现场民众，为跨年活动增添欢乐气氛。
 
@@ -370,7 +370,7 @@ Corsair集团总部位于泰国曼谷，并在荷兰设有欧洲总部，目前�
 
 *2026-12-16 07:37｜Jeeridyne*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-16T125710.650.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-16T125710.650.png&q=75"></div>
 
 （吉隆坡16日讯）财政部副部长刘镇东指出，全国已有94%受惠者使用慈悯基本援助金（SARA），其余6%或约130万人仍未动用这笔援助金。
 
@@ -394,7 +394,7 @@ Corsair集团总部位于泰国曼谷，并在荷兰设有欧洲总部，目前�
 
 *2026-12-16 05:36｜Jeeridyne*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-8-2.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-8-2.jpg&q=75"></div>
 
 （乔治市16日讯）一名30岁男子涉嫌与父亲发生争执后将其杀死，今日被警方押往推事庭申请延扣，并获准延扣7天，以协助调查。
 

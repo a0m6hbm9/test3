@@ -12,7 +12,7 @@
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1612scam.jpg?w=800&ssl=1&quality=75" alt="11名中国人到马国追讨逾千万新元损失。（图：中国报）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1612scam.jpg%3Fitok%3DrU3Gdhe1&q=75" alt="11名中国人到马国追讨逾千万新元损失。（图：中国报）"></div>
 
 11名中国人到马国追讨逾千万新元损失。（图：中国报）
 
@@ -64,7 +64,7 @@
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/03/20/istock-1081354714.jpg?w=800&ssl=1&quality=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F03%2F20%2Fistock-1081354714.jpg%3Fitok%3DCE1khKuX&q=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 一名32岁男子涉嫌利用遗留在店铺门锁锁孔内的钥匙，擅自闯入店铺，被警方逮捕。警方今天（16日）发文告说，本月9日傍晚约7点接获通报，指文礼坊（Boon Lay Place）的一个商业单位发生破门行窃案。初步调查显示，涉案男子发现店铺的钥匙遗留在门锁的锁孔内，随后闯入店铺。裕廊警署警员在公共交通保安指挥处警员的协助下，展开广泛的实地调查，并借助闭路电视和警方电眼拍摄的画面，确认男子的身份，并于昨天（15日）将他逮捕。男子将在明天（17日）被控上法庭，面对破门闯入以干下可判监禁罪行的控状。一旦罪成，可被判监最长十年及罚款。
 
@@ -86,7 +86,7 @@
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/istock-1253261400.jpg?w=800&ssl=1&quality=75" alt="购物袋。（图：iStock）"></div><p align="center"><em>购物袋。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fistock-1253261400.jpg%3Fitok%3DuJSDfVxR&q=75" alt="购物袋。（图：iStock）"></div><p align="center"><em>购物袋。（图：iStock）</em></p>
 
 纸袋、棉布袋和塑料袋，究竟哪一种购物袋更环保？专家指出，购物袋对环境造成的影响，不仅取决于制作材料，也取决于使用次数和丢弃后的处理方式。
 
@@ -132,13 +132,13 @@
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/000_a48v6ke_0_1.jpg?w=800&ssl=1&quality=75" alt="韩国天团“防弹少年团”。（图：Bighit Music and Netflix/AFP）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F000_a48v6ke_0_1.jpg%3Fitok%3DzsAJ64-k&q=75" alt="韩国天团“防弹少年团”。（图：Bighit Music and Netflix/AFP）"></div>
 
 韩国天团“防弹少年团”。（图：Bighit Music and Netflix/AFP）
 
 警方自6月1日起，至少接获188起与韩国天团防弹少年团（BTS）演唱会相关诈骗案，涉及金额至少17万5000元。 警方今天（16日）发文告说，在近期的案件中，受害者往往是通过Telegram、Threads和X等网络及社交媒体平台，看到出售BTS世界巡回演唱会“ARIRANG”门票的广告或帖文。 受害者信以为真，联系卖家并付款购买门票。骗子收到首笔款项后，再以行政费或其他费用为由，要求受害者支付更多款项。 受害者直到没有收到门票、收到无效门票，或无法再联系上卖家时，才发现受骗。 警方正同电商平台Carousell密切合作，移除涉及转售BTS演唱会门票的诈骗账户和帖文。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_bts_concert_ticket_scam.jpg?w=800&ssl=1&quality=75" alt="BTS狮城演唱会门票诈骗案。（图：警方提供）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_bts_concert_ticket_scam.jpg%3Fitok%3DWa5nA8im&q=75" alt="BTS狮城演唱会门票诈骗案。（图：警方提供）"></div>
 
 BTS狮城演唱会门票诈骗案。（图：警方提供）
 
@@ -184,7 +184,7 @@ BTS狮城演唱会门票诈骗案。（图：警方提供）
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1612japan.jpg?w=800&ssl=1&quality=75" alt="店主在网上发布告示，拒绝招到包括新加坡等四个国家及地区的顾客。（图：Instagram/ @matsuba60）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1612japan.jpg%3Fitok%3DHZedHy5U&q=75" alt="店主在网上发布告示，拒绝招到包括新加坡等四个国家及地区的顾客。（图：Instagram/ @matsuba60）"></div>
 
 店主在网上发布告示，拒绝招到包括新加坡等四个国家及地区的顾客。（图：Instagram/ @matsuba60）
 
@@ -404,7 +404,7 @@ BTS狮城演唱会门票诈骗案。（图：警方提供）
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2022/09/12/high-court-supreme-court-03-data.jpg?w=800&ssl=1&quality=75" alt="新加坡高等法院。（图：CNA）"></div><p align="center"><em>新加坡高等法院。（图：CNA）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F09%2F12%2Fhigh-court-supreme-court-03-data.jpg%3Fitok%3Dq3UMjeY1&q=75" alt="新加坡高等法院。（图：CNA）"></div><p align="center"><em>新加坡高等法院。（图：CNA）</em></p>
 
 本地一名执业30年的资深律师因没有妥善监督员工，导致客户用来办理房产过户的22万5000元疑遭员工挪用，加上在出现利益冲突后仍继续代表客户，最终被吊销律师资格。
 
@@ -456,19 +456,19 @@ Dendroff经营自己的律师事务所J P Dendroff & Co。2017年4月，女子An
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/26/istock-177836560.jpg?w=800&ssl=1&quality=75" alt="新加坡民众。（图：iStock）"></div><p align="center"><em>新加坡民众。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F26%2Fistock-177836560.jpg%3Fitok%3DJgryWp1Q&q=75" alt="新加坡民众。（图：iStock）"></div><p align="center"><em>新加坡民众。（图：iStock）</em></p>
 
 一项调查显示，近半数受访本地企业高管表示，所属企业过去一年曾遭遇网络攻击或发生网络安全事故。 不过，尽管人工智能使网络攻击手法更难识别，但只有不到四成本地受访者表示，所属企业已为所有已识别的高风险岗位和业务职能提供针对性网安培训。 保险集团QBE昨天（15日）公布的调查结果显示，49%的本地受访企业高管表示，所属企业过去12个月曾遭遇网络攻击或网络安全事件。当中，八成认为自己所属的部门或业务职能曾成为直接攻击的目标。 在所属部门或业务职能遭到攻击的受访者当中，半数从事资讯科技、科技及网络安全相关工作，两成是企业高层或董事会成员，16%从事财务、会计及薪资管理工作。 这项由市场研究机构Opinium Research展开的调查，共访问新加坡、澳大利亚、加拿大、瑞典、英国和美国六个市场的2500名企业决策者，其中250人来自新加坡。 认为特定部门或业务职能是主要攻击目标的本地受访者中，42%认为不法分子试图通过这些部门或业务职能获取客户资料。同样比例的受访者认为，不法分子企图获取财务资料，并通过付款、发票及财务审批流程骗取钱财。 另有36%怀疑不法分子企图获取员工的敏感资料，29%认为不法分子试图借此入侵企业其他部门。
 
 本地受访者指出，过去一年变得更常见的网络攻击手法包括网络钓鱼电邮和简讯（58%）、恶意软件（46%）、利用人工智能生成或高仿语音进行诈骗（40%），以及勒索软件（30%）。 四成受访者认为，人工智能使网络钓鱼攻击更难识别，另有37%认为，人工智能也使辨识伪造视频和语音通话的难度有所增加。 尽管企业面对网络安全的风险，但只有48%的本地受访者表示，所属企业已正式记录哪些岗位、业务职能或部门最容易成为不法分子入侵企业系统的突破口。澳大利亚和美国在这方面的比率则分别是54%和53%。 此外，只有38%的本地受访者表示，所属企业为所有已识别的高风险岗位和业务职能提供针对性的网络安全培训，比率在六个受访市场中是最低的。 QBE指出，这反映我国最需要对网络威胁保持警惕的专业人员，其网络安全意识与其他发达市场相比仍然偏低。 QBE亚洲区域网络安全负责人萨姆·罗素维克（Sam Russell-Vick）指出，不法分子利用人工智能技术，只需短短几秒就能策划针对企业内部安全漏洞的攻击。而企业网络安全意识不足，会进一步增加遭受攻击的风险。 他说，调查结果为在这方面表现落后的企业敲响警钟，这些企业必须立即采取多项措施加强网络安全防御，包括购买网络安全保险。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/parking-sg-app.png?w=800&ssl=1&quality=75" alt="Parking.sg网安事故 黑客尝试入侵多达254次"></div><p align="center"><em>Parking.sg网安事故 黑客尝试入侵多达254次</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fparking-sg-app.png%3Fitok%3DzoepH6Op&q=75" alt="Parking.sg网安事故 黑客尝试入侵多达254次"></div><p align="center"><em>Parking.sg网安事故 黑客尝试入侵多达254次</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/01/2026-11-30t224205z_3_lynxmpemat1w3_rtroptp_4_ai-safety.jpg?w=800&ssl=1&quality=75" alt="【一文看懂】全球网安事故频发 人工智能是否成了黑客的帮凶？"></div><p align="center"><em>【一文看懂】全球网安事故频发 人工智能是否成了黑客的帮凶？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F01%2F2026-11-30t224205z_3_lynxmpemat1w3_rtroptp_4_ai-safety.jpg%3Fitok%3Da8gQz-H-&q=75" alt="【一文看懂】全球网安事故频发 人工智能是否成了黑客的帮凶？"></div><p align="center"><em>【一文看懂】全球网安事故频发 人工智能是否成了黑客的帮凶？</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/ai_cyber_security.png?w=800&ssl=1&quality=75" alt="网络安全事故大增 网安局设沙盒环境借助AI加强防御"></div><p align="center"><em>网络安全事故大增 网安局设沙盒环境借助AI加强防御</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fai_cyber_security.png%3Fitok%3Dyqvn-1Qp&q=75" alt="网络安全事故大增 网安局设沙盒环境借助AI加强防御"></div><p align="center"><em>网络安全事故大增 网安局设沙盒环境借助AI加强防御</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2022/12/06/istock-1312488680_0_1.jpg?w=800&ssl=1&quality=75" alt="近两个月内六机构爆网安危机 专家：医疗资料是黑客“金矿”"></div><p align="center"><em>近两个月内六机构爆网安危机 专家：医疗资料是黑客“金矿”</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F12%2F06%2Fistock-1312488680_0_1.jpg%3Fitok%3DgpOnEhpu&q=75" alt="近两个月内六机构爆网安危机 专家：医疗资料是黑客“金矿”"></div><p align="center"><em>近两个月内六机构爆网安危机 专家：医疗资料是黑客“金矿”</em></p>
 
 標籤：网络安全事故、cyber security、QBE、保险集团、网络攻击
 
@@ -490,7 +490,7 @@ Meta在为期三天的行动中，从Facebook和Instagram移除超过24万5000�
 
 新加坡警察部队提供的情报，协助Meta移除超过2万1700个涉及投资诈骗及恶意软件诈骗的账户。这也是一项更大规模的国际联合行动的一部分。行动主要针对以缅甸为基地的犯罪诈骗网络，以及支持这些网络运作的基础设施。 Meta今天（16日）发文告表示，为期三天的联合行动从12月2日开始，由泰国皇家警察反网络诈骗中心主导，Meta和美国联邦调查局（FBI）合作展开。 Meta在这次联合行动中，从Facebook和Instagram移除超过24万5000个与犯罪诈骗中心有关的账户。行动也切断超过1万8000个IP地址的未经授权互联网连接，阻断泰国与缅甸边境地区的部分通信能力。 执法机构也识别出422个与犯罪诈骗集团有关的数码钱包，并冻结总值约2亿3100万泰铢（约680万美元）的数码资产。 另外，当局还共享了涉及40个诈骗中心的线索，并逮捕与36起网络骗局相关的50名嫌犯，进一步调查仍在进行中。 文告指出，联合行动期间共享的情报，不但为进一步深入调查创造新机会，还有助数码平台扩大识别犯罪网络的能力，并加强针对犯罪集团的执法及打击行动。 我国警察部队在这次联合行动中提供的情报，协助Meta调查人员识别与诈骗有关的内容，并采取相应行动。这项成果显示，与新加坡执法机构合作，能够让打击行动超越个别诈骗举报，进一步瓦解相互关联的犯罪网络。 新加坡警察部队网络指挥处副司令江雨阳副助理警察总监说：“执法机构与业界合作伙伴之间的有效合作，对于让诈骗集团承担违法后果至关重要。新加坡警察部队期待继续与业界合作，识别并瓦解诈骗集团的运作，同时将诈骗分子绳之以法。” Meta副总裁兼副总法律顾问Chris Sonderby则说：“过去一年，我们总共移除了超过1770万个与犯罪诈骗中心有关的账户。我们将继续与执法机构及业界合作，无论诈骗分子在哪里运作，都将持续追查和打击他们。” 这次的联合行动汇集了泰国网络服务供应商、国际执法机构，以及科技业合作伙伴，共同打击主要在缅甸运作的诈骗网络。这些诈骗网络以多个国家及地区的民众为目标，包括新加坡、美国、泰国、印度尼西亚等。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/07/10/screenshot_2026-07-10_223954.png?w=800&ssl=1&quality=75" alt="Meta与警方加强情报共享 7月删除逾364万个涉诈“空壳页面”"></div><p align="center"><em>Meta与警方加强情报共享 7月删除逾364万个涉诈“空壳页面”</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F10%2Fscreenshot_2026-07-10_223954.png%3Fitok%3DaaAUiSEi&q=75" alt="Meta与警方加强情报共享 7月删除逾364万个涉诈“空壳页面”"></div><p align="center"><em>Meta与警方加强情报共享 7月删除逾364万个涉诈“空壳页面”</em></p>
 
 標籤：新加坡警察部队、singapore police force、SPF、Meta、诈骗
 
@@ -510,7 +510,7 @@ Meta在为期三天的行动中，从Facebook和Instagram移除超过24万5000�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/hock_lai_seng_saf_hunter_afv_runs_red_light_roadssg_20261212.jpg?w=800&ssl=1&quality=75" alt="行车记录器画面显示，十字路口的车辆正在右转，但拖格罗厘却继续前行。（图：ROADS.sg）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fhock_lai_seng_saf_hunter_afv_runs_red_light_roadssg_20261212.jpg%3Fitok%3DCyR2PTAt&q=75" alt="行车记录器画面显示，十字路口的车辆正在右转，但拖格罗厘却继续前行。（图：ROADS.sg）"></div>
 
 行车记录器画面显示，十字路口的车辆正在右转，但拖格罗厘却继续前行。（图：ROADS.sg）
 
@@ -536,7 +536,7 @@ Meta在为期三天的行动中，从Facebook和Instagram移除超过24万5000�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/whatsapp_image_2026-12-16_at_6.09.12_pm.jpeg?w=800&ssl=1&quality=75" alt="大士南发生一起涉及罗厘和迷你巴士等四辆交通工具的交通事故，造成11人送院。（图：Facebook/LeanGlow Studio）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fwhatsapp_image_2026-12-16_at_6.09.12_pm.jpeg%3Fitok%3DsZF1y9Rj&q=75" alt="大士南发生一起涉及罗厘和迷你巴士等四辆交通工具的交通事故，造成11人送院。（图：Facebook/LeanGlow Studio）"></div>
 
 大士南发生一起涉及罗厘和迷你巴士等四辆交通工具的交通事故，造成11人送院。（图：Facebook/LeanGlow Studio）
 
@@ -570,7 +570,7 @@ Meta在为期三天的行动中，从Facebook和Instagram移除超过24万5000�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/930415787_1525037166390085_1224294550265225019_n.jpg?w=800&ssl=1&quality=75" alt="安华前往新山巴西柏兰宜王宫，觐见苏丹依布拉欣。（图：Facebook / Anwar Ibrahim）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F930415787_1525037166390085_1224294550265225019_n.jpg%3Fitok%3DzGI4DVcS&q=75" alt="安华前往新山巴西柏兰宜王宫，觐见苏丹依布拉欣。（图：Facebook / Anwar Ibrahim）"></div>
 
 安华前往新山巴西柏兰宜王宫，觐见苏丹依布拉欣。（图：Facebook / Anwar Ibrahim）
 
@@ -608,7 +608,7 @@ Meta在为期三天的行动中，从Facebook和Instagram移除超过24万5000�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/screenshot_2026-12-16_194934.png?w=800&ssl=1&quality=75" alt="大卫乌丁。（图：马国警方）"></div><p align="center"><em>大卫乌丁。（图：马国警方）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fscreenshot_2026-12-16_194934.png%3Fitok%3DXIs2uKVz&q=75" alt="大卫乌丁。（图：马国警方）"></div><p align="center"><em>大卫乌丁。（图：马国警方）</em></p>
 
 印度尼西亚警方将马来西亚空军运毒案主嫌犯大卫乌丁移交给马国警方。
 
@@ -682,7 +682,7 @@ Meta在为期三天的行动中，从Facebook和Instagram移除超过24万5000�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/malaysia.jpg?w=800&ssl=1&quality=75" alt="马国内政部长赛夫丁纳苏申表示，在过去五年有超过5万8000人放弃马国公民权 。（图: 东方日报）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fmalaysia.jpg%3Fitok%3DutrncvDP&q=75" alt="马国内政部长赛夫丁纳苏申表示，在过去五年有超过5万8000人放弃马国公民权 。（图: 东方日报）"></div>
 
 马国内政部长赛夫丁纳苏申表示，在过去五年有超过5万8000人放弃马国公民权 。（图: 东方日报）
 
@@ -748,7 +748,7 @@ Meta在为期三天的行动中，从Facebook和Instagram移除超过24万5000�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/gamble.jpg?w=800&ssl=1&quality=75" alt="印度尼西亚很多丈夫沉迷网络赌博。（图: CNA)"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fgamble.jpg%3Fitok%3DTQ893PxW&q=75" alt="印度尼西亚很多丈夫沉迷网络赌博。（图: CNA)"></div>
 
 印度尼西亚很多丈夫沉迷网络赌博。（图: CNA)
 
@@ -796,7 +796,7 @@ Meta在为期三天的行动中，从Facebook和Instagram移除超过24万5000�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/jessica_lacini_eu_most_wanted_facebook.png?w=800&ssl=1&quality=75" alt="44岁的兰奇尼（Jessica Lancini）。（图：Facebook/EU Most Wanted）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fjessica_lacini_eu_most_wanted_facebook.png%3Fitok%3D9sc5RXnl&q=75" alt="44岁的兰奇尼（Jessica Lancini）。（图：Facebook/EU Most Wanted）"></div>
 
 44岁的兰奇尼（Jessica Lancini）。（图：Facebook/EU Most Wanted）
 
@@ -840,7 +840,7 @@ Meta在为期三天的行动中，从Facebook和Instagram移除超过24万5000�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/umno.jpg?w=800&ssl=1&quality=75" alt="巫统最高理事会昨晚（15日）召开会议后，临时取消原定举行的记者会。（图：东方日报）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fumno.jpg%3Fitok%3DAyj1n_hW&q=75" alt="巫统最高理事会昨晚（15日）召开会议后，临时取消原定举行的记者会。（图：东方日报）"></div>
 
 巫统最高理事会昨晚（15日）召开会议后，临时取消原定举行的记者会。（图：东方日报）
 
@@ -876,7 +876,7 @@ Meta在为期三天的行动中，从Facebook和Instagram移除超过24万5000�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/indonesia_police.jpg?w=800&ssl=1&quality=75" alt="前国家警察总长里斯提约（Listyo）正坐在拘留设施内的牢房里。（图：雅加达环球报）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Findonesia_police.jpg%3Fitok%3DQnIZN4-R&q=75" alt="前国家警察总长里斯提约（Listyo）正坐在拘留设施内的牢房里。（图：雅加达环球报）"></div>
 
 前国家警察总长里斯提约（Listyo）正坐在拘留设施内的牢房里。（图：雅加达环球报）
 
@@ -908,7 +908,7 @@ Meta在为期三天的行动中，从Facebook和Instagram移除超过24万5000�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/web_4.png?w=800&ssl=1&quality=75" alt="马国茶餐室选择恢复现金交易。（图：星洲日报）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fweb_4.png%3Fitok%3DfO9BpJJe&q=75" alt="马国茶餐室选择恢复现金交易。（图：星洲日报）"></div>
 
 马国茶餐室选择恢复现金交易。（图：星洲日报）
 
@@ -944,7 +944,7 @@ Meta在为期三天的行动中，从Facebook和Instagram移除超过24万5000�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/image-5bf7d386.jpg?w=800&ssl=1&quality=75" alt="峇淡中心国际渡轮码头。（图：安塔拉通讯社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fimage-5bf7d386.jpg%3Fitok%3D3GKrHFkb&q=75" alt="峇淡中心国际渡轮码头。（图：安塔拉通讯社）"></div>
 
 峇淡中心国际渡轮码头。（图：安塔拉通讯社）
 
@@ -980,7 +980,7 @@ Meta在为期三天的行动中，从Facebook和Instagram移除超过24万5000�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1612jensen.jpeg?w=800&ssl=1&quality=75" alt="12月3日，黄仁勋在美国华盛顿国会山的迪克森参议院办公大楼，出席参议院银行、住房与城市事务委员会听证会后离开会场。（图：CNBC）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1612jensen.jpeg%3Fitok%3D2IfWAgo0&q=75" alt="12月3日，黄仁勋在美国华盛顿国会山的迪克森参议院办公大楼，出席参议院银行、住房与城市事务委员会听证会后离开会场。（图：CNBC）"></div>
 
 12月3日，黄仁勋在美国华盛顿国会山的迪克森参议院办公大楼，出席参议院银行、住房与城市事务委员会听证会后离开会场。（图：CNBC）
 
@@ -1034,7 +1034,7 @@ Meta在为期三天的行动中，从Facebook和Instagram移除超过24万5000�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/28/web-2.png?w=800&ssl=1&quality=75" alt="加拿大航空快运客机在拉瓜迪亚机场降落时，与一辆消防车相撞，造成两名飞行员死亡，数十人受伤。（图：路透社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F28%2Fweb-2.png%3Fitok%3DhmnPV_ry&q=75" alt="加拿大航空快运客机在拉瓜迪亚机场降落时，与一辆消防车相撞，造成两名飞行员死亡，数十人受伤。（图：路透社）"></div>
 
 加拿大航空快运客机在拉瓜迪亚机场降落时，与一辆消防车相撞，造成两名飞行员死亡，数十人受伤。（图：路透社）
 
@@ -1070,7 +1070,7 @@ Meta在为期三天的行动中，从Facebook和Instagram移除超过24万5000�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/21/screenshot_2026-11-21_075107.png?w=800&ssl=1&quality=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F21%2Fscreenshot_2026-11-21_075107.png%3Fitok%3DytAQN-45&q=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 瑞士企业和关键基础设施运营商通报的网络安全事件数量，连续两个月创下新高。
 
@@ -1192,7 +1192,7 @@ Meta在为期三天的行动中，从Facebook和Instagram移除超过24万5000�
 
 美国也已推出与之竞争的倡议。路透社今年8月曾报道，特朗普政府正准备告知各国，不得同时参与美中两国主导的倡议。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1612g20b.jpg?w=800&ssl=1&quality=75" alt="在二十国集团领导人峰会首日晚宴上，特朗普、习近平和德国总理默茨在波切利表演结束后鼓掌致意。（图：路透社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1612g20b.jpg%3Fitok%3D0kLa8eUt&q=75" alt="在二十国集团领导人峰会首日晚宴上，特朗普、习近平和德国总理默茨在波切利表演结束后鼓掌致意。（图：路透社）"></div>
 
 在二十国集团领导人峰会首日晚宴上，特朗普、习近平和德国总理默茨在波切利表演结束后鼓掌致意。（图：路透社）
 
@@ -1248,7 +1248,7 @@ Meta在为期三天的行动中，从Facebook和Instagram移除超过24万5000�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/screenshot_2026-12-16_165044.png?w=800&ssl=1&quality=75" alt="朝鲜发射不明飞行物的相关新闻。（图：法新社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fscreenshot_2026-12-16_165044.png%3Fitok%3Dj5bGRJJo&q=75" alt="朝鲜发射不明飞行物的相关新闻。（图：法新社）"></div>
 
 朝鲜发射不明飞行物的相关新闻。（图：法新社）
 
@@ -1474,7 +1474,7 @@ Meta在为期三天的行动中，从Facebook和Instagram移除超过24万5000�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/taiwan.jpg?w=800&ssl=1&quality=75" alt="台湾商线科技前总经理叶力维涉嫌违反《两岸人民关系条例》案遭起诉。（图：ETtoday新闻云）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Ftaiwan.jpg%3Fitok%3D-_5QsNbH&q=75" alt="台湾商线科技前总经理叶力维涉嫌违反《两岸人民关系条例》案遭起诉。（图：ETtoday新闻云）"></div>
 
 台湾商线科技前总经理叶力维涉嫌违反《两岸人民关系条例》案遭起诉。（图：ETtoday新闻云）
 
@@ -1868,7 +1868,7 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/istock-1200870263.jpg?w=800&ssl=1&quality=75" alt="新加坡元和中国人民币。（图：iStock）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fistock-1200870263.jpg%3Fitok%3DZog5qjyW&q=75" alt="新加坡元和中国人民币。（图：iStock）"></div>
 
 新加坡元和中国人民币。（图：iStock）
 

@@ -22,8 +22,6 @@
 
 香港大學學者黃裕舜（Brian Wong）向BBC中文表示，特朗普在這次會晤中很可能重申了一些他相信能夠安撫習近平的說法，包括在台灣問題上的表態，以及強調自己與習近平的私人友誼。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/252a/live/9dd78ac0-f88a-11f1-8c6e-a14b8e065084.jpg.webp?w=800&ssl=1&quality=75" alt="在歐洲的一條高速公路上，一名司機雙手放在膝上，而她的特斯拉正在行駛。"></div><p align="center"><em>在歐洲的一條高速公路上，一名司機雙手放在膝上，而她的特斯拉正在行駛。</em></p>
-
 不過，他認為這次會晤並未對美中關係帶來實質轉變。「兩國之間存在結構性競爭，而這種競爭在短期內不太可能得到妥善管控，也不太可能消失。」
 
 值得注意的是，美中貿易休戰安排將於明年1月10日到期。目前雙方亦未宣布延長即將到期的貿易休戰安排。
@@ -237,8 +235,6 @@ Nvidia（輝達／英偉達）行政總裁捲入醜聞，競爭對手晶片製�
 Nvidia 的芯片運算能力極為強大，但耗電量也極高。這些芯片對訓練大型語言模型至關重要，而這些模型使 Gemini、Claude 或 ChatGPT 等生成式人工智能得以運作。
 
 利用這些人工智能處理商業、科學問題，甚至規劃旅行行程，稱為「推論」（inference）。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F252a%2Flive%2F9dd78ac0-f88a-11f1-8c6e-a14b8e065084.jpg.webp&q=75" alt="在歐洲的一條高速公路上，一名司機雙手放在膝上，而她的特斯拉正在行駛。"></div><p align="center"><em>在歐洲的一條高速公路上，一名司機雙手放在膝上，而她的特斯拉正在行駛。</em></p>
 
 這也包括「代理式人工智能」（agentic AI），它能處理更複雜的任務，例如客戶支援或財務分析。
 
@@ -755,8 +751,6 @@ Anthropic及其競爭對手OpenAI也表示，反對全面實現遞迴自我改�
 此外，在英偉達（Nvidia；輝達）間諜醜聞後，美國國會兩黨要求對北京採取更強硬立場的壓力日益增加。有關先進美國晶片在出口限制下仍被走私至中國的指控，再次引發加強審查的呼聲。當局已宣布新規定。
 
 此外，雙方仍有一連串尚未解決的分歧，涉及關稅、關鍵礦產，以至台灣問題。
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/252a/live/9dd78ac0-f88a-11f1-8c6e-a14b8e065084.jpg.webp?w=800&ssl=1&quality=75" alt="在歐洲的一條高速公路上，一名司機雙手放在膝上，而她的特斯拉正在行駛。"></div><p align="center"><em>在歐洲的一條高速公路上，一名司機雙手放在膝上，而她的特斯拉正在行駛。</em></p>
 
 兩名領導人或許已找到融洽相處的方式，但兩國之間的關係卻是另一回事。
 
@@ -3156,7 +3150,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 我的一些朋友過度執着於睡眠和運動的數據評分，甚至為了維持良好數據而不去酒吧。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/252a/live/9dd78ac0-f88a-11f1-8c6e-a14b8e065084.jpg.webp?w=800&ssl=1&quality=75" alt="在歐洲的一條高速公路上，一名司機雙手放在膝上，而她的特斯拉正在行駛。"></div><p align="center"><em>在歐洲的一條高速公路上，一名司機雙手放在膝上，而她的特斯拉正在行駛。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F252a%2Flive%2F9dd78ac0-f88a-11f1-8c6e-a14b8e065084.jpg.webp&q=75" alt="在歐洲的一條高速公路上，一名司機雙手放在膝上，而她的特斯拉正在行駛。"></div><p align="center"><em>在歐洲的一條高速公路上，一名司機雙手放在膝上，而她的特斯拉正在行駛。</em></p>
 
 那麼，真的可以透過「生物駭客」技術讓自己「變年輕」嗎？我為自己訂下目標：在10星期內年輕10歲。
 

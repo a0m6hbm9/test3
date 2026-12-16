@@ -2,7 +2,7 @@
 
 *2026-12-16 22:50｜更新：2026-12-16 22:57｜Nhan Dan Online*
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIiuDSMJF-6Uy8OSMEn_nnphNXTmEP6OQPSLl5HWp4Gh6sKhYJhWDohZpsOhxbFvHgkVXc6_rOP3cTM2ETIPF6w276P5sniiNHjPTt2V1HM5JZxCPV5t2ir81EaeC1R2WlU/potal-viet-nam-gan-thuc-thi-cong-uoc-cam-vu-khi-sinh-hoc-voi-hop-tac-phat-trien.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIiuDSMJF-6Uy8OSMEn_nnphNXTmEP6OQPSLl5HWp4Gh6sKhYJhWDohZpsOhxbFvHgkVXc6_rOP3cTM2ETIPF6w276P5sniiNHjPTt2V1HM5JZxCPV5t2ir81EaeC1R2WlU%2Fpotal-viet-nam-gan-thuc-thi-cong-uoc-cam-vu-khi-sinh-hoc-voi-hop-tac-phat-trien.jpg.webp&q=75"></div>
 
 2026年《禁止生物武器公约》（BWC）缔约国会议于12月14日至16日在瑞士日内瓦举行。越南常驻联合国、世界贸易组织（WTO）及日内瓦其他国际组织代表团团长梅潘勇大使率团与会。
 
@@ -24,7 +24,7 @@
 
 *2026-12-16 22:44｜更新：2026-12-16 22:58｜Nhan Dan Online*
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIiUqjjfa4JuaoPSs7izFjdOoG1xYT3vljtdnRbtjCUBb9zcZbiJEVcWtLClAIN7L59nqVH8S82CwpD43tvtgDG5ad64twMwEhNj9QbNhaRlgmA9u5b2TVVMa4fY5WjzNjNqdtjJmbHHv03lfSrwZiYNpCk1RNfCdzf9gd5gFU7d6Q/chu-tich-quoc-hoi-tiep-chu-nhiem-uy-ban-khi-hau-nang-luong-moi-truong-va-lao-dong-quoc-hoi-han-quoc.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIiUqjjfa4JuaoPSs7izFjdOoG1xYT3vljtdnRbtjCUBb9zcZbiJEVcWtLClAIN7L59nqVH8S82CwpD43tvtgDG5ad64twMwEhNj9QbNhaRlgmA9u5b2TVVMa4fY5WjzNjNqdtjJmbHHv03lfSrwZiYNpCk1RNfCdzf9gd5gFU7d6Q%2Fchu-tich-quoc-hoi-tiep-chu-nhiem-uy-ban-khi-hau-nang-luong-moi-truong-va-lao-dong-quoc-hoi-han-quoc.jpg.webp&q=75"></div>
 
 据越通社报道，越南国会主席陈青敏12月16日下午在国会大厦会见了正对越南进行工作访问的韩国国会气候、能源、环境和劳动委员会委员长金正浩（Kim Jung Ho）一行。
 
@@ -46,7 +46,7 @@
 
 *2026-12-16 22:38｜更新：2026-12-16 22:58｜Nhan Dan Online*
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIiiI7apizwl6iQPzwTAJJg8J_qCQ0WvAxDacU64z4HPug/1-7901.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIiiI7apizwl6iQPzwTAJJg8J_qCQ0WvAxDacU64z4HPug%2F1-7901.jpg.webp&q=75"></div>
 
 12月16日下午在国会大厦，越共中央政治局委员、国会党委书记、国会主席陈青敏出席了国会办公厅2026年工作总结暨2027年工作任务部署会议。
 
@@ -66,7 +66,7 @@
 
 *2026-12-16 22:33｜更新：2026-12-16 22:57｜Nhan Dan Online*
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIj_HuBWqggDDW8c9HYFQokONxNaF1QVbfwlaXOgCj36fw/capturenew.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIj_HuBWqggDDW8c9HYFQokONxNaF1QVbfwlaXOgCj36fw%2Fcapturenew.jpg.webp&q=75"></div>
 
 据越通社报道，“加强对贫困人口和弱势群体的法律援助”项目实施4年多来，奠边和老街两省已有7100多名弱势群体成员获得法律援助服务，为社会弱势群体拓宽了获得司法公正的机会。
 
@@ -106,7 +106,7 @@
 
 *2026-12-16 21:49｜更新：2026-12-16 22:58｜Nhan Dan Online*
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIh0NuE6-ZUASY0SI1Bg1ApwJ_qCQ0WvAxDacU64z4HPug/1-6097.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIh0NuE6-ZUASY0SI1Bg1ApwJ_qCQ0WvAxDacU64z4HPug%2F1-6097.jpg.webp&q=75"></div>
 
 12月16日下午，越南政府总理黎明兴在河内出席了2026年工作总结暨推进科技发展、创新与数字化转型，推动农业与环境部门增长的2027年任务部署会议。
 
@@ -136,7 +136,7 @@
 
 *2026-12-16 22:00｜更新：2026-12-16 22:58｜Nhan Dan Online*
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhB0nabv9RnLqf8_IdEUXeT8J-EiPuD2kk4_qeYTS7rkw/phap.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhB0nabv9RnLqf8_IdEUXeT8J-EiPuD2kk4_qeYTS7rkw%2Fphap.jpg.webp&q=75"></div>
 
 越南国会主席陈青敏12月16日下午在国会大厦会见了前来履新拜会的法兰西共和国驻越南特命全权大使迪迪埃·勒布雷（Didier Le Bret）。
 
@@ -174,7 +174,7 @@
 
 *2026-12-16 21:30｜Nhan Dan Online*
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnTPBGxeKxkSvhuZZAeqima-q_Qo589qLhpdqqJ7aNkCaw/lehoaitrung.png.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnTPBGxeKxkSvhuZZAeqima-q_Qo589qLhpdqqJ7aNkCaw%2Flehoaitrung.png.webp&q=75"></div>
 
 应美国总统唐纳德·特朗普（Donald Trump）邀请，越共中央总书记、国家主席苏林率越南高级代表团于12月12日至15日赴美国出席二十国集团（G20）峰会并开展双边活动的行程已圆满结束。值此机会，越共中央政治局委员、外交部长黎怀忠就此次工作访问成果接受了媒体记者采访。
 
@@ -206,7 +206,7 @@
 
 *2026-12-16 18:49｜Nhan Dan Online*
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnTz7fuWlUypgU_opqbcxKgePXPHFL41GZnW7X4-IKtOKw/hiepdinh.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnTz7fuWlUypgU_opqbcxKgePXPHFL41GZnW7X4-IKtOKw%2Fhiepdinh.jpg.webp&q=75"></div>
 
 值此2026年二十国集团（G20）领导人峰会在美国迈阿密举行之际，越南与美国签署关于完成《互惠、公平和平衡贸易协定》（ART）谈判的联合声明，受到多国领导人的高度关注与祝贺。来自国际经济网络中重要经济体、地区及合作伙伴领导人的充分认可不仅体现了国际社会对越美贸易关系迈出新步伐的密切关注，也反映出越南在全球供应链和国际贸易中日益提升的作用与地位。
 
@@ -390,7 +390,7 @@
 
 迈入新的发展阶段，廉价劳动力、自然资源和投资资金等优势已不足以创造长足进步。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD2MGuJ4WbeOZm8iakMXwVIkpTBomcMdr_q_97OZYr2Zpw/1-5419.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD2MGuJ4WbeOZm8iakMXwVIkpTBomcMdr_q_97OZYr2Zpw%2F1-5419.jpg.webp&q=75"></div>
 
 越南需要在更高水平上继续发扬“革新”精神：充分释放人的潜能，将每位公民的知识、文化、胆识与抱负转化为国家突破发展的力量。
 
@@ -450,7 +450,7 @@
 
 *2026-12-16 16:13｜更新：2026-12-16 18:47｜Nhan Dan Online*
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjuFEYFbGANtgQUKEMy4879/bn.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjuFEYFbGANtgQUKEMy4879%2Fbn.jpg.webp&q=75"></div>
 
 2027年，北宁市提出经济增长10.5%—11%、全市国家财政收入达105万亿越盾以上以及着力推进战略基础设施工程建设等目标。
 
@@ -488,7 +488,7 @@
 
 12月15日下午，得乐省人民委员会在胡志明市举行新闻发布会，公布2027年第十届邦美蜀咖啡节相关信息。本届咖啡节以“邦美蜀——世界罗布斯塔咖啡之都”为主题。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7j6MCR9BIG8Yd8wyLE6_-4JpCk1RNfCdzf9gd5gFU7d6Q/1612cf.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7j6MCR9BIG8Yd8wyLE6_-4JpCk1RNfCdzf9gd5gFU7d6Q%2F1612cf.jpg.webp&q=75"></div>
 
 主要系列活动将于2027年3月6日至4月4日举行，串联从高原到绥和沿海地区的文化和旅游空间。开幕式将于2027年3月7日20时在邦美蜀坊举行。
 
@@ -578,7 +578,7 @@
 
 *2026-12-16 09:17｜Nhan Dan Online*
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAGMK5yLLFfJU7qyIY304-uG/1.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAGMK5yLLFfJU7qyIY304-uG%2F1.jpg.webp&q=75"></div>
 
 据安江省人民委员会办公室12月8日消息，安江省人民委员会主席胡文萌签发第6268/UBND-NC号公文，就协调做好2027年APEC会议期间富国特区的安保和医疗保障工作作出部署。
 
@@ -630,7 +630,7 @@
 
 *2026-12-16 21:32｜Nhan Dan Online*
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnQAWFgrRIpy8G8LPGcwcr1UqpYQuB3x0xF2h-oKH6IMn5ZUwAnOmK8kh6_m2y8Z8qKt_lP0VfU2MiRG6kkEfGSZea5zLvhxUiSSbbLImzcbqc8MokWhorhMDAIUswa03JOb4mvAnyja96g4VTlEqvHb/1797416193072-1243344012429183161-g3344113110191595152-c89aa44f398e9692e818e0d864496d00.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnQAWFgrRIpy8G8LPGcwcr1UqpYQuB3x0xF2h-oKH6IMn5ZUwAnOmK8kh6_m2y8Z8qKt_lP0VfU2MiRG6kkEfGSZea5zLvhxUiSSbbLImzcbqc8MokWhorhMDAIUswa03JOb4mvAnyja96g4VTlEqvHb%2F1797416193072-1243344012429183161-g3344113110191595152-c89aa44f398e9692e818e0d864496d00.jpg.webp&q=75"></div>
 
 越南财政部与世界银行（WB）12月16日下午在河内联合举行越南社会主义共和国与世界银行集团旗下国际复兴开发银行（IBRD）签署的两项贷款协议交换仪式，分别用于“海防市适应气候变化发展项目”和“连接湄公河三角洲地区并适应气候变化的三条国道（53号、62号和91B号）项目”。
 
@@ -656,7 +656,7 @@
 
 *2026-12-16 21:32｜Nhan Dan Online*
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnS4CG1D9_qLDwLFvgZu6TnrnuhY5TkS8bzJ0CY9nSpLjg/caimep.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnS4CG1D9_qLDwLFvgZu6TnrnuhY5TkS8bzJ0CY9nSpLjg%2Fcaimep.jpg.webp&q=75"></div>
 
 越南评估报告股份公司（Vietnam Report）12月16日公布2026年全国最具大型企业吸引力十个省市榜单，包括富寿、广宁、河内、海防、兴安、宁平、岘港、同奈、西宁和胡志明市。这10个地方的2026年地区生产总值（GRDP）增速预计均达两位数，前11个月新批和增资外商直接投资（FDI）注册总额约达316亿美元。
 
@@ -680,7 +680,7 @@
 
 *2026-12-16 21:32｜Nhan Dan Online*
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnQ9a_J3njLXYM2wFyAv-klKLIXAJEsZgcOlH-ik89ljQ_CfhIj7g9pJOP6nmE0u65M/air-asia-cambodia.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnQ9a_J3njLXYM2wFyAv-klKLIXAJEsZgcOlH-ik89ljQ_CfhIj7g9pJOP6nmE0u65M%2Fair-asia-cambodia.jpg.webp&q=75"></div>
 
 据越通社驻柬埔寨记者报道，12月16日，柬埔寨亚洲航空公司（AirAsia Cambodia）正式重启暹粒至富国的直飞航线，将柬埔寨“古迹之都”与越南顶尖海岛度假胜地之一紧密相连，单程飞行时间仅约1小时。
 
@@ -708,7 +708,7 @@
 
 阮氏莲香副部长表示，越南卫生部门正贯彻落实党的主张、国家的政策和法律，其中包括越共中央书记处2023年10月25日签发的关于在新形势下继续巩固、完善和提高基层医疗卫生活动质量的第25-CT/TW号指示和越共中央政治局2025年9月9日签发的关于加强保护、照顾和提高人民健康水平若干突破性措施的第72-NQ/TW号决议。特别是，近日第十六届国会已通过关于批准2026-2035年阶段文化-社会、农村、民族和山区发展国家目标计划的投资主张的第46/2026/QH16号决议。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/rWAB2RTyZFdrMrlCnkw7zA1EwxgMO8mMD28wP5QE0bYBOASkSw9yuTuKwgL9YXCx/261216a02.png.avif?w=1200&ssl=1&quality=75" alt="261216a02.png"></div><p align="center"><em>261216a02.png</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FrWAB2RTyZFdrMrlCnkw7zA1EwxgMO8mMD28wP5QE0bYBOASkSw9yuTuKwgL9YXCx%2F261216a02.png.avif&q=75" alt="261216a02.png"></div><p align="center"><em>261216a02.png</em></p>
 
 阮氏莲香副部长在会上发言。（陈明 摄）
 
@@ -716,7 +716,7 @@
 
 安吉拉·普拉特博士在会上发言时强调，世界卫生组织始终优先支持越南卫生部门提升能力，尤其是预防卫生体系能力，以应对未来的疫情、改善环境、推进健康生活方式并保障卫生安全。世界卫生组织愿与越南一道展开人民保健工作，为地区和世界的可持续发展作出贡献。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/rWAB2RTyZFdrMrlCnkw7zA1EwxgMO8mMD28wP5QE0baotzzkM_un6Xy7X-49R8ps/261216a03.png.avif?w=1200&ssl=1&quality=75" alt="261216a03.png"></div><p align="center"><em>261216a03.png</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FrWAB2RTyZFdrMrlCnkw7zA1EwxgMO8mMD28wP5QE0baotzzkM_un6Xy7X-49R8ps%2F261216a03.png.avif&q=75" alt="261216a03.png"></div><p align="center"><em>261216a03.png</em></p>
 
 安吉拉·普拉特博士在会上发言。（陈明 摄）
 
@@ -732,7 +732,7 @@
 
 越南卫生部食品安全局近日制定了2027年越南APEC年各场会议、活动和事件的食品安全保障计划，集中于APEC领导人非正式会议周以及有高层领导、国际代表和国内嘉宾参加的各项活动。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTp0us4aCcCXzSLZDc0tVtH1wtEHn7Rfh0SpayRZoHRA0g/images.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTp0us4aCcCXzSLZDc0tVtH1wtEHn7Rfh0SpayRZoHRA0g%2Fimages.jpg.webp&q=75"></div>
 
 根据食品安全局制定的计划，食品安全保障工作须主动、协同、全面开展，并贯穿2027年APEC各项活动前、中、后各个阶段。计划要求重点对服务于APEC各项会议和活动的食品原料供应、食品生产、加工、经营及餐饮服务单位实施严格监管；主动开展监测，及早发现并及时处置食品安全风险和突发事件；充分配备人员、交通工具和设备，并制定食品中毒事件应急处置预案。
 
@@ -782,7 +782,7 @@
 
 宣布基本完成谈判是一个重要的开端，而接下来的挑战在于如何将这一成果转化为切实高效的合作，为双方带来实实在在的利益。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmenmtzmZtsuJu2G0h3kaRyAUaY8nQwRi5ZbaJlyUIy0iI3MXMnhjKDHUK7aQW53ZjpAbcG-0fPgjQfSSm9h2CxQ/2aoborjtqjy3dd1ogxhne9i4qhedzw6ztv1ai4c8.jpg.avif?w=1200&ssl=1&quality=75" alt="中国社会经济系统分析研究会常务理事张建平。（受访者供图）"></div><p align="center"><em>中国社会经济系统分析研究会常务理事张建平。（受访者供图）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmenmtzmZtsuJu2G0h3kaRyAUaY8nQwRi5ZbaJlyUIy0iI3MXMnhjKDHUK7aQW53ZjpAbcG-0fPgjQfSSm9h2CxQ%2F2aoborjtqjy3dd1ogxhne9i4qhedzw6ztv1ai4c8.jpg.avif&q=75" alt="中国社会经济系统分析研究会常务理事张建平。（受访者供图）"></div><p align="center"><em>中国社会经济系统分析研究会常务理事张建平。（受访者供图）</em></p>
 
 中国社会经济系统分析研究会常务理事张建平指出，越南正加快推进工业化进程，并拥有劳动力方面的较大优势。凭借约1亿人口的市场规模、约5000美元的人均国内生产总值（GDP）以及正处于增长阶段的经济体量，越南在拓展国际经贸合作方面仍拥有广阔空间。在此背景下，对美贸易关系具有尤为重要的意义。
 
@@ -794,7 +794,7 @@
 
 然而，这一转型过程并非易事。作为一个发展中经济体，越南依然面临诸多巨大压力与挑战，尤其是在人力资源素质、营商环境以及内生创新能力等方面的短板与局限。因此，能否把握住机遇并提升在全球价值链中的地位，不仅取决于国际合作，更有赖于越南自身深化改革、增强内生动力以及推动可持续发展的切实努力。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmenmtzmZtsuJu2G0h3kaRyBhaUdMOtT9Bjrgapd-xM4sjpT-DLNb-Xn_qNtWTt0M4agtHzPcNQAdAfBscdibQpI/9d32ba8e-b301-4cc7-aaf7-f58312a69979.jpg.avif?w=1200&ssl=1&quality=75" alt="俄罗斯Lao Viet Foods有限责任公司营销发展总监安东·谢尔盖耶维奇。（受访者供图）"></div><p align="center"><em>俄罗斯Lao Viet Foods有限责任公司营销发展总监安东·谢尔盖耶维奇。（受访者供图）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmenmtzmZtsuJu2G0h3kaRyBhaUdMOtT9Bjrgapd-xM4sjpT-DLNb-Xn_qNtWTt0M4agtHzPcNQAdAfBscdibQpI%2F9d32ba8e-b301-4cc7-aaf7-f58312a69979.jpg.avif&q=75" alt="俄罗斯Lao Viet Foods有限责任公司营销发展总监安东·谢尔盖耶维奇。（受访者供图）"></div><p align="center"><em>俄罗斯Lao Viet Foods有限责任公司营销发展总监安东·谢尔盖耶维奇。（受访者供图）</em></p>
 
 俄罗斯Lao Viet Foods有限责任公司营销发展总监安东·谢尔盖耶维奇（Anton Sergeyevich）认为，《对等、公平与平衡贸易协定》（ART）不仅能为美国企业开辟新机遇，也惠及在越运营的广大国际工商界。越南扩大市场准入、对美国绝大多数工业品和农产品削减关税，以及破除部分非关税壁垒等举措，将有力促进贸易往来、增强市场活力并注入新的增长动力。随着贸易程序更加透明便捷、物流基础设施不断完善以及管理标准持续提升，其他外资企业同样能够从中受益。
 
@@ -816,7 +816,7 @@
 
 胡志明市人民委员会常务副主席阮禄河在12月15日举行的2026年胡志明市物流论坛上表示，胡志明市设定目标，不仅要成为全国最大的物流枢纽，还要逐步建设成为深度融入区域和全球供应链的国际物流中心。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnTWqCCNDapzrB1101z-Lcihdr3fxJSPkDYbj6vKd3tKbQ/tphcm.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnTWqCCNDapzrB1101z-Lcihdr3fxJSPkDYbj6vKd3tKbQ%2Ftphcm.jpg.webp&q=75"></div>
 
 据越通社报道，胡志明市人民委员会常务副主席阮禄河在15日举行的2026年胡志明市物流论坛上表示，胡志明市设定目标，不仅要成为全国最大的物流枢纽，还要逐步建设成为深度融入区域和全球供应链的国际物流中心。
 
@@ -848,7 +848,7 @@
 
 广治省人民委员会副主席黎文宝在致悼词时强调，在抗美救国战争时期，长山山脉以及以胡志明主席命名的战略运输线具有极其重要的地位，连接着北方大后方与南方前线。越南军民顽强坚守，确保交通大动脉畅通无阻，为解放南方、统一国家作出了重要贡献。世世代代干部、战士和人民在长山路上的英勇牺牲将被祖国和人民永远铭记。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmenmtzmZtsuJu2G0h3kaRyA7wFIkVd3p1MNbFvBDQ-SF2BtyEUzriO4895-J317SHmrB848pAxEYBQGq87UagH5LRfi9GnoYtCRK5VhXk48GTj-dco3PffNDnL5i_oZbnA/vnanet-potal-quang-tri-to-chuc-le-truy-dieu-an-tang-36-hai-cot-liet-si.jpg.avif?w=1200&ssl=1&quality=75" alt="越南广治省隆重举行36具烈士遗骸悼念暨安葬仪式。（图片来源：越通社）"></div><p align="center"><em>越南广治省隆重举行36具烈士遗骸悼念暨安葬仪式。（图片来源：越通社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmenmtzmZtsuJu2G0h3kaRyA7wFIkVd3p1MNbFvBDQ-SF2BtyEUzriO4895-J317SHmrB848pAxEYBQGq87UagH5LRfi9GnoYtCRK5VhXk48GTj-dco3PffNDnL5i_oZbnA%2Fvnanet-potal-quang-tri-to-chuc-le-truy-dieu-an-tang-36-hai-cot-liet-si.jpg.avif&q=75" alt="越南广治省隆重举行36具烈士遗骸悼念暨安葬仪式。（图片来源：越通社）"></div><p align="center"><em>越南广治省隆重举行36具烈士遗骸悼念暨安葬仪式。（图片来源：越通社）</em></p>
 
 响应“加快推进烈士遗骸寻找、归集和身份确认500个昼夜行动”，广治省军事指挥部第一烈士遗骸搜寻归集队战胜了重重困难，在上泽乡和民化乡搜寻、发现并归集了上述36具烈士遗骸。将烈士遗骸迎回巴坡烈士陵园与战友们共同安息，体现了深切的感恩之情与“饮水思源”的传统美德。
 
@@ -862,7 +862,7 @@
 
 *2026-12-16 18:46｜Nhan Dan Online*
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAH89Thnwt0uVdjHodS82bz1TCDFCt-vVVioSxNA6M6gSA/taihiensua.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAH89Thnwt0uVdjHodS82bz1TCDFCt-vVVioSxNA6M6gSA%2Ftaihiensua.jpg.webp&q=75"></div>
 
 12月15日下午，“山河檄文·独立渴望——胡志明主席与《全民抗战号召书》”专题展览在河内胡志明博物馆开幕。
 
@@ -1088,31 +1088,31 @@
 
 1946年12月20日上午，越南之声广播电台从设在河内章美沉洞（Hang Trầm）的秘密播音基地向全国播发了胡志明主席的《全国抗战号召书》，号召全民族挺身而出，保卫祖国的独立与自由。80年后的今天，重访这片历史圣地，我们仿佛依然能听到那个历史时刻的回响。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/pjalj4nLaajVIhVrHAFHCO-H8RAvQT_WwysJYaKIWBLcFsxY5XHRZ0S-3jTAYu_-/2.jpg.avif?w=1200&ssl=1&quality=75" alt="2.jpg"></div><p align="center"><em>2.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2Fpjalj4nLaajVIhVrHAFHCO-H8RAvQT_WwysJYaKIWBLcFsxY5XHRZ0S-3jTAYu_-%2F2.jpg.avif&q=75" alt="2.jpg"></div><p align="center"><em>2.jpg</em></p>
 
 1946年12月15日，沉洞被选定为越南之声广播电台的备用播音基地，在此部署了一台1.5千瓦发射机、一台1千瓦发射机和一台500瓦发射机。发射机与发电机安置在沉山石洞内，天线架设在山顶，播音室则设在一座钢筋混凝土碉堡之中。1946年12月19日晚，郎炮台打响第一炮、发出全国抗战信号后，越南之声广播电台的技术人员随即撤往沉洞基地。（妙商 摄）
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/pjalj4nLaajVIhVrHAFHCO-H8RAvQT_WwysJYaKIWBJrbBDZNp71tJxFxWsoJstZ/3.jpg.avif?w=1200&ssl=1&quality=75" alt="3.jpg"></div><p align="center"><em>3.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2Fpjalj4nLaajVIhVrHAFHCO-H8RAvQT_WwysJYaKIWBJrbBDZNp71tJxFxWsoJstZ%2F3.jpg.avif&q=75" alt="3.jpg"></div><p align="center"><em>3.jpg</em></p>
 
 1946年12月20日至1947年3月4日期间，越南之声广播电台在沉洞保持了不间断的电波播音。（妙商 摄）
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/pjalj4nLaajVIhVrHAFHCO-H8RAvQT_WwysJYaKIWBKO8yK_yNjP3NvkIqNdTJur/4.jpg.avif?w=1200&ssl=1&quality=75" alt="4.jpg"></div><p align="center"><em>4.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2Fpjalj4nLaajVIhVrHAFHCO-H8RAvQT_WwysJYaKIWBKO8yK_yNjP3NvkIqNdTJur%2F4.jpg.avif&q=75" alt="4.jpg"></div><p align="center"><em>4.jpg</em></p>
 
 正是在沉洞，1947年1月21日晚（丁亥年除夕夜），胡志明主席在国威府主持召开政府会议后，回到设在沉洞的越南之声广播电台驻地，向全国同胞和战士宣读新年贺词：“金星红旗迎风飘扬，抗战号角响彻山河。”（妙商 摄）
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/pjalj4nLaajVIhVrHAFHCO-H8RAvQT_WwysJYaKIWBKJgKevv7J1OW9mc8PD0vvd/5.jpg.avif?w=1200&ssl=1&quality=75" alt="5.jpg"></div><p align="center"><em>5.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2Fpjalj4nLaajVIhVrHAFHCO-H8RAvQT_WwysJYaKIWBKJgKevv7J1OW9mc8PD0vvd%2F5.jpg.avif&q=75" alt="5.jpg"></div><p align="center"><em>5.jpg</em></p>
 
 坐落在沉寺国家级历史文化遗迹群内的越南之声广播电台标志。胡志明主席通过越南之声广播电台播发的《全国抗战号召书》全文简明扼要、朴实无华却铿锵有力，产生了巨大的鼓舞和号召力量，成为引领全国人民迈入保卫祖国独立与自由的长期艰苦抗战的进军号令。（妙商 摄）
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/pjalj4nLaajVIhVrHAFHCO-H8RAvQT_WwysJYaKIWBKtF8Lmn2VWnwjxp7OSxek8/6.jpg.avif?w=1200&ssl=1&quality=75" alt="6.jpg"></div><p align="center"><em>6.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2Fpjalj4nLaajVIhVrHAFHCO-H8RAvQT_WwysJYaKIWBKtF8Lmn2VWnwjxp7OSxek8%2F6.jpg.avif&q=75" alt="6.jpg"></div><p align="center"><em>6.jpg</em></p>
 
 位于沉寺国家级历史文化遗迹群内的沉山。（妙商 摄）
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/pjalj4nLaajVIhVrHAFHCO-H8RAvQT_WwysJYaKIWBKCmiXOO9aoHb3tHDDt7-tf/7.jpg.avif?w=1200&ssl=1&quality=75" alt="7.jpg"></div><p align="center"><em>7.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2Fpjalj4nLaajVIhVrHAFHCO-H8RAvQT_WwysJYaKIWBKCmiXOO9aoHb3tHDDt7-tf%2F7.jpg.avif&q=75" alt="7.jpg"></div><p align="center"><em>7.jpg</em></p>
 
 由原章美县（现章美坊）于2025年1月6日动工兴建的“沉寺—百间寺国家级遗迹群修缮美化及胡志明主席陈列馆建设项目”目前正处于最后收尾阶段。该项目预计于2026年12月16日竣工落成，以庆祝胡伯伯发表《全国抗战号召书》80周年。（妙商 摄）
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/pjalj4nLaajVIhVrHAFHCO-H8RAvQT_WwysJYaKIWBIVfMlwkwgxnJAjuFb2eQt-/8.jpg.avif?w=1200&ssl=1&quality=75" alt="8.jpg"></div><p align="center"><em>8.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2Fpjalj4nLaajVIhVrHAFHCO-H8RAvQT_WwysJYaKIWBIVfMlwkwgxnJAjuFb2eQt-%2F8.jpg.avif&q=75" alt="8.jpg"></div><p align="center"><em>8.jpg</em></p>
 
 贯彻落实加快数字化转型与文化遗产价值保护弘扬相结合的方针，章美坊人民委员会已对辖区内10处国家级文物古迹实施了数字化建设。通过视频、图片以及VR360全景虚拟游览空间，民众和游客可以远程了解遗迹风貌，探索各处景点的自然景观、建筑艺术与突出价值。（妙商 摄）
 
@@ -1126,7 +1126,7 @@
 
 当地时间12月14日晚（河内时间12月15日上午），越共中央总书记、国家主席苏林出席了在二十国集团（G20）峰会框架内举行的招待宴会。宴会由美国总统唐纳德·特朗普及夫人梅拉尼娅·特朗普在美国佛罗里达州棕榈滩市的海湖庄园度假区（Mar-a-Lago）主持。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnSFjHFtwRuiscF9KSQjWC1uj6BPre3A9jTqh8yUst2SOw/tongbithu.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnSFjHFtwRuiscF9KSQjWC1uj6BPre3A9jTqh8yUst2SOw%2Ftongbithu.jpg.webp&q=75"></div>
 
 2026年12月16日星期三 22:23
 
@@ -1144,7 +1144,7 @@
 
 12月15日上午（河内时间当晚），在美国迈阿密举行的二十国集团峰会期间，越共中央总书记、国家主席苏林出席了以“能源”为主题的第二阶段全体会议。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIguYH86o3RJZ1N8h2sSalrm/1.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIguYH86o3RJZ1N8h2sSalrm%2F1.jpg.webp&q=75"></div>
 
 2026年12月16日星期三 22:23
 
@@ -1236,7 +1236,7 @@
 
 日前，国际艺术周在柬埔寨白马省Kep West举行，涵盖艺术展示、风筝节、绘画展览、露天电影放映、音乐交流和社区交流等丰富多彩的活动。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7jHrW-Y7WuNesKnYWXV0EZV8J-EiPuD2kk4_qeYTS7rkw/1612kep.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7jHrW-Y7WuNesKnYWXV0EZV8J-EiPuD2kk4_qeYTS7rkw%2F1612kep.jpg.webp&q=75"></div>
 
 越南驻柬埔寨大使阮明武偕夫人出席活动。白马省省长索姆·皮塞特（Som Piseth）和柬埔寨国土规划与建设部国务秘书彭索帕尔（Pen Sophal）在开幕式上致辞时，高度评价此次活动在促进文化艺术交流和宣传推介白马省旅游潜力方面的重要意义。
 
@@ -1272,7 +1272,7 @@
 
 2026年是文化艺术活动丰富多彩的一年，举办了多项规模较大、影响广泛、意义突出的活动，反映了文化生活的变化，以及越南弘扬传统价值、推动创新和融入国际社会所作出的努力。回顾一年来的文化艺术活动，12月11日，越南文化、体育与旅游部公布了《2026年文化、体育和旅游十大代表性事件》。这些事件从15项候选事件中产生，评选依据包括新闻媒体代表现场投票和公众网络投票。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/dKaI-aTn3OQ-53S3BhdByQRY6RGmW1IW2AbibxyLen2fR9e7Pmbf8f_qDuSVNlfwPRJ8n6iKLIn-qokBOFsrsinsXPZEmRdSZZOciGqUzWV2vd_ElI-QNhuPq8p3e0pt/vna-potal-sac-mau-nam-chau-hoi-tu-ben-ho-hoan-kiem.jpg.avif?w=1200&ssl=1&quality=75" alt="vna-potal-sac-mau-nam-chau-hoi-tu-ben-ho-hoan-kiem.jpg"></div><p align="center"><em>vna-potal-sac-mau-nam-chau-hoi-tu-ben-ho-hoan-kiem.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FdKaI-aTn3OQ-53S3BhdByQRY6RGmW1IW2AbibxyLen2fR9e7Pmbf8f_qDuSVNlfwPRJ8n6iKLIn-qokBOFsrsinsXPZEmRdSZZOciGqUzWV2vd_ElI-QNhuPq8p3e0pt%2Fvna-potal-sac-mau-nam-chau-hoi-tu-ben-ho-hoan-kiem.jpg.avif&q=75" alt="vna-potal-sac-mau-nam-chau-hoi-tu-ben-ho-hoan-kiem.jpg"></div><p align="center"><em>vna-potal-sac-mau-nam-chau-hoi-tu-ben-ho-hoan-kiem.jpg</em></p>
 
 展示灵感源自越南传统美术和纹样的奥黛设计作品。（图片来源：越通社）
 
@@ -1360,7 +1360,7 @@ WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参
 
 此次展览不仅促进越南与韩国的艺术交流与合作，还汇聚社会各方资源，携手援助越南橙剂/二恶英受害者。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7i0TFpOQVz8UM4E2RhypP2a8J-EiPuD2kk4_qeYTS7rkw/1612art.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7i0TFpOQVz8UM4E2RhypP2a8J-EiPuD2kk4_qeYTS7rkw%2F1612art.jpg.webp&q=75"></div>
 
 日前，2026 ART HANOI国际艺术展在河内正式开幕，拉开越韩系列艺术交流活动的序幕。
 
@@ -1404,7 +1404,7 @@ BOM基金会、HOAVAVA组织及艺术家们的共同参与，有助于将艺术�
 
 2026年全球网络安全战正在发生深刻变化：人工智能从一种被用来“协助”犯罪活动的工具，变成了一种能够直接处理大部分攻击过程而无需频繁人工干预的对象。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLDOdMENfzhbge-vOhB5mXw0VAZ3hjogbZG2bQPnbpZuSdaJebVxR33z-kGn7hJGkAQ/1-1700.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLDOdMENfzhbge-vOhB5mXw0VAZ3hjogbZG2bQPnbpZuSdaJebVxR33z-kGn7hJGkAQ%2F1-1700.jpg.webp&q=75"></div>
 
 加强国际合作已成为世界在网络安全这个无声且无国界的领域取得优势的迫切需要。
 
@@ -1430,7 +1430,7 @@ BOM基金会、HOAVAVA组织及艺术家们的共同参与，有助于将艺术�
 
 *2026-12-16 12:30｜更新：2026-12-16 14:32｜Nhan Dan Online*
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhH3lsNrux8h_uj_iTHv9u7Vf1b2cLQx9qjMeKIdxMgLsOxA1AIAS3lXRfm0adz43Q/a0eb46677ccc4cddb55dafad5b37a92b.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhH3lsNrux8h_uj_iTHv9u7Vf1b2cLQx9qjMeKIdxMgLsOxA1AIAS3lXRfm0adz43Q%2Fa0eb46677ccc4cddb55dafad5b37a92b.jpg.webp&q=75"></div>
 
 西非国家经济共同体（ECOWAS）首脑会议日前在尼日利亚首都阿布贾落下帷幕，反映了该组织为维持其核心作用、促进地区稳定与发展所作的不懈努力。然而，在该组织与萨赫勒地区关系出现裂痕后，西非格局不断加剧分化的背景下，未来的发展道路预计并不平坦。
 
@@ -1462,7 +1462,7 @@ BOM基金会、HOAVAVA组织及艺术家们的共同参与，有助于将艺术�
 
 *2026-12-15 19:50｜Nhan Dan Online*
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw4FOUKNPcrkaMs84Y8D23yCgm8KhTnU4Pgwb37GKvE2FA/261215a09.png.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw4FOUKNPcrkaMs84Y8D23yCgm8KhTnU4Pgwb37GKvE2FA%2F261215a09.png.webp&q=75"></div>
 
 据越通社报道，值此全国抗战日80周年（1946年12月19日—2026年12月19日）之际，加拿大专门研究胡志明主席的学者阮台庄博士认为，回顾1946年越南在外交方面所付出的努力，有助于加拿大读者更清晰地理解越南为何最终作出全面抗战的抉择。
 
@@ -1492,7 +1492,7 @@ BOM基金会、HOAVAVA组织及艺术家们的共同参与，有助于将艺术�
 
 值此捷克共和国总理安德烈·巴比什对越南进行正式访问之际，双方就访问成果发表了联合声明。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwULk2DiuuApNCRkC3xwp9BOZ/dsc.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwULk2DiuuApNCRkC3xwp9BOZ%2Fdsc.jpg.webp&q=75"></div>
 
 值此捷克共和国总理安德烈·巴比什对越南进行正式访问之际，双方就访问成果发表联合声明。全文如下：
 
@@ -1536,7 +1536,7 @@ BOM基金会、HOAVAVA组织及艺术家们的共同参与，有助于将艺术�
 
 *2026-11-26 15:36｜更新：2026-11-28 00:38｜Nhan Dan Online*
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhMJG7jVUTaMlGUlSXKUdNJJ_qCQ0WvAxDacU64z4HPug/thu-do.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhMJG7jVUTaMlGUlSXKUdNJJ_qCQ0WvAxDacU64z4HPug%2Fthu-do.jpg.webp&q=75"></div>
 
 在河内经历了49个昼夜的激烈战斗后，1947年丁亥年春节正月初一晚，首都团举办了一场外交宴会，邀请美国、英国、中华民国总领事以及印度侨民代表出席。这不仅是一项独具匠心的倡议，旨在驳斥法国殖民者的宣传论调，而且还生动展现了河内人民、越南人民在踏上长期抗战征程时所具有的优雅风度、沉着坚定的气度和坚定不移的信念。
 
@@ -1590,7 +1590,7 @@ BOM基金会、HOAVAVA组织及艺术家们的共同参与，有助于将艺术�
 
 此次访问开展了丰富多样的务实活动，有助于巩固和加强越南与哈萨克斯坦和俄罗斯之间的政治互信，促进彼此的传统友谊，弘扬立法机构在促进双边关系中的作用，开辟广阔的合作空间，为发挥各自国家的潜力和优势创造条件，并将越南与哈萨克斯坦和俄罗斯的关系提升到新水平。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/Gyuv_fprELOb0uOdX6-dQe6d49zLHujHYK4vWE8CFmVevLZWB4YoHcg903zQSh8o/1797261713035.png.avif?w=1200&ssl=1&quality=75" alt="1797261713035.png"></div><p align="center"><em>1797261713035.png</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGyuv_fprELOb0uOdX6-dQe6d49zLHujHYK4vWE8CFmVevLZWB4YoHcg903zQSh8o%2F1797261713035.png.avif&q=75" alt="1797261713035.png"></div><p align="center"><em>1797261713035.png</em></p>
 
 2026年12月8日，越南国会主席陈青敏偕夫人率领越南高级代表团启程对哈萨克斯坦共和国和俄罗斯联邦进行正式访问，共同主持越南国会与俄罗斯联邦国家杜马议会合作委员会第五次会议。（图片来源：越通社）
 
@@ -1600,7 +1600,7 @@ BOM基金会、HOAVAVA组织及艺术家们的共同参与，有助于将艺术�
 
 越南国会主席陈青敏表示，越南始终珍视与本国在中亚地区的头等重要伙伴——哈萨克斯坦的传统友谊和战略伙伴关系；越南重视哈萨克斯坦人民过去在越南争取民族独立斗争以及在当今越南的国家建设和发展中给予越南的宝贵支持和帮助。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/Gyuv_fprELOb0uOdX6-dQe6d49zLHujHYK4vWE8CFmUx304VpWkxi8o47rrH2E5B/1797261714084.png.avif?w=1200&ssl=1&quality=75" alt="1797261714084.png"></div><p align="center"><em>1797261714084.png</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGyuv_fprELOb0uOdX6-dQe6d49zLHujHYK4vWE8CFmUx304VpWkxi8o47rrH2E5B%2F1797261714084.png.avif&q=75" alt="1797261714084.png"></div><p align="center"><em>1797261714084.png</em></p>
 
 越南国会主席陈青敏会见哈萨克斯坦总统卡西姆若马尔特·托卡耶夫。（图片来源：越通社）
 
@@ -1610,7 +1610,7 @@ BOM基金会、HOAVAVA组织及艺术家们的共同参与，有助于将艺术�
 
 在会见哈萨克斯坦总理奥扎斯·别克捷诺夫（Olzhas Abayevich Bektenov）时，国会主席陈青敏表示，越方将哈方视为本地区的重要伙伴。奥扎斯·别克捷诺夫总理强调，哈方愿与越方一道加强各层次、各渠道的合作。哈萨克斯坦政府将致力于实现各项高层协议，推动两国关系在各领域发展。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/Gyuv_fprELOb0uOdX6-dQe6d49zLHujHYK4vWE8CFmWuY1it_EhHFRNDtME73n22/1797261715130.png.avif?w=1200&ssl=1&quality=75" alt="1797261715130.png"></div><p align="center"><em>1797261715130.png</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGyuv_fprELOb0uOdX6-dQe6d49zLHujHYK4vWE8CFmWuY1it_EhHFRNDtME73n22%2F1797261715130.png.avif&q=75" alt="1797261715130.png"></div><p align="center"><em>1797261715130.png</em></p>
 
 国会主席陈青敏会见哈萨克斯坦总理奥扎斯·别克捷诺夫。（图片来源：越通社）
 
@@ -1620,7 +1620,7 @@ BOM基金会、HOAVAVA组织及艺术家们的共同参与，有助于将艺术�
 
 越南国会主席陈青敏和哈萨克斯坦库鲁尔泰（议会）议长艾别克·达杰拜在会谈中高度评价两国关系的积极发展，一致同意加强代表团互访、高层和各级别接触以及各渠道交往；配合有效落实高层共识和协议，通过具体计划和项目推动战略伙伴关系发展。双方为发展越南共产党与哈萨克斯坦阿迪列特党及哈萨克斯坦各政党之间的关系予以支持。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/Gyuv_fprELOb0uOdX6-dQbAl80u4uBk4v8FzKryZ7f9sBRAUcEoZBWP2zO3DRyCBruWUxZPBEdmku17iGYdZPRGZukoDtz9y4ANVy26muRFyKvrbZq62DLc8QoC85z-oaelHz2Mt2TzrjdrqG7HC3F7xTTEk2-t1iMWqCdzkEe7wn4SI-4PaSTj-p5hNLuuT/vna-potal-chu-tich-quoc-hoi-hoi-dam-voi-chu-tich-quoc-hoi-cong-hoa-kazakhstan-9207497-1575x1050.jpg.avif?w=1200&ssl=1&quality=75" alt="vna-potal-chu-tich-quoc-hoi-hoi-dam-voi-chu-tich-quoc-hoi-cong-hoa-kazakhstan-9207497-1575x1050.jpg"></div><p align="center"><em>vna-potal-chu-tich-quoc-hoi-hoi-dam-voi-chu-tich-quoc-hoi-cong-hoa-kazakhstan-9207497-1575x1050.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGyuv_fprELOb0uOdX6-dQbAl80u4uBk4v8FzKryZ7f9sBRAUcEoZBWP2zO3DRyCBruWUxZPBEdmku17iGYdZPRGZukoDtz9y4ANVy26muRFyKvrbZq62DLc8QoC85z-oaelHz2Mt2TzrjdrqG7HC3F7xTTEk2-t1iMWqCdzkEe7wn4SI-4PaSTj-p5hNLuuT%2Fvna-potal-chu-tich-quoc-hoi-hoi-dam-voi-chu-tich-quoc-hoi-cong-hoa-kazakhstan-9207497-1575x1050.jpg.avif&q=75" alt="vna-potal-chu-tich-quoc-hoi-hoi-dam-voi-chu-tich-quoc-hoi-cong-hoa-kazakhstan-9207497-1575x1050.jpg"></div><p align="center"><em>vna-potal-chu-tich-quoc-hoi-hoi-dam-voi-chu-tich-quoc-hoi-cong-hoa-kazakhstan-9207497-1575x1050.jpg</em></p>
 
 国会主席陈青敏和哈萨克斯坦库鲁尔泰（议会）议长艾别克·达杰拜举行会谈。（图片来源：越通社）
 
@@ -1630,13 +1630,13 @@ BOM基金会、HOAVAVA组织及艺术家们的共同参与，有助于将艺术�
 
 两位领导人表示高度重视教育培训、文化、旅游以及青年与民间交流合作；重视加强两国年轻一代的联系与支持，特别是通过历史文化传统教育与培训合作。这是培育两国人民友谊、增进理解与凝聚力、推动双边关系长期可持续发展的重要基础。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/Gyuv_fprELOb0uOdX6-dQe6d49zLHujHYK4vWE8CFmVdB6V8jCXuwGi34CEyF2No/1797263110935.png.avif?w=1200&ssl=1&quality=75" alt="越南国会主席陈青敏与哈萨克斯坦库鲁尔泰（议会）议长艾别克·达杰拜参观哈萨克斯坦共和国议会会议厅。（图：越通社）"></div><p align="center"><em>越南国会主席陈青敏与哈萨克斯坦库鲁尔泰（议会）议长艾别克·达杰拜参观哈萨克斯坦共和国议会会议厅。（图：越通社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGyuv_fprELOb0uOdX6-dQe6d49zLHujHYK4vWE8CFmVdB6V8jCXuwGi34CEyF2No%2F1797263110935.png.avif&q=75" alt="越南国会主席陈青敏与哈萨克斯坦库鲁尔泰（议会）议长艾别克·达杰拜参观哈萨克斯坦共和国议会会议厅。（图：越通社）"></div><p align="center"><em>越南国会主席陈青敏与哈萨克斯坦库鲁尔泰（议会）议长艾别克·达杰拜参观哈萨克斯坦共和国议会会议厅。（图：越通社）</em></p>
 
 哈萨克斯坦议会已成立对越友好议员小组，愿加强与越南国会的合作，分享立法、监督、经济数字化及环境保护等方面的经验。哈萨克斯坦希望了解并借鉴越南的发展经验，其中包括80多年来越南国会按一院制模式组织和运作的经验。
 
 哈萨克斯坦库鲁尔泰（议会）议长艾别克·达杰拜
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/Gyuv_fprELOb0uOdX6-dQbAl80u4uBk4v8FzKryZ7f9sBRAUcEoZBWP2zO3DRyCBAl149L9nJRSNm43OhXMDp-1vbwF9D2ei9ShqwU_ZFbgf4kTh73q7a_7ouDsTbCz188CGadD9DRpMgc_lYtvkjUIUr1OoqFNTPekPcz9fxa7JRBt0kqmYQG5BugxPVO3KCrx8QmZNTeyBt1SwZZIjGQ/vna-potal-chu-tich-quoc-hoi-tran-thanh-man-nhan-danh-hieu-giao-su-danh-du-tai-dai-hoc-quoc-gia-a-au-9209902-1575x886.jpg.avif?w=1200&ssl=1&quality=75" alt="vna-potal-chu-tich-quoc-hoi-tran-thanh-man-nhan-danh-hieu-giao-su-danh-du-tai-dai-hoc-quoc-gia-a-au-9209902-1575x886.jpg"></div><p align="center"><em>vna-potal-chu-tich-quoc-hoi-tran-thanh-man-nhan-danh-hieu-giao-su-danh-du-tai-dai-hoc-quoc-gia-a-au-9209902-1575x886.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGyuv_fprELOb0uOdX6-dQbAl80u4uBk4v8FzKryZ7f9sBRAUcEoZBWP2zO3DRyCBAl149L9nJRSNm43OhXMDp-1vbwF9D2ei9ShqwU_ZFbgf4kTh73q7a_7ouDsTbCz188CGadD9DRpMgc_lYtvkjUIUr1OoqFNTPekPcz9fxa7JRBt0kqmYQG5BugxPVO3KCrx8QmZNTeyBt1SwZZIjGQ%2Fvna-potal-chu-tich-quoc-hoi-tran-thanh-man-nhan-danh-hieu-giao-su-danh-du-tai-dai-hoc-quoc-gia-a-au-9209902-1575x886.jpg.avif&q=75" alt="vna-potal-chu-tich-quoc-hoi-tran-thanh-man-nhan-danh-hieu-giao-su-danh-du-tai-dai-hoc-quoc-gia-a-au-9209902-1575x886.jpg"></div><p align="center"><em>vna-potal-chu-tich-quoc-hoi-tran-thanh-man-nhan-danh-hieu-giao-su-danh-du-tai-dai-hoc-quoc-gia-a-au-9209902-1575x886.jpg</em></p>
 
 越南国会主席陈青敏在欧亚国立大学发表政策演讲。（图片来源：越通社）
 
@@ -1646,7 +1646,7 @@ BOM基金会、HOAVAVA组织及艺术家们的共同参与，有助于将艺术�
 
 越南国会主席陈青敏指出，在战略竞争日益激烈的世界中，经济关系的扩大和多样化对于每个国家的自力更生能力至关重要。越南一贯奉行独立、自主、多边化、多样化外交政策，并认为与哈萨克斯坦多方向对外政策有许多契合点。两国都重视自主决定自身发展道路，都希望维护和平、稳定环境，在尊重国际法和《联合国宪章》基础上推动国际合作。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/rrg1G1vl1wHtd9JbHMCTqL_R3ii7YWUNfAYokFKr1O5bkRq4B3_BfCSFsqTZkcgR/1797263111873.png.avif?w=1200&ssl=1&quality=75" alt="越南国会主席陈青敏在欧亚国立大学发表政策演讲。（图片来源：越通社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2Frrg1G1vl1wHtd9JbHMCTqL_R3ii7YWUNfAYokFKr1O5bkRq4B3_BfCSFsqTZkcgR%2F1797263111873.png.avif&q=75" alt="越南国会主席陈青敏在欧亚国立大学发表政策演讲。（图片来源：越通社）"></div>
 
 国会主席陈青敏提出一些具体合作方向。他指出，双方应共同为新增长动力创造有利的制度环境。两个立法机构需要加强代表团互访，建立专门委员会经常交流机制，分享新领域立法和政策监督经验。
 
@@ -1656,19 +1656,19 @@ BOM基金会、HOAVAVA组织及艺术家们的共同参与，有助于将艺术�
 
 在会见越南驻哈萨克斯坦大使馆干部、工作人员及旅哈越南人社群代表时，国会主席陈青敏高度评价越南驻哈萨克斯坦大使馆所作出的努力；建议大使馆积极促进两国各部门和地方之间的对接合作，推动各项合作协议有效落实；建议大使馆发挥桥梁纽带作用，为双方充分挖掘各自潜力和优势创造条件，推动两国合作关系不断深化、取得务实成效。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/Gyuv_fprELOb0uOdX6-dQe6d49zLHujHYK4vWE8CFmXInxzUxKyHF5YxUFMbiDE7/1797263112913.png.avif?w=1200&ssl=1&quality=75" alt="旅居哈萨克斯坦越南人社群代表向国会主席陈青敏和夫人阮氏清娥赠送礼物。（图片来源：越通社）"></div><p align="center"><em>旅居哈萨克斯坦越南人社群代表向国会主席陈青敏和夫人阮氏清娥赠送礼物。（图片来源：越通社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGyuv_fprELOb0uOdX6-dQe6d49zLHujHYK4vWE8CFmXInxzUxKyHF5YxUFMbiDE7%2F1797263112913.png.avif&q=75" alt="旅居哈萨克斯坦越南人社群代表向国会主席陈青敏和夫人阮氏清娥赠送礼物。（图片来源：越通社）"></div><p align="center"><em>旅居哈萨克斯坦越南人社群代表向国会主席陈青敏和夫人阮氏清娥赠送礼物。（图片来源：越通社）</em></p>
 
 国会主席陈青敏在莫斯科克里姆林宫会见了俄罗斯总统普京。国会主席陈青敏对俄罗斯在普京总统的领导下取得的重要成就表示祝贺，并表示珍视普京总统对越南的深厚情谊以及他为推动两国关系发展，特别是促进两国议会合作所作出的重要贡献。
 
 两国领导人高度评价近年来越俄关系所取得的积极进展，特别是双方保持高层交往和代表团互访，不断深化各领域合作，进一步巩固政治互信，为拓展双边关系奠定了坚实基础。双方重申，继续通过各渠道和各层级沟通，推动两国关系发展，传承和发扬两国历代领导人和人民精心培育的真诚传统友谊，深化战略互信，推动越俄全面战略伙伴关系不断走深走实、取得更多务实成果。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/Gyuv_fprELOb0uOdX6-dQe6d49zLHujHYK4vWE8CFmWHHmzLsDFUbRW0ZFGSpuKB/1797263389423.png.avif?w=1200&ssl=1&quality=75" alt="越南国会主席陈青敏会见俄罗斯总统普京。（图片来源：越通社）"></div><p align="center"><em>越南国会主席陈青敏会见俄罗斯总统普京。（图片来源：越通社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGyuv_fprELOb0uOdX6-dQe6d49zLHujHYK4vWE8CFmWHHmzLsDFUbRW0ZFGSpuKB%2F1797263389423.png.avif&q=75" alt="越南国会主席陈青敏会见俄罗斯总统普京。（图片来源：越通社）"></div><p align="center"><em>越南国会主席陈青敏会见俄罗斯总统普京。（图片来源：越通社）</em></p>
 
 越南与俄罗斯结下了深厚而长久的友谊。两国于2027年迎来建交77周年。目前，双边合作关系发展势头良好。俄罗斯联邦愿在越南担任2027年亚太经合组织（APEC）东道主期间，为越方筹备和举办相关活动提供支持并给予配合。
 
 会谈中，国会主席陈青敏与俄罗斯国家杜马主席维亚切斯拉夫·沃洛金一致同意，继续发挥两国立法机构的作用，推动有效落实高层协议，其中包括扩大双边贸易额，继续巩固油气合作，拓展可再生能源及和平利用核能领域的合作，加强科学技术、教育培训合作，推动航空互联互通和铁路联运，深化地方合作，协调办好2027年在越南举办的“俄罗斯文化季”各项活动。 双方指出，近段时间，两国人文交流蓬勃发展，其中，文化旅游合作亮点突出，两国互办了多项文化活动，游客数量大幅增长。双方强调，应将此视为增进两国人民相互了解、加强彼此联系的重要契机。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/Gyuv_fprELOb0uOdX6-dQe6d49zLHujHYK4vWE8CFmXQW2g-DIcpyr9W5AD1KD-J/1797263390243.png.avif?w=1200&ssl=1&quality=75" alt="越南国会主席陈青敏与俄罗斯国家杜马主席维亚切斯拉夫·沃洛金举行会谈。（图片来源：越通社）"></div><p align="center"><em>越南国会主席陈青敏与俄罗斯国家杜马主席维亚切斯拉夫·沃洛金举行会谈。（图片来源：越通社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGyuv_fprELOb0uOdX6-dQe6d49zLHujHYK4vWE8CFmXQW2g-DIcpyr9W5AD1KD-J%2F1797263390243.png.avif&q=75" alt="越南国会主席陈青敏与俄罗斯国家杜马主席维亚切斯拉夫·沃洛金举行会谈。（图片来源：越通社）"></div><p align="center"><em>越南国会主席陈青敏与俄罗斯国家杜马主席维亚切斯拉夫·沃洛金举行会谈。（图片来源：越通社）</em></p>
 
 两位领导人还高度评价旅居俄罗斯越南人社群和越南企业所发挥的作用。俄罗斯国家杜马主席维亚切斯拉夫·沃洛金赞同越南国会主席陈青敏提出关于继续为越南人社群在俄罗斯稳定、合法地生活、学习、工作和经商创造便利条件的建议，使其为俄罗斯的发展作出贡献，并进一步培育两国传统友好关系。
 
@@ -1676,7 +1676,7 @@ BOM基金会、HOAVAVA组织及艺术家们的共同参与，有助于将艺术�
 
 会谈中，国会主席陈青敏与俄罗斯联邦会议联邦委员会主席瓦莲京娜·马特维延科就落实2026—2029年联合行动计划、推动地方合作，以及发挥两国立法机构作用、落实高层协议等问题交换了意见。 双方一致同意，继续在各议会间合作机制中加强协调，弘扬多边主义，维护联合国的核心作用，尊重《联合国宪章》和国际法；同时，越方建议俄方在越南担任2027—2030年东盟—俄罗斯关系对话协调国期间给予配合与支持。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/Gyuv_fprELOb0uOdX6-dQe6d49zLHujHYK4vWE8CFmXVAReIWkEkXwcrzJoomiQv/1797264378706.png.avif?w=1200&ssl=1&quality=75" alt="俄罗斯联邦会议联邦委员会主席瓦莲京娜·马特维延科迎接越南国会主席陈青敏。（图片来源：越通社）"></div><p align="center"><em>俄罗斯联邦会议联邦委员会主席瓦莲京娜·马特维延科迎接越南国会主席陈青敏。（图片来源：越通社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGyuv_fprELOb0uOdX6-dQe6d49zLHujHYK4vWE8CFmXVAReIWkEkXwcrzJoomiQv%2F1797264378706.png.avif&q=75" alt="俄罗斯联邦会议联邦委员会主席瓦莲京娜·马特维延科迎接越南国会主席陈青敏。（图片来源：越通社）"></div><p align="center"><em>俄罗斯联邦会议联邦委员会主席瓦莲京娜·马特维延科迎接越南国会主席陈青敏。（图片来源：越通社）</em></p>
 
 两位领导人还就协调推动双方在国防、安全、能源和石油天然气等领域的合作，以及加强科技合作进行了交流，重点关注基础科学、量子技术和人工智能等领域。
 
@@ -1696,7 +1696,7 @@ BOM基金会、HOAVAVA组织及艺术家们的共同参与，有助于将艺术�
 
 越南国会主席陈青敏强调，第五次会议是在一个关键时刻召开的，因为越南第十六届国会和俄罗斯联邦国家杜马第九届任期均刚刚正式开启。这为两国立法机构规划长期合作愿景创造了十分有利的条件，及时将《关于在新阶段进一步巩固越俄全面战略伙伴关系的联合声明》的实施制度化并进行监督。该联合声明是在越共中央总书记、国家主席苏林于2026年9月对俄罗斯联邦进行国事访问期间通过的。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/rrg1G1vl1wHtd9JbHMCTqD1vNvCQQLbtuVAuMqsoQjQT5umRws72azObnmKD7w2aIryLzqeI4UbS_DKFyRQ2crhk0Dd51K7Temvk4YZc-Q3Cz7vj0B5dTUMhoZAtQJZWAltjRxWk2FVUzk1YMr6sR8972-tt4eGfIFEKfnictHLpeXyT90bw7EeA5VbLjiSaWcVeY0Hex3o-mp2r61KtdQ/vna-potal-chu-tich-quoc-hoi-tran-thanh-man-hoi-dam-voi-chu-tich-hoi-dong-lien-bang-quoc-hoi-lien-bang-nga-9215478-1668x2085.jpg.avif?w=1200&ssl=1&quality=75" alt="vna-potal-chu-tich-quoc-hoi-tran-thanh-man-hoi-dam-voi-chu-tich-hoi-dong-lien-bang-quoc-hoi-lien-bang-nga-9215478-1668x2085.jpg"></div><p align="center"><em>vna-potal-chu-tich-quoc-hoi-tran-thanh-man-hoi-dam-voi-chu-tich-hoi-dong-lien-bang-quoc-hoi-lien-bang-nga-9215478-1668x2085.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2Frrg1G1vl1wHtd9JbHMCTqD1vNvCQQLbtuVAuMqsoQjQT5umRws72azObnmKD7w2aIryLzqeI4UbS_DKFyRQ2crhk0Dd51K7Temvk4YZc-Q3Cz7vj0B5dTUMhoZAtQJZWAltjRxWk2FVUzk1YMr6sR8972-tt4eGfIFEKfnictHLpeXyT90bw7EeA5VbLjiSaWcVeY0Hex3o-mp2r61KtdQ%2Fvna-potal-chu-tich-quoc-hoi-tran-thanh-man-hoi-dam-voi-chu-tich-hoi-dong-lien-bang-quoc-hoi-lien-bang-nga-9215478-1668x2085.jpg.avif&q=75" alt="vna-potal-chu-tich-quoc-hoi-tran-thanh-man-hoi-dam-voi-chu-tich-hoi-dong-lien-bang-quoc-hoi-lien-bang-nga-9215478-1668x2085.jpg"></div><p align="center"><em>vna-potal-chu-tich-quoc-hoi-tran-thanh-man-hoi-dam-voi-chu-tich-hoi-dong-lien-bang-quoc-hoi-lien-bang-nga-9215478-1668x2085.jpg</em></p>
 
 国会主席陈青敏向俄罗斯联邦会议联邦委员会主席瓦莲京娜·马特维延科授予友谊勋章。（图片来源：越通社）
 
@@ -1706,7 +1706,7 @@ BOM基金会、HOAVAVA组织及艺术家们的共同参与，有助于将艺术�
 
 会议结束时，双方一致通过了关于俄罗斯联邦国家杜马与越南国会合作委员会第五次会议成果的联合公报，明确了今后一个时期两国议会间合作的方向，使之符合双边关系的性质和新形势下双方的需求。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/Gyuv_fprELOb0uOdX6-dQe6d49zLHujHYK4vWE8CFmWpuAjpeFnkinrD3tA3EBql/1797264379475.png.avif?w=1200&ssl=1&quality=75" alt="越南国会主席陈青敏在越南国会与俄罗斯联邦国家杜马合作委员会第五次会议上致开幕辞。（图片来源：越通社）"></div><p align="center"><em>越南国会主席陈青敏在越南国会与俄罗斯联邦国家杜马合作委员会第五次会议上致开幕辞。（图片来源：越通社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGyuv_fprELOb0uOdX6-dQe6d49zLHujHYK4vWE8CFmWpuAjpeFnkinrD3tA3EBql%2F1797264379475.png.avif&q=75" alt="越南国会主席陈青敏在越南国会与俄罗斯联邦国家杜马合作委员会第五次会议上致开幕辞。（图片来源：越通社）"></div><p align="center"><em>越南国会主席陈青敏在越南国会与俄罗斯联邦国家杜马合作委员会第五次会议上致开幕辞。（图片来源：越通社）</em></p>
 
 越南与俄罗斯联邦关系的历史是由一代又一代人的真诚相待和始终如一的信任共同铸就的。在世界持续发生深刻变化的背景下，这种牢固的政治互信更显珍贵，成为越南国会与俄罗斯联邦国家杜马继续携手深化合作的坚实依托，推动两国高层领导人的战略指引转化为稳定的法律框架和富有成效的项目，为各自国家的繁荣发展作出切实贡献，增进两国人民的长远福祉。
 
@@ -1718,7 +1718,7 @@ BOM基金会、HOAVAVA组织及艺术家们的共同参与，有助于将艺术�
 
 在会见越南驻俄罗斯联邦大使馆工作人员及旅俄越南侨胞代表时，国会主席陈青敏对大使馆的工作成效给予高度评价，并建议大使馆继续做好信息通报与宣传工作，及时向旅俄越南侨胞提供国内形势，以及党和国家出台的新方针、新政策，特别是直接关系到旅外越南人的权益的法律法规。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/Gyuv_fprELOb0uOdX6-dQe6d49zLHujHYK4vWE8CFmV5yIMjZTduef8dOiHoPD2H/1797264380185.png.avif?w=1200&ssl=1&quality=75" alt="越南国会主席陈青敏与夫人阮氏清娥会见越南驻俄罗斯联邦大使馆工作人员及旅俄越南侨胞。（图片来源：越通社）"></div><p align="center"><em>越南国会主席陈青敏与夫人阮氏清娥会见越南驻俄罗斯联邦大使馆工作人员及旅俄越南侨胞。（图片来源：越通社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGyuv_fprELOb0uOdX6-dQe6d49zLHujHYK4vWE8CFmV5yIMjZTduef8dOiHoPD2H%2F1797264380185.png.avif&q=75" alt="越南国会主席陈青敏与夫人阮氏清娥会见越南驻俄罗斯联邦大使馆工作人员及旅俄越南侨胞。（图片来源：越通社）"></div><p align="center"><em>越南国会主席陈青敏与夫人阮氏清娥会见越南驻俄罗斯联邦大使馆工作人员及旅俄越南侨胞。（图片来源：越通社）</em></p>
 
 对于正在俄罗斯生活和学习的约8万名越南人，国会主席强调，旅俄越南侨胞要严格遵守驻在国法律法规，建设团结统一、坚强有力的越南人社群，发挥桥梁纽带作用，为巩固和发展越南与俄罗斯联邦全面战略伙伴关系作出贡献。
 
@@ -1752,7 +1752,7 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 越南已7次受邀出席二十国集团峰会，并参与了G20的部分合作倡议，为国际社会共同应对全球性挑战作出了贡献。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOW4CTkE3FOggUb5uAkh5zqPHieNMVpoAgkCT4BQecONJL/1-8251.jpg.avif?w=1200&ssl=1&quality=75" alt="1-8251.jpg"></div><p align="center"><em>1-8251.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW4CTkE3FOggUb5uAkh5zqPHieNMVpoAgkCT4BQecONJL%2F1-8251.jpg.avif&q=75" alt="1-8251.jpg"></div><p align="center"><em>1-8251.jpg</em></p>
 
 2025年11月22日，南非约翰内斯堡举行的二十国集团峰会全景。（图片来源：阿纳多卢通讯社/越通社）
 
@@ -1762,7 +1762,7 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 这是越共中央总书记、国家主席首次出席二十国集团峰会。此次出访是落实国家在新发展阶段对外路线的一项重要举措，尤其发挥国家作用、提升国家地位，为国际社会共同关心的问题作出更加积极和负责任的贡献。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOW-YBxzsieZAIZ8_XmqsE2EA10g5VGnBzSrBi8fIWp1VL/2-7963.jpg.avif?w=1200&ssl=1&quality=75" alt="2-7963.jpg"></div><p align="center"><em>2-7963.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW-YBxzsieZAIZ8_XmqsE2EA10g5VGnBzSrBi8fIWp1VL%2F2-7963.jpg.avif&q=75" alt="2-7963.jpg"></div><p align="center"><em>2-7963.jpg</em></p>
 
 越共中央总书记、国家主席苏林出席二十国集团（G20）峰会，对于推动元首外交，进一步深化越南同世界主要经济体及具有发展潜力的经济体的关系，具有十分重要的意义。这将有助于越南进一步拓展发展空间，提升战略自主能力，吸引国际资源，为实现国家增长和发展目标提供助力。
 
@@ -1770,7 +1770,7 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 阮国勇大使表示，越南希望向国际社会传递的信息是：越南是一个和平、稳定、充满活力的国家，正在新的发展时代奋发图强，是国际社会的朋友、可信赖的伙伴和积极、负责任的成员。越南也希望分享革新开放40年来的发展经验，发出发展中国家的声音，特别是在促进经济增长、提高获取资源和技术的能力以及缩小发展差距等方面作出贡献。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOW_gdbhrFgxmKUjQ2IL6oxDxAirNuTbGaEUSJe1xgfV2H/3-7347.jpg.avif?w=1200&ssl=1&quality=75" alt="3-7347.jpg"></div><p align="center"><em>3-7347.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW_gdbhrFgxmKUjQ2IL6oxDxAirNuTbGaEUSJe1xgfV2H%2F3-7347.jpg.avif&q=75" alt="3-7347.jpg"></div><p align="center"><em>3-7347.jpg</em></p>
 
 越南驻美国大使阮国勇。（图片来源：越通社）
 
@@ -1778,7 +1778,7 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 越共中央总书记、国家主席苏林此次出访不仅在多边外交上具有重要的战略意义，而且在双边层次上具有重要的意义。在两国关系持续积极发展的背景下，苏林总书记、国家主席此次访美期间开展的双边活动将进一步巩固政治互信，推动落实高层协议，促进建立长期合作框架，为两国贸易、投资和经济关系的长期稳定、可持续发展奠定基础。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOWxWmTPOhCf3MbhDemQJDayxTgSicTgkCQ1GK3mKJlqks/4-6960.jpg.avif?w=1200&ssl=1&quality=75" alt="4-6960.jpg"></div><p align="center"><em>4-6960.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOWxWmTPOhCf3MbhDemQJDayxTgSicTgkCQ1GK3mKJlqks%2F4-6960.jpg.avif&q=75" alt="4-6960.jpg"></div><p align="center"><em>4-6960.jpg</em></p>
 
 2026年2月20日，越共中央总书记苏林赴美国出席加沙和平委员会成立会议期间在首都华盛顿特区白宫会见美国总统唐纳德·特朗普。（图片来源：越通社）
 
@@ -1786,7 +1786,7 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 近年来，两国积极推进全面战略伙伴关系框架下的各项合作。各项高层交往继续得到推动。在两国领导人交流中，美方一贯重申支持一个“强大、独立、自强、繁荣”的越南，继续高度评价越南的作用，重视越美关系，并表示希望在相互尊重彼此独立、主权、领土完整和政治制度的基础上继续推动两国关系向前发展。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOW543vy6D3dprmTB5I2F-gZdyTGj6MgkVqgaCuaBbgh6M/5-3344.jpg.avif?w=1200&ssl=1&quality=75" alt="5-3344.jpg"></div><p align="center"><em>5-3344.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW543vy6D3dprmTB5I2F-gZdyTGj6MgkVqgaCuaBbgh6M%2F5-3344.jpg.avif&q=75" alt="5-3344.jpg"></div><p align="center"><em>5-3344.jpg</em></p>
 
 2026年7月6日，越共中央总书记、国家主席苏林会见前来递交国书、正式开始驻越南履职的美国特命全权大使珍妮弗·威克斯·麦克纳马拉。（图片来源：登科）
 
@@ -1794,7 +1794,7 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 两国安全与国防合作近年来取得积极进展。处理战争遗留问题仍是双方合作的优先事项。双方继续加大力度开展搜寻美军失踪人员、搜寻越南烈士遗骸、处理橙剂（二噁英）污染、清除战争遗留爆炸物以及援助残疾人等工作。在安全领域，双方高度评价两国在安全和执法领域的合作进展，其中包括在打击跨国犯罪方面开展的合作。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOW2MZpIdgrHbCRMY0UF-JY_5CvC0BMzpAp6SdlgHwSxuF/6-2378.jpg.avif?w=1200&ssl=1&quality=75" alt="6-2378.jpg"></div><p align="center"><em>6-2378.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW2MZpIdgrHbCRMY0UF-JY_5CvC0BMzpAp6SdlgHwSxuF%2F6-2378.jpg.avif&q=75" alt="6-2378.jpg"></div><p align="center"><em>6-2378.jpg</em></p>
 
 2026年7月30日，由“乔治·华盛顿”号航空母舰以及两艘护航军舰——“罗伯特·斯莫尔斯”号巡洋舰（CG 62）和“舒普”号驱逐舰（DDG 86）组成的美国海军舰艇编队抵达仙沙港，开始对越南进行访问。（图片来源：越通社）
 
@@ -1804,7 +1804,7 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 两国继续大力推动民间交往和地方合作。多年来，两国许多地方和城市已签署合作谅解备忘录（MOU），其中包括建立友好城市关系。越南地方领导人代表团每年仍赴美国各地访问，开展地方形象推介活动。与此同时，美方也派出多个地方领导人代表团访问越南。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOW-65kkvYveplb1uFLxUwlChjiMYp_DdBMfM_k8BUfqWI/7-7320.jpg.avif?w=1200&ssl=1&quality=75" alt="7-7320.jpg"></div><p align="center"><em>7-7320.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW-65kkvYveplb1uFLxUwlChjiMYp_DdBMfM_k8BUfqWI%2F7-7320.jpg.avif&q=75" alt="7-7320.jpg"></div><p align="center"><em>7-7320.jpg</em></p>
 
 2026年2月18日，在美国首都华盛顿特区，越共中央总书记苏林见证越美双方签署并交换各项合同及合作协议。（图片来源：越通社）
 
@@ -1836,7 +1836,7 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 在传统友谊的基础上，越南与俄罗斯全面战略伙伴关系在诸多领域取得良好发展。双方保持密切的代表团互访和各层级、多渠道交往，在国际问题上相互协调、相互支持。越南将俄罗斯视为值得信赖、最重要的合作伙伴之一，希望与俄方共同努力，提升双边各领域合作水平，满足双方的战略利益和发展需求。俄罗斯将越南视为其在东南亚和亚太地区的重要合作伙伴。双方均希望并决心在各自新的发展阶段充分挖掘合作潜力和机遇。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/MItlFU2cnKpx93oFNmuiWnrombJOVL9MykVHhdnmqDnN3Y47zW8e7NbtR1QwWlw58J-EiPuD2kk4_qeYTS7rkw/3-1920x1301.jpg.avif?w=1200&ssl=1&quality=75" alt="3-1920x1301.jpg"></div><p align="center"><em>3-1920x1301.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWnrombJOVL9MykVHhdnmqDnN3Y47zW8e7NbtR1QwWlw58J-EiPuD2kk4_qeYTS7rkw%2F3-1920x1301.jpg.avif&q=75" alt="3-1920x1301.jpg"></div><p align="center"><em>3-1920x1301.jpg</em></p>
 
 2025年9月28日，越南国会主席陈青敏与俄罗斯联邦会议国家杜马主席维亚切斯拉夫·沃洛金在河内会面。（维灵 摄）
 
@@ -1844,7 +1844,7 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 越南与哈萨克斯坦建立战略伙伴关系一年多以来，双边关系保持良好发展势头，政治互信不断巩固。双方保持高层及各级别代表团互访和交往，在多边论坛和国际组织中密切协调配合。两国积极推动党际、国家、政府及民间交流渠道的务实合作，同时拓展经贸、投资、交通物流、科学技术、数字化转型、教育、文化和旅游等领域的合作。哈萨克斯坦高层领导人将越南视为其在东南亚地区最重要的合作伙伴之一，希望深化传统领域合作，并拓展具有潜力的新领域。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/MItlFU2cnKpx93oFNmuiWnrombJOVL9MykVHhdnmqDlz6uuUYD5XvPktXCF2SEjD/3.jpg.avif?w=1200&ssl=1&quality=75" alt="3.jpg"></div><p align="center"><em>3.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWnrombJOVL9MykVHhdnmqDlz6uuUYD5XvPktXCF2SEjD%2F3.jpg.avif&q=75" alt="3.jpg"></div><p align="center"><em>3.jpg</em></p>
 
 2026年4月16日，在土耳其伊斯坦布尔出席各国议会联盟第152届大会（IPU-152）并开展双边活动期间，越南国会主席陈青敏会见哈萨克斯坦议会下院议长叶尔兰·科沙诺夫。（图片来源：越通社）
 
@@ -1856,7 +1856,7 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 在与俄罗斯联邦会议联邦委员会（上院）的合作方面，双方于2024年9月越南国会主席陈青敏访问俄罗斯期间签署了合作协议。越南国会常务委员会制定并发布了2024—2025年合作协议实施计划，明确了旨在加强立法和监督经验交流、推动双方在共同关心的领域开展合作的具体活动。目前，双方正在就2026—2028年共同行动计划草案进行磋商，争取达成一致。2026年11月，在俄罗斯联邦会议联邦委员会主席瓦莲京娜·马特维延科正式访问越南期间，双方签署了2026—2029年共同行动计划。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/MItlFU2cnKpx93oFNmuiWnrombJOVL9MykVHhdnmqDmMY2GBaQrnh0wgRrPb62ER/4.jpg.avif?w=1200&ssl=1&quality=75" alt="4.jpg"></div><p align="center"><em>4.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWnrombJOVL9MykVHhdnmqDmMY2GBaQrnh0wgRrPb62ER%2F4.jpg.avif&q=75" alt="4.jpg"></div><p align="center"><em>4.jpg</em></p>
 
 2025年9月28日，越南国会主席陈青敏与俄罗斯联邦会议国家杜马主席维亚切斯拉夫·沃洛金在越南国会大厦共同主持越南社会主义共和国国会与俄罗斯联邦会议国家杜马议会间合作委员会第四次会议开幕式。（图片来源：越通社）
 
@@ -1864,7 +1864,7 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 越南第十六届国会已成立越俄友好议员小组；俄罗斯联邦会议联邦委员会和国家杜马也成立了与越南国会合作小组。俄罗斯第九届国家杜马目前也正在成立与越南国会合作小组。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/MItlFU2cnKpx93oFNmuiWnrombJOVL9MykVHhdnmqDl84OojSF6D0_UioK3qu4st-cv8e1rralo-9VDyD4f1PrEvtSplKKTrwALyvpJW904H4aX3wsVOQarrlSrr9pZxYPDWqUHYd9l3kAP7hohscYpzdXvtdVDUAuIn4QCugwadHCD0HapRLtXS2NGgUVNyxj0ECtsHCSC0PXU4Kibn3uqtpk26XF4sLihsYYghPdA/vna-potal-khai-mac-phien-hop-lan-thu-tu-uy-ban-lien-nghi-vien-ve-hop-tac-giua-quoc-hoi-viet-nam-va-duma-quoc-gia-nga-8302352-1654x1103.jpg.avif?w=1200&ssl=1&quality=75" alt="vna-potal-khai-mac-phien-hop-lan-thu-tu-uy-ban-lien-nghi-vien-ve-hop-tac-giua-quoc-hoi-viet-nam-va-duma-quoc-gia-nga-8302352-1654x1103.jpg"></div><p align="center"><em>vna-potal-khai-mac-phien-hop-lan-thu-tu-uy-ban-lien-nghi-vien-ve-hop-tac-giua-quoc-hoi-viet-nam-va-duma-quoc-gia-nga-8302352-1654x1103.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWnrombJOVL9MykVHhdnmqDl84OojSF6D0_UioK3qu4st-cv8e1rralo-9VDyD4f1PrEvtSplKKTrwALyvpJW904H4aX3wsVOQarrlSrr9pZxYPDWqUHYd9l3kAP7hohscYpzdXvtdVDUAuIn4QCugwadHCD0HapRLtXS2NGgUVNyxj0ECtsHCSC0PXU4Kibn3uqtpk26XF4sLihsYYghPdA%2Fvna-potal-khai-mac-phien-hop-lan-thu-tu-uy-ban-lien-nghi-vien-ve-hop-tac-giua-quoc-hoi-viet-nam-va-duma-quoc-gia-nga-8302352-1654x1103.jpg.avif&q=75" alt="vna-potal-khai-mac-phien-hop-lan-thu-tu-uy-ban-lien-nghi-vien-ve-hop-tac-giua-quoc-hoi-viet-nam-va-duma-quoc-gia-nga-8302352-1654x1103.jpg"></div><p align="center"><em>vna-potal-khai-mac-phien-hop-lan-thu-tu-uy-ban-lien-nghi-vien-ve-hop-tac-giua-quoc-hoi-viet-nam-va-duma-quoc-gia-nga-8302352-1654x1103.jpg</em></p>
 
 2025年9月28日，越南国会主席陈青敏与俄罗斯联邦会议国家杜马主席维亚切斯拉夫·沃洛金在国会大厦共同主持越南国会与俄罗斯联邦会议国家杜马议会间合作委员会第四次会议开幕式。（图片来源：越通社）
 
@@ -1872,7 +1872,7 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 上述成果表明，越南、俄罗斯和哈萨克斯坦均具有加强合作的强烈意愿和巨大潜力。在国际形势快速变化的背景下，巩固与这些在不同地区具有重要地位和作用的传统伙伴的关系，对于拓展越南的发展空间、提升越南的国际地位具有更加重要的现实意义。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/MItlFU2cnKpx93oFNmuiWnrombJOVL9MykVHhdnmqDnDPO2WHmgBC34fA_36fbH8/6.jpg.avif?w=1200&ssl=1&quality=75" alt="6.jpg"></div><p align="center"><em>6.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWnrombJOVL9MykVHhdnmqDnDPO2WHmgBC34fA_36fbH8%2F6.jpg.avif&q=75" alt="6.jpg"></div><p align="center"><em>6.jpg</em></p>
 
 在土耳其出席各国议会联盟第152届大会（IPU-152）并开展多项双边活动期间，越南国会主席陈青敏于2026年4月16日（当地时间）在伊斯坦布尔会见哈萨克斯坦议会下院议长叶尔兰·科沙诺夫。（图片来源：越通社）
 
@@ -1886,7 +1886,7 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 此次访问将有助于加强越南国会与俄罗斯联邦会议，特别是俄罗斯国家杜马之间的密切合作。近年来，越南国会与俄罗斯议会之间的合作日益紧密且富有成效，已成为两国建立在相互信任和理解基础上的政治关系的重要组成部分。除通过党际、国家和政府渠道开展外交活动以及民间交流外，议会外交也为两国全面战略伙伴关系奠定了坚实的政治基础。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/MItlFU2cnKpx93oFNmuiWnrombJOVL9MykVHhdnmqDmopmEhhMiu4wWZDf0wCCI5/1.jpg.avif?w=1200&ssl=1&quality=75" alt="1.jpg"></div><p align="center"><em>1.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWnrombJOVL9MykVHhdnmqDmopmEhhMiu4wWZDf0wCCI5%2F1.jpg.avif&q=75" alt="1.jpg"></div><p align="center"><em>1.jpg</em></p>
 
 越南驻俄罗斯联邦大使邓明魁。（图片来源：越通社）
 
@@ -1896,15 +1896,15 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 越南国会主席访问哈萨克斯坦，表明越南将发展越哈关系作为其对中亚外交政策的优先事项。此次访问有助于深化两国在越共中央总书记苏林2025年访问哈萨克斯坦期间建立的战略伙伴关系。此次访问对于加强两国立法机构在立法和最高监督方面的合作，具有特殊意义，同时也将为两国各部委、地方和企业之间的合作创造有利环境和法律框架，推动合作取得务实成果，为双方带来切实利益。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/MItlFU2cnKpx93oFNmuiWnrombJOVL9MykVHhdnmqDlL_eiNcVwx9TBmJZAInCyjYZjpJGVf9Zr3plL8qGOwm1PqJLRM8P6bZv7f6VAj7BEtEobsf8JUzNLBPLXsXsbyNOO9rObsvswFhWKQjYQBpvFxvHwkplSoISjD_SzM7s0/vna-potal-ky-niem-81-nam-quoc-khanh-viet-nam-tai-kazakhstan-9120403-1080x718.jpg.avif?w=1200&ssl=1&quality=75" alt="vna-potal-ky-niem-81-nam-quoc-khanh-viet-nam-tai-kazakhstan-9120403-1080x718.jpg"></div><p align="center"><em>vna-potal-ky-niem-81-nam-quoc-khanh-viet-nam-tai-kazakhstan-9120403-1080x718.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWnrombJOVL9MykVHhdnmqDlL_eiNcVwx9TBmJZAInCyjYZjpJGVf9Zr3plL8qGOwm1PqJLRM8P6bZv7f6VAj7BEtEobsf8JUzNLBPLXsXsbyNOO9rObsvswFhWKQjYQBpvFxvHwkplSoISjD_SzM7s0%2Fvna-potal-ky-niem-81-nam-quoc-khanh-viet-nam-tai-kazakhstan-9120403-1080x718.jpg.avif&q=75" alt="vna-potal-ky-niem-81-nam-quoc-khanh-viet-nam-tai-kazakhstan-9120403-1080x718.jpg"></div><p align="center"><em>vna-potal-ky-niem-81-nam-quoc-khanh-viet-nam-tai-kazakhstan-9120403-1080x718.jpg</em></p>
 
 越南驻哈萨克斯坦大使阮成黎2026年10月27日在哈萨克斯坦首都阿斯塔纳举行的越南社会主义共和国国庆81周年招待会上发表讲话。（图片来源：越通社）
 
 此次访问将为东南亚与中亚之间的投资合作和交通互联互通创造更多机会，有助于实现到2030年双边贸易额达到50亿美元的目标。2027年是两国建交35周年，我最希望看到的是越哈友谊更加深入人心，真正融入两国人民的情感与日常生活。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/MItlFU2cnKpx93oFNmuiWnrombJOVL9MykVHhdnmqDmyC-TaKPLkim7yFGF8NVM-/7.png.avif?w=1200&ssl=1&quality=75" alt="7.png"></div><p align="center"><em>7.png</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWnrombJOVL9MykVHhdnmqDmyC-TaKPLkim7yFGF8NVM-%2F7.png.avif&q=75" alt="7.png"></div><p align="center"><em>7.png</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/MItlFU2cnKpx93oFNmuiWnrombJOVL9MykVHhdnmqDnj8vZT531hcjNZaxaXumDq/8.png.avif?w=1200&ssl=1&quality=75" alt="8.png"></div><p align="center"><em>8.png</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWnrombJOVL9MykVHhdnmqDnj8vZT531hcjNZaxaXumDq%2F8.png.avif&q=75" alt="8.png"></div><p align="center"><em>8.png</em></p>
 
 编译：映玉、耀玉、明舒、方玄、胡军、娇妆
 
@@ -1918,7 +1918,7 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 当天，胡志明市证券交易所的越南指数（VN-Index）和河内证券交易所的河内指数（HNX-Index）分别收报1657.60点和230.83点。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIgDEVtVY6kNqVCmMILgp6f5bkWUZqJWDRQnlgtS_TjF7A/chung-khoan-20-7.png.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIgDEVtVY6kNqVCmMILgp6f5bkWUZqJWDRQnlgtS_TjF7A%2Fchung-khoan-20-7.png.webp&q=75"></div>
 
 2026年12月02日星期三 08:46
 
@@ -1936,7 +1936,7 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 2026年12月16日上午，越南国家银行所公布的越盾对美元的中心汇率为25707。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIgEPt2ERImBmd5wSCL_XyeZSL1K5qLvQUuHjkf2kVuO8w/ty-gia-110.png.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIgEPt2ERImBmd5wSCL_XyeZSL1K5qLvQUuHjkf2kVuO8w%2Fty-gia-110.png.webp&q=75"></div>
 
 2026年12月16日星期三 15:55
 
@@ -1954,13 +1954,13 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 2026年前11个月越南吸引外资注册总额达 581.1 亿美元，其中实际到位资金预计达268亿美元，同比增长13.6%。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIg5l7JfOMu-1e6PPs372fC8DKn3ZbJ9B_LR4pmPBYU4W8U75jqaeP-hAsKzXjFMqpA/von-fdi-vao-viet-nam-van-tang-manh.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIg5l7JfOMu-1e6PPs372fC8DKn3ZbJ9B_LR4pmPBYU4W8U75jqaeP-hAsKzXjFMqpA%2Fvon-fdi-vao-viet-nam-van-tang-manh.jpg.webp&q=75"></div>
 
-2026年12月16日星期三 15:55
+2026年12月08日星期二 23:17
 
-12月16日越南证券市场数据一览 【图表新闻】
+12月8日越南证券市场数据一览 【图表新闻】
 
-当天，胡志明市证券交易所的越南指数（VN-Index）和河内证券交易所的河内指数（HNX-Index）分别收报1657.60点和230.83点。
+当天，胡志明市证券交易所的越南指数（VN-Index）和河内证券交易所的河内指数（HNX-Index）分别收报1642.96点和223.39点。
 
 標籤：越南、外资、注册总额、吸引外资、'越南、吸引外资'
 
@@ -1976,7 +1976,7 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 这两项大奖在坦桑尼亚举行的2026年世界旅游大奖全球总决赛颁奖典礼上正式揭晓。世界旅游大奖被誉为“旅游业界的奥斯卡”，是旅游和旅行服务领域具有较高国际声誉的奖项，自1993年起每年举办一次，旨在表彰全球表现卓越的品牌、产品和服务。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/J9VsVgwRvkDDy9TaCL49HHIPxW12OtarCnRcSuWLxqeRtE3d6x6aTQCFfm5rKIKGJTfKrYtHBNZshbwOdx-nF7TR3xqfsCYNrkQqa1EtJRYfpli9zh7l6zOXx6UmAtvVgb22-lXFomBxJpQ3SOrSieE168yyFdzxP9Mht7yH3hduxT2alkyqK75-7ac1moStm_f0rQVZeBgH4ykIs7fPDaQpNUTXwnc3_YHeYBVO3ek/21-tap-chi-heritage-hap-dan-voi-su-ket-hop-giua-chat-luong-noi-dung-nghe-thuat-nhiep-anh-va-thiet-ke-sang-tao-anh-heritage.jpg.avif?w=1200&ssl=1&quality=75" alt="“遗产”杂志。"></div><p align="center"><em>“遗产”杂志。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FJ9VsVgwRvkDDy9TaCL49HHIPxW12OtarCnRcSuWLxqeRtE3d6x6aTQCFfm5rKIKGJTfKrYtHBNZshbwOdx-nF7TR3xqfsCYNrkQqa1EtJRYfpli9zh7l6zOXx6UmAtvVgb22-lXFomBxJpQ3SOrSieE168yyFdzxP9Mht7yH3hduxT2alkyqK75-7ac1moStm_f0rQVZeBgH4ykIs7fPDaQpNUTXwnc3_YHeYBVO3ek%2F21-tap-chi-heritage-hap-dan-voi-su-ket-hop-giua-chat-luong-noi-dung-nghe-thuat-nhiep-anh-va-thiet-ke-sang-tao-anh-heritage.jpg.avif&q=75" alt="“遗产”杂志。"></div><p align="center"><em>“遗产”杂志。</em></p>
 
 越航及其旗下《遗产》杂志因在向国际社会推广越南风土人情和文化特色方面所做出的贡献，近日还荣获国家对外信息奖。
 
@@ -1990,7 +1990,7 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 *2026-12-15 19:51｜Nhan Dan Online*
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw4FOUKNPcrkaMs84Y8D23yCx2LNAOpdZ71xj_ixgZz_rw/261215a10.png.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw4FOUKNPcrkaMs84Y8D23yCx2LNAOpdZ71xj_ixgZz_rw%2F261215a10.png.webp&q=75"></div>
 
 据越通社报道，广宁绿色旅游发展不再是一项鼓励性选择，而已成为生存要求和新的增长动力，帮助这个“无烟产业”提高竞争力、保护自然资源并为社区创造可持续生计。这是2026年第二届全国绿色旅游年度论坛上强调的核心信息。该论坛由文化、体育和旅游部责成越南国家旅游局、《前锋报》和广宁市近日在下龙坊联合举办，约200名国内外代表参加。
 
@@ -2046,7 +2046,7 @@ AI行程规划功能可根据游客的停留时长、个人兴趣及期望的体
 
 在富国举行的2027年APEC会议是越南的一项重要对外活动。这是越南推广其现代化、专业化旅游目的地的形象，并展现其所能提供的便捷、顺畅的旅行体验的机会。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/J9VsVgwRvkDDy9TaCL49HHIPxW12OtarCnRcSuWLxqfcKjbG8htBJoD_kAczO-jb/dsc-1249a.jpg.avif?w=1200&ssl=1&quality=75" alt="2027年APEC会议将在富国举行。"></div><p align="center"><em>2027年APEC会议将在富国举行。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FJ9VsVgwRvkDDy9TaCL49HHIPxW12OtarCnRcSuWLxqfcKjbG8htBJoD_kAczO-jb%2Fdsc-1249a.jpg.avif&q=75" alt="2027年APEC会议将在富国举行。"></div><p align="center"><em>2027年APEC会议将在富国举行。</em></p>
 
 2026年文化产业和旅游业发展情况评估暨2027年任务部署会议上，越南政府副总理范氏清茶强调，要以2027年APEC会议为动力，推动文化产业和旅游业实现突破性发展；将富国确定为2027年的重要亮点，带动各地方文化产业和旅游业协同发展，同时推动富国成为新的旅游增长极，朝着建设世界一流特色旅游目的地的目标迈进。
 
@@ -2076,7 +2076,7 @@ AI行程规划功能可根据游客的停留时长、个人兴趣及期望的体
 
 值得注意的是，据高氏清香女士的分析，富国正从传统的度假旅游市场向多元化客群拓展，涵盖会展客源（MICE）、商务旅客及出差人士。这些客群具有不同的消费水平与服务需求，有助于进一步扩大住宿市场的需求基础。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/pjalj4nLaajVIhVrHAFHCO-H8RAvQT_WwysJYaKIWBI7hSDDXiQOUmnXAZTHxM2u/1.jpg.avif?w=1200&ssl=1&quality=75" alt="1.jpg"></div><p align="center"><em>1.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2Fpjalj4nLaajVIhVrHAFHCO-H8RAvQT_WwysJYaKIWBI7hSDDXiQOUmnXAZTHxM2u%2F1.jpg.avif&q=75" alt="1.jpg"></div><p align="center"><em>1.jpg</em></p>
 
 第一太平戴维斯（Savills）胡志明市研究与咨询部副总监高氏清香。
 
@@ -2088,7 +2088,7 @@ AI行程规划功能可根据游客的停留时长、个人兴趣及期望的体
 
 谈及2027年APEC会议后富国酒店市场维持吸引力与开发效益的能力，高氏清香认为，衡量APEC真正成功的标尺不在于会议举办期间的热度，而在于会议落幕后富国能够延续的成果。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/pjalj4nLaajVIhVrHAFHCO-H8RAvQT_WwysJYaKIWBLP4muL31Km9ySM64DMYUiW/3.jpg.avif?w=1200&ssl=1&quality=75" alt="3.jpg"></div><p align="center"><em>3.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2Fpjalj4nLaajVIhVrHAFHCO-H8RAvQT_WwysJYaKIWBLP4muL31Km9ySM64DMYUiW%2F3.jpg.avif&q=75" alt="3.jpg"></div><p align="center"><em>3.jpg</em></p>
 
 富国酒店与度假房地产正步入筛选性更强的新周期。
 
@@ -2108,7 +2108,7 @@ AI行程规划功能可根据游客的停留时长、个人兴趣及期望的体
 
 美国—东盟商务理事会（USABC）12月15日发表声明，欢迎越南和美国签署关于基本完成《互惠、公平与平衡贸易协定》（ART）谈判的联合声明，肯定这是两国经济、贸易关系中的重要里程碑。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnTnn_iOxZXyuy9gnX1ToIMi8XG8fCSmVKghKMP9LMzuzQ/my.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnTnn_iOxZXyuy9gnX1ToIMi8XG8fCSmVKghKMP9LMzuzQ%2Fmy.jpg.webp&q=75"></div>
 
 据越通社报道，美国—东盟商务理事会（USABC）15日发表声明，欢迎越南和美国签署关于基本完成《互惠、公平与平衡贸易协定》（ART）谈判的联合声明，肯定这是两国经济、贸易关系中的重要里程碑。
 
@@ -2130,7 +2130,7 @@ USABC成立于1984年，目前有180多家成员企业，总营收近7万亿美�
 
 *2026-12-16 16:13｜Nhan Dan Online*
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnQXQOLKX2Qg1dZJJKaEprsiHkO3i02eaoDnB-9VyY4dbg/tbt1.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnQXQOLKX2Qg1dZJJKaEprsiHkO3i02eaoDnB-9VyY4dbg%2Ftbt1.jpg.webp&q=75"></div>
 
 据越通社特派记者报道，越共中央总书记、国家主席苏林在美国佛罗里达州迈阿密市出席二十国集团（G20）领导人峰会期间，于当地时间12月15日会见了美国总统唐纳德·特朗普。
 
@@ -2156,7 +2156,7 @@ USABC成立于1984年，目前有180多家成员企业，总营收近7万亿美�
 
 2026年是越南对外关系取得积极进展的一年。越南不仅持续巩固和深化国际关系，还着力将政治互信转化为经济、科技合作成果。意大利欧亚及地中海研究中心（CeSEM）分析师朱利奥·基纳皮（Giulio Chinappi）在接受越通社驻意大利记者采访时作出上述评价。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnQucfIpPSE49zqPdP2oet8KXKuj793rGz85MS70_HQVrA/apec1.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnQucfIpPSE49zqPdP2oet8KXKuj793rGz85MS70_HQVrA%2Fapec1.jpg.webp&q=75"></div>
 
 基纳皮先生认为，越南外交的重要成果不仅在于拓展国际伙伴网络，更在于将外交关系转化为推动经济和科技发展的实际动力。这体现了越南共产党第十四次全国代表大会确定的对外政策方向。
 
@@ -2210,7 +2210,7 @@ USABC成立于1984年，目前有180多家成员企业，总营收近7万亿美�
 
 当地时间12月14日下午，在美国迈阿密举行的二十国集团（G20）峰会间隙，越共中央总书记、国家主席苏林会见了法国总统埃马纽埃尔·马克龙（Emmanuel Macron）。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7gMv6UDqJ-wPOaHdkFBUjq5hINO_nHFRakrwcfZ9Xz5GQ/1512lamphap.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7gMv6UDqJ-wPOaHdkFBUjq5hINO_nHFRakrwcfZ9Xz5GQ%2F1512lamphap.jpg.webp&q=75"></div>
 
 据越通社报道，苏林总书记、国家主席高度评价法国在国际事务和包括G20在内的多边机制中发挥的重要作用及作出的积极贡献。他表示，越南愿同法国一道，继续推动双边关系深入发展，尽快落实两国领导人达成的共识，并积极拓展符合两国共同利益和各自优势的务实合作。
 
@@ -2238,7 +2238,7 @@ USABC成立于1984年，目前有180多家成员企业，总营收近7万亿美�
 
 双方一致同意，今后将继续加快推进高层协议与重要共识具体高效落实，不断增强政治互信，提升各领域合作质量与实效，夯实两国关系的民意基础，推动两党两国关系朝着更加深入、务实、可持续的方向不断迈进。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/dKaI-aTn3OQ-53S3BhdByT_R5poMeSXtPk4bKLrcYYemP7okVREO41NLB8NbpmLS/halan-42.jpg.avif?w=1200&ssl=1&quality=75" alt="halan-42.jpg"></div><p align="center"><em>halan-42.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FdKaI-aTn3OQ-53S3BhdByT_R5poMeSXtPk4bKLrcYYemP7okVREO41NLB8NbpmLS%2Fhalan-42.jpg.avif&q=75" alt="halan-42.jpg"></div><p align="center"><em>halan-42.jpg</em></p>
 
 越共中央总书记、国家主席苏林会见荷兰首相罗布·耶滕。（图片来源：越通社）
 
@@ -2246,7 +2246,7 @@ USABC成立于1984年，目前有180多家成员企业，总营收近7万亿美�
 
 越共中央总书记、国家主席苏林感谢荷方在新的外交政策中将越南视为本地区首要战略伙伴之一，并重申越南始终高度重视并希望进一步深化越荷全面伙伴关系，包括推动双方在海洋、科学技术等新兴领域的合作。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/dKaI-aTn3OQ-53S3BhdByd1xf5f1Q5Vnmr9LGkG89SqIoo3yD7KUUS7LEAl101KQ/ando.jpg.avif?w=1200&ssl=1&quality=75" alt="ando.jpg"></div><p align="center"><em>ando.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FdKaI-aTn3OQ-53S3BhdByd1xf5f1Q5Vnmr9LGkG89SqIoo3yD7KUUS7LEAl101KQ%2Fando.jpg.avif&q=75" alt="ando.jpg"></div><p align="center"><em>ando.jpg</em></p>
 
 越共中央总书记、国家主席苏林会见印度总理纳伦德拉·莫迪。（图片来源：越通社）
 
@@ -2254,7 +2254,7 @@ USABC成立于1984年，目前有180多家成员企业，总营收近7万亿美�
 
 双方高度评价两国近年来取得的合作成果，一致同意加强两国经济对接，在纺织服装、制药、机械、电子等具有互补优势的领域深化供应链和价值链联结；进一步促进海运互联互通，充分发挥两国的优势与地缘战略区位作用。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/dKaI-aTn3OQ-53S3BhdBySeLS5Y7BtOyw8y0c08YTOEdBoSEkOHQnCDMq3dVaU4R/sing.jpg.avif?w=1200&ssl=1&quality=75" alt="sing.jpg"></div><p align="center"><em>sing.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FdKaI-aTn3OQ-53S3BhdBySeLS5Y7BtOyw8y0c08YTOEdBoSEkOHQnCDMq3dVaU4R%2Fsing.jpg.avif&q=75" alt="sing.jpg"></div><p align="center"><em>sing.jpg</em></p>
 
 越共中央总书记、国家主席苏林会见新加坡总理黄循财。（图片来源：越通社）
 
@@ -2308,7 +2308,7 @@ USABC成立于1984年，目前有180多家成员企业，总营收近7万亿美�
 
 安江省旅游业在国家管理、更新典型产品、推进数字化转型、举办大型文化和体育活动等方面同步推出多项方案，不仅在游客人数和收入方面提前实现了2026年全年目标，而且为迎接APEC领导人会议周积累了雄厚的资源。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLDOdMENfzhbge-vOhB5mXw0TlXO1hKYc5uCBMEuwpmUfpCk1RNfCdzf9gd5gFU7d6Q/1.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLDOdMENfzhbge-vOhB5mXw0TlXO1hKYc5uCBMEuwpmUfpCk1RNfCdzf9gd5gFU7d6Q%2F1.jpg.webp&q=75"></div>
 
 2026年11月初，邓美英女士一家（住在胡志明市）参观三山旅游区后，继续选择富国和坚海再体验5天。 邓美英女士分享道：“我五年前去过富国岛，现在回到这里，发现变化很大，尤其是在基础设施方面；酒店和客房都非常漂亮，员工也训练有素。安江省风景秀丽，从山脉和森林到大海和岛屿，美不胜收。”
 
@@ -2356,7 +2356,7 @@ USABC成立于1984年，目前有180多家成员企业，总营收近7万亿美�
 
 *2026-12-16 07:59｜更新：2026-12-16 11:50｜Nhan Dan Online*
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhZg4DVHM39IUselUsWaLzL-m-NywF99E84JSCyrOKgnQ/tongbithu1.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhZg4DVHM39IUselUsWaLzL-m-NywF99E84JSCyrOKgnQ%2Ftongbithu1.jpg.webp&q=75"></div>
 
 越通社特派记者报道，当地时间12月15日下午，越共中央总书记、国家主席苏林率越南高级代表团离开美国迈阿密市，圆满结束应美利坚合众国总统唐纳德·特朗普（Donald J. Trump）邀请，于12月12日至15日赴美出席2026年二十国集团（G20）峰会并在美国开展双边活动的行程。
 
@@ -2388,7 +2388,7 @@ USABC成立于1984年，目前有180多家成员企业，总营收近7万亿美�
 
 2027 APEC“越南年”不仅是促进经济合作的契机，也是越南向各成员经济体和国际友人推介文化特色和友好、好客国家形象的宝贵平台。从党和国家的政策、各地方的积极筹备到每一位民众的参与，服务于这一重大盛会的文化外交工作正得到同步推进。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw4FOUKNPcrkaMs84Y8D23yCH-89Q8PplutwIyn36rZAJA/261215a08.png.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw4FOUKNPcrkaMs84Y8D23yCH-89Q8PplutwIyn36rZAJA%2F261215a08.png.webp&q=75"></div>
 
 推广越南国家形象与2027 APEC年相结合
 
@@ -2426,7 +2426,7 @@ USABC成立于1984年，目前有180多家成员企业，总营收近7万亿美�
 
 在第九次会议框架下，越南国会常务委员会于12月15日下午就第十六届国会第二次会议总结报告以及第三次会议的初步筹备工作提出意见。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw4FOUKNPcrkaMs84Y8D23yCjVy-rS42qywf7SckwNEoMw/261215a16.png.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw4FOUKNPcrkaMs84Y8D23yCjVy-rS42qywf7SckwNEoMw%2F261215a16.png.webp&q=75"></div>
 
 在会议上发表讲话时，国会主席陈青敏强调，第十六届国会第二次会议圆满成功，继续将党的主张和路线具体化，及时审议并决定实践中提出的重大、紧迫问题，满足国家新阶段的发展要求。
 
@@ -2466,7 +2466,7 @@ USABC成立于1984年，目前有180多家成员企业，总营收近7万亿美�
 
 12月15日上午，越南政府总理黎明兴在岘港市出席了半导体集成电路先进封装技术生产实验室项目（VSAP Lab）一期工程竣工剪彩仪式。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7hbU_LXjBjqoP8IolsjjBVy8XG8fCSmVKghKMP9LMzuzQ/1512hung.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7hbU_LXjBjqoP8IolsjjBVy8XG8fCSmVKghKMP9LMzuzQ%2F1512hung.jpg.webp&q=75"></div>
 
 据越通社报道，该项目由VSAP Lab股份公司投资建设，总投资额达1.8万亿越盾，设计年产能为1000万件产品。项目占地面积2288平方米，总建筑面积超过5700平方米，旨在打造集研发与试生产于一体的先进芯片封装及集成技术基地。
 
@@ -2494,7 +2494,7 @@ VSAP Lab一期工程的正式投运，有效填补了越南在先进半导体封
 
 越南国会常务委员会第九次会议12月15日下午在国会大厦开幕。这是2026年最后一次例行会议，将审议多项重要议题。国会主席陈青敏主持会议并致开幕辞。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw4FOUKNPcrkaMs84Y8D23yCgjHYHa0bC8sj-7C5xFxpVw/261215a07.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw4FOUKNPcrkaMs84Y8D23yCgjHYHa0bC8sj-7C5xFxpVw%2F261215a07.jpg.webp&q=75"></div>
 
 国会主席陈青敏指出，尽管年末工作任务繁重，国会各机关和有关单位仍积极配合，在抓紧开展年度工作总结和评估的同时，加快梳理、完善岗位设置，按要求完成提交国会常务委员会审议的各项报告和相关材料。
 
@@ -2518,7 +2518,7 @@ VSAP Lab一期工程的正式投运，有效填补了越南在先进半导体封
 
 在岘港市开展调研工作期间，12月15日上午，越南政府总理黎明兴实地视察了14B国道与岘港—广义高速公路互通立交项目的施工情况。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7gYC85QcyN_Pkt9N3wbAJgLIrKXBkKwG9juu0iK75bi0A/1512hung-9675.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7gYC85QcyN_Pkt9N3wbAJgLIrKXBkKwG9juu0iK75bi0A%2F1512hung-9675.jpg.webp&q=75"></div>
 
 据越通社报道，在施工现场，建设部部长陈鸿明向黎明兴总理详细介绍了项目建设规模、投资目标、推进情况及施工进度，并汇报了已取得的阶段性成果、正在施工的各项工程内容，以及为确保工程如期完工需集中精力解决的困难与堵点。该项目于2025年12月19日正式开工，总投资额逾5376亿越盾，由岘港市交通与农业工程投资建设项目管理委员会任业主。工程按照互通式立交标准投资建设，旨在加强14B国道与岘港—广义高速公路之间的互联互通，进一步完善岘港市西部地区的交通网络体系。
 
@@ -2568,7 +2568,7 @@ VSAP Lab一期工程的正式投运，有效填补了越南在先进半导体封
 
 对于年轻一代，国会主席陈青敏希望他们深刻认识独立、自由与和平的珍贵价值，铭记历史、感恩前辈，不断锤炼意志、品德和纪律意识，努力学习、掌握科学技术，充分发挥智慧与创造力，勇于担当，出色完成各项任务。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/rWAB2RTyZFdrMrlCnkw7zDzlVgNMNtTZoEpx5UEagUAHRqKZPVf3s7LiYasy0TX-/261215a06.png.avif?w=1200&ssl=1&quality=75" alt="261215a06.png"></div><p align="center"><em>261215a06.png</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FrWAB2RTyZFdrMrlCnkw7zDzlVgNMNtTZoEpx5UEagUAHRqKZPVf3s7LiYasy0TX-%2F261215a06.png.avif&q=75" alt="261215a06.png"></div><p align="center"><em>261215a06.png</em></p>
 
 国会主席陈青敏向与会代表赠送礼品。（图片来源：越通社）
 
@@ -2598,7 +2598,7 @@ VSAP Lab一期工程的正式投运，有效填补了越南在先进半导体封
 
 12月15日，越南政府总理黎明兴在岘港市行政中心出席《岘港市至2050年总体规划及2075年展望》公布仪式暨2026年投资促进会议。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7i8GOjf8gpsu-UynxZq2PB3sRbd1heoqGanG4u630kB9A/1512hung-3116.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7i8GOjf8gpsu-UynxZq2PB3sRbd1heoqGanG4u630kB9A%2F1512hung-3116.jpg.webp&q=75"></div>
 
 据越通社报道，会议上，黎明兴总理向岘港市颁发了岘港市总体规划批准决定书。据此，规划覆盖全市行政边界，包括黄沙特区和法律规定管理范围内的海域空间，自然面积约11870平方公里，这是行政单位调整后统一组织发展空间的重要基础。
 
@@ -2634,7 +2634,7 @@ VSAP Lab一期工程的正式投运，有效填补了越南在先进半导体封
 
 与2024年防务展（签署16份合同，合同金额达2.863亿美元，以及17项协议）相比，本届展会签署的合同增加7份、协议增加1项，合同总金额达到上届展会的3.6倍以上。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/B0XykLHbGRDSW7rD2aHIKNdsuLEp5BHtuc3cw6LWU5SP-Fqyc7tQzfzDuvw5ZwQa/1512khitai2.jpg.avif?w=1200&ssl=1&quality=75" alt="1512khitai2.jpg"></div><p align="center"><em>1512khitai2.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FB0XykLHbGRDSW7rD2aHIKNdsuLEp5BHtuc3cw6LWU5SP-Fqyc7tQzfzDuvw5ZwQa%2F1512khitai2.jpg.avif&q=75" alt="1512khitai2.jpg"></div><p align="center"><em>1512khitai2.jpg</em></p>
 
 展会上展示的军事装备。
 
@@ -2650,7 +2650,7 @@ VSAP Lab一期工程的正式投运，有效填补了越南在先进半导体封
 
 为期四天的2026年越南国际防务展精彩落幕。此次展会不仅展示了新产品，还展现了越南国防工业从传统生产向自主掌握现代技术转变的历程。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7hxoCBB-VNOMn8upP43JbzmcDPS2cDDAf39gXDnzBHa5Q/1512trienlam.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7hxoCBB-VNOMn8upP43JbzmcDPS2cDDAf39gXDnzBHa5Q%2F1512trienlam.jpg.webp&q=75"></div>
 
 12月10日开幕的2026年越南国际防务展是越南迄今举办的最大规模的防务活动，总面积超过12.38万平方米，划分为7个主要区域。其中，室内展区面积达2.35万平方米，室外展区面积达2.47万平方米。此次展会吸引了来自56个国家的国防领域370多家集团和企业报名参展，来自44个国家的80个国际代表团出席，其中包括由国防部长、总司令、国防部副部长、国务秘书等率领的多个高级别代表团，另有2.5万多名专业观众报名参会。
 
@@ -2686,7 +2686,7 @@ VSAP Lab一期工程的正式投运，有效填补了越南在先进半导体封
 
 越南时间12月15日凌晨（美国时间12月14日下午），越共中央总书记、国家主席苏林与美国总统唐纳德·特朗普共同签署关于完成互惠、公平和平衡贸易协定（ART）谈判的联合声明。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7hy7bPhnrnAHdDdi7oxbVN-F6zbJdvfphiptDl_4Ww2VQ/1512laamtrump.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7hy7bPhnrnAHdDdi7oxbVN-F6zbJdvfphiptDl_4Ww2VQ%2F1512laamtrump.jpg.webp&q=75"></div>
 
 据越通社报道，联合声明指出，越美双方将继续巩固和深化全面战略伙伴关系。ART协定将在两国现有贸易和投资合作基础上，进一步拓展合作领域，与2000年签署的《越美贸易关系协定》和2007年签署的《越美贸易与投资框架协定》形成互补。
 
@@ -2796,7 +2796,7 @@ VSAP Lab一期工程的正式投运，有效填补了越南在先进半导体封
 
 在朗松小修院，各位代表听取了有关这座具有东西方文化交融特色的建筑工程形成与发展历程的介绍，同时了解了朗松印刷厂所发挥的作用。通过展出的图片、文献资料、早期印刷书籍及各类出版物，代表们有机会进一步了解一个多世纪前这片土地上的印刷、出版和知识传播活动。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/B0XykLHbGRDSW7rD2aHIKNdsuLEp5BHtuc3cw6LWU5QszGkh3P1ZOBH5CQVSyAHH/1512gl2.jpg.avif?w=1200&ssl=1&quality=75" alt="1512gl2.jpg"></div><p align="center"><em>1512gl2.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FB0XykLHbGRDSW7rD2aHIKNdsuLEp5BHtuc3cw6LWU5QszGkh3P1ZOBH5CQVSyAHH%2F1512gl2.jpg.avif&q=75" alt="1512gl2.jpg"></div><p align="center"><em>1512gl2.jpg</em></p>
 
 各位代表在银塔合影。
 
@@ -2804,17 +2804,17 @@ VSAP Lab一期工程的正式投运，有效填补了越南在先进半导体封
 
 此次参观行程的一大亮点是传统艺术体验与交流活动。各位代表了解了传统戏剧的化妆艺术，亲身体验绘制戏剧脸谱，并欣赏了具有代表性的传统戏剧选段。融合唱腔、表演、舞蹈和传统武术的精彩演出，展现了昔日武术之乡平定传统戏剧艺术的魅力。 e
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/B0XykLHbGRDSW7rD2aHIKNdsuLEp5BHtuc3cw6LWU5TaMm9-8MFuLmCZwH9gdRjx/1512gl3.jpg.avif?w=1200&ssl=1&quality=75" alt="1512gl3.jpg"></div><p align="center"><em>1512gl3.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FB0XykLHbGRDSW7rD2aHIKNdsuLEp5BHtuc3cw6LWU5TaMm9-8MFuLmCZwH9gdRjx%2F1512gl3.jpg.avif&q=75" alt="1512gl3.jpg"></div><p align="center"><em>1512gl3.jpg</em></p>
 
 各位代表参观文化名人陶晋祠。
 
 通过此次参观体验活动，嘉莱省不仅向国际友人推介了富有历史文化价值的景点，还促进了当地文化遗产、文化特色和传统的传播。这也是2027年APEC非正式高官会系列配套活动中的一项务实举措，有助于宣传嘉莱省的地方风貌与人民形象，给国际代表留下美好印象。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/B0XykLHbGRDSW7rD2aHIKNdsuLEp5BHtuc3cw6LWU5QBBCasF4fwy0nfB1ijLuep/1512gl4.jpg.avif?w=1200&ssl=1&quality=75" alt="1512gl4.jpg"></div><p align="center"><em>1512gl4.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FB0XykLHbGRDSW7rD2aHIKNdsuLEp5BHtuc3cw6LWU5QBBCasF4fwy0nfB1ijLuep%2F1512gl4.jpg.avif&q=75" alt="1512gl4.jpg"></div><p align="center"><em>1512gl4.jpg</em></p>
 
 众多代表参与体验活动。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/B0XykLHbGRDSW7rD2aHIKNdsuLEp5BHtuc3cw6LWU5SbcGounOVHEoWx-93QfOyb/1512gl5.jpg.avif?w=1200&ssl=1&quality=75" alt="1512gl5.jpg"></div><p align="center"><em>1512gl5.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FB0XykLHbGRDSW7rD2aHIKNdsuLEp5BHtuc3cw6LWU5SbcGounOVHEoWx-93QfOyb%2F1512gl5.jpg.avif&q=75" alt="1512gl5.jpg"></div><p align="center"><em>1512gl5.jpg</em></p>
 
 各位代表欣赏传统戏剧表演。
 
@@ -2836,7 +2836,7 @@ VSAP Lab一期工程的正式投运，有效填补了越南在先进半导体封
 
 在多边层面上，越南设定了推动至少3项文化倡议和决议获得通过的目标；充分发挥“文化促进可持续发展国际十年”倡议国的引领作用，并主动参加联合国教科文组织（UNESCO）各执行机构席位竞选。与此同时，扩大打击非法贩运、追索原属越南文化财产的国际合作，并为发展中国家提供文化遗产保护技术援助。 拓展国际合作伙伴，携手宣传推广越南国家形象与风土人情
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmacFi9PdlyBGAoeFAuW7dfrvg70ct2ZDDBYFiPU_Mdt1F5Vt_gGgpLLjnVNxn-ReEogO--ddBdcm5F0xpDbU9HE/vnanet-potal-le-hoi-viet-nam-tai-nhat-ban.jpg.avif?w=1200&ssl=1&quality=75" alt="2026年日本“越南节”开幕式上的欢迎文艺演出。"></div><p align="center"><em>2026年日本“越南节”开幕式上的欢迎文艺演出。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmacFi9PdlyBGAoeFAuW7dfrvg70ct2ZDDBYFiPU_Mdt1F5Vt_gGgpLLjnVNxn-ReEogO--ddBdcm5F0xpDbU9HE%2Fvnanet-potal-le-hoi-viet-nam-tai-nhat-ban.jpg.avif&q=75" alt="2026年日本“越南节”开幕式上的欢迎文艺演出。"></div><p align="center"><em>2026年日本“越南节”开幕式上的欢迎文艺演出。</em></p>
 
 到2035年，该战略提出的目标是：与每一个全面战略伙伴和战略伙伴至少建立1项长期文化合作项目，实现常态化实施并拥有共同合作成果及具体协调机制；在至少50个重点地区维持常态化联络枢纽；新签或升级至少10项文化产业合作协定与协议，以助力国内企业和组织拓展国际市场。
 
@@ -2856,7 +2856,7 @@ VSAP Lab一期工程的正式投运，有效填补了越南在先进半导体封
 
 *2026-12-13 12:54｜Nhan Dan Online*
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAEIRXErE73JS2OgleRz5aDccovp3sF27imNpbl8pag1wOn8FAKJemmlmE25rRH_ht0eQ7eLTZ5qgOcH71XJjh1u/2aoborincfyswlz2zcrj0k0liihcq2mfmdmhwyr2.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAEIRXErE73JS2OgleRz5aDccovp3sF27imNpbl8pag1wOn8FAKJemmlmE25rRH_ht0eQ7eLTZ5qgOcH71XJjh1u%2F2aoborincfyswlz2zcrj0k0liihcq2mfmdmhwyr2.jpg.webp&q=75"></div>
 
 12月11日下午，在河内市吴权街16号展览馆举行的“V2纯净之美” 画展上，画家阮氏金德向到访越南并与越南佛教教会进行工作交流的韩国圆佛教宗法师Jwasan Sangsa大德赠送了《未来之壳》画作印刷版。
 
@@ -2888,7 +2888,7 @@ VSAP Lab一期工程的正式投运，有效填补了越南在先进半导体封
 
 美食体验之外，活动还设有农产品、食品、OCOP“一乡一品”产品、“绿色认证”产品、旅游服务及数字支付解决方案展示区，进一步推动美食文化与生产、消费及旅游服务相融合。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmenmtzmZtsuJu2G0h3kaRyBmVK3F0k94a6i7g8i8euP38XG8fCSmVKghKMP9LMzuzQ/ngay-cua-pho.jpg.avif?w=1200&ssl=1&quality=75" alt="2026年越南河粉节不仅是一场美食盛会，也是越南借助数字技术推广传统美食的一次创新实践 。（图片来源：越通社）"></div><p align="center"><em>2026年越南河粉节不仅是一场美食盛会，也是越南借助数字技术推广传统美食的一次创新实践 。（图片来源：越通社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmenmtzmZtsuJu2G0h3kaRyBmVK3F0k94a6i7g8i8euP38XG8fCSmVKghKMP9LMzuzQ%2Fngay-cua-pho.jpg.avif&q=75" alt="2026年越南河粉节不仅是一场美食盛会，也是越南借助数字技术推广传统美食的一次创新实践 。（图片来源：越通社）"></div><p align="center"><em>2026年越南河粉节不仅是一场美食盛会，也是越南借助数字技术推广传统美食的一次创新实践 。（图片来源：越通社）</em></p>
 
 2026年越南河粉节不仅是一场美食盛会，也是越南借助数字技术推广传统美食的一次创新实践。其中，全球河粉地图的建设尤为引人关注，旨在汇集越南及世界各地的河粉店铺信息，为全球食客开启便捷的寻味之旅。
 
@@ -2920,7 +2920,7 @@ VSAP Lab一期工程的正式投运，有效填补了越南在先进半导体封
 
 12月10日，越南文化、体育与旅游部颁布第3471/QĐ-BVHTTDL号决定，正式公布2026年新闻媒体数字化转型成熟度评估结果。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnSbVMgebNFKrTwq_X63rf0F2AYEr15lVDrhd-c2aBEFSg/baonhandan.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnSbVMgebNFKrTwq_X63rf0F2AYEr15lVDrhd-c2aBEFSg%2Fbaonhandan.jpg.webp&q=75"></div>
 
 根据公布的结果，在中央和地方新闻机构组别中，共有15家新闻机构获评优秀等级，其中《人民报》排名第一。这一成绩体现了《人民报》持续推进数字化转型取得的成效。近年来，《人民报》不断推动组织模式、采编业务流程以及内容生产与分发技术应用等方面的创新。
 
@@ -2942,7 +2942,7 @@ VSAP Lab一期工程的正式投运，有效填补了越南在先进半导体封
 
 *2026-12-12 12:26｜更新：2026-12-12 18:25｜Nhan Dan Online*
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhYckmAIMSIRhNCnlil_4SlkE84k5sq5Uzl7VyJAv1C01UhXVuM1VPS_0LxTPnfSiq0xs3vgLmppNnLE3rgI6Iakro15zBNkTUiJtUygTyGcO37sTbPn-rWVlOxDYAhFYg/potal-gieo-mam-tinh-yeu-nghe-thuat-truyen-thong-tu-moi-truong-hoc-9188716.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhYckmAIMSIRhNCnlil_4SlkE84k5sq5Uzl7VyJAv1C01UhXVuM1VPS_0LxTPnfSiq0xs3vgLmppNnLE3rgI6Iakro15zBNkTUiJtUygTyGcO37sTbPn-rWVlOxDYAhFYg%2Fpotal-gieo-mam-tinh-yeu-nghe-thuat-truyen-thong-tu-moi-truong-hoc-9188716.jpg.webp&q=75"></div>
 
 为让越南文化更加贴近年轻一代，兴安省各幼儿园积极将嘲剧、民歌等传统艺术形式融入教育活动。这一做法不仅为孩子们创造了有益的活动空间，而且从幼儿时期开启了文化教育的新途径，为保护和弘扬地方文化特色作出贡献。
 
@@ -2980,7 +2980,7 @@ VSAP Lab一期工程的正式投运，有效填补了越南在先进半导体封
 
 在越南，马戏剧目《我的村庄》（Làng tôi）堪称新马戏发展的一座里程碑。该剧源于21世纪00年代中期的艺术探索，巧妙运用竹子既作为攀爬、翻腾的杂技道具，又搭建出越南北部乡村的舞台意境；在舞台之上，杂技动作与音乐水乳交融，生动再现了当地民众的劳作与生活节奏。这一编排理念随后在《À Ố秀》（À Ố show）和《Teh Dar》（格贺族语意为“围成圆圈”）中得到进一步延续与升华——前者展现越南南部从乡村到都市的变迁律动，后者则将高空杂技与传统民族乐器演奏相结合，勾勒出西原地区独特的文化。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/dKaI-aTn3OQ-53S3BhdByf3znJBlmtN5fM7zCO_6YkTBGgTzdr6aYi23K9yeGnVQ/xiec-tre.jpg.avif?w=1200&ssl=1&quality=75" alt="xiec-tre.jpg"></div><p align="center"><em>xiec-tre.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FdKaI-aTn3OQ-53S3BhdByf3znJBlmtN5fM7zCO_6YkTBGgTzdr6aYi23K9yeGnVQ%2Fxiec-tre.jpg.avif&q=75" alt="xiec-tre.jpg"></div><p align="center"><em>xiec-tre.jpg</em></p>
 
 马戏剧目《我的村庄》源于21世纪00年代中期的艺术探索，巧妙运用竹子既作为攀爬、翻腾的杂技道具，又搭建出越南北部乡村的舞台意境。（图片来源：越通社）
 
@@ -2998,7 +2998,7 @@ VSAP Lab一期工程的正式投运，有效填补了越南在先进半导体封
 
 在全球国际旅游业预计增长1%至2%的背景下，越南旅游业仍保持积极增长势头，2026年前11月接待国际游客达2160万人次。在此基础上，越南旅游业力争2027年实现新突破，着力提升旅游产品质量、行业竞争力和国际地位。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLHirTU9JYAxKQRe-zYqN4YJ88-sVADYVdgBD8Pl_I97qV0Dv1LyoFovyegD6CHAJW_FxvHwkplSoISjD_SzM7s0/dulich-224.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLHirTU9JYAxKQRe-zYqN4YJ88-sVADYVdgBD8Pl_I97qV0Dv1LyoFovyegD6CHAJW_FxvHwkplSoISjD_SzM7s0%2Fdulich-224.jpg.webp&q=75"></div>
 
 据越南文化体育与旅游部报告，2026年前11月，越南接待国际游客约达2160万人次，同比增长12.5%，完成全年目标的86.4%；国内游客1.42亿人次，增长8.8%，完成计划的94.6%。旅游总收入预计超过1万亿越盾，同比增长11%，完成既定目标的91.2%。
 
@@ -3026,7 +3026,7 @@ VSAP Lab一期工程的正式投运，有效填补了越南在先进半导体封
 
 *2026-12-11 18:26｜Nhan Dan Online*
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAENLQfdqn6dLDdJgLILaHiTTv7jcM_goL-l-i0ixLcC3gfMFiFnQHRCViOLD4qrhWttcfulH5QxIOWrig9NSu78pQ8L1NYltQ6DcQlbeXzIKSf6gkNFrwMQ2nFOuM-Bz7o/vnanet-potal-tra-viet-nam-cau-noi-van-hoa-tai-ngay-tra-quoc-te-o-unesco.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAENLQfdqn6dLDdJgLILaHiTTv7jcM_goL-l-i0ixLcC3gfMFiFnQHRCViOLD4qrhWttcfulH5QxIOWrig9NSu78pQ8L1NYltQ6DcQlbeXzIKSf6gkNFrwMQ2nFOuM-Bz7o%2Fvnanet-potal-tra-viet-nam-cau-noi-van-hoa-tai-ngay-tra-quoc-te-o-unesco.jpg.webp&q=75"></div>
 
 越通社驻巴黎记者报道，第五届国际茶日近日在法国巴黎联合国教育、科学及文化组织（UNESCO）总部举行，来自多个国家的外交代表、生产者和茶爱好者参加。
 
@@ -3058,7 +3058,7 @@ VSAP Lab一期工程的正式投运，有效填补了越南在先进半导体封
 
 今年，越共中央政治局2026年1月7日颁布关于发展越南文化的第80-NQ/TW号决议，强调文化和人的发展是国家发展的基础和重要内生资源，是推动国家实现快速、可持续发展的强大动力。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/J9VsVgwRvkDDy9TaCL49HHIPxW12OtarCnRcSuWLxqcpg5bP9Kt7jUBHHNo7ZjyJ/img.jpg.avif?w=1200&ssl=1&quality=75" alt="越南外交部海外越南人国家委员会副主任阮琼梅发表讲话。"></div><p align="center"><em>越南外交部海外越南人国家委员会副主任阮琼梅发表讲话。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FJ9VsVgwRvkDDy9TaCL49HHIPxW12OtarCnRcSuWLxqcpg5bP9Kt7jUBHHNo7ZjyJ%2Fimg.jpg.avif&q=75" alt="越南外交部海外越南人国家委员会副主任阮琼梅发表讲话。"></div><p align="center"><em>越南外交部海外越南人国家委员会副主任阮琼梅发表讲话。</em></p>
 
 在开幕致辞中，越南外交部海外越南人国家委员会副主任阮琼梅女士强调：“两项决议传递了一个共同的核心信息：文化是民族的软实力，而遍布130多个国家和地区的650多万海外越南人社群，则是向世界传播这一力量的重要特殊力量。第80-NQ/TW号决议提出力争实现让越南跻身东盟国家软实力指数前三名和全球前30名的目标。为实现这一目标，遍布各大洲的数百万越南“大使”的贡献是不可或缺的。
 
@@ -3078,7 +3078,7 @@ VSAP Lab一期工程的正式投运，有效填补了越南在先进半导体封
 
 越南文化、体育与旅游部设定目标：到2027年，文化产业增加值增长12%以上；旅游业接待国际游客2800万至2900万人次、国内游客1.55亿人次；旅游总收入突破1230万亿越盾。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7jaUVfLoENaMQbwswL5tuUJHkO3i02eaoDnB-9VyY4dbg/1112vanhoa.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7jaUVfLoENaMQbwswL5tuUJHkO3i02eaoDnB-9VyY4dbg%2F1112vanhoa.jpg.webp&q=75"></div>
 
 12月7日，越共中央书记处书记、政府副总理范氏清茶在2026年文化产业与旅游业发展情况总结暨2027年任务部署会议上作总结讲话时强调，必须将2027年确定为贯彻落实越共中央政治局第80号决议、第26号决议以及国会各项决议、实现显著转变的关键之年。
 

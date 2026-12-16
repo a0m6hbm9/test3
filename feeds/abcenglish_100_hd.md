@@ -1,3 +1,53 @@
+### Buzzers ready! It's time for the Christmas books quiz
+
+*2026-12-16 18:30｜Nicola Heath*
+
+The festive season is upon us! Get in the Christmas spirit with our Yuletide literary quiz.
+
+標籤：Books、Arts, Culture and Entertainment、Fiction、Kids Books
+
+
+---
+### Can you have too many superheroes? Marvel tests the theory with Doomsday
+
+*2026-12-16 18:30｜Stephen A Russell*
+
+As the Russo brothers look to top Endgame, Doomsday proves to be less epic than promised.
+
+標籤：Movies、Arts, Culture and Entertainment
+
+
+---
+### From gifting to decorations, here's how I keep Christmas cheap and cheerful
+
+*2026-12-16 18:30｜Koren Helbig*
+
+To keep enjoying the silly season, I've had to tweak the traditions. Here are my favourite sustainable Christmas swaps.
+
+標籤：Sustainable Living
+
+
+---
+### Flamingo, little penguin on list of species allegedly handled by Tasmanian man
+
+*2026-12-16 18:16｜Sophie Jaggers*
+
+An American flamingo, peregrine falcon, Australian pelican, white-bellied sea eagle, and Cape Barron goose are among the bird species allegedly illegally handled by a Tasmanian man now facing 29 charges.
+
+標籤：Courts
+
+
+---
+### One in 10 parents suspect child has been abused online, survey finds
+
+*2026-12-16 18:05｜James Oaten*
+
+The Australian Childhood Foundation has urged parents to educate themselves about how to protect their children online.
+
+標籤：Children、Parenting、Child Abuse、Internet Culture、Crime
+
+
+---
 ### Inside a secret chat with One Nation coordinators and a cult member
 
 *2026-12-16 18:00｜Lucy Carter, Ruby Jones, Maddison Connaughton, and Eden Gillespie*
@@ -38,16 +88,6 @@ If a single issue — and individual — dominated the G20 meeting in Miami this
 
 
 ---
-### Matildas defender wants mental health talk after stepbrother's death
-
-*2026-12-16 18:00｜Amanda Shalala*
-
-Wini Heatley lost her older stepbrother Josh to suicide a year ago. Now, she says she's ready to break down the taboo subject, in the hopes of helping others.
-
-標籤：Mental Health、Matildas、Sport、Suicide、Australia Soccer、Soccer
-
-
----
 ### Scheme for child sexual abuse survivors gets extension following backlog fears
 
 *2026-12-16 18:00｜Claudia Long*
@@ -65,6 +105,16 @@ Analysis has shown thousands of victim survivors would be left behind without an
 The ABC travels to the Al Shaab camp on the outskirts of Aden, where 180 displaced families face grave threats in a nation gripped by more than a decade of civil war.
 
 標籤：War、Foreign Aid、Refugees
+
+
+---
+### Matildas defender wants mental health talk after stepbrother's death
+
+*2026-12-16 18:00｜Amanda Shalala*
+
+Wini Heatley lost her older stepbrother Josh to suicide a year ago. Now, she says she's ready to break down the taboo subject, in the hopes of helping others.
+
+標籤：Mental Health、Matildas、Sport、Suicide、Australia Soccer、Soccer
 
 
 ---
@@ -195,53 +245,3 @@ Arnold Dix has joined a desperate search for survivors following an explosion at
 Woolworths has obtained an emergency court order to stop people accessing its stolen data, it told the ABC, amid claims the data of millions of customers had been published on the open web.
 
 標籤：Cyber Security、Cyber Crime、Supermarkets、Business, Economics and Finance
-
-
----
-### Truck driver texted wife 'I've hit a black' after killing Aboriginal man
-
-*2026-12-16 09:18｜James Elton*
-
-A truck driver who fatally struck an Aboriginal man on the Stuart Highway has told an inquest he said he "hit a black" because he did not know how to spell the word "Aboriginal".
-
-標籤：Courts、Road Accidents and Incidents
-
-
----
-### Australian influencer Lily Jay has left a trail of deceit across the world
-
-*2026-12-16 08:32｜Matt Martino, Cherine Yazbeck, Lucy Carter, Michael Workman, and Maryanne Taouk*
-
-Australian influencer Lily Jay claimed to establish a new camp feeding refugees in Lebanon. But an ABC NEWS Verify investigation has revealed a very different story about her charity's activities, as well as allegations of criminal activity.
-
-標籤：Influencers
-
-
----
-### Landmark law recognising Aboriginal land rights marks 50 years
-
-*2026-12-16 08:10｜Elsie Lange and Emma Masters*
-
-Fifty years ago today, the Aboriginal Land Rights (Northern Territory) Act was passed by federal parliament after decades of struggle. Its legacy has reshaped history and the lives of Indigenous Territorians, legally, culturally and economically.
-
-標籤：Land Rights、Native Title、Indigenous Australians、History、Rural and Remote Communities、Government Policy、Anniversaries
-
-
----
-### CFS rescues newborn dachshund puppies from pile of sticks
-
-*2026-12-16 07:38｜Eva Blandis*
-
-An Adelaide Hills family feared the worst when their pregnant dachshund went missing from their property. This morning, she and her puppies were rescued from a pile of sticks.
-
-標籤：Dogs、Pets
-
-
----
-### Beneath Fremantle's new $596m bridge, marine life is re-forming
-
-*2026-12-16 07:20｜Pip Waller*
-
-Thousands of native sea sponges are returned to the water under Fremantle's Walyalup bridge in a trial aimed at protecting the marine environment for 100 years.
-
-標籤：Marine Biology、Conservation、Infrastructure、Rivers

@@ -2,7 +2,7 @@
 
 *2026-12-16 22:50｜更新：2026-12-16 22:57｜Nhan Dan Online*
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIiuDSMJF-6Uy8OSMEn_nnphNXTmEP6OQPSLl5HWp4Gh6sKhYJhWDohZpsOhxbFvHgkVXc6_rOP3cTM2ETIPF6w276P5sniiNHjPTt2V1HM5JZxCPV5t2ir81EaeC1R2WlU/potal-viet-nam-gan-thuc-thi-cong-uoc-cam-vu-khi-sinh-hoc-voi-hop-tac-phat-trien.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIiuDSMJF-6Uy8OSMEn_nnphNXTmEP6OQPSLl5HWp4Gh6sKhYJhWDohZpsOhxbFvHgkVXc6_rOP3cTM2ETIPF6w276P5sniiNHjPTt2V1HM5JZxCPV5t2ir81EaeC1R2WlU%2Fpotal-viet-nam-gan-thuc-thi-cong-uoc-cam-vu-khi-sinh-hoc-voi-hop-tac-phat-trien.jpg.webp&q=75"></div>
 
 2026年《禁止生物武器公约》（BWC）缔约国会议于12月14日至16日在瑞士日内瓦举行。越南常驻联合国、世界贸易组织（WTO）及日内瓦其他国际组织代表团团长梅潘勇大使率团与会。
 
@@ -24,7 +24,7 @@
 
 *2026-12-16 22:44｜更新：2026-12-16 22:58｜Nhan Dan Online*
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIiUqjjfa4JuaoPSs7izFjdOoG1xYT3vljtdnRbtjCUBb9zcZbiJEVcWtLClAIN7L59nqVH8S82CwpD43tvtgDG5ad64twMwEhNj9QbNhaRlgmA9u5b2TVVMa4fY5WjzNjNqdtjJmbHHv03lfSrwZiYNpCk1RNfCdzf9gd5gFU7d6Q/chu-tich-quoc-hoi-tiep-chu-nhiem-uy-ban-khi-hau-nang-luong-moi-truong-va-lao-dong-quoc-hoi-han-quoc.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIiUqjjfa4JuaoPSs7izFjdOoG1xYT3vljtdnRbtjCUBb9zcZbiJEVcWtLClAIN7L59nqVH8S82CwpD43tvtgDG5ad64twMwEhNj9QbNhaRlgmA9u5b2TVVMa4fY5WjzNjNqdtjJmbHHv03lfSrwZiYNpCk1RNfCdzf9gd5gFU7d6Q%2Fchu-tich-quoc-hoi-tiep-chu-nhiem-uy-ban-khi-hau-nang-luong-moi-truong-va-lao-dong-quoc-hoi-han-quoc.jpg.webp&q=75"></div>
 
 据越通社报道，越南国会主席陈青敏12月16日下午在国会大厦会见了正对越南进行工作访问的韩国国会气候、能源、环境和劳动委员会委员长金正浩（Kim Jung Ho）一行。
 
@@ -46,7 +46,7 @@
 
 *2026-12-16 22:38｜更新：2026-12-16 22:58｜Nhan Dan Online*
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIiiI7apizwl6iQPzwTAJJg8J_qCQ0WvAxDacU64z4HPug/1-7901.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIiiI7apizwl6iQPzwTAJJg8J_qCQ0WvAxDacU64z4HPug%2F1-7901.jpg.webp&q=75"></div>
 
 12月16日下午在国会大厦，越共中央政治局委员、国会党委书记、国会主席陈青敏出席了国会办公厅2026年工作总结暨2027年工作任务部署会议。
 
@@ -66,7 +66,7 @@
 
 *2026-12-16 22:33｜更新：2026-12-16 22:57｜Nhan Dan Online*
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIj_HuBWqggDDW8c9HYFQokONxNaF1QVbfwlaXOgCj36fw/capturenew.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIj_HuBWqggDDW8c9HYFQokONxNaF1QVbfwlaXOgCj36fw%2Fcapturenew.jpg.webp&q=75"></div>
 
 据越通社报道，“加强对贫困人口和弱势群体的法律援助”项目实施4年多来，奠边和老街两省已有7100多名弱势群体成员获得法律援助服务，为社会弱势群体拓宽了获得司法公正的机会。
 
@@ -106,7 +106,7 @@
 
 *2026-12-16 21:49｜更新：2026-12-16 22:58｜Nhan Dan Online*
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIh0NuE6-ZUASY0SI1Bg1ApwJ_qCQ0WvAxDacU64z4HPug/1-6097.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIh0NuE6-ZUASY0SI1Bg1ApwJ_qCQ0WvAxDacU64z4HPug%2F1-6097.jpg.webp&q=75"></div>
 
 12月16日下午，越南政府总理黎明兴在河内出席了2026年工作总结暨推进科技发展、创新与数字化转型，推动农业与环境部门增长的2027年任务部署会议。
 
@@ -136,7 +136,7 @@
 
 *2026-12-16 22:00｜更新：2026-12-16 22:58｜Nhan Dan Online*
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhB0nabv9RnLqf8_IdEUXeT8J-EiPuD2kk4_qeYTS7rkw/phap.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhB0nabv9RnLqf8_IdEUXeT8J-EiPuD2kk4_qeYTS7rkw%2Fphap.jpg.webp&q=75"></div>
 
 越南国会主席陈青敏12月16日下午在国会大厦会见了前来履新拜会的法兰西共和国驻越南特命全权大使迪迪埃·勒布雷（Didier Le Bret）。
 
@@ -174,7 +174,7 @@
 
 *2026-12-16 21:30｜Nhan Dan Online*
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnTPBGxeKxkSvhuZZAeqima-q_Qo589qLhpdqqJ7aNkCaw/lehoaitrung.png.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnTPBGxeKxkSvhuZZAeqima-q_Qo589qLhpdqqJ7aNkCaw%2Flehoaitrung.png.webp&q=75"></div>
 
 应美国总统唐纳德·特朗普（Donald Trump）邀请，越共中央总书记、国家主席苏林率越南高级代表团于12月12日至15日赴美国出席二十国集团（G20）峰会并开展双边活动的行程已圆满结束。值此机会，越共中央政治局委员、外交部长黎怀忠就此次工作访问成果接受了媒体记者采访。
 
@@ -206,7 +206,7 @@
 
 *2026-12-16 18:49｜Nhan Dan Online*
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnTz7fuWlUypgU_opqbcxKgePXPHFL41GZnW7X4-IKtOKw/hiepdinh.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnTz7fuWlUypgU_opqbcxKgePXPHFL41GZnW7X4-IKtOKw%2Fhiepdinh.jpg.webp&q=75"></div>
 
 值此2026年二十国集团（G20）领导人峰会在美国迈阿密举行之际，越南与美国签署关于完成《互惠、公平和平衡贸易协定》（ART）谈判的联合声明，受到多国领导人的高度关注与祝贺。来自国际经济网络中重要经济体、地区及合作伙伴领导人的充分认可不仅体现了国际社会对越美贸易关系迈出新步伐的密切关注，也反映出越南在全球供应链和国际贸易中日益提升的作用与地位。
 
@@ -390,7 +390,7 @@
 
 迈入新的发展阶段，廉价劳动力、自然资源和投资资金等优势已不足以创造长足进步。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD2MGuJ4WbeOZm8iakMXwVIkpTBomcMdr_q_97OZYr2Zpw/1-5419.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD2MGuJ4WbeOZm8iakMXwVIkpTBomcMdr_q_97OZYr2Zpw%2F1-5419.jpg.webp&q=75"></div>
 
 越南需要在更高水平上继续发扬“革新”精神：充分释放人的潜能，将每位公民的知识、文化、胆识与抱负转化为国家突破发展的力量。
 
@@ -450,7 +450,7 @@
 
 *2026-12-16 16:13｜更新：2026-12-16 18:47｜Nhan Dan Online*
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjuFEYFbGANtgQUKEMy4879/bn.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjuFEYFbGANtgQUKEMy4879%2Fbn.jpg.webp&q=75"></div>
 
 2027年，北宁市提出经济增长10.5%—11%、全市国家财政收入达105万亿越盾以上以及着力推进战略基础设施工程建设等目标。
 
@@ -488,7 +488,7 @@
 
 12月15日下午，得乐省人民委员会在胡志明市举行新闻发布会，公布2027年第十届邦美蜀咖啡节相关信息。本届咖啡节以“邦美蜀——世界罗布斯塔咖啡之都”为主题。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7j6MCR9BIG8Yd8wyLE6_-4JpCk1RNfCdzf9gd5gFU7d6Q/1612cf.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7j6MCR9BIG8Yd8wyLE6_-4JpCk1RNfCdzf9gd5gFU7d6Q%2F1612cf.jpg.webp&q=75"></div>
 
 主要系列活动将于2027年3月6日至4月4日举行，串联从高原到绥和沿海地区的文化和旅游空间。开幕式将于2027年3月7日20时在邦美蜀坊举行。
 
@@ -578,7 +578,7 @@
 
 *2026-12-16 09:17｜Nhan Dan Online*
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAGMK5yLLFfJU7qyIY304-uG/1.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAGMK5yLLFfJU7qyIY304-uG%2F1.jpg.webp&q=75"></div>
 
 据安江省人民委员会办公室12月8日消息，安江省人民委员会主席胡文萌签发第6268/UBND-NC号公文，就协调做好2027年APEC会议期间富国特区的安保和医疗保障工作作出部署。
 
@@ -630,7 +630,7 @@
 
 *2026-12-16 21:32｜Nhan Dan Online*
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnQAWFgrRIpy8G8LPGcwcr1UqpYQuB3x0xF2h-oKH6IMn5ZUwAnOmK8kh6_m2y8Z8qKt_lP0VfU2MiRG6kkEfGSZea5zLvhxUiSSbbLImzcbqc8MokWhorhMDAIUswa03JOb4mvAnyja96g4VTlEqvHb/1797416193072-1243344012429183161-g3344113110191595152-c89aa44f398e9692e818e0d864496d00.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnQAWFgrRIpy8G8LPGcwcr1UqpYQuB3x0xF2h-oKH6IMn5ZUwAnOmK8kh6_m2y8Z8qKt_lP0VfU2MiRG6kkEfGSZea5zLvhxUiSSbbLImzcbqc8MokWhorhMDAIUswa03JOb4mvAnyja96g4VTlEqvHb%2F1797416193072-1243344012429183161-g3344113110191595152-c89aa44f398e9692e818e0d864496d00.jpg.webp&q=75"></div>
 
 越南财政部与世界银行（WB）12月16日下午在河内联合举行越南社会主义共和国与世界银行集团旗下国际复兴开发银行（IBRD）签署的两项贷款协议交换仪式，分别用于“海防市适应气候变化发展项目”和“连接湄公河三角洲地区并适应气候变化的三条国道（53号、62号和91B号）项目”。
 
@@ -656,7 +656,7 @@
 
 *2026-12-16 21:32｜Nhan Dan Online*
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnS4CG1D9_qLDwLFvgZu6TnrnuhY5TkS8bzJ0CY9nSpLjg/caimep.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnS4CG1D9_qLDwLFvgZu6TnrnuhY5TkS8bzJ0CY9nSpLjg%2Fcaimep.jpg.webp&q=75"></div>
 
 越南评估报告股份公司（Vietnam Report）12月16日公布2026年全国最具大型企业吸引力十个省市榜单，包括富寿、广宁、河内、海防、兴安、宁平、岘港、同奈、西宁和胡志明市。这10个地方的2026年地区生产总值（GRDP）增速预计均达两位数，前11个月新批和增资外商直接投资（FDI）注册总额约达316亿美元。
 
@@ -680,7 +680,7 @@
 
 *2026-12-16 21:32｜Nhan Dan Online*
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnQ9a_J3njLXYM2wFyAv-klKLIXAJEsZgcOlH-ik89ljQ_CfhIj7g9pJOP6nmE0u65M/air-asia-cambodia.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnQ9a_J3njLXYM2wFyAv-klKLIXAJEsZgcOlH-ik89ljQ_CfhIj7g9pJOP6nmE0u65M%2Fair-asia-cambodia.jpg.webp&q=75"></div>
 
 据越通社驻柬埔寨记者报道，12月16日，柬埔寨亚洲航空公司（AirAsia Cambodia）正式重启暹粒至富国的直飞航线，将柬埔寨“古迹之都”与越南顶尖海岛度假胜地之一紧密相连，单程飞行时间仅约1小时。
 
@@ -708,7 +708,7 @@
 
 阮氏莲香副部长表示，越南卫生部门正贯彻落实党的主张、国家的政策和法律，其中包括越共中央书记处2023年10月25日签发的关于在新形势下继续巩固、完善和提高基层医疗卫生活动质量的第25-CT/TW号指示和越共中央政治局2025年9月9日签发的关于加强保护、照顾和提高人民健康水平若干突破性措施的第72-NQ/TW号决议。特别是，近日第十六届国会已通过关于批准2026-2035年阶段文化-社会、农村、民族和山区发展国家目标计划的投资主张的第46/2026/QH16号决议。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/rWAB2RTyZFdrMrlCnkw7zA1EwxgMO8mMD28wP5QE0bYBOASkSw9yuTuKwgL9YXCx/261216a02.png.avif?w=1200&ssl=1&quality=75" alt="261216a02.png"></div><p align="center"><em>261216a02.png</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FrWAB2RTyZFdrMrlCnkw7zA1EwxgMO8mMD28wP5QE0bYBOASkSw9yuTuKwgL9YXCx%2F261216a02.png.avif&q=75" alt="261216a02.png"></div><p align="center"><em>261216a02.png</em></p>
 
 阮氏莲香副部长在会上发言。（陈明 摄）
 
@@ -716,7 +716,7 @@
 
 安吉拉·普拉特博士在会上发言时强调，世界卫生组织始终优先支持越南卫生部门提升能力，尤其是预防卫生体系能力，以应对未来的疫情、改善环境、推进健康生活方式并保障卫生安全。世界卫生组织愿与越南一道展开人民保健工作，为地区和世界的可持续发展作出贡献。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/rWAB2RTyZFdrMrlCnkw7zA1EwxgMO8mMD28wP5QE0baotzzkM_un6Xy7X-49R8ps/261216a03.png.avif?w=1200&ssl=1&quality=75" alt="261216a03.png"></div><p align="center"><em>261216a03.png</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FrWAB2RTyZFdrMrlCnkw7zA1EwxgMO8mMD28wP5QE0baotzzkM_un6Xy7X-49R8ps%2F261216a03.png.avif&q=75" alt="261216a03.png"></div><p align="center"><em>261216a03.png</em></p>
 
 安吉拉·普拉特博士在会上发言。（陈明 摄）
 
@@ -732,7 +732,7 @@
 
 越南卫生部食品安全局近日制定了2027年越南APEC年各场会议、活动和事件的食品安全保障计划，集中于APEC领导人非正式会议周以及有高层领导、国际代表和国内嘉宾参加的各项活动。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTp0us4aCcCXzSLZDc0tVtH1wtEHn7Rfh0SpayRZoHRA0g/images.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTp0us4aCcCXzSLZDc0tVtH1wtEHn7Rfh0SpayRZoHRA0g%2Fimages.jpg.webp&q=75"></div>
 
 根据食品安全局制定的计划，食品安全保障工作须主动、协同、全面开展，并贯穿2027年APEC各项活动前、中、后各个阶段。计划要求重点对服务于APEC各项会议和活动的食品原料供应、食品生产、加工、经营及餐饮服务单位实施严格监管；主动开展监测，及早发现并及时处置食品安全风险和突发事件；充分配备人员、交通工具和设备，并制定食品中毒事件应急处置预案。
 
@@ -782,7 +782,7 @@
 
 宣布基本完成谈判是一个重要的开端，而接下来的挑战在于如何将这一成果转化为切实高效的合作，为双方带来实实在在的利益。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmenmtzmZtsuJu2G0h3kaRyAUaY8nQwRi5ZbaJlyUIy0iI3MXMnhjKDHUK7aQW53ZjpAbcG-0fPgjQfSSm9h2CxQ/2aoborjtqjy3dd1ogxhne9i4qhedzw6ztv1ai4c8.jpg.avif?w=1200&ssl=1&quality=75" alt="中国社会经济系统分析研究会常务理事张建平。（受访者供图）"></div><p align="center"><em>中国社会经济系统分析研究会常务理事张建平。（受访者供图）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmenmtzmZtsuJu2G0h3kaRyAUaY8nQwRi5ZbaJlyUIy0iI3MXMnhjKDHUK7aQW53ZjpAbcG-0fPgjQfSSm9h2CxQ%2F2aoborjtqjy3dd1ogxhne9i4qhedzw6ztv1ai4c8.jpg.avif&q=75" alt="中国社会经济系统分析研究会常务理事张建平。（受访者供图）"></div><p align="center"><em>中国社会经济系统分析研究会常务理事张建平。（受访者供图）</em></p>
 
 中国社会经济系统分析研究会常务理事张建平指出，越南正加快推进工业化进程，并拥有劳动力方面的较大优势。凭借约1亿人口的市场规模、约5000美元的人均国内生产总值（GDP）以及正处于增长阶段的经济体量，越南在拓展国际经贸合作方面仍拥有广阔空间。在此背景下，对美贸易关系具有尤为重要的意义。
 
@@ -794,7 +794,7 @@
 
 然而，这一转型过程并非易事。作为一个发展中经济体，越南依然面临诸多巨大压力与挑战，尤其是在人力资源素质、营商环境以及内生创新能力等方面的短板与局限。因此，能否把握住机遇并提升在全球价值链中的地位，不仅取决于国际合作，更有赖于越南自身深化改革、增强内生动力以及推动可持续发展的切实努力。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmenmtzmZtsuJu2G0h3kaRyBhaUdMOtT9Bjrgapd-xM4sjpT-DLNb-Xn_qNtWTt0M4agtHzPcNQAdAfBscdibQpI/9d32ba8e-b301-4cc7-aaf7-f58312a69979.jpg.avif?w=1200&ssl=1&quality=75" alt="俄罗斯Lao Viet Foods有限责任公司营销发展总监安东·谢尔盖耶维奇。（受访者供图）"></div><p align="center"><em>俄罗斯Lao Viet Foods有限责任公司营销发展总监安东·谢尔盖耶维奇。（受访者供图）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmenmtzmZtsuJu2G0h3kaRyBhaUdMOtT9Bjrgapd-xM4sjpT-DLNb-Xn_qNtWTt0M4agtHzPcNQAdAfBscdibQpI%2F9d32ba8e-b301-4cc7-aaf7-f58312a69979.jpg.avif&q=75" alt="俄罗斯Lao Viet Foods有限责任公司营销发展总监安东·谢尔盖耶维奇。（受访者供图）"></div><p align="center"><em>俄罗斯Lao Viet Foods有限责任公司营销发展总监安东·谢尔盖耶维奇。（受访者供图）</em></p>
 
 俄罗斯Lao Viet Foods有限责任公司营销发展总监安东·谢尔盖耶维奇（Anton Sergeyevich）认为，《对等、公平与平衡贸易协定》（ART）不仅能为美国企业开辟新机遇，也惠及在越运营的广大国际工商界。越南扩大市场准入、对美国绝大多数工业品和农产品削减关税，以及破除部分非关税壁垒等举措，将有力促进贸易往来、增强市场活力并注入新的增长动力。随着贸易程序更加透明便捷、物流基础设施不断完善以及管理标准持续提升，其他外资企业同样能够从中受益。
 
@@ -816,7 +816,7 @@
 
 胡志明市人民委员会常务副主席阮禄河在12月15日举行的2026年胡志明市物流论坛上表示，胡志明市设定目标，不仅要成为全国最大的物流枢纽，还要逐步建设成为深度融入区域和全球供应链的国际物流中心。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnTWqCCNDapzrB1101z-Lcihdr3fxJSPkDYbj6vKd3tKbQ/tphcm.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnTWqCCNDapzrB1101z-Lcihdr3fxJSPkDYbj6vKd3tKbQ%2Ftphcm.jpg.webp&q=75"></div>
 
 据越通社报道，胡志明市人民委员会常务副主席阮禄河在15日举行的2026年胡志明市物流论坛上表示，胡志明市设定目标，不仅要成为全国最大的物流枢纽，还要逐步建设成为深度融入区域和全球供应链的国际物流中心。
 
@@ -848,7 +848,7 @@
 
 广治省人民委员会副主席黎文宝在致悼词时强调，在抗美救国战争时期，长山山脉以及以胡志明主席命名的战略运输线具有极其重要的地位，连接着北方大后方与南方前线。越南军民顽强坚守，确保交通大动脉畅通无阻，为解放南方、统一国家作出了重要贡献。世世代代干部、战士和人民在长山路上的英勇牺牲将被祖国和人民永远铭记。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmenmtzmZtsuJu2G0h3kaRyA7wFIkVd3p1MNbFvBDQ-SF2BtyEUzriO4895-J317SHmrB848pAxEYBQGq87UagH5LRfi9GnoYtCRK5VhXk48GTj-dco3PffNDnL5i_oZbnA/vnanet-potal-quang-tri-to-chuc-le-truy-dieu-an-tang-36-hai-cot-liet-si.jpg.avif?w=1200&ssl=1&quality=75" alt="越南广治省隆重举行36具烈士遗骸悼念暨安葬仪式。（图片来源：越通社）"></div><p align="center"><em>越南广治省隆重举行36具烈士遗骸悼念暨安葬仪式。（图片来源：越通社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmenmtzmZtsuJu2G0h3kaRyA7wFIkVd3p1MNbFvBDQ-SF2BtyEUzriO4895-J317SHmrB848pAxEYBQGq87UagH5LRfi9GnoYtCRK5VhXk48GTj-dco3PffNDnL5i_oZbnA%2Fvnanet-potal-quang-tri-to-chuc-le-truy-dieu-an-tang-36-hai-cot-liet-si.jpg.avif&q=75" alt="越南广治省隆重举行36具烈士遗骸悼念暨安葬仪式。（图片来源：越通社）"></div><p align="center"><em>越南广治省隆重举行36具烈士遗骸悼念暨安葬仪式。（图片来源：越通社）</em></p>
 
 响应“加快推进烈士遗骸寻找、归集和身份确认500个昼夜行动”，广治省军事指挥部第一烈士遗骸搜寻归集队战胜了重重困难，在上泽乡和民化乡搜寻、发现并归集了上述36具烈士遗骸。将烈士遗骸迎回巴坡烈士陵园与战友们共同安息，体现了深切的感恩之情与“饮水思源”的传统美德。
 
@@ -862,7 +862,7 @@
 
 *2026-12-16 18:46｜Nhan Dan Online*
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAH89Thnwt0uVdjHodS82bz1TCDFCt-vVVioSxNA6M6gSA/taihiensua.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAH89Thnwt0uVdjHodS82bz1TCDFCt-vVVioSxNA6M6gSA%2Ftaihiensua.jpg.webp&q=75"></div>
 
 12月15日下午，“山河檄文·独立渴望——胡志明主席与《全民抗战号召书》”专题展览在河内胡志明博物馆开幕。
 
@@ -1088,31 +1088,31 @@
 
 1946年12月20日上午，越南之声广播电台从设在河内章美沉洞（Hang Trầm）的秘密播音基地向全国播发了胡志明主席的《全国抗战号召书》，号召全民族挺身而出，保卫祖国的独立与自由。80年后的今天，重访这片历史圣地，我们仿佛依然能听到那个历史时刻的回响。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/pjalj4nLaajVIhVrHAFHCO-H8RAvQT_WwysJYaKIWBLcFsxY5XHRZ0S-3jTAYu_-/2.jpg.avif?w=1200&ssl=1&quality=75" alt="2.jpg"></div><p align="center"><em>2.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2Fpjalj4nLaajVIhVrHAFHCO-H8RAvQT_WwysJYaKIWBLcFsxY5XHRZ0S-3jTAYu_-%2F2.jpg.avif&q=75" alt="2.jpg"></div><p align="center"><em>2.jpg</em></p>
 
 1946年12月15日，沉洞被选定为越南之声广播电台的备用播音基地，在此部署了一台1.5千瓦发射机、一台1千瓦发射机和一台500瓦发射机。发射机与发电机安置在沉山石洞内，天线架设在山顶，播音室则设在一座钢筋混凝土碉堡之中。1946年12月19日晚，郎炮台打响第一炮、发出全国抗战信号后，越南之声广播电台的技术人员随即撤往沉洞基地。（妙商 摄）
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/pjalj4nLaajVIhVrHAFHCO-H8RAvQT_WwysJYaKIWBJrbBDZNp71tJxFxWsoJstZ/3.jpg.avif?w=1200&ssl=1&quality=75" alt="3.jpg"></div><p align="center"><em>3.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2Fpjalj4nLaajVIhVrHAFHCO-H8RAvQT_WwysJYaKIWBJrbBDZNp71tJxFxWsoJstZ%2F3.jpg.avif&q=75" alt="3.jpg"></div><p align="center"><em>3.jpg</em></p>
 
 1946年12月20日至1947年3月4日期间，越南之声广播电台在沉洞保持了不间断的电波播音。（妙商 摄）
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/pjalj4nLaajVIhVrHAFHCO-H8RAvQT_WwysJYaKIWBKO8yK_yNjP3NvkIqNdTJur/4.jpg.avif?w=1200&ssl=1&quality=75" alt="4.jpg"></div><p align="center"><em>4.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2Fpjalj4nLaajVIhVrHAFHCO-H8RAvQT_WwysJYaKIWBKO8yK_yNjP3NvkIqNdTJur%2F4.jpg.avif&q=75" alt="4.jpg"></div><p align="center"><em>4.jpg</em></p>
 
 正是在沉洞，1947年1月21日晚（丁亥年除夕夜），胡志明主席在国威府主持召开政府会议后，回到设在沉洞的越南之声广播电台驻地，向全国同胞和战士宣读新年贺词：“金星红旗迎风飘扬，抗战号角响彻山河。”（妙商 摄）
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/pjalj4nLaajVIhVrHAFHCO-H8RAvQT_WwysJYaKIWBKJgKevv7J1OW9mc8PD0vvd/5.jpg.avif?w=1200&ssl=1&quality=75" alt="5.jpg"></div><p align="center"><em>5.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2Fpjalj4nLaajVIhVrHAFHCO-H8RAvQT_WwysJYaKIWBKJgKevv7J1OW9mc8PD0vvd%2F5.jpg.avif&q=75" alt="5.jpg"></div><p align="center"><em>5.jpg</em></p>
 
 坐落在沉寺国家级历史文化遗迹群内的越南之声广播电台标志。胡志明主席通过越南之声广播电台播发的《全国抗战号召书》全文简明扼要、朴实无华却铿锵有力，产生了巨大的鼓舞和号召力量，成为引领全国人民迈入保卫祖国独立与自由的长期艰苦抗战的进军号令。（妙商 摄）
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/pjalj4nLaajVIhVrHAFHCO-H8RAvQT_WwysJYaKIWBKtF8Lmn2VWnwjxp7OSxek8/6.jpg.avif?w=1200&ssl=1&quality=75" alt="6.jpg"></div><p align="center"><em>6.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2Fpjalj4nLaajVIhVrHAFHCO-H8RAvQT_WwysJYaKIWBKtF8Lmn2VWnwjxp7OSxek8%2F6.jpg.avif&q=75" alt="6.jpg"></div><p align="center"><em>6.jpg</em></p>
 
 位于沉寺国家级历史文化遗迹群内的沉山。（妙商 摄）
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/pjalj4nLaajVIhVrHAFHCO-H8RAvQT_WwysJYaKIWBKCmiXOO9aoHb3tHDDt7-tf/7.jpg.avif?w=1200&ssl=1&quality=75" alt="7.jpg"></div><p align="center"><em>7.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2Fpjalj4nLaajVIhVrHAFHCO-H8RAvQT_WwysJYaKIWBKCmiXOO9aoHb3tHDDt7-tf%2F7.jpg.avif&q=75" alt="7.jpg"></div><p align="center"><em>7.jpg</em></p>
 
 由原章美县（现章美坊）于2025年1月6日动工兴建的“沉寺—百间寺国家级遗迹群修缮美化及胡志明主席陈列馆建设项目”目前正处于最后收尾阶段。该项目预计于2026年12月16日竣工落成，以庆祝胡伯伯发表《全国抗战号召书》80周年。（妙商 摄）
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/pjalj4nLaajVIhVrHAFHCO-H8RAvQT_WwysJYaKIWBIVfMlwkwgxnJAjuFb2eQt-/8.jpg.avif?w=1200&ssl=1&quality=75" alt="8.jpg"></div><p align="center"><em>8.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2Fpjalj4nLaajVIhVrHAFHCO-H8RAvQT_WwysJYaKIWBIVfMlwkwgxnJAjuFb2eQt-%2F8.jpg.avif&q=75" alt="8.jpg"></div><p align="center"><em>8.jpg</em></p>
 
 贯彻落实加快数字化转型与文化遗产价值保护弘扬相结合的方针，章美坊人民委员会已对辖区内10处国家级文物古迹实施了数字化建设。通过视频、图片以及VR360全景虚拟游览空间，民众和游客可以远程了解遗迹风貌，探索各处景点的自然景观、建筑艺术与突出价值。（妙商 摄）
 
@@ -1126,7 +1126,7 @@
 
 当地时间12月14日晚（河内时间12月15日上午），越共中央总书记、国家主席苏林出席了在二十国集团（G20）峰会框架内举行的招待宴会。宴会由美国总统唐纳德·特朗普及夫人梅拉尼娅·特朗普在美国佛罗里达州棕榈滩市的海湖庄园度假区（Mar-a-Lago）主持。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnSFjHFtwRuiscF9KSQjWC1uj6BPre3A9jTqh8yUst2SOw/tongbithu.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnSFjHFtwRuiscF9KSQjWC1uj6BPre3A9jTqh8yUst2SOw%2Ftongbithu.jpg.webp&q=75"></div>
 
 2026年12月16日星期三 22:23
 
@@ -1144,7 +1144,7 @@
 
 12月15日上午（河内时间当晚），在美国迈阿密举行的二十国集团峰会期间，越共中央总书记、国家主席苏林出席了以“能源”为主题的第二阶段全体会议。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIguYH86o3RJZ1N8h2sSalrm/1.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIguYH86o3RJZ1N8h2sSalrm%2F1.jpg.webp&q=75"></div>
 
 2026年12月16日星期三 22:23
 
@@ -1236,7 +1236,7 @@
 
 日前，国际艺术周在柬埔寨白马省Kep West举行，涵盖艺术展示、风筝节、绘画展览、露天电影放映、音乐交流和社区交流等丰富多彩的活动。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7jHrW-Y7WuNesKnYWXV0EZV8J-EiPuD2kk4_qeYTS7rkw/1612kep.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7jHrW-Y7WuNesKnYWXV0EZV8J-EiPuD2kk4_qeYTS7rkw%2F1612kep.jpg.webp&q=75"></div>
 
 越南驻柬埔寨大使阮明武偕夫人出席活动。白马省省长索姆·皮塞特（Som Piseth）和柬埔寨国土规划与建设部国务秘书彭索帕尔（Pen Sophal）在开幕式上致辞时，高度评价此次活动在促进文化艺术交流和宣传推介白马省旅游潜力方面的重要意义。
 
@@ -1272,7 +1272,7 @@
 
 2026年是文化艺术活动丰富多彩的一年，举办了多项规模较大、影响广泛、意义突出的活动，反映了文化生活的变化，以及越南弘扬传统价值、推动创新和融入国际社会所作出的努力。回顾一年来的文化艺术活动，12月11日，越南文化、体育与旅游部公布了《2026年文化、体育和旅游十大代表性事件》。这些事件从15项候选事件中产生，评选依据包括新闻媒体代表现场投票和公众网络投票。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/dKaI-aTn3OQ-53S3BhdByQRY6RGmW1IW2AbibxyLen2fR9e7Pmbf8f_qDuSVNlfwPRJ8n6iKLIn-qokBOFsrsinsXPZEmRdSZZOciGqUzWV2vd_ElI-QNhuPq8p3e0pt/vna-potal-sac-mau-nam-chau-hoi-tu-ben-ho-hoan-kiem.jpg.avif?w=1200&ssl=1&quality=75" alt="vna-potal-sac-mau-nam-chau-hoi-tu-ben-ho-hoan-kiem.jpg"></div><p align="center"><em>vna-potal-sac-mau-nam-chau-hoi-tu-ben-ho-hoan-kiem.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FdKaI-aTn3OQ-53S3BhdByQRY6RGmW1IW2AbibxyLen2fR9e7Pmbf8f_qDuSVNlfwPRJ8n6iKLIn-qokBOFsrsinsXPZEmRdSZZOciGqUzWV2vd_ElI-QNhuPq8p3e0pt%2Fvna-potal-sac-mau-nam-chau-hoi-tu-ben-ho-hoan-kiem.jpg.avif&q=75" alt="vna-potal-sac-mau-nam-chau-hoi-tu-ben-ho-hoan-kiem.jpg"></div><p align="center"><em>vna-potal-sac-mau-nam-chau-hoi-tu-ben-ho-hoan-kiem.jpg</em></p>
 
 展示灵感源自越南传统美术和纹样的奥黛设计作品。（图片来源：越通社）
 

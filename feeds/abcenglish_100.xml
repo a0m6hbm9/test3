@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-16T18:00:00+00:00</updated>
+  <updated>2026-12-16T18:30:00+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,84 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-17/quiz-christmas-books-trivia/107504952</id>
+    <title>Buzzers ready! It's time for the Christmas books quiz</title>
+    <updated>2026-12-16T18:30:00+00:00</updated>
+    <author>
+      <name>Nicola Heath</name>
+    </author>
+    <content type="html"><![CDATA[<p>The festive season is upon us! Get in the Christmas spirit with our Yuletide literary quiz.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-17/quiz-christmas-books-trivia/107504952"/>
+    <summary>The festive season is upon us! Get in the Christmas spirit with our Yuletide literary quiz.</summary>
+    <category term="Books"/>
+    <category term="Arts, Culture and Entertainment"/>
+    <category term="Fiction"/>
+    <category term="Kids Books"/>
+    <published>2026-12-16T18:30:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-17/avengers-doomsday-review-robert-downey-jr/107505956</id>
+    <title>Can you have too many superheroes? Marvel tests the theory with Doomsday</title>
+    <updated>2026-12-16T18:30:00+00:00</updated>
+    <author>
+      <name>Stephen A Russell</name>
+    </author>
+    <content type="html"><![CDATA[<p>As the Russo brothers look to top Endgame, Doomsday proves to be less epic than promised.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-17/avengers-doomsday-review-robert-downey-jr/107505956"/>
+    <summary>As the Russo brothers look to top Endgame, Doomsday proves to be less epic than promised.</summary>
+    <category term="Movies"/>
+    <category term="Arts, Culture and Entertainment"/>
+    <published>2026-12-16T18:30:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-17/thrifty-and-green-christmas-ideas/107470082</id>
+    <title>From gifting to decorations, here's how I keep Christmas cheap and cheerful</title>
+    <updated>2026-12-16T18:30:00+00:00</updated>
+    <author>
+      <name>Koren Helbig</name>
+    </author>
+    <content type="html"><![CDATA[<p>To keep enjoying the silly season, I've had to tweak the traditions. Here are my favourite sustainable Christmas swaps.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-17/thrifty-and-green-christmas-ideas/107470082"/>
+    <summary>To keep enjoying the silly season, I've had to tweak the traditions. Here are my favourite sustainable Christmas swaps.</summary>
+    <category term="Sustainable Living"/>
+    <published>2026-12-16T18:30:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-17/alleged-tasmanian-bird-egg-thief-hit-with-more-charges/107507734</id>
+    <title>Flamingo, little penguin on list of species allegedly handled by Tasmanian man</title>
+    <updated>2026-12-16T18:16:11+00:00</updated>
+    <author>
+      <name>Sophie Jaggers</name>
+    </author>
+    <content type="html"><![CDATA[<p>An American flamingo, peregrine falcon, Australian pelican, white-bellied sea eagle, and Cape Barron goose are among the bird species allegedly illegally handled by a Tasmanian man now facing 29 charges.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-17/alleged-tasmanian-bird-egg-thief-hit-with-more-charges/107507734"/>
+    <summary>An American flamingo, peregrine falcon, Australian pelican, white-bellied sea eagle, and Cape Barron goose are among the bird species allegedly illegally handled by a Tasmanian man now facing 29 charges.</summary>
+    <category term="Courts"/>
+    <published>2026-12-16T18:16:11+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-17/one-in-10-parents-suspect-their-children-have-been-abused-online/107501050</id>
+    <title>One in 10 parents suspect child has been abused online, survey finds</title>
+    <updated>2026-12-16T18:05:56+00:00</updated>
+    <author>
+      <name>James Oaten</name>
+    </author>
+    <content type="html"><![CDATA[<p>The Australian Childhood Foundation has urged parents to educate themselves about how to protect their children online.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-17/one-in-10-parents-suspect-their-children-have-been-abused-online/107501050"/>
+    <summary>The Australian Childhood Foundation has urged parents to educate themselves about how to protect their children online.</summary>
+    <category term="Children"/>
+    <category term="Parenting"/>
+    <category term="Child Abuse"/>
+    <category term="Internet Culture"/>
+    <category term="Crime"/>
+    <published>2026-12-16T18:05:56+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-17/voting-one-nation-whatsapp-group-uncovered/107489488</id>
     <title>Inside a secret chat with One Nation coordinators and a cult member</title>
@@ -74,25 +152,6 @@
     <published>2026-12-16T18:00:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.abc.net.au/news/2026-12-17/matildas-defender-winonah-heatley-wants-to-discuss-mental-health/107501762</id>
-    <title>Matildas defender wants mental health talk after stepbrother's death</title>
-    <updated>2026-12-16T18:00:00+00:00</updated>
-    <author>
-      <name>Amanda Shalala</name>
-    </author>
-    <content type="html"><![CDATA[<p>Wini Heatley lost her older stepbrother Josh to suicide a year ago. Now, she says she's ready to break down the taboo subject, in the hopes of helping others.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-17/matildas-defender-winonah-heatley-wants-to-discuss-mental-health/107501762"/>
-    <summary>Wini Heatley lost her older stepbrother Josh to suicide a year ago. Now, she says she's ready to break down the taboo subject, in the hopes of helping others.</summary>
-    <category term="Mental Health"/>
-    <category term="Matildas"/>
-    <category term="Sport"/>
-    <category term="Suicide"/>
-    <category term="Australia Soccer"/>
-    <category term="Soccer"/>
-    <published>2026-12-16T18:00:00+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.abc.net.au/news/2026-12-17/landmark-child-sexual-abuse-redress-scheme-to-be-extended/107508796</id>
     <title>Scheme for child sexual abuse survivors gets extension following backlog fears</title>
     <updated>2026-12-16T18:00:00+00:00</updated>
@@ -126,6 +185,25 @@
     <category term="War"/>
     <category term="Foreign Aid"/>
     <category term="Refugees"/>
+    <published>2026-12-16T18:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-17/matildas-defender-winonah-heatley-wants-to-discuss-mental-health/107501762</id>
+    <title>Matildas defender wants mental health talk after stepbrother's death</title>
+    <updated>2026-12-16T18:00:00+00:00</updated>
+    <author>
+      <name>Amanda Shalala</name>
+    </author>
+    <content type="html"><![CDATA[<p>Wini Heatley lost her older stepbrother Josh to suicide a year ago. Now, she says she's ready to break down the taboo subject, in the hopes of helping others.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-17/matildas-defender-winonah-heatley-wants-to-discuss-mental-health/107501762"/>
+    <summary>Wini Heatley lost her older stepbrother Josh to suicide a year ago. Now, she says she's ready to break down the taboo subject, in the hopes of helping others.</summary>
+    <category term="Mental Health"/>
+    <category term="Matildas"/>
+    <category term="Sport"/>
+    <category term="Suicide"/>
+    <category term="Australia Soccer"/>
+    <category term="Soccer"/>
     <published>2026-12-16T18:00:00+00:00</published>
   </entry>
   <entry>
@@ -305,86 +383,5 @@
     <category term="Supermarkets"/>
     <category term="Business, Economics and Finance"/>
     <published>2026-12-16T09:20:41+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-16/truck-driver-testifies-in-stuart-highway-death-inquest/107508018</id>
-    <title>Truck driver texted wife 'I've hit a black' after killing Aboriginal man</title>
-    <updated>2026-12-16T09:18:59+00:00</updated>
-    <author>
-      <name>James Elton</name>
-    </author>
-    <content type="html"><![CDATA[<p>A truck driver who fatally struck an Aboriginal man on the Stuart Highway has told an inquest he said he "hit a black" because he did not know how to spell the word "Aboriginal".
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-16/truck-driver-testifies-in-stuart-highway-death-inquest/107508018"/>
-    <summary>A truck driver who fatally struck an Aboriginal man on the Stuart Highway has told an inquest he said he "hit a black" because he did not know how to spell the word "Aboriginal".</summary>
-    <category term="Courts"/>
-    <category term="Road Accidents and Incidents"/>
-    <published>2026-12-16T09:18:59+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-16/influencer-lilyjays-trail-of-deception-crosses-globe/107446596</id>
-    <title>Australian influencer Lily Jay has left a trail of deceit across the world</title>
-    <updated>2026-12-16T08:32:24+00:00</updated>
-    <author>
-      <name>Matt Martino, Cherine Yazbeck, Lucy Carter, Michael Workman, and Maryanne Taouk</name>
-    </author>
-    <content type="html"><![CDATA[<p>Australian influencer Lily Jay claimed to establish a new camp feeding refugees in Lebanon. But an ABC NEWS Verify investigation has revealed a very different story about her charity's activities, as well as allegations of criminal activity.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-16/influencer-lilyjays-trail-of-deception-crosses-globe/107446596"/>
-    <summary>Australian influencer Lily Jay claimed to establish a new camp feeding refugees in Lebanon. But an ABC NEWS Verify investigation has revealed a very different story about her charity's activities, as well as allegations of criminal activity.</summary>
-    <category term="Influencers"/>
-    <published>2026-12-16T08:32:24+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-16/aboriginal-land-rights-act-nt-50-years-land-councils/107503982</id>
-    <title>Landmark law recognising Aboriginal land rights marks 50 years</title>
-    <updated>2026-12-16T08:10:31+00:00</updated>
-    <author>
-      <name>Elsie Lange and Emma Masters</name>
-    </author>
-    <content type="html"><![CDATA[<p>Fifty years ago today, the Aboriginal Land Rights (Northern Territory) Act was passed by federal parliament after decades of struggle. Its legacy has reshaped history and the lives of Indigenous Territorians, legally, culturally and economically.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-16/aboriginal-land-rights-act-nt-50-years-land-councils/107503982"/>
-    <summary>Fifty years ago today, the Aboriginal Land Rights (Northern Territory) Act was passed by federal parliament after decades of struggle. Its legacy has reshaped history and the lives of Indigenous Territorians, legally, culturally and economically.</summary>
-    <category term="Land Rights"/>
-    <category term="Native Title"/>
-    <category term="Indigenous Australians"/>
-    <category term="History"/>
-    <category term="Rural and Remote Communities"/>
-    <category term="Government Policy"/>
-    <category term="Anniversaries"/>
-    <published>2026-12-16T08:10:31+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-16/sa-dachshund-adelaide-hills-missing-pile-of-sticks-with-puppies/107507794</id>
-    <title>CFS rescues newborn dachshund puppies from pile of sticks</title>
-    <updated>2026-12-16T07:38:55+00:00</updated>
-    <author>
-      <name>Eva Blandis</name>
-    </author>
-    <content type="html"><![CDATA[<p>An Adelaide Hills family feared the worst when their pregnant dachshund went missing from their property. This morning, she and her puppies were rescued from a pile of sticks.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-16/sa-dachshund-adelaide-hills-missing-pile-of-sticks-with-puppies/107507794"/>
-    <summary>An Adelaide Hills family feared the worst when their pregnant dachshund went missing from their property. This morning, she and her puppies were rescued from a pile of sticks.</summary>
-    <category term="Dogs"/>
-    <category term="Pets"/>
-    <published>2026-12-16T07:38:55+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-16/sea-sponge-mats-project-fremantle-walyalup-bridge/107507428</id>
-    <title>Beneath Fremantle's new $596m bridge, marine life is re-forming</title>
-    <updated>2026-12-16T07:20:48+00:00</updated>
-    <author>
-      <name>Pip Waller</name>
-    </author>
-    <content type="html"><![CDATA[<p>Thousands of native sea sponges are returned to the water under Fremantle's Walyalup bridge in a trial aimed at protecting the marine environment for 100 years.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-16/sea-sponge-mats-project-fremantle-walyalup-bridge/107507428"/>
-    <summary>Thousands of native sea sponges are returned to the water under Fremantle's Walyalup bridge in a trial aimed at protecting the marine environment for 100 years.</summary>
-    <category term="Marine Biology"/>
-    <category term="Conservation"/>
-    <category term="Infrastructure"/>
-    <category term="Rivers"/>
-    <published>2026-12-16T07:20:48+00:00</published>
   </entry>
 </feed>

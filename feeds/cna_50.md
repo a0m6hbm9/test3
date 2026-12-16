@@ -294,7 +294,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -314,7 +314,7 @@
 
 禁令解封 美國CBP撤除對巨大台灣製造據點暫扣令
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/1200x900_wmky_055629758088_202509250144000000.jpg?w=800&ssl=1&quality=75" alt="自行車廠巨大機械晚間公告，美國海關暨邊境保護局（CBP）撤除對巨大台灣製造據點暫扣令（WRO）；圖為為巨大集團旗下品牌捷安特自行車。（中央社檔案照片）"></div><p align="center"><em>自行車廠巨大機械晚間公告，美國海關暨邊境保護局（CBP）撤除對巨大台灣製造據點暫扣令（WRO）；圖為為巨大集團旗下品牌捷安特自行車。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F1200x900_wmky_055629758088_202509250144000000.jpg&q=75" alt="自行車廠巨大機械晚間公告，美國海關暨邊境保護局（CBP）撤除對巨大台灣製造據點暫扣令（WRO）；圖為為巨大集團旗下品牌捷安特自行車。（中央社檔案照片）"></div><p align="center"><em>自行車廠巨大機械晚間公告，美國海關暨邊境保護局（CBP）撤除對巨大台灣製造據點暫扣令（WRO）；圖為為巨大集團旗下品牌捷安特自行車。（中央社檔案照片）</em></p>
 
 （中央社記者張良知台北16日電）自行車廠巨大機械晚間公告，美國海關暨邊境保護局（CBP）撤除對巨大台灣製造據點暫扣令（WRO）。
 
@@ -337,6 +337,130 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：強迫勞動、美國海關暨邊境保護局、今彩539、4星彩、3星彩
+
+
+---
+### Fed高官示警AI融資風險　恐致市場崩跌及信貸緊縮
+
+*2026-12-17 02:12｜陳亦偉*
+
+（中央社紐約16日綜合外電報導）美國聯準會負責銀行監管業務的最高官員警告，推動人工智慧（AI）熱潮的不透明融資模式恐引發市場劇烈拋售與信貸緊縮。當前各國監管機關愈發擔憂相關風險可能危及金融穩定。
+
+英國「金融時報」指出，聯邦準備理事會（Fed）負責監管業務的副主席鮑曼（Michelle Bowman）今天在紐約舉行的「耶魯執行長峰會」（Yale CEO Summit）表示，資料中心擴建潮已對經濟前景與金融穩定構成風險。
+
+她特別點出大型科技集團在帳外負債（off-balance-sheet liabilities）攀升、循環融資以及公司治理等方面的隱憂。
+
+鮑曼指出，若投資人預期AI的投資報酬將低於不斷增加的融資與投入成本，股市估值恐出現大幅修正，民間融資成本將急劇攀升，信貸取得管道也會隨之緊縮。她還警告「股價下跌恐削弱消費支出的韌性，而更高的民間借貸利率則可能對房地產與小型企業投資等利率敏感型經濟領域造成更大壓力」。
+
+這是美國央行官員迄今就AI基建對金融體系構成系統性風險所發出的最嚴厲警告。當前各國監管機構已對這波AI熱潮日益依賴債務與複雜融資方式不安。
+
+歐洲央行（ECB）11月曾警告，迅速轉向債務融資的做法讓人聯想到當年的網路泡沫與次貸危機；信評機構惠譽（Fitch）上週也指出，隨融資結構日趨複雜，類似金融危機的風險外溢至整體信貸體系的可能性「正在上升」。
+
+早期AI基礎設施的擴建主要仰賴大型科技集團的自有現金流，但近期已愈來愈依賴舉債，且實際負債規模難以評估。根據聯準會計算，截至10月與先進運算相關的未償還公開債務已突破1.1兆美元，但聯準會也坦言，由於私人信貸市場存在「規模龐大的交易」，AI產業的整體借貸總額難以精確衡量。
+
+英格蘭銀行（Bank of England,英國央行）則估計，包括債務與表外合約承諾在內，所謂「超大規模雲端服務商」（hyperscalers）的主要雲端運算企業，潛在總曝險金額已超過4兆美元。
+
+目前資料中心擴建潮，很大程度上取決於Anthropic與OpenAI等少數巨頭的AI模型需求，以及它們取得融資的能力。鮑曼警告，AI產業的報酬「最終似乎僅集中在少數幾家提供AI服務的大型企業手中，以及市場對未來合約付款能如期實現的預期」。
+
+她演說時使用美國總統川普偏好的「超級智慧」（superintelligence，簡稱SI）一詞來代稱AI，並強調這種高度集中化，加上外界近期對部分企業治理問題的質疑，為整個AI生態系帶來額外風險。
+
+鮑曼指出，美國大型銀行、壽險集團、退休基金、私人信貸機構及共同基金，都在不同程度上涉入AI相關融資，有一定程度的曝險。不過她也安撫市場表示，這些金融機構大多「資本充足且資金來源穩定」，應能限制市場修正時所帶來的外溢衝擊。
+
+除金融風險外，鮑曼也點出與AI相關的網路安全威脅，指針對企業與政府的網路攻擊日增，凸顯普遍存在的資安漏洞，「即使關鍵基礎設施營運商不斷加強防禦，我預期這類攻擊事件仍會持續發生。我鼓勵在座各位將網路韌性列為董事會層級的優先要務」。（編譯： 陳亦偉 ）1151217
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：Anthropic、鮑曼、人工智慧、資料中心、歐洲央行、聯邦準備理事會、OpenAI
+
+
+---
+### 市場憂AI前景　歐股收跌
+
+*2026-12-17 02:05｜陳正健*
+
+（中央社倫敦16日綜合外電報導）市場持續質疑人工智慧（AI）發展前景，加上全球利率似乎將走升，歐洲主要股市今天收跌。
+
+倫敦FTSE 100指數下跌108.25點或1.02%，報10496.61點。
+
+法蘭克福DAX指數下挫318.40點或1.27%，報24823.37點。
+
+巴黎CAC 40指數下滑111.07點或1.37%，報8012.95點。（編譯：）1151217
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：人工智慧、法蘭克福、倫敦、巴黎
+
+
+---
+### 美參議員追查輝達晶片是否流入中國　台灣等10國列入調查
+
+*2026-12-17 01:55｜陳正健*
+
+（中央社首爾16日綜合外電報導）美國民主黨籍聯邦參議員華倫要求提供相關紀錄，以調查輝達（Nvidia）先進人工智慧（AI）晶片是否透過規避出口管制流入中國軍方，台灣、韓國等10個國家被列入調查範圍。
+
+韓國「中央日報」（Korea JoongAng Daily）報導，華倫（Elizabeth Warren）是聯邦參議院銀行、住宅暨都市事務委員會（Senate Committee on Banking, Housing and Urban Affairs）民主黨籍首席議員。
+
+華倫10日致函美國商務部長盧特尼克（Howard Lutnick）及商務部負責工業與安全事務的次長凱斯勒（Jeffrey I. Kessler），要求提供輝達晶片出口至韓國及其他9個國家的相關紀錄。這封信於14日對外公開。
+
+美國國會議員正擴大調查，釐清輝達出口至韓國及其他亞太市場的先進AI晶片，是否規避美國出口管制，流入中國軍方手中。
+
+上述信函寫道：「本委員會正監督美國出口管制法律的執行情況，尤其是鑑於近期令人憂心的報導，有輝達晶片遭走私至中國，並轉供與中國軍方關係密切的企業。」
+
+華倫要求提供自2025年1月1日以來的完整紀錄，列出企業申請將先進AI晶片出口至10個國家時所提交的通知，相關晶片包括輝達H200，這是同類產品中效能最強大的晶片之一。
+
+這些國家享有美國出口許可豁免，包括韓國、新加坡、馬來西亞、印尼、泰國、菲律賓、台灣、印度、越南及澳洲。
+
+除了上述紀錄，華倫也要求提供自2025年1月1日以來，先進AI晶片出口至中國及其他國家的許可申請、佐證文件及審核程序相關資訊。
+
+她也要求提供涉及近期被列入出口管制名單企業的最終用途檢查紀錄，並要求美國商務部公開自2023年1月1日以來，該部門與個別企業就先進AI半導體出口往來的所有通訊紀錄。
+
+華倫指出，輝達執行長黃仁勳近期在國會作證，引發更多疑問，包括輝達取得的出口許可，以及該公司向新加坡企業Megaspeed及其關係企業供應晶片。黃仁勳傳出有染的對象過去曾在Megaspeed任職。（編譯： 陳正健 ）1151217
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：Megaspeed、中國軍方、參議員、H200、人工智慧、華倫、美國商務部、輝達、黃仁勳
 
 
 ---
@@ -486,7 +610,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -500,113 +624,11 @@
 
 
 ---
-### 中國國務院宣布　副外長華春瑩再出任外交部發言人
-
-*2026-12-16 23:30｜馮昭*
-
-中國國務院宣布 副外長華春瑩再出任外交部發言人
-
-（中央社台北16日電）中國國務院新聞辦公室今天公布「中央國家機關和地方2027年新聞發言人名錄」，中國外交部副部長華春瑩再度出任中國外交部新聞發言人。
-
-華春瑩2012年8月任中國外交部新聞司副司長，同年11月出任發言人，成為中國外交部第5位女性發言人。
-
-此後，華春瑩一路升任中國外交部新聞司長、部長助理乃至副部長，但她即使已在2024年5月升任副部長，直到2025年1月中旬才卸下兼任已久的新聞司長及發言人，成為中國外交部任職時間最長的發言人。
-
-2026年中國外交部新聞發言人名單為新聞司司長毛寧、新聞司副司長林劍和郭嘉昆，中國國新辦今天公布2027年名錄，除了上述3人，新增華春瑩。（編輯：/陳彥鈞）1151216
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：郭嘉昆、林劍、華春瑩、毛寧、中國外交部、中國國務院新聞辦公室
-
-
----
-### AI類股反彈回升　美國股市開盤走揚
-
-*2026-12-16 23:02｜陳彥鈞*
-
-（中央社紐約16日綜合外電報導）投資人評估美國11月零售銷售數據之際，人工智慧（AI）相關類股的股價反彈回升，引領華爾街股市主要指數今天開盤走高。
-
-道瓊工業指數小漲54.1點或0.11%，報47767.64點。
-
-標準普爾500指數小升36.1點或0.52%，報6929.51點。
-
-那斯達克指數上漲243.1點或1.05%，報23349.53點。（編譯：）1151216
-
-輝達股價續弱較10月高點腰斬 市值蒸發近2.9兆美元
-
-AI發展與利率走向籠罩不確定性 美股收盤盡墨
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：那斯達克指數、標準普爾500指數、華爾街、道瓊工業指數、開盤、人工智慧
-
-
----
-### 滿州鄉長古榮福涉賄選延押2月　連任成功無法如期宣誓就職
-
-*2026-12-16 23:00｜黃郁菁*
-
-（中央社記者 黃郁菁 屏東縣16日電）屏東縣滿州鄉連任鄉長古榮福涉免費招待旅遊及贈送水蜜桃禮盒賄選，選前遭押。羈押期將屆，屏東地方法院今天裁定，20日起延長羈押禁見2個月，確定無法如期出席宣誓就職。
-
-古榮福原羈押期至19日，屏東地院今天裁定，從20日起延長羈押2個月，並禁止接見、通信與受授物件。古榮福選前遭押仍連任成功，不過25日新任鄉鎮市長宣誓就職，確定無法出席，鄉長職務由縣府派任代理鄉長陳清木持續代理。
-
-屏東地檢署偵辦古榮福涉賄選案，10月19日發動搜索，傳訊選民及相關證人共21名。檢察官訊問古榮福後，認涉犯公職人員選舉罷免法投票行賄罪嫌，犯嫌重大，且有串證之虞，向法院聲請羈押禁見獲准，4名樁腳則檢方訊後諭知新台幣5萬元交保。
-
-屏檢指出，古榮福及4名樁腳，涉嫌於5月6日、7日免費招待鄉民價值約3000元的2天1夜旅遊，並贈送價值約600元的水蜜桃禮盒。（編輯：蕭博文）1151216
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：古榮福、滿州鄉、屏東地檢署、屏東地方法院
-
-
----
 ### 黨團決議明年3月中前提總統參選人　藍：制度不該因人而廢
 
 *2026-12-16 22:46｜更新：2026-12-16 23:09｜劉冠廷*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/1200x746_wmky_24582948004_202609220107000000.jpg?w=800&ssl=1&quality=75" alt="圖為國民黨中央黨部。（中央社檔案照片）"></div><p align="center"><em>圖為國民黨中央黨部。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F1200x746_wmky_24582948004_202609220107000000.jpg&q=75" alt="圖為國民黨中央黨部。（中央社檔案照片）"></div><p align="center"><em>圖為國民黨中央黨部。（中央社檔案照片）</em></p>
 
 （中央社記者 劉冠廷 台北16日電）針對國民黨團今天發表共同聲明，文傳會主委陳以信晚間表示，國民黨是具有完整組織制度的民主政黨，總統參選人與黨中央的權責分配，以及不分區立委的提名權限，都應共同尊重並維護黨的制度，不該因人而廢。
 
@@ -650,7 +672,7 @@ AI發展與利率走向籠罩不確定性 美股收盤盡墨
 
 *2026-12-16 21:46｜更新：2026-12-16 22:36｜楊堯茹*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/1223x900_wmkn_0_C20261216000230.jpg?w=800&ssl=1&quality=75" alt="Erebor銀行創辦人拉奇（Palmer Luckey，中）、共同創辦人暨董事長赫希曼（Jacob Hirshman，左）及國合會秘書長黃玉霖（右）於日前共同簽署策略夥伴合作協議。（國合會提供）中央社記者楊堯茹傳真 115年12月16日"></div><p align="center"><em>Erebor銀行創辦人拉奇（Palmer Luckey，中）、共同創辦人暨董事長赫希曼（Jacob Hirshman，左）及國合會秘書長黃玉霖（右）於日前共同簽署策略夥伴合作協議。（國合會提供）中央社記者楊堯茹傳真 115年12月16日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F1223x900_wmkn_0_C20261216000230.jpg&q=75" alt="Erebor銀行創辦人拉奇（Palmer Luckey，中）、共同創辦人暨董事長赫希曼（Jacob Hirshman，左）及國合會秘書長黃玉霖（右）於日前共同簽署策略夥伴合作協議。（國合會提供）中央社記者楊堯茹傳真 115年12月16日"></div><p align="center"><em>Erebor銀行創辦人拉奇（Palmer Luckey，中）、共同創辦人暨董事長赫希曼（Jacob Hirshman，左）及國合會秘書長黃玉霖（右）於日前共同簽署策略夥伴合作協議。（國合會提供）中央社記者楊堯茹傳真 115年12月16日</em></p>
 
 （中央社記者 楊堯茹 台北16日電）國合會表示，與美國Erebor銀行簽署策略夥伴合作協議，盼協助國合會就特定發展計畫規劃引進美國民間資本，此夥伴關係旨在為各國提供有別於中國支持的基礎建設投資之替代方案，以降低各國的戰略依賴。
 
@@ -690,7 +712,7 @@ AI發展與利率走向籠罩不確定性 美股收盤盡墨
 
 *2026-12-16 21:20｜更新：2026-12-16 22:39｜曾以寧*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/1200x800_wmky_826863434753_202612060003000000.jpg?w=800&ssl=1&quality=75" alt="圖為民眾黨主席黃國昌12月6日出席民主治理與青年政策倡議論壇。（中央社檔案照片）"></div><p align="center"><em>圖為民眾黨主席黃國昌12月6日出席民主治理與青年政策倡議論壇。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F1200x800_wmky_826863434753_202612060003000000.jpg&q=75" alt="圖為民眾黨主席黃國昌12月6日出席民主治理與青年政策倡議論壇。（中央社檔案照片）"></div><p align="center"><em>圖為民眾黨主席黃國昌12月6日出席民主治理與青年政策倡議論壇。（中央社檔案照片）</em></p>
 
 （中央社記者 曾以寧 、張璦台北16日電）民眾黨2028年選戰布局受關注，黨主席黃國昌今天說，他上週與台中市長盧秀燕會面，未來不排除跟國民黨合作，但目前兩黨聯繫窗口處於歇業狀態。他也表示，非常歡迎前台大校長管中閔加入民眾黨。
 
@@ -732,7 +754,7 @@ AI發展與利率走向籠罩不確定性 美股收盤盡墨
 
 *2026-12-16 20:54｜更新：2026-12-16 22:49｜曾以寧*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/1200x900_wmky_946830003632_202010240120000000.jpg?w=800&ssl=1&quality=75" alt="圖為時任台灣民主實驗室理事長沈伯洋於2020年10月24日發布年度報告。（中央社檔案照片）"></div><p align="center"><em>圖為時任台灣民主實驗室理事長沈伯洋於2020年10月24日發布年度報告。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F1200x900_wmky_946830003632_202010240120000000.jpg&q=75" alt="圖為時任台灣民主實驗室理事長沈伯洋於2020年10月24日發布年度報告。（中央社檔案照片）"></div><p align="center"><em>圖為時任台灣民主實驗室理事長沈伯洋於2020年10月24日發布年度報告。（中央社檔案照片）</em></p>
 
 （中央社記者 曾以寧 台北16日電）九合一選舉落幕，民眾黨立法院黨團主任陳智菡今天表示，民進黨立委沈伯洋曾任台灣民主實驗室理事長，並獲外國基金會研究補助，該期間仍在校任職，適用教師兼職等相關辦法，呼籲台北大學盡速提供沈伯洋兼職、研究計畫相關資料。
 
@@ -794,7 +816,7 @@ AI發展與利率走向籠罩不確定性 美股收盤盡墨
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -900,7 +922,7 @@ AI發展與利率走向籠罩不確定性 美股收盤盡墨
 
 *2026-12-16 18:57｜更新：2026-12-16 22:39｜曾以寧*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/1200x718_wmky_850864563158_202512040217000000.jpg?w=800&ssl=1&quality=75" alt="圖為圖為高雄某養豬場豬農以飼料餵養豬群。（中央社檔案照片）"></div><p align="center"><em>圖為圖為高雄某養豬場豬農以飼料餵養豬群。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F1200x718_wmky_850864563158_202512040217000000.jpg&q=70" alt="圖為圖為高雄某養豬場豬農以飼料餵養豬群。（中央社檔案照片）"></div><p align="center"><em>圖為圖為高雄某養豬場豬農以飼料餵養豬群。（中央社檔案照片）</em></p>
 
 （中央社記者 曾以寧 台北16日電）廚餘養豬將自明年起全面禁止，民進黨立委林淑芬今天指出，國內廚餘再利用設施量能充足，但仍有廚餘送焚化爐焚燒，環境部應採補貼增加再利用的誘因。環境部說明，送焚化爐為轉型過程的短暫權宜之計。
 
@@ -942,7 +964,7 @@ AI發展與利率走向籠罩不確定性 美股收盤盡墨
 
 *2026-12-16 20:18｜更新：2026-12-16 20:42｜高照芬*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/1024x682_wmkn_881565431833_0.jpg?w=800&ssl=1&quality=75" alt="南韓軍方表示，北韓16日朝西部外海發射數枚短程彈道飛彈。圖為首爾車站電視正播放相關新聞。（美聯社）"></div><p align="center"><em>南韓軍方表示，北韓16日朝西部外海發射數枚短程彈道飛彈。圖為首爾車站電視正播放相關新聞。（美聯社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F1024x682_wmkn_881565431833_0.jpg&q=75" alt="南韓軍方表示，北韓16日朝西部外海發射數枚短程彈道飛彈。圖為首爾車站電視正播放相關新聞。（美聯社）"></div><p align="center"><em>南韓軍方表示，北韓16日朝西部外海發射數枚短程彈道飛彈。圖為首爾車站電視正播放相關新聞。（美聯社）</em></p>
 
 （中央社首爾16日綜合外電報導）南韓軍方今天表示，北韓今天朝西部外海發射數枚短程彈道飛彈，這是平壤當局連續第2週進行飛彈試射。
 
@@ -1008,7 +1030,7 @@ AI發展與利率走向籠罩不確定性 美股收盤盡墨
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1094,87 +1116,11 @@ AI發展與利率走向籠罩不確定性 美股收盤盡墨
 
 
 ---
-### 澳洲超市巨頭伍爾沃斯遭駭　網購服務暫停至2027年
-
-*2026-12-16 21:14｜洪培英*
-
-（中央社雪梨16日綜合外電報導）澳洲超市巨頭伍爾沃斯今天表示，一起大規模網路攻擊使數以百萬計顧客的個人資料暴露於風險中，公司因此將暫停線上服務至明年。
-
-法新社報導，伍爾沃斯（Woolworths）是澳洲最大超市連鎖業者之一。駭客入侵一個包含1400萬筆顧客紀錄的資料庫後，伍爾沃斯本月關閉線上服務。這起事件可能是澳洲史上最大規模的個資外洩事件之一。
-
-伍爾沃斯集團執行長巴德威（Amanda Bardwell）在聲明中表示：「確認服務安全無虞後，這些服務將分階段恢復。」
-
-澳洲廣播公司（ABC）報導，伍爾沃斯已取得緊急法院命令，禁止他人存取遭竊資料。該公司目前正調查有關駭客已將相關資訊發布到網路上的說法。
-
-伍爾沃斯指出，顧客的姓名、地址及出生日期等資料已遭存取，但信用卡資訊並未受到影響。
-
-伍爾沃斯決定關閉包括配送管理系統在內的多個系統，如今已造成供應延誤。
-
-該超市多家分店原本擺滿新鮮農產品的貨架，現在卻顯得空空蕩蕩，店內告示將此情況歸咎於「犯罪性網路攻擊」。（編譯： 洪培英 ）1151216
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：伍爾沃斯、網路攻擊、澳洲廣播公司
-
-
----
-### 歐元區商業活動成長放緩　12月標普PMI初值降至51.3
-
-*2026-12-16 20:07｜陳彥鈞*
-
-金融數據供應商標普全球（S&P Global）今天發布一份重要調查顯示，由於法國經濟放緩持續造成拖累，歐元區12月商業活動成長減緩至6個月來低點。
-
-（中央社布魯塞爾16日綜合外電報導）金融數據供應商標普全球（S&P Global）今天發布一份重要調查顯示，由於法國經濟放緩持續造成拖累，歐元區12月商業活動成長減緩至6個月來低點。
-
-法新社報導，標普全球公布歐元區採購經理人指數（PMI），從11月51.9降至12月51.3，彭博（Bloomberg）訪問的經濟學家原本預估會小升到52。
-
-這項數據為一個綜合性指標，指數高過50代表經濟成長，低於50則是負成長。
-
-歐元區12月商業活動會減緩主要受到法國疲弱數據拖累，德國商業活動成長也有所放緩。
-
-彭博報導指出，標普全球市場財智（S&P Global Market Intelligence）經濟學家威廉森（Chris Williamson）表示：「12月PMI初值顯示，產出增幅為6月以來最小，表明近期經濟成長回升的動能減弱。」
-
-威廉森還說，但有跡象表明，經濟成長可能在新的一年再度加快。（編譯： 陳彥鈞 ）1151216
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：標普全球、威廉森、德國、彭博、法國
-
-
----
 ### 吳克群出席中國文聯大會　陸委會：依兩岸條例查處
 
 *2026-12-16 17:55｜更新：2026-12-16 18:04｜呂佳蓉*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/1701x1276_wmky_002522506313_0.jpg?w=800&ssl=1&quality=75" alt="陸委會16日表示，藝人吳克群無視政府法令規範，抱持罰不怕的態度以「正式代表」身分出席中國文聯、中國作協全國代表大會，政府會蒐整事證進行跨部會研商，續依兩岸條例第33條規定查處。（中央社檔案照片）"></div><p align="center"><em>陸委會16日表示，藝人吳克群無視政府法令規範，抱持罰不怕的態度以「正式代表」身分出席中國文聯、中國作協全國代表大會，政府會蒐整事證進行跨部會研商，續依兩岸條例第33條規定查處。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F1701x1276_wmky_002522506313_0.jpg&q=75" alt="陸委會16日表示，藝人吳克群無視政府法令規範，抱持罰不怕的態度以「正式代表」身分出席中國文聯、中國作協全國代表大會，政府會蒐整事證進行跨部會研商，續依兩岸條例第33條規定查處。（中央社檔案照片）"></div><p align="center"><em>陸委會16日表示，藝人吳克群無視政府法令規範，抱持罰不怕的態度以「正式代表」身分出席中國文聯、中國作協全國代表大會，政府會蒐整事證進行跨部會研商，續依兩岸條例第33條規定查處。（中央社檔案照片）</em></p>
 
 （中央社記者 呂佳蓉 台北16日電）藝人吳克群以「正式代表」身分出席中國文聯、中國作協全國代表大會，引發爭議。陸委會今天表示，吳克群無視政府法令規範，抱持罰不怕的態度，政府會蒐整相關事證進行跨部會研商，續依兩岸條例第33條規定查處。
 
@@ -1194,7 +1140,7 @@ AI發展與利率走向籠罩不確定性 美股收盤盡墨
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1205,6 +1151,40 @@ AI發展與利率走向籠罩不確定性 美股收盤盡墨
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：中國作家協會、中國文學藝術界聯合會、兩岸條例、吳克群、陳斌華、陸委會、國台辦
+
+
+---
+### 中國國務院宣布　副外長華春瑩再出任外交部發言人
+
+*2026-12-16 23:30｜馮昭*
+
+中國國務院宣布 副外長華春瑩再出任外交部發言人
+
+（中央社台北16日電）中國國務院新聞辦公室今天公布「中央國家機關和地方2027年新聞發言人名錄」，中國外交部副部長華春瑩再度出任中國外交部新聞發言人。
+
+華春瑩2012年8月任中國外交部新聞司副司長，同年11月出任發言人，成為中國外交部第5位女性發言人。
+
+此後，華春瑩一路升任中國外交部新聞司長、部長助理乃至副部長，但她即使已在2024年5月升任副部長，直到2025年1月中旬才卸下兼任已久的新聞司長及發言人，成為中國外交部任職時間最長的發言人。
+
+2026年中國外交部新聞發言人名單為新聞司司長毛寧、新聞司副司長林劍和郭嘉昆，中國國新辦今天公布2027年名錄，除了上述3人，新增華春瑩。（編輯：/陳彥鈞）1151216
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：郭嘉昆、林劍、華春瑩、毛寧、中國外交部、中國國務院新聞辦公室
 
 
 ---
@@ -1238,7 +1218,7 @@ AI發展與利率走向籠罩不確定性 美股收盤盡墨
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1274,7 +1254,7 @@ AI發展與利率走向籠罩不確定性 美股收盤盡墨
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1312,7 +1292,7 @@ AI發展與利率走向籠罩不確定性 美股收盤盡墨
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1352,7 +1332,7 @@ AI發展與利率走向籠罩不確定性 美股收盤盡墨
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1386,7 +1366,7 @@ AI發展與利率走向籠罩不確定性 美股收盤盡墨
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1508,7 +1488,7 @@ AI發展與利率走向籠罩不確定性 美股收盤盡墨
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1526,7 +1506,7 @@ AI發展與利率走向籠罩不確定性 美股收盤盡墨
 
 *2026-12-16 22:05｜更新：2026-12-16 22:23｜蘇思云*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20250514/1200x800_wmky_788944550033_202408270055000000.jpg?w=800&ssl=1&quality=75" alt="中信金控16日通過將以新台幣310億元取得安泰銀行所有股權，中信銀行與安泰銀行預計將合併，合併後，銀行若以合併基礎計算，中信金資產規模將躍業界第一。圖為台北市南港區中國信託金融園區外觀。（中央社檔案照片）"></div><p align="center"><em>中信金控16日通過將以新台幣310億元取得安泰銀行所有股權，中信銀行與安泰銀行預計將合併，合併後，銀行若以合併基礎計算，中信金資產規模將躍業界第一。圖為台北市南港區中國信託金融園區外觀。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20250514%2F1200x800_wmky_788944550033_202408270055000000.jpg&q=75" alt="中信金控16日通過將以新台幣310億元取得安泰銀行所有股權，中信銀行與安泰銀行預計將合併，合併後，銀行若以合併基礎計算，中信金資產規模將躍業界第一。圖為台北市南港區中國信託金融園區外觀。（中央社檔案照片）"></div><p align="center"><em>中信金控16日通過將以新台幣310億元取得安泰銀行所有股權，中信銀行與安泰銀行預計將合併，合併後，銀行若以合併基礎計算，中信金資產規模將躍業界第一。圖為台北市南港區中國信託金融園區外觀。（中央社檔案照片）</em></p>
 
 （中央社記者 蘇思云 台北16日電）中信金控今天通過將以新台幣約310億元取得安泰銀行所有股權，中信銀行與安泰銀行預計2028年中合併，銀行若以合併基礎計算，資產規模將躍業界第一，超過台灣銀行。至於併購是否可能影響股利，中信金表示，現金增資與股利脫鉤，不會受到影響。
 
@@ -1552,7 +1532,7 @@ AI發展與利率走向籠罩不確定性 美股收盤盡墨
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1594,7 +1574,7 @@ AI發展與利率走向籠罩不確定性 美股收盤盡墨
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1672,7 +1652,7 @@ AI發展與利率走向籠罩不確定性 美股收盤盡墨
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1714,7 +1694,7 @@ AI發展與利率走向籠罩不確定性 美股收盤盡墨
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1746,7 +1726,7 @@ AI發展與利率走向籠罩不確定性 美股收盤盡墨
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1802,7 +1782,7 @@ AI發展與利率走向籠罩不確定性 美股收盤盡墨
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1820,7 +1800,7 @@ AI發展與利率走向籠罩不確定性 美股收盤盡墨
 
 *2026-12-16 22:33｜更新：2026-12-16 22:54｜呂晏慈*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20260112/2000x1339_wmky_46131028518981_202601070068000000.jpg?w=800&ssl=1&quality=75" alt="國安基金管理委員會16日表示，提高基金規模確有必要，建議將可運用資金總額提高至新台幣1兆元。台股示意圖。（中央社檔案照片）"></div><p align="center"><em>國安基金管理委員會16日表示，提高基金規模確有必要，建議將可運用資金總額提高至新台幣1兆元。台股示意圖。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20260112%2F2000x1339_wmky_46131028518981_202601070068000000.jpg&q=75" alt="國安基金管理委員會16日表示，提高基金規模確有必要，建議將可運用資金總額提高至新台幣1兆元。台股示意圖。（中央社檔案照片）"></div><p align="center"><em>國安基金管理委員會16日表示，提高基金規模確有必要，建議將可運用資金總額提高至新台幣1兆元。台股示意圖。（中央社檔案照片）</em></p>
 
 （中央社記者 呂晏慈 台北16日電）立法院財政委員會明天將舉行「國家金融安定基金設置及管理條例修法」公聽會，國安基金管理委員會今天表示，提高基金規模確有必要，建議將可運用資金總額提高至新台幣1兆元。
 
@@ -1855,6 +1835,42 @@ AI發展與利率走向籠罩不確定性 美股收盤盡墨
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：國安基金、台股、立法院財政委員會
+
+
+---
+### AI類股反彈回升　美國股市開盤走揚
+
+*2026-12-16 23:02｜陳彥鈞*
+
+（中央社紐約16日綜合外電報導）投資人評估美國11月零售銷售數據之際，人工智慧（AI）相關類股的股價反彈回升，引領華爾街股市主要指數今天開盤走高。
+
+道瓊工業指數小漲54.1點或0.11%，報47767.64點。
+
+標準普爾500指數小升36.1點或0.52%，報6929.51點。
+
+那斯達克指數上漲243.1點或1.05%，報23349.53點。（編譯：）1151216
+
+輝達股價續弱較10月高點腰斬 市值蒸發近2.9兆美元
+
+AI發展與利率走向籠罩不確定性 美股收盤盡墨
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：那斯達克指數、標準普爾500指數、華爾街、道瓊工業指數、開盤、人工智慧
 
 
 ---
@@ -1916,7 +1932,7 @@ AI發展與利率走向籠罩不確定性 美股收盤盡墨
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 

@@ -12,7 +12,7 @@
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1612scam.jpg?w=800&ssl=1&quality=75" alt="11名中国人到马国追讨逾千万新元损失。（图：中国报）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1612scam.jpg%3Fitok%3DrU3Gdhe1&q=75" alt="11名中国人到马国追讨逾千万新元损失。（图：中国报）"></div>
 
 11名中国人到马国追讨逾千万新元损失。（图：中国报）
 
@@ -64,7 +64,7 @@
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/03/20/istock-1081354714.jpg?w=800&ssl=1&quality=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F03%2F20%2Fistock-1081354714.jpg%3Fitok%3DCE1khKuX&q=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 一名32岁男子涉嫌利用遗留在店铺门锁锁孔内的钥匙，擅自闯入店铺，被警方逮捕。警方今天（16日）发文告说，本月9日傍晚约7点接获通报，指文礼坊（Boon Lay Place）的一个商业单位发生破门行窃案。初步调查显示，涉案男子发现店铺的钥匙遗留在门锁的锁孔内，随后闯入店铺。裕廊警署警员在公共交通保安指挥处警员的协助下，展开广泛的实地调查，并借助闭路电视和警方电眼拍摄的画面，确认男子的身份，并于昨天（15日）将他逮捕。男子将在明天（17日）被控上法庭，面对破门闯入以干下可判监禁罪行的控状。一旦罪成，可被判监最长十年及罚款。
 
@@ -86,7 +86,7 @@
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/istock-1253261400.jpg?w=800&ssl=1&quality=75" alt="购物袋。（图：iStock）"></div><p align="center"><em>购物袋。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fistock-1253261400.jpg%3Fitok%3DuJSDfVxR&q=75" alt="购物袋。（图：iStock）"></div><p align="center"><em>购物袋。（图：iStock）</em></p>
 
 纸袋、棉布袋和塑料袋，究竟哪一种购物袋更环保？专家指出，购物袋对环境造成的影响，不仅取决于制作材料，也取决于使用次数和丢弃后的处理方式。
 
@@ -132,13 +132,13 @@
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/000_a48v6ke_0_1.jpg?w=800&ssl=1&quality=75" alt="韩国天团“防弹少年团”。（图：Bighit Music and Netflix/AFP）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F000_a48v6ke_0_1.jpg%3Fitok%3DzsAJ64-k&q=75" alt="韩国天团“防弹少年团”。（图：Bighit Music and Netflix/AFP）"></div>
 
 韩国天团“防弹少年团”。（图：Bighit Music and Netflix/AFP）
 
 警方自6月1日起，至少接获188起与韩国天团防弹少年团（BTS）演唱会相关诈骗案，涉及金额至少17万5000元。 警方今天（16日）发文告说，在近期的案件中，受害者往往是通过Telegram、Threads和X等网络及社交媒体平台，看到出售BTS世界巡回演唱会“ARIRANG”门票的广告或帖文。 受害者信以为真，联系卖家并付款购买门票。骗子收到首笔款项后，再以行政费或其他费用为由，要求受害者支付更多款项。 受害者直到没有收到门票、收到无效门票，或无法再联系上卖家时，才发现受骗。 警方正同电商平台Carousell密切合作，移除涉及转售BTS演唱会门票的诈骗账户和帖文。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_bts_concert_ticket_scam.jpg?w=800&ssl=1&quality=75" alt="BTS狮城演唱会门票诈骗案。（图：警方提供）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_bts_concert_ticket_scam.jpg%3Fitok%3DWa5nA8im&q=75" alt="BTS狮城演唱会门票诈骗案。（图：警方提供）"></div>
 
 BTS狮城演唱会门票诈骗案。（图：警方提供）
 
@@ -184,7 +184,7 @@ BTS狮城演唱会门票诈骗案。（图：警方提供）
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1612japan.jpg?w=800&ssl=1&quality=75" alt="店主在网上发布告示，拒绝招到包括新加坡等四个国家及地区的顾客。（图：Instagram/ @matsuba60）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1612japan.jpg%3Fitok%3DHZedHy5U&q=75" alt="店主在网上发布告示，拒绝招到包括新加坡等四个国家及地区的顾客。（图：Instagram/ @matsuba60）"></div>
 
 店主在网上发布告示，拒绝招到包括新加坡等四个国家及地区的顾客。（图：Instagram/ @matsuba60）
 
@@ -404,7 +404,7 @@ BTS狮城演唱会门票诈骗案。（图：警方提供）
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2022/09/12/high-court-supreme-court-03-data.jpg?w=800&ssl=1&quality=75" alt="新加坡高等法院。（图：CNA）"></div><p align="center"><em>新加坡高等法院。（图：CNA）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F09%2F12%2Fhigh-court-supreme-court-03-data.jpg%3Fitok%3Dq3UMjeY1&q=75" alt="新加坡高等法院。（图：CNA）"></div><p align="center"><em>新加坡高等法院。（图：CNA）</em></p>
 
 本地一名执业30年的资深律师因没有妥善监督员工，导致客户用来办理房产过户的22万5000元疑遭员工挪用，加上在出现利益冲突后仍继续代表客户，最终被吊销律师资格。
 
@@ -456,19 +456,19 @@ Dendroff经营自己的律师事务所J P Dendroff & Co。2017年4月，女子An
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/26/istock-177836560.jpg?w=800&ssl=1&quality=75" alt="新加坡民众。（图：iStock）"></div><p align="center"><em>新加坡民众。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F26%2Fistock-177836560.jpg%3Fitok%3DJgryWp1Q&q=75" alt="新加坡民众。（图：iStock）"></div><p align="center"><em>新加坡民众。（图：iStock）</em></p>
 
 一项调查显示，近半数受访本地企业高管表示，所属企业过去一年曾遭遇网络攻击或发生网络安全事故。 不过，尽管人工智能使网络攻击手法更难识别，但只有不到四成本地受访者表示，所属企业已为所有已识别的高风险岗位和业务职能提供针对性网安培训。 保险集团QBE昨天（15日）公布的调查结果显示，49%的本地受访企业高管表示，所属企业过去12个月曾遭遇网络攻击或网络安全事件。当中，八成认为自己所属的部门或业务职能曾成为直接攻击的目标。 在所属部门或业务职能遭到攻击的受访者当中，半数从事资讯科技、科技及网络安全相关工作，两成是企业高层或董事会成员，16%从事财务、会计及薪资管理工作。 这项由市场研究机构Opinium Research展开的调查，共访问新加坡、澳大利亚、加拿大、瑞典、英国和美国六个市场的2500名企业决策者，其中250人来自新加坡。 认为特定部门或业务职能是主要攻击目标的本地受访者中，42%认为不法分子试图通过这些部门或业务职能获取客户资料。同样比例的受访者认为，不法分子企图获取财务资料，并通过付款、发票及财务审批流程骗取钱财。 另有36%怀疑不法分子企图获取员工的敏感资料，29%认为不法分子试图借此入侵企业其他部门。
 
 本地受访者指出，过去一年变得更常见的网络攻击手法包括网络钓鱼电邮和简讯（58%）、恶意软件（46%）、利用人工智能生成或高仿语音进行诈骗（40%），以及勒索软件（30%）。 四成受访者认为，人工智能使网络钓鱼攻击更难识别，另有37%认为，人工智能也使辨识伪造视频和语音通话的难度有所增加。 尽管企业面对网络安全的风险，但只有48%的本地受访者表示，所属企业已正式记录哪些岗位、业务职能或部门最容易成为不法分子入侵企业系统的突破口。澳大利亚和美国在这方面的比率则分别是54%和53%。 此外，只有38%的本地受访者表示，所属企业为所有已识别的高风险岗位和业务职能提供针对性的网络安全培训，比率在六个受访市场中是最低的。 QBE指出，这反映我国最需要对网络威胁保持警惕的专业人员，其网络安全意识与其他发达市场相比仍然偏低。 QBE亚洲区域网络安全负责人萨姆·罗素维克（Sam Russell-Vick）指出，不法分子利用人工智能技术，只需短短几秒就能策划针对企业内部安全漏洞的攻击。而企业网络安全意识不足，会进一步增加遭受攻击的风险。 他说，调查结果为在这方面表现落后的企业敲响警钟，这些企业必须立即采取多项措施加强网络安全防御，包括购买网络安全保险。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/parking-sg-app.png?w=800&ssl=1&quality=75" alt="Parking.sg网安事故 黑客尝试入侵多达254次"></div><p align="center"><em>Parking.sg网安事故 黑客尝试入侵多达254次</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fparking-sg-app.png%3Fitok%3DzoepH6Op&q=75" alt="Parking.sg网安事故 黑客尝试入侵多达254次"></div><p align="center"><em>Parking.sg网安事故 黑客尝试入侵多达254次</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/01/2026-11-30t224205z_3_lynxmpemat1w3_rtroptp_4_ai-safety.jpg?w=800&ssl=1&quality=75" alt="【一文看懂】全球网安事故频发 人工智能是否成了黑客的帮凶？"></div><p align="center"><em>【一文看懂】全球网安事故频发 人工智能是否成了黑客的帮凶？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F01%2F2026-11-30t224205z_3_lynxmpemat1w3_rtroptp_4_ai-safety.jpg%3Fitok%3Da8gQz-H-&q=75" alt="【一文看懂】全球网安事故频发 人工智能是否成了黑客的帮凶？"></div><p align="center"><em>【一文看懂】全球网安事故频发 人工智能是否成了黑客的帮凶？</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/ai_cyber_security.png?w=800&ssl=1&quality=75" alt="网络安全事故大增 网安局设沙盒环境借助AI加强防御"></div><p align="center"><em>网络安全事故大增 网安局设沙盒环境借助AI加强防御</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fai_cyber_security.png%3Fitok%3Dyqvn-1Qp&q=75" alt="网络安全事故大增 网安局设沙盒环境借助AI加强防御"></div><p align="center"><em>网络安全事故大增 网安局设沙盒环境借助AI加强防御</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2022/12/06/istock-1312488680_0_1.jpg?w=800&ssl=1&quality=75" alt="近两个月内六机构爆网安危机 专家：医疗资料是黑客“金矿”"></div><p align="center"><em>近两个月内六机构爆网安危机 专家：医疗资料是黑客“金矿”</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F12%2F06%2Fistock-1312488680_0_1.jpg%3Fitok%3DgpOnEhpu&q=75" alt="近两个月内六机构爆网安危机 专家：医疗资料是黑客“金矿”"></div><p align="center"><em>近两个月内六机构爆网安危机 专家：医疗资料是黑客“金矿”</em></p>
 
 標籤：网络安全事故、cyber security、QBE、保险集团、网络攻击
 
@@ -490,7 +490,7 @@ Meta在为期三天的行动中，从Facebook和Instagram移除超过24万5000�
 
 新加坡警察部队提供的情报，协助Meta移除超过2万1700个涉及投资诈骗及恶意软件诈骗的账户。这也是一项更大规模的国际联合行动的一部分。行动主要针对以缅甸为基地的犯罪诈骗网络，以及支持这些网络运作的基础设施。 Meta今天（16日）发文告表示，为期三天的联合行动从12月2日开始，由泰国皇家警察反网络诈骗中心主导，Meta和美国联邦调查局（FBI）合作展开。 Meta在这次联合行动中，从Facebook和Instagram移除超过24万5000个与犯罪诈骗中心有关的账户。行动也切断超过1万8000个IP地址的未经授权互联网连接，阻断泰国与缅甸边境地区的部分通信能力。 执法机构也识别出422个与犯罪诈骗集团有关的数码钱包，并冻结总值约2亿3100万泰铢（约680万美元）的数码资产。 另外，当局还共享了涉及40个诈骗中心的线索，并逮捕与36起网络骗局相关的50名嫌犯，进一步调查仍在进行中。 文告指出，联合行动期间共享的情报，不但为进一步深入调查创造新机会，还有助数码平台扩大识别犯罪网络的能力，并加强针对犯罪集团的执法及打击行动。 我国警察部队在这次联合行动中提供的情报，协助Meta调查人员识别与诈骗有关的内容，并采取相应行动。这项成果显示，与新加坡执法机构合作，能够让打击行动超越个别诈骗举报，进一步瓦解相互关联的犯罪网络。 新加坡警察部队网络指挥处副司令江雨阳副助理警察总监说：“执法机构与业界合作伙伴之间的有效合作，对于让诈骗集团承担违法后果至关重要。新加坡警察部队期待继续与业界合作，识别并瓦解诈骗集团的运作，同时将诈骗分子绳之以法。” Meta副总裁兼副总法律顾问Chris Sonderby则说：“过去一年，我们总共移除了超过1770万个与犯罪诈骗中心有关的账户。我们将继续与执法机构及业界合作，无论诈骗分子在哪里运作，都将持续追查和打击他们。” 这次的联合行动汇集了泰国网络服务供应商、国际执法机构，以及科技业合作伙伴，共同打击主要在缅甸运作的诈骗网络。这些诈骗网络以多个国家及地区的民众为目标，包括新加坡、美国、泰国、印度尼西亚等。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/07/10/screenshot_2026-07-10_223954.png?w=800&ssl=1&quality=75" alt="Meta与警方加强情报共享 7月删除逾364万个涉诈“空壳页面”"></div><p align="center"><em>Meta与警方加强情报共享 7月删除逾364万个涉诈“空壳页面”</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F10%2Fscreenshot_2026-07-10_223954.png%3Fitok%3DaaAUiSEi&q=75" alt="Meta与警方加强情报共享 7月删除逾364万个涉诈“空壳页面”"></div><p align="center"><em>Meta与警方加强情报共享 7月删除逾364万个涉诈“空壳页面”</em></p>
 
 標籤：新加坡警察部队、singapore police force、SPF、Meta、诈骗
 
@@ -510,7 +510,7 @@ Meta在为期三天的行动中，从Facebook和Instagram移除超过24万5000�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/hock_lai_seng_saf_hunter_afv_runs_red_light_roadssg_20261212.jpg?w=800&ssl=1&quality=75" alt="行车记录器画面显示，十字路口的车辆正在右转，但拖格罗厘却继续前行。（图：ROADS.sg）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fhock_lai_seng_saf_hunter_afv_runs_red_light_roadssg_20261212.jpg%3Fitok%3DCyR2PTAt&q=75" alt="行车记录器画面显示，十字路口的车辆正在右转，但拖格罗厘却继续前行。（图：ROADS.sg）"></div>
 
 行车记录器画面显示，十字路口的车辆正在右转，但拖格罗厘却继续前行。（图：ROADS.sg）
 
@@ -536,7 +536,7 @@ Meta在为期三天的行动中，从Facebook和Instagram移除超过24万5000�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/whatsapp_image_2026-12-16_at_6.09.12_pm.jpeg?w=800&ssl=1&quality=75" alt="大士南发生一起涉及罗厘和迷你巴士等四辆交通工具的交通事故，造成11人送院。（图：Facebook/LeanGlow Studio）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fwhatsapp_image_2026-12-16_at_6.09.12_pm.jpeg%3Fitok%3DsZF1y9Rj&q=75" alt="大士南发生一起涉及罗厘和迷你巴士等四辆交通工具的交通事故，造成11人送院。（图：Facebook/LeanGlow Studio）"></div>
 
 大士南发生一起涉及罗厘和迷你巴士等四辆交通工具的交通事故，造成11人送院。（图：Facebook/LeanGlow Studio）
 
@@ -570,7 +570,7 @@ Meta在为期三天的行动中，从Facebook和Instagram移除超过24万5000�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/930415787_1525037166390085_1224294550265225019_n.jpg?w=800&ssl=1&quality=75" alt="安华前往新山巴西柏兰宜王宫，觐见苏丹依布拉欣。（图：Facebook / Anwar Ibrahim）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F930415787_1525037166390085_1224294550265225019_n.jpg%3Fitok%3DzGI4DVcS&q=75" alt="安华前往新山巴西柏兰宜王宫，觐见苏丹依布拉欣。（图：Facebook / Anwar Ibrahim）"></div>
 
 安华前往新山巴西柏兰宜王宫，觐见苏丹依布拉欣。（图：Facebook / Anwar Ibrahim）
 
@@ -608,7 +608,7 @@ Meta在为期三天的行动中，从Facebook和Instagram移除超过24万5000�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/screenshot_2026-12-16_194934.png?w=800&ssl=1&quality=75" alt="大卫乌丁。（图：马国警方）"></div><p align="center"><em>大卫乌丁。（图：马国警方）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fscreenshot_2026-12-16_194934.png%3Fitok%3DXIs2uKVz&q=75" alt="大卫乌丁。（图：马国警方）"></div><p align="center"><em>大卫乌丁。（图：马国警方）</em></p>
 
 印度尼西亚警方将马来西亚空军运毒案主嫌犯大卫乌丁移交给马国警方。
 
@@ -682,7 +682,7 @@ Meta在为期三天的行动中，从Facebook和Instagram移除超过24万5000�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/malaysia.jpg?w=800&ssl=1&quality=75" alt="马国内政部长赛夫丁纳苏申表示，在过去五年有超过5万8000人放弃马国公民权 。（图: 东方日报）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fmalaysia.jpg%3Fitok%3DutrncvDP&q=75" alt="马国内政部长赛夫丁纳苏申表示，在过去五年有超过5万8000人放弃马国公民权 。（图: 东方日报）"></div>
 
 马国内政部长赛夫丁纳苏申表示，在过去五年有超过5万8000人放弃马国公民权 。（图: 东方日报）
 
@@ -748,7 +748,7 @@ Meta在为期三天的行动中，从Facebook和Instagram移除超过24万5000�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/gamble.jpg?w=800&ssl=1&quality=75" alt="印度尼西亚很多丈夫沉迷网络赌博。（图: CNA)"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fgamble.jpg%3Fitok%3DTQ893PxW&q=75" alt="印度尼西亚很多丈夫沉迷网络赌博。（图: CNA)"></div>
 
 印度尼西亚很多丈夫沉迷网络赌博。（图: CNA)
 
@@ -796,7 +796,7 @@ Meta在为期三天的行动中，从Facebook和Instagram移除超过24万5000�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/jessica_lacini_eu_most_wanted_facebook.png?w=800&ssl=1&quality=75" alt="44岁的兰奇尼（Jessica Lancini）。（图：Facebook/EU Most Wanted）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fjessica_lacini_eu_most_wanted_facebook.png%3Fitok%3D9sc5RXnl&q=75" alt="44岁的兰奇尼（Jessica Lancini）。（图：Facebook/EU Most Wanted）"></div>
 
 44岁的兰奇尼（Jessica Lancini）。（图：Facebook/EU Most Wanted）
 
@@ -840,7 +840,7 @@ Meta在为期三天的行动中，从Facebook和Instagram移除超过24万5000�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/umno.jpg?w=800&ssl=1&quality=75" alt="巫统最高理事会昨晚（15日）召开会议后，临时取消原定举行的记者会。（图：东方日报）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fumno.jpg%3Fitok%3DAyj1n_hW&q=75" alt="巫统最高理事会昨晚（15日）召开会议后，临时取消原定举行的记者会。（图：东方日报）"></div>
 
 巫统最高理事会昨晚（15日）召开会议后，临时取消原定举行的记者会。（图：东方日报）
 
@@ -876,7 +876,7 @@ Meta在为期三天的行动中，从Facebook和Instagram移除超过24万5000�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/indonesia_police.jpg?w=800&ssl=1&quality=75" alt="前国家警察总长里斯提约（Listyo）正坐在拘留设施内的牢房里。（图：雅加达环球报）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Findonesia_police.jpg%3Fitok%3DQnIZN4-R&q=75" alt="前国家警察总长里斯提约（Listyo）正坐在拘留设施内的牢房里。（图：雅加达环球报）"></div>
 
 前国家警察总长里斯提约（Listyo）正坐在拘留设施内的牢房里。（图：雅加达环球报）
 
@@ -908,7 +908,7 @@ Meta在为期三天的行动中，从Facebook和Instagram移除超过24万5000�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/web_4.png?w=800&ssl=1&quality=75" alt="马国茶餐室选择恢复现金交易。（图：星洲日报）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fweb_4.png%3Fitok%3DfO9BpJJe&q=75" alt="马国茶餐室选择恢复现金交易。（图：星洲日报）"></div>
 
 马国茶餐室选择恢复现金交易。（图：星洲日报）
 
@@ -944,7 +944,7 @@ Meta在为期三天的行动中，从Facebook和Instagram移除超过24万5000�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/image-5bf7d386.jpg?w=800&ssl=1&quality=75" alt="峇淡中心国际渡轮码头。（图：安塔拉通讯社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fimage-5bf7d386.jpg%3Fitok%3D3GKrHFkb&q=75" alt="峇淡中心国际渡轮码头。（图：安塔拉通讯社）"></div>
 
 峇淡中心国际渡轮码头。（图：安塔拉通讯社）
 
@@ -980,7 +980,7 @@ Meta在为期三天的行动中，从Facebook和Instagram移除超过24万5000�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1612jensen.jpeg?w=800&ssl=1&quality=75" alt="12月3日，黄仁勋在美国华盛顿国会山的迪克森参议院办公大楼，出席参议院银行、住房与城市事务委员会听证会后离开会场。（图：CNBC）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1612jensen.jpeg%3Fitok%3D2IfWAgo0&q=75" alt="12月3日，黄仁勋在美国华盛顿国会山的迪克森参议院办公大楼，出席参议院银行、住房与城市事务委员会听证会后离开会场。（图：CNBC）"></div>
 
 12月3日，黄仁勋在美国华盛顿国会山的迪克森参议院办公大楼，出席参议院银行、住房与城市事务委员会听证会后离开会场。（图：CNBC）
 
@@ -1034,7 +1034,7 @@ Meta在为期三天的行动中，从Facebook和Instagram移除超过24万5000�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/28/web-2.png?w=800&ssl=1&quality=75" alt="加拿大航空快运客机在拉瓜迪亚机场降落时，与一辆消防车相撞，造成两名飞行员死亡，数十人受伤。（图：路透社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F28%2Fweb-2.png%3Fitok%3DhmnPV_ry&q=75" alt="加拿大航空快运客机在拉瓜迪亚机场降落时，与一辆消防车相撞，造成两名飞行员死亡，数十人受伤。（图：路透社）"></div>
 
 加拿大航空快运客机在拉瓜迪亚机场降落时，与一辆消防车相撞，造成两名飞行员死亡，数十人受伤。（图：路透社）
 
@@ -1070,7 +1070,7 @@ Meta在为期三天的行动中，从Facebook和Instagram移除超过24万5000�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/21/screenshot_2026-11-21_075107.png?w=800&ssl=1&quality=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F21%2Fscreenshot_2026-11-21_075107.png%3Fitok%3DytAQN-45&q=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 瑞士企业和关键基础设施运营商通报的网络安全事件数量，连续两个月创下新高。
 
@@ -1192,7 +1192,7 @@ Meta在为期三天的行动中，从Facebook和Instagram移除超过24万5000�
 
 美国也已推出与之竞争的倡议。路透社今年8月曾报道，特朗普政府正准备告知各国，不得同时参与美中两国主导的倡议。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1612g20b.jpg?w=800&ssl=1&quality=75" alt="在二十国集团领导人峰会首日晚宴上，特朗普、习近平和德国总理默茨在波切利表演结束后鼓掌致意。（图：路透社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1612g20b.jpg%3Fitok%3D0kLa8eUt&q=75" alt="在二十国集团领导人峰会首日晚宴上，特朗普、习近平和德国总理默茨在波切利表演结束后鼓掌致意。（图：路透社）"></div>
 
 在二十国集团领导人峰会首日晚宴上，特朗普、习近平和德国总理默茨在波切利表演结束后鼓掌致意。（图：路透社）
 
@@ -1248,7 +1248,7 @@ Meta在为期三天的行动中，从Facebook和Instagram移除超过24万5000�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/screenshot_2026-12-16_165044.png?w=800&ssl=1&quality=75" alt="朝鲜发射不明飞行物的相关新闻。（图：法新社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fscreenshot_2026-12-16_165044.png%3Fitok%3Dj5bGRJJo&q=75" alt="朝鲜发射不明飞行物的相关新闻。（图：法新社）"></div>
 
 朝鲜发射不明飞行物的相关新闻。（图：法新社）
 
@@ -1474,7 +1474,7 @@ Meta在为期三天的行动中，从Facebook和Instagram移除超过24万5000�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/taiwan.jpg?w=800&ssl=1&quality=75" alt="台湾商线科技前总经理叶力维涉嫌违反《两岸人民关系条例》案遭起诉。（图：ETtoday新闻云）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Ftaiwan.jpg%3Fitok%3D-_5QsNbH&q=75" alt="台湾商线科技前总经理叶力维涉嫌违反《两岸人民关系条例》案遭起诉。（图：ETtoday新闻云）"></div>
 
 台湾商线科技前总经理叶力维涉嫌违反《两岸人民关系条例》案遭起诉。（图：ETtoday新闻云）
 
@@ -1868,7 +1868,7 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/istock-1200870263.jpg?w=800&ssl=1&quality=75" alt="新加坡元和中国人民币。（图：iStock）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fistock-1200870263.jpg%3Fitok%3DZog5qjyW&q=75" alt="新加坡元和中国人民币。（图：iStock）"></div>
 
 新加坡元和中国人民币。（图：iStock）
 
@@ -3080,7 +3080,7 @@ Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ent_e-news_can-banned-celebrities-return-in-2027_01.jpeg?w=800&ssl=1&quality=75" alt="范冰冰（右）借道海外，赵薇处境微妙。（图：互联网）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_e-news_can-banned-celebrities-return-in-2027_01.jpeg%3Fitok%3DhGQJT26_&q=75" alt="范冰冰（右）借道海外，赵薇处境微妙。（图：互联网）"></div>
 
 范冰冰（右）借道海外，赵薇处境微妙。（图：互联网）
 
@@ -3092,7 +3092,7 @@ Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神�
 
 在广电监管要求严格把关、压实平台与资本责任的环境下，制作方与广告商对风险的规避，远比大众想象中谨慎。因此，讨论“劣迹艺人”在2027年的复出前景，必须把“中国以外市场活动”与“重返中国大陆主流荧幕”彻底分开来看。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ent_e-news_can-banned-celebrities-return-in-2027_02.jpeg?w=800&ssl=1&quality=75" alt="张哲瀚转攻海外音乐市场。（图：互联网）"></div><p align="center"><em>张哲瀚转攻海外音乐市场。（图：互联网）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_e-news_can-banned-celebrities-return-in-2027_02.jpeg%3Fitok%3DxW0viZio&q=75" alt="张哲瀚转攻海外音乐市场。（图：互联网）"></div><p align="center"><em>张哲瀚转攻海外音乐市场。（图：互联网）</em></p>
 
 如果把“翻身”定义为重新接戏、发歌、办演唱会，部分艺人其实早已跳出中国市场，在海外或港台地区寻找新的发展空间。
 
@@ -3112,7 +3112,7 @@ Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神�
 
 2027年她能否真正回归，仍需观察是否有正式的新项目落地，以及相关平台和制作方的态度。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ent_e-news_can-banned-celebrities-return-in-2027_03.jpeg?w=800&ssl=1&quality=75" alt="郑爽先是因偷逃税款，被税务机关追缴税款、加收滞纳金并处罚款。同年，她又因代孕及相关家庭争议引发巨大舆论风波，演艺事业尽毁。（图：互联网）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_e-news_can-banned-celebrities-return-in-2027_03.jpeg%3Fitok%3DH1RTknRZ&q=75" alt="郑爽先是因偷逃税款，被税务机关追缴税款、加收滞纳金并处罚款。同年，她又因代孕及相关家庭争议引发巨大舆论风波，演艺事业尽毁。（图：互联网）"></div>
 
 郑爽先是因偷逃税款，被税务机关追缴税款、加收滞纳金并处罚款。同年，她又因代孕及相关家庭争议引发巨大舆论风波，演艺事业尽毁。（图：互联网）
 
@@ -3144,11 +3144,11 @@ Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神�
 
 说到底，艺人能否翻身，不只是看粉丝是否还在支持，更要看相关问题是否得到妥善处理，以及市场是否愿意重新接纳。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/14/20260914_ent_e-news_why-are-celebrities-so-determined-to-keep-their-kids-out-of-the-spotlight_01.jpg?w=800&ssl=1&quality=75" alt="坚决不让孩子露脸 明星们到底在怕些什么？"></div><p align="center"><em>坚决不让孩子露脸 明星们到底在怕些什么？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F14%2F20260914_ent_e-news_why-are-celebrities-so-determined-to-keep-their-kids-out-of-the-spotlight_01.jpg%3Fitok%3D2o2ZBE9e&q=75" alt="坚决不让孩子露脸 明星们到底在怕些什么？"></div><p align="center"><em>坚决不让孩子露脸 明星们到底在怕些什么？</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/01/06/20260106_ent_e-nerws_fan-bing-bing_01.jpg?w=800&ssl=1&quality=75" alt="顶流环伺，舞台早已换装 范冰冰还有机会“回归”主流娱乐圈吗？"></div><p align="center"><em>顶流环伺，舞台早已换装 范冰冰还有机会“回归”主流娱乐圈吗？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F06%2F20260106_ent_e-nerws_fan-bing-bing_01.jpg%3Fitok%3Dg4cbZ1o0&q=75" alt="顶流环伺，舞台早已换装 范冰冰还有机会“回归”主流娱乐圈吗？"></div><p align="center"><em>顶流环伺，舞台早已换装 范冰冰还有机会“回归”主流娱乐圈吗？</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/06/24/20260624_ent_e-news_in-a-stars-shadow-shortcut_-or-shackles_01.jpeg?w=800&ssl=1&quality=75" alt="从“小巩俐”到“小周迅”，与巨星沾上边的新人，到底是捷径还是枷锁？"></div><p align="center"><em>从“小巩俐”到“小周迅”，与巨星沾上边的新人，到底是捷径还是枷锁？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F24%2F20260624_ent_e-news_in-a-stars-shadow-shortcut_-or-shackles_01.jpeg%3Fitok%3DSQVPHGaK&q=75" alt="从“小巩俐”到“小周迅”，与巨星沾上边的新人，到底是捷径还是枷锁？"></div><p align="center"><em>从“小巩俐”到“小周迅”，与巨星沾上边的新人，到底是捷径还是枷锁？</em></p>
 
 ---
 
@@ -3188,7 +3188,7 @@ Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神�
 
 妻子直播亲曝定居计划，五月天玛莎也将移居英国？
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ent_populady.jpeg?w=800&ssl=1&quality=70" alt="（图：洪诗FB）"></div><p align="center"><em>（图：洪诗FB）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_populady.jpeg%3Fitok%3DL8XLHd-3&q=75" alt="（图：洪诗FB）"></div><p align="center"><em>（图：洪诗FB）</em></p>
 
 （综合讯）台湾女子团体Popu Lady由洪诗、大元、宝儿、庭瑄、宇珊组成，在2012年正式出道。虽然团员在2019年起陆续结束与经纪公司华研的合约，维持“单飞不解散”的状态，但私底下团员感情依旧亲密。
 
@@ -3198,7 +3198,7 @@ Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神�
 
 事后宝儿也转发大元的该则限时动态，亲自解释当时情绪激动的原因，感性表示“我最爱的洪，在人生转弯处救赎我的她，一直这么温暖”，更在文中喊话宣布洪诗就是世界上最美好的女子，并甜喊自己一定是她的礼物，展现团内成员的绝佳交情。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ent_populady_01.png?w=800&ssl=1&quality=75" alt="（图：宝儿IG截图）"></div><p align="center"><em>（图：宝儿IG截图）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_populady_01.png%3Fitok%3D_PEHI_iM&q=75" alt="（图：宝儿IG截图）"></div><p align="center"><em>（图：宝儿IG截图）</em></p>
 
 View this post on Instagram
 
@@ -3238,7 +3238,7 @@ Denis Villeneuve延续系列震撼影像风格，沙漠战争与沙虫场面仍�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ent_dunepart3_01.jpg?w=800&ssl=1&quality=75" alt="20261216 ent dunepart3 01"></div><p align="center"><em>20261216 ent dunepart3 01</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_dunepart3_01.jpg%3Fitok%3DOGP_Oind&q=75" alt="20261216 ent dunepart3 01"></div><p align="center"><em>20261216 ent dunepart3 01</em></p>
 
 （图：Warner Bros.）
 
@@ -3254,19 +3254,19 @@ Zendaya则赋予“Chani”更多坚毅与决绝，在爱情与信念之间展�
 
 “Paul”和“Chani”明明深爱彼此，却因各自的坚持而渐行渐远，这段无法善终的爱情，也为电影增添了几分苍凉与悲怆。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ent_dunepart3_05.jpg?w=800&ssl=1&quality=75" alt="（图：Warner Bros.）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_dunepart3_05.jpg%3Fitok%3DZTpvxqj7&q=75" alt="（图：Warner Bros.）"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ent_dunepart3_07.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_dunepart3_07.jpg%3Fitok%3DHlC_-KWZ&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ent_dunepart3_08.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_dunepart3_08.jpg%3Fitok%3D1_VjfXnC&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ent_dunepart3_06.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_dunepart3_06.jpg%3Fitok%3DjG22HZnW&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ent_dunepart3_03.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_dunepart3_03.jpg%3Fitok%3DwOr-nHYU&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ent_dunepart3_04.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_dunepart3_04.jpg%3Fitok%3Dp4DoVQOp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ent_dunepart3_02.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_dunepart3_02.jpg%3Fitok%3DQmk2-0ut&q=75"></div>
 
 导演Denis Villeneuve的影像掌控力依旧令人折服。从浩瀚无垠的沙漠、气势磅礴的军团交锋，到飞行舰队与沙虫冲锋，搭配极具压迫感的配乐，每一帧都彰显大银幕电影的独特魅力。
 
@@ -3278,11 +3278,11 @@ Zendaya则赋予“Chani”更多坚毅与决绝，在爱情与信念之间展�
 
 尽管如此，这依然是一部值得走进IMAX影厅欣赏的科幻巨制。或许，当银幕上再次出现一望无际的荒芜沙丘，我们才恍然明白，那不仅是沙漠行星的风景，更是男主角“Paul”内心世界的写照。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ent_dunepart3.jpg?w=800&ssl=1&quality=55"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_dunepart3.jpg%3Fitok%3Dt066pmNm&q=65"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_ent_dune_01.jpg?w=800&ssl=1&quality=75" alt="“Dune”迎最终章！Timothée Chalamet拍告别戏感触多、Zendaya沙漠跳舞吃尽苦头"></div><p align="center"><em>“Dune”迎最终章！Timothée Chalamet拍告别戏感触多、Zendaya沙漠跳舞吃尽苦头</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_ent_dune_01.jpg%3Fitok%3DIt_y4gZR&q=75" alt="“Dune”迎最终章！Timothée Chalamet拍告别戏感触多、Zendaya沙漠跳舞吃尽苦头"></div><p align="center"><em>“Dune”迎最终章！Timothée Chalamet拍告别戏感触多、Zendaya沙漠跳舞吃尽苦头</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/04/20/20240420_ent_dune2_10.jpeg?w=800&ssl=1&quality=75" alt="【满城三带黄金甲】“Dune: Part Two”：非原著党的观影如是说"></div><p align="center"><em>【满城三带黄金甲】“Dune: Part Two”：非原著党的观影如是说</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F04%2F20%2F20240420_ent_dune2_10.jpeg%3Fitok%3DZSU6mTC0&q=75" alt="【满城三带黄金甲】“Dune: Part Two”：非原著党的观影如是说"></div><p align="center"><em>【满城三带黄金甲】“Dune: Part Two”：非原著党的观影如是说</em></p>
 
 ---
 
@@ -3318,13 +3318,13 @@ Zendaya则赋予“Chani”更多坚毅与决绝，在爱情与信念之间展�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ls_lifetips_5-signs-you-are-getting-older-mentally_01.jpg?w=800&ssl=1&quality=75" alt="（图：Pexels）"></div><p align="center"><em>（图：Pexels）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_lifetips_5-signs-you-are-getting-older-mentally_01.jpg%3Fitok%3D4Rfx-SYi&q=75" alt="（图：Pexels）"></div><p align="center"><em>（图：Pexels）</em></p>
 
 嘴上总说“年龄只是一个数字”，但真正让人意识到自己不再年轻的，往往不是眼角的皱纹或头上的白发，而是心态在不知不觉中转了弯。
 
 当你开始出现以下5种心理变化，或许代表你正在告别年轻时的心境：
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ls_lifetips_5-signs-you-are-getting-older-mentally_02.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_lifetips_5-signs-you-are-getting-older-mentally_02.jpg%3Fitok%3DqWqWJK0P&q=75"></div>
 
 年轻时看到新科技、新潮流，总想第一时间尝鲜；如今却常下意识地想：“又要重新学？旧的方式不是挺好的吗？”这并非丧失了学习能力，而是意识到改变需要成本。比起追赶每一波浪潮，你更倾向于守住熟悉、省心的舒适圈。
 
@@ -3342,13 +3342,13 @@ Zendaya则赋予“Chani”更多坚毅与决绝，在爱情与信念之间展�
 
 这何尝不是一种经历沉淀后的通透与成熟？毕竟，岁月带走的只是胶原蛋白，留下的却是把日子过得更从容的底气。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/17/20261117_ls_bodysos_science-explains-4-key-reasons-why-are-men-more_-age-resistant-than-women_01.jpg?w=800&ssl=1&quality=75" alt="男人真的比女人更“耐老”？从科学角度看，关键在这4点！"></div><p align="center"><em>男人真的比女人更“耐老”？从科学角度看，关键在这4点！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F17%2F20261117_ls_bodysos_science-explains-4-key-reasons-why-are-men-more_-age-resistant-than-women_01.jpg%3Fitok%3DaetfhTbN&q=75" alt="男人真的比女人更“耐老”？从科学角度看，关键在这4点！"></div><p align="center"><em>男人真的比女人更“耐老”？从科学角度看，关键在这4点！</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/10/20260911_ls_bodysos_why-do-some-people-already-look-old-at-60_01.jpg?w=800&ssl=1&quality=75" alt="60岁不能算“老” 为何有些人却已难掩老态？"></div><p align="center"><em>60岁不能算“老” 为何有些人却已难掩老态？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F10%2F20260911_ls_bodysos_why-do-some-people-already-look-old-at-60_01.jpg%3Fitok%3DTTu6qblK&q=75" alt="60岁不能算“老” 为何有些人却已难掩老态？"></div><p align="center"><em>60岁不能算“老” 为何有些人却已难掩老态？</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/24/20260824_ls_lifetips_4-ways-to-be-younger-with-age_01.jpg?w=800&ssl=1&quality=75" alt="活得有质感 4个方法让你“越老越好看”"></div><p align="center"><em>活得有质感 4个方法让你“越老越好看”</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F24%2F20260824_ls_lifetips_4-ways-to-be-younger-with-age_01.jpg%3Fitok%3D8wpuwRHO&q=75" alt="活得有质感 4个方法让你“越老越好看”"></div><p align="center"><em>活得有质感 4个方法让你“越老越好看”</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/05/28/20260528_ls_lifetips_i-am-not-the-only-one-who-has-aged_01.jpg?w=800&ssl=1&quality=75" alt="原来不只是我变老！经历了这一层心理变化，你终于释然了……"></div><p align="center"><em>原来不只是我变老！经历了这一层心理变化，你终于释然了……</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F28%2F20260528_ls_lifetips_i-am-not-the-only-one-who-has-aged_01.jpg%3Fitok%3D4PBNVD6j&q=75" alt="原来不只是我变老！经历了这一层心理变化，你终于释然了……"></div><p align="center"><em>原来不只是我变老！经历了这一层心理变化，你终于释然了……</em></p>
 
 ---
 
@@ -3382,7 +3382,7 @@ Zendaya则赋予“Chani”更多坚毅与决绝，在爱情与信念之间展�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ent_wongjing.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_wongjing.jpg%3Fitok%3D0ky9CJUW&q=75"></div>
 
 （综合讯）香港名导王晶于抖音帐号“晶哥大讲堂－电影文化”发布一段访谈短片，他在配文写道：“如果能力很好，但是工作态度不行，我是不会合作的。”
 
@@ -3402,13 +3402,13 @@ Zendaya则赋予“Chani”更多坚毅与决绝，在爱情与信念之间展�
 
 至1999年筹备《千王之王2000》时，王晶原计划由张家辉挑大梁，并以天价片酬重金力邀周星驰客串7天带动声势。然而，据指出，当时片场气氛降至冰点，双方在演绎方式与节奏上各有坚持，周星驰在现场的冷淡反应令王晶大感不快，终在第7天引爆片场摊牌。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/14/20261114_ent_queen-of-mahjong.png?w=800&ssl=1&quality=75" alt="《麻将女王》中国大陆上映8天，票房惨收900元！王晶感性回应外界热议"></div><p align="center"><em>《麻将女王》中国大陆上映8天，票房惨收900元！王晶感性回应外界热议</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F14%2F20261114_ent_queen-of-mahjong.png%3Fitok%3DxykVBu9S&q=75" alt="《麻将女王》中国大陆上映8天，票房惨收900元！王晶感性回应外界热议"></div><p align="center"><em>《麻将女王》中国大陆上映8天，票房惨收900元！王晶感性回应外界热议</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/07/20260907_ent_danny-chan-1.jpg?w=800&ssl=1&quality=75" alt="陈百强68岁冥诞，歌迷深情悼念“岁月流年仍怀念” 王晶忆1985年爱滋谣言打击大"></div><p align="center"><em>陈百强68岁冥诞，歌迷深情悼念“岁月流年仍怀念” 王晶忆1985年爱滋谣言打击大</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F07%2F20260907_ent_danny-chan-1.jpg%3Fitok%3DMoRhPocr&q=75" alt="陈百强68岁冥诞，歌迷深情悼念“岁月流年仍怀念” 王晶忆1985年爱滋谣言打击大"></div><p align="center"><em>陈百强68岁冥诞，歌迷深情悼念“岁月流年仍怀念” 王晶忆1985年爱滋谣言打击大</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/31/20260831_ent_wong-jing-1.jpg?w=800&ssl=1&quality=75" alt="“主角扛流量、配角扛演技”王晶炮轰顶流没演技 反被酸：你也没少用流量"></div><p align="center"><em>“主角扛流量、配角扛演技”王晶炮轰顶流没演技 反被酸：你也没少用流量</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F31%2F20260831_ent_wong-jing-1.jpg%3Fitok%3DoXtcmItz&q=75" alt="“主角扛流量、配角扛演技”王晶炮轰顶流没演技 反被酸：你也没少用流量"></div><p align="center"><em>“主角扛流量、配角扛演技”王晶炮轰顶流没演技 反被酸：你也没少用流量</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/26/20260826_eent_e-nerws_wong-jing-recent-photo-reveal-a-_noticeable-change-in_-his-physique.jpg?w=800&ssl=1&quality=75" alt="王晶频繁眨眼引“中风”疑云 最新全家福曝光，招牌大肚腩明显消失！"></div><p align="center"><em>王晶频繁眨眼引“中风”疑云 最新全家福曝光，招牌大肚腩明显消失！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F26%2F20260826_eent_e-nerws_wong-jing-recent-photo-reveal-a-_noticeable-change-in_-his-physique.jpg%3Fitok%3DBMOP7pbw&q=75" alt="王晶频繁眨眼引“中风”疑云 最新全家福曝光，招牌大肚腩明显消失！"></div><p align="center"><em>王晶频繁眨眼引“中风”疑云 最新全家福曝光，招牌大肚腩明显消失！</em></p>
 
 ---
 
@@ -3430,15 +3430,15 @@ Zendaya则赋予“Chani”更多坚毅与决绝，在爱情与信念之间展�
 
 *2026-12-16 17:22｜vibes by 8world*
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ls_bodysos_carbonated-drinks-are-more-than-just-a-treat_01.jpg?w=800&ssl=1&quality=75" alt="（图：Pexels）"></div><p align="center"><em>（图：Pexels）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_bodysos_carbonated-drinks-are-more-than-just-a-treat_01.jpg%3Fitok%3DUXKPGpul&q=75" alt="（图：Pexels）"></div><p align="center"><em>（图：Pexels）</em></p>
 
 在许多人眼中，碳酸饮料几乎与“不健康”画上等号。长期狂喝含糖汽水确实会带来肥胖与蛀牙风险，但碳酸饮料并非全是甜汽水，其中也包括无糖气泡水、苏打水、以及气泡茶或咖啡。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ls_bodysos_carbonated-drinks-are-more-than-just-a-treat_04.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_bodysos_carbonated-drinks-are-more-than-just-a-treat_04.jpg%3Fitok%3DEbMycNja&q=75"></div>
 
 我们常把碳酸饮料和甜味汽水混为一谈，实际上前者泛指所有含二氧化碳的气泡饮品，成分大不相同。无糖气泡水仅含水与二氧化碳，零糖零热量；苏打水含有碳酸氢钠，部分带微咸味；而甜味汽水则加入了大量糖分、代糖与酸味剂。选购时别只看瓶身的“清爽”字眼，翻看营养标签上的糖分、热量与钠含量才是关键。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ls_bodysos_carbonated-drinks-are-more-than-just-a-treat_02.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_bodysos_carbonated-drinks-are-more-than-just-a-treat_02.jpg%3Fitok%3D4uEj8fXz&q=75"></div>
 
 碳酸饮料绝非保健品，但只要分清种类、喝对时机，它们在特定场景下也能发挥实际作用。
 
@@ -3448,15 +3448,15 @@ Zendaya则赋予“Chani”更多坚毅与决绝，在爱情与信念之间展�
 
 更冷门的是，医学上甚至曾利用可乐的酸性特性，配合内窥镜辅助溶解因空腹吃大量柿子等形成的“植物性胃结石”，但这属于严格评估下的临床手段，绝不代表日常喝可乐能“刮油”或助消化，肠胃不适切勿自行模仿。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ls_bodysos_carbonated-drinks-are-more-than-just-a-treat_03.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_bodysos_carbonated-drinks-are-more-than-just-a-treat_03.jpg%3Fitok%3DVuhTnzKC&q=75"></div>
 
 碳酸饮料再有特殊用途，也并非人人适合。容易胃胀气或胃酸反流的人喝了会增加胃内压力，加重打嗝与烧心；控糖与糖尿病患者日常应严格避开含糖汽水；牙齿敏感或易蛀牙者需警惕汽水中的酸味剂与糖分酸蚀牙釉质；而腹泻或脱水时，汽水的高糖与低电解质比例会加重肠胃负担，此时应饮用口服补液盐（ORS），切勿用汽水替代。
 
 碳酸饮料并非洪水猛兽，关键在于分清成分、量力而行。日常想过气泡瘾，优先挑选配料表只有“水与二氧化碳”的无糖气泡水，偶尔用含糖汽水调节心情也无妨，但千万别把汽水当水喝，更不要拿来治小病。若想真正维持健康，一杯平淡的白开水永远是最可靠的首选。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/07/27/20260727_ls_bodysos_is-coke-really-harmful.png?w=800&ssl=1&quality=75" alt="可乐虽说“不健康”，但喝对了也能发挥效益！"></div><p align="center"><em>可乐虽说“不健康”，但喝对了也能发挥效益！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F27%2F20260727_ls_bodysos_is-coke-really-harmful.png%3Fitok%3DG-PykqP8&q=75" alt="可乐虽说“不健康”，但喝对了也能发挥效益！"></div><p align="center"><em>可乐虽说“不健康”，但喝对了也能发挥效益！</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/10/01/20241001_ls_bodysos_dirty-soda_01.jpg?w=800&ssl=1&quality=75" alt="Dirty Soda有多“脏”？美国人都为之风靡"></div><p align="center"><em>Dirty Soda有多“脏”？美国人都为之风靡</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F10%2F01%2F20241001_ls_bodysos_dirty-soda_01.jpg%3Fitok%3DFSDLmPyh&q=75" alt="Dirty Soda有多“脏”？美国人都为之风靡"></div><p align="center"><em>Dirty Soda有多“脏”？美国人都为之风靡</em></p>
 
 ---
 

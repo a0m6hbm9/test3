@@ -178,7 +178,7 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 据越通社报道，越南评估报告股份公司（Vietnam Report）12月16日公布2026年全国最具大型企业吸引力十个省市榜单，包括富寿、广宁、河内、海防、兴安、宁平、岘港、同奈、西宁和胡志明市。这10个地方的2026年地区生产总值（GRDP）增速预计均达两位数，今年前11个月新批和增资外商直接投资（FDI）注册总额约达316亿美元。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_16/cai-mep-8441-3010.jpg?w=1200&ssl=1&quality=75" alt="丐密港口。图自越通社"></div><p align="center"><em>丐密港口。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_16%2Fcai-mep-8441-3010.jpg&q=75" alt="丐密港口。图自越通社"></div><p align="center"><em>丐密港口。图自越通社</em></p>
 
 该研究基于三大类标准：2022—2026年期间入选越南最大企业500强榜单（VNR500）企业的集聚程度；2026年投资环境及吸引外资能力；对国家经济增长的贡献度。
 
@@ -202,7 +202,7 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 据越通社报道，应美国总统唐纳德·特朗普（Donald Trump）邀请，越南党中央总书记、国家主席苏林率越南高级代表团于12月12日至15日赴美国出席二十国集团（G20）峰会并开展双边活动的行程已圆满结束。值此机会，越南党中央政治局委员、外交部长黎怀忠就此次工作访问成果接受了媒体记者采访。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_16/potal-viet-nam-khang-dinh-chu-truong-chu-dong-tich-cuc-hoi-nhap-quoc-te-toan-dien-sau-rong-9251-2987.jpg?w=1200&ssl=1&quality=75" alt="越南党中央政治局委员、外交部长黎怀忠。图自越通社"></div><p align="center"><em>越南党中央政治局委员、外交部长黎怀忠。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_16%2Fpotal-viet-nam-khang-dinh-chu-truong-chu-dong-tich-cuc-hoi-nhap-quoc-te-toan-dien-sau-rong-9251-2987.jpg&q=75" alt="越南党中央政治局委员、外交部长黎怀忠。图自越通社"></div><p align="center"><em>越南党中央政治局委员、外交部长黎怀忠。图自越通社</em></p>
 
 黎怀忠部长表示，本届二十国集团峰会在世界局势快速、复杂且难以预料地演变，全球经济面临诸多挑战的同时也涌现出新机遇与新增长动力的背景下举行。峰会已取得了一系列重要成果，旨在寻求疏通资源渠道、提高生产率以及增强世界经济应对快速复杂变化适应能力的解决方案。
 
@@ -232,7 +232,7 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 据越通社报道，12月16日，柬埔寨亚洲航空公司（AirAsia Cambodia）正式重启暹粒至富国的直飞航线，将柬埔寨“古迹之都”与越南顶尖海岛度假胜地之一紧密相连，单程飞行时间仅约1小时。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_16/air-asia-cambodia-6699-9520.jpg?w=1200&ssl=1&quality=75" alt="柬埔寨亚洲航空飞机。"></div><p align="center"><em>柬埔寨亚洲航空飞机。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_16%2Fair-asia-cambodia-6699-9520.jpg&q=75" alt="柬埔寨亚洲航空飞机。"></div><p align="center"><em>柬埔寨亚洲航空飞机。</em></p>
 
 该航线每周执飞3班，班期为每周三、周五和周日，将持续运营至2027年3月26日。
 
@@ -254,7 +254,7 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 据越通社报道，以“加强国际合作，推动数字时代现代治理、高效劳动力市场和包容性发展”为主题的2026年越南内务部与国际伙伴政策对话会于12月16日上午举行。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_16/potal-bo-noi-vu-doi-thoai-voi-cac-doi-tac-quoc-te-nam-2026-1-8244-2993.jpg?w=1200&ssl=1&quality=75" alt="越南内务部与国际伙伴举行政策对话。图自越通社"></div><p align="center"><em>越南内务部与国际伙伴举行政策对话。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_16%2Fpotal-bo-noi-vu-doi-thoai-voi-cac-doi-tac-quoc-te-nam-2026-1-8244-2993.jpg&q=75" alt="越南内务部与国际伙伴举行政策对话。图自越通社"></div><p align="center"><em>越南内务部与国际伙伴举行政策对话。图自越通社</em></p>
 
 会议由内务部副部长武战胜主持，联合国常驻越南协调员波琳·塔梅西斯(Pauline Tamesis)及国内外100余名代表通过线上线下方式参会。
 
@@ -270,7 +270,7 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 她高度评价越南内务部积极借鉴国际经验、结合本国实际推进改革的做法，并指出，2027—2031年新一轮合作框架将重点关注建设现代化、数字化、值得信赖的治理体系；打造适应人工智能时代的劳动力市场；促进包容性发展三个方向。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_16/potal-bo-noi-vu-doi-thoai-voi-cac-doi-tac-quoc-te-nam-2026-2-3846-837.jpg?w=1200&ssl=1&quality=75" alt="potal-bo-noi-vu-doi-thoai-voi-cac-doi-tac-quoc-te-nam-2026-2.jpg"></div><p align="center"><em>potal-bo-noi-vu-doi-thoai-voi-cac-doi-tac-quoc-te-nam-2026-2.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_16%2Fpotal-bo-noi-vu-doi-thoai-voi-cac-doi-tac-quoc-te-nam-2026-2-3846-837.jpg&q=75" alt="potal-bo-noi-vu-doi-thoai-voi-cac-doi-tac-quoc-te-nam-2026-2.jpg"></div><p align="center"><em>potal-bo-noi-vu-doi-thoai-voi-cac-doi-tac-quoc-te-nam-2026-2.jpg</em></p>
 
 内务部副部长武战胜主持，联合国常驻越南协调员波琳·塔梅西斯(Pauline Tamesis) 主持会议。图自越通社
 
@@ -294,7 +294,7 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 据越通社报道， 2027年将是越南第三次担任亚太经合组织（APEC）东道主，重点活动是预计于2027年11月在富国举行的APEC领导人会议周。越通社驻独联体记者采访了哈萨克斯坦越南知识分子协会创始主席、哈萨克斯坦纳扎尔巴耶夫大学计算机科学与人工智能学院教授杜德尊博士。他认为，这是一个值得自豪的里程碑，也是越南展示活力、融入国际社会并主动参与制定区域合作议程的机遇。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_16/potal-tong-bi-thu-chu-tich-nuoc-thi-sat-kiem-tra-mot-so-cong-trinh-phuc-vu-apec-2027-tai-phu-quoc-9186718-6916-778.jpeg?w=1200&ssl=1&quality=75" alt="2027年亚太经合组织（APEC）会议中心。"></div><p align="center"><em>2027年亚太经合组织（APEC）会议中心。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_16%2Fpotal-tong-bi-thu-chu-tich-nuoc-thi-sat-kiem-tra-mot-so-cong-trinh-phuc-vu-apec-2027-tai-phu-quoc-9186718-6916-778.jpeg&q=75" alt="2027年亚太经合组织（APEC）会议中心。"></div><p align="center"><em>2027年亚太经合组织（APEC）会议中心。</em></p>
 
 杜德尊博士认为，2027年APEC“共建自立自强、创新创意与共同繁荣的新纪元”这一主题为人工智能（AI）时代提出了新的发展方向。自强并不意味着事事都要依靠自身完成，而是指在国际合作基础上具备选择、吸收、发展和掌握技术的能力。从科技角度看，越南面临的最大机遇是从主要吸引资本、技术和生产活动，转向发展自身的研究、设计和技术创造能力。APEC可以为高校、研究院所、企业和投资者搭建联系平台，推动人工智能、自动化、半导体、清洁能源和高素质人才培养等领域的合作。衡量2027年APEC是否成功，应看会议结束后是否形成务实项目、开发出相关技术，以及培养出一代又一代人才。
 
@@ -340,7 +340,7 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 据越通社报道，越南党中央总书记、国家主席苏林代表团一行圆满结束应美国总统唐纳德·J·特朗普邀请于12月12日至15日赴美出席2026年二十国集团（G20）峰会并开展双边活动之旅。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_16/potal-nam-2026-nganh-det-may-huong-toi-xuat-khau-dat-48-ty-usd-5006-6936.jpg?w=1200&ssl=1&quality=75" alt="在兴安省新顺乡Maxport Limited公司，工人正在为出口美国和欧盟市场的服装产品进行缝制。图：越通社"></div><p align="center"><em>在兴安省新顺乡Maxport Limited公司，工人正在为出口美国和欧盟市场的服装产品进行缝制。图：越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_16%2Fpotal-nam-2026-nganh-det-may-huong-toi-xuat-khau-dat-48-ty-usd-5006-6936.jpg&q=75" alt="在兴安省新顺乡Maxport Limited公司，工人正在为出口美国和欧盟市场的服装产品进行缝制。图：越通社"></div><p align="center"><em>在兴安省新顺乡Maxport Limited公司，工人正在为出口美国和欧盟市场的服装产品进行缝制。图：越通社</em></p>
 
 访问期间，越美签署关于结束《越美对等、公平和平衡贸易协定》（ART）谈判的联合声明，为拓展双边经贸合作、营造稳定可预期的贸易环境创造了条件，也为越美全面战略伙伴关系注入新动力。
 
@@ -348,7 +348,7 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 从打开市场到站稳脚跟 越南商品如何赢得美国消费者信赖
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_16/potal-viet-nam-va-hoa-ky-ky-tuyen-bo-chung-hoan-tat-dam-phan-hiep-dinh-thuong-mai-art-9411-1282.jpg?w=1200&ssl=1&quality=75" alt="potal-viet-nam-va-hoa-ky-ky-tuyen-bo-chung-hoan-tat-dam-phan-hiep-dinh-thuong-mai-art.jpg"></div><p align="center"><em>potal-viet-nam-va-hoa-ky-ky-tuyen-bo-chung-hoan-tat-dam-phan-hiep-dinh-thuong-mai-art.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_16%2Fpotal-viet-nam-va-hoa-ky-ky-tuyen-bo-chung-hoan-tat-dam-phan-hiep-dinh-thuong-mai-art-9411-1282.jpg&q=75" alt="potal-viet-nam-va-hoa-ky-ky-tuyen-bo-chung-hoan-tat-dam-phan-hiep-dinh-thuong-mai-art.jpg"></div><p align="center"><em>potal-viet-nam-va-hoa-ky-ky-tuyen-bo-chung-hoan-tat-dam-phan-hiep-dinh-thuong-mai-art.jpg</em></p>
 
 越南党中央总书记、国家主席苏林与美国总统唐纳德·特朗普签署关于完成越美《对等、公平和平衡贸易协定》（ART）谈判的联合声明。图：越通社
 
@@ -388,7 +388,7 @@ LNS International Corporation总经理阮氏金玄（Jolie Nguyễn）接受越�
 
 *2026-12-16 21:06*
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_16/potal-tp-ho-chi-minh-chuoi-su-kien-quang-ba-va-cong-bo-chu-de-le-hoi-ca-phe-buon-ma-thuot-lan-thu-10-nam-2027-9222187-1-4879-6908.jpg?w=1200&ssl=1&quality=75" alt="12月15日在胡志明市举行的第十届邦美蜀咖啡节宣传活动。图自越通社"></div><p align="center"><em>12月15日在胡志明市举行的第十届邦美蜀咖啡节宣传活动。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_16%2Fpotal-tp-ho-chi-minh-chuoi-su-kien-quang-ba-va-cong-bo-chu-de-le-hoi-ca-phe-buon-ma-thuot-lan-thu-10-nam-2027-9222187-1-4879-6908.jpg&q=75" alt="12月15日在胡志明市举行的第十届邦美蜀咖啡节宣传活动。图自越通社"></div><p align="center"><em>12月15日在胡志明市举行的第十届邦美蜀咖啡节宣传活动。图自越通社</em></p>
 
 据越通社报道，2027年第十届邦美蜀咖啡节将在更广阔空间举办，连接各原料区、村寨、高原旅游点与沿海地区。
 
@@ -398,7 +398,7 @@ LNS International Corporation总经理阮氏金玄（Jolie Nguyễn）接受越�
 
 今年咖啡节还与纪念邦美蜀胜利52周年（1975年3月10日—2027年3月10日）和富安解放52周年（1975年4月1日—2027年4月1日）活动相结合。约25项活动按三大内容组展开，包括宣传推广、咖啡节后留下的工程项目和产品以及系列相关活动和响应计划。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/xX4FBcBlAcyvhgPS0_UDaeUupy9Oi8jWjT8_Eui17a7Y4Jh9U6ZbK8aKJx26NkPVx3ydfi0RiCOYjABFemz3p5e01kh15lUDpF0mn4wTXW8199ZSVPz_Gk3TXHw4JL2omUS_GgDS-QJbF1RI1k7dVB1pavkZgrXXEM-LQk8KToxbulznWIKrMqcDTL__OdVB05CJ2AGcdqDPQna1yBWqjg/vnanet_potal-tp-ho-chi-minh-chuoi-su-kien-quang-ba-va-cong-bo-chu-de-le-hoi-ca-phe-buon-ma-thuot-lan-thu-10-nam-2027-9222187-2.jpg.avif?w=1200&ssl=1&quality=75" alt="第十届邦美蜀咖啡节宣传活动期间举行的产品展示活动。图自越通社"></div><p align="center"><em>第十届邦美蜀咖啡节宣传活动期间举行的产品展示活动。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FxX4FBcBlAcyvhgPS0_UDaeUupy9Oi8jWjT8_Eui17a7Y4Jh9U6ZbK8aKJx26NkPVx3ydfi0RiCOYjABFemz3p5e01kh15lUDpF0mn4wTXW8199ZSVPz_Gk3TXHw4JL2omUS_GgDS-QJbF1RI1k7dVB1pavkZgrXXEM-LQk8KToxbulznWIKrMqcDTL__OdVB05CJ2AGcdqDPQna1yBWqjg%2Fvnanet_potal-tp-ho-chi-minh-chuoi-su-kien-quang-ba-va-cong-bo-chu-de-le-hoi-ca-phe-buon-ma-thuot-lan-thu-10-nam-2027-9222187-2.jpg.avif&q=75" alt="第十届邦美蜀咖啡节宣传活动期间举行的产品展示活动。图自越通社"></div><p align="center"><em>第十届邦美蜀咖啡节宣传活动期间举行的产品展示活动。图自越通社</em></p>
 
 活动于2027年3月6日至4月4日进入高峰期。新看点是首次在合并后的全省范围内扩大节庆空间。
 
@@ -418,7 +418,7 @@ LNS International Corporation总经理阮氏金玄（Jolie Nguyễn）接受越�
 
 据越通社报道，在全球贸易依然充满不确定性的背景下，越南与美国结束《互惠、公平和平衡贸易协定》（ART）谈判的意义已超越一份双边贸易协定的范畴。这一成果不仅有助于巩固两国经贸关系、为越南商品继续进入美国市场、保持市场存在提供更多基础，同时也提出了平衡贸易利益、改善营商环境以及提升越南在全球供应链中地位的要求。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_16/potal-viet-nam-hoa-ky-30-nam-vuot-qua-khac-biet-cung-co-quan-he-doi-tac-chien-luoc-toan-dien-9328-7313.jpg?w=1200&ssl=1&quality=75" alt="在销往美国市场的水产品中，虾类产品是主要的出口商品。图自越通社"></div><p align="center"><em>在销往美国市场的水产品中，虾类产品是主要的出口商品。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_16%2Fpotal-viet-nam-hoa-ky-30-nam-vuot-qua-khac-biet-cung-co-quan-he-doi-tac-chien-luoc-toan-dien-9328-7313.jpg&q=75" alt="在销往美国市场的水产品中，虾类产品是主要的出口商品。图自越通社"></div><p align="center"><em>在销往美国市场的水产品中，虾类产品是主要的出口商品。图自越通社</em></p>
 
 河内国家大学所属经济大学专家黎光明博士认为，如果说提升为全面战略伙伴关系构建了政治与外交框架，那么ART正是从经济层面将这一框架落到实处的体制支柱。
 
@@ -452,7 +452,7 @@ LNS International Corporation总经理阮氏金玄（Jolie Nguyễn）接受越�
 
 12月16日，越南MM Mega Market在胡志明市举办“越南OCOP——从地方特产走向全国市场”活动，旨在连接地方生产商与现代分销体系，拓宽OCOP产品的销售渠道。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_16/mr-dung-2369-7933-5238-5373.jpg?w=1200&ssl=1&quality=75" alt="12月16日中午，胡志明市人民议会副主席阮文勇参观胡志明市平富MM Mega Market超市的OCOP产品展位。图：江青"></div><p align="center"><em>12月16日中午，胡志明市人民议会副主席阮文勇参观胡志明市平富MM Mega Market超市的OCOP产品展位。图：江青</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_16%2Fmr-dung-2369-7933-5238-5373.jpg&q=75" alt="12月16日中午，胡志明市人民议会副主席阮文勇参观胡志明市平富MM Mega Market超市的OCOP产品展位。图：江青"></div><p align="center"><em>12月16日中午，胡志明市人民议会副主席阮文勇参观胡志明市平富MM Mega Market超市的OCOP产品展位。图：江青</em></p>
 
 出席活动的有胡志明市人民议会副主席阮文勇以及各厅、部门代表。
 
@@ -462,23 +462,23 @@ LNS International Corporation总经理阮氏金玄（Jolie Nguyễn）接受越�
 
 活动上，胡志明市工商厅副厅长阮原方强调，推动OCOP产品生产商与现代分销体系对接，旨在拓展销售渠道、提升竞争力，并推动地方商品质量标准化。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aopovun/2026_12_16/mr-nguyen-phuong-4185-2230.jpg.webp?w=1200&ssl=1&quality=75" alt="胡志明市工商厅副厅长阮原方在活动上发言。图：青江"></div><p align="center"><em>胡志明市工商厅副厅长阮原方在活动上发言。图：青江</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faopovun%2F2026_12_16%2Fmr-nguyen-phuong-4185-2230.jpg.webp&q=75" alt="胡志明市工商厅副厅长阮原方在活动上发言。图：青江"></div><p align="center"><em>胡志明市工商厅副厅长阮原方在活动上发言。图：青江</em></p>
 
 越南MM Mega Market及柬埔寨Big C执行总经理阮德全表示，要让OCOP产品走向更广阔的市场，除了保证质量和地方特色，还需要与分销单位建立切实有效的合作联系。
 
 通过BJC Big C在该地区的网络，企业希望进一步创造机会，将越南产品推向国际市场。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aopovun/2026_12_16/mr-toan-1612-7666-4311.jpg.webp?w=1200&ssl=1&quality=75" alt="越南MM Mega Market执行总经理阮德全在活动上发言。图：江青"></div><p align="center"><em>越南MM Mega Market执行总经理阮德全在活动上发言。图：江青</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faopovun%2F2026_12_16%2Fmr-toan-1612-7666-4311.jpg.webp&q=75" alt="越南MM Mega Market执行总经理阮德全在活动上发言。图：江青"></div><p align="center"><em>越南MM Mega Market执行总经理阮德全在活动上发言。图：江青</em></p>
 
 目前，越南MM Mega Market在其整个系统内分销约200种OCOP产品，数量较去年同期增加一倍。
 
 该系统优先选择达到OCOP三星级及以上标准的产品，且须严格满足包装规范、食品安全、质量检验以及原产地溯源等方面的要求。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aopovun/2026_12_16/1612-mm-mega-market-binh-phu-2381-7041.jpg.webp?w=1200&ssl=1&quality=75" alt="12月16日，胡志明市人民议会副主席阮文勇与各位代表出席活动。图：江青"></div><p align="center"><em>12月16日，胡志明市人民议会副主席阮文勇与各位代表出席活动。图：江青</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faopovun%2F2026_12_16%2F1612-mm-mega-market-binh-phu-2381-7041.jpg.webp&q=75" alt="12月16日，胡志明市人民议会副主席阮文勇与各位代表出席活动。图：江青"></div><p align="center"><em>12月16日，胡志明市人民议会副主席阮文勇与各位代表出席活动。图：江青</em></p>
 
 在活动期间，越南MM Mega Market还设立展位，响应“Shopping Season in Vibrant HCMC”活动，展示优质越南商品、生活必需品及自有品牌商品，迎接年末和2027年春节消费旺季。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aopovun/2026_12_16/ntd-mua-gio-qua-tet-2049-1434.jpg.webp?w=1200&ssl=1&quality=75" alt="消费者在GO!超市选购春节礼篮。图：新青"></div><p align="center"><em>消费者在GO!超市选购春节礼篮。图：新青</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faopovun%2F2026_12_16%2Fntd-mua-gio-qua-tet-2049-1434.jpg.webp&q=75" alt="消费者在GO!超市选购春节礼篮。图：新青"></div><p align="center"><em>消费者在GO!超市选购春节礼篮。图：新青</em></p>
 
 同日，Central Retail集团表示，GO!大型超市系统已推出40多款2027年春节预包装礼篮和礼盒，内含糕点、蜜饯、茶叶、咖啡、葡萄酒及各类坚果。产品主要分为三个价格档次：30万至55万元、70万至85万元以及120万至180万元。
 
@@ -504,9 +504,9 @@ LNS International Corporation总经理阮氏金玄（Jolie Nguyễn）接受越�
 
 这是响应“500个昼夜加大烈士遗骸搜寻、归集和身份确认工作力度”行动的活动之一，旨在迎接荣军烈士节80周年（1947年7月27日—2027年7月27日）。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/kpuouht/2026_12_16/1797411818897-3873217365245460346-3873217365245460346-cee9e1578383922121b539a917b6e50d-3416-9920.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fkpuouht%2F2026_12_16%2F1797411818897-3873217365245460346-3873217365245460346-cee9e1578383922121b539a917b6e50d-3416-9920.jpg.webp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/kpuouht/2026_12_16/1797411818829-3873217365245460346-3873217365245460346-b0bbcfa512fb5124ee9a612e272c41ae-7457-5214.jpg.webp?w=1200&ssl=1&quality=75" alt="两名烈士的遗骸被送往巴地—头顿烈士陵园安葬。"></div><p align="center"><em>两名烈士的遗骸被送往巴地—头顿烈士陵园安葬。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fkpuouht%2F2026_12_16%2F1797411818829-3873217365245460346-3873217365245460346-b0bbcfa512fb5124ee9a612e272c41ae-7457-5214.jpg.webp&q=75" alt="两名烈士的遗骸被送往巴地—头顿烈士陵园安葬。"></div><p align="center"><em>两名烈士的遗骸被送往巴地—头顿烈士陵园安葬。</em></p>
 
 ﻿两名烈士的遗骸被送往巴地—头顿烈士陵园安葬。
 
@@ -522,7 +522,7 @@ LNS International Corporation总经理阮氏金玄（Jolie Nguyễn）接受越�
 
 据越通社报道，美国—东盟商务理事会（USABC）12月15日发表声明，欢迎越南和美国签署关于基本完成《互惠、公平与平衡贸易协定》（ART）谈判的联合声明，肯定这是两国经济、贸易关系中的重要里程碑。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_16/potal-viet-nam-va-hoa-ky-ky-tuyen-bo-chung-hoan-tat-dam-phan-hiep-dinh-thuong-mai-475-865.jpg?w=1200&ssl=1&quality=75" alt="越南党中央总书记、国家主席苏林与美国总统唐纳德·J·特朗普及各位代表合影。图自越通社"></div><p align="center"><em>越南党中央总书记、国家主席苏林与美国总统唐纳德·J·特朗普及各位代表合影。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_16%2Fpotal-viet-nam-va-hoa-ky-ky-tuyen-bo-chung-hoan-tat-dam-phan-hiep-dinh-thuong-mai-475-865.jpg&q=75" alt="越南党中央总书记、国家主席苏林与美国总统唐纳德·J·特朗普及各位代表合影。图自越通社"></div><p align="center"><em>越南党中央总书记、国家主席苏林与美国总统唐纳德·J·特朗普及各位代表合影。图自越通社</em></p>
 
 USABC表示，美越经济关系是美国私营部门增长最快的贸易伙伴关系之一。目前，越南位列美国全球前五大双向贸易伙伴。更重要的是，这一关系有助于美国消费者和企业以更实惠成本获得商品，同时增强美国多个领域全球供应链的抗风险能力。
 
@@ -548,13 +548,13 @@ USABC成立于1984年，目前有180多家成员企业，总营收近7万亿美�
 
 在胡志明市，贯彻落实中央指示精神，本市已完成核查并批准了62位“越南英雄母亲”和507名重号荣军（身体伤残率达从81%以上）的受赠名单，他们将获得Vingroup集团提供的铭恩慰问礼品，其中包括住房修缮建设辅助或赠送存折，每份铭恩慰问礼品价值均为10亿元。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_16/anh-so-noi-vu-tphcm-phoi-hop-quy-thien-tam-tap-doan-vingroup-to-chuc-le-trao-tang-so-tiet-kiem-3381-7608.jpg?w=1200&ssl=1&quality=75" alt="1- Sở Nội vụ TPHCM phối hợp Quỹ Thiện Tâm (Tập đoàn Vingroup) tổ chức lễ trao tặng sổ tiết kiệm.jpg"></div><p align="center"><em>1- Sở Nội vụ TPHCM phối hợp Quỹ Thiện Tâm (Tập đoàn Vingroup) tổ chức lễ trao tặng sổ tiết kiệm.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_16%2Fanh-so-noi-vu-tphcm-phoi-hop-quy-thien-tam-tap-doan-vingroup-to-chuc-le-trao-tang-so-tiet-kiem-3381-7608.jpg&q=75" alt="1- Sở Nội vụ TPHCM phối hợp Quỹ Thiện Tâm (Tập đoàn Vingroup) tổ chức lễ trao tặng sổ tiết kiệm.jpg"></div><p align="center"><em>1- Sở Nội vụ TPHCM phối hợp Quỹ Thiện Tâm (Tập đoàn Vingroup) tổ chức lễ trao tặng sổ tiết kiệm.jpg</em></p>
 
 ﻿胡志明市内务厅与Vingroup集团善心基金会配合举行存折赠送仪式。图：芳鸾
 
 Vingroup集团善心基金会代表冯氏美丽在仪式上表达了对革命先辈无私奉献的深切感激，特别是对那些为祖国独立与自由献出部分身躯的伤残军人致以崇高敬意，正是他们的牺牲奉献换来了当今世代在和平环境中生活、学习与工作的幸福时光。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_16/1-thuong-binh-14-6798-7810-4128-5723.jpeg?w=1200&ssl=1&quality=75" alt="2-thuong-binh-14-6798-7810.jpeg"></div><p align="center"><em>2-thuong-binh-14-6798-7810.jpeg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_16%2F1-thuong-binh-14-6798-7810-4128-5723.jpeg&q=75" alt="2-thuong-binh-14-6798-7810.jpeg"></div><p align="center"><em>2-thuong-binh-14-6798-7810.jpeg</em></p>
 
 ﻿Vingroup集团善心基金会代表冯氏美丽向重号荣军赠送价值10亿元的存折。图：芳鸾
 
@@ -568,7 +568,7 @@ Vingroup集团善心基金会代表冯氏美丽在仪式上表达了对革命先
 
 *2026-12-16 18:31*
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_16/potal-ha-noi-tang-cuong-ket-noi-mo-rong-hop-tac-dau-tu-voi-doanh-nghiep-hoa-ky-9222949-2587-2472.jpg?w=1200&ssl=1&quality=75" alt="河内市人委会主席武大胜在党中央总书记、国家主席苏林及越南高级代表团见证下，向Trump International越南股份公司代表颁发批准Trump Tower Hanoi项目投资主张的决定。图：越通社"></div><p align="center"><em>河内市人委会主席武大胜在党中央总书记、国家主席苏林及越南高级代表团见证下，向Trump International越南股份公司代表颁发批准Trump Tower Hanoi项目投资主张的决定。图：越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_16%2Fpotal-ha-noi-tang-cuong-ket-noi-mo-rong-hop-tac-dau-tu-voi-doanh-nghiep-hoa-ky-9222949-2587-2472.jpg&q=75" alt="河内市人委会主席武大胜在党中央总书记、国家主席苏林及越南高级代表团见证下，向Trump International越南股份公司代表颁发批准Trump Tower Hanoi项目投资主张的决定。图：越通社"></div><p align="center"><em>河内市人委会主席武大胜在党中央总书记、国家主席苏林及越南高级代表团见证下，向Trump International越南股份公司代表颁发批准Trump Tower Hanoi项目投资主张的决定。图：越通社</em></p>
 
 据越通社报道，12月12日至15日，党中央委员、河内市人委会主席武大胜陪同党中央总书记、国家主席苏林赴美国出席二十国集团（G20）领导人峰会并开展双边活动期间，率领河内市代表团与美国多家大型企业负责人举行会谈，促进双方在高新技术、人工智能（AI）、半导体、数字化转型、生物医学及娱乐产业等领域的合作。
 
@@ -956,11 +956,11 @@ T﻿胡志明市公安厅厅长梅煌中将在出征仪式上发表讲话。图�
 
 12月16日上午，胡志明市左关坊黎鸿峰高中专校举行了STEM教育实习室落成仪式。这是越南天然气总公司（PV GAS）向胡志明市多所高中学校赞助兴建的重点教育设施之一。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_16/1-hoc-sinh-truong-thpt-chuyen-le-hong-phong-phuong-cho-quan-tphcm-hoc-tap-tai-phong-thuc-hanh-giao-duc-stem-3496-7195.jpg?w=1200&ssl=1&quality=75" alt="胡志明市左关坊黎鸿峰高中专校学生在STEM教育实习室内学习。"></div><p align="center"><em>胡志明市左关坊黎鸿峰高中专校学生在STEM教育实习室内学习。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_16%2F1-hoc-sinh-truong-thpt-chuyen-le-hong-phong-phuong-cho-quan-tphcm-hoc-tap-tai-phong-thuc-hanh-giao-duc-stem-3496-7195.jpg&q=75" alt="胡志明市左关坊黎鸿峰高中专校学生在STEM教育实习室内学习。"></div><p align="center"><em>胡志明市左关坊黎鸿峰高中专校学生在STEM教育实习室内学习。</em></p>
 
 黎鸿峰高中专校校长胡晋明在STEM教育实习室落成仪式上致辞时表示，历代黎鸿峰高中专校师生们始终高度重视科学精神，坚持学以致用、理论联系实际。在国家大力推进科学技术、革新创新和数字化转型的背景下，学校将STEM教育与科学研究确立为重点班人才培养的核心方向。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_16/2-thay-ho-tan-minh-hieu-truong-truong-thpt-chuyen-le-hong-phong-phat-bieu-tai-le-khanh-thanh-phong-thuc-hanh-giao-duc-stem-5565-9433.jpg?w=1200&ssl=1&quality=75" alt="2-Thầy Hồ Tấn Minh, Hiệu trưởng Trường THPT chuyên Lê Hồng Phong phát biểu tại Lễ Khánh thành Phòng thực hành giáo dục STEM..jpg"></div><p align="center"><em>2-Thầy Hồ Tấn Minh, Hiệu trưởng Trường THPT chuyên Lê Hồng Phong phát biểu tại Lễ Khánh thành Phòng thực hành giáo dục STEM..jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_16%2F2-thay-ho-tan-minh-hieu-truong-truong-thpt-chuyen-le-hong-phong-phat-bieu-tai-le-khanh-thanh-phong-thuc-hanh-giao-duc-stem-5565-9433.jpg&q=75" alt="2-Thầy Hồ Tấn Minh, Hiệu trưởng Trường THPT chuyên Lê Hồng Phong phát biểu tại Lễ Khánh thành Phòng thực hành giáo dục STEM..jpg"></div><p align="center"><em>2-Thầy Hồ Tấn Minh, Hiệu trưởng Trường THPT chuyên Lê Hồng Phong phát biểu tại Lễ Khánh thành Phòng thực hành giáo dục STEM..jpg</em></p>
 
 ﻿ 黎鸿峰高中专校校长胡晋明在STEM教育实习室落成仪式上致辞。
 
@@ -968,7 +968,7 @@ T﻿胡志明市公安厅厅长梅煌中将在出征仪式上发表讲话。图�
 
 胡晋明校长表示：“在STEM实习室里，学生可以完整经历科研工作者的全流程——从提出科学问题、方案设计、动手制作、实验测试直至产品迭代改进。然而，只有被高频次充分利用，实践室才能真正体现其价值。学校郑重承诺，实习室将全天候向学生开放，为同学们提供充足的体验与学习空间。”
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_16/3-dai-bieu-mo-bang-khanh-thanh-phong-thuc-hanh-giao-duc-stem-3928-240.jpg?w=1200&ssl=1&quality=75" alt="3-Đại biểu mở băng khánh thánh Phòng thực hành giáo dục STEM.jpg"></div><p align="center"><em>3-Đại biểu mở băng khánh thánh Phòng thực hành giáo dục STEM.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_16%2F3-dai-bieu-mo-bang-khanh-thanh-phong-thuc-hanh-giao-duc-stem-3928-240.jpg&q=75" alt="3-Đại biểu mở băng khánh thánh Phòng thực hành giáo dục STEM.jpg"></div><p align="center"><em>3-Đại biểu mở băng khánh thánh Phòng thực hành giáo dục STEM.jpg</em></p>
 
 ﻿ 与会代表为STEM教育实习室落成揭幕。
 
@@ -976,7 +976,7 @@ T﻿胡志明市公安厅厅长梅煌中将在出征仪式上发表讲话。图�
 
 胡志明市教育与培训厅厅长阮晋发副教授、博士指出，这座配备现代化器材、水平接近发达国家的STEM教育实习室，为学生开展科研探索与创新实践活动提供了优越的实验与体验条件，有助于激发科学热情，为他们日后进入大学开展深层次专业学习奠定坚实基础。他希望学校和学生能够高效利用这批设施，并每年持续提出新增设备配置建议，以满足学生日益多元化的学习需求。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_16/4-hoc-sinh-gioi-thieu-voi-cac-dai-bieu-ve-hoat-dong-cua-phong-thuc-hanh-giao-duc-stem-2780-238.jpg?w=1200&ssl=1&quality=75" alt="4-Học sinh giới thiệu với các đại biểu về hoạt động của Phòng thực hành giáo dục STEM..jpg"></div><p align="center"><em>4-Học sinh giới thiệu với các đại biểu về hoạt động của Phòng thực hành giáo dục STEM..jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_16%2F4-hoc-sinh-gioi-thieu-voi-cac-dai-bieu-ve-hoat-dong-cua-phong-thuc-hanh-giao-duc-stem-2780-238.jpg&q=75" alt="4-Học sinh giới thiệu với các đại biểu về hoạt động của Phòng thực hành giáo dục STEM..jpg"></div><p align="center"><em>4-Học sinh giới thiệu với các đại biểu về hoạt động của Phòng thực hành giáo dục STEM..jpg</em></p>
 
 ﻿学生向与会代表介绍STEM教育实习室的运行与学习情况。
 
@@ -992,7 +992,7 @@ T﻿胡志明市公安厅厅长梅煌中将在出征仪式上发表讲话。图�
 
 胡志明市公安厅刑警科捣毁两个盗窃、销赃电缆团伙，涉案电缆总价值逾8亿7000万元。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_16/cong-an-pha-2-nhom-trom-day-cap-dien-bat-12-nguoi-0110-5557-4820-7839-7416.jpg?w=1200&ssl=1&quality=75" alt="公安起诉并拘留12名涉案人员。图：胡志明市公安"></div><p align="center"><em>公安起诉并拘留12名涉案人员。图：胡志明市公安</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_16%2Fcong-an-pha-2-nhom-trom-day-cap-dien-bat-12-nguoi-0110-5557-4820-7839-7416.jpg&q=75" alt="公安起诉并拘留12名涉案人员。图：胡志明市公安"></div><p align="center"><em>公安起诉并拘留12名涉案人员。图：胡志明市公安</em></p>
 
 12月16日，胡志明市公安厅刑警科表示，近日捣毁两个专门在施工工地及电力线路系统盗窃电缆的团伙，抓获12名涉案人员。经调查，公安查明13起盗窃案件，被盗财产总价值逾8亿7000万元。
 
@@ -1002,11 +1002,11 @@ T﻿胡志明市公安厅厅长梅煌中将在出征仪式上发表讲话。图�
 
 其中，黎文明的团伙在油汀乡及平阳坊、富利坊实施了6起盗窃案，窃取财产价值逾5亿元。丁文智的团伙则在宝鹏乡和清安乡实施了7起盗窃案，涉案财产总价值逾3亿7000万元。
 
-<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/apluahu/2026_12_16/cong-an-pha-2-nhom-trom-day-cap-dien-bat-12-nguoi-5721-8456.jpg.webp" alt="盗窃电缆的团伙随后将赃物卖给废品回收商。图：胡志明市公安"></div><p align="center"><em>盗窃电缆的团伙随后将赃物卖给废品回收商。图：胡志明市公安</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fapluahu%2F2026_12_16%2Fcong-an-pha-2-nhom-trom-day-cap-dien-bat-12-nguoi-5721-8456.jpg.webp&q=75" alt="盗窃电缆的团伙随后将赃物卖给废品回收商。图：胡志明市公安"></div><p align="center"><em>盗窃电缆的团伙随后将赃物卖给废品回收商。图：胡志明市公安</em></p>
 
 扩大调查范围后，公安以收购、销赃他人犯罪所得财物的行为逮捕阮英武。初步查明，他以每公斤15万元的价格收购电缆。截至目前，刑警科已查明13起盗窃案件，涉案财产总价值逾8亿7000万元。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/apluahu/2026_12_16/cong-an-pha-2-nhom-trom-day-cap-dien-bat-12-nguoi-00-1058-5876.jpg.webp?w=1200&ssl=1&quality=75" alt="公安查获的赃物。图：胡志明市公安"></div><p align="center"><em>公安查获的赃物。图：胡志明市公安</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fapluahu%2F2026_12_16%2Fcong-an-pha-2-nhom-trom-day-cap-dien-bat-12-nguoi-00-1058-5876.jpg.webp&q=75" alt="公安查获的赃物。图：胡志明市公安"></div><p align="center"><em>公安查获的赃物。图：胡志明市公安</em></p>
 
 標籤：胡志明市、公安厅、刑警科、电缆盗窃团伙、盗窃案件、丁未年春节、西贡解放日报
 
@@ -1046,7 +1046,7 @@ T﻿胡志明市公安厅厅长梅煌中将在出征仪式上发表讲话。图�
 
 胡志明市茉莉园坊人委会近日发布通知，就吴嘉嗣公寓楼群改造重建计划草案征询公寓所有者和使用者的意见。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_16/c8fb2f06c4b944e71da8-1497-8884-5993-5009.jpg?w=1200&ssl=1&quality=75" alt="吴嘉嗣公寓楼群现有17栋楼需要改造重建。图：廷裕"></div><p align="center"><em>吴嘉嗣公寓楼群现有17栋楼需要改造重建。图：廷裕</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_16%2Fc8fb2f06c4b944e71da8-1497-8884-5993-5009.jpg&q=75" alt="吴嘉嗣公寓楼群现有17栋楼需要改造重建。图：廷裕"></div><p align="center"><em>吴嘉嗣公寓楼群现有17栋楼需要改造重建。图：廷裕</em></p>
 
 吴嘉嗣旧公寓楼群共有17栋楼（建于1975年以前）和2块空地，现有住房2152套。
 
@@ -1112,7 +1112,7 @@ T﻿胡志明市公安厅厅长梅煌中将在出征仪式上发表讲话。图�
 
 据国家气象水文预报中心消息，目前冷空气已影响北部各省和清化省。北部山区部分地区气温已降至11摄氏度以下。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_16/1k9uqad7p-8s14a0-4903-9885-6854-5518.jpeg?w=1200&ssl=1&quality=75" alt="预计即将到来的冷空气可能导致大范围严寒，并伴有冰冻风险。资料图"></div><p align="center"><em>预计即将到来的冷空气可能导致大范围严寒，并伴有冰冻风险。资料图</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_16%2F1k9uqad7p-8s14a0-4903-9885-6854-5518.jpeg&q=75" alt="预计即将到来的冷空气可能导致大范围严寒，并伴有冰冻风险。资料图"></div><p align="center"><em>预计即将到来的冷空气可能导致大范围严寒，并伴有冰冻风险。资料图</em></p>
 
 预计从12月19日夜间至22日，北部和清化省将继续出现大范围寒冷天气，山区将出现严寒。日平均气温普遍为11至13摄氏度。高山地区部分地方气温可能降至8摄氏度以下，有出现冰冻和霜冻的风险。
 
