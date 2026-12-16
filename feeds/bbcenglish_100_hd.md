@@ -86,9 +86,9 @@ Two 24-hour Tube strikes planned for later this week are called off, after talks
 
 
 ---
-### Trump puts his stamp on G20 in summit showcasing divisions between US and allies
+### Divisions over Ukraine overshadow Trump's G20 summit
 
-*2026-12-16 01:25*
+*2026-12-16 02:02*
 
 Instead of global economic growth, Trump's G20 in Miami was largely marked by divisions over Russia's war in Ukraine, writes BBC's North America editor Sarah Smith.
 

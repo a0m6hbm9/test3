@@ -1,3 +1,23 @@
+### Xi willing to deepen ties with Brazil on AI, minerals
+
+*2026-12-16 10:13｜Nazvi Careem*
+
+added by RTHK
+
+Xi willing to deepen ties with Brazil on AI, minerals
+
+2026-12-16 HKT 10:13
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881722_1_20261216092045.jpg?w=1200&ssl=1&quality=75" alt="President Xi Jinping speaks at the G20 Leaders' Summit in Miami, Florida. Photo: Reuters"></div>
+
+President Xi Jinping speaks at the G20 Leaders' Summit in Miami, Florida. Photo: Reuters
+
+President Xi Jinping said on Tuesday that China is willing to deepen cooperation with Brazil in artificial intelligence (AI), critical minerals, satellite communications and finance. Xi made the remarks while meeting with Brazilian President Luiz Inacio Lula da Silva on the sidelines of the 21st G20 Summit held in Miami, the United States. He congratulated Lula again on his re-election as Brazilian president. China-Brazil relations have made leapfrog progress in recent years, evolving from a comprehensive strategic partnership to a community with a shared future, Xi said. Political mutual trust between the two countries has grown stronger, mutually beneficial cooperation has yielded more fruitful results, and the two sides have worked closely together on major issues concerning world peace and stability, he said. Consolidating and developing China-Brazil relations is the aspiration of the two peoples, a necessity for their respective development, and a shared expectation of the Global South, Xi said. The two sides should promote the building of a China-Brazil community with a shared future to new heights and open up broader prospects for all-round strategic cooperation between the two countries, he added. China stands ready to work with Brazil to continue leveraging the roles of the China-Brazil high-level coordination and cooperation commission and the synergy mechanism between the two countries' development strategies, jointly advance the implementation of a batch of long-term and directional institutional arrangements, and deepen cooperation in key areas such as AI, critical minerals, satellite communications and finance, Xi said. Noting that China-Brazil ties carry global, strategic and long-term significance, he urged both sides to continue standing firmly on the right side of history, jointly practice true multilateralism, play a greater role in safeguarding the common interests of all developing countries, and promote the development of a more just and equitable global governance system. For his part, Lula said that Brazil-China relations have made significant progress through the joint efforts of both sides. Lula said that during his new term, he is committed to further consolidating bilateral relations, strengthening cooperation in trade, finance, science and technology, AI and health, deepening people-to-people exchanges, and giving full play to the role of the Brazil-China high-level coordination and cooperation commission. Lula congratulated Xi on successfully chairing the China-Russia-US summit in Shenzhen, during which important consensus was reached on promoting sound interactions between major countries. The Brazilian side supports China in hosting the BRICS "China Year" next year and stands ready to strengthen coordination and cooperation with China at the United Nations and the World Artificial Intelligence Cooperation Organization, Lula said. (Xinhua)
+
+Edited by Altis Wong
+
+
+---
 ### City thrash Bradford to reach English League Cup semis
 
 *2026-12-16 07:34*
@@ -965,25 +985,5 @@ November surge helps visitor numbers surge past 2025
 The Tourism Board said cumulative visitor arrivals for the first 11 months of the year reached nearly 50.5 million. File photo: RTHK
 
 The Hong Kong Tourism Board on Monday that visitor arrivals hit 4.65 million in November – an 11 percent increase year on year. This brought cumulative arrivals for the first 11 months of the year up 12 percent to nearly 50.5 million, which surpassed the total for all of last year, it said. Secretary for Culture, Sports and Tourism Rosanna Law has said Hong Kong hosted 49.9 million visitor arrivals last year. The board said last month's growth in arrivals was mainly driven by mainland and long-haul markets. Despite overall challenges faced in short-haul markets, individual markets still recorded growth, it said, adding that the SAR saw rising arrivals from Singapore, Malaysia and India thanks to both school and public holidays there. “A series of major concerts, sporting events and international meetings, incentives, conventions and exhibitions (Mice) events held throughout the month, together with a strong festive winter atmosphere across the city and an exciting line-up of activities, further enhanced Hong Kong’s appeal as a travel destination,” it said. The board said it would continue to attract more visitors to the city through mega events, Mice tourism and festive celebrations.
-
-Edited by Tony Sabine
-
-
----
-### UK accuses Russia of cyberattack on energy sector
-
-*2026-12-14 16:49*
-
-added by RTHK
-
-UK accuses Russia of cyberattack on energy sector
-
-2026-12-14 HKT 16:49
-
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881472_1_20261214164941.jpg?w=1200&ssl=1&quality=75" alt="British PM Andy Burnham says his government was 'almost certain' Russia's security services launched cyber attacks on the UK energy sector. Photo: Reuters"></div>
-
-British PM Andy Burnham says his government was 'almost certain' Russia's security services launched cyber attacks on the UK energy sector. Photo: Reuters
-
-Britain on Monday accused Russia of being behind a cyberattack on Britain's energy sector in June, as it announced sanctions against Moscow's FSB security services. British Prime Minister Andy Burnham's office said in a statement the FSB "almost certainly carried out an offensive cyber-attack against a target in Britain's energy sector". The attack was "the first known of its kind by the Russian state against the UK", the statement said. The impact was "limited", it said, and at no point threatened the country's energy supply. London attributed the targeting of its energy sector to the the FSB's Centre 16. The same Russian unit was behind an offensive cyber operation against Poland's energy grid in December 2025, it added. "The UK has sanctioned FSB Centre 16 in response. The government also took immediate action following the attack, to brief energy sector CEOs on what they need to do to protect their systems," the statement said. According to the UK government Russia is continuing to target the UK, European partners and Nato allies who support Ukraine through "hybrid activity including cyber, sabotage, arson, information manipulation and targeted lethal operations". "Russian aggression doesn't stop at Ukraine's borders. This cyber-attack on our energy sector shows the lengths the Kremlin is willing to go to," Burnham said in the statement. "We will not tolerate state-backed attacks on our critical infrastructure or on our allies," he added. Moscow's embassy in London said Russia had "no plans, reasons or intentions to attack the UK". The allegations comes as warnings also grow worldwide about cybersecurity risks as advances in AI reveal vulnerabilities in online systems. (Agencies)
 
 Edited by Tony Sabine

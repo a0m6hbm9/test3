@@ -1,8 +1,88 @@
-### 'Unsophisticated' hackers blamed by police for spate of NSW attacks
+### Pool shut after complaints of 'chemical burns' to kids and bleached swimmers
+
+*2026-12-16 02:29｜Sandy Powell*
+
+A Tasmanian council has temporarily closed a public pool after parents complained of children suffering rashes and sore eyes, with one mum posting a before-and-after image of a bathing suit she says has been bleached of colour.
+
+標籤：Public Health
+
+
+---
+### Breaking: Man re-arrested over boat crash that killed wife and AFL player's mother
+
+*2026-12-16 02:16*
+
+A man who allegedly skippered a boat that crashed and killed his wife and her friend, the mother of a West Coast Eagles footballer, is re-arrested and charged with manslaughter two years after his trial was abandoned.
+
+標籤：Crime、Accidents and Emergency Incidents、Marine Incidents
+
+
+---
+### Breaking: Nicky Winmar guilty of strangling ex-girlfriend in Melbourne hotel room
+
+*2026-12-16 02:07｜Olivia Jenkins*
+
+Disgraced AFL great Nicky Winmar has been found guilty of strangling his ex-girlfriend during a drunken tirade in a hotel in Docklands last year.
+
+標籤：Courts、Assault
+
+
+---
+### Paula Duncan shares the year that changed the course of her life
+
+*2026-12-16 02:00｜Adelaide Miller*
+
+The Australian TV star, who won seven Logies for her role in Cop Shop, reflects on how profound heartbreak and grief invited forgiveness into her life and marriage.
+
+標籤：Family and Relationships
+
+
+---
+### Man faces 29 manslaughter charges over 2010 New Zealand mining disaster
+
+*2026-12-16 01:47*
+
+The man, who has not been named, was arrested overseas on Tuesday and is awaiting extradition to New Zealand, police say.
+
+標籤：Law, Crime and Justice、Workplace Accidents and Incidents
+
+
+---
+### Tassal leaves salmon pens empty at Okehampton Bay due to warming waters
+
+*2026-12-16 01:45｜Jano Gibson*
+
+Tassal confirms it will not farm fish at its salmon pens at Okehampton Bay on Tasmania's east coast this summer due to fish health risks caused by warmer waters.
+
+標籤：Fishing and Aquaculture Industry、Climate Change
+
+
+---
+### SA government commits $103m loan to complete golf course upgrade
+
+*2026-12-16 01:43｜Shannon Pearce*
+
+Adelaide Oval will take over management of the North Adelaide Golf Course and receive $103 million to deliver a new two-storey clubhouse and driving range.
+
+標籤：Urban Development and Planning、Golf、State and Territory Government
+
+
+---
+### Police seize 400kg of cocaine found stowed in walls of a cargo ship
+
+*2026-12-16 01:37*
+
+Three people have been arrested — including a Sunshine Coast woman and Philippines national — and police have not ruled more arrests.
+
+標籤：Drug Offences
+
+
+---
+### Police blame 'unsophisticated' hackers for spate of NSW attacks
 
 *2026-12-16 00:57｜Miriah Davis*
 
-Authorities have warned due to AI the frequency and scale of data breaches by cyber attackers had significantly increased in NSW and across the country.
+Authorities warn that due to AI, the frequency and scale of data breaches by cyber attackers has significantly increased in NSW and across the country.
 
 標籤：Cyber Crime、State and Territory Government
 
@@ -18,7 +98,7 @@ A fire that broke out on Tuesday has scorched nearly 400 hectares east of Tumut,
 
 
 ---
-### Vietnam approves Trump Tower days before signing US trade deal
+### 'Conflict of interest' questions hang over Trump's new trade deal
 
 *2026-12-16 00:48｜Doug Dingwall and Patrick Martin*
 
@@ -82,7 +162,7 @@ US President Donald Trump says he is open to AI guardrails, provided Chinese Pre
 
 *2026-12-16 00:04｜Monty Jacka*
 
-Two commercial cray fishermen are airlifted to hospital after their boat suffers mechanical problems and is dashed against a cliff.
+Two commercial cray fishermen had to "fight for their lives" after their boat suffered mechanical problems and was dashed against a cliff.
 
 標籤：Marine Incidents
 
@@ -92,7 +172,7 @@ Two commercial cray fishermen are airlifted to hospital after their boat suffers
 
 *2026-12-15 23:58*
 
-Donald Trump said Volodymyr Zelenskyy should step down, adding: "Let him do it."
+Donald Trump says Volodymyr Zelenskyy should step down, adding: "Let him do it."
 
 標籤：Unrest, Conflict and War、World Politics、Government and Politics
 
@@ -165,83 +245,3 @@ Many of the female members of this club had never picked up a drill or saw befor
 The Federal Aviation Authority is investigating if misty and rainy weather was a factor.
 
 標籤：Air Incidents
-
-
----
-### Person arrested after pro-Palestinian protesters block Melbourne road
-
-*2026-12-15 22:13*
-
-One person glued themselves to the roof of a truck which blocked the Montague Street exit ramp, leading to delays and detours for commuters.
-
-標籤：Protests and Demonstrations
-
-
----
-### ICE officer charged with second-degree murder over death of Alex Pretti
-
-*2026-12-15 22:12*
-
-Prosecutors allege the officers shot the intensive care nurse eight times in a five-second span while he was restrained by at least two other officers.
-
-標籤：Immigration、Crime、Law, Crime and Justice
-
-
----
-### Care service fears closure after NDIS price reductions
-
-*2026-12-15 21:55｜Ruby Littler*
-
-Disability service providers fear an NDIS pricing model set to roll out on January 1 will result in the closure of businesses and less personalised care for clients.
-
-標籤：Disability Access、Disabilities
-
-
----
-### No traffic lights between Victoria and Queensland with bypass set to open
-
-*2026-12-15 21:54｜Samuel O'Brien, Claire Simmonds, and Nakita Jager*
-
-The completion of a $2.2 billion project makes Coffs Harbour the final place between Brisbane and Melbourne to be bypassed by a major highway.
-
-標籤：Roads、Infrastructure、Road Trips
-
-
----
-### Minister says new data centres will get priority if they meet 'expectations'
-
-*2026-12-15 21:19｜Keane Bourke*
-
-The data centre industry and its opponents are demanding more clarity after the WA government released a set of "expectations" for the sector.
-
-標籤：Data Centres、Data Privacy、Information Technology Industry、State and Territory Government、State and Territory Parliament、Infrastructure Policy、Government and Politics
-
-
----
-### Popular Olympics events could be dropped for Brisbane games under new framework
-
-*2026-12-15 21:08｜Georgie Hewson and Jessica Black*
-
-The first 38 of 47 IOC-proposed disciplines are being recommended to the IOC Session for inclusion in the Brisbane 2032 Olympic program. Here's the list.
-
-標籤：Olympic Games
-
-
----
-### NT accused of being 'frightened' of 'genuine dialogue' on child protection
-
-*2026-12-15 20:52｜Roxanne Fitzgerald*
-
-Australia's National Indigenous Children's Commissioner is among leading experts who have been blocked from providing feedback on the NT government's latest proposed changes to child protection laws.
-
-標籤：Children、State and Territory Government、Human Rights
-
-
----
-### More people with heat-related illness in SA hospitals
-
-*2026-12-15 20:32｜Natarsha Kallios*
-
-South Australian hospitals have seen almost double the number of patients struck down by heat in recent weeks as parts of the state continue to swelter through a severe heatwave.
-
-標籤：Heatwaves、Weather

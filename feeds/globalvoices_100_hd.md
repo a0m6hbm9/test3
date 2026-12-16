@@ -4,7 +4,7 @@
 
 基礎設施受損、災民生計中斷、援助透明度飽受質疑，在在都讓重建災區、恢復公共服務，以及幫助災民重拾生計的工作變得更加艱困， ──對於近期遭遇洪災的尼泊爾社區來說，眼前的復原之路還很漫長。
 
-<div align="center"><img src="https://i3.wp.com/globalvoices.org/wp-content/uploads/2026/10/IMG_8663.webp?w=1200&ssl=1&quality=75" alt="塔迪河（Tadi River）沿岸的住宅／怒瓦闊特縣（Nuwakot）德維加特（Devighat）／攝於 2026 年 10 月 7 日（照片由作者提供）"></div><p align="center"><em>塔迪河（Tadi River）沿岸的住宅／怒瓦闊特縣（Nuwakot）德維加特（Devighat）／攝於 2026 年 10 月 7 日（照片由作者提供）</em></p>
+<div align="center"><img src="https://i3.wp.com/globalvoices.org/wp-content/uploads/2026/10/IMG_8663-1200x675.webp?w=1200&ssl=1&quality=75" alt="塔迪河（Tadi River）沿岸的住宅／怒瓦闊特縣（Nuwakot）德維加特（Devighat）／攝於 2026 年 10 月 7 日（照片由作者提供）"></div><p align="center"><em>塔迪河（Tadi River）沿岸的住宅／怒瓦闊特縣（Nuwakot）德維加特（Devighat）／攝於 2026 年 10 月 7 日（照片由作者提供）</em></p>
 
 圖為怒瓦闊特縣德維加特村，塔迪河畔的民宅／攝於 2026 年 10 月 7 日（照片由作者提供；經授權使用）
 
@@ -1606,7 +1606,7 @@ DRC： 牙買加的農業活動是由化學公司負責的。幾乎每個星期�
 
 在泰國，青年學生也發起了民主運動，決心不讓軍方繼續干政。回顧 2023 年在野陣營所取得的 勝利 ，在很大程度上要歸功於年輕人願意挺身而出，持續呼籲政府恢復公開選舉、重回民主法治；他們不但透過網路組織街頭抗議，也透過網路來放大要求改革的聲量。泰國政府仗著有軍方撐腰，打壓起批評的聲音是 毫不手軟 ，但由年輕人所主導的反抗運動也並未因此停歇。
 
-<div align="center"><img src="https://i3.wp.com/globalvoices.org/wp-content/uploads/2024/03/Cambdia2.jpg?w=1200&ssl=1&quality=75" alt="Mong Palatino"></div><p align="center"><em>Mong Palatino</em></p>
+<div align="center"><img src="https://globalvoices.org/wp-content/uploads/2024/03/Cambdia2-800x450.jpg" alt="Mong Palatino"></div><p align="center"><em>Mong Palatino</em></p>
 
 2022 年二月，作者在一場於柬埔寨所舉行的和平會議中發表演說（照片來自 Karlos Manlupig，經許可使用）
 
@@ -1752,7 +1752,7 @@ Firi Rahman：我現在還住在奴隸島。這個專案已經停了一陣子，
 
 你知道在美國廣受歡迎的墨西哥經典小吃「醃豬肉塔可餅」，其實和中東頗有淵源嗎？
 
-<div align="center"><img src="https://i3.wp.com/globalvoicesonline.org/wp-content/uploads/2015/05/5682149811_68db0db2dc_o.jpg?w=1200&ssl=1&quality=75" alt="Tacos al pastor from Carmela's Mexican Restaurant in Beaumont, Texas. Credit: Randy Edwards/CC BY-NC-ND 2.0"></div><p align="center"><em>Tacos al pastor from Carmela&#x27;s Mexican Restaurant in Beaumont, Texas. Credit: Randy Edwards/CC BY-NC-ND 2.0</em></p>
+<div align="center"><img src="https://i3.wp.com/globalvoicesonline.org/wp-content/uploads/2015/05/5682149811_68db0db2dc_o-800x471.jpg?w=1200&ssl=1&quality=75" alt="Tacos al pastor from Carmela's Mexican Restaurant in Beaumont, Texas. Credit: Randy Edwards/CC BY-NC-ND 2.0"></div><p align="center"><em>Tacos al pastor from Carmela&#x27;s Mexican Restaurant in Beaumont, Texas. Credit: Randy Edwards/CC BY-NC-ND 2.0</em></p>
 
 德州 Carmela 墨西哥餐廳的醃豬肉塔可餅（圖片來自：Randy Edwards／CC BY-NC-ND 2.0）
 
@@ -2776,7 +2776,7 @@ Why do we have to see this poster [Editor's note: the poster reads “we want br
 
 「公民科學」的概念，就是鼓勵未經訓練的社會大眾〔一起投入科學活動〕，來協助專業團隊達成他們的研究目標；這些民眾可以參與的任務也是相當多元，比方說：在美國航太總署的「 特徵獵人 」計畫中，他們就在資料分析方面幫了大忙；在「 看見鬣蜥 」的計畫裡，他們也在瀕危物種的數量統計中起到了作用；有時候，他們也會協助收集樣本 ── 收集塑膠碎片的活動，便是這樣的例子。我總認為，如果可以從宏觀的角度去看事情、再搭配生活中的在地實踐，那麼便可以期待最好的結果 ── 因為你在拯救地球的同時，也可以造福鄉里。我在我任職的科學中心負責推動這項有關塑膠碎片的公民科學計畫時，也是這樣想的。
 
-<div align="center"><img src="https://i3.wp.com/globalvoices.org/wp-content/uploads/2022/07/Fot.-Michal-Karmelita-4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/globalvoices.org/wp-content/uploads/2022/07/Fot.-Michal-Karmelita-4-800x600.jpg?w=1200&ssl=1&quality=75"></div>
 
 公民科學的參與者是尋找塑膠碎片的重要助力（攝影：Michał Karmelita／經許可使用）
 
@@ -3702,7 +3702,7 @@ At the international level, democracies are being weakened by the asymmetry betw
 
 *2022-04-01 06:00｜更新：2022-12-25 14:37｜Arzu Geybullayeva*
 
-<div align="center"><img src="https://i3.wp.com/globalvoices.org/wp-content/uploads/2022/03/IMG_1652.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://globalvoices.org/wp-content/uploads/2022/03/IMG_1652.png"></div>
 
 伊斯坦堡：「俄人反戰」慈善音樂會（照片由作者提供）
 

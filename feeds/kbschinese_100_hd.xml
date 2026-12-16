@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://world.kbs.co.kr/chinese/index.htm</id>
   <title><![CDATA[KBS World 韓國廣播公司中文新聞]]></title>
-  <updated>2026-12-16T10:26:42+00:00</updated>
+  <updated>2026-12-16T10:56:19+00:00</updated>
   <author>
     <name>KBS World 韓國廣播公司中文新聞</name>
   </author>
@@ -10,6 +10,23 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/world.kbs.co.kr.ico</icon>
   <subtitle>KBS World 韓國廣播公司中文新聞 自動轉載 ─ 授權：版權屬韓國廣播公司（KBS）及公眾</subtitle>
+  <entry>
+    <id>https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91567</id>
+    <title><![CDATA[李在明19日将在迈阿密与特朗普举行会谈 为就任总统以来第四次]]></title>
+    <updated>2026-12-16T10:56:19+00:00</updated>
+    <content type="html"><![CDATA[<p>韩国国际广播电台报道：为出席二十国集团（G20）领导人峰会而访问美国的韩国总统李在明将于当地时间18日（韩国时间19日上午）在迈阿密与美国总统特朗普举行首脑会谈。韩国国家安保室室长魏圣洛15日在迈阿密市区的新闻中心举行记者会时公布了上述消息。这是李在明就任总统以来举行的第 ...
+</p>
+<p>《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
+</p>
+<hr/>
+<p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
+</p>
+<p align="center"><img alt="《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌" loading="lazy" src="https://i3.wp.com/worldimg.kbs.co.kr/src/images/tmusic/261113092425_59.jpg?w=1200&amp;ssl=1&amp;quality=75"/>
+</p>]]></content>
+    <link href="https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91567"/>
+    <summary><![CDATA[韩国国际广播电台报道：为出席二十国集团（G20）领导人峰会而访问美国的韩国总统李在明将于当地时间18日（韩国时间19日上午）在迈阿密与美国总统特朗普举行首脑会谈。韩国国家安保室室长魏圣洛15日在迈阿密市区的新闻中心举行记者会时公布了上述消息。这是李在明就任总统以来举行的第 ...]]></summary>
+    <published>2026-12-16T10:56:19+00:00</published>
+  </entry>
   <entry>
     <id>https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91566</id>
     <title><![CDATA[韩防长：韩美同盟应迎来新起点 美防长：致力于推进同盟现代化]]></title>
@@ -164,23 +181,6 @@
     <published>2026-12-15T15:05:27+00:00</published>
   </entry>
   <entry>
-    <id>https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91557</id>
-    <title><![CDATA[韩国产业通商部长官金正官：美国或上调关税 须化解有关误解]]></title>
-    <updated>2026-12-16T00:56:19.864785+00:00</updated>
-    <content type="html"><![CDATA[<p>韩国国际广播电台报道：韩国产业通商部长官金正官15日就美国可能进一步上调关税一事表示，美方的主张中有需要讨论的部分，也有存在误解的部分，这些问题需要得到解决。金正官当天上午赴美访问前在仁川国际机场对记者表示，对于美国贸易代表办公室（USTR）近期保留将关税上调至25%空间的做法， ...
-</p>
-<p>《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
-</p>
-<hr/>
-<p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
-</p>
-<p align="center"><img alt="《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌" loading="lazy" src="https://i3.wp.com/worldimg.kbs.co.kr/src/images/tmusic/261113092425_59.jpg?w=1200&amp;ssl=1&amp;quality=75"/>
-</p>]]></content>
-    <link href="https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91557"/>
-    <summary><![CDATA[韩国国际广播电台报道：韩国产业通商部长官金正官15日就美国可能进一步上调关税一事表示，美方的主张中有需要讨论的部分，也有存在误解的部分，这些问题需要得到解决。金正官当天上午赴美访问前在仁川国际机场对记者表示，对于美国贸易代表办公室（USTR）近期保留将关税上调至25%空间的做法， ...]]></summary>
-    <published>2026-12-15T14:43:48+00:00</published>
-  </entry>
-  <entry>
     <id>https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91516</id>
     <title><![CDATA[北韩再次向东海发射弹道导弹 连续两天进行军事挑衅]]></title>
     <updated>2026-12-16T00:56:19.864785+00:00</updated>
@@ -232,10 +232,10 @@
     <published>2026-12-10T16:07:17+00:00</published>
   </entry>
   <entry>
-    <id>https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91556</id>
-    <title><![CDATA[韩国2026年汽车安全评价结果公布 起亚赛图斯、奥迪A6、宝马iX3获一级]]></title>
+    <id>https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91557</id>
+    <title><![CDATA[韩国产业通商部长官金正官：美国或上调关税 须化解有关误解]]></title>
     <updated>2026-12-16T00:56:19.864785+00:00</updated>
-    <content type="html"><![CDATA[<p>韩国国际广播电台报道：韩国政府15日公布了今年10款国内外车型的汽车安全评价结果。起亚赛图斯（Seltos）等3款车型被评为最安全的汽车。韩国国土交通部和韩国交通安全公团汽车安全研究院15日发布了2026年汽车安全评价结果。本次评价以10款国内外车型为对象，涵盖碰撞安全性 ...
+    <content type="html"><![CDATA[<p>韩国国际广播电台报道：韩国产业通商部长官金正官15日就美国可能进一步上调关税一事表示，美方的主张中有需要讨论的部分，也有存在误解的部分，这些问题需要得到解决。金正官当天上午赴美访问前在仁川国际机场对记者表示，对于美国贸易代表办公室（USTR）近期保留将关税上调至25%空间的做法， ...
 </p>
 <p>《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
 </p>
@@ -244,42 +244,8 @@
 </p>
 <p align="center"><img alt="《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌" loading="lazy" src="https://i3.wp.com/worldimg.kbs.co.kr/src/images/tmusic/261113092425_59.jpg?w=1200&amp;ssl=1&amp;quality=75"/>
 </p>]]></content>
-    <link href="https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91556"/>
-    <summary><![CDATA[韩国国际广播电台报道：韩国政府15日公布了今年10款国内外车型的汽车安全评价结果。起亚赛图斯（Seltos）等3款车型被评为最安全的汽车。韩国国土交通部和韩国交通安全公团汽车安全研究院15日发布了2026年汽车安全评价结果。本次评价以10款国内外车型为对象，涵盖碰撞安全性 ...]]></summary>
-    <published>2026-12-15T14:29:37+00:00</published>
-  </entry>
-  <entry>
-    <id>https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91555</id>
-    <title><![CDATA[执政阵营组建“曹喜大弹劾追诉委员团” 国民力量党发起“上班路反弹劾舆论战”]]></title>
-    <updated>2026-12-16T00:56:19.864785+00:00</updated>
-    <content type="html"><![CDATA[<p>韩国国际广播电台报道：围绕弹劾大法院院长曹喜大事宜，韩国朝野之间争夺主导权的较量仍在继续。共同民主党（简称“民主党”）加紧准备弹劾审判，并正式展开舆论攻势；国民力量党则称，要让民众了解弹劾的不当性，并在上班路上与市民接触。民主党公布了曹喜大弹劾审判的国会弹劾追诉委员团名单 ...
-</p>
-<p>《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
-</p>
-<hr/>
-<p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
-</p>
-<p align="center"><img alt="《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌" loading="lazy" src="https://i3.wp.com/worldimg.kbs.co.kr/src/images/tmusic/261113092425_59.jpg?w=1200&amp;ssl=1&amp;quality=75"/>
-</p>]]></content>
-    <link href="https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91555"/>
-    <summary><![CDATA[韩国国际广播电台报道：围绕弹劾大法院院长曹喜大事宜，韩国朝野之间争夺主导权的较量仍在继续。共同民主党（简称“民主党”）加紧准备弹劾审判，并正式展开舆论攻势；国民力量党则称，要让民众了解弹劾的不当性，并在上班路上与市民接触。民主党公布了曹喜大弹劾审判的国会弹劾追诉委员团名单 ...]]></summary>
-    <published>2026-12-15T14:04:25+00:00</published>
-  </entry>
-  <entry>
-    <id>https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91554</id>
-    <title><![CDATA[二十国集团领导人峰会开幕 美中元首并排而坐 就关税各抒己见]]></title>
-    <updated>2026-12-16T00:56:19.864785+00:00</updated>
-    <content type="html"><![CDATA[<p>韩国国际广播电台报道：二十国集团（G20）领导人第二十一次峰会当地时间14日在美国佛罗里达州迈阿密开幕。在美中两国贸易休战将于下月到期之际，并排而坐的美国总统特朗普和中国国家主席习近平在关税问题上发出不同声音，显示出两国立场存在分歧。特朗普在自己名下的佛罗里达度假村迎接二 ...
-</p>
-<p>《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
-</p>
-<hr/>
-<p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
-</p>
-<p align="center"><img alt="《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌" loading="lazy" src="https://i3.wp.com/worldimg.kbs.co.kr/src/images/tmusic/261113092425_59.jpg?w=1200&amp;ssl=1&amp;quality=75"/>
-</p>]]></content>
-    <link href="https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91554"/>
-    <summary><![CDATA[韩国国际广播电台报道：二十国集团（G20）领导人第二十一次峰会当地时间14日在美国佛罗里达州迈阿密开幕。在美中两国贸易休战将于下月到期之际，并排而坐的美国总统特朗普和中国国家主席习近平在关税问题上发出不同声音，显示出两国立场存在分歧。特朗普在自己名下的佛罗里达度假村迎接二 ...]]></summary>
-    <published>2026-12-15T13:40:40+00:00</published>
+    <link href="https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91557"/>
+    <summary><![CDATA[韩国国际广播电台报道：韩国产业通商部长官金正官15日就美国可能进一步上调关税一事表示，美方的主张中有需要讨论的部分，也有存在误解的部分，这些问题需要得到解决。金正官当天上午赴美访问前在仁川国际机场对记者表示，对于美国贸易代表办公室（USTR）近期保留将关税上调至25%空间的做法， ...]]></summary>
+    <published>2026-12-15T14:43:48+00:00</published>
   </entry>
 </feed>

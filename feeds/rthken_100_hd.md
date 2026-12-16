@@ -1,3 +1,23 @@
+### Xi willing to deepen ties with Brazil on AI, minerals
+
+*2026-12-16 10:13｜Nazvi Careem*
+
+added by RTHK
+
+Xi willing to deepen ties with Brazil on AI, minerals
+
+2026-12-16 HKT 10:13
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881722_1_20261216092045.jpg?w=1200&ssl=1&quality=75" alt="President Xi Jinping speaks at the G20 Leaders' Summit in Miami, Florida. Photo: Reuters"></div>
+
+President Xi Jinping speaks at the G20 Leaders' Summit in Miami, Florida. Photo: Reuters
+
+President Xi Jinping said on Tuesday that China is willing to deepen cooperation with Brazil in artificial intelligence (AI), critical minerals, satellite communications and finance. Xi made the remarks while meeting with Brazilian President Luiz Inacio Lula da Silva on the sidelines of the 21st G20 Summit held in Miami, the United States. He congratulated Lula again on his re-election as Brazilian president. China-Brazil relations have made leapfrog progress in recent years, evolving from a comprehensive strategic partnership to a community with a shared future, Xi said. Political mutual trust between the two countries has grown stronger, mutually beneficial cooperation has yielded more fruitful results, and the two sides have worked closely together on major issues concerning world peace and stability, he said. Consolidating and developing China-Brazil relations is the aspiration of the two peoples, a necessity for their respective development, and a shared expectation of the Global South, Xi said. The two sides should promote the building of a China-Brazil community with a shared future to new heights and open up broader prospects for all-round strategic cooperation between the two countries, he added. China stands ready to work with Brazil to continue leveraging the roles of the China-Brazil high-level coordination and cooperation commission and the synergy mechanism between the two countries' development strategies, jointly advance the implementation of a batch of long-term and directional institutional arrangements, and deepen cooperation in key areas such as AI, critical minerals, satellite communications and finance, Xi said. Noting that China-Brazil ties carry global, strategic and long-term significance, he urged both sides to continue standing firmly on the right side of history, jointly practice true multilateralism, play a greater role in safeguarding the common interests of all developing countries, and promote the development of a more just and equitable global governance system. For his part, Lula said that Brazil-China relations have made significant progress through the joint efforts of both sides. Lula said that during his new term, he is committed to further consolidating bilateral relations, strengthening cooperation in trade, finance, science and technology, AI and health, deepening people-to-people exchanges, and giving full play to the role of the Brazil-China high-level coordination and cooperation commission. Lula congratulated Xi on successfully chairing the China-Russia-US summit in Shenzhen, during which important consensus was reached on promoting sound interactions between major countries. The Brazilian side supports China in hosting the BRICS "China Year" next year and stands ready to strengthen coordination and cooperation with China at the United Nations and the World Artificial Intelligence Cooperation Organization, Lula said. (Xinhua)
+
+Edited by Altis Wong
+
+
+---
 ### City thrash Bradford to reach English League Cup semis
 
 *2026-12-16 07:34*
@@ -1931,19 +1951,3 @@ Mable Chan says bus fare hikes 'difficult but needed'
 Kowloon Motor Bus, Citybus and New Lantao Bus will raise fares starting January 3. File photo: RTHK
 
 Secretary for Transport and Logistics Mable Chan described the upcoming bus fare increases as a difficult but necessary step to keep operators financially viable and services stable. Kowloon Motor Bus, Citybus and New Lantao Bus will raise fares by 7.3 percent to nine percent starting January 3. Speaking on a television programme on Saturday, Chan said passenger numbers had not shown clear growth and that two years of wage increases and higher fuel costs had left bus companies under financial pressures. "If fares are not reasonably adjusted at an appropriate time, you will see them facing in the coming year or two a situation where they cannot make ends meet," she said. "This will also greatly affect bus companies’ investment in maintaining stable, reliable and efficient service performance in the future as well as affect the public’s riding experience." Chan said handling fare increase applications has always made for relatively difficult decisions. "When we consider them, especially looking ahead, we very much hope to have some changes and optimisation in a broader direction," she said. Regarding suggestions that a fuel fund be set up for bus companies, or that a fuel surcharge adjustable up or down be levied, Chan pointed out that the government had already implemented a Franchised Bus Toll Exemption Fund - a financial account maintained by each franchised bus operator to hold money saved from government tunnel and road toll waivers. "If bus companies’ routes pass through some tolled tunnels or trunk roads, the tunnel fees we collect are placed with their respective bus companies," she said. "In fact, in the past, when handling bus companies’ fare increase applications, when we approved an increase, we would first use this toll-exemption fund to provide relief and reduction, as well as play a role in stabilising fare increases." She also urged the companies to expand non-fare revenue, such as developing more sightseeing routes and subletting depot charging facilities to other commercial vehicles for daytime charging.
-
-
----
-### Two die in 'targeted' gun attack at Milwaukee mosque
-
-*2026-12-12 12:36*
-
-added by RTHK
-
-Two die in 'targeted' gun attack at Milwaukee mosque
-
-2026-12-12 HKT 12:36
-
-A 19-year-old man armed with multiple weapons and wearing ballistic armour with a swastika on it shot and killed one person and injured a second outside of a Milwaukee mosque in a “targeted attack” on the Muslim community, police said. The suspect wounded one person and fatally shot another in a parking lot outside the Milwaukee Islamic Dawah Center on Friday before he was shot by an observer and died of his injuries, Milwaukee police chief Jeffrey Norman said. Authorities have identified the shooter as Kaiden Fitterer. The attack occurred during Friday afternoon prayers. Ahmed Quereshi, a board member of the Islamic Society of Milwaukee, said over 200 people typically attend the weekly gathering, which features a sermon, or khutbah, followed by a congregational prayer. A document created before the attack by a writer identifying himself as Fitterer contains a litany of race-based grievances over what the man says are demographic changes in the United States harming the “white race”/ Fitterer, who writes that he grew up in rural Wisconsin, said he planned the attack for months and had quietly quit his job, been stockpiling weapons and planned to livestream his attack. The suspect had multiple firearms, Norman said. Authorities said they were aware of a video posted to social media purporting to show the shooting. The video begins with the person inside a car putting on a body camera and then driving and parking on a street near the mosque. The person gets out of the vehicle carrying a rifle. The shooter fires several times at someone sitting outside the mosque and then quickly moves to the front of the mosque and fires more rounds at an another person, who tries to take cover behind a brick column. Shortly after, the shooter falls to the ground and groans. Until the stream ends, people can be heard frantically calling for passersby to call 911. Norman called the person who shot the suspect “heroic,” saying they protected others from harm. Quereshi said the Dawah Center is one of the oldest mosques in the county. About half of the congregants at the centre, located on the north side of Milwaukee, are African-American, he said. Wisconsin governor-elect David Crowley, who lives in Milwaukee where he currently serves as county executive, said in a statement that he was “keeping the victims, their families, and the entire community” in his prayers. He also thanked first responders for their “swift response.” Police were increasing patrols at mosques across the country in response to the shooting, including in San Diego, where two teenagers shot and killed three people at a mosque earlier this year. (AP)
-
-Edited by Robert Kemp

@@ -1,3 +1,27 @@
+### eClass遭網攻 司警促各校審視使用情況
+
+*2026-12-16 06:03｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe686f01db34926b7881959197487ae3e.jpg&q=75"></div>
+
+(澳門電台消息) 司法警察局發出緊急提示，指出廣泛應用於中小學及幼稚園的校園綜合管理與電子學習平台“eClass”證實遭受惡意網絡攻擊，建議本澳各校立即審視校內系統使用情況。如正使用“eClass”系統，應即時暫停使用，直至系統開發商完成全面修復並確認安全後，才可重新啟用。同時校方應密切留意系統異常狀況，加強日常網絡安全防護。
+
+司警局將持續透過“學校安全聯絡網”與教育界保持緊密溝通與合作，共同維護校園及網絡安全的良好環境。倘若校方發現網絡系統異常、懷疑遭到網絡攻擊或需要技術支援，可致電報案熱線 993 或網絡安全事故預警及應急中心熱線 2833 9999 聯繫。 (鄭家賜 梁舒婷)
+
+
+---
+### 薛仲明賴文威任國安委副秘書長
+
+*2026-12-16 08:48｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F40a8d302dab359e3333275759cc8363c.jpg&q=75"></div>
+
+(澳門電台消息) 行政長官批示，指定司法警察局局長薛仲明當然兼任維護國家安全委員會秘書處副秘書長，另以定期委任方式委任賴文威全職擔任國安委秘書處副秘書長，助理秘書長由保安司司長辦公室顧問許秋雲兼任，3人任期均自本月(12月) 20日起，而賴文威和許秋雲為期1年。
+
+賴文威 2003年進入司法警察局任職，至 2022年擔任副局長，2024年起擔任督察，今年 (2026年) 7月起任督察長。 (梁舒婷 葉永貞)
+
+
+---
 ### eClass受網攻 司警建議各校審視使用情況
 
 *2026-12-16 07:03｜澳廣視 TDM（澳門廣播電視）*
@@ -8,27 +32,31 @@
 
 
 ---
+### 意見倡研特色夜經濟引客留澳過夜
+
+*2026-12-16 09:58｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F555b84b880a99a722a6d8195e39050e5.jpg&q=75"></div>
+
+(澳門電台消息) 本台時事節目《澳門講場》探討澳門特色夜經濟。出席的旅遊企業協會副理事長胡玉沛稱，要延長旅客留澳時間，將“過客”變成過夜客，現時很多境外旅行社仍將澳門包裝成訪港期間一天遊自費選項，有需要建立澳門夜間項目印象，令旅客主動留澳過夜。他亦建議在不擾民的情況下，研究規劃夜遊東望洋燈塔，從而帶動周邊地區夜間經濟。
+
+街總片區發展中心副總監蔡志成表示，中心過去 1年聯同政府部門和企業推動六大片區，與休企合作辦 1,100場活動，已累積 100萬人次參與，中心已了解每個片區基本合適發展的內容，明年將硬件改善為主，活動舉辦為副的方式，逐步完善場地硬體配套及公共指示。
+
+餐飲業聯合商會副理事長馮健富提到，今年美食節入場人數及總營業額均有提升，16歲至 25歲的高中生及大學生佔總客量超過 6成，證明美食節已由過往以家庭為主的嘉年華發展為年青人需求的活動，又稱若要在社區發展夜經濟，需要得到政府支持及居民體諒。
+
+離島社諮委梁銘恩表示，近年演唱會經濟對離島區的居民及城市轉變帶來挑戰，又指官也街衍生環境衛生問題及影響民居，認為政府可善用周邊閒置地，令居民生活和旅遊發展之間取得平衡。 (鄭裕華 黃秀英 葉永貞)
+
+
+---
 ### 週末起降溫 下週一料低見9℃
 
 *2026-12-16 08:24｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/c4500ff63446553d5dc9da54efc8aedf.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fc4500ff63446553d5dc9da54efc8aedf.jpg&q=75"></div>
 
 (澳門電台消息) 氣象局預料受東北季風補充影響，本澳今日起至週五 (16至18日)以多雲為主及間中有雨，早晚天氣清涼，氣溫乎介 14°C至 20°C。展望一道冷鋒將於週末抵達華南沿岸，週六稍後雨勢漸轉頻密，氣溫下降，最低溫 12℃。
 
 氣象局預測下週初受冬季季風影響，本澳天氣寒冷，風勢頗大及天色好轉。澳門回歸紀念日 (20日)最低溫降至 10℃，下週一 (21日)進一步降至最低 9℃，冬至 (22日)回升至最低 12℃。(鄭家賜 梁舒婷)
-
-
----
-### eClass遭網攻 司警促各校審視使用情況
-
-*2026-12-16 06:03｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e686f01db34926b7881959197487ae3e.jpg?w=1200&ssl=1&quality=75"></div>
-
-(澳門電台消息) 司法警察局發出緊急提示，指出廣泛應用於中小學及幼稚園的校園綜合管理與電子學習平台“eClass”證實遭受惡意網絡攻擊，建議本澳各校立即審視校內系統使用情況。如正使用“eClass”系統，應即時暫停使用，直至系統開發商完成全面修復並確認安全後，才可重新啟用。同時校方應密切留意系統異常狀況，加強日常網絡安全防護。
-
-司警局將持續透過“學校安全聯絡網”與教育界保持緊密溝通與合作，共同維護校園及網絡安全的良好環境。倘若校方發現網絡系統異常、懷疑遭到網絡攻擊或需要技術支援，可致電報案熱線 993 或網絡安全事故預警及應急中心熱線 2833 9999 聯繫。 (鄭家賜 梁舒婷)
 
 
 ---
@@ -72,29 +100,19 @@
 
 
 ---
-### 薛仲明賴文威任國安委副秘書長
+### 習近平:中方願同巴西深化重點合作
 
-*2026-12-16 08:48｜澳廣視 TDM（澳門廣播電視）*
+*2026-12-16 08:51｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/40a8d302dab359e3333275759cc8363c.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fed0bbe91650047768d9062d2b0b5a42b.jpg&q=75"></div>
 
-(澳門電台消息) 行政長官批示，指定司法警察局局長薛仲明當然兼任維護國家安全委員會秘書處副秘書長，另以定期委任方式委任賴文威全職擔任國安委秘書處副秘書長，助理秘書長由保安司司長辦公室顧問許秋雲兼任，3人任期均自本月(12月) 20日起，而賴文威和許秋雲為期1年。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1291b59b1d06da601a3b0b7cb55f1f07.jpg&q=75"></div>
 
-賴文威 2003年進入司法警察局任職，至 2022年擔任副局長，2024年起擔任督察，今年 (2026年) 7月起任督察長。 (梁舒婷 葉永貞)
+(澳門電台消息) 國家主席習近平在邁阿密出席 20國集團峰會期間會見巴西總統盧拉，稱中方願同巴方深化人工智能、關鍵礦產、衛星通信、金融等重點合作。
 
+習近平再次祝賀盧拉當選連任巴西總統，指出中巴關係近年實現從全面戰略夥伴到命運共同體的跨越式發展，雙方政治互信更牢固，互利合作成果更豐碩，就事關世界和平穩定的重大問題緊密協作。習近平強調，中巴要繼續堅定站在歷史正確一邊，共同踐行真正的多邊主義，為維護廣大發展中國家共同利益發揮更大作用，推動構建更公正合理的全球治理體系。
 
----
-### 習近平:堅定合作信心讓智能技術安全普惠
-
-*2026-12-16 06:46｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/38774c1c785842ead30cf2ea040af31e.jpg?w=1200&ssl=1&quality=75"></div>
-
-(澳門電台消息) 在美國邁阿密舉行的 20國集團(G20)峰會閉幕。國家主席習近平在第 2天會議上，圍繞“能源富足”和“創新”議題發表重要講話。
-
-習近平指出，當前國際能源格局深度調整，機遇和挑戰交織疊加。20國集團應當堅持多措並舉，合力實現全球能源共享富足的美好願景，包括大力提高能源可及性；切實維護能源安全；穩步推進能源轉型；積極開展礦產合作。他稱，中國已建成全球最大可再生能源體系和最完整清潔能源產業鏈，願同各方持續加強全球能源合作。
-
-習近平又稱，智能技術發展為世界提供機遇，也帶來挑戰。中國主張人工智能應秉持以人為本、向上向善理念，確保始終成為人類的可控可信工具，有利於生產力發展和社會進步、提高人民生活水平及世界和平穩定。各方要堅定合作信心，堅持互利共贏，讓智能技術安全、可靠、普惠，更好造福全人類。 (梁舒婷 鄭家賜)
+盧拉表示，會致力在新任期進一步鞏固巴中關係，緊密合作及密切人文交流，充分發揮巴中高層協調與合作委員會作用。 (鄭家賜 梁舒婷)
 
 
 ---
@@ -102,7 +120,7 @@
 
 *2026-12-14 14:36｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/95c71bfb93f333d58f144f04458a8556.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F95c71bfb93f333d58f144f04458a8556.png&q=75"></div>
 
 係瞓唔好定情緒警號？打破標籤快求助！
 
@@ -114,19 +132,65 @@
 
 
 ---
-### 習近平:中方願同巴西深化重點合作
+### 教青局建議使用eClass系統學校啟應變機制
 
-*2026-12-16 08:51｜澳廣視 TDM（澳門廣播電視）*
+*2026-12-16 10:15｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/ed0bbe91650047768d9062d2b0b5a42b.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F4c06a65c75c698146268a53d80ef4797.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/1291b59b1d06da601a3b0b7cb55f1f07.jpg?w=1200&ssl=1&quality=75"></div>
+(澳門電台消息) 校園綜合管理與電子學習平台eClass遭惡意網絡攻擊，教育及青年發展局建議正使用校本eClass系統的學校啟動應變機制，包括需採取預防性下線措施；採用其他途徑與家長保持聯繫和處理校務工作。
 
-(澳門電台消息) 國家主席習近平在邁阿密出席 20國集團峰會期間會見巴西總統盧拉，稱中方願同巴方深化人工智能、關鍵礦產、衛星通信、金融等重點合作。
+教青局稱，在知悉eClass系統遭受惡意攻擊後，已即時向服務供應商了解最新情況，並請服務供應商採取相應措施；同時與本澳非高等教育學校保持溝通，提醒各校留意有否異常登入、存取或操作情況，妥善保存相關記錄。
 
-習近平再次祝賀盧拉當選連任巴西總統，指出中巴關係近年實現從全面戰略夥伴到命運共同體的跨越式發展，雙方政治互信更牢固，互利合作成果更豐碩，就事關世界和平穩定的重大問題緊密協作。習近平強調，中巴要繼續堅定站在歷史正確一邊，共同踐行真正的多邊主義，為維護廣大發展中國家共同利益發揮更大作用，推動構建更公正合理的全球治理體系。
+教青局呼籲家長和學生亦需提高警覺，如收到可疑電郵、短訊或超連結，切勿隨意點擊或提供個人資料。(鄭家賜 葉永貞)
 
-盧拉表示，會致力在新任期進一步鞏固巴中關係，緊密合作及密切人文交流，充分發揮巴中高層協調與合作委員會作用。 (鄭家賜 梁舒婷)
+
+---
+### 港澳在延安設青少年愛國主義教育基地
+
+*2026-12-16 10:11｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff9fe0e94136ea14627b26bf02f86b429.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F2366a0d16f07f642c3c84b3bf260d135.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F52b023290d437b57c2edb98c193a9041.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F538a529c7043a9d8a5ffe35d69e81d93.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F8bba4d4ded7f3cc48f04ac37ac133809.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F685fd5811c48e14cd809bf36d6219a4c.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd0754420bc82075424382de6948ca3fe.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fdbf6a8931239d3504efe6fd01bfa9b04.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F5d7fd7cd58453c67a8b6eaffffd500e5.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F578d6413745f05fab6509087245d3329.jpg&q=75"></div>
+
+(澳門電台消息) 澳門及香港特區政府在內地設立第 2個“港澳青少年愛國主義教育基地”，在陝西省延安革命紀念館舉行揭牌儀式，澳門青年看祖國陝西省參訪研習團、香港青少年代表等共 100多人出席。
+
+澳門社會文化司司長柯嵐致辭表示，這個基地為愛國主義教育搭建起又一重要平台，將充分用好這一教育平台，組織更多澳門居民、特別是青少年，走進陝西、延安，重溫歷史、感悟精神力量，築牢愛國愛澳精神根基。她又稱，將進一步深化與內地及香港在愛國主義教育方面的交流合作，豐富載體、共享資源，引導廣大青少年堅定理想信念、勇擔時代使命，把個人追求融入國家發展大局，為強國建設、民族復興貢獻澳門力量。
+
+陝西省委常委、延安市委書記王海鵬致辭表示，將建好用好教育基地這個平台，不斷豐富研學內容，讓更多港澳青年走進延安、親近祖國，增進對中華民族、中國共產黨和社會主義制度的認同。
+
+中央港澳工作辦公室副主任、國務院港澳事務辦公室副主任章冬梅致辭稱，基地設立具有十分重要意義，希望港澳與陝西省及延安市共同做好組織參訪、宣傳教育等學生研學活動，讓廣大港澳青少年來有所獲、學有所悟。(陳彩新於陝西延安報道)
+
+
+---
+### 澤連斯基稱如能停戰願下台及不再參選
+
+*2026-12-16 09:53｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F266e592c97d3f13d77def4dcd39a24c1.jpg&q=75"></div>
+
+(澳門電台消息) 烏克蘭總統澤連斯基稱，若有助於結束與俄羅斯的戰事，他願意下台且不再尋求連任。
+
+俄羅斯總統普京早前在邁阿密舉行的 20國集團領導人峰會發表視像講話，指烏克蘭需有合法政府，才能簽署任何和平條約。澤連斯基的 5年任期原本於 2024年結束，但烏克蘭禁止戰時大選。澤連斯基接受外電專訪時稱，舉行選舉需要至少停火 60至 90天，強調若他下台有助於結束戰事，他準備好隨時離任，並承諾永不參選。他同時強調，烏克蘭需要美國提供的安全保障，才能避免戰火重燃。
+
+澤連斯基又稱，已拒絕美國總統特朗普提議到莫斯科與普京商討結束戰事，但願意在任何中立國家與普京會面。 (鄭家賜 梁舒婷)
 
 
 ---
@@ -134,7 +198,7 @@
 
 *2026-12-16 07:50｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/04dee3c432d759e7f51f0807d3da3b61.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F04dee3c432d759e7f51f0807d3da3b61.jpg&q=75"></div>
 
 (澳門電台消息) 國家主席習近平在邁阿密同美國總統特朗普舉行會晤，是中美元首年內第 4次會晤。
 
@@ -146,9 +210,9 @@
 
 *2026-12-16 07:26｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/a8a9c7a7fde1c0941eeb867ca049a9a4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa8a9c7a7fde1c0941eeb867ca049a9a4.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/42792d039799d9f79353d6117fb09313.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F42792d039799d9f79353d6117fb09313.jpg&q=75"></div>
 
 (澳門電台消息) 一連 2天在美國邁阿密舉行的 20國集團(G20)峰會閉幕，英國正式接棒成為新任輪值主席國。會議發表巴西拒絕簽署的《多拉爾宣言》，內容涵蓋促進全球經濟增長、能源、創新及貿易。
 
@@ -162,7 +226,7 @@
 
 *2026-12-16 07:20｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/48a1a361ebb8ea36820b379040875994.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F48a1a361ebb8ea36820b379040875994.jpg&q=75"></div>
 
 (澳門電台消息) 中國常駐聯合國代表傅聰在紐約聯合國總部舉行的人工智能主題會議上代表“全球治理之友小組”作共同發言，建議構建負責任的人工智能治理體系。
 
@@ -192,11 +256,25 @@
 
 
 ---
+### 習近平:堅定合作信心讓智能技術安全普惠
+
+*2026-12-16 06:46｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F38774c1c785842ead30cf2ea040af31e.jpg&q=75"></div>
+
+(澳門電台消息) 在美國邁阿密舉行的 20國集團(G20)峰會閉幕。國家主席習近平在第 2天會議上，圍繞“能源富足”和“創新”議題發表重要講話。
+
+習近平指出，當前國際能源格局深度調整，機遇和挑戰交織疊加。20國集團應當堅持多措並舉，合力實現全球能源共享富足的美好願景，包括大力提高能源可及性；切實維護能源安全；穩步推進能源轉型；積極開展礦產合作。他稱，中國已建成全球最大可再生能源體系和最完整清潔能源產業鏈，願同各方持續加強全球能源合作。
+
+習近平又稱，智能技術發展為世界提供機遇，也帶來挑戰。中國主張人工智能應秉持以人為本、向上向善理念，確保始終成為人類的可控可信工具，有利於生產力發展和社會進步、提高人民生活水平及世界和平穩定。各方要堅定合作信心，堅持互利共贏，讓智能技術安全、可靠、普惠，更好造福全人類。 (梁舒婷 鄭家賜)
+
+
+---
 ### 3旬鐵騎士疑自炒送院搶救
 
 *2026-12-16 06:02｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/7565754fb0f5287d2101b3dc7ee69a89.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F7565754fb0f5287d2101b3dc7ee69a89.jpg&q=75"></div>
 
 (澳門電台消息) 羅理基博士大馬路近皇家金堡酒店有電單車懷疑自炒，消防稱，年約 30歲男駕駛者受傷，送院搶救。
 
@@ -208,7 +286,7 @@
 
 *2026-12-16 00:05｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/89061cb383c61926c0291dd858517eae.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F89061cb383c61926c0291dd858517eae.jpg&q=75"></div>
 
 (澳門電台消息) 央視報導，國家主席習近平在美國邁阿密，出席 20國集團 (G20)領導人第二十一次峰會第二階段會議。(黃彩嬋 林智文)
 
@@ -238,7 +316,7 @@
 
 *2026-12-15 23:47｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/888554c11d1c35560d6d5ac55759c720.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F888554c11d1c35560d6d5ac55759c720.jpg&q=75"></div>
 
 (澳門電台消息) 安徽省防災減災救災委員會週二 (15日)維持對全省 16個市的低溫雨雪冰凍災害四級響應，下撥省級禦寒物資 1.3萬件。各地提前轉移避險 700人，27個縣 (市、區)停課，累計投入鏟雪除冰人員 23.4萬人次、裝備 1.22萬台套，撒布融雪物資 9,492噸。
 
@@ -340,7 +418,7 @@
 
 *2026-12-15 23:11｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/27ea26b1200bdd04781619f4e7754cca.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F27ea26b1200bdd04781619f4e7754cca.jpg&q=75"></div>
 
 (澳門電台消息) 第四次全國農業普查工作視頻會議召開，中共中央政治局委員、國務院副總理劉國中出席會議並講話。他強調，高質量完成第四次全國農業普查任務，為推進鄉村全面振興、加快農業農村現代化提供有力支撐。
 
@@ -352,7 +430,7 @@
 
 *2026-12-15 21:54｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e4973b49484dc4b88c06ac73e0e96fb4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe4973b49484dc4b88c06ac73e0e96fb4.jpg&q=75"></div>
 
 (澳門電台消息) 韓國的全民人工智能 (AI)服務 推出啟用首日便出現故障，包括答案生成有誤、信息搜索功能失靈、訪問不暢、卡頓等。
 
@@ -364,23 +442,23 @@
 
 *2026-12-15 21:50｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/d68771ddbe3d75e4e14b9849f1bb8994.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd68771ddbe3d75e4e14b9849f1bb8994.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e8dad8bcf6e3ab48f93b5b1f3ed4ea8f.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe8dad8bcf6e3ab48f93b5b1f3ed4ea8f.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/212052fb215239dc780eab6bd50fd38b.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F212052fb215239dc780eab6bd50fd38b.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/dbc19029f2421d94d58e92916f90b67b.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fdbc19029f2421d94d58e92916f90b67b.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/03238f86cc88d9739e9867146101663d.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F03238f86cc88d9739e9867146101663d.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/86905bc41bdf76605b8ac65b0d0d9bb9.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F86905bc41bdf76605b8ac65b0d0d9bb9.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e4e01f4b2cd9ecbdc4df389e0ba9f2a3.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe4e01f4b2cd9ecbdc4df389e0ba9f2a3.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/194ba07306c6a13229ca0981f8252c70.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F194ba07306c6a13229ca0981f8252c70.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e8207f3ea9797f632930f8ecb85ad407.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe8207f3ea9797f632930f8ecb85ad407.jpg&q=75"></div>
 
 (澳門電台消息) 理工大學公布最新 5年發展計劃( 2026-2030)，以“一個目標、兩大戰略、三大抓手、十大舉措”為行動綱領，未來 5年總體目標為初步實現文、理、工協同發展，快速提升國際學術影響力，成為融入和服務國家發展大局、助力澳門經濟適度多元發展的戰略力量。
 
@@ -392,13 +470,13 @@
 
 *2026-12-15 21:08｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/256dcafbea0a44dff7403383babef386.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F256dcafbea0a44dff7403383babef386.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/93f9c22b0cbd1a46caa0567665ce2cc0.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F93f9c22b0cbd1a46caa0567665ce2cc0.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/103b14de755a212fcad53233424e924f.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F103b14de755a212fcad53233424e924f.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/265271d716e9346fd58cf03dc1e35190.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F265271d716e9346fd58cf03dc1e35190.jpg&q=75"></div>
 
 (澳門電台消息) 無人機科技創新精英賽，多個項目舉行決賽，其中培道中學於無人機足球 200空心杯組取得季軍，冠軍則由寧波的隊伍奪得。
 
@@ -410,7 +488,7 @@
 
 *2026-12-15 20:45｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/52576eab1fc983c979db48f38852b36a.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F52576eab1fc983c979db48f38852b36a.jpg&q=75"></div>
 
 (澳門電台消息) 耶路撒冷市中心 1棟高層建築發生火災，53名被困人員全部獲救，其中 28人受傷。
 
@@ -426,7 +504,7 @@
 
 *2026-12-15 20:30｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/c603a3fac9248b1d3d24dedeae655aef.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fc603a3fac9248b1d3d24dedeae655aef.jpg&q=75"></div>
 
 (澳門電台專稿) 加拿大有機構確認，1種本土鳥類由於商業捕獵，已全球滅絶，是當地 1個多世紀以來首次出現這類情況，機構再次呼籲社會關注自然生態並採取行動保護頻危物種。請點擊收聽鄭婉英報道。
 
@@ -436,7 +514,7 @@
 
 *2026-12-15 20:28｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/c36185a057d31688efc1e0ebcf63f659.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fc36185a057d31688efc1e0ebcf63f659.jpg&q=75"></div>
 
 (澳門電台消息) 文化界聯合總會舉行交流分享會，學習貫徹中共二十屆五中全會精神，以及中國文聯第十二次全國代表大會、中國作協第十一次全國代表大會精神，近百人出席。
 
@@ -452,7 +530,7 @@
 
 *2026-12-15 19:39｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/a6969c7835d7c37a66042895f4494fbc.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa6969c7835d7c37a66042895f4494fbc.jpg&q=75"></div>
 
 (澳門電台消息) 泰國政府將向通過所有渠道入境泰國的外國遊客，收取每人 450泰銖旅遊入境費。遊客 30天內如多次出入境只需繳納 1次費用，同時可享受旅遊保險。
 
@@ -466,7 +544,7 @@
 
 *2026-12-15 19:13｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f11500d8f331f26d673bce473c7b1da4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff11500d8f331f26d673bce473c7b1da4.jpg&q=75"></div>
 
 (澳門電台消息) 議員陳禮祺在書面質詢中，關注本澳應對網絡安全威脅的能力，促請政府說明未來如何加強跨部門協作，建議推出針對人工智能新型網攻的行業合規指引，以及強化與香港及大灣區相關部門的網安情報通報機制。
 
@@ -673,67 +751,3 @@ NBA，費城七十六人作客101比133不敵奧蘭多魔術，錄得四連敗�
 本澳出現首宗墮入假冒銀行低息貸款騙局，一名本澳男長者損失約80萬澳門元。
 
 司警發言人何偉樂：“接到一個自稱是銀行貸款部高階經理的來電，表示可以向事主提供低息貸款的服務。要求事主登入一個網址，輸入他的個人資料，進行身份驗證程式，同時亦要求事主按照指示，進行一些手機銀行的轉帳操作。事主感到有關的申請手續步驟有可疑，而他致電相關銀行查詢後，發現這個銀行根本沒有推出過低息貸款服務，而事主經檢查他的銀行戶口，發現在12月12日，有兩筆金額，分別是9萬9千元和68萬1千的港元被轉走。”
-
-
----
-### 葡超：賓菲加 3-2 巴加
-
-*2026-12-15 19:00｜澳廣視 TDM（澳門廣播電視）*
-
-葡萄牙超級足球聯賽，賓菲加主場3比2險勝巴加，取得七連勝，繼續排積分榜次席
-
-紅衫的賓菲加繼續追趕榜首的波爾圖，主場對巴加力爭全取3分，上半場23分鐘，舒積達普在右路突破，窄角度勁射入網，賓菲加領先1比0，排第六的巴加，換邊後搶回不少攻勢，這球組織流暢，由柏奧域陀完成最後一腳，扳平1比1，賓菲加近兩輪都大勝4比0，累積攻入38球，是聯賽攻擊力最強的球隊，很快又有進帳，艾卓華利巧妙擺脫防守球員，面對門將一射破門，主隊再度領先，但巴加依然是難纏的對手，賀達的遠射角度和力度都具備，射成2比2，不過勝利都是屬於賓菲加，補時的最後1分鐘，佩斯天安尼試射一腳，門將方迪斯撲出不遠，柏連拿門前補中上演絕殺，最終賓菲加主場3比2擊敗巴加，取得七連勝，落後榜首的波爾圖3分，繼續排次席
-
-
----
-### 梁傑財案17歲疑犯將以成年人身份受審
-
-*2026-12-15 19:00｜澳廣視 TDM（澳門廣播電視）*
-
-美國紐約華裔移民梁傑財遭圍毆致死案，其中被控謀殺的17歲疑犯否認控罪，法官裁定他要以成年人身份受審，案件將於明年2月開審，期間他需繼續還押。
-
-當地周一紐約布魯克林地區法院就被控二級謀殺的17歲疑犯加迪斯特案件管轄權歸屬舉行聽證會，庭上播放了梁傑財遇襲當天片段，控方指加迪斯特是最先挑釁和追出車廂毆打梁傑財的人，在案中擔當核心角色。
-
-不過辯方否認指控，又指造成梁傑財致命傷的是犯案時只有12歲的疑犯，因此要求將加迪斯特移交家事法庭審理。
-
-法官聽取控辯雙方陳詞後，認為有足夠證據顯示加迪斯特是案中核心人物，裁定將案件留在紐約州最高法院的青少年法庭，按成年人刑事程序處理。
-
-相信是梁傑財的家屬都有到法庭旁聽，而代表梁傑財家屬的律師指，梁傑財被追打的過程全部被拍攝下來，成為有力證據。
-
-同案的15歲女疑犯同日在布魯克林家事法庭應訊，被裁定繼續還押候審。
-
-至於時僅12歲的疑犯則由家事法庭審理。
-
-
----
-### 意見倡緊跟國家步伐落實中央部署
-
-*2026-12-15 18:57｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/453109cdf878a33ad3625d7c12f753bf.jpg?w=1200&ssl=1&quality=75"></div>
-
-(澳門電台消息) 特區政府舉行中共二十屆五中全會精神宣講會，約 620名社會各界人士出席。
-
-全國政協常委、立法會副主席何潤生會後受訪時稱，五中全會為澳門“一國兩制”的行穩致遠提供堅實後盾。澳門必須緊跟國家發展大局的步伐，在推動經濟適度多元、澳琴一體化及改善民生等方面，將中央的部署真正落到實處。
-
-澳區全國人大代表、中華教育會監事長陳虹表示，會將今次宣講會的核心要義帶入校園，向青少年做好宣講工作，加強青少年的家國情懷教育，深化他們對憲法和基本法的理解等，帶領青少年融入國家發展大局。
-
-澳區全國人大代表、立法議員何敬麟稱，五中全會提出要持續推進全面從嚴治黨，透過不斷優化黨內結構與做事作風，堅決打擊貪腐，讓他對黨和國家的發展充滿信心。(蔡宛凌 黃翠婷)
-
-
----
-### 近快達樓建行人天橋 十字路口週四起臨時交管
-
-*2026-12-15 18:56｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/dd9d3e9d92ab3085b41bca2e61315f42.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/7b72cc2a3392817f06f226ffce36ff51.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/4cf0116258c04488ff653dc540f92e41.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/53e945f28926eb44bfe3b586fa0ac63a.jpg?w=1200&ssl=1&quality=75"></div>
-
-(澳門電台消息) 筷子基北灣近快達樓的沙梨頭北街和俾若翰街週四至週六(17至 19日)臨時交管，配合行人天橋建造工程的行車道瀝青刨鋪、設置標線及標誌工作。
-
-其中俾若翰街與沙梨頭北街交界、介乎俾若翰街與青洲街之間的一段沙梨頭北街部分時段有限度通車。巴士方面，1A、26A及 32巴士路線於週六上午 8時至晚上 8時調整服務。 (何霆軒 葉永貞)

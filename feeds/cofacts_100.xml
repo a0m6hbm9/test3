@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title><![CDATA[Cofacts 真的假的]]></title>
-  <updated>2026-12-16T00:04:07.655000+00:00</updated>
+  <updated>2026-12-16T01:39:10.186000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,19 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/cofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/2hy2j19dfvwse</id>
+    <title><![CDATA[https://youtube.com/shorts/szSSjN-Pfa4?si=-2So1BIDLDc7BufP]]></title>
+    <updated>2026-12-16T01:39:10.186000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>https://youtube.com/shorts/szSSjN-Pfa4?si=-2So1BIDLDc7BufP
+</p>]]></content>
+    <link href="https://cofacts.tw/article/2hy2j19dfvwse"/>
+    <summary><![CDATA[https://youtube.com/shorts/szSSjN-Pfa4?si=-2So1BIDLDc7BufP]]></summary>
+    <published>2026-12-16T01:39:10.186000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/1f6cuk4c9l4pq</id>
     <title><![CDATA[黃Ｏ耘您好，玉山人壽保單號碼1778****0133之保險費通知單，請詳https://esunlife.co/ncsr/a/k08diq]]></title>
@@ -1872,18 +1885,5 @@
     <link href="https://cofacts.tw/article/39wotit4ug9ek"/>
     <summary><![CDATA[https://www.facebook.com/share/v/1eCXp7uxWK/]]></summary>
     <published>2026-12-15T00:26:50.817000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/coe6vldwziio</id>
-    <title><![CDATA[https://youtube.com/shorts/hee_ofja7Qw?si=7z6oN30VrU4LqbV9]]></title>
-    <updated>2026-12-15T00:14:33.435000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>https://youtube.com/shorts/hee_ofja7Qw?si=7z6oN30VrU4LqbV9
-</p>]]></content>
-    <link href="https://cofacts.tw/article/coe6vldwziio"/>
-    <summary><![CDATA[https://youtube.com/shorts/hee_ofja7Qw?si=7z6oN30VrU4LqbV9]]></summary>
-    <published>2026-12-15T00:14:33.435000+00:00</published>
   </entry>
 </feed>

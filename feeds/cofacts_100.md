@@ -1,3 +1,11 @@
+### https://youtube.com/shorts/szSSjN-Pfa4?si=-2So1BIDLDc7BufP
+
+*2026-12-16 01:39｜Cofacts 真的假的（社群查核資料）*
+
+https://youtube.com/shorts/szSSjN-Pfa4?si=-2So1BIDLDc7BufP
+
+
+---
 ### 黃Ｏ耘您好，玉山人壽保單號碼1778****0133之保險費通知單，請詳https://esunlife.co/ncsr/a/k08diq
 
 *2026-12-16 00:04｜Cofacts 真的假的（社群查核資料）*
@@ -1439,11 +1447,3 @@ https://www.facebook.com/share/v/16aq31qKqZT/?mibextid=wwXIfr
 *2026-12-15 00:26｜Cofacts 真的假的（社群查核資料）*
 
 https://www.facebook.com/share/v/1eCXp7uxWK/
-
-
----
-### https://youtube.com/shorts/hee_ofja7Qw?si=7z6oN30VrU4LqbV9
-
-*2026-12-15 00:14｜Cofacts 真的假的（社群查核資料）*
-
-https://youtube.com/shorts/hee_ofja7Qw?si=7z6oN30VrU4LqbV9

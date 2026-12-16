@@ -718,7 +718,7 @@ Annie Lab reviewed Egyptian news reporting and formal communication material dis
 
 Aviation records do not confirm a jetliner incident matching the video’s description. The clip was made using an AI tool.
 
-<div align="center"><img src="https://i3.wp.com/annielab.org/wp-content/uploads/2026/09/20260806_plane-crash-cover.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F09%2F20260806_plane-crash-cover.png&q=75"></div>
 
 A viral X post published in Hindi on Aug. 5 claimed that a passenger plane was forced to make an emergency landing on a highway after an in-flight emergency in the U.S. state of Georgia.
 
@@ -738,11 +738,11 @@ Its caption falsely said a Boeing aircraft had overshot a runway in Atlanta, Geo
 
 We have identified multiple signs of AI generation, including physical impossibilities, visual distortions, and inconsistent lighting and shadows.
 
-<div align="center"><img src="https://i3.wp.com/annielab.org/wp-content/uploads/2026/09/20260806_plane-crash-1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F09%2F20260806_plane-crash-1.jpg&q=75"></div>
 
 During the alleged crash landing, the aircraft’s right landing gear bends unnaturally.
 
-<div align="center"><img src="https://i3.wp.com/annielab.org/wp-content/uploads/2026/09/20260806_plane-crash-2.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F09%2F20260806_plane-crash-2.jpg&q=75"></div>
 
 The aircraft’s windows vary in shape and size along the fuselage.
 
@@ -750,7 +750,7 @@ The aircraft’s windows vary in shape and size along the fuselage.
 
 From 0:05 to 0:07, the aircraft’s left wing appears to be positioned to strike a nearby roadside sign, but neither the wing nor the sign shows visible damage after the supposed impact.
 
-<div align="center"><img src="https://i3.wp.com/annielab.org/wp-content/uploads/2026/09/20260806_plane-crash-4.png?w=1200&ssl=1&quality=75" alt="The road sign in the viral video (left) has a different width-to-height ratio from the official standard (right) specified in the Manual on Uniform Traffic Control Devices."></div><p align="center"><em>The road sign in the viral video (left) has a different width-to-height ratio from the official standard (right) specified in the Manual on Uniform Traffic Control Devices.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F09%2F20260806_plane-crash-4.png&q=75" alt="The road sign in the viral video (left) has a different width-to-height ratio from the official standard (right) specified in the Manual on Uniform Traffic Control Devices."></div><p align="center"><em>The road sign in the viral video (left) has a different width-to-height ratio from the official standard (right) specified in the Manual on Uniform Traffic Control Devices.</em></p>
 
 The traffic sign on the right side of the highway resembles a Type 3 Right Object Marker (OM3-R) used in the United States.
 
@@ -762,7 +762,7 @@ A standard Type 3 Object Marker is a vertical rectangle measuring 12 by 36 inche
 
 However, the sign in the video appears wider and closer to a 1:2 width-to-height ratio, suggesting that it may be an inaccurately generated element.
 
-<div align="center"><img src="https://i3.wp.com/annielab.org/wp-content/uploads/2026/09/20260806_plane-crash-5.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F09%2F20260806_plane-crash-5.jpg&q=75"></div>
 
 From 0:08 to 0:09, the aircraft disappears entirely after the explosion. In a real crash, aircraft debris would typically remain visible through the smoke.
 
@@ -772,7 +772,7 @@ We find the steady camera framing also implausible. A bystander near a crashing 
 
 This camera angle resembles other AI-generated plane crash videos ( here and here ).
 
-<div align="center"><img src="https://i3.wp.com/annielab.org/wp-content/uploads/2026/09/20260806_plane-crash-6.png?w=1200&ssl=1&quality=75" alt="Hive AI detection result for the viral video"></div><p align="center"><em>Hive AI detection result for the viral video</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F09%2F20260806_plane-crash-6.png&q=75" alt="Hive AI detection result for the viral video"></div><p align="center"><em>Hive AI detection result for the viral video</em></p>
 
 A Hive AI detector analysis (archived here ) assessed the video as likely AI-generated and suggested that it may have been created using Sora 2, OpenAI’s video-generation model. The result is consistent with other videos uploaded by the same creator.
 
