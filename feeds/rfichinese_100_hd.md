@@ -254,7 +254,7 @@ Aivres Systems与浪潮集团存在股权关系。在浪潮集团2023年被美�
 
 *2026-12-16 14:34｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/020b8dae-e6c1-11ee-a196-005056bfb2b6/w:1280/p:16x9/img-default-RFI.jpg?w=1200&ssl=1&quality=75"></div>
 
 （法新社台北16日电） 台日双边经贸合作取得新进展，台湾日本关系协会会长谢长廷与日本台湾交流协会会长隅修三，今天下午在东京签署台日经济架构协议（EFA），确立经济韧性与创新、数位贸易等5大优先合作领域，双方同意加强半导体、AI等领域合作。
 
@@ -302,7 +302,7 @@ Aivres Systems与浪潮集团存在股权关系。在浪潮集团2023年被美�
 
 *2026-12-16 12:36｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/020b8dae-e6c1-11ee-a196-005056bfb2b6/w:1280/p:16x9/img-default-RFI.jpg?w=1200&ssl=1&quality=75"></div>
 
 （法新社马尼拉16日电） 菲律宾副总统萨拉．杜特蒂（Sara Duterte）弹劾案今天在参议院进行审理，控辩双方律师将于明天提出结辩，随后将由参议员就弹劾案进行投票，决定她的政治前途。
 
@@ -3540,7 +3540,7 @@ SpF在其最新的虫媒病毒周报中指出：“随着冬季环境条件的�
 
 *2020-11-23 07:50｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/020b8dae-e6c1-11ee-a196-005056bfb2b6/w:1280/p:16x9/img-default-RFI.jpg?w=1200&ssl=1&quality=75"></div>
 
 发表时间： 23/11/2020 - 08:50
 
@@ -3568,7 +3568,7 @@ SpF在其最新的虫媒病毒周报中指出：“随着冬季环境条件的�
 
 *2020-11-23 07:20｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/020b8dae-e6c1-11ee-a196-005056bfb2b6/w:1280/p:16x9/img-default-RFI.jpg?w=1200&ssl=1&quality=75"></div>
 
 （法新社华盛顿22日电） 美国总统川普竞选阵营今天宣布，不再与律师鲍尔（Sidney Powell）合作。
 

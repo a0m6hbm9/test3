@@ -1154,9 +1154,9 @@ WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F13%2Fkt1.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F13%2Fvh.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/13/vh.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F13%2Fct1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/13/ct1.jpg?w=800&ssl=1&quality=75"></div>
 
 
 ---
@@ -1430,7 +1430,7 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 越南政府副总理黎进珠一同参加会见。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F12%2Fct1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/12/ct1.jpg?w=800&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F11%2Fchu-tich-pham-hoang-son-tiep-doanh-nghiep-dai-loan-4.jpg&q=75"></div>
 
@@ -1518,7 +1518,7 @@ SLP是东南亚工业和物流基础设施开发商，为现代生产业和供�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F11%2Fkt.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F10%2Fkt.jpg&q=35"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/10/kt.jpg?w=800&ssl=1&quality=60"></div>
 
 標籤：SLP在北宁市开工建设一座占地12.7万平方米的双层厂房项目
 
@@ -1610,7 +1610,7 @@ MViSTA是一套连接越南、泰国、马来西亚和新加坡的国际海底�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F09%2Ftt.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F09%2Fkt1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/09/kt1.jpg?w=800&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F09%2Fxh6.jpg&q=75"></div>
 
@@ -1818,11 +1818,11 @@ MViSTA是一套连接越南、泰国、马来西亚和新加坡的国际海底�
 
 与此同时，该部门还将与各乡、坊人民委员会协调，核查橙子、柚子、青枣和番石榴的种植面积，指导符合条件和标准的组织及个人申请颁发种植区代码。从而，逐步推动种植区域标准化，为产品服务国内市场及出口创造条件。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F11%2F30%2Fkt1-copy-1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/11/30/kt1-copy-1.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F11%2F30%2Fkt-copy-1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/11/30/kt-copy-1.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F11%2F30%2F4-w7a6511-bo-truong-bo-cong-thuong-le-manh-hung-lam-viec-voi-thanh-pho-bac-ninh-bac-ninh-cong-thuong-thu-hut-dau-tu-ha-tang-dien.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/11/30/4-w7a6511-bo-truong-bo-cong-thuong-le-manh-hung-lam-viec-voi-thanh-pho-bac-ninh-bac-ninh-cong-thuong-thu-hut-dau-tu-ha-tang-dien.jpg?w=800&ssl=1&quality=75"></div>
 
 標籤：北宁：7660公顷橙子、柚子、青枣和番石榴按照VietGAP标准生产
 
@@ -2428,7 +2428,7 @@ TTDI是一套用于评估各项因素和政策的指标体系，旨在衡量这�
 
 由285名运动员和56名教练员组成的北宁市体育代表团在29个比赛项目参加角逐。北宁市体育代表团所制定的目标是夺得90多枚奖牌，其中起码摘下30枚金牌，跻身本届全运会奖牌榜上前十位。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F09%2Fkt1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/09/kt1.jpg?w=800&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F09%2Fxh6.jpg&q=75"></div>
 

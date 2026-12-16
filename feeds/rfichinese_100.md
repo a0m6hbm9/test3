@@ -302,7 +302,7 @@ Aivres Systems与浪潮集团存在股权关系。在浪潮集团2023年被美�
 
 *2026-12-16 12:36｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/020b8dae-e6c1-11ee-a196-005056bfb2b6/w:1280/p:16x9/img-default-RFI.jpg?w=800&ssl=1&quality=75"></div>
 
 （法新社马尼拉16日电） 菲律宾副总统萨拉．杜特蒂（Sara Duterte）弹劾案今天在参议院进行审理，控辩双方律师将于明天提出结辩，随后将由参议员就弹劾案进行投票，决定她的政治前途。
 
@@ -1798,7 +1798,7 @@ Le président Donald Trump participe à une réunion avec le ministre saoudien d
 
 周六出版的法国各大全国性报纸的头版头条主要关注法国国内新闻。《退休、工作、住房：代际之战》是右派费加罗报关注的重点，指出半个世纪以来，法国年轻人的贫困率翻了一番，而退休人员的贫困率却下降了三分之二。总理勒科尔努刚刚宣布了一项“代际协议”。该报称：法国年轻人指责长辈让他们背上了沉重的债务，购买力也日益下降。而老年人则反驳说，自己当年既无享受现代生活的舒适，也无法环游世界，更无法获得新的社会福利。在年轻的劳动者和婴儿潮一代之间，一场代际之战正在激烈上演。随着总统大选的临近，候选人将无法回避关于代际财富公平分配的根本性辩论。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F5508ebc6-eab2-11f1-bd22-77d069279b82%2Fw%3A1024%2Fp%3A16x9%2F2026-11-27T064049Z-1774773498-RC2JJ6AQ6YTD-RTRMADP-3-CHINA-POLITICS.jpg&q=75" alt="资料照片。2024年3月11日，在中国北京人民大会堂举行的全国人民代表大会闭幕式上，上海市委书记陈吉宁从中国国家主席习近平身旁走过。"></div><p align="center"><em>资料照片。2024年3月11日，在中国北京人民大会堂举行的全国人民代表大会闭幕式上，上海市委书记陈吉宁从中国国家主席习近平身旁走过。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/5508ebc6-eab2-11f1-bd22-77d069279b82/w:1024/p:16x9/2026-11-27T064049Z-1774773498-RC2JJ6AQ6YTD-RTRMADP-3-CHINA-POLITICS.jpg?w=800&ssl=1&quality=75" alt="资料照片。2024年3月11日，在中国北京人民大会堂举行的全国人民代表大会闭幕式上，上海市委书记陈吉宁从中国国家主席习近平身旁走过。"></div><p align="center"><em>资料照片。2024年3月11日，在中国北京人民大会堂举行的全国人民代表大会闭幕式上，上海市委书记陈吉宁从中国国家主席习近平身旁走过。</em></p>
 
 资料照片。2024年3月11日，在中国北京人民大会堂举行的全国人民代表大会闭幕式上，上海市委书记陈吉宁从中国国家主席习近平身旁走过。 REUTERS - Tingshu Wang
 
@@ -3540,7 +3540,7 @@ SpF在其最新的虫媒病毒周报中指出：“随着冬季环境条件的�
 
 *2020-11-23 07:50｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/020b8dae-e6c1-11ee-a196-005056bfb2b6/w:1280/p:16x9/img-default-RFI.jpg?w=800&ssl=1&quality=75"></div>
 
 发表时间： 23/11/2020 - 08:50
 
@@ -3568,7 +3568,7 @@ SpF在其最新的虫媒病毒周报中指出：“随着冬季环境条件的�
 
 *2020-11-23 07:20｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/020b8dae-e6c1-11ee-a196-005056bfb2b6/w:1280/p:16x9/img-default-RFI.jpg?w=800&ssl=1&quality=75"></div>
 
 （法新社华盛顿22日电） 美国总统川普竞选阵营今天宣布，不再与律师鲍尔（Sidney Powell）合作。
 

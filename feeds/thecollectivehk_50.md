@@ -4,8 +4,6 @@
 
 一艘拖船上月 10 日在屯門龍鼓灘對出海面發生致命工業意外，一名船工疑遭船東自製、帶鐵勾的纜繩擊中身亡，家屬周三（16 日）要求海事處調查真相。協助家屬的工業傷亡權益會總幹事蕭倩文質疑，涉事工具並未取得合格證書，促請海事處檢視其他船隻並取締自製工具。
 
-<div align="center"><img src="http://web.archive.org/web/20261216160627im_/https://thecollectivehk.com/wp-content/uploads/2026/12/DVS06261-1024x683.jpeg"></div>
-
 53 歲的船工郭先生自少為漁民，其後轉為從事海上工作 30 多年，過往從未發生過意外。他數月前被加油船公司裁員，其後兼職受僱於涉事船公司四天，原定之後轉往另一拖船公司全職工作。
 
 大兒子後來見到涉事鐵勾，可見原本應該是筆直的部分，事後變得彎曲。
@@ -20,13 +18,9 @@
 
 蕭倩文指出，今年及去年亦有其他船上意外發生，例如涉及吊重，包括滑輪組件問題、鐵勾生銹等，以及和今次事件一樣欠缺保險裝置。她指保險裝置可在纜繩圈著滑輪、拉扯的時候，防止纜繩飛脫，「似乎我哋見到呢啲實際上操作嘅情況，都係缺少呢啲嘅保除制，正正就係反映究竟係監管不足，定係各樣嘅問題呢？呢啲我哋都係需要一個解答。」
 
-<div align="center"><img src="http://web.archive.org/web/20261216160627im_/https://thecollectivehk.com/wp-content/uploads/2026/12/DVS06292-1024x683.jpeg"></div>
-
 蕭倩文指根據相關法例，起重工具應使用合規格組件，並且須取得證書和通過檢驗。她批評事件匪而所思，反映業界存在陋習或隱患，認為海事處應立刻巡查、監管其他船隻有否使用不合規格的自製工具，不希望再有同類事件發生。
 
 她又指過往涉及海事的職安健判罰不高，曾有立法會議員及關注人士指海上職安健法例較陸上粗疏，認為必須檢討，「如果有啲嘢係唔夠嚴謹嘅時候，容易導致意外發生，我哋就應該要睇吓邊啲位要重新檢討、要重新修例。」
-
-<div align="center"><img src="http://web.archive.org/web/20261216160627im_/https://thecollectivehk.com/wp-content/uploads/2026/12/DVS06235-1024x683.jpeg"></div>
 
 蕭倩文指家屬關注有否人為操作失誤、拖船是否適合進行當日工程、使用該類纜繩和鐵勾拖動重物或船錨是否恰當、有否合資格人士批出用該類纜繩和鐵勾等，「懇請海事處盡快調查，如果發現有人違例，請海事處盡快檢控。」
 
@@ -46,7 +40,7 @@
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261216160627im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=800&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261216160627im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=800&quality=1"></div>
 
 標籤：奪命工傷
 
@@ -132,7 +126,7 @@ X 形容一邦定位「高不成、低不就」，一方面未能與大型仲裁
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261216115925im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=800&quality=1"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261216115925im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=800&quality=75"></div>
 
 標籤：一邦、調解之都
 
@@ -232,7 +226,7 @@ KPI 不達標，自 2024 年以來，律政司回覆議員查詢時，更不再�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261216045304im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=800&quality=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261216045304im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div>
 
 標籤：一邦、蘇紹聰、調解之都
 
@@ -278,7 +272,7 @@ KPI 不達標，自 2024 年以來，律政司回覆議員查詢時，更不再�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261215192507im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261215192507im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div>
 
 標籤：上訴、蔡天鳳案、鄺球
 
@@ -316,11 +310,7 @@ KPI 不達標，自 2024 年以來，律政司回覆議員查詢時，更不再�
 
 聯會要求，水務署應立即在屋苑入口安裝供水總水錶，及更換屋苑所有水標，以獲得準確用水數據；並建議分四區進行招標，目標 9 至 12 個月內完成同步維修 202 個漏水點；如失水率未達全港平均水平，則再研究及選擇滲漏嚴重區域維修。
 
-<div align="center"><img src="http://web.archive.org/web/20261214131814im_/https://thecollectivehk.com/wp-content/uploads/2026/12/LMH_0854-1024x683.jpeg"></div>
-
 錦綉花園失水問題出現多年，水務署 2021 年起要求屋苑解決，管理公司去年完成招標，選出近五億元全面換水管方案，每戶需攤分約 9 至 13 萬元，引發 爭議 ，至宏福苑大火發生後，管理公司指不具備社區共識而煞停工程。
-
-<div align="center"><img src="http://web.archive.org/web/20261214131814im_/https://thecollectivehk.com/wp-content/uploads/2026/12/LMH_0751-1024x683.jpeg"></div>
 
 水務署今年年初委託三位獨立專家，包括香港理工大學土地測量及地理空間科學系教授兼副系主任賴緯樂、香港科技大學教授兼香港科技大學（廣州）協理副校長關繼祖、國際管綫專業學會會長黃敬，展開第三方專業調查，他們今年 1 月開始調查、6 月完成實地勘察，至 12 月 8 日發表 報告 。
 
@@ -398,4 +388,4 @@ KPI 不達標，自 2024 年以來，律政司回覆議員查詢時，更不再�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261215192507im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261215192507im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div>

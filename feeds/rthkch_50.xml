@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.rthk.hk/rthk/ch/</id>
   <title>香港電台 RTHK 中文新聞</title>
-  <updated>2026-12-17T02:08:00+08:00</updated>
+  <updated>2026-12-17T03:16:00+08:00</updated>
   <author>
     <name>香港電台 RTHK 中文新聞</name>
   </author>
@@ -11,9 +11,27 @@
   <icon>https://external-content.duckduckgo.com/ip3/news.rthk.hk.ico</icon>
   <subtitle>香港電台 RTHK 中文新聞 自動轉載 ─ 授權：版權屬香港電台（RTHK）所有及公眾</subtitle>
   <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1881822-20261217.htm</id>
+    <title>外交部副部長華春瑩將再度出任新聞發言人</title>
+    <updated>2026-12-17T03:16:00+08:00</updated>
+    <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
+</p>
+<p>2026-12-17 HKT 03:16
+</p>
+<p align="center"><img alt="國務院新聞辦公室的中央國家機關和地方2027年新聞發言人名錄，外交部副部長華春瑩將再度出任新聞發言人。（港台圖片）" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881822_1_20261217025134.jpg&q=75"/>
+</p>
+<p>國務院新聞辦公室的中央國家機關和地方2027年新聞發言人名錄，外交部副部長華春瑩將再度出任新聞發言人。（港台圖片）
+</p>
+<p>國務院新聞辦公室，昨日發布中央國家機關和地方2027年新聞發言人名錄，顯示外交部副部長華春瑩，將會再度出任新聞發言人。 另外三名發言人，分別是新聞司司長毛寧、以及新聞司副司長林劍和郭嘉昆。 編輯：盧曉珊
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1881822-20261217.htm"/>
+    <summary>國務院新聞辦公室，昨日發布中央國家機關和地方2027年新聞發言人名錄，顯示外交部副部長華春瑩，將會再度出任新聞發言人。 另外三名發言人，分別是新聞司司長毛寧、以及新聞司副司長林劍和郭嘉昆。 編輯：盧曉珊</summary>
+    <published>2026-12-17T03:16:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1881818-20261217.htm</id>
     <title>以軍於敘利亞南部誤擊聯合國設施　據報最少2人喪生</title>
-    <updated>2026-12-17T02:08:00+08:00</updated>
+    <updated>2026-12-16T18:08:00+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>以軍於敘利亞南部誤擊聯合國設施 據報最少2人喪生
@@ -963,23 +981,5 @@
     <link href="https://news.rthk.hk/rthk/ch/component/k2/1881753-20261216.htm"/>
     <summary>內地股市個別發展。自動化設備、人形機器人、通信設備等股份上升；旅遊及酒店、零售、影視院線等股份向下。 上證指數反覆偏軟，收報3622點，跌5點，跌幅0.15%。 深證成份指數報10806點，升34點，升幅0.32%。 創業板指數報2359點...</summary>
     <published>2026-12-16T15:13:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1881752-20261216.htm</id>
-    <title>韓股收市升近0.6%</title>
-    <updated>2026-12-16T17:03:23.679236+00:00</updated>
-    <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
-</p>
-<p>2026-12-16 HKT 15:09
-</p>
-<p align="center"><img alt="首爾綜合指數曾跌近3%，收報5039點，升29點，升幅0.59%。（法新社資料圖片）" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881752_1_20261216150307.jpg&q=75"/>
-</p>
-<p>首爾綜合指數曾跌近3%，收報5039點，升29點，升幅0.59%。（法新社資料圖片）
-</p>
-<p>韓股低開高走。首爾綜合指數曾跌近3%，低見4862點，收市重上5000點大關，報5039點，升29點，升幅0.59%。 編輯：宋家樑
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1881752-20261216.htm"/>
-    <summary>韓股低開高走。首爾綜合指數曾跌近3%，低見4862點，收市重上5000點大關，報5039點，升29點，升幅0.59%。 編輯：宋家樑</summary>
-    <published>2026-12-16T15:09:00+08:00</published>
   </entry>
 </feed>

@@ -350,6 +350,16 @@ U-20亚洲杯将于2027年3月24日至4月10日在中国杭州举行。由贾莫
 
 
 ---
+### 马尔代夫148年来首次遭遇热带气旋
+
+*2026-12-11 11:20｜Sherzod Isayev*
+
+马尔代夫群岛预计将出现强烈热带风暴。这可能是自1878年以来袭击该群岛的最强气旋。气象学家预计最糟糕的情况将出现在12月11日。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2021%2F05%2F07%2F06%2F06%2FeGVxZ6UMkByrjHGs6bPoXAwvaqF3zhJu_low.jpg&q=75" alt="马尔代夫前总统在该国首都爆炸中受伤"></div><p align="center"><em>马尔代夫前总统在该国首都爆炸中受伤</em></p>
+
+
+---
 ### 在布哈拉地区，与会者讨论了改革的成效和未来的优先事项
 
 *2026-04-02 16:36｜Sherzod Isayev*
@@ -362,28 +372,6 @@ U-20亚洲杯将于2027年3月24日至4月10日在中国杭州举行。由贾莫
 
 
 ---
-### 乌兹别克斯坦共和国人口统计指标（数据）
-
-*2026-01-28 11:15｜Sherzod Isayev*
-
-根据国家统计委员会的数据，截至2026年1月1日，乌兹别克斯坦共和国的主要人口统计指标如下：
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F08%2F03%2F20%2F08%2FqmX8p687h2DuORGW111ho3jXJIOMIR4u_low.jpg&q=75" alt="乌兹别克斯坦国内生产总值达到1072.7万亿苏姆"></div>
-
-乌兹别克斯坦国内生产总值达到1072.7万亿苏姆
-
-
----
-### 马尔代夫148年来首次遭遇热带气旋
-
-*2026-12-11 11:20｜Sherzod Isayev*
-
-马尔代夫群岛预计将出现强烈热带风暴。这可能是自1878年以来袭击该群岛的最强气旋。气象学家预计最糟糕的情况将出现在12月11日。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2021%2F05%2F07%2F06%2F06%2FeGVxZ6UMkByrjHGs6bPoXAwvaqF3zhJu_low.jpg&q=75" alt="马尔代夫前总统在该国首都爆炸中受伤"></div><p align="center"><em>马尔代夫前总统在该国首都爆炸中受伤</em></p>
-
-
----
 ### 我国总统祝贺贾沃希尔·辛达罗夫取得历史性胜利
 
 *2026-12-11 08:20｜Sherzod Isayev*
@@ -393,6 +381,18 @@ U-20亚洲杯将于2027年3月24日至4月10日在中国杭州举行。由贾莫
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F10%2Fd70e53d487a5b31e09985f8e184bbe48_low.jpg&q=75" alt="贾沃希尔·辛达罗夫夺得国际象棋王冠，成为第19位世界冠军"></div>
 
 贾沃希尔·辛达罗夫夺得国际象棋王冠，成为第19位世界冠军
+
+
+---
+### 乌兹别克斯坦共和国人口统计指标（数据）
+
+*2026-01-28 11:15｜Sherzod Isayev*
+
+根据国家统计委员会的数据，截至2026年1月1日，乌兹别克斯坦共和国的主要人口统计指标如下：
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F08%2F03%2F20%2F08%2FqmX8p687h2DuORGW111ho3jXJIOMIR4u_low.jpg&q=75" alt="乌兹别克斯坦国内生产总值达到1072.7万亿苏姆"></div>
+
+乌兹别克斯坦国内生产总值达到1072.7万亿苏姆
 
 
 ---

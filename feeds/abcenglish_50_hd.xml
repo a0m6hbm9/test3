@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-16T18:30:00+00:00</updated>
+  <updated>2026-12-16T19:36:26+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,81 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-17/qld-byron-haddow-death-inquest-bali-pool/107503346</id>
+    <title>Family 'none the wiser' about son's Bali death after three-day inquest</title>
+    <updated>2026-12-16T19:36:26+00:00</updated>
+    <author>
+      <name>Jordan Bissell, Claudia Williams, and Lottie Twyford</name>
+    </author>
+    <content type="html"><![CDATA[<p>After three days of evidence, his family says they are "none the wiser" about what happened, while the coroner is due to hand down his findings in the coming months.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-17/qld-byron-haddow-death-inquest-bali-pool/107503346"/>
+    <summary>After three days of evidence, his family says they are "none the wiser" about what happened, while the coroner is due to hand down his findings in the coming months.</summary>
+    <category term="Courts"/>
+    <published>2026-12-16T19:36:26+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-17/opposition-greens-demand-better-privacy-protections-cyber-hacks/107508914</id>
+    <title>Opposition and Greens criticise Labor for being too slow to protect data</title>
+    <updated>2026-12-16T19:29:23+00:00</updated>
+    <author>
+      <name>Evelyn Manfield</name>
+    </author>
+    <content type="html"><![CDATA[<p>As Australians grapple with an onslaught of cyber breaches, the federal opposition and Greens argue the government has been too slow to act on privacy reforms.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-17/opposition-greens-demand-better-privacy-protections-cyber-hacks/107508914"/>
+    <summary>As Australians grapple with an onslaught of cyber breaches, the federal opposition and Greens argue the government has been too slow to act on privacy reforms.</summary>
+    <category term="Data Privacy"/>
+    <category term="Federal Parliament"/>
+    <category term="Government Policy"/>
+    <category term="Cyber Security"/>
+    <category term="Cyber Crime"/>
+    <published>2026-12-16T19:29:23+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-17/bondi-terror-attack-royal-commission-antisemitism-final-report/107399158</id>
+    <title>The ordinary men and women who spoke up to combat hate</title>
+    <updated>2026-12-16T19:29:08+00:00</updated>
+    <author>
+      <name>Victoria Pengilley and Phoebe Pin</name>
+    </author>
+    <content type="html"><![CDATA[<p>As the Royal Commission on Antisemitism and Social Cohesion prepares to deliver its final report, those who gave evidence reflect on what it has achieved and whether it will lead to lasting change.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-17/bondi-terror-attack-royal-commission-antisemitism-final-report/107399158"/>
+    <summary>As the Royal Commission on Antisemitism and Social Cohesion prepares to deliver its final report, those who gave evidence reflect on what it has achieved and whether it will lead to lasting change.</summary>
+    <category term="Royal Commissions"/>
+    <published>2026-12-16T19:29:08+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-17/vic-cemetery-theft-campbellfield-melbourne/107509704</id>
+    <title>Dozens of plaques stolen from Melbourne cemetery</title>
+    <updated>2026-12-16T19:06:56+00:00</updated>
+    <content type="html"><![CDATA[<p>Police say the plaques are worth about $40,000, but are "irreplaceable" for grieving families.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-17/vic-cemetery-theft-campbellfield-melbourne/107509704"/>
+    <summary>Police say the plaques are worth about $40,000, but are "irreplaceable" for grieving families.</summary>
+    <category term="Crime"/>
+    <published>2026-12-16T19:06:56+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-17/adelaide-oval-beer-politics-spill-into-golf-course/107507162</id>
+    <title>Adelaide Oval beer backlash spills into golf course controversy</title>
+    <updated>2026-12-16T19:05:27+00:00</updated>
+    <author>
+      <name>Thomas Kelsall</name>
+    </author>
+    <content type="html"><![CDATA[<p>By handing over the North Adelaide Golf Course to Adelaide Oval's management, along with a $103 million loan, the Malinauskas government has opened itself up to a range of new accusations – and waded into the fraught politics of Adelaide Oval beer prices.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-17/adelaide-oval-beer-politics-spill-into-golf-course/107507162"/>
+    <summary>By handing over the North Adelaide Golf Course to Adelaide Oval's management, along with a $103 million loan, the Malinauskas government has opened itself up to a range of new accusations – and waded into the fraught politics of Adelaide Oval beer prices.</summary>
+    <category term="State and Territory Government"/>
+    <category term="Golf"/>
+    <category term="Infrastructure"/>
+    <category term="Urban Development and Planning"/>
+    <category term="Protests and Demonstrations"/>
+    <published>2026-12-16T19:05:27+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-17/quiz-christmas-books-trivia/107504952</id>
     <title>Buzzers ready! It's time for the Christmas books quiz</title>
@@ -89,69 +164,6 @@
     <published>2026-12-16T18:05:56+00:00</published>
   </entry>
   <entry>
-    <id>https://www.abc.net.au/news/2026-12-17/voting-one-nation-whatsapp-group-uncovered/107489488</id>
-    <title>Inside a secret chat with One Nation coordinators and a cult member</title>
-    <updated>2026-12-16T18:00:00+00:00</updated>
-    <author>
-      <name>Lucy Carter, Ruby Jones, Maddison Connaughton, and Eden Gillespie</name>
-    </author>
-    <content type="html"><![CDATA[<p>Right-wing influencers, political volunteers, supporters and One Nation coordinators joined a WhatsApp group with one purpose: to get One Nation elected. Then "the purge" happened.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-17/voting-one-nation-whatsapp-group-uncovered/107489488"/>
-    <summary>Right-wing influencers, political volunteers, supporters and One Nation coordinators joined a WhatsApp group with one purpose: to get One Nation elected. Then "the purge" happened.</summary>
-    <category term="One Nation"/>
-    <published>2026-12-16T18:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-17/vic-election-major-party-marginal-seat-casey-briggs-analysis/107502632</id>
-    <title>After Victoria's election, we need to retire notion of marginal seats</title>
-    <updated>2026-12-16T18:00:00+00:00</updated>
-    <author>
-      <name>Casey Briggs</name>
-    </author>
-    <content type="html"><![CDATA[<p>The term "marginal seat" has been used for decades to classify how valuable a seat is for the party that holds it, but after Victoria's landslide election, it may be time to retire the term.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-17/vic-election-major-party-marginal-seat-casey-briggs-analysis/107502632"/>
-    <summary>The term "marginal seat" has been used for decades to classify how valuable a seat is for the party that holds it, but after Victoria's landslide election, it may be time to retire the term.</summary>
-    <category term="State and Territory Elections"/>
-    <category term="Liberals"/>
-    <category term="ALP"/>
-    <category term="The Greens"/>
-    <category term="One Nation"/>
-    <published>2026-12-16T18:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-17/domestic-gas-fear-amid-santos-takeover-speculation/107498218</id>
-    <title>National interest fears as foreign money stalks Australian gas giant</title>
-    <updated>2026-12-16T18:00:00+00:00</updated>
-    <author>
-      <name>Daniel Mercer</name>
-    </author>
-    <content type="html"><![CDATA[<p>A US-based firm has just become the majority shareholder of Santos, one of Australia's largest oil and gas companies, prompting warnings that the takeover may not be in the nation's interest.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-17/domestic-gas-fear-amid-santos-takeover-speculation/107498218"/>
-    <summary>A US-based firm has just become the majority shareholder of Santos, one of Australia's largest oil and gas companies, prompting warnings that the takeover may not be in the nation's interest.</summary>
-    <category term="Energy Industry"/>
-    <category term="Oil and Gas"/>
-    <category term="Foreign Affairs"/>
-    <published>2026-12-16T18:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-17/putin-loomed-large-over-g20-despite-europe-s-outrage/107507738</id>
-    <title>Trump's embrace of Russia at G20 delivered Putin much-needed time</title>
-    <updated>2026-12-16T18:00:00+00:00</updated>
-    <author>
-      <name>Laura Tingle</name>
-    </author>
-    <content type="html"><![CDATA[<p>If a single issue — and individual — dominated the G20 meeting in Miami this week, it was the war in Ukraine and Russian President Vladimir Putin.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-17/putin-loomed-large-over-g20-despite-europe-s-outrage/107507738"/>
-    <summary>If a single issue — and individual — dominated the G20 meeting in Miami this week, it was the war in Ukraine and Russian President Vladimir Putin.</summary>
-    <category term="World Politics"/>
-    <category term="War"/>
-    <published>2026-12-16T18:00:00+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.abc.net.au/news/2026-12-17/landmark-child-sexual-abuse-redress-scheme-to-be-extended/107508796</id>
     <title>Scheme for child sexual abuse survivors gets extension following backlog fears</title>
     <updated>2026-12-16T18:00:00+00:00</updated>
@@ -204,6 +216,69 @@
     <category term="Suicide"/>
     <category term="Australia Soccer"/>
     <category term="Soccer"/>
+    <published>2026-12-16T18:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-17/domestic-gas-fear-amid-santos-takeover-speculation/107498218</id>
+    <title>US, Saudi interests circling major Australian gas producer sparks concern</title>
+    <updated>2026-12-16T18:00:00+00:00</updated>
+    <author>
+      <name>Daniel Mercer</name>
+    </author>
+    <content type="html"><![CDATA[<p>A US-based firm has just become the majority shareholder of Santos, one of Australia's largest oil and gas companies, prompting warnings that the takeover may not be in the nation's interest.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-17/domestic-gas-fear-amid-santos-takeover-speculation/107498218"/>
+    <summary>A US-based firm has just become the majority shareholder of Santos, one of Australia's largest oil and gas companies, prompting warnings that the takeover may not be in the nation's interest.</summary>
+    <category term="Energy Industry"/>
+    <category term="Oil and Gas"/>
+    <category term="Foreign Affairs"/>
+    <published>2026-12-16T18:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-17/vic-election-major-party-marginal-seat-casey-briggs-analysis/107502632</id>
+    <title>We have to change how we think about elections in Australia</title>
+    <updated>2026-12-16T18:00:00+00:00</updated>
+    <author>
+      <name>Casey Briggs</name>
+    </author>
+    <content type="html"><![CDATA[<p>The term "marginal seat" has been used for decades to classify how valuable a seat is for the party that holds it, but after Victoria's landslide election, it may be time to retire the term.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-17/vic-election-major-party-marginal-seat-casey-briggs-analysis/107502632"/>
+    <summary>The term "marginal seat" has been used for decades to classify how valuable a seat is for the party that holds it, but after Victoria's landslide election, it may be time to retire the term.</summary>
+    <category term="State and Territory Elections"/>
+    <category term="Liberals"/>
+    <category term="ALP"/>
+    <category term="The Greens"/>
+    <category term="One Nation"/>
+    <published>2026-12-16T18:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-17/putin-loomed-large-over-g20-despite-europe-s-outrage/107507738</id>
+    <title>Trump's embrace of Russia at G20 was not welcomed by Europe</title>
+    <updated>2026-12-16T18:00:00+00:00</updated>
+    <author>
+      <name>Laura Tingle</name>
+    </author>
+    <content type="html"><![CDATA[<p>If a single issue — and individual — dominated the G20 meeting in Miami this week, it was the war in Ukraine and Russian President Vladimir Putin.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-17/putin-loomed-large-over-g20-despite-europe-s-outrage/107507738"/>
+    <summary>If a single issue — and individual — dominated the G20 meeting in Miami this week, it was the war in Ukraine and Russian President Vladimir Putin.</summary>
+    <category term="World Politics"/>
+    <category term="War"/>
+    <published>2026-12-16T18:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-17/voting-one-nation-whatsapp-group-uncovered/107489488</id>
+    <title>Inside a secret chat with One Nation coordinators and a cult member</title>
+    <updated>2026-12-16T18:00:00+00:00</updated>
+    <author>
+      <name>Lucy Carter, Ruby Jones, Maddison Connaughton, and Eden Gillespie</name>
+    </author>
+    <content type="html"><![CDATA[<p>Right-wing influencers, political volunteers, supporters and One Nation coordinators joined a WhatsApp group with one purpose: to get One Nation elected. Then "the purge" happened.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-17/voting-one-nation-whatsapp-group-uncovered/107489488"/>
+    <summary>Right-wing influencers, political volunteers, supporters and One Nation coordinators joined a WhatsApp group with one purpose: to get One Nation elected. Then "the purge" happened.</summary>
+    <category term="One Nation"/>
     <published>2026-12-16T18:00:00+00:00</published>
   </entry>
   <entry>
@@ -292,10 +367,10 @@
     <author>
       <name>Annabel Bowles</name>
     </author>
-    <content type="html"><![CDATA[<p>New Zealanders have also been encouraged to have at least two bank different accounts following a spike in cyber crime across the globe.
+    <content type="html"><![CDATA[<p>New Zealanders have also been encouraged to have at least two different bank accounts following a spike in cybercrime across the globe.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-16/nz-uk-advise-three-day-stockpile-after-cyber-attacks/107508894"/>
-    <summary>New Zealanders have also been encouraged to have at least two bank different accounts following a spike in cyber crime across the globe.</summary>
+    <summary>New Zealanders have also been encouraged to have at least two different bank accounts following a spike in cybercrime across the globe.</summary>
     <category term="Cyber Security"/>
     <category term="Cyber Crime"/>
     <published>2026-12-16T12:08:01+00:00</published>
@@ -310,78 +385,5 @@
     <summary>Hazlewood, who missed the series-opening draw in Perth, is out of the Adelaide Test starting on Thursday because of lower back soreness.</summary>
     <category term="Cricket"/>
     <published>2026-12-16T10:28:36+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-16/afp-online-reporting-tool-taken-down-over-cyber-crime-fears/107508946</id>
-    <title>AFP takes down online reporting tool amid cyber crime fears</title>
-    <updated>2026-12-16T10:24:35+00:00</updated>
-    <author>
-      <name>Tahlia Roy</name>
-    </author>
-    <content type="html"><![CDATA[<p>The now-offline tool allowed people to report theft, property damage and vandalism, dangerous driving, historical sexual assaults, lost property, and other offences.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-16/afp-online-reporting-tool-taken-down-over-cyber-crime-fears/107508946"/>
-    <summary>The now-offline tool allowed people to report theft, property damage and vandalism, dangerous driving, historical sexual assaults, lost property, and other offences.</summary>
-    <category term="Police"/>
-    <category term="Cyber Security"/>
-    <published>2026-12-16T10:24:35+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-16/victoria-police-broadmeadows-station-drug-backpack/107509040</id>
-    <title>Mystery drug bag found in Melbourne police station</title>
-    <updated>2026-12-16T10:15:30+00:00</updated>
-    <content type="html"><![CDATA[<p>Victoria Police says its Professional Standards division is investigating how a backpack full of drugs ended up inside the Broadmeadows Police Station.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-16/victoria-police-broadmeadows-station-drug-backpack/107509040"/>
-    <summary>Victoria Police says its Professional Standards division is investigating how a backpack full of drugs ended up inside the Broadmeadows Police Station.</summary>
-    <category term="Police"/>
-    <published>2026-12-16T10:15:30+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-16/horizon-power-audit-wrongful-disconnections/107508500</id>
-    <title>WA's state-run power provider slammed for wrongful disconnections</title>
-    <updated>2026-12-16T10:11:59+00:00</updated>
-    <author>
-      <name>Kirsty Lichtenstein and Gabrielle Becerra Mellet</name>
-    </author>
-    <content type="html"><![CDATA[<p>The regulator says Horizon Power wrongfully cut electricity to three customers experiencing family and domestic violence.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-16/horizon-power-audit-wrongful-disconnections/107508500"/>
-    <summary>The regulator says Horizon Power wrongfully cut electricity to three customers experiencing family and domestic violence.</summary>
-    <category term="Utilities"/>
-    <category term="Domestic Violence"/>
-    <category term="Consumer Protection"/>
-    <published>2026-12-16T10:11:59+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-16/australian-helps-indian-mine-rescue-operatio/107508716</id>
-    <title>Australian joins Indian coalmine disaster rescue operation</title>
-    <updated>2026-12-16T09:46:07+00:00</updated>
-    <author>
-      <name>Karishma Vyas and Som Patidar</name>
-    </author>
-    <content type="html"><![CDATA[<p>Arnold Dix has joined a desperate search for survivors following an explosion at a coalmine in eastern India.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-16/australian-helps-indian-mine-rescue-operatio/107508716"/>
-    <summary>Arnold Dix has joined a desperate search for survivors following an explosion at a coalmine in eastern India.</summary>
-    <category term="Mining Accidents and Incidents"/>
-    <published>2026-12-16T09:46:07+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-16/stolen-data-from-woolworths-hack-allegedly-made-public/107505124</id>
-    <title>Woolworths says it has emergency court order as stolen data allegedly shared online</title>
-    <updated>2026-12-16T09:20:41+00:00</updated>
-    <author>
-      <name>Cam Wilson</name>
-    </author>
-    <content type="html"><![CDATA[<p>Woolworths has obtained an emergency court order to stop people accessing its stolen data, it told the ABC, amid claims the data of millions of customers had been published on the open web.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-16/stolen-data-from-woolworths-hack-allegedly-made-public/107505124"/>
-    <summary>Woolworths has obtained an emergency court order to stop people accessing its stolen data, it told the ABC, amid claims the data of millions of customers had been published on the open web.</summary>
-    <category term="Cyber Security"/>
-    <category term="Cyber Crime"/>
-    <category term="Supermarkets"/>
-    <category term="Business, Economics and Finance"/>
-    <published>2026-12-16T09:20:41+00:00</published>
   </entry>
 </feed>

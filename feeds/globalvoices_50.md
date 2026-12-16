@@ -2580,7 +2580,7 @@ Betcha didn't know Taiwan has many indigenous tribes. Here is one, the Seediq �
 
 而女孩們覺得，男生跳起舞來就和 旁遮普 的 邦哥拉舞蹈 沒有兩樣，會毫不保留地表現出興高采烈的樣子；可男孩們卻認為，跳舞嘛，就是要把自己有多麼身強力壯給好好地表現出來，所以會特意在跳舞時加入側手翻、或者一些複雜的 地板動作 。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2017%2F07%2FBoys-Do-the-Bhangra.gif&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2017%2F07%2FBoys-Do-the-Bhangra.gif&q=10"></div>
 
 這個小女孩覺得，男生跳起舞來就是這個樣子。
 

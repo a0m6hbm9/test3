@@ -1,3 +1,11 @@
+### https://www.facebook.com/share/r/1KSi3wDBks/?mibextid=wwXIfr
+
+*2026-12-16 18:51｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/r/1KSi3wDBks/?mibextid=wwXIfr
+
+
+---
 ### 苗庭瑄【瑪吉Pay】本案存證信函已正式寄出，欲中止後續法律程序，請速點 http://hf7.tw/4/5riCf1 繳款。收據傳 Line ID: @651w…
 
 *2026-12-16 17:36｜Cofacts 真的假的（社群查核資料）*
@@ -1459,11 +1467,3 @@ https://www.facebook.com/share/r/19uwLifvP3/
 *2026-12-15 10:28｜Cofacts 真的假的（社群查核資料）*
 
 https://www.facebook.com/share/v/1JdpotS3qy/
-
-
----
-### https://www.facebook.com/share/v/1Gc2WBd9D3/
-
-*2026-12-15 10:13｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/v/1Gc2WBd9D3/

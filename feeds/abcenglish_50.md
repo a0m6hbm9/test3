@@ -1,3 +1,53 @@
+### Family 'none the wiser' about son's Bali death after three-day inquest
+
+*2026-12-16 19:36｜Jordan Bissell, Claudia Williams, and Lottie Twyford*
+
+After three days of evidence, his family says they are "none the wiser" about what happened, while the coroner is due to hand down his findings in the coming months.
+
+標籤：Courts
+
+
+---
+### Opposition and Greens criticise Labor for being too slow to protect data
+
+*2026-12-16 19:29｜Evelyn Manfield*
+
+As Australians grapple with an onslaught of cyber breaches, the federal opposition and Greens argue the government has been too slow to act on privacy reforms.
+
+標籤：Data Privacy、Federal Parliament、Government Policy、Cyber Security、Cyber Crime
+
+
+---
+### The ordinary men and women who spoke up to combat hate
+
+*2026-12-16 19:29｜Victoria Pengilley and Phoebe Pin*
+
+As the Royal Commission on Antisemitism and Social Cohesion prepares to deliver its final report, those who gave evidence reflect on what it has achieved and whether it will lead to lasting change.
+
+標籤：Royal Commissions
+
+
+---
+### Dozens of plaques stolen from Melbourne cemetery
+
+*2026-12-16 19:06*
+
+Police say the plaques are worth about $40,000, but are "irreplaceable" for grieving families.
+
+標籤：Crime
+
+
+---
+### Adelaide Oval beer backlash spills into golf course controversy
+
+*2026-12-16 19:05｜Thomas Kelsall*
+
+By handing over the North Adelaide Golf Course to Adelaide Oval's management, along with a $103 million loan, the Malinauskas government has opened itself up to a range of new accusations – and waded into the fraught politics of Adelaide Oval beer prices.
+
+標籤：State and Territory Government、Golf、Infrastructure、Urban Development and Planning、Protests and Demonstrations
+
+
+---
 ### Buzzers ready! It's time for the Christmas books quiz
 
 *2026-12-16 18:30｜Nicola Heath*
@@ -48,46 +98,6 @@ The Australian Childhood Foundation has urged parents to educate themselves abou
 
 
 ---
-### Inside a secret chat with One Nation coordinators and a cult member
-
-*2026-12-16 18:00｜Lucy Carter, Ruby Jones, Maddison Connaughton, and Eden Gillespie*
-
-Right-wing influencers, political volunteers, supporters and One Nation coordinators joined a WhatsApp group with one purpose: to get One Nation elected. Then "the purge" happened.
-
-標籤：One Nation
-
-
----
-### After Victoria's election, we need to retire notion of marginal seats
-
-*2026-12-16 18:00｜Casey Briggs*
-
-The term "marginal seat" has been used for decades to classify how valuable a seat is for the party that holds it, but after Victoria's landslide election, it may be time to retire the term.
-
-標籤：State and Territory Elections、Liberals、ALP、The Greens、One Nation
-
-
----
-### National interest fears as foreign money stalks Australian gas giant
-
-*2026-12-16 18:00｜Daniel Mercer*
-
-A US-based firm has just become the majority shareholder of Santos, one of Australia's largest oil and gas companies, prompting warnings that the takeover may not be in the nation's interest.
-
-標籤：Energy Industry、Oil and Gas、Foreign Affairs
-
-
----
-### Trump's embrace of Russia at G20 delivered Putin much-needed time
-
-*2026-12-16 18:00｜Laura Tingle*
-
-If a single issue — and individual — dominated the G20 meeting in Miami this week, it was the war in Ukraine and Russian President Vladimir Putin.
-
-標籤：World Politics、War
-
-
----
 ### Scheme for child sexual abuse survivors gets extension following backlog fears
 
 *2026-12-16 18:00｜Claudia Long*
@@ -115,6 +125,46 @@ The ABC travels to the Al Shaab camp on the outskirts of Aden, where 180 displac
 Wini Heatley lost her older stepbrother Josh to suicide a year ago. Now, she says she's ready to break down the taboo subject, in the hopes of helping others.
 
 標籤：Mental Health、Matildas、Sport、Suicide、Australia Soccer、Soccer
+
+
+---
+### US, Saudi interests circling major Australian gas producer sparks concern
+
+*2026-12-16 18:00｜Daniel Mercer*
+
+A US-based firm has just become the majority shareholder of Santos, one of Australia's largest oil and gas companies, prompting warnings that the takeover may not be in the nation's interest.
+
+標籤：Energy Industry、Oil and Gas、Foreign Affairs
+
+
+---
+### We have to change how we think about elections in Australia
+
+*2026-12-16 18:00｜Casey Briggs*
+
+The term "marginal seat" has been used for decades to classify how valuable a seat is for the party that holds it, but after Victoria's landslide election, it may be time to retire the term.
+
+標籤：State and Territory Elections、Liberals、ALP、The Greens、One Nation
+
+
+---
+### Trump's embrace of Russia at G20 was not welcomed by Europe
+
+*2026-12-16 18:00｜Laura Tingle*
+
+If a single issue — and individual — dominated the G20 meeting in Miami this week, it was the war in Ukraine and Russian President Vladimir Putin.
+
+標籤：World Politics、War
+
+
+---
+### Inside a secret chat with One Nation coordinators and a cult member
+
+*2026-12-16 18:00｜Lucy Carter, Ruby Jones, Maddison Connaughton, and Eden Gillespie*
+
+Right-wing influencers, political volunteers, supporters and One Nation coordinators joined a WhatsApp group with one purpose: to get One Nation elected. Then "the purge" happened.
+
+標籤：One Nation
 
 
 ---
@@ -182,7 +232,7 @@ The anti-immigration activist known as Tommy Robinson, whose real name Stephen Y
 
 *2026-12-16 12:08｜Annabel Bowles*
 
-New Zealanders have also been encouraged to have at least two bank different accounts following a spike in cyber crime across the globe.
+New Zealanders have also been encouraged to have at least two different bank accounts following a spike in cybercrime across the globe.
 
 標籤：Cyber Security、Cyber Crime
 
@@ -195,53 +245,3 @@ New Zealanders have also been encouraged to have at least two bank different acc
 Hazlewood, who missed the series-opening draw in Perth, is out of the Adelaide Test starting on Thursday because of lower back soreness.
 
 標籤：Cricket
-
-
----
-### AFP takes down online reporting tool amid cyber crime fears
-
-*2026-12-16 10:24｜Tahlia Roy*
-
-The now-offline tool allowed people to report theft, property damage and vandalism, dangerous driving, historical sexual assaults, lost property, and other offences.
-
-標籤：Police、Cyber Security
-
-
----
-### Mystery drug bag found in Melbourne police station
-
-*2026-12-16 10:15*
-
-Victoria Police says its Professional Standards division is investigating how a backpack full of drugs ended up inside the Broadmeadows Police Station.
-
-標籤：Police
-
-
----
-### WA's state-run power provider slammed for wrongful disconnections
-
-*2026-12-16 10:11｜Kirsty Lichtenstein and Gabrielle Becerra Mellet*
-
-The regulator says Horizon Power wrongfully cut electricity to three customers experiencing family and domestic violence.
-
-標籤：Utilities、Domestic Violence、Consumer Protection
-
-
----
-### Australian joins Indian coalmine disaster rescue operation
-
-*2026-12-16 09:46｜Karishma Vyas and Som Patidar*
-
-Arnold Dix has joined a desperate search for survivors following an explosion at a coalmine in eastern India.
-
-標籤：Mining Accidents and Incidents
-
-
----
-### Woolworths says it has emergency court order as stolen data allegedly shared online
-
-*2026-12-16 09:20｜Cam Wilson*
-
-Woolworths has obtained an emergency court order to stop people accessing its stolen data, it told the ABC, amid claims the data of millions of customers had been published on the open web.
-
-標籤：Cyber Security、Cyber Crime、Supermarkets、Business, Economics and Finance

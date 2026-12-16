@@ -340,6 +340,44 @@
 
 
 ---
+### 美警方追捕遭竊曳引車　尋獲價值66億輝達晶片
+
+*2026-12-17 02:52｜陳正健*
+
+（中央社洛杉磯16日綜合外電報導）美國調查人員昨天表示，加州洛杉磯附近警方追捕一輛遭竊曳引車，尋獲估計價值2億美元（新台幣約66億元）的遭竊輝達（Nvidia）運算晶片。
+
+美聯社報導，根據加州豐塔納（Fontana）警方，加州安大略市（Ontario）警員一週前在高速公路上攔下這輛曳引車。貨物竊盜專案小組後來又在帕姆戴（Palmdale）尋獲另一輛遭竊拖車，目前已逮捕2人。
+
+據報導，「內陸帝國貨物竊盜專案小組」（Inland Empire Cargo Theft Task Force）正追查是否還有其他人員涉案。當局尚未說明車內裝載的是哪種類型的晶片。
+
+輝達是電腦晶片的龍頭供應商，其產品用來訓練及執行人工智慧（AI）模型。在美國主導的限制措施下，中國被禁止取得輝達最先進AI晶片。
+
+豐塔納警方表示，調查人員發現，另有兩輛車涉嫌尾隨這輛遭攔停的遭竊曳引車。
+
+貨物竊盜是貨運業長期面臨的問題。美國貨車運輸協會（American Trucking Associations）指出，竊賊有時會冒充合法貨運公司，安排直接提領高價貨物，隨後將其載走。
+
+貨物竊盜集團也會鎖定慢速行駛或停靠中的火車下手。有時竊賊會切斷煞車管線，使列車停下來。（編譯： 陳正健 ）1151217
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：人工智慧、晶片、美國、輝達、中國
+
+
+---
 ### Fed高官示警AI融資風險　恐致市場崩跌及信貸緊縮
 
 *2026-12-17 02:12｜陳亦偉*
@@ -587,40 +625,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：國民黨、沈伯洋、立法院黨團、民眾黨、陳智菡、教育部、台灣民主實驗室、台北大學、公督盟
-
-
----
-### 美光、蘋果擴大合作　簽2800億元美製記憶體晶片協議
-
-*2026-12-16 23:59｜陳彥鈞*
-
-（中央社紐約16日綜合外電報導）美國半導體大廠美光（Micron）和科技巨擘蘋果（Apple）今天宣布，雙方已經擴大合作關係，承諾投入價值85億美元（約新台幣2800億元）資金在美國製造記憶體晶片。
-
-路透社報導，根據這項協議，兩家公司將共同為蘋果自行研發的5G行動通訊數據機開發記憶體晶片；生產預計2028年開始，並延續至2030年以後。
-
-美光將投資逾10億美元，擴充其維吉尼亞州廠區產能，使公司未來幾年在該州的總投資額增至逾35億美元。
-
-這項合作也將標誌著先進LPDDR5X記憶體晶片首度在美國生產，且採用美光的1-alpha製程技術。
-
-該協議出爐之際，美國總統川普（Donald Trump）正推動科技企業把更多製造業務帶回美國本土，而上述兩家公司先前都已承諾投入數千億美元，以強化國內晶片生產與供應鏈。（編譯： 陳彥鈞 ）1151216
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：蘋果、美國、美光、維吉尼亞州、川普
 
 
 ---
@@ -1006,6 +1010,40 @@
 
 
 ---
+### 美光、蘋果擴大合作　簽2800億元美製記憶體晶片協議
+
+*2026-12-16 23:59｜陳彥鈞*
+
+（中央社紐約16日綜合外電報導）美國半導體大廠美光（Micron）和科技巨擘蘋果（Apple）今天宣布，雙方已經擴大合作關係，承諾投入價值85億美元（約新台幣2800億元）資金在美國製造記憶體晶片。
+
+路透社報導，根據這項協議，兩家公司將共同為蘋果自行研發的5G行動通訊數據機開發記憶體晶片；生產預計2028年開始，並延續至2030年以後。
+
+美光將投資逾10億美元，擴充其維吉尼亞州廠區產能，使公司未來幾年在該州的總投資額增至逾35億美元。
+
+這項合作也將標誌著先進LPDDR5X記憶體晶片首度在美國生產，且採用美光的1-alpha製程技術。
+
+該協議出爐之際，美國總統川普（Donald Trump）正推動科技企業把更多製造業務帶回美國本土，而上述兩家公司先前都已承諾投入數千億美元，以強化國內晶片生產與供應鏈。（編譯： 陳彥鈞 ）1151216
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：蘋果、美國、美光、維吉尼亞州、川普
+
+
+---
 ### 尼泊爾證實：8月洪災造成4627人死亡或失蹤
 
 *2026-12-16 22:27｜洪培英*
@@ -1075,44 +1113,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：美國商務部、加油站
-
-
----
-### 韓國晶片工程師據報遭中國判刑　涉間諜罪判8年
-
-*2026-12-16 22:06｜洪培英*
-
-（中央社北京16日綜合外電報導）一名韓國晶片工程師的女兒告訴路透社，她父親今天遭中國法院以間諜罪判處8年徒刑。這名工程師曾任職三星電子，後來轉赴中國記憶體晶片製造商長鑫存儲工作。
-
-路透社報導，這名韓國工程師僅以姓氏南（Nam，音譯）對外公布，他於2023年底遭拘留。當年中國擴大的反間諜法生效後，他是已知首批遭中國拘留的外國人士之一。
-
-他的女兒在法院旁聽。她表示，法院指出，這名工程師涉嫌向韓國情報機構一名官員提供有關長鑫存儲的資訊，包括組織架構圖及部分員工姓名。
-
-她指出，父親在長鑫存儲擔任經理，但無法接觸關鍵資訊。
-
-2016年左右，有一批韓國工程師離開三星電子（Samsung Electronics）並加入長鑫存儲，他是其中之一。他先前已在三星電子任職約20年。
-
-他的女兒表示，安徽省合肥市法院也對他處以10萬人民幣（約新台幣50萬元）罰款。
-
-路透社無法獨立查證這項判決。間諜案件通常基於國家安全理由，以不公開方式審理。（編譯： 洪培英 ）1151216
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：長鑫存儲、三星電子、中國
 
 
 ---
