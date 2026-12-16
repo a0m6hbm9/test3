@@ -1,3 +1,11 @@
+### 黃Ｏ耘您好，玉山人壽保單號碼1778****0133之保險費通知單，請詳https://esunlife.co/ncsr/a/k08diq
+
+*2026-12-16 00:04｜Cofacts 真的假的（社群查核資料）*
+
+黃Ｏ耘您好，玉山人壽保單號碼1778****0133之保險費通知單，請詳https://esunlife.co/ncsr/a/k08diq
+
+
+---
 ### https://www.facebook.com/share/v/19nhEgfngK/
 
 *2026-12-15 23:48｜Cofacts 真的假的（社群查核資料）*
@@ -961,11 +969,3 @@ ID:@481aprlb
 + iMessage
 
 回報垃圾訊息
-
-
----
-### https://vt.tiktok.com/ZSGyYAdEr/
-
-*2026-12-15 07:33｜Cofacts 真的假的（社群查核資料）*
-
-https://vt.tiktok.com/ZSGyYAdEr/

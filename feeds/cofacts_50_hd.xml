@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title><![CDATA[Cofacts 真的假的]]></title>
-  <updated>2026-12-15T23:48:01.891000+00:00</updated>
+  <updated>2026-12-16T00:04:07.655000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,19 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/cofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/1f6cuk4c9l4pq</id>
+    <title><![CDATA[黃Ｏ耘您好，玉山人壽保單號碼1778****0133之保險費通知單，請詳https://esunlife.co/ncsr/a/k08diq]]></title>
+    <updated>2026-12-16T00:04:07.655000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>黃Ｏ耘您好，玉山人壽保單號碼1778****0133之保險費通知單，請詳https://esunlife.co/ncsr/a/k08diq
+</p>]]></content>
+    <link href="https://cofacts.tw/article/1f6cuk4c9l4pq"/>
+    <summary><![CDATA[黃Ｏ耘您好，玉山人壽保單號碼1778****0133之保險費通知單，請詳https://esunlife.co/ncsr/a/k08diq]]></summary>
+    <published>2026-12-16T00:04:07.655000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/48f75lq886ae</id>
     <title><![CDATA[https://www.facebook.com/share/v/19nhEgfngK/]]></title>
@@ -1223,18 +1236,5 @@
     <link href="https://cofacts.tw/article/ajmteKIBEY7yIwhpILCe"/>
     <summary><![CDATA[(松源]]></summary>
     <published>2026-12-15T07:49:01.721000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/1cknmvp55f5uj</id>
-    <title><![CDATA[https://vt.tiktok.com/ZSGyYAdEr/]]></title>
-    <updated>2026-12-15T07:33:20.172000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>https://vt.tiktok.com/ZSGyYAdEr/
-</p>]]></content>
-    <link href="https://cofacts.tw/article/1cknmvp55f5uj"/>
-    <summary><![CDATA[https://vt.tiktok.com/ZSGyYAdEr/]]></summary>
-    <published>2026-12-15T07:33:20.172000+00:00</published>
   </entry>
 </feed>

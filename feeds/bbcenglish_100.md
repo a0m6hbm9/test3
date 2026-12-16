@@ -54,6 +54,22 @@ King Charles says too many people will feel isolated and lonely at Christmas.
 
 
 ---
+### Tesco plans grocery deliveries by drone
+
+*2026-12-16 00:16*
+
+If the trial gets the go-ahead it could be an important step towards the wider use of drones for deliveries.
+
+
+---
+### Harry and Meghan share Christmas card with Archie and Lilibet at their home
+
+*2026-12-15 22:01*
+
+The couple's wedding photographer Chris Allerton took the Christmas picture at their new UK home.
+
+
+---
 ### Point at which humans can no longer keep pace with AI has begun, Anthropic says
 
 *2026-12-15 18:02*
@@ -67,22 +83,6 @@ Co-founder Jack Clark says the so-called "singularity" - which has long been pre
 *2026-12-15 17:24*
 
 A grooming gang victim says she was "raped more times than she can count"
-
-
----
-### Pre-Christmas Tube strikes called off after talks
-
-*2026-12-15 20:44*
-
-Two 24-hour Tube strikes planned for later this week are called off, after talks between TfL and the RMT union.
-
-
----
-### Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive
-
-*2026-12-15 19:32*
-
-The museum that houses the Italian Renaissance masterpiece will increase daily admissions while hiking ticket prices.
 
 
 ---
@@ -134,6 +134,22 @@ Two constables are being investigated criminally for misconduct in public office
 
 
 ---
+### Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive
+
+*2026-12-15 19:32*
+
+The museum that houses the Italian Renaissance masterpiece will increase daily admissions while hiking ticket prices.
+
+
+---
+### Pre-Christmas Tube strikes called off after talks
+
+*2026-12-15 20:44*
+
+Two 24-hour Tube strikes planned for later this week are called off, after talks between TfL and the RMT union.
+
+
+---
 ### Millions of drivers face possible payment delays after car finance compensation scheme axed
 
 *2026-12-15 16:46*
@@ -147,22 +163,6 @@ An estimated 19 million complaints are affected with the average payout to drive
 *2026-12-15 17:00*
 
 Former PM Boris Johnson has criticised Burnham for saying Britain does not seek "the strategic defeat of Russia".
-
-
----
-### Sainsbury's hit by data breach as spate of cyber incidents continues
-
-*2026-12-15 13:07*
-
-Names, phone numbers, email and home addresses are thought to have been infiltrated by criminals targeting its Food to Order website.
-
-
----
-### Harry and Meghan share Christmas card with Archie and Lilibet at their home
-
-*2026-12-15 22:01*
-
-The couple's wedding photographer Chris Allerton took the Christmas picture at their new UK home.
 
 
 ---

@@ -1,3 +1,61 @@
+### 英国连锁超市集团森宝利食品预订网站遭网袭 顾客个资或外泄
+
+*2026-12-16 08:43｜8world*
+
+英国连锁超市集团森宝利（Sainsbury's）的食品预订网站遭到网络攻击，顾客的个人资料可能外泄。森宝利说，客户密码、会员卡资料和银行卡号码并未外泄，订单也不受影响。集团已迅速采取行动，解决问题，客户可继续照常订购和领取食品。近几个星期，全球出现一波网络攻击浪潮，受影响的企业涵盖零售商、银行、航空等多个领域。英国的玛莎百货（Marks & Spencer）去年4月也曾遭到网袭，导致网上销售业务瘫痪，损失约3亿英镑或大约3亿8500万美元的利润。
+
+摘要：英国超市集团森宝利的食品预订网站遭网络攻击，顾客个人资料可能外泄。
+
+森宝利称客户密码、会员卡资料和银行卡号码未外泄，订单也不受影响。
+
+近期全球网络攻击增加，零售、银行和航空等多个行业受波及。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/2026-12-16t002811z_4_lynxnpembe1bf_rtroptp_4_sainsbury-s-outlook-holidayshopping.jpg?w=800&ssl=1&quality=75" alt="2024年10月2日，英国科巴姆（Cobham），一位顾客从森宝利（Sainsbury's）超市内的自助扫描与打包手持设备旁走过。（图：路透社）"></div>
+
+2024年10月2日，英国科巴姆（Cobham），一位顾客从森宝利（Sainsbury's）超市内的自助扫描与打包手持设备旁走过。（图：路透社）
+
+英国连锁超市集团森宝利（Sainsbury's）的食品预订网站遭到网络攻击，顾客的个人资料可能外泄。
+
+森宝利说，客户密码、会员卡资料和银行卡号码并未外泄，订单也不受影响。集团已迅速采取行动，解决问题，客户可继续照常订购和领取食品。
+
+近几个星期，全球出现一波网络攻击浪潮，受影响的企业涵盖零售商、银行、航空等多个领域。
+
+英国的玛莎百货（Marks & Spencer）去年4月也曾遭到网袭，导致网上销售业务瘫痪，损失约3亿英镑或大约3亿8500万美元的利润。
+
+在狮城打工 在马存老本 马国公积金局促50万越堤族累积退休储蓄
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/09/whatsapp-image-2026-11-09-at-10.21.25-pm.jpeg?w=800&ssl=1&quality=75" alt="在狮城打工 在马存老本 马国公积金局促50万越堤族累积退休储蓄"></div>
+
+標籤：英国、UK、连锁超市、网袭、cyberattack
+
+
+---
+### 俄乌启动开战以来最大规模换俘行动 双方各释放500人
+
+*2026-12-16 08:27｜8world*
+
+摘要：俄罗斯和乌克兰15日至16日启动开战以来最大规模战俘交换，双方各移交500人。
+
+泽连斯基说，获释者包括重病或重伤战俘，部分人自2022年起被俄方关押。
+
+泽连斯基称下一阶段交换很快展开，并感谢美国斡旋；俄乌也确认圣诞和新年期间停火。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+乌克兰与俄罗斯交换战俘后，获释的叶夫亨和母亲拥抱。（图：路透社）
+
+俄罗斯和乌克兰启动开战以来最大规模的战俘交换行动。根据双方上个月达成的协议，第一阶段的交换行动在昨天和今天（15日-16日）进行，双方各移交500名战俘。乌克兰总统泽连斯基在社交媒体发文说，获释的包括身患重病或身受重伤的战俘，其中一些人从2022年起就被俄方关押。他透露，下一阶段的交换行动很快就会展开，并感谢美国从中斡旋。在交换战俘前，俄乌双方已确认，将在圣诞节和新年期间停火。
+
+標籤：俄罗斯、Russia、乌克兰、Ukraine、乌克兰危机、战俘、战俘交换、prisoners of war
+
+
+---
 ### 中美元首今年内第四次会晤 共进晚宴
 
 *2026-12-16 07:55｜8world*
@@ -14,7 +72,7 @@ CNN报道，习近平已抵达会场。
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fdownload-179737890610070144602091026928482310078634.jpg%3Fitok%3DdwsNQ_0i&q=75" alt="2026年12月15日，中国国家主席习近平与美国总统特朗普抵达位于佛罗里达州多拉尔（Doral）的特朗普多拉尔国家高尔夫俱乐部（Trump National Doral Miami），出席2026年二十国集团（G20）领导人峰会闭幕后的双边晚宴。（图：Anna Moneymaker/Getty Images/法新社）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/download-179737890610070144602091026928482310078634.jpg?w=800&ssl=1&quality=75" alt="2026年12月15日，中国国家主席习近平与美国总统特朗普抵达位于佛罗里达州多拉尔（Doral）的特朗普多拉尔国家高尔夫俱乐部（Trump National Doral Miami），出席2026年二十国集团（G20）领导人峰会闭幕后的双边晚宴。（图：Anna Moneymaker/Getty Images/法新社）"></div>
 
 2026年12月15日，中国国家主席习近平与美国总统特朗普抵达位于佛罗里达州多拉尔（Doral）的特朗普多拉尔国家高尔夫俱乐部（Trump National Doral Miami），出席2026年二十国集团（G20）领导人峰会闭幕后的双边晚宴。（图：Anna Moneymaker/Getty Images/法新社）
 
@@ -42,8 +100,6 @@ CNN报道，习近平已抵达会场。
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Flawrence_wong.jpeg%3Fitok%3DR2xTEZm5&q=75" alt="我国总理黄循财在美国迈阿密出席二十国集团峰会。"></div>
-
 我国总理黄循财在美国迈阿密出席二十国集团峰会。
 
 出席二十国集团峰会的黄循财总理表示，各国除了关注人工智能失控的风险，也应该同样关注是否能及时把握人工智能带来的机遇，推动经济增长，改善人民生活。他强调关键不只是研发最强大的人工智能系统和制定安全规范，而是如何善用人工智能技术让人民获益。 黄总理当地时间星期二在主题为“能源充裕与创新”的会议上发表讲话时指出，目前我国不到一半的企业采用人工智能，当中大多数也只停留在聊天机器人等较表层的应用。 他认为，企业应该利用人工智能推动业务转型，不只是削减成本和人力，更要开拓新业务、增加营收。 总理指出，我国正按行业系统性地推动人工智能的应用，包括提高公共服务效率、加强网络安全，以及在金融领域更有效地侦测和防范诈骗。人工智能也能协助医疗领域提供更精准和个人化的治疗，提高机场和港口的运作效率，以及推动先进制造业采用机器人技术。 总理说，各国可通过二十国集团平台分享经验，包括如何应对人工智能对各行各业带来的冲击。 总理也表示：“ 在这个过程中，我相信我们难免会犯一些错误。有时最值得分享的不只是成功的经验，也包括我们从错误中汲取的教训。在这个过程中，我们也在学习如何应对各种担忧，包括不同工作岗位受到冲击、可能出现的新岗位，以及如何更好地为员工提供再培训，让他们掌握新技能，胜任新的工作岗位。” 总理强调，发展人工智能也是为了人民。 “最终我认为关键不只是研发最强大的人工智能系统，并为这些系统制定安全规范，也在于如何善用现有的人工智能技术，为人民创造薪酬更高的工作岗位，提高人民的生活水平。” 在能源方面，总理指出，我国正认真研究发展核能的可能性，包括小型模块化核反应堆，以及从长远探讨核聚变技术。 新加坡也欢迎美国、中国和其他二十国集团伙伴参与亚细安能源发展，推动区域电网建设。 二十国集团峰会是讨论如何加强经济领域合作的全球首要国际经济论坛。为期两天的二十国集团峰会今天结束。
@@ -66,7 +122,7 @@ CNN报道，习近平已抵达会场。
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fdownload-1797378346859171732676249297784402026-12-15t220714z_2004121093_rc2m8pazp76e_rtrmadp_5_g20-summit.jpg%3Fitok%3DFUKj4KHM&q=75" alt="2026年12月15日，美国总统特朗普在佛罗里达州迈阿密多拉尔特朗普国家高尔夫俱乐部举行的二十国集团（G20）峰会期间召开记者会。（图：路透社）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/download-1797378346859171732676249297784402026-12-15t220714z_2004121093_rc2m8pazp76e_rtrmadp_5_g20-summit.jpg?w=800&ssl=1&quality=75" alt="2026年12月15日，美国总统特朗普在佛罗里达州迈阿密多拉尔特朗普国家高尔夫俱乐部举行的二十国集团（G20）峰会期间召开记者会。（图：路透社）"></div>
 
 2026年12月15日，美国总统特朗普在佛罗里达州迈阿密多拉尔特朗普国家高尔夫俱乐部举行的二十国集团（G20）峰会期间召开记者会。（图：路透社）
 
@@ -100,7 +156,7 @@ CNN报道，习近平已抵达会场。
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fdownload-1797378022743150202730561802986622026-12-15t224818z_1746057067_rc2f8pad3uu9_rtrmadp_5_g20-summit.jpg%3Fitok%3Dj7AOnx0_&q=75" alt="美国总统特朗普在佛罗里达州迈阿密多拉尔特朗普国家高尔夫俱乐部举行的二十国集团（G20）峰会期间召开记者会。（图：路透社）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/download-1797378022743150202730561802986622026-12-15t224818z_1746057067_rc2f8pad3uu9_rtrmadp_5_g20-summit.jpg?w=800&ssl=1&quality=75" alt="美国总统特朗普在佛罗里达州迈阿密多拉尔特朗普国家高尔夫俱乐部举行的二十国集团（G20）峰会期间召开记者会。（图：路透社）"></div>
 
 美国总统特朗普在佛罗里达州迈阿密多拉尔特朗普国家高尔夫俱乐部举行的二十国集团（G20）峰会期间召开记者会。（图：路透社）
 
@@ -132,7 +188,7 @@ CNN报道，习近平已抵达会场。
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F2026-12-15t225038z_3_lynxnpembe1kf_rtroptp_4_g20-summit.jpg%3Fitok%3D5p7VoPTn&q=75" alt="2026年12月14日，墨西哥总统辛鲍姆和巴西总统卢拉在美国佛罗里达州举行的二十国集团（G20）峰会上出席全体会议。（图：路透社）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/2026-12-15t225038z_3_lynxnpembe1kf_rtroptp_4_g20-summit.jpg?w=800&ssl=1&quality=75" alt="2026年12月14日，墨西哥总统辛鲍姆和巴西总统卢拉在美国佛罗里达州举行的二十国集团（G20）峰会上出席全体会议。（图：路透社）"></div>
 
 2026年12月14日，墨西哥总统辛鲍姆和巴西总统卢拉在美国佛罗里达州举行的二十国集团（G20）峰会上出席全体会议。（图：路透社）
 
@@ -156,7 +212,7 @@ CNN报道，习近平已抵达会场。
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F2026-12-15t142240z_2_lynxnpembe1c9_rtroptp_4_india-eu-investment-treaty.jpg%3Fitok%3DUHleXQA7&q=75" alt="比利时布鲁塞尔，欧洲理事会主席安东尼奥·科斯塔（Antonio Costa）办公室内的印度和欧盟旗帜。（图：路透社）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/2026-12-15t142240z_2_lynxnpembe1c9_rtroptp_4_india-eu-investment-treaty.jpg?w=800&ssl=1&quality=75" alt="比利时布鲁塞尔，欧洲理事会主席安东尼奥·科斯塔（Antonio Costa）办公室内的印度和欧盟旗帜。（图：路透社）"></div>
 
 比利时布鲁塞尔，欧洲理事会主席安东尼奥·科斯塔（Antonio Costa）办公室内的印度和欧盟旗帜。（图：路透社）
 
@@ -169,6 +225,10 @@ CNN报道，习近平已抵达会场。
 知情人士透露，印度不愿在税收和国际仲裁问题上，改变立场。这也导致印度早前和英国的投资条约谈判停滞。
 
 根据欧盟委员会的数据，欧盟是印度最大投资来源方之一，直接投资总额从2019年的820亿欧元，增加到2024年的1330亿欧元。
+
+在狮城打工 在马存老本 马国公积金局促50万越堤族累积退休储蓄
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/09/whatsapp-image-2026-11-09-at-10.21.25-pm.jpeg?w=800&ssl=1&quality=75" alt="在狮城打工 在马存老本 马国公积金局促50万越堤族累积退休储蓄"></div>
 
 標籤：印度、欧洲联盟、India、European Union
 
@@ -190,7 +250,7 @@ CNN报道，习近平已抵达会场。
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fdownload-17973760504731339445949834339442026-12-15t093943z_1355356931_rc298pardu4g_rtrmadp_5_g20-summit-lavrov-us.jpg%3Fitok%3DueyPHKnH&q=75" alt="拉夫罗夫在晚宴上同美国国务卿卢比奥和电动车制造商特斯拉首席执行官马斯克等人谈笑风生。（图：路透社）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/download-17973760504731339445949834339442026-12-15t093943z_1355356931_rc298pardu4g_rtrmadp_5_g20-summit-lavrov-us.jpg?w=800&ssl=1&quality=75" alt="拉夫罗夫在晚宴上同美国国务卿卢比奥和电动车制造商特斯拉首席执行官马斯克等人谈笑风生。（图：路透社）"></div>
 
 拉夫罗夫在晚宴上同美国国务卿卢比奥和电动车制造商特斯拉首席执行官马斯克等人谈笑风生。（图：路透社）
 
@@ -222,7 +282,7 @@ CNN报道，习近平已抵达会场。
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F2026-12-15t220535z_1_lynxnpembe264_rtroptp_4_g20-summit.jpg%3Fitok%3DOG2smTJI&q=75" alt="2026年12月14日，沙特阿拉伯王储穆罕默德在首都利雅得通过视频连线，向二十国集团（G20）峰会发表讲话。（图：路透社）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/2026-12-15t220535z_1_lynxnpembe264_rtroptp_4_g20-summit.jpg?w=800&ssl=1&quality=75" alt="2026年12月14日，沙特阿拉伯王储穆罕默德在首都利雅得通过视频连线，向二十国集团（G20）峰会发表讲话。（图：路透社）"></div>
 
 2026年12月14日，沙特阿拉伯王储穆罕默德在首都利雅得通过视频连线，向二十国集团（G20）峰会发表讲话。（图：路透社）
 
@@ -246,7 +306,7 @@ CNN报道，习近平已抵达会场。
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F2026-12-15t210345z_2_lynxnpembe1rb_rtroptp_4_g20-summit.jpg%3Fitok%3Dd0gI5_7s&q=75" alt="2026年12月15日，美国总统特朗普和中国国家主席习近平在佛罗里达州举行的二十国集团（G20）峰会上，出席以能源领域为主题的第二场全体会议。（图：路透社）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/2026-12-15t210345z_2_lynxnpembe1rb_rtroptp_4_g20-summit.jpg?w=800&ssl=1&quality=75" alt="2026年12月15日，美国总统特朗普和中国国家主席习近平在佛罗里达州举行的二十国集团（G20）峰会上，出席以能源领域为主题的第二场全体会议。（图：路透社）"></div>
 
 2026年12月15日，美国总统特朗普和中国国家主席习近平在佛罗里达州举行的二十国集团（G20）峰会上，出席以能源领域为主题的第二场全体会议。（图：路透社）
 
@@ -274,7 +334,7 @@ artificial intelligence
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fdownload-1797377568641113888041340283277632026-12-15t230914z_1789862701_rc2f8pay0a9r_rtrmadp_5_g20-summit.jpg%3Fitok%3DciPz6s1x&q=75" alt="2026年12月15日，美国总统特朗普在佛罗里达州迈阿密多拉尔特朗普国家高尔夫俱乐部举行的二十国集团（G20）峰会期间召开记者会。（图：路透社）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/download-1797377568641113888041340283277632026-12-15t230914z_1789862701_rc2f8pay0a9r_rtrmadp_5_g20-summit.jpg?w=800&ssl=1&quality=75" alt="2026年12月15日，美国总统特朗普在佛罗里达州迈阿密多拉尔特朗普国家高尔夫俱乐部举行的二十国集团（G20）峰会期间召开记者会。（图：路透社）"></div>
 
 2026年12月15日，美国总统特朗普在佛罗里达州迈阿密多拉尔特朗普国家高尔夫俱乐部举行的二十国集团（G20）峰会期间召开记者会。（图：路透社）
 
@@ -292,60 +352,6 @@ artificial intelligence
 
 
 ---
-### G20迈阿密峰会落幕 联合宣言未具体提及伊朗或俄乌战争
-
-*2026-12-16 06:59｜8world*
-
-摘要：二十国集团迈阿密峰会闭幕，宣言未具体提及伊朗或俄乌战争。
-
-宣言关注能源供应受干扰，强调保障霍尔木兹海峡、曼德海峡和黑海等航道自由安全。
-
-宣言称超级智能潜力巨大但需降低风险；19个成员和17个受邀嘉宾国支持，巴西未签署。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F2026-12-15t225224z_1440554991_rc2f8panwmrl_rtrmadp_3_g20-summit.jpg%3Fitok%3DOcYeXmdz&q=75" alt="2026年12月15日，美国总统特朗普在佛罗里达州迈阿密多拉尔特朗普国家高尔夫俱乐部举行的二十国集团（G20）峰会期间召开记者会，美国商务部长卢特尼克和国务卿鲁比奥陪同出席。（图：路透社）"></div>
-
-2026年12月15日，美国总统特朗普在佛罗里达州迈阿密多拉尔特朗普国家高尔夫俱乐部举行的二十国集团（G20）峰会期间召开记者会，美国商务部长卢特尼克和国务卿鲁比奥陪同出席。（图：路透社）
-
-在美国迈阿密举行的二十国集团领导人峰会结束，会后发表的宣言没有具体提及伊朗或俄乌战争。 《美国有线电视新闻网（CNN）》报道，宣言表达了各国领导人对能源供应持续受到干扰的担忧，并强调结束冲突的必要性。 宣言指出，确保包括霍尔木兹海峡、曼德海峡和黑海在内的航道自由、安全和可预见的航行，以及解决持续不断的战争和冲突，对维持持久经济增长至关重要。 在人工智能方面，出于对轮值主席国美国的尊重，宣言采用超级智能一词，并表示这项技术具有巨大潜力，但也呼吁采取措施降低相关风险。不过，宣言在这方面的措辞，不如部分外国领导人早前在会议上发表的言论强硬。 在能源方面，宣言强调，二十国集团成员国都拥有主权权利，可自行选择最符合本国人民需求的能源组合。 这份宣言获得与会的19个成员和17个受邀嘉宾国支持，只有巴西未签署。
-
-標籤：二十国集团领导人峰会、G20 Summit、俄乌战争
-
-
----
-### 国际原油价格滑落 创四个月新低
-
-*2026-12-16 06:54｜8world*
-
-国际原油价格滑落近2%，创下四个月来的新低。在欧美隔夜市场，伦敦布伦特原油期货每桶跌1.61美元，报83.17美元；美国西得克萨斯州中质原油期货跌1.44美元，报76.08美元。交易员说，市场对经济增长放缓和能源需求下降的担忧，抵消了中东航运面临的威胁，导致油价下跌。
-
-摘要：国际原油价格滑落近2%，创4个月新低。
-
-欧美隔夜市场，布伦特原油期货报每桶83.17美元；美国西得州中质原油期货报76.08美元。
-
-交易员指，市场对经济放缓和能源需求下降的担忧，抵消中东航运威胁影响。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F30%2Fscreenshot_2026-10-30_111010.png%3Fitok%3Dcv_DcTS-&q=75" alt="欧洲11个国家承诺释放石油储备。（图：美联社）"></div>
-
-欧洲11个国家承诺释放石油储备。（图：美联社）
-
-国际原油价格滑落近2%，创下四个月来的新低。
-
-在欧美隔夜市场，伦敦布伦特原油期货每桶跌1.61美元，报83.17美元；美国西得克萨斯州中质原油期货跌1.44美元，报76.08美元。
-
-交易员说，市场对经济增长放缓和能源需求下降的担忧，抵消了中东航运面临的威胁，导致油价下跌。
-
-標籤：油价、原油价格、oil prices
-
-
----
 ### Parking.sg网安事故 黑客尝试入侵多达254次
 
 *2026-12-16 00:31｜8world*
@@ -359,8 +365,6 @@ artificial intelligence
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fparking-sg-app.png%3Fitok%3D0VVkmXgk&q=75" alt="Parking.sg应用程序。（图：通讯及新闻部）"></div>
 
 Parking.sg应用程序。（图：通讯及新闻部）
 
@@ -432,8 +436,6 @@ Parking.sg应用程序。（图：通讯及新闻部）
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Funtitled_design_1.jpg%3Fitok%3DIHy8nR9y&q=75" alt="妇女伸手按下车厢内的紧急按钮。（图：Tiktok/djlkx）"></div>
-
 妇女伸手按下车厢内的紧急按钮。（图：Tiktok/djlkx）
 
 一名妇女日前在地铁上责骂年轻女生穿着不当，还多次按下列车内的紧急按钮。警方证实，这名63岁妇女涉嫌扰乱公共秩序，目前正协助警方调查。
@@ -448,7 +450,7 @@ Parking.sg应用程序。（图：通讯及新闻部）
 
 她表示，当天自己和朋友向警员讲述事情经过后，还在地铁站等候了几个小时，直到晚上8、9点完成所有相关程序才得以回家。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Funtitled_design.jpg%3Fitok%3DkzZKkal_&q=75" alt="一名妇女一天内两度在地铁上责骂陌生年轻女生穿着不当。（左图：Tiktok/L，右图：Tiktok/djlkx）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/untitled_design.jpg?w=800&ssl=1&quality=75" alt="一名妇女一天内两度在地铁上责骂陌生年轻女生穿着不当。（左图：Tiktok/L，右图：Tiktok/djlkx）"></div>
 
 一名妇女一天内两度在地铁上责骂陌生年轻女生穿着不当。（左图：Tiktok/L，右图：Tiktok/djlkx）
 
@@ -470,7 +472,7 @@ Parking.sg应用程序。（图：通讯及新闻部）
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fdesign_untitled_27.png%3Fitok%3D_0fieGWd&q=75" alt="售卖熟食的被告Abdul Khalil Abdul Mohsen去年11月因为一个负面评价在网上骚扰和起底一名中学生。当中，他也曾发布片段悬赏共1500元要求见到受害者、或是获得受害者家长的电话号码。（图：法庭文件）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/design_untitled_27.png?w=800&ssl=1&quality=75" alt="售卖熟食的被告Abdul Khalil Abdul Mohsen去年11月因为一个负面评价在网上骚扰和起底一名中学生。当中，他也曾发布片段悬赏共1500元要求见到受害者、或是获得受害者家长的电话号码。（图：法庭文件）"></div>
 
 售卖熟食的被告Abdul Khalil Abdul Mohsen去年11月因为一个负面评价在网上骚扰和起底一名中学生。当中，他也曾发布片段悬赏共1500元要求见到受害者、或是获得受害者家长的电话号码。（图：法庭文件）
 
@@ -524,7 +526,7 @@ Parking.sg应用程序。（图：通讯及新闻部）
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F3844202-20171003-sg-handcuffs-stock4.jpg%3Fitok%3D9mNk5F06&q=75" alt="示意图。（图: istock）"></div><p align="center"><em>示意图。（图: istock）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/3844202-20171003-sg-handcuffs-stock4.jpg?w=800&ssl=1&quality=75" alt="示意图。（图: istock）"></div><p align="center"><em>示意图。（图: istock）</em></p>
 
 酒店发现可疑住客后报警，揭发一起涉及金条的诈骗相关案件。一名37岁男子涉嫌协助诈骗团伙收取和转交价值超过3万1000元的金条而被捕，他将在明天（16日）被控上法庭。 警方今天（15日）发文告说，当局昨天（14日）接获求助电话，指如切路一家酒店有一名可疑住客。 警员到场后检查男子的手机，发现他涉嫌代他人收取和转交涉及投资骗局的物品。 初步调查显示，男子曾向一名投资骗局的受害者收取两根总值约3万1640元的金条，再将金条转交给诈骗团伙中身份不明的成员。 男子将在明天被控协助他人保留犯罪所得。一旦罪成，可被判坐牢最长十年、罚款最高50万元，或两者兼施。 警方强调，当局严肃看待任何涉及诈骗的行为，并将依法处置违法者。 诈骗分子、诈骗团伙成员或为团伙招募成员的人士将面对至少六下、最多24下的强制鞭刑。协助诈骗分子清洗诈骗所得的钱骡，则可能被判最多12下鞭刑。 任何被发现与这类罪案有关的人士都将被追究责任。 在设施限制框架（Facility Restriction Framework）下，所有涉及钱骡罪行的人士都可能面临银行服务及手机线路使用的限制，以防止他们继续协助诈骗活动。
 
@@ -546,7 +548,7 @@ Parking.sg应用程序。（图：通讯及新闻部）
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fscreenshot_2026-12-15_232232.png%3Fitok%3DU0XECcqG&q=75" alt="（图：Google Maps）"></div><p align="center"><em>（图：Google Maps）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/screenshot_2026-12-15_232232.png?w=800&ssl=1&quality=75" alt="（图：Google Maps）"></div><p align="center"><em>（图：Google Maps）</em></p>
 
 针对在丹那美拉海岸路增设隔栏以加强骑行安全的建议，有脚踏车骑士认为，隔栏虽能防止重型车辆侵入脚踏车道，保障骑士的安全，但当局也应考虑拓宽车道，让骑士有足够空间骑行。
 
@@ -576,11 +578,11 @@ Parking.sg应用程序。（图：通讯及新闻部）
 
 其他建议包括调低道路车速上限，以及规定重型车辆司机必须接受驾驶盲区安全培训。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F12%2F903361051_2416843985814257_7538464394330399590_n.jpeg%3Fitok%3DSS1oEmkv&q=75" alt="本地接连发生多起致命脚踏车车祸 两组织吁公路使用者提高警惕"></div><p align="center"><em>本地接连发生多起致命脚踏车车祸 两组织吁公路使用者提高警惕</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/12/903361051_2416843985814257_7538464394330399590_n.jpeg?w=800&ssl=1&quality=75" alt="本地接连发生多起致命脚踏车车祸 两组织吁公路使用者提高警惕"></div><p align="center"><em>本地接连发生多起致命脚踏车车祸 两组织吁公路使用者提高警惕</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F28%2F20210916_road_cyclist_cna_gaya_chandramohan.png%3Fitok%3D5ziAwV25&q=75" alt="脚踏车骑士和驾车人士 为何越来越“势不两立”？"></div><p align="center"><em>脚踏车骑士和驾车人士 为何越来越“势不两立”？</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/28/20210916_road_cyclist_cna_gaya_chandramohan.png?w=800&ssl=1&quality=75" alt="脚踏车骑士和驾车人士 为何越来越“势不两立”？"></div><p align="center"><em>脚踏车骑士和驾车人士 为何越来越“势不两立”？</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fimg_8330.png%3Fitok%3DVtWaZQlq&q=75" alt="陆路交通管理局将加大执法力度 取缔重型车辆超载"></div><p align="center"><em>陆路交通管理局将加大执法力度 取缔重型车辆超载</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/img_8330.png?w=800&ssl=1&quality=75" alt="陆路交通管理局将加大执法力度 取缔重型车辆超载"></div><p align="center"><em>陆路交通管理局将加大执法力度 取缔重型车辆超载</em></p>
 
 標籤：丹那美拉海岸路、脚踏车
 
@@ -600,7 +602,7 @@ Parking.sg应用程序。（图：通讯及新闻部）
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fgfx_acres_bird.jpeg%3Fitok%3DW9uOoL85&q=75" alt="关爱动物研究协会今年已展开近4000次动物救援行动，超过去年的3800多次，创下历来最高纪录。"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/gfx_acres_bird.jpeg?w=800&ssl=1&quality=75" alt="关爱动物研究协会今年已展开近4000次动物救援行动，超过去年的3800多次，创下历来最高纪录。"></div>
 
 关爱动物研究协会今年已展开近4000次动物救援行动，超过去年的3800多次，创下历来最高纪录。
 
@@ -678,7 +680,7 @@ ACRES野生动物救援与康复经理林倩俪（Karina Lim）表示，这只�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fskylines_sg_netherlands.jpg%3Fitok%3DbHRsSu90&q=75" alt="新加坡和荷兰。（图：istock）"></div><p align="center"><em>新加坡和荷兰。（图：istock）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/skylines_sg_netherlands.jpg?w=800&ssl=1&quality=75" alt="新加坡和荷兰。（图：istock）"></div><p align="center"><em>新加坡和荷兰。（图：istock）</em></p>
 
 总理黄循财和荷兰首相罗布·耶滕（Rob Jetten）今天（15日）在美国迈阿密举行的二十国集团（G20）峰会场边发表联合声明，宣布在当前全球局势下，深化双边伙伴关系，加强半导体供应链及防务科技合作，并探讨深化关键海底基础设施保护领域的合作。
 
@@ -748,7 +750,7 @@ ACRES野生动物救援与康复经理林倩俪（Karina Lim）表示，这只�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Funtitled_design.jpg%3Fitok%3DVdzVKZJU&q=75" alt="一名妇女一天内两度在地铁上责骂陌生年轻女生穿着不当。（左图：Tiktok/L，右图：Tiktok/djlkx）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/untitled_design.jpg?w=800&ssl=1&quality=75" alt="一名妇女一天内两度在地铁上责骂陌生年轻女生穿着不当。（左图：Tiktok/L，右图：Tiktok/djlkx）"></div>
 
 一名妇女一天内两度在地铁上责骂陌生年轻女生穿着不当。（左图：Tiktok/L，右图：Tiktok/djlkx）
 
@@ -782,15 +784,13 @@ Mei表示，由于不想与妇女发生争执，也不想在地铁上引发争�
 
 一名身穿SMRT制服的工作人员走进车厢询问情况，并尝试制止情绪激动的妇女并带她下车。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fscreenshot_2026-12-15_224506_-_edited.png%3Fitok%3DjLxr3IQ2&q=75" alt="一名身穿SMRT制服的工作人员走进车厢询问情况。（图：Tiktok/djlkx）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/screenshot_2026-12-15_224506_-_edited.png?w=800&ssl=1&quality=75" alt="一名身穿SMRT制服的工作人员走进车厢询问情况。（图：Tiktok/djlkx）"></div>
 
 一名身穿SMRT制服的工作人员走进车厢询问情况。（图：Tiktok/djlkx）
 
 没想到妇女情绪变得更加激动，一再指责两名女生，称两人“在社会上制造乱象”，要求工作人员把两人赶下车，还伸手按下车厢内的紧急按钮。
 
 根据Mei描述，妇女前后按了紧急按钮约四至五次。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Funtitled_design_1.jpg%3Fitok%3DpJSm3s-_&q=75" alt="妇女伸手按下车厢内的紧急按钮。（图：Tiktok/djlkx）"></div>
 
 妇女伸手按下车厢内的紧急按钮。（图：Tiktok/djlkx）
 
@@ -802,7 +802,7 @@ Mei表示，由于不想与妇女发生争执，也不想在地铁上引发争�
 
 当工作人员请三人离开车厢，看到Mei和朋友一起下车，妇女这时才随同一起下车。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fscreenshot_2026-12-15_224724_-_edited.png%3Fitok%3DNLMmz_LI&q=75" alt="另一名SMRT工作人员上前协助处理，请三人离开车厢。（图：Tiktok/djlkx）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/screenshot_2026-12-15_224724_-_edited.png?w=800&ssl=1&quality=75" alt="另一名SMRT工作人员上前协助处理，请三人离开车厢。（图：Tiktok/djlkx）"></div>
 
 另一名SMRT工作人员上前协助处理，请三人离开车厢。（图：Tiktok/djlkx）
 
@@ -822,6 +822,8 @@ Mei表示，直到晚上8、9点后，才有相关人员前来记录事件经过
 
 《8视界新闻网》已向警方和SMRT查询更多详情。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/09/whatsapp-image-2026-11-09-at-10.21.25-pm.jpeg?w=800&ssl=1&quality=75" alt="在狮城打工 在马存老本 马国公积金局促50万越堤族累积退休储蓄"></div><p align="center"><em>在狮城打工 在马存老本 马国公积金局促50万越堤族累积退休储蓄</em></p>
+
 標籤：穿着、妇女、地铁、Somerset mrt、SMRT Train、yishun
 
 
@@ -840,13 +842,13 @@ Instarem星期二（15日）在官网发布通告说，已开始为受影响的�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Famaze_card_instarem_notice_20261215.png%3Fitok%3DYxAZOY4l&q=75" alt="总部设在新加坡的跨境支付平台Instarem及旗下的amaze卡从12月5日起暂停服务。公司至今未对外交代究竟发生了什么事，对用户的个人金融资料造成什么影响。（图：亚洲新闻台CNA）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/amaze_card_instarem_notice_20261215.png?w=800&ssl=1&quality=75" alt="总部设在新加坡的跨境支付平台Instarem及旗下的amaze卡从12月5日起暂停服务。公司至今未对外交代究竟发生了什么事，对用户的个人金融资料造成什么影响。（图：亚洲新闻台CNA）"></div>
 
 总部设在新加坡的跨境支付平台Instarem及旗下的amaze卡从12月5日起暂停服务。公司至今未对外交代究竟发生了什么事，对用户的个人金融资料造成什么影响。（图：亚洲新闻台CNA）
 
 提供国际转账和多元货币电子钱包服务的Instarem及旗下的amaze卡，宣布服务暂停至今已有至少10天。公司的处理方式被不少用户诟病。除了担心与平台绑定的信用卡资料是否安全，用户也质疑公司至今没有解释所发现的“异常活动”究竟是什么。 Instarem星期二（15日）在官网发布通告说，已开始为受影响的客户办理退款。 有用户向亚洲新闻台CNA表示，退款到账之前没有收到任何通知。 29岁的商业分析师Evan Ang说，由于无法登入应用程序，他无法解除amaze卡与个人信用卡的绑定。他担心信用卡资料可能外泄，因此频频查看信用卡账单，留意是否出现未经授权的交易。 “他们处理得不太透明。我认为这样的公司服务中断那么长的时间，实在是说不过去。” 总部设在新加坡的Instarem是在这个月5日宣布因发现系统有“异常活动”，因此暂停amaze卡等服务。 接受CNA访问的用户说，早在12月2日就已无法登入Instarem平台。 当天平台因预定的系统维护而下线，原定持续一小时。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fscreenshot_2026-12-15_203948.png%3Fitok%3DpN7vsjUI&q=75" alt="Instarem官网的通告具体（15日）显示，公司正在为用户进行退款，并会发出电邮通知相关客户。"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/screenshot_2026-12-15_203948.png?w=800&ssl=1&quality=75" alt="Instarem官网的通告具体（15日）显示，公司正在为用户进行退款，并会发出电邮通知相关客户。"></div>
 
 Instarem官网的通告具体（15日）显示，公司正在为用户进行退款，并会发出电邮通知相关客户。
 
@@ -872,7 +874,7 @@ Instarem首席营运长Spencer Hanlon本月5日告诉亚洲新闻台，公司在
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fweb_4.png%3Fitok%3DfO9BpJJe&q=75" alt="马国茶餐室选择恢复现金交易。（图：星洲日报）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/web_4.png?w=800&ssl=1&quality=75" alt="马国茶餐室选择恢复现金交易。（图：星洲日报）"></div>
 
 马国茶餐室选择恢复现金交易。（图：星洲日报）
 
@@ -908,7 +910,7 @@ Instarem首席营运长Spencer Hanlon本月5日告诉亚洲新闻台，公司在
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fimage-5bf7d386.jpg%3Fitok%3D3GKrHFkb&q=75" alt="峇淡中心国际渡轮码头。（图：安塔拉通讯社）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/image-5bf7d386.jpg?w=800&ssl=1&quality=75" alt="峇淡中心国际渡轮码头。（图：安塔拉通讯社）"></div>
 
 峇淡中心国际渡轮码头。（图：安塔拉通讯社）
 
@@ -946,7 +948,7 @@ Instarem首席营运长Spencer Hanlon本月5日告诉亚洲新闻台，公司在
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F09%2Fwhatsapp-image-2026-11-09-at-10.21.25-pm.jpeg%3Fitok%3Dn_WVtQht&q=75" alt="新柔长堤。（图：叶衍娴）"></div><p align="center"><em>新柔长堤。（图：叶衍娴）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/09/whatsapp-image-2026-11-09-at-10.21.25-pm.jpeg?w=800&ssl=1&quality=75" alt="新柔长堤。（图：叶衍娴）"></div><p align="center"><em>新柔长堤。（图：叶衍娴）</em></p>
 
 万名在新加坡工作的马国人，通过自愿缴纳公积金的方式，持续累积退休储蓄。
 
@@ -976,7 +978,7 @@ Instarem首席营运长Spencer Hanlon本月5日告诉亚洲新闻台，公司在
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F27%2F2025-10-27_15h21_25.png%3Fitok%3DWhLASisL&q=75" alt="泰国王太后诗丽吉逝世。（图：法新社）"></div><p align="center"><em>泰国王太后诗丽吉逝世。（图：法新社）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/27/2025-10-27_15h21_25.png?w=800&ssl=1&quality=75" alt="泰国王太后诗丽吉逝世。（图：法新社）"></div><p align="center"><em>泰国王太后诗丽吉逝世。（图：法新社）</em></p>
 
 泰国已故王太后诗丽吉的火葬典礼明天（16日）在曼谷举行，来自15个国家的王室成员和政府高官将出席，包括我国副总理颜金勇。
 
@@ -1010,7 +1012,7 @@ Instarem首席营运长Spencer Hanlon本月5日告诉亚洲新闻台，公司在
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Ffdalybinbbnifn3tn5d25p2bpi.jpg%3Fitok%3DYLsScAWB&q=75" alt="泰国。（图：路透社）"></div><p align="center"><em>泰国。（图：路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/fdalybinbbnifn3tn5d25p2bpi.jpg?w=800&ssl=1&quality=75" alt="泰国。（图：路透社）"></div><p align="center"><em>泰国。（图：路透社）</em></p>
 
 泰国政府批准向外国游客征收450泰铢，约相等于17新元的入境费。
 
@@ -1040,7 +1042,7 @@ Instarem首席营运长Spencer Hanlon本月5日告诉亚洲新闻台，公司在
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fdcwp3bddnflv5pnno22fkq6mpa.jpg%3Fitok%3DDOBUmH7n&q=75" alt="泰国机场。（图：路透社）"></div><p align="center"><em>泰国机场。（图：路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/dcwp3bddnflv5pnno22fkq6mpa.jpg?w=800&ssl=1&quality=75" alt="泰国机场。（图：路透社）"></div><p align="center"><em>泰国机场。（图：路透社）</em></p>
 
 泰国交通部长披帕表示，泰国必须提升机场设施和服务水平，才能同新加坡竞争航空枢纽的地位。
 
@@ -1076,7 +1078,7 @@ Instarem首席营运长Spencer Hanlon本月5日告诉亚洲新闻台，公司在
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fscreenshot_2026-12-15_144958.png%3Fitok%3D9TJYhd9Q&q=75" alt="印尼警方瓦解涉嫌走私毒品的集团团伙。（图：CNA）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/screenshot_2026-12-15_144958.png?w=800&ssl=1&quality=75" alt="印尼警方瓦解涉嫌走私毒品的集团团伙。（图：CNA）"></div>
 
 印尼警方瓦解涉嫌走私毒品的集团团伙。（图：CNA）
 
@@ -1110,7 +1112,7 @@ Instarem首席营运长Spencer Hanlon本月5日告诉亚洲新闻台，公司在
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fpenang.jpg%3Fitok%3DZ02Sv5Rm&q=75" alt="母亲陈爱惜为爱儿擦拭棺木时，难掩丧子之痛，泣不成声。（图：中国报）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/penang.jpg?w=800&ssl=1&quality=75" alt="母亲陈爱惜为爱儿擦拭棺木时，难掩丧子之痛，泣不成声。（图：中国报）"></div>
 
 母亲陈爱惜为爱儿擦拭棺木时，难掩丧子之痛，泣不成声。（图：中国报）
 
@@ -1150,7 +1152,7 @@ Instarem首席营运长Spencer Hanlon本月5日告诉亚洲新闻台，公司在
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fgenting.jpg%3Fitok%3D9_F01RwH&q=75" alt="两名分别来自阿尔及利亚及黎巴嫩的外籍男子，在文冬推事庭被控谋杀罪。（图：中国报）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/genting.jpg?w=800&ssl=1&quality=75" alt="两名分别来自阿尔及利亚及黎巴嫩的外籍男子，在文冬推事庭被控谋杀罪。（图：中国报）"></div>
 
 两名分别来自阿尔及利亚及黎巴嫩的外籍男子，在文冬推事庭被控谋杀罪。（图：中国报）
 
@@ -1196,7 +1198,7 @@ Instarem首席营运长Spencer Hanlon本月5日告诉亚洲新闻台，公司在
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fscreenshot_2026-12-15_124434.png%3Fitok%3DsyrJFUej&q=75" alt="印尼国家研究与创新局局长阿里夫。（图：安塔拉通讯社）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/screenshot_2026-12-15_124434.png?w=800&ssl=1&quality=75" alt="印尼国家研究与创新局局长阿里夫。（图：安塔拉通讯社）"></div>
 
 印尼国家研究与创新局局长阿里夫。（图：安塔拉通讯社）
 
@@ -1226,7 +1228,7 @@ Instarem首席营运长Spencer Hanlon本月5日告诉亚洲新闻台，公司在
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F1412indo.jpg%3Fitok%3DWyumnK3R&q=75" alt="货车的车头悬挂在墙外，令人捏一把冷汗。（图：网络）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/1412indo.jpg?w=800&ssl=1&quality=75" alt="货车的车头悬挂在墙外，令人捏一把冷汗。（图：网络）"></div>
 
 货车的车头悬挂在墙外，令人捏一把冷汗。（图：网络）
 
@@ -1262,77 +1264,25 @@ Instarem首席营运长Spencer Hanlon本月5日告诉亚洲新闻台，公司在
 
 
 ---
-### 墨西哥总统赴迈阿密参加G20峰会 乘经济舱住三星酒店
+### G20迈阿密峰会落幕 联合宣言未具体提及伊朗或俄乌战争
 
-*2026-12-15 23:18｜8world*
+*2026-12-16 06:59｜8world*
 
-摘要：墨西哥总统辛鲍姆13日乘民航经济舱赴迈阿密出席G20峰会，并入住会场附近三星级酒店，引发关注。
+摘要：二十国集团迈阿密峰会闭幕，宣言未具体提及伊朗或俄乌战争。
 
-墨西哥官员称，她避开特朗普持有的峰会度假村，是为区分外交关系与美国总统私人财产。
+宣言关注能源供应受干扰，强调保障霍尔木兹海峡、曼德海峡和黑海等航道自由安全。
 
-辛鲍姆上月赴深圳出席APEC也搭经济舱；彭博社称节俭出访是她受欢迎的核心因素。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fweb_6.png%3Fitok%3DEpRrBYx6&q=75" alt="墨西哥总统辛鲍姆。（图：路透社）"></div><p align="center"><em>墨西哥总统辛鲍姆。（图：路透社）</em></p>
-
-墨西哥总统辛鲍姆乘坐民航客机经济舱，前往美国佛罗里达州迈阿密参加二十国集团（ G20 ）领导人峰会，并选择入住峰会举办地附近的一家三星级酒店，而非美国总统特朗普的豪华度假村，引发关注。
-
-韩国媒体《每日经济》引述墨西哥当地日报《拉霍尔纳达》报道，辛鲍姆星期天（ 13 日）乘坐民航客机从墨西哥城抵达迈阿密国际机场时，受到当地侨民欢迎。
-
-随行人员包括墨西哥经济部长马塞洛 · 埃布拉德（ Marcelo Ebrard ）、外交部长罗伯托 · 贝拉斯科（ Roberto Velasco ）、工作人员和几名顾问。
-
-据报道，美国特勤局人员曾试图阻止民众与媒体接近辛鲍姆，但未成功。她甚至与民众拥抱、合影并签名。
-
-她称赞身在美国的墨西哥移民，说： “ 我们称他们为国家英雄。 “ 她也表示，为了让家人过上更好的生活而离开墨西哥绝非易事，墨西哥政府始终心系移民。
-
-彭博社指出，辛鲍姆一行人入住峰会举办地附近的一家三星级酒店。
-
-一名墨西哥政府官员解释，由于峰会举办地是美国总统特朗普持有的特朗普多拉国家酒店（ Trump National Doral ）度假村，辛鲍姆此举旨在将国家间的外交关系与美国总统的私人财产区分开来。
-
-报道还指出，法国总统马克龙、英国首相伯纳姆等人也选择入住外部酒店。
-
-辛鲍姆上月因乘坐民航经济舱前往中国深圳参加亚太经济合作组织（ APEC ）领导人会议，也引发关注。
-
-据报道，她乘坐中国南方航空的经济舱，从墨西哥城经蒂华纳（ Tijuana ）飞往深圳，飞行时间约 20 小时。
-
-彭博社指出，辛鲍姆的前任出售了总统专机，而节俭出访是她广受欢迎的核心因素。
-
-標籤：墨西哥、Mexico、辛鲍姆、Claudia Sheinbaum、经济舱乘、economy class、G20 Summit、二十国集团领导人峰会
-
-
----
-### OpenAI据报将促美国设AI监管机构 推动国际安全标准
-
-*2026-12-15 22:45｜8world*
-
-摘要：美国人工智能公司OpenAI据报将建议美国政府设立专门监管人工智能的联邦机构，并推动国际合作，制定共同的安全标准。
-
-根据建议，新机构将为最先进的人工智能系统设定能力上限及进行安全审查。未达到安全标准的企业，必须先解决相关风险，才能继续研发。
-
-多名商界领袖近期也警告，利用人工智能发动的网络攻击，可能扰乱银行等关键基础设施。
+宣言称超级智能潜力巨大但需降低风险；19个成员和17个受邀嘉宾国支持，巴西未签署。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F13%2F2026-09-13_19h54_08_0.png%3Fitok%3DBH_M17om&q=75" alt="OpenAI。（图：路透社）"></div><p align="center"><em>OpenAI。（图：路透社）</em></p>
+2026年12月15日，美国总统特朗普在佛罗里达州迈阿密多拉尔特朗普国家高尔夫俱乐部举行的二十国集团（G20）峰会期间召开记者会，美国商务部长卢特尼克和国务卿鲁比奥陪同出席。（图：路透社）
 
-据报道，美国人工智能公司OpenAI将建议美国政府设立专门监管人工智能的联邦机构，并同相应的国际机构合作，推动制定共同的人工智能安全标准。
+在美国迈阿密举行的二十国集团领导人峰会结束，会后发表的宣言没有具体提及伊朗或俄乌战争。 《美国有线电视新闻网（CNN）》报道，宣言表达了各国领导人对能源供应持续受到干扰的担忧，并强调结束冲突的必要性。 宣言指出，确保包括霍尔木兹海峡、曼德海峡和黑海在内的航道自由、安全和可预见的航行，以及解决持续不断的战争和冲突，对维持持久经济增长至关重要。 在人工智能方面，出于对轮值主席国美国的尊重，宣言采用超级智能一词，并表示这项技术具有巨大潜力，但也呼吁采取措施降低相关风险。不过，宣言在这方面的措辞，不如部分外国领导人早前在会议上发表的言论强硬。 在能源方面，宣言强调，二十国集团成员国都拥有主权权利，可自行选择最符合本国人民需求的能源组合。 这份宣言获得与会的19个成员和17个受邀嘉宾国支持，只有巴西未签署。
 
-美国新闻网站Axios报道，OpenAI首席执行官奥尔特曼（Sam Altman）和总裁布罗克曼（Greg Brockman）今天（15日）将前往华盛顿，向美国国会和特朗普政府提出这项建议。
-
-奥尔特曼昨天（14日）在佛罗里达州举行的二十国集团峰会场边，向各国领导人提出有关构想，并强调美国联邦政府必须发挥领导作用，加快推进人工智能监管工作。
-
-根据建议，新机构将为最先进的人工智能系统设定明确的能力上限，并进行安全审查。未能达到安全标准的企业，必须先解决相关风险，才能继续推进研发。
-
-OpenAI也表示，不会等待联邦政府采取行动，而是会在这期间同加利福尼亚州和其他州合作。
-
-多名商界领袖近期也对人工智能带来的安全风险发出警告。摩根大通首席执行官戴蒙（Jamie Dimon）和微软总裁史密斯（Brad Smith）上星期告诉美国国会议员，利用人工智能发动的网络攻击可能扰乱包括银行在内的关键基础设施。
-
-標籤：OpenAI、人工智能、监管机构、安全标准、Artificial Intelligence
+標籤：二十国集团领导人峰会、G20 Summit、俄乌战争
 
 
 ---
@@ -1350,7 +1300,7 @@ OpenAI也表示，不会等待联邦政府采取行动，而是会在这期间�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fp2iq6wu73rp2dnq6wrc2bg6gxe.jpg%3Fitok%3DLWbvKeLS&q=75" alt="示意图。（图：路透社）"></div><p align="center"><em>示意图。（图：路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/p2iq6wu73rp2dnq6wrc2bg6gxe.jpg?w=800&ssl=1&quality=75" alt="示意图。（图：路透社）"></div><p align="center"><em>示意图。（图：路透社）</em></p>
 
 香港黄金交易所计划在荃湾设立容量达500吨的黄金仓库，并建议政府在北部都会区发展黄金产业园区，提升竞争力。
 
@@ -1380,7 +1330,7 @@ OpenAI也表示，不会等待联邦政府采取行动，而是会在这期间�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fweb_2.png%3Fitok%3DlOBc7tRH&q=75" alt="上海副市长卢山及其他中国大陆官员罕见访问台湾。（图：法新社）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/web_2.png?w=800&ssl=1&quality=75" alt="上海副市长卢山及其他中国大陆官员罕见访问台湾。（图：法新社）"></div>
 
 上海副市长卢山及其他中国大陆官员罕见访问台湾。（图：法新社）
 
@@ -1428,7 +1378,7 @@ OpenAI也表示，不会等待联邦政府采取行动，而是会在这期间�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fimage-3c77fe7e.jpg%3Fitok%3DrsHIx0Xx&q=75" alt="台湾国民党党主席郑丽文。（图：TVBS新闻）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/image-3c77fe7e.jpg?w=800&ssl=1&quality=75" alt="台湾国民党党主席郑丽文。（图：TVBS新闻）"></div>
 
 台湾国民党党主席郑丽文。（图：TVBS新闻）
 
@@ -1462,7 +1412,7 @@ OpenAI也表示，不会等待联邦政府采取行动，而是会在这期间�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fscreenshot_2026-12-15_144225.png%3Fitok%3Dc3NEQhaT&q=75" alt="被判谋杀罪成、终身监禁的蔡天凤前家翁邝球（中）不服裁决，已提出上诉。（图：星岛头条）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/screenshot_2026-12-15_144225.png?w=800&ssl=1&quality=75" alt="被判谋杀罪成、终身监禁的蔡天凤前家翁邝球（中）不服裁决，已提出上诉。（图：星岛头条）"></div>
 
 被判谋杀罪成、终身监禁的蔡天凤前家翁邝球（中）不服裁决，已提出上诉。（图：星岛头条）
 
@@ -1494,7 +1444,7 @@ OpenAI也表示，不会等待联邦政府采取行动，而是会在这期间�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fyellow_syringe_and_play_button_centered.png%3Fitok%3DtAFwZsnv&q=75" alt="中国一名体重不到50公斤的女子向朋友购买 “减肥针“，自行加倍剂量注射。（图：潇湘晨报）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/yellow_syringe_and_play_button_centered.png?w=800&ssl=1&quality=75" alt="中国一名体重不到50公斤的女子向朋友购买 “减肥针“，自行加倍剂量注射。（图：潇湘晨报）"></div>
 
 中国一名体重不到50公斤的女子向朋友购买 “减肥针“，自行加倍剂量注射。（图：潇湘晨报）
 
@@ -1566,7 +1516,7 @@ OpenAI也表示，不会等待联邦政府采取行动，而是会在这期间�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F1412hk.jpeg%3Fitok%3DnegbyaaH&q=75" alt="爆炸发生后，工厦严重受损，其中一名女伤者被送院抢救。（图：香港01）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/1412hk.jpeg?w=800&ssl=1&quality=75" alt="爆炸发生后，工厦严重受损，其中一名女伤者被送院抢救。（图：香港01）"></div>
 
 爆炸发生后，工厦严重受损，其中一名女伤者被送院抢救。（图：香港01）
 
@@ -1590,7 +1540,7 @@ OpenAI也表示，不会等待联邦政府采取行动，而是会在这期间�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F1c886d13-1224-443c-beef-d688ee916b48.png%3Fitok%3DHKRY5r2x&q=75" alt="（示意图：iStock)"></div><p align="center"><em>（示意图：iStock)</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/1c886d13-1224-443c-beef-d688ee916b48.png?w=800&ssl=1&quality=75" alt="（示意图：iStock)"></div><p align="center"><em>（示意图：iStock)</em></p>
 
 中国一名男子年轻时入狱，出狱后与妻子离婚，三十多年来未抚养子女，如今中风瘫痪，起诉三名子女要求支付赡养费，法院最终判每人每月支付800元人民币（约148新元）。
 
@@ -1622,7 +1572,7 @@ OpenAI也表示，不会等待联邦政府采取行动，而是会在这期间�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fimage_20261214171315_306_2.jpg%3Fitok%3DJMrrzWDc&q=75" alt="中国富裕消费者已逐渐减少购买欧洲奢侈品牌。（图：iStock）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/image_20261214171315_306_2.jpg?w=800&ssl=1&quality=75" alt="中国富裕消费者已逐渐减少购买欧洲奢侈品牌。（图：iStock）"></div>
 
 中国富裕消费者已逐渐减少购买欧洲奢侈品牌。（图：iStock）
 
@@ -1668,7 +1618,7 @@ OpenAI也表示，不会等待联邦政府采取行动，而是会在这期间�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fimage-c2a760df.jpg%3Fitok%3D6Po8x74c&q=75" alt="日本安斯泰来制药公司。（图：朝日新闻）"></div><p align="center"><em>日本安斯泰来制药公司。（图：朝日新闻）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/image-c2a760df.jpg?w=800&ssl=1&quality=75" alt="日本安斯泰来制药公司。（图：朝日新闻）"></div><p align="center"><em>日本安斯泰来制药公司。（图：朝日新闻）</em></p>
 
 中国释放一名被指在当地从事间谍活动的日本公民。
 
@@ -1698,7 +1648,7 @@ OpenAI也表示，不会等待联邦政府采取行动，而是会在这期间�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fchina.jpg%3Fitok%3Dfod2Ja8E&q=75" alt="东莞市东部中心医院开具的诊断证明显示，张女士患有急性肠炎和急性胃炎。（图：潇湘晨报）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/china.jpg?w=800&ssl=1&quality=75" alt="东莞市东部中心医院开具的诊断证明显示，张女士患有急性肠炎和急性胃炎。（图：潇湘晨报）"></div>
 
 东莞市东部中心医院开具的诊断证明显示，张女士患有急性肠炎和急性胃炎。（图：潇湘晨报）
 
@@ -1752,6 +1702,36 @@ OpenAI也表示，不会等待联邦政府采取行动，而是会在这期间�
 
 
 ---
+### 国际原油价格滑落 创四个月新低
+
+*2026-12-16 06:54｜8world*
+
+国际原油价格滑落近2%，创下四个月来的新低。在欧美隔夜市场，伦敦布伦特原油期货每桶跌1.61美元，报83.17美元；美国西得克萨斯州中质原油期货跌1.44美元，报76.08美元。交易员说，市场对经济增长放缓和能源需求下降的担忧，抵消了中东航运面临的威胁，导致油价下跌。
+
+摘要：国际原油价格滑落近2%，创4个月新低。
+
+欧美隔夜市场，布伦特原油期货报每桶83.17美元；美国西得州中质原油期货报76.08美元。
+
+交易员指，市场对经济放缓和能源需求下降的担忧，抵消中东航运威胁影响。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/30/screenshot_2026-10-30_111010.png?w=800&ssl=1&quality=75" alt="欧洲11个国家承诺释放石油储备。（图：美联社）"></div>
+
+欧洲11个国家承诺释放石油储备。（图：美联社）
+
+国际原油价格滑落近2%，创下四个月来的新低。
+
+在欧美隔夜市场，伦敦布伦特原油期货每桶跌1.61美元，报83.17美元；美国西得克萨斯州中质原油期货跌1.44美元，报76.08美元。
+
+交易员说，市场对经济增长放缓和能源需求下降的担忧，抵消了中东航运面临的威胁，导致油价下跌。
+
+標籤：油价、原油价格、oil prices
+
+
+---
 ### 华尔街三大指数齐跌 道琼斯工商指数挫786点
 
 *2026-12-16 06:49｜8world*
@@ -1768,7 +1748,7 @@ OpenAI也表示，不会等待联邦政府采取行动，而是会在这期间�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F04%2F10%2F2025-04-08t142251z_2123612130_rc2ptdadexrv_rtrmadp_3_usa-stocks.jpg%3Fitok%3DPwUbvFGE&q=75" alt="一名女子走在华尔街上。（图：路透社）"></div><p align="center"><em>一名女子走在华尔街上。（图：路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/04/10/2025-04-08t142251z_2123612130_rc2ptdadexrv_rtrmadp_3_usa-stocks.jpg?w=800&ssl=1&quality=75" alt="一名女子走在华尔街上。（图：路透社）"></div><p align="center"><em>一名女子走在华尔街上。（图：路透社）</em></p>
 
 道琼斯工商指数滑落786点或1.62%，报4万7714点；标准与普尔500指数下滑91点或1.3%，报6893点；反映科技股走势的纳斯达克指数跌202点或0.87%，报2万3106点。
 

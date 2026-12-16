@@ -1,3 +1,27 @@
+### 【派對小食】韓式海鮮韭菜煎餅
+
+*2026-12-16 11:46*
+
+今集【好煮意】，Anne Chen 和蔡苡雯會教大家自家煮「韓式海鮮韭菜煎餅」。詳盡食譜請參考以下網頁內容。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
+### 全澳建築業缺14萬工人 專家質疑技術移民改革成效
+
+*2026-12-16 11:32*
+
+聯邦政府計劃改革技術移民計分制度，以吸引更多海外建築技工來澳洲，協助紓緩住屋短缺問題。不過，有移民專家認為，單靠調整計分制度，未必能夠有效增加建築工人數目，海外技工的專業資格認證才是主要障礙。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
+### On Top of the World - 【SBS Examines】《Our Pacific》登上世界之巔：首位斐濟出生的珠峰登頂者
+
+*2026-12-16 11:11*
+
+Shika Raju became the first Fiji born person to climb to the top of Mount Everest. However, her story doesn’t start in the Himalayas. It starts with her family’s history in India and Fiji. - Shika Raju 成為首位在斐濟出生並成功登上珠穆朗瑪峰峰頂的人。而她的人生故事要追溯至其家族在印度及斐濟的歷史。 #sbsaudiopodcast - #sbsaudiopodcast #cantonese #sbscantonese #sbsexamines
+
+
+---
 ### SBS廣東話新聞 (2026 年 12 月 16 日)
 
 *2026-12-16 10:53*
@@ -6,11 +30,11 @@
 
 
 ---
-### 新數據顯示澳洲房地產市場過去一年價值蒸發約 5,000 億
+### 澳洲房地產市場一年蒸發約5,000億元
 
 *2026-12-16 10:02*
 
-據房地產研究機構 Cotality 的最新數據顯示，澳洲房地產市場在過去一年的價值蒸發約 5,000 億元。 #sbsaudiopodcast
+房地產研究機構 Cotality 最新數據顯示，澳洲房地產市場過去一年的價值蒸發約 5,000 億元。 #sbsaudiopodcast #sbscantonese #cantonese
 
 
 ---
@@ -371,27 +395,3 @@ From food relief to trauma-informed support for children — Australia's communi
 *2026-12-10 17:24*
 
 今年維州議會選舉有超過 20 名華裔候選人參選，最終三人當選，其中兩人是連任。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 16歲以下社交媒體禁令實施一年 有青少年指可輕易避規
-
-*2026-12-10 12:56*
-
-澳洲全球首創，針對 16 歲以下兒童的社交媒體禁令，實施滿一年。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 澳洲家庭消費縮減 你的生活水平是否正在倒退 ?
-
-*2026-12-10 12:24*
-
-財長查默斯 (Jim Chalmers) 將於明天 (12 月 11 日) 公布《年中經濟及財政展望》(MYEFO)。他早前向外界披露的資料顯示，澳洲經濟增長和家庭消費將會下降，大家又是否覺得自己的生活水平正在下降？ #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 邦迪恐襲一周年 SBS紀錄片《BONDI: 7 Minutes That Changed Australia》
-
-*2026-12-10 11:12*
-
-2025 年 12 月 14 日，雪梨猶太社群聚集在邦迪海灘 (Bondi Beach)，慶祝猶太教光明節 (Hanukkah) 期間發生恐怖襲擊，事件造成 15 人死亡，超過 40 人受傷，震撼全澳洲。 #sbsaudiopodcast #sbscantonese #cantonese #sbsondemand

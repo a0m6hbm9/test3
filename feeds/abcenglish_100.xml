@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title><![CDATA[ABC News English（澳洲廣播公司英文）]]></title>
-  <updated>2026-12-16T00:08:56+00:00</updated>
+  <updated>2026-12-16T00:49:45+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,81 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-16/firefighter-injured-in-goobarragandra-valley-blaze/107504782</id>
+    <title><![CDATA[Firefighter injured, home lost in Snowy Mountains blaze]]></title>
+    <updated>2026-12-16T00:49:45+00:00</updated>
+    <author>
+      <name>Melinda Hayter and Simon Wallace</name>
+    </author>
+    <content type="html"><![CDATA[<p>A fire that broke out on Tuesday has scorched nearly 400 hectares east of Tumut, with one home and several outbuildings destroyed.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-16/firefighter-injured-in-goobarragandra-valley-blaze/107504782"/>
+    <summary><![CDATA[A fire that broke out on Tuesday has scorched nearly 400 hectares east of Tumut, with one home and several outbuildings destroyed.]]></summary>
+    <category term="Bushfires"/>
+    <published>2026-12-16T00:49:45+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-16/vietnam-us-trade-deal-follows-trump-tower-hanoi-approval/107501424</id>
+    <title><![CDATA[Vietnam approves Trump Tower days before signing US trade deal]]></title>
+    <updated>2026-12-16T00:48:35+00:00</updated>
+    <author>
+      <name>Doug Dingwall and Patrick Martin</name>
+    </author>
+    <content type="html"><![CDATA[<p>Vietnamese authorities confirm they approved a Trump Tower on Friday, local time, just before the country's president flew to the G20 summit in the United States.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-16/vietnam-us-trade-deal-follows-trump-tower-hanoi-approval/107501424"/>
+    <summary><![CDATA[Vietnamese authorities confirm they approved a Trump Tower on Friday, local time, just before the country's president flew to the G20 summit in the United States.]]></summary>
+    <category term="Trade Agreements"/>
+    <category term="Tariffs"/>
+    <published>2026-12-16T00:48:35+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-16/tas-flinders-island-bushfire-under-control/107505120</id>
+    <title><![CDATA[Flinders Island bushfire under control after burning for weeks]]></title>
+    <updated>2026-12-16T00:48:02+00:00</updated>
+    <author>
+      <name>Bec Pridham</name>
+    </author>
+    <content type="html"><![CDATA[<p>The fire has destroyed or damaged 25 structures since being started by a suspected lightning strike almost a month ago.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-16/tas-flinders-island-bushfire-under-control/107505120"/>
+    <summary><![CDATA[The fire has destroyed or damaged 25 structures since being started by a suspected lightning strike almost a month ago.]]></summary>
+    <category term="Bushfires"/>
+    <published>2026-12-16T00:48:02+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-16/trump-washington-arch-appeal-security-claims/107501116</id>
+    <title><![CDATA[Trump's team argues US 'totally vulnerable to attack' without giant arch]]></title>
+    <updated>2026-12-16T00:47:02+00:00</updated>
+    <author>
+      <name>Annika Burgess</name>
+    </author>
+    <content type="html"><![CDATA[<p>The US Justice Department asks a federal appeals court to let work begin on the president's proposed arch in Washington DC, arguing the capital is "vulnerable to attack" without it.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-16/trump-washington-arch-appeal-security-claims/107501116"/>
+    <summary><![CDATA[The US Justice Department asks a federal appeals court to let work begin on the president's proposed arch in Washington DC, arguing the capital is "vulnerable to attack" without it.]]></summary>
+    <category term="World Politics"/>
+    <published>2026-12-16T00:47:02+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-16/call-to-break-up-supermarket-duopoly/107503388</id>
+    <title><![CDATA[Calls to end supermarket duopoly in favour of 'little guys']]></title>
+    <updated>2026-12-16T00:29:49+00:00</updated>
+    <author>
+      <name>Andrew Chounding and Rachel Jennings</name>
+    </author>
+    <content type="html"><![CDATA[<p>Independent grocer advocates are renewing calls for Australia's supermarket duopoly to be dismantled
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-16/call-to-break-up-supermarket-duopoly/107503388"/>
+    <summary><![CDATA[Independent grocer advocates are renewing calls for Australia's supermarket duopoly to be dismantled]]></summary>
+    <category term="Local Food Systems"/>
+    <category term="Cyber Crime"/>
+    <category term="Vegetable Growing"/>
+    <category term="Fruit Growing"/>
+    <category term="Retail Industry"/>
+    <published>2026-12-16T00:29:49+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/science/2026-12-16/suspected-saltwater-crocodile-fossil-found-in-taiwan/107497034</id>
     <title><![CDATA[Fossil found in Taiwan could be world's oldest saltwater crocodile]]></title>
@@ -63,13 +138,13 @@
     <published>2026-12-16T00:04:31+00:00</published>
   </entry>
   <entry>
-    <id>https://www.abc.net.au/news/2026-12-16/vlodymyr-zelenskyy-willing-to-step-down/107505300</id>
-    <title><![CDATA[Vlodymyr Zelenskyy says he is willing to step down if it would help end war]]></title>
+    <id>https://www.abc.net.au/news/2026-12-16/volodymyr-zelenskyy-willing-to-step-down/107505300</id>
+    <title><![CDATA[Volodymyr Zelenskyy says he is willing to step down if it would help end war]]></title>
     <updated>2026-12-15T23:58:17+00:00</updated>
-    <content type="html"><![CDATA[<p>Donald Trump said Vlodymyr Zelenskyy should step down, adding, "Let him do it."
+    <content type="html"><![CDATA[<p>Donald Trump said Volodymyr Zelenskyy should step down, adding, "Let him do it."
 </p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-16/vlodymyr-zelenskyy-willing-to-step-down/107505300"/>
-    <summary><![CDATA[Donald Trump said Vlodymyr Zelenskyy should step down, adding, "Let him do it."]]></summary>
+    <link href="https://www.abc.net.au/news/2026-12-16/volodymyr-zelenskyy-willing-to-step-down/107505300"/>
+    <summary><![CDATA[Donald Trump said Volodymyr Zelenskyy should step down, adding, "Let him do it."]]></summary>
     <category term="Unrest, Conflict and War"/>
     <category term="World Politics"/>
     <category term="Government and Politics"/>
@@ -314,81 +389,5 @@
     <category term="Economy"/>
     <category term="Company News"/>
     <published>2026-12-15T20:19:46+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-16/mary-fowler-goal-manchester-city-crystal-palace-wsl/107504690</id>
-    <title><![CDATA[Fowler goal drought officially over after 48-hour wait]]></title>
-    <updated>2026-12-15T20:19:09+00:00</updated>
-    <content type="html"><![CDATA[<p>It took two days, but the WSL confirms Mary Fowler's goal drought is officially over.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-16/mary-fowler-goal-manchester-city-crystal-palace-wsl/107504690"/>
-    <summary><![CDATA[It took two days, but the WSL confirms Mary Fowler's goal drought is officially over.]]></summary>
-    <category term="Soccer"/>
-    <category term="Sport"/>
-    <published>2026-12-15T20:19:09+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-16/federal-politics-live-blog-albanese-g20/107502198</id>
-    <title><![CDATA[Live: World can't flick the switch to stop AI, PM says at G20]]></title>
-    <updated>2026-12-15T20:06:44+00:00</updated>
-    <author>
-      <name>Joshua Boscaini and Elissa Fitzgerald</name>
-    </author>
-    <content type="html"><![CDATA[<p>Anthony Albanese says switching off artificial intelligence is not a practical outcome and Australia needs to deal with the risks of the technology. Follow live.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-16/federal-politics-live-blog-albanese-g20/107502198"/>
-    <summary><![CDATA[Anthony Albanese says switching off artificial intelligence is not a practical outcome and Australia needs to deal with the risks of the technology. Follow live.]]></summary>
-    <category term="Government and Politics"/>
-    <category term="Federal Government"/>
-    <category term="Parliament"/>
-    <published>2026-12-15T20:06:44+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-16/murray-darling-basin-wetlands-health-study/107447432</id>
-    <title><![CDATA[Murray-Darling wetlands at risk of becoming 'drylands', study finds]]></title>
-    <updated>2026-12-15T20:03:26+00:00</updated>
-    <author>
-      <name>Joanna Woodburn</name>
-    </author>
-    <content type="html"><![CDATA[<p>Scientists warn some Murray-Darling Basin wetlands are transitioning to drylands due to a lack of water.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-16/murray-darling-basin-wetlands-health-study/107447432"/>
-    <summary><![CDATA[Scientists warn some Murray-Darling Basin wetlands are transitioning to drylands due to a lack of water.]]></summary>
-    <category term="Wetlands"/>
-    <category term="Murray-Darling Basin"/>
-    <category term="Water Resources"/>
-    <category term="Irrigated Farming"/>
-    <published>2026-12-15T20:03:26+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-16/act-portable-long-service-leave-scheme-expanded/107500954</id>
-    <title><![CDATA[ACT government rejects 'cruel Christmas present', moves to expand leave scheme]]></title>
-    <updated>2026-12-15T19:40:44+00:00</updated>
-    <author>
-      <name>Charlie Gore</name>
-    </author>
-    <content type="html"><![CDATA[<p>From next year, the ACT's portable long service leave scheme, which allows workers to access entitlement even if they switch employers, will be expanded to include accommodation, food, and beauty services.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-16/act-portable-long-service-leave-scheme-expanded/107500954"/>
-    <summary><![CDATA[From next year, the ACT's portable long service leave scheme, which allows workers to access entitlement even if they switch employers, will be expanded to include accommodation, food, and beauty services.]]></summary>
-    <category term="State and Territory Government"/>
-    <category term="Small Businesses"/>
-    <category term="Hospitality Industry"/>
-    <published>2026-12-15T19:40:44+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-16/queenslands-worst-speeding-fine-locations/107495898</id>
-    <title><![CDATA[Top locations for speeding and red light offences in Queensland]]></title>
-    <updated>2026-12-15T19:39:31+00:00</updated>
-    <author>
-      <name>Liana Walker</name>
-    </author>
-    <content type="html"><![CDATA[<p>One camera was responsible for more than 20,000 speeding fines in the state.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-16/queenslands-worst-speeding-fine-locations/107495898"/>
-    <summary><![CDATA[One camera was responsible for more than 20,000 speeding fines in the state.]]></summary>
-    <category term="Traffic Offences"/>
-    <category term="Road Transport Industry"/>
-    <published>2026-12-15T19:39:31+00:00</published>
   </entry>
 </feed>

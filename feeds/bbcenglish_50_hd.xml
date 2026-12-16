@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title><![CDATA[BBC News English（英國廣播公司英文）]]></title>
-  <updated>2026-12-16T00:07:01+00:00</updated>
+  <updated>2026-12-16T00:16:03+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -81,6 +81,26 @@
     <published>2026-12-15T19:11:15+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Tesco plans grocery deliveries by drone]]></title>
+    <updated>2026-12-16T00:16:03+00:00</updated>
+    <content type="html"><![CDATA[<p>If the trial gets the go-ahead it could be an important step towards the wider use of drones for deliveries.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[If the trial gets the go-ahead it could be an important step towards the wider use of drones for deliveries.]]></summary>
+    <published>2026-12-16T00:16:03+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cmzx9l1l6191o?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Harry and Meghan share Christmas card with Archie and Lilibet at their home]]></title>
+    <updated>2026-12-15T22:01:19+00:00</updated>
+    <content type="html"><![CDATA[<p>The couple's wedding photographer Chris Allerton took the Christmas picture at their new UK home.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cmzx9l1l6191o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[The couple's wedding photographer Chris Allerton took the Christmas picture at their new UK home.]]></summary>
+    <published>2026-12-15T22:01:19+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[Point at which humans can no longer keep pace with AI has begun, Anthropic says]]></title>
     <updated>2026-12-15T18:02:43+00:00</updated>
@@ -99,26 +119,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cm0rkl178540o?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[A grooming gang victim says she was "raped more times than she can count"]]></summary>
     <published>2026-12-15T17:24:07+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/ck1ew543nx9zo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Pre-Christmas Tube strikes called off after talks]]></title>
-    <updated>2026-12-15T20:44:32+00:00</updated>
-    <content type="html"><![CDATA[<p>Two 24-hour Tube strikes planned for later this week are called off, after talks between TfL and the RMT union.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/ck1ew543nx9zo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Two 24-hour Tube strikes planned for later this week are called off, after talks between TfL and the RMT union.]]></summary>
-    <published>2026-12-15T20:44:32+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cjkgke6146yyo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive]]></title>
-    <updated>2026-12-15T19:32:53+00:00</updated>
-    <content type="html"><![CDATA[<p>The museum that houses the Italian Renaissance masterpiece will increase daily admissions while hiking ticket prices.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cjkgke6146yyo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[The museum that houses the Italian Renaissance masterpiece will increase daily admissions while hiking ticket prices.]]></summary>
-    <published>2026-12-15T19:32:53+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/athletics/articles/c9j3kgd5yk7zo?at_medium=RSS&amp;at_campaign=rss</id>
@@ -181,6 +181,26 @@
     <published>2026-12-15T18:22:21+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cjkgke6146yyo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive]]></title>
+    <updated>2026-12-15T19:32:53+00:00</updated>
+    <content type="html"><![CDATA[<p>The museum that houses the Italian Renaissance masterpiece will increase daily admissions while hiking ticket prices.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cjkgke6146yyo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[The museum that houses the Italian Renaissance masterpiece will increase daily admissions while hiking ticket prices.]]></summary>
+    <published>2026-12-15T19:32:53+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/ck1ew543nx9zo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Pre-Christmas Tube strikes called off after talks]]></title>
+    <updated>2026-12-15T20:44:32+00:00</updated>
+    <content type="html"><![CDATA[<p>Two 24-hour Tube strikes planned for later this week are called off, after talks between TfL and the RMT union.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/ck1ew543nx9zo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[Two 24-hour Tube strikes planned for later this week are called off, after talks between TfL and the RMT union.]]></summary>
+    <published>2026-12-15T20:44:32+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[Millions of drivers face possible payment delays after car finance compensation scheme axed]]></title>
     <updated>2026-12-15T16:46:39+00:00</updated>
@@ -199,26 +219,6 @@
     <link href="https://www.bbc.co.uk/news/articles/c6wy4rxn0141o?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[Former PM Boris Johnson has criticised Burnham for saying Britain does not seek "the strategic defeat of Russia".]]></summary>
     <published>2026-12-15T17:00:53+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c6wy94d84533o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Sainsbury's hit by data breach as spate of cyber incidents continues]]></title>
-    <updated>2026-12-15T13:07:23+00:00</updated>
-    <content type="html"><![CDATA[<p>Names, phone numbers, email and home addresses are thought to have been infiltrated by criminals targeting its Food to Order website.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6wy94d84533o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Names, phone numbers, email and home addresses are thought to have been infiltrated by criminals targeting its Food to Order website.]]></summary>
-    <published>2026-12-15T13:07:23+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmzx9l1l6191o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Harry and Meghan share Christmas card with Archie and Lilibet at their home]]></title>
-    <updated>2026-12-15T22:01:19+00:00</updated>
-    <content type="html"><![CDATA[<p>The couple's wedding photographer Chris Allerton took the Christmas picture at their new UK home.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmzx9l1l6191o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[The couple's wedding photographer Chris Allerton took the Christmas picture at their new UK home.]]></summary>
-    <published>2026-12-15T22:01:19+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmy0erk5yw1eo?at_medium=RSS&amp;at_campaign=rss</id>

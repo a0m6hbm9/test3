@@ -2,7 +2,7 @@
 
 *2026-12-14*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F00a44ef34002aab8b21f1a885e72999c.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www.aps.dz/cn/assets/article/00a44ef34002aab8b21f1a885e72999c.webp?w=1200&ssl=1&quality=75"></div>
 
 共和国总统就中国西北部发生强烈地震，向中国国家主席习近平致以慰问
 
@@ -16,7 +16,7 @@
 
 *2026-12-14*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Ff476eac35e8a003eaa7f2ef16c5cff53.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www.aps.dz/cn/assets/article/f476eac35e8a003eaa7f2ef16c5cff53.webp?w=1200&ssl=1&quality=75"></div>
 
 共和国总统会见中国全国人民代表大会常务委员会委员长
 
@@ -30,7 +30,7 @@
 
 *2026-12-10*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F6097b8ad0421fa3ac4cb3ffca61c7b96.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www.aps.dz/cn/assets/article/6097b8ad0421fa3ac4cb3ffca61c7b96.webp?w=1200&ssl=1&quality=75"></div>
 
 1960年12月11日示威游行：对殖民者荒谬论调的有力回击
 
@@ -44,7 +44,7 @@
 
 *2026-12-15*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F47ab975f758b2e7524cb2f8dc6ec0d48.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www.aps.dz/cn/assets/article/47ab975f758b2e7524cb2f8dc6ec0d48.webp?w=1200&ssl=1&quality=75"></div>
 
 阿尔及利亚是萨赫勒地区安全与稳定的重要支柱
 
@@ -58,7 +58,7 @@
 
 *2026-12-15*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fcb4e33bce6bd758ae1c5f80b1bccb2e1.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www.aps.dz/cn/assets/article/cb4e33bce6bd758ae1c5f80b1bccb2e1.webp?w=1200&ssl=1&quality=75"></div>
 
 阿尔及利亚为加强该机制的工作以及打击跨境犯罪所作出的努力获得赞扬
 
@@ -72,7 +72,7 @@
 
 *2026-12-15*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F45ef959d80a6fdcb58a5712d54f1d4fb.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www.aps.dz/cn/assets/article/45ef959d80a6fdcb58a5712d54f1d4fb.webp?w=1200&ssl=1&quality=75"></div>
 
 两国总统在合作领域作出的所有承诺均已落实
 
@@ -86,7 +86,7 @@
 
 *2026-12-13*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fa0f5d602cd1092bfee82cf2c504902e0.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www.aps.dz/cn/assets/article/a0f5d602cd1092bfee82cf2c504902e0.webp?w=1200&ssl=1&quality=75"></div>
 
 具有历史深度和全面战略性质的牢固友好关系
 
@@ -100,7 +100,7 @@
 
 *2026-12-15*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F017f178f5cdcbb06bf9b19e2fe3e4814.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www.aps.dz/cn/assets/article/017f178f5cdcbb06bf9b19e2fe3e4814.webp?w=1200&ssl=1&quality=75"></div>
 
 2026年十二月15日 周二 12:40
 
@@ -112,7 +112,7 @@
 
 *2026-12-15*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F8d99a3d8bb5bd9c95a23c7d60190a585.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www.aps.dz/cn/assets/article/8d99a3d8bb5bd9c95a23c7d60190a585.webp?w=1200&ssl=1&quality=75"></div>
 
 布杰马先生在巴格达强调，阿拉伯国家在司法领域的联合行动正朝着巩固机构卓越和科学卓越文化的方向发展
 
@@ -126,7 +126,7 @@
 
 *2026-12-15*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F1ae09787a4c67dc4505a92200b692460.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www.aps.dz/cn/assets/article/1ae09787a4c67dc4505a92200b692460.webp?w=1200&ssl=1&quality=75"></div>
 
 塔谢里夫和布斯利马尼共同主持第七届全国记忆与历史研讨会开幕式
 
@@ -140,7 +140,7 @@
 
 *2026-12-12*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Faff7d89d6b9e9e3ce52269809676cb0a.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www.aps.dz/cn/assets/article/aff7d89d6b9e9e3ce52269809676cb0a.webp?w=1200&ssl=1&quality=75"></div>
 
 2026年十二月12日 周六 18:09
 
@@ -152,7 +152,7 @@
 
 *2026-12-10*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F6097b8ad0421fa3ac4cb3ffca61c7b96.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www.aps.dz/cn/assets/article/6097b8ad0421fa3ac4cb3ffca61c7b96.webp?w=1200&ssl=1&quality=75"></div>
 
 共和国总统纪念1960年12月11日示威游行66周年致辞
 
@@ -166,7 +166,7 @@
 
 *2026-12-09*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F0de69fceeeb3d1c488f7efa38eb3b716.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www.aps.dz/cn/assets/article/0de69fceeeb3d1c488f7efa38eb3b716.webp?w=1200&ssl=1&quality=75"></div>
 
 共和国总统会见美国“西方石油公司”首席执行官
 
@@ -178,7 +178,7 @@
 
 *2026-12-09*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fb0990bcf234ddfc9cf04e3753eee87bc.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www.aps.dz/cn/assets/article/b0990bcf234ddfc9cf04e3753eee87bc.webp?w=1200&ssl=1&quality=75"></div>
 
 阿尔及尔——共和国总统阿卜杜勒马吉德·特本（Abdelmadjid Tebboune）先生于周三会见了意大利埃尼集团（Eni）首席执行官克劳迪奥·德斯卡尔齐（Claudio Descalzi）先生及其随行代表团。
 
@@ -188,7 +188,7 @@
 
 *2026-12-08*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F212ca51b896a4a7169e83fdf064c94f7.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www.aps.dz/cn/assets/article/212ca51b896a4a7169e83fdf064c94f7.webp?w=1200&ssl=1&quality=75"></div>
 
 共和国总统主持召开专题工作会议，研究贝沙尔省图米亚特铁精矿厂项目
 
@@ -200,7 +200,7 @@
 
 *2026-12-08*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F519de51b7779c609d68289bc51a6272b.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www.aps.dz/cn/assets/article/519de51b7779c609d68289bc51a6272b.webp?w=1200&ssl=1&quality=75"></div>
 
 阿尔及尔——共和国总统阿卜杜勒马吉德·特本（Abdelmadjid Tebboune）先生于本周二接见了刚果共和国碳氢化合物部长史蒂夫·桑普利斯·奥南加（Steve Simplice Onanga）先生，后者向其转交了刚果共和国总统的信函。
 
@@ -210,7 +210,7 @@
 
 *2026-12-07*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F047eb851f5190419e3bfd75af3bb8675.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www.aps.dz/cn/assets/article/047eb851f5190419e3bfd75af3bb8675.webp?w=1200&ssl=1&quality=75"></div>
 
 共和国总统指示加快电子支付手段的深化推广和全面普及工作
 
@@ -222,7 +222,7 @@
 
 *2026-12-07*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F43e1b5d661aa6ac00aa7a7f7977d3cf2.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www.aps.dz/cn/assets/article/43e1b5d661aa6ac00aa7a7f7977d3cf2.webp?w=1200&ssl=1&quality=75"></div>
 
 共和国总统下令成立一个国家委员会，负责提出地方管理改革方案
 
@@ -234,7 +234,7 @@
 
 *2026-12-07*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F3ebf90f9203176ee4b19f3ae3563bfec.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www.aps.dz/cn/assets/article/3ebf90f9203176ee4b19f3ae3563bfec.webp?w=1200&ssl=1&quality=75"></div>
 
 共和国总统委托文化艺术部长，向所有为泽利吉以阿尔及利亚名义成功列入联合国教科文组织名录作出贡献的人员转达感谢
 

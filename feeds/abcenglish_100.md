@@ -1,3 +1,53 @@
+### Firefighter injured, home lost in Snowy Mountains blaze
+
+*2026-12-16 00:49｜Melinda Hayter and Simon Wallace*
+
+A fire that broke out on Tuesday has scorched nearly 400 hectares east of Tumut, with one home and several outbuildings destroyed.
+
+標籤：Bushfires
+
+
+---
+### Vietnam approves Trump Tower days before signing US trade deal
+
+*2026-12-16 00:48｜Doug Dingwall and Patrick Martin*
+
+Vietnamese authorities confirm they approved a Trump Tower on Friday, local time, just before the country's president flew to the G20 summit in the United States.
+
+標籤：Trade Agreements、Tariffs
+
+
+---
+### Flinders Island bushfire under control after burning for weeks
+
+*2026-12-16 00:48｜Bec Pridham*
+
+The fire has destroyed or damaged 25 structures since being started by a suspected lightning strike almost a month ago.
+
+標籤：Bushfires
+
+
+---
+### Trump's team argues US 'totally vulnerable to attack' without giant arch
+
+*2026-12-16 00:47｜Annika Burgess*
+
+The US Justice Department asks a federal appeals court to let work begin on the president's proposed arch in Washington DC, arguing the capital is "vulnerable to attack" without it.
+
+標籤：World Politics
+
+
+---
+### Calls to end supermarket duopoly in favour of 'little guys'
+
+*2026-12-16 00:29｜Andrew Chounding and Rachel Jennings*
+
+Independent grocer advocates are renewing calls for Australia's supermarket duopoly to be dismantled
+
+標籤：Local Food Systems、Cyber Crime、Vegetable Growing、Fruit Growing、Retail Industry
+
+
+---
 ### Fossil found in Taiwan could be world's oldest saltwater crocodile
 
 *2026-12-16 00:08｜Peter de Kruijff*
@@ -28,11 +78,11 @@ Two commercial cray fishermen are airlifted to hospital after their boat suffers
 
 
 ---
-### Vlodymyr Zelenskyy says he is willing to step down if it would help end war
+### Volodymyr Zelenskyy says he is willing to step down if it would help end war
 
 *2026-12-15 23:58*
 
-Donald Trump said Vlodymyr Zelenskyy should step down, adding, "Let him do it."
+Donald Trump said Volodymyr Zelenskyy should step down, adding, "Let him do it."
 
 標籤：Unrest, Conflict and War、World Politics、Government and Politics
 
@@ -195,53 +245,3 @@ South Australian hospitals have seen almost double the number of patients struck
 The ASX has opened sharply lower and is set for its fourth losing session as the selling continues on Wall Street. Follow the day's events and insights from our business reporters on our live blog.
 
 標籤：Stock Market、Financial Markets、Currency、Cryptocurrency、Economy、Company News
-
-
----
-### Fowler goal drought officially over after 48-hour wait
-
-*2026-12-15 20:19*
-
-It took two days, but the WSL confirms Mary Fowler's goal drought is officially over.
-
-標籤：Soccer、Sport
-
-
----
-### Live: World can't flick the switch to stop AI, PM says at G20
-
-*2026-12-15 20:06｜Joshua Boscaini and Elissa Fitzgerald*
-
-Anthony Albanese says switching off artificial intelligence is not a practical outcome and Australia needs to deal with the risks of the technology. Follow live.
-
-標籤：Government and Politics、Federal Government、Parliament
-
-
----
-### Murray-Darling wetlands at risk of becoming 'drylands', study finds
-
-*2026-12-15 20:03｜Joanna Woodburn*
-
-Scientists warn some Murray-Darling Basin wetlands are transitioning to drylands due to a lack of water.
-
-標籤：Wetlands、Murray-Darling Basin、Water Resources、Irrigated Farming
-
-
----
-### ACT government rejects 'cruel Christmas present', moves to expand leave scheme
-
-*2026-12-15 19:40｜Charlie Gore*
-
-From next year, the ACT's portable long service leave scheme, which allows workers to access entitlement even if they switch employers, will be expanded to include accommodation, food, and beauty services.
-
-標籤：State and Territory Government、Small Businesses、Hospitality Industry
-
-
----
-### Top locations for speeding and red light offences in Queensland
-
-*2026-12-15 19:39｜Liana Walker*
-
-One camera was responsible for more than 20,000 speeding fines in the state.
-
-標籤：Traffic Offences、Road Transport Industry
