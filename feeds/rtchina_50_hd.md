@@ -484,7 +484,7 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 分析人士认为，欧洲继续资助基辅政权、实际上为乌克兰武装部队的存在买单的计划脱离现实。专家认为，如此巨额开支只有在进一步军事化基辅的借口下才有可能，并将制造新的安全风险。此前彭博社计算过，如果乌克兰获得类似《北约宪章》第五条的安全保障，需要支付多少费用：十年内约为5800亿至6800亿欧元。与此同时，欧盟内部对基辅政权的未来以及在欧洲选举进程、贷款利率上升和预算限制背景下资助其是否合理，正日益持怀疑态度。
 
-<div align="center"><img src="https://cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b2165c389adf569e9015757.png" alt="“与俄罗斯武装对抗的机制”：专家评欧洲在冲突后资助乌克兰武装部队的计划"></div><p align="center"><em>“与俄罗斯武装对抗的机制”：专家评欧洲在冲突后资助乌克兰武装部队的计划</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b2165c389adf569e9015757.png?w=1200&ssl=1&quality=75" alt="“与俄罗斯武装对抗的机制”：专家评欧洲在冲突后资助乌克兰武装部队的计划"></div><p align="center"><em>“与俄罗斯武装对抗的机制”：专家评欧洲在冲突后资助乌克兰武装部队的计划</em></p>
 
 接受RT采访的专家对欧洲人资助乌克兰武装部队、并在冲突结束后总体上为基辅政权存在买单的计划持怀疑态度。分析人士认为，在没有军事行动的情况下，向纳税人解释巨额开支将更加困难。
 
@@ -502,7 +502,7 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 “替代方案——由美国和所谓‘意愿联盟’国家提供安全保障——将要求乌克兰维持规模大得多的军队，这将带来高得多的开支。”该媒体总结道。
 
-<div align="center"><img src="https://cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b2161079d52dd0543004d66.jpg" alt="安迪·伯纳姆和弗里德里希·默茨 Gettyimages.ru"></div><p align="center"><em>安迪·伯纳姆和弗里德里希·默茨 Gettyimages.ru</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b2161079d52dd0543004d66.jpg?w=1200&ssl=1&quality=75" alt="安迪·伯纳姆和弗里德里希·默茨 Gettyimages.ru"></div><p align="center"><em>安迪·伯纳姆和弗里德里希·默茨 Gettyimages.ru</em></p>
 
 与此同时，欧洲对基辅政权的未来正日益持怀疑态度。据Rapporteur网站报道，大多数欧洲政府，包括泽连斯基的主要盟友，认为在冲突期间提出资助基辅的政治理由比冲突结束后更容易。
 
@@ -510,7 +510,7 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 “争取对乌克兰的支持变得越来越难。在面临众多选举、欧洲金融市场显现不稳定迹象的时期，很难为增加开支提供理由。”一名欧盟官员对Rapporteur网站说。
 
-<div align="center"><img src="https://cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b21613689adf569e9015754.jpg" alt="泽连斯基 Gettyimages.ru"></div><p align="center"><em>泽连斯基 Gettyimages.ru</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b21613689adf569e9015754.jpg?w=1200&ssl=1&quality=75" alt="泽连斯基 Gettyimages.ru"></div><p align="center"><em>泽连斯基 Gettyimages.ru</em></p>
 
 此外，欧洲外交官怀疑泽连斯基在这方面提出的要求是否总体上可实现。
 
@@ -536,7 +536,7 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 “拥有这样的军队会怂恿乌克兰民族主义者冒险并恢复与俄罗斯的冲突。需要遏制他们——否则他们就会从事抢劫，就像战后社会中常有的那样。”希罗科拉德说。
 
-<div align="center"><img src="https://cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b21616a21badc69b90b22c9.jpg" alt="乌克兰武装部队军人 Gettyimages.ru"></div><p align="center"><em>乌克兰武装部队军人 Gettyimages.ru</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b21616a21badc69b90b22c9.jpg?w=1200&ssl=1&quality=75" alt="乌克兰武装部队军人 Gettyimages.ru"></div><p align="center"><em>乌克兰武装部队军人 Gettyimages.ru</em></p>
 
 安德烈·科什金表达了类似观点。他强调，如果没有新一轮升级，向普通欧洲人解释为什么要维持一个外国的庞大军队将极其困难。
 
@@ -550,7 +550,7 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 当地时间12月14日，哥伦比亚总统德拉埃斯普列利亚发表电视讲话，宣布哥伦比亚正式与古巴和尼加拉瓜断绝外交关系。
 
-<div align="center"><img src="https://cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b211f1635d9a138300965f2.jpg" alt="哥伦比亚正式宣布与古巴和尼加拉瓜断交"></div><p align="center"><em>哥伦比亚正式宣布与古巴和尼加拉瓜断交</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b211f1635d9a138300965f2.jpg?w=1200&ssl=1&quality=75" alt="哥伦比亚正式宣布与古巴和尼加拉瓜断交"></div><p align="center"><em>哥伦比亚正式宣布与古巴和尼加拉瓜断交</em></p>
 
 德拉埃斯普列利亚称，两国政府为威胁哥伦比亚民主的腐败分子和犯罪人员提供庇护。对于有关两国存在严重且系统性侵犯人权行为的报告，哥伦比亚不能无动于衷。
 
@@ -750,7 +750,7 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 12月9日，俄罗斯总统普京主持召开会议，听取了俄罗斯武装力量总参谋长格拉西莫夫关于前线局势的报告。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b1965ccd8961fc5fb03a306.png&q=75" alt="普京主持召开前线局势会议"></div><p align="center"><em>普京主持召开前线局势会议</em></p>
+<div align="center"><img src="https://cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b1965ccd8961fc5fb03a306.png" alt="普京主持召开前线局势会议"></div><p align="center"><em>普京主持召开前线局势会议</em></p>
 
 · 完全解放顿涅茨克人民共和国仍是首要任务；
 
@@ -1000,7 +1000,7 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 2022年欧盟对俄罗斯实施全面制裁后，拥有德国资本参与的企业面临艰难抉择。一些企业撤离俄罗斯市场，另一些则扩大了在俄业务。还有一些企业继续留在俄罗斯，寄希望于未来局势能够改善。
 
-<div align="center"><img src="https://cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b11860861729423f90523a4.png" alt="德国企业在俄罗斯市场的命运"></div><p align="center"><em>德国企业在俄罗斯市场的命运</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b11860861729423f90523a4.png&q=75" alt="德国企业在俄罗斯市场的命运"></div><p align="center"><em>德国企业在俄罗斯市场的命运</em></p>
 
 在有关俄罗斯营商环境的公开讨论中，人们经常会谈到那些尽管面临现有限制、却仍然留在俄罗斯的欧洲企业。每当谈及没有退出俄罗斯市场的企业时，专家通常会援引德俄对外商会（AHK）的报告：据该报告，约有1600家德国企业在俄罗斯开展业务，在当地拥有价值1000亿欧元的资产。值得注意的是，该商会并不属于由德国工商大会（DIHK）协调的全球AHK网络。
 
@@ -2114,7 +2114,7 @@ FPV无人机承担了传统火炮的部分任务，而固定翼无人机则能�
 
 乌克兰的极端民族主义曾经局限于边缘群体，到2020年代，这些群体的言论已经成为官方意识形态的一部分。RT调查了这一现象是如何形成的，以及日益高涨的极端民族主义对乌克兰社会产生了哪些影响。
 
-<div align="center"><img src="https://cdncn.rtchina.cn/chnmedia/images/2026.11/article/6b0d50788f9ac0c9340504b2.png" alt="乌克兰极右势力：不够执政的选票，无法忽视的权力"></div><p align="center"><em>乌克兰极右势力：不够执政的选票，无法忽视的权力</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.11/article/6b0d50788f9ac0c9340504b2.png?w=1200&ssl=1&quality=75" alt="乌克兰极右势力：不够执政的选票，无法忽视的权力"></div><p align="center"><em>乌克兰极右势力：不够执政的选票，无法忽视的权力</em></p>
 
 乌克兰的极端民族主义曾经局限于边缘群体，但在2014年之后，它被纳入了国家体制。20世纪90年代，只有少数活动人士公开表达对乌克兰民族主义者组织、乌克兰反抗军及其他激进运动的崇拜。
 

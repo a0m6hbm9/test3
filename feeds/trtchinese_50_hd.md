@@ -20,9 +20,9 @@
 
 希姆谢克还表示，世界银行今年迄今批准的优惠条件外部融资总额达到65亿美元，彰显了对土耳其的信心。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/09/03/6a99bb156c151919c552b804/original/50d64880-dda8-48ab-a55f-2877edd81982-1788459797203.jpg?w=1200&ssl=1&quality=75" alt="泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争"></div><p align="center"><em>泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争</em></p>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/01/6b0f55aa0db52e6ccb7f054d/original/9b91c776-b9ce-4671-8a79-9c4cbbaafd58-1796167082904.jpg?w=1200&ssl=1&quality=75" alt="亿万富翁巴菲特向员工留下数百万美元遗产"></div><p align="center"><em>亿万富翁巴菲特向员工留下数百万美元遗产</em></p>
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/10/23/6adab7c71f3c2ab93121c6c2/original/4c6749dd-21e0-43cf-b52a-5bef04f16c4e-1792718791880.jpg?w=1200&ssl=1&quality=75" alt="中国甘肃省发生5.8级地震 61人遇难"></div><p align="center"><em>中国甘肃省发生5.8级地震 61人遇难</em></p>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/13/6b1e89735fb7c92fdd7e76c6/original/62e63751-921b-497f-9ebc-c4cf6eb3b463-1797163379372.jpg?w=1200&ssl=1&quality=75" alt="伊朗：霍尔木兹海峡3艘油轮发生爆炸"></div><p align="center"><em>伊朗：霍尔木兹海峡3艘油轮发生爆炸</em></p>
 
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/13/6b1e52448e7f716d2a6791f2/original/d45cab12-d9e0-49eb-802d-a9795ce1a230-1797149252080.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统启程前往美国"></div><p align="center"><em>埃尔多安总统启程前往美国</em></p>
 
@@ -55,6 +55,8 @@
 特朗普认为，战争不能成为推迟选举的理由。他说：“如果你谈论民主，就必须举行选举。”
 
 当被问及泽连斯基此前表示“如果能结束战争，他准备辞职”时，特朗普说：“那就让他这么做，让他去做。那就在他的国家举行选举。现在因为有战争而不举行选举。我认为泽连斯基应该举行选举。”
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/01/6b0f55aa0db52e6ccb7f054d/original/9b91c776-b9ce-4671-8a79-9c4cbbaafd58-1796167082904.jpg?w=1200&ssl=1&quality=75" alt="亿万富翁巴菲特向员工留下数百万美元遗产"></div><p align="center"><em>亿万富翁巴菲特向员工留下数百万美元遗产</em></p>
 
 
 ---
@@ -214,9 +216,7 @@
 
 桑达尔补充道：“我拒绝这种观点，相反，我呼吁政策制定者采取更强有力的措施，将这个‘恶魔’重新装回瓶中。”
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/13/6b1e6fdc1b0363c0a29ecabd/original/61b697ac-b5cd-4568-96f4-3311d3d6c927-1797156828598.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统抵达美国出席G20领导人峰会"></div><p align="center"><em>埃尔多安总统抵达美国出席G20领导人峰会</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/10/17/6ad2d3dbc15951484910e495/original/1008e9fe-a4e5-4ac2-931a-d0d0e840c848-1792201691269.jpg?w=1200&ssl=1&quality=75" alt="特朗普：普京将线上出席G20峰会"></div><p align="center"><em>特朗普：普京将线上出席G20峰会</em></p>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/01/6b0f55aa0db52e6ccb7f054d/original/9b91c776-b9ce-4671-8a79-9c4cbbaafd58-1796167082904.jpg?w=1200&ssl=1&quality=75" alt="亿万富翁巴菲特向员工留下数百万美元遗产"></div><p align="center"><em>亿万富翁巴菲特向员工留下数百万美元遗产</em></p>
 
 
 ---
@@ -242,45 +242,9 @@
 
 报道称，中国国家主席习近平表示：“双方要坚定不移坚持这一建设性战略稳定关系，尊重彼此核心利益和重大关切，继续引领中美关系这艘大船沿着正确航向行稳致远。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fap%2F2026%2F11%2F11%2F6af3d548403787eddf803a2d%2Foriginal%2F559785bb-acdf-410f-8e15-d07e8d6ed186-1794364744662.jpg&q=75" alt="中国就南海局势紧张问题对菲律宾发出严厉警告"></div><p align="center"><em>中国就南海局势紧张问题对菲律宾发出严厉警告</em></p>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/13/6b1e52448e7f716d2a6791f2/original/d45cab12-d9e0-49eb-802d-a9795ce1a230-1797149252080.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统启程前往美国"></div><p align="center"><em>埃尔多安总统启程前往美国</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b13796cd52c4d84bbfad3a0%2Foriginal%2F93861547-52bb-4b31-b4ce-2f94bd0989dc-1796438380478.jpg&q=75" alt="中国隧道火灾致20余人死亡"></div><p align="center"><em>中国隧道火灾致20余人死亡</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fap%2F2026%2F06%2F06%2F6a237fbc9654e8f3ba6ebc13%2Foriginal%2F353a40c1-d7b7-48d4-89c5-677d0094ea6e-1780711356772.jpg&q=75" alt="中国人工智能产业规模突破1800亿美元"></div><p align="center"><em>中国人工智能产业规模突破1800亿美元</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fap%2F2026%2F11%2F27%2F6b096279c3abba7ebd8b2964%2Foriginal%2F3d1a561f-1805-4e48-be6c-54c6b1a90453-1795777145828.jpg&q=75" alt="台湾地方选举投票正式开始"></div><p align="center"><em>台湾地方选举投票正式开始</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F11%2F25%2F6b062d6de3c66f9d2584b809%2Foriginal%2F7b9f9cdf-a86c-4e03-a29c-b1d625ca1b9f-1795566957639.JPG&q=75" alt="中国发射神舟二十四号载人飞船，搭载巴基斯坦首位宇航员"></div><p align="center"><em>中国发射神舟二十四号载人飞船，搭载巴基斯坦首位宇航员</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F03%2F31%2F69cbb416b6c02d6e408969cc%2Foriginal%2F660dcfdf-6462-49f2-9407-7d137440661f-1774957590786.jpg&q=75" alt="美国陪审团裁定中国科技巨头华为窃取商业机密"></div><p align="center"><em>美国陪审团裁定中国科技巨头华为窃取商业机密</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F11%2F18%2F6afd348282b670fa7c7adc05%2Foriginal%2F63ac7405-4363-44b2-aec2-527b16bc348f-1794978946903.jpg&q=75" alt="习近平反对以色列在约旦河西岸强占土地"></div><p align="center"><em>习近平反对以色列在约旦河西岸强占土地</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F09%2F21%2F6ab135cd7ab4176013d08e6e%2Foriginal%2F82ed3b02-36fb-4072-ab70-cfd389e1e564-1789998541895.jpg&q=75" alt="中国要求美国撤回电信限制"></div><p align="center"><em>中国要求美国撤回电信限制</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F08%2F10%2F6a797e547f9988124151cde4%2Foriginal%2F12ac69d0-0ca8-4409-9610-a92a0e91d224-1786347092109.jpg&q=75" alt="欧盟重申对国际刑事法院的支持"></div><p align="center"><em>欧盟重申对国际刑事法院的支持</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F11%2F12%2F6af5a8db4c70a8358bc85ae1%2Foriginal%2F81c263a3-aa85-4dd4-a4b7-1f83a5cf1ec0-1794484443024.jpg&q=75" alt="土耳其与中国在可再生能源领域签署约150亿美元的投资协议"></div><p align="center"><em>土耳其与中国在可再生能源领域签署约150亿美元的投资协议</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F13%2F6ace106f920a34a369b9ccb9%2Foriginal%2F4a5ce077-9dca-4b61-9f83-7773117c8a47-1791889519820.JPG&q=75" alt="中国：美国以间谍指控为借口限制技术"></div><p align="center"><em>中国：美国以间谍指控为借口限制技术</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F11%2F09%2F6af17c45b300cd1cf71794ee%2Foriginal%2Fef133ff9-d3ac-4f17-b3cd-253c5d31b2b0-1794210885459.webp&q=75" alt="中国将暂停对美加征关税措施再延长两个月"></div><p align="center"><em>中国将暂停对美加征关税措施再延长两个月</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F11%2F09%2F6af1648b4e38c5525a017ea4%2Foriginal%2Fb2c060e1-1347-46f6-adb9-482ffbea05c3-1794204811365.jpg&q=75" alt="中国北部一栋公寓发生火灾：致14人死"></div><p align="center"><em>中国北部一栋公寓发生火灾：致14人死</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F11%2F02%2F6ae8791732b417df4c7517ad%2Foriginal%2F7a063be7-da20-4b82-8d22-e8749a878eb5-1793620247416.webp&q=75" alt="中国在美国中期选举后释放愿与美国合作信号"></div><p align="center"><em>中国在美国中期选举后释放愿与美国合作信号</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F08%2F05%2F6a730f43bc2d17664ff38f91%2Foriginal%2Ff4f7e7a7-2b13-4ab4-8bcb-3002b606dc32-1785925443844.jpg&q=75" alt="台湾：中国军机在台湾岛周围飞行19次"></div><p align="center"><em>台湾：中国军机在台湾岛周围飞行19次</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F22%2F6a399a9b90d7c0920a7babc2%2Foriginal%2Fee259abf-119d-46bf-ae99-36e0f679ccc2-1782160027531.jpg&q=75" alt="中国品牌因姆巴佩被指发表影射毛泽东的言论而终止与其合作"></div><p align="center"><em>中国品牌因姆巴佩被指发表影射毛泽东的言论而终止与其合作</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F22%2F6ad9c12da577b9c7fe624d76%2Foriginal%2F2702a395-52f0-4527-a225-4839be81d36c-1792655661683.jpg&q=75" alt="台风蔷琵导致台湾超过14.6万户家庭停电"></div><p align="center"><em>台风蔷琵导致台湾超过14.6万户家庭停电</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F07%2F20%2F6a5dc4c0f81a6326605bb1b1%2Foriginal%2F4876fb60-1f1c-4965-9294-9728a18af100-1784530112229.jpg&q=75" alt="中国以“再军事化”担忧为由而对日本实施稀土限制"></div><p align="center"><em>中国以“再军事化”担忧为由而对日本实施稀土限制</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F16%2F6ad19554aec7084b937d2cd6%2Foriginal%2F16b2d0ed-f055-40e5-b7f9-a0b0fa708bd5-1792120148223.JPG&q=75" alt="中国表示，以色列应停止在约旦河西岸“强迫建立”非法定居点"></div><p align="center"><em>中国表示，以色列应停止在约旦河西岸“强迫建立”非法定居点</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F08%2F05%2F6a72eaf44f01aaf1576786a3%2Foriginal%2F72356ce0-220f-41c7-b9cc-ce8707589e6e-1785916148492.jpg&q=75" alt="中国成功将10颗卫星送入轨道"></div><p align="center"><em>中国成功将10颗卫星送入轨道</em></p>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/13/6b1e3d7efc627b401b30dd6d/original/17eaa22c-74fe-4acb-82b4-fcda84fb0094-1797143934027.jpg?w=1200&ssl=1&quality=75" alt="菲丹：土耳其不是一个会被迫接受人为设定选项的国家"></div><p align="center"><em>菲丹：土耳其不是一个会被迫接受人为设定选项的国家</em></p>
 
 
 ---
@@ -372,7 +336,7 @@ netanyahu trump / TRT World
 
 现在，所有人的目光都集中在即将组建的以色列新政府上。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F06%2F69d3e30f8c273a09abbdc23a%2Foriginal%2F8e122338-2dc7-48c8-99cf-66adb080dca6-1775493903238.jpg&q=75" alt="埃尔多安总统将前往美国"></div><p align="center"><em>埃尔多安总统将前往美国</em></p>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/01/6b0f55aa0db52e6ccb7f054d/original/9b91c776-b9ce-4671-8a79-9c4cbbaafd58-1796167082904.jpg?w=1200&ssl=1&quality=75" alt="亿万富翁巴菲特向员工留下数百万美元遗产"></div><p align="center"><em>亿万富翁巴菲特向员工留下数百万美元遗产</em></p>
 
 
 ---
@@ -478,21 +442,13 @@ Tuesday’s vote endorses a memorandum of understanding signed in November 2019 
 
 在缺乏针对相互竞争的海洋主权主张的谈判的情况下，该争端有陷入外交抗议僵局的风险，而土耳其和利比亚则继续在东地中海巩固其地位。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/09/03/6a99bb156c151919c552b804/original/50d64880-dda8-48ab-a55f-2877edd81982-1788459797203.jpg?w=1200&ssl=1&quality=75" alt="泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争"></div><p align="center"><em>泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/10/23/6adab7c71f3c2ab93121c6c2/original/4c6749dd-21e0-43cf-b52a-5bef04f16c4e-1792718791880.jpg?w=1200&ssl=1&quality=75" alt="中国甘肃省发生5.8级地震 61人遇难"></div><p align="center"><em>中国甘肃省发生5.8级地震 61人遇难</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/13/6b1e6fdc1b0363c0a29ecabd/original/61b697ac-b5cd-4568-96f4-3311d3d6c927-1797156828598.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统抵达美国出席G20领导人峰会"></div><p align="center"><em>埃尔多安总统抵达美国出席G20领导人峰会</em></p>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/01/6b0f55aa0db52e6ccb7f054d/original/9b91c776-b9ce-4671-8a79-9c4cbbaafd58-1796167082904.jpg?w=1200&ssl=1&quality=75" alt="亿万富翁巴菲特向员工留下数百万美元遗产"></div><p align="center"><em>亿万富翁巴菲特向员工留下数百万美元遗产</em></p>
 
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/13/6b1e89735fb7c92fdd7e76c6/original/62e63751-921b-497f-9ebc-c4cf6eb3b463-1797163379372.jpg?w=1200&ssl=1&quality=75" alt="伊朗：霍尔木兹海峡3艘油轮发生爆炸"></div><p align="center"><em>伊朗：霍尔木兹海峡3艘油轮发生爆炸</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/10/17/6ad2d3dbc15951484910e495/original/1008e9fe-a4e5-4ac2-931a-d0d0e840c848-1792201691269.jpg?w=1200&ssl=1&quality=75" alt="特朗普：普京将线上出席G20峰会"></div><p align="center"><em>特朗普：普京将线上出席G20峰会</em></p>
 
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/13/6b1e52448e7f716d2a6791f2/original/d45cab12-d9e0-49eb-802d-a9795ce1a230-1797149252080.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统启程前往美国"></div><p align="center"><em>埃尔多安总统启程前往美国</em></p>
 
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/13/6b1e3d7efc627b401b30dd6d/original/17eaa22c-74fe-4acb-82b4-fcda84fb0094-1797143934027.jpg?w=1200&ssl=1&quality=75" alt="菲丹：土耳其不是一个会被迫接受人为设定选项的国家"></div><p align="center"><em>菲丹：土耳其不是一个会被迫接受人为设定选项的国家</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F06%2F69d3e30f8c273a09abbdc23a%2Foriginal%2F8e122338-2dc7-48c8-99cf-66adb080dca6-1775493903238.jpg&q=75" alt="埃尔多安总统将前往美国"></div><p align="center"><em>埃尔多安总统将前往美国</em></p>
 
 
 ---
@@ -580,9 +536,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 峰会期间，亚马逊雨林的保护以及作为受气候危机影响最严重的群体之一的土著人民所面临的问题成为焦点。在此背景下，土著人民在包括获得融资在内的多个领域所面临的困难屡屡被提及。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/13/6b1e6fdc1b0363c0a29ecabd/original/61b697ac-b5cd-4568-96f4-3311d3d6c927-1797156828598.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统抵达美国出席G20领导人峰会"></div><p align="center"><em>埃尔多安总统抵达美国出席G20领导人峰会</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/10/17/6ad2d3dbc15951484910e495/original/1008e9fe-a4e5-4ac2-931a-d0d0e840c848-1792201691269.jpg?w=1200&ssl=1&quality=75" alt="特朗普：普京将线上出席G20峰会"></div><p align="center"><em>特朗普：普京将线上出席G20峰会</em></p>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/01/6b0f55aa0db52e6ccb7f054d/original/9b91c776-b9ce-4671-8a79-9c4cbbaafd58-1796167082904.jpg?w=1200&ssl=1&quality=75" alt="亿万富翁巴菲特向员工留下数百万美元遗产"></div><p align="center"><em>亿万富翁巴菲特向员工留下数百万美元遗产</em></p>
 
 
 ---
@@ -654,15 +608,11 @@ Turkish FM Hakan Fidan met Mohamed Miftah Takala, Chairman of the High Council o
 
 塔什奇表示，土耳其在开展外交接触的同时保持实地存在，这对发展与利比亚各派系的关系起到了积极作用。预计未来双方的合作将围绕维护利比亚的统一、保护其资源以及捍卫其在东地中海的权益而推进。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/09/03/6a99bb156c151919c552b804/original/50d64880-dda8-48ab-a55f-2877edd81982-1788459797203.jpg?w=1200&ssl=1&quality=75" alt="泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争"></div><p align="center"><em>泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/10/23/6adab7c71f3c2ab93121c6c2/original/4c6749dd-21e0-43cf-b52a-5bef04f16c4e-1792718791880.jpg?w=1200&ssl=1&quality=75" alt="中国甘肃省发生5.8级地震 61人遇难"></div><p align="center"><em>中国甘肃省发生5.8级地震 61人遇难</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/13/6b1e6fdc1b0363c0a29ecabd/original/61b697ac-b5cd-4568-96f4-3311d3d6c927-1797156828598.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统抵达美国出席G20领导人峰会"></div><p align="center"><em>埃尔多安总统抵达美国出席G20领导人峰会</em></p>
-
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/13/6b1e52448e7f716d2a6791f2/original/d45cab12-d9e0-49eb-802d-a9795ce1a230-1797149252080.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统启程前往美国"></div><p align="center"><em>埃尔多安总统启程前往美国</em></p>
 
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/13/6b1e3d7efc627b401b30dd6d/original/17eaa22c-74fe-4acb-82b4-fcda84fb0094-1797143934027.jpg?w=1200&ssl=1&quality=75" alt="菲丹：土耳其不是一个会被迫接受人为设定选项的国家"></div><p align="center"><em>菲丹：土耳其不是一个会被迫接受人为设定选项的国家</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F06%2F69d3e30f8c273a09abbdc23a%2Foriginal%2F8e122338-2dc7-48c8-99cf-66adb080dca6-1775493903238.jpg&q=75" alt="埃尔多安总统将前往美国"></div><p align="center"><em>埃尔多安总统将前往美国</em></p>
 
 
 ---
@@ -742,6 +692,8 @@ Turkish FM Hakan Fidan met Mohamed Miftah Takala, Chairman of the High Council o
 
 问题在于，这种介导会拓宽还是狭窄病人被倾听的空间。一个无法相信面前这个人的卫生体系，就不再是一个真正的卫生体系。医学以信任为运行基础，无论多么准确的模型，都无法替代病人的声音。
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/01/6b0f55aa0db52e6ccb7f054d/original/9b91c776-b9ce-4671-8a79-9c4cbbaafd58-1796167082904.jpg?w=1200&ssl=1&quality=75" alt="亿万富翁巴菲特向员工留下数百万美元遗产"></div><p align="center"><em>亿万富翁巴菲特向员工留下数百万美元遗产</em></p>
+
 
 ---
 ### 雅典爆发抗议2027年预算案的示威活动
@@ -778,6 +730,12 @@ Turkish FM Hakan Fidan met Mohamed Miftah Takala, Chairman of the High Council o
 
 埃尔多安总统抵达美国出席G20领导人峰会
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/13/6b1e89735fb7c92fdd7e76c6/original/62e63751-921b-497f-9ebc-c4cf6eb3b463-1797163379372.jpg?w=1200&ssl=1&quality=75" alt="伊朗：霍尔木兹海峡3艘油轮发生爆炸"></div><p align="center"><em>伊朗：霍尔木兹海峡3艘油轮发生爆炸</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/13/6b1e52448e7f716d2a6791f2/original/d45cab12-d9e0-49eb-802d-a9795ce1a230-1797149252080.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统启程前往美国"></div><p align="center"><em>埃尔多安总统启程前往美国</em></p>
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/13/6b1e3d7efc627b401b30dd6d/original/17eaa22c-74fe-4acb-82b4-fcda84fb0094-1797143934027.jpg?w=1200&ssl=1&quality=75" alt="菲丹：土耳其不是一个会被迫接受人为设定选项的国家"></div>
+
 菲丹：土耳其不是一个会被迫接受人为设定选项的国家
 
 特朗普称密尔沃基清真寺遭枪击事件“可怕”
@@ -812,7 +770,7 @@ Turkish FM Hakan Fidan met Mohamed Miftah Takala, Chairman of the High Council o
 
 当局周二表示，搜寻和营救失踪矿工的工作仍在继续，但危险气体浓度对救援人员构成严峻挑战。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/10/17/6ad2d3dbc15951484910e495/original/1008e9fe-a4e5-4ac2-931a-d0d0e840c848-1792201691269.jpg?w=1200&ssl=1&quality=75" alt="特朗普：普京将线上出席G20峰会"></div><p align="center"><em>特朗普：普京将线上出席G20峰会</em></p>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/01/6b0f55aa0db52e6ccb7f054d/original/9b91c776-b9ce-4671-8a79-9c4cbbaafd58-1796167082904.jpg?w=1200&ssl=1&quality=75" alt="亿万富翁巴菲特向员工留下数百万美元遗产"></div><p align="center"><em>亿万富翁巴菲特向员工留下数百万美元遗产</em></p>
 
 
 ---
@@ -852,15 +810,9 @@ Turkish FM Hakan Fidan met Mohamed Miftah Takala, Chairman of the High Council o
 
 与此同时，印度政府于2026年2月提交议会的一份报告显示，煤矿事故死亡人数从2022年的28人上升至2024年的49人，2025年进一步增至54人。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/09/03/6a99bb156c151919c552b804/original/50d64880-dda8-48ab-a55f-2877edd81982-1788459797203.jpg?w=1200&ssl=1&quality=75" alt="泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争"></div><p align="center"><em>泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/10/23/6adab7c71f3c2ab93121c6c2/original/4c6749dd-21e0-43cf-b52a-5bef04f16c4e-1792718791880.jpg?w=1200&ssl=1&quality=75" alt="中国甘肃省发生5.8级地震 61人遇难"></div><p align="center"><em>中国甘肃省发生5.8级地震 61人遇难</em></p>
-
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/13/6b1e89735fb7c92fdd7e76c6/original/62e63751-921b-497f-9ebc-c4cf6eb3b463-1797163379372.jpg?w=1200&ssl=1&quality=75" alt="伊朗：霍尔木兹海峡3艘油轮发生爆炸"></div><p align="center"><em>伊朗：霍尔木兹海峡3艘油轮发生爆炸</em></p>
 
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/13/6b1e52448e7f716d2a6791f2/original/d45cab12-d9e0-49eb-802d-a9795ce1a230-1797149252080.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统启程前往美国"></div><p align="center"><em>埃尔多安总统启程前往美国</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/13/6b1e3d7efc627b401b30dd6d/original/17eaa22c-74fe-4acb-82b4-fcda84fb0094-1797143934027.jpg?w=1200&ssl=1&quality=75" alt="菲丹：土耳其不是一个会被迫接受人为设定选项的国家"></div><p align="center"><em>菲丹：土耳其不是一个会被迫接受人为设定选项的国家</em></p>
 
 
 ---
@@ -882,6 +834,8 @@ Turkish FM Hakan Fidan met Mohamed Miftah Takala, Chairman of the High Council o
 
 泽连斯基表示，乌克兰仍面临导弹袭击的危险。他说：“美国特别代表史蒂夫·威特科夫和贾里德·库什纳正前往我国边境，以支持交换战俘并为人道主义工作注入更大动力，与此同时，俄罗斯正向乌克兰发射弹道导弹。”
 
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/01/6b0f55aa0db52e6ccb7f054d/original/9b91c776-b9ce-4671-8a79-9c4cbbaafd58-1796167082904.jpg?w=1200&ssl=1&quality=75" alt="亿万富翁巴菲特向员工留下数百万美元遗产"></div><p align="center"><em>亿万富翁巴菲特向员工留下数百万美元遗产</em></p>
+
 特朗普：“美国与土耳其就F-35问题可以说已达成协议”
 
 泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争
@@ -899,8 +853,6 @@ Turkish FM Hakan Fidan met Mohamed Miftah Takala, Chairman of the High Council o
 埃尔多安总统与沙特阿拉伯王储萨勒曼通电话
 
 土耳其强烈谴责针对美国伊斯兰中心的袭击事件
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F06%2F69d3e30f8c273a09abbdc23a%2Foriginal%2F8e122338-2dc7-48c8-99cf-66adb080dca6-1775493903238.jpg&q=75" alt="埃尔多安总统将前往美国"></div><p align="center"><em>埃尔多安总统将前往美国</em></p>
 
 
 ---
@@ -956,7 +908,7 @@ Turkish FM Hakan Fidan met Mohamed Miftah Takala, Chairman of the High Council o
 
 随后，共和党议员们对黄仁勋在国家安全问题上是否值得信赖进行了审查。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/10/17/6ad2d3dbc15951484910e495/original/1008e9fe-a4e5-4ac2-931a-d0d0e840c848-1792201691269.jpg?w=1200&ssl=1&quality=75" alt="特朗普：普京将线上出席G20峰会"></div><p align="center"><em>特朗普：普京将线上出席G20峰会</em></p>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/01/6b0f55aa0db52e6ccb7f054d/original/9b91c776-b9ce-4671-8a79-9c4cbbaafd58-1796167082904.jpg?w=1200&ssl=1&quality=75" alt="亿万富翁巴菲特向员工留下数百万美元遗产"></div><p align="center"><em>亿万富翁巴菲特向员工留下数百万美元遗产</em></p>
 
 
 ---
@@ -994,15 +946,7 @@ Turkish FM Hakan Fidan met Mohamed Miftah Takala, Chairman of the High Council o
 
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/01/6b0f55aa0db52e6ccb7f054d/original/9b91c776-b9ce-4671-8a79-9c4cbbaafd58-1796167082904.jpg?w=1200&ssl=1&quality=75" alt="亿万富翁巴菲特向员工留下数百万美元遗产"></div><p align="center"><em>亿万富翁巴菲特向员工留下数百万美元遗产</em></p>
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/09/03/6a99bb156c151919c552b804/original/50d64880-dda8-48ab-a55f-2877edd81982-1788459797203.jpg?w=1200&ssl=1&quality=75" alt="泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争"></div><p align="center"><em>泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/10/23/6adab7c71f3c2ab93121c6c2/original/4c6749dd-21e0-43cf-b52a-5bef04f16c4e-1792718791880.jpg?w=1200&ssl=1&quality=75" alt="中国甘肃省发生5.8级地震 61人遇难"></div><p align="center"><em>中国甘肃省发生5.8级地震 61人遇难</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/13/6b1e6fdc1b0363c0a29ecabd/original/61b697ac-b5cd-4568-96f4-3311d3d6c927-1797156828598.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统抵达美国出席G20领导人峰会"></div><p align="center"><em>埃尔多安总统抵达美国出席G20领导人峰会</em></p>
-
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/13/6b1e89735fb7c92fdd7e76c6/original/62e63751-921b-497f-9ebc-c4cf6eb3b463-1797163379372.jpg?w=1200&ssl=1&quality=75" alt="伊朗：霍尔木兹海峡3艘油轮发生爆炸"></div><p align="center"><em>伊朗：霍尔木兹海峡3艘油轮发生爆炸</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/10/17/6ad2d3dbc15951484910e495/original/1008e9fe-a4e5-4ac2-931a-d0d0e840c848-1792201691269.jpg?w=1200&ssl=1&quality=75" alt="特朗普：普京将线上出席G20峰会"></div><p align="center"><em>特朗普：普京将线上出席G20峰会</em></p>
 
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/13/6b1e52448e7f716d2a6791f2/original/d45cab12-d9e0-49eb-802d-a9795ce1a230-1797149252080.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统启程前往美国"></div><p align="center"><em>埃尔多安总统启程前往美国</em></p>
 
@@ -1066,21 +1010,13 @@ Turkish FM Hakan Fidan met Mohamed Miftah Takala, Chairman of the High Council o
 
 结束在迈阿密举行的G20领导人峰会期间的活动后，埃尔多安于昨夜土耳其时间00时45分离开美国。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/01/6b0f55aa0db52e6ccb7f054d/original/9b91c776-b9ce-4671-8a79-9c4cbbaafd58-1796167082904.jpg?w=1200&ssl=1&quality=75" alt="亿万富翁巴菲特向员工留下数百万美元遗产"></div><p align="center"><em>亿万富翁巴菲特向员工留下数百万美元遗产</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/09/03/6a99bb156c151919c552b804/original/50d64880-dda8-48ab-a55f-2877edd81982-1788459797203.jpg?w=1200&ssl=1&quality=75" alt="泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争"></div><p align="center"><em>泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/10/23/6adab7c71f3c2ab93121c6c2/original/4c6749dd-21e0-43cf-b52a-5bef04f16c4e-1792718791880.jpg?w=1200&ssl=1&quality=75" alt="中国甘肃省发生5.8级地震 61人遇难"></div><p align="center"><em>中国甘肃省发生5.8级地震 61人遇难</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/13/6b1e6fdc1b0363c0a29ecabd/original/61b697ac-b5cd-4568-96f4-3311d3d6c927-1797156828598.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统抵达美国出席G20领导人峰会"></div><p align="center"><em>埃尔多安总统抵达美国出席G20领导人峰会</em></p>
-
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/13/6b1e89735fb7c92fdd7e76c6/original/62e63751-921b-497f-9ebc-c4cf6eb3b463-1797163379372.jpg?w=1200&ssl=1&quality=75" alt="伊朗：霍尔木兹海峡3艘油轮发生爆炸"></div><p align="center"><em>伊朗：霍尔木兹海峡3艘油轮发生爆炸</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/10/17/6ad2d3dbc15951484910e495/original/1008e9fe-a4e5-4ac2-931a-d0d0e840c848-1792201691269.jpg?w=1200&ssl=1&quality=75" alt="特朗普：普京将线上出席G20峰会"></div><p align="center"><em>特朗普：普京将线上出席G20峰会</em></p>
 
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/13/6b1e52448e7f716d2a6791f2/original/d45cab12-d9e0-49eb-802d-a9795ce1a230-1797149252080.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统启程前往美国"></div><p align="center"><em>埃尔多安总统启程前往美国</em></p>
 
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/13/6b1e3d7efc627b401b30dd6d/original/17eaa22c-74fe-4acb-82b4-fcda84fb0094-1797143934027.jpg?w=1200&ssl=1&quality=75" alt="菲丹：土耳其不是一个会被迫接受人为设定选项的国家"></div><p align="center"><em>菲丹：土耳其不是一个会被迫接受人为设定选项的国家</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F06%2F69d3e30f8c273a09abbdc23a%2Foriginal%2F8e122338-2dc7-48c8-99cf-66adb080dca6-1775493903238.jpg&q=75" alt="埃尔多安总统将前往美国"></div><p align="center"><em>埃尔多安总统将前往美国</em></p>
 
 
 ---
@@ -1114,15 +1050,7 @@ Turkish FM Hakan Fidan met Mohamed Miftah Takala, Chairman of the High Council o
 
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/01/6b0f55aa0db52e6ccb7f054d/original/9b91c776-b9ce-4671-8a79-9c4cbbaafd58-1796167082904.jpg?w=1200&ssl=1&quality=75" alt="亿万富翁巴菲特向员工留下数百万美元遗产"></div><p align="center"><em>亿万富翁巴菲特向员工留下数百万美元遗产</em></p>
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/09/03/6a99bb156c151919c552b804/original/50d64880-dda8-48ab-a55f-2877edd81982-1788459797203.jpg?w=1200&ssl=1&quality=75" alt="泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争"></div><p align="center"><em>泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/10/23/6adab7c71f3c2ab93121c6c2/original/4c6749dd-21e0-43cf-b52a-5bef04f16c4e-1792718791880.jpg?w=1200&ssl=1&quality=75" alt="中国甘肃省发生5.8级地震 61人遇难"></div><p align="center"><em>中国甘肃省发生5.8级地震 61人遇难</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/13/6b1e6fdc1b0363c0a29ecabd/original/61b697ac-b5cd-4568-96f4-3311d3d6c927-1797156828598.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统抵达美国出席G20领导人峰会"></div><p align="center"><em>埃尔多安总统抵达美国出席G20领导人峰会</em></p>
-
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/13/6b1e89735fb7c92fdd7e76c6/original/62e63751-921b-497f-9ebc-c4cf6eb3b463-1797163379372.jpg?w=1200&ssl=1&quality=75" alt="伊朗：霍尔木兹海峡3艘油轮发生爆炸"></div><p align="center"><em>伊朗：霍尔木兹海峡3艘油轮发生爆炸</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/10/17/6ad2d3dbc15951484910e495/original/1008e9fe-a4e5-4ac2-931a-d0d0e840c848-1792201691269.jpg?w=1200&ssl=1&quality=75" alt="特朗普：普京将线上出席G20峰会"></div><p align="center"><em>特朗普：普京将线上出席G20峰会</em></p>
 
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/13/6b1e52448e7f716d2a6791f2/original/d45cab12-d9e0-49eb-802d-a9795ce1a230-1797149252080.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统启程前往美国"></div><p align="center"><em>埃尔多安总统启程前往美国</em></p>
 
@@ -1164,23 +1092,15 @@ Turkish FM Hakan Fidan met Mohamed Miftah Takala, Chairman of the High Council o
 
 特朗普：“美国与土耳其就F-35问题可以说已达成协议”
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/09/03/6a99bb156c151919c552b804/original/50d64880-dda8-48ab-a55f-2877edd81982-1788459797203.jpg?w=1200&ssl=1&quality=75" alt="泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争"></div>
-
 泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争
 
 特朗普敦促尊重普京 英国誓言在G20峰会上"公开点名"俄罗斯
 
 埃森科特就任三天 以色列对加沙的致命袭击仍在持续
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/10/23/6adab7c71f3c2ab93121c6c2/original/4c6749dd-21e0-43cf-b52a-5bef04f16c4e-1792718791880.jpg?w=1200&ssl=1&quality=75" alt="中国甘肃省发生5.8级地震 61人遇难"></div><p align="center"><em>中国甘肃省发生5.8级地震 61人遇难</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/13/6b1e6fdc1b0363c0a29ecabd/original/61b697ac-b5cd-4568-96f4-3311d3d6c927-1797156828598.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统抵达美国出席G20领导人峰会"></div>
-
 埃尔多安总统抵达美国出席G20领导人峰会
 
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/13/6b1e89735fb7c92fdd7e76c6/original/62e63751-921b-497f-9ebc-c4cf6eb3b463-1797163379372.jpg?w=1200&ssl=1&quality=75" alt="伊朗：霍尔木兹海峡3艘油轮发生爆炸"></div><p align="center"><em>伊朗：霍尔木兹海峡3艘油轮发生爆炸</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/10/17/6ad2d3dbc15951484910e495/original/1008e9fe-a4e5-4ac2-931a-d0d0e840c848-1792201691269.jpg?w=1200&ssl=1&quality=75" alt="特朗普：普京将线上出席G20峰会"></div><p align="center"><em>特朗普：普京将线上出席G20峰会</em></p>
 
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/13/6b1e52448e7f716d2a6791f2/original/d45cab12-d9e0-49eb-802d-a9795ce1a230-1797149252080.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统启程前往美国"></div><p align="center"><em>埃尔多安总统启程前往美国</em></p>
 
@@ -1234,15 +1154,7 @@ To Pontiki新闻网站则强调，雅典正密切关注迈阿密的事态发展�
 
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/01/6b0f55aa0db52e6ccb7f054d/original/9b91c776-b9ce-4671-8a79-9c4cbbaafd58-1796167082904.jpg?w=1200&ssl=1&quality=75" alt="亿万富翁巴菲特向员工留下数百万美元遗产"></div><p align="center"><em>亿万富翁巴菲特向员工留下数百万美元遗产</em></p>
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/09/03/6a99bb156c151919c552b804/original/50d64880-dda8-48ab-a55f-2877edd81982-1788459797203.jpg?w=1200&ssl=1&quality=75" alt="泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争"></div><p align="center"><em>泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/10/23/6adab7c71f3c2ab93121c6c2/original/4c6749dd-21e0-43cf-b52a-5bef04f16c4e-1792718791880.jpg?w=1200&ssl=1&quality=75" alt="中国甘肃省发生5.8级地震 61人遇难"></div><p align="center"><em>中国甘肃省发生5.8级地震 61人遇难</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/13/6b1e6fdc1b0363c0a29ecabd/original/61b697ac-b5cd-4568-96f4-3311d3d6c927-1797156828598.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统抵达美国出席G20领导人峰会"></div><p align="center"><em>埃尔多安总统抵达美国出席G20领导人峰会</em></p>
-
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/13/6b1e89735fb7c92fdd7e76c6/original/62e63751-921b-497f-9ebc-c4cf6eb3b463-1797163379372.jpg?w=1200&ssl=1&quality=75" alt="伊朗：霍尔木兹海峡3艘油轮发生爆炸"></div><p align="center"><em>伊朗：霍尔木兹海峡3艘油轮发生爆炸</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/10/17/6ad2d3dbc15951484910e495/original/1008e9fe-a4e5-4ac2-931a-d0d0e840c848-1792201691269.jpg?w=1200&ssl=1&quality=75" alt="特朗普：普京将线上出席G20峰会"></div><p align="center"><em>特朗普：普京将线上出席G20峰会</em></p>
 
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/13/6b1e52448e7f716d2a6791f2/original/d45cab12-d9e0-49eb-802d-a9795ce1a230-1797149252080.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统启程前往美国"></div><p align="center"><em>埃尔多安总统启程前往美国</em></p>
 
@@ -1272,23 +1184,15 @@ To Pontiki新闻网站则强调，雅典正密切关注迈阿密的事态发展�
 
 特朗普：“美国与土耳其就F-35问题可以说已达成协议”
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/09/03/6a99bb156c151919c552b804/original/50d64880-dda8-48ab-a55f-2877edd81982-1788459797203.jpg?w=1200&ssl=1&quality=75" alt="泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争"></div>
-
 泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争
 
 特朗普敦促尊重普京 英国誓言在G20峰会上"公开点名"俄罗斯
 
 埃森科特就任三天 以色列对加沙的致命袭击仍在持续
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/10/23/6adab7c71f3c2ab93121c6c2/original/4c6749dd-21e0-43cf-b52a-5bef04f16c4e-1792718791880.jpg?w=1200&ssl=1&quality=75" alt="中国甘肃省发生5.8级地震 61人遇难"></div><p align="center"><em>中国甘肃省发生5.8级地震 61人遇难</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/13/6b1e6fdc1b0363c0a29ecabd/original/61b697ac-b5cd-4568-96f4-3311d3d6c927-1797156828598.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统抵达美国出席G20领导人峰会"></div>
-
 埃尔多安总统抵达美国出席G20领导人峰会
 
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/13/6b1e89735fb7c92fdd7e76c6/original/62e63751-921b-497f-9ebc-c4cf6eb3b463-1797163379372.jpg?w=1200&ssl=1&quality=75" alt="伊朗：霍尔木兹海峡3艘油轮发生爆炸"></div><p align="center"><em>伊朗：霍尔木兹海峡3艘油轮发生爆炸</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/10/17/6ad2d3dbc15951484910e495/original/1008e9fe-a4e5-4ac2-931a-d0d0e840c848-1792201691269.jpg?w=1200&ssl=1&quality=75" alt="特朗普：普京将线上出席G20峰会"></div><p align="center"><em>特朗普：普京将线上出席G20峰会</em></p>
 
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/13/6b1e52448e7f716d2a6791f2/original/d45cab12-d9e0-49eb-802d-a9795ce1a230-1797149252080.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统启程前往美国"></div><p align="center"><em>埃尔多安总统启程前往美国</em></p>
 
@@ -1332,23 +1236,15 @@ To Pontiki新闻网站则强调，雅典正密切关注迈阿密的事态发展�
 
 特朗普：“美国与土耳其就F-35问题可以说已达成协议”
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/09/03/6a99bb156c151919c552b804/original/50d64880-dda8-48ab-a55f-2877edd81982-1788459797203.jpg?w=1200&ssl=1&quality=75" alt="泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争"></div>
-
 泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争
 
 特朗普敦促尊重普京 英国誓言在G20峰会上"公开点名"俄罗斯
 
 埃森科特就任三天 以色列对加沙的致命袭击仍在持续
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/10/23/6adab7c71f3c2ab93121c6c2/original/4c6749dd-21e0-43cf-b52a-5bef04f16c4e-1792718791880.jpg?w=1200&ssl=1&quality=75" alt="中国甘肃省发生5.8级地震 61人遇难"></div><p align="center"><em>中国甘肃省发生5.8级地震 61人遇难</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/13/6b1e6fdc1b0363c0a29ecabd/original/61b697ac-b5cd-4568-96f4-3311d3d6c927-1797156828598.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统抵达美国出席G20领导人峰会"></div>
-
 埃尔多安总统抵达美国出席G20领导人峰会
 
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/13/6b1e89735fb7c92fdd7e76c6/original/62e63751-921b-497f-9ebc-c4cf6eb3b463-1797163379372.jpg?w=1200&ssl=1&quality=75" alt="伊朗：霍尔木兹海峡3艘油轮发生爆炸"></div><p align="center"><em>伊朗：霍尔木兹海峡3艘油轮发生爆炸</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/10/17/6ad2d3dbc15951484910e495/original/1008e9fe-a4e5-4ac2-931a-d0d0e840c848-1792201691269.jpg?w=1200&ssl=1&quality=75" alt="特朗普：普京将线上出席G20峰会"></div><p align="center"><em>特朗普：普京将线上出席G20峰会</em></p>
 
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/13/6b1e52448e7f716d2a6791f2/original/d45cab12-d9e0-49eb-802d-a9795ce1a230-1797149252080.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统启程前往美国"></div><p align="center"><em>埃尔多安总统启程前往美国</em></p>
 
@@ -1394,15 +1290,7 @@ To Pontiki新闻网站则强调，雅典正密切关注迈阿密的事态发展�
 
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/01/6b0f55aa0db52e6ccb7f054d/original/9b91c776-b9ce-4671-8a79-9c4cbbaafd58-1796167082904.jpg?w=1200&ssl=1&quality=75" alt="亿万富翁巴菲特向员工留下数百万美元遗产"></div><p align="center"><em>亿万富翁巴菲特向员工留下数百万美元遗产</em></p>
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/09/03/6a99bb156c151919c552b804/original/50d64880-dda8-48ab-a55f-2877edd81982-1788459797203.jpg?w=1200&ssl=1&quality=75" alt="泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争"></div><p align="center"><em>泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/10/23/6adab7c71f3c2ab93121c6c2/original/4c6749dd-21e0-43cf-b52a-5bef04f16c4e-1792718791880.jpg?w=1200&ssl=1&quality=75" alt="中国甘肃省发生5.8级地震 61人遇难"></div><p align="center"><em>中国甘肃省发生5.8级地震 61人遇难</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/13/6b1e6fdc1b0363c0a29ecabd/original/61b697ac-b5cd-4568-96f4-3311d3d6c927-1797156828598.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统抵达美国出席G20领导人峰会"></div><p align="center"><em>埃尔多安总统抵达美国出席G20领导人峰会</em></p>
-
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/13/6b1e89735fb7c92fdd7e76c6/original/62e63751-921b-497f-9ebc-c4cf6eb3b463-1797163379372.jpg?w=1200&ssl=1&quality=75" alt="伊朗：霍尔木兹海峡3艘油轮发生爆炸"></div><p align="center"><em>伊朗：霍尔木兹海峡3艘油轮发生爆炸</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/10/17/6ad2d3dbc15951484910e495/original/1008e9fe-a4e5-4ac2-931a-d0d0e840c848-1792201691269.jpg?w=1200&ssl=1&quality=75" alt="特朗普：普京将线上出席G20峰会"></div><p align="center"><em>特朗普：普京将线上出席G20峰会</em></p>
 
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/13/6b1e52448e7f716d2a6791f2/original/d45cab12-d9e0-49eb-802d-a9795ce1a230-1797149252080.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统启程前往美国"></div><p align="center"><em>埃尔多安总统启程前往美国</em></p>
 
@@ -1438,15 +1326,7 @@ To Pontiki新闻网站则强调，雅典正密切关注迈阿密的事态发展�
 
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/01/6b0f55aa0db52e6ccb7f054d/original/9b91c776-b9ce-4671-8a79-9c4cbbaafd58-1796167082904.jpg?w=1200&ssl=1&quality=75" alt="亿万富翁巴菲特向员工留下数百万美元遗产"></div><p align="center"><em>亿万富翁巴菲特向员工留下数百万美元遗产</em></p>
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/09/03/6a99bb156c151919c552b804/original/50d64880-dda8-48ab-a55f-2877edd81982-1788459797203.jpg?w=1200&ssl=1&quality=75" alt="泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争"></div><p align="center"><em>泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/10/23/6adab7c71f3c2ab93121c6c2/original/4c6749dd-21e0-43cf-b52a-5bef04f16c4e-1792718791880.jpg?w=1200&ssl=1&quality=75" alt="中国甘肃省发生5.8级地震 61人遇难"></div><p align="center"><em>中国甘肃省发生5.8级地震 61人遇难</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/13/6b1e6fdc1b0363c0a29ecabd/original/61b697ac-b5cd-4568-96f4-3311d3d6c927-1797156828598.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统抵达美国出席G20领导人峰会"></div><p align="center"><em>埃尔多安总统抵达美国出席G20领导人峰会</em></p>
-
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/13/6b1e89735fb7c92fdd7e76c6/original/62e63751-921b-497f-9ebc-c4cf6eb3b463-1797163379372.jpg?w=1200&ssl=1&quality=75" alt="伊朗：霍尔木兹海峡3艘油轮发生爆炸"></div><p align="center"><em>伊朗：霍尔木兹海峡3艘油轮发生爆炸</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/10/17/6ad2d3dbc15951484910e495/original/1008e9fe-a4e5-4ac2-931a-d0d0e840c848-1792201691269.jpg?w=1200&ssl=1&quality=75" alt="特朗普：普京将线上出席G20峰会"></div><p align="center"><em>特朗普：普京将线上出席G20峰会</em></p>
 
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/13/6b1e52448e7f716d2a6791f2/original/d45cab12-d9e0-49eb-802d-a9795ce1a230-1797149252080.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统启程前往美国"></div><p align="center"><em>埃尔多安总统启程前往美国</em></p>
 
@@ -1478,15 +1358,7 @@ To Pontiki新闻网站则强调，雅典正密切关注迈阿密的事态发展�
 
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/01/6b0f55aa0db52e6ccb7f054d/original/9b91c776-b9ce-4671-8a79-9c4cbbaafd58-1796167082904.jpg?w=1200&ssl=1&quality=75" alt="亿万富翁巴菲特向员工留下数百万美元遗产"></div><p align="center"><em>亿万富翁巴菲特向员工留下数百万美元遗产</em></p>
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/09/03/6a99bb156c151919c552b804/original/50d64880-dda8-48ab-a55f-2877edd81982-1788459797203.jpg?w=1200&ssl=1&quality=75" alt="泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争"></div><p align="center"><em>泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/10/23/6adab7c71f3c2ab93121c6c2/original/4c6749dd-21e0-43cf-b52a-5bef04f16c4e-1792718791880.jpg?w=1200&ssl=1&quality=75" alt="中国甘肃省发生5.8级地震 61人遇难"></div><p align="center"><em>中国甘肃省发生5.8级地震 61人遇难</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/13/6b1e6fdc1b0363c0a29ecabd/original/61b697ac-b5cd-4568-96f4-3311d3d6c927-1797156828598.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统抵达美国出席G20领导人峰会"></div><p align="center"><em>埃尔多安总统抵达美国出席G20领导人峰会</em></p>
-
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/13/6b1e89735fb7c92fdd7e76c6/original/62e63751-921b-497f-9ebc-c4cf6eb3b463-1797163379372.jpg?w=1200&ssl=1&quality=75" alt="伊朗：霍尔木兹海峡3艘油轮发生爆炸"></div><p align="center"><em>伊朗：霍尔木兹海峡3艘油轮发生爆炸</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/10/17/6ad2d3dbc15951484910e495/original/1008e9fe-a4e5-4ac2-931a-d0d0e840c848-1792201691269.jpg?w=1200&ssl=1&quality=75" alt="特朗普：普京将线上出席G20峰会"></div><p align="center"><em>特朗普：普京将线上出席G20峰会</em></p>
 
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/13/6b1e52448e7f716d2a6791f2/original/d45cab12-d9e0-49eb-802d-a9795ce1a230-1797149252080.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统启程前往美国"></div><p align="center"><em>埃尔多安总统启程前往美国</em></p>
 
@@ -1528,15 +1400,7 @@ To Pontiki新闻网站则强调，雅典正密切关注迈阿密的事态发展�
 
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/01/6b0f55aa0db52e6ccb7f054d/original/9b91c776-b9ce-4671-8a79-9c4cbbaafd58-1796167082904.jpg?w=1200&ssl=1&quality=75" alt="亿万富翁巴菲特向员工留下数百万美元遗产"></div><p align="center"><em>亿万富翁巴菲特向员工留下数百万美元遗产</em></p>
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/09/03/6a99bb156c151919c552b804/original/50d64880-dda8-48ab-a55f-2877edd81982-1788459797203.jpg?w=1200&ssl=1&quality=75" alt="泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争"></div><p align="center"><em>泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/10/23/6adab7c71f3c2ab93121c6c2/original/4c6749dd-21e0-43cf-b52a-5bef04f16c4e-1792718791880.jpg?w=1200&ssl=1&quality=75" alt="中国甘肃省发生5.8级地震 61人遇难"></div><p align="center"><em>中国甘肃省发生5.8级地震 61人遇难</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/13/6b1e6fdc1b0363c0a29ecabd/original/61b697ac-b5cd-4568-96f4-3311d3d6c927-1797156828598.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统抵达美国出席G20领导人峰会"></div><p align="center"><em>埃尔多安总统抵达美国出席G20领导人峰会</em></p>
-
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/13/6b1e89735fb7c92fdd7e76c6/original/62e63751-921b-497f-9ebc-c4cf6eb3b463-1797163379372.jpg?w=1200&ssl=1&quality=75" alt="伊朗：霍尔木兹海峡3艘油轮发生爆炸"></div><p align="center"><em>伊朗：霍尔木兹海峡3艘油轮发生爆炸</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/10/17/6ad2d3dbc15951484910e495/original/1008e9fe-a4e5-4ac2-931a-d0d0e840c848-1792201691269.jpg?w=1200&ssl=1&quality=75" alt="特朗普：普京将线上出席G20峰会"></div><p align="center"><em>特朗普：普京将线上出席G20峰会</em></p>
 
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/13/6b1e52448e7f716d2a6791f2/original/d45cab12-d9e0-49eb-802d-a9795ce1a230-1797149252080.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统启程前往美国"></div><p align="center"><em>埃尔多安总统启程前往美国</em></p>
 
@@ -1570,15 +1434,7 @@ To Pontiki新闻网站则强调，雅典正密切关注迈阿密的事态发展�
 
 据《福布斯》估计，巴菲特一生捐赠了超过720亿美元。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/09/03/6a99bb156c151919c552b804/original/50d64880-dda8-48ab-a55f-2877edd81982-1788459797203.jpg?w=1200&ssl=1&quality=75" alt="泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争"></div><p align="center"><em>泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/10/23/6adab7c71f3c2ab93121c6c2/original/4c6749dd-21e0-43cf-b52a-5bef04f16c4e-1792718791880.jpg?w=1200&ssl=1&quality=75" alt="中国甘肃省发生5.8级地震 61人遇难"></div><p align="center"><em>中国甘肃省发生5.8级地震 61人遇难</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/13/6b1e6fdc1b0363c0a29ecabd/original/61b697ac-b5cd-4568-96f4-3311d3d6c927-1797156828598.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统抵达美国出席G20领导人峰会"></div><p align="center"><em>埃尔多安总统抵达美国出席G20领导人峰会</em></p>
-
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/13/6b1e89735fb7c92fdd7e76c6/original/62e63751-921b-497f-9ebc-c4cf6eb3b463-1797163379372.jpg?w=1200&ssl=1&quality=75" alt="伊朗：霍尔木兹海峡3艘油轮发生爆炸"></div><p align="center"><em>伊朗：霍尔木兹海峡3艘油轮发生爆炸</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/10/17/6ad2d3dbc15951484910e495/original/1008e9fe-a4e5-4ac2-931a-d0d0e840c848-1792201691269.jpg?w=1200&ssl=1&quality=75" alt="特朗普：普京将线上出席G20峰会"></div><p align="center"><em>特朗普：普京将线上出席G20峰会</em></p>
 
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/13/6b1e52448e7f716d2a6791f2/original/d45cab12-d9e0-49eb-802d-a9795ce1a230-1797149252080.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统启程前往美国"></div><p align="center"><em>埃尔多安总统启程前往美国</em></p>
 
@@ -1614,23 +1470,15 @@ To Pontiki新闻网站则强调，雅典正密切关注迈阿密的事态发展�
 
 特朗普：“美国与土耳其就F-35问题可以说已达成协议”
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/09/03/6a99bb156c151919c552b804/original/50d64880-dda8-48ab-a55f-2877edd81982-1788459797203.jpg?w=1200&ssl=1&quality=75" alt="泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争"></div>
-
 泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争
 
 特朗普敦促尊重普京 英国誓言在G20峰会上"公开点名"俄罗斯
 
 埃森科特就任三天 以色列对加沙的致命袭击仍在持续
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/10/23/6adab7c71f3c2ab93121c6c2/original/4c6749dd-21e0-43cf-b52a-5bef04f16c4e-1792718791880.jpg?w=1200&ssl=1&quality=75" alt="中国甘肃省发生5.8级地震 61人遇难"></div><p align="center"><em>中国甘肃省发生5.8级地震 61人遇难</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/13/6b1e6fdc1b0363c0a29ecabd/original/61b697ac-b5cd-4568-96f4-3311d3d6c927-1797156828598.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统抵达美国出席G20领导人峰会"></div>
-
 埃尔多安总统抵达美国出席G20领导人峰会
 
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/13/6b1e89735fb7c92fdd7e76c6/original/62e63751-921b-497f-9ebc-c4cf6eb3b463-1797163379372.jpg?w=1200&ssl=1&quality=75" alt="伊朗：霍尔木兹海峡3艘油轮发生爆炸"></div><p align="center"><em>伊朗：霍尔木兹海峡3艘油轮发生爆炸</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/10/17/6ad2d3dbc15951484910e495/original/1008e9fe-a4e5-4ac2-931a-d0d0e840c848-1792201691269.jpg?w=1200&ssl=1&quality=75" alt="特朗普：普京将线上出席G20峰会"></div><p align="center"><em>特朗普：普京将线上出席G20峰会</em></p>
 
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/13/6b1e52448e7f716d2a6791f2/original/d45cab12-d9e0-49eb-802d-a9795ce1a230-1797149252080.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统启程前往美国"></div><p align="center"><em>埃尔多安总统启程前往美国</em></p>
 
@@ -1672,21 +1520,13 @@ To Pontiki新闻网站则强调，雅典正密切关注迈阿密的事态发展�
 
 特朗普表示，美国和土耳其一直是很好的盟友，两国也一直相互友好相待。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/01/6b0f55aa0db52e6ccb7f054d/original/9b91c776-b9ce-4671-8a79-9c4cbbaafd58-1796167082904.jpg?w=1200&ssl=1&quality=75" alt="亿万富翁巴菲特向员工留下数百万美元遗产"></div><p align="center"><em>亿万富翁巴菲特向员工留下数百万美元遗产</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/09/03/6a99bb156c151919c552b804/original/50d64880-dda8-48ab-a55f-2877edd81982-1788459797203.jpg?w=1200&ssl=1&quality=75" alt="泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争"></div><p align="center"><em>泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/10/23/6adab7c71f3c2ab93121c6c2/original/4c6749dd-21e0-43cf-b52a-5bef04f16c4e-1792718791880.jpg?w=1200&ssl=1&quality=75" alt="中国甘肃省发生5.8级地震 61人遇难"></div><p align="center"><em>中国甘肃省发生5.8级地震 61人遇难</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/13/6b1e6fdc1b0363c0a29ecabd/original/61b697ac-b5cd-4568-96f4-3311d3d6c927-1797156828598.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统抵达美国出席G20领导人峰会"></div><p align="center"><em>埃尔多安总统抵达美国出席G20领导人峰会</em></p>
-
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/13/6b1e89735fb7c92fdd7e76c6/original/62e63751-921b-497f-9ebc-c4cf6eb3b463-1797163379372.jpg?w=1200&ssl=1&quality=75" alt="伊朗：霍尔木兹海峡3艘油轮发生爆炸"></div><p align="center"><em>伊朗：霍尔木兹海峡3艘油轮发生爆炸</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/10/17/6ad2d3dbc15951484910e495/original/1008e9fe-a4e5-4ac2-931a-d0d0e840c848-1792201691269.jpg?w=1200&ssl=1&quality=75" alt="特朗普：普京将线上出席G20峰会"></div><p align="center"><em>特朗普：普京将线上出席G20峰会</em></p>
 
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/13/6b1e52448e7f716d2a6791f2/original/d45cab12-d9e0-49eb-802d-a9795ce1a230-1797149252080.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统启程前往美国"></div><p align="center"><em>埃尔多安总统启程前往美国</em></p>
 
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/13/6b1e3d7efc627b401b30dd6d/original/17eaa22c-74fe-4acb-82b4-fcda84fb0094-1797143934027.jpg?w=1200&ssl=1&quality=75" alt="菲丹：土耳其不是一个会被迫接受人为设定选项的国家"></div><p align="center"><em>菲丹：土耳其不是一个会被迫接受人为设定选项的国家</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F06%2F69d3e30f8c273a09abbdc23a%2Foriginal%2F8e122338-2dc7-48c8-99cf-66adb080dca6-1775493903238.jpg&q=75" alt="埃尔多安总统将前往美国"></div><p align="center"><em>埃尔多安总统将前往美国</em></p>
 
 
 ---
@@ -1695,8 +1535,6 @@ To Pontiki新闻网站则强调，雅典正密切关注迈阿密的事态发展�
 *2026-12-14 08:59*
 
 泽连斯基批评二十国集团对俄罗斯的热情欢迎，指出俄方在严寒天气中企图使乌克兰停电。
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/09/03/6a99bb156c151919c552b804/original/50d64880-dda8-48ab-a55f-2877edd81982-1788459797203.jpg?w=1200&ssl=1&quality=75" alt="泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争"></div><p align="center"><em>泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争</em></p>
 
 泽连斯基未受邀出席峰会。特朗普周六对记者表示，乌克兰总统并非G20成员。 / AFP (Wire)
 
@@ -1720,13 +1558,7 @@ To Pontiki新闻网站则强调，雅典正密切关注迈阿密的事态发展�
 
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/01/6b0f55aa0db52e6ccb7f054d/original/9b91c776-b9ce-4671-8a79-9c4cbbaafd58-1796167082904.jpg?w=1200&ssl=1&quality=75" alt="亿万富翁巴菲特向员工留下数百万美元遗产"></div><p align="center"><em>亿万富翁巴菲特向员工留下数百万美元遗产</em></p>
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/10/23/6adab7c71f3c2ab93121c6c2/original/4c6749dd-21e0-43cf-b52a-5bef04f16c4e-1792718791880.jpg?w=1200&ssl=1&quality=75" alt="中国甘肃省发生5.8级地震 61人遇难"></div><p align="center"><em>中国甘肃省发生5.8级地震 61人遇难</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/13/6b1e6fdc1b0363c0a29ecabd/original/61b697ac-b5cd-4568-96f4-3311d3d6c927-1797156828598.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统抵达美国出席G20领导人峰会"></div><p align="center"><em>埃尔多安总统抵达美国出席G20领导人峰会</em></p>
-
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/13/6b1e89735fb7c92fdd7e76c6/original/62e63751-921b-497f-9ebc-c4cf6eb3b463-1797163379372.jpg?w=1200&ssl=1&quality=75" alt="伊朗：霍尔木兹海峡3艘油轮发生爆炸"></div><p align="center"><em>伊朗：霍尔木兹海峡3艘油轮发生爆炸</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/10/17/6ad2d3dbc15951484910e495/original/1008e9fe-a4e5-4ac2-931a-d0d0e840c848-1792201691269.jpg?w=1200&ssl=1&quality=75" alt="特朗普：普京将线上出席G20峰会"></div><p align="center"><em>特朗普：普京将线上出席G20峰会</em></p>
 
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/13/6b1e52448e7f716d2a6791f2/original/d45cab12-d9e0-49eb-802d-a9795ce1a230-1797149252080.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统启程前往美国"></div><p align="center"><em>埃尔多安总统启程前往美国</em></p>
 
@@ -1758,15 +1590,7 @@ To Pontiki新闻网站则强调，雅典正密切关注迈阿密的事态发展�
 
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/01/6b0f55aa0db52e6ccb7f054d/original/9b91c776-b9ce-4671-8a79-9c4cbbaafd58-1796167082904.jpg?w=1200&ssl=1&quality=75" alt="亿万富翁巴菲特向员工留下数百万美元遗产"></div><p align="center"><em>亿万富翁巴菲特向员工留下数百万美元遗产</em></p>
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/09/03/6a99bb156c151919c552b804/original/50d64880-dda8-48ab-a55f-2877edd81982-1788459797203.jpg?w=1200&ssl=1&quality=75" alt="泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争"></div><p align="center"><em>泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/10/23/6adab7c71f3c2ab93121c6c2/original/4c6749dd-21e0-43cf-b52a-5bef04f16c4e-1792718791880.jpg?w=1200&ssl=1&quality=75" alt="中国甘肃省发生5.8级地震 61人遇难"></div><p align="center"><em>中国甘肃省发生5.8级地震 61人遇难</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/13/6b1e6fdc1b0363c0a29ecabd/original/61b697ac-b5cd-4568-96f4-3311d3d6c927-1797156828598.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统抵达美国出席G20领导人峰会"></div><p align="center"><em>埃尔多安总统抵达美国出席G20领导人峰会</em></p>
-
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/13/6b1e89735fb7c92fdd7e76c6/original/62e63751-921b-497f-9ebc-c4cf6eb3b463-1797163379372.jpg?w=1200&ssl=1&quality=75" alt="伊朗：霍尔木兹海峡3艘油轮发生爆炸"></div><p align="center"><em>伊朗：霍尔木兹海峡3艘油轮发生爆炸</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/10/17/6ad2d3dbc15951484910e495/original/1008e9fe-a4e5-4ac2-931a-d0d0e840c848-1792201691269.jpg?w=1200&ssl=1&quality=75" alt="特朗普：普京将线上出席G20峰会"></div><p align="center"><em>特朗普：普京将线上出席G20峰会</em></p>
 
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/13/6b1e52448e7f716d2a6791f2/original/d45cab12-d9e0-49eb-802d-a9795ce1a230-1797149252080.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统启程前往美国"></div><p align="center"><em>埃尔多安总统启程前往美国</em></p>
 
@@ -1806,15 +1630,7 @@ To Pontiki新闻网站则强调，雅典正密切关注迈阿密的事态发展�
 
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/01/6b0f55aa0db52e6ccb7f054d/original/9b91c776-b9ce-4671-8a79-9c4cbbaafd58-1796167082904.jpg?w=1200&ssl=1&quality=75" alt="亿万富翁巴菲特向员工留下数百万美元遗产"></div><p align="center"><em>亿万富翁巴菲特向员工留下数百万美元遗产</em></p>
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/09/03/6a99bb156c151919c552b804/original/50d64880-dda8-48ab-a55f-2877edd81982-1788459797203.jpg?w=1200&ssl=1&quality=75" alt="泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争"></div><p align="center"><em>泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/10/23/6adab7c71f3c2ab93121c6c2/original/4c6749dd-21e0-43cf-b52a-5bef04f16c4e-1792718791880.jpg?w=1200&ssl=1&quality=75" alt="中国甘肃省发生5.8级地震 61人遇难"></div><p align="center"><em>中国甘肃省发生5.8级地震 61人遇难</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/13/6b1e6fdc1b0363c0a29ecabd/original/61b697ac-b5cd-4568-96f4-3311d3d6c927-1797156828598.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统抵达美国出席G20领导人峰会"></div><p align="center"><em>埃尔多安总统抵达美国出席G20领导人峰会</em></p>
-
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/13/6b1e89735fb7c92fdd7e76c6/original/62e63751-921b-497f-9ebc-c4cf6eb3b463-1797163379372.jpg?w=1200&ssl=1&quality=75" alt="伊朗：霍尔木兹海峡3艘油轮发生爆炸"></div><p align="center"><em>伊朗：霍尔木兹海峡3艘油轮发生爆炸</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/10/17/6ad2d3dbc15951484910e495/original/1008e9fe-a4e5-4ac2-931a-d0d0e840c848-1792201691269.jpg?w=1200&ssl=1&quality=75" alt="特朗普：普京将线上出席G20峰会"></div><p align="center"><em>特朗普：普京将线上出席G20峰会</em></p>
 
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/13/6b1e52448e7f716d2a6791f2/original/d45cab12-d9e0-49eb-802d-a9795ce1a230-1797149252080.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统启程前往美国"></div><p align="center"><em>埃尔多安总统启程前往美国</em></p>
 
@@ -1827,8 +1643,6 @@ To Pontiki新闻网站则强调，雅典正密切关注迈阿密的事态发展�
 *2026-12-14 07:35*
 
 在搜救工作仍在进行的同时，仍有群众被困或处于废墟中。
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/10/23/6adab7c71f3c2ab93121c6c2/original/4c6749dd-21e0-43cf-b52a-5bef04f16c4e-1792718791880.jpg?w=1200&ssl=1&quality=75" alt="中国甘肃省发生5.8级地震 61人遇难"></div><p align="center"><em>中国甘肃省发生5.8级地震 61人遇难</em></p>
 
 Çin'de deprem meydana geldi (ARŞİV) / AP (Wire)
 
@@ -1848,21 +1662,15 @@ To Pontiki新闻网站则强调，雅典正密切关注迈阿密的事态发展�
 
 特朗普：“美国与土耳其就F-35问题可以说已达成协议”
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/09/03/6a99bb156c151919c552b804/original/50d64880-dda8-48ab-a55f-2877edd81982-1788459797203.jpg?w=1200&ssl=1&quality=75" alt="泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争"></div>
-
 泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争
 
 特朗普敦促尊重普京 英国誓言在G20峰会上"公开点名"俄罗斯
 
 埃森科特就任三天 以色列对加沙的致命袭击仍在持续
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/13/6b1e6fdc1b0363c0a29ecabd/original/61b697ac-b5cd-4568-96f4-3311d3d6c927-1797156828598.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统抵达美国出席G20领导人峰会"></div>
-
 埃尔多安总统抵达美国出席G20领导人峰会
 
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/13/6b1e89735fb7c92fdd7e76c6/original/62e63751-921b-497f-9ebc-c4cf6eb3b463-1797163379372.jpg?w=1200&ssl=1&quality=75" alt="伊朗：霍尔木兹海峡3艘油轮发生爆炸"></div><p align="center"><em>伊朗：霍尔木兹海峡3艘油轮发生爆炸</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/10/17/6ad2d3dbc15951484910e495/original/1008e9fe-a4e5-4ac2-931a-d0d0e840c848-1792201691269.jpg?w=1200&ssl=1&quality=75" alt="特朗普：普京将线上出席G20峰会"></div><p align="center"><em>特朗普：普京将线上出席G20峰会</em></p>
 
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/13/6b1e52448e7f716d2a6791f2/original/d45cab12-d9e0-49eb-802d-a9795ce1a230-1797149252080.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统启程前往美国"></div><p align="center"><em>埃尔多安总统启程前往美国</em></p>
 
@@ -1886,8 +1694,6 @@ To Pontiki新闻网站则强调，雅典正密切关注迈阿密的事态发展�
 
 埃尔多安将在峰会期间的3场会议中发表讲话。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/13/6b1e6fdc1b0363c0a29ecabd/original/61b697ac-b5cd-4568-96f4-3311d3d6c927-1797156828598.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统抵达美国出席G20领导人峰会"></div>
-
 Cumhurbaşkanı Erdoğan, G20 Liderler Zirvesi'ne katılmak üzere ABD'de
 
 土耳其总统雷杰普·塔伊普·埃尔多安抵达迈阿密，出席今年由美国主办的第21届二十国集团领导人峰会。
@@ -1908,19 +1714,13 @@ Cumhurbaşkanı Erdoğan, G20 Liderler Zirvesi'ne katılmak üzere ABD'de
 
 特朗普：“美国与土耳其就F-35问题可以说已达成协议”
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/09/03/6a99bb156c151919c552b804/original/50d64880-dda8-48ab-a55f-2877edd81982-1788459797203.jpg?w=1200&ssl=1&quality=75" alt="泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争"></div>
-
 泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争
 
 特朗普敦促尊重普京 英国誓言在G20峰会上"公开点名"俄罗斯
 
 埃森科特就任三天 以色列对加沙的致命袭击仍在持续
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/10/23/6adab7c71f3c2ab93121c6c2/original/4c6749dd-21e0-43cf-b52a-5bef04f16c4e-1792718791880.jpg?w=1200&ssl=1&quality=75" alt="中国甘肃省发生5.8级地震 61人遇难"></div><p align="center"><em>中国甘肃省发生5.8级地震 61人遇难</em></p>
-
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/13/6b1e89735fb7c92fdd7e76c6/original/62e63751-921b-497f-9ebc-c4cf6eb3b463-1797163379372.jpg?w=1200&ssl=1&quality=75" alt="伊朗：霍尔木兹海峡3艘油轮发生爆炸"></div><p align="center"><em>伊朗：霍尔木兹海峡3艘油轮发生爆炸</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/10/17/6ad2d3dbc15951484910e495/original/1008e9fe-a4e5-4ac2-931a-d0d0e840c848-1792201691269.jpg?w=1200&ssl=1&quality=75" alt="特朗普：普京将线上出席G20峰会"></div><p align="center"><em>特朗普：普京将线上出席G20峰会</em></p>
 
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/13/6b1e52448e7f716d2a6791f2/original/d45cab12-d9e0-49eb-802d-a9795ce1a230-1797149252080.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统启程前往美国"></div><p align="center"><em>埃尔多安总统启程前往美国</em></p>
 
@@ -1958,21 +1758,13 @@ Cumhurbaşkanı Erdoğan, G20 Liderler Zirvesi'ne katılmak üzere ABD'de
 
 特朗普：“美国与土耳其就F-35问题可以说已达成协议”
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/09/03/6a99bb156c151919c552b804/original/50d64880-dda8-48ab-a55f-2877edd81982-1788459797203.jpg?w=1200&ssl=1&quality=75" alt="泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争"></div>
-
 泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争
 
 特朗普敦促尊重普京 英国誓言在G20峰会上"公开点名"俄罗斯
 
 埃森科特就任三天 以色列对加沙的致命袭击仍在持续
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/10/23/6adab7c71f3c2ab93121c6c2/original/4c6749dd-21e0-43cf-b52a-5bef04f16c4e-1792718791880.jpg?w=1200&ssl=1&quality=75" alt="中国甘肃省发生5.8级地震 61人遇难"></div><p align="center"><em>中国甘肃省发生5.8级地震 61人遇难</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/13/6b1e6fdc1b0363c0a29ecabd/original/61b697ac-b5cd-4568-96f4-3311d3d6c927-1797156828598.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统抵达美国出席G20领导人峰会"></div>
-
 埃尔多安总统抵达美国出席G20领导人峰会
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/10/17/6ad2d3dbc15951484910e495/original/1008e9fe-a4e5-4ac2-931a-d0d0e840c848-1792201691269.jpg?w=1200&ssl=1&quality=75" alt="特朗普：普京将线上出席G20峰会"></div><p align="center"><em>特朗普：普京将线上出席G20峰会</em></p>
 
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/13/6b1e52448e7f716d2a6791f2/original/d45cab12-d9e0-49eb-802d-a9795ce1a230-1797149252080.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统启程前往美国"></div><p align="center"><em>埃尔多安总统启程前往美国</em></p>
 
@@ -1994,8 +1786,6 @@ Cumhurbaşkanı Erdoğan, G20 Liderler Zirvesi'ne katılmak üzere ABD'de
 
 美国总统唐纳德·特朗普表示，俄罗斯总统弗拉基米尔·普京将通过Zoom视频会议，线上出席下周在美国佛罗里达州迈阿密举行的二十国集团（G20）峰会。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/10/17/6ad2d3dbc15951484910e495/original/1008e9fe-a4e5-4ac2-931a-d0d0e840c848-1792201691269.jpg?w=1200&ssl=1&quality=75" alt="特朗普：普京将线上出席G20峰会"></div><p align="center"><em>特朗普：普京将线上出席G20峰会</em></p>
-
 美国邀请普京出席12月的G20峰会；可能与特朗普举行会晤。（路透社）（资料图） / Reuters (Wire)
 
 特朗普在前往迈阿密参加二十国集团（G20）峰会前，在机场向媒体发表了讲话。
@@ -2010,21 +1800,13 @@ Cumhurbaşkanı Erdoğan, G20 Liderler Zirvesi'ne katılmak üzere ABD'de
 
 特朗普指出，俄罗斯和乌克兰必须达成协议。他说：“（泽连斯基）必须达成协议。我们说的是泽连斯基和普京。他们需要达成协议。我认为，普京比泽连斯基更愿意达成协议。”
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/01/6b0f55aa0db52e6ccb7f054d/original/9b91c776-b9ce-4671-8a79-9c4cbbaafd58-1796167082904.jpg?w=1200&ssl=1&quality=75" alt="亿万富翁巴菲特向员工留下数百万美元遗产"></div><p align="center"><em>亿万富翁巴菲特向员工留下数百万美元遗产</em></p>
-
 特朗普：“美国与土耳其就F-35问题可以说已达成协议”
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/09/03/6a99bb156c151919c552b804/original/50d64880-dda8-48ab-a55f-2877edd81982-1788459797203.jpg?w=1200&ssl=1&quality=75" alt="泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争"></div>
 
 泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争
 
 特朗普敦促尊重普京 英国誓言在G20峰会上"公开点名"俄罗斯
 
 埃森科特就任三天 以色列对加沙的致命袭击仍在持续
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/10/23/6adab7c71f3c2ab93121c6c2/original/4c6749dd-21e0-43cf-b52a-5bef04f16c4e-1792718791880.jpg?w=1200&ssl=1&quality=75" alt="中国甘肃省发生5.8级地震 61人遇难"></div><p align="center"><em>中国甘肃省发生5.8级地震 61人遇难</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/13/6b1e6fdc1b0363c0a29ecabd/original/61b697ac-b5cd-4568-96f4-3311d3d6c927-1797156828598.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统抵达美国出席G20领导人峰会"></div>
 
 埃尔多安总统抵达美国出席G20领导人峰会
 
@@ -2041,6 +1823,8 @@ Cumhurbaşkanı Erdoğan, G20 Liderler Zirvesi'ne katılmak üzere ABD'de
 埃尔多安总统与沙特阿拉伯王储萨勒曼通电话
 
 土耳其强烈谴责针对美国伊斯兰中心的袭击事件
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F06%2F69d3e30f8c273a09abbdc23a%2Foriginal%2F8e122338-2dc7-48c8-99cf-66adb080dca6-1775493903238.jpg&q=75" alt="埃尔多安总统将前往美国"></div><p align="center"><em>埃尔多安总统将前往美国</em></p>
 
 
 ---
@@ -2070,23 +1854,15 @@ Cumhurbaşkanı Erdoğan, G20 Liderler Zirvesi'ne katılmak üzere ABD'de
 
 特朗普：“美国与土耳其就F-35问题可以说已达成协议”
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/09/03/6a99bb156c151919c552b804/original/50d64880-dda8-48ab-a55f-2877edd81982-1788459797203.jpg?w=1200&ssl=1&quality=75" alt="泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争"></div>
-
 泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争
 
 特朗普敦促尊重普京 英国誓言在G20峰会上"公开点名"俄罗斯
 
 埃森科特就任三天 以色列对加沙的致命袭击仍在持续
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/10/23/6adab7c71f3c2ab93121c6c2/original/4c6749dd-21e0-43cf-b52a-5bef04f16c4e-1792718791880.jpg?w=1200&ssl=1&quality=75" alt="中国甘肃省发生5.8级地震 61人遇难"></div><p align="center"><em>中国甘肃省发生5.8级地震 61人遇难</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/13/6b1e6fdc1b0363c0a29ecabd/original/61b697ac-b5cd-4568-96f4-3311d3d6c927-1797156828598.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统抵达美国出席G20领导人峰会"></div>
-
 埃尔多安总统抵达美国出席G20领导人峰会
 
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/13/6b1e89735fb7c92fdd7e76c6/original/62e63751-921b-497f-9ebc-c4cf6eb3b463-1797163379372.jpg?w=1200&ssl=1&quality=75" alt="伊朗：霍尔木兹海峡3艘油轮发生爆炸"></div><p align="center"><em>伊朗：霍尔木兹海峡3艘油轮发生爆炸</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/10/17/6ad2d3dbc15951484910e495/original/1008e9fe-a4e5-4ac2-931a-d0d0e840c848-1792201691269.jpg?w=1200&ssl=1&quality=75" alt="特朗普：普京将线上出席G20峰会"></div><p align="center"><em>特朗普：普京将线上出席G20峰会</em></p>
 
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/13/6b1e3d7efc627b401b30dd6d/original/17eaa22c-74fe-4acb-82b4-fcda84fb0094-1797143934027.jpg?w=1200&ssl=1&quality=75" alt="菲丹：土耳其不是一个会被迫接受人为设定选项的国家"></div>
 
@@ -2136,15 +1912,7 @@ Cumhurbaşkanı Erdoğan, G20 Liderler Zirvesi'ne katılmak üzere ABD'de
 
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/01/6b0f55aa0db52e6ccb7f054d/original/9b91c776-b9ce-4671-8a79-9c4cbbaafd58-1796167082904.jpg?w=1200&ssl=1&quality=75" alt="亿万富翁巴菲特向员工留下数百万美元遗产"></div><p align="center"><em>亿万富翁巴菲特向员工留下数百万美元遗产</em></p>
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/09/03/6a99bb156c151919c552b804/original/50d64880-dda8-48ab-a55f-2877edd81982-1788459797203.jpg?w=1200&ssl=1&quality=75" alt="泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争"></div><p align="center"><em>泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/10/23/6adab7c71f3c2ab93121c6c2/original/4c6749dd-21e0-43cf-b52a-5bef04f16c4e-1792718791880.jpg?w=1200&ssl=1&quality=75" alt="中国甘肃省发生5.8级地震 61人遇难"></div><p align="center"><em>中国甘肃省发生5.8级地震 61人遇难</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/13/6b1e6fdc1b0363c0a29ecabd/original/61b697ac-b5cd-4568-96f4-3311d3d6c927-1797156828598.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统抵达美国出席G20领导人峰会"></div><p align="center"><em>埃尔多安总统抵达美国出席G20领导人峰会</em></p>
-
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/13/6b1e89735fb7c92fdd7e76c6/original/62e63751-921b-497f-9ebc-c4cf6eb3b463-1797163379372.jpg?w=1200&ssl=1&quality=75" alt="伊朗：霍尔木兹海峡3艘油轮发生爆炸"></div><p align="center"><em>伊朗：霍尔木兹海峡3艘油轮发生爆炸</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/10/17/6ad2d3dbc15951484910e495/original/1008e9fe-a4e5-4ac2-931a-d0d0e840c848-1792201691269.jpg?w=1200&ssl=1&quality=75" alt="特朗普：普京将线上出席G20峰会"></div><p align="center"><em>特朗普：普京将线上出席G20峰会</em></p>
 
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/13/6b1e52448e7f716d2a6791f2/original/d45cab12-d9e0-49eb-802d-a9795ce1a230-1797149252080.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统启程前往美国"></div><p align="center"><em>埃尔多安总统启程前往美国</em></p>
 
@@ -2174,23 +1942,15 @@ Cumhurbaşkanı Erdoğan, G20 Liderler Zirvesi'ne katılmak üzere ABD'de
 
 特朗普：“美国与土耳其就F-35问题可以说已达成协议”
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/09/03/6a99bb156c151919c552b804/original/50d64880-dda8-48ab-a55f-2877edd81982-1788459797203.jpg?w=1200&ssl=1&quality=75" alt="泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争"></div>
-
 泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争
 
 特朗普敦促尊重普京 英国誓言在G20峰会上"公开点名"俄罗斯
 
 埃森科特就任三天 以色列对加沙的致命袭击仍在持续
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/10/23/6adab7c71f3c2ab93121c6c2/original/4c6749dd-21e0-43cf-b52a-5bef04f16c4e-1792718791880.jpg?w=1200&ssl=1&quality=75" alt="中国甘肃省发生5.8级地震 61人遇难"></div><p align="center"><em>中国甘肃省发生5.8级地震 61人遇难</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/13/6b1e6fdc1b0363c0a29ecabd/original/61b697ac-b5cd-4568-96f4-3311d3d6c927-1797156828598.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统抵达美国出席G20领导人峰会"></div>
-
 埃尔多安总统抵达美国出席G20领导人峰会
 
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/13/6b1e89735fb7c92fdd7e76c6/original/62e63751-921b-497f-9ebc-c4cf6eb3b463-1797163379372.jpg?w=1200&ssl=1&quality=75" alt="伊朗：霍尔木兹海峡3艘油轮发生爆炸"></div><p align="center"><em>伊朗：霍尔木兹海峡3艘油轮发生爆炸</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/10/17/6ad2d3dbc15951484910e495/original/1008e9fe-a4e5-4ac2-931a-d0d0e840c848-1792201691269.jpg?w=1200&ssl=1&quality=75" alt="特朗普：普京将线上出席G20峰会"></div><p align="center"><em>特朗普：普京将线上出席G20峰会</em></p>
 
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/13/6b1e52448e7f716d2a6791f2/original/d45cab12-d9e0-49eb-802d-a9795ce1a230-1797149252080.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统启程前往美国"></div><p align="center"><em>埃尔多安总统启程前往美国</em></p>
 
@@ -2230,23 +1990,15 @@ Cumhurbaşkanı Erdoğan, G20 Liderler Zirvesi'ne katılmak üzere ABD'de
 
 特朗普：“美国与土耳其就F-35问题可以说已达成协议”
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/09/03/6a99bb156c151919c552b804/original/50d64880-dda8-48ab-a55f-2877edd81982-1788459797203.jpg?w=1200&ssl=1&quality=75" alt="泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争"></div>
-
 泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争
 
 特朗普敦促尊重普京 英国誓言在G20峰会上"公开点名"俄罗斯
 
 埃森科特就任三天 以色列对加沙的致命袭击仍在持续
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/10/23/6adab7c71f3c2ab93121c6c2/original/4c6749dd-21e0-43cf-b52a-5bef04f16c4e-1792718791880.jpg?w=1200&ssl=1&quality=75" alt="中国甘肃省发生5.8级地震 61人遇难"></div><p align="center"><em>中国甘肃省发生5.8级地震 61人遇难</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/13/6b1e6fdc1b0363c0a29ecabd/original/61b697ac-b5cd-4568-96f4-3311d3d6c927-1797156828598.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统抵达美国出席G20领导人峰会"></div>
-
 埃尔多安总统抵达美国出席G20领导人峰会
 
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/13/6b1e89735fb7c92fdd7e76c6/original/62e63751-921b-497f-9ebc-c4cf6eb3b463-1797163379372.jpg?w=1200&ssl=1&quality=75" alt="伊朗：霍尔木兹海峡3艘油轮发生爆炸"></div><p align="center"><em>伊朗：霍尔木兹海峡3艘油轮发生爆炸</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/10/17/6ad2d3dbc15951484910e495/original/1008e9fe-a4e5-4ac2-931a-d0d0e840c848-1792201691269.jpg?w=1200&ssl=1&quality=75" alt="特朗普：普京将线上出席G20峰会"></div><p align="center"><em>特朗普：普京将线上出席G20峰会</em></p>
 
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/13/6b1e52448e7f716d2a6791f2/original/d45cab12-d9e0-49eb-802d-a9795ce1a230-1797149252080.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统启程前往美国"></div><p align="center"><em>埃尔多安总统启程前往美国</em></p>
 
@@ -2288,23 +2040,15 @@ Cumhurbaşkanı Erdoğan, G20 Liderler Zirvesi'ne katılmak üzere ABD'de
 
 特朗普：“美国与土耳其就F-35问题可以说已达成协议”
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/09/03/6a99bb156c151919c552b804/original/50d64880-dda8-48ab-a55f-2877edd81982-1788459797203.jpg?w=1200&ssl=1&quality=75" alt="泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争"></div>
-
 泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争
 
 特朗普敦促尊重普京 英国誓言在G20峰会上"公开点名"俄罗斯
 
 埃森科特就任三天 以色列对加沙的致命袭击仍在持续
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/10/23/6adab7c71f3c2ab93121c6c2/original/4c6749dd-21e0-43cf-b52a-5bef04f16c4e-1792718791880.jpg?w=1200&ssl=1&quality=75" alt="中国甘肃省发生5.8级地震 61人遇难"></div><p align="center"><em>中国甘肃省发生5.8级地震 61人遇难</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/13/6b1e6fdc1b0363c0a29ecabd/original/61b697ac-b5cd-4568-96f4-3311d3d6c927-1797156828598.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统抵达美国出席G20领导人峰会"></div>
-
 埃尔多安总统抵达美国出席G20领导人峰会
 
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/13/6b1e89735fb7c92fdd7e76c6/original/62e63751-921b-497f-9ebc-c4cf6eb3b463-1797163379372.jpg?w=1200&ssl=1&quality=75" alt="伊朗：霍尔木兹海峡3艘油轮发生爆炸"></div><p align="center"><em>伊朗：霍尔木兹海峡3艘油轮发生爆炸</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/10/17/6ad2d3dbc15951484910e495/original/1008e9fe-a4e5-4ac2-931a-d0d0e840c848-1792201691269.jpg?w=1200&ssl=1&quality=75" alt="特朗普：普京将线上出席G20峰会"></div><p align="center"><em>特朗普：普京将线上出席G20峰会</em></p>
 
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/13/6b1e52448e7f716d2a6791f2/original/d45cab12-d9e0-49eb-802d-a9795ce1a230-1797149252080.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统启程前往美国"></div><p align="center"><em>埃尔多安总统启程前往美国</em></p>
 
@@ -2350,15 +2094,7 @@ Cumhurbaşkanı Erdoğan, G20 Liderler Zirvesi'ne katılmak üzere ABD'de
 
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/01/6b0f55aa0db52e6ccb7f054d/original/9b91c776-b9ce-4671-8a79-9c4cbbaafd58-1796167082904.jpg?w=1200&ssl=1&quality=75" alt="亿万富翁巴菲特向员工留下数百万美元遗产"></div><p align="center"><em>亿万富翁巴菲特向员工留下数百万美元遗产</em></p>
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/09/03/6a99bb156c151919c552b804/original/50d64880-dda8-48ab-a55f-2877edd81982-1788459797203.jpg?w=1200&ssl=1&quality=75" alt="泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争"></div><p align="center"><em>泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/10/23/6adab7c71f3c2ab93121c6c2/original/4c6749dd-21e0-43cf-b52a-5bef04f16c4e-1792718791880.jpg?w=1200&ssl=1&quality=75" alt="中国甘肃省发生5.8级地震 61人遇难"></div><p align="center"><em>中国甘肃省发生5.8级地震 61人遇难</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/13/6b1e6fdc1b0363c0a29ecabd/original/61b697ac-b5cd-4568-96f4-3311d3d6c927-1797156828598.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统抵达美国出席G20领导人峰会"></div><p align="center"><em>埃尔多安总统抵达美国出席G20领导人峰会</em></p>
-
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/13/6b1e89735fb7c92fdd7e76c6/original/62e63751-921b-497f-9ebc-c4cf6eb3b463-1797163379372.jpg?w=1200&ssl=1&quality=75" alt="伊朗：霍尔木兹海峡3艘油轮发生爆炸"></div><p align="center"><em>伊朗：霍尔木兹海峡3艘油轮发生爆炸</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/10/17/6ad2d3dbc15951484910e495/original/1008e9fe-a4e5-4ac2-931a-d0d0e840c848-1792201691269.jpg?w=1200&ssl=1&quality=75" alt="特朗普：普京将线上出席G20峰会"></div><p align="center"><em>特朗普：普京将线上出席G20峰会</em></p>
 
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/13/6b1e52448e7f716d2a6791f2/original/d45cab12-d9e0-49eb-802d-a9795ce1a230-1797149252080.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统启程前往美国"></div><p align="center"><em>埃尔多安总统启程前往美国</em></p>
 
@@ -2398,23 +2134,15 @@ Cumhurbaşkanı Erdoğan, G20 Liderler Zirvesi'ne katılmak üzere ABD'de
 
 特朗普：“美国与土耳其就F-35问题可以说已达成协议”
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/09/03/6a99bb156c151919c552b804/original/50d64880-dda8-48ab-a55f-2877edd81982-1788459797203.jpg?w=1200&ssl=1&quality=75" alt="泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争"></div>
-
 泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争
 
 特朗普敦促尊重普京 英国誓言在G20峰会上"公开点名"俄罗斯
 
 埃森科特就任三天 以色列对加沙的致命袭击仍在持续
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/10/23/6adab7c71f3c2ab93121c6c2/original/4c6749dd-21e0-43cf-b52a-5bef04f16c4e-1792718791880.jpg?w=1200&ssl=1&quality=75" alt="中国甘肃省发生5.8级地震 61人遇难"></div><p align="center"><em>中国甘肃省发生5.8级地震 61人遇难</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/13/6b1e6fdc1b0363c0a29ecabd/original/61b697ac-b5cd-4568-96f4-3311d3d6c927-1797156828598.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统抵达美国出席G20领导人峰会"></div>
-
 埃尔多安总统抵达美国出席G20领导人峰会
 
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/13/6b1e89735fb7c92fdd7e76c6/original/62e63751-921b-497f-9ebc-c4cf6eb3b463-1797163379372.jpg?w=1200&ssl=1&quality=75" alt="伊朗：霍尔木兹海峡3艘油轮发生爆炸"></div><p align="center"><em>伊朗：霍尔木兹海峡3艘油轮发生爆炸</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/10/17/6ad2d3dbc15951484910e495/original/1008e9fe-a4e5-4ac2-931a-d0d0e840c848-1792201691269.jpg?w=1200&ssl=1&quality=75" alt="特朗普：普京将线上出席G20峰会"></div><p align="center"><em>特朗普：普京将线上出席G20峰会</em></p>
 
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/13/6b1e52448e7f716d2a6791f2/original/d45cab12-d9e0-49eb-802d-a9795ce1a230-1797149252080.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统启程前往美国"></div><p align="center"><em>埃尔多安总统启程前往美国</em></p>
 
@@ -2462,15 +2190,7 @@ Cumhurbaşkanı Erdoğan, G20 Liderler Zirvesi'ne katılmak üzere ABD'de
 
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/01/6b0f55aa0db52e6ccb7f054d/original/9b91c776-b9ce-4671-8a79-9c4cbbaafd58-1796167082904.jpg?w=1200&ssl=1&quality=75" alt="亿万富翁巴菲特向员工留下数百万美元遗产"></div><p align="center"><em>亿万富翁巴菲特向员工留下数百万美元遗产</em></p>
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/09/03/6a99bb156c151919c552b804/original/50d64880-dda8-48ab-a55f-2877edd81982-1788459797203.jpg?w=1200&ssl=1&quality=75" alt="泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争"></div><p align="center"><em>泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/10/23/6adab7c71f3c2ab93121c6c2/original/4c6749dd-21e0-43cf-b52a-5bef04f16c4e-1792718791880.jpg?w=1200&ssl=1&quality=75" alt="中国甘肃省发生5.8级地震 61人遇难"></div><p align="center"><em>中国甘肃省发生5.8级地震 61人遇难</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/13/6b1e6fdc1b0363c0a29ecabd/original/61b697ac-b5cd-4568-96f4-3311d3d6c927-1797156828598.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统抵达美国出席G20领导人峰会"></div><p align="center"><em>埃尔多安总统抵达美国出席G20领导人峰会</em></p>
-
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/13/6b1e89735fb7c92fdd7e76c6/original/62e63751-921b-497f-9ebc-c4cf6eb3b463-1797163379372.jpg?w=1200&ssl=1&quality=75" alt="伊朗：霍尔木兹海峡3艘油轮发生爆炸"></div><p align="center"><em>伊朗：霍尔木兹海峡3艘油轮发生爆炸</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/10/17/6ad2d3dbc15951484910e495/original/1008e9fe-a4e5-4ac2-931a-d0d0e840c848-1792201691269.jpg?w=1200&ssl=1&quality=75" alt="特朗普：普京将线上出席G20峰会"></div><p align="center"><em>特朗普：普京将线上出席G20峰会</em></p>
 
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/13/6b1e52448e7f716d2a6791f2/original/d45cab12-d9e0-49eb-802d-a9795ce1a230-1797149252080.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统启程前往美国"></div><p align="center"><em>埃尔多安总统启程前往美国</em></p>
 
@@ -2502,15 +2222,7 @@ CIA局长约翰·拉特克利夫 / AP (Wire)
 
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/01/6b0f55aa0db52e6ccb7f054d/original/9b91c776-b9ce-4671-8a79-9c4cbbaafd58-1796167082904.jpg?w=1200&ssl=1&quality=75" alt="亿万富翁巴菲特向员工留下数百万美元遗产"></div><p align="center"><em>亿万富翁巴菲特向员工留下数百万美元遗产</em></p>
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/09/03/6a99bb156c151919c552b804/original/50d64880-dda8-48ab-a55f-2877edd81982-1788459797203.jpg?w=1200&ssl=1&quality=75" alt="泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争"></div><p align="center"><em>泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/10/23/6adab7c71f3c2ab93121c6c2/original/4c6749dd-21e0-43cf-b52a-5bef04f16c4e-1792718791880.jpg?w=1200&ssl=1&quality=75" alt="中国甘肃省发生5.8级地震 61人遇难"></div><p align="center"><em>中国甘肃省发生5.8级地震 61人遇难</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/13/6b1e6fdc1b0363c0a29ecabd/original/61b697ac-b5cd-4568-96f4-3311d3d6c927-1797156828598.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统抵达美国出席G20领导人峰会"></div><p align="center"><em>埃尔多安总统抵达美国出席G20领导人峰会</em></p>
-
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/13/6b1e89735fb7c92fdd7e76c6/original/62e63751-921b-497f-9ebc-c4cf6eb3b463-1797163379372.jpg?w=1200&ssl=1&quality=75" alt="伊朗：霍尔木兹海峡3艘油轮发生爆炸"></div><p align="center"><em>伊朗：霍尔木兹海峡3艘油轮发生爆炸</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/10/17/6ad2d3dbc15951484910e495/original/1008e9fe-a4e5-4ac2-931a-d0d0e840c848-1792201691269.jpg?w=1200&ssl=1&quality=75" alt="特朗普：普京将线上出席G20峰会"></div><p align="center"><em>特朗普：普京将线上出席G20峰会</em></p>
 
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/13/6b1e52448e7f716d2a6791f2/original/d45cab12-d9e0-49eb-802d-a9795ce1a230-1797149252080.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统启程前往美国"></div><p align="center"><em>埃尔多安总统启程前往美国</em></p>
 
@@ -2540,15 +2252,7 @@ CIA局长约翰·拉特克利夫 / AP (Wire)
 
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/01/6b0f55aa0db52e6ccb7f054d/original/9b91c776-b9ce-4671-8a79-9c4cbbaafd58-1796167082904.jpg?w=1200&ssl=1&quality=75" alt="亿万富翁巴菲特向员工留下数百万美元遗产"></div><p align="center"><em>亿万富翁巴菲特向员工留下数百万美元遗产</em></p>
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/09/03/6a99bb156c151919c552b804/original/50d64880-dda8-48ab-a55f-2877edd81982-1788459797203.jpg?w=1200&ssl=1&quality=75" alt="泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争"></div><p align="center"><em>泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/10/23/6adab7c71f3c2ab93121c6c2/original/4c6749dd-21e0-43cf-b52a-5bef04f16c4e-1792718791880.jpg?w=1200&ssl=1&quality=75" alt="中国甘肃省发生5.8级地震 61人遇难"></div><p align="center"><em>中国甘肃省发生5.8级地震 61人遇难</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/13/6b1e6fdc1b0363c0a29ecabd/original/61b697ac-b5cd-4568-96f4-3311d3d6c927-1797156828598.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统抵达美国出席G20领导人峰会"></div><p align="center"><em>埃尔多安总统抵达美国出席G20领导人峰会</em></p>
-
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/13/6b1e89735fb7c92fdd7e76c6/original/62e63751-921b-497f-9ebc-c4cf6eb3b463-1797163379372.jpg?w=1200&ssl=1&quality=75" alt="伊朗：霍尔木兹海峡3艘油轮发生爆炸"></div><p align="center"><em>伊朗：霍尔木兹海峡3艘油轮发生爆炸</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/10/17/6ad2d3dbc15951484910e495/original/1008e9fe-a4e5-4ac2-931a-d0d0e840c848-1792201691269.jpg?w=1200&ssl=1&quality=75" alt="特朗普：普京将线上出席G20峰会"></div><p align="center"><em>特朗普：普京将线上出席G20峰会</em></p>
 
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/13/6b1e52448e7f716d2a6791f2/original/d45cab12-d9e0-49eb-802d-a9795ce1a230-1797149252080.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统启程前往美国"></div><p align="center"><em>埃尔多安总统启程前往美国</em></p>
 
@@ -2596,15 +2300,7 @@ CIA局长约翰·拉特克利夫 / AP (Wire)
 
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/01/6b0f55aa0db52e6ccb7f054d/original/9b91c776-b9ce-4671-8a79-9c4cbbaafd58-1796167082904.jpg?w=1200&ssl=1&quality=75" alt="亿万富翁巴菲特向员工留下数百万美元遗产"></div><p align="center"><em>亿万富翁巴菲特向员工留下数百万美元遗产</em></p>
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/09/03/6a99bb156c151919c552b804/original/50d64880-dda8-48ab-a55f-2877edd81982-1788459797203.jpg?w=1200&ssl=1&quality=75" alt="泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争"></div><p align="center"><em>泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/10/23/6adab7c71f3c2ab93121c6c2/original/4c6749dd-21e0-43cf-b52a-5bef04f16c4e-1792718791880.jpg?w=1200&ssl=1&quality=75" alt="中国甘肃省发生5.8级地震 61人遇难"></div><p align="center"><em>中国甘肃省发生5.8级地震 61人遇难</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/13/6b1e6fdc1b0363c0a29ecabd/original/61b697ac-b5cd-4568-96f4-3311d3d6c927-1797156828598.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统抵达美国出席G20领导人峰会"></div><p align="center"><em>埃尔多安总统抵达美国出席G20领导人峰会</em></p>
-
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/13/6b1e89735fb7c92fdd7e76c6/original/62e63751-921b-497f-9ebc-c4cf6eb3b463-1797163379372.jpg?w=1200&ssl=1&quality=75" alt="伊朗：霍尔木兹海峡3艘油轮发生爆炸"></div><p align="center"><em>伊朗：霍尔木兹海峡3艘油轮发生爆炸</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/10/17/6ad2d3dbc15951484910e495/original/1008e9fe-a4e5-4ac2-931a-d0d0e840c848-1792201691269.jpg?w=1200&ssl=1&quality=75" alt="特朗普：普京将线上出席G20峰会"></div><p align="center"><em>特朗普：普京将线上出席G20峰会</em></p>
 
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/13/6b1e52448e7f716d2a6791f2/original/d45cab12-d9e0-49eb-802d-a9795ce1a230-1797149252080.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统启程前往美国"></div><p align="center"><em>埃尔多安总统启程前往美国</em></p>
 
@@ -2682,15 +2378,7 @@ TDT在匈牙利首都布达佩斯开设了代表处，此举旨在不仅加强�
 
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/01/6b0f55aa0db52e6ccb7f054d/original/9b91c776-b9ce-4671-8a79-9c4cbbaafd58-1796167082904.jpg?w=1200&ssl=1&quality=75" alt="亿万富翁巴菲特向员工留下数百万美元遗产"></div><p align="center"><em>亿万富翁巴菲特向员工留下数百万美元遗产</em></p>
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/09/03/6a99bb156c151919c552b804/original/50d64880-dda8-48ab-a55f-2877edd81982-1788459797203.jpg?w=1200&ssl=1&quality=75" alt="泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争"></div><p align="center"><em>泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/10/23/6adab7c71f3c2ab93121c6c2/original/4c6749dd-21e0-43cf-b52a-5bef04f16c4e-1792718791880.jpg?w=1200&ssl=1&quality=75" alt="中国甘肃省发生5.8级地震 61人遇难"></div><p align="center"><em>中国甘肃省发生5.8级地震 61人遇难</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/13/6b1e6fdc1b0363c0a29ecabd/original/61b697ac-b5cd-4568-96f4-3311d3d6c927-1797156828598.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统抵达美国出席G20领导人峰会"></div><p align="center"><em>埃尔多安总统抵达美国出席G20领导人峰会</em></p>
-
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/13/6b1e89735fb7c92fdd7e76c6/original/62e63751-921b-497f-9ebc-c4cf6eb3b463-1797163379372.jpg?w=1200&ssl=1&quality=75" alt="伊朗：霍尔木兹海峡3艘油轮发生爆炸"></div><p align="center"><em>伊朗：霍尔木兹海峡3艘油轮发生爆炸</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/10/17/6ad2d3dbc15951484910e495/original/1008e9fe-a4e5-4ac2-931a-d0d0e840c848-1792201691269.jpg?w=1200&ssl=1&quality=75" alt="特朗普：普京将线上出席G20峰会"></div><p align="center"><em>特朗普：普京将线上出席G20峰会</em></p>
 
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/13/6b1e52448e7f716d2a6791f2/original/d45cab12-d9e0-49eb-802d-a9795ce1a230-1797149252080.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统启程前往美国"></div><p align="center"><em>埃尔多安总统启程前往美国</em></p>
 
@@ -2736,15 +2424,7 @@ TDT在匈牙利首都布达佩斯开设了代表处，此举旨在不仅加强�
 
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/01/6b0f55aa0db52e6ccb7f054d/original/9b91c776-b9ce-4671-8a79-9c4cbbaafd58-1796167082904.jpg?w=1200&ssl=1&quality=75" alt="亿万富翁巴菲特向员工留下数百万美元遗产"></div><p align="center"><em>亿万富翁巴菲特向员工留下数百万美元遗产</em></p>
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/09/03/6a99bb156c151919c552b804/original/50d64880-dda8-48ab-a55f-2877edd81982-1788459797203.jpg?w=1200&ssl=1&quality=75" alt="泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争"></div><p align="center"><em>泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/10/23/6adab7c71f3c2ab93121c6c2/original/4c6749dd-21e0-43cf-b52a-5bef04f16c4e-1792718791880.jpg?w=1200&ssl=1&quality=75" alt="中国甘肃省发生5.8级地震 61人遇难"></div><p align="center"><em>中国甘肃省发生5.8级地震 61人遇难</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/13/6b1e6fdc1b0363c0a29ecabd/original/61b697ac-b5cd-4568-96f4-3311d3d6c927-1797156828598.webp?w=1200&ssl=1&quality=75" alt="埃尔多安总统抵达美国出席G20领导人峰会"></div><p align="center"><em>埃尔多安总统抵达美国出席G20领导人峰会</em></p>
-
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/13/6b1e89735fb7c92fdd7e76c6/original/62e63751-921b-497f-9ebc-c4cf6eb3b463-1797163379372.jpg?w=1200&ssl=1&quality=75" alt="伊朗：霍尔木兹海峡3艘油轮发生爆炸"></div><p align="center"><em>伊朗：霍尔木兹海峡3艘油轮发生爆炸</em></p>
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/10/17/6ad2d3dbc15951484910e495/original/1008e9fe-a4e5-4ac2-931a-d0d0e840c848-1792201691269.jpg?w=1200&ssl=1&quality=75" alt="特朗普：普京将线上出席G20峰会"></div><p align="center"><em>特朗普：普京将线上出席G20峰会</em></p>
 
 <div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/13/6b1e52448e7f716d2a6791f2/original/d45cab12-d9e0-49eb-802d-a9795ce1a230-1797149252080.jpg?w=1200&ssl=1&quality=75" alt="埃尔多安总统启程前往美国"></div><p align="center"><em>埃尔多安总统启程前往美国</em></p>
 

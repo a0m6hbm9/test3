@@ -1,10 +1,90 @@
+### 皮克斯世界巡迴展登陸高雄　13大展間彷彿走進電影
+
+*2026-12-16 16:05｜王于郡*
+
+皮克斯世界巡迴展登陸高雄 13大展間彷彿走進電影 【王于郡／南投四縣腔】「MUNDO PIXAR皮克斯世界巡迴展」今天（16日）在高雄舉行開幕典禮，皮克斯特許經營創意總監Jay Ward等人到高雄，以致敬「天外奇蹟」經典動畫電影場景的繽紛氣球禮盒揭幕儀式，為巡迴展台灣站揭開序幕。 展覽由國外原展覽製作團隊與台灣團隊共同...
+
+【王于郡／南投四縣腔】「MUNDO PIXAR皮克斯世界巡迴展」今天（16日）在高雄舉行開幕典禮，皮克斯特許經營創意總監Jay Ward等人到高雄，以致敬「天外奇蹟」經典動畫電影場景的繽紛氣球禮盒揭幕儀式，為巡迴展台灣站揭開序幕。
+
+展覽由國外原展覽製作團隊與台灣團隊共同打造，集結10部皮克斯經典動畫作品，打造13大沉浸式主題展間，包括「天外奇蹟」、「可可夜總會」、「玩具總動員」、「海底總動員」等，皆以大型實景裝置1比1重現，讓觀眾彷彿走進電影中。
+
+「MUNDO PIXAR皮克斯世界巡迴展」將於18日在高雄正式開展，展期至2027年4月18日。預售優惠將於17日截止。（中央社）
+
+新北市立圖書館今天（16日）表示，平溪分館12月規劃「銀髮族健康玩」系列活動，包括18日「童心共讀．樂齡陪讀」，以劇場遊戲引導長輩閱讀繪本、分享生命故事；24日「醫生，我有話要說」，透過情境引導與角色扮演，帶領長輩練習描述身體不適、向醫師提出問題，學習表達想法，讓看病更安心、溝通更順暢；29日「銀髮休閒遊戲趣味競賽」，帶領長輩體驗專為高齡者設計的銀髮融合遊戲。
+
+此外，平溪分館也推出主題書展，精選銀髮保健、心靈陪伴、預防失智及腦力鍛鍊等相關書籍，並提供「銀髮族健康玩」融合玩具免費借用服務，即日起至12月31日，銀髮長者借用玩具還可獲得精美小禮。（中央社）
+
+「MUNDO PIXAR皮克斯世界巡迴展」今晡日在高雄舉行開幕典禮，皮克斯允准經營創意總監Jay Ward這兜人到高雄，用致敬「天外奇蹟」經典動畫電影場景个彩色雞胲仔禮盒揭幕儀式，為巡迴展台灣站揭開序幕。
+
+展覽由國外原展覽製作團隊摎台灣團隊共同打造，集結10部皮克斯經典動畫作品，打造13大沉浸式主題展間，包括「天外奇蹟」、「可可夜總會」、「玩具總動員」、「海底總動員」這兜，都係大型實景裝置1比1重現，分觀眾像係行入電影當中共樣。
+
+「MUNDO PIXAR皮克斯世界巡迴展」18號會在高雄正式開展，展期到2027年4月18號。優惠票會在17號來結束。
+
+新北市立圖書館今晡日表示，平溪分館12月規劃「銀髮族健康玩」系列活動，包括18號「童心共讀．樂齡陪讀」，用劇場遊戲引導世大人閱讀繪本、分享生命故事；24號「醫生，𠊎有話愛講」，透過情境引導摎角色扮演，帶領世大人來練習講出身體哪有無爽快、同醫生提出問題，學習表達想法，分看病還較安心、溝通還較順序；29號「銀髮休閒遊戲趣味競賽」，帶領世大人體驗專門為高齡者設計个銀髮融合遊戲。
+
+另外，平溪分館也推出主題書展，精選出銀髮保健、心靈陪伴、預防失智摎練腦力這兜相關書籍，過提供「銀髮族健康玩」融合玩具免費借用服務，對今晡日起勢到12月31號，銀髮長者借用玩具還做得得著細禮物。
+
+官網網路收聽： https://www.hakkaradio.org.tw/ Android版 APP下載： https://reurl.cc/8GWlXd IOS版 APP下載： https://reurl.cc/O1pb59
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-14-319323b922e4c5cf701e443a8e360eb6.webp&q=75" alt="高雄「幼愛閱共讀站」啟用 可帶書本到戶外閱讀"></div><p align="center"><em>高雄「幼愛閱共讀站」啟用 可帶書本到戶外閱讀</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-07-0f2b322b694962773fd0123b0c4b9fb6.webp?w=800&ssl=1&quality=75" alt="《高雄．好客》創刊號！曾貴海、林生祥登首期人物"></div><p align="center"><em>《高雄．好客》創刊號！曾貴海、林生祥登首期人物</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-25-0929b3d8948334ab38fc0e92a784476e.webp?w=800&ssl=1&quality=75" alt="​​​​​​​台積電亞利桑那廠12/4辦擴建典禮 2奈米考慮落腳德州"></div><p align="center"><em>​​​​​​​台積電亞利桑那廠12/4辦擴建典禮 2奈米考慮落腳德州</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-12-faead4747d0253624bdda328cc55571e.webp?w=800&ssl=1&quality=75" alt="高雄漫畫圖書館開幕 陳其邁：加速推動ACG產業發展"></div><p align="center"><em>高雄漫畫圖書館開幕 陳其邁：加速推動ACG產業發展</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/10/2026-10-27-120412cfc7274ee25b2d5a9d981fef90.webp?w=800&ssl=1&quality=75" alt="2026高雄萬聖節將登場 衛武營大南瓜充氣測試吸睛"></div><p align="center"><em>2026高雄萬聖節將登場 衛武營大南瓜充氣測試吸睛</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/10/2026-10-16-303d491a86fceeee5b7a97d7a5631320.webp?w=800&ssl=1&quality=70" alt="配合軍公教調薪 教育部預告修法提升公幼契約進用人員待遇"></div><p align="center"><em>配合軍公教調薪 教育部預告修法提升公幼契約進用人員待遇</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/10/2026-10-08-0ce75145a604aaa5b303672273ce6cfb.webp?w=800&ssl=1&quality=75" alt="國慶便當開賣 吃得到國產大豆、紅藜等雜糧及蔬菜"></div><p align="center"><em>國慶便當開賣 吃得到國產大豆、紅藜等雜糧及蔬菜</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/09/2026-09-30-88a94b7a1d4765a039ebbcd60b9f604d.webp?w=800&ssl=1&quality=75" alt="啦啦隊一粒助陣 觀光圈市集日10/16登場"></div><p align="center"><em>啦啦隊一粒助陣 觀光圈市集日10/16登場</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/09/2026-09-22-05b39b07eecbe812bca0a20ed795aa39.webp?w=800&ssl=1&quality=75" alt="中秋連假估湧車潮 高雄景點實施交通管制"></div><p align="center"><em>中秋連假估湧車潮 高雄景點實施交通管制</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/09/2026-09-10-fb0b9d5adeb7193eace9fd84c9afa649.webp?w=800&ssl=1&quality=75" alt="高雄心理健康月起跑 徵集韌力故事鼓勵人心"></div><p align="center"><em>高雄心理健康月起跑 徵集韌力故事鼓勵人心</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/09/2026-09-04-33322362827b0f6eb74f98b111d27520.webp?w=800&ssl=1&quality=75" alt="​​​​​​​​​​​​​​北北基大雨特報 吳德榮：慎防強對流 南部下週擺脫連日雨"></div><p align="center"><em>​​​​​​​​​​​​​​北北基大雨特報 吳德榮：慎防強對流 南部下週擺脫連日雨</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/09/2026-09-01-39f6c5180e7ee212af95a99b8eceafd3.webp?w=800&ssl=1&quality=75" alt="東亞首座芬蘭學校落腳高雄 前金國小提供校舍揭牌開學"></div><p align="center"><em>東亞首座芬蘭學校落腳高雄 前金國小提供校舍揭牌開學</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-16-77c3870ac94a65003eda24f46b0b6930.webp?w=800&ssl=1&quality=75" alt="交通罰鍰專款專用116年施行 年挹注200億道安資源"></div><p align="center"><em>交通罰鍰專款專用116年施行 年挹注200億道安資源</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-16-42df9a802b4bbaa892b79c90ac18236e.webp&q=75" alt="花蓮縣府寒冬送暖 獨居老人生活物資配送啟動"></div><p align="center"><em>花蓮縣府寒冬送暖 獨居老人生活物資配送啟動</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-16-44b75ead5674680aad3a06024a5b9efa.webp&q=75" alt="​​​​​​​武嶺、合歡山停車費單日上限漲3倍 加速車位周轉"></div><p align="center"><em>​​​​​​​武嶺、合歡山停車費單日上限漲3倍 加速車位周轉</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-16-e822da214dc794550a074ebd237469a2.webp?w=800&ssl=1&quality=75" alt="彰化美術館辦蔡志忠特展 結合科技打造沉浸體驗"></div><p align="center"><em>彰化美術館辦蔡志忠特展 結合科技打造沉浸體驗</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-16-33f840c0d204e70e6c3e66869419cc88.webp?w=800&ssl=1&quality=75" alt="泰王太后火葬典禮將舉行 15國王室政要赴曼谷致意哀悼"></div><p align="center"><em>泰王太后火葬典禮將舉行 15國王室政要赴曼谷致意哀悼</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-16-20b772e1222107e976796c92178ef89a.webp?w=800&ssl=1&quality=75" alt="加強型流感疫苗116年1/5起擴大對象 65歲以上免費打"></div><p align="center"><em>加強型流感疫苗116年1/5起擴大對象 65歲以上免費打</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-ba8cae5ffefa710533a6d0889d14baab.webp?w=800&ssl=1&quality=75" alt="衛福部檢討長照評鑑 合格機構效期展延2年"></div><p align="center"><em>衛福部檢討長照評鑑 合格機構效期展延2年</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-a21516b3eee108ec870a0b20cc915731.webp&q=75" alt="卓榮泰談財劃法修法 保證院版更公平各縣市直接受益"></div><p align="center"><em>卓榮泰談財劃法修法 保證院版更公平各縣市直接受益</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-8f2e08b6454a43b3e0f677975cd52095.webp&q=75" alt="事後避孕藥擬採雙軌制 石崇良：116年首季公布試辦計畫"></div><p align="center"><em>事後避孕藥擬採雙軌制 石崇良：116年首季公布試辦計畫</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-daa3da81a0b57b2dd006407f8d74dbc8.webp?w=800&ssl=1&quality=75" alt="AI監測蜂巢生態 捷克理工大學揭開蜜蜂鮮為人知習性"></div><p align="center"><em>AI監測蜂巢生態 捷克理工大學揭開蜜蜂鮮為人知習性</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-10ca79a44e9e49bce0ad4a1a3a93994f.webp?w=800&ssl=1&quality=75" alt="天氣消息"></div><p align="center"><em>天氣消息</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-dd7180175455f1b0a72ef7ddd0df39ae.webp&q=75" alt="短影音恐影響孩子專注力 專家籲每日閱讀1小時"></div><p align="center"><em>短影音恐影響孩子專注力 專家籲每日閱讀1小時</em></p>
+
+標籤：平溪、樂齡、皮克斯、銀髮族、高雄
+
+
+---
 ### 交通罰鍰專款專用116年施行 年挹注200億道安資源
 
 *2026-12-16 15:05｜黎西荃*
 
 交通罰鍰專款專用116年施行 年挹注200億道安資源 【黎西荃／新竹竹北海陸腔】交通部15日修正發布「道路交通違規罰鍰收入分配及運用辦法」第4條規定，經參考國外案例皆將罰鍰多數或全數用於道路交通安全改善議題，另依道路交通安全基本法第23條規定各級政府為執行道路交通安全所需政策或措施，應規劃及提供足夠經費，並視實際需要合...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-16-77c3870ac94a65003eda24f46b0b6930.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-16-77c3870ac94a65003eda24f46b0b6930.webp?w=800&ssl=1&quality=75"></div>
 
 【黎西荃／新竹竹北海陸腔】交通部15日修正發布「道路交通違規罰鍰收入分配及運用辦法」第4條規定，經參考國外案例皆將罰鍰多數或全數用於道路交通安全改善議題，另依道路交通安全基本法第23條規定各級政府為執行道路交通安全所需政策或措施，應規劃及提供足夠經費，並視實際需要合理分配。交通部透過文字說明，直轄市與縣（市）政府獲配道路交通違規罰鍰收入用於交通安全的提撥比例自12%提高至100%，擬明年元旦施行，交通部表示，每年罰鍰收入金額不一，估計每年約有新台幣200億元可實質挹注道安資源，未來地方政府應依規定編列次一年度預算。（中央社）
 
@@ -42,23 +122,23 @@
 
 <div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews/assets/img/placeholder.png?w=800&ssl=1&quality=75" alt="皮克斯世界巡迴展登陸高雄 13大展間彷彿走進電影"></div><p align="center"><em>皮克斯世界巡迴展登陸高雄 13大展間彷彿走進電影</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-16-42df9a802b4bbaa892b79c90ac18236e.webp?w=800&ssl=1&quality=75" alt="花蓮縣府寒冬送暖 獨居老人生活物資配送啟動"></div><p align="center"><em>花蓮縣府寒冬送暖 獨居老人生活物資配送啟動</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-16-42df9a802b4bbaa892b79c90ac18236e.webp&q=75" alt="花蓮縣府寒冬送暖 獨居老人生活物資配送啟動"></div><p align="center"><em>花蓮縣府寒冬送暖 獨居老人生活物資配送啟動</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-16-44b75ead5674680aad3a06024a5b9efa.webp?w=800&ssl=1&quality=75" alt="​​​​​​​武嶺、合歡山停車費單日上限漲3倍 加速車位周轉"></div><p align="center"><em>​​​​​​​武嶺、合歡山停車費單日上限漲3倍 加速車位周轉</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-16-44b75ead5674680aad3a06024a5b9efa.webp&q=75" alt="​​​​​​​武嶺、合歡山停車費單日上限漲3倍 加速車位周轉"></div><p align="center"><em>​​​​​​​武嶺、合歡山停車費單日上限漲3倍 加速車位周轉</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-16-e822da214dc794550a074ebd237469a2.webp&q=75" alt="彰化美術館辦蔡志忠特展 結合科技打造沉浸體驗"></div><p align="center"><em>彰化美術館辦蔡志忠特展 結合科技打造沉浸體驗</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-16-e822da214dc794550a074ebd237469a2.webp?w=800&ssl=1&quality=75" alt="彰化美術館辦蔡志忠特展 結合科技打造沉浸體驗"></div><p align="center"><em>彰化美術館辦蔡志忠特展 結合科技打造沉浸體驗</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-16-33f840c0d204e70e6c3e66869419cc88.webp&q=75" alt="泰王太后火葬典禮將舉行 15國王室政要赴曼谷致意哀悼"></div><p align="center"><em>泰王太后火葬典禮將舉行 15國王室政要赴曼谷致意哀悼</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-16-33f840c0d204e70e6c3e66869419cc88.webp?w=800&ssl=1&quality=75" alt="泰王太后火葬典禮將舉行 15國王室政要赴曼谷致意哀悼"></div><p align="center"><em>泰王太后火葬典禮將舉行 15國王室政要赴曼谷致意哀悼</em></p>
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-16-20b772e1222107e976796c92178ef89a.webp?w=800&ssl=1&quality=75" alt="加強型流感疫苗116年1/5起擴大對象 65歲以上免費打"></div><p align="center"><em>加強型流感疫苗116年1/5起擴大對象 65歲以上免費打</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-ba8cae5ffefa710533a6d0889d14baab.webp&q=75" alt="衛福部檢討長照評鑑 合格機構效期展延2年"></div><p align="center"><em>衛福部檢討長照評鑑 合格機構效期展延2年</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-ba8cae5ffefa710533a6d0889d14baab.webp?w=800&ssl=1&quality=75" alt="衛福部檢討長照評鑑 合格機構效期展延2年"></div><p align="center"><em>衛福部檢討長照評鑑 合格機構效期展延2年</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-a21516b3eee108ec870a0b20cc915731.webp&q=75" alt="卓榮泰談財劃法修法 保證院版更公平各縣市直接受益"></div><p align="center"><em>卓榮泰談財劃法修法 保證院版更公平各縣市直接受益</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-8f2e08b6454a43b3e0f677975cd52095.webp&q=75" alt="事後避孕藥擬採雙軌制 石崇良：116年首季公布試辦計畫"></div><p align="center"><em>事後避孕藥擬採雙軌制 石崇良：116年首季公布試辦計畫</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-daa3da81a0b57b2dd006407f8d74dbc8.webp&q=75" alt="AI監測蜂巢生態 捷克理工大學揭開蜜蜂鮮為人知習性"></div><p align="center"><em>AI監測蜂巢生態 捷克理工大學揭開蜜蜂鮮為人知習性</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-daa3da81a0b57b2dd006407f8d74dbc8.webp?w=800&ssl=1&quality=75" alt="AI監測蜂巢生態 捷克理工大學揭開蜜蜂鮮為人知習性"></div><p align="center"><em>AI監測蜂巢生態 捷克理工大學揭開蜜蜂鮮為人知習性</em></p>
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-10ca79a44e9e49bce0ad4a1a3a93994f.webp?w=800&ssl=1&quality=75" alt="天氣消息"></div><p align="center"><em>天氣消息</em></p>
 
@@ -74,7 +154,7 @@
 
 花蓮縣府寒冬送暖 獨居老人生活物資配送啟動 【江芮敏／苗栗市四縣腔】近期氣溫逐漸下降，關懷獨居長者生活需求，花蓮縣政府持續推動獨居老人生活物資發放，第二期物資（洗漱禮盒及毛毯1條）發放作業委由物流業者辦理，自今天起啟動配送。花蓮縣政府社會處表示，獨居老人生活物資採分期方式辦理，第一期物資（洗漱禮盒及沖泡飲品4袋）已於近...
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-16-42df9a802b4bbaa892b79c90ac18236e.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-16-42df9a802b4bbaa892b79c90ac18236e.webp&q=75"></div>
 
 【江芮敏／苗栗市四縣腔】近期氣溫逐漸下降，關懷獨居長者生活需求，花蓮縣政府持續推動獨居老人生活物資發放，第二期物資（洗漱禮盒及毛毯1條）發放作業委由物流業者辦理，自今天起啟動配送。花蓮縣政府社會處表示，獨居老人生活物資採分期方式辦理，第一期物資（洗漱禮盒及沖泡飲品4袋）已於近期完成發放。針對原列冊長者因死亡或搬遷至其他縣市所剩餘的物資，縣府將妥善調配，後續優先提供新造列冊的本縣獨居長者，確保物資資源有效運用，讓有需要的長者也能及時獲得生活支持。花蓮縣政府表示，持續以獨居長者的生活照顧與安全維護為核心，落實日常關懷及適時協助，讓每位獨居長者都能獲得妥善照顧；也提醒長者及家屬提高防詐警覺，本次物資發放為縣府辦理關懷服務，配送人員不會要求長者提供銀行帳戶、金融卡、存摺、密碼或驗證碼，也不會以配送物資為由要求支付費用。若接獲不明電話或訊息，要求匯款、提供個人金融資料，或有其他可疑情形，務必提高警覺，切勿輕信或依指示操作。若有疑慮可撥打165反詐騙專線查證，或向縣府社會處洽詢。 (中央社)
 
@@ -88,51 +168,51 @@
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-16-cebf0c9d38f553f0b5f1a65e36b2d13a.webp?w=800&ssl=1&quality=75" alt="皮克斯世界巡迴展登陸高雄 13大展間彷彿走進電影"></div><p align="center"><em>皮克斯世界巡迴展登陸高雄 13大展間彷彿走進電影</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-16-77c3870ac94a65003eda24f46b0b6930.webp?w=800&ssl=1&quality=75" alt="交通罰鍰專款專用116年施行 年挹注200億道安資源"></div><p align="center"><em>交通罰鍰專款專用116年施行 年挹注200億道安資源</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-16-77c3870ac94a65003eda24f46b0b6930.webp&q=75" alt="交通罰鍰專款專用116年施行 年挹注200億道安資源"></div><p align="center"><em>交通罰鍰專款專用116年施行 年挹注200億道安資源</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-16-44b75ead5674680aad3a06024a5b9efa.webp?w=800&ssl=1&quality=75" alt="​​​​​​​武嶺、合歡山停車費單日上限漲3倍 加速車位周轉"></div><p align="center"><em>​​​​​​​武嶺、合歡山停車費單日上限漲3倍 加速車位周轉</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-16-44b75ead5674680aad3a06024a5b9efa.webp&q=75" alt="​​​​​​​武嶺、合歡山停車費單日上限漲3倍 加速車位周轉"></div><p align="center"><em>​​​​​​​武嶺、合歡山停車費單日上限漲3倍 加速車位周轉</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-16-e822da214dc794550a074ebd237469a2.webp&q=75" alt="彰化美術館辦蔡志忠特展 結合科技打造沉浸體驗"></div><p align="center"><em>彰化美術館辦蔡志忠特展 結合科技打造沉浸體驗</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-16-33f840c0d204e70e6c3e66869419cc88.webp&q=75" alt="泰王太后火葬典禮將舉行 15國王室政要赴曼谷致意哀悼"></div><p align="center"><em>泰王太后火葬典禮將舉行 15國王室政要赴曼谷致意哀悼</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-16-33f840c0d204e70e6c3e66869419cc88.webp?w=800&ssl=1&quality=75" alt="泰王太后火葬典禮將舉行 15國王室政要赴曼谷致意哀悼"></div><p align="center"><em>泰王太后火葬典禮將舉行 15國王室政要赴曼谷致意哀悼</em></p>
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-16-20b772e1222107e976796c92178ef89a.webp?w=800&ssl=1&quality=75" alt="加強型流感疫苗116年1/5起擴大對象 65歲以上免費打"></div><p align="center"><em>加強型流感疫苗116年1/5起擴大對象 65歲以上免費打</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-ba8cae5ffefa710533a6d0889d14baab.webp&q=75" alt="衛福部檢討長照評鑑 合格機構效期展延2年"></div><p align="center"><em>衛福部檢討長照評鑑 合格機構效期展延2年</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-ba8cae5ffefa710533a6d0889d14baab.webp?w=800&ssl=1&quality=75" alt="衛福部檢討長照評鑑 合格機構效期展延2年"></div><p align="center"><em>衛福部檢討長照評鑑 合格機構效期展延2年</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-a21516b3eee108ec870a0b20cc915731.webp&q=75" alt="卓榮泰談財劃法修法 保證院版更公平各縣市直接受益"></div><p align="center"><em>卓榮泰談財劃法修法 保證院版更公平各縣市直接受益</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-8f2e08b6454a43b3e0f677975cd52095.webp&q=75" alt="事後避孕藥擬採雙軌制 石崇良：116年首季公布試辦計畫"></div><p align="center"><em>事後避孕藥擬採雙軌制 石崇良：116年首季公布試辦計畫</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-daa3da81a0b57b2dd006407f8d74dbc8.webp&q=75" alt="AI監測蜂巢生態 捷克理工大學揭開蜜蜂鮮為人知習性"></div><p align="center"><em>AI監測蜂巢生態 捷克理工大學揭開蜜蜂鮮為人知習性</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-daa3da81a0b57b2dd006407f8d74dbc8.webp?w=800&ssl=1&quality=75" alt="AI監測蜂巢生態 捷克理工大學揭開蜜蜂鮮為人知習性"></div><p align="center"><em>AI監測蜂巢生態 捷克理工大學揭開蜜蜂鮮為人知習性</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-10ca79a44e9e49bce0ad4a1a3a93994f.webp&q=75" alt="天氣消息"></div><p align="center"><em>天氣消息</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-10ca79a44e9e49bce0ad4a1a3a93994f.webp?w=800&ssl=1&quality=75" alt="天氣消息"></div><p align="center"><em>天氣消息</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-dd7180175455f1b0a72ef7ddd0df39ae.webp&q=75" alt="短影音恐影響孩子專注力 專家籲每日閱讀1小時"></div><p align="center"><em>短影音恐影響孩子專注力 專家籲每日閱讀1小時</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-14-6c0f84f6d9788eeabc93ef9c25131c68.webp&q=75" alt="竹縣經國大橋交通改善工程動土 預計118年8月完工"></div><p align="center"><em>竹縣經國大橋交通改善工程動土 預計118年8月完工</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-14-6c0f84f6d9788eeabc93ef9c25131c68.webp?w=800&ssl=1&quality=70" alt="竹縣經國大橋交通改善工程動土 預計118年8月完工"></div><p align="center"><em>竹縣經國大橋交通改善工程動土 預計118年8月完工</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-14-936b74522f906b4fbac6ba04a65d6460.webp&q=75" alt="大鵬灣跨海大橋12/19重新點燈 無人機煙火秀助陣"></div><p align="center"><em>大鵬灣跨海大橋12/19重新點燈 無人機煙火秀助陣</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-14-936b74522f906b4fbac6ba04a65d6460.webp?w=800&ssl=1&quality=75" alt="大鵬灣跨海大橋12/19重新點燈 無人機煙火秀助陣"></div><p align="center"><em>大鵬灣跨海大橋12/19重新點燈 無人機煙火秀助陣</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-14-319323b922e4c5cf701e443a8e360eb6.webp&q=75" alt="高雄「幼愛閱共讀站」啟用 可帶書本到戶外閱讀"></div><p align="center"><em>高雄「幼愛閱共讀站」啟用 可帶書本到戶外閱讀</em></p>
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-14-f76e72369c701287cc0c5b50513baf7c.webp?w=800&ssl=1&quality=75" alt="颱風延期半年 紙風車368藝術工程重返花蓮連演3天"></div><p align="center"><em>颱風延期半年 紙風車368藝術工程重返花蓮連演3天</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-14-295c7fd930a580febd149edd3c914391.webp&q=75" alt="吳德榮：20日冷空氣南下 台北低溫有機會達14度以下"></div><p align="center"><em>吳德榮：20日冷空氣南下 台北低溫有機會達14度以下</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-14-295c7fd930a580febd149edd3c914391.webp?w=800&ssl=1&quality=70" alt="吳德榮：20日冷空氣南下 台北低溫有機會達14度以下"></div><p align="center"><em>吳德榮：20日冷空氣南下 台北低溫有機會達14度以下</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-14-3b249e5810cec748cc03c637b910acf2.webp&q=75" alt="桃園客家文化館整修19日重新開館 邀FEniX、羅文裕、黃子軒嗨唱"></div><p align="center"><em>桃園客家文化館整修19日重新開館 邀FEniX、羅文裕、黃子軒嗨唱</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-14-3b249e5810cec748cc03c637b910acf2.webp?w=800&ssl=1&quality=75" alt="桃園客家文化館整修19日重新開館 邀FEniX、羅文裕、黃子軒嗨唱"></div><p align="center"><em>桃園客家文化館整修19日重新開館 邀FEniX、羅文裕、黃子軒嗨唱</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-14-4b0343aa6fac2e3ad243fafeaf3a283b.webp?w=800&ssl=1&quality=75" alt="台灣全民安全包亮相 全家全聯等3通路18日起開放預購"></div><p align="center"><em>台灣全民安全包亮相 全家全聯等3通路18日起開放預購</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-14-4b0343aa6fac2e3ad243fafeaf3a283b.webp&q=75" alt="台灣全民安全包亮相 全家全聯等3通路18日起開放預購"></div><p align="center"><em>台灣全民安全包亮相 全家全聯等3通路18日起開放預購</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-11-bedf74029c2ae7a430378b7f147f88fb.webp&q=75" alt="全國語文競賽12日基隆登場 2697人參與決賽"></div><p align="center"><em>全國語文競賽12日基隆登場 2697人參與決賽</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-11-6708db25317a27f64f5ebe51388c1182.webp&q=75" alt="總統宣布台灣智慧國家行動方案 延伸科技製造優勢"></div><p align="center"><em>總統宣布台灣智慧國家行動方案 延伸科技製造優勢</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-11-6708db25317a27f64f5ebe51388c1182.webp?w=800&ssl=1&quality=75" alt="總統宣布台灣智慧國家行動方案 延伸科技製造優勢"></div><p align="center"><em>總統宣布台灣智慧國家行動方案 延伸科技製造優勢</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-11-5bb26862017181f82b992781bc173b44.webp&q=60" alt="新北板橋醫療園區啟動拆除 打造智慧醫療"></div><p align="center"><em>新北板橋醫療園區啟動拆除 打造智慧醫療</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-11-5bb26862017181f82b992781bc173b44.webp?w=800&ssl=1&quality=70" alt="新北板橋醫療園區啟動拆除 打造智慧醫療"></div><p align="center"><em>新北板橋醫療園區啟動拆除 打造智慧醫療</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-11-7ec4d4182e06488a602c359e4b33dd11.webp&q=75" alt="議員指焚化爐排放超標要求停爐 台東環保局：已完成檢修1爐"></div><p align="center"><em>議員指焚化爐排放超標要求停爐 台東環保局：已完成檢修1爐</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-11-7ec4d4182e06488a602c359e4b33dd11.webp?w=800&ssl=1&quality=75" alt="議員指焚化爐排放超標要求停爐 台東環保局：已完成檢修1爐"></div><p align="center"><em>議員指焚化爐排放超標要求停爐 台東環保局：已完成檢修1爐</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-11-8675bc2a11fb9ec8bdfe11b21bdb0812.webp&q=60" alt="教召改1年1次連訓4年 國防部：強化戰力銜接"></div><p align="center"><em>教召改1年1次連訓4年 國防部：強化戰力銜接</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-11-8675bc2a11fb9ec8bdfe11b21bdb0812.webp?w=800&ssl=1&quality=70" alt="教召改1年1次連訓4年 國防部：強化戰力銜接"></div><p align="center"><em>教召改1年1次連訓4年 國防部：強化戰力銜接</em></p>
 
 標籤：獨居老人、食用油
 
@@ -198,9 +278,9 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-2026-1.webp&q=75" alt="羅世宏／當母語走上大銀幕：語言復振影展的可貴"></div><p align="center"><em>羅世宏／當母語走上大銀幕：語言復振影展的可貴</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-1.webp?w=800&ssl=1&quality=75" alt="世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」"></div><p align="center"><em>世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-1.webp&q=75" alt="世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」"></div><p align="center"><em>世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-hak-1.webp&q=75" alt="向盛言／從「畫圈」到「破圈」：讓世界走進客庄"></div><p align="center"><em>向盛言／從「畫圈」到「破圈」：讓世界走進客庄</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-hak-1.webp?w=800&ssl=1&quality=70" alt="向盛言／從「畫圈」到「破圈」：讓世界走進客庄"></div><p align="center"><em>向盛言／從「畫圈」到「破圈」：讓世界走進客庄</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-202619-fenix-1.webp&q=75" alt="桃園客家文化館整修19日重新開館 邀FEniX、羅文裕、黃子軒嗨唱"></div><p align="center"><em>桃園客家文化館整修19日重新開館 邀FEniX、羅文裕、黃子軒嗨唱</em></p>
 
@@ -208,9 +288,9 @@
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/social-cover-1797330091424.webp?w=800&ssl=1&quality=75" alt="【錯誤】川普下令將梁傑財案涉案3名青少年的父母驅逐出境？虛構內容！訊息源自X假資訊帳號"></div><p align="center"><em>【錯誤】川普下令將梁傑財案涉案3名青少年的父母驅逐出境？虛構內容！訊息源自X假資訊帳號</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-file-1797324143.webp&q=75" alt="鰲鼓濕地「繽紛綠耶誕」登場！免費植物卡片DIY、欣賞冬候鳥"></div><p align="center"><em>鰲鼓濕地「繽紛綠耶誕」登場！免費植物卡片DIY、欣賞冬候鳥</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-file-1797324143.webp?w=800&ssl=1&quality=75" alt="鰲鼓濕地「繽紛綠耶誕」登場！免費植物卡片DIY、欣賞冬候鳥"></div><p align="center"><em>鰲鼓濕地「繽紛綠耶誕」登場！免費植物卡片DIY、欣賞冬候鳥</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/social-cover-1797242021322.webp?w=800&ssl=1&quality=75" alt="【誤導】網傳勞動部「一站式服務」教壞移工？欺負雇主鼓勵逃跑？曲解描述！實為法令與權益講習"></div><p align="center"><em>【誤導】網傳勞動部「一站式服務」教壞移工？欺負雇主鼓勵逃跑？曲解描述！實為法令與權益講習</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2Fsocial-cover-1797242021322.webp&q=75" alt="【誤導】網傳勞動部「一站式服務」教壞移工？欺負雇主鼓勵逃跑？曲解描述！實為法令與權益講習"></div><p align="center"><em>【誤導】網傳勞動部「一站式服務」教壞移工？欺負雇主鼓勵逃跑？曲解描述！實為法令與權益講習</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-14-1184345-0.webp&q=75" alt="新同學是狗狗！桃園首例幼兒園認養校園犬 陪孩子學習尊重生命"></div><p align="center"><em>新同學是狗狗！桃園首例幼兒園認養校園犬 陪孩子學習尊重生命</em></p>
 
@@ -222,7 +302,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-11-1-2.webp&q=75" alt="台灣紅龍果登上日本小學營養午餐 茨城縣590名師生讚清甜爽口"></div><p align="center"><em>台灣紅龍果登上日本小學營養午餐 茨城縣590名師生讚清甜爽口</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-11-1-1.webp?w=800&ssl=1&quality=75" alt="稀有冬候鳥「白額雁」報到 成群現蹤高雄茄萣濕地"></div><p align="center"><em>稀有冬候鳥「白額雁」報到 成群現蹤高雄茄萣濕地</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-11-1-1.webp&q=75" alt="稀有冬候鳥「白額雁」報到 成群現蹤高雄茄萣濕地"></div><p align="center"><em>稀有冬候鳥「白額雁」報到 成群現蹤高雄茄萣濕地</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-11-2026-1-1.webp&q=75" alt="網傳新病毒爆發？疾管署澄清「未偵測到」勿過度恐慌"></div><p align="center"><em>網傳新病毒爆發？疾管署澄清「未偵測到」勿過度恐慌</em></p>
 
@@ -238,7 +318,7 @@
 
 武嶺、合歡山停車費單日上限漲3倍 加速車位周轉 【黃盛源／新竹關西四縣腔】為有效改善合歡山核心區域停車位長時間停留、紓解台14甲線尖峰時段車流回堵瓶頸，林保署南投分署今天宣布，調整單日收費最高上限，明年1月1日起漲至1天900元，外圍昆陽停車場維持300元不變。南投分署表示，武嶺停車場空間極為有限、合歡山停車場腹地兼具...
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-16-44b75ead5674680aad3a06024a5b9efa.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-16-44b75ead5674680aad3a06024a5b9efa.webp&q=75"></div>
 
 【黃盛源／新竹關西四縣腔】為有效改善合歡山核心區域停車位長時間停留、紓解台14甲線尖峰時段車流回堵瓶頸，林保署南投分署今天宣布，調整單日收費最高上限，明年1月1日起漲至1天900元，外圍昆陽停車場維持300元不變。南投分署表示，武嶺停車場空間極為有限、合歡山停車場腹地兼具車輛迴轉與接駁功能，部分車輛跨夜停放導致臨停賞景遊客一位難求、影響交通，經嚴謹評估，依停車場法調整單日收費上限，盼透過價差降低長時停放誘因，建立「核心高周轉、外圍長停」管理秩序。（中央社）
 
@@ -282,21 +362,21 @@
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-16-77c3870ac94a65003eda24f46b0b6930.webp?w=800&ssl=1&quality=75" alt="交通罰鍰專款專用116年施行 年挹注200億道安資源"></div><p align="center"><em>交通罰鍰專款專用116年施行 年挹注200億道安資源</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-16-42df9a802b4bbaa892b79c90ac18236e.webp?w=800&ssl=1&quality=75" alt="花蓮縣府寒冬送暖 獨居老人生活物資配送啟動"></div><p align="center"><em>花蓮縣府寒冬送暖 獨居老人生活物資配送啟動</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-16-42df9a802b4bbaa892b79c90ac18236e.webp&q=75" alt="花蓮縣府寒冬送暖 獨居老人生活物資配送啟動"></div><p align="center"><em>花蓮縣府寒冬送暖 獨居老人生活物資配送啟動</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-16-e822da214dc794550a074ebd237469a2.webp&q=75" alt="彰化美術館辦蔡志忠特展 結合科技打造沉浸體驗"></div><p align="center"><em>彰化美術館辦蔡志忠特展 結合科技打造沉浸體驗</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-16-e822da214dc794550a074ebd237469a2.webp?w=800&ssl=1&quality=75" alt="彰化美術館辦蔡志忠特展 結合科技打造沉浸體驗"></div><p align="center"><em>彰化美術館辦蔡志忠特展 結合科技打造沉浸體驗</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-16-33f840c0d204e70e6c3e66869419cc88.webp&q=75" alt="泰王太后火葬典禮將舉行 15國王室政要赴曼谷致意哀悼"></div><p align="center"><em>泰王太后火葬典禮將舉行 15國王室政要赴曼谷致意哀悼</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-16-33f840c0d204e70e6c3e66869419cc88.webp?w=800&ssl=1&quality=75" alt="泰王太后火葬典禮將舉行 15國王室政要赴曼谷致意哀悼"></div><p align="center"><em>泰王太后火葬典禮將舉行 15國王室政要赴曼谷致意哀悼</em></p>
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-16-20b772e1222107e976796c92178ef89a.webp?w=800&ssl=1&quality=75" alt="加強型流感疫苗116年1/5起擴大對象 65歲以上免費打"></div><p align="center"><em>加強型流感疫苗116年1/5起擴大對象 65歲以上免費打</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-ba8cae5ffefa710533a6d0889d14baab.webp&q=75" alt="衛福部檢討長照評鑑 合格機構效期展延2年"></div><p align="center"><em>衛福部檢討長照評鑑 合格機構效期展延2年</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-ba8cae5ffefa710533a6d0889d14baab.webp?w=800&ssl=1&quality=75" alt="衛福部檢討長照評鑑 合格機構效期展延2年"></div><p align="center"><em>衛福部檢討長照評鑑 合格機構效期展延2年</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-a21516b3eee108ec870a0b20cc915731.webp&q=75" alt="卓榮泰談財劃法修法 保證院版更公平各縣市直接受益"></div><p align="center"><em>卓榮泰談財劃法修法 保證院版更公平各縣市直接受益</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-8f2e08b6454a43b3e0f677975cd52095.webp&q=75" alt="事後避孕藥擬採雙軌制 石崇良：116年首季公布試辦計畫"></div><p align="center"><em>事後避孕藥擬採雙軌制 石崇良：116年首季公布試辦計畫</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-daa3da81a0b57b2dd006407f8d74dbc8.webp&q=75" alt="AI監測蜂巢生態 捷克理工大學揭開蜜蜂鮮為人知習性"></div><p align="center"><em>AI監測蜂巢生態 捷克理工大學揭開蜜蜂鮮為人知習性</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-daa3da81a0b57b2dd006407f8d74dbc8.webp?w=800&ssl=1&quality=75" alt="AI監測蜂巢生態 捷克理工大學揭開蜜蜂鮮為人知習性"></div><p align="center"><em>AI監測蜂巢生態 捷克理工大學揭開蜜蜂鮮為人知習性</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-dd7180175455f1b0a72ef7ddd0df39ae.webp&q=75" alt="短影音恐影響孩子專注力 專家籲每日閱讀1小時"></div><p align="center"><em>短影音恐影響孩子專注力 專家籲每日閱讀1小時</em></p>
 
@@ -328,7 +408,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-2026-1.webp&q=75" alt="楊國鑫／《家在九芎林》：徐仁修筆下的童年與故鄉"></div><p align="center"><em>楊國鑫／《家在九芎林》：徐仁修筆下的童年與故鄉</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2025%2F05%2F2025-05-09-errrrr-1496.webp&q=75" alt="北台灣濕涼有感！一週3波東北季風 僅13日、16日短暫回溫"></div><p align="center"><em>北台灣濕涼有感！一週3波東北季風 僅13日、16日短暫回溫</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2025/05/2025-05-09-errrrr-1496.webp?w=800&ssl=1&quality=75" alt="北台灣濕涼有感！一週3波東北季風 僅13日、16日短暫回溫"></div><p align="center"><em>北台灣濕涼有感！一週3波東北季風 僅13日、16日短暫回溫</em></p>
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-08-1.webp?w=800&ssl=1&quality=75" alt="今晚變天！兩波鋒面接力報到 週四北台灣明顯轉涼"></div><p align="center"><em>今晚變天！兩波鋒面接力報到 週四北台灣明顯轉涼</em></p>
 
@@ -338,13 +418,13 @@
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-30-file-1796007495.webp?w=800&ssl=1&quality=75" alt="白天暖陽如春、早晚涼 吳德榮：週四起高溫上看32度"></div><p align="center"><em>白天暖陽如春、早晚涼 吳德榮：週四起高溫上看32度</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-27-2026-1.webp&q=75" alt="超強聖嬰發威到明年春！台灣冬季偏濕暖、慎防極端天氣"></div><p align="center"><em>超強聖嬰發威到明年春！台灣冬季偏濕暖、慎防極端天氣</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-27-2026-1.webp?w=800&ssl=1&quality=75" alt="超強聖嬰發威到明年春！台灣冬季偏濕暖、慎防極端天氣"></div><p align="center"><em>超強聖嬰發威到明年春！台灣冬季偏濕暖、慎防極端天氣</em></p>
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/01/2026-01-20-dsc05750.webp?w=800&ssl=1&quality=75" alt="投票日晴朗 下週氣溫逐日上升、首波大陸冷氣團還得等"></div><p align="center"><em>投票日晴朗 下週氣溫逐日上升、首波大陸冷氣團還得等</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-26-2026-1.webp&q=75" alt="週末好天氣！吳德榮：投票日晴朗穩定 下週起暖如春"></div><p align="center"><em>週末好天氣！吳德榮：投票日晴朗穩定 下週起暖如春</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-26-2026-1.webp?w=800&ssl=1&quality=75" alt="週末好天氣！吳德榮：投票日晴朗穩定 下週起暖如春"></div><p align="center"><em>週末好天氣！吳德榮：投票日晴朗穩定 下週起暖如春</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2025%2F03%2F2025-03-13-.webp&q=75" alt="明後兩天偏濕涼 11/28投票日天氣穩定、早晚乾涼"></div><p align="center"><em>明後兩天偏濕涼 11/28投票日天氣穩定、早晚乾涼</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2025/03/2025-03-13-.webp?w=800&ssl=1&quality=75" alt="明後兩天偏濕涼 11/28投票日天氣穩定、早晚乾涼"></div><p align="center"><em>明後兩天偏濕涼 11/28投票日天氣穩定、早晚乾涼</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2023%2F12%2FA0001852.jpg&q=75" alt="降溫有感！本週四至週六最冷 北部最低溫下探14°C"></div><p align="center"><em>降溫有感！本週四至週六最冷 北部最低溫下探14°C</em></p>
 
@@ -354,7 +434,7 @@
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/social-cover-1797330091424.webp?w=800&ssl=1&quality=75" alt="【錯誤】川普下令將梁傑財案涉案3名青少年的父母驅逐出境？虛構內容！訊息源自X假資訊帳號"></div><p align="center"><em>【錯誤】川普下令將梁傑財案涉案3名青少年的父母驅逐出境？虛構內容！訊息源自X假資訊帳號</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-file-1797324143.webp&q=75" alt="鰲鼓濕地「繽紛綠耶誕」登場！免費植物卡片DIY、欣賞冬候鳥"></div><p align="center"><em>鰲鼓濕地「繽紛綠耶誕」登場！免費植物卡片DIY、欣賞冬候鳥</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-file-1797324143.webp?w=800&ssl=1&quality=75" alt="鰲鼓濕地「繽紛綠耶誕」登場！免費植物卡片DIY、欣賞冬候鳥"></div><p align="center"><em>鰲鼓濕地「繽紛綠耶誕」登場！免費植物卡片DIY、欣賞冬候鳥</em></p>
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/social-cover-1797242021322.webp?w=800&ssl=1&quality=75" alt="【誤導】網傳勞動部「一站式服務」教壞移工？欺負雇主鼓勵逃跑？曲解描述！實為法令與權益講習"></div><p align="center"><em>【誤導】網傳勞動部「一站式服務」教壞移工？欺負雇主鼓勵逃跑？曲解描述！實為法令與權益講習</em></p>
 
@@ -424,7 +504,7 @@ MyGoPen 於 12 月 15 日發布的 查核報告 ，提到過 「@jimmieX07」經
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-16-file-1797388766.webp?w=800&ssl=1&quality=75" alt="首波大陸冷氣團報到 吳德榮：下週苗栗以北探8度以下"></div><p align="center"><em>首波大陸冷氣團報到 吳德榮：下週苗栗以北探8度以下</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-file-1797324143.webp&q=75" alt="鰲鼓濕地「繽紛綠耶誕」登場！免費植物卡片DIY、欣賞冬候鳥"></div><p align="center"><em>鰲鼓濕地「繽紛綠耶誕」登場！免費植物卡片DIY、欣賞冬候鳥</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-file-1797324143.webp?w=800&ssl=1&quality=75" alt="鰲鼓濕地「繽紛綠耶誕」登場！免費植物卡片DIY、欣賞冬候鳥"></div><p align="center"><em>鰲鼓濕地「繽紛綠耶誕」登場！免費植物卡片DIY、欣賞冬候鳥</em></p>
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/social-cover-1797242021322.webp?w=800&ssl=1&quality=75" alt="【誤導】網傳勞動部「一站式服務」教壞移工？欺負雇主鼓勵逃跑？曲解描述！實為法令與權益講習"></div><p align="center"><em>【誤導】網傳勞動部「一站式服務」教壞移工？欺負雇主鼓勵逃跑？曲解描述！實為法令與權益講習</em></p>
 
@@ -444,19 +524,19 @@ MyGoPen 於 12 月 15 日發布的 查核報告 ，提到過 「@jimmieX07」經
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2Fsocial-cover-1796873922062.webp&q=75" alt="【查證】網傳LINE「相簿項目資訊」與「聊天室資訊」設定沒關個資外洩？比對官方條款與實際影響"></div><p align="center"><em>【查證】網傳LINE「相簿項目資訊」與「聊天室資訊」設定沒關個資外洩？比對官方條款與實際影響</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-932227878-1509337401392739-5894762367084048179-n.webp?w=800&ssl=1&quality=75" alt="補水如廁免煩惱！高雄「友善跑步地圖」推薦路線一次看"></div><p align="center"><em>補水如廁免煩惱！高雄「友善跑步地圖」推薦路線一次看</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-932227878-1509337401392739-5894762367084048179-n.webp&q=75" alt="補水如廁免煩惱！高雄「友善跑步地圖」推薦路線一次看"></div><p align="center"><em>補水如廁免煩惱！高雄「友善跑步地圖」推薦路線一次看</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-2kobeshinrin.webp&q=30" alt="高雄直飛神戶明元旦開航 市民免費遊萌黃之館、風見雞之館等4景點"></div><p align="center"><em>高雄直飛神戶明元旦開航 市民免費遊萌黃之館、風見雞之館等4景點</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-file-1796897054.webp&q=75" alt="山邊媽祖12/12淡水老街遶境開放鑽轎腳 交通管制一次看"></div><p align="center"><em>山邊媽祖12/12淡水老街遶境開放鑽轎腳 交通管制一次看</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-led-1.webp&q=75" alt="北捷閘門新增紅綠通行燈 國父紀念館站、市政府站啟用"></div><p align="center"><em>北捷閘門新增紅綠通行燈 國父紀念館站、市政府站啟用</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-led-1.webp?w=800&ssl=1&quality=75" alt="北捷閘門新增紅綠通行燈 國父紀念館站、市政府站啟用"></div><p align="center"><em>北捷閘門新增紅綠通行燈 國父紀念館站、市政府站啟用</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2025%2F05%2F2025-05-09-errrrr-1496.webp&q=75" alt="北台灣濕涼有感！一週3波東北季風 僅13日、16日短暫回溫"></div><p align="center"><em>北台灣濕涼有感！一週3波東北季風 僅13日、16日短暫回溫</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2025/05/2025-05-09-errrrr-1496.webp?w=800&ssl=1&quality=75" alt="北台灣濕涼有感！一週3波東北季風 僅13日、16日短暫回溫"></div><p align="center"><em>北台灣濕涼有感！一週3波東北季風 僅13日、16日短暫回溫</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2Fsocial-cover-1796798864895.webp&q=75" alt="【錯誤】英法通聯紀錄曝光？密謀拖延烏俄戰事到2029年？網傳通聯紀錄日文錯誤百出"></div><p align="center"><em>【錯誤】英法通聯紀錄曝光？密謀拖延烏俄戰事到2029年？網傳通聯紀錄日文錯誤百出</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-fb.webp?w=800&ssl=1&quality=75" alt="搶救腦中風就打119！醫師：觀望、自駕送醫都是NG行為"></div><p align="center"><em>搶救腦中風就打119！醫師：觀望、自駕送醫都是NG行為</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-fb.webp&q=75" alt="搶救腦中風就打119！醫師：觀望、自駕送醫都是NG行為"></div><p align="center"><em>搶救腦中風就打119！醫師：觀望、自駕送醫都是NG行為</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-bpyiua29nvpulxv.webp&q=75" alt="高雄眷村齊點燈！醒村12公尺耶誕樹 黃埔新村推星空電影院"></div><p align="center"><em>高雄眷村齊點燈！醒村12公尺耶誕樹 黃埔新村推星空電影院</em></p>
 
@@ -476,7 +556,7 @@ MyGoPen 於 12 月 15 日發布的 查核報告 ，提到過 「@jimmieX07」經
 
 彰化美術館辦蔡志忠特展 結合科技打造沉浸體驗 【鍾惠欣／桃園龍潭四縣腔】蔡志忠特展「浮世逍遙遊」今天起在彰化縣立美術館展出，透過3大主題，規劃百家爭鳴、三教智慧及貓生藍圖等，呈現對東方哲學與生活觀察的多元詮釋。同時也特別規劃蔡志忠漫畫專區，讓民眾近距離感受漫畫大師的創作魅力。 彰化縣長王惠美表示，蔡志忠是彰化花壇人，他...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-16-e822da214dc794550a074ebd237469a2.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-16-e822da214dc794550a074ebd237469a2.webp?w=800&ssl=1&quality=75"></div>
 
 【鍾惠欣／桃園龍潭四縣腔】蔡志忠特展「浮世逍遙遊」今天起在彰化縣立美術館展出，透過3大主題，規劃百家爭鳴、三教智慧及貓生藍圖等，呈現對東方哲學與生活觀察的多元詮釋。同時也特別規劃蔡志忠漫畫專區，讓民眾近距離感受漫畫大師的創作魅力。
 
@@ -504,7 +584,7 @@ MyGoPen 於 12 月 15 日發布的 查核報告 ，提到過 「@jimmieX07」經
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-17-33352af55fea8ba7649b2140362429be.webp?w=800&ssl=1&quality=75" alt="疾管署升級美國全境麻疹旅遊警示 孕婦嬰兒避免前往"></div><p align="center"><em>疾管署升級美國全境麻疹旅遊警示 孕婦嬰兒避免前往</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/10/2026-10-02-65a8b1e9e938f830ee17e78ca0a456da-scaled.webp?w=800&ssl=1&quality=75" alt="健康幣上線 石崇良：開放1小時2.3萬人註冊、下週起週週摸彩"></div><p align="center"><em>健康幣上線 石崇良：開放1小時2.3萬人註冊、下週起週週摸彩</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-02-65a8b1e9e938f830ee17e78ca0a456da-scaled.webp&q=75" alt="健康幣上線 石崇良：開放1小時2.3萬人註冊、下週起週週摸彩"></div><p align="center"><em>健康幣上線 石崇良：開放1小時2.3萬人註冊、下週起週週摸彩</em></p>
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/09/2026-09-30-e5402b496a115d6b4adc5e678aec352a.webp?w=800&ssl=1&quality=75" alt="​​​​​​​國慶空中半兵力預演 國旗機隊通過總統府上空"></div><p align="center"><em>​​​​​​​國慶空中半兵力預演 國旗機隊通過總統府上空</em></p>
 
@@ -524,19 +604,19 @@ MyGoPen 於 12 月 15 日發布的 查核報告 ，提到過 「@jimmieX07」經
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-16-77c3870ac94a65003eda24f46b0b6930.webp?w=800&ssl=1&quality=75" alt="交通罰鍰專款專用116年施行 年挹注200億道安資源"></div><p align="center"><em>交通罰鍰專款專用116年施行 年挹注200億道安資源</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-16-42df9a802b4bbaa892b79c90ac18236e.webp?w=800&ssl=1&quality=75" alt="花蓮縣府寒冬送暖 獨居老人生活物資配送啟動"></div><p align="center"><em>花蓮縣府寒冬送暖 獨居老人生活物資配送啟動</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-16-42df9a802b4bbaa892b79c90ac18236e.webp&q=75" alt="花蓮縣府寒冬送暖 獨居老人生活物資配送啟動"></div><p align="center"><em>花蓮縣府寒冬送暖 獨居老人生活物資配送啟動</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-16-44b75ead5674680aad3a06024a5b9efa.webp?w=800&ssl=1&quality=75" alt="​​​​​​​武嶺、合歡山停車費單日上限漲3倍 加速車位周轉"></div><p align="center"><em>​​​​​​​武嶺、合歡山停車費單日上限漲3倍 加速車位周轉</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-16-44b75ead5674680aad3a06024a5b9efa.webp&q=75" alt="​​​​​​​武嶺、合歡山停車費單日上限漲3倍 加速車位周轉"></div><p align="center"><em>​​​​​​​武嶺、合歡山停車費單日上限漲3倍 加速車位周轉</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-16-33f840c0d204e70e6c3e66869419cc88.webp&q=75" alt="泰王太后火葬典禮將舉行 15國王室政要赴曼谷致意哀悼"></div><p align="center"><em>泰王太后火葬典禮將舉行 15國王室政要赴曼谷致意哀悼</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-16-33f840c0d204e70e6c3e66869419cc88.webp?w=800&ssl=1&quality=75" alt="泰王太后火葬典禮將舉行 15國王室政要赴曼谷致意哀悼"></div><p align="center"><em>泰王太后火葬典禮將舉行 15國王室政要赴曼谷致意哀悼</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-ba8cae5ffefa710533a6d0889d14baab.webp&q=75" alt="衛福部檢討長照評鑑 合格機構效期展延2年"></div><p align="center"><em>衛福部檢討長照評鑑 合格機構效期展延2年</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-ba8cae5ffefa710533a6d0889d14baab.webp?w=800&ssl=1&quality=75" alt="衛福部檢討長照評鑑 合格機構效期展延2年"></div><p align="center"><em>衛福部檢討長照評鑑 合格機構效期展延2年</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-a21516b3eee108ec870a0b20cc915731.webp&q=75" alt="卓榮泰談財劃法修法 保證院版更公平各縣市直接受益"></div><p align="center"><em>卓榮泰談財劃法修法 保證院版更公平各縣市直接受益</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-8f2e08b6454a43b3e0f677975cd52095.webp&q=75" alt="事後避孕藥擬採雙軌制 石崇良：116年首季公布試辦計畫"></div><p align="center"><em>事後避孕藥擬採雙軌制 石崇良：116年首季公布試辦計畫</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-daa3da81a0b57b2dd006407f8d74dbc8.webp&q=75" alt="AI監測蜂巢生態 捷克理工大學揭開蜜蜂鮮為人知習性"></div><p align="center"><em>AI監測蜂巢生態 捷克理工大學揭開蜜蜂鮮為人知習性</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-daa3da81a0b57b2dd006407f8d74dbc8.webp?w=800&ssl=1&quality=75" alt="AI監測蜂巢生態 捷克理工大學揭開蜜蜂鮮為人知習性"></div><p align="center"><em>AI監測蜂巢生態 捷克理工大學揭開蜜蜂鮮為人知習性</em></p>
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-10ca79a44e9e49bce0ad4a1a3a93994f.webp?w=800&ssl=1&quality=75" alt="天氣消息"></div><p align="center"><em>天氣消息</em></p>
 
@@ -558,7 +638,7 @@ MyGoPen 於 12 月 15 日發布的 查核報告 ，提到過 「@jimmieX07」經
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-1-2.webp&q=30" alt="解決新竹塞車！經國大橋將增匝道、汽機車分流 拚2029年8月完工"></div><p align="center"><em>解決新竹塞車！經國大橋將增匝道、汽機車分流 拚2029年8月完工</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-01-c6d1ba2a-d4bd-4dad-ac69-0af45f9e167b.webp&q=75" alt="新竹縣推4場客家藝文展演 客家方口獅、花鼓等週末接力登場"></div><p align="center"><em>新竹縣推4場客家藝文展演 客家方口獅、花鼓等週末接力登場</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-01-c6d1ba2a-d4bd-4dad-ac69-0af45f9e167b.webp?w=800&ssl=1&quality=75" alt="新竹縣推4場客家藝文展演 客家方口獅、花鼓等週末接力登場"></div><p align="center"><em>新竹縣推4場客家藝文展演 客家方口獅、花鼓等週末接力登場</em></p>
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-6.webp?w=800&ssl=1&quality=75" alt="阿水師介紹獅頭製作傳習成果，詳細解說塑模、刻模、裱褙、整形、彩繪及裝飾6大工序。桃園市政府提供"></div><p align="center"><em>阿水師介紹獅頭製作傳習成果，詳細解說塑模、刻模、裱褙、整形、彩繪及裝飾6大工序。桃園市政府提供</em></p>
 
@@ -596,11 +676,11 @@ MyGoPen 於 12 月 15 日發布的 查核報告 ，提到過 「@jimmieX07」經
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-12-04-hak-1.webp&q=75" alt="蔡濟民／一間老屋，如何長成客家青年的「地方」"></div><p align="center"><em>蔡濟民／一間老屋，如何長成客家青年的「地方」</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-27-316964c3-bad6-487b-a961-10f70f7932c2-1.webp&q=75" alt="玉溪米巨型穀倉耗資700萬彩繪新裝 打造花東縱谷新風景"></div><p align="center"><em>玉溪米巨型穀倉耗資700萬彩繪新裝 打造花東縱谷新風景</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-27-316964c3-bad6-487b-a961-10f70f7932c2-1.webp?w=800&ssl=1&quality=75" alt="玉溪米巨型穀倉耗資700萬彩繪新裝 打造花東縱谷新風景"></div><p align="center"><em>玉溪米巨型穀倉耗資700萬彩繪新裝 打造花東縱谷新風景</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-02-a16-1.webp&q=75" alt="桃園跨年移師A16站！U:NUS、蕭煌奇、蘇慧倫嗨唱 機捷41HR不打烊"></div><p align="center"><em>桃園跨年移師A16站！U:NUS、蕭煌奇、蘇慧倫嗨唱 機捷41HR不打烊</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-01-592343818-1174424794885108-3885639077690323458-n.webp&q=75" alt="桃園富岡鐵道藝術生活節 百年伯公廟中廟、楊梅仙草花田一日遊"></div><p align="center"><em>桃園富岡鐵道藝術生活節 百年伯公廟中廟、楊梅仙草花田一日遊</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-01-592343818-1174424794885108-3885639077690323458-n.webp?w=800&ssl=1&quality=75" alt="桃園富岡鐵道藝術生活節 百年伯公廟中廟、楊梅仙草花田一日遊"></div><p align="center"><em>桃園富岡鐵道藝術生活節 百年伯公廟中廟、楊梅仙草花田一日遊</em></p>
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-25-1-6.webp?w=800&ssl=1&quality=75" alt="桃園最終戰！黃世杰26日中壢造勢 張善政27日觀音晚會"></div><p align="center"><em>桃園最終戰！黃世杰26日中壢造勢 張善政27日觀音晚會</em></p>
 
@@ -640,7 +720,7 @@ MyGoPen 於 12 月 15 日發布的 查核報告 ，提到過 「@jimmieX07」經
 
 *2026-12-15 18:46｜更新：2026-12-15 18:47｜李宥妍*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-file-1797324143.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-file-1797324143.webp?w=800&ssl=1&quality=75"></div>
 
 【生活中心／綜合報導】歲末迎新，農業部林業及自然保育署嘉義分署將於12月25日至27日、明年1月1日至3日舉辦「2026繽紛綠聖誕－森林祝福卡」活動，邀請民眾走進鰲鼓濕地生態展示館，運用紙材及常見植物等自然素材，親手製作獨具特色的森林祝福卡，為耶誕節增添自然氣息。
 
@@ -702,107 +782,9 @@ MyGoPen 於 12 月 15 日發布的 查核報告 ，提到過 「@jimmieX07」經
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2Fsocial-cover-1796873922062.webp&q=75" alt="【查證】網傳LINE「相簿項目資訊」與「聊天室資訊」設定沒關個資外洩？比對官方條款與實際影響"></div><p align="center"><em>【查證】網傳LINE「相簿項目資訊」與「聊天室資訊」設定沒關個資外洩？比對官方條款與實際影響</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-932227878-1509337401392739-5894762367084048179-n.webp?w=800&ssl=1&quality=75" alt="補水如廁免煩惱！高雄「友善跑步地圖」推薦路線一次看"></div><p align="center"><em>補水如廁免煩惱！高雄「友善跑步地圖」推薦路線一次看</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-932227878-1509337401392739-5894762367084048179-n.webp&q=75" alt="補水如廁免煩惱！高雄「友善跑步地圖」推薦路線一次看"></div><p align="center"><em>補水如廁免煩惱！高雄「友善跑步地圖」推薦路線一次看</em></p>
 
 標籤：候鳥、冬候鳥、嘉義、手作、林保署、林業及自然保育署、水鴨、濕地、節慶、耶誕節
-
-
----
-### 泰王太后火葬典禮將舉行　15國王室政要赴曼谷致意哀悼
-
-*2026-12-15 18:05｜羅盛滿*
-
-泰王太后火葬典禮將舉行 15國王室政要赴曼谷致意哀悼 【羅盛滿／新竹竹東海陸腔】泰國王太后詩麗吉火葬典禮將於明天舉行，泰國政府表示，來自15國的王室成員及政府高層代表將赴曼谷出席。另外，為配合王太后皇家火葬儀式，空鐵（BTS）和地鐵（MRT）等大眾交通工具，明天將提供免費搭乘服務。 泰國王太后詩麗吉火葬典禮16日舉行，...
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-16-33f840c0d204e70e6c3e66869419cc88.webp&q=75"></div>
-
-【羅盛滿／新竹竹東海陸腔】泰國王太后詩麗吉火葬典禮將於明天舉行，泰國政府表示，來自15國的王室成員及政府高層代表將赴曼谷出席。另外，為配合王太后皇家火葬儀式，空鐵（BTS）和地鐵（MRT）等大眾交通工具，明天將提供免費搭乘服務。
-
-泰國王太后詩麗吉火葬典禮16日舉行，民族報今天報導，曼谷市政府已設置24處螢幕轉播點，供民眾觀看火葬典禮，其中4處位於王室儀式隊伍行經路線，另有20處分布於15個行政區。
-
-官方轉播於16日上午6時開始，王室靈柩隊伍上午7時從大皇宮出發前往皇家火葬亭，火葬典禮預定下午4時30分舉行。
-
-曼谷市政府呼籲民眾選擇住家附近的觀看地點，以減少交通往返及市區壅塞。市府另準備300萬朵檀香木花，設置93處獻花亭，供民眾向詩麗吉王太后致意。
-
-泰國政府表示，全球98個泰國駐外大使館及總領事館也將舉行獻花儀式，其中69處將在使館館舍舉行，並有部分場地安排典禮直播。
-
-泰國政府公告指出，民眾前往火葬典禮及獻花亭致意，應穿著莊重的黑色哀悼服裝。
-
-另外，據泰國政府公布的名單，共有來自15國的王室成員及政府高層代表將赴曼谷出席典禮。其中包括不丹國王汪曲克及王后吉增．皮瑪，和日本秋篠宮文仁親王與文仁親王妃紀子。其他國家代表包括澳洲前總督赫爾利、中國國務委員諶貽琴、印尼統籌人類發展與文化事務部長蘇吉歐諾、緬甸副總統紐梭，以及新加坡副總理兼貿工部長顏金勇等人。
-
-泰國王太后詩麗吉2025年10月24日與世長辭，享壽93歲。詩麗吉是泰王瓦吉拉隆功的母親，亡夫蒲美蓬1946年到2016年治國，為泰國在位最久君主。（中央社）
-
-總統賴清德今天出席「民國115年公務人員傑出貢獻獎」表揚大會，除肯定獲獎公務人員及團隊透過專業推動國家建設、照顧民眾外，也期許每一代公務人員所累積的專業，都能成為下一代公務人員的起點，讓國家建設的公共服務能持續進步，國家一定會越來越好。（中央社）
-
-泰國王太后詩麗吉个火葬典禮將在韶早舉行，泰國政府表示，來自15隻國家个王室成員還過政府高層代表會來到曼谷參加。另外，為著配合王太后皇家火葬儀式，空鐵（BTS）摎地鐵（MRT）這兜大眾交通工具，韶早會提供坐車毋使錢个服務。
-
-泰國王太后詩麗吉个火葬典禮在12月16舉行，民族報今晡日報導，曼谷市政府已經設置24隻螢幕轉播位所，提供民眾收看火葬典禮，其中4隻位所係在王室儀式隊伍會經過个路線，另外有20隻位所分布在15隻行政區。
-
-官方轉播在12月16朝晨頭6點起勢，王室个靈柩隊伍在朝晨7點從大皇宮出發前往皇家火葬亭，火葬典禮預定下晝頭4點半舉行。
-
-曼谷市政府呼籲民眾選擇屋下附近个收看地點，減少交通往返摎市區塞車。市政府另外準備300萬蕊个檀香木花，設置93隻个獻花亭，提供民眾摎詩麗吉王太后致意。
-
-泰國政府表示，全球98隻泰國駐外大使館摎總領事館乜會舉行獻花儀式，其中69隻位所將在使館个館舍舉行，還過有部分場地安排典禮直播。
-
-泰國政府公告指出，民眾前往火葬典禮摎獻花亭致意，應該著較莊重个烏色衫褲致哀。
-
-另外，照泰國政府公布个名單，總下有來自15隻國家个王室成員摎政府高層代表會去到曼谷出席典禮。其中包括不丹國王汪曲克摎王后吉增．皮瑪，還過日本秋篠宮文仁親王摎文仁親王妃紀子。其他國家代表包括澳洲前總督赫爾利、中國國務委員諶貽琴、印尼統籌人類發展摎文化事務部部長蘇吉歐諾、緬甸副總統紐梭，還過新加坡副總理兼貿工部部長顏金勇這兜儕。
-
-泰國王太后詩麗吉在2025年10月24與世長辭，享壽93歲。詩麗吉係泰王瓦吉拉隆功个親哀，亡夫蒲美蓬在1946年到2016年治國，係泰國在位最久个君主。
-
-總統賴清德今晡日出席「民國115年公務人員傑出貢獻獎」表揚大會，除了肯定得獎个公務人員摎團隊透過專業推動國家建設、照顧民眾之外，乜希望每一代公務人員所累積个專業，都做得成為下一代公務人員个起點，分國家建設个公共服務做得持續進步，國家定著會緊來緊好。
-
-官網網路收聽： https://www.hakkaradio.org.tw/ Android版 APP下載： https://reurl.cc/8GWlXd IOS版 APP下載： https://reurl.cc/O1pb59
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-11-6708db25317a27f64f5ebe51388c1182.webp&q=75" alt="總統宣布台灣智慧國家行動方案 延伸科技製造優勢"></div><p align="center"><em>總統宣布台灣智慧國家行動方案 延伸科技製造優勢</em></p>
-
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/09/2026-10-01-5aea22d4dafb84ccf3c176558a0c5f48.webp?w=800&ssl=1&quality=75" alt="第7屆國家文化資產保存獎 卓榮泰親臨授獎"></div><p align="center"><em>第7屆國家文化資產保存獎 卓榮泰親臨授獎</em></p>
-
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/09/2026-09-29-5b42aa085994baf1570160369839017f.webp?w=800&ssl=1&quality=75" alt="彭婉如紀念影片特映會 賴清德：她影響力至今仍在"></div><p align="center"><em>彭婉如紀念影片特映會 賴清德：她影響力至今仍在</em></p>
-
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/09/2026-09-29-25332fcb747bd94440d95251d8fe4bba.webp?w=800&ssl=1&quality=75" alt="亞運林昀儒桌球男單奪銅 自認可惜當作突破動力"></div><p align="center"><em>亞運林昀儒桌球男單奪銅 自認可惜當作突破動力</em></p>
-
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/09/2026-09-29-fe0d614cb52f53a5245ff6b3b3a5ce56.webp?w=800&ssl=1&quality=75" alt="「2026高雄愛．月熱氣球」登場 4天吸引逾5萬人次"></div><p align="center"><em>「2026高雄愛．月熱氣球」登場 4天吸引逾5萬人次</em></p>
-
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/09/2026-09-29-e6d5b924b434e32bd91863a720e27563.webp?w=800&ssl=1&quality=75" alt="​​​​​​​台北孔廟古禮紀念孔子誕辰2576週年 沖繩久米崇聖會來台致謝"></div><p align="center"><em>​​​​​​​台北孔廟古禮紀念孔子誕辰2576週年 沖繩久米崇聖會來台致謝</em></p>
-
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/09/2026-09-29-2a19a6e8ec596421acda9ed7c93ab04a.webp?w=800&ssl=1&quality=65" alt="曼谷及25府淹水災情逾22萬戶8死 政府宣布連休兩天"></div><p align="center"><em>曼谷及25府淹水災情逾22萬戶8死 政府宣布連休兩天</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F08%2F2026-08-06-3d9d7c6f470bfe8d5672fa8f69f22273.webp&q=75" alt="中國粉絲曼谷機場追星惹議 22人遭拒登機致航班延誤"></div><p align="center"><em>中國粉絲曼谷機場追星惹議 22人遭拒登機致航班延誤</em></p>
-
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/08/2026-08-04-b23aa2d84dce24db402f5e460a51567b.webp?w=800&ssl=1&quality=70" alt="日本首推短影音宣傳防衛白皮書 中國威脅成焦點"></div><p align="center"><em>日本首推短影音宣傳防衛白皮書 中國威脅成焦點</em></p>
-
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/07/2026-07-28-1780dbe13cbd119b3c88d0750a384644.webp?w=800&ssl=1&quality=70" alt="漢光演習將展開 總統勗勉國軍精進訓練維持台海和平"></div><p align="center"><em>漢光演習將展開 總統勗勉國軍精進訓練維持台海和平</em></p>
-
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/07/2026-07-21-0fef036ba0919f53d14378e82de47e28.webp?w=800&ssl=1&quality=70" alt="​​​​​​​​​​​​​​富里台灣竹博覽會"></div><p align="center"><em>​​​​​​​​​​​​​​富里台灣竹博覽會</em></p>
-
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/07/2026-07-17-155f7f14ffac6a341dc76a1a337c1033.webp?w=800&ssl=1&quality=75" alt="​​​​​​​賴總統：若立法院支持無人機系統 有信心守護國家"></div><p align="center"><em>​​​​​​​賴總統：若立法院支持無人機系統 有信心守護國家</em></p>
-
-<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews/assets/img/placeholder.png?w=800&ssl=1&quality=75" alt="皮克斯世界巡迴展登陸高雄 13大展間彷彿走進電影"></div><p align="center"><em>皮克斯世界巡迴展登陸高雄 13大展間彷彿走進電影</em></p>
-
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-16-77c3870ac94a65003eda24f46b0b6930.webp?w=800&ssl=1&quality=75" alt="交通罰鍰專款專用116年施行 年挹注200億道安資源"></div><p align="center"><em>交通罰鍰專款專用116年施行 年挹注200億道安資源</em></p>
-
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-16-42df9a802b4bbaa892b79c90ac18236e.webp?w=800&ssl=1&quality=75" alt="花蓮縣府寒冬送暖 獨居老人生活物資配送啟動"></div><p align="center"><em>花蓮縣府寒冬送暖 獨居老人生活物資配送啟動</em></p>
-
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-16-44b75ead5674680aad3a06024a5b9efa.webp?w=800&ssl=1&quality=75" alt="​​​​​​​武嶺、合歡山停車費單日上限漲3倍 加速車位周轉"></div><p align="center"><em>​​​​​​​武嶺、合歡山停車費單日上限漲3倍 加速車位周轉</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-16-e822da214dc794550a074ebd237469a2.webp&q=75" alt="彰化美術館辦蔡志忠特展 結合科技打造沉浸體驗"></div><p align="center"><em>彰化美術館辦蔡志忠特展 結合科技打造沉浸體驗</em></p>
-
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-16-20b772e1222107e976796c92178ef89a.webp?w=800&ssl=1&quality=75" alt="加強型流感疫苗116年1/5起擴大對象 65歲以上免費打"></div><p align="center"><em>加強型流感疫苗116年1/5起擴大對象 65歲以上免費打</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-ba8cae5ffefa710533a6d0889d14baab.webp&q=75" alt="衛福部檢討長照評鑑 合格機構效期展延2年"></div><p align="center"><em>衛福部檢討長照評鑑 合格機構效期展延2年</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-a21516b3eee108ec870a0b20cc915731.webp&q=75" alt="卓榮泰談財劃法修法 保證院版更公平各縣市直接受益"></div><p align="center"><em>卓榮泰談財劃法修法 保證院版更公平各縣市直接受益</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-8f2e08b6454a43b3e0f677975cd52095.webp&q=75" alt="事後避孕藥擬採雙軌制 石崇良：116年首季公布試辦計畫"></div><p align="center"><em>事後避孕藥擬採雙軌制 石崇良：116年首季公布試辦計畫</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-daa3da81a0b57b2dd006407f8d74dbc8.webp&q=75" alt="AI監測蜂巢生態 捷克理工大學揭開蜜蜂鮮為人知習性"></div><p align="center"><em>AI監測蜂巢生態 捷克理工大學揭開蜜蜂鮮為人知習性</em></p>
-
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-10ca79a44e9e49bce0ad4a1a3a93994f.webp?w=800&ssl=1&quality=75" alt="天氣消息"></div><p align="center"><em>天氣消息</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-dd7180175455f1b0a72ef7ddd0df39ae.webp&q=75" alt="短影音恐影響孩子專注力 專家籲每日閱讀1小時"></div><p align="center"><em>短影音恐影響孩子專注力 專家籲每日閱讀1小時</em></p>
-
-標籤：傑出貢獻獎、曼谷、泰國王太后、詩麗吉、賴清德
 
 
 ---
@@ -900,7 +882,7 @@ MyGoPen 於 12 月 15 日發布的 查核報告 ，提到過 「@jimmieX07」經
 
 文／蕭秀琴 曾任出版社總編輯，現為作家暨譯者，著有《風物季語》、《料裡風土》與《料理臺灣》等書籍。現居離台北城約一個小時的小鎮，持續文字工作。 過年祭祖後五分鐘內，爸爸就拿出紅包，逐一新年快樂並說；「這是阿婆給的。」 阿婆過世快二十年了，仍然年年發紅包，我常想她是不是以為自己能活到百二歲，留這麼多現金花不完。更讓人納悶...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-2026-1-1.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-2026-1-1.webp?w=800&ssl=1&quality=75"></div>
 
 曾任出版社總編輯，現為作家暨譯者，著有《風物季語》、《料裡風土》與《料理臺灣》等書籍。現居離台北城約一個小時的小鎮，持續文字工作。
 
@@ -962,7 +944,7 @@ MyGoPen 於 12 月 15 日發布的 查核報告 ，提到過 「@jimmieX07」經
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-2026-1.webp&q=75" alt="羅世宏／當母語走上大銀幕：語言復振影展的可貴"></div><p align="center"><em>羅世宏／當母語走上大銀幕：語言復振影展的可貴</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-hak-1.webp&q=75" alt="向盛言／從「畫圈」到「破圈」：讓世界走進客庄"></div><p align="center"><em>向盛言／從「畫圈」到「破圈」：讓世界走進客庄</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-hak-1.webp?w=800&ssl=1&quality=70" alt="向盛言／從「畫圈」到「破圈」：讓世界走進客庄"></div><p align="center"><em>向盛言／從「畫圈」到「破圈」：讓世界走進客庄</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-1-2.webp&q=75" alt="陳權欣／造福還是造孽？從客庄見聞談外來種的生態代價"></div><p align="center"><em>陳權欣／造福還是造孽？從客庄見聞談外來種的生態代價</em></p>
 
@@ -1048,15 +1030,15 @@ MyGoPen 於 12 月 15 日發布的 查核報告 ，提到過 「@jimmieX07」經
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-01-file-1796113133.webp&q=75" alt="竹縣東興圳光藝節12/5登場 9光影藝術裝置水光交織"></div><p align="center"><em>竹縣東興圳光藝節12/5登場 9光影藝術裝置水光交織</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-01-c6d1ba2a-d4bd-4dad-ac69-0af45f9e167b.webp&q=75" alt="新竹縣推4場客家藝文展演 客家方口獅、花鼓等週末接力登場"></div><p align="center"><em>新竹縣推4場客家藝文展演 客家方口獅、花鼓等週末接力登場</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-01-c6d1ba2a-d4bd-4dad-ac69-0af45f9e167b.webp?w=800&ssl=1&quality=75" alt="新竹縣推4場客家藝文展演 客家方口獅、花鼓等週末接力登場"></div><p align="center"><em>新竹縣推4場客家藝文展演 客家方口獅、花鼓等週末接力登場</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-26-2026-12-1-1-0.webp&q=75" alt="酒釀龍蝦、柿餅鵝湯上桌！煙波滿月樓頂級客家菜 12/1 開吃"></div><p align="center"><em>酒釀龍蝦、柿餅鵝湯上桌！煙波滿月樓頂級客家菜 12/1 開吃</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-25-1-2.webp&q=75" alt="客委會補助4.6億！造價6.1億竹東大禾埕揭牌 建築師：最好的Live House"></div><p align="center"><em>客委會補助4.6億！造價6.1億竹東大禾埕揭牌 建築師：最好的Live House</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-25-1-2.webp?w=800&ssl=1&quality=70" alt="客委會補助4.6億！造價6.1億竹東大禾埕揭牌 建築師：最好的Live House"></div><p align="center"><em>客委會補助4.6億！造價6.1億竹東大禾埕揭牌 建築師：最好的Live House</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-25-81-1.webp&q=75" alt="台鐵12/29起微調81列次時刻 新竹六家站班次配合轉乘高鐵"></div><p align="center"><em>台鐵12/29起微調81列次時刻 新竹六家站班次配合轉乘高鐵</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-2026-1-1.webp&q=75" alt="蕭秀琴／阿婆冇欠錢使，她們就是客家"></div><p align="center"><em>蕭秀琴／阿婆冇欠錢使，她們就是客家</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-2026-1-1.webp?w=800&ssl=1&quality=75" alt="蕭秀琴／阿婆冇欠錢使，她們就是客家"></div><p align="center"><em>蕭秀琴／阿婆冇欠錢使，她們就是客家</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-14-file-1797244021.webp&q=75" alt="客座教授安烈炫／沙巴客家移民之歷史移殖與轉化"></div><p align="center"><em>客座教授安烈炫／沙巴客家移民之歷史移殖與轉化</em></p>
 
@@ -1068,7 +1050,7 @@ MyGoPen 於 12 月 15 日發布的 查核報告 ，提到過 「@jimmieX07」經
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-2026-1.webp&q=75" alt="羅世宏／當母語走上大銀幕：語言復振影展的可貴"></div><p align="center"><em>羅世宏／當母語走上大銀幕：語言復振影展的可貴</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-hak-1.webp&q=75" alt="向盛言／從「畫圈」到「破圈」：讓世界走進客庄"></div><p align="center"><em>向盛言／從「畫圈」到「破圈」：讓世界走進客庄</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-hak-1.webp?w=800&ssl=1&quality=70" alt="向盛言／從「畫圈」到「破圈」：讓世界走進客庄"></div><p align="center"><em>向盛言／從「畫圈」到「破圈」：讓世界走進客庄</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-1-2.webp&q=75" alt="陳權欣／造福還是造孽？從客庄見聞談外來種的生態代價"></div><p align="center"><em>陳權欣／造福還是造孽？從客庄見聞談外來種的生態代價</em></p>
 
@@ -1226,7 +1208,7 @@ Wong, D. T. K. (2021). Sustaining the Hakka Chinese identity in Sabah: The role 
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-28-1.webp&q=75" alt="蕭秀琴／鹹菜為什麼不是酸菜，一則默會知識的筆記"></div><p align="center"><em>蕭秀琴／鹹菜為什麼不是酸菜，一則默會知識的筆記</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-2026-1-1.webp&q=75" alt="蕭秀琴／阿婆冇欠錢使，她們就是客家"></div><p align="center"><em>蕭秀琴／阿婆冇欠錢使，她們就是客家</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-2026-1-1.webp?w=800&ssl=1&quality=75" alt="蕭秀琴／阿婆冇欠錢使，她們就是客家"></div><p align="center"><em>蕭秀琴／阿婆冇欠錢使，她們就是客家</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-2026-1.webp&q=75" alt="楊國鑫／《家在九芎林》：徐仁修筆下的童年與故鄉"></div><p align="center"><em>楊國鑫／《家在九芎林》：徐仁修筆下的童年與故鄉</em></p>
 
@@ -1386,7 +1368,7 @@ Wong, D. T. K. (2021). Sustaining the Hakka Chinese identity in Sabah: The role 
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-2026-1.webp&q=75" alt="羅世宏／當母語走上大銀幕：語言復振影展的可貴"></div><p align="center"><em>羅世宏／當母語走上大銀幕：語言復振影展的可貴</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-hak-1.webp&q=75" alt="向盛言／從「畫圈」到「破圈」：讓世界走進客庄"></div><p align="center"><em>向盛言／從「畫圈」到「破圈」：讓世界走進客庄</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-hak-1.webp?w=800&ssl=1&quality=70" alt="向盛言／從「畫圈」到「破圈」：讓世界走進客庄"></div><p align="center"><em>向盛言／從「畫圈」到「破圈」：讓世界走進客庄</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-1-3.webp&q=75" alt="收冬戲巡演抵竹東！景勝戲劇團《丹墀月》12日展忠義"></div><p align="center"><em>收冬戲巡演抵竹東！景勝戲劇團《丹墀月》12日展忠義</em></p>
 
@@ -1642,7 +1624,7 @@ Wong, D. T. K. (2021). Sustaining the Hakka Chinese identity in Sabah: The role 
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/social-cover-1797330091424.webp?w=800&ssl=1&quality=75" alt="【錯誤】川普下令將梁傑財案涉案3名青少年的父母驅逐出境？虛構內容！訊息源自X假資訊帳號"></div><p align="center"><em>【錯誤】川普下令將梁傑財案涉案3名青少年的父母驅逐出境？虛構內容！訊息源自X假資訊帳號</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-file-1797324143.webp&q=75" alt="鰲鼓濕地「繽紛綠耶誕」登場！免費植物卡片DIY、欣賞冬候鳥"></div><p align="center"><em>鰲鼓濕地「繽紛綠耶誕」登場！免費植物卡片DIY、欣賞冬候鳥</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-file-1797324143.webp?w=800&ssl=1&quality=75" alt="鰲鼓濕地「繽紛綠耶誕」登場！免費植物卡片DIY、欣賞冬候鳥"></div><p align="center"><em>鰲鼓濕地「繽紛綠耶誕」登場！免費植物卡片DIY、欣賞冬候鳥</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-14-1184345-0.webp&q=75" alt="新同學是狗狗！桃園首例幼兒園認養校園犬 陪孩子學習尊重生命"></div><p align="center"><em>新同學是狗狗！桃園首例幼兒園認養校園犬 陪孩子學習尊重生命</em></p>
 
@@ -1666,23 +1648,23 @@ Wong, D. T. K. (2021). Sustaining the Hakka Chinese identity in Sabah: The role 
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-file-1796897054.webp&q=75" alt="山邊媽祖12/12淡水老街遶境開放鑽轎腳 交通管制一次看"></div><p align="center"><em>山邊媽祖12/12淡水老街遶境開放鑽轎腳 交通管制一次看</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-led-1.webp&q=75" alt="北捷閘門新增紅綠通行燈 國父紀念館站、市政府站啟用"></div><p align="center"><em>北捷閘門新增紅綠通行燈 國父紀念館站、市政府站啟用</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-led-1.webp?w=800&ssl=1&quality=75" alt="北捷閘門新增紅綠通行燈 國父紀念館站、市政府站啟用"></div><p align="center"><em>北捷閘門新增紅綠通行燈 國父紀念館站、市政府站啟用</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2025%2F05%2F2025-05-09-errrrr-1496.webp&q=75" alt="北台灣濕涼有感！一週3波東北季風 僅13日、16日短暫回溫"></div><p align="center"><em>北台灣濕涼有感！一週3波東北季風 僅13日、16日短暫回溫</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2025/05/2025-05-09-errrrr-1496.webp?w=800&ssl=1&quality=75" alt="北台灣濕涼有感！一週3波東北季風 僅13日、16日短暫回溫"></div><p align="center"><em>北台灣濕涼有感！一週3波東北季風 僅13日、16日短暫回溫</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/social-cover-1796798864895.webp?w=800&ssl=1&quality=75" alt="【錯誤】英法通聯紀錄曝光？密謀拖延烏俄戰事到2029年？網傳通聯紀錄日文錯誤百出"></div><p align="center"><em>【錯誤】英法通聯紀錄曝光？密謀拖延烏俄戰事到2029年？網傳通聯紀錄日文錯誤百出</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2Fsocial-cover-1796798864895.webp&q=75" alt="【錯誤】英法通聯紀錄曝光？密謀拖延烏俄戰事到2029年？網傳通聯紀錄日文錯誤百出"></div><p align="center"><em>【錯誤】英法通聯紀錄曝光？密謀拖延烏俄戰事到2029年？網傳通聯紀錄日文錯誤百出</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-fb.webp?w=800&ssl=1&quality=75" alt="搶救腦中風就打119！醫師：觀望、自駕送醫都是NG行為"></div><p align="center"><em>搶救腦中風就打119！醫師：觀望、自駕送醫都是NG行為</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-fb.webp&q=75" alt="搶救腦中風就打119！醫師：觀望、自駕送醫都是NG行為"></div><p align="center"><em>搶救腦中風就打119！醫師：觀望、自駕送醫都是NG行為</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-bpyiua29nvpulxv.webp?w=800&ssl=1&quality=75" alt="高雄眷村齊點燈！醒村12公尺耶誕樹 黃埔新村推星空電影院"></div><p align="center"><em>高雄眷村齊點燈！醒村12公尺耶誕樹 黃埔新村推星空電影院</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-bpyiua29nvpulxv.webp&q=75" alt="高雄眷村齊點燈！醒村12公尺耶誕樹 黃埔新村推星空電影院"></div><p align="center"><em>高雄眷村齊點燈！醒村12公尺耶誕樹 黃埔新村推星空電影院</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-2026google.webp?w=800&ssl=1&quality=75" alt="2026台灣Google竄升搜尋榜 世足排第1、黃仁勳只排第9"></div><p align="center"><em>2026台灣Google竄升搜尋榜 世足排第1、黃仁勳只排第9</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-2026google.webp&q=75" alt="2026台灣Google竄升搜尋榜 世足排第1、黃仁勳只排第9"></div><p align="center"><em>2026台灣Google竄升搜尋榜 世足排第1、黃仁勳只排第9</em></p>
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-n700st-1.webp?w=800&ssl=1&quality=75" alt="明年7月載客！高鐵新車N700ST首次全線測試 南港站同框現役列車"></div><p align="center"><em>明年7月載客！高鐵新車N700ST首次全線測試 南港站同框現役列車</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-37f2ae61708946c7425d669cedb35d10m.webp&q=75" alt="2027年健康幣擴大兌換通路 有望納入旅宿業、連鎖店"></div><p align="center"><em>2027年健康幣擴大兌換通路 有望納入旅宿業、連鎖店</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-37f2ae61708946c7425d669cedb35d10m.webp?w=800&ssl=1&quality=75" alt="2027年健康幣擴大兌換通路 有望納入旅宿業、連鎖店"></div><p align="center"><em>2027年健康幣擴大兌換通路 有望納入旅宿業、連鎖店</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-1-1.webp&q=75" alt="12/16雙城論壇登場簽署時尚合作MOU 陸委會：同意上海副市長訪台"></div><p align="center"><em>12/16雙城論壇登場簽署時尚合作MOU 陸委會：同意上海副市長訪台</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-1-1.webp?w=800&ssl=1&quality=75" alt="12/16雙城論壇登場簽署時尚合作MOU 陸委會：同意上海副市長訪台"></div><p align="center"><em>12/16雙城論壇登場簽署時尚合作MOU 陸委會：同意上海副市長訪台</em></p>
 
 
 ---
@@ -1730,9 +1712,9 @@ Wong, D. T. K. (2021). Sustaining the Hakka Chinese identity in Sabah: The role 
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/social-cover-1797330091424.webp?w=800&ssl=1&quality=75" alt="【錯誤】川普下令將梁傑財案涉案3名青少年的父母驅逐出境？虛構內容！訊息源自X假資訊帳號"></div><p align="center"><em>【錯誤】川普下令將梁傑財案涉案3名青少年的父母驅逐出境？虛構內容！訊息源自X假資訊帳號</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-file-1797324143.webp&q=75" alt="鰲鼓濕地「繽紛綠耶誕」登場！免費植物卡片DIY、欣賞冬候鳥"></div><p align="center"><em>鰲鼓濕地「繽紛綠耶誕」登場！免費植物卡片DIY、欣賞冬候鳥</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-file-1797324143.webp?w=800&ssl=1&quality=75" alt="鰲鼓濕地「繽紛綠耶誕」登場！免費植物卡片DIY、欣賞冬候鳥"></div><p align="center"><em>鰲鼓濕地「繽紛綠耶誕」登場！免費植物卡片DIY、欣賞冬候鳥</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2Fsocial-cover-1797242021322.webp&q=75" alt="【誤導】網傳勞動部「一站式服務」教壞移工？欺負雇主鼓勵逃跑？曲解描述！實為法令與權益講習"></div><p align="center"><em>【誤導】網傳勞動部「一站式服務」教壞移工？欺負雇主鼓勵逃跑？曲解描述！實為法令與權益講習</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/social-cover-1797242021322.webp?w=800&ssl=1&quality=75" alt="【誤導】網傳勞動部「一站式服務」教壞移工？欺負雇主鼓勵逃跑？曲解描述！實為法令與權益講習"></div><p align="center"><em>【誤導】網傳勞動部「一站式服務」教壞移工？欺負雇主鼓勵逃跑？曲解描述！實為法令與權益講習</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2Fsocial-cover-1796999789200.webp&q=75" alt="【易誤解】網傳9名移工吸毒撥打1955拒離境？吃住全民買單？時序、細節皆與事實不符"></div><p align="center"><em>【易誤解】網傳9名移工吸毒撥打1955拒離境？吃住全民買單？時序、細節皆與事實不符</em></p>
 
@@ -1816,7 +1798,7 @@ Wong, D. T. K. (2021). Sustaining the Hakka Chinese identity in Sabah: The role 
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/social-cover-1797330091424.webp?w=800&ssl=1&quality=75" alt="【錯誤】川普下令將梁傑財案涉案3名青少年的父母驅逐出境？虛構內容！訊息源自X假資訊帳號"></div><p align="center"><em>【錯誤】川普下令將梁傑財案涉案3名青少年的父母驅逐出境？虛構內容！訊息源自X假資訊帳號</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-file-1797324143.webp&q=75" alt="鰲鼓濕地「繽紛綠耶誕」登場！免費植物卡片DIY、欣賞冬候鳥"></div><p align="center"><em>鰲鼓濕地「繽紛綠耶誕」登場！免費植物卡片DIY、欣賞冬候鳥</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-file-1797324143.webp?w=800&ssl=1&quality=75" alt="鰲鼓濕地「繽紛綠耶誕」登場！免費植物卡片DIY、欣賞冬候鳥"></div><p align="center"><em>鰲鼓濕地「繽紛綠耶誕」登場！免費植物卡片DIY、欣賞冬候鳥</em></p>
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/social-cover-1797242021322.webp?w=800&ssl=1&quality=75" alt="【誤導】網傳勞動部「一站式服務」教壞移工？欺負雇主鼓勵逃跑？曲解描述！實為法令與權益講習"></div><p align="center"><em>【誤導】網傳勞動部「一站式服務」教壞移工？欺負雇主鼓勵逃跑？曲解描述！實為法令與權益講習</em></p>
 
@@ -1842,7 +1824,7 @@ Wong, D. T. K. (2021). Sustaining the Hakka Chinese identity in Sabah: The role 
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-led-1.webp&q=75" alt="北捷閘門新增紅綠通行燈 國父紀念館站、市政府站啟用"></div><p align="center"><em>北捷閘門新增紅綠通行燈 國父紀念館站、市政府站啟用</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2025%2F05%2F2025-05-09-errrrr-1496.webp&q=75" alt="北台灣濕涼有感！一週3波東北季風 僅13日、16日短暫回溫"></div><p align="center"><em>北台灣濕涼有感！一週3波東北季風 僅13日、16日短暫回溫</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2025/05/2025-05-09-errrrr-1496.webp?w=800&ssl=1&quality=75" alt="北台灣濕涼有感！一週3波東北季風 僅13日、16日短暫回溫"></div><p align="center"><em>北台灣濕涼有感！一週3波東北季風 僅13日、16日短暫回溫</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2Fsocial-cover-1796798864895.webp&q=75" alt="【錯誤】英法通聯紀錄曝光？密謀拖延烏俄戰事到2029年？網傳通聯紀錄日文錯誤百出"></div><p align="center"><em>【錯誤】英法通聯紀錄曝光？密謀拖延烏俄戰事到2029年？網傳通聯紀錄日文錯誤百出</em></p>
 
@@ -1852,7 +1834,7 @@ Wong, D. T. K. (2021). Sustaining the Hakka Chinese identity in Sabah: The role 
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-2026google.webp&q=75" alt="2026台灣Google竄升搜尋榜 世足排第1、黃仁勳只排第9"></div><p align="center"><em>2026台灣Google竄升搜尋榜 世足排第1、黃仁勳只排第9</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-n700st-1.webp&q=75" alt="明年7月載客！高鐵新車N700ST首次全線測試 南港站同框現役列車"></div><p align="center"><em>明年7月載客！高鐵新車N700ST首次全線測試 南港站同框現役列車</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-n700st-1.webp?w=800&ssl=1&quality=75" alt="明年7月載客！高鐵新車N700ST首次全線測試 南港站同框現役列車"></div><p align="center"><em>明年7月載客！高鐵新車N700ST首次全線測試 南港站同框現役列車</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-37f2ae61708946c7425d669cedb35d10m.webp&q=75" alt="2027年健康幣擴大兌換通路 有望納入旅宿業、連鎖店"></div><p align="center"><em>2027年健康幣擴大兌換通路 有望納入旅宿業、連鎖店</em></p>
 
@@ -1930,7 +1912,7 @@ Wong, D. T. K. (2021). Sustaining the Hakka Chinese identity in Sabah: The role 
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/social-cover-1797330091424.webp?w=800&ssl=1&quality=75" alt="【錯誤】川普下令將梁傑財案涉案3名青少年的父母驅逐出境？虛構內容！訊息源自X假資訊帳號"></div><p align="center"><em>【錯誤】川普下令將梁傑財案涉案3名青少年的父母驅逐出境？虛構內容！訊息源自X假資訊帳號</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-file-1797324143.webp&q=75" alt="鰲鼓濕地「繽紛綠耶誕」登場！免費植物卡片DIY、欣賞冬候鳥"></div><p align="center"><em>鰲鼓濕地「繽紛綠耶誕」登場！免費植物卡片DIY、欣賞冬候鳥</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-file-1797324143.webp?w=800&ssl=1&quality=75" alt="鰲鼓濕地「繽紛綠耶誕」登場！免費植物卡片DIY、欣賞冬候鳥"></div><p align="center"><em>鰲鼓濕地「繽紛綠耶誕」登場！免費植物卡片DIY、欣賞冬候鳥</em></p>
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/social-cover-1797242021322.webp?w=800&ssl=1&quality=75" alt="【誤導】網傳勞動部「一站式服務」教壞移工？欺負雇主鼓勵逃跑？曲解描述！實為法令與權益講習"></div><p align="center"><em>【誤導】網傳勞動部「一站式服務」教壞移工？欺負雇主鼓勵逃跑？曲解描述！實為法令與權益講習</em></p>
 
@@ -2018,7 +2000,7 @@ Wong, D. T. K. (2021). Sustaining the Hakka Chinese identity in Sabah: The role 
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/social-cover-1797330091424.webp?w=800&ssl=1&quality=75" alt="【錯誤】川普下令將梁傑財案涉案3名青少年的父母驅逐出境？虛構內容！訊息源自X假資訊帳號"></div><p align="center"><em>【錯誤】川普下令將梁傑財案涉案3名青少年的父母驅逐出境？虛構內容！訊息源自X假資訊帳號</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-file-1797324143.webp&q=75" alt="鰲鼓濕地「繽紛綠耶誕」登場！免費植物卡片DIY、欣賞冬候鳥"></div><p align="center"><em>鰲鼓濕地「繽紛綠耶誕」登場！免費植物卡片DIY、欣賞冬候鳥</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-file-1797324143.webp?w=800&ssl=1&quality=75" alt="鰲鼓濕地「繽紛綠耶誕」登場！免費植物卡片DIY、欣賞冬候鳥"></div><p align="center"><em>鰲鼓濕地「繽紛綠耶誕」登場！免費植物卡片DIY、欣賞冬候鳥</em></p>
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/social-cover-1797242021322.webp?w=800&ssl=1&quality=75" alt="【誤導】網傳勞動部「一站式服務」教壞移工？欺負雇主鼓勵逃跑？曲解描述！實為法令與權益講習"></div><p align="center"><em>【誤導】網傳勞動部「一站式服務」教壞移工？欺負雇主鼓勵逃跑？曲解描述！實為法令與權益講習</em></p>
 
@@ -2098,7 +2080,7 @@ Wong, D. T. K. (2021). Sustaining the Hakka Chinese identity in Sabah: The role 
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/social-cover-1797330091424.webp?w=800&ssl=1&quality=75" alt="【錯誤】川普下令將梁傑財案涉案3名青少年的父母驅逐出境？虛構內容！訊息源自X假資訊帳號"></div><p align="center"><em>【錯誤】川普下令將梁傑財案涉案3名青少年的父母驅逐出境？虛構內容！訊息源自X假資訊帳號</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-file-1797324143.webp&q=75" alt="鰲鼓濕地「繽紛綠耶誕」登場！免費植物卡片DIY、欣賞冬候鳥"></div><p align="center"><em>鰲鼓濕地「繽紛綠耶誕」登場！免費植物卡片DIY、欣賞冬候鳥</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-file-1797324143.webp?w=800&ssl=1&quality=75" alt="鰲鼓濕地「繽紛綠耶誕」登場！免費植物卡片DIY、欣賞冬候鳥"></div><p align="center"><em>鰲鼓濕地「繽紛綠耶誕」登場！免費植物卡片DIY、欣賞冬候鳥</em></p>
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/social-cover-1797242021322.webp?w=800&ssl=1&quality=75" alt="【誤導】網傳勞動部「一站式服務」教壞移工？欺負雇主鼓勵逃跑？曲解描述！實為法令與權益講習"></div><p align="center"><em>【誤導】網傳勞動部「一站式服務」教壞移工？欺負雇主鼓勵逃跑？曲解描述！實為法令與權益講習</em></p>
 
@@ -2152,7 +2134,7 @@ Wong, D. T. K. (2021). Sustaining the Hakka Chinese identity in Sabah: The role 
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-11-3.webp&q=75" alt="白額雁主要分布於歐亞大陸及北美洲，繁殖地多位於北極圈苔原地帶，秋冬則遷徙至較溫暖地區度冬。高雄市政府提供"></div><p align="center"><em>白額雁主要分布於歐亞大陸及北美洲，繁殖地多位於北極圈苔原地帶，秋冬則遷徙至較溫暖地區度冬。高雄市政府提供</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-file-1797324143.webp&q=75" alt="鰲鼓濕地「繽紛綠耶誕」登場！免費植物卡片DIY、欣賞冬候鳥"></div><p align="center"><em>鰲鼓濕地「繽紛綠耶誕」登場！免費植物卡片DIY、欣賞冬候鳥</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-file-1797324143.webp?w=800&ssl=1&quality=75" alt="鰲鼓濕地「繽紛綠耶誕」登場！免費植物卡片DIY、欣賞冬候鳥"></div><p align="center"><em>鰲鼓濕地「繽紛綠耶誕」登場！免費植物卡片DIY、欣賞冬候鳥</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-1-4.webp&q=75" alt="動漫神曲製造機來了！日本天團FLOW攜TRASH高雄跨年開唱"></div><p align="center"><em>動漫神曲製造機來了！日本天團FLOW攜TRASH高雄跨年開唱</em></p>
 
@@ -2172,7 +2154,7 @@ Wong, D. T. K. (2021). Sustaining the Hakka Chinese identity in Sabah: The role 
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-30-2026-1.webp&q=75" alt="立院肯定伯公照護站擴至都會 古秀妃：與社團合作落實客家照顧"></div><p align="center"><em>立院肯定伯公照護站擴至都會 古秀妃：與社團合作落實客家照顧</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-27-2026-1.webp&q=75" alt="超強聖嬰發威到明年春！台灣冬季偏濕暖、慎防極端天氣"></div><p align="center"><em>超強聖嬰發威到明年春！台灣冬季偏濕暖、慎防極端天氣</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-27-2026-1.webp?w=800&ssl=1&quality=75" alt="超強聖嬰發威到明年春！台灣冬季偏濕暖、慎防極端天氣"></div><p align="center"><em>超強聖嬰發威到明年春！台灣冬季偏濕暖、慎防極端天氣</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-25-1-5.webp&q=75" alt="《高雄．好客》創刊號！曾貴海、林生祥登首期人物"></div><p align="center"><em>《高雄．好客》創刊號！曾貴海、林生祥登首期人物</em></p>
 
@@ -2196,7 +2178,7 @@ Wong, D. T. K. (2021). Sustaining the Hakka Chinese identity in Sabah: The role 
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2Fsocial-cover-1796873922062.webp&q=75" alt="【查證】網傳LINE「相簿項目資訊」與「聊天室資訊」設定沒關個資外洩？比對官方條款與實際影響"></div><p align="center"><em>【查證】網傳LINE「相簿項目資訊」與「聊天室資訊」設定沒關個資外洩？比對官方條款與實際影響</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-932227878-1509337401392739-5894762367084048179-n.webp?w=800&ssl=1&quality=75" alt="補水如廁免煩惱！高雄「友善跑步地圖」推薦路線一次看"></div><p align="center"><em>補水如廁免煩惱！高雄「友善跑步地圖」推薦路線一次看</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-932227878-1509337401392739-5894762367084048179-n.webp&q=75" alt="補水如廁免煩惱！高雄「友善跑步地圖」推薦路線一次看"></div><p align="center"><em>補水如廁免煩惱！高雄「友善跑步地圖」推薦路線一次看</em></p>
 
 標籤：候鳥、冬季、冬鳥、濕地、白額雁、茄萣、賞鳥、高雄、鳥
 
@@ -2224,7 +2206,7 @@ Wong, D. T. K. (2021). Sustaining the Hakka Chinese identity in Sabah: The role 
 
 目前有呼吸道感染症狀，檢測流感新冠陰性，可能是腺病毒、副流感病毒、鼻病毒等等造成，「不用亂猜、也不用自己嚇自己，請就醫讓醫師評估就好」。羅一鈞強調，口罩、酒精都有預防效果，謝謝網友互相提醒，但目前不到「疫情爆發」程度，也「沒有新病毒」，更不用去搶或囤口罩酒精。疾管署持續監測疫情狀況，每週二下午開例行記者會說明，請大家安心。
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-fb.webp?w=800&ssl=1&quality=75" alt="搶救腦中風就打119！醫師：觀望、自駕送醫都是NG行為"></div><p align="center"><em>搶救腦中風就打119！醫師：觀望、自駕送醫都是NG行為</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-fb.webp&q=75" alt="搶救腦中風就打119！醫師：觀望、自駕送醫都是NG行為"></div><p align="center"><em>搶救腦中風就打119！醫師：觀望、自駕送醫都是NG行為</em></p>
 
 疾管署同步以新聞稿呼籲，近期天氣變化大且年末將至，民眾聚會及往來交流頻繁，疾病傳播風險隨之升高，請民眾持續落實手部清潔、適時戴口罩等良好衛生習慣；又國內供應之兩種廠牌公費新冠疫苗對於目前國內外主流變異株（包含PJ.2.1）均安全有效，符合流感、新冠、肺炎鏈球菌疫苗接種資格者，應儘速接種，防範感染。
 
@@ -2256,7 +2238,7 @@ Wong, D. T. K. (2021). Sustaining the Hakka Chinese identity in Sabah: The role 
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/social-cover-1797330091424.webp?w=800&ssl=1&quality=75" alt="【錯誤】川普下令將梁傑財案涉案3名青少年的父母驅逐出境？虛構內容！訊息源自X假資訊帳號"></div><p align="center"><em>【錯誤】川普下令將梁傑財案涉案3名青少年的父母驅逐出境？虛構內容！訊息源自X假資訊帳號</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-file-1797324143.webp&q=75" alt="鰲鼓濕地「繽紛綠耶誕」登場！免費植物卡片DIY、欣賞冬候鳥"></div><p align="center"><em>鰲鼓濕地「繽紛綠耶誕」登場！免費植物卡片DIY、欣賞冬候鳥</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-file-1797324143.webp?w=800&ssl=1&quality=75" alt="鰲鼓濕地「繽紛綠耶誕」登場！免費植物卡片DIY、欣賞冬候鳥"></div><p align="center"><em>鰲鼓濕地「繽紛綠耶誕」登場！免費植物卡片DIY、欣賞冬候鳥</em></p>
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/social-cover-1797242021322.webp?w=800&ssl=1&quality=75" alt="【誤導】網傳勞動部「一站式服務」教壞移工？欺負雇主鼓勵逃跑？曲解描述！實為法令與權益講習"></div><p align="center"><em>【誤導】網傳勞動部「一站式服務」教壞移工？欺負雇主鼓勵逃跑？曲解描述！實為法令與權益講習</em></p>
 
@@ -2488,7 +2470,7 @@ TRASH也透露，此次特別安排與FLOW攜手合作，當台灣金曲搖滾�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-1796728479651.webp&q=75" alt="A-Lin獻聲台北101跨年煙火 賈永婕狂推「一定要聽」【影】"></div><p align="center"><em>A-Lin獻聲台北101跨年煙火 賈永婕狂推「一定要聽」【影】</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-07-1-4.webp?w=800&ssl=1&quality=60" alt="淡江大橋通車後首場跨年 「20:27」施放13分14秒超廣角煙火"></div><p align="center"><em>淡江大橋通車後首場跨年 「20:27」施放13分14秒超廣角煙火</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-1-4.webp&q=65" alt="淡江大橋通車後首場跨年 「20:27」施放13分14秒超廣角煙火"></div><p align="center"><em>淡江大橋通車後首場跨年 「20:27」施放13分14秒超廣角煙火</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-02-a16-1.webp&q=75" alt="桃園跨年移師A16站！U:NUS、蕭煌奇、蘇慧倫嗨唱 機捷41HR不打烊"></div><p align="center"><em>桃園跨年移師A16站！U:NUS、蕭煌奇、蘇慧倫嗨唱 機捷41HR不打烊</em></p>
 
@@ -2500,7 +2482,7 @@ TRASH也透露，此次特別安排與FLOW攜手合作，當台灣金曲搖滾�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-2kobeshinrin.webp&q=30" alt="高雄直飛神戶明元旦開航 市民免費遊萌黃之館、風見雞之館等4景點"></div><p align="center"><em>高雄直飛神戶明元旦開航 市民免費遊萌黃之館、風見雞之館等4景點</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-1.webp?w=800&ssl=1&quality=75" alt="世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」"></div><p align="center"><em>世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-1.webp&q=75" alt="世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」"></div><p align="center"><em>世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-2027fb.webp&q=75" alt="台中跨年水湳登場 美秀集團「跨後第一唱」預告新年充滿搖滾"></div><p align="center"><em>台中跨年水湳登場 美秀集團「跨後第一唱」預告新年充滿搖滾</em></p>
 
@@ -2510,7 +2492,7 @@ TRASH也透露，此次特別安排與FLOW攜手合作，當台灣金曲搖滾�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-2026-1.webp&q=75" alt="當慶！國客兒六堆團全台首演 孩童不怯場：「團練交到新朋友」"></div><p align="center"><em>當慶！國客兒六堆團全台首演 孩童不怯場：「團練交到新朋友」</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-04-2027.webp?w=800&ssl=1&quality=75" alt="迎2027第一道曙光 阿里山觀日列車12/10開放預約購票"></div><p align="center"><em>迎2027第一道曙光 阿里山觀日列車12/10開放預約購票</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-2027.webp&q=75" alt="迎2027第一道曙光 阿里山觀日列車12/10開放預約購票"></div><p align="center"><em>迎2027第一道曙光 阿里山觀日列車12/10開放預約購票</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-14-t-0.webp&q=75" alt="文總除夕夜節目《WE ARE》回歸 聯名總統府、中職羊年限定帽T"></div><p align="center"><em>文總除夕夜節目《WE ARE》回歸 聯名總統府、中職羊年限定帽T</em></p>
 
@@ -2670,23 +2652,23 @@ icyball冰球樂團也把2026跨年夜獻給台中觀眾。台中市政府提供
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-16-77c3870ac94a65003eda24f46b0b6930.webp?w=800&ssl=1&quality=75" alt="交通罰鍰專款專用116年施行 年挹注200億道安資源"></div><p align="center"><em>交通罰鍰專款專用116年施行 年挹注200億道安資源</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-16-42df9a802b4bbaa892b79c90ac18236e.webp?w=800&ssl=1&quality=75" alt="花蓮縣府寒冬送暖 獨居老人生活物資配送啟動"></div><p align="center"><em>花蓮縣府寒冬送暖 獨居老人生活物資配送啟動</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-16-42df9a802b4bbaa892b79c90ac18236e.webp&q=75" alt="花蓮縣府寒冬送暖 獨居老人生活物資配送啟動"></div><p align="center"><em>花蓮縣府寒冬送暖 獨居老人生活物資配送啟動</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-16-44b75ead5674680aad3a06024a5b9efa.webp?w=800&ssl=1&quality=75" alt="​​​​​​​武嶺、合歡山停車費單日上限漲3倍 加速車位周轉"></div><p align="center"><em>​​​​​​​武嶺、合歡山停車費單日上限漲3倍 加速車位周轉</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-16-44b75ead5674680aad3a06024a5b9efa.webp&q=75" alt="​​​​​​​武嶺、合歡山停車費單日上限漲3倍 加速車位周轉"></div><p align="center"><em>​​​​​​​武嶺、合歡山停車費單日上限漲3倍 加速車位周轉</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-16-e822da214dc794550a074ebd237469a2.webp&q=75" alt="彰化美術館辦蔡志忠特展 結合科技打造沉浸體驗"></div><p align="center"><em>彰化美術館辦蔡志忠特展 結合科技打造沉浸體驗</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-16-e822da214dc794550a074ebd237469a2.webp?w=800&ssl=1&quality=75" alt="彰化美術館辦蔡志忠特展 結合科技打造沉浸體驗"></div><p align="center"><em>彰化美術館辦蔡志忠特展 結合科技打造沉浸體驗</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-16-33f840c0d204e70e6c3e66869419cc88.webp&q=75" alt="泰王太后火葬典禮將舉行 15國王室政要赴曼谷致意哀悼"></div><p align="center"><em>泰王太后火葬典禮將舉行 15國王室政要赴曼谷致意哀悼</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-16-33f840c0d204e70e6c3e66869419cc88.webp?w=800&ssl=1&quality=75" alt="泰王太后火葬典禮將舉行 15國王室政要赴曼谷致意哀悼"></div><p align="center"><em>泰王太后火葬典禮將舉行 15國王室政要赴曼谷致意哀悼</em></p>
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-16-20b772e1222107e976796c92178ef89a.webp?w=800&ssl=1&quality=75" alt="加強型流感疫苗116年1/5起擴大對象 65歲以上免費打"></div><p align="center"><em>加強型流感疫苗116年1/5起擴大對象 65歲以上免費打</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-ba8cae5ffefa710533a6d0889d14baab.webp&q=75" alt="衛福部檢討長照評鑑 合格機構效期展延2年"></div><p align="center"><em>衛福部檢討長照評鑑 合格機構效期展延2年</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-ba8cae5ffefa710533a6d0889d14baab.webp?w=800&ssl=1&quality=75" alt="衛福部檢討長照評鑑 合格機構效期展延2年"></div><p align="center"><em>衛福部檢討長照評鑑 合格機構效期展延2年</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-a21516b3eee108ec870a0b20cc915731.webp&q=75" alt="卓榮泰談財劃法修法 保證院版更公平各縣市直接受益"></div><p align="center"><em>卓榮泰談財劃法修法 保證院版更公平各縣市直接受益</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-8f2e08b6454a43b3e0f677975cd52095.webp&q=75" alt="事後避孕藥擬採雙軌制 石崇良：116年首季公布試辦計畫"></div><p align="center"><em>事後避孕藥擬採雙軌制 石崇良：116年首季公布試辦計畫</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-daa3da81a0b57b2dd006407f8d74dbc8.webp&q=75" alt="AI監測蜂巢生態 捷克理工大學揭開蜜蜂鮮為人知習性"></div><p align="center"><em>AI監測蜂巢生態 捷克理工大學揭開蜜蜂鮮為人知習性</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-daa3da81a0b57b2dd006407f8d74dbc8.webp?w=800&ssl=1&quality=75" alt="AI監測蜂巢生態 捷克理工大學揭開蜜蜂鮮為人知習性"></div><p align="center"><em>AI監測蜂巢生態 捷克理工大學揭開蜜蜂鮮為人知習性</em></p>
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-10ca79a44e9e49bce0ad4a1a3a93994f.webp?w=800&ssl=1&quality=75" alt="天氣消息"></div><p align="center"><em>天氣消息</em></p>
 
@@ -2752,7 +2734,7 @@ icyball冰球樂團也把2026跨年夜獻給台中觀眾。台中市政府提供
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F06%2F2026-06-05-6d04e5eb-4a8e-42e3-9ff4-5236dd6aa9f8-e1780653921473.webp&q=75" alt="新竹縣客語基礎認證報名數2047人最高 薪傳師核發最多"></div><p align="center"><em>新竹縣客語基礎認證報名數2047人最高 薪傳師核發最多</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-file-1797327997-e1797331827264.webp?w=800&ssl=1&quality=75" alt="罕見客家貔貅獅亮相 《漢獅古影、客家風華》葉佳水傳習展龍潭登場"></div><p align="center"><em>罕見客家貔貅獅亮相 《漢獅古影、客家風華》葉佳水傳習展龍潭登場</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-file-1797327997-e1797331827264.webp&q=75" alt="罕見客家貔貅獅亮相 《漢獅古影、客家風華》葉佳水傳習展龍潭登場"></div><p align="center"><em>罕見客家貔貅獅亮相 《漢獅古影、客家風華》葉佳水傳習展龍潭登場</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-file-1797321979-e1797322679615.webp&q=75" alt="泥火山豆腐乳、紅糟肉上桌 花蓮「客家釀醃曬」讓古早味重回餐桌"></div><p align="center"><em>泥火山豆腐乳、紅糟肉上桌 花蓮「客家釀醃曬」讓古早味重回餐桌</em></p>
 
@@ -2786,7 +2768,7 @@ icyball冰球樂團也把2026跨年夜獻給台中觀眾。台中市政府提供
 
 吳德榮：20日冷空氣南下 台北低溫有機會達14度以下 【王于郡／南投四縣腔】氣象專家吳德榮表示，今明兩天東北季風影響，北台灣轉涼，北、東部有雨；最新歐洲模式模擬顯示，16日東北季風減弱，氣溫回升，北海岸、東北部偶有局部零星降雨。17、18日另一波微弱東北季風南下，北部及東半部轉有局部雨、北台灣略轉涼。 吳德榮表示，最新...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-14-295c7fd930a580febd149edd3c914391.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-14-295c7fd930a580febd149edd3c914391.webp?w=800&ssl=1&quality=70"></div>
 
 【王于郡／南投四縣腔】氣象專家吳德榮表示，今明兩天東北季風影響，北台灣轉涼，北、東部有雨；最新歐洲模式模擬顯示，16日東北季風減弱，氣溫回升，北海岸、東北部偶有局部零星降雨。17、18日另一波微弱東北季風南下，北部及東半部轉有局部雨、北台灣略轉涼。
 
@@ -2814,7 +2796,7 @@ icyball冰球樂團也把2026跨年夜獻給台中觀眾。台中市政府提供
 
 官網網路收聽： https://www.hakkaradio.org.tw/ Android版 APP下載： https://reurl.cc/8GWlXd IOS版 APP下載： https://reurl.cc/O1pb59
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-16-44b75ead5674680aad3a06024a5b9efa.webp?w=800&ssl=1&quality=75" alt="​​​​​​​武嶺、合歡山停車費單日上限漲3倍 加速車位周轉"></div><p align="center"><em>​​​​​​​武嶺、合歡山停車費單日上限漲3倍 加速車位周轉</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-16-44b75ead5674680aad3a06024a5b9efa.webp&q=75" alt="​​​​​​​武嶺、合歡山停車費單日上限漲3倍 加速車位周轉"></div><p align="center"><em>​​​​​​​武嶺、合歡山停車費單日上限漲3倍 加速車位周轉</em></p>
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-10ca79a44e9e49bce0ad4a1a3a93994f.webp?w=800&ssl=1&quality=75" alt="天氣消息"></div><p align="center"><em>天氣消息</em></p>
 
@@ -2842,21 +2824,21 @@ icyball冰球樂團也把2026跨年夜獻給台中觀眾。台中市政府提供
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-16-77c3870ac94a65003eda24f46b0b6930.webp?w=800&ssl=1&quality=75" alt="交通罰鍰專款專用116年施行 年挹注200億道安資源"></div><p align="center"><em>交通罰鍰專款專用116年施行 年挹注200億道安資源</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-16-42df9a802b4bbaa892b79c90ac18236e.webp?w=800&ssl=1&quality=75" alt="花蓮縣府寒冬送暖 獨居老人生活物資配送啟動"></div><p align="center"><em>花蓮縣府寒冬送暖 獨居老人生活物資配送啟動</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-16-42df9a802b4bbaa892b79c90ac18236e.webp&q=75" alt="花蓮縣府寒冬送暖 獨居老人生活物資配送啟動"></div><p align="center"><em>花蓮縣府寒冬送暖 獨居老人生活物資配送啟動</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-16-e822da214dc794550a074ebd237469a2.webp&q=75" alt="彰化美術館辦蔡志忠特展 結合科技打造沉浸體驗"></div><p align="center"><em>彰化美術館辦蔡志忠特展 結合科技打造沉浸體驗</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-16-e822da214dc794550a074ebd237469a2.webp?w=800&ssl=1&quality=75" alt="彰化美術館辦蔡志忠特展 結合科技打造沉浸體驗"></div><p align="center"><em>彰化美術館辦蔡志忠特展 結合科技打造沉浸體驗</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-16-33f840c0d204e70e6c3e66869419cc88.webp&q=75" alt="泰王太后火葬典禮將舉行 15國王室政要赴曼谷致意哀悼"></div><p align="center"><em>泰王太后火葬典禮將舉行 15國王室政要赴曼谷致意哀悼</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-16-33f840c0d204e70e6c3e66869419cc88.webp?w=800&ssl=1&quality=75" alt="泰王太后火葬典禮將舉行 15國王室政要赴曼谷致意哀悼"></div><p align="center"><em>泰王太后火葬典禮將舉行 15國王室政要赴曼谷致意哀悼</em></p>
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-16-20b772e1222107e976796c92178ef89a.webp?w=800&ssl=1&quality=75" alt="加強型流感疫苗116年1/5起擴大對象 65歲以上免費打"></div><p align="center"><em>加強型流感疫苗116年1/5起擴大對象 65歲以上免費打</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-ba8cae5ffefa710533a6d0889d14baab.webp&q=75" alt="衛福部檢討長照評鑑 合格機構效期展延2年"></div><p align="center"><em>衛福部檢討長照評鑑 合格機構效期展延2年</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-ba8cae5ffefa710533a6d0889d14baab.webp?w=800&ssl=1&quality=75" alt="衛福部檢討長照評鑑 合格機構效期展延2年"></div><p align="center"><em>衛福部檢討長照評鑑 合格機構效期展延2年</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-a21516b3eee108ec870a0b20cc915731.webp&q=75" alt="卓榮泰談財劃法修法 保證院版更公平各縣市直接受益"></div><p align="center"><em>卓榮泰談財劃法修法 保證院版更公平各縣市直接受益</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-8f2e08b6454a43b3e0f677975cd52095.webp&q=75" alt="事後避孕藥擬採雙軌制 石崇良：116年首季公布試辦計畫"></div><p align="center"><em>事後避孕藥擬採雙軌制 石崇良：116年首季公布試辦計畫</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-daa3da81a0b57b2dd006407f8d74dbc8.webp&q=75" alt="AI監測蜂巢生態 捷克理工大學揭開蜜蜂鮮為人知習性"></div><p align="center"><em>AI監測蜂巢生態 捷克理工大學揭開蜜蜂鮮為人知習性</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-daa3da81a0b57b2dd006407f8d74dbc8.webp?w=800&ssl=1&quality=75" alt="AI監測蜂巢生態 捷克理工大學揭開蜜蜂鮮為人知習性"></div><p align="center"><em>AI監測蜂巢生態 捷克理工大學揭開蜜蜂鮮為人知習性</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-dd7180175455f1b0a72ef7ddd0df39ae.webp&q=75" alt="短影音恐影響孩子專注力 專家籲每日閱讀1小時"></div><p align="center"><em>短影音恐影響孩子專注力 專家籲每日閱讀1小時</em></p>
 
@@ -2916,7 +2898,7 @@ icyball冰球樂團也把2026跨年夜獻給台中觀眾。台中市政府提供
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/social-cover-1797330091424.webp?w=800&ssl=1&quality=75" alt="【錯誤】川普下令將梁傑財案涉案3名青少年的父母驅逐出境？虛構內容！訊息源自X假資訊帳號"></div><p align="center"><em>【錯誤】川普下令將梁傑財案涉案3名青少年的父母驅逐出境？虛構內容！訊息源自X假資訊帳號</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-file-1797324143.webp&q=75" alt="鰲鼓濕地「繽紛綠耶誕」登場！免費植物卡片DIY、欣賞冬候鳥"></div><p align="center"><em>鰲鼓濕地「繽紛綠耶誕」登場！免費植物卡片DIY、欣賞冬候鳥</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-file-1797324143.webp?w=800&ssl=1&quality=75" alt="鰲鼓濕地「繽紛綠耶誕」登場！免費植物卡片DIY、欣賞冬候鳥"></div><p align="center"><em>鰲鼓濕地「繽紛綠耶誕」登場！免費植物卡片DIY、欣賞冬候鳥</em></p>
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/social-cover-1797242021322.webp?w=800&ssl=1&quality=75" alt="【誤導】網傳勞動部「一站式服務」教壞移工？欺負雇主鼓勵逃跑？曲解描述！實為法令與權益講習"></div><p align="center"><em>【誤導】網傳勞動部「一站式服務」教壞移工？欺負雇主鼓勵逃跑？曲解描述！實為法令與權益講習</em></p>
 
@@ -2974,7 +2956,7 @@ icyball冰球樂團也把2026跨年夜獻給台中觀眾。台中市政府提供
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-26-1.webp&q=75" alt="何來美／從藍綠白競合看今年選局"></div><p align="center"><em>何來美／從藍綠白競合看今年選局</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-25-1-2.webp&q=75" alt="客委會補助4.6億！造價6.1億竹東大禾埕揭牌 建築師：最好的Live House"></div><p align="center"><em>客委會補助4.6億！造價6.1億竹東大禾埕揭牌 建築師：最好的Live House</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-25-1-2.webp?w=800&ssl=1&quality=70" alt="客委會補助4.6億！造價6.1億竹東大禾埕揭牌 建築師：最好的Live House"></div><p align="center"><em>客委會補助4.6億！造價6.1億竹東大禾埕揭牌 建築師：最好的Live House</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-24-1-5.webp&q=75" alt="賞花海、品仙草！救援小英雄波力亮相 關西仙草節12/12登場"></div><p align="center"><em>賞花海、品仙草！救援小英雄波力亮相 關西仙草節12/12登場</em></p>
 
@@ -2986,7 +2968,7 @@ icyball冰球樂團也把2026跨年夜獻給台中觀眾。台中市政府提供
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-21-1-1.webp&q=75" alt="彭莉惠／濃度最高客家縣為何客語仍流失？從搶救到設計：竹縣翻轉的六根支柱"></div><p align="center"><em>彭莉惠／濃度最高客家縣為何客語仍流失？從搶救到設計：竹縣翻轉的六根支柱</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-file-1797327997-e1797331827264.webp?w=800&ssl=1&quality=75" alt="罕見客家貔貅獅亮相 《漢獅古影、客家風華》葉佳水傳習展龍潭登場"></div><p align="center"><em>罕見客家貔貅獅亮相 《漢獅古影、客家風華》葉佳水傳習展龍潭登場</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-file-1797327997-e1797331827264.webp&q=75" alt="罕見客家貔貅獅亮相 《漢獅古影、客家風華》葉佳水傳習展龍潭登場"></div><p align="center"><em>罕見客家貔貅獅亮相 《漢獅古影、客家風華》葉佳水傳習展龍潭登場</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-file-1797321979-e1797322679615.webp&q=75" alt="泥火山豆腐乳、紅糟肉上桌 花蓮「客家釀醃曬」讓古早味重回餐桌"></div><p align="center"><em>泥火山豆腐乳、紅糟肉上桌 花蓮「客家釀醃曬」讓古早味重回餐桌</em></p>
 
@@ -3048,9 +3030,9 @@ icyball冰球樂團也把2026跨年夜獻給台中觀眾。台中市政府提供
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-14-mom08471.webp&q=75" alt="摻有魷魚的鮮香芋頭糕湯。李宥妍攝"></div><p align="center"><em>摻有魷魚的鮮香芋頭糕湯。李宥妍攝</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-file-1797327997-e1797331827264.webp?w=800&ssl=1&quality=75" alt="罕見客家貔貅獅亮相 《漢獅古影、客家風華》葉佳水傳習展龍潭登場"></div><p align="center"><em>罕見客家貔貅獅亮相 《漢獅古影、客家風華》葉佳水傳習展龍潭登場</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-file-1797327997-e1797331827264.webp&q=75" alt="罕見客家貔貅獅亮相 《漢獅古影、客家風華》葉佳水傳習展龍潭登場"></div><p align="center"><em>罕見客家貔貅獅亮相 《漢獅古影、客家風華》葉佳水傳習展龍潭登場</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-2026-1-1.webp&q=75" alt="蕭秀琴／阿婆冇欠錢使，她們就是客家"></div><p align="center"><em>蕭秀琴／阿婆冇欠錢使，她們就是客家</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-2026-1-1.webp?w=800&ssl=1&quality=75" alt="蕭秀琴／阿婆冇欠錢使，她們就是客家"></div><p align="center"><em>蕭秀琴／阿婆冇欠錢使，她們就是客家</em></p>
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-14-2026-1-1.webp?w=800&ssl=1&quality=70" alt="印象不再只有擂茶與粄條！非客籍大學生藉國慶舞劇走進客家"></div><p align="center"><em>印象不再只有擂茶與粄條！非客籍大學生藉國慶舞劇走進客家</em></p>
 
@@ -3132,7 +3114,7 @@ icyball冰球樂團也把2026跨年夜獻給台中觀眾。台中市政府提供
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-11-file-1796974906.webp&q=75" alt="新竹縣政府宣布敬老卡及愛心卡「委託代買機制」於今日正式開放申請，讓長輩與身障者安全用卡，讓生活更為便利。新竹縣政府提供"></div><p align="center"><em>新竹縣政府宣布敬老卡及愛心卡「委託代買機制」於今日正式開放申請，讓長輩與身障者安全用卡，讓生活更為便利。新竹縣政府提供</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-fb.webp?w=800&ssl=1&quality=75" alt="搶救腦中風就打119！醫師：觀望、自駕送醫都是NG行為"></div><p align="center"><em>搶救腦中風就打119！醫師：觀望、自駕送醫都是NG行為</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-fb.webp&q=75" alt="搶救腦中風就打119！醫師：觀望、自駕送醫都是NG行為"></div><p align="center"><em>搶救腦中風就打119！醫師：觀望、自駕送醫都是NG行為</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-2026-1.webp&q=75" alt="何來美／鄭永金、鄭朝方父子的參政傳奇"></div><p align="center"><em>何來美／鄭永金、鄭朝方父子的參政傳奇</em></p>
 
@@ -3156,7 +3138,7 @@ icyball冰球樂團也把2026跨年夜獻給台中觀眾。台中市政府提供
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-06-itf-1.webp&q=70" alt="ITF旅展客家館主打樟之細路、水與客庄 滿額折百再送盥洗包"></div><p align="center"><em>ITF旅展客家館主打樟之細路、水與客庄 滿額折百再送盥洗包</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-file-1797327997-e1797331827264.webp?w=800&ssl=1&quality=75" alt="罕見客家貔貅獅亮相 《漢獅古影、客家風華》葉佳水傳習展龍潭登場"></div><p align="center"><em>罕見客家貔貅獅亮相 《漢獅古影、客家風華》葉佳水傳習展龍潭登場</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-file-1797327997-e1797331827264.webp&q=75" alt="罕見客家貔貅獅亮相 《漢獅古影、客家風華》葉佳水傳習展龍潭登場"></div><p align="center"><em>罕見客家貔貅獅亮相 《漢獅古影、客家風華》葉佳水傳習展龍潭登場</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-file-1797321979-e1797322679615.webp&q=75" alt="泥火山豆腐乳、紅糟肉上桌 花蓮「客家釀醃曬」讓古早味重回餐桌"></div><p align="center"><em>泥火山豆腐乳、紅糟肉上桌 花蓮「客家釀醃曬」讓古早味重回餐桌</em></p>
 
@@ -3216,7 +3198,7 @@ icyball冰球樂團也把2026跨年夜獻給台中觀眾。台中市政府提供
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-2-1.webp&q=75" alt="桃園市客家文化館廣場。桃園市政府客家事務局提供"></div><p align="center"><em>桃園市客家文化館廣場。桃園市政府客家事務局提供</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-file-1797327997-e1797331827264.webp?w=800&ssl=1&quality=75" alt="罕見客家貔貅獅亮相 《漢獅古影、客家風華》葉佳水傳習展龍潭登場"></div><p align="center"><em>罕見客家貔貅獅亮相 《漢獅古影、客家風華》葉佳水傳習展龍潭登場</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-file-1797327997-e1797331827264.webp&q=75" alt="罕見客家貔貅獅亮相 《漢獅古影、客家風華》葉佳水傳習展龍潭登場"></div><p align="center"><em>罕見客家貔貅獅亮相 《漢獅古影、客家風華》葉佳水傳習展龍潭登場</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-14-0-1.webp&q=75" alt="粄條、粄圓、米篩目全吃得到 桃園市營養午餐客家米食入菜"></div><p align="center"><em>粄條、粄圓、米篩目全吃得到 桃園市營養午餐客家米食入菜</em></p>
 
@@ -3260,7 +3242,7 @@ icyball冰球樂團也把2026跨年夜獻給台中觀眾。台中市政府提供
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-11-acca.webp&q=75" alt="中市客委會《貓頭鳥》獲多項國際大獎 再奪AACA最佳動畫國家優勝"></div><p align="center"><em>中市客委會《貓頭鳥》獲多項國際大獎 再奪AACA最佳動畫國家優勝</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-muse-1.webp?w=800&ssl=1&quality=55" alt="捷報！百年客庄節慶獲國際肯定 頭份四月八奪美國MUSE創意金獎"></div><p align="center"><em>捷報！百年客庄節慶獲國際肯定 頭份四月八奪美國MUSE創意金獎</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-muse-1.webp&q=45" alt="捷報！百年客庄節慶獲國際肯定 頭份四月八奪美國MUSE創意金獎"></div><p align="center"><em>捷報！百年客庄節慶獲國際肯定 頭份四月八奪美國MUSE創意金獎</em></p>
 
 標籤：FEniX、劉阿昌＆打幫你樂團、十鼓擊樂團、吉那罐子、吳汶芳、客家文化、曾仲瑋、柔米Zoomie、桃園、桃園市客家文化館
 
@@ -3318,7 +3300,7 @@ icyball冰球樂團也把2026跨年夜獻給台中觀眾。台中市政府提供
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F07%2F2026-07-07-2026-1.webp&q=65" alt="苗栗學童走入淺山農田 體驗保護石虎棲地"></div><p align="center"><em>苗栗學童走入淺山農田 體驗保護石虎棲地</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-file-1797327997-e1797331827264.webp?w=800&ssl=1&quality=75" alt="罕見客家貔貅獅亮相 《漢獅古影、客家風華》葉佳水傳習展龍潭登場"></div><p align="center"><em>罕見客家貔貅獅亮相 《漢獅古影、客家風華》葉佳水傳習展龍潭登場</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-file-1797327997-e1797331827264.webp&q=75" alt="罕見客家貔貅獅亮相 《漢獅古影、客家風華》葉佳水傳習展龍潭登場"></div><p align="center"><em>罕見客家貔貅獅亮相 《漢獅古影、客家風華》葉佳水傳習展龍潭登場</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-file-1797321979-e1797322679615.webp&q=75" alt="泥火山豆腐乳、紅糟肉上桌 花蓮「客家釀醃曬」讓古早味重回餐桌"></div><p align="center"><em>泥火山豆腐乳、紅糟肉上桌 花蓮「客家釀醃曬」讓古早味重回餐桌</em></p>
 
@@ -3394,13 +3376,13 @@ icyball冰球樂團也把2026跨年夜獻給台中觀眾。台中市政府提供
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-26-f21f6e6e-ba4e-4971-8138-f12cd042d7d9.webp&q=75" alt="苗栗2027客語日曆300份免費拿 領取時間、地點、資格一次看"></div><p align="center"><em>苗栗2027客語日曆300份免費拿 領取時間、地點、資格一次看</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-25-1-2.webp&q=75" alt="客委會補助4.6億！造價6.1億竹東大禾埕揭牌 建築師：最好的Live House"></div><p align="center"><em>客委會補助4.6億！造價6.1億竹東大禾埕揭牌 建築師：最好的Live House</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-25-1-2.webp?w=800&ssl=1&quality=70" alt="客委會補助4.6億！造價6.1億竹東大禾埕揭牌 建築師：最好的Live House"></div><p align="center"><em>客委會補助4.6億！造價6.1億竹東大禾埕揭牌 建築師：最好的Live House</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-24-2-1.webp&q=75" alt="法語街道藏著客家粢粑 14學生跨海尋訪大溪地客庄"></div><p align="center"><em>法語街道藏著客家粢粑 14學生跨海尋訪大溪地客庄</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-23-20-1.webp&q=75" alt="投入詔安客語近20年 李秉承率崙背國小屢奪全國特優"></div><p align="center"><em>投入詔安客語近20年 李秉承率崙背國小屢奪全國特優</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-file-1797327997-e1797331827264.webp?w=800&ssl=1&quality=75" alt="罕見客家貔貅獅亮相 《漢獅古影、客家風華》葉佳水傳習展龍潭登場"></div><p align="center"><em>罕見客家貔貅獅亮相 《漢獅古影、客家風華》葉佳水傳習展龍潭登場</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-file-1797327997-e1797331827264.webp&q=75" alt="罕見客家貔貅獅亮相 《漢獅古影、客家風華》葉佳水傳習展龍潭登場"></div><p align="center"><em>罕見客家貔貅獅亮相 《漢獅古影、客家風華》葉佳水傳習展龍潭登場</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-file-1797321979-e1797322679615.webp&q=75" alt="泥火山豆腐乳、紅糟肉上桌 花蓮「客家釀醃曬」讓古早味重回餐桌"></div><p align="center"><em>泥火山豆腐乳、紅糟肉上桌 花蓮「客家釀醃曬」讓古早味重回餐桌</em></p>
 
@@ -3458,7 +3440,7 @@ icyball冰球樂團也把2026跨年夜獻給台中觀眾。台中市政府提供
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-emma.webp&q=75" alt="胡瓜攜Emma開車公路環島冒險 客台新節目《我的巨星阿公》開鏡"></div><p align="center"><em>胡瓜攜Emma開車公路環島冒險 客台新節目《我的巨星阿公》開鏡</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-27-316964c3-bad6-487b-a961-10f70f7932c2-1.webp&q=75" alt="玉溪米巨型穀倉耗資700萬彩繪新裝 打造花東縱谷新風景"></div><p align="center"><em>玉溪米巨型穀倉耗資700萬彩繪新裝 打造花東縱谷新風景</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-27-316964c3-bad6-487b-a961-10f70f7932c2-1.webp?w=800&ssl=1&quality=75" alt="玉溪米巨型穀倉耗資700萬彩繪新裝 打造花東縱谷新風景"></div><p align="center"><em>玉溪米巨型穀倉耗資700萬彩繪新裝 打造花東縱谷新風景</em></p>
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-01-1-4.webp?w=800&ssl=1&quality=65" alt="熟齡市場國旅趨勢調查：5成退休族偏愛平日旅遊、價值重於價格"></div><p align="center"><em>熟齡市場國旅趨勢調查：5成退休族偏愛平日旅遊、價值重於價格</em></p>
 
@@ -3476,7 +3458,7 @@ icyball冰球樂團也把2026跨年夜獻給台中觀眾。台中市政府提供
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-12-1-1.webp?w=800&ssl=1&quality=75" alt="胡瓜挑戰垂降驚喊「會不會死在這裡」 小禎吐槽：救人反被救"></div><p align="center"><em>胡瓜挑戰垂降驚喊「會不會死在這裡」 小禎吐槽：救人反被救</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-file-1797327997-e1797331827264.webp?w=800&ssl=1&quality=75" alt="罕見客家貔貅獅亮相 《漢獅古影、客家風華》葉佳水傳習展龍潭登場"></div><p align="center"><em>罕見客家貔貅獅亮相 《漢獅古影、客家風華》葉佳水傳習展龍潭登場</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-file-1797327997-e1797331827264.webp&q=75" alt="罕見客家貔貅獅亮相 《漢獅古影、客家風華》葉佳水傳習展龍潭登場"></div><p align="center"><em>罕見客家貔貅獅亮相 《漢獅古影、客家風華》葉佳水傳習展龍潭登場</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-1-2.webp&q=30" alt="解決新竹塞車！經國大橋將增匝道、汽機車分流 拚2029年8月完工"></div><p align="center"><em>解決新竹塞車！經國大橋將增匝道、汽機車分流 拚2029年8月完工</em></p>
 
@@ -3556,7 +3538,7 @@ icyball冰球樂團也把2026跨年夜獻給台中觀眾。台中市政府提供
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-02-2026-1-1.webp&q=75" alt="徐彩雲／當城市轉身之後"></div><p align="center"><em>徐彩雲／當城市轉身之後</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-file-1797327997-e1797331827264.webp?w=800&ssl=1&quality=75" alt="罕見客家貔貅獅亮相 《漢獅古影、客家風華》葉佳水傳習展龍潭登場"></div><p align="center"><em>罕見客家貔貅獅亮相 《漢獅古影、客家風華》葉佳水傳習展龍潭登場</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-file-1797327997-e1797331827264.webp&q=75" alt="罕見客家貔貅獅亮相 《漢獅古影、客家風華》葉佳水傳習展龍潭登場"></div><p align="center"><em>罕見客家貔貅獅亮相 《漢獅古影、客家風華》葉佳水傳習展龍潭登場</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-file-1797321979-e1797322679615.webp&q=75" alt="泥火山豆腐乳、紅糟肉上桌 花蓮「客家釀醃曬」讓古早味重回餐桌"></div><p align="center"><em>泥火山豆腐乳、紅糟肉上桌 花蓮「客家釀醃曬」讓古早味重回餐桌</em></p>
 
@@ -3634,7 +3616,7 @@ icyball冰球樂團也把2026跨年夜獻給台中觀眾。台中市政府提供
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/social-cover-1797330091424.webp?w=800&ssl=1&quality=75" alt="【錯誤】川普下令將梁傑財案涉案3名青少年的父母驅逐出境？虛構內容！訊息源自X假資訊帳號"></div><p align="center"><em>【錯誤】川普下令將梁傑財案涉案3名青少年的父母驅逐出境？虛構內容！訊息源自X假資訊帳號</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-file-1797324143.webp&q=75" alt="鰲鼓濕地「繽紛綠耶誕」登場！免費植物卡片DIY、欣賞冬候鳥"></div><p align="center"><em>鰲鼓濕地「繽紛綠耶誕」登場！免費植物卡片DIY、欣賞冬候鳥</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-file-1797324143.webp?w=800&ssl=1&quality=75" alt="鰲鼓濕地「繽紛綠耶誕」登場！免費植物卡片DIY、欣賞冬候鳥"></div><p align="center"><em>鰲鼓濕地「繽紛綠耶誕」登場！免費植物卡片DIY、欣賞冬候鳥</em></p>
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/social-cover-1797242021322.webp?w=800&ssl=1&quality=75" alt="【誤導】網傳勞動部「一站式服務」教壞移工？欺負雇主鼓勵逃跑？曲解描述！實為法令與權益講習"></div><p align="center"><em>【誤導】網傳勞動部「一站式服務」教壞移工？欺負雇主鼓勵逃跑？曲解描述！實為法令與權益講習</em></p>
 
@@ -3728,7 +3710,7 @@ icyball冰球樂團也把2026跨年夜獻給台中觀眾。台中市政府提供
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/social-cover-1797330091424.webp?w=800&ssl=1&quality=75" alt="【錯誤】川普下令將梁傑財案涉案3名青少年的父母驅逐出境？虛構內容！訊息源自X假資訊帳號"></div><p align="center"><em>【錯誤】川普下令將梁傑財案涉案3名青少年的父母驅逐出境？虛構內容！訊息源自X假資訊帳號</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-file-1797324143.webp&q=75" alt="鰲鼓濕地「繽紛綠耶誕」登場！免費植物卡片DIY、欣賞冬候鳥"></div><p align="center"><em>鰲鼓濕地「繽紛綠耶誕」登場！免費植物卡片DIY、欣賞冬候鳥</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-file-1797324143.webp?w=800&ssl=1&quality=75" alt="鰲鼓濕地「繽紛綠耶誕」登場！免費植物卡片DIY、欣賞冬候鳥"></div><p align="center"><em>鰲鼓濕地「繽紛綠耶誕」登場！免費植物卡片DIY、欣賞冬候鳥</em></p>
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/social-cover-1797242021322.webp?w=800&ssl=1&quality=75" alt="【誤導】網傳勞動部「一站式服務」教壞移工？欺負雇主鼓勵逃跑？曲解描述！實為法令與權益講習"></div><p align="center"><em>【誤導】網傳勞動部「一站式服務」教壞移工？欺負雇主鼓勵逃跑？曲解描述！實為法令與權益講習</em></p>
 
@@ -3778,9 +3760,9 @@ icyball冰球樂團也把2026跨年夜獻給台中觀眾。台中市政府提供
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/social-cover-1797330091424.webp?w=800&ssl=1&quality=75" alt="【錯誤】川普下令將梁傑財案涉案3名青少年的父母驅逐出境？虛構內容！訊息源自X假資訊帳號"></div><p align="center"><em>【錯誤】川普下令將梁傑財案涉案3名青少年的父母驅逐出境？虛構內容！訊息源自X假資訊帳號</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-file-1797327997-e1797331827264.webp?w=800&ssl=1&quality=75" alt="罕見客家貔貅獅亮相 《漢獅古影、客家風華》葉佳水傳習展龍潭登場"></div><p align="center"><em>罕見客家貔貅獅亮相 《漢獅古影、客家風華》葉佳水傳習展龍潭登場</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-file-1797327997-e1797331827264.webp&q=75" alt="罕見客家貔貅獅亮相 《漢獅古影、客家風華》葉佳水傳習展龍潭登場"></div><p align="center"><em>罕見客家貔貅獅亮相 《漢獅古影、客家風華》葉佳水傳習展龍潭登場</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-file-1797324143.webp&q=75" alt="鰲鼓濕地「繽紛綠耶誕」登場！免費植物卡片DIY、欣賞冬候鳥"></div><p align="center"><em>鰲鼓濕地「繽紛綠耶誕」登場！免費植物卡片DIY、欣賞冬候鳥</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-file-1797324143.webp?w=800&ssl=1&quality=75" alt="鰲鼓濕地「繽紛綠耶誕」登場！免費植物卡片DIY、欣賞冬候鳥"></div><p align="center"><em>鰲鼓濕地「繽紛綠耶誕」登場！免費植物卡片DIY、欣賞冬候鳥</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-file-1797321979-e1797322679615.webp&q=75" alt="泥火山豆腐乳、紅糟肉上桌 花蓮「客家釀醃曬」讓古早味重回餐桌"></div><p align="center"><em>泥火山豆腐乳、紅糟肉上桌 花蓮「客家釀醃曬」讓古早味重回餐桌</em></p>
 
@@ -3788,7 +3770,7 @@ icyball冰球樂團也把2026跨年夜獻給台中觀眾。台中市政府提供
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-20261114-1.webp&q=45" alt="教召新制1年1次14天 卓榮泰：機制應公平隨機、不偏頗"></div><p align="center"><em>教召新制1年1次14天 卓榮泰：機制應公平隨機、不偏頗</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-2026-1-1.webp&q=75" alt="蕭秀琴／阿婆冇欠錢使，她們就是客家"></div><p align="center"><em>蕭秀琴／阿婆冇欠錢使，她們就是客家</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-2026-1-1.webp?w=800&ssl=1&quality=75" alt="蕭秀琴／阿婆冇欠錢使，她們就是客家"></div><p align="center"><em>蕭秀琴／阿婆冇欠錢使，她們就是客家</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-2026-1.webp&q=75" alt="楊國鑫／《家在九芎林》：徐仁修筆下的童年與故鄉"></div><p align="center"><em>楊國鑫／《家在九芎林》：徐仁修筆下的童年與故鄉</em></p>
 
@@ -3812,13 +3794,13 @@ icyball冰球樂團也把2026跨年夜獻給台中觀眾。台中市政府提供
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2Fsocial-cover-1796873922062.webp&q=75" alt="【查證】網傳LINE「相簿項目資訊」與「聊天室資訊」設定沒關個資外洩？比對官方條款與實際影響"></div><p align="center"><em>【查證】網傳LINE「相簿項目資訊」與「聊天室資訊」設定沒關個資外洩？比對官方條款與實際影響</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-932227878-1509337401392739-5894762367084048179-n.webp?w=800&ssl=1&quality=75" alt="補水如廁免煩惱！高雄「友善跑步地圖」推薦路線一次看"></div><p align="center"><em>補水如廁免煩惱！高雄「友善跑步地圖」推薦路線一次看</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-932227878-1509337401392739-5894762367084048179-n.webp&q=75" alt="補水如廁免煩惱！高雄「友善跑步地圖」推薦路線一次看"></div><p align="center"><em>補水如廁免煩惱！高雄「友善跑步地圖」推薦路線一次看</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-2kobeshinrin.webp&q=30" alt="高雄直飛神戶明元旦開航 市民免費遊萌黃之館、風見雞之館等4景點"></div><p align="center"><em>高雄直飛神戶明元旦開航 市民免費遊萌黃之館、風見雞之館等4景點</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-file-1796897054.webp&q=75" alt="山邊媽祖12/12淡水老街遶境開放鑽轎腳 交通管制一次看"></div><p align="center"><em>山邊媽祖12/12淡水老街遶境開放鑽轎腳 交通管制一次看</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-led-1.webp&q=75" alt="北捷閘門新增紅綠通行燈 國父紀念館站、市政府站啟用"></div><p align="center"><em>北捷閘門新增紅綠通行燈 國父紀念館站、市政府站啟用</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-led-1.webp?w=800&ssl=1&quality=75" alt="北捷閘門新增紅綠通行燈 國父紀念館站、市政府站啟用"></div><p align="center"><em>北捷閘門新增紅綠通行燈 國父紀念館站、市政府站啟用</em></p>
 
 
 ---
@@ -3826,7 +3808,7 @@ icyball冰球樂團也把2026跨年夜獻給台中觀眾。台中市政府提供
 
 *2026-12-09 18:11｜簡琬真*
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-fb.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-fb.webp&q=75"></div>
 
 【生活中心／綜合報導】「坐上救護車，就是急救的開始！」最近進入中風高風險期，醫師提醒，一旦出現臉歪嘴斜、單側無力或口齒不清，應立即撥打119，把握4.5小時黃金搶救時間，而非選擇休息觀望、自駕送醫、猶豫治療等常見NG行為，逾8成溶栓患者都是靠救護車救回來的。
 
@@ -3842,7 +3824,7 @@ icyball冰球樂團也把2026跨年夜獻給台中觀眾。台中市政府提供
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-08-1.webp?w=800&ssl=1&quality=75" alt="今晚變天！兩波鋒面接力報到 週四北台灣明顯轉涼"></div><p align="center"><em>今晚變天！兩波鋒面接力報到 週四北台灣明顯轉涼</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-37f2ae61708946c7425d669cedb35d10m.webp&q=75" alt="2027年健康幣擴大兌換通路 有望納入旅宿業、連鎖店"></div><p align="center"><em>2027年健康幣擴大兌換通路 有望納入旅宿業、連鎖店</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-37f2ae61708946c7425d669cedb35d10m.webp?w=800&ssl=1&quality=75" alt="2027年健康幣擴大兌換通路 有望納入旅宿業、連鎖店"></div><p align="center"><em>2027年健康幣擴大兌換通路 有望納入旅宿業、連鎖店</em></p>
 
 對於中風患者常見的NG行為，衛生福利部雙和醫院神經內科顧問醫師陳龍指出，以下3種行為最容易耽誤搶救時機，首先是「休息觀望」，逾6成患者發作當下未認出是中風，約25%決定先休息或睡一覺。
 
@@ -3862,11 +3844,11 @@ icyball冰球樂團也把2026跨年夜獻給台中觀眾。台中市政府提供
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-1-3.webp&q=75" alt="收冬戲巡演抵竹東！景勝戲劇團《丹墀月》12日展忠義"></div><p align="center"><em>收冬戲巡演抵竹東！景勝戲劇團《丹墀月》12日展忠義</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-27-2026-1.webp&q=75" alt="超強聖嬰發威到明年春！台灣冬季偏濕暖、慎防極端天氣"></div><p align="center"><em>超強聖嬰發威到明年春！台灣冬季偏濕暖、慎防極端天氣</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-27-2026-1.webp?w=800&ssl=1&quality=75" alt="超強聖嬰發威到明年春！台灣冬季偏濕暖、慎防極端天氣"></div><p align="center"><em>超強聖嬰發威到明年春！台灣冬季偏濕暖、慎防極端天氣</em></p>
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/01/2026-01-20-dsc05750.webp?w=800&ssl=1&quality=75" alt="投票日晴朗 下週氣溫逐日上升、首波大陸冷氣團還得等"></div><p align="center"><em>投票日晴朗 下週氣溫逐日上升、首波大陸冷氣團還得等</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2025%2F03%2F2025-03-13-.webp&q=75" alt="明後兩天偏濕涼 11/28投票日天氣穩定、早晚乾涼"></div><p align="center"><em>明後兩天偏濕涼 11/28投票日天氣穩定、早晚乾涼</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2025/03/2025-03-13-.webp?w=800&ssl=1&quality=75" alt="明後兩天偏濕涼 11/28投票日天氣穩定、早晚乾涼"></div><p align="center"><em>明後兩天偏濕涼 11/28投票日天氣穩定、早晚乾涼</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2023%2F12%2FA0001852.jpg&q=75" alt="降溫有感！本週四至週六最冷 北部最低溫下探14°C"></div><p align="center"><em>降溫有感！本週四至週六最冷 北部最低溫下探14°C</em></p>
 
@@ -3882,7 +3864,7 @@ icyball冰球樂團也把2026跨年夜獻給台中觀眾。台中市政府提供
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/social-cover-1797330091424.webp?w=800&ssl=1&quality=75" alt="【錯誤】川普下令將梁傑財案涉案3名青少年的父母驅逐出境？虛構內容！訊息源自X假資訊帳號"></div><p align="center"><em>【錯誤】川普下令將梁傑財案涉案3名青少年的父母驅逐出境？虛構內容！訊息源自X假資訊帳號</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-file-1797324143.webp&q=75" alt="鰲鼓濕地「繽紛綠耶誕」登場！免費植物卡片DIY、欣賞冬候鳥"></div><p align="center"><em>鰲鼓濕地「繽紛綠耶誕」登場！免費植物卡片DIY、欣賞冬候鳥</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-file-1797324143.webp?w=800&ssl=1&quality=75" alt="鰲鼓濕地「繽紛綠耶誕」登場！免費植物卡片DIY、欣賞冬候鳥"></div><p align="center"><em>鰲鼓濕地「繽紛綠耶誕」登場！免費植物卡片DIY、欣賞冬候鳥</em></p>
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/social-cover-1797242021322.webp?w=800&ssl=1&quality=75" alt="【誤導】網傳勞動部「一站式服務」教壞移工？欺負雇主鼓勵逃跑？曲解描述！實為法令與權益講習"></div><p align="center"><em>【誤導】網傳勞動部「一站式服務」教壞移工？欺負雇主鼓勵逃跑？曲解描述！實為法令與權益講習</em></p>
 
@@ -3930,7 +3912,7 @@ icyball冰球樂團也把2026跨年夜獻給台中觀眾。台中市政府提供
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-11-ke-feng-mian-2026-chuan-cheng-shao-shu-qiang-tou-ke-wei-hui.webp&q=75" alt="傳承少數腔頭！客委會培訓幼幼闖通關師資 助饒平、詔安代代傳"></div><p align="center"><em>傳承少數腔頭！客委會培訓幼幼闖通關師資 助饒平、詔安代代傳</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-25-1-2.webp&q=75" alt="客委會補助4.6億！造價6.1億竹東大禾埕揭牌 建築師：最好的Live House"></div><p align="center"><em>客委會補助4.6億！造價6.1億竹東大禾埕揭牌 建築師：最好的Live House</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-25-1-2.webp?w=800&ssl=1&quality=70" alt="客委會補助4.6億！造價6.1億竹東大禾埕揭牌 建築師：最好的Live House"></div><p align="center"><em>客委會補助4.6億！造價6.1億竹東大禾埕揭牌 建築師：最好的Live House</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-14-1-1.webp&q=75" alt="《野蓮鳥歸來吔》畫下美濃野蓮田共好 水雉從「害鳥」變生態明星"></div><p align="center"><em>《野蓮鳥歸來吔》畫下美濃野蓮田共好 水雉從「害鳥」變生態明星</em></p>
 
@@ -3942,7 +3924,7 @@ icyball冰球樂團也把2026跨年夜獻給台中觀眾。台中市政府提供
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-2026-1.webp&q=75" alt="羅世宏／當母語走上大銀幕：語言復振影展的可貴"></div><p align="center"><em>羅世宏／當母語走上大銀幕：語言復振影展的可貴</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-hak-1.webp&q=75" alt="向盛言／從「畫圈」到「破圈」：讓世界走進客庄"></div><p align="center"><em>向盛言／從「畫圈」到「破圈」：讓世界走進客庄</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-hak-1.webp?w=800&ssl=1&quality=70" alt="向盛言／從「畫圈」到「破圈」：讓世界走進客庄"></div><p align="center"><em>向盛言／從「畫圈」到「破圈」：讓世界走進客庄</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-2027fb.webp&q=75" alt="台中跨年水湳登場 美秀集團「跨後第一唱」預告新年充滿搖滾"></div><p align="center"><em>台中跨年水湳登場 美秀集團「跨後第一唱」預告新年充滿搖滾</em></p>
 
@@ -3962,7 +3944,7 @@ icyball冰球樂團也把2026跨年夜獻給台中觀眾。台中市政府提供
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-117923.webp&q=75" alt="台灣11月新生兒7923人 總人口連35個月負成長"></div><p align="center"><em>台灣11月新生兒7923人 總人口連35個月負成長</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-1.webp?w=800&ssl=1&quality=75" alt="世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」"></div><p align="center"><em>世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-1.webp&q=75" alt="世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」"></div><p align="center"><em>世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-11.webp&q=75" alt="卓揆：11度不副署擋下立院1兆違憲支出 行政部門不能將錯就錯"></div><p align="center"><em>卓揆：11度不副署擋下立院1兆違憲支出 行政部門不能將錯就錯</em></p>
 
@@ -4070,7 +4052,7 @@ icyball冰球樂團也把2026跨年夜獻給台中觀眾。台中市政府提供
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-117923.webp&q=75" alt="台灣11月新生兒7923人 總人口連35個月負成長"></div><p align="center"><em>台灣11月新生兒7923人 總人口連35個月負成長</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-1.webp?w=800&ssl=1&quality=75" alt="世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」"></div><p align="center"><em>世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-1.webp&q=75" alt="世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」"></div><p align="center"><em>世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-11.webp&q=75" alt="卓揆：11度不副署擋下立院1兆違憲支出 行政部門不能將錯就錯"></div><p align="center"><em>卓揆：11度不副署擋下立院1兆違憲支出 行政部門不能將錯就錯</em></p>
 
@@ -4114,7 +4096,7 @@ icyball冰球樂團也把2026跨年夜獻給台中觀眾。台中市政府提供
 
 立法院大洗牌59人連任、54人新任 國民黨新人增加最多
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-1.webp?w=800&ssl=1&quality=75" alt="世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」"></div><p align="center"><em>世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-1.webp&q=75" alt="世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」"></div><p align="center"><em>世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-11.webp&q=75" alt="卓揆：11度不副署擋下立院1兆違憲支出 行政部門不能將錯就錯"></div><p align="center"><em>卓揆：11度不副署擋下立院1兆違憲支出 行政部門不能將錯就錯</em></p>
 
@@ -4318,7 +4300,7 @@ icyball冰球樂團也把2026跨年夜獻給台中觀眾。台中市政府提供
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-117923.webp&q=75" alt="台灣11月新生兒7923人 總人口連35個月負成長"></div><p align="center"><em>台灣11月新生兒7923人 總人口連35個月負成長</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-1.webp?w=800&ssl=1&quality=75" alt="世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」"></div><p align="center"><em>世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-1.webp&q=75" alt="世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」"></div><p align="center"><em>世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-11.webp&q=75" alt="卓揆：11度不副署擋下立院1兆違憲支出 行政部門不能將錯就錯"></div><p align="center"><em>卓揆：11度不副署擋下立院1兆違憲支出 行政部門不能將錯就錯</em></p>
 
@@ -4400,7 +4382,7 @@ icyball冰球樂團也把2026跨年夜獻給台中觀眾。台中市政府提供
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-117923.webp&q=75" alt="台灣11月新生兒7923人 總人口連35個月負成長"></div><p align="center"><em>台灣11月新生兒7923人 總人口連35個月負成長</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-1.webp?w=800&ssl=1&quality=75" alt="世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」"></div><p align="center"><em>世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-1.webp&q=75" alt="世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」"></div><p align="center"><em>世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-11.webp&q=75" alt="卓揆：11度不副署擋下立院1兆違憲支出 行政部門不能將錯就錯"></div><p align="center"><em>卓揆：11度不副署擋下立院1兆違憲支出 行政部門不能將錯就錯</em></p>
 
@@ -4478,7 +4460,7 @@ icyball冰球樂團也把2026跨年夜獻給台中觀眾。台中市政府提供
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-47.webp&q=75" alt="美麗島47週年 蕭美琴：台灣人將自由民主抱更緊"></div><p align="center"><em>美麗島47週年 蕭美琴：台灣人將自由民主抱更緊</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-1.webp?w=800&ssl=1&quality=75" alt="世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」"></div><p align="center"><em>世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-1.webp&q=75" alt="世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」"></div><p align="center"><em>世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-11.webp&q=75" alt="卓揆：11度不副署擋下立院1兆違憲支出 行政部門不能將錯就錯"></div><p align="center"><em>卓揆：11度不副署擋下立院1兆違憲支出 行政部門不能將錯就錯</em></p>
 
@@ -4520,7 +4502,7 @@ icyball冰球樂團也把2026跨年夜獻給台中觀眾。台中市政府提供
 
 國防部指出，藉由縮短訓練間隔、維持穩定編組，可使後備軍人持續精熟軍事專長、編制武器、裝備操作及戰時任務，建立團隊默契，進而延續訓練成果，持續成長後備部隊戰力，期盼國人共同支持後備戰力提升，以展現自我防衛決心，共同守護國家安全。
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-fb.webp?w=800&ssl=1&quality=75" alt="搶救腦中風就打119！醫師：觀望、自駕送醫都是NG行為"></div><p align="center"><em>搶救腦中風就打119！醫師：觀望、自駕送醫都是NG行為</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-fb.webp&q=75" alt="搶救腦中風就打119！醫師：觀望、自駕送醫都是NG行為"></div><p align="center"><em>搶救腦中風就打119！醫師：觀望、自駕送醫都是NG行為</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-file-1796897054.webp&q=75" alt="山邊媽祖12/12淡水老街遶境開放鑽轎腳 交通管制一次看"></div><p align="center"><em>山邊媽祖12/12淡水老街遶境開放鑽轎腳 交通管制一次看</em></p>
 
@@ -4552,7 +4534,7 @@ icyball冰球樂團也把2026跨年夜獻給台中觀眾。台中市政府提供
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-117923.webp&q=75" alt="台灣11月新生兒7923人 總人口連35個月負成長"></div><p align="center"><em>台灣11月新生兒7923人 總人口連35個月負成長</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-1.webp?w=800&ssl=1&quality=75" alt="世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」"></div><p align="center"><em>世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-1.webp&q=75" alt="世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」"></div><p align="center"><em>世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-11.webp&q=75" alt="卓揆：11度不副署擋下立院1兆違憲支出 行政部門不能將錯就錯"></div><p align="center"><em>卓揆：11度不副署擋下立院1兆違憲支出 行政部門不能將錯就錯</em></p>
 
@@ -4962,7 +4944,7 @@ icyball冰球樂團也把2026跨年夜獻給台中觀眾。台中市政府提供
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-1-2.webp&q=30" alt="解決新竹塞車！經國大橋將增匝道、汽機車分流 拚2029年8月完工"></div><p align="center"><em>解決新竹塞車！經國大橋將增匝道、汽機車分流 拚2029年8月完工</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-2026-1-1.webp&q=75" alt="蕭秀琴／阿婆冇欠錢使，她們就是客家"></div><p align="center"><em>蕭秀琴／阿婆冇欠錢使，她們就是客家</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-2026-1-1.webp?w=800&ssl=1&quality=75" alt="蕭秀琴／阿婆冇欠錢使，她們就是客家"></div><p align="center"><em>蕭秀琴／阿婆冇欠錢使，她們就是客家</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-2026-1.webp&q=75" alt="楊國鑫／《家在九芎林》：徐仁修筆下的童年與故鄉"></div><p align="center"><em>楊國鑫／《家在九芎林》：徐仁修筆下的童年與故鄉</em></p>
 
@@ -4974,7 +4956,7 @@ icyball冰球樂團也把2026跨年夜獻給台中觀眾。台中市政府提供
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-26-2026-12-1-1-0.webp&q=75" alt="酒釀龍蝦、柿餅鵝湯上桌！煙波滿月樓頂級客家菜 12/1 開吃"></div><p align="center"><em>酒釀龍蝦、柿餅鵝湯上桌！煙波滿月樓頂級客家菜 12/1 開吃</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-25-1-2.webp&q=75" alt="客委會補助4.6億！造價6.1億竹東大禾埕揭牌 建築師：最好的Live House"></div><p align="center"><em>客委會補助4.6億！造價6.1億竹東大禾埕揭牌 建築師：最好的Live House</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-25-1-2.webp?w=800&ssl=1&quality=70" alt="客委會補助4.6億！造價6.1億竹東大禾埕揭牌 建築師：最好的Live House"></div><p align="center"><em>客委會補助4.6億！造價6.1億竹東大禾埕揭牌 建築師：最好的Live House</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-25-81-1.webp&q=75" alt="台鐵12/29起微調81列次時刻 新竹六家站班次配合轉乘高鐵"></div><p align="center"><em>台鐵12/29起微調81列次時刻 新竹六家站班次配合轉乘高鐵</em></p>
 
@@ -5142,13 +5124,13 @@ icyball冰球樂團也把2026跨年夜獻給台中觀眾。台中市政府提供
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-03-artpic150550-1920.webp&q=70" alt="季節限定！阿里山賞楓列車11/17開放訂票"></div><p align="center"><em>季節限定！阿里山賞楓列車11/17開放訂票</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-03-2026-1.webp?w=800&ssl=1&quality=60" alt="尋找貓裏紅：從古圳到山城甜點的風味旅行"></div><p align="center"><em>尋找貓裏紅：從古圳到山城甜點的風味旅行</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-03-2026-1.webp&q=55" alt="尋找貓裏紅：從古圳到山城甜點的風味旅行"></div><p align="center"><em>尋找貓裏紅：從古圳到山城甜點的風味旅行</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-02-11-6.webp&q=75" alt="台灣國際旅展11/6登場 客委會推百條遊程、伴手禮、絹印體驗"></div><p align="center"><em>台灣國際旅展11/6登場 客委會推百條遊程、伴手禮、絹印體驗</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-22-2026-1-0-1.webp&q=70" alt="龍潭茶路行旅：跨越山城歲月，走讀市場與茶園的百味日常"></div><p align="center"><em>龍潭茶路行旅：跨越山城歲月，走讀市場與茶園的百味日常</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/10/2026-10-22-2026-1-1.webp?w=800&ssl=1&quality=60" alt="南國水路尋香去：美濃早市、柴燒麻油與百年水圳慢旅"></div><p align="center"><em>南國水路尋香去：美濃早市、柴燒麻油與百年水圳慢旅</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-22-2026-1-1.webp&q=70" alt="南國水路尋香去：美濃早市、柴燒麻油與百年水圳慢旅"></div><p align="center"><em>南國水路尋香去：美濃早市、柴燒麻油與百年水圳慢旅</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-20-file-1792482476.webp&q=75" alt="從異鄉到家鄉 屏東內埔「阿萍早餐店」屹立三十年的用心美味"></div><p align="center"><em>從異鄉到家鄉 屏東內埔「阿萍早餐店」屹立三十年的用心美味</em></p>
 
@@ -5222,7 +5204,7 @@ icyball冰球樂團也把2026跨年夜獻給台中觀眾。台中市政府提供
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-26-1-4.webp&q=75" alt="伯公照護站用繪本陪伴長輩 86歲阿公愛上變裝秀找回笑容"></div><p align="center"><em>伯公照護站用繪本陪伴長輩 86歲阿公愛上變裝秀找回笑容</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-25-1-2.webp&q=75" alt="客委會補助4.6億！造價6.1億竹東大禾埕揭牌 建築師：最好的Live House"></div><p align="center"><em>客委會補助4.6億！造價6.1億竹東大禾埕揭牌 建築師：最好的Live House</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-25-1-2.webp?w=800&ssl=1&quality=70" alt="客委會補助4.6億！造價6.1億竹東大禾埕揭牌 建築師：最好的Live House"></div><p align="center"><em>客委會補助4.6億！造價6.1億竹東大禾埕揭牌 建築師：最好的Live House</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-24-2-1.webp&q=75" alt="法語街道藏著客家粢粑 14學生跨海尋訪大溪地客庄"></div><p align="center"><em>法語街道藏著客家粢粑 14學生跨海尋訪大溪地客庄</em></p>
 
@@ -5332,7 +5314,7 @@ icyball冰球樂團也把2026跨年夜獻給台中觀眾。台中市政府提供
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-file-1797321979-e1797322679615.webp&q=75" alt="泥火山豆腐乳、紅糟肉上桌 花蓮「客家釀醃曬」讓古早味重回餐桌"></div><p align="center"><em>泥火山豆腐乳、紅糟肉上桌 花蓮「客家釀醃曬」讓古早味重回餐桌</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-2026-1-1.webp&q=75" alt="蕭秀琴／阿婆冇欠錢使，她們就是客家"></div><p align="center"><em>蕭秀琴／阿婆冇欠錢使，她們就是客家</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-2026-1-1.webp?w=800&ssl=1&quality=75" alt="蕭秀琴／阿婆冇欠錢使，她們就是客家"></div><p align="center"><em>蕭秀琴／阿婆冇欠錢使，她們就是客家</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-1-3.webp&q=75" alt="收冬戲巡演抵竹東！景勝戲劇團《丹墀月》12日展忠義"></div><p align="center"><em>收冬戲巡演抵竹東！景勝戲劇團《丹墀月》12日展忠義</em></p>
 
@@ -5350,7 +5332,7 @@ icyball冰球樂團也把2026跨年夜獻給台中觀眾。台中市政府提供
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-27-1-2.webp&q=75" alt="台東選戰倒數！吳秀華感性告白選民 陳瑩感謝蔡英文、沈伯洋相挺"></div><p align="center"><em>台東選戰倒數！吳秀華感性告白選民 陳瑩感謝蔡英文、沈伯洋相挺</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-file-1797327997-e1797331827264.webp?w=800&ssl=1&quality=75" alt="罕見客家貔貅獅亮相 《漢獅古影、客家風華》葉佳水傳習展龍潭登場"></div><p align="center"><em>罕見客家貔貅獅亮相 《漢獅古影、客家風華》葉佳水傳習展龍潭登場</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-file-1797327997-e1797331827264.webp&q=75" alt="罕見客家貔貅獅亮相 《漢獅古影、客家風華》葉佳水傳習展龍潭登場"></div><p align="center"><em>罕見客家貔貅獅亮相 《漢獅古影、客家風華》葉佳水傳習展龍潭登場</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-1-2.webp&q=30" alt="解決新竹塞車！經國大橋將增匝道、汽機車分流 拚2029年8月完工"></div><p align="center"><em>解決新竹塞車！經國大橋將增匝道、汽機車分流 拚2029年8月完工</em></p>
 
@@ -5438,7 +5420,7 @@ Marcus特別感謝太太的支持，在國外做事業大起大落，依舊陪�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2025%2F10%2F2025-10-02-wen1.webp&q=65" alt="乾旱加風災 文旦產量平均減少逾3成、果品依舊佳"></div><p align="center"><em>乾旱加風災 文旦產量平均減少逾3成、果品依舊佳</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-file-1797327997-e1797331827264.webp?w=800&ssl=1&quality=75" alt="罕見客家貔貅獅亮相 《漢獅古影、客家風華》葉佳水傳習展龍潭登場"></div><p align="center"><em>罕見客家貔貅獅亮相 《漢獅古影、客家風華》葉佳水傳習展龍潭登場</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-file-1797327997-e1797331827264.webp&q=75" alt="罕見客家貔貅獅亮相 《漢獅古影、客家風華》葉佳水傳習展龍潭登場"></div><p align="center"><em>罕見客家貔貅獅亮相 《漢獅古影、客家風華》葉佳水傳習展龍潭登場</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-file-1797321979-e1797322679615.webp&q=75" alt="泥火山豆腐乳、紅糟肉上桌 花蓮「客家釀醃曬」讓古早味重回餐桌"></div><p align="center"><em>泥火山豆腐乳、紅糟肉上桌 花蓮「客家釀醃曬」讓古早味重回餐桌</em></p>
 
@@ -5508,11 +5490,11 @@ Marcus特別感謝太太的支持，在國外做事業大起大落，依舊陪�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-01-file-1796113133.webp&q=75" alt="竹縣東興圳光藝節12/5登場 9光影藝術裝置水光交織"></div><p align="center"><em>竹縣東興圳光藝節12/5登場 9光影藝術裝置水光交織</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-01-c6d1ba2a-d4bd-4dad-ac69-0af45f9e167b.webp&q=75" alt="新竹縣推4場客家藝文展演 客家方口獅、花鼓等週末接力登場"></div><p align="center"><em>新竹縣推4場客家藝文展演 客家方口獅、花鼓等週末接力登場</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-01-c6d1ba2a-d4bd-4dad-ac69-0af45f9e167b.webp?w=800&ssl=1&quality=75" alt="新竹縣推4場客家藝文展演 客家方口獅、花鼓等週末接力登場"></div><p align="center"><em>新竹縣推4場客家藝文展演 客家方口獅、花鼓等週末接力登場</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-26-2026-12-1-1-0.webp&q=75" alt="酒釀龍蝦、柿餅鵝湯上桌！煙波滿月樓頂級客家菜 12/1 開吃"></div><p align="center"><em>酒釀龍蝦、柿餅鵝湯上桌！煙波滿月樓頂級客家菜 12/1 開吃</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-25-1-2.webp&q=75" alt="客委會補助4.6億！造價6.1億竹東大禾埕揭牌 建築師：最好的Live House"></div><p align="center"><em>客委會補助4.6億！造價6.1億竹東大禾埕揭牌 建築師：最好的Live House</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-25-1-2.webp?w=800&ssl=1&quality=70" alt="客委會補助4.6億！造價6.1億竹東大禾埕揭牌 建築師：最好的Live House"></div><p align="center"><em>客委會補助4.6億！造價6.1億竹東大禾埕揭牌 建築師：最好的Live House</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-25-81-1.webp&q=75" alt="台鐵12/29起微調81列次時刻 新竹六家站班次配合轉乘高鐵"></div><p align="center"><em>台鐵12/29起微調81列次時刻 新竹六家站班次配合轉乘高鐵</em></p>
 
@@ -5600,7 +5582,7 @@ Marcus特別感謝太太的支持，在國外做事業大起大落，依舊陪�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-file-1797321979-e1797322679615.webp&q=75" alt="泥火山豆腐乳、紅糟肉上桌 花蓮「客家釀醃曬」讓古早味重回餐桌"></div><p align="center"><em>泥火山豆腐乳、紅糟肉上桌 花蓮「客家釀醃曬」讓古早味重回餐桌</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-2026-1-1.webp&q=75" alt="蕭秀琴／阿婆冇欠錢使，她們就是客家"></div><p align="center"><em>蕭秀琴／阿婆冇欠錢使，她們就是客家</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-2026-1-1.webp?w=800&ssl=1&quality=75" alt="蕭秀琴／阿婆冇欠錢使，她們就是客家"></div><p align="center"><em>蕭秀琴／阿婆冇欠錢使，她們就是客家</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-1-3.webp&q=75" alt="收冬戲巡演抵竹東！景勝戲劇團《丹墀月》12日展忠義"></div><p align="center"><em>收冬戲巡演抵竹東！景勝戲劇團《丹墀月》12日展忠義</em></p>
 
@@ -5868,7 +5850,7 @@ Marcus特別感謝太太的支持，在國外做事業大起大落，依舊陪�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-file-1797321979-e1797322679615.webp&q=75" alt="泥火山豆腐乳、紅糟肉上桌 花蓮「客家釀醃曬」讓古早味重回餐桌"></div><p align="center"><em>泥火山豆腐乳、紅糟肉上桌 花蓮「客家釀醃曬」讓古早味重回餐桌</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-2026-1-1.webp&q=75" alt="蕭秀琴／阿婆冇欠錢使，她們就是客家"></div><p align="center"><em>蕭秀琴／阿婆冇欠錢使，她們就是客家</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-2026-1-1.webp?w=800&ssl=1&quality=75" alt="蕭秀琴／阿婆冇欠錢使，她們就是客家"></div><p align="center"><em>蕭秀琴／阿婆冇欠錢使，她們就是客家</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-14-1-1.webp&q=75" alt="《野蓮鳥歸來吔》畫下美濃野蓮田共好 水雉從「害鳥」變生態明星"></div><p align="center"><em>《野蓮鳥歸來吔》畫下美濃野蓮田共好 水雉從「害鳥」變生態明星</em></p>
 
@@ -5884,7 +5866,7 @@ Marcus特別感謝太太的支持，在國外做事業大起大落，依舊陪�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-2026-1.webp&q=75" alt="羅世宏／當母語走上大銀幕：語言復振影展的可貴"></div><p align="center"><em>羅世宏／當母語走上大銀幕：語言復振影展的可貴</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-hak-1.webp&q=75" alt="向盛言／從「畫圈」到「破圈」：讓世界走進客庄"></div><p align="center"><em>向盛言／從「畫圈」到「破圈」：讓世界走進客庄</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-hak-1.webp?w=800&ssl=1&quality=70" alt="向盛言／從「畫圈」到「破圈」：讓世界走進客庄"></div><p align="center"><em>向盛言／從「畫圈」到「破圈」：讓世界走進客庄</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-14-t-0.webp&q=75" alt="文總除夕夜節目《WE ARE》回歸 聯名總統府、中職羊年限定帽T"></div><p align="center"><em>文總除夕夜節目《WE ARE》回歸 聯名總統府、中職羊年限定帽T</em></p>
 
@@ -5970,7 +5952,7 @@ Marcus特別感謝太太的支持，在國外做事業大起大落，依舊陪�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-file-1797321979-e1797322679615.webp&q=75" alt="泥火山豆腐乳、紅糟肉上桌 花蓮「客家釀醃曬」讓古早味重回餐桌"></div><p align="center"><em>泥火山豆腐乳、紅糟肉上桌 花蓮「客家釀醃曬」讓古早味重回餐桌</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-2026-1-1.webp&q=75" alt="蕭秀琴／阿婆冇欠錢使，她們就是客家"></div><p align="center"><em>蕭秀琴／阿婆冇欠錢使，她們就是客家</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-2026-1-1.webp?w=800&ssl=1&quality=75" alt="蕭秀琴／阿婆冇欠錢使，她們就是客家"></div><p align="center"><em>蕭秀琴／阿婆冇欠錢使，她們就是客家</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-2026-1.webp&q=75" alt="楊國鑫／《家在九芎林》：徐仁修筆下的童年與故鄉"></div><p align="center"><em>楊國鑫／《家在九芎林》：徐仁修筆下的童年與故鄉</em></p>
 
@@ -5980,7 +5962,7 @@ Marcus特別感謝太太的支持，在國外做事業大起大落，依舊陪�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-2026-1.webp&q=75" alt="羅世宏／當母語走上大銀幕：語言復振影展的可貴"></div><p align="center"><em>羅世宏／當母語走上大銀幕：語言復振影展的可貴</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-hak-1.webp&q=75" alt="向盛言／從「畫圈」到「破圈」：讓世界走進客庄"></div><p align="center"><em>向盛言／從「畫圈」到「破圈」：讓世界走進客庄</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-hak-1.webp?w=800&ssl=1&quality=70" alt="向盛言／從「畫圈」到「破圈」：讓世界走進客庄"></div><p align="center"><em>向盛言／從「畫圈」到「破圈」：讓世界走進客庄</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-1-3.webp&q=75" alt="收冬戲巡演抵竹東！景勝戲劇團《丹墀月》12日展忠義"></div><p align="center"><em>收冬戲巡演抵竹東！景勝戲劇團《丹墀月》12日展忠義</em></p>
 
@@ -5998,7 +5980,7 @@ Marcus特別感謝太太的支持，在國外做事業大起大落，依舊陪�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-117923.webp&q=75" alt="台灣11月新生兒7923人 總人口連35個月負成長"></div><p align="center"><em>台灣11月新生兒7923人 總人口連35個月負成長</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-1.webp?w=800&ssl=1&quality=75" alt="世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」"></div><p align="center"><em>世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-1.webp&q=75" alt="世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」"></div><p align="center"><em>世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-11.webp&q=75" alt="卓揆：11度不副署擋下立院1兆違憲支出 行政部門不能將錯就錯"></div><p align="center"><em>卓揆：11度不副署擋下立院1兆違憲支出 行政部門不能將錯就錯</em></p>
 
@@ -6076,7 +6058,7 @@ Marcus特別感謝太太的支持，在國外做事業大起大落，依舊陪�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-20261114-1.webp&q=45" alt="教召新制1年1次14天 卓榮泰：機制應公平隨機、不偏頗"></div><p align="center"><em>教召新制1年1次14天 卓榮泰：機制應公平隨機、不偏頗</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-2026-1-1.webp&q=75" alt="蕭秀琴／阿婆冇欠錢使，她們就是客家"></div><p align="center"><em>蕭秀琴／阿婆冇欠錢使，她們就是客家</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-2026-1-1.webp?w=800&ssl=1&quality=75" alt="蕭秀琴／阿婆冇欠錢使，她們就是客家"></div><p align="center"><em>蕭秀琴／阿婆冇欠錢使，她們就是客家</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-14-0-1.webp&q=75" alt="粄條、粄圓、米篩目全吃得到 桃園市營養午餐客家米食入菜"></div><p align="center"><em>粄條、粄圓、米篩目全吃得到 桃園市營養午餐客家米食入菜</em></p>
 
@@ -6096,7 +6078,7 @@ Marcus特別感謝太太的支持，在國外做事業大起大落，依舊陪�
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/social-cover-1797330091424.webp?w=800&ssl=1&quality=75" alt="【錯誤】川普下令將梁傑財案涉案3名青少年的父母驅逐出境？虛構內容！訊息源自X假資訊帳號"></div><p align="center"><em>【錯誤】川普下令將梁傑財案涉案3名青少年的父母驅逐出境？虛構內容！訊息源自X假資訊帳號</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-file-1797324143.webp&q=75" alt="鰲鼓濕地「繽紛綠耶誕」登場！免費植物卡片DIY、欣賞冬候鳥"></div><p align="center"><em>鰲鼓濕地「繽紛綠耶誕」登場！免費植物卡片DIY、欣賞冬候鳥</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-file-1797324143.webp?w=800&ssl=1&quality=75" alt="鰲鼓濕地「繽紛綠耶誕」登場！免費植物卡片DIY、欣賞冬候鳥"></div><p align="center"><em>鰲鼓濕地「繽紛綠耶誕」登場！免費植物卡片DIY、欣賞冬候鳥</em></p>
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/social-cover-1797242021322.webp?w=800&ssl=1&quality=75" alt="【誤導】網傳勞動部「一站式服務」教壞移工？欺負雇主鼓勵逃跑？曲解描述！實為法令與權益講習"></div><p align="center"><em>【誤導】網傳勞動部「一站式服務」教壞移工？欺負雇主鼓勵逃跑？曲解描述！實為法令與權益講習</em></p>
 
@@ -6226,7 +6208,7 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-file-1797321979-e1797322679615.webp&q=75" alt="泥火山豆腐乳、紅糟肉上桌 花蓮「客家釀醃曬」讓古早味重回餐桌"></div><p align="center"><em>泥火山豆腐乳、紅糟肉上桌 花蓮「客家釀醃曬」讓古早味重回餐桌</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-2026-1-1.webp&q=75" alt="蕭秀琴／阿婆冇欠錢使，她們就是客家"></div><p align="center"><em>蕭秀琴／阿婆冇欠錢使，她們就是客家</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-2026-1-1.webp?w=800&ssl=1&quality=75" alt="蕭秀琴／阿婆冇欠錢使，她們就是客家"></div><p align="center"><em>蕭秀琴／阿婆冇欠錢使，她們就是客家</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-14-1-1.webp&q=75" alt="《野蓮鳥歸來吔》畫下美濃野蓮田共好 水雉從「害鳥」變生態明星"></div><p align="center"><em>《野蓮鳥歸來吔》畫下美濃野蓮田共好 水雉從「害鳥」變生態明星</em></p>
 
@@ -6234,9 +6216,9 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-2026-1.webp&q=75" alt="羅世宏／當母語走上大銀幕：語言復振影展的可貴"></div><p align="center"><em>羅世宏／當母語走上大銀幕：語言復振影展的可貴</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-1.webp?w=800&ssl=1&quality=75" alt="世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」"></div><p align="center"><em>世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-1.webp&q=75" alt="世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」"></div><p align="center"><em>世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-hak-1.webp&q=75" alt="向盛言／從「畫圈」到「破圈」：讓世界走進客庄"></div><p align="center"><em>向盛言／從「畫圈」到「破圈」：讓世界走進客庄</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-hak-1.webp?w=800&ssl=1&quality=70" alt="向盛言／從「畫圈」到「破圈」：讓世界走進客庄"></div><p align="center"><em>向盛言／從「畫圈」到「破圈」：讓世界走進客庄</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-202619-fenix-1.webp&q=75" alt="桃園客家文化館整修19日重新開館 邀FEniX、羅文裕、黃子軒嗨唱"></div><p align="center"><em>桃園客家文化館整修19日重新開館 邀FEniX、羅文裕、黃子軒嗨唱</em></p>
 
@@ -6354,7 +6336,7 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F08%2F2026-08-25-2026807-1.webp&q=75" alt="義民祭參拜也能鬆一下！80位整復師免費「義整」連7年回饋鄉親"></div><p align="center"><em>義民祭參拜也能鬆一下！80位整復師免費「義整」連7年回饋鄉親</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-file-1797327997-e1797331827264.webp?w=800&ssl=1&quality=75" alt="罕見客家貔貅獅亮相 《漢獅古影、客家風華》葉佳水傳習展龍潭登場"></div><p align="center"><em>罕見客家貔貅獅亮相 《漢獅古影、客家風華》葉佳水傳習展龍潭登場</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-file-1797327997-e1797331827264.webp&q=75" alt="罕見客家貔貅獅亮相 《漢獅古影、客家風華》葉佳水傳習展龍潭登場"></div><p align="center"><em>罕見客家貔貅獅亮相 《漢獅古影、客家風華》葉佳水傳習展龍潭登場</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-14-0-1.webp&q=75" alt="粄條、粄圓、米篩目全吃得到 桃園市營養午餐客家米食入菜"></div><p align="center"><em>粄條、粄圓、米篩目全吃得到 桃園市營養午餐客家米食入菜</em></p>
 
@@ -6398,7 +6380,7 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-11-acca.webp&q=75" alt="中市客委會《貓頭鳥》獲多項國際大獎 再奪AACA最佳動畫國家優勝"></div><p align="center"><em>中市客委會《貓頭鳥》獲多項國際大獎 再奪AACA最佳動畫國家優勝</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-muse-1.webp?w=800&ssl=1&quality=55" alt="捷報！百年客庄節慶獲國際肯定 頭份四月八奪美國MUSE創意金獎"></div><p align="center"><em>捷報！百年客庄節慶獲國際肯定 頭份四月八奪美國MUSE創意金獎</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-muse-1.webp&q=45" alt="捷報！百年客庄節慶獲國際肯定 頭份四月八奪美國MUSE創意金獎"></div><p align="center"><em>捷報！百年客庄節慶獲國際肯定 頭份四月八奪美國MUSE創意金獎</em></p>
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-0.webp?w=800&ssl=1&quality=75" alt="火炎山惡地奇景藏生機！林保署空拍揭林相演替 籲登山勿靠崖邊"></div><p align="center"><em>火炎山惡地奇景藏生機！林保署空拍揭林相演替 籲登山勿靠崖邊</em></p>
 
@@ -6450,7 +6432,7 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-file-1797321979-e1797322679615.webp&q=75" alt="泥火山豆腐乳、紅糟肉上桌 花蓮「客家釀醃曬」讓古早味重回餐桌"></div><p align="center"><em>泥火山豆腐乳、紅糟肉上桌 花蓮「客家釀醃曬」讓古早味重回餐桌</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-2026-1-1.webp&q=75" alt="蕭秀琴／阿婆冇欠錢使，她們就是客家"></div><p align="center"><em>蕭秀琴／阿婆冇欠錢使，她們就是客家</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-2026-1-1.webp?w=800&ssl=1&quality=75" alt="蕭秀琴／阿婆冇欠錢使，她們就是客家"></div><p align="center"><em>蕭秀琴／阿婆冇欠錢使，她們就是客家</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-14-1-2.webp&q=55" alt="林郁婷挑戰實境節目「興奮到睡不著」 客台《人生撞走》9選手闖客庄"></div><p align="center"><em>林郁婷挑戰實境節目「興奮到睡不著」 客台《人生撞走》9選手闖客庄</em></p>
 
@@ -6460,19 +6442,19 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-2026-1.webp&q=75" alt="羅世宏／當母語走上大銀幕：語言復振影展的可貴"></div><p align="center"><em>羅世宏／當母語走上大銀幕：語言復振影展的可貴</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-1.webp?w=800&ssl=1&quality=75" alt="世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」"></div><p align="center"><em>世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-1.webp&q=75" alt="世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」"></div><p align="center"><em>世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-hak-1.webp&q=75" alt="向盛言／從「畫圈」到「破圈」：讓世界走進客庄"></div><p align="center"><em>向盛言／從「畫圈」到「破圈」：讓世界走進客庄</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-hak-1.webp?w=800&ssl=1&quality=70" alt="向盛言／從「畫圈」到「破圈」：讓世界走進客庄"></div><p align="center"><em>向盛言／從「畫圈」到「破圈」：讓世界走進客庄</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-202619-fenix-1.webp&q=75" alt="桃園客家文化館整修19日重新開館 邀FEniX、羅文裕、黃子軒嗨唱"></div><p align="center"><em>桃園客家文化館整修19日重新開館 邀FEniX、羅文裕、黃子軒嗨唱</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-37f2ae61708946c7425d669cedb35d10m.webp&q=75" alt="2027年健康幣擴大兌換通路 有望納入旅宿業、連鎖店"></div><p align="center"><em>2027年健康幣擴大兌換通路 有望納入旅宿業、連鎖店</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-37f2ae61708946c7425d669cedb35d10m.webp?w=800&ssl=1&quality=75" alt="2027年健康幣擴大兌換通路 有望納入旅宿業、連鎖店"></div><p align="center"><em>2027年健康幣擴大兌換通路 有望納入旅宿業、連鎖店</em></p>
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-16-file-1797388766.webp?w=800&ssl=1&quality=75" alt="首波大陸冷氣團報到 吳德榮：下週苗栗以北探8度以下"></div><p align="center"><em>首波大陸冷氣團報到 吳德榮：下週苗栗以北探8度以下</em></p>
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/social-cover-1797330091424.webp?w=800&ssl=1&quality=75" alt="【錯誤】川普下令將梁傑財案涉案3名青少年的父母驅逐出境？虛構內容！訊息源自X假資訊帳號"></div><p align="center"><em>【錯誤】川普下令將梁傑財案涉案3名青少年的父母驅逐出境？虛構內容！訊息源自X假資訊帳號</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-file-1797324143.webp&q=75" alt="鰲鼓濕地「繽紛綠耶誕」登場！免費植物卡片DIY、欣賞冬候鳥"></div><p align="center"><em>鰲鼓濕地「繽紛綠耶誕」登場！免費植物卡片DIY、欣賞冬候鳥</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-file-1797324143.webp?w=800&ssl=1&quality=75" alt="鰲鼓濕地「繽紛綠耶誕」登場！免費植物卡片DIY、欣賞冬候鳥"></div><p align="center"><em>鰲鼓濕地「繽紛綠耶誕」登場！免費植物卡片DIY、欣賞冬候鳥</em></p>
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/social-cover-1797242021322.webp?w=800&ssl=1&quality=75" alt="【誤導】網傳勞動部「一站式服務」教壞移工？欺負雇主鼓勵逃跑？曲解描述！實為法令與權益講習"></div><p align="center"><em>【誤導】網傳勞動部「一站式服務」教壞移工？欺負雇主鼓勵逃跑？曲解描述！實為法令與權益講習</em></p>
 
@@ -6650,7 +6632,7 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F08%2F2026-08-17-11.webp&q=75" alt="桃園市政府文化局表示，目前到月底的展期仍是正常展出。朱愷元攝"></div><p align="center"><em>桃園市政府文化局表示，目前到月底的展期仍是正常展出。朱愷元攝</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-file-1797327997-e1797331827264.webp?w=800&ssl=1&quality=75" alt="罕見客家貔貅獅亮相 《漢獅古影、客家風華》葉佳水傳習展龍潭登場"></div><p align="center"><em>罕見客家貔貅獅亮相 《漢獅古影、客家風華》葉佳水傳習展龍潭登場</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-file-1797327997-e1797331827264.webp&q=75" alt="罕見客家貔貅獅亮相 《漢獅古影、客家風華》葉佳水傳習展龍潭登場"></div><p align="center"><em>罕見客家貔貅獅亮相 《漢獅古影、客家風華》葉佳水傳習展龍潭登場</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-14-0-1.webp&q=75" alt="粄條、粄圓、米篩目全吃得到 桃園市營養午餐客家米食入菜"></div><p align="center"><em>粄條、粄圓、米篩目全吃得到 桃園市營養午餐客家米食入菜</em></p>
 
@@ -6670,7 +6652,7 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-01-592343818-1174424794885108-3885639077690323458-n.webp?w=800&ssl=1&quality=75" alt="桃園富岡鐵道藝術生活節 百年伯公廟中廟、楊梅仙草花田一日遊"></div><p align="center"><em>桃園富岡鐵道藝術生活節 百年伯公廟中廟、楊梅仙草花田一日遊</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-01-c6d1ba2a-d4bd-4dad-ac69-0af45f9e167b.webp&q=75" alt="新竹縣推4場客家藝文展演 客家方口獅、花鼓等週末接力登場"></div><p align="center"><em>新竹縣推4場客家藝文展演 客家方口獅、花鼓等週末接力登場</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-01-c6d1ba2a-d4bd-4dad-ac69-0af45f9e167b.webp?w=800&ssl=1&quality=75" alt="新竹縣推4場客家藝文展演 客家方口獅、花鼓等週末接力登場"></div><p align="center"><em>新竹縣推4場客家藝文展演 客家方口獅、花鼓等週末接力登場</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-30-file-1796023432.webp&q=75" alt="竹市推2兒童客語繪本 融入東門城與新竹機場客人城促母語扎根"></div><p align="center"><em>竹市推2兒童客語繪本 融入東門城與新竹機場客人城促母語扎根</em></p>
 
@@ -6678,7 +6660,7 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/social-cover-1797330091424.webp?w=800&ssl=1&quality=75" alt="【錯誤】川普下令將梁傑財案涉案3名青少年的父母驅逐出境？虛構內容！訊息源自X假資訊帳號"></div><p align="center"><em>【錯誤】川普下令將梁傑財案涉案3名青少年的父母驅逐出境？虛構內容！訊息源自X假資訊帳號</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-file-1797324143.webp&q=75" alt="鰲鼓濕地「繽紛綠耶誕」登場！免費植物卡片DIY、欣賞冬候鳥"></div><p align="center"><em>鰲鼓濕地「繽紛綠耶誕」登場！免費植物卡片DIY、欣賞冬候鳥</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-file-1797324143.webp?w=800&ssl=1&quality=75" alt="鰲鼓濕地「繽紛綠耶誕」登場！免費植物卡片DIY、欣賞冬候鳥"></div><p align="center"><em>鰲鼓濕地「繽紛綠耶誕」登場！免費植物卡片DIY、欣賞冬候鳥</em></p>
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/social-cover-1797242021322.webp?w=800&ssl=1&quality=75" alt="【誤導】網傳勞動部「一站式服務」教壞移工？欺負雇主鼓勵逃跑？曲解描述！實為法令與權益講習"></div><p align="center"><em>【誤導】網傳勞動部「一站式服務」教壞移工？欺負雇主鼓勵逃跑？曲解描述！實為法令與權益講習</em></p>
 
@@ -6694,7 +6676,7 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2Fsocial-cover-1796873922062.webp&q=75" alt="【查證】網傳LINE「相簿項目資訊」與「聊天室資訊」設定沒關個資外洩？比對官方條款與實際影響"></div><p align="center"><em>【查證】網傳LINE「相簿項目資訊」與「聊天室資訊」設定沒關個資外洩？比對官方條款與實際影響</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-932227878-1509337401392739-5894762367084048179-n.webp?w=800&ssl=1&quality=75" alt="補水如廁免煩惱！高雄「友善跑步地圖」推薦路線一次看"></div><p align="center"><em>補水如廁免煩惱！高雄「友善跑步地圖」推薦路線一次看</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-932227878-1509337401392739-5894762367084048179-n.webp&q=75" alt="補水如廁免煩惱！高雄「友善跑步地圖」推薦路線一次看"></div><p align="center"><em>補水如廁免煩惱！高雄「友善跑步地圖」推薦路線一次看</em></p>
 
 標籤：侵蝕、地景藝術節、基座、夕陽是誰的、巨人、掏空、文化局、新屋、日本、桃園
 
@@ -6760,13 +6742,13 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-file-1797321979-e1797322679615.webp&q=75" alt="泥火山豆腐乳、紅糟肉上桌 花蓮「客家釀醃曬」讓古早味重回餐桌"></div><p align="center"><em>泥火山豆腐乳、紅糟肉上桌 花蓮「客家釀醃曬」讓古早味重回餐桌</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-2026-1-1.webp&q=75" alt="蕭秀琴／阿婆冇欠錢使，她們就是客家"></div><p align="center"><em>蕭秀琴／阿婆冇欠錢使，她們就是客家</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-2026-1-1.webp?w=800&ssl=1&quality=75" alt="蕭秀琴／阿婆冇欠錢使，她們就是客家"></div><p align="center"><em>蕭秀琴／阿婆冇欠錢使，她們就是客家</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-14-1-1.webp&q=75" alt="《野蓮鳥歸來吔》畫下美濃野蓮田共好 水雉從「害鳥」變生態明星"></div><p align="center"><em>《野蓮鳥歸來吔》畫下美濃野蓮田共好 水雉從「害鳥」變生態明星</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-2026-1.webp&q=75" alt="羅世宏／當母語走上大銀幕：語言復振影展的可貴"></div><p align="center"><em>羅世宏／當母語走上大銀幕：語言復振影展的可貴</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-hak-1.webp&q=75" alt="向盛言／從「畫圈」到「破圈」：讓世界走進客庄"></div><p align="center"><em>向盛言／從「畫圈」到「破圈」：讓世界走進客庄</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-hak-1.webp?w=800&ssl=1&quality=70" alt="向盛言／從「畫圈」到「破圈」：讓世界走進客庄"></div><p align="center"><em>向盛言／從「畫圈」到「破圈」：讓世界走進客庄</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-1-3.webp&q=75" alt="收冬戲巡演抵竹東！景勝戲劇團《丹墀月》12日展忠義"></div><p align="center"><em>收冬戲巡演抵竹東！景勝戲劇團《丹墀月》12日展忠義</em></p>
 
@@ -6788,7 +6770,7 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-117923.webp&q=75" alt="台灣11月新生兒7923人 總人口連35個月負成長"></div><p align="center"><em>台灣11月新生兒7923人 總人口連35個月負成長</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-1.webp?w=800&ssl=1&quality=75" alt="世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」"></div><p align="center"><em>世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-1.webp&q=75" alt="世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」"></div><p align="center"><em>世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-11.webp&q=75" alt="卓揆：11度不副署擋下立院1兆違憲支出 行政部門不能將錯就錯"></div><p align="center"><em>卓揆：11度不副署擋下立院1兆違憲支出 行政部門不能將錯就錯</em></p>
 
@@ -6872,13 +6854,13 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-20261114-1.webp&q=45" alt="教召新制1年1次14天 卓榮泰：機制應公平隨機、不偏頗"></div><p align="center"><em>教召新制1年1次14天 卓榮泰：機制應公平隨機、不偏頗</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-2026-1-1.webp&q=75" alt="蕭秀琴／阿婆冇欠錢使，她們就是客家"></div><p align="center"><em>蕭秀琴／阿婆冇欠錢使，她們就是客家</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-2026-1-1.webp?w=800&ssl=1&quality=75" alt="蕭秀琴／阿婆冇欠錢使，她們就是客家"></div><p align="center"><em>蕭秀琴／阿婆冇欠錢使，她們就是客家</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-14-1-1.webp&q=75" alt="《野蓮鳥歸來吔》畫下美濃野蓮田共好 水雉從「害鳥」變生態明星"></div><p align="center"><em>《野蓮鳥歸來吔》畫下美濃野蓮田共好 水雉從「害鳥」變生態明星</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-2026-1.webp&q=75" alt="羅世宏／當母語走上大銀幕：語言復振影展的可貴"></div><p align="center"><em>羅世宏／當母語走上大銀幕：語言復振影展的可貴</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-hak-1.webp&q=75" alt="向盛言／從「畫圈」到「破圈」：讓世界走進客庄"></div><p align="center"><em>向盛言／從「畫圈」到「破圈」：讓世界走進客庄</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-hak-1.webp?w=800&ssl=1&quality=70" alt="向盛言／從「畫圈」到「破圈」：讓世界走進客庄"></div><p align="center"><em>向盛言／從「畫圈」到「破圈」：讓世界走進客庄</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-file-1796719009.webp&q=75" alt="客家老山歌與平埔歌謠共樂 〈山線尋客〉12/10國家音樂廳首演"></div><p align="center"><em>客家老山歌與平埔歌謠共樂 〈山線尋客〉12/10國家音樂廳首演</em></p>
 
@@ -6896,7 +6878,7 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-117923.webp&q=75" alt="台灣11月新生兒7923人 總人口連35個月負成長"></div><p align="center"><em>台灣11月新生兒7923人 總人口連35個月負成長</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-1.webp?w=800&ssl=1&quality=75" alt="世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」"></div><p align="center"><em>世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-1.webp&q=75" alt="世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」"></div><p align="center"><em>世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-2026-35-160-0.webp&q=75" alt="雲林縣長今驗票！查驗35萬張選票 160名警力戒備、估一週出爐"></div><p align="center"><em>雲林縣長今驗票！查驗35萬張選票 160名警力戒備、估一週出爐</em></p>
 
@@ -6950,7 +6932,7 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-file-1797321967-e1797322719976.webp&q=75" alt="課程現場醃製鹹豬肉。花蓮縣政府"></div><p align="center"><em>課程現場醃製鹹豬肉。花蓮縣政府</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-2026-1-1.webp&q=75" alt="蕭秀琴／阿婆冇欠錢使，她們就是客家"></div><p align="center"><em>蕭秀琴／阿婆冇欠錢使，她們就是客家</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-2026-1-1.webp?w=800&ssl=1&quality=75" alt="蕭秀琴／阿婆冇欠錢使，她們就是客家"></div><p align="center"><em>蕭秀琴／阿婆冇欠錢使，她們就是客家</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-1-3.webp&q=75" alt="收冬戲巡演抵竹東！景勝戲劇團《丹墀月》12日展忠義"></div><p align="center"><em>收冬戲巡演抵竹東！景勝戲劇團《丹墀月》12日展忠義</em></p>
 
@@ -6964,13 +6946,13 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-02-12.webp?w=800&ssl=1&quality=75" alt="花蓮全民運動館啟用 溫水泳池、健身房收費一次看"></div><p align="center"><em>花蓮全民運動館啟用 溫水泳池、健身房收費一次看</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-27-316964c3-bad6-487b-a961-10f70f7932c2-1.webp&q=75" alt="玉溪米巨型穀倉耗資700萬彩繪新裝 打造花東縱谷新風景"></div><p align="center"><em>玉溪米巨型穀倉耗資700萬彩繪新裝 打造花東縱谷新風景</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-27-316964c3-bad6-487b-a961-10f70f7932c2-1.webp?w=800&ssl=1&quality=75" alt="玉溪米巨型穀倉耗資700萬彩繪新裝 打造花東縱谷新風景"></div><p align="center"><em>玉溪米巨型穀倉耗資700萬彩繪新裝 打造花東縱谷新風景</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-30-file-1796022384.webp&q=75" alt="從五歲神童到八音名家 關西祖傳隴西八音團故事出版成書"></div><p align="center"><em>從五歲神童到八音名家 關西祖傳隴西八音團故事出版成書</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-30-2026-1.webp&q=75" alt="立院肯定伯公照護站擴至都會 古秀妃：與社團合作落實客家照顧"></div><p align="center"><em>立院肯定伯公照護站擴至都會 古秀妃：與社團合作落實客家照顧</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-file-1797327997-e1797331827264.webp?w=800&ssl=1&quality=75" alt="罕見客家貔貅獅亮相 《漢獅古影、客家風華》葉佳水傳習展龍潭登場"></div><p align="center"><em>罕見客家貔貅獅亮相 《漢獅古影、客家風華》葉佳水傳習展龍潭登場</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-file-1797327997-e1797331827264.webp&q=75" alt="罕見客家貔貅獅亮相 《漢獅古影、客家風華》葉佳水傳習展龍潭登場"></div><p align="center"><em>罕見客家貔貅獅亮相 《漢獅古影、客家風華》葉佳水傳習展龍潭登場</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-1-2.webp&q=30" alt="解決新竹塞車！經國大橋將增匝道、汽機車分流 拚2029年8月完工"></div><p align="center"><em>解決新竹塞車！經國大橋將增匝道、汽機車分流 拚2029年8月完工</em></p>
 
@@ -7042,13 +7024,13 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-26-f21f6e6e-ba4e-4971-8138-f12cd042d7d9.webp&q=75" alt="苗栗2027客語日曆300份免費拿 領取時間、地點、資格一次看"></div><p align="center"><em>苗栗2027客語日曆300份免費拿 領取時間、地點、資格一次看</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-25-1-2.webp&q=75" alt="客委會補助4.6億！造價6.1億竹東大禾埕揭牌 建築師：最好的Live House"></div><p align="center"><em>客委會補助4.6億！造價6.1億竹東大禾埕揭牌 建築師：最好的Live House</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-25-1-2.webp?w=800&ssl=1&quality=70" alt="客委會補助4.6億！造價6.1億竹東大禾埕揭牌 建築師：最好的Live House"></div><p align="center"><em>客委會補助4.6億！造價6.1億竹東大禾埕揭牌 建築師：最好的Live House</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-24-2-1.webp&q=75" alt="法語街道藏著客家粢粑 14學生跨海尋訪大溪地客庄"></div><p align="center"><em>法語街道藏著客家粢粑 14學生跨海尋訪大溪地客庄</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-23-20-1.webp&q=75" alt="投入詔安客語近20年 李秉承率崙背國小屢奪全國特優"></div><p align="center"><em>投入詔安客語近20年 李秉承率崙背國小屢奪全國特優</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-file-1797327997-e1797331827264.webp?w=800&ssl=1&quality=75" alt="罕見客家貔貅獅亮相 《漢獅古影、客家風華》葉佳水傳習展龍潭登場"></div><p align="center"><em>罕見客家貔貅獅亮相 《漢獅古影、客家風華》葉佳水傳習展龍潭登場</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-file-1797327997-e1797331827264.webp&q=75" alt="罕見客家貔貅獅亮相 《漢獅古影、客家風華》葉佳水傳習展龍潭登場"></div><p align="center"><em>罕見客家貔貅獅亮相 《漢獅古影、客家風華》葉佳水傳習展龍潭登場</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-file-1797321979-e1797322679615.webp&q=75" alt="泥火山豆腐乳、紅糟肉上桌 花蓮「客家釀醃曬」讓古早味重回餐桌"></div><p align="center"><em>泥火山豆腐乳、紅糟肉上桌 花蓮「客家釀醃曬」讓古早味重回餐桌</em></p>
 
@@ -7068,7 +7050,7 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-11-acca.webp&q=75" alt="中市客委會《貓頭鳥》獲多項國際大獎 再奪AACA最佳動畫國家優勝"></div><p align="center"><em>中市客委會《貓頭鳥》獲多項國際大獎 再奪AACA最佳動畫國家優勝</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-muse-1.webp?w=800&ssl=1&quality=55" alt="捷報！百年客庄節慶獲國際肯定 頭份四月八奪美國MUSE創意金獎"></div><p align="center"><em>捷報！百年客庄節慶獲國際肯定 頭份四月八奪美國MUSE創意金獎</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-muse-1.webp&q=45" alt="捷報！百年客庄節慶獲國際肯定 頭份四月八奪美國MUSE創意金獎"></div><p align="center"><em>捷報！百年客庄節慶獲國際肯定 頭份四月八奪美國MUSE創意金獎</em></p>
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-0.webp?w=800&ssl=1&quality=75" alt="火炎山惡地奇景藏生機！林保署空拍揭林相演替 籲登山勿靠崖邊"></div><p align="center"><em>火炎山惡地奇景藏生機！林保署空拍揭林相演替 籲登山勿靠崖邊</em></p>
 
@@ -7128,7 +7110,7 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-117923.webp&q=75" alt="台灣11月新生兒7923人 總人口連35個月負成長"></div><p align="center"><em>台灣11月新生兒7923人 總人口連35個月負成長</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-1.webp?w=800&ssl=1&quality=75" alt="世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」"></div><p align="center"><em>世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-1.webp&q=75" alt="世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」"></div><p align="center"><em>世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-2026-35-160-0.webp&q=75" alt="雲林縣長今驗票！查驗35萬張選票 160名警力戒備、估一週出爐"></div><p align="center"><em>雲林縣長今驗票！查驗35萬張選票 160名警力戒備、估一週出爐</em></p>
 
@@ -7160,7 +7142,7 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 【要聞中心／綜合報導】「面對一再想把我們推向孤立的北風，台灣人反而把自由與民主抱得更緊。」今（10）天迎來世界人權日，同時也是美麗島事件47週年，副總統蕭美琴以寓言故事《北風與太陽》比擬兩岸處境，她表示，相信凜冽的北風颳不掉我們的外衣，只有太陽的亮光能帶來溫暖。
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-1.webp?w=800&ssl=1&quality=75" alt="世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」"></div><p align="center"><em>世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-1.webp&q=75" alt="世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」"></div><p align="center"><em>世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」</em></p>
 
 蕭美琴於個人臉書上發文說，47年前，民主前輩在威權時代承受苦難，甚至失去自由，才為台灣撐開民主的天空。她並回憶，年輕時投入公共事務，身邊許多啟蒙我的前輩都走過那段歲月，他們即便受過傷，依然選擇用包容與善意，在黑暗中為後代點亮一條路。
 
@@ -7178,7 +7160,7 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-hak-1.webp&q=75" alt="徐麗雯／回歸影視內容，不再問一齣戲為何以客語發音"></div><p align="center"><em>徐麗雯／回歸影視內容，不再問一齣戲為何以客語發音</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-hak-1.webp&q=75" alt="向盛言／從「畫圈」到「破圈」：讓世界走進客庄"></div><p align="center"><em>向盛言／從「畫圈」到「破圈」：讓世界走進客庄</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-hak-1.webp?w=800&ssl=1&quality=70" alt="向盛言／從「畫圈」到「破圈」：讓世界走進客庄"></div><p align="center"><em>向盛言／從「畫圈」到「破圈」：讓世界走進客庄</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-20261114-1.webp&q=45" alt="教召新制1年1次14天 卓榮泰：機制應公平隨機、不偏頗"></div><p align="center"><em>教召新制1年1次14天 卓榮泰：機制應公平隨機、不偏頗</em></p>
 
@@ -7234,7 +7216,7 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 *2026-12-10 14:49｜簡琬真*
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-1.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-1.webp&q=75"></div>
 
 【要聞中心／綜合報導】「民主沒有回頭路，人權沒有局外人。」今（10）天適逢世界人權日，總統賴清德出席亞洲民主人權獎頒獎典禮，將殊榮獻給來自西藏的學者嘉洛（Gyal Lo）博士，感謝他長年不畏壓力，持續在國際上為藏人發聲的精神，並期盼能跨越國界與黨派，堅定守護每個族群保存文化與身分的權利，讓世界各地的孩子都能在自由與尊嚴中長大。
 
@@ -7368,7 +7350,7 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-23-1-8.webp&q=75" alt="高雄選戰倒數！賴瑞隆喊加速捷運黃線 柯志恩提五區均衡發展"></div><p align="center"><em>高雄選戰倒數！賴瑞隆喊加速捷運黃線 柯志恩提五區均衡發展</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2025%2F03%2F2025-03-13-.webp&q=75" alt="明後兩天偏濕涼 11/28投票日天氣穩定、早晚乾涼"></div><p align="center"><em>明後兩天偏濕涼 11/28投票日天氣穩定、早晚乾涼</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2025/03/2025-03-13-.webp?w=800&ssl=1&quality=75" alt="明後兩天偏濕涼 11/28投票日天氣穩定、早晚乾涼"></div><p align="center"><em>明後兩天偏濕涼 11/28投票日天氣穩定、早晚乾涼</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-19-20-1.webp&q=75" alt="返鄉投票倒數9天！離島航班加開20架次 20日上午9時開賣"></div><p align="center"><em>返鄉投票倒數9天！離島航班加開20架次 20日上午9時開賣</em></p>
 
@@ -7382,7 +7364,7 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/social-cover-1797330091424.webp?w=800&ssl=1&quality=75" alt="【錯誤】川普下令將梁傑財案涉案3名青少年的父母驅逐出境？虛構內容！訊息源自X假資訊帳號"></div><p align="center"><em>【錯誤】川普下令將梁傑財案涉案3名青少年的父母驅逐出境？虛構內容！訊息源自X假資訊帳號</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-file-1797324143.webp&q=75" alt="鰲鼓濕地「繽紛綠耶誕」登場！免費植物卡片DIY、欣賞冬候鳥"></div><p align="center"><em>鰲鼓濕地「繽紛綠耶誕」登場！免費植物卡片DIY、欣賞冬候鳥</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-file-1797324143.webp?w=800&ssl=1&quality=75" alt="鰲鼓濕地「繽紛綠耶誕」登場！免費植物卡片DIY、欣賞冬候鳥"></div><p align="center"><em>鰲鼓濕地「繽紛綠耶誕」登場！免費植物卡片DIY、欣賞冬候鳥</em></p>
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/social-cover-1797242021322.webp?w=800&ssl=1&quality=75" alt="【誤導】網傳勞動部「一站式服務」教壞移工？欺負雇主鼓勵逃跑？曲解描述！實為法令與權益講習"></div><p align="center"><em>【誤導】網傳勞動部「一站式服務」教壞移工？欺負雇主鼓勵逃跑？曲解描述！實為法令與權益講習</em></p>
 
@@ -7440,7 +7422,7 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-26-fb-4.webp?w=800&ssl=1&quality=75" alt="國民黨桃園市長候選人張善政也說不辦選前之夜，雖未特別說明原因，但確認明將以12小時不斷電直播代替。翻攝張善政FB"></div><p align="center"><em>國民黨桃園市長候選人張善政也說不辦選前之夜，雖未特別說明原因，但確認明將以12小時不斷電直播代替。翻攝張善政FB</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-26-2026-1.webp&q=75" alt="週末好天氣！吳德榮：投票日晴朗穩定 下週起暖如春"></div><p align="center"><em>週末好天氣！吳德榮：投票日晴朗穩定 下週起暖如春</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-26-2026-1.webp?w=800&ssl=1&quality=75" alt="週末好天氣！吳德榮：投票日晴朗穩定 下週起暖如春"></div><p align="center"><em>週末好天氣！吳德榮：投票日晴朗穩定 下週起暖如春</em></p>
 
 ●台中：江啟臣大慶車站「勝利啟程」、何欣純文心公園迎「欣台中」
 
@@ -7484,7 +7466,7 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-18-2026-12-1.webp&q=75" alt="台中對決！何欣純擘畫新交通路網拚首都規格 江啟臣端20分鐘生活圈推會展經濟"></div><p align="center"><em>台中對決！何欣純擘畫新交通路網拚首都規格 江啟臣端20分鐘生活圈推會展經濟</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-17-2026-1-0.webp&q=75" alt="桃園政見交鋒！黃世杰端三級路網滅幽靈公車 張善政舉捷運實績求通車安全"></div><p align="center"><em>桃園政見交鋒！黃世杰端三級路網滅幽靈公車 張善政舉捷運實績求通車安全</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-17-2026-1-0.webp?w=800&ssl=1&quality=75" alt="桃園政見交鋒！黃世杰端三級路網滅幽靈公車 張善政舉捷運實績求通車安全"></div><p align="center"><em>桃園政見交鋒！黃世杰端三級路網滅幽靈公車 張善政舉捷運實績求通車安全</em></p>
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-17-2026-1.webp?w=800&ssl=1&quality=75" alt="選戰最後衝刺！高虹安端大新竹輕軌地下化 莊競程週日合體沈伯洋造勢"></div><p align="center"><em>選戰最後衝刺！高虹安端大新竹輕軌地下化 莊競程週日合體沈伯洋造勢</em></p>
 
@@ -7576,7 +7558,7 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-117923.webp&q=75" alt="台灣11月新生兒7923人 總人口連35個月負成長"></div><p align="center"><em>台灣11月新生兒7923人 總人口連35個月負成長</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-1.webp?w=800&ssl=1&quality=75" alt="世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」"></div><p align="center"><em>世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-1.webp&q=75" alt="世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」"></div><p align="center"><em>世界人權日頒獎藏人學者嘉洛 賴清德強調「民主沒有回頭路」</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-2026-35-160-0.webp&q=75" alt="雲林縣長今驗票！查驗35萬張選票 160名警力戒備、估一週出爐"></div><p align="center"><em>雲林縣長今驗票！查驗35萬張選票 160名警力戒備、估一週出爐</em></p>
 
@@ -7692,7 +7674,7 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 【簡琬真／綜合報導】選戰倒數3天！桃園市雙方陣營今（25）天針對埤塘光電、吸毒除罪化等議題交戰，國民黨候選人張善政質疑，「個人任內拒絕了六口埤塘光電，黃世杰先生，你拒絕過哪一口？」民進黨候選人黃世杰強調，「再次重申『絕不推動』埤塘光電！」此外，黃世杰將於明（26）晚在中壢舉辦「南桃園大團杰！」造勢晚會；張善政則是27日選在觀音進行聯合大團結晚會。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-17-2026-1-0.webp&q=75" alt="桃園政見交鋒！黃世杰端三級路網滅幽靈公車 張善政舉捷運實績求通車安全"></div><p align="center"><em>桃園政見交鋒！黃世杰端三級路網滅幽靈公車 張善政舉捷運實績求通車安全</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-17-2026-1-0.webp?w=800&ssl=1&quality=75" alt="桃園政見交鋒！黃世杰端三級路網滅幽靈公車 張善政舉捷運實績求通車安全"></div><p align="center"><em>桃園政見交鋒！黃世杰端三級路網滅幽靈公車 張善政舉捷運實績求通車安全</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-25-2026-19576028-2000-1.webp&q=75" alt="選舉人數出爐 1957萬6028人可投縣市長、公投投票權人破2000萬"></div><p align="center"><em>選舉人數出爐 1957萬6028人可投縣市長、公投投票權人破2000萬</em></p>
 
@@ -7722,11 +7704,11 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-25-26fb.webp?w=800&ssl=1&quality=65" alt="黃世杰26日晚間將在中壢區前泰豐輪胎空地舉辦「南桃園大團杰！」造勢晚會，邀請總統賴清德及各大咖助陣。翻攝黃世杰FB"></div><p align="center"><em>黃世杰26日晚間將在中壢區前泰豐輪胎空地舉辦「南桃園大團杰！」造勢晚會，邀請總統賴清德及各大咖助陣。翻攝黃世杰FB</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-file-1797327997-e1797331827264.webp?w=800&ssl=1&quality=75" alt="罕見客家貔貅獅亮相 《漢獅古影、客家風華》葉佳水傳習展龍潭登場"></div><p align="center"><em>罕見客家貔貅獅亮相 《漢獅古影、客家風華》葉佳水傳習展龍潭登場</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-file-1797327997-e1797331827264.webp&q=75" alt="罕見客家貔貅獅亮相 《漢獅古影、客家風華》葉佳水傳習展龍潭登場"></div><p align="center"><em>罕見客家貔貅獅亮相 《漢獅古影、客家風華》葉佳水傳習展龍潭登場</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-file-1797321979-e1797322679615.webp&q=75" alt="泥火山豆腐乳、紅糟肉上桌 花蓮「客家釀醃曬」讓古早味重回餐桌"></div><p align="center"><em>泥火山豆腐乳、紅糟肉上桌 花蓮「客家釀醃曬」讓古早味重回餐桌</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-2026-1-1.webp&q=75" alt="蕭秀琴／阿婆冇欠錢使，她們就是客家"></div><p align="center"><em>蕭秀琴／阿婆冇欠錢使，她們就是客家</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-2026-1-1.webp?w=800&ssl=1&quality=75" alt="蕭秀琴／阿婆冇欠錢使，她們就是客家"></div><p align="center"><em>蕭秀琴／阿婆冇欠錢使，她們就是客家</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-14-0-1.webp&q=75" alt="粄條、粄圓、米篩目全吃得到 桃園市營養午餐客家米食入菜"></div><p align="center"><em>粄條、粄圓、米篩目全吃得到 桃園市營養午餐客家米食入菜</em></p>
 
@@ -7800,7 +7782,7 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-19-49-1.webp&q=75" alt="中壢事件49週年從傷痕走向光榮 許信良：創造台灣歷史的洪流"></div><p align="center"><em>中壢事件49週年從傷痕走向光榮 許信良：創造台灣歷史的洪流</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-17-2026-1-0.webp&q=75" alt="桃園政見交鋒！黃世杰端三級路網滅幽靈公車 張善政舉捷運實績求通車安全"></div><p align="center"><em>桃園政見交鋒！黃世杰端三級路網滅幽靈公車 張善政舉捷運實績求通車安全</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-17-2026-1-0.webp?w=800&ssl=1&quality=75" alt="桃園政見交鋒！黃世杰端三級路網滅幽靈公車 張善政舉捷運實績求通車安全"></div><p align="center"><em>桃園政見交鋒！黃世杰端三級路網滅幽靈公車 張善政舉捷運實績求通車安全</em></p>
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-11-2-1.webp?w=800&ssl=1&quality=75" alt="張善政合體蔣萬安逛延三夜市 黃世杰邀沈伯洋週五中壢車掃"></div><p align="center"><em>張善政合體蔣萬安逛延三夜市 黃世杰邀沈伯洋週五中壢車掃</em></p>
 
@@ -7856,7 +7838,7 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-26-1-2.webp&q=75" alt="高鐵明迎超尖峰人潮 南港、台北、板橋自由座將管制進站"></div><p align="center"><em>高鐵明迎超尖峰人潮 南港、台北、板橋自由座將管制進站</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/10/2026-10-20-yt.webp?w=800&ssl=1&quality=75" alt="不要怕說出來／天賦決定上限？努力才是關鍵？國體大學生說法大不同！"></div><p align="center"><em>不要怕說出來／天賦決定上限？努力才是關鍵？國體大學生說法大不同！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-20-yt.webp&q=75" alt="不要怕說出來／天賦決定上限？努力才是關鍵？國體大學生說法大不同！"></div><p align="center"><em>不要怕說出來／天賦決定上限？努力才是關鍵？國體大學生說法大不同！</em></p>
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/08/2026-08-24-vs1920x1080.webp?w=800&ssl=1&quality=75" alt="不要怕說出來／現金VS刷卡 刷兩萬只為買這個？"></div><p align="center"><em>不要怕說出來／現金VS刷卡 刷兩萬只為買這個？</em></p>
 
@@ -7864,7 +7846,7 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/08/2026-08-06-1-1.webp?w=800&ssl=1&quality=75" alt="全台首座「國家兒童未來館」落腳板橋 伊東豊雄操刀打造孩童樂園"></div><p align="center"><em>全台首座「國家兒童未來館」落腳板橋 伊東豊雄操刀打造孩童樂園</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/07/2026-07-27-vs-0.webp?w=800&ssl=1&quality=75" alt="不要怕說出來／租房VS買房你選哪個？苗栗人不住鳥籠「我有四間屋！」"></div><p align="center"><em>不要怕說出來／租房VS買房你選哪個？苗栗人不住鳥籠「我有四間屋！」</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F07%2F2026-07-27-vs-0.webp&q=75" alt="不要怕說出來／租房VS買房你選哪個？苗栗人不住鳥籠「我有四間屋！」"></div><p align="center"><em>不要怕說出來／租房VS買房你選哪個？苗栗人不住鳥籠「我有四間屋！」</em></p>
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/07/2026-07-13-zhgdp1.webp?w=800&ssl=1&quality=65" alt="中研院上修今年GDP將破10% 逾6成民眾憂生活成本上漲"></div><p align="center"><em>中研院上修今年GDP將破10% 逾6成民眾憂生活成本上漲</em></p>
 
@@ -7912,7 +7894,7 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-20-yt.webp&q=75" alt="不要怕說出來／天賦決定上限？努力才是關鍵？國體大學生說法大不同！"></div><p align="center"><em>不要怕說出來／天賦決定上限？努力才是關鍵？國體大學生說法大不同！</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-01-1-1.webp&q=75" alt="普發1萬估明年農曆年前領 行政院：盼立院儘速審議"></div><p align="center"><em>普發1萬估明年農曆年前領 行政院：盼立院儘速審議</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/10/2026-10-01-1-1.webp?w=800&ssl=1&quality=75" alt="普發1萬估明年農曆年前領 行政院：盼立院儘速審議"></div><p align="center"><em>普發1萬估明年農曆年前領 行政院：盼立院儘速審議</em></p>
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/05/2026-05-22-dsc01520.webp?w=800&ssl=1&quality=75" alt="不用翻零錢！台鐵補票9/10起新增9種行動支付"></div><p align="center"><em>不用翻零錢！台鐵補票9/10起新增9種行動支付</em></p>
 
@@ -7930,7 +7912,7 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2023/01/20230105-A7109413.jpg?w=800&ssl=1&quality=75" alt="快刷存摺！苗栗1000元端午敬老紅包今入帳 10萬長輩受惠"></div><p align="center"><em>快刷存摺！苗栗1000元端午敬老紅包今入帳 10萬長輩受惠</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.youtube.com/vi/jnOUncEYuhA/maxresdefault.jpg?w=800&ssl=1&quality=75" alt="不要怕說出來／如果室友有靈異體質…"></div><p align="center"><em>不要怕說出來／如果室友有靈異體質…</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.youtube.com%2Fvi%2FjnOUncEYuhA%2Fmaxresdefault.jpg&q=75" alt="不要怕說出來／如果室友有靈異體質…"></div><p align="center"><em>不要怕說出來／如果室友有靈異體質…</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.youtube.com%2Fvi%2FTE5KSbPgfuI%2Fmaxresdefault.jpg&q=75" alt="不要怕說出來／同學講客語好流利！"></div><p align="center"><em>不要怕說出來／同學講客語好流利！</em></p>
 
@@ -7990,15 +7972,15 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/08/2026-08-24-vs1920x1080.webp?w=800&ssl=1&quality=75" alt="不要怕說出來／現金VS刷卡 刷兩萬只為買這個？"></div><p align="center"><em>不要怕說出來／現金VS刷卡 刷兩萬只為買這個？</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/07/2026-07-27-vs-0.webp?w=800&ssl=1&quality=75" alt="不要怕說出來／租房VS買房你選哪個？苗栗人不住鳥籠「我有四間屋！」"></div><p align="center"><em>不要怕說出來／租房VS買房你選哪個？苗栗人不住鳥籠「我有四間屋！」</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F07%2F2026-07-27-vs-0.webp&q=75" alt="不要怕說出來／租房VS買房你選哪個？苗栗人不住鳥籠「我有四間屋！」"></div><p align="center"><em>不要怕說出來／租房VS買房你選哪個？苗栗人不住鳥籠「我有四間屋！」</em></p>
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/07/2026-07-08-8-1920x1080-1.webp?w=800&ssl=1&quality=75" alt="不要怕說出來／週休三天但月薪打八折，你願意嗎？竹東民眾答案超兩極"></div><p align="center"><em>不要怕說出來／週休三天但月薪打八折，你願意嗎？竹東民眾答案超兩極</em></p>
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/06/2026-06-29-1920x10800-1.webp?w=800&ssl=1&quality=75" alt="不要怕說出來／下雨天好浪漫？夫妻騎車老公擋雨 容潔頭份街訪超羨慕！"></div><p align="center"><em>不要怕說出來／下雨天好浪漫？夫妻騎車老公擋雨 容潔頭份街訪超羨慕！</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.youtube.com/vi/jnOUncEYuhA/maxresdefault.jpg?w=800&ssl=1&quality=75" alt="不要怕說出來／如果室友有靈異體質…"></div><p align="center"><em>不要怕說出來／如果室友有靈異體質…</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.youtube.com%2Fvi%2FjnOUncEYuhA%2Fmaxresdefault.jpg&q=75" alt="不要怕說出來／如果室友有靈異體質…"></div><p align="center"><em>不要怕說出來／如果室友有靈異體質…</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.youtube.com/vi/TE5KSbPgfuI/maxresdefault.jpg?w=800&ssl=1&quality=1" alt="不要怕說出來／同學講客語好流利！"></div><p align="center"><em>不要怕說出來／同學講客語好流利！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.youtube.com%2Fvi%2FTE5KSbPgfuI%2Fmaxresdefault.jpg&q=75" alt="不要怕說出來／同學講客語好流利！"></div><p align="center"><em>不要怕說出來／同學講客語好流利！</em></p>
 
 <div align="center"><img src="https://i3.wp.com/img.youtube.com/vi/0psWgVXq2vE/maxresdefault.jpg?w=800&ssl=1&quality=1" alt="不要怕說出來／宿舍荒謬故事一籮筐！綠豆湯倒了居然是這樣處理？"></div><p align="center"><em>不要怕說出來／宿舍荒謬故事一籮筐！綠豆湯倒了居然是這樣處理？</em></p>
 
@@ -8080,7 +8062,7 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-06-2.webp&q=75" alt="何來美／親生子毋當荷包錢"></div><p align="center"><em>何來美／親生子毋當荷包錢</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-03-2026-1.webp?w=800&ssl=1&quality=60" alt="尋找貓裏紅：從古圳到山城甜點的風味旅行"></div><p align="center"><em>尋找貓裏紅：從古圳到山城甜點的風味旅行</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-03-2026-1.webp&q=55" alt="尋找貓裏紅：從古圳到山城甜點的風味旅行"></div><p align="center"><em>尋找貓裏紅：從古圳到山城甜點的風味旅行</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-30-1.webp&q=75" alt="何來美／從宗教信仰看吉安移民史"></div><p align="center"><em>何來美／從宗教信仰看吉安移民史</em></p>
 
@@ -8260,13 +8242,13 @@ A-Lin獻聲台北101跨年煙火 賈永婕狂推「一定要聽」【影】
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-01-file-1796113133.webp&q=75" alt="竹縣東興圳光藝節12/5登場 9光影藝術裝置水光交織"></div><p align="center"><em>竹縣東興圳光藝節12/5登場 9光影藝術裝置水光交織</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-01-c6d1ba2a-d4bd-4dad-ac69-0af45f9e167b.webp&q=75" alt="新竹縣推4場客家藝文展演 客家方口獅、花鼓等週末接力登場"></div><p align="center"><em>新竹縣推4場客家藝文展演 客家方口獅、花鼓等週末接力登場</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-01-c6d1ba2a-d4bd-4dad-ac69-0af45f9e167b.webp?w=800&ssl=1&quality=75" alt="新竹縣推4場客家藝文展演 客家方口獅、花鼓等週末接力登場"></div><p align="center"><em>新竹縣推4場客家藝文展演 客家方口獅、花鼓等週末接力登場</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-30-file-1796023432.webp&q=75" alt="竹市推2兒童客語繪本 融入東門城與新竹機場客人城促母語扎根"></div><p align="center"><em>竹市推2兒童客語繪本 融入東門城與新竹機場客人城促母語扎根</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-26-2026-12-1-1-0.webp&q=75" alt="酒釀龍蝦、柿餅鵝湯上桌！煙波滿月樓頂級客家菜 12/1 開吃"></div><p align="center"><em>酒釀龍蝦、柿餅鵝湯上桌！煙波滿月樓頂級客家菜 12/1 開吃</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-25-1-2.webp&q=75" alt="客委會補助4.6億！造價6.1億竹東大禾埕揭牌 建築師：最好的Live House"></div><p align="center"><em>客委會補助4.6億！造價6.1億竹東大禾埕揭牌 建築師：最好的Live House</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-25-1-2.webp?w=800&ssl=1&quality=70" alt="客委會補助4.6億！造價6.1億竹東大禾埕揭牌 建築師：最好的Live House"></div><p align="center"><em>客委會補助4.6億！造價6.1億竹東大禾埕揭牌 建築師：最好的Live House</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-25-81-1.webp&q=75" alt="台鐵12/29起微調81列次時刻 新竹六家站班次配合轉乘高鐵"></div><p align="center"><em>台鐵12/29起微調81列次時刻 新竹六家站班次配合轉乘高鐵</em></p>
 
@@ -8324,7 +8306,7 @@ A-Lin獻聲台北101跨年煙火 賈永婕狂推「一定要聽」【影】
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-file-1796897054.webp&q=75" alt="山邊媽祖12/12淡水老街遶境開放鑽轎腳 交通管制一次看"></div><p align="center"><em>山邊媽祖12/12淡水老街遶境開放鑽轎腳 交通管制一次看</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-muse-1.webp?w=800&ssl=1&quality=55" alt="捷報！百年客庄節慶獲國際肯定 頭份四月八奪美國MUSE創意金獎"></div><p align="center"><em>捷報！百年客庄節慶獲國際肯定 頭份四月八奪美國MUSE創意金獎</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-muse-1.webp&q=45" alt="捷報！百年客庄節慶獲國際肯定 頭份四月八奪美國MUSE創意金獎"></div><p align="center"><em>捷報！百年客庄節慶獲國際肯定 頭份四月八奪美國MUSE創意金獎</em></p>
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-0.webp?w=800&ssl=1&quality=75" alt="火炎山惡地奇景藏生機！林保署空拍揭林相演替 籲登山勿靠崖邊"></div><p align="center"><em>火炎山惡地奇景藏生機！林保署空拍揭林相演替 籲登山勿靠崖邊</em></p>
 
@@ -8482,11 +8464,11 @@ A-Lin獻聲台北101跨年煙火 賈永婕狂推「一定要聽」【影】
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/04/2026-04-30-1920x10800-1.webp?w=800&ssl=1&quality=75" alt="客新聞街訪／90歲阿婆長壽秘訣大公開 80歲阿公能扛50斤米"></div><p align="center"><em>客新聞街訪／90歲阿婆長壽秘訣大公開 80歲阿公能扛50斤米</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/10/2026-10-20-yt.webp?w=800&ssl=1&quality=75" alt="不要怕說出來／天賦決定上限？努力才是關鍵？國體大學生說法大不同！"></div><p align="center"><em>不要怕說出來／天賦決定上限？努力才是關鍵？國體大學生說法大不同！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-20-yt.webp&q=75" alt="不要怕說出來／天賦決定上限？努力才是關鍵？國體大學生說法大不同！"></div><p align="center"><em>不要怕說出來／天賦決定上限？努力才是關鍵？國體大學生說法大不同！</em></p>
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/09/2026-09-14-9-1.webp?w=800&ssl=1&quality=50" alt="學生、社會新鮮人必看！9月租屋季掌握「3要1不」攻略"></div><p align="center"><em>學生、社會新鮮人必看！9月租屋季掌握「3要1不」攻略</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F09%2F2026-09-04-1920x1080-1.webp&q=75" alt="不要怕說出來／外食 VS 自己煮 小孩竟然愛啃紅蘿蔔！？"></div><p align="center"><em>不要怕說出來／外食 VS 自己煮 小孩竟然愛啃紅蘿蔔！？</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/09/2026-09-04-1920x1080-1.webp?w=800&ssl=1&quality=75" alt="不要怕說出來／外食 VS 自己煮 小孩竟然愛啃紅蘿蔔！？"></div><p align="center"><em>不要怕說出來／外食 VS 自己煮 小孩竟然愛啃紅蘿蔔！？</em></p>
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/08/2026-08-26-2026-1-0.webp?w=800&ssl=1&quality=75" alt="吳德榮：沙德爾漸減弱「過門不入」 暴風圈掃北部海面"></div><p align="center"><em>吳德榮：沙德爾漸減弱「過門不入」 暴風圈掃北部海面</em></p>
 
@@ -8494,9 +8476,9 @@ A-Lin獻聲台北101跨年煙火 賈永婕狂推「一定要聽」【影】
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/08/2026-08-14-1.webp?w=800&ssl=1&quality=75" alt="何來美／族群自信攸關客語傳承"></div><p align="center"><em>何來美／族群自信攸關客語傳承</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F08%2F2026-08-11-1920x1080-0.webp&q=75" alt="客新聞街訪／國旅太貴了？「出國派」讚划算、「國旅派」喊免跑遠"></div><p align="center"><em>客新聞街訪／國旅太貴了？「出國派」讚划算、「國旅派」喊免跑遠</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/08/2026-08-11-1920x1080-0.webp?w=800&ssl=1&quality=75" alt="客新聞街訪／國旅太貴了？「出國派」讚划算、「國旅派」喊免跑遠"></div><p align="center"><em>客新聞街訪／國旅太貴了？「出國派」讚划算、「國旅派」喊免跑遠</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/07/2026-07-27-vs-0.webp?w=800&ssl=1&quality=75" alt="不要怕說出來／租房VS買房你選哪個？苗栗人不住鳥籠「我有四間屋！」"></div><p align="center"><em>不要怕說出來／租房VS買房你選哪個？苗栗人不住鳥籠「我有四間屋！」</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F07%2F2026-07-27-vs-0.webp&q=75" alt="不要怕說出來／租房VS買房你選哪個？苗栗人不住鳥籠「我有四間屋！」"></div><p align="center"><em>不要怕說出來／租房VS買房你選哪個？苗栗人不住鳥籠「我有四間屋！」</em></p>
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/07/2026-07-15-.webp?w=800&ssl=1&quality=75" alt="新竹縣「客語薪傳師培訓課」全程免費 金獎師資領軍授課"></div><p align="center"><em>新竹縣「客語薪傳師培訓課」全程免費 金獎師資領軍授課</em></p>
 
@@ -8572,7 +8554,7 @@ A-Lin獻聲台北101跨年煙火 賈永婕狂推「一定要聽」【影】
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-1-2.webp&q=30" alt="解決新竹塞車！經國大橋將增匝道、汽機車分流 拚2029年8月完工"></div><p align="center"><em>解決新竹塞車！經國大橋將增匝道、汽機車分流 拚2029年8月完工</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-2026-1-1.webp&q=75" alt="蕭秀琴／阿婆冇欠錢使，她們就是客家"></div><p align="center"><em>蕭秀琴／阿婆冇欠錢使，她們就是客家</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-2026-1-1.webp?w=800&ssl=1&quality=75" alt="蕭秀琴／阿婆冇欠錢使，她們就是客家"></div><p align="center"><em>蕭秀琴／阿婆冇欠錢使，她們就是客家</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-2026-1.webp&q=75" alt="楊國鑫／《家在九芎林》：徐仁修筆下的童年與故鄉"></div><p align="center"><em>楊國鑫／《家在九芎林》：徐仁修筆下的童年與故鄉</em></p>
 
@@ -8584,7 +8566,7 @@ A-Lin獻聲台北101跨年煙火 賈永婕狂推「一定要聽」【影】
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-01-2026-1.webp&q=75" alt="蕭秀琴／包有朳仔个屋後背"></div><p align="center"><em>蕭秀琴／包有朳仔个屋後背</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-25-1-2.webp&q=75" alt="客委會補助4.6億！造價6.1億竹東大禾埕揭牌 建築師：最好的Live House"></div><p align="center"><em>客委會補助4.6億！造價6.1億竹東大禾埕揭牌 建築師：最好的Live House</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-25-1-2.webp?w=800&ssl=1&quality=70" alt="客委會補助4.6億！造價6.1億竹東大禾埕揭牌 建築師：最好的Live House"></div><p align="center"><em>客委會補助4.6億！造價6.1億竹東大禾埕揭牌 建築師：最好的Live House</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-25-81-1.webp&q=75" alt="台鐵12/29起微調81列次時刻 新竹六家站班次配合轉乘高鐵"></div><p align="center"><em>台鐵12/29起微調81列次時刻 新竹六家站班次配合轉乘高鐵</em></p>
 
@@ -8596,7 +8578,7 @@ A-Lin獻聲台北101跨年煙火 賈永婕狂推「一定要聽」【影】
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-06-0.webp&q=75" alt="旅展客家館藏小農故事 南投青農靠「人工授粉」種出奇特木鱉果"></div><p align="center"><em>旅展客家館藏小農故事 南投青農靠「人工授粉」種出奇特木鱉果</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/10/2026-10-22-2026-1-1.webp?w=800&ssl=1&quality=60" alt="南國水路尋香去：美濃早市、柴燒麻油與百年水圳慢旅"></div><p align="center"><em>南國水路尋香去：美濃早市、柴燒麻油與百年水圳慢旅</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-22-2026-1-1.webp&q=70" alt="南國水路尋香去：美濃早市、柴燒麻油與百年水圳慢旅"></div><p align="center"><em>南國水路尋香去：美濃早市、柴燒麻油與百年水圳慢旅</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-20-file-1792482476.webp&q=75" alt="從異鄉到家鄉 屏東內埔「阿萍早餐店」屹立三十年的用心美味"></div><p align="center"><em>從異鄉到家鄉 屏東內埔「阿萍早餐店」屹立三十年的用心美味</em></p>
 
@@ -8682,13 +8664,13 @@ BTS成員柾國、Jimin與J-Hope三人來到老江紅茶牛奶南台總店，點
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-03-artpic150550-1920.webp&q=70" alt="季節限定！阿里山賞楓列車11/17開放訂票"></div><p align="center"><em>季節限定！阿里山賞楓列車11/17開放訂票</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-03-2026-1.webp?w=800&ssl=1&quality=60" alt="尋找貓裏紅：從古圳到山城甜點的風味旅行"></div><p align="center"><em>尋找貓裏紅：從古圳到山城甜點的風味旅行</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-03-2026-1.webp&q=55" alt="尋找貓裏紅：從古圳到山城甜點的風味旅行"></div><p align="center"><em>尋找貓裏紅：從古圳到山城甜點的風味旅行</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-02-11-6.webp&q=75" alt="台灣國際旅展11/6登場 客委會推百條遊程、伴手禮、絹印體驗"></div><p align="center"><em>台灣國際旅展11/6登場 客委會推百條遊程、伴手禮、絹印體驗</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-22-2026-1-0-1.webp&q=70" alt="龍潭茶路行旅：跨越山城歲月，走讀市場與茶園的百味日常"></div><p align="center"><em>龍潭茶路行旅：跨越山城歲月，走讀市場與茶園的百味日常</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/10/2026-10-22-2026-1-1.webp?w=800&ssl=1&quality=60" alt="南國水路尋香去：美濃早市、柴燒麻油與百年水圳慢旅"></div><p align="center"><em>南國水路尋香去：美濃早市、柴燒麻油與百年水圳慢旅</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-22-2026-1-1.webp&q=70" alt="南國水路尋香去：美濃早市、柴燒麻油與百年水圳慢旅"></div><p align="center"><em>南國水路尋香去：美濃早市、柴燒麻油與百年水圳慢旅</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-20-file-1792482476.webp&q=75" alt="從異鄉到家鄉 屏東內埔「阿萍早餐店」屹立三十年的用心美味"></div><p align="center"><em>從異鄉到家鄉 屏東內埔「阿萍早餐店」屹立三十年的用心美味</em></p>
 
@@ -8774,7 +8756,7 @@ BTS成員柾國、Jimin與J-Hope三人來到老江紅茶牛奶南台總店，點
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-26-2026-12-1-1-0.webp&q=75" alt="酒釀龍蝦、柿餅鵝湯上桌！煙波滿月樓頂級客家菜 12/1 開吃"></div><p align="center"><em>酒釀龍蝦、柿餅鵝湯上桌！煙波滿月樓頂級客家菜 12/1 開吃</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/10/2026-10-22-2026-1-1.webp?w=800&ssl=1&quality=60" alt="南國水路尋香去：美濃早市、柴燒麻油與百年水圳慢旅"></div><p align="center"><em>南國水路尋香去：美濃早市、柴燒麻油與百年水圳慢旅</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-22-2026-1-1.webp&q=70" alt="南國水路尋香去：美濃早市、柴燒麻油與百年水圳慢旅"></div><p align="center"><em>南國水路尋香去：美濃早市、柴燒麻油與百年水圳慢旅</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-20-file-1792482476.webp&q=75" alt="從異鄉到家鄉 屏東內埔「阿萍早餐店」屹立三十年的用心美味"></div><p align="center"><em>從異鄉到家鄉 屏東內埔「阿萍早餐店」屹立三十年的用心美味</em></p>
 
@@ -8838,7 +8820,7 @@ BTS成員柾國、Jimin與J-Hope三人來到老江紅茶牛奶南台總店，點
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-11-1-4.webp&q=75" alt="免出門也能用敬老愛心卡！新竹縣推「委託代買」開放申請"></div><p align="center"><em>免出門也能用敬老愛心卡！新竹縣推「委託代買」開放申請</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-hak-1.webp&q=75" alt="向盛言／從「畫圈」到「破圈」：讓世界走進客庄"></div><p align="center"><em>向盛言／從「畫圈」到「破圈」：讓世界走進客庄</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-hak-1.webp?w=800&ssl=1&quality=70" alt="向盛言／從「畫圈」到「破圈」：讓世界走進客庄"></div><p align="center"><em>向盛言／從「畫圈」到「破圈」：讓世界走進客庄</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-2026-1.webp&q=75" alt="何來美／鄭永金、鄭朝方父子的參政傳奇"></div><p align="center"><em>何來美／鄭永金、鄭朝方父子的參政傳奇</em></p>
 
@@ -8852,7 +8834,7 @@ BTS成員柾國、Jimin與J-Hope三人來到老江紅茶牛奶南台總店，點
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-24-2026-1.webp&q=75" alt="楊國鑫／樵坪：芎林廣福宮前的薪柴市集與生活記憶"></div><p align="center"><em>楊國鑫／樵坪：芎林廣福宮前的薪柴市集與生活記憶</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2025%2F03%2F2025-03-13-.webp&q=75" alt="明後兩天偏濕涼 11/28投票日天氣穩定、早晚乾涼"></div><p align="center"><em>明後兩天偏濕涼 11/28投票日天氣穩定、早晚乾涼</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2025/03/2025-03-13-.webp?w=800&ssl=1&quality=75" alt="明後兩天偏濕涼 11/28投票日天氣穩定、早晚乾涼"></div><p align="center"><em>明後兩天偏濕涼 11/28投票日天氣穩定、早晚乾涼</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-19-1-4.webp&q=75" alt="新竹縣政見發表 徐欣瑩拋從出生到安老、鄭朝方談複製竹北經驗"></div><p align="center"><em>新竹縣政見發表 徐欣瑩拋從出生到安老、鄭朝方談複製竹北經驗</em></p>
 
@@ -8860,7 +8842,7 @@ BTS成員柾國、Jimin與J-Hope三人來到老江紅茶牛奶南台總店，點
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-17-1.webp&q=75" alt="楊國鑫／吳濁流的不朽文學 《亞細亞的孤兒》、《無花果》與《台灣連翹》"></div><p align="center"><em>楊國鑫／吳濁流的不朽文學 《亞細亞的孤兒》、《無花果》與《台灣連翹》</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-03-2026-1.webp?w=800&ssl=1&quality=60" alt="尋找貓裏紅：從古圳到山城甜點的風味旅行"></div><p align="center"><em>尋找貓裏紅：從古圳到山城甜點的風味旅行</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-03-2026-1.webp&q=55" alt="尋找貓裏紅：從古圳到山城甜點的風味旅行"></div><p align="center"><em>尋找貓裏紅：從古圳到山城甜點的風味旅行</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-22-2026-1-0-1.webp&q=70" alt="龍潭茶路行旅：跨越山城歲月，走讀市場與茶園的百味日常"></div><p align="center"><em>龍潭茶路行旅：跨越山城歲月，走讀市場與茶園的百味日常</em></p>
 
@@ -8898,13 +8880,13 @@ BTS成員柾國、Jimin與J-Hope三人來到老江紅茶牛奶南台總店，點
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-06-0.webp&q=75" alt="旅展客家館藏小農故事 南投青農靠「人工授粉」種出奇特木鱉果"></div><p align="center"><em>旅展客家館藏小農故事 南投青農靠「人工授粉」種出奇特木鱉果</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-03-2026-1.webp?w=800&ssl=1&quality=60" alt="尋找貓裏紅：從古圳到山城甜點的風味旅行"></div><p align="center"><em>尋找貓裏紅：從古圳到山城甜點的風味旅行</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-03-2026-1.webp&q=55" alt="尋找貓裏紅：從古圳到山城甜點的風味旅行"></div><p align="center"><em>尋找貓裏紅：從古圳到山城甜點的風味旅行</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-02-11-6.webp&q=75" alt="台灣國際旅展11/6登場 客委會推百條遊程、伴手禮、絹印體驗"></div><p align="center"><em>台灣國際旅展11/6登場 客委會推百條遊程、伴手禮、絹印體驗</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-22-2026-1-0-1.webp&q=70" alt="龍潭茶路行旅：跨越山城歲月，走讀市場與茶園的百味日常"></div><p align="center"><em>龍潭茶路行旅：跨越山城歲月，走讀市場與茶園的百味日常</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/10/2026-10-22-2026-1-1.webp?w=800&ssl=1&quality=60" alt="南國水路尋香去：美濃早市、柴燒麻油與百年水圳慢旅"></div><p align="center"><em>南國水路尋香去：美濃早市、柴燒麻油與百年水圳慢旅</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-22-2026-1-1.webp&q=70" alt="南國水路尋香去：美濃早市、柴燒麻油與百年水圳慢旅"></div><p align="center"><em>南國水路尋香去：美濃早市、柴燒麻油與百年水圳慢旅</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-20-file-1792482476.webp&q=75" alt="從異鄉到家鄉 屏東內埔「阿萍早餐店」屹立三十年的用心美味"></div><p align="center"><em>從異鄉到家鄉 屏東內埔「阿萍早餐店」屹立三十年的用心美味</em></p>
 

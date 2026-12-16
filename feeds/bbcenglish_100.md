@@ -38,22 +38,6 @@ The couple's wedding photographer Chris Allerton took the Christmas picture at t
 
 
 ---
-### US immigration agent charged with murder over Alex Pretti shooting
-
-*2026-12-16 00:07*
-
-Border Patrol agent Jesus Ochoa faces two counts of murder over the killing of Pretti, a US citizen, whose death sparked nationwide protests.
-
-
----
-### Tesco plans grocery deliveries by drone
-
-*2026-12-16 07:44*
-
-If the trial gets the go-ahead it could be an important step towards the wider use of drones for deliveries.
-
-
----
 ### Unrest challenges Lebanese government's pledge to disarm Hezbollah
 
 *2026-12-16 06:09*
@@ -62,7 +46,23 @@ At the heart of the standoff is an issue that has long divided the country: Hezb
 
 
 ---
-### Point at which humans can no longer keep pace with AI has begun, Anthropic says
+### Avengers: Doomsday receives scathing reviews from critics
+
+*2026-12-16 04:54*
+
+Critics have questioned if Marvel's multiverse crossover blockbuster is the worst ever film from the franchise.
+
+
+---
+### Burnham warns AI-led cyber attacks could target bank accounts
+
+*2026-12-16 09:16*
+
+The prime minister plans to use Britain's G20 presidency to broker worldwide agreement on AI safety.
+
+
+---
+### AI is advancing faster than humans can keep up, Anthropic says
 
 *2026-12-15 18:02*
 
@@ -70,11 +70,11 @@ Co-founder Jack Clark says the so-called "singularity" - which has long been pre
 
 
 ---
-### Doomsday for Doomsday: Reviews pan Marvel's Avengers reunion
+### Tesco plans grocery deliveries by drone
 
-*2026-12-16 04:54*
+*2026-12-16 07:44*
 
-Critics have questioned if Marvel's multiverse crossover blockbuster is the worst ever film from the franchise.
+If the trial gets the go-ahead it could be an important step towards the wider use of drones for deliveries.
 
 
 ---
@@ -115,6 +115,14 @@ The BBC's Sarah Smith highlights key moments from the summit - and the disagreem
 *2026-12-16 05:36*
 
 G20 tensions and BBC funding plans are the top stories in Wednesday's papers.
+
+
+---
+### US immigration agent charged with murder over Alex Pretti shooting
+
+*2026-12-16 00:07*
+
+Border Patrol agent Jesus Ochoa faces two counts of murder over the killing of Pretti, a US citizen, whose death sparked nationwide protests.
 
 
 ---
@@ -206,6 +214,14 @@ After a spell on the sidelines, Rayan Cherki showcased his talent as holders Man
 
 
 ---
+### Stokes signed & Pathirana breaks IPL auction record
+
+*2026-12-16 09:14*
+
+Ben Stokes is signed by Kolkata Knight Riders and Matheesha Pathirana becomes the record signing in an Indian Premier League auction.
+
+
+---
 ### The visually impaired 'climbing nerd' with new summit to scale
 
 *2026-12-16 06:44*
@@ -222,24 +238,16 @@ Ipswich are 18th in the Premier League and winless in their past nine games - ca
 
 
 ---
-### 'I suffered a lot' - Khelif wins on boxing return
+### Boxer Khelif wins first fight since Olympic controversy
 
-*2026-12-16 07:29*
+*2026-12-16 09:35*
 
 Imane Khelif says she is "only looking at the positive" after winning her first professional bout since claiming Olympic gold in 2024.
 
 
 ---
-### Self, 17, becomes second-youngest main-draw winner
+### How Man Utd youngsters can help first-team situation
 
-*2026-12-15 17:14*
+*2026-12-16 07:52*
 
-Teenage sensation Archie Self becomes the second-youngest player to win in the main draw of the PDC World Championship with a sparkling display against Spain's Cristo Reyes.
-
-
----
-### Hockey and equestrian miss out on automatic 2032 Olympics spots
-
-*2026-12-15 20:03*
-
-Hockey, golf and all three equestrian events miss out on automatic inclusion for the 2032 Brisbane Olympics.
+Manchester United U21s boss Adam Lawrence wants the club's youngsters to prove they are ready for a first-team chance.

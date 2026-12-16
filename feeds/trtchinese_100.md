@@ -228,46 +228,6 @@
 
 报道称，中国国家主席习近平表示：“双方要坚定不移坚持这一建设性战略稳定关系，尊重彼此核心利益和重大关切，继续引领中美关系这艘大船沿着正确航向行稳致远。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fap%2F2026%2F11%2F11%2F6af3d548403787eddf803a2d%2Foriginal%2F559785bb-acdf-410f-8e15-d07e8d6ed186-1794364744662.jpg&q=75" alt="中国就南海局势紧张问题对菲律宾发出严厉警告"></div><p align="center"><em>中国就南海局势紧张问题对菲律宾发出严厉警告</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b13796cd52c4d84bbfad3a0%2Foriginal%2F93861547-52bb-4b31-b4ce-2f94bd0989dc-1796438380478.jpg&q=75" alt="中国隧道火灾致20余人死亡"></div><p align="center"><em>中国隧道火灾致20余人死亡</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fap%2F2026%2F06%2F06%2F6a237fbc9654e8f3ba6ebc13%2Foriginal%2F353a40c1-d7b7-48d4-89c5-677d0094ea6e-1780711356772.jpg&q=75" alt="中国人工智能产业规模突破1800亿美元"></div><p align="center"><em>中国人工智能产业规模突破1800亿美元</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fap%2F2026%2F11%2F27%2F6b096279c3abba7ebd8b2964%2Foriginal%2F3d1a561f-1805-4e48-be6c-54c6b1a90453-1795777145828.jpg&q=75" alt="台湾地方选举投票正式开始"></div><p align="center"><em>台湾地方选举投票正式开始</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F11%2F25%2F6b062d6de3c66f9d2584b809%2Foriginal%2F7b9f9cdf-a86c-4e03-a29c-b1d625ca1b9f-1795566957639.JPG&q=75" alt="中国发射神舟二十四号载人飞船，搭载巴基斯坦首位宇航员"></div><p align="center"><em>中国发射神舟二十四号载人飞船，搭载巴基斯坦首位宇航员</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F03%2F31%2F69cbb416b6c02d6e408969cc%2Foriginal%2F660dcfdf-6462-49f2-9407-7d137440661f-1774957590786.jpg&q=75" alt="美国陪审团裁定中国科技巨头华为窃取商业机密"></div><p align="center"><em>美国陪审团裁定中国科技巨头华为窃取商业机密</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F11%2F18%2F6afd348282b670fa7c7adc05%2Foriginal%2F63ac7405-4363-44b2-aec2-527b16bc348f-1794978946903.jpg&q=75" alt="习近平反对以色列在约旦河西岸强占土地"></div><p align="center"><em>习近平反对以色列在约旦河西岸强占土地</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F09%2F21%2F6ab135cd7ab4176013d08e6e%2Foriginal%2F82ed3b02-36fb-4072-ab70-cfd389e1e564-1789998541895.jpg&q=75" alt="中国要求美国撤回电信限制"></div><p align="center"><em>中国要求美国撤回电信限制</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F08%2F10%2F6a797e547f9988124151cde4%2Foriginal%2F12ac69d0-0ca8-4409-9610-a92a0e91d224-1786347092109.jpg&q=75" alt="欧盟重申对国际刑事法院的支持"></div><p align="center"><em>欧盟重申对国际刑事法院的支持</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F11%2F12%2F6af5a8db4c70a8358bc85ae1%2Foriginal%2F81c263a3-aa85-4dd4-a4b7-1f83a5cf1ec0-1794484443024.jpg&q=75" alt="土耳其与中国在可再生能源领域签署约150亿美元的投资协议"></div><p align="center"><em>土耳其与中国在可再生能源领域签署约150亿美元的投资协议</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F13%2F6ace106f920a34a369b9ccb9%2Foriginal%2F4a5ce077-9dca-4b61-9f83-7773117c8a47-1791889519820.JPG&q=75" alt="中国：美国以间谍指控为借口限制技术"></div><p align="center"><em>中国：美国以间谍指控为借口限制技术</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F11%2F09%2F6af17c45b300cd1cf71794ee%2Foriginal%2Fef133ff9-d3ac-4f17-b3cd-253c5d31b2b0-1794210885459.webp&q=75" alt="中国将暂停对美加征关税措施再延长两个月"></div><p align="center"><em>中国将暂停对美加征关税措施再延长两个月</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F11%2F09%2F6af1648b4e38c5525a017ea4%2Foriginal%2Fb2c060e1-1347-46f6-adb9-482ffbea05c3-1794204811365.jpg&q=75" alt="中国北部一栋公寓发生火灾：致14人死"></div><p align="center"><em>中国北部一栋公寓发生火灾：致14人死</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F11%2F02%2F6ae8791732b417df4c7517ad%2Foriginal%2F7a063be7-da20-4b82-8d22-e8749a878eb5-1793620247416.webp&q=75" alt="中国在美国中期选举后释放愿与美国合作信号"></div><p align="center"><em>中国在美国中期选举后释放愿与美国合作信号</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F08%2F05%2F6a730f43bc2d17664ff38f91%2Foriginal%2Ff4f7e7a7-2b13-4ab4-8bcb-3002b606dc32-1785925443844.jpg&q=75" alt="台湾：中国军机在台湾岛周围飞行19次"></div><p align="center"><em>台湾：中国军机在台湾岛周围飞行19次</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F22%2F6a399a9b90d7c0920a7babc2%2Foriginal%2Fee259abf-119d-46bf-ae99-36e0f679ccc2-1782160027531.jpg&q=75" alt="中国品牌因姆巴佩被指发表影射毛泽东的言论而终止与其合作"></div><p align="center"><em>中国品牌因姆巴佩被指发表影射毛泽东的言论而终止与其合作</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F22%2F6ad9c12da577b9c7fe624d76%2Foriginal%2F2702a395-52f0-4527-a225-4839be81d36c-1792655661683.jpg&q=75" alt="台风蔷琵导致台湾超过14.6万户家庭停电"></div><p align="center"><em>台风蔷琵导致台湾超过14.6万户家庭停电</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F07%2F20%2F6a5dc4c0f81a6326605bb1b1%2Foriginal%2F4876fb60-1f1c-4965-9294-9728a18af100-1784530112229.jpg&q=75" alt="中国以“再军事化”担忧为由而对日本实施稀土限制"></div><p align="center"><em>中国以“再军事化”担忧为由而对日本实施稀土限制</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F16%2F6ad19554aec7084b937d2cd6%2Foriginal%2F16b2d0ed-f055-40e5-b7f9-a0b0fa708bd5-1792120148223.JPG&q=75" alt="中国表示，以色列应停止在约旦河西岸“强迫建立”非法定居点"></div><p align="center"><em>中国表示，以色列应停止在约旦河西岸“强迫建立”非法定居点</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F08%2F05%2F6a72eaf44f01aaf1576786a3%2Foriginal%2F72356ce0-220f-41c7-b9cc-ce8707589e6e-1785916148492.jpg&q=75" alt="中国成功将10颗卫星送入轨道"></div><p align="center"><em>中国成功将10颗卫星送入轨道</em></p>
-
 
 ---
 ### 从加沙到地区战争：内塔尼亚胡的毁灭遗产
@@ -357,8 +317,6 @@ netanyahu trump / TRT World
 加沙废墟下被困的生命，失去父母的孩子，在洪水中挣扎求生的家庭，利比亚空无一人的村庄，以及叙利亚迫切深化的政治分裂……这一切的一切都是内塔尼亚胡时代给中东留下的沉重遗产。
 
 现在，所有人的目光都集中在即将组建的以色列新政府上。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F06%2F69d3e30f8c273a09abbdc23a%2Foriginal%2F8e122338-2dc7-48c8-99cf-66adb080dca6-1775493903238.jpg&q=75" alt="埃尔多安总统将前往美国"></div><p align="center"><em>埃尔多安总统将前往美国</em></p>
 
 
 ---
@@ -463,8 +421,6 @@ Tuesday’s vote endorses a memorandum of understanding signed in November 2019 
 利比亚批准该协议，对希腊利用利比亚政治分裂来质疑该协议合法性的策略造成了打击。雅典方面仍在就该协议的合法性进行辩论，但议会的批准却巩固了安卡拉的外交地位。
 
 在缺乏针对相互竞争的海洋主权主张的谈判的情况下，该争端有陷入外交抗议僵局的风险，而土耳其和利比亚则继续在东地中海巩固其地位。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F06%2F69d3e30f8c273a09abbdc23a%2Foriginal%2F8e122338-2dc7-48c8-99cf-66adb080dca6-1775493903238.jpg&q=75" alt="埃尔多安总统将前往美国"></div><p align="center"><em>埃尔多安总统将前往美国</em></p>
 
 
 ---
@@ -621,6 +577,8 @@ Turkish FM Hakan Fidan met Mohamed Miftah Takala, Chairman of the High Council o
 这一最新决定，在自2019年起生效的谅解备忘录框架下，进一步加强了在利比亚的机构支持。这一进展对于两国在海洋管辖区及经济合作方面采取协同行动具有重要意义。
 
 塔什奇表示，土耳其在开展外交接触的同时保持实地存在，这对发展与利比亚各派系的关系起到了积极作用。预计未来双方的合作将围绕维护利比亚的统一、保护其资源以及捍卫其在东地中海的权益而推进。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F06%2F69d3e30f8c273a09abbdc23a%2Foriginal%2F8e122338-2dc7-48c8-99cf-66adb080dca6-1775493903238.jpg&q=75" alt="埃尔多安总统将前往美国"></div><p align="center"><em>埃尔多安总统将前往美国</em></p>
 
 
 ---
@@ -844,8 +802,6 @@ Turkish FM Hakan Fidan met Mohamed Miftah Takala, Chairman of the High Council o
 
 土耳其强烈谴责针对美国伊斯兰中心的袭击事件
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F06%2F69d3e30f8c273a09abbdc23a%2Foriginal%2F8e122338-2dc7-48c8-99cf-66adb080dca6-1775493903238.jpg&q=75" alt="埃尔多安总统将前往美国"></div><p align="center"><em>埃尔多安总统将前往美国</em></p>
-
 
 ---
 ### 美国加大对古巴的施压力度：将向关塔那摩湾派遣军队
@@ -989,6 +945,8 @@ Turkish FM Hakan Fidan met Mohamed Miftah Takala, Chairman of the High Council o
 在迈阿密期间，埃尔多安还会见了福特汽车公司总裁兼首席执行官吉姆·法利及其率领的代表团。
 
 结束在迈阿密举行的G20领导人峰会期间的活动后，埃尔多安于昨夜土耳其时间00时45分离开美国。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F06%2F69d3e30f8c273a09abbdc23a%2Foriginal%2F8e122338-2dc7-48c8-99cf-66adb080dca6-1775493903238.jpg&q=75" alt="埃尔多安总统将前往美国"></div><p align="center"><em>埃尔多安总统将前往美国</em></p>
 
 
 ---
@@ -1404,6 +1362,8 @@ To Pontiki新闻网站则强调，雅典正密切关注迈阿密的事态发展�
 
 特朗普表示，美国和土耳其一直是很好的盟友，两国也一直相互友好相待。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F06%2F69d3e30f8c273a09abbdc23a%2Foriginal%2F8e122338-2dc7-48c8-99cf-66adb080dca6-1775493903238.jpg&q=75" alt="埃尔多安总统将前往美国"></div><p align="center"><em>埃尔多安总统将前往美国</em></p>
+
 
 ---
 ### 泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争
@@ -1645,6 +1605,8 @@ Cumhurbaşkanı Erdoğan, G20 Liderler Zirvesi'ne katılmak üzere ABD'de
 埃尔多安总统与沙特阿拉伯王储萨勒曼通电话
 
 土耳其强烈谴责针对美国伊斯兰中心的袭击事件
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F06%2F69d3e30f8c273a09abbdc23a%2Foriginal%2F8e122338-2dc7-48c8-99cf-66adb080dca6-1775493903238.jpg&q=75" alt="埃尔多安总统将前往美国"></div><p align="center"><em>埃尔多安总统将前往美国</em></p>
 
 
 ---
@@ -2248,8 +2210,6 @@ TDT在匈牙利首都布达佩斯开设了代表处，此举旨在不仅加强�
 
 当陵墓上的灰尘和蜘蛛网最终被清除后，加扎利的思想将在世界上得到更多的体现。也许世人在生活和工作上将比以往任何时候都更需要加扎利的教诲。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F06%2F69d3e30f8c273a09abbdc23a%2Foriginal%2F8e122338-2dc7-48c8-99cf-66adb080dca6-1775493903238.jpg&q=75" alt="埃尔多安总统将前往美国"></div><p align="center"><em>埃尔多安总统将前往美国</em></p>
-
 
 ---
 ### 随着时间的推移，宝莱坞对穆斯林的描绘已经从好变得丑陋。
@@ -2409,8 +2369,6 @@ TRT合拍的《All of a Sudden》和《Minotaur》两部电影在第84届金球�
 马姆达尼表示，纽约是美国文化最多元的大都市，在支持城市多样性的同时，也应加强维系社会不同群体的纽带。
 
 马姆达尼指出，纽约有超过1.7万名突厥裔居民。他表示，很高兴纽约能够举办电影节开幕活动，并对组织者为推广突厥社群的文化遗产和传统所作的努力表示祝贺。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F06%2F69d3e30f8c273a09abbdc23a%2Foriginal%2F8e122338-2dc7-48c8-99cf-66adb080dca6-1775493903238.jpg&q=75" alt="埃尔多安总统将前往美国"></div><p align="center"><em>埃尔多安总统将前往美国</em></p>
 
 
 ---

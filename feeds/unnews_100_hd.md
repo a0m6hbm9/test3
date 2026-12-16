@@ -24,7 +24,7 @@ Anthropic国际特使杰夫·布莱希在发言中先引用本公司首席执行
 
 布莱希表示，没有任何公司或国家能独自做到这一点，需要通过人工智能安全研究所、联合国、G20、G7和人工智能峰会共同推进。
 
-Loading 谷歌：用技术识别AI生成内容，让安全机制接受第三方检验
+谷歌：用技术识别AI生成内容，让安全机制接受第三方检验
 
 谷歌信任与安全及负责任人工智能副总裁大卫·布莱登在发言中引用本公司首席执行官桑达尔·皮查伊的警告：数字鸿沟不能变成人工智能鸿沟。
 
@@ -596,17 +596,21 @@ UNICEF 拉丁美洲和加勒比地区有210万儿童和青少年未入学，或�
 
 *2026-08-25 18:17*
 
+Video 3
+
 Seek 10 seconds backwards
 
 Seek 10 seconds forward
 
-00:00 / 00:00
+00:00 / 39:08
 
 Mute
 
 Volume control
 
 Press TAB to open volume control Use the arrows to control the volume
+
+Settings
 
 Turn on Picture in picture
 
@@ -632,6 +636,10 @@ Play video
 
 从BBC新闻编辑室里“哒哒哒”的打字声，到联合国花园里一座座为和平牺牲者立起的雕像，刘克凡经历的，是媒体从“独家”到“过载”的时代变迁。而他仍然相信，联合国的故事，是一座讲不完的富矿——“重要的是，我们到底要怎么把它们传播出去”。
 
+Video 4
+
+Share
+
 下载适用于您的 iOS 或 Android 设备的联合国新闻应用程序
 
 * 世界交汇点
@@ -644,17 +652,23 @@ Play video
 
 *2025-09-22*
 
+Video 3
+
+Loading
+
 Seek 10 seconds backwards
 
 Seek 10 seconds forward
 
-00:00 / 00:00
+00:00 / 56:00
 
 Mute
 
 Volume control
 
 Press TAB to open volume control Use the arrows to control the volume
+
+Settings
 
 Turn on Picture in picture
 
@@ -673,6 +687,10 @@ Play video
 由联合国全球传播部与上海文广国际传播中心联合制作的纪录片《联合国80后》，跨越四大洲历时一年拍摄和制作，将镜头对准年轻一代联合国工作人员。他们或许只是庞大机构中的普通一员，却以专业、勇气与坚持，守护着联合国的初心与理想。
 
 影片通过五位典型人物的故事，串联起难民救助、人道主义救援、气候变化、跨国犯罪打击和维和行动等多个领域。他们的面孔，成为今日联合国最鲜活的注脚。
+
+Video 4
+
+Share
 
 联合国新闻 联合国难民署的高级采购官罗比娜·科洛克。
 

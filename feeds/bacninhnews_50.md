@@ -26,6 +26,50 @@
 
 
 ---
+### 3D Mapping技术再现越南全民抗战历史
+
+*2026-12-16*
+
+3D Mapping技术再现越南全民抗战历史
+
+(北宁报网）12月15日下午，“山河檄文·独立渴望——胡志明主席与《全民抗战号召书》”专题展览在河内胡志明博物馆开幕。
+
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/16/ct2.jpg?w=800&ssl=1&quality=75"></div>
+
+12月15日下午，“山河檄文·独立渴望——胡志明主席与《全民抗战号召书》”专题展览在河内胡志明博物馆开幕。
+
+展览由越共中央宣教部和文化、体育与旅游部联合指导，政治理论司与胡志明博物馆共同主办，旨在纪念越南全国抗战80周年（1946年12月19日—2026年12月19日）。
+
+展览展出150多件文献、实物和图片，其中包括多份首次公开的珍贵史料，带领观众重温越南全民抗战的历史，了解胡志明主席在抗战建国初期展现的战略远见和卓越领导作用以及全民族团结一心、共赴国难的伟大力量。“决死为祖国决生”的英雄气概，历经岁月依然熠熠生辉，成为激励全党、全民、全军团结奋斗的精神力量，鼓舞越南人民在民族奋发图强的新时代建设繁荣富强的国家。
+
+开幕式上，中央宣教部副部长、教授裴怀山指出，1945年八月革命胜利后，越南虽然赢得独立，但新生政权面临严峻考验：国内饥饿和文盲问题亟待解决，国家还面临再次遭受侵略的危险。面对复杂局势，胡志明主席、党中央和政府始终努力争取和平，珍惜每一次对话机会，力求为国家争取更多和平发展的时间。然而，当国家独立受到威胁时，胡志明主席毅然发出《全民抗战号召书》。1946年12月19日晚，河内军民本着 “决死为祖国决生”精神打响保卫首都的战斗，展开了持续60个昼夜的英勇斗争。与此同时，全国各地军民纷纷响应，奋起抗击侵略者。
+
+裴怀山表示，此次展览通过珍贵的图片、文献和实物，让观众更加全面地了解胡志明主席为维护和平所作的外交努力以及他老人家与人民、战士一道克服艰难险阻的革命历程。特别是互动式3D Mapping展映空间“20时03分——山河号令”，借助影像、声音和灯光，将观众带回那个决定民族命运的历史时刻，带来更加直观、深刻的观展体验。
+
+他建议文化、体育与旅游部指导胡志明博物馆加强与学校合作，针对不同年龄段学生组织参观、讲解和交流活动，同时推进历史资料数字化，让教师能够将相关资料用于课堂教学，让更多家庭和国际友人了解越南人民珍视和平与独立的历史缘由。他还希望年轻一代继承先辈的责任与担当，做好本职工作，维护团结，为建设富强、文明、幸福的国家贡献力量。
+
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/16/ct3.jpg?w=800&ssl=1&quality=75"></div>
+
+第一部分以“以不变应万变（1945年9月—1946年12月）”为主题，回顾越南民主共和国成立初期面临的内忧外患以及胡志明主席和党中央领导全国人民巩固政权、开展灭饥和扫盲运动、坚决支持南方抗战，同时灵活争取和平、积极备战的历史进程。
+
+第二部分以“决死为祖国决生（1946年12月—1947年初）”为主题，再现党中央和胡志明主席决定发动全国抗战的历史时刻。《全民抗战号召书》一经发出，便激励全国军民同仇敌忾、奋起抵抗，拉开了越南长期抗战的序幕。
+
+第三部分以“抗战建国（1947—1954年）”为主题，展现全国人民在越南共产党的领导和胡志明主席的指引下，坚持抗战与建国并举，团结抗击法国殖民侵略者，逐步巩固后方、壮大抗战力量的历程。越北战役、边界战役等一系列胜利，特别是1954年奠边府大捷，最终迫使法国签署《日内瓦协定》，结束其在印度支那的战争。
+
+此次展览首次采用3D Mapping技术，将3D影像、声音、灯光和动态效果融为一体，生动再现胡志明主席忧思民族命运以及在万福村那个寒冬之夜作出发动全国抗战历史性决定的情景。通过创新的展示方式，展览让观众真切感受到《全民抗战号召书》凝聚和鼓舞人心的力量，也让昔日的民族英雄气概与新时代越南奋发图强的愿景交相辉映。
+
+展览将开放至2027年4月15日。(完)
+
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/16/vh1.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F16%2Fkt1.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F16%2Fsk.jpg&q=75"></div>
+
+標籤：3D Mapping技术再现越南全民抗战历史
+
+
+---
 ### 北宁市：举办“百年之约”集体婚礼
 
 *2026-12-16*
@@ -152,49 +196,11 @@ Tireco Inc.与Vinachem之间的合作关系建立在Tireco Inc.与Vinachem成员
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F16%2Fsk.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/15/ct.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F16%2Fct.jpg&q=75"></div>
-
-標籤：Vinachem与美国Tireco Inc.签署战略合作备忘录
-
-
----
-### 2026年Food Africa：为越南农产品企业打开北非市场大门
-
-*2026-12-16*
-
-2026年Food Africa：为越南农产品企业打开北非市场大门
-
-(北宁报网）近年来，越南企业持续参加非洲规模最大的食品、饮料及农产品国际展览会——Food Africa，积极推广和展示越南产品。这进一步彰显了越南通过系统、有序的贸易促进活动，深入开拓北非市场的战略部署。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F16%2Fsk.jpg&q=75"></div>
-
-越南企业在2026年Food Africa展上的展位。
-
-近年来，越南企业持续参加非洲规模最大的食品、饮料及农产品国际展览会——Food Africa，积极推广和展示越南产品。这进一步彰显了越南通过系统、有序的贸易促进活动，深入开拓北非市场的战略部署。
-
-非洲规模最大的食品、饮料及农产品国际展览会——第11届Food Africa展于12月7日至10日在埃及首都开罗的埃及国际展览中心举行。
-
-作为中东和非洲地区领先的B2B贸易活动，本届展会规模盛大，吸引了来自50多个国家和地区的1200多家企业参展，为生产商和出口商与国际进口商、分销商搭建了直接对接的平台。
-
-继2025年Food Africa展取得成功并产生积极影响后，越南企业界今年继续以积极、专业的姿态参展。越南企业展区汇聚了Agrinuts、Vinut和Zestro等知名企业，向国际合作伙伴展示了越南具有竞争优势且符合出口标准的农产品和加工食品，包括胡椒、腰果、果干、饮料及各类调味品。
-
-谈及本届展会，越南参展企业代表均高度评价Food Africa 2026的展会规模、吸引力以及务实、高效的贸易对接成效，并期待本届展会成为企业寻找更多战略性进口商、成功签订更多长期订单，进一步扩大越南产品在埃及乃至整个中东和北非地区市场影响力的重要平台。
-
-在Food Africa 2026展会期间，越南驻埃及大使馆负责经济外交事务阮孟成和越南驻埃及商务处代表黎氏娥积极为越南企业提供支持，协助企业开展贸易对接、了解当地市场消费偏好，解答企业在与当地合作伙伴对接过程中遇到的疑问，帮助企业解决市场准入方面的障碍。同时，两位代表还积极向国际合作伙伴和各界人士宣传越南企业的形象。
-
-持续参加Food Africa展会，进一步彰显了越南有计划、有步骤地开展贸易促进活动、深入开拓北非市场的战略部署。
-
-埃及人口众多，对进口粮食和食品的需求旺盛，同时地处重要的贸易枢纽。因此，该展会成为越南商品拓展供应链、推动越南对非出口持续增长的重要桥梁。（完）
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F15%2Fct.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F16%2Fct.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F15%2Fxh1.jpg&q=75"></div>
-
-標籤：2026年Food Africa：为越南农产品企业打开北非市场大门
+標籤：Vinachem与美国Tireco Inc.签署战略合作备忘录
 
 
 ---
@@ -372,55 +378,13 @@ G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
 
 ---
-### 苏林总书记、国家主席见证越美双方交换多份双边合作文本
-
-*2026-12-14*
-
-苏林总书记、国家主席见证越美双方交换多份双边合作文本
-
-(北宁报网）出席2026年G20峰会并在美国开展系列双边活动期间，当地时间12月13日下午，越共中央总书记、国家主席苏林和越南高级代表团在迈阿密市见证了越美伙伴交换多份双边合作文本。
-
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/14/ct.jpg?w=800&ssl=1&quality=75"></div>
-
-出席2026年G20峰会并在美国开展系列双边活动期间，当地时间12月13日下午，越共中央总书记、国家主席苏林和越南高级代表团在迈阿密市见证了越美伙伴交换多份双边合作文本。
-
-越南财政部长吴文俊在仪式上表示，此次交接的文本有助于推动三个方面的合作，包括扩大经济合作，促进平衡、可持续、互利贸易；增添增长动力；巩固长期合作的体制框架、规范和信任。
-
-吴文俊认为，越南将继续营造便利投资营商环境，满足世界高标准；依法落实各项协议，为应用技术、发展新能力、为两国创造就业和经济价值作出贡献。
-
-美国副国务卿克里斯托弗·兰道在仪式上对两国超越过去分歧建设当今的全面战略伙伴关系给予高度评价，同时对越南经济发展成就表示印象深刻。他指出，越南目前是美国最大、最重要贸易伙伴之一。此次交接的多项合同、文件中的高科技含量反映了双边经济关系的快速发展势头。
-
-此次交接的双方合作文本包括：越南科技部与美国Meta Platforms, Inc.集团关于人工智能和数字技术合作谅解备忘录；
-
-河内市人民委员会与特朗普国际越南股份公司关于批准Trump Tower Hanoi建设投资项目投资主张的决定；
-
-部委所属单位合作文件包括：越南辐射与核安全局与美国核管理委员会、美国Excel集团、D&Y核能解决方案公司的合作文件；越南国家编码、条形码中心与美国Tradelink技术公司的合作文件；
-
-地方、协会的合作文件包括：越南中小型企业协会（VINASME）与Meta Platforms, Inc.、安德鲁斯大学；胡志明市旅游局与EVINTRA公司的合作文件。
-
-大型贸易合同包括：Sun Group集团旗下航空公司Sun PhuQuoc Airways与波音集团签署关于最多购买20架波音777X飞机的协议；
-
-越南航空公司与波音、Avolon、AIP Capital和SMBC Aviation Capital关于租赁19架波音737-8飞机，自2028年起交付的协议。
-
-此外还有关于航空、能源、工业、高科技、医疗、金融、旅游、创新等领域的合作文件。（完）
-
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/14/vh1.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/13/tt.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/13/kt1.jpg?w=800&ssl=1&quality=75"></div>
-
-標籤：苏林总书记、国家主席见证越美双方交换多份双边合作文本
-
-
----
 ### 充分利用自贸协定，拓展出口市场
 
 *2026-12-15*
 
 (北宁报网）在国际贸易持续波动的背景下，实现出口市场多样化、有效利用自由贸易协定（FTA）并拓展合作伙伴网络正成为胡志明市乃至全国企业面临的迫切要求。
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/15/kt.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F15%2Fkt.jpg&q=75"></div>
 
 各家企业正在胡志明市贸易投资促进中心展厅展示其产品。
 
@@ -448,11 +412,11 @@ G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
 胡志明市绿色海运贸易运输有限责任公司副总经理阮理长安认为，为在2027—2028年期间保持市场份额，面对各市场日益从价格竞争转向合规要求的趋势，企业需要转变经营思路。企业不能再仅仅在收到订单后才准备相关文件，而应提前主动规范各项流程，开展检测、测量碳排放、使用符合要求的包装，并投资建设第三方物流服务仓储体系。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/14/dl.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Fdl.jpg&q=70"></div>
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/14/gd.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Fgd.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/14/xh.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Fxh.jpg&q=75"></div>
 
 標籤：充分利用自贸协定、拓展出口市场
 
@@ -466,7 +430,7 @@ G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
 (北宁报网）安江省严格执行“三不”原则，加强施工进度管控，提高公共投资资金拨付效率，全力推进服务于在富国特区举行的2027年APEC领导人会议的重点工程项目建设。
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/15/kt-copy-1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F15%2Fkt-copy-1.jpg&q=70"></div>
 
 全力推进服务2027年APEC会议的21个项目建设。
 
@@ -486,9 +450,9 @@ G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F15%2Ftt2.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/15/tt1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F15%2Ftt1.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/15/tt.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F15%2Ftt.jpg&q=75"></div>
 
 標籤：严格落实'三不'原则、全力推进服务2027年APEC会议的21个项目建设
 
@@ -502,7 +466,7 @@ G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
 （北宁报网）第五区域海关分局进出口额首次突破3000亿美元，国家预算收入达201.35亿越盾，彰显了北宁市和太原省的生产与贸易活力。
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/14/ct7.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Fct7.jpg&q=75"></div>
 
 吴新凤同志和阮成明同志受托向成绩突出的个人颁发政府总理奖状。
 
@@ -514,7 +478,7 @@ G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
 值此之际，第五区域海关分局举行了仪式，标记着进出口额突破3000亿美元的纪录；同时表彰了典型进出口企业。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/14/sk.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Fsk.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Fkt.jpg&q=75"></div>
 
@@ -530,7 +494,7 @@ G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
 (北宁报网）凭借持续增长的FDI、完善的工业配套和成本优势，越南正成为中国台湾制造企业拓展东南亚市场的重要选择。
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/14/kt.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Fkt.jpg&q=75"></div>
 
 越南成为中国台湾企业拓展东南亚制造业的重要目的地。
 
@@ -556,11 +520,11 @@ G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
 总体来看，越南吸引外资的优势正从劳动力成本向工业配套、基础设施和综合运营能力延伸。本次论坛整合第一太平戴维斯的市场咨询、VSIP的工业园区体系、BW Industrial的厂房解决方案及Ascentium的企业咨询服务，为中国台湾制造企业在越南选择生产基地和投资模式提供参考。
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/14/qp.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Fqp.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/14/tt.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Ftt.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/14/ct.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Fct.jpg&q=75"></div>
 
 標籤：越南成为中国台湾企业拓展东南亚制造业的重要目的地
 
@@ -572,7 +536,7 @@ G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
 （北宁报网）北宁市人民委员会主席、市委副书记范黄山日前主持会见并与赴当地了解投资机会的中国台湾企业代表团举行工作会谈。
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/11/chu-tich-pham-hoang-son-tiep-doanh-nghiep-dai-loan-4.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F11%2Fchu-tich-pham-hoang-son-tiep-doanh-nghiep-dai-loan-4.jpg&q=75"></div>
 
 北宁市人民委员会主席、市委副书记范黄山和北宁市人民委员会副主席范文盛等领导出席会议。
 
@@ -580,7 +544,7 @@ G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
 在会谈开场致辞中，北宁市人民委员会主席范黄山对代表团到访北宁表示欢迎。他介绍了北宁市的基本情况，并指出，北宁是工业发展较为发达的城市，招商引资工作始终位居全国前列。2026年，北宁市
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/11/lanh-dao-doanh-nghiep-phat-bieu.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F11%2Flanh-dao-doanh-nghiep-phat-bieu.jpg&q=75"></div>
 
 华新丽华集团总经理焦子谦介绍集团下一步在北宁市开展的投资计划。
 
@@ -590,7 +554,7 @@ G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
 在会谈中，华新丽华集团总经理焦子谦介绍了企业的整体实力。该集团业务涉及基础材料、特种材料、房地产、半导体、电子元器件及显示屏等多个领域，在全球拥有广泛的生产网络。华新丽华集团在为航空航天、汽车、医疗和能源等行业供应高标准材料方面拥有多年经验。
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/11/doanh-nghiep-dai-loan.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F11%2Fdoanh-nghiep-dai-loan.jpg&q=75"></div>
 
 允强实业股份有限公司总经理张博凯介绍企业情况，并就推动项目尽早在当地落地实施向北宁市提出了建议。
 
@@ -606,13 +570,51 @@ G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
 值此机会，北宁市人民委员会主席范黄山向两大企业领导人代表赠送“北宁文化遗产盘”纪念品。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/11/ct-copy-1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F11%2Fct-copy-1.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/11/dl.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F11%2Fdl.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/11/gd.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F11%2Fgd.jpg&q=75"></div>
 
 標籤：中国台湾两大集团拟在北宁市投资项目
+
+
+---
+### 2026年Food Africa：为越南农产品企业打开北非市场大门
+
+*2026-12-16*
+
+2026年Food Africa：为越南农产品企业打开北非市场大门
+
+(北宁报网）近年来，越南企业持续参加非洲规模最大的食品、饮料及农产品国际展览会——Food Africa，积极推广和展示越南产品。这进一步彰显了越南通过系统、有序的贸易促进活动，深入开拓北非市场的战略部署。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F16%2Fsk.jpg&q=75"></div>
+
+越南企业在2026年Food Africa展上的展位。
+
+近年来，越南企业持续参加非洲规模最大的食品、饮料及农产品国际展览会——Food Africa，积极推广和展示越南产品。这进一步彰显了越南通过系统、有序的贸易促进活动，深入开拓北非市场的战略部署。
+
+非洲规模最大的食品、饮料及农产品国际展览会——第11届Food Africa展于12月7日至10日在埃及首都开罗的埃及国际展览中心举行。
+
+作为中东和非洲地区领先的B2B贸易活动，本届展会规模盛大，吸引了来自50多个国家和地区的1200多家企业参展，为生产商和出口商与国际进口商、分销商搭建了直接对接的平台。
+
+继2025年Food Africa展取得成功并产生积极影响后，越南企业界今年继续以积极、专业的姿态参展。越南企业展区汇聚了Agrinuts、Vinut和Zestro等知名企业，向国际合作伙伴展示了越南具有竞争优势且符合出口标准的农产品和加工食品，包括胡椒、腰果、果干、饮料及各类调味品。
+
+谈及本届展会，越南参展企业代表均高度评价Food Africa 2026的展会规模、吸引力以及务实、高效的贸易对接成效，并期待本届展会成为企业寻找更多战略性进口商、成功签订更多长期订单，进一步扩大越南产品在埃及乃至整个中东和北非地区市场影响力的重要平台。
+
+在Food Africa 2026展会期间，越南驻埃及大使馆负责经济外交事务阮孟成和越南驻埃及商务处代表黎氏娥积极为越南企业提供支持，协助企业开展贸易对接、了解当地市场消费偏好，解答企业在与当地合作伙伴对接过程中遇到的疑问，帮助企业解决市场准入方面的障碍。同时，两位代表还积极向国际合作伙伴和各界人士宣传越南企业的形象。
+
+持续参加Food Africa展会，进一步彰显了越南有计划、有步骤地开展贸易促进活动、深入开拓北非市场的战略部署。
+
+埃及人口众多，对进口粮食和食品的需求旺盛，同时地处重要的贸易枢纽。因此，该展会成为越南商品拓展供应链、推动越南对非出口持续增长的重要桥梁。（完）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F15%2Fct.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F16%2Fct.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F15%2Fxh1.jpg&q=75"></div>
+
+標籤：2026年Food Africa：为越南农产品企业打开北非市场大门
 
 
 ---
@@ -838,7 +840,7 @@ G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F15%2Ftt2.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/15/tt1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F15%2Ftt1.jpg&q=75"></div>
 
 標籤：北宁市融合航空业人力资源开发的培训与实践
 
@@ -896,11 +898,11 @@ WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参
 
 在推进专业技术建设和抗菌药物耐药性控制的同时，越南医疗卫生行业还通过完善电子病历、电子健康手册，以及实现各级医疗机构间检验和医学影像诊断结果的互联互通与互认，大力推进实质性数字化转型，从而减少重复检查、有效节约医疗成本。此外，医疗就诊管理局还将加强检查监督，并与社会保险机构密切配合，疏通医保结算环节的难点堵点，确保医保基金高效、可持续运行，为各级医疗机构的发展创造有利条件。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/15/kt.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F15%2Fkt.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/14/dl.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Fdl.jpg&q=70"></div>
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/14/gd.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Fgd.jpg&q=75"></div>
 
 標籤：8930万民众接受定期健康体检和筛查
 
@@ -920,7 +922,7 @@ WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参
 
 被联合国教科文组织列入世界遗产名录一年后，东胡民间画的影响力持续渗透到人们的日常生活中。值得注意的是，科技的支持，以及艺人、设计师和年轻一代的创造力，为这种独特的画派开辟了许多新的获取方式。过去，东胡画多以简单的形式悬挂在家中；而如今，其在设计、尺寸和展示形式上都更加丰富多样。。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F16%2Fvh1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/16/vh1.jpg?w=800&ssl=1&quality=75"></div>
 
 装裱好、精心设计成收藏品或木版画的画作也成为具有不同审美价值的展示品。尤其值得一提的是，许多年轻人充分开发东胡画的特色形象和主题，创作出融合传统元素与现代设计风格的应用产品，满足了年轻一代的爱好和需求。
 
@@ -934,7 +936,7 @@ WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参
 
 公共行政与治理学院讲师严春满博士强调年轻一代在遗产保护中的作用，认为遗产保护需要与遗产价值弘扬有机结合，为遗产得以持续传承、创造并适应生活提供便利条件。美术、设计、传媒、文化和旅游专业的学生可以参与研究、制作产品、制作宣传内容，并在现代媒体平台上讲述关于东胡画的新故事。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F16%2Fkt1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/16/kt1.jpg?w=800&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F16%2Fsk.jpg&q=75"></div>
 
@@ -1002,7 +1004,7 @@ WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参
 
 (北宁报网）在全球国际旅游业预计增长1%至2%的背景下，越南旅游业仍保持积极增长势头，2026年前11月接待国际游客达2160万人次。在此基础上，越南旅游业力争2027年实现新突破，着力提升旅游产品质量、行业竞争力和国际地位。
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/11/dl.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F11%2Fdl.jpg&q=75"></div>
 
 古街区独具特色的美食、交流和休闲娱乐空间，不仅丰富了游客的体验，也进一步增强了河内对国际客源市场的吸引力。
 
@@ -1024,7 +1026,7 @@ WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参
 
 另一方面，优先打造多元化旅游产品，包括演艺与遗产、电影与旅游目的地、音乐与节庆活动相结合的产品，以及美食旅游、夜间旅游和会奖旅游（MICE）产品。旅游推广和宣传活动也将朝着专业化、重点化方向推进，加强市场研究和数据应用，为需求预测和政策制定提供依据等。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/11/gd.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F11%2Fgd.jpg&q=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/11/doan-kieu-bao-tieu-bieu-dang-huong-tai-di-tich-quoc-gia-dac-biet-den-do.jpg?w=800&ssl=1&quality=75"></div>
 
@@ -1078,7 +1080,7 @@ WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参
 
 （北宁报网）2026年第十届全国运动会已收官，北宁市体育代表团共夺得了121枚奖牌，其中有42枚金牌，在36个参赛体育代表团中排名第7位。这是北宁市在历届全运会上所取得的最佳赛绩，标志着京北地区顶级体育迈出的大进步。
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/15/tt1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F15%2Ftt1.jpg&q=75"></div>
 
 阮氏莺运动员（中）夺得本届全运会3枚金牌。
 
@@ -1090,11 +1092,11 @@ WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参
 
 1991年出生的运动员范进产在铁人两项（按“跑步—骑行—跑步”顺序完成）比赛中夺得金牌，这是他在2022年和2026年两届全运会上连续第二次夺冠。在他所参加的比赛项目中，他是年龄最大的运动员之一。这些赛绩展现了运动员队伍的稳定性以及后备人才培养工作的成效。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/15/tt.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F15%2Ftt.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F15%2Fsk.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/15/kt.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F15%2Fkt.jpg&q=75"></div>
 
 標籤：北宁市体育代表团在第十届全运会上迎来金牌大丰收
 
@@ -1108,7 +1110,7 @@ WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参
 
 (北宁报网）2026年芽庄午夜马拉松赛12月12日晚在庆和省芽庄坊4月2日广场开幕。本次赛事由庆和省人民委员会主办，庆和报与广播电视台，文化、体育与旅游厅、省公安厅，芽庄坊人民委员会和北芽庄坊人民委员会协办。
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/14/tt.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Ftt.jpg&q=75"></div>
 
 运动员在2026年芽庄午夜马拉松赛中率先冲线。
 
@@ -1120,9 +1122,9 @@ WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参
 
 除了助力当地跑步运动以外，本次赛事是2026年底推介芽庄海滩美景的一项有意义的体育旅游活动。本次赛事有助于丰富地方旅游产品，又有利于刺激旅游需求，并向各阶层民众和游客传播热爱海岛的寄语。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/14/ct.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Fct.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/14/vh1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Fvh1.jpg&q=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/13/tt.jpg?w=800&ssl=1&quality=75"></div>
 
@@ -1322,6 +1324,48 @@ WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参
 
 
 ---
+### 苏林总书记、国家主席见证越美双方交换多份双边合作文本
+
+*2026-12-14*
+
+苏林总书记、国家主席见证越美双方交换多份双边合作文本
+
+(北宁报网）出席2026年G20峰会并在美国开展系列双边活动期间，当地时间12月13日下午，越共中央总书记、国家主席苏林和越南高级代表团在迈阿密市见证了越美伙伴交换多份双边合作文本。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Fct.jpg&q=75"></div>
+
+出席2026年G20峰会并在美国开展系列双边活动期间，当地时间12月13日下午，越共中央总书记、国家主席苏林和越南高级代表团在迈阿密市见证了越美伙伴交换多份双边合作文本。
+
+越南财政部长吴文俊在仪式上表示，此次交接的文本有助于推动三个方面的合作，包括扩大经济合作，促进平衡、可持续、互利贸易；增添增长动力；巩固长期合作的体制框架、规范和信任。
+
+吴文俊认为，越南将继续营造便利投资营商环境，满足世界高标准；依法落实各项协议，为应用技术、发展新能力、为两国创造就业和经济价值作出贡献。
+
+美国副国务卿克里斯托弗·兰道在仪式上对两国超越过去分歧建设当今的全面战略伙伴关系给予高度评价，同时对越南经济发展成就表示印象深刻。他指出，越南目前是美国最大、最重要贸易伙伴之一。此次交接的多项合同、文件中的高科技含量反映了双边经济关系的快速发展势头。
+
+此次交接的双方合作文本包括：越南科技部与美国Meta Platforms, Inc.集团关于人工智能和数字技术合作谅解备忘录；
+
+河内市人民委员会与特朗普国际越南股份公司关于批准Trump Tower Hanoi建设投资项目投资主张的决定；
+
+部委所属单位合作文件包括：越南辐射与核安全局与美国核管理委员会、美国Excel集团、D&Y核能解决方案公司的合作文件；越南国家编码、条形码中心与美国Tradelink技术公司的合作文件；
+
+地方、协会的合作文件包括：越南中小型企业协会（VINASME）与Meta Platforms, Inc.、安德鲁斯大学；胡志明市旅游局与EVINTRA公司的合作文件。
+
+大型贸易合同包括：Sun Group集团旗下航空公司Sun PhuQuoc Airways与波音集团签署关于最多购买20架波音777X飞机的协议；
+
+越南航空公司与波音、Avolon、AIP Capital和SMBC Aviation Capital关于租赁19架波音737-8飞机，自2028年起交付的协议。
+
+此外还有关于航空、能源、工业、高科技、医疗、金融、旅游、创新等领域的合作文件。（完）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Fvh1.jpg&q=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/13/tt.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/13/kt1.jpg?w=800&ssl=1&quality=75"></div>
+
+標籤：苏林总书记、国家主席见证越美双方交换多份双边合作文本
+
+
+---
 ### 越共中央总书记、国家主席苏林抵达迈阿密 开始访美行程
 
 *2026-12-13*
@@ -1330,7 +1374,7 @@ WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参
 
 (北宁报网）当地时间12月12日下午，越共中央总书记、国家主席苏林代表团一行抵达美国迈阿密，开始应美国总统唐纳德·J·特朗普的邀请出席2026年二十国集团（G20）峰会并开展双边活动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F13%2Fct.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/13/ct.jpg?w=800&ssl=1&quality=75"></div>
 
 越南驻美大使阮国勇和越南常驻联合国代表团团长杜雄越大使前来迈阿密国际机场，欢迎越共中央总书记、国家主席苏林。
 
@@ -1346,7 +1390,7 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 <div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/12/ct3.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F12%2Fct1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/12/ct1.jpg?w=800&ssl=1&quality=75"></div>
 
 標籤：越共中央总书记、国家主席苏林抵达迈阿密 开始访美行程
 
@@ -1386,7 +1430,7 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 越南政府副总理黎进珠一同参加会见。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F12%2Fct1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/12/ct1.jpg?w=800&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F11%2Fchu-tich-pham-hoang-son-tiep-doanh-nghiep-dai-loan-4.jpg&q=75"></div>
 
@@ -1404,7 +1448,7 @@ G20峰会：越南发挥作用、提升国家地位，负责任地参与国际�
 
 (北宁报网）越共中央总书记、国家主席苏林率领越南高级代表团于2026年12月12日至15日赴美国出席二十国集团（G20）领导人第二十一次峰会并在美国开展双边活动。这是越南第七次受邀出席G20峰会，体现了国际社会对越南在G20等具有全球作用和影响力的论坛上积极贡献的认可不断提高。
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/11/ct-copy-1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F11%2Fct-copy-1.jpg&q=75"></div>
 
 2026年9月1日，在美国北卡罗来纳州阿什维尔举行的二十国集团财长和央行行长会议。
 
@@ -1436,51 +1480,13 @@ G20峰会：越南发挥作用、提升国家地位，负责任地参与国际�
 
 阮明姮表示，出席此次G20峰会期间，苏林总书记、国家主席将传递越南的强烈信息，即继续推崇多边主义和国际合作，倡导各国平等参与，不论国家规模大小或发展水平高低。越南将以主动、积极和负责任的精神参与峰会，分享发展经验，提出符合国家利益和实际条件的倡议，并推动与各伙伴开展务实合作。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/11/dl.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F11%2Fdl.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/11/gd.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F11%2Fgd.jpg&q=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/11/doan-kieu-bao-tieu-bieu-dang-huong-tai-di-tich-quoc-gia-dac-biet-den-do.jpg?w=800&ssl=1&quality=75"></div>
 
 標籤：G20峰会：越南发挥作用、提升国家地位、负责任地参与国际事务
-
-
----
-### 外交部例行记者会：越共中央总书记、国家主席苏林赴美出席G20峰会并开展系列双边活动，行程丰富、意义重大
-
-*2026-12-11*
-
-外交部例行记者会：越共中央总书记、国家主席苏林赴美出席G20峰会并开展系列双边活动，行程丰富、意义重大
-
-(北宁报网）越南外交部发言人范秋姮12月10日下午在外交部例行记者会上表示，应美国总统唐纳德·特朗普（Donald Trump）邀请，越共中央总书记、国家主席苏林将于12月12日至15日率领越南高级代表团赴美国出席二十国集团（G20）峰会并开展双边活动。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F11%2Fct4.jpg&q=75"></div>
-
-外交部发言人范秋姮表示，二十国集团是制定经济政策、完善全球治理以及寻求大规模经济与金融危机应对方案的首要合作机制。今年二十国集团峰会议程聚焦四大支柱：增长与破除监管壁垒，重点关注数字资产、经济政策、促增长改革及全球失衡问题；科技与创新，重点关注人工智能（AI）；能源，重点关注化石燃料的作用与能源安全；贸易，重点聚焦保障公平竞争。
-
-谈及双边关系时，外交部发言人范秋姮指出，越美关系保持积极发展势头。通过高层及各级互访与接触，政治与外交关系持续得到巩固；经贸与投资关系不断增长；安全与防务合作取得诸多积极成果，特别是在解决战争遗留问题合作领域成效显著。科学技术合作持续向半导体、人工智能、核能以及高素质人力资源培训等高新技术领域拓展。双方还加强在国际和地区场合的协调配合，共同应对彼此关切的地区和全球性问题。
-
-在此次工作访问框架内，越共中央总书记、国家主席苏林将出席二十国集团峰会各场讨论会，同与会各国代表团团长及国际伙伴举行双边会晤与接触，同时同美国领导人、政府以及国会开展双边活动。
-
-在回答记者关于出席二十国集团峰会对越南地位、威望和作用的意义以及越方的期待和优先重点的提问时，外交部发言人范秋姮强调，越共中央总书记、国家主席苏林在此次工作访问期间的各项活动形式多样、内容丰富且意义重大，尤其有助于发挥越南的作用、提升国家地位，并为解决国际社会共同关心的问题作出积极、负责任的贡献。
-
-外交部发言人范秋姮表示，越共中央总书记、国家主席苏林出席二十国集团峰会是越南在新发展阶段贯彻落实对外路线政策的重要举措，有助于拓展发展空间、增强战略自主能力，并吸引国际资源服务于新时期经济增长和国家发展事业。
-
-工作访问期间，越共中央总书记、国家主席苏林将同二十国集团成员国元首、代表团团长及国际伙伴举行多场会晤与接触。这些活动将进一步增进政治互信，推动双边关系取得务实、突破性进展。
-
-谈及对美关系，外交部发言人范秋姮表示，越共中央总书记、国家主席苏林的系列活动将继续巩固政治互信，推动落实高层协议与长期合作框架，从而为两国各领域合作营造长期、可持续的稳定环境。
-
-越共中央总书记、国家主席苏林此次工作访问也是越南同二十国集团成员国及国际社会共同创造新合作机遇、培育新增长动能、提升全球经济治理效能、保持越美关系的积极发展势头，并为地区乃至世界的和平、合作与发展作出积极贡献的重要契机。
-
-在记者会上，针对记者提出关于《越美对等贸易协定》最新进展的提问，外交部发言人范秋姮表示，双方正加紧按规定完成相关技术和法律程序，以尽早签署并实施公平、平衡的对等贸易协定。（完）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F11%2Fkt.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F10%2Fkt.jpg&q=35"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F11%2Fct3.jpg&q=75"></div>
-
-標籤：外交部例行记者会：越共中央总书记、国家主席苏林赴美出席G20峰会并开展系列双边活动、行程丰富、意义重大
 
 
 ---
@@ -1590,7 +1596,7 @@ MViSTA是一套连接越南、泰国、马来西亚和新加坡的国际海底�
 
 范文盛先生代表北宁市领导欢迎深圳市电子信息产业联合会的此次访问，并重申北宁市目前已形成相对完整的电子工业生产生态系统，拥有三星、苹果等众多全球供应链上的大型企业。当地生产的产品种类繁多，涵盖电脑、手机、平板电脑、耳机以及服务于人工智能数据中心设备、服务器、冷却系统和光纤连接设备等。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F09%2Fct-copy-1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/09/ct-copy-1.jpg?w=800&ssl=1&quality=75"></div>
 
 范文盛先生向深圳市电子信息产业联合会和张革副会长赠送纪念品。
 
@@ -1602,7 +1608,7 @@ MViSTA是一套连接越南、泰国、马来西亚和新加坡的国际海底�
 
 会上，与会代表还讨论了北宁市吸引投资和支持投资的政策；深圳市电子信息产业联合会成员企业在构建和发展供应链方面的竞争优势；以及在电子商务和配套产业方面的合作，以帮助企业在国际化过程中优化效率。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F09%2Ftt.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/09/tt.jpg?w=800&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/09/kt1.jpg?w=800&ssl=1&quality=75"></div>
 

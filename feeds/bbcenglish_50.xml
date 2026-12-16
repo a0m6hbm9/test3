@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title><![CDATA[BBC News English（英國廣播公司英文）]]></title>
-  <updated>2026-12-16T08:23:02+00:00</updated>
+  <updated>2026-12-16T09:35:20+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -61,26 +61,6 @@
     <published>2026-12-15T22:01:19+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[US immigration agent charged with murder over Alex Pretti shooting]]></title>
-    <updated>2026-12-16T00:07:01+00:00</updated>
-    <content type="html"><![CDATA[<p>Border Patrol agent Jesus Ochoa faces two counts of murder over the killing of  Pretti, a US citizen, whose death sparked nationwide protests.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Border Patrol agent Jesus Ochoa faces two counts of murder over the killing of  Pretti, a US citizen, whose death sparked nationwide protests.]]></summary>
-    <published>2026-12-16T00:07:01+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Tesco plans grocery deliveries by drone]]></title>
-    <updated>2026-12-16T07:44:32+00:00</updated>
-    <content type="html"><![CDATA[<p>If the trial gets the go-ahead it could be an important step towards the wider use of drones for deliveries.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[If the trial gets the go-ahead it could be an important step towards the wider use of drones for deliveries.]]></summary>
-    <published>2026-12-16T07:44:32+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/c3rrgyz9gj4qo?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[Unrest challenges Lebanese government's pledge to disarm Hezbollah]]></title>
     <updated>2026-12-16T06:09:13+00:00</updated>
@@ -91,8 +71,28 @@
     <published>2026-12-16T06:09:13+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cvkg5k91lj10o?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Avengers: Doomsday receives scathing reviews from critics]]></title>
+    <updated>2026-12-16T04:54:22+00:00</updated>
+    <content type="html"><![CDATA[<p>Critics have questioned if Marvel's multiverse crossover blockbuster is the worst ever film from the franchise.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cvkg5k91lj10o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[Critics have questioned if Marvel's multiverse crossover blockbuster is the worst ever film from the franchise.]]></summary>
+    <published>2026-12-16T04:54:22+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cwjd7mpxl0dvo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Burnham warns AI-led cyber attacks could target bank accounts]]></title>
+    <updated>2026-12-16T09:16:59+00:00</updated>
+    <content type="html"><![CDATA[<p>The prime minister plans to use Britain's G20 presidency to broker worldwide agreement on AI safety.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cwjd7mpxl0dvo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[The prime minister plans to use Britain's G20 presidency to broker worldwide agreement on AI safety.]]></summary>
+    <published>2026-12-16T09:16:59+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Point at which humans can no longer keep pace with AI has begun, Anthropic says]]></title>
+    <title><![CDATA[AI is advancing faster than humans can keep up, Anthropic says]]></title>
     <updated>2026-12-15T18:02:43+00:00</updated>
     <content type="html"><![CDATA[<p>Co-founder Jack Clark says the so-called "singularity" - which has long been predicted by leading figures in AI - is under way.
 </p>]]></content>
@@ -101,14 +101,14 @@
     <published>2026-12-15T18:02:43+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cvkg5k91lj10o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Doomsday for Doomsday: Reviews pan Marvel's Avengers reunion]]></title>
-    <updated>2026-12-16T04:54:22+00:00</updated>
-    <content type="html"><![CDATA[<p>Critics have questioned if Marvel's multiverse crossover blockbuster is the worst ever film from the franchise.
+    <id>https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Tesco plans grocery deliveries by drone]]></title>
+    <updated>2026-12-16T07:44:32+00:00</updated>
+    <content type="html"><![CDATA[<p>If the trial gets the go-ahead it could be an important step towards the wider use of drones for deliveries.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cvkg5k91lj10o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Critics have questioned if Marvel's multiverse crossover blockbuster is the worst ever film from the franchise.]]></summary>
-    <published>2026-12-16T04:54:22+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[If the trial gets the go-ahead it could be an important step towards the wider use of drones for deliveries.]]></summary>
+    <published>2026-12-16T07:44:32+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cr5y1vn46476o?at_medium=RSS&amp;at_campaign=rss</id>
@@ -159,6 +159,16 @@
     <link href="https://www.bbc.co.uk/news/articles/cmpdwg96043xo?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[G20 tensions and BBC funding plans are the top stories in Wednesday's papers.]]></summary>
     <published>2026-12-16T05:36:03+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[US immigration agent charged with murder over Alex Pretti shooting]]></title>
+    <updated>2026-12-16T00:07:01+00:00</updated>
+    <content type="html"><![CDATA[<p>Border Patrol agent Jesus Ochoa faces two counts of murder over the killing of  Pretti, a US citizen, whose death sparked nationwide protests.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[Border Patrol agent Jesus Ochoa faces two counts of murder over the killing of  Pretti, a US citizen, whose death sparked nationwide protests.]]></summary>
+    <published>2026-12-16T00:07:01+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm9w9zgzqlreo?at_medium=RSS&amp;at_campaign=rss</id>
@@ -271,6 +281,16 @@
     <published>2026-12-15T23:20:06+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/sport/cricket/articles/cmz9d824x33vo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Stokes signed & Pathirana breaks IPL auction record]]></title>
+    <updated>2026-12-16T09:14:47+00:00</updated>
+    <content type="html"><![CDATA[<p>Ben Stokes is signed by Kolkata Knight Riders and Matheesha Pathirana becomes the record signing in an Indian Premier League auction.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/cricket/articles/cmz9d824x33vo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[Ben Stokes is signed by Kolkata Knight Riders and Matheesha Pathirana becomes the record signing in an Indian Premier League auction.]]></summary>
+    <published>2026-12-16T09:14:47+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/sport/sport-climbing/articles/cm1ewy04gw17o?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[The visually impaired 'climbing nerd' with new summit to scale]]></title>
     <updated>2026-12-16T06:44:15+00:00</updated>
@@ -292,32 +312,22 @@
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/boxing/articles/ck1l039m2l3ro?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA['I suffered a lot' - Khelif wins on boxing return]]></title>
-    <updated>2026-12-16T07:29:09+00:00</updated>
+    <title><![CDATA[Boxer Khelif wins first fight since Olympic controversy]]></title>
+    <updated>2026-12-16T09:35:20+00:00</updated>
     <content type="html"><![CDATA[<p>Imane Khelif says she is "only looking at the positive" after winning her first professional bout since claiming Olympic gold in 2024.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/sport/boxing/articles/ck1l039m2l3ro?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[Imane Khelif says she is "only looking at the positive" after winning her first professional bout since claiming Olympic gold in 2024.]]></summary>
-    <published>2026-12-16T07:29:09+00:00</published>
+    <published>2026-12-16T09:35:20+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/darts/articles/c65y1n08nz57o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Self, 17, becomes second-youngest main-draw winner]]></title>
-    <updated>2026-12-15T17:14:45+00:00</updated>
-    <content type="html"><![CDATA[<p>Teenage sensation Archie Self becomes the second-youngest player to win in the main draw of the PDC World Championship with a sparkling display against Spain's Cristo Reyes.
+    <id>https://www.bbc.co.uk/sport/football/articles/cmg467vwdkp9o?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[How Man Utd youngsters can help first-team situation]]></title>
+    <updated>2026-12-16T07:52:48+00:00</updated>
+    <content type="html"><![CDATA[<p>Manchester United U21s boss Adam Lawrence wants the club's youngsters to prove they are ready for a first-team chance.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/darts/articles/c65y1n08nz57o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Teenage sensation Archie Self becomes the second-youngest player to win in the main draw of the PDC World Championship with a sparkling display against Spain's Cristo Reyes.]]></summary>
-    <published>2026-12-15T17:14:45+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/olympics/articles/cqgm30wx9gzno?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Hockey and equestrian miss out on automatic 2032 Olympics spots]]></title>
-    <updated>2026-12-15T20:03:29+00:00</updated>
-    <content type="html"><![CDATA[<p>Hockey, golf and all three equestrian events miss out on automatic inclusion for the 2032 Brisbane Olympics.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/olympics/articles/cqgm30wx9gzno?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Hockey, golf and all three equestrian events miss out on automatic inclusion for the 2032 Brisbane Olympics.]]></summary>
-    <published>2026-12-15T20:03:29+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cmg467vwdkp9o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[Manchester United U21s boss Adam Lawrence wants the club's youngsters to prove they are ready for a first-team chance.]]></summary>
+    <published>2026-12-16T07:52:48+00:00</published>
   </entry>
 </feed>

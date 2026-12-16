@@ -1,3 +1,347 @@
+### 调高外国车入境费 狮城驻新山总领事：缩小外国与本地车成本差距
+
+*2026-12-16 16:14｜8world*
+
+摘要：新加坡明年1月1日起调高外国车辆入境准证和货车准证费用，以缩小外国和本地车辆成本差距。
+
+每年10天免缴准证费优惠和平日免费时段将取消；周末和新加坡公共假期仍免缴车辆入境准证费。
+
+外国注册货车准证月费从40元调高至70元；陆路关卡缴费程序维持不变，仍用Autopass付款。
+
+新马跨境德士配额已从上月16日起增至各500辆，并增设跨境电召车服务和上车点。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/jb.jpg?w=1200&ssl=1&quality=75" alt="我国明年1月1日起调高外国车辆入境准证（VEP）和货车准证（GVP）费用。（图：马新社）"></div>
+
+我国明年1月1日起调高外国车辆入境准证（VEP）和货车准证（GVP）费用。（图：马新社）
+
+新加坡明年 1 月 1 日起，调高外国车辆入境准证（ VEP ）和货车准证（ GVP ）费用，以缩小外国和本地注册车辆所承担的成本差距。
+
+据马新社报道，新加坡驻新山总领事黄冠凯书面回复询问时指出，近年来两国车辆相关成本差距逐渐扩大，因此新加坡决定调整相关收费。
+
+他解释，取消每年十天免缴车辆入境准证费的优惠，以及平日的免费时段，主要是为了鼓励驾驶人士将非必要的跨境行程安排在周末和我国公共假期。
+
+他强调，外国车辆在周末和我国公共假期仍可免缴车辆入境准证费。
+
+他说，准证收费有别于公路电子收费（ ERP ），陆路关卡缴费程序维持不变。所有外国注册车辆无论是否安装智能行车器（ OBU ），仍须使用自动通行卡（ Autopass ）缴付相关费用。
+
+他也说明，车辆入境准证和货车准证收费有别于公路电子收费（ ERP ）制度，陆路关卡现有的缴费程序将维持不变。
+
+所有外国注册车辆无论是否安装智能行车器（ OBU ），仍须在我国陆路关卡的通关柜台使用自动通行卡（ Autopass ），缴付车辆入境准证费、过路费和相应道路收费（ RRC ）等适用费用。
+
+此外，外国注册货车的货车准证月费将从目前的 40 元调高至 70 元。货运业者仍可在新收费生效前，以现有价格购买准证。
+
+关于跨境交通服务方面，黄冠凯指出，新马两国已分阶段增加跨境德士计划（ CBTS ）下的持牌德士配额，从原本各 200 辆增至各 300 辆，并从上个月 16 日起进一步增至各 500 辆。
+
+他说，两国今年 5 月 4 日落实的跨境德士计划改善措施，也优先引进车身较大和较高档的德士，以满足旅客的需求。
+
+此外，两国也发出首张跨境电召车服务营运执照，并增设三个指定上车地点。跨境德士也获准在各自注册的国家境内任何地点载客。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/003_1.jpg?w=1200&ssl=1&quality=75" alt="20261216 Thai"></div><p align="center"><em>20261216 Thai</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/01/17/2025-01-17_20h02_44.png?w=1200&ssl=1&quality=75" alt="12月下半月续迎多雨天气 多数日子午后会有雷阵雨"></div><p align="center"><em>12月下半月续迎多雨天气 多数日子午后会有雷阵雨</em></p>
+
+標籤：马来西亚、VEP、调高、GVP、成本
+
+
+---
+### 涉在警队服役期间集体霸凌室友 三男子被判短期拘留及社区服务
+
+*2026-12-16 17:20｜8world*
+
+摘要：三名男子在警察部队服役期间集体霸凌室友，还轮流用下体碰触受害者身体，各被判短期拘留14天，同时须完成社区服务。
+
+短期拘留令属于社区刑罚的一种，最长为14天，目的是让罪犯体验狱中生活，起到阻吓作用，但不会留下犯罪记录。
+
+《8视界新闻网》早前曾报道，警方受询时表示，事发后已展开调查，并立即将三名被告调往行政岗位。三人目前已完成全职国民服役，警方会对他们采取内部处分。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/09/screenshot_2025-10-09_at_4.03.28_pm.png?w=1200&ssl=1&quality=75" alt="国家法院。（图：CNA/Koh Wan Ting）"></div>
+
+国家法院。（图：CNA/Koh Wan Ting）
+
+三名男子在警察部队服役期间集体霸凌室友，还轮流用下体碰触受害者身体，各被判短期拘留（Short Detention Order）14天，同时须完成社区服务。
+
+亚洲新闻台CNA报道，三名现年24岁、25岁及26岁的被告，被指在2023年将一名当时21岁的受害者按住，然后轮流用下体碰触受害者身体。
+
+由于法庭颁布禁令，禁止公开被告及受害者的身份及案发地点，因此三名被告的姓名不得公开。
+
+针对按住受害者，三名被告承认一项使用刑事暴力的控状。其中年龄最大的被告，还承认另外几项涉及第二名受害者的类似控状。
+
+根据法庭文件，三人在2023年11月案发时，都是警队的全职国民服役人员，担任实地训练教官。具体地点在法庭文件中已被隐去。
+
+第一名受害者是一名21岁的新加坡永久居民，在2023年4月到11月期间，与三名被告同住一间宿舍。
+
+事发时，受害者正躺在床上玩手机游戏，三人上前按住他的手脚，轮流用私处拍打他的前臂和腿部，让他感到羞耻和恶心。
+
+法庭获悉，三名被告都适合接受短期拘留令。被告代表律师表示，三名男子都对自己的行为感到懊悔，并已深刻反省。
+
+控方则指出，考虑到三名被告当时是警察部队的全职国民服役人员，理应以最高的行为标准及荣誉感履行职责，因此他们所犯的罪行具有一定严重性。
+
+但控方也考虑到三人犯案时的年龄、悔意，以及配合调查的态度，因此三人各被判短期拘留14天。
+
+其中面对较多控状的26岁被告，须在一年内完成80小时的社区服务。另外两人则须在同一期限内各完成60小时的社区服务。
+
+《8视界新闻网》早前曾报道 ，警方受询时表示，事发后已展开调查，并立即将三人调往行政岗位。
+
+三人如今已完成全职国民服役，警方会对他们采取内部处分。
+
+根据我国法律，对他人使用刑事暴力一旦罪成，可被判坐牢最长三个月、罚款最高1500元，或两者兼施。
+
+標籤：国民服役、national service、National Service Men、霸凌、短期拘留
+
+
+---
+### G20峰会落幕 美中贸易分歧未解 俄罗斯淡化外交孤立处境
+
+*2026-12-16 17:09｜8world*
+
+摘要：G20佛州峰会落幕；俄罗斯虽遭多国批评，仍借普京视讯发言和外交互动淡化孤立。
+
+特朗普高规格接待习近平，两人今年第四次会晤，但美中贸易、科技和安全分歧仍未解决。
+
+美中仅维持脆弱贸易休战，延长协议未定；AI监管合作也未见新协议。
+
+巴西、墨西哥和加拿大宣布深化贸易、投资和关键矿产合作，制衡美国贸易压力。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1612g20a.jpg?w=1200&ssl=1&quality=75" alt="12月14日，习近平和特朗普在佛罗里达州特朗普国家多拉尔度假村（Trump National Doral Resort）举行的二十国集团领导人峰会第一次全体会议上握手。（图：路透社）"></div>
+
+12月14日，习近平和特朗普在佛罗里达州特朗普国家多拉尔度假村（Trump National Doral Resort）举行的二十国集团领导人峰会第一次全体会议上握手。（图：路透社）
+
+二十国集团（G20）领导人峰会在美国佛罗里达州落幕。俄罗斯虽然受到多国外交抨击，但借此争取外交空间，淡化遭国际孤立的处境。美国总统特朗普则高规格接待中国国家主席习近平，两人举行今年第四次会晤，但美中两国的贸易分歧仍未解决。
+
+路透社梳理了本届峰会的五大看点，包括俄罗斯的外交处境、美中贸易关系、人工智能监管、特朗普的外交风格，以及其他国家在美国贸易压力下寻求加强合作的动向。
+
+俄罗斯在本周的峰会上受到多国外交抨击，但克里姆林宫或许仍会将这次峰会视为一次宣传上的胜利。
+
+俄罗斯总统普京虽然没有亲赴佛罗里达州，但应特朗普邀请，通过视讯向峰会发表讲话，获得直接向全球主要经济体领导人表达立场的机会。这也是莫斯科长期以来希望争取的外交平台。
+
+普京星期一（14日）在视讯讲话中为俄罗斯在乌克兰的军事行动辩护，否认这是入侵行动，并声称自己愿意寻求和平。
+
+不过，欧洲领导人反驳了普京的说法。德国总理默茨（Friedrich Merz）指出，只有俄罗斯才能结束这场自2022年俄军全面入侵乌克兰以来持续至今的流血冲突。
+
+当其他领导人开始批评俄罗斯时，普京已不再出现在视讯画面中。不过，率领俄罗斯代表团出席峰会的外交部长拉夫罗夫（Sergei Lavrov）仍留在会场。克里姆林宫过后表示，普京听取了部分其他领导人的发言。
+
+尽管俄罗斯在会上受到批评，但对莫斯科而言，峰会期间展现的外交互动或许比这些批评更具意义。
+
+俄罗斯官方媒体及外交机构在社交媒体上发布拉夫罗夫星期一晚出席招待会的照片。照片显示，他与美国国务卿鲁比奥、副总统万斯，以及主导和平谈判的美国特使威特科夫（Steve Witkoff）交谈，气氛看似融洽。
+
+美国有线电视新闻网（CNN）星期二询问威特科夫是否认为俄罗斯入侵了乌克兰，他拒绝回答。
+
+特朗普的盟友、亿万富翁马斯克（Elon Musk）也被拍到与拉夫罗夫交谈。乌克兰此前申诉，近几个月来，马斯克旗下太空探索科技公司（SpaceX）向乌克兰提供的卫星服务受到限制。
+
+俄罗斯驻肯尼亚大使馆在社交媒体平台X发布有关照片时，还以讽刺口吻配文写道：“俄罗斯正在被孤立“，并附上一个“云中脸“表情符号。
+
+尽管出席峰会的是二十国集团领导人，但对特朗普而言，美国和中国似乎才是峰会的两大主角。
+
+特朗普以贵宾规格接待习近平，亲自在红地毯上迎接他。两人星期一晚并肩步入晚宴会场，峰会全体会议期间，习近平也获安排坐在特朗普右侧。
+
+两人星期二晚共进晚餐，这是他们今年第四次举行双边会晤。
+
+不过，特朗普着重个人外交的做法，至今只取得有限成果。美中两国在贸易、科技及安全等领域的分歧，仍远未解决。
+
+两国目前取得的主要成果，是维持一项仍然脆弱的贸易休战协议。这项协议原定明年1月到期。特朗普在佛罗里达州会晤前宣布，协议将获得延长，中国也将购买更多农产品。
+
+美国贸易代表格里尔（Jamieson Greer）告诉路透社，两国领导人未必会在晚餐会晤后宣布延长协议，但双方仍有时间达成共识。
+
+格里尔也说，特朗普将向中方提出改善关键矿产供应的问题，以满足高科技产业的需求。
+
+美国华盛顿智库战略与国际研究中心专家甘思德（Scott Kennedy）认为，特朗普的做法在很大程度上让北京受益。
+
+他说，无论是在贸易、科技还是投资领域，中国都没有比以往更加孤立。相反，在许多人眼中，尤其是美国盟友看来，美国已成为一个重要的不稳定因素。
+
+特朗普与习近平在峰会上重申愿意在人工智能监管方面展开合作，但对于这两个全球人工智能强国将如何就相关技术的监管规则达成共识，双方并未透露太多具体信息。
+
+特朗普过去多次反对监管先进人工智能模型的开发与应用。他星期二表示，人工智能或许需要“一定程度的监管“，但拒绝接受国际监督。
+
+他说，美国“完全反对任何试图建立全球主义机制，以限制或过度监管超级智能的做法“。
+
+特朗普过后在记者会上声称，美国已就人工智能的未来促成“全球共识“，但没有提供相关证据。
+
+习近平则重申中国愿意与美国合作，但没有宣布两国达成任何新协议。
+
+他也重点介绍了由中国主导、数十个国家参与的人工智能联盟。这是北京扩大自身在全球人工智能治理领域影响力的举措之一。
+
+美国也已推出与之竞争的倡议。路透社今年8月曾报道，特朗普政府正准备告知各国，不得同时参与美中两国主导的倡议。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1612g20b.jpg?w=1200&ssl=1&quality=75" alt="在二十国集团领导人峰会首日晚宴上，特朗普、习近平和德国总理默茨在波切利表演结束后鼓掌致意。（图：路透社）"></div>
+
+在二十国集团领导人峰会首日晚宴上，特朗普、习近平和德国总理默茨在波切利表演结束后鼓掌致意。（图：路透社）
+
+在各国领导人对战争、贸易和气候变化等课题存在分歧之际，特朗普通过豪华款待、个人外交及即兴发言，为峰会打上鲜明的个人烙印。
+
+他邀请各国领导人前往距离峰会地点约105公里、位于海滨的海湖庄园（Mar-a-Lago），出席星期一晚的晚宴，并安排意大利男高音歌唱家安德烈·波切利（Andrea Bocelli）献唱，赢得习近平的高度赞扬。
+
+特朗普在晚宴上也抛开外交客套，告诉在场领导人，他们当中的大多数人都是“了不起的人“，但随即补充说：“有几个人我不喜欢。我必须坦白告诉你们，有几个人我甚至一点都不尊重。”
+
+尽管欧洲国家对俄罗斯入侵乌克兰深感不安，特朗普仍为普京提供在峰会上发表讲话的平台。他也安排习近平坐在自己身旁，多次轻拍习近平的手臂，并与他交谈。
+
+特朗普不拘一格的风格也体现在峰会议程安排上。
+
+星期一的首场会议上，特朗普让每名领导人都有机会发言，导致会议持续3小时40分钟，促使他呼吁各国领导人缩短发言时间。
+
+会议结束后，他经过记者身边时，还故意压低声音开玩笑说：“希望这场会议还算有趣。”
+
+星期二，特朗普因与记者长时间交谈，迟了一个多小时才出席另一场会议。期间，他还带记者参观自己在宴会厅内搭建的白宫椭圆形办公室复制版。
+
+为了追回时间，他下令直接在峰会会议桌上供应午餐，过后还夸耀这一安排节省了90分钟。
+
+巴西、墨西哥和加拿大领导人星期二也在特朗普的高尔夫球度假村举行小型峰会，宣布建立新的战略伙伴关系，以深化贸易和投资联系，并加强关键矿产供应链，借此制衡美国的影响力。
+
+三个国家均受到特朗普贸易措施的冲击。巴西总统卢拉（Luiz Inacio Lula da Silva）、加拿大总理卡尼（Mark Carney）和墨西哥总统辛鲍姆（Claudia Sheinbaum）举行会谈后，宣布上述合作计划。
+
+鉴于巴西拥有全球第二大稀土储量，仅次于中国，这项合作可能为三国日后与华盛顿展开贸易谈判增添新的筹码。
+
+当被问及三边协议是否会影响美国寻找中国以外的关键矿产供应来源时，格里尔告诉记者，他“一点也不担心“。特朗普在记者会上面对类似问题时，则避而不答。
+
+此外，巴西总统卢拉也拒绝签署G20领导人联合宣言，使特朗普未能如愿取得一份各方达成共识的声明。
+
+標籤：二十国集团峰会、G20 summit、特朗普、习近平、普京、俄罗斯
+
+
+---
+### 韩国军方：朝鲜向半岛西部海域 发射至少一枚不明飞行物
+
+*2026-12-16 16:50｜8world*
+
+韩国军方表示，朝鲜向朝鲜半岛西部海域发射了至少一枚不明飞行物。《韩国联合通讯社》引述韩国联合参谋本部的消息报道，朝鲜今天（16日）下午向西部海域发射不明飞行器。韩国军方正在分析有关飞行器的具体参数、飞行距离等数据。如果朝方所发射的飞行器为弹道导弹，这将是朝方时隔六天，再次发射弹道导弹。朝鲜上个星期四（10日），从平壤一带向东部海域发射多枚短程弹道导弹，飞行距离超过900公里。朝鲜昨天（15日）才表示，计划重新调整扩充核武器的目标，以应对美国、韩国和日本日益加剧的军事威胁。不过，朝鲜并没有公布具体调整措施。
+
+摘要：韩国军方表示，朝鲜16日下午向朝鲜半岛西部海域发射至少一枚不明飞行物。
+
+韩军正分析飞行器参数和飞行距离；若为弹道导弹，将是朝鲜6天内再次试射。
+
+朝鲜15日称将重新调整扩充核武目标，以应对美日韩军事威胁，但未公布具体措施。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/screenshot_2026-12-16_165044.png?w=1200&ssl=1&quality=75" alt="朝鲜发射不明飞行物的相关新闻。（图：法新社）"></div>
+
+朝鲜发射不明飞行物的相关新闻。（图：法新社）
+
+韩国军方表示，朝鲜向朝鲜半岛西部海域发射了至少一枚不明飞行物。
+
+《韩国联合通讯社》引述韩国联合参谋本部的消息报道，朝鲜今天（16日）下午向西部海域发射不明飞行器。
+
+韩国军方正在分析有关飞行器的具体参数、飞行距离等数据。如果朝方所发射的飞行器为弹道导弹，这将是朝方时隔六天，再次发射弹道导弹。
+
+朝鲜上个星期四（10日），从平壤一带向东部海域发射多枚短程弹道导弹，飞行距离超过900公里。
+
+朝鲜昨天（15日）才表示，计划重新调整扩充核武器的目标，以应对美国、韩国和日本日益加剧的军事威胁。不过，朝鲜并没有公布具体调整措施。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/003_1.jpg?w=1200&ssl=1&quality=75" alt="20261216 Thai"></div><p align="center"><em>20261216 Thai</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/01/17/2025-01-17_20h02_44.png?w=1200&ssl=1&quality=75" alt="12月下半月续迎多雨天气 多数日子午后会有雷阵雨"></div><p align="center"><em>12月下半月续迎多雨天气 多数日子午后会有雷阵雨</em></p>
+
+標籤：韩国军方、不明飞行物
+
+
+---
+### 涉通过新加坡公司掩饰陆资经营电商平台 台检起诉两人三公司
+
+*2026-12-16 15:55｜8world*
+
+摘要：台湾检方指中国大陆企业涉嫌借新加坡欢聚集团等海外架构，未经许可在台经营SHOPLINE电商平台。
+
+检方称广州华多利用VIE架构和海外空壳公司规避审查，并经JOYY辗转投资6家公司控制SHOPLINE。
+
+台北地检署起诉2人和3家公司，并通缉欢聚集团首席执行官李婷等4人；SHOPLINE称业务符合法规。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/taiwan.jpg?w=1200&ssl=1&quality=75" alt="台湾商线科技前总经理叶力维涉嫌违反《两岸人民关系条例》案遭起诉。（图：ETtoday新闻云）"></div>
+
+台湾商线科技前总经理叶力维涉嫌违反《两岸人民关系条例》案遭起诉。（图：ETtoday新闻云）
+
+中国大陆企业涉嫌通过总部设在新加坡的欢聚集团（ JOYY ），辗转投资六家公司，以外资名义掩饰陆资，在未经许可下，在台湾经营电商平台 SHOPLINE 。
+
+台湾检方起诉两人和三家公司，并通缉包括全球欢聚集团首席执行官李婷在内的四人。这是台湾检方首次揭发中国大陆企业，涉嫌利用可变利益实体 VIE 架构，以外资名义掩饰陆资在台经营的案件。
+
+台湾媒体《 ETtoday 新闻云》报道，台北地方检察署今天（ 16 日）公布调查结果，指实际操控欢聚集团、经营 SHOPLINE 并从中获利的，是由小米创办人雷军和李学凌创立的广州华多公司。
+
+报道说，台湾第三方支付业者绿界科技，于 2024 年宣布终止与 SHOPLINE 合作，理由是后者的新东家涉及未经当局批准的陆资。
+
+SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并在美国纳斯达克上市，核心运营和服务均由台湾团队负责，业务符合当地法律规定。
+
+台湾检方展开调查发现，广州华多公司涉嫌利用可变利益实体（ VIE ）架构，设立多家海外空壳公司，通过签署合作协议，在非持股方式下共享经营利润，借此规避投资审查。
+
+检方指，广州华多通过上述方式控制欢聚集团，再通过新加坡的 JOYY 公司辗转投资 6 家公司，最终由注册在英属维京群岛的 TF 公司入主 SHOPLINE 。
+
+检方今天以涉嫌违反《两岸人民关系条例》为由，起诉两名台湾籍总经理叶力维和徐向纬，以及商线科技、先科技和乔富三家公司，同时通缉李婷等四人。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/003_1.jpg?w=1200&ssl=1&quality=75" alt="20261216 Thai"></div><p align="center"><em>20261216 Thai</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/01/17/2025-01-17_20h02_44.png?w=1200&ssl=1&quality=75" alt="12月下半月续迎多雨天气 多数日子午后会有雷阵雨"></div><p align="center"><em>12月下半月续迎多雨天气 多数日子午后会有雷阵雨</em></p>
+
+標籤：台湾、Taiwan、起诉、中国、china investor
+
+
+---
+### 经济韧性委员会探讨助马来回教社群拓展就业机会 料未来数月敲定建议
+
+*2026-12-16 15:07｜8world*
+
+摘要：经济韧性委员会正探讨如何协助本地马来回教社群进入增长型行业、提升技能及取得职业晋升，预计未来几个月敲定相关建议。
+
+主管回教事务代部长扎吉哈表示，委员会将结合工会及社区机构的资源，为年轻毕业生和较年长群体提供更多就业和职业发展支持。
+
+除了就业和技能提升，支持孩童也是另一大工作重点，包括鼓励孩童尽早接受学前教育，并确保他们定期上学。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/zaqy.jpeg?w=1200&ssl=1&quality=75" alt="主管回教事务代部长扎吉哈。"></div><p align="center"><em>主管回教事务代部长扎吉哈。</em></p>
+
+由惹兰勿刹集选区议员文礼佳和碧山-大巴窑集选区议员安迪领导的经济韧性委员会正探讨如何协助本地马来回教社群进入增长型行业,提升技能，并取得职业晋升。主管回教事务代部长扎吉哈透露，委员会预计将在未来几个月敲定相关建议。接管回教事务近五个月的扎吉哈在接受媒体专访时表示，本地马来回教社群在教育和就业等领域已取得长足进步，但还有更多新机遇能够拓展。扎吉哈说：“议员安迪和文礼佳正着手推进这项工作，工会也积极参与其中。他们将根据相关建议调配资源，探讨如何协助年轻毕业生和较年长群体，以及如何让各个机构，无论是回教社会发展理事会，还是回教专业人士协会或其他机构，能提供更多帮助。”扎吉哈也指出，除了就业和提升技能，另一大工作要务是支持孩童。其中一个重点领域包括鼓励孩童尽早接受学前教育，并确保他们定期上学。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/003_1.jpg?w=1200&ssl=1&quality=75" alt="20261216 Thai"></div><p align="center"><em>20261216 Thai</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/01/17/2025-01-17_20h02_44.png?w=1200&ssl=1&quality=75" alt="12月下半月续迎多雨天气 多数日子午后会有雷阵雨"></div><p align="center"><em>12月下半月续迎多雨天气 多数日子午后会有雷阵雨</em></p>
+
+標籤：扎吉哈、主管回教事务代部长
+
+
+---
+### 12月下半月续迎多雨天气 多数日子午后会有雷阵雨
+
+*2026-12-16 16:57｜8world*
+
+摘要：我国12月下半月多数日子的午后预计会下雷阵雨，部分日子的降雨将持续到傍晚，雨天最低气温可降至23摄氏度左右。
+
+气温方面，多数日子的最高气温预计介于32至34摄氏度之间，有几天可达35摄氏度左右。部分雨天的最低气温则可降至23摄氏度左右。
+
+除了其中一天，其余日子的最高气温都超过34摄氏度，当中有十天超过35摄氏度。巴耶利峇在12月11日录得35.8摄氏度，是这段期间的最高气温。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/01/17/2025-01-17_20h02_44.png?w=1200&ssl=1&quality=75" alt="雨天。（图：CNA）"></div><p align="center"><em>雨天。（图：CNA）</em></p>
+
+我国12月下半月多数日子的午后预计会下雷阵雨，部分日子的降雨将持续到傍晚，最低气温可降至23摄氏度左右。 新加坡气象署今天（16日）发布文告说，东北季候风情况预计将在12月下半月持续，风向主要来自西北方或东北方。 今年剩余的日子里，有几天可能出现大范围强雷阵雨。全岛大部分地区在12月下半月的总降雨量预计接近长期平均水平。 气温方面，多数日子的最高气温预计介于32至34摄氏度之间，有几天可达35摄氏度左右。部分雨天的最低气温则可降至23摄氏度左右。
+
+气象署回顾过去两周的天气情况时指出，尽管12月上半月多数日子的午后都有雷阵雨，但整体天气仍然炎热，部分原因是降雨主要集中在局部地区。 除了其中一天，其余日子的最高气温都超过34摄氏度，当中有十天更是超过35摄氏度。 巴耶利峇在12月11日录得35.8摄氏度，是这段期间录得的最高气温。 本月5日午后，全岛多个地区下起强雷阵雨，盛港芬维尔巷（Fernvale Lane）当天录得94.4毫米的降雨量，是12月上半月录得的最高单日降雨量。 12月上半月，全岛约三分之二地区的降雨量低于平均水平。其中，榜鹅一带的降雨量比平均水平低74%，南洋道（Nanyang Avenue）一带的降雨量则比平均水平高69%。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/003_1.jpg?w=1200&ssl=1&quality=75" alt="20261216 Thai"></div><p align="center"><em>20261216 Thai</em></p>
+
+標籤：雷阵雨、thundery showers、气温、rainy weather
+
+
+---
 ### 全球野火排放量降至24年新低 印尼碳排放量却创历史第三高
 
 *2026-12-16 16:21｜8world*
@@ -12,7 +356,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F25%2Funtitled_design_13.jpg%3Fitok%3DaLj6JF6K&q=75" alt="印度尼西亚林火。（图：安塔拉通讯社）"></div><p align="center"><em>印度尼西亚林火。（图：安塔拉通讯社）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/25/untitled_design_13.jpg?w=1200&ssl=1&quality=75" alt="印度尼西亚林火。（图：安塔拉通讯社）"></div><p align="center"><em>印度尼西亚林火。（图：安塔拉通讯社）</em></p>
 
 今年全球野火造成的排放量下降到24年来最低水平，不过，印度尼西亚的野火碳排放量却达到有记录以来的第三高水平。
 
@@ -25,6 +369,10 @@
 印尼今年的野火排放量仅次于同样出现厄尔尼诺现象的2015年和2006年。野火引发的烟霾也波及邻国新加坡和马来西亚。
 
 研究人员指出，厄尔尼诺现象自7月底以来，明显加剧了印尼的野火排放和烟霾情况，预计明年还会进一步影响其他地区的野火排放量。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/003_1.jpg?w=1200&ssl=1&quality=75" alt="20261216 Thai"></div><p align="center"><em>20261216 Thai</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/01/17/2025-01-17_20h02_44.png?w=1200&ssl=1&quality=75" alt="12月下半月续迎多雨天气 多数日子午后会有雷阵雨"></div><p align="center"><em>12月下半月续迎多雨天气 多数日子午后会有雷阵雨</em></p>
 
 標籤：野火、wildfire、碳排放量
 
@@ -46,7 +394,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fscreenshot_2026-12-16_155620.png%3Fitok%3DTgixkyms&q=75" alt="美国总统特朗普和韩国总统李在明。（图：路透社）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/screenshot_2026-12-16_155620.png?w=1200&ssl=1&quality=75" alt="美国总统特朗普和韩国总统李在明。（图：路透社）"></div>
 
 美国总统特朗普和韩国总统李在明。（图：路透社）
 
@@ -59,6 +407,10 @@
 魏圣洛说，这次峰会预料将聚焦强化美韩联盟的途径，在经济、安全和其他领域实现更具体的成果。两位领导人也计划讨论如何合作，促进朝鲜半岛的和平与稳定。
 
 李在明原本计划出席二十国集团峰会后，续程前往秘鲁访问两天，之后回国。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/003_1.jpg?w=1200&ssl=1&quality=75" alt="20261216 Thai"></div><p align="center"><em>20261216 Thai</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/01/17/2025-01-17_20h02_44.png?w=1200&ssl=1&quality=75" alt="12月下半月续迎多雨天气 多数日子午后会有雷阵雨"></div><p align="center"><em>12月下半月续迎多雨天气 多数日子午后会有雷阵雨</em></p>
 
 標籤：Lee Jae-myung、李在明、特朗普、Donald Trump、首脑峰会
 
@@ -78,9 +430,13 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2023%2F12%2F08%2Fscreenshot_2023-12-08_at_7.33.28_am.png%3Fitok%3D4daYj7MV&q=75" alt="警察广东民大厦。（图：谷歌地图）"></div><p align="center"><em>警察广东民大厦。（图：谷歌地图）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2023/12/08/screenshot_2023-12-08_at_7.33.28_am.png?w=1200&ssl=1&quality=75" alt="警察广东民大厦。（图：谷歌地图）"></div><p align="center"><em>警察广东民大厦。（图：谷歌地图）</em></p>
 
 一名前律师涉嫌挪用和骗取客户总额近17万元的款项，以及在被吊销律师资格后继续提供法律服务。他今天（16日）被控上法庭，面对12项控状。 警方今天(16日）发文告表示，被告库马尔（Udeh Kumar S/O Sethuraju，又名S K Kumar）是一名前律师。他因作出虚假陈述误导法庭，以及涉及其他专业失当行为，在2017年3月22日被吊销律师执业资格。 调查显示，被告涉嫌在2019年11月23日到2023年5月23日期间，挪用S K Kumar Law Practice LLP律师事务所七名客户委托他保管的款项，金额超过15万3800元。 调查也显示，被告涉嫌在2023年4月3日到5月18日期间，欺骗律师事务所的两名客户，诱使他们向他支付总额达1万5000元的款项。 针对上述行为，库马尔面对七项刑事失信罪名以及两项欺骗罪名。 此外，他也涉嫌在没有有效执业证书的情况下，为律师事务所的客户草拟法律文件和提供法律意见。库马尔因此也面对三项未经授权辩护律师或事务律师身份执业的罪名。 如果罪名成立，每项刑事失信罪名最高可被判七年监禁、罚款，或两者兼施；每项欺骗罪名最高可被判十年监禁，并须面对罚款；每项未经授权以律师身份执业的罪名则最高可被判六个月监禁、2万5000元罚款，或两者兼施。 警方提醒公众，只应向注册律师事务所和持有有效执业证书的律师寻求法律服务。若有疑问，公众可到 法律服务管制局 （Legal Services Regulatory Authority）网站查询，以确认律师或律师事务所是否已正式注册或获得执业授权。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/003_1.jpg?w=1200&ssl=1&quality=75" alt="20261216 Thai"></div><p align="center"><em>20261216 Thai</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/01/17/2025-01-17_20h02_44.png?w=1200&ssl=1&quality=75" alt="12月下半月续迎多雨天气 多数日子午后会有雷阵雨"></div><p align="center"><em>12月下半月续迎多雨天气 多数日子午后会有雷阵雨</em></p>
 
 標籤：新加坡警察部队、前律师、律师、吊销执照、欺骗、律师事务所
 
@@ -100,7 +456,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fus.jpg%3Fitok%3D1VKhw9z7&q=75" alt="美国警方从失窃卡车寻获逾2亿6000万新元英伟达晶片 。（图：ABC7)"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/us.jpg?w=1200&ssl=1&quality=75" alt="美国警方从失窃卡车寻获逾2亿6000万新元英伟达晶片 。（图：ABC7)"></div>
 
 美国警方从失窃卡车寻获逾2亿6000万新元英伟达晶片 。（图：ABC7)
 
@@ -128,6 +484,10 @@
 
 执法部门消息人士透露，洛杉矶近期针对数据中心高价值科技设备的盗窃案也有所增加。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/003_1.jpg?w=1200&ssl=1&quality=75" alt="20261216 Thai"></div><p align="center"><em>20261216 Thai</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/01/17/2025-01-17_20h02_44.png?w=1200&ssl=1&quality=75" alt="12月下半月续迎多雨天气 多数日子午后会有雷阵雨"></div><p align="center"><em>12月下半月续迎多雨天气 多数日子午后会有雷阵雨</em></p>
+
 標籤：美国、NVIDIA、chip、盗窃、被捕
 
 
@@ -146,7 +506,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fscreenshot_2026-12-16_151420.png%3Fitok%3D0FQBghW0&q=75" alt="小熊猫Karma上星期因健康状况显著恶化，在兽医及动物护理团队评估后，以人道方式为它实施安乐死。（图：Instagram/mandaiwildlifereserve）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/screenshot_2026-12-16_151420.png?w=1200&ssl=1&quality=75" alt="小熊猫Karma上星期因健康状况显著恶化，在兽医及动物护理团队评估后，以人道方式为它实施安乐死。（图：Instagram/mandaiwildlifereserve）"></div>
 
 小熊猫Karma上星期因健康状况显著恶化，在兽医及动物护理团队评估后，以人道方式为它实施安乐死。（图：Instagram/mandaiwildlifereserve）
 
@@ -166,37 +526,11 @@
 
 虽然Karma离开了河川生态园的大家庭，但《8视界新闻网》早前报道，河川生态园今年迎来两只小熊猫，分别是可玥（Ke Yue）和Yaffa，它们都是来自台北市立动物园。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/003_1.jpg?w=1200&ssl=1&quality=75" alt="20261216 Thai"></div><p align="center"><em>20261216 Thai</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/01/17/2025-01-17_20h02_44.png?w=1200&ssl=1&quality=75" alt="12月下半月续迎多雨天气 多数日子午后会有雷阵雨"></div><p align="center"><em>12月下半月续迎多雨天气 多数日子午后会有雷阵雨</em></p>
+
 標籤：新加坡、Singapore、熊猫、karma、河川生态园
-
-
----
-### 伍尔沃斯网络攻击后仍未完全恢复 澳洲再有多家机构遇袭
-
-*2026-12-16 15:11｜8world*
-
-摘要：澳大利亚多家公司和机构近期接连遭网络攻击，伍尔沃斯遇袭近两周后仍未完全恢复。
-
-NIB、Origin、新南威尔士州TAFE NSW及两家零售商均披露资料外泄，涉及客户、学生和教职人员个人资料。
-
-西太平洋银行已通知客户加强安全检查，作为预防措施。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fscreenshot_2026-12-07_150806.png%3Fitok%3DEkKLFJg8&q=75" alt="澳洲连锁超市巨头伍尔沃斯集团。（图：ABC News ）"></div>
-
-澳洲连锁超市巨头伍尔沃斯集团。（图：ABC News ）
-
-澳大利亚大型连锁超市伍尔沃斯（Woolworths）遭网络攻击近两个星期后仍未完全恢复，多家澳洲公司和机构又陆续面对新一轮的袭击。
-
-保险公司NIB表示，为World Nomads旅游保险提供的一项网络服务被入侵，客户姓名、出生日期和电邮地址等个人资料被窃取。电力供应商Origin则披露，公司三天内第二次遭到网络攻击，有个人资料外泄。
-
-新南威尔士州政府也通报，职业教育机构TAFE NSW的系统遭到入侵，学生和教职人员的资料被黑客盗取。另外，有两家零售商资料外泄。
-
-由于被黑客攻击的公司不断增加，澳洲西太平洋银行（Westpac）本周通知客户，银行正加强安全检查，作为预防措施。
-
-標籤：Woolworths、伍尔沃斯、澳大利亚、Australia
 
 
 ---
@@ -290,55 +624,11 @@ NIB、Origin、新南威尔士州TAFE NSW及两家零售商均披露资料外泄
 
 网络安全局也表示已知晓事件，并已联系曾兄弟就应对措施提出建议。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/003_1.jpg?w=1200&ssl=1&quality=75" alt="20261216 Thai"></div><p align="center"><em>20261216 Thai</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/01/17/2025-01-17_20h02_44.png?w=1200&ssl=1&quality=75" alt="12月下半月续迎多雨天气 多数日子午后会有雷阵雨"></div><p align="center"><em>12月下半月续迎多雨天气 多数日子午后会有雷阵雨</em></p>
+
 標籤：曾兄弟旅行社、Chan Brothers Travel、网安事件、资料外泄、data breach
-
-
----
-### 韩国首辆无人驾驶德士在首尔试行 计划2028年扩大服务
-
-*2026-12-16 13:53｜8world*
-
-摘要：韩国首辆无人驾驶德士在首尔正式试行，平日白天在上岩数码媒体城一带免费载客。
-
-乘客可通过手机应用预约；现阶段车内仍有安全人员随行，控制中心也实时远程监控。
-
-首尔市计划明年第一季增至3辆，2028年扩展到江南等主要地区并收费、撤走安全员。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-韩国首辆无人驾驶德士在首都正式试行。首尔市政府计划从明年起逐步增加车辆，并在2028年将这项服务，扩大到包括江南区在内的主要区域。
-
-驾驶座上空无一人，德士却在首尔街头行驶自如。这辆由韩国初创公司改装的现代汽车，配备自主研发的自动驾驶系统，自星期二起每周一到周五，早上10点到下午5点，在首尔上岩数码媒体城一带提供服务。乘客可以通过手机应用程序预约，试运行期间可免费搭乘。不过为了安全起见，车内目前仍有安全人员随行，控制中心也会进行实时远程监控。不过随着无人驾驶德士投入服务，部分传统德士司机担忧生计受到威胁。
-
-这名司机坦言目前辛苦了一天，可能也赚不了多少钱，如今无人驾驶汽车开始试行，可能会进一步加重他们的经济负担。首尔市政府计划在明年第一季，将无人驾驶德士增加到三辆，并争取在2028年，将服务扩展到江南等主要地区，到时将撤走车内安全员，并开始向乘客收费。市政府的目标是到了2030年时，能透过这项试点计划，累计收集1亿公里的自动驾驶学习数据，以帮助韩国企业，缩小同美国和中国等竞争对手的差距。
-
-標籤：韩国、South Korea、无人驾驶、driverless car
-
-
----
-### 印度煤矿爆炸死亡人数增至18人 井下毒气高温阻碍搜救
-
-*2026-12-16 13:49｜8world*
-
-摘要：印度西孟加拉邦煤矿爆炸进入第三天，死亡人数升至18人，仍有数十名矿工受困。
-
-爆炸破坏通风系统，井下有毒气体、浓烟和高温阻碍救援，部分救援人员也感不适。
-
-初步调查指事故或由甲烷积聚引发；有矿工和工会指管理层忽视安全，当局已逮捕1名公司董事和1名员工。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-印度煤矿爆炸事故发生第三天，搜救人员再发现七具遗体，死亡人数上升到18人。目前仍有数十名矿工受困，但由于矿井内充斥有毒气体，加上温度过高，令救援工作困难重重。
-
-大批家属在东部奇纳库里的矿场外，焦急等待亲人的消息。这座位于西孟加拉邦的煤矿，星期天深夜发生爆炸，至少50名矿工受困井下。由于爆炸破坏矿井的通风系统，井下充斥浓烟和有毒气体，危险环境加上异常高温，加剧救援难度。也有部分救援人员在搜救过程中身体不适。
-
-这名男子说受困的女婿是家中支柱，如果女婿无法平安归来，两个家庭都会支离破碎。初步调查显示，爆炸可能是在开采煤炭时，因甲烷气体积聚而引发，导致矿井的通风系统受损。有矿工指在事发前曾反映上述问题，但管理层无视警告。另一名矿工也声称主管要求他保持沉默，继续钻孔放置炸药。印度煤矿工人协会发声明指，这起意外是一场严重忽视安全，以及缺乏适当监督机制造成的结果。西孟加拉邦首席部长表示，公司管理层在事故后逃离现场，还切断矿井电源。当局目前已经逮捕一名公司董事，以及另一名员工。
-
-標籤：印度、India、煤矿场、爆炸、blast、coal mine
 
 
 ---
@@ -377,6 +667,10 @@ NIB、Origin、新南威尔士州TAFE NSW及两家零售商均披露资料外泄
 此外，新航也恢复飞往日本札幌新千岁机场的季节性航班服务。
 
 截至今年11月底，新航集团的客运网络已覆盖35个国家和地区的139个目的地，货运网络则涵盖36个国家和地区的142个目的地。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/003_1.jpg?w=1200&ssl=1&quality=75" alt="20261216 Thai"></div><p align="center"><em>20261216 Thai</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/01/17/2025-01-17_20h02_44.png?w=1200&ssl=1&quality=75" alt="12月下半月续迎多雨天气 多数日子午后会有雷阵雨"></div><p align="center"><em>12月下半月续迎多雨天气 多数日子午后会有雷阵雨</em></p>
 
 標籤：新航、Singapore Airlines、营运数据
 
@@ -420,53 +714,11 @@ NIB、Origin、新南威尔士州TAFE NSW及两家零售商均披露资料外泄
 
 法官因此驳回诉讼，并谕令原告支付1万6000元堂费和956.20元的相关开支，另加适用的消费税。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/003_1.jpg?w=1200&ssl=1&quality=75" alt="20261216 Thai"></div><p align="center"><em>20261216 Thai</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/01/17/2025-01-17_20h02_44.png?w=1200&ssl=1&quality=75" alt="12月下半月续迎多雨天气 多数日子午后会有雷阵雨"></div><p align="center"><em>12月下半月续迎多雨天气 多数日子午后会有雷阵雨</em></p>
+
 標籤：许晓沛、Iris Koh、Telegram、诽谤、defamation
-
-
----
-### 经济韧性委员会探讨助马来回教社群拓展就业机会 料未来数月敲定建议
-
-*2026-12-16 15:07｜8world*
-
-摘要：经济韧性委员会正探讨如何协助本地马来回教社群进入增长型行业、提升技能及取得职业晋升，预计未来几个月敲定相关建议。
-
-主管回教事务代部长扎吉哈表示，委员会将结合工会及社区机构的资源，为年轻毕业生和较年长群体提供更多就业和职业发展支持。
-
-除了就业和技能提升，支持孩童也是另一大工作重点，包括鼓励孩童尽早接受学前教育，并确保他们定期上学。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/zaqy.jpeg?w=1200&ssl=1&quality=75" alt="主管回教事务代部长扎吉哈。"></div><p align="center"><em>主管回教事务代部长扎吉哈。</em></p>
-
-由惹兰勿刹集选区议员文礼佳和碧山-大巴窑集选区议员安迪领导的经济韧性委员会正探讨如何协助本地马来回教社群进入增长型行业,提升技能，并取得职业晋升。主管回教事务代部长扎吉哈透露，委员会预计将在未来几个月敲定相关建议。接管回教事务近五个月的扎吉哈在接受媒体专访时表示，本地马来回教社群在教育和就业等领域已取得长足进步，但还有更多新机遇能够拓展。扎吉哈说：“议员安迪和文礼佳正着手推进这项工作，工会也积极参与其中。他们将根据相关建议调配资源，探讨如何协助年轻毕业生和较年长群体，以及如何让各个机构，无论是回教社会发展理事会，还是回教专业人士协会或其他机构，能提供更多帮助。”扎吉哈也指出，除了就业和提升技能，另一大工作要务是支持孩童。其中一个重点领域包括鼓励孩童尽早接受学前教育，并确保他们定期上学。
-
-標籤：扎吉哈、主管回教事务代部长
-
-
----
-### 12月下半月续迎多雨天气 多数日子午后会有雷阵雨
-
-*2026-12-16 16:57｜8world*
-
-摘要：我国12月下半月多数日子的午后预计会下雷阵雨，部分日子的降雨将持续到傍晚，雨天最低气温可降至23摄氏度左右。
-
-气温方面，多数日子的最高气温预计介于32至34摄氏度之间，有几天可达35摄氏度左右。部分雨天的最低气温则可降至23摄氏度左右。
-
-除了其中一天，其余日子的最高气温都超过34摄氏度，当中有十天超过35摄氏度。巴耶利峇在12月11日录得35.8摄氏度，是这段期间的最高气温。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/01/17/2025-01-17_20h02_44.png?w=1200&ssl=1&quality=75" alt="雨天。（图：CNA）"></div><p align="center"><em>雨天。（图：CNA）</em></p>
-
-我国12月下半月多数日子的午后预计会下雷阵雨，部分日子的降雨将持续到傍晚，最低气温可降至23摄氏度左右。 新加坡气象署今天（16日）发布文告说，东北季候风情况预计将在12月下半月持续，风向主要来自西北方或东北方。 今年剩余的日子里，有几天可能出现大范围强雷阵雨。全岛大部分地区在12月下半月的总降雨量预计接近长期平均水平。 气温方面，多数日子的最高气温预计介于32至34摄氏度之间，有几天可达35摄氏度左右。部分雨天的最低气温则可降至23摄氏度左右。
-
-气象署回顾过去两周的天气情况时指出，尽管12月上半月多数日子的午后都有雷阵雨，但整体天气仍然炎热，部分原因是降雨主要集中在局部地区。 除了其中一天，其余日子的最高气温都超过34摄氏度，当中有十天更是超过35摄氏度。 巴耶利峇在12月11日录得35.8摄氏度，是这段期间录得的最高气温。 本月5日午后，全岛多个地区下起强雷阵雨，盛港芬维尔巷（Fernvale Lane）当天录得94.4毫米的降雨量，是12月上半月录得的最高单日降雨量。 12月上半月，全岛约三分之二地区的降雨量低于平均水平。其中，榜鹅一带的降雨量比平均水平低74%，南洋道（Nanyang Avenue）一带的降雨量则比平均水平高69%。
-
-標籤：雷阵雨、thundery showers、气温、rainy weather
 
 
 ---
@@ -509,6 +761,10 @@ NIB、Origin、新南威尔士州TAFE NSW及两家零售商均披露资料外泄
 研究由旗下新加坡基因组研究院，同新加坡国立大学杨潞龄医学院以及马来西亚癌症研究机构（Cancer Research Malaysia ）合作展开，分析新马两国共9761名女性的数据。
 
 研究结果目前已发表在医学期刊《BMC Medicine》。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/003_1.jpg?w=1200&ssl=1&quality=75" alt="20261216 Thai"></div><p align="center"><em>20261216 Thai</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/01/17/2025-01-17_20h02_44.png?w=1200&ssl=1&quality=75" alt="12月下半月续迎多雨天气 多数日子午后会有雷阵雨"></div><p align="center"><em>12月下半月续迎多雨天气 多数日子午后会有雷阵雨</em></p>
 
 標籤：乳房X光检查、mammogram、乳癌、breast cancer、新加坡科技研究局、A*star
 
@@ -554,6 +810,10 @@ Swee Lee表示，公司已审查服务供应商提交的报告，并就事件通
 
 个人资料保护委员会在回应CNA询问时表示，已获悉这起事件，并正联系相关方面，以获取更多资料。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/003_1.jpg?w=1200&ssl=1&quality=75" alt="20261216 Thai"></div><p align="center"><em>20261216 Thai</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/01/17/2025-01-17_20h02_44.png?w=1200&ssl=1&quality=75" alt="12月下半月续迎多雨天气 多数日子午后会有雷阵雨"></div><p align="center"><em>12月下半月续迎多雨天气 多数日子午后会有雷阵雨</em></p>
+
 標籤：Swee Lee、资料外泄、data breach、个人资料
 
 
@@ -578,31 +838,11 @@ Swee Lee表示，公司已审查服务供应商提交的报告，并就事件通
 
 一群少年夜间在西海岸大路（West Coast Highway）上骑行时，与一辆摩托车发生碰撞，其中两名15岁骑士受伤送院。 这起事故发生在前天（14日）晚上8点40分左右，地点是朝惹兰布罗（Jalan Buroh）方向的西海岸大路。 根据Tiktok用户SWIMWITHUS上载的视频画面，一名穿着黑衣的少年倒在路旁，表情痛苦，旁边有一辆前轮已经毁坏的脚踏车。另有一名站在旁边的少年自称是倒地少年的朋友，他的右手肘受伤流血，左脚膝盖处也贴着贴布。 除了两人之外，另有至少四名少年出现在现场，路边也停着多辆脚车。 视频是由一名驾车路过现场并提供救援的男子拍下。该男子从车里的急救箱中取出贴布为受伤的少年贴上，并向少年解释在路上骑行时应该如何注意安全。 不久后，救护人员来到现场，在检查了倒地少年的伤势后，用担架将他送上救护车。 警方受询时表示，这起事故涉及一辆摩托车和两辆脚车。两名脚车骑士皆为15岁，他们在清醒状态下被送往医院，目前正在协助警方调查，相关事故的调查正在进行中。 民防部队受询时则表示，救护人员将两人送到了国大医院。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/003_1.jpg?w=1200&ssl=1&quality=75" alt="20261216 Thai"></div><p align="center"><em>20261216 Thai</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/01/17/2025-01-17_20h02_44.png?w=1200&ssl=1&quality=75" alt="12月下半月续迎多雨天气 多数日子午后会有雷阵雨"></div><p align="center"><em>12月下半月续迎多雨天气 多数日子午后会有雷阵雨</em></p>
+
 標籤：西海岸大路、夜间骑行活动、公路安全、脚踏车意外
-
-
----
-### 今早出境交通拥堵 兀兰关卡通关时间超过两小时
-
-*2026-12-16 10:57｜8world*
-
-摘要：移民与关卡局今早（16日）9点55分在Facebook发文说，由于马来西亚方面的车龙回堵，导致兀兰关卡出境交通繁忙，预计通关将出现延误。
-
-根据手机应用Checkpoint.sg，早上10点51分左右，通过兀兰关卡前往新山，通关时间约需85分钟到130分钟。若通过兀兰关卡从新山入境我国，也需55至80分钟。
-
-移民与关卡局建议旅客在出发前先查看交通状况，并关注当局的Facebook专页，以获取最新消息。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fscreenshot_2026-12-16_105603.png%3Fitok%3DkScYuAhU&q=75" alt="马国方向车辆回堵导致兀兰关卡出境交通今早一度出现拥堵。（图：Checkpoint.sg）"></div>
-
-马国方向车辆回堵导致兀兰关卡出境交通今早一度出现拥堵。（图：Checkpoint.sg）
-
-兀兰关卡今早出境交通拥堵，前往马来西亚新山的通关时间一度超过两个小时。移民与关卡局今早（16日）9点55分在Facebook发文说，由于马来西亚方面的车龙回堵，导致兀兰关卡出境交通繁忙，预计通关将出现延误。根据手机应用Checkpoint.sg，早上10点51分左右，通过兀兰关卡前往新山，通关时间约需85分钟到130分钟。若通过兀兰关卡从新山入境我国，也需55至80分钟。在大士关卡方面，出境预计需时50至75分钟，入境则需25至35分钟。移民与关卡局建议旅客在出发前先查看交通状况，并关注当局的Facebook专页，以获取最新消息。
-
-標籤：兀兰关卡、大士关卡、ica、移民与关卡局、陆交局
 
 
 ---
@@ -622,7 +862,7 @@ Swee Lee表示，公司已审查服务供应商提交的报告，并就事件通
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fmalaysia.jpg%3Fitok%3DutrncvDP&q=75" alt="马国内政部长赛夫丁纳苏申表示，在过去五年有超过5万8000人放弃马国公民权 。（图: 东方日报）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/malaysia.jpg?w=1200&ssl=1&quality=75" alt="马国内政部长赛夫丁纳苏申表示，在过去五年有超过5万8000人放弃马国公民权 。（图: 东方日报）"></div>
 
 马国内政部长赛夫丁纳苏申表示，在过去五年有超过5万8000人放弃马国公民权 。（图: 东方日报）
 
@@ -635,6 +875,10 @@ Swee Lee表示，公司已审查服务供应商提交的报告，并就事件通
 报道说，其中选择入籍新加坡的人数最多，共有5万4603人，占总人数的93.7%。
 
 其次是澳大利亚和文莱，分别有1122人和857人。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/003_1.jpg?w=1200&ssl=1&quality=75" alt="20261216 Thai"></div><p align="center"><em>20261216 Thai</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/01/17/2025-01-17_20h02_44.png?w=1200&ssl=1&quality=75" alt="12月下半月续迎多雨天气 多数日子午后会有雷阵雨"></div><p align="center"><em>12月下半月续迎多雨天气 多数日子午后会有雷阵雨</em></p>
 
 標籤：马来西亚、Malaysia、放弃国籍、新加坡、最多
 
@@ -670,6 +914,10 @@ Swee Lee表示，公司已审查服务供应商提交的报告，并就事件通
 
 诗丽吉的骨灰将同丈夫的一样，分别安放在大皇宫和两座皇家寺庙。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/003_1.jpg?w=1200&ssl=1&quality=75" alt="20261216 Thai"></div><p align="center"><em>20261216 Thai</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/01/17/2025-01-17_20h02_44.png?w=1200&ssl=1&quality=75" alt="12月下半月续迎多雨天气 多数日子午后会有雷阵雨"></div><p align="center"><em>12月下半月续迎多雨天气 多数日子午后会有雷阵雨</em></p>
+
 標籤：泰国、王太后诗丽吉、火化、国葬
 
 
@@ -688,7 +936,7 @@ Swee Lee表示，公司已审查服务供应商提交的报告，并就事件通
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fgamble.jpg%3Fitok%3DTQ893PxW&q=75" alt="印度尼西亚很多丈夫沉迷网络赌博。（图: CNA)"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/gamble.jpg?w=1200&ssl=1&quality=75" alt="印度尼西亚很多丈夫沉迷网络赌博。（图: CNA)"></div>
 
 印度尼西亚很多丈夫沉迷网络赌博。（图: CNA)
 
@@ -718,6 +966,10 @@ Swee Lee表示，公司已审查服务供应商提交的报告，并就事件通
 
 印尼全国妇女反暴力委员会（Indonesia's National Commission on Violence Against Women ）委员松当（Sondang）警告，网贷和网络赌博不仅仅让家庭承受经济压力，还会助长其他形式的暴力，包括身体和心理虐待，甚至杀害女性，酿成命案。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/003_1.jpg?w=1200&ssl=1&quality=75" alt="20261216 Thai"></div><p align="center"><em>20261216 Thai</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/01/17/2025-01-17_20h02_44.png?w=1200&ssl=1&quality=75" alt="12月下半月续迎多雨天气 多数日子午后会有雷阵雨"></div><p align="center"><em>12月下半月续迎多雨天气 多数日子午后会有雷阵雨</em></p>
+
 標籤：Indonesia、印尼、丈夫、网上赌博、离婚
 
 
@@ -736,7 +988,7 @@ Swee Lee表示，公司已审查服务供应商提交的报告，并就事件通
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fjessica_lacini_eu_most_wanted_facebook.png%3Fitok%3D9sc5RXnl&q=75" alt="44岁的兰奇尼（Jessica Lancini）。（图：Facebook/EU Most Wanted）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/jessica_lacini_eu_most_wanted_facebook.png?w=1200&ssl=1&quality=75" alt="44岁的兰奇尼（Jessica Lancini）。（图：Facebook/EU Most Wanted）"></div>
 
 44岁的兰奇尼（Jessica Lancini）。（图：Facebook/EU Most Wanted）
 
@@ -762,6 +1014,10 @@ Swee Lee表示，公司已审查服务供应商提交的报告，并就事件通
 
 比利时警方目前正追查兰奇尼的下落，并已将她列入比利时及欧洲头号通缉犯名单。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/003_1.jpg?w=1200&ssl=1&quality=75" alt="20261216 Thai"></div><p align="center"><em>20261216 Thai</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/01/17/2025-01-17_20h02_44.png?w=1200&ssl=1&quality=75" alt="12月下半月续迎多雨天气 多数日子午后会有雷阵雨"></div><p align="center"><em>12月下半月续迎多雨天气 多数日子午后会有雷阵雨</em></p>
+
 標籤：泰国、Thailand、女囚犯、逃狱
 
 
@@ -780,7 +1036,7 @@ Swee Lee表示，公司已审查服务供应商提交的报告，并就事件通
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fumno.jpg%3Fitok%3DAyj1n_hW&q=75" alt="巫统最高理事会昨晚（15日）召开会议后，临时取消原定举行的记者会。（图：东方日报）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/umno.jpg?w=1200&ssl=1&quality=75" alt="巫统最高理事会昨晚（15日）召开会议后，临时取消原定举行的记者会。（图：东方日报）"></div>
 
 巫统最高理事会昨晚（15日）召开会议后，临时取消原定举行的记者会。（图：东方日报）
 
@@ -797,6 +1053,10 @@ Swee Lee表示，公司已审查服务供应商提交的报告，并就事件通
 不过，巫统领导层至今仍未就有关传闻作出正式回应，会议讨论的议题，以及是否作出任何重大政治决定，目前仍不得而知。
 
 马国团结政府主要由首相安华领导的希望联盟（希盟）、巫统主导的国民阵线（国阵）、砂拉越政党联盟（砂盟）和沙巴人民联盟（沙盟）组成。巫统主席兼国阵主席阿末扎希出任副首相。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/003_1.jpg?w=1200&ssl=1&quality=75" alt="20261216 Thai"></div><p align="center"><em>20261216 Thai</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/01/17/2025-01-17_20h02_44.png?w=1200&ssl=1&quality=75" alt="12月下半月续迎多雨天气 多数日子午后会有雷阵雨"></div><p align="center"><em>12月下半月续迎多雨天气 多数日子午后会有雷阵雨</em></p>
 
 標籤：马来西亚、Umno、巫统、团结政府、开会
 
@@ -816,7 +1076,7 @@ Swee Lee表示，公司已审查服务供应商提交的报告，并就事件通
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Findonesia_police.jpg%3Fitok%3DQnIZN4-R&q=75" alt="前国家警察总长里斯提约（Listyo）正坐在拘留设施内的牢房里。（图：雅加达环球报）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/indonesia_police.jpg?w=1200&ssl=1&quality=75" alt="前国家警察总长里斯提约（Listyo）正坐在拘留设施内的牢房里。（图：雅加达环球报）"></div>
 
 前国家警察总长里斯提约（Listyo）正坐在拘留设施内的牢房里。（图：雅加达环球报）
 
@@ -827,8 +1087,6 @@ Swee Lee表示，公司已审查服务供应商提交的报告，并就事件通
 早前被列为嫌犯的六人包括前国家警察总长里斯提约（Listyo）。
 
 较早前，调查人员指里斯提约曾在今年7月，委托进行民意调查，探讨假设普拉博沃逝世或遭弹劾后，举行总统选举的情况，并把民调列为调查的一部分。
-
-普拉博沃 Prabowo Subianto
 
 標籤：印度尼西亚、Indonesia、普拉博沃、普拉博沃 Prabowo Subianto
 
@@ -848,7 +1106,7 @@ Swee Lee表示，公司已审查服务供应商提交的报告，并就事件通
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fweb_4.png%3Fitok%3DfO9BpJJe&q=75" alt="马国茶餐室选择恢复现金交易。（图：星洲日报）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/web_4.png?w=1200&ssl=1&quality=75" alt="马国茶餐室选择恢复现金交易。（图：星洲日报）"></div>
 
 马国茶餐室选择恢复现金交易。（图：星洲日报）
 
@@ -865,6 +1123,10 @@ Swee Lee表示，公司已审查服务供应商提交的报告，并就事件通
 根据新收费机制，每月累计收款额超过 4000 令吉（约 1244 新元）的商家，须为当月所有符合资格的交易缴付 0.5% 的手续费。
 
 据报道，每月累计收款额不超过 4000 令吉的商家则可获得全额手续费回扣。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/003_1.jpg?w=1200&ssl=1&quality=75" alt="20261216 Thai"></div><p align="center"><em>20261216 Thai</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/01/17/2025-01-17_20h02_44.png?w=1200&ssl=1&quality=75" alt="12月下半月续迎多雨天气 多数日子午后会有雷阵雨"></div><p align="center"><em>12月下半月续迎多雨天气 多数日子午后会有雷阵雨</em></p>
 
 標籤：马来西亚、Malaysia、一触即通、TNG、电子钱包、e-wallet、手续费、茶餐室、现金付款、cash payment
 
@@ -884,7 +1146,7 @@ Swee Lee表示，公司已审查服务供应商提交的报告，并就事件通
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fimage-5bf7d386.jpg%3Fitok%3D3GKrHFkb&q=75" alt="峇淡中心国际渡轮码头。（图：安塔拉通讯社）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/image-5bf7d386.jpg?w=1200&ssl=1&quality=75" alt="峇淡中心国际渡轮码头。（图：安塔拉通讯社）"></div>
 
 峇淡中心国际渡轮码头。（图：安塔拉通讯社）
 
@@ -901,6 +1163,10 @@ Swee Lee表示，公司已审查服务供应商提交的报告，并就事件通
 码头也将进一步推广网上订票和自助购票机，并在登船时扫描船票，让旅客通行更加顺畅。
 
 当局表示，希望通过提升码头设施和服务，加强峇淡岛作为国际海上交通枢纽和旅游门户的地位。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/003_1.jpg?w=1200&ssl=1&quality=75" alt="20261216 Thai"></div><p align="center"><em>20261216 Thai</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/01/17/2025-01-17_20h02_44.png?w=1200&ssl=1&quality=75" alt="12月下半月续迎多雨天气 多数日子午后会有雷阵雨"></div><p align="center"><em>12月下半月续迎多雨天气 多数日子午后会有雷阵雨</em></p>
 
 標籤：峇淡岛、扩建、渡轮码头、batam、expand、ferry
 
@@ -922,7 +1188,7 @@ Swee Lee表示，公司已审查服务供应商提交的报告，并就事件通
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F09%2Fwhatsapp-image-2026-11-09-at-10.21.25-pm.jpeg%3Fitok%3Dn_WVtQht&q=75" alt="新柔长堤。（图：叶衍娴）"></div><p align="center"><em>新柔长堤。（图：叶衍娴）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/09/whatsapp-image-2026-11-09-at-10.21.25-pm.jpeg?w=1200&ssl=1&quality=75" alt="新柔长堤。（图：叶衍娴）"></div><p align="center"><em>新柔长堤。（图：叶衍娴）</em></p>
 
 万名在新加坡工作的马国人，通过自愿缴纳公积金的方式，持续累积退休储蓄。
 
@@ -933,6 +1199,10 @@ Swee Lee表示，公司已审查服务供应商提交的报告，并就事件通
 这场交流会由大马驻新加坡最高专员拿汀巴杜卡阿妮占开幕，他也在会上向参与者介绍雇员公积金局的产品、福利及服务，并安排现场咨询服务。
 
 据报道，雇员公积金局将继续与在海外工作的马国人交流，鼓励他们做好退休规划。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/003_1.jpg?w=1200&ssl=1&quality=75" alt="20261216 Thai"></div><p align="center"><em>20261216 Thai</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/01/17/2025-01-17_20h02_44.png?w=1200&ssl=1&quality=75" alt="12月下半月续迎多雨天气 多数日子午后会有雷阵雨"></div><p align="center"><em>12月下半月续迎多雨天气 多数日子午后会有雷阵雨</em></p>
 
 標籤：马来西亚、Malaysia、雇员公积金局、EPF、越堤族、退休储蓄、Retirement Savings
 
@@ -952,7 +1222,7 @@ Swee Lee表示，公司已审查服务供应商提交的报告，并就事件通
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F27%2F2025-10-27_15h21_25.png%3Fitok%3DWhLASisL&q=75" alt="泰国王太后诗丽吉逝世。（图：法新社）"></div><p align="center"><em>泰国王太后诗丽吉逝世。（图：法新社）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/27/2025-10-27_15h21_25.png?w=1200&ssl=1&quality=75" alt="泰国王太后诗丽吉逝世。（图：法新社）"></div><p align="center"><em>泰国王太后诗丽吉逝世。（图：法新社）</em></p>
 
 泰国已故王太后诗丽吉的火葬典礼明天（16日）在曼谷举行，来自15个国家的王室成员和政府高官将出席，包括我国副总理颜金勇。
 
@@ -965,6 +1235,10 @@ Swee Lee表示，公司已审查服务供应商提交的报告，并就事件通
 为了方便民众参与，曼谷的地铁将提供免费乘车服务。
 
 泰国王太后诗丽吉是在去年10月24日逝世，享年93岁。泰国随后展开一年的哀悼期。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/003_1.jpg?w=1200&ssl=1&quality=75" alt="20261216 Thai"></div><p align="center"><em>20261216 Thai</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/01/17/2025-01-17_20h02_44.png?w=1200&ssl=1&quality=75" alt="12月下半月续迎多雨天气 多数日子午后会有雷阵雨"></div><p align="center"><em>12月下半月续迎多雨天气 多数日子午后会有雷阵雨</em></p>
 
 標籤：王太后诗丽吉、火葬、颜金勇、Queen Sirikit、cremation
 
@@ -986,7 +1260,7 @@ Swee Lee表示，公司已审查服务供应商提交的报告，并就事件通
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Ffdalybinbbnifn3tn5d25p2bpi.jpg%3Fitok%3DYLsScAWB&q=75" alt="泰国。（图：路透社）"></div><p align="center"><em>泰国。（图：路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/fdalybinbbnifn3tn5d25p2bpi.jpg?w=1200&ssl=1&quality=75" alt="泰国。（图：路透社）"></div><p align="center"><em>泰国。（图：路透社）</em></p>
 
 泰国政府批准向外国游客征收450泰铢，约相等于17新元的入境费。
 
@@ -997,6 +1271,10 @@ Swee Lee表示，公司已审查服务供应商提交的报告，并就事件通
 持有工作准证的外国人、过境旅客，以及两岁或以下的儿童则将豁免。
 
 预计，这项收费每年可为泰国带来149亿泰铢，约相等于4亿3900万美元的收入，用于改善旅游基础设施，并为外国游客提供保险保障，同时减轻政府的财政负担。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/003_1.jpg?w=1200&ssl=1&quality=75" alt="20261216 Thai"></div><p align="center"><em>20261216 Thai</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/01/17/2025-01-17_20h02_44.png?w=1200&ssl=1&quality=75" alt="12月下半月续迎多雨天气 多数日子午后会有雷阵雨"></div><p align="center"><em>12月下半月续迎多雨天气 多数日子午后会有雷阵雨</em></p>
 
 標籤：入境费、entry fee、泰国、外国游客、foreign tourists、Thailand
 
@@ -1016,7 +1294,7 @@ Swee Lee表示，公司已审查服务供应商提交的报告，并就事件通
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fdcwp3bddnflv5pnno22fkq6mpa.jpg%3Fitok%3DDOBUmH7n&q=75" alt="泰国机场。（图：路透社）"></div><p align="center"><em>泰国机场。（图：路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/dcwp3bddnflv5pnno22fkq6mpa.jpg?w=1200&ssl=1&quality=75" alt="泰国机场。（图：路透社）"></div><p align="center"><em>泰国机场。（图：路透社）</em></p>
 
 泰国交通部长披帕表示，泰国必须提升机场设施和服务水平，才能同新加坡竞争航空枢纽的地位。
 
@@ -1032,7 +1310,101 @@ Swee Lee表示，公司已审查服务供应商提交的报告，并就事件通
 
 此外，廊曼国际机场也有必要展开第三阶段扩建工程，以满足每年额外1000万人次游客的需求。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/003_1.jpg?w=1200&ssl=1&quality=75" alt="20261216 Thai"></div><p align="center"><em>20261216 Thai</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/01/17/2025-01-17_20h02_44.png?w=1200&ssl=1&quality=75" alt="12月下半月续迎多雨天气 多数日子午后会有雷阵雨"></div><p align="center"><em>12月下半月续迎多雨天气 多数日子午后会有雷阵雨</em></p>
+
 標籤：机场、航空枢纽、机场旅客服务费、泰国、airport、Thailand
+
+
+---
+### 伍尔沃斯网络攻击后仍未完全恢复 澳洲再有多家机构遇袭
+
+*2026-12-16 15:11｜8world*
+
+摘要：澳大利亚多家公司和机构近期接连遭网络攻击，伍尔沃斯遇袭近两周后仍未完全恢复。
+
+NIB、Origin、新南威尔士州TAFE NSW及两家零售商均披露资料外泄，涉及客户、学生和教职人员个人资料。
+
+西太平洋银行已通知客户加强安全检查，作为预防措施。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fscreenshot_2026-12-07_150806.png%3Fitok%3DEkKLFJg8&q=75" alt="澳洲连锁超市巨头伍尔沃斯集团。（图：ABC News ）"></div>
+
+澳洲连锁超市巨头伍尔沃斯集团。（图：ABC News ）
+
+澳大利亚大型连锁超市伍尔沃斯（Woolworths）遭网络攻击近两个星期后仍未完全恢复，多家澳洲公司和机构又陆续面对新一轮的袭击。
+
+保险公司NIB表示，为World Nomads旅游保险提供的一项网络服务被入侵，客户姓名、出生日期和电邮地址等个人资料被窃取。电力供应商Origin则披露，公司三天内第二次遭到网络攻击，有个人资料外泄。
+
+新南威尔士州政府也通报，职业教育机构TAFE NSW的系统遭到入侵，学生和教职人员的资料被黑客盗取。另外，有两家零售商资料外泄。
+
+由于被黑客攻击的公司不断增加，澳洲西太平洋银行（Westpac）本周通知客户，银行正加强安全检查，作为预防措施。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/003_1.jpg?w=1200&ssl=1&quality=75" alt="20261216 Thai"></div><p align="center"><em>20261216 Thai</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/01/17/2025-01-17_20h02_44.png?w=1200&ssl=1&quality=75" alt="12月下半月续迎多雨天气 多数日子午后会有雷阵雨"></div><p align="center"><em>12月下半月续迎多雨天气 多数日子午后会有雷阵雨</em></p>
+
+標籤：Woolworths、伍尔沃斯、澳大利亚、Australia
+
+
+---
+### 韩国首辆无人驾驶德士在首尔试行 计划2028年扩大服务
+
+*2026-12-16 13:53｜8world*
+
+摘要：韩国首辆无人驾驶德士在首尔正式试行，平日白天在上岩数码媒体城一带免费载客。
+
+乘客可通过手机应用预约；现阶段车内仍有安全人员随行，控制中心也实时远程监控。
+
+首尔市计划明年第一季增至3辆，2028年扩展到江南等主要地区并收费、撤走安全员。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+韩国首辆无人驾驶德士在首都正式试行。首尔市政府计划从明年起逐步增加车辆，并在2028年将这项服务，扩大到包括江南区在内的主要区域。
+
+驾驶座上空无一人，德士却在首尔街头行驶自如。这辆由韩国初创公司改装的现代汽车，配备自主研发的自动驾驶系统，自星期二起每周一到周五，早上10点到下午5点，在首尔上岩数码媒体城一带提供服务。乘客可以通过手机应用程序预约，试运行期间可免费搭乘。不过为了安全起见，车内目前仍有安全人员随行，控制中心也会进行实时远程监控。不过随着无人驾驶德士投入服务，部分传统德士司机担忧生计受到威胁。
+
+这名司机坦言目前辛苦了一天，可能也赚不了多少钱，如今无人驾驶汽车开始试行，可能会进一步加重他们的经济负担。首尔市政府计划在明年第一季，将无人驾驶德士增加到三辆，并争取在2028年，将服务扩展到江南等主要地区，到时将撤走车内安全员，并开始向乘客收费。市政府的目标是到了2030年时，能透过这项试点计划，累计收集1亿公里的自动驾驶学习数据，以帮助韩国企业，缩小同美国和中国等竞争对手的差距。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/003_1.jpg?w=1200&ssl=1&quality=75" alt="20261216 Thai"></div><p align="center"><em>20261216 Thai</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/01/17/2025-01-17_20h02_44.png?w=1200&ssl=1&quality=75" alt="12月下半月续迎多雨天气 多数日子午后会有雷阵雨"></div><p align="center"><em>12月下半月续迎多雨天气 多数日子午后会有雷阵雨</em></p>
+
+標籤：韩国、South Korea、无人驾驶、driverless car
+
+
+---
+### 印度煤矿爆炸死亡人数增至18人 井下毒气高温阻碍搜救
+
+*2026-12-16 13:49｜8world*
+
+摘要：印度西孟加拉邦煤矿爆炸进入第三天，死亡人数升至18人，仍有数十名矿工受困。
+
+爆炸破坏通风系统，井下有毒气体、浓烟和高温阻碍救援，部分救援人员也感不适。
+
+初步调查指事故或由甲烷积聚引发；有矿工和工会指管理层忽视安全，当局已逮捕1名公司董事和1名员工。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+印度煤矿爆炸事故发生第三天，搜救人员再发现七具遗体，死亡人数上升到18人。目前仍有数十名矿工受困，但由于矿井内充斥有毒气体，加上温度过高，令救援工作困难重重。
+
+大批家属在东部奇纳库里的矿场外，焦急等待亲人的消息。这座位于西孟加拉邦的煤矿，星期天深夜发生爆炸，至少50名矿工受困井下。由于爆炸破坏矿井的通风系统，井下充斥浓烟和有毒气体，危险环境加上异常高温，加剧救援难度。也有部分救援人员在搜救过程中身体不适。
+
+这名男子说受困的女婿是家中支柱，如果女婿无法平安归来，两个家庭都会支离破碎。初步调查显示，爆炸可能是在开采煤炭时，因甲烷气体积聚而引发，导致矿井的通风系统受损。有矿工指在事发前曾反映上述问题，但管理层无视警告。另一名矿工也声称主管要求他保持沉默，继续钻孔放置炸药。印度煤矿工人协会发声明指，这起意外是一场严重忽视安全，以及缺乏适当监督机制造成的结果。西孟加拉邦首席部长表示，公司管理层在事故后逃离现场，还切断矿井电源。当局目前已经逮捕一名公司董事，以及另一名员工。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/003_1.jpg?w=1200&ssl=1&quality=75" alt="20261216 Thai"></div><p align="center"><em>20261216 Thai</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/01/17/2025-01-17_20h02_44.png?w=1200&ssl=1&quality=75" alt="12月下半月续迎多雨天气 多数日子午后会有雷阵雨"></div><p align="center"><em>12月下半月续迎多雨天气 多数日子午后会有雷阵雨</em></p>
+
+標籤：印度、India、煤矿场、爆炸、blast、coal mine
 
 
 ---
@@ -1063,6 +1435,10 @@ Swee Lee表示，公司已审查服务供应商提交的报告，并就事件通
 习近平说，双方要坚持建设性战略稳定关系定位不动摇，尊重彼此核心利益和重大关切，继续把稳中美关系这艘大船的航向。
 
 特朗普则形容习近平是伟大的领导人，并表示，两人相互理解、相互尊重。他愿意同习近平保持密切交往，就美中关系重大问题坦诚深入沟通，促进两国战略稳定关系不断发展。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/003_1.jpg?w=1200&ssl=1&quality=75" alt="20261216 Thai"></div><p align="center"><em>20261216 Thai</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/01/17/2025-01-17_20h02_44.png?w=1200&ssl=1&quality=75" alt="12月下半月续迎多雨天气 多数日子午后会有雷阵雨"></div><p align="center"><em>12月下半月续迎多雨天气 多数日子午后会有雷阵雨</em></p>
 
 標籤：特朗普、习近平、Donald Trump、xijinping、America、China
 
@@ -1104,6 +1480,10 @@ Swee Lee表示，公司已审查服务供应商提交的报告，并就事件通
 
 家人透露，他还想尝试在飞行中的飞机机翼上行走，以及挑战高空跳伞。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/003_1.jpg?w=1200&ssl=1&quality=75" alt="20261216 Thai"></div><p align="center"><em>20261216 Thai</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/01/17/2025-01-17_20h02_44.png?w=1200&ssl=1&quality=75" alt="12月下半月续迎多雨天气 多数日子午后会有雷阵雨"></div><p align="center"><em>12月下半月续迎多雨天气 多数日子午后会有雷阵雨</em></p>
+
 標籤：英国、United Kingdom、老翁、俯卧撑、世界纪录
 
 
@@ -1131,6 +1511,10 @@ Swee Lee表示，公司已审查服务供应商提交的报告，并就事件通
 美国总统特朗普同中国国家主席习近平的晚宴已结束，历时约两个小时半。
 
 两人在二十国集团峰会结束后，在当地时间星期二傍晚6点24分共进晚宴，直到晚上9点。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/003_1.jpg?w=1200&ssl=1&quality=75" alt="20261216 Thai"></div><p align="center"><em>20261216 Thai</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/01/17/2025-01-17_20h02_44.png?w=1200&ssl=1&quality=75" alt="12月下半月续迎多雨天气 多数日子午后会有雷阵雨"></div><p align="center"><em>12月下半月续迎多雨天气 多数日子午后会有雷阵雨</em></p>
 
 標籤：特朗普、Donald Trump、习近平、Xi Jinping
 
@@ -1166,75 +1550,11 @@ Swee Lee表示，公司已审查服务供应商提交的报告，并就事件通
 
 较早前，黄仁勋在参议院银行委员会的公开听证会上承认，曾同黄乐和公司一名下属，发生婚外情。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/003_1.jpg?w=1200&ssl=1&quality=75" alt="20261216 Thai"></div><p align="center"><em>20261216 Thai</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/01/17/2025-01-17_20h02_44.png?w=1200&ssl=1&quality=75" alt="12月下半月续迎多雨天气 多数日子午后会有雷阵雨"></div><p align="center"><em>12月下半月续迎多雨天气 多数日子午后会有雷阵雨</em></p>
+
 標籤：黄仁勋、Jensen Huang、英伟达、NVIDIA
-
-
----
-### 中国籍厨师遇袭身亡引关注 纽约扩大地铁安全升级计划
-
-*2026-12-16 10:24｜8world*
-
-摘要：纽约州将扩大地铁新型检票闸门安装计划，以回应梁杰财遇袭身亡后引发的安全担忧。
-
-州长霍楚尔15日宣布，另50个地铁站将装设较高双门式闸门，目标到2029年底覆盖200站。
-
-梁杰财上月25日在纽约地铁站遭围殴，本月4日不治；当局也已增派国民警卫队和每日100名警员巡逻。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F2026-12-15T185957Z_611509301_RC2E8PA7RF1T_RTRMADP_3_USA-CRIME-NEW-YORK.JPG%3Fitok%3DyU_Yym0M&q=75" alt="2026年12月15日，美国纽约市一座地铁站安装了新型闸门系统。图为纽约州州长霍楚尔和大都会运输署主席兼首席执行官利伯宣布地铁安全措施前拍摄的画面。（图：路透社）"></div>
-
-2026年12月15日，美国纽约市一座地铁站安装了新型闸门系统。图为纽约州州长霍楚尔和大都会运输署主席兼首席执行官利伯宣布地铁安全措施前拍摄的画面。（图：路透社）
-
-中国籍厨师梁杰财在美国纽约地铁站遭围殴身亡，纽约州将扩大安装新型检票闸门的计划，缓解民众对地铁安全的担忧。
-
-纽约州州长霍楚尔昨天（15日）宣布，将在另外50个地铁站安装较高的双门式闸门，目标是到2029年底，共有200个地铁站配备新型闸门，取代原有的金属旋转闸门。
-
-逃票问题长期困扰纽约地铁系统，当局认为这助长了“无法无天”的风气。乘客可轻易钻过或翻越现有的旋转闸门，新型闸机则能更有效地防止逃票。
-
-梁杰财上个月25日遇袭，送院抢救九天后，在本月4日伤重不治。事件引发大规模示威，民众要求为死者讨回公道。
-
-较早前，霍楚尔宣布，增派国民警卫队人员在地铁系统巡逻；纽约市警方则每天额外增派100名警员执勤。
-
-標籤：New York、纽约、subway、纽约地铁、New York subway、华裔厨师遇袭
-
-
----
-### 美国失窃卡车内发现15具遗体 警方展开调查
-
-*2026-12-16 09:33｜8world*
-
-摘要：加州警方11日在托伦斯市一辆被弃置的失窃U-Haul卡车内发现15具遗体。
-
-卡车当时引擎未熄火，车厢内有15个类似临时棺木的殓尸箱，每箱一具遗体。
-
-法医部门仍在确认死者身份、通知家属并核实死亡证明；警方称暂无迹象显示涉及他杀。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F15_bodies_found_in_idling_truck.jpg%3Fitok%3DWW45xyRk&q=75" alt="加州警方在一辆被盗的卡车后厢内发现了15具尸体。（图：法新社）"></div>
-
-加州警方在一辆被盗的卡车后厢内发现了15具尸体。（图：法新社）
-
-美国加利福尼亚州一辆失窃的租用卡车，在引擎未熄火的情况下被弃置在小巷，警方在车厢内发现15具遗体，当局已展开调查。
-
-法新社报道，加州警方上星期五（11日）下午接获通报，指洛杉矶以南的托伦斯市（Torrance）一条小巷内，停着一辆被弃置的U-Haul租用搬家卡车。
-
-警员到场后发现，卡车引擎仍在运转，车厢内装有15个类似临时棺木的殓尸箱，每个箱内各有一具遗体。这辆卡车不久前才被报失。
-
-洛杉矶县法医办公室随后将卡车拖走，法医人员昨天（15日）仍在设法确认死者身份。
-
-托伦斯警察局星期一（14日）在社交媒体Facebook发文说，警方正与洛杉矶县法医部门密切合作，调查工作仍在进行。
-
-法医部门除了设法确认15名死者的身份，也将寻找并通知这些死者的家属，同时核实所有死者的死亡证明。
-
-警方表示，目前没有迹象显示这些死亡事件涉及他杀。
-
-標籤：美国、America、卡车、遗体
 
 
 ---
@@ -1252,7 +1572,7 @@ Swee Lee表示，公司已审查服务供应商提交的报告，并就事件通
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fimage.png%3Fitok%3Diput5b4Q&q=75" alt="中国河北一名35岁男子赴泰国洽谈业务后失联半个月，至今下落不明。（图：香港01）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/image.png?w=1200&ssl=1&quality=75" alt="中国河北一名35岁男子赴泰国洽谈业务后失联半个月，至今下落不明。（图：香港01）"></div>
 
 中国河北一名35岁男子赴泰国洽谈业务后失联半个月，至今下落不明。（图：香港01）
 
@@ -1274,6 +1594,10 @@ Swee Lee表示，公司已审查服务供应商提交的报告，并就事件通
 
 李祥兵目前已抵达泰国寻人，并准备向中国驻泰国大使馆寻求协助。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/003_1.jpg?w=1200&ssl=1&quality=75" alt="20261216 Thai"></div><p align="center"><em>20261216 Thai</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/01/17/2025-01-17_20h02_44.png?w=1200&ssl=1&quality=75" alt="12月下半月续迎多雨天气 多数日子午后会有雷阵雨"></div><p align="center"><em>12月下半月续迎多雨天气 多数日子午后会有雷阵雨</em></p>
+
 標籤：河北、中国、China、Hebei
 
 
@@ -1292,7 +1616,7 @@ Swee Lee表示，公司已审查服务供应商提交的报告，并就事件通
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fp2iq6wu73rp2dnq6wrc2bg6gxe.jpg%3Fitok%3DLWbvKeLS&q=75" alt="示意图。（图：路透社）"></div><p align="center"><em>示意图。（图：路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/p2iq6wu73rp2dnq6wrc2bg6gxe.jpg?w=1200&ssl=1&quality=75" alt="示意图。（图：路透社）"></div><p align="center"><em>示意图。（图：路透社）</em></p>
 
 香港黄金交易所计划在荃湾设立容量达500吨的黄金仓库，并建议政府在北部都会区发展黄金产业园区，提升竞争力。
 
@@ -1303,6 +1627,10 @@ Swee Lee表示，公司已审查服务供应商提交的报告，并就事件通
 另外，黄金交易所正研究如何以更低成本、更短时间，将黄金运往中国大陆提炼和提纯，再运回香港出售。
 
 张德熙也建议政府兴建大型黄金储存设施，让更多黄金资产留在香港，进一步提升香港作为国际黄金交易中心的地位。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/003_1.jpg?w=1200&ssl=1&quality=75" alt="20261216 Thai"></div><p align="center"><em>20261216 Thai</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/01/17/2025-01-17_20h02_44.png?w=1200&ssl=1&quality=75" alt="12月下半月续迎多雨天气 多数日子午后会有雷阵雨"></div><p align="center"><em>12月下半月续迎多雨天气 多数日子午后会有雷阵雨</em></p>
 
 標籤：黄金、Gold、Hong Kong、香港
 
@@ -1322,7 +1650,7 @@ Swee Lee表示，公司已审查服务供应商提交的报告，并就事件通
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fweb_2.png%3Fitok%3DlOBc7tRH&q=75" alt="上海副市长卢山及其他中国大陆官员罕见访问台湾。（图：法新社）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/web_2.png?w=1200&ssl=1&quality=75" alt="上海副市长卢山及其他中国大陆官员罕见访问台湾。（图：法新社）"></div>
 
 上海副市长卢山及其他中国大陆官员罕见访问台湾。（图：法新社）
 
@@ -1352,6 +1680,10 @@ Swee Lee表示，公司已审查服务供应商提交的报告，并就事件通
 
 双方明天（ 16 日）将举行一日城市论坛，预计签署协议，推动时尚行业及交通领域的合作。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/003_1.jpg?w=1200&ssl=1&quality=75" alt="20261216 Thai"></div><p align="center"><em>20261216 Thai</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/01/17/2025-01-17_20h02_44.png?w=1200&ssl=1&quality=75" alt="12月下半月续迎多雨天气 多数日子午后会有雷阵雨"></div><p align="center"><em>12月下半月续迎多雨天气 多数日子午后会有雷阵雨</em></p>
+
 標籤：中国、China、台湾、Taiwan、上海、Shanghai、论坛、forum
 
 
@@ -1370,7 +1702,7 @@ Swee Lee表示，公司已审查服务供应商提交的报告，并就事件通
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fimage-3c77fe7e.jpg%3Fitok%3DrsHIx0Xx&q=75" alt="台湾国民党党主席郑丽文。（图：TVBS新闻）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/image-3c77fe7e.jpg?w=1200&ssl=1&quality=75" alt="台湾国民党党主席郑丽文。（图：TVBS新闻）"></div>
 
 台湾国民党党主席郑丽文。（图：TVBS新闻）
 
@@ -1385,6 +1717,10 @@ Swee Lee表示，公司已审查服务供应商提交的报告，并就事件通
 国民党一名党务人士今天（15日）证实，郑丽文计划以个人房产作为抵押向银行贷款，目前已向银行询问相关事宜。
 
 这名人士坦言，选举结束后，国民党的资金几乎已经耗尽。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/003_1.jpg?w=1200&ssl=1&quality=75" alt="20261216 Thai"></div><p align="center"><em>20261216 Thai</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/01/17/2025-01-17_20h02_44.png?w=1200&ssl=1&quality=75" alt="12月下半月续迎多雨天气 多数日子午后会有雷阵雨"></div><p align="center"><em>12月下半月续迎多雨天气 多数日子午后会有雷阵雨</em></p>
 
 標籤：国民党、财务困境、薪水、郑丽文
 
@@ -1404,7 +1740,7 @@ Swee Lee表示，公司已审查服务供应商提交的报告，并就事件通
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fscreenshot_2026-12-15_144225.png%3Fitok%3Dc3NEQhaT&q=75" alt="被判谋杀罪成、终身监禁的蔡天凤前家翁邝球（中）不服裁决，已提出上诉。（图：星岛头条）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/screenshot_2026-12-15_144225.png?w=1200&ssl=1&quality=75" alt="被判谋杀罪成、终身监禁的蔡天凤前家翁邝球（中）不服裁决，已提出上诉。（图：星岛头条）"></div>
 
 被判谋杀罪成、终身监禁的蔡天凤前家翁邝球（中）不服裁决，已提出上诉。（图：星岛头条）
 
@@ -1417,6 +1753,10 @@ Swee Lee表示，公司已审查服务供应商提交的报告，并就事件通
 案件经过52天审讯后，陪审团一致裁定邝球和蔡天凤的前大伯邝港杰，并以七比一的多数票，裁定前夫邝港智罪成。
 
 法官随后判处三人终身监禁。三人也承认阻止合法埋葬尸体罪，分别被判监禁三年九个月到七年。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/003_1.jpg?w=1200&ssl=1&quality=75" alt="20261216 Thai"></div><p align="center"><em>20261216 Thai</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/01/17/2025-01-17_20h02_44.png?w=1200&ssl=1&quality=75" alt="12月下半月续迎多雨天气 多数日子午后会有雷阵雨"></div><p align="center"><em>12月下半月续迎多雨天气 多数日子午后会有雷阵雨</em></p>
 
 標籤：名媛蔡天凤碎尸案、谋杀罪、Murder、上诉、香港
 
@@ -1436,7 +1776,7 @@ Swee Lee表示，公司已审查服务供应商提交的报告，并就事件通
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fyellow_syringe_and_play_button_centered.png%3Fitok%3DtAFwZsnv&q=75" alt="中国一名体重不到50公斤的女子向朋友购买 “减肥针“，自行加倍剂量注射。（图：潇湘晨报）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/yellow_syringe_and_play_button_centered.png?w=1200&ssl=1&quality=75" alt="中国一名体重不到50公斤的女子向朋友购买 “减肥针“，自行加倍剂量注射。（图：潇湘晨报）"></div>
 
 中国一名体重不到50公斤的女子向朋友购买 “减肥针“，自行加倍剂量注射。（图：潇湘晨报）
 
@@ -1459,6 +1799,10 @@ Swee Lee表示，公司已审查服务供应商提交的报告，并就事件通
 酮症酸中毒是一种可能危及生命的代谢性急症。当身体无法获得足够的葡萄糖作为能量，或无法有效利用葡萄糖时，便可能转而分解脂肪供能，过程中产生大量酮体。
 
 当酮体在血液中大量积聚，导致血液酸性增加，就可能引发酮症酸中毒。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/003_1.jpg?w=1200&ssl=1&quality=75" alt="20261216 Thai"></div><p align="center"><em>20261216 Thai</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/01/17/2025-01-17_20h02_44.png?w=1200&ssl=1&quality=75" alt="12月下半月续迎多雨天气 多数日子午后会有雷阵雨"></div><p align="center"><em>12月下半月续迎多雨天气 多数日子午后会有雷阵雨</em></p>
 
 標籤：中国、china、女子、减肥、注射、中毒
 
@@ -1508,11 +1852,15 @@ Swee Lee表示，公司已审查服务供应商提交的报告，并就事件通
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F1412hk.jpeg%3Fitok%3DnegbyaaH&q=75" alt="爆炸发生后，工厦严重受损，其中一名女伤者被送院抢救。（图：香港01）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/1412hk.jpeg?w=1200&ssl=1&quality=75" alt="爆炸发生后，工厦严重受损，其中一名女伤者被送院抢救。（图：香港01）"></div>
 
 爆炸发生后，工厦严重受损，其中一名女伤者被送院抢救。（图：香港01）
 
 香港葵涌一座工业大厦内的食品工场疑发生炉具爆炸，造成三名女子受伤，其中两人严重烧伤，昏迷送院抢救。 爆炸威力强大，导致大厦多扇玻璃窗爆裂，有冷气机因爆炸而松脱，悬挂在大厦外墙。 《香港01》报道，事故于今天（14日）下午约3点14分，发生在葵涌国瑞路新丰中心一家食品工场。 两名昏迷女伤者分别有88%及14%的皮肤烧伤，面部及四肢多处受伤，伤口以敷料覆盖后送往玛嘉烈医院抢救；另一名女子则脚部受伤，意识清醒，被送往仁济医院治理。 事发时，一辆行驶中的汽车行车记录仪拍下爆炸一刻。画面显示，大厦中层单位突然喷出巨大火球，大量白烟涌出，玻璃碎片及水花随即从高处洒落。 现场照片也显示，事发单位外墙的冷气机疑受爆炸冲击后松脱，悬挂半空；大厦部分玻璃窗、假天花及电梯门也受损。 初步调查怀疑，事发时工场正在煮食，期间电磁炉发生爆炸。煤气公司随后派员到场检测，证实事故不涉及气体泄漏。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/003_1.jpg?w=1200&ssl=1&quality=75" alt="20261216 Thai"></div><p align="center"><em>20261216 Thai</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/01/17/2025-01-17_20h02_44.png?w=1200&ssl=1&quality=75" alt="12月下半月续迎多雨天气 多数日子午后会有雷阵雨"></div><p align="center"><em>12月下半月续迎多雨天气 多数日子午后会有雷阵雨</em></p>
 
 標籤：爆炸、严重烧伤、送院抢救、昏迷、香港葵涌
 
@@ -1532,7 +1880,7 @@ Swee Lee表示，公司已审查服务供应商提交的报告，并就事件通
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F1c886d13-1224-443c-beef-d688ee916b48.png%3Fitok%3DHKRY5r2x&q=75" alt="（示意图：iStock)"></div><p align="center"><em>（示意图：iStock)</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/1c886d13-1224-443c-beef-d688ee916b48.png?w=1200&ssl=1&quality=75" alt="（示意图：iStock)"></div><p align="center"><em>（示意图：iStock)</em></p>
 
 中国一名男子年轻时入狱，出狱后与妻子离婚，三十多年来未抚养子女，如今中风瘫痪，起诉三名子女要求支付赡养费，法院最终判每人每月支付800元人民币（约148新元）。
 
@@ -1545,6 +1893,10 @@ Swee Lee表示，公司已审查服务供应商提交的报告，并就事件通
 法院审理后认为，毛某中风瘫痪，无法自理，并获评肢体二级残疾，属于缺乏劳动能力、生活困难的情况，有权依法要求成年子女赡养。
 
 法院不采纳长子的抗辩，最终裁定三名子女在每月25日前，各支付800元人民币（约148新元）赡养费。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/003_1.jpg?w=1200&ssl=1&quality=75" alt="20261216 Thai"></div><p align="center"><em>20261216 Thai</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/01/17/2025-01-17_20h02_44.png?w=1200&ssl=1&quality=75" alt="12月下半月续迎多雨天气 多数日子午后会有雷阵雨"></div><p align="center"><em>12月下半月续迎多雨天气 多数日子午后会有雷阵雨</em></p>
 
 標籤：中国男子、入狱、离婚、中风瘫痪、赡养费、起诉、抗辩
 
@@ -1564,7 +1916,7 @@ Swee Lee表示，公司已审查服务供应商提交的报告，并就事件通
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fimage_20261214171315_306_2.jpg%3Fitok%3DJMrrzWDc&q=75" alt="中国富裕消费者已逐渐减少购买欧洲奢侈品牌。（图：iStock）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/image_20261214171315_306_2.jpg?w=1200&ssl=1&quality=75" alt="中国富裕消费者已逐渐减少购买欧洲奢侈品牌。（图：iStock）"></div>
 
 中国富裕消费者已逐渐减少购买欧洲奢侈品牌。（图：iStock）
 
@@ -1590,6 +1942,10 @@ Swee Lee表示，公司已审查服务供应商提交的报告，并就事件通
 
 报道指出，中国奢侈品市场第三季整体销售额估计下跌约一成。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/003_1.jpg?w=1200&ssl=1&quality=75" alt="20261216 Thai"></div><p align="center"><em>20261216 Thai</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/01/17/2025-01-17_20h02_44.png?w=1200&ssl=1&quality=75" alt="12月下半月续迎多雨天气 多数日子午后会有雷阵雨"></div><p align="center"><em>12月下半月续迎多雨天气 多数日子午后会有雷阵雨</em></p>
+
 標籤：欧洲奢侈品牌、Gucci、路易威登、迪奥、财富管理、销售下跌
 
 
@@ -1610,7 +1966,7 @@ Swee Lee表示，公司已审查服务供应商提交的报告，并就事件通
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fimage-c2a760df.jpg%3Fitok%3D6Po8x74c&q=75" alt="日本安斯泰来制药公司。（图：朝日新闻）"></div><p align="center"><em>日本安斯泰来制药公司。（图：朝日新闻）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/image-c2a760df.jpg?w=1200&ssl=1&quality=75" alt="日本安斯泰来制药公司。（图：朝日新闻）"></div><p align="center"><em>日本安斯泰来制药公司。（图：朝日新闻）</em></p>
 
 中国释放一名被指在当地从事间谍活动的日本公民。
 
@@ -1622,55 +1978,11 @@ Swee Lee表示，公司已审查服务供应商提交的报告，并就事件通
 
 《法新社》报道，根据日本政府的数据，自中国在2014年实施《反间谍法》以来，已有17名日本公民在中国被拘留，其中四人目前仍在狱中。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/003_1.jpg?w=1200&ssl=1&quality=75" alt="20261216 Thai"></div><p align="center"><em>20261216 Thai</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/01/17/2025-01-17_20h02_44.png?w=1200&ssl=1&quality=75" alt="12月下半月续迎多雨天气 多数日子午后会有雷阵雨"></div><p align="center"><em>12月下半月续迎多雨天气 多数日子午后会有雷阵雨</em></p>
+
 標籤：中国、日本、spy 间谍、中日关系
-
-
----
-### 吃蘑菇火锅后出现幻觉 广东女子上吐下泻住院逾两周
-
-*2026-12-14 13:10｜8world*
-
-摘要：广东东莞一名女子上月27日吃野山菌火锅后疑似中毒，出现幻觉、呕吐腹泻等症状，住院逾两个星期仍未出院。
-
-医院诊断为急性肠炎和急性胃炎；目前尚无权威机构证实她因食用“见手青”中毒。
-
-市场监管部门称涉事火锅店证照齐全，当天售出21份相关套餐，暂未接获其他食客不适报告，调查仍在进行。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fchina.jpg%3Fitok%3Dfod2Ja8E&q=75" alt="东莞市东部中心医院开具的诊断证明显示，张女士患有急性肠炎和急性胃炎。（图：潇湘晨报）"></div>
-
-东莞市东部中心医院开具的诊断证明显示，张女士患有急性肠炎和急性胃炎。（图：潇湘晨报）
-
-中国广东东莞一名女子到火锅店享用蘑菇火锅后，疑似出现幻觉，看到有人在眼前跳舞，还持续上吐下泻，至今已住院超过两个星期，仍未出院。
-
-中国媒体《潇湘晨报》报道，张姓女子上个月27日晚上与友人到东莞市常平镇一家火锅店用餐，点了一份野山菌拼盘火锅套餐，由服务员负责烹煮多种蘑菇。
-
-张女士怀疑自己吃了未经妥善烹煮的野生菌“见手青”，用餐期间突然感到不适，通知店家后随即被送往医院治疗。
-
-张女士透露，她当时看到模样古怪的人在眼前跳舞。除了出现幻觉，她还出现腹痛、全身乏力及上吐下泻等症状。
-
-事发十多天后，她看东西仍有重影，每天腹泻、浑身无力，尿液甚至呈酱油色。同行友人因吃得不多，并无大碍。
-
-东莞市东部中心医院昨天（13日）开具的诊断证明显示，张女士患有急性肠炎和急性胃炎。目前尚无权威机构证实她是因食用见手青而中毒。
-
-根据东莞市疾病预防控制中心发布的资料，见手青是指菌肉在切开、碰撞或触碰后，会迅速氧化变成青蓝色的一类牛肝菌。
-
-食用见手青中毒后，初期可能出现恶心、呕吐、腹痛、腹泻及视物模糊等症状，典型症状则包括出现“小人国幻视症”，即看到现实中并不存在的小人等景象。
-
-东莞市市场监管局常平分局上星期五（11日）表示，涉事火锅店证照齐全，也能提供菌菇检测合格证明及采购单据。
-
-报道称，涉事火锅店事发当天共售出21份相关套餐，当局暂未接获其他食客身体不适的报告。
-
-当局已责令店家加强食品卫生管理，相关调查仍在进行中。
-
-店家表示，已垫付部分医疗费，并愿意就赔偿事宜展开协商。
-
-张女士则称，由于无力支付剩余住院费用，截至今天（14日）仍未出院。她希望店家结清医疗费，并赔偿误工费，但双方尚未达成共识。
-
-標籤：中国、Guangdong、女子、野菌菇、幻觉
 
 
 ---
@@ -1690,7 +2002,7 @@ Swee Lee表示，公司已审查服务供应商提交的报告，并就事件通
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fistock-chips.jpg%3Fitok%3DpwZu900j&q=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/istock-chips.jpg?w=1200&ssl=1&quality=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 据报道，美国收紧对东南亚地区的先进晶片出口，使得从本区域数据中心兴建热潮中获益的银行业者，开始担忧融资交易将放缓。
 
@@ -1708,32 +2020,8 @@ Swee Lee表示，公司已审查服务供应商提交的报告，并就事件通
 
 她指出，系统性风险可能有限，但银行将面临融资交易减少及手续费收入下滑的冲击，而数据中心业务对业绩的巨大贡献，短期内恐怕难以完全由其他业务填补。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/003_1.jpg?w=1200&ssl=1&quality=75" alt="20261216 Thai"></div><p align="center"><em>20261216 Thai</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/01/17/2025-01-17_20h02_44.png?w=1200&ssl=1&quality=75" alt="12月下半月续迎多雨天气 多数日子午后会有雷阵雨"></div><p align="center"><em>12月下半月续迎多雨天气 多数日子午后会有雷阵雨</em></p>
+
 標籤：华侨银行、星展银行、大华银行、晶片出口
-
-
----
-### 英伟达股价报119.18美元 较历史高峰跌逾半
-
-*2026-12-16 09:18｜8world*
-
-摘要：英伟达股价15日收报119.18美元，已较10月初高点累计下跌逾半，市值缩水近2万9000亿美元。
-
-跌势发生在首席执行官黄仁勋卷入婚外情和疑似间谍风波后，他将面对新一轮国会听证会。
-
-《纽约时报》称黄仁勋在闭门听证会承认与更多外籍女子有染；路透社称暂无法证实，分析师认为他续任可能性降低。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F02%2F2026-11-30t120005z_1481051699_rc2guoay3swr_rtrmadp_3_nvidia-ceo-compliance.jpg%3Fitok%3DW0ODCY3s&q=75" alt="美国科技公司英伟达。（图：路透社）"></div><p align="center"><em>美国科技公司英伟达。（图：路透社）</em></p>
-
-自首席执行官黄仁勋卷入婚外情和疑似间谍风波以来，晶片巨头英伟达的股价已从历史高峰，累计下跌超过一半。
-
-华尔街股市昨天（15日）闭市时，英伟达股价报119.18美元，已不足10月初达到的高峰的一半，市值累计缩水了近2万9000亿美元。
-
-《纽约时报》引述知情人士的消息说，黄仁勋在上一轮的闭门听证会上承认，同更多外籍女子有染，其中包括一名台湾人。不过，《路透社》报道，目前还无法证实这个消息。
-
-有分析师认为，黄仁勋继续担任英伟达首席执行官的可能性正日益降低。
-
-標籤：英伟达、NVIDIA、股价、shares

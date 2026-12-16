@@ -1,3 +1,11 @@
+### https://www.youtube.com/shorts/p46vXA-SWho?si=H4Arh5vGmFg7NaO4
+
+*2026-12-16 09:10｜Cofacts 真的假的（社群查核資料）*
+
+https://www.youtube.com/shorts/p46vXA-SWho?si=H4Arh5vGmFg7NaO4
+
+
+---
 ### https://www.facebook.com/share/r/1HFCbJY2Ec/?mibextid=wwXIfr
 
 *2026-12-16 08:53｜Cofacts 真的假的（社群查核資料）*
@@ -1481,11 +1489,3 @@ LINE 支援 ID ：@758uhlne
 \#政府力推的獎勵生育措施真的沒什麼效用啊
 
 https://pop-proj.ndc.gov.tw/Custom_Fast_Statistics_Search.aspx?d=H08&m=81&n=235&sms=10365&fbclid=IwZnRzaAWNkQVleHRuA2FlbQIxMQBwZG9mBWZkaWQWUUIimwMLF7Ztmb7vS-S6U8_vks-SyXNydGMGYXBwX2lkCjY2Mjg1NjgzNzkAAR9atQQUeuMFXlFi4IhzBFjKbm3Q4aj80dDkBo-NxWp0Zpd2l-C3B3RDzDn4ag_aem_XkFp-8BmEzwoTNk7F5lzqA
-
-
----
-### https://youtube.com/shorts/-ePw2qLRBa8?is=teMO4Lw0qLif6xLM
-
-*2026-12-15 03:39｜Cofacts 真的假的（社群查核資料）*
-
-https://youtube.com/shorts/-ePw2qLRBa8?is=teMO4Lw0qLif6xLM

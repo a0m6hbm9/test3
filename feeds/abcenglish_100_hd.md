@@ -1,3 +1,23 @@
+### Breaking: Woolworths says it has emergency court order as stolen data allegedly shared online
+
+*2026-12-16 09:20｜Cam Wilson*
+
+Woolworths has obtained an emergency court order to stop people accessing its stolen data, it told the ABC, amid claims the data of millions of customers had been published on the open web.
+
+標籤：Cyber Security、Cyber Crime、Supermarkets、Business, Economics and Finance
+
+
+---
+### Truck driver texted wife 'I've hit a black' after killing Aboriginal man
+
+*2026-12-16 09:18｜James Elton*
+
+A truck driver who fatally struck an Aboriginal man on the Stuart Highway has told an inquest he said he "hit a black" because he did not know how to spell the word "Aboriginal".
+
+標籤：Courts、Road Accidents and Incidents
+
+
+---
 ### We tracked influencer Lily Jay's trail of deceit across the world
 
 *2026-12-16 08:32｜Matt Martino, Cherine Yazbeck, Lucy Carter, Michael Workman, and Maryanne Taouk*
@@ -225,23 +245,3 @@ Queensland Health Minister Tim Nicholls has released a review into health workfo
 As a range of recent high-profile organisations have suffered digital assaults, the ACT's chief information security officer says the territory is as well-placed as anyone to resist the cyber attacks.
 
 標籤：Cyber Security、Data Privacy、Cyber Crime
-
-
----
-### Police say man referred to as 'old mate' is Canberra bikie boss who got bail
-
-*2026-12-16 05:04｜Harry Frost*
-
-Magistrate Jane Campbell says she finds it hard to see on what basis the accused is said to be implicated in the criminal group.
-
-標籤：Courts
-
-
----
-### Inquest hears of 12-hour drug-fuelled party before man found dead in Bali pool
-
-*2026-12-16 04:36｜Jordan Bissell*
-
-The group Byron Haddow was with discovered him unconscious in the deep end of the pool after almost 12 hours of partying.
-
-標籤：Courts

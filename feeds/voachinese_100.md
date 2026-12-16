@@ -1236,6 +1236,34 @@ G20峰会期间，美方主导“去管制化、科技创新与扩大能源供�
 
 
 ---
+### G20峰会落幕 美中能源竞争，谁掌握未来？
+
+*2026-12-15*
+
+2026年12月16日 12:00
+
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/4e501a05-7fd5-412a-114a-08df3f223b28_tv_w1023_r0.jpg?w=800&ssl=1&quality=75" alt="Image 7: G20峰会落幕 美中能源竞争，谁掌握未来？"></div><p align="center"><em>Image 7: G20峰会落幕 美中能源竞争，谁掌握未来？</em></p>
+
+石油、天然气、核能、关键矿产，甚至AI背后的电力供应，全球能源竞争已经超越石油。迈阿密二十国集团(G20)领导人峰会再次将能源安全和供应链韧性推上议程。美国战略与国际研究中心(CSIS)能源安全与气候变化项目高级研究员简·中野(Jane Nakano)，探讨美中能源竞争如何影响全球市场，以及在竞争之外，两国是否有合作空间。她还指出，AI带来的电力需求增长，将成为未来重塑全球能源格局的重要力量。
+
+* 复制链接 * Facebook * Twitter * WhatsApp * WhatsApp * Telegram * Line * Line * Email
+
+* 2026年12月16日 G20美中经贸：智库专家谈中国通缩与青年失业，北京以稀土出口管制争取谈判空间 * 2026年12月16日 经济学者：美国关税常态化重塑供应链，G20美中休战延长难解结构摩擦 * 2026年12月16日 G20峰会观察：美方掌握三大议程，中国配合度与美国新国会牵制受瞩目 * 2026年12月16日 美国之音G20峰会专访美国务院发言人谈峰会成果与特习四会 * 2026年12月15日 迈阿密特习会——约翰·李谈美中贸易、芯片管制与台海安全 * 2026年12月15日 迈阿密特习会——孔明尚谈美中贸易休战、SI安全与台湾
+
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/4607200e-f1fa-4b5c-c3f3-08df3efe370f_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 9: G20美中经贸：智库专家谈中国通缩与青年失业，北京以稀土出口管制争取谈判空间"></div><p align="center"><em>Image 9: G20美中经贸：智库专家谈中国通缩与青年失业，北京以稀土出口管制争取谈判空间</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fc708fab8-559d-4caa-114b-08df3f223b28_tv_b1_w33_r1.jpg&q=75" alt="Image 11: 经济学者：美国关税常态化重塑供应链，G20美中休战延长难解结构摩擦"></div><p align="center"><em>Image 11: 经济学者：美国关税常态化重塑供应链，G20美中休战延长难解结构摩擦</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/8adaefff-1dde-4e74-9a35-08df3efe2be5_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 13: G20峰会观察：美方掌握三大议程，中国配合度与美国新国会牵制受瞩目"></div><p align="center"><em>Image 13: G20峰会观察：美方掌握三大议程，中国配合度与美国新国会牵制受瞩目</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F5af03629-6fb0-4711-1148-08df3f223b28_tv_b1_w33_r1.jpg&q=75" alt="Image 15: 美国之音G20峰会专访美国务院发言人谈峰会成果与特习四会"></div><p align="center"><em>Image 15: 美国之音G20峰会专访美国务院发言人谈峰会成果与特习四会</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F76b175e1-b7ef-4f94-1133-08df3f223b28_tv_b1_w33_r1.jpg&q=75" alt="Image 17: 迈阿密特习会——约翰·李谈美中贸易、芯片管制与台海安全"></div><p align="center"><em>Image 17: 迈阿密特习会——约翰·李谈美中贸易、芯片管制与台海安全</em></p>
+
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/317fce6c-8ada-433d-f2db-08df3efe22be_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 19: 迈阿密特习会——孔明尚谈美中贸易休战、SI安全与台湾"></div><p align="center"><em>Image 19: 迈阿密特习会——孔明尚谈美中贸易休战、SI安全与台湾</em></p>
+
+
+---
 ### G20特别报道：特朗普总统记者会与美中元首峰会
 
 *2026-12-15*
@@ -3652,9 +3680,7 @@ VOA： 议员先生，谢谢您。我们今天的访谈到这边就结束了。�
 ---
 ### 特朗普总统在联合国大会演讲，重点表述伊朗、联合国改革和西半球问题
 
-*2026-09-22 18:54｜美国之音*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261002224036im_%2Fhttps%3A%2Fgdb.voanews.com%2Fd4608ede-00d5-477d-8358-9a2631aa869f_w250_r1_s.jpg&q=75" alt="唐纳德·特朗普总统在联合国总部举行的联合国大会上发表演讲。（2026年9月22日）"></div><p align="center"><em>唐纳德·特朗普总统在联合国总部举行的联合国大会上发表演讲。（2026年9月22日）</em></p>
+*2026-09-22 18:54*
 
 唐纳德·特朗普(Donald Trump)总统对世界领导人说，美国必须对伊朗采取行动，以阻止这个政权“疯狂地研发核炸弹”，并表示是他决定打击伊朗，而其他世界领导人仍然在犹豫不决。
 
@@ -3711,8 +3737,6 @@ VOA： 议员先生，谢谢您。我们今天的访谈到这边就结束了。�
 古特雷斯还呼吁通过多边努力解决全球性挑战。
 
 他说，“仅靠军事力量无法确保和平。仅靠经济力量无法维持稳定，仅靠技术力量也无法保障安全。一个网络化的多极世界能够为更加平衡和具有代表性的全球问题解决创造条件。”
-
-標籤：美国、联合国事务、全球议题、每日要闻
 
 
 ---

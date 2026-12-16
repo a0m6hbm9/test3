@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title><![CDATA[Cofacts 真的假的]]></title>
-  <updated>2026-12-16T08:53:55.396000+00:00</updated>
+  <updated>2026-12-16T09:10:27.573000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,19 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/cofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/twjx3o7057da</id>
+    <title><![CDATA[https://www.youtube.com/shorts/p46vXA-SWho?si=H4Arh5vGmFg7NaO4]]></title>
+    <updated>2026-12-16T09:10:27.573000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>https://www.youtube.com/shorts/p46vXA-SWho?si=H4Arh5vGmFg7NaO4
+</p>]]></content>
+    <link href="https://cofacts.tw/article/twjx3o7057da"/>
+    <summary><![CDATA[https://www.youtube.com/shorts/p46vXA-SWho?si=H4Arh5vGmFg7NaO4]]></summary>
+    <published>2026-12-16T09:10:27.573000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/3syqwgqpr7fbq</id>
     <title><![CDATA[https://www.facebook.com/share/r/1HFCbJY2Ec/?mibextid=wwXIfr]]></title>
@@ -1919,18 +1932,5 @@
     <link href="https://cofacts.tw/article/18ssv0g7h0op4"/>
     <summary><![CDATA[網友傳來一份國家發展委員會人口推估的網頁資料，細看一下嚇了一大跳，去年2025年出生約10.7萬人，今年2026年預估9.4萬人，明年2027年預估8.5萬，2030年預估7.9萬人，2034年6.9萬人，2040年5.9萬人，2056年4.8萬人，2061年3.9萬人，2068年2.9萬人，最後推估2075年全年只有2.6萬人出生，綜合推估當年全台灣人口剩下不到1215萬人，而且人口年齡結構偏向]]></summary>
     <published>2026-12-15T03:43:20.119000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/x5dsht8o82am</id>
-    <title><![CDATA[https://youtube.com/shorts/-ePw2qLRBa8?is=teMO4Lw0qLif6xLM]]></title>
-    <updated>2026-12-15T03:39:06.031000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>https://youtube.com/shorts/-ePw2qLRBa8?is=teMO4Lw0qLif6xLM
-</p>]]></content>
-    <link href="https://cofacts.tw/article/x5dsht8o82am"/>
-    <summary><![CDATA[https://youtube.com/shorts/-ePw2qLRBa8?is=teMO4Lw0qLif6xLM]]></summary>
-    <published>2026-12-15T03:39:06.031000+00:00</published>
   </entry>
 </feed>

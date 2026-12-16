@@ -478,7 +478,7 @@ Anthropic共同創辦人克拉克表示，人工智能界多名領軍人物長�
 
 <div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/89D8/production/_124888253_976x549comp.jpg.webp?w=1200&ssl=1&quality=75" alt="composite of police images"></div><p align="center"><em>composite of police images</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F7534%2Flive%2Fc2bdb2b0-f7d6-11f1-81eb-0b0948ae7bf8.jpg.webp&q=75" alt="人們在紐約為梁傑財遊行"></div><p align="center"><em>人們在紐約為梁傑財遊行</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2c68%2Flive%2F891c5390-f8da-11f1-8709-8773894d26e4.jpg.webp&q=75" alt="2026年12月14日，各國領導人在佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫球度假村出席G20領導人峰會期間合影。"></div><p align="center"><em>2026年12月14日，各國領導人在佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫球度假村出席G20領導人峰會期間合影。</em></p>
 
 不過，也有人認為這些言論只是企業為旗下產品製造的營銷噱頭。
 
@@ -536,7 +536,7 @@ Anthropic及其競爭對手OpenAI也表示，反對全面實現遞迴自我改�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F04be%2Flive%2F8c351a30-f8b7-11f1-a11e-7d1d67700488.jpg.webp&q=75" alt="傑克·克拉克（Jack Clark）身穿灰色西裝、白色襯衫，站在霓虹藍色背景的舞台上發言。"></div><p align="center"><em>傑克·克拉克（Jack Clark）身穿灰色西裝、白色襯衫，站在霓虹藍色背景的舞台上發言。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F7534%2Flive%2Fc2bdb2b0-f7d6-11f1-81eb-0b0948ae7bf8.jpg.webp&q=75" alt="人們在紐約為梁傑財遊行"></div><p align="center"><em>人們在紐約為梁傑財遊行</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2c68%2Flive%2F891c5390-f8da-11f1-8709-8773894d26e4.jpg.webp&q=75" alt="2026年12月14日，各國領導人在佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫球度假村出席G20領導人峰會期間合影。"></div><p align="center"><em>2026年12月14日，各國領導人在佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫球度假村出席G20領導人峰會期間合影。</em></p>
 
 烏克蘭並非G20成員國，然而此次活動仍有十多個其他非成員國派代表出席。
 
@@ -1223,6 +1223,8 @@ Anthropic及其競爭對手OpenAI也表示，反對全面實現遞迴自我改�
 此次上海代表團共100人，由副市長盧山率領。根據上海市政府公開資料，54歲的盧山是上海市七位副市長之一，主管業務包括對台事務。
 
 不過，上海市台辦主任金梅及副主任李驍東此次均未獲准來台。
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/89D8/production/_124888253_976x549comp.jpg.webp?w=1200&ssl=1&quality=75" alt="composite of police images"></div><p align="center"><em>composite of police images</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F04be%2Flive%2F8c351a30-f8b7-11f1-a11e-7d1d67700488.jpg.webp&q=75" alt="傑克·克拉克（Jack Clark）身穿灰色西裝、白色襯衫，站在霓虹藍色背景的舞台上發言。"></div><p align="center"><em>傑克·克拉克（Jack Clark）身穿灰色西裝、白色襯衫，站在霓虹藍色背景的舞台上發言。</em></p>
 
@@ -3230,7 +3232,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 <div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/89D8/production/_124888253_976x549comp.jpg.webp?w=1200&ssl=1&quality=75" alt="composite of police images"></div><p align="center"><em>composite of police images</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F7534%2Flive%2Fc2bdb2b0-f7d6-11f1-81eb-0b0948ae7bf8.jpg.webp&q=75" alt="人們在紐約為梁傑財遊行"></div><p align="center"><em>人們在紐約為梁傑財遊行</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F04be%2Flive%2F8c351a30-f8b7-11f1-a11e-7d1d67700488.jpg.webp&q=75" alt="傑克·克拉克（Jack Clark）身穿灰色西裝、白色襯衫，站在霓虹藍色背景的舞台上發言。"></div><p align="center"><em>傑克·克拉克（Jack Clark）身穿灰色西裝、白色襯衫，站在霓虹藍色背景的舞台上發言。</em></p>
 
 這名33歲女子表示，收取的費用不僅涵蓋食物開支，還包括準備餐點所使用的電費。
 
@@ -3294,7 +3296,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F04be%2Flive%2F8c351a30-f8b7-11f1-a11e-7d1d67700488.jpg.webp&q=75" alt="傑克·克拉克（Jack Clark）身穿灰色西裝、白色襯衫，站在霓虹藍色背景的舞台上發言。"></div><p align="center"><em>傑克·克拉克（Jack Clark）身穿灰色西裝、白色襯衫，站在霓虹藍色背景的舞台上發言。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F7534%2Flive%2Fc2bdb2b0-f7d6-11f1-81eb-0b0948ae7bf8.jpg.webp&q=75" alt="人們在紐約為梁傑財遊行"></div><p align="center"><em>人們在紐約為梁傑財遊行</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2c68%2Flive%2F891c5390-f8da-11f1-8709-8773894d26e4.jpg.webp&q=75" alt="2026年12月14日，各國領導人在佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫球度假村出席G20領導人峰會期間合影。"></div><p align="center"><em>2026年12月14日，各國領導人在佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫球度假村出席G20領導人峰會期間合影。</em></p>
 
 那麼，真的可以透過「生物駭客」技術讓自己「變年輕」嗎？我為自己訂下目標：在10星期內年輕10歲。
 

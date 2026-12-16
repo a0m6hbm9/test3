@@ -107,8 +107,8 @@
   <entry>
     <id>https://www.twreporter.org/a/data-reporter-urban-trees-issue</id>
     <title><![CDATA[【Data Reporter】都市樹蔭流失中？衛星影像下的台北、台中、高雄都會區樹冠覆蓋率]]></title>
-    <updated>2026-12-16T09:05:30.594473+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img alt="隨著都市發展與擴張，都市中的綠蔭正在逐漸凋零，如何維持都市綠蔭、降低樹木倒伏風險，是面對全球暖化極端高溫下，各國都在試圖解決的問題。（攝影／謝佩穎；設計／黃禹禛）" src="https://i3.wp.com/www.twreporter.org/images/20261214202446-f65306a2139f01b1cae44d29fef1f745-mobile.png?w=800&amp;ssl=1&amp;quality=70"/>
+    <updated>2026-12-16T09:36:16.471322+00:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img alt="隨著都市發展與擴張，都市中的綠蔭正在逐漸凋零，如何維持都市綠蔭、降低樹木倒伏風險，是面對全球暖化極端高溫下，各國都在試圖解決的問題。（攝影／謝佩穎；設計／黃禹禛）" src="https://i3.wp.com/www.twreporter.org/images/20261214202446-f65306a2139f01b1cae44d29fef1f745-mobile.png?w=800&amp;ssl=1&amp;quality=75"/>
 </p>
 <p align="center"><em>隨著都市發展與擴張，都市中的綠蔭正在逐漸凋零，如何維持都市綠蔭、降低樹木倒伏風險，是面對全球暖化極端高溫下，各國都在試圖解決的問題。（攝影／謝佩穎；設計／黃禹禛）</em>
 </p>
@@ -180,7 +180,7 @@
 </p>
 <p>台中市都會區內的樹冠則減少約8.7公頃，其中成片減少約5公頃，包含北屯台中巨蛋周圍的土地開發及台中文山焚化爐附近的土地利用等；零星樹冠面積則減少約3.7公頃，但也增加約2.7公頃，減少的區域集中在北屯區，而樹冠增加的區域則大多分布在西屯的東海大學、中央公園及旱溪河濱步道。
 </p>
-<p align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261214104857-a3859e4e441725c13276a3ae999972fa-mobile.png?w=800&amp;ssl=1&amp;quality=70"/>
+<p align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261214104857-a3859e4e441725c13276a3ae999972fa-mobile.png?w=800&amp;ssl=1&amp;quality=75"/>
 </p>
 <p>高雄市都會區則減少了約35公頃的樹冠面積，有約26.8公頃是成片樹冠的消失，主要集中在前鎮凱旋站、左營世運站、楠梓台積電以及大林蒲南星計畫周邊的土地開發；而市區零星的樹冠縮減約8.4公頃，有60%位在左營及楠梓區，與近年都市擴張的輪廓相符。
 </p>
@@ -218,7 +218,7 @@
 </p>
 <p>陳鴻楷說，樹木種植、環境改善、健康診斷、風險評估、移除與修剪各自都是專業，如果專業人才不足，光靠規範還是難以實現目標。他指出，從專業人才的培訓認證、標準樹苗的規範、道路工程與建築法規都需要把都市林納入考量進行調整，需要有完整的配套措施，「種樹造林是漫漫長路，我希望政府不要急於一時，能通盤完整地規劃，否則20年後可能又要回來檢討我們是不是種錯了、沒種好，又要再砍掉重來。」
 </p>
-<p align="center"><img alt="都市林是氣候變遷的解方，但同時也受到極端氣候的威脅，當暴雨、乾旱、寒害、熱浪加劇，都市裡的樹木也愈來愈難維持健康生長。（攝影／謝佩穎）" src="https://i3.wp.com/www.twreporter.org/images/20261214120039-c2c3b7b279990af9ea23de61f504abaf-mobile.jpg?w=800&amp;ssl=1&amp;quality=70"/>
+<p align="center"><img alt="都市林是氣候變遷的解方，但同時也受到極端氣候的威脅，當暴雨、乾旱、寒害、熱浪加劇，都市裡的樹木也愈來愈難維持健康生長。（攝影／謝佩穎）" src="https://i3.wp.com/www.twreporter.org/images/20261214120039-c2c3b7b279990af9ea23de61f504abaf-mobile.jpg?w=800&amp;ssl=1&amp;quality=75"/>
 </p>
 <p align="center"><em>都市林是氣候變遷的解方，但同時也受到極端氣候的威脅，當暴雨、乾旱、寒害、熱浪加劇，都市裡的樹木也愈來愈難維持健康生長。（攝影／謝佩穎）</em>
 </p>
@@ -232,7 +232,7 @@
 </p>
 <p>這個分析方法存在兩項限制，第一項在於衛星影像解析度僅10公尺，且每一格的面積比大多數的樹冠還大，所以較容易偵測大面積的減少，而零星移除或樹冠修剪情形，較不容易偵測，這導致低估樹冠減少值；第二項限制是模型可判斷天數不足3天的區域，會被排除不列入計算，以及衛星影像還存在雲層干擾與高樓陰影等情形，這導致可分析的面積減少。因此最終分析結果的樹冠減少數值為低估值，但2024到2026年的數值變化仍顯示城市樹冠減少。
 </p>
-<p align="center"><img alt="砍樹爭議頻傳，行道樹移除前如何好好說再見？" src="https://i3.wp.com/www.twreporter.org/images/20261214095223-a99389d00fc43bd35adca04899844b01-w400.jpg?w=800&amp;ssl=1&amp;quality=75"/>
+<p align="center"><img alt="砍樹爭議頻傳，行道樹移除前如何好好說再見？" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261214095223-a99389d00fc43bd35adca04899844b01-w400.jpg&amp;q=75"/>
 </p>
 <p align="center"><em>砍樹爭議頻傳，行道樹移除前如何好好說再見？</em>
 </p>
@@ -285,7 +285,7 @@
   <entry>
     <id>https://www.twreporter.org/a/urban-trees-issue-planting</id>
     <title><![CDATA[前人種樹，後人未必乘涼？都市造林如何避免種下未來風險]]></title>
-    <updated>2026-12-16T09:05:30.594473+00:00</updated>
+    <updated>2026-12-16T09:36:16.471322+00:00</updated>
     <content type="html"><![CDATA[<p>一棵樹死亡、倒下，是結果而不是原因。當政府提出「都市綠蔭倍增計畫」，專家提醒，若管理制度、專業人才、預算沒有跟上，種錯樹種、欠缺養護，都可能讓看似正常的都市樹木，在多年後成為安全風險。
 </p>
 <p align="center"><img alt="都市裡的行道樹不僅豐富景觀與生態，還能淨化空氣、減碳與提供綠蔭，是因應全球暖化的重要工具，但要把樹種好卻相當不容易。（攝影／謝佩穎）" src="https://i3.wp.com/www.twreporter.org/images/20261213223817-933764161224f0c17d30ceb0754fb1a0-mobile.jpg?w=800&amp;ssl=1&amp;quality=75"/>
@@ -378,7 +378,7 @@
 </p>
 <p>台灣行道樹有數十種，每一棵樹的樹齡、樹形、周圍環境、面臨問題都不同，所需要的修剪及養護方式都不一樣，要把每一項規範具文訂成標準並不容易，也可能過於僵化。因此林試所認為應該要從人才培訓做起。吳孟玲說，一個專業的樹木管理人員，就像醫生一樣，可以面對不同的徵狀，給出適當的處方。
 </p>
-<p align="center"><img alt="數名外包廠商員工將移除的樹木枝條整理裝載於卡車，依照規定台北市政府公園處承包商移除或修剪的樹木枝葉都需要送往焚化爐處理，不得私自處理。（攝影／謝佩穎）" src="https://i3.wp.com/www.twreporter.org/images/20261214110419-de5d250fb9b28ee84ab4975f6afad3c3-mobile.jpg?w=800&amp;ssl=1&amp;quality=70"/>
+<p align="center"><img alt="數名外包廠商員工將移除的樹木枝條整理裝載於卡車，依照規定台北市政府公園處承包商移除或修剪的樹木枝葉都需要送往焚化爐處理，不得私自處理。（攝影／謝佩穎）" src="https://i3.wp.com/www.twreporter.org/images/20261214110419-de5d250fb9b28ee84ab4975f6afad3c3-mobile.jpg?w=800&amp;ssl=1&amp;quality=75"/>
 </p>
 <p align="center"><em>數名外包廠商員工將移除的樹木枝條整理裝載於卡車，依照規定台北市政府公園處承包商移除或修剪的樹木枝葉都需要送往焚化爐處理，不得私自處理。（攝影／謝佩穎）</em>
 </p>
@@ -400,7 +400,7 @@
 </p>
 <p>「環境部正在研議一個都市林的專法，預計年底前會把草案送入行政院。」張根穆透露，環境部希望能透過這部專法補上目前的法源空白，讓都市林相關規定更明確，無論是私人土地或公有土地，無論是中央單位或地方政府，只要是在都市公共空間做綠化與造林的規劃、種植、修剪、調查、移除與移植都應該有一套完整的規範，也會對接林保署的樹保人員制度。
 </p>
-<p align="center"><img alt="松山菸廠文化園區中有一棵受保護樹木「編號3919」印度橡膠木，雖感染褐根病，仍持續救治，並以支架撐起。（攝影／謝佩穎）" src="https://i3.wp.com/www.twreporter.org/images/20261213230016-a3ba424be5b08e7787d4e28e4a976cdc-mobile.jpg?w=800&amp;ssl=1&amp;quality=60"/>
+<p align="center"><img alt="松山菸廠文化園區中有一棵受保護樹木「編號3919」印度橡膠木，雖感染褐根病，仍持續救治，並以支架撐起。（攝影／謝佩穎）" src="https://i3.wp.com/www.twreporter.org/images/20261213230016-a3ba424be5b08e7787d4e28e4a976cdc-mobile.jpg?w=800&amp;ssl=1&amp;quality=65"/>
 </p>
 <p align="center"><em>松山菸廠文化園區中有一棵受保護樹木「編號3919」印度橡膠木，雖感染褐根病，仍持續救治，並以支架撐起。（攝影／謝佩穎）</em>
 </p>
@@ -467,7 +467,7 @@
   <entry>
     <id>https://www.twreporter.org/a/urban-trees-issue-pruning-and-cutting-down</id>
     <title><![CDATA[砍樹爭議頻傳：在市民安全與老樹保存間，風險評估與公民溝通的未竟之處]]></title>
-    <updated>2026-12-16T09:05:30.594473+00:00</updated>
+    <updated>2026-12-16T09:36:16.471322+00:00</updated>
     <content type="html"><![CDATA[<p>「如果一棵樹在森林裡倒下，沒有人聽見的話，那它有發出聲音嗎？」近來北市砍樹風波不斷，護樹人士批評市府僅張貼一紙施工公告，缺乏資訊說明與公民參與。樹木倒伏將對人車造成威脅，但在移除之前，如何跟樹好好說再見？
 </p>
 <p align="center"><img alt="當城市裡的行道樹與公園樹成為有倒伏風險的危木，移除前需經過風險評估與資訊公開。圖為台北市萬華區環河南路上一棵茄苳正在被移除。（攝影／謝佩穎）" src="https://i3.wp.com/www.twreporter.org/images/20261214095223-a99389d00fc43bd35adca04899844b01-mobile.jpg?w=800&amp;ssl=1&amp;quality=75"/>
@@ -606,7 +606,7 @@
 </p>
 <p>而交通部公路局的 《行道樹移植暨移除作業注意事項》 規定，只有「涉及連續20株以上米高徑大於20公分的喬木行道樹要移除或移植，應加強資訊公開及地方溝通」，包含施工的10天前舉辦說明會、發布新聞稿，並於7天前在現場進行告示。其餘樹木移除則不用。
 </p>
-<p align="center"><img alt="日本樹木醫受邀來到大安森林公園協助進行樹木健診，會以三人一組的方式診斷樹木健康情況及倒伏風險。（攝影／謝佩穎）" src="https://i3.wp.com/www.twreporter.org/images/20261213213947-ebdaf39e42ac60271934fdacffc4ae36-mobile.jpg?w=800&amp;ssl=1&amp;quality=55"/>
+<p align="center"><img alt="日本樹木醫受邀來到大安森林公園協助進行樹木健診，會以三人一組的方式診斷樹木健康情況及倒伏風險。（攝影／謝佩穎）" src="https://i3.wp.com/www.twreporter.org/images/20261213213947-ebdaf39e42ac60271934fdacffc4ae36-mobile.jpg?w=800&amp;ssl=1&amp;quality=60"/>
 </p>
 <p align="center"><em>日本樹木醫受邀來到大安森林公園協助進行樹木健診，會以三人一組的方式診斷樹木健康情況及倒伏風險。（攝影／謝佩穎）</em>
 </p>

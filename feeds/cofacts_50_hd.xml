@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title><![CDATA[Cofacts 真的假的]]></title>
-  <updated>2026-12-16T08:53:55.396000+00:00</updated>
+  <updated>2026-12-16T09:10:27.573000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,19 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/cofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/twjx3o7057da</id>
+    <title><![CDATA[https://www.youtube.com/shorts/p46vXA-SWho?si=H4Arh5vGmFg7NaO4]]></title>
+    <updated>2026-12-16T09:10:27.573000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>https://www.youtube.com/shorts/p46vXA-SWho?si=H4Arh5vGmFg7NaO4
+</p>]]></content>
+    <link href="https://cofacts.tw/article/twjx3o7057da"/>
+    <summary><![CDATA[https://www.youtube.com/shorts/p46vXA-SWho?si=H4Arh5vGmFg7NaO4]]></summary>
+    <published>2026-12-16T09:10:27.573000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/3syqwgqpr7fbq</id>
     <title><![CDATA[https://www.facebook.com/share/r/1HFCbJY2Ec/?mibextid=wwXIfr]]></title>
@@ -1017,52 +1030,5 @@
     <link href="https://cofacts.tw/article/uzmFeaIBEY7yIwhp27IY"/>
     <summary><![CDATA[曾經的法國]]></summary>
     <published>2026-12-15T11:45:45.233000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/2kbd16h4opzqm</id>
-    <title><![CDATA[【築地一番鮮｜商品及配送資料摘要】]]></title>
-    <updated>2026-12-15T11:43:37.554000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>【築地一番鮮｜商品及配送資料摘要】
-</p>
-<p>────────────
-</p>
-<p>商品明細：
-</p>
-<p>特大2L生食級北海道帆立貝800G約20顆包
-</p>
-<p>2L特厚無肚洞格陵蘭大比目魚380g5片
-</p>
-<p>────────────
-</p>
-<p>訂購日期：2026-12-15
-</p>
-<p>單次商品費用：NT$4078
-</p>
-<p>配送次數：10次
-</p>
-<p>費用總計：NT$40,780
-</p>
-<p>────────────
-</p>
-<p>付款方式：線上支付／信用卡
-</p>
-<p>指定收件地點：桃園市龜山區復興一路228號
-</p>
-<p>以上金額為方案資料，實際扣款與配送安排請依訂單紀錄確認。
-</p>
-<p>如非本人訂購、不慎重複下單，或需查詢、修改及取消，請聯絡下方 LINE 官方客服，請提供【姓名、聯絡電話】進行查詢訂單。
-</p>
-<p>LINE 官方客服：@271ymhhm
-</p>
-<p>（搜尋須包含 @）
-</p>
-<p>本通知供核對與留存，無須直接回覆。
-</p>]]></content>
-    <link href="https://cofacts.tw/article/2kbd16h4opzqm"/>
-    <summary><![CDATA[【築地一番鮮｜商品及配送資料摘要】]]></summary>
-    <published>2026-12-15T11:43:37.554000+00:00</published>
   </entry>
 </feed>

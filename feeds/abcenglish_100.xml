@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title><![CDATA[ABC News English（澳洲廣播公司英文）]]></title>
-  <updated>2026-12-16T08:32:24+00:00</updated>
+  <updated>2026-12-16T09:20:41+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,38 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-16/stolen-data-from-woolworths-hack-allegedly-made-public/107505124</id>
+    <title><![CDATA[Breaking: Woolworths says it has emergency court order as stolen data allegedly shared online]]></title>
+    <updated>2026-12-16T09:20:41+00:00</updated>
+    <author>
+      <name>Cam Wilson</name>
+    </author>
+    <content type="html"><![CDATA[<p>Woolworths has obtained an emergency court order to stop people accessing its stolen data, it told the ABC, amid claims the data of millions of customers had been published on the open web.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-16/stolen-data-from-woolworths-hack-allegedly-made-public/107505124"/>
+    <summary><![CDATA[Woolworths has obtained an emergency court order to stop people accessing its stolen data, it told the ABC, amid claims the data of millions of customers had been published on the open web.]]></summary>
+    <category term="Cyber Security"/>
+    <category term="Cyber Crime"/>
+    <category term="Supermarkets"/>
+    <category term="Business, Economics and Finance"/>
+    <published>2026-12-16T09:20:41+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-16/truck-driver-testifies-in-stuart-highway-death-inquest/107508018</id>
+    <title><![CDATA[Truck driver texted wife 'I've hit a black' after killing Aboriginal man]]></title>
+    <updated>2026-12-16T09:18:59+00:00</updated>
+    <author>
+      <name>James Elton</name>
+    </author>
+    <content type="html"><![CDATA[<p>A truck driver who fatally struck an Aboriginal man on the Stuart Highway has told an inquest he said he "hit a black" because he did not know how to spell the word "Aboriginal".
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-16/truck-driver-testifies-in-stuart-highway-death-inquest/107508018"/>
+    <summary><![CDATA[A truck driver who fatally struck an Aboriginal man on the Stuart Highway has told an inquest he said he "hit a black" because he did not know how to spell the word "Aboriginal".]]></summary>
+    <category term="Courts"/>
+    <category term="Road Accidents and Incidents"/>
+    <published>2026-12-16T09:18:59+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-16/influencer-lilyjays-trail-of-deception-crosses-globe/107446596</id>
     <title><![CDATA[We tracked influencer Lily Jay's trail of deceit across the world]]></title>
@@ -365,33 +397,5 @@
     <category term="Data Privacy"/>
     <category term="Cyber Crime"/>
     <published>2026-12-16T05:07:35+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-16/alleged-bandidos-boss-bailed-in-act-magistrates-court/107507596</id>
-    <title><![CDATA[Police say man referred to as 'old mate' is Canberra bikie boss who got bail]]></title>
-    <updated>2026-12-16T05:04:52+00:00</updated>
-    <author>
-      <name>Harry Frost</name>
-    </author>
-    <content type="html"><![CDATA[<p>Magistrate Jane Campbell says she finds it hard to see on what basis the accused is said to be implicated in the criminal group.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-16/alleged-bandidos-boss-bailed-in-act-magistrates-court/107507596"/>
-    <summary><![CDATA[Magistrate Jane Campbell says she finds it hard to see on what basis the accused is said to be implicated in the criminal group.]]></summary>
-    <category term="Courts"/>
-    <published>2026-12-16T05:04:52+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-16/qld-byron-haddow-inquest-bali-pool/107506728</id>
-    <title><![CDATA[Inquest hears of 12-hour drug-fuelled party before man found dead in Bali pool]]></title>
-    <updated>2026-12-16T04:36:01+00:00</updated>
-    <author>
-      <name>Jordan Bissell</name>
-    </author>
-    <content type="html"><![CDATA[<p>The group Byron Haddow was with discovered him unconscious in the deep end of the pool after almost 12 hours of partying.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-16/qld-byron-haddow-inquest-bali-pool/107506728"/>
-    <summary><![CDATA[The group Byron Haddow was with discovered him unconscious in the deep end of the pool after almost 12 hours of partying.]]></summary>
-    <category term="Courts"/>
-    <published>2026-12-16T04:36:01+00:00</published>
   </entry>
 </feed>
